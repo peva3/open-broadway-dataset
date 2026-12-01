@@ -66,7 +66,14 @@ people:
       role: "director (staging)"
       name: "Gustav Blum"
       person_id: "42246"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Gustav Blum"
+      person_id: "42246"
+  producers:
+    - role: "Producer"
+      name: "Gustav Blum"
+      person_id: "42246"
   crew: []
   orchestra: []
   replacements: []
@@ -133,6 +140,7 @@ sources:
 | --- | --- |
 | Opened | 1927-12-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -159,6 +167,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -167,6 +179,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gustav Blum |
 | director (staging) | Gustav Blum |
 
 ## Design
@@ -175,7 +188,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gustav Blum |
 
 ## Stage Crew
 
@@ -189,6 +204,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Virginia Farmer |
 | playwright | Virginia Farmer |
 
 ## Box Office

@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "'Oppy Parker"
+      performer: "Victor R Beecroft"
+      person_id: "107221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Casey"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,12 +122,23 @@ people:
       role: "director"
       name: "Dudley Digges"
       person_id: "25879"
+    - department: "direction"
+      role: "Director"
+      name: "Dudley Digges"
+      person_id: "82681"
     - department: "design"
       role: "scenic designer"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew: []
@@ -181,6 +206,7 @@ sources:
 | --- | --- |
 | Opened | 1942-11-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-12-05 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -196,7 +222,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 'Oppy Parker | Victor R Beecroft |
 | Captain J. McGrath | Rhys Williams |
+| Casey | Dudley Digges |
 | Casey | Dudley Digges |
 | Dennis Comber | George Keane |
 | Ed Murgess | Edward A Hunt |
@@ -213,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,18 +253,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dudley Digges |
 | director | Dudley Digges |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -247,6 +282,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Norman Armstrong |
 | playwright | Norman Armstrong |
 
 ## Box Office

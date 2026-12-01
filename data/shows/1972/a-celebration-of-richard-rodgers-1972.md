@@ -7,29 +7,176 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1972-03-26"
-  closing: null
+  closing: "1972-03-26"
 counts:
   previews: null
-  performances: 0
+  performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1972-03-26"
-      end: null
+      end: "1972-03-26"
       note: null
   pre_broadway:
     flagged: false
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Unnamed role"
+      performer: "Douglas Allen"
+      person_id: "pbd-douglasallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonelle Allen"
+      person_id: "59224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leonard Bernstein"
+      person_id: "66345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kenneth Carr"
+      person_id: "63307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jan Clayton"
+      person_id: "52384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clifton Davis"
+      person_id: "19128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Agnes de+Mille"
+      person_id: "1397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ed Dixon"
+      person_id: "26549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Helen Gallagher"
+      person_id: "45199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alexis Hoff"
+      person_id: "2809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Celeste Holm"
+      person_id: "15706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Kiley"
+      person_id: "92876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Martin"
+      person_id: "76066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Myers"
+      person_id: "86664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gene Nelson"
+      person_id: "37999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Newell"
+      person_id: "35808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tricia O'Neil"
+      person_id: "106165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Reardon"
+      person_id: "58413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Terry Saunders"
+      person_id: "103582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Benay Venuta"
+      person_id: "9355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Walter Willison"
+      person_id: "109369"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -71,14 +218,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -99,7 +243,7 @@ sources:
 
 # A Celebration of Richard Rodgers
 
-*Original production · opened 26 March 1972 at the Imperial Theatre (Broadway), New York*
+*Original production · opened 26 March 1972 at the Imperial Theatre, New York*
 
 ## Run
 
@@ -107,12 +251,13 @@ sources:
 | --- | --- |
 | Opened | 1972-03-26 |
 | Previewed from | — |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 1972-03-26 |
+| Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Imperial Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -120,11 +265,39 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Unnamed role | Terry Saunders |
+| Unnamed role | Tricia O'Neil |
+| Unnamed role | Walter Willison |
+| Unnamed role | Agnes de+Mille |
+| Unnamed role | Celeste Holm |
+| Unnamed role | Clifton Davis |
+| Unnamed role | Ed Dixon |
+| Unnamed role | Alexis Hoff |
+| Unnamed role | Frank Newell |
+| Unnamed role | Gene Nelson |
+| Unnamed role | Helen Gallagher |
+| Unnamed role | Jan Clayton |
+| Unnamed role | John Reardon |
+| Unnamed role | Jonelle Allen |
+| Unnamed role | Kenneth Carr |
+| Unnamed role | Leonard Bernstein |
+| Unnamed role | Mary Martin |
+| Unnamed role | Pamela Myers |
+| Unnamed role | Richard Kiley |
+| Unnamed role | Benay Venuta |
+| Unnamed role | Douglas Allen |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -154,7 +327,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Lorenz Hart, Martin Charnin, Oscar Hammerstein II, Richard Rodgers |
+| Music | Richard Rodgers |
 
 ## Box Office
 
@@ -174,9 +350,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -186,7 +360,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

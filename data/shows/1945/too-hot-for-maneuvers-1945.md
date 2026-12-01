@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Patsy Laverne"
+      performer: "Eve McVeagh"
+      person_id: "32775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Walter Burrows"
+      performer: "Dick Van Patten"
+      person_id: "23535"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,6 +192,14 @@ people:
       role: "director"
       name: "Les White"
       person_id: "66616"
+    - department: "direction"
+      role: "Director"
+      name: "Les White"
+      person_id: "66616"
+    - department: "direction"
+      role: "Director"
+      name: "Bud Pearson"
+      person_id: "13383"
     - department: "design"
       role: "costume designer"
       name: "Lou Eisele"
@@ -186,8 +208,19 @@ people:
       role: "scenic designer"
       name: "Wolfgang Roth"
       person_id: "112085"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lou Eisele"
+      person_id: "68881"
   producers:
     - role: "producer"
+      name: "James S Elliott"
+      person_id: "52115"
+    - role: "Producer"
       name: "James S Elliott"
       person_id: "52115"
   crew: []
@@ -255,6 +288,7 @@ sources:
 | --- | --- |
 | Opened | 1945-05-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-05-06 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -287,7 +321,9 @@ No pre-Broadway engagement recorded.
 | Mr. Perkle | Harry Koler |
 | Mr. Winthrop | Fleming Ward |
 | Mrs. Winthrop | Agnes Heron Miller |
+| Patsy Laverne | Eve McVeagh |
 | Sergeant Reggie Winthrop | Michael Dreyfuss |
+| Sergeant Walter Burrows | Dick Van Patten |
 | Sergeant Walter Burrows | Dickie Van Patten |
 | Veronica | Sheila O'Malley |
 
@@ -297,6 +333,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -305,12 +345,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bud Pearson, Les White |
 | director | Les White |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lou Eisele |
+| Scenic Design | Wolfgang Roth |
 | costume designer | Lou Eisele |
 | scenic designer | Wolfgang Roth |
 
@@ -318,6 +361,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James S Elliott |
 | producer | James S Elliott |
 
 ## Stage Crew
@@ -332,6 +376,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bud Pearson, Les White |
 | playwright | Les White |
 
 ## Box Office

@@ -163,10 +163,112 @@ people:
       start: null
       end: null
       note: null
+    - character: "Caliban; Caliban"
+      performer: "Canada Lee"
+      person_id: "14113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ariel; Ariel"
+      performer: "Vera Zorina"
+      person_id: "106944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prospero; Prospero"
+      performer: "Arnold Moss"
+      person_id: "6727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adrian; Adrian"
+      performer: "Jack Bostick"
+      person_id: "50095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Albert Hachmeister"
+      person_id: "2096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bram Nossen"
+      person_id: "12631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Harrison"
+      person_id: "94219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sebastian; Sebastian"
+      performer: "Eugene Stuckmann"
+      person_id: "32454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wallace Action"
+      person_id: "108806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Benny Baker"
+      person_id: "9492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boatswain; Mariners, Shapes and Spirits"
+      performer: "Stephen Elliott"
+      person_id: "101254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mariners, Shapes and Spirits; Master of Ceremonies"
+      performer: "Larry Evers"
+      person_id: "64688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mariners, Shapes and Spirits; Shipmaster"
+      performer: "Joseph Hardy"
+      person_id: "59653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mariners, Shapes and Spirits"
+      performer: "Diane Sinclair"
+      person_id: "23410"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -187,16 +289,75 @@ people:
       role: "lighting designer"
       name: "Moe Hack"
       person_id: "81456"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Moe Hack"
+      person_id: "81456"
+    - department: "design"
+      role: "Wig Design"
+      name: "Alfred Barris"
+      person_id: "2867"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Charles of the Ritz"
+      person_id: "pbp-charlesoftheritz"
   producers:
     - role: "producer"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
       name: "Margaret Webster"
       person_id: "72713"
   crew:
     - role: "assistant stage manager"
       name: "Patricia Wheel"
       person_id: "87124"
+    - role: "Production Stage Manager"
+      name: "Moe Hack"
+      person_id: "81456"
+    - role: "Assistant Stage Manager"
+      name: "Norman Peck"
+      person_id: "85471"
+    - role: "Assistant Stage Manager"
+      name: "Patricia Wheel"
+      person_id: "87124"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Angus Cairns"
+      person_id: "5049"
+      character: "Boatswain; Mariners, Shapes and Spirits"
+    - role: "Replacement Performer"
+      name: "Peggy Allardice"
+      person_id: "88468"
+      character: "Dancer; Mariners, Shapes and Spirits; Spirit"
+    - role: "Replacement Performer"
+      name: "Cebert LaVine"
+      person_id: "pbp-cebertlavine"
+      character: "Mariners, Shapes and Spirits"
+    - role: "Replacement Performer"
+      name: "Thomas Vize"
+      person_id: "pbp-thomasvize"
+      character: "Mariners, Shapes and Spirits"
+    - role: "Replacement Performer"
+      name: "Bernard Miller"
+      person_id: "9653"
+      character: "Mariners, Shapes and Spirits; Master of Ceremonies; Spirit"
+    - role: "Replacement Performer"
+      name: "Beaumont Bruestle"
+      person_id: "8945"
+      character: "Mariners, Shapes and Spirits; Shipmaster"
 box_office:
   source: null
   first_week: null
@@ -266,6 +427,7 @@ Although The Tempest is listed in the First Folio as the first of Shakespeare's 
 | --- | --- |
 | Opened | 1945-01-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-04-21 |
 | Performances | 100 |
 | Intermissions | 0 |
@@ -282,10 +444,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adrian | Jack Bostick |
+| Adrian; Adrian | Jack Bostick |
 | Alonso | Philip Huston |
 | Antonio | Berry Kroeger |
 | Ariel | Vera Zorina |
+| Ariel; Ariel | Vera Zorina |
+| Boatswain; Mariners, Shapes and Spirits | Stephen Elliott |
 | Caliban | Canada Lee |
+| Caliban; Caliban | Canada Lee |
+| Dancer; Mariners, Shapes and Spirits | Diane Sinclair |
 | Ferdinand | Vito Christi |
 | Gonzalo | Paul Leyssac |
 | Mariners, Shapes and Spirits | Stephen Elliott |
@@ -294,12 +461,21 @@ No pre-Broadway engagement recorded.
 | Mariners, Shapes and Spirits | Joseph Hardy |
 | Mariners, Shapes and Spirits | Norman Peck |
 | Mariners, Shapes and Spirits | Patricia Wheel |
+| Mariners, Shapes and Spirits; Master of Ceremonies | Larry Evers |
+| Mariners, Shapes and Spirits; Shipmaster | Joseph Hardy |
 | Master of Ceremonies | Larry Evers |
 | Miranda | Frances Heflin |
 | Prospero | Arnold Moss |
+| Prospero; Prospero | Arnold Moss |
 | Sebastian | Eugene Stuckmann |
+| Sebastian; Sebastian | Eugene Stuckmann |
 | Stephano | Jan Werich |
 | Trinculo | George Voskovec |
+| Unnamed role | Wallace Action |
+| Unnamed role | Bram Nossen |
+| Unnamed role | Albert Hachmeister |
+| Unnamed role | Robert Harrison |
+| Unnamed role | Benny Baker |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -307,18 +483,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Boatswain; Mariners, Shapes and Spirits | Angus Cairns | Replacement Performer |
+| Dancer; Mariners, Shapes and Spirits; Spirit | Peggy Allardice | Replacement Performer |
+| Mariners, Shapes and Spirits | Cebert LaVine | Replacement Performer |
+| Mariners, Shapes and Spirits | Thomas Vize | Replacement Performer |
+| Mariners, Shapes and Spirits; Master of Ceremonies; Spirit | Bernard Miller | Replacement Performer |
+| Mariners, Shapes and Spirits; Shipmaster | Beaumont Bruestle | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Moe Hack |
+| Make-Up Design | Charles of the Ritz |
+| Scenic Design | Motley |
+| Wig Design | Alfred Barris |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Moe Hack |
 | make-up designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -329,6 +523,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Alan Attwater |
+| General Manager | Nick Holde |
+| Press Representative | Karl N Bernstein, Martha Dreiblatt |
+| Producer | Cheryl Crawford, Margaret Webster |
 | company manager | Alan Attwater |
 | general manager | Nick Holde |
 | press representative | Martha Dreiblatt |
@@ -338,6 +536,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Norman Peck, Patricia Wheel |
+| Production Stage Manager | Moe Hack |
 | assistant stage manager | Patricia Wheel |
 
 ## Orchestra
@@ -348,6 +548,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Production Idea | Eva LeGallienne |
+| Based on a Production Idea by | Eva LeGallienne |
+| Interpretation | Margaret Webster |
+| Original Music | David Diamond |
+| Playwright | William Shakespeare |
 | playwright | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

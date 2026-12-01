@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1979-04-22"
       end: "1979-04-22"
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The American Dance Machine"
+      person_id: "pbp-theamericandancemachine"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,10 +164,18 @@ people:
       role: "musical director"
       name: "Larry Blank"
       person_id: "64649"
+    - department: "music"
+      role: "Musical Director"
+      name: "Larry Blank"
+      person_id: "64649"
     - department: "direction"
       role: "director"
       name: "Pat Birch"
       person_id: "86763"
+    - department: "direction"
+      role: "Director"
+      name: "Patricia Birch"
+      person_id: "86926"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -169,10 +184,24 @@ people:
       role: "lighting designer"
       name: "Marilyn Rennagel"
       person_id: "73870"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
   producers:
     - role: "producer"
       name: "Kenneth Waissman"
       person_id: "63471"
+    - role: "Producer"
+      name: "Kenneth Waissman"
+      person_id: "63471"
+    - role: "Producer"
+      name: "Maxine Fox"
+      person_id: "pbp-maxinefox"
   crew: []
   orchestra: []
   replacements: []
@@ -230,7 +259,7 @@ sources:
 
 # V.I.P. Night on Broadway
 
-*Original production · opened 22 April 1979 at the Shubert Theatre (Broadway), New York*
+*Original production · opened 22 April 1979 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -238,11 +267,12 @@ sources:
 | --- | --- |
 | Opened | 1979-04-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1979-04-22 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -270,6 +300,7 @@ No pre-Broadway engagement recorded.
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Barnard Hughes |
 | Performer | Robin Williams |
+| Performer | The American Dance Machine |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -277,22 +308,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Larry Blank |
 | musical director | Larry Blank |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Patricia Birch |
 | director | Pat Birch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Marilyn Rennagel |
+| Scenic Design | Douglas W Schmidt |
 | lighting designer | Marilyn Rennagel |
 | scenic designer | Douglas W Schmidt |
 
@@ -300,6 +339,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Kenneth Waissman, Maxine Fox |
 | producer | Kenneth Waissman |
 
 ## Stage Crew
@@ -312,7 +352,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Conception | Phyllis Newman |
 
 ## Box Office
 

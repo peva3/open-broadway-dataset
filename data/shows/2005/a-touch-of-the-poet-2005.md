@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-11-11"
   opening: "2005-12-08"
   closing: "2006-01-29"
 counts:
-  previews: null
+  previews: 32
   performances: 50
   intermissions: 1
 runtime_minutes: null
@@ -121,7 +121,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Sara Melody"
+      performer: "Kristen Bush"
+      person_id: "64131"
+      covers: null
+      start: null
+      end: null
+    - character: "Cornelius Melody"
+      performer: "Colin Lane"
+      person_id: "19327"
+      covers: null
+      start: null
+      end: null
+    - character: "Dan Roche; Paddy O'Dowd"
+      performer: "Kevin McHugh"
+      person_id: "63680"
+      covers: null
+      start: null
+      end: null
+    - character: "Jamie Cregan; Mickey Maloy"
+      performer: "Randall Newsome"
+      person_id: "91299"
+      covers: null
+      start: null
+      end: null
+    - character: "Nora Melody; Deborah"
+      performer: "Elizabeth Norment"
+      person_id: "29697"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -153,6 +183,50 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -181,14 +255,59 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michael Spadaro"
+      person_id: "pbp-michaelspadaro"
   producers:
     - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Rachel McCutchen"
       person_id: "90857"
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Stage Manager"
+      name: "Rachel S McCutchen"
+      person_id: "90873"
   orchestra: []
   replacements: []
 box_office:
@@ -294,11 +413,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -339,7 +455,8 @@ The play has been produced on Broadway four times. The original production, dire
 | Field | Value |
 | --- | --- |
 | Opened | 2005-12-08 |
-| Previewed from | — |
+| Previewed from | 2005-11-11 |
+| Previews | 32 |
 | Closed | 2006-01-29 |
 | Performances | 50 |
 | Intermissions | 1 |
@@ -373,7 +490,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cornelius Melody | Colin Lane | Understudy/Swing |
+| Dan Roche; Paddy O'Dowd | Kevin McHugh | Understudy/Swing |
+| Jamie Cregan; Mickey Maloy | Randall Newsome | Understudy/Swing |
+| Nora Melody; Deborah | Elizabeth Norment | Understudy/Swing |
+| Sara Melody | Kristen Bush | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -385,6 +512,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Mark Schneider |
+| Director | Doug Hughes |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | associate director | Mark Schneider |
 | director | Doug Hughes |
 | fight director | Rick Sordelet |
@@ -396,6 +534,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Michael Spadaro |
+| Assistant Set Designer | Rachel Nemec |
+| Associate Costume Designer | Mitchell Bloom |
+| Associate Sound Designer | Jill Bc Du Boff |
+| Costume Design | Santo Loquasto |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Christopher Akerlind |
+| Make-Up Design | Angelina Avallone |
+| Original Music and Sound Design | David Van+Tieghem |
 | assistant lighting designer | Michael J Spadaro |
 | assistant scenic designer | Rachel Nemec |
 | associate costume designer | Mitchell Bloom |
@@ -408,6 +555,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Nichole Larson |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Nichole Larson |
 | press representative | Boneau  Bryan Brown |
@@ -418,6 +571,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Hanson |
+| Stage Manager | Rachel S McCutchen |
 | stage manager | Rachel McCutchen |
 
 ## Orchestra
@@ -428,6 +583,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Technical Supervisor | Elisa Kuhar |
+| Consulting Dramaturg | Robert Scanlan |
+| Dialect Coach | Stephen Gabis |
+| Fight Direction | Rick Sordelet |
+| Movement Consultant | Barry McNabb |
+| Photographer | Joan Marcus |
+| Playwright | Eugene O'Neill |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | Santo Loquasto |
+| Uilleann Pipes | David Power |
 | consulting dramaturg | Robert Scanlan |
 | dialect coach | Stephen Gabis |
 | playwright | Eugene O'Neill |
@@ -473,14 +638,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Harriet Wells"
+      performer: "Marjorie Garrett"
+      person_id: "74391"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,11 +129,26 @@ people:
       role: "director (staging)"
       name: "Edward T Goodman"
       person_id: "28327"
+    - department: "direction"
+      role: "Staging"
+      name: "John Golden"
+      person_id: "57569"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward T Goodman"
+      person_id: "28327"
     - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+  producers:
+    - role: "Producer"
+      name: "John Golden"
+      person_id: "57569"
   crew: []
   orchestra: []
   replacements: []
@@ -193,6 +215,7 @@ sources:
 | --- | --- |
 | Opened | 1934-02-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -212,6 +235,7 @@ No pre-Broadway engagement recorded.
 | Ernie Dulaney | Brian Donlevy |
 | Evelyn | Emma Bunting |
 | Harriet Wells | Margery Garrett |
+| Harriet Wells | Marjorie Garrett |
 | Mary | Barna Ostertag |
 | Miss Kubee | Dorothy Vernon |
 | Mrs. Gorham | Kate McComb |
@@ -227,6 +251,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -235,17 +263,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward T Goodman, John Golden |
 | director (staging) | Edward T Goodman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | John Golden |
 
 ## Stage Crew
 
@@ -259,6 +291,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Anne Morrison Chapin |
 | playwright | Anne Morrison Chapin |
 
 ## Box Office

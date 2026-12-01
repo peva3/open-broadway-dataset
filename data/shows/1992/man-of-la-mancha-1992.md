@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-03-31"
   opening: "1992-04-24"
   closing: "1992-07-26"
 counts:
-  previews: null
+  previews: 28
   performances: 108
   intermissions: 1
 runtime_minutes: null
@@ -177,7 +177,110 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Joan Diener"
+      person_id: "55886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laurence Guittard"
+      person_id: "65120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor; Pedro"
+      performer: "Shev Rodgers"
+      person_id: "99853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fermina; Moorish Dancer"
+      performer: "Joan Susswein Barber"
+      person_id: "56034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Jorge"
+      performer: "Chet D'Elia"
+      person_id: "17570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juan; The Horse"
+      performer: "Jean Paul Richard"
+      person_id: "53839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paco; The Mule"
+      performer: "Hechter Ubarry"
+      person_id: "44897"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Rick Negron"
+      person_id: "pbp-ricknegron"
+      covers: null
+      start: null
+      end: null
+    - character: "Aldonza (Dulcinea); Antonia; Maria"
+      performer: "Joan Susswein Barber"
+      person_id: "56034"
+      covers: null
+      start: null
+      end: null
+    - character: "Sancho Panza; The Barber; The Padre"
+      performer: "Darryl Ferrera"
+      person_id: "21344"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Quixote (Cervantes); Governor"
+      performer: "David Holliday"
+      person_id: "21854"
+      covers: null
+      start: null
+      end: null
+    - character: "Fermina; Moorish Dancer; The Housekeeper"
+      performer: "Tanny McDonald"
+      person_id: "103053"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain of the Inquisition"
+      performer: "Jean Paul Richard"
+      person_id: "53839"
+      covers: null
+      start: null
+      end: null
+    - character: "The Innkeeper"
+      performer: "Shev Rodgers"
+      person_id: "99853"
+      covers: null
+      start: null
+      end: null
+    - character: "The Mule"
+      performer: "Bill Santora"
+      person_id: "11265"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Carrasco"
+      performer: "Jon Vandertholen"
+      person_id: "59070"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -189,6 +292,14 @@ people:
       role: "associate conductor"
       name: "Cherie Rosen"
       person_id: "17477"
+    - department: "music"
+      role: "Musical Director"
+      name: "Brian Salesky"
+      person_id: "12945"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Cherie Rosen"
+      person_id: "17477"
     - department: "direction"
       role: "director/choreographer"
       name: "Albert Marre"
@@ -197,6 +308,10 @@ people:
       role: "assistant to the director"
       name: "Ted Forlow"
       person_id: "103205"
+    - department: "direction"
+      role: "Staging for Entire Production"
+      name: "Albert Marre"
+      person_id: "2158"
     - department: "design"
       role: "associate sound designer"
       name: "David F Shapiro"
@@ -217,11 +332,41 @@ people:
       role: "costume designer"
       name: "Patton Campbell"
       person_id: "87378"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gregory Allen Hirsch"
+      person_id: "41946"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David F Shapiro"
+      person_id: "21719"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "executive producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Producer"
+      name: "The Mitch Leigh Company"
+      person_id: "pbp-themitchleighcompany"
+    - role: "Executive Producer"
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
@@ -234,8 +379,29 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Stage Manager"
+      name: "Betsy Nicholson"
+      person_id: "10400"
+    - role: "Assistant Stage Manager"
+      name: "Larry Bussard"
+      person_id: "64660"
   orchestra:
     - instrument: "guitarist"
+      performer: "David Serva"
+      person_id: "22265"
+      chair: null
+    - instrument: "Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Robin Polseno"
+      person_id: "95168"
+      chair: null
+    - instrument: "Guitar"
       performer: "David Serva"
       person_id: "22265"
       chair: null
@@ -353,11 +519,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -395,7 +558,8 @@ The original 1965 Broadway production ran for 2,328 performances and won five To
 | Field | Value |
 | --- | --- |
 | Opened | 1992-04-24 |
-| Previewed from | — |
+| Previewed from | 1992-03-31 |
+| Previews | 28 |
 | Closed | 1992-07-26 |
 | Performances | 108 |
 | Intermissions | 1 |
@@ -417,14 +581,19 @@ No pre-Broadway engagement recorded.
 | Don Quixote (Cervantes) | Raul Julia |
 | Dr. Carrasco | Ian Sullivan |
 | Fermina | Joan Susswein Barber |
+| Fermina; Moorish Dancer | Joan Susswein Barber |
 | Governor | Chev Rodgers |
+| Governor; Pedro | Shev Rodgers |
 | Guard | Chet D'Elia |
 | Guard | Darryl Ferrera |
+| Guard; Jorge | Chet D'Elia |
 | Jose | Bill Santora |
 | Juan | Jean Paul Richard |
+| Juan; The Horse | Jean Paul Richard |
 | Manuel | Luis Perez |
 | Maria | Tanny McDonald |
 | Paco | Hechter Ubarry |
+| Paco; The Mule | Hechter Ubarry |
 | Performer | Rick Manning |
 | Sancho Panza | Tony Martinez |
 | Tenorio | Gregory Mitchell |
@@ -432,17 +601,35 @@ No pre-Broadway engagement recorded.
 | The Housekeeper | Marceline Decker |
 | The Innkeeper | David Holliday |
 | The Padre | David Wasson |
+| Unnamed role | Joan Diener |
+| Unnamed role | Laurence Guittard |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aldonza (Dulcinea); Antonia; Maria | Joan Susswein Barber | Understudy/Swing |
+| Captain of the Inquisition | Jean Paul Richard | Understudy/Swing |
+| Don Quixote (Cervantes); Governor | David Holliday | Understudy/Swing |
+| Dr. Carrasco | Jon Vandertholen | Understudy/Swing |
+| Fermina; Moorish Dancer; The Housekeeper | Tanny McDonald | Understudy/Swing |
+| Sancho Panza; The Barber; The Padre | Darryl Ferrera | Understudy/Swing |
+| Swing | Rick Negron | Understudy/Swing |
+| The Innkeeper | Shev Rodgers | Understudy/Swing |
+| The Mule | Bill Santora | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Cherie Rosen |
+| Musical Director | Brian Salesky |
 | associate conductor | Cherie Rosen |
 | musical director | Brian Salesky |
 
@@ -450,6 +637,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging for Entire Production | Albert Marre |
 | assistant to the director | Ted Forlow |
 | director/choreographer | Albert Marre |
 
@@ -457,6 +645,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Sound Design | David F Shapiro |
+| Costume Design | Howard Bay, Patton Campbell |
+| Lighting Design | Gregory Allen Hirsch |
+| Scenic Design | Howard Bay |
+| Sound Design | Jon Weston |
 | associate sound designer | David F Shapiro |
 | costume designer | Patton Campbell |
 | lighting designer | Gregory Allen Hirsch |
@@ -467,6 +660,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Rick Shulman |
+| Company Manager | Lynn Landis |
+| Executive Producer | Manny Kladitis |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Dennis Crowley |
+| Producer | The Mitch Leigh Company |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Richard Shulman |
 | company manager | Lynn Landis |
@@ -479,6 +679,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Larry Bussard |
+| Production Stage Manager | Patrick Horrigan |
+| Stage Manager | Betsy Nicholson |
 | assistant stage manager | Larry Bussard |
 | production stage manager | Patrick Horrigan |
 | stage manager | Betsy Nicholson |
@@ -487,12 +690,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Raymond Kilday |
+| Guitar | David Serva, Robin Polseno |
 | guitarist | David Serva |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Dance Arrangements | Neil Warner |
+| Lyrics | Joe Darion |
+| Music | Mitch Leigh |
+| Musical Coordinator | Bill Meade |
+| Suggested by the life and works of | Miguel de Cervantes |
+| Writer | Dale Wasserman |
 | musical coordinator | Bill Meade |
 | source material (suggested by life and works) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -536,13 +747,9 @@ The priest and Dr. Carrasco arrive, but cannot reason with Don Quixote. Quixote 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

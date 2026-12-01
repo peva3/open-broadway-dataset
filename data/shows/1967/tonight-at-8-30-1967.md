@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-04-26"
   opening: "1967-05-03"
   closing: "1967-05-13"
 counts:
-  previews: null
+  previews: 5
   performances: 5
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1967-05-03"
       end: "1967-05-13"
@@ -29,7 +29,28 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Unnamed role"
+      performer: "Geoff Garland"
+      person_id: "38168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeanne Hepple"
+      person_id: "53984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Straub"
+      person_id: "58619"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -71,12 +92,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -102,7 +120,7 @@ sources:
 
 # Tonight at 8:30
 
-*Revival play · opened 03 May 1967 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 03 May 1967 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -115,12 +133,13 @@ Tonight at 8.30 was first presented in 1935 in Manchester and then on tour in si
 | Field | Value |
 | --- | --- |
 | Opened | 1967-05-03 |
-| Previewed from | — |
+| Previewed from | 1967-04-26 |
+| Previews | 5 |
 | Closed | 1967-05-13 |
 | Performances | 5 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -129,11 +148,21 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Unnamed role | Geoff Garland |
+| Unnamed role | Jeanne Hepple |
+| Unnamed role | John Straub |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -183,8 +212,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -194,7 +221,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

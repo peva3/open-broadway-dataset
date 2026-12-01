@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Faust"
+      performer: "Pvt. Eugene Conley"
+      person_id: "pbp-pvteugeneconley"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -147,6 +154,14 @@ people:
       role: "musical director"
       name: "Jean Morel"
       person_id: "53677"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jean Morel"
+      person_id: "53677"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Gounod"
+      person_id: "16367"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -155,8 +170,20 @@ people:
       role: "director (staging)"
       name: "Sally Stanfield"
       person_id: "97988"
+    - department: "direction"
+      role: "Staging"
+      name: "Sally Stanfield"
+      person_id: "97988"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carl Randall"
+      person_id: "14360"
     - department: "design"
       role: "scenic designer"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Scenic Design"
       name: "HA Condell"
       person_id: "42755"
   producers: []
@@ -225,6 +252,7 @@ sources:
 | --- | --- |
 | Opened | 1945-10-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-11-11 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -242,6 +270,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Faust | Giulio Gari |
 | Faust | Eugene Conley |
+| Faust | Pvt. Eugene Conley |
 | Marguerite | Brenda Lewis |
 | Marguerite | Dorothy Sarnoff |
 | Marguerite | Lucille Manners |
@@ -262,10 +291,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Charles Gounod |
+| Musical Director | Jean Morel |
 | composer | Charles Gounod |
 | musical director | Jean Morel |
 
@@ -273,6 +308,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Carl Randall |
+| Staging | Sally Stanfield |
 | choreographer | Carl Randall |
 | director (staging) | Sally Stanfield |
 
@@ -280,6 +317,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | HA Condell |
 | scenic designer | HA Condell |
 
 ## Producing and Management
@@ -296,7 +334,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Libretto | L Barbier, Michel Carré |
+| Source Material | Johann Wolfgang von Goethe |
 
 ## Box Office
 

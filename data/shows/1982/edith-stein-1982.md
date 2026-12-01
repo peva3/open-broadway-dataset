@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "1982-09-21"
   opening: "1982-09-28"
-  closing: null
+  closing: "1982-09-30"
 counts:
   previews: null
   performances: 0
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1982-09-28"
-      end: null
+      end: "1982-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -73,7 +73,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -103,12 +103,13 @@ sources:
 | --- | --- |
 | Opened | 1982-09-28 |
 | Previewed from | 1982-09-21 |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1982-09-30 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -121,6 +122,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -168,7 +173,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
+- Preview start is known but the number of previews is not recorded.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

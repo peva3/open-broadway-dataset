@@ -122,11 +122,22 @@ people:
       role: "director (staging)"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "direction"
+      role: "Staging"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "Producer"
+      name: "Elmer Rice"
+      person_id: "30168"
   crew: []
   orchestra: []
   replacements: []
@@ -201,6 +212,7 @@ Black Sheep is a 2001 play by American playwright Lee Blessing. It concerns a bl
 | --- | --- |
 | Opened | 1932-10-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -235,6 +247,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -243,17 +259,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elmer Rice |
 | director (staging) | Elmer Rice |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Elmer Rice |
 
 ## Stage Crew
 
@@ -267,6 +287,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Rice |
 | playwright | Elmer Rice |
 
 ## Box Office

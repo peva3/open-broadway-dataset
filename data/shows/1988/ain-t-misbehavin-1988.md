@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-08-09"
   opening: "1988-08-15"
   closing: "1989-01-15"
 counts:
-  previews: null
+  previews: 8
   performances: 176
   intermissions: 1
 runtime_minutes: null
@@ -86,7 +86,45 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Terri White"
+      person_id: "103508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Andre De Shields"
+      person_id: "4528"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby"
+      performer: "Kecia Lewis"
+      person_id: "62932"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Jacqueline Lowe"
+      person_id: "50969"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Ken Prymus"
+      person_id: "63217"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Eric Riley"
+      person_id: "31233"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -114,6 +152,30 @@ people:
       role: "composer"
       name: "\"Fats\" Thomas Waller"
       person_id: "104318"
+    - department: "music"
+      role: "Conductor"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "William Foster McDaniel"
+      person_id: "pbp-williamfostermcdaniel"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "J Leonard Oxley"
+      person_id: "49592"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jeffrey Gutcheon"
+      person_id: "54296"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "William Elliott"
+      person_id: "110566"
     - department: "direction"
       role: "choreographer"
       name: "Arthur Faria"
@@ -122,6 +184,26 @@ people:
       role: "director"
       name: "Richard Maltby Jr."
       person_id: "92949"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Murray Horwitz"
+      person_id: "83039"
+    - department: "direction"
+      role: "Musical Staging and Choreography"
+      name: "Arthur Faria"
+      person_id: "6989"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Barry Grove"
+      person_id: "8536"
     - department: "design"
       role: "scenic designer"
       name: "John Lee Beatty"
@@ -134,6 +216,22 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -141,6 +239,21 @@ people:
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Dasha Epstein"
+      person_id: "21373"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Original Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
   crew:
     - role: "stage manager"
       name: "Linnea Sundsten"
@@ -148,6 +261,18 @@ people:
     - role: "production stage manager"
       name: "Scott Glenn"
       person_id: "98979"
+    - role: "Production Stage Manager"
+      name: "Scott Glenn"
+      person_id: "98979"
+    - role: "Stage Manager"
+      name: "Linnea Sundsten"
+      person_id: "67882"
+    - role: "Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
+      name: "Tracy Crum"
+      person_id: "106066"
   orchestra: []
   replacements: []
 box_office:
@@ -308,11 +433,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -352,7 +474,8 @@ The musical is a tribute to the music of Waller (1904–1943), who composed in a
 | Field | Value |
 | --- | --- |
 | Opened | 1988-08-15 |
-| Previewed from | — |
+| Previewed from | 1988-08-09 |
+| Previews | 8 |
 | Closed | 1989-01-15 |
 | Performances | 176 |
 | Intermissions | 1 |
@@ -370,23 +493,38 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Performer | Charlaine Woodard |
 | Performer | Eric Riley |
+| Performer | Andre De Shields |
 | Performer | Jackie Lowe |
 | Performer | Kecia Lewis |
 | Performer | Ken Page |
 | Performer | Ken Prymus |
 | Performer | Armelia McQueen |
 | Performer | Nell Carter |
+| Unnamed role | Terri White |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Eric Riley | Understudy/Swing |
+| Standby | Jacqueline Lowe | Understudy/Swing |
+| Standby | Kecia Lewis | Understudy/Swing |
+| Standby | Ken Prymus | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | J Leonard Oxley, William Foster McDaniel |
+| Conductor | Luther Henderson |
+| Music Supervisor | Luther Henderson |
+| Vocal Arrangements | Jeffrey Gutcheon, William Elliott |
 | associate conductor | Leonard Oxley |
 | composer | "Fats" Thomas Waller |
 | composer (additional) | Roy Turk |
@@ -398,6 +536,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Lynne Meadow |
+| Associate Director | Murray Horwitz |
+| Director | Richard Maltby Jr. |
+| Managing Director | Barry Grove |
+| Musical Staging and Choreography | Arthur Faria |
 | choreographer | Arthur Faria |
 | director | Richard Maltby Jr. |
 
@@ -405,6 +548,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Randy Barcelo |
+| Lighting Design | Pat Collins |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Thomas Morse |
 | costume designer | Randy Barcelo |
 | scenic designer | John Lee Beatty |
 | sound designer | Tom Morse |
@@ -413,6 +560,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Johnson Liff Associates |
+| General Manager | Berg  Birkenhead |
+| General Press Representative | Bill Evans &amp; Associates |
+| Original Producer | Manhattan+Theatre+Club |
+| Press Representative | Jim Randolph, Sandra Manley |
+| Producer | Dasha Epstein, Emanuel Azenberg, Roger Berlind, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
 | general manager | Berg  Birkenhead |
@@ -424,6 +578,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Scott Glenn |
+| Stage Manager | Linnea Sundsten, Peter Lawrence, Tracy Crum |
 | production stage manager | Scott Glenn |
 | stage manager | Linnea Sundsten |
 
@@ -435,6 +591,19 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on an idea | Murray Horwitz, Richard Maltby Jr. |
+| Conception | Richard Maltby Jr. |
+| Featured Songs | Ada Benson, Billy Mayhew, Charlie Johnson, Everett Robbins, Fred E. Ahlert, Fred Fisher, Hoagy Carmichael, Jimmy McHugh, Nat "King" Cole, Porter Grainger, Roy Turk |
+| Featured Songs with Additional Lyrics | Murray Horwitz, Richard Maltby Jr. |
+| Featured Songs with Lyrics | Ada Benson, Andy Razaf, Billy Mayhew, Billy Rose, Charlie Johnson, Clarence Williams, Dorothy Fields, Ed Kirkeby, Everett Robbins, Frank Loesser, Fred E. Ahlert, Fred Fisher, George Marion Jr., J C Johnson, Joe Young, Lester A. Santly, Marty Grosz, Nat "King" Cole, Porter Grainger, Roy Turk, Ted Koehler |
+| Music | Thomas "Fats" Waller |
+| Music (with Waller) | Harry Brooks, Harry Link, Herman Autry |
+| Music Arrangements | Luther Henderson |
+| Musical Coordinator | Seymour Red Press |
+| Photographer | Martha Swope and Associates |
+| Pianist | Luther Henderson |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Vocal and Musical Concepts | Jeffrey Gutcheon |
 | conceiver | Richard Maltby Jr. |
 | musical coordinator | "Red" Seymour Press |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -478,14 +647,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

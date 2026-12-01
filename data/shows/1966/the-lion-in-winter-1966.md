@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-03-02"
   opening: "1966-03-03"
   closing: "1966-05-21"
 counts:
-  previews: null
+  previews: 2
   performances: 92
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Eleanor"
+      performer: "Ludi Claire"
+      person_id: "70071"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry II; Richard Lionheart"
+      performer: "Bruce Glover"
+      person_id: "13171"
+      covers: null
+      start: null
+      end: null
+    - character: "Geoffrey; John; Philip"
+      performer: "Ty McConnell"
+      person_id: "106334"
+      covers: null
+      start: null
+      end: null
+    - character: "Alais"
+      performer: "Leslie Vega"
+      person_id: "66787"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,8 +139,16 @@ people:
       role: "composer (incidental music)"
       name: "Thomas Wagner"
       person_id: "104803"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Thomas Wagner"
+      person_id: "104803"
     - department: "direction"
       role: "director"
+      name: "Noel Willman"
+      person_id: "85116"
+    - department: "direction"
+      role: "Director"
       name: "Noel Willman"
       person_id: "85116"
     - department: "design"
@@ -127,10 +159,38 @@ people:
       role: "costume designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair style for Miss Harris"
+      name: "Thomas Pazik"
+      person_id: "pbp-thomaspazik"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
       person_id: "32461"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Producer"
+      name: "Walter A Hyman"
+      person_id: "108905"
+    - role: "Producer"
+      name: "Alan King"
+      person_id: "1859"
   crew:
     - role: "production manager"
       name: "Jose Véga"
@@ -139,6 +199,15 @@ people:
       name: "Roger Johnson Jr."
       person_id: "95402"
     - role: "assistant stage manager"
+      name: "Ty McConnell"
+      person_id: "106334"
+    - role: "Production Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Stage Manager"
+      name: "Roger Johnson Jr."
+      person_id: "95402"
+    - role: "Assistant Stage Manager"
       name: "Ty McConnell"
       person_id: "106334"
   orchestra: []
@@ -202,11 +271,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -242,7 +308,8 @@ The Lion in Winter is a 1966 play by James Goldman, depicting the personal and p
 | Field | Value |
 | --- | --- |
 | Opened | 1966-03-03 |
-| Previewed from | — |
+| Previewed from | 1966-03-02 |
+| Previews | 2 |
 | Closed | 1966-05-21 |
 | Performances | 92 |
 | Intermissions | 0 |
@@ -274,24 +341,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alais | Leslie Vega | Understudy/Swing |
+| Eleanor | Ludi Claire | Understudy/Swing |
+| Geoffrey; John; Philip | Ty McConnell | Understudy/Swing |
+| Henry II; Richard Lionheart | Bruce Glover | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Thomas Wagner |
 | composer (incidental music) | Thomas Wagner |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Noel Willman |
 | director | Noel Willman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Will Steven Armstrong |
+| Hair style for Miss Harris | Thomas Pazik |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Will Steven Armstrong |
 | lighting designer | Tharon Musser |
 
@@ -299,6 +381,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Assistant General Manager | R. Tyler Gatchell, Jr. |
+| General Manager | Emanuel Azenberg |
+| Press Representative | Frank Goodman, Martin Shwartz, Ruth Cage |
+| Producer | Alan King, Emanuel Azenberg, Eugene V Wolsk, Walter A Hyman |
 | advertising | Fred Golden |
 | assistant general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Michael Shurtleff |
@@ -309,6 +396,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ty McConnell |
+| Production Manager | Jose Véga |
+| Stage Manager | Roger Johnson Jr. |
 | assistant stage manager | Ty McConnell |
 | production manager | Jose Véga |
 | stage manager | Roger Johnson Jr. |
@@ -321,6 +411,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Goldman |
 | assistant to mr. armstrong | Larry Reehling |
 | assistant to mr. willman | Janet O'Morrison |
 | playwright | James Goldman |
@@ -351,14 +442,12 @@ Set during Christmas 1183 at Henry II of England's castle in Chinon, Anjou, Ange
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

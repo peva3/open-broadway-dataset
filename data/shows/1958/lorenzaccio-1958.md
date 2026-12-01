@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1958-10-14"
       end: "1958-10-25"
@@ -205,6 +205,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Come de Medicis; Thomas Strozzi"
+      performer: "Roger Coggio"
+      person_id: "95367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proveditor; Servant"
+      performer: "Coussonneau"
+      person_id: "pbp-coussonneau"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Valori; German Captain # 2"
+      performer: "Jean Topart"
+      person_id: "53778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "German Captain; Scoronconcolo"
+      performer: "Georges Wilson"
+      person_id: "39672"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,12 +241,48 @@ people:
       role: "composer (incidental music)"
       name: "Maurice Jarre"
       person_id: "77171"
+    - department: "music"
+      role: "Music Director of Theatre National Populaire"
+      name: "Maurice Jarre"
+      person_id: "77171"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Maurice Jarre"
+      person_id: "77171"
     - department: "direction"
       role: "director (staging)"
       name: "Gerard Philipe"
       person_id: "40046"
+    - department: "direction"
+      role: "Director of Theatre National Populaire"
+      name: "Jean Vilar"
+      person_id: "53789"
+    - department: "direction"
+      role: "Staging"
+      name: "Gerard Philipe"
+      person_id: "40046"
+    - department: "direction"
+      role: "Director of Scenic Construction of Theatre National Populaire"
+      name: "Jacques Le Marquet"
+      person_id: "pbp-jacqueslemarquet"
+    - department: "direction"
+      role: "Director of Scenic Construction of Theatre National Populaire"
+      name: "Andre Bataille"
+      person_id: "pbp-andrebataille"
+    - department: "direction"
+      role: "Director of Lighting of Theatre National Populaire"
+      name: "Pierre Saveron"
+      person_id: "pbp-pierresaveron"
+    - department: "direction"
+      role: "Director of Theatre National Populaire"
+      name: "Jean Villar"
+      person_id: "pbp-jeanvillar"
     - department: "design"
       role: "scenic designer"
+      name: "Leon Gischia"
+      person_id: "66211"
+    - department: "design"
+      role: "Scenic Design"
       name: "Leon Gischia"
       person_id: "66211"
   producers:
@@ -228,10 +292,19 @@ people:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
   crew:
     - role: "stage manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "Stage Manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
+    - role: "Stage Manager"
+      name: "Jean-Jacques De Kerday"
+      person_id: "pbp-jeanjacquesdekerday"
   orchestra: []
   replacements: []
 box_office:
@@ -291,7 +364,7 @@ sources:
 
 # Lorenzaccio
 
-*Original play · opened 14 October 1958 at the Broadway Theatre (Broadway), New York*
+*Original play · opened 14 October 1958 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -305,11 +378,12 @@ The play was inspired by George Sand's Une conspiration en 1537, in turn inspire
 | --- | --- |
 | Opened | 1958-10-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-10-25 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -323,9 +397,12 @@ No pre-Broadway engagement recorded.
 | Bindo | Lucien Arnaud |
 | Cardinal Cibo | Pierre Reynal |
 | Cardinal Valori | Jean Topart |
+| Cardinal Valori; German Captain # 2 | Jean Topart |
 | Catherine Ginori | Simone Bouchateau |
 | Come de Medicis | Roger Coggio |
+| Come de Medicis; Thomas Strozzi | Roger Coggio |
 | Duke Alexandre | Philippe Noiret |
+| German Captain; Scoronconcolo | Georges Wilson |
 | Giomo | Daniel Sorano |
 | Goldsmith | Jean Paul Moulinot |
 | Julien Salviati | Jean Francois Remi |
@@ -338,6 +415,7 @@ No pre-Broadway engagement recorded.
 | Philippe Strozzi | Jean Deschamps |
 | Pierre Strozzi | Roger Mollien |
 | Prior Strozzi | Jean Pierre Darras |
+| Proveditor; Servant | Coussonneau |
 | Scoronconcolo | Georges Wilson |
 | Servant | Andre Schlesser |
 | Servant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -352,28 +430,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Maurice Jarre |
+| Music Director of Theatre National Populaire | Maurice Jarre |
 | composer (incidental music) | Maurice Jarre |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director of Lighting of Theatre National Populaire | Pierre Saveron |
+| Director of Scenic Construction of Theatre National Populaire | Andre Bataille, Jacques Le Marquet |
+| Director of Theatre National Populaire | Jean Vilar, Jean Villar |
+| Staging | Gerard Philipe |
 | director (staging) | Gerard Philipe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Leon Gischia |
 | scenic designer | Leon Gischia |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | George A Perper |
+| Press Representative | Martin Feinstein, Michael Sweeley |
+| Producer | S Hurok |
 | company manager | George A Perper |
 | press representative | Michael Sweeley |
 | producer | S Hurok |
@@ -383,6 +475,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Gene Perlowin, Jean-Jacques De Kerday |
 | stage manager | Gene Perlowin |
 
 ## Orchestra
@@ -393,6 +486,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Administrator of Theatre National Populaire | Jean Rouvet |
+| Produced in Association with | Government of the French Republic |
+| Secretary of Administration of Theatre National Populaire | Rejane Bansard |
+| Writer | Alfred De Musset |
 | playwright | Alfred De Musset |
 
 ## Box Office

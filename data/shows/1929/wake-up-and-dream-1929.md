@@ -186,6 +186,22 @@ people:
       role: "choreographer"
       name: "Max Rivers"
       person_id: "77392"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank J Collins"
+      person_id: "35594"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tillie Losch"
+      person_id: "104912"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jack Buchanan"
+      person_id: "50107"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Max Rivers"
+      person_id: "77392"
   producers:
     - role: "producer"
       name: "Arch Selwyn"
@@ -193,6 +209,9 @@ people:
     - role: "producer (in association with)"
       name: "Charles B Cochran"
       person_id: "15924"
+    - role: "Producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
   crew: []
   orchestra: []
   replacements: []
@@ -267,6 +286,7 @@ The title later would be used for unrelated films in 1934, 1942 and 1946.
 | --- | --- |
 | Opened | 1929-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-04-26 |
 | Performances | 136 |
 | Intermissions | 1 |
@@ -309,6 +329,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -319,6 +343,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jack Buchanan, Max Rivers, Tillie Losch |
+| Staging | Frank J Collins |
 | choreographer | Max Rivers |
 | director (staging) | Frank Collins |
 
@@ -330,6 +356,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arch Selwyn |
 | producer | Arch Selwyn |
 | producer (in association with) | Charles B Cochran |
 
@@ -345,6 +372,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featuring Songs | Leo Delibes |
+| Featuring Songs with Lyrics | Donovan Parsons |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Produced in Association with | Charles B Cochran |
 | bookwriter | John Hastings Turner |
 
 ## Box Office

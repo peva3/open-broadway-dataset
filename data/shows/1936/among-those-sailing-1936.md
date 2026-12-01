@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-02-11"
-  closing: null
+  closing: "1936-02-29"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1936-02-11"
-      end: null
+      end: "1936-02-29"
       note: null
   pre_broadway:
     flagged: false
@@ -80,12 +80,23 @@ people:
       role: "director (staging)"
       name: "Robert Milton"
       person_id: "94552"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Milton"
+      person_id: "94552"
     - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
   producers:
     - role: "producer"
+      name: "A J McGoldrick"
+      person_id: "237"
+    - role: "Producer"
       name: "A J McGoldrick"
       person_id: "237"
   crew: []
@@ -124,7 +135,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -154,12 +164,13 @@ sources:
 | --- | --- |
 | Opened | 1936-02-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-02-29 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -182,6 +193,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -190,18 +205,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Milton |
 | director (staging) | Robert Milton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | A J McGoldrick |
 | producer | A J McGoldrick |
 
 ## Stage Crew
@@ -216,6 +234,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Laura Walker |
 | playwright | Laura Walker |
 
 ## Box Office
@@ -236,7 +255,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

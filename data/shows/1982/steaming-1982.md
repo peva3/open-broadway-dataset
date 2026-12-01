@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-12-03"
   opening: "1982-12-12"
   closing: "1983-02-05"
 counts:
-  previews: null
+  previews: 10
   performances: 65
   intermissions: 0
 runtime_minutes: null
@@ -87,8 +87,16 @@ people:
       role: "composer (incidental music)"
       name: "Richard Hartley"
       person_id: "92801"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Richard Hartley"
+      person_id: "92801"
     - department: "direction"
       role: "director"
+      name: "Roger Smith"
+      person_id: "95463"
+    - department: "direction"
+      role: "Director"
       name: "Roger Smith"
       person_id: "95463"
     - department: "design"
@@ -107,6 +115,22 @@ people:
       role: "lighting designer"
       name: "Pat Collins"
       person_id: "86779"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Rapkin"
+      person_id: "22182"
   producers:
     - role: "producer"
       name: "Gene Wolsk"
@@ -114,6 +138,21 @@ people:
     - role: "producer (by arrangement with)"
       name: "John Wallbank"
       person_id: "58775"
+    - role: "Producer"
+      name: "Robert S Fishko"
+      person_id: "94768"
+    - role: "Producer"
+      name: "Ronald S Lee"
+      person_id: "95807"
+    - role: "Producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Producer"
+      name: "Sheila Tronn Cooper"
+      person_id: "99657"
+    - role: "Producer"
+      name: "Carol Cogan"
+      person_id: "pbp-carolcogan"
   crew:
     - role: "stage manager"
       name: "Scott Glenn"
@@ -121,6 +160,12 @@ people:
     - role: "production stage manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Scott Glenn"
+      person_id: "98979"
   orchestra: []
   replacements: []
 box_office:
@@ -170,7 +215,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -210,7 +254,8 @@ During 2010, Jally Entertainment toured Australia with the play, starring Val Le
 | Field | Value |
 | --- | --- |
 | Opened | 1982-12-12 |
-| Previewed from | — |
+| Previewed from | 1982-12-03 |
+| Previews | 10 |
 | Closed | 1983-02-05 |
 | Performances | 65 |
 | Intermissions | 0 |
@@ -240,22 +285,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Richard Hartley |
 | composer (incidental music) | Richard Hartley |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Roger Smith |
 | director | Roger Smith |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Pat Collins |
+| Scenic Design | Marjorie Kellogg |
+| Sound Design | David Rapkin |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Pat Collins |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -265,6 +320,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting | Mary Colquhoun |
+| Company Manager | Susan Bell |
+| General Manager | Robert S Fishko |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz |
+| Producer | Carol Cogan, Eugene V Wolsk, Robert S Fishko, Ronald S Lee, Sheila Tronn Cooper |
 | advertising | Jon Wilner |
 | casting | Mary Colquhoun |
 | company manager | Susan Bell |
@@ -278,6 +340,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Scott Glenn |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Scott Glenn |
 
@@ -289,6 +353,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bill | John Messenger |
+| Dawn | Lisa Jane Persky |
+| Dialect Coach | Elizabeth Smith |
+| Jane | Margaret Whitton |
+| Josie | Judith Ivey |
+| Mrs. Meadow | Polly Rowles |
+| Nancy | Linda Thorson |
+| Photographer | Martha Swope |
+| Produced by Arrangement with | Christopher Malcolm, Eddie Kulukundis, John Wallbank |
+| Violet | Pauline Flanagan |
+| Writer | Nell Dunn |
 | dialect coach | Elizabeth Smith |
 | playwright | Nell Dunn |
 | production associate | Vivian Dreifuss |
@@ -319,7 +394,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

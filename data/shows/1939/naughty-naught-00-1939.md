@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-01-24"
-  closing: null
+  closing: "1939-03-01"
 counts:
   previews: null
   performances: 42
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "[Venue Name unknown]"
+    - name: "American Music Hall"
       city: "New York"
       start: "1939-01-24"
-      end: null
+      end: "1939-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -50,16 +50,42 @@ people:
       role: "lyricist"
       name: "Ted Fetter"
       person_id: "103202"
+    - department: "music"
+      role: "Musical Director"
+      name: "Howard Johnson"
+      person_id: "47445"
+    - department: "music"
+      role: "Orchestration"
+      name: "Ben Ludlow"
+      person_id: "9247"
     - department: "direction"
       role: "director"
+      name: "Morgan Lewis"
+      person_id: "81801"
+    - department: "direction"
+      role: "Director"
       name: "Morgan Lewis"
       person_id: "81801"
     - department: "design"
       role: "scenic designer"
       name: "Eugene B Dunkel"
       person_id: "32307"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eaves Costume Company"
+      person_id: "26502"
   producers:
     - role: "producer"
+      name: "John Krimsky"
+      person_id: "57909"
+    - role: "Producer"
+      name: "Jerrold Krimsky"
+      person_id: "54874"
+    - role: "Producer"
       name: "John Krimsky"
       person_id: "57909"
   crew: []
@@ -99,7 +125,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -122,7 +147,7 @@ sources:
 
 # Naughty Naught '00
 
-*Original musical · opened 24 January 1939 at the [Venue Name unknown], New York*
+*Original musical · opened 24 January 1939 at the American Music Hall, New York*
 
 ## Run
 
@@ -130,12 +155,13 @@ sources:
 | --- | --- |
 | Opened | 1939-01-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-03-01 |
 | Performances | 42 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | [Venue Name unknown], New York |
-| Status | open-ended |
+| Broadway theatre | American Music Hall, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -149,10 +175,16 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Howard Johnson |
+| Orchestration | Ben Ludlow |
 | composer | Richard Lewine |
 | lyricist | Ted Fetter |
 | musical director | Howard Johnson |
@@ -162,18 +194,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Morgan Lewis |
 | director | Morgan Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eaves Costume Company |
+| Scenic Design | Eugene B Dunkel |
 | scenic designer | Eugene B Dunkel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jerrold Krimsky, John Krimsky |
 | producer | John Krimsky |
 
 ## Stage Crew
@@ -188,6 +224,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | John Van+Antwerp |
+| Lyrics | Ted Fetter |
+| Music | Richard Lewine |
 | bookwriter | John Van+Antwerp |
 
 ## Box Office
@@ -208,7 +247,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

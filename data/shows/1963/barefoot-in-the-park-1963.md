@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-10-21"
   opening: "1963-10-23"
   closing: "1967-06-25"
 counts:
-  previews: null
+  previews: 2
   performances: 1530
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,124 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Penny Fuller"
+      person_id: "88778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joan McCall"
+      person_id: "55979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joan van Ark"
+      person_id: "56067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Korvin"
+      person_id: "pbp-charleskorvin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jules Munshin"
+      person_id: "60879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wood Romoff"
+      person_id: "112099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ilka Chase"
+      person_id: "48140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eileen Heckart"
+      person_id: "28759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sylvia Sidney"
+      person_id: "102722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joel Crothers"
+      person_id: "56571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Reed"
+      person_id: "94717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Roberts"
+      person_id: "105955"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Corie Bratter"
+      performer: "EJ Peaker"
+      person_id: "26293"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Bratter"
+      performer: "Gene Rupert"
+      person_id: "38029"
+      covers: null
+      start: null
+      end: null
+    - character: "Victor Velasco"
+      performer: "Herbert Edelman"
+      person_id: "46585"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Banks"
+      performer: "Ruth Gregory"
+      person_id: "97190"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Director"
       name: "Mike Nichols"
       person_id: "79625"
     - department: "design"
@@ -109,13 +221,61 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Ellen Enterprises"
       person_id: "29921"
-  crew: []
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Harvey Medlinsky"
+      person_id: "44587"
+    - role: "Stage Manager"
+      name: "Joseph Keating"
+      person_id: "59720"
+    - role: "Production Stage Manager"
+      name: "Robert Merriman"
+      person_id: "94536"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Beverlee McKinsey"
+      person_id: "10912"
+      character: "Corie Bratter"
+    - role: "Replacement Performer"
+      name: "Ruth Matteson"
+      person_id: "97306"
+      character: "Mrs. Banks"
+    - role: "Replacement Performer"
+      name: "Jed Allan"
+      person_id: "54120"
+      character: "Paul Bratter"
+    - role: "Replacement Performer"
+      name: "Stephen Pearlman"
+      person_id: "101365"
+      character: "Telephone Man"
+    - role: "Replacement Performer"
+      name: "Judd Hirsch"
+      person_id: "60644"
+      character: "Telephone Man"
+    - role: "Replacement Performer"
+      name: "Joseph Keating"
+      person_id: "59720"
+      character: "Victor Velasco"
 box_office:
   source: null
   first_week: null
@@ -205,13 +365,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -246,7 +402,8 @@ Barefoot in the Park is a romantic comedy stage play by Neil Simon. The play pre
 | Field | Value |
 | --- | --- |
 | Opened | 1963-10-23 |
-| Previewed from | — |
+| Previewed from | 1963-10-21 |
+| Previews | 2 |
 | Closed | 1967-06-25 |
 | Performances | 1,530 |
 | Intermissions | 0 |
@@ -270,13 +427,41 @@ No pre-Broadway engagement recorded.
 | Paul Bratter | Gene Rupert |
 | Paul Bratter | Robert Redford |
 | Telephone Man | Herbert Edelman |
+| Unnamed role | Sylvia Sidney |
+| Unnamed role | Tony Roberts |
+| Unnamed role | Wood Romoff |
+| Unnamed role | Eileen Heckart |
+| Unnamed role | Ilka Chase |
+| Unnamed role | Joan McCall |
+| Unnamed role | Joan van Ark |
+| Unnamed role | Joel Crothers |
+| Unnamed role | Jules Munshin |
+| Unnamed role | Penny Fuller |
+| Unnamed role | Robert Reed |
+| Unnamed role | Charles Korvin |
 | Victor Velasco | Kurt Kasznar |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Corie Bratter | EJ Peaker | Understudy/Swing |
+| Mrs. Banks | Ruth Gregory | Understudy/Swing |
+| Paul Bratter | Gene Rupert | Understudy/Swing |
+| Victor Velasco | Herbert Edelman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Corie Bratter | Beverlee McKinsey | Replacement Performer |
+| Mrs. Banks | Ruth Matteson | Replacement Performer |
+| Paul Bratter | Jed Allan | Replacement Performer |
+| Telephone Man | Stephen Pearlman | Replacement Performer |
+| Telephone Man | Judd Hirsch | Replacement Performer |
+| Victor Velasco | Joseph Keating | Replacement Performer |
 
 ## Music
 
@@ -286,12 +471,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Nichols |
 | director | Mike Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Donald Brooks |
 | lighting designer | Jean Rosenthal |
 
@@ -299,6 +488,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Harry Nigro |
+| Producer | Arnold Saint Subber |
 | advertising | Ingram Ash |
 | general manager | C Edwin Knill |
 | press representative | Harry Nigro |
@@ -306,7 +500,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Harvey Medlinsky, Robert Merriman |
+| Stage Manager | Joseph Keating |
 
 ## Orchestra
 
@@ -316,6 +513,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Ellen Enterprises, Inc. |
+| Production Assistant | James Turner |
+| Production Assistant to Jean Rosenthal | Marian Kinsella |
+| Production Supervisor | Harvey Medlinsky |
+| Writer | Neil Simon |
 | assistant to mr. brooks | Bill Hargate |
 | assistant to oliver smith | Jack Brown |
 | playwright | Neil Simon |
@@ -351,15 +553,12 @@ Corie and Paul Bratter are a newlywed couple. For their first home, they live in
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

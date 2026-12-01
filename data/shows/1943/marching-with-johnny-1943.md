@@ -109,6 +109,7 @@ sources:
 | --- | --- |
 | Opened | 1943-11-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-12-25 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -131,6 +132,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

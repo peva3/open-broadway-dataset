@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-09-09"
   opening: "1996-09-19"
   closing: "1996-12-29"
 counts:
-  previews: null
+  previews: 12
   performances: 116
   intermissions: 0
 runtime_minutes: null
@@ -65,12 +65,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Edward Sergeant"
+      performer: "Michael C Hall"
+      person_id: "78514"
+      covers: null
+      start: null
+      end: null
+    - character: "Kyra Hollis"
+      performer: "Sarah Knowlton"
+      person_id: "98752"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Richard Eyre"
+      person_id: "92701"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Eyre"
+      person_id: "92701"
+    - department: "direction"
+      role: "The Royal National Theatre Director"
       name: "Richard Eyre"
       person_id: "92701"
     - department: "design"
@@ -85,6 +105,34 @@ people:
       role: "lighting designer"
       name: "Michael Lincoln"
       person_id: "78902"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "Sound Design"
+      name: "Freya Edwards"
+      person_id: "37150"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Maura Sheridan"
+      person_id: "77053"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -92,11 +140,38 @@ people:
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Joan Cullman"
+      person_id: "pbp-joancullman"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Capital Cities / ABC Inc."
+      person_id: "pbp-capitalcitiesabcinc"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
     - role: "assistant stage manager"
+      name: "Thom Widmann"
+      person_id: "104316"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Assistant Stage Manager"
       name: "Thom Widmann"
       person_id: "104316"
   orchestra: []
@@ -269,11 +344,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -312,7 +384,8 @@ Skylight is a play by British dramatist David Hare. The play premiered in the We
 | Field | Value |
 | --- | --- |
 | Opened | 1996-09-19 |
-| Previewed from | — |
+| Previewed from | 1996-09-09 |
+| Previews | 12 |
 | Closed | 1996-12-29 |
 | Performances | 116 |
 | Intermissions | 0 |
@@ -338,7 +411,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edward Sergeant | Michael C Hall | Understudy/Swing |
+| Kyra Hollis | Sarah Knowlton | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -348,12 +428,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Eyre |
+| The Royal National Theatre Director | Richard Eyre |
 | director | Richard Eyre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Maura Sheridan |
+| Associate Lighting Design | David Weiner |
+| Costume Design | John Gunter |
+| Lighting Design | Michael Lincoln, Paul Gallo |
+| Scenic Design | John Gunter |
+| Sound Design | Freya Edwards |
 | lighting designer | Michael Lincoln |
 | scenic designer | John Gunter |
 | sound designer | Freya Edwards |
@@ -362,6 +450,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Eric Muratalla |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Original Producer | National Theatre |
+| Press Representative | Adrian Bryan Brown, Bob Fennell |
+| Producer | Capital Cities / ABC Inc., Joan Cullman, Robert Fox, Roger Berlind, Scott Rudin, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Eric Muratalla |
 | general manager | Stuart Thompson Productions |
@@ -373,6 +468,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Thom Widmann |
+| Production Stage Manager | Susie Cordon |
 | assistant stage manager | Thom Widmann |
 | production stage manager | Susie Cordon |
 
@@ -384,6 +481,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Joan Marcus, John Haynes |
+| Technical Supervisor | Gene O'Donovan |
+| Writer | David Hare |
 | playwright | David Hare |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -428,14 +528,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

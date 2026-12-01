@@ -13,7 +13,7 @@ dates:
   opening: "2011-04-21"
   closing: "2011-08-21"
 counts:
-  previews: null
+  previews: 21
   performances: 141
   intermissions: 2
 runtime_minutes: null
@@ -170,7 +170,78 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Johnny \"Rooster\" Byron"
+      performer: "Mark Rylance"
+      person_id: "74783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jay Sullivan"
+      person_id: "53356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marky [Alternate]"
+      performer: "Aiden Eyrick"
+      person_id: "1441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marky [Alternate]"
+      performer: "Mark Page"
+      person_id: "74755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Riordan"
+      person_id: "52091"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Davey; Troy Whitworth"
+      performer: "Richard Short"
+      person_id: "93144"
+      covers: null
+      start: null
+      end: null
+    - character: "Dawn; Ms. Fawcett"
+      performer: "Frances Mercanti Anthony"
+      person_id: "34754"
+      covers: null
+      start: null
+      end: null
+    - character: "Ginger"
+      performer: "Harvey Robinson"
+      person_id: "44592"
+      covers: null
+      start: null
+      end: null
+    - character: "Lee; Mr. Parsons"
+      performer: "Jay Sullivan"
+      person_id: "53356"
+      covers: null
+      start: null
+      end: null
+    - character: "Pea; Phaedra; Tanya"
+      performer: "Libby Woodbridge"
+      person_id: "67154"
+      covers: null
+      start: null
+      end: null
+    - character: "The Professor; Wesley"
+      performer: "James Riordan"
+      person_id: "52091"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -178,8 +249,16 @@ people:
       role: "composer (original music)"
       name: "Stephen Warbeck"
       person_id: "101431"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Warbeck"
+      person_id: "101431"
     - department: "direction"
       role: "director"
+      name: "Ian Rickson"
+      person_id: "47954"
+    - department: "direction"
+      role: "Director"
       name: "Ian Rickson"
       person_id: "47954"
     - department: "design"
@@ -214,6 +293,46 @@ people:
       role: "associate lighting designer (uk)"
       name: "Steve Andrews"
       person_id: "101467"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ultz"
+      person_id: "106404"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mimi Jordan Sherin"
+      person_id: "80178"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ian Dickinson"
+      person_id: "47908"
+    - department: "design"
+      role: "Sound Design"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Ryan Trupp"
+      person_id: "pbp-ryantrupp"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Gordon Olson"
+      person_id: "41332"
   producers:
     - role: "producer (2009 original presenter)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -221,6 +340,63 @@ people:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
+    - role: "Original Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
+    - role: "Producer"
+      name: "M. Beverly Bartner"
+      person_id: "pbp-mbeverlybartner"
+    - role: "Producer"
+      name: "Alice Tulchin"
+      person_id: "pbp-alicetulchin"
+    - role: "Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Producer"
+      name: "Rupert Gavin"
+      person_id: "96874"
+    - role: "Producer"
+      name: "Incidental Colman Tod"
+      person_id: "48220"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "1001 Nights Productions"
+      person_id: "pbp-1001nightsproductions"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Carole L. Haber"
+      person_id: "pbp-carolelhaber"
+    - role: "Producer"
+      name: "Richard Willis"
+      person_id: "93266"
+    - role: "Producer"
+      name: "Jacki Barlia Florin"
+      person_id: "50779"
+    - role: "Producer"
+      name: "Adam Blanshay"
+      person_id: "pbp-adamblanshay"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -231,8 +407,18 @@ people:
     - role: "stage manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael Milligan"
+      person_id: "78989"
+      character: "Danny Whitworth; Frank Whitworth; Mr. Parsons"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-04-03"
@@ -428,7 +614,7 @@ awards:
     result: "nominated"
     recipient: "Ultz"
     recipient_type: "person"
-    person_id: null
+    person_id: "106404"
     productions:
       - "Jerusalem"
     production_ids:
@@ -456,10 +642,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -499,6 +683,7 @@ The play has achieved wide acclaim: it has been described as "the greatest Briti
 | --- | --- |
 | Opened | 2011-04-21 |
 | Previewed from | 2011-04-02 |
+| Previews | 21 |
 | Closed | 2011-08-21 |
 | Performances | 141 |
 | Intermissions | 2 |
@@ -519,10 +704,13 @@ No pre-Broadway engagement recorded.
 | Dawn | Geraldine Hughes |
 | Frank Whitworth | Jay Sullivan |
 | Ginger | Mackenzie Crook |
+| Johnny "Rooster" Byron | Mark Rylance |
 | Johnny 'Rooster' Byron | Mark Rylance |
 | Lee | John Gallagher Jr. |
 | Marky | Aiden Eyrick |
 | Marky | Mark Page |
+| Marky [Alternate] | Aiden Eyrick |
+| Marky [Alternate] | Mark Page |
 | Mr. Parsons | Harvey Robinson |
 | Ms. Fawcett | Frances Mercanti Anthony |
 | Ms. Fawcett | Sarah Moyle |
@@ -533,30 +721,55 @@ No pre-Broadway engagement recorded.
 | The Professor | Alan David |
 | The Professor | James Riordan |
 | Troy Whitworth | Barry Sloane |
+| Unnamed role | James Riordan |
+| Unnamed role | Jay Sullivan |
 | Wesley | Max Baker |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Davey; Troy Whitworth | Richard Short | Understudy/Swing |
+| Dawn; Ms. Fawcett | Frances Mercanti Anthony | Understudy/Swing |
+| Ginger | Harvey Robinson | Understudy/Swing |
+| Lee; Mr. Parsons | Jay Sullivan | Understudy/Swing |
+| Pea; Phaedra; Tanya | Libby Woodbridge | Understudy/Swing |
+| The Professor; Wesley | James Riordan | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Danny Whitworth; Frank Whitworth; Mr. Parsons | Michael Milligan | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Warbeck |
 | composer (original music) | Stephen Warbeck |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Ian Rickson |
 | director | Ian Rickson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Gordon Olson |
+| Associate Costume Designer | Katie Irish |
+| Associate Lighting Designer | D M Wood |
+| Associate Scenic Designer | Josh Zangen, Ryan Trupp |
+| Associate Sound Designer | Joanna Lynne Staub |
+| Costume Design | Ultz |
+| Lighting Design | Mimi Jordan Sherin |
+| Sound Design | Autograph, Ian Dickinson |
 | assistant lighting designer (us) | Gordon Olson |
 | associate costume designer | Katie Irish |
 | associate lighting designer (uk) | Steve Andrews |
@@ -570,6 +783,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Casting | Jim Carnahan |
+| Company Manager | Christopher D'Angelo |
+| Digital & Interactive Marketing | AKA |
+| General Manager | David Turner |
+| Original Producer | The Royal Court Theatre |
+| Press Representative | Aperture Public Relations, Chris Boneau, Christine Olver, Jim Byk |
+| Producer | 1001 Nights Productions, Adam Blanshay, Alice Tulchin, Broadway+Across+America, Carole L. Haber, Dede Harris, Incidental Colman Tod, Jacki Barlia Florin, Jon B Platt, M. Beverly Bartner, Richard Willis, Roger Berlind, Rupert Gavin, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Stuart Thompson, The Royal Court Theatre |
+| UK Casting | Amy Ball |
 | casting | Jim Carnahan C.S.A. |
 | casting (uk) | Amy Ball |
 | company manager | Christopher D'Angelo |
@@ -584,6 +806,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jill Cordle |
+| Stage Manager | Kenneth J McGee |
 | production manager | Aurora Productions |
 | production stage manager | Jill Cordle |
 | stage manager | Kenneth J McGee |
@@ -596,6 +820,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Actors appeared with the permission of | Actors' Equity Association |
+| General Management | Stuart Thompson Productions |
+| Photographer | Joan Marcus |
+| Playwright | Jez Butterworth |
+| Production Management | Aurora Productions |
+| Set Design | Ultz |
+| U.K. General Management | Sonia Friedman Productions |
+| Vocal Coach | Andrew Wade |
+| Voice and Dialect Coach | Charmian Hoare |
 | dialect coach | Charmian Hoare |
 | playwright | Jez Butterworth |
 | production photographer | Joan Marcus |
@@ -643,12 +876,9 @@ On St George's Day, morning of the local county fair in Wiltshire, Johnny "Roost
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

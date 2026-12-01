@@ -289,6 +289,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Alexas; Clown"
+      performer: "Oliver Cliff"
+      person_id: "85954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Soldier; Ventidius"
+      performer: "Bruce Gordon"
+      person_id: "13173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dercetas; Menas"
+      performer: "Martin Kingsley"
+      person_id: "75290"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -301,16 +322,31 @@ people:
       role: "composer (incidental music)"
       name: "Paul Nordoff"
       person_id: "87875"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Nordoff"
+      person_id: "87875"
     - department: "direction"
       role: "director (staging)"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "direction"
+      role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Leo Kerz"
       person_id: "66098"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo Kerz"
+      person_id: "66098"
   producers:
     - role: "producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+    - role: "Producer"
       name: "Katharine Cornell"
       person_id: "62156"
   crew:
@@ -323,8 +359,25 @@ people:
     - role: "stage manager"
       name: "Windsor Lewis"
       person_id: "111919"
+    - role: "General Stage Manager"
+      name: "James Neilson"
+      person_id: "51964"
+    - role: "Stage Manager"
+      name: "Windsor Lewis"
+      person_id: "111919"
+    - role: "Assistant Stage Manager"
+      name: "James Grudier"
+      person_id: "51586"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Carricart"
+      person_id: "93856"
+      character: "Diomedes"
+    - role: "Replacement Performer"
+      name: "Eli Wallach"
+      person_id: "29303"
+      character: "Messenger"
 box_office:
   source: null
   first_week: null
@@ -412,6 +465,7 @@ Many consider Shakespeare's Cleopatra, whom Enobarbus describes as having "infin
 | --- | --- |
 | Opened | 1947-11-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-03-13 |
 | Performances | 126 |
 | Intermissions | 0 |
@@ -429,11 +483,13 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Agrippa | David Orrick |
 | Alexas | Oliver Cliff |
+| Alexas; Clown | Oliver Cliff |
 | Antony | Godfrey Tearle |
 | Canidius | Dayton Lummis |
 | Charmian | Lenore Ulric |
 | Cleopatra | Katharine Cornell |
 | Demetrius | Theodore Marcuse |
+| Dercetas; Menas | Martin Kingsley |
 | Diomedes | Eli Wallach |
 | Dolabella | Robert Duke |
 | Enobarbus | Kent Smith |
@@ -456,6 +512,7 @@ No pre-Broadway engagement recorded.
 | Octavia | Betty Low |
 | Octavius Caesar | Ralph Clanton |
 | Old Soldier | Bruce Gordon |
+| Old Soldier; Ventidius | Bruce Gordon |
 | Philo Canidius | Alan Shayne |
 | Pompey | Joseph Holland |
 | Proculeius | Charlton Heston |
@@ -471,10 +528,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Diomedes | Robert Carricart | Replacement Performer |
+| Messenger | Eli Wallach | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Nordoff |
 | composer | Mark Bennett |
 | composer (incidental music) | Paul Nordoff |
 
@@ -482,18 +547,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Leo Kerz |
 | scenic designer | Leo Kerz |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Tisdale |
+| General Manager | Gertrude Macy |
+| Press Representative | Lorella Val Mery |
+| Producer | Katharine Cornell |
 | company manager | William G Tisdale |
 | general manager | Gertrude Macy |
 | press representative | Lorella Val Mery |
@@ -503,6 +574,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Grudier |
+| General Stage Manager | James Neilson |
+| Stage Manager | Windsor Lewis |
 | assistant stage manager | James Grudier |
 | general stage manager | James Neilson |
 | stage manager | Windsor Lewis |
@@ -515,6 +589,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Men\'s costumes | John Boyt |
+| Playwright | William Shakespeare |
+| Women's Costumes | Valentina |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

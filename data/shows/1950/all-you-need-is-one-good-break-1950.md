@@ -184,12 +184,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marlin Rothman"
+      performer: "John Berry"
+      person_id: "pbp-johnberry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Gertrude Corey"
+      person_id: "40199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sleepy Duke; The Boy"
+      performer: "Lee Krieger"
+      person_id: "65646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen; The Girl"
+      performer: "Marianne Loris"
+      person_id: "73283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Discusser; Headwaiter"
+      performer: "Anthony Mannino"
+      person_id: "6209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marty's Double; Second Discusser"
+      performer: "Gene Saks"
+      person_id: "38031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawyer; Willie the Hack"
+      performer: "John Sylvester"
+      person_id: "58632"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "J Edward Bromberg"
+      person_id: "49387"
+    - department: "direction"
+      role: "Staging"
+      name: "John Berry"
+      person_id: "pbp-johnberry"
+    - department: "direction"
+      role: "Staging"
       name: "J Edward Bromberg"
       person_id: "49387"
     - department: "design"
@@ -204,6 +261,18 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer (in association with)"
       name: "Jack Small"
@@ -211,8 +280,17 @@ people:
     - role: "producer"
       name: "Monte Proser"
       person_id: "81743"
+    - role: "Producer"
+      name: "Monte Proser"
+      person_id: "81743"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
   crew:
     - role: "production stage manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Production Stage Manager"
       name: "Bernard Gersten"
       person_id: "9601"
   orchestra: []
@@ -278,6 +356,7 @@ sources:
 | --- | --- |
 | Opened | 1950-02-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-02-11 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -301,15 +380,22 @@ No pre-Broadway engagement recorded.
 | Esther | Ronnie Paris |
 | Fanny Rothman | Ellie Pine |
 | First Discusser | Anthony Mannino |
+| First Discusser; Headwaiter | Anthony Mannino |
 | Gordon | J Edward Bromberg |
 | Harry | Salem Ludwig |
+| Helen; The Girl | Marianne Loris |
 | Hockfleish | Philip Carter |
+| Lawyer; Willie the Hack | John Sylvester |
 | Marlin Rothman | "i" John Berry |
+| Marlin Rothman | John Berry |
+| Marty's Double; Second Discusser | Gene Saks |
 | Meyer Rothman | Reuben Wendorff |
 | Mrs. Rothman | Anna Appel |
+| Nurse | Gertrude Corey |
 | Ruth | Louise Craig |
 | Sam | Phillip Pine |
 | Second Discusser | Gene Saks |
+| Sleepy Duke; The Boy | Lee Krieger |
 | Stella | Lucille Patton |
 | The Boy | Lee Krieger |
 | The Girl | Marianne Loris |
@@ -322,6 +408,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -330,12 +420,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | J Edward Bromberg, John Berry |
 | director (staging) | J Edward Bromberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Samuel Leve |
 | costume designer | Paul Du+Pont |
 | lighting designer | Peggy Clark |
 | scenic designer | Samuel Leve |
@@ -344,6 +438,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph Kipness, Monte Proser |
 | producer | Monte Proser |
 | producer (in association with) | Jack Small |
 
@@ -351,6 +446,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bernard Gersten |
 | production stage manager | Bernard Gersten |
 
 ## Orchestra
@@ -361,6 +457,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association with | Jack Small |
+| Writer | Arnold Manoff |
 | playwright | Arnold Manoff |
 
 ## Box Office

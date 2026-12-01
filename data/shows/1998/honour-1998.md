@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-04-02"
   opening: "1998-04-26"
   closing: "1998-06-14"
 counts:
-  previews: null
+  previews: 27
   performances: 57
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Claudia; Sophie"
+      performer: "Joan Buddenhagen"
+      person_id: "55845"
+      covers: null
+      start: null
+      end: null
+    - character: "Gus"
+      performer: "Doug Stender"
+      person_id: "25612"
+      covers: null
+      start: null
+      end: null
+    - character: "Honor"
+      performer: "Jennifer Sternberg"
+      person_id: "54608"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,6 +105,14 @@ people:
       role: "director"
       name: "Gerald Gutierrez"
       person_id: "39886"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Bob E Gasper"
+      person_id: "11978"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -107,6 +133,42 @@ people:
       role: "lighting designer"
       name: "Peter Kaczorowski"
       person_id: "89260"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jim van Bergen"
+      person_id: "55598"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Traci Klainer"
+      person_id: "106052"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -114,6 +176,18 @@ people:
     - role: "producer"
       name: "Marcus Viscidi"
       person_id: "72237"
+    - role: "Associate Producer"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Producer"
+      name: "Marcus Viscidi"
+      person_id: "72237"
+    - role: "Producer"
+      name: "Ron Kastner"
+      person_id: "95636"
+    - role: "Associate Producer"
+      name: "New York Stage and Film Company"
+      person_id: "pbp-newyorkstageandfilmcompany"
   crew:
     - role: "production stage manager"
       name: "Frank Hartenstein"
@@ -122,6 +196,15 @@ people:
       name: "Jack O'Connor"
       person_id: "50542"
     - role: "stage manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Production Manager"
+      name: "Jack O'Connor"
+      person_id: "50542"
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
   orchestra: []
@@ -240,11 +323,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -274,7 +354,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1998-04-26 |
-| Previewed from | — |
+| Previewed from | 1998-04-02 |
+| Previews | 27 |
 | Closed | 1998-06-14 |
 | Performances | 57 |
 | Intermissions | 0 |
@@ -302,7 +383,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Claudia; Sophie | Joan Buddenhagen | Understudy/Swing |
+| Gus | Doug Stender | Understudy/Swing |
+| Honor | Jennifer Sternberg | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -312,12 +401,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Bob E Gasper |
+| Director | Gerald Gutierrez |
 | director | Gerald Gutierrez |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Traci Klainer |
+| Assistant Scenic Designer | Antje Ellermann |
+| Associate Costume Designer | Ilona Somogyi |
+| Associate Sound Designer | Jim van Bergen |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Derek McLane |
+| Sound Design | Aural Fixation |
 | costume designer | Jane Greenwood |
 | lighting designer | Peter Kaczorowski |
 | make-up designer | Angelina Avallone |
@@ -328,6 +428,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | New York Stage and Film Company, Roy Gabay |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Nick Kaledin |
+| General Manager | Roy Gabay |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Representative | Barbara Carroll, Philip Rinaldi |
+| Producer | Marcus Viscidi, Ron Kastner |
 | advertising | Inc. Spotco |
 | casting | Amy Schecter |
 | company manager | Nick Kaledin |
@@ -340,6 +448,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Jack O'Connor |
+| Production Stage Manager | Frank Hartenstein |
+| Stage Manager | Karen Armstrong |
 | production manager | Jack O'Connor |
 | production stage manager | Frank Hartenstein |
 | stage manager | Karen Armstrong |
@@ -352,6 +463,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Commissioned and first performed in Melbourne, Australia | The Playbox Theater Centre |
+| Photographer | Joan Marcus |
+| Playwright | Joanna Murray Smith |
 | playwright | Joanna Murray Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -393,14 +507,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

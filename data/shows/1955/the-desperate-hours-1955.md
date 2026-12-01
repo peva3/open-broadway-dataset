@@ -128,12 +128,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dan Hillard"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Overton"
+      person_id: "35825"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Robert Montgomery"
+      person_id: "94562"
+    - department: "direction"
+      role: "Staging"
       name: "Robert Montgomery"
       person_id: "94562"
     - department: "design"
@@ -144,10 +162,28 @@ people:
       role: "costume designer"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Randolph"
+      person_id: "94704"
   producers:
     - role: "producer"
       name: "Joseph Hayes"
       person_id: "59661"
+    - role: "Producer"
+      name: "Joseph Hayes"
+      person_id: "59661"
+    - role: "Producer"
+      name: "Howard Erskine"
+      person_id: "47400"
   crew:
     - role: "production manager"
       name: "Clayre Ribner"
@@ -161,8 +197,24 @@ people:
     - role: "stage manager"
       name: "William Weaver"
       person_id: "111687"
+    - role: "Production Manager"
+      name: "Clayre Ribner"
+      person_id: "18920"
+    - role: "Production Stage Manager"
+      name: "Howard Whitfield"
+      person_id: "47567"
+    - role: "Stage Manager"
+      name: "William Weaver"
+      person_id: "111687"
+    - role: "Assistant Stage Manager"
+      name: "Joe Bishop"
+      person_id: "56238"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Gene Blakely"
+      person_id: "37902"
+      character: "Harry Carson"
 box_office:
   source: null
   first_week: null
@@ -279,6 +331,7 @@ The play was produced by the author and Howard Erskine, staged by Robert Montgom
 | --- | --- |
 | Opened | 1955-02-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-08-13 |
 | Performances | 212 |
 | Intermissions | 0 |
@@ -297,6 +350,7 @@ No pre-Broadway engagement recorded.
 | Chuck Wright | Fred Eisley |
 | Cindy Hillard | Patricia Peardon |
 | Dan Hillard | Karl Malden |
+| Dan Hillard | Karl Malden |
 | Eleanor Hillard | Nancy Coleman |
 | Glenn Griffin | Paul Newman |
 | Hank Griffin | George Grizzard |
@@ -308,12 +362,19 @@ No pre-Broadway engagement recorded.
 | Ralphie Hillard | Malcolm Brodrick |
 | Robish | George Matthews |
 | Tom Winston | Judson Pratt |
+| Unnamed role | Frank Overton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Harry Carson | Gene Blakely | Replacement Performer |
 
 ## Music
 
@@ -323,12 +384,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Montgomery |
 | director (staging) | Robert Montgomery |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Randolph |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Robert Randolph |
 | lighting designer | Howard Bay |
 
@@ -336,6 +401,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Fred Golden |
+| Company Manager | Joseph Cohne |
+| General Manager | Sam Handelsman |
+| Press Associate | David Powers |
+| Press Representative | Marian Byram, Phyllis Perlman |
+| Producer | Howard Erskine, Joseph Hayes |
 | advertising representative | Fred Golden |
 | general manager | SM Handelsman |
 | press associate | David Powers |
@@ -346,6 +417,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joe Bishop |
+| Production Manager | Clayre Ribner |
+| Production Stage Manager | Howard Whitfield |
+| Stage Manager | William Weaver |
 | assistant stage manager | Joe Bishop |
 | production manager | Clayre Ribner |
 | production stage manager | Howard Whitfield |
@@ -359,6 +434,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From The Novel Of The Same Name | Joseph Hayes |
+| Writer | Joseph Hayes |
 | assistant to mr. bay | Carl Kent |
 | playwright | Joseph Hayes |
 | theatre owner / operator | The Shubert Organization |

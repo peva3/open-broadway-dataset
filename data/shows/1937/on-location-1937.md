@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-09-27"
-  closing: null
+  closing: "1937-10-01"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1937-09-27"
-      end: null
+      end: "1937-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tomlin"
+      performer: "John Bennett"
+      person_id: "56889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mackenzie"
+      performer: "Ben Roberts"
+      person_id: "9279"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,10 +150,17 @@ people:
       role: "director"
       name: "Samuel Golding"
       person_id: "98344"
+    - department: "direction"
+      role: "Director"
+      name: "Samuel R Golding"
+      person_id: "98404"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "East Coast Studios Inc."
+      person_id: "pbp-eastcoaststudiosinc"
   crew: []
   orchestra: []
   replacements: []
@@ -176,7 +197,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +226,13 @@ sources:
 | --- | --- |
 | Opened | 1937-09-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-10-01 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -230,9 +251,11 @@ No pre-Broadway engagement recorded.
 | Fay Foster | Marjorie Norton |
 | Gene Cabot | Leslie Denison |
 | Mackenzie | Ben H Roberts |
+| Mackenzie | Ben Roberts |
 | Sheriff Bob McLeash | Scott Moore |
 | Stella Wallace | Mary Drayton |
 | Tomlin | John A Bennett |
+| Tomlin | John Bennett |
 | Will Curran | Lamar King |
 | Windy O'Rourke | Leonard Doyle |
 
@@ -242,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Samuel R Golding |
 | director | Samuel Golding |
 
 ## Design
@@ -260,6 +288,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | East Coast Studios Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -274,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Kent Wiley |
 | playwright | Kent Wiley |
 
 ## Box Office
@@ -294,7 +324,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

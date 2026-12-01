@@ -457,7 +457,75 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Frosch"
+      performer: "Louis M Simon"
+      person_id: "69179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Louis Sorin"
+      person_id: "69274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ralph Herbert"
+      person_id: "91080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifi"
+      performer: "Shelley Winters"
+      person_id: "99724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anne Dawson"
+      person_id: "pbp-annedawson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aide de Camp; Ensemble"
+      performer: "Edwin Fowler"
+      person_id: "28479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frances McCann"
+      person_id: "34747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Sonia Orlova"
+      person_id: "100533"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rosalinda Von Eisenstein"
+      performer: "Frances McCann"
+      person_id: "34747"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosalinda Von Eisenstein"
+      performer: "Jean Merrill"
+      person_id: "53670"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -469,12 +537,28 @@ people:
       role: "lyricist"
       name: "Paul Kerby"
       person_id: "87749"
+    - department: "music"
+      role: "Conductor"
+      name: "EW Korngold"
+      person_id: "26325"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul Kerby"
+      person_id: "87749"
     - department: "direction"
       role: "director"
       name: "Felix Brentano"
       person_id: "33602"
     - department: "direction"
       role: "choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Director"
+      name: "Felix Brentano"
+      person_id: "33602"
+    - department: "direction"
+      role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
     - department: "design"
@@ -489,6 +573,18 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ladislas Czettel"
+      person_id: "64494"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -496,6 +592,12 @@ people:
     - role: "producer"
       name: "Lodewick Vroom"
       person_id: "68275"
+    - role: "Producer"
+      name: "Lodewick Vroom"
+      person_id: "68275"
+    - role: "Original Producer"
+      name: "The New Opera Company"
+      person_id: "pbp-thenewoperacompany"
   crew:
     - role: "stage manager"
       name: "Larry Bolton"
@@ -503,8 +605,22 @@ people:
     - role: "associate stage manager"
       name: "Paul Feigay"
       person_id: "87600"
+    - role: "Stage Manager"
+      name: "Lawrence Bolton"
+      person_id: "65253"
+    - role: "Associate Stage Manager"
+      name: "Paul Feigay"
+      person_id: "87600"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mary Ellen Moylon"
+      person_id: "pbp-maryellenmoylon"
+      character: "Ballet Dancer"
+    - role: "Replacement Performer"
+      name: "John O'Neil"
+      person_id: "58261"
+      character: "Ensemble"
 box_office:
   source: null
   first_week: null
@@ -534,12 +650,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -566,6 +680,7 @@ sources:
 | --- | --- |
 | Opened | 1942-10-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-01-22 |
 | Performances | 611 |
 | Intermissions | 1 |
@@ -582,8 +697,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adele | Virginia MacWatters |
+| Aide de Camp; Ensemble | Edwin Fowler |
 | Alfredo Allevanto | Everett West |
 | Ballet Dancer | Simon Sadoff |
+| Ballet Dancer | Sonia Orlova |
 | Ballet Dancer | Sonya Orlova |
 | Ballet Dancer | Todd Bolender |
 | Ballet Dancer | Betty Lou Reed |
@@ -616,6 +733,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Edwin Fowler |
 | Ensemble | Alfred D Morgan |
 | Ensemble | Alfred Kunz |
+| Ensemble | Frances McCann |
 | Ensemble | George V Vincent |
 | Ensemble | Harold Gordon |
 | Ensemble | Jane Whyte |
@@ -632,8 +750,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Benjamin Siegel |
 | Ensemble | Robert Tower |
 | Ensemble | Bernard Tunisse |
+| Ensemble | Anne Dawson |
 | Falke | Gene Barry |
 | Fifi | Shelley Winter |
+| Fifi | Shelley Winters |
+| Frosch | Louis M Simon |
 | Frosch | Louis Simon |
 | Gabriel Von Eisenstein | Ernest McChesney |
 | Premier Dancer | Jose Limon |
@@ -642,17 +763,31 @@ No pre-Broadway engagement recorded.
 | Rosalinda Von Eisenstein | Dorothy Sarnoff |
 | Rosalinda Von Eisenstein | Frances McCann |
 | Rosalinda Von Eisenstein | Jean Merrill |
+| Unnamed role | Louis Sorin |
+| Unnamed role | Ralph Herbert |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Rosalinda Von Eisenstein | Frances McCann | Understudy/Swing |
+| Rosalinda Von Eisenstein | Jean Merrill | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ballet Dancer | Mary Ellen Moylon | Replacement Performer |
+| Ensemble | John O'Neil | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | EW Korngold |
+| Lyricist | Paul Kerby |
 | conductor | EW Korngold |
 | lyricist | Paul Kerby |
 
@@ -660,6 +795,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Director | Felix Brentano |
 | choreographer | George Balanchine |
 | director | Felix Brentano |
 
@@ -667,6 +804,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ladislas Czettel |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Ladislas Czettel |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -675,6 +815,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Alan Attwater |
+| Original Producer | The New Opera Company |
+| Press Representative | Karl N Bernstein, Thomas Barrows |
+| Producer | Lodewick Vroom |
 | company manager | Alan Attwater |
 | press representative | Karl Bernstein |
 | producer | Lodewick Vroom |
@@ -684,6 +828,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Stage Manager | Paul Feigay |
+| Stage Manager | Lawrence Bolton |
 | associate stage manager | Paul Feigay |
 | stage manager | Larry Bolton |
 
@@ -695,6 +841,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Book | Gottfried Reinhardt, John Meehan, Jr. |
+| Music | Johann Strauss Jr. |
+| Production Supervisor | Max Reinhardt |
+| Source Material | Max Reinhardt |
 | production supervisor | Max Reinhardt |
 | theatre owner / operator | Select Theatres Corporation |
 
@@ -717,7 +867,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -725,7 +874,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

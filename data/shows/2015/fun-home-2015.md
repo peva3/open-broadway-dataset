@@ -14,12 +14,12 @@ dates:
   closing: "2016-09-10"
 counts:
   previews: null
-  performances: 0
+  performances: 582
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2015-04-19"
       end: "2016-09-10"
@@ -142,7 +142,93 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bruce"
+      performer: "Michael Cerveris"
+      person_id: "78530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Judy Kuhn"
+      person_id: "60797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rebecca Luker"
+      person_id: "91881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Small Alison"
+      performer: "Sydney Lucas"
+      person_id: "102551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lauren Patten"
+      person_id: "65088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Zell Steele Morrow"
+      person_id: "112551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy; Mark; Pete; Bobby Jeremy"
+      performer: "Joel Perez"
+      person_id: "56599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christian"
+      performer: "Oscar Williams"
+      person_id: "86279"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bruce"
+      performer: "Jim Stanek"
+      person_id: "55562"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen; Alison"
+      performer: "Nicole Van Giesen"
+      person_id: "84798"
+      covers: null
+      start: null
+      end: null
+    - character: "Small Alison; John; Christian"
+      performer: "Gabriella Pizzolo"
+      person_id: "37455"
+      covers: null
+      start: null
+      end: null
+    - character: "Medium Alison; Joan"
+      performer: "Lauren Patten"
+      person_id: "65088"
+      covers: null
+      start: null
+      end: null
+    - character: "Roy; Mark; Pete; Bobby Jeremy"
+      performer: "Marrick Smith"
+      person_id: "74933"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -154,10 +240,34 @@ people:
       role: "bookwriter / lyricist"
       name: "Lisa Kron"
       person_id: "68009"
+    - department: "music"
+      role: "Music Director"
+      name: "Chris Fenwick"
+      person_id: "17703"
+    - department: "music"
+      role: "Orchestrations"
+      name: "John Clancy"
+      person_id: "57126"
     - department: "direction"
       role: "choreographer"
       name: "Danny Mefford"
       person_id: "21194"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Gold"
+      person_id: "98086"
+    - department: "direction"
+      role: "Choreography"
+      name: "Danny Mefford"
+      person_id: "21194"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Portia Krieger"
+      person_id: "pbp-portiakrieger"
+    - department: "direction"
+      role: "Artistic Director, Circle in the Square Theatre and Theatre School"
+      name: "Theodore Mann"
+      person_id: "104166"
     - department: "design"
       role: "lighting design"
       name: "Ben Stanton"
@@ -170,13 +280,171 @@ people:
       role: "sound design"
       name: "Kai Harada"
       person_id: "61692"
+    - department: "design"
+      role: "Scenic & Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Abby Hahn"
+      person_id: "pbp-abbyhahn"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "David Sexton"
+      person_id: "22266"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Stephanie Celustka"
+      person_id: "101123"
+    - department: "design"
+      role: "Associate Wig Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Rick Caroto"
+      person_id: "pbp-rickcaroto"
   producers:
     - role: "producer"
       name: "Delman Whitney"
       person_id: "22879"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Tom Casserly"
+      person_id: "105326"
+    - role: "Producer"
+      name: "Paula Marie Black"
+      person_id: "pbp-paulamarieblack"
+    - role: "Producer"
+      name: "Latitude Link"
+      person_id: "pbp-latitudelink"
+    - role: "Producer"
+      name: "Terry Schnuck/Jack Lane"
+      person_id: "pbp-terryschnuckjacklane"
+    - role: "Producer"
+      name: "The Forstalls"
+      person_id: "pbp-theforstalls"
+    - role: "Producer"
+      name: "Nathan Vernon"
+      person_id: "pbp-nathanvernon"
+    - role: "Producer"
+      name: "Mint Theatrical"
+      person_id: "pbp-minttheatrical"
+    - role: "Producer"
+      name: "Elizabeth Armstrong"
+      person_id: "pbp-elizabetharmstrong"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Delman Whitney"
+      person_id: "22879"
+    - role: "Producer"
+      name: "Kristin Caskey"
+      person_id: "64151"
+    - role: "Producer"
+      name: "Mike Isaacson"
+      person_id: "79602"
+    - role: "Original Producer"
+      name: "The Public Theater"
+      person_id: "103884"
+  crew:
+    - role: "Props and Set Dressing"
+      name: "Faye Armon-Troncoso"
+      person_id: "pbp-fayearmontroncoso"
+    - role: "Assistant Production Manager"
+      name: "Johnny Kruger"
+      person_id: "pbp-johnnykruger"
+    - role: "Production Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Stage Manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
+    - role: "Assistant Stage Manager"
+      name: "Kelly Stillwell"
+      person_id: "63109"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Chris Fenwick"
+      person_id: "17703"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Antoine Silverman"
+      person_id: "6293"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Chris Reza"
+      person_id: "pbp-chrisreza"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "John Hadfield"
+      person_id: "pbp-johnhadfield"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Doug Derryberry"
+      person_id: "pbp-dougderryberry"
+      chair: null
+    - instrument: "Cello"
+      performer: "Emily Brausa"
+      person_id: "pbp-emilybrausa"
+      chair: null
+    - instrument: "Basses"
+      performer: "George Farmer"
+      person_id: "38705"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Perry Sherman"
+      person_id: "pbp-perrysherman"
+      character: "Bobby Jeremy; Mark; Pete; Roy"
+    - role: "Replacement Performer"
+      name: "Cole Grey"
+      person_id: "pbp-colegrey"
+      character: "Christian"
+    - role: "Replacement Performer"
+      name: "Presley Ryan"
+      person_id: "90381"
+      character: "Christian; John; Small Alison"
+    - role: "Replacement Performer"
+      name: "Maya Grace Fischbein"
+      person_id: "pbp-mayagracefischbein"
+      character: "Christian; John; Small Alison"
+    - role: "Replacement Performer"
+      name: "Kally Duling"
+      person_id: "pbp-kallyduling"
+      character: "Joan; Medium Alison"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-03-29"
@@ -727,7 +995,7 @@ awards:
     result: "nominated"
     recipient: "John Clancy"
     recipient_type: "person"
-    person_id: null
+    person_id: "57126"
     productions:
       - "Fun Home"
     production_ids:
@@ -770,12 +1038,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -801,7 +1066,7 @@ sources:
 
 # Fun Home
 
-*Original musical · opened 19 April 2015 at the Circle in the Square (Broadway), New York*
+*Original musical · opened 19 April 2015 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -815,11 +1080,12 @@ The original Broadway production began previews at the Circle in the Square Thea
 | --- | --- |
 | Opened | 2015-04-19 |
 | Previewed from | 2015-03-27 |
+| Previews | unknown |
 | Closed | 2016-09-10 |
-| Performances | unknown |
+| Performances | 582 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -833,30 +1099,56 @@ No pre-Broadway engagement recorded.
 | Alison | Beth Malone |
 | Alison, Helen | Nicole Van Giesen |
 | Bruce | Jim Stanek |
+| Bruce | Michael Cerveris |
 | Bruce Bechdel | Michael Cerveris |
+| Christian | Oscar Williams |
 | Christian Bechdel | Oscar Williams |
 | Christian, John, Small Alison | Alessandra Baldacchino |
 | Christian, John, Small Alison | Gabriella Pizzolo |
 | Christian, John, Small Alison | Presley Ryan |
+| Helen | Judy Kuhn |
 | Helen Bechdel | Judy Kuhn |
 | Joan | Roberta Colindrez |
 | Joan, Medium Allison | Lauren Patten |
+| John | Zell Steele Morrow |
 | John Bechdel | Zell Steele Morrow |
 | Medium Alison | Emily Skeggs |
 | Pete | Joel Perez |
 | Roy, Mark, Pete, Bobby, Jeremy | Marrick Smith |
+| Roy; Mark; Pete; Bobby Jeremy | Joel Perez |
+| Small Alison | Sydney Lucas |
+| Unnamed role | Lauren Patten |
+| Unnamed role | Rebecca Luker |
 | Young Alison | Sydney Lucas |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bruce | Jim Stanek | Understudy/Swing |
+| Helen; Alison | Nicole Van Giesen | Understudy/Swing |
+| Medium Alison; Joan | Lauren Patten | Understudy/Swing |
+| Roy; Mark; Pete; Bobby Jeremy | Marrick Smith | Understudy/Swing |
+| Small Alison; John; Christian | Gabriella Pizzolo | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby Jeremy; Mark; Pete; Roy | Perry Sherman | Replacement Performer |
+| Christian | Cole Grey | Replacement Performer |
+| Christian; John; Small Alison | Presley Ryan | Replacement Performer |
+| Christian; John; Small Alison | Maya Grace Fischbein | Replacement Performer |
+| Joan; Medium Alison | Kally Duling | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Director | Chris Fenwick |
+| Orchestrations | John Clancy |
 | bookwriter / lyricist | Lisa Kron |
 | composer | Jeanine Tesori |
 
@@ -864,12 +1156,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Circle in the Square Theatre and Theatre School | Theodore Mann |
+| Associate Director | Portia Krieger |
+| Choreography | Danny Mefford |
+| Director | Sam Gold |
 | choreographer | Danny Mefford |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Abby Hahn |
+| Associate Hair Designer | Rick Caroto |
+| Associate Lighting Designer | David Sexton, Ken Elliott |
+| Associate Scenic Designer | Tim McMath |
+| Associate Sound Designer | Stephanie Celustka |
+| Associate Wig Designer | Giovanna Calabretta |
+| Hair & Wig Design | Paul Huntley |
+| Lighting Design | Ben Stanton |
+| Scenic & Costume Design | David Zinn |
+| Sound Design | Kai Harada |
 | lighting design | Ben Stanton |
 | set and costume designer | David Zinn |
 | sound design | Kai Harada |
@@ -878,21 +1184,58 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Mattea Cogliano-Benedict, Tyler Siems |
+| Broadway Casting | Jillian Cimini, Jim Carnahan |
+| Company Manager | Tracy Geltman |
+| General Manager, Circle in the Square | Susan Frankel |
+| General Press Representative | DKC/O&amp;M |
+| Original Casting | Heidi Griffiths, Jordan Thaler |
+| Original Producer | The Public Theater |
+| Press Representative | Alexandra Kirshner, Chelsea Nachman, Molly Barnett, Rick Miramontez |
+| Producer | Barbara Whitman, Carole Shorenstein Hays, Delman Whitney, Elizabeth Armstrong, Fox Theatricals, JAM Theatricals, Kristin Caskey, Latitude Link, Mike Isaacson, Mint Theatrical, Nathan Vernon, Paula Marie Black, Terry Schnuck/Jack Lane, The Forstalls, Tom Casserly |
 | general manager | 321 Theatrical Management |
 | producer | Delman Whitney |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Production Manager | Johnny Kruger |
+| Assistant Stage Manager | Kelly Stillwell, Lisa Buxbaum |
+| Production Stage Manager | Lisa Dawn Cave |
+| Props and Set Dressing | Faye Armon-Troncoso |
+| Stage Manager | Kevin Bertolacci |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Basses | George Farmer |
+| Cello | Emily Brausa |
+| Drums/Percussion | John Hadfield |
+| Guitars | Doug Derryberry |
+| Keyboards | Chris Fenwick |
+| Reeds | Chris Reza |
+| Violin/Viola | Antoine Silverman |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on the graphic novel by | Alison Bechdel |
+| Book | Lisa Kron |
+| Electronic Music Programming | Billy Jay Stein, Strange Cranium |
+| General Management | 321 Theatrical Management, Ken Silverman, Marcia Goldberg, Nancy Nagel Gibbs, Nina Essman |
+| Lyrics | Lisa Kron |
+| Music | Jeanine Tesori |
+| Music Coordinator | Antoine Silverman |
+| Music Copying | Anne Kaye, Doug Houston, Kaye Houston Music |
+| President of Circle in the Square Theatre and Theatre School | Paul Libin |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
+| Production Staff | Circle in the Square Theatre School |
+| Video Content | Lucy Mackinnon |
 | book and lyrics | Lisa Kron |
 | direction | Sam Gold |
 | music | Jeanine Tesori |
@@ -950,13 +1293,9 @@ Alison remembers a time when Bruce took her and her brothers on a trip to New Yo
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

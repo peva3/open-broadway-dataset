@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-12-11"
   opening: "1980-12-17"
   closing: "1983-10-16"
 counts:
-  previews: null
+  previews: 5
   performances: 1181
   intermissions: 1
 runtime_minutes: null
@@ -205,7 +205,271 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "John Horton"
+      person_id: "57750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Wood"
+      person_id: "82765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel Davis"
+      person_id: "20897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Birney"
+      person_id: "21549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Langella"
+      person_id: "35664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Dukes"
+      person_id: "21685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dennis Boutsikaris"
+      person_id: "23006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Hamill"
+      person_id: "74648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Thomas Waite"
+      person_id: "pbp-johnthomaswaite"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Pankow"
+      person_id: "58297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Firth"
+      person_id: "89143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Crook"
+      person_id: "pbp-petercrook"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constanze Weber"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michele Farr"
+      person_id: "79378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amy Irving"
+      person_id: "4378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Suzanne Lederer"
+      person_id: "102356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Caris Corfman"
+      person_id: "14210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Venticello\""
+      performer: "Gordon Gould"
+      person_id: "41282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roy K Stevens"
+      person_id: "96559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Connolly"
+      person_id: "78546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donald C. Moore"
+      person_id: "pbp-donaldcmoore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Venticello\""
+      performer: "Edward Zang"
+      person_id: "28406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Vienna; Katherina Cavalieri"
+      performer: "Caris Corfman"
+      person_id: "14210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Vienna; Guiseppe Bonno"
+      performer: "Russell Gold"
+      person_id: "pbp-russellgold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Vienna; Salieri's Cook"
+      performer: "Haskell Gordon"
+      person_id: "44613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Vienna; Salieri's Valet"
+      performer: "Victor Griffin"
+      person_id: "107166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Vienna; Priest"
+      performer: "Michael McCarty"
+      person_id: "78956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Vienna; Major Domo"
+      performer: "Philip Pleasants"
+      person_id: "89813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Vienna; Teresa Salieri"
+      performer: "Linda Robbins"
+      person_id: "67815"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Antonio Salieri"
+      performer: "Jeremiah Sullivan"
+      person_id: "54707"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Venticello\"; Wolfgang Amadeus Mozart"
+      performer: "Warren Manzi"
+      person_id: "109527"
+      covers: null
+      start: null
+      end: null
+    - character: "Constanze Weber"
+      performer: "Caris Corfman"
+      person_id: "14210"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Venticello\"; Joseph II"
+      performer: "Philip Pleasants"
+      person_id: "89813"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron van Swieten; Johann Kilian von Strack; Salieri's Valet"
+      performer: "Russell Gold"
+      person_id: "pbp-russellgold"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Orsini-Rosenberg; Salieri's Cook"
+      performer: "Michael McCarty"
+      person_id: "78956"
+      covers: null
+      start: null
+      end: null
+    - character: "Katherina Cavalieri; Teresa Salieri"
+      performer: "Michele Farr"
+      person_id: "79378"
+      covers: null
+      start: null
+      end: null
+    - character: "Major Domo; Valets"
+      performer: "Martin LaPlatney"
+      person_id: "75295"
+      covers: null
+      start: null
+      end: null
+    - character: "Wolfgang Amadeus Mozart (second understudy)"
+      performer: "Mark Nelson"
+      person_id: "74748"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -213,10 +477,22 @@ people:
       role: "music arranger"
       name: "Harrison Birtwistle"
       person_id: "43668"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harrison Birtwistle"
+      person_id: "43668"
     - department: "direction"
       role: "director"
       name: "Peter Hall"
       person_id: "89204"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Hall"
+      person_id: "89204"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Giles Block"
+      person_id: "40538"
     - department: "design"
       role: "associate lighting designer"
       name: "Beverly Emmons"
@@ -245,10 +521,54 @@ people:
       role: "associate scenic designer"
       name: "Ursula Belden"
       person_id: "106458"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ursula Belden"
+      person_id: "106458"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
   producers:
     - role: "producer"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
   crew:
     - role: "assistant stage manager"
       name: "Richard Jay Alexander"
@@ -259,8 +579,93 @@ people:
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
+      name: "Robert Charles"
+      person_id: "93870"
+    - role: "Assistant Stage Manager"
+      name: "Richard Jay Alexander"
+      person_id: "92855"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Allen Kennedy"
+      person_id: "pbp-allenkennedy"
+      character: "Citizen of Vienna; \"Venticello\"; Guiseppe Bonno; Valet"
+    - role: "Replacement Performer"
+      name: "Robert Langdon-Lloyd"
+      person_id: "pbp-robertlangdonlloyd"
+      character: "Citizen of Vienna; \"Venticello\"; Major Domo; Valet"
+    - role: "Replacement Performer"
+      name: "John Swindells"
+      person_id: "58629"
+      character: "Citizen of Vienna; Guiseppe Bonno; Baron van Swieten; Count Johann Kilian Von Strack; Salieri's Valet"
+    - role: "Replacement Performer"
+      name: "Jonathan Moore"
+      person_id: "59171"
+      character: "Citizen of Vienna; Guiseppe Bonno; Baron van Swieten; Count Johann Kilian Von Strack; Salieri's Valet"
+    - role: "Replacement Performer"
+      name: "Jean McNally"
+      person_id: "53667"
+      character: "Citizen of Vienna; Katherina Cavalieri; Constanze Weber"
+    - role: "Replacement Performer"
+      name: "Mary Dierson"
+      person_id: "75703"
+      character: "Citizen of Vienna; Katherina Cavalieri; Constanze Weber"
+    - role: "Replacement Performer"
+      name: "Kristin Rudrud"
+      person_id: "pbp-kristinrudrud"
+      character: "Citizen of Vienna; Katherina Cavalieri; Teresa Salieri"
+    - role: "Replacement Performer"
+      name: "Russell Leib"
+      person_id: "96971"
+      character: "Citizen of Vienna; Major Domo; \"Venticello\"; Guiseppe Bonno; Joseph II"
+    - role: "Replacement Performer"
+      name: "Patrick O'Connell"
+      person_id: "pbp-patrickoconnell"
+      character: "Citizen of Vienna; Major Domo; \"Venticello\"; Joseph II"
+    - role: "Replacement Performer"
+      name: "Time Winters"
+      person_id: "pbp-timewinters"
+      character: "Citizen of Vienna; Salieri's Valet"
+    - role: "Replacement Performer"
+      name: "Peter Kingsley"
+      person_id: "89271"
+      character: "Citizen of Vienna; Wolfgang Amadeus Mozart"
+    - role: "Replacement Performer"
+      name: "John Thomas Waite"
+      person_id: "pbp-johnthomaswaite"
+      character: "Citizen of Vienna; Wolfgang Amadeus Mozart"
+    - role: "Replacement Performer"
+      name: "Mark Torres"
+      person_id: "74825"
+      character: "Major Domo"
+    - role: "Replacement Performer"
+      name: "Arnie Burton"
+      person_id: "6687"
+      character: "Valet"
+    - role: "Replacement Performer"
+      name: "Benjamin Donenberg"
+      person_id: "pbp-benjamindonenberg"
+      character: "Valet"
+    - role: "Replacement Performer"
+      name: "Bill Roberts"
+      person_id: "pbp-billroberts"
+      character: "Valet"
+    - role: "Replacement Performer"
+      name: "Daniel Watkins"
+      person_id: "pbp-danielwatkins"
+      character: "Valet"
+    - role: "Replacement Performer"
+      name: "Laurence Overmire"
+      person_id: "pbp-laurenceovermire"
+      character: "Valet"
+    - role: "Replacement Performer"
+      name: "David Bryant"
+      person_id: "pbp-davidbryant"
+      character: "Valet; Wolfgang Amadeus Mozart"
 box_office:
   source: null
   first_week: null
@@ -395,11 +800,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -436,7 +838,8 @@ The play makes significant use of the music of Mozart, Salieri and other compose
 | Field | Value |
 | --- | --- |
 | Opened | 1980-12-17 |
-| Previewed from | — |
+| Previewed from | 1980-12-11 |
+| Previews | 5 |
 | Closed | 1983-10-16 |
 | Performances | 1,181 |
 | Intermissions | 1 |
@@ -454,6 +857,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Venticelli" | Edward Zang |
 | "Venticelli" | Gordon Gould |
+| "Venticello" | Edward Zang |
+| "Venticello" | Gordon Gould |
 | Antonio Salieri | Ian McKellen |
 | Antonio Salieri | Jeremiah Sullivan |
 | Baron van Swieten | Louis Turenne |
@@ -463,6 +868,14 @@ No pre-Broadway engagement recorded.
 | Citizen of Vienna | Michael McCarty |
 | Citizen of Vienna | Michele Farr |
 | Citizen of Vienna | Philip Pleasants |
+| Citizen of Vienna; Guiseppe Bonno | Russell Gold |
+| Citizen of Vienna; Katherina Cavalieri | Caris Corfman |
+| Citizen of Vienna; Major Domo | Philip Pleasants |
+| Citizen of Vienna; Priest | Michael McCarty |
+| Citizen of Vienna; Salieri's Cook | Haskell Gordon |
+| Citizen of Vienna; Salieri's Valet | Victor Griffin |
+| Citizen of Vienna; Teresa Salieri | Linda Robbins |
+| Constanze Weber | Jane Seymour |
 | Count Johann Kilian Von Strack | Paul Harding |
 | Count Orsini-Rosenberg | Patrick Hines |
 | Guiseppe Bonno | "i" Russell Gold |
@@ -470,6 +883,26 @@ No pre-Broadway engagement recorded.
 | Katherina Cavalieri | Caris Corfman |
 | Salieri's Valet | Victor Griffin |
 | Teresa Salieri | Linda Robbins |
+| Unnamed role | Suzanne Lederer |
+| Unnamed role | Caris Corfman |
+| Unnamed role | Daniel Davis |
+| Unnamed role | David Birney |
+| Unnamed role | David Dukes |
+| Unnamed role | Dennis Boutsikaris |
+| Unnamed role | Frank Langella |
+| Unnamed role | Amy Irving |
+| Unnamed role | John Horton |
+| Unnamed role | John Pankow |
+| Unnamed role | Mark Hamill |
+| Unnamed role | Maureen Moore |
+| Unnamed role | Michael Connolly |
+| Unnamed role | Michele Farr |
+| Unnamed role | John Wood |
+| Unnamed role | Peter Firth |
+| Unnamed role | Roy K Stevens |
+| Unnamed role | Donald C. Moore |
+| Unnamed role | John Thomas Waite |
+| Unnamed role | Peter Crook |
 | Valet | Mark Nelson |
 | Valet | Mark Torres |
 | Valet | Peter Kingsley |
@@ -482,24 +915,69 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Venticello"; Joseph II | Philip Pleasants | Understudy/Swing |
+| "Venticello"; Wolfgang Amadeus Mozart | Warren Manzi | Understudy/Swing |
+| Antonio Salieri | Jeremiah Sullivan | Understudy/Swing |
+| Baron van Swieten; Johann Kilian von Strack; Salieri's Valet | Russell Gold | Understudy/Swing |
+| Constanze Weber | Caris Corfman | Understudy/Swing |
+| Count Orsini-Rosenberg; Salieri's Cook | Michael McCarty | Understudy/Swing |
+| Katherina Cavalieri; Teresa Salieri | Michele Farr | Understudy/Swing |
+| Major Domo; Valets | Martin LaPlatney | Understudy/Swing |
+| Wolfgang Amadeus Mozart (second understudy) | Mark Nelson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Citizen of Vienna; "Venticello"; Guiseppe Bonno; Valet | Allen Kennedy | Replacement Performer |
+| Citizen of Vienna; "Venticello"; Major Domo; Valet | Robert Langdon-Lloyd | Replacement Performer |
+| Citizen of Vienna; Guiseppe Bonno; Baron van Swieten; Count Johann Kilian Von Strack; Salieri's Valet | John Swindells | Replacement Performer |
+| Citizen of Vienna; Guiseppe Bonno; Baron van Swieten; Count Johann Kilian Von Strack; Salieri's Valet | Jonathan Moore | Replacement Performer |
+| Citizen of Vienna; Katherina Cavalieri; Constanze Weber | Jean McNally | Replacement Performer |
+| Citizen of Vienna; Katherina Cavalieri; Constanze Weber | Mary Dierson | Replacement Performer |
+| Citizen of Vienna; Katherina Cavalieri; Teresa Salieri | Kristin Rudrud | Replacement Performer |
+| Citizen of Vienna; Major Domo; "Venticello"; Guiseppe Bonno; Joseph II | Russell Leib | Replacement Performer |
+| Citizen of Vienna; Major Domo; "Venticello"; Joseph II | Patrick O'Connell | Replacement Performer |
+| Citizen of Vienna; Salieri's Valet | Time Winters | Replacement Performer |
+| Citizen of Vienna; Wolfgang Amadeus Mozart | Peter Kingsley | Replacement Performer |
+| Citizen of Vienna; Wolfgang Amadeus Mozart | John Thomas Waite | Replacement Performer |
+| Major Domo | Mark Torres | Replacement Performer |
+| Valet | Arnie Burton | Replacement Performer |
+| Valet | Benjamin Donenberg | Replacement Performer |
+| Valet | Bill Roberts | Replacement Performer |
+| Valet | Daniel Watkins | Replacement Performer |
+| Valet | Laurence Overmire | Replacement Performer |
+| Valet; Wolfgang Amadeus Mozart | David Bryant | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Harrison Birtwistle |
 | music arranger | Harrison Birtwistle |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Giles Block |
+| Director | Peter Hall |
 | director | Peter Hall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | John David Ridge |
+| Associate Lighting Design | Beverly Emmons |
+| Associate Scenic Design | Ursula Belden |
+| Costume Design | John Bury |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | John Bury |
+| Scenic Design | John Bury |
+| Sound Design | Jack Mann |
 | associate costume designer | John David Ridge |
 | associate lighting designer | Beverly Emmons |
 | associate scenic designer | Ursula Belden |
@@ -512,6 +990,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Johnson Liff Associates |
+| Company Manager | Susan Gustafson |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Merle Debuskey |
+| Press Representative | William Schelble |
+| Producer | Elizabeth I McCann, Nelle Nugent, Roger Berlind, The Shubert Organization |
 | advertising | Ash  LeDonne |
 | casting | Johnson Liff Associates |
 | company manager | Susan Gustafson |
@@ -523,6 +1008,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Jay Alexander |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | Robert Charles |
 | assistant stage manager | Richard Jay Alexander |
 | production stage manager | Robert L Borod |
 | stage manager | Robert Charles |
@@ -535,6 +1023,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Movement Captain | Martin LaPlatney |
+| Music Arrangements | Harrison Birtwistle |
+| Production Coordinator | Brent Peek |
+| Production Photographer | Zoë Dominic |
+| Special Effects | Chic Silber |
+| Speech Consultant | Tim Monich |
+| World Premiere | National Theatre |
+| Writer | Peter Shaffer |
 | playwright | Peter Shaffer |
 | production coordinator | Brent Peek |
 | production photographer | Zoë Dominic |
@@ -576,14 +1072,12 @@ Salieri recounts how for the next thirty years, he was honored as the "greatest"
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

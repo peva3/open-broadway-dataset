@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Soldier"
+      performer: "Antonio Passy"
+      person_id: "6376"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,7 +213,14 @@ people:
       role: "director (staging)"
       name: "Maurice Schwartz"
       person_id: "77224"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Maurice Schwartz"
+      person_id: "77224"
+  producers:
+    - role: "Producer"
+      name: "Maurice Schwartz"
+      person_id: "77224"
   crew: []
   orchestra: []
   replacements: []
@@ -273,6 +287,7 @@ sources:
 | --- | --- |
 | Opened | 1932-01-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -303,6 +318,7 @@ No pre-Broadway engagement recorded.
 | Soldier | Henry Schafer |
 | Soldier | Jack Morgan |
 | Soldier | Joe Bodell |
+| Soldier | Antonio Passy |
 | Soldier | Lionel Rose |
 | Soldier | Louis Pannewell |
 | Soldier | Morton Ulman |
@@ -319,6 +335,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -327,6 +347,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Maurice Schwartz |
 | director (staging) | Maurice Schwartz |
 
 ## Design
@@ -335,7 +356,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Maurice Schwartz |
 
 ## Stage Crew
 
@@ -349,6 +372,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Barrett H. Clark |
+| Writer | Romain Rolland |
 | playwright | Romain Rolland |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-04-26"
-  closing: null
+  closing: "1927-05-07"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1927-04-26"
-      end: null
+      end: "1927-05-07"
       note: null
   pre_broadway:
     flagged: false
@@ -101,6 +101,12 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -136,7 +142,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -176,12 +181,13 @@ The eight dramatic sketches, each portraying marriage at a different stage of li
 | --- | --- |
 | Opened | 1927-04-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-07 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -207,6 +213,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,6 +233,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -237,6 +248,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Stayton |
 | playwright | Frank Stayton |
 
 ## Box Office
@@ -257,7 +269,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

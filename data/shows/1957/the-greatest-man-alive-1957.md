@@ -100,23 +100,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Photographer"
+      performer: "Stephen Gray"
+      person_id: "pbp-stephengray"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Elliott Nugent"
+      person_id: "30081"
     - department: "design"
       role: "lighting designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
     - role: "producer (in association with)"
       name: "Elliott Nugent"
       person_id: "30081"
+    - role: "Producer"
+      name: "Frederick Fox"
+      person_id: "36919"
   crew:
     - role: "production stage manager"
       name: "Sterling Mace"
       person_id: "101455"
     - role: "assistant stage manager"
+      name: "William Windom"
+      person_id: "111717"
+    - role: "Production Stage Manager"
+      name: "Sterling Mace"
+      person_id: "101455"
+    - role: "Assistant Stage Manager"
       name: "William Windom"
       person_id: "111717"
   orchestra: []
@@ -182,6 +214,7 @@ sources:
 | --- | --- |
 | Opened | 1957-05-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-05-11 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -204,6 +237,7 @@ No pre-Broadway engagement recorded.
 | Hospital Aide | William Windom |
 | Peggy Thomas | Kathleen Maguire |
 | Photographer | "i" Stephen Gray |
+| Photographer | Stephen Gray |
 | Policeman | Joseph Boland |
 | Steve Boyle | Biff McGuire |
 | Tom Hopkins | Russell Collins |
@@ -214,30 +248,44 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Elliott Nugent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frederick Fox |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | lighting designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Richard E French |
+| General Press Representative | George Ross |
+| Producer | Frederick Fox |
 | producer (in association with) | Elliott Nugent |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Windom |
+| Production Stage Manager | Sterling Mace |
 | assistant stage manager | William Windom |
 | production stage manager | Sterling Mace |
 
@@ -249,6 +297,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association With | John Gerstad |
+| Produced in Association with | Elliott Nugent |
+| Writer | Tony Webster |
 | playwright | Tony Webster |
 
 ## Box Office

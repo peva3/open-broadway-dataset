@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-04-02"
   opening: "1984-05-02"
   closing: "1985-10-13"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1984-05-02"
       end: "1985-10-13"
@@ -177,7 +177,248 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "George, an artist (Act I); George, an artist (Act II)"
+      performer: "Mandy Patinkin"
+      person_id: "71856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Westenberg"
+      person_id: "94987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cris Groenendaal"
+      person_id: "20037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mandy Patinkin"
+      person_id: "71856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harry Groener"
+      person_id: "44009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dot, his mistress (Act I); Marie, his grandmother (Act II)"
+      performer: "Bernadette Peters"
+      person_id: "9560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maryann Plunkett"
+      person_id: "76377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joanna Glushak"
+      person_id: "56083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betsy Joslyn"
+      person_id: "10395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bernadette Peters"
+      person_id: "9560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Greenberg, the museum director; Jules, another artist"
+      performer: "Charles Kimbrough"
+      person_id: "16566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Lady; Blair Daniels, an art critic"
+      performer: "Barbara Bryne"
+      person_id: "8158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naomi Eisen, a composer; Yvonne, his wife"
+      performer: "Dana Ivey"
+      person_id: "20792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celeste #2; Elaine"
+      performer: "Mary D'Arcy"
+      person_id: "75690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Boy Bathing in the River; Louise, the daughter of Jules and Yvonne"
+      performer: "Danielle Ferland"
+      person_id: "21117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Woman with baby carriage"
+      performer: "Sue Anne Gershenson"
+      person_id: "101904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man Lying on the Bank; Billy Webster, Harriet's friend; Louis, a baker"
+      performer: "Cris Groenendaal"
+      person_id: "20037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man with bicycle; Museum Assistant"
+      performer: "John Jellison"
+      person_id: "57838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee Randolph, the museum's publicist; Mr."
+      performer: "Kurt Knudson"
+      person_id: "64226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Lady's Nurse; Harriet Pawling, a patron of the arts; Mrs."
+      performer: "Judith Moore"
+      person_id: "60721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Man Sitting on the Bank; Betty, an artist; Frieda, a cook"
+      performer: "Nancy Opel"
+      person_id: "83558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Boatman; Charles Redmond, a visiting curator"
+      performer: "William Parry"
+      person_id: "111294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dennis, a technician; Franz, a coachman"
+      performer: "Brent Spiner"
+      person_id: "12766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waitress; Celeste #1"
+      performer: "Melanie Vaughan"
+      person_id: "78051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soldier; Alex, an artist"
+      performer: "Robert Westenberg"
+      person_id: "94987"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "George"
+      performer: "Jeff Keller"
+      person_id: "54188"
+      covers: null
+      start: null
+      end: null
+    - character: "Dot; Marie"
+      performer: "Betsy Joslyn"
+      person_id: "10395"
+      covers: null
+      start: null
+      end: null
+    - character: "Blair Daniels; Harriet Pawling; Mrs.; Naomi Eisen; Nurse; Old Lady; Yvonne"
+      performer: "Sara Woods"
+      person_id: "98674"
+      covers: null
+      start: null
+      end: null
+    - character: "Dennis; Franz"
+      performer: "David Bryant"
+      person_id: "pbp-davidbryant"
+      covers: null
+      start: null
+      end: null
+    - character: "A Waitress; Betty; Celeste #1; Celeste #2; Elaine; Frieda; Nurse; Young Man sitting on the bank"
+      performer: "Sue Anne Gershenson"
+      person_id: "101904"
+      covers: null
+      start: null
+      end: null
+    - character: "Alex; Billy Webster; Dennis; Franz; Lee Randolph; Louis; Man lying on the bank; Man with bicycle; Mr.; Soldier"
+      performer: "Ray Gill"
+      person_id: "91518"
+      covers: null
+      start: null
+      end: null
+    - character: "Celeste #1; Celeste #2; Dot; Elaine; Marie; Nurse"
+      performer: "Joanna Glushak"
+      person_id: "56083"
+      covers: null
+      start: null
+      end: null
+    - character: "Alex; Dennis; Franz; Soldier"
+      performer: "Cris Groenendaal"
+      person_id: "20037"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Webster; Boatman; Bob Greenberg; Charles Redmond; Jules; Louis; Man lying on the bank; Man with bicycle"
+      performer: "John Jellison"
+      person_id: "57838"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy bathing in the River; Louise"
+      performer: "Michele Rigan"
+      person_id: "79394"
+      covers: null
+      start: null
+      end: null
+    - character: "George, an artist (Act I); George, an artist (Act II)"
+      performer: "Robert Westenberg"
+      person_id: "94987"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -193,10 +434,26 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
     - department: "direction"
       role: "director"
       name: "James Lapine"
       person_id: "51785"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Randolyn Zinn"
+      person_id: "pbp-randolynzinn"
     - department: "design"
       role: "special effects designer"
       name: "Bran Ferren"
@@ -225,6 +482,46 @@ people:
       role: "scenic designer"
       name: "Tony Straiges"
       person_id: "105972"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles LoPresto"
+      person_id: "16654"
+    - department: "design"
+      role: "Hair Design"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Mr. Patinkin's Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Set and costume design adapted from the Seurat painting from"
+      name: "Art Institute of Chicago"
+      person_id: "pbp-artinstituteofchicago"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
@@ -232,6 +529,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "Playwrights Horizons"
       person_id: "90253"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
   crew:
     - role: "production stage manager"
       name: "Charles Blackwell"
@@ -239,6 +542,21 @@ people:
     - role: "stage manager"
       name: "Loretta Robertson"
       person_id: "68614"
+    - role: "Production Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Stage Manager"
+      name: "Fredric H Orner"
+      person_id: "37120"
+    - role: "Stage Manager"
+      name: "Loretta Robertson"
+      person_id: "68614"
+    - role: "Production Stage Manager"
+      name: "Fredric H Orner"
+      person_id: "37120"
+    - role: "Stage Manager"
+      name: "Steven Shaw"
+      person_id: "101708"
   orchestra:
     - instrument: "harp"
       performer: "Beth Robinson"
@@ -272,7 +590,91 @@ people:
       performer: "Ronald Sell"
       person_id: "95810"
       chair: null
-  replacements: []
+    - instrument: "Cello"
+      performer: "Eileen Folson"
+      person_id: "28750"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Ronald Sell"
+      person_id: "95810"
+      chair: null
+    - instrument: "Harp"
+      performer: "Beth Robinson"
+      person_id: "10338"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Adrienne Wilcox"
+      person_id: "pbp-adriennewilcox"
+      chair: null
+    - instrument: "Piano & Synthesizer"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
+    - instrument: "Viola"
+      performer: "Karl Bargen"
+      person_id: "61877"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cecelia Hobbs Gardner"
+      person_id: "15554"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Al Hunt"
+      person_id: "pbp-alhunt"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Robert Ayers"
+      person_id: "93710"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Jellison"
+      person_id: "57838"
+      character: "Alex; Soldier"
+    - role: "Replacement Performer"
+      name: "Jeff Keller"
+      person_id: "54188"
+      character: "Billy Webster; Louis; Alex; Bob Greenberg; Dennis; Franz; Jules; Soldier"
+    - role: "Replacement Performer"
+      name: "Sherri Lynn Leidy"
+      person_id: "pbp-sherrilynnleidy"
+      character: "Boy bathing in the River; Louise"
+    - role: "Replacement Performer"
+      name: "Mary D'Arcy"
+      person_id: "75690"
+      character: "Dot; Marie"
+    - role: "Replacement Performer"
+      name: "Melanie Vaughan"
+      person_id: "78051"
+      character: "Harriet Pawling; Mrs.; Nurse"
+    - role: "Replacement Performer"
+      name: "Frank Kopyc"
+      person_id: "35644"
+      character: "Lee Randolph, the museum's publicist; Mr."
+    - role: "Replacement Performer"
+      name: "T J Meyers"
+      person_id: "102806"
+      character: "Louis, a baker; Billy Webster; Boatman; Charles Redmond; Lee Randolph; Louis; Man with bicycle; Mr."
+    - role: "Replacement Performer"
+      name: "Nancy Opel"
+      person_id: "83558"
+      character: "Naomi Eisen; Yvonne"
+    - role: "Replacement Performer"
+      name: "David Bryant"
+      person_id: "pbp-davidbryant"
+      character: "Performer; George, an artist (Act I); George, an artist (Act II); Lee Randolph; Mr."
+    - role: "Replacement Performer"
+      name: "Sue Anne Gershenson"
+      person_id: "101904"
+      character: "Waitress"
+    - role: "Replacement Performer"
+      name: "Joanna Glushak"
+      person_id: "56083"
+      character: "Waitress"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -546,11 +948,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -576,7 +976,7 @@ sources:
 
 # Sunday in the Park with George
 
-*Original musical · opened 02 May 1984 at the Booth Theatre (Broadway), New York*
+*Original musical · opened 02 May 1984 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -588,12 +988,13 @@ The musical won the 1985 Pulitzer Prize for Drama, two Tony Awards for design (a
 | Field | Value |
 | --- | --- |
 | Opened | 1984-05-02 |
-| Previewed from | — |
+| Previewed from | 1984-04-02 |
+| Previews | unknown |
 | Closed | 1985-10-13 |
 | Performances | 604 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -604,25 +1005,50 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Boatman; Charles Redmond, a visiting curator | William Parry |
+| A Boy Bathing in the River; Louise, the daughter of Jules and Yvonne | Danielle Ferland |
+| A Man Lying on the Bank; Billy Webster, Harriet's friend; Louis, a baker | Cris Groenendaal |
+| A Soldier; Alex, an artist | Robert Westenberg |
+| A Waitress; Celeste #1 | Melanie Vaughan |
+| A Young Man Sitting on the Bank; Betty, an artist; Frieda, a cook | Nancy Opel |
+| An Old Lady's Nurse; Harriet Pawling, a patron of the arts; Mrs. | Judith Moore |
+| An Old Lady; Blair Daniels, an art critic | Barbara Bryne |
+| Bob Greenberg, the museum director; Jules, another artist | Charles Kimbrough |
 | Celeste #1 | Joanna Glushak |
 | Celeste #1 | Melanie Vaughan |
 | Celeste #2 | Mary D'Arcy |
+| Celeste #2; Elaine | Mary D'Arcy |
 | Charles Redmond | William Parry |
 | Dennis | Brent Spiner |
 | Dennis | Ray Gill |
+| Dennis, a technician; Franz, a coachman | Brent Spiner |
 | Dot | Bernadette Peters |
+| Dot, his mistress (Act I); Marie, his grandmother (Act II) | Bernadette Peters |
 | Frieda | Nancy Opel |
 | George (Act I) | Mandy Patinkin |
+| George, an artist (Act I); George, an artist (Act II) | Mandy Patinkin |
 | Harriet Pawling | Sara Woods |
 | Jules | Charles Kimbrough |
+| Lee Randolph, the museum's publicist; Mr. | Kurt Knudson |
 | Little Girl | Michele Rigan |
 | Louise | Danielle Ferland |
 | Man lying on the bank | Cris Groenendaal |
 | Man with bicycle | John Jellison |
+| Man with bicycle; Museum Assistant | John Jellison |
 | Mr. | Kurt Knudson |
 | Mrs. | Judith Moore |
+| Naomi Eisen, a composer; Yvonne, his wife | Dana Ivey |
 | Old Lady | Barbara Bryne |
+| Photographer; Woman with baby carriage | Sue Anne Gershenson |
 | Soldier | Robert Westenberg |
+| Unnamed role | Betsy Joslyn |
+| Unnamed role | Cris Groenendaal |
+| Unnamed role | Harry Groener |
+| Unnamed role | Joanna Glushak |
+| Unnamed role | Mandy Patinkin |
+| Unnamed role | Maryann Plunkett |
+| Unnamed role | Robert Westenberg |
+| Unnamed role | Bernadette Peters |
 | Woman with baby carriage | Sue Anne Gershenson |
 | Yvonne | Dana Ivey |
 
@@ -630,12 +1056,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Waitress; Betty; Celeste #1; Celeste #2; Elaine; Frieda; Nurse; Young Man sitting on the bank | Sue Anne Gershenson | Understudy/Swing |
+| Alex; Billy Webster; Dennis; Franz; Lee Randolph; Louis; Man lying on the bank; Man with bicycle; Mr.; Soldier | Ray Gill | Understudy/Swing |
+| Alex; Dennis; Franz; Soldier | Cris Groenendaal | Understudy/Swing |
+| Billy Webster; Boatman; Bob Greenberg; Charles Redmond; Jules; Louis; Man lying on the bank; Man with bicycle | John Jellison | Understudy/Swing |
+| Blair Daniels; Harriet Pawling; Mrs.; Naomi Eisen; Nurse; Old Lady; Yvonne | Sara Woods | Understudy/Swing |
+| Boy bathing in the River; Louise | Michele Rigan | Understudy/Swing |
+| Celeste #1; Celeste #2; Dot; Elaine; Marie; Nurse | Joanna Glushak | Understudy/Swing |
+| Dennis; Franz | David Bryant | Understudy/Swing |
+| Dot; Marie | Betsy Joslyn | Understudy/Swing |
+| George | Jeff Keller | Understudy/Swing |
+| George, an artist (Act I); George, an artist (Act II) | Robert Westenberg | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alex; Soldier | John Jellison | Replacement Performer |
+| Billy Webster; Louis; Alex; Bob Greenberg; Dennis; Franz; Jules; Soldier | Jeff Keller | Replacement Performer |
+| Boy bathing in the River; Louise | Sherri Lynn Leidy | Replacement Performer |
+| Dot; Marie | Mary D'Arcy | Replacement Performer |
+| Harriet Pawling; Mrs.; Nurse | Melanie Vaughan | Replacement Performer |
+| Lee Randolph, the museum's publicist; Mr. | Frank Kopyc | Replacement Performer |
+| Louis, a baker; Billy Webster; Boatman; Charles Redmond; Lee Randolph; Louis; Man with bicycle; Mr. | T J Meyers | Replacement Performer |
+| Naomi Eisen; Yvonne | Nancy Opel | Replacement Performer |
+| Performer; George, an artist (Act I); George, an artist (Act II); Lee Randolph; Mr. | David Bryant | Replacement Performer |
+| Waitress | Sue Anne Gershenson | Replacement Performer |
+| Waitress | Joanna Glushak | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Michael Starobin |
+| Musical Director | Paul Gemignani |
 | lyricist | Stephen Sondheim |
 | musical director | Paul Gemignani |
 | orchestrator | Michael Starobin |
@@ -644,12 +1100,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Lapine |
+| Movement Director | Randolyn Zinn |
 | director | James Lapine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Hould Ward, Patricia Zipprodt |
+| Hair Design | Richard Allen |
+| Hair and Wig Design | Charles LoPresto |
+| Lighting Design | Richard Nelson |
+| Make-Up Design | Richard Allen |
+| Mr. Patinkin's Hair Design | J Roy Helland |
+| Scenic Design | Tony Straiges |
+| Set and costume design adapted from the Seurat painting from | Art Institute of Chicago |
+| Sound Design | Thomas Morse |
 | costume designer | Patricia Zipprodt |
 | hair and wig designer | Charles LoPresto |
 | hair designer | Richard Allen |
@@ -662,6 +1129,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | John Lyons |
+| Company Manager | Richard Berg |
+| General Manager | Robert Kamlot |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Emanuel Azenberg, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | John S Lyons |
 | company manager | Richard Berg |
@@ -674,6 +1147,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles Blackwell, Fredric H Orner |
+| Stage Manager | Fredric H Orner, Loretta Robertson, Steven Shaw |
 | production stage manager | Charles Blackwell |
 | stage manager | Loretta Robertson |
 
@@ -681,6 +1156,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Eileen Folson |
+| French Horn | Ronald Sell |
+| Harp | Beth Robinson |
+| Percussion | Adrienne Wilcox, Robert Ayers |
+| Piano & Synthesizer | Paul Ford |
+| Viola | Karl Bargen |
+| Violin | Cecelia Hobbs Gardner |
+| Woodwinds | Al Hunt, Les Scott |
 | cello | Eileen Folson |
 | french horn | Ronald Sell |
 | harp | Beth Robinson |
@@ -694,6 +1177,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | James Lapine |
+| Concertmistress | Marilyn Reynolds |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Produced by Arrangement with | Playwrights Horizons |
+| Special Effects | Bran Ferren |
+| Speech Consultant | Kristin Linklater |
+| Suggested by the painting <i>A Sunday Afternoon on the Island of La Grande Jatte</i> and the life of | Georges Seurat |
+| Synthesizer | Ted Sperling |
+| Technical Supervisor | Theatrical Services, Inc. |
 | bookwriter | James Lapine |
 | concert mistress | Marilyn Reynolds |
 | source material (suggested by painting) | Georges Seurat |
@@ -756,12 +1249,9 @@ As the park empties for the evening, George returns. He misses Dot and laments t
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

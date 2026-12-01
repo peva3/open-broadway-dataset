@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-03-09"
-  closing: null
+  closing: "1938-03-31"
 counts:
   previews: null
   performances: 5
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1938-03-09"
-      end: null
+      end: "1938-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -226,12 +226,38 @@ people:
       start: null
       end: null
       note: null
+    - character: "Monk; Shuvalov"
+      performer: "William David"
+      person_id: "110474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bauer; Major Domo"
+      performer: "George Lambert"
+      person_id: "39002"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Ilya Motyleff"
+      person_id: "48167"
     - department: "design"
       role: "costume designer"
+      name: "Robert Van Rosen"
+      person_id: "94923"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Van Rosen"
+      person_id: "94923"
+    - department: "design"
+      role: "Costume Design"
       name: "Robert Van Rosen"
       person_id: "94923"
   producers:
@@ -241,6 +267,9 @@ people:
     - role: "producer (in association with)"
       name: "Ilya Motyleff"
       person_id: "48167"
+    - role: "Producer"
+      name: "Frederick W Ayer"
+      person_id: "37083"
   crew: []
   orchestra: []
   replacements: []
@@ -277,7 +306,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -299,7 +327,7 @@ sources:
 
 # Empress of Destiny
 
-*Unknown · opened 09 March 1938 at the St. James Theatre (Broadway), New York*
+*Unknown · opened 09 March 1938 at the St. James Theatre, New York*
 
 ## Run
 
@@ -307,12 +335,13 @@ sources:
 | --- | --- |
 | Opened | 1938-03-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-03-31 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -324,6 +353,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alexis | Leo McCabe |
 | Bauer | George Lambert |
+| Bauer; Major Domo | George Lambert |
 | Bestushev | A J Herbert |
 | Catherine | Elissa Landi |
 | Dashkov | Enid Cooper |
@@ -333,6 +363,7 @@ No pre-Broadway engagement recorded.
 | Mlle. Shafirov | Harda Normann |
 | Mlle. Vorontzov | Jacqueline DeWit |
 | Mme. Tchoglokov | Helen Raymond |
+| Monk; Shuvalov | William David |
 | Narychkin | Lionel Ince |
 | Orlov | Stiano Braggiotti |
 | Panin | C Norman Hammond |
@@ -357,24 +388,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Ilya Motyleff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Van Rosen |
+| Scenic Design | Robert Van Rosen |
 | costume designer | Robert Van Rosen |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Frederick W Ayer |
 | producer | Frederick W Ayer |
 | producer (in association with) | Ilya Motyleff |
 
@@ -390,6 +430,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Ilya Motyleff |
+| Writer | Jessica Lee, Joseph Lee Walsh |
 | playwright | Joseph Lee Walsh |
 
 ## Box Office
@@ -410,7 +452,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

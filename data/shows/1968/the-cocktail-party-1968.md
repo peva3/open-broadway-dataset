@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1968-10-07"
       end: "1969-04-26"
@@ -93,6 +93,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Julia (Mrs. Shuttlethwaite)"
+      performer: "Nancy Walker"
+      person_id: "83611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Unidentified Guest (later, Sir Henry Harcourt-Reilly)"
+      performer: "Sydney Walker"
+      person_id: "102585"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -105,6 +119,14 @@ people:
       role: "director"
       name: "Philip Minor"
       person_id: "89797"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Minor"
+      person_id: "89797"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
     - department: "design"
       role: "lighting designer"
       name: "James Tilton"
@@ -113,12 +135,26 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
   producers:
     - role: "producer"
       name: "APA Phoenix Repertory Company"
       person_id: "450"
+    - role: "Producer"
+      name: "APA Phoenix Repertory Company"
+      person_id: "450"
   crew:
     - role: "stage manager"
+      name: "George Darveris"
+      person_id: "38575"
+    - role: "Stage Manager"
       name: "George Darveris"
       person_id: "38575"
   orchestra: []
@@ -179,7 +215,7 @@ sources:
 
 # The Cocktail Party
 
-*Revival play · opened 07 October 1968 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 07 October 1968 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -193,11 +229,12 @@ The play starts out seeming to be a light satire of the traditional British draw
 | --- | --- |
 | Opened | 1968-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1969-04-26 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -212,9 +249,11 @@ No pre-Broadway engagement recorded.
 | A Nurse - Secretary | Etain O'Malley |
 | Alexander MacColgie Gibbs | Keene Curtis |
 | An Unidentified Guest | Sydney Walker |
+| An Unidentified Guest (later, Sir Henry Harcourt-Reilly) | Sydney Walker |
 | Celia Coplestone | Patricia Conolly |
 | Edward Chamberlayne | Brian Bedford |
 | Julia | Nancy Walker |
+| Julia (Mrs. Shuttlethwaite) | Nancy Walker |
 | Lavinia Chamberlayne | Frances Sternhagen |
 | Peter Quilpe | Ralph Williams |
 
@@ -224,6 +263,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -232,6 +275,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jack O'Brien |
+| Director | Philip Minor |
 | assistant director | Jack O'Brien |
 | director | Philip Minor |
 
@@ -239,6 +284,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | James Tilton |
 | costume designer | Nancy Potts |
 | lighting designer | James Tilton |
 
@@ -246,12 +293,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | APA Phoenix Repertory Company |
 | producer | APA Phoenix Repertory Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | George Darveris |
 | stage manager | George Darveris |
 
 ## Orchestra
@@ -262,6 +311,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | TS Eliot |
 | playwright | TS Eliot |
 
 ## Box Office

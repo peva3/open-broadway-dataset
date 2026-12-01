@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-01-21"
-  closing: null
+  closing: "1929-01-31"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1929-01-21"
-      end: null
+      end: "1929-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Salesman"
+      performer: "Orville O Harris"
+      person_id: "86185"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,10 +136,21 @@ people:
       role: "director"
       name: "John Hayden"
       person_id: "57677"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lewis Beach"
+      person_id: "66994"
+    - department: "direction"
+      role: "Director"
+      name: "John Hayden"
+      person_id: "57677"
   producers:
     - role: "producer"
       name: "Inc. Laurence Rivers"
       person_id: "65139"
+    - role: "Producer"
+      name: "Laurence Rivers, Inc."
+      person_id: "pbp-laurenceriversinc"
   crew: []
   orchestra: []
   replacements: []
@@ -169,7 +187,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -199,12 +216,13 @@ sources:
 | --- | --- |
 | Opened | 1929-01-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-31 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -215,6 +233,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Salesman | Orville Harris |
+| A Salesman | Orville O Harris |
 | Andrew Aiken | Walter Connolly |
 | Bart Pickman | John C King |
 | Ernestine Aiken | Effie Shannon |
@@ -234,6 +253,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,6 +265,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Lewis Beach |
+| Director | John Hayden |
 | director | John Hayden |
 
 ## Design
@@ -252,6 +277,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Laurence Rivers, Inc. |
 | producer | Inc. Laurence Rivers |
 
 ## Stage Crew
@@ -266,6 +292,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lewis Beach |
 | playwright | Lewis Beach |
 
 ## Box Office
@@ -286,7 +313,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

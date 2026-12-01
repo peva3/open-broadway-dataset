@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1934-04-09"
       end: "1934-05-12"
@@ -311,6 +311,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Major General Stanley"
+      performer: "John Cherry"
+      person_id: "57115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Clarke"
+      person_id: "35304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charlotte LaRose"
+      person_id: "17334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard"
+      performer: "Herbert Waterous"
+      person_id: "82734"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -319,12 +347,27 @@ people:
       role: "musical director"
       name: "J Albert Hurley"
       person_id: "49240"
+    - department: "music"
+      role: "Musical Director"
+      name: "J Albert Hurley"
+      person_id: "49240"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Daly"
+      person_id: "65593"
     - department: "design"
       role: "scenic designer"
       name: "Franklyn Ambrose"
       person_id: "36210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Franklyn Ambrose"
+      person_id: "36210"
   producers:
     - role: "producer"
+      name: "SM Chartock"
+      person_id: "97708"
+    - role: "Producer"
       name: "SM Chartock"
       person_id: "97708"
   crew: []
@@ -387,7 +430,7 @@ sources:
 
 # The Pirates of Penzance
 
-*Revival musical · opened 09 April 1934 at the Majestic Theatre (Broadway), New York*
+*Revival musical · opened 09 April 1934 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -401,11 +444,12 @@ The Pirates of Penzance was the fifth Gilbert and …
 | --- | --- |
 | Opened | 1934-04-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-05-12 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -425,6 +469,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Caroline Cantlin |
 | Ensemble | Celia Schiffrin |
 | Ensemble | Charlotte La Rose |
+| Ensemble | Charlotte LaRose |
 | Ensemble | Doris Reed |
 | Ensemble | Doris Snyder |
 | Ensemble | Elinor Gilmore |
@@ -432,6 +477,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Elizabeth Kerr |
 | Ensemble | Francis Clarke |
 | Ensemble | Frank Benedict |
+| Ensemble | Frank Clarke |
 | Ensemble | Frank Murray |
 | Ensemble | Allan Ware |
 | Ensemble | Geraldine Olive |
@@ -452,7 +498,9 @@ No pre-Broadway engagement recorded.
 | Isabel | Olga Schumacher |
 | Kate | Frances Baviello |
 | Mabel | Vivian Hart |
+| Major General Stanley | John Cherry |
 | Major-General Stanley | John Cherry |
+| Richard | Herbert Waterous |
 | Richard | Herbert Waterous |
 | Ruth | Vera Ross |
 | Samuel | Allen Waterous |
@@ -463,26 +511,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | J Albert Hurley |
 | musical director | J Albert Hurley |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Lee Daly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Franklyn Ambrose |
 | scenic designer | Franklyn Ambrose |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | SM Chartock |
 | producer | SM Chartock |
 
 ## Stage Crew
@@ -497,6 +554,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 

@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-07-29"
-  closing: null
+  closing: "1935-08-28"
 counts:
   previews: null
   performances: 12
@@ -23,7 +23,7 @@ venues:
     - name: "Adelphi Theatre"
       city: "New York"
       start: "1935-07-29"
-      end: null
+      end: "1935-08-28"
       note: null
   pre_broadway:
     flagged: false
@@ -374,6 +374,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Headsman; Ensemble"
+      performer: "John Cosby"
+      person_id: "57172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Citizen; Ensemble"
+      performer: "Alfred Drake"
+      person_id: "2918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Yeoman; Ensemble"
+      performer: "George Ebert"
+      person_id: "38662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate; Ensemble"
+      performer: "Eleanor Gilmore"
+      person_id: "29053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard Meryll; Ensemble"
+      performer: "George Rogers"
+      person_id: "39323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Yeoman; Ensemble"
+      performer: "William Venturo"
+      person_id: "111640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Meryll"
+      performer: "Herbert Waterous"
+      person_id: "82734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Yeoman; Ensemble"
+      performer: "Solon West"
+      person_id: "100503"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -382,10 +438,20 @@ people:
       role: "scenic designer"
       name: "Eugene B Dunkel"
       person_id: "32307"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
   producers:
     - role: "producer"
       name: "Lodewick Vroom"
       person_id: "68275"
+    - role: "Producer"
+      name: "Lodewick Vroom"
+      person_id: "68275"
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -422,7 +488,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -452,12 +517,13 @@ sources:
 | --- | --- |
 | Opened | 1935-07-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-08-28 |
 | Performances | 12 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Adelphi Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -507,14 +573,22 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Manners |
 | Ensemble | Adele Drury |
 | Ensemble | Serg Ury |
+| First Citizen; Ensemble | Alfred Drake |
+| First Yeoman; Ensemble | George Ebert |
 | Jack Point | Frank Moulan |
 | Kate | Nina Dean |
+| Kate; Ensemble | Eleanor Gilmore |
 | Leonard Meryll | George Rogers |
+| Leonard Meryll; Ensemble | George Rogers |
 | Phoebe Meryll | Vivian Hart |
 | Second Yeoman | Solon West |
 | Second Yeoman | William Venturo |
+| Second Yeoman; Ensemble | Solon West |
+| Second Yeoman; Ensemble | William Venturo |
+| Sergeant Meryll | Herbert Waterous |
 | Sergeant Meryll | Herbert Waterous |
 | Sir Richard Cholmondeley | Bertram Peacock |
+| The Headsman; Ensemble | John Cosby |
 | Wilfred Shadbolt | William Danforth |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -522,6 +596,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -535,12 +613,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Eugene B Dunkel |
 | scenic designer | Eugene B Dunkel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lodewick Vroom, The Civic Light Opera Company |
 | producer | Lodewick Vroom |
 
 ## Stage Crew
@@ -555,6 +635,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -576,7 +658,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1935-04-01"
       end: null
@@ -94,12 +94,26 @@ people:
       role: "director (staging)"
       name: "Edward Clarke Lilley"
       person_id: "27770"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Producer"
+      name: "George Bushar"
+      person_id: "38447"
+    - role: "Producer"
       name: "John Tuerk"
       person_id: "58702"
   crew: []
@@ -163,7 +177,7 @@ sources:
 
 # The Dominant Sex
 
-*Original play · opened 01 April 1935 at the Cort Theatre (Broadway), New York*
+*Original play · opened 01 April 1935 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -175,11 +189,12 @@ The Dominant Sex is a 1937 British comedy film directed by Herbert Brenon and st
 | --- | --- |
 | Opened | 1935-04-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -205,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,18 +232,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Clarke Lilley |
 | director (staging) | Edward Clarke Lilley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George Bushar, John Tuerk |
 | producer | John Tuerk |
 
 ## Stage Crew
@@ -239,6 +261,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Michael Egan |
 | playwright | Michael Egan |
 
 ## Box Office

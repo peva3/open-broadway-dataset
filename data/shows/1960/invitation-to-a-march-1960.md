@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1960-10-28"
   opening: "1960-10-29"
   closing: "1961-02-04"
 counts:
-  previews: null
+  previews: 1
   performances: 113
   intermissions: 0
 runtime_minutes: null
@@ -121,7 +121,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Aaron Jablonski"
+      performer: "James MacArthur"
+      person_id: "pbp-jamesmacarthur"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tucker Grogan"
+      performer: "Kendall Clark"
+      person_id: "63257"
+      covers: null
+      start: null
+      end: null
+    - character: "Cary Brown"
+      performer: "Arthur Garrison"
+      person_id: "7011"
+      covers: null
+      start: null
+      end: null
+    - character: "Deedee Grogan"
+      performer: "Barbara Hayes"
+      person_id: "8248"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Jablonski; Schuyler Grogan"
+      performer: "John Karlen"
+      person_id: "57860"
+      covers: null
+      start: null
+      end: null
+    - character: "Camilla Jablonski; Lily Brown"
+      performer: "Louise Latham"
+      person_id: "69518"
+      covers: null
+      start: null
+      end: null
+    - character: "Norma Brown"
+      performer: "Phyllis Wynn"
+      person_id: "90124"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -129,8 +172,16 @@ people:
       role: "composer (incidental music)"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Stephen Sondheim"
+      person_id: "101404"
     - department: "direction"
       role: "director"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Laurents"
       person_id: "7134"
     - department: "design"
@@ -149,15 +200,40 @@ people:
       role: "scenic designer"
       name: "William Pitkin"
       person_id: "111320"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
     - role: "stage manager"
+      name: "Michael Gleason"
+      person_id: "78701"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
       name: "Michael Gleason"
       person_id: "78701"
   orchestra: []
@@ -206,12 +282,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -239,7 +312,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1960-10-29 |
-| Previewed from | — |
+| Previewed from | 1960-10-28 |
+| Previews | 1 |
 | Closed | 1961-02-04 |
 | Performances | 113 |
 | Intermissions | 0 |
@@ -256,6 +330,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aaron Jablonski | John Karlen |
+| Aaron Jablonski | James MacArthur |
 | Camilla Jablonski | Celeste Holm |
 | Camilla Jablonski | Louise Latham |
 | Cary Brown | Jeffrey Rowland |
@@ -273,24 +348,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aaron Jablonski; Schuyler Grogan | John Karlen | Understudy/Swing |
+| Camilla Jablonski; Lily Brown | Louise Latham | Understudy/Swing |
+| Cary Brown | Arthur Garrison | Understudy/Swing |
+| Deedee Grogan | Barbara Hayes | Understudy/Swing |
+| Norma Brown | Phyllis Wynn | Understudy/Swing |
+| Tucker Grogan | Kendall Clark | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stephen Sondheim |
 | composer (incidental music) | Stephen Sondheim |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Laurents |
 | director | Arthur Laurents |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Florence Klotz |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Paul Morrison |
+| Scenic Design | William Pitkin |
 | assistant costume designer | Florence Klotz |
 | costume designer | Lucinda Ballard |
 | lighting designer | Paul Morrison |
@@ -300,6 +392,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Milton Baron |
+| General Manager | Herman Bernstein |
+| Press Representative | Reginald Denenholz, Walter Alford |
+| Producer | The Theatre Guild |
 | company manager | Milton Baron |
 | general manager | Herman Bernstein |
 | press representative | Reginald Denenholz |
@@ -309,6 +405,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Michael Gleason |
 | production stage manager | James Gelb |
 | stage manager | Michael Gleason |
 
@@ -320,6 +418,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Laurents |
 | assistant to william pitkin | Jack Brown |
 | playwright | Arthur Laurents |
 
@@ -347,15 +446,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

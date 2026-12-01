@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-09-06"
-  closing: null
+  closing: "1933-09-30"
 counts:
   previews: null
   performances: 5
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1933-09-06"
-      end: null
+      end: "1933-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Emily Burke"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,8 +136,15 @@ people:
       role: "director (staging)"
       name: "Ashley Miller"
       person_id: "7485"
+    - department: "direction"
+      role: "Staging"
+      name: "Ashley Miller"
+      person_id: "7485"
   producers:
     - role: "producer"
+      name: "Drama Craftsmen"
+      person_id: "25803"
+    - role: "Producer"
       name: "Drama Craftsmen"
       person_id: "25803"
   crew: []
@@ -169,7 +183,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -191,7 +204,7 @@ sources:
 
 # The Sellout
 
-*Original play · opened 06 September 1933 at the Cort Theatre (Broadway), New York*
+*Original play · opened 06 September 1933 at the Cort Theatre, New York*
 
 ## Run
 
@@ -199,12 +212,13 @@ sources:
 | --- | --- |
 | Opened | 1933-09-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-09-30 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -219,6 +233,7 @@ No pre-Broadway engagement recorded.
 | Big Mike Angelino | Robert H Gordon |
 | Charles Maguire | Frank Dae |
 | Elaine Rivers | Ruth Thomas |
+| Emily Burke | Jane Seymour |
 | Ernest Hunter | Charles Harrison |
 | George Apple | Warren Parker |
 | Henry Cornell | John Grattan |
@@ -234,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ashley Miller |
 | director (staging) | Ashley Miller |
 
 ## Design
@@ -252,6 +272,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Drama Craftsmen |
 | producer | Drama Craftsmen |
 
 ## Stage Crew
@@ -266,6 +287,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Albert G Miller |
 | playwright | Albert G Miller |
 
 ## Box Office
@@ -286,7 +308,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

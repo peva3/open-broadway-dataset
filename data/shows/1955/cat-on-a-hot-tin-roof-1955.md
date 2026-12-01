@@ -149,10 +149,35 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Jack Lord"
+      person_id: "50434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rip Torn"
+      person_id: "93428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex Nicol"
+      person_id: "2529"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -165,10 +190,29 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Assistant Designer to Jo Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "John F Wharton"
       person_id: "57428"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
       name: "Daniel Broun"
@@ -179,8 +223,29 @@ people:
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "Production Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
+      name: "Daniel Broun"
+      person_id: "20871"
+    - role: "Assistant Stage Manager"
+      name: "Richard Durham"
+      person_id: "92679"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jimmy Bayer"
+      person_id: "pbp-jimmybayer"
+      character: "Buster"
+    - role: "Replacement Performer"
+      name: "Nicholas Paul"
+      person_id: "pbp-nicholaspaul"
+      character: "Sonny"
+    - role: "Replacement Performer"
+      name: "Michele Mordana"
+      person_id: "pbp-michelemordana"
+      character: "Trixie"
 box_office:
   source: null
   first_week: null
@@ -226,7 +291,7 @@ awards:
     result: "nominated"
     recipient: "Elia Kazan"
     recipient_type: "person"
-    person_id: null
+    person_id: "29305"
     productions:
       - "Cat on a Hot Tin Roof"
     production_ids:
@@ -319,6 +384,7 @@ Williams made substantial excisions and alterations to the play for a revival in
 | --- | --- |
 | Opened | 1955-03-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-11-17 |
 | Performances | 694 |
 | Intermissions | 0 |
@@ -351,6 +417,9 @@ No pre-Broadway engagement recorded.
 | Sonny | Seth Edwards |
 | Sookey | Musa Williams |
 | Trixie | Janice Dunn |
+| Unnamed role | Alex Nicol |
+| Unnamed role | Jack Lord |
+| Unnamed role | Rip Torn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -358,18 +427,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Buster | Jimmy Bayer | Replacement Performer |
+| Sonny | Nicholas Paul | Replacement Performer |
+| Trixie | Michele Mordana | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer to Jo Mielziner | John Harvey |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant designer (to jo mielziner) | John Harvey |
 | costume designer | Lucinda Ballard |
 | scenic designer | Jo Mielziner |
@@ -378,6 +461,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Reginald Denenholz, Walter Alford |
+| Business Manager | Victor Samrock |
+| Company Manager | Ben Rosenberg |
+| Press Representative | William Fields |
+| Producer | The Playwrights' Company |
 | associate press representative | Reginald Denenholz |
 | business manager | Victor Samrock |
 | company manager | Ben Rosenberg |
@@ -387,6 +475,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Durham |
+| Production Stage Manager | Robert Downing |
+| Stage Manager | Daniel Broun |
 | assistant stage manager | E W Swackhamer |
 | production stage manager | Robert Downing |
 | stage manager | Daniel Broun |
@@ -399,6 +490,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Lucinda Ballard | Florence Klotz |
+| Writer | Tennessee Williams |
 | assistant (to mr. kazan) | Jean Stein |
 | assistant to lucinda ballard | Florence Klotz |
 | playwright | Tennessee Williams |

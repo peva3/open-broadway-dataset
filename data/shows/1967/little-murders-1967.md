@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-04-10"
   opening: "1967-04-25"
   closing: "1967-04-29"
 counts:
-  previews: null
+  previews: 16
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -87,6 +87,10 @@ people:
       role: "director"
       name: "George L Sherman"
       person_id: "38991"
+    - department: "direction"
+      role: "Director"
+      name: "George L Sherman"
+      person_id: "38991"
     - department: "design"
       role: "lighting designer"
       name: "Jules Fisher"
@@ -99,6 +103,18 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -106,8 +122,17 @@ people:
     - role: "associate producer"
       name: "Sidney Lanier"
       person_id: "100120"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Associate Producer"
+      name: "Sidney Lanier"
+      person_id: "100120"
   crew:
     - role: "production stage manager"
+      name: "Jake Hamilton"
+      person_id: "51093"
+    - role: "Production Stage Manager"
       name: "Jake Hamilton"
       person_id: "51093"
   orchestra: []
@@ -144,7 +169,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -179,7 +203,8 @@ Little Murders is a 1971 American black comedy film directed by Alan Arkin, in h
 | Field | Value |
 | --- | --- |
 | Opened | 1967-04-25 |
-| Previewed from | — |
+| Previewed from | 1967-04-10 |
+| Previews | 16 |
 | Closed | 1967-04-29 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -209,6 +234,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -217,12 +246,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George L Sherman |
 | director | George L Sherman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Ming Cho Lee |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jules Fisher |
 | scenic designer | Ming Cho Lee |
@@ -231,6 +264,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Sidney Lanier |
+| General Manager | Roy A Somlyo |
+| Producer | Alexander H Cohen |
 | associate producer | Sidney Lanier |
 | general manager | Roy A Somlyo |
 | producer | Alexander H Cohen |
@@ -239,6 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jake Hamilton |
 | production stage manager | Jake Hamilton |
 
 ## Orchestra
@@ -249,6 +286,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Jerry Adler |
+| Writer | Jules Feiffer |
 | playwright | Jules Feiffer |
 | production associate | Hildy Parks |
 | production supervisor | Jerry Adler |
@@ -273,7 +312,6 @@ Alfred ultimately agrees to try to become Patsy's kind of man, the kind willing 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

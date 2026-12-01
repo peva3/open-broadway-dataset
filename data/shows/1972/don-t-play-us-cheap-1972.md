@@ -135,7 +135,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Harold Johnson; Rat"
+      performer: "Nate Barnett"
+      person_id: "83883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cockroach; Mr. Johnson"
+      performer: "Frank Carey"
+      person_id: "35282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Washington"
+      performer: "George \"Ooppee\" McCurn McCurn"
+      person_id: "pbp-georgeooppeemccurnmccurn"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Earnestine; Miss Maybell; Mrs. Bowser; Mrs. Washington"
+      performer: "Jozella Reed"
+      person_id: "60573"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -147,6 +174,14 @@ people:
       role: "lyricist"
       name: "Melvin Van Peebles"
       person_id: "78184"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "direction"
+      role: "Director"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
     - department: "design"
       role: "scenic designer"
       name: "Kert F Lundell"
@@ -155,8 +190,23 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bernard Johnson"
+      person_id: "9623"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
+    - role: "Producer"
       name: "Melvin Van Peebles"
       person_id: "78184"
   crew:
@@ -166,6 +216,15 @@ people:
     - role: "stage manager"
       name: "Charles Briggs"
       person_id: "16006"
+    - role: "Production Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Stage Manager"
+      name: "Charles Briggs"
+      person_id: "16006"
+    - role: "Assistant Stage Manager"
+      name: "Jerry Lawes"
+      person_id: "pbp-jerrylawes"
   orchestra: []
   replacements: []
 box_office:
@@ -227,10 +286,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -270,6 +328,7 @@ The musical was adapted into a 1973 film of the same name. The film features muc
 | --- | --- |
 | Opened | 1972-05-16 |
 | Previewed from | 1972-05-12 |
+| Previews | unknown |
 | Closed | 1972-09-30 |
 | Performances | 164 |
 | Intermissions | 1 |
@@ -285,15 +344,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cockroach; Mr. Johnson | Frank Carey |
 | David | Avon Long |
 | Earnestine | Rhetta Hughes |
 | Harold Johnson | Nate Barnett |
+| Harold Johnson; Rat | Nate Barnett |
 | Miss Maybell | Esther Rolle |
 | Mr. Bowser | Robert Dunn |
 | Mr. Johnson | Frank Carey |
 | Mr. Percy | Thomas Anderson |
 | Mr. Washington | "Oopee" Geo. Mccurn |
 | Mr. Washington | "Oopee" George Mccurn |
+| Mr. Washington | George "Ooppee" McCurn McCurn |
 | Mrs. Bowser | Jozella Reed |
 | Mrs. Bowser | Mabel King |
 | Mrs. Johnson | Jay Vanleer |
@@ -305,23 +367,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Earnestine; Miss Maybell; Mrs. Bowser; Mrs. Washington | Jozella Reed | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Harold Wheeler |
 | lyricist | Melvin Van Peebles |
 | musical supervisor | Harold Wheeler |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Melvin Van Peebles |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bernard Johnson |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Kert F Lundell |
 | lighting designer | Martin Aronstein |
 | scenic designer | Kert F Lundell |
 
@@ -329,6 +403,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arthur Rubine, Michael Alpert |
+| Producer | Melvin Van Peebles |
 | press representative | Arthur Rubine |
 | producer | Melvin Van Peebles |
 
@@ -336,6 +412,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jerry Lawes |
+| Production Stage Manager | Charles Blackwell |
+| Stage Manager | Charles Briggs |
 | production stage manager | Charles Blackwell |
 | stage manager | Charles Briggs |
 
@@ -345,7 +424,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Melvin Van Peebles |
+| Lyrics | Melvin Van Peebles |
+| Music | Melvin Van Peebles |
 
 ## Box Office
 
@@ -372,14 +455,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

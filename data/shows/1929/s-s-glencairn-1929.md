@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-01-09"
-  closing: null
+  closing: "1929-04-06"
 counts:
   previews: null
   performances: 90
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1929-01-09"
-      end: null
+      end: "1929-04-06"
       note: null
   pre_broadway:
     flagged: false
@@ -191,6 +191,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mag; Violet"
+      performer: "Barbara Benedict"
+      person_id: "8135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe; The Captain"
+      performer: "Robert Lucius Cook"
+      person_id: "94457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate; Pearl"
+      performer: "Christine Cooper"
+      person_id: "17905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Rough; The First Mate"
+      performer: "Max Essin"
+      person_id: "77322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davis; Old Tom"
+      performer: "Harold McGee"
+      person_id: "43366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Rough; Paddy"
+      performer: "H L Remsten"
+      person_id: "42643"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,8 +241,15 @@ people:
       role: "director"
       name: "E J Ballantine"
       person_id: "26122"
+    - department: "direction"
+      role: "Director"
+      name: "E J Ballantine"
+      person_id: "26122"
   producers:
     - role: "producer"
+      name: "The Provincetown Players"
+      person_id: "103883"
+    - role: "Producer"
       name: "The Provincetown Players"
       person_id: "103883"
   crew: []
@@ -239,7 +288,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -269,12 +317,13 @@ sources:
 | --- | --- |
 | Opened | 1929-01-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-04-06 |
 | Performances | 90 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -288,17 +337,23 @@ No pre-Broadway engagement recorded.
 | Big Frank | Charles A Wagner |
 | Cocky | George Tawde |
 | Davis | Harold McGee |
+| Davis; Old Tom | Harold McGee |
 | Driscoll | Byron Russell |
+| First Rough; Paddy | H L Remsten |
 | Freda | Dorothee Nolan |
 | Ivan | George Tobias |
 | Joe | Robert Lucius Cook |
+| Joe; The Captain | Robert Lucius Cook |
 | Kate | Christine Cooper |
+| Kate; Pearl | Christine Cooper |
 | Mag | Barbara Benedict |
+| Mag; Violet | Barbara Benedict |
 | Nick | Montague Ash |
 | Olson | Walter Abel |
 | Paddy | H L Remsten |
 | Paul | Richard Gaines |
 | Scotty | Archie Sinclair |
+| Second Rough; The First Mate | Max Essin |
 | Singer | Ena Hourwich |
 | Singer | Evelyn Hill |
 | Singer | Lucienne Schreve |
@@ -314,6 +369,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -322,6 +381,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | E J Ballantine |
 | director | E J Ballantine |
 
 ## Design
@@ -332,6 +392,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Provincetown Players |
 | producer | The Provincetown Players |
 
 ## Stage Crew
@@ -346,6 +407,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office
@@ -366,7 +428,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

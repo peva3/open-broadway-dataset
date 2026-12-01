@@ -13,8 +13,8 @@ dates:
   opening: "2019-04-22"
   closing: "2019-06-30"
 counts:
-  previews: null
-  performances: 0
+  previews: 19
+  performances: 80
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -93,7 +93,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bert"
+      performer: "Alexander Bello"
+      person_id: "2580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert"
+      performer: "Monte Greene"
+      person_id: "pbp-montegreene"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joe Keller; Jim Bayliss"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris Keller"
+      performer: "Matthew Goodrich"
+      person_id: "76696"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate Keller; Sue Bayliss"
+      performer: "Anne Lange"
+      person_id: "5852"
+      covers: null
+      start: null
+      end: null
+    - character: "George Deever; Frank Lubey"
+      performer: "DeShawn Harold Mitchell"
+      person_id: "pbp-deshawnharoldmitchell"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann Deever; Lydia Lubey"
+      performer: "Georgia Warner"
+      person_id: "pbp-georgiawarner"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -109,6 +153,42 @@ people:
       role: "producer (artistic director/ceo, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Marsha Mason"
+      person_id: "74952"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Steve Rankin"
+      person_id: "101574"
+    - department: "direction"
+      role: "Director of Marketing, Roundabout Theatre Company"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Adams Associate Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Christopher Nave"
+      person_id: "pbp-christophernave"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Artistic Director/CEO, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -133,6 +213,58 @@ people:
       role: "hair & wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Video and Projection Design"
+      name: "Jeff Sugg"
+      person_id: "54232"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Simon Harding"
+      person_id: "pbp-simonharding"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joel Abbott"
+      person_id: "pbp-joelabbott"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -143,7 +275,16 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Assistant Stage Manager"
+      name: "Jason Hindelang"
+      person_id: "53129"
   orchestra: []
   replacements: []
 box_office:
@@ -284,12 +425,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -327,8 +465,9 @@ All My Sons is a three-act play written in 1946 by Arthur Miller. It opened on B
 | --- | --- |
 | Opened | 2019-04-22 |
 | Previewed from | 2019-04-04 |
+| Previews | 19 |
 | Closed | 2019-06-30 |
-| Performances | unknown |
+| Performances | 80 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -343,6 +482,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ann Deever | Francesca Carpanini |
+| Bert | Alexander Bello |
+| Bert | Monte Greene |
 | Chris Keller | Benjamin Walker |
 | Dr. Jim Bayliss | Michael Hayden |
 | Frank Lubey | Nehal Joshi |
@@ -356,7 +497,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ann Deever; Lydia Lubey | Georgia Warner | Understudy/Swing |
+| Chris Keller | Matthew Goodrich | Understudy/Swing |
+| George Deever; Frank Lubey | DeShawn Harold Mitchell | Understudy/Swing |
+| Joe Keller; Jim Bayliss | Tony Carlin | Understudy/Swing |
+| Kate Keller; Sue Bayliss | Anne Lange | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -366,6 +517,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Artistic Director/CEO, Roundabout Theatre Company | Todd Haimes |
+| Associate Director | Marsha Mason |
+| Director | Jack O'Brien |
+| Director of Development, Roundabout Theatre Company | Christopher Nave |
+| Director of Marketing, Roundabout Theatre Company | Elizabeth Kandel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Fight Director | Steve Rankin |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
 | director | Jack O'Brien |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -374,6 +534,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Simon Harding |
+| Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Designer | Timothy Reed, Travis McHale |
+| Associate Scenic Designer | Robert John Andrusko |
+| Associate Sound Designer | Joel Abbott |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Natasha Katz |
+| Makeup Design | Tommy Kurzman |
+| Scenic Design | Douglas W Schmidt |
+| Sound Design | John Gromada |
+| Video and Projection Design | Jeff Sugg |
 | costume designer | Jane Greenwood |
 | hair & wig designer | Tom Watson |
 | lighting designer | Natasha Katz |
@@ -385,13 +557,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Lee Poulin |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Producer | Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jason Hindelang |
+| Production Stage Manager | Tripp Phillips |
 
 ## Orchestra
 
@@ -401,6 +583,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
+| Original Music | Bob James |
+| Playwright | Arthur Miller |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Kathy FabianPropstar |
+| Voice Coach | Kate Wilson |
 | original music | Bob James |
 | playwright | Arthur Miller |
 
@@ -451,13 +640,9 @@ Joe returns and excuses his guilt on account of the abundance of profiteers in t
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

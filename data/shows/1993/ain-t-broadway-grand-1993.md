@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-03-26"
   opening: "1993-04-18"
   closing: "1993-05-09"
 counts:
@@ -290,7 +290,199 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The President & His Cabinet I \"Of The People,\" Part I; Ensemble"
+      performer: "Timothy Albrecht"
+      person_id: "105030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverside Street Walker; The President & His Cabinet II \"Of The People,\" Part II; Ensemble"
+      performer: "Beverly Britton"
+      person_id: "10923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The President & His Cabinet II \"Of The People,\" Part II; Thelma; Ensemble"
+      performer: "Caitlin Carter"
+      person_id: "13971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lindy's Waiter; The President & His Cabinet I \"Of The People,\" Part I; Ensemble"
+      performer: "Bill Corcoran"
+      person_id: "11085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The President & His Cabinet II \"Of The People,\" Part II; Ensemble"
+      performer: "Colleen Dunn"
+      person_id: "19354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The President & His Cabinet I \"Of The People,\" Part I; Wally Farfle; Ensemble"
+      performer: "Scott Elliott"
+      person_id: "98959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie; The President & His Cabinet I \"Of The People,\" Part I; Ensemble"
+      performer: "Scott Fowler"
+      person_id: "98974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheryl; The President & His Cabinet II \"Of The People,\" Part II; Ensemble"
+      performer: "Jennifer Frankel"
+      person_id: "54524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbie; Lindy's Waiter; The President & His Cabinet I \"Of The People,\" Part I; Ensemble"
+      performer: "Jerold Goldstein"
+      person_id: "54777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The President & His Cabinet I \"Of The People,\" Part I; Ensemble"
+      performer: "Rod McCune"
+      person_id: "95264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lindy's Waiter; Lou; The President & His Cabinet I \"Of The People,\" Part I; Ensemble"
+      performer: "Bill Nabel"
+      person_id: "11220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rocco; The President & His Cabinet I \"Of The People,\" Part I; Ensemble"
+      performer: "Luis Perez"
+      person_id: "70137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lili; The President & His Cabinet II \"Of The People,\" Part II; Ensemble"
+      performer: "Ginger Prince"
+      person_id: "40621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda; The President & His Cabinet I \"Of The People,\" Part I; The President & His Cabinet II \"Of The People,\" Part II; Ensemble"
+      performer: "Mimi Quillin"
+      person_id: "80189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The President & His Cabinet II \"Of The People,\" Part II; Ensemble"
+      performer: "Carol Denise Smith"
+      person_id: "14705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Floyd; Ensemble"
+      performer: "Patrick Wetzel"
+      person_id: "87275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lauren Goler"
+      person_id: "65070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Istre"
+      person_id: "56351"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mike Todd"
+      performer: "P J Benjamin"
+      person_id: "86460"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kelli Barclay"
+      person_id: "63053"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "James Horvath"
+      person_id: "51664"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Lynn Sullivan"
+      person_id: "70476"
+      covers: null
+      start: null
+      end: null
+    - character: "Joan Blondell"
+      performer: "Beverly Britton"
+      person_id: "10923"
+      covers: null
+      start: null
+      end: null
+    - character: "Marvin Fischbein; Waldo Klein"
+      performer: "Scott Elliott"
+      person_id: "98959"
+      covers: null
+      start: null
+      end: null
+    - character: "Dexter Leslie"
+      performer: "Merwin Goldsmith"
+      person_id: "78323"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby Clark; Jaeger"
+      performer: "Jerold Goldstein"
+      person_id: "54777"
+      covers: null
+      start: null
+      end: null
+    - character: "Murray Pearl; Reuben Pelish"
+      performer: "Bill Nabel"
+      person_id: "11220"
+      covers: null
+      start: null
+      end: null
+    - character: "Harriet Popkin"
+      performer: "Ginger Prince"
+      person_id: "40621"
+      covers: null
+      start: null
+      end: null
+    - character: "Gypsy Rose Lee"
+      performer: "Mimi Quillin"
+      person_id: "80189"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -318,6 +510,26 @@ people:
       role: "dance music arranger"
       name: "Scot Woolley"
       person_id: "98923"
+    - department: "music"
+      role: "Musical Director"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Christopher Bankey"
+      person_id: "18010"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Neil Warner"
+      person_id: "84176"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Neil Warner"
+      person_id: "84176"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Kelli Barclay"
@@ -330,6 +542,14 @@ people:
       role: "director"
       name: "Scott Harris"
       person_id: "98989"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Harris"
+      person_id: "98989"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Randy Skinner"
+      person_id: "91391"
     - department: "design"
       role: "associate scenic designer"
       name: "Brian Webb"
@@ -370,15 +590,80 @@ people:
       role: "costume designer"
       name: "Suzy Benzinger"
       person_id: "102414"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Suzy Benzinger"
+      person_id: "102414"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jerry Masarone"
+      person_id: "pbp-jerrymasarone"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Jerry Masarone"
+      person_id: "pbp-jerrymasarone"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Nancy Winters"
+      person_id: "83625"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Glynda Neff"
+      person_id: "pbp-glyndaneff"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Howard Werner"
+      person_id: "47564"
   producers:
     - role: "producer"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "Producer"
       name: "Arthur Rubin"
       person_id: "7274"
   crew:
     - role: "stage manager"
       name: "John Actman"
       person_id: "56735"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Stage Manager"
+      name: "John Actman"
+      person_id: "56735"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -459,12 +744,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -493,7 +775,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1993-04-18 |
-| Previewed from | — |
+| Previewed from | 1993-03-26 |
+| Previews | unknown |
 | Closed | 1993-05-09 |
 | Performances | 25 |
 | Intermissions | 1 |
@@ -514,16 +797,25 @@ No pre-Broadway engagement recorded.
 | Ensemble | Carol Denise Smith |
 | Ensemble | Elizabeth Mills |
 | Ensemble | Jennifer Frankel |
+| Ensemble | Joe Istre |
+| Ensemble | Lauren Goler |
 | Ensemble | Leslie Bell |
 | Ensemble | Luis Perez |
 | Ensemble | Mimi Cichanowicz Quillin |
 | Ensemble | Patrick Wetzel |
 | Ensemble | Scott Elliott |
+| Floyd; Ensemble | Patrick Wetzel |
+| Frankie; The President & His Cabinet I "Of The People," Part I; Ensemble | Scott Fowler |
 | Gypsy Rose Lee | Debbie Gravitte |
 | Harriet Popkin | Alix Korey |
 | Herbie | Jerold Goldstein |
+| Herbie; Lindy's Waiter; The President & His Cabinet I "Of The People," Part I; Ensemble | Jerold Goldstein |
 | Jaeger | Merwin Goldsmith |
 | Joan Blondell | Maureen McNamara |
+| Lili; The President & His Cabinet II "Of The People," Part II; Ensemble | Ginger Prince |
+| Linda; The President & His Cabinet I "Of The People," Part I; The President & His Cabinet II "Of The People," Part II; Ensemble | Mimi Quillin |
+| Lindy's Waiter; Lou; The President & His Cabinet I "Of The People," Part I; Ensemble | Bill Nabel |
+| Lindy's Waiter; The President & His Cabinet I "Of The People," Part I; Ensemble | Bill Corcoran |
 | Marvin Fischbein | Gabriel Barre |
 | Mike Todd | Mike Burstyn |
 | Mike Todd | P J Benjamin |
@@ -533,10 +825,19 @@ No pre-Broadway engagement recorded.
 | Performer | Lynn Sullivan |
 | Reuben Pelish | David Lipman |
 | Riverside Street Walker | Beverly Britton |
+| Riverside Street Walker; The President & His Cabinet II "Of The People," Part II; Ensemble | Beverly Britton |
+| Rocco; The President & His Cabinet I "Of The People," Part I; Ensemble | Luis Perez |
+| Sheryl; The President & His Cabinet II "Of The People," Part II; Ensemble | Jennifer Frankel |
 | The President & His Cabinet I | Bill Corcoran |
+| The President & His Cabinet I "Of The People," Part I; Ensemble | Timothy Albrecht |
+| The President & His Cabinet I "Of The People," Part I; Ensemble | Rod McCune |
+| The President & His Cabinet I "Of The People," Part I; Wally Farfle; Ensemble | Scott Elliott |
 | The President & His Cabinet II | Caitlin Carter |
 | The President & His Cabinet II | Carol Denise Smith |
 | The President & His Cabinet II | Ginger Prince |
+| The President & His Cabinet II "Of The People," Part II; Ensemble | Carol Denise Smith |
+| The President & His Cabinet II "Of The People," Part II; Ensemble | Colleen Dunn |
+| The President & His Cabinet II "Of The People," Part II; Thelma; Ensemble | Caitlin Carter |
 | The President and His Cabinet | Timothy Albrecht |
 | The President and His Cabinet | Beverly Button |
 | The President and His Cabinet | Bill Nabel |
@@ -551,12 +852,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby Clark; Jaeger | Jerold Goldstein | Understudy/Swing |
+| Dexter Leslie | Merwin Goldsmith | Understudy/Swing |
+| Gypsy Rose Lee | Mimi Quillin | Understudy/Swing |
+| Harriet Popkin | Ginger Prince | Understudy/Swing |
+| Joan Blondell | Beverly Britton | Understudy/Swing |
+| Marvin Fischbein; Waldo Klein | Scott Elliott | Understudy/Swing |
+| Mike Todd | P J Benjamin | Understudy/Swing |
+| Murray Pearl; Reuben Pelish | Bill Nabel | Understudy/Swing |
+| Swing | James Horvath | Understudy/Swing |
+| Swing | Kelli Barclay | Understudy/Swing |
+| Swing | Lynn Sullivan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Nicholas Archer |
+| Music Orchestrations | Christopher Bankey |
+| Musical Director | Nicholas Archer |
+| Musical Supervisor | Neil Warner |
+| Vocal Arrangements | Neil Warner |
 | composer | Mitch Leigh |
 | dance music arranger | Scot Woolley |
 | lyricist | Lee Adams |
@@ -568,6 +890,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Randy Skinner |
+| Director | Scott Harris |
 | assistant to the choreographer | Kelli Barclay |
 | choreographer | Randy Skinner |
 | director | Scott Harris |
@@ -576,6 +900,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Patrick Chevillot |
+| Assistant Lighting Design | Howard Werner |
+| Assistant Projection Design | Howard Werner |
+| Assistant Scenic Design | Glynda Neff, Nancy Winters |
+| Associate Lighting Design | Jason Kantrowitz |
+| Associate Scenic Design | Brian Webb |
+| Costume Design | Suzy Benzinger |
+| Hair Design | Jerry Masarone |
+| Lighting Design | Ken Billington |
+| Make-Up Design | Jerry Masarone |
+| Scenic Design | David Mitchell |
+| Sound Design | Otts Munderloh |
 | assistant costume designer | Patrick Chevillot |
 | assistant lighting designer | Howard Werner |
 | assistant scenic designer | Nancy Winters |
@@ -591,6 +927,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Gayle Kenerson |
+| General Manager | Peter H Russell |
+| Press Representative | Fred Nathan |
+| Producer | Arthur Rubin |
 | casting | Gayle Kenerson |
 | general manager | Peter H Russell |
 | press | Fred Nathan |
@@ -600,16 +941,28 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Marino |
+| Stage Manager | John Actman |
 | stage manager | John Actman |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Raymond Kilday |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Lee Adams, Thomas Meehan |
+| Dance Arrangements | Scot Woolley |
+| Dance Captain | Kelli Barclay |
+| Lyrics | Lee Adams |
+| Music | Mitch Leigh |
+| Musical Coordinator | Bill Meade |
+| Produced by | Tra La La, Inc. |
+| Production Supervisor | Jeremiah J Harris |
 | bookwriter | Thomas Meehan |
 | musical coordinator | Bill Meade |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -651,14 +1004,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-21"
-  closing: null
+  closing: "1930-01-04"
 counts:
   previews: null
   performances: 88
@@ -22,7 +22,7 @@ venues:
     - name: "Erlanger's Theatre"
       city: "New York"
       start: "1929-10-21"
-      end: null
+      end: "1930-01-04"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Livingston Baldwin Crane"
+      performer: "Mrs. Fiske"
+      person_id: "pbp-mrsfiske"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Halsey Van Stye"
+      performer: "H Dudley Hawley"
+      person_id: "42570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alonzo Beal"
+      performer: "J.h. Stoddart"
+      person_id: "82750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rutherford Dale"
+      performer: "C. W. Van Voorhis"
+      person_id: "pbp-cwvanvoorhis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,8 +220,18 @@ people:
       role: "director (staging)"
       name: "Harrison Grey Fiske"
       person_id: "43681"
+    - department: "direction"
+      role: "Staging"
+      name: "Harrison Grey Fiske"
+      person_id: "43681"
   producers:
     - role: "producer"
+      name: "George C Tyler"
+      person_id: "38477"
+    - role: "Producer"
+      name: "AL Erlanger"
+      person_id: "417"
+    - role: "Producer"
       name: "George C Tyler"
       person_id: "38477"
   crew: []
@@ -231,7 +269,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -269,12 +306,13 @@ Ladies of the Jury is a 1932 American pre-Code comedy film directed by Lowell Sh
 | --- | --- |
 | Opened | 1929-10-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-01-04 |
 | Performances | 88 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Erlanger's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -285,6 +323,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alonzo Beal | JH Stoddart |
+| Alonzo Beal | J.h. Stoddart |
 | Andrew MacKaig | George Tawde |
 | Art Dobbs | Al Roberts |
 | Clerk of the Court | Edward Powell |
@@ -293,6 +332,7 @@ No pre-Broadway engagement recorded.
 | Dr. Quincy Adams James, Jr. | William Lorenz |
 | Evelyn Snow | June Mullin |
 | Halsey Van Stye | Dudley Hawley |
+| Halsey Van Stye | H Dudley Hawley |
 | Jay J. Pressley | George Farren |
 | Judge Fish | Wilton Lackaye |
 | Lily Pratt | Claire Grenville |
@@ -300,8 +340,10 @@ No pre-Broadway engagement recorded.
 | Mrs. Dace | Elsie Keene |
 | Mrs. Gordon | Germaine Giroux |
 | Mrs. Livingston Baldwin Crane | Fiske |
+| Mrs. Livingston Baldwin Crane | Mrs. Fiske |
 | Mrs. Maguire | Marie Hunt |
 | Rutherford Dale | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Rutherford Dale | C. W. Van Voorhis |
 | Spencer B. Dazey | Sardis Lawrence |
 | Steve Bromm | Walter Kinsella |
 | Susanne | Vanda Curci |
@@ -313,6 +355,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -321,6 +367,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harrison Grey Fiske |
 | director (staging) | Harrison Grey Fiske |
 
 ## Design
@@ -331,6 +378,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | AL Erlanger, George C Tyler |
 | producer | George C Tyler |
 
 ## Stage Crew
@@ -343,7 +391,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Frederick Ballard |
 
 ## Box Office
 
@@ -365,7 +415,6 @@ When Mrs. Crane overhears jurors debating whether to switch their votes back to 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

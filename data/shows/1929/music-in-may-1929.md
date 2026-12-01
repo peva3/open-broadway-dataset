@@ -603,6 +603,18 @@ people:
       role: "lyricist"
       name: "J Keirn Brennan"
       person_id: "49571"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ivan Rudisill"
+      person_id: "49128"
+    - department: "music"
+      role: "Lyricist"
+      name: "J Keirn Brennan"
+      person_id: "49571"
+    - department: "music"
+      role: "Orchestration"
+      name: "Emil Gerstenberger"
+      person_id: "30584"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -611,6 +623,18 @@ people:
       role: "director"
       name: "Lou Morton"
       person_id: "68916"
+    - department: "direction"
+      role: "Director"
+      name: "Lew Morton"
+      person_id: "66964"
+    - department: "direction"
+      role: "Director"
+      name: "Stanley Logan"
+      person_id: "100915"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Chester Hale"
+      person_id: "17544"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -619,10 +643,28 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Orry Kelly"
+      person_id: "86174"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -688,6 +730,7 @@ sources:
 | --- | --- |
 | Opened | 1929-04-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-06-08 |
 | Performances | 80 |
 | Intermissions | 0 |
@@ -789,10 +832,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | J Keirn Brennan |
+| Musical Director | Ivan Rudisill |
+| Orchestration | Emil Gerstenberger |
 | composer | Emile Berte |
 | lyricist | J Keirn Brennan |
 | musical director | Ivan Rudisill |
@@ -802,6 +852,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Chester Hale |
+| Director | Lew Morton, Stanley Logan |
 | choreographer | Chester Hale |
 | director | Lou Morton |
 
@@ -809,6 +861,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps, Orry Kelly |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -816,6 +870,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -830,6 +885,33 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Alois | George Offerman Jr. |
+| Baron Metternich | Joseph Lertora |
+| Book | Fanny Todd Mitchell |
+| Butler | Earl Plummer |
+| Comtesse Olga | Gladys Baxter |
+| Courier | Francis Lyman |
+| Ensemble | Alfred Russ, Anne Bruyn, Arthur Singer, Catherine Merrill, Comfort Collins, Dorothy Beckloff, Dorothy Blair, Earl Plummer, Earl Wisong, Eddie Bird, Edith Sinclair, Eileen O'Malley, El Thompson, Eleanor Gilbert, Emily Eldridge, Emily Hagstrom, Erma Chase, Evelyn King, Fern Saunders, Florence Fisher, Frances Flanigan, Frances Wright, Frank Ryan, Frank Staley, Frazer McMahon, Fred Kruger, George St John, Gerald Moore, Helen Ward, Helmut Wessels, Herman Hertel, Isadore Gladston, Jack Jendrek, Jack Wilhelm, Jean Spiro, Jeanette Balder, John Fredericks, Joseph Barlow, Joseph Posner, Joseph Rose, Josephine Rice, Julia Lane, Leon Mandas, Leona Burgess, Lorena Walcott, Loret Fillion, Louis Elmer, Luba Dubiago, Margaret Gibson, Marice Christie, Michael Kavanaugh, Milton Gallagher, Nan Berr, Norma Leyland, Norma Schutt, Rita Mario, Robert Dudley, Robert Stevens, Rolande Poucel, Rudolph Anders, Sally Ritz, Sylvia Blythe, Sylvia O'Neal, Violet Code, Zola Gray |
+| Featured Song Lyrics | Heinz Merley, Kurt Breuer |
+| Featured Songs | Phil Svigals |
+| Footman | Earl Plummer, George St John, Herman Hertel, Jean Spiro |
+| Hans | Joseph Toner |
+| Karl von Dorn | Greek Evans |
+| Kranz | Charles Chesney |
+| Kuhmeier | James Norris |
+| Lintchy | Julia Lane |
+| Lisa | Edith Scott |
+| Loibner | Francis Lyman |
+| Music | Emile Berte, Maurice Rubens |
+| Musician | Marie Dayne |
+| Officer | Charles Chesney, Francis Lyman, Frazer McMahon, James Norris, Peter Petraitis |
+| Popkin | Charles Lawrence |
+| Prince Stephan | Bartlett Simmons |
+| Prinz | Peter Petraitis |
+| Rausenbach | Solly Ward |
+| Source Material | Heinz Merley, Kurt Breuer |
+| Vita | Gertrude Lang |
+| Zenzi | Marjorie Leach |
 | bookwriter | Fanny Todd Mitchell |
 
 ## Box Office

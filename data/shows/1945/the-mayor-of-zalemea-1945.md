@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1945-12-27"
-  closing: null
+  closing: "1946-01-27"
 counts:
   previews: null
   performances: 2
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1945-12-27"
-      end: null
+      end: "1946-01-27"
       note: null
   pre_broadway:
     flagged: false
@@ -44,14 +44,115 @@ people:
       start: null
       end: null
       note: null
+    - character: "Narrator"
+      performer: "Eugene O'Neill Jr."
+      person_id: "32405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rebolledo, a soldier"
+      performer: "Philip Robinson"
+      person_id: "89828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chispa, his mistress"
+      performer: "Amelia Romano"
+      person_id: "4273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Alvaro, a captain"
+      performer: "Jack Manning"
+      person_id: "50461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Mendo, Poor Hidalgo"
+      performer: "Robert Gardet"
+      person_id: "94140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nuno, his servant"
+      performer: "Leonardo Cimino"
+      person_id: "66476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabel, daughter of Crespo"
+      performer: "Ellen Andrews"
+      person_id: "29894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pedro Crespo"
+      performer: "Herbert Berghof"
+      person_id: "46528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juan, his son"
+      performer: "Phillip Gordon"
+      person_id: "89912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Lope de Figueroa"
+      performer: "Gregory Morton"
+      person_id: "41995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Philip II"
+      performer: "Frederic Downs"
+      person_id: "36796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soldier; Notary"
+      performer: "Will Davis"
+      person_id: "109943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sergeant"
+      performer: "Marriott Wilson"
+      person_id: "74934"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "James Light"
+      person_id: "51810"
   producers:
     - role: "producer"
       name: "Readers Theater Inc"
       person_id: "91838"
+    - role: "Producer"
+      name: "Readers Theater Inc"
+      person_id: "91838"
+    - role: "Producer"
+      name: "Harry G. Alsberg"
+      person_id: "pbp-harrygalsberg"
   crew: []
   orchestra: []
   replacements: []
@@ -88,7 +189,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -110,7 +210,7 @@ sources:
 
 # The Mayor of Zalemea
 
-*Play · opened 27 December 1945 at the Majestic Theatre (Broadway), New York*
+*Play · opened 27 December 1945 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -118,12 +218,13 @@ sources:
 | --- | --- |
 | Opened | 1945-12-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1946-01-27 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -133,8 +234,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Sergeant | Marriott Wilson |
+| A Soldier; Notary | Will Davis |
+| Chispa, his mistress | Amelia Romano |
+| Don Alvaro, a captain | Jack Manning |
+| Don Lope de Figueroa | Gregory Morton |
+| Don Mendo, Poor Hidalgo | Robert Gardet |
+| Isabel, daughter of Crespo | Ellen Andrews |
+| Juan, his son | Phillip Gordon |
+| King Philip II | Frederic Downs |
+| Narrator | Eugene O'Neill Jr. |
+| Nuno, his servant | Leonardo Cimino |
+| Pedro Crespo | Herbert Berghof |
 | Performer | Eugene O'Neill Jr. |
 | Performer | Herbert Berghof |
+| Rebolledo, a soldier | Philip Robinson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -142,13 +256,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | James Light |
 
 ## Design
 
@@ -158,6 +278,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | M Eleanor Fitzgerald |
+| Press | Marjorie Barkentin |
+| Producer | Harry G. Alsberg, Readers Theater Inc |
 | producer | Readers Theater Inc |
 
 ## Stage Crew
@@ -172,6 +295,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Edward Fitzgerald |
+| Writer | Pedro Calderón de la Barca |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -192,7 +317,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

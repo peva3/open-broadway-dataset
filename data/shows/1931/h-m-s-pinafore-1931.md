@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-05-18"
-  closing: null
+  closing: "1931-05-30"
 counts:
   previews: null
   performances: 17
@@ -23,7 +23,7 @@ venues:
     - name: "Erlanger's Theatre"
       city: "New York"
       start: "1931-05-18"
-      end: null
+      end: "1931-05-30"
       note: null
   pre_broadway:
     flagged: false
@@ -304,6 +304,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Captain Corcoran"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -316,10 +323,17 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -355,7 +369,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -395,12 +408,13 @@ Drawing on several of his earlier "Bab Ballad" poems, Gilbert imbued this plot w
 | --- | --- |
 | Opened | 1931-05-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-05-30 |
 | Performances | 17 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Erlanger's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -412,6 +426,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bill Bobstay | William C Gordon |
 | Captain Corcoran | Joseph Macaulay |
+| Captain Corcoran | Joseph Macauley |
 | Chorus | Charles Froom |
 | Chorus | Charles Maduro |
 | Chorus | Edith Artley |
@@ -456,6 +471,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -466,6 +485,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
@@ -476,6 +496,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Civic Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -490,6 +511,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 
 ## Box Office
@@ -518,7 +541,6 @@ Sir Joseph enters and complains that Josephine has not yet agreed to marry him. 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

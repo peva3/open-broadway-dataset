@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-03-26"
-  closing: null
+  closing: "1928-04-01"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1928-03-26"
-      end: null
+      end: "1928-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -101,10 +101,17 @@ people:
       role: "director"
       name: "Samuel Ruskin Golding"
       person_id: "98411"
+    - department: "direction"
+      role: "Director"
+      name: "Samuel R Golding"
+      person_id: "98404"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Drama Associates, Inc."
+      person_id: "pbp-thedramaassociatesinc"
   crew: []
   orchestra: []
   replacements: []
@@ -141,7 +148,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1928-03-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-01 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Samuel R Golding |
 | director | Samuel Ruskin Golding |
 
 ## Design
@@ -220,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Drama Associates, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -232,7 +245,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Samuel R Golding |
 
 ## Box Office
 
@@ -252,7 +267,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

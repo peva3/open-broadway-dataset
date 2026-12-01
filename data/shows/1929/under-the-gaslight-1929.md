@@ -198,6 +198,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bermudas"
+      performer: "Robert E Griffith"
+      person_id: "94023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Edward Mann"
+      person_id: "28110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lilywhite"
+      performer: "J Worden"
+      person_id: "49844"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,8 +227,18 @@ people:
       role: "director (staging)"
       name: "Frank Hatch"
       person_id: "35546"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Hatch"
+      person_id: "35546"
   producers:
     - role: "producer"
+      name: "Alexander Yokel"
+      person_id: "2729"
+    - role: "Producer"
+      name: "Larry Fay"
+      person_id: "pbp-larryfay"
+    - role: "Producer"
       name: "Alexander Yokel"
       person_id: "2729"
   crew: []
@@ -284,6 +315,7 @@ Under the Gaslight is an 1867 play by Augustin Daly.  It was his first successfu
 | --- | --- |
 | Opened | 1929-04-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -299,6 +331,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bermudas | Robert E Griffith |
 | Bermudas | Robert Griffith |
 | Byke | Earl Mitchell |
 | Counsellor Splinter | J Martiny |
@@ -306,6 +339,7 @@ No pre-Broadway engagement recorded.
 | Justice Bowling | H Bledsoe |
 | Laura Cortlandt | Helen Dumas |
 | Lillywhite | J Worden |
+| Lilywhite | J Worden |
 | Lizzie Liston | Sarah Carey |
 | Martin | H Perkins |
 | Mrs. Van Dam | Lois Ross |
@@ -318,6 +352,7 @@ No pre-Broadway engagement recorded.
 | Rafferdi | John Burkell |
 | Ray Trafford | James Meighan |
 | Sam | Eddie Mann |
+| Sam | Edward Mann |
 | Snorkey | John Ferguson |
 | Sue Earlie | Mabel Kern |
 | The Sergeant | S Mansfield |
@@ -330,6 +365,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -338,6 +377,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Hatch |
 | director (staging) | Frank Hatch |
 
 ## Design
@@ -348,6 +388,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander Yokel, Larry Fay |
 | producer | Alexander Yokel |
 
 ## Stage Crew
@@ -362,6 +403,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Augustin Daly |
 | playwright | Augustin Daly |
 
 ## Box Office

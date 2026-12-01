@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-11-02"
   opening: "1982-11-11"
   closing: "1983-05-15"
 counts:
-  previews: null
+  previews: 11
   performances: 213
   intermissions: 1
 runtime_minutes: null
@@ -86,7 +86,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Holly Burrell"
+      performer: "Bess Gatewood"
+      person_id: "10142"
+      covers: null
+      start: null
+      end: null
+    - character: "Hector Nations"
+      performer: "James Greene"
+      person_id: "51580"
+      covers: null
+      start: null
+      end: null
+    - character: "Dillard Nations; Doctor; Prince Carpenter"
+      performer: "Terrance O'Quinn"
+      person_id: "103484"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -98,8 +116,16 @@ people:
       role: "musical director"
       name: "Jonathan Holtzman"
       person_id: "59150"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jonathan Holtzman"
+      person_id: "59150"
     - department: "direction"
       role: "director"
+      name: "David Trainer"
+      person_id: "22356"
+    - department: "direction"
+      role: "Director"
       name: "David Trainer"
       person_id: "22356"
     - department: "design"
@@ -118,10 +144,42 @@ people:
       role: "sound designer"
       name: "Louis Shapiro"
       person_id: "69262"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Louis Shapiro"
+      person_id: "69262"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
   producers:
     - role: "producer"
       name: "Robert Lussier"
       person_id: "94460"
+    - role: "Producer"
+      name: "Robert Lussier"
+      person_id: "94460"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc."
+      person_id: "pbp-warnertheatreproductionsinc"
+    - role: "Producer"
+      name: "Mary Lea Johnson"
+      person_id: "pbp-maryleajohnson"
+    - role: "Producer"
+      name: "Sam Crothers"
+      person_id: "98065"
   crew:
     - role: "stage manager"
       name: "James M Arnemann"
@@ -129,12 +187,26 @@ people:
     - role: "production stage manager"
       name: "Martha Knight"
       person_id: "75109"
+    - role: "Production Stage Manager"
+      name: "Martha Knight"
+      person_id: "75109"
+    - role: "Stage Manager"
+      name: "James M Arnemann"
+      person_id: "51832"
   orchestra:
     - instrument: "banjo"
       performer: "Marc Horowitz"
       person_id: "72008"
       chair: null
     - instrument: "bass"
+      performer: "Roger Mason"
+      person_id: "95419"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Marc Horowitz"
+      person_id: "72008"
+      chair: null
+    - instrument: "Bass"
       performer: "Roger Mason"
       person_id: "95419"
       chair: null
@@ -213,12 +285,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -245,7 +314,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-11-11 |
-| Previewed from | — |
+| Previewed from | 1982-11-02 |
+| Previews | 11 |
 | Closed | 1983-05-15 |
 | Performances | 213 |
 | Intermissions | 1 |
@@ -274,12 +344,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dillard Nations; Doctor; Prince Carpenter | Terrance O'Quinn | Understudy/Swing |
+| Hector Nations | James Greene | Understudy/Swing |
+| Holly Burrell | Bess Gatewood | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jonathan Holtzman |
 | lyricist | Jonathan Holtzman |
 | musical director | Jonathan Holtzman |
 
@@ -287,12 +366,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Trainer |
 | director | David Trainer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Jeff Davis |
+| Costume Design | Linda Fisher |
+| Lighting Design | Ken Billington |
+| Scenic Design | David Mitchell |
+| Sound Design | Louis Shapiro |
 | costume designer | Linda Fisher |
 | lighting designer | Ken Billington |
 | scenic designer | David Mitchell |
@@ -302,6 +387,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Don Josephson |
+| Company Manager | Thomas Shovestull |
+| General Manager | Belbrook Management |
+| General Press Representative | David Powers |
+| Press Representative | Leo Stern |
+| Producer | Mary Lea Johnson, Robert Lussier, Sam Crothers, Warner Theatre Productions, Inc. |
 | advertising | Ash  LeDonne |
 | company manager | Thomas Shovestull |
 | general manager | Belbrook Management |
@@ -313,6 +404,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martha Knight |
+| Stage Manager | James M Arnemann |
 | production stage manager | Martha Knight |
 | stage manager | James M Arnemann |
 
@@ -320,6 +413,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Banjo | Marc Horowitz |
+| Bass | Roger Mason |
 | banjo | Marc Horowitz |
 | bass | Roger Mason |
 
@@ -327,6 +422,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on materials from the Foxfire books edited by | Elliott Wigginton and his students |
+| Dialect Coach | Katherine Lenel |
+| Fiddle | Kenny Kosek |
+| Lyrics | Hume Cronyn, Jonathan Holtzman, Susan Cooper |
+| Management Assistant | Ron Gubin |
+| Music | Jonathan Holtzman |
+| Photographer | Albert N. Bray, Zoë Dominic |
+| Writer | Hume Cronyn, Susan Cooper |
 | assistant to mr. mitchell | Raymond Kluga |
 | assistant to ms. fisher | Sam Fleming |
 | dialect coach | Katherine Lenel |
@@ -361,14 +464,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

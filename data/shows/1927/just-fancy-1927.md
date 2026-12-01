@@ -457,6 +457,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Harold"
+      performer: "Jack Bauer"
+      person_id: "50068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jill; Kay"
+      performer: "Thelma Edwards"
+      person_id: "104022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Gentlemanly Highwayman; Second Alderman"
+      performer: "Willard Fry"
+      person_id: "110095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Griggs; Honorable Philander J. Wood"
+      performer: "George Harcourt"
+      person_id: "38863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flora; Helen"
+      performer: "Peggy O'Neill"
+      person_id: "88647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Chester; His Royal Highness"
+      performer: "Joseph Santley"
+      person_id: "59992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jonsey"
+      performer: "Frank Sills"
+      person_id: "35958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jimmy"
+      performer: "Archie Thomson"
+      person_id: "6488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Linda Lee"
+      performer: "Mrs. Thomas Whiffen"
+      person_id: "pbp-mrsthomaswhiffen"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -477,6 +540,14 @@ people:
       role: "musical director"
       name: "Milton Schwarzwald"
       person_id: "80135"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Schwarzwald"
+      person_id: "80135"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -485,6 +556,18 @@ people:
       role: "director"
       name: "Joseph Santley"
       person_id: "59992"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Santley"
+      person_id: "59992"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Johnny Ford"
+      person_id: "58933"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Chester Hale"
+      person_id: "17544"
     - department: "design"
       role: "costume designer"
       name: "Emery J Herrett"
@@ -493,7 +576,18 @@ people:
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emery J Herrett"
+      person_id: "30566"
+  producers:
+    - role: "Producer"
+      name: "Joseph Santley"
+      person_id: "59992"
   crew: []
   orchestra: []
   replacements: []
@@ -559,6 +653,7 @@ sources:
 | --- | --- |
 | Opened | 1927-10-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-12-17 |
 | Performances | 79 |
 | Intermissions | 0 |
@@ -575,11 +670,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Gentlemanly Highwayman | Willard Fry |
+| A Gentlemanly Highwayman; Second Alderman | Willard Fry |
 | Aunt Linda Lee | Thomas Whiffen |
+| Aunt Linda Lee | Mrs. Thomas Whiffen |
 | Bobby Vanderpool | Charles Barron |
 | Charlie Van Bibber | Raymond Hitchcock |
 | Chiquita | Marguerite |
 | Edward Chester | Joseph Santley |
+| Edward Chester; His Royal Highness | Joseph Santley |
 | Ensemble | Ted Bradshaw |
 | Ensemble | Trude Marr |
 | Ensemble | Val Lester |
@@ -618,10 +716,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rachel Chester |
 | Ensemble | Robert Easton |
 | Ensemble | Ruby Nevins |
+| Ensemble; Harold | Jack Bauer |
+| Ensemble; Jimmy | Archie Thomson |
+| Ensemble; Jonsey | Frank Sills |
 | First Alderman | George Spelvin |
 | Flora | Peggy O'Neill |
+| Flora; Helen | Peggy O'Neill |
 | Geraldine de Peyster | Kathryne Burnside |
 | Gloria | Frances Nevins |
+| Griggs; Honorable Philander J. Wood | George Harcourt |
 | Hannibal | Edward Cutler |
 | Harold | Jack Bauer |
 | Harvey Warren | Harry Kendall |
@@ -629,6 +732,7 @@ No pre-Broadway engagement recorded.
 | Jack Warren | John Hundley |
 | Jane Stafford | Bernice Ackerman |
 | Jill | Thelma Edwards |
+| Jill; Kay | Thelma Edwards |
 | Linda Lee Stafford | Ivy Sawyer |
 | Lola | Gertrude Lemmon |
 | Mrs. Kingley Stafford | Peggy Whiffen |
@@ -642,10 +746,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Maurice DePackh |
+| Musical Director | Milton Schwarzwald |
 | composer | Joseph Meyer |
 | lyricist | Leo Robin |
 | musical director | Milton Schwarzwald |
@@ -655,6 +765,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Chester Hale, Johnny Ford |
+| Director | Joseph Santley |
 | choreographer | Chester Hale |
 | director | Joseph Santley |
 
@@ -662,12 +774,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emery J Herrett |
+| Scenic Design | P Dodd Ackerman |
 | costume designer | Emery J Herrett |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Joseph Santley |
 
 ## Stage Crew
 
@@ -681,6 +797,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Gertrude Purcell, Joseph Santley |
+| From The Work Of | AE Thomas |
+| Lyrics | Leo Robin |
+| Music | Joseph Meyer, Philip Charig |
 | bookwriter | Joseph Santley |
 
 ## Box Office

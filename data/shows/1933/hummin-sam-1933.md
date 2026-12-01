@@ -352,6 +352,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mike"
+      performer: "Sandy"
+      person_id: "pbp-sandy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hummin' Sam"
+      performer: "Gertrude \"Baby\" Cox"
+      person_id: "pbp-gertrudebabycox"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caesar/Cicero"
+      performer: "Jones &amp; Allen"
+      person_id: "pbp-jonesampallen"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -368,12 +389,31 @@ people:
       role: "musical director"
       name: "Jimmie Davis"
       person_id: "55612"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jimmie Davis"
+      person_id: "55612"
+    - department: "music"
+      role: "Orchestration"
+      name: "Arthur Knowlton"
+      person_id: "7116"
+    - department: "direction"
+      role: "Dance and Ensemble Staging"
+      name: "Carey and Davis"
+      person_id: "pbp-careyanddavis"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
   producers:
     - role: "producer"
+      name: "Allan K Foster"
+      person_id: "3682"
+    - role: "Producer"
       name: "Allan K Foster"
       person_id: "3682"
   crew: []
@@ -441,6 +481,7 @@ sources:
 | --- | --- |
 | Opened | 1933-04-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-04-08 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -458,6 +499,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Jockey/2nd Jockey | The Two Chesterfields |
 | Caesar/Cicero | Jones  Allen |
+| Caesar/Cicero | Jones &amp; Allen |
 | Clara | Hannah Sylvester |
 | Drum Major | J Mardo Brown |
 | Edward Holton | Lorenzo Tucker |
@@ -467,6 +509,7 @@ No pre-Broadway engagement recorded.
 | Harlem Dan | Robert Underwood |
 | Hot Cakes | Bunny Allen |
 | Hummin' Sam | "Baby" Gertrude Cox |
+| Hummin' Sam | Gertrude "Baby" Cox |
 | Lady of the Ensemble | Catherine Upshaw |
 | Lady of the Ensemble | Charlotte Cheek |
 | Lady of the Ensemble | Connie Thompson |
@@ -490,6 +533,7 @@ No pre-Broadway engagement recorded.
 | Madge Carter | Madeline Belt |
 | Mae Carter | Flo Brown |
 | Mamaraldae | Mary Mason |
+| Mike | Sandy |
 | Miss Jitters | Louise Cook |
 | Mr. Carter | Al Watts |
 | Mr. Conners | John Lee |
@@ -509,28 +553,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jimmie Davis |
+| Orchestration | Arthur Knowlton |
 | composer | Alexander Hill |
 | musical director | Jimmie Davis |
 | orchestrator | Arthur Knowlton |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Dance and Ensemble Staging | Carey and Davis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Allan K Foster |
 | producer | Allan K Foster |
 
 ## Stage Crew
@@ -545,6 +599,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Eileen Nutter |
+| Lyrics | Alexander Hill |
+| Music | Alexander Hill |
+| Source Material (the play "In Old Kentucky") | Charles T Dazey |
+| Uncredited Direction | Allan K Foster |
 | bookwriter | Eileen Nutter |
 
 ## Box Office

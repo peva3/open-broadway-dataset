@@ -114,12 +114,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Moon"
+      performer: "Courtney White"
+      person_id: "19915"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Richard Z Segal"
+      person_id: "93281"
+    - department: "direction"
+      role: "Director"
       name: "Richard Z Segal"
       person_id: "93281"
     - department: "design"
@@ -130,8 +141,19 @@ people:
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Bolton Wilder"
+      person_id: "12370"
   producers:
     - role: "producer"
+      name: "Hal A Salzman"
+      person_id: "42856"
+    - role: "Producer"
       name: "Hal A Salzman"
       person_id: "42856"
   crew: []
@@ -199,6 +221,7 @@ sources:
 | --- | --- |
 | Opened | 1939-12-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-12-21 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -223,6 +246,7 @@ No pre-Broadway engagement recorded.
 | General F | John Foster |
 | Miles | Robert Busch |
 | Mr. Moon | A Courtney White |
+| Mr. Moon | Courtney White |
 | Olaf | Alan Fleming |
 | Rose | Miriam Stone |
 | Wolf | Charles Powers |
@@ -233,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -241,12 +269,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Z Segal |
 | director (staging) | Richard Z Segal |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Bolton Wilder |
+| Scenic Design | Cirker &amp; Robbins |
 | lighting designer | Bolton Wilder |
 | scenic designer | Cirker  Robbins |
 
@@ -254,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Hal A Salzman |
 | producer | Hal A Salzman |
 
 ## Stage Crew
@@ -268,6 +300,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lawrence Joseph Dugan |
 | playwright | Lawrence Joseph Dugan |
 
 ## Box Office

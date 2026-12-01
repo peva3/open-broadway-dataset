@@ -107,6 +107,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gino"
+      performer: "Richard Conte"
+      person_id: "pbp-richardconte"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luigi"
+      performer: "Joe De Santis"
+      person_id: "56289"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,11 +129,22 @@ people:
       role: "director (staging)"
       name: "Luther Greene"
       person_id: "70249"
+    - department: "direction"
+      role: "Staging"
+      name: "Luther Greene"
+      person_id: "70249"
     - department: "design"
       role: "scenic designer"
       name: "Paul Morrison"
       person_id: "87854"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+  producers:
+    - role: "Producer"
+      name: "Luther Greene"
+      person_id: "70249"
   crew: []
   orchestra: []
   replacements: []
@@ -185,6 +210,7 @@ sources:
 | --- | --- |
 | Opened | 1941-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-12-13 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -204,8 +230,10 @@ No pre-Broadway engagement recorded.
 | Carmella | Rita Piazza |
 | Dadish | Joseph Julian |
 | Gino | Nicholas Conte |
+| Gino | Richard Conte |
 | Grace | Helen Waren |
 | Ilio | Silvio Minciotti |
+| Luigi | Joe De Santis |
 | Luigi | Joseph De Santis |
 | Nick | Lou Polan |
 | Rose | Hildegarde Halliday |
@@ -218,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,17 +258,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Luther Greene |
 | director (staging) | Luther Greene |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Paul Morrison |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Luther Greene |
 
 ## Stage Crew
 
@@ -250,6 +286,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alexander Greendale |
 | playwright | Alexander Greendale |
 
 ## Box Office

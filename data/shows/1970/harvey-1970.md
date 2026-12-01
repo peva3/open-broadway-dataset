@@ -13,13 +13,13 @@ dates:
   opening: "1970-02-24"
   closing: "1970-05-02"
 counts:
-  previews: null
+  previews: 8
   performances: 79
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1970-02-24"
       end: "1970-05-02"
@@ -128,7 +128,45 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Veta Louise Simmons"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duane Wilson"
+      performer: "Jesse White"
+      person_id: "55135"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Veta Louise Simmons"
+      performer: "Dorothy Blackburn"
+      person_id: "24882"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Omar Gaffney; William R. Chumley, M.D."
+      performer: "Alexander Clark Jr."
+      person_id: "2598"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Chumley; Mrs. Ethel Chauvenet; Myrtle Mae Simmons; Ruth Kelly, R.N."
+      performer: "Zoe Kamitses"
+      person_id: "112618"
+      covers: null
+      start: null
+      end: null
+    - character: "Duane Wilson; E. J. Lofgren; Lyman Sanderson, M.D."
+      performer: "Don Lamb"
+      person_id: "24017"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -140,6 +178,18 @@ people:
       role: "managing director"
       name: "T Edward Hambleton"
       person_id: "102772"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Managing Director"
+      name: "T Edward Hambleton"
+      person_id: "102772"
+    - department: "direction"
+      role: "Executive Director"
+      name: "Jean Dalrymple"
+      person_id: "53503"
     - department: "design"
       role: "lighting designer"
       name: "James Tilton"
@@ -148,12 +198,39 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Executive Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
     - role: "production stage manager"
+      name: "Don Lamb"
+      person_id: "24017"
+    - role: "Production Stage Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "Production Stage Manager"
       name: "Don Lamb"
       person_id: "24017"
   orchestra: []
@@ -188,7 +265,7 @@ awards:
     result: "nominated"
     recipient: "Helen Hayes"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-helenhayes"
     productions:
       - "Harvey - Revival"
     production_ids:
@@ -202,11 +279,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -231,7 +306,7 @@ sources:
 
 # Harvey
 
-*Revival play · opened 24 February 1970 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 24 February 1970 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -243,11 +318,12 @@ Harvey is a 1944 play by the American playwright Mary Chase, who received the Pu
 | --- | --- |
 | Opened | 1970-02-24 |
 | Previewed from | — |
+| Previews | 8 |
 | Closed | 1970-05-02 |
 | Performances | 79 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -259,6 +335,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Betty Chumley | Peggy Pope |
+| Duane Wilson | Jesse White |
 | Duane Wilson | "ii" Jesse White |
 | E. J. Lofgren | Dort Clark |
 | Elwood P. Dowd | James Stewart |
@@ -271,13 +348,23 @@ No pre-Broadway engagement recorded.
 | Ruth Kelly | Zoe Kamitses |
 | Ruth Kelly, R.N. | Mariclare Costello |
 | Veta Louise Simmons | "i" Helen Hayes |
+| Veta Louise Simmons | Helen Hayes |
 | William R. Chumley, M.D. | Henderson Forsythe |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Betty Chumley; Mrs. Ethel Chauvenet; Myrtle Mae Simmons; Ruth Kelly, R.N. | Zoe Kamitses | Understudy/Swing |
+| Duane Wilson; E. J. Lofgren; Lyman Sanderson, M.D. | Don Lamb | Understudy/Swing |
+| Judge Omar Gaffney; William R. Chumley, M.D. | Alexander Clark Jr. | Understudy/Swing |
+| Veta Louise Simmons | Dorothy Blackburn | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -287,6 +374,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Porter |
+| Executive Director | Jean Dalrymple |
+| Managing Director | T Edward Hambleton |
 | director | Stephen Porter |
 | managing director | T Edward Hambleton |
 
@@ -294,6 +384,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
 | costume designer | Nancy Potts |
 | lighting designer | James Tilton |
 
@@ -301,6 +394,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Executive Producer | Alfred De Liagre, Jr. |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Alfred De Liagre, Jr., The American National Theatre and Academy |
 | press representative | Sol Jacobson |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -308,6 +404,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bruce A Hoover, Don Lamb |
 | production stage manager | Don Lamb |
 
 ## Orchestra
@@ -318,6 +415,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mary Chase |
 | playwright | Mary Chase |
 
 ## Box Office
@@ -346,13 +444,12 @@ When Elwood shows up at the sanitarium looking for his lost friend Harvey, it se
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

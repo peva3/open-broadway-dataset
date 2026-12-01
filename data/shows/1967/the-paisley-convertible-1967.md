@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-01-21"
   opening: "1967-02-11"
   closing: "1967-02-18"
 counts:
-  previews: null
+  previews: 18
   performances: 9
   intermissions: 0
 runtime_minutes: null
@@ -58,12 +58,69 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ralph Keppleman"
+      performer: "Jed Allan"
+      person_id: "54120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Rodgers"
+      performer: "Bill Bixby"
+      person_id: "11044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy Rodgers"
+      performer: "Joyce Bulifant"
+      person_id: "60490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meg Tynan"
+      performer: "Marsha Hunt"
+      person_id: "74946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia Greer"
+      performer: "Betsy von Furstenberg"
+      person_id: "10407"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Charlie Rodgers; Ralph Keppleman"
+      performer: "Richard Hoffman"
+      person_id: "pbp-richardhoffman"
+      covers: null
+      start: null
+      end: null
+    - character: "Meg Tynan"
+      performer: "Jen Nelson"
+      person_id: "54395"
+      covers: null
+      start: null
+      end: null
+    - character: "Amy Rodgers; Sylvia Greer"
+      performer: "Mary Rausch"
+      person_id: "pbp-maryrausch"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "James Hammerstein"
+      person_id: "51616"
+    - department: "direction"
+      role: "Director"
       name: "James Hammerstein"
       person_id: "51616"
     - department: "design"
@@ -74,12 +131,30 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
   producers:
     - role: "producer"
       name: "Michael Ellis"
       person_id: "78632"
+    - role: "Producer"
+      name: "Michael Ellis"
+      person_id: "78632"
   crew:
     - role: "production stage manager"
+      name: "Perry Bruskin"
+      person_id: "88929"
+    - role: "Production Stage Manager"
       name: "Perry Bruskin"
       person_id: "88929"
   orchestra: []
@@ -113,12 +188,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -144,7 +216,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1967-02-11 |
-| Previewed from | — |
+| Previewed from | 1967-01-21 |
+| Previews | 18 |
 | Closed | 1967-02-18 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -160,16 +233,29 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Amy Rodgers | Joyce Bulifant |
+| Charlie Rodgers | Bill Bixby |
+| Meg Tynan | Marsha Hunt |
 | Performer | Betsy von Furstenberg |
 | Performer | Bill Bixby |
 | Performer | Joyce Bulifant |
 | Performer | Marsha Hunt |
+| Ralph Keppleman | Jed Allan |
+| Sylvia Greer | Betsy von Furstenberg |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amy Rodgers; Sylvia Greer | Mary Rausch | Understudy/Swing |
+| Charlie Rodgers; Ralph Keppleman | Richard Hoffman | Understudy/Swing |
+| Meg Tynan | Jen Nelson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -179,12 +265,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Hammerstein |
 | director | James Hammerstein |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Alvin Colt |
 | scenic designer | Jo Mielziner |
 
@@ -192,12 +282,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | David P Rothenberg, Joel Kudler |
+| Producer | Michael Ellis |
 | producer | Michael Ellis |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Perry Bruskin |
 | production stage manager | Perry Bruskin |
 
 ## Orchestra
@@ -208,6 +301,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Cauley |
 | playwright | Harry Cauley |
 
 ## Box Office
@@ -228,8 +322,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -237,7 +329,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

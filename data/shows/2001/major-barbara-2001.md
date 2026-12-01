@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-06-15"
   opening: "2001-07-12"
   closing: "2001-09-16"
 counts:
-  previews: null
+  previews: 32
   performances: 74
   intermissions: 0
 runtime_minutes: null
@@ -184,7 +184,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Charles Lomax; Snobby Price"
+      performer: "Brennan Brown"
+      person_id: "12748"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny Hill; Sarah Undershaft"
+      performer: "Jen Davis"
+      person_id: "54393"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Britomart Undershaft"
+      performer: "Beth Dixon"
+      person_id: "10290"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew Undershaft; Peter Shirley"
+      performer: "Robert Elliott"
+      person_id: "94050"
+      covers: null
+      start: null
+      end: null
+    - character: "Adolphus Cusins; Bill Walker"
+      performer: "James Gale"
+      person_id: "51542"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Baines; Rummy Mitchens"
+      performer: "Lucy Martin"
+      person_id: "70037"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara Undershaft"
+      performer: "Henny Russell"
+      person_id: "45887"
+      covers: null
+      start: null
+      end: null
+    - character: "Bilton; Morrison; Stephen Undershaft"
+      performer: "Brian Shoaf"
+      person_id: "12952"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -212,6 +260,54 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Drama League/Roundabout Assistant Director"
+      name: "Julie Hamberg"
+      person_id: "pbp-juliehamberg"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Glenn Merwede"
+      person_id: "40983"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Casting Director"
+      name: "Amy Christopher"
+      person_id: "4348"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -228,10 +324,41 @@ people:
       role: "hair and wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Matthew Piercy"
+      person_id: "76755"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Matt Mezick"
+      person_id: "pbp-mattmezick"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Denise Yaney"
@@ -239,6 +366,12 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
   replacements: []
 box_office:
@@ -339,11 +472,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -380,7 +510,8 @@ The play script displays typical Shavian techniques in the omission of apostroph
 | Field | Value |
 | --- | --- |
 | Opened | 2001-07-12 |
-| Previewed from | — |
+| Previewed from | 2001-06-15 |
+| Previews | 32 |
 | Closed | 2001-09-16 |
 | Performances | 74 |
 | Intermissions | 0 |
@@ -423,7 +554,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adolphus Cusins; Bill Walker | James Gale | Understudy/Swing |
+| Andrew Undershaft; Peter Shirley | Robert Elliott | Understudy/Swing |
+| Barbara Undershaft | Henny Russell | Understudy/Swing |
+| Bilton; Morrison; Stephen Undershaft | Brian Shoaf | Understudy/Swing |
+| Charles Lomax; Snobby Price | Brennan Brown | Understudy/Swing |
+| Jenny Hill; Sarah Undershaft | Jen Davis | Understudy/Swing |
+| Lady Britomart Undershaft | Beth Dixon | Understudy/Swing |
+| Mrs. Baines; Rummy Mitchens | Lucy Martin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -435,6 +579,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Sullivan |
+| Drama League/Roundabout Assistant Director | Julie Hamberg |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Casting Director | Amy Christopher |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
+| Technical Director | Glenn Merwede |
 | director | Daniel Sullivan |
 | roundabout associate artistic director | Scott Ellis |
 | roundabout casting director | Amy Christopher |
@@ -445,6 +601,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Matthew Piercy |
+| Assistant Sound Design | Matt Mezick |
+| Associate Costume Design | MaryAnn D Smith |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | John Lee Beatty |
 | costume designer | Jane Greenwood |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Brian MacDevitt |
@@ -454,6 +617,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jean Haring |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Cindy Valk, Jackie Green, Karalee Dawn, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | company manager | Jean Haring |
 | press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -463,6 +631,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Denise Yaney |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 
@@ -474,6 +644,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Eric Renschler |
+| Dialect Coach | Kate Wilson |
+| Original Music | Dan Moses Schreier |
+| Production Coordinator | Kelly A Saxon |
+| Technical Supervisor | Steve Beers |
+| Writer | George Bernard Shaw |
 | dialect coach | Kate Wilson |
 | playwright | George Bernard Shaw |
 | production coordinator | Kelly A Saxon |
@@ -514,14 +690,10 @@ According to tradition, the heir to the Undershaft fortune must be an orphan who
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

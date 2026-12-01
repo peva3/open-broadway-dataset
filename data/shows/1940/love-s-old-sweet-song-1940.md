@@ -240,6 +240,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ella Yearling"
+      performer: "May Grimes"
+      person_id: "77654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Yearling"
+      performer: "Eric Roberts"
+      person_id: "31236"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,18 +262,37 @@ people:
       role: "composer (incidental music)"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "direction"
       role: "director (staging)"
       name: "William Saroyan"
       person_id: "111452"
+    - department: "direction"
+      role: "Staging"
+      name: "William Saroyan"
+      person_id: "111452"
+    - department: "direction"
+      role: "Staging"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -325,6 +358,7 @@ sources:
 | --- | --- |
 | Opened | 1940-05-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-06-08 |
 | Performances | 44 |
 | Intermissions | 0 |
@@ -348,9 +382,11 @@ No pre-Broadway engagement recorded.
 | David F. Windmore | Alan Hewitt |
 | Demetrios | Angi O Poulos |
 | Ella Yearling | Mae Grimes |
+| Ella Yearling | May Grimes |
 | Elsa Wax | Beatrice Newport |
 | Georgie Americanos | Peter Fernandez |
 | Harry Yearling | Michael Artist |
+| Henry Yearling | Eric Roberts |
 | Henry Yearling | Eric Roberts |
 | Jesse Yearling | Jackie Ayers |
 | Lemmie Yearling | Bob White |
@@ -377,28 +413,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Eddie Dowling, William Saroyan |
 | director (staging) | William Saroyan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -413,6 +457,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Eddie Dowling |
+| Production Supervisor | Armina Marshall, Lawrence Langner, Theresa Helburn |
+| Writer | William Saroyan |
 | playwright | William Saroyan |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-03-15"
-  closing: null
+  closing: "1927-04-23"
 counts:
   previews: null
   performances: 47
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Central Theatre"
+    - name: "Ritz Theatre"
       city: "New York"
       start: "1927-03-15"
-      end: null
+      end: "1927-04-23"
       note: null
   pre_broadway:
     flagged: false
@@ -94,10 +94,20 @@ people:
       role: "director (staging)"
       name: "Louis Mann"
       person_id: "69186"
+    - department: "direction"
+      role: "Staging"
+      name: "Louis Mann"
+      person_id: "69186"
   producers:
     - role: "producer"
       name: "A L Jones"
       person_id: "254"
+    - role: "Producer"
+      name: "Morris Green"
+      person_id: "81858"
+    - role: "Producer"
+      name: "Al Jones"
+      person_id: "1610"
   crew: []
   orchestra: []
   replacements: []
@@ -133,7 +143,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -160,7 +169,7 @@ sources:
 
 # That French Lady
 
-*Original play · opened 15 March 1927 at the Central Theatre, New York*
+*Original play · opened 15 March 1927 at the Ritz Theatre, New York*
 
 ## Summary
 
@@ -173,12 +182,13 @@ It was based on a play by William Hurlbut, The Strange Woman and was played on B
 | --- | --- |
 | Opened | 1927-03-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-04-23 |
 | Performances | 47 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Central Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Ritz Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -203,6 +213,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -211,6 +225,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Louis Mann |
 | director (staging) | Louis Mann |
 
 ## Design
@@ -221,6 +236,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Al Jones, Morris Green |
 | producer | A L Jones |
 
 ## Stage Crew
@@ -235,6 +251,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Neil Twomey, Samuel Shipman |
 | playwright | Neil Twomey |
 
 ## Box Office
@@ -255,7 +272,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -94,6 +94,14 @@ people:
       role: "director"
       name: "Michael Smuin"
       person_id: "79189"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Smuin"
+      person_id: "79189"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Smuin"
+      person_id: "79189"
     - department: "design"
       role: "costume designer"
       name: "Arturo Ceballos"
@@ -114,10 +122,37 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Arturo Ceballos"
+      person_id: "7434"
+    - department: "design"
+      role: "Revolutionary / Album Cover Scene Costume Design"
+      name: "Dona Granata"
+      person_id: "24149"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Charlie Beal"
+      person_id: "17198"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Asher / Krost Management"
+      person_id: "pbp-asherkrostmanagement"
   crew:
     - role: "production manager"
       name: "Lonnie McKenzie"
@@ -125,10 +160,55 @@ people:
     - role: "stage manager"
       name: "Randy Post"
       person_id: "91388"
+    - role: "Production Manager"
+      name: "Lonnie McKenzie"
+      person_id: "68490"
+    - role: "Assistant Production Manager"
+      name: "Roy Snyder"
+      person_id: "pbp-roysnyder"
+    - role: "Stage Manager"
+      name: "Randy Post"
+      person_id: "91388"
   orchestra:
     - instrument: "violin"
       performer: "Ildefonso Moya"
       person_id: "48126"
+      chair: null
+    - instrument: "Guitarra"
+      performer: "Rafael Palomar"
+      person_id: "pbp-rafaelpalomar"
+      chair: null
+    - instrument: "Guitarra"
+      performer: "Gilberto Puente"
+      person_id: "pbp-gilbertopuente"
+      chair: null
+    - instrument: "Guitarron"
+      performer: "Nati Santiago"
+      person_id: "pbp-natisantiago"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ildefonso Moya"
+      person_id: "48126"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jose Martinez"
+      person_id: "pbp-josemartinez"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mario A. de Santiago"
+      person_id: "pbp-marioadesantiago"
+      chair: null
+    - instrument: "Violin"
+      performer: "Francisco Gonzalez"
+      person_id: "pbp-franciscogonzalez"
+      chair: null
+    - instrument: "Violin"
+      performer: "Juan Biurquiz"
+      person_id: "pbp-juanbiurquiz"
+      chair: null
+    - instrument: "Violin"
+      performer: "Daniel Martinez"
+      person_id: "pbp-danielmartinez"
       chair: null
   replacements: []
 box_office:
@@ -207,6 +287,7 @@ sources:
 | --- | --- |
 | Opened | 1988-07-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1988-07-30 |
 | Performances | 18 |
 | Intermissions | 0 |
@@ -237,6 +318,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -245,12 +330,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Smuin |
+| Director | Michael Smuin |
 | director | Michael Smuin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Peggy Eisenhauer |
+| Assistant Scenic Design | Charlie Beal |
+| Costume Design | Arturo Ceballos |
+| Lighting Design | Jules Fisher |
+| Revolutionary / Album Cover Scene Costume Design | Dona Granata |
+| Scenic Design | Tony Walton |
 | assistant lighting designer | Peggy Eisenhauer |
 | assistant scenic designer | Charlie Beal |
 | costume designer | Arturo Ceballos |
@@ -261,12 +354,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Peter Cromarty |
+| Producer | Asher / Krost Management |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Manager | Roy Snyder |
+| Production Manager | Lonnie McKenzie |
+| Stage Manager | Randy Post |
 | production manager | Lonnie McKenzie |
 | stage manager | Randy Post |
 
@@ -274,12 +372,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Guitarra | Gilberto Puente, Rafael Palomar |
+| Guitarron | Nati Santiago |
+| Violin | Daniel Martinez, Francisco Gonzalez, Ildefonso Moya, Jose Martinez, Juan Biurquiz, Mario A. de Santiago |
 | violin | Ildefonso Moya |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Arpa | Arturo Mendoza |
+| Maestro | Ruben Fuentes |
+| Manager | Peter Asher |
+| Presenter | Tecate Imported Beer |
+| Tour Manager for Asher / Krost Management | José Delgado |
+| Trompeta | Federico Torres, Rigoberto Mercado |
+| Vihuela | Victor Cardenas |
 | presenter | Tecate Imported Beer |
 
 ## Box Office

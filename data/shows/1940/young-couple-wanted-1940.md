@@ -107,12 +107,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Muhlen"
+      performer: "Ruth McDevitt"
+      person_id: "97314"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Martin Gabel"
+      person_id: "75255"
     - department: "design"
       role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -120,6 +135,9 @@ people:
       name: "Carly Wharton"
       person_id: "14584"
     - role: "producer"
+      name: "Jerome Mayer"
+      person_id: "54825"
+    - role: "Producer"
       name: "Jerome Mayer"
       person_id: "54825"
   crew: []
@@ -187,6 +205,7 @@ sources:
 | --- | --- |
 | Opened | 1940-01-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-02-03 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -209,6 +228,7 @@ No pre-Broadway engagement recorded.
 | George Jones | J Richard Jones |
 | Jed Jones | Hugh Marlowe |
 | Lewis Champion | Lloyd Gough |
+| Miss Muhlen | Ruth McDevitt |
 | Miss Muhlen | Ruth Thane McDevitt |
 | Mr. Daly | John Adair |
 | Mrs. Daly | Zamah Cunningham |
@@ -220,24 +240,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Martin Gabel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jerome Mayer |
 | producer | Jerome Mayer |
 | producer (in association with) | Carly Wharton |
 
@@ -253,6 +281,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association with | Martin Gabel |
+| Produced in Association With | Carly Wharton |
+| Writer | Arthur Wilmurt |
 | playwright | Arthur Wilmurt |
 
 ## Box Office

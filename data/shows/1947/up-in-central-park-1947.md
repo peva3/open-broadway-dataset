@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1947-05-19"
-  closing: null
+  closing: "1947-05-31"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1947-05-19"
-      end: null
+      end: "1947-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Governess; Maid"
+      performer: "Louise Holden"
+      person_id: "69485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Organ Grinder; The Gnome"
+      performer: "Kenneth Owen"
+      person_id: "63411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Jones; Mayor A. Oakey Hall"
+      performer: "Rowan Tudor"
+      person_id: "96440"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -270,6 +291,14 @@ people:
       role: "musical director"
       name: "William Parson"
       person_id: "111296"
+    - department: "music"
+      role: "Musical Director"
+      name: "William Parson"
+      person_id: "111296"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "Helen Tamaris"
@@ -278,6 +307,18 @@ people:
       role: "director (staging)"
       name: "Sammy Lambert"
       person_id: "98280"
+    - department: "direction"
+      role: "Director"
+      name: "John Kennedy"
+      person_id: "57874"
+    - department: "direction"
+      role: "Staging"
+      name: "Sammy Lambert"
+      person_id: "98280"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Helen Tamaris"
+      person_id: "45631"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schraps"
@@ -286,8 +327,27 @@ people:
       role: "lighting designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schraps"
+      person_id: "31578"
   producers:
     - role: "producer"
+      name: "Michael Todd"
+      person_id: "79229"
+    - role: "Producer"
       name: "Michael Todd"
       person_id: "79229"
   crew: []
@@ -325,7 +385,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -367,12 +426,13 @@ He falls in love with the daughter of one of the Boss’ ward heelers, who marri
 | --- | --- |
 | Opened | 1947-05-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1947-05-31 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -393,6 +453,8 @@ No pre-Broadway engagement recorded.
 | Fanny Morris | Janet Roland |
 | First Child | Joanne Lally |
 | George | George Bockman |
+| George Jones; Mayor A. Oakey Hall | Rowan Tudor |
+| Governess; Maid | Louise Holden |
 | Headwaiter | John Quigg |
 | James Fisk, Jr. | Jack Howard |
 | Joe Stewart | Jack Stanton |
@@ -404,6 +466,7 @@ No pre-Broadway engagement recorded.
 | Newsboy | Hobart Streiford |
 | Organ Grinder | Edward Pate |
 | Organ Grinder | Kenneth Owen |
+| Organ Grinder; The Gnome | Kenneth Owen |
 | Peter Sweeney | Harry Meehan |
 | Porter | John Thorne |
 | Richard Connolly | George C Lane |
@@ -421,10 +484,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Walker |
+| Musical Director | William Parson |
 | lyricist | Dorothy Fields |
 | musical director | William Parson |
 | orchestrator | Don Walker |
@@ -433,6 +502,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Helen Tamaris |
+| Director | John Kennedy |
+| Staging | Sammy Lambert |
 | choreographer | Helen Tamaris |
 | director (staging) | Sammy Lambert |
 
@@ -440,6 +512,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schraps, Grace Houston |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Ernest Schraps |
 | lighting designer | Howard Bay |
 
@@ -447,6 +522,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Todd |
 | producer | Michael Todd |
 
 ## Stage Crew
@@ -461,6 +537,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sigmund Romberg |
+| Writer | Dorothy Fields, Herbert Fields |
 | bookwriter | Herbert Fields |
 
 ## Box Office
@@ -481,7 +559,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

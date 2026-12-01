@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-01-07"
-  closing: null
+  closing: "1929-01-19"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Erlanger's Theatre"
       city: "New York"
       start: "1929-01-07"
-      end: null
+      end: "1929-01-19"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hanson"
+      performer: "Ted Newton"
+      person_id: "103257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donovan"
+      performer: "Jack Williams"
+      person_id: "90513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,8 +129,15 @@ people:
       role: "director (staging)"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Staging"
+      name: "Sam Forrest"
+      person_id: "98082"
   producers:
     - role: "producer"
+      name: "George M Cohan"
+      person_id: "39064"
+    - role: "Producer"
       name: "George M Cohan"
       person_id: "39064"
   crew: []
@@ -155,7 +176,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +205,13 @@ sources:
 | --- | --- |
 | Opened | 1929-01-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-19 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Erlanger's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -204,6 +225,8 @@ No pre-Broadway engagement recorded.
 | Ann Carter | Phyllis Povah |
 | Charles Carter | Frank Rowan |
 | Donovan | Jack Williams |
+| Donovan | Jack Williams |
+| Hanson | Ted Newton |
 | Hanson | Theodore Newton |
 | Henry Carter | John T Doyle |
 | James Belden | Allyn Morgan Joslyn |
@@ -218,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sam Forrest |
 | director (staging) | Sam Forrest |
 
 ## Design
@@ -236,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George M Cohan |
 | producer | George M Cohan |
 
 ## Stage Crew
@@ -250,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | AE Thomas |
 | playwright | A E Thomas |
 
 ## Box Office
@@ -270,7 +300,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

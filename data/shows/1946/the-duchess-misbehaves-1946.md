@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1946-02-13"
+      end: "1946-02-16"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Adelphi Theatre"
-        city: "London"
-        start: "1946-02-13"
-        end: "1946-02-16"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -170,6 +170,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chrystal Shalimar; Duchess of Alba"
+      performer: "Audrey Christie"
+      person_id: "7604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pablo; Paul"
+      performer: "Larry Douglas"
+      person_id: "64682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butterfly; Mariposa"
+      performer: "Penny Edwards"
+      person_id: "88776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goya; Woonsocket"
+      performer: "Joey Faye"
+      person_id: "56655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Kiester"
+      performer: "Paula Laurence"
+      person_id: "88147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fitzgerald; Roberto"
+      performer: "James MacColl"
+      person_id: "51846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franchot; Messenger"
+      performer: "Buddy Ferraro"
+      person_id: "13421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Al H Downing"
+      person_id: "1594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amber; Woman"
+      performer: "Grace Hayle"
+      person_id: "41551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manicurist; Model"
+      performer: "Joanne Jaap"
+      person_id: "56128"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -182,8 +252,43 @@ people:
       role: "composer (additional)"
       name: "Manuel De Falla"
       person_id: "71908"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles Sanford"
+      person_id: "16946"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "H Clay Warnick"
+      person_id: "42547"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Manulis"
+      person_id: "75312"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Tapps"
+      person_id: "39468"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert A Ostrander"
+      person_id: "1992"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Carlton Winckler"
+      person_id: "14572"
   producers:
     - role: "producer"
+      name: "A P Waxman"
+      person_id: "305"
+    - role: "Producer"
       name: "A P Waxman"
       person_id: "305"
   crew: []
@@ -218,13 +323,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -233,7 +336,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -246,7 +348,7 @@ sources:
 
 # The Duchess Misbehaves
 
-*Original musical · opened 13 February 1946 at the Adelphi Theatre, London*
+*Original musical · opened 13 February 1946 at the Adelphi Theatre, New York*
 
 ## Run
 
@@ -254,20 +356,17 @@ sources:
 | --- | --- |
 | Opened | 1946-02-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-02-16 |
 | Performances | 5 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Adelphi Theatre | London | 1946-02-13 | 1946-02-16 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -279,18 +378,28 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | 2nd Girl | Ethel Madson |
 | 2nd Sister | Mildred Boyd |
 | 3rd Sister | Edith Boyd |
+| Amber; Woman | Grace Hayle |
 | Ass't Tailor | Bernie Williams |
 | Barber | Paul Marten |
+| Butterfly; Mariposa | Penny Edwards |
 | Chrystal Shalimar | Audrey Christie |
+| Chrystal Shalimar; Duchess of Alba | Audrey Christie |
 | Fitzgerald | James MacColl |
+| Fitzgerald; Roberto | James MacColl |
+| Franchot; Messenger | Buddy Ferraro |
+| Goya; Woonsocket | Joey Faye |
+| Manicurist; Model | Joanne Jaap |
 | Mariposa | Penny Edwards |
 | Messenger | Buddy Ferraro |
+| Miss Kiester | Paula Laurence |
 | Model | Joanne Jaap |
 | Neville Goldglitter | Philip Tonge |
 | Pablo | Larry Douglas |
+| Pablo; Paul | Larry Douglas |
 | Performer | Joey Faye |
 | Performer | Paula Laurence |
 | Reporter | Al Downing |
+| Reporter | Al H Downing |
 | Tailor | Ken Martin |
 | Woman | Grace Hayle |
 
@@ -300,25 +409,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Charles Sanford |
+| Orchestrator | Don Walker |
+| Vocal Arrangements | H Clay Warnick |
 | composer (additional) | Manuel De Falla |
 | lyricist | Gladys Shelley |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | George Tapps |
+| Director | Martin Manulis |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Willa Kim |
+| Lighting Design | Carlton Winckler |
+| Scenic Design | Albert A Ostrander |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | A P Waxman |
 | producer | A P Waxman |
 
 ## Stage Crew
@@ -333,6 +457,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dialogue | Joe Bigelow |
+| Book | Gladys Shelley |
+| Lyrics | Gladys Shelley |
+| Music | Dr. Frank Black |
 | bookwriter (additional) | Joe Bigelow |
 
 ## Box Office
@@ -354,7 +482,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -363,9 +490,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

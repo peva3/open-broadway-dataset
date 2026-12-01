@@ -9,7 +9,7 @@ production_type: null
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-10-22"
   opening: "1973-10-25"
   closing: "1973-12-29"
 counts:
@@ -86,12 +86,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "The Girl"
+      performer: "Amy Levitt"
+      person_id: "4396"
+      covers: null
+      start: null
+      end: null
+    - character: "The Woman"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      covers: null
+      start: null
+      end: null
+    - character: "The Young Man"
+      performer: "Everett McGill"
+      person_id: "33071"
+      covers: null
+      start: null
+      end: null
+    - character: "The Man"
+      performer: "Sydney Walker"
+      person_id: "102585"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Director"
       name: "Ellis Rabb"
       person_id: "30110"
     - department: "design"
@@ -106,8 +134,23 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Producer"
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
@@ -117,6 +160,12 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "Everett McGill"
+      person_id: "33071"
   orchestra: []
   replacements: []
 box_office:
@@ -163,11 +212,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -203,7 +250,8 @@ Veronica's Room is a theatrical play by Ira Levin (the author best known for Ros
 | Field | Value |
 | --- | --- |
 | Opened | 1973-10-25 |
-| Previewed from | — |
+| Previewed from | 1973-10-22 |
+| Previews | unknown |
 | Closed | 1973-12-29 |
 | Performances | 75 |
 | Intermissions | 0 |
@@ -232,7 +280,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Girl | Amy Levitt | Understudy/Swing |
+| The Man | Sydney Walker | Understudy/Swing |
+| The Woman | Nancy Marchand | Understudy/Swing |
+| The Young Man | Everett McGill | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -242,12 +299,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ellis Rabb |
 | director | Ellis Rabb |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | John Gleason |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Nancy Potts |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -256,6 +317,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Matthew Serino |
+| Company Manager | Martin Cohen |
+| General Manager | Ben Rosenberg |
+| General Press Representative | Ruth Cage |
+| Press Assistant | Joshua Ellis |
+| Producer | Morton Gottlieb |
 | advertising | Matthew Serino |
 | company manager | Martin Cohen |
 | general manager | Ben Rosenberg |
@@ -267,6 +334,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Everett McGill |
 | production stage manager | Warren Crane |
 | stage manager | Everett McGill |
 
@@ -278,6 +347,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Writer | Ira Levin |
 | assistant to miss potts | Patricia Adshead |
 | assistant to mr. gleason | Shirley Prendergast |
 | assistant to mr. schmidt | Paul Zalon |
@@ -312,14 +383,13 @@ It is revealed that the older man and woman are in fact Veronica and Conrad, whi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

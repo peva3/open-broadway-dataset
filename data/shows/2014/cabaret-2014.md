@@ -13,8 +13,8 @@ dates:
   opening: "2014-04-24"
   closing: "2015-03-29"
 counts:
-  previews: null
-  performances: 0
+  previews: 35
+  performances: 388
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -177,7 +177,157 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Sienna Miller"
+      person_id: "100207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emma Stone"
+      person_id: "pbp-emmastone"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fräulein Schneider"
+      performer: "Linda Emond"
+      person_id: "67741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fräulein Kost; Fritzie"
+      performer: "Gayle Rankin"
+      person_id: "37850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hani Furstenberg"
+      person_id: "43039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lulu; Two Ladies Dancer"
+      performer: "Kaleigh Cronin"
+      person_id: "61712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman; Customs Officer; Max"
+      performer: "Benjamin Eakeley"
+      person_id: "9387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frenchie; Gorilla"
+      performer: "Andrea Goss"
+      person_id: "4579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby; Two Ladies Dancer"
+      performer: "Leeds Hill"
+      person_id: "65776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosie"
+      performer: "Jane Pfitsch"
+      person_id: "52718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hans; Rudy"
+      performer: "Evan D. Siegel"
+      person_id: "pbp-evandsiegel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy Soprano (recording)"
+      performer: "Alex Bowen"
+      person_id: "2458"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fräulein Schneider"
+      performer: "Kristie Dale Sanders"
+      person_id: "64149"
+      covers: null
+      start: null
+      end: null
+    - character: "Herr Schultz"
+      performer: "Philip Hoffman"
+      person_id: "89746"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Will Carlyon"
+      person_id: "109933"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Emcee"
+      performer: "Caleb Damschroder"
+      person_id: "13991"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kelly Paredes"
+      person_id: "63101"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Fräulein Kost"
+      performer: "Stacey Sipowicz"
+      person_id: "100749"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Bowles"
+      performer: "Andrea Goss"
+      person_id: "4579"
+      covers: null
+      start: null
+      end: null
+    - character: "Clifford Bradshaw; Ernst Ludwig"
+      performer: "Benjamin Eakeley"
+      person_id: "9387"
+      covers: null
+      start: null
+      end: null
+    - character: "Emcee"
+      performer: "Leeds Hill"
+      person_id: "65776"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Bowles; Fräulein Kost"
+      performer: "Kaleigh Cronin"
+      person_id: "61712"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernst Ludwig; Clifford Bradshaw"
+      performer: "Dylan Paul"
+      person_id: "26005"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -199,6 +349,30 @@ people:
       person_id: "78695"
     - department: "music"
       role: "musical director"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Maggie Torre"
+      person_id: "71657"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Maggie Torre"
+      person_id: "71657"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Dance and Incidental Music"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Vocal Arranger"
       name: "Patrick Vaccariello"
       person_id: "87266"
     - department: "direction"
@@ -225,6 +399,74 @@ people:
       role: "producer (artistic director, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Mendes"
+      person_id: "98157"
+    - department: "direction"
+      role: "Co-Director"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "Choreography Re-created By"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
+    - department: "direction"
+      role: "Associate Director"
+      name: "BT McNicholl"
+      person_id: "8013"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Paul Dobie"
+      person_id: "87560"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Tom O'Connor"
+      person_id: "pbp-tomoconnor"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "make up designer"
       name: "Angelina Avallone"
@@ -249,6 +491,78 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Steven Kemp"
+      person_id: "pbp-stevenkemp"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Associate Hair and Wig Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Associate Hair and Wig Designer"
+      name: "Carrie Rohm"
+      person_id: "pbp-carrierohm"
+    - department: "design"
+      role: "Associate Make-up Designer"
+      name: "Robert Amodeo"
+      person_id: "93692"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Julia Lee"
+      person_id: "pbp-julialee"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Tina McCartney"
+      person_id: "pbp-tinamccartney"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jonathan Spencer"
+      person_id: "59203"
+    - department: "design"
+      role: "Assistant Make-up Designer"
+      name: "Benedetta Celada"
+      person_id: "pbp-benedettacelada"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Mike Tracey"
+      person_id: "pbp-miketracey"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -256,9 +570,116 @@ people:
     - role: "executive producer"
       name: "Sydney Beers"
       person_id: "102516"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Executive Producer"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "Lee Micklin"
+      person_id: "65673"
+    - role: "Assistant Stage Manager"
+      name: "Jeff Siebert"
+      person_id: "54224"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Patrick Vaccariello"
+      person_id: "87266"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Gayle Rankin"
+      person_id: "37850"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Aaron Krohn"
+      person_id: "486"
+      chair: null
+    - instrument: "Banjo/Bassoon"
+      performer: "Caleb Damschroder"
+      person_id: "13991"
+      chair: null
+    - instrument: "Bass"
+      performer: "William Sloat"
+      person_id: "111512"
+      chair: null
+    - instrument: "Cello"
+      performer: "Will Carlyon"
+      person_id: "109933"
+      chair: null
+    - instrument: "Clarinet/Soprano Sax/Alto Sax"
+      performer: "Benjamin Eakeley"
+      person_id: "9387"
+      chair: null
+    - instrument: "Clarinet/Tenor Sax"
+      performer: "Jessica Pariseau"
+      person_id: "55190"
+      chair: null
+    - instrument: "Clarinet/Tenor Sax"
+      performer: "Kristin Olness"
+      person_id: "64165"
+      chair: null
+    - instrument: "Drums"
+      performer: "Eric Poland"
+      person_id: "31226"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dylan Paul"
+      person_id: "26005"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Garrett Schmidt"
+      person_id: "pbp-garrettschmidt"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Stacey Sipowicz"
+      person_id: "100749"
+      chair: null
+    - instrument: "Violin/Clarinet"
+      performer: "Leeds Hill"
+      person_id: "65776"
+      chair: null
+    - instrument: "Violin/French Horn/Trumpet"
+      performer: "Jane Pfitsch"
+      person_id: "52718"
+      chair: null
+    - instrument: "Violin/Piano"
+      performer: "Andrea Goss"
+      person_id: "4579"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Kelly Paredes"
+      person_id: "63101"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jeremy Miloszewicz"
+      person_id: "pbp-jeremymiloszewicz"
+      chair: null
+    - instrument: "Clarinet/Alto Sax/Tenor Sax/Piano"
+      performer: "Katrina Yaukey"
+      person_id: "62791"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Evan D. Siegel"
+      person_id: "pbp-evandsiegel"
+      character: "Max"
+    - role: "Replacement Performer"
+      name: "Stacey Sipowicz"
+      person_id: "100749"
+      character: "Rosie; Gorilla"
+    - role: "Replacement Performer"
+      name: "Katrina Yaukey"
+      person_id: "62791"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-03-23"
@@ -587,12 +1008,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -632,8 +1049,9 @@ The original Broadway production opened on November 20, 1966, at the Broadhurst 
 | --- | --- |
 | Opened | 2014-04-24 |
 | Previewed from | 2014-03-21 |
+| Previews | 35 |
 | Closed | 2015-03-29 |
-| Performances | unknown |
+| Performances | 388 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -648,6 +1066,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bobby | Leeds Hill |
+| Bobby; Two Ladies Dancer | Leeds Hill |
+| Boy Soprano (recording) | Alex Bowen |
 | Clifford Bradshaw | Bill Heck |
 | Emcee | Alan Cumming |
 | Ensemble | Will Carlyon |
@@ -656,29 +1076,65 @@ No pre-Broadway engagement recorded.
 | Fraulein Kost | Gayle Rankin |
 | Fraulein Kost | Hani Furstenberg |
 | Fraulein Schneider | Linda Emond |
+| Frenchie; Gorilla | Andrea Goss |
+| Fräulein Kost; Fritzie | Gayle Rankin |
+| Fräulein Schneider | Linda Emond |
 | Gorilla | Andrea Goss |
 | Hans | Evan Siegel |
+| Hans; Rudy | Evan D. Siegel |
 | Helga | Kristin Olness |
 | Herman | Benjamin Eakeley |
+| Herman; Customs Officer; Max | Benjamin Eakeley |
 | Herr Schultz | Danny Burstein |
 | Lulu | Kaleigh Cronin |
+| Lulu; Two Ladies Dancer | Kaleigh Cronin |
 | Performer | Caleb Damschroder |
 | Performer | Kelly Paredes |
 | Rosie | Stacey Sipowicz |
+| Rosie | Jane Pfitsch |
 | Sally Bowles | Michelle Williams |
 | Texas | Jessica Pariseau |
+| Unnamed role | Sienna Miller |
+| Unnamed role | Hani Furstenberg |
+| Unnamed role | Emma Stone |
 | Victor | Dylan Paul |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clifford Bradshaw; Ernst Ludwig | Benjamin Eakeley | Understudy/Swing |
+| Emcee | Leeds Hill | Understudy/Swing |
+| Ernst Ludwig; Clifford Bradshaw | Dylan Paul | Understudy/Swing |
+| Fräulein Schneider | Kristie Dale Sanders | Understudy/Swing |
+| Herr Schultz | Philip Hoffman | Understudy/Swing |
+| Sally Bowles | Andrea Goss | Understudy/Swing |
+| Sally Bowles; Fräulein Kost | Kaleigh Cronin | Understudy/Swing |
+| Swing | Will Carlyon | Understudy/Swing |
+| Swing | Kelly Paredes | Understudy/Swing |
+| Swing; Emcee | Caleb Damschroder | Understudy/Swing |
+| Swing; Fräulein Kost | Stacey Sipowicz | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Max | Evan D. Siegel | Replacement Performer |
+| Rosie; Gorilla | Stacey Sipowicz | Replacement Performer |
+| Swing | Katrina Yaukey | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Maggie Torre |
+| Associate Conductor | Maggie Torre |
+| Dance and Incidental Music | David Krane |
+| Musical Director | Patrick Vaccariello |
+| Orchestrations | Michael Gibson |
+| Vocal Arranger | Patrick Vaccariello |
 | composer | John Kander |
 | dance and incidental music | David Krane |
 | lyricist | Fred Ebb |
@@ -689,6 +1145,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Paul Dobie |
+| Associate Choreographer | Cynthia Onrubia |
+| Associate Director | BT McNicholl |
+| Choreographer | Rob Marshall |
+| Choreography Re-created By | Cynthia Onrubia |
+| Co-Director | Rob Marshall |
+| Director | Sam Mendes |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Managing Director | Greg Backstrom |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Tom O'Connor |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | Paul Dobie |
 | co-director | Rob Marshall |
 | director | Sam Mendes |
@@ -700,6 +1173,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Tina McCartney |
+| Assistant Lighting Designer | Jonathan Spencer |
+| Assistant Make-up Designer | Benedetta Celada |
+| Assistant Set Designer | Julia Lee |
+| Assistant Sound Designer | Mike Tracey |
+| Associate Costume Designer | David Kaley |
+| Associate Hair and Wig Designer | Carrie Rohm, Giovanna Calabretta |
+| Associate Lighting Designer | Kristina Kloss |
+| Associate Make-up Designer | Robert Amodeo |
+| Associate Set Designer | Steven Kemp |
+| Associate Sound Designer | Keith Caggiano |
+| Costume Design | William Ivey Long |
+| Hair & Wig Design | Paul Huntley |
+| Lighting Design | Mike Baldassari, Peggy Eisenhauer |
+| Make-up Design | Angelina Avallone |
+| Sound Design | Brian Ronan |
 | costume designer | William Ivey Long |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Peggy Eisenhauer |
@@ -711,21 +1200,68 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jillian Cimini |
+| Company Manager | Roseanna Sharrow |
+| Executive Producer | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | executive producer | Sydney Beers |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jeff Siebert |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Lee Micklin |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Accordion | Gayle Rankin |
+| Banjo | Aaron Krohn |
+| Banjo/Bassoon | Caleb Damschroder |
+| Bass | William Sloat |
+| Cello | Will Carlyon |
+| Clarinet/Alto Sax/Tenor Sax/Piano | Katrina Yaukey |
+| Clarinet/Soprano Sax/Alto Sax | Benjamin Eakeley |
+| Clarinet/Tenor Sax | Jessica Pariseau, Kristin Olness |
+| Drums | Eric Poland |
+| Keyboard Programmer | Randy Cohen |
+| Piano | Patrick Vaccariello |
+| Trombone | Dylan Paul |
+| Trumpet | Garrett Schmidt, Jeremy Miloszewicz, Stacey Sipowicz |
+| Violin/Clarinet | Leeds Hill |
+| Violin/French Horn/Trumpet | Jane Pfitsch |
+| Violin/Piano | Andrea Goss |
+| Violin/Viola | Kelly Paredes |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Alto & Tenor Sax | Evan D. Siegel |
+| Alto Sax | Kaleigh Cronin |
+| Assistant Dance Captain | Stacey Sipowicz |
+| Based on stories by | Christopher Isherwood |
+| Based on the play by | John Van+Druten |
+| Book | Joe Masteroff |
+| Dance Captain | Jeff Siebert |
+| Dialect Coach | Deborah Hecht |
+| Inspired by the 1993 production of <i>Cabaret</i> at | The Donmar Warehouse |
+| Lyrics | Fred Ebb |
+| Music | John Kander |
+| Music Copyist | Anne Kaye, Doug Houston |
+| Original Musical Coordinator | John Monaco |
+| Production Photographer | Joan Marcus |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set and Club Design | Robert Brill |
 | book | Joe Masteroff |
 | bookwriter | Joe Masteroff |
 | dialect coach | Deborah Hecht |
@@ -777,13 +1313,8 @@ At Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and de
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

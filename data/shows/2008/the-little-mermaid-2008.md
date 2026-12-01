@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-11-03"
   opening: "2008-01-10"
   closing: "2009-08-30"
 counts:
   previews: null
-  performances: 0
+  performances: 685
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -282,7 +282,228 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Chelsea Morgan Stock"
+      person_id: "17461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Faith Prince"
+      person_id: "33387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Heidi Blickenstaff"
+      person_id: "44925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Drew Seeley"
+      person_id: "pbp-drewseeley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rogelio Douglas Jr."
+      person_id: "95334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Mingo Jr."
+      person_id: "1882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric LaJuan Summers"
+      person_id: "31186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Major Curda"
+      person_id: "pbp-majorcurda"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlotta; Ensemble"
+      performer: "Heidi Blickenstaff"
+      person_id: "44925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gull"
+      performer: "Robert Creighton"
+      person_id: "93932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chef Louis; Ensemble"
+      performer: "John Treacy Egan"
+      person_id: "58692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gull"
+      performer: "Tim Federle"
+      person_id: "104943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Pilot"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michelle Lookadoo"
+      person_id: "pbp-michellelookadoo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gull"
+      performer: "Arbender J Robinson"
+      person_id: "6434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bahiyah Hibah"
+      person_id: "8076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bret Hanna-Shuford"
+      person_id: "pbp-brethannashuford"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "James Brown III"
+      person_id: "51260"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Meredith Inglesby"
+      person_id: "78234"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Joanne Manning"
+      person_id: "56135"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ariel"
+      performer: "Betsy Morgan"
+      person_id: "10399"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Flotsam"
+      performer: "Jason Snow"
+      person_id: "53190"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Flotsam; Grimsby; Jetsam"
+      performer: "Price Waldman"
+      person_id: "90399"
+      covers: null
+      start: null
+      end: null
+    - character: "Ariel"
+      performer: "Chelsea Morgan Stock"
+      person_id: "17461"
+      covers: null
+      start: null
+      end: null
+    - character: "Ursula"
+      performer: "Heidi Blickenstaff"
+      person_id: "44925"
+      covers: null
+      start: null
+      end: null
+    - character: "Ursula"
+      performer: "Cicily Daniels"
+      person_id: "18257"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Eric; Sebastian"
+      performer: "Arbender J Robinson"
+      person_id: "6434"
+      covers: null
+      start: null
+      end: null
+    - character: "Flotsam; Prince Eric"
+      performer: "Bret Hanna-Shuford"
+      person_id: "pbp-brethannashuford"
+      covers: null
+      start: null
+      end: null
+    - character: "King Triton"
+      performer: "Adrian Bailey"
+      person_id: "1153"
+      covers: null
+      start: null
+      end: null
+    - character: "Grimsby; King Triton"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      covers: null
+      start: null
+      end: null
+    - character: "Sebastian"
+      performer: "Derrick Baskin"
+      person_id: "23153"
+      covers: null
+      start: null
+      end: null
+    - character: "Sebastian"
+      performer: "Alan Mingo Jr."
+      person_id: "1882"
+      covers: null
+      start: null
+      end: null
+    - character: "Scuttle"
+      performer: "Robert Creighton"
+      person_id: "93932"
+      covers: null
+      start: null
+      end: null
+    - character: "Jetsam; Scuttle"
+      performer: "Tim Federle"
+      person_id: "104943"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -314,6 +535,50 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Greg Anthony Rassen"
+      person_id: "41873"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Greg Anthony Rassen"
+      person_id: "41873"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Brent-Alan Huffman"
+      person_id: "pbp-brentalanhuffman"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "David Chase"
+      person_id: "21615"
     - department: "direction"
       role: "associate director"
       name: "Brian Hill"
@@ -338,6 +603,30 @@ people:
       role: "associate choreographer"
       name: "Tara Young"
       person_id: "103093"
+    - department: "direction"
+      role: "Director"
+      name: "Francesca Zambello"
+      person_id: "34921"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Stephen Mear"
+      person_id: "101344"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Brian Hill"
+      person_id: "12873"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Technical Director"
+      name: "David Benken"
+      person_id: "21536"
     - department: "design"
       role: "assistant costume designer"
       name: "Amy Clark"
@@ -418,11 +707,149 @@ people:
       role: "associate lighting designer"
       name: "Yael Lubetzky"
       person_id: "112207"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Tsypin"
+      person_id: "39505"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tatiana Noginova"
+      person_id: "103114"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Projection & Video Design"
+      name: "Sven Ortel"
+      person_id: "102425"
+    - department: "design"
+      role: "Wig & Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Jon Carter"
+      person_id: "59015"
+    - department: "design"
+      role: "Associate Aerial Designer"
+      name: "Angela Phillips"
+      person_id: "4980"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Gaetane Bertol"
+      person_id: "pbp-gaetanebertol"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Larry Brown"
+      person_id: "64655"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Kelly Hanson"
+      person_id: "63086"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Niki Hernandez-Adams"
+      person_id: "pbp-nikihernandezadams"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Nathan Heverin"
+      person_id: "pbp-nathanheverin"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Rachel Short Janocko"
+      person_id: "pbp-rachelshortjanocko"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Jee an Jung"
+      person_id: "pbp-jeeanjung"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Mimi Lien"
+      person_id: "80182"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Arnulfo Maldonado"
+      person_id: "6763"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Robert Pyzocha"
+      person_id: "pbp-robertpyzocha"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Chisato Uno"
+      person_id: "pbp-chisatouno"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amy Clark"
+      person_id: "4349"
+    - department: "design"
+      role: "Lighting Design Assistant"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Richard Swan"
+      person_id: "93184"
+    - department: "design"
+      role: "Projection Design Assistant"
+      name: "Peter Acken"
+      person_id: "pbp-peteracken"
+    - department: "design"
+      role: "Projection Design Assistant"
+      name: "S. Katy Tucker"
+      person_id: "pbp-skatytucker"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Thomas Augustine"
+      person_id: "104342"
+    - department: "design"
+      role: "Magic/Illusion Designer"
+      name: "Joe Eddie Fairchild"
+      person_id: "56311"
   producers:
     - role: "producer and president, disney theatrical group"
       name: "Thomas Schumacher"
       person_id: "104746"
     - role: "associate producer"
+      name: "Todd Lacy"
+      person_id: "105238"
+    - role: "Producer"
+      name: "Disney Theatrical Productions"
+      person_id: "23644"
+    - role: "Associate Producer"
       name: "Todd Lacy"
       person_id: "105238"
   crew:
@@ -432,6 +859,30 @@ people:
     - role: "stage manager"
       name: "Theresa Bailey"
       person_id: "104230"
+    - role: "Production Stage Manager"
+      name: "Clifford Schwartz"
+      person_id: "19112"
+    - role: "Stage Manager"
+      name: "Theresa Bailey"
+      person_id: "104230"
+    - role: "Assistant Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+    - role: "Assistant Stage Manager"
+      name: "Sarah Tschirpke"
+      person_id: "98818"
+    - role: "Production Manager"
+      name: "Jane Abramson"
+      person_id: "52447"
+    - role: "Assistant Stage Manager"
+      name: "Robert M Armitage"
+      person_id: "94464"
+    - role: "Assistant Stage Manager"
+      name: "Alexis Shorter"
+      person_id: "2820"
   orchestra:
     - instrument: "keyboard 3"
       performer: "Andrew Grobengieser"
@@ -485,7 +936,143 @@ people:
       performer: "Zohar Schondorf"
       person_id: "112623"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 2"
+      performer: "Greg Anthony Rassen"
+      person_id: "41873"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
+      chair: null
+    - instrument: "Bass"
+      performer: "Richard Sarpola"
+      person_id: "93119"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "Jeff Caswell"
+      person_id: "54152"
+      chair: null
+    - instrument: "Cello 1"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Cello 2"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "Drums"
+      performer: "John Redsecker"
+      person_id: "58415"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Zohar Schondorf"
+      person_id: "112623"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Aron Accurso"
+      person_id: "6766"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Andy Grobengieser"
+      person_id: "4870"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Nicholas Marchione"
+      person_id: "84591"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joe Passaro"
+      person_id: "56456"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Gary Grimaldi"
+      person_id: "37707"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Frank Greene"
+      person_id: "35505"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michelle Lookadoo"
+      person_id: "pbp-michellelookadoo"
+      character: "Ariel"
+    - role: "Replacement Performer"
+      name: "Meredith Inglesby"
+      person_id: "78234"
+      character: "Carlotta; Ensemble; Ursula"
+    - role: "Replacement Performer"
+      name: "Julie Barnes"
+      person_id: "61139"
+      character: "Carlotta; Swing"
+    - role: "Replacement Performer"
+      name: "Jimmy Smagula"
+      person_id: "55706"
+      character: "Chef Louis"
+    - role: "Replacement Performer"
+      name: "Merwin Foard"
+      person_id: "78322"
+      character: "Chef Louis"
+    - role: "Replacement Performer"
+      name: "Robert Creighton"
+      person_id: "93932"
+      character: "Chef Louis"
+    - role: "Replacement Performer"
+      name: "Tyrone Jackson"
+      person_id: "106370"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ephraim Sykes"
+      person_id: "31084"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Amy Hall"
+      person_id: "4371"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Megan Campanile"
+      person_id: "pbp-megancampanile"
+      character: "Ensemble; Ariel"
+    - role: "Replacement Performer"
+      name: "JC Montgomery"
+      person_id: "49877"
+      character: "Ensemble; Grimsby; King Triton"
+    - role: "Replacement Performer"
+      name: "Enrique Brown"
+      person_id: "31061"
+      character: "Ensemble; Gull"
+    - role: "Replacement Performer"
+      name: "Joe Abraham"
+      person_id: "pbp-joeabraham"
+      character: "Ensemble; Gull; Chef Louis; Scuttle"
+    - role: "Replacement Performer"
+      name: "Rhett G George"
+      person_id: "92367"
+      character: "Ensemble; Gull; Sebastian"
+    - role: "Replacement Performer"
+      name: "Jason Snow"
+      person_id: "53190"
+      character: "Scuttle"
+    - role: "Replacement Performer"
+      name: "Courtney Laine Mazza"
+      person_id: "19907"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Lyndy Franklin"
+      person_id: "70393"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michelle Pruiett"
+      person_id: "pbp-michellepruiett"
+      character: "Swing; Ariel"
+    - role: "Replacement Performer"
+      name: "J Austin Eyer"
+      person_id: "49265"
+      character: "Swing; Jetsam; Prince Eric"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-11-11"
@@ -1019,11 +1606,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1062,9 +1647,10 @@ Subsequent productions have been seen in US regional theatres and internationall
 | Field | Value |
 | --- | --- |
 | Opened | 2008-01-10 |
-| Previewed from | — |
+| Previewed from | 2007-11-03 |
+| Previews | unknown |
 | Closed | 2009-08-30 |
-| Performances | unknown |
+| Performances | 685 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Lunt-Fontanne Theatre, New York |
@@ -1079,6 +1665,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ariel | Sierra Boggess |
+| Carlotta; Ensemble | Heidi Blickenstaff |
+| Chef Louis; Ensemble | John Treacy Egan |
 | Ensemble | Tim Federle |
 | Ensemble | Zakiya Young |
 | Ensemble | Adrian Bailey |
@@ -1092,8 +1680,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | John Treacy Egan |
 | Ensemble | Kay Trinidad |
 | Ensemble | Arbender J Robinson |
+| Ensemble | Bahiyah Hibah |
 | Ensemble | Bahiyah Sayyed Gaines |
 | Ensemble | Ben Hartley |
+| Ensemble | Bret Hanna-Shuford |
+| Ensemble | Michelle Lookadoo |
+| Ensemble; Gull | Tim Federle |
+| Ensemble; Gull | Arbender J Robinson |
+| Ensemble; Gull | Robert Creighton |
+| Ensemble; Pilot | Merwin Foard |
 | Flotsam | Tyler Maynard |
 | Flounder | Trevor Braun |
 | Flounder | Brian D'Addario |
@@ -1113,18 +1708,78 @@ No pre-Broadway engagement recorded.
 | Prince Eric | Sean Palmer |
 | Scuttle | Eddie Korbich |
 | Sebastian | Tituss Burgess |
+| Unnamed role | Chelsea Morgan Stock |
+| Unnamed role | Alan Mingo Jr. |
+| Unnamed role | Eric LaJuan Summers |
+| Unnamed role | Faith Prince |
+| Unnamed role | Heidi Blickenstaff |
+| Unnamed role | Rogelio Douglas Jr. |
+| Unnamed role | Drew Seeley |
+| Unnamed role | Major Curda |
 | Ursula | Sherie Rene Scott |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ariel | Chelsea Morgan Stock | Understudy/Swing |
+| Flotsam; Prince Eric | Bret Hanna-Shuford | Understudy/Swing |
+| Grimsby; King Triton | Merwin Foard | Understudy/Swing |
+| Jetsam; Scuttle | Tim Federle | Understudy/Swing |
+| King Triton | Adrian Bailey | Understudy/Swing |
+| Prince Eric; Sebastian | Arbender J Robinson | Understudy/Swing |
+| Scuttle | Robert Creighton | Understudy/Swing |
+| Sebastian | Alan Mingo Jr. | Understudy/Swing |
+| Sebastian | Derrick Baskin | Understudy/Swing |
+| Swing | James Brown III | Understudy/Swing |
+| Swing | Joanne Manning | Understudy/Swing |
+| Swing | Meredith Inglesby | Understudy/Swing |
+| Swing; Ariel | Betsy Morgan | Understudy/Swing |
+| Swing; Flotsam | Jason Snow | Understudy/Swing |
+| Swing; Flotsam; Grimsby; Jetsam | Price Waldman | Understudy/Swing |
+| Ursula | Cicily Daniels | Understudy/Swing |
+| Ursula | Heidi Blickenstaff | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ariel | Michelle Lookadoo | Replacement Performer |
+| Carlotta; Ensemble; Ursula | Meredith Inglesby | Replacement Performer |
+| Carlotta; Swing | Julie Barnes | Replacement Performer |
+| Chef Louis | Jimmy Smagula | Replacement Performer |
+| Chef Louis | Merwin Foard | Replacement Performer |
+| Chef Louis | Robert Creighton | Replacement Performer |
+| Ensemble | Tyrone Jackson | Replacement Performer |
+| Ensemble | Ephraim Sykes | Replacement Performer |
+| Ensemble | Amy Hall | Replacement Performer |
+| Ensemble; Ariel | Megan Campanile | Replacement Performer |
+| Ensemble; Grimsby; King Triton | JC Montgomery | Replacement Performer |
+| Ensemble; Gull | Enrique Brown | Replacement Performer |
+| Ensemble; Gull; Chef Louis; Scuttle | Joe Abraham | Replacement Performer |
+| Ensemble; Gull; Sebastian | Rhett G George | Replacement Performer |
+| Scuttle | Jason Snow | Replacement Performer |
+| Swing | Courtney Laine Mazza | Replacement Performer |
+| Swing | Lyndy Franklin | Replacement Performer |
+| Swing; Ariel | Michelle Pruiett | Replacement Performer |
+| Swing; Jetsam; Prince Eric | J Austin Eyer | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Larry Hochman, Michael Starobin |
+| Assistant Conductor | Brent-Alan Huffman |
+| Associate Conductor | Greg Anthony Rassen |
+| Associate Musical Director | Greg Anthony Rassen |
+| Conductor | Michael Kosarin |
+| Dance Music Arrangements | David Chase |
+| Incidental Music Arrangements | Michael Kosarin |
+| Musical Director | Michael Kosarin |
+| Orchestrator | Danny Troob |
+| Vocal Arrangements | Michael Kosarin |
 | associate conductor | Greg Anthony |
 | composer | Alan Menken |
 | dance music arranger | David Chase |
@@ -1137,6 +1792,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Tara Young |
+| Associate Director | Brian Hill |
+| Choreographer | Stephen Mear |
+| Director | Francesca Zambello |
+| Fight Director | Rick Sordelet |
+| Technical Director | David Benken |
 | associate choreographer | Tara Young |
 | associate director | Brian Hill |
 | choreographer | Stephen Mear |
@@ -1148,6 +1809,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amy Clark, Brian J Bustos |
+| Assistant Hair Designer | Thomas Augustine |
+| Assistant to the Lighting Designer | Richard Swan |
+| Associate Aerial Designer | Angela Phillips |
+| Associate Costume Designer | Tracy Christensen |
+| Associate Hair Designer | Jon Carter |
+| Associate Lighting Designer | Yael Lubetzky |
+| Associate Scenic Designer | Peter Eastman |
+| Associate Sound Designer | David Patridge |
+| Costume Design | Tatiana Noginova |
+| Lighting Design | Natasha Katz |
+| Lighting Design Assistant | Craig Stelzenmuller |
+| Magic/Illusion Designer | Joe Eddie Fairchild |
+| Make-Up Design | Angelina Avallone |
+| Projection & Video Design | Sven Ortel |
+| Projection Design Assistant | Peter Acken, S. Katy Tucker |
+| Scenic Design | George Tsypin |
+| Scenic Design Assistant | Arnulfo Maldonado, Chisato Uno, Frank McCullough, Gaetane Bertol, Jee an Jung, Kelly Hanson, Larry Brown, Mimi Lien, Nathan Heverin, Niki Hernandez-Adams, Rachel Short Janocko, Robert Pyzocha |
+| Sound Design | John Shivers |
+| Wig & Hair Design | David Brian Brown |
 | aerial designer | Pichón Baldinu |
 | assistant costume designer | Amy Clark |
 | assistant hair designer | Thomas Augustine |
@@ -1173,6 +1854,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Margie Freeswick |
+| Associate Producer | Todd Lacy |
+| Casting | The TRC Company |
+| Company Manager | Eduardo Castro, Randy Meyer |
+| General Manager | Disney Theatrical Productions |
+| Press Representative | Adriana Douzos, Aperture Public Relations, Chris Boneau, Danielle Crinnion, Juliana Hannett, Matt Polk |
+| Producer | Disney Theatrical Productions |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Margie Freeswick |
 | associate producer | Todd Lacy |
@@ -1186,6 +1875,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alexis Shorter, Kenneth J McGee, Matthew Aaron Stern, Robert M Armitage, Sarah Tschirpke |
+| Production Manager | Jane Abramson |
+| Production Stage Manager | Clifford Schwartz |
+| Stage Manager | Theresa Bailey |
 | assistant stage manager | Sarah Tschirpke |
 | stage manager | Theresa Bailey |
 
@@ -1193,6 +1886,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Richard Sarpola |
+| Bass Trombone/Tuba | Jeff Caswell |
+| Cello 1 | Roger Shell |
+| Cello 2 | Deborah Assael Migliore |
+| Concertmaster | Suzanne Ornstein |
+| Drums | John Redsecker |
+| French Horn | Zohar Schondorf |
+| Keyboard 1 | Aron Accurso |
+| Keyboard 2 | Greg Anthony Rassen |
+| Keyboard 3 | Andy Grobengieser |
+| Lead Trumpet | Nicholas Marchione |
+| Percussion | Joe Passaro |
+| Trombone | Gary Grimaldi |
+| Trumpet | Frank Greene |
+| Violin | Mineko Yajima |
 | bass | Richard Sarpola |
 | bass trombone/tuba | Jeff Caswell |
 | cello 1 | Roger Shell |
@@ -1211,6 +1919,31 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Aerial Design | Pichón Baldinu |
+| Assistant Dance Captain | James Brown III |
+| Based on the Disney Film Produced by | Howard Ashman, John Musker |
+| Based on the Disney Film Written & Directed by | John Musker, Ron Clements |
+| Based on the Story by | Hans Christian Andersen |
+| Book | Doug Wright |
+| Children's Vocal Coach | Marianne Challis |
+| Dance Captain | Jason Snow, Joanne Manning |
+| Dialogue & Vocal Coach | Deborah Hecht |
+| Disney Theatrical Productions President | Thomas Schumacher |
+| Electronic Music Design | Andrew Barrett |
+| Fight Captain | James Brown III |
+| Lyrics | Glenn Slater, Howard Ashman |
+| Music | Alan Menken |
+| Music Preparation | Anixter Rice Music Services |
+| Musical Coordinator | Michael Keller |
+| Photographer | Joan Marcus |
+| Production Supervisor | Clifford Schwartz |
+| Reed 1 | Steven Kenyon |
+| Reed 2 | David Young |
+| Reed 3 | Marc Phaneuf |
+| Rehearsal Drummer | John Redsecker |
+| Rehearsal Pianist | Andy Grobengieser, Aron Accurso, Mat Eisenstein |
+| Sculptor | Arturs Virtmanis |
+| Senior Publicist | Dennis Crowley |
 | automated lighting programmer | Aland Henderson |
 | book | Doug Wright |
 | concert master | Suzanne Ornstein |
@@ -1274,12 +2007,9 @@ Sebastian and Flounder bring Ariel, newly human, to shore. Scuttle and the seagu
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

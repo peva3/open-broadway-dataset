@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-05-31"
-  closing: null
+  closing: "1932-06-01"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1932-05-31"
-      end: null
+      end: "1932-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Marquis of Moya"
+      performer: "Charles D Brown"
+      person_id: "16136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Medinia Sedonia"
+      performer: "J Kerby Hawkes"
+      person_id: "49575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolores de Arana"
+      performer: "Betty Lawrence"
+      person_id: "10688"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,7 +171,18 @@ people:
       role: "director (staging)"
       name: "Brock Pemberton"
       person_id: "13045"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Brock Pemberton"
+      person_id: "13045"
+    - department: "direction"
+      role: "Staging"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
+  producers:
+    - role: "Producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
   crew: []
   orchestra: []
   replacements: []
@@ -187,7 +219,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -217,12 +248,13 @@ sources:
 | --- | --- |
 | Opened | 1932-05-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-06-01 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -237,8 +269,10 @@ No pre-Broadway engagement recorded.
 | Beatriz | Fania Marinoff |
 | Captain Christopher Columbus | Tullio Carminati |
 | Dolores De Arana | Betty Laurence |
+| Dolores de Arana | Betty Lawrence |
 | Don Alfonso | Ernest Lawford |
 | Don Sebastian De Corazilla | Hamilton Brooks |
+| Duke of Medinia Sedonia | J Kerby Hawkes |
 | Duke of Medinia Sedonia | Kirby Hawkes |
 | Hernando De Talavero | Gilbert Douglas |
 | Isadoro | Patrick Glasgow |
@@ -247,6 +281,7 @@ No pre-Broadway engagement recorded.
 | Prince Otar of Homamb | Gregory Gaye |
 | Queen Isabella of Spain | Patricia Calvert |
 | The Marquis of Moya | Charles Brown |
+| The Marquis of Moya | Charles D Brown |
 | Zita | Gilda Oakleaf |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -254,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -263,6 +302,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Antoinette Perry, Brock Pemberton |
 | director (staging) | Brock Pemberton |
 
 ## Design
@@ -271,7 +311,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Brock Pemberton |
 
 ## Stage Crew
 
@@ -285,6 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hawthorne Hurst |
 | playwright | Hawthorne Hurst |
 
 ## Box Office
@@ -305,7 +348,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

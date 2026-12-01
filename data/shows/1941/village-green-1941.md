@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Zeke Bentham"
+      performer: "Joseph Allen"
+      person_id: "pbp-josephallen"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +143,29 @@ people:
       role: "director (staging)"
       name: "Felix Jacoves"
       person_id: "33622"
+    - department: "direction"
+      role: "Staging"
+      name: "Felix Jacoves"
+      person_id: "33622"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Julian Olney"
+      person_id: "61099"
+    - role: "Producer"
+      name: "Felix Jacoves"
+      person_id: "33622"
+    - role: "Producer"
+      name: "Dorothy Olney"
+      person_id: "pbp-dorothyolney"
+    - role: "Producer"
       name: "Julian Olney"
       person_id: "61099"
   crew: []
@@ -209,6 +233,7 @@ sources:
 | --- | --- |
 | Opened | 1941-09-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-09-27 |
 | Performances | 30 |
 | Intermissions | 0 |
@@ -238,12 +263,17 @@ No pre-Broadway engagement recorded.
 | The Reverend Horace Shurtleff | Calvin Thomas |
 | Walter Godkin | John Ravold |
 | Zeke Bentham | "i" Joseph Allen |
+| Zeke Bentham | Joseph Allen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -253,18 +283,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Felix Jacoves |
 | director (staging) | Felix Jacoves |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dorothy Olney, Felix Jacoves, Julian Olney |
 | producer | Julian Olney |
 
 ## Stage Crew
@@ -279,6 +312,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Carl Allensworth |
 | playwright | Carl Allensworth |
 
 ## Box Office

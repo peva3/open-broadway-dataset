@@ -14,12 +14,12 @@ dates:
   closing: "2019-08-11"
 counts:
   previews: null
-  performances: 0
+  performances: 177
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2019-03-10"
       end: "2019-08-11"
@@ -142,7 +142,63 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mr. Heere; Mr. Reyes; Scary Stockboy"
+      performer: "Jason SweetTooth Williams"
+      person_id: "53199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joel Waggoner"
+      person_id: "56629"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jeremy Heere"
+      performer: "Gerard Canonico"
+      person_id: "40029"
+      covers: null
+      start: null
+      end: null
+    - character: "The Squip; Jake Dillinger; Mr. Heere; Mr. Reyes; Scary Stockboy"
+      performer: "Cameron Bond"
+      person_id: "14036"
+      covers: null
+      start: null
+      end: null
+    - character: "The Squip; Jake Dillinger; Michael Mell; Rich Goranski"
+      performer: "Anthony Chatmon II"
+      person_id: "6145"
+      covers: null
+      start: null
+      end: null
+    - character: "Christine Canigula; Brooke Lohst; Chloe Valentine; Jenna Rolan"
+      performer: "Morgan Siobhan Green"
+      person_id: "81810"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeremy Heere; Michael Mell; Rich Goranski"
+      performer: "Troy Iwata"
+      person_id: "106230"
+      covers: null
+      start: null
+      end: null
+    - character: "Christine Canigula; Brooke Lohst; Chloe Valentine; Jenna Rolan"
+      performer: "Talia Suskauer"
+      person_id: "102959"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Heere; Mr. Reyes; Scary Stockboy"
+      performer: "Joel Waggoner"
+      person_id: "56629"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -158,6 +214,22 @@ people:
       role: "composer & lyricist"
       name: "Joe Iconis"
       person_id: "56350"
+    - department: "music"
+      role: "Conductor"
+      name: "Emily Marshall"
+      person_id: "30742"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Charlie Rosen"
+      person_id: "17233"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Emily Marshall"
+      person_id: "30742"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Geoffrey Ko"
+      person_id: "pbp-geoffreyko"
     - department: "direction"
       role: "choreographer"
       name: "Chase Brock"
@@ -166,6 +238,26 @@ people:
       role: "director"
       name: "Stephen Brackett"
       person_id: "101209"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Brackett"
+      person_id: "101209"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Chase Brock"
+      person_id: "17428"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Max Friedman"
+      person_id: "pbp-maxfriedman"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Alicia Lundgren"
+      person_id: "3532"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J David Brimmer"
+      person_id: "49359"
     - department: "design"
       role: "projection designer"
       name: "Alex Basco Koch"
@@ -190,15 +282,206 @@ people:
       role: "lighting designer"
       name: "Tyler Micoleau"
       person_id: "106350"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bobby Frederick Tilley II"
+      person_id: "12276"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tyler Micoleau"
+      person_id: "106350"
+    - department: "design"
+      role: "Projection Design"
+      name: "Alex Basco Koch"
+      person_id: "2453"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ryan Rumery"
+      person_id: "97556"
+    - department: "design"
+      role: "Wig and Make Up Design"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jared Rutherford"
+      person_id: "pbp-jaredrutherford"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Amanda Jenks"
+      person_id: "pbp-amandajenks"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Martín Lara Avila"
+      person_id: "pbp-martinlaraavila"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Courtney Irizarry"
+      person_id: "pbp-courtneyirizarry"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "James E. Lawlor III"
+      person_id: "pbp-jameselawloriii"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Colin Chauche"
+      person_id: "pbp-colinchauche"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "John Erickson"
+      person_id: "pbp-johnerickson"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Stivo Arnoczy"
+      person_id: "pbp-stivoarnoczy"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Brian McDonald"
+      person_id: "pbp-brianmcdonald"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Hidenori Nakajo"
+      person_id: "46940"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Cassie Williams"
+      person_id: "pbp-cassiewilliams"
+    - department: "design"
+      role: "Associate Make-up Designer"
+      name: "Rachel Roberts"
+      person_id: "90869"
   producers:
     - role: "producer"
       name: "Kumiko Yoshii"
       person_id: "64204"
+    - role: "Executive Producer"
+      name: "Gerald Goehring"
+      person_id: "pbp-geraldgoehring"
+    - role: "Producer"
+      name: "Michael F. Mitri"
+      person_id: "pbp-michaelfmitri"
+    - role: "Producer"
+      name: "Jennifer Ashley Tepper"
+      person_id: "54499"
+    - role: "Producer"
+      name: "Marc David Levine"
+      person_id: "pbp-marcdavidlevine"
+    - role: "Producer"
+      name: "Gary &amp; Marlene Cohen"
+      person_id: "pbp-garyampmarlenecohen"
+    - role: "Producer"
+      name: "42nd.Club"
+      person_id: "pbp-42ndclub"
+    - role: "Producer"
+      name: "The RFBV Group"
+      person_id: "103889"
+    - role: "Producer"
+      name: "Jenny Niederhoffer"
+      person_id: "pbp-jennyniederhoffer"
+    - role: "Producer"
+      name: "Ben Holtzman and Sammy Lopez"
+      person_id: "pbp-benholtzmanandsammylopez"
+    - role: "Producer"
+      name: "JJ Maley and Cori Stolbun"
+      person_id: "pbp-jjmaleyandcoristolbun"
+    - role: "Producer"
+      name: "Joan and Robert Rechnitz"
+      person_id: "pbp-joanandrobertrechnitz"
+    - role: "Producer"
+      name: "Chris Blasting/Simpson &amp; Longthorne"
+      person_id: "pbp-chrisblastingsimpsonamplongthorne"
+    - role: "Producer"
+      name: "Koenigsberg/Federman/Adler"
+      person_id: "pbp-koenigsbergfedermanadler"
+    - role: "Producer"
+      name: "YesBroadway Productions"
+      person_id: "pbp-yesbroadwayproductions"
+    - role: "Producer"
+      name: "Kumiko Yoshii"
+      person_id: "64204"
+    - role: "Producer"
+      name: "Bruce Robert Harris and Jack W. Batman"
+      person_id: "pbp-brucerobertharrisandjackwbatman"
+    - role: "Producer"
+      name: "Jay and Cindy Gutterman/Caiola Productions"
+      person_id: "pbp-jayandcindyguttermancaiolaproductions"
+    - role: "Producer"
+      name: "Phil Kenny/Jim Kierstead"
+      person_id: "pbp-philkennyjimkierstead"
+    - role: "Producer"
+      name: "deRoy/Winkler/Batchelder"
+      person_id: "pbp-deroywinklerbatchelder"
+    - role: "Producer"
+      name: "Jonathan Demar/Kim Vasquez"
+      person_id: "pbp-jonathandemarkimvasquez"
+    - role: "Producer"
+      name: "Brad Blume/Gemini Theatrical Investors LLC"
+      person_id: "pbp-bradblumegeminitheatricalinvestorsllc"
+    - role: "Producer"
+      name: "Alisa and Charlie Thorne"
+      person_id: "pbp-alisaandcharliethorne"
+    - role: "Producer"
+      name: "Fred and Randi Sternfeld"
+      person_id: "pbp-fredandrandisternfeld"
+    - role: "Producer"
+      name: "Connor Tinglum/Andrew Hendrick"
+      person_id: "pbp-connortinglumandrewhendrick"
+    - role: "Producer"
+      name: "Ashlee Latimer and Jenna Ushkowitz and Two River Theater"
+      person_id: "pbp-ashleelatimerandjennaushkowitzandtworivertheater"
+    - role: "Producer"
+      name: "Harold F. Mills"
+      person_id: "pbp-haroldfmills"
   crew:
     - role: "production stage manager"
       name: "Amanda Michaels"
       person_id: "4190"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Amanda Michaels"
+      person_id: "4190"
+    - role: "Stage Manager"
+      name: "Michael Rico Cohen"
+      person_id: "pbp-michaelricocohen"
+    - role: "Assistant Stage Manager"
+      name: "Kaleigh Bernier"
+      person_id: "pbp-kaleighbernier"
+  orchestra:
+    - instrument: "Keyboard 1"
+      performer: "Emily Marshall"
+      person_id: "30742"
+      chair: null
+    - instrument: "Woodwinds/Keyboard 2/Vocoder"
+      performer: "Josh Plotner"
+      person_id: "pbp-joshplotner"
+      chair: null
+    - instrument: "Theramin/Trumpet/Flugabone/Recorder"
+      performer: "Danny Jonokuchi"
+      person_id: "pbp-dannyjonokuchi"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Marques Walls"
+      person_id: "pbp-marqueswalls"
+      chair: null
+    - instrument: "Guitar 1"
+      performer: "Mike Rosengarten"
+      person_id: "pbp-mikerosengarten"
+      chair: null
+    - instrument: "Guitar 2/Ukulele"
+      performer: "Charlie Rosen"
+      person_id: "17233"
+      chair: null
+    - instrument: "Bass"
+      performer: "Dennis Michael Keefe"
+      person_id: "pbp-dennismichaelkeefe"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -368,11 +651,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -398,7 +679,7 @@ sources:
 
 # Be More Chill
 
-*Original musical · opened 10 March 2019 at the Lyceum Theatre (Broadway), New York*
+*Original musical · opened 10 March 2019 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -411,11 +692,12 @@ As of 2018, a film adaptation is in development.
 | --- | --- |
 | Opened | 2019-03-10 |
 | Previewed from | 2019-02-13 |
+| Previews | unknown |
 | Closed | 2019-08-11 |
-| Performances | unknown |
+| Performances | 177 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -438,21 +720,39 @@ No pre-Broadway engagement recorded.
 | Jeremy Heere | Will Roland |
 | Michael Mell | George Salazar |
 | Mr. Heere | Jason SweetTooth Williams |
+| Mr. Heere; Mr. Reyes; Scary Stockboy | Jason SweetTooth Williams |
 | Rich Goranski | Gerard Canonico |
 | Scary Stockboy | Cameron Bond |
 | Scary Stockboy | Joel Waggoner |
 | The Squip | Jason Tam |
+| Unnamed role | Joel Waggoner |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Christine Canigula; Brooke Lohst; Chloe Valentine; Jenna Rolan | Talia Suskauer | Understudy/Swing |
+| Christine Canigula; Brooke Lohst; Chloe Valentine; Jenna Rolan | Morgan Siobhan Green | Understudy/Swing |
+| Jeremy Heere | Gerard Canonico | Understudy/Swing |
+| Jeremy Heere; Michael Mell; Rich Goranski | Troy Iwata | Understudy/Swing |
+| Mr. Heere; Mr. Reyes; Scary Stockboy | Joel Waggoner | Understudy/Swing |
+| The Squip; Jake Dillinger; Michael Mell; Rich Goranski | Anthony Chatmon II | Understudy/Swing |
+| The Squip; Jake Dillinger; Mr. Heere; Mr. Reyes; Scary Stockboy | Cameron Bond | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Music Director | Geoffrey Ko |
+| Conductor | Emily Marshall |
+| Orchestrations | Charlie Rosen |
+| Vocal Arrangements | Emily Marshall |
 | composer & lyricist | Joe Iconis |
 | musical director | Emily Marshall |
 | orchestrator | Charlie Rosen |
@@ -461,6 +761,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Max Friedman |
+| Associate Choreographer | Alicia Lundgren |
+| Choreographer | Chase Brock |
+| Director | Stephen Brackett |
+| Fight Director | J David Brimmer |
 | choreographer | Chase Brock |
 | director | Stephen Brackett |
 
@@ -468,6 +773,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Courtney Irizarry, Martín Lara Avila |
+| Assistant Lighting Designer | Colin Chauche |
+| Assistant Projection Designer | Stivo Arnoczy |
+| Assistant Scenic Designer | Alexis Distler |
+| Assistant Sound Designer | Hidenori Nakajo |
+| Associate Costume Designer | Amanda Jenks |
+| Associate Hair Designer | Cassie Williams |
+| Associate Lighting Designer | James E. Lawlor III |
+| Associate Make-up Designer | Rachel Roberts |
+| Associate Projection Designer | John Erickson |
+| Associate Scenic Designer | Jared Rutherford |
+| Associate Sound Designer | Brian McDonald |
+| Costume Design | Bobby Frederick Tilley II |
+| Lighting Design | Tyler Micoleau |
+| Projection Design | Alex Basco Koch |
+| Scenic Design | Beowulf Boritt |
+| Sound Design | Ryan Rumery |
+| Wig and Make Up Design | Dave Bova |
 | costume designer | Bobby Frederick Tilley II |
 | lighting designer | Tyler Micoleau |
 | projection designer | Alex Basco Koch |
@@ -479,6 +802,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Andy Lieberman |
+| Casting | Adam Caldwell, Rebecca Rebecca, Telsey + Company |
+| Company Manager | Daniel Hoyos |
+| Executive Producer | Gerald Goehring |
+| General Manager | LDK Productions, Lisa Dozier King |
+| General Press Representatives | Aperture Public Relations, Keith Sherman &amp; Associates |
+| Press Representative | Brett Oberman, Chris Boneau, Imani Punch, Keith Sherman, Logan Metzler, Michelle Farabaugh, Scott Klein |
+| Producer | 42nd.Club, Alisa and Charlie Thorne, Ashlee Latimer and Jenna Ushkowitz and Two River Theater, Ben Holtzman and Sammy Lopez, Brad Blume/Gemini Theatrical Investors LLC, Bruce Robert Harris and Jack W. Batman, Chris Blasting/Simpson &amp; Longthorne, Connor Tinglum/Andrew Hendrick, Fred and Randi Sternfeld, Gary &amp; Marlene Cohen, Harold F. Mills, JJ Maley and Cori Stolbun, Jay and Cindy Gutterman/Caiola Productions, Jennifer Ashley Tepper, Jenny Niederhoffer, Joan and Robert Rechnitz, Jonathan Demar/Kim Vasquez, Koenigsberg/Federman/Adler, Kumiko Yoshii, Marc David Levine, Michael F. Mitri, Phil Kenny/Jim Kierstead, The RFBV Group, YesBroadway Productions, deRoy/Winkler/Batchelder |
 | casting | Rebecca Scholl |
 | general manager | Lisa Dozier King |
 | producer | Kumiko Yoshii |
@@ -487,16 +819,42 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kaleigh Bernier |
+| Production Stage Manager | Amanda Michaels |
+| Stage Manager | Michael Rico Cohen |
 | production stage manager | Amanda Michaels |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Dennis Michael Keefe |
+| Drums/Percussion | Marques Walls |
+| Guitar 1 | Mike Rosengarten |
+| Guitar 2/Ukulele | Charlie Rosen |
+| Keyboard 1 | Emily Marshall |
+| Theramin/Trumpet/Flugabone/Recorder | Danny Jonokuchi |
+| Woodwinds/Keyboard 2/Vocoder | Josh Plotner |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer | Dana Haynes, Taylor Williams |
+| Assistant Dance Captain | Talia Suskauer |
+| Book | Joe Tracz |
+| Dance Arrangements | Robert Berman |
+| Dance Captain | Anthony Chatmon II |
+| Fight Captain | Jason SweetTooth Williams |
+| Music Coordinator | Michael Aarons |
+| Music Copying | Danielle Gimbal |
+| Music Supervision | Charlie Rosen |
+| Music and Lyrics | Joe Iconis |
+| Production Supervisor | SenovvA |
+| Social Media | Marathon Digital |
+| Source Material | Ned Vizzini |
+| Synthesizer Programmer | Randy Cohen |
+| Vocal Coach | Amanda Flynn |
 | bookwriter | Joe Tracz |
 | source material (based on the novel by) | Ned Vizzini |
 
@@ -541,12 +899,9 @@ Afterward, the SQUIP informs Jeremy that Christine won't date him until his soci
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

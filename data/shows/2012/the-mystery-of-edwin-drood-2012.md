@@ -14,8 +14,8 @@ dates:
   opening: "2012-11-13"
   closing: "2013-03-10"
 counts:
-  previews: null
-  performances: 0
+  previews: 28
+  performances: 136
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -164,7 +164,215 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Edwin Drood/Miss Alice Nutting"
+      performer: "Stephanie J Block"
+      person_id: "101142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Jasper/Mr. Clive Paget"
+      performer: "Will Chase"
+      person_id: "109934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Mr. Crisparkle/Mr. Cedric Moncrieffe"
+      performer: "Gregg Edelman"
+      person_id: "41933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chairman/Mr. William Cartwright"
+      performer: "Jim Norton"
+      person_id: "55529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Princess Puffer/Miss Angela Prysock"
+      performer: "Chita Rivera"
+      person_id: "17643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neville Landless/Mr. Victor Grinstead"
+      performer: "Andy Karl"
+      person_id: "4877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Samonsky"
+      person_id: "4792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helena Landless/Miss Janet Conover"
+      performer: "Jessie Mueller"
+      person_id: "55282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosa Bud/Miss Deirdre Peregrine"
+      performer: "Betsy Wolfe"
+      person_id: "10406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erin Davie"
+      person_id: "31372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy/Master Nick Cricker"
+      performer: "Nicholas Barasch"
+      person_id: "84533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bazzard/Mr. Phillip Bax"
+      performer: "Peter Benson"
+      person_id: "89024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Durdles/Mr. Nick Cricker"
+      performer: "Robert Creighton"
+      person_id: "93932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice/Miss Violet Balfour"
+      performer: "Alison Cimmet"
+      person_id: "3586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Christopher Lyon"
+      performer: "Kyle Coffman"
+      person_id: "64256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Manager and Barkeep/Mr. James Throttle"
+      performer: "Nick Corley"
+      person_id: "84657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Florence Gill"
+      performer: "Shannon Lewis"
+      person_id: "99494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Harry Sayle"
+      performer: "Spencer Plachy"
+      person_id: "100688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Gwendolen Pynn"
+      performer: "Kiira Schmidt"
+      person_id: "63764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Alan Eliot"
+      performer: "Eric Sciotto"
+      person_id: "31248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Montague Pruitt"
+      performer: "Jim Walton"
+      person_id: "55585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Alice Nutting's dog"
+      performer: "Macaco"
+      person_id: "pbp-macaco"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Jenifer Foote"
+      person_id: "54407"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Justin Greer"
+      person_id: "61569"
+      covers: null
+      start: null
+      end: null
+    - character: "Deputy"
+      performer: "Kyle Coffman"
+      person_id: "64256"
+      covers: null
+      start: null
+      end: null
+    - character: "Bazzard/Mr. Phillip Bax; Durdles/Mr. Nick Cricker; Reverend Mr. Crisparkle/Mr. Cedric Moncrieffe"
+      performer: "Nick Corley"
+      person_id: "84657"
+      covers: null
+      start: null
+      end: null
+    - character: "Edwin Drood/Miss Alice Nutting; Rosa Bud/Miss Deirdre Peregrine"
+      performer: "Janine DiVita"
+      person_id: "53020"
+      covers: null
+      start: null
+      end: null
+    - character: "John Jasper/Mr. Clive Paget; Neville Landless/Mr. Victor Grinstead"
+      performer: "Spencer Plachy"
+      person_id: "100688"
+      covers: null
+      start: null
+      end: null
+    - character: "John Jasper/Mr. Clive Paget; Neville Landless/Mr. Victor Grinstead"
+      performer: "Eric Sciotto"
+      person_id: "31248"
+      covers: null
+      start: null
+      end: null
+    - character: "Helena Landless/Miss Janet Conover; The Princess Puffer/Miss Angela Prysock"
+      performer: "Alison Cimmet"
+      person_id: "3586"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend Mr. Crisparkle/Mr. Cedric Moncrieffe; Chairman/Mr. William Cartwright"
+      performer: "Jim Walton"
+      person_id: "55585"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -180,6 +388,26 @@ people:
       role: "orchestrator"
       name: "Rupert Holmes"
       person_id: "96883"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mark Mitchell"
+      person_id: "74734"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Antony Geralis"
+      person_id: "6390"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Rupert Holmes"
+      person_id: "96883"
+    - department: "music"
+      role: "Orchestration Associate"
+      name: "Ben Krauss"
+      person_id: "pbp-benkrauss"
     - department: "direction"
       role: "producer (founding director, roundabout theatre company)"
       name: "Gene Feist"
@@ -204,6 +432,62 @@ people:
       role: "choreographer"
       name: "Warren Carlyle"
       person_id: "109480"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Dave Solomon"
+      person_id: "21449"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Angie Canuel"
+      person_id: "5035"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Tom O'Connor"
+      person_id: "pbp-tomoconnor"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "assistant scenic designer"
       name: "Aimee B Dombo"
@@ -224,6 +508,82 @@ people:
       role: "costumes designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jeremy W Foil"
+      person_id: "54761"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "Associate Wig/Hair Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Aimee B Dombo"
+      person_id: "1486"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Deborah Wheatley"
+      person_id: "pbp-deborahwheatley"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Aaron Sheckler"
+      person_id: "pbp-aaronsheckler"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Jennifer Raskopf"
+      person_id: "pbp-jenniferraskopf"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Luamar Cervejeira"
+      person_id: "pbp-luamarcervejeira"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "David Gotwald"
+      person_id: "21784"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Adair Mallory"
+      person_id: "pbp-adairmallory"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Reece Nunez"
+      person_id: "pbp-reecenunez"
+    - department: "design"
+      role: "Assistant Wig/Hair Designer"
+      name: "Carrie Rohm"
+      person_id: "pbp-carrierohm"
+    - department: "design"
+      role: "Assistant Make-up Designer"
+      name: "Robert Amodeo"
+      person_id: "93692"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -231,9 +591,72 @@ people:
     - role: "executive producer"
       name: "Sydney Beers"
       person_id: "102516"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Roundabout Executive Producer"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
+    - role: "Stage Manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+    - role: "Assistant Stage Manager"
+      name: "Zac Chandler"
+      person_id: "pbp-zacchandler"
+  orchestra:
+    - instrument: "Brass"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Brass"
+      performer: "Michael Atkinson"
+      person_id: "pbp-michaelatkinson"
+      chair: null
+    - instrument: "Brass"
+      performer: "Bruce Eidem"
+      person_id: "13161"
+      chair: null
+    - instrument: "Brass"
+      performer: "Dean Plank"
+      person_id: "22588"
+      chair: null
+    - instrument: "Strings"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Strings"
+      performer: "Louise Owen"
+      person_id: "69572"
+      chair: null
+    - instrument: "Strings"
+      performer: "Mary Whitaker"
+      person_id: "76333"
+      chair: null
+    - instrument: "Strings"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Eric Weidman"
+      person_id: "31282"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Julia Ferrara"
+      person_id: "pbp-juliaferrara"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Banana Joe"
+      person_id: "pbp-bananajoe"
+      character: "Miss Alice Nutting's dog"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-10-21"
@@ -384,7 +807,7 @@ awards:
     result: "nominated"
     recipient: "Will Chase"
     recipient_type: "person"
-    person_id: null
+    person_id: "109934"
     productions:
       - "The Mystery of Edwin Drood"
     production_ids:
@@ -442,12 +865,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -486,8 +905,9 @@ The musical debuted at the New York Shakespeare Festival in August 1985 before t
 | --- | --- |
 | Opened | 2012-11-13 |
 | Previewed from | 2012-10-19 |
+| Previews | 28 |
 | Closed | 2013-03-10 |
-| Performances | unknown |
+| Performances | 136 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -502,12 +922,28 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bazzard | Peter Benson |
+| Bazzard/Mr. Phillip Bax | Peter Benson |
+| Beatrice/Miss Violet Balfour | Alison Cimmet |
 | Chairman | Jim Norton |
+| Chairman/Mr. William Cartwright | Jim Norton |
 | Deputy | Nicholas Barasch |
+| Deputy/Master Nick Cricker | Nicholas Barasch |
 | Durdles | Robert Creighton |
+| Durdles/Mr. Nick Cricker | Robert Creighton |
 | Edwin Drood | Stephanie J Block |
+| Edwin Drood/Miss Alice Nutting | Stephanie J Block |
 | Helena Landless | Jessie Mueller |
+| Helena Landless/Miss Janet Conover | Jessie Mueller |
+| John Jasper/Mr. Clive Paget | Will Chase |
+| Miss Alice Nutting's dog | Macaco |
+| Miss Florence Gill | Shannon Lewis |
+| Miss Gwendolen Pynn | Kiira Schmidt |
+| Mr. Alan Eliot | Eric Sciotto |
+| Mr. Christopher Lyon | Kyle Coffman |
+| Mr. Harry Sayle | Spencer Plachy |
+| Mr. Montague Pruitt | Jim Walton |
 | Neville Landless | Andy Karl |
+| Neville Landless/Mr. Victor Grinstead | Andy Karl |
 | Performer | Cody Williams |
 | Performer | Eric Sciotto |
 | Performer | Alison Cimmet |
@@ -518,19 +954,46 @@ No pre-Broadway engagement recorded.
 | Performer | Shannon Lewis |
 | Princess Puffer | Chita Rivera |
 | Reverend Mr. Crisparkle | Gregg Edelman |
+| Reverend Mr. Crisparkle/Mr. Cedric Moncrieffe | Gregg Edelman |
 | Rosa Bud | Betsy Wolfe |
+| Rosa Bud/Miss Deirdre Peregrine | Betsy Wolfe |
+| Stage Manager and Barkeep/Mr. James Throttle | Nick Corley |
+| The Princess Puffer/Miss Angela Prysock | Chita Rivera |
+| Unnamed role | Erin Davie |
+| Unnamed role | Andrew Samonsky |
 | Wendy/Miss Isabel Yearsley | Janine DiVita |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bazzard/Mr. Phillip Bax; Durdles/Mr. Nick Cricker; Reverend Mr. Crisparkle/Mr. Cedric Moncrieffe | Nick Corley | Understudy/Swing |
+| Deputy | Kyle Coffman | Understudy/Swing |
+| Edwin Drood/Miss Alice Nutting; Rosa Bud/Miss Deirdre Peregrine | Janine DiVita | Understudy/Swing |
+| Helena Landless/Miss Janet Conover; The Princess Puffer/Miss Angela Prysock | Alison Cimmet | Understudy/Swing |
+| John Jasper/Mr. Clive Paget; Neville Landless/Mr. Victor Grinstead | Spencer Plachy | Understudy/Swing |
+| John Jasper/Mr. Clive Paget; Neville Landless/Mr. Victor Grinstead | Eric Sciotto | Understudy/Swing |
+| Reverend Mr. Crisparkle/Mr. Cedric Moncrieffe; Chairman/Mr. William Cartwright | Jim Walton | Understudy/Swing |
+| Swing | Jenifer Foote | Understudy/Swing |
+| Swing | Justin Greer | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Miss Alice Nutting's dog | Banana Joe | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Antony Geralis |
+| Associate Conductor | Mark Mitchell |
+| Conductor | Paul Gemignani |
+| Orchestration Associate | Ben Krauss |
+| Orchestrations | Rupert Holmes |
 | lyricist | Rupert Holmes |
 | musical director | Paul Gemignani |
 | orchestrator | Rupert Holmes |
@@ -539,6 +1002,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Angie Canuel |
+| Associate Director | Dave Solomon |
+| Choreographer | Warren Carlyle |
+| Director | Scott Ellis |
+| Fight Director | Rick Sordelet |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Managing Director | Greg Backstrom |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Tom O'Connor |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | choreographer | Warren Carlyle |
 | director | Scott Ellis |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
@@ -550,6 +1027,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ken Elliott |
+| Assistant Make-up Designer | Robert Amodeo |
+| Assistant Scenic Designer | Aimee B Dombo |
+| Assistant Sound Designer | Adair Mallory, David Gotwald, Reece Nunez |
+| Assistant Wig/Hair Designer | Carrie Rohm |
+| Assistant to the Costume Designer | Jennifer Raskopf |
+| Assistant to the Lighting Designer | Luamar Cervejeira |
+| Assistant to the Scenic Designer | Aaron Sheckler, Deborah Wheatley |
+| Associate Costume Designer | Thomas M Beall |
+| Associate Scenic Designer | Jeremy W Foil |
+| Associate Wig/Hair Designer | Giovanna Calabretta |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Brian Nason |
+| Make-up Design | Angelina Avallone |
+| Sound Design | Tony Meola |
 | assistant scenic designer | Aimee B Dombo |
 | costumes designer | William Ivey Long |
 | lighting designer | Brian Nason |
@@ -560,21 +1053,55 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner, Jim Carnahan, Stephen Kopel |
+| Company Manager | James Lawson |
+| General Press Representative | Aperture Public Relations, Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Layne McNish, Matt Polk, Steven Pipps |
+| Producer | Roundabout Theatre Company |
+| Roundabout Executive Producer | Sydney Beers |
 | executive producer | Sydney Beers |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Zac Chandler |
+| Production Stage Manager | Lori M Doyle |
+| Stage Manager | Scott Taylor Rollison |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Brass | Bruce Eidem, Dean Plank, Dominic Derasse, Michael Atkinson |
+| Strings | Louise Owen, Mary Whitaker, Roger Shell, Sylvia D'Avanzo |
+| Woodwinds | Don McGeen, Eric Weidman, Julia Ferrara |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Associate to Rupert Holmes | Teressa Jennings |
+| Book | Rupert Holmes |
+| Dance Arrangements | Sam Davis |
+| Dance Captain | Justin Greer |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Kyle Coffman |
+| Lyrics | Rupert Holmes |
+| Music | Rupert Holmes |
+| Music Copying | Emily Grishman Music Preparation |
+| Music Direction | Paul Gemignani |
+| Production Photographer | Joan Marcus |
+| Rehearsal Drummer | Paul Pizzuti |
+| Rehearsal Pianist | Antony Geralis, Mark Mitchell |
+| Rhythm Section | Antony Geralis, John Beal, Mark Mitchell, Paul Pizzuti |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | Anna Louizos |
+| Suggested by the unfinished novel by | Charles Dickens |
+| Synthesizer Programmer | Randy Cohen |
 | source material (based on novel) | Charles Dickens |
 
 ## Box Office
@@ -618,13 +1145,8 @@ The following synopsis represents one particular version of the plot, though lic
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

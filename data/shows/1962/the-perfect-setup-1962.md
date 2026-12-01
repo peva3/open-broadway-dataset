@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1962-10-24"
       end: "1962-10-27"
@@ -58,12 +58,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Paul"
+      performer: "Gene Barry"
+      person_id: "37898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet"
+      performer: "Angie Dickinson"
+      person_id: "5036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann"
+      performer: "Jan Sterling"
+      person_id: "52432"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ann; Janet"
+      performer: "Stacy Graham"
+      person_id: "100763"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul"
+      performer: "Richard Vath"
+      person_id: "93217"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Lamont Johnson"
+      person_id: "64539"
+    - department: "direction"
+      role: "Director"
       name: "Lamont Johnson"
       person_id: "64539"
     - department: "design"
@@ -78,8 +115,23 @@ people:
       role: "scenic designer"
       name: "Jack McCullagh"
       person_id: "50482"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jack McCullagh"
+      person_id: "50482"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer"
+      name: "Martin Melcher"
+      person_id: "75317"
+    - role: "Producer"
       name: "Martin Melcher"
       person_id: "75317"
   crew:
@@ -87,6 +139,12 @@ people:
       name: "Del Hughes"
       person_id: "22821"
     - role: "stage manager"
+      name: "Richard Vath"
+      person_id: "93217"
+    - role: "Production Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Stage Manager"
       name: "Richard Vath"
       person_id: "93217"
   orchestra: []
@@ -120,12 +178,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -144,7 +200,7 @@ sources:
 
 # The Perfect Setup
 
-*Original play · opened 24 October 1962 at the Cort Theatre (Broadway), New York*
+*Original play · opened 24 October 1962 at the Cort Theatre, New York*
 
 ## Run
 
@@ -152,11 +208,12 @@ sources:
 | --- | --- |
 | Opened | 1962-10-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-10-27 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -167,6 +224,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ann | Jan Sterling |
+| Janet | Angie Dickinson |
+| Paul | Gene Barry |
 | Performer | Gene Barry |
 | Performer | Angie Dickinson |
 | Performer | Jan Sterling |
@@ -176,7 +236,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ann; Janet | Stacy Graham | Understudy/Swing |
+| Paul | Richard Vath | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -186,12 +253,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lamont Johnson |
 | director (staging) | Lamont Johnson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | Charles Elson |
+| Scenic Design | Jack McCullagh |
 | costume designer | Frank Thompson |
 | lighting designer | Charles Elson |
 | scenic designer | Jack McCullagh |
@@ -200,6 +271,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harry Nigro, Harvey B Sabinson |
+| Producer | Martin Melcher |
 | press representative | Harvey B Sabinson |
 | producer | Martin Melcher |
 
@@ -207,6 +280,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Del Hughes |
+| Stage Manager | Richard Vath |
 | production stage manager | Del Hughes |
 | stage manager | Richard Vath |
 
@@ -218,6 +293,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Selma Tamber |
+| Writer | Jack Sher |
 | playwright | Jack Sher |
 
 ## Box Office
@@ -239,7 +316,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -247,7 +323,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

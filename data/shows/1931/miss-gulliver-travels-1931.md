@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-25"
-  closing: null
+  closing: "1931-12-01"
 counts:
   previews: null
   performances: 21
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1931-11-25"
-      end: null
+      end: "1931-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Himself"
+      performer: "Otto"
+      person_id: "pbp-otto"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned Gulliver"
+      performer: "PJ Kelly"
+      person_id: "86510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman Guffy; Matthew Bottlejohn"
+      performer: "James Mullin"
+      person_id: "51950"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +192,15 @@ people:
       role: "director (staging)"
       name: "Ethel Taylor"
       person_id: "32209"
+    - department: "direction"
+      role: "Staging"
+      name: "Ethel Taylor"
+      person_id: "32209"
   producers:
     - role: "producer"
+      name: "George Ford"
+      person_id: "38735"
+    - role: "Producer"
       name: "George Ford"
       person_id: "38735"
   crew: []
@@ -211,7 +239,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -233,7 +260,7 @@ sources:
 
 # Miss Gulliver Travels
 
-*Original play · opened 25 November 1931 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 25 November 1931 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -241,12 +268,13 @@ sources:
 | --- | --- |
 | Opened | 1931-11-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-12-01 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -260,6 +288,7 @@ No pre-Broadway engagement recorded.
 | Henry Breckenridge | Craig Ward |
 | Henry Breckenridge | Richard Kane |
 | Hermoine Dracey | Evelyn Beresford |
+| Himself | Otto |
 | John Crump | Lewis Douglass |
 | Julia Gulliver | Ethel Taylor |
 | Kendle Dracey | Robert Noble |
@@ -267,7 +296,9 @@ No pre-Broadway engagement recorded.
 | Lem Fink | Harold De Becker |
 | Lily Dale | Josie Heather |
 | Ned Gulliver | P J Kelly |
+| Ned Gulliver | PJ Kelly |
 | Norman Guffy | James Mullin |
+| Norman Guffy; Matthew Bottlejohn | James Mullin |
 | Peter Dracey | Vernon Rich |
 | Robert Smythe | Donald MacMillan |
 | Rowley Ruggles | Harry Ratcliffe |
@@ -282,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -290,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ethel Taylor |
 | director (staging) | Ethel Taylor |
 
 ## Design
@@ -300,6 +336,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Ford |
 | producer | George Ford |
 
 ## Stage Crew
@@ -314,6 +351,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ethel Taylor, George Ford |
 | playwright | Ethel Taylor |
 
 ## Box Office
@@ -334,7 +372,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

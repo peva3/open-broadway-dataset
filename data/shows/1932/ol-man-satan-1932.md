@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-03"
-  closing: null
+  closing: "1932-10-31"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1932-10-03"
-      end: null
+      end: "1932-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -282,6 +282,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Disciple; John"
+      performer: "James McPheeters"
+      person_id: "51909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Murderer; Peter"
+      performer: "Lionel Monagas"
+      person_id: "67925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Procuress; Sister Bright"
+      performer: "Alice Ramsey"
+      person_id: "3437"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -290,16 +311,31 @@ people:
       role: "composer (incidental music)"
       name: "Donald Heywood"
       person_id: "24272"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Donald Heywood"
+      person_id: "24272"
     - department: "direction"
       role: "director (staging)"
+      name: "William A Shilling"
+      person_id: "110161"
+    - department: "direction"
+      role: "Director"
       name: "William A Shilling"
       person_id: "110161"
     - department: "design"
       role: "scenic designer"
       name: "Continer  Golding"
       person_id: "19649"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Continer &amp; Golding"
+      person_id: "pbp-continerampgolding"
   producers:
     - role: "producer"
+      name: "Shillwood Productions"
+      person_id: "99861"
+    - role: "Producer"
       name: "Shillwood Productions"
       person_id: "99861"
   crew: []
@@ -338,7 +374,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -368,12 +403,13 @@ sources:
 | --- | --- |
 | Opened | 1932-10-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-10-31 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -390,6 +426,7 @@ No pre-Broadway engagement recorded.
 | Disciple | David Bethe |
 | Disciple | James McPheeters |
 | Disciple | Luther Henderson |
+| Disciple; John | James McPheeters |
 | Farmer | Fred Miller |
 | First David Temptress | Hilda Offley |
 | Gabriel | Mike Jackson |
@@ -405,11 +442,13 @@ No pre-Broadway engagement recorded.
 | Moses | Laurence Chenault |
 | Mother | Helen Nelson |
 | Murderer | Lionel Monagas |
+| Murderer; Peter | Lionel Monagas |
 | Noah | Hayes L Pryor |
 | Noah's Temptress | Clyde Faison |
 | Number Three Imp | Freeman Fairley |
 | Paul | Walter Robinson |
 | Primrose | Ellen Baylor |
+| Procuress; Sister Bright | Alice Ramsey |
 | Racketeer | Wandolph Saunders |
 | Satan | AB Comatheire |
 | Saul | Dan Michaels |
@@ -426,28 +465,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Donald Heywood |
 | composer (incidental music) | Donald Heywood |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | William A Shilling |
 | director (staging) | William A Shilling |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Continer &amp; Golding |
 | scenic designer | Continer  Golding |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Shillwood Productions |
 | producer | Shillwood Productions |
 
 ## Stage Crew
@@ -480,7 +527,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-03-11"
-  closing: null
+  closing: "1938-03-31"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1938-03-11"
-      end: null
+      end: "1938-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -185,12 +185,23 @@ people:
       role: "director (staging)"
       name: "Elizabeth Hull"
       person_id: "29617"
+    - department: "direction"
+      role: "Director"
+      name: "Elizabeth Hull"
+      person_id: "29617"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
   producers:
     - role: "producer"
+      name: "Robert Porterfield"
+      person_id: "94676"
+    - role: "Producer"
       name: "Robert Porterfield"
       person_id: "94676"
   crew: []
@@ -229,7 +240,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -259,12 +269,13 @@ sources:
 | --- | --- |
 | Opened | 1938-03-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-03-31 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -302,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -310,18 +325,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elizabeth Hull |
 | director (staging) | Elizabeth Hull |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert Porterfield |
 | producer | Robert Porterfield |
 
 ## Stage Crew
@@ -336,6 +354,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lula Vollmer |
 | playwright | Lula Vollmer |
 
 ## Box Office
@@ -356,7 +375,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

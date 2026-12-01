@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-09-28"
-  closing: null
+  closing: "1932-10-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1932-09-28"
-      end: null
+      end: "1932-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -72,6 +72,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jimmy Stevens"
+      performer: "King Calder"
+      person_id: "pbp-kingcalder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia Crane"
+      performer: "Sheila Trent"
+      person_id: "99656"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,12 +94,23 @@ people:
       role: "director (staging)"
       name: "John Hayden"
       person_id: "57677"
+    - department: "direction"
+      role: "Staging"
+      name: "John Hayden"
+      person_id: "57677"
     - department: "design"
       role: "scenic designer"
       name: "William H Mensching"
       person_id: "110761"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William H Mensching"
+      person_id: "110761"
   producers:
     - role: "producer"
+      name: "Joe De Milt"
+      person_id: "56288"
+    - role: "Producer"
       name: "Joe De Milt"
       person_id: "56288"
   crew: []
@@ -124,7 +149,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -154,12 +178,13 @@ sources:
 | --- | --- |
 | Opened | 1932-09-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-10-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -171,9 +196,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Edward Crane | Carleton Macy |
 | Jimmy Stevens | Calder |
+| Jimmy Stevens | King Calder |
 | Mark Ellis | Ivan Miller |
 | Mrs. Crane | Maud Edna Hall |
 | Myra Crane | Nedda Harrigan |
+| Sylvia Crane | Sheila Trent |
 | Sylvia Crane | Shelah Trent |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -181,6 +208,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -190,18 +221,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Hayden |
 | director (staging) | John Hayden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | William H Mensching |
 | scenic designer | William H Mensching |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Joe De Milt |
 | producer | Joe De Milt |
 
 ## Stage Crew
@@ -216,6 +250,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lois Howell |
 | playwright | Lois Howell |
 
 ## Box Office
@@ -236,7 +271,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

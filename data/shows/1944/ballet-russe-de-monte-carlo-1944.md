@@ -261,6 +261,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Ruthanna Boris"
+      person_id: "97503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frederic Franklin"
+      person_id: "36800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jean Yazvinsky"
+      person_id: "53813"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -269,7 +290,22 @@ people:
       role: "director"
       name: "Jean Yazvinsky"
       person_id: "53813"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Sergei J. Denham"
+      person_id: "pbp-sergeijdenham"
+    - department: "direction"
+      role: "Director"
+      name: "Regisseur General"
+      person_id: "pbp-regisseurgeneral"
+    - department: "direction"
+      role: "Director"
+      name: "Jean Yazvinsky"
+      person_id: "53813"
+  producers:
+    - role: "Assistant Executive Producer"
+      name: "Jean Cerrone"
+      person_id: "pbp-jeancerrone"
   crew: []
   orchestra: []
   replacements: []
@@ -335,6 +371,7 @@ sources:
 | --- | --- |
 | Opened | 1944-04-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-04-30 |
 | Performances | 27 |
 | Intermissions | 0 |
@@ -361,6 +398,7 @@ No pre-Broadway engagement recorded.
 | Performer | Alexander Goudovitch |
 | Performer | Alexandra Danilova |
 | Performer | Alfredo Corvino |
+| Performer | Frederic Franklin |
 | Performer | Frederick Franklin |
 | Performer | Gertrude Svobodina |
 | Performer | Grant Mouradoff |
@@ -368,6 +406,7 @@ No pre-Broadway engagement recorded.
 | Performer | James Starbuck |
 | Performer | Jean Ivanoff |
 | Performer | Jean Yasvinsky |
+| Performer | Jean Yazvinsky |
 | Performer | Anna Istomina |
 | Performer | Anna Scarpova |
 | Performer | Karl Shook |
@@ -381,6 +420,7 @@ No pre-Broadway engagement recorded.
 | Performer | Nina Popova |
 | Performer | Peter Deign |
 | Performer | Ruth Riekman |
+| Performer | Ruthanna Boris |
 | Performer | Ruthanne Boris |
 | Performer | Serge Ismailoff |
 
@@ -390,6 +430,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -398,6 +442,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jean Yazvinsky, Regisseur General, Sergei J. Denham |
 | director | Jean Yazvinsky |
 
 ## Design
@@ -406,7 +451,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Executive Producer | Jean Cerrone |
 
 ## Stage Crew
 

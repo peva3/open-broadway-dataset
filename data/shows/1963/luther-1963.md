@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-09-24"
   opening: "1963-09-25"
   closing: "1964-03-28"
 counts:
-  previews: null
+  previews: 1
   performances: 211
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1963-09-25"
       end: "1964-03-28"
@@ -198,7 +198,103 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hans"
+      performer: "Kenneth Warren"
+      person_id: "63472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weinand"
+      performer: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Joseph Lamberta"
+      person_id: "pbp-josephlamberta"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monks, lords, peasants, etc.; Reader"
+      performer: "Alfred Sandor"
+      person_id: "3050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer - Soloist"
+      performer: "Marvin Solley"
+      person_id: "75490"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Miltitz"
+      performer: "Thor Arngrim"
+      person_id: "104840"
+      covers: null
+      start: null
+      end: null
+    - character: "Knight"
+      performer: "Robert Burr"
+      person_id: "93825"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucas; Weinand"
+      performer: "Harry Carlson"
+      person_id: "43824"
+      covers: null
+      start: null
+      end: null
+    - character: "Eck; Hans"
+      performer: "Stan Dworkin"
+      person_id: "100785"
+      covers: null
+      start: null
+      end: null
+    - character: "Leo; Prior"
+      performer: "Roger Hamilton"
+      person_id: "95392"
+      covers: null
+      start: null
+      end: null
+    - character: "Martin"
+      performer: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      covers: null
+      start: null
+      end: null
+    - character: "Katherine"
+      performer: "Barbara Lester"
+      person_id: "8291"
+      covers: null
+      start: null
+      end: null
+    - character: "Staupitz"
+      performer: "Konrad Matthaei"
+      person_id: "64098"
+      covers: null
+      start: null
+      end: null
+    - character: "Tetzel"
+      performer: "Alfred Sandor"
+      person_id: "3050"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -210,12 +306,28 @@ people:
       role: "choral director"
       name: "Max Walmer"
       person_id: "77432"
+    - department: "music"
+      role: "Choral Director"
+      name: "Max Walmer"
+      person_id: "77432"
     - department: "direction"
       role: "director"
       name: "Tony Richardson"
       person_id: "105953"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Richardson"
+      person_id: "105953"
     - department: "design"
       role: "costume designer"
+      name: "Jocelyn Herbert"
+      person_id: "56168"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jocelyn Herbert"
+      person_id: "56168"
+    - department: "design"
+      role: "Costume Design"
       name: "Jocelyn Herbert"
       person_id: "56168"
   producers:
@@ -228,8 +340,20 @@ people:
     - role: "producer (by arrangement with)"
       name: "Oscar Lewenstein"
       person_id: "86241"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
+      name: "Neil C Hartley"
+      person_id: "84107"
   crew:
     - role: "stage manager"
+      name: "B Lester"
+      person_id: "7948"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
       name: "B Lester"
       person_id: "7948"
   orchestra: []
@@ -293,11 +417,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -322,7 +443,7 @@ sources:
 
 # Luther
 
-*Original play · opened 25 September 1963 at the St. James Theatre (Broadway), New York*
+*Original play · opened 25 September 1963 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -335,12 +456,13 @@ Luther won the Tony Award for Best Play in 1964.
 | Field | Value |
 | --- | --- |
 | Opened | 1963-09-25 |
-| Previewed from | — |
+| Previewed from | 1963-09-24 |
+| Previews | 1 |
 | Closed | 1964-03-28 |
 | Performances | 211 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -354,7 +476,9 @@ No pre-Broadway engagement recorded.
 | Cajetan | John Moffatt |
 | Child | Marvin Solley |
 | Child | Perry Golkin |
+| Child | Joseph Lamberta |
 | Eck | Martin Rudy |
+| Hans | Kenneth Warren |
 | Katherine | Lorna Lewis |
 | Katherine | Barbara Lester |
 | Knight | Glyn Owen |
@@ -368,24 +492,43 @@ No pre-Broadway engagement recorded.
 | Monks, lords, peasants, etc. | Harry Carlson |
 | Monks, lords, peasants, etc. | Konrad Matthaei |
 | Monks, lords, peasants, etc. | Roger Hamilton |
+| Monks, lords, peasants, etc.; Reader | Alfred Sandor |
 | Prior | Ted Thurston |
 | Singer | Dan Goggin |
 | Singer | Paul Flores |
 | Singer | Robert L Hultman |
+| Singer - Soloist | Marvin Solley |
 | Staupitz | Frank Shelley |
 | Tetzel | Peter Bull |
+| Unnamed role | John Heffernan |
 | Weinand | "i" John Heffernan |
+| Weinand | John Heffernan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eck; Hans | Stan Dworkin | Understudy/Swing |
+| Katherine | Barbara Lester | Understudy/Swing |
+| Knight | Robert Burr | Understudy/Swing |
+| Leo; Prior | Roger Hamilton | Understudy/Swing |
+| Lucas; Weinand | Harry Carlson | Understudy/Swing |
+| Martin | John Heffernan | Understudy/Swing |
+| Miltitz | Thor Arngrim | Understudy/Swing |
+| Staupitz | Konrad Matthaei | Understudy/Swing |
+| Tetzel | Alfred Sandor | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Max Walmer |
 | choral director | Max Walmer |
 | composer | Max Walmer |
 
@@ -393,18 +536,28 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tony Richardson |
 | director | Tony Richardson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jocelyn Herbert |
+| Scenic Design | Jocelyn Herbert |
 | costume designer | Jocelyn Herbert |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Associate Producer | Neil C Hartley |
+| Company Manager | Eugene V Wolsk |
+| General Manager | Jack Schlissel |
+| General Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
+| Press Representative | Mitchell Erickson |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | associate producer | Neil Hartley |
 | company manager | Eugene Wolsk |
@@ -418,6 +571,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | B Lester |
 | stage manager | B Lester |
 
 ## Orchestra
@@ -428,6 +583,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "De Profundis" composed | Max Walmer |
+| Music composed and arranged | John Addison |
+| Produced In Arrangement With | Oscar Lewenstein |
+| Produced by Arrangement with | The English Stage Company |
+| Production Assistant | Jocelyn Tawse |
+| Production Supervisor | Thea Neu |
+| Writer | John Osborne |
 | playwright | John Osborne |
 | production assistant | Jocelyn Tawse |
 | production supervisor | Thea Neu |
@@ -495,14 +657,12 @@ Luther and his wife are living in the former monastery. Staupitz, now an old man
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

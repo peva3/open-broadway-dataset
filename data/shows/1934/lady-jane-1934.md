@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-09-10"
-  closing: null
+  closing: "1934-10-13"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1934-09-10"
-      end: null
+      end: "1934-10-13"
       note: null
   pre_broadway:
     flagged: false
@@ -108,10 +108,18 @@ people:
       role: "director (staging)"
       name: "H M Harwood"
       person_id: "42658"
+    - department: "direction"
+      role: "Staging"
+      name: "H M Harwood"
+      person_id: "42658"
     - department: "design"
       role: "scenic designer"
       name: "Thompson"
       person_id: "112104"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
   producers:
     - role: "producer"
       name: "Arch Selwyn"
@@ -119,6 +127,12 @@ people:
     - role: "producer (in association with)"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - role: "Producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
+    - role: "Producer"
+      name: "Harold B. Franklin"
+      person_id: "pbp-haroldbfranklin"
   crew: []
   orchestra: []
   replacements: []
@@ -155,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1934-09-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-10-13 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -217,6 +231,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -225,18 +243,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | H M Harwood |
 | director (staging) | H M Harwood |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Essex |
+| Press Representative | Nat N Dorfman |
+| Producer | Arch Selwyn, Harold B. Franklin |
 | company manager | Harry Essex |
 | press representative | Nat N Dorfman |
 | producer | Arch Selwyn |
@@ -254,6 +277,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association with | Arthur Hopkins |
+| Writer | H M Harwood |
 | playwright | H M Harwood |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
@@ -275,7 +300,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

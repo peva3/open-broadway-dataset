@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-01-15"
-  closing: null
+  closing: "1929-02-01"
 counts:
   previews: null
   performances: 31
@@ -22,7 +22,7 @@ venues:
     - name: "Knickerbocker Theatre"
       city: "New York"
       start: "1929-01-15"
-      end: null
+      end: "1929-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -156,15 +156,40 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Butler &amp; Parker"
+      person_id: "pbp-butlerampparker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eunice Healey"
+      person_id: "32544"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Walter G. Samuels"
+      person_id: "pbp-waltergsamuels"
     - department: "direction"
       role: "director (staging)"
       name: "Ned Wayburn"
       person_id: "84070"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Ned Wayburn"
+      person_id: "84070"
+  producers:
+    - role: "Producer"
+      name: "Ned Wayburn"
+      person_id: "84070"
   crew: []
   orchestra: []
   replacements: []
@@ -201,7 +226,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -231,12 +255,13 @@ sources:
 | --- | --- |
 | Opened | 1929-01-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-02-01 |
 | Performances | 31 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Knickerbocker Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -252,6 +277,7 @@ No pre-Broadway engagement recorded.
 | Performer | Charles Elbey |
 | Performer | Charles Irwin |
 | Performer | Eileen Healy |
+| Performer | Eunice Healey |
 | Performer | Frances Cole |
 | Performer | Grace Bowman |
 | Performer | Jack Randall |
@@ -264,6 +290,7 @@ No pre-Broadway engagement recorded.
 | Performer | Patricia McGrath |
 | Performer | Roger Gray |
 | Performer | Shirley Richards |
+| Performer | Butler &amp; Parker |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -271,14 +298,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Walter G. Samuels |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Ned Wayburn |
 | director (staging) | Ned Wayburn |
 
 ## Design
@@ -287,7 +321,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Ned Wayburn |
 
 ## Stage Crew
 
@@ -299,7 +335,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Morrie Ryskind |
 
 ## Box Office
 
@@ -319,7 +357,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

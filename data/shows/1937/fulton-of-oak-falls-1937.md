@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-02-10"
-  closing: null
+  closing: "1937-03-13"
 counts:
   previews: null
   performances: 37
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1937-02-10"
-      end: null
+      end: "1937-03-13"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bobby Crawford"
+      performer: "Eddie Craven"
+      person_id: "26715"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,16 +164,33 @@ people:
       role: "director"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Forrest"
+      person_id: "98082"
     - department: "design"
       role: "scenic designer"
       name: "W Oden Waller"
       person_id: "108560"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Oden Waller"
+      person_id: "111263"
   producers:
     - role: "producer"
       name: "Sam H Harris"
       person_id: "98098"
+    - role: "Producer"
+      name: "George M Cohan"
+      person_id: "39064"
+    - role: "Producer"
+      name: "Sam H Harris"
+      person_id: "98098"
   crew:
     - role: "stage manager"
+      name: "Harold Woolf"
+      person_id: "43488"
+    - role: "Stage Manager"
       name: "Harold Woolf"
       person_id: "43488"
   orchestra: []
@@ -204,7 +228,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -233,12 +256,13 @@ sources:
 | --- | --- |
 | Opened | 1937-02-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-03-13 |
 | Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -251,6 +275,7 @@ No pre-Broadway engagement recorded.
 | Annie | Frances McHugh |
 | Bertha Douglas | Edna Holland |
 | Betty | Francesca Lenni |
+| Bobby Crawford | Eddie Craven |
 | Bobby Crawford | Edward Craven |
 | Charlie | Harold Woolf |
 | Corey | Harold Vermilyea |
@@ -272,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -280,18 +309,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Forrest |
 | director | Sam Forrest |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | William Oden Waller |
 | scenic designer | W Oden Waller |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Ben Kornzweig |
+| Company Manager | William G Norton |
+| General Press Representative | John Peter Toohey |
+| Producer | George M Cohan, Sam H Harris |
 | assistant press representative | Ben Kornzweig |
 | company manager | William G Norton |
 | general press representative | John Peter Toohey |
@@ -301,6 +336,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Harold Woolf |
 | stage manager | Harold Woolf |
 
 ## Orchestra
@@ -311,6 +347,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | John Hambleton |
+| Source Material | Parker Fennelly |
+| Writer | George M Cohan |
 | playwright | George M Cohan |
 
 ## Box Office
@@ -331,7 +370,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

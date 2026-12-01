@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-31"
-  closing: null
+  closing: "1928-11-01"
 counts:
   previews: null
   performances: 30
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1928-10-31"
-      end: null
+      end: "1928-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Salter"
+      performer: "Albert G Andrews"
+      person_id: "2083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Emily Pasteel"
+      performer: "Helen Lackaye"
+      person_id: "45345"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,10 +122,17 @@ people:
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
   producers:
     - role: "producer"
       name: "William Powell"
       person_id: "111331"
+    - role: "Producer"
+      name: "William H Powell"
+      person_id: "110767"
   crew: []
   orchestra: []
   replacements: []
@@ -148,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1928-10-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-11-01 |
 | Performances | 30 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -195,9 +216,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Charity | Eunice Stoddard |
 | Dr. Salter | A G Andrews |
+| Dr. Salter | Albert G Andrews |
 | Edna | Eloise Keeler |
 | Faith | Charlotte Denniston |
 | Hope | Elizabeth Allen |
+| Mrs. Emily Pasteel | Helen Lackaye |
 | Mrs. Emily Pasteel | Helene Lackaye |
 | Paul | Ackland Powell |
 | Sol Rosenbloom | Eliott Rothe |
@@ -210,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
 ## Design
@@ -228,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | William H Powell |
 | producer | William Powell |
 
 ## Stage Crew
@@ -242,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Wagstaff Gribble |
 | playwright | Harry Wagstaff Gribble |
 
 ## Box Office
@@ -262,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -13,7 +13,7 @@ dates:
   opening: "1992-01-23"
   closing: "1992-03-01"
 counts:
-  previews: null
+  previews: 26
   performances: 45
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,84 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Frau Burgomaster; Police Chief Schultz; Reporter; Vogel"
+      performer: "Jarlath Conroy"
+      person_id: "53078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Nusslin; Egg Man; Pastor"
+      performer: "Paul Kandel"
+      person_id: "87741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Woman; Frau Schill; Sacristan; The Painter"
+      performer: "Ellen Lancaster"
+      person_id: "29954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby; Hofbauer; Townsman"
+      performer: "Richard Levine"
+      person_id: "92918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ottilie Schill; Pedro Cabral; Wechsler"
+      performer: "Timothy Britten Parker"
+      person_id: "105037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifth Man; Professor Muller"
+      performer: "Tom Tammi"
+      person_id: "105632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Blind Man; Karl Schill; Station Master; Townsman"
+      performer: "Kelly Walters"
+      person_id: "63112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Athlete; First Conductor; Helmesberger; Second Blind Man; Truck Driver"
+      performer: "Gordon Joseph Weiss"
+      person_id: "41302"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Burgomaster; Helmesberger; Hofbauer; Professor Muller"
+      performer: "Daniel P Donnelly"
+      person_id: "21032"
+      covers: null
+      start: null
+      end: null
+    - character: "Claire Zachanassian"
+      performer: "Ellen Lancaster"
+      person_id: "29954"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "music"
+      role: "Incidental Music"
       name: "Douglas J Cuomo"
       person_id: "25697"
     - department: "direction"
@@ -156,6 +228,30 @@ people:
       role: "technical director"
       name: "Mitch Christenson"
       person_id: "81162"
+    - department: "direction"
+      role: "Director"
+      name: "Edwin Sherin"
+      person_id: "28576"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Cathie D Quigley"
+      person_id: "15494"
+    - department: "direction"
+      role: "Roundabout Director of Press and Marketing"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Producing Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "make-up designer"
       name: "Amanda Junquera"
@@ -176,10 +272,33 @@ people:
       role: "scenic designer"
       name: "Thomas Lynch"
       person_id: "104615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Krenz"
+      person_id: "35646"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Design"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Amanda Junquera"
+      person_id: "4180"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "assistant stage manager"
       name: "Kathy J Faul"
@@ -187,6 +306,12 @@ people:
     - role: "production stage manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "Production Stage Manager"
+      name: "Matthew T Mundinger"
+      person_id: "76783"
+    - role: "Assistant Stage Manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
   orchestra: []
   replacements: []
 box_office:
@@ -292,11 +417,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -335,6 +458,7 @@ The Visit (German: Der Besuch der alten Dame, English: The Visit of the Old Lady
 | --- | --- |
 | Opened | 1992-01-23 |
 | Previewed from | — |
+| Previews | 26 |
 | Closed | 1992-03-01 |
 | Performances | 45 |
 | Intermissions | 0 |
@@ -351,14 +475,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anton Schill | Harris Yulin |
+| Athlete; First Conductor; Helmesberger; Second Blind Man; Truck Driver | Gordon Joseph Weiss |
+| Bobby; Hofbauer; Townsman | Richard Levine |
 | Burgomaster | Doug Stender |
 | Claire Zachanassian | Jane Alexander |
+| Doctor Nusslin; Egg Man; Pastor | Paul Kandel |
 | Egg Man | Paul Kandel |
+| Fifth Man; Professor Muller | Tom Tammi |
+| First Blind Man; Karl Schill; Station Master; Townsman | Kelly Walters |
+| First Woman; Frau Schill; Sacristan; The Painter | Ellen Lancaster |
+| Frau Burgomaster; Police Chief Schultz; Reporter; Vogel | Jarlath Conroy |
 | Helmesberger | Daniel P Donnelly |
 | Hofbauer | Richard Levine |
 | Karl Schill | Kelly Walters |
 | Max | Garry D Williams |
 | Mike | John Jason |
+| Ottilie Schill; Pedro Cabral; Wechsler | Timothy Britten Parker |
 | Professor Muller | Tom Tammi |
 | Reporter | Jarlath Conroy |
 | Second Blind Man | Gordon Joseph Weiss |
@@ -369,18 +501,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Burgomaster; Helmesberger; Hofbauer; Professor Muller | Daniel P Donnelly | Understudy/Swing |
+| Claire Zachanassian | Ellen Lancaster | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Douglas J Cuomo |
 | composer (incidental music) | Douglas J Cuomo |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Cathie D Quigley |
+| Director | Edwin Sherin |
+| Roundabout Director of Development | Julia C Levy |
+| Roundabout Director of Press and Marketing | Joshua Ellis |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Producing Director | Todd Haimes |
 | assistant director | Cathie D Quigley |
 | director | Edwin Sherin |
 | roundabout director of development | Julia C Levy |
@@ -391,6 +537,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Krenz |
+| Lighting Design | Roger Morgan |
+| Make-Up Design | Amanda Junquera |
+| Scenic Design | Thomas Lynch |
+| Sound Design | Douglas J Cuomo |
 | costume designer | Frank Krenz |
 | lighting designer | Roger Morgan |
 | make-up designer | Amanda Junquera |
@@ -401,6 +552,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Renée Mandis |
+| Casting | McCorkleCole Casting |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Renée Mandis |
 | casting | McCorkleCole Casting |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -410,6 +565,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kathy J Faul |
+| Production Stage Manager | Matthew T Mundinger |
 | assistant stage manager | Kathy J Faul |
 | production stage manager | Matthew T Mundinger |
 
@@ -421,6 +578,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Maurice Valency |
+| Mask Design | Michael Curry |
+| Technical | Mitch Christenson |
+| Writer | Friedrich Duerrenmatt |
 | playwright | Friedrich Duerrenmatt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -472,12 +633,9 @@ When Alfred arrives at the town meeting, it is flooded with the press, and the t
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

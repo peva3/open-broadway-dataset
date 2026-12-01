@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-01-16"
   opening: "1968-01-27"
   closing: "1968-02-24"
 counts:
@@ -297,7 +297,137 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Rosalind; Dancer"
+      performer: "Beth Howland"
+      person_id: "10309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sydney; Singer"
+      performer: "Reid Klein"
+      person_id: "92079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable; Equerry; Singer"
+      performer: "John Aman"
+      person_id: "56769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Singer"
+      performer: "Larry Brucker"
+      person_id: "64656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frame Maker; Singer"
+      performer: "Paul Eichel"
+      person_id: "87581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Judge"
+      performer: "Leo Leyden"
+      person_id: "66104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cabby; Dancer"
+      performer: "Ross Miles"
+      person_id: "96409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Gentleman; Singer"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curate; Dancer"
+      performer: "Fred Siretta"
+      person_id: "36636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curate; Dancer"
+      performer: "Herb Wilson"
+      person_id: "46507"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Priam Farll"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Challice"
+      performer: "Joy Nichols"
+      person_id: "60463"
+      covers: null
+      start: null
+      end: null
+    - character: "The King"
+      performer: "Paul Eichel"
+      person_id: "87581"
+      covers: null
+      start: null
+      end: null
+    - character: "Duncan; Pennington"
+      performer: "Charles Gerald"
+      person_id: "16342"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Leek"
+      performer: "Marc Jordan"
+      person_id: "72013"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor"
+      performer: "Zale Kessler"
+      person_id: "112506"
+      covers: null
+      start: null
+      end: null
+    - character: "Oxford"
+      performer: "Michael Lewis"
+      person_id: "78898"
+      covers: null
+      start: null
+      end: null
+    - character: "Alf"
+      performer: "Ross Miles"
+      person_id: "96409"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Vale"
+      performer: "Jeannette Seibert"
+      person_id: "54098"
+      covers: null
+      start: null
+      end: null
+    - character: "Daphne"
+      performer: "Maggie Worth"
+      person_id: "71660"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -325,6 +455,26 @@ people:
       role: "dance music arranger"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Joyce Brown"
+      person_id: "60489"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Lilette Hindin"
+      person_id: "67216"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "direction"
       role: "assistant to the director"
       name: "Fred Hebert"
@@ -341,12 +491,38 @@ people:
       role: "director"
       name: "Noel Willman"
       person_id: "85116"
+    - department: "direction"
+      role: "Director"
+      name: "Noel Willman"
+      person_id: "85116"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lee Theodore"
+      person_id: "65748"
     - department: "design"
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
+      name: "Joel Schenker"
+      person_id: "56611"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
       name: "Joel Schenker"
       person_id: "56611"
   crew:
@@ -356,8 +532,29 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Michael Sinclair"
+      person_id: "79182"
+    - role: "Stage Manager"
+      name: "Phil King"
+      person_id: "89588"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Aman"
+      person_id: "56769"
+      character: "Bert"
+    - role: "Replacement Performer"
+      name: "Zale Kessler"
+      person_id: "112506"
+      character: "Constable"
+    - role: "Replacement Performer"
+      name: "Mariliyn Sofia"
+      person_id: "pbp-mariliynsofia"
+      character: "Singer"
 box_office:
   source: null
   first_week: null
@@ -402,11 +599,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -442,7 +637,8 @@ Darling of the Day is a musical with a book by Nunnally Johnson, lyrics by E. Y.
 | Field | Value |
 | --- | --- |
 | Opened | 1968-01-27 |
-| Previewed from | — |
+| Previewed from | 1968-01-16 |
+| Previews | unknown |
 | Closed | 1968-02-24 |
 | Performances | 31 |
 | Intermissions | 1 |
@@ -460,9 +656,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alf | Teddy Green |
 | Alice Challice | Patricia Routledge |
+| Attendant; Singer | Larry Brucker |
 | Bert | Marc Jordan |
 | Cabby | Ross Miles |
+| Cabby; Dancer | Ross Miles |
 | Constable | John Aman |
+| Constable; Equerry; Singer | John Aman |
+| Curate; Dancer | Fred Siretta |
+| Curate; Dancer | Herb Wilson |
 | Dancer | Beth Howland |
 | Dancer | Bonnie Ano |
 | Dancer | Christopher Chadman |
@@ -478,14 +679,18 @@ No pre-Broadway engagement recorded.
 | Daphne | Joy Nichols |
 | Doctor | Zale Kessler |
 | Doctor | Leo Leyden |
+| Doctor; Judge | Leo Leyden |
 | Duncan | Mitchell Jason |
 | Frame Maker | Paul Eichel |
+| Frame Maker; Singer | Paul Eichel |
 | Henry Leek | Charles Welch |
 | Lady Vale | Brenda Forbes |
 | Mrs. Leek | Camila Ashland |
+| Old Gentleman; Singer | Carl Nicholas |
 | Oxford | Peter Woodthorpe |
 | Pennington | Michael Lewis |
 | Priam Farll | Vincent Price |
+| Rosalind; Dancer | Beth Howland |
 | Singer | Carl Nicholas |
 | Singer | Albert Zimmerman |
 | Singer | Jeannette Seibert |
@@ -495,18 +700,43 @@ No pre-Broadway engagement recorded.
 | Singer | Maggie Worth |
 | Singer | Marian Haraldson |
 | Singer | Reid Klein |
+| Sydney; Singer | Reid Klein |
 | The King | Charles Gerald |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alf | Ross Miles | Understudy/Swing |
+| Alice Challice | Joy Nichols | Understudy/Swing |
+| Daphne | Maggie Worth | Understudy/Swing |
+| Doctor | Zale Kessler | Understudy/Swing |
+| Duncan; Pennington | Charles Gerald | Understudy/Swing |
+| Henry Leek | Marc Jordan | Understudy/Swing |
+| Lady Vale | Jeannette Seibert | Understudy/Swing |
+| Oxford | Michael Lewis | Understudy/Swing |
+| Priam Farll | Mitchell Jason | Understudy/Swing |
+| The King | Paul Eichel | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bert | John Aman | Replacement Performer |
+| Constable | Zale Kessler | Replacement Performer |
+| Singer | Mariliyn Sofia | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Joyce Brown |
+| Music Orchestrations | Ralph Burns |
+| Music Supervisor | Lilette Hindin |
+| Musical Director | Buster Davis |
+| Vocal Arrangements | Buster Davis |
 | assistant conductor | Joyce Brown |
 | composer | Jule Styne |
 | dance music arranger | Trude Rittman |
@@ -518,6 +748,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Lee Theodore |
+| Director | Noel Willman |
 | assistant to the choreographer | Jay Norman |
 | assistant to the director | Fred Hebert |
 | choreographer | Lee Theodore |
@@ -527,12 +759,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | lighting designer | Peggy Clark |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ralph Roseman |
+| General Manager | Victor Samrock |
+| Press Representative | Arthur Cantor, Arthur Solomon |
+| Producer | Joel Schenker, The Theatre Guild |
 | casting consultant | Ruth Kramer |
 | company manager | Ralph Roseman |
 | general manager | Victor Samrock |
@@ -543,6 +782,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Michael Sinclair, Phil King |
 | production stage manager | Phil Friedman |
 | stage manager | Michael Sinclair |
 
@@ -554,6 +795,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| (Uncredited) book by | Nunnally Johnson |
+| Dance Arrangements | Trude Rittman |
+| From the plays "Buried Alive" & "The Great Adventure" | Arnold Bennett |
+| Lyrics | EY Harburg |
+| Music | Jule Styne |
+| Orchestra Personnel Manager | Morris Stonzek |
 | assistant to mr. du bois | Waldo Angelo |
 | assistant to mr. smith | Jack Brown |
 | bookwriter | Nunnally Johnson |
@@ -586,14 +833,13 @@ He soon finds himself married to Alice Challice, a bright, well-to-do widow who 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

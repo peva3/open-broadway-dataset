@@ -252,6 +252,7 @@ The Threepenny Opera has been performed in the United Kingdom, the United States
 | --- | --- |
 | Opened | 1966-10-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1966-11-06 |
 | Performances | 13 |
 | Intermissions | 1 |
@@ -290,6 +291,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

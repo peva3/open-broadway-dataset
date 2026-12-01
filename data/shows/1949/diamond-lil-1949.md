@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1949-02-05"
       end: "1949-02-26"
@@ -380,12 +380,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "cop"
+      performer: "F Ben Miller"
+      person_id: "33140"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Charles K Freeman"
+      person_id: "16543"
+    - department: "direction"
+      role: "Director"
       name: "Charles K Freeman"
       person_id: "16543"
     - department: "design"
@@ -396,10 +407,28 @@ people:
       role: "scenic designer"
       name: "William De Forest"
       person_id: "110480"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William De Forest"
+      person_id: "110480"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer"
       name: "Albert H Rosen"
       person_id: "2095"
+    - role: "Producer"
+      name: "Albert H Rosen"
+      person_id: "2095"
+    - role: "Producer"
+      name: "Herbert J. Freeyer"
+      person_id: "pbp-herbertjfreeyer"
   crew: []
   orchestra: []
   replacements: []
@@ -461,7 +490,7 @@ sources:
 
 # Diamond Lil
 
-*Revival play · opened 05 February 1949 at the Walter Kerr Theatre, New York*
+*Revival play · opened 05 February 1949 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -474,11 +503,12 @@ Both West and the play were the final performers at the Nixon Theater in Pittsbu
 | --- | --- |
 | Opened | 1949-02-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-02-26 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -499,6 +529,7 @@ No pre-Broadway engagement recorded.
 | Charlie | Peter Chan |
 | Chick Clark | Jeff Morrow |
 | Cop | F Ben Miller |
+| cop | F Ben Miller |
 | Diamond Lil | Mae West |
 | Doheny | Ralph Chambers |
 | Ensemble | William H Miller |
@@ -546,6 +577,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -554,12 +589,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles K Freeman |
 | director | Charles K Freeman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | Ben Edwards, William De Forest |
 | costume designer | Paul Du+Pont |
 | scenic designer | William De Forest |
 
@@ -567,6 +605,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert H Rosen, Herbert J. Freeyer |
 | producer | Albert H Rosen |
 
 ## Stage Crew
@@ -581,6 +620,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Play by | Jack Linder |
+| Writer | Mae West |
 | playwright | Mae West |
 
 ## Box Office

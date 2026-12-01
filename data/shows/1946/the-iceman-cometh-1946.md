@@ -163,6 +163,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anna Minot Warren"
+      person_id: "5649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Hope"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie Oban"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Earle Larimore"
+      person_id: "26476"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +206,24 @@ people:
       role: "publicity director"
       name: "Joseph Heidt"
       person_id: "59664"
+    - department: "direction"
+      role: "Director"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Joseph Heidt"
+      person_id: "90523"
+    - department: "direction"
+      role: "Associate Publicity Director"
+      name: "Peggy Phillips"
+      person_id: "88661"
     - department: "design"
       role: "production designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Lighting Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
@@ -182,8 +233,14 @@ people:
     - role: "associate producer"
       name: "Armina Marshall"
       person_id: "6666"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Stage Manager"
       name: "Buford Armitage"
       person_id: "13456"
   orchestra: []
@@ -258,6 +315,7 @@ During a press conference before the 1946 opening of the stage play, O'Neill sai
 | --- | --- |
 | Opened | 1946-10-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-03-15 |
 | Performances | 136 |
 | Intermissions | 0 |
@@ -279,6 +337,7 @@ No pre-Broadway engagement recorded.
 | Don Parritt | Paul Crabtree |
 | Ed Mosher | Morton L Stevens |
 | Harry Hope | Dudley Digges |
+| Harry Hope | Dudley Digges |
 | Hugo Kalmar | Leo Chalzel |
 | James Cameron | Russell Collins |
 | Joe Mott | John Marriott |
@@ -291,13 +350,21 @@ No pre-Broadway engagement recorded.
 | Piet Wetjoen | Frank Tweddell |
 | Rocky Pioggi | Tom Pedi |
 | Theodore Hickman | James Barton |
+| Unnamed role | EG Marshall |
+| Unnamed role | Earle Larimore |
+| Unnamed role | Anna Minot Warren |
 | Willie Oban | E G Marshall |
+| Willie Oban | EG Marshall |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -307,18 +374,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Publicity Director | Peggy Phillips |
+| Director | Eddie Dowling |
+| Publicity Director | Joseph Heidt |
 | publicity director | Joseph Heidt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Robert Edmond Jones |
 | production designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Phil Stevenson |
+| Producer | The Theatre Guild |
 | associate producer | Armina Marshall |
 | company manager | Dixie French |
 | press representative | Phil Stevenson |
@@ -328,6 +401,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Buford Armitage |
 | stage manager | Buford Armitage |
 
 ## Orchestra
@@ -338,6 +412,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Manager | Dixie French |
+| Production Design | Robert Edmond Jones |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

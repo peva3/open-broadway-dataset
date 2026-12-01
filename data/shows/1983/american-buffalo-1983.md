@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-10-20"
   opening: "1983-10-27"
   closing: "1984-02-04"
 counts:
-  previews: null
+  previews: 7
   performances: 93
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1983-10-27"
       end: "1984-02-04"
@@ -65,12 +65,35 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Bruce MacVittie"
+      person_id: "pbp-brucemacvittie"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Donny Dubrow"
+      performer: "Ralph Monaco"
+      person_id: "91129"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby"
+      performer: "John Shepard"
+      person_id: "58546"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "direction"
+      role: "Director"
       name: "Arvin Brown"
       person_id: "7444"
     - department: "design"
@@ -85,6 +108,18 @@ people:
       role: "lighting designer"
       name: "Ronald Wallace"
       person_id: "95820"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ronald Wallace"
+      person_id: "95820"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -92,6 +127,15 @@ people:
     - role: "producer"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Arnold Bernhard"
+      person_id: "pbp-arnoldbernhard"
+    - role: "Original Producer"
+      name: "The Long Wharf Theatre"
+      person_id: "pbp-thelongwharftheatre"
   crew:
     - role: "stage manager"
       name: "Michael Urban"
@@ -99,6 +143,12 @@ people:
     - role: "production stage manager"
       name: "Wally Peterson"
       person_id: "108881"
+    - role: "Production Stage Manager"
+      name: "Wally Peterson"
+      person_id: "108881"
+    - role: "Stage Manager"
+      name: "Michael Urban"
+      person_id: "79247"
   orchestra: []
   replacements: []
 box_office:
@@ -145,11 +195,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -174,7 +221,7 @@ sources:
 
 # American Buffalo
 
-*Revival play · opened 27 October 1983 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 27 October 1983 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -185,12 +232,13 @@ American Buffalo is a 1975 play by American playwright David Mamet that had its 
 | Field | Value |
 | --- | --- |
 | Opened | 1983-10-27 |
-| Previewed from | — |
+| Previewed from | 1983-10-20 |
+| Previews | 7 |
 | Closed | 1984-02-04 |
 | Performances | 93 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -205,13 +253,21 @@ No pre-Broadway engagement recorded.
 | Bobby | John Shepard |
 | Donny Dubrow | J J Johnston |
 | Donny Dubrow | Ralph Monaco |
+| Unnamed role | Bruce MacVittie |
 | Walter Cole | Al Pacino |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby | John Shepard | Understudy/Swing |
+| Donny Dubrow | Ralph Monaco | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -221,12 +277,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arvin Brown |
 | director | Arvin Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Walker |
+| Lighting Design | Ronald Wallace |
+| Scenic Design | Marjorie Kellogg |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -235,6 +295,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Don Josephson |
+| Casting | Marjorie Martin |
+| Company Manager | Paul Matwiow |
+| General Manager | Leonard A Mulhern |
+| General Press Representative | Jeffrey Richards Associates |
+| Original Producer | The Long Wharf Theatre |
+| Producer | Arnold Bernhard, Elliot Martin |
 | advertising | Ash  LeDonne |
 | casting | Marjorie Martin |
 | company manager | Paul Matwiow |
@@ -247,6 +314,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Wally Peterson |
+| Stage Manager | Michael Urban |
 | production stage manager | Wally Peterson |
 | stage manager | Michael Urban |
 
@@ -258,6 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | David Mamet |
 | playwright | David Mamet |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -286,14 +356,12 @@ Act II takes place a little before midnight on the same day. Teach and Don make 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

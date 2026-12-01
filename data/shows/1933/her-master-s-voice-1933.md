@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-10-23"
-  closing: null
+  closing: "1934-05-01"
 counts:
   previews: null
   performances: 224
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1933-10-23"
-      end: null
+      end: "1934-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -91,16 +91,30 @@ people:
       role: "director (staging)"
       name: "C Worthington Miner"
       person_id: "13876"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "Max Gordon"
       person_id: "77337"
+    - role: "Producer"
+      name: "Max Gordon"
+      person_id: "77337"
   crew:
     - role: "stage manager"
+      name: "Paul Porter"
+      person_id: "87919"
+    - role: "Stage Manager"
       name: "Paul Porter"
       person_id: "87919"
   orchestra: []
@@ -137,7 +151,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -177,12 +190,13 @@ The play was included in Burns Mantle's The Best Plays of 1933-1934.
 | --- | --- |
 | Opened | 1933-10-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-05-01 |
 | Performances | 224 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -206,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -216,18 +234,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Worthington Miner |
 | director (staging) | C Worthington Miner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward Sobol |
+| General Manager | Ben A Boyer |
+| Press Representative | Howard S Benedict |
+| Producer | Max Gordon |
 | company manager | Eddie Sobol |
 | general manager | Ben A Boyer |
 | press representative | Howard S Benedict |
@@ -237,6 +261,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Paul Porter |
 | stage manager | Paul Porter |
 
 ## Orchestra
@@ -247,6 +272,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics to "Only With You" | Clare Kummer |
+| Music to "Only With You" | Clare Kummer |
+| Writer | Clare Kummer |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
 ## Box Office
@@ -267,7 +295,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

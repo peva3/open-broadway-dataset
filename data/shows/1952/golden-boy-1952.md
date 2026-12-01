@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Playhouse"
       city: "New York"
       start: "1952-03-12"
       end: "1952-04-06"
@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Drake"
+      performer: "Joseph Bernard"
+      person_id: "59422"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,18 +178,36 @@ people:
       role: "director"
       name: "Clifford Odets"
       person_id: "19101"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "design"
       role: "scenic designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
     - role: "stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
   orchestra: []
   replacements: []
 box_office:
@@ -241,7 +266,7 @@ sources:
 
 # Golden Boy
 
-*Revival play · opened 12 March 1952 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 12 March 1952 at the ANTA Playhouse, New York*
 
 ## Summary
 
@@ -253,11 +278,12 @@ Golden Boy is a drama by Clifford Odets. The play was initially produced on Broa
 | --- | --- |
 | Opened | 1952-03-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-04-06 |
 | Performances | 55 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Playhouse, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -272,6 +298,7 @@ No pre-Broadway engagement recorded.
 | Barker | Tony Kraber |
 | Call Boy | Sidney Kay |
 | Drake | Joe Bernard |
+| Drake | Joseph Bernard |
 | Driscoll | Bert Conway |
 | Eddie Fuselli | Joseph Wiseman |
 | Frank Bonaparte | Jack Klugman |
@@ -294,6 +321,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -302,18 +333,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Odets |
 | director | Clifford Odets |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Joseph Harris |
+| Producer | The American National Theatre and Academy |
 | general manager | Joseph Harris |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -321,6 +357,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James S Gelb |
 | stage manager | James Gelb |
 
 ## Orchestra
@@ -331,6 +368,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clifford Odets |
 | playwright | Clifford Odets |
 
 ## Box Office

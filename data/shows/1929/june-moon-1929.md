@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-09"
-  closing: null
+  closing: "1930-05-31"
 counts:
   previews: null
   performances: 273
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1929-10-09"
-      end: null
+      end: "1930-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -126,8 +126,15 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew: []
@@ -165,7 +172,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -203,12 +209,13 @@ June Moon is a play by George S. Kaufman and Ring Lardner. Based on the Lardner 
 | --- | --- |
 | Opened | 1929-10-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-05-31 |
 | Performances | 273 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -237,6 +244,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -247,6 +258,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
@@ -257,6 +269,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam H Harris |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -269,7 +282,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | George S Kaufman, Ring Lardner |
 
 ## Box Office
 
@@ -289,7 +304,6 @@ At the center of June Moon is Fred Stevens, a young aspiring lyricist who journe
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

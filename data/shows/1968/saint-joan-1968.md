@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-12-23"
   opening: "1968-01-04"
   closing: "1968-02-10"
 counts:
-  previews: null
+  previews: 13
   performances: 44
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1968-01-04"
       end: "1968-02-10"
@@ -303,7 +303,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Monseigneur de la Trémouille"
+      performer: "Ronald Bishop"
+      person_id: "95728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Inquisitor"
+      performer: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Soldier"
+      performer: "Thomas A Kelly"
+      person_id: "104325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchesse de la Trémouille"
+      performer: "Shirley Jac Wagner"
+      person_id: "99920"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joan"
+      performer: "Rae Allen"
+      person_id: "90908"
+      covers: null
+      start: null
+      end: null
+    - character: "Dunois"
+      performer: "John Braden"
+      person_id: "56950"
+      covers: null
+      start: null
+      end: null
+    - character: "The Dauphin"
+      performer: "Nicholas Kepros"
+      person_id: "84585"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -311,8 +357,16 @@ people:
       role: "composer (incidental music)"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "direction"
       role: "director"
+      name: "John Hirsch"
+      person_id: "57730"
+    - department: "direction"
+      role: "Director"
       name: "John Hirsch"
       person_id: "57730"
     - department: "design"
@@ -327,10 +381,25 @@ people:
       role: "costume designer"
       name: "Michael Annals"
       person_id: "78419"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew: []
   orchestra: []
   replacements: []
@@ -363,11 +432,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -391,7 +457,7 @@ sources:
 
 # Saint Joan
 
-*Revival play · opened 04 January 1968 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 04 January 1968 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -405,12 +471,13 @@ The play reflects Shaw's belief that the people involved in Joan's trial acted a
 | Field | Value |
 | --- | --- |
 | Opened | 1968-01-04 |
-| Previewed from | — |
+| Previewed from | 1967-12-23 |
+| Previews | 13 |
 | Closed | 1968-02-10 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -428,11 +495,13 @@ No pre-Broadway engagement recorded.
 | Captain la Hire | Earle Hyman |
 | Chaplain de Stogumber | Robert Symonds |
 | Court Page | Tom Fuccello |
+| Duchesse de la Trémouille | Shirley Jac Wagner |
 | Dunois | Philip Bosco |
 | English Soldier | Edmond Varrato |
 | English Soldier | John Dorrin |
 | English Soldier | Robert Haswell |
 | English Soldier | Robert Phalen |
+| French Soldier | Thomas A Kelly |
 | French Soldier | Chris Kelly |
 | French Soldier | Christopher Bernau |
 | French Soldier | Fred Seagraves |
@@ -448,6 +517,7 @@ No pre-Broadway engagement recorded.
 | Member of the French Court | Jane Karel |
 | Member of the French Court | Barbara Thurston |
 | Member of the French Court | Roberta Callahan |
+| Monseigneur de la Trémouille | Ronald Bishop |
 | Page to Dunois | Northern J Calloway |
 | Page to Warwick | Ryan Listman |
 | Peter Cauchon | Tony Van Bridge |
@@ -457,6 +527,7 @@ No pre-Broadway engagement recorded.
 | The Dauphin | Edward Zang |
 | The Executioner | Ronald Weyand |
 | The Inquisitor | "i" John Heffernan |
+| The Inquisitor | John Heffernan |
 | Thomas de Courcelles | Ray Fry |
 | Unnamed role | Ronald Bishop |
 | Unnamed role | Shirley Jac Wagner |
@@ -465,24 +536,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dunois | John Braden | Understudy/Swing |
+| Joan | Rae Allen | Understudy/Swing |
+| The Dauphin | Nicholas Kepros | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Hirsch |
 | director | John Hirsch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Annals |
+| Lighting Design | John Gleason |
+| Scenic Design | David Hays |
 | costume designer | Michael Annals |
 | lighting designer | John Gleason |
 | scenic designer | David Hays |
@@ -491,6 +575,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -505,6 +590,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office
@@ -534,8 +620,6 @@ Joan accepts …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -543,7 +627,7 @@ Joan accepts …
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

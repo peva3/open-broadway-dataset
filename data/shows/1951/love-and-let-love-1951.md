@@ -65,12 +65,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ruth Gage; Valerie King"
+      performer: "Ginger Rogers"
+      person_id: "40622"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Louis Verneuil"
+      person_id: "69299"
+    - department: "direction"
+      role: "Staging"
       name: "Louis Verneuil"
       person_id: "69299"
     - department: "design"
@@ -81,10 +92,21 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jean Louis"
+      person_id: "53633"
   producers:
     - role: "producer"
       name: "Anthony Brady Farrell"
       person_id: "6133"
+    - role: "Producer"
+      name: "Anthony B Farrell"
+      person_id: "6123"
   crew: []
   orchestra: []
   replacements: []
@@ -150,6 +172,7 @@ sources:
 | --- | --- |
 | Opened | 1951-10-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-12-01 |
 | Performances | 51 |
 | Intermissions | 0 |
@@ -168,6 +191,7 @@ No pre-Broadway engagement recorded.
 | Charles Warren | Paul McGrath |
 | Dr. Fred Stevens | Tom Helmore |
 | Harlan | David Perkins |
+| Ruth Gage; Valerie King | Ginger Rogers |
 | Shirley | Helen Marcy |
 | Valerie King | Ginger Rogers |
 
@@ -177,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -185,12 +213,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Louis Verneuil |
 | director (staging) | Louis Verneuil |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jean Louis |
+| Scenic Design | Ralph Alswang |
 | costume designer | Jean Louis |
 | scenic designer | Ralph Alswang |
 
@@ -198,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Anthony B Farrell |
 | producer | Anthony Brady Farrell |
 
 ## Stage Crew
@@ -212,6 +244,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Louis Verneuil |
 | playwright | Louis Verneuil |
 
 ## Box Office

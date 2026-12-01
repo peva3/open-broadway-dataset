@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-09-13"
   opening: "1980-09-23"
   closing: "1980-10-05"
 counts:
-  previews: null
+  previews: 11
   performances: 15
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,65 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Oreste"
+      performer: "Daniel Keyes"
+      person_id: "20968"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Berto; Renzo"
+      performer: "Ed Kovens"
+      person_id: "26587"
+      covers: null
+      start: null
+      end: null
+    - character: "Oreste"
+      performer: "William Daprato"
+      person_id: "110472"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Robert Iammarino"
+      person_id: "94281"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Louise Lipman"
+      person_id: "69525"
+      covers: null
+      start: null
+      end: null
+    - character: "Aggy; Sarah"
+      performer: "Vera Lockwood"
+      person_id: "106888"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Rose Roffman"
+      person_id: "96217"
+      covers: null
+      start: null
+      end: null
+    - character: "Francine"
+      performer: "Karen Shallo"
+      person_id: "61833"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Frank Langella"
+      person_id: "35664"
+    - department: "direction"
+      role: "Director"
       name: "Frank Langella"
       person_id: "35664"
     - department: "design"
@@ -160,6 +213,26 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Alex McIntyre"
+      person_id: "2517"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -167,6 +240,21 @@ people:
     - role: "producer"
       name: "John Wulp"
       person_id: "58865"
+    - role: "Producer"
+      name: "John Wulp"
+      person_id: "58865"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Producer"
+      name: "Hinks Shimberg"
+      person_id: "47078"
+    - role: "Original Producer"
+      name: "Playwrights Horizons"
+      person_id: "90253"
   crew:
     - role: "stage manager"
       name: "Charles Kindl"
@@ -174,6 +262,12 @@ people:
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "Production Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
   orchestra: []
   replacements: []
 box_office:
@@ -205,11 +299,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -246,7 +337,8 @@ Time's critic said that "rollicking ethnic humor is couched in lacerating ethnic
 | Field | Value |
 | --- | --- |
 | Opened | 1980-09-23 |
-| Previewed from | — |
+| Previewed from | 1980-09-13 |
+| Previews | 11 |
 | Closed | 1980-10-05 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -271,6 +363,7 @@ No pre-Broadway engagement recorded.
 | Little Tom | Richard Zavaglia |
 | Oreste | William Daprato |
 | Oreste | Daniel Keyes |
+| Oreste | Daniel Keyes |
 | Performer | Louise Lipman |
 | Performer | Robert Iammarino |
 | Performer | Rose Roffman |
@@ -281,7 +374,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aggy; Sarah | Vera Lockwood | Understudy/Swing |
+| Berto; Renzo | Ed Kovens | Understudy/Swing |
+| Francine | Karen Shallo | Understudy/Swing |
+| Oreste | William Daprato | Understudy/Swing |
+| Understudy | Louise Lipman | Understudy/Swing |
+| Understudy | Robert Iammarino | Understudy/Swing |
+| Understudy | Rose Roffman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -291,12 +396,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Langella |
 | director | Frank Langella |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Lighting Design | Paul Gallo |
+| Scenic Design | David Gropman |
+| Sound Design | Alex McIntyre |
+| Wig Design | Paul Huntley |
 | costume designer | William Ivey Long |
 | lighting designer | Paul Gallo |
 | scenic designer | David Gropman |
@@ -308,6 +419,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Julian Koenig, Inc. |
+| Casting | Lynne Stuart |
+| Company Manager | Stanley D Silver |
+| General Manager | Malcolm Allen |
+| General Press Representative | Bob Ullman |
+| Original Producer | Playwrights Horizons |
+| Producer | Hinks Shimberg, John Wulp, Richard Horner, Roger Berlind |
 | advertising | Inc. Julian Koenig |
 | casting | Lynne Stuart |
 | company manager | Stanley D Silver |
@@ -320,6 +438,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jay Adler |
+| Stage Manager | Charles Kindl |
 | production stage manager | Jay Adler |
 | stage manager | Charles Kindl |
 
@@ -331,6 +451,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Special Effects | Scott Glenn |
+| Stunt Coordinator | Michael Mann |
+| Writer | Albert Innaurato |
 | playwright | Albert Innaurato |
 
 ## Box Office
@@ -351,8 +474,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -360,7 +481,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

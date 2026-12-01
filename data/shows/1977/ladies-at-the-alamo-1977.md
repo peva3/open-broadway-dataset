@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-04-05"
   opening: "1977-04-07"
   closing: "1977-04-23"
 counts:
-  previews: null
+  previews: 3
   performances: 20
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Joanne Remington; Shirley Fuller"
+      performer: "Jan Bowes"
+      person_id: "52379"
+      covers: null
+      start: null
+      end: null
+    - character: "Bella Gardner; Dede Cooper"
+      performer: "Marie Cheatham"
+      person_id: "73383"
+      covers: null
+      start: null
+      end: null
+    - character: "Suits"
+      performer: "Maureen Sadusk"
+      person_id: "77088"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Frank Perry"
+      person_id: "35850"
+    - department: "direction"
+      role: "Director"
       name: "Frank Perry"
       person_id: "35850"
     - department: "design"
@@ -106,15 +128,39 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
       name: "Edgar Bronfman Jr."
       person_id: "26882"
+    - role: "Producer"
+      name: "Edgar Bronfman Jr."
+      person_id: "26882"
+    - role: "Producer"
+      name: "Sagittarius Entertainment"
+      person_id: "pbp-sagittariusentertainment"
   crew:
     - role: "production stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
     - role: "stage manager"
+      name: "Maureen Sadusk"
+      person_id: "77088"
+    - role: "Production Stage Manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
+    - role: "Stage Manager"
       name: "Maureen Sadusk"
       person_id: "77088"
   orchestra: []
@@ -148,12 +194,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -179,7 +222,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1977-04-07 |
-| Previewed from | — |
+| Previewed from | 1977-04-05 |
+| Previews | 3 |
 | Closed | 1977-04-23 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -208,7 +252,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bella Gardner; Dede Cooper | Marie Cheatham | Understudy/Swing |
+| Joanne Remington; Shirley Fuller | Jan Bowes | Understudy/Swing |
+| Suits | Maureen Sadusk | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,12 +270,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Perry |
 | director | Frank Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Peter Larkin |
 | costume designer | Ruth Morley |
 | lighting designer | Marc B Weiss |
 | scenic designer | Peter Larkin |
@@ -232,6 +288,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | James Walsh |
+| General Press Representative | Michael Alpert Public Relations |
+| Press Representative | Warren Knowlton |
+| Producer | Edgar Bronfman Jr., Sagittarius Entertainment |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | James Walsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -242,6 +303,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Marnel Sumner |
+| Stage Manager | Maureen Sadusk |
 | production stage manager | Marnel Sumner |
 | stage manager | Maureen Sadusk |
 
@@ -253,6 +316,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Writer | Paul Zindel |
 | playwright | Paul Zindel |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -275,8 +340,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -284,7 +347,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

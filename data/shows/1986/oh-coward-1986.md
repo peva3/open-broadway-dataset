@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-11-05"
   opening: "1986-11-17"
   closing: "1987-01-03"
 counts:
-  previews: null
+  previews: 16
   performances: 56
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1986-11-17"
       end: "1987-01-03"
@@ -65,7 +65,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Dalton Cathey"
+      person_id: "20565"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Marianne Tatum"
+      person_id: "73293"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -73,8 +85,16 @@ people:
       role: "musical director"
       name: "Dennis Buck"
       person_id: "23008"
+    - department: "music"
+      role: "Musical Director"
+      name: "Dennis Buck"
+      person_id: "23008"
     - department: "direction"
       role: "director"
+      name: "Roderick Cook"
+      person_id: "95283"
+    - department: "direction"
+      role: "Director"
       name: "Roderick Cook"
       person_id: "95283"
     - department: "design"
@@ -93,11 +113,37 @@ people:
       role: "hair designer"
       name: "Paul Warden"
       person_id: "88076"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Design"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Warden"
+      person_id: "88076"
   producers:
     - role: "producer"
       name: "Raymond J Greenwald"
       person_id: "91730"
     - role: "executive producer"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "Producer"
+      name: "Raymond J Greenwald"
+      person_id: "91730"
+    - role: "Executive Producer"
       name: "Richard Seader"
       person_id: "93132"
   crew:
@@ -107,7 +153,17 @@ people:
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Andrew Burgreen"
+      person_id: "4662"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -212,12 +268,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -244,7 +296,7 @@ sources:
 
 # Oh Coward!
 
-*Original musical · opened 17 November 1986 at the Hayes Theatre, New York*
+*Original musical · opened 17 November 1986 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -256,12 +308,13 @@ It ran Off-Broadway in 1972, in London in 1975 and on Broadway in 1986. Also in 
 | Field | Value |
 | --- | --- |
 | Opened | 1986-11-17 |
-| Previewed from | — |
+| Previewed from | 1986-11-05 |
+| Previews | 16 |
 | Closed | 1987-01-03 |
 | Performances | 56 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -282,24 +335,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Dalton Cathey | Understudy/Swing |
+| Understudy | Marianne Tatum | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Dennis Buck |
 | musical director | Dennis Buck |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Roderick Cook |
 | director | Roderick Cook |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Toser |
+| Hair Design | Paul Warden |
+| Lighting Design | F Mitchell Dana |
+| Scenic Design | Helen Pond, Herbert Senn |
 | costume designer | David Toser |
 | hair designer | Paul Warden |
 | lighting designer | F Mitchell Dana |
@@ -309,6 +375,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Myers  Teschner |
+| Executive Producer | Richard Seader |
+| General Manager | Sylrich Management |
+| General Press Representative | Jeffrey Richards |
+| Producer | Raymond J Greenwald |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Myers  Teschner |
 | executive producer | Richard Seader |
@@ -320,17 +392,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Andrew Burgreen |
+| Stage Manager | Jim Woolley |
 | production stage manager | Andrew Burgreen |
 | stage manager | Jim Woolley |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Raymond Kilday |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Devised by | Roderick Cook |
+| Lyrics | Noel Coward |
+| Music | Noel Coward |
+| Music Arrangements | Rene Wiegert |
+| Photographer | Peter Cunningham |
 | music arrangements | Rene Wiegert |
 | production photographer | Peter Cunningham |
 | text | Noel Coward |
@@ -374,14 +455,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

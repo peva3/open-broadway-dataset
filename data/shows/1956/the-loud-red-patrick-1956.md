@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Montgomery"
+      person_id: "29684"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +108,37 @@ people:
       role: "director"
       name: "Robert Douglas"
       person_id: "93994"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Douglas"
+      person_id: "93994"
     - department: "design"
       role: "scenic designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
+      name: "David Wayne"
+      person_id: "22407"
+    - role: "Producer"
+      name: "Robert Douglas"
+      person_id: "93994"
+    - role: "Producer"
+      name: "Richard W Krakauer"
+      person_id: "93230"
+    - role: "Producer"
       name: "David Wayne"
       person_id: "22407"
   crew:
@@ -119,6 +151,15 @@ people:
     - role: "stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "Production Stage Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Stage Manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+    - role: "Assistant Stage Manager"
+      name: "James Karr"
+      person_id: "51734"
   orchestra: []
   replacements: []
 box_office:
@@ -182,6 +223,7 @@ sources:
 | --- | --- |
 | Opened | 1956-10-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-12-22 |
 | Performances | 93 |
 | Intermissions | 0 |
@@ -206,12 +248,17 @@ No pre-Broadway engagement recorded.
 | Richard | James Karr |
 | Rita Flannigan | Renne Jarrett |
 | Rosalie Flannigan | Kimetha Laurie |
+| Unnamed role | Elizabeth Montgomery |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -221,18 +268,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Douglas |
 | director | Robert Douglas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Morrison |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Emmett R Callahan |
+| General Manager | Herman Bernstein |
+| Press Representative | Glendon Allvine, Karl N Bernstein, Robert Feinberg |
+| Producer | David Wayne, Richard W Krakauer, Robert Douglas |
 | company manager | Emmett Callahan |
 | general manager | Herman Bernstein |
 | press representative | Karl Bernstein |
@@ -242,6 +297,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Karr |
+| Production Stage Manager | Jean Barrere |
+| Stage Manager | Kermit Kegley |
 | assistant stage manager | James Karr |
 | production stage manager | Jean Barrere |
 | stage manager | Kermit Kegley |
@@ -254,6 +312,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Paul Morrison | Richard Burns |
+| Suggested by the book by | Ruth McKenney |
+| Writer | John Boruff |
 | assistant to paul morrison | Richard Burns |
 | playwright | John Boruff |
 | theatre owner / operator | The Shubert Organization |

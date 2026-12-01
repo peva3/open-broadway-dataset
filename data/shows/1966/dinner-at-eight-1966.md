@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-09-17"
   opening: "1966-09-27"
   closing: "1967-01-14"
 counts:
-  previews: null
+  previews: 9
   performances: 127
   intermissions: 0
 runtime_minutes: null
@@ -205,12 +205,65 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ed Loomis; Mr. Fosdick"
+      performer: "Daniel Keyes"
+      person_id: "20968"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dan Packard; Larry Renault"
+      performer: "John Carpenter"
+      person_id: "57085"
+      covers: null
+      start: null
+      end: null
+    - character: "Hattie Loomis; Millicent Jordan"
+      performer: "Marilyn Clark"
+      person_id: "73820"
+      covers: null
+      start: null
+      end: null
+    - character: "Dora; Kitty Packard; Paula Jordan"
+      performer: "Niki Flacks"
+      person_id: "84834"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. J. Wayne Talbot; Oliver Jordan"
+      performer: "Edward Holmes"
+      person_id: "27979"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucy Talbot; Miss Alden; Miss Copeland; Tina"
+      performer: "Marjorie Martin"
+      person_id: "74444"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlotta Vance; Mrs. Wendel"
+      performer: "Lucille Patton"
+      person_id: "69937"
+      covers: null
+      start: null
+      end: null
+    - character: "Gustave; Ricci"
+      performer: "Jack Pickett"
+      person_id: "50560"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
+    - department: "direction"
+      role: "Director"
       name: "Tyrone Guthrie"
       person_id: "106367"
     - department: "design"
@@ -221,6 +274,18 @@ people:
       role: "costume designer"
       name: "Ray Diffen"
       person_id: "91501"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ray Diffen"
+      person_id: "91501"
   producers:
     - role: "producer"
       name: "Elliot Martin"
@@ -228,8 +293,29 @@ people:
     - role: "associate producer"
       name: "Leonid Kipnis"
       person_id: "66499"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
+    - role: "Producer"
+      name: "Alan King"
+      person_id: "1859"
+    - role: "Producer"
+      name: "Walter A. Hyman, Ltd."
+      person_id: "pbp-walterahymanltd"
+    - role: "Associate Producer"
+      name: "Leonid Kipnis"
+      person_id: "66499"
+    - role: "Associate Producer"
+      name: "Fred J. Antkies"
+      person_id: "pbp-fredjantkies"
   crew:
     - role: "production stage manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
   orchestra: []
@@ -263,11 +349,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -302,7 +385,8 @@ Dinner at Eight is a 1932 American play by George S. Kaufman and Edna Ferber. Th
 | Field | Value |
 | --- | --- |
 | Opened | 1966-09-27 |
-| Previewed from | — |
+| Previewed from | 1966-09-17 |
+| Previews | 9 |
 | Closed | 1967-01-14 |
 | Performances | 127 |
 | Intermissions | 0 |
@@ -322,6 +406,7 @@ No pre-Broadway engagement recorded.
 | Dan Packard | Robert Burr |
 | Dora | April Shawhan |
 | Dr. J. Wayne Talbot | Jeffrey Lynn |
+| Ed Loomis; Mr. Fosdick | Daniel Keyes |
 | Gustave | John Randolph Jones |
 | Hattie Loomis | Ruth Ford |
 | Joe Stengel | John Carpenter |
@@ -348,7 +433,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carlotta Vance; Mrs. Wendel | Lucille Patton | Understudy/Swing |
+| Dan Packard; Larry Renault | John Carpenter | Understudy/Swing |
+| Dora; Kitty Packard; Paula Jordan | Niki Flacks | Understudy/Swing |
+| Dr. J. Wayne Talbot; Oliver Jordan | Edward Holmes | Understudy/Swing |
+| Gustave; Ricci | Jack Pickett | Understudy/Swing |
+| Hattie Loomis; Millicent Jordan | Marilyn Clark | Understudy/Swing |
+| Lucy Talbot; Miss Alden; Miss Copeland; Tina | Marjorie Martin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -358,12 +455,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tyrone Guthrie |
 | director | Tyrone Guthrie |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ray Diffen |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Ray Diffen |
 | lighting designer | David Hays |
 
@@ -371,6 +472,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Fred J. Antkies, Leonid Kipnis |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Alan King, Elliot Martin, Lester Osterman Jr., Walter A. Hyman, Ltd. |
 | associate producer | Leonid Kipnis |
 | press representative | Nat Dorfman |
 | producer | Elliot Martin |
@@ -379,6 +483,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frederic de Wilde |
 | production stage manager | Frederic de Wilde |
 
 ## Orchestra
@@ -389,6 +494,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edna Ferber, George S Kaufman |
 | playwright | George S Kaufman |
 
 ## Box Office
@@ -409,8 +515,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -418,7 +522,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

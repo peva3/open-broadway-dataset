@@ -13,13 +13,13 @@ dates:
   opening: "2019-04-04"
   closing: "2019-06-09"
 counts:
-  previews: null
-  performances: 0
+  previews: 34
+  performances: 76
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2019-04-04"
       end: "2019-06-09"
@@ -100,14 +100,140 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cordelia; Fool"
+      performer: "Ruth Wilson"
+      person_id: "97488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Gloucester"
+      performer: "Jayne Houdyshell"
+      person_id: "53388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aide to Cornwall"
+      performer: "Michael Arden"
+      person_id: "78420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Burgandy; Ensemble"
+      performer: "Justin Cunningham"
+      person_id: "pbp-justincunningham"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King of France; Ensemble"
+      performer: "Ian Lassiter"
+      person_id: "47931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Che Ayende"
+      person_id: "pbp-cheayende"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Therese Barbato"
+      person_id: "pbp-theresebarbato"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man; Ensemble"
+      performer: "Stephanie Roth Haberle"
+      person_id: "101167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Daniel Marmion"
+      person_id: "20999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John McGinty"
+      person_id: "58116"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Edgar; Edmund"
+      performer: "Ian Lassiter"
+      person_id: "47931"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke of Albany; Earl of Kent; Duke of Burgandy; Oswald"
+      performer: "Che Ayende"
+      person_id: "pbp-cheayende"
+      covers: null
+      start: null
+      end: null
+    - character: "Regan; Goneril; Cordelia/Fool"
+      performer: "Therese Barbato"
+      person_id: "pbp-theresebarbato"
+      covers: null
+      start: null
+      end: null
+    - character: "Earl of Gloucester"
+      performer: "Stephanie Roth Haberle"
+      person_id: "101167"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke of Cornwall"
+      performer: "John McGinty"
+      person_id: "58116"
+      covers: null
+      start: null
+      end: null
+    - character: "Aide to Cornwall; King of France"
+      performer: "Daniel Marmion"
+      person_id: "20999"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Alex Weston"
+      person_id: "pbp-alexweston"
     - department: "direction"
       role: "director"
       name: "Sam Gold"
       person_id: "98086"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Gold"
+      person_id: "98086"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Osheen Jones"
+      person_id: "pbp-osheenjones"
+    - department: "direction"
+      role: "Director of Artistic Sign Language"
+      name: "Alexandria Wailes"
+      person_id: "2785"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -124,6 +250,54 @@ people:
       role: "sound designer"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Miriam Buether"
+      person_id: "80375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Makeup Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Hair and Makeup Design"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
   producers:
     - role: "producer"
       name: "Candy Spelling"
@@ -131,9 +305,110 @@ people:
     - role: "associate producer"
       name: "Jillian Robbins"
       person_id: "55428"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "No Guarantees Productions"
+      person_id: "pbp-noguaranteesproductions"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Rosalind Productions, Inc."
+      person_id: "pbp-rosalindproductionsinc"
+    - role: "Producer"
+      name: "Barbara Manocherian"
+      person_id: "pbp-barbaramanocherian"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Producer"
+      name: "Candy Spelling"
+      person_id: "14150"
+    - role: "Producer"
+      name: "True Love Productions"
+      person_id: "pbp-trueloveproductions"
+    - role: "Producer"
+      name: "Adam Rodner"
+      person_id: "pbp-adamrodner"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Associate Producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
+    - role: "Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
+    - role: "Assistant Stage Manager"
+      name: "Mariah P. Mackenzie"
+      person_id: "pbp-mariahpmackenzie"
+    - role: "Production Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+    - role: "Production Props Supervisor"
+      name: "Claire Rufiange"
+      person_id: "pbp-clairerufiange"
+  orchestra:
+    - instrument: "Violin"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Violin"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Viola"
+      performer: "Christopher Cardona"
+      person_id: "pbp-christophercardona"
+      chair: null
+    - instrument: "Cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ian Lassiter"
+      person_id: "47931"
+      character: "Old Man"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-03-03"
@@ -239,7 +514,7 @@ awards:
     result: "nominated"
     recipient: "Ruth Wilson"
     recipient_type: "person"
-    person_id: null
+    person_id: "97488"
     productions:
       - "King Lear"
     production_ids:
@@ -252,12 +527,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -283,7 +554,7 @@ sources:
 
 # King Lear
 
-*Revival play · opened 04 April 2019 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 04 April 2019 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -297,11 +568,12 @@ In 1681, after the English Restoration, Nahum Tate produced a revised version wi
 | --- | --- |
 | Opened | 2019-04-04 |
 | Previewed from | 2019-02-28 |
+| Previews | 34 |
 | Closed | 2019-06-09 |
-| Performances | unknown |
+| Performances | 76 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -312,14 +584,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Aide to Cornwall | Michael Arden |
+| Cordelia; Fool | Ruth Wilson |
 | Duke of Albany | Dion Johnstone |
+| Duke of Burgandy; Ensemble | Justin Cunningham |
 | Duke of Cornwall | Russell Harvard |
 | Earl of Gloucester | Jane Houdyshell |
+| Earl of Gloucester | Jayne Houdyshell |
 | Earl of Kent | John Douglas Thompson |
 | Edgar | Sean Carvajal |
 | Edmund | Pedro Pascal |
+| Ensemble | Daniel Marmion |
+| Ensemble | John McGinty |
+| Ensemble | Che Ayende |
+| Ensemble | Therese Barbato |
 | Goneril | Elizabeth Marvel |
 | King Lear | Glenda Jackson |
+| King of France; Ensemble | Ian Lassiter |
+| Old Man; Ensemble | Stephanie Roth Haberle |
 | Oswald | Matthew Maher |
 | Regan | Aisling O'Sullivan |
 
@@ -327,22 +609,52 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aide to Cornwall; King of France | Daniel Marmion | Understudy/Swing |
+| Duke of Albany; Earl of Kent; Duke of Burgandy; Oswald | Che Ayende | Understudy/Swing |
+| Duke of Cornwall | John McGinty | Understudy/Swing |
+| Earl of Gloucester | Stephanie Roth Haberle | Understudy/Swing |
+| Edgar; Edmund | Ian Lassiter | Understudy/Swing |
+| Regan; Goneril; Cordelia/Fool | Therese Barbato | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Old Man | Ian Lassiter | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Music Supervisor | Alex Weston |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Osheen Jones |
+| Director | Sam Gold |
+| Director of Artistic Sign Language | Alexandria Wailes |
+| Fight Director | Thomas Schall |
 | director | Sam Gold |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Tess James |
+| Assistant Scenic Designer | Brian Webb |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Nick Solyom |
+| Associate Scenic Designer | Jerome Martin |
+| Associate Sound Designer | Alex Neumann |
+| Costume Design | Ann Roth |
+| Hair and Makeup Design | Campbell Young Associates, Luc Verschueren |
+| Lighting Design | Jane Cox |
+| Scenic Design | Miriam Buether |
+| Sound Design | Scott Lehrer |
 | costume designer | Ann Roth |
 | lighting designer | Jane Cox |
 | scenic designer | Miriam Buether |
@@ -352,21 +664,50 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Dylan Glen |
+| Associate Producer | Jillian Robbins |
+| Company Manager | Lizbeth Cone |
+| Digital Marketing Consultant | Ian Tarbert, Tyler Fowler |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| Press Representative | DKC/O&amp;M, Marie Bshara, Rick Miramontez |
+| Producer | Adam Rodner, Al Nocciolino, Barbara Manocherian, Candy Spelling, Eli Bush, James L Nederlander, Jamie deRoy, Jay Alix &amp; Una Jackman, John Gore Organization, Len Blavatnik, No Guarantees Productions, Rosalind Productions, Inc., Scott Rudin, Stephanie P McClelland, The Shubert Organization, True Love Productions, Universal Theatrical Group, Wendy Federman |
 | associate producer | Jillian Robbins |
 | producer | Candy Spelling |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Mariah P. Mackenzie |
+| Production Props Supervisor | Claire Rufiange, Ray Wetmore |
+| Production Stage Manager | Kevin Bertolacci |
+| Stage Manager | Lisa Buxbaum |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Cello | Stephanie Cummins |
+| Viola | Christopher Cardona |
+| Violin | Cenovia Cummins, Martin Agee |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Special Effects | Lillis Meeh |
+| Fight Captain | Ian Lassiter |
+| General Management | Joey+Parnes+Productions |
+| Music Coordinator | Seymour Red Press |
+| Music Preparation and Copying | Cory Davis |
+| Original Music | Philip Glass |
+| Playwright | William Shakespeare |
+| Production Management | Aurora Productions |
+| Production Photographer | Brigitte Lacombe |
+| Special Effects | Jeremy Chernick |
+| Text Consultant | Michael Sexton |
+| Vocal Coach | Andrew Wade |
 | original score | Philip Glass |
 | playwright | William Shakespeare |
 
@@ -412,13 +753,8 @@ Regan declares she will marry Edmund, not knowing she has been poisoned by Goner
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

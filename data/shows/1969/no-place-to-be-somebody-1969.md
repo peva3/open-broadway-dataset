@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1969-12-30"
-  closing: null
+  closing: "1970-01-10"
 counts:
   previews: null
   performances: 15
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1969-12-30"
-      end: null
+      end: "1970-01-10"
       note: null
   pre_broadway:
     flagged: false
@@ -44,7 +44,136 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Melvin Smeltz"
+      performer: "Henry Baker"
+      person_id: "46001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Lou Bolton"
+      performer: "Laurie Crews"
+      person_id: "pbp-lauriecrews"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Beasley"
+      performer: "Marge Eliot"
+      person_id: "72750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Williams"
+      performer: "Nathan George"
+      person_id: "pbp-nathangeorge"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Malcolm Hurd"
+      person_id: "71766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sweets Crane"
+      performer: "Walter Jones"
+      person_id: "109142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louie"
+      performer: "Michael Landrum"
+      person_id: "78875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Maffucci"
+      performer: "Nick Lewis"
+      person_id: "84685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dee Jacobson"
+      performer: "Susan G. Pearson"
+      person_id: "pbp-susangpearson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen"
+      performer: "Margaret Pine"
+      person_id: "pbp-margaretpine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Cappaletti"
+      performer: "Charles Seals"
+      person_id: "pbp-charlesseals"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Machine Dog"
+      performer: "Christopher St John"
+      person_id: "18156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shanty Mulligan"
+      performer: "Ronnie Thompson"
+      person_id: "pbp-ronniethompson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Bolton"
+      performer: "Ed Van Nuys"
+      person_id: "26642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evie Ames"
+      performer: "Lynda Westcott"
+      person_id: "70384"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Cora Beasley; Evie Ames"
+      performer: "Mary Alice"
+      person_id: "75512"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnny Williams"
+      performer: "Charles Gordone"
+      person_id: "16365"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabe Gabriel; Melvin Smeltz"
+      performer: "Nich Smith"
+      person_id: "pbp-nichsmith"
+      covers: null
+      start: null
+      end: null
+    - character: "Sweets Crane"
+      performer: "W. Benson Terry"
+      person_id: "pbp-wbensonterry"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -52,15 +181,53 @@ people:
       role: "director"
       name: "Charles Gordone"
       person_id: "16365"
+    - department: "direction"
+      role: "Director"
+      name: "Ted Cornell"
+      person_id: "pbp-tedcornell"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Executive Director"
+      name: "Jean Dalrymple"
+      person_id: "53503"
     - department: "design"
       role: "scenic designer"
       name: "John Retsek"
       person_id: "58428"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Davidson"
+      person_id: "78589"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Davidson"
+      person_id: "78589"
   producers:
     - role: "producer"
       name: "Jeanne Warner"
       person_id: "54053"
-  crew: []
+    - role: "Executive Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Original Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+  crew:
+    - role: "Stage Manager"
+      name: "Adam G. Perl"
+      person_id: "pbp-adamgperl"
   orchestra: []
   replacements: []
 box_office:
@@ -92,14 +259,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -122,7 +285,7 @@ sources:
 
 # No Place to Be Somebody
 
-*Play · opened 30 December 1969 at the ANTA Washington Square Theatre, New York*
+*Play · opened 30 December 1969 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -136,12 +299,13 @@ Written over the course of seven years, the play explores racial tensions in a C
 | --- | --- |
 | Opened | 1969-12-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1970-01-10 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | ANTA Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -151,14 +315,38 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cora Beasley | Marge Eliot |
+| Dee Jacobson | Susan G. Pearson |
+| Ellen | Margaret Pine |
+| Evie Ames | Lynda Westcott |
 | Gabe Gabriel | Ron O'Neal |
+| Harry | Malcolm Hurd |
+| Johnny Williams | Nathan George |
+| Judge Bolton | Ed Van Nuys |
+| Louie | Michael Landrum |
+| Machine Dog | Christopher St John |
+| Mary Lou Bolton | Laurie Crews |
+| Melvin Smeltz | Henry Baker |
+| Mike Maffucci | Nick Lewis |
 | Performer | Christopher St John |
+| Sergeant Cappaletti | Charles Seals |
+| Shanty Mulligan | Ronnie Thompson |
+| Sweets Crane | Walter Jones |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cora Beasley; Evie Ames | Mary Alice | Understudy/Swing |
+| Gabe Gabriel; Melvin Smeltz | Nich Smith | Understudy/Swing |
+| Johnny Williams | Charles Gordone | Understudy/Swing |
+| Sweets Crane | W. Benson Terry | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -168,23 +356,35 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Gerald Freedman |
+| Director | Ted Cornell |
+| Executive Director | Jean Dalrymple |
 | director | Charles Gordone |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Michael Davidson |
+| Scenic Design | Michael Davidson |
 | scenic designer | John Retsek |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bernard Gersten |
+| Executive Producer | Alfred De Liagre, Jr. |
+| General Press Representative | Faith Geer, Merle Debuskey |
+| Original Producer | New York Shakespeare Festival |
+| Producer | Joseph Papp, The American National Theatre and Academy |
 | producer | Jeanne Warner |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Adam G. Perl |
 
 ## Orchestra
 
@@ -194,6 +394,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Gordone |
 | playwright | Charles Gordone |
 
 ## Box Office
@@ -214,18 +415,15 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

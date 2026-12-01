@@ -108,12 +108,24 @@ people:
       role: "art director"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "direction"
+      role: "Staging"
+      name: "Sam Wanamaker"
+      person_id: "98223"
     - department: "design"
       role: "scenic designer"
       name: "May Callas"
       person_id: "77585"
     - department: "design"
       role: "costume designer"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "May Callas"
+      person_id: "77585"
+    - department: "design"
+      role: "Costume Design"
       name: "Paul Du+Pont"
       person_id: "87569"
   producers:
@@ -123,8 +135,20 @@ people:
     - role: "producer"
       name: "Sam Wanamaker"
       person_id: "98223"
+    - role: "Producer"
+      name: "Sam Wanamaker"
+      person_id: "98223"
+    - role: "Producer"
+      name: "Festival Theatre"
+      person_id: "pbp-festivaltheatre"
+    - role: "Producer"
+      name: "Terese Hayden"
+      person_id: "103463"
   crew:
     - role: "stage manager"
+      name: "John Stix"
+      person_id: "58612"
+    - role: "Stage Manager"
       name: "John Stix"
       person_id: "58612"
   orchestra: []
@@ -190,6 +214,7 @@ sources:
 | --- | --- |
 | Opened | 1950-08-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-08-26 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -222,6 +247,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -230,12 +259,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sam Wanamaker |
 | art director | Howard Bay |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | May Callas |
 | costume designer | Paul Du+Pont |
 | scenic designer | May Callas |
 
@@ -243,6 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Festival Theatre, Sam Wanamaker, Terese Hayden |
 | producer | Sam Wanamaker |
 | producer (in association with) | Harriett Ames |
 
@@ -250,6 +283,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | John Stix |
 | stage manager | John Stix |
 
 ## Orchestra
@@ -260,6 +294,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Art Direction | Howard Bay |
+| Produced in association with | Harriett Ames |
+| Writer | Lynn Riggs |
 | playwright | Lynn Riggs |
 
 ## Box Office

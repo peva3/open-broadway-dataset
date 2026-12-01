@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-03-04"
   opening: "2013-03-20"
   closing: "2013-04-21"
 counts:
-  previews: null
+  previews: 17
   performances: 38
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2013-03-20"
       end: "2013-04-21"
@@ -135,7 +135,149 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Joe Bell"
+      performer: "George Wendt"
+      person_id: "39597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Spanella; Stern Lady Boss"
+      performer: "Suzanne Bertish"
+      person_id: "102304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter and others"
+      performer: "Danny Binstock"
+      person_id: "21148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "José"
+      performer: "Pedro Carmo"
+      person_id: "88432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop and others; Journalist"
+      performer: "Elisabeth Anthony Gray"
+      person_id: "29391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc"
+      performer: "Murphy Guyer"
+      person_id: "83012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Goldman and others; Department Store Owner"
+      performer: "Eddie Korbich"
+      person_id: "26768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rusty's Servant and others"
+      performer: "Paolo Montalban"
+      person_id: "86718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mag Wildwood"
+      performer: "Kate Cullen Roberts"
+      person_id: "62014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Editor; Sid Arbuck"
+      performer: "John Rothman"
+      person_id: "58461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rusty Trawler"
+      performer: "Tony Torn"
+      person_id: "105981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "OJ Berman"
+      performer: "Lee Wilkof"
+      person_id: "65767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "I.Y. Yunioshi"
+      performer: "James Yaegashi"
+      person_id: "52314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cat"
+      performer: "Montie"
+      person_id: "pbp-montie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cat"
+      performer: "Moo"
+      person_id: "pbp-moo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cat"
+      performer: "Vito Vincent"
+      person_id: "pbp-vitovincent"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fred; José"
+      performer: "Danny Binstock"
+      person_id: "21148"
+      covers: null
+      start: null
+      end: null
+    - character: "Holly Golightly; Mag Wildwood; Madame Spanella; Stern Lady Boss"
+      performer: "Elisabeth Anthony Gray"
+      person_id: "29391"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Bell; OJ Berman; Rusty Trawler; Doc; Editor; Sid Arbuck"
+      performer: "Eddie Korbich"
+      person_id: "26768"
+      covers: null
+      start: null
+      end: null
+    - character: "I.Y. Yunioshi; José; Dr. Goldman"
+      performer: "Paolo Montalban"
+      person_id: "86718"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Bell; OJ Berman"
+      performer: "John Rothman"
+      person_id: "58461"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -149,6 +291,30 @@ people:
       person_id: "99150"
     - department: "direction"
       role: "casting director"
+      name: "Zoe E Rotter"
+      person_id: "112615"
+    - department: "direction"
+      role: "Director"
+      name: "Sean Mathias"
+      person_id: "99150"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kate Dunn"
+      person_id: "pbp-katedunn"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Scott Faris"
+      person_id: "98964"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Christian Kelly Sordelet"
+      person_id: "17828"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Ilene Starger"
+      person_id: "48133"
+    - department: "direction"
+      role: "Casting Director"
       name: "Zoe E Rotter"
       person_id: "112615"
     - department: "design"
@@ -179,6 +345,70 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Colleen Atwood"
+      person_id: "19346"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Angela Kahler"
+      person_id: "pbp-angelakahler"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Olivia Sebesky"
+      person_id: "86025"
+    - department: "design"
+      role: "Assistant to the Projection Designer"
+      name: "Timothy Reed"
+      person_id: "105094"
   producers:
     - role: "producer"
       name: "Geoffrey Thomas"
@@ -186,6 +416,39 @@ people:
     - role: "producer (in association with)"
       name: "Ilene Starger"
       person_id: "48133"
+    - role: "Associate Producer"
+      name: "Ilene Starger"
+      person_id: "48133"
+    - role: "Lead Producer"
+      name: "Colin Ingram"
+      person_id: "pbp-coliningram"
+    - role: "Producer"
+      name: "Donovan Mannato"
+      person_id: "pbp-donovanmannato"
+    - role: "Producer"
+      name: "Geoffrey Thomas"
+      person_id: "38226"
+    - role: "Producer"
+      name: "Dominic Ianno"
+      person_id: "pbp-dominicianno"
+    - role: "Producer"
+      name: "Paul Edwards"
+      person_id: "87580"
+    - role: "Producer"
+      name: "Stephane Bibeau"
+      person_id: "pbp-stephanebibeau"
+    - role: "Associate Producer"
+      name: "Robert L. Hutt"
+      person_id: "pbp-robertlhutt"
+    - role: "Associate Producer"
+      name: "Michael Fong/John Schmidt"
+      person_id: "pbp-michaelfongjohnschmidt"
+    - role: "Associate Producer"
+      name: "May Chu"
+      person_id: "pbp-maychu"
+    - role: "Associate Producer"
+      name: "Adam Parr"
+      person_id: "pbp-adamparr"
   crew:
     - role: "stage manager"
       name: "J Philip Bassett"
@@ -193,8 +456,21 @@ people:
     - role: "props supervisor"
       name: "Kathy Fabian"
       person_id: "62715"
+    - role: "Props Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
+    - role: "Stage Manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Assistant Stage Manager"
+      name: "Michelle Heller"
+      person_id: "pbp-michelleheller"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Chessie"
+      person_id: "pbp-chessie"
+      character: "Cat"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-03-10"
@@ -258,11 +534,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -288,7 +561,7 @@ sources:
 
 # Breakfast at Tiffany's
 
-*Original play · opened 20 March 2013 at the Cort Theatre (Broadway), New York*
+*Original play · opened 20 March 2013 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -306,12 +579,13 @@ Breakfast at Tiffany's (play), 2009 and 2016 (two different plays)
 | Field | Value |
 | --- | --- |
 | Opened | 2013-03-20 |
-| Previewed from | — |
+| Previewed from | 2013-03-04 |
+| Previews | 17 |
 | Closed | 2013-04-21 |
 | Performances | 38 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -322,9 +596,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cat | Montie |
+| Cat | Moo |
+| Cat | Vito Vincent |
+| Cop and others; Journalist | Elisabeth Anthony Gray |
+| Doc | Murphy Guyer |
 | Doc Golightly | George Wendt |
+| Dr. Goldman and others; Department Store Owner | Eddie Korbich |
+| Editor; Sid Arbuck | John Rothman |
 | Fred | Cory Michael Smith |
 | Holly Golightly | Emilia Clarke |
+| I.Y. Yunioshi | James Yaegashi |
+| Joe Bell | George Wendt |
+| José | Pedro Carmo |
+| Madame Spanella; Stern Lady Boss | Suzanne Bertish |
+| Mag Wildwood | Kate Cullen Roberts |
+| OJ Berman | Lee Wilkof |
 | Performer | Suzanne Bertish |
 | Performer | Tony Torn |
 | Performer | Danny Binstock |
@@ -337,12 +624,27 @@ No pre-Broadway engagement recorded.
 | Performer | Murphy Guyer |
 | Performer | Paolo Montalban |
 | Performer | Pedro Carmo |
+| Reporter and others | Danny Binstock |
+| Rusty Trawler | Tony Torn |
+| Rusty's Servant and others | Paolo Montalban |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Fred; José | Danny Binstock | Understudy/Swing |
+| Holly Golightly; Mag Wildwood; Madame Spanella; Stern Lady Boss | Elisabeth Anthony Gray | Understudy/Swing |
+| I.Y. Yunioshi; José; Dr. Goldman | Paolo Montalban | Understudy/Swing |
+| Joe Bell; OJ Berman | John Rothman | Understudy/Swing |
+| Joe Bell; OJ Berman; Rusty Trawler; Doc; Editor; Sid Arbuck | Eddie Korbich | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cat | Chessie | Replacement Performer |
 
 ## Music
 
@@ -352,6 +654,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Scott Faris |
+| Casting Director | Ilene Starger, Zoe E Rotter |
+| Choreographer | Kate Dunn |
+| Director | Sean Mathias |
+| Fight Director | Christian Kelly Sordelet |
 | associate director | Scott Faris |
 | casting director | Zoe E Rotter |
 | director | Sean Mathias |
@@ -360,6 +667,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Angela Kahler |
+| Assistant Projection Designer | Olivia Sebesky |
+| Assistant to the Projection Designer | Timothy Reed |
+| Associate Costume Designer | Scott Traugott |
+| Associate Lighting Designer | Gina Scherr |
+| Associate Projection Designer | Michael Clark |
+| Associate Set Designer | Erica Hemminger |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Colleen Atwood |
+| Hair Design | David Brian Brown |
+| Lighting Design | Peter Kaczorowski |
+| Make-up Design | J Roy Helland |
+| Original Music and Sound Design | Michael Bodeen, Rob Milburn |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Derek McLane |
 | costume designer | Colleen Atwood |
 | lighting designer | Peter Ackerman |
 | make-up designer | J Roy Helland |
@@ -372,6 +694,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Associate General Manager | Steve Dow |
+| Associate Producer | Adam Parr, Ilene Starger, May Chu, Michael Fong/John Schmidt, Robert L. Hutt |
+| Company Manager | Kate Egan |
+| General Press Representative | DKC/O&amp;M |
+| Integrated Marketing & Sponsorships | Indomitable Entertainment |
+| Lead Producer | Colin Ingram |
+| Press Representative | Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
+| Producer | Dominic Ianno, Donovan Mannato, Geoffrey Thomas, Paul Edwards, Stephane Bibeau |
+| Website/Interactive Marketing | SpotCo |
 | general manager | Bespoke Theatricals |
 | producer | Geoffrey Thomas |
 | producer (in association with) | Ilene Starger |
@@ -380,6 +712,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michelle Heller |
+| Props Supervisor | Kathy FabianPropstar |
+| Stage Manager | J Philip Bassett |
 | props supervisor | Kathy Fabian |
 | stage manager | J Philip Bassett |
 
@@ -391,6 +726,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Cat Trainers | Dawn Animal Agency, Inc. |
+| Costume Assistant | Justin Hall |
+| Dialect Coach | Kate Wilson |
+| General Management | Bespoke Theatricals |
+| Original Novella | Truman Capote |
+| Set Assistant | Nicholas Richardson |
+| Stage Adaptation | Richard Greenberg |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | animal trainers | Inc. Dawn Animal Agency |
 | dialect coach | Kate Scelsa |
 | playwright | Richard Greenberg |
@@ -428,15 +771,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Drunk"
+      performer: "Frank A Lyon"
+      person_id: "35157"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,14 +143,25 @@ people:
       role: "director (staging)"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "direction"
+      role: "Staging"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   crew: []
   orchestra: []
   replacements: []
@@ -217,6 +235,7 @@ Alfred de Liagre Jr produced the play, which was staged by the author with setti
 | --- | --- |
 | Opened | 1945-11-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-01-12 |
 | Performances | 53 |
 | Intermissions | 0 |
@@ -235,6 +254,7 @@ No pre-Broadway engagement recorded.
 | Bertha Corrigan | Lois Wilson |
 | Clement Waterlow | Walter Abel |
 | Dee Matthews | Beatrice Pearson |
+| Drunk | Frank A Lyon |
 | Drunk | Frank Lyon |
 | Elderly Gentleman | Wallace Widdecombe |
 | George | Arthur Griffin |
@@ -253,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -261,18 +285,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Van+Druten |
 | director (staging) | John Van+Druten |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alfred De Liagre, Jr. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -287,6 +314,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Van+Druten |
 | playwright | John Van+Druten |
 
 ## Box Office

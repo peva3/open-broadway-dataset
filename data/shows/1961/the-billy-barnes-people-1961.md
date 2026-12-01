@@ -79,6 +79,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bus Stop; Member of the Romantic Couple; Mr. Karr; One of the boys"
+      performer: "Ken Berry"
+      person_id: "pbp-kenberry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fella; Barker; Client; Johnny; Member of the Neurotic Couple; Mr. Big Business, Jr.; One of the boys"
+      performer: "Jack Grinnage"
+      person_id: "50289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Authoress; Janet; Member of the Sophisticated Couple; Morgan O'Fey; Mrs. Karr; Sally O'Toole"
+      performer: "Joyce Jameson"
+      person_id: "60522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice; Member of the Romantic Couple; Statue; The Boss' Girl; The Couch"
+      performer: "Jackie Joseph"
+      person_id: "50812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Hepplewhite; King Arthur; Mr. Big Business, Sr.; The Balcony; The Boss"
+      performer: "Dave Ketchum"
+      person_id: "21412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fan; A Fella; Lancelot; Marty Market; Member of the Sophisticated Couple; Narrator; Teacher; The Couch"
+      performer: "Dick Patterson"
+      person_id: "23510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bus Stop; Chorus Girl; Ethel; Felicia Fashion; Guenevere"
+      performer: "Patti Regan"
+      person_id: "87364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fan; Adele; Housewife; Member of the Neurotic Couple; Opera Diva; The Balcony"
+      performer: "Joanne Worley"
+      person_id: "56146"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,8 +143,16 @@ people:
       role: "composer"
       name: "Billy Barnes"
       person_id: "11455"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Ray Henderson"
+      person_id: "91535"
     - department: "direction"
       role: "director"
+      name: "Bob Rodgers"
+      person_id: "12134"
+    - department: "direction"
+      role: "Director"
       name: "Bob Rodgers"
       person_id: "12134"
     - department: "design"
@@ -99,11 +163,25 @@ people:
       role: "scenic designer"
       name: "Spencer Davies"
       person_id: "100676"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Spencer Davies"
+      person_id: "100676"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grady Hunt"
+      person_id: "41752"
   producers:
     - role: "producer"
       name: "John Pool"
       person_id: "58355"
-  crew: []
+    - role: "Producer"
+      name: "John Pool"
+      person_id: "58355"
+  crew:
+    - role: "Stage Manager"
+      name: "Allen Kramer"
+      person_id: "3782"
   orchestra: []
   replacements: []
 box_office:
@@ -142,7 +220,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -168,6 +245,7 @@ sources:
 | --- | --- |
 | Opened | 1961-06-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-06-17 |
 | Performances | 7 |
 | Intermissions | 1 |
@@ -183,6 +261,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Fan; A Fella; Lancelot; Marty Market; Member of the Sophisticated Couple; Narrator; Teacher; The Couch | Dick Patterson |
+| A Fan; Adele; Housewife; Member of the Neurotic Couple; Opera Diva; The Balcony | Joanne Worley |
+| A Fella; Barker; Client; Johnny; Member of the Neurotic Couple; Mr. Big Business, Jr.; One of the boys | Jack Grinnage |
+| Alice; Member of the Romantic Couple; Statue; The Boss' Girl; The Couch | Jackie Joseph |
+| Authoress; Janet; Member of the Sophisticated Couple; Morgan O'Fey; Mrs. Karr; Sally O'Toole | Joyce Jameson |
+| Bus Stop; Chorus Girl; Ethel; Felicia Fashion; Guenevere | Patti Regan |
+| Bus Stop; Member of the Romantic Couple; Mr. Karr; One of the boys | Ken Berry |
+| Herman Hepplewhite; King Arthur; Mr. Big Business, Sr.; The Balcony; The Boss | Dave Ketchum |
 | Performer | Dave Ketchum |
 | Performer | Dick Patterson |
 | Performer | Jack Grinnage |
@@ -197,22 +283,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Ray Henderson |
 | composer | Billy Barnes |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Bob Rodgers |
 | director | Bob Rodgers |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Grady Hunt |
+| Scenic Design | Spencer Davies |
 | costume designer | Grady Hunt |
 | scenic designer | Spencer Davies |
 
@@ -220,12 +314,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll |
+| Producer | John Pool |
 | press representative | Bill Doll |
 | producer | John Pool |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Allen Kramer |
 
 ## Orchestra
 
@@ -235,6 +333,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Bob Rodgers |
+| Cartoons | William Box |
+| Lyrics | Billy Barnes |
+| Music | Billy Barnes |
+| Musical Arrangements | Ray Henderson |
 | film sequences (cartoons) | William Box |
 | music arrangements | Ray Henderson |
 | sketches | Bob Rodgers |
@@ -260,7 +363,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

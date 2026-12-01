@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1944-01-28"
+      end: "1945-03-17"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1944-01-28"
-        end: "1945-03-17"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -702,6 +702,188 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chief of Police"
+      performer: "Ricardo Bengali"
+      person_id: "92414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marta Nita"
+      person_id: "pbp-martanita"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eloise Marguery"
+      person_id: "pbp-eloisemarguery"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeanne Shelby"
+      person_id: "54031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Imogen Carpenter"
+      person_id: "48179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Merchant; Picador"
+      performer: "Horton Henderson"
+      person_id: "47333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Merchant"
+      performer: "Ben Hernandez"
+      person_id: "9212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Marsh"
+      person_id: "39093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorothy Durkee"
+      person_id: "25050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erminie Randolph"
+      person_id: "31422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Merchant; Jose"
+      performer: "Raul Reyes"
+      person_id: "91451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mariachi Player; Dancer"
+      performer: "John Robinson"
+      person_id: "58447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Merchant; Picador"
+      performer: "Jerry Sylvon"
+      person_id: "55036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lottery Boy; Child"
+      performer: "Hank Wolf"
+      person_id: "43055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Louis Altmark"
+      person_id: "pbp-louisaltmark"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Francine Hernandez"
+      person_id: "pbp-francinehernandez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Anita Arden"
+      person_id: "5078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Gail Banner"
+      person_id: "37502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Nancy Callahan"
+      person_id: "83436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Cynthia Cavanaugh"
+      person_id: "20189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mariachi Player"
+      performer: "John Conrad"
+      person_id: "57159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Mildred Hughes"
+      person_id: "79783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Candy Jones"
+      person_id: "14145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Barry Kent"
+      person_id: "pbp-barrykent"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Andrea Mann"
+      person_id: "4591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mariachi Player"
+      performer: "Pat Vecchio"
+      person_id: "86878"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -718,6 +900,22 @@ people:
       role: "vocal music arranger"
       name: "William Parson"
       person_id: "111296"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harry S Levant"
+      person_id: "44364"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestration"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "William Parson"
+      person_id: "111296"
     - department: "direction"
       role: "director (staging)"
       name: "Hassard Short"
@@ -730,7 +928,46 @@ people:
       role: "choreographer"
       name: "Lew Kessler"
       person_id: "66953"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreography"
+      name: "Paul Haakon"
+      person_id: "87662"
+    - department: "direction"
+      role: "Book Director"
+      name: "John Kennedy"
+      person_id: "57874"
+    - department: "direction"
+      role: "Dance Director, Opening and \"Good-Will Movement\""
+      name: "Dan Eckley"
+      person_id: "20638"
+    - department: "direction"
+      role: "Dance Director, \"Good-Will Movement\""
+      name: "Virginia Johnson"
+      person_id: "pbp-virginiajohnson"
+    - department: "direction"
+      role: "Director, \"Girls\" and \"Abracadabra\""
+      name: "Lew Kesler"
+      person_id: "66952"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Grant"
+      person_id: "75818"
+  producers:
+    - role: "Producer"
+      name: "Michael Todd"
+      person_id: "79229"
   crew:
     - role: "stage manager"
       name: "John Scott"
@@ -738,8 +975,33 @@ people:
     - role: "general stage manager"
       name: "Sammy Lambert"
       person_id: "98280"
+    - role: "General Stage Manager"
+      name: "Sammy Lambert"
+      person_id: "98280"
+    - role: "Stage Manager"
+      name: "John Scott"
+      person_id: "58522"
+    - role: "Assistant Stage Manager"
+      name: "Margaret Sande"
+      person_id: "72639"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Audrey Howell"
+      person_id: "pbp-audreyhowell"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Joey Gilbert"
+      person_id: "pbp-joeygilbert"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Ben Hernandez"
+      person_id: "9212"
+      character: "Mariachi Player"
+    - role: "Replacement Performer"
+      name: "Manuel San Miguel"
+      person_id: "pbp-manuelsanmiguel"
+      character: "Mariachi Player"
 box_office:
   source: null
   first_week: null
@@ -769,12 +1031,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -782,7 +1042,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -800,7 +1059,7 @@ sources:
 
 # Mexican Hayride
 
-*Original musical · opened 28 January 1944 at the Winter Garden Theatre, London*
+*Original musical · opened 28 January 1944 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -812,33 +1071,35 @@ Mexican Hayride is a musical with a book by Herbert Fields and Dorothy Fields an
 | --- | --- |
 | Opened | 1944-01-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-03-17 |
 | Performances | 481 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1944-01-28 | 1945-03-17 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | 1st Merchant | Raul Reyes |
+| 1st Merchant; Jose | Raul Reyes |
 | 2nd Merchant | Horton Henderson |
+| 2nd Merchant; Picador | Horton Henderson |
 | 3d Merchant | Ben Hernandez |
+| 3rd Merchant | Ben Hernandez |
+| 4th Merchant; Picador | Jerry Sylvon |
 | 5th Merchant | Bobby Lane |
 | Augustus, Jr. | Eric Roberts |
 | Augustus, Jr. | Eric Roberts |
 | Billy | Bill Callahan |
 | Carol | Arthur Gondra |
+| Chief of Police | Ricardo Bengali |
 | Chief of Police | Richard Bengali |
 | Child | Francine Fernandez |
 | Child | Hank Wolf |
@@ -877,6 +1138,8 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Peggy Holmes |
 | Dancer | Ramona Lang |
 | Dancer | Richard Andre |
+| Dancer; Mariachi Player | John Conrad |
+| Dancer; Mariachi Player | Pat Vecchio |
 | David Winthrop | Wilbur Evans |
 | Eadie Johnson | Edith Meiser |
 | Eleanor | Eleanor Tennis |
@@ -884,9 +1147,11 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Joe Bascom | "i" Bobby Clark |
 | Lolita Cantine | Corinna Mura |
 | Lombo Campos | George Givot |
+| Lottery Boy; Child | Hank Wolf |
 | Lottery Girl | Eva Reyes |
 | Lydia Toddle | Virginia Edwards |
 | Mariachi Player | Frank Guzzardo |
+| Mariachi Player; Dancer | John Robinson |
 | Miguel Correres | Sergio DeKarlo |
 | Mme. Lupescu | Dorothy Durkee |
 | Montana | June Havoc |
@@ -896,8 +1161,15 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Paul | Paul Haakon |
 | Picador | Jerry Sylvon |
 | Senor Martinez | David Leonard |
+| Show Girl | Candy Jones |
+| Show Girl | Cynthia Cavanaugh |
+| Show Girl | Gail Banner |
+| Show Girl | Andrea Mann |
+| Show Girl | Anita Arden |
 | Show Girl | Margie Markle |
 | Show Girl | Martha McKinney |
+| Show Girl | Mildred Hughes |
+| Show Girl | Nancy Callahan |
 | Showgirl | Candy Jones |
 | Showgirl | Cynthia Cavanaugh |
 | Showgirl | Gail Banner |
@@ -925,7 +1197,17 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singer | Robert Tavis |
 | Singer | Robert Watoff |
 | Singer | Rose Marie Patane |
+| Singer | Barry Kent |
 | Tillie Leeds | Lois Bolton |
+| Unnamed role | Dorothy Durkee |
+| Unnamed role | Erminie Randolph |
+| Unnamed role | George Marsh |
+| Unnamed role | Imogen Carpenter |
+| Unnamed role | Jeanne Shelby |
+| Unnamed role | Eloise Marguery |
+| Unnamed role | Francine Hernandez |
+| Unnamed role | Louis Altmark |
+| Unnamed role | Marta Nita |
 | Woman Vendor | Claire Anderson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -934,10 +1216,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Audrey Howell | Replacement Performer |
+| Dancer | Joey Gilbert | Replacement Performer |
+| Mariachi Player | Ben Hernandez | Replacement Performer |
+| Mariachi Player | Manuel San Miguel | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements | William Parson |
+| Musical Director | Harry S Levant |
+| Orchestration | Robert Russell Bennett, Ted Royal |
 | lyricist | Cole Porter |
 | orchestrator | Ted Royal |
 | vocal music arranger | William Parson |
@@ -946,18 +1240,33 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Director | John Kennedy |
+| Choreography | Paul Haakon |
+| Dance Director, "Good-Will Movement" | Virginia Johnson |
+| Dance Director, Opening and "Good-Will Movement" | Dan Eckley |
+| Director, "Girls" and "Abracadabra" | Lew Kesler |
+| Staging | Hassard Short |
 | choreographer | Lew Kessler |
 | director (book direction) | John Kennedy |
 | director (staging) | Hassard Short |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Mary Grant |
+| Lighting Design | Hassard Short |
+| Scenic Design | George Jenkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | William G Norton |
+| General Press Representative | Bill Doll |
+| Press Representative | Lewis Harmon |
+| Producer | Michael Todd |
 | advertising | Lawrence Weiner |
 | company manager | William G Norton |
 | general press representative | Bill Doll |
@@ -967,6 +1276,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Margaret Sande |
+| General Stage Manager | Sammy Lambert |
+| Stage Manager | John Scott |
 | general stage manager | Sammy Lambert |
 | stage manager | John Scott |
 
@@ -978,6 +1290,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dorothy Fields, Herbert Fields |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Musical Contractor | Charles Kunen |
 | assistant to mr. haakon | Margaret Sande |
 | assistant to mr. jenkins | Peggy Clark |
 | assistant to mr. short | William Strahlman |
@@ -1003,7 +1319,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -1011,9 +1326,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

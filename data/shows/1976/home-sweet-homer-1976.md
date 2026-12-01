@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-12-26"
   opening: "1976-01-04"
   closing: "1976-01-04"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1976-01-04"
       end: "1976-01-04"
@@ -171,7 +171,84 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Eurymachus"
+      performer: "Daniel Brown"
+      person_id: "20872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ktesippos"
+      performer: "Bill Mackey"
+      person_id: "11197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melios"
+      performer: "Bill Nabel"
+      person_id: "11220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melantho"
+      performer: "Cecile Santos"
+      person_id: "15654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Therapina"
+      performer: "Suzanne Sponsler"
+      person_id: "102388"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Penelope"
+      performer: "Karen Shepard"
+      person_id: "61834"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Linda Byrne"
+      person_id: "67722"
+      covers: null
+      start: null
+      end: null
+    - character: "Antinous"
+      performer: "Daniel Brown"
+      person_id: "20872"
+      covers: null
+      start: null
+      end: null
+    - character: "Telemachus"
+      performer: "Darel Glaser"
+      person_id: "21261"
+      covers: null
+      start: null
+      end: null
+    - character: "Odysseus"
+      performer: "Shev Rodgers"
+      person_id: "99853"
+      covers: null
+      start: null
+      end: null
+    - character: "Nausikaa"
+      performer: "Suzanne Sponsler"
+      person_id: "102388"
+      covers: null
+      start: null
+      end: null
+    - character: "King Alkinoos"
+      performer: "Ian Sullivan"
+      person_id: "47960"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -195,10 +272,38 @@ people:
       role: "associate conductor"
       name: "Terrill Jory"
       person_id: "103512"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ross Reimueller"
+      person_id: "96415"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Terrill Jory"
+      person_id: "103512"
+    - department: "music"
+      role: "Lyricist"
+      name: "Forman Brown"
+      person_id: "34429"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Buryl Red"
+      person_id: "13588"
     - department: "direction"
       role: "director/choreographer"
       name: "Albert Marre"
       person_id: "2158"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Choreographic Assistant"
+      name: "Michael Mann"
+      person_id: "78934"
     - department: "design"
       role: "lighting designer"
       name: "Howard Bay"
@@ -207,14 +312,43 @@ people:
       role: "costume designer"
       name: "Ray Diffen"
       person_id: "91501"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ray Diffen"
+      person_id: "91501"
+    - department: "design"
+      role: "Miss Diener's Hairstyles"
+      name: "Wayne Herndon"
+      person_id: "pbp-wayneherndon"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Stage Manager"
+      name: "Gregory Allen Hirsch"
+      person_id: "41946"
   orchestra: []
   replacements: []
 box_office:
@@ -246,11 +380,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -274,7 +406,7 @@ sources:
 
 # Home Sweet Homer
 
-*Original musical · opened 04 January 1976 at the Palace Theatre (Broadway), New York*
+*Original musical · opened 04 January 1976 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -286,12 +418,13 @@ It is one of the most notorious flops in Broadway theatre history, with only a s
 | Field | Value |
 | --- | --- |
 | Opened | 1976-01-04 |
-| Previewed from | — |
+| Previewed from | 1975-12-26 |
+| Previews | unknown |
 | Closed | 1976-01-04 |
 | Performances | 1 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -304,13 +437,17 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Antinous | Martin Vidnovic |
 | Dektai Evdomi | PJ Mann |
+| Eurymachus | Daniel Brown |
 | Eurymachus (suitor of Penelope) | Daniel Brown |
 | Hippodameia | Christine Uchida |
 | Kerux | Darel Glaser |
 | King Alkinoos | Shev Rodgers |
+| Ktesippos | Bill Mackey |
 | Ktesippos (suitor of Penelope) | Bill Mackey |
 | Leokritos | Brian Destazio |
+| Melantho | Cecile Santos |
 | Melantho (handmaiden of Nausikaa) | Cecile Santos |
+| Melios | Bill Nabel |
 | Melios (suitor of Penelope) | Bill Nabel |
 | Nausikaa | Diana Davila |
 | Odysseus | Yul Brynner |
@@ -321,18 +458,35 @@ No pre-Broadway engagement recorded.
 | Pimteus | John Aristides |
 | Polybos | Les Freed |
 | Telemachus | Russ Thacker |
+| Therapina | Suzanne Sponsler |
 | Therapina (handmaiden of Nausikaa) | Suzanne Sponsler |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antinous | Daniel Brown | Understudy/Swing |
+| King Alkinoos | Ian Sullivan | Understudy/Swing |
+| Nausikaa | Suzanne Sponsler | Understudy/Swing |
+| Odysseus | Shev Rodgers | Understudy/Swing |
+| Penelope | Karen Shepard | Understudy/Swing |
+| Swing | Linda Byrne | Understudy/Swing |
+| Telemachus | Darel Glaser | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Terrill Jory |
+| Lyricist | Forman Brown |
+| Musical Director | Ross Reimueller |
+| Orchestrator | Buryl Red |
 | associate conductor | Terrill Jory |
 | composer | Mitch Leigh |
 | lyricist | Erich Segal |
@@ -343,12 +497,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographic Assistant | Michael Mann |
+| Director | Albert Marre |
+| Musical Staging | Albert Marre |
 | director/choreographer | Albert Marre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Howard Bay, Ray Diffen |
+| Lighting Design | Howard Bay |
+| Miss Diener's Hairstyles | Wayne Herndon |
+| Scenic Design | Howard Bay |
 | costume designer | Ray Diffen |
 | lighting designer | Howard Bay |
 
@@ -356,6 +517,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Casting | Dwight Frye |
+| General Manager | Wolsk &amp; Azenberg |
+| General Press Representative | Betty Lee Hunt |
+| Press Representative | Ruth Cage |
+| Producer | The John F. Kennedy Center for the Performing Arts |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Dwight Frye |
 | general manager | Wolsk  Azenberg |
@@ -367,6 +534,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Gregory Allen Hirsch, Patrick Horrigan |
 | stage manager | Patrick Horrigan |
 
 ## Orchestra
@@ -377,6 +545,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Albert Marre, Roland Kibbee |
+| Lyrics | Charles Burr |
+| Music | Mitch Leigh |
+| Musical Coordinator | Earl Shendell |
 | assistant to mitch leigh | Sy Mann |
 | bookwriter | [uncredited] |
 | musical coordinator | Earl Shendell |
@@ -400,8 +572,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -409,7 +580,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

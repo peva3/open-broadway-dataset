@@ -107,6 +107,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sheila Maloney [Alternate]"
+      performer: "Mariclare Costello"
+      person_id: "73303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seymour Rosenthal"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -119,6 +133,10 @@ people:
       role: "director"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -127,10 +145,25 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "stage manager"
       name: "Frank Hamilton"
@@ -138,6 +171,18 @@ people:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Production Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Stage Manager"
+      name: "Frank Hamilton"
+      person_id: "35530"
   orchestra: []
   replacements: []
 box_office:
@@ -201,6 +246,7 @@ sources:
 | --- | --- |
 | Opened | 1964-03-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-07-02 |
 | Performances | 47 |
 | Intermissions | 0 |
@@ -224,8 +270,10 @@ No pre-Broadway engagement recorded.
 | Harry Lorch | Michael Stroud |
 | Naomi Sanders | Patricia Roe |
 | Seymour Rosenthal | Jason Robards Jr. |
+| Seymour Rosenthal | Jason Robards Jr. |
 | Sheila Maloney | Mariclare Costello |
 | Sheila Maloney | Barbara Loden |
+| Sheila Maloney [Alternate] | Mariclare Costello |
 | Willard Prosper | Clinton Kimbrough |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -233,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -244,12 +296,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | director | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Jo Mielziner |
 
@@ -257,6 +313,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | James Walsh |
+| General Press Representative | Barry Hyams |
+| Producer | Lincoln Center Theater |
 | company manager | James Walsh |
 | general press representative | Barry Hyams |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -265,6 +324,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frederic de Wilde, Robert Downing |
+| Stage Manager | Frank Hamilton, Howard Fischer |
 | production stage manager | Frederic de Wilde |
 | stage manager | Frank Hamilton |
 
@@ -276,6 +337,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | David Amram |
+| Writer | SN Behrman |
 | playwright | SN Behrman |
 
 ## Box Office

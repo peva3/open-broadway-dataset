@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-31"
-  closing: null
+  closing: "1927-12-01"
 counts:
   previews: null
   performances: 56
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1927-10-31"
-      end: null
+      end: "1927-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -108,12 +108,27 @@ people:
       role: "director (staging)"
       name: "Frederick Stanhope"
       person_id: "37057"
+    - department: "direction"
+      role: "Director"
+      name: "George C Tyler"
+      person_id: "38477"
+    - department: "direction"
+      role: "Staging"
+      name: "Frederick Stanhope"
+      person_id: "37057"
     - department: "design"
       role: "scenic designer"
       name: "Gates  Morange"
       person_id: "37806"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gates &amp; Morange"
+      person_id: "pbp-gatesampmorange"
   producers:
     - role: "producer"
+      name: "George C Tyler"
+      person_id: "38477"
+    - role: "Producer"
       name: "George C Tyler"
       person_id: "38477"
   crew:
@@ -123,6 +138,12 @@ people:
     - role: "stage manager"
       name: "William Lorenz"
       person_id: "111090"
+    - role: "Stage Manager"
+      name: "William Lorenz"
+      person_id: "111090"
+    - role: "Assistant Stage Manager"
+      name: "Vincent York"
+      person_id: "107485"
   orchestra: []
   replacements: []
 box_office:
@@ -158,7 +179,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -179,7 +199,7 @@ sources:
 
 # Behold This Dreamer
 
-*Unknown · opened 31 October 1927 at the Cort Theatre (Broadway), New York*
+*Unknown · opened 31 October 1927 at the Cort Theatre, New York*
 
 ## Run
 
@@ -187,12 +207,13 @@ sources:
 | --- | --- |
 | Opened | 1927-10-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-12-01 |
 | Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -219,6 +240,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -227,24 +252,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George C Tyler |
+| Staging | Frederick Stanhope |
 | director (staging) | Frederick Stanhope |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Gates &amp; Morange |
 | scenic designer | Gates  Morange |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George C Tyler |
 | producer | George C Tyler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Vincent York |
+| Stage Manager | William Lorenz |
 | assistant stage manager | Vincent York |
 | stage manager | William Lorenz |
 
@@ -256,6 +287,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Aubrey Kennedy, Fulton Oursler |
+| from the novel | Fulton Oursler |
 | playwright | Fulton Oursler |
 
 ## Box Office
@@ -276,7 +309,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1969-10-09"
       end: "1969-10-25"
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ferapont [Alternate]"
+      performer: "George Ede"
+      person_id: "38666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ferapont [Alternate]"
+      performer: "Michael O'Sullivan"
+      person_id: "79029"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,6 +157,14 @@ people:
       role: "director"
       name: "William Ball"
       person_id: "110220"
+    - department: "direction"
+      role: "Director"
+      name: "William Ball"
+      person_id: "110220"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Eugene Barcone"
+      person_id: "pbp-eugenebarcone"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -155,11 +177,35 @@ people:
       role: "scenic designer"
       name: "Paul Staheli"
       person_id: "88014"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Staheli"
+      person_id: "88014"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
   producers:
     - role: "producer"
       name: "Jean Dalrymple"
       person_id: "53503"
-  crew: []
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
+      name: "Jean Dalrymple"
+      person_id: "53503"
+  crew:
+    - role: "Stage Manager"
+      name: "Mark Rodgers"
+      person_id: "pbp-markrodgers"
   orchestra: []
   replacements: []
 box_office:
@@ -198,7 +244,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -216,7 +261,7 @@ sources:
 
 # The Three Sisters
 
-*Revival play · opened 09 October 1969 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 09 October 1969 at the ANTA Theatre, New York*
 
 ## Run
 
@@ -224,11 +269,12 @@ sources:
 | --- | --- |
 | Opened | 1969-10-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1969-10-25 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -246,6 +292,8 @@ No pre-Broadway engagement recorded.
 | Fedotik | Philip Kerr |
 | Ferapont | George Ede |
 | Ferapont | Michael O'Sullivan |
+| Ferapont [Alternate] | George Ede |
+| Ferapont [Alternate] | Michael O'Sullivan |
 | Irina | Kitty Winn |
 | Kulygin | Harry Frazier |
 | Masha | Michael Learned |
@@ -261,6 +309,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -269,12 +321,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Eugene Barcone |
+| Director | William Ball |
 | director | William Ball |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | John McLain |
+| Scenic Design | Paul Staheli |
 | costume designer | Ann Roth |
 | lighting designer | John McLain |
 | scenic designer | Paul Staheli |
@@ -283,11 +340,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Roggensack, Dennis Powers, Howard Atlee, Stanley F. Kaminsky |
+| Producer | Alfred De Liagre, Jr., Jean Dalrymple, The American National Theatre and Academy |
 | producer | Jean Dalrymple |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Mark Rodgers |
 
 ## Orchestra
 
@@ -295,7 +356,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Dances | Ed Mock |
+| Writer | Anton Chekhov |
 
 ## Box Office
 
@@ -318,7 +382,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

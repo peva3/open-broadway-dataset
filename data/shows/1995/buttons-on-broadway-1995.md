@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-06-05"
   opening: "1995-06-08"
   closing: "1995-07-16"
 counts:
-  previews: null
+  previews: 3
   performances: 33
   intermissions: 1
 runtime_minutes: null
@@ -45,6 +45,10 @@ people:
       role: "musical director"
       name: "Bryan Louiselle"
       person_id: "13304"
+    - department: "music"
+      role: "Musical Director"
+      name: "Bryan Louiselle"
+      person_id: "13304"
     - department: "design"
       role: "assistant lighting designer"
       name: "Benjamin Pearcy"
@@ -61,8 +65,27 @@ people:
       role: "scenic designer"
       name: "Nancy Thun"
       person_id: "83600"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Lewis Mead"
+      person_id: "67042"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
   producers:
     - role: "producer"
+      name: "Don Gregory"
+      person_id: "23978"
+    - role: "Producer"
       name: "Don Gregory"
       person_id: "23978"
   crew:
@@ -70,6 +93,12 @@ people:
       name: "J P Elins"
       person_id: "49666"
     - role: "stage manager"
+      name: "K Dale White"
+      person_id: "61648"
+    - role: "Production Stage Manager"
+      name: "J P Elins"
+      person_id: "49666"
+    - role: "Stage Manager"
       name: "K Dale White"
       person_id: "61648"
   orchestra: []
@@ -136,7 +165,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -165,7 +193,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1995-06-08 |
-| Previewed from | — |
+| Previewed from | 1995-06-05 |
+| Previews | 3 |
 | Closed | 1995-07-16 |
 | Performances | 33 |
 | Intermissions | 1 |
@@ -189,10 +218,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Bryan Louiselle |
 | musical director | Bryan Louiselle |
 
 ## Direction and Choreography
@@ -203,6 +237,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Benjamin Pearcy |
+| Lighting Design | Ken Billington |
+| Scenic Design | Nancy Thun |
+| Sound Design | Lewis Mead |
 | assistant lighting designer | Benjamin Pearcy |
 | lighting designer | Ken Billington |
 | scenic designer | Nancy Thun |
@@ -212,6 +250,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Linda Lehman, Serino Coyne |
+| Company Manager | David Auster |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Bill Evans |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Jim Randolph, Terry M. Lilly, Tom D'Ambrosio |
+| Producer | Don Gregory |
 | advertising | Linda Lehman |
 | company manager | David Auster |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -223,6 +268,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | J P Elins |
+| Stage Manager | K Dale White |
 | production stage manager | J P Elins |
 | stage manager | K Dale White |
 
@@ -234,6 +281,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Compilation | Dan Glosser |
+| Photographer | Joan Marcus |
+| Production Coordinator | Alexander Fraser |
+| Promotional Assistance | Grey Entertainment, Inc. |
+| Stand-by Pianist | David Gross |
+| Technical Supervisor | Peter Fulbright |
 | production coordinator | Alexander Fraser |
 | production photographer | Joan Marcus |
 | technical supervisor | Peter Fulbright |
@@ -270,7 +323,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

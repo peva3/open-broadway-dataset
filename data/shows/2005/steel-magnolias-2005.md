@@ -9,24 +9,24 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-03-15"
   opening: "2005-04-04"
   closing: "2005-07-31"
 counts:
-  previews: null
+  previews: 23
   performances: 136
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Lyceum Theatre"
+      city: "New York"
+      start: "2005-04-04"
+      end: "2005-07-31"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Lyceum Theatre"
-        city: "London"
-        start: "2005-04-04"
-        end: "2005-07-31"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -93,7 +93,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ginifer King"
+      person_id: "40627"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Clairee; Ouiser"
+      performer: "Patricia Kilgarriff"
+      person_id: "87027"
+      covers: null
+      start: null
+      end: null
+    - character: "Annelle; Shelby"
+      performer: "Ginifer King"
+      person_id: "40627"
+      covers: null
+      start: null
+      end: null
+    - character: "M'Lynn; Truvy"
+      performer: "Sally Mayes"
+      person_id: "97957"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -103,6 +128,14 @@ people:
       person_id: "53166"
     - department: "direction"
       role: "assistant director"
+      name: "Jen Bender"
+      person_id: "54391"
+    - department: "direction"
+      role: "Director"
+      name: "Jason Moore"
+      person_id: "53166"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Jen Bender"
       person_id: "54391"
     - department: "design"
@@ -145,6 +178,38 @@ people:
       role: "assistant sound designer"
       name: "Shannon Slaton"
       person_id: "99500"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Hair Design & Supervision"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Copp"
+      person_id: "464"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Leslie Fuhs Allen"
+      person_id: "66687"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Shannon Slaton"
+      person_id: "99500"
+    - department: "design"
+      role: "Assistant Wig Design"
+      name: "Inga Thrasher"
+      person_id: "pbp-ingathrasher"
   producers:
     - role: "producer"
       name: "Elsa Daspin Suisman"
@@ -152,6 +217,48 @@ people:
     - role: "associate producer"
       name: "Stephen Kocis"
       person_id: "101314"
+    - role: "Producer"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Producer"
+      name: "Robyn Goodman"
+      person_id: "pbp-robyngoodman"
+    - role: "Producer"
+      name: "Danzansky Partners"
+      person_id: "pbp-danzanskypartners"
+    - role: "Producer"
+      name: "Ergo Entertainment"
+      person_id: "pbp-ergoentertainment"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Sharon Karmazin"
+      person_id: "99530"
+    - role: "Producer"
+      name: "Susan Dietz"
+      person_id: "pbp-susandietz"
+    - role: "Producer"
+      name: "Ina Lea Meibach"
+      person_id: "pbp-inaleameibach"
+    - role: "Producer"
+      name: "Michael Galvis"
+      person_id: "pbp-michaelgalvis"
+    - role: "Producer"
+      name: "Billy Huddleston"
+      person_id: "pbp-billyhuddleston"
+    - role: "Producer"
+      name: "Elsa Daspin Suisman"
+      person_id: "30227"
+    - role: "Producer"
+      name: "Martha R. Gasparian"
+      person_id: "pbp-marthargasparian"
+    - role: "Associate Producer"
+      name: "Stephen Kocis"
+      person_id: "101314"
+    - role: "Associate Producer"
+      name: "William P. Goodman"
+      person_id: "pbp-williampgoodman"
   crew:
     - role: "production stage manager"
       name: "James FitzSimmons"
@@ -162,6 +269,15 @@ people:
     - role: "production manager"
       name: "Showman Fabricators"
       person_id: "100000"
+    - role: "Props Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Stage Manager"
+      name: "Neil Krasnow"
+      person_id: "84137"
   orchestra: []
   replacements: []
 box_office:
@@ -292,18 +408,12 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -324,7 +434,7 @@ sources:
 
 # Steel Magnolias
 
-*Original play · opened 04 April 2005 at the Lyceum Theatre, London*
+*Original play · opened 04 April 2005 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -336,21 +446,18 @@ The title suggests the "female characters are as delicate as magnolias but as to
 | Field | Value |
 | --- | --- |
 | Opened | 2005-04-04 |
-| Previewed from | — |
+| Previewed from | 2005-03-15 |
+| Previews | 23 |
 | Closed | 2005-07-31 |
 | Performances | 136 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Lyceum Theatre | London | 2005-04-04 | 2005-07-31 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -365,12 +472,21 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Shelby | Ginifer King |
 | Shelby | Rebecca Gayheart |
 | Truvy | Delta Burke |
+| Unnamed role | Ginifer King |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annelle; Shelby | Ginifer King | Understudy/Swing |
+| Clairee; Ouiser | Patricia Kilgarriff | Understudy/Swing |
+| M'Lynn; Truvy | Sally Mayes | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -380,6 +496,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jen Bender |
+| Director | Jason Moore |
 | assistant director | Jen Bender |
 | director | Jason Moore |
 
@@ -387,6 +505,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Leslie Fuhs Allen |
+| Assistant Sound Design | Shannon Slaton |
+| Assistant Wig Design | Inga Thrasher |
+| Associate Lighting Design | Aaron Copp |
+| Costume Design | David Murin |
+| Hair Design & Supervision | Bobby H Grayson |
+| Lighting Design | Howell Binkley |
+| Sound Design | Ken Travis |
 | assistant costume designer | Leslie Fuhs Allen |
 | assistant sound designer | Shannon Slaton |
 | associate lighting designer | Aaron Copp |
@@ -402,6 +528,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Stephen Kocis, William P. Goodman |
+| Casting | Bernard Telsey |
+| Company Manager | Cheryl Dennis |
+| General Manager | Roy Gabay |
+| General Press Representative | Aperture Public Relations |
+| Producer | Billy Huddleston, Danzansky Partners, Elsa Daspin Suisman, Ergo Entertainment, Ina Lea Meibach, Martha R. Gasparian, Michael Galvis, Robyn Goodman, Roy Gabay, Ruth Hendel, Sharon Karmazin, Susan Dietz |
 | advertising | Inc. Serino Coyne |
 | associate producer | Stephen Kocis |
 | casting | Inc. Bernard Telsey Casting |
@@ -414,6 +547,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James FitzSimmons |
+| Props Coordinator | Kathy FabianPropstar |
+| Stage Manager | Neil Krasnow |
 | production manager | Showman Fabricators |
 | production stage manager | James FitzSimmons |
 | stage manager | Neil Krasnow |
@@ -426,6 +562,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Heather Dunbar, Michael Carnahan |
+| Associate Set Design | Donyale Werle |
+| Dialect Coach | Stephen Gabis |
+| Originally Produced in 1987 by | WPA Theatre |
+| Photographer | Joan Marcus |
+| Playwright | Robert Harling |
+| Production Supervisor | Showman Fabricators |
+| Set Design | Anna Louizos |
 | dialect coach | Stephen Gabis |
 | playwright | Robert Harling |
 | production photographer | Joan Marcus |
@@ -471,16 +615,10 @@ The organ transplant failed and Shelby fell into a coma during reparative surger
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

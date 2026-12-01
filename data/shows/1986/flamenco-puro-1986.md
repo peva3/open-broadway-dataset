@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-10-15"
   opening: "1986-10-19"
   closing: "1986-11-30"
 counts:
-  previews: null
+  previews: 3
   performances: 53
   intermissions: 1
 runtime_minutes: null
@@ -128,6 +128,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cantaor (Singer)"
+      performer: "Juan José Amador"
+      person_id: "60591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cantaor (Singer)"
+      performer: "Diego Camacho"
+      person_id: "23563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailaor (Dancer)"
+      performer: "Manuela Carrasco"
+      person_id: "71939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cantaor (Singer)"
+      performer: "Adela Chaqueta"
+      person_id: "873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailaor (Dancer)"
+      performer: "José Cortés"
+      person_id: "60414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cantaor (Singer)"
+      performer: "Fernanda de Utrera"
+      person_id: "33703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cantaor (Singer)"
+      performer: "Enrique"
+      person_id: "pbp-enrique"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cantaor (Singer)"
+      performer: "Juan Fernández"
+      person_id: "60585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailaor (Dancer)"
+      performer: "Antonio Montoya"
+      person_id: "6370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailaor (Dancer)"
+      performer: "Pilar Montoya"
+      person_id: "90215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailaor (Dancer)"
+      performer: "Rosario Montoya"
+      person_id: "96025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cantaor (Singer)"
+      performer: "Antonio Núñez"
+      person_id: "6374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailaor (Dancer)"
+      performer: "Eduardo Serrano"
+      person_id: "27627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailaor (Dancer)"
+      performer: "Angelita Vargas"
+      person_id: "5017"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,15 +234,59 @@ people:
       role: "director/designer"
       name: "Claudio Segovia"
       person_id: "18880"
+    - department: "direction"
+      role: "Director"
+      name: "Claudio Segovia"
+      person_id: "18880"
+    - department: "direction"
+      role: "Director"
+      name: "Hector Orezzoli"
+      person_id: "pbp-hectororezzoli"
   producers:
     - role: "associate producer"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Producer"
+      name: "Mel Howard"
+      person_id: "78011"
+    - role: "Producer"
+      name: "Donald K Donald"
+      person_id: "24288"
+    - role: "Associate Producer"
       name: "Marilynn LeVine"
       person_id: "73889"
   crew:
     - role: "production stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  orchestra: []
+    - role: "Stage Manager"
+      name: "Demetrio"
+      person_id: "pbp-demetrio"
+  orchestra:
+    - instrument: "Guitarrista"
+      performer: "José Carmona Carmona"
+      person_id: "pbp-josecarmonacarmona"
+      chair: null
+    - instrument: "Guitarrista"
+      performer: "Agustin Carbonell"
+      person_id: "pbp-agustincarbonell"
+      chair: null
+    - instrument: "Guitarrista"
+      performer: "Ramón Amador"
+      person_id: "pbp-ramonamador"
+      chair: null
+    - instrument: "Guitarrista"
+      performer: "Joaquin Amador"
+      person_id: "pbp-joaquinamador"
+      chair: null
+    - instrument: "Guitarrista"
+      performer: "Juan Carmona Carmona"
+      person_id: "pbp-juancarmonacarmona"
+      chair: null
+    - instrument: "Guitarrista"
+      performer: "José Miguel Carmona Niño"
+      person_id: "pbp-josemiguelcarmonanino"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -179,9 +321,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -206,7 +346,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1986-10-19 |
-| Previewed from | — |
+| Previewed from | 1986-10-15 |
+| Previews | 3 |
 | Closed | 1986-11-30 |
 | Performances | 53 |
 | Intermissions | 1 |
@@ -225,11 +366,25 @@ No pre-Broadway engagement recorded.
 | Bailaor | Angelita Vargas |
 | Bailaor | Pilar Montoya |
 | Bailaor | Rosario Montoya |
+| Bailaor (Dancer) | Eduardo Serrano |
+| Bailaor (Dancer) | Angelita Vargas |
+| Bailaor (Dancer) | José Cortés |
+| Bailaor (Dancer) | Antonio Montoya |
+| Bailaor (Dancer) | Manuela Carrasco |
+| Bailaor (Dancer) | Pilar Montoya |
+| Bailaor (Dancer) | Rosario Montoya |
 | Cantaor | Diego Camacho |
 | Cantaor | Fernanda de Utrera |
 | Cantaor | Juan José Amador |
 | Cantaor | Antonio Núñez |
 | Cantaor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Cantaor (Singer) | Diego Camacho |
+| Cantaor (Singer) | Fernanda de Utrera |
+| Cantaor (Singer) | Juan Fernández |
+| Cantaor (Singer) | Juan José Amador |
+| Cantaor (Singer) | Antonio Núñez |
+| Cantaor (Singer) | Adela Chaqueta |
+| Cantaor (Singer) | Enrique |
 | Dancer | Eduardo Serrano |
 | Dancer | José Cortés |
 | Dancer | Antonio Montoya |
@@ -243,6 +398,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -251,6 +410,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Claudio Segovia, Hector Orezzoli |
 | director/designer | Claudio Segovia |
 
 ## Design
@@ -261,6 +421,12 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Marilynn LeVine |
+| Company Manager | David Musselman, Mary T Nealon |
+| General Manager | Elizabeth I McCann |
+| General Press Representative | Meg Gordean, PR Partners, Susan Arons |
+| Producer | Donald K Donald, Mel Howard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Marilynn LeVine |
 | company manager | Mary T Nealon |
@@ -271,16 +437,22 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Demetrio |
 | production stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Guitarrista | Agustin Carbonell, Joaquin Amador, José Carmona Carmona, José Miguel Carmona Niño, Juan Carmona Carmona, Ramón Amador |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Conception | Claudio Segovia, Hector Orezzoli |
+| Photographer | Ray Fisher |
+| Production Design | Claudio Segovia, Hector Orezzoli |
 | conceiver | Claudio Segovia |
 | production photographer | Ray Fisher |
 | sound consultant | Inc. Sound Associates |
@@ -304,9 +476,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

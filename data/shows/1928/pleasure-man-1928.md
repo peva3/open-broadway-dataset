@@ -318,6 +318,9 @@ people:
     - role: "producer"
       name: "Carl Reed"
       person_id: "14362"
+    - role: "Producer"
+      name: "Carl Reed"
+      person_id: "14362"
   crew: []
   orchestra: []
   replacements: []
@@ -390,6 +393,7 @@ Pleasure Man is a 1928 drama/murder mystery play by Mae West.
 | --- | --- |
 | Opened | 1928-10-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-10-02 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -452,6 +456,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -468,6 +476,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Carl Reed |
 | producer | Carl Reed |
 
 ## Stage Crew
@@ -482,6 +491,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mae West |
 | playwright | Mae West |
 
 ## Box Office

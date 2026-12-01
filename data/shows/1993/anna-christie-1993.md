@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-12-23"
   opening: "1993-01-14"
   closing: "1993-02-28"
 counts:
-  previews: null
+  previews: 24
   performances: 53
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Johnny-the-Priest; Larry"
+      performer: "Jeffrey Shore"
+      person_id: "54350"
+      covers: null
+      start: null
+      end: null
+    - character: "Mat Burke"
+      performer: "Barton Tinapp"
+      person_id: "8646"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Christopherson; Marthy Owen"
+      performer: "Angelica Page"
+      person_id: "pbp-angelicapage"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris Christopherson"
+      performer: "Christopher Wynkoop"
+      person_id: "18180"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "music"
+      role: "Incidental Music"
       name: "Douglas J Cuomo"
       person_id: "25697"
     - department: "direction"
@@ -110,6 +138,26 @@ people:
       role: "fight director"
       name: "Steve Rankin"
       person_id: "101574"
+    - department: "direction"
+      role: "Director"
+      name: "David Leveaux"
+      person_id: "21986"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Planning and Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "John Lee Beatty"
@@ -122,10 +170,29 @@ people:
       role: "costume designer"
       name: "Martin Pakledinaz"
       person_id: "75332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Design"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "assistant stage manager"
       name: "Bill McComb"
@@ -133,6 +200,12 @@ people:
     - role: "production stage manager"
       name: "Kathy J Faul"
       person_id: "62721"
+    - role: "Production Stage Manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
+    - role: "Assistant Stage Manager"
+      name: "Bill McComb"
+      person_id: "11202"
   orchestra: []
   replacements: []
 box_office:
@@ -288,11 +361,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -330,7 +400,8 @@ Anna Christie is a play in four acts by Eugene O'Neill. It made its Broadway deb
 | Field | Value |
 | --- | --- |
 | Opened | 1993-01-14 |
-| Previewed from | — |
+| Previewed from | 1992-12-23 |
+| Previews | 24 |
 | Closed | 1993-02-28 |
 | Performances | 53 |
 | Intermissions | 0 |
@@ -359,18 +430,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Christopherson; Marthy Owen | Angelica Page | Understudy/Swing |
+| Chris Christopherson | Christopher Wynkoop | Understudy/Swing |
+| Johnny-the-Priest; Larry | Jeffrey Shore | Understudy/Swing |
+| Mat Burke | Barton Tinapp | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Douglas J Cuomo |
 | composer (incidental music) | Douglas J Cuomo |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | David Leveaux |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Planning and Development | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
 | director | David Leveaux |
 | fight director | Steve Rankin |
 | roundabout director of marketing | David B Steffen |
@@ -380,6 +466,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Martin Pakledinaz |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Douglas J Cuomo |
 | costume designer | Martin Pakledinaz |
 | lighting designer | Marc B Weiss |
 | scenic designer | John Lee Beatty |
@@ -388,6 +478,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Casting | McCorkleCole Casting |
+| General Press Representative | Aperture Public Relations |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | McCorkleCole Casting |
 | general press representative | Boneau  Bryan Brown |
@@ -398,6 +493,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bill McComb |
+| Production Stage Manager | Kathy J Faul |
 | assistant stage manager | Bill McComb |
 | production stage manager | Kathy J Faul |
 
@@ -409,6 +506,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Direction | Steve Rankin |
+| Roundabout Artistic Associate | Gloria Muzio |
+| Technical Supervisor | Sam Gossard |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 | roundabout artistic associate | Gloria Muzio |
 | technical supervisor | Sam Gossard |
@@ -455,13 +556,9 @@ Anna Christie is the story of a former prostitute who falls in love, but runs in
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-01-26"
-  closing: null
+  closing: "1931-02-01"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1931-01-26"
-      end: null
+      end: "1931-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -150,8 +150,15 @@ people:
       role: "director (staging)"
       name: "Frederick Stanhope"
       person_id: "37057"
+    - department: "direction"
+      role: "Staging"
+      name: "Frederick Stanhope"
+      person_id: "37057"
   producers:
     - role: "producer"
+      name: "James Elliott"
+      person_id: "51475"
+    - role: "Producer"
       name: "James Elliott"
       person_id: "51475"
   crew: []
@@ -190,7 +197,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,12 +226,13 @@ sources:
 | --- | --- |
 | Opened | 1931-01-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-02-01 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -258,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -266,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frederick Stanhope |
 | director (staging) | Frederick Stanhope |
 
 ## Design
@@ -276,6 +288,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James Elliott |
 | producer | James Elliott |
 
 ## Stage Crew
@@ -290,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Samuel Shipman |
 | playwright | Samuel Shipman |
 
 ## Box Office
@@ -310,7 +324,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

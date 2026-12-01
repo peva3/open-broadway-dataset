@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ellen Blake"
+      performer: "Queen Marlowe"
+      person_id: "pbp-queenmarlowe"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,10 +101,17 @@ people:
       role: "director"
       name: "Norman F Thom"
       person_id: "85400"
+    - department: "direction"
+      role: "Director"
+      name: "Norman F Thom"
+      person_id: "85400"
   producers:
     - role: "producer"
       name: "Floating Theatre"
       person_id: "90414"
+    - role: "Producer"
+      name: "Princess Floating Theatre"
+      person_id: "pbp-princessfloatingtheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -164,6 +178,7 @@ sources:
 | --- | --- |
 | Opened | 1929-01-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -181,6 +196,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bill Hicks | Earl Williams |
 | Ellen Blake | Marlowe |
+| Ellen Blake | Queen Marlowe |
 | Harry Thorpe | BH Buhler |
 | Hinky Dink | Willard Cole |
 | Jared Bumble | Roy F Burn |
@@ -194,6 +210,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +222,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Norman F Thom |
 | director | Norman F Thom |
 
 ## Design
@@ -212,6 +233,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Princess Floating Theatre |
 | producer | Floating Theatre |
 
 ## Stage Crew

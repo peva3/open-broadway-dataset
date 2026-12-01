@@ -13,8 +13,8 @@ dates:
   opening: "2017-03-09"
   closing: "2017-05-21"
 counts:
-  previews: null
-  performances: 0
+  previews: 31
+  performances: 85
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -86,7 +86,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Tom Wingfield"
+      performer: "Thomas Michael Hammond"
+      person_id: "104656"
+      covers: null
+      start: null
+      end: null
+    - character: "Amanda Wingfield"
+      performer: "Kathryn Meisle"
+      person_id: "62662"
+      covers: null
+      start: null
+      end: null
+    - character: "Laura Wingfield"
+      performer: "Carey Cox"
+      person_id: "14196"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim O'Connor"
+      performer: "Tim Nicolai"
+      person_id: "104978"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -102,6 +126,14 @@ people:
       role: "director"
       name: "Sam Gold"
       person_id: "98086"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Gold"
+      person_id: "98086"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ashley Brooke Monroe"
+      person_id: "pbp-ashleybrookemonroe"
     - department: "design"
       role: "lighting designer"
       name: "Adam Silverman"
@@ -118,6 +150,46 @@ people:
       role: "costume designer"
       name: "Woiceich Dziedzic"
       person_id: "112067"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andrew Lieberman"
+      person_id: "4748"
+    - department: "design"
+      role: "Costume Design"
+      name: "Wojciech Dziedzic"
+      person_id: "112069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Adam Silverman"
+      person_id: "828"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Daniel Soule"
+      person_id: "pbp-danielsoule"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Lisa Zinni"
+      person_id: "68067"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
@@ -125,7 +197,85 @@ people:
     - role: "executive producer"
       name: "Sue Wagner"
       person_id: "101953"
-  crew: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Seth A. Goldstein"
+      person_id: "pbp-sethagoldstein"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Producer"
+      name: "Just+For+Laughs+Theatricals"
+      person_id: "61553"
+    - role: "Producer"
+      name: "Meredith Lynsey Schade"
+      person_id: "pbp-meredithlynseyschade"
+    - role: "Producer"
+      name: "Benjamin Lowy &amp; Adrian Salpeter"
+      person_id: "pbp-benjaminlowyampadriansalpeter"
+    - role: "Producer"
+      name: "John Mara, Jr. &amp; Benjamin Simpson"
+      person_id: "pbp-johnmarajrampbenjaminsimpson"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Producer"
+      name: "True Love Productions"
+      person_id: "pbp-trueloveproductions"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Martha Donaldson"
+      person_id: "75062"
+    - role: "Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
   orchestra: []
   replacements: []
 box_office:
@@ -246,12 +396,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -290,8 +437,9 @@ The play premiered in Chicago on 26 December 1944. After a shaky start, it was c
 | --- | --- |
 | Opened | 2017-03-09 |
 | Previewed from | 2017-02-07 |
+| Previews | 31 |
 | Closed | 2017-05-21 |
-| Performances | unknown |
+| Performances | 85 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
@@ -318,7 +466,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amanda Wingfield | Kathryn Meisle | Understudy/Swing |
+| Jim O'Connor | Tim Nicolai | Understudy/Swing |
+| Laura Wingfield | Carey Cox | Understudy/Swing |
+| Tom Wingfield | Thomas Michael Hammond | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -328,6 +485,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Ashley Brooke Monroe |
+| Director | Sam Gold |
 | director | Sam Gold |
 | producer (managing director, lincoln center theater) | Adam Siegel |
 | producer (producing artistic director, lincoln center theater) | Andre Bishop |
@@ -336,6 +495,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | A Ram Kim, Daniel Soule |
+| Associate Costume Designer | Lisa Zinni |
+| Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Designer | Brett J Banakis |
+| Associate Sound Designer | Charles Coes |
+| Costume Design | Wojciech Dziedzic |
+| Lighting Design | Adam Silverman |
+| Scenic Design | Andrew Lieberman |
+| Sound Design | Bray Poor |
 | costume designer | Woiceich Dziedzic |
 | lighting designer | Adam Silverman |
 | scenic designer | Andrew Lieberman |
@@ -345,6 +513,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Tyler Siems |
+| Casting | Caparelliotis Casting |
+| Company Manager | Christopher Taggart |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Press Representive | DKC/O&amp;M |
+| Press Representive | Andy Snyder, Brendan Charles, Rick Miramontez, Scott Braun |
+| Producer | Al Nocciolino, Anita Waxman, Barbara Whitman, Benjamin Lowy &amp; Adrian Salpeter, Eli Bush, Eric Falkenstein, Jay Alix &amp; Una Jackman, John Gore Organization, John Mara, Jr. &amp; Benjamin Simpson, Just+For+Laughs+Theatricals, Len Blavatnik, Lincoln Center Theater, Meredith Lynsey Schade, Peter May, Ruth Hendel, Scott Rudin, Seth A. Goldstein, True Love Productions, Universal Theatrical Group, Wendy Federman |
 | company manager | Christopher Taggart |
 | executive producer | Sue Wagner |
 | general manager | Joey+Parnes+Productions |
@@ -352,7 +528,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Martha Donaldson |
+| Stage Manager | Lisa Buxbaum |
 
 ## Orchestra
 
@@ -362,6 +542,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| General Management | Joey+Parnes+Productions |
+| Playwright | Tennessee Williams |
+| Production Photographer | Julieta Cervantes |
 | playwright | Tennessee Williams |
 
 ## Box Office
@@ -406,13 +590,9 @@ The play concludes with Tom saying that he left home soon afterward and never re
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

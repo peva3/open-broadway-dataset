@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-10-12"
-  closing: null
+  closing: "1940-01-06"
 counts:
   previews: null
   performances: 96
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "44th Street Theatre"
       city: "New York"
       start: "1938-10-12"
-      end: null
+      end: "1940-01-06"
       note: null
   pre_broadway:
     flagged: false
@@ -240,6 +240,160 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hamlet; Hamlet"
+      performer: "Maurice Evans"
+      person_id: "77141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude; Gertrude"
+      performer: "Mady Christians"
+      person_id: "71499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudius; Claudius"
+      performer: "Henry Edwards"
+      person_id: "46107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ophelia; Ophelia"
+      performer: "Katherine Locke"
+      person_id: "62321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polonius"
+      performer: "Raymond Johnson"
+      person_id: "91737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortinbras; Ghost"
+      performer: "John Barclay"
+      person_id: "56837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "June Brown"
+      person_id: "61389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius; Ensemble"
+      performer: "Frederic Carney"
+      person_id: "36784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jessie Dimond"
+      person_id: "55246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francisco; Rosencrantz"
+      performer: "Lauren Gilbert"
+      person_id: "65069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reynaldo; Second Gravedigger"
+      performer: "Henry Jones"
+      person_id: "46209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambassador; Ensemble; Gentleman"
+      performer: "George Keane"
+      person_id: "38956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernardo; Ensemble; Player; Sailor"
+      performer: "John McQuade"
+      person_id: "58133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alexander Nicol"
+      person_id: "2678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Melvin Parks"
+      person_id: "78177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; Ensemble; Sailor"
+      performer: "Alfred Paschall"
+      person_id: "3027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady in Waiting"
+      performer: "Jackson Perkins"
+      person_id: "50855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page; Player Queen"
+      performer: "Kurt Richards"
+      person_id: "64232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambassador; Guildenstern"
+      performer: "Emmett Rogers"
+      person_id: "30968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Player"
+      performer: "Howard Wierum"
+      person_id: "47569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest; Voltemand"
+      performer: "Walter Williams"
+      person_id: "109368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Gravedigger; Player King"
+      performer: "Rhys Williams"
+      person_id: "92400"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,12 +402,28 @@ people:
       role: "composer (incidental music)"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Staging"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "scenic designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Design"
       name: "David Ffolkes"
       person_id: "21728"
   producers:
@@ -261,6 +431,9 @@ people:
       name: "Boris Said"
       person_id: "12503"
     - role: "producer"
+      name: "Maurice Evans"
+      person_id: "77141"
+    - role: "Producer"
       name: "Maurice Evans"
       person_id: "77141"
   crew:
@@ -273,64 +446,19 @@ people:
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1992-03-15"
-  last_week: "1992-05-10"
-  weeks: 9
-  total_gross: 665378
-  total_attendance: 28273
-  total_performances: 45
-  average_ticket: 23.53
-  average_capacity_pct: 79.7
-  best_week: "1992-04-19"
-  best_week_gross: 88896
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1992-03-15"
-      gross: 64090
-      attendance: 2531
-      capacity_pct: 72.46
-      performances: 0
-    - week: "1992-03-22"
-      gross: 88335
-      attendance: 3354
-      capacity_pct: 84.02
-      performances: 0
-    - week: "1992-03-29"
-      gross: 87748
-      attendance: 3576
-      capacity_pct: 89.58
-      performances: 0
-    - week: "1992-04-05"
-      gross: 84772
-      attendance: 3347
-      capacity_pct: 83.84
-      performances: 5
-    - week: "1992-04-12"
-      gross: 86403
-      attendance: 3574
-      capacity_pct: 89.53
-      performances: 8
-    - week: "1992-04-19"
-      gross: 88896
-      attendance: 3061
-      capacity_pct: 76.68
-      performances: 8
-    - week: "1992-04-26"
-      gross: 81503
-      attendance: 3659
-      capacity_pct: 91.66
-      performances: 8
-    - week: "1992-05-03"
-      gross: 57947
-      attendance: 2751
-      capacity_pct: 68.91
-      performances: 8
-    - week: "1992-05-10"
-      gross: 25684
-      attendance: 2420
-      capacity_pct: 60.62
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Hamlet"
   url: "https://en.wikipedia.org/wiki/Hamlet"
@@ -347,11 +475,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -368,14 +497,11 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Hamlet
 
-*Play · opened 12 October 1938 at the St. James Theatre (Broadway), New York*
+*Play · opened 12 October 1938 at the 44th Street Theatre, New York*
 
 ## Summary
 
@@ -389,12 +515,13 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | --- | --- |
 | Opened | 1938-10-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1940-01-06 |
 | Performances | 96 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | 44th Street Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -405,32 +532,54 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ambassador | Paul Nevens |
+| Ambassador; Ensemble; Gentleman | George Keane |
+| Ambassador; Guildenstern | Emmett Rogers |
 | Bernardo | Wesley Addy |
+| Bernardo; Ensemble; Player; Sailor | John McQuade |
 | Captain | Alfred Paschall |
+| Captain; Ensemble; Sailor | Alfred Paschall |
 | Claudius | Henry Edwards |
+| Claudius; Claudius | Henry Edwards |
+| Cornelius; Ensemble | Frederic Carney |
 | Ensemble | William Prince |
 | Ensemble | Carmen Mathews |
 | Ensemble | Charles Bowden |
 | Ensemble | Constance Friend |
+| Ensemble | Alexander Nicol |
 | Ensemble | Frederic Carney |
 | Ensemble | Irene Tedrow |
+| Ensemble | Jessie Dimond |
+| Ensemble | June Brown |
+| Ensemble | Melvin Parks |
 | Ensemble | Richard Janaver |
 | Ensemble | Ruth Wilk |
+| Ensemble; Lady in Waiting | Jackson Perkins |
+| Ensemble; Player | Howard Wierum |
+| First Gravedigger; Player King | Rhys Williams |
+| Fortinbras; Ghost | John Barclay |
+| Francisco; Rosencrantz | Lauren Gilbert |
 | Gentleman | George Keane |
 | Gertrude | Mady Christians |
+| Gertrude; Gertrude | Mady Christians |
 | Ghost | Augustin Duncan |
 | Gravedigger | Whitford Kane |
 | Guildenstern | Everett Ripley |
 | Hamlet | Maurice Evans |
+| Hamlet; Hamlet | Maurice Evans |
 | Horatio | Donald Randolph |
 | Laertes | Sydney Smith |
 | Marcellus | Donald Cameron |
 | Ophelia | Katherine Locke |
+| Ophelia; Ophelia | Katherine Locke |
 | Osric | Maury Tuckerman |
+| Page; Player Queen | Kurt Richards |
 | Player | Donald Arbury |
 | Player King | Rhys Williams |
 | Polonius | George Graham |
+| Polonius | Raymond Johnson |
+| Priest; Voltemand | Walter Williams |
 | Reynaldo | Henry Jones |
+| Reynaldo; Second Gravedigger | Henry Jones |
 | Rosencrantz | Alexander Scourby |
 | Sailor | Emmett Rogers |
 | Voltemand | Reynolds Evans |
@@ -441,28 +590,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Scenic Design | David Ffolkes |
 | scenic designer | David Ffolkes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Maurice Evans |
 | general manager | Edgar Runkle |
 | press representative | Richard Maney |
 | producer | Maurice Evans |
@@ -483,24 +641,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 9 |
-| First report | 1992-03-15 |
-| Last report | 1992-05-10 |
-| Total gross | $665,378 |
-| Paid attendance | 28,273 |
-| Reported performances | 45 |
-| Average ticket | $23.53 |
-| Average capacity | 79.7% |
-| Best week | 1992-04-19 · $88,896 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -530,18 +676,17 @@ Hamlet and Horatio happen upon Ophelia's funeral, and Laertes and Hamlet fight. 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hamlet](https://en.wikipedia.org/wiki/Hamlet) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

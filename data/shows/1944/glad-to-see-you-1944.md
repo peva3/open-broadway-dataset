@@ -114,6 +114,7 @@ sources:
 | --- | --- |
 | Opened | 1944-11-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-01-06 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -136,6 +137,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

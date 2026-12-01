@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-01-13"
-  closing: null
+  closing: "1932-02-27"
 counts:
   previews: null
   performances: 54
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1932-01-13"
-      end: null
+      end: "1932-02-27"
       note: null
   pre_broadway:
     flagged: false
@@ -122,7 +122,14 @@ people:
       role: "director"
       name: "Paul Streger"
       person_id: "88032"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Paul Streger"
+      person_id: "88032"
+  producers:
+    - role: "Producer"
+      name: "Paul Streger"
+      person_id: "88032"
   crew: []
   orchestra: []
   replacements: []
@@ -158,7 +165,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -184,7 +190,7 @@ sources:
 
 # Jewel Robbery
 
-*Original play · opened 13 January 1932 at the Booth Theatre (Broadway), New York*
+*Original play · opened 13 January 1932 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -196,12 +202,13 @@ Jewel Robbery is a 1932 American pre-Code romantic comedy heist film, directed b
 | --- | --- |
 | Opened | 1932-01-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-27 |
 | Performances | 54 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -230,6 +237,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,6 +249,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Streger |
 | director | Paul Streger |
 
 ## Design
@@ -246,7 +258,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Paul Streger |
 
 ## Stage Crew
 
@@ -260,6 +274,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the Hungarian) | Ladislaus Fodor |
+| Writer | Bertram Bloch |
 | playwright | Bertram Bloch |
 
 ## Box Office
@@ -282,7 +298,6 @@ The arrest, though, is staged; Fritz is a member of the gang. The thief had used
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

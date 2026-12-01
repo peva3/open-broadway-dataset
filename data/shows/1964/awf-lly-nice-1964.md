@@ -191,6 +191,7 @@ sources:
 | --- | --- |
 | Opened | 1964-09-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-09-12 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -222,6 +223,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

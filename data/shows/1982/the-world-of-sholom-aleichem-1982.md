@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-01-21"
   opening: "1982-02-11"
   closing: "1982-02-28"
 counts:
-  previews: null
+  previews: 24
   performances: 22
   intermissions: 0
 runtime_minutes: null
@@ -135,7 +135,96 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Aaron Katz; Bontche Schweig; Sholom Aleichem; The Melamed"
+      performer: "Jack Gilford"
+      person_id: "50271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Angel; Hannah; The Goatseller"
+      performer: "Sally Jane Heit"
+      person_id: "98005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Presiding Angel; The Principal"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Angel; Aunt Reba; Rifkele"
+      performer: "Renee Lippin"
+      person_id: "92207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bandit; Mendele"
+      performer: "Joe Silver"
+      person_id: "56509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Angel; The Angel Rochele; Woman at the List"
+      performer: "Robin Bartlett"
+      person_id: "95116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Man at the List; 3rd Angel"
+      performer: "Andy Gale"
+      person_id: "4868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "5th Angel; Dodi's Friend; Kholyava"
+      performer: "David Lang"
+      person_id: "21956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prosecuting Angel; Rabbi David; Uncle Maxl"
+      performer: "Harris Laskawy"
+      person_id: "43652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "6th Angel; Dodi; The Tutor"
+      performer: "Mark Margolis"
+      person_id: "74720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Man at the List; Father Abraham"
+      performer: "Arn Weiner"
+      person_id: "6673"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "2nd Man at the List; 6th Angel; Dodi; Father Abraham; Stranger; The Tutor"
+      performer: "Mark Fleischman"
+      person_id: "74630"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Angel; The Angel Rochele; Woman at the List"
+      performer: "Sherry Lambert"
+      person_id: "99822"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -147,8 +236,16 @@ people:
       role: "composer (incidental music)"
       name: "Stan Free"
       person_id: "100786"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Stan Free"
+      person_id: "100786"
     - department: "direction"
       role: "director"
+      name: "Milton Moss"
+      person_id: "80111"
+    - department: "direction"
+      role: "Director"
       name: "Milton Moss"
       person_id: "80111"
     - department: "design"
@@ -163,6 +260,18 @@ people:
       role: "lighting designer"
       name: "Robby Monk"
       person_id: "93655"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robby Monk"
+      person_id: "93655"
   producers:
     - role: "associate producer"
       name: "Joseph E Gilford"
@@ -170,11 +279,26 @@ people:
     - role: "producer"
       name: "Lee Guber"
       person_id: "65622"
+    - role: "Producer"
+      name: "Madeline Gilford"
+      person_id: "pbp-madelinegilford"
+    - role: "Associate Producer"
+      name: "Joseph E Gilford"
+      person_id: "59558"
+    - role: "Producer"
+      name: "Lee Guber"
+      person_id: "65622"
   crew:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
     - role: "stage manager"
+      name: "Sherry Lambert"
+      person_id: "99822"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
       name: "Sherry Lambert"
       person_id: "99822"
   orchestra: []
@@ -208,12 +332,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -239,7 +360,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-02-11 |
-| Previewed from | — |
+| Previewed from | 1982-01-21 |
+| Previews | 24 |
 | Closed | 1982-02-28 |
 | Performances | 22 |
 | Intermissions | 0 |
@@ -256,16 +378,27 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Angel | Sally Jane Heit |
+| 1st Angel; Hannah; The Goatseller | Sally Jane Heit |
 | 1st Man at the List | Andy Gale |
+| 1st Man at the List; 3rd Angel | Andy Gale |
 | 2nd Angel | Sherry Lambert |
+| 2nd Angel; The Angel Rochele; Woman at the List | Robin Bartlett |
 | 2nd Man at the List | Arn Weiner |
+| 2nd Man at the List; Father Abraham | Arn Weiner |
+| 4th Angel; Aunt Reba; Rifkele | Renee Lippin |
 | 5th Angel | David Lang |
+| 5th Angel; Dodi's Friend; Kholyava | David Lang |
 | 6th Angel | Mark Fleischman |
+| 6th Angel; Dodi; The Tutor | Mark Margolis |
+| Aaron Katz; Bontche Schweig; Sholom Aleichem; The Melamed | Jack Gilford |
 | Aunt Reba | Renee Lippin |
 | Bandit | Joe Silver |
+| Bandit; Mendele | Joe Silver |
 | Defending Angel | Olivia Virgil Harper |
 | Dodi | Mark Margolis |
 | Moishe | Brian Zoldessy |
+| Presiding Angel; The Principal | Mitchell Jason |
+| Prosecuting Angel; Rabbi David; Uncle Maxl | Harris Laskawy |
 | Rabbi David | Harris Laskawy |
 | Sholom Aleichem | Jack Gilford |
 | The Angel Rochele | Robin Bartlett |
@@ -275,12 +408,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 2nd Angel; The Angel Rochele; Woman at the List | Sherry Lambert | Understudy/Swing |
+| 2nd Man at the List; 6th Angel; Dodi; Father Abraham; Stranger; The Tutor | Mark Fleischman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stan Free |
 | composer (incidental music) | Stan Free |
 | music arranger | Earl Shendell |
 
@@ -288,12 +429,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Moss |
 | director | Milton Moss |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pearl Somner |
+| Lighting Design | Robby Monk |
+| Scenic Design | Karl Eigsti |
 | costume designer | Pearl Somner |
 | lighting designer | Robby Monk |
 | scenic designer | Karl Eigsti |
@@ -302,6 +447,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Wyse Advertising |
+| Associate Producer | Joseph E Gilford |
+| Casting | Joseph E Gilford, Madeline Gilford |
+| Company Manager | Stephen H Arnold |
+| General Manager | Ben Sprecher |
+| General Press Representative | Merle Debuskey Associates |
+| Press Representative | Bruce Cohen, David Roggensack |
+| Producer | Lee Guber, Madeline Gilford |
 | advertising | Wyse Advertising |
 | associate producer | Joseph E Gilford |
 | casting | Joseph E Gilford |
@@ -315,6 +468,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Sherry Lambert |
 | production stage manager | Mortimer Halpern |
 | stage manager | Sherry Lambert |
 
@@ -326,6 +481,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Earl Shendell |
+| Original Production Conception | Arnold Perl, Howard Da Silva |
+| Photographer | Martha Swope |
+| Production Supervisor | Larry Arrick |
+| Stage Movement | Pearl Lang |
+| Writer | Arnold Perl |
 | playwright | Arnold Perl |
 | production photographer | Martha Swope |
 | production supervisor | Larry Arrick |
@@ -349,8 +510,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -358,7 +517,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

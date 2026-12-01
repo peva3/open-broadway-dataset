@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-05-09"
-  closing: null
+  closing: "1927-05-14"
 counts:
   previews: null
   performances: 8
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1927-05-09"
-      end: null
+      end: "1927-05-14"
       note: null
   pre_broadway:
     flagged: false
@@ -87,10 +87,17 @@ people:
       role: "director (staging)"
       name: "Arthur Hurley"
       person_id: "7081"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hurley"
+      person_id: "7081"
   producers:
     - role: "producer"
       name: "Inc. Homeric Productions"
       person_id: "47197"
+    - role: "Producer"
+      name: "Homeric Productions, Inc."
+      person_id: "pbp-homericproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -127,7 +134,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -149,7 +155,7 @@ sources:
 
 # Julie
 
-*Original play · opened 09 May 1927 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 09 May 1927 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -157,12 +163,13 @@ sources:
 | --- | --- |
 | Opened | 1927-05-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-14 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -186,6 +193,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -194,6 +205,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hurley |
 | director (staging) | Arthur Hurley |
 
 ## Design
@@ -204,6 +216,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Homeric Productions, Inc. |
 | producer | Inc. Homeric Productions |
 
 ## Stage Crew
@@ -218,6 +231,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Corning White |
 | playwright | Corning White |
 
 ## Box Office
@@ -238,7 +252,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

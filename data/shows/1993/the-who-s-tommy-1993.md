@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-03-29"
   opening: "1993-04-22"
   closing: "1995-06-17"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1993-04-22"
       end: "1995-06-17"
@@ -248,7 +248,294 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Peter Ermides"
+      person_id: "pbp-peterermides"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy, Age 4 [Alternate]"
+      performer: "Crysta Macalush"
+      person_id: "20068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emily Hart"
+      person_id: "pbp-emilyhart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kimberly Hannon"
+      person_id: "pbp-kimberlyhannon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy, Age 4 [Alternate]"
+      performer: "Carly Jane Steinborn"
+      person_id: "14579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy, Age 10"
+      performer: "Buddy Smith"
+      person_id: "13443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Zeidman"
+      person_id: "pbp-michaelzeidman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "J Mark McVey"
+      person_id: "49626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Walker"
+      performer: "Marcia Mitzman"
+      person_id: "pbp-marciamitzman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessica Molaskey"
+      person_id: "55184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laura Dean"
+      person_id: "64887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christy Tarr"
+      person_id: "18189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allied Solder #2; Ensemble; Local Lad; Security Guard"
+      performer: "Michael Arnold"
+      person_id: "78423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Minister; Mr. Simpson"
+      performer: "Bill Buell"
+      person_id: "11058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kevin's Mother; Local Lass"
+      performer: "Maria Calabrese"
+      person_id: "73060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Local Lass"
+      performer: "Tracy Nicole Chapman"
+      person_id: "106083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Local Lad; Security Guard"
+      performer: "Paul Dobie"
+      person_id: "87560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D.J.; Ensemble; Judge; Kevin's Father; News Vendor"
+      performer: "Tom Flynn"
+      person_id: "105392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Minister's Wife"
+      performer: "Jody Gelb"
+      person_id: "56203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Pinball Lad; Ensemble; Local Lad; Security Guard"
+      performer: "Christian Hoff"
+      person_id: "17823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Pinball Lad; Allied Solder #1; Ensemble; Local Lad; Security Guard"
+      performer: "Donnie Kehr"
+      person_id: "24494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Local Lass; Mrs. Simpson"
+      performer: "Pam Klinger"
+      person_id: "86596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Local Lass; Nurse"
+      performer: "Lisa Leguillou"
+      person_id: "68013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Specialist"
+      performer: "Norm Lewis"
+      person_id: "85263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hawker; Local Lad; Officer #1; Security Guard"
+      performer: "Michael McElroy"
+      person_id: "78963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Harmonica Player; Lover"
+      performer: "Lee Morgan"
+      person_id: "65683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Local Lass; Specialist's Assistant"
+      performer: "Alice Ripley"
+      person_id: "3444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Local Lass; Sally Simpson"
+      performer: "Sherie Rene Scott"
+      person_id: "99772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Local Lad; Officer #2; Security Guard"
+      performer: "Timothy Warmen"
+      person_id: "105114"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Victoria Lecta Cave"
+      person_id: "107293"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Cousin Kevin; Tommy"
+      performer: "Romain Frugé"
+      person_id: "95568"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Captain Walker"
+      performer: "Todd Hunter"
+      person_id: "105232"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; The Gypsy"
+      performer: "Tracey Langran"
+      person_id: "106047"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Ernie"
+      performer: "Bill Buell"
+      person_id: "11058"
+      covers: null
+      start: null
+      end: null
+    - character: "The Gypsy"
+      performer: "Tracy Nicole Chapman"
+      person_id: "106083"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Walker"
+      performer: "Paul Dobie"
+      person_id: "87560"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Ernie"
+      performer: "Tom Flynn"
+      person_id: "105392"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Walker"
+      performer: "Jody Gelb"
+      person_id: "56203"
+      covers: null
+      start: null
+      end: null
+    - character: "Cousin Kevin; Tommy"
+      performer: "Donnie Kehr"
+      person_id: "24494"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Walker"
+      performer: "Pam Klinger"
+      person_id: "86596"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Walker"
+      performer: "Alice Ripley"
+      person_id: "3444"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy, Age 10"
+      performer: "Ari Vernon"
+      person_id: "6518"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Walker"
+      performer: "Timothy Warmen"
+      person_id: "105114"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -268,6 +555,38 @@ people:
       role: "orchestrator"
       name: "Steve Margoshes"
       person_id: "101546"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph Church"
+      person_id: "59488"
+    - department: "music"
+      role: "Conductor"
+      name: "Joseph Church"
+      person_id: "59488"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jeanine Tesori"
+      person_id: "53921"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jan Rosenberg"
+      person_id: "52429"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mick Rossi"
+      person_id: "79473"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Joseph Church"
+      person_id: "59488"
     - department: "direction"
       role: "director"
       name: "Des McAnuff"
@@ -288,6 +607,26 @@ people:
       role: "choreographer"
       name: "Wayne Cilento"
       person_id: "109592"
+    - department: "direction"
+      role: "Director"
+      name: "Des McAnuff"
+      person_id: "23162"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Wayne Cilento"
+      person_id: "109592"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Lisa Mordente"
+      person_id: "68034"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Wilson"
+      person_id: "79298"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lisa Portes"
+      person_id: "pbp-lisaportes"
     - department: "design"
       role: "video designer"
       name: "Inc. Batwin & Robin Productions"
@@ -348,6 +687,66 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "Sound Design"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Projection Graphics"
+      name: "Eriksson Design, Inc"
+      person_id: "pbp-erikssondesigninc"
+    - department: "design"
+      role: "Projection Photography"
+      name: "Jock Pottle"
+      person_id: "56180"
+    - department: "design"
+      role: "Projection Photography"
+      name: "Peter Cunningham"
+      person_id: "89088"
+    - department: "design"
+      role: "Projection Production Coordinator"
+      name: "Sage Marie Carter"
+      person_id: "97810"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Bo G Eriksson"
+      person_id: "11910"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Katy Orrick"
+      person_id: "62796"
+    - department: "design"
+      role: "Second Assistant Lighting Designer"
+      name: "Tim Becker"
+      person_id: "104921"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -361,6 +760,33 @@ people:
     - role: "executive producer"
       name: "Scott Zeiger"
       person_id: "99091"
+    - role: "Executive Producer"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Executive Producer"
+      name: "Scott Zeiger"
+      person_id: "99091"
+    - role: "Executive Producer"
+      name: "Gary Gunas"
+      person_id: "37708"
+    - role: "Producer"
+      name: "PACE Theatrical Group, Inc."
+      person_id: "pbp-pacetheatricalgroupinc"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "Kardana Productions"
+      person_id: "61744"
+    - role: "Producer, Kardana Productions"
+      name: "John N. Hart Jr."
+      person_id: "58220"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Original Producer"
+      name: "LaJolla Playhouse"
+      person_id: "64469"
   crew:
     - role: "stage manager"
       name: "Dan Hild"
@@ -371,6 +797,27 @@ people:
     - role: "assistant stage manager"
       name: "Kelly Martindale"
       person_id: "63094"
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Assistant Stage Manager"
+      name: "Kelly A Martindale"
+      person_id: "63068"
+    - role: "Assistant Stage Manager"
+      name: "Jill Larmett"
+      person_id: "pbp-jilllarmett"
+    - role: "Production Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Stage Manager"
+      name: "Dan Hild"
+      person_id: "20662"
+    - role: "Assistant Stage Manager"
+      name: "Donna A Drake"
+      person_id: "24428"
   orchestra:
     - instrument: "viola"
       performer: "Crystal Garner"
@@ -408,7 +855,159 @@ people:
       performer: "Mick Rossi"
       person_id: "79473"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Henry Aronson"
+      person_id: "45987"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Mick Rossi"
+      person_id: "79473"
+      chair: null
+    - instrument: "Bass"
+      performer: "Steve Gelfand"
+      person_id: "101516"
+      chair: null
+    - instrument: "Bass"
+      performer: "David Kuhn"
+      person_id: "21939"
+      chair: null
+    - instrument: "Cello"
+      performer: "Maria Kitsopoulous"
+      person_id: "73103"
+      chair: null
+    - instrument: "Drums"
+      performer: "Luther Rix"
+      person_id: "70257"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kaitilin Mahoney"
+      person_id: "61698"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Alexandra Cook"
+      person_id: "pbp-alexandracook"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Kevin Kuhn"
+      person_id: "63658"
+      chair: null
+    - instrument: "Guitars"
+      performer: "John Putnam"
+      person_id: "58368"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Ted Baker"
+      person_id: "103173"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jeanine Tesori"
+      person_id: "53921"
+      chair: null
+    - instrument: "Percussion"
+      performer: "John Meyers"
+      person_id: "58153"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "Viola"
+      performer: "Crystal Garner"
+      person_id: "20077"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cecelia Hobbs Gardner"
+      person_id: "15554"
+      chair: null
+    - instrument: "Violin"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Matt Zarley"
+      person_id: "76647"
+      character: "1st Pinball Lad; Allied Solder #1; Ensemble; Local Lad; Security Guard; Tommy"
+    - role: "Replacement Performer"
+      name: "Clarke Thorell"
+      person_id: "18741"
+      character: "2nd Pinball Lad; Ensemble; Local Lad; Security Guard"
+    - role: "Replacement Performer"
+      name: "Aaron Ellis"
+      person_id: "pbp-aaronellis"
+      character: "Allied Solder #2; Ensemble; Local Lad; Security Guard; Cousin Kevin"
+    - role: "Replacement Performer"
+      name: "Matt Farnsworth"
+      person_id: "76577"
+      character: "Captain Walker"
+    - role: "Replacement Performer"
+      name: "Tom Rocco"
+      person_id: "pbp-tomrocco"
+      character: "D.J.; Ensemble; Judge; Kevin's Father; News Vendor; Captain Walker; Uncle Ernie"
+    - role: "Replacement Performer"
+      name: "Alton Fitzgerald White"
+      person_id: "4057"
+      character: "Ensemble; Hawker; Local Lad; Officer #1; Security Guard"
+    - role: "Replacement Performer"
+      name: "Jolie Jenkins"
+      person_id: "pbp-joliejenkins"
+      character: "Ensemble; Kevin's Mother; Local Lass"
+    - role: "Replacement Performer"
+      name: "Jim Newman"
+      person_id: "55527"
+      character: "Ensemble; Local Lad; Officer #2; Security Guard; Captain Walker"
+    - role: "Replacement Performer"
+      name: "Kevin Cahoon"
+      person_id: "63605"
+      character: "Ensemble; Local Lad; Security Guard"
+    - role: "Replacement Performer"
+      name: "Lacey Kohl"
+      person_id: "64483"
+      character: "Ensemble; Local Lass; Sally Simpson"
+    - role: "Replacement Performer"
+      name: "Angela Garrison"
+      person_id: "pbp-angelagarrison"
+      character: "Ensemble; Local Lass; Specialist's Assistant; Mrs. Walker"
+    - role: "Replacement Performer"
+      name: "April Nixon"
+      person_id: "6420"
+      character: "Ensemble; Local Lass; The Gypsy"
+    - role: "Replacement Performer"
+      name: "Jeanine Morick"
+      person_id: "53919"
+      character: "Ensemble; Minister's Wife"
+    - role: "Replacement Performer"
+      name: "Steven Cates"
+      person_id: "pbp-stevencates"
+      character: "Ensemble; Specialist"
+    - role: "Replacement Performer"
+      name: "Lon Hoyt"
+      person_id: "68464"
+      character: "Harmonica Player"
+    - role: "Replacement Performer"
+      name: "Adrian Bailey"
+      person_id: "1153"
+      character: "Hawker"
+    - role: "Replacement Performer"
+      name: "Joyce Chittick"
+      person_id: "60497"
+      character: "Nurse; Swing"
+    - role: "Replacement Performer"
+      name: "Doug Friedman"
+      person_id: "pbp-dougfriedman"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Steve Dahlem"
+      person_id: "pbp-stevedahlem"
+      character: "Swing; Captain Walker"
+    - role: "Replacement Performer"
+      name: "Troy Myers"
+      person_id: "106233"
+      character: "Swing; Cousin Kevin"
+    - role: "Replacement Performer"
+      name: "Peter Ermides"
+      person_id: "pbp-peterermides"
+      character: "Swing; Cousin Kevin; Tommy"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-04-04"
@@ -1049,7 +1648,7 @@ awards:
     result: "nominated"
     recipient: "Marcia Mitzman"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-marciamitzman"
     productions:
       - "The Who's Tommy"
     production_ids:
@@ -1182,11 +1781,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1212,7 +1809,7 @@ sources:
 
 # The Who's Tommy
 
-*Original musical · opened 22 April 1993 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 22 April 1993 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -1223,12 +1820,13 @@ The Who's Tommy is a rock musical with music and lyrics by Pete Townshend and a 
 | Field | Value |
 | --- | --- |
 | Opened | 1993-04-22 |
-| Previewed from | — |
+| Previewed from | 1993-03-29 |
+| Previews | unknown |
 | Closed | 1995-06-17 |
 | Performances | 899 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1239,15 +1837,32 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Pinball Lad; Allied Solder #1; Ensemble; Local Lad; Security Guard | Donnie Kehr |
 | 2nd Pinball Lad | Christian Hoff |
+| 2nd Pinball Lad; Ensemble; Local Lad; Security Guard | Christian Hoff |
+| Allied Solder #2; Ensemble; Local Lad; Security Guard | Michael Arnold |
 | Captain Walker | Jonathan Dokuchitz |
 | Cousin Kevin | Anthony Barrile |
+| D.J.; Ensemble; Judge; Kevin's Father; News Vendor | Tom Flynn |
 | Ensemble | Tracy Nicole Chapman |
 | Ensemble | Bill Buell |
 | Ensemble | Lisa Leguillou |
 | Ensemble | Norm Lewis |
 | Ensemble/Other Roles | Maria Calabrese |
 | Ensemble/Other Roles | Paul Dobie |
+| Ensemble; Harmonica Player; Lover | Lee Morgan |
+| Ensemble; Hawker; Local Lad; Officer #1; Security Guard | Michael McElroy |
+| Ensemble; Kevin's Mother; Local Lass | Maria Calabrese |
+| Ensemble; Local Lad; Officer #2; Security Guard | Timothy Warmen |
+| Ensemble; Local Lad; Security Guard | Paul Dobie |
+| Ensemble; Local Lass | Tracy Nicole Chapman |
+| Ensemble; Local Lass; Mrs. Simpson | Pam Klinger |
+| Ensemble; Local Lass; Nurse | Lisa Leguillou |
+| Ensemble; Local Lass; Sally Simpson | Sherie Rene Scott |
+| Ensemble; Local Lass; Specialist's Assistant | Alice Ripley |
+| Ensemble; Minister's Wife | Jody Gelb |
+| Ensemble; Minister; Mr. Simpson | Bill Buell |
+| Ensemble; Specialist | Norm Lewis |
 | Hawker | Michael McElroy |
 | Kevin's Father | Tom Flynn |
 | Local Lad | Timothy Warmen |
@@ -1256,6 +1871,7 @@ No pre-Broadway engagement recorded.
 | Lover | Lee Morgan |
 | Minister's Wife | Jody Gelb |
 | Mrs. Walker | Marcia Mitzman+Gaven |
+| Mrs. Walker | Marcia Mitzman |
 | Performer | Todd Hunter |
 | Performer | Tracey Langran |
 | Performer | Victoria Lecta Cave |
@@ -1267,20 +1883,77 @@ No pre-Broadway engagement recorded.
 | Tommy | Ari Vernon |
 | Tommy | Michael Cerveris |
 | Tommy (age 10) | Buddy Smith |
+| Tommy, Age 10 | Buddy Smith |
 | Tommy, Age 4 | Carly Jane Steinborn |
 | Tommy, Age 4 | Crysta Macalush |
+| Tommy, Age 4 [Alternate] | Carly Jane Steinborn |
+| Tommy, Age 4 [Alternate] | Crysta Macalush |
 | Uncle Ernie | Paul Kandel |
+| Unnamed role | Christy Tarr |
+| Unnamed role | J Mark McVey |
+| Unnamed role | Jessica Molaskey |
+| Unnamed role | Laura Dean |
+| Unnamed role | Emily Hart |
+| Unnamed role | Kimberly Hannon |
+| Unnamed role | Michael Zeidman |
+| Unnamed role | Peter Ermides |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Walker | Timothy Warmen | Understudy/Swing |
+| Captain Walker | Paul Dobie | Understudy/Swing |
+| Cousin Kevin; Tommy | Donnie Kehr | Understudy/Swing |
+| Mrs. Walker | Alice Ripley | Understudy/Swing |
+| Mrs. Walker | Jody Gelb | Understudy/Swing |
+| Mrs. Walker | Pam Klinger | Understudy/Swing |
+| Swing | Victoria Lecta Cave | Understudy/Swing |
+| Swing; Captain Walker | Todd Hunter | Understudy/Swing |
+| Swing; Cousin Kevin; Tommy | Romain Frugé | Understudy/Swing |
+| Swing; The Gypsy | Tracey Langran | Understudy/Swing |
+| The Gypsy | Tracy Nicole Chapman | Understudy/Swing |
+| Tommy, Age 10 | Ari Vernon | Understudy/Swing |
+| Uncle Ernie | Tom Flynn | Understudy/Swing |
+| Uncle Ernie | Bill Buell | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Pinball Lad; Allied Solder #1; Ensemble; Local Lad; Security Guard; Tommy | Matt Zarley | Replacement Performer |
+| 2nd Pinball Lad; Ensemble; Local Lad; Security Guard | Clarke Thorell | Replacement Performer |
+| Allied Solder #2; Ensemble; Local Lad; Security Guard; Cousin Kevin | Aaron Ellis | Replacement Performer |
+| Captain Walker | Matt Farnsworth | Replacement Performer |
+| D.J.; Ensemble; Judge; Kevin's Father; News Vendor; Captain Walker; Uncle Ernie | Tom Rocco | Replacement Performer |
+| Ensemble; Hawker; Local Lad; Officer #1; Security Guard | Alton Fitzgerald White | Replacement Performer |
+| Ensemble; Kevin's Mother; Local Lass | Jolie Jenkins | Replacement Performer |
+| Ensemble; Local Lad; Officer #2; Security Guard; Captain Walker | Jim Newman | Replacement Performer |
+| Ensemble; Local Lad; Security Guard | Kevin Cahoon | Replacement Performer |
+| Ensemble; Local Lass; Sally Simpson | Lacey Kohl | Replacement Performer |
+| Ensemble; Local Lass; Specialist's Assistant; Mrs. Walker | Angela Garrison | Replacement Performer |
+| Ensemble; Local Lass; The Gypsy | April Nixon | Replacement Performer |
+| Ensemble; Minister's Wife | Jeanine Morick | Replacement Performer |
+| Ensemble; Specialist | Steven Cates | Replacement Performer |
+| Harmonica Player | Lon Hoyt | Replacement Performer |
+| Hawker | Adrian Bailey | Replacement Performer |
+| Nurse; Swing | Joyce Chittick | Replacement Performer |
+| Swing | Doug Friedman | Replacement Performer |
+| Swing; Captain Walker | Steve Dahlem | Replacement Performer |
+| Swing; Cousin Kevin | Troy Myers | Replacement Performer |
+| Swing; Cousin Kevin; Tommy | Peter Ermides | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Henry Aronson, Jan Rosenberg, Jeanine Tesori, Mick Rossi |
+| Conductor | Joseph Church |
+| Music Orchestrator | Steve Margoshes |
+| Musical Director | Joseph Church |
+| Musical Supervisor | Joseph Church |
 | composer/lyricist (additional) | Keith Moon |
 | lyricist | Pete Townshend |
 | musical supervisor | Joseph Church |
@@ -1290,6 +1963,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Lisa Portes, Michael Wilson |
+| Assistant to the Choreographer | Lisa Mordente |
+| Choreographer | Wayne Cilento |
+| Director | Des McAnuff |
 | assistant to the choreographer | Lisa Mordente |
 | assistant to the director | Douglas Garland |
 | choreographer | Wayne Cilento |
@@ -1301,6 +1978,19 @@ No understudies, standbys or swings recorded.
 | Role | Person |
 | --- | --- |
 | 2nd assistant lighting designer | Tim Becker |
+| Assistant Lighting Design | Jeffrey Whitsett, Katy Orrick |
+| Associate Projection Design | Bo G Eriksson |
+| Associate Sound Design | Jon Weston |
+| Costume Design | David C Woolard |
+| Hair Design | David H Lawrence |
+| Lighting Design | Chris Parry |
+| Projection Design | Wendall K Harrington |
+| Projection Graphics | Eriksson Design, Inc |
+| Projection Photography | Jock Pottle, Peter Cunningham |
+| Projection Production Coordinator | Sage Marie Carter |
+| Scenic Design | John Arnone |
+| Second Assistant Lighting Designer | Tim Becker |
+| Sound Design | Steve Canyon Kennedy |
 | assistant lighting designer | Jeffrey Whitsett |
 | associate projection designer | Bo G Eriksson |
 | associate sound designer | Jon Weston |
@@ -1320,6 +2010,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Joshua Rosenblum, Karl Baudendistel |
+| Casting (L.A.) | Brian Chavanne, Mary Margiotta |
+| Casting (NY) | Hughes / Moss Casting |
+| Company Manager | Sandra Carlson |
+| Executive Producer | David, Strong, Warner, Inc., Gary Gunas, Scott Zeiger |
+| General Manager | David, Strong, Warner, Inc. |
+| Marketing Consultant | Margery Singer |
+| Original Producer | LaJolla Playhouse |
+| Press Representative | Aperture Public Relations |
+| Producer | Kardana Productions, PACE Theatrical Group, Inc., The John F. Kennedy Center for the Performing Arts, The+Dodgers |
+| Producer, Kardana Productions | John N. Hart Jr. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Joshua Rosenblum |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1335,6 +2037,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donna A Drake, Jill Larmett, Kelly A Martindale |
+| Production Stage Manager | Frank Hartenstein, Karen Armstrong |
+| Stage Manager | Dan Hild, Karen Armstrong |
 | assistant stage manager | Kelly Martindale |
 | production stage manager | Frank Hartenstein |
 | stage manager | Dan Hild |
@@ -1343,6 +2048,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | David Kuhn, Steve Gelfand |
+| Cello | Maria Kitsopoulous |
+| Drums | Luther Rix |
+| French Horn | Alexandra Cook, Kaitilin Mahoney |
+| Guitars | John Putnam, Kevin Kuhn |
+| Keyboards | Henry Aronson, Jeanine Tesori, Mick Rossi, Ted Baker |
+| Percussion | Charles Descarfino, John Meyers |
+| Viola | Crystal Garner |
+| Violin | Cecelia Hobbs Gardner, Dale Stuckenbruck |
 | bass | David Kuhn |
 | cello | Maria Kitsopoulous |
 | drums | Luther Rix |
@@ -1357,6 +2071,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional music and lyrics | John Entwistle, Keith Moon |
+| Assistant Dance Captain | Joyce Chittick |
+| Assistant to Mr. Arnone | David Gallo, Paul Kelly |
+| Assistant to Mr. Lawrence | Linda Rice |
+| Assistant to Mr. Woolard | Daniele Hollywood, Kim Krumm Sorenson |
+| Book | Des McAnuff, Pete Townshend |
+| Dance Captain | Lisa Leguillou |
+| Dialect Coach | Elizabeth Smith |
+| Featured Songs | Sonny Boy Williamson |
+| Fight Direction | Steve Rankin |
+| Flying Effects | Flying by Foy |
+| Lyrics | Pete Townshend |
+| Music | Pete Townshend |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Musical Coordinator | John Miller |
+| Photographer | Joan Marcus, Marc Bryan Brown |
+| Special Effects | Gregory Meeh |
+| Synthesizer Programmer | Ted Baker |
+| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
+| Video Design | batwin + robin productions |
 | assistant dance captain | Joyce Chittick |
 | assistant to mr. arnone | Paul Kelly |
 | assistant to mr. lawrence | Linda Rice |
@@ -1418,12 +2152,9 @@ Note that there are several plot differences between the album, the film, and th
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

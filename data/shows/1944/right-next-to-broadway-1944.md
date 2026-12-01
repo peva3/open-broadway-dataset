@@ -171,12 +171,23 @@ people:
       role: "director (staging)"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "direction"
+      role: "Staging"
+      name: "William B Friedlander"
+      person_id: "110202"
     - department: "design"
       role: "scenic designer"
       name: "Karl O Amend"
       person_id: "61923"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
   producers:
     - role: "producer"
+      name: "Paul K Paley"
+      person_id: "87739"
+    - role: "Producer"
       name: "Paul K Paley"
       person_id: "87739"
   crew: []
@@ -244,6 +255,7 @@ sources:
 | --- | --- |
 | Opened | 1944-02-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-03-04 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -285,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -293,18 +309,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William B Friedlander |
 | director (staging) | William B Friedlander |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Karl O Amend |
 | scenic designer | Karl O Amend |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Paul K Paley |
 | producer | Paul K Paley |
 
 ## Stage Crew
@@ -319,6 +338,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Paul K Paley |
 | playwright | Paul K Paley |
 
 ## Box Office

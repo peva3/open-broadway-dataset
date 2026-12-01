@@ -80,82 +80,34 @@ people:
       role: "director"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   producers:
     - role: "producer"
+      name: "The Actors Theatre"
+      person_id: "103663"
+    - role: "Producer"
       name: "The Actors Theatre"
       person_id: "103663"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2026-03-29"
-  last_week: "2026-06-07"
-  weeks: 11
-  total_gross: 6130791
-  total_attendance: 57660
-  total_performances: 57
-  average_ticket: 106.33
-  average_capacity_pct: 95.7
-  best_week: "2026-06-07"
-  best_week_gross: 727115
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2026-03-29"
-      gross: 197395
-      attendance: 2078
-      capacity_pct: 94.37
-      performances: 0
-    - week: "2026-04-05"
-      gross: 452017
-      attendance: 4756
-      capacity_pct: 92.57
-      performances: 0
-    - week: "2026-04-12"
-      gross: 560901
-      attendance: 5586
-      capacity_pct: 95.13
-      performances: 0
-    - week: "2026-04-19"
-      gross: 433165
-      attendance: 4835
-      capacity_pct: 82.34
-      performances: 1
-    - week: "2026-04-26"
-      gross: 598456
-      attendance: 5631
-      capacity_pct: 95.9
-      performances: 8
-    - week: "2026-05-03"
-      gross: 644610
-      attendance: 5681
-      capacity_pct: 96.75
-      performances: 8
-    - week: "2026-05-10"
-      gross: 575765
-      attendance: 5721
-      capacity_pct: 97.43
-      performances: 8
-    - week: "2026-05-17"
-      gross: 611213
-      attendance: 5742
-      capacity_pct: 97.79
-      performances: 8
-    - week: "2026-05-24"
-      gross: 668929
-      attendance: 5752
-      capacity_pct: 97.96
-      performances: 8
-    - week: "2026-05-31"
-      gross: 661225
-      attendance: 5761
-      capacity_pct: 98.11
-      performances: 8
-    - week: "2026-06-07"
-      gross: 727115
-      attendance: 6117
-      capacity_pct: 104.17
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Fallen Angels (play)"
   url: "https://en.wikipedia.org/wiki/Fallen_Angels_%28play%29"
@@ -172,12 +124,14 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
   - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -194,9 +148,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Fallen Angels
@@ -213,6 +164,7 @@ Fallen Angels is a comedy by the English playwright Noël Coward. It opened at t
 | --- | --- |
 | Opened | 1927-12-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -241,6 +193,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -249,6 +205,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | director | Guthrie McClintic |
 
 ## Design
@@ -259,6 +216,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Actors Theatre |
 | producer | The Actors Theatre |
 
 ## Stage Crew
@@ -273,24 +231,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 11 |
-| First report | 2026-03-29 |
-| Last report | 2026-06-07 |
-| Total gross | $6,130,791 |
-| Paid attendance | 57,660 |
-| Reported performances | 57 |
-| Average ticket | $106.33 |
-| Average capacity | 95.7% |
-| Best week | 2026-06-07 · $727,115 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -320,14 +266,14 @@ The next morning Julia wrongly imagines Jane has gone off with Maurice. In fury 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fallen Angels (play)](https://en.wikipedia.org/wiki/Fallen_Angels_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-09-22"
-  closing: null
+  closing: "1936-10-01"
 counts:
   previews: null
   performances: 14
@@ -22,7 +22,7 @@ venues:
     - name: "46th Street Theatre"
       city: "New York"
       start: "1936-09-22"
-      end: null
+      end: "1936-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -185,8 +185,16 @@ people:
       role: "director (staging)"
       name: "Anton Bundsmann"
       person_id: "6314"
+    - department: "direction"
+      role: "Staging"
+      name: "Anton Bundsmann"
+      person_id: "6314"
     - department: "design"
       role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
       name: "John Root"
       person_id: "58457"
   producers:
@@ -196,6 +204,12 @@ people:
     - role: "producer"
       name: "James R Ullman"
       person_id: "52056"
+    - role: "Producer"
+      name: "James R Ullman"
+      person_id: "52056"
+    - role: "Associated Producer"
+      name: "International Productions, Inc."
+      person_id: "pbp-internationalproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -231,7 +245,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -271,12 +284,13 @@ The film was released by Paramount on September 9, 1943, over a year after the P
 | --- | --- |
 | Opened | 1936-09-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-10-01 |
 | Performances | 14 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -314,6 +328,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -322,18 +340,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anton Bundsmann |
 | director (staging) | Anton Bundsmann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | International Productions, Inc. |
+| Producer | James R Ullman |
 | producer | James R Ullman |
 | producer (in association with) | Inc. International Productions |
 
@@ -349,6 +371,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph M Viertel |
 | playwright | Joseph M Viertel |
 
 ## Box Office
@@ -374,7 +397,6 @@ As the front line collapses, Davey tries to persuade the Coronel to evacuate the
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -13,7 +13,7 @@ dates:
   opening: "1973-12-26"
   closing: "1974-02-16"
 counts:
-  previews: null
+  previews: 7
   performances: 28
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Linda Seton"
+      performer: "Charlotte Moore"
+      person_id: "pbp-charlottemoore"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Johnny Case"
+      performer: "David Dukes"
+      person_id: "21685"
+      covers: null
+      start: null
+      end: null
+    - character: "Seton Cram"
+      performer: "Peter Friedman"
+      person_id: "89159"
+      covers: null
+      start: null
+      end: null
+    - character: "Ned Seton"
+      performer: "Nicholas Hormann"
+      person_id: "84577"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick Potter"
+      performer: "Val Mayer"
+      person_id: "106533"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward Seton"
+      performer: "Bill Moor"
+      person_id: "11217"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Montel"
+      person_id: "78997"
+    - department: "direction"
+      role: "Director"
       name: "Michael Montel"
       person_id: "78997"
     - department: "design"
@@ -145,10 +186,29 @@ people:
       role: "lighting designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New Phoenix Repertory Co."
+      person_id: "pbp-newphoenixrepertoryco"
   crew:
     - role: "stage manager"
       name: "Louis Pulvino"
@@ -157,6 +217,15 @@ people:
       name: "Murray Gitlin"
       person_id: "83035"
     - role: "assistant stage manager"
+      name: "Val Mayer"
+      person_id: "106533"
+    - role: "Production Stage Manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+    - role: "Stage Manager"
+      name: "Louis Pulvino"
+      person_id: "69231"
+    - role: "Assistant Stage Manager"
       name: "Val Mayer"
       person_id: "106533"
   orchestra: []
@@ -190,11 +259,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -229,6 +296,7 @@ Holiday is a 1928 play by Philip Barry which was twice adapted to film. The orig
 | --- | --- |
 | Opened | 1973-12-26 |
 | Previewed from | — |
+| Previews | 7 |
 | Closed | 1974-02-16 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -251,6 +319,7 @@ No pre-Broadway engagement recorded.
 | Julia Seton | Robin Pearson Rose |
 | Laura Cram | Ellen Tovatt |
 | Linda Seton | "US" Charlotte Moore |
+| Linda Seton | Charlotte Moore |
 | Ned Seton | Thomas A Stewart |
 | Nick Potter | Valentine Mayer |
 | Nick Potter | David Dukes |
@@ -262,7 +331,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edward Seton | Bill Moor | Understudy/Swing |
+| Johnny Case | David Dukes | Understudy/Swing |
+| Ned Seton | Nicholas Hormann | Understudy/Swing |
+| Nick Potter | Val Mayer | Understudy/Swing |
+| Seton Cram | Peter Friedman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -272,12 +351,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Montel |
 | director | Michael Montel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Ken Billington |
+| Scenic Design | Edward Burbridge |
 | costume designer | Donald Brooks |
 | hair and wig designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ken Billington |
@@ -287,6 +371,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant General Manager | John Wessel |
+| Assistant Press Representative | Bill Evans |
+| General Manager | Marilyn S Miller |
+| Press Representative | Mary Bryant, Shirley Herz |
+| Producer | New Phoenix Repertory Co. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant general manager | John Wessel |
 | assistant press representative | Bill Evans |
@@ -298,6 +388,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Val Mayer |
+| Production Stage Manager | Murray Gitlin |
+| Stage Manager | Louis Pulvino |
 | assistant stage manager | Val Mayer |
 | production stage manager | Murray Gitlin |
 | stage manager | Louis Pulvino |
@@ -310,6 +403,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Consultant | Paul Gemignani |
+| Photographer | Van Williams |
+| Writer | Philip Barry |
 | assistant to mr. billington | Judith Binus |
 | assistant to mr. brooks | Clifford Capone |
 | assistant to mr. burbridge | John Dapper |
@@ -337,14 +433,13 @@ After Johnny makes $25,000, he plans to go away and enjoy life while he is still
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

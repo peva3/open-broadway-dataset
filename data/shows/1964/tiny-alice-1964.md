@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-12-21"
   opening: "1964-12-29"
   closing: "1965-05-22"
 counts:
-  previews: null
+  previews: 8
   performances: 167
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Julian"
+      performer: "John Gielgud"
+      person_id: "100351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ray Reinhardt"
+      person_id: "91604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler"
+      performer: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Julian"
+      performer: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      covers: null
+      start: null
+      end: null
+    - character: "Lawyer"
+      performer: "James Karen"
+      person_id: "51733"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Alice"
+      performer: "Marian Seldes"
+      person_id: "73238"
+      covers: null
+      start: null
+      end: null
+    - character: "Butler; Cardinal"
+      performer: "Wyman Pendleton"
+      person_id: "112153"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Director"
       name: "Alan Schneider"
       person_id: "1926"
     - department: "design"
@@ -102,10 +151,21 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Theater 1965"
+      person_id: "pbp-theater1965"
   crew:
     - role: "stage manager"
       name: "Arthur Pepine"
@@ -116,6 +176,15 @@ people:
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "Production Stage Manager"
+      name: "Mark Wright"
+      person_id: "74847"
+    - role: "Stage Manager"
+      name: "Arthur Pepine"
+      person_id: "7235"
+    - role: "Assistant Stage Manager"
+      name: "Joseph Cali"
+      person_id: "59462"
   orchestra: []
   replacements: []
 box_office:
@@ -148,7 +217,7 @@ awards:
     result: "nominated"
     recipient: "John Gielgud"
     recipient_type: "person"
-    person_id: "57551"
+    person_id: null
     productions:
       - "Tiny Alice"
     production_ids:
@@ -237,11 +306,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -277,7 +343,8 @@ Tiny Alice is a three-act play written by Edward Albee that premiered on Broadwa
 | Field | Value |
 | --- | --- |
 | Opened | 1964-12-29 |
-| Previewed from | — |
+| Previewed from | 1964-12-21 |
+| Previews | 8 |
 | Closed | 1965-05-22 |
 | Performances | 167 |
 | Intermissions | 0 |
@@ -294,19 +361,31 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Butler | "i" John Heffernan |
+| Butler | John Heffernan |
 | Cardinal | Wyman Pendleton |
 | Cardinal | Eric Berry |
+| Julian | John Gielgud |
 | Julian | John Gielgud |
 | Lawyer | William Hutt |
 | Lawyer | James Karen |
 | Miss Alice | Irene Worth |
 | Miss Alice | Marian Seldes |
+| Unnamed role | Ray Reinhardt |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Butler; Cardinal | Wyman Pendleton | Understudy/Swing |
+| Julian | John Heffernan | Understudy/Swing |
+| Lawyer | James Karen | Understudy/Swing |
+| Miss Alice | Marian Seldes | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -316,12 +395,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | William Ritman |
 | lighting designer | Martin Aronstein |
 | scenic designer | William Ritman |
 
@@ -329,6 +411,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Michael Kasdan |
+| General Manager | Michael Goldreyer |
+| General Press Representative | Howard Atlee, Michael Alpert |
+| Press Representative | Warren Pincus |
+| Producer | Theater 1965 |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Michael Kasdan |
 | general manager | Michael Goldreyer |
@@ -340,6 +428,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joseph Cali |
+| Production Stage Manager | Mark Wright |
+| Stage Manager | Arthur Pepine |
 | assistant stage manager | Joseph Cali |
 | production stage manager | Mark Wright |
 | stage manager | Arthur Pepine |
@@ -352,6 +443,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Gowns | Mainbocher |
+| Photographer | Alix Jeffry |
+| Writer | Edward Albee |
 | playwright | Edward Albee |
 | production photographer | Alix Jeffry |
 
@@ -385,14 +479,12 @@ Miss Alice, her lawyer, and her butler are "representatives of the unseen Tiny A
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

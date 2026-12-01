@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-08"
-  closing: null
+  closing: "1929-06-01"
 counts:
   previews: null
   performances: 280
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1928-10-08"
-      end: null
+      end: "1929-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bill"
+      performer: "Junior Durkin"
+      person_id: "pbp-juniordurkin"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,8 +122,15 @@ people:
       role: "director (staging)"
       name: "Priestly Morrison"
       person_id: "90400"
+    - department: "direction"
+      role: "Staging"
+      name: "Priestly Morrison"
+      person_id: "90400"
   producers:
     - role: "producer"
+      name: "Lew Cantor"
+      person_id: "66924"
+    - role: "Producer"
       name: "Lew Cantor"
       person_id: "66924"
   crew: []
@@ -155,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1928-10-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-06-01 |
 | Performances | 280 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -201,6 +215,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bill | Durkin |
+| Bill | Junior Durkin |
 | Gladys | Charlotte Henry |
 | Gwendolyn | Gertrude Durkin |
 | Lynn Willard | Gene Gowing |
@@ -218,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Priestly Morrison |
 | director (staging) | Priestly Morrison |
 
 ## Design
@@ -236,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lew Cantor |
 | producer | Lew Cantor |
 
 ## Stage Crew
@@ -250,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Tom Barry |
 | playwright | Tom Barry |
 
 ## Box Office
@@ -270,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

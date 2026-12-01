@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-01-15"
-  closing: null
+  closing: "1929-02-01"
 counts:
   previews: null
   performances: 39
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1929-01-15"
-      end: null
+      end: "1929-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sam Lee"
+      performer: "Peter Goo Chong"
+      person_id: "89179"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,10 +122,17 @@ people:
       role: "director"
       name: "J Bernard Steele"
       person_id: "49283"
+    - department: "direction"
+      role: "Director"
+      name: "J Bernard Steele"
+      person_id: "49283"
   producers:
     - role: "producer"
       name: "Inc. Bernard Steele"
       person_id: "9691"
+    - role: "Producer"
+      name: "J Bernard Steele"
+      person_id: "49283"
   crew: []
   orchestra: []
   replacements: []
@@ -155,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1929-01-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-02-01 |
 | Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -211,12 +225,17 @@ No pre-Broadway engagement recorded.
 | Mabel Carter | Leila Frost |
 | May Wong | Soo Yong |
 | Sam Lee | Goo Chong |
+| Sam Lee | Peter Goo Chong |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -226,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | J Bernard Steele |
 | director | J Bernard Steele |
 
 ## Design
@@ -236,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | J Bernard Steele |
 | producer | Inc. Bernard Steele |
 
 ## Stage Crew
@@ -250,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Len D Hollister, Lester Lonergan |
 | playwright | Lester Lonergan |
 
 ## Box Office
@@ -270,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

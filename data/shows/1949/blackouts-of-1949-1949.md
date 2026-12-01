@@ -198,6 +198,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Harris And Shore"
+      person_id: "pbp-harrisandshore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hightower and Ross"
+      person_id: "pbp-hightowerandross"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -214,15 +228,30 @@ people:
       role: "lyricist"
       name: "Charles Henderson"
       person_id: "16465"
+    - department: "music"
+      role: "Musical Director"
+      name: "Bert Shefter"
+      person_id: "9914"
     - department: "direction"
       role: "director"
+      name: "Ken Murray"
+      person_id: "63202"
+    - department: "direction"
+      role: "Director"
       name: "Ken Murray"
       person_id: "63202"
     - department: "design"
       role: "scenic designer"
       name: "Ben Tipton"
       person_id: "9320"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Tipton"
+      person_id: "9320"
+  producers:
+    - role: "Producer"
+      name: "Ken Murray"
+      person_id: "63202"
   crew: []
   orchestra: []
   replacements: []
@@ -288,6 +317,7 @@ sources:
 | --- | --- |
 | Opened | 1949-09-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-10-15 |
 | Performances | 51 |
 | Intermissions | 0 |
@@ -327,6 +357,8 @@ No pre-Broadway engagement recorded.
 | Performer | Pat Williams |
 | Performer | Peg Leg Bates |
 | Performer | Shelton Brooks |
+| Performer | Harris And Shore |
+| Performer | Hightower and Ross |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -334,10 +366,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Bert Shefter |
 | lyricist | Charles Henderson |
 | music arranger | AM Courage |
 | musical director | Bert Shefter |
@@ -346,17 +383,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ken Murray |
 | director | Ken Murray |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ben Tipton |
 | scenic designer | Ben Tipton |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Ken Murray |
 
 ## Stage Crew
 
@@ -370,6 +411,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Ken Murray |
+| Conception | Ken Murray |
+| Gowns Design | Betty Colburn Kreisel |
+| Lyrics | Charles Henderson, Royal Foster |
+| Music | Charles Henderson, Royal Foster |
+| Music Arrangements | AM Courage |
+| Presenter | David W Siegel |
+| Special Dialogue And Comedy Material | Royal Foster |
 | bookwriter | Ken Murray |
 | presenter | David W Siegel |
 

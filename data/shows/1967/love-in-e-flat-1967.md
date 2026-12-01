@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-02-08"
   opening: "1967-02-13"
   closing: "1967-03-04"
 counts:
-  previews: null
+  previews: 3
   performances: 24
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Howard; Mitchell; Stanley"
+      performer: "Jonathan Bolt"
+      person_id: "59099"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Cooper"
+      performer: "Arthur Marlowe"
+      person_id: "7171"
+      covers: null
+      start: null
+      end: null
+    - character: "Amy; Bea"
+      performer: "Gillian Spencer"
+      person_id: "40566"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George Seaton"
+      person_id: "39385"
+    - department: "direction"
+      role: "Director"
       name: "George Seaton"
       person_id: "39385"
     - department: "design"
@@ -117,10 +139,29 @@ people:
       role: "assistant to the designer"
       name: "Klaus Holm"
       person_id: "64071"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Julia Sze"
+      person_id: "61037"
+    - department: "design"
+      role: "Hair Design"
+      name: "Eddie Senz"
+      person_id: "26816"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   crew:
     - role: "stage manager"
       name: "Arthur Marlowe"
@@ -128,6 +169,12 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
   orchestra: []
   replacements: []
 box_office:
@@ -159,12 +206,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -190,7 +234,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1967-02-13 |
-| Previewed from | — |
+| Previewed from | 1967-02-08 |
+| Previews | 3 |
 | Closed | 1967-03-04 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -220,7 +265,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amy; Bea | Gillian Spencer | Understudy/Swing |
+| Howard; Mitchell; Stanley | Jonathan Bolt | Understudy/Swing |
+| Mr. Cooper | Arthur Marlowe | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -230,12 +283,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Seaton |
 | director | George Seaton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Julia Sze |
+| Hair Design | Eddie Senz |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | assistant to the designer | Klaus Holm |
 | costume designer | Julia Sze |
 | hair designer | Eddie Senz |
@@ -245,6 +303,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Company Manager | Helen Richards |
+| General Manager | C Edwin Knill |
+| Press Representative | Ben Washer |
+| Producer | Alfred De Liagre, Jr. |
 | advertising | Fred Golden |
 | company manager | Helen Richards |
 | general manager | C Edwin Knill |
@@ -255,6 +318,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Janney |
+| Stage Manager | Arthur Marlowe |
 | production stage manager | Ben Janney |
 | stage manager | Arthur Marlowe |
 
@@ -266,6 +331,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Norman Krasna |
 | playwright | Norman Krasna |
 | theatre owner / operator | Michael Myerberg |
 
@@ -287,8 +353,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -296,7 +360,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -13,8 +13,8 @@ dates:
   opening: "2011-04-27"
   closing: "2011-09-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 33
+  performances: 148
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -163,7 +163,130 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Chuck Jackson; Gene Chandler; Jocko; Ronald Isley"
+      performer: "Geno Henderson"
+      person_id: "38160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dionne Warwick; Micki; Romantic"
+      performer: "Erica Ash"
+      person_id: "31292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lesley Gore; Mary Jane Greenberg"
+      performer: "Kelli Barrett"
+      person_id: "63054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beverly; Ruby"
+      performer: "Kyra DaCosta"
+      person_id: "64291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millie"
+      performer: "Erica Dorfler"
+      person_id: "31294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Street Singer"
+      performer: "Jahi Kearse"
+      person_id: "51067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernie Greenberg; Milt Gabler"
+      performer: "Barry Pearl"
+      person_id: "8583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris; Romantic"
+      performer: "Crystal Starr"
+      person_id: "pbp-crystalstarr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kingsman; Murray Schwartz; Stanley Greenberg"
+      performer: "Brandon Uranowitz"
+      person_id: "12674"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Florence Greenberg"
+      performer: "Alison Cimmet"
+      person_id: "3586"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobbette; Dionne Warwick; Micki; Millie; Romantics; Shirley"
+      performer: "Berlando Drake"
+      person_id: "9547"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernie Greenberg; Milt Gabler"
+      performer: "Adam Heller"
+      person_id: "786"
+      covers: null
+      start: null
+      end: null
+    - character: "Lesley Gore; Mary Jane Greenberg"
+      performer: "Chelsea Morgan Stock"
+      person_id: "17461"
+      covers: null
+      start: null
+      end: null
+    - character: "Beverly; Bobbette; Dionne Warwick; Doris; Micki; Millie; Romantics; Ruby; School Yard Dancer"
+      performer: "Annette Moore"
+      person_id: "5994"
+      covers: null
+      start: null
+      end: null
+    - character: "Kingsman; Murray Schwartz; Stanley Greenberg"
+      performer: "Zachary Prince"
+      person_id: "112480"
+      covers: null
+      start: null
+      end: null
+    - character: "Chuck Jackson; Gene Chandler; Jocko; Luther Dixon; Ronald Isley"
+      performer: "Ken Robinson"
+      person_id: "63224"
+      covers: null
+      start: null
+      end: null
+    - character: "Beverly; Doris; Romantics; Ruby; Shirley"
+      performer: "Erica Dorfler"
+      person_id: "31294"
+      covers: null
+      start: null
+      end: null
+    - character: "Chuck Jackson; Gene Chandler; Jocko; Luther Dixon; Ronald Isley"
+      performer: "Jahi Kearse"
+      person_id: "51067"
+      covers: null
+      start: null
+      end: null
+    - character: "Shirley"
+      performer: "Erica Ash"
+      person_id: "31292"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -183,6 +306,26 @@ people:
       role: "conductor"
       name: "Shelton Becton"
       person_id: "99739"
+    - department: "music"
+      role: "Music Director"
+      name: "Shelton Becton"
+      person_id: "99739"
+    - department: "music"
+      role: "Conductor"
+      name: "Shelton Becton"
+      person_id: "99739"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Joel Scott"
+      person_id: "56612"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Rahn Coleman"
+      person_id: "90966"
     - department: "direction"
       role: "choreographer"
       name: "Birgitte Mutrux"
@@ -203,6 +346,30 @@ people:
       role: "assistant choreographer"
       name: "Tyrone A Jackson"
       person_id: "106364"
+    - department: "direction"
+      role: "Co-Director"
+      name: "Floyd Mutrux"
+      person_id: "34392"
+    - department: "direction"
+      role: "Co-Director"
+      name: "Sheldon Epps"
+      person_id: "99678"
+    - department: "direction"
+      role: "Pasadena Playhouse Artistic Director"
+      name: "Sheldon Epps"
+      person_id: "99678"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Birgitte Mutrux"
+      person_id: "11662"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Tyrone Jackson"
+      person_id: "106370"
+    - department: "direction"
+      role: "Pasadena Playhouse Executive Director"
+      name: "Stephen Eich"
+      person_id: "101253"
     - department: "design"
       role: "assistant costume designer"
       name: "Amanda Bujak"
@@ -259,6 +426,82 @@ people:
       role: "associate sound designer"
       name: "Wallace Flories"
       person_id: "108825"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lizz Wolf"
+      person_id: "68170"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Projection Design"
+      name: "Jason Thompson"
+      person_id: "53202"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Aimee B Dombo"
+      person_id: "1486"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jeremy W Foil"
+      person_id: "54761"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Sophia Lidz"
+      person_id: "98805"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Wallace Flores"
+      person_id: "108824"
+    - department: "design"
+      role: "Associate Make-Up Designer"
+      name: "Oslyn Holder"
+      person_id: "86286"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Melissa Shakun"
+      person_id: "78116"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Bujak"
+      person_id: "4169"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Bob Hanlon"
+      person_id: "pbp-bobhanlon"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Jeff Teeter"
+      person_id: "pbp-jeffteeter"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Resa Deverich"
+      person_id: "pbp-resadeverich"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Linda Rice"
+      person_id: "67813"
   producers:
     - role: "producer"
       name: "American Pop Anthology"
@@ -275,6 +518,27 @@ people:
     - role: "producer (in association with)"
       name: "Universal Music Group"
       person_id: "106437"
+    - role: "Producer"
+      name: "Warner Brothers Theatre Ventures"
+      person_id: "pbp-warnerbrotherstheatreventures"
+    - role: "Producer"
+      name: "American Pop Anthology"
+      person_id: "4301"
+    - role: "Associate Producer"
+      name: "Universal Music Group"
+      person_id: "106437"
+    - role: "Associate Producer"
+      name: "Pasadena Playhouse"
+      person_id: "pbp-pasadenaplayhouse"
+    - role: "Original Producer"
+      name: "Pasadena Playhouse"
+      person_id: "pbp-pasadenaplayhouse"
+    - role: "Producer for American Pop Anthology"
+      name: "Jonathan Sanger"
+      person_id: "59190"
+    - role: "Consulting Producer"
+      name: "Richard Perry"
+      person_id: "93039"
   crew:
     - role: "assistant stage manager"
       name: "Jason Brouillard"
@@ -285,6 +549,15 @@ people:
     - role: "stage manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "Production Stage Manager"
+      name: "Joshua Halperin"
+      person_id: "60355"
+    - role: "Stage Manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+    - role: "Assistant Stage Manager"
+      name: "Jason Brouillard"
+      person_id: "53109"
   orchestra:
     - instrument: "percussion"
       performer: "Charles Descarfino"
@@ -310,7 +583,39 @@ people:
       performer: "Tom Murray"
       person_id: "105529"
       chair: null
-  replacements: []
+    - instrument: "Drums"
+      performer: "Raymond Pounds"
+      person_id: "91783"
+      chair: null
+    - instrument: "Electric Bass"
+      performer: "Francisco Centeno"
+      person_id: "35115"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Michael Aarons"
+      person_id: "78404"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Tom Murray"
+      person_id: "105529"
+      chair: null
+    - instrument: "Trumpet/Flugel"
+      performer: "Ravi Best"
+      person_id: "91454"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "David Perlman"
+      person_id: "pbp-davidperlman"
+      character: "Kingsman; Murray Schwartz; Stanley Greenberg"
+    - role: "Replacement Performer"
+      name: "Jessica Fontana"
+      person_id: "pbp-jessicafontana"
+      character: "Lesley Gore; Mary Jane Greenberg"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-03-27"
@@ -474,10 +779,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -515,8 +818,9 @@ Baby It's You! is a jukebox musical written by Floyd Mutrux and Colin Escott, fe
 | --- | --- |
 | Opened | 2011-04-27 |
 | Previewed from | 2011-03-26 |
+| Previews | 33 |
 | Closed | 2011-09-04 |
-| Performances | unknown |
+| Performances | 148 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
@@ -531,16 +835,24 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bass Man | Barry Pearl |
+| Bernie Greenberg; Milt Gabler | Barry Pearl |
 | Beverly | Kyra DaCosta |
+| Beverly; Ruby | Kyra DaCosta |
 | Cascade | Zachary Prince |
+| Chuck Jackson; Gene Chandler; Jocko; Ronald Isley | Geno Henderson |
+| Dionne Warwick; Micki; Romantic | Erica Ash |
+| Doris; Romantic | Crystal Starr |
 | Drifter | Ken Robinson |
 | Florence Greenberg | Beth Leavel |
 | Florence Greenberg | Alison Cimmet |
 | Jocko | Geno Henderson |
+| Kingsman; Murray Schwartz; Stanley Greenberg | Brandon Uranowitz |
+| Lesley Gore; Mary Jane Greenberg | Kelli Barrett |
 | Luther Dixon | Allan Louis |
 | Mary Jane Greenberg | Chelsea Morgan Stock |
 | Mary Jane Greenberg | Kelli Barrett |
 | Micki | Erica Ash |
+| Millie | Erica Dorfler |
 | Milt Gabler | Adam Heller |
 | Romantic | Crystal Starr Knighton |
 | Schoolyard Dancer | Erica Dorfler |
@@ -549,17 +861,41 @@ No pre-Broadway engagement recorded.
 | Shirley | Christina Sajous |
 | Shirley | Berlando Drake |
 | Stanley Greenberg | Brandon Uranowitz |
+| Street Singer | Jahi Kearse |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernie Greenberg; Milt Gabler | Adam Heller | Understudy/Swing |
+| Beverly; Bobbette; Dionne Warwick; Doris; Micki; Millie; Romantics; Ruby; School Yard Dancer | Annette Moore | Understudy/Swing |
+| Beverly; Doris; Romantics; Ruby; Shirley | Erica Dorfler | Understudy/Swing |
+| Bobbette; Dionne Warwick; Micki; Millie; Romantics; Shirley | Berlando Drake | Understudy/Swing |
+| Chuck Jackson; Gene Chandler; Jocko; Luther Dixon; Ronald Isley | Jahi Kearse | Understudy/Swing |
+| Chuck Jackson; Gene Chandler; Jocko; Luther Dixon; Ronald Isley | Ken Robinson | Understudy/Swing |
+| Florence Greenberg | Alison Cimmet | Understudy/Swing |
+| Kingsman; Murray Schwartz; Stanley Greenberg | Zachary Prince | Understudy/Swing |
+| Lesley Gore; Mary Jane Greenberg | Chelsea Morgan Stock | Understudy/Swing |
+| Shirley | Erica Ash | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Kingsman; Murray Schwartz; Stanley Greenberg | David Perlman | Replacement Performer |
+| Lesley Gore; Mary Jane Greenberg | Jessica Fontana | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Joel Scott |
+| Conductor | Shelton Becton |
+| Music Director | Shelton Becton |
+| Music Supervisor | Rahn Coleman |
+| Orchestrations | Don Sebesky |
 | associate conductor | Joel Scott |
 | conductor | Shelton Becton |
 | musical supervisor | Rahn Coleman |
@@ -569,6 +905,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Tyrone Jackson |
+| Choreographer | Birgitte Mutrux |
+| Co-Director | Floyd Mutrux, Sheldon Epps |
+| Pasadena Playhouse Artistic Director | Sheldon Epps |
+| Pasadena Playhouse Executive Director | Stephen Eich |
 | assistant choreographer | Tyrone A Jackson |
 | choreographer | Birgitte Mutrux |
 | director | Floyd Mutrux |
@@ -579,6 +920,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amanda Bujak |
+| Assistant Hair Designer | Linda Rice |
+| Assistant Projection Designer | Jeff Teeter, Resa Deverich |
+| Assistant Scenic Designer | Melissa Shakun |
+| Assistant Sound Designer | Bob Hanlon, Josh Liebert |
+| Associate Costume Designer | Sarah Sophia Lidz |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Make-Up Designer | Oslyn Holder |
+| Associate Scenic Designer | Aimee B Dombo, Jeremy W Foil |
+| Associate Sound Designer | Wallace Flores |
+| Costume Design | Lizz Wolf |
+| Hair & Wig Design | David H Lawrence |
+| Lighting Design | Howell Binkley |
+| Projection Design | Jason Thompson |
+| Scenic Design | Anna Louizos |
+| Sound Design | Carl Casella |
 | assistant costume designer | Amanda Bujak |
 | assistant hair designer | Linda Rice |
 | assistant make-up designer | Oslyn Holder |
@@ -598,6 +955,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Maia Sutton |
+| Associate Producer | Pasadena Playhouse, Universal Music Group |
+| Casting | Telsey + Company |
+| Company Manager | Matthew Sherr |
+| Consulting Producer | Richard Perry |
+| General Manager | Aaron Lustbader, Alan Wasser, Allan Williams |
+| General Press Representative | The Hartman Group |
+| Marketing | Anne Rippey, Type A Marketing |
+| Original Producer | Pasadena Playhouse |
+| Press Representative | Michael Hartman, Nicole Capatasto, Wayne Wolfe |
+| Producer | American Pop Anthology, Warner Brothers Theatre Ventures |
+| Producer for American Pop Anthology | Jonathan Sanger |
+| Website Design & Internet Marketing | SpotCo |
 | advertising | Inc. Spotco |
 | assistant company manager | Maia Sutton |
 | casting | Telsey + Company |
@@ -613,6 +984,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jason Brouillard |
+| Production Stage Manager | Joshua Halperin |
+| Stage Manager | Matthew Aaron Stern |
 | assistant stage manager | Jason Brouillard |
 | production stage manager | Joshua Halperin |
 | stage manager | Matthew Aaron Stern |
@@ -621,6 +995,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Drums | Raymond Pounds |
+| Electric Bass | Francisco Centeno |
+| Guitar | Michael Aarons |
+| Percussion | Charles Descarfino |
+| Reeds | Tom Murray |
+| Trumpet/Flugel | Ravi Best |
 | drums | Raymond Pounds |
 | electric bass | Francisco Centeno |
 | guitar | Michael Aarons |
@@ -632,6 +1012,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Colin Escott, Floyd Mutrux |
+| Conceiver | Floyd Mutrux |
+| Dance Captain | Erica Dorfler |
+| Music Arrangements | Rahn Coleman |
+| Music Coordinator | John Miller |
+| Music Copying | Emily Grishman |
+| Music Preparation | Emily Grishman Music Preparation |
+| Photographer | Ari Mintz |
+| Production/Technical Supervisor | Brian Lynch, Theatretech, Inc. |
+| Rehearsal Pianist | Seth Farber |
+| Synth 1 | Shelton Becton |
+| Synth 2 | Joel Scott |
+| Synthesizer Programmer | Karl Mansfield |
 | automated lighting programmer | David Arch |
 | conceiver | Floyd Mutrux |
 | dance captain | Erica Dorfler |
@@ -679,11 +1072,8 @@ Florence Greenberg is an average New Jersey housewife. A talent show is held at 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

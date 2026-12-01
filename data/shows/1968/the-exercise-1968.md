@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-04-15"
   opening: "1968-04-24"
   closing: "1968-04-27"
 counts:
-  previews: null
+  previews: 10
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "The Actress"
+      performer: "Peggy Feury"
+      person_id: "88550"
+      covers: null
+      start: null
+      end: null
+    - character: "The Actor"
+      performer: "Tony Lo Bianco"
+      person_id: "105918"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,6 +78,10 @@ people:
       role: "director"
       name: "Alfred Ryder"
       person_id: "3046"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred Ryder"
+      person_id: "90486"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -78,12 +94,39 @@ people:
       role: "costume designer"
       name: "Pauline Trigère"
       person_id: "88315"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pauline Trigère"
+      person_id: "88315"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Leslie J Stark"
       person_id: "66706"
+    - role: "Producer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - role: "Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+    - role: "Producer"
+      name: "Jay J. Cohen"
+      person_id: "pbp-jayjcohen"
+    - role: "Producer"
+      name: "Leslie J Stark"
+      person_id: "66706"
   crew:
     - role: "production stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -117,11 +160,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -155,7 +195,8 @@ The Exercise is a 1968 American two-hander play about an acting exercise.
 | Field | Value |
 | --- | --- |
 | Opened | 1968-04-24 |
-| Previewed from | — |
+| Previewed from | 1968-04-15 |
+| Previews | 10 |
 | Closed | 1968-04-27 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -180,7 +221,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Actor | Tony Lo Bianco | Understudy/Swing |
+| The Actress | Peggy Feury | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -190,12 +238,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred Ryder |
 | director | Alfred Ryder |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pauline Trigère |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Pauline Trigère |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -204,12 +256,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jay J. Cohen, Leslie J Stark, Lyn Austin, Oliver Smith |
 | producer | Leslie J Stark |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Wayne Carson |
 | production stage manager | Wayne Carson |
 
 ## Orchestra
@@ -220,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lewis John Carlino |
 | playwright | Lewis John Carlino |
 
 ## Box Office
@@ -240,15 +295,13 @@ There were two roles in the play: The Actress, played by Anne Jackson, and The A
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-11-02"
   opening: "1972-11-11"
   closing: "1973-02-11"
 counts:
-  previews: null
+  previews: 10
   performances: 136
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1972-11-11"
       end: "1973-02-11"
@@ -247,7 +247,113 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Messenger; Sexton"
+      performer: "Charles Bartlett"
+      person_id: "15956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Watch; Townsperson"
+      performer: "Richard Casper"
+      person_id: "92585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Watch; Townsperson"
+      performer: "James McGill"
+      person_id: "51894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Townsperson"
+      performer: "William Robertson"
+      person_id: "111400"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Don Pedro; Leonato"
+      performer: "Maury Cooper"
+      person_id: "77272"
+      covers: null
+      start: null
+      end: null
+    - character: "Beatrice"
+      performer: "Jeanne Hepple"
+      person_id: "53984"
+      covers: null
+      start: null
+      end: null
+    - character: "Signior Benedick of Padua"
+      performer: "Will Mackenzie"
+      person_id: "110003"
+      covers: null
+      start: null
+      end: null
+    - character: "Dogberry; Friar Francis"
+      performer: "Albert Quinton"
+      person_id: "2201"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Claudio of Florence"
+      performer: "Richard Casper"
+      person_id: "92585"
+      covers: null
+      start: null
+      end: null
+    - character: "Hero"
+      performer: "Lindsay Crouse"
+      person_id: "67849"
+      covers: null
+      start: null
+      end: null
+    - character: "Borachio; Don John"
+      performer: "Jack Gianino"
+      person_id: "50267"
+      covers: null
+      start: null
+      end: null
+    - character: "Verges"
+      performer: "George Gugleotti"
+      person_id: "38824"
+      covers: null
+      start: null
+      end: null
+    - character: "Ursula"
+      performer: "Joan Jaffe"
+      person_id: "55937"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonio"
+      performer: "William Robertson"
+      person_id: "111400"
+      covers: null
+      start: null
+      end: null
+    - character: "Margaret"
+      performer: "Barbara Rubenstein"
+      person_id: "8371"
+      covers: null
+      start: null
+      end: null
+    - character: "Messenger; Sexton"
+      performer: "Richard Schneider"
+      person_id: "93126"
+      covers: null
+      start: null
+      end: null
+    - character: "First Watch; Second Watch"
+      performer: "Leland Schwantes"
+      person_id: "65894"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -263,6 +369,14 @@ people:
       role: "conductor"
       name: "Peter Phillips"
       person_id: "89381"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Peter Link"
+      person_id: "89299"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "John Morris"
+      person_id: "58197"
     - department: "direction"
       role: "director"
       name: "A J Antoon"
@@ -273,6 +387,18 @@ people:
       person_id: "24365"
     - department: "direction"
       role: "technical director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "direction"
+      role: "Director"
+      name: "AJ Antoon"
+      person_id: "409"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Technical Director"
       name: "Mervyn Haines Jr."
       person_id: "78318"
     - department: "design"
@@ -291,6 +417,26 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Erskine"
+      person_id: "pbp-petererskine"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -304,6 +450,12 @@ people:
     - role: "assistant to the associate producer"
       name: "Mary Goldberg"
       person_id: "75810"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "production manager"
       name: "Andrew Mihok"
@@ -317,6 +469,21 @@ people:
     - role: "stage manager"
       name: "Tom Gardner"
       person_id: "105398"
+    - role: "Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "David Eidenberg"
+      person_id: "21696"
+    - role: "Stage Manager"
+      name: "Tom Gardner"
+      person_id: "105398"
+    - role: "Assistant Stage Manager"
+      name: "Dan Sedgwick"
+      person_id: "20744"
+    - role: "Assistant Stage Manager"
+      name: "John Beven"
+      person_id: "56904"
   orchestra:
     - instrument: "clarinet"
       performer: "Aaron Sachs"
@@ -334,7 +501,39 @@ people:
       performer: "Lenny Pogen"
       person_id: "65980"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Peter Phillips"
+      person_id: "89381"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Lenny Pogen"
+      person_id: "65980"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Aaron Sachs"
+      person_id: "500"
+      chair: null
+    - instrument: "Drums"
+      performer: "Jimmie Young"
+      person_id: "55632"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Charles Lewis"
+      person_id: "16645"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Sam Pilafian"
+      person_id: "pbp-sampilafian"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Paul Sparer"
+      person_id: "88007"
+      character: "Leonato"
+    - role: "Replacement Performer"
+      name: "Leland Schwantes"
+      person_id: "65894"
+      character: "Second Watch"
 box_office:
   source: null
   first_week: null
@@ -425,7 +624,7 @@ awards:
     result: "nominated"
     recipient: "A.J. Antoon"
     recipient_type: "person"
-    person_id: "229"
+    person_id: null
     productions:
       - "Much Ado About Nothing"
     production_ids:
@@ -469,11 +668,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -498,7 +694,7 @@ sources:
 
 # Much Ado About Nothing
 
-*Revival play · opened 11 November 1972 at the Winter Garden Theatre (Broadway), New York*
+*Revival play · opened 11 November 1972 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -511,12 +707,13 @@ Through "noting" (sounding like "nothing" and meaning gossip, rumour, overhearin
 | Field | Value |
 | --- | --- |
 | Opened | 1972-11-11 |
-| Previewed from | — |
+| Previewed from | 1972-11-02 |
+| Previews | 10 |
 | Closed | 1973-02-11 |
 | Performances | 136 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -544,10 +741,14 @@ No pre-Broadway engagement recorded.
 | Leonato | Mark Hammer |
 | Margaret | Jeanne Hepple |
 | Messenger | Charles Bartlett |
+| Messenger; Sexton | Charles Bartlett |
 | Other Watch | James McGill |
 | Other Watch | Richard Casper |
+| Other Watch; Townsperson | James McGill |
+| Other Watch; Townsperson | Richard Casper |
 | Second Watch | David Lenthall |
 | Servant | William Robertson |
+| Servant; Townsperson | William Robertson |
 | Signior Benedick of Padua | Sam Waterston |
 | Townsperson | Cathy Greene |
 | Townsperson | Joan Jaffe |
@@ -563,12 +764,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antonio | William Robertson | Understudy/Swing |
+| Beatrice | Jeanne Hepple | Understudy/Swing |
+| Borachio; Don John | Jack Gianino | Understudy/Swing |
+| Count Claudio of Florence | Richard Casper | Understudy/Swing |
+| Dogberry; Friar Francis | Albert Quinton | Understudy/Swing |
+| Don Pedro; Leonato | Maury Cooper | Understudy/Swing |
+| First Watch; Second Watch | Leland Schwantes | Understudy/Swing |
+| Hero | Lindsay Crouse | Understudy/Swing |
+| Margaret | Barbara Rubenstein | Understudy/Swing |
+| Messenger; Sexton | Richard Schneider | Understudy/Swing |
+| Signior Benedick of Padua | Will Mackenzie | Understudy/Swing |
+| Ursula | Joan Jaffe | Understudy/Swing |
+| Verges | George Gugleotti | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Leonato | Paul Sparer | Replacement Performer |
+| Second Watch | Leland Schwantes | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Peter Link |
+| Musical Supervisor | John Morris |
 | composer (incidental music) | Peter Link |
 | conductor | Peter Phillips |
 | musical supervisor | John Morris |
@@ -577,6 +801,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Donald Saddler |
+| Director | AJ Antoon |
+| Technical Director | Mervyn Haines Jr. |
 | choreographer | Donald Saddler |
 | director | A J Antoon |
 | technical director | Mervyn Haines Jr. |
@@ -585,6 +812,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Ming Cho Lee |
+| Sound Design | Abe Jacob, Peter Erskine |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | scenic designer | Ming Cho Lee |
@@ -594,6 +825,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson |
+| Associate Producer | Bernard Gersten |
+| Casting | Vincent Gugleotti Jr. |
+| Company Manager | Robert Kamlot |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk |
+| General Press Representative | Merle Debuskey |
+| Press Assistant | Norman L Berman |
+| Press Representative | Bob Ullman, Robert Larkin |
+| Producer | New York Shakespeare Festival |
 | advertising | Don Josephson |
 | assistant to the associate producer | Mary Goldberg |
 | assistant to the producer | Gail Merrifield |
@@ -610,6 +850,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dan Sedgwick, John Beven |
+| Production Manager | Andrew Mihok |
+| Production Stage Manager | David Eidenberg |
+| Stage Manager | Tom Gardner |
 | assistant stage manager | Dan Sedgwick |
 | production manager | Andrew Mihok |
 | production stage manager | David Eidenberg |
@@ -619,6 +863,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Banjo | Lenny Pogen |
+| Clarinet | Aaron Sachs |
+| Drums | Jimmie Young |
+| Piano | Peter Phillips |
+| Trumpet | Charles Lewis |
+| Tuba | Sam Pilafian |
 | banjo | Lenny Pogen |
 | clarinet | Aaron Sachs |
 | drums | Jimmie Young |
@@ -628,6 +878,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Conducted | Peter Phillips |
+| Photographer | George E Joseph |
+| Production Assistant | Mary Colquhoun |
+| Production Associate | Meir Zvi Ribalow |
+| Production Staff | The Blaine Thompson Agency |
+| Writer | William Shakespeare |
 | assistant to miss aldredge | Mary Colquhoun |
 | assistant to mr. aronstein | Lawrence Metzler |
 | assistant to mr. saddler | Helen Gallagher |
@@ -665,14 +921,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

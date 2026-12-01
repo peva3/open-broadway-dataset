@@ -358,6 +358,7 @@ The Taming of the Shrew has been adapted numerous times for stage, screen, opera
 | --- | --- |
 | Opened | 1940-02-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-02-10 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -412,6 +413,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

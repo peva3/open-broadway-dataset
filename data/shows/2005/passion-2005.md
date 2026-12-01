@@ -7,22 +7,22 @@ aliases: []
 show_type: "musical"
 production_type: "other"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "2005-03-01"
-  closing: null
+  closing: "2004-10-20"
 counts:
   previews: null
-  performances: 0
+  performances: 1
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Ambassador Theatre"
       city: "New York"
       start: "2005-03-01"
-      end: null
+      end: "2004-10-20"
       note: null
   pre_broadway:
     flagged: false
@@ -37,6 +37,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Giorgio"
+      performer: "Michael Cerveris"
+      person_id: "78530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Marin Mazzie"
+      person_id: "73897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fosca"
+      performer: "Donna Murphy"
+      person_id: "24471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fosca's Mother"
+      performer: "Colleen Fitzpatrick"
+      person_id: "19355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Augenti"
+      performer: "Alexander Gemignani"
+      person_id: "2622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Ricci"
+      performer: "Malcolm Gets"
+      person_id: "71761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Lombardi"
+      performer: "Timothy Gulan"
+      person_id: "105060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Rizzolli"
+      performer: "John Jellison"
+      person_id: "57838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress"
+      performer: "Juliet Lambert"
+      person_id: "61277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Tambourri"
+      performer: "John McMartin"
+      person_id: "58130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Barri"
+      performer: "William Parry"
+      person_id: "111294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ludovic"
+      performer: "Matthew Poretta"
+      person_id: "76757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fosca's Father"
+      performer: "John Leslie Wolfe"
+      person_id: "57980"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -45,7 +136,30 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
-  producers: []
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Friends In Deed Managing Director"
+      name: "Robert MacNamara"
+      person_id: "pbp-robertmacnamara"
+    - department: "design"
+      role: "Friends In Deed Chairman"
+      name: "Mike Nichols"
+      person_id: "79625"
+  producers:
+    - role: "Producer"
+      name: "Friends in Deed"
+      person_id: "pbp-friendsindeed"
   crew: []
   orchestra: []
   replacements: []
@@ -81,7 +195,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -107,7 +220,7 @@ sources:
 
 # Passion
 
-*Other musical · opened 01 March 2005 at the Vivian Beaumont Theatre, New York*
+*Other musical · opened 01 March 2005 at the Ambassador Theatre, New York*
 
 ## Summary
 
@@ -120,12 +233,13 @@ Set in Risorgimento-era Italy, the plot concerns a young soldier and the changes
 | --- | --- |
 | Opened | 2005-03-01 |
 | Previewed from | — |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 2004-10-20 |
+| Performances | 1 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Ambassador Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -135,7 +249,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Clara | Marin Mazzie |
 | Clara | Audra McDonald |
+| Colonel Ricci | Malcolm Gets |
+| Doctor Tambourri | John McMartin |
+| Fosca | Donna Murphy |
+| Fosca's Father | John Leslie Wolfe |
+| Fosca's Mother | Colleen Fitzpatrick |
+| Giorgio | Michael Cerveris |
+| Lieutenant Barri | William Parry |
+| Ludovic | Matthew Poretta |
+| Major Rizzolli | John Jellison |
+| Mistress | Juliet Lambert |
+| Private Augenti | Alexander Gemignani |
+| Sergeant Lombardi | Timothy Gulan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -143,23 +270,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Paul Gemignani |
+| Musical Director | Paul Gemignani |
 | composer | Stephen Sondheim |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | James Lapine |
+| Friends In Deed Managing Director | Robert MacNamara |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Friends In Deed Chairman | Mike Nichols |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Friends in Deed |
 
 ## Stage Crew
 
@@ -173,6 +313,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Italian film by | Ettore Scola |
+| Book | James Lapine |
+| Friends In Deed President | Cynthia O'Neal |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
 | bookwriter | James Lapine |
 | source material (based on film) | Ettore Scola |
 | source material (based on novel) | I U Tarchetti |
@@ -195,7 +340,6 @@ The musical is usually presented in one act. An intermission was added only for 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

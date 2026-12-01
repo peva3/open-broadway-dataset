@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-11-01"
-  closing: null
+  closing: "1938-03-12"
 counts:
   previews: null
   performances: 153
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1937-11-01"
-      end: null
+      end: "1938-03-12"
       note: null
   pre_broadway:
     flagged: false
@@ -119,8 +119,16 @@ people:
       role: "conductor"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "music"
+      role: "Conductor"
+      name: "Samuel L. M. Barlow"
+      person_id: "pbp-samuellmbarlow"
     - department: "direction"
       role: "director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "direction"
+      role: "Director"
       name: "Bretaigne Windust"
       person_id: "12773"
     - department: "design"
@@ -131,10 +139,21 @@ people:
       role: "scenic designer"
       name: "Lee Simonson"
       person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Design"
+      name: "Valentina"
+      person_id: "pbp-valentina"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "assistant stage manager"
       name: "David Selva"
@@ -142,6 +161,15 @@ people:
     - role: "stage manager"
       name: "George Greenberg"
       person_id: "38809"
+    - role: "Stage Manager"
+      name: "George Greenberg"
+      person_id: "38809"
+    - role: "Assistant Stage Manager"
+      name: "Jacqueline Paige"
+      person_id: "50978"
+    - role: "Assistant Stage Manager"
+      name: "David Selva"
+      person_id: "22263"
   orchestra: []
   replacements: []
 box_office:
@@ -176,7 +204,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -202,7 +229,7 @@ sources:
 
 # Amphitryon 38
 
-*Original play · opened 01 November 1937 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 01 November 1937 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -214,12 +241,13 @@ Amphitryon 38  is a play written in 1929 by the French dramatist Jean Giraudoux,
 | --- | --- |
 | Opened | 1937-11-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-03-12 |
 | Performances | 153 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -247,10 +275,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Samuel L. M. Barlow |
 | composer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | conductor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -258,12 +291,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bretaigne Windust |
 | director | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Valentina |
+| Scenic Design | Lee Simonson |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Lee Simonson |
 
@@ -271,6 +307,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lawrence Farrell |
+| Producer | The Theatre Guild |
 | company manager | Lawrence Farrell |
 | producer | Guild |
 
@@ -278,6 +316,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Selva, Jacqueline Paige |
+| Stage Manager | George Greenberg |
 | assistant stage manager | David Selva |
 | stage manager | George Greenberg |
 
@@ -289,6 +329,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | SN Behrman |
+| Music | Samuel L. M. Barlow |
+| Writer | Jean Giraudoux |
 | playwright | Jean Giraudoux |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -310,7 +353,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

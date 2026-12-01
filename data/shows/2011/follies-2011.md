@@ -14,8 +14,8 @@ dates:
   opening: "2011-09-12"
   closing: "2012-01-22"
 counts:
-  previews: null
-  performances: 0
+  previews: 38
+  performances: 152
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -325,7 +325,189 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Colleen Fitzpatrick"
+      person_id: "19355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Florence Lacey"
+      person_id: "34118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "DeeDee West"
+      performer: "Colleen Fitzpatrick"
+      person_id: "19355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Heidi"
+      performer: "Leah Horowitz"
+      person_id: "65497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessica Sheridan"
+      person_id: "55204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Carroll"
+      person_id: "57089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Young DeeDee"
+      performer: "Leslie Donna Flesner"
+      person_id: "66677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy's Blues \"Sally\"; Ensemble; Young Hattie"
+      performer: "Jenifer Foote"
+      person_id: "54407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Young Emily"
+      performer: "Danielle Jordan"
+      person_id: "21125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Young Stella"
+      performer: "Erin N Moore"
+      person_id: "31385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Young Carlotta"
+      performer: "Pamela Otterson"
+      person_id: "86665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kevin"
+      performer: "Clifton Samuels"
+      person_id: "19134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy's Blues \"Margie\"; Ensemble; Young Sandra"
+      performer: "Kiira Schmidt"
+      person_id: "63764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Young Solange"
+      performer: "Ashley Yeater"
+      person_id: "7496"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Mathew de Guzman"
+      person_id: "76521"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Buddy's Blues \"Sally\" and \"Margie\"; DeeDee West"
+      performer: "Sara Edwards"
+      person_id: "98621"
+      covers: null
+      start: null
+      end: null
+    - character: "Roscoe; Young Buddy"
+      performer: "Brandon Bieber"
+      person_id: "12645"
+      covers: null
+      start: null
+      end: null
+    - character: "Buddy Plummer"
+      performer: "Don Correia"
+      person_id: "23927"
+      covers: null
+      start: null
+      end: null
+    - character: "Phyllis Rogers Stone; Solange LaFitte"
+      performer: "Colleen Fitzpatrick"
+      person_id: "19355"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Heidi"
+      performer: "Leslie Donna Flesner"
+      person_id: "66677"
+      covers: null
+      start: null
+      end: null
+    - character: "DeeDee West; Sandra Crane; Solange LaFitte"
+      performer: "Jenifer Foote"
+      person_id: "54407"
+      covers: null
+      start: null
+      end: null
+    - character: "Emily Whitman; Young Sally"
+      performer: "Danielle Jordan"
+      person_id: "21125"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin Stone; Buddy Plummer; Dimitri Weismann; Max Deems; Theodore Whitman"
+      performer: "Joseph Kolinski"
+      person_id: "59737"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlotta Campion; Sally Durant Plummer"
+      performer: "Florence Lacey"
+      person_id: "34118"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Phyllis"
+      performer: "Kiira Schmidt"
+      person_id: "63764"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Ben"
+      performer: "Brian Shepard"
+      person_id: "12951"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlotta Campion; Hattie Walker; Heidi Schiller; Sandra Crane; Stella Deems"
+      performer: "Jessica Sheridan"
+      person_id: "55204"
+      covers: null
+      start: null
+      end: null
+    - character: "Kevin"
+      performer: "Amos Wolff"
+      person_id: "4321"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -341,6 +523,30 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Music Director"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Conductor"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Marvin Laird"
+      person_id: "75475"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Vincent Fanuele"
+      person_id: "107419"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "John Berkman"
+      person_id: "56897"
     - department: "direction"
       role: "director"
       name: "Eric Schaeffer"
@@ -349,6 +555,22 @@ people:
       role: "choreographer"
       name: "Warren Carlyle"
       person_id: "109480"
+    - department: "direction"
+      role: "Director"
+      name: "Eric Schaeffer"
+      person_id: "31244"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Ruttura"
+      person_id: "22229"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Sara Edwards"
+      person_id: "98621"
     - department: "design"
       role: "assistant scenic designer"
       name: "Brett J Banakis"
@@ -369,13 +591,245 @@ people:
       role: "lighting designer"
       name: "Natasha Katz"
       person_id: "83878"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jana Hoglund"
+      person_id: "52443"
+    - department: "design"
+      role: "Associate Hair/Wig Designer"
+      name: "Richard Orton"
+      person_id: "93027"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Irma Brainard"
+      person_id: "pbp-irmabrainard"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Chairman of the Kennedy Center"
+      name: "David M. Rubenstein"
+      person_id: "pbp-davidmrubenstein"
   producers:
     - role: "producer"
       name: "Inc. Nederlander Presentations"
       person_id: "84079"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Executive Producer"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "Adrienne Arsht"
+      person_id: "pbp-adriennearsht"
+  crew:
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "First Assistant Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "Second Assistant Stage Manager"
+      name: "Jamie Greathouse"
+      person_id: "52342"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Marvin Laird"
+      person_id: "75475"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Vincent Fanuele"
+      person_id: "107419"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Rick Dolan"
+      person_id: "93315"
+      chair: null
+    - instrument: "Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
+    - instrument: "Cello"
+      performer: "Laura Bontrager"
+      person_id: "64859"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Hewitt Roth"
+      person_id: "98734"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rich Rosenzweig"
+      person_id: "92445"
+      chair: null
+    - instrument: "French Horn"
+      performer: "William De Vos"
+      person_id: "110484"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Harp"
+      performer: "Barbara Biggers"
+      person_id: "8141"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dan Levine"
+      person_id: "20684"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jeremy Miloszewicz"
+      person_id: "pbp-jeremymiloszewicz"
+      chair: null
+    - instrument: "Viola"
+      performer: "Kenneth Burward Hoy"
+      person_id: "63303"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Creswell"
+      person_id: "21644"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ashley Horne"
+      person_id: "pbp-ashleyhorne"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      chair: null
+    - instrument: "Violin"
+      performer: "Una Tone"
+      person_id: "pbp-unatone"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kiku Enomoto"
+      person_id: "pbp-kikuenomoto"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Todd Groves"
+      person_id: "105229"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dave Noland"
+      person_id: "21433"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Chad Smith"
+      person_id: "15778"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Kory Grossman"
+      person_id: "64106"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Timothy Sessions"
+      person_id: "105100"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jeff Wilfore"
+      person_id: "pbp-jeffwilfore"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Brian Shepard"
+      person_id: "12951"
+      character: "Young Buddy"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-08-07"
@@ -649,12 +1103,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -694,8 +1144,9 @@ The original Broadway production, directed by Harold Prince and Michael Bennett,
 | --- | --- |
 | Opened | 2011-09-12 |
 | Previewed from | 2011-08-07 |
+| Previews | 38 |
 | Closed | 2012-01-22 |
-| Performances | unknown |
+| Performances | 152 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Marquis Theatre, New York |
@@ -711,8 +1162,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Benjamin Stone | Ron Raines |
 | Buddy Plummer | Danny Burstein |
+| Buddy's Blues "Margie"; Ensemble; Young Sandra | Kiira Schmidt |
+| Buddy's Blues "Sally"; Ensemble; Young Hattie | Jenifer Foote |
 | Carlotta Campion | Elaine Paige |
 | Dee Dee West | Colleen Fitzpatrick |
+| DeeDee West | Colleen Fitzpatrick |
 | Dimitri Weismann | David Sabin |
 | Emily Whitman | Susan Watson |
 | Ensemble | Suzanne Hylenski |
@@ -725,6 +1179,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Amanda Kloots Larsen |
 | Ensemble | Amos Wolff |
 | Ensemble | Jenifer Foote |
+| Ensemble | John Carroll |
 | Ensemble | "iii" John Carroll |
 | Ensemble | Joseph Kolinski |
 | Ensemble | Kiira Schmidt |
@@ -735,6 +1190,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mathew de Guzman |
 | Ensemble | Pamela Otterson |
 | Ensemble | Sara Edwards |
+| Ensemble; Kevin | Clifton Samuels |
+| Ensemble; Young Carlotta | Pamela Otterson |
+| Ensemble; Young DeeDee | Leslie Donna Flesner |
+| Ensemble; Young Emily | Danielle Jordan |
+| Ensemble; Young Solange | Ashley Yeater |
+| Ensemble; Young Stella | Erin N Moore |
 | Hattie Walker | Jayne Houdyshell |
 | Heidi Schiller | Rosalind Elias |
 | Max Deems | Frederick Strother |
@@ -747,8 +1208,12 @@ No pre-Broadway engagement recorded.
 | Stella Deems | Terri White |
 | Stella Deems | Edrie Means |
 | Theodore Whitman | Don Correia |
+| Unnamed role | Colleen Fitzpatrick |
+| Unnamed role | Florence Lacey |
+| Unnamed role | Jessica Sheridan |
 | Young Ben | Nick Verina |
 | Young Buddy | Christian Delcroix |
+| Young Heidi | Leah Horowitz |
 | Young Phyllis | Kirsten Scott |
 | Young Sally | Lora Lee Gayer |
 
@@ -756,12 +1221,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Benjamin Stone; Buddy Plummer; Dimitri Weismann; Max Deems; Theodore Whitman | Joseph Kolinski | Understudy/Swing |
+| Buddy Plummer | Don Correia | Understudy/Swing |
+| Carlotta Campion; Hattie Walker; Heidi Schiller; Sandra Crane; Stella Deems | Jessica Sheridan | Understudy/Swing |
+| Carlotta Campion; Sally Durant Plummer | Florence Lacey | Understudy/Swing |
+| DeeDee West; Sandra Crane; Solange LaFitte | Jenifer Foote | Understudy/Swing |
+| Emily Whitman; Young Sally | Danielle Jordan | Understudy/Swing |
+| Kevin | Amos Wolff | Understudy/Swing |
+| Phyllis Rogers Stone; Solange LaFitte | Colleen Fitzpatrick | Understudy/Swing |
+| Roscoe; Young Buddy | Brandon Bieber | Understudy/Swing |
+| Swing | Mathew de Guzman | Understudy/Swing |
+| Swing; Buddy's Blues "Sally" and "Margie"; DeeDee West | Sara Edwards | Understudy/Swing |
+| Young Ben | Brian Shepard | Understudy/Swing |
+| Young Heidi | Leslie Donna Flesner | Understudy/Swing |
+| Young Phyllis | Kiira Schmidt | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Young Buddy | Brian Shepard | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Vincent Fanuele |
+| Associate Conductor | Marvin Laird |
+| Conductor | James Moore |
+| Dance Music Arrangements | John Berkman |
+| Music Director | James Moore |
+| Orchestrations | Jonathan Tunick |
 | composer | Stephen Sondheim |
 | musical director | "i" James Moore |
 | orchestrator | Jonathan Tunick |
@@ -770,6 +1262,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Sara Edwards |
+| Associate Director | David Ruttura |
+| Choreographer | Warren Carlyle |
+| Director | Eric Schaeffer |
 | choreographer | Warren Carlyle |
 | director | Eric Schaeffer |
 
@@ -777,6 +1273,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Irma Brainard, Sky Switser |
+| Assistant Lighting Designer | Joel Shier |
+| Assistant Scenic Designer | Brett J Banakis |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Hair/Wig Designer | Richard Orton |
+| Associate Lighting Designer | Yael Lubetzky |
+| Associate Scenic Designer | Erica Hemminger, Shoko Kambara |
+| Associate Sound Designer | Jana Hoglund |
+| Chairman of the Kennedy Center | David M. Rubenstein |
+| Costume Design | Gregg Barnes |
+| Hair & Wig Design | David Brian Brown |
+| Lighting Design | Natasha Katz |
+| Make-Up Design | Joe Dulude II |
+| Scenic Design | Derek McLane |
+| Sound Design | Kai Harada |
 | assistant scenic designer | Brett J Banakis |
 | costume designer | Gregg Barnes |
 | lighting designer | Natasha Katz |
@@ -787,21 +1298,65 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Michael Altbaum |
+| Casting | Laura Stanczyk |
+| Company Manager | Kimberly Kelley |
+| Executive Producer | Allan Williams |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Type A Marketing |
+| Press Representative | Adrian Bryan Brown, Heath Schwartz, Michael Strassheim |
+| Producer | Adrienne Arsht, Nederlander Presentations Inc, The John F. Kennedy Center for the Performing Arts |
 | press representative | Boneau  Bryan Brown |
 | producer | Inc. Nederlander Presentations |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| First Assistant Stage Manager | Laurie Goldfeder |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Arthur Gaffin |
+| Second Assistant Stage Manager | Jamie Greathouse |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Raymond Kilday |
+| Cello | Laura Bontrager, Sarah Hewitt Roth |
+| Concertmaster | Rick Dolan |
+| Drums | Rich Rosenzweig |
+| French Horn | William De Vos |
+| Guitar | Greg Utzig |
+| Harp | Barbara Biggers |
+| Keyboard | Marvin Laird |
+| Keyboard Programmer | Randy Cohen |
+| Percussion | Charles Descarfino, Kory Grossman |
+| Trombone | Dan Levine, Keith O'Quinn, Timothy Sessions, Vincent Fanuele |
+| Trumpet | Jeff Wilfore, Jeremy Miloszewicz, Matthew Peterson, Trevor Neumann |
+| Viola | David Creswell, Kenneth Burward Hoy |
+| Violin | Ashley Horne, Elizabeth Lim Dutton, Karl Kawahara, Kiku Enomoto, Robert Shaw, Una Tone |
+| Woodwinds | Chad Smith, Dave Noland, John Winder, Les Scott, Rick Heckman, Todd Groves |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Amos Wolff |
+| Book | James Goldman |
+| Dance Captain | Sara Edwards |
+| Elaine Paige is appearing with the permission of | Actors' Equity Association |
+| General Management | Alan Wasser, Allan Williams, Mark Shacket |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Coordinator | John Miller |
+| Photographer | Joan Marcus |
+| President of the Kennedy Center | Michael M. Kaiser |
+| Rehearsal Drummer | Rich Rosenzweig |
+| Rehearsal Pianist | Mat Eisenstein |
+| Sponsor | HRH Foundation |
+| Vice President of the Kennedy Center | Max A. Woodward |
 | bookwriter | James Goldman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -854,13 +1409,8 @@ Phyllis interrupts this tender moment and has a biting encounter with Sally. Bef
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

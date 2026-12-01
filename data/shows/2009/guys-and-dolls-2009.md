@@ -13,8 +13,8 @@ dates:
   opening: "2009-03-01"
   closing: "2009-06-14"
 counts:
-  previews: null
-  performances: 0
+  previews: 28
+  performances: 121
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -254,7 +254,193 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Liver Lips Louie"
+      performer: "Nick Adams"
+      person_id: "84634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agatha; Ensemble"
+      performer: "Andrea Chamberlain"
+      person_id: "4568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Damon; Ensemble"
+      performer: "Raymond del Barrio"
+      person_id: "91827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen; Ensemble; Hot Box Girl"
+      performer: "Kearran Giovanni"
+      person_id: "62930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Society Max"
+      performer: "James Harkness"
+      person_id: "51620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hot Box Girl; Mimi"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Greek"
+      performer: "Joseph Medeiros"
+      person_id: "59844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rusty Charlie"
+      performer: "Spencer Moses"
+      person_id: "100686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hot Box Girl"
+      performer: "Rhea Patterson"
+      person_id: "92360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angie the Ox; Ensemble"
+      performer: "Graham Rowat"
+      person_id: "41786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hot Box Girl; Martha"
+      performer: "Jessica Rush"
+      person_id: "55201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calvin; Ensemble"
+      performer: "William Ryall"
+      person_id: "111426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hot Box Girl"
+      performer: "Jennifer Savelli"
+      person_id: "54601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Scranton Slim"
+      performer: "John Selya"
+      person_id: "58531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Joey Biltmore"
+      performer: "Brian Shepard"
+      person_id: "12951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brandy Bottle Bates; Ensemble"
+      performer: "Ron Todorowski"
+      person_id: "95701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Harry the Horse"
+      performer: "Jim Walton"
+      person_id: "55585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hot Box Girl"
+      performer: "Brooke Wendle"
+      person_id: "13078"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Melissa Fagan"
+      person_id: "78098"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Benny Southstreet"
+      performer: "Benjamin Magnuson"
+      person_id: "9425"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Marcos Santana"
+      person_id: "72215"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky Masterson"
+      performer: "Graham Rowat"
+      person_id: "41786"
+      covers: null
+      start: null
+      end: null
+    - character: "Nathan Detroit"
+      performer: "Adam LeFevre"
+      person_id: "803"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Brannigan; Nicely-Nicely Johnson"
+      performer: "Jim Walton"
+      person_id: "55585"
+      covers: null
+      start: null
+      end: null
+    - character: "Arvide Abernathy; Big Jule"
+      performer: "William Ryall"
+      person_id: "111426"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah Brown"
+      performer: "Jessica Rush"
+      person_id: "55201"
+      covers: null
+      start: null
+      end: null
+    - character: "General Matilda B. Cartwright; Miss Adelaide"
+      performer: "Andrea Chamberlain"
+      person_id: "4568"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Adelaide"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -278,6 +464,30 @@ people:
       role: "musical director"
       name: "Ted Sperling"
       person_id: "103286"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Conductor"
+      name: "Jeffrey Klitz"
+      person_id: "54313"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jeff Marder"
+      person_id: "54201"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Ted Sperling"
+      person_id: "103286"
     - department: "direction"
       role: "director"
       name: "Des McAnuff"
@@ -296,6 +506,26 @@ people:
       person_id: "99711"
     - department: "direction"
       role: "fight director"
+      name: "Steve Rankin"
+      person_id: "101574"
+    - department: "direction"
+      role: "Director"
+      name: "Des McAnuff"
+      person_id: "23162"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sergio Trujillo"
+      person_id: "99320"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jane Lanier"
+      person_id: "52648"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Shelley Butler"
+      person_id: "99711"
+    - department: "direction"
+      role: "Fight Director"
       name: "Steve Rankin"
       person_id: "101574"
     - department: "design"
@@ -358,6 +588,94 @@ people:
       role: "assistant set designer"
       name: "Steven C Kemp"
       person_id: "101634"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Dustin O'Neill"
+      person_id: "25955"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Steven Kemp"
+      person_id: "pbp-stevenkemp"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Caleb Levengood"
+      person_id: "13994"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Angrette McCloskey"
+      person_id: "pbp-angrettemccloskey"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Michael Locher"
+      person_id: "pbp-michaellocher"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Daniel Meeker"
+      person_id: "21006"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Courtney Watson"
+      person_id: "pbp-courtneywatson"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Maria Zamansky"
+      person_id: "73169"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Caitlin Hunt"
+      person_id: "13975"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Christian DeAngelis"
+      person_id: "17814"
   producers:
     - role: "associate producer (infinity stages)"
       name: "Adam Sansiveri"
@@ -371,6 +689,63 @@ people:
     - role: "producer"
       name: "Olympus Theatricals"
       person_id: "86056"
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "Howard Panter"
+      person_id: "47502"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Norman Tulchin"
+      person_id: "85511"
+    - role: "Producer"
+      name: "Steven Tulchin"
+      person_id: "pbp-steventulchin"
+    - role: "Producer"
+      name: "Bill Kenwright"
+      person_id: "11177"
+    - role: "Producer"
+      name: "Northwater Entertainment"
+      person_id: "pbp-northwaterentertainment"
+    - role: "Producer"
+      name: "Darren Bagert"
+      person_id: "pbp-darrenbagert"
+    - role: "Producer"
+      name: "Tom Gregory"
+      person_id: "pbp-tomgregory"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Michael Jenkins"
+      person_id: "pbp-michaeljenkins"
+    - role: "Producer"
+      name: "Dallas Summer Musicals"
+      person_id: "20560"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "Olympus Theatricals"
+      person_id: "86056"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Associate Producer"
+      name: "Peter Godfrey"
+      person_id: "89175"
+    - role: "Associate Producer"
+      name: "Jill Lenhart"
+      person_id: "55390"
+    - role: "Executive Producer"
+      name: "David Lazar"
+      person_id: "21969"
   crew:
     - role: "assistant stage manager"
       name: "Alex Lyu Volckhausen"
@@ -381,6 +756,21 @@ people:
     - role: "stage manager"
       name: "Kelly Martindale"
       person_id: "63094"
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Stage Manager"
+      name: "Kelly A Martindale"
+      person_id: "63068"
+    - role: "Assistant Stage Manager"
+      name: "Alex Lyu Volckhausen"
+      person_id: "2514"
+    - role: "Assistant Stage Manager"
+      name: "Jennifer Slattery"
+      person_id: "pbp-jenniferslattery"
+    - role: "Assistant Stage Manager"
+      name: "Andrew C. Gottlieb"
+      person_id: "pbp-andrewcgottlieb"
   orchestra:
     - instrument: "trumpet"
       performer: "CJ Camerieri"
@@ -430,7 +820,83 @@ people:
       performer: "Steve Bartosik"
       person_id: "101478"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Jeff Marder"
+      person_id: "54201"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Bass"
+      performer: "Mark Vanderpoel"
+      person_id: "74830"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Matthew Ingman"
+      person_id: "76713"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Matthew Ingman"
+      person_id: "76713"
+      chair: null
+    - instrument: "Cello 1"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Cello 2"
+      performer: "Sarah Hewitt Roth"
+      person_id: "98734"
+      chair: null
+    - instrument: "Drums"
+      performer: "Steve Bartosik"
+      person_id: "101478"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Javier Diaz"
+      person_id: "53220"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mike Davis"
+      person_id: "79583"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "CJ Camerieri"
+      person_id: "13950"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ming Yeh"
+      person_id: "80253"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lori Miller"
+      person_id: "68651"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Barrett Martin"
+      person_id: "8494"
+      character: "Ensemble; Society Max"
+    - role: "Replacement Performer"
+      name: "Craig Waletzko"
+      person_id: "20004"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-02-08"
@@ -584,10 +1050,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -628,8 +1092,9 @@ inducted into the Grammy Hall of Fame.
 | --- | --- |
 | Opened | 2009-03-01 |
 | Previewed from | 2009-02-04 |
+| Previews | 28 |
 | Closed | 2009-06-14 |
-| Performances | unknown |
+| Performances | 121 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Nederlander Theatre, New York |
@@ -643,9 +1108,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Agatha; Ensemble | Andrea Chamberlain |
+| Angie the Ox; Ensemble | Graham Rowat |
 | Arvide Abernathy | Jim Ortlieb |
 | Benny Southstreet | Steve Rosen |
 | Big Jule | Glenn Fleshler |
+| Brandy Bottle Bates; Ensemble | Ron Todorowski |
+| Calvin; Ensemble | William Ryall |
+| Carmen; Ensemble; Hot Box Girl | Kearran Giovanni |
+| Damon; Ensemble | Raymond del Barrio |
 | Ensemble | Spencer Moses |
 | Ensemble | William Ryall |
 | Ensemble | Brian Shepard |
@@ -659,6 +1130,18 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nick Adams |
 | Ensemble | Raymond del Barrio |
 | Ensemble | Ron Todorowski |
+| Ensemble; Harry the Horse | Jim Walton |
+| Ensemble; Hot Box Girl | Brooke Wendle |
+| Ensemble; Hot Box Girl | Jennifer Savelli |
+| Ensemble; Hot Box Girl | Rhea Patterson |
+| Ensemble; Hot Box Girl; Martha | Jessica Rush |
+| Ensemble; Hot Box Girl; Mimi | Lorin Latarro |
+| Ensemble; Joey Biltmore | Brian Shepard |
+| Ensemble; Liver Lips Louie | Nick Adams |
+| Ensemble; Rusty Charlie | Spencer Moses |
+| Ensemble; Scranton Slim | John Selya |
+| Ensemble; Society Max | James Harkness |
+| Ensemble; The Greek | Joseph Medeiros |
 | General Matilda B. Cartwright | Mary Testa |
 | Hot Box Girl | Jessica Rush |
 | Hot Box Girl | Kearran Giovanni |
@@ -680,12 +1163,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arvide Abernathy; Big Jule | William Ryall | Understudy/Swing |
+| General Matilda B. Cartwright; Miss Adelaide | Andrea Chamberlain | Understudy/Swing |
+| Lt. Brannigan; Nicely-Nicely Johnson | Jim Walton | Understudy/Swing |
+| Miss Adelaide | Lorin Latarro | Understudy/Swing |
+| Nathan Detroit | Adam LeFevre | Understudy/Swing |
+| Sarah Brown | Jessica Rush | Understudy/Swing |
+| Sky Masterson | Graham Rowat | Understudy/Swing |
+| Swing | Marcos Santana | Understudy/Swing |
+| Swing | Melissa Fagan | Understudy/Swing |
+| Swing; Benny Southstreet | Benjamin Magnuson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Society Max | Barrett Martin | Replacement Performer |
+| Swing | Craig Waletzko | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jeff Marder |
+| Conductor | Jeffrey Klitz |
+| Incidental Music Arrangements | Ted Sperling |
+| Musical Director | Ted Sperling |
+| Orchestrations | Bruce Coughlin |
+| Vocal Arrangements | Ted Sperling |
 | composer | Frank Loesser |
 | conductor | Jeffrey Klitz |
 | dance music arranger | James Lynn Abbott |
@@ -696,6 +1203,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Shelley Butler |
+| Associate Choreographer | Jane Lanier |
+| Choreographer | Sergio Trujillo |
+| Director | Des McAnuff |
+| Fight Director | Steve Rankin |
 | assistant director | Shelley Butler |
 | associate choreographer | Jane Lanier |
 | choreographer | Sergio Trujillo |
@@ -706,6 +1218,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Caitlin Hunt, Courtney Watson, Maria Zamansky, Michael Zecker |
+| Assistant Lighting Designer | Christian DeAngelis |
+| Assistant Set Designer | Angrette McCloskey, Caleb Levengood, Daniel Meeker, Erica Hemminger, Michael Locher, Steven Kemp |
+| Associate Costume Designer | Nancy Palmatier |
+| Associate Hair Designer | Leah J Loukas |
+| Associate Lighting Designer | Mark T Simpson |
+| Associate Scenic Designer | Dustin O'Neill |
+| Associate Sound Designer | Andrew Keister |
+| Costume Design | Paul Tazewell |
+| Hair and Wig Design | Charles G LaPointe |
+| Lighting Design | Howell Binkley |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Robert Brill |
+| Sound Design | Steve Canyon Kennedy |
 | assistant costume designer | Michael Zecker |
 | assistant lighting designer | Christian DeAngelis |
 | assistant scenic designer | Daniel Meeker |
@@ -726,6 +1252,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Sherra Johnston |
+| Assistant to the General Managers | Tegan Meyer |
+| Associate General Manager | Chris Morey |
+| Associate Producer | Jill Lenhart, Peter Godfrey |
+| Casting | The TRC Company |
+| Company Manager | Jim Brandeberry |
+| Executive Producer | David Lazar |
+| General Manager | Carl Pasbjerg, Frank Scardino |
+| Marketing | Anne Rippey, Type A Marketing |
+| Press Representative | Barlow Hartman, John Barlow, Juliana Hannett, Michael Hartman, Michelle Bergmann |
+| Producer | ATG Entertainment, Bill Kenwright, Dallas Summer Musicals, Darren Bagert, David Mirvish, Howard Panter, Independent Presenters Network, Michael Jenkins, Nederlander Presentations Inc, Norman Tulchin, Northwater Entertainment, Olympus Theatricals, Robert G Bartner, Sonia Friedman Productions, Steven Tulchin, Tom Gregory |
 | advertising | Inc. Spotco |
 | assistant company manager | Sherra Johnston |
 | associate general manager | Chris Morey |
@@ -743,6 +1281,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alex Lyu Volckhausen, Andrew C. Gottlieb, Jennifer Slattery |
+| Production Stage Manager | Frank Hartenstein |
+| Stage Manager | Kelly A Martindale |
 | assistant stage manager | Alex Lyu Volckhausen |
 | production stage manager | Frank Hartenstein |
 | stage manager | Kelly Martindale |
@@ -751,6 +1292,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Banjo | Greg Utzig |
+| Bass | Mark Vanderpoel |
+| Bass Trombone | Matthew Ingman |
+| Cello 1 | Mairi Dorman Phaneuf |
+| Cello 2 | Sarah Hewitt Roth |
+| Concertmaster | Cenovia Cummins |
+| Drums | Steve Bartosik |
+| Guitar | Greg Utzig |
+| Keyboard | Jeff Marder |
+| Keyboard Programmer | Randy Cohen |
+| Lead Trumpet | Don Downs |
+| Percussion | Javier Diaz |
+| Trombone | Mike Davis |
+| Trumpet | CJ Camerieri |
+| Tuba | Matthew Ingman |
+| Violin | Lori Miller, Ming Yeh |
 | bass | Mark Vanderpoel |
 | bass trombone/tuba | Matthew Ingman |
 | cello 1 | Mairi Dorman Phaneuf |
@@ -768,6 +1325,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Story and Characters by | Damon Runyon |
+| Book | Abe Burrows, Jo Swerling |
+| Dance Arrangements | Jim Abbott |
+| Dance Captain | Marcos Santana |
+| Dialect Coach | Stephen Gabis |
+| Dramaturg | James Magruder |
+| Fight Captain | Graham Rowat |
+| General Management | Alchemy Production Group LLC |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
+| Music Coordinator | Michael Keller |
+| Music Copying | Emily Grishman Music Preparation |
+| Production Photographer | Carol Rosegg |
+| Reed 1 | Tom Murray |
+| Reed 2 | Ken Dubisz |
+| Reed 3 | Mark Thrasher |
+| Technical Supervisor | Don S Gilmore |
+| Video Design | Dustin O'Neill |
 | bookwriter | Jo Swerling |
 | concert master | Cenovia Cummins |
 | dance captain | Marcos Santana |
@@ -829,11 +1404,8 @@ Back in the Mission, Sarah admits to Arvide and Martha that she does love Sky, b
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

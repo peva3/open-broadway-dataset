@@ -13,8 +13,8 @@ dates:
   opening: "2016-10-13"
   closing: "2016-12-11"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 67
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -44,7 +44,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Alex Priest"
+      performer: "Denis Arndt"
+      person_id: "22930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgie Burns"
+      performer: "Mary Louise Parker"
+      person_id: "76018"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Alex Priest"
+      performer: "Dale Place"
+      person_id: "pbp-daleplace"
+      covers: null
+      start: null
+      end: null
+    - character: "Georgie Burns"
+      performer: "Karen Walsh"
+      person_id: "61852"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -60,6 +86,46 @@ people:
       role: "choreographer"
       name: "Sam Pinkleton"
       person_id: "98172"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Brokaw"
+      person_id: "74594"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sam Pinkleton"
+      person_id: "98172"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Amy Taylor Rosenblum"
+      person_id: "pbp-amytaylorrosenblum"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Chloe Treat"
+      person_id: "pbp-chloetreat"
+    - department: "direction"
+      role: "Director of Production"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Play Development"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
     - department: "design"
       role: "lighting designer"
       name: "Austin R Smith"
@@ -76,6 +142,38 @@ people:
       role: "costume designer"
       name: "Michael Krass"
       person_id: "78863"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Austin R Smith"
+      person_id: "7798"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Daisy Long"
+      person_id: "pbp-daisylong"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Emma Wilk"
+      person_id: "30924"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -83,11 +181,29 @@ people:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "MTC Associate Artistic Producer"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "MTC Line Producer"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
   crew:
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
     - role: "stage manager"
+      name: "Jeff Brancato"
+      person_id: "54145"
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Stage Manager"
       name: "Jeff Brancato"
       person_id: "54145"
   orchestra: []
@@ -195,10 +311,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -239,8 +353,9 @@ Heisenberg should not be confused with the play Copenhagen by Michael Frayn, abo
 | --- | --- |
 | Opened | 2016-10-13 |
 | Previewed from | 2016-09-20 |
+| Previews | 26 |
 | Closed | 2016-12-11 |
-| Performances | unknown |
+| Performances | 67 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -255,13 +370,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alex | Denis Arndt |
+| Alex Priest | Denis Arndt |
 | Georgie | Mary Louise Parker |
+| Georgie Burns | Mary Louise Parker |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alex Priest | Dale Place | Understudy/Swing |
+| Georgie Burns | Karen Walsh | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -271,6 +395,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Chloe Treat |
+| Assistant Director | Amy Taylor Rosenblum |
+| Choreographer | Sam Pinkleton |
+| Director | Mark Brokaw |
+| Director of Production | Joshua Helman |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Play Development | Elizabeth Rothman |
 | choreographer | Sam Pinkleton |
 | director | Mark Brokaw |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
@@ -279,6 +413,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Heather Lockard |
+| Assistant Lighting Designer | Daisy Long |
+| Assistant Scenic Designer | A Ram Kim |
+| Associate Sound Designer | Emma Wilk |
+| Costume Design | Michael Krass |
+| Lighting Design | Austin R Smith |
+| Scenic Design | Mark Wendland |
+| Sound Design | David Van+Tieghem |
 | costume designer | Michael Krass |
 | lighting designer | Austin R Smith |
 | scenic designer | Mark Wendland |
@@ -288,6 +430,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Lindsey Sag |
+| Casting | Nancy Piccione |
+| Company Manager | Robert Carroll |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| MTC Associate Artistic Producer | Stephen M Kaus |
+| MTC Executive Producer | Barry Grove |
+| MTC Line Producer | Nicki Hunter |
+| Press Representative | Aaron Meier, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Producer | Manhattan+Theatre+Club |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 
@@ -295,6 +448,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James FitzSimmons |
+| Stage Manager | Jeff Brancato |
 | production stage manager | James FitzSimmons |
 | stage manager | Jeff Brancato |
 
@@ -306,6 +461,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Consultant | Stephen Gabis |
+| Playwright | Simon Stephens |
+| Production Photographer | Joan Marcus |
 | author | Simon Stephens |
 | dialect consultant | Stephen Gabis |
 
@@ -346,12 +504,9 @@ Georgie Burns, a 42-year-old woman, and Alex Priest, a 75-year-old butcher, meet
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

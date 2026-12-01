@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-01-19"
   opening: "1970-02-02"
   closing: "1970-04-18"
 counts:
-  previews: null
+  previews: 16
   performances: 96
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Hortense Brand; Hattie Fields"
+      performer: "Beatrice Pons"
+      person_id: "8863"
+      covers: null
+      start: null
+      end: null
+    - character: "Daniel Brand"
+      performer: "Jack Somack"
+      person_id: "50666"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew Grael"
+      performer: "Garth Dolderer"
+      person_id: "37661"
+      covers: null
+      start: null
+      end: null
+    - character: "Arlene Kander; Charlotte Grael; Hellevi Gessnehr"
+      performer: "Jane Singer"
+      person_id: "52758"
+      covers: null
+      start: null
+      end: null
+    - character: "Roger Brand"
+      performer: "John Towey"
+      person_id: "58688"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Paul Aaron"
+      person_id: "87410"
+    - department: "direction"
+      role: "Director"
       name: "Paul Aaron"
       person_id: "87410"
     - department: "design"
@@ -141,6 +175,18 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "David Black"
@@ -148,8 +194,14 @@ people:
     - role: "producer (in association with)"
       name: "Donald J Trump"
       person_id: "24282"
+    - role: "Producer"
+      name: "David Black"
+      person_id: "21551"
   crew:
     - role: "stage manager"
+      name: "Bert Wood"
+      person_id: "9941"
+    - role: "Stage Manager"
       name: "Bert Wood"
       person_id: "9941"
   orchestra: []
@@ -183,11 +235,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -222,7 +271,8 @@ Paris Is Out! is a 1970 Broadway comedy by Richard Seff that starred Sam Levene 
 | Field | Value |
 | --- | --- |
 | Opened | 1970-02-02 |
-| Previewed from | — |
+| Previewed from | 1970-01-19 |
+| Previews | 16 |
 | Closed | 1970-04-18 |
 | Performances | 96 |
 | Intermissions | 0 |
@@ -256,7 +306,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew Grael | Garth Dolderer | Understudy/Swing |
+| Arlene Kander; Charlotte Grael; Hellevi Gessnehr | Jane Singer | Understudy/Swing |
+| Daniel Brand | Jack Somack | Understudy/Swing |
+| Hortense Brand; Hattie Fields | Beatrice Pons | Understudy/Swing |
+| Roger Brand | John Towey | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -266,12 +326,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Aaron |
 | director | Paul Aaron |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Florence Klotz |
 | lighting designer | Martin Aronstein |
 | scenic designer | Douglas W Schmidt |
@@ -280,6 +344,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt, Henry Luhrman, Ruth D Smuckler |
+| Producer | David Black |
 | press representative | Ruth D Smuckler |
 | producer | David Black |
 | producer (in association with) | Donald J Trump |
@@ -288,6 +354,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Bert Wood |
 | stage manager | Bert Wood |
 
 ## Orchestra
@@ -298,6 +365,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Albert I Fill, Donald J Trump |
+| Writer | Richard Seff+ |
 | playwright | Richard Seff+ |
 | theatre owner / operator | Joseph Nederlander |
 
@@ -319,8 +388,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -328,7 +395,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

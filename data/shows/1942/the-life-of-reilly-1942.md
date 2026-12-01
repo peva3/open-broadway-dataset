@@ -136,12 +136,26 @@ people:
       role: "director"
       name: "Roy Hargrave"
       person_id: "96546"
+    - department: "direction"
+      role: "Director"
+      name: "Roy Hargrave"
+      person_id: "96546"
     - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
   producers:
     - role: "producer"
+      name: "Day Tuttle"
+      person_id: "22504"
+    - role: "Producer"
+      name: "Harald Bromley"
+      person_id: "43151"
+    - role: "Producer"
       name: "Day Tuttle"
       person_id: "22504"
   crew: []
@@ -218,6 +232,7 @@ The Life of Reilly premiered at the South by Southwest Film Festival in March 20
 | --- | --- |
 | Opened | 1942-04-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-05-02 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -254,6 +269,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,18 +281,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Roy Hargrave |
 | director | Roy Hargrave |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Day Tuttle, Harald Bromley |
 | producer | Day Tuttle |
 
 ## Stage Crew
@@ -288,6 +310,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Roos |
 | playwright | William Roos |
 
 ## Box Office

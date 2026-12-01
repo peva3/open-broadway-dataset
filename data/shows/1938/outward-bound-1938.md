@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Muriel Starr"
+      person_id: "82994"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,20 +108,50 @@ people:
       role: "director"
       name: "Otto L Preminger"
       person_id: "86361"
+    - department: "direction"
+      role: "Director"
+      name: "Otto Preminger"
+      person_id: "86374"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
     - role: "producer"
       name: "The Playhouse Company"
       person_id: "103873"
+    - role: "Producer"
+      name: "The Playhouse Company"
+      person_id: "103873"
   crew:
     - role: "stage manager"
       name: "May Marshall"
       person_id: "77718"
+    - role: "Stage Manager"
+      name: "May Marshall"
+      person_id: "77718"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Eloise Sheldon"
+      person_id: "30206"
+      character: "Ann"
+    - role: "Replacement Performer"
+      name: "John Cromwell"
+      person_id: "57187"
+      character: "Henry"
+    - role: "Replacement Performer"
+      name: "Kent Smith"
+      person_id: "63525"
+      character: "Rev. William Duke"
+    - role: "Replacement Performer"
+      name: "Harold Vermilyea"
+      person_id: "43458"
+      character: "Scrubby"
 box_office:
   source: null
   first_week: null
@@ -183,6 +220,7 @@ Outward Bound is a 1923 play written by Sutton Vane.
 | --- | --- |
 | Opened | 1938-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-07-22 |
 | Performances | 255 |
 | Intermissions | 0 |
@@ -207,12 +245,22 @@ No pre-Broadway engagement recorded.
 | Rev. Frank Thomson | Thomas Chalmers |
 | Rev. William Duke | Vincent Price |
 | Scrubby | Morgan Farley |
+| Unnamed role | Muriel Starr |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ann | Eloise Sheldon | Replacement Performer |
+| Henry | John Cromwell | Replacement Performer |
+| Rev. William Duke | Kent Smith | Replacement Performer |
+| Scrubby | Harold Vermilyea | Replacement Performer |
 
 ## Music
 
@@ -222,18 +270,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Otto Preminger |
 | director | Otto L Preminger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Briscoe &amp; Goldsmith |
+| Company Manager | M Healy |
+| Press Representative | Thomas Barrows |
+| Producer | The Playhouse Company |
 | casting | Briscoe  Goldsmith |
 | company manager | M Healy |
 | press representative | Thomas Barrows |
@@ -243,6 +297,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | May Marshall |
 | stage manager | May Marshall |
 
 ## Orchestra
@@ -253,6 +308,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sutton Vane |
 | playwright | Sutton Vane |
 | theatre owner | Inc. Brady Enterprises |
 

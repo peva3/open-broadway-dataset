@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1955-11-30"
       end: "1956-06-30"
@@ -311,10 +311,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Doc"
+      performer: "Bill Johnson"
+      person_id: "11169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Andrews"
+      person_id: "83413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe; Joe"
+      performer: "Kenneth Harvey"
+      person_id: "63355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Basha"
+      performer: "Sigyn"
+      person_id: "pbp-sigyn"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fauna"
+      performer: "Ruth Kobart"
+      person_id: "97255"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Salvatore Dell'Isola"
+      person_id: "98017"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Boris Runanin"
+      person_id: "12502"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Boris Runanin"
+      person_id: "12502"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -323,10 +377,37 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
   producers:
     - role: "producer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - role: "Producer"
+      name: "Rodgers &amp; Hammerstein"
+      person_id: "pbp-rodgersamphammerstein"
   crew:
     - role: "assistant stage manager"
       name: "Beau Tilden"
@@ -337,8 +418,73 @@ people:
     - role: "stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "General Stage Manager"
+      name: "Charles Atkin"
+      person_id: "99413"
+    - role: "Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Assistant Stage Manager"
+      name: "Beau Tilden"
+      person_id: "8943"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sally Crane"
+      person_id: "pbp-sallycrane"
+      character: "Agnes; Weirde"
+    - role: "Replacement Performer"
+      name: "Patty Karkalits"
+      person_id: "87396"
+      character: "Bear Flag Girls"
+    - role: "Replacement Performer"
+      name: "Frances Martin"
+      person_id: "34743"
+      character: "Bubbles"
+    - role: "Replacement Performer"
+      name: "Warren Kemmerling"
+      person_id: "109520"
+      character: "Doc; Jim Blaikey"
+    - role: "Replacement Performer"
+      name: "Warren Brown"
+      person_id: "109476"
+      character: "George Herman; Mac"
+    - role: "Replacement Performer"
+      name: "Guy Raymond"
+      person_id: "42369"
+      character: "Hazel"
+    - role: "Replacement Performer"
+      name: "Stokely Gray"
+      person_id: "pbp-stokelygray"
+      character: "Jim Blaikey"
+    - role: "Replacement Performer"
+      name: "Jerry LaZarre"
+      person_id: "54960"
+      character: "Joe"
+    - role: "Replacement Performer"
+      name: "Richard Marcado"
+      person_id: "pbp-richardmarcado"
+      character: "Johnny Carriagra; Pedro"
+    - role: "Replacement Performer"
+      name: "Mildred Slavin"
+      person_id: "79883"
+      character: "Millicent Henderson; Millicent Henderson"
+    - role: "Replacement Performer"
+      name: "Keith Kaldenberg"
+      person_id: "62989"
+      character: "Ray Busch"
+    - role: "Replacement Performer"
+      name: "Donald Blackey"
+      person_id: "24177"
+      character: "Red; Ray Busch"
+    - role: "Replacement Performer"
+      name: "Kazimir Kokic"
+      person_id: "62924"
+      character: "Sonny Boy"
+    - role: "Replacement Performer"
+      name: "Patricia Wilson"
+      person_id: "87130"
+      character: "Suzy"
 box_office:
   source: null
   first_week: null
@@ -431,7 +577,7 @@ awards:
     result: "nominated"
     recipient: "Salvatore Dell'Isola"
     recipient_type: "person"
-    person_id: null
+    person_id: "98017"
     productions:
       - "Pipe Dream"
     production_ids:
@@ -446,7 +592,7 @@ awards:
     result: "won"
     recipient: "Alvin Colt"
     recipient_type: "person"
-    person_id: null
+    person_id: "4089"
     productions:
       - "Pipe Dream"
     production_ids:
@@ -534,11 +680,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -563,7 +707,7 @@ sources:
 
 # Pipe Dream
 
-*Original musical · opened 30 November 1955 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 30 November 1955 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -577,11 +721,12 @@ As the show progressed through tryouts, Hammerstein repeatedly revised it, obscu
 | --- | --- |
 | Opened | 1955-11-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-06-30 |
 | Performances | 246 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -594,6 +739,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Agnes | Temple Texas |
 | Alec | Warren Brown |
+| Basha | Sigyn |
 | Beulah | Mildred Slavin |
 | Bill | Steve Roland |
 | Bubbles | Marsha Reynolds |
@@ -601,6 +747,7 @@ No pre-Broadway engagement recorded.
 | Dizzy | Nicholas Orloff |
 | Doc | William Johnson |
 | Doc | "ii" William Johnson |
+| Doc | Bill Johnson |
 | Dr. Ormondy | Calvin Thomas |
 | Eddie | Warren Kemmerling |
 | Emma | Marilyn Bradley |
@@ -613,6 +760,7 @@ No pre-Broadway engagement recorded.
 | Hilda | Ruth Kobart |
 | Jim Blaikey | Rufus Smith |
 | Joe | Kenneth Harvey |
+| Joe; Joe | Kenneth Harvey |
 | Johnny Carriagra | Scotty Engel |
 | Kitty | Jenny Workman |
 | Mable | Jackie McElroy |
@@ -629,6 +777,7 @@ No pre-Broadway engagement recorded.
 | Sonya | Annabelle Gold |
 | Sumi | Sandra Devlin |
 | Suzy | Judy Tyler |
+| Unnamed role | Nancy Andrews |
 | Waiter | Kasimir Kokich |
 | Weirde | Patty Karkalits |
 | Whitey | Hobe Streiford |
@@ -637,20 +786,54 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Fauna | Ruth Kobart | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes; Weirde | Sally Crane | Replacement Performer |
+| Bear Flag Girls | Patty Karkalits | Replacement Performer |
+| Bubbles | Frances Martin | Replacement Performer |
+| Doc; Jim Blaikey | Warren Kemmerling | Replacement Performer |
+| George Herman; Mac | Warren Brown | Replacement Performer |
+| Hazel | Guy Raymond | Replacement Performer |
+| Jim Blaikey | Stokely Gray | Replacement Performer |
+| Joe | Jerry LaZarre | Replacement Performer |
+| Johnny Carriagra; Pedro | Richard Marcado | Replacement Performer |
+| Millicent Henderson; Millicent Henderson | Mildred Slavin | Replacement Performer |
+| Ray Busch | Keith Kaldenberg | Replacement Performer |
+| Red; Ray Busch | Donald Blackey | Replacement Performer |
+| Sonny Boy | Kazimir Kokic | Replacement Performer |
+| Suzy | Patricia Wilson | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Salvatore Dell'Isola |
+| Orchestrations | Robert Russell Bennett |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Boris Runanin |
+| Director | Harold Clurman |
+| Musical Staging | Boris Runanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Florence Klotz |
+| Assistant Scenic Design | John Harvey |
+| Costume Design | Alvin Colt |
+| Hair Design | Ernest Adler |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | hair designer | Ernest Adler |
 | scenic designer | Jo Mielziner |
 
@@ -658,6 +841,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Assistant Casting | Barbara Wolferman |
+| Casting | John Fearnley |
+| Company Manager | Maurice Winters |
+| General Manager | Morris Jacobs |
+| General Press Representative | Michel Mok |
+| Producer | Rodgers &amp; Hammerstein |
 | advertising | Lawrence Weiner |
 | casting | John Fearnley |
 | company manager | Maurice Winters |
@@ -669,6 +859,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Beau Tilden |
+| General Stage Manager | Charles Atkin |
+| Stage Manager | Ruth Mitchell |
 | assistant stage manager | Beau Tilden |
 | general stage manager | Charles Atkin |
 | stage manager | Ruth Mitchell |
@@ -681,6 +874,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Master | Kazimir Kokic |
+| Based on the novel "Sweet Thursday" by | John Steinbeck |
+| Book | Oscar Hammerstein II |
+| Dance Arrangements | John Morris |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Production Supervisor | Jerome Whyte |
 | assistant to mr. colt | Frank Spencer |
 | assistant to mr. dell'isola | Robert Stanley |
 | assistant to mr. hammerstein | Mary Steele |
@@ -727,13 +928,12 @@ The action of the play is in the mid-1950s, and takes place on Cannery Row in Mo
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

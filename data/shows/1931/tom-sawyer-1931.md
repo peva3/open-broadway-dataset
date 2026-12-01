@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-12-25"
-  closing: null
+  closing: "1931-12-31"
 counts:
   previews: null
   performances: 6
@@ -22,7 +22,7 @@ venues:
     - name: "Alvin Theatre"
       city: "New York"
       start: "1931-12-25"
-      end: null
+      end: "1931-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sid Sawyer"
+      performer: "Ezra Stone"
+      person_id: "99419"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,10 +185,21 @@ people:
       role: "director (staging)"
       name: "Glenna Tinnin"
       person_id: "41010"
+    - department: "direction"
+      role: "Staging"
+      name: "Katherine Brown"
+      person_id: "pbp-katherinebrown"
+    - department: "direction"
+      role: "Staging"
+      name: "Glenna Tinnin"
+      person_id: "41010"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "83985"
+    - role: "Producer"
+      name: "National Junior Theatre"
+      person_id: "pbp-nationaljuniortheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -218,7 +236,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -248,12 +265,13 @@ sources:
 | --- | --- |
 | Opened | 1931-12-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-12-31 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Alvin Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -280,6 +298,7 @@ No pre-Broadway engagement recorded.
 | Reverend Sprague | Richard Enbach |
 | Sheriff Jones | Arthur de Angelis |
 | Sid Sawyer | Ezra Stone |
+| Sid Sawyer | Ezra Stone |
 | Tom Sawyer | Preston Dawson Jr. |
 | Walter Potter | William Lovejoy |
 | Widow Douglas | Kate Conway |
@@ -290,6 +309,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -298,6 +321,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Glenna Tinnin, Katherine Brown |
 | director (staging) | Glenna Tinnin |
 
 ## Design
@@ -308,6 +332,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | National Junior Theatre |
 | producer | Theatre |
 
 ## Stage Crew
@@ -322,6 +347,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Mark Twain |
+| Writer | Paul Kester |
 | playwright | Paul Kester |
 
 ## Box Office
@@ -342,7 +369,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

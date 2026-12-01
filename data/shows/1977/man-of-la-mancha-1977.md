@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-09-13"
   opening: "1977-09-15"
   closing: "1977-12-31"
 counts:
-  previews: null
+  previews: 3
   performances: 124
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1977-09-15"
       end: "1977-12-31"
@@ -184,7 +184,110 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Barber; Anselmo"
+      performer: "Ted Forlow"
+      person_id: "103205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Innkeeper"
+      performer: "Robert Wright"
+      person_id: "95018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jose; The Mule"
+      performer: "Hechter Ubarry"
+      person_id: "44897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pedro"
+      performer: "Shev Rodgers"
+      person_id: "99853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fermina; Moorish Dancer"
+      performer: "Joan Susswein Barber"
+      person_id: "56034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tenorio; The Horse"
+      performer: "Ben Vargas"
+      person_id: "9325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fernando; Guard"
+      performer: "David Wasson"
+      person_id: "22405"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sancho Panza; The Barber"
+      performer: "Edmond Varrato"
+      person_id: "27266"
+      covers: null
+      start: null
+      end: null
+    - character: "The Innkeeper"
+      performer: "Renato Cibelli"
+      person_id: "92137"
+      covers: null
+      start: null
+      end: null
+    - character: "Pedro; The Horse; The Mule"
+      performer: "Anthony De Vecchi"
+      person_id: "6157"
+      covers: null
+      start: null
+      end: null
+    - character: "The Housekeeper"
+      performer: "Marceline Decker"
+      person_id: "72103"
+      covers: null
+      start: null
+      end: null
+    - character: "Anselmo; The Padre"
+      performer: "Mark Holliday"
+      person_id: "74664"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain of the Inquisition"
+      performer: "Michael St Paul"
+      person_id: "79200"
+      covers: null
+      start: null
+      end: null
+    - character: "Aldonza (Dulcinea); Antonia"
+      performer: "Joan Susswein Barber"
+      person_id: "56034"
+      covers: null
+      start: null
+      end: null
+    - character: "Fermina; Maria; Moorish Dancer"
+      performer: "Kay Vance"
+      person_id: "62898"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Carrasco; The Padre"
+      performer: "David Wasson"
+      person_id: "22405"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -196,16 +299,47 @@ people:
       role: "musical director"
       name: "Robert Brandzel"
       person_id: "93792"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Brandzel"
+      person_id: "93792"
     - department: "direction"
       role: "director/choreographer"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Albert Marre"
       person_id: "2158"
     - department: "design"
       role: "costume designer"
       name: "Patton Campbell"
       person_id: "87378"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patton Campbell"
+      person_id: "87378"
   producers:
     - role: "producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Producer"
       name: "Eugene V Wolsk"
       person_id: "32461"
   crew:
@@ -218,8 +352,21 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Stage Manager"
+      name: "Gregory Allen Hirsch"
+      person_id: "41946"
+    - role: "Assistant Stage Manager"
+      name: "Kay Vance"
+      person_id: "62898"
   orchestra:
     - instrument: "guitarist"
+      performer: "Robin Polseno"
+      person_id: "95168"
+      chair: null
+    - instrument: "Guitarist"
       performer: "Robin Polseno"
       person_id: "95168"
       chair: null
@@ -253,11 +400,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -279,7 +423,7 @@ sources:
 
 # Man of La Mancha
 
-*Revival musical · opened 15 September 1977 at the Palace Theatre (Broadway), New York*
+*Revival musical · opened 15 September 1977 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -293,12 +437,13 @@ The original 1965 Broadway production ran for 2,328 performances and won five To
 | Field | Value |
 | --- | --- |
 | Opened | 1977-09-15 |
-| Previewed from | — |
+| Previewed from | 1977-09-13 |
+| Previews | 3 |
 | Closed | 1977-12-31 |
 | Performances | 124 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -315,20 +460,27 @@ No pre-Broadway engagement recorded.
 | Don Quixote (Cervantes) | Richard Kiley |
 | Dr. Carrasco | Ian Sullivan |
 | Fermina | Kay Vance |
+| Fermina; Moorish Dancer | Joan Susswein Barber |
 | Fernando | David Wasson |
+| Fernando; Guard | David Wasson |
 | Guard | Michael St Paul |
 | Jorge | Edmond Varrato |
+| Jose; The Mule | Hechter Ubarry |
 | Juan | Mark Holliday |
 | Maria | Marceline Decker |
 | Moorish Dancer | Joan Susswein |
 | Paco | Anthony De Vecchi |
 | Pedro | Chev Rodgers |
+| Pedro | Shev Rodgers |
 | Sancho Panza | Tony Martinez |
+| Tenorio; The Horse | Ben Vargas |
 | The Barber | Ted Forlow |
+| The Barber; Anselmo | Ted Forlow |
 | The Horse | Ben Vargas |
 | The Housekeeper | Margret Coleman |
 | The Innkeeper | Bob Wright |
 | The Innkeeper | "ii" Bob Wright |
+| The Innkeeper | Robert Wright |
 | The Mule | Héctor Mercado |
 | The Padre | Taylor Reed |
 
@@ -336,12 +488,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aldonza (Dulcinea); Antonia | Joan Susswein Barber | Understudy/Swing |
+| Anselmo; The Padre | Mark Holliday | Understudy/Swing |
+| Captain of the Inquisition | Michael St Paul | Understudy/Swing |
+| Dr. Carrasco; The Padre | David Wasson | Understudy/Swing |
+| Fermina; Maria; Moorish Dancer | Kay Vance | Understudy/Swing |
+| Pedro; The Horse; The Mule | Anthony De Vecchi | Understudy/Swing |
+| Sancho Panza; The Barber | Edmond Varrato | Understudy/Swing |
+| The Housekeeper | Marceline Decker | Understudy/Swing |
+| The Innkeeper | Renato Cibelli | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Robert Brandzel |
 | music arranger | Inc. Music Makers |
 | musical director | Robert Brandzel |
 
@@ -349,18 +516,28 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Albert Marre |
+| Musical Staging | Albert Marre |
 | director/choreographer | Albert Marre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Howard Bay, Patton Campbell |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Patton Campbell |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Casting Assistant | Kay Vance |
+| Company Manager | Charles Eisler |
+| National Press Representative | John A Prescott |
+| Producer | Eugene V Wolsk |
 | company manager | Chuck Eisler |
 | national press representative | John A Prescott |
 | producer | Eugene V Wolsk |
@@ -369,6 +546,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kay Vance |
+| Production Stage Manager | Patrick Horrigan |
+| Stage Manager | Gregory Allen Hirsch |
 | assistant stage manager | Kay Vance |
 | production stage manager | Patrick Horrigan |
 | stage manager | Gregory Allen Hirsch |
@@ -377,12 +557,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Guitarist | Robin Polseno |
 | guitarist | Robin Polseno |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based On The Novel | Miguel de Cervantes |
+| Lyrics | Joe Darion |
+| Music | Mitch Leigh |
+| Music Arrangements | Music Makers, Inc. |
+| Musical Coordinator | Earl Shendell |
+| Writer | Dale Wasserman |
 | musical coordinator | Earl Shendell |
 | settings/lighting | Howard Bay |
 | source material (suggested by life and works) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -414,14 +601,12 @@ The priest and Dr. Carrasco arrive, but cannot reason with Don Quixote. Quixote 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

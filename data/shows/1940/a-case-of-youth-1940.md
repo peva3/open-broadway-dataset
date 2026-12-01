@@ -164,12 +164,23 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
       name: "Albert A Ostrander"
       person_id: "1992"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert A Ostrander"
+      person_id: "1992"
   producers:
     - role: "producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Producer"
       name: "Courtney Burr"
       person_id: "19901"
   crew: []
@@ -237,6 +248,7 @@ sources:
 | --- | --- |
 | Opened | 1940-03-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-03-27 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -277,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -285,18 +301,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Albert A Ostrander |
 | scenic designer | Albert A Ostrander |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Courtney Burr |
 | producer | Courtney Burr |
 
 ## Stage Crew
@@ -311,6 +330,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Play | Eugene Wolf, Ludwig Hirshfeld |
+| Writer | Welsey Towner |
 | playwright | Welsey Towner |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-01-15"
   opening: "1982-02-07"
   closing: "1982-02-07"
 counts:
-  previews: null
+  previews: 26
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -58,12 +58,22 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Amy Ruskin"
+      performer: "Marsha Waterbury"
+      person_id: "74962"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Director"
       name: "Gene Saks"
       person_id: "38031"
     - department: "design"
@@ -78,6 +88,18 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Ben Rosenberg"
@@ -88,8 +110,29 @@ people:
     - role: "producer (in association with)"
       name: "Thornhill Productions Inc"
       person_id: "104845"
+    - role: "Producer"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Producer"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Associate Producer"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "Associate Producer"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
   crew:
     - role: "stage manager"
+      name: "Kate Pollock"
+      person_id: "62110"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
       name: "Kate Pollock"
       person_id: "62110"
   orchestra: []
@@ -123,12 +166,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -154,7 +194,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-02-07 |
-| Previewed from | — |
+| Previewed from | 1982-01-15 |
+| Previews | 26 |
 | Closed | 1982-02-07 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -179,7 +220,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amy Ruskin | Marsha Waterbury | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -189,12 +236,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
 | director | Gene Saks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Tharon Musser |
+| Scenic Design | David Jenkins |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Tharon Musser |
 | scenic designer | David Jenkins |
@@ -203,6 +254,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Martin Cohen, Milly Schoenbaum |
+| Company Manager | Martin Cohen |
+| General Manager | Ben Rosenberg |
+| General Press Representative | Milly Schoenbaum, Solters / Roskin / Friedman, Inc. |
+| Press Associate | Warren Knowlton |
+| Producer | Ben Rosenberg, Morton Gottlieb, Warren Crane |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Dasha Epstein |
 | company manager | Martin Cohen |
@@ -215,6 +273,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Kate Pollock |
 | stage manager | Kate Pollock |
 
 ## Orchestra
@@ -225,6 +285,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Produced in Association with | Thornhill Productions Inc |
+| Production Property Person | Laura Koch |
+| Writer | Bernard Slade |
 | playwright | Bernard Slade |
 | production assistant | Thomas P Santopietro |
 | production photographer | Martha Swope |
@@ -248,8 +312,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -257,7 +319,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

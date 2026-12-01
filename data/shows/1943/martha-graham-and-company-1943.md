@@ -45,8 +45,20 @@ people:
       role: "choreographer"
       name: "Martha Graham"
       person_id: "75091"
+    - department: "direction"
+      role: "Director"
+      name: "Martha Graham"
+      person_id: "75091"
+    - department: "direction"
+      role: "Choreography"
+      name: "Martha Graham"
+      person_id: "75091"
     - department: "design"
       role: "scenic designer"
+      name: "Arch Lauterer"
+      person_id: "6439"
+    - department: "design"
+      role: "Scenic Design"
       name: "Arch Lauterer"
       person_id: "6439"
   producers: []
@@ -115,6 +127,7 @@ sources:
 | --- | --- |
 | Opened | 1943-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-01-09 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -138,6 +151,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -146,12 +163,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Martha Graham |
+| Director | Martha Graham |
 | choreographer | Martha Graham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Arch Lauterer |
 | scenic designer | Arch Lauterer |
 
 ## Producing and Management

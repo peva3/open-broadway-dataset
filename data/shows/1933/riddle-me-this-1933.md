@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-03-14"
-  closing: null
+  closing: "1933-05-06"
 counts:
   previews: null
   performances: 70
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1933-03-14"
-      end: null
+      end: "1933-05-06"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Duffy"
+      performer: "George L Graves"
+      person_id: "38985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Alvin"
+      performer: "Jean Newcombe"
+      person_id: "53688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brown"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +157,22 @@ people:
       role: "director (staging)"
       name: "Howard Hall"
       person_id: "47425"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Burton"
+      person_id: "93826"
+    - department: "direction"
+      role: "Staging"
+      name: "Howard Hall"
+      person_id: "47425"
   producers:
     - role: "producer"
+      name: "O E Wee"
+      person_id: "85604"
+    - role: "Producer"
+      name: "Jules J Leventhal"
+      person_id: "60868"
+    - role: "Producer"
       name: "O E Wee"
       person_id: "85604"
   crew: []
@@ -176,7 +211,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -198,7 +232,7 @@ sources:
 
 # Riddle Me This
 
-*Revival play · opened 14 March 1933 at the Hudson Theatre (Broadway), New York*
+*Revival play · opened 14 March 1933 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -206,12 +240,13 @@ sources:
 | --- | --- |
 | Opened | 1933-03-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-06 |
 | Performances | 70 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -223,15 +258,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alcock | Edwin Redding |
 | Brown | Anthony Ross |
+| Brown | Anthony Ross |
 | Dr. Ernest Tindal | Franklyn Fox |
 | Dr. Scully | Earl Redding |
 | Duffy | George Graves |
+| Duffy | George L Graves |
 | Frank Marsh | Warren Ashe |
 | Jack Reed | Howard Hall |
 | Julia Reed | Sondra Arleaux |
 | Kirk | Taylor Holmes |
 | McKinley | Frank Allworth |
 | Mrs. Alvin | Jean Newcomb |
+| Mrs. Alvin | Jean Newcombe |
 | Mrs. Ruth Tindal | Hazel Drury |
 | Mrs. Ward | Gertrude Ritchie |
 | Vera Marsh | Virginia Stevens |
@@ -242,6 +280,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +292,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Howard Hall, Robert Burton |
 | director (staging) | Howard Hall |
 
 ## Design
@@ -260,6 +303,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jules J Leventhal, O E Wee |
 | producer | O E Wee |
 
 ## Stage Crew
@@ -274,6 +318,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Daniel N Rubin |
 | playwright | Daniel N Rubin |
 
 ## Box Office
@@ -294,7 +339,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

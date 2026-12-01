@@ -80,6 +80,10 @@ people:
       role: "director (staging)"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -88,6 +92,18 @@ people:
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "associate producer"
       name: "Emmett Rogers"
@@ -95,6 +111,12 @@ people:
     - role: "producer"
       name: "James P Sherwood"
       person_id: "52012"
+    - role: "Producer"
+      name: "James P Sherwood"
+      person_id: "52012"
+    - role: "Associate Producer"
+      name: "Emmett Rogers"
+      person_id: "30968"
   crew:
     - role: "production stage manager"
       name: "Billy Matthews"
@@ -105,8 +127,29 @@ people:
     - role: "stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "Production Stage Manager"
+      name: "Billy Matthews"
+      person_id: "11573"
+    - role: "Stage Manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Assistant Stage Manager"
+      name: "Bruce Jewell"
+      person_id: "13193"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Francis Bethencourt"
+      person_id: "34959"
+      character: "Captain Lesgate"
+    - role: "Replacement Performer"
+      name: "J Pat O'Malley"
+      person_id: "49681"
+      character: "Inspector Hubbard"
+    - role: "Replacement Performer"
+      name: "Bruce Jewell"
+      person_id: "13193"
+      character: "Thompson"
 box_office:
   source: null
   first_week: null
@@ -185,6 +228,7 @@ sources:
 | --- | --- |
 | Opened | 1952-10-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-02-27 |
 | Performances | 552 |
 | Intermissions | 0 |
@@ -213,6 +257,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Lesgate | Francis Bethencourt | Replacement Performer |
+| Inspector Hubbard | J Pat O'Malley | Replacement Performer |
+| Thompson | Bruce Jewell | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -221,12 +273,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Peter Larkin |
+| Scenic Design | Peter Larkin |
 | costume designer | Noel Taylor |
 | scenic designer | Peter Larkin |
 
@@ -234,6 +290,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Emmett Rogers |
+| Company Manager | James Hughes |
+| General Manager | Robert Rapport |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | James P Sherwood |
 | associate producer | Emmett Rogers |
 | company manager | James Hughes |
 | general manager | Robert Rapport |
@@ -244,6 +305,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bruce Jewell |
+| Production Stage Manager | Billy Matthews |
+| Stage Manager | Porter Van Zandt |
 | assistant stage manager | Bruce Jewell |
 | production stage manager | Billy Matthews |
 | stage manager | Porter Van Zandt |
@@ -256,6 +320,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frederick Knott |
 | playwright | Frederick Knott |
 | theatre operator | Select Operating Corporation |
 | theatre owner | The Shubert Organization |

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-05"
-  closing: null
+  closing: "1928-05-19"
 counts:
   previews: null
   performances: 261
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1927-10-05"
-      end: null
+      end: "1928-05-19"
       note: null
   pre_broadway:
     flagged: false
@@ -94,20 +94,38 @@ people:
       role: "director (staging)"
       name: "Ira Hards"
       person_id: "48355"
+    - department: "direction"
+      role: "Staging"
+      name: "Ira Hards"
+      person_id: "48355"
     - department: "design"
       role: "scenic designer"
+      name: "Joseph A Physioc"
+      person_id: "59369"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Joseph A Physioc"
       person_id: "59369"
   producers:
     - role: "producer"
       name: "Horace Liveright"
       person_id: "47289"
+    - role: "Producer"
+      name: "Horace Liveright"
+      person_id: "47289"
   crew:
     - role: "stage manager"
       name: "Carl Reed"
       person_id: "14362"
+    - role: "Stage Manager"
+      name: "Carl Reed"
+      person_id: "14362"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "James Jolley"
+      person_id: "51718"
+      character: "Butterworth"
 box_office:
   source: null
   first_week: null
@@ -141,7 +159,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -170,12 +187,13 @@ sources:
 | --- | --- |
 | Opened | 1927-10-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-05-19 |
 | Performances | 261 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -200,6 +218,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Butterworth | James Jolley | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -208,18 +232,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ira Hards |
 | director (staging) | Ira Hards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Joseph A Physioc |
 | scenic designer | Joseph A Physioc |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Louis Cline |
+| Producer | Horace Liveright |
 | company manager | Warren O'Hara |
 | general manager | Louis Cline |
 | producer | Horace Liveright |
@@ -228,6 +256,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Carl Reed |
 | stage manager | Carl Reed |
 
 ## Orchestra
@@ -238,6 +267,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On the Novel By | Bram Stoker |
+| Manager | Warren O'Hara |
+| Writer | Hamilton Deane, John L Balderston |
 | adaptation | Hamilton Deane |
 | source material (based on novel) | Bram Stoker |
 
@@ -259,7 +291,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

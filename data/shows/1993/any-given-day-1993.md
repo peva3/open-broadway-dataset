@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-11-02"
   opening: "1993-11-16"
   closing: "1993-12-12"
 counts:
-  previews: null
+  previews: 16
   performances: 32
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Doctor Goldman; Gus Brower; John Cleary"
+      performer: "Bill Cwikowski"
+      person_id: "11093"
+      covers: null
+      start: null
+      end: null
+    - character: "Carmen Benti; Nettie Cleary"
+      performer: "Mary Layne"
+      person_id: "75979"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie Benti; Timmy Cleary; Willis"
+      performer: "Nick Rodgers"
+      person_id: "84707"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Benti"
+      performer: "Isa Thomas"
+      person_id: "48848"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Paul Benedict"
+      person_id: "87452"
+    - department: "direction"
+      role: "Director"
       name: "Paul Benedict"
       person_id: "87452"
     - department: "design"
@@ -141,6 +169,18 @@ people:
       role: "scenic designer"
       name: "Marjorie Bradley Kellogg"
       person_id: "74328"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
   producers:
     - role: "associate producer"
       name: "David Young"
@@ -148,6 +188,21 @@ people:
     - role: "producer"
       name: "Edgar Lansbury"
       person_id: "26920"
+    - role: "Producer"
+      name: "Everett King"
+      person_id: "pbp-everettking"
+    - role: "Producer"
+      name: "Dennis Grimaldi"
+      person_id: "23037"
+    - role: "Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "Associate Producer"
+      name: "Matt Garfield"
+      person_id: "76581"
+    - role: "Associate Producer"
+      name: "David Young"
+      person_id: "22448"
   crew:
     - role: "stage manager"
       name: "Brian Kaufman"
@@ -155,6 +210,12 @@ people:
     - role: "production stage manager"
       name: "Pamela Singer"
       person_id: "86685"
+    - role: "Production Stage Manager"
+      name: "Pamela Singer"
+      person_id: "86685"
+    - role: "Stage Manager"
+      name: "Brian A Kaufman"
+      person_id: "12792"
   orchestra: []
   replacements: []
 box_office:
@@ -216,11 +277,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -248,7 +306,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1993-11-16 |
-| Previewed from | — |
+| Previewed from | 1993-11-02 |
+| Previews | 16 |
 | Closed | 1993-12-12 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -282,7 +341,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carmen Benti; Nettie Cleary | Mary Layne | Understudy/Swing |
+| Doctor Goldman; Gus Brower; John Cleary | Bill Cwikowski | Understudy/Swing |
+| Eddie Benti; Timmy Cleary; Willis | Nick Rodgers | Understudy/Swing |
+| Mrs. Benti | Isa Thomas | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -292,12 +360,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Benedict |
 | director | Paul Benedict |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | Marjorie Kellogg |
 | costume designer | Ann Roth |
 | lighting designer | Dennis Parichy |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -306,6 +378,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Associate Company Manager | Elizabeth M Blitzer |
+| Associate Producer | David Young, Matt Garfield |
+| Casting | Pat McCorkle |
+| General Manager | Marvin A. Krauss Associates |
+| Press Associate | Jim Byk |
+| Press Representative | Keith Sherman &amp; Associates |
+| Producer | Dennis Grimaldi, Edgar Lansbury, Everett King |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate company manager | Elizabeth M Blitzer |
 | associate producer | David Young |
@@ -319,6 +399,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Pamela Singer |
+| Stage Manager | Brian A Kaufman |
 | production stage manager | Pamela Singer |
 | stage manager | Brian Kaufman |
 
@@ -330,6 +412,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank D Gilroy |
 | playwright | Frank D Gilroy |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -364,15 +447,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-11-08"
   opening: "1961-11-09"
   closing: "1962-06-02"
 counts:
-  previews: null
+  previews: 2
   performances: 236
   intermissions: 0
 runtime_minutes: null
@@ -205,7 +205,108 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Gerald Hiken"
+      person_id: "39893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Douglas Campbell"
+      person_id: "25644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jahleel; Ozni"
+      performer: "David Hooks"
+      person_id: "21857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ivor Francis"
+      person_id: "49162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Bergmann"
+      person_id: "1764"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Malchiel"
+      performer: "Alan Bergmann"
+      person_id: "1764"
+      covers: null
+      start: null
+      end: null
+    - character: "Helek; Purah"
+      performer: "Bernard Chessler"
+      person_id: "9577"
+      covers: null
+      start: null
+      end: null
+    - character: "Ozni"
+      performer: "Martin Garner"
+      person_id: "75256"
+      covers: null
+      start: null
+      end: null
+    - character: "Angel"
+      performer: "David Hooks"
+      person_id: "21857"
+      covers: null
+      start: null
+      end: null
+    - character: "Shillem"
+      performer: "Victor Kilian"
+      person_id: "107189"
+      covers: null
+      start: null
+      end: null
+    - character: "Shethulah; Zalmunna"
+      performer: "Tom Klunis"
+      person_id: "105471"
+      covers: null
+      start: null
+      end: null
+    - character: "Hezekiah; Joash"
+      performer: "Paul Marin"
+      person_id: "87811"
+      covers: null
+      start: null
+      end: null
+    - character: "Jahleel; Zebah"
+      performer: "Aharon Meskin"
+      person_id: "1407"
+      covers: null
+      start: null
+      end: null
+    - character: "Abimelech"
+      performer: "Amnon Meskin"
+      person_id: "4316"
+      covers: null
+      start: null
+      end: null
+    - character: "Gideon"
+      performer: "George Segal"
+      person_id: "39386"
+      covers: null
+      start: null
+      end: null
+    - character: "Orpah"
+      performer: "Ilene Tema"
+      person_id: "48136"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -217,12 +318,28 @@ people:
       role: "director"
       name: "Tyrone Guthrie"
       person_id: "106367"
+    - department: "direction"
+      role: "Director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
       person_id: "21829"
     - department: "design"
       role: "costume designer"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
       name: "Domingo A Rodriguez"
       person_id: "23864"
   producers:
@@ -232,6 +349,12 @@ people:
     - role: "producer"
       name: "Fred Coe"
       person_id: "36352"
+    - role: "Producer"
+      name: "Fred Coe"
+      person_id: "36352"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
   crew:
     - role: "stage manager"
       name: "George Thorn"
@@ -239,8 +362,36 @@ people:
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "Production Stage Manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Stage Manager"
+      name: "George Thorn"
+      person_id: "39476"
+    - role: "Stage Manager"
+      name: "Ken Costigan"
+      person_id: "63150"
+    - role: "Stage Manager"
+      name: "Tom Porter"
+      person_id: "105566"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ivor Francis"
+      person_id: "49162"
+      character: "Angel"
+    - role: "Replacement Performer"
+      name: "Bernard Chessler"
+      person_id: "9577"
+      character: "Jahleel; Zebah"
+    - role: "Replacement Performer"
+      name: "Aharon Meskin"
+      person_id: "1407"
+      character: "Malchiel"
+    - role: "Replacement Performer"
+      name: "Amnon Meskin"
+      person_id: "4316"
+      character: "Zebah"
 box_office:
   source: null
   first_week: null
@@ -330,11 +481,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -371,7 +519,8 @@ Gideon, a play by Paddy Chayefsky, is a seriocomic treatment of the story of Gid
 | Field | Value |
 | --- | --- |
 | Opened | 1961-11-09 |
-| Previewed from | — |
+| Previewed from | 1961-11-08 |
+| Previews | 2 |
 | Closed | 1962-06-02 |
 | Performances | 236 |
 | Intermissions | 0 |
@@ -392,6 +541,7 @@ No pre-Broadway engagement recorded.
 | Gideon | Douglas Campbell |
 | Helek | Martin Garner |
 | Hezekiah | Alan Manson |
+| Jahleel; Ozni | David Hooks |
 | Jether | Robert Weiss |
 | Joash | Mitchell Jason |
 | Malchiel | Marc Lenard |
@@ -404,6 +554,10 @@ No pre-Broadway engagement recorded.
 | Soldier | Amnon Meskin |
 | Soldier | Meir Ovadia |
 | Soldier | Bernard Chessler |
+| Unnamed role | Alan Bergmann |
+| Unnamed role | Douglas Campbell |
+| Unnamed role | Gerald Hiken |
+| Unnamed role | Ivor Francis |
 | Woman of Manasseh and Succoth | Florence Anglin |
 | Woman of Manasseh and Succoth | Gubi Mann |
 | Woman of Manasseh and Succoth | Ilene Tema |
@@ -417,7 +571,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abimelech | Amnon Meskin | Understudy/Swing |
+| Angel | David Hooks | Understudy/Swing |
+| Gideon | George Segal | Understudy/Swing |
+| Helek; Purah | Bernard Chessler | Understudy/Swing |
+| Hezekiah; Joash | Paul Marin | Understudy/Swing |
+| Jahleel; Zebah | Aharon Meskin | Understudy/Swing |
+| Malchiel | Alan Bergmann | Understudy/Swing |
+| Orpah | Ilene Tema | Understudy/Swing |
+| Ozni | Martin Garner | Understudy/Swing |
+| Shethulah; Zalmunna | Tom Klunis | Understudy/Swing |
+| Shillem | Victor Kilian | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angel | Ivor Francis | Replacement Performer |
+| Jahleel; Zebah | Bernard Chessler | Replacement Performer |
+| Malchiel | Aharon Meskin | Replacement Performer |
+| Zebah | Amnon Meskin | Replacement Performer |
 
 ## Music
 
@@ -427,6 +602,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tyrone Guthrie |
 | assistant to the director | Jack Merigold |
 | director | Tyrone Guthrie |
 
@@ -434,6 +610,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Domingo A Rodriguez |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Domingo A Rodriguez |
 | scenic designer | David Hays |
 
@@ -441,6 +620,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Al Jones, Ira Bernstein |
+| General Manager | Joseph Harris |
+| Press Assistant | Violet Welles |
+| Press Representative | Gertrude Kirschner, Tony Geiss |
+| Producer | Arthur Cantor, Fred Coe |
 | company manager | Al Jones |
 | general manager | Joseph Harris |
 | press assistant | Violet Welles |
@@ -452,6 +636,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Porter Van Zandt |
+| Stage Manager | George Thorn, Ken Costigan, Tom Porter |
 | production stage manager | Porter Van Zandt |
 | stage manager | George Thorn |
 
@@ -463,6 +649,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Folk Melodies and Dance Movement | Meir Ovadia |
+| Produced in Association with | Carnegie Productions, Inc. |
+| Writer | Paddy Chayefsky |
 | playwright | Paddy Chayefsky |
 
 ## Box Office
@@ -492,15 +681,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

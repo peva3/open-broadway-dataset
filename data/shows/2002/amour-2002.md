@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-09-21"
   opening: "2002-10-20"
   closing: "2002-11-03"
 counts:
@@ -114,7 +114,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Charles; Prosecutor"
+      performer: "Lewis Cleale"
+      person_id: "67007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Policeman; President of the Tribunal"
+      performer: "John Cunningham"
+      person_id: "57197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Advocate; Bertrand; Newsvendor"
+      performer: "Christopher Fitzgerald"
+      person_id: "18069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeleine"
+      performer: "Sarah E. Litzsinger"
+      person_id: "pbp-sarahelitzsinger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claire; Whore"
+      performer: "Nora Mae Lyng"
+      person_id: "85203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boss; Policeman"
+      performer: "Bill Nolte"
+      person_id: "11226"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Advocate; Bertrand; Dusoleil; Newsvendor; Painter"
+      performer: "Christian Borle"
+      person_id: "17807"
+      covers: null
+      start: null
+      end: null
+    - character: "Claire; Isabelle; Madeleine; Whore"
+      performer: "Jessica Hendy"
+      person_id: "55167"
+      covers: null
+      start: null
+      end: null
+    - character: "Isabelle"
+      performer: "Sarah E. Litzsinger"
+      person_id: "pbp-sarahelitzsinger"
+      covers: null
+      start: null
+      end: null
+    - character: "Boss; Charles; Doctor; Policeman; President of the Tribunal; Prosecutor"
+      performer: "Matthew Bennett"
+      person_id: "76661"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -132,6 +198,30 @@ people:
       person_id: "79352"
     - department: "music"
       role: "conductor"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Musical Director"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Conductor"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Antony Geralis"
+      person_id: "6390"
+    - department: "music"
+      role: "Composer"
+      name: "Michel Legrand"
+      person_id: "79352"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michel Legrand"
+      person_id: "79352"
+    - department: "music"
+      role: "Vocal Arrangements"
       name: "Todd Ellison"
       person_id: "105223"
     - department: "direction"
@@ -156,6 +246,26 @@ people:
       person_id: "68054"
     - department: "direction"
       role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jane Comfort"
+      person_id: "52515"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Darren Katz"
+      person_id: "21326"
+    - department: "direction"
+      role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
     - department: "design"
@@ -194,8 +304,57 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dona Granata"
+      person_id: "24149"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
   producers:
     - role: "producer"
+      name: "USA OSTAR Theatricals"
+      person_id: "106380"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Jean Doumanian"
+      person_id: "pbp-jeandoumanian"
+    - role: "Producer"
       name: "USA OSTAR Theatricals"
       person_id: "106380"
   crew:
@@ -208,7 +367,32 @@ people:
     - role: "production stage manager"
       name: "Leila Knox"
       person_id: "65846"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Leila Knox"
+      person_id: "65846"
+    - role: "Stage Manager"
+      name: "David Sugarman"
+      person_id: "22327"
+    - role: "Assistant Stage Manager"
+      name: "Jonathan Donahue"
+      person_id: "59121"
+  orchestra:
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Bass"
+      performer: "Mark Vanderpoel"
+      person_id: "74830"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ben Kono"
+      person_id: "9234"
+      chair: null
+    - instrument: "Shubert Organization Creative Projects Director"
+      performer: "D.S. Moynihan"
+      person_id: "pbp-dsmoynihan"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -348,12 +532,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -391,7 +572,8 @@ The musical is adapted from the 1943 short story Le Passe-Muraille by Marcel Aym
 | Field | Value |
 | --- | --- |
 | Opened | 2002-10-20 |
-| Previewed from | — |
+| Previewed from | 2002-09-21 |
+| Previews | unknown |
 | Closed | 2002-11-03 |
 | Performances | 17 |
 | Intermissions | 1 |
@@ -407,12 +589,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Advocate; Bertrand; Newsvendor | Christopher Fitzgerald |
 | Bertrand | Christian Borle |
 | Bertrand | Christopher Fitzgerald |
+| Boss; Policeman | Bill Nolte |
+| Charles; Prosecutor | Lewis Cleale |
+| Claire; Whore | Nora Mae Lyng |
+| Doctor; Policeman; President of the Tribunal | John Cunningham |
 | Dusoleil | Malcolm Gets |
 | Isabelle | Melissa Errico |
 | Madeleine | Jessica Hendy |
 | Madeleine | Sarah Litzsinger |
+| Madeleine | Sarah E. Litzsinger |
 | Painter | Norm Lewis |
 | Policeman | Bill Nolte |
 | Policeman | John Cunningham |
@@ -424,12 +612,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Advocate; Bertrand; Dusoleil; Newsvendor; Painter | Christian Borle | Understudy/Swing |
+| Boss; Charles; Doctor; Policeman; President of the Tribunal; Prosecutor | Matthew Bennett | Understudy/Swing |
+| Claire; Isabelle; Madeleine; Whore | Jessica Hendy | Understudy/Swing |
+| Isabelle | Sarah E. Litzsinger | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Antony Geralis |
+| Composer | Michel Legrand |
+| Conductor | Todd Ellison |
+| Musical Director | Todd Ellison |
+| Orchestrator | Michel Legrand |
+| Vocal Arrangements | Todd Ellison |
 | associate conductor | Antony Geralis |
 | composer | Michel Legrand |
 | conductor | Todd Ellison |
@@ -439,6 +642,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Darren Katz |
+| Associate Choreographer | Lisa Shriver |
+| Choreographer | Jane Comfort |
+| Director | James Lapine |
+| Fight Director | Rick Sordelet |
 | assistant choreographer | Lisa Shriver |
 | assistant director | Darren Katz |
 | choreographer | Jane Comfort |
@@ -450,6 +658,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | David Bullard |
+| Associate Costume Design | Brian Russman |
+| Associate Scenic Design | Orit Jacoby Carroll |
+| Costume Design | Dona Granata |
+| Hair Design | Tom Watson |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Scenic Design | Scott Pask |
+| Sound Design | Dan Moses Schreier |
+| Wig Design | Tom Watson |
 | assistant costume designer | Kate Jones |
 | assistant sound designer | David Bullard |
 | associate costume designer | Brian Russman |
@@ -464,6 +681,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Bernard Telsey |
+| Company Manager | Tom Senter |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Jim Randolph |
+| Producer | Jean Doumanian, The Shubert Organization, USA OSTAR Theatricals |
 | advertising | Inc. Serino Coyne |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Tom Senter |
@@ -476,18 +701,38 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jonathan Donahue |
+| Production Stage Manager | Leila Knox |
+| Stage Manager | David Sugarman |
 | assistant stage manager | Jonathan Donahue |
 | production stage manager | Leila Knox |
 | stage manager | David Sugarman |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Mark Vanderpoel |
+| Percussion | Bill Hayes |
+| Shubert Organization Creative Projects Director | D.S. Moynihan |
+| Woodwinds | Ben Kono |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Adapted from "Le Passe-Muraille" by | Marcel Aymé |
+| Dance Captain | Christian Borle |
+| English Adaptation | Jeremy Sams |
+| French Libretto | Didier van Cauwelaert |
+| Illusion Design | Jim Steinmeyer |
+| Lighting Assistant | Scott Davis |
+| Music Coordinator | Bill Hayes |
+| Music Copying | Peter Miller |
+| Music Preparation | Miller Music Services |
+| Photographer | Joan Marcus |
+| Pianist | Antony Geralis, Todd Ellison |
+| Production Supervisor | O'Donovan &amp; Bradford |
 | dance captain | Christian Borle |
 | librettist | Didier van Cauwelaert |
 | librettist (english) | Jeremy Sams |
@@ -539,13 +784,9 @@ Dusoleil's life, as well as Isabelle's and the other characters, takes a rich an
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

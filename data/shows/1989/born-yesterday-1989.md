@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-01-18"
   opening: "1989-01-29"
   closing: "1989-06-11"
 counts:
-  previews: null
+  previews: 13
   performances: 153
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,57 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Barber; A Waiter; Bellhop"
+      performer: "Paul Hebron"
+      person_id: "87681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bellhop; A Bootblack"
+      performer: "Gregory Jbara"
+      person_id: "41982"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Billie Dawn"
+      performer: "Charlotte Booker"
+      person_id: "17268"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed Devery; Harry Brock"
+      performer: "Robert Murch"
+      person_id: "94577"
+      covers: null
+      start: null
+      end: null
+    - character: "A Manicurist; Helen; Mrs. Hedges"
+      performer: "Pamela Pascoe"
+      person_id: "86667"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Verrall"
+      performer: "Paul Hebron"
+      person_id: "87681"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie Brock"
+      performer: "Gregory Jbara"
+      person_id: "41982"
+      covers: null
+      start: null
+      end: null
+    - character: "Senator Norval Hedges"
+      performer: "Ron Johnston"
+      person_id: "95635"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,6 +186,14 @@ people:
       role: "director"
       name: "Josephine Abady"
       person_id: "60127"
+    - department: "direction"
+      role: "Director"
+      name: "Josephine Abady"
+      person_id: "60127"
+    - department: "direction"
+      role: "Fight Choreographer"
+      name: "Terry Hinns"
+      person_id: "pbp-terryhinns"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -156,6 +214,26 @@ people:
       role: "sound designer"
       name: "Lia Vollack"
       person_id: "67100"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Potts"
+      person_id: "22152"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Sound Design"
+      name: "Lia Vollack"
+      person_id: "67100"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -166,11 +244,35 @@ people:
     - role: "associate producer"
       name: "Martha Wilson"
       person_id: "75185"
+    - role: "Producer"
+      name: "Jay H Fuchs"
+      person_id: "53283"
+    - role: "Producer"
+      name: "The Columbia Concerts Corporation"
+      person_id: "pbp-thecolumbiaconcertscorporation"
+    - role: "Producer"
+      name: "A Joseph Tandet"
+      person_id: "244"
+    - role: "Producer"
+      name: "Cleveland Play House"
+      person_id: "pbp-clevelandplayhouse"
+    - role: "Original Producer"
+      name: "Cleveland Play House"
+      person_id: "pbp-clevelandplayhouse"
+    - role: "Associate Producer"
+      name: "Martha Wilson"
+      person_id: "75185"
   crew:
     - role: "production stage manager"
       name: "Don Walters"
       person_id: "24135"
     - role: "stage manager"
+      name: "Peggy Peterson"
+      person_id: "88659"
+    - role: "Production Stage Manager"
+      name: "Donald Walters"
+      person_id: "24397"
+    - role: "Stage Manager"
       name: "Peggy Peterson"
       person_id: "88659"
   orchestra: []
@@ -323,11 +425,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -366,7 +465,8 @@ a successful 1950 film of the same name.
 | Field | Value |
 | --- | --- |
 | Opened | 1989-01-29 |
-| Previewed from | — |
+| Previewed from | 1989-01-18 |
+| Previews | 13 |
 | Closed | 1989-06-11 |
 | Performances | 153 |
 | Intermissions | 0 |
@@ -382,7 +482,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Barber; A Waiter; Bellhop | Paul Hebron |
 | A Bellhop | Gregory Jbara |
+| A Bellhop; A Bootblack | Gregory Jbara |
 | A Manicurist | Charlotte Booker |
 | Another Bellhop | Paul Hebron |
 | Billie Dawn | Madeline Kahn |
@@ -401,7 +503,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Manicurist; Helen; Mrs. Hedges | Pamela Pascoe | Understudy/Swing |
+| Billie Dawn | Charlotte Booker | Understudy/Swing |
+| Ed Devery; Harry Brock | Robert Murch | Understudy/Swing |
+| Eddie Brock | Gregory Jbara | Understudy/Swing |
+| Paul Verrall | Paul Hebron | Understudy/Swing |
+| Senator Norval Hedges | Ron Johnston | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -411,12 +524,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Josephine Abady |
+| Fight Choreographer | Terry Hinns |
 | director | Josephine Abady |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | J Roy Helland |
+| Lighting Design | Jeff Davis |
+| Scenic Design | David Potts |
+| Sound Design | Lia Vollack |
 | costume designer | Ann Roth |
 | hair designer | J Roy Helland |
 | lighting designer | "ii" Jeff Davis |
@@ -427,6 +547,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Associate Producer | Martha Wilson |
+| Casting | Michael Doyle Fender |
+| Company Manager | Douglas C Baker |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Jeffrey Richards Associates |
+| Original Producer | Cleveland Play House |
+| Producer | A Joseph Tandet, Cleveland Play House, Jay H Fuchs, The Columbia Concerts Corporation |
 | advertising | Inc. Attisano Levine |
 | associate producer | Martha Wilson |
 | casting | Michael Doyle Fender |
@@ -440,6 +568,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Donald Walters |
+| Stage Manager | Peggy Peterson |
 | production stage manager | Don Walters |
 | stage manager | Peggy Peterson |
 
@@ -451,6 +581,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| In Association with | Little Prince Productions, Ltd. |
+| Production Supervisor | John Tillinger |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Garson Kanin |
 | playwright | Garson Kanin |
 | production supervisor | John Tillinger |
 | technical supervisor | Inc. Theatrical Services |
@@ -493,13 +627,9 @@ An uncouth, corrupt rich junk dealer, Harry Brock, brings his showgirl mistress 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

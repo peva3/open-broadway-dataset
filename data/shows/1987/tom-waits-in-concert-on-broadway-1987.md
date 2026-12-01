@@ -14,7 +14,7 @@ dates:
   closing: "1987-10-18"
 counts:
   previews: null
-  performances: 0
+  performances: 7
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -43,6 +43,9 @@ people:
   creative: []
   producers:
     - role: "producer"
+      name: "Ron Delsener"
+      person_id: "95614"
+    - role: "Producer"
       name: "Ron Delsener"
       person_id: "95614"
   crew: []
@@ -110,8 +113,9 @@ sources:
 | --- | --- |
 | Opened | 1987-10-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1987-10-18 |
-| Performances | unknown |
+| Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Eugene O'Neill Theatre, New York |
@@ -133,6 +137,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,6 +157,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ron Delsener |
 | producer | Ron Delsener |
 
 ## Stage Crew

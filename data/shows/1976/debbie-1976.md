@@ -115,8 +115,20 @@ people:
       role: "musical director"
       name: "Tom Nygaard"
       person_id: "105538"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Nygaard"
+      person_id: "105538"
     - department: "direction"
       role: "director (staging)"
+      name: "Ron Lewis"
+      person_id: "95643"
+    - department: "direction"
+      role: "Staging"
+      name: "Ron Lewis"
+      person_id: "95643"
+    - department: "direction"
+      role: "Choreographer"
       name: "Ron Lewis"
       person_id: "95643"
     - department: "design"
@@ -131,12 +143,34 @@ people:
       role: "sound designer"
       name: "Trevor Jordan"
       person_id: "106141"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Billy Morris"
+      person_id: "11585"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jerry Grollnek"
+      person_id: "54937"
+    - department: "design"
+      role: "Sound Design"
+      name: "Trevor Jordan"
+      person_id: "106141"
+    - department: "design"
+      role: "Hair Design and Supervision"
+      name: "Pinky Babajian"
+      person_id: "pbp-pinkybabajian"
   producers:
     - role: "producer"
       name: "Raymax Productions"
       person_id: "91660"
+    - role: "Producer"
+      name: "Raymax Productions"
+      person_id: "91660"
   crew:
     - role: "production stage manager"
+      name: "Joe Lorden"
+      person_id: "56387"
+    - role: "Production Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
   orchestra: []
@@ -212,6 +246,7 @@ Her other films include The Singing Nun (1966), Divorce American Style (1967), W
 | --- | --- |
 | Opened | 1976-09-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-09-26 |
 | Performances | 14 |
 | Intermissions | 1 |
@@ -245,22 +280,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Tom Nygaard |
 | musical director | Tom Nygaard |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ron Lewis |
+| Staging | Ron Lewis |
 | director (staging) | Ron Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Hair Design and Supervision | Pinky Babajian |
+| Lighting Design | Jerry Grollnek |
+| Scenic Design | Billy Morris |
+| Sound Design | Trevor Jordan |
 | lighting designer | Jerry Grollnek |
 | scenic designer | Billy Morris |
 | sound designer | Trevor Jordan |
@@ -269,6 +315,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | John Springer Associates |
+| Press Representative | Louis Sica |
+| Producer | Raymax Productions |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Inc. Theatre Now |
 | general press representative | John Springer Associates |
@@ -279,6 +330,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joe Lorden |
 | production stage manager | Joe Lorden |
 
 ## Orchestra
@@ -289,6 +341,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conducted | Tom Nygaard |
+| Costumes and Gowns | Bob Mackie |
+| Music Contractor | Richard Hurwitz |
 | music contractor | Richard Hurwitz |
 
 ## Box Office

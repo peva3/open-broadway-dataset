@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-03-15"
   opening: "2008-04-24"
   closing: "2008-06-22"
 counts:
@@ -240,7 +240,166 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Pepper"
+      performer: "Carly Jibson"
+      person_id: "14580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Courtney Balan"
+      person_id: "19899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Whiffle"
+      performer: "Nick Blaemire"
+      person_id: "84645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Radio DJ"
+      performer: "Michael Buchanan"
+      person_id: "78501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Whiffle"
+      performer: "Colin Cunliffe"
+      person_id: "19308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Father Officer O'Brien"
+      performer: "Stacey Todd Holt"
+      person_id: "100750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff; Ensemble"
+      performer: "Marty Lawson"
+      person_id: "75419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Skippy Wagstaff"
+      performer: "Ryan Silverman"
+      person_id: "97562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Whiffle"
+      performer: "Peter Matthew Smith"
+      person_id: "89325"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Mona; Pepper"
+      performer: "Lisa Gajda"
+      person_id: "67984"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Michael D Jablonski"
+      person_id: "78575"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Brendan King"
+      person_id: "12742"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Lenora; Wanda"
+      performer: "Courtney Laine Mazza"
+      person_id: "19907"
+      covers: null
+      start: null
+      end: null
+    - character: "Wade \"Cry-Baby\" Walker"
+      performer: "Ryan Silverman"
+      person_id: "97562"
+      covers: null
+      start: null
+      end: null
+    - character: "Wade \"Cry-Baby\" Walker"
+      performer: "Eric Sciotto"
+      person_id: "31248"
+      covers: null
+      start: null
+      end: null
+    - character: "Allison; Lenora"
+      performer: "Allison Spratt"
+      person_id: "3885"
+      covers: null
+      start: null
+      end: null
+    - character: "Allison"
+      performer: "Cameron Adams"
+      person_id: "14034"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Vernon-Williams"
+      performer: "Laura Jordan"
+      person_id: "64941"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Vernon-Williams; Pepper"
+      performer: "Tory Ross"
+      person_id: "106020"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Stone"
+      performer: "Stacey Todd Holt"
+      person_id: "100750"
+      covers: null
+      start: null
+      end: null
+    - character: "Baldwin; Judge Stone"
+      performer: "Peter Matthew Smith"
+      person_id: "89325"
+      covers: null
+      start: null
+      end: null
+    - character: "Baldwin"
+      performer: "Colin Cunliffe"
+      person_id: "19308"
+      covers: null
+      start: null
+      end: null
+    - character: "Wanda"
+      performer: "Ashley Amber"
+      person_id: "7463"
+      covers: null
+      start: null
+      end: null
+    - character: "Dupree"
+      performer: "Eric L Christian"
+      person_id: "31185"
+      covers: null
+      start: null
+      end: null
+    - character: "Dupree"
+      performer: "Michael Buchanan"
+      person_id: "78501"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -258,6 +417,26 @@ people:
       person_id: "21615"
     - department: "music"
       role: "music arranger"
+      name: "Lynne Shankel"
+      person_id: "70517"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lynne Shankel"
+      person_id: "70517"
+    - department: "music"
+      role: "Conductor"
+      name: "Lynne Shankel"
+      person_id: "70517"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Christopher Jahnke"
+      person_id: "18099"
+    - department: "music"
+      role: "Incidental Music"
       name: "Lynne Shankel"
       person_id: "70517"
     - department: "direction"
@@ -280,6 +459,34 @@ people:
       role: "choreographer"
       name: "Rob Ashford"
       person_id: "93578"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Brokaw"
+      person_id: "74594"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Moritz von Stuelpnagel"
+      person_id: "81827"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Joey Pizzi"
+      person_id: "56667"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Spencer Liff"
+      person_id: "100685"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Chris Bailey"
+      person_id: "pbp-chrisbailey"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
     - department: "design"
       role: "assistant lighting designer"
       name: "Carrie J Wood"
@@ -332,6 +539,66 @@ people:
       role: "wig and hair designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Holly Cain"
+      person_id: "47139"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Lynn Bowling"
+      person_id: "70412"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Court Watson"
+      person_id: "19887"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Carrie J Wood"
+      person_id: "15117"
   producers:
     - role: "producer (in association with)"
       name: "Philip Morgaman"
@@ -342,6 +609,39 @@ people:
     - role: "producer"
       name: "Universal Pictures"
       person_id: "106438"
+    - role: "Music Producer"
+      name: "Steven M Gold"
+      person_id: "101680"
+    - role: "Producer"
+      name: "Adam Epstein"
+      person_id: "pbp-adamepstein"
+    - role: "Producer"
+      name: "Allan S. Gordon"
+      person_id: "pbp-allansgordon"
+    - role: "Producer"
+      name: "Elan McAllister"
+      person_id: "pbp-elanmcallister"
+    - role: "Producer"
+      name: "Brian Grazer"
+      person_id: "pbp-briangrazer"
+    - role: "Producer"
+      name: "James P. MacGilvray"
+      person_id: "pbp-jamespmacgilvray"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "Anne Caruso"
+      person_id: "pbp-annecaruso"
+    - role: "Producer"
+      name: "Adam S. Gordon"
+      person_id: "pbp-adamsgordon"
+    - role: "Producer"
+      name: "Latitude Link"
+      person_id: "pbp-latitudelink"
+    - role: "Producer"
+      name: "The Pelican Group"
+      person_id: "pbp-thepelicangroup"
   crew:
     - role: "stage manager"
       name: "Andrea O Saraffian"
@@ -355,6 +655,18 @@ people:
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Rolt Smith"
+      person_id: "95559"
+    - role: "Stage Manager"
+      name: "Andrea Saraffian"
+      person_id: "4600"
+    - role: "Assistant Stage Manager"
+      name: "Jennifer Slattery"
+      person_id: "pbp-jenniferslattery"
   orchestra:
     - instrument: "trumpet/flugelhorn"
       performer: "Brian O'Flaherty"
@@ -416,7 +728,87 @@ people:
       performer: "Steve Count"
       person_id: "101504"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 1"
+      performer: "Lynne Shankel"
+      person_id: "70517"
+      chair: null
+    - instrument: "Keyboard 2/Accordion"
+      performer: "Henry Aronson"
+      person_id: "45987"
+      chair: null
+    - instrument: "Acoustic & electric bass"
+      performer: "Steve Count"
+      person_id: "101504"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Seiver"
+      person_id: "pbp-sarahseiver"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Frank Pagano"
+      person_id: "35831"
+      chair: null
+    - instrument: "Guitar 1 (Electric/Acoustic/Harmonica/Banjo/Lap steel guitar)"
+      performer: "John Benthal"
+      person_id: "56892"
+      chair: null
+    - instrument: "Guitar 2 (Electric/Acoustic/Ukelele/Mandolin)"
+      performer: "Chris Biesterfeldt"
+      person_id: "17676"
+      chair: null
+    - instrument: "Percussion/Latin/Mallets/Toys/Timpani"
+      performer: "Joe Mowatt"
+      person_id: "56438"
+      chair: null
+    - instrument: "Reed 1 (Tenor sax/Clarinet/Flute/Piccolo)"
+      performer: "Scott Kreitzer"
+      person_id: "99008"
+      chair: null
+    - instrument: "Reed 2 (Alto sax/Clarinet/Bass Clarinet/Flute)"
+      performer: "Clifford Lyons"
+      person_id: "19092"
+      chair: null
+    - instrument: "Reed 3 (Baritone sax/Bass Clarinet/Clarinet/Flute/ Bassoon)"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dan Levine"
+      person_id: "20684"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Brian O'Flaherty"
+      person_id: "12923"
+      chair: null
+    - instrument: "Violin 1/Mandolin"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Violin 2/Mandolin"
+      performer: "Maxim Moston"
+      person_id: "77453"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Orlando Wells"
+      person_id: "86155"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Barry Danielian"
+      person_id: "8521"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Andrew Call"
+      person_id: "4667"
+      character: "Ensemble; Dupree; Wade \"Cry-Baby\" Walker"
+    - role: "Replacement Performer"
+      name: "Tory Ross"
+      person_id: "106020"
+      character: "Ensemble; Mona"
+    - role: "Replacement Performer"
+      name: "Sara Sheperd"
+      person_id: "98665"
+      character: "Ensemble; Mona"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-03-16"
@@ -580,11 +972,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -622,7 +1012,8 @@ The musical focuses on Baltimore teenager Allison Vernon-Williams, who is drawn 
 | Field | Value |
 | --- | --- |
 | Opened | 2008-04-24 |
-| Previewed from | — |
+| Previewed from | 2008-03-15 |
+| Previews | unknown |
 | Closed | 2008-06-22 |
 | Performances | 68 |
 | Intermissions | 1 |
@@ -639,6 +1030,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Allison | Elizabeth Stanley |
+| Bailiff; Ensemble | Marty Lawson |
 | Baldwin | Christopher J Hanke |
 | Dupree | Chester Gregory |
 | Ensemble | Spencer Liff |
@@ -655,16 +1047,24 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mayumi Miguel |
 | Ensemble | Michael Buchanan |
 | Ensemble | Peter Matthew Smith |
+| Ensemble; Father Officer O'Brien | Stacey Todd Holt |
+| Ensemble; Radio DJ | Michael Buchanan |
+| Ensemble; Skippy Wagstaff | Ryan Silverman |
+| Ensemble; Whiffle | Colin Cunliffe |
+| Ensemble; Whiffle | Nick Blaemire |
+| Ensemble; Whiffle | Peter Matthew Smith |
 | Judge Stone | Richard Poe |
 | Lenora | Alli Mauzey |
 | Mona | Tory Ross |
 | Mrs. Vernon-Williams | Harriet Harris |
+| Pepper | Carly Jibson |
 | Pepper Walker | Carly Jibson |
 | Performer | Brendan King |
 | Performer | Courtney Laine Mazza |
 | Performer | Lisa Gajda |
 | Performer | Michael D Jablonski |
 | Skippy Wagstaff | Ryan Silverman |
+| Unnamed role | Courtney Balan |
 | Wade "Cry-Baby" Walker | James Snyder |
 | Wanda | Lacey Kohl |
 | Whiffle | Nick Blaemire |
@@ -673,12 +1073,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Allison | Cameron Adams | Understudy/Swing |
+| Allison; Lenora | Allison Spratt | Understudy/Swing |
+| Baldwin | Colin Cunliffe | Understudy/Swing |
+| Baldwin; Judge Stone | Peter Matthew Smith | Understudy/Swing |
+| Dupree | Eric L Christian | Understudy/Swing |
+| Dupree | Michael Buchanan | Understudy/Swing |
+| Judge Stone | Stacey Todd Holt | Understudy/Swing |
+| Mrs. Vernon-Williams | Laura Jordan | Understudy/Swing |
+| Mrs. Vernon-Williams; Pepper | Tory Ross | Understudy/Swing |
+| Swing | Brendan King | Understudy/Swing |
+| Swing | Michael D Jablonski | Understudy/Swing |
+| Swing; Lenora; Wanda | Courtney Laine Mazza | Understudy/Swing |
+| Swing; Mona; Pepper | Lisa Gajda | Understudy/Swing |
+| Wade "Cry-Baby" Walker | Eric Sciotto | Understudy/Swing |
+| Wade "Cry-Baby" Walker | Ryan Silverman | Understudy/Swing |
+| Wanda | Ashley Amber | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Dupree; Wade "Cry-Baby" Walker | Andrew Call | Replacement Performer |
+| Ensemble; Mona | Tory Ross | Replacement Performer |
+| Ensemble; Mona | Sara Sheperd | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Henry Aronson |
+| Conductor | Lynne Shankel |
+| Incidental Music | Lynne Shankel |
+| Music Orchestrations | Christopher Jahnke |
+| Musical Director | Lynne Shankel |
 | composer | Adam Schlesinger |
 | dance music arranger | David Chase |
 | music arranger | Lynne Shankel |
@@ -688,6 +1118,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Chris Bailey, Spencer Liff |
+| Associate Choreographer | Joey Pizzi |
+| Associate Director | Moritz von Stuelpnagel |
+| Choreographer | Rob Ashford |
+| Director | Mark Brokaw |
+| Fight Director | Rick Sordelet |
 | associate choreographer | Joey Pizzi |
 | associate director | Moritz von Stuelpnagel |
 | choreographer | Rob Ashford |
@@ -698,6 +1134,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Court Watson, Holly Cain, Lynn Bowling |
+| Assistant Lighting Designer | Carrie J Wood |
+| Assistant Scenic Designer | Jeffrey Hinchee |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Designer | Keith Caggiano |
+| Costume Design | Catherine Zuber |
+| Hair Design | Tom Watson |
+| Lighting Design | Howell Binkley |
+| Make-Up Design | Randy Houston Mercer |
+| Scenic Design | Scott Pask |
+| Sound Design | Peter Hylenski |
+| Wig Design | Tom Watson |
 | assistant costume designer | Court Watson |
 | assistant lighting designer | Carrie J Wood |
 | assistant scenic designer | Jeffrey Hinchee |
@@ -716,6 +1165,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Christopher D'Angelo |
+| Casting | Telsey + Company |
+| Company Manager | Laura Kirspel |
+| General Manager | Alan Wasser, Allan Williams |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | HHC Marketing |
+| Music Producer | Steven M Gold |
+| Press Representative | Alyssa Hart, Billy Zavelson, Don Summa, Richard Kornberg |
+| Producer | Adam Epstein, Adam S. Gordon, Allan S. Gordon, Anne Caruso, Brian Grazer, Elan McAllister, James P. MacGilvray, Latitude Link, The Pelican Group, Universal Theatrical Group |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Christopher D'Angelo |
 | casting | Inc. Bernard Telsey Casting |
@@ -730,6 +1189,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jennifer Slattery |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Rolt Smith |
+| Stage Manager | Andrea Saraffian |
 | assistant stage manager | Jenny Slattery |
 | production manager | Juniper Street Productions |
 | production stage manager | Rolt Smith |
@@ -739,6 +1202,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Acoustic & electric bass | Steve Count |
+| Cello | Sarah Seiver |
+| Drums/Percussion | Frank Pagano |
+| Guitar 1 (Electric/Acoustic/Harmonica/Banjo/Lap steel guitar) | John Benthal |
+| Guitar 2 (Electric/Acoustic/Ukelele/Mandolin) | Chris Biesterfeldt |
+| Keyboard 1 | Lynne Shankel |
+| Keyboard 2/Accordion | Henry Aronson |
+| Percussion/Latin/Mallets/Toys/Timpani | Joe Mowatt |
+| Reed 1 (Tenor sax/Clarinet/Flute/Piccolo) | Scott Kreitzer |
+| Reed 2 (Alto sax/Clarinet/Bass Clarinet/Flute) | Clifford Lyons |
+| Reed 3 (Baritone sax/Bass Clarinet/Clarinet/Flute/ Bassoon) | Roger Rosenberg |
+| Trombone | Dan Levine |
+| Trumpet/Flugelhorn | Barry Danielian, Brian O'Flaherty |
+| Violin 1/Mandolin | Cenovia Cummins |
+| Violin 2/Mandolin | Maxim Moston |
+| Violin/Viola | Orlando Wells |
 | acoustic & electric bass | Steve Count |
 | cello | Sarah J Seiver |
 | drums/percussion | Frank Pagano |
@@ -759,6 +1238,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Courtney Laine Mazza |
+| Based on the Universal Pictures film written and directed by | John Waters |
+| Book | Mark O'Donnell, Thomas Meehan |
+| Creative Consultant | John Waters |
+| Dance Arrangements | David Chase |
+| Dance Captain | Spencer Liff |
+| Fight Captain | Brendan King |
+| Music Arrangements | Lynne Shankel |
+| Music Copying | Kaye Houston Music |
+| Musical Coordinator | John Miller |
+| Photographer | Joan Marcus |
+| Produced in Association with | Andrew Farber, Philip Morgaman, Richard Mishaan |
+| Rehearsal Pianist | Henry Aronson |
+| Songwriter | Adam Schlesinger, David Javerbaum |
+| Synthesizer Programmer | Randy Cohen |
+| World Premiere Produced | LaJolla Playhouse |
 | assistant dance captain | Courtney Laine Mazza |
 | bookwriter | Mark O'Donnell |
 | creative consultant | John Waters |
@@ -821,12 +1316,9 @@ Lenora, not actually pregnant, arrives with his "baby", a teddy bear, and states
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

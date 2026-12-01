@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-12-30"
   opening: "2002-01-14"
   closing: "2002-08-25"
 counts:
-  previews: null
+  previews: 5
   performances: 26
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2002-01-14"
       end: "2002-08-25"
@@ -49,6 +49,10 @@ people:
       role: "music arranger"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Musical Director"
+      name: "Wally Harper"
+      person_id: "108876"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -57,10 +61,32 @@ people:
       role: "lct director of marketing & special projects"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Marketing & Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Associate Director of Development"
+      name: "Rachel Norton"
+      person_id: "90861"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "stage manager"
       name: "Evan Ensign"
@@ -68,8 +94,22 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Evan Ensign"
+      person_id: "32703"
   orchestra:
     - instrument: "bass"
+      performer: "Jon Burr"
+      person_id: "59012"
+      chair: null
+    - instrument: "Piano"
+      performer: "Wally Harper"
+      person_id: "108876"
+      chair: null
+    - instrument: "Bass"
       performer: "Jon Burr"
       person_id: "59012"
       chair: null
@@ -196,7 +236,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -217,19 +256,20 @@ sources:
 
 # Mostly Sondheim
 
-*Original concert · opened 14 January 2002 at the Vivian Beaumont Theatre, New York*
+*Original concert · opened 14 January 2002 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2002-01-14 |
-| Previewed from | — |
+| Previewed from | 2001-12-30 |
+| Previews | 5 |
 | Closed | 2002-08-25 |
 | Performances | 26 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -248,10 +288,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Wally Harper |
 | lyricist | Jack Yellen |
 | music arranger | Wally Harper |
 
@@ -259,6 +304,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Artistic Director | Andre Bishop |
+| LCT Associate Director of Development | Rachel Norton |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing & Special Projects | Thomas Cott |
 | lct director of development | Hattie K Jutagir |
 | lct director of marketing & special projects | Thomas Cott |
 
@@ -270,6 +319,14 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Assistant Company Manager | Josh Lowenthal |
+| Company Manager | Gillian Roth |
+| LCT Associate General Manager | Adam Siegel |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | assistant company manager | Josh Lowenthal |
 | company manager | Gillian Roth |
 | lct general manager | Steven C Callahan |
@@ -280,6 +337,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Evan Ensign |
 | lct production manager | Jeff Hamlin |
 | stage manager | Evan Ensign |
 
@@ -287,12 +346,19 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Jon Burr |
+| Piano | Wally Harper |
 | bass | Jon Burr |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Anne Cattaneo |
+| Featured Songs | Cy Coleman, Harold Arlen, Hugh Martin, Irving Berlin, Jerry Bock, Lewis F Muir, Milton Ager, Stephen Sondheim, Walter Jurmann |
+| Featured Songs with Lyrics | Bob Bigelow, Carolyn Leigh, Charles Bates, EY Harburg, Gus Kahn, Irving Berlin, Jack Yellen, Johnny Mercer, L Wolfe Gilbert, Ralph Blane, Sheldon Harnick, Stephen Sondheim |
+| Music Arrangements | Wally Harper |
+| Production Consultant | Mahlon Kruse |
 | production consultant | Mahlon Kruse |
 
 ## Box Office
@@ -326,7 +392,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

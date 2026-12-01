@@ -107,10 +107,49 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Young Man; The Silent Boy"
+      performer: "John Alderman"
+      person_id: "56756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mother; Woman with Dog"
+      performer: "Vergel Cook"
+      person_id: "106957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Arab Chief; Jamie; The Young Opponent"
+      performer: "Ivan Dixon"
+      person_id: "49101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negrita"
+      performer: "Negrita"
+      person_id: "pbp-negrita"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gorky; The Factory Foreman"
+      performer: "Ronald Weyand"
+      person_id: "95822"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Carmen Capalbo"
+      person_id: "14604"
     - department: "design"
       role: "lighting designer"
       name: "Lee Watson"
@@ -123,8 +162,26 @@ people:
       role: "scenic designer"
       name: "William Pitkin"
       person_id: "111320"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "producer"
+      name: "Stanley Chase"
+      person_id: "100854"
+    - role: "Producer"
+      name: "Carmen Capalbo"
+      person_id: "14604"
+    - role: "Producer"
       name: "Stanley Chase"
       person_id: "100854"
   crew:
@@ -134,7 +191,25 @@ people:
     - role: "stage manager"
       name: "John Weaver"
       person_id: "58800"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Chuck Smith"
+      person_id: "18228"
+    - role: "Stage Manager"
+      name: "John Weaver"
+      person_id: "58800"
+  orchestra:
+    - instrument: "Clarinet/Saxophone"
+      performer: "Emery Davis"
+      person_id: "pbp-emerydavis"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Brad Spinney"
+      person_id: "pbp-bradspinney"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Al Stewart"
+      person_id: "pbp-alstewart"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -185,7 +260,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -222,6 +296,7 @@ The Cave Dwellers is a dramatic stage play written by American playwright Willia
 | --- | --- |
 | Opened | 1957-10-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-01-11 |
 | Performances | 97 |
 | Intermissions | 0 |
@@ -238,13 +313,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Young Man | John Alderman |
+| A Young Man; The Silent Boy | John Alderman |
 | An Arab Chief | Ivan Dixon |
+| An Arab Chief; Jamie; The Young Opponent | Ivan Dixon |
+| Gorky; The Factory Foreman | Ronald Weyand |
+| Negrita | Negrita |
 | The Duke | Wayne Morris |
 | The Factory Foreman | Ronald Weyand |
 | The Father | Gerald Hiken |
 | The Girl | Susan Harrison |
 | The King | Barry Jones |
 | The Mother | Vergel Cook |
+| The Mother; Woman with Dog | Vergel Cook |
 | The Queen | Eugenie Leontovich |
 | The Young Queen | Francine Amdur |
 | Wrecking Crew Boss | Clifton James |
@@ -255,18 +335,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Carmen Capalbo |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Lee Watson |
+| Scenic Design | William Pitkin |
 | costume designer | Ruth Morley |
 | lighting designer | Lee Watson |
 | scenic designer | William Pitkin |
@@ -275,6 +364,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Waxman |
+| Press Representative | Lenny Traube, Samuel J Friedman, Shirley Herz |
+| Producer | Carmen Capalbo, Stanley Chase |
 | press representative | Samuel J Friedman |
 | producer | Stanley Chase |
 
@@ -282,17 +374,26 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Chuck Smith |
+| Stage Manager | John Weaver |
 | production stage manager | Chuck Smith |
 | stage manager | John Weaver |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Clarinet/Saxophone | Emery Davis |
+| Percussion | Brad Spinney |
+| Trumpet | Al Stewart |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Leader/Pianist | Norman Secon |
+| Music | Bernardo Ségall |
+| Writer | William Saroyan |
 | playwright | William Saroyan |
 
 ## Box Office
@@ -321,7 +422,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

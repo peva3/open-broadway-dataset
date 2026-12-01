@@ -156,6 +156,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Henstridge"
+      performer: "Albert G Andrews"
+      person_id: "2083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Ewen"
+      performer: "Edmond O'Brien"
+      person_id: "89518"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,12 +178,23 @@ people:
       role: "director (staging)"
       name: "Auriol Lee"
       person_id: "7767"
+    - department: "direction"
+      role: "Staging"
+      name: "Auriol Lee"
+      person_id: "7767"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -246,6 +271,7 @@ It is unrelated to the film of the same title, which is based on a 1944 novel by
 | --- | --- |
 | Opened | 1940-02-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-03-09 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -270,12 +296,14 @@ No pre-Broadway engagement recorded.
 | Martin Reardo | Neil Fitzgerald |
 | Morgan | Edmond Stevens |
 | Mr. Henstridge | A G Andrews |
+| Mr. Henstridge | Albert G Andrews |
 | Mr. Monckton | Reynolds Denniston |
 | Mr. Rolleston | Franklyn Fox |
 | Mr. Williams | Harry Sothern |
 | Mrs. Henstridge | Esther Mitchell |
 | Mrs. Lake | Bettina Cerf |
 | Mrs. Williams | Margaret Moffat |
+| Robert Ewen | Edmond O'Brien |
 | Robert Ewen | Edmond O'Brien |
 | Rogers | Lowell Gilmore |
 | Second Officer | William Packer |
@@ -286,6 +314,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -294,18 +326,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Auriol Lee |
 | director (staging) | Auriol Lee |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -320,6 +355,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Van+Druten |
 | playwright | John Van+Druten |
 
 ## Box Office

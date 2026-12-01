@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-02-18"
   opening: "1968-02-29"
   closing: "1968-04-06"
 counts:
-  previews: null
+  previews: 4
   performances: 44
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1968-02-29"
       end: "1968-04-06"
@@ -261,7 +261,80 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Priest; Trojan"
+      performer: "Charles Burks"
+      person_id: "16025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant"
+      performer: "Northern J Calloway"
+      person_id: "85544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anchises"
+      performer: "Al Corbin"
+      person_id: "pbp-alcorbin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polyxene [Alternate]"
+      performer: "Eileen Dolphin"
+      person_id: "28742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trojan"
+      performer: "Thomas A Kelly"
+      person_id: "104325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polyxene [Alternate]"
+      performer: "Rebecca Symonds"
+      person_id: "91901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Jennifer West"
+      person_id: "pbp-jenniferwest"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hector"
+      performer: "John Braden"
+      person_id: "56950"
+      covers: null
+      start: null
+      end: null
+    - character: "Paris"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      covers: null
+      start: null
+      end: null
+    - character: "Andromache"
+      performer: "Winifred Mann"
+      person_id: "111968"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassandra; Hecuba"
+      performer: "Shirley Jac Wagner"
+      person_id: "99920"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -269,8 +342,16 @@ people:
       role: "composer (incidental music)"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "direction"
       role: "director"
+      name: "Anthony Quayle"
+      person_id: "6243"
+    - department: "direction"
+      role: "Director"
       name: "Anthony Quayle"
       person_id: "6243"
     - department: "design"
@@ -285,10 +366,25 @@ people:
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "stage manager"
       name: "Barbara Mae Phillips"
@@ -296,6 +392,12 @@ people:
     - role: "production stage manager"
       name: "James Kershaw"
       person_id: "51750"
+    - role: "Production Stage Manager [Paris]"
+      name: "James Kershaw"
+      person_id: "51750"
+    - role: "Stage Manager [Paris]"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
   orchestra: []
   replacements: []
 box_office:
@@ -327,12 +429,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -351,19 +450,20 @@ sources:
 
 # Tiger at the Gates
 
-*Revival play · opened 29 February 1968 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 29 February 1968 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1968-02-29 |
-| Previewed from | — |
+| Previewed from | 1968-02-18 |
+| Previews | 4 |
 | Closed | 1968-04-06 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -377,9 +477,11 @@ No pre-Broadway engagement recorded.
 | A Topman | John Braden |
 | Abneos | Edgar Daniels |
 | Ajax | Ronald Weyand |
+| Anchises | Al Corbin |
 | Andromache | Winifred Mann |
 | Andromache | M'el Dowd |
 | Attendant | Northern Calloway |
+| Attendant | Northern J Calloway |
 | Busiris | Richard Clarke |
 | Cassandra | Diana Sands |
 | Demekos | Howard St John |
@@ -387,6 +489,7 @@ No pre-Broadway engagement recorded.
 | Hector | Philip Bosco |
 | Hecuba | Aline MacMahon |
 | Helen | "ii" Jennifer West |
+| Helen | Jennifer West |
 | Lady in Waiting | Janet League |
 | Lady in Waiting | Sandy Rochelle |
 | Laundress | Diane Kagan |
@@ -397,9 +500,13 @@ No pre-Broadway engagement recorded.
 | Paris | Dennis Cooney |
 | Polyxene | Eileen Dolphin |
 | Polyxene | Rebecca Symonds |
+| Polyxene [Alternate] | Eileen Dolphin |
+| Polyxene [Alternate] | Rebecca Symonds |
 | Priam | Roger De+Koven |
 | Priest | Earl Montgomery |
+| Priest; Trojan | Charles Burks |
 | Troilus | Bruce Davison |
+| Trojan | Thomas A Kelly |
 | Trojan | Charles Burks |
 | Trojan | Christopher Kelly |
 | Trojan | Daniel Sullivan |
@@ -412,24 +519,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andromache | Winifred Mann | Understudy/Swing |
+| Cassandra; Hecuba | Shirley Jac Wagner | Understudy/Swing |
+| Hector | John Braden | Understudy/Swing |
+| Paris | Richard Clarke | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Anthony Quayle |
 | director | Anthony Quayle |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Fred Voelpel |
+| Lighting Design | John Gleason |
+| Scenic Design | David Hays |
 | costume designer | Fred Voelpel |
 | lighting designer | John Gleason |
 | scenic designer | David Hays |
@@ -438,12 +559,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager [Paris] | James Kershaw |
+| Stage Manager [Paris] | Barbara Mae Phillips |
 | production stage manager | James Kershaw |
 | stage manager | Barbara Mae Phillips |
 
@@ -455,6 +579,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jean Giraudoux |
 | playwright | Jean Giraudoux |
 
 ## Box Office
@@ -475,8 +600,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -484,7 +607,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

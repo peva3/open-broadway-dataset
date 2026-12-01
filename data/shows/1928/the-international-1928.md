@@ -211,6 +211,7 @@ The International is a play by the American playwright John Howard Lawson. It wa
 | --- | --- |
 | Opened | 1928-01-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 27 |
 | Intermissions | 0 |
@@ -245,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

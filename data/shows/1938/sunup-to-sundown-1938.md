@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1938-02-01"
       end: null
@@ -289,6 +289,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Stanley"
+      performer: "Sidney Lumet"
+      person_id: "100125"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -297,12 +304,23 @@ people:
       role: "director (staging)"
       name: "Joseph Losey"
       person_id: "59780"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Losey"
+      person_id: "59780"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
+      name: "DA Doran"
+      person_id: "20384"
+    - role: "Producer"
       name: "DA Doran"
       person_id: "20384"
   crew: []
@@ -363,7 +381,7 @@ sources:
 
 # Sunup to Sundown
 
-*Original play · opened 01 February 1938 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 01 February 1938 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -371,11 +389,12 @@ sources:
 | --- | --- |
 | Opened | 1938-02-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -421,6 +440,7 @@ No pre-Broadway engagement recorded.
 | Rosa | Frances Dworkin |
 | Sam Fitch | Percy Kilbride |
 | Slim | Earl J Brisgal |
+| Stanley | Sidney Lumet |
 | Stanley | Sydney Lumet |
 | Tessie | Sylvia Florant |
 
@@ -430,6 +450,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -438,18 +462,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Losey |
 | director (staging) | Joseph Losey |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | DA Doran |
 | producer | DA Doran |
 
 ## Stage Crew
@@ -464,6 +491,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Francis Edwards Faragoh |
 | playwright | Francis Edwards Faragoh |
 
 ## Box Office

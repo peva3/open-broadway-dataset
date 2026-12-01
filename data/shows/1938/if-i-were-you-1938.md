@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-01-24"
-  closing: null
+  closing: "1938-01-29"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1938-01-24"
-      end: null
+      end: "1938-01-29"
       note: null
   pre_broadway:
     flagged: false
@@ -108,12 +108,23 @@ people:
       role: "director (staging)"
       name: "Benn W Levy"
       person_id: "9463"
+    - department: "direction"
+      role: "Staging"
+      name: "Benn W Levy"
+      person_id: "9463"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Paul Hervey Fox"
+      person_id: "87691"
+    - role: "Producer"
       name: "Paul Hervey Fox"
       person_id: "87691"
   crew: []
@@ -152,7 +163,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -182,12 +192,13 @@ sources:
 | --- | --- |
 | Opened | 1938-01-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-01-29 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -214,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -222,18 +237,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Benn W Levy |
 | director (staging) | Benn W Levy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Paul Hervey Fox |
 | producer | Paul Hervey Fox |
 
 ## Stage Crew
@@ -248,6 +266,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From an Idea in a Novel by | Thorne Smith |
+| Writer | Benn W Levy, Paul Hervey Fox |
 | playwright | Benn W Levy |
 
 ## Box Office
@@ -268,7 +288,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,13 +7,13 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-10-09"
   opening: "1990-10-17"
-  closing: null
+  closing: "1991-06-30"
 counts:
-  previews: null
+  previews: 6
   performances: 216
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Neil Simon Theatre"
       city: "New York"
       start: "1990-10-17"
-      end: null
+      end: "1991-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Opening Sequence Director"
+      name: "David Niles"
+      person_id: "pbp-davidniles"
     - department: "design"
       role: "sound designer"
       name: "Bruce Cameron"
@@ -49,6 +53,14 @@ people:
       role: "lighting designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bruce D Cameron"
+      person_id: "13148"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -56,8 +68,17 @@ people:
     - role: "executive producer"
       name: "Jyll Rosenfeld"
       person_id: "61634"
+    - role: "Producer"
+      name: "Old Friends Group, Inc."
+      person_id: "pbp-oldfriendsgroupinc"
+    - role: "Executive Producer"
+      name: "Jyll Rosenfeld"
+      person_id: "61634"
   crew:
     - role: "production stage manager"
+      name: "Don Myers"
+      person_id: "24053"
+    - role: "Production Stage Manager"
       name: "Don Myers"
       person_id: "24053"
   orchestra: []
@@ -284,8 +305,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -314,13 +333,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1990-10-17 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1990-10-09 |
+| Previews | 6 |
+| Closed | 1991-06-30 |
 | Performances | 216 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Neil Simon Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -338,18 +358,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Opening Sequence Director | David Niles |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Neil Peter Jampolis |
+| Sound Design | Bruce D Cameron |
 | lighting designer | Neil Peter Jampolis |
 | sound designer | Bruce Cameron |
 
@@ -357,6 +385,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Kathy Lowe |
+| Executive Producer | Jyll Rosenfeld |
+| General Manager | Joseph Harris |
+| General Press Representative | Zarem Inc. |
+| Producer | Old Friends Group, Inc. |
 | advertising | Inc. Serino Coyne |
 | company manager | Kathleen M Lowe |
 | executive producer | Jyll Rosenfeld |
@@ -368,6 +402,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Don Myers |
 | production stage manager | Don Myers |
 
 ## Orchestra
@@ -378,6 +413,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | Neil Peter Jampolis |
+| Technical Supervisor | Harris Production Services |
+| Writer | Jackie Mason |
 | playwright | Jackie Mason |
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -413,8 +451,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

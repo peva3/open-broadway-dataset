@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-09-22"
   opening: "1974-09-24"
   closing: "1975-02-08"
 counts:
-  previews: null
+  previews: 2
   performances: 160
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1974-09-24"
       end: "1975-02-08"
@@ -149,12 +149,66 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Michael Zaslow"
+      person_id: "79310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sookey"
+      performer: "Sarallen"
+      person_id: "pbp-sarallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Brick"
+      performer: "Michael Zaslow"
+      person_id: "79310"
+      covers: null
+      start: null
+      end: null
+    - character: "Mae; Maggie"
+      performer: "Caroline McWilliams"
+      person_id: "14934"
+      covers: null
+      start: null
+      end: null
+    - character: "Dixie"
+      performer: "Amy Borress"
+      person_id: "4341"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Mama"
+      performer: "Carol Gustafson"
+      person_id: "14730"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Baugh; Rev. Tooker"
+      performer: "Robert Horen"
+      person_id: "94261"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Daddy"
+      performer: "William Larsen"
+      person_id: "111041"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Kahn"
+      person_id: "78828"
+    - department: "direction"
+      role: "Director"
       name: "Michael Kahn"
       person_id: "78828"
     - department: "design"
@@ -169,6 +223,18 @@ people:
       role: "lighting designer"
       name: "Marc B Weiss"
       person_id: "71979"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -176,11 +242,23 @@ people:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Original Producer"
+      name: "The American Shakespeare Theatre"
+      person_id: "pbp-theamericanshakespearetheatre"
   crew:
     - role: "production stage manager"
       name: "Edward P Dimond"
       person_id: "28188"
     - role: "stage manager"
+      name: "Robert Horen"
+      person_id: "94261"
+    - role: "Stage Manager"
+      name: "Edward P Dimond"
+      person_id: "28188"
+    - role: "Stage Manager"
       name: "Robert Horen"
       person_id: "94261"
   orchestra: []
@@ -229,11 +307,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -258,7 +333,7 @@ sources:
 
 # Cat on a Hot Tin Roof
 
-*Revival play · opened 24 September 1974 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 24 September 1974 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -271,12 +346,13 @@ Williams made substantial excisions and alterations to the play for a revival in
 | Field | Value |
 | --- | --- |
 | Opened | 1974-09-24 |
-| Previewed from | — |
+| Previewed from | 1974-09-22 |
+| Previews | 2 |
 | Closed | 1975-02-08 |
 | Performances | 160 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -304,12 +380,25 @@ No pre-Broadway engagement recorded.
 | Maggie | Elizabeth Ashley |
 | Rev. Tooker | Wyman Pendleton |
 | Sookey | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Sookey | Sarallen |
+| Unnamed role | Michael Zaslow |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Big Daddy | William Larsen | Understudy/Swing |
+| Big Mama | Carol Gustafson | Understudy/Swing |
+| Brick | Michael Zaslow | Understudy/Swing |
+| Dixie | Amy Borress | Understudy/Swing |
+| Dr. Baugh; Rev. Tooker | Robert Horen | Understudy/Swing |
+| Mae; Maggie | Caroline McWilliams | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -319,12 +408,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Kahn |
 | director | Michael Kahn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | John Conklin |
 | costume designer | Jane Greenwood |
 | lighting designer | Marc B Weiss |
 | scenic designer | John Conklin |
@@ -333,6 +426,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Associate Press Representative | Patricia Krawitz |
+| Company Manager | Richard E. Schneider |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
+| Original Producer | The American Shakespeare Theatre |
+| Producer | The American National Theatre and Academy |
 | advertising | Lawrence Weiner And Associates |
 | associate press representative | Patricia McLean Krawitz |
 | general manager | Oscar Olesen |
@@ -344,6 +444,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Edward P Dimond, Robert Horen |
 | production stage manager | Edward P Dimond |
 | stage manager | Robert Horen |
 
@@ -355,6 +456,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -388,14 +491,12 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

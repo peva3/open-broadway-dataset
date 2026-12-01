@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1954-10-28"
       end: "1955-02-12"
@@ -87,6 +87,10 @@ people:
       role: "director"
       name: "Joseph Anthony"
       person_id: "59389"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Anthony"
+      person_id: "59389"
     - department: "design"
       role: "costume designer"
       name: "Bolasni"
@@ -95,6 +99,18 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Saul Bolasni"
+      person_id: "pbp-saulbolasni"
   producers:
     - role: "producer"
       name: "Ethel Linder Reiner"
@@ -102,6 +118,9 @@ people:
     - role: "producer (in association with)"
       name: "Hope Abelson"
       person_id: "47223"
+    - role: "Producer"
+      name: "Ethel Reiner"
+      person_id: "32170"
   crew:
     - role: "assistant stage manager"
       name: "Frank J Perry"
@@ -109,6 +128,12 @@ people:
     - role: "stage manager"
       name: "William Watts"
       person_id: "111685"
+    - role: "Stage Manager"
+      name: "William Watts"
+      person_id: "111685"
+    - role: "Assistant Stage Manager"
+      name: "Frank J Perry"
+      person_id: "35602"
   orchestra: []
   replacements: []
 box_office:
@@ -164,7 +189,7 @@ sources:
 
 # The Rainmaker
 
-*Original production · opened 28 October 1954 at the Cort Theatre (Broadway), New York*
+*Original production · opened 28 October 1954 at the Cort Theatre, New York*
 
 ## Run
 
@@ -172,11 +197,12 @@ sources:
 | --- | --- |
 | Opened | 1954-10-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-02-12 |
 | Performances | 125 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -201,6 +227,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -209,12 +239,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Saul Bolasni |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Bolasni |
 | scenic designer | Ralph Alswang |
 
@@ -222,6 +256,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph Moss |
+| General Manager | Thomas Hammond |
+| Press Representative | Ben Washer |
+| Producer | Ethel Reiner |
 | company manager | Joseph Moss |
 | general manager | Thomas Hammond |
 | press representative | Ben Washer |
@@ -232,6 +270,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank J Perry |
+| Stage Manager | William Watts |
 | assistant stage manager | Frank J Perry |
 | stage manager | William Watts |
 
@@ -243,6 +283,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association with | Hope Abelson |
+| Writer | N Richard Nash |
 | assistant to mr. hammond | Ruth Popiel |
 | playwright | N Richard Nash |
 | production assistant | Richard Heimann |

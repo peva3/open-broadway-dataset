@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-12-31"
-  closing: null
+  closing: "1929-02-01"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1928-12-31"
-      end: null
+      end: "1929-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hortense; Lady Dedlock"
+      performer: "Margaret Anglin"
+      person_id: "72274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable Gregory; Mr. Guppy"
+      performer: "Francis Compton"
+      person_id: "34979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable Neckert; Harold Skimpole"
+      performer: "Edward Cooper"
+      person_id: "27785"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,8 +199,18 @@ people:
       role: "director (staging)"
       name: "Margaret Anglin"
       person_id: "72274"
+    - department: "direction"
+      role: "Staging"
+      name: "Margaret Anglin"
+      person_id: "72274"
   producers:
     - role: "producer"
+      name: "Murray Phillips"
+      person_id: "83055"
+    - role: "Producer"
+      name: "Jules J Leventhal"
+      person_id: "60868"
+    - role: "Producer"
       name: "Murray Phillips"
       person_id: "83055"
   crew: []
@@ -218,7 +249,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -248,12 +278,13 @@ sources:
 | --- | --- |
 | Opened | 1928-12-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-02-01 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -266,9 +297,12 @@ No pre-Broadway engagement recorded.
 | A Link Boy | Charles Dill |
 | Allan Dedlock | Robert Harrigan |
 | Constable Gregory | Francis Compton |
+| Constable Gregory; Mr. Guppy | Francis Compton |
+| Constable Neckert; Harold Skimpole | Edward Cooper |
 | Esther Summerson | Margaret Shackelford |
 | Harold Skimpole | Edward Cooper |
 | Hortense | Margaret Anglin |
+| Hortense; Lady Dedlock | Margaret Anglin |
 | Inspector Bucket | Hubert Druce |
 | Jahn Jarndyce | Thomas Holding |
 | James | William Evill |
@@ -290,6 +324,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -298,6 +336,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Margaret Anglin |
 | director (staging) | Margaret Anglin |
 
 ## Design
@@ -308,6 +347,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jules J Leventhal, Murray Phillips |
 | producer | Murray Phillips |
 
 ## Stage Crew
@@ -322,6 +362,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the novel "Bleak House") | Charles Dickens |
+| Writer | Paul Kester |
 | playwright | Paul Kester |
 
 ## Box Office
@@ -342,7 +384,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

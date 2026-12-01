@@ -122,6 +122,10 @@ people:
       role: "director (staging)"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Staging"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "costume designer"
       name: "Eleanore Goldsmith"
@@ -130,8 +134,23 @@ people:
       role: "scenic designer"
       name: "Leo Kerz"
       person_id: "66098"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eleanore Goldsmith"
+      person_id: "29222"
   producers:
     - role: "producer"
+      name: "Lee Sabinson"
+      person_id: "65720"
+    - role: "Producer"
       name: "Lee Sabinson"
       person_id: "65720"
   crew: []
@@ -199,6 +218,7 @@ sources:
 | --- | --- |
 | Opened | 1949-03-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-04-09 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -233,6 +253,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -241,12 +265,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eleanore Goldsmith |
+| Lighting Design | Leo Kerz |
+| Scenic Design | Leo Kerz |
 | costume designer | Eleanore Goldsmith |
 | scenic designer | Leo Kerz |
 
@@ -254,6 +282,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
+| Producer | Lee Sabinson |
 | press representative | Harvey B Sabinson |
 | producer | Lee Sabinson |
 
@@ -269,6 +299,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dalton Trumbo |
 | playwright | Dalton Trumbo |
 
 ## Box Office

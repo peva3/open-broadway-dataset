@@ -100,7 +100,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Emily Hilburt"
+      performer: "Annie Ives"
+      person_id: "6046"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "William Callan"
+      person_id: "110349"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Jack Cannon"
+      person_id: "50122"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Gertrude Corey"
+      person_id: "40199"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Connie Simmons"
+      person_id: "19475"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,10 +139,22 @@ people:
       role: "composer (incidental music)"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Sol Kaplan"
+      person_id: "100470"
     - department: "direction"
       role: "director"
       name: "Jed Horner"
       person_id: "54128"
+    - department: "direction"
+      role: "Director"
+      name: "Jed Horner"
+      person_id: "54128"
+    - department: "direction"
+      role: "Director"
+      name: "Warren Enters"
+      person_id: "109497"
     - department: "design"
       role: "scenic designer"
       name: "Paul Morrison"
@@ -120,6 +163,18 @@ people:
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
       person_id: "94480"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
   producers:
     - role: "producer (in association with)"
       name: "Louis D'Almeida"
@@ -127,10 +182,19 @@ people:
     - role: "producer"
       name: "Richard W Krakauer"
       person_id: "93230"
+    - role: "Producer"
+      name: "Richard W Krakauer"
+      person_id: "93230"
   crew:
     - role: "stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "Production Stage Manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Stage Manager"
+      name: "William Callan"
+      person_id: "110349"
   orchestra: []
   replacements: []
 box_office:
@@ -162,11 +226,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -201,6 +263,7 @@ Masquerade (Russian: Маскарад) is a verse play written in 1835 by the Ru
 | --- | --- |
 | Opened | 1959-03-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-03-16 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -221,6 +284,7 @@ No pre-Broadway engagement recorded.
 | Isabel Chamberlain | Glenda Farrell |
 | Jess Grenville | Gene Lyons |
 | Mrs. Emily Hilburt | Anne Ives |
+| Mrs. Emily Hilburt | Annie Ives |
 | Oliver Casey | Donald Cook |
 | Performer | William Callan |
 | Performer | Constance Simmons |
@@ -231,24 +295,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | William Callan | Understudy/Swing |
+| Understudy | Connie Simmons | Understudy/Swing |
+| Understudy | Gertrude Corey | Understudy/Swing |
+| Understudy | Jack Cannon | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Sol Kaplan |
 | composer (incidental music) | Sol Kaplan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jed Horner, Warren Enters |
 | director | Jed Horner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Mackintosh |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | costume designer | "ii" Robert Mackintosh |
 | scenic designer | Paul Morrison |
 
@@ -256,6 +334,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward Choate |
+| General Manager | Herman Bernstein |
+| Press Representative | Ben Kornzweig, Karl N Bernstein, Robert E Feinberg |
+| Producer | Richard W Krakauer |
 | company manager | Edward Choate |
 | general manager | Herman Bernstein |
 | press representative | Ben Kornzweig |
@@ -266,6 +348,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Herman Shapiro |
+| Stage Manager | William Callan |
 | stage manager | Herman Shapiro |
 
 ## Orchestra
@@ -276,6 +360,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Louis D'Almeida |
+| Writer | Sigmund Miller |
 | playwright | Sigmund Miller |
 
 ## Box Office
@@ -297,14 +383,13 @@ The hero of the drama, Arbenin, is a wealthy middle-aged man endowed with a rebe
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

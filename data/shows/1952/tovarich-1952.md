@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Billposter; Martelleau"
+      performer: "Arny Freeman"
+      person_id: "6764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise (the Cook)"
+      performer: "Edna Preston"
+      person_id: "27529"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,16 +157,30 @@ people:
       role: "director (staging)"
       name: "Harry Horner"
       person_id: "44060"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Horner"
+      person_id: "99427"
     - department: "design"
       role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "stage manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Stage Manager"
       name: "Bernard Gersten"
       person_id: "9601"
   orchestra: []
@@ -218,6 +246,7 @@ sources:
 | --- | --- |
 | Opened | 1952-05-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-05-25 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -234,6 +263,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Billposter | Arny Freeman |
+| Billposter; Martelleau | Arny Freeman |
 | Charles Dupont | Romney Brent |
 | Chauffourier-Debieff | Raymond Bramley |
 | Commissar Gorotchenko | Luther Adler |
@@ -244,6 +274,7 @@ No pre-Broadway engagement recorded.
 | Grand Duchess Tatiana Petrovna | Uta Hagen |
 | Helene Dupont | Pat Crowley |
 | Louise | Edna Preston |
+| Louise (the Cook) | Edna Preston |
 | Madame Chauffourier-Dubieff | Julia Adler |
 | Madame Van Hemert | Elizabeth Dillon |
 | Olga | Sudie Bond |
@@ -255,6 +286,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -263,24 +298,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Horner |
 | director (staging) | Harry Horner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
 | costume designer | Noel Taylor |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Bernard Gersten |
 | stage manager | Bernard Gersten |
 
 ## Orchestra
@@ -291,6 +330,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Robert E Sherwood |
+| Writer | Jacques Deval |
 | playwright | Jacques Deval |
 
 ## Box Office

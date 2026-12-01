@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-27"
-  closing: null
+  closing: "1932-11-01"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Belmont Theatre"
       city: "New York"
       start: "1932-10-27"
-      end: null
+      end: "1932-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Helen Murray"
+      person_id: "pbp-helenmurray"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,12 +227,23 @@ people:
       role: "director (staging)"
       name: "Stephen Van Gluck"
       person_id: "101425"
+    - department: "direction"
+      role: "Staging"
+      name: "Stephen Van Gluck"
+      person_id: "101425"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ward and Harvey Studios"
+      person_id: "pbp-wardandharveystudios"
   producers:
     - role: "producer"
+      name: "Mirror Players"
+      person_id: "80460"
+    - role: "Producer"
       name: "Mirror Players"
       person_id: "80460"
   crew: []
@@ -264,7 +282,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -294,12 +311,13 @@ sources:
 | --- | --- |
 | Opened | 1932-10-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-11-01 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belmont Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -328,6 +346,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mildred Bell |
 | Ensemble | Milo Martin |
 | Ensemble | Ramon Marien |
+| Ensemble | Helen Murray |
 | Helen Strong | Carolyn Wills |
 | Jim Cook | Joseph L Brandt |
 | Lo Chatterton | Paul Barrett |
@@ -342,6 +361,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -350,18 +373,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Stephen Van Gluck |
 | director (staging) | Stephen Van Gluck |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ward and Harvey Studios |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Mirror Players |
 | producer | Mirror Players |
 
 ## Stage Crew
@@ -376,6 +402,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Anthony Young |
 | playwright | Anthony Young |
 
 ## Box Office
@@ -396,7 +423,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

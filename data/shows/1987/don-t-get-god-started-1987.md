@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-10-14"
   opening: "1987-10-29"
   closing: "1988-01-10"
 counts:
-  previews: null
+  previews: 18
   performances: 85
   intermissions: 1
 runtime_minutes: null
@@ -226,7 +226,115 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jack; Silk"
+      performer: "Giancarlo Esposito"
+      person_id: "40413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Ann; Sylvia"
+      performer: "Chip Fields"
+      person_id: "17631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reverend; Wise Old Man"
+      performer: "Ernie Banks"
+      person_id: "31638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Member"
+      performer: "Margaret Bell"
+      person_id: "72294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudette; Sister Needlove"
+      performer: "Conni Marie Brazelton"
+      person_id: "19430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Member"
+      performer: "Victor Trent Cook"
+      person_id: "107254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Member"
+      performer: "Starletta DuPois"
+      person_id: "101000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Member"
+      performer: "Patricia Heaton"
+      person_id: "pbp-patriciaheaton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Member"
+      performer: "Keith Laws"
+      person_id: "62995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Member"
+      performer: "Stefone Pettis"
+      person_id: "101027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Member"
+      performer: "Monique Williams"
+      person_id: "pbp-moniquewilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buzz; Lawrence; Robert"
+      performer: "Marvin Wright Bey"
+      person_id: "75497"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Male Lead Vocalist; Robert"
+      performer: "Donald Albert"
+      person_id: "24162"
+      covers: null
+      start: null
+      end: null
+    - character: "Female Lead Vocalist"
+      performer: "Margaret Bell"
+      person_id: "72294"
+      covers: null
+      start: null
+      end: null
+    - character: "Claudette; Sylvia; Wise Old Woman"
+      performer: "Starletta DuPois"
+      person_id: "101000"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack; Wise Old Man"
+      performer: "Ronald Wyche"
+      person_id: "95826"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -246,6 +354,18 @@ people:
       role: "musical director"
       name: "Steven Ford"
       person_id: "101646"
+    - department: "music"
+      role: "Musical Director"
+      name: "Steven Ford"
+      person_id: "101646"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Anthony Walker"
+      person_id: "6277"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Ronald Winans"
+      person_id: "95824"
     - department: "direction"
       role: "director (additional staging)"
       name: "Conni Marie Brazelton"
@@ -254,6 +374,14 @@ people:
       role: "director"
       name: "Ron Milner"
       person_id: "95655"
+    - department: "direction"
+      role: "Director"
+      name: "Ron Milner"
+      person_id: "95655"
+    - department: "direction"
+      role: "Additional Staging"
+      name: "Conni Marie Brazelton"
+      person_id: "19430"
     - department: "design"
       role: "scenic designer"
       name: "Llewellen Harrison"
@@ -274,6 +402,26 @@ people:
       role: "costume designer"
       name: "Victoria Shaffer"
       person_id: "107315"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Llewellen Harrison"
+      person_id: "68205"
+    - department: "design"
+      role: "Costume Design"
+      name: "Victoria Shaffer"
+      person_id: "107315"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Marcellus"
+      person_id: "99020"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michael Robinson"
+      person_id: "79118"
   producers:
     - role: "associate producer"
       name: "Bernard Parker"
@@ -281,11 +429,29 @@ people:
     - role: "producer"
       name: "Jeffrey Day Sharp"
       person_id: "54287"
+    - role: "Producer"
+      name: "Barry Hankerson"
+      person_id: "pbp-barryhankerson"
+    - role: "Associate Producer"
+      name: "Reuben Cannon"
+      person_id: "pbp-reubencannon"
+    - role: "Producer"
+      name: "Jeffrey Day Sharp"
+      person_id: "54287"
+    - role: "Associate Producer"
+      name: "Bernard Parker"
+      person_id: "9660"
   crew:
     - role: "production stage manager"
       name: "Keeth Wallace"
       person_id: "62946"
     - role: "assistant stage manager"
+      name: "Louis Mellini"
+      person_id: "69194"
+    - role: "Production Stage Manager"
+      name: "Keeth Wallace"
+      person_id: "62946"
+    - role: "Assistant Stage Manager"
       name: "Louis Mellini"
       person_id: "69194"
   orchestra: []
@@ -324,11 +490,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -356,7 +519,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1987-10-29 |
-| Previewed from | — |
+| Previewed from | 1987-10-14 |
+| Previews | 18 |
 | Closed | 1988-01-10 |
 | Performances | 85 |
 | Intermissions | 1 |
@@ -373,6 +537,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Barbara Ann | Chip Fields |
+| Barbara Ann; Sylvia | Chip Fields |
+| Buzz; Lawrence; Robert | Marvin Wright Bey |
 | Choir | Starletta DuPois |
 | Choir | Stefone Pettis |
 | Choir | Victor Trent Cook |
@@ -380,24 +546,34 @@ No pre-Broadway engagement recorded.
 | Choir | Keith Laws |
 | Choir | Margaret Bell |
 | Choir | Nadine Middlebrook Norwood |
+| Choir Member | Starletta DuPois |
 | Choir Member | Stefone Pet'tis |
+| Choir Member | Stefone Pettis |
 | Choir Member | Susan Dawn Carson |
 | Choir Member | Sylvia Simmons |
+| Choir Member | Victor Trent Cook |
 | Choir Member | Dawn+Monique Williams |
 | Choir Member | Debbie Winans |
 | Choir Member | Donald Albert |
 | Choir Member | Donnie McClurkin |
 | Choir Member | Andrea McClurkin |
 | Choir Member | Angie Winans |
+| Choir Member | Keith Laws |
+| Choir Member | Margaret Bell |
 | Choir Member | Nadine Middlebrooks Norwood |
 | Choir Member | Patty Heaton |
 | Choir Member | Ronald Wyche |
+| Choir Member | Monique Williams |
+| Choir Member | Patricia Heaton |
 | Claudette | Conni Marie Brazelton |
+| Claudette; Sister Needlove | Conni Marie Brazelton |
 | Female Lead Vocalist | Vanessa Bell Armstrong |
+| Jack; Silk | Giancarlo Esposito |
 | Male Lead Vocalist | Be Be Winans |
 | Male Lead Vocalist | BeBe Winans |
 | Robert | Marvin Wright Bey |
 | Silk | Giancarlo Esposito |
+| The Reverend; Wise Old Man | Ernie Banks |
 | Wise Old Man/The Reverend | Ernie Banks |
 | Wise Old Woman | Marilyn Coleman |
 
@@ -405,12 +581,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Claudette; Sylvia; Wise Old Woman | Starletta DuPois | Understudy/Swing |
+| Female Lead Vocalist | Margaret Bell | Understudy/Swing |
+| Jack; Wise Old Man | Ronald Wyche | Understudy/Swing |
+| Male Lead Vocalist; Robert | Donald Albert | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Anthony Walker |
+| Musical Director | Steven Ford |
+| Vocal Arrangements | Ronald Winans |
 | assistant conductor | Anthony Walker |
 | composer | Marvin Winans |
 | musical director | Steven Ford |
@@ -420,6 +608,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Staging | Conni Marie Brazelton |
+| Director | Ron Milner |
 | director | Ron Milner |
 | director (additional staging) | Conni Marie Brazelton |
 
@@ -427,6 +617,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Victoria Shaffer |
+| Hair Design | Michael Robinson |
+| Lighting Design | Shirley Prendergast |
+| Scenic Design | Llewellen Harrison |
+| Sound Design | Scott Marcellus |
 | costume designer | Victoria Shaffer |
 | hair designer | Michael Robinson |
 | lighting designer | Shirley Prendergast |
@@ -437,6 +632,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
+| Associate Producer | Bernard Parker, Reuben Cannon |
+| Casting | Reuben Cannon |
+| Company Manager | Kathryn Frawley |
+| General Manager | Gary Gunas, Joey Parnes, Marvin A Krauss |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Barry Hankerson, Jeffrey Day Sharp |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Bernard Parker |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -449,6 +651,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Louis Mellini |
+| Production Stage Manager | Keeth Wallace |
 | assistant stage manager | Louis Mellini |
 | production stage manager | Keeth Wallace |
 
@@ -460,6 +664,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Ron Milner |
+| Lyrics | Marvin Winans |
+| Music | Marvin Winans |
+| Music Arrangements | Ronald Winans |
+| Music Contractor | John Monaco |
+| Story and Idea Development | Barry Hankerson, Ron Milner |
 | artistic consultant | Woodie King Jr. |
 | bookwriter | Ron Milner |
 | music contractor | John Monaco |
@@ -497,15 +707,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

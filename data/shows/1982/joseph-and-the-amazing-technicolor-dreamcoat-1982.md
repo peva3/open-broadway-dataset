@@ -220,7 +220,162 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "David Cassidy"
+      person_id: "21607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Doug Voet"
+      person_id: "25619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andy Gibb"
+      person_id: "pbp-andygibb"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Allen Fawcett"
+      person_id: "3760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ishmaelite; Potiphar"
+      performer: "David Ardao"
+      person_id: "21500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Speero"
+      person_id: "pbp-michaelspeero"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sharon Catherine Brown"
+      person_id: "99517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ishmaelite; Pharaoh"
+      performer: "Tom Carder"
+      person_id: "105322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Potiphar; Chorus Woman"
+      performer: "Randon Lo"
+      person_id: "91344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Samuel"
+      person_id: "89412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Woman"
+      performer: "Karen Bogan"
+      person_id: "61759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Simeon"
+      performer: "Kenneth Bryan"
+      person_id: "63298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Woman"
+      performer: "Katharine Buffaloe"
+      person_id: "62154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Woman"
+      performer: "Lauren Goler"
+      person_id: "65070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Issachar"
+      performer: "Peter Kapetan"
+      person_id: "89261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Woman"
+      performer: "Kathleen Rowe McAllen"
+      person_id: "62552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baker; Gad"
+      performer: "Barry J Tarallo"
+      person_id: "8544"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "John Ganzer"
+      person_id: "57523"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Narrator"
+      performer: "Rosalyn Rahn"
+      person_id: "96000"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob"
+      performer: "David Asher"
+      person_id: "21505"
+      covers: null
+      start: null
+      end: null
+    - character: "Potiphar"
+      performer: "Kenneth Bryan"
+      person_id: "63298"
+      covers: null
+      start: null
+      end: null
+    - character: "Pharaoh"
+      performer: "James Rich"
+      person_id: "52088"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph"
+      performer: "Doug Voet"
+      person_id: "25619"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -236,6 +391,34 @@ people:
       role: "orchestrator"
       name: "Jeremy Stone"
       person_id: "54757"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Friedman"
+      person_id: "21746"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Allen Cohen"
+      person_id: "3749"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Michael Tornick"
+      person_id: "pbp-michaeltornick"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Martin Silvestri"
+      person_id: "75365"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Martin Silvestri"
+      person_id: "75365"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Jeremy Stone"
+      person_id: "54757"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jeremy Stone"
+      person_id: "54757"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Joni Masella"
@@ -244,6 +427,26 @@ people:
       role: "choreographer"
       name: "Tony Tanner"
       person_id: "105978"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Tanner"
+      person_id: "105978"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tony Tanner"
+      person_id: "105978"
+    - department: "direction"
+      role: "Original Director"
+      name: "Frank Dunlop"
+      person_id: "35405"
+    - department: "direction"
+      role: "Original Director"
+      name: "The Young Vic"
+      person_id: "pbp-theyoungvic"
+    - department: "direction"
+      role: "Original Choreographey at Ford's Theatre in the U.S."
+      name: "Wayne Cilento"
+      person_id: "109592"
     - department: "design"
       role: "lighting designer"
       name: "Barry Arnold"
@@ -268,6 +471,26 @@ people:
       role: "assistant to the lighting designer"
       name: "Toni Goldin"
       person_id: "105797"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judith Dolan"
+      person_id: "60683"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Barry Arnold"
+      person_id: "8507"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles LoPresto"
+      person_id: "16654"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -281,6 +504,33 @@ people:
     - role: "associate producer"
       name: "\"i\" The Rose"
       person_id: "103901"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Susan R. Rose"
+      person_id: "pbp-susanrrose"
+    - role: "Producer"
+      name: "Melvyn J. Estrin"
+      person_id: "pbp-melvynjestrin"
+    - role: "Producer"
+      name: "Sidney Shlenker"
+      person_id: "100172"
+    - role: "Producer"
+      name: "Gail Berman"
+      person_id: "pbp-gailberman"
+    - role: "Associate Producer"
+      name: "Thomas Pennini"
+      person_id: "pbp-thomaspennini"
+    - role: "Associate Producer"
+      name: "Jean Luskin"
+      person_id: "pbp-jeanluskin"
+    - role: "Associate Producer"
+      name: "Jerome Edson"
+      person_id: "pbp-jeromeedson"
+    - role: "Associate Producer"
+      name: "The Rose"
+      person_id: "pbp-therose"
   crew:
     - role: "stage manager"
       name: "John Fennessy"
@@ -291,8 +541,61 @@ people:
     - role: "production stage manager"
       name: "Michael Martorella"
       person_id: "78941"
+    - role: "Production Stage Manager"
+      name: "Michael Martorella"
+      person_id: "78941"
+    - role: "Stage Manager"
+      name: "John Fennessy"
+      person_id: "57440"
+    - role: "Assistant Stage Manager"
+      name: "John Ganzer"
+      person_id: "57523"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "James Rich"
+      person_id: "52088"
+      character: "Asher"
+    - role: "Replacement Performer"
+      name: "Terry Iten"
+      person_id: "103551"
+      character: "Chorus Woman"
+    - role: "Replacement Performer"
+      name: "Rosalyn Rahn"
+      person_id: "96000"
+      character: "Chorus Woman"
+    - role: "Replacement Performer"
+      name: "Dorothy Dybisz"
+      person_id: "pbp-dorothydybisz"
+      character: "Chorus Woman; Narrator"
+    - role: "Replacement Performer"
+      name: "Richard Hilton"
+      person_id: "pbp-richardhilton"
+      character: "Dan"
+    - role: "Replacement Performer"
+      name: "Eric Aaron"
+      person_id: "31097"
+      character: "Issachar"
+    - role: "Replacement Performer"
+      name: "John Ganzer"
+      person_id: "57523"
+      character: "Joseph"
+    - role: "Replacement Performer"
+      name: "Barry J Tarallo"
+      person_id: "8544"
+      character: "Pharaoh"
+    - role: "Replacement Performer"
+      name: "Stephen Bourneuf"
+      person_id: "101208"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Terri Homberg"
+      person_id: "103503"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michael Howell Deane"
+      person_id: "pbp-michaelhowelldeane"
+      character: "Swing; Jacob"
 box_office:
   source: null
   first_week: null
@@ -427,11 +730,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -469,6 +770,7 @@ Joseph... was first presented as a 15-minute "pop cantata" at Colet Court School
 | --- | --- |
 | Opened | 1982-01-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1983-09-04 |
 | Performances | 747 |
 | Intermissions | 1 |
@@ -486,13 +788,22 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Asher | David Asher |
 | Baker | Barry J Tarallo |
+| Baker; Gad | Barry J Tarallo |
 | Benjamin | Philip Carrubba |
+| Butler; Simeon | Kenneth Bryan |
 | Chorus Woman | Joni Masella |
+| Chorus Woman | Karen Bogan |
+| Chorus Woman | Katharine Buffaloe |
+| Chorus Woman | Kathleen Rowe McAllen |
+| Chorus Woman | Lauren Goler |
 | Chorus Woman | Lorraine Barrett |
 | Chorus Woman | Renée Warren |
 | Dan | James Rich |
 | Gad/Baker | Barry Tarallo |
 | Ishmaelite | Tom Carder |
+| Ishmaelite; Pharaoh | Tom Carder |
+| Ishmaelite; Potiphar | David Ardao |
+| Issachar | Peter Kapetan |
 | Ithmaelite/Potiphar | David Ardao |
 | Jacob | Gordon Stanley |
 | Joseph | Bill Hutton |
@@ -500,12 +811,20 @@ No pre-Broadway engagement recorded.
 | Levi | Steve McNaughton |
 | lssachar | Peter Kapetan |
 | Mrs. Potiphar | Randon Lo |
+| Mrs. Potiphar; Chorus Woman | Randon Lo |
 | Napthali | Charlie Serrano |
 | Narrator | Laurie Beechman |
 | Performer | John Ganzer |
 | Performer | Rosalyn Rahn |
 | Reuben | Robert Hyman |
 | Simeon | Kenneth Bryan |
+| Unnamed role | David Cassidy |
+| Unnamed role | Doug Voet |
+| Unnamed role | Allen Fawcett |
+| Unnamed role | Peter Samuel |
+| Unnamed role | Sharon Catherine Brown |
+| Unnamed role | Andy Gibb |
+| Unnamed role | Michael Speero |
 | Women's Chorus | Karen Bogan |
 | Women's Chorus | Katharine Buffaloe |
 | Women's Chorus | Kathleen Rowe McAllen |
@@ -516,12 +835,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jacob | David Asher | Understudy/Swing |
+| Joseph | Doug Voet | Understudy/Swing |
+| Pharaoh | James Rich | Understudy/Swing |
+| Potiphar | Kenneth Bryan | Understudy/Swing |
+| Swing | John Ganzer | Understudy/Swing |
+| Swing; Narrator | Rosalyn Rahn | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Asher | James Rich | Replacement Performer |
+| Chorus Woman | Terry Iten | Replacement Performer |
+| Chorus Woman | Rosalyn Rahn | Replacement Performer |
+| Chorus Woman; Narrator | Dorothy Dybisz | Replacement Performer |
+| Dan | Richard Hilton | Replacement Performer |
+| Issachar | Eric Aaron | Replacement Performer |
+| Joseph | John Ganzer | Replacement Performer |
+| Pharaoh | Barry J Tarallo | Replacement Performer |
+| Swing | Stephen Bourneuf | Replacement Performer |
+| Swing | Terri Homberg | Replacement Performer |
+| Swing; Jacob | Michael Howell Deane | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Allen Cohen, Michael Tornick |
+| Music Orchestrator | Jeremy Stone, Martin Silvestri |
+| Musical Director | David Friedman |
+| Musical Supervisor | Jeremy Stone, Martin Silvestri |
 | assistant conductor | Allen Cohen |
 | composer | Andrew Lloyd+Webber |
 | orchestrator | Jeremy Stone |
@@ -530,6 +876,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Tony Tanner |
+| Director | Tony Tanner |
+| Original Choreographey at Ford's Theatre in the U.S. | Wayne Cilento |
+| Original Director | Frank Dunlop, The Young Vic |
 | assistant to the choreographer | Joni Masella |
 | choreographer | Tony Tanner |
 
@@ -537,6 +887,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Judith Dolan |
+| Lighting Design | Barry Arnold |
+| Scenic Design | Karl Eigsti |
+| Sound Design | Thomas Morse |
+| Wig Design | Charles LoPresto |
 | assistant to the lighting designer | Toni Goldin |
 | costume designer | Judith Dolan |
 | lighting designer | Barry Arnold |
@@ -548,6 +903,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Associate Producer | Jean Luskin, Jerome Edson, The Rose, Thomas Pennini |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Helen V Meier |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Gail Berman, Melvyn J. Estrin, Sidney Shlenker, Susan R. Rose, Zev Buffman |
 | advertising | Jon Wilner |
 | associate producer | "i" The Rose |
 | casting | Meg Simon |
@@ -561,6 +923,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Ganzer |
+| Production Stage Manager | Michael Martorella |
+| Stage Manager | John Fennessy |
 | assistant stage manager | John Ganzer |
 | production stage manager | Michael Martorella |
 | stage manager | John Fennessy |
@@ -573,6 +938,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Beaded Headpieces Designed | Paige Southard |
+| Book | Tim Rice |
+| Dance Captain | Joni Masella, Stephen Hope |
+| Lyrics | Tim Rice |
+| Music | Andrew Lloyd+Webber |
+| Music Arrangements | Jeremy Stone, Martin Silvestri |
+| Music Copyist | Music Services Int'l, Ltd. |
+| Orchestra Personnel Manager | Earl Shendell |
+| Originally Directed at Ford's Theatre in the U.S. | James D. Waring |
+| Photographer | Martha Swope and Associates |
+| Produced by Arrangement with | David Land, The Robert Stigwood Organization Ltd. |
 | assistant to mr. eigsti | Tom Cariello |
 | assistant to ms. dolan | Danajean Cicerchi |
 | bookwriter | Tim Rice |
@@ -622,13 +998,12 @@ In Egypt, the brothers beg for food from Joseph, not recognizing him, and Joseph
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

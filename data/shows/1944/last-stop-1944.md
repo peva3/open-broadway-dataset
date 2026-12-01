@@ -177,12 +177,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Catherine Chandler"
+      performer: "Catherine Calhoun Doucet"
+      person_id: "15327"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Irwin Piscator"
+      person_id: "48838"
+    - department: "direction"
+      role: "Director"
       name: "Irwin Piscator"
       person_id: "48838"
     - department: "design"
@@ -193,8 +204,19 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
   producers:
     - role: "producer"
+      name: "Victor Hugo Vidal"
+      person_id: "107180"
+    - role: "Producer"
       name: "Victor Hugo Vidal"
       person_id: "107180"
   crew: []
@@ -262,6 +284,7 @@ sources:
 | --- | --- |
 | Opened | 1944-09-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-09-23 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -277,6 +300,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Catherine Chandler | Catherine Calhoun Doucet |
 | Catherine Chandler | Catherine Doucet |
 | Howard Haines | Raymond Bailey |
 | Isabel Haines | Mavis Freeman |
@@ -305,6 +329,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -313,12 +341,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Irwin Piscator |
 | director | Irwin Piscator |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Scenic Design | Samuel Leve |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Samuel Leve |
 
@@ -326,6 +357,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Victor Hugo Vidal |
 | producer | Victor Hugo Vidal |
 
 ## Stage Crew
@@ -340,6 +372,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Irving Kaye Davis |
 | playwright | Irving Kaye Davis |
 
 ## Box Office

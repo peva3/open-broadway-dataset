@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-03-16"
   opening: "1978-03-27"
   closing: "1982-06-27"
 counts:
@@ -156,6 +156,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Karen Burke"
+      person_id: "61762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Singer"
+      performer: "Christopher Chadman"
+      person_id: "18039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Singer"
+      performer: "Wayne Cilento"
+      person_id: "109592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Singer"
+      performer: "Edward Love"
+      person_id: "28090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Singer"
+      performer: "John Mineo"
+      person_id: "58173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Charles Ward"
+      person_id: "17122"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -180,12 +229,32 @@ people:
       role: "orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "direction"
       role: "director"
       name: "Bob Fosse"
       person_id: "11992"
     - department: "direction"
       role: "choreographer (additional choreography)"
+      name: "Christopher Chadman"
+      person_id: "18039"
+    - department: "direction"
+      role: "Director"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Additional Choreography"
       name: "Christopher Chadman"
       person_id: "18039"
     - department: "design"
@@ -204,6 +273,26 @@ people:
       role: "costume designer"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Design"
+      name: "Romaine Green"
+      person_id: "95573"
   producers:
     - role: "producer"
       name: "Columbia Pictures"
@@ -212,6 +301,21 @@ people:
       name: "Jules Fisher"
       person_id: "60857"
     - role: "associate producer"
+      name: "Patty Grubman"
+      person_id: "87392"
+    - role: "Producer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - role: "Executive Producer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Columbia Pictures"
+      person_id: "19394"
+    - role: "Associate Producer"
       name: "Patty Grubman"
       person_id: "87392"
   crew:
@@ -224,6 +328,18 @@ people:
     - role: "assistant stage manager"
       name: "Richard Korthaze"
       person_id: "92889"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "Assistant Stage Manager"
+      name: "Richard Korthaze"
+      person_id: "92889"
+    - role: "Stage Manager"
+      name: "Peter B Mumford"
+      person_id: "89005"
   orchestra:
     - instrument: "drums"
       performer: "Allen Herman"
@@ -253,7 +369,199 @@ people:
       performer: "William Shadel"
       person_id: "111482"
       chair: null
-  replacements: []
+    - instrument: "Bass"
+      performer: "David Moore"
+      person_id: "22077"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "William Shadel"
+      person_id: "111482"
+      chair: null
+    - instrument: "Drums"
+      performer: "Allen Herman"
+      person_id: "3773"
+      chair: null
+    - instrument: "Piano"
+      performer: "Peter Phillips"
+      person_id: "89381"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Arthur Baron"
+      person_id: "6843"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Lew Soloff"
+      person_id: "66975"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Myles Chase"
+      person_id: "83101"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Gayle Samuels"
+      person_id: "37851"
+      character: "Dance Alternate"
+    - role: "Replacement Performer"
+      name: "James Horvath"
+      person_id: "51664"
+      character: "Dance Alternate"
+    - role: "Replacement Performer"
+      name: "Jodi Moccia"
+      person_id: "56192"
+      character: "Dance Alternate"
+    - role: "Replacement Performer"
+      name: "Keith Keen"
+      person_id: "62990"
+      character: "Dance Alternate"
+    - role: "Replacement Performer"
+      name: "Laurent Giroux"
+      person_id: "65152"
+      character: "Dance Alternate"
+    - role: "Replacement Performer"
+      name: "Penny Fekany"
+      person_id: "pbp-pennyfekany"
+      character: "Dance Alternate"
+    - role: "Replacement Performer"
+      name: "Spence Ford"
+      person_id: "100667"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Beth Shorter"
+      person_id: "10342"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Terri Treas"
+      person_id: "103507"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Timothy Scott"
+      person_id: "105098"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Wendy Edmead"
+      person_id: "109690"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Bill Hastings"
+      person_id: "11146"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Adrian Rosario"
+      person_id: "1171"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Bruce Anthony Davis"
+      person_id: "13117"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Christine Colby"
+      person_id: "17902"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Ciscoe Bruton II"
+      person_id: "18282"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Dana Moore"
+      person_id: "20806"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "David Thomé"
+      person_id: "22343"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "David Warren+Gibson"
+      person_id: "22403"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Eileen Casey"
+      person_id: "28730"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Alison Sherve"
+      person_id: "3608"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Gary Chryst"
+      person_id: "37682"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Alyson Reed"
+      person_id: "4154"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Hinton Battle"
+      person_id: "47080"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "James Dunne"
+      person_id: "51434"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Janet Eilber"
+      person_id: "52855"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "John DeLuca"
+      person_id: "57249"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Laurie Dawn Skinner"
+      person_id: "65179"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Lloyd Culbreath"
+      person_id: "68225"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Michael Kubala"
+      person_id: "78866"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Michael Ricardo"
+      person_id: "79107"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Barbara Yeager"
+      person_id: "8429"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "PJ Mann"
+      person_id: "86512"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Bebe Neuwirth"
+      person_id: "8957"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Robert La Fosse"
+      person_id: "94373"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Robert Warners"
+      person_id: "94964"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Ross Miles"
+      person_id: "96409"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Cliff de Raita"
+      person_id: "pbp-cliffderaita"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Gail Mae Ferguson"
+      person_id: "pbp-gailmaeferguson"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Chet Walker"
+      person_id: "17577"
+      character: "Performer; Dance Alternate"
 box_office:
   source: null
   first_week: null
@@ -391,7 +699,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -429,7 +737,8 @@ Original cast member Wayne Cilento helmed the first Broadway revival in 2023.
 | Field | Value |
 | --- | --- |
 | Opened | 1978-03-27 |
-| Previewed from | — |
+| Previewed from | 1978-03-16 |
+| Previews | unknown |
 | Closed | 1982-06-27 |
 | Performances | 1,774 |
 | Intermissions | 2 |
@@ -457,11 +766,18 @@ No pre-Broadway engagement recorded.
 | Performer | Ann Reinking |
 | Performer | Jill Cook |
 | Performer | John Mineo |
+| Performer | Karen Burke |
 | Performer | Karen G Burke |
 | Performer | Linda Haberman |
 | Performer | René Ceballos |
 | Performer | Richard Korthaze |
 | Performer | Sandahl Bergman |
+| Performer; Performer | Charles Ward |
+| Performer; Performer | Richard Korthaze |
+| Performer; Singer | Wayne Cilento |
+| Performer; Singer | Christopher Chadman |
+| Performer; Singer | Edward Love |
+| Performer; Singer | John Mineo |
 | Singer | Wayne Cilento |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -470,10 +786,58 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dance Alternate | Gayle Samuels | Replacement Performer |
+| Dance Alternate | James Horvath | Replacement Performer |
+| Dance Alternate | Jodi Moccia | Replacement Performer |
+| Dance Alternate | Keith Keen | Replacement Performer |
+| Dance Alternate | Laurent Giroux | Replacement Performer |
+| Dance Alternate | Penny Fekany | Replacement Performer |
+| Performer | Spence Ford | Replacement Performer |
+| Performer | Beth Shorter | Replacement Performer |
+| Performer | Terri Treas | Replacement Performer |
+| Performer | Timothy Scott | Replacement Performer |
+| Performer | Wendy Edmead | Replacement Performer |
+| Performer | Bill Hastings | Replacement Performer |
+| Performer | Adrian Rosario | Replacement Performer |
+| Performer | Bruce Anthony Davis | Replacement Performer |
+| Performer | Christine Colby | Replacement Performer |
+| Performer | Ciscoe Bruton II | Replacement Performer |
+| Performer | Cynthia Onrubia | Replacement Performer |
+| Performer | Dana Moore | Replacement Performer |
+| Performer | David Thomé | Replacement Performer |
+| Performer | David Warren+Gibson | Replacement Performer |
+| Performer | Eileen Casey | Replacement Performer |
+| Performer | Alison Sherve | Replacement Performer |
+| Performer | Gary Chryst | Replacement Performer |
+| Performer | Alyson Reed | Replacement Performer |
+| Performer | Hinton Battle | Replacement Performer |
+| Performer | James Dunne | Replacement Performer |
+| Performer | Janet Eilber | Replacement Performer |
+| Performer | John DeLuca | Replacement Performer |
+| Performer | Laurie Dawn Skinner | Replacement Performer |
+| Performer | Lloyd Culbreath | Replacement Performer |
+| Performer | Michael Kubala | Replacement Performer |
+| Performer | Michael Ricardo | Replacement Performer |
+| Performer | Barbara Yeager | Replacement Performer |
+| Performer | PJ Mann | Replacement Performer |
+| Performer | Bebe Neuwirth | Replacement Performer |
+| Performer | Robert La Fosse | Replacement Performer |
+| Performer | Robert Warners | Replacement Performer |
+| Performer | Ross Miles | Replacement Performer |
+| Performer | Cliff de Raita | Replacement Performer |
+| Performer | Gail Mae Ferguson | Replacement Performer |
+| Performer; Dance Alternate | Chet Walker | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Nicholas Archer |
+| Music Orchestrations | Ralph Burns |
 | associate conductor | Nicholas Archer |
 | composer | Harry Warren |
 | composer/lyricist | Cynthia Weil |
@@ -484,6 +848,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Choreography | Christopher Chadman |
+| Choreographer | Bob Fosse |
+| Director | Bob Fosse |
 | choreographer (additional choreography) | Christopher Chadman |
 | director | Bob Fosse |
 
@@ -491,6 +858,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Willa Kim |
+| Hair Design | Romaine Green |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Peter Larkin |
+| Sound Design | Abe Jacob |
 | costume designer | Willa Kim |
 | hair designer | Romaine Green |
 | scenic designer | Peter Larkin |
@@ -500,6 +872,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Don Josephson |
+| Associate Producer | Patty Grubman |
+| Company Manager | G Warren McClane |
+| Executive Producer | Jules Fisher |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Susan L Schulman, William Schelble |
+| Producer | Columbia Pictures, Jules Fisher, The Shubert Organization |
 | advertising | Ash  LeDonne |
 | associate producer | Patty Grubman |
 | company manager | G Warren McClane |
@@ -513,6 +893,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Korthaze |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Perry Cline, Peter B Mumford |
 | assistant stage manager | Richard Korthaze |
 | production stage manager | Peter B Mumford |
 | stage manager | Perry Cline |
@@ -521,6 +904,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | David Moore |
+| Clarinet | William Shadel |
+| Drums | Allen Herman |
+| Keyboard 2 | Myles Chase |
+| Piano | Peter Phillips |
+| Trombone | Arthur Baron |
+| Trumpet | Lew Soloff |
 | bass | David Moore |
 | clarinet | William Shadel |
 | drums | Allen Herman |
@@ -533,6 +923,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Conducted | Gordon Lowry Harrell |
+| Featured Songs | Barry Mann, Bob Crosby, Bob Haggart, Cat Stevens, Cynthia Weil, Edgard Varèse, Felix Powell, George M Cohan, Gil Rodin, Gordon Lowry Harrell, Harry Warren, Jerry Jeff Walker, Jerry Leiber, Johann Sebastian Bach, John Philip Sousa, Louis Prima, Melissa Manchester, Neil Diamond, Ralph Burns, Ray Bauduc, Sigmund Romberg |
+| Featured Songs with Lyrics | Barry Mann, Bob Crosby, Bob Haggart, Carole Bayer Sager, Cat Stevens, Cynthia Weil, George Asaf, George M Cohan, Gil Rodin, Jerry Jeff Walker, Johnny Mercer, Mike Stoller, Neil Diamond, Oscar Hammerstein II, Ray Bauduc |
+| Management Assistant | Eric M. Angelson |
+| Management Associate | Gary Gunas |
+| Music Arrangements | Gordon Lowry Harrell |
+| Music Contractor | John Monaco |
+| Photographer | Martha Swope |
+| Production Assistant to Mr. Fisher | Robin Ullman |
 | assistant to mr. fosse | Kathryn Doby |
 | management assistant | Eric Angelson |
 | management associate | Gary Gunas |
@@ -572,7 +971,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.

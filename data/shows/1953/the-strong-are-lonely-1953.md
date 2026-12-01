@@ -191,6 +191,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Father Claussner, S.J.; Gracia Queseda"
+      performer: "Dion Allen"
+      person_id: "23622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorenzo Querini"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naguacu"
+      performer: "Junaluska"
+      person_id: "pbp-junaluska"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Indian"
+      performer: "Tuktu"
+      person_id: "pbp-tuktu"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,20 +227,42 @@ people:
       role: "composer (incidental music)"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "director (staging)"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Staging"
       name: "Margaret Webster"
       person_id: "72713"
     - department: "design"
       role: "scenic designer"
       name: "Rolf Gerard"
       person_id: "95537"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rolf Gerard"
+      person_id: "95537"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Walter P. Chrysler, Jr."
+      person_id: "pbp-walterpchryslerjr"
   crew:
     - role: "stage manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
+    - role: "Stage Manager"
       name: "Thelma Chandler"
       person_id: "104016"
   orchestra: []
@@ -285,6 +335,7 @@ The Strong Are Lonely is a 1959 Australian television play produced by Ray Menmu
 | --- | --- |
 | Opened | 1953-09-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-10-03 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -310,19 +361,23 @@ No pre-Broadway engagement recorded.
 | Captain Villano | Martin Rudy |
 | Carlos Gervazoni | Kermit Murdock |
 | Don Pedro de Miura | Dennis King |
+| Father Claussner, S.J.; Gracia Queseda | Dion Allen |
 | Father Reinegg, S.J. | Joseph Dooley |
 | Father Torres, S.J. | Ray Rizzo |
 | Gracia Queseda | Dion Allen |
 | Jose Bustillos | John Marley |
 | Ladislaus Oros, S.J. | Wesley Addy |
 | Lorenzo Querini | Philip Bourneuf |
+| Lorenzo Querini | Philip Bourneuf |
 | Naguacu | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Naguacu | Junaluska |
 | Rochus Lieberman, S.J. | Earl Montgomery |
 | Sergeant of the Guard | Stuart Vaughan |
 | Soldier of the Spanish Army | Wyatt Cooper |
 | Soldier of the Spanish Army | Robert Ludlum |
 | William Clark, S.J. | Paul Ballantyne |
 | Young Indian | Ernesto Gonzalez |
+| Young Indian | Tuktu |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -330,34 +385,44 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rolf Gerard |
+| Scenic Design | Rolf Gerard |
 | scenic designer | Rolf Gerard |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter P. Chrysler, Jr. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Thelma Chandler |
 | stage manager | Thelma Chandler |
 
 ## Orchestra
@@ -368,6 +433,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the French version of the German version, adapted | Eva LeGallienne |
+| Writer | Fritz Hochwalder |
 | playwright | Fritz Hochwalder |
 
 ## Box Office

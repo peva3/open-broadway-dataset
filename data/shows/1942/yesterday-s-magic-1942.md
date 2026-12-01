@@ -94,14 +94,25 @@ people:
       role: "director (staging)"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -167,6 +178,7 @@ sources:
 | --- | --- |
 | Opened | 1942-04-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-05-30 |
 | Performances | 55 |
 | Intermissions | 0 |
@@ -197,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -205,18 +221,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -231,6 +250,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Emlyn Williams |
 | playwright | Emlyn Williams |
 
 ## Box Office

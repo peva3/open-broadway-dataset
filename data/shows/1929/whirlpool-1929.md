@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-12-03"
-  closing: null
+  closing: "1929-12-31"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1929-12-03"
-      end: null
+      end: "1929-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jason Crane"
+      performer: "Halliam Bosworth"
+      person_id: "42991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Black"
+      performer: "John Cecil Holm"
+      person_id: "57104"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,8 +143,15 @@ people:
       role: "director"
       name: "Edwin H Morse"
       person_id: "28496"
+    - department: "direction"
+      role: "Director"
+      name: "Edwin H Morse"
+      person_id: "28496"
   producers:
     - role: "producer"
+      name: "American Playwrights"
+      person_id: "4300"
+    - role: "Producer"
       name: "American Playwrights"
       person_id: "4300"
   crew: []
@@ -169,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -199,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1929-12-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-12-31 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,12 +239,14 @@ No pre-Broadway engagement recorded.
 | Arthur Wilson | Bentley Wallace |
 | Bill Dugan | Francis Pierlot |
 | Charles Black | Cecil Holm |
+| Charles Black | John Cecil Holm |
 | Ethel Fraylin | Ruth Mero |
 | Father Patrick Ryan | Bernard Craney |
 | Henrietta Blodgett | Eleanor Wells |
 | Henry Potter | Willard Dashiell |
 | Howard McCarl | John Vosburgh |
 | Jason Crane | Hallam Bosworth |
+| Jason Crane | Halliam Bosworth |
 | Mrs. Sarah Pryor | Kate McComb |
 | Mrs. Schultz | Dorothy Walters |
 | Rev. James Gregg | Edward Leiter |
@@ -234,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin H Morse |
 | director | Edwin H Morse |
 
 ## Design
@@ -252,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | American Playwrights |
 | producer | American Playwrights |
 
 ## Stage Crew
@@ -266,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Walter Marquiss, William Jourdan Rapp |
 | playwright | William Jourdan Rapp |
 
 ## Box Office
@@ -286,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

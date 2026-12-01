@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-12-24"
-  closing: null
+  closing: "1929-02-01"
 counts:
   previews: null
   performances: 56
@@ -22,7 +22,7 @@ venues:
     - name: "George M. Cohan's Theatre"
       city: "New York"
       start: "1928-12-24"
-      end: null
+      end: "1929-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -150,8 +150,15 @@ people:
       role: "director (staging)"
       name: "Hamilton MacFadden"
       person_id: "43015"
+    - department: "direction"
+      role: "Staging"
+      name: "Hamilton MacFadden"
+      person_id: "43015"
   producers:
     - role: "producer"
+      name: "George Leffler"
+      person_id: "39024"
+    - role: "Producer"
       name: "George Leffler"
       person_id: "39024"
   crew: []
@@ -190,7 +197,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,12 +226,13 @@ sources:
 | --- | --- |
 | Opened | 1928-12-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-02-01 |
 | Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | George M. Cohan's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -258,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -266,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Hamilton MacFadden |
 | director (staging) | Hamilton MacFadden |
 
 ## Design
@@ -276,6 +288,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Leffler |
 | producer | George Leffler |
 
 ## Stage Crew
@@ -290,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Beulah Poynter |
 | playwright | Beulah Poynter |
 
 ## Box Office
@@ -310,7 +324,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

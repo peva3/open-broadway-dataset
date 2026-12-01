@@ -262,12 +262,19 @@ people:
       role: "director"
       name: "Peter Brook"
       person_id: "89048"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Brook"
+      person_id: "89048"
     - department: "design"
       role: "production designer"
       name: "Teo Otto"
       person_id: "103409"
   producers:
     - role: "producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+    - role: "Producer"
       name: "The Producers Theatre"
       person_id: "103880"
   crew:
@@ -280,8 +287,49 @@ people:
     - role: "assistant stage manager"
       name: "Lesley Hunt"
       person_id: "66623"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
+      name: "John Maxtone Graham"
+      person_id: "58082"
+    - role: "Assistant Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Assistant Stage Manager"
+      name: "Jonathan Anderson"
+      person_id: "59090"
+    - role: "Assistant Stage Manager"
+      name: "Lesley Hunt"
+      person_id: "66623"
+    - role: "Assistant Stage Manager"
+      name: "Frank Hamilton"
+      person_id: "35530"
+    - role: "Assistant Stage Manager"
+      name: "Michael Chase"
+      person_id: "78534"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Frank Hamilton"
+      person_id: "35530"
+      character: "First Conductor"
+    - role: "Replacement Performer"
+      name: "Sarah Cunningham"
+      person_id: "98710"
+      character: "Frau Burgomaster"
+    - role: "Replacement Performer"
+      name: "Frieda Altman"
+      person_id: "37158"
+      character: "Frau Schill"
+    - role: "Replacement Performer"
+      name: "Michael Chase"
+      person_id: "78534"
+      character: "Townsman"
+    - role: "Replacement Performer"
+      name: "Robert Donley"
+      person_id: "93992"
+      character: "Wechsler"
 box_office:
   source: null
   first_week: null
@@ -412,6 +460,7 @@ The Visit (German: Der Besuch der alten Dame, English: The Visit of the Old Lady
 | --- | --- |
 | Opened | 1958-05-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-11-29 |
 | Performances | 189 |
 | Intermissions | 0 |
@@ -466,6 +515,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| First Conductor | Frank Hamilton | Replacement Performer |
+| Frau Burgomaster | Sarah Cunningham | Replacement Performer |
+| Frau Schill | Frieda Altman | Replacement Performer |
+| Townsman | Michael Chase | Replacement Performer |
+| Wechsler | Robert Donley | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -474,6 +533,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Brook |
 | director | Peter Brook |
 
 ## Design
@@ -486,6 +546,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | Terry Fay |
+| Company Manager | Harold Kusell, Oscar E Olesen |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Barry Hyams |
+| Producer | The Producers Theatre |
 | advertising | Lawrence Weiner And Associates |
 | associate press representative | Bob Ullman |
 | casting | Terry Fay |
@@ -497,6 +563,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Hamilton, Howard Fischer, Jonathan Anderson, Lesley Hunt, Michael Chase |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | John Maxtone Graham |
 | assistant stage manager | Lesley Hunt |
 | production stage manager | Frederic de Wilde |
 | stage manager | John Maxtone Graham |
@@ -509,6 +578,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Maurice Valency |
+| Production Design | Teo Otto |
+| Supervision & Lighting | Paul Morrison |
+| Writer | Friedrich Duerrenmatt |
 | playwright | Friedrich Duerrenmatt |
 | production assistant | Doris Blum |
 

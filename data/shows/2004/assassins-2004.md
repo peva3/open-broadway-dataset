@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-03-31"
   opening: "2004-04-22"
   closing: "2004-07-18"
 counts:
@@ -163,7 +163,98 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Balladeer; Lee Harvey Oswald"
+      performer: "Neil Patrick Harris"
+      person_id: "84158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Schiappa"
+      person_id: "58513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; James Blaine; President Gerald Ford"
+      performer: "James Clow"
+      person_id: "51338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; President James Garfield"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy; Ensemble"
+      performer: "Eamon Foley"
+      person_id: "26337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma Goldman; Ensemble"
+      performer: "Anne L Nathan"
+      person_id: "5851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Herold; Ensemble"
+      performer: "Brandon Sean Wardell"
+      person_id: "12671"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Ken Krugman"
+      person_id: "63179"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Balladeer"
+      performer: "Chris Peluso"
+      person_id: "17756"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Sally Wilfert"
+      person_id: "98002"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Guiteau; John Wilkes Booth"
+      performer: "James Clow"
+      person_id: "51338"
+      covers: null
+      start: null
+      end: null
+    - character: "Leon Czolgosz; Proprietor; Samuel Byck"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      covers: null
+      start: null
+      end: null
+    - character: "Lynette \"Squeaky'' Fromme"
+      performer: "Kendra Kassebaum"
+      person_id: "63262"
+      covers: null
+      start: null
+      end: null
+    - character: "Balladeer; Hinckley; Lee Harvey Oswald; Zangara"
+      performer: "Brandon Sean Wardell"
+      person_id: "12671"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -179,6 +270,18 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -199,6 +302,50 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Jonathan Butterell"
+      person_id: "59109"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director Of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "special effects designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -251,10 +398,85 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Projection Design"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Lead Assistant Set Designer"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Michael Byrnes"
+      person_id: "pbp-michaelbyrnes"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Todd Ivins"
+      person_id: "pbp-toddivins"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Daniel Meeker"
+      person_id: "21006"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Maiko Matsushima"
+      person_id: "71700"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Scott Davis"
+      person_id: "98954"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Jacob Daniel Pinholster"
+      person_id: "50867"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Jon Krause"
@@ -265,6 +487,12 @@ people:
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Jon Krause"
+      person_id: "59039"
   orchestra:
     - instrument: "oboe, english horn, piccolo, clarinet, alto sax"
       performer: "Andrew Shreeves"
@@ -309,6 +537,58 @@ people:
     - instrument: "clarinet, flute, piccolo, bass clarinet, e-flat clarinet, tenor sax"
       performer: "Scott Schachter"
       person_id: "99054"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Nicholas Archer"
+      person_id: "84531"
+      chair: null
+    - instrument: "Bass, Electric Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Bassoon, Clarinet, Baritone Sax"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Clarinet, Flute, Piccolo, Bass Clarinet, E-flat Clarinet, Tenor Sax"
+      performer: "Scott Shachter"
+      person_id: "99058"
+      chair: null
+    - instrument: "Drums and Percussion"
+      performer: "Larry Lelli"
+      person_id: "64743"
+      chair: null
+    - instrument: "Flute, Piccolo, Clarinet, Soprano Sax, Harmonica"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Ronald Sell"
+      person_id: "95810"
+      chair: null
+    - instrument: "Guitars, Banjo, Mandolin"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
+    - instrument: "Oboe, English Horn, Piccolo, Clarinet, Alto Sax"
+      performer: "Andrew Shreeves"
+      person_id: "4797"
+      chair: null
+    - instrument: "Trombone, Euphonium"
+      performer: "Bruce Eidem"
+      person_id: "13161"
+      chair: null
+    - instrument: "Trumpet, Cornet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Trumpet, Flugelhorn"
+      performer: "Phil Granger"
+      person_id: "89578"
       chair: null
   replacements: []
 box_office:
@@ -524,11 +804,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -567,7 +845,8 @@ The musical opened Off-Broadway in 1990 to many mixed and negative reviews, and 
 | Field | Value |
 | --- | --- |
 | Opened | 2004-04-22 |
-| Previewed from | — |
+| Previewed from | 2004-03-31 |
+| Previews | unknown |
 | Closed | 2004-07-18 |
 | Performances | 101 |
 | Intermissions | 0 |
@@ -584,12 +863,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Balladeer | Neil Patrick Harris |
+| Balladeer; Lee Harvey Oswald | Neil Patrick Harris |
 | Billy | Eamon Foley |
+| Billy; Ensemble | Eamon Foley |
 | Charles Guiteau | Denis O'Hare |
 | David Herold | Brandon Wardell |
+| David Herold; Ensemble | Brandon Sean Wardell |
 | Emma Goldman | Anne L Nathan |
+| Emma Goldman; Ensemble | Anne L Nathan |
 | Ensemble | Kendra Kassebaum |
 | Ensemble | Merwin Foard |
+| Ensemble; James Blaine; President Gerald Ford | James Clow |
+| Ensemble; President James Garfield | Merwin Foard |
 | Giuseppe Zangara | Jeffrey Kuhn |
 | James Blaine | James Clow |
 | John Hinckley | Alexander Gemignani |
@@ -602,17 +887,33 @@ No pre-Broadway engagement recorded.
 | Proprietor | Marc Kudisch |
 | Samuel Byck | Mario Cantone |
 | Sara Jane Moore | Becky Ann Baker |
+| Unnamed role | John Schiappa |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Balladeer; Hinckley; Lee Harvey Oswald; Zangara | Brandon Sean Wardell | Understudy/Swing |
+| Charles Guiteau; John Wilkes Booth | James Clow | Understudy/Swing |
+| Leon Czolgosz; Proprietor; Samuel Byck | Merwin Foard | Understudy/Swing |
+| Lynette "Squeaky'' Fromme | Kendra Kassebaum | Understudy/Swing |
+| Swing | Ken Krugman | Understudy/Swing |
+| Swing | Sally Wilfert | Understudy/Swing |
+| Swing; Balladeer | Chris Peluso | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Nicholas Archer |
+| Music Orchestrations | Michael Starobin |
+| Musical Director | Paul Gemignani |
 | lyricist | Stephen Sondheim |
 | musical director | Paul Gemignani |
 | orchestrator | Michael Starobin |
@@ -621,6 +922,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Mantello |
+| Musical Staging | Jonathan Butterell |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director Of Development | Jeffory Lawson |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | choreographer (musical staging) | Jonathan Butterell |
 | director | Joe Mantello |
 | roundabout associate artistic director | Scott Ellis |
@@ -631,6 +943,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Maiko Matsushima |
+| Assistant Lighting Designer | Scott Davis |
+| Assistant Projection Designer | Jacob Daniel Pinholster |
+| Assistant Set Designer | Antje Ellermann, Daniel Meeker, Jenny Sawyers, Michael Byrnes, Todd Ivins |
+| Associate Sound Designer | David Bullard |
+| Costume Design | Susan Hilferty |
+| Hair Design | Tom Watson |
+| Lead Assistant Set Designer | Tobin Ost |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Projection Design | Elaine J McCarthy |
+| Scenic Design | Robert Brill |
+| Sound Design | Dan Moses Schreier |
+| Wig Design | Tom Watson |
 | assistant costume designer | Maiko Matsushima |
 | assistant lighting designer | Scott Davis |
 | assistant projection designer | Jacob Daniel Pinholster |
@@ -649,6 +974,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate General Manager | Greg Backstrom |
+| Company Manager | Nichole Larson |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | associate general manager | Greg Backstrom |
 | company manager | Nichole Larson |
 | press representative | Boneau  Bryan Brown |
@@ -659,6 +991,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Joseph Barnes |
+| Stage Manager | Jon Krause |
 | house manager | LaConya Robinson |
 | production stage manager | William Joseph Barnes |
 | stage manager | Jon Krause |
@@ -667,6 +1001,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass, Electric Bass | John Beal |
+| Bassoon, Clarinet, Baritone Sax | Mark Thrasher |
+| Clarinet, Flute, Piccolo, Bass Clarinet, E-flat Clarinet, Tenor Sax | Scott Shachter |
+| Drums and Percussion | Larry Lelli |
+| Flute, Piccolo, Clarinet, Soprano Sax, Harmonica | Dennis Anderson |
+| French Horn | Ronald Sell |
+| Guitars, Banjo, Mandolin | Scott Kuney |
+| Keyboard | Nicholas Archer, Paul Ford |
+| Oboe, English Horn, Piccolo, Clarinet, Alto Sax | Andrew Shreeves |
+| Trombone, Euphonium | Bruce Eidem |
+| Trumpet, Cornet | Dominic Derasse |
+| Trumpet, Flugelhorn | Phil Granger |
 | bass, electric bass | John Beal |
 | bassoon, clarinet, baritone sax | Mark Thrasher |
 | clarinet, flute, piccolo, bass clarinet, e-flat clarinet, tenor sax | Scott Schachter |
@@ -683,6 +1029,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on an idea by | Charles Gilbert, Jr. |
+| Book | John Weidman |
+| Dance Captain | Brandon Sean Wardell |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Copying | Emily Grishman Music Preparation |
+| Photographer | Joan Marcus |
+| Produced Off-Broadway in 1990 | Playwrights Horizons |
+| Rehearsal Pianist | Nicholas Archer, Paul Ford |
+| Roundabout Technical Supervisor | Steve Beers |
+| Synthesizer Programmer | Bruce Samuels |
 | bookwriter | John Weidman |
 | italian language coach | Franco D'Allesandro |
 | music copyist | Emily Grishman Music Preparation |
@@ -742,12 +1099,9 @@ Fromme and Moore meet on a park bench and share a joint. …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

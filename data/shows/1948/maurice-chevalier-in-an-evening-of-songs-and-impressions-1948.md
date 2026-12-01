@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1948-02-29"
-  closing: null
+  closing: "1948-03-28"
 counts:
   previews: null
   performances: 33
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1948-02-29"
-      end: null
+      end: "1948-03-28"
       note: null
   pre_broadway:
     flagged: false
@@ -47,6 +47,9 @@ people:
       person_id: "80"
   producers:
     - role: "producer"
+      name: "Arthur Lesser"
+      person_id: "7143"
+    - role: "Producer"
       name: "Arthur Lesser"
       person_id: "7143"
   crew: []
@@ -85,7 +88,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -115,12 +117,13 @@ sources:
 | --- | --- |
 | Opened | 1948-02-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1948-03-28 |
 | Performances | 33 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -137,6 +140,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -156,6 +163,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Eddie Lewis |
+| Personal Press Representative For Maurice Chevalier | Max Ruppa |
+| Press Representative | Lenny Traube |
+| Producer | Arthur Lesser |
 | business manager | Eddie Lewis |
 | press representative | Lenny Traube |
 | producer | Arthur Lesser |
@@ -172,6 +183,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Accompanist | Irving Actman |
+| Draperies | Kaj-Velden Studios |
+| Featured Lyrics | Fred Pearly, Lorenz Hart, Louis Poterat, Maurice Chevalier, Pierre Gilbert, Robert Pirosche |
+| Featured Songs | Alex Alstone, Fred Pearly, George Van Parys, Henri Betti, Maurice Chevalier, Richard Rodgers, Rudi Revil |
+| Lighting | Duwico |
 | theatre owner / operator | John Golden |
 
 ## Box Office
@@ -192,7 +208,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

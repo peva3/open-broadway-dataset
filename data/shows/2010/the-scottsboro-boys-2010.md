@@ -14,12 +14,12 @@ dates:
   closing: "2010-12-12"
 counts:
   previews: null
-  performances: 0
+  performances: 49
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2010-10-31"
       end: "2010-12-12"
@@ -149,7 +149,112 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Governor of Alabama; Interlocutor; Judge"
+      performer: "John Cullum"
+      person_id: "57195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attorney General; Clerk; Guard Bones; Lawyer Bones; Mr. Bones; Sheriff Bones"
+      performer: "Colman Domingo"
+      person_id: "19386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy Tambo; Guard Tambo; Lawyer Tambo; Mr. Tambo; Samuel Leibowitz"
+      performer: "Forrest McClendon"
+      person_id: "34443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugene Williams; Little George"
+      performer: "Jeremy Gumbs"
+      person_id: "54729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence Norris; Preacher"
+      performer: "Rodney Hicks"
+      person_id: "95312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Electrified Charlie; Willie Roberson"
+      performer: "Kendrick Jones"
+      person_id: "63265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ozie Powell; Ruby Bates"
+      performer: "James T Lane"
+      person_id: "52200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy; Electrified Isaac; Roy Wright"
+      performer: "Julius Thomas III"
+      person_id: "61364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Weems; Victoria Price"
+      performer: "Christian Dante White"
+      person_id: "17813"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Andy Wright; Charles Weems; Clarence Norris; Electrified Billy; Electrified Charlie; Electrified Isaac; Eugene Williams; Little George; Olen Montgomery; Ozie Powell; Preacher; Roy Wright; Ruby Bates; The Lady; Victoria Price; Willie Roberson"
+      performer: "E Clayton Cornelious"
+      person_id: "26059"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Attorney General; Clarence Norris; Governor of Alabama; Interlocutor; Judge; Mr. Bones; Mr. Tambo; Preacher; Samuel Leibowitz"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Andy Wright; Charles Weems; Electrified Billy; Electrified Charlie; Electrified Isaac; Eugene Williams; Little George; Olen Montgomery; Ozie Powell; Roy Wright; Ruby Bates; Victoria Price; Willie Roberson"
+      performer: "Clinton Roane"
+      person_id: "19173"
+      covers: null
+      start: null
+      end: null
+    - character: "Haywood Patterson"
+      performer: "Rodney Hicks"
+      person_id: "95312"
+      covers: null
+      start: null
+      end: null
+    - character: "Attorney General; Haywood Patterson; Mr. Bones"
+      performer: "James T Lane"
+      person_id: "52200"
+      covers: null
+      start: null
+      end: null
+    - character: "The Lady"
+      performer: "Cherene Snow"
+      person_id: "17465"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Weems; Electrified Charlie; Electrified Isaac; Mr. Tambo; Ozie Powell; Ruby Bates; Samuel Leibowitz; Victoria Price"
+      performer: "Josh Breckenridge"
+      person_id: "60290"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -173,6 +278,30 @@ people:
       role: "orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "music"
+      role: "Music Director"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Paul Masse"
+      person_id: "87818"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Masse"
+      person_id: "87818"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Wayne duMaine"
+      person_id: "109633"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "David Loud"
+      person_id: "22008"
     - department: "direction"
       role: "assistant choreographer"
       name: "Eric Santagata"
@@ -189,6 +318,38 @@ people:
       role: "director"
       name: "Susan Stroman"
       person_id: "102201"
+    - department: "direction"
+      role: "Director"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jeff Whiting"
+      person_id: "54241"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jeff Whiting"
+      person_id: "54241"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Eric Santagata"
+      person_id: "31242"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Eric Santagata"
+      person_id: "31242"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Ken Sperr"
+      person_id: "63234"
     - department: "design"
       role: "assistant scenic designer"
       name: "Alexis Distler"
@@ -229,6 +390,50 @@ people:
       role: "hair, wig & make-up designer"
       name: "Wendy Parson"
       person_id: "109706"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair, Wig & Make-Up Design"
+      name: "Wendy Parson"
+      person_id: "109706"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jo Winiarski"
+      person_id: "55792"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Nicole Tobolski"
+      person_id: "pbp-nicoletobolski"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "James Milkey"
+      person_id: "51919"
   producers:
     - role: "executive producer"
       name: "Alecia Parker"
@@ -245,6 +450,93 @@ people:
     - role: "producer (original)"
       name: "Vineyard Playhouse"
       person_id: "107501"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Jacki Barlia Florin"
+      person_id: "50779"
+    - role: "Producer"
+      name: "Janet Pailet"
+      person_id: "pbp-janetpailet"
+    - role: "Producer"
+      name: "Sharon A. Carr"
+      person_id: "pbp-sharonacarr"
+    - role: "Producer"
+      name: "Patricia R. Klausner"
+      person_id: "pbp-patriciarklausner"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Beechwood Entertainment"
+      person_id: "pbp-beechwoodentertainment"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Mark Zimmerman"
+      person_id: "74853"
+    - role: "Producer"
+      name: "Adam Blanshay"
+      person_id: "pbp-adamblanshay"
+    - role: "Producer"
+      name: "R2D2 Productions"
+      person_id: "pbp-r2d2productions"
+    - role: "Producer"
+      name: "Rick Danzansky"
+      person_id: "pbp-rickdanzansky"
+    - role: "Producer"
+      name: "Barry Tatelman"
+      person_id: "pbp-barrytatelman"
+    - role: "Producer"
+      name: "Bruce Robert Harris"
+      person_id: "pbp-brucerobertharris"
+    - role: "Producer"
+      name: "Jack W. Batman"
+      person_id: "pbp-jackwbatman"
+    - role: "Producer"
+      name: "Allen Spivak"
+      person_id: "3817"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Bard Theatricals"
+      person_id: "pbp-bardtheatricals"
+    - role: "Producer"
+      name: "Probo Productions"
+      person_id: "pbp-proboproductions"
+    - role: "Producer"
+      name: "Randy Donaldson"
+      person_id: "91360"
+    - role: "Producer"
+      name: "Catherine Schreiber"
+      person_id: "15458"
+    - role: "Producer"
+      name: "Michael Palitz"
+      person_id: "pbp-michaelpalitz"
+    - role: "Producer"
+      name: "Patti Laskawy"
+      person_id: "pbp-pattilaskawy"
+    - role: "Producer"
+      name: "Vineyard Theatre"
+      person_id: "107502"
+    - role: "Executive Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "Associate Producer"
+      name: "Carlos Arana"
+      person_id: "pbp-carlosarana"
+    - role: "Associate Producer"
+      name: "Ruth Eckerd Hall, Inc."
+      person_id: "pbp-rutheckerdhallinc"
+    - role: "Associate Producer"
+      name: "Brett England"
+      person_id: "12776"
   crew:
     - role: "stage manager"
       name: "Alex Lyu Volckhausen"
@@ -256,6 +548,21 @@ people:
       name: "Joshua Halperin"
       person_id: "60355"
     - role: "assistant stage manager"
+      name: "Robin S Walker"
+      person_id: "95176"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Joshua Halperin"
+      person_id: "60355"
+    - role: "Stage Manager"
+      name: "Alex Lyu Volckhausen"
+      person_id: "2514"
+    - role: "Assistant Stage Manager"
+      name: "Cherene Snow"
+      person_id: "17465"
+    - role: "Assistant Stage Manager"
       name: "Robin S Walker"
       person_id: "95176"
   orchestra:
@@ -283,7 +590,47 @@ people:
       performer: "Wayne duMaine"
       person_id: "109633"
       chair: null
-  replacements: []
+    - instrument: "Piano, Harmonium"
+      performer: "Paul Masse"
+      person_id: "87818"
+      chair: null
+    - instrument: "Trumpet, Cornet, Flugel Horn"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+    - instrument: "Banjo, Guitar, Mandolin, Ukulele, Harmonica"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Clarinet, Bass Clarinet, Flute, Piccolo"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Drums, Percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "Upright Bass, Tuba"
+      performer: "Ernie Collins"
+      person_id: "31639"
+      chair: null
+    - instrument: "Violin"
+      performer: "Justin Smith"
+      person_id: "61600"
+      chair: null
+    - instrument: "Additional Drum and Percussion Arrangements"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robin S Walker"
+      person_id: "95176"
+      character: "The Lady"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-10-10"
@@ -542,10 +889,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -571,7 +917,7 @@ sources:
 
 # The Scottsboro Boys
 
-*Original musical · opened 31 October 2010 at the Lyceum Theatre (Broadway), New York*
+*Original musical · opened 31 October 2010 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -584,11 +930,12 @@ The musical debuted Off-Broadway and then moved to Broadway in 2010 for a run of
 | --- | --- |
 | Opened | 2010-10-31 |
 | Previewed from | 2010-10-07 |
+| Previews | unknown |
 | Closed | 2010-12-12 |
-| Performances | unknown |
+| Performances | 49 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -600,12 +947,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andy Wright | Derrick Cobey |
+| Attorney General; Clerk; Guard Bones; Lawyer Bones; Mr. Bones; Sheriff Bones | Colman Domingo |
+| Billy; Electrified Isaac; Roy Wright | Julius Thomas III |
+| Charles Weems; Victoria Price | Christian Dante White |
+| Clarence Norris; Preacher | Rodney Hicks |
 | Deputy Tambo | Forrest McClendon |
+| Deputy Tambo; Guard Tambo; Lawyer Tambo; Mr. Tambo; Samuel Leibowitz | Forrest McClendon |
+| Electrified Charlie; Willie Roberson | Kendrick Jones |
 | Eugene Williams | Jeremy Gumbs |
+| Eugene Williams; Little George | Jeremy Gumbs |
+| Governor of Alabama; Interlocutor; Judge | John Cullum |
 | Guard Bones | Colman Domingo |
 | Haywood Patterson | Joshua Henry |
 | Judge | John Cullum |
 | Olen Montgomery | Josh Breckenridge |
+| Ozie Powell; Ruby Bates | James T Lane |
 | Performer | Clinton Roane |
 | Performer | E Clayton Cornelious |
 | Performer | J C Montgomery |
@@ -621,12 +977,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Attorney General; Haywood Patterson; Mr. Bones | James T Lane | Understudy/Swing |
+| Charles Weems; Electrified Charlie; Electrified Isaac; Mr. Tambo; Ozie Powell; Ruby Bates; Samuel Leibowitz; Victoria Price | Josh Breckenridge | Understudy/Swing |
+| Haywood Patterson | Rodney Hicks | Understudy/Swing |
+| Swing; Andy Wright; Charles Weems; Clarence Norris; Electrified Billy; Electrified Charlie; Electrified Isaac; Eugene Williams; Little George; Olen Montgomery; Ozie Powell; Preacher; Roy Wright; Ruby Bates; The Lady; Victoria Price; Willie Roberson | E Clayton Cornelious | Understudy/Swing |
+| Swing; Andy Wright; Charles Weems; Electrified Billy; Electrified Charlie; Electrified Isaac; Eugene Williams; Little George; Olen Montgomery; Ozie Powell; Roy Wright; Ruby Bates; Victoria Price; Willie Roberson | Clinton Roane | Understudy/Swing |
+| Swing; Attorney General; Clarence Norris; Governor of Alabama; Interlocutor; Judge; Mr. Bones; Mr. Tambo; Preacher; Samuel Leibowitz | JC Montgomery | Understudy/Swing |
+| The Lady | Cherene Snow | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Lady | Robin S Walker | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Wayne duMaine |
+| Associate Music Director | Paul Masse |
+| Conductor | Paul Masse |
+| Music Director | David Loud |
+| Orchestrations | Larry Hochman |
+| Vocal Arrangements | David Loud |
 | lyricist | Fred Ebb |
 | lyricist (additional) | John Kander |
 | music arranger | Glen Kelly |
@@ -637,6 +1013,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Eric Santagata |
+| Assistant Director | Eric Santagata |
+| Associate Choreographer | Jeff Whiting |
+| Associate Director | Jeff Whiting |
+| Choreographer | Susan Stroman |
+| Director | Susan Stroman |
+| Director of Marketing | Ken Sperr |
+| Fight Director | Rick Sordelet |
 | assistant choreographer | Eric Santagata |
 | associate choreographer | Jeff Whiting |
 | director | Susan Stroman |
@@ -646,6 +1030,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | James Milkey |
+| Assistant Scenic Designer | Alexis Distler |
+| Associate Costume Designer | Nicole Tobolski |
+| Associate Lighting Designer | John Demous |
+| Associate Scenic Designer | Jo Winiarski |
+| Associate Sound Designer | Keith Caggiano |
+| Costume Design | Toni Leslie James |
+| Hair, Wig & Make-Up Design | Wendy Parson |
+| Lighting Design | Ken Billington |
+| Scenic Design | Beowulf Boritt |
+| Sound Design | Peter Hylenski |
 | assistant lighting designer | James Milkey |
 | assistant scenic designer | Alexis Distler |
 | associate costume designer | Nicky Tobolski |
@@ -661,6 +1056,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Elizabeth M Talmadge |
+| Associate Producer | Brett England, Carlos Arana, Ruth Eckerd Hall, Inc. |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Kathy Lowe |
+| Executive Producer | Alecia Parker |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Jim Byk, Michael Strassheim |
+| Producer | Adam Blanshay, Allen Spivak, Bard Theatricals, Barry &amp; Fran Weissler, Barry Tatelman, Beechwood Entertainment, Broadway+Across+America, Bruce Robert Harris, Catherine Schreiber, Jack W. Batman, Jacki Barlia Florin, Janet Pailet, Jerry Frankel, Mark Zimmerman, Michael Palitz, Nederlander Presentations Inc, Patricia R. Klausner, Patti Laskawy, Probo Productions, R2D2 Productions, Randy Donaldson, Rick Danzansky, Sharon A. Carr, The Shubert Organization, Vineyard Theatre |
+| Website Design/Online Marketing Strategy | SpotCo |
 | advertising | Inc. Spotco |
 | associate producer | Brett England |
 | casting | Stephen Kopel |
@@ -676,6 +1082,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Cherene Snow, Robin S Walker |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Joshua Halperin |
+| Stage Manager | Alex Lyu Volckhausen |
 | assistant stage manager | Robin S Walker |
 | production manager | Aurora Productions |
 | production stage manager | Joshua Halperin |
@@ -685,6 +1095,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Drum and Percussion Arrangements | Bruce Doctor |
+| Banjo, Guitar, Mandolin, Ukulele, Harmonica | Greg Utzig |
+| Clarinet, Bass Clarinet, Flute, Piccolo | Andrew Sterman |
+| Drums, Percussion | Bruce Doctor |
+| Piano, Harmonium | Paul Masse |
+| Tenor Trombone | Charles Gordon |
+| Trumpet, Cornet, Flugel Horn | Wayne duMaine |
+| Upright Bass, Tuba | Ernie Collins |
+| Violin | Justin Smith |
 | banjo/guitar/mandolin/ukulele/harmonica | Greg Utzig |
 | clarinet/bass clarinet/flute/piccolo | Andrew Sterman |
 | music arranger (additional drum and percussion arrangements) | Bruce Doctor |
@@ -696,6 +1115,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | David Thompson |
+| Dance Captain | Josh Breckenridge |
+| Fight Captain | Rodney Hicks |
+| Lyrics | Fred Ebb |
+| Music | John Kander |
+| Music Arrangements | Glen Kelly |
+| Music Coordinator | John Monaco |
+| Music Copying | Kaye Houston Music |
+| Orchestra Contractor | Charles Gordon |
+| Originally Produced in New York City in February 2010 | Vineyard Theatre |
+| Photographer | Paul Kolnik |
+| This production was further developed at | Guthrie Theater |
 | bookwriter | David Thompson |
 | dance captain | Josh Breckenridge |
 | harmonium | Paul Masse |
@@ -758,11 +1189,9 @@ The scene fades back to the bus stop, just as the bus arrives. The lady, who is,
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

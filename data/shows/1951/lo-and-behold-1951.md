@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1951-12-12"
       end: "1952-01-12"
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Wingate"
+      performer: "George Englund"
+      person_id: "pbp-georgeenglund"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,19 +101,51 @@ people:
       role: "director"
       name: "Meredith"
       person_id: "13490"
+    - department: "direction"
+      role: "Director"
+      name: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+    - department: "direction"
+      role: "Associate Director for the Theatre Guild"
+      name: "Armina Marshall"
+      person_id: "6666"
     - department: "design"
       role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Edmund Baylies"
       person_id: "27278"
     - role: "assistant stage manager"
+      name: "Tom Avera"
+      person_id: "105283"
+    - role: "Musical Production Manager"
+      name: "Jerome Whyte"
+      person_id: "90515"
+    - role: "Stage Manager"
+      name: "Edmund Baylies"
+      person_id: "27278"
+    - role: "Assistant Stage Manager"
       name: "Tom Avera"
       person_id: "105283"
   orchestra: []
@@ -164,7 +203,7 @@ sources:
 
 # Lo and Behold!
 
-*Original play · opened 12 December 1951 at the Booth Theatre (Broadway), New York*
+*Original play · opened 12 December 1951 at the Booth Theatre, New York*
 
 ## Run
 
@@ -172,11 +211,12 @@ sources:
 | --- | --- |
 | Opened | 1951-12-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-01-12 |
 | Performances | 38 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -195,12 +235,17 @@ No pre-Broadway engagement recorded.
 | Milo Alcott | Leo G Carroll |
 | Minnetonka Smallflower | Doro Merande |
 | Mr. Wingate | George H Englund |
+| Mr. Wingate | George Englund |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -210,18 +255,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director for the Theatre Guild | Armina Marshall |
+| Director | Burgess Meredith |
 | director | Meredith |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Lighting Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting Department | Bettina Cerf |
+| Company Manager | Lawrence Farrell |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | The Theatre Guild |
 | company manager | Lawrence Farrell |
 | press representative | Irvin Dorfman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -230,6 +284,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tom Avera |
+| Musical Production Manager | Jerome Whyte |
+| Stage Manager | Edmund Baylies |
 | assistant stage manager | Tom Avera |
 | stage manager | Edmund Baylies |
 
@@ -241,6 +298,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Play Department | Phyllis Anderson |
+| Production Under the Supervision of | Lawrence Langner, Theresa Helburn |
+| Writer | John Patrick |
 | playwright | John Patrick |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |

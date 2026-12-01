@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-03-03"
   opening: "1992-03-22"
   closing: "1993-03-14"
 counts:
-  previews: null
+  previews: 30
   performances: 402
   intermissions: 0
 runtime_minutes: null
@@ -149,7 +149,112 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jim Belushi"
+      person_id: "55440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Sutorius"
+      person_id: "52191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rick Faugno"
+      person_id: "93319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blue"
+      performer: "Richard Council"
+      person_id: "92622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey; Josh"
+      performer: "Tony Gillan"
+      person_id: "105896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Canaan"
+      person_id: "93847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Woliner"
+      person_id: "53210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan North"
+      person_id: "1900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joseph Siravo"
+      person_id: "60022"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Zaretsky"
+      performer: "Sidney Armus"
+      person_id: "100058"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey; Josh"
+      performer: "Robert Canaan"
+      person_id: "93847"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Scalso"
+      performer: "Richard Council"
+      person_id: "92622"
+      covers: null
+      start: null
+      end: null
+    - character: "Gusta; Hannah Di Blindeh"
+      performer: "Cheryl Giannini"
+      person_id: "17502"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie"
+      performer: "John Procaccino"
+      person_id: "58365"
+      covers: null
+      start: null
+      end: null
+    - character: "Blue; Finney the Book; Nick"
+      performer: "Michael M Ryan"
+      person_id: "78920"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Charlie; Young Joey"
+      performer: "Tristan Smith"
+      person_id: "106198"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -161,6 +266,14 @@ people:
       role: "fight director"
       name: "David Leong"
       person_id: "21983"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Fight Director"
+      name: "David S Leong"
+      person_id: "22237"
     - department: "design"
       role: "sound designer"
       name: "Michael Holten"
@@ -181,8 +294,38 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Wojewodski"
+      person_id: "95009"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Michael Holten"
+      person_id: "78775"
+    - department: "design"
+      role: "Hair Consultant"
+      name: "Dale Brownell"
+      person_id: "20509"
+    - department: "design"
+      role: "Make-Up Consultant"
+      name: "Michael Laudati"
+      person_id: "78881"
   producers:
     - role: "producer (original producer)"
+      name: "Seattle Repertory Theatre"
+      person_id: "99181"
+    - role: "Producer"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Original Producer"
       name: "Seattle Repertory Theatre"
       person_id: "99181"
   crew:
@@ -192,8 +335,40 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Assistant Stage Manager"
+      name: "Anna Jo Gender"
+      person_id: "5580"
+    - role: "Assistant Stage Manager"
+      name: "Deborah Clelland"
+      person_id: "22671"
+    - role: "Assistant Stage Manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joseph Siravo"
+      person_id: "60022"
+      character: "Charlie"
+    - role: "Replacement Performer"
+      name: "Rick Faugno"
+      person_id: "93319"
+      character: "Charlie"
+    - role: "Replacement Performer"
+      name: "Ronald Hunter"
+      person_id: "95770"
+      character: "Eddie"
+    - role: "Replacement Performer"
+      name: "Ken Garito"
+      person_id: "pbp-kengarito"
+      character: "Joey; Josh"
+    - role: "Replacement Performer"
+      name: "Danny Peled"
+      person_id: "pbp-dannypeled"
+      character: "Young Joey"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1992-03-08"
@@ -537,11 +712,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -580,7 +752,8 @@ Conversations with My Father is a play by Herb Gardner. The play, which ran on B
 | Field | Value |
 | --- | --- |
 | Opened | 1992-03-22 |
-| Previewed from | — |
+| Previewed from | 1992-03-03 |
+| Previews | 30 |
 | Closed | 1993-03-14 |
 | Performances | 402 |
 | Intermissions | 0 |
@@ -596,6 +769,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Blue | Richard Council |
 | Blue | Richard E Council |
 | Charlie | Tony Shalhoub |
 | Eddie | Judd Hirsch |
@@ -604,10 +778,18 @@ No pre-Broadway engagement recorded.
 | Hannah Di Blindeh | Cheryl Giannini |
 | Hannah Di Blindeh | Marilyn Sokol |
 | Jimmy Scalso | John Procaccino |
+| Joey; Josh | Tony Gillan |
 | Josh | Tony Gillan |
 | Josh | Robert Canaan |
 | Nick | William Biff McGuire |
 | Nick | Michael M Ryan |
+| Unnamed role | Alan North |
+| Unnamed role | James Sutorius |
+| Unnamed role | Jason Woliner |
+| Unnamed role | Jim Belushi |
+| Unnamed role | Joseph Siravo |
+| Unnamed role | Rick Faugno |
+| Unnamed role | Robert Canaan |
 | Young Charlie | David Krumholtz |
 | Young Joey | Tristan Smith |
 | Young Joey | Jason Biggs |
@@ -618,7 +800,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blue; Finney the Book; Nick | Michael M Ryan | Understudy/Swing |
+| Charlie | John Procaccino | Understudy/Swing |
+| Gusta; Hannah Di Blindeh | Cheryl Giannini | Understudy/Swing |
+| Jimmy Scalso | Richard Council | Understudy/Swing |
+| Joey; Josh | Robert Canaan | Understudy/Swing |
+| Young Charlie; Young Joey | Tristan Smith | Understudy/Swing |
+| Zaretsky | Sidney Armus | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie | Joseph Siravo | Replacement Performer |
+| Charlie | Rick Faugno | Replacement Performer |
+| Eddie | Ronald Hunter | Replacement Performer |
+| Joey; Josh | Ken Garito | Replacement Performer |
+| Young Joey | Danny Peled | Replacement Performer |
 
 ## Music
 
@@ -628,6 +828,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Sullivan |
+| Fight Director | David S Leong |
 | director | Daniel Sullivan |
 | fight director | David Leong |
 
@@ -635,6 +837,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Wojewodski |
+| Hair Consultant | Dale Brownell |
+| Lighting Design | Pat Collins |
+| Make-Up Consultant | Michael Laudati |
+| Scenic Design | Tony Walton |
+| Sound Design | Michael Holten |
 | costume designer | Robert Wojewodski |
 | lighting designer | Pat Collins |
 | make-up consultant | Michael Laudati |
@@ -645,6 +853,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Meg Simon |
+| Company Manager | Florie Seery |
+| General Manager | James Walsh |
+| General Press Representative | Jeffrey Richards Associates |
+| Original Producer | Seattle Repertory Theatre |
+| Producer | James Walsh |
 | advertising | Inc. Serino Coyne |
 | casting | Meg Simon |
 | company manager | Florie Seery |
@@ -656,6 +871,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Anna Jo Gender, Deborah Clelland, Ruth E Rinklin |
+| Production Stage Manager | Warren Crane |
 | assistant stage manager | Anna Jo Gender |
 | production stage manager | Warren Crane |
 
@@ -667,6 +884,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Boxing Coach | Tommy Gallagher |
+| Dancing Coach | Felix Fibich |
+| Dialect Coach | Randi Weiser, Sam Chwat |
+| Writer | Herb Gardner |
 | dialect coach | Randi Weiser |
 | playwright | Herb Gardner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -710,14 +931,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

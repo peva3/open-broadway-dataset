@@ -7,13 +7,13 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1944-11-22"
-  closing: null
+  closing: "1944-12-03"
 counts:
-  previews: null
+  previews: 8
   performances: 13
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "New Century Theatre"
       city: "New York"
       start: "1944-11-22"
-      end: null
+      end: "1944-12-03"
       note: null
   pre_broadway:
     flagged: false
@@ -331,6 +331,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Greta; Maywine Octette"
+      performer: "Mildred Jocelyn"
+      person_id: "79788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Demi- Tasse"
+      performer: "Mr. Johnson"
+      person_id: "pbp-mrjohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rhapsody Double Quintett; Jailer"
+      performer: "Robert Kirland"
+      person_id: "94352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dandy"
+      performer: "Jerry Ross"
+      person_id: "55013"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -351,8 +379,24 @@ people:
       role: "music arranger"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Fritz Mahler"
+      person_id: "37206"
+    - department: "music"
+      role: "Composer"
+      name: "Fritz Kreisler"
+      person_id: "37202"
     - department: "direction"
       role: "director"
+      name: "David Lichine"
+      person_id: "21990"
+    - department: "direction"
+      role: "Director"
+      name: "David Lichine"
+      person_id: "21990"
+    - department: "direction"
+      role: "Choreographer"
       name: "David Lichine"
       person_id: "21990"
     - department: "design"
@@ -367,6 +411,18 @@ people:
       role: "lighting designer"
       name: "Stanley McCandless"
       person_id: "100921"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Bevan"
+      person_id: "35223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stanley McCandless"
+      person_id: "100921"
   producers:
     - role: "producer"
       name: "Blevins Davis"
@@ -374,6 +430,9 @@ people:
     - role: "producer (in association with)"
       name: "Lorraine Manville Dresselhuys"
       person_id: "68748"
+    - role: "Producer"
+      name: "Blevins Davis"
+      person_id: "11894"
   crew: []
   orchestra: []
   replacements: []
@@ -410,7 +469,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -440,12 +498,13 @@ sources:
 | --- | --- |
 | Opened | 1944-11-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | 8 |
+| Closed | 1944-12-03 |
 | Performances | 13 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | New Century Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -474,11 +533,13 @@ No pre-Broadway engagement recorded.
 | Court Octette | Barbara Jevne |
 | Court Octette | Muriel O'Malley |
 | Court Octette | SSgt Gordon Gaines |
+| Demi- Tasse | Mr. Johnson |
 | Demi-Tasse | Johnson |
 | Emperor Francis I | George Young |
 | Empress Maria Theresa | Annamary Dickey |
 | Frau Tina Hugenhaugen | Bertha Belmore |
 | Greta | Mildred Jocelyn |
+| Greta; Maywine Octette | Mildred Jocelyn |
 | Ilse Bonen | Patricia Bowman |
 | Ivan | George Zoritch |
 | Lili Hugenhausen | Gloria Story |
@@ -495,8 +556,10 @@ No pre-Broadway engagement recorded.
 | Rhapsody Double Quintett | Betty Baker |
 | Rhapsody Double Quintett | Ella Mayer |
 | Rhapsody Double Quintett | Robert Kirland |
+| Rhapsody Double Quintett; Jailer | Robert Kirland |
 | Rickshaw Man | Nicolas Beriozoff |
 | Sonya | Alexandra Denisova |
+| The Dandy | Jerry Ross |
 | The Dandy | "ii" Jerry Ross |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -505,10 +568,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Fritz Kreisler |
+| Musical Director | Fritz Mahler |
 | composer | Fritz Kreisler |
 | lyricist | John La Touche |
 | music arranger | Robert Russell Bennett |
@@ -518,12 +587,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | David Lichine |
+| Director | David Lichine |
 | director | David Lichine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Bevan |
+| Lighting Design | Stanley McCandless |
+| Scenic Design | Oliver Smith |
 | costume designer | Frank Bevan |
 | lighting designer | Stanley McCandless |
 | scenic designer | Oliver Smith |
@@ -532,6 +606,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Blevins Davis |
 | producer | Blevins Davis |
 | producer (in association with) | Lorraine Manville Dresselhuys |
 
@@ -547,6 +622,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Blevins Davis, Robert Russell Bennett |
+| Arrangements | Robert Russell Bennett |
+| Book | Arnold Sundgaard, Leonard Louis Levinson |
+| Lyrics | John Latouche |
+| Produced in Association With | Lorraine Manville Dresselhuys |
+| Source Material | A. N. Nagler |
 | bookwriter | Arnold Sundgaard |
 
 ## Box Office
@@ -567,7 +648,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-03-28"
   opening: "1968-04-04"
   closing: "1968-04-27"
 counts:
-  previews: null
+  previews: 12
   performances: 29
   intermissions: 1
 runtime_minutes: null
@@ -297,7 +297,66 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jimmy"
+      performer: "Stephen Bolster"
+      person_id: "101206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Moskowitz; Dancer"
+      performer: "Susan Camber"
+      person_id: "102048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reben Plonsky"
+      performer: "David Gold"
+      person_id: "pbp-davidgold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Singer"
+      performer: "David Ellin"
+      person_id: "21702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pushcart Vendor"
+      performer: "Richard Ensslen"
+      person_id: "92696"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rose Mitnick"
+      performer: "Alice Cannon"
+      person_id: "3185"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam Pinsky; Yissel Fishbein"
+      performer: "David Ellin"
+      person_id: "21702"
+      covers: null
+      start: null
+      end: null
+    - character: "Hyman Kaplan"
+      performer: "Hal Linden"
+      person_id: "42911"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Mitnick; Mrs. Moskowitz"
+      performer: "Maggie Task"
+      person_id: "71653"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -317,6 +376,18 @@ people:
       role: "lyricist"
       name: "Paul Nassau"
       person_id: "87868"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julian Stein"
+      person_id: "61109"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Larry Wilcox"
+      person_id: "64826"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Julian Stein"
+      person_id: "61109"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -329,6 +400,14 @@ people:
       role: "assistant to the choreographer"
       name: "Yanco Inone"
       person_id: "112224"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jaime Rogers"
+      person_id: "51076"
     - department: "design"
       role: "lighting designer"
       name: "Martin Aronstein"
@@ -341,6 +420,18 @@ people:
       role: "costume designer"
       name: "Winn Morton"
       person_id: "111991"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Winn Morton"
+      person_id: "111991"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "associate producer"
       name: "David W Sampliner"
@@ -348,6 +439,18 @@ people:
     - role: "producer"
       name: "Stephen Mellow"
       person_id: "101345"
+    - role: "Producer"
+      name: "André Gouldston"
+      person_id: "pbp-andregouldston"
+    - role: "Producer"
+      name: "Jack Farren"
+      person_id: "pbp-jackfarren"
+    - role: "Producer"
+      name: "Stephen Mellow"
+      person_id: "101345"
+    - role: "Associate Producer"
+      name: "David W Sampliner"
+      person_id: "22391"
   crew:
     - role: "stage manager"
       name: "Edward Julien"
@@ -355,6 +458,12 @@ people:
     - role: "production stage manager"
       name: "Edward Preston"
       person_id: "28222"
+    - role: "Production Stage Manager"
+      name: "Edward Preston"
+      person_id: "28222"
+    - role: "Stage Manager"
+      name: "Edward Julien"
+      person_id: "28029"
   orchestra: []
   replacements: []
 box_office:
@@ -386,11 +495,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -424,7 +530,8 @@ The Education of H*Y*M*A*N K*A*P*L*A*N is a musical with lyrics and music by Osc
 | Field | Value |
 | --- | --- |
 | Opened | 1968-04-04 |
-| Previewed from | — |
+| Previewed from | 1968-03-28 |
+| Previews | 12 |
 | Closed | 1968-04-27 |
 | Performances | 29 |
 | Intermissions | 1 |
@@ -458,7 +565,9 @@ No pre-Broadway engagement recorded.
 | Fanny Gidwitz | Maggie Task |
 | Giovanni Pastora | Dick Latessa |
 | Guard | David Ellin |
+| Guard; Singer | David Ellin |
 | Hyman Kaplan | Tom Bosley |
+| Jimmy | Stephen Bolster |
 | Jimmy (Macheath's Gang) | Stephen Bolster |
 | Judge Mahon | Rufus Smith |
 | Kathy McKenna | Donna McKechnie |
@@ -469,9 +578,12 @@ No pre-Broadway engagement recorded.
 | Officer Callahan | Wallace Engelhardt |
 | Old Clothes Man | Cyril Murkin |
 | Pushcart Vendor | Dick Ensslen |
+| Pushcart Vendor | Richard Ensslen |
 | Reben Plonsky | David Goldstein |
+| Reben Plonsky | David Gold |
 | Rose Mitnick | Barbara Minkus |
 | Sam Pinsky | Nathaniel Frey |
+| Sarah Moskowitz; Dancer | Susan Camber |
 | Singer | Trudy Wallace |
 | Singer | Edward Becker |
 | Singer | Alice Cannon |
@@ -483,12 +595,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hyman Kaplan | Hal Linden | Understudy/Swing |
+| Mrs. Mitnick; Mrs. Moskowitz | Maggie Task | Understudy/Swing |
+| Rose Mitnick | Alice Cannon | Understudy/Swing |
+| Sam Pinsky; Yissel Fishbein | David Ellin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Larry Wilcox |
+| Musical Director | Julian Stein |
+| Vocal Arrangements | Julian Stein |
 | dance music arranger | Lee Holdridge |
 | lyricist | Paul Nassau |
 | musical director | Julian Stein |
@@ -498,6 +622,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jaime Rogers |
+| Director | George Abbott |
 | assistant to the choreographer | Yanco Inone |
 | choreographer | Jaime Rogers |
 | director | George Abbott |
@@ -506,6 +632,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Winn Morton |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | William and Jean Eckart |
 | costume designer | Winn Morton |
 | lighting designer | Martin Aronstein |
 | scenic designer | William Eckart |
@@ -514,6 +643,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | David W Sampliner |
+| Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern |
+| Producer | André Gouldston, Jack Farren, Stephen Mellow |
 | associate producer | David W Sampliner |
 | press representative | Leo Stern |
 | producer | Stephen Mellow |
@@ -522,6 +654,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Edward Preston |
+| Stage Manager | Edward Julien |
 | production stage manager | Edward Preston |
 | stage manager | Edward Julien |
 
@@ -533,6 +667,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the stories by | Leo Rosten |
+| Book | Benjamin Bernard Zavin |
+| Dance Arrangements | Lee Holdridge |
+| Lyrics | Oscar Brand, Paul Nassau |
+| Music | Oscar Brand, Paul Nassau |
 | bookwriter | Benjamin Bernard Zavin |
 | settings | Jean Eckart |
 | source material (based on stories) | Leo Rosten |
@@ -555,15 +694,13 @@ The time is 1919 to 1920, and the place is the Lower East Side of New York City.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

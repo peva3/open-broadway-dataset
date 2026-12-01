@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-02-06"
   opening: "2002-02-21"
   closing: "2002-05-27"
 counts:
-  previews: null
+  previews: 11
   performances: 69
   intermissions: 1
 runtime_minutes: null
@@ -49,6 +49,18 @@ people:
       role: "lyricist"
       name: "Richard A Whiting"
       person_id: "92455"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rob Bowman"
+      person_id: "93589"
+    - department: "music"
+      role: "Conductor"
+      name: "Rob Bowman"
+      person_id: "93589"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -57,6 +69,18 @@ people:
       role: "choreographer"
       name: "Graciela Daniele"
       person_id: "41747"
+    - department: "direction"
+      role: "Director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "A.T. Amicarella"
+      person_id: "pbp-atamicarella"
+    - department: "direction"
+      role: "NYSF Managing Director"
+      name: "Mark Litvin"
+      person_id: "74711"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -77,6 +101,42 @@ people:
       role: "scenic designer"
       name: "Riccardo Hernandez"
       person_id: "92430"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Bella Botier"
+      person_id: "9030"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Chad McArver"
+      person_id: "15773"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Bobby Harrell"
+      person_id: "12287"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Scott Davis"
+      person_id: "98954"
   producers:
     - role: "producer (in association with)"
       name: "Cheryl Wiesenfeld"
@@ -90,6 +150,36 @@ people:
     - role: "executive producer"
       name: "\"i\" Robert Cole"
       person_id: "93896"
+    - role: "NYSF Producer"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - role: "Producer"
+      name: "John Schreiber"
+      person_id: "58520"
+    - role: "Producer"
+      name: "Creative Battery"
+      person_id: "20024"
+    - role: "Producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "Executive Producer"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "NYSF Artistic Producer"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "Associate Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Associate Producer"
+      name: "Jay Furman"
+      person_id: "pbp-jayfurman"
+    - role: "Associate Producer"
+      name: "Mark Krantz"
+      person_id: "74690"
+    - role: "Associate Producer"
+      name: "Charles Flateman"
+      person_id: "pbp-charlesflateman"
   crew:
     - role: "assistant stage manager"
       name: "James D Latus"
@@ -97,6 +187,15 @@ people:
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "Production Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Assistant Stage Manager"
+      name: "James Latus"
+      person_id: "51788"
+    - role: "Assistant Stage Manager"
+      name: "Richard A. Borutta"
+      person_id: "pbp-richardaborutta"
   orchestra:
     - instrument: "trombone"
       performer: "John Gale"
@@ -121,6 +220,42 @@ people:
     - instrument: "drums & percussion"
       performer: "Willard Miller"
       person_id: "110114"
+      chair: null
+    - instrument: "Piano"
+      performer: "Rob Bowman"
+      person_id: "93589"
+      chair: null
+    - instrument: "Bass"
+      performer: "Louis Bruno"
+      person_id: "69008"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Billy Miller"
+      person_id: "11581"
+      chair: null
+    - instrument: "Trombone"
+      performer: "John Gale"
+      person_id: "57513"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kamau Adilifu"
+      person_id: "pbp-kamauadilifu"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Campo"
+      person_id: "57068"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Les Scott"
+      person_id: "66611"
       chair: null
   replacements: []
 box_office:
@@ -234,7 +369,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -270,7 +404,8 @@ Elaine Stritch at Liberty is an autobiographical one-woman show written by Elain
 | Field | Value |
 | --- | --- |
 | Opened | 2002-02-21 |
-| Previewed from | — |
+| Previewed from | 2002-02-06 |
+| Previews | 11 |
 | Closed | 2002-05-27 |
 | Performances | 69 |
 | Intermissions | 1 |
@@ -294,10 +429,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Rob Bowman |
+| Musical Director | Rob Bowman |
+| Orchestrations | Jonathan Tunick |
 | lyricist | Richard A Whiting |
 | orchestrator | Jonathan Tunick |
 
@@ -305,6 +447,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | A.T. Amicarella |
+| Director | George C Wolfe |
+| NYSF Managing Director | Mark Litvin |
 | choreographer | Graciela Daniele |
 | director | George C Wolfe |
 
@@ -312,6 +457,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Bobby Harrell, Scott Davis |
+| Associate Scenic Design | Chad McArver |
+| Costume Design | Paul Tazewell |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Make-Up Design | Bella Botier |
+| Scenic Design | Riccardo Hernandez |
+| Sound Design | ACME Sound Partners |
 | costume designer | Paul Tazewell |
 | lighting designer | Jules Fisher |
 | make-up designer | Bella Botier |
@@ -322,6 +474,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Charles Flateman, Jay Furman, Mark Krantz, Roy Furman |
+| Company Manager | David Jannone |
+| Executive Producer | Robert Cole |
+| General Manager | Snug Harbor Productions, Steven Chaikelson |
+| Marketing | The Walton Group |
+| NYSF Artistic Producer | Rosemarie Tichler |
+| NYSF Producer | George C Wolfe |
+| Press Representative | Carol R Fineman |
+| Producer | Creative Battery, John Schreiber, Margo Lion |
 | advertising | Inc. Spotco |
 | associate producer | Mark Krantz |
 | company manager | David Jannone |
@@ -336,6 +498,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Latus, Richard A. Borutta |
+| Production Stage Manager | Rick Steiger |
 | assistant stage manager | James D Latus |
 | production stage manager | Rick Steiger |
 
@@ -343,6 +507,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Louis Bruno |
+| Drums/Percussion | Billy Miller |
+| Piano | Rob Bowman |
+| Trombone | John Gale |
+| Trumpet | Kamau Adilifu, Stu Satalof |
+| Woodwinds | John Campo, Les Scott, Rick Heckman |
 | bass | Louis Bruno |
 | drums & percussion | Willard Miller |
 | piano | Rob Bowman |
@@ -354,6 +524,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Consultant | Larry Grossman |
+| Featured Songs | Albert Hague, Carl Sigman, George Gershwin, Irving Berlin, Jerome Kern, Jule Styne, Noel Coward, Porter Grainger, Richard A Whiting, Richard Rodgers, Stephen Sondheim |
+| Featured Songs with Lyrics | Adolph Green, Arnold B Horwitt, Betty Comden, Bob Hilliard, Ira Gershwin, Johnny Mercer, Lorenz Hart, Oscar Hammerstein II |
+| In Association with | Cheryl Wiesenfeld, Dede Harris, Morton Swinsky, The Joseph Papp Public Theater / New York Shakespeare Festival |
+| Movement Consultant | Graciela Daniele |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Seymour Red Press |
+| Photographer | Denise Winters |
+| Script Construction | John Lahr |
+| Script Reconstruction | Elaine Stritch |
+| Technical Supervisor | O'Donovan &amp; Bradford |
 | bookwriter (construction) | John Lahr |
 | bookwriter (reconstruction) | Elaine Stritch |
 | creative consultant | Larry Grossman |
@@ -394,7 +575,6 @@ The show consists of spoken monologues from Stritch following her life and caree
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

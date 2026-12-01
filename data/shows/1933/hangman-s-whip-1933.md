@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-02-24"
-  closing: null
+  closing: "1933-03-01"
 counts:
   previews: null
   performances: 11
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1933-02-24"
-      end: null
+      end: "1933-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "M'Bala"
+      performer: "Malongo"
+      person_id: "pbp-malongo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native Porter"
+      performer: "Masamba"
+      person_id: "pbp-masamba"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +122,16 @@ people:
       role: "director (staging)"
       name: "Robert Bell"
       person_id: "93755"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Bell"
+      person_id: "93755"
     - department: "design"
       role: "scenic designer"
+      name: "Livingston Platt"
+      person_id: "68124"
+    - department: "design"
+      role: "Scenic Design"
       name: "Livingston Platt"
       person_id: "68124"
   producers:
@@ -117,6 +139,15 @@ people:
       name: "Merlin Taylor"
       person_id: "78276"
     - role: "producer (in association with)"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
+      name: "George Kondolf"
+      person_id: "38976"
+    - role: "Producer"
+      name: "Merlin Taylor"
+      person_id: "78276"
+    - role: "Associated Producer"
       name: "William A Brady"
       person_id: "110147"
   crew: []
@@ -155,7 +186,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -177,7 +207,7 @@ sources:
 
 # Hangman's Whip
 
-*Original play · opened 24 February 1933 at the St. James Theatre (Broadway), New York*
+*Original play · opened 24 February 1933 at the St. James Theatre, New York*
 
 ## Run
 
@@ -185,12 +215,13 @@ sources:
 | --- | --- |
 | Opened | 1933-02-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-03-01 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -207,8 +238,10 @@ No pre-Broadway engagement recorded.
 | Jakey | Harold De Becker |
 | Judith | Helen Flint |
 | Kurt von Eltz | Ian Keith |
+| M'Bala | Malongo |
 | Native Porter | Tom Jetter |
 | Native Porter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Native Porter | Masamba |
 | Prin | Montagu Love |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -216,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -225,18 +262,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Bell |
 | director (staging) | Robert Bell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | William A Brady |
+| Producer | George Kondolf, Merlin Taylor |
 | producer | Merlin Taylor |
 | producer (in association with) | William A Brady |
 
@@ -252,6 +293,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Butler, Norman Reilly Raine |
 | playwright | Norman Reilly Raine |
 
 ## Box Office
@@ -272,7 +314,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,26 +7,26 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-03-13"
-  closing: null
+  closing: "1928-12-15"
 counts:
   previews: null
   performances: 318
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Lyric Theatre"
+      city: "New York"
+      start: "1928-03-13"
+      end: "1928-12-15"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Lyric Theatre"
-        city: "London"
-        start: "1928-03-13"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -702,6 +702,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Planchet"
+      performer: "Lester Allen"
+      person_id: "66804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jussac"
+      performer: "Robert D Burns"
+      person_id: "93949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zoe"
+      performer: "Naomi Johnson"
+      person_id: "83672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. De Treville"
+      performer: "John Kline"
+      person_id: "57895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aramis"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pirko Alquist"
+      person_id: "90237"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -718,6 +760,14 @@ people:
       role: "composer"
       name: "Rudolf Friml"
       person_id: "96776"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gustave Salzer"
+      person_id: "42279"
+    - department: "music"
+      role: "Composer"
+      name: "Rudolf Friml"
+      person_id: "96776"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Albertina Rasch"
@@ -730,6 +780,18 @@ people:
       role: "director"
       name: "William Anthony McGuire"
       person_id: "110182"
+    - department: "direction"
+      role: "Director"
+      name: "William Anthony McGuire"
+      person_id: "110182"
+    - department: "direction"
+      role: "Staging"
+      name: "Richard Boleslavsky"
+      person_id: "92538"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Albertina Rasch"
+      person_id: "2325"
     - department: "design"
       role: "costume designer"
       name: "John Harkrider"
@@ -738,10 +800,21 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
       person_id: "34331"
+    - role: "Producer"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
   crew: []
   orchestra: []
   replacements: []
@@ -774,13 +847,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -789,7 +859,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -807,7 +876,7 @@ sources:
 
 # The Three Musketeers
 
-*Original musical · opened 13 March 1928 at the Lyric Theatre, London*
+*Original musical · opened 13 March 1928 at the Lyric Theatre, New York*
 
 ## Summary
 
@@ -820,26 +889,24 @@ The original 1928 production on Broadway, and a 1930 West End run, both starring
 | --- | --- |
 | Opened | 1928-03-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-15 |
 | Performances | 318 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Lyric Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Lyric Theatre | London | 1928-03-13 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Anne, Queen of France | Yvonne D'Arle |
+| Aramis | Joseph Macauley |
 | Athos | Douglass R Dumbrille |
 | Aubergiste | Catherine Hayes |
 | Brother Joseph | William Kershaw |
@@ -915,15 +982,18 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Norman Ives |
 | Ensemble | Pauline Hall |
 | Ensemble | Pirkko Ahlquist |
+| Ensemble | Pirko Alquist |
 | Ensemble | Regina Tushinska |
 | Ensemble | Robert Shields |
 | Ensemble | Rose Gale |
 | Ensemble | Sally Hadley |
 | Ensemble | Serge Vino |
 | Innkeeper | Harrison Brockbank |
+| Jussac | Robert D Burns |
 | King's Attendant | G Moore |
 | Lady De Winter | Vivienne Osborne |
 | Louis XIII | Clarence Derwent |
+| M. De Treville | John Kline |
 | Patrick | Raymond O'Brien |
 | Performer | "i" John Clarke |
 | Performer | John Kline |
@@ -931,10 +1001,12 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Lester Allen |
 | Performer | Naomi Johnson |
 | Performer | Robert D Burns |
+| Planchet | Lester Allen |
 | Porthos | Detmar Poppen |
 | Premiere Danseuse of the Court | Harriet Hoctor |
 | The Bo'sun | Richard Thornton |
 | The Duke of Buckingham | John Clarke |
+| Zoe | Naomi Johnson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -942,10 +1014,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Rudolf Friml |
+| Musical Director | Gustave Salzer |
 | composer | Rudolf Friml |
 | lyricist | P G Wodehouse |
 | musical director | Gus Salzer |
@@ -954,6 +1032,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Anthony McGuire |
+| Musical Staging | Albertina Rasch |
+| Staging | Richard Boleslavsky |
 | choreographer (musical staging) | Albertina Rasch |
 | director | William Anthony McGuire |
 | director (staging) | Richard Boleslavsky |
@@ -962,6 +1043,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Harkrider |
+| Scenic Design | Joseph Urban |
 | costume designer | John Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -969,6 +1052,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Florenz Ziegfeld Jr. |
 | producer | Florenz Ziegfeld Jr. |
 
 ## Stage Crew
@@ -983,6 +1067,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | William Anthony McGuire |
+| Duel Arrangment | Louis Hector |
+| Lyrics | Clifford Grey, P G Wodehouse |
+| Source Material (from the novel) | Alexandre Dumas |
 | bookwriter | William Anthony McGuire |
 | source material (based on novel) | Père Alexandre Dumas |
 
@@ -1004,9 +1092,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -1015,9 +1101,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

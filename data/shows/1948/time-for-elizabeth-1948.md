@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Richard Coburn"
+      performer: "Dick Hogan"
+      person_id: "90496"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +143,26 @@ people:
       role: "director (staging)"
       name: "Norman Krasna"
       person_id: "85428"
+    - department: "direction"
+      role: "Staging"
+      name: "Norman Krasna"
+      person_id: "85428"
     - department: "design"
       role: "scenic designer"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
+      name: "Howard Young"
+      person_id: "47575"
+    - role: "Producer"
+      name: "Russell Lewis"
+      person_id: "96973"
+    - role: "Producer"
       name: "Howard Young"
       person_id: "47575"
   crew: []
@@ -218,6 +239,7 @@ The cast was studded with veteran stage and screen actors: Otto Kruger in the le
 | --- | --- |
 | Opened | 1948-09-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-10-02 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -245,6 +267,7 @@ No pre-Broadway engagement recorded.
 | Mr. McPherson | Leonard Mudie |
 | Mr. Robinson | Kenneth Patterson |
 | Richard Coburn | Dick Hogan |
+| Richard Coburn | Dick Hogan |
 | Vivian Morgan | Sheila Bromley |
 | Walter P. Schaeffer | Russell Hicks |
 
@@ -254,6 +277,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,18 +289,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Norman Krasna |
 | director (staging) | Norman Krasna |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | George Jenkins |
 | scenic designer | George Jenkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Howard Young, Russell Lewis |
 | producer | Howard Young |
 
 ## Stage Crew
@@ -288,6 +318,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Groucho Marx, Norman Krasna |
 | playwright | Groucho Marx |
 
 ## Box Office

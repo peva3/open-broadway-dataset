@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-02-28"
   opening: "1963-03-02"
   closing: "1963-07-11"
 counts:
-  previews: null
+  previews: 4
   performances: 145
   intermissions: 0
 runtime_minutes: null
@@ -65,12 +65,124 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Robert Wolfe"
+      performer: "Michael Baseleon"
+      person_id: "78452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Libby Hirsch"
+      performer: "Gertrude Berg"
+      person_id: "40171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Hirsch"
+      performer: "Howard Da Silva"
+      person_id: "47388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Robert Evans"
+      performer: "William Daniels"
+      person_id: "110469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Schlinger"
+      performer: "Carl Don"
+      person_id: "14259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Schlinger"
+      performer: "Martha Greenhouse"
+      person_id: "75093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mildred"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debbie Hirsch"
+      performer: "Jill Kraft"
+      person_id: "55388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Nemo"
+      performer: "Ron Leibman"
+      person_id: "95642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessie"
+      performer: "Sylvia Mann"
+      person_id: "102687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie"
+      performer: "Minerva Pious"
+      person_id: "80245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie"
+      performer: "Mimi Randolph"
+      person_id: "pbp-mimirandolph"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Paul Hirsch"
+      performer: "Carl Don"
+      person_id: "14259"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Robert Evans"
+      performer: "Maurice Ottinger"
+      person_id: "pbp-mauriceottinger"
+      covers: null
+      start: null
+      end: null
+    - character: "Libby Hirsch"
+      performer: "Mimi Randolph"
+      person_id: "pbp-mimirandolph"
+      covers: null
+      start: null
+      end: null
+    - character: "Debbie Hirsch"
+      performer: "Cynthia Robinson"
+      person_id: "pbp-cynthiarobinson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "direction"
+      role: "Staging"
       name: "Herman Shumlin"
       person_id: "46845"
     - department: "design"
@@ -81,10 +193,25 @@ people:
       role: "scenic designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edith Lutyens"
+      person_id: "27129"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Jeb Schary"
@@ -92,6 +219,12 @@ people:
     - role: "production stage manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "Production Stage Manager"
+      name: "Michael Thoma"
+      person_id: "79226"
+    - role: "Stage Manager"
+      name: "Jeb Schary"
+      person_id: "54119"
   orchestra: []
   replacements: []
 box_office:
@@ -123,12 +256,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -154,7 +284,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1963-03-02 |
-| Previewed from | — |
+| Previewed from | 1963-02-28 |
+| Previews | 4 |
 | Closed | 1963-07-11 |
 | Performances | 145 |
 | Intermissions | 0 |
@@ -170,17 +301,38 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Debbie Hirsch | Jill Kraft |
+| Dr. Robert Evans | William Daniels |
+| Jessie | Sylvia Mann |
+| Libby Hirsch | Gertrude Berg |
+| Mildred | Tresa Hughes |
+| Minnie | Minerva Pious |
+| Mr. Schlinger | Carl Don |
+| Mrs. Schlinger | Martha Greenhouse |
+| Paul Hirsch | Howard Da Silva |
 | Performer | Sylvia Mann |
 | Performer | Tresa Hughes |
 | Performer | Gertrude Berg |
 | Performer | Howard Da Silva |
 | Performer | Ron Leibman |
+| Peter Nemo | Ron Leibman |
+| Robert Wolfe | Michael Baseleon |
+| Sophie | Mimi Randolph |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Debbie Hirsch | Cynthia Robinson | Understudy/Swing |
+| Dr. Robert Evans | Maurice Ottinger | Understudy/Swing |
+| Libby Hirsch | Mimi Randolph | Understudy/Swing |
+| Paul Hirsch | Carl Don | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -190,12 +342,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edith Lutyens |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Edith Lutyens |
 | scenic designer | Will Steven Armstrong |
 
@@ -203,12 +359,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Nat N Dorfman |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Thoma |
+| Stage Manager | Jeb Schary |
 | production stage manager | Michael Thoma |
 | stage manager | Jeb Schary |
 
@@ -220,6 +380,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a story by | Gertrude Berg, James Yaffe |
+| Writer | Leonard Spigelgass |
 | playwright | Leonard Spigelgass |
 
 ## Box Office
@@ -240,8 +402,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -249,7 +409,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -164,6 +164,10 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
@@ -172,12 +176,26 @@ people:
       role: "costume designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Robert Reud"
       person_id: "94727"
+    - role: "Producer"
+      name: "Robert Reud"
+      person_id: "94727"
   crew:
     - role: "stage manager"
+      name: "Cledge Roberts"
+      person_id: "18949"
+    - role: "Stage Manager"
       name: "Cledge Roberts"
       person_id: "18949"
   orchestra: []
@@ -251,6 +269,7 @@ The play was produced by Robert Reud; settings were by Frederick Fox and costume
 | --- | --- |
 | Opened | 1944-01-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-07-08 |
 | Performances | 216 |
 | Intermissions | 0 |
@@ -291,6 +310,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -299,12 +322,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peggy Clark |
+| Scenic Design | Frederick Fox |
 | costume designer | Peggy Clark |
 | scenic designer | Frederick Fox |
 
@@ -312,6 +338,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William Croucher |
+| Press Representative | Howard Newman, Richard Maney |
+| Producer | Robert Reud |
 | company manager | William Croucher |
 | press representative | Howard Newman |
 | producer | Robert Reud |
@@ -320,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Cledge Roberts |
 | stage manager | Cledge Roberts |
 
 ## Orchestra
@@ -330,6 +360,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Batson |
 | playwright | George Batson |
 | theatre owner / operator | Magoro Operating Corporation |
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-08-22"
-  closing: null
+  closing: "1927-12-01"
 counts:
   previews: null
   performances: 136
@@ -22,7 +22,7 @@ venues:
     - name: "Nora Bayes Theatre"
       city: "New York"
       start: "1927-08-22"
-      end: null
+      end: "1927-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -73,17 +73,35 @@ people:
       role: "director"
       name: "Gustav Blum"
       person_id: "42246"
+    - department: "direction"
+      role: "Director"
+      name: "Gustav Blum"
+      person_id: "42246"
     - department: "design"
       role: "scenic designer"
       name: "Nicholas Yellenti"
       person_id: "84631"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+  producers:
+    - role: "Producer"
+      name: "Gustav Blum"
+      person_id: "42246"
   crew:
     - role: "stage manager"
       name: "Madeleine Galbraith"
       person_id: "71254"
+    - role: "Stage Manager"
+      name: "Madeleine Galbraith"
+      person_id: "71254"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Roland Bottomley"
+      person_id: "95483"
+      character: "Carey Maxon"
 box_office:
   source: null
   first_week: null
@@ -116,7 +134,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -154,12 +171,13 @@ Her First Affaire is a play in three acts. Existing in two different versions, t
 | --- | --- |
 | Opened | 1927-08-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-12-01 |
 | Performances | 136 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Nora Bayes Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -181,6 +199,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carey Maxon | Roland Bottomley | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -189,18 +213,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gustav Blum |
 | director | Gustav Blum |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Nicholas Yellenti |
 | scenic designer | Nicholas Yellenti |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Leon F Jensen |
+| General Manager | Henry B Forbes |
+| Press Representative | Clarence Taylor |
+| Producer | Gustav Blum |
 | business manager | Leon F Jensen |
 | general manager | Henry B Forbes |
 | press representative | Clarence Taylor |
@@ -209,6 +239,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Madeleine Galbraith |
 | stage manager | Madeleine Galbraith |
 
 ## Orchestra
@@ -219,6 +250,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Merrill Rogers |
 | playwright | Merrill Rogers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -240,7 +272,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

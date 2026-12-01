@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2009-03-17"
   opening: "2009-04-07"
   closing: "2015-01-18"
 counts:
   previews: null
-  performances: 0
+  performances: 2328
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -177,7 +177,412 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Constantine Maroulis"
+      person_id: "19632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aaron C. Finley"
+      person_id: "pbp-aaroncfinley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony LePage"
+      person_id: "105917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Justin Matthew Sargent"
+      person_id: "61583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dan Domenech"
+      person_id: "pbp-dandomenech"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joey Taranto"
+      person_id: "pbp-joeytaranto"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lauren Zakrin"
+      person_id: "65108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carrie St. Louis"
+      person_id: "pbp-carriestlouis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ericka Hunter Yang"
+      person_id: "pbp-erickahunteryang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kate Rockwell"
+      person_id: "62118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashley Spencer"
+      person_id: "7490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Katie Webber"
+      person_id: "62777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emily Padgett"
+      person_id: "30760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rebecca Faulkenberry"
+      person_id: "91864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kerry Butler"
+      person_id: "63562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Savannah Wise"
+      person_id: "98883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father; Stacee Jaxx"
+      performer: "James Carpinello"
+      person_id: "51314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mitchell Jarvis"
+      person_id: "81197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chester See"
+      person_id: "pbp-chestersee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joey Calveri"
+      person_id: "56646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeremy Woodard"
+      person_id: "54764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "MiG Ayesa"
+      person_id: "pbp-migayesa"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dennis; Record Company Man"
+      performer: "Adam Dannheisser"
+      person_id: "767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Dannheisser"
+      person_id: "767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Genson Blimline"
+      person_id: "38163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Ban"
+      person_id: "pbp-mattban"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nick Cordero"
+      person_id: "84656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jay Klaitz"
+      person_id: "53300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dee Snider"
+      person_id: "pbp-deesnider"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lonny; Record Company Man"
+      performer: "Mitchell Jarvis"
+      person_id: "81197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Justice; Mother"
+      performer: "Michele Mais"
+      person_id: "79388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Teresa Stanley"
+      person_id: "pbp-teresastanley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amma Osei"
+      person_id: "pbp-ammaosei"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Candi; Regina"
+      performer: "Lauren Molina"
+      person_id: "65084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Josephine Rose Roberts"
+      person_id: "60258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Randi Zuckerberg"
+      person_id: "pbp-randizuckerberg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Schoeffler"
+      person_id: "87975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matthew Stocke"
+      person_id: "76780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bret Tuomi"
+      person_id: "pbp-brettuomi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Stephenson"
+      person_id: "24111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frankie Grande"
+      person_id: "pbp-frankiegrande"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cody Scott Lancaster"
+      person_id: "pbp-codyscottlancaster"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Derek St. Pierre"
+      person_id: "pbp-derekstpierre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Lenk"
+      person_id: "pbp-tomlenk"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Offstage Voice"
+      performer: "Ericka Hunter Yang"
+      person_id: "pbp-erickahunteryang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Young Groupie"
+      performer: "Angel Reed"
+      person_id: "4930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Reporter"
+      performer: "Katherine Tokarz"
+      person_id: "62399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ja'Keith Gill; Mayor"
+      performer: "Andre Ward"
+      person_id: "4559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Offstage Voice; Strip Club DJ"
+      performer: "Tad Wilson"
+      person_id: "102925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Waitress #1"
+      performer: "Savannah Wise"
+      person_id: "98883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Joey Primo; Sleazy Producer"
+      performer: "Jeremy Woodard"
+      person_id: "54764"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Drew; Franz; Joey Primo; Stacee Jaxx"
+      performer: "Jeremy Jordan"
+      person_id: "54737"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Justice"
+      performer: "Bahiyah Hibah"
+      person_id: "8076"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Dennis; Hertz; Lonny; Stacee Jaxx"
+      performer: "Michael Minarik"
+      person_id: "78991"
+      covers: null
+      start: null
+      end: null
+    - character: "Sherrie"
+      performer: "Ericka Hunter Yang"
+      person_id: "pbp-erickahunteryang"
+      covers: null
+      start: null
+      end: null
+    - character: "Sherrie"
+      performer: "Savannah Wise"
+      person_id: "98883"
+      covers: null
+      start: null
+      end: null
+    - character: "Drew; Franz; Stacee Jaxx"
+      performer: "Jeremy Woodard"
+      person_id: "54764"
+      covers: null
+      start: null
+      end: null
+    - character: "Dennis; Hertz; Lonny"
+      performer: "Tad Wilson"
+      person_id: "102925"
+      covers: null
+      start: null
+      end: null
+    - character: "Justice; Regina"
+      performer: "Katherine Tokarz"
+      person_id: "62399"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -193,6 +598,22 @@ people:
       role: "composer (additional music)"
       name: "Peter Wolf"
       person_id: "89484"
+    - department: "music"
+      role: "Musical Director"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Conductor"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ethan Popp"
+      person_id: "31920"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Ethan Popp"
+      person_id: "31920"
     - department: "direction"
       role: "choreographer"
       name: "Kelly Devine"
@@ -205,6 +626,26 @@ people:
       role: "associate choreographer"
       name: "Robert Tatad"
       person_id: "94880"
+    - department: "direction"
+      role: "Director"
+      name: "Kristin Hanggi"
+      person_id: "64154"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kelly Devine"
+      person_id: "63080"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Adam John Hunter"
+      person_id: "794"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Robert Tatad"
+      person_id: "94880"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Adam Dannheisser"
+      person_id: "767"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -261,6 +702,94 @@ people:
       role: "projection designer"
       name: "Zachary G Borovay"
       person_id: "112474"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregory Gale"
+      person_id: "41967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Projection Design"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jo Winiarski"
+      person_id: "55792"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Karl Ruckdeschel"
+      person_id: "61927"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Associate Projection Designer/Projection Programmer"
+      name: "Austin Switser"
+      person_id: "7802"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Maiko Chii"
+      person_id: "pbp-maikochii"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Buist Bickley"
+      person_id: "13458"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Julia Broer"
+      person_id: "pbp-juliabroer"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Colleen Kesterson"
+      person_id: "19359"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Driscoll Otto"
+      person_id: "25845"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Grant Wilcoxen"
+      person_id: "pbp-grantwilcoxen"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Sean Beach"
+      person_id: "99115"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Austin Switser"
+      person_id: "7802"
   producers:
     - role: "associate producer"
       name: "David Gibbs"
@@ -274,6 +803,39 @@ people:
     - role: "producer"
       name: "Matthew Weaver"
       person_id: "76793"
+    - role: "Associate Producer"
+      name: "David Gibbs"
+      person_id: "21767"
+    - role: "Producer"
+      name: "Matthew Weaver"
+      person_id: "76793"
+    - role: "Producer"
+      name: "Carl Levin"
+      person_id: "pbp-carllevin"
+    - role: "Producer"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
+    - role: "Producer"
+      name: "Barry Habib"
+      person_id: "pbp-barryhabib"
+    - role: "Producer"
+      name: "Scott Prisand"
+      person_id: "pbp-scottprisand"
+    - role: "Producer"
+      name: "Relativity Media, LLC"
+      person_id: "pbp-relativitymediallc"
+    - role: "Producer"
+      name: "Michael Cohl"
+      person_id: "pbp-michaelcohl"
+    - role: "Producer"
+      name: "Reagan Silber"
+      person_id: "91839"
+    - role: "Producer"
+      name: "Jonathan Linden"
+      person_id: "pbp-jonathanlinden"
+    - role: "Producer"
+      name: "S2BN Entertainment Corporation"
+      person_id: "pbp-s2bnentertainmentcorporation"
   crew:
     - role: "stage manager"
       name: "Adam John Hunter"
@@ -284,6 +846,66 @@ people:
     - role: "assistant stage manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "Stage Manager"
+      name: "Adam John Hunter"
+      person_id: "794"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Stage Manager"
+      name: "Claudia Lynch"
+      person_id: "18849"
+    - role: "Assistant Stage Manager"
+      name: "Marisha Ploski"
+      person_id: "74269"
+    - role: "Assistant Stage Manager"
+      name: "Matt DiCarlo"
+      person_id: "pbp-mattdicarlo"
+    - role: "Production Stage Manager"
+      name: "Matt DiCarlo"
+      person_id: "pbp-mattdicarlo"
+    - role: "Production Stage Manager"
+      name: "Justin Scribner"
+      person_id: "61599"
+    - role: "Stage Manager"
+      name: "Justin Scribner"
+      person_id: "61599"
+    - role: "Assistant Stage Manager"
+      name: "Justin Scribner"
+      person_id: "61599"
+    - role: "Stage Manager"
+      name: "Andrea Saraffian"
+      person_id: "4600"
+    - role: "Stage Manager"
+      name: "Joanne E. McInerney"
+      person_id: "pbp-joanneemcinerney"
+    - role: "Assistant Stage Manager"
+      name: "Joanne E. McInerney"
+      person_id: "pbp-joanneemcinerney"
+    - role: "Substitute Stage Manager"
+      name: "Joanne E. McInerney"
+      person_id: "pbp-joanneemcinerney"
+    - role: "Assistant Stage Manager"
+      name: "Heather Weiss"
+      person_id: "44891"
+    - role: "Substitute Stage Manager"
+      name: "Heather Weiss"
+      person_id: "44891"
+    - role: "Assistant Stage Manager"
+      name: "Francesca Russell"
+      person_id: "34916"
+    - role: "Assistant Stage Manager"
+      name: "Bryan Bradford"
+      person_id: "pbp-bryanbradford"
+    - role: "Substitute Stage Manager"
+      name: "Bryan Bradford"
+      person_id: "pbp-bryanbradford"
+    - role: "Substitute Stage Manager"
+      name: "Andrew Morton"
+      person_id: "pbp-andrewmorton"
+    - role: "Substitute Stage Manager"
+      name: "Leanne Long"
+      person_id: "pbp-leannelong"
   orchestra:
     - instrument: "guitar 1"
       performer: "Joel Hoekstra"
@@ -301,7 +923,175 @@ people:
       performer: "Winston Roye"
       person_id: "112047"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Henry Aronson"
+      person_id: "45987"
+      chair: null
+    - instrument: "Bass"
+      performer: "Winston Roye"
+      person_id: "112047"
+      chair: null
+    - instrument: "Drums"
+      performer: "Jon Weber"
+      person_id: "59073"
+      chair: null
+    - instrument: "Guitar 1"
+      performer: "Joel Hoekstra"
+      person_id: "56586"
+      chair: null
+    - instrument: "Guitar 2"
+      performer: "David Gibbs"
+      person_id: "21767"
+      chair: null
+    - instrument: "Guitar 2"
+      performer: "Tommy Kessler"
+      person_id: "105739"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Cody Scott Lancaster"
+      person_id: "pbp-codyscottlancaster"
+      character: "Drew"
+    - role: "Replacement Performer"
+      name: "Frankie Grande"
+      person_id: "pbp-frankiegrande"
+      character: "Drew"
+    - role: "Replacement Performer"
+      name: "Joey Taranto"
+      person_id: "pbp-joeytaranto"
+      character: "Drew"
+    - role: "Replacement Performer"
+      name: "Andrew Call"
+      person_id: "4667"
+      character: "Ensemble; Joey Primo; Sleazy Producer; Drew; Franz; Stacee Jaxx"
+    - role: "Replacement Performer"
+      name: "Joey Calveri"
+      person_id: "56646"
+      character: "Ensemble; Joey Primo; Sleazy Producer; Swing; Dennis; Lonny; Stacee Jaxx; Hertz"
+    - role: "Replacement Performer"
+      name: "Josh Sassanella"
+      person_id: "pbp-joshsassanella"
+      character: "Ensemble; Offstage Vocals; Joey Primo; Sleazy Producer; Swing; Drew; Franz; Stacee Jaxx"
+    - role: "Replacement Performer"
+      name: "Emily Williams"
+      person_id: "pbp-emilywilliams"
+      character: "Ensemble; Reporter"
+    - role: "Replacement Performer"
+      name: "Sarrah Strimel"
+      person_id: "98845"
+      character: "Ensemble; Reporter; Justice; Regina"
+    - role: "Replacement Performer"
+      name: "Neka Zang"
+      person_id: "84185"
+      character: "Ensemble; Reporter; Regina"
+    - role: "Replacement Performer"
+      name: "Rebecca Riker"
+      person_id: "91890"
+      character: "Ensemble; Reporter; Sherrie"
+    - role: "Replacement Performer"
+      name: "Lauralyn Mcclelland"
+      person_id: "65044"
+      character: "Ensemble; Reporter; Swing; Justice; Regina"
+    - role: "Replacement Performer"
+      name: "Lisa Finegold"
+      person_id: "67982"
+      character: "Ensemble; Waitress #1"
+    - role: "Replacement Performer"
+      name: "Katie Webber"
+      person_id: "62777"
+      character: "Ensemble; Waitress #1; Justice; Sherrie"
+    - role: "Replacement Performer"
+      name: "Ericka Hunter Yang"
+      person_id: "pbp-erickahunteryang"
+      character: "Ensemble; Waitress #1; Reporter; Offstage Voice; Swing; Sherrie; Justice; Regina"
+    - role: "Replacement Performer"
+      name: "Emily Padgett"
+      person_id: "30760"
+      character: "Ensemble; Waitress #1; Sherrie"
+    - role: "Replacement Performer"
+      name: "Alyssa Herrera"
+      person_id: "pbp-alyssaherrera"
+      character: "Ensemble; Waitress #1; Young Groupie; Regina; Sherrie; Justice"
+    - role: "Replacement Performer"
+      name: "Tessa Alves"
+      person_id: "103602"
+      character: "Ensemble; Waitress #1; Young Groupie; Reporter; Justice; Regina; Sherrie"
+    - role: "Replacement Performer"
+      name: "Julie Nelson"
+      person_id: "pbp-julienelson"
+      character: "Ensemble; Young Groupie"
+    - role: "Replacement Performer"
+      name: "Cassie Silva"
+      person_id: "pbp-cassiesilva"
+      character: "Ensemble; Young Groupie; Offstage Voice; Swing; Sherrie; Regina"
+    - role: "Replacement Performer"
+      name: "Lindsay Janisse"
+      person_id: "pbp-lindsayjanisse"
+      character: "Ensemble; Young Groupie; Swing"
+    - role: "Replacement Performer"
+      name: "Tony LePage"
+      person_id: "105917"
+      character: "Offstage Vocals; Swing; Dennis; Drew; Franz; Hertz; Lonny; Stacee Jaxx"
+    - role: "Replacement Performer"
+      name: "Bahiyah Hibah"
+      person_id: "8076"
+      character: "Offstage Voice; Regina"
+    - role: "Replacement Performer"
+      name: "Matthew Stocke"
+      person_id: "76780"
+      character: "Offstage Voice; Strip Club DJ; Dennis; Hertz; Lonny"
+    - role: "Replacement Performer"
+      name: "Callie Carter"
+      person_id: "14009"
+      character: "Offstage Voice; Swing"
+    - role: "Replacement Performer"
+      name: "Jenifer Foote"
+      person_id: "54407"
+      character: "Offstage Voice; Swing; Justice; Regina"
+    - role: "Replacement Performer"
+      name: "Becca Tobin"
+      person_id: "pbp-beccatobin"
+      character: "Offstage Voice; Swing; Sherrie"
+    - role: "Replacement Performer"
+      name: "Andre Ward"
+      person_id: "4559"
+      character: "Strip Club DJ"
+    - role: "Replacement Performer"
+      name: "Eric Sciotto"
+      person_id: "31248"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jake Boyd"
+      person_id: "pbp-jakeboyd"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michael Minarik"
+      person_id: "78991"
+      character: "Swing; Dennis; Hertz; Lonny"
+    - role: "Replacement Performer"
+      name: "Geoff Packard"
+      person_id: "38174"
+      character: "Swing; Drew; Franz"
+    - role: "Replacement Performer"
+      name: "Justin Matthew Sargent"
+      person_id: "61583"
+      character: "Swing; Franz; Drew"
+    - role: "Replacement Performer"
+      name: "Ralph Meitzler"
+      person_id: "pbp-ralphmeitzler"
+      character: "Swing; Hertz"
+    - role: "Replacement Performer"
+      name: "Cristy Candler"
+      person_id: "20056"
+      character: "Swing; Justice; Regina"
+    - role: "Replacement Performer"
+      name: "Jennifer Rias"
+      person_id: "54590"
+      character: "Swing; Justice; Regina"
+    - role: "Replacement Performer"
+      name: "Valerie Stanois"
+      person_id: "pbp-valeriestanois"
+      character: "Swing; Justice; Regina"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-03-22"
@@ -1880,11 +2670,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1923,9 +2711,10 @@ The original Broadway production ran for 2,328 performances, closing on January 
 | Field | Value |
 | --- | --- |
 | Opened | 2009-04-07 |
-| Previewed from | — |
+| Previewed from | 2009-03-17 |
+| Previews | unknown |
 | Closed | 2015-01-18 |
-| Performances | unknown |
+| Performances | 2,328 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Brooks Atkinson Theatre, New York |
@@ -1940,18 +2729,30 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Candi | Lauren Molina |
+| Candi; Regina | Lauren Molina |
+| Dennis; Record Company Man | Adam Dannheisser |
 | Drew | Constantine Maroulis |
 | Ensemble | Alyssa Herrara |
 | Ensemble | Andre Ward |
 | Ensemble | Angel Reed |
 | Ensemble | Katherine Tokarz |
 | Ensemble | Rebecca Riker |
+| Ensemble; Ja'Keith Gill; Mayor | Andre Ward |
+| Ensemble; Joey Primo; Sleazy Producer | Jeremy Woodard |
+| Ensemble; Reporter | Katherine Tokarz |
+| Ensemble; Waitress #1 | Savannah Wise |
+| Ensemble; Young Groupie | Angel Reed |
+| Father; Stacee Jaxx | James Carpinello |
 | Franz | Wesley Taylor |
 | Hertz | Paul Schoeffler |
 | Justice | Michele Mais |
+| Justice; Mother | Michele Mais |
 | Lonny | Mitchell Jarvis |
+| Lonny; Record Company Man | Mitchell Jarvis |
 | Offstage Voice | Tad Wilson |
 | Offstage Voice | Ericka Hunter |
+| Offstage Voice | Ericka Hunter Yang |
+| Offstage Voice; Strip Club DJ | Tad Wilson |
 | Performer | Jeremy Jordan |
 | Performer | Michael Minarik |
 | Performer | Bahiyah Sayyed Gaines |
@@ -1959,18 +2760,111 @@ No pre-Broadway engagement recorded.
 | Sherrie | Amy Spanger |
 | Sleazy Producer | Jeremy Woodard |
 | Stacee Jaxx | James Carpinello |
+| Unnamed role | Tony LePage |
+| Unnamed role | Constantine Maroulis |
+| Unnamed role | Don Stephenson |
+| Unnamed role | Emily Padgett |
+| Unnamed role | Genson Blimline |
+| Unnamed role | Jay Klaitz |
+| Unnamed role | Jeremy Woodard |
+| Unnamed role | Joey Calveri |
+| Unnamed role | Josephine Rose Roberts |
+| Unnamed role | Justin Matthew Sargent |
+| Unnamed role | Kate Rockwell |
+| Unnamed role | Katie Webber |
+| Unnamed role | Kerry Butler |
+| Unnamed role | Lauren Zakrin |
+| Unnamed role | Ashley Spencer |
+| Unnamed role | Adam Dannheisser |
+| Unnamed role | Matthew Stocke |
+| Unnamed role | Mitchell Jarvis |
+| Unnamed role | Nick Cordero |
+| Unnamed role | Paul Schoeffler |
+| Unnamed role | Rebecca Faulkenberry |
+| Unnamed role | Savannah Wise |
+| Unnamed role | Aaron C. Finley |
+| Unnamed role | Amma Osei |
+| Unnamed role | Bret Tuomi |
+| Unnamed role | Carrie St. Louis |
+| Unnamed role | Chester See |
+| Unnamed role | Cody Scott Lancaster |
+| Unnamed role | Dan Domenech |
+| Unnamed role | Dee Snider |
+| Unnamed role | Derek St. Pierre |
+| Unnamed role | Ericka Hunter Yang |
+| Unnamed role | Frankie Grande |
+| Unnamed role | Joey Taranto |
+| Unnamed role | Matt Ban |
+| Unnamed role | MiG Ayesa |
+| Unnamed role | Randi Zuckerberg |
+| Unnamed role | Teresa Stanley |
+| Unnamed role | Tom Lenk |
 | Waitress #1 | Savannah Wise |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dennis; Hertz; Lonny | Tad Wilson | Understudy/Swing |
+| Drew; Franz; Stacee Jaxx | Jeremy Woodard | Understudy/Swing |
+| Justice; Regina | Katherine Tokarz | Understudy/Swing |
+| Sherrie | Savannah Wise | Understudy/Swing |
+| Sherrie | Ericka Hunter Yang | Understudy/Swing |
+| Swing; Dennis; Hertz; Lonny; Stacee Jaxx | Michael Minarik | Understudy/Swing |
+| Swing; Drew; Franz; Joey Primo; Stacee Jaxx | Jeremy Jordan | Understudy/Swing |
+| Swing; Justice | Bahiyah Hibah | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Drew | Cody Scott Lancaster | Replacement Performer |
+| Drew | Frankie Grande | Replacement Performer |
+| Drew | Joey Taranto | Replacement Performer |
+| Ensemble; Joey Primo; Sleazy Producer; Drew; Franz; Stacee Jaxx | Andrew Call | Replacement Performer |
+| Ensemble; Joey Primo; Sleazy Producer; Swing; Dennis; Lonny; Stacee Jaxx; Hertz | Joey Calveri | Replacement Performer |
+| Ensemble; Offstage Vocals; Joey Primo; Sleazy Producer; Swing; Drew; Franz; Stacee Jaxx | Josh Sassanella | Replacement Performer |
+| Ensemble; Reporter | Emily Williams | Replacement Performer |
+| Ensemble; Reporter; Justice; Regina | Sarrah Strimel | Replacement Performer |
+| Ensemble; Reporter; Regina | Neka Zang | Replacement Performer |
+| Ensemble; Reporter; Sherrie | Rebecca Riker | Replacement Performer |
+| Ensemble; Reporter; Swing; Justice; Regina | Lauralyn Mcclelland | Replacement Performer |
+| Ensemble; Waitress #1 | Lisa Finegold | Replacement Performer |
+| Ensemble; Waitress #1; Justice; Sherrie | Katie Webber | Replacement Performer |
+| Ensemble; Waitress #1; Reporter; Offstage Voice; Swing; Sherrie; Justice; Regina | Ericka Hunter Yang | Replacement Performer |
+| Ensemble; Waitress #1; Sherrie | Emily Padgett | Replacement Performer |
+| Ensemble; Waitress #1; Young Groupie; Regina; Sherrie; Justice | Alyssa Herrera | Replacement Performer |
+| Ensemble; Waitress #1; Young Groupie; Reporter; Justice; Regina; Sherrie | Tessa Alves | Replacement Performer |
+| Ensemble; Young Groupie | Julie Nelson | Replacement Performer |
+| Ensemble; Young Groupie; Offstage Voice; Swing; Sherrie; Regina | Cassie Silva | Replacement Performer |
+| Ensemble; Young Groupie; Swing | Lindsay Janisse | Replacement Performer |
+| Offstage Vocals; Swing; Dennis; Drew; Franz; Hertz; Lonny; Stacee Jaxx | Tony LePage | Replacement Performer |
+| Offstage Voice; Regina | Bahiyah Hibah | Replacement Performer |
+| Offstage Voice; Strip Club DJ; Dennis; Hertz; Lonny | Matthew Stocke | Replacement Performer |
+| Offstage Voice; Swing | Callie Carter | Replacement Performer |
+| Offstage Voice; Swing; Justice; Regina | Jenifer Foote | Replacement Performer |
+| Offstage Voice; Swing; Sherrie | Becca Tobin | Replacement Performer |
+| Strip Club DJ | Andre Ward | Replacement Performer |
+| Swing | Eric Sciotto | Replacement Performer |
+| Swing | Jake Boyd | Replacement Performer |
+| Swing; Dennis; Hertz; Lonny | Michael Minarik | Replacement Performer |
+| Swing; Drew; Franz | Geoff Packard | Replacement Performer |
+| Swing; Franz; Drew | Justin Matthew Sargent | Replacement Performer |
+| Swing; Hertz | Ralph Meitzler | Replacement Performer |
+| Swing; Justice; Regina | Cristy Candler | Replacement Performer |
+| Swing; Justice; Regina | Jennifer Rias | Replacement Performer |
+| Swing; Justice; Regina | Valerie Stanois | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Henry Aronson |
+| Musical Director | Henry Aronson |
+| Musical Supervisor | Ethan Popp |
+| Orchestrations | Ethan Popp |
 | composer (additional music) | Peter Wolf |
 | conductor | Henry Aronson |
 | music arranger | Ethan Popp |
@@ -1979,6 +2873,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Robert Tatad |
+| Associate Director | Adam John Hunter |
+| Choreographer | Kelly Devine |
+| Director | Kristin Hanggi |
+| Resident Director | Adam Dannheisser |
 | associate choreographer | Robert Tatad |
 | choreographer | Kelly Devine |
 | director | Kristin Hanggi |
@@ -1987,6 +2886,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Colleen Kesterson, Julia Broer |
+| Assistant Lighting Designer | Driscoll Otto, Sean Beach |
+| Assistant Projection Designer | Austin Switser, Daniel Brodie |
+| Assistant Scenic Designer | Alexis Distler, Buist Bickley, Maiko Chii |
+| Assistant Sound Designer | Drew Levy |
+| Associate Costume Designer | Karl Ruckdeschel |
+| Associate Lighting Designer | Grant Wilcoxen |
+| Associate Projection Designer | Daniel Brodie |
+| Associate Projection Designer/Projection Programmer | Austin Switser |
+| Associate Scenic Designer | Jo Winiarski |
+| Associate Sound Designer | Keith Caggiano |
+| Costume Design | Gregory Gale |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Jason Lyons |
+| Make-Up Design | Angelina Avallone |
+| Projection Design | Zachary Borovay |
+| Sound Design | Peter Hylenski |
 | assistant costume designer | Colleen Kesterson |
 | assistant lighting designer | Driscoll Otto |
 | assistant projection designer | Daniel Brodie |
@@ -2006,6 +2922,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA, Serino Coyne |
+| Assistant Company Manager | Susan Keappock |
+| Associate General Manager | Aliza Wassner |
+| Associate Producer | David Gibbs |
+| Casting | Telsey + Company, Tiffany Little Canfield |
+| Company Manager | Tracy Geltman |
+| General Press Representative | Barlow Hartman, The Hartman Group, Vivacity Media Group |
+| Internet Marketing/Web Design | Art Meets Commerce |
+| Marketing | AKA, Leanne Schanzer Promotions |
+| Marketing & Promotions | The Pekoe Group |
+| Press Representative | Alyssa Hart, Emily McGill, John Barlow, Leslie Papa, Matt Shea, Michael Hartman, Whitney Holden Gore |
+| Producer | Barry Habib, Carl Levin, Jeff Davis, Jonathan Linden, Matthew Weaver, Michael Cohl, Reagan Silber, Relativity Media, LLC, S2BN Entertainment Corporation, Scott Prisand |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Susan Keappock |
 | associate general manager | Aliza Wassner |
@@ -2025,6 +2953,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bryan Bradford, Francesca Russell, Heather Weiss, Joanne E. McInerney, Justin Scribner, Marisha Ploski, Matt DiCarlo |
+| Production Manager | Peter Fulbright |
+| Production Stage Manager | Claudia Lynch, Justin Scribner, Matt DiCarlo |
+| Stage Manager | Adam John Hunter, Andrea Saraffian, Joanne E. McInerney, Justin Scribner |
+| Substitute Stage Manager | Andrew Morton, Bryan Bradford, Heather Weiss, Joanne E. McInerney, Leanne Long |
 | assistant stage manager | Marisha Ploski |
 | production stage manager | Claudia Lynch |
 | stage manager | Adam John Hunter |
@@ -2033,6 +2966,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Winston Roye |
+| Drums | Jon Weber |
+| Guitar 1 | Joel Hoekstra |
+| Guitar 2 | David Gibbs, Tommy Kessler |
+| Keyboard | Henry Aronson |
 | bass | Winston Roye |
 | drums | Jon Weber |
 | guitar 1 | Joel Hoekstra |
@@ -2042,6 +2980,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Ethan Popp |
+| Book | Chris D'Arienzo |
+| Company Management | Chris Aniello, Daniel Kuney, Katrina Elliott |
+| Creative Advisor | Wendy C Goldberg |
+| Dance Captain | Bahiyah Hibah, Cristy Candler, Jenifer Foote, Jennifer Rias, Tessa Alves, Valerie Stanois |
+| General Management | Frankel Green Theatrical Management, Leslie Ledbetter, Roy Gabay |
+| Music Copying/Music Preparation | Anixter Rice Music Services |
+| Music Copyist | Firefly Music Service |
+| Musical Coordinator | John Miller |
+| Original Arrangements | David Gibbs |
+| Produced in Association with | Bill Bodnar, Charles Rolecek, Corner Store Fund I, Craig and Sherri Cozza, David Kaufman, Happy Walters, Hillary Weaver, Israel Wolfson, Janet Billig Rich, Jay B. Canell, Jay Franks, Jayson Raitt, Jennifer Maloney-Prezioso, John Butler, Laura Smith, Marc Bell, Mariano Tolentino Jr., Max Gottlieb, Michael Wittlin, Michele Caro, Neil I. Canell, Paula Kaminsky Davis, Peter M. Lenkov, Prospect Pictures, Ryan Kavanaugh, Sara Mercer, Simon Bergson, Stefany Bergson, Susanne Brook, The Araca Group, Toni Habib, Win Sheridan |
+| Production Photographer | Joan Marcus |
+| Production Photography | Paul Kolnik |
+| Set Design | Beowulf Boritt |
+| Synthesizer Programmer | Randy Cohen |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Vocal Coach | Liz Caplan |
 | bookwriter | Chris D'Arienzo |
 | creative advisor | Wendy C Goldberg |
 | dance captain | Bahiyah Sayyed Gaines |
@@ -2100,12 +3055,9 @@ Hertz and Franz begin demolition on the Sunset Strip, alienating them from each 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

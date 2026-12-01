@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-04-02"
   opening: "2003-04-13"
   closing: "2003-06-15"
 counts:
-  previews: null
+  previews: 15
   performances: 73
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2003-04-13"
       end: "2003-06-15"
@@ -79,7 +79,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bird; Mole; Mother Frog; Squirrel; Turtle"
+      performer: "Danielle Ferland"
+      person_id: "21117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird; Mole; Mouse; Squirrel; Young Frog"
+      performer: "Jenn Gambatese"
+      person_id: "54410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird; Father Frog; Lizard; Mole; Snail"
+      performer: "Frank Vlastnik"
+      person_id: "36048"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bird; Mole; Mother Frog; Mouse; Squirrel; Turtle; Young Frog"
+      performer: "Kate Manning"
+      person_id: "62078"
+      covers: null
+      start: null
+      end: null
+    - character: "Bird; Father Frog; Frog; Lizard; Mole; Snail; Toad"
+      performer: "Jonathan Rayson"
+      person_id: "59180"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -99,6 +132,18 @@ people:
       role: "bookwriter/lyricist"
       name: "Willie Reale"
       person_id: "111774"
+    - department: "music"
+      role: "Musical Director"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "Conductor"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Irwin Fisch"
+      person_id: "48829"
     - department: "direction"
       role: "choreographer"
       name: "Daniel Pelzig"
@@ -115,6 +160,22 @@ people:
       role: "assistant director"
       name: "Leland Patton"
       person_id: "65893"
+    - department: "direction"
+      role: "Director"
+      name: "David Petrarca"
+      person_id: "22137"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Daniel Pelzig"
+      person_id: "21035"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Leland Patton"
+      person_id: "65893"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Ginger Thatcher"
+      person_id: "40623"
     - department: "design"
       role: "scenic designer"
       name: "Adrianne Lobel"
@@ -147,10 +208,68 @@ people:
       role: "associate scenic designer"
       name: "Thomas Peter Sarr"
       person_id: "104702"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Adrianne Lobel"
+      person_id: "1193"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Kate Carroll"
+      person_id: "62006"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Penny Jacobus"
+      person_id: "88784"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Sten Severson"
+      person_id: "101103"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Adrianne Lobel"
+      person_id: "1193"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Michael Gardner"
+      person_id: "pbp-michaelgardner"
+    - role: "Producer"
+      name: "Lawrence Horowitz"
+      person_id: "pbp-lawrencehorowitz"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Scott Nederlander"
+      person_id: "99031"
   crew:
     - role: "assistant stage manager"
       name: "Jason Brouillard"
@@ -161,7 +280,48 @@ people:
     - role: "stage manager"
       name: "Stacy McIntosh"
       person_id: "100768"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Michelle Bosch"
+      person_id: "79412"
+    - role: "Assistant Stage Manager"
+      name: "Jason Brouillard"
+      person_id: "53109"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Linda Twine"
+      person_id: "67833"
+      chair: null
+    - instrument: "Bass/Tuba"
+      performer: "Linc Milliman"
+      person_id: "67703"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "James Saporito"
+      person_id: "52129"
+      chair: null
+    - instrument: "Guitar/Banjo"
+      performer: "Brian Koonin"
+      person_id: "12891"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Arthur Baron"
+      person_id: "6843"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian Pareschi"
+      person_id: "12928"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dan Block"
+      person_id: "pbp-danblock"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -291,12 +451,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -322,7 +478,7 @@ sources:
 
 # A Year with Frog and Toad
 
-*Original musical · opened 13 April 2003 at the Cort Theatre (Broadway), New York*
+*Original musical · opened 13 April 2003 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -334,12 +490,13 @@ Arnold Lobel's daughter, Adrianne Lobel, commissioned a musical based on her fat
 | Field | Value |
 | --- | --- |
 | Opened | 2003-04-13 |
-| Previewed from | — |
+| Previewed from | 2003-04-02 |
+| Previews | 15 |
 | Closed | 2003-06-15 |
 | Performances | 73 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -351,6 +508,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bird | Kate Manning |
+| Bird; Father Frog; Lizard; Mole; Snail | Frank Vlastnik |
+| Bird; Mole; Mother Frog; Squirrel; Turtle | Danielle Ferland |
+| Bird; Mole; Mouse; Squirrel; Young Frog | Jenn Gambatese |
 | Frog | Jay Goede |
 | Lizard | Frank Vlastnik |
 | Mole | Jonathan Rayson |
@@ -362,12 +522,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bird; Father Frog; Frog; Lizard; Mole; Snail; Toad | Jonathan Rayson | Understudy/Swing |
+| Bird; Mole; Mother Frog; Mouse; Squirrel; Turtle; Young Frog | Kate Manning | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Linda Twine |
+| Musical Director | Linda Twine |
+| Orchestrator | Irwin Fisch |
 | bookwriter/lyricist | Willie Reale |
 | composer | Robert Reale |
 | musical director | Linda Twine |
@@ -377,6 +547,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Ginger Thatcher |
+| Assistant Director | Leland Patton |
+| Choreographer | Daniel Pelzig |
+| Director | David Petrarca |
 | assistant choreographer | Ginger Thatcher |
 | assistant director | Leland Patton |
 | choreographer | Daniel Pelzig |
@@ -386,6 +560,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Penny Jacobus |
+| Assistant Sound Design | Sten Severson |
+| Associate Costume Design | Kate Carroll |
+| Associate Scenic Design | Thomas Peter Sarr |
+| Associate Sound Design | Christopher Cronin |
+| Costume Design | Martin Pakledinaz |
+| Lighting Design | James F Ingalls |
+| Scenic Design | Adrianne Lobel |
+| Sound Design | Michael Bodeen, Rob Milburn |
 | assistant lighting designer | Penny Jacobus |
 | associate costume designer | Kate Carroll |
 | associate scenic designer | Thomas Peter Sarr |
@@ -399,6 +582,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Cindy Tolan |
+| Company Manager | David Auster, Heidi Neven |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | HHC Marketing |
+| Press Representative | John Barlow, Michael Hartman, Rob Finn, Wayne Wolfe |
+| Producer | Adrianne Lobel, Bob Boyett, Lawrence Horowitz, Michael Gardner, Roy Furman, Scott Nederlander |
 | advertising | Inc. Serino Coyne |
 | casting | Cindy Tolan |
 | company manager | Heidi Neven |
@@ -411,18 +602,41 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jason Brouillard |
+| Production Stage Manager | Michael J Passaro |
+| Stage Manager | Michelle Bosch |
 | assistant stage manager | Jason Brouillard |
 | production stage manager | Michael J Passaro |
 | stage manager | Stacy McIntosh |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass/Tuba | Linc Milliman |
+| Drums/Percussion | James Saporito |
+| Guitar/Banjo | Brian Koonin |
+| Piano | Linda Twine |
+| Trombone | Arthur Baron |
+| Trumpet | Brian Pareschi |
+| Woodwinds | Dan Block, Edward Salkin |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on the "Frog and Toad" Books | Arnold Lobel |
+| Book | Willie Reale |
+| Lyrics | Willie Reale |
+| Music | Robert Reale |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Kimberlee Wertz |
+| New York City Premiere at The New Victory Theater, November 2002 | The New 42nd Street Inc. |
+| Photographer | Don Perdue, Joan Marcus, Robert Levine |
+| Promotions | HHC Marketing |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| World Premiere Production | The Children's Theatre Company |
+| Writer's Associate | Becky Browder |
 | assistant to mr. pakledinaz | Janine McCabe |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | Kimberlee Wertz |
@@ -483,13 +697,8 @@ Frog and Toad are hibernating again in their respective beds. The Birds sing as 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

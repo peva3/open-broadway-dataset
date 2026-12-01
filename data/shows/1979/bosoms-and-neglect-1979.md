@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-04-27"
   opening: "1979-05-03"
   closing: "1979-05-05"
 counts:
-  previews: null
+  previews: 7
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -59,6 +59,10 @@ people:
       role: "director"
       name: "Mel Shapiro"
       person_id: "78024"
+    - department: "direction"
+      role: "Director"
+      name: "Mel Shapiro"
+      person_id: "78024"
     - department: "design"
       role: "lighting designer"
       name: "Jennifer Tipton"
@@ -67,10 +71,28 @@ people:
       role: "costume designer"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Wulp"
+      person_id: "58865"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
   producers:
     - role: "producer"
       name: "John Wulp"
       person_id: "58865"
+    - role: "Producer"
+      name: "John Wulp"
+      person_id: "58865"
+    - role: "Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "stage manager"
       name: "Peter Von Mayrhauser"
@@ -78,6 +100,12 @@ people:
     - role: "production stage manager"
       name: "Zane Weiner"
       person_id: "112519"
+    - role: "Production Stage Manager"
+      name: "Zane Weiner"
+      person_id: "112519"
+    - role: "Stage Manager"
+      name: "Peter von+Mayrhauser"
+      person_id: "89497"
   orchestra: []
   replacements: []
 box_office:
@@ -112,7 +140,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -148,7 +175,8 @@ Bosoms and Neglect is a play by American playwright John Guare, first staged in 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-05-03 |
-| Previewed from | — |
+| Previewed from | 1979-04-27 |
+| Previews | 7 |
 | Closed | 1979-05-05 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -174,6 +202,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -182,12 +214,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mel Shapiro |
 | director | Mel Shapiro |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Willa Kim |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | John Wulp |
 | costume designer | Willa Kim |
 | lighting designer | Jennifer Tipton |
 
@@ -195,6 +231,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group |
+| Casting | Alixe Gordin |
+| General Manager | Max Allentuck |
+| General Press Representative | Merle Debuskey |
+| Press | Leo Stern |
+| Producer | Bernard Gersten, John Wulp |
 | advertising | The Entertainment Group |
 | casting | Alixe Gordin |
 | general manager | Max Allentuck |
@@ -206,6 +248,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Zane Weiner |
+| Stage Manager | Peter von+Mayrhauser |
 | production stage manager | Zane Weiner |
 | stage manager | Peter Von Mayrhauser |
 
@@ -217,6 +261,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| First Produced | The Goodman Theatre |
+| Production Crew | Lynn Pecktal |
+| Technical Coordinator | Arthur P Siccardi |
+| Writer | John Guare |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -238,7 +286,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

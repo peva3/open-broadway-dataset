@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-03-11"
   opening: "1988-03-24"
   closing: "1988-05-15"
 counts:
-  previews: null
+  previews: 15
   performances: 61
   intermissions: 1
 runtime_minutes: null
@@ -142,7 +142,84 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Choragos"
+      performer: "J. J. Farley and the Soul Stirrers"
+      person_id: "pbp-jjfarleyandthesoulstirrers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oedipus"
+      performer: "Clarence Fountain and the Five Blind Boys of Alabama"
+      person_id: "pbp-clarencefountainandthefiveblindboysofalabama"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "The Institutional Radio Choir"
+      person_id: "pbp-theinstitutionalradiochoir"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theseus"
+      performer: "Reverend Earl F. Miller"
+      person_id: "pbp-reverendearlfmiller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ismene"
+      performer: "The J. D. Steele Singers"
+      person_id: "pbp-thejdsteelesingers"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Oedipus"
+      performer: "James Carter"
+      person_id: "51319"
+      covers: null
+      start: null
+      end: null
+    - character: "Messenger; Polyneices; Theseus"
+      performer: "Jim Craven"
+      person_id: "55465"
+      covers: null
+      start: null
+      end: null
+    - character: "The Singer"
+      performer: "Hayward Gregory"
+      person_id: "44696"
+      covers: null
+      start: null
+      end: null
+    - character: "The Choir Soloist"
+      performer: "Parthea Hill"
+      person_id: "86747"
+      covers: null
+      start: null
+      end: null
+    - character: "Messenger"
+      performer: "Reverend Earl F. Miller"
+      person_id: "pbp-reverendearlfmiller"
+      covers: null
+      start: null
+      end: null
+    - character: "Antigone"
+      performer: "Pamela Poitier"
+      person_id: "86673"
+      covers: null
+      start: null
+      end: null
+    - character: "Creon"
+      performer: "Carl Williams Jr."
+      person_id: "14412"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -152,6 +229,10 @@ people:
       person_id: "12165"
     - department: "direction"
       role: "director"
+      name: "Lee Breuer"
+      person_id: "65573"
+    - department: "direction"
+      role: "Director"
       name: "Lee Breuer"
       person_id: "65573"
     - department: "design"
@@ -164,6 +245,22 @@ people:
       person_id: "61134"
     - department: "design"
       role: "sound designer"
+      name: "Ron Lorman"
+      person_id: "95646"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ghretta Hynd"
+      person_id: "40404"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Julie Archer"
+      person_id: "61134"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Hewitt"
+      person_id: "pbp-davidhewitt"
+    - department: "design"
+      role: "Sound Design"
       name: "Ron Lorman"
       person_id: "95646"
   producers:
@@ -179,6 +276,30 @@ people:
     - role: "producer"
       name: "Fifth Avenue Productions"
       person_id: "33756"
+    - role: "Executive Producer"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "Liza Lorwin"
+      person_id: "pbp-lizalorwin"
+    - role: "Producer"
+      name: "Louis Busch Hager"
+      person_id: "pbp-louisbuschhager"
+    - role: "Producer"
+      name: "Playhouse Square Center"
+      person_id: "90251"
+    - role: "Producer"
+      name: "Fifth Avenue Productions"
+      person_id: "33756"
+    - role: "Associate Producer"
+      name: "The Boys' and Girls' Club of Newark, Inc."
+      person_id: "pbp-theboysandgirlsclubofnewarkinc"
+    - role: "Original Producer"
+      name: "Brooklyn Academy of Music"
+      person_id: "pbp-brooklynacademyofmusic"
   crew:
     - role: "assistant stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -189,6 +310,15 @@ people:
     - role: "stage manager"
       name: "Susan Green"
       person_id: "102097"
+    - role: "Production Stage Manager"
+      name: "Peter Glazer"
+      person_id: "89171"
+    - role: "Stage Manager"
+      name: "Susan Green"
+      person_id: "102097"
+    - role: "Assistant Stage Manager"
+      name: "Dwight R. B. Cook"
+      person_id: "pbp-dwightrbcook"
   orchestra: []
   replacements: []
 box_office:
@@ -244,11 +374,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -287,7 +414,8 @@ The Gospel at Colonus is an African-American musical version of Sophocles's trag
 | Field | Value |
 | --- | --- |
 | Opened | 1988-03-24 |
-| Previewed from | — |
+| Previewed from | 1988-03-11 |
+| Previews | 15 |
 | Closed | 1988-05-15 |
 | Performances | 61 |
 | Intermissions | 1 |
@@ -307,24 +435,41 @@ No pre-Broadway engagement recorded.
 | Antigone | Pamela Poitier |
 | Choragos | Martin Jacox |
 | Choragos | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Choragos | J. J. Farley and the Soul Stirrers |
+| Chorus | The Institutional Radio Choir |
 | Creon | Carl Williams Jr. |
 | Creon | Robert Earl Jones |
 | Guest Choir Director | J D Steele |
 | Ismene | Jevetta Steele |
+| Ismene | The J. D. Steele Singers |
 | Messenger | Morgan Freeman |
 | Oedipus | James Carter |
+| Oedipus | Clarence Fountain and the Five Blind Boys of Alabama |
 | Polyneices | Jim Craven |
 | Polyneices | Kevin Davis |
 | The Choir Soloist | Carolyn Johnson White |
 | The Choir Soloist | Parthea Hill |
 | The Singer | Hayward Gregory |
 | The Singer | Sam Butler Jr. |
+| Theseus | Reverend Earl F. Miller |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antigone | Pamela Poitier | Understudy/Swing |
+| Creon | Carl Williams Jr. | Understudy/Swing |
+| Messenger | Reverend Earl F. Miller | Understudy/Swing |
+| Messenger; Polyneices; Theseus | Jim Craven | Understudy/Swing |
+| Oedipus | James Carter | Understudy/Swing |
+| The Choir Soloist | Parthea Hill | Understudy/Swing |
+| The Singer | Hayward Gregory | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -336,12 +481,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Breuer |
 | director | Lee Breuer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ghretta Hynd |
+| Lighting Design | Julie Archer |
+| Sound Design | David Hewitt, Ron Lorman |
 | costume designer | Ghretta Hynd |
 | lighting designer | Julie Archer |
 | sound designer | Ron Lorman |
@@ -350,6 +499,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | The Boys' and Girls' Club of Newark, Inc. |
+| Company Manager | Douglas C Baker |
+| Executive Producer | David, Strong, Warner, Inc. |
+| General Press Representative | The Joshua Ellis Office |
+| Original Producer | Brooklyn Academy of Music |
+| Producer | Fifth Avenue Productions, Liza Lorwin, Louis Busch Hager, Playhouse Square Center, The+Dodgers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Douglas C Baker |
@@ -362,6 +518,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dwight R. B. Cook |
+| Production Stage Manager | Peter Glazer |
+| Stage Manager | Susan Green |
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Peter Glazer |
 | stage manager | Susan Green |
@@ -374,6 +533,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Oedipus at Colonus," "Oedipus Rex," and "Antigone" by | Sophocles |
+| Book | Lee Breuer |
+| Lyrics | Lee Breuer |
+| Music | Bob Telson |
+| Photographer | Martha Swope and Associates |
+| Production and Set Design | Alison Yerxa |
+| Sophocles' "Oedipus Rex" and "Antigone" adapted by | Dudley Fitts |
+| Sophocles' "Oedipus at Colonus" and "Antigone" adapted by | Robert Fitzgerald |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -414,14 +581,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-02-20"
   opening: "1981-03-19"
   closing: "1981-03-28"
 counts:
-  previews: null
+  previews: 31
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -142,12 +142,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Charlotte"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill"
+      performer: "Norman Abrams"
+      person_id: "85352"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Yvette Hawkins"
+      person_id: "112376"
+      covers: null
+      start: null
+      end: null
+    - character: "A Certain Gentleman; Clare Quilty; Humbert Humbert"
+      performer: "William Mooney"
+      person_id: "111196"
+      covers: null
+      start: null
+      end: null
+    - character: "Dick"
+      performer: "Joe Pagano"
+      person_id: "56452"
+      covers: null
+      start: null
+      end: null
+    - character: "Annabel; Lolita"
+      performer: "Barbara Ware"
+      person_id: "8414"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Frank Dunlop"
+      person_id: "35405"
+    - department: "direction"
+      role: "Director"
       name: "Frank Dunlop"
       person_id: "35405"
     - department: "design"
@@ -170,6 +210,26 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Hair Design"
+      name: "Gerry Leddy"
+      person_id: "40115"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Jerry Sherlock"
@@ -178,6 +238,15 @@ people:
       name: "Kee Young"
       person_id: "62933"
     - role: "executive producer"
+      name: "Robert Hartman"
+      person_id: "94221"
+    - role: "Producer"
+      name: "Jerry Sherlock"
+      person_id: "55023"
+    - role: "Associate Producer"
+      name: "Kee Young"
+      person_id: "62933"
+    - role: "Executive Producer"
       name: "Robert Hartman"
       person_id: "94221"
   crew:
@@ -190,6 +259,15 @@ people:
     - role: "stage manager"
       name: "Sally Hassenfelt"
       person_id: "97930"
+    - role: "Production Stage Manager"
+      name: "Jon R Hand"
+      person_id: "59058"
+    - role: "Stage Manager"
+      name: "Sally Hassenfelt"
+      person_id: "97930"
+    - role: "Assistant Stage Manager"
+      name: "Norman Abrams"
+      person_id: "85352"
   orchestra: []
   replacements: []
 box_office:
@@ -221,11 +299,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -262,7 +337,8 @@ Frank Rich in his New York Times review wondered why the play even opened after 
 | Field | Value |
 | --- | --- |
 | Opened | 1981-03-19 |
-| Previewed from | — |
+| Previewed from | 1981-02-20 |
+| Previews | 31 |
 | Closed | 1981-03-28 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -299,7 +375,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Certain Gentleman; Clare Quilty; Humbert Humbert | William Mooney | Understudy/Swing |
+| Annabel; Lolita | Barbara Ware | Understudy/Swing |
+| Bill | Norman Abrams | Understudy/Swing |
+| Charlotte | Tresa Hughes | Understudy/Swing |
+| Dick | Joe Pagano | Understudy/Swing |
+| Louise | Yvette Hawkins | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -309,12 +396,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Dunlop |
 | director | Frank Dunlop |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Nancy Potts |
+| Hair Design | Gerry Leddy |
+| Lighting Design | David F Segal |
+| Scenic Design | William Ritman |
 | assistant lighting designer | Susan A White |
 | costume designer | Nancy Potts |
 | hair designer | Gerry Leddy |
@@ -325,6 +418,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Kee Young |
+| Executive Producer | Robert Hartman |
+| General Manager | Soloway  Francis |
+| General Press Representative | Henry Luhrman Associates |
+| Producer | Jerry Sherlock |
 | advertising | Jon Wilner |
 | associate producer | Kee Young |
 | executive producer | Robert Hartman |
@@ -336,6 +435,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Norman Abrams |
+| Production Stage Manager | Jon R Hand |
+| Stage Manager | Sally Hassenfelt |
 | assistant stage manager | Norman Abrams |
 | production stage manager | Jon R Hand |
 | stage manager | Sally Hassenfelt |
@@ -348,6 +450,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the novel by | Vladimir Nabokov |
+| Cover Photograph of Donald Sutherland | Herb Ritts |
+| Photographer | Martha Swope |
+| Stunt Coordinator | Colette Alexander |
+| Writer | Edward Albee |
 | playwright | Edward Albee |
 | production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
@@ -370,8 +477,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -379,7 +484,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

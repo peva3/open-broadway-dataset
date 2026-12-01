@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-02-08"
   opening: "1963-02-09"
   closing: "1963-02-16"
 counts:
-  previews: null
+  previews: 1
   performances: 9
   intermissions: 0
 runtime_minutes: null
@@ -65,7 +65,221 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Andri"
+      performer: "Horst Buchholz"
+      person_id: "47317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barblin"
+      performer: "Barbara Mattes"
+      person_id: "pbp-barbaramattes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Senora"
+      performer: "Irene Dailey"
+      person_id: "48422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Teacher"
+      performer: "Hugh Griffith"
+      person_id: "47670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ben Aliza"
+      person_id: "9129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sergeant"
+      performer: "Lou Antonio"
+      person_id: "68867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Doctor"
+      performer: "Edward Atienza"
+      person_id: "27668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Buck"
+      person_id: "92560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Colgan"
+      person_id: "56277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Cotton"
+      person_id: "38545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Pubkeeper"
+      performer: "Thayer David"
+      person_id: "103655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Looney"
+      performer: "Henry de Shields"
+      person_id: "pbp-henrydeshields"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Foley"
+      person_id: "pbp-robertfoley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Sacristan"
+      performer: "William Fort"
+      person_id: "110624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kazimer Garas"
+      person_id: "pbp-kazimergaras"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Jew Inspector"
+      performer: "Anthony Grey"
+      person_id: "6174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rita Howell"
+      person_id: "pbp-ritahowell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Carpenter"
+      performer: "Clifton James"
+      person_id: "19130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Apprentice"
+      performer: "Robert F. Lyons"
+      person_id: "pbp-robertflyons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jerry Mickey"
+      person_id: "pbp-jerrymickey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Joker"
+      performer: "Jeremiah Morris"
+      person_id: "54706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Aina Niemela"
+      person_id: "1504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dina Paisner"
+      person_id: "23595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mother"
+      performer: "Kathleen Roland"
+      person_id: "62551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vincent Romeo"
+      person_id: "pbp-vincentromeo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Terry Schreiber"
+      person_id: "103584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Priest"
+      performer: "Paul Stevens"
+      person_id: "88026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marc Wyler"
+      person_id: "pbp-marcwyler"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Andri"
+      performer: "Robert F. Lyons"
+      person_id: "pbp-robertflyons"
+      covers: null
+      start: null
+      end: null
+    - character: "Barblin"
+      performer: "Aina Niemela"
+      person_id: "1504"
+      covers: null
+      start: null
+      end: null
+    - character: "The Senora"
+      performer: "Dina Paisner"
+      person_id: "23595"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -73,8 +287,16 @@ people:
       role: "composer (incidental music)"
       name: "Louis Applebaum"
       person_id: "68985"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Louis Applebaum"
+      person_id: "68985"
     - department: "direction"
       role: "director"
+      name: "Michael Langham"
+      person_id: "78877"
+    - department: "direction"
+      role: "Director"
       name: "Michael Langham"
       person_id: "78877"
     - department: "design"
@@ -89,14 +311,38 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ray Diffen"
+      person_id: "91501"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
     - role: "production stage manager"
       name: "Charles Forsythe"
       person_id: "16294"
+    - role: "Production Stage Manager"
+      name: "Charles Forsythe"
+      person_id: "16294"
+    - role: "Stage Manager"
+      name: "Jack Merigold"
+      person_id: "50499"
   orchestra: []
   replacements: []
 box_office:
@@ -128,11 +374,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -167,7 +410,8 @@ In Germany, Andorra remains one of the best known of Frisch's plays.
 | Field | Value |
 | --- | --- |
 | Opened | 1963-02-09 |
-| Previewed from | — |
+| Previewed from | 1963-02-08 |
+| Previews | 1 |
 | Closed | 1963-02-16 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -183,34 +427,75 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Andri | Horst Buchholz |
+| Barblin | Barbara Mattes |
+| Ensemble | Terry Schreiber |
+| Ensemble | Aina Niemela |
+| Ensemble | Dina Paisner |
+| Ensemble | George Cotton |
+| Ensemble | Joe Colgan |
+| Ensemble | Ben Aliza |
+| Ensemble | Richard Buck |
+| Ensemble | Jerry Mickey |
+| Ensemble | Kazimer Garas |
+| Ensemble | Marc Wyler |
+| Ensemble | Rita Howell |
+| Ensemble | Robert Foley |
+| Ensemble | Vincent Romeo |
+| Ensemble; The Sacristan | William Fort |
 | Performer | Clifton James |
 | Performer | Horst Buchholz |
 | Performer | Hugh Griffith |
 | Performer | Irene Dailey |
 | Performer | Lou Antonio |
+| The Apprentice | Robert F. Lyons |
+| The Carpenter | Clifton James |
+| The Doctor | Edward Atienza |
+| The Jew Inspector | Anthony Grey |
+| The Joker | Jeremiah Morris |
+| The Looney | Henry de Shields |
+| The Mother | Kathleen Roland |
+| The Priest | Paul Stevens |
+| The Pubkeeper | Thayer David |
+| The Senora | Irene Dailey |
+| The Sergeant | Lou Antonio |
+| The Teacher | Hugh Griffith |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andri | Robert F. Lyons | Understudy/Swing |
+| Barblin | Aina Niemela | Understudy/Swing |
+| The Senora | Dina Paisner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Louis Applebaum |
 | composer (incidental music) | Louis Applebaum |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Langham |
 | director | Michael Langham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ray Diffen |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Boris Aronson |
 | costume designer | Ray Diffen |
 | lighting designer | Tharon Musser |
 | scenic designer | Boris Aronson |
@@ -219,12 +504,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Howard Atlee |
+| Producer | Cheryl Crawford, Roger L Stevens |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles Forsythe |
+| Stage Manager | Jack Merigold |
 | production stage manager | Charles Forsythe |
 
 ## Orchestra
@@ -233,7 +522,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Translation | George Tabori |
+| Writer | Max Frisch |
 
 ## Box Office
 
@@ -258,15 +550,13 @@ The Blacks conduct a "Jew-Show" (die Judenschau) in the town square, led by the 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

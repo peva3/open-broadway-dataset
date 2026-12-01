@@ -149,19 +149,73 @@ people:
       start: null
       end: null
       note: null
+    - character: "Priest; Rosencrantz"
+      performer: "Robert Algar"
+      person_id: "93682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francisco; Osric"
+      performer: "Richard Blythe"
+      person_id: "92534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernardo; Guildenstern"
+      performer: "David Dodimead"
+      person_id: "21673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortinbras; Player"
+      performer: "Frederick Horrey"
+      person_id: "36943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player King; Reynaldo"
+      performer: "Geoffrey Wilkinson"
+      person_id: "38231"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Donald Wolfit"
+      person_id: "24408"
+    - department: "direction"
+      role: "Staging"
+      name: "Christopher Ede"
+      person_id: "pbp-christopherede"
     - department: "design"
       role: "scenic designer"
       name: "Donald Wolfit"
       person_id: "24408"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Wolfit"
+      person_id: "24408"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eric Adeney"
+      person_id: "31098"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Hall Shelton"
+      person_id: "42980"
+    - role: "Producer"
       name: "Hall Shelton"
       person_id: "42980"
   crew: []
@@ -238,6 +292,7 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | --- | --- |
 | Opened | 1947-02-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-03-07 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -254,8 +309,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bernardo | David Dodimead |
+| Bernardo; Guildenstern | David Dodimead |
 | Claudius | Alexander Gauge |
 | Fortinbras | Frederick Horrey |
+| Fortinbras; Player | Frederick Horrey |
+| Francisco; Osric | Richard Blythe |
 | Gertrude | Violet Farebrother |
 | Ghost | Eric Adeney |
 | Hamlet | Donald Wolfit |
@@ -266,8 +324,10 @@ No pre-Broadway engagement recorded.
 | Osric | Richard Blythe |
 | Player | Josef Shear |
 | Player King | Geoffrey Wilkinson |
+| Player King; Reynaldo | Geoffrey Wilkinson |
 | Player Queen | Marion Marshall |
 | Polonius | Eric Maxon |
+| Priest; Rosencrantz | Robert Algar |
 | Rosencrantz | Robert Algar |
 | Sailor | Hugh Cross |
 
@@ -277,24 +337,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Christopher Ede, Donald Wolfit |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Wolfit, Eric Adeney |
 | scenic designer | Donald Wolfit |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Hall Shelton |
 | producer | Hall Shelton |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -310,6 +378,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Advance Players Association, Ltd. |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

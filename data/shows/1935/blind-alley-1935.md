@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-09-24"
-  closing: null
+  closing: "1936-01-04"
 counts:
   previews: null
   performances: 119
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1935-09-24"
-      end: null
+      end: "1936-01-04"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Buck"
+      performer: "Jay Adler"
+      person_id: "53230"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,12 +122,23 @@ people:
       role: "director (staging)"
       name: "C Worthington Miner"
       person_id: "13876"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
     - department: "design"
       role: "scenic designer"
       name: "S Syrjala"
       person_id: "97679"
+    - department: "design"
+      role: "Scenic Design"
+      name: "S Syrjala"
+      person_id: "97679"
   producers:
     - role: "producer"
+      name: "James R Ullman"
+      person_id: "52056"
+    - role: "Producer"
       name: "James R Ullman"
       person_id: "52056"
   crew: []
@@ -158,7 +176,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,7 +202,7 @@ sources:
 
 # Blind Alley
 
-*Original play · opened 24 September 1935 at the Booth Theatre (Broadway), New York*
+*Original play · opened 24 September 1935 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -198,12 +215,13 @@ It premiered at the Pleasure Gardens Theatre in Folkestone, as had her previous 
 | --- | --- |
 | Opened | 1935-09-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-01-04 |
 | Performances | 119 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -214,6 +232,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agnes | Edna Ramsey |
+| Buck | Jay Adler |
 | Buck | "ii" Jay Adler |
 | Doris Shelby | Katherine Warren |
 | Dr. Anthony Shelby | George Coulouris |
@@ -231,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,18 +262,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Worthington Miner |
 | director (staging) | C Worthington Miner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | S Syrjala |
 | scenic designer | S Syrjala |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | James R Ullman |
 | producer | James R Ullman |
 
 ## Stage Crew
@@ -265,6 +291,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Warwick |
 | playwright | James Warwick |
 
 ## Box Office
@@ -285,7 +312,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1968-12-01"
       end: "1972-01-01"
@@ -303,7 +303,306 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lorna Luft"
+      person_id: "68691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenny O'Hara"
+      person_id: "54667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Gerber"
+      person_id: "11131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Roberts"
+      person_id: "105955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gene Rupert"
+      person_id: "38029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Norman Shelly"
+      person_id: "85494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Congdon"
+      person_id: "51349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl Kubelik; Bartender Eddie"
+      performer: "Ken Howard"
+      person_id: "63167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dick Sabol"
+      person_id: "23518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lada Edmund"
+      person_id: "64489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Baayork Lee"
+      person_id: "8018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marilyn Child"
+      person_id: "73817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Louise Wilson"
+      person_id: "76021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pam Zarit"
+      person_id: "86606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Henry Sutton"
+      person_id: "46407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Fellows"
+      person_id: "23958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lynne Taylor"
+      person_id: "pbp-lynnetaylor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dick O'Neill"
+      person_id: "23508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Polanski; Clancy's Employee"
+      performer: "Margo Sappington"
+      person_id: "72861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Alston"
+      person_id: "8107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julane Stites"
+      person_id: "60831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sandra West"
+      person_id: "pbp-sandrawest"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clancy's Lounge Patron; New Young Executive"
+      performer: "Rod Barry"
+      person_id: "95250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clancy's Lounge Patron; Company Nurse"
+      performer: "Kelly Bishop"
+      person_id: "63072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clancy's Employee; Intern's Date"
+      performer: "Graciela Daniele"
+      person_id: "41747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clancy's Lounge Patron"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clancy's Employee; Dining Room Hostess"
+      performer: "Betsy Haug"
+      person_id: "10389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lum Ding Hostess; Miss Wong"
+      performer: "Baayork Lee"
+      person_id: "8018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clancy's Lounge Patron; Dentist's Nurse"
+      performer: "Rita O'Connor"
+      person_id: "93517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company Doctor; Intern"
+      performer: "Gerry O'Hara"
+      person_id: "40121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clancy's Lounge Patron; Waiter"
+      performer: "Scott Pearson"
+      person_id: "99037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clancy's Lounge Patron; Intern"
+      performer: "Michael Shawn"
+      person_id: "79168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender Eugene; Madison Square Garden Attendant"
+      performer: "Michael Vita"
+      person_id: "79264"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Chuck Baxter; J.D. Sheldrake"
+      performer: "Peter Lombard"
+      person_id: "89302"
+      covers: null
+      start: null
+      end: null
+    - character: "Marge MacDougall"
+      performer: "Kelly Britt"
+      person_id: "63073"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Kirkeby"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Olson"
+      performer: "Rita O'Connor"
+      person_id: "93517"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Dobitch"
+      performer: "Dick O'Neill"
+      person_id: "23508"
+      covers: null
+      start: null
+      end: null
+    - character: "Fran Kubelik"
+      performer: "Margo Sappington"
+      person_id: "72861"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Dreyfuss"
+      performer: "Norman Shelly"
+      person_id: "85494"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesse Vanderhof; Mr. Eichelberger"
+      performer: "Henry Sutton"
+      person_id: "46407"
+      covers: null
+      start: null
+      end: null
+    - character: "Karl Kubelik"
+      performer: "Michael Vita"
+      person_id: "79264"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -327,6 +626,22 @@ people:
       role: "orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Arthur Azenzer"
+      person_id: "6832"
+    - department: "music"
+      role: "Musical Director"
+      name: "Arthur Azenzer"
+      person_id: "6832"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "assistant choreographer"
       name: "Bob Avian"
@@ -343,6 +658,18 @@ people:
       role: "director"
       name: "Robert Moore"
       person_id: "94564"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Moore"
+      person_id: "94564"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Bob Avian"
+      person_id: "11920"
     - department: "design"
       role: "sound designer"
       name: "Ltd. Admins"
@@ -363,11 +690,37 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Admins, Ltd."
+      person_id: "pbp-adminsltd"
+    - department: "design"
+      role: "Hair Design"
+      name: "Joe Tubens"
+      person_id: "56528"
   producers:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
     - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
       name: "Samuel Liff"
       person_id: "98381"
   crew:
@@ -380,8 +733,194 @@ people:
     - role: "assistant stage manager"
       name: "Peter Lombard"
       person_id: "89302"
+    - role: "Production Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Stage Manager"
+      name: "Henry Velez"
+      person_id: "46426"
+    - role: "Stage Manager"
+      name: "Andrea Wilson"
+      person_id: "4605"
+    - role: "Assistant Stage Manager"
+      name: "Robert St Clair"
+      person_id: "94833"
+    - role: "Assistant Stage Manager"
+      name: "Peter Lombard"
+      person_id: "89302"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Dick Sabol"
+      person_id: "23518"
+      character: "Bartender Eddie"
+    - role: "Replacement Performer"
+      name: "Frank Pietri"
+      person_id: "35858"
+      character: "Bartender Eugene; Madison Square Garden Attendant; Karl Kubelik"
+    - role: "Replacement Performer"
+      name: "Eileen Casey"
+      person_id: "28730"
+      character: "Clancy's Employee"
+    - role: "Replacement Performer"
+      name: "Pamela Barlow"
+      person_id: "86609"
+      character: "Clancy's Employee"
+    - role: "Replacement Performer"
+      name: "Debra Lyman"
+      person_id: "22736"
+      character: "Clancy's Employee; Dining Room Hostess"
+    - role: "Replacement Performer"
+      name: "Diane Phillips"
+      person_id: "23406"
+      character: "Clancy's Employee; Dining Room Hostess"
+    - role: "Replacement Performer"
+      name: "Peggy Haug"
+      person_id: "pbp-peggyhaug"
+      character: "Clancy's Employee; Dining Room Hostess"
+    - role: "Replacement Performer"
+      name: "Carol Hanzel"
+      person_id: "14734"
+      character: "Clancy's Employee; Intern's Date; Peggy Olson; Sylvia Gilhooley"
+    - role: "Replacement Performer"
+      name: "Tod Miller"
+      person_id: "105208"
+      character: "Clancy's Lounge Patron"
+    - role: "Replacement Performer"
+      name: "Eileen Taylor"
+      person_id: "28813"
+      character: "Clancy's Lounge Patron"
+    - role: "Replacement Performer"
+      name: "Jacki Garland"
+      person_id: "50780"
+      character: "Clancy's Lounge Patron"
+    - role: "Replacement Performer"
+      name: "Oscar Antony"
+      person_id: "86203"
+      character: "Clancy's Lounge Patron"
+    - role: "Replacement Performer"
+      name: "Pamela Blair"
+      person_id: "86612"
+      character: "Clancy's Lounge Patron"
+    - role: "Replacement Performer"
+      name: "Rodney Griffin"
+      person_id: "95310"
+      character: "Clancy's Lounge Patron"
+    - role: "Replacement Performer"
+      name: "Lynne Taylor"
+      person_id: "pbp-lynnetaylor"
+      character: "Clancy's Lounge Patron; Company Nurse; Peggy Olson; Sylvia Gilhooley"
+    - role: "Replacement Performer"
+      name: "Sandra West"
+      person_id: "pbp-sandrawest"
+      character: "Clancy's Lounge Patron; Dentist's Nurse"
+    - role: "Replacement Performer"
+      name: "John Medeiros"
+      person_id: "58139"
+      character: "Clancy's Lounge Patron; Intern"
+    - role: "Replacement Performer"
+      name: "Karen Burke"
+      person_id: "61762"
+      character: "Clancy's Lounge Patron; Intern's Date"
+    - role: "Replacement Performer"
+      name: "Scott Salmon"
+      person_id: "99052"
+      character: "Clancy's Lounge Patron; Intern; Waiter"
+    - role: "Replacement Performer"
+      name: "Richard Korthaze"
+      person_id: "92889"
+      character: "Clancy's Lounge Patron; Mr. Kirkeby"
+    - role: "Replacement Performer"
+      name: "Terry Violino"
+      person_id: "103590"
+      character: "Clancy's Lounge Patron; New Young Executive"
+    - role: "Replacement Performer"
+      name: "Joseph Nelson"
+      person_id: "59883"
+      character: "Company Doctor; Intern"
+    - role: "Replacement Performer"
+      name: "Andy Bew"
+      person_id: "pbp-andybew"
+      character: "Company Doctor; Swing Dancer"
+    - role: "Replacement Performer"
+      name: "Spence Henderson"
+      person_id: "pbp-spencehenderson"
+      character: "Company Doctor; Swing Dancer"
+    - role: "Replacement Performer"
+      name: "Carolyn Kirsch"
+      person_id: "15031"
+      character: "Dentist's Nurse"
+    - role: "Replacement Performer"
+      name: "Bonnie Brody"
+      person_id: "12402"
+      character: "Fran Kubelik"
+    - role: "Replacement Performer"
+      name: "Ronn Forella"
+      person_id: "95841"
+      character: "Intern"
+    - role: "Replacement Performer"
+      name: "Rita Rudner"
+      person_id: "93539"
+      character: "Intern's Date"
+    - role: "Replacement Performer"
+      name: "Robert Fitch"
+      person_id: "94102"
+      character: "Intern; Mr. Eichelberger"
+    - role: "Replacement Performer"
+      name: "Barbara Monte Britton"
+      person_id: "8330"
+      character: "Lum Ding Hostess; Miss Wong; Vivien Della Hoya"
+    - role: "Replacement Performer"
+      name: "Kay Oslin"
+      person_id: "62870"
+      character: "Marge MacDougall; Peggy Olson"
+    - role: "Replacement Performer"
+      name: "Ronn Carroll"
+      person_id: "95839"
+      character: "Mr. Eichelberger"
+    - role: "Replacement Performer"
+      name: "Frank Newell"
+      person_id: "35808"
+      character: "New Young Executive"
+    - role: "Replacement Performer"
+      name: "Marilou Sirinek"
+      person_id: "73807"
+      character: "Orchestra Voice"
+    - role: "Replacement Performer"
+      name: "Ilene Graff"
+      person_id: "48130"
+      character: "Orchestra Voice; Fran Kubelik"
+    - role: "Replacement Performer"
+      name: "Patti Davis Suarez"
+      person_id: "pbp-pattidavissuarez"
+      character: "Orchestra Voice; Fran Kubelik"
+    - role: "Replacement Performer"
+      name: "Sandra Thornton"
+      person_id: "pbp-sandrathornton"
+      character: "Orchestra Voice; Fran Kubelik"
+    - role: "Replacement Performer"
+      name: "Rei Golenor"
+      person_id: "pbp-reigolenor"
+      character: "Orchestra Voice; Marge MacDougall"
+    - role: "Replacement Performer"
+      name: "Miranda Fellows"
+      person_id: "pbp-mirandafellows"
+      character: "Swing Dancer"
+    - role: "Replacement Performer"
+      name: "Gerry O'Hara"
+      person_id: "40121"
+      character: "Swing Dancer; Mr. Kirkeby"
+    - role: "Replacement Performer"
+      name: "Julane Stites"
+      person_id: "60831"
+      character: "Vivien Della Hoya"
+    - role: "Replacement Performer"
+      name: "Gene Cooper"
+      person_id: "37918"
+      character: "Waiter"
 box_office:
   source: null
   first_week: null
@@ -531,11 +1070,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -560,7 +1097,7 @@ sources:
 
 # Promises, Promises
 
-*Original musical · opened 01 December 1968 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 01 December 1968 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -573,11 +1110,12 @@ The musical premiered in 1968 on Broadway with choreography by Michael Bennett a
 | --- | --- |
 | Opened | 1968-12-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1972-01-01 |
 | Performances | 1,281 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -588,9 +1126,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bartender Eugene; Madison Square Garden Attendant | Michael Vita |
 | Chuck Baxter | Jerry Orbach |
 | Chuck Baxter | Peter Lombard |
 | Clancy's Employee | Betsy Haug |
+| Clancy's Employee; Dining Room Hostess | Betsy Haug |
+| Clancy's Employee; Intern's Date | Graciela Daniele |
 | Clancy's Lounge Patron | Bob Fitch |
 | Clancy's Lounge Patron | Gene Cooper |
 | Clancy's Lounge Patron | Julane Stites |
@@ -598,7 +1139,14 @@ No pre-Broadway engagement recorded.
 | Clancy's Lounge Patron | Michael Shawn |
 | Clancy's Lounge Patron | Neil Jones |
 | Clancy's Lounge Patron | Rita O'Connor |
+| Clancy's Lounge Patron | Robert Fitch |
 | Clancy's Lounge Patron | Scott Pearson |
+| Clancy's Lounge Patron; Company Nurse | Kelly Bishop |
+| Clancy's Lounge Patron; Dentist's Nurse | Rita O'Connor |
+| Clancy's Lounge Patron; Intern | Michael Shawn |
+| Clancy's Lounge Patron; New Young Executive | Rod Barry |
+| Clancy's Lounge Patron; Waiter | Scott Pearson |
+| Company Doctor; Intern | Gerry O'Hara |
 | Company Nurse | Carole Bishop |
 | Dr. Dreyfuss | A Larry Haines |
 | Fran Kubelik | Jill O'Hara |
@@ -610,8 +1158,11 @@ No pre-Broadway engagement recorded.
 | Jesse Vanderhof | Dick O'Neill |
 | Jesse Vanderhof | Henry Sutton |
 | Karl Kubelik | "i" Ken Howard |
+| Karl Kubelik; Bartender Eddie | Ken Howard |
+| Lum Ding Hostess; Miss Wong | Baayork Lee |
 | Madison Square Garden Attendant | Michael Vita |
 | Marge MacDougall | Marian Mercer |
+| Miss Polanski; Clancy's Employee | Margo Sappington |
 | Miss Polansky | Margo Sappington |
 | Miss Wong | Baayork Lee |
 | Mr. Dobitch | Paul Reed |
@@ -626,18 +1177,100 @@ No pre-Broadway engagement recorded.
 | Swing Dancer | Debra Lyman |
 | Swing Dancer | Don Stomsvik |
 | Sylvia Gilhooley | Adrienne Angel |
+| Unnamed role | Tony Roberts |
+| Unnamed role | Bill Gerber |
+| Unnamed role | Dick O'Neill |
+| Unnamed role | Dick Sabol |
+| Unnamed role | Don Fellows |
+| Unnamed role | Gene Rupert |
+| Unnamed role | Henry Sutton |
+| Unnamed role | James Congdon |
+| Unnamed role | Jenny O'Hara |
+| Unnamed role | Julane Stites |
+| Unnamed role | Lada Edmund |
+| Unnamed role | Lorna Luft |
+| Unnamed role | Marilyn Child |
+| Unnamed role | Mary Louise Wilson |
+| Unnamed role | Baayork Lee |
+| Unnamed role | Barbara Alston |
+| Unnamed role | Norman Shelly |
+| Unnamed role | Pam Zarit |
+| Unnamed role | Richard Korthaze |
+| Unnamed role | Ronn Carroll |
+| Unnamed role | Lynne Taylor |
+| Unnamed role | Sandra West |
 | Vivien Della Hoya | Donna McKechnie |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chuck Baxter; J.D. Sheldrake | Peter Lombard | Understudy/Swing |
+| Dr. Dreyfuss | Norman Shelly | Understudy/Swing |
+| Fran Kubelik | Margo Sappington | Understudy/Swing |
+| Jesse Vanderhof; Mr. Eichelberger | Henry Sutton | Understudy/Swing |
+| Karl Kubelik | Michael Vita | Understudy/Swing |
+| Marge MacDougall | Kelly Britt | Understudy/Swing |
+| Mr. Dobitch | Dick O'Neill | Understudy/Swing |
+| Mr. Kirkeby | Robert Fitch | Understudy/Swing |
+| Peggy Olson | Rita O'Connor | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bartender Eddie | Dick Sabol | Replacement Performer |
+| Bartender Eugene; Madison Square Garden Attendant; Karl Kubelik | Frank Pietri | Replacement Performer |
+| Clancy's Employee | Eileen Casey | Replacement Performer |
+| Clancy's Employee | Pamela Barlow | Replacement Performer |
+| Clancy's Employee; Dining Room Hostess | Debra Lyman | Replacement Performer |
+| Clancy's Employee; Dining Room Hostess | Diane Phillips | Replacement Performer |
+| Clancy's Employee; Dining Room Hostess | Peggy Haug | Replacement Performer |
+| Clancy's Employee; Intern's Date; Peggy Olson; Sylvia Gilhooley | Carol Hanzel | Replacement Performer |
+| Clancy's Lounge Patron | Tod Miller | Replacement Performer |
+| Clancy's Lounge Patron | Eileen Taylor | Replacement Performer |
+| Clancy's Lounge Patron | Jacki Garland | Replacement Performer |
+| Clancy's Lounge Patron | Oscar Antony | Replacement Performer |
+| Clancy's Lounge Patron | Pamela Blair | Replacement Performer |
+| Clancy's Lounge Patron | Rodney Griffin | Replacement Performer |
+| Clancy's Lounge Patron; Company Nurse; Peggy Olson; Sylvia Gilhooley | Lynne Taylor | Replacement Performer |
+| Clancy's Lounge Patron; Dentist's Nurse | Sandra West | Replacement Performer |
+| Clancy's Lounge Patron; Intern | John Medeiros | Replacement Performer |
+| Clancy's Lounge Patron; Intern's Date | Karen Burke | Replacement Performer |
+| Clancy's Lounge Patron; Intern; Waiter | Scott Salmon | Replacement Performer |
+| Clancy's Lounge Patron; Mr. Kirkeby | Richard Korthaze | Replacement Performer |
+| Clancy's Lounge Patron; New Young Executive | Terry Violino | Replacement Performer |
+| Company Doctor; Intern | Joseph Nelson | Replacement Performer |
+| Company Doctor; Swing Dancer | Andy Bew | Replacement Performer |
+| Company Doctor; Swing Dancer | Spence Henderson | Replacement Performer |
+| Dentist's Nurse | Carolyn Kirsch | Replacement Performer |
+| Fran Kubelik | Bonnie Brody | Replacement Performer |
+| Intern | Ronn Forella | Replacement Performer |
+| Intern's Date | Rita Rudner | Replacement Performer |
+| Intern; Mr. Eichelberger | Robert Fitch | Replacement Performer |
+| Lum Ding Hostess; Miss Wong; Vivien Della Hoya | Barbara Monte Britton | Replacement Performer |
+| Marge MacDougall; Peggy Olson | Kay Oslin | Replacement Performer |
+| Mr. Eichelberger | Ronn Carroll | Replacement Performer |
+| New Young Executive | Frank Newell | Replacement Performer |
+| Orchestra Voice | Marilou Sirinek | Replacement Performer |
+| Orchestra Voice; Fran Kubelik | Ilene Graff | Replacement Performer |
+| Orchestra Voice; Fran Kubelik | Patti Davis Suarez | Replacement Performer |
+| Orchestra Voice; Fran Kubelik | Sandra Thornton | Replacement Performer |
+| Orchestra Voice; Marge MacDougall | Rei Golenor | Replacement Performer |
+| Swing Dancer | Miranda Fellows | Replacement Performer |
+| Swing Dancer; Mr. Kirkeby | Gerry O'Hara | Replacement Performer |
+| Vivien Della Hoya | Julane Stites | Replacement Performer |
+| Waiter | Gene Cooper | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Arthur Azenzer |
+| Music Orchestrations | Jonathan Tunick |
+| Musical Director | Arthur Azenzer, Harold Wheeler |
 | assistant conductor | Arthur Azenzer |
 | composer | Burt Bacharach |
 | dance music arranger | Harold Wheeler |
@@ -648,6 +1281,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Bob Avian |
+| Choreographer | Michael Bennett |
+| Director | Robert Moore |
 | assistant choreographer | Bob Avian |
 | assistant to the director | Henry Sutton |
 | choreographer | Michael Bennett |
@@ -657,6 +1293,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Hair Design | Joe Tubens |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Robin Wagner |
+| Sound Design | Admins, Ltd. |
 | costume designer | Donald Brooks |
 | hair designer | Joe Tubens |
 | lighting designer | Martin Aronstein |
@@ -667,6 +1308,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Producer | Samuel Liff |
+| Casting | Geri Windsor |
+| Company Manager | Richard Highley, Vince McKnight |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers, Marilynn LeVine, Ted Goldsmith |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | associate producer | Samuel Liff |
 | casting | Geri Windsor |
@@ -681,6 +1330,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter Lombard, Robert St Clair |
+| Production Stage Manager | Alan Hall, Charles Blackwell |
+| Stage Manager | Andrea Wilson, Henry Velez |
 | assistant stage manager | Peter Lombard |
 | production stage manager | Alan Hall |
 | stage manager | Henry Velez |
@@ -693,6 +1345,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the film "The Apartment" by | Billy Wilder, I.A.L. Diamond |
+| Book | Neil Simon |
+| Dance Arrangements | Harold Wheeler |
+| Dance Captain | Baayork Lee, Betsy Haug, Margo Sappington |
+| Lyrics | Hal David |
+| Music | Burt Bacharach |
+| Music Contractor | Julius Held |
 | assistant to mr. aronstein | Larry Metzler |
 | assistant to mr. brooks | Connie Ross |
 | assistant to mr. merrick | Helen Nickerson |
@@ -742,13 +1401,12 @@ Miss Olsen soon discovers that Sheldrake's actions led to Fran almost killing he
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

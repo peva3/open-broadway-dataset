@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-09-22"
   opening: "1995-10-10"
   closing: "1995-11-05"
 counts:
-  previews: null
+  previews: 19
   performances: 31
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1995-10-10"
       end: "1995-11-05"
@@ -106,7 +106,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -130,19 +129,20 @@ sources:
 
 # Garden District
 
-*Original play · opened 10 October 1995 at the Circle in the Square (Broadway), New York*
+*Original play · opened 10 October 1995 at the Circle in the Square Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1995-10-10 |
-| Previewed from | — |
+| Previewed from | 1995-09-22 |
+| Previews | 19 |
 | Closed | 1995-11-05 |
 | Performances | 31 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -156,6 +156,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,7 +222,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

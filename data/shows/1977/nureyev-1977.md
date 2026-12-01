@@ -93,7 +93,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancer; Pierrot; The Teacher"
+      performer: "Rudolf Nureyev"
+      person_id: "96779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brighella; Dancer"
+      performer: "Johnny Eliasen"
+      person_id: "58928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Columbine; The Pianist"
+      performer: "Vivi Flindt"
+      person_id: "108113"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dancer"
+      performer: "Charthel Arthur"
+      person_id: "17419"
+      covers: null
+      start: null
+      end: null
+    - character: "Dancer"
+      performer: "Diana Cartier Taylor"
+      person_id: "23256"
+      covers: null
+      start: null
+      end: null
+    - character: "Dancer"
+      performer: "Gary Chryst"
+      person_id: "37682"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -103,6 +142,10 @@ people:
       person_id: "6742"
     - department: "music"
       role: "conductor"
+      name: "Stanley Sussman"
+      person_id: "100966"
+    - department: "music"
+      role: "Conductor"
       name: "Stanley Sussman"
       person_id: "100966"
     - department: "direction"
@@ -117,6 +160,18 @@ people:
       role: "choreographer (act ii - songs of a wayfarer)"
       name: "Maurice Béjart"
       person_id: "77111"
+    - department: "direction"
+      role: "Choreographer (Act I - \"Pierrot Lunaire\")"
+      name: "Glen Tetley"
+      person_id: "40937"
+    - department: "direction"
+      role: "Choreographer (Act II - \"Songs of a Wayfarer\")"
+      name: "Maurice Béjart"
+      person_id: "77111"
+    - department: "direction"
+      role: "Choreographer (Act III - \"The Lesson\")"
+      name: "Flemming Flindt"
+      person_id: "33805"
     - department: "design"
       role: "costume designer (act iii - \"the lesson\")"
       name: "Bernard Dayde"
@@ -125,14 +180,30 @@ people:
       role: "poster designer"
       name: "Karl Leabo"
       person_id: "61909"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bernard Dayde"
+      person_id: "9580"
   producers:
     - role: "executive producer"
+      name: "Lillian Libman"
+      person_id: "67448"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "S. A. Gorlinsky"
+      person_id: "pbp-sagorlinsky"
+    - role: "Executive Producer"
       name: "Lillian Libman"
       person_id: "67448"
   crew:
     - role: "production manager"
       name: "Ltd. Tag Foundation"
       person_id: "102910"
+    - role: "Production Manager"
+      name: "TAG Foundation, Ltd."
+      person_id: "pbp-tagfoundationltd"
   orchestra:
     - instrument: "cello"
       performer: "George Koutzen"
@@ -161,6 +232,34 @@ people:
     - instrument: "clarinet"
       performer: "William Tanner"
       person_id: "111587"
+      chair: null
+    - instrument: "Bass Clarinet"
+      performer: "Harold Themmen"
+      person_id: "43451"
+      chair: null
+    - instrument: "Cello"
+      performer: "George Koutzen"
+      person_id: "38978"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "William Tanner"
+      person_id: "111587"
+      chair: null
+    - instrument: "Flute"
+      performer: "Sandra Miller"
+      person_id: "98501"
+      chair: null
+    - instrument: "Piano"
+      performer: "Robert Kaufman"
+      person_id: "94331"
+      chair: null
+    - instrument: "Viola"
+      performer: "Judy Geist"
+      person_id: "60782"
+      chair: null
+    - instrument: "Violin"
+      performer: "Nadia Koutzen"
+      person_id: "83297"
       chair: null
   replacements: []
 box_office:
@@ -192,12 +291,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -223,6 +320,7 @@ sources:
 | --- | --- |
 | Opened | 1977-03-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1977-03-20 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -240,9 +338,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Baritone | William Metcalf |
 | Brighella | Johnny Eliasen |
+| Brighella; Dancer | Johnny Eliasen |
+| Columbine; The Pianist | Vivi Flindt |
 | Dancer | Charthel Arthur |
 | Dancer | Diana Cartier Taylor |
 | Dancer | Gary Chryst |
+| Dancer; Pierrot; The Teacher | Rudolf Nureyev |
 | Pierrot | Rudolf Nureyev |
 | Soprano | Bethany Beardslee |
 | The Pianist | Vivi Flindt |
@@ -252,12 +353,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Charthel Arthur | Understudy/Swing |
+| Dancer | Diana Cartier Taylor | Understudy/Swing |
+| Dancer | Gary Chryst | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Stanley Sussman |
 | composer | Arnold Schoenberg |
 | conductor | Stanley Sussman |
 
@@ -265,6 +375,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer (Act I - "Pierrot Lunaire") | Glen Tetley |
+| Choreographer (Act II - "Songs of a Wayfarer") | Maurice Béjart |
+| Choreographer (Act III - "The Lesson") | Flemming Flindt |
 | choreographer (act i - "pierrot lunaire") | Glen Tetley |
 | choreographer (act ii - songs of a wayfarer) | Maurice Béjart |
 | choreographer (act iii - "the lesson") | Flemming Flindt |
@@ -273,6 +386,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Bernard Dayde |
 | costume designer (act iii - "the lesson") | Bernard Dayde |
 | poster designer | Karl Leabo |
 
@@ -280,6 +394,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Norman Weiner |
+| Company Manager | Jerry Livengood |
+| Executive Producer | Lillian Libman |
+| Press | Sheila Porter |
+| Producer | James M Nederlander, S. A. Gorlinsky |
 | advertising | Norman Weiner |
 | company manager | Jerry Livengood |
 | executive producer | Lillian Libman |
@@ -289,12 +408,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | TAG Foundation, Ltd. |
 | production manager | Ltd. Tag Foundation |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass Clarinet | Harold Themmen |
+| Cello | George Koutzen |
+| Clarinet | William Tanner |
+| Flute | Sandra Miller |
+| Piano | Robert Kaufman |
+| Viola | Judy Geist |
+| Violin | Nadia Koutzen |
 | bass clarinet | Harold Themmen |
 | cello | George Koutzen |
 | clarinet | William Tanner |
@@ -307,6 +434,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costumes Supervisor | Rouben Ter Arutunian |
+| Lighting Supervisor | John B. Read |
+| Music (Act 1 - "Pierrot Lunaire") | Arnold Schoenberg |
+| Music (Act II - "Songs of a Wayfarer") | Gustav Mahler |
+| Music (Act III - "The Lesson") | George Delerue |
+| Musical Contractor | Mitchell Jellen |
+| Photographer | Mira |
+| Poster Design | Karl Leabo |
+| Set Decoration Supervisor | Rouben Ter Arutunian |
+| Set Decorator | Bernard Dayde |
+| Special Project Manager | Lee Walter |
 | costumes supervisor | Rouben Ter Arutunian |
 | music contractor | Mitchell Jellen |
 | theatre owner / operator | Gerard Oestreicher |
@@ -330,14 +468,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

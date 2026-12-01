@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-01-15"
-  closing: null
+  closing: "1935-07-01"
 counts:
   previews: null
   performances: 204
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1935-01-15"
-      end: null
+      end: "1935-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Armand Sloan"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,12 +136,23 @@ people:
       role: "director (staging)"
       name: "Thomas Mitchell"
       person_id: "104661"
+    - department: "direction"
+      role: "Staging"
+      name: "Thomas Mitchell"
+      person_id: "104661"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Theron Bamberger"
+      person_id: "104292"
+    - role: "Producer"
       name: "Theron Bamberger"
       person_id: "104292"
   crew: []
@@ -173,7 +191,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -203,12 +220,13 @@ sources:
 | --- | --- |
 | Opened | 1935-01-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-07-01 |
 | Performances | 204 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,6 +236,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Armand Sloan | Albert Dekker |
 | Armand Sloan | Albert Van Dekker |
 | Buff Masters | Georgette McKee |
 | Corey Masters | Edwin Philips |
@@ -238,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,18 +269,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Thomas Mitchell |
 | director (staging) | Thomas Mitchell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Theron Bamberger |
 | producer | Theron Bamberger |
 
 ## Stage Crew
@@ -272,6 +298,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dorothy Bennett, Irving White |
 | playwright | Irving White |
 
 ## Box Office
@@ -292,7 +319,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

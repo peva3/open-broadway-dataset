@@ -121,7 +121,58 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sigmund Freud; Sigmund Freud (older)"
+      performer: "Steven Hill"
+      person_id: "101659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Bernays Freud; Martha Bernays Freud (older)"
+      performer: "Salome Jens"
+      person_id: "98009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joanna Merlin"
+      person_id: "56093"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Elizabeth von Ritter"
+      performer: "Joan Potter"
+      person_id: "56008"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Joseph Breuer; Sigmund Freud; Sigmund Freud (older)"
+      performer: "Paul E Richards"
+      person_id: "87577"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederick Wohlmuth; Gordon Douglas"
+      performer: "Wayne Carson"
+      person_id: "109591"
+      covers: null
+      start: null
+      end: null
+    - character: "Amalie Freud"
+      performer: "Eda Reiss Merin"
+      person_id: "26668"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolfi Freud; Kathy; Martha Bernays Freud; Martha Bernays Freud (older)"
+      performer: "Avra Petrides"
+      person_id: "7857"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -129,6 +180,10 @@ people:
       role: "director"
       name: "Alfred Ryder"
       person_id: "3046"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred Ryder"
+      person_id: "90486"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -137,6 +192,18 @@ people:
       role: "lighting designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "associate producer"
       name: "Lyn Austin"
@@ -144,11 +211,26 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Joel Schenker"
+      person_id: "56611"
+    - role: "Associate Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
   crew:
     - role: "production stage manager"
       name: "Gerald O'Brien"
       person_id: "39920"
     - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Gerald O'Brien"
+      person_id: "39920"
+    - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -197,11 +279,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -239,6 +319,7 @@ A Far Country is a play by Henry Denker. The work premiered on Broadway at the M
 | --- | --- |
 | Opened | 1961-04-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-11-25 |
 | Performances | 271 |
 | Intermissions | 0 |
@@ -263,16 +344,29 @@ No pre-Broadway engagement recorded.
 | Gordon Douglas | James Noble |
 | Kathy | Eda Reiss Merin |
 | Martha Bernays Freud (older) | Avra Petrides |
+| Martha Bernays Freud; Martha Bernays Freud (older) | Salome Jens |
 | Performer | Salome Jens |
 | Sigmund Freud | Paul E Richards |
 | Sigmund Freud (older) | Steven Hill |
+| Sigmund Freud; Sigmund Freud (older) | Steven Hill |
 | The Nazi | Wayne Carson |
+| Unnamed role | Joanna Merlin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amalie Freud | Eda Reiss Merin | Understudy/Swing |
+| Dolfi Freud; Kathy; Martha Bernays Freud; Martha Bernays Freud (older) | Avra Petrides | Understudy/Swing |
+| Dr. Joseph Breuer; Sigmund Freud; Sigmund Freud (older) | Paul E Richards | Understudy/Swing |
+| Elizabeth von Ritter | Joan Potter | Understudy/Swing |
+| Frederick Wohlmuth; Gordon Douglas | Wayne Carson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,12 +376,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred Ryder |
 | director | Alfred Ryder |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ann Roth |
 | lighting designer | Donald Oenslager |
 
@@ -295,6 +393,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Lyn Austin |
+| Casting | Terry Fay |
+| Company Manager | Arthur Waxman, Oscar E Olesen |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
+| Producer | Joel Schenker, Roger L Stevens |
 | associate producer | Lyn Austin |
 | casting | Terry Fay |
 | company manager | Arthur Waxman |
@@ -305,6 +408,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gerald O'Brien |
+| Stage Manager | Wayne Carson |
 | production stage manager | Gerald O'Brien |
 | stage manager | Wayne Carson |
 
@@ -316,6 +421,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henry Denker |
 | assistant to mr. oenslager | Klaus Holm |
 | playwright | Henry Denker |
 | theatre owner / operator | J J Shubert |
@@ -345,14 +451,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

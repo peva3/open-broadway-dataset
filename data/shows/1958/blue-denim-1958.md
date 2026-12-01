@@ -100,7 +100,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jessie Bartley"
+      performer: "Virgilia Chew"
+      person_id: "107773"
+      covers: null
+      start: null
+      end: null
+    - character: "Janet Willard; Lillian Bartley"
+      performer: "Freda Holloway"
+      person_id: "36731"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Bartley; Ernie Lacey"
+      performer: "Edward Royce"
+      person_id: "28261"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -110,6 +128,10 @@ people:
       person_id: "59518"
     - department: "direction"
       role: "director (staging)"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Staging"
       name: "Joshua Logan"
       person_id: "60363"
     - department: "design"
@@ -124,10 +146,28 @@ people:
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer"
       name: "Barbara Wolferman"
       person_id: "8426"
+    - role: "Producer"
+      name: "Barbara Wolferman"
+      person_id: "8426"
+    - role: "Producer"
+      name: "James Hammerstein"
+      person_id: "51616"
   crew:
     - role: "assistant stage manager"
       name: "Edward Royce"
@@ -135,6 +175,12 @@ people:
     - role: "production stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
+    - role: "Production Stage Manager"
+      name: "Howard Whitfield"
+      person_id: "47567"
+    - role: "Assistant Stage Manager"
+      name: "Edward Royce"
+      person_id: "28261"
   orchestra: []
   replacements: []
 box_office:
@@ -187,11 +233,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -229,6 +273,7 @@ Dealing with the issues of teenage pregnancy and then-illegal abortion, Blue Den
 | --- | --- |
 | Opened | 1958-02-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-07-19 |
 | Performances | 166 |
 | Intermissions | 0 |
@@ -259,7 +304,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Bartley; Ernie Lacey | Edward Royce | Understudy/Swing |
+| Janet Willard; Lillian Bartley | Freda Holloway | Understudy/Swing |
+| Jessie Bartley | Virgilia Chew | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -269,6 +322,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Joshua Logan |
 | assistant to the director | Joseph Curtis |
 | director (staging) | Joshua Logan |
 
@@ -276,6 +330,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Charles Elson |
+| Scenic Design | Peter Larkin |
 | costume designer | Alvin Colt |
 | lighting designer | Charles Elson |
 | scenic designer | Peter Larkin |
@@ -284,6 +341,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| General Manager | Richard Horner |
+| Press Representative | Helen Hoerle, Lewis Harmon, Sol Jacobson |
+| Producer | Barbara Wolferman, James Hammerstein |
 | advertising | Lawrence Weiner And Associates |
 | general manager | Richard Horner |
 | press representative | Sol Jacobson |
@@ -293,6 +354,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edward Royce |
+| Production Stage Manager | Howard Whitfield |
 | assistant stage manager | Edward Royce |
 | production stage manager | Howard Whitfield |
 
@@ -304,6 +367,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Leo Herlihy, William Noble |
 | playwright | William Noble |
 | theatre owner / operator | Inc. Playhouse Theatre |
 
@@ -335,13 +399,12 @@ Janet, sedated, is taken home with her father, while Arthur's parents realize th
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

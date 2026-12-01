@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-11-25"
-  closing: null
+  closing: "1938-11-30"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1938-11-25"
-      end: null
+      end: "1938-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -282,6 +282,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer; Northumberland"
+      performer: "Robert Breen"
+      person_id: "93794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Southampton"
+      performer: "Anthony Kemble Cooper"
+      person_id: "6194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Solider"
+      performer: "Royal Rompel"
+      person_id: "pbp-royalrompel"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -294,14 +315,25 @@ people:
       role: "director (staging)"
       name: "Tom Powers"
       person_id: "105570"
+    - department: "direction"
+      role: "Staging"
+      name: "Tom Powers"
+      person_id: "105570"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
   producers:
     - role: "producer"
       name: "Inc. Theatre House"
       person_id: "103984"
+    - role: "Producer"
+      name: "Theatre House, Inc"
+      person_id: "pbp-theatrehouseinc"
   crew:
     - role: "production manager"
       name: "Garret H Leverton"
@@ -340,7 +372,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -380,12 +411,13 @@ The play is set in the Roman Empire during the reign of the first Roman Emperor 
 | --- | --- |
 | Opened | 1938-11-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-11-30 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -409,6 +441,7 @@ No pre-Broadway engagement recorded.
 | English Solider | Philip Merrick |
 | English Solider | Randolph Wade |
 | English Solider | Rompel |
+| English Solider | Royal Rompel |
 | Essex | Boyd Crawford |
 | Idiaquez | John McKee |
 | Isabella | Betty Young |
@@ -420,6 +453,8 @@ No pre-Broadway engagement recorded.
 | Pater Mariana | Benedict McQuarrie |
 | Performer | Anthony Kemble Cooper |
 | Performer | Robert Breen |
+| Performer; Northumberland | Robert Breen |
+| Performer; Southampton | Anthony Kemble Cooper |
 | Philip of Spain | Harold Vermilyea |
 | Plantagenet | Philip Faversham |
 | Spanish Grandee | Conrad Cantzen |
@@ -438,6 +473,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -448,18 +487,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Tom Powers |
 | director (staging) | Tom Powers |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Theatre House, Inc |
 | producer | Inc. Theatre House |
 
 ## Stage Crew
@@ -476,6 +518,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Thomas Jefferson Scott |
+| Production Staff | Garret H Leverton |
+| Writer | Ferdinand Bruckner |
 | playwright | Ferdinand Bruckner |
 
 ## Box Office
@@ -496,7 +541,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

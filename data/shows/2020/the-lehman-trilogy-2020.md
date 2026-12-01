@@ -7,14 +7,14 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "2020-03-07"
   opening: "2020-03-26"
-  closing: null
+  closing: "2022-01-02"
 counts:
-  previews: null
-  performances: 0
+  previews: 21
+  performances: 82
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "Nederlander Theatre"
       city: "New York"
       start: "2020-03-26"
-      end: null
+      end: "2022-01-02"
       note: null
   pre_broadway:
     flagged: false
@@ -51,12 +51,89 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Emanuel Lehman"
+      performer: "Adrian Lester"
+      person_id: "pbp-adrianlester"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Miles"
+      person_id: "9260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janitor"
+      performer: "Aaron Krohn"
+      person_id: "486"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Henry Lehman"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Emanuel Lehman"
+      performer: "R.J. Foster"
+      person_id: "pbp-rjfoster"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayer Lehman"
+      performer: "Tom Galantich"
+      person_id: "105397"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayer Lehman"
+      performer: "Aaron Krohn"
+      person_id: "486"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Lehman"
+      performer: "Jeff Hayenga"
+      person_id: "54182"
+      covers: null
+      start: null
+      end: null
+    - character: "Emanuel Lehman"
+      performer: "Howard W Overshown"
+      person_id: "47558"
+      covers: null
+      start: null
+      end: null
+    - character: "Janitor"
+      performer: "Harrison Unger"
+      person_id: "pbp-harrisonunger"
+      covers: null
+      start: null
+      end: null
+    - character: "Alternate Pianist"
+      performer: "Gillian Berkowitz"
+      person_id: "pbp-gillianberkowitz"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer and sound design"
+      name: "Nick Powell"
+      person_id: "84699"
+    - department: "music"
+      role: "Music Director"
+      name: "Candida Caldicot"
+      person_id: "14133"
+    - department: "music"
+      role: "Composer & Sound Design"
       name: "Nick Powell"
       person_id: "84699"
     - department: "direction"
@@ -67,6 +144,18 @@ people:
       role: "associate director"
       name: "Zoe Ford Burnett"
       person_id: "112616"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Mendes"
+      person_id: "98157"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Zoe Ford Burnett"
+      person_id: "112616"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Rory McGregor"
+      person_id: "pbp-rorymcgregor"
     - department: "design"
       role: "co-sound design"
       name: "Dominic Bilkey"
@@ -83,10 +172,201 @@ people:
       role: "costume design"
       name: "Katrina Lindsay"
       person_id: "62786"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Es Devlin"
+      person_id: "31696"
+    - department: "design"
+      role: "Costume Design"
+      name: "Katrina Lindsay"
+      person_id: "62786"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jon Clark"
+      person_id: "59016"
+    - department: "design"
+      role: "Co-Sound Design"
+      name: "Dominic Bilkey"
+      person_id: "23867"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Machiko Weston"
+      person_id: "pbp-machikoweston"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Costume Designer U.K."
+      name: "Laura Hunt"
+      person_id: "pbp-laurahunt"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Lianne Arnold"
+      person_id: "pbp-liannearnold"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Rob Casey"
+      person_id: "pbp-robcasey"
+  producers:
+    - role: "Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
+    - role: "Producer"
+      name: "Neal Street Productions"
+      person_id: "84020"
+    - role: "Producer"
+      name: "Barry Diller"
+      person_id: "pbp-barrydiller"
+    - role: "Producer"
+      name: "David Geffen"
+      person_id: "21762"
+    - role: "Producer"
+      name: "Kash Bennett"
+      person_id: "pbp-kashbennett"
+    - role: "Producer"
+      name: "Lisa Burger"
+      person_id: "pbp-lisaburger"
+    - role: "Producer"
+      name: "Caro Newling"
+      person_id: "pbp-caronewling"
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Annapurna Theatre"
+      person_id: "pbp-annapurnatheatre"
+    - role: "Producer"
+      name: "Delman Whitney"
+      person_id: "22879"
+    - role: "Producer"
+      name: "Craig Balsam/Heni Koenigsberg/John Yonover"
+      person_id: "pbp-craigbalsamhenikoenigsbergjohnyonover"
+    - role: "Producer"
+      name: "Fiery Angel/Seth A. Goldstein"
+      person_id: "pbp-fieryangelsethagoldstein"
+    - role: "Producer"
+      name: "Starry Night Entertainment"
+      person_id: "pbp-starrynightentertainment"
+    - role: "Producer"
+      name: "Gavin Kalin Productions"
+      person_id: "pbp-gavinkalinproductions"
+    - role: "Producer"
+      name: "Paul &amp; Selina Burdell/Bill Damaschke"
+      person_id: "pbp-paulampselinaburdellbilldamaschke"
+    - role: "Producer"
+      name: "42nd.Club/Phil &amp; Claire Kenny"
+      person_id: "pbp-42ndclubphilampclairekenny"
+    - role: "Producer"
+      name: "Catwenjam Productions"
+      person_id: "pbp-catwenjamproductions"
+    - role: "Producer"
+      name: "Amanda Dubois"
+      person_id: "pbp-amandadubois"
+    - role: "Producer"
+      name: "Glass Half Full Productions"
+      person_id: "pbp-glasshalffullproductions"
+    - role: "Producer"
+      name: "Harris Rubin Productions"
+      person_id: "pbp-harrisrubinproductions"
+    - role: "Producer"
+      name: "Kallish Weinstein Creative"
+      person_id: "pbp-kallishweinsteincreative"
+    - role: "Producer"
+      name: "Kors Le Pere Theatricals LLC"
+      person_id: "pbp-korsleperetheatricalsllc"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "No Guarantees Productions"
+      person_id: "pbp-noguaranteesproductions"
+    - role: "Producer"
+      name: "Mark Pigott KBE. KStJ"
+      person_id: "pbp-markpigottkbekstj"
+    - role: "Producer"
+      name: "Playing Field"
+      person_id: "pbp-playingfield"
+    - role: "Producer"
+      name: "Catherine Schreiber/Adam Zell"
+      person_id: "pbp-catherineschreiberadamzell"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Richard Winkler/Alan Shorr/Dawn Smalberg"
+      person_id: "pbp-richardwinkleralanshorrdawnsmalberg"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Executive Producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+    - role: "Producer"
+      name: "Adam Rodner"
+      person_id: "pbp-adamrodner"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Manager"
+      name: "Jim Leaver"
+      person_id: "pbp-jimleaver"
+    - role: "Production Stage Manager"
+      name: "David Lober"
+      person_id: "22000"
+    - role: "Stage Manager"
+      name: "Danielle Ranno"
+      person_id: "pbp-danielleranno"
+    - role: "Stage Manager"
+      name: "Cynthia Cahill"
+      person_id: "20184"
+    - role: "Stage Manager"
+      name: "Melissa M Spengler"
+      person_id: "78105"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Emily Goldman"
+      person_id: "pbp-emilygoldman"
+      character: "Alternate Pianist"
+    - role: "Replacement Performer"
+      name: "Rebekah Bruce"
+      person_id: "pbp-rebekahbruce"
+      character: "Alternate Pianist"
+    - role: "Replacement Performer"
+      name: "Tom Galantich"
+      person_id: "105397"
+      character: "Emanuel Lehman"
+    - role: "Replacement Performer"
+      name: "Tony Carlin"
+      person_id: "105855"
+      character: "Janitor"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2020-03-08"
@@ -195,13 +475,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -240,12 +516,13 @@ The play has been criticized both for playing down the role of the Lehman …
 | --- | --- |
 | Opened | 2020-03-26 |
 | Previewed from | 2020-03-07 |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | 21 |
+| Closed | 2022-01-02 |
+| Performances | 82 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Nederlander Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -256,25 +533,51 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Emanuel Lehman | Ben Miles |
+| Emanuel Lehman | Adrian Lester |
 | Henry Lehman | Simon Russell Beale |
+| Janitor | Aaron Krohn |
 | Mayer Lehman | Adam Godley |
+| Unnamed role | Ben Miles |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alternate Pianist | Gillian Berkowitz | Alternate Pianist |
+| Emanuel Lehman | Howard W Overshown | Understudy/Swing |
+| Emanuel Lehman | R.J. Foster | Understudy/Swing |
+| Henry Lehman | Tony Carlin | Understudy/Swing |
+| Henry Lehman | Jeff Hayenga | Understudy/Swing |
+| Janitor | Harrison Unger | Understudy/Swing |
+| Mayer Lehman | Tom Galantich | Understudy/Swing |
+| Mayer Lehman | Aaron Krohn | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alternate Pianist | Emily Goldman | Replacement Performer |
+| Alternate Pianist | Rebekah Bruce | Replacement Performer |
+| Emanuel Lehman | Tom Galantich | Replacement Performer |
+| Janitor | Tony Carlin | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer & Sound Design | Nick Powell |
+| Music Director | Candida Caldicot |
 | composer and sound design | Nick Powell |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Rory McGregor |
+| Associate Director | Zoe Ford Burnett |
+| Director | Sam Mendes |
 | associate director | Zoe Ford Burnett |
 | director | Sam Mendes |
 
@@ -282,6 +585,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Gina Scherr |
+| Associate Costume Designer | Daniel Urlie |
+| Associate Costume Designer U.K. | Laura Hunt |
+| Associate Lighting Designer | Rob Casey |
+| Associate Scenic Designer | Machiko Weston |
+| Associate Video Designer | Lianne Arnold |
+| Co-Sound Design | Dominic Bilkey |
+| Costume Design | Katrina Lindsay |
+| Lighting Design | Jon Clark |
+| Scenic Design | Es Devlin |
 | co-sound design | Dominic Bilkey |
 | costume design | Katrina Lindsay |
 | lighting design | Jon Clark |
@@ -289,11 +602,28 @@ No understudies, standbys or swings recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Nicole Parlamas |
+| Associate Company Manager | Dylan Glen |
+| Associate General Manager | Lizbeth Cone, Megan Curren |
+| Casting | Jim Carnahan, Wendy Spon |
+| Company Manager | Deirdre Murphy |
+| Executive Producer | Jillian Robbins, John Johnson, Sue Wagner |
+| General Manager | Wagner Johnson Productions |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Amanda Meyer, Caroline Weber, Gerilyn Shur, Kendall Edwards, Marie Bshara, Rick Miramontez |
+| Producer | 42nd.Club/Phil &amp; Claire Kenny, ATG Entertainment, Adam Rodner, Amanda Dubois, Annapurna Theatre, Barry Diller, Caro Newling, Catherine Schreiber/Adam Zell, Catwenjam Productions, Craig Balsam/Heni Koenigsberg/John Yonover, David Geffen, Delman Whitney, Eli Bush, Fiery Angel/Seth A. Goldstein, Gavin Kalin Productions, Glass Half Full Productions, Harris Rubin Productions, Independent Presenters Network, James L Nederlander, John Gore Organization, Kallish Weinstein Creative, Kash Bennett, Kors Le Pere Theatricals LLC, Lisa Burger, Mark Pigott KBE. KStJ, National Theatre, Neal Street Productions, No Guarantees Productions, Paul &amp; Selina Burdell/Bill Damaschke, Playing Field, Richard Winkler/Alan Shorr/Dawn Smalberg, Scott Rudin, Starry Night Entertainment, Stephanie P McClelland, The Shubert Organization, TulchinBartner Productions |
+| U.K. General Manager | Jack Bull |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Aurora Productions, Jim Leaver |
+| Production Stage Manager | David Lober |
+| Stage Manager | Cynthia Cahill, Danielle Ranno, Melissa M Spengler |
 
 ## Orchestra
 
@@ -303,6 +633,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Ben Power |
+| Associate Musical Coordinator | Kimberlee Wertz |
+| Dialect Coach | Kate Wilson |
+| Digital Consultant | Ian Tarbert, Tyler Fowler |
+| Movement | Polly Bennett |
+| Music Coordinator | Seymour Red Press |
+| Pianist | Candida Caldicot, Gillian Berkowitz |
+| Playwright | Stefano Massini |
+| Production Photographer | Julieta Cervantes |
+| Production Videographer | David Kane |
+| U.K. Dialect Coach | Charmian Hoare |
+| Video Design | Luke Halls |
 | adaptor | Ben Power |
 | movement | Polly Bennett |
 | music direction | Candida Caldicot |
@@ -341,16 +683,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

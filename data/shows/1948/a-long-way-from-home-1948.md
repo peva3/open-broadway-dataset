@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1948-02-08"
-  closing: null
+  closing: "1948-02-15"
 counts:
   previews: null
   performances: 6
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1948-02-08"
-      end: null
+      end: "1948-02-15"
       note: null
   pre_broadway:
     flagged: false
@@ -184,12 +184,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dee"
+      performer: "Harry Bolden"
+      person_id: "pbp-harrybolden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preacher"
+      performer: "Alonzo Bozan"
+      person_id: "4014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grady Horn"
+      performer: "Augustus Smith Jr."
+      person_id: "7745"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Director"
       name: "Alan Schneider"
       person_id: "1926"
     - department: "design"
@@ -200,8 +225,29 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
   producers:
     - role: "producer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - role: "Producer"
+      name: "The Experimental Theatre, Inc."
+      person_id: "pbp-theexperimentaltheatreinc"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
       name: "Nat Karson"
       person_id: "83728"
   crew: []
@@ -240,7 +286,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -270,12 +315,13 @@ sources:
 | --- | --- |
 | Opened | 1948-02-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1948-02-15 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -292,8 +338,10 @@ No pre-Broadway engagement recorded.
 | Cotton | Earl Sydnor |
 | Cyril | Ken Renard |
 | Dee | G. I. Harry Bolden |
+| Dee | Harry Bolden |
 | Duke | Henry L Scott |
 | Four-Eyes | Catherine Ayers |
+| Grady Horn | Augustus Smith Jr. |
 | Grady Horn | Augustus Smith Jr. |
 | Joebuck | Josh White |
 | Lily | Mildred Joanne Smith |
@@ -304,6 +352,7 @@ No pre-Broadway engagement recorded.
 | Neighbor | Ellsworth Wright |
 | Neighbor | Quentin Foster |
 | Preacher | Alonzo Bosan |
+| Preacher | Alonzo Bozan |
 | Sad-Act | William Marshall |
 | Silky | Maurice Ellis |
 | Stud | Joseph James |
@@ -314,6 +363,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -322,12 +375,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Lighting Design | Leo Kerz |
+| Scenic Design | Leo Kerz |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Leo Kerz |
 
@@ -335,6 +392,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Nat Karson, The American National Theatre and Academy, The Experimental Theatre, Inc. |
 | producer | Nat Karson |
 
 ## Stage Crew
@@ -349,6 +407,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From The Work By | Maxim Gorky |
+| Writer | Randolph Goodman, Walter Carroll |
 | playwright | Randolph Goodman |
 
 ## Box Office
@@ -369,7 +429,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

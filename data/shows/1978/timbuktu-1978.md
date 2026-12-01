@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-02-09"
   opening: "1978-03-01"
   closing: "1978-09-10"
 counts:
@@ -282,7 +282,199 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sahleem-La-Lume"
+      performer: "Eartha Kitt"
+      person_id: "26495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vanessa Shaw"
+      person_id: "106715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Timbuktu; M'Ballah of the River"
+      performer: "Daniel Barton"
+      person_id: "20863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird in Paradise; Munshi"
+      performer: "Miguel Godreau"
+      person_id: "79552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird in Paradise; Najua"
+      performer: "Eleanor McCoy"
+      person_id: "29117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antelope; Citizen of Timbuktu; Orange Merchant; The Chakaba"
+      performer: "Obba Babatundé"
+      person_id: "85641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Timbuktu; One of the Three Princesses of Baguezane"
+      performer: "Deborah K Brown"
+      person_id: "22691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Timbuktu"
+      performer: "Tony Carroll"
+      person_id: "105856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Timbuktu; One of the Three Princesses of Baguezane"
+      performer: "Sharon Cuff"
+      person_id: "99518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antelope; Citizen of Timbuktu"
+      performer: "Luther Fontaine"
+      person_id: "70248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Timbuktu"
+      performer: "Jimmy Justice"
+      person_id: "55668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Timbuktu; One of the Three Princesses of Baguezane"
+      performer: "Patricia Lumpkin"
+      person_id: "87038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar; Citizen of Timbuktu; Witchdoctor"
+      performer: "Harold Pierson"
+      person_id: "43397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar; Citizen of Timbuktu; Woman in the Garden"
+      performer: "Shezwae Powell"
+      person_id: "99855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of TImbuktu"
+      performer: "Ron Richardson"
+      person_id: "95680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Timbuktu; Zubbediya"
+      performer: "Vanessa Shaw"
+      person_id: "106715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar; Citizen of Timbuktu"
+      performer: "Louis Tucker"
+      person_id: "69290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Citizen of Timbuktu"
+      performer: "Deborah Waller"
+      person_id: "22717"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hadji"
+      performer: "Gregg Baker"
+      person_id: "41929"
+      covers: null
+      start: null
+      end: null
+    - character: "One of the Three Princesses of Baguezane"
+      performer: "Joella Breedlove"
+      person_id: "56636"
+      covers: null
+      start: null
+      end: null
+    - character: "Bird in Paradise; Najua"
+      performer: "Dyane Harvey"
+      person_id: "25994"
+      covers: null
+      start: null
+      end: null
+    - character: "The Mansa of Mali"
+      performer: "Bruce A Hubbard"
+      person_id: "13112"
+      covers: null
+      start: null
+      end: null
+    - character: "M'Ballah of the River"
+      performer: "Jimmy Justice"
+      person_id: "55668"
+      covers: null
+      start: null
+      end: null
+    - character: "Bird in Paradise; Munshi"
+      performer: "Eugene Little"
+      person_id: "32385"
+      covers: null
+      start: null
+      end: null
+    - character: "Antelope"
+      performer: "Tony Ndogo"
+      person_id: "105942"
+      covers: null
+      start: null
+      end: null
+    - character: "Shaleem-La-Lume"
+      performer: "Shezwae Powell"
+      person_id: "99855"
+      covers: null
+      start: null
+      end: null
+    - character: "Chief Policeman"
+      performer: "Ron Richardson"
+      person_id: "95680"
+      covers: null
+      start: null
+      end: null
+    - character: "Marsinah"
+      performer: "Vanessa Shaw"
+      person_id: "106715"
+      covers: null
+      start: null
+      end: null
+    - character: "The Wazir"
+      performer: "Louis Tucker"
+      person_id: "69290"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -306,12 +498,36 @@ people:
       role: "composer/lyricist"
       name: "Robert Wright"
       person_id: "95018"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles H Coleman"
+      person_id: "16392"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Charles H Coleman"
+      person_id: "16392"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Charles H Coleman"
+      person_id: "16392"
     - department: "direction"
       role: "assistant to the director"
       name: "Donald Christy"
       person_id: "24202"
     - department: "direction"
       role: "director/choreographer"
+      name: "Geoffrey Holder"
+      person_id: "38199"
+    - department: "direction"
+      role: "Director"
+      name: "Geoffrey Holder"
+      person_id: "38199"
+    - department: "direction"
+      role: "Choreographer"
       name: "Geoffrey Holder"
       person_id: "38199"
     - department: "design"
@@ -330,6 +546,30 @@ people:
       role: "scenic designer"
       name: "Tony Straiges"
       person_id: "105972"
+    - department: "design"
+      role: "Costume Design"
+      name: "Geoffrey Holder"
+      person_id: "38199"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ian Calderon"
+      person_id: "47902"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Wig Design"
+      name: "Stanley James"
+      person_id: "100899"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Stanley James"
+      person_id: "100899"
   producers:
     - role: "associate producer"
       name: "Alan Eichler"
@@ -340,8 +580,23 @@ people:
     - role: "producer (in association with)"
       name: "Sarnoff International Enterprises"
       person_id: "98843"
+    - role: "Producer"
+      name: "Luther Davis"
+      person_id: "70247"
+    - role: "Associate Producer"
+      name: "Alan Eichler"
+      person_id: "1808"
   crew:
     - role: "stage manager"
+      name: "Pat Trott"
+      person_id: "86876"
+    - role: "Production Stage Manager"
+      name: "Donald Christy"
+      person_id: "24202"
+    - role: "Stage Manager"
+      name: "Jeanna Belkin"
+      person_id: "53923"
+    - role: "Stage Manager"
       name: "Pat Trott"
       person_id: "86876"
   orchestra: []
@@ -435,11 +690,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -477,7 +730,8 @@ For the 1978 Tony Awards, the play was considered a revival rather than a new wo
 | Field | Value |
 | --- | --- |
 | Opened | 1978-03-01 |
-| Previewed from | — |
+| Previewed from | 1978-02-09 |
+| Previews | unknown |
 | Closed | 1978-09-10 |
 | Performances | 221 |
 | Intermissions | 1 |
@@ -494,10 +748,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Antelope | Obba Babatundé |
+| Antelope; Citizen of Timbuktu | Luther Fontaine |
+| Antelope; Citizen of Timbuktu; Orange Merchant; The Chakaba | Obba Babatundé |
 | Beggar | Louis Tucker |
+| Beggar; Citizen of Timbuktu | Louis Tucker |
+| Beggar; Citizen of Timbuktu; Witchdoctor | Harold Pierson |
+| Beggar; Citizen of Timbuktu; Woman in the Garden | Shezwae Powell |
 | Bird in Paradise | Eleanor McCoy |
+| Bird in Paradise; Munshi | Miguel Godreau |
+| Bird in Paradise; Najua | Eleanor McCoy |
 | Chief Policeman | Bruce A Hubbard |
 | Child | Deborah Waller |
+| Child; Citizen of Timbuktu | Deborah Waller |
+| Citizen of Timbuktu | Tony Carroll |
 | Citizen of Timbuktu | Tony Ndogo |
 | Citizen of Timbuktu | Cheryl Cummings |
 | Citizen of Timbuktu | Deborah K Brown |
@@ -505,6 +768,7 @@ No pre-Broadway engagement recorded.
 | Citizen of Timbuktu | Eugene Little |
 | Citizen of Timbuktu | Gregg Baker |
 | Citizen of Timbuktu | Harold Pierson |
+| Citizen of Timbuktu | Jimmy Justice |
 | Citizen of Timbuktu | Joe Lynn |
 | Citizen of Timbuktu | Joella Breedlove |
 | Citizen of Timbuktu | Luther Fontaine |
@@ -512,8 +776,14 @@ No pre-Broadway engagement recorded.
 | Citizen of Timbuktu | Michael F Harrison |
 | Citizen of Timbuktu | Ray Pollard |
 | Citizen of Timbuktu | Renée Warren |
+| Citizen of TImbuktu | Ron Richardson |
 | Citizen of Timbuktu | Ronald Richardson |
 | Citizen of Timbuktu | Shezwae Powell |
+| Citizen of Timbuktu; M'Ballah of the River | Daniel Barton |
+| Citizen of Timbuktu; One of the Three Princesses of Baguezane | Deborah K Brown |
+| Citizen of Timbuktu; One of the Three Princesses of Baguezane | Patricia Lumpkin |
+| Citizen of Timbuktu; One of the Three Princesses of Baguezane | Sharon Cuff |
+| Citizen of Timbuktu; Zubbediya | Vanessa Shaw |
 | Ensemble/Other Roles | Tony Carroll |
 | Ensemble/Other Roles | Vanessa Shaw |
 | Ensemble/Other Roles | Daniel Barton |
@@ -524,22 +794,44 @@ No pre-Broadway engagement recorded.
 | Hadji | Ira Hawkins |
 | Marsinah | Melba Moore |
 | One of the Three Princesses of Baguezane | Sharon Cuff |
+| Sahleem-La-Lume | Eartha Kitt |
 | Shaleem-La-Lume | Eartha Kitt |
 | Swing Dancer | Jan Hazell |
 | Swing Dancer | Rodney Green |
 | The Mansa of Mali | Gilbert Price |
 | The Wazir | George Bell |
+| Unnamed role | Vanessa Shaw |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antelope | Tony Ndogo | Understudy/Swing |
+| Bird in Paradise; Munshi | Eugene Little | Understudy/Swing |
+| Bird in Paradise; Najua | Dyane Harvey | Understudy/Swing |
+| Chief Policeman | Ron Richardson | Understudy/Swing |
+| Hadji | Gregg Baker | Understudy/Swing |
+| M'Ballah of the River | Jimmy Justice | Understudy/Swing |
+| Marsinah | Vanessa Shaw | Understudy/Swing |
+| One of the Three Princesses of Baguezane | Joella Breedlove | Understudy/Swing |
+| Shaleem-La-Lume | Shezwae Powell | Understudy/Swing |
+| The Mansa of Mali | Bruce A Hubbard | Understudy/Swing |
+| The Wazir | Louis Tucker | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | William David Brohn |
+| Incidental Music | Charles H Coleman |
+| Musical Director | Charles H Coleman |
+| Musical Supervisor | Charles H Coleman |
 | composer (original) | Alexander Borodin |
 | composer/lyricist | Robert Wright |
 | lyricist | Robert Wright |
@@ -550,6 +842,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Geoffrey Holder |
+| Director | Geoffrey Holder |
 | assistant to the director | Donald Christy |
 | director/choreographer | Geoffrey Holder |
 
@@ -557,6 +851,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Geoffrey Holder |
+| Lighting Design | Ian Calderon |
+| Make-Up Design | Stanley James |
+| Scenic Design | Tony Straiges |
+| Sound Design | Abe Jacob |
+| Wig Design | Stanley James |
 | lighting designer | Ian Calderon |
 | scenic designer | Tony Straiges |
 | sound designer | Abe Jacob |
@@ -566,6 +866,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino &amp; Associates |
+| Associate Producer | Alan Eichler |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Joshua Ellis, Milly Schoenbaum, Solters &amp; Roskin, Inc. |
+| Producer | Luther Davis |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Alan Eichler |
 | company manager | Drew Murphy |
@@ -578,6 +883,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Donald Christy |
+| Stage Manager | Jeanna Belkin, Pat Trott |
 | stage manager | Pat Trott |
 
 ## Orchestra
@@ -588,6 +895,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the musical | Charles Lederer, Luther Davis |
+| Book | Luther Davis |
+| Dance Captain | Miguel Godreau |
+| From the play | Edward Knoblock |
+| Lyrics | George Forrest, Robert Wright |
+| Manager | Drew Murphy |
+| Music | George Forrest, Robert Wright |
+| Music Arrangements | Charles H Coleman |
+| Musical Coordinator | Earl Shendell |
+| Photographer | Martha Swope |
+| Playbill Cover Illustration | Geoffrey Holder |
+| Produced in Association with | Sarnoff International Enterprises, The John F. Kennedy Center for the Performing Arts, William D. Cunningham |
 | bookwriter | Luther Davis |
 | dance captain | Miguel Godreau |
 | musical coordinator | Earl Shendell |
@@ -623,15 +942,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

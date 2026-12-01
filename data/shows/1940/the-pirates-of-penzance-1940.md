@@ -94,22 +94,355 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chorus; Frederic"
+      performer: "Carlton Bentley"
+      person_id: "14559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Ruth"
+      performer: "Anne Dawson"
+      person_id: "pbp-annedawson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Stanley"
+      performer: "Frank Kierman"
+      person_id: "35634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Kate"
+      performer: "Kathryn Lewis"
+      person_id: "62652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Isabel"
+      performer: "Ellen Merrill"
+      person_id: "29978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Samuel"
+      performer: "Sidney Morton"
+      person_id: "100136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Mabel"
+      performer: "Janet Webb"
+      person_id: "52963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Sibyl Baubre"
+      person_id: "100016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Reta Baum"
+      person_id: "92279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jeanette Bittner"
+      person_id: "53859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jane Bivins"
+      person_id: "52478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Ernest Brown"
+      person_id: "31457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lillian C Bennett"
+      person_id: "67305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "William Calvin"
+      person_id: "110351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Agnes Cassidy"
+      person_id: "1288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "James Chartrand"
+      person_id: "51326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Robert De Lany"
+      person_id: "93967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Marilois Ditto"
+      person_id: "73806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Thomas Donahue"
+      person_id: "104433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Ernest Eames"
+      person_id: "31484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Marie Fox"
+      person_id: "73463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Anna Handzlik"
+      person_id: "5563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Clifford Jackson"
+      person_id: "19086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Catherine Judah"
+      person_id: "15399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Kathleen Killcoyne"
+      person_id: "62500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Marjorie King"
+      person_id: "74424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Michael Kozak"
+      person_id: "78862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frederick Loadwick"
+      person_id: "36974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dana Maddocks"
+      person_id: "20800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mary Margaret Merrill"
+      person_id: "76058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Glenn Martyn"
+      person_id: "40980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Regina McMahon"
+      person_id: "92000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dorothea Mueller"
+      person_id: "24816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "James Pease"
+      person_id: "52020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Rupert Pole"
+      person_id: "96891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Phyllis Rand"
+      person_id: "90097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Paul Reed"
+      person_id: "87933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Avonelle Schaffer"
+      person_id: "7854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Allen Stewart"
+      person_id: "3820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frank Stone"
+      person_id: "35987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mary Ten Eyck"
+      person_id: "76294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Evans Thornton"
+      person_id: "32750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Gabrielle Winship"
+      person_id: "37475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Carol Wolfe"
+      person_id: "14843"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph S Daltry"
+      person_id: "59984"
     - department: "direction"
       role: "director"
       name: "Charles Alan"
       person_id: "15887"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Alan"
+      person_id: "15887"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Felicia Sorel"
+      person_id: "33588"
     - department: "design"
       role: "scenic designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
       name: "Samuel Leve"
       person_id: "98375"
   producers:
     - role: "producer"
       name: "Joseph S Daltry"
       person_id: "59984"
+    - role: "Producer"
+      name: "Lyric Opera Co."
+      person_id: "pbp-lyricoperaco"
+    - role: "Producer"
+      name: "Joseph S Daltry"
+      person_id: "59984"
+    - role: "Producer"
+      name: "Herman Levin"
+      person_id: "46811"
   crew: []
   orchestra: []
   replacements: []
@@ -184,6 +517,7 @@ The Pirates of Penzance was the fifth Gilbert and …
 | --- | --- |
 | Opened | 1940-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-10-19 |
 | Performances | 6 |
 | Intermissions | 1 |
@@ -199,11 +533,55 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Chorus | Sibyl Baubre |
+| Chorus | Thomas Donahue |
+| Chorus | William Calvin |
+| Chorus | Agnes Cassidy |
+| Chorus | Carol Wolfe |
+| Chorus | Catherine Judah |
+| Chorus | Clifford Jackson |
+| Chorus | Dana Maddocks |
+| Chorus | Dorothea Mueller |
+| Chorus | Ernest Brown |
+| Chorus | Ernest Eames |
+| Chorus | Evans Thornton |
+| Chorus | Frank Stone |
+| Chorus | Frederick Loadwick |
+| Chorus | Gabrielle Winship |
+| Chorus | Allen Stewart |
+| Chorus | Glenn Martyn |
+| Chorus | James Chartrand |
+| Chorus | James Pease |
+| Chorus | Jane Bivins |
+| Chorus | Jeanette Bittner |
+| Chorus | Anna Handzlik |
+| Chorus | Kathleen Killcoyne |
+| Chorus | Lillian C Bennett |
+| Chorus | Marie Fox |
+| Chorus | Marilois Ditto |
+| Chorus | Marjorie King |
+| Chorus | Mary Margaret Merrill |
+| Chorus | Mary Ten Eyck |
+| Chorus | Avonelle Schaffer |
+| Chorus | Michael Kozak |
+| Chorus | Paul Reed |
+| Chorus | Phyllis Rand |
+| Chorus | Regina McMahon |
+| Chorus | Reta Baum |
+| Chorus | Robert De Lany |
+| Chorus | Rupert Pole |
+| Chorus; Frederic | Carlton Bentley |
+| Chorus; Isabel | Ellen Merrill |
+| Chorus; Kate | Kathryn Lewis |
+| Chorus; Mabel | Janet Webb |
+| Chorus; Ruth | Anne Dawson |
+| Chorus; Samuel | Sidney Morton |
 | Edith | Miriam Bentley |
 | Frederic | Carlton Bentley |
 | Isabel | Ellen Merrill |
 | Kate | Kathryn Lewis |
 | Mabel | Janet Webb |
+| Major General Stanley | Frank Kierman |
 | Major-General Stanley | Frank Kierman |
 | Samuel | "i" Robert Morton |
 | The Pirate King | Walter Tibbetts |
@@ -215,26 +593,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Joseph S Daltry |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Felicia Sorel |
+| Director | Charles Alan |
 | director | Charles Alan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Herman Levin, Joseph S Daltry, Lyric Opera Co. |
 | producer | Joseph S Daltry |
 
 ## Stage Crew
@@ -249,6 +637,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 

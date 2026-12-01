@@ -136,8 +136,16 @@ people:
       role: "composer (incidental music)"
       name: "Rudi Revil"
       person_id: "96769"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Rudi Revil"
+      person_id: "96769"
     - department: "direction"
       role: "director"
+      name: "Randolph Carter"
+      person_id: "91321"
+    - department: "direction"
+      role: "Director"
       name: "Randolph Carter"
       person_id: "91321"
     - department: "design"
@@ -148,8 +156,19 @@ people:
       role: "scenic designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kenn Barr"
+      person_id: "63272"
   producers:
     - role: "producer"
+      name: "Rowland Leigh"
+      person_id: "96455"
+    - role: "Producer"
       name: "Rowland Leigh"
       person_id: "96455"
   crew: []
@@ -217,6 +236,7 @@ sources:
 | --- | --- |
 | Opened | 1941-03-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-03-26 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -253,22 +273,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Rudi Revil |
 | composer (incidental music) | Rudi Revil |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Randolph Carter |
 | director | Randolph Carter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kenn Barr |
+| Scenic Design | Peggy Clark |
 | costume designer | Kenn Barr |
 | scenic designer | Peggy Clark |
 
@@ -276,6 +304,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Rowland Leigh |
 | producer | Rowland Leigh |
 
 ## Stage Crew
@@ -290,6 +319,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Tristan" | Thomas Mann |
+| Writer | Leonardo Bercovici |
 | playwright | Leonardo Bercovici |
 
 ## Box Office

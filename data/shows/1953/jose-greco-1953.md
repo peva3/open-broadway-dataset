@@ -38,8 +38,15 @@ people:
       role: "choreographer"
       name: "José Greco"
       person_id: "60418"
+    - department: "direction"
+      role: "Choreographer"
+      name: "José Greco"
+      person_id: "60418"
   producers:
     - role: "producer"
+      name: "Charles E Green"
+      person_id: "16223"
+    - role: "Producer"
       name: "Charles E Green"
       person_id: "16223"
   crew: []
@@ -109,6 +116,7 @@ sources:
 | --- | --- |
 | Opened | 1953-01-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-01-24 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -128,6 +136,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -136,6 +148,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | José Greco |
 | choreographer | José Greco |
 
 ## Design
@@ -146,6 +159,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles E Green |
 | producer | Charles E Green |
 
 ## Stage Crew

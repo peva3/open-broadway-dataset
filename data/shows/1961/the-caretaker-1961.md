@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1961-10-04"
       end: "1962-02-24"
@@ -51,12 +51,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Aston"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Donald McWhinnie"
+      person_id: "24332"
+    - department: "direction"
+      role: "Director"
       name: "Donald McWhinnie"
       person_id: "24332"
     - department: "design"
@@ -67,10 +78,27 @@ people:
       role: "lighting designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Brian Currah"
+      person_id: "12829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew:
     - role: "stage manager"
       name: "Charles Forsythe"
@@ -78,6 +106,12 @@ people:
     - role: "production stage manager"
       name: "Fred Hebert"
       person_id: "36442"
+    - role: "Production Stage Manager"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "Stage Manager"
+      name: "Charles Forsythe"
+      person_id: "16294"
   orchestra: []
   replacements: []
 box_office:
@@ -183,7 +217,7 @@ sources:
 
 # The Caretaker
 
-*Original play · opened 04 October 1961 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 04 October 1961 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -195,11 +229,12 @@ The Caretaker is a drama in three acts by Harold Pinter. Although it was the six
 | --- | --- |
 | Opened | 1961-10-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-02-24 |
 | Performances | 165 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -210,6 +245,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Aston | Robert Shaw |
 | Aston | "ii" Robert Shaw |
 | Davies | Donald Pleasence |
 | Mick | Alan Bates |
@@ -220,6 +256,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -228,12 +268,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald McWhinnie |
 | director | Donald McWhinnie |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Brian Currah |
 | lighting designer | Paul Morrison |
 | scenic designer | Brian Currah |
 
@@ -241,6 +284,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
+| Producer | Frederick Brisson, Gilbert Miller, Roger L Stevens |
 | press representative | Harvey B Sabinson |
 | producer | Roger L Stevens |
 
@@ -248,6 +293,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Fred Hebert |
+| Stage Manager | Charles Forsythe |
 | production stage manager | Fred Hebert |
 | stage manager | Charles Forsythe |
 
@@ -259,6 +306,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harold Pinter |
 | playwright | Harold Pinter |
 
 ## Box Office

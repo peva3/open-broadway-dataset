@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-04-09"
-  closing: null
+  closing: "1928-05-01"
 counts:
   previews: null
   performances: 56
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1928-04-09"
-      end: null
+      end: "1928-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -108,7 +108,14 @@ people:
       role: "director (staging)"
       name: "Lionel Atwill"
       person_id: "67895"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Lionel Atwill"
+      person_id: "67895"
+  producers:
+    - role: "Producer"
+      name: "Lionel Atwill"
+      person_id: "67895"
   crew: []
   orchestra: []
   replacements: []
@@ -144,7 +151,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +191,13 @@ It has had a number of revivals. In 1931 a run at London's Apollo Theatre lasted
 | --- | --- |
 | Opened | 1928-04-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-05-01 |
 | Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -217,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -225,6 +236,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lionel Atwill |
 | director (staging) | Lionel Atwill |
 
 ## Design
@@ -233,7 +245,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Lionel Atwill |
 
 ## Stage Crew
 
@@ -247,6 +261,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dorothy Brandon |
 | playwright | Dorothy Brandon |
 
 ## Box Office
@@ -267,7 +282,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

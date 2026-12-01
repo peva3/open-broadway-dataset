@@ -112,8 +112,20 @@ people:
       role: "composer (incidental music)"
       name: "Herbert Menges"
       person_id: "46674"
+    - department: "music"
+      role: "Conductor"
+      name: "Gene Marki"
+      person_id: "37986"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Herbert Menges"
+      person_id: "46674"
     - department: "direction"
       role: "director"
+      name: "Laurence Olivier"
+      person_id: "65137"
+    - department: "direction"
+      role: "Director"
       name: "Laurence Olivier"
       person_id: "65137"
     - department: "design"
@@ -124,6 +136,10 @@ people:
       role: "production designer"
       name: "Roger Furse"
       person_id: "95381"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mildred Trebor"
+      person_id: "79910"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -131,6 +147,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "production stage manager"
       name: "David Kentish"
@@ -139,6 +158,12 @@ people:
       name: "Haim Winant"
       person_id: "42852"
     - role: "stage manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Production Stage Manager"
+      name: "David Kentish"
+      person_id: "21911"
+    - role: "Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
   orchestra: []
@@ -212,6 +237,7 @@ Venus Observed is a play in blank verse by the English dramatist and poet Christ
 | --- | --- |
 | Opened | 1952-02-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-04-26 |
 | Performances | 86 |
 | Intermissions | 0 |
@@ -244,10 +270,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Gene Marki |
+| Incidental Music | Herbert Menges |
 | composer (incidental music) | Herbert Menges |
 | conductor | Gene Marki |
 
@@ -255,12 +287,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Laurence Olivier |
 | director | Laurence Olivier |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mildred Trebor |
 | costume designer | Mildred Trebor |
 | production designer | Roger Furse |
 
@@ -268,6 +302,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Edward Choate |
+| Casting | Bettina Cerf |
+| Press Associate | Madelin Blitzstein |
+| Press Representative | Dorothy Ross, George Ross |
+| Producer | The Theatre Guild |
 | business manager | Edward Choate |
 | casting | Bettina Cerf |
 | press associate | Madelin Blitzstein |
@@ -279,6 +318,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Kentish |
+| Stage Manager | Karl Nielsen |
 | assistant stage manager | Haim Winant |
 | production stage manager | David Kentish |
 | stage manager | Karl Nielsen |
@@ -291,6 +332,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Mananger | Haim Winant |
+| Produced By Arrangement With | Laurence Olivier Productions, Ltd. |
+| Production Design | Roger K Furse |
+| Scenery Supervisor | Eldon Elder |
+| Writer | Christopher Fry |
 | playwright | Christopher Fry |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |

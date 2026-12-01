@@ -282,6 +282,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Belgian Major-General; Brother Henry; English Sergeant"
+      performer: "Luther Adler"
+      person_id: "70244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Mahodan's Secretary"
+      performer: "Katherine Allen"
+      person_id: "62191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Commander-in-Chief; Brother Claude; Grandpa Joe"
+      performer: "Roman Bohnen"
+      person_id: "95579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief of the Allied High Command; Dr. Mahodan"
+      performer: "Morris Carnovsky"
+      person_id: "81845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Private Fairfax"
+      performer: "William Challee"
+      person_id: "110375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother George; Dr. McBray; French Major-General"
+      performer: "Lee J Cobb"
+      person_id: "65634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Brother William; Private Patrick O'Day"
+      performer: "Curt Conway"
+      person_id: "20105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johann Lang"
+      performer: "John Garfield"
+      person_id: "57526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Frewd; Private Kearns"
+      performer: "Elia Kazan"
+      person_id: "29305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Theodore; Editor; Private Harwood"
+      performer: "Tony Kraber"
+      person_id: "105912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Private Goldberger"
+      performer: "Will Lee"
+      person_id: "109996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Premier; Mayor"
+      performer: "Robert Lewis"
+      person_id: "94419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "German Priest; Orderly"
+      performer: "Paul Mann"
+      person_id: "87809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Military Policeman; Private Svenson"
+      performer: "Herbert Ratner"
+      person_id: "46696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Thomas; Doctor; Sergeant Jackson"
+      performer: "Art Smith"
+      person_id: "6795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Hiram; Corporal George"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -294,12 +406,24 @@ people:
       role: "bookwriter/lyricist"
       name: "\"i\" Paul Green"
       person_id: "87648"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "technical director"
       name: "Isaac Benesch"
       person_id: "48851"
     - department: "direction"
       role: "director (staging)"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Isaac Benesch"
+      person_id: "48851"
+    - department: "direction"
+      role: "Staging"
       name: "Lee Strasberg"
       person_id: "65741"
     - department: "design"
@@ -310,10 +434,21 @@ people:
       role: "costume designer"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
   crew:
     - role: "assistant stage manager"
       name: "Alfred Saxe"
@@ -321,6 +456,18 @@ people:
     - role: "stage manager"
       name: "Michael Gordon"
       person_id: "78712"
+    - role: "Stage Manager"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - role: "Assistant Stage Manager"
+      name: "Alfred Saxe"
+      person_id: "3053"
+    - role: "Assistant Stage Manager"
+      name: "Bess Eitingon"
+      person_id: "pbp-besseitingon"
+    - role: "Assistant Stage Manager"
+      name: "Judson Hall"
+      person_id: "60751"
   orchestra: []
   replacements: []
 box_office:
@@ -394,6 +541,7 @@ The musical was written and composed by …
 | --- | --- |
 | Opened | 1936-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-01-16 |
 | Performances | 68 |
 | Intermissions | 1 |
@@ -410,31 +558,47 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aggie Tompkins | Susanna Senior |
+| American Commander-in-Chief; Brother Claude; Grandpa Joe | Roman Bohnen |
 | American Priest | Alfred Saxe |
 | Anguish Howington | Grover Burgess |
 | Anguish Howington, Jr. | Eddie Ryan |
 | Attendant | Herbert Ratner |
+| Attendant; Military Policeman; Private Svenson | Herbert Ratner |
+| Belgian Major-General; Brother Henry; English Sergeant | Luther Adler |
+| Boy; Brother William; Private Patrick O'Day | Curt Conway |
 | British Commander-in-Chief | John Most |
 | British Soldier | Judson Hall |
+| Brother George; Dr. McBray; French Major-General | Lee J Cobb |
 | Brother Henry | Luther Adler |
+| Brother Hiram; Corporal George | Albert Dekker |
 | Brother Jim | Robert Joseph |
+| Brother Theodore; Editor; Private Harwood | Tony Kraber |
 | Brother Thomas | Art Smith |
+| Brother Thomas; Doctor; Sergeant Jackson | Art Smith |
 | Camp Doll | Eunice Stoddard |
 | Captain Valentine | Sanford Meisner |
+| Chief of the Allied High Command; Dr. Mahodan | Morris Carnovsky |
 | Corporal George | Albert Van Dekker |
+| Doctor; Private Fairfax | William Challee |
 | Dr. Frewd | Elia Kazan |
+| Dr. Frewd; Private Kearns | Elia Kazan |
 | Dr. Mahodan | Morris Carnovsky |
 | Dr. Mahodan's Secretary | Kate Allen |
+| Dr. Mahodan's Secretary | Katherine Allen |
 | French Major-General | Lee J Cobb |
 | French Nurse | Paula Miller |
 | French Premier | Robert Lewis |
+| French Premier; Mayor | Robert Lewis |
+| German Priest; Orderly | Paul Mann |
 | Grandpa Joe | Roman Bohnen |
 | His Majesty, The King | Orin Jannings |
+| Johann Lang | John Garfield |
 | Johann Lang | Jules Garfield |
 | Johnny Johnson | Russell Collins |
 | Liason Officer | Jack Saltzman |
 | Minny Belle Tompkins | Phoebe Brand |
 | Orderly | Paul Mann |
+| Photographer; Private Goldberger | Will Lee |
 | Private Fairfax | William Challee |
 | Private Goldberger | Will Lee |
 | Private Harwood | Tony Kraber |
@@ -452,10 +616,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Lehman Engel |
 | bookwriter/lyricist | "i" Paul Green |
 | musical director | Lehman Engel |
 
@@ -463,6 +632,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lee Strasberg |
+| Technical Director | Isaac Benesch |
 | director (staging) | Lee Strasberg |
 | technical director | Isaac Benesch |
 
@@ -470,6 +641,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | Donald Oenslager |
 | costume designer | Paul Du+Pont |
 | scenic designer | Donald Oenslager |
 
@@ -477,6 +650,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Philip Adler |
+| Press Representative | Emmanuel Eisenberg |
+| Producer | The Group Theatre Company |
 | business manager | Philip Adler |
 | press representative | Emmanuel Eisenberg |
 | producer | Theatre |
@@ -485,6 +661,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alfred Saxe, Bess Eitingon, Judson Hall |
+| Stage Manager | Michael Gordon |
 | assistant stage manager | Alfred Saxe |
 | stage manager | Michael Gordon |
 
@@ -494,7 +672,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Kurt Weill |
+| Theatre Owner/Operator | Nesca Realty Co., Inc. |
+| Writer | Paul Green |
 
 ## Box Office
 

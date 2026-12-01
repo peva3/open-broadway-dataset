@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-03-27"
   opening: "1989-04-13"
   closing: "1989-04-22"
 counts:
@@ -122,7 +122,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Carol Bates"
+      performer: "Marcia Mitzman"
+      person_id: "pbp-marciamitzman"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Arlene Meltzer; Betty Bursteter; Carol Bates"
+      performer: "Joanna Glushak"
+      person_id: "56083"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Bates; Kevin Bursteter"
+      performer: "Walter Hudson"
+      person_id: "109122"
+      covers: null
+      start: null
+      end: null
+    - character: "Bruce Aiken; Gus Bottomly; Milton Meltzer"
+      performer: "Sal Mistretta"
+      person_id: "97834"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -146,6 +171,26 @@ people:
       role: "orchestrator"
       name: "Doug Katsaros"
       person_id: "25589"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Pogue"
+      person_id: "22147"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Donald Sosin"
+      person_id: "24377"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Doug Katsaros"
+      person_id: "25589"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "David Pogue"
+      person_id: "22147"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Patricia Birch"
@@ -154,6 +199,14 @@ people:
       role: "director"
       name: "Peter Mark Schifter"
       person_id: "89317"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Mark Schifter"
+      person_id: "89317"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Patricia Birch"
+      person_id: "86926"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -178,6 +231,26 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Angela Gari"
+      person_id: "4952"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -191,6 +264,24 @@ people:
     - role: "associate producer"
       name: "Robert R Larsen"
       person_id: "94692"
+    - role: "Producer"
+      name: "AE Hotchner"
+      person_id: "393"
+    - role: "Producer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - role: "Producer"
+      name: "William H. Kessler, Jr."
+      person_id: "pbp-williamhkesslerjr"
+    - role: "Producer"
+      name: "Michael M Weatherly"
+      person_id: "78921"
+    - role: "Associate Producer"
+      name: "Robert R Larsen"
+      person_id: "94692"
+    - role: "Original Producer"
+      name: "The Coconut Grove Playhouse"
+      person_id: "pbp-thecoconutgroveplayhouse"
   crew:
     - role: "stage manager"
       name: "John C McNamara"
@@ -201,7 +292,52 @@ people:
     - role: "assistant stage manager"
       name: "Victor Lukas"
       person_id: "107201"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "Stage Manager"
+      name: "John C McNamara"
+      person_id: "57037"
+    - role: "Assistant Stage Manager"
+      name: "Victor Lukas"
+      person_id: "107201"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "David Pogue"
+      person_id: "22147"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Donald Sosin"
+      person_id: "24377"
+      chair: null
+    - instrument: "Bass"
+      performer: "David Finck"
+      person_id: "21731"
+      chair: null
+    - instrument: "Cello"
+      performer: "Marisol Espada"
+      person_id: "74273"
+      chair: null
+    - instrument: "Cello"
+      performer: "Arnold Schween"
+      person_id: "pbp-arnoldschween"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bob Rose"
+      person_id: "12137"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Lee Musiker"
+      person_id: "65688"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dave Ratajczak"
+      person_id: "21438"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ken Hitchcock"
+      person_id: "63166"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -281,12 +417,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -326,7 +459,8 @@ Despite flopping at the box office, the musical garnered two Tony nominations: B
 | Field | Value |
 | --- | --- |
 | Opened | 1989-04-13 |
-| Previewed from | — |
+| Previewed from | 1989-03-27 |
+| Previews | unknown |
 | Closed | 1989-04-22 |
 | Performances | 12 |
 | Intermissions | 1 |
@@ -348,6 +482,7 @@ No pre-Broadway engagement recorded.
 | Bruce Aiken | Samuel E Wright |
 | Carol Bates | Joanna Glushak |
 | Carol Bates | Marcia Mitzman+Gaven |
+| Carol Bates | Marcia Mitzman |
 | Eve Aiken | Terri White |
 | Gus Bottomly | Bill Buell |
 | Kevin Bursteter | Walter Hudson |
@@ -360,12 +495,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aaron Bates; Kevin Bursteter | Walter Hudson | Understudy/Swing |
+| Arlene Meltzer; Betty Bursteter; Carol Bates | Joanna Glushak | Understudy/Swing |
+| Bruce Aiken; Gus Bottomly; Milton Meltzer | Sal Mistretta | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Donald Sosin |
+| Music Orchestrations | Doug Katsaros |
+| Musical Director | David Pogue |
+| Vocal Arrangements | Cy Coleman, David Pogue |
 | assistant conductor | Donald Sosin |
 | composer/lyricist | AE Hotchner |
 | lyricist | A E Hotchner |
@@ -376,6 +523,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Mark Schifter |
+| Musical Staging | Patricia Birch |
 | choreographer (musical staging) | Patricia Birch |
 | director | Peter Mark Schifter |
 
@@ -383,6 +532,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Hair Design | Angela Gari |
+| Lighting Design | Tharon Musser |
+| Scenic Design | David Jenkins |
+| Sound Design | Otts Munderloh |
 | costume designer | William Ivey Long |
 | hair designer | Angela Gari |
 | lighting designer | Tharon Musser |
@@ -394,6 +548,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | Robert R Larsen |
+| Casting | Deborah Aquila, Don Pemrick |
+| Company Manager | Paul B Berkowsky |
+| General Manager | Richard Seader, Sylrich Management |
+| General Press Representative | Jeffrey Richards Associates |
+| Original Producer | The Coconut Grove Playhouse |
+| Producer | AE Hotchner, Cy Coleman, Michael M Weatherly, William H. Kessler, Jr. |
 | advertising | Grey Entertainment & Media |
 | associate producer | Robert R Larsen |
 | casting | Don Pemrick |
@@ -408,18 +570,35 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Victor Lukas |
+| Production Stage Manager | Mary Porter Hall |
+| Stage Manager | John C McNamara |
 | assistant stage manager | Victor Lukas |
 | production stage manager | Mary Porter Hall |
 | stage manager | John C McNamara |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | David Finck |
+| Cello | Arnold Schween, Marisol Espada |
+| Guitar | Bob Rose |
+| Keyboards | David Pogue, Donald Sosin, Lee Musiker |
+| Percussion | Dave Ratajczak |
+| Reeds | Ken Hitchcock |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | AE Hotchner |
+| Conducted | David Pogue |
+| Dance Captain | Terri White |
+| In Association with | Raymond J Greenwald |
+| Lyrics | AE Hotchner, Cy Coleman |
+| Music | Cy Coleman |
+| Music Contractor | John Miller |
 | bookwriter | A E Hotchner |
 | dance captain | Terri White |
 | music contractor | John Miller |
@@ -463,14 +642,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

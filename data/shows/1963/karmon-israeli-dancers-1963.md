@@ -29,7 +29,14 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Performer"
+      performer: "Karmon Dancers"
+      person_id: "61949"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -38,8 +45,24 @@ people:
       role: "director"
       name: "Jonathan Karmon"
       person_id: "59153"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Jonathan Karmon"
+      person_id: "59153"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jonathan Karmon"
+      person_id: "59153"
+    - department: "direction"
+      role: "General Director"
+      name: "Gil Shiva"
+      person_id: "pbp-gilshiva"
     - department: "design"
       role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -49,7 +72,13 @@ people:
     - role: "producer (by arrangement with)"
       name: "Gustave Verne"
       person_id: "42284"
-  crew: []
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+  crew:
+    - role: "Stage Manager"
+      name: "George Quick"
+      person_id: "39271"
   orchestra: []
   replacements: []
 box_office:
@@ -81,16 +110,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -116,6 +142,7 @@ sources:
 | --- | --- |
 | Opened | 1963-05-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-06-08 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -129,11 +156,19 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Performer | Karmon Dancers |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -143,25 +178,35 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Jonathan Karmon |
+| Choreographer | Jonathan Karmon |
+| General Director | Gil Shiva |
 | director | Jonathan Karmon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| Press Representative | David P Rothenberg |
+| Producer | Alexander H Cohen |
 | general manager | Roy A Somlyo |
 | producer | Alexander H Cohen |
 | producer (by arrangement with) | Gustave Verne |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | George Quick |
 
 ## Orchestra
 
@@ -169,7 +214,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced by Arrangement with | Gabriel Katzka, Gustave Verne |
 
 ## Box Office
 
@@ -190,17 +237,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

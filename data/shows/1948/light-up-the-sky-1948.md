@@ -121,12 +121,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Peter Sloan"
+      performer: "Barry Nelson"
+      person_id: "90489"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "direction"
+      role: "Director"
       name: "Moss Hart"
       person_id: "81986"
     - department: "design"
@@ -137,10 +148,28 @@ people:
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Fur Designer"
+      name: "Maximilian"
+      person_id: "pbp-maximilian"
   producers:
     - role: "producer"
       name: "Joseph M Hyman"
       person_id: "59794"
+    - role: "Producer"
+      name: "Joseph M Hyman"
+      person_id: "59794"
+    - role: "Producer"
+      name: "Bernard Hart"
+      person_id: "9612"
   crew:
     - role: "general stage manager"
       name: "Don Hershey"
@@ -148,6 +177,12 @@ people:
     - role: "stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "General Stage Manager"
+      name: "Don Hershey"
+      person_id: "23990"
+    - role: "Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
   orchestra: []
   replacements: []
 box_office:
@@ -219,6 +254,7 @@ The play was selected as one of the best plays of 1948-1949, with an excerpted v
 | --- | --- |
 | Opened | 1948-11-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-05-21 |
 | Performances | 214 |
 | Intermissions | 0 |
@@ -242,6 +278,7 @@ No pre-Broadway engagement recorded.
 | Miss Lowell | Jane Middleton |
 | Owen Turner | Philip Ober |
 | Peter Sloan | Barry Nelson |
+| Peter Sloan | Barry Nelson |
 | Sidney Black | Sam Levene |
 | Stella Livingston | Phyllis Povah |
 | Sven | S Oakland |
@@ -254,6 +291,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,12 +303,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Moss Hart |
 | director | Moss Hart |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Fur Designer | Maximilian |
+| Scenic Design | Frederick Fox |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Frederick Fox |
 
@@ -275,6 +320,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Press Representative | Michael O'Shea |
+| Company Press Representive | Dick Williams |
+| General Manager | Al Goldin |
+| General Press Representative | Bill Doll |
+| Producer | Bernard Hart, Joseph M Hyman |
 | advertising | Lawrence Weiner |
 | company press representative | Dick Williams |
 | general manager | Al Goldin |
@@ -285,6 +336,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Don Hershey |
+| Stage Manager | Terence J. Little |
 | general stage manager | Don Hershey |
 | stage manager | Terence Little |
 
@@ -296,6 +349,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Moss Hart |
 | playwright | Moss Hart |
 | production assistant | Ann Brooks Oakman |
 | theatre owner / operator | Magoro Operating Corporation |

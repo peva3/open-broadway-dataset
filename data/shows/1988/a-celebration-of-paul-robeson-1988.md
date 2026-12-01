@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1988-10-30"
       end: "1988-10-30"
@@ -58,6 +58,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Dance Theatre of Harlem"
+      person_id: "pbp-dancetheatreofharlem"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -66,6 +73,15 @@ people:
     - role: "producer"
       name: "Joseph Papp"
       person_id: "59906"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Producer"
+      name: "William Greaves"
+      person_id: "110705"
+    - role: "Producer"
+      name: "Paul Robeson, Jr."
+      person_id: "pbp-paulrobesonjr"
   crew: []
   orchestra: []
   replacements: []
@@ -123,7 +139,7 @@ sources:
 
 # A Celebration of Paul Robeson
 
-*Original production · opened 30 October 1988 at the Shubert Theatre (Broadway), New York*
+*Original production · opened 30 October 1988 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -131,11 +147,12 @@ sources:
 | --- | --- |
 | Opened | 1988-10-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1988-10-30 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -150,12 +167,17 @@ No pre-Broadway engagement recorded.
 | Performer | Bill Cosby |
 | Performer | Earle Hyman |
 | Performer | Ossie Davis |
+| Performer | Dance Theatre of Harlem |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -173,6 +195,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph Papp, Paul Robeson, Jr., William Greaves |
 | producer | Joseph Papp |
 
 ## Stage Crew

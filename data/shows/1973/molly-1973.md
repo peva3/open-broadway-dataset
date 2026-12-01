@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-09-27"
   opening: "1973-11-01"
   closing: "1973-12-29"
 counts:
-  previews: null
+  previews: 40
   performances: 68
   intermissions: 1
 runtime_minutes: null
@@ -219,7 +219,80 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sheala"
+      performer: "Linda Rose"
+      person_id: "pbp-lindarose"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Belle Seidenschneer; Mrs. Bloom; Mrs. Frazini; Mrs. Kramer; Mrs. Sullivan"
+      performer: "Toni Darnay"
+      person_id: "105791"
+      covers: null
+      start: null
+      end: null
+    - character: "Cousin Simon; Uncle David"
+      performer: "Martin Garner"
+      person_id: "75256"
+      covers: null
+      start: null
+      end: null
+    - character: "Sammy"
+      performer: "Bob Heath"
+      person_id: "12023"
+      covers: null
+      start: null
+      end: null
+    - character: "Jake"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Sullivan"
+      performer: "Don Percassi"
+      person_id: "24063"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosalie"
+      performer: "Ellie Smith"
+      person_id: "30041"
+      covers: null
+      start: null
+      end: null
+    - character: "Molly"
+      performer: "Molly Stark"
+      person_id: "81571"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael Stone"
+      performer: "Gerald Teijelo"
+      person_id: "39949"
+      covers: null
+      start: null
+      end: null
+    - character: "Filomena Frazini"
+      performer: "Suzanne Walker"
+      person_id: "102397"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing Dancer"
+      performer: "Mimi B Wallace"
+      person_id: "80165"
+      covers: null
+      start: null
+      end: null
+    - character: "Stella Hazelcorn"
+      performer: "Miriam Welch"
+      person_id: "80452"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -247,6 +320,22 @@ people:
       role: "assistant conductor"
       name: "Woody Kessler"
       person_id: "112116"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jerry Goldberg"
+      person_id: "54933"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Woody Kessler"
+      person_id: "112116"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Eddie Sauter"
+      person_id: "26814"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jerry Goldberg"
+      person_id: "54933"
     - department: "direction"
       role: "director"
       name: "Alan Arkin"
@@ -259,6 +348,18 @@ people:
       role: "assistant to the choreographer"
       name: "Jay Fox"
       person_id: "53273"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Arkin"
+      person_id: "1751"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Grover Dale"
+      person_id: "42124"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Aaron"
+      person_id: "87410"
     - department: "design"
       role: "costume designer"
       name: "Carrie F Robbins"
@@ -279,6 +380,26 @@ people:
       role: "hair designer"
       name: "Randy Coronato"
       person_id: "91356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marsha L Eck"
+      person_id: "74950"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Hair Design"
+      name: "Randy Coronato"
+      person_id: "91356"
   producers:
     - role: "producer (in association with)"
       name: "Complex IV"
@@ -292,6 +413,24 @@ people:
     - role: "associate producer"
       name: "Richard Vonella"
       person_id: "93227"
+    - role: "Producer"
+      name: "Don Saxon"
+      person_id: "24098"
+    - role: "Producer"
+      name: "Don Kaufman"
+      person_id: "pbp-donkaufman"
+    - role: "Producer"
+      name: "George Daley"
+      person_id: "pbp-georgedaley"
+    - role: "Associate Producer"
+      name: "Larry Fallon"
+      person_id: "64689"
+    - role: "Associate Producer"
+      name: "Richard Vonella"
+      person_id: "93227"
+    - role: "Co - Producer"
+      name: "Larry Spellman"
+      person_id: "64802"
   crew:
     - role: "assistant stage manager"
       name: "Gerald Teijelo"
@@ -302,8 +441,21 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "Jean Weigel"
+      person_id: "53804"
+    - role: "Assistant Stage Manager"
+      name: "Gerald Teijelo"
+      person_id: "39949"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Toni Darnay"
+      person_id: "105791"
+      character: "Belle Seidenschneer"
 box_office:
   source: null
   first_week: null
@@ -333,11 +485,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -372,7 +521,8 @@ Molly is a musical with lyrics by Leonard Adelson and Mack David and music by Je
 | Field | Value |
 | --- | --- |
 | Opened | 1973-11-01 |
-| Previewed from | — |
+| Previewed from | 1973-09-27 |
+| Previews | 40 |
 | Closed | 1973-12-29 |
 | Performances | 68 |
 | Intermissions | 1 |
@@ -408,6 +558,7 @@ No pre-Broadway engagement recorded.
 | Rosalie | Lisa Rochelle |
 | Sammy | Daniel Fortus |
 | Sarah | Miriam Welch |
+| Sheala | Linda Rose |
 | Skeeter | Don Bonnell |
 | Stella Hazelcorn | Connie Day |
 | Swing Dancer | Mimi Wallace |
@@ -420,12 +571,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Belle Seidenschneer; Mrs. Bloom; Mrs. Frazini; Mrs. Kramer; Mrs. Sullivan | Toni Darnay | Understudy/Swing |
+| Cousin Simon; Uncle David | Martin Garner | Understudy/Swing |
+| Filomena Frazini | Suzanne Walker | Understudy/Swing |
+| Jake | Mitchell Jason | Understudy/Swing |
+| Michael Stone | Gerald Teijelo | Understudy/Swing |
+| Molly | Molly Stark | Understudy/Swing |
+| Mr. Sullivan | Don Percassi | Understudy/Swing |
+| Rosalie | Ellie Smith | Understudy/Swing |
+| Sammy | Bob Heath | Understudy/Swing |
+| Stella Hazelcorn | Miriam Welch | Understudy/Swing |
+| Swing Dancer | Mimi B Wallace | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Belle Seidenschneer | Toni Darnay | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Woody Kessler |
+| Musical Director | Jerry Goldberg |
+| Orchestrator | Eddie Sauter |
+| Vocal Arrangements | Jerry Goldberg |
 | assistant conductor | Woody Kessler |
 | composer | Jerry Livingston |
 | dance music arranger | Arnold Gross |
@@ -437,6 +610,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Grover Dale |
+| Director | Alan Arkin, Paul Aaron |
 | assistant to the choreographer | Jay Fox |
 | choreographer | Grover Dale |
 | director | Alan Arkin |
@@ -445,6 +620,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Hair Design | Randy Coronato |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Marsha L Eck |
+| Sound Design | Gary Harris |
 | costume designer | Carrie F Robbins |
 | hair designer | Randy Coronato |
 | lighting designer | Jules Fisher |
@@ -455,6 +635,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Associate Producer | Larry Fallon, Richard Vonella |
+| Co - Producer | Larry Spellman |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | Saul Richman |
+| Producer | Don Kaufman, Don Saxon, George Daley |
 | advertising | Matthew Serino |
 | associate producer | Richard Vonella |
 | general manager | Paul B Berkowsky |
@@ -467,6 +653,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gerald Teijelo |
+| Production Stage Manager | Martin Gold |
+| Stage Manager | Jean Weigel |
 | assistant stage manager | Gerald Teijelo |
 | production stage manager | Martin Gold |
 | stage manager | Jean Weigel |
@@ -479,6 +668,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on characters from "The Goldbergs" | Gertrude Berg |
+| Book | Leonard Adelson, Louis Garfinkle |
+| Dance Arrangements | Arnold Gross |
+| Dance Captain | Don Bonnell |
+| Lyrics | Leonard Adelson, Mack David |
+| Music | Jerry Livingston |
+| Music Consultant | Ronald Snyder |
+| Photographer | Zodiac |
+| Produced in association with | Complex IV |
 | assistant to miss eck | Robert Hoppe |
 | assistant to mr. aaron | Michael Zande |
 | assistant to mr. coronato | Joe Blitz |
@@ -507,8 +705,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -516,7 +712,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

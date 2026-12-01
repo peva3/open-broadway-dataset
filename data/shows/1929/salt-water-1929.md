@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-26"
-  closing: null
+  closing: "1930-02-01"
 counts:
   previews: null
   performances: 87
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1929-11-26"
-      end: null
+      end: "1930-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -115,7 +115,14 @@ people:
       role: "director (staging)"
       name: "John Golden"
       person_id: "57569"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "John Golden"
+      person_id: "57569"
+  producers:
+    - role: "Producer"
+      name: "John Golden"
+      person_id: "57569"
   crew: []
   orchestra: []
   replacements: []
@@ -152,7 +159,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -182,12 +188,13 @@ sources:
 | --- | --- |
 | Opened | 1929-11-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-02-01 |
 | Performances | 87 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -215,6 +222,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,6 +234,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Golden |
 | director (staging) | John Golden |
 
 ## Design
@@ -231,7 +243,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | John Golden |
 
 ## Stage Crew
 
@@ -243,7 +257,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Daniel Jarrett |
 
 ## Box Office
 
@@ -263,7 +279,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1944-05-18"
       end: "1944-06-10"
@@ -386,6 +386,30 @@ people:
       role: "musical director"
       name: "Max Meth"
       person_id: "77372"
+    - department: "music"
+      role: "Conductor"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Orchestration"
+      name: "H Clay Warnick"
+      person_id: "42547"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "H Clay Warnick"
+      person_id: "42547"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestration"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -398,6 +422,18 @@ people:
       role: "director"
       name: "Richard Kollmar"
       person_id: "92886"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Kollmar"
+      person_id: "92886"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Tap Choreography"
+      name: "Henry LeTang"
+      person_id: "46233"
     - department: "design"
       role: "costume designer"
       name: "Miles White"
@@ -406,7 +442,18 @@ people:
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+  producers:
+    - role: "Producer"
+      name: "Richard Kollmar"
+      person_id: "92886"
   crew: []
   orchestra: []
   replacements: []
@@ -464,7 +511,7 @@ sources:
 
 # Dream With Music
 
-*Original musical · opened 18 May 1944 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 18 May 1944 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -472,11 +519,12 @@ sources:
 | --- | --- |
 | Opened | 1944-05-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-06-10 |
 | Performances | 28 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -542,10 +590,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Max Meth |
+| Orchestration | H Clay Warnick, Hans Spialek, Robert Russell Bennett, Ted Royal |
+| Vocal Arrangements | H Clay Warnick |
 | composer | Clay Warnick |
 | lyricist | Edward Eager |
 | musical director | Max Meth |
@@ -555,6 +610,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Director | Richard Kollmar |
+| Tap Choreography | Henry LeTang |
 | choreographer | George Balanchine |
 | choreographer (tap choreography) | Henry LeTang |
 | director | Richard Kollmar |
@@ -563,12 +621,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Scenic Design | Stewart Chaney |
 | costume designer | Miles White |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Richard Kollmar |
 
 ## Stage Crew
 
@@ -582,6 +644,71 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Twin | Lois Barnes, Lucille Barnes |
+| Aladdin | Ronald Graham |
+| Aladdin's Aide | William Weber |
+| Book | Ben Roberts, Dorothy Kilgallen, Sidney Sheldon |
+| Candy Salesman | Bill Jones |
+| Caryatid | Beatrice Griffith, Bonita Purdue, Gladys Pollard, Mae Francis, Roseler Joynes, Rosemary Mitchell |
+| Chinese Masseur | Jerry Ross |
+| Corps de Ballet | Betty Clair, Carmelita Lanza, Dee Turnell, Dorothy DeMolina, Georgia Hiden, Jacqueline Cezanne, Jerry Ross, Larry Evers, Margaret Murray, Parker Wilson, Toni Stuart, William Weber |
+| Day | Peter Birch |
+| Dinah | Vera Zorina |
+| Ella | Betty Allen |
+| Ermine | Lucille Barnes |
+| Fakir | Michael Kozak |
+| First Hot One | Sunny Rice |
+| Fispah | Jane Hetherington |
+| Genie | Dave Ballard |
+| Guard | Jerry Ross, Larry Evers, Parker Wilson, William Weber |
+| Hispah | Janie Janvier |
+| I.J. | Robert Beam |
+| Jasmin | Joy Hodges |
+| Kispah | Donna Devel |
+| Lamb | Dorothy Babb |
+| Leopard | Lois Barnes |
+| Lion | Peter Birch |
+| Lyrics | Edward Eager |
+| Marian | Joy Hodges |
+| Michael | Ronald Graham |
+| Mispah | Marcella Howard |
+| Monkey | Jerry Ross |
+| Mouse | Buddy Douglas |
+| Mr. Owl | Byron Milligan |
+| Mr. Panda | Ralph Bunker |
+| Mrs. Fox | Jane Hetherington |
+| Mrs. Lion | Janie Janvier |
+| Mrs. Owl | Marcella Howard |
+| Mrs. Panda | Dixie Roberts |
+| Mrs. Sinbad | Betty Allen |
+| Music | H Clay Warnick |
+| Musical Instrument Merchant | John Panter |
+| Night | Sunny Rice |
+| Penguin | William Weber |
+| Perfume Merchant | Robert Beam |
+| Rabbit | Donna Devel |
+| Rispah | Lois Barnes |
+| Robert | Robert Brink |
+| Rug Merchant | Ray Cook |
+| Sand Diviner | Ralph Bunker |
+| Scheherazade | Vera Zorina |
+| Second Hot One | Dixie Roberts |
+| Sinbad | Leonard Elliott |
+| Singer | Bill Jones, Byron Milligan, Donna Devel, Jane Hetherington, Janie Janvier, Lois Barnes, Lucille Barnes, Marcella Howard, Michael Kozak, Ray Cook, Robert Beam |
+| Snake Charmer | Byron Milligan |
+| Sultan | Robert Brink |
+| Tap Specialist | Dixie Roberts, Dolores Milan, Dorothy Babb, Mavis Mims, Sunny Rice, Tari Vance |
+| The Blonde One | Dee Turnell |
+| The Little One | Dorothy Babb |
+| The One With the Pug Nose | Tari Vance |
+| The Slender One | Mavis Mims |
+| The Tall One | Dolores Milan |
+| Tiger | Michael Kozak |
+| Tispah | Lucille Barnes |
+| Unicorn | Bill Jones |
+| Wazier | Alex Rotov |
+| Western Union Boy | Alex Rotov |
+| Wolf | Ray Cook |
 | bookwriter | Sidney Shelton |
 
 ## Box Office

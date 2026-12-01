@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-08-11"
   opening: "1992-08-26"
   closing: "1992-10-04"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1992-08-26"
       end: "1992-10-04"
@@ -177,7 +177,139 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Anna Karenina"
+      performer: "Ann Crumb"
+      person_id: "5231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Alexis Vronsky"
+      performer: "Scott Wentworth"
+      person_id: "99085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Korunsky; Man at Party; Peasant"
+      performer: "Gabriel Barre"
+      person_id: "37425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Extra"
+      performer: "Jeremy Black"
+      person_id: "54711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Elizabeth Tversky \"Betsey\""
+      performer: "Jo Ann Cunningham"
+      person_id: "55737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constantine Levin"
+      performer: "Gregg Edelman"
+      person_id: "41933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dunyasha; Woman at Party"
+      performer: "Naz Edwards"
+      person_id: "83997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard at the Station; Man at the Ball; Vasily"
+      performer: "Larry Hansen"
+      person_id: "64716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Stephen Oblonsky \"Stiva\""
+      performer: "Jerry Lanning"
+      person_id: "54962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gina; Masha"
+      performer: "Amelia Prentice"
+      person_id: "4272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Basso; Fyodor; Levin's foreman; Train Conductor"
+      performer: "David Pursley"
+      person_id: "22166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Finance Minister; Man at the Ball; Prince Yashvin"
+      performer: "Ray Wills"
+      person_id: "91650"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Jonathan Cerullo"
+      person_id: "pbp-jonathancerullo"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Audrey Lavine"
+      person_id: "7627"
+      covers: null
+      start: null
+      end: null
+    - character: "Constantine Levin"
+      performer: "Gabriel Barre"
+      person_id: "37425"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Karenina"
+      performer: "Melissa Errico"
+      person_id: "78097"
+      covers: null
+      start: null
+      end: null
+    - character: "Nicolai Karenin"
+      performer: "Larry Hansen"
+      person_id: "64716"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Kitty Scherbatsky"
+      performer: "Amelia Prentice"
+      person_id: "4272"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Stephen Oblonsky \"Stiva\""
+      performer: "David Pursley"
+      person_id: "22166"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Alexis Vronsky"
+      performer: "Ray Wills"
+      person_id: "91650"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -201,6 +333,18 @@ people:
       role: "orchestrator"
       name: "Peter Matz"
       person_id: "89326"
+    - department: "music"
+      role: "Musical Director"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Peter Matz"
+      person_id: "89326"
     - department: "direction"
       role: "circle in the square director of development"
       name: "Craig Raia"
@@ -213,6 +357,30 @@ people:
       role: "director"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Musical Sequences Staging"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jonathan Cerullo"
+      person_id: "pbp-jonathancerullo"
+    - department: "direction"
+      role: "Circle in the Square Director of Development"
+      name: "Craig Raia"
+      person_id: "19986"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Robert A Buckley"
+      person_id: "93662"
     - department: "design"
       role: "costume designer"
       name: "Carrie Robbins"
@@ -233,7 +401,30 @@ people:
       role: "hair designer"
       name: "Michael T Costain"
       person_id: "79222"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Morgan"
+      person_id: "51938"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fox and Perla"
+      person_id: "34477"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michael T Costain"
+      person_id: "79222"
+  producers:
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Jack Gianino"
@@ -241,6 +432,12 @@ people:
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
   orchestra: []
   replacements: []
 box_office:
@@ -371,11 +568,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -402,7 +597,7 @@ sources:
 
 # Anna Karenina
 
-*Original musical · opened 26 August 1992 at the Circle in the Square (Broadway), New York*
+*Original musical · opened 26 August 1992 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -414,12 +609,13 @@ Based on the classic 1877 Leo Tolstoy novel of the same name, it focuses on the 
 | Field | Value |
 | --- | --- |
 | Opened | 1992-08-26 |
-| Previewed from | — |
+| Previewed from | 1992-08-11 |
+| Previews | unknown |
 | Closed | 1992-10-04 |
 | Performances | 46 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -430,9 +626,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Anna Karenina | Ann Crumb |
 | Annushka | Darcy Pulliam |
+| Basso; Fyodor; Levin's foreman; Train Conductor | David Pursley |
+| Constantine Levin | Gregg Edelman |
+| Count Alexis Vronsky | Scott Wentworth |
+| Dunyasha; Woman at Party | Naz Edwards |
 | Extra | Billy Hipkins |
+| Extra | Jeremy Black |
 | Finance Minister | Ray Wills |
+| Finance Minister; Man at the Ball; Prince Yashvin | Ray Wills |
+| Gina; Masha | Amelia Prentice |
+| Guard at the Station; Man at the Ball; Vasily | Larry Hansen |
+| Korunsky; Man at Party; Peasant | Gabriel Barre |
 | Levin's foreman | David Pursley |
 | Nicolai Karenin | John Cunningham |
 | Peasant | Gabriel Barre |
@@ -447,7 +653,9 @@ No pre-Broadway engagement recorded.
 | Performer | Audrey Lavine |
 | Performer | Scott Wentworth |
 | Prince Stephen Oblonsky | Jerry Lanning |
+| Prince Stephen Oblonsky "Stiva" | Jerry Lanning |
 | Princess Elizabeth Tversky | Jo Ann Cunningham |
+| Princess Elizabeth Tversky "Betsey" | Jo Ann Cunningham |
 | Princess Kitty Scherbatsky | Melissa Errico |
 | Seryozha Karenin | Erik Houston Saari |
 | Woman at Party | Naz Edwards |
@@ -456,12 +664,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Karenina | Melissa Errico | Understudy/Swing |
+| Constantine Levin | Gabriel Barre | Understudy/Swing |
+| Count Alexis Vronsky | Ray Wills | Understudy/Swing |
+| Nicolai Karenin | Larry Hansen | Understudy/Swing |
+| Prince Stephen Oblonsky "Stiva" | David Pursley | Understudy/Swing |
+| Princess Kitty Scherbatsky | Amelia Prentice | Understudy/Swing |
+| Swing | Audrey Lavine | Understudy/Swing |
+| Swing | Jonathan Cerullo | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Nicholas Archer |
+| Music Orchestrations | Peter Matz |
+| Musical Director | Nicholas Archer |
 | assistant conductor | David Geist |
 | composer | Daniel Levine |
 | lyricist | Peter Kellogg |
@@ -472,6 +696,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Associate Choreographer | Jonathan Cerullo |
+| Circle in the Square Director of Development | Craig Raia |
+| Director | Theodore Mann |
+| Managing Director | Robert A Buckley |
+| Musical Sequences Staging | Patricia Birch |
 | associate choreographer | Jonathan Stuart Cerullo |
 | circle in the square director of development | Craig Raia |
 | director | Theodore Mann |
@@ -480,6 +710,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Hair Design | Michael T Costain |
+| Lighting Design | Mary Jo Dondlinger |
+| Scenic Design | James Morgan |
+| Sound Design | Fox and Perla |
 | costume designer | Carrie Robbins |
 | hair designer | Michael T Costain |
 | lighting designer | Mary Jo Dondlinger |
@@ -490,6 +725,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Alycia Aumuller, Judy Henderson |
+| Circle in the Square Advertising | The Golden Group |
+| Circle in the Square Press Agent | Maria Somma |
+| Company Manager | Susan Elrod |
+| Producer | Circle in the Square |
 | casting | Judy Henderson |
 | circle in the square advertising | The Golden Group |
 | circle in the square press agent | Maria Somma |
@@ -499,6 +739,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Wm. Hare |
+| Stage Manager | Jack Gianino |
 | production stage manager | Hare |
 | stage manager | Jack Gianino |
 
@@ -510,6 +752,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the novel by | Leo Nikolayevitch Tolstoy |
+| Book | Peter Kellogg |
+| Dance Arrangements | Nicholas Archer |
+| Dance Captain | Jonathan Cerullo |
+| Dramaturg | Nancy Bosco |
+| Lyrics | Peter Kellogg |
+| Music | Daniel Levine |
+| Musical Coordinator | Seymour Red Press |
 | dramaturg | Nancy Bosco |
 | musical coordinator | "Red" Seymour Press |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -556,13 +806,10 @@ Anna's choice of love over duty leads to tragedy:  Her affair with Vronsky is re
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

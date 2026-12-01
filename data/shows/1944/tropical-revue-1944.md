@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1944-12-26"
-  closing: null
+  closing: "1943-11-15"
 counts:
   previews: null
   performances: 24
@@ -22,14 +22,49 @@ venues:
     - name: "New Century Theatre"
       city: "New York"
       start: "1944-12-26"
-      end: null
+      end: "1943-11-15"
       note: null
   pre_broadway:
     flagged: false
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Unnamed role"
+      performer: "Lucille Ellis"
+      person_id: "69878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "La Verne French"
+      person_id: "64457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tommy Gomez"
+      person_id: "105727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Claude Marchant"
+      person_id: "18796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lavinia Williams"
+      person_id: "65236"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -38,8 +73,15 @@ people:
       role: "director"
       name: "Katherine Dunham"
       person_id: "62242"
+    - department: "direction"
+      role: "Director"
+      name: "Katherine Dunham"
+      person_id: "62242"
   producers:
     - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
       name: "S Hurok"
       person_id: "97617"
   crew: []
@@ -74,14 +116,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -110,12 +149,13 @@ sources:
 | --- | --- |
 | Opened | 1944-12-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1943-11-15 |
 | Performances | 24 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | New Century Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -123,11 +163,23 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Unnamed role | Tommy Gomez |
+| Unnamed role | Claude Marchant |
+| Unnamed role | La Verne French |
+| Unnamed role | Lavinia Williams |
+| Unnamed role | Lucille Ellis |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -137,6 +189,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Katherine Dunham |
 | director | Katherine Dunham |
 
 ## Design
@@ -147,6 +200,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | S Hurok |
 | producer | S Hurok |
 
 ## Stage Crew
@@ -179,9 +233,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -191,7 +243,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

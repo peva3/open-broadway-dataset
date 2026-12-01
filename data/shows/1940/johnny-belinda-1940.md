@@ -184,6 +184,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Andy McPhearson; Mountie"
+      performer: "Beau Tilden"
+      person_id: "8943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Tidmarsh"
+      performer: "John Lynds"
+      person_id: "58012"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,11 +206,26 @@ people:
       role: "director"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+  producers:
+    - role: "Producer"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
   crew: []
   orchestra: []
   replacements: []
@@ -269,6 +298,7 @@ Johnny Belinda is a 1940 play by Elmer Blaney Harris, dealing with the then shoc
 | --- | --- |
 | Opened | 1940-09-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-06-21 |
 | Performances | 321 |
 | Intermissions | 0 |
@@ -285,6 +315,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andy McPhearson | Beau Tilden |
+| Andy McPhearson; Mountie | Beau Tilden |
 | Att'y General McKnight | Bram Nossen |
 | Belinda McDonald | Helen Craig |
 | Black McDonald | Louis Hector |
@@ -304,6 +335,7 @@ No pre-Broadway engagement recorded.
 | Mrs. McKee | Bertha Belmore |
 | Pacquet | Jules Epailly |
 | Reverend Tidmarsh | Jack Lynds |
+| Reverend Tidmarsh | John Lynds |
 | Stella Maguire | Jane Bancroft |
 | The Judge | Henry Mowbray |
 
@@ -313,6 +345,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -321,17 +357,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Wagstaff Gribble |
 | director | Harry Wagstaff Gribble |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Feder |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Harry Wagstaff Gribble |
 
 ## Stage Crew
 
@@ -345,6 +386,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Harris |
 | playwright | Elmer Harris |
 
 ## Box Office

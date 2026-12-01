@@ -13,8 +13,8 @@ dates:
   opening: "2014-04-03"
   closing: "2014-06-15"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 85
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -114,7 +114,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Lena Younger"
+      performer: "Michele Shay"
+      person_id: "79396"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth Younger"
+      performer: "Michelle Wilson"
+      person_id: "79456"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter Lee Younger; Bobo"
+      performer: "Billy Eugene Jones"
+      person_id: "11507"
+      covers: null
+      start: null
+      end: null
+    - character: "Travis Younger"
+      performer: "Darius Kaleb"
+      person_id: "pbp-dariuskaleb"
+      covers: null
+      start: null
+      end: null
+    - character: "Beneatha Younger"
+      performer: "Michelle Beck"
+      person_id: "pbp-michellebeck"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph Asagai; Moving Men"
+      performer: "Charlie Hudson III"
+      person_id: "17217"
+      covers: null
+      start: null
+      end: null
+    - character: "George Murchison"
+      performer: "Keith Eric Chappelle"
+      person_id: "62976"
+      covers: null
+      start: null
+      end: null
+    - character: "Karl Lindner"
+      performer: "Thomas Michael Hammond"
+      person_id: "104656"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,6 +170,14 @@ people:
       role: "director"
       name: "Kenny Leon"
       person_id: "63500"
+    - department: "direction"
+      role: "Director"
+      name: "Kenny Leon"
+      person_id: "63500"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kamilah Forbes"
+      person_id: "61729"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -134,6 +190,50 @@ people:
       role: "scenic designer"
       name: "Mark Thompson"
       person_id: "74821"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Design"
+      name: "Mia Neal"
+      person_id: "pbp-mianeal"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Andrew Cissna"
+      person_id: "pbp-andrewcissna"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant Wig Designer"
+      name: "Jalyn Riggleman"
+      person_id: "pbp-jalynriggleman"
   producers:
     - role: "producer"
       name: "Jhett Tolentino"
@@ -144,7 +244,70 @@ people:
     - role: "executive producer"
       name: "SD Wagner"
       person_id: "97695"
-  crew: []
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Heni Koenigsberg"
+      person_id: "pbp-henikoenigsberg"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Joan Raffe &amp; Jhett Tolentino"
+      person_id: "pbp-joanraffeampjhetttolentino"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Associate Producer"
+      name: "Joi Gresham"
+      person_id: "58994"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Narda Alcorn"
+      person_id: "83699"
+    - role: "Stage Manager"
+      name: "Michael P Zaleski"
+      person_id: "79040"
   orchestra: []
   replacements: []
 box_office:
@@ -325,12 +488,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -368,8 +528,9 @@ A Raisin in the Sun is a play by Lorraine Hansberry that debuted on Broadway in 
 | --- | --- |
 | Opened | 2014-04-03 |
 | Previewed from | 2014-03-08 |
+| Previews | 27 |
 | Closed | 2014-06-15 |
-| Performances | unknown |
+| Performances | 85 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
@@ -400,7 +561,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beneatha Younger | Michelle Beck | Understudy/Swing |
+| George Murchison | Keith Eric Chappelle | Understudy/Swing |
+| Joseph Asagai; Moving Men | Charlie Hudson III | Understudy/Swing |
+| Karl Lindner | Thomas Michael Hammond | Understudy/Swing |
+| Lena Younger | Michele Shay | Understudy/Swing |
+| Ruth Younger | Michelle Wilson | Understudy/Swing |
+| Travis Younger | Darius Kaleb | Understudy/Swing |
+| Walter Lee Younger; Bobo | Billy Eugene Jones | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -410,12 +584,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kamilah Forbes |
+| Director | Kenny Leon |
 | director | Kenny Leon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Andrew Cissna |
+| Assistant Sound Designer | Alex Neumann |
+| Assistant Wig Designer | Jalyn Riggleman |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Jen Schriever |
+| Associate Scenic Designer | Nancy Thun |
+| Associate Sound Designer | Drew Levy |
+| Costume Design | Ann Roth |
+| Hair Design | Mia Neal |
+| Lighting Design | Brian MacDevitt |
+| Sound Design | Scott Lehrer |
 | costume designer | Ann Roth |
 | lighting designer | Brian MacDevitt |
 | scenic designer | Mark Thompson |
@@ -424,13 +611,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Joi Gresham |
+| Casting | Heidi Griffiths |
+| Company Manager | Penelope Daulton |
+| Creative Advertising Design & Website | BLT Communications |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Marketing | Walker International Communications Group |
+| Press Representative | Amanda Kaus, Emily McGill, Philip Rinaldi |
+| Producer | Daryl Roth, Eli Bush, Heni Koenigsberg, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, TulchinBartner Productions |
 | associate producer | Joi Gresham |
 | executive producer | SD Wagner |
 | producer | Jhett Tolentino |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Narda Alcorn |
+| Stage Manager | Michael P Zaleski |
 
 ## Orchestra
 
@@ -440,6 +641,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Jason Dirden |
+| Fight Direction | Rick Sordelet |
+| General Management | Joey Parnes |
+| Music Curation | Branford Marsalis |
+| Playwright | Lorraine Hansberry |
+| Production Photographer | Brigitte Lacombe |
+| Set Design | Mark Thompson |
 | playwright | Lorraine Hansberry |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -489,13 +698,9 @@ Walter is oblivious to the stark contrast between George and Joseph: his pursuit
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

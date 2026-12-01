@@ -94,16 +94,37 @@ people:
       role: "director (staging)"
       name: "Richard Barr"
       person_id: "92496"
+    - department: "direction"
+      role: "Staging"
+      name: "Richard Barr"
+      person_id: "92496"
     - department: "design"
       role: "lighting designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
     - role: "producer"
       name: "Derrick Lynn Thomas"
       person_id: "23158"
+    - role: "Producer"
+      name: "David Heilweil"
+      person_id: "pbp-davidheilweil"
+    - role: "Producer"
+      name: "Derrick Lynn Thomas"
+      person_id: "23158"
   crew:
     - role: "stage manager"
+      name: "Clinton King"
+      person_id: "19167"
+    - role: "Stage Manager"
       name: "Clinton King"
       person_id: "19167"
   orchestra: []
@@ -177,6 +198,7 @@ The play was first produced on 21 April 1894 at the Avenue Theatre in London and
 | --- | --- |
 | Opened | 1950-10-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-01-21 |
 | Performances | 108 |
 | Intermissions | 0 |
@@ -207,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -215,24 +241,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Richard Barr |
 | director (staging) | Richard Barr |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | lighting designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | David Heilweil, Derrick Lynn Thomas |
 | producer | Derrick Lynn Thomas |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Clinton King |
 | stage manager | Clinton King |
 
 ## Orchestra
@@ -241,7 +272,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | George Bernard Shaw |
 
 ## Box Office
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-26"
-  closing: null
+  closing: "1929-06-08"
 counts:
   previews: null
   performances: 229
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1928-11-26"
-      end: null
+      end: "1929-06-08"
       note: null
   pre_broadway:
     flagged: false
@@ -114,12 +114,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Forrester"
+      person_id: "pbp-elizabethforrester"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beatrice Ames"
+      person_id: "8731"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Hopkins"
       person_id: "7072"
     - department: "design"
@@ -130,69 +148,35 @@ people:
       role: "scenic designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Design"
+      name: "Margaret Pemberton"
+      person_id: "72608"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1995-11-19"
-  last_week: "1996-01-14"
-  weeks: 9
-  total_gross: 741050
-  total_attendance: 30364
-  total_performances: 50
-  average_ticket: 24.41
-  average_capacity_pct: 63.0
-  best_week: "1995-12-31"
-  best_week_gross: 140813
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1995-11-19"
-      gross: 21750
-      attendance: 968
-      capacity_pct: 66.85
-      performances: 0
-    - week: "1995-11-26"
-      gross: 70533
-      attendance: 3304
-      capacity_pct: 57.04
-      performances: 0
-    - week: "1995-12-03"
-      gross: 82841
-      attendance: 3822
-      capacity_pct: 65.99
-      performances: 1
-    - week: "1995-12-10"
-      gross: 111325
-      attendance: 4893
-      capacity_pct: 84.48
-      performances: 8
-    - week: "1995-12-17"
-      gross: 94595
-      attendance: 4082
-      capacity_pct: 70.48
-      performances: 8
-    - week: "1995-12-24"
-      gross: 72134
-      attendance: 3111
-      capacity_pct: 53.71
-      performances: 8
-    - week: "1995-12-31"
-      gross: 140813
-      attendance: 3666
-      capacity_pct: 56.26
-      performances: 9
-    - week: "1996-01-07"
-      gross: 57059
-      attendance: 2518
-      capacity_pct: 43.47
-      performances: 8
-    - week: "1996-01-14"
-      gross: 90000
-      attendance: 4000
-      capacity_pct: 69.06
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Holiday (play)"
   url: "https://en.wikipedia.org/wiki/Holiday_%28play%29"
@@ -209,12 +193,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -231,9 +216,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Holiday
@@ -250,12 +232,13 @@ Holiday is a 1928 play by Philip Barry which was twice adapted to film. The orig
 | --- | --- |
 | Opened | 1928-11-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-06-08 |
 | Performances | 229 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -277,12 +260,18 @@ No pre-Broadway engagement recorded.
 | Nick Potter | Donald Ogden Stewart |
 | Seton Cram | Thaddeus Clancy |
 | Susan Potter | Barbara White |
+| Unnamed role | Beatrice Ames |
+| Unnamed role | Elizabeth Forrester |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -292,18 +281,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Hopkins |
 | director | Arthur Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Margaret Pemberton |
+| Scenic Design | Robert Edmond Jones |
 | costume designer | Margaret Pemberton |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hopkins |
 
 ## Stage Crew
 
@@ -317,25 +311,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Philip Barry |
 | playwright | Philip Barry |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 9 |
-| First report | 1995-11-19 |
-| Last report | 1996-01-14 |
-| Total gross | $741,050 |
-| Paid attendance | 30,364 |
-| Reported performances | 50 |
-| Average ticket | $24.41 |
-| Average capacity | 63.0% |
-| Best week | 1995-12-31 · $140,813 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -352,19 +334,18 @@ After Johnny makes $25,000, he plans to go away and enjoy life while he is still
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Holiday (play)](https://en.wikipedia.org/wiki/Holiday_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

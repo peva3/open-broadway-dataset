@@ -212,12 +212,156 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fourth Indian; The Doctor"
+      performer: "Richard Abbott"
+      person_id: "92457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ship's Steward; The Cure"
+      performer: "Norman Barrs"
+      person_id: "85358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henri; Second Indian"
+      performer: "Charles Chaplin Jr."
+      person_id: "16069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marsan; Priest"
+      performer: "Booth Colman"
+      person_id: "12461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hope Miller"
+      person_id: "47250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian Drummer; Second Workman"
+      performer: "Harold E Gordon"
+      person_id: "43259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfonso Lopez; Indian Dancer"
+      performer: "Phillip Gordon"
+      person_id: "89912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aristide; Third Indian"
+      performer: "Henry Guettel"
+      person_id: "46160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Irving Winter"
+      person_id: "48817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert; The Acrobat"
+      performer: "Charles Mayer"
+      person_id: "16711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifth Indian; First Workman"
+      performer: "Robert McCahon"
+      person_id: "94514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria; Young Mother"
+      performer: "Hope Miller"
+      person_id: "47250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Gendarme; First Seaman"
+      performer: "Gregory Morton"
+      person_id: "41995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Gendarme; Second Seaman"
+      performer: "Thomas Noyes"
+      person_id: "104679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child Passenger; French Child; Indian Child"
+      performer: "Sally Anne Parsons"
+      person_id: "97883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Laboucher; Ship's Officer"
+      performer: "Rene Paul"
+      person_id: "92160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifth Indian; Jean"
+      performer: "Roy Poole"
+      person_id: "96602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Modesto; M. Hufnagel"
+      performer: "Stefan Schnabel"
+      person_id: "101018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clothilde; Second Indian Woman; Young Woman"
+      performer: "Helen Seamon"
+      person_id: "45586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Indian Woman; Mille. Borotra"
+      performer: "Lili Valenty"
+      person_id: "67228"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Hume Cronyn"
+      person_id: "47793"
+    - department: "direction"
+      role: "Staging"
       name: "Hume Cronyn"
       person_id: "47793"
     - department: "design"
@@ -232,10 +376,28 @@ people:
       role: "scenic designer"
       name: "Wolfgang Roth"
       person_id: "112085"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Derro"
+      person_id: "57264"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Bernstein"
+      person_id: "92521"
   producers:
     - role: "producer"
       name: "Nancy Stern"
       person_id: "83596"
+    - role: "Producer"
+      name: "Nancy Stern"
+      person_id: "83596"
+    - role: "Producer"
+      name: "George Nichols III"
+      person_id: "39182"
   crew:
     - role: "general stage manager"
       name: "Stephan Eugene Cole"
@@ -243,6 +405,18 @@ people:
     - role: "stage manager"
       name: "Thomas Noyes"
       person_id: "104679"
+    - role: "Stage Manager"
+      name: "Henry Guettel"
+      person_id: "46160"
+    - role: "Stage Manager"
+      name: "Marguerite Lewis"
+      person_id: "72973"
+    - role: "Stage Manager"
+      name: "Thomas Noyes"
+      person_id: "104679"
+    - role: "General Stage Manager"
+      name: "Stephan Eugene Cole"
+      person_id: "101107"
   orchestra: []
   replacements: []
 box_office:
@@ -306,6 +480,7 @@ sources:
 | --- | --- |
 | Opened | 1950-03-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-04-08 |
 | Performances | 44 |
 | Intermissions | 0 |
@@ -323,28 +498,48 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Albert Plaschke | Milton Parsons |
 | Alfonso Lopez | Phillip Gordon |
+| Alfonso Lopez; Indian Dancer | Phillip Gordon |
 | Anselmo | Rick Jason |
 | Aristide | Henry Guettel |
+| Aristide; Third Indian | Henry Guettel |
+| Child Passenger; French Child; Indian Child | Sally Anne Parsons |
 | Chimene | Irene Moore |
+| Clothilde; Second Indian Woman; Young Woman | Helen Seamon |
 | Colonel Laboucher | Rene Paul |
+| Colonel Laboucher; Ship's Officer | Rene Paul |
+| Don Modesto; M. Hufnagel | Stefan Schnabel |
 | Fifth Indian | Robert McCahon |
 | Fifth Indian | Roy Poole |
+| Fifth Indian; First Workman | Robert McCahon |
+| Fifth Indian; Jean | Roy Poole |
+| First Gendarme; First Seaman | Gregory Morton |
 | First Indian Woman | Lili Valenty |
+| First Indian Woman; Mille. Borotra | Lili Valenty |
 | First Seaman | Gregory Morton |
+| Fourth Indian; The Doctor | Richard Abbott |
 | French Child | Sally Anne Parsons |
+| Henri; Second Indian | Charles Chaplin Jr. |
 | His Excellency, General Leonidas Erosa | Fredric March |
 | Indian Drummer | Harold E Gordon |
+| Indian Drummer; Second Workman | Harold E Gordon |
 | M. Hufnagel | Stefan Schnabel |
+| Maria; Young Mother | Hope Miller |
 | Marsan | Booth Colman |
+| Marsan; Priest | Booth Colman |
 | Miss Leonore Graves | Florence Eldridge |
 | Nurse | Marguerite Lewis |
 | Robert | Charles Mayer |
+| Robert; The Acrobat | Charles Mayer |
+| Second Gendarme; Second Seaman | Thomas Noyes |
 | Second Indian | Charles Chaplin Jr. |
 | Second Indian Woman | Helen Seamon |
 | Second Seaman | Thomas Noyes |
+| Ship's Steward; The Cure | Norman Barrs |
 | The Cure | Norman Barrs |
 | The Doctor | Richard Abbott |
 | The Dona Bebecita | Jacqueline Dalya |
+| Unnamed role | Hope Miller |
+| Unnamed role | Irving Winter |
 | Vitasse | Henry Lascoe |
 | Young Mother | Hope Miller |
 
@@ -354,6 +549,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -362,12 +561,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Hume Cronyn |
 | director (staging) | Hume Cronyn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Derro |
+| Lighting Design | Richard Bernstein |
+| Scenic Design | Wolfgang Roth |
 | costume designer | John Derro |
 | lighting designer | Richard Bernstein |
 | scenic designer | Wolfgang Roth |
@@ -376,12 +579,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Nichols III, Nancy Stern |
 | producer | Nancy Stern |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Stephan Eugene Cole |
+| Stage Manager | Henry Guettel, Marguerite Lewis, Thomas Noyes |
 | general stage manager | Stephan Eugene Cole |
 | stage manager | Thomas Noyes |
 
@@ -393,6 +599,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Novel By | Ludwig Bemelmans |
+| Writer | Elaine Ryan |
 | playwright | Elaine Ryan |
 | production assistant | Marjorie Winfield |
 

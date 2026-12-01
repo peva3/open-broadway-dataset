@@ -982,6 +982,335 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Courtier; Henchman"
+      performer: "Fred Barrie"
+      person_id: "36301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joshua; Reuben"
+      performer: "Robert Bentley"
+      person_id: "93762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth; The Ghost of Ruth"
+      performer: "Katherine Carrington"
+      person_id: "62221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifth Pious Man; Samuel"
+      performer: "Bennett Challis"
+      person_id: "9470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaron; Shimon"
+      performer: "Noel Cravat"
+      person_id: "85089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Dark Angel; The Voice of God"
+      performer: "Ben Cutler"
+      person_id: "9161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan; Eliezer"
+      performer: "Carl Formes"
+      person_id: "14271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David's Comrade; Levi"
+      performer: "Paul Hammond"
+      person_id: "87667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boaz; Jacob"
+      performer: "Ralph Jameson"
+      person_id: "91095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sentinel; Issachar; The King's Messenger"
+      performer: "Starr West Jones"
+      person_id: "101004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Dark Angel; White Angel"
+      performer: "Edward Kane"
+      person_id: "28032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Reaper; Ninth Pious Man; Zebulon"
+      performer: "Kurt Kasznar"
+      person_id: "64222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eighth Pious Man; Jonathan"
+      performer: "Hal Kingsley"
+      person_id: "42907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naomi; Sarah"
+      performer: "Bertha Kunz Baker"
+      person_id: "10003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miriam; The Witch of Endor"
+      performer: "Lotte Lenya"
+      person_id: "68807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judah; The Angel of Death; The Dark Angel"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Juggler; The Priestess of the Golden Calf"
+      performer: "Florence Meyer"
+      person_id: "34172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Taskmaster; Uriah"
+      performer: "Raymond Miller"
+      person_id: "91766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soul of Moses; The Voice; Voice of a Cherub"
+      performer: "Tommy Mott"
+      person_id: "pbp-tommymott"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel; The Ghost of Rachel"
+      performer: "Sarah Osnath Halevy"
+      person_id: "98780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sixth Pious Man"
+      performer: "Cassius C Quinby"
+      person_id: "15280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Solomon; The White Angel"
+      performer: "John Uppman"
+      person_id: "58712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isaac"
+      performer: "Dick Van Patten"
+      person_id: "23535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David; Joseph; King David"
+      performer: "Earl Weatherford"
+      person_id: "26452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mr. Adams"
+      person_id: "pbp-mradams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Bernbaum"
+      person_id: "pbp-missbernbaum"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Boone"
+      person_id: "pbp-missboone"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mr. Brock"
+      person_id: "pbp-mrbrock"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mr. Brooke"
+      person_id: "pbp-mrbrooke"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mr. Budd"
+      person_id: "pbp-mrbudd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mr. Burns"
+      person_id: "pbp-mrburns"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Castle"
+      person_id: "pbp-misscastle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Coates"
+      person_id: "pbp-misscoates"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Cooper"
+      person_id: "pbp-misscooper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lola Curtis"
+      person_id: "68406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Reilly Dewey"
+      person_id: "pbp-missreillydewey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Druce"
+      person_id: "pbp-missdruce"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Elliott"
+      person_id: "110566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marie Gattman"
+      person_id: "pbp-mariegattman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Heller"
+      person_id: "pbp-missheller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Hellman"
+      person_id: "pbp-misshellman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Lester"
+      person_id: "pbp-misslester"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Lyons"
+      person_id: "pbp-misslyons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Petcheski"
+      person_id: "pbp-misspetcheski"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Quimby"
+      person_id: "pbp-missquimby"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Romaine"
+      person_id: "pbp-missromaine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miss Woodfin"
+      person_id: "pbp-misswoodfin"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -998,6 +1327,18 @@ people:
       role: "composer"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "music"
+      role: "Musical Director"
+      name: "Isaac Van Grove"
+      person_id: "48867"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "music"
+      role: "Conductor"
+      name: "Harry Horner"
+      person_id: "99427"
     - department: "direction"
       role: "choreographer"
       name: "Benjamin Zemach"
@@ -1006,12 +1347,38 @@ people:
       role: "director (staging)"
       name: "Max Reinhardt"
       person_id: "77388"
+    - department: "direction"
+      role: "Staging"
+      name: "Max Reinhardt"
+      person_id: "77388"
+    - department: "direction"
+      role: "Choreography"
+      name: "Benjamin Zemach"
+      person_id: "9459"
     - department: "design"
       role: "scenic designer"
       name: "Norman Bel Geddes"
       person_id: "85359"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Costume Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
   producers:
     - role: "producer"
+      name: "Meyer W Weisgal"
+      person_id: "78369"
+    - role: "Producer"
+      name: "Crosby Gaige"
+      person_id: "20060"
+    - role: "Producer"
       name: "Meyer W Weisgal"
       person_id: "78369"
   crew: []
@@ -1079,6 +1446,7 @@ sources:
 | --- | --- |
 | Opened | 1937-01-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-05-15 |
 | Performances | 153 |
 | Intermissions | 0 |
@@ -1094,18 +1462,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Courtier; Henchman | Fred Barrie |
 | A Herbrew Slave | Paul Marion |
+| A Sentinel; Issachar; The King's Messenger | Starr West Jones |
+| Aaron; Shimon | Noel Cravat |
 | Abraham | Thomas Chalmers |
 | Adversary's Follower | Abner Biberman |
 | An Ancient | Charles Hale |
 | Asher | Edward Vermonti |
 | Bath-Sheba | Rosamond Pinchot |
 | Benjamin | Walter Elliott |
+| Boaz; Jacob | Ralph Jameson |
 | Dan | Carl Formes |
+| Dan; Eliezer | Carl Formes |
 | Dancer | Sophie Brent |
 | Dancer | Sylvia Shane |
 | Dancer | Betty Lind |
 | Dancer | Victorie Moussaieff |
+| Dancer | William Elliott |
 | Dancer | William Elliott |
 | Dancer | William Howell |
 | Dancer | William M Miller |
@@ -1137,8 +1511,12 @@ No pre-Broadway engagement recorded.
 | Dancer | Ruth Nisenson |
 | Dancer | Ruth Ross |
 | Dancer | Ruth Stromberg |
+| Dancer | Marie Gattman |
 | David's Comrade | Paul Hammond |
+| David's Comrade; Levi | Paul Hammond |
+| David; Joseph; King David | Earl Weatherford |
 | Eighth Pious Man | Hal Kingsley |
+| Eighth Pious Man; Jonathan | Hal Kingsley |
 | Elder | Al Clifford |
 | Elder | Charles Homer |
 | Elder | Gustav Stryker |
@@ -1149,6 +1527,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Anya Kubert |
 | Ensemble | Leila Bliss |
 | Ensemble | Lizzie Cubitt |
+| Ensemble | Lola Curtis |
 | Ensemble | Lola Curtiss |
 | Ensemble | "Miss" Saunders |
 | Ensemble | Martin Alsop |
@@ -1172,31 +1551,65 @@ No pre-Broadway engagement recorded.
 | Ensemble | Brooke |
 | Ensemble | Budd |
 | Ensemble | Burns |
+| Ensemble | Miss Bernbaum |
+| Ensemble | Miss Boone |
+| Ensemble | Miss Castle |
+| Ensemble | Miss Coates |
+| Ensemble | Miss Cooper |
+| Ensemble | Miss Druce |
+| Ensemble | Miss Heller |
+| Ensemble | Miss Hellman |
+| Ensemble | Miss Lester |
+| Ensemble | Miss Lyons |
+| Ensemble | Miss Petcheski |
+| Ensemble | Miss Quimby |
+| Ensemble | Miss Reilly Dewey |
+| Ensemble | Miss Romaine |
+| Ensemble | Miss Woodfin |
+| Ensemble | Mr. Adams |
+| Ensemble | Mr. Brock |
+| Ensemble | Mr. Brooke |
+| Ensemble | Mr. Budd |
+| Ensemble | Mr. Burns |
 | Fanatic | Roger De+Koven |
+| Fifth Pious Man; Samuel | Bennett Challis |
 | First Dark Angel | Edward Kane |
+| First Dark Angel; White Angel | Edward Kane |
 | First Pious Man | Robert Harrison |
 | Fourth Pious Man | Leslie Austen |
 | Gad | Leonard Mence |
+| Head Reaper; Ninth Pious Man; Zebulon | Kurt Kasznar |
 | Henchman | Fred Barrie |
+| Isaac | Dick Van Patten |
 | Isaac | Dickie Van Patten |
 | Jacob | Ralph Jameson |
 | Jesse | Herbert Rudley |
 | Joseph | Earl Weatherford |
+| Joshua; Reuben | Robert Bentley |
 | Judah | Joseph Macaulay |
+| Judah; The Angel of Death; The Dark Angel | Joseph Macauley |
 | King Saul | Walter Gilbert |
+| King Solomon; The White Angel | John Uppman |
 | Miriam | Lotte Lenya |
+| Miriam; The Witch of Endor | Lotte Lenya |
 | Moses | Samuel Goldenberg |
 | Naomi | Bertha Kunz Baker |
+| Naomi; Sarah | Bertha Kunz Baker |
 | Naphtali | Edward Fisher |
 | President of the Congregation | David A Leonard |
 | Rachel | Sarah Osnath Halevy |
+| Rachel; The Ghost of Rachel | Sarah Osnath Halevy |
 | Reuben | Robert Bentley |
+| Ruth; The Ghost of Ruth | Katherine Carrington |
 | Samuel | Bennett Challis |
 | Second Dark Angel | Ben Cutler |
+| Second Dark Angel; The Voice of God | Ben Cutler |
 | Second Pious Man | Charles Adler |
 | Seventh Pious Man | Harry Hamill |
 | Shimon | Noel Cravat |
 | Sixth Pious Man | Cassius C Quimby |
+| Sixth Pious Man | Cassius C Quinby |
+| Soul of Moses; The Voice; Voice of a Cherub | Tommy Mott |
 | Synagogue Choir | Sol Tisman |
 | Synagogue Choir | Carroll Howes |
 | Synagogue Choir | Albert Cazentre |
@@ -1218,12 +1631,14 @@ No pre-Broadway engagement recorded.
 | The Estranged One | Harold Johnsrud |
 | The Estranged One's Son | Sidney Lumet |
 | The Ghost of Ruth | Katherine Carrington |
+| The Juggler; The Priestess of the Golden Calf | Florence Meyer |
 | The King's Messenger | Starr West Jones |
 | The Priestess of the Golden Calf | Florence Meyer |
 | The Rabbi | Myron Taylor |
 | The Rich Man | Anthony Blair |
 | The Steward | Blake Scott |
 | The Taskmaster | Raymond Miller |
+| The Taskmaster; Uriah | Raymond Miller |
 | The Timid Soul | Mark Schweid |
 | The Voice | "i" Tommy Mott |
 | The White Angel | John Uppman |
@@ -1237,10 +1652,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Director | Harry Horner |
+| Conductor | Harry Horner |
+| Musical Director | Isaac Van Grove |
 | associate musical director | Harry Horner |
 | composer | Kurt Weill |
 | musical director | Isaac Van Grove |
@@ -1249,6 +1671,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Benjamin Zemach |
+| Staging | Max Reinhardt |
 | choreographer | Benjamin Zemach |
 | director (staging) | Max Reinhardt |
 
@@ -1256,12 +1680,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Norman Bel Geddes |
+| Lighting Design | Norman Bel Geddes |
+| Scenic Design | Norman Bel Geddes |
 | scenic designer | Norman Bel Geddes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Crosby Gaige, Meyer W Weisgal |
 | producer | Meyer W Weisgal |
 
 ## Stage Crew
@@ -1276,6 +1704,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | William A Drake |
+| Music | Kurt Weill |
+| Text | Franz Werfel |
+| Translation | Ludwig Lewisohn |
 | playwright | Franz Werfel |
 
 ## Box Office

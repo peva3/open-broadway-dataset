@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-04-03"
   opening: "1997-04-27"
   closing: "1997-06-15"
 counts:
-  previews: null
+  previews: 27
   performances: 57
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1997-04-27"
       end: "1997-06-15"
@@ -149,12 +149,65 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "William Marshall"
+      performer: "Richard Council"
+      person_id: "92622"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Addie"
+      performer: "Marjorie Johnson"
+      person_id: "74418"
+      covers: null
+      start: null
+      end: null
+    - character: "Cal"
+      performer: "Allie Woods Jr."
+      person_id: "3853"
+      covers: null
+      start: null
+      end: null
+    - character: "Birdie Hubbard; Regina Giddens"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      covers: null
+      start: null
+      end: null
+    - character: "Horace Giddens; Oscar Hubbard"
+      performer: "Daniel Ahearn"
+      person_id: "20856"
+      covers: null
+      start: null
+      end: null
+    - character: "Leo"
+      performer: "William Aaron Harpold"
+      person_id: "pbp-williamaaronharpold"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin Hubbard; William Marshall"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexandra Giddens"
+      performer: "Stina Nielsen"
+      person_id: "101774"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Bob James"
+      person_id: "12039"
+    - department: "music"
+      role: "Music Orchestrations"
       name: "Bob James"
       person_id: "12039"
     - department: "direction"
@@ -173,6 +226,34 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "LCT Associate Director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "direction"
+      role: "LCT Associate Director"
+      name: "Nicholas Hytner"
+      person_id: "84579"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Philip Shneidman"
+      person_id: "pbp-philipshneidman"
+    - department: "direction"
+      role: "LCT Director of Marketing & Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "sound designer"
       name: "Aural Fixation"
@@ -193,7 +274,41 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Keith Lehtinen"
+      person_id: "pbp-keithlehtinen"
+  producers:
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -204,6 +319,15 @@ people:
     - role: "assistant stage manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
+    - role: "Assistant Stage Manager"
+      name: "Deirdre McCrane"
+      person_id: "22803"
   orchestra: []
   replacements: []
 box_office:
@@ -319,11 +443,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -350,7 +471,7 @@ sources:
 
 # The Little Foxes
 
-*Revival play · opened 27 April 1997 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 27 April 1997 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -361,12 +482,13 @@ The Little Foxes is a 1939 play by Lillian Hellman, considered a classic of 20th
 | Field | Value |
 | --- | --- |
 | Opened | 1997-04-27 |
-| Previewed from | — |
+| Previewed from | 1997-04-03 |
+| Previews | 27 |
 | Closed | 1997-06-15 |
 | Performances | 57 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -393,24 +515,44 @@ No pre-Broadway engagement recorded.
 | Oscar Hubbard | Brian Kerwin |
 | Oscar Hubbard | Daniel Ahearn |
 | Regina Giddens | Stockard Channing |
+| William Marshall | Richard Council |
 | William Marshall | Richard E Council |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Addie | Marjorie Johnson | Understudy/Swing |
+| Alexandra Giddens | Stina Nielsen | Understudy/Swing |
+| Benjamin Hubbard; William Marshall | Jack Davidson | Understudy/Swing |
+| Birdie Hubbard; Regina Giddens | Jennifer Harmon | Understudy/Swing |
+| Cal | Allie Woods Jr. | Understudy/Swing |
+| Horace Giddens; Oscar Hubbard | Daniel Ahearn | Understudy/Swing |
+| Leo | William Aaron Harpold | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Bob James |
 | composer (incidental music) | Bob James |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Philip Shneidman |
+| Director | Jack O'Brien |
+| LCT Artistic Director | Andre Bishop |
+| LCT Associate Director | Gerald Gutierrez, Nicholas Hytner |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing & Special Projects | Thomas Cott |
 | assistant to the director | Philip Schneidman |
 | director | Jack O'Brien |
 | lct director of development | Hattie K Jutagir |
@@ -420,6 +562,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Ilona Somogyi |
+| Assistant Lighting Design | Jeff Croiter |
+| Assistant Sound Design | Keith Lehtinen |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Kenneth Posner |
+| Sound Design | Aural Fixation |
+| Wig Design | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Kenneth Posner |
 | scenic designer | John Lee Beatty |
@@ -430,6 +579,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Edward J Nelson, Nina Skriloff |
+| LCT Assistant General Manager | Andrew Flatt |
+| LCT Casting | Daniel Swee |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Edward J Nelson |
 | lct casting | Daniel Swee |
@@ -440,6 +597,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Deirdre McCrane |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Julie Baldauff |
 | assistant stage manager | Julie Baldauff |
 | lct production manager | Jeff Hamlin |
 | stage manager | Jeff Lee |
@@ -452,6 +612,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Set Design | Eric Renschler, Shelley Barclay |
+| Dialect Coach | Deborah Hecht |
+| Dramaturg | Anne Cattaneo |
+| Fight Consultant | Thomas Schall |
+| Original Music | Bob James |
+| Photographer | Joan Marcus |
+| Playwright | Lillian Hellman |
+| Set Design | John Lee Beatty |
+| Vocal Coach | Deborah Hecht |
 | dialect/vocal coach | Deborah Hecht |
 | playwright | Lillian Hellman |
 | production consultant | Joan Houseman |
@@ -497,13 +666,9 @@ Horace, after discovering this, tells Regina he is going to change his will in f
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

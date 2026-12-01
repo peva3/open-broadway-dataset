@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-27"
-  closing: null
+  closing: "1927-10-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1927-09-27"
-      end: null
+      end: "1927-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Baron Laperau"
+      performer: "Albert G Andrews"
+      person_id: "2083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Herbert"
+      performer: "Ivan Simpson"
+      person_id: "49133"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,8 +192,15 @@ people:
       role: "director"
       name: "Edwin H Knopf"
       person_id: "28494"
+    - department: "direction"
+      role: "Director"
+      name: "Edwin H Knopf"
+      person_id: "28494"
   producers:
     - role: "producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
+    - role: "Producer"
       name: "Arch Selwyn"
       person_id: "6442"
   crew: []
@@ -218,7 +239,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -248,12 +268,13 @@ sources:
 | --- | --- |
 | Opened | 1927-09-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-10-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -267,6 +288,7 @@ No pre-Broadway engagement recorded.
 | Adele | Barbara Barondess |
 | Aunt Matilde | Doris Rankin |
 | Baron Laperau | A G Andrews |
+| Baron Laperau | Albert G Andrews |
 | Cleo | Betsy Jane Southgate |
 | Count de L'Esterel | T Wigney Percyval |
 | Count de Mauban | Gordon Ash |
@@ -283,12 +305,17 @@ No pre-Broadway engagement recorded.
 | Servant of the Prince | Walter Geer |
 | Toni Lebrun | Miriam Hopkins |
 | Uncle Herbert | Ivan F Simpson |
+| Uncle Herbert | Ivan Simpson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -298,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin H Knopf |
 | director | Edwin H Knopf |
 
 ## Design
@@ -308,6 +336,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arch Selwyn |
 | producer | Arch Selwyn |
 
 ## Stage Crew
@@ -322,6 +351,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From The German Of | Rudolph Bernauer, Rudolph Oesterreicher |
+| Writer | Avery Hopwood |
 | playwright | Avery Hopwood |
 
 ## Box Office
@@ -342,7 +373,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

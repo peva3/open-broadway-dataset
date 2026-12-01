@@ -219,6 +219,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Juliana"
+      person_id: "pbp-juliana"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,10 +234,28 @@ people:
       role: "director"
       name: "John E Lonergan"
       person_id: "57352"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Hammerstein"
+      person_id: "104142"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Haskell"
+      person_id: "50316"
+    - department: "direction"
+      role: "Director"
+      name: "John E Lonergan"
+      person_id: "57352"
   producers:
     - role: "producer"
       name: "Lew M Fields"
       person_id: "66959"
+    - role: "Producer"
+      name: "Lew M Fields"
+      person_id: "66959"
+    - role: "Producer"
+      name: "Lyle D Andrews"
+      person_id: "70338"
   crew: []
   orchestra: []
   replacements: []
@@ -297,6 +322,7 @@ sources:
 | --- | --- |
 | Opened | 1930-11-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 13 |
 | Intermissions | 1 |
@@ -339,12 +365,17 @@ No pre-Broadway engagement recorded.
 | Performer | Rene De Bouche |
 | Performer | Richard Lane |
 | Performer | Richard Ryan |
+| Performer | Juliana |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -354,6 +385,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Haskell, John E Lonergan, Theodore Hammerstein |
 | director | John E Lonergan |
 
 ## Design
@@ -364,6 +396,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lew M Fields, Lyle D Andrews |
 | producer | Lew M Fields |
 
 ## Stage Crew
@@ -378,6 +411,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | E North, Ellis O. Jones, Kenyon Nicholson, Lew M Fields, S M Herzig |
+| Lyrics | Dorothy Fields, EY Harburg, Jacques Fray, Jimmy McHugh, Mario Braggiotti |
+| Music | Dorothy Fields, EY Harburg, Jacques Fray, Jimmy McHugh, Mario Braggiotti |
 | bookwriter | E North |
 
 ## Box Office

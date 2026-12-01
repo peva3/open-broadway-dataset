@@ -143,6 +143,10 @@ people:
       role: "director (staging)"
       name: "F Hugh Herbert"
       person_id: "33206"
+    - department: "direction"
+      role: "Staging"
+      name: "F Hugh Herbert"
+      person_id: "33206"
     - department: "design"
       role: "costume designer"
       name: "Edith Lutyens"
@@ -151,11 +155,25 @@ people:
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edith Lutyens"
+      person_id: "27129"
   producers:
     - role: "producer (in association with)"
       name: "Julius Fleischmann"
       person_id: "61341"
     - role: "producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
   crew:
@@ -165,6 +183,12 @@ people:
     - role: "production stage manager"
       name: "\"ii\" Nick Mayo"
       person_id: "84691"
+    - role: "Production Stage Manager"
+      name: "Nick Mayo"
+      person_id: "84690"
+    - role: "Stage Manager"
+      name: "Charles Vocalis"
+      person_id: "17083"
   orchestra: []
   replacements: []
 box_office:
@@ -228,6 +252,7 @@ sources:
 | --- | --- |
 | Opened | 1953-10-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-12-19 |
 | Performances | 60 |
 | Intermissions | 0 |
@@ -265,6 +290,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -273,12 +302,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | F Hugh Herbert |
 | director (staging) | F Hugh Herbert |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edith Lutyens |
+| Scenic Design | Stewart Chaney |
 | costume designer | Edith Lutyens |
 | scenic designer | Stewart Chaney |
 
@@ -286,6 +318,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Chandos Sweet |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | Richard Aldrich, Richard Meyers |
 | general manager | Chandos Sweet |
 | press representative | Richard Maney |
 | producer | Richard Meyers |
@@ -295,6 +330,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Nick Mayo |
+| Stage Manager | Charles Vocalis |
 | production stage manager | "ii" Nick Mayo |
 | stage manager | Charles Vocalis |
 
@@ -306,6 +343,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant | Betty Dickman |
+| Produced in association with | Julius Fleischmann |
+| Writer | F Hugh Herbert |
 | assistant to mr. herbert | Betty Dickman |
 | playwright | F Hugh Herbert |
 | theatre owner / operator | Magoro Operating Corporation |

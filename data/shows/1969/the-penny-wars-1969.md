@@ -13,7 +13,7 @@ dates:
   opening: "1969-10-15"
   closing: "1969-10-18"
 counts:
-  previews: null
+  previews: 1
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,219 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dalesandro"
+      performer: "Joseph Alfasa"
+      person_id: "59383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Pitkin"
+      performer: "John Anania"
+      person_id: "56773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret O."
+      performer: "Catherine Bacon"
+      person_id: "pbp-catherinebacon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lois"
+      performer: "K T Baumann"
+      person_id: "61662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence"
+      performer: "Robert Delbert"
+      person_id: "pbp-robertdelbert"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witowski"
+      performer: "James Doolan"
+      person_id: "pbp-jamesdoolan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Pitkin"
+      performer: "Martha Galphin"
+      person_id: "75084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Sickles"
+      performer: "John Gerstad"
+      person_id: "57545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ross Bishop"
+      performer: "Jeffrey Hamilton"
+      person_id: "54297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mintz"
+      performer: "Lois Holmes"
+      person_id: "68334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carrie Bishop"
+      performer: "Kim Hunter"
+      person_id: "63800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Manager"
+      performer: "Ben Kapen"
+      person_id: "9228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Swerdlov"
+      performer: "Rita Karin"
+      person_id: "93492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howie Clevenger"
+      performer: "Jon Korkes"
+      person_id: "pbp-jonkorkes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inez Jackson"
+      performer: "Avis McCarther"
+      person_id: "pbp-avismccarther"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert; Horowitz"
+      performer: "Brooks Morton"
+      person_id: "13096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rowena Keyhoe"
+      performer: "Judy Nugent"
+      person_id: "pbp-judynugent"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Bishop"
+      performer: "Dolph Sweet"
+      person_id: "23848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tyler Bishop"
+      performer: "Kristoffer Tabori"
+      person_id: "64189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blacky Roche"
+      performer: "Lou Tiano"
+      person_id: "68940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contestant"
+      performer: "Jack Valente"
+      person_id: "pbp-jackvalente"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Wolf Axelrod"
+      performer: "George Voskovec"
+      person_id: "39529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richie Davis"
+      performer: "Mel Winkler"
+      person_id: "78030"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dr. Wolf Axelrod"
+      performer: "John Anania"
+      person_id: "56773"
+      covers: null
+      start: null
+      end: null
+    - character: "Carrie Bishop; Mrs. Mintz"
+      performer: "Martha Galphin"
+      person_id: "75084"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Swerdlov"
+      performer: "Lois Holmes"
+      person_id: "68334"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert; Dalesandro; Frank Bishop; Horowitz; Witowski"
+      performer: "Ben Kapen"
+      person_id: "9228"
+      covers: null
+      start: null
+      end: null
+    - character: "Ross Bishop"
+      performer: "Anthony Michaels"
+      person_id: "pbp-anthonymichaels"
+      covers: null
+      start: null
+      end: null
+    - character: "Inez Jackson"
+      performer: "Joyce Wilford"
+      person_id: "pbp-joycewilford"
+      covers: null
+      start: null
+      end: null
+    - character: "Howie Clevenger; Tyler Bishop"
+      performer: "James Woods"
+      person_id: "52310"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Barbara Harris"
+      person_id: "8245"
+    - department: "direction"
+      role: "Director"
       name: "Barbara Harris"
       person_id: "8245"
     - department: "design"
@@ -106,6 +313,18 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -113,7 +332,19 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
-  crew: []
+    - role: "Producer"
+      name: "David Merrick Arts Foundation"
+      person_id: "pbp-davidmerrickartsfoundation"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Jeff Chambers"
+      person_id: "54153"
+    - role: "Stage Manager"
+      name: "James Doolan"
+      person_id: "pbp-jamesdoolan"
   orchestra: []
   replacements: []
 box_office:
@@ -145,14 +376,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -178,6 +406,7 @@ sources:
 | --- | --- |
 | Opened | 1969-10-15 |
 | Previewed from | — |
+| Previews | 1 |
 | Closed | 1969-10-18 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -193,6 +422,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bert; Horowitz | Brooks Morton |
+| Blacky Roche | Lou Tiano |
+| Carrie Bishop | Kim Hunter |
+| Clarence | Robert Delbert |
+| Contestant | Jack Valente |
+| Dalesandro | Joseph Alfasa |
+| Dr. Wolf Axelrod | George Voskovec |
+| Frank Bishop | Dolph Sweet |
+| Howie Clevenger | Jon Korkes |
+| Inez Jackson | Avis McCarther |
+| Lois | K T Baumann |
+| Margaret O. | Catherine Bacon |
+| Mr. Pitkin | John Anania |
+| Mrs. Mintz | Lois Holmes |
+| Mrs. Pitkin | Martha Galphin |
+| Mrs. Swerdlov | Rita Karin |
 | Performer | George Voskovec |
 | Performer | Jeffrey Hamilton |
 | Performer | John Gerstad |
@@ -201,12 +446,31 @@ No pre-Broadway engagement recorded.
 | Performer | Lou Tiano |
 | Performer | Ben Kapen |
 | Performer | Rita Karin |
+| Reverend Sickles | John Gerstad |
+| Richie Davis | Mel Winkler |
+| Ross Bishop | Jeffrey Hamilton |
+| Rowena Keyhoe | Judy Nugent |
+| Stage Manager | Ben Kapen |
+| Tyler Bishop | Kristoffer Tabori |
+| Witowski | James Doolan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bert; Dalesandro; Frank Bishop; Horowitz; Witowski | Ben Kapen | Understudy/Swing |
+| Carrie Bishop; Mrs. Mintz | Martha Galphin | Understudy/Swing |
+| Dr. Wolf Axelrod | John Anania | Understudy/Swing |
+| Howie Clevenger; Tyler Bishop | James Woods | Understudy/Swing |
+| Inez Jackson | Joyce Wilford | Understudy/Swing |
+| Mrs. Swerdlov | Lois Holmes | Understudy/Swing |
+| Ross Bishop | Anthony Michaels | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -216,12 +480,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Barbara Harris |
 | director | Barbara Harris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | William Ritman |
 | costume designer | Jane Greenwood |
 | lighting designer | Martin Aronstein |
 | scenic designer | William Ritman |
@@ -230,12 +498,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Liff |
+| General Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
+| Producer | David Merrick Arts Foundation |
 | associate producer | Samuel Liff |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Jeff Chambers |
+| Stage Manager | James Doolan |
 
 ## Orchestra
 
@@ -245,6 +519,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elliott Baker |
 | playwright | Elliott Baker |
 
 ## Box Office
@@ -266,16 +541,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

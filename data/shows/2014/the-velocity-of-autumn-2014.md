@@ -13,13 +13,13 @@ dates:
   opening: "2014-04-21"
   closing: "2014-05-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 16
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2014-04-21"
       end: "2014-05-04"
@@ -44,7 +44,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Alexandra"
+      performer: "Libby George"
+      person_id: "pbp-libbygeorge"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Steven Hauck"
+      person_id: "101658"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -52,6 +64,14 @@ people:
       role: "director"
       name: "Molly Smith"
       person_id: "81570"
+    - department: "direction"
+      role: "Director"
+      name: "Molly Smith"
+      person_id: "81570"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Matt Lenz"
+      person_id: "76598"
     - department: "design"
       role: "sound designer"
       name: "Darron L West"
@@ -72,6 +92,54 @@ people:
       role: "lighting designer"
       name: "Rui Rita"
       person_id: "96857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Design"
+      name: "Linda Cho"
+      person_id: "67727"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jennifer Price Fick"
+      person_id: "54586"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Beth Lake"
+      person_id: "pbp-bethlake"
   producers:
     - role: "producer (in association with)"
       name: "James Valletti"
@@ -85,7 +153,70 @@ people:
     - role: "associate producer"
       name: "Lauren Class Schneider"
       person_id: "65063"
-  crew: []
+    - role: "Producer"
+      name: "Larry Kaye"
+      person_id: "pbp-larrykaye"
+    - role: "Producer"
+      name: "Hop Theatricals"
+      person_id: "47222"
+    - role: "Producer"
+      name: "Van Dean"
+      person_id: "pbp-vandean"
+    - role: "Producer"
+      name: "The Broadway Consortium"
+      person_id: "pbp-thebroadwayconsortium"
+    - role: "Producer"
+      name: "Joan Raffe &amp; Jhett Tolentino"
+      person_id: "pbp-joanraffeampjhetttolentino"
+    - role: "Producer"
+      name: "Michael J. Moritz, Jr."
+      person_id: "pbp-michaeljmoritzjr"
+    - role: "Producer"
+      name: "Catherine Adler"
+      person_id: "pbp-catherineadler"
+    - role: "Producer"
+      name: "Frederick R. Adler"
+      person_id: "pbp-frederickradler"
+    - role: "Producer"
+      name: "Rob Hinderliter"
+      person_id: "pbp-robhinderliter"
+    - role: "Producer"
+      name: "Dominick LaRuffa, Jr."
+      person_id: "pbp-dominicklaruffajr"
+    - role: "Producer"
+      name: "KIRN Productions"
+      person_id: "pbp-kirnproductions"
+    - role: "Associate Producer"
+      name: "Joan and Marvin Rosenberg"
+      person_id: "pbp-joanandmarvinrosenberg"
+    - role: "Associate Producer"
+      name: "Sharleen Cooper Cohen"
+      person_id: "99511"
+    - role: "Associate Producer"
+      name: "John Perkoff &amp; Michelle Schaap"
+      person_id: "pbp-johnperkoffampmichelleschaap"
+    - role: "Associate Producer"
+      name: "Kimberly Loren Eaton"
+      person_id: "pbp-kimberlyloreneaton"
+    - role: "Associate Producer"
+      name: "Lauren Class Schneider"
+      person_id: "65063"
+    - role: "Associate Producer"
+      name: "Craig J. Horsley"
+      person_id: "pbp-craigjhorsley"
+    - role: "Associate Producer"
+      name: "Michael Rubenstein"
+      person_id: "pbp-michaelrubenstein"
+  crew:
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "Stage Manager"
+      name: "Scott Rowen"
+      person_id: "99050"
   orchestra: []
   replacements: []
 box_office:
@@ -157,12 +288,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -184,7 +312,7 @@ sources:
 
 # The Velocity of Autumn
 
-*Original play · opened 21 April 2014 at the Booth Theatre (Broadway), New York*
+*Original play · opened 21 April 2014 at the Booth Theatre, New York*
 
 ## Run
 
@@ -192,11 +320,12 @@ sources:
 | --- | --- |
 | Opened | 2014-04-21 |
 | Previewed from | 2014-04-01 |
+| Previews | 22 |
 | Closed | 2014-05-04 |
-| Performances | unknown |
+| Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -214,7 +343,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alexandra | Libby George | Understudy/Swing |
+| Chris | Steven Hauck | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -224,12 +360,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Matt Lenz |
+| Director | Molly Smith |
 | director | Molly Smith |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Amanda Zieve |
+| Assistant Sound Designer | Beth Lake |
+| Associate Costume Designer | Nancy Palmatier |
+| Associate Scenic Designer | Edward Pierce, Jennifer Price Fick, Nick Francone |
+| Associate Sound Designer | Charles Coes |
+| Costume Design | Linda Cho |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Rui Rita |
+| Scenic Design | Eugene Lee |
+| Sound Design | Darron L West |
 | costume designer | Linda Cho |
 | lighting designer | Rui Rita |
 | scenic designer | Eugene Lee |
@@ -240,6 +388,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Associate Producer | Craig J. Horsley, Joan and Marvin Rosenberg, John Perkoff &amp; Michelle Schaap, Kimberly Loren Eaton, Lauren Class Schneider, Michael Rubenstein, Sharleen Cooper Cohen |
+| Casting | Geoff Josselson |
+| Company Manager | Carol M. Oune |
+| General Manager | Foresight Theatrical, Mark Shacket |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Matt Polk, Sasha Pensanti, Wayne Wolfe |
+| Producer | Catherine Adler, Dominick LaRuffa, Jr., Frederick R. Adler, Hop Theatricals, Joan Raffe &amp; Jhett Tolentino, KIRN Productions, Larry Kaye, Michael J. Moritz, Jr., Rob Hinderliter, The Broadway Consortium, Van Dean |
 | associate producer | Lauren Class Schneider |
 | casting | Geoff Josselson |
 | general manager | Foresight Theatrical |
@@ -248,7 +404,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Bonnie L Becker |
+| Stage Manager | Scott Rowen |
 
 ## Orchestra
 
@@ -258,6 +418,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Eric Coble |
+| Produced in Association with | Franklin Theatrical, James Seiler and David Smith, James Simon &amp; Stephen Ganns, James Valletti, Jonathan Demar, Neal Rubinstein, R Erin Craig, Tony McAnany |
+| Production Photographer | Joan Marcus |
+| Special Promotions | Jeffrey Solis |
 | playwright | Eric Coble |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -298,14 +462,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

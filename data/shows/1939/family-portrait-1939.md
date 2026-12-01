@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-03-08"
-  closing: null
+  closing: "1939-06-01"
 counts:
   previews: null
   performances: 111
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1939-03-08"
-      end: null
+      end: "1939-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Appius Hadrian; Leban of Damascus"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel (age 16); Eben"
+      performer: "Philip Truex"
+      person_id: "89864"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,14 +227,30 @@ people:
       role: "composer (incidental music)"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "director (staging)"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Staging"
       name: "Margaret Webster"
       person_id: "72713"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Harry Horner"
+      person_id: "99427"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
@@ -228,9 +258,16 @@ people:
     - role: "producer (in association with)"
       name: "Day Tuttle"
       person_id: "22504"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Eula Guy"
+      person_id: "32520"
+      character: "Hepziba"
 box_office:
   source: null
   first_week: null
@@ -264,7 +301,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -294,12 +330,13 @@ sources:
 | --- | --- |
 | Opened | 1939-03-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-06-01 |
 | Performances | 111 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -310,7 +347,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anna | Ruth Chorpenning |
+| Appius Hadrian; Leban of Damascus | Guy Spaull |
 | Daniel | Ronald Reiss |
+| Daniel (age 16); Eben | Philip Truex |
 | Disciple | Leonard Elliott |
 | Eben | Philip Truex |
 | Esther | Josephine McKim |
@@ -341,28 +380,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hepziba | Eula Guy | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Harry Horner |
+| Scenic Design | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Cheryl Crawford |
 | producer | Cheryl Crawford |
 | producer (in association with) | Day Tuttle |
 
@@ -378,6 +428,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Day Tuttle, Richard Skinner |
+| Writer | Lenore Coffee, William Joyce Cowen |
 | playwright | William Joyce Cowen |
 
 ## Box Office
@@ -398,7 +450,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

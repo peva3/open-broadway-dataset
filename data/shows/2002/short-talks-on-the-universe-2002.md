@@ -149,6 +149,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hannah in \"Ghost Light\""
+      performer: "Angela Lansbury"
+      person_id: "4963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max in \"Ghost Light\""
+      performer: "Chris O'Donnell"
+      person_id: "17748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nora in \"I Hate My Purse\""
+      performer: "Bette Midler"
+      person_id: "10420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucifer in \"Show People\""
+      performer: "Matthew Broderick"
+      person_id: "76668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry in \"Show People\""
+      performer: "Tony Roberts"
+      person_id: "105955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Himself in \"A Word from Tony Kushner\""
+      performer: "Tony Kushner"
+      person_id: "105913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy in \"E-mail\""
+      performer: "Halley Feiffer"
+      person_id: "42989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam in \"E-mail\""
+      performer: "Boyd Gaines"
+      person_id: "12539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy's Mom in \"E-mail\""
+      performer: "Kathleen McNenny"
+      person_id: "62526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie in \"3 A.M.\""
+      performer: "Christine Baranski"
+      person_id: "17891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim in \"3 A.M.\""
+      performer: "Kevin Kline"
+      person_id: "63655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter in \"Extra\""
+      performer: "Alec Baldwin"
+      person_id: "2379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simone in \"Extra\""
+      performer: "Ellen Barkin"
+      person_id: "29896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary in \"Extra\""
+      performer: "Patricia Kalember"
+      person_id: "87021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musical Interludes Performer (\"A Gift from Stephen Sondheim\")"
+      performer: "Melissa Errico"
+      person_id: "78097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musical Interludes Performer (\"A Gift from Stephen Sondheim\")"
+      performer: "Raul Esparza"
+      person_id: "91447"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -165,12 +277,28 @@ people:
       role: "choreographer"
       name: "Joey McKneely"
       person_id: "56662"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joey McKneely"
+      person_id: "56662"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
       person_id: "12901"
     - department: "design"
       role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
       name: "Dan Moses Schreier"
       person_id: "20711"
   producers:
@@ -180,8 +308,17 @@ people:
     - role: "producer"
       name: "Target Stores"
       person_id: "103096"
+    - role: "Producer"
+      name: "Target Stores"
+      person_id: "103096"
+    - role: "Original Producer"
+      name: "Mike Nichols"
+      person_id: "79625"
   crew:
     - role: "production stage manager"
+      name: "David O'Brien"
+      person_id: "22110"
+    - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
   orchestra: []
@@ -247,6 +384,7 @@ sources:
 | --- | --- |
 | Opened | 2002-11-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2002-11-18 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -263,28 +401,48 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Amy | Halley Feiffer |
+| Amy in "E-mail" | Halley Feiffer |
 | Amy's Mom | Kathleen McNenny |
+| Amy's Mom in "E-mail" | Kathleen McNenny |
 | Hannah | Angela Lansbury |
+| Hannah in "Ghost Light" | Angela Lansbury |
 | Himself | Tony Kushner |
+| Himself in "A Word from Tony Kushner" | Tony Kushner |
 | Introduction | Cady Huffman |
 | Jerry | Tony Roberts |
+| Jerry in "Show People" | Tony Roberts |
 | Jim | Kevin Kline |
+| Jim in "3 A.M." | Kevin Kline |
 | Lucifer | Matthew Broderick |
+| Lucifer in "Show People" | Matthew Broderick |
 | Marie | Christine Baranski |
+| Marie in "3 A.M." | Christine Baranski |
 | Mary | Patricia Kalember |
+| Mary in "Extra" | Patricia Kalember |
 | Max | Chris O'Donnell |
+| Max in "Ghost Light" | Chris O'Donnell |
 | Musical Interludes performer | Melissa Errico |
 | Musical Interludes performer | Raul Esparza |
+| Musical Interludes Performer ("A Gift from Stephen Sondheim") | Melissa Errico |
+| Musical Interludes Performer ("A Gift from Stephen Sondheim") | Raul Esparza |
 | Nora | Bette Midler |
+| Nora in "I Hate My Purse" | Bette Midler |
 | Peter | Alec Baldwin |
+| Peter in "Extra" | Alec Baldwin |
 | Sam | Boyd Gaines |
+| Sam in "E-mail" | Boyd Gaines |
 | Simone | Ellen Barkin |
+| Simone in "Extra" | Ellen Barkin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -296,6 +454,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Joey McKneely |
+| Director | Daniel Sullivan |
 | choreographer | Joey McKneely |
 | director | Dan Sullivan |
 
@@ -303,6 +463,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Brian MacDevitt |
+| Sound Design | Dan Moses Schreier |
 | lighting designer | Brian MacDevitt |
 | sound designer | Dan Moses Schreier |
 
@@ -310,6 +472,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jim Brandeberry |
+| General Manager | 321 Theatrical Management |
+| General Press Representative | Barlow Hartman |
+| Original Producer | Mike Nichols |
+| Producer | Target Stores |
 | company manager | Jim Brandeberry |
 | general press representative | Barlow Hartman Public Relations |
 | producer | Target Stores |
@@ -319,6 +486,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David O'Brien |
 | production stage manager | David O'Brien |
 
 ## Orchestra
@@ -329,6 +497,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "3 A.M." Writer | Steve Martin |
+| "A Word from Tony Kushner" Writer | Tony Kushner |
+| "E-mail" Writer | Jules Feiffer |
+| "Extra" Writer | Elaine May |
+| "Ghost Light" Writer | Terrence McNally |
+| "I Hate My Purse" Writer | Nora Ephron |
+| "Show People" Writer | Jon Robin Baitz |
+| Scenic Consultant | Tony Walton |
+| Songs from "Sunday in the Park With George" | Stephen Sondheim |
+| Technical Staff | Tony Melchior |
 | playwright ("3 a.m.") | Steve Martin |
 | playwright ("a word from tony kushner") | Tony Kushner |
 | playwright ("e-mail") | Jules Feiffer |

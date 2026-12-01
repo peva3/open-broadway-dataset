@@ -14,7 +14,7 @@ dates:
   closing: "1979-09-22"
 counts:
   previews: null
-  performances: 0
+  performances: 12
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -77,6 +77,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -116,8 +117,9 @@ Bassey has had numerous BBC television specials and hosted her own variety serie
 | --- | --- |
 | Opened | 1979-09-10 |
 | Previewed from | 1979-09-10 |
+| Previews | unknown |
 | Closed | 1979-09-22 |
-| Performances | unknown |
+| Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Minskoff Theatre, New York |
@@ -138,6 +140,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -185,6 +191,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

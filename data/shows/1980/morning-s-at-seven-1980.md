@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-03-27"
   opening: "1980-04-10"
   closing: "1981-08-16"
 counts:
-  previews: null
+  previews: 16
   performances: 564
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1980-04-10"
       end: "1981-08-16"
@@ -121,12 +121,110 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Kate Reid"
+      person_id: "62113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harriet Rogers"
+      person_id: "43588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Kulp"
+      person_id: "pbp-nancykulp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carmen Mathews"
+      person_id: "14632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charlotte Moore"
+      person_id: "pbp-charlottemoore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "King Donovan"
+      person_id: "pbp-kingdonovan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Crampton"
+      performer: "Gary Merrill"
+      person_id: "90501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Russell Nype"
+      person_id: "96984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shepperd Strudwick"
+      person_id: "99756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Moberly"
+      person_id: "94556"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Carl Bolton; David Crampton; Theodore Swanson"
+      performer: "Jonathan Farwell"
+      person_id: "59126"
+      covers: null
+      start: null
+      end: null
+    - character: "Myrtle Brown"
+      performer: "Martha Miller"
+      person_id: "75134"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaronetta Gibbs; Cora Swanson; Esther Crampton; Ida Bolton"
+      performer: "Harriet Rogers"
+      person_id: "43588"
+      covers: null
+      start: null
+      end: null
+    - character: "Homer Bolton"
+      performer: "Daniel Ziske"
+      person_id: "21103"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Vivian Matalon"
+      person_id: "108185"
+    - department: "direction"
+      role: "Director"
       name: "Vivian Matalon"
       person_id: "108185"
     - department: "design"
@@ -149,10 +247,35 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Ray Larsen"
+      person_id: "pbp-raylarsen"
   crew:
     - role: "stage manager"
       name: "Ellen Raphael"
@@ -160,6 +283,12 @@ people:
     - role: "production stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "Production Stage Manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
+    - role: "Stage Manager"
+      name: "Ellen Raphael"
+      person_id: "29991"
   orchestra: []
   replacements: []
 box_office:
@@ -251,11 +380,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -281,7 +407,7 @@ sources:
 
 # Morning's at Seven
 
-*Revival production · opened 10 April 1980 at the Lyceum Theatre (Broadway), New York*
+*Revival production · opened 10 April 1980 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -295,12 +421,13 @@ After 27 previews, the second Broadway revival, directed by Daniel Sullivan, ope
 | Field | Value |
 | --- | --- |
 | Opened | 1980-04-10 |
-| Previewed from | — |
+| Previewed from | 1980-03-27 |
+| Previews | 16 |
 | Closed | 1981-08-16 |
 | Performances | 564 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -316,6 +443,7 @@ No pre-Broadway engagement recorded.
 | Cora Swanson | Teresa Wright |
 | David Crampton | Gary Merrill |
 | David Crampton | Jonathan Farwell |
+| David Crampton | Gary Merrill |
 | Esther Crampton | Harriet Rogers |
 | Esther Crampton | Maureen O'Sullivan |
 | Homer Bolton | Daniel Ziske |
@@ -324,12 +452,30 @@ No pre-Broadway engagement recorded.
 | Myrtle Brown | Lois De Banzie |
 | Myrtle Brown | Martha Miller |
 | Theodore Swanson | Maurice Copeland |
+| Unnamed role | Carmen Mathews |
+| Unnamed role | Harriet Rogers |
+| Unnamed role | Kate Reid |
+| Unnamed role | Robert Moberly |
+| Unnamed role | Russell Nype |
+| Unnamed role | Shepperd Strudwick |
+| Unnamed role | Charlotte Moore |
+| Unnamed role | King Donovan |
+| Unnamed role | Nancy Kulp |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aaronetta Gibbs; Cora Swanson; Esther Crampton; Ida Bolton | Harriet Rogers | Understudy/Swing |
+| Carl Bolton; David Crampton; Theodore Swanson | Jonathan Farwell | Understudy/Swing |
+| Homer Bolton | Daniel Ziske | Understudy/Swing |
+| Myrtle Brown | Martha Miller | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -339,12 +485,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Vivian Matalon |
 | director | Vivian Matalon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Linda Fisher |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Richard Nelson |
+| Scenic Design | William Ritman |
 | costume designer | Linda Fisher |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Richard Nelson |
@@ -355,6 +506,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| General Manager | Barbara Darwall |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
+| Producer | Elizabeth I McCann, Nelle Nugent, Ray Larsen |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | general manager | Barbara Darwall |
@@ -365,6 +521,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Marnel Sumner |
+| Stage Manager | Ellen Raphael |
 | production stage manager | Marnel Sumner |
 | stage manager | Ellen Raphael |
 
@@ -376,6 +534,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Poster Design | Gilbert Lesser |
+| Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
+| Writer | Paul Osborn |
 | playwright | Paul Osborn |
 | sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -407,15 +568,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

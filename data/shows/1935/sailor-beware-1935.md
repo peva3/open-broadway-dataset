@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-05-03"
-  closing: null
+  closing: "1935-05-18"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Lafayette Theatre"
       city: "New York"
       start: "1935-05-03"
-      end: null
+      end: "1935-05-18"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ruby Keefer"
+      performer: "Lulu B King"
+      person_id: "70187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Humpty Singer"
+      performer: "Hayes L Pryor"
+      person_id: "44683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Señor Gomez"
+      performer: "Ken Renard"
+      person_id: "63220"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +178,19 @@ people:
       role: "director (staging)"
       name: "Shepard Traube"
       person_id: "99749"
+    - department: "direction"
+      role: "Staging"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - department: "direction"
+      role: "Staging"
+      name: "Mack Hilliard"
+      person_id: "71190"
   producers:
     - role: "producer"
+      name: "Harlem Players"
+      person_id: "43181"
+    - role: "Producer"
       name: "Harlem Players"
       person_id: "43181"
   crew: []
@@ -196,7 +228,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -241,12 +272,13 @@ Sailor Beware! (1956 film), a British comedy starring Peggy Mount and Shirley Ea
 | --- | --- |
 | Opened | 1935-05-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-05-18 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Lafayette Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -263,13 +295,16 @@ No pre-Broadway engagement recorded.
 | Dode Bronson | Juanita Hall |
 | Hazel de Fay | Florence Lee |
 | Herb Marley | Canada Lee |
+| Humpty Singer | Hayes L Pryor |
 | Humpty Singer | Hayes Pryor |
 | Jake Edwards | Paul N Johnson |
 | Lieut. Loomis, U.S.N. | Tom Mosley |
 | Louie | Frank Ross |
 | Mattie Matthews | Carrington Lewis |
 | Peewee Moore | Henry Davis |
+| Ruby Keefer | Lulu B King |
 | Ruby Keefer | Lulu King |
+| Señor Gomez | Ken Renard |
 | Spud Newton | Milton Williams |
 | Texas Patton | Reginald Fenderson |
 | Unnamed role | Ken Renard |
@@ -280,6 +315,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -288,6 +327,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Mack Hilliard, Shepard Traube |
 | director (staging) | Shepard Traube |
 
 ## Design
@@ -298,6 +338,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Harlem Players |
 | producer | Harlem Players |
 
 ## Stage Crew
@@ -312,6 +353,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Robinson, Kenyon Nicholson |
 | playwright | Charles Robinson |
 
 ## Box Office
@@ -332,7 +374,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

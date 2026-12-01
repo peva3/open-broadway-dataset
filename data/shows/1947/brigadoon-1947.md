@@ -443,6 +443,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singer; Stuart Dalrymple"
+      performer: "Delbert Anderson"
+      person_id: "22834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sword Dancer"
+      performer: "George Drake"
+      person_id: "38626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Maggie Anderson"
+      performer: "Lidija Franklin"
+      person_id: "67168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Hayes Gordon"
+      person_id: "90507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sword Dancer"
+      performer: "Roland Guerard"
+      person_id: "95499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bagpiper"
+      performer: "Arthur Horn"
+      person_id: "7073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate MacQueen; Singer"
+      performer: "Margaret Hunter"
+      person_id: "72474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Fishmonger"
+      performer: "Bunty Kelley"
+      person_id: "13484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ken Leroy"
+      person_id: "63185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "MacGregor; Singer"
+      performer: "Earl Redding"
+      person_id: "26424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Stanley Simmons"
+      person_id: "100957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archie Beaton"
+      performer: "Elliot Sullivan"
+      person_id: "90498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy Dean; Singer"
+      performer: "Jeffrey Warren"
+      person_id: "54365"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -463,6 +554,18 @@ people:
       role: "orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Musical Director"
+      name: "Franz Allers"
+      person_id: "36242"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -475,6 +578,22 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94419"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Lewis"
+      person_id: "94419"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "direction"
+      role: "Press Director"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
     - department: "design"
       role: "costume designer"
       name: "David Ffolkes"
@@ -483,8 +602,23 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
       name: "Cheryl Crawford"
       person_id: "17495"
   crew:
@@ -497,8 +631,29 @@ people:
     - role: "production stage manager"
       name: "Ward Bishop"
       person_id: "109429"
+    - role: "Production Stage Manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+    - role: "Stage Manager"
+      name: "Jules Racine"
+      person_id: "60884"
+    - role: "Assistant Stage Manager"
+      name: "John Herman"
+      person_id: "57709"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jules Racine"
+      person_id: "60884"
+      character: "Angus McGuffie"
+    - role: "Replacement Performer"
+      name: "Priscilla Gillette"
+      person_id: "90424"
+      character: "Fiona MacLaren"
+    - role: "Replacement Performer"
+      name: "Hayes Gordon"
+      person_id: "90507"
+      character: "Sandy Dean"
 box_office:
   source: null
   first_week: null
@@ -529,7 +684,7 @@ awards:
     result: "won"
     recipient: "Agnes de Mille"
     recipient_type: "person"
-    person_id: "1295"
+    person_id: null
     productions:
       - "Brigadoon"
     production_ids:
@@ -585,6 +740,7 @@ The original production opened at the Ziegfeld Theatre on Broadway in 1947 and r
 | --- | --- |
 | Opened | 1947-03-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-07-31 |
 | Performances | 581 |
 | Intermissions | 1 |
@@ -603,8 +759,11 @@ No pre-Broadway engagement recorded.
 | Andrew MacLaren | Edward Cullen |
 | Angus McGuffie | Walter Scheff |
 | Archie Beaton | Elliot Sullivan |
+| Archie Beaton | Elliot Sullivan |
 | Bagpiper | James MacFadden |
+| Bagpiper | Arthur Horn |
 | Charlie Dalrymple | Lee Sullivan |
+| Dancer | Stanley Simmons |
 | Dancer | Stanley Simmons |
 | Dancer | William Weber |
 | Dancer | Charles McCraw |
@@ -614,6 +773,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Helen Gallagher |
 | Dancer | Ina Kurland |
 | Dancer | Anna Friedland |
+| Dancer | Ken Leroy |
 | Dancer | Kenneth Le Roy |
 | Dancer | Kirsten Valbor |
 | Dancer | Mary Martinet |
@@ -621,6 +781,10 @@ No pre-Broadway engagement recorded.
 | Dancer | Olga Lunick |
 | Dancer | Phyllis Gehrig |
 | Dancer | Richard D'Arcy |
+| Dancer; Fishmonger | Bunty Kelley |
+| Dancer; Maggie Anderson | Lidija Franklin |
+| Dancer; Sword Dancer | George Drake |
+| Dancer; Sword Dancer | Roland Guerard |
 | Ensemble/Other Roles | Arthur Horn |
 | Fiona MacLaren | Marion Bell |
 | Fishmonger | Bunty Kelley |
@@ -630,10 +794,13 @@ No pre-Broadway engagement recorded.
 | Jean MacLaren | Virginia Bosler |
 | Jeff Douglas | George Keane |
 | Kate MacQueen | Margaret Hunter |
+| Kate MacQueen; Singer | Margaret Hunter |
+| MacGregor; Singer | Earl Redding |
 | Maggie Anderson | Lidija Franklin |
 | Meg Brockie | Pamela Britton |
 | Mr. Lundie | William Hansen |
 | Sandy Dean | Jeffrey Warren |
+| Sandy Dean; Singer | Jeffrey Warren |
 | Singer | Tommy Matthews |
 | Singer | Virginia Oswald |
 | Singer | Betty Templeton |
@@ -653,8 +820,10 @@ No pre-Broadway engagement recorded.
 | Singer | Mark Kramer |
 | Singer | Michael Raymond |
 | Singer | Paul Valin |
+| Singer | Hayes Gordon |
 | Singer | Robert Lussier |
 | Singer | Shirley Robbins |
+| Singer; Stuart Dalrymple | Delbert Anderson |
 | Stuart Dalrymple | Delbert Anderson |
 | Sword Dancer | George Drake |
 | Sword Dancer | Roland Guerard |
@@ -666,10 +835,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angus McGuffie | Jules Racine | Replacement Performer |
+| Fiona MacLaren | Priscilla Gillette | Replacement Performer |
+| Sandy Dean | Hayes Gordon | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Ted Royal |
+| Musical Director | Franz Allers |
+| Vocal Arrangements | Frederick Loewe |
 | composer | Frederick Loewe |
 | musical director | Franz Allers |
 | orchestrator | Ted Royal |
@@ -679,6 +859,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Press Director | Wolfe Kaufman |
+| Staging | Robert Lewis |
+| Technical Director | Peggy Clark |
 | choreographer | Agnes De Mille |
 | director | Robert Lewis |
 | director (staging) | Robert Lewis |
@@ -687,6 +871,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | David Ffolkes |
 | lighting designer | Peggy Clark |
 
@@ -694,6 +881,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Dick Lamarr |
+| Company Manager | William T Blair |
+| General Manager | John Yorke |
+| Press Representative | Mary Ward |
+| Producer | Cheryl Crawford |
 | casting | Dick Lamarr |
 | company manager | William T Blair |
 | general manager | John Yorke |
@@ -704,6 +896,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Herman |
+| Production Stage Manager | Ward Bishop |
+| Stage Manager | Jules Racine |
 | assistant stage manager | John Herman |
 | production stage manager | Ward Bishop |
 | stage manager | Jules Racine |
@@ -716,6 +911,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Ffolkes | Frank Thompson |
+| Book | Alan Jay Lerner |
+| Lyrics | Alan Jay Lerner |
+| Music | Frederick Loewe |
+| Musical Assistant to Miss de Mille | Trude Rittman |
+| Orchestra Manager | Sol Gusikoff |
 | assistant to mr. ffolkes | Frank Thompson |
 | bookwriter | Alan Jay Lerner |
 | orchestra manager | Sol Gusikoff |

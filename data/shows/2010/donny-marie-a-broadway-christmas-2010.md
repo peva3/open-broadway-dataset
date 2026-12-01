@@ -44,10 +44,108 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Matthew Fish"
+      person_id: "pbp-matthewfish"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Karl Hendrickson"
+      person_id: "pbp-karlhendrickson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jermaine Johnson"
+      person_id: "pbp-jermainejohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kelene Johnson"
+      person_id: "pbp-kelenejohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Makinzee Love"
+      person_id: "pbp-makinzeelove"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Richard McAmish"
+      person_id: "pbp-richardmcamish"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jessie Thacker"
+      person_id: "pbp-jessiethacker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jaymz Tuaileva"
+      person_id: "pbp-jaymztuaileva"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ashley Williams"
+      person_id: "7495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ivy Michelle Williams"
+      person_id: "pbp-ivymichellewilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Jerry Williams"
+      person_id: "55051"
+    - department: "direction"
+      role: "Director"
+      name: "Barry Lather"
+      person_id: "pbp-barrylather"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Barry Lather"
+      person_id: "pbp-barrylather"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Bryan Anthony"
+      person_id: "pbp-bryananthony"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Bruce Granath"
+      person_id: "13175"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Morse"
+      person_id: "pbp-petermorse"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kirstin Gallo"
+      person_id: "pbp-kirstingallo"
   producers:
     - role: "producer (in association with)"
       name: "Greg Sperry"
@@ -55,8 +153,47 @@ people:
     - role: "producer"
       name: "Gregory Young"
       person_id: "42020"
+    - role: "Producer"
+      name: "Gregory Young"
+      person_id: "42020"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Magic Arts &amp; Entertainment"
+      person_id: "pbp-magicartsampentertainment"
+    - role: "Producer"
+      name: "NewSpace Entertainment"
+      person_id: "pbp-newspaceentertainment"
+    - role: "Producer"
+      name: "Atanas Ilitch"
+      person_id: "pbp-atanasilitch"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Bass"
+      performer: "Rochon Westmoreland"
+      person_id: "pbp-rochonwestmoreland"
+      chair: null
+    - instrument: "Drums"
+      performer: "Joey Finger"
+      person_id: "pbp-joeyfinger"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steven Lee"
+      person_id: "pbp-stevenlee"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Gabriel Falcon"
+      person_id: "pbp-gabrielfalcon"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mike Turnbull"
+      person_id: "pbp-miketurnbull"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Gil Kaupp"
+      person_id: "pbp-gilkaupp"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -110,8 +247,8 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -140,6 +277,7 @@ sources:
 | --- | --- |
 | Opened | 2010-12-14 |
 | Previewed from | 2010-12-09 |
+| Previews | unknown |
 | Closed | 2011-01-02 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -155,6 +293,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dancer | Ashley Williams |
+| Dancer | Ivy Michelle Williams |
+| Dancer | Jaymz Tuaileva |
+| Dancer | Jermaine Johnson |
+| Dancer | Jessie Thacker |
+| Dancer | Karl Hendrickson |
+| Dancer | Kelene Johnson |
+| Dancer | Makinzee Love |
+| Dancer | Matthew Fish |
+| Dancer | Richard McAmish |
 | Performer | Donny Osmond |
 | Performer | Marie Osmond |
 
@@ -164,22 +312,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Jerry Williams |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Choreographer | Bryan Anthony |
+| Choreographer | Barry Lather |
+| Director | Barry Lather |
+| Director of Marketing | Bruce Granath |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Kirstin Gallo |
+| Lighting Design | Peter Morse |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Erik Birkeland |
+| General Press Representative | The Hartman Group |
+| Press Representative | Matt Ross, Michael Hartman, Wayne Wolfe |
+| Producer | Atanas Ilitch, Gregory Young, Jon B Platt, Magic Arts &amp; Entertainment, NewSpace Entertainment |
 | producer | Gregory Young |
 | producer (in association with) | Greg Sperry |
 
@@ -189,12 +356,29 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Rochon Westmoreland |
+| Drums | Joey Finger |
+| Guitar | Steven Lee |
+| Percussion | Gabriel Falcon |
+| Trombone | Mike Turnbull |
+| Trumpet | Gil Kaupp |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Co-Set Design | Perry "Butch" Allen, Peter Morse |
+| Co-Video Design | Perry "Butch" Allen, Peter Morse |
+| Dance Captain | Jaymz Tuaileva |
+| General Management | Alchemy Production Group LLC, Carl Pasbjerg, Frank Scardino |
+| Photographer | Erik Kabik, Kim Goodwin |
+| Produced in Association with | Eric Gardner, Greg Sperry |
+| Production Coordinator | David Novich |
+| Production Design | Perry "Butch" Allen |
+| Production Management | Eberg Stage Solutions |
+| Sax | Robert Mader, Rocco Barbato |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -228,8 +412,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

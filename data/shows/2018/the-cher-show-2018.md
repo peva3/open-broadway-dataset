@@ -14,7 +14,7 @@ dates:
   closing: "2019-08-18"
 counts:
   previews: null
-  performances: 0
+  performances: 129
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -219,7 +219,225 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Star"
+      performer: "Stephanie J Block"
+      person_id: "101142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Teal Wicks"
+      person_id: "103153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babe"
+      performer: "Micaela Diamond"
+      person_id: "78392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Mackie; Robert Altman; Frank"
+      performer: "Michael Berresse"
+      person_id: "78466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rob Camilletti; Lee"
+      performer: "Michael Campayno"
+      person_id: "78517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregg Allman; John Southall"
+      performer: "Matthew Hydzik"
+      person_id: "76711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colleen; Ensemble"
+      performer: "Marija Abney"
+      person_id: "73801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridget; Ensemble"
+      performer: "Carleigh Bettiol"
+      person_id: "14448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Mackie's Assistant; Ensemble"
+      performer: "Taurean Everett"
+      person_id: "103128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil Spector; Top of the Pops Host; Sid the Censor; Infomercial Director; Ensemble"
+      performer: "Michael Fatica"
+      person_id: "78651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dark Lady; Ensemble"
+      performer: "Ashley Blair Fitzgerald"
+      person_id: "7468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Clark Five; Ensemble"
+      performer: "Michael Graceffa"
+      person_id: "78722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Clark Five; Steve the Scribe; Ensemble"
+      performer: "Blaine Krauss"
+      person_id: "pbp-blainekrauss"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Clark Five; Male ET Reporter; Ensemble"
+      performer: "Sam Lips"
+      person_id: "98144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Studio Singer; Cherelle; Ensemble"
+      performer: "Tiana Okoye"
+      person_id: "104877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherelle; Ensemble"
+      performer: "Jennifer Rias"
+      person_id: "54590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherelle; Female ET Reporter; Ensemble"
+      performer: "Angel Reda"
+      person_id: "4929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Clark Five; Digby the Writer; Ensemble"
+      performer: "Christopher Vo"
+      person_id: "18168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Studio Singer; Cherelle; Ensemble"
+      performer: "Alena Watters"
+      person_id: "2434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Clark Five; Ensemble"
+      performer: "Charlie Williams"
+      person_id: "17246"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Star; Lady"
+      performer: "Dee Roscioli"
+      person_id: "22775"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Amy Quanbeck"
+      person_id: "4418"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Sonny Bono; Rob Camilletti; Lee"
+      performer: "Michael Tacconi"
+      person_id: "79224"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Babe"
+      performer: "Tory Trowbridge"
+      person_id: "106021"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bob Mackie; Robert Altman; Frank; Gregg Allman; John Southall"
+      performer: "Ryan Worsing"
+      person_id: "97573"
+      covers: null
+      start: null
+      end: null
+    - character: "Star; Lady"
+      performer: "Alena Watters"
+      person_id: "2434"
+      covers: null
+      start: null
+      end: null
+    - character: "Babe"
+      performer: "Carleigh Bettiol"
+      person_id: "14448"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny Bono"
+      performer: "Michael Fatica"
+      person_id: "78651"
+      covers: null
+      start: null
+      end: null
+    - character: "Georgia Holt"
+      performer: "Ashley Blair Fitzgerald"
+      person_id: "7468"
+      covers: null
+      start: null
+      end: null
+    - character: "Georgia Holt"
+      performer: "Angel Reda"
+      person_id: "4929"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob Mackie; Robert Altman; Frank"
+      performer: "Sam Lips"
+      person_id: "98144"
+      covers: null
+      start: null
+      end: null
+    - character: "Gregg Allman; John Southall"
+      performer: "Charlie Williams"
+      person_id: "17246"
+      covers: null
+      start: null
+      end: null
+    - character: "Rob Camilletti; Lee"
+      performer: "Michael Graceffa"
+      person_id: "78722"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -235,6 +453,34 @@ people:
       role: "orchestrations, arrangements, & musical supervision"
       name: "Daryl Waters"
       person_id: "21371"
+    - department: "music"
+      role: "Conductor"
+      name: "Andrew Resnick"
+      person_id: "4784"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Sinai Tabak"
+      person_id: "pbp-sinaitabak"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Music Director"
+      name: "Andrew Resnick"
+      person_id: "4784"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Steve Orich"
+      person_id: "101563"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Zane Mark"
+      person_id: "112516"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -251,6 +497,46 @@ people:
       role: "associate director"
       name: "Travis Greisler"
       person_id: "106101"
+    - department: "direction"
+      role: "Director"
+      name: "Jason Moore"
+      person_id: "53166"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "Co-Choreographer of \"Different Kind of Love Song\""
+      name: "Grady McLeod Bowman"
+      person_id: "41753"
+    - department: "direction"
+      role: "Co-Choreographer of \"Save Up All Your Tears\""
+      name: "Karla Puno Garcia"
+      person_id: "61943"
+    - department: "direction"
+      role: "Co-Choreographer of \"Believe\""
+      name: "Jon Rua"
+      person_id: "59062"
+    - department: "direction"
+      role: "Co-Choreographer of \"Mash Up\""
+      name: "Martha Nichols"
+      person_id: "pbp-marthanichols"
+    - department: "direction"
+      role: "Co-Choreographer of \"Strong Enough\""
+      name: "Nick Kenkel"
+      person_id: "84677"
+    - department: "direction"
+      role: "Co-Choreographer of \"Woman's World\""
+      name: "Olivia Cipolla"
+      person_id: "pbp-oliviacipolla"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Travis Greisler"
+      person_id: "106101"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Mark Myars"
+      person_id: "74743"
     - department: "design"
       role: "costume designer"
       name: "Bob Mackie"
@@ -279,13 +565,218 @@ people:
       role: "sound designer"
       name: "Nevin Steinberg"
       person_id: "84483"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Video & Projection Design"
+      name: "Darrel Maloney"
+      person_id: "21308"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Makeup Designer"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Mary Hamrick"
+      person_id: "75835"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "M. Meriwether Snipes"
+      person_id: "pbp-mmeriwethersnipes"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michelle Ridley"
+      person_id: "79447"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Jenks"
+      person_id: "pbp-amandajenks"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Brian McMullen"
+      person_id: "pbp-brianmcmullen"
+    - department: "design"
+      role: "Assistant Video Designer"
+      name: "Johnny Moreno"
+      person_id: "pbp-johnnymoreno"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Connor Wang"
+      person_id: "pbp-connorwang"
+    - department: "design"
+      role: "Associate Wig & Hair Designer"
+      name: "Rachael Geier"
+      person_id: "pbp-rachaelgeier"
+    - department: "design"
+      role: "Associate Makeup Designer"
+      name: "Joya Giambrone"
+      person_id: "pbp-joyagiambrone"
   producers:
     - role: "producer"
       name: "Flody Suarez"
       person_id: "33851"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Flody Suarez"
+      person_id: "33851"
+    - role: "Producer"
+      name: "Jeffrey Seller"
+      person_id: "54348"
+    - role: "Producer"
+      name: "Cher"
+      person_id: "pbp-cher"
+    - role: "Executive Producer"
+      name: "Roger Davies"
+      person_id: "pbp-rogerdavies"
+    - role: "Executive Producer"
+      name: "Lindsay Scott"
+      person_id: "pbp-lindsayscott"
+    - role: "Executive Producer"
+      name: "Larry Poindexter"
+      person_id: "pbp-larrypoindexter"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Michelle Bosch"
+      person_id: "79412"
+    - role: "Assistant Stage Manager"
+      name: "Tiffany N. Robinson"
+      person_id: "pbp-tiffanynrobinson"
+    - role: "Production Stage Manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - role: "Assistant Stage Manager"
+      name: "Haley Wilson"
+      person_id: "pbp-haleywilson"
+  orchestra:
+    - instrument: "Keyboard 1"
+      performer: "Andrew Resnick"
+      person_id: "4784"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Sinai Tabak"
+      person_id: "pbp-sinaitabak"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dan Willis"
+      person_id: "20772"
+      chair: null
+    - instrument: "Trumpet 1"
+      performer: "Barry Danielian"
+      person_id: "8521"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Manuel Ruiz"
+      person_id: "pbp-manuelruiz"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Natalie Cressman"
+      person_id: "pbp-nataliecressman"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dan Weiner"
+      person_id: "pbp-danweiner"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Matt Smallcomb"
+      person_id: "pbp-mattsmallcomb"
+      chair: null
+    - instrument: "Bass"
+      performer: "Luico Hopper"
+      person_id: "70104"
+      chair: null
+    - instrument: "Guitar 1"
+      performer: "Steve Bargonetti"
+      person_id: "101475"
+      chair: null
+    - instrument: "Guitar 2"
+      performer: "Thad C. DeBrock"
+      person_id: "pbp-thadcdebrock"
+      chair: null
+    - instrument: "Violin (IHC)"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Violin 2/Viola"
+      performer: "Kiku Enomoto"
+      person_id: "pbp-kikuenomoto"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eleanor Norton"
+      person_id: "pbp-eleanornorton"
+      chair: null
+    - instrument: "Assistant Keyboard Programmer"
+      performer: "Max Gordon"
+      person_id: "77337"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Jim Hynes"
+      person_id: "55495"
+      chair: null
+    - instrument: "Bass"
+      performer: "Julia Adamy"
+      person_id: "pbp-juliaadamy"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Allie Meixner"
+      person_id: "pbp-alliemeixner"
+      character: "Cherelle; Ensemble"
+    - role: "Replacement Performer"
+      name: "Michael Tacconi"
+      person_id: "79224"
+      character: "Gregg Allman; John Southall"
+    - role: "Replacement Performer"
+      name: "Colby Q. Lindeman"
+      person_id: "pbp-colbyqlindeman"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kristin Yancy"
+      person_id: "pbp-kristinyancy"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michał Kołaczkowski"
+      person_id: "pbp-michałkołaczkowski"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-11-04"
@@ -569,12 +1060,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -614,8 +1102,9 @@ The musical had a workshop in the fall of 2017 in New York City, followed by its
 | --- | --- |
 | Opened | 2018-12-03 |
 | Previewed from | 2018-11-01 |
+| Previews | unknown |
 | Closed | 2019-08-18 |
-| Performances | unknown |
+| Performances | 129 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Neil Simon Theatre, New York |
@@ -633,6 +1122,18 @@ No pre-Broadway engagement recorded.
 | "Lady" Cher | Teal Wicks |
 | "Lady" Cher | Dee Roscioli |
 | "Star" Cher | Stephanie J Block |
+| Babe | Micaela Diamond |
+| Bob Mackie's Assistant; Ensemble | Taurean Everett |
+| Bob Mackie; Robert Altman; Frank | Michael Berresse |
+| Bridget; Ensemble | Carleigh Bettiol |
+| Cherelle; Ensemble | Jennifer Rias |
+| Cherelle; Female ET Reporter; Ensemble | Angel Reda |
+| Colleen; Ensemble | Marija Abney |
+| Dave Clark Five; Digby the Writer; Ensemble | Christopher Vo |
+| Dave Clark Five; Ensemble | Charlie Williams |
+| Dave Clark Five; Ensemble | Michael Graceffa |
+| Dave Clark Five; Male ET Reporter; Ensemble | Sam Lips |
+| Dave Clark Five; Steve the Scribe; Ensemble | Blaine Krauss |
 | Ensemble | Taurean Everett |
 | Ensemble | Tiana Okoye |
 | Ensemble | Blaine Alden Krauss |
@@ -648,25 +1149,63 @@ No pre-Broadway engagement recorded.
 | Ensemble | Sam Lips |
 | Georgia Holt | Emily Skinner |
 | Gregg Allman | Matthew Hydzik |
+| Gregg Allman; John Southall | Matthew Hydzik |
+| Lady | Teal Wicks |
 | Performer | Tory Trowbridge |
 | Performer | Amy Quanbeck |
 | Performer | Michael Tacconi |
 | Performer | Ryan Worsing |
+| Phil Spector; Top of the Pops Host; Sid the Censor; Infomercial Director; Ensemble | Michael Fatica |
 | Rob Camilletti | Michael Campayno |
+| Rob Camilletti; Lee | Michael Campayno |
 | Robert Altman | Michael Berresse |
 | Sonny Bono | Jarrod Spector |
+| Star | Stephanie J Block |
+| Studio Singer; Cherelle; Ensemble | Tiana Okoye |
+| Studio Singer; Cherelle; Ensemble | Alena Watters |
 | The Dark Lady | Ashley Blair Fitzgerald |
+| The Dark Lady; Ensemble | Ashley Blair Fitzgerald |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Babe | Carleigh Bettiol | Understudy/Swing |
+| Bob Mackie; Robert Altman; Frank | Sam Lips | Understudy/Swing |
+| Georgia Holt | Angel Reda | Understudy/Swing |
+| Georgia Holt | Ashley Blair Fitzgerald | Understudy/Swing |
+| Gregg Allman; John Southall | Charlie Williams | Understudy/Swing |
+| Rob Camilletti; Lee | Michael Graceffa | Understudy/Swing |
+| Sonny Bono | Michael Fatica | Understudy/Swing |
+| Star; Lady | Dee Roscioli | Understudy/Swing |
+| Star; Lady | Alena Watters | Understudy/Swing |
+| Swing | Amy Quanbeck | Understudy/Swing |
+| Swing; Babe | Tory Trowbridge | Understudy/Swing |
+| Swing; Bob Mackie; Robert Altman; Frank; Gregg Allman; John Southall | Ryan Worsing | Understudy/Swing |
+| Swing; Sonny Bono; Rob Camilletti; Lee | Michael Tacconi | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cherelle; Ensemble | Allie Meixner | Replacement Performer |
+| Gregg Allman; John Southall | Michael Tacconi | Replacement Performer |
+| Swing | Colby Q. Lindeman | Replacement Performer |
+| Swing | Kristin Yancy | Replacement Performer |
+| Swing | Michał Kołaczkowski | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Steve Orich |
+| Associate Conductor | Sinai Tabak |
+| Conductor | Andrew Resnick |
+| Dance Music Arrangements | Daryl Waters, Zane Mark |
+| Music Director | Andrew Resnick |
+| Orchestrations | Daryl Waters |
 | music director | Andrew Resnick |
 | orchestrations and arrangements | Daryl Waters |
 | orchestrations, arrangements, & musical supervision | Daryl Waters |
@@ -675,6 +1214,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Mark Myars |
+| Associate Director | Travis Greisler |
+| Choreographer | Christopher Gattelli |
+| Co-Choreographer of "Believe" | Jon Rua |
+| Co-Choreographer of "Different Kind of Love Song" | Grady McLeod Bowman |
+| Co-Choreographer of "Mash Up" | Martha Nichols |
+| Co-Choreographer of "Save Up All Your Tears" | Karla Puno Garcia |
+| Co-Choreographer of "Strong Enough" | Nick Kenkel |
+| Co-Choreographer of "Woman's World" | Olivia Cipolla |
+| Director | Jason Moore |
 | associate choreographer | Mark Myars |
 | associate director | Travis Greisler |
 | choreographer | Christopher Gattelli |
@@ -684,6 +1233,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amanda Jenks, M. Meriwether Snipes, Michelle Ridley |
+| Assistant Lighting Designer | Timothy Reed |
+| Assistant Set Designer | A Ram Kim |
+| Assistant Sound Designer | Connor Wang |
+| Assistant Video Designer | Johnny Moreno |
+| Associate Costume Designer | Brian J Bustos, Sarah Laux |
+| Associate Lighting Designer | Paul Toben |
+| Associate Makeup Designer | Joya Giambrone |
+| Associate Set Designer | Mary Hamrick |
+| Associate Sound Designer | Jason Crystal |
+| Associate Video Designer | Brian McMullen |
+| Associate Wig & Hair Designer | Rachael Geier |
+| Costume Design | Bob Mackie |
+| Hair & Wig Design | Charles G LaPointe |
+| Lighting Design | Kevin Adams |
+| Makeup Designer | Cookie Jordan |
+| Sound Design | Nevin Steinberg |
+| Video & Projection Design | Darrel Maloney |
 | costume designer | Bob Mackie |
 | hair and wig design | Charles G LaPointe |
 | lighting designer | Kevin Adams |
@@ -696,21 +1263,63 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Andrew Fick |
+| Casting | Patrick Goodwin, Telsey + Company |
+| Company Manager | Roseanna Sharrow |
+| Executive Producer | Larry Poindexter, Lindsay Scott, Roger Davies |
+| General Press Representative | Rubenstein |
+| Press Representative | Alexis Reynolds, Amy Jacobs, Brady Littlefield, Juliana Hannett, Nicole Suder |
+| Producer | Cher, Flody Suarez, Jeffrey Seller |
 | general manager | Baseline Theatrical |
 | producer | Flody Suarez |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Haley Wilson, Tiffany N. Robinson |
+| Production Stage Manager | Frank Lombardi, Michael J Passaro |
+| Stage Manager | Michelle Bosch |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Keyboard Programmer | Max Gordon |
+| Bass | Julia Adamy, Luico Hopper |
+| Cello | Eleanor Norton |
+| Drums | Dan Weiner |
+| Guitar 1 | Steve Bargonetti |
+| Guitar 2 | Thad C. DeBrock |
+| Keyboard 1 | Andrew Resnick |
+| Keyboard 2 | Sinai Tabak |
+| Percussion | Matt Smallcomb |
+| Reeds | Dan Willis |
+| Trombone | Natalie Cressman |
+| Trumpet 1 | Barry Danielian |
+| Trumpet 2 | Jim Hynes, Manuel Ruiz |
+| Violin (IHC) | Paul Woodiel |
+| Violin 2/Viola | Kiku Enomoto |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Daryl Waters |
+| Assistant Dance Captain | Amy Quanbeck |
+| Book | Rick Elice |
+| Dance Captain | Ryan Worsing |
+| Dialect Coach | Kate Wilson |
+| Electronic Music Design | Andrew Barrett |
+| General Management | Andy Jones, Baseline Theatrical, Nick Lugo |
+| Music Coordinator | Dean Sharenow |
+| Music Copying | Emily Grishman Music Preparation |
+| Music Preparation | Adriana Grace, Emily Grishman |
+| Music Supervision | Daryl Waters |
+| Set Design | Brett J Banakis, Christine Jones |
+| Social Media | Marathon Digital |
+| Technical Supervision | Hudson Theatrical Associates |
 | book | Rick Elice |
 | electronic music design | Andrew Barrett |
 | music coordinator | Dean Sharenow |
@@ -755,14 +1364,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

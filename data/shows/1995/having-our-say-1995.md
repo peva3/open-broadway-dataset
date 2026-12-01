@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-03-16"
   opening: "1995-04-06"
   closing: "1995-12-31"
 counts:
-  previews: null
+  previews: 24
   performances: 317
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1995-04-06"
       end: "1995-12-31"
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Miss Sadie Delany"
+      performer: "Frances Foster"
+      person_id: "34630"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Bessie Delany"
+      performer: "Novella Nelson"
+      person_id: "85563"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,10 +78,26 @@ people:
       role: "composer (incidental music)"
       name: "Baikida Carroll"
       person_id: "8078"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Baikida Carroll"
+      person_id: "8078"
     - department: "direction"
       role: "director"
       name: "Emily Mann"
       person_id: "30739"
+    - department: "direction"
+      role: "Director"
+      name: "Emily Mann"
+      person_id: "30739"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Emily Mann"
+      person_id: "30739"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Jeffrey Woodward"
+      person_id: "pbp-jeffreywoodward"
     - department: "design"
       role: "lighting designer"
       name: "Allen Lee Hughes"
@@ -90,6 +118,30 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Projection Design"
+      name: "Sage Marie Carter"
+      person_id: "97810"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Kate Best"
+      person_id: "61989"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -100,6 +152,15 @@ people:
     - role: "producer"
       name: "Judith Rutherford James"
       person_id: "60733"
+    - role: "Producer"
+      name: "Camille O. Cosby"
+      person_id: "pbp-camilleocosby"
+    - role: "Producer"
+      name: "Judith Rutherford James"
+      person_id: "60733"
+    - role: "Original Producer"
+      name: "McCarter Theatre"
+      person_id: "pbp-mccartertheatre"
   crew:
     - role: "stage manager"
       name: "Ed DeShae"
@@ -107,6 +168,15 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "Ed DeShae"
+      person_id: "26547"
+    - role: "Production Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
   orchestra: []
   replacements: []
 box_office:
@@ -367,11 +437,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -399,7 +466,7 @@ sources:
 
 # Having Our Say
 
-*Original play · opened 06 April 1995 at the Booth Theatre (Broadway), New York*
+*Original play · opened 06 April 1995 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -412,12 +479,13 @@ The book has been translated into six languages. In 1995, the book was recognize
 | Field | Value |
 | --- | --- |
 | Opened | 1995-04-06 |
-| Previewed from | — |
+| Previewed from | 1995-03-16 |
+| Previews | 24 |
 | Closed | 1995-12-31 |
 | Performances | 317 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -437,24 +505,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Bessie Delany | Novella Nelson | Understudy/Swing |
+| Miss Sadie Delany | Frances Foster | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Baikida Carroll |
 | composer (incidental music) | Baikida Carroll |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Emily Mann |
+| Director | Emily Mann |
+| Managing Director | Jeffrey Woodward |
 | director | Emily Mann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Judy Dearing |
+| Lighting Design | Allen Lee Hughes |
+| Make-Up Design | Kate Best |
+| Projection Design | Sage Marie Carter, Wendall K Harrington |
+| Scenic Design | Thomas Lynch |
 | costume designer | Judy Dearing |
 | lighting designer | Allen Lee Hughes |
 | make-up designer | Kate Best |
@@ -465,6 +549,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Cole Productions, Inc. |
+| Marketing Manager | Karen Zornow |
+| Original Producer | McCarter Theatre |
+| Press Representative | Aperture Public Relations |
+| Producer | Camille O. Cosby, Judith Rutherford James |
 | advertising | Inc. Serino Coyne |
 | company manager | Lisa M Poyer |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -477,6 +568,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Karen Armstrong, Martin Gold |
+| Stage Manager | Ed DeShae |
 | production stage manager | Martin Gold |
 | stage manager | Ed DeShae |
 
@@ -488,6 +581,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the book by | A. Elizabeth Delany, Amy Hill Hearth, Sarah L. Delany |
+| In Association with | Dreyfuss/James Productions, Inc. |
+| Slides Produced by | Eriksson Design, Inc |
+| Technical Supervisor | Gene O'Donovan |
+| Writer | Emily Mann |
 | playwright | Emily Mann |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -531,14 +629,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

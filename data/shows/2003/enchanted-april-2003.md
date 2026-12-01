@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-04-08"
   opening: "2003-04-29"
   closing: "2003-08-31"
 counts:
-  previews: null
+  previews: 24
   performances: 143
   intermissions: 1
 runtime_minutes: null
@@ -100,7 +100,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Denny Dillon"
+      person_id: "23093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Isabel Keating"
+      person_id: "48910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Adams"
+      person_id: "52449"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Antony Wilding; Frederick Arnott; Mellersh Wilton"
+      performer: "John Feltch"
+      person_id: "57438"
+      covers: null
+      start: null
+      end: null
+    - character: "Costanza; Mrs. Graves; Servant"
+      performer: "Jill Tanner"
+      person_id: "55409"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +145,18 @@ people:
       role: "director"
       name: "Michael Wilson"
       person_id: "79298"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Wilson"
+      person_id: "79298"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Eric Amburg"
+      person_id: "pbp-ericamburg"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Max Williams"
+      person_id: "77441"
     - department: "design"
       role: "associate costume designer"
       name: "Alejo Vietti"
@@ -144,6 +189,54 @@ people:
       role: "scenic designer"
       name: "Tony Straiges"
       person_id: "105972"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Chris Akins"
+      person_id: "17668"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Michael Creason"
+      person_id: "78555"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Charles Corcoran"
+      person_id: "16117"
   producers:
     - role: "assistant to the producer"
       name: "Eric Sanders"
@@ -154,6 +247,66 @@ people:
     - role: "associate producer"
       name: "Lionel Goldfrank III"
       person_id: "67908"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Richard Gross"
+      person_id: "pbp-richardgross"
+    - role: "Producer"
+      name: "Ellen Berman"
+      person_id: "pbp-ellenberman"
+    - role: "Producer"
+      name: "Raymond J Greenwald"
+      person_id: "91730"
+    - role: "Producer"
+      name: "Pearl Berman Greenwald"
+      person_id: "pbp-pearlbermangreenwald"
+    - role: "Producer"
+      name: "Irving Welzer"
+      person_id: "48814"
+    - role: "Producer"
+      name: "Libby Adler Mages"
+      person_id: "67139"
+    - role: "Producer"
+      name: "Mari Glick"
+      person_id: "pbp-mariglick"
+    - role: "Producer"
+      name: "Howard R. Berlin"
+      person_id: "pbp-howardrberlin"
+    - role: "Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Producer"
+      name: "Frederic B. Vogel"
+      person_id: "pbp-fredericbvogel"
+    - role: "Associate Producer"
+      name: "Jack W. Batman"
+      person_id: "pbp-jackwbatman"
+    - role: "Associate Producer"
+      name: "Tonja Walker Davidson"
+      person_id: "pbp-tonjawalkerdavidson"
+    - role: "Associate Producer"
+      name: "Lionel Goldfrank III"
+      person_id: "67908"
+    - role: "Original Producer"
+      name: "Hartford Stage"
+      person_id: "pbp-hartfordstage"
+    - role: "Producer"
+      name: "Dori Berinstein"
+      person_id: "pbp-doriberinstein"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Les Goldman"
+      person_id: "pbp-lesgoldman"
+    - role: "Producer"
+      name: "Barrie Loeks"
+      person_id: "pbp-barrieloeks"
+    - role: "Producer"
+      name: "Jim Loeks"
+      person_id: "pbp-jimloeks"
   crew:
     - role: "production stage manager"
       name: "Katherine Lee Boyer"
@@ -164,8 +317,24 @@ people:
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Manager"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Production Stage Manager"
+      name: "Katherine Lee Boyer"
+      person_id: "62313"
+    - role: "Stage Manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Hines"
+      person_id: "57729"
+      character: "Antony Wilding; Frederick Arnott; Mellersh Wilton"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-04-13"
@@ -329,11 +498,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -371,7 +537,8 @@ Enchanted April is a 2003 stage play by Matthew Barber, adapted from Elizabeth v
 | Field | Value |
 | --- | --- |
 | Opened | 2003-04-29 |
-| Previewed from | — |
+| Previewed from | 2003-04-08 |
+| Previews | 24 |
 | Closed | 2003-08-31 |
 | Performances | 143 |
 | Intermissions | 1 |
@@ -397,12 +564,24 @@ No pre-Broadway engagement recorded.
 | Rose Arnott | Molly Ringwald |
 | Servant | Jill Tanner |
 | Servant | John Feltch |
+| Unnamed role | Denny Dillon |
+| Unnamed role | Isabel Keating |
+| Unnamed role | Jane Adams |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antony Wilding; Frederick Arnott; Mellersh Wilton | John Feltch | Understudy/Swing |
+| Costanza; Mrs. Graves; Servant | Jill Tanner | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antony Wilding; Frederick Arnott; Mellersh Wilton | John Hines | Replacement Performer |
 
 ## Music
 
@@ -412,6 +591,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Eric Amburg, Max Williams |
+| Director | Michael Wilson |
 | assistant director | Max Williams |
 | director | Michael Wilson |
 
@@ -419,6 +600,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Charles Corcoran |
+| Associate Costume Design | Alejo Vietti |
+| Associate Lighting Design | Chris Akins |
+| Associate Scenic Design | Todd Potter |
+| Associate Sound Design | Michael Creason |
+| Costume Design | Jess Goldstein |
+| Hair Design | Paul Huntley |
+| Lighting Design | Rui Rita |
+| Make-up Design | Angelina Avallone |
+| Scenic Design | Tony Straiges |
+| Sound Design | John Gromada |
+| Wig Design | Paul Huntley |
 | associate costume designer | Alejo Vietti |
 | associate lighting designer | Chris Akins |
 | associate scenic designer | Todd Potter |
@@ -432,6 +625,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Jack W. Batman, Lionel Goldfrank III, Tonja Walker Davidson |
+| Casting | Bernard Telsey |
+| Company Manager | A Scott Falk, Michael Lonergan |
+| General Manager | Laura Heller |
+| General Press Representative | Irene Gandy |
+| Marketing | The Nancy Richards Group |
+| Original Producer | Hartford Stage |
+| Press Representative | Michael Dressel, Michelle Patrick |
+| Producer | Barrie Loeks, Dori Berinstein, Ellen Berman, Frederic B. Vogel, Howard R. Berlin, Irving Welzer, Jeffrey Richards, Jerry Frankel, Jim Loeks, Les Goldman, Libby Adler Mages, Mari Glick, Pearl Berman Greenwald, Raymond J Greenwald, Richard Gross, Terry Schnuck |
 | advertising | Inc. Serino Coyne |
 | assistant to the producer | Eric Sanders |
 | associate producer | Lionel Goldfrank III |
@@ -446,6 +649,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Peter Fulbright, Tech Production Services, Inc. |
+| Production Stage Manager | Katherine Lee Boyer |
+| Stage Manager | Matthew Aaron Stern |
 | production manager | Peter Fulbright |
 | production stage manager | Katherine Lee Boyer |
 | stage manager | Matthew Aaron Stern |
@@ -458,6 +664,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel | Elizabeth von Arnim |
+| Dialect Coach | Deborah Hecht |
+| Dramaturg | Eric Amburg |
+| Original Music | John Gromada |
+| Photographer | Carol Rosegg |
+| Playwright | Matthew Barber |
+| Promotions | The Nancy Richards Group |
 | dialect coach | Deborah Hecht |
 | playwright | Matthew Barber |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -500,13 +713,9 @@ Feeling lost in the shadows of marriage and forgotten in the rush of 1920s post-
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

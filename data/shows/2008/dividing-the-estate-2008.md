@@ -13,13 +13,13 @@ dates:
   opening: "2008-11-20"
   closing: "2009-01-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 31
+  performances: 50
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2008-11-20"
       end: "2009-01-04"
@@ -121,7 +121,62 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cathleen"
+      performer: "Keiana Richard"
+      person_id: "pbp-keianarichard"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bob; Lewis"
+      performer: "Stephen Bradbury"
+      person_id: "101210"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucille; Mary Jo"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob; Son"
+      performer: "Kevin O'Rouke"
+      person_id: "pbp-kevinorouke"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene; Pauline"
+      performer: "Annie Purcell"
+      person_id: "6079"
+      covers: null
+      start: null
+      end: null
+    - character: "Cathleen; Mildred"
+      performer: "Kelly Taffe"
+      person_id: "pbp-kellytaffe"
+      covers: null
+      start: null
+      end: null
+    - character: "Stella"
+      performer: "Jill Tanner"
+      person_id: "55409"
+      covers: null
+      start: null
+      end: null
+    - character: "Emily; Sissie"
+      performer: "Jennifer Joan Thompson"
+      person_id: "pbp-jenniferjoanthompson"
+      covers: null
+      start: null
+      end: null
+    - character: "Doug"
+      performer: "Charles Turner"
+      person_id: "17067"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -133,6 +188,34 @@ people:
       role: "director"
       name: "Michael Wilson"
       person_id: "79298"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Wilson"
+      person_id: "79298"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Maxwell Williams"
+      person_id: "pbp-maxwellwilliams"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "costume designer"
       name: "David C Woolard"
@@ -145,11 +228,74 @@ people:
       role: "lighting designer"
       name: "Rui Rita"
       person_id: "96857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jeff Cowie"
+      person_id: "54158"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "David Barber"
+      person_id: "21519"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Kevin Brainerd"
+      person_id: "63598"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ben Krall"
+      person_id: "9236"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Bridget O'Connor"
+      person_id: "12989"
   producers:
     - role: "producer (by arrangement with)"
       name: "Primary Stages"
       person_id: "90401"
-  crew: []
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Original Producer"
+      name: "McCarter Theatre"
+      person_id: "pbp-mccartertheatre"
+    - role: "Previous Producer"
+      name: "Great Lakes Theater Festival"
+      person_id: "pbp-greatlakestheaterfestival"
+    - role: "Previous Producer"
+      name: "Stevens Center of the North Carolina School of the Arts"
+      person_id: "pbp-stevenscenterofthenorthcarolinaschoolofthearts"
+  crew:
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Assistant Stage Manager"
+      name: "Cole P. Bonenberger"
+      person_id: "pbp-colepbonenberger"
+    - role: "Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
   orchestra: []
   replacements: []
 box_office:
@@ -265,12 +411,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -297,7 +440,7 @@ sources:
 
 # Dividing The Estate
 
-*Original play · opened 20 November 2008 at the Booth Theatre (Broadway), New York*
+*Original play · opened 20 November 2008 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -309,11 +452,12 @@ Dividing the Estate is a play by Horton Foote. The play premiered at the McCarte
 | --- | --- |
 | Opened | 2008-11-20 |
 | Previewed from | 2008-10-23 |
+| Previews | 31 |
 | Closed | 2009-01-04 |
-| Performances | unknown |
+| Performances | 50 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -326,6 +470,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bob | James DeMarse |
 | Cathleen | Keiana Richards |
+| Cathleen | Keiana Richard |
 | Doug | Arthur French |
 | Emily | Jenny Dare Paulin |
 | Irene | Virginia Kull |
@@ -342,7 +487,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bob; Lewis | Stephen Bradbury | Understudy/Swing |
+| Bob; Son | Kevin O'Rouke | Understudy/Swing |
+| Cathleen; Mildred | Kelly Taffe | Understudy/Swing |
+| Doug | Charles Turner | Understudy/Swing |
+| Emily; Sissie | Jennifer Joan Thompson | Understudy/Swing |
+| Irene; Pauline | Annie Purcell | Understudy/Swing |
+| Lucille; Mary Jo | Jennifer Harmon | Understudy/Swing |
+| Stella | Jill Tanner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -354,12 +512,28 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Maxwell Williams |
+| Director | Michael Wilson |
+| Fight Director | BH Barry |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Linda Mason Ross |
 | director | Michael Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Bridget O'Connor |
+| Associate Costume Designer | Kevin Brainerd |
+| Associate Lighting Designer | Ben Krall |
+| Associate Set Designer | David Barber |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | David C Woolard |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Rui Rita |
+| Scenic Design | Jeff Cowie |
 | costume designer | David C Woolard |
 | lighting designer | Rui Rita |
 | scenic designer | Jeff Cowie |
@@ -368,11 +542,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Jessica Niebanck |
+| Casting | Stephanie Klapper |
+| Company Manager | Matthew Markoff |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| Original Producer | McCarter Theatre |
+| Previous Producer | Great Lakes Theater Festival, Stevens Center of the North Carolina School of the Arts |
+| Producer | Lincoln Center Theater |
 | producer (by arrangement with) | Primary Stages |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Cole P. Bonenberger |
+| Associate Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Roy Harris |
 
 ## Orchestra
 
@@ -382,6 +571,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| By Arrangement with | Primary Stages |
+| LCT Dramaturg | Anne Cattaneo |
+| Original Music and Sound | John Gromada |
+| Photographer | Joan Marcus |
+| Playwright | Horton Foote |
+| Technical Supervisor | Patrick Merryman, William Nagle |
 | playwright | Horton Foote |
 
 ## Box Office
@@ -422,14 +617,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

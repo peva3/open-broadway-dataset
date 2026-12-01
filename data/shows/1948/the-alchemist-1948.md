@@ -184,6 +184,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Neighbor"
+      performer: "Robert Busch"
+      person_id: "93828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Officer; Cook"
+      performer: "Stanley Carlson"
+      person_id: "100851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Face; Jeremy"
+      performer: "José Ferrer"
+      person_id: "60417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Epicure Mammon"
+      performer: "Ezra Stone"
+      person_id: "99419"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,6 +220,10 @@ people:
       role: "director (staging)"
       name: "Morton Da Costa"
       person_id: "81929"
+    - department: "direction"
+      role: "Staging"
+      name: "Morton DaCosta"
+      person_id: "81930"
     - department: "design"
       role: "costume designer"
       name: "Emeline C Roche"
@@ -200,10 +232,25 @@ people:
       role: "scenic designer"
       name: "Herbert Brodkin"
       person_id: "46539"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -276,6 +323,7 @@ The Alchemist is a verse drama comedy by English playwright Ben Jonson. First pe
 | --- | --- |
 | Opened | 1948-05-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-05-16 |
 | Performances | 14 |
 | Intermissions | 0 |
@@ -292,12 +340,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Officer | Stanley Carlson |
+| 1st Officer; Cook | Stanley Carlson |
 | 2nd Officer | Leonardo Cimino |
 | Ananias | Robinson Stone |
 | Dame Pliant | Phyllis Hill |
 | Dapper | William Nichols |
 | Doll Common | Nan McFarland |
 | Drugger | Ray Walston |
+| Face; Jeremy | José Ferrer |
 | Jeremy | José Ferrer |
 | Kastril | Hiram Sherman |
 | Lovewit | Bertram Thorn |
@@ -309,8 +359,10 @@ No pre-Broadway engagement recorded.
 | Neighbor | Mack Busch |
 | Neighbor | Margaret Suttle |
 | Neighbor | Richard McMurray |
+| Neighbor | Robert Busch |
 | Parson | Will Kuluva |
 | Pertinax Surly | Robert Carroll |
+| Sir Epicure Mammon | Ezra Stone |
 | Sir Epicure Mammon | Ezra Stone |
 | Subtle | George Coulouris |
 
@@ -320,6 +372,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -328,12 +384,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Morton DaCosta |
 | director (staging) | Morton Da Costa |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Lighting Design | Herbert Brodkin |
+| Scenic Design | Herbert Brodkin |
 | costume designer | Emeline C Roche |
 | scenic designer | Herbert Brodkin |
 
@@ -341,6 +401,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -355,6 +416,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Deems Taylor |
+| Writer | Ben Jonson |
 | playwright | Ben Jonson |
 
 ## Box Office

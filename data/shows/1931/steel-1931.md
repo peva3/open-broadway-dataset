@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-17"
-  closing: null
+  closing: "1931-11-28"
 counts:
   previews: null
   performances: 14
@@ -22,7 +22,7 @@ venues:
     - name: "Times Square Theatre"
       city: "New York"
       start: "1931-11-17"
-      end: null
+      end: "1931-11-28"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Detective Johnson"
+      performer: "Lew Eckels"
+      person_id: "66933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Nelson"
+      performer: "Byron McGrath"
+      person_id: "13644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Donovan"
+      performer: "Royal Dana Tracey"
+      person_id: "pbp-royaldanatracey"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,10 +185,17 @@ people:
       role: "director (staging)"
       name: "John Wexley"
       person_id: "58822"
+    - department: "direction"
+      role: "Staging"
+      name: "John Wexley"
+      person_id: "58822"
   producers:
     - role: "producer"
       name: "Inc. Richard Geist"
       person_id: "92756"
+    - role: "Producer"
+      name: "Richard Geist, Inc."
+      person_id: "pbp-richardgeistinc"
   crew: []
   orchestra: []
   replacements: []
@@ -204,7 +232,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -234,12 +261,13 @@ sources:
 | --- | --- |
 | Opened | 1931-11-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-28 |
 | Performances | 14 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Times Square Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -255,9 +283,12 @@ No pre-Broadway engagement recorded.
 | Charley Yart | Frank Ray |
 | Daniel Raldny | Egon Brecher |
 | Detective Donovan | Dana Tracey |
+| Detective Donovan | Royal Dana Tracey |
+| Detective Johnson | Lew Eckels |
 | Detective Johnson | Lewis Eckels |
 | Doctor Fields | Clarence Chase |
 | Jim Nelson | Byron MacGrath |
+| Jim Nelson | Byron McGrath |
 | Joe Raldny | Paul Guilfoyle |
 | Melania Dugan | Eleanor Phelps |
 | Nick Dablonski | Hubert Courtney |
@@ -274,6 +305,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,6 +317,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Wexley |
 | director (staging) | John Wexley |
 
 ## Design
@@ -292,6 +328,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard Geist, Inc. |
 | producer | Inc. Richard Geist |
 
 ## Stage Crew
@@ -306,6 +343,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Wexley |
 | playwright | John Wexley |
 
 ## Box Office
@@ -326,7 +364,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

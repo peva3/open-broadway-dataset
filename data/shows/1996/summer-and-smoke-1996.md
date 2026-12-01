@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-08-16"
   opening: "1996-09-05"
   closing: "1996-10-20"
 counts:
-  previews: null
+  previews: 22
   performances: 53
   intermissions: 0
 runtime_minutes: null
@@ -198,12 +198,79 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dr. Buchanan"
+      performer: "James Pritchett"
+      person_id: "52037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archie Kramer; Dusty; Vernon"
+      performer: "Todd Weeks"
+      person_id: "105259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pearl; Rosemary"
+      performer: "Elisabeth Zambetti"
+      person_id: "pbp-elisabethzambetti"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "John Buchanan, Jr.; Roger Doremus"
+      performer: "Geoffrey Dawe"
+      person_id: "38190"
+      covers: null
+      start: null
+      end: null
+    - character: "Young John"
+      performer: "Jesse Eisenberg"
+      person_id: "pbp-jesseeisenberg"
+      covers: null
+      start: null
+      end: null
+    - character: "Nellie Ewell; Pearl; Rosa Gonzales; Rosemary"
+      performer: "Jessica Ferrarone"
+      person_id: "55160"
+      covers: null
+      start: null
+      end: null
+    - character: "Alma Winemiller"
+      performer: "Rebecca Finnegan"
+      person_id: "91866"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Alma"
+      performer: "Karina LaGravinese"
+      person_id: "61869"
+      covers: null
+      start: null
+      end: null
+    - character: "Archie Kramer; Dusty; Vernon"
+      performer: "Todd Lawson"
+      person_id: "105240"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Buchanan; Papa Gonzales; The Reverend Winemiller"
+      performer: "Bernie McInerney"
+      person_id: "9789"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "music"
+      role: "Incidental Music"
       name: "John Gromada"
       person_id: "57599"
     - department: "direction"
@@ -222,6 +289,30 @@ people:
       role: "technical director"
       name: "Michael Curry"
       person_id: "78568"
+    - department: "direction"
+      role: "Director"
+      name: "David Warren"
+      person_id: "22402"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Michael Curry"
+      person_id: "78569"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development and Public Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -238,10 +329,37 @@ people:
       role: "hair designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up and Additional Hair Design"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Julie Baldauff"
@@ -249,6 +367,12 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
   orchestra: []
   replacements: []
 box_office:
@@ -329,11 +453,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -369,7 +490,8 @@ Summer and Smoke is a two-part, thirteen-scene play by Tennessee Williams, compl
 | Field | Value |
 | --- | --- |
 | Opened | 1996-09-05 |
-| Previewed from | — |
+| Previewed from | 1996-08-16 |
+| Previews | 22 |
 | Closed | 1996-10-20 |
 | Performances | 53 |
 | Intermissions | 0 |
@@ -388,6 +510,8 @@ No pre-Broadway engagement recorded.
 | Alma Winemiller | Mary McDonnell |
 | Alma Winemiller | Rebecca Finnegan |
 | Archie Kramer | Todd Weeks |
+| Archie Kramer; Dusty; Vernon | Todd Weeks |
+| Dr. Buchanan | James Pritchett |
 | Dr. Buchanan | James T Pritchett |
 | Ensemble | Todd Lawson |
 | Ensemble | Will McCormack |
@@ -401,6 +525,7 @@ No pre-Broadway engagement recorded.
 | Nellie Ewell | Jessica Ferrarone |
 | Papa Gonzales | Emilio Del Pozo |
 | Pearl | Elizabeth Zambetti |
+| Pearl; Rosemary | Elisabeth Zambetti |
 | Roger Doremus | Adam LeFevre |
 | Rosa Gonzales | Lisa Leguillou |
 | The Reverend Winemiller | Ken Jenkins |
@@ -414,18 +539,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alma Winemiller | Rebecca Finnegan | Understudy/Swing |
+| Archie Kramer; Dusty; Vernon | Todd Lawson | Understudy/Swing |
+| Dr. Buchanan; Papa Gonzales; The Reverend Winemiller | Bernie McInerney | Understudy/Swing |
+| John Buchanan, Jr.; Roger Doremus | Geoffrey Dawe | Understudy/Swing |
+| Nellie Ewell; Pearl; Rosa Gonzales; Rosemary | Jessica Ferrarone | Understudy/Swing |
+| Young Alma | Karina LaGravinese | Understudy/Swing |
+| Young John | Jesse Eisenberg | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | John Gromada |
 | composer (incidental music) | John Gromada |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | David Warren |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Development and Public Affairs | Julia C Levy |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Founding Director | Gene Feist |
+| Technical Director | Michael Curry |
 | director | David Warren |
 | roundabout director of development / public affairs | Julia C Levy |
 | roundabout director of marketing | David B Steffen |
@@ -435,6 +579,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Martin Pakledinaz |
+| Hair Design | Paul Huntley |
+| Lighting Design | Brian MacDevitt |
+| Make-Up and Additional Hair Design | Randy Houston Mercer |
+| Scenic Design | Derek McLane |
+| Sound Design | John Gromada |
 | costume designer | Martin Pakledinaz |
 | hair designer | Paul Huntley |
 | lighting designer | Brian MacDevitt |
@@ -444,6 +594,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Business Manager | Amy McPherson |
+| Casting | Pat McCorkle |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Erin Dunn, Stephen Pitalo |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
@@ -454,6 +612,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Julie Baldauff |
 | production stage manager | Roy Harris |
 | stage manager | Julie Baldauff |
 
@@ -465,6 +625,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Photographer | Joan Marcus |
+| Production Supervisor | Jay Adler |
+| Roundabout Artistic Associate | Jim Carnahan |
+| Writer | Tennessee Williams |
 | dialect coach | Deborah Hecht |
 | playwright | Tennessee Williams |
 | production supervisor | Jay Adler |
@@ -503,14 +668,10 @@ By the play's end, Buchanan and Alma have traded places philosophically. She has
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

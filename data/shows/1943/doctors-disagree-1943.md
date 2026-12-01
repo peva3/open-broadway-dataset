@@ -101,8 +101,15 @@ people:
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "William Brown Meloney"
+      person_id: "110309"
+    - role: "Producer"
       name: "William Brown Meloney"
       person_id: "110309"
   crew: []
@@ -170,6 +177,7 @@ sources:
 | --- | --- |
 | Opened | 1943-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-01-15 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -201,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,12 +225,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | William Brown Meloney |
 | producer | William Brown Meloney |
 
 ## Stage Crew
@@ -233,6 +247,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Associate | Buford Armitage, Peter Davis |
+| Writer | Rose Franken |
 | playwright | Rose Franken |
 | production associate | Peter Davis |
 

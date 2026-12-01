@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-02-14"
   opening: "1973-02-18"
   closing: "1973-02-18"
 counts:
-  previews: null
+  previews: 6
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -156,12 +156,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Detective; Mr. Grammerky"
+      performer: "John C Becher"
+      person_id: "57013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coffman"
+      performer: "James S. Lukas Jr."
+      person_id: "pbp-jamesslukasjr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Donald Driver"
+      person_id: "24226"
+    - department: "direction"
+      role: "Director"
       name: "Donald Driver"
       person_id: "24226"
     - department: "design"
@@ -176,12 +194,33 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer"
       name: "Jack Lenny"
       person_id: "50415"
+    - role: "Producer"
+      name: "George Keathley"
+      person_id: "38957"
+    - role: "Producer"
+      name: "Jack Lenny"
+      person_id: "50415"
   crew:
     - role: "production stage manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+    - role: "Production Stage Manager"
       name: "Murray Gitlin"
       person_id: "83035"
   orchestra: []
@@ -219,7 +258,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -246,7 +284,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1973-02-18 |
-| Previewed from | — |
+| Previewed from | 1973-02-14 |
+| Previews | 6 |
 | Closed | 1973-02-18 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -266,6 +305,8 @@ No pre-Broadway engagement recorded.
 | Choir Boys | Sue Renee |
 | Choir Boys | Diana Corto |
 | Coffman | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Coffman | James S. Lukas Jr. |
+| Detective; Mr. Grammerky | John C Becher |
 | Don Walgren | Don Marston |
 | Father Mathais | Robert E Thompson |
 | Horace Elgin | Bruce Boxleitner |
@@ -287,6 +328,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -295,12 +340,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald Driver |
 | director | Donald Driver |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Toser |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Edward Burbridge |
 | costume designer | David Toser |
 | lighting designer | Thomas Skelton |
 | scenic designer | Edward Burbridge |
@@ -309,6 +358,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Marilynn LeVine, Solters / Sabinson / Roskin Inc. |
+| Producer | George Keathley, Jack Lenny |
 | press representative | Marilynn LeVine |
 | producer | Jack Lenny |
 
@@ -316,6 +367,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Murray Gitlin |
 | production stage manager | Murray Gitlin |
 
 ## Orchestra
@@ -326,6 +378,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Associate | Joy Welfeld |
+| Writer | Donald Driver |
 | playwright | Donald Driver |
 | production associate | Joy Welfeld |
 
@@ -347,7 +401,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

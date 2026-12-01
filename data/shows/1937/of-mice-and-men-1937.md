@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-11-23"
-  closing: null
+  closing: "1938-05-21"
 counts:
   previews: null
   performances: 207
@@ -22,7 +22,7 @@ venues:
     - name: "Music Box Theatre"
       city: "New York"
       start: "1937-11-23"
-      end: null
+      end: "1938-05-21"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Boss"
+      performer: "Thomas B Findlay"
+      person_id: "104344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "G Albert Smith"
+      person_id: "37259"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,12 +122,23 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew:
@@ -123,117 +148,31 @@ people:
     - role: "stage manager"
       name: "Frank Coletti"
       person_id: "35308"
+    - role: "Stage Manager"
+      name: "Frank Coletti"
+      person_id: "35308"
+    - role: "Assistant Stage Manager"
+      name: "Dane Clark"
+      person_id: "20832"
+    - role: "Assistant Stage Manager"
+      name: "Ed Andrews"
+      person_id: "pbp-edandrews"
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2014-03-23"
-  last_week: "2014-07-27"
-  weeks: 19
-  total_gross: 15938704
-  total_attendance: 155377
-  total_performances: 118
-  average_ticket: 102.58
-  average_capacity_pct: 97.2
-  best_week: "2014-07-27"
-  best_week_gross: 1038106
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2014-03-23"
-      gross: 688832
-      attendance: 6153
-      capacity_pct: 95.57
-      performances: 0
-    - week: "2014-03-30"
-      gross: 868728
-      attendance: 8390
-      capacity_pct: 97.74
-      performances: 0
-    - week: "2014-04-06"
-      gross: 823309
-      attendance: 8366
-      capacity_pct: 97.46
-      performances: 0
-    - week: "2014-04-13"
-      gross: 796078
-      attendance: 8321
-      capacity_pct: 96.94
-      performances: 0
-    - week: "2014-04-20"
-      gross: 755158
-      attendance: 7508
-      capacity_pct: 99.96
-      performances: 6
-    - week: "2014-04-27"
-      gross: 897852
-      attendance: 8555
-      capacity_pct: 99.66
-      performances: 8
-    - week: "2014-05-04"
-      gross: 864014
-      attendance: 8303
-      capacity_pct: 96.73
-      performances: 8
-    - week: "2014-05-11"
-      gross: 852668
-      attendance: 8156
-      capacity_pct: 95.01
-      performances: 8
-    - week: "2014-05-18"
-      gross: 875771
-      attendance: 8463
-      capacity_pct: 98.59
-      performances: 8
-    - week: "2014-05-25"
-      gross: 859979
-      attendance: 8439
-      capacity_pct: 98.31
-      performances: 8
-    - week: "2014-06-01"
-      gross: 803260
-      attendance: 8180
-      capacity_pct: 95.29
-      performances: 8
-    - week: "2014-06-08"
-      gross: 764761
-      attendance: 7934
-      capacity_pct: 92.43
-      performances: 8
-    - week: "2014-06-15"
-      gross: 806630
-      attendance: 8124
-      capacity_pct: 94.64
-      performances: 8
-    - week: "2014-06-22"
-      gross: 855987
-      attendance: 8410
-      capacity_pct: 97.97
-      performances: 8
-    - week: "2014-06-29"
-      gross: 840010
-      attendance: 8329
-      capacity_pct: 97.03
-      performances: 8
-    - week: "2014-07-06"
-      gross: 755356
-      attendance: 8117
-      capacity_pct: 94.56
-      performances: 8
-    - week: "2014-07-13"
-      gross: 862862
-      attendance: 8488
-      capacity_pct: 98.88
-      performances: 8
-    - week: "2014-07-20"
-      gross: 929343
-      attendance: 8566
-      capacity_pct: 99.79
-      performances: 8
-    - week: "2014-07-27"
-      gross: 1038106
-      attendance: 8575
-      capacity_pct: 99.9
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Of Mice and Men (play)"
   url: "https://en.wikipedia.org/wiki/Of_Mice_and_Men_%28play%29"
@@ -250,11 +189,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -271,9 +211,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Of Mice and Men
@@ -290,12 +227,13 @@ Of Mice and Men is a play adapted from John Steinbeck's 1937 novel of the same n
 | --- | --- |
 | Opened | 1937-11-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-05-21 |
 | Performances | 207 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -313,7 +251,9 @@ No pre-Broadway engagement recorded.
 | George | Wallace Ford |
 | Lennie | Broderick Crawford |
 | Slim | Will Geer |
+| The Boss | Thomas B Findlay |
 | The Boss | Thomas Findlay |
+| Unnamed role | G Albert Smith |
 | Whit | Walter Baldwin |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -321,6 +261,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -330,18 +274,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Irving Schneider |
+| Press Representative | John Peter Toohey |
+| Producer | Sam H Harris |
 | company manager | Irving Schneider |
 | press representative | John Peter Toohey |
 | producer | Sam H Harris |
@@ -350,6 +299,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dane Clark, Ed Andrews |
+| Stage Manager | Frank Coletti |
 | assistant stage manager | Bernard Zanville |
 | stage manager | Frank Coletti |
 
@@ -361,24 +312,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Production | John Hambleton |
+| Sound Effects | C. J. Straight |
+| Writer | John Steinbeck |
 | playwright | John Steinbeck |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 19 |
-| First report | 2014-03-23 |
-| Last report | 2014-07-27 |
-| Total gross | $15,938,704 |
-| Paid attendance | 155,377 |
-| Reported performances | 118 |
-| Average ticket | $102.58 |
-| Average capacity | 97.2% |
-| Best week | 2014-07-27 · $1,038,106 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -394,18 +335,17 @@ George, an affable migrant farm worker, and Lennie, a towering simple-minded ple
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Of Mice and Men (play)](https://en.wikipedia.org/wiki/Of_Mice_and_Men_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

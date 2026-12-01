@@ -261,26 +261,65 @@ people:
       start: null
       end: null
       note: null
+    - character: "Trebonius"
+      performer: "John Glendinning"
+      person_id: "82761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marc Antony"
+      performer: "Alfred Ryder"
+      person_id: "90486"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music and Songs"
+      name: "Hall Overton"
+      person_id: "pbp-halloverton"
     - department: "direction"
       role: "director"
+      name: "Dan Levin"
+      person_id: "20683"
+    - department: "direction"
+      role: "Director"
       name: "Dan Levin"
       person_id: "20683"
     - department: "design"
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
+      name: "Derrick Lynn Thomas"
+      person_id: "23158"
+    - role: "Producer"
+      name: "David Heilweil"
+      person_id: "pbp-davidheilweil"
+    - role: "Producer"
       name: "Derrick Lynn Thomas"
       person_id: "23158"
   crew:
     - role: "production stage manager"
       name: "Morgan O'Brien James"
       person_id: "81806"
+    - role: "Stage Manager"
+      name: "Morgan James"
+      person_id: "81797"
   orchestra: []
   replacements: []
 box_office:
@@ -353,6 +392,7 @@ Julius Caesar was among the first plays performed at the Globe Theatre and has r
 | --- | --- |
 | Opened | 1950-06-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-07-15 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -393,6 +433,7 @@ No pre-Broadway engagement recorded.
 | Julius Caesar | Horace Braham |
 | Lucius | Martin Newman |
 | Marc Antony | Alfred Ryder |
+| Marc Antony | Alfred Ryder |
 | Marcus Brutus | Joseph Holland |
 | Messala | Milton Selzer |
 | Metellus Cimber | Winston Ross |
@@ -401,6 +442,7 @@ No pre-Broadway engagement recorded.
 | Portia | Emily Lawrence |
 | Servant To Antony | Charles Vocalis |
 | Trebonius | John Glendinning |
+| Trebonius | John Glendinning |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -408,32 +450,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music and Songs | Hall Overton |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Dan Levin |
 | director | Dan Levin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | David Heilweil, Derrick Lynn Thomas |
 | producer | Derrick Lynn Thomas |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Morgan James |
 | production stage manager | Morgan O'Brien James |
 
 ## Orchestra
@@ -444,6 +497,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Beulah Frankel |
+| Writer | William Shakespeare |
 | costume supervisor | Beulah Frankel |
 | playwright | William Shakespeare |
 

@@ -13,13 +13,13 @@ dates:
   opening: "1968-10-11"
   closing: "1968-10-12"
 counts:
-  previews: null
+  previews: 11
   performances: 4
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1968-10-11"
       end: "1968-10-12"
@@ -72,12 +72,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Candida; Sharon"
+      performer: "Samantha Dean"
+      person_id: "98245"
+      covers: null
+      start: null
+      end: null
+    - character: "Julian; Theo"
+      performer: "Chet London"
+      person_id: "17574"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - department: "direction"
+      role: "Director"
       name: "Fred Hebert"
       person_id: "36442"
     - department: "design"
@@ -92,6 +108,18 @@ people:
       role: "lighting designer"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Design"
+      name: "J Hutchinson Scott"
+      person_id: "49522"
+    - department: "design"
+      role: "Costume Design"
+      name: "Galanos Gowns"
+      person_id: "37540"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "Charles Forsyth"
@@ -99,8 +127,17 @@ people:
     - role: "producer (by arrangement with)"
       name: "Michael Codron"
       person_id: "78543"
+    - role: "Producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
+    - role: "Producer"
+      name: "Charles Forsyth"
+      person_id: "16293"
   crew:
     - role: "production stage manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
   orchestra: []
@@ -134,12 +171,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -158,7 +193,7 @@ sources:
 
 # The Flip Side
 
-*Original play · opened 11 October 1968 at the Booth Theatre (Broadway), New York*
+*Original play · opened 11 October 1968 at the Booth Theatre, New York*
 
 ## Run
 
@@ -166,11 +201,12 @@ sources:
 | --- | --- |
 | Opened | 1968-10-11 |
 | Previewed from | — |
+| Previews | 11 |
 | Closed | 1968-10-12 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -192,7 +228,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Candida; Sharon | Samantha Dean | Understudy/Swing |
+| Julian; Theo | Chet London | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -202,12 +245,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Fred Hebert |
 | director | Fred Hebert |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Galanos Gowns |
+| Lighting Design | Lloyd Burlingame |
+| Scenic Design | J Hutchinson Scott |
 | costume designer | Galanos Gowns |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | J Hutchinson Scott |
@@ -216,6 +263,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
+| Producer | Charles Forsyth, Frederick Brisson |
 | press representative | Lee Solters |
 | producer | Charles Forsyth |
 | producer (by arrangement with) | Michael Codron |
@@ -224,6 +273,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Janney |
 | production stage manager | Ben Janney |
 
 ## Orchestra
@@ -234,6 +284,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | Michael Codron |
+| Writer | Hugh Williams, Margaret Williams |
 | playwright | Hugh Williams |
 
 ## Box Office
@@ -255,7 +307,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -263,7 +314,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

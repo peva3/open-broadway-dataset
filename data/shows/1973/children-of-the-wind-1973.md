@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-10-23"
   opening: "1973-10-24"
   closing: "1973-10-27"
 counts:
-  previews: null
+  previews: 1
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -51,12 +51,69 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Daniel A. Brophy"
+      performer: "James Callahan"
+      person_id: "51303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Brophy"
+      performer: "Barry Goss"
+      person_id: "8535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty Brophy"
+      performer: "Sarah Hardy"
+      person_id: "98733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marvo the Wonder Dog"
+      performer: "Marvo the Wonder Dog"
+      person_id: "pbp-marvothewonderdog"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May Walker"
+      performer: "Ann Thomas"
+      person_id: "5445"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Kitty Brophy; May Walker"
+      performer: "Nancy Devlin"
+      person_id: "83460"
+      covers: null
+      start: null
+      end: null
+    - character: "John Brophy"
+      performer: "John Page"
+      person_id: "58296"
+      covers: null
+      start: null
+      end: null
+    - character: "Daniel A. Brophy"
+      performer: "Ray Parker"
+      person_id: "pbp-rayparker"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - department: "direction"
+      role: "Director"
       name: "Shepard Traube"
       person_id: "99749"
     - department: "design"
@@ -67,11 +124,35 @@ people:
       role: "costume designer"
       name: "Sara Brook"
       person_id: "98610"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sara Brook"
+      person_id: "98610"
+  producers:
+    - role: "Producer"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - role: "Producer"
+      name: "Buff Cobb"
+      person_id: "pbp-buffcobb"
   crew:
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
+    - role: "Production Stage Manager"
+      name: "Larry Forde"
+      person_id: "64695"
+    - role: "Stage Manager"
+      name: "Ray Parker"
+      person_id: "pbp-rayparker"
   orchestra: []
   replacements: []
 box_office:
@@ -103,12 +184,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -134,7 +212,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1973-10-24 |
-| Previewed from | — |
+| Previewed from | 1973-10-23 |
+| Previews | 1 |
 | Closed | 1973-10-27 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -150,6 +229,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Daniel A. Brophy | James Callahan |
+| John Brophy | Barry Goss |
+| Kitty Brophy | Sarah Hardy |
+| Marvo the Wonder Dog | Marvo the Wonder Dog |
+| May Walker | Ann Thomas |
 | Performer | James Callahan |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Barry Goss |
@@ -158,7 +242,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Daniel A. Brophy | Ray Parker | Understudy/Swing |
+| John Brophy | John Page | Understudy/Swing |
+| Kitty Brophy; May Walker | Nancy Devlin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -168,23 +260,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Shepard Traube |
 | director | Shepard Traube |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sara Brook |
+| Lighting Design | Leo Kerz |
+| Scenic Design | Leo Kerz |
 | costume designer | Sara Brook |
 | scenic designer | Leo Kerz |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| General Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Buff Cobb, Shepard Traube |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Larry Forde |
+| Stage Manager | Ray Parker |
 | production stage manager | Larry Forde |
 
 ## Orchestra
@@ -195,6 +296,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jerry Devine |
 | playwright | Jerry Devine |
 
 ## Box Office
@@ -215,8 +317,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -224,7 +324,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

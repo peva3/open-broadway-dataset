@@ -14,7 +14,7 @@ dates:
   closing: "2019-03-31"
 counts:
   previews: null
-  performances: 0
+  performances: 808
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -212,7 +212,245 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Cody Simpson"
+      person_id: "pbp-codysimpson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zach Adkins"
+      person_id: "112457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vlad"
+      performer: "John Bolton"
+      person_id: "56925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Constantine Germanacos"
+      person_id: "19630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Max von Essen"
+      person_id: "77447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Lily"
+      performer: "Caroline O’Connor"
+      person_id: "14946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vicki Lewis"
+      person_id: "107098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dowager Empress"
+      performer: "Mary Beth Peil"
+      person_id: "75598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Penny Fuller"
+      person_id: "88778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Judy Kaye"
+      person_id: "60795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria Romanov; Marfa; Ensemble"
+      performer: "Sissy Bell"
+      person_id: "100360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tsarina Alexandra; Ensemble"
+      performer: "Lauren Blackman"
+      person_id: "65060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Siegfried in Swan Lake; Ensemble"
+      performer: "Kyle Brown"
+      person_id: "64253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tsar Nicholas II; Count Ipolitov; Ensemble"
+      performer: "Constantine Germanacos"
+      person_id: "19630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorman; Ensemble"
+      performer: "Wes Hart"
+      person_id: "109734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gorlinksy; Count Leopold; Ensemble"
+      performer: "Ken Krugman"
+      person_id: "63179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tatiana Romanov; Dunya; Ensemble"
+      performer: "Shina Ann Morris"
+      person_id: "99866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Von Rothbart in Swan Lake; Ensemble"
+      performer: "James A. Pierce III"
+      person_id: "51136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Anastasia; Paulina; Ensemble"
+      performer: "Molly Rushing"
+      person_id: "81566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Anastasia; Alexei Romanov"
+      performer: "Nicole Scimeca"
+      person_id: "84796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga Romanov; Odette in Swan Lake; Ensemble"
+      performer: "Allison Walsh"
+      person_id: "3889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Beverly Ward"
+      person_id: "10971"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Anya"
+      performer: "Kathryn Boswell"
+      person_id: "62586"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kristen Smith Davis"
+      person_id: "64144"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Vlad"
+      performer: "Ian Knauer"
+      person_id: "47930"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Dustin Layton"
+      person_id: "25954"
+      covers: null
+      start: null
+      end: null
+    - character: "Anya"
+      performer: "Molly Rushing"
+      person_id: "81566"
+      covers: null
+      start: null
+      end: null
+    - character: "Dmitry"
+      performer: "Zach Adkins"
+      person_id: "112457"
+      covers: null
+      start: null
+      end: null
+    - character: "Dmitry"
+      performer: "Johnny Stellard"
+      person_id: "58975"
+      covers: null
+      start: null
+      end: null
+    - character: "Vlad"
+      performer: "Ken Krugman"
+      person_id: "63179"
+      covers: null
+      start: null
+      end: null
+    - character: "Dowager Empress; Countess Lily"
+      performer: "Janet Dickinson"
+      person_id: "52852"
+      covers: null
+      start: null
+      end: null
+    - character: "Dowager Empress"
+      performer: "Beverly Ward"
+      person_id: "10971"
+      covers: null
+      start: null
+      end: null
+    - character: "Countess Lily"
+      performer: "Lauren Blackman"
+      person_id: "65060"
+      covers: null
+      start: null
+      end: null
+    - character: "Gleb"
+      performer: "Constantine Germanacos"
+      person_id: "19630"
+      covers: null
+      start: null
+      end: null
+    - character: "Gleb"
+      performer: "Wes Hart"
+      person_id: "109734"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Anastasia; Alexei Romanov"
+      performer: "Mckayla Twiggs"
+      person_id: "77926"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -236,6 +474,34 @@ people:
       role: "music supervisor and director/conductor"
       name: "Thomas Murray"
       person_id: "104674"
+    - department: "music"
+      role: "Conductor"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Steven Malone"
+      person_id: "101684"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Music Director"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Steven Malone"
+      person_id: "101684"
     - department: "direction"
       role: "associate choreographer"
       name: "Adam Cates"
@@ -250,6 +516,30 @@ people:
       person_id: "88583"
     - department: "direction"
       role: "general manager/marketing director"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - department: "direction"
+      role: "Director"
+      name: "Darko Tresnjak"
+      person_id: "21283"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peggy Hickey"
+      person_id: "88583"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Sarah Hartmann"
+      person_id: "pbp-sarahhartmann"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Adam Cates"
+      person_id: "763"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Jeff Barry"
+      person_id: "54138"
+    - department: "direction"
+      role: "Marketing Director"
       name: "RichardsCliman Inc"
       person_id: "93289"
     - department: "design"
@@ -280,6 +570,82 @@ people:
       role: "sound designer"
       name: "Peter Hylenski"
       person_id: "89234"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alexander Dodge"
+      person_id: "2608"
+    - department: "design"
+      role: "Costume Design"
+      name: "Linda Cho"
+      person_id: "67727"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Projection Design"
+      name: "Aaron Rhyne"
+      person_id: "497"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair/Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Colin McGurk"
+      person_id: "19331"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Kina Park"
+      person_id: "pbp-kinapark"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Stephen Carmody"
+      person_id: "pbp-stephencarmody"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jenna Carino"
+      person_id: "pbp-jennacarino"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Ricky Lurie"
+      person_id: "pbp-rickylurie"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Brynn Almli"
+      person_id: "pbp-brynnalmli"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Margaret Peebles"
+      person_id: "pbp-margaretpeebles"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Bart Cortright"
+      person_id: "8613"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Nick Graci"
+      person_id: "pbp-nickgraci"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Assistant Hair/Wig Designer"
+      name: "Rachael Geier"
+      person_id: "pbp-rachaelgeier"
   producers:
     - role: "producer"
       name: "Bill Taylor"
@@ -288,6 +654,84 @@ people:
       name: "Bruno Wang"
       person_id: "13284"
     - role: "executive producer"
+      name: "Eric Cornell"
+      person_id: "31134"
+    - role: "Producer"
+      name: "Stage Entertainment"
+      person_id: "pbp-stageentertainment"
+    - role: "Producer"
+      name: "Bill Taylor"
+      person_id: "11304"
+    - role: "Producer"
+      name: "Tom Kirdahy"
+      person_id: "pbp-tomkirdahy"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Fifty Church Street Productions"
+      person_id: "pbp-fiftychurchstreetproductions"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Elizabeth Dewberry &amp; Ali Ahmet Kocabiyik"
+      person_id: "pbp-elizabethdewberryampaliahmetkocabiyik"
+    - role: "Producer"
+      name: "Carl Daikeler"
+      person_id: "pbp-carldaikeler"
+    - role: "Producer"
+      name: "Van Dean/Stephanie Rosenberg"
+      person_id: "pbp-vandeanstephanierosenberg"
+    - role: "Producer"
+      name: "Warner / Chappell Music, Inc."
+      person_id: "pbp-warnerchappellmusicinc"
+    - role: "Producer"
+      name: "42nd.Club/Phil Kenny"
+      person_id: "pbp-42ndclubphilkenny"
+    - role: "Producer"
+      name: "Judith Ann Abrams Productions"
+      person_id: "pbp-judithannabramsproductions"
+    - role: "Producer"
+      name: "Broadway Asia/Umeda Arts Theater"
+      person_id: "pbp-broadwayasiaumedaartstheater"
+    - role: "Producer"
+      name: "Mark Lee &amp; Ed Filipowski"
+      person_id: "pbp-markleeampedfilipowski"
+    - role: "Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Sandi Moran"
+      person_id: "pbp-sandimoran"
+    - role: "Producer"
+      name: "Seoul Broadcasting System"
+      person_id: "pbp-seoulbroadcastingsystem"
+    - role: "Producer"
+      name: "Sara Beth Zivitz"
+      person_id: "98604"
+    - role: "Producer"
+      name: "Michael Stotts"
+      person_id: "pbp-michaelstotts"
+    - role: "Producer"
+      name: "LD Entertainment/Sally Cade Holmes"
+      person_id: "pbp-ldentertainmentsallycadeholmes"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman/BlumeGreenspan"
+      person_id: "pbp-jayalixampunajackmanblumegreenspan"
+    - role: "Producer"
+      name: "Carolyn and Marc Seriff/Bruno Wang"
+      person_id: "pbp-carolynandmarcseriffbrunowang"
+    - role: "Producer"
+      name: "Silva Theatrical Group/Adam Zell"
+      person_id: "pbp-silvatheatricalgroupadamzell"
+    - role: "Executive Producer"
       name: "Eric Cornell"
       person_id: "31134"
   crew:
@@ -303,8 +747,196 @@ people:
     - role: "stage manager"
       name: "Trey Johnson"
       person_id: "106156"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "Stage Manager"
+      name: "Trey Johnson"
+      person_id: "106156"
+    - role: "Assistant Stage Manager"
+      name: "Lee Micklin"
+      person_id: "65673"
+    - role: "Assistant Stage Manager"
+      name: "Sarah Helgesen"
+      person_id: "pbp-sarahhelgesen"
+  orchestra:
+    - instrument: "Keyboard 1"
+      performer: "Steven Malone"
+      person_id: "101684"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Sheppard"
+      person_id: "pbp-johnsheppard"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Ben Herrington"
+      person_id: "9213"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Shelagh Abate"
+      person_id: "pbp-shelaghabate"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Caleb Hoyer"
+      person_id: "pbp-calebhoyer"
+      chair: null
+    - instrument: "Violin"
+      performer: "Emily Bruskin Yarbrough"
+      person_id: "30672"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Monica K. Davis"
+      person_id: "pbp-monicakdavis"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Hewitt Roth"
+      person_id: "98734"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Blanco"
+      person_id: "78472"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Assistant Keyboard Programmer"
+      performer: "Jeremy King"
+      person_id: "pbp-jeremyking"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Daniel Urness"
+      person_id: "21083"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Ian Donald"
+      person_id: "pbp-iandonald"
+      chair: null
+    - instrument: "Violin"
+      performer: "Monica K. Davis"
+      person_id: "pbp-monicakdavis"
+      chair: null
+    - instrument: "Violin"
+      performer: "Louise Owen"
+      person_id: "69572"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Yuko Naito-Gotay"
+      person_id: "pbp-yukonaitogotay"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Anika Lore Hatch"
+      person_id: "pbp-anikalorehatch"
+      character: "Alexei Romanov; Little Anastasia"
+    - role: "Replacement Performer"
+      name: "Julia Morgan"
+      person_id: "pbp-juliamorgan"
+      character: "Alexei Romanov; Little Anastasia"
+    - role: "Replacement Performer"
+      name: "Delilah Rose Pellow"
+      person_id: "pbp-delilahrosepellow"
+      character: "Alexei Romanov; Little Anastasia; Alexei Romanov; Little Anastasia"
+    - role: "Replacement Performer"
+      name: "Constantine Germanacos"
+      person_id: "19630"
+      character: "Count Gregory"
+    - role: "Replacement Performer"
+      name: "Tally Sessions"
+      person_id: "102967"
+      character: "Count Gregory; Count Ipolitov; Ensemble; Tsar Nicholas II; Gleb"
+    - role: "Replacement Performer"
+      name: "Janet Dickinson"
+      person_id: "52852"
+      character: "Countess Gregory"
+    - role: "Replacement Performer"
+      name: "Kyle Brown"
+      person_id: "64253"
+      character: "Dmitry"
+    - role: "Replacement Performer"
+      name: "Kevin Munhall"
+      person_id: "63684"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Colby Dezelick"
+      person_id: "19265"
+      character: "Ensemble; Dmitry"
+    - role: "Replacement Performer"
+      name: "Bruce Landry"
+      person_id: "pbp-brucelandry"
+      character: "Ensemble; Dmitry"
+    - role: "Replacement Performer"
+      name: "Justin Scott Brown"
+      person_id: "pbp-justinscottbrown"
+      character: "Ensemble; Dmitry"
+    - role: "Replacement Performer"
+      name: "Jennifer Smith"
+      person_id: "54606"
+      character: "Ensemble; Dowager Empress"
+    - role: "Replacement Performer"
+      name: "Maria Briggs"
+      person_id: "pbp-mariabriggs"
+      character: "Ensemble; Marfa; Maria Romanov"
+    - role: "Replacement Performer"
+      name: "Alexandra Pernice"
+      person_id: "pbp-alexandrapernice"
+      character: "Ensemble; Marfa; Maria Romanov; Swing"
+    - role: "Replacement Performer"
+      name: "Lyrica Woodruff"
+      person_id: "pbp-lyricawoodruff"
+      character: "Ensemble; Odette in Swan Lake; Olga Romanov; Swing"
+    - role: "Replacement Performer"
+      name: "Stephen Brower"
+      person_id: "pbp-stephenbrower"
+      character: "Ensemble; Swing; Dmitry"
+    - role: "Replacement Performer"
+      name: "Gail Bennett"
+      person_id: "pbp-gailbennett"
+      character: "Ensemble; Tsarina Alexandra; Countess Lily"
+    - role: "Replacement Performer"
+      name: "Kristen Smith Davis"
+      person_id: "64144"
+      character: "Marfa; Maria Romanov"
+    - role: "Replacement Performer"
+      name: "Sissy Bell"
+      person_id: "100360"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Stephen Carrasco"
+      person_id: "101219"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Allison Walsh"
+      person_id: "3889"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kenneth Michael Murray"
+      person_id: "pbp-kennethmichaelmurray"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Brian Munn"
+      person_id: "pbp-brianmunn"
+      character: "Swing; Vlad"
+    - role: "Replacement Performer"
+      name: "Kelli Youngman"
+      person_id: "pbp-kelliyoungman"
+      character: "Tatiana Romanov; Dunya; Ensemble"
+    - role: "Replacement Performer"
+      name: "Matt Wiercinski"
+      person_id: "pbp-mattwiercinski"
+      character: "Von Rothbart in Swan Lake; Ensemble; Prince Siegfried in Swan Lake; Swing"
+    - role: "Replacement Performer"
+      name: "Alex Aquilino"
+      person_id: "pbp-alexaquilino"
+      character: "Von Rothbart in Swan Lake; Ensemble; Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-03-26"
@@ -893,11 +1525,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -936,8 +1566,9 @@ After completing a pre-Broadway run in Hartford, Connecticut in 2016, the show p
 | --- | --- |
 | Opened | 2017-04-24 |
 | Previewed from | 2017-03-23 |
+| Previews | unknown |
 | Closed | 2019-03-31 |
-| Performances | unknown |
+| Performances | 808 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
@@ -954,9 +1585,13 @@ No pre-Broadway engagement recorded.
 | Alexei Romanov | Mckayla Twiggs |
 | Anya | Christy Altomare |
 | Count Ipolitov | Constantine Germanacos |
+| Countess Lily | Caroline O’Connor |
 | Countess Lily Malevsky-Malevitch | Caroline O'Connor |
 | Dmitry | Derek Klena |
+| Doorman; Ensemble | Wes Hart |
+| Dowager Empress | Mary Beth Peil |
 | Dowager Empress Maria Feodorovna | Mary Beth Peil |
+| Ensemble | Beverly Ward |
 | Ensemble | Wes Hart |
 | Ensemble | Zach Adkins |
 | Ensemble | James A. Pierce III |
@@ -967,27 +1602,98 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lauren Blackman |
 | Ensemble | Shina Ann Morris |
 | Gleb | Ramin Karimloo |
+| Gorlinksy; Count Leopold; Ensemble | Ken Krugman |
 | Little Anastasia | Nicole Scimeca |
+| Little Anastasia; Alexei Romanov | Nicole Scimeca |
 | Maria Romanov | Sissy Bell |
+| Maria Romanov; Marfa; Ensemble | Sissy Bell |
 | Odette | Allison Walsh |
+| Olga Romanov; Odette in Swan Lake; Ensemble | Allison Walsh |
 | Performer | Dustin Layton |
 | Performer | Ian Knauer |
 | Performer | Kathryn Boswell |
 | Performer | Kristen Smith Davis |
 | Prince Siegfried | Kyle Brown |
+| Prince Siegfried in Swan Lake; Ensemble | Kyle Brown |
+| Tatiana Romanov; Dunya; Ensemble | Shina Ann Morris |
+| Tsar Nicholas II; Count Ipolitov; Ensemble | Constantine Germanacos |
+| Tsarina Alexandra; Ensemble | Lauren Blackman |
+| Unnamed role | Vicki Lewis |
+| Unnamed role | Zach Adkins |
+| Unnamed role | Constantine Germanacos |
+| Unnamed role | Judy Kaye |
+| Unnamed role | Max von Essen |
+| Unnamed role | Penny Fuller |
+| Unnamed role | Cody Simpson |
+| Vlad | John Bolton |
 | Vlad Popov | John Bolton |
+| Von Rothbart in Swan Lake; Ensemble | James A. Pierce III |
 | Young Anastasia | Molly Rushing |
+| Young Anastasia; Paulina; Ensemble | Molly Rushing |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anya | Molly Rushing | Understudy/Swing |
+| Countess Lily | Lauren Blackman | Understudy/Swing |
+| Dmitry | Zach Adkins | Understudy/Swing |
+| Dmitry | Johnny Stellard | Understudy/Swing |
+| Dowager Empress | Beverly Ward | Understudy/Swing |
+| Dowager Empress; Countess Lily | Janet Dickinson | Understudy/Swing |
+| Gleb | Wes Hart | Understudy/Swing |
+| Gleb | Constantine Germanacos | Understudy/Swing |
+| Little Anastasia; Alexei Romanov | Mckayla Twiggs | Understudy/Swing |
+| Swing | Dustin Layton | Understudy/Swing |
+| Swing | Kristen Smith Davis | Understudy/Swing |
+| Swing; Anya | Kathryn Boswell | Understudy/Swing |
+| Swing; Vlad | Ian Knauer | Understudy/Swing |
+| Vlad | Ken Krugman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alexei Romanov; Little Anastasia | Anika Lore Hatch | Replacement Performer |
+| Alexei Romanov; Little Anastasia | Julia Morgan | Replacement Performer |
+| Alexei Romanov; Little Anastasia; Alexei Romanov; Little Anastasia | Delilah Rose Pellow | Replacement Performer |
+| Count Gregory | Constantine Germanacos | Replacement Performer |
+| Count Gregory; Count Ipolitov; Ensemble; Tsar Nicholas II; Gleb | Tally Sessions | Replacement Performer |
+| Countess Gregory | Janet Dickinson | Replacement Performer |
+| Dmitry | Kyle Brown | Replacement Performer |
+| Ensemble | Kevin Munhall | Replacement Performer |
+| Ensemble; Dmitry | Colby Dezelick | Replacement Performer |
+| Ensemble; Dmitry | Bruce Landry | Replacement Performer |
+| Ensemble; Dmitry | Justin Scott Brown | Replacement Performer |
+| Ensemble; Dowager Empress | Jennifer Smith | Replacement Performer |
+| Ensemble; Marfa; Maria Romanov | Maria Briggs | Replacement Performer |
+| Ensemble; Marfa; Maria Romanov; Swing | Alexandra Pernice | Replacement Performer |
+| Ensemble; Odette in Swan Lake; Olga Romanov; Swing | Lyrica Woodruff | Replacement Performer |
+| Ensemble; Swing; Dmitry | Stephen Brower | Replacement Performer |
+| Ensemble; Tsarina Alexandra; Countess Lily | Gail Bennett | Replacement Performer |
+| Marfa; Maria Romanov | Kristen Smith Davis | Replacement Performer |
+| Swing | Sissy Bell | Replacement Performer |
+| Swing | Stephen Carrasco | Replacement Performer |
+| Swing | Allison Walsh | Replacement Performer |
+| Swing | Kenneth Michael Murray | Replacement Performer |
+| Swing; Vlad | Brian Munn | Replacement Performer |
+| Tatiana Romanov; Dunya; Ensemble | Kelli Youngman | Replacement Performer |
+| Von Rothbart in Swan Lake; Ensemble; Prince Siegfried in Swan Lake; Swing | Matt Wiercinski | Replacement Performer |
+| Von Rothbart in Swan Lake; Ensemble; Swing | Alex Aquilino | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Steven Malone |
+| Associate Music Director | Steven Malone |
+| Conductor | Tom Murray |
+| Music Director | Tom Murray |
+| Musical Supervisor | Tom Murray |
+| Orchestrations | Doug Besterman |
+| Vocal Arrangements | Stephen Flaherty |
 | composer | Stephen Flaherty |
 | lyricist | Lynn Ahrens |
 | music supervisor and director/conductor | Thomas Murray |
@@ -998,6 +1704,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Adam Cates |
+| Associate Director | Sarah Hartmann |
+| Choreographer | Peggy Hickey |
+| Director | Darko Tresnjak |
+| Fight Director | Jeff Barry |
+| Marketing Director | RichardsCliman Inc |
 | associate choreographer | Adam Cates |
 | choreographer | Peggy Hickey |
 | director | Darko Tresnjak |
@@ -1007,6 +1719,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Brynn Almli |
+| Assistant Hair/Wig Designer | Rachael Geier |
+| Assistant Lighting Designer | Margaret Peebles |
+| Assistant Projection Designer | Nick Graci |
+| Assistant Scenic Designer | Jenna Carino, Kina Park, Stephen Carmody |
+| Associate Costume Designer | Ricky Lurie |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Projection Designer | Bart Cortright |
+| Associate Scenic Designer | Colin McGurk |
+| Associate Sound Designer | Justin Stasiw |
+| Costume Design | Linda Cho |
+| Hair/Wig Design | Charles G LaPointe |
+| Lighting Design | Donald Holder |
+| Makeup Design | Joe Dulude II |
+| Projection Design | Aaron Rhyne |
+| Scenic Design | Alexander Dodge |
+| Sound Design | Peter Hylenski |
 | costume designer | Linda Cho |
 | hair and wig designer | Charles LaPointe |
 | lighting designer | Donald Holder |
@@ -1019,6 +1748,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Joel Glassman, Kimberly Jack |
+| Associate Company Manager | Joel Glassman |
+| Casting | Craig Burns, Telsey + Company |
+| Company Manager | Joel Glassman, Kimberly Kelley |
+| Executive Producer | Eric Cornell |
+| General Press Representative | Jessica Johnson, Juliana Hannett, Lauren Murphy, Maral Chouljian, Matt Polk, Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Producer | 42nd.Club/Phil Kenny, Bill Taylor, Broadway Asia/Umeda Arts Theater, Carl Daikeler, Carolyn and Marc Seriff/Bruno Wang, David Mirvish, Elizabeth Dewberry &amp; Ali Ahmet Kocabiyik, Fifty Church Street Productions, Harriet Newman Leve, Hunter Arnold, Jay Alix &amp; Una Jackman/BlumeGreenspan, Judith Ann Abrams Productions, LD Entertainment/Sally Cade Holmes, Mark Lee &amp; Ed Filipowski, Michael Stotts, Peter May, Sandi Moran, Sara Beth Zivitz, Seoul Broadcasting System, Silva Theatrical Group/Adam Zell, Stage Entertainment, The Shubert Organization, Tom Kirdahy, Van Dean/Stephanie Rosenberg, Warner / Chappell Music, Inc. |
 | casting | Telsey + Company |
 | co-producer | Bruno Wang |
 | company manager | Kimberly Kelley |
@@ -1032,6 +1770,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lee Micklin, Sarah Helgesen |
+| Production Stage Manager | Bonnie Panson |
+| Stage Manager | Trey Johnson |
 | assistant stage manager | Lee Micklin |
 | production manager | Aurora Productions |
 | production stage manager | Bonnie Panson |
@@ -1039,12 +1780,43 @@ No understudies, standbys or swings recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Keyboard Programmer | Jeremy King |
+| Associate Keyboard Programmer | Taylor Williams |
+| Bass | Michael Blanco |
+| Cello | Sarah Hewitt Roth |
+| Drums/Percussion | Bruce Doctor |
+| French Horn | Ian Donald, Shelagh Abate |
+| Keyboard 1 | Steven Malone |
+| Keyboard 2 | Caleb Hoyer |
+| Keyboard Programmer | Randy Cohen |
+| Trombone | Ben Herrington |
+| Trumpet | Daniel Urness, John Sheppard |
+| Violin | Emily Bruskin Yarbrough, Louise Owen, Monica K. Davis |
+| Violin/Viola | Monica K. Davis, Yuko Naito-Gotay |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Terrence McNally |
+| Commissioned by | Dmitry Bogachev |
+| Dance Arrangements | David Chase |
+| Dance Captain | Dustin Layton, Kristen Smith Davis |
+| General Management | RCI Theatricals, RichardsCliman Inc |
+| Inspired by the Motion Pictures | 20th Century Fox |
+| Lyrics | Lynn Ahrens |
+| Music | Stephen Flaherty |
+| Music Coordinator | Michael Aarons, Michael Keller |
+| Music Preparation | JoAnn Kane Music Service, Russell Bartmus |
+| Produced in association with | Hartford Stage |
+| Production Management | Aurora Productions |
+| Production Photographer | Matthew Murphy |
+| Reed 1 | Rick Heckman |
+| Reed 2 | Edward Joffe |
+| Reed 3 | Dan Sullivan |
+| Vocal & Text Coach | Claudia Hill Sparks |
 | book writer | Terrence McNally |
 | commissioned by | Dmitry Bogachev |
 | dance arrangements | David Chase |
@@ -1096,12 +1868,9 @@ At the train station, Count Ipolitov recognizes Anya as Anastasia and kisses her
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

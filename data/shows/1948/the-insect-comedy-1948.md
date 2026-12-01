@@ -226,6 +226,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Journalist; Victor"
+      performer: "Tom Avera"
+      person_id: "105283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Snail; Another Male Beetle"
+      performer: "Robert Busch"
+      person_id: "93828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Snail; Another Messenger"
+      performer: "Mack Busch"
+      person_id: "71182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Engineer; Ichneumon Fly"
+      performer: "Robert Carroll"
+      person_id: "93858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bond Salesman; Ichneumon Fly's Larva"
+      performer: "Chevi Colton"
+      person_id: "17579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felix; Yellow Commander"
+      performer: "José Ferrer"
+      person_id: "60417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Moth; Young Butterfly"
+      performer: "Claire Hale"
+      person_id: "18354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Moth; Young Butterfly"
+      performer: "Betty Low"
+      person_id: "10710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Moth; Female Cricket; Young Butterfly"
+      performer: "Annabelle Lyon"
+      person_id: "5756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otakar; Quartermaster"
+      performer: "Thomas Poston"
+      person_id: "104709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inventor; The Professor"
+      performer: "Robinson Stone"
+      person_id: "95208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Cricket; Telegrapher"
+      performer: "Ray Walston"
+      person_id: "91647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Moth; Young Butterfly"
+      performer: "Jane White"
+      person_id: "52803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parasite; Wounded Man"
+      performer: "Bert Whitley"
+      person_id: "9935"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -238,6 +336,14 @@ people:
       role: "director (staging)"
       name: "José Ferrer"
       person_id: "60417"
+    - department: "direction"
+      role: "Staging"
+      name: "José Ferrer"
+      person_id: "60417"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hanya Holm"
+      person_id: "43141"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -246,10 +352,21 @@ people:
       role: "scenic designer"
       name: "Herbert Brodkin"
       person_id: "46539"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -315,6 +432,7 @@ sources:
 | --- | --- |
 | Opened | 1948-06-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-06-12 |
 | Performances | 14 |
 | Intermissions | 0 |
@@ -331,20 +449,34 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Engineer | Alexander Scourby |
+| 1st Moth; Young Butterfly | Jane White |
 | 1st Snail | Bobby Busch |
+| 1st Snail; Another Male Beetle | Robert Busch |
 | 2nd Engineer | Robert Carroll |
+| 2nd Engineer; Ichneumon Fly | Robert Carroll |
+| 2nd Moth; Young Butterfly | Betty Low |
 | 2nd Snail | Mack Busch |
+| 2nd Snail; Another Messenger | Mack Busch |
+| 3rd Moth; Young Butterfly | Claire Hale |
+| 4th Moth; Female Cricket; Young Butterfly | Annabelle Lyon |
 | A Traitor | George Hall |
 | An Ant | Sidney Walters |
 | Another Ant | Ted Allegretti |
 | Blind Ant | Leonardo Cimino |
 | Bond Salesman | Chevi Colton |
+| Bond Salesman; Ichneumon Fly's Larva | Chevi Colton |
 | Chrysalis | Mildred Joanne Smith |
 | Clythia | Rita Gam |
 | Felix | José Ferrer |
+| Felix; Yellow Commander | José Ferrer |
 | Female Beetle | Paula Laurence |
+| Inventor; The Professor | Robinson Stone |
 | Iris | Phyllis Hill |
+| Journalist; Victor | Tom Avera |
 | Male Beetle | Stanley Carlson |
+| Male Cricket; Telegrapher | Ray Walston |
+| Otakar; Quartermaster | Thomas Poston |
+| Parasite; Wounded Man | Bert Whitley |
 | Quartermaster | Thomas Poston |
 | Telegrapher | Ray Walston |
 | The Professor | Robinson Stone |
@@ -365,6 +497,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -373,6 +509,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Hanya Holm |
+| Staging | José Ferrer |
 | choreographer | Hanya Holm |
 | director (staging) | José Ferrer |
 
@@ -380,6 +518,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Scenic Design | Herbert Brodkin |
 | costume designer | Emeline Roche |
 | scenic designer | Herbert Brodkin |
 
@@ -387,6 +527,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -401,6 +542,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Owen Davis |
+| Writer | Josef Capek, Karel Capek |
 | playwright | Josef Capek |
 
 ## Box Office

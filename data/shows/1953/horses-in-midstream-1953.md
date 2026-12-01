@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Charles Pine"
+      performer: "Cedric Hardwicke"
+      person_id: "100346"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,11 +87,25 @@ people:
       role: "director (staging)"
       name: "Cedric Hardwicke"
       person_id: "15686"
+    - department: "direction"
+      role: "Staging"
+      name: "Cedric Hardwicke"
+      person_id: "100346"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
       person_id: "24343"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "Producer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew: []
   orchestra: []
   replacements: []
@@ -150,6 +171,7 @@ sources:
 | --- | --- |
 | Opened | 1953-04-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-04-04 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -167,6 +189,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Visitor | Carol Goodner |
 | Charles Pine | Cedric Hardwicke |
+| Charles Pine | Cedric Hardwicke |
 | Ganna | Ludmilla Toretzka |
 | Marie Louise | Lili Darvas |
 | Tom Atwood | Scott Forbes |
@@ -178,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -186,17 +213,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Cedric Hardwicke |
 | director (staging) | Cedric Hardwicke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Donald Oenslager |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Donald Oenslager, Gilbert Miller |
 
 ## Stage Crew
 
@@ -210,6 +241,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | Donald Oenslager |
+| Writer | Andrew Rosenthal |
 | playwright | Andrew Rosenthal |
 
 ## Box Office

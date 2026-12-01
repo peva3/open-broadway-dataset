@@ -108,6 +108,10 @@ people:
       role: "director (staging)"
       name: "George Schaefer"
       person_id: "39374"
+    - department: "direction"
+      role: "Staging"
+      name: "George Schaefer"
+      person_id: "39374"
     - department: "design"
       role: "costume designer"
       name: "Frank Thompson"
@@ -116,10 +120,21 @@ people:
       role: "scenic designer"
       name: "Peter Wolf"
       person_id: "89484"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
   producers:
     - role: "producer"
       name: "Maurice Evans Productions"
       person_id: "77142"
+    - role: "Producer"
+      name: "Maurice Evans"
+      person_id: "77141"
   crew: []
   orchestra: []
   replacements: []
@@ -192,6 +207,7 @@ The Linden Tree is a 1947 play by the English dramatist J. B. Priestley. It was 
 | --- | --- |
 | Opened | 1948-03-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-03-06 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -224,6 +240,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -232,12 +252,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Schaefer |
 | director (staging) | George Schaefer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Scenic Design | Peter Wolf |
 | costume designer | Frank Thompson |
 | scenic designer | Peter Wolf |
 
@@ -245,6 +268,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Maurice Evans |
 | producer | Maurice Evans Productions |
 
 ## Stage Crew
@@ -259,6 +283,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | JB Priestley |
 | playwright | JB Priestley |
 
 ## Box Office

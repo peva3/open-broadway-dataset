@@ -100,12 +100,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Paris Lovejoy"
+      performer: "Kippy Campbell"
+      person_id: "63906"
+      covers: null
+      start: null
+      end: null
+    - character: "Loreena Lovejoy; Mollie Lovejoy"
+      performer: "Carol Grace"
+      person_id: "14728"
+      covers: null
+      start: null
+      end: null
+    - character: "John Tucker; Phillip Lovejoy"
+      performer: "Mark Lenard"
+      person_id: "74705"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother Lovejoy"
+      performer: "Ellen Lowe"
+      person_id: "29962"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George Keathley"
+      person_id: "38957"
+    - department: "direction"
+      role: "Director"
       name: "George Keathley"
       person_id: "38957"
     - department: "design"
@@ -120,10 +148,32 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
   producers:
     - role: "producer"
       name: "Subber"
       person_id: "97825"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Producer"
+      name: "Figaro Inc."
+      person_id: "pbp-figaroinc"
   crew:
     - role: "assistant stage manager"
       name: "John Connolly"
@@ -134,6 +184,15 @@ people:
     - role: "production manager"
       name: "Selma Tamber"
       person_id: "99254"
+    - role: "Production Manager"
+      name: "Selma Tamber"
+      person_id: "99254"
+    - role: "Stage Manager"
+      name: "John Maxtone Graham"
+      person_id: "58082"
+    - role: "Assistant Stage Manager"
+      name: "John Connolly"
+      person_id: "57156"
   orchestra: []
   replacements: []
 box_office:
@@ -188,12 +247,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -222,6 +279,7 @@ sources:
 | --- | --- |
 | Opened | 1957-10-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-12-07 |
 | Performances | 45 |
 | Intermissions | 0 |
@@ -252,7 +310,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| John Tucker; Phillip Lovejoy | Mark Lenard | Understudy/Swing |
+| Loreena Lovejoy; Mollie Lovejoy | Carol Grace | Understudy/Swing |
+| Mother Lovejoy | Ellen Lowe | Understudy/Swing |
+| Paris Lovejoy | Kippy Campbell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -262,12 +329,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Keathley |
 | director | George Keathley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Ming Cho Lee |
+| Costume Design | Noel Taylor |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant scenic designer | Ming Cho Lee |
 | costume designer | Noel Taylor |
 | scenic designer | Jo Mielziner |
@@ -276,6 +348,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | George Oshrin |
+| General Manager | C Edwin Knill |
+| Press Representative | Dorothy Ross |
+| Producer | Arnold Saint Subber, Figaro Inc. |
 | advertising | Ingram Ash |
 | company manager | George Oshrin |
 | general manager | C Edwin Knill |
@@ -286,6 +363,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Connolly |
+| Production Manager | Selma Tamber |
+| Stage Manager | John Maxtone Graham |
 | assistant stage manager | John Connolly |
 | production manager | Selma Tamber |
 | stage manager | John Maxtone Graham |
@@ -298,6 +378,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate to Mr. Mielziner | John Harvey |
+| Photographer | Werner Kuhn |
+| Writer | Carson McCullers |
 | associate to mr. mielziner | John Harvey |
 | playwright | Carson McCullers |
 | production photographer | Werner Kuhn |
@@ -327,14 +410,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -13,7 +13,7 @@ dates:
   opening: "1983-05-02"
   closing: "1983-05-02"
 counts:
-  previews: null
+  previews: 14
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -157,12 +157,24 @@ people:
       role: "composer (incidental music)"
       name: "Man Parrish"
       person_id: "71841"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Man Parrish"
+      person_id: "71841"
     - department: "direction"
       role: "director"
       name: "Michael Bavar"
       person_id: "78455"
     - department: "direction"
       role: "choreographer"
+      name: "Robert Speller"
+      person_id: "94830"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Bavar"
+      person_id: "78455"
+    - department: "direction"
+      role: "Choreographer"
       name: "Robert Speller"
       person_id: "94830"
     - department: "design"
@@ -181,6 +193,22 @@ people:
       role: "lighting designer"
       name: "Todd Lichtenstein"
       person_id: "105242"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gordon Micunis"
+      person_id: "41321"
+    - department: "design"
+      role: "Costume Design"
+      name: "George Potts"
+      person_id: "39256"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Todd Lichtenstein"
+      person_id: "105242"
+    - department: "design"
+      role: "Sound Design"
+      name: "David S. Schnirman"
+      person_id: "pbp-davidsschnirman"
   producers:
     - role: "producer"
       name: "Bavar +Culver Productions"
@@ -188,8 +216,14 @@ people:
     - role: "producer (in association with)"
       name: "James R Cunningham"
       person_id: "52045"
+    - role: "Producer"
+      name: "Bavar &amp; Culver Productions"
+      person_id: "pbp-bavarampculverproductions"
   crew:
     - role: "production stage manager"
+      name: "TL Boston"
+      person_id: "102893"
+    - role: "Production Stage Manager"
       name: "TL Boston"
       person_id: "102893"
   orchestra: []
@@ -262,6 +296,7 @@ The Ritz is a comedic farce by Terrence McNally. The 1975 Broadway production st
 | --- | --- |
 | Opened | 1983-05-02 |
 | Previewed from | — |
+| Previews | 14 |
 | Closed | 1983-05-02 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -301,16 +336,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Man Parrish |
 | composer (incidental music) | Man Parrish |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Speller |
+| Director | Michael Bavar |
 | choreographer | Robert Speller |
 | director | Michael Bavar |
 
@@ -318,6 +360,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | George Potts |
+| Lighting Design | Todd Lichtenstein |
+| Scenic Design | Gordon Micunis |
+| Sound Design | David S. Schnirman |
 | costume designer | George Potts |
 | lighting designer | Todd Lichtenstein |
 | scenic designer | Gordon Micunis |
@@ -327,6 +373,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Peter Cromarty, Shirley Herz |
+| Producer | Bavar &amp; Culver Productions |
 | press representative | Shirley Herz |
 | producer | Bavar +Culver Productions |
 | producer (in association with) | James R Cunningham |
@@ -335,6 +383,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | TL Boston |
 | production stage manager | TL Boston |
 
 ## Orchestra
@@ -345,6 +394,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | James R Cunningham |
+| Writer | Terrence McNally |
 | playwright | Terrence McNally |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-11-21"
-  closing: null
+  closing: "1932-11-30"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1932-11-21"
-      end: null
+      end: "1932-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -101,7 +101,14 @@ people:
       role: "director (staging)"
       name: "Sydney Stone"
       person_id: "102580"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Sydney Stone"
+      person_id: "102580"
+  producers:
+    - role: "Producer"
+      name: "Sydney Stone"
+      person_id: "102580"
   crew: []
   orchestra: []
   replacements: []
@@ -138,7 +145,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -168,12 +174,13 @@ sources:
 | --- | --- |
 | Opened | 1932-11-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-11-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -199,6 +206,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -207,6 +218,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sydney Stone |
 | director (staging) | Sydney Stone |
 
 ## Design
@@ -215,7 +227,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Sydney Stone |
 
 ## Stage Crew
 
@@ -229,6 +243,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sydney Stone |
 | playwright | Sydney Stone |
 
 ## Box Office
@@ -249,7 +264,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

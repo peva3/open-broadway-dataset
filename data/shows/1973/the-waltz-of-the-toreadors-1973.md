@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-09-04"
   opening: "1973-09-13"
   closing: "1973-11-25"
 counts:
-  previews: null
+  previews: 11
   performances: 85
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1973-09-13"
       end: "1973-11-25"
@@ -107,6 +107,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mme. St. Pé"
+      performer: "Anne Jackson"
+      person_id: "5840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mlle. de St.-Euverte"
+      performer: "Diana van der Vlis"
+      person_id: "pbp-dianavandervlis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General St. Pé"
+      performer: "Eli Wallach"
+      person_id: "29303"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -117,6 +138,10 @@ people:
       person_id: "57752"
     - department: "direction"
       role: "director"
+      name: "Brian Murray"
+      person_id: "12918"
+    - department: "direction"
+      role: "Director"
       name: "Brian Murray"
       person_id: "12918"
     - department: "design"
@@ -131,12 +156,30 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph F Bella"
+      person_id: "59579"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
+      name: "Gerald Nobles"
+      person_id: "39918"
+    - role: "Production Stage Manager"
       name: "Gerald Nobles"
       person_id: "39918"
   orchestra: []
@@ -173,7 +216,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -197,7 +239,7 @@ sources:
 
 # The Waltz of the Toreadors
 
-*Revival play · opened 13 September 1973 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 13 September 1973 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -208,12 +250,13 @@ The Waltz of the Toreadors (La Valse des toréadors) is a 1951 play by Jean Anou
 | Field | Value |
 | --- | --- |
 | Opened | 1973-09-13 |
-| Previewed from | — |
+| Previewed from | 1973-09-04 |
+| Previews | 11 |
 | Closed | 1973-11-25 |
 | Performances | 85 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -228,9 +271,12 @@ No pre-Broadway engagement recorded.
 | Estelle | Maia Danziger |
 | Father Ambrose | Earl Montgomery |
 | Gaston | Ben Masters |
+| General St. Pé | Eli Wallach |
 | Leontine | Mary Hara |
 | Mlle. de St.-Euverte | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Mlle. de St.-Euverte | Diana van der Vlis |
 | Mme. DuPont-Fredaine | Miriam Burton |
+| Mme. St. Pé | Anne Jackson |
 | Pamela | Charon Lee Cohen |
 | Sidonia | Laura Esterman |
 | Unnamed role | Eli Wallach |
@@ -242,6 +288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -252,12 +302,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Brian Murray |
 | director | Brian Murray |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph F Bella |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Clarke Dunham |
 | costume designer | Joseph F Bella |
 | lighting designer | Thomas Skelton |
 | scenic designer | Clarke Dunham |
@@ -266,6 +320,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Leo Stern, Merle Debuskey |
+| Producer | Circle in the Square |
 | press representative | Leo Stern |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -273,6 +329,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gerald Nobles |
 | production stage manager | Gerald Nobles |
 
 ## Orchestra
@@ -283,6 +340,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translated by | Lucienne Hill |
+| Writer | Jean Anouilh |
 | playwright | Jean Anouilh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -304,7 +363,6 @@ This bitter farce is set in 1910 France and focuses on General Léon Saint-Pé a
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

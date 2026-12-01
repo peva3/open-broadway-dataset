@@ -29,7 +29,14 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Performer"
+      performer: "Tatiana Semenova"
+      person_id: "103116"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -67,14 +74,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -103,6 +107,7 @@ sources:
 | --- | --- |
 | Opened | 1940-10-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-11-03 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -116,11 +121,19 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Performer | Tatiana Semenova |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -169,7 +182,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -179,7 +191,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-12-12"
-  closing: null
+  closing: "1933-08-01"
 counts:
   previews: null
   performances: 267
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1932-12-12"
-      end: null
+      end: "1933-08-01"
       note: null
   pre_broadway:
     flagged: false
@@ -94,17 +94,44 @@ people:
       role: "director (staging)"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "design"
       role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Josephine Deffry"
+      person_id: "60170"
+      character: "Minnie"
+    - role: "Replacement Performer"
+      name: "Shepperd Strudwick"
+      person_id: "99756"
+      character: "Richard Kurt"
+    - role: "Replacement Performer"
+      name: "Gertrude Flynn"
+      person_id: "40230"
+      character: "Slade Kinnicott"
+    - role: "Replacement Performer"
+      name: "Norman Stuart"
+      person_id: "85501"
+      character: "Warwick Wilson"
 box_office:
   source: null
   first_week: null
@@ -137,7 +164,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -176,12 +202,13 @@ Biography is a 1932 play by S.N. Behrman.
 | --- | --- |
 | Opened | 1932-12-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-08-01 |
 | Performances | 267 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -206,6 +233,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Minnie | Josephine Deffry | Replacement Performer |
+| Richard Kurt | Shepperd Strudwick | Replacement Performer |
+| Slade Kinnicott | Gertrude Flynn | Replacement Performer |
+| Warwick Wilson | Norman Stuart | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -214,18 +250,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -240,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | SN Behrman |
 | playwright | SN Behrman |
 
 ## Box Office
@@ -260,7 +300,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

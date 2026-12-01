@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-09-05"
   opening: "2013-09-26"
   closing: "2014-02-23"
 counts:
-  previews: null
-  performances: 0
+  previews: 24
+  performances: 173
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2013-09-26"
       end: "2014-02-23"
@@ -79,7 +79,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Amanda"
+      performer: "Cherry Jones"
+      person_id: "17485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Zachary Quinto"
+      person_id: "112481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura"
+      performer: "Celia Keenan Bolger"
+      person_id: "15725"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Laura"
+      performer: "Kathleen Littlefield"
+      person_id: "62507"
+      covers: null
+      start: null
+      end: null
+    - character: "Amanda"
+      performer: "Karen MacDonald"
+      person_id: "61812"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom; The Gentleman Caller"
+      performer: "Nick Rehberger"
+      person_id: "84703"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -99,6 +138,14 @@ people:
       role: "choreographer (movement director)"
       name: "Steven Hoggett"
       person_id: "101660"
+    - department: "direction"
+      role: "Director"
+      name: "John Tiffany"
+      person_id: "58679"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Benjamin Shaw"
+      person_id: "9444"
     - department: "design"
       role: "scenic designer"
       name: "Bob Crowley"
@@ -135,6 +182,46 @@ people:
       role: "hair designer"
       name: "Rachel Padula Shufelt"
       person_id: "90862"
+    - department: "design"
+      role: "Scenic & Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Clive Goodwin"
+      person_id: "19186"
+    - department: "design"
+      role: "Hair Design"
+      name: "Rachel Padula Shufelt"
+      person_id: "90862"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Danny Erdberg"
+      person_id: "21166"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Mary Hurd"
+      person_id: "75891"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jason Choquette"
+      person_id: "pbp-jasonchoquette"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
   producers:
     - role: "producer (original)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -145,6 +232,78 @@ people:
     - role: "associate producer"
       name: "Maximilian Traber"
       person_id: "77461"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "John N. Hart Jr."
+      person_id: "58220"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Louis G. Spisto"
+      person_id: "pbp-louisgspisto"
+    - role: "Producer"
+      name: "MaryBeth O'Connor"
+      person_id: "pbp-marybethoconnor"
+    - role: "Producer"
+      name: "Lucky VIII"
+      person_id: "69989"
+    - role: "Producer"
+      name: "INFINITY Stages"
+      person_id: "pbp-infinitystages"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Scott H. Mauro"
+      person_id: "pbp-scotthmauro"
+    - role: "Producer"
+      name: "Deborah Barrera"
+      person_id: "pbp-deborahbarrera"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
+      name: "Michael Palitz"
+      person_id: "pbp-michaelpalitz"
+    - role: "Producer"
+      name: "Charlie Stone"
+      person_id: "pbp-charliestone"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Producer"
+      name: "GFOUR Productions"
+      person_id: "37418"
+    - role: "Associate Producer"
+      name: "Peg McFeeley Golden"
+      person_id: "pbp-pegmcfeeleygolden"
+    - role: "Associate Producer"
+      name: "Candy Kosow Gold"
+      person_id: "pbp-candykosowgold"
+    - role: "Associate Producer"
+      name: "Yohei Darius Suyama"
+      person_id: "pbp-yoheidariussuyama"
+    - role: "Associate Producer"
+      name: "Greenleaf Productions"
+      person_id: "pbp-greenleafproductions"
+    - role: "Associate Producer"
+      name: "Maximilian Traber"
+      person_id: "77461"
+    - role: "Associate Producer"
+      name: "Charles Reetz"
+      person_id: "pbp-charlesreetz"
+    - role: "Associate Producer"
+      name: "Michael Crea"
+      person_id: "78554"
+    - role: "Associate Producer"
+      name: "PJ Miller"
+      person_id: "86525"
   crew:
     - role: "stage manager"
       name: "Chris De+Camillis"
@@ -152,6 +311,21 @@ people:
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Chris De+Camillis"
+      person_id: "17695"
+    - role: "Substitute Stage Manager"
+      name: "Marisha Ploski"
+      person_id: "74269"
+    - role: "Production Stage Manager"
+      name: "Chris De+Camillis"
+      person_id: "17695"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
   replacements: []
 box_office:
@@ -412,11 +586,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -443,7 +614,7 @@ sources:
 
 # The Glass Menagerie
 
-*Revival play · opened 26 September 2013 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 26 September 2013 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -455,12 +626,13 @@ The play premiered in Chicago on 26 December 1944. After a shaky start, it was c
 | Field | Value |
 | --- | --- |
 | Opened | 2013-09-26 |
-| Previewed from | — |
+| Previewed from | 2013-09-05 |
+| Previews | 24 |
 | Closed | 2014-02-23 |
-| Performances | unknown |
+| Performances | 173 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -471,6 +643,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Amanda | Cherry Jones |
+| Laura | Celia Keenan Bolger |
 | The Daughter | Celia Keenan Bolger |
 | The Daughter | Kathleen Littlefield |
 | The Gentleman Caller | Brian J Smith |
@@ -478,12 +652,21 @@ No pre-Broadway engagement recorded.
 | The Mother | Karen MacDonald |
 | The Son | Zachary Quinto |
 | The Son | Nick Rehberger |
+| Tom | Zachary Quinto |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amanda | Karen MacDonald | Understudy/Swing |
+| Laura | Kathleen Littlefield | Understudy/Swing |
+| Tom; The Gentleman Caller | Nick Rehberger | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -495,6 +678,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Benjamin Shaw |
+| Director | John Tiffany |
 | associate director | Benjamin Shaw |
 | choreographer (movement director) | Steven Hoggett |
 | director | John Tiffany |
@@ -503,6 +688,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Mary Hurd |
+| Assistant Scenic Designer | Bryan Johnson |
+| Assistant Sound Designer | Charles Coes, Jason Choquette |
+| Associate Lighting Designer | Carolyn Wong |
+| Associate Sound Designer | Danny Erdberg |
+| Hair Design | Rachel Padula Shufelt |
+| Lighting Design | Natasha Katz |
+| Scenic & Costume Design | Bob Crowley |
+| Sound Design | Clive Goodwin |
 | assistant costume designer | Mary Hurd |
 | assistant scenic designer | Bryan Johnson |
 | assistant sound designer | Charles Coes |
@@ -517,6 +711,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Associate Producer | Candy Kosow Gold, Charles Reetz, Greenleaf Productions, Maximilian Traber, Michael Crea, PJ Miller, Peg McFeeley Golden, Yohei Darius Suyama |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Alexandra Agosta, Daniel Hoyos |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing Service | Broadway's+Best+Shows |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
+| Producer | Charlie Stone, Deborah Barrera, GFOUR Productions, INFINITY Stages, JAM Theatricals, Jeffrey Richards, Jerry Frankel, John N. Hart Jr., Louis G. Spisto, Lucky VIII, MaryBeth O'Connor, Michael Palitz, Rebecca Gold, Scott H. Mauro, Scott M. Delman, Will Trice |
 | associate producer | Maximilian Traber |
 | casting | Stephen Kopel C.S.A. |
 | company manager | Alexandra Gushin Agosta |
@@ -531,6 +733,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Chris De+Camillis, Steven Zweigbaum |
+| Stage Manager | Chris De+Camillis, Denise Yaney |
+| Substitute Stage Manager | Marisha Ploski |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Chris De+Camillis |
 
@@ -542,6 +747,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Digital & Interactive | AKA |
+| General Management | RichardsCliman Inc |
+| Movement | Steven Hoggett |
+| Music | Nico Muhly |
+| Original Production | American Repertory Theater |
+| Playwright | Tennessee Williams |
+| Presented by special arrangement with | The University of the South, Sewanee, Tennessee |
+| Production Photographer | Michael Lutch |
+| Technical Supervisor | Hudson Theatrical Associates |
 | playwright | Tennessee Williams |
 | production photographer | Michael Lutch |
 | technical supervisor | Hudson Theatrical Associates |
@@ -595,13 +809,9 @@ The play concludes with Tom saying that he left home soon afterward and never re
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

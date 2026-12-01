@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-02-21"
-  closing: null
+  closing: "1936-02-27"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1936-02-21"
-      end: null
+      end: "1936-02-27"
       note: null
   pre_broadway:
     flagged: false
@@ -73,12 +73,26 @@ people:
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
     - department: "design"
       role: "scenic designer"
       name: "Clark Robinson"
       person_id: "18727"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clark Robinson"
+      person_id: "18727"
   producers:
     - role: "producer"
+      name: "Richard W Krakauer"
+      person_id: "93230"
+    - role: "Producer"
+      name: "B. Charles-Dean"
+      person_id: "pbp-bcharlesdean"
+    - role: "Producer"
       name: "Richard W Krakauer"
       person_id: "93230"
   crew: []
@@ -117,7 +131,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -147,12 +160,13 @@ sources:
 | --- | --- |
 | Opened | 1936-02-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-02-27 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -174,6 +188,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -182,18 +200,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Clark Robinson |
 | scenic designer | Clark Robinson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | B. Charles-Dean, Richard W Krakauer |
 | producer | Richard W Krakauer |
 
 ## Stage Crew
@@ -208,6 +229,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Philip Johnson |
 | playwright | Philip Johnson |
 
 ## Box Office
@@ -228,7 +250,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

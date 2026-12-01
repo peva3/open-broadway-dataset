@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-10-06"
   opening: "1984-10-14"
   closing: "1985-01-16"
 counts:
-  previews: null
+  previews: 4
   performances: 53
   intermissions: 0
 runtime_minutes: null
@@ -212,7 +212,99 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Boy [Alternate]"
+      performer: "Amy Chang"
+      person_id: "4346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy [Alternate]"
+      performer: "Samuel Schieffelin Nordberg"
+      person_id: "98416"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Signior Benedick of Padua"
+      performer: "John Bowe"
+      person_id: "56940"
+      covers: null
+      start: null
+      end: null
+    - character: "Beatrice"
+      performer: "Alexandra Brook"
+      person_id: "2739"
+      covers: null
+      start: null
+      end: null
+    - character: "Balthasar; Borachio"
+      performer: "Simon Clark"
+      person_id: "100276"
+      covers: null
+      start: null
+      end: null
+    - character: "Conrade; Don Pedro"
+      performer: "Richard Clifford"
+      person_id: "92603"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonio; Friar Francis"
+      performer: "Dennis Clinton"
+      person_id: "23014"
+      covers: null
+      start: null
+      end: null
+    - character: "Balthasar"
+      performer: "Robert Craig"
+      person_id: "93926"
+      covers: null
+      start: null
+      end: null
+    - character: "Second Messenger; Sexton"
+      performer: "Philip Dennis"
+      person_id: "89701"
+      covers: null
+      start: null
+      end: null
+    - character: "Hero; Margaret"
+      performer: "Cathy Finlay"
+      person_id: "15518"
+      covers: null
+      start: null
+      end: null
+    - character: "Leonato"
+      performer: "Ray Llewellyn"
+      person_id: "91569"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Claudio of Florence; Messenger"
+      performer: "Tom Mannion"
+      person_id: "105499"
+      covers: null
+      start: null
+      end: null
+    - character: "Don John"
+      performer: "George Parsons"
+      person_id: "39229"
+      covers: null
+      start: null
+      end: null
+    - character: "Dogberry; Verges"
+      performer: "David Shaw Parker"
+      person_id: "22272"
+      covers: null
+      start: null
+      end: null
+    - character: "Ursula"
+      performer: "Jayne Tottman"
+      person_id: "53394"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -222,6 +314,14 @@ people:
       person_id: "23034"
     - department: "music"
       role: "composer (incidental music)"
+      name: "Nigel Hess"
+      person_id: "84816"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "music"
+      role: "Incidental Music"
       name: "Nigel Hess"
       person_id: "84816"
     - department: "direction"
@@ -236,6 +336,18 @@ people:
       role: "director"
       name: "Terry Hands"
       person_id: "103543"
+    - department: "direction"
+      role: "Director"
+      name: "Terry Hands"
+      person_id: "103543"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Doreen Hermitage"
+      person_id: "24577"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Brigid Larmour"
+      person_id: "13001"
     - department: "design"
       role: "costume designer"
       name: "Alexander Reid"
@@ -244,6 +356,18 @@ people:
       role: "scenic designer"
       name: "Ralph Koltai"
       person_id: "91100"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Terry Hands"
+      person_id: "103543"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alexander Reid"
+      person_id: "2688"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -254,6 +378,27 @@ people:
     - role: "producer"
       name: "Cynthia Wood"
       person_id: "20244"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Cynthia Wood"
+      person_id: "20244"
+    - role: "Producer"
+      name: "Dale Duffy"
+      person_id: "20513"
+    - role: "Producer"
+      name: "Allan Carr"
+      person_id: "pbp-allancarr"
+    - role: "Original Producer"
+      name: "The Royal Shakespeare Company"
+      person_id: "pbp-theroyalshakespearecompany"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -270,6 +415,24 @@ people:
     - role: "stage manager"
       name: "Vikki Heywood"
       person_id: "107356"
+    - role: "Production Manager"
+      name: "Simon Opie"
+      person_id: "100296"
+    - role: "Company Stage Manager"
+      name: "Jane Tamlyn"
+      person_id: "52773"
+    - role: "Deputy Stage Manager"
+      name: "Jill MacFarlane"
+      person_id: "pbp-jillmacfarlane"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Vikki Heywood"
+      person_id: "107356"
+    - role: "Assistant Stage Manager"
+      name: "Stephen Dobbin"
+      person_id: "101246"
   orchestra:
     - instrument: "horn"
       performer: "Brooks Tillotson"
@@ -307,7 +470,63 @@ people:
       performer: "Michael Hinton"
       person_id: "78766"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Donald Johnston"
+      person_id: "24285"
+      chair: null
+    - instrument: "Cello"
+      performer: "Joan Spergel"
+      person_id: "56025"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Mathew Goodman"
+      person_id: "76515"
+      chair: null
+    - instrument: "Double Bass"
+      performer: "Gregory Maker"
+      person_id: "41989"
+      chair: null
+    - instrument: "Flute/Piccolo/Recorder"
+      performer: "Jacqueline Giat"
+      person_id: "50956"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bruce Uchitel"
+      person_id: "13255"
+      chair: null
+    - instrument: "Horn"
+      performer: "Brooks Tillotson"
+      person_id: "13099"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Michael Hinton"
+      person_id: "78766"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Jan Hagiwara"
+      person_id: "52391"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dennis Elliott"
+      person_id: "23034"
+      chair: null
+    - instrument: "Violin"
+      performer: "Louann Montesi"
+      person_id: "pbp-louannmontesi"
+      chair: null
+    - instrument: "Bassoon/Percussion"
+      performer: "Ethan Bauch"
+      person_id: "pbp-ethanbauch"
+      chair: null
+    - instrument: "Horn"
+      performer: "Richard Hagen"
+      person_id: "92787"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Craig"
+      person_id: "93926"
+      character: "Sexton"
 box_office:
   source: null
   first_week: null
@@ -442,11 +661,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -484,7 +700,8 @@ Through "noting" (sounding like "nothing" and meaning gossip, rumour, overhearin
 | Field | Value |
 | --- | --- |
 | Opened | 1984-10-14 |
-| Previewed from | — |
+| Previewed from | 1984-10-06 |
+| Previews | 4 |
 | Closed | 1985-01-16 |
 | Performances | 53 |
 | Intermissions | 0 |
@@ -507,6 +724,8 @@ No pre-Broadway engagement recorded.
 | Borachio | Geoffrey Freshwater |
 | Boy | Amy Chang |
 | Boy | Samuel Schieffelin Nordberg |
+| Boy [Alternate] | Amy Chang |
+| Boy [Alternate] | Samuel Schieffelin Nordberg |
 | Conrade | John Bowe |
 | Count Claudio of Florence | Christopher Bowen |
 | Dogberry | Christopher Benjamin |
@@ -531,12 +750,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antonio; Friar Francis | Dennis Clinton | Understudy/Swing |
+| Balthasar | Robert Craig | Understudy/Swing |
+| Balthasar; Borachio | Simon Clark | Understudy/Swing |
+| Beatrice | Alexandra Brook | Understudy/Swing |
+| Conrade; Don Pedro | Richard Clifford | Understudy/Swing |
+| Count Claudio of Florence; Messenger | Tom Mannion | Understudy/Swing |
+| Dogberry; Verges | David Shaw Parker | Understudy/Swing |
+| Don John | George Parsons | Understudy/Swing |
+| Hero; Margaret | Cathy Finlay | Understudy/Swing |
+| Leonato | Ray Llewellyn | Understudy/Swing |
+| Second Messenger; Sexton | Philip Dennis | Understudy/Swing |
+| Signior Benedick of Padua | John Bowe | Understudy/Swing |
+| Ursula | Jayne Tottman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Sexton | Robert Craig | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Nigel Hess |
+| Musical Director | Donald Johnston |
 | associate conductor | Dennis Elliott |
 | composer (incidental music) | Nigel Hess |
 
@@ -544,6 +785,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Brigid Larmour |
+| Choreographer | Doreen Hermitage |
+| Director | Terry Hands |
 | assistant director | Brigid Larmour |
 | choreographer | Doreen Hermitage |
 | director | Terry Hands |
@@ -552,6 +796,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alexander Reid |
+| Lighting Design | Terry Hands |
+| Scenic Design | Ralph Koltai |
 | costume designer | Alexander Reid |
 | scenic designer | Ralph Koltai |
 
@@ -559,6 +806,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher |
+| Company Manager | Susan Gustafson |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
+| New York Casting Consultant | Johnson Liff Associates |
+| Original Producer | The Royal Shakespeare Company |
+| Producer | Allan Carr, Cynthia Wood, Dale Duffy, Elizabeth I McCann, James M Nederlander, Nelle Nugent |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Susan Gustafson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -571,6 +825,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Stephen Dobbin |
+| Company Stage Manager | Jane Tamlyn |
+| Deputy Stage Manager | Jill MacFarlane |
+| Production Manager | Simon Opie |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Vikki Heywood |
 | assistant stage manager | Stephen Dobbin |
 | company stage manager | Jane Tamlyn |
 | production manager | Simon Opie |
@@ -581,6 +841,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bassoon/Percussion | Ethan Bauch |
+| Cello | Joan Spergel |
+| Clarinet | Mathew Goodman |
+| Double Bass | Gregory Maker |
+| Flute/Piccolo/Recorder | Jacqueline Giat |
+| Guitar | Bruce Uchitel |
+| Horn | Brooks Tillotson, Richard Hagen |
+| Keyboards | Donald Johnston |
+| Percussion | Jan Hagiwara, Michael Hinton |
+| Trombone | Dennis Elliott |
+| Violin | Louann Montesi |
 | cello | Joan Spergel |
 | clarinet | Mathew Goodman |
 | double bass | Gregory Maker |
@@ -595,6 +866,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Chris Davies, John Brown, Martha Swope, Nobby Clark |
+| Produced by arrangement with | The Royal Shakespeare Company |
+| Sound Associate | John Leonard |
+| Writer | William Shakespeare |
 | music contractor | Mel Rodnon |
 | playwright | William Shakespeare |
 | production photographer | Martha Swope |
@@ -630,14 +905,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

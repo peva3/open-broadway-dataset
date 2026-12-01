@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-01-07"
   opening: "1963-01-16"
   closing: "1963-03-16"
 counts:
-  previews: null
+  previews: 10
   performances: 69
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Christopher Flanders"
+      performer: "Gary Collins"
+      person_id: "37685"
+      covers: null
+      start: null
+      end: null
+    - character: "Flora Goforth; Vera Ridgeway Condotti"
+      performer: "Jan Miner"
+      person_id: "52417"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,8 +106,16 @@ people:
       role: "composer (incidental music)"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "direction"
       role: "director (staging)"
+      name: "Herbert Machiz"
+      person_id: "46662"
+    - department: "direction"
+      role: "Staging"
       name: "Herbert Machiz"
       person_id: "46662"
     - department: "design"
@@ -106,6 +126,18 @@ people:
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -113,6 +145,9 @@ people:
     - role: "producer (in association with)"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "stage manager"
       name: "Daniel S Broun"
@@ -120,6 +155,12 @@ people:
     - role: "production stage manager"
       name: "Fred Hebert"
       person_id: "36442"
+    - role: "Production Stage Manager"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "Stage Manager"
+      name: "Daniel Broun"
+      person_id: "20871"
   orchestra: []
   replacements: []
 box_office:
@@ -166,11 +207,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -206,7 +244,8 @@ The Milk Train Doesn't Stop Here Anymore (1963) is a play in a prologue and six 
 | Field | Value |
 | --- | --- |
 | Opened | 1963-01-16 |
-| Previewed from | — |
+| Previewed from | 1963-01-07 |
+| Previews | 10 |
 | Closed | 1963-03-16 |
 | Performances | 69 |
 | Intermissions | 0 |
@@ -235,24 +274,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Christopher Flanders | Gary Collins | Understudy/Swing |
+| Flora Goforth; Vera Ridgeway Condotti | Jan Miner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Herbert Machiz |
 | director (staging) | Herbert Machiz |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Fred Voelpel |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Fred Voelpel |
 | lighting designer | Jo Mielziner |
 
@@ -260,6 +311,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters |
+| Producer | Roger L Stevens |
 | press representative | Lee Solters |
 | producer | Roger L Stevens |
 | producer (in association with) | Victor Samrock |
@@ -268,6 +321,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Fred Hebert |
+| Stage Manager | Daniel Broun |
 | production stage manager | Fred Hebert |
 | stage manager | Daniel S Broun |
 
@@ -279,6 +334,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Design from sketches by | Peter Hall |
+| Produced in Association with | Lyn Austin, Victor Samrock |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 
 ## Box Office
@@ -305,14 +363,12 @@ The play is set in Italy and centers on an elderly, wealthy, oft-married woman, 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

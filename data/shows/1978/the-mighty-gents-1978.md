@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-04-12"
   opening: "1978-04-16"
   closing: "1978-04-23"
 counts:
-  previews: null
+  previews: 7
   performances: 9
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Braxton"
+      performer: "Howard E. Rollins, Jr."
+      person_id: "pbp-howarderollinsjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Braxton; Father; Frankie"
+      performer: "Charles Brown"
+      person_id: "16013"
+      covers: null
+      start: null
+      end: null
+    - character: "Rita"
+      performer: "Loretta Greene"
+      person_id: "68589"
+      covers: null
+      start: null
+      end: null
+    - character: "Eldridge; Lucky; Tiny"
+      performer: "J. Herbert Kerr, Jr."
+      person_id: "pbp-jherbertkerrjr"
+      covers: null
+      start: null
+      end: null
+    - character: "Zeke"
+      performer: "Frank Adu"
+      person_id: "35164"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,8 +139,16 @@ people:
       role: "composer (incidental music)"
       name: "Peter Link"
       person_id: "89299"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Peter Link"
+      person_id: "89299"
     - department: "direction"
       role: "director"
+      name: "Harold Scott"
+      person_id: "43423"
+    - department: "direction"
+      role: "Director"
       name: "Harold Scott"
       person_id: "43423"
     - department: "design"
@@ -124,6 +163,18 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer"
       name: "James Lipton Productions"
@@ -131,11 +182,20 @@ people:
     - role: "producer (in association with)"
       name: "Ron Dante"
       person_id: "95611"
+    - role: "Producer"
+      name: "James Lipton"
+      person_id: "51816"
   crew:
     - role: "production stage manager"
       name: "David Taylor"
       person_id: "22335"
     - role: "stage manager"
+      name: "Joseph DePauw"
+      person_id: "59535"
+    - role: "Production Stage Manager"
+      name: "David Taylor"
+      person_id: "22335"
+    - role: "Stage Manager"
       name: "Joseph DePauw"
       person_id: "59535"
   orchestra: []
@@ -199,11 +259,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -239,7 +296,8 @@ The Mighty Gents is a 1978 play which originally starred Morgan Freeman and Dori
 | Field | Value |
 | --- | --- |
 | Opened | 1978-04-16 |
-| Previewed from | — |
+| Previewed from | 1978-04-12 |
+| Previews | 7 |
 | Closed | 1978-04-23 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -256,6 +314,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Braxton | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Braxton | Howard E. Rollins, Jr. |
 | Eldridge | Richard Gant |
 | Father | Frank Adu |
 | Frankie | Charles Brown |
@@ -270,24 +329,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Braxton; Father; Frankie | Charles Brown | Understudy/Swing |
+| Eldridge; Lucky; Tiny | J. Herbert Kerr, Jr. | Understudy/Swing |
+| Rita | Loretta Greene | Understudy/Swing |
+| Zeke | Frank Adu | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Peter Link |
 | composer (incidental music) | Peter Link |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Scott |
 | director | Harold Scott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Judy Dearing |
+| Lighting Design | Gilbert V. Hemsley Jr. |
+| Scenic Design | Santo Loquasto |
 | costume designer | Judy Dearing |
 | lighting designer | Gilbert V. Hemsley Jr. |
 | scenic designer | Santo Loquasto |
@@ -296,6 +369,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| Company Manager | Maurice Schaded |
+| General Manager | Emanuel Azenberg, Jose Véga |
+| Press Representative | Howard Atlee |
+| Producer | James Lipton |
 | advertising | J Walter Thompson |
 | casting | Barry Moss |
 | company manager | Maurice Schaded |
@@ -308,6 +387,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Taylor |
+| Stage Manager | Joseph DePauw |
 | production stage manager | David Taylor |
 | stage manager | Joseph DePauw |
 
@@ -319,6 +400,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Produced In Association with | The Shubert Organization |
+| Produced in Association with | Ron Dante |
+| Special Movement Consultant | John Parks |
+| Writer | Richard Wesley |
 | playwright | Richard Wesley |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -348,14 +434,12 @@ The story of former gang members in Newark, New Jersey.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

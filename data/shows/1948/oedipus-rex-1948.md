@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1948-05-22"
       end: "1948-05-27"
@@ -59,6 +59,10 @@ people:
       role: "director"
       name: "Tyrone Guthrie"
       person_id: "106367"
+    - department: "direction"
+      role: "Director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -66,6 +70,15 @@ people:
     - role: "producer"
       name: "Incorporated"
       person_id: "103985"
+    - role: "Producer"
+      name: "Theatre Incorporated"
+      person_id: "pbp-theatreincorporated"
+    - role: "Producer"
+      name: "American Fund for Palestinian Institutions"
+      person_id: "pbp-americanfundforpalestinianinstitutions"
+    - role: "Original Producer"
+      name: "Habimah"
+      person_id: "pbp-habimah"
   crew: []
   orchestra: []
   replacements: []
@@ -126,7 +139,7 @@ sources:
 
 # Oedipus Rex
 
-*Revival play · opened 22 May 1948 at the Broadway Theatre (Broadway), New York*
+*Revival play · opened 22 May 1948 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -140,11 +153,12 @@ Prior to the start of Oedipus Rex, Oedipus has become the king of Thebes while u
 | --- | --- |
 | Opened | 1948-05-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-05-27 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -165,6 +179,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -173,6 +191,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tyrone Guthrie |
 | director | Tyrone Guthrie |
 
 ## Design
@@ -183,6 +202,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | Habimah |
+| Producer | American Fund for Palestinian Institutions, Theatre Incorporated |
 | producer | Incorporated |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -198,6 +219,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Saul Chernikhovsky |
+| Writer | Sophocles |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -115,8 +115,16 @@ people:
       role: "director (staging)"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -126,8 +134,14 @@ people:
     - role: "producer"
       name: "\"ii\" Roger Clark"
       person_id: "95366"
+    - role: "Producer"
+      name: "Roger Clark"
+      person_id: "pbp-rogerclark"
   crew:
     - role: "production stage manager"
+      name: "Hugh Rennie"
+      person_id: "47727"
+    - role: "Production Stage Manager"
       name: "Hugh Rennie"
       person_id: "47727"
   orchestra: []
@@ -193,6 +207,7 @@ sources:
 | --- | --- |
 | Opened | 1951-04-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-07-21 |
 | Performances | 100 |
 | Intermissions | 0 |
@@ -226,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,18 +253,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Roger Clark |
 | producer | "ii" Roger Clark |
 | producer (in association with) | Evan M Frankel |
 
@@ -253,6 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Hugh Rennie |
 | production stage manager | Hugh Rennie |
 
 ## Orchestra
@@ -263,6 +286,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Evan M Frankel |
+| Writer | John Cecil Holm |
 | playwright | John Cecil Holm |
 
 ## Box Office

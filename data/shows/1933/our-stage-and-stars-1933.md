@@ -7,11 +7,11 @@ aliases: []
 show_type: "special"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-11-11"
-  closing: null
+  closing: "1933-12-01"
 counts:
   previews: null
   performances: 6
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1933-11-11"
-      end: null
+      end: "1933-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -78,7 +78,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -108,12 +107,13 @@ sources:
 | --- | --- |
 | Opened | 1933-11-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-12-01 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -130,6 +130,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -177,7 +181,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

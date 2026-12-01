@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-10-22"
-  closing: null
+  closing: "1935-02-23"
 counts:
   previews: null
   performances: 141
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1934-10-22"
-      end: null
+      end: "1935-02-23"
       note: null
   pre_broadway:
     flagged: false
@@ -485,6 +485,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Young Salvation Army Officer"
+      performer: "Byron McGrath"
+      person_id: "13644"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -493,6 +500,14 @@ people:
       role: "composer (incidental music)"
       name: "Milton Lusk"
       person_id: "80105"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Milton Lusk"
+      person_id: "80105"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "choreographer"
       name: "Elsa Findlay"
@@ -501,12 +516,30 @@ people:
       role: "director (staging)"
       name: "Melvyn Douglas"
       person_id: "78186"
+    - department: "direction"
+      role: "Staging"
+      name: "Melvyn Douglas"
+      person_id: "78186"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Elsa Findlay"
+      person_id: "30235"
     - department: "design"
       role: "scenic designer"
       name: "James Reynolds"
       person_id: "52087"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Reynolds"
+      person_id: "52087"
   producers:
     - role: "producer"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Producer"
+      name: "George Bushar"
+      person_id: "38447"
+    - role: "Producer"
       name: "John Tuerk"
       person_id: "58702"
   crew: []
@@ -545,7 +578,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -575,12 +607,13 @@ sources:
 | --- | --- |
 | Opened | 1934-10-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-02-23 |
 | Performances | 141 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -602,6 +635,7 @@ No pre-Broadway engagement recorded.
 | A Guardsman | James Jolley |
 | A Young Man | Arthur Porter |
 | A Young Salvation Army Officer | Byron MacGrath |
+| A Young Salvation Army Officer | Byron McGrath |
 | Ensemble | Stanley Klein |
 | Ensemble | Suzanne Black |
 | Ensemble | Teddy Williams |
@@ -662,16 +696,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lehman Engel, Milton Lusk |
 | composer (incidental music) | Milton Lusk |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Elsa Findlay |
+| Staging | Melvyn Douglas |
 | choreographer | Elsa Findlay |
 | director (staging) | Melvyn Douglas |
 
@@ -679,12 +720,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | James Reynolds |
 | scenic designer | James Reynolds |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George Bushar, John Tuerk |
 | producer | John Tuerk |
 
 ## Stage Crew
@@ -699,6 +742,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sean O'Casey |
 | playwright | Sean O'Casey |
 
 ## Box Office
@@ -719,7 +763,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

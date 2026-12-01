@@ -408,7 +408,123 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Porgy"
+      performer: "Irving Barnes"
+      person_id: "48719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coroner; Policeman"
+      performer: "Sam Kasakoff"
+      person_id: "98119"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Hugh Dilworth"
+      person_id: "47655"
+      covers: null
+      start: null
+      end: null
+    - character: "Crab Man; Sportin' Life"
+      performer: "Joseph Attles"
+      person_id: "59395"
+      covers: null
+      start: null
+      end: null
+    - character: "Porgy"
+      performer: "Irving Barnes"
+      person_id: "48719"
+      covers: null
+      start: null
+      end: null
+    - character: "Mingo"
+      performer: "James Hawthorne Bey"
+      person_id: "51631"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily"
+      performer: "Rhoda Boggs"
+      person_id: "92372"
+      covers: null
+      start: null
+      end: null
+    - character: "Crown"
+      performer: "Walter P Brown"
+      person_id: "109239"
+      covers: null
+      start: null
+      end: null
+    - character: "Serena"
+      performer: "Miriam Burton"
+      person_id: "80376"
+      covers: null
+      start: null
+      end: null
+    - character: "Bess"
+      performer: "Helen Colbert"
+      person_id: "45087"
+      covers: null
+      start: null
+      end: null
+    - character: "Jake"
+      performer: "Charles Colman"
+      person_id: "16102"
+      covers: null
+      start: null
+      end: null
+    - character: "Detective"
+      performer: "Willis Daily"
+      person_id: "111798"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Helen Dowdy"
+      person_id: "45144"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie"
+      performer: "Helen Ferguson"
+      person_id: "45182"
+      covers: null
+      start: null
+      end: null
+    - character: "Bess"
+      performer: "Elizabeth Foster"
+      person_id: "29568"
+      covers: null
+      start: null
+      end: null
+    - character: "Sportin' Life; Undertaker"
+      performer: "Kenneth Hibbert"
+      person_id: "63359"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter"
+      performer: "George A Royston"
+      person_id: "38265"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara"
+      performer: "Delores Swan"
+      person_id: "22892"
+      covers: null
+      start: null
+      end: null
+    - character: "Serena"
+      performer: "Barbara Ann Webb"
+      person_id: "8115"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -432,8 +548,24 @@ people:
       role: "assistant musical director"
       name: "Samuel Matlovsky"
       person_id: "98388"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alexander Smallens"
+      person_id: "2701"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Samuel Matlovsky"
+      person_id: "98388"
+    - department: "music"
+      role: "Choral Director"
+      name: "Eva Jessye"
+      person_id: "32612"
     - department: "direction"
       role: "director"
+      name: "Robert Breen"
+      person_id: "93794"
+    - department: "direction"
+      role: "Director"
       name: "Robert Breen"
       person_id: "93794"
     - department: "design"
@@ -444,8 +576,22 @@ people:
       role: "scenic designer"
       name: "Wolfgang Roth"
       person_id: "112085"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jed Mace"
+      person_id: "54129"
   producers:
     - role: "producer"
+      name: "Blevins Davis"
+      person_id: "11894"
+    - role: "Producer"
+      name: "Robert Breen"
+      person_id: "93794"
+    - role: "Producer"
       name: "Blevins Davis"
       person_id: "11894"
   crew:
@@ -458,6 +604,21 @@ people:
     - role: "assistant stage manager"
       name: "Walter Riemer"
       person_id: "109280"
+    - role: "Master Carpenter"
+      name: "Larry Bland"
+      person_id: "64648"
+    - role: "Stage Manager"
+      name: "George Quick"
+      person_id: "39271"
+    - role: "Assistant Stage Manager"
+      name: "Walter Riemer"
+      person_id: "109280"
+    - role: "Assistant Stage Manager"
+      name: "Willis Daily"
+      person_id: "111798"
+    - role: "Assistant Stage Manager"
+      name: "Jerry Laws"
+      person_id: "54963"
   orchestra: []
   replacements: []
 box_office:
@@ -489,11 +650,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -531,6 +690,7 @@ In the years following Gershwin's death, Porgy and Bess was adapted for smaller-
 | --- | --- |
 | Opened | 1953-03-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-11-28 |
 | Performances | 305 |
 | Intermissions | 0 |
@@ -553,6 +713,7 @@ No pre-Broadway engagement recorded.
 | Child | George Royston Jr. |
 | Child | Jacqueline Barnes |
 | Clara | Helen Colbert |
+| Coroner; Policeman | Sam Kasakoff |
 | Crab Man | Ray Yeates |
 | Crown | John McCurry |
 | Detective | Walter Riemer |
@@ -581,6 +742,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Pauline Phelps |
 | Ensemble | Rhoda Boggs |
 | Ensemble | Ruby Greene |
+| Ensemble; Porgy | Irving Barnes |
 | Frazier | Moses La Marr |
 | Frazier | Moses LaMarr |
 | Jake | Joseph James |
@@ -605,12 +767,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie | Helen Ferguson | Understudy/Swing |
+| Bess | Elizabeth Foster | Understudy/Swing |
+| Bess | Helen Colbert | Understudy/Swing |
+| Clara | Delores Swan | Understudy/Swing |
+| Crab Man; Sportin' Life | Joseph Attles | Understudy/Swing |
+| Crown | Walter P Brown | Understudy/Swing |
+| Detective | Willis Daily | Understudy/Swing |
+| Jake | Charles Colman | Understudy/Swing |
+| Lily | Rhoda Boggs | Understudy/Swing |
+| Maria | Helen Dowdy | Understudy/Swing |
+| Mingo | James Hawthorne Bey | Understudy/Swing |
+| Peter | George A Royston | Understudy/Swing |
+| Porgy | Irving Barnes | Understudy/Swing |
+| Serena | Miriam Burton | Understudy/Swing |
+| Serena | Barbara Ann Webb | Understudy/Swing |
+| Sportin' Life; Undertaker | Kenneth Hibbert | Understudy/Swing |
+| Swing | Hugh Dilworth | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Samuel Matlovsky |
+| Choral Director | Eva Jessye |
+| Musical Director | Alexander Smallens |
 | assistant musical director | Samuel Matlovsky |
 | choral director | Eva Jessye |
 | composer | George Gershwin |
@@ -621,12 +808,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Breen |
 | director | Robert Breen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jed Mace |
+| Scenic Design | Wolfgang Roth |
 | costume designer | Jed Mace |
 | scenic designer | Wolfgang Roth |
 
@@ -634,6 +824,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Bob Ullman |
+| General Manager | Ben A Boyar |
+| National Press Representative | Bill Doll |
+| Producer | Blevins Davis, Robert Breen |
+| West Coast Press Representative | Bill Watters |
 | assistant to general manager | Robert Dustin |
 | associate press representative | Robert Ullman |
 | general manager | Ben Boyar |
@@ -644,6 +839,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jerry Laws, Walter Riemer, Willis Daily |
+| Master Carpenter | Larry Bland |
+| Stage Manager | George Quick |
 | assistant stage manager | Walter Riemer |
 | master carpenter | Lawrence Bland |
 | stage manager | George Quick |
@@ -656,6 +854,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play "Porgy" | Dorothy Heyward, DuBose Heyward |
+| Libretto | DuBose Heyward |
+| Lyrics | DuBose Heyward, Ira Gershwin |
+| Music | George Gershwin |
+| Promotions | Seymour Krawitz |
 | librettist | DuBose Heyward |
 | promotions | Seymour Krawitz |
 
@@ -679,14 +882,13 @@ Time: The early 1920s.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

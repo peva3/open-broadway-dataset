@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-11-29"
   opening: "1985-12-12"
   closing: "1986-03-29"
 counts:
-  previews: null
+  previews: 16
   performances: 124
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "David Bliss; Richard Greatham"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      covers: null
+      start: null
+      end: null
+    - character: "Jackie Coryton; Sorel Bliss"
+      performer: "Ashley Gardner"
+      person_id: "7478"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy Tyrell; Simon Bliss"
+      performer: "Thomas Gibson"
+      person_id: "104482"
+      covers: null
+      start: null
+      end: null
+    - character: "Judith Bliss"
+      performer: "Angela Thornton"
+      person_id: "4992"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Brian Murray"
+      person_id: "12918"
+    - department: "direction"
+      role: "Director"
       name: "Brian Murray"
       person_id: "12918"
     - department: "design"
@@ -153,6 +181,22 @@ people:
       role: "poster designer"
       name: "Ty Wilson"
       person_id: "106338"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -163,6 +207,15 @@ people:
     - role: "producer"
       name: "Roger Peters"
       person_id: "95443"
+    - role: "Associate Producer"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Associate Producer"
+      name: "Richard Berg"
+      person_id: "92520"
+    - role: "Producer"
+      name: "Roger Peters"
+      person_id: "95443"
   crew:
     - role: "stage manager"
       name: "John Vivian"
@@ -170,6 +223,12 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "John Vivian"
+      person_id: "58740"
   orchestra: []
   replacements: []
 box_office:
@@ -320,11 +379,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -363,7 +419,8 @@ The play's original production opened in London in 1925 and ran for 337 performa
 | Field | Value |
 | --- | --- |
 | Opened | 1985-12-12 |
-| Previewed from | — |
+| Previewed from | 1985-11-29 |
+| Previews | 16 |
 | Closed | 1986-03-29 |
 | Performances | 124 |
 | Intermissions | 0 |
@@ -397,7 +454,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| David Bliss; Richard Greatham | Richard Clarke | Understudy/Swing |
+| Jackie Coryton; Sorel Bliss | Ashley Gardner | Understudy/Swing |
+| Judith Bliss | Angela Thornton | Understudy/Swing |
+| Sandy Tyrell; Simon Bliss | Thomas Gibson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -407,12 +473,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Brian Murray |
 | director | Brian Murray |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Arden Fingerhut |
+| Scenic Design | Michael Yeargan |
+| Wig Design | Paul Huntley |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Arden Fingerhut |
 | logo designer | Frank Verlizzo |
@@ -424,6 +495,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Richard Berg, Robert Kamlot |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Richard Berg |
+| General Manager | Richard Berg, Robert Kamlot |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Jim Baldassare, Sandra Manley |
+| Producer | Roger Peters |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Sammy Ledbetter |
 | associate producer | Robert Kamlot |
@@ -437,6 +516,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Gold |
+| Stage Manager | John Vivian |
 | production stage manager | Martin Gold |
 | stage manager | John Vivian |
 
@@ -448,6 +529,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "No, My Heart" | Fred Ebb, John Kander |
+| Photographer | Martha Swope and Associates |
+| Produced in association with | MBS Company |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | sound consultant | Brian Lynch |
@@ -492,13 +578,9 @@ The action is set in the Hall of David Bliss's house at Cookham, Berkshire, by t
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

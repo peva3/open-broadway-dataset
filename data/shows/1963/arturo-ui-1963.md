@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-11-06"
   opening: "1963-11-11"
   closing: "1963-11-16"
 counts:
-  previews: null
+  previews: 5
   performances: 8
   intermissions: 0
 runtime_minutes: null
@@ -282,7 +282,207 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bowl; Ensemble; Priest"
+      performer: "Sandy Baron"
+      person_id: "98528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fish"
+      performer: "Leonardo Cimino"
+      person_id: "66476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; O'Casey"
+      performer: "James Coco"
+      person_id: "51342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Flake"
+      performer: "James Frawley"
+      person_id: "51530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ragg"
+      performer: "Louis Guss"
+      person_id: "69103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Inna"
+      performer: "Chuck Haren"
+      person_id: "18217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Hooks"
+      person_id: "94258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Shorty"
+      performer: "John Karlen"
+      person_id: "57860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jim Crocket"
+      performer: "John Marriott"
+      person_id: "58068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goodwill; The Barker"
+      performer: "Paul Michael"
+      person_id: "87844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Defense Counsel; Ensemble"
+      performer: "David O'Brien"
+      person_id: "22110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sheet"
+      performer: "William Shust"
+      person_id: "111498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Ensemble"
+      performer: "Glenn Stensel"
+      person_id: "41001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaffles; Judge"
+      performer: "Warren Wade"
+      person_id: "109557"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Arturo Ui"
+      performer: "Sandy Baron"
+      person_id: "98528"
+      covers: null
+      start: null
+      end: null
+    - character: "Giuseppe Givola"
+      performer: "Leonardo Cimino"
+      person_id: "66476"
+      covers: null
+      start: null
+      end: null
+    - character: "Clark; Ignatius Dullfeet"
+      performer: "James Coco"
+      person_id: "51342"
+      covers: null
+      start: null
+      end: null
+    - character: "Dogsborough; Judge"
+      performer: "George Cotton"
+      person_id: "38545"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernesto Roma; Prosecutor"
+      performer: "James Frawley"
+      person_id: "51530"
+      covers: null
+      start: null
+      end: null
+    - character: "Butcher; Gaffles"
+      performer: "Louis Guss"
+      person_id: "69103"
+      covers: null
+      start: null
+      end: null
+    - character: "Defense Counsel; Sheet"
+      performer: "Chuck Haren"
+      person_id: "18217"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Crocket; Shorty"
+      performer: "Robert Hooks"
+      person_id: "94258"
+      covers: null
+      start: null
+      end: null
+    - character: "Arturo Ui's Bodyguard; Doctor; Inna; O'Casey; Sheet"
+      performer: "John Karlen"
+      person_id: "57860"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Dullfeet; Dockdaisy; The Woman"
+      performer: "Gubi Mann"
+      person_id: "42133"
+      covers: null
+      start: null
+      end: null
+    - character: "Flake"
+      performer: "David O'Brien"
+      person_id: "22110"
+      covers: null
+      start: null
+      end: null
+    - character: "Manuele Giri; The Barker"
+      performer: "Tom Pedi"
+      person_id: "105556"
+      covers: null
+      start: null
+      end: null
+    - character: "Fish; Ragg"
+      performer: "Antony Ponzini"
+      person_id: "6393"
+      covers: null
+      start: null
+      end: null
+    - character: "Goodwill; The Actor"
+      performer: "William Shust"
+      person_id: "111498"
+      covers: null
+      start: null
+      end: null
+    - character: "Arturo Ui's Bodyguard; Bowl"
+      performer: "James Stark"
+      person_id: "52175"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Dogsborough"
+      performer: "Glenn Stensel"
+      person_id: "41001"
+      covers: null
+      start: null
+      end: null
+    - character: "Mulberry"
+      performer: "Warren Wade"
+      person_id: "109557"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -298,6 +498,18 @@ people:
       role: "orchestrator"
       name: "Ray Ellis"
       person_id: "91509"
+    - department: "music"
+      role: "Conductor"
+      name: "James Leon"
+      person_id: "51803"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ray Ellis"
+      person_id: "91509"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Jule Styne"
+      person_id: "60836"
     - department: "direction"
       role: "assistant to the director"
       name: "Elizabeth Roberts"
@@ -306,10 +518,18 @@ people:
       role: "director"
       name: "Tony Richardson"
       person_id: "105953"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Richardson"
+      person_id: "105953"
     - department: "design"
       role: "production designer"
       name: "Rouben Ter Arutunian"
       person_id: "96433"
+    - department: "design"
+      role: "Make-up Supervisor"
+      name: "Mitchell Erickson"
+      person_id: "81190"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -317,6 +537,12 @@ people:
     - role: "associate producer"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
+      name: "Neil C Hartley"
+      person_id: "84107"
   crew:
     - role: "stage manager"
       name: "Bernard Gersten"
@@ -324,6 +550,15 @@ people:
     - role: "assistant stage manager"
       name: "Jim Stark"
       person_id: "55563"
+    - role: "Stage Manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Assistant Stage Manager"
+      name: "James Stark"
+      person_id: "52175"
+    - role: "Assistant Stage Manager"
+      name: "Antony Ponzini"
+      person_id: "6393"
   orchestra:
     - instrument: "cello"
       performer: "Abe Borodkin"
@@ -349,7 +584,47 @@ people:
       performer: "Phil Olivella"
       person_id: "89608"
       chair: null
-  replacements: []
+    - instrument: "Baritone Saxophone"
+      performer: "Henry Topper"
+      person_id: "46418"
+      chair: null
+    - instrument: "Cello"
+      performer: "Abe Borodkin"
+      person_id: "553"
+      chair: null
+    - instrument: "Clarinet and Saxophone"
+      performer: "Phil Olivella"
+      person_id: "89608"
+      chair: null
+    - instrument: "Drums"
+      performer: "Joe Marshall Jr."
+      person_id: "56409"
+      chair: null
+    - instrument: "Organ"
+      performer: "Robert Wyatt"
+      person_id: "pbp-robertwyatt"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Marshal Hawk"
+      person_id: "74966"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dom Speara"
+      person_id: "23858"
+      chair: null
+    - instrument: "Violin"
+      performer: "Joseph Cali"
+      person_id: "59462"
+      chair: null
+    - instrument: "Violin"
+      performer: "Irving Raymond"
+      person_id: "48793"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Weil"
+      person_id: "94978"
+      character: "Ignatius Dullfeet"
 box_office:
   source: null
   first_week: null
@@ -394,12 +669,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -426,7 +698,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1963-11-11 |
-| Previewed from | — |
+| Previewed from | 1963-11-06 |
+| Previews | 5 |
 | Closed | 1963-11-16 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -447,10 +720,13 @@ No pre-Broadway engagement recorded.
 | Arturo Ui's Bodyguard | Harold Gary |
 | Betty Dullfeet | Madeleine Sherwood |
 | Bowl | James Stark |
+| Bowl; Ensemble; Priest | Sandy Baron |
 | Butcher | Henry Lascoe |
 | Clark | Hugh Franklin |
+| Defense Counsel; Ensemble | David O'Brien |
 | Dockdaisy | Dossie Hollingsworth |
 | Doctor | Glenn Stensel |
+| Doctor; Ensemble | Glenn Stensel |
 | Dogsborough | Michael Constantine |
 | Ensemble | Bobby Dean Hooks |
 | Ensemble | David O'Brien |
@@ -462,9 +738,20 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jim Stark |
 | Ensemble | John Karlen |
 | Ensemble | Antony Ponzini |
+| Ensemble | Robert Hooks |
+| Ensemble; Fish | Leonardo Cimino |
+| Ensemble; Flake | James Frawley |
+| Ensemble; Inna | Chuck Haren |
+| Ensemble; Jim Crocket | John Marriott |
+| Ensemble; O'Casey | James Coco |
+| Ensemble; Ragg | Louis Guss |
+| Ensemble; Sheet | William Shust |
+| Ensemble; Shorty | John Karlen |
 | Ernesto Roma | Murvyn Vye |
 | Fish | Leonardo Cimino |
+| Gaffles; Judge | Warren Wade |
 | Giuseppe Givola | Elisha Cook |
+| Goodwill; The Barker | Paul Michael |
 | Ignatius Dullfeet | Robert Weil |
 | Inna | Chuck Haren |
 | Jim Crocket | John Marriott |
@@ -483,12 +770,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arturo Ui | Sandy Baron | Understudy/Swing |
+| Arturo Ui's Bodyguard; Bowl | James Stark | Understudy/Swing |
+| Arturo Ui's Bodyguard; Doctor; Inna; O'Casey; Sheet | John Karlen | Understudy/Swing |
+| Betty Dullfeet; Dockdaisy; The Woman | Gubi Mann | Understudy/Swing |
+| Butcher; Gaffles | Louis Guss | Understudy/Swing |
+| Clark; Ignatius Dullfeet | James Coco | Understudy/Swing |
+| Defense Counsel; Sheet | Chuck Haren | Understudy/Swing |
+| Dogsborough; Judge | George Cotton | Understudy/Swing |
+| Ernesto Roma; Prosecutor | James Frawley | Understudy/Swing |
+| Fish; Ragg | Antony Ponzini | Understudy/Swing |
+| Flake | David O'Brien | Understudy/Swing |
+| Giuseppe Givola | Leonardo Cimino | Understudy/Swing |
+| Goodwill; The Actor | William Shust | Understudy/Swing |
+| Jim Crocket; Shorty | Robert Hooks | Understudy/Swing |
+| Manuele Giri; The Barker | Tom Pedi | Understudy/Swing |
+| Mulberry | Warren Wade | Understudy/Swing |
+| Young Dogsborough | Glenn Stensel | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ignatius Dullfeet | Robert Weil | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | James Leon |
+| Incidental Music | Jule Styne |
+| Orchestrator | Ray Ellis |
 | composer (incidental music) | Jule Styne |
 | conductor | James Leon |
 | orchestrator | Ray Ellis |
@@ -497,6 +811,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tony Richardson |
 | assistant to the director | Elizabeth Roberts |
 | director | Tony Richardson |
 
@@ -504,12 +819,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Make-up Supervisor | Mitchell Erickson |
 | production designer | Rouben Ter Arutunian |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Neil C Hartley |
+| Company Manager | Gino Giglio |
+| General Manager | Jack Schlissel |
+| General Press Representative | Lee Solters |
+| Press | Leo Stern |
+| Press Representative | Harvey B Sabinson |
+| Producer | David Merrick |
 | associate producer | Neil Hartley |
 | company manager | A Gino Giglio |
 | general manager | Jack Schlissel |
@@ -521,6 +844,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Antony Ponzini, James Stark |
+| Stage Manager | Bernard Gersten |
 | assistant stage manager | Jim Stark |
 | stage manager | Bernard Gersten |
 
@@ -528,6 +853,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Baritone Saxophone | Henry Topper |
+| Cello | Abe Borodkin |
+| Clarinet and Saxophone | Phil Olivella |
+| Drums | Joe Marshall Jr. |
+| Organ | Robert Wyatt |
+| Trombone | Marshal Hawk |
+| Trumpet | Dom Speara |
+| Violin | Irving Raymond, Joseph Cali |
 | cello | Abe Borodkin |
 | clarinet and saxophone | Phil Olivella |
 | drums | Joe Marshall Jr. |
@@ -539,6 +872,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | George Tabori |
+| Lighting Assistant | Martin Aronstein |
+| Music Contractor | Morris Stonzek |
+| Production Crew | Sylvia Schwartz |
+| Production Design | Rouben Ter Arutunian |
+| Staff Associate | Carol Capelletti, Warren Lyons |
+| Writer | Bertolt Brecht |
 | assistant to mr. schlissel | David Payne |
 | music contractor | Morris Stonzek |
 | playwright | Bertolt Brecht |
@@ -569,14 +909,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

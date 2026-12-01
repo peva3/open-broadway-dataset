@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-04-04"
   opening: "1980-04-24"
   closing: "1980-06-01"
 counts:
-  previews: null
+  previews: 23
   performances: 45
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1980-04-24"
       end: "1980-06-01"
@@ -44,6 +44,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Emily Michaelson"
+      performer: "Barbara Hall"
+      person_id: "8240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Miller"
+      person_id: "pbp-michaelmiller"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -56,6 +70,14 @@ people:
       role: "director"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "lighting designer"
       name: "John McLain"
@@ -68,15 +90,36 @@ people:
       role: "scenic designer"
       name: "Zack Brown"
       person_id: "112489"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kristina Watson"
+      person_id: "64178"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
     - role: "stage manager"
+      name: "Robert O'Rourke"
+      person_id: "94616"
+    - role: "Production Stage Manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+    - role: "Stage Manager"
       name: "Robert O'Rourke"
       person_id: "94616"
   orchestra: []
@@ -114,7 +157,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -134,19 +176,20 @@ sources:
 
 # Past Tense
 
-*Original play · opened 24 April 1980 at the Circle in the Square (Broadway), New York*
+*Original play · opened 24 April 1980 at the Circle in the Square Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1980-04-24 |
-| Previewed from | — |
+| Previewed from | 1980-04-04 |
+| Previews | 23 |
 | Closed | 1980-06-01 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -158,13 +201,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Emily Michaelson | Barbara Feldon |
+| Emily Michaelson | Barbara Hall |
 | Ralph Michaelson | Laurence Luckinbill |
+| Unnamed role | Michael Miller |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -174,6 +223,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Public Relations Director | Merle Debuskey |
+| Director | Theodore Mann |
 | circle in the square public relations director | Merle Debuskey |
 | director | Theodore Mann |
 
@@ -181,6 +232,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kristina Watson |
+| Lighting Design | John McLain |
+| Scenic Design | Zack Brown |
 | costume designer | Kristina Watson |
 | lighting designer | John McLain |
 | scenic designer | Zack Brown |
@@ -189,6 +243,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Lynn Kressel |
+| Circle in the Square Press Representative | Leo Stern |
+| Company Manager | William Conn |
+| Producer | Circle in the Square |
 | casting | Lynn Kressel |
 | circle in the square press representative | Leo Stern |
 | company manager | William Conn |
@@ -198,6 +256,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Nicholas Russiyan |
+| Stage Manager | Robert O'Rourke |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Robert O'Rourke |
 
@@ -209,6 +269,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jack Zeman |
 | playwright | Jack Zeman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -230,7 +291,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

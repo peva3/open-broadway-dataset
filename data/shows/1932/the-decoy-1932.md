@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Winthrow"
+      performer: "Robert E Griffith"
+      person_id: "94023"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,7 +150,17 @@ people:
       role: "director"
       name: "A O Huhn"
       person_id: "301"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "A O Huhn"
+      person_id: "301"
+  producers:
+    - role: "Producer"
+      name: "A O Huhn"
+      person_id: "301"
+    - role: "Producer"
+      name: "Frederick Clayton"
+      person_id: "36891"
   crew: []
   orchestra: []
   replacements: []
@@ -210,6 +227,7 @@ sources:
 | --- | --- |
 | Opened | 1932-04-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -239,6 +257,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Lawrence | Lorna Elliott |
 | Turkey Ryan | Jerry Lynch |
 | William | James R Garey |
+| Winthrow | Robert E Griffith |
 | Winthrow | Robert Griffith |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -246,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -255,6 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | A O Huhn |
 | director | A O Huhn |
 
 ## Design
@@ -263,7 +287,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | A O Huhn, Frederick Clayton |
 
 ## Stage Crew
 
@@ -277,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harrison King |
 | playwright | Harrison King |
 
 ## Box Office

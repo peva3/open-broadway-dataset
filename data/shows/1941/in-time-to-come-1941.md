@@ -185,6 +185,10 @@ people:
       role: "director (staging)"
       name: "Otto Preminger"
       person_id: "86374"
+    - department: "direction"
+      role: "Staging"
+      name: "Otto Preminger"
+      person_id: "86374"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
@@ -193,10 +197,21 @@ people:
       role: "costume designer"
       name: "John Koenig"
       person_id: "57901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Koenig"
+      person_id: "90520"
   producers:
     - role: "producer"
       name: "Otto L Preminger"
       person_id: "86361"
+    - role: "Producer"
+      name: "Otto Preminger"
+      person_id: "86374"
   crew: []
   orchestra: []
   replacements: []
@@ -262,6 +277,7 @@ sources:
 | --- | --- |
 | Opened | 1941-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-31 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -305,6 +321,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -313,12 +333,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Otto Preminger |
 | director (staging) | Otto Preminger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Koenig |
+| Scenic Design | Harry Horner |
 | costume designer | John Koenig |
 | scenic designer | Harry Horner |
 
@@ -326,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Otto Preminger |
 | producer | Otto L Preminger |
 
 ## Stage Crew
@@ -340,6 +364,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Howard Koch, John Huston |
 | playwright | Howard Koch |
 
 ## Box Office

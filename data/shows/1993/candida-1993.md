@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-03-05"
   opening: "1993-03-25"
   closing: "1993-05-02"
 counts:
-  previews: null
+  previews: 24
   performances: 45
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Eugene Marchbanks"
+      performer: "Simon Brooking"
+      person_id: "100274"
+      covers: null
+      start: null
+      end: null
+    - character: "Candida; Miss Proserpine Garnett"
+      performer: "Vivian Nesbitt"
+      person_id: "108193"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -95,6 +107,26 @@ people:
       role: "roundabout director of planning and development"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Director"
+      name: "Gloria Muzio"
+      person_id: "41116"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Planning and Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "David Jenkins"
@@ -111,15 +143,40 @@ people:
       role: "lighting designer"
       name: "Peter Kaczorowski"
       person_id: "89260"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
     - role: "assistant stage manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
+    - role: "Production Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Assistant Stage Manager"
       name: "Kathy J Faul"
       person_id: "62721"
   orchestra: []
@@ -212,11 +269,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -255,7 +309,8 @@ Shaw attempted but failed to have a London production of the play put on in the 
 | Field | Value |
 | --- | --- |
 | Opened | 1993-03-25 |
-| Previewed from | — |
+| Previewed from | 1993-03-05 |
+| Previews | 24 |
 | Closed | 1993-05-02 |
 | Performances | 45 |
 | Intermissions | 0 |
@@ -283,7 +338,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Candida; Miss Proserpine Garnett | Vivian Nesbitt | Understudy/Swing |
+| Eugene Marchbanks | Simon Brooking | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -293,6 +355,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gloria Muzio |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Planning and Development | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
 | director | Gloria Muzio |
 | roundabout director of marketing | David B Steffen |
 | roundabout director of planning and development | Julia C Levy |
@@ -301,6 +368,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | David Jenkins |
+| Sound Design | Douglas J Cuomo |
 | costume designer | Jess Goldstein |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | David Jenkins |
@@ -310,6 +381,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Casting | McCorkleCole Casting |
+| General Press Representative | Aperture Public Relations |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | McCorkleCole Casting |
 | general press representative | Boneau  Bryan Brown |
@@ -320,6 +396,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kathy J Faul |
+| Production Stage Manager | Jay Adler |
 | assistant stage manager | Kathy J Faul |
 | production stage manager | Jay Adler |
 
@@ -331,6 +409,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Tim Monich |
+| Roundabout Artistic Associate | Gloria Muzio |
+| Technical Supervisor | Sam Gossard |
+| Writer | George Bernard Shaw |
 | dialect coach | Tim Monich |
 | technical supervisor | Sam Gossard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -373,13 +455,9 @@ Marchbanks is in love with Candida and believes she deserves something more than
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

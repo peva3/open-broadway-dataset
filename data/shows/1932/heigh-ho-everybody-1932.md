@@ -180,7 +180,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hurley"
+      person_id: "7081"
   producers:
     - role: "producer (in association with)"
       name: "Arthur Hurley"
@@ -188,6 +192,12 @@ people:
     - role: "producer"
       name: "John Thomas Adams"
       person_id: "58675"
+    - role: "Associated Producer"
+      name: "Arthur Hurley"
+      person_id: "7081"
+    - role: "Producer"
+      name: "John T Adams"
+      person_id: "58633"
   crew: []
   orchestra: []
   replacements: []
@@ -254,6 +264,7 @@ sources:
 | --- | --- |
 | Opened | 1932-05-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -297,13 +308,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Arthur Hurley |
 
 ## Design
 
@@ -313,6 +330,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Arthur Hurley |
+| Producer | John T Adams |
 | producer | John Thomas Adams |
 | producer (in association with) | Arthur Hurley |
 
@@ -328,6 +347,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Herbert Polesie, John McGowan |
 | playwright | Herbert Polesie |
 
 ## Box Office

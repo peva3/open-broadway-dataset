@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1959-10-20"
       end: "1960-01-02"
@@ -107,12 +107,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jack Williams; Steve Crawford; Tony Francis"
+      performer: "Thomas Carlin"
+      person_id: "104386"
+      covers: null
+      start: null
+      end: null
+    - character: "Iris Floria"
+      performer: "Olga Fabian"
+      person_id: "85741"
+      covers: null
+      start: null
+      end: null
+    - character: "Joanne de Lynn; Ruth Arnold"
+      performer: "Eileen Letchworth"
+      person_id: "28771"
+      covers: null
+      start: null
+      end: null
+    - character: "Howard Shore"
+      performer: "George Petrarca"
+      person_id: "39241"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Warren Enters"
+      person_id: "109497"
+    - department: "direction"
+      role: "Director"
       name: "Warren Enters"
       person_id: "109497"
     - department: "design"
@@ -123,8 +151,23 @@ people:
       role: "costume designer"
       name: "Kenn Barr"
       person_id: "63272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kenn Barr"
+      person_id: "63272"
   producers:
     - role: "producer"
+      name: "Manning Gurian"
+      person_id: "71876"
+    - role: "Producer"
       name: "Manning Gurian"
       person_id: "71876"
   crew:
@@ -134,6 +177,12 @@ people:
     - role: "production stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "Production Stage Manager"
+      name: "Perry Bruskin"
+      person_id: "88929"
+    - role: "Stage Manager"
+      name: "George Petrarca"
+      person_id: "39241"
   orchestra: []
   replacements: []
 box_office:
@@ -165,12 +214,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -189,7 +236,7 @@ sources:
 
 # The Warm Peninsula
 
-*Original play · opened 20 October 1959 at the Hayes Theatre, New York*
+*Original play · opened 20 October 1959 at the Helen Hayes Theatre, New York*
 
 ## Run
 
@@ -197,11 +244,12 @@ sources:
 | --- | --- |
 | Opened | 1959-10-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-01-02 |
 | Performances | 86 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -228,7 +276,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Howard Shore | George Petrarca | Understudy/Swing |
+| Iris Floria | Olga Fabian | Understudy/Swing |
+| Jack Williams; Steve Crawford; Tony Francis | Thomas Carlin | Understudy/Swing |
+| Joanne de Lynn; Ruth Arnold | Eileen Letchworth | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -238,12 +295,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Warren Enters |
 | director | Warren Enters |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kenn Barr |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | costume designer | Kenn Barr |
 | scenic designer | Frederick Fox |
 
@@ -251,6 +312,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Company Manager | Richard Skinner |
+| Press Representative | Lewis Harmon, Mary Ward, Sol Jacobson |
+| Producer | Manning Gurian |
 | advertising | Fred Golden |
 | company manager | Richard Skinner |
 | press representative | Mary Ward |
@@ -260,6 +325,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Perry Bruskin |
+| Stage Manager | George Petrarca |
 | production stage manager | Perry Bruskin |
 | stage manager | George Petrarca |
 
@@ -271,6 +338,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joe Masteroff |
 | playwright | Joe Masteroff |
 | production assistant | Gertrude Appelbaum |
 
@@ -293,7 +361,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -301,7 +368,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

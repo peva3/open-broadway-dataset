@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-28"
-  closing: null
+  closing: "1927-12-01"
 counts:
   previews: null
   performances: 32
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1927-11-28"
-      end: null
+      end: "1927-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rosie Redmond"
+      performer: "Kathleen Drago"
+      person_id: "62469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Tinley; The Figure in The Window"
+      performer: "Joseph French"
+      person_id: "59601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Brennan; Capt. Brennan"
+      performer: "Harry Hutchinson"
+      person_id: "44073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Clitheroe"
+      performer: "Michael Scott"
+      person_id: "79152"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +164,15 @@ people:
       role: "director"
       name: "Arthur Sinclair"
       person_id: "7307"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Sinclair"
+      person_id: "7307"
   producers:
     - role: "producer"
+      name: "George C Tyler"
+      person_id: "38477"
+    - role: "Producer"
       name: "George C Tyler"
       person_id: "38477"
   crew: []
@@ -175,7 +210,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -201,7 +235,7 @@ sources:
 
 # The Plough and the Stars
 
-*Original play · opened 28 November 1927 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 28 November 1927 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -214,12 +248,13 @@ It is the third play of O'Casey's well-known "Dublin Trilogy" – the other two 
 | --- | --- |
 | Opened | 1927-11-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-12-01 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -232,8 +267,10 @@ No pre-Broadway engagement recorded.
 | Bartender | E J Kennedy |
 | Bessie Burgess | Sara Allgood |
 | Capt. Brennan | Harry Hutchinson |
+| Capt. Brennan; Capt. Brennan | Harry Hutchinson |
 | Corporal Stoddart | Edwin Ellis |
 | Fluther Good | Arthur Sinclair |
+| Jack Clitheroe | Michael Scott |
 | Jack Clitheroe | "ii" Michael Scott |
 | Lieut. Langon | Tony Quinn |
 | Mollser | Margaret O'Farrell |
@@ -241,7 +278,9 @@ No pre-Broadway engagement recorded.
 | Nora Clitheroe | Shelah Richards |
 | Peter Flynn | J A O'Rourke |
 | Rosie Redmond | Cathleen Drago |
+| Rosie Redmond | Kathleen Drago |
 | Sergeant Tinley | Joseph French |
+| Sergeant Tinley; The Figure in The Window | Joseph French |
 | The Young Covey | Sydney Morgan |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -249,6 +288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -258,6 +301,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Sinclair |
 | director | Arthur Sinclair |
 
 ## Design
@@ -268,6 +312,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George C Tyler |
 | producer | George C Tyler |
 
 ## Stage Crew
@@ -282,6 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sean O'Casey |
 | playwright | Sean O'Casey |
 
 ## Box Office
@@ -302,7 +348,6 @@ The first two acts take place in November 1915, looking forward to the liberatio
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

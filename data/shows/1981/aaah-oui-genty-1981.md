@@ -13,7 +13,7 @@ dates:
   opening: "1981-04-09"
   closing: "1981-05-03"
 counts:
-  previews: null
+  previews: 3
   performances: 29
   intermissions: 1
 runtime_minutes: null
@@ -73,8 +73,14 @@ people:
     - role: "producer"
       name: "Arthur Shafman"
       person_id: "7294"
+    - role: "Producer"
+      name: "Arthur Shafman"
+      person_id: "7294"
   crew:
     - role: "production stage manager"
+      name: "Remy Julien"
+      person_id: "92112"
+    - role: "Production Stage Manager"
       name: "Remy Julien"
       person_id: "92112"
   orchestra: []
@@ -140,6 +146,7 @@ sources:
 | --- | --- |
 | Opened | 1981-04-09 |
 | Previewed from | — |
+| Previews | 3 |
 | Closed | 1981-05-03 |
 | Performances | 29 |
 | Intermissions | 1 |
@@ -167,6 +174,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -183,6 +194,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Jeffrey Richards Associates, Robert Ganshaw |
+| Producer | Arthur Shafman |
 | press representative | Robert Ganshaw |
 | producer | Arthur Shafman |
 
@@ -190,6 +203,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Remy Julien |
 | production stage manager | Remy Julien |
 
 ## Orchestra
@@ -200,6 +214,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Christopher Dunlop |
 | conceiver | Philippe Genty |
 | production supervisor | Christopher Dunlop |
 

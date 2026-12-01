@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-01-23"
-  closing: null
+  closing: "1928-02-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Eltinge 42nd Street Theatre"
       city: "New York"
       start: "1928-01-23"
-      end: null
+      end: "1928-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -129,7 +129,14 @@ people:
       role: "director (staging)"
       name: "William B Friedlander"
       person_id: "110202"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "William B Friedlander"
+      person_id: "110202"
+  producers:
+    - role: "Producer"
+      name: "William B Friedlander"
+      person_id: "110202"
   crew: []
   orchestra: []
   replacements: []
@@ -166,7 +173,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -196,12 +202,13 @@ sources:
 | --- | --- |
 | Opened | 1928-01-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-02-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Eltinge 42nd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -231,6 +238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William B Friedlander |
 | director (staging) | William B Friedlander |
 
 ## Design
@@ -247,7 +259,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | William B Friedlander |
 
 ## Stage Crew
 
@@ -261,6 +275,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Daisy Wolf |
 | playwright | Daisy Wolf |
 
 ## Box Office
@@ -281,7 +296,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -98,12 +98,23 @@ people:
       role: "composer"
       name: "Clement Giglio"
       person_id: "18963"
+    - department: "music"
+      role: "Musical Director"
+      name: "Chavalier Lovreiglio"
+      person_id: "17450"
     - department: "direction"
       role: "director (staging)"
       name: "Clement Giglio"
       person_id: "18963"
+    - department: "direction"
+      role: "Staging"
+      name: "Clement Giglio"
+      person_id: "18963"
   producers:
     - role: "producer"
+      name: "Arthur F Warde"
+      person_id: "6987"
+    - role: "Producer"
       name: "Arthur F Warde"
       person_id: "6987"
   crew: []
@@ -171,6 +182,7 @@ sources:
 | --- | --- |
 | Opened | 1927-05-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-05-21 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -201,10 +213,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Chavalier Lovreiglio |
 | composer | Clement Giglio |
 | musical director | Chavalier Lovreiglio |
 
@@ -212,6 +229,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clement Giglio |
 | director (staging) | Clement Giglio |
 
 ## Design
@@ -222,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur F Warde |
 | producer | Arthur F Warde |
 
 ## Stage Crew
@@ -234,7 +253,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Libretto | Clement Giglio |
+| Music | Clement Giglio |
+| Source Material (from the novel) | F. Marion Crawford |
 
 ## Box Office
 

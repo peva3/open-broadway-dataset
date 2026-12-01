@@ -13,13 +13,13 @@ dates:
   opening: "2015-10-22"
   closing: "2016-01-03"
 counts:
-  previews: null
-  performances: 0
+  previews: 32
+  performances: 85
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2015-10-22"
       end: "2016-01-03"
@@ -72,7 +72,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hennesey; The Captain"
+      performer: "John Bolton"
+      person_id: "56925"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mona Kent; Joan; Ruby"
+      performer: "Kristie Kerwin"
+      person_id: "pbp-kristiekerwin"
+      covers: null
+      start: null
+      end: null
+    - character: "Hennesey; The Captain; Lucky"
+      performer: "Ian Knauer"
+      person_id: "47930"
+      covers: null
+      start: null
+      end: null
+    - character: "Hennesey; The Captain; Dick; Lucky"
+      performer: "Kevin Worley"
+      person_id: "63730"
+      covers: null
+      start: null
+      end: null
+    - character: "Joan; Ruby"
+      performer: "Tessa Grady"
+      person_id: "pbp-tessagrady"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -96,10 +127,58 @@ people:
       role: "lyricist"
       name: "Robin Miller"
       person_id: "95161"
+    - department: "music"
+      role: "Music Director"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Gursky"
+      person_id: "21803"
+    - department: "music"
+      role: "Music Director"
+      name: "David Gursky"
+      person_id: "21803"
+    - department: "music"
+      role: "Conductor"
+      name: "David Gursky"
+      person_id: "21803"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Greg Jarrett"
+      person_id: "pbp-gregjarrett"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "director, choreographer"
       name: "Randy Skinner"
       person_id: "91391"
+    - department: "direction"
+      role: "Director"
+      name: "Randy Skinner"
+      person_id: "91391"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Randy Skinner"
+      person_id: "91391"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Emily Morgan"
+      person_id: "pbp-emilymorgan"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Emily Morgan"
+      person_id: "pbp-emilymorgan"
     - department: "design"
       role: "scenic design"
       name: "Anna Louizos"
@@ -116,12 +195,145 @@ people:
       role: "sound design"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Adam Karavatakis"
+      person_id: "pbp-adamkaravatakis"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Claire Aquila"
+      person_id: "pbp-claireaquila"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Joseph S. Blaha"
+      person_id: "pbp-josephsblaha"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
   producers:
     - role: "producer"
       name: "Bert Roberts"
       person_id: "9907"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Infinity Theatre Company"
+      person_id: "pbp-infinitytheatrecompany"
+    - role: "Producer"
+      name: "Martin Platt &amp; David Elliott"
+      person_id: "pbp-martinplattampdavidelliott"
+    - role: "Producer"
+      name: "Patricia M. Roberts &amp; Bert C. Roberts"
+      person_id: "pbp-patriciamrobertsampbertcroberts"
+    - role: "Producer"
+      name: "Carl Berg"
+      person_id: "pbp-carlberg"
+    - role: "Producer"
+      name: "Louise H. Beard"
+      person_id: "pbp-louisehbeard"
+    - role: "Producer"
+      name: "Julie Boardman/Sarabeth Grossman/Minerva Productions LLC"
+      person_id: "pbp-julieboardmansarabethgrossmanminervaproductionsllc"
+    - role: "Producer"
+      name: "Douglas &amp; Steven Maine/Chris &amp; Dawn Ellis"
+      person_id: "pbp-douglasampstevenmainechrisampdawnellis"
+  crew:
+    - role: "Assistant Stage Manager"
+      name: "Kevin Worley"
+      person_id: "63730"
+    - role: "Production Manager"
+      name: "Jeff Wild"
+      person_id: "54243"
+    - role: "Production Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Stage Manager"
+      name: "Jennifer N Rogers"
+      person_id: "54574"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "David Gursky"
+      person_id: "21803"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "James Ercole"
+      person_id: "pbp-jamesercole"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ronald Jannelli"
+      person_id: "95771"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Mike Ponella"
+      person_id: "79630"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jason Jackson"
+      person_id: "53139"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Rich Rosenzweig"
+      person_id: "92445"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Rick Bassett"
+      person_id: "93309"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Reed Robins"
+      person_id: "pbp-reedrobins"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Greg Jarrett"
+      person_id: "pbp-gregjarrett"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -241,12 +453,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -272,7 +480,7 @@ sources:
 
 # Dames at Sea
 
-*Original musical · opened 22 October 2015 at the Hayes Theatre, New York*
+*Original musical · opened 22 October 2015 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -285,11 +493,12 @@ The musical is a parody of large, flashy 1930s Busby Berkeley-style movie musica
 | --- | --- |
 | Opened | 2015-10-22 |
 | Previewed from | 2015-09-24 |
+| Previews | 32 |
 | Closed | 2016-01-03 |
-| Performances | unknown |
+| Performances | 85 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -301,6 +510,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Dick | Cary Tedder |
+| Hennesey; The Captain | John Bolton |
 | Joan | Mara Davi |
 | Lucky | Danny Gardner |
 | Mona Kent | Lesli Margherita |
@@ -311,12 +521,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hennesey; The Captain; Dick; Lucky | Kevin Worley | Understudy/Swing |
+| Hennesey; The Captain; Lucky | Ian Knauer | Understudy/Swing |
+| Joan; Ruby | Tessa Grady | Understudy/Swing |
+| Mona Kent; Joan; Ruby | Kristie Kerwin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | David Gursky, Greg Jarrett |
+| Conductor | David Gursky, Robert Berman |
+| Music Director | David Gursky, Robert Berman |
+| Orchestrations | Jonathan Tunick |
+| Vocal Arrangements | Robert Berman |
 | composer | Jim Wise |
 | lyricist | Robin Miller |
 | lyricist (additional) | George Haimsohn |
@@ -327,12 +551,29 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Emily Morgan |
+| Assistant Director | Emily Morgan |
+| Choreographer | Randy Skinner |
+| Director | Randy Skinner |
 | director, choreographer | Randy Skinner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Joseph S. Blaha |
+| Assistant Hair Designer | Tommy Kurzman |
+| Assistant Scenic Designer | Todd Potter |
+| Associate Costume Designer | Claire Aquila |
+| Associate Lighting Designer | Michael Jones |
+| Associate Scenic Designer | Adam Karavatakis |
+| Associate Sound Design | Walter Trarbach |
+| Associate Sound Designer | Will Pickens |
+| Costume Design | David C Woolard |
+| Hair & Wig Design | Tom Watson |
+| Lighting Design | Jason Kantrowitz, Ken Billington |
+| Scenic Design | Anna Louizos |
+| Sound Design | Scott Lehrer |
 | costume design | David C Wollard |
 | lighting design | Ken Billington |
 | scenic design | Anna Louizos |
@@ -342,22 +583,53 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Laurel Hill |
+| Casting | Jason Styres, Jay Binder |
+| Company Manager | Holli Campbell |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Kelly Stotmeister, Matt Polk, Wayne Wolfe |
+| Producer | Carl Berg, Douglas &amp; Steven Maine/Chris &amp; Dawn Ellis, Infinity Theatre Company, Julie Boardman/Sarabeth Grossman/Minerva Productions LLC, Louise H. Beard, Martin Platt &amp; David Elliott, Patricia M. Roberts &amp; Bert C. Roberts |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
 | producer | Bert Roberts |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Kevin Worley |
+| Production Manager | Jeff Wild |
+| Production Stage Manager | Ira Mont |
+| Stage Manager | Jennifer N Rogers |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | John Beal |
+| Drums/Percussion | Rich Rosenzweig |
+| Keyboard | David Gursky, Greg Jarrett |
+| Keyboard Programmer | Reed Robins, Rick Bassett |
+| Trombone | Jason Jackson |
+| Trumpet | Mike Ponella, Robert Millikan |
+| Woodwinds | James Ercole, Ronald Jannelli |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | George Haimsohn, Robin Miller |
+| Dance Arrangements | Robert Berman |
+| Dance Captain | Kevin Worley |
+| General Management | RichardsCliman Inc |
+| Lyrics | George Haimsohn, Robin Miller |
+| Music | Jim Wise |
+| Music Coordinator | Seymour Red Press |
+| Music Copying | Emily Grishman Music Preparation, Katharine Edmonds |
+| Music Supervision | Robert Berman |
+| Production Photographer | Jeremy Daniel |
 | music supervision, vocal and dance arrangements | Rob Berman |
 
 ## Box Office
@@ -397,13 +669,8 @@ In the early 1930s, a Broadway musical is in rehearsal. Mona Kent is its tempera
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

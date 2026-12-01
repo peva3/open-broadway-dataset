@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-05-21"
   opening: "1971-06-01"
   closing: "1971-06-27"
 counts:
-  previews: null
+  previews: 15
   performances: 32
   intermissions: 1
 runtime_minutes: null
@@ -87,7 +87,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Lucy; Patty"
+      performer: "Merry Flerhsem"
+      person_id: "78304"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Brown; Linus; Schroeder; Snoopy"
+      performer: "Jason Holt"
+      person_id: "53132"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -107,6 +119,14 @@ people:
       role: "composer (additional music)"
       name: "Joe Raposo"
       person_id: "56476"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jack Holmes"
+      person_id: "50338"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Joe Raposo"
+      person_id: "56476"
     - department: "direction"
       role: "director"
       name: "Joseph Hardy"
@@ -115,8 +135,28 @@ people:
       role: "choreographer"
       name: "Patricia Birch"
       person_id: "86926"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Hardy"
+      person_id: "59653"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
     - department: "design"
       role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alan Kimmel"
+      person_id: "1858"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alan Kimmel"
+      person_id: "1858"
+    - department: "design"
+      role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
   producers:
@@ -126,8 +166,20 @@ people:
     - role: "associate producer"
       name: "Warren Lockhart"
       person_id: "109524"
+    - role: "Producer"
+      name: "Arthur Whitelaw"
+      person_id: "7390"
+    - role: "Producer"
+      name: "Gene Persson"
+      person_id: "38016"
+    - role: "Associate Producer"
+      name: "Warren Lockhart"
+      person_id: "109524"
   crew:
     - role: "stage manager"
+      name: "Barbara Tuttle"
+      person_id: "8406"
+    - role: "Stage Manager"
       name: "Barbara Tuttle"
       person_id: "8406"
   orchestra: []
@@ -161,11 +213,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -199,7 +248,8 @@ You're a Good Man, Charlie Brown is a 1967 musical with music and lyrics by Clar
 | Field | Value |
 | --- | --- |
 | Opened | 1971-06-01 |
-| Previewed from | — |
+| Previewed from | 1971-05-21 |
+| Previews | 15 |
 | Closed | 1971-06-27 |
 | Performances | 32 |
 | Intermissions | 1 |
@@ -228,12 +278,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie Brown; Linus; Schroeder; Snoopy | Jason Holt | Understudy/Swing |
+| Lucy; Patty | Merry Flerhsem | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jack Holmes |
+| Musical Supervisor | Joe Raposo |
 | composer (additional music - 1999 broadway revival) | Andrew Lippa |
 | composer (additional music) | Joe Raposo |
 | composer (additional) | Joe Raposo |
@@ -243,6 +302,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Patricia Birch |
+| Director | Joseph Hardy |
 | choreographer | Patricia Birch |
 | director | Joseph Hardy |
 
@@ -250,12 +311,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alan Kimmel |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Alan Kimmel |
 | lighting designer | Jules Fisher |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Warren Lockhart |
+| Press Representative | Max Eisen, Warren Pincus |
+| Producer | Arthur Whitelaw, Gene Persson |
 | associate producer | Warren Lockhart |
 | press representative | Warren Pincus |
 | producer | Arthur Whitelaw |
@@ -264,6 +331,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Barbara Tuttle |
 | stage manager | Barbara Tuttle |
 
 ## Orchestra
@@ -274,6 +342,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Joe Raposo |
+| Based on the comic strip "Peanuts" | Charles M Schulz |
+| Book | John Gordon |
+| Lyrics | Clark Gesner |
+| Music | Clark Gesner |
+| Music Arrangements | Joe Raposo |
 | bookwriter (1999 broadway revival) | Clark Gesner |
 | settings/costumes | Alan Kimmel |
 | source material (based on characters) | Charles M Schulz |
@@ -306,15 +380,13 @@ The friends for Schroeder's Glee Club and sing "Home on the Range". Unfortunatel
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

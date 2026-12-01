@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "John Latouche"
+      person_id: "57953"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -91,8 +98,16 @@ people:
       role: "director"
       name: "Therese Giehse"
       person_id: "104276"
+    - department: "direction"
+      role: "Director"
+      name: "Therese Giehse"
+      person_id: "104276"
     - department: "design"
       role: "scenic designer"
+      name: "Anton Refregier"
+      person_id: "6329"
+    - department: "design"
+      role: "Scenic Design"
       name: "Anton Refregier"
       person_id: "6329"
   producers:
@@ -102,6 +117,12 @@ people:
     - role: "producer"
       name: "FC Coppicus"
       person_id: "33319"
+    - role: "Producer"
+      name: "FC Coppicus"
+      person_id: "33319"
+    - role: "Associated Producer"
+      name: "The Columbia Concerts Corporation"
+      person_id: "pbp-thecolumbiaconcertscorporation"
   crew: []
   orchestra: []
   replacements: []
@@ -168,6 +189,7 @@ sources:
 | --- | --- |
 | Opened | 1937-01-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -189,6 +211,7 @@ No pre-Broadway engagement recorded.
 | Performer | Erica Mann |
 | Performer | John Beck |
 | Performer | John La Touche |
+| Performer | John Latouche |
 | Performer | Lotte Goslar |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -196,6 +219,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -207,18 +234,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Therese Giehse |
 | director | Therese Giehse |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Anton Refregier |
 | scenic designer | Anton Refregier |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | The Columbia Concerts Corporation |
+| Producer | FC Coppicus |
 | producer | FC Coppicus |
 | producer (in association with) | Inc. Columbia Artist Theatricals |
 
@@ -234,6 +265,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Erica Mann, Erich Muhsam, Ernst Toller, Klaus Mann, W H Auden |
+| Book Adaptation | Edwin Denby, John Latouche |
+| Music | Aaron Copland, Herbert Murril, Magnus Henning, Peter Kreuder, Werner Kruse |
 | bookwriter | Ernst Toller |
 
 ## Box Office

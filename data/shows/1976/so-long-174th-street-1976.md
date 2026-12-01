@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-04-21"
   opening: "1976-04-27"
   closing: "1976-05-09"
 counts:
-  previews: null
+  previews: 6
   performances: 16
   intermissions: 1
 runtime_minutes: null
@@ -205,7 +205,122 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Wanda"
+      performer: "Loni Ackerman"
+      person_id: "68476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Darwin; Ensemble"
+      performer: "Michael Blue Aiken"
+      person_id: "78475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Hamburger; Pope"
+      performer: "Robert Barry"
+      person_id: "93745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Baxter; Ensemble"
+      performer: "Chuck Beard"
+      person_id: "18201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Stage Manager"
+      performer: "Joe Howard"
+      person_id: "56347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Judge; Marlowe"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor Roosevelt; Ensemble"
+      performer: "Nancy Killmer"
+      person_id: "83515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela"
+      performer: "Barbara Lang"
+      person_id: "8283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King; Peabody"
+      performer: "Richard Marr"
+      person_id: "92958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David"
+      performer: "Robert Morse"
+      person_id: "94569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marvin"
+      performer: "Larry Moss"
+      person_id: "64760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Girl"
+      performer: "Freda Soiffer"
+      person_id: "36738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrymore; Pike; Waiter; Ziegfeld"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "David"
+      performer: "James Brennan"
+      person_id: "51252"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Claudia Asbury"
+      person_id: "18824"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jack Magradey"
+      person_id: "50451"
+      covers: null
+      start: null
+      end: null
+    - character: "Wanda"
+      performer: "Rita Rudner"
+      person_id: "93539"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -221,14 +336,42 @@ people:
       role: "dance music arranger"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Luther Henderson"
+      person_id: "70250"
     - department: "direction"
       role: "director"
       name: "Burt Shevelove"
       person_id: "13562"
+    - department: "direction"
+      role: "Director"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Alan Johnson"
+      person_id: "1852"
     - department: "design"
       role: "costume designer"
       name: "Stanley Simmons"
       person_id: "100957"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Riley"
+      person_id: "52090"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer"
       name: "Frederick Brisson"
@@ -236,6 +379,9 @@ people:
     - role: "producer (in association with)"
       name: "The Harkness Organization"
       person_id: "103791"
+    - role: "Producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
   crew:
     - role: "stage manager"
       name: "Bryan Young"
@@ -243,6 +389,12 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Bryan Young"
+      person_id: "13320"
   orchestra: []
   replacements: []
 box_office:
@@ -274,11 +426,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -314,7 +463,8 @@ Based on Stein's play Enter Laughing, which had been adapted from the Carl Reine
 | Field | Value |
 | --- | --- |
 | Opened | 1976-04-27 |
-| Previewed from | — |
+| Previewed from | 1976-04-21 |
+| Previews | 6 |
 | Closed | 1976-05-09 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -330,8 +480,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Angela | Barbara Lang |
 | Barrymore | Gene Varrone |
+| Barrymore; Pike; Waiter; Ziegfeld | Gene Varrone |
+| Butler; Judge; Marlowe | George S Irving |
+| Chorus; Stage Manager | Joe Howard |
+| David | Robert Morse |
+| Don Baxter; Ensemble | Chuck Beard |
+| Don Darwin; Ensemble | Michael Blue Aiken |
 | Eleanor Roosevelt | Nancy Killmer |
+| Eleanor Roosevelt; Ensemble | Nancy Killmer |
 | Ensemble | William Swiggard |
 | Ensemble | Chuck Beard |
 | Ensemble | Denis Mauthe |
@@ -339,7 +497,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Meribeth Kisner |
 | Ensemble | Michael Blue Aiken |
 | Ensemble | Rita Rudner |
+| Ensemble; Girl | Freda Soiffer |
 | Girl | Freda Soiffer |
+| Harry Hamburger; Pope | Robert Barry |
+| King; Peabody | Richard Marr |
+| Marvin | Larry Moss |
 | Marvin | Lawrence John Moss |
 | Miss B | Sydney Blake |
 | Mr. Foreman | Mitchell Jason |
@@ -355,17 +517,29 @@ No pre-Broadway engagement recorded.
 | Pope | Robert Barry |
 | Roosevelt | David Berk |
 | Stage Manager | Joe Howard |
+| Wanda | Loni Ackerman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| David | James Brennan | Understudy/Swing |
+| Swing | Claudia Asbury | Understudy/Swing |
+| Swing | Jack Magradey | Understudy/Swing |
+| Wanda | Rita Rudner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Luther Henderson |
+| Musical Director | John Lesko |
 | composer | Stan Daniels |
 | dance music arranger | Wally Harper |
 | musical director | John Lesko |
@@ -374,18 +548,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Alan Johnson |
+| Director | Burt Shevelove |
 | director | Burt Shevelove |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stanley Simmons |
+| Lighting Design | Richard Nelson |
+| Scenic Design | James Riley |
 | costume designer | Stanley Simmons |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Frederick Brisson |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Frederick Brisson |
 | producer (in association with) | The Harkness Organization |
@@ -394,6 +574,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Bryan Young |
 | production stage manager | Mortimer Halpern |
 | stage manager | Bryan Young |
 
@@ -405,7 +587,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Enter Laughing" | Joseph Stein |
+| Book | Joseph Stein |
+| Dance Arrangements | Wally Harper |
+| Lyrics | Stan Daniels |
+| Music | Stan Daniels |
+| Produced in Association with | Harkness Organization |
+| Production Supervisor | Stone Widney |
 | bookwriter | Joseph Stein |
+| from the book | Carl Reiner |
 | production supervisor | Stone Widney |
 | settings | James Riley |
 | source material (based on book) | Carl Reiner |
@@ -428,8 +618,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -437,7 +625,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

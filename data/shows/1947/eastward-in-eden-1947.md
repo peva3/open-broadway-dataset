@@ -140,12 +140,27 @@ people:
       role: "director"
       name: "Ellen Van Volkenburg"
       person_id: "30021"
+    - department: "direction"
+      role: "Director"
+      name: "Ellen Van Volkenburg"
+      person_id: "30021"
     - department: "design"
       role: "costume designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Nancy Stern"
+      person_id: "83596"
+    - role: "Producer"
       name: "Nancy Stern"
       person_id: "83596"
   crew: []
@@ -213,6 +228,7 @@ sources:
 | --- | --- |
 | Opened | 1947-11-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-11-29 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -249,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -259,18 +279,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ellen Van Volkenburg |
 | director | Ellen Van Volkenburg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Nancy Stern |
 | producer | Nancy Stern |
 
 ## Stage Crew
@@ -285,6 +309,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | André Singer |
+| Writer | Dorothy Gardner |
 | playwright | Dorothy Gardner |
 
 ## Box Office

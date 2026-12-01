@@ -198,12 +198,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gipsy Danvers; Ensemble"
+      performer: "Winifred Cushing"
+      person_id: "111945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Embury; Dr. Oglivie"
+      performer: "Frederic Warriner"
+      person_id: "36842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Constable; Ensemble"
+      performer: "Pat Malone"
+      person_id: "86821"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Peter Cotes"
+      person_id: "89081"
+    - department: "direction"
+      role: "Director"
       name: "Peter Cotes"
       person_id: "89081"
     - department: "design"
@@ -214,12 +239,30 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ariel Ballif"
+      person_id: "6531"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Nancy Davids"
       person_id: "83453"
+    - role: "Producer"
+      name: "Nancy Davids"
+      person_id: "83453"
   crew:
     - role: "stage manager"
+      name: "Len Bedsow"
+      person_id: "65918"
+    - role: "Stage Manager"
       name: "Len Bedsow"
       person_id: "65918"
   orchestra: []
@@ -285,6 +328,7 @@ sources:
 | --- | --- |
 | Opened | 1953-09-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-09-17 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -303,7 +347,9 @@ No pre-Broadway engagement recorded.
 | A Wardress | Shirley Gale |
 | Anne Ackroyd | Martha Farrar |
 | Another Constable | Pat Malone |
+| Another Constable; Ensemble | Pat Malone |
 | Bertha Starling | Margaretta Warwick |
+| Captain Embury; Dr. Oglivie | Frederic Warriner |
 | Dr. Ackroyd | Basil Howes |
 | Dr.Oglivie | Frederic Warriner |
 | Elsa | Joy Saunders |
@@ -314,6 +360,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Richard Lederer |
 | Ensemble | Richard Towers |
 | George Almond | William Griffis |
+| Gipsy Danvers; Ensemble | Winifred Cushing |
 | Herbert Starling | Claude Horton |
 | Julia Almond | Joan Miller |
 | Leo Carr | Roger Moore |
@@ -331,6 +378,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -339,12 +390,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Cotes |
 | director (staging) | Peter Cotes |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Feder |
+| Scenic Design | Ariel Ballif |
 | costume designer | Ruth Morley |
 | scenic designer | Ariel Ballif |
 
@@ -352,12 +407,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Nancy Davids |
 | producer | Nancy Davids |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Len Bedsow |
 | stage manager | Len Bedsow |
 
 ## Orchestra
@@ -368,6 +425,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel | F Tennyson Jesse |
+| Writer | F Tennyson Jesse, H M Harwood |
 | playwright | F Tennyson Jesse |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-02-07"
-  closing: null
+  closing: "1934-02-24"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1934-02-07"
-      end: null
+      end: "1934-02-24"
       note: null
   pre_broadway:
     flagged: false
@@ -136,10 +136,17 @@ people:
       role: "director"
       name: "Edward F Gardner"
       person_id: "27859"
+    - department: "direction"
+      role: "Director"
+      name: "Edward F Gardner"
+      person_id: "27859"
   producers:
     - role: "producer"
       name: "A L Jones"
       person_id: "254"
+    - role: "Producer"
+      name: "Al Jones"
+      person_id: "1610"
   crew: []
   orchestra: []
   replacements: []
@@ -176,7 +183,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +212,13 @@ sources:
 | --- | --- |
 | Opened | 1934-02-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-02-24 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -242,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward F Gardner |
 | director | Edward F Gardner |
 
 ## Design
@@ -260,6 +272,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Al Jones |
 | producer | A L Jones |
 
 ## Stage Crew
@@ -274,6 +287,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the Book by | Dorothy Parker |
+| Writer | Edward F Gardner |
 | playwright | Edward F Gardner |
 
 ## Box Office
@@ -294,7 +309,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

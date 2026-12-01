@@ -13,13 +13,13 @@ dates:
   opening: "2013-01-29"
   closing: "2013-03-02"
 counts:
-  previews: null
-  performances: 0
+  previews: 2
+  performances: 25
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "2013-01-29"
       end: "2013-03-02"
@@ -45,10 +45,38 @@ people:
       role: "musical director"
       name: "Ron Walters Jr."
       person_id: "95706"
+    - department: "music"
+      role: "Music Director"
+      name: "Ron Walters Jr."
+      person_id: "95706"
+    - department: "direction"
+      role: "Staging"
+      name: "Kye Brackett"
+      person_id: "64250"
     - department: "design"
       role: "sound design"
       name: "Ken Newman"
       person_id: "63205"
+    - department: "design"
+      role: "Production Designer"
+      name: "Seth Jackson"
+      person_id: "99338"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ken Newman"
+      person_id: "63205"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ted Kujawski"
+      person_id: "pbp-tedkujawski"
+    - department: "design"
+      role: "Associate Production Designer"
+      name: "Nathan W Scheuer"
+      person_id: "83954"
+    - department: "design"
+      role: "Associate Production Designer"
+      name: "Brent Sandrock"
+      person_id: "pbp-brentsandrock"
   producers:
     - role: "executive producer"
       name: "Garry C Kief"
@@ -65,8 +93,50 @@ people:
     - role: "producer"
       name: "Stiletto Entertainment"
       person_id: "101773"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Stiletto Entertainment"
+      person_id: "101773"
+    - role: "Executive Producer"
+      name: "Red Awning"
+      person_id: "91923"
+    - role: "Executive Producer"
+      name: "Garry C Kief"
+      person_id: "37648"
+  crew:
+    - role: "Production Manager"
+      name: "Sacha Bambadji"
+      person_id: "pbp-sachabambadji"
+    - role: "Stage Manager"
+      name: "Amber Jones"
+      person_id: "pbp-amberjones"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Stan Sargeant"
+      person_id: "pbp-stansargeant"
+      chair: null
+    - instrument: "Drums"
+      performer: "Russ McKinnon"
+      person_id: "pbp-russmckinnon"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Michael Lent"
+      person_id: "pbp-michaellent"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Joey Melotti"
+      person_id: "pbp-joeymelotti"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Ron Pedley"
+      person_id: "95671"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Rozenblatt"
+      person_id: "22223"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -131,8 +201,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -152,7 +220,7 @@ sources:
 
 # Manilow on Broadway
 
-*Other concert · opened 29 January 2013 at the St. James Theatre (Broadway), New York*
+*Other concert · opened 29 January 2013 at the St. James Theatre, New York*
 
 ## Run
 
@@ -160,11 +228,12 @@ sources:
 | --- | --- |
 | Opened | 2013-01-29 |
 | Previewed from | 2013-01-18 |
+| Previews | 2 |
 | Closed | 2013-03-02 |
-| Performances | unknown |
+| Performances | 25 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -183,26 +252,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Director | Ron Walters Jr. |
 | musical director | Ron Walters Jr. |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Kye Brackett |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Production Designer | Brent Sandrock, Nathan W Scheuer |
+| Production Designer | Seth Jackson |
+| Sound Design | Ken Newman, Ted Kujawski |
 | sound design | Ken Newman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Adam Kief |
+| Executive Producer | Garry C Kief, Red Awning |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | SpotCo |
+| Press Representative | Andy Snyder, Michael Jorgensen, Philip Carrubba, Rick Miramontez |
+| Producer | Jujamcyn Theaters, Stiletto Entertainment |
 | executive producer | Garry C Kief |
 | general manager | Bespoke Theatricals |
 | producer | Stiletto Entertainment |
@@ -212,16 +298,30 @@ No direction and choreography credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Sacha Bambadji |
+| Stage Manager | Amber Jones |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Stan Sargeant |
+| Drums | Russ McKinnon |
+| Guitar | Michael Lent |
+| Keyboards | Joey Melotti, Ron Pedley |
+| Percussion | David Rozenblatt |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Background Vocals | Kye Brackett, Sharon Hendrix |
+| General Management | Bespoke Theatricals |
+| NY Technical Supervisor | Neil A Mazzella |
+| Public Relations for Mr. Manilow | Varela Media |
+| Special Material | Larry Amoros |
 | creator | Barry Manilow |
 | production design | Seth Jackson |
 | staged by | Kye Brackett |
@@ -258,8 +358,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

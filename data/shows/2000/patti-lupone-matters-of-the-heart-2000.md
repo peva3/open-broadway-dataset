@@ -159,6 +159,7 @@ sources:
 | --- | --- |
 | Opened | 2000-11-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2000-12-17 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -181,6 +182,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

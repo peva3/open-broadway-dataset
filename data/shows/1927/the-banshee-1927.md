@@ -121,6 +121,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sheriff Abner Heckenshell"
+      performer: "Edward M Favor"
+      person_id: "28096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiberious Lamb"
+      performer: "Daniel Kelly"
+      person_id: "20966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Sprague"
+      performer: "Michael Rice"
+      person_id: "79108"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,8 +150,15 @@ people:
       role: "director"
       name: "Charles J Mulligan"
       person_id: "16521"
+    - department: "direction"
+      role: "Director"
+      name: "Charles J Mulligan"
+      person_id: "16521"
   producers:
     - role: "producer"
+      name: "Banshee Incorporated"
+      person_id: "8102"
+    - role: "Producer"
       name: "Banshee Incorporated"
       person_id: "8102"
   crew: []
@@ -199,6 +227,7 @@ sources:
 | --- | --- |
 | Opened | 1927-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -219,11 +248,14 @@ No pre-Broadway engagement recorded.
 | Dr. Morrison | H Conway Wingfield |
 | Dr. Neville Lacey | Herbert Ranson |
 | Hazel Orphen | Dana Desboro |
+| Jim Sprague | Michael Rice |
 | Joan Walker | Lillian Walker |
 | Mrs. Grimes | Kitty Collins |
 | Peter Adair | Joseph Brennan |
 | Sheriff Abner Heckenshell | Edward Favor |
+| Sheriff Abner Heckenshell | Edward M Favor |
 | Tiberious Lamb | Dan Kelly |
+| Tiberious Lamb | Daniel Kelly |
 | Tom Scott | Barry Macollum |
 | Walter Payne | Frank Peters |
 | Yuru | Richard Whorf |
@@ -234,6 +266,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,6 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles J Mulligan |
 | director | Charles J Mulligan |
 
 ## Design
@@ -252,6 +289,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Banshee Incorporated |
 | producer | Banshee Incorporated |
 
 ## Stage Crew
@@ -266,6 +304,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ralph Cullinan, W D Hepenstall |
 | playwright | W D Hepenstall |
 
 ## Box Office

@@ -87,7 +87,18 @@ people:
       role: "director (staging)"
       name: "Luther Greene"
       person_id: "70249"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Luther Greene"
+      person_id: "70249"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+  producers:
+    - role: "Producer"
+      name: "Luther Greene"
+      person_id: "70249"
   crew: []
   orchestra: []
   replacements: []
@@ -162,6 +173,7 @@ Hedda's married name is Hedda Tesman; Gabler is her maiden name. On the subject 
 | --- | --- |
 | Opened | 1942-01-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-02-07 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -191,6 +203,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -199,15 +215,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Luther Greene |
 | director (staging) | Luther Greene |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Paul Morrison |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Luther Greene |
 
 ## Stage Crew
 
@@ -221,6 +242,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Ethel Borden, Mary Cass Canfield |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office

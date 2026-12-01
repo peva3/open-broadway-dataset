@@ -149,12 +149,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Irma"
+      performer: "Kate Mostel"
+      person_id: "62094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sassy"
+      performer: "Tassle"
+      person_id: "pbp-tassle"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -165,8 +183,23 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Producer"
       name: "Walter Fried"
       person_id: "109066"
   crew:
@@ -174,6 +207,15 @@ people:
       name: "James Gelb"
       person_id: "51555"
     - role: "assistant stage manager"
+      name: "Norma Hayes"
+      person_id: "85301"
+    - role: "Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Assistant Stage Manager"
+      name: "Louis Criss"
+      person_id: "69028"
+    - role: "Assistant Stage Manager"
       name: "Norma Hayes"
       person_id: "85301"
   orchestra: []
@@ -239,6 +281,7 @@ sources:
 | --- | --- |
 | Opened | 1953-10-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-11-28 |
 | Performances | 45 |
 | Intermissions | 0 |
@@ -260,6 +303,7 @@ No pre-Broadway engagement recorded.
 | Constance Mercer | Margaret Barker |
 | Harry | Lonny Chapman |
 | Irma | Kate Harkin |
+| Irma | Kate Mostel |
 | Lulu Ames | Edna Best |
 | Mary Linscott | Harriet MacGibbon |
 | Mildred Tynan | Betty Field |
@@ -270,6 +314,7 @@ No pre-Broadway engagement recorded.
 | Paul Osgood | Walter Matthau |
 | Robert Ames | Clement Brace |
 | Sassy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Sassy | Tassle |
 | Tom Linscott | Donald McKee |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -277,6 +322,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -286,12 +335,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Noel Taylor |
 | scenic designer | Ralph Alswang |
 
@@ -299,6 +352,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Associate Press Representative | Martin Shwartz |
+| General Press Representative | Barry Hyams |
+| Producer | Walter Fried |
 | advertising | Lawrence Weiner And Associates |
 | associate press representative | Martin Shwartz |
 | general press representative | Barry Hyams |
@@ -308,6 +365,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Louis Criss, Norma Hayes |
+| Stage Manager | James S Gelb |
 | assistant stage manager | Norma Hayes |
 | stage manager | James Gelb |
 
@@ -319,6 +378,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Radio-TV Representative | Maxine Keith |
+| Writer | Arnaud D'Usseau, Dorothy Parker |
 | playwright | Dorothy Parker |
 
 ## Box Office

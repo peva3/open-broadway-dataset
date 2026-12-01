@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-11-05"
   opening: "1980-11-14"
   closing: "1981-01-04"
 counts:
-  previews: null
+  previews: 4
   performances: 60
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1980-11-14"
       end: "1981-01-04"
@@ -149,7 +149,56 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mac"
+      performer: "Count Stovall"
+      person_id: "pbp-countstovall"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tracy Samatha Lord; Elizabeth Imbrie"
+      performer: "Kim Beaty"
+      person_id: "63780"
+      covers: null
+      start: null
+      end: null
+    - character: "Seth Lord; William Tracy"
+      performer: "Robert Burr"
+      person_id: "93825"
+      covers: null
+      start: null
+      end: null
+    - character: "C. K. Dexter Haven; George Kittredge; Macaulay Connor"
+      performer: "J Kenneth Campbell"
+      person_id: "49573"
+      covers: null
+      start: null
+      end: null
+    - character: "Dinah Lord; Elsie; May"
+      performer: "Tiffany Bogart"
+      person_id: "104885"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Lord; Thomas"
+      performer: "Edward Fabry"
+      person_id: "27866"
+      covers: null
+      start: null
+      end: null
+    - character: "Margaret Lord"
+      performer: "Anne Sargent"
+      person_id: "5908"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward; Thomas"
+      performer: "Count Stovall"
+      person_id: "pbp-countstovall"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,8 +206,20 @@ people:
       role: "composer (incidental music)"
       name: "Claibe Richardson"
       person_id: "18307"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Claibe Richardson"
+      person_id: "18307"
+    - department: "music"
+      role: "Incidental Music played by"
+      name: "The Roslyn Artists String Quartet"
+      person_id: "pbp-theroslynartistsstringquartet"
     - department: "direction"
       role: "director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Director"
       name: "Ellis Rabb"
       person_id: "30110"
     - department: "design"
@@ -181,6 +242,22 @@ people:
       role: "sound designer"
       name: "Richard Fitzgerald"
       person_id: "92720"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -188,8 +265,20 @@ people:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Richmond Crinkley"
+      person_id: "pbp-richmondcrinkley"
+    - role: "Executive Producer"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
   crew:
     - role: "stage manager"
+      name: "Peter Glazer"
+      person_id: "89171"
+    - role: "Stage Manager"
       name: "Peter Glazer"
       person_id: "89171"
   orchestra: []
@@ -223,11 +312,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -251,7 +337,7 @@ sources:
 
 # The Philadelphia Story
 
-*Revival play · opened 14 November 1980 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 14 November 1980 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -262,12 +348,13 @@ The Philadelphia Story is a 1939 American comic play by Philip Barry. It tells t
 | Field | Value |
 | --- | --- |
 | Opened | 1980-11-14 |
-| Previewed from | — |
+| Previewed from | 1980-11-05 |
+| Previews | 4 |
 | Closed | 1981-01-04 |
 | Performances | 60 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -286,6 +373,7 @@ No pre-Broadway engagement recorded.
 | Elsie | Anne Sargent |
 | George Kittredge | Richard Council |
 | Mac | Stovall |
+| Mac | Count Stovall |
 | Macaulay Connor | Edward Herrmann |
 | Macaulay Connor | J Kenneth Campbell |
 | Margaret Lord | Meg Mundy |
@@ -300,24 +388,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alexander Lord; Thomas | Edward Fabry | Understudy/Swing |
+| C. K. Dexter Haven; George Kittredge; Macaulay Connor | J Kenneth Campbell | Understudy/Swing |
+| Dinah Lord; Elsie; May | Tiffany Bogart | Understudy/Swing |
+| Edward; Thomas | Count Stovall | Understudy/Swing |
+| Margaret Lord | Anne Sargent | Understudy/Swing |
+| Seth Lord; William Tracy | Robert Burr | Understudy/Swing |
+| Tracy Samatha Lord; Elizabeth Imbrie | Kim Beaty | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Claibe Richardson |
+| Incidental Music played by | The Roslyn Artists String Quartet |
 | composer (incidental music) | Claibe Richardson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Ellis Rabb |
 | director | Ellis Rabb |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | John Gleason |
+| Scenic Design | John Conklin |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Nancy Potts |
 | lighting designer | John Gleason |
 | poster designer | Gilbert Lesser |
@@ -328,6 +435,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Mario De Maria |
+| Executive Producer | McCann &amp; Nugent Productions, Inc. |
+| Press Representative | Hunt / Pucci Associates |
+| Producer | Lincoln Center Theater, Richmond Crinkley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Mario De Maria |
@@ -339,6 +452,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Peter Glazer |
 | stage manager | Peter Glazer |
 
 ## Orchestra
@@ -349,6 +463,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Poster Design | Gilbert Lesser |
+| Production Coordinator | Linda Strohmier |
+| Production Supervisor | Helaine Head |
+| Writer | Philip Barry |
 | playwright | Philip Barry |
 | production coordinator | Linda Strohmier |
 | production supervisor | Helaine Head |
@@ -372,8 +490,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -381,7 +497,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

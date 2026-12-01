@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-23"
-  closing: null
+  closing: "1931-11-30"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1931-11-23"
-      end: null
+      end: "1931-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -121,12 +121,32 @@ people:
       start: null
       end: null
       note: null
+    - character: "Austin Jewett"
+      performer: "Walter Greaza"
+      person_id: "109081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Benson"
+      performer: "Dodson Mitchell"
+      person_id: "23704"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "Barry Macollum"
+      person_id: "8564"
+    - role: "Producer"
+      name: "Maurice Greet"
+      person_id: "77156"
+    - role: "Producer"
       name: "Barry Macollum"
       person_id: "8564"
   crew: []
@@ -165,7 +185,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -195,12 +214,13 @@ sources:
 | --- | --- |
 | Opened | 1931-11-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -211,11 +231,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Stranger | Harvey Walters |
+| Austin Jewett | Walter Greaza |
 | Austin Jewett | Walter N Greaza |
 | Cameraman | James Anderson |
 | Chick Rivers | Frank Shannon |
 | Cokey Davis | Barry Macollum |
 | David Benson | Dodson L Mitchell |
+| David Benson | Dodson Mitchell |
 | Gladys Earle | Ninon Bunyea |
 | Hamilton Hart | Frederick G Lewis |
 | J. Wilbur Craig | Reginald Mason |
@@ -229,6 +251,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -246,6 +272,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Barry Macollum, Maurice Greet |
 | producer | Barry Macollum |
 
 ## Stage Crew
@@ -260,6 +287,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clyde North, Dodson Mitchell |
 | playwright | Clyde North |
 
 ## Box Office
@@ -280,7 +308,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

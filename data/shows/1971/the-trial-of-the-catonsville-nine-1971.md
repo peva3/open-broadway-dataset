@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1971-06-02"
       end: "1971-06-26"
@@ -163,12 +163,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Philip Berrigan"
+      performer: "William Biff McGuire"
+      person_id: "110256"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Daniel Berrigan; Defense; Prosecution"
+      performer: "Jake Dengel"
+      person_id: "51087"
+      covers: null
+      start: null
+      end: null
+    - character: "Marjorie Melville; Mary Moylan; Witness"
+      performer: "Nancy Franklin"
+      person_id: "83484"
+      covers: null
+      start: null
+      end: null
+    - character: "David Darst; George Mische; Thomas Lewis"
+      performer: "Peter Gorwin"
+      person_id: "89181"
+      covers: null
+      start: null
+      end: null
+    - character: "John Hogan; Judge; Philip Berrigan; Thomas Melville"
+      performer: "Arlen Snyder"
+      person_id: "6560"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - department: "direction"
+      role: "Director"
       name: "Gordon Davidson"
       person_id: "41263"
     - department: "design"
@@ -183,12 +218,33 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Costume Design"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Leland Hayward"
       person_id: "65886"
+    - role: "Producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+    - role: "Producer"
+      name: "The Phoenix Theatre"
+      person_id: "103864"
   crew:
     - role: "production stage manager"
+      name: "Daniel Freudenberger"
+      person_id: "20925"
+    - role: "Production Stage Manager"
       name: "Daniel Freudenberger"
       person_id: "20925"
   orchestra: []
@@ -237,12 +293,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -263,7 +317,7 @@ sources:
 
 # The Trial of the Catonsville Nine
 
-*Original play · opened 02 June 1971 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 02 June 1971 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -271,11 +325,12 @@ sources:
 | --- | --- |
 | Opened | 1971-06-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1971-06-26 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -301,6 +356,7 @@ No pre-Broadway engagement recorded.
 | Mary Moylan | Nancy Franklin |
 | Mary Moylan | Ronnie Clair Edwards |
 | Philip Berrigan | Biff McGuire |
+| Philip Berrigan | William Biff McGuire |
 | Prosecution | Davis Roberts |
 | Thomas Lewis | Sam Waterston |
 | Thomas Melville | Joe Ponazecki |
@@ -310,7 +366,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Daniel Berrigan; Defense; Prosecution | Jake Dengel | Understudy/Swing |
+| David Darst; George Mische; Thomas Lewis | Peter Gorwin | Understudy/Swing |
+| John Hogan; Judge; Philip Berrigan; Thomas Melville | Arlen Snyder | Understudy/Swing |
+| Marjorie Melville; Mary Moylan; Witness | Nancy Franklin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -320,12 +385,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gordon Davidson |
 | director | Gordon Davidson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Albert Wolsky |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Peter Wexler |
 | costume designer | Albert Wolsky |
 | lighting designer | Tharon Musser |
 | scenic designer | Peter Wexler |
@@ -334,6 +403,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Leland Hayward, The Phoenix Theatre |
 | press representative | Sol Jacobson |
 | producer | Leland Hayward |
 
@@ -341,6 +412,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Daniel Freudenberger |
 | production stage manager | Daniel Freudenberger |
 
 ## Orchestra
@@ -351,6 +423,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Text prepared for New York production by | Saul Levitt |
+| Writer | Daniel Berrigan |
 | playwright | Saul Levitt |
 
 ## Box Office
@@ -378,14 +452,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

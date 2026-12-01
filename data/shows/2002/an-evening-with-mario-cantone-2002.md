@@ -57,6 +57,14 @@ people:
       role: "musical director"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jerry Dixon"
+      person_id: "54916"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -65,8 +73,19 @@ people:
       role: "choreographer (musical staging)"
       name: "Lisa Leguillou"
       person_id: "68013"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Lisa Leguillou"
+      person_id: "68013"
   producers:
     - role: "producer"
+      name: "Jonathan Burkhart"
+      person_id: "59105"
+    - role: "Producer"
       name: "Jonathan Burkhart"
       person_id: "59105"
   crew: []
@@ -134,6 +153,7 @@ sources:
 | --- | --- |
 | Opened | 2002-05-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2002-06-17 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -157,10 +177,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Tom Kitt |
+| Musical Supervisor | Jerry Dixon |
 | composer | Jerry Dixon |
 | lyricist | Harold Lubin |
 | musical director | Tom Kitt |
@@ -170,6 +196,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Mantello |
+| Musical Staging | Lisa Leguillou |
 | choreographer (musical staging) | Lisa Leguillou |
 | director | Joe Mantello |
 
@@ -181,6 +209,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Jason P McLaughlin |
+| Producer | Jonathan Burkhart |
 | general manager | Jason P McLaughlin |
 | producer | Jonathan Burkhart |
 
@@ -196,6 +226,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Live Music | The Tom Kitt Band |
+| Lyrics | Harold Lubin, Jerry Dixon, Mario Cantone |
+| Music | Jerry Dixon |
+| Writer | Mario Cantone |
 | playwright | Mario Cantone |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

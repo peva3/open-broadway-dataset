@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-03-10"
   opening: "1972-03-15"
   closing: "1972-05-06"
 counts:
-  previews: null
+  previews: 4
   performances: 62
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Frank Elgin"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Georgie Elgin"
+      performer: "Jan Farrand"
+      person_id: "52387"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy Stoddard"
+      performer: "Julia Fremon"
+      person_id: "60947"
+      covers: null
+      start: null
+      end: null
+    - character: "Ralph"
+      performer: "Frank Hartenstein"
+      person_id: "35543"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Elgin"
+      performer: "James Karen"
+      person_id: "51733"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernie Dodd; Larry; Paul Unger"
+      performer: "William Shust"
+      person_id: "111498"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Director"
       name: "John Houseman"
       person_id: "57753"
     - department: "design"
@@ -123,6 +164,18 @@ people:
       role: "costume designer"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
   producers:
     - role: "producer (in association with)"
       name: "Hugh O'Brien"
@@ -130,8 +183,14 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "stage manager"
+      name: "Alan Leichtling"
+      person_id: "1863"
+    - role: "Stage Manager"
       name: "Alan Leichtling"
       person_id: "1863"
   orchestra: []
@@ -180,11 +239,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -228,7 +284,8 @@ The Country Girls,   Edna O'Brien's first novel  1960
 | Field | Value |
 | --- | --- |
 | Opened | 1972-03-15 |
-| Previewed from | — |
+| Previewed from | 1972-03-10 |
+| Previews | 4 |
 | Closed | 1972-05-06 |
 | Performances | 62 |
 | Intermissions | 0 |
@@ -246,6 +303,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bernie Dodd | George Grizzard |
 | Frank Elgin | Jason Robards |
+| Frank Elgin | Jason Robards Jr. |
 | Georgie Elgin | Jan Farrand |
 | Georgie Elgin | Maureen Stapleton |
 | Larry | James Karen |
@@ -260,7 +318,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernie Dodd; Larry; Paul Unger | William Shust | Understudy/Swing |
+| Frank Elgin | James Karen | Understudy/Swing |
+| Georgie Elgin | Jan Farrand | Understudy/Swing |
+| Nancy Stoddard | Julia Fremon | Understudy/Swing |
+| Ralph | Frank Hartenstein | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -270,12 +338,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Houseman |
 | director | John Houseman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | Douglas W Schmidt |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Frank Thompson |
 | lighting designer | Douglas W Schmidt |
 
@@ -283,6 +355,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lenny Traube, Michael O'Shea |
+| Producer | Roger L Stevens |
 | press representative | Leonard Traube |
 | producer | Roger L Stevens |
 | producer (in association with) | Hugh O'Brien |
@@ -291,6 +365,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Alan Leichtling |
 | stage manager | Alan Leichtling |
 
 ## Orchestra
@@ -301,6 +376,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Hugh O'Brien, The John F. Kennedy Center for the Performing Arts |
+| Production Supervisor | Max Allentuck |
+| Writer | Clifford Odets |
 | playwright | Clifford Odets |
 
 ## Box Office
@@ -327,15 +405,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

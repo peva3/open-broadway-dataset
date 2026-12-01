@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1939-10-18"
       end: "1940-05-18"
@@ -450,6 +450,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Robin Hood"
+      performer: "Robert Arnold"
+      person_id: "93703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Robin Hood"
+      performer: "Romolo Di Spirito"
+      person_id: "95592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sixth Co-Ed"
+      performer: "Vera Fern"
+      person_id: "106855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; First Co-Ed; Sue"
+      performer: "Mildred Law"
+      person_id: "79803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Robin Hood"
+      performer: "William Mende"
+      person_id: "111170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Fourth Co-Ed"
+      performer: "Diane Sinclair"
+      person_id: "23410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Second Co-Ed"
+      performer: "Leonor Sola"
+      person_id: "66514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Fifth Co-Ed"
+      performer: "Key Taylor"
+      person_id: "63737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Third Co-Ed"
+      performer: "La Verne Lupton"
+      person_id: "64458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Robin Hood"
+      performer: "James Wilkinson"
+      person_id: "52304"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -458,6 +528,18 @@ people:
       role: "conductor"
       name: "Harry S Levant"
       person_id: "44364"
+    - department: "music"
+      role: "Conductor"
+      name: "Harry S Levant"
+      person_id: "44364"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Hugh Martin"
+      person_id: "47705"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Robert Alton"
@@ -466,7 +548,26 @@ people:
       role: "choreographer"
       name: "\"i\" Robert Alton"
       person_id: "93689"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+  producers:
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
   crew: []
   orchestra: []
   replacements: []
@@ -528,7 +629,7 @@ sources:
 
 # Too Many Girls
 
-*Original musical · opened 18 October 1939 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 18 October 1939 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -540,11 +641,12 @@ Too Many Girls is a Broadway musical comedy which was adapted for a 1940 film ve
 | --- | --- |
 | Opened | 1939-10-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-05-18 |
 | Performances | 249 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -581,9 +683,17 @@ No pre-Broadway engagement recorded.
 | Consuelo Casey | Marcy Wescott |
 | Cowboy | Edison Rice |
 | Dancer | Alice Craig |
+| Dancer; Fifth Co-Ed | Key Taylor |
+| Dancer; First Co-Ed; Sue | Mildred Law |
+| Dancer; Fourth Co-Ed | Diane Sinclair |
+| Dancer; Second Co-Ed | Leonor Sola |
+| Dancer; Sixth Co-Ed | Vera Fern |
+| Dancer; Third Co-Ed | La Verne Lupton |
 | Deputy Sheriff | Willis Duncan |
 | Eileen Eilers | Mary Jane Walsh |
 | Fifth Co-Ed | Key Taylor |
+| First Robin Hood | Robert Arnold |
+| Fourth Robin Hood | William Mende |
 | Harvey Casey | Clyde Fillmore |
 | Hawker | Harry Jackson |
 | Hawker | "i" Harry Jackson |
@@ -599,6 +709,7 @@ No pre-Broadway engagement recorded.
 | One of the Six Co-Eds | Diane Sinclair |
 | Pepe | Diosa Costello |
 | Second Co-Ed | Leonor Sola |
+| Second Robin Hood | James Wilkinson |
 | Sheriff Andaluz | Byron Shores |
 | Student | Van Johnson |
 | Student | Vernon Hammer |
@@ -615,6 +726,7 @@ No pre-Broadway engagement recorded.
 | Sue | Mildred Law |
 | Talullah Lou | Leila Ernst |
 | Third Co-Ed | La Verne Lupton |
+| Third Robin Hood | Romolo Di Spirito |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -622,26 +734,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Harry S Levant |
+| Music Orchestration | Hans Spialek |
+| Vocal Arrangements | Hugh Martin |
 | conductor | Harry S Levant |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Robert Alton |
+| Staging | George Abbott |
 | choreographer | "i" Robert Alton |
 | choreographer (musical staging) | Robert Alton |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Scenic Design | Jo Mielziner |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George Abbott |
 
 ## Stage Crew
 
@@ -653,7 +779,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | George Marion Jr. |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
 
 ## Box Office
 

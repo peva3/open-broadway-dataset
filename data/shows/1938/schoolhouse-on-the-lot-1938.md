@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-03-22"
-  closing: null
+  closing: "1938-05-07"
 counts:
   previews: null
   performances: 55
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1938-03-22"
-      end: null
+      end: "1938-05-07"
       note: null
   pre_broadway:
     flagged: false
@@ -296,6 +296,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "J. Robert Fowler"
+      performer: "Fred Clark"
+      person_id: "36348"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -304,14 +311,25 @@ people:
       role: "director (staging)"
       name: "Philip Dunning"
       person_id: "89708"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Dunning"
+      person_id: "89708"
     - department: "design"
       role: "scenic designer"
+      name: "Arne Lundborg"
+      person_id: "6682"
+    - department: "design"
+      role: "Scenic Design"
       name: "Arne Lundborg"
       person_id: "6682"
   producers:
     - role: "producer (by arrangement with)"
       name: "George Jessel"
       person_id: "38940"
+    - role: "Producer"
+      name: "Philip Dunning"
+      person_id: "89708"
   crew: []
   orchestra: []
   replacements: []
@@ -348,7 +366,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -378,12 +395,13 @@ sources:
 | --- | --- |
 | Opened | 1938-03-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-05-07 |
 | Performances | 55 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -411,6 +429,7 @@ No pre-Broadway engagement recorded.
 | Frank | William Foran |
 | George Lewin | Averell Harris |
 | Herman Godansky | Walter Armin |
+| J. Robert Fowler | Fred Clark |
 | J. Robert Fowler | Frederic Clark |
 | J.G. Hamilton | Houseley Stevens |
 | Janice | Nancy Barnwell |
@@ -438,6 +457,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -446,18 +469,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Dunning |
 | director (staging) | Philip Dunning |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Arne Lundborg |
 | scenic designer | Arne Lundborg |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Philip Dunning |
 | producer (by arrangement with) | George Jessel |
 
 ## Stage Crew
@@ -472,6 +498,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | George Jessel |
+| Writer | Jerome Chodorov, Joseph A Fields |
 | playwright | Joseph A Fields |
 
 ## Box Office
@@ -492,7 +520,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

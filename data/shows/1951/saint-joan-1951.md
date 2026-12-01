@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1951-10-04"
       end: "1952-02-02"
@@ -219,6 +219,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Gentleman; Captain la Hire"
+      performer: "Paul Ballantyne"
+      person_id: "87442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soldier in Warwick's Army; Robert de Baudricourt"
+      performer: "James Daly"
+      person_id: "51389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchesse de la Trémouille; Ensemble"
+      performer: "Sylvia Farnham"
+      person_id: "102647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertrand de Poulengey; The Executioner"
+      performer: "Preston Hanson"
+      person_id: "90388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baudricourt's Steward; Ensemble"
+      performer: "Burton Mallory"
+      person_id: "13581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Duke de la Trémouille"
+      performer: "Norman Roland"
+      person_id: "85482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canon John D'Estivet; Ensemble"
+      performer: "John Straub"
+      person_id: "58619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilles de Rais; Thomas de Courcelles"
+      performer: "Frederic Warriner"
+      person_id: "36842"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,18 +283,41 @@ people:
       role: "composer (incidental music)"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "director"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Director"
       name: "Margaret Webster"
       person_id: "72713"
     - department: "design"
       role: "scenic designer"
       name: "Richard Harrison Senie"
       person_id: "92798"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Harrison Senie"
+      person_id: "92798"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Elinor Robbins"
+      person_id: "29358"
+    - department: "design"
+      role: "Costume Design"
+      name: "Elinor Robbins"
+      person_id: "29358"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Thelma Chandler"
@@ -246,8 +325,18 @@ people:
     - role: "assistant stage manager"
       name: "Tom Hughes Sand"
       person_id: "105450"
+    - role: "Stage Manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
+    - role: "Assistant Stage Manager"
+      name: "Tom Hughes Sand"
+      person_id: "105450"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert M Casper"
+      person_id: "94465"
+      character: "Ensemble"
 box_office:
   source: null
   first_week: null
@@ -304,7 +393,7 @@ sources:
 
 # Saint Joan
 
-*Revival play · opened 04 October 1951 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 04 October 1951 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -319,11 +408,12 @@ The play reflects Shaw's belief that the people involved in Joan's trial acted a
 | --- | --- |
 | Opened | 1951-10-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-02-02 |
 | Performances | 140 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -335,12 +425,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Gentleman | Paul Ballantyne |
+| A Gentleman; Captain la Hire | Paul Ballantyne |
 | A Page | Robert M Casper |
 | A Soldier in Warwick's Army | James Daly |
+| A Soldier in Warwick's Army; Robert de Baudricourt | James Daly |
 | Baudricourt's Steward | Burton Mallory |
+| Baudricourt's Steward; Ensemble | Burton Mallory |
 | Bertrand de Poulengey | Preston Hanson |
+| Bertrand de Poulengey; The Executioner | Preston Hanson |
 | Brother Martin Ladvenu | Kendall Clark |
 | Canon John D'Estivet | John Straub |
+| Canon John D'Estivet; Ensemble | John Straub |
+| Duchesse de la Trémouille; Ensemble | Sylvia Farnham |
 | Dunois | Robert Pastene |
 | Ensemble | Sylvia Farnham |
 | Ensemble | Van Williams |
@@ -351,6 +447,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Martine Bartlett |
 | Ensemble | Nancy Wickwire |
 | Ensemble | Norman Roland |
+| Ensemble; The Duke de la Trémouille | Norman Roland |
+| Gilles de Rais; Thomas de Courcelles | Frederic Warriner |
 | Joan | Uta Hagen |
 | John de Stogumber | Dion Allen |
 | Page to Dunois | Tom Hughes Sand |
@@ -368,28 +466,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Robert M Casper | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Webster |
 | director | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Elinor Robbins |
+| Scenic Design | Elinor Robbins, Richard Harrison Senie |
 | scenic designer | Richard Harrison Senie |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Edward Choate, Peter Davis |
+| Casting | Bettina Cerf |
+| Press Associate | Madelin Blitzstein |
+| Press Representative | Dorothy Ross, George Ross |
+| Producer | The Theatre Guild |
 | business manager | Peter Davis |
 | casting | Bettina Cerf |
 | press associate | Madelin Blitzstein |
@@ -400,6 +513,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tom Hughes Sand |
+| Stage Manager | Thelma Chandler |
 | assistant stage manager | Tom Hughes Sand |
 | stage manager | Thelma Chandler |
 
@@ -411,6 +526,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Contractor | Morris Stonzek |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
+| Writer | George Bernard Shaw |
 | music contractor | Morris Stonzek |
 | playwright | George Bernard Shaw |
 | production assistant | Virginia Pemberton |

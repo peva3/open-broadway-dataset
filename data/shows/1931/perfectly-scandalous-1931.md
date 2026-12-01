@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1931-05-13"
       end: null
@@ -72,6 +72,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Antonio"
+      performer: "Antonio"
+      person_id: "pbp-antonio"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sydney North"
+      performer: "Henry Pemberton"
+      person_id: "46315"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,8 +94,15 @@ people:
       role: "director"
       name: "Robert Webb Lawrence"
       person_id: "94974"
+    - department: "direction"
+      role: "Director"
+      name: "Robert W Lawrence"
+      person_id: "94945"
   producers:
     - role: "producer"
+      name: "Ray Gallo"
+      person_id: "91513"
+    - role: "Producer"
       name: "Ray Gallo"
       person_id: "91513"
   crew: []
@@ -142,7 +163,7 @@ sources:
 
 # Perfectly Scandalous
 
-*Original play · opened 13 May 1931 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 13 May 1931 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -150,11 +171,12 @@ sources:
 | --- | --- |
 | Opened | 1931-05-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -165,10 +187,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Antonio | Antonio |
 | Fay North | Jeanne Greene |
 | Frances Drake | Ann Dere |
 | Oliver Drake | Grant Gordon |
 | Philip Moreno | Theodore Hecht |
+| Sydney North | Henry Pemberton |
 | Sydney North | Henry W Pemberton |
 | Viva North | Natalie Schafer |
 
@@ -178,6 +202,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -186,6 +214,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert W Lawrence |
 | director | Robert Webb Lawrence |
 
 ## Design
@@ -196,6 +225,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ray Gallo |
 | producer | Ray Gallo |
 
 ## Stage Crew
@@ -210,6 +240,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hutcheson Boyd |
 | playwright | Hutcheson Boyd |
 
 ## Box Office

@@ -7,13 +7,13 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-09-12"
   opening: "1964-09-16"
-  closing: null
+  closing: "1964-11-07"
 counts:
-  previews: null
+  previews: 5
   performances: 61
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1964-09-16"
-      end: null
+      end: "1964-11-07"
       note: null
   pre_broadway:
     flagged: false
@@ -94,12 +94,28 @@ people:
       role: "composer (incidental music)"
       name: "Ellsworth Milburn"
       person_id: "30117"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Ellsworth Milburn"
+      person_id: "30117"
     - department: "direction"
       role: "director"
       name: "Alan Myerson"
       person_id: "1894"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Myerson"
+      person_id: "1894"
     - department: "design"
       role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -109,6 +125,9 @@ people:
     - role: "producer (in association with)"
       name: "Committee Productions"
       person_id: "19401"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
   crew:
     - role: "assistant stage manager"
       name: "Irene Riordan"
@@ -116,6 +135,12 @@ people:
     - role: "production stage manager"
       name: "Kip Cohen"
       person_id: "63894"
+    - role: "Production Stage Manager"
+      name: "Kip Cohen"
+      person_id: "63894"
+    - role: "Assistant Stage Manager"
+      name: "Irene Riordan"
+      person_id: "48540"
   orchestra: []
   replacements: []
 box_office:
@@ -151,8 +176,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -179,13 +202,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1964-09-16 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1964-09-12 |
+| Previews | 5 |
+| Closed | 1964-11-07 |
 | Performances | 61 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,28 +234,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Ellsworth Milburn |
 | composer (incidental music) | Ellsworth Milburn |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Myerson |
 | director | Alan Myerson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Harold Kusell |
+| Press Representative | Arthur Solomon, Tony Geiss |
+| Producer | Arthur Cantor |
 | general manager | Harold Kusell |
 | press assistant | Angela Nardelli |
 | press representative | Artie Solomon |
@@ -242,6 +277,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Irene Riordan |
+| Production Stage Manager | Kip Cohen |
 | assistant stage manager | Irene Riordan |
 | production stage manager | Kip Cohen |
 
@@ -253,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Committee Productions |
 | theatre owner / operator | Gilbert Miller |
 
 ## Box Office
@@ -273,8 +311,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

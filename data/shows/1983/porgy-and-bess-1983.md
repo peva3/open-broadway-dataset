@@ -13,7 +13,7 @@ dates:
   opening: "1983-04-07"
   closing: "1983-05-15"
 counts:
-  previews: null
+  previews: 22
   performances: 45
   intermissions: 0
 runtime_minutes: null
@@ -826,6 +826,7 @@ In the years following Gershwin's death, Porgy and Bess was adapted for smaller-
 | --- | --- |
 | Opened | 1983-04-07 |
 | Previewed from | — |
+| Previews | 22 |
 | Closed | 1983-05-15 |
 | Performances | 45 |
 | Intermissions | 0 |
@@ -937,6 +938,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

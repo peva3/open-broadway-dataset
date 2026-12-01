@@ -129,12 +129,28 @@ people:
       role: "director"
       name: "Alan Schneider"
       person_id: "1926"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
     - department: "design"
       role: "scenic designer"
       name: "Cecil Beaton"
       person_id: "15567"
     - department: "design"
       role: "lighting designer"
+      name: "Charles Lisanby"
+      person_id: "16650"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Design"
       name: "Charles Lisanby"
       person_id: "16650"
   producers:
@@ -144,10 +160,22 @@ people:
     - role: "producer"
       name: "Richard Meyers"
       person_id: "92984"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
+      name: "Richard Meyers"
+      person_id: "92984"
   crew:
     - role: "stage manager"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "Stage Manager"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Stage Manager"
+      name: "Fred Baker"
+      person_id: "36298"
   orchestra: []
   replacements: []
 box_office:
@@ -230,6 +258,7 @@ sources:
 | --- | --- |
 | Opened | 1956-03-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-03-31 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -265,6 +294,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -273,12 +306,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Cecil Beaton |
+| Lighting Design | Charles Lisanby |
+| Scenic Design | Cecil Beaton |
 | lighting designer | Charles Lisanby |
 | scenic designer | Cecil Beaton |
 
@@ -286,6 +323,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Marian Byram, Phyllis Perlman |
+| Producer | Richard Aldrich, Richard Meyers |
 | producer | Richard Meyers |
 | producer (in association with) | Julius Fleischmann |
 
@@ -293,6 +332,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Elliot Martin, Fred Baker |
 | stage manager | Elliot Martin |
 
 ## Orchestra
@@ -303,6 +343,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Julius Fleischmann |
+| Writer | Hugh Mills |
 | playwright | Hugh Mills |
 
 ## Box Office

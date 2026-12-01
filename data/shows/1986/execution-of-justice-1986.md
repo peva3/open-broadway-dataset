@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-03-05"
   opening: "1986-03-13"
   closing: "1986-03-22"
 counts:
-  previews: null
+  previews: 8
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -212,7 +212,165 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Court Clerk; Denise Apcar; Young Mother"
+      performer: "Lisabeth Bartlett"
+      person_id: "68068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff; Frediani; Riot Policeman"
+      performer: "Jeremy O Caplin"
+      person_id: "54743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prospective Juror; Riot Policeman"
+      performer: "Josh Clark"
+      person_id: "60295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Delman; Frank Falzon; Riot Policeman"
+      performer: "Jon DeVries"
+      person_id: "59024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coroner Stephens; Dr. Blinder; Harry Britt"
+      performer: "Donal Donnelly"
+      person_id: "24155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Henry Carlson; Joseph Freitas; Mourner"
+      performer: "Nicholas Hormann"
+      person_id: "84577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyr Copertini; Prospective Juror"
+      performer: "Suzy Hunt"
+      person_id: "102416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Jones; Rudy Nothenberg"
+      performer: "Earle Hyman"
+      person_id: "26475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Taylor; Carol Ruth Silver; Dr. Solomon"
+      performer: "Marcia Jean Kurtz"
+      person_id: "72160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwenn Craig; Officer Byrne"
+      performer: "Isabell Monk"
+      person_id: "48956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Levy; Dr. Lunde; Juror #3/Foreman; Sherratt"
+      performer: "Gary Reineke"
+      person_id: "37758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee Dolson; Riot Policeman; William Melia"
+      performer: "Richard Riehle"
+      person_id: "93087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Pabich; Sister Boom Boom"
+      performer: "Wesley Snipes"
+      person_id: "109758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop; Edward Erdelatz; Riot Policeman; Sullivan"
+      performer: "Stanley Tucci"
+      person_id: "100968"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jim Denman; Juror #2"
+      performer: "Jeremy O Caplin"
+      person_id: "54743"
+      covers: null
+      start: null
+      end: null
+    - character: "Douglas Schmidt; Milk's Friend; Richard Pabich; Sister Boom Boom"
+      performer: "Josh Clark"
+      person_id: "60295"
+      covers: null
+      start: null
+      end: null
+    - character: "Carol Ruth Silver; Dr. Solomon"
+      performer: "Suzy Hunt"
+      person_id: "102416"
+      covers: null
+      start: null
+      end: null
+    - character: "Bailiff; Dan White; Frank Falzon; Frediani; Jim Denman; Riot Policeman"
+      performer: "Christopher McHale"
+      person_id: "18118"
+      covers: null
+      start: null
+      end: null
+    - character: "Coroner Stephens; Dr. Blinder; Dr. Jones; Dr. Levy; Dr. Lunde; Harry Britt; Juror #3/Foreman; Lee Dolson; Riot Policeman; Rudy Nothenberg; Sherratt; The Court; William Melia"
+      performer: "Richard Poe"
+      person_id: "93046"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl Henry Carlson; Joseph Freitas; Mourner"
+      performer: "Gary Reineke"
+      person_id: "37758"
+      covers: null
+      start: null
+      end: null
+    - character: "Cop; Edward Erdelatz"
+      performer: "Richard Riehle"
+      person_id: "93087"
+      covers: null
+      start: null
+      end: null
+    - character: "Cyr Copertini; Denise Apcar; Gwenn Craig; Joanna Lu; Juror #1; Mary Ann White; Officer Byrne; Young Mother"
+      performer: "Carlotta Schoch"
+      person_id: "14557"
+      covers: null
+      start: null
+      end: null
+    - character: "Sullivan"
+      performer: "Wesley Snipes"
+      person_id: "109758"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara Taylor"
+      performer: "Elise Warner"
+      person_id: "29447"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -222,6 +380,14 @@ people:
       person_id: "30739"
     - department: "direction"
       role: "assistant director"
+      name: "Molly Fowler"
+      person_id: "81533"
+    - department: "direction"
+      role: "Director"
+      name: "Emily Mann"
+      person_id: "30739"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Molly Fowler"
       person_id: "81533"
     - department: "design"
@@ -240,6 +406,22 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -247,6 +429,15 @@ people:
     - role: "producer"
       name: "Marjorie Osterman"
       person_id: "74467"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
+    - role: "Producer"
+      name: "Marjorie Osterman"
+      person_id: "74467"
+    - role: "Producer"
+      name: "Mortimer Caplin"
+      person_id: "pbp-mortimercaplin"
   crew:
     - role: "assistant stage manager"
       name: "Elise Warner"
@@ -257,6 +448,15 @@ people:
     - role: "stage manager"
       name: "Fredric Hanson"
       person_id: "37121"
+    - role: "Production Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Stage Manager"
+      name: "Fred Hanson"
+      person_id: "36433"
+    - role: "Assistant Stage Manager"
+      name: "Elise Warner"
+      person_id: "29447"
   orchestra: []
   replacements: []
 box_office:
@@ -302,11 +502,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -345,7 +542,8 @@ The play's Broadway premiere was on March 13, 1986. John Spencer played the role
 | Field | Value |
 | --- | --- |
 | Opened | 1986-03-13 |
-| Previewed from | — |
+| Previewed from | 1986-03-05 |
+| Previews | 8 |
 | Closed | 1986-03-22 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -363,23 +561,37 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Action Cameraman | Richard Howard |
 | Bailiff | Jeremy O Caplin |
+| Bailiff; Frediani; Riot Policeman | Jeremy O Caplin |
 | Barbara Taylor | Elise Warner |
+| Barbara Taylor; Carol Ruth Silver; Dr. Solomon | Marcia Jean Kurtz |
 | Carl Henry Carlson | Nicholas Hormann |
+| Carl Henry Carlson; Joseph Freitas; Mourner | Nicholas Hormann |
+| Cop; Edward Erdelatz; Riot Policeman; Sullivan | Stanley Tucci |
+| Coroner Stephens; Dr. Blinder; Harry Britt | Donal Donnelly |
 | Court Clerk | Lisabeth Bartlett |
+| Court Clerk; Denise Apcar; Young Mother | Lisabeth Bartlett |
 | Cyr Copertini | Suzy Hunt |
+| Cyr Copertini; Prospective Juror | Suzy Hunt |
 | Dan White | John Spencer |
 | Douglas Schmidt | Peter Friedman |
 | Dr. Blinder | Donal Donnelly |
+| Dr. Delman; Frank Falzon; Riot Policeman | Jon DeVries |
+| Dr. Jones; Rudy Nothenberg | Earle Hyman |
 | Dr. Levy | Gary Reineke |
+| Dr. Levy; Dr. Lunde; Juror #3/Foreman; Sherratt | Gary Reineke |
 | Dr. Solomon | Marcia Jean Kurtz |
 | Frank Falzon | Jon DeVries |
+| Gwenn Craig; Officer Byrne | Isabell Monk |
 | Jim Denman | Christopher McHale |
 | Joanna Lu | Freda Foh Shen |
+| Lee Dolson; Riot Policeman; William Melia | Richard Riehle |
 | Mary Ann White | Mary McDonnell |
 | Milk's Friend | Adam Redfield |
 | Officer Byrne | Isabell Monk |
 | Prospective Juror | Josh Clark |
+| Prospective Juror; Riot Policeman | Josh Clark |
 | Richard Pabich | Wesley Snipes |
+| Richard Pabich; Sister Boom Boom | Wesley Snipes |
 | Riot Policeman | Stanley Tucci |
 | Rudy Nothenberg | Earle Hyman |
 | Sherratt | Richard Poe |
@@ -392,7 +604,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bailiff; Dan White; Frank Falzon; Frediani; Jim Denman; Riot Policeman | Christopher McHale | Understudy/Swing |
+| Barbara Taylor | Elise Warner | Understudy/Swing |
+| Carl Henry Carlson; Joseph Freitas; Mourner | Gary Reineke | Understudy/Swing |
+| Carol Ruth Silver; Dr. Solomon | Suzy Hunt | Understudy/Swing |
+| Cop; Edward Erdelatz | Richard Riehle | Understudy/Swing |
+| Coroner Stephens; Dr. Blinder; Dr. Jones; Dr. Levy; Dr. Lunde; Harry Britt; Juror #3/Foreman; Lee Dolson; Riot Policeman; Rudy Nothenberg; Sherratt; The Court; William Melia | Richard Poe | Understudy/Swing |
+| Cyr Copertini; Denise Apcar; Gwenn Craig; Joanna Lu; Juror #1; Mary Ann White; Officer Byrne; Young Mother | Carlotta Schoch | Understudy/Swing |
+| Douglas Schmidt; Milk's Friend; Richard Pabich; Sister Boom Boom | Josh Clark | Understudy/Swing |
+| Jim Denman; Juror #2 | Jeremy O Caplin | Understudy/Swing |
+| Sullivan | Wesley Snipes | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -402,6 +629,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Molly Fowler |
+| Director | Emily Mann |
 | assistant director | Molly Fowler |
 | director | Emily Mann |
 
@@ -409,6 +638,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Pat Collins |
+| Scenic Design | Ming Cho Lee |
+| Sound Design | Thomas Morse |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Pat Collins |
 | scenic designer | Ming Cho Lee |
@@ -418,6 +651,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Johnson Liff Associates |
+| General Manager | Allan Francis |
+| General Press Representative | Hunt / Pucci Associates |
+| Producer | Lester Osterman Jr., Marjorie Osterman, Mortimer Caplin |
 | advertising | The Golden Group |
 | casting | Johnson Liff Associates |
 | general manager | Allan Francis |
@@ -429,6 +667,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Elise Warner |
+| Production Stage Manager | Frank Marino |
+| Stage Manager | Fred Hanson |
 | assistant stage manager | Elise Warner |
 | production stage manager | Frank Marino |
 | stage manager | Fredric Hanson |
@@ -441,6 +682,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Mark Bly |
+| Photographer | Gerry Goodstein |
+| Produced in association with | Norton &amp; Stark, Inc. |
+| Professional premiere | Actors Theatre of Louisville |
+| Technical Supervisor | Arthur P Siccardi |
+| Writer | Emily Mann |
 | dramaturg | Mark Bly |
 | playwright | Emily Mann |
 | production photographer | Gerry Goodstein |
@@ -478,15 +725,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

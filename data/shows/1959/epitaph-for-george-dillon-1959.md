@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Henry Miller's Theatre"
+    - name: "John Golden Theatre"
       city: "New York"
       start: "1959-01-12"
       end: "1959-02-21"
@@ -114,12 +114,96 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Josie Elliot"
+      performer: "Wendy Craig"
+      person_id: "109689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Phyllis Wynn"
+      person_id: "90124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barney Evans"
+      performer: "Felix Deebank"
+      person_id: "33607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norah Elliot"
+      performer: "Avril Elgar"
+      person_id: "7862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Stanton"
+      person_id: "8395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Percy Elliot"
+      performer: "Frank Finlay"
+      person_id: "35451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Turner"
+      person_id: "39508"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Geoffrey Colwyn-Stuart; George Dillon"
+      performer: "William H Bassett"
+      person_id: "110723"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth Gray"
+      performer: "Virginia Robinson"
+      person_id: "108008"
+      covers: null
+      start: null
+      end: null
+    - character: "Josie Elliot; Norah Elliot"
+      performer: "Barbara Stanton"
+      person_id: "8395"
+      covers: null
+      start: null
+      end: null
+    - character: "Barney Evans; Percy Elliot"
+      performer: "Walter Thomson"
+      person_id: "109332"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "William Gaskill"
+      person_id: "110665"
+    - department: "direction"
+      role: "Staging"
       name: "William Gaskill"
       person_id: "110665"
     - department: "design"
@@ -134,6 +218,18 @@ people:
       role: "scenic designer"
       name: "Stephen Doncaster"
       person_id: "101247"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stephen Doncaster"
+      person_id: "101247"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -141,6 +237,18 @@ people:
     - role: "producer"
       name: "Norman Twain"
       person_id: "85512"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - role: "Producer"
+      name: "Norman Twain"
+      person_id: "85512"
+    - role: "Producer"
+      name: "Bernard Miller"
+      person_id: "9653"
   crew:
     - role: "stage manager"
       name: "Cameron MacCardell"
@@ -148,8 +256,29 @@ people:
     - role: "assistant stage manager"
       name: "William H Bassett"
       person_id: "110723"
+    - role: "Production Stage Manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+    - role: "Stage Manager"
+      name: "Cameron MacCardell"
+      person_id: "14046"
+    - role: "Assistant Stage Manager"
+      name: "William H Bassett"
+      person_id: "110723"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "William Swetland"
+      person_id: "111562"
+      character: "Barney Evans; Percy Elliot"
+    - role: "Replacement Performer"
+      name: "Virginia Robinson"
+      person_id: "108008"
+      character: "Josie Elliot; Norah Elliot"
+    - role: "Replacement Performer"
+      name: "William H Bassett"
+      person_id: "110723"
+      character: "Mr. Webb"
 box_office:
   source: null
   first_week: null
@@ -224,11 +353,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -254,7 +381,7 @@ sources:
 
 # Epitaph for George Dillon
 
-*Original play · opened 12 January 1959 at the Henry Miller's Theatre, New York*
+*Original play · opened 12 January 1959 at the John Golden Theatre, New York*
 
 ## Summary
 
@@ -266,11 +393,12 @@ Epitaph for George Dillon is an early John Osborne play, one of two he wrote in 
 | --- | --- |
 | Opened | 1959-01-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-02-21 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Henry Miller's Theatre, New York |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -281,24 +409,45 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Barney Evans | Felix Deebank |
 | Barney Evans | Guy Spaull |
 | Geoffrey Colwyn-Stuart | James Valentine |
 | George Dillon | Robert Stephens |
+| Josie Elliot | Wendy Craig |
 | Josie Elliot | Phyllis Wynn |
 | Mr. Webb | William H Bassett |
 | Mr. Webb | David Vaughan |
 | Mrs. Elliot | Alison Leggatt |
+| Norah Elliot | Avril Elgar |
 | Norah Elliot | Barbara Stanton |
 | Percy Elliot | William Swetland |
+| Percy Elliot | Frank Finlay |
 | Percy Elliot | George Turner |
 | Ruth Gray | Virginia Robinson |
 | Ruth Gray | Eileen Herlie |
+| Unnamed role | George Turner |
+| Unnamed role | Guy Spaull |
+| Unnamed role | Barbara Stanton |
+| Unnamed role | Phyllis Wynn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barney Evans; Percy Elliot | Walter Thomson | Understudy/Swing |
+| Geoffrey Colwyn-Stuart; George Dillon | William H Bassett | Understudy/Swing |
+| Josie Elliot; Norah Elliot | Barbara Stanton | Understudy/Swing |
+| Ruth Gray | Virginia Robinson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barney Evans; Percy Elliot | William Swetland | Replacement Performer |
+| Josie Elliot; Norah Elliot | Virginia Robinson | Replacement Performer |
+| Mr. Webb | William H Bassett | Replacement Performer |
 
 ## Music
 
@@ -308,12 +457,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William Gaskill |
 | director (staging) | William Gaskill |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Stephen Doncaster |
 | costume designer | Helene Pons |
 | lighting designer | Ralph Alswang |
 | scenic designer | Stephen Doncaster |
@@ -322,6 +475,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Robert Ganshaw |
+| Company Manager | Harold Kusell |
+| General Manager | Jack Schlissel, Roy A Somlyo |
+| Press Representative | Ben Kornzweig, David Powers, Harvey B Sabinson, Karl N Bernstein, Robert E Feinberg |
+| Producer | Bernard Miller, David Merrick, Joshua Logan, Norman Twain |
 | associate press representative | Robert Ganshaw |
 | general manager | Roy A Somlyo |
 | press representative | Ben Kornzweig |
@@ -332,6 +490,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William H Bassett |
+| Production Stage Manager | Leonard Patrick |
+| Stage Manager | Cameron MacCardell |
 | assistant stage manager | William H Bassett |
 | stage manager | Cameron MacCardell |
 
@@ -343,6 +504,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | The English Stage Company |
+| Writer | Anthony Creighton, John Osborne |
 | playwright | John Osborne |
 
 ## Box Office
@@ -372,14 +535,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

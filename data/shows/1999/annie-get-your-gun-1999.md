@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-02-02"
   opening: "1999-03-04"
   closing: "2001-09-01"
 counts:
@@ -289,7 +289,382 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Crystal Bernard"
+      person_id: "pbp-crystalbernard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Reba McEntire"
+      person_id: "pbp-rebamcentire"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cheryl Ladd"
+      person_id: "pbp-cherylladd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Lucci"
+      person_id: "102133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Wopat"
+      person_id: "105682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brent Barrett"
+      person_id: "12752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Cassidy"
+      person_id: "87156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buffalo Bill (Col. William F. Cody)"
+      performer: "Ron Holgate"
+      person_id: "95631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Conrad John Schuck"
+      person_id: "19499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dennis Kelly"
+      person_id: "23045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Councill"
+      person_id: "18044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michelle Blakely"
+      person_id: "79411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kerry O'Malley"
+      person_id: "63566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foster Wilson; Pawnee Bill (Major Gordon Lillie)"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gerry Vichi"
+      person_id: "40129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Storch"
+      person_id: "64811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Randy Donaldson"
+      person_id: "91360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Craig D'Amico"
+      person_id: "pbp-craigdamico"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric Sciotto"
+      person_id: "31248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winnie Tate"
+      performer: "Nikki Snelson"
+      person_id: "84852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Claci Miller"
+      person_id: "pbp-clacimiller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emily Rozek"
+      person_id: "pbp-emilyrozek"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nick Jonas"
+      person_id: "pbp-nickjonas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eddie Brandt"
+      person_id: "26695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessie Oakley"
+      performer: "Cassidy Ladden"
+      person_id: "15269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenny Rose Baker"
+      person_id: "54670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Blaire Restaneo"
+      person_id: "pbp-blairerestaneo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mac, The Propman; Running Deer; Ensemble; Messenger"
+      performer: "Kevin Bailey"
+      person_id: "63588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Schmid"
+      person_id: "pbp-tomschmid"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Schyler Adams; Ensemble"
+      performer: "Julia Fowler"
+      person_id: "60945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Deanna Dys"
+      person_id: "22616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eagle Feather; Ensemble"
+      performer: "Carlos Lopez"
+      person_id: "14517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia Potter-Porter; Ensemble"
+      performer: "Jenny Lynn Suckling"
+      person_id: "54682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kimberly Dawn Neumann"
+      person_id: "63843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sleeping Car Porter; Ensemble"
+      performer: "Patrick Wetzel"
+      person_id: "87275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leason Beth Almquist"
+      person_id: "65527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dining Car Waiter; Ensemble"
+      performer: "Brad Bradley"
+      person_id: "12560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Adrienne Hurd Sharlein"
+      person_id: "1226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kelli Severson"
+      person_id: "63063"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; \"The Girl That I Marry\" Dancer; Hoop Dancer"
+      performer: "Leason Beth Almquist"
+      person_id: "65527"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Patti D'Beck"
+      person_id: "87343"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rick Spaans"
+      person_id: "93360"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Cleve Asbury"
+      person_id: "19007"
+      covers: null
+      start: null
+      end: null
+    - character: "Buffalo Bill (Col. William F. Cody); Frank Butler"
+      performer: "Christopher Councill"
+      person_id: "18044"
+      covers: null
+      start: null
+      end: null
+    - character: "Chief Sitting Bull; Foster Wilson; Frank Butler; Pawnee Bill (Major Gordon Lillie)"
+      performer: "Kevin Bailey"
+      person_id: "63588"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Oakley"
+      performer: "Valerie Wright"
+      person_id: "106637"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolly Tate"
+      performer: "Jenny Lynn Suckling"
+      person_id: "54682"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Keeler"
+      performer: "Carlos Lopez"
+      person_id: "14517"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Keeler"
+      performer: "Shaun Amyot"
+      person_id: "99569"
+      covers: null
+      start: null
+      end: null
+    - character: "\"The Girl That I Marry\" Dancer; Winnie Tate"
+      performer: "Keri Lee"
+      person_id: "63546"
+      covers: null
+      start: null
+      end: null
+    - character: "Winnie Tate"
+      performer: "Kisha Howard"
+      person_id: "63955"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Davenport"
+      performer: "Brad Bradley"
+      person_id: "12560"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Davenport; Chief Sitting Bull; Foster Wilson; Pawnee Bill (Major Gordon Lillie)"
+      performer: "Patrick Wetzel"
+      person_id: "87275"
+      covers: null
+      start: null
+      end: null
+    - character: "Hoop Dancer"
+      performer: "David Villella"
+      person_id: "22381"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Jake"
+      performer: "Mia Walker"
+      person_id: "78388"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessie Oakley; Nellie Oakley"
+      performer: "Blair Goldberg"
+      person_id: "11696"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -309,12 +684,56 @@ people:
       role: "associate conductor"
       name: "Nicholas Archer"
       person_id: "84531"
+    - department: "music"
+      role: "Musical Director"
+      name: "Marvin Laird"
+      person_id: "75475"
+    - department: "music"
+      role: "Conductor"
+      name: "Marvin Laird"
+      person_id: "75475"
+    - department: "music"
+      role: "Supervising Musical Director"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "John McDaniel"
+      person_id: "58107"
     - department: "direction"
       role: "director"
       name: "Graciela Daniele"
       person_id: "41747"
     - department: "direction"
       role: "associate choreographer"
+      name: "Patti D'Beck"
+      person_id: "87343"
+    - department: "direction"
+      role: "Director"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Associate Choreographer"
       name: "Patti D'Beck"
       person_id: "87343"
     - department: "design"
@@ -369,6 +788,62 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Stan Pressner"
+      person_id: "100804"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Daniel Kuchar"
+      person_id: "20973"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Klara Zieglerova"
+      person_id: "64068"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Angela Kahler"
+      person_id: "pbp-angelakahler"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Kristian Kraai"
+      person_id: "pbp-kristiankraai"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kevin Lawson"
+      person_id: "63662"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "JR Conklin"
+      person_id: "49976"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -382,6 +857,30 @@ people:
     - role: "producer (in association with)"
       name: "Irving Welzer"
       person_id: "48814"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Kardana Productions"
+      person_id: "61744"
+    - role: "Producer, Kardana Productions"
+      name: "John N. Hart Jr."
+      person_id: "58220"
+    - role: "Producer"
+      name: "Michael Watt"
+      person_id: "79281"
+    - role: "Producer"
+      name: "Irving Welzer"
+      person_id: "48814"
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Associate Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "Associate Producer"
+      name: "Judith Ann Abrams"
+      person_id: "pbp-judithannabrams"
   crew:
     - role: "production manager"
       name: "Arthur Siccardi"
@@ -392,6 +891,30 @@ people:
     - role: "production stage manager"
       name: "Richard Hester"
       person_id: "92816"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Stage Manager"
+      name: "Richard Hester"
+      person_id: "92816"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+    - role: "Production Stage Manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "Production Stage Manager"
+      name: "Richard Hester"
+      person_id: "92816"
+    - role: "Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Stage Manager"
+      name: "Michelle Bosch"
+      person_id: "79412"
+    - role: "Stage Manager"
+      name: "Lora K. Powell"
+      person_id: "pbp-lorakpowell"
   orchestra:
     - instrument: "percussion"
       performer: "Beth Ravin"
@@ -477,7 +1000,203 @@ people:
       performer: "William Ellison"
       person_id: "110568"
       chair: null
-  replacements: []
+    - instrument: "Concertmaster I/Stage Solo"
+      performer: "Todd Reynolds"
+      person_id: "105248"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "Morris Kianuma"
+      person_id: "81868"
+      chair: null
+    - instrument: "Cello I"
+      performer: "Clay C Ruede"
+      person_id: "18892"
+      chair: null
+    - instrument: "Cello II"
+      performer: "Marisol Espada"
+      person_id: "74273"
+      chair: null
+    - instrument: "Drums"
+      performer: "Cubby O'Brien"
+      person_id: "20087"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Roger Wendt"
+      person_id: "95471"
+      chair: null
+    - instrument: "Guitar/Banjo"
+      performer: "Ed Hamilton"
+      person_id: "26571"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Beth Ravin"
+      person_id: "10335"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Dale Kirkland"
+      person_id: "20526"
+      chair: null
+    - instrument: "Trumpet I (House Contractor)"
+      performer: "Christian Jaudes"
+      person_id: "17826"
+      chair: null
+    - instrument: "Trumpet II"
+      performer: "Joe Mosello"
+      person_id: "56437"
+      chair: null
+    - instrument: "Trumpet III"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "Violin II"
+      performer: "Victor Schultz"
+      person_id: "107232"
+      chair: null
+    - instrument: "Violin III"
+      performer: "Heidi Stubner"
+      person_id: "44936"
+      chair: null
+    - instrument: "Violin IV"
+      performer: "Nina Simon"
+      person_id: "84979"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Richard Clark"
+      person_id: "92599"
+      chair: null
+    - instrument: "Woodwinds I"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "Woodwinds II"
+      performer: "Mort Silver"
+      person_id: "81907"
+      chair: null
+    - instrument: "Woodwinds III"
+      performer: "Kenneth Dybisz"
+      person_id: "pbp-kennethdybisz"
+      chair: null
+    - instrument: "Woodwinds IV"
+      performer: "Terrence Cook"
+      person_id: "103487"
+      chair: null
+    - instrument: "Woodwinds V"
+      performer: "John Campo"
+      person_id: "57068"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Karyn Quackenbush"
+      person_id: "61964"
+      character: "Annie Oakley; Dolly Tate"
+    - role: "Replacement Performer"
+      name: "Michelle Blakely"
+      person_id: "79411"
+      character: "Annie Oakley; Dolly Tate; Annie Oakley; Dolly Tate"
+    - role: "Replacement Performer"
+      name: "David Hess"
+      person_id: "21842"
+      character: "Buffalo Bill (Col. William F. Cody); Foster Wilson; Frank Butler"
+    - role: "Replacement Performer"
+      name: "Carlos Lopez"
+      person_id: "14517"
+      character: "Chief Sitting Bull"
+    - role: "Replacement Performer"
+      name: "Carolyn Ockert Haythe"
+      person_id: "15052"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Casey Miles Good"
+      person_id: "15243"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "David Eggers"
+      person_id: "21695"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Emily Hsu"
+      person_id: "30721"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Justin Greer"
+      person_id: "61569"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kent Zimmerman"
+      person_id: "63530"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lisa Marie Panagos"
+      person_id: "pbp-lisamariepanagos"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Cleve Asbury"
+      person_id: "19007"
+      character: "Ensemble; Charlie Davenport"
+    - role: "Replacement Performer"
+      name: "Matt Allen"
+      person_id: "76544"
+      character: "Ensemble; Charlie Davenport"
+    - role: "Replacement Performer"
+      name: "Jaymes Hodges"
+      person_id: "pbp-jaymeshodges"
+      character: "Ensemble; Chief Sitting Bull"
+    - role: "Replacement Performer"
+      name: "Deanna Dys"
+      person_id: "22616"
+      character: "Ensemble; Dolly Tate"
+    - role: "Replacement Performer"
+      name: "Brian O'Brien"
+      person_id: "12922"
+      character: "Ensemble; Foster Wilson; Pawnee Bill (Major Gordon Lillie)"
+    - role: "Replacement Performer"
+      name: "Jenifer Foote"
+      person_id: "54407"
+      character: "Ensemble; Hoop Dancer"
+    - role: "Replacement Performer"
+      name: "Tom Schmid"
+      person_id: "pbp-tomschmid"
+      character: "Ensemble; Messenger; Buffalo Bill (Col. William F. Cody); Chief Sitting Bull; Frank Butler"
+    - role: "Replacement Performer"
+      name: "Rommy Sandhu"
+      person_id: "95588"
+      character: "Ensemble; Tommy Keeler"
+    - role: "Replacement Performer"
+      name: "Hollie Howard"
+      person_id: "47129"
+      character: "Ensemble; Winnie Tate"
+    - role: "Replacement Performer"
+      name: "Kimberly Dawn Neumann"
+      person_id: "63843"
+      character: "Ensemble; Winnie Tate"
+    - role: "Replacement Performer"
+      name: "Jewel Restaneo"
+      person_id: "pbp-jewelrestaneo"
+      character: "Jessie Oakley; Nellie Oakley"
+    - role: "Replacement Performer"
+      name: "Jenny Rose Baker"
+      person_id: "54670"
+      character: "Little Jake"
+    - role: "Replacement Performer"
+      name: "Blaire Restaneo"
+      person_id: "pbp-blairerestaneo"
+      character: "Little Jake"
+    - role: "Replacement Performer"
+      name: "Brian Shepard"
+      person_id: "12951"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Alice Rietveld"
+      person_id: "3443"
+      character: "Winnie Tate"
+    - role: "Replacement Performer"
+      name: "Kate Levering"
+      person_id: "62070"
+      character: "Winnie Tate"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-02-07"
@@ -1226,11 +1945,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1268,7 +1985,8 @@ The 1946 Broadway production was a hit, and the musical had long runs in both Ne
 | Field | Value |
 | --- | --- |
 | Opened | 1999-03-04 |
-| Previewed from | — |
+| Previewed from | 1999-02-02 |
+| Previews | unknown |
 | Closed | 2001-09-01 |
 | Performances | 1,045 |
 | Intermissions | 1 |
@@ -1286,13 +2004,17 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Annie Oakley | Bernadette Peters |
 | Band Leader | Marvin Laird |
+| Buffalo Bill (Col. William F. Cody) | Ron Holgate |
 | Charlie Davenport | Peter Marx |
 | Chief Sitting Bull | Gregory Zaragoza |
 | Col. Wm. F. Cody | Christopher Councill |
 | Col. Wm. F. Cody | Ron Holgate |
+| Dining Car Waiter; Ensemble | Brad Bradley |
 | Dolly Tate | Valerie Wright |
+| Eagle Feather; Ensemble | Carlos Lopez |
 | Ensemble | Timothy Edward Smith |
 | Ensemble | Adrienne Hurd |
+| Ensemble | Adrienne Hurd Sharlein |
 | Ensemble | Brad Bradley |
 | Ensemble | Carlos Lopez |
 | Ensemble | David Villela |
@@ -1300,18 +2022,24 @@ No pre-Broadway engagement recorded.
 | Ensemble | Desiree Parkman |
 | Ensemble | Eric Sciotto |
 | Ensemble | Kelli Bond Severson |
+| Ensemble | Kelli Severson |
 | Ensemble | Keri Lee |
 | Ensemble | Kisha Howard |
+| Ensemble | Leason Beth Almquist |
 | Ensemble | Madeleine Ehlert |
 | Ensemble | Patrick Wetzel |
 | Ensemble | Randy Donaldson |
 | Ensemble | Shaun Amyot |
 | Foster Wilson/Pawnee Bill | Ronn Carroll |
+| Foster Wilson; Pawnee Bill (Major Gordon Lillie) | Ronn Carroll |
 | Frank Butler | Tom Wopat |
 | Jessie | Blair Goldberg |
 | Jessie | Cassidy Ladden |
+| Jessie Oakley | Cassidy Ladden |
 | Little Jake | Trevor McQueen Eaton |
+| Mac, The Propman; Running Deer; Ensemble; Messenger | Kevin Bailey |
 | Mrs. Schyler Adams | Julia Fowler |
+| Mrs. Schyler Adams; Ensemble | Julia Fowler |
 | Nellie Oakley | Mia Walker |
 | Performer | Cleve Asbury |
 | Performer | Leason Beth Almquist |
@@ -1319,19 +2047,105 @@ No pre-Broadway engagement recorded.
 | Performer | Rick Spaans |
 | Running Deer | Kevin Bailey |
 | Silvia Potter-Porter | Jenny Lynn Suckling |
+| Sleeping Car Porter; Ensemble | Patrick Wetzel |
+| Sylvia Potter-Porter; Ensemble | Jenny Lynn Suckling |
 | Tommy Keeler | Andrew Palermo |
+| Unnamed role | Susan Lucci |
+| Unnamed role | Tom Wopat |
+| Unnamed role | Brent Barrett |
+| Unnamed role | Christopher Councill |
+| Unnamed role | Conrad John Schuck |
+| Unnamed role | Deanna Dys |
+| Unnamed role | Dennis Kelly |
+| Unnamed role | Eddie Brandt |
+| Unnamed role | Eric Sciotto |
+| Unnamed role | Gerry Vichi |
+| Unnamed role | Jenny Rose Baker |
+| Unnamed role | Kerry O'Malley |
+| Unnamed role | Kimberly Dawn Neumann |
+| Unnamed role | Larry Storch |
+| Unnamed role | Michelle Blakely |
+| Unnamed role | Patrick Cassidy |
+| Unnamed role | Randy Donaldson |
+| Unnamed role | Blaire Restaneo |
+| Unnamed role | Cheryl Ladd |
+| Unnamed role | Claci Miller |
+| Unnamed role | Craig D'Amico |
+| Unnamed role | Crystal Bernard |
+| Unnamed role | Emily Rozek |
+| Unnamed role | Nick Jonas |
+| Unnamed role | Reba McEntire |
+| Unnamed role | Tom Schmid |
 | Winnie Tate | Nicole Ruth Snelson |
+| Winnie Tate | Nikki Snelson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "The Girl That I Marry" Dancer; Winnie Tate | Keri Lee | Understudy/Swing |
+| Annie Oakley | Valerie Wright | Understudy/Swing |
+| Buffalo Bill (Col. William F. Cody); Frank Butler | Christopher Councill | Understudy/Swing |
+| Charlie Davenport | Brad Bradley | Understudy/Swing |
+| Charlie Davenport; Chief Sitting Bull; Foster Wilson; Pawnee Bill (Major Gordon Lillie) | Patrick Wetzel | Understudy/Swing |
+| Chief Sitting Bull; Foster Wilson; Frank Butler; Pawnee Bill (Major Gordon Lillie) | Kevin Bailey | Understudy/Swing |
+| Dolly Tate | Jenny Lynn Suckling | Understudy/Swing |
+| Hoop Dancer | David Villella | Understudy/Swing |
+| Jessie Oakley; Nellie Oakley | Blair Goldberg | Understudy/Swing |
+| Little Jake | Mia Walker | Understudy/Swing |
+| Swing | Cleve Asbury | Understudy/Swing |
+| Swing | Patti D'Beck | Understudy/Swing |
+| Swing | Rick Spaans | Understudy/Swing |
+| Swing; "The Girl That I Marry" Dancer; Hoop Dancer | Leason Beth Almquist | Understudy/Swing |
+| Tommy Keeler | Carlos Lopez | Understudy/Swing |
+| Tommy Keeler | Shaun Amyot | Understudy/Swing |
+| Winnie Tate | Kisha Howard | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie Oakley; Dolly Tate | Karyn Quackenbush | Replacement Performer |
+| Annie Oakley; Dolly Tate; Annie Oakley; Dolly Tate | Michelle Blakely | Replacement Performer |
+| Buffalo Bill (Col. William F. Cody); Foster Wilson; Frank Butler | David Hess | Replacement Performer |
+| Chief Sitting Bull | Carlos Lopez | Replacement Performer |
+| Ensemble | Carolyn Ockert Haythe | Replacement Performer |
+| Ensemble | Casey Miles Good | Replacement Performer |
+| Ensemble | David Eggers | Replacement Performer |
+| Ensemble | Emily Hsu | Replacement Performer |
+| Ensemble | Justin Greer | Replacement Performer |
+| Ensemble | Kent Zimmerman | Replacement Performer |
+| Ensemble | Lisa Marie Panagos | Replacement Performer |
+| Ensemble; Charlie Davenport | Cleve Asbury | Replacement Performer |
+| Ensemble; Charlie Davenport | Matt Allen | Replacement Performer |
+| Ensemble; Chief Sitting Bull | Jaymes Hodges | Replacement Performer |
+| Ensemble; Dolly Tate | Deanna Dys | Replacement Performer |
+| Ensemble; Foster Wilson; Pawnee Bill (Major Gordon Lillie) | Brian O'Brien | Replacement Performer |
+| Ensemble; Hoop Dancer | Jenifer Foote | Replacement Performer |
+| Ensemble; Messenger; Buffalo Bill (Col. William F. Cody); Chief Sitting Bull; Frank Butler | Tom Schmid | Replacement Performer |
+| Ensemble; Tommy Keeler | Rommy Sandhu | Replacement Performer |
+| Ensemble; Winnie Tate | Hollie Howard | Replacement Performer |
+| Ensemble; Winnie Tate | Kimberly Dawn Neumann | Replacement Performer |
+| Jessie Oakley; Nellie Oakley | Jewel Restaneo | Replacement Performer |
+| Little Jake | Jenny Rose Baker | Replacement Performer |
+| Little Jake | Blaire Restaneo | Replacement Performer |
+| Swing | Brian Shepard | Replacement Performer |
+| Winnie Tate | Alice Rietveld | Replacement Performer |
+| Winnie Tate | Kate Levering | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Nicholas Archer |
+| Conductor | Marvin Laird |
+| Incidental Music Arrangements | John McDaniel |
+| Music Orchestrator | Bruce Coughlin |
+| Musical Director | Marvin Laird |
+| Supervising Musical Director | John McDaniel |
+| Vocal Arrangements | John McDaniel |
 | associate conductor | Nicholas Archer |
 | lyricist | Irving Berlin |
 | musical director | Marvin Laird |
@@ -1341,6 +2155,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Patti D'Beck |
+| Choreographer | Graciela Daniele, Jeff Calhoun |
+| Director | Graciela Daniele |
 | associate choreographer | Patti D'Beck |
 | director | Graciela Daniele |
 
@@ -1348,6 +2165,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Angela Kahler, Kristian Kraai |
+| Assistant Lighting Design | Kevin Lawson |
+| Assistant Scenic Design | Daniel Kuchar, Klara Zieglerova |
+| Assistant Sound Design | JR Conklin |
+| Associate Costume Design | Scott Traugott |
+| Associate Lighting Design | Stan Pressner |
+| Associate Scenic Design | Larry Gruber |
+| Costume Design | William Ivey Long |
+| Hair Design | David Brian Brown |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | Tony Walton |
+| Sound Design | Tom Clark |
 | assistant costume designer | Kristain Kraal |
 | assistant lighting designer | Kevin Lawson |
 | assistant scenic designer | Klara Zieglerova |
@@ -1366,6 +2195,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Maggie Edelman |
+| Associate Company Manager | Henry Kolenko |
+| Associate Producer | Alecia Parker, Judith Ann Abrams |
+| Casting | Amy Schecter, Betsy Dollinger, Howard Meltzer, Howie Cherpakov, Stuart Howard |
+| Company Manager | J Anthony Magner, Michael Gill, Richard Biederman |
+| General Manager | Nina Lannan Associates |
+| National Press Representative | The Pete Sanders Group |
+| Press Representative | Bill Coyle, Glenna Freedman, Miguel Tuason, Pete Sanders |
+| Producer | Barry &amp; Fran Weissler, Hal Luftig, Irving Welzer, Kardana Productions, Michael Watt |
+| Producer, Kardana Productions | John N. Hart Jr. |
 | associate producer | Alecia Parker |
 | casting | Amy Schecter |
 | company manager | Michael Gill |
@@ -1378,6 +2218,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Arthur P Siccardi |
+| Production Stage Manager | Kristen Harris, Richard Hester |
+| Stage Manager | Jim Woolley, Lora K. Powell, Michelle Bosch, Richard Hester, Rick Steiger |
 | production manager | Arthur Siccardi |
 | production stage manager | Richard Hester |
 | stage manager | Jim Woolley |
@@ -1386,6 +2229,28 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Bill Ellison |
+| Bass Trombone/Tuba | Morris Kianuma |
+| Cello I | Clay C Ruede |
+| Cello II | Marisol Espada |
+| Concertmaster I/Stage Solo | Todd Reynolds |
+| Drums | Cubby O'Brien |
+| French Horn | Roger Wendt |
+| Guitar/Banjo | Ed Hamilton |
+| Percussion | Beth Ravin |
+| Tenor Trombone | Dale Kirkland |
+| Trumpet I (House Contractor) | Christian Jaudes |
+| Trumpet II | Joe Mosello |
+| Trumpet III | Larry Lunetta |
+| Violin II | Victor Schultz |
+| Violin III | Heidi Stubner |
+| Violin IV | Nina Simon |
+| Violin/Viola | Richard Clark |
+| Woodwinds I | Les Scott |
+| Woodwinds II | Mort Silver |
+| Woodwinds III | Kenneth Dybisz |
+| Woodwinds IV | Terrence Cook |
+| Woodwinds V | John Campo |
 | bass | William Ellison |
 | bass trombone/tuba | Morris Kianuma |
 | cello i | Clay Reude |
@@ -1412,6 +2277,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Long | Brian Russman, Karl Ruckdeschel |
+| Assistant to Mr. Walton | Daniela Salgado Galli, Joanie Schlafer, Joshua Sherman, Sonja Kloevekorn |
+| Circus Rigging & Special Effects | Chic Silber |
+| Dance Arrangements | Marvin Laird |
+| Dance Captain | Patti D'Beck |
+| Lyrics | Irving Berlin |
+| Moving Lights Programmer | Laura Frank |
+| Music | Irving Berlin |
+| Music Coordinator | John Monaco |
+| Music Copyist | Emily Grishman Music Preparation |
+| New Book/Additional Material | Peter Stone |
+| Original Book | Dorothy Fields, Herbert Fields |
+| Photographer | Junichi Takahashi |
+| Production Supervisor | Peter Lawrence |
+| Rehearsal Pianist | Matthew Sklar |
+| Synthesizer | Nicholas Archer |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Arthur P Siccardi |
 | assistant to mr. long | Brian Russman |
 | assistant to mr. walton | Joshua Sherman |
 | book revisions | Peter Stone |
@@ -1472,12 +2355,9 @@ On the ferry to the Governors Island match site, Dolly attempts to ruin Annie's 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

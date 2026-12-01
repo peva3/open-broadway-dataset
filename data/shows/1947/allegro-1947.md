@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1947-10-10"
       end: "1948-07-10"
@@ -520,7 +520,388 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Clarence Hall"
+      person_id: "pbp-clarencehall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nanette Vezina"
+      person_id: "83641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gay Lawrence"
+      person_id: "pbp-gaylawrence"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Davidia Stewart"
+      person_id: "pbp-davidiastewart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gean Tobin"
+      person_id: "pbp-geantobin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bernard Green"
+      person_id: "9606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clara Knox"
+      person_id: "18501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edward Weston"
+      person_id: "pbp-edwardweston"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jean Tachau"
+      person_id: "53771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Laverty"
+      person_id: "57957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Therese Miele"
+      person_id: "104284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrea Downing"
+      person_id: "4575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ralph Linn"
+      person_id: "91110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stanley Simmons"
+      person_id: "100957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Addie; Singer"
+      performer: "Patricia Bybell"
+      person_id: "86939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biology Professor; Principal; Singer"
+      performer: "Robert Byrn"
+      person_id: "93829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Professor; Singer"
+      performer: "David Collyer"
+      person_id: "21630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertram Woolhaven; Friend of Joey"
+      performer: "Ray Harrison"
+      person_id: "91530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sam Steen"
+      person_id: "98207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Herget"
+      person_id: "pbp-robertherget"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Maid"
+      performer: "Jean Houloose"
+      person_id: "53596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millie; Singer"
+      performer: "Julie Humphries"
+      person_id: "61194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dot; Singer"
+      performer: "Sylvia Karlton"
+      person_id: "102668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greek Professor; Singer"
+      performer: "Raymond Keast"
+      person_id: "91740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chemistry Professor; Singer"
+      performer: "William McCully"
+      person_id: "111145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Georgie"
+      performer: "Harrison Muller"
+      person_id: "43686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lansdale; Singer"
+      performer: "Lily Paget"
+      person_id: "67665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor; Minister; Singer"
+      performer: "Edward Platt"
+      person_id: "28211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mrs. Mulhouse"
+      performer: "Frances Rainer"
+      person_id: "34787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philosophy Professor; Singer"
+      performer: "Blake Ritter"
+      person_id: "11715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bicycle Boy"
+      performer: "Stanley Simmons"
+      person_id: "100957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buckley; Coach; Singer"
+      performer: "Wilson Smith"
+      person_id: "111897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cheer Leader; Dancer"
+      performer: "Sam Steen"
+      person_id: "98207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Miss Lipscomb; Shakespeare Student"
+      performer: "Susan Svetlik"
+      person_id: "102203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cheer Leader; Dancer"
+      performer: "Charles Tate"
+      person_id: "17040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mabel"
+      performer: "Evelyn Taylor"
+      person_id: "33016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Svetlik"
+      person_id: "102203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Friend of Joey"
+      performer: "Frank Westbrook"
+      person_id: "36082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Katrina Van Oss"
+      person_id: "62790"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hazel"
+      performer: "Patricia Barker"
+      person_id: "86918"
+      covers: null
+      start: null
+      end: null
+    - character: "Georgie"
+      performer: "Bill Bradley"
+      person_id: "11051"
+      covers: null
+      start: null
+      end: null
+    - character: "Buckley; Coach"
+      performer: "Robert Byrn"
+      person_id: "93829"
+      covers: null
+      start: null
+      end: null
+    - character: "Ned Brinker"
+      performer: "David Collyer"
+      person_id: "21630"
+      covers: null
+      start: null
+      end: null
+    - character: "Emily; Grandma Taylor; Marjorie Taylor"
+      performer: "Julie Humphries"
+      person_id: "61194"
+      covers: null
+      start: null
+      end: null
+    - character: "Addie"
+      performer: "Helen Hunter"
+      person_id: "45300"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph Taylor, Jr."
+      performer: "James Jewell"
+      person_id: "51716"
+      covers: null
+      start: null
+      end: null
+    - character: "Beulah; Jennie Brinker; Molly"
+      performer: "Sylvia Karlton"
+      person_id: "102668"
+      covers: null
+      start: null
+      end: null
+    - character: "Dot"
+      performer: "Christina Lind"
+      person_id: "17867"
+      covers: null
+      start: null
+      end: null
+    - character: "Brook Lansdale"
+      performer: "William McCully"
+      person_id: "111145"
+      covers: null
+      start: null
+      end: null
+    - character: "Beulah; Millie; Molly"
+      performer: "Mary O'Fallon"
+      person_id: "76153"
+      covers: null
+      start: null
+      end: null
+    - character: "Hazel"
+      performer: "Ruth Ostrander"
+      person_id: "97349"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Taylor; Marjorie Taylor"
+      performer: "Lily Paget"
+      person_id: "67665"
+      covers: null
+      start: null
+      end: null
+    - character: "Philosophy Professor"
+      performer: "Ralph Patterson"
+      person_id: "91149"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Townsend"
+      performer: "Robert Reeves"
+      person_id: "94719"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Bigby Denby; Minister"
+      performer: "Blake Ritter"
+      person_id: "11715"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Joseph Taylor"
+      performer: "Wilson Smith"
+      person_id: "111897"
+      covers: null
+      start: null
+      end: null
+    - character: "Jennie Brinker"
+      performer: "Katrina Van Oss"
+      person_id: "62790"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -544,6 +925,22 @@ people:
       role: "dance music arranger"
       name: "Trudi Rittman"
       person_id: "106244"
+    - department: "music"
+      role: "Musical Director"
+      name: "Salvatore Dell'Isola"
+      person_id: "98017"
+    - department: "music"
+      role: "Conductor"
+      name: "Salvatore Dell'Isola"
+      person_id: "98017"
+    - department: "music"
+      role: "Choral Director"
+      name: "Crane Calder"
+      person_id: "20015"
+    - department: "music"
+      role: "Director Of Choral Speech"
+      name: "Josephine Callan"
+      person_id: "pbp-josephinecallan"
     - department: "direction"
       role: "director"
       name: "Agnes De Mille"
@@ -556,6 +953,18 @@ people:
       role: "associate director"
       name: "Armina Marshall"
       person_id: "6666"
+    - department: "direction"
+      role: "Director"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Armina Marshall"
+      person_id: "6666"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -564,10 +973,37 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "Arthur Ross"
+      person_id: "89514"
+    - department: "design"
+      role: "Assistant Designer to Mrs. Ballard"
+      name: "Ellen Freeman"
+      person_id: "29928"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "assistant stage manager"
       name: "Glenn Scandur"
@@ -578,8 +1014,28 @@ people:
     - role: "production manager"
       name: "Jerome Whyte"
       person_id: "54862"
+    - role: "Production Manager"
+      name: "Jerome Whyte"
+      person_id: "90515"
+    - role: "Stage Manager"
+      name: "Herman Kantor"
+      person_id: "82735"
+    - role: "Stage Manager"
+      name: "Robert Calley"
+      person_id: "93844"
+    - role: "Assistant Stage Manager"
+      name: "Glenn Scandur"
+      person_id: "40994"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Davidia Stewart"
+      person_id: "pbp-davidiastewart"
+      character: "Dot"
+    - role: "Replacement Performer"
+      name: "Charlotte Howard"
+      person_id: "17317"
+      character: "Grandma Taylor; Marjorie Taylor"
 box_office:
   source: null
   first_week: null
@@ -609,11 +1065,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -636,7 +1090,7 @@ sources:
 
 # Allegro
 
-*Original musical · opened 10 October 1947 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 10 October 1947 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -650,11 +1104,12 @@ After a disastrous tryout in New Haven, Connecticut, the musical opened on Broad
 | --- | --- |
 | Opened | 1947-10-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-07-10 |
 | Performances | 315 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -666,13 +1121,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Addie | Patricia Bybell |
+| Addie; Singer | Patricia Bybell |
+| Bertram Woolhaven; Friend of Joey | Ray Harrison |
 | Beulah | Gloria Wills |
 | Bicycle Boy | Stanley Simmons |
+| Bicycle Boy | Stanley Simmons |
 | Bicycle Boy | "ii" Stanley Simmons |
+| Biology Professor; Principal; Singer | Robert Byrn |
 | Brook Lansdale | Stephen Chase |
 | Buckley | Wilson Smith |
+| Buckley; Coach; Singer | Wilson Smith |
 | Charlie Townsend | John Conte |
 | Cheer Leader | Charles Tate |
+| Cheer Leader; Dancer | Charles Tate |
+| Cheer Leader; Dancer | Sam Steen |
+| Chemistry Professor; Singer | William McCully |
 | Dancer | Edmund Howland |
 | Dancer | Frank Westbrook |
 | Dancer | James Barron |
@@ -684,14 +1147,23 @@ No pre-Broadway engagement recorded.
 | Dancer | Ralph Williams |
 | Dancer | Ruth Ostrander |
 | Dancer | Sam Steen |
+| Dancer; Friend of Joey | Frank Westbrook |
+| Dancer; Georgie | Harrison Muller |
+| Dancer; Mabel | Evelyn Taylor |
+| Dancer; Maid | Jean Houloose |
+| Dancer; Miss Lipscomb; Shakespeare Student | Susan Svetlik |
+| Dancer; Mrs. Mulhouse | Frances Rainer |
 | Doorman | Tom Perkins |
+| Dot; Singer | Sylvia Karlton |
 | Dr. Bigby Denby | Lawrence Fletcher |
 | Dr. Joseph Taylor | William Ching |
 | Emily | Lisa Kirk |
+| English Professor; Singer | David Collyer |
 | Friend of Joey | Ray Harrison |
 | Georgie | Harrison Muller |
 | Grandma Taylor | Muriel O'Malley |
 | Greek Professor | Raymond Keast |
+| Greek Professor; Singer | Raymond Keast |
 | Hazel | Kathryn Lee |
 | Jarman | Bill Bradley |
 | Jarman | Bill Bradley |
@@ -700,11 +1172,15 @@ No pre-Broadway engagement recorded.
 | Mabel | Evelyn Taylor |
 | Marjorie Taylor | Annamary Dickey |
 | Mayor | Edward Platt |
+| Mayor; Minister; Singer | Edward Platt |
+| Millie; Singer | Julie Humphries |
 | Molly | Katrina Van Oss |
 | Mrs. Lansdale | Lily Paget |
+| Mrs. Lansdale; Singer | Lily Paget |
 | Mrs. Mulhouse | Frances Rainer |
 | Ned Brinker | Paul Parks |
 | Philosophy Professor | Blake Ritter |
+| Philosophy Professor; Singer | Blake Ritter |
 | Principal | Robert Byrn |
 | Shakespeare Student | Susan Svetlik |
 | Singer | Sylvia Karlton |
@@ -735,17 +1211,65 @@ No pre-Broadway engagement recorded.
 | Singer | Robert Neukum |
 | Singer | Robert Reeves |
 | Singer | Ruth Vrana |
+| Unnamed role | Stanley Simmons |
+| Unnamed role | Susan Svetlik |
+| Unnamed role | Therese Miele |
+| Unnamed role | Clara Knox |
+| Unnamed role | Andrea Downing |
+| Unnamed role | Jean Tachau |
+| Unnamed role | John Laverty |
+| Unnamed role | Katrina Van Oss |
+| Unnamed role | Nanette Vezina |
+| Unnamed role | Ralph Linn |
+| Unnamed role | Bernard Green |
+| Unnamed role | Sam Steen |
+| Unnamed role | Clarence Hall |
+| Unnamed role | Davidia Stewart |
+| Unnamed role | Edward Weston |
+| Unnamed role | Gay Lawrence |
+| Unnamed role | Gean Tobin |
+| Unnamed role | Robert Herget |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Addie | Helen Hunter | Understudy/Swing |
+| Beulah; Jennie Brinker; Molly | Sylvia Karlton | Understudy/Swing |
+| Beulah; Millie; Molly | Mary O'Fallon | Understudy/Swing |
+| Brook Lansdale | William McCully | Understudy/Swing |
+| Buckley; Coach | Robert Byrn | Understudy/Swing |
+| Charlie Townsend | Robert Reeves | Understudy/Swing |
+| Dot | Christina Lind | Understudy/Swing |
+| Dr. Bigby Denby; Minister | Blake Ritter | Understudy/Swing |
+| Dr. Joseph Taylor | Wilson Smith | Understudy/Swing |
+| Emily; Grandma Taylor; Marjorie Taylor | Julie Humphries | Understudy/Swing |
+| Georgie | Bill Bradley | Understudy/Swing |
+| Grandma Taylor; Marjorie Taylor | Lily Paget | Understudy/Swing |
+| Hazel | Patricia Barker | Understudy/Swing |
+| Hazel | Ruth Ostrander | Understudy/Swing |
+| Jennie Brinker | Katrina Van Oss | Understudy/Swing |
+| Joseph Taylor, Jr. | James Jewell | Understudy/Swing |
+| Ned Brinker | David Collyer | Understudy/Swing |
+| Philosophy Professor | Ralph Patterson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dot | Davidia Stewart | Replacement Performer |
+| Grandma Taylor; Marjorie Taylor | Charlotte Howard | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Crane Calder |
+| Conductor | Salvatore Dell'Isola |
+| Director Of Choral Speech | Josephine Callan |
+| Musical Director | Salvatore Dell'Isola |
 | choral director | Crane Calder |
 | composer | Richard Rodgers |
 | dance music arranger | Trudi Rittman |
@@ -756,6 +1280,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Armina Marshall |
+| Choreographer | Agnes de+Mille |
+| Director | Agnes de+Mille |
 | associate director | Armina Marshall |
 | director | Agnes De Mille |
 | director/choreographer | Agnes de+Mille |
@@ -764,6 +1291,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer to Mr. Mielziner | Arthur Ross, John Harvey |
+| Assistant Designer to Mrs. Ballard | Ellen Freeman |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | lighting designer | Jo Mielziner |
 
@@ -771,6 +1303,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Casting | Sherlee Weingarten |
+| Casting | John Fearnley |
+| Company Manager | Peter Davis |
+| Press Representative | Joseph Heidt |
+| Producer | The Theatre Guild |
 | casting | John Fearnley |
 | company manager | Peter Davis |
 | press representative | Joseph Heidt |
@@ -780,6 +1317,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Glenn Scandur |
+| Production Manager | Jerome Whyte |
+| Stage Manager | Herman Kantor, Robert Calley |
 | assistant stage manager | Glenn Scandur |
 | production manager | Jerome Whyte |
 | stage manager | Herman Kantor |
@@ -792,6 +1332,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Music Contractor | Sol Gusikoff |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | assistant to miss de mille | Dania Krupska |
 | assistant to mr. rodgers | Margot Hopkins |
 | bookwriter | Oscar Hammerstein II |
@@ -825,14 +1370,13 @@ Joe accepts the job, and sadly leaves his father.  He soon finds himself ministe
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-24"
-  closing: null
+  closing: "1930-04-12"
 counts:
   previews: null
   performances: 0
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1930-03-24"
-      end: null
+      end: "1930-04-12"
       note: null
   pre_broadway:
     flagged: false
@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Chicago Civic Shakespeare Society"
+      person_id: "pbp-chicagocivicshakespearesociety"
   crew: []
   orchestra: []
   replacements: []
@@ -75,7 +78,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -98,7 +100,7 @@ sources:
 
 # As You Like It
 
-*Revival play · opened 24 March 1930 at the Shubert Theatre (Broadway), New York*
+*Revival play · opened 24 March 1930 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -106,12 +108,13 @@ sources:
 | --- | --- |
 | Opened | 1930-03-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-04-12 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -124,6 +127,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -141,6 +148,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Chicago Civic Shakespeare Society |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -155,6 +163,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
@@ -175,7 +184,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-08-03"
   opening: "1981-08-06"
   closing: "1981-09-05"
 counts:
-  previews: null
+  previews: 8
   performances: 36
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Ellen; Sally"
+      performer: "Claiborne Cary"
+      person_id: "18310"
+      covers: null
+      start: null
+      end: null
+    - character: "Florrie; Mae"
+      performer: "Chevi Colton"
+      person_id: "17579"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Director"
       name: "Gene Saks"
       person_id: "38031"
     - department: "design"
@@ -103,15 +119,46 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair Design"
+      name: "John D Quaglia"
+      person_id: "57215"
   producers:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "20th Century Fox"
+      person_id: "82"
   crew:
     - role: "production stage manager"
       name: "Martin Herzer"
       person_id: "75273"
     - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+    - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -145,12 +192,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -176,7 +220,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1981-08-06 |
-| Previewed from | — |
+| Previewed from | 1981-08-03 |
+| Previews | 8 |
 | Closed | 1981-09-05 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -204,7 +249,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ellen; Sally | Claiborne Cary | Understudy/Swing |
+| Florrie; Mae | Chevi Colton | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -214,12 +266,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
 | director | Gene Saks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair Design | John D Quaglia |
+| Lighting Design | Richard Nelson |
+| Scenic Design | William Ritman |
 | costume designer | Jane Greenwood |
 | hair designer | John D Quaglia |
 | lighting designer | Richard Nelson |
@@ -229,6 +286,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| General Manager | Max Allentuck |
+| General Press Representative | Bill Evans &amp; Associates, Howard Atlee, Sandra Manley |
+| Producer | 20th Century Fox, James M Nederlander, Terry Allen Kramer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Max Allentuck |
 | general press representative | Bill Evans +Associates |
@@ -238,6 +299,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Herzer |
+| Stage Manager | Wayne Carson |
 | production stage manager | Martin Herzer |
 | stage manager | Wayne Carson |
 
@@ -249,6 +312,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Technical Supervisor | Arthur P Siccardi |
+| Writer | George Furth |
 | playwright | George Furth |
 | production photographer | Martha Swope |
 | technical supervisor | Arthur Siccardi |
@@ -273,8 +339,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -282,7 +346,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

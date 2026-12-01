@@ -114,12 +114,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hank Parson"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Donahue"
+      performer: "William Biff McGuire"
+      person_id: "110256"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Hume Cronyn"
+      person_id: "47793"
+    - department: "direction"
+      role: "Director"
       name: "Hume Cronyn"
       person_id: "47793"
     - department: "design"
@@ -130,8 +148,19 @@ people:
       role: "scenic designer"
       name: "Richard Sylbert"
       person_id: "93185"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Sylbert"
+      person_id: "93185"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
+      name: "Hope Abelson"
+      person_id: "47223"
+    - role: "Producer"
       name: "Hope Abelson"
       person_id: "47223"
   crew:
@@ -141,6 +170,12 @@ people:
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "Production Stage Manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Stage Manager"
+      name: "Jack Betts"
+      person_id: "50080"
   orchestra: []
   replacements: []
 box_office:
@@ -204,6 +239,7 @@ sources:
 | --- | --- |
 | Opened | 1957-10-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-10-26 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -224,10 +260,12 @@ No pre-Broadway engagement recorded.
 | Finney | Graham Jarvis |
 | Gottfried Roth | Eduard Franz |
 | Hank Parson | Karl Malden |
+| Hank Parson | Karl Malden |
 | Harvey Robbins | Richard Robbins |
 | Jackie Parson | Kevin Drohan |
 | Madeline Robbins | Helen Shields |
 | Martin Donahue | Biff McGuire |
+| Martin Donahue | William Biff McGuire |
 | Perry Hall | Lloyd Richards |
 | Roger Parson | Nicholas Pryor |
 | Sally Parson | Phyllis Love |
@@ -238,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,12 +288,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hume Cronyn |
 | director | Hume Cronyn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Scenic Design | Richard Sylbert |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Richard Sylbert |
 
@@ -259,6 +304,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Chandos Sweet |
+| General Manager | Charles Mooney |
+| Press Representative | David Powers, Harvey B Sabinson |
+| Producer | Hope Abelson |
 | advertising | Ingram Ash |
 | company manager | Chandos Sweet |
 | general manager | Charles Mooney |
@@ -269,6 +319,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Porter Van Zandt |
+| Stage Manager | Jack Betts |
 | production stage manager | Porter Van Zandt |
 | stage manager | Jack Betts |
 
@@ -280,6 +332,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Molly Day Thacher |
 | production assistant | Susan Roy |
 
 ## Box Office

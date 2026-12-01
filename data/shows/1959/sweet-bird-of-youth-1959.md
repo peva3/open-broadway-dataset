@@ -191,7 +191,27 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Rip Torn"
+      person_id: "93428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man in Bar"
+      performer: "Duke Farley"
+      person_id: "pbp-dukefarley"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Princess Kosmonopolis"
+      performer: "M'el Dowd"
+      person_id: "70546"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -199,8 +219,16 @@ people:
       role: "composer (incidental music)"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "direction"
       role: "director"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Director"
       name: "Elia Kazan"
       person_id: "29305"
     - department: "design"
@@ -215,8 +243,31 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Associate Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Hugh Hardy"
+      person_id: "47673"
   producers:
     - role: "producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
       name: "Cheryl Crawford"
       person_id: "17495"
   crew:
@@ -226,8 +277,57 @@ people:
     - role: "stage manager"
       name: "Guy Thomajan"
       person_id: "42386"
+    - role: "Stage Manager"
+      name: "Guy Edward Thomajan"
+      person_id: "pbp-guyedwardthomajan"
+    - role: "Stage Manager"
+      name: "Bernard Pollack"
+      person_id: "9666"
+    - role: "Stage Manager"
+      name: "Edward Shelton"
+      person_id: "pbp-edwardshelton"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Norman Burton"
+      person_id: "pbp-normanburton"
+      character: "Bud"
+    - role: "Replacement Performer"
+      name: "Duke Farley"
+      person_id: "pbp-dukefarley"
+      character: "Hatcher"
+    - role: "Replacement Performer"
+      name: "Anne Ramsey"
+      person_id: "pbp-anneramsey"
+      character: "Maid"
+    - role: "Replacement Performer"
+      name: "Kip McArdle"
+      person_id: "63900"
+      character: "Miss Lucy"
+    - role: "Replacement Performer"
+      name: "Jack Betts"
+      person_id: "50080"
+      character: "Page"
+    - role: "Replacement Performer"
+      name: "Hack Rightor"
+      person_id: "42834"
+      character: "Scotty"
+    - role: "Replacement Performer"
+      name: "Glenn Stensel"
+      person_id: "41001"
+      character: "Stuff"
+    - role: "Replacement Performer"
+      name: "John Karlen"
+      person_id: "57860"
+      character: "Tom Junior"
+    - role: "Replacement Performer"
+      name: "Robert Readick"
+      person_id: "94711"
+      character: "Tom Junior"
+    - role: "Replacement Performer"
+      name: "Patricia Sales"
+      person_id: "pbp-patriciasales"
+      character: "Violet"
 box_office:
   source: null
   first_week: null
@@ -302,11 +402,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -344,6 +442,7 @@ Sweet Bird of Youth originated around 1956 as two plays: a two-character version
 | --- | --- |
 | Opened | 1959-03-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-01-30 |
 | Performances | 375 |
 | Intermissions | 0 |
@@ -374,6 +473,7 @@ No pre-Broadway engagement recorded.
 | Man in Bar | Farley |
 | Man in Bar | Kenneth Blake |
 | Man in Bar | Ron Harper |
+| Man in Bar | Duke Farley |
 | Miss Lucy | Madeleine Sherwood |
 | Page | Glenn Stensel |
 | Princess Kosmonopolis | Geraldine Page |
@@ -381,30 +481,55 @@ No pre-Broadway engagement recorded.
 | Scotty | Charles McDaniel |
 | Stuff | Bruce Dern |
 | Tom Junior | Rip Torn |
+| Unnamed role | Rip Torn |
 | Violet | Monica May |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Princess Kosmonopolis | M'el Dowd | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bud | Norman Burton | Replacement Performer |
+| Hatcher | Duke Farley | Replacement Performer |
+| Maid | Anne Ramsey | Replacement Performer |
+| Miss Lucy | Kip McArdle | Replacement Performer |
+| Page | Jack Betts | Replacement Performer |
+| Scotty | Hack Rightor | Replacement Performer |
+| Stuff | Glenn Stensel | Replacement Performer |
+| Tom Junior | John Karlen | Replacement Performer |
+| Tom Junior | Robert Readick | Replacement Performer |
+| Violet | Patricia Sales | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | director | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Hugh Hardy |
+| Associate Designer to Mr. Mielziner | John Harvey |
+| Costume Design | Anna Hill Johnstone |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant scenic designer | Hugh Hardy |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Jo Mielziner |
@@ -413,6 +538,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Company Manager | James Awe |
+| General Manager | Robert Rapport |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Cheryl Crawford |
 | advertising | Fred Golden |
 | company manager | James Awe |
 | general manager | Robert Rapport |
@@ -423,6 +553,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Bernard Pollack, Edward Shelton, Guy Edward Thomajan |
 | production stage manager | David Pardoll |
 | stage manager | Guy Thomajan |
 
@@ -434,6 +565,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costumes for Miss Page created by | Theoni V Aldredge |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -467,13 +600,12 @@ Using Alexandra's car and funds, Chance tries to prove to the town that he is a 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

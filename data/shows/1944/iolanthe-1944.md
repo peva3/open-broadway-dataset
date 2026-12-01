@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1944-02-22"
-  closing: null
+  closing: "1944-03-26"
 counts:
   previews: null
   performances: 6
@@ -23,7 +23,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1944-02-22"
-      end: null
+      end: "1944-03-26"
       note: null
   pre_broadway:
     flagged: false
@@ -356,7 +356,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -386,12 +385,13 @@ sources:
 | --- | --- |
 | Opened | 1944-02-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1944-03-26 |
 | Performances | 6 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -446,6 +446,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -502,7 +506,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

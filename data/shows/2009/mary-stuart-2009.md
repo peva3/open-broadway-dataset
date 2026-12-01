@@ -13,8 +13,8 @@ dates:
   opening: "2009-04-19"
   closing: "2009-08-16"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 137
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -135,7 +135,78 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Courtier, Officer and Others"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Officer and Others; O'Kelly"
+      performer: "Adam Greer"
+      person_id: "782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Officer and Others"
+      performer: "Guy Paul"
+      person_id: "42363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Aubespine; Melvil"
+      performer: "Michael Rudko"
+      person_id: "79133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir WiIliam Davison"
+      performer: "Robert Stanton"
+      person_id: "94836"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Count Aubespine; Courtier, Officer and Others; Earl of Leicester; Melvil; O'Kelly"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth; Hanna Kennedy"
+      performer: "Monique Fowler"
+      person_id: "81675"
+      covers: null
+      start: null
+      end: null
+    - character: "Mortimer; Sir WiIliam Davison"
+      performer: "Adam Greer"
+      person_id: "782"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Burleigh; Sir Amias Paulet"
+      performer: "Guy Paul"
+      person_id: "42363"
+      covers: null
+      start: null
+      end: null
+    - character: "Earl of Shrewsbury"
+      performer: "Michael Rudko"
+      person_id: "79133"
+      covers: null
+      start: null
+      end: null
+    - character: "Hanna Kennedy; Mary Stuart"
+      performer: "Jacqueline Antaramian"
+      person_id: "50925"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -155,6 +226,22 @@ people:
       role: "fight director"
       name: "Tom Schall"
       person_id: "105601"
+    - department: "direction"
+      role: "Director"
+      name: "Phyllida Lloyd"
+      person_id: "89994"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Seth Sklar Heyn"
+      person_id: "99351"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Eric Schnall"
+      person_id: "31247"
     - department: "design"
       role: "costume designer"
       name: "Anthony Ward"
@@ -187,6 +274,50 @@ people:
       role: "associate lighting designer"
       name: "Philip S Rosenberg"
       person_id: "89837"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Hair Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jeremy Lee"
+      person_id: "54741"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Luc Verschueren"
+      person_id: "69730"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
@@ -194,11 +325,62 @@ people:
     - role: "producer (original)"
       name: "The Donmar Warehouse"
       person_id: "103741"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Caro Newling"
+      person_id: "pbp-caronewling"
+    - role: "Producer"
+      name: "Neal Street Productions"
+      person_id: "84020"
+    - role: "Producer"
+      name: "Matthew Byam Shaw"
+      person_id: "76670"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Jean Doumanian"
+      person_id: "pbp-jeandoumanian"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "David Binder"
+      person_id: "pbp-davidbinder"
+    - role: "Producer"
+      name: "CarlWend Productions"
+      person_id: "pbp-carlwendproductions"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
   crew:
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
     - role: "stage manager"
+      name: "Brandon Kahn"
+      person_id: "12658"
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Stage Manager"
       name: "Brandon Kahn"
       person_id: "12658"
   orchestra: []
@@ -437,10 +619,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -471,8 +651,9 @@ sources:
 | --- | --- |
 | Opened | 2009-04-19 |
 | Previewed from | 2009-03-30 |
+| Previews | 22 |
 | Closed | 2009-08-16 |
-| Performances | unknown |
+| Performances | 137 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
@@ -487,9 +668,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Count Aubespine | Michael Rudko |
+| Count Aubespine; Melvil | Michael Rudko |
 | Courtier, Officer and other roles | Tony Carlin |
 | Courtier, Officer and other roles | Guy Paul |
 | Courtier, Officer and other roles | Adam Greer |
+| Courtier, Officer and Others | Tony Carlin |
+| Courtier, Officer and Others | Guy Paul |
+| Courtier, Officer and Others; O'Kelly | Adam Greer |
 | Earl of Leicester | John Benjamin Hickey |
 | Earl of Shrewsbury | Brian Murray |
 | Elizabeth | Harriet Walter |
@@ -500,13 +685,25 @@ No pre-Broadway engagement recorded.
 | Mary Stuart | Janet McTeer |
 | Mortimer | Chandler Williams |
 | Sir Amias Paulet | Michael Countryman |
+| Sir WiIliam Davison | Robert Stanton |
 | Sir William Davison | Robert Stanton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Count Aubespine; Courtier, Officer and Others; Earl of Leicester; Melvil; O'Kelly | Tony Carlin | Understudy/Swing |
+| Earl of Shrewsbury | Michael Rudko | Understudy/Swing |
+| Elizabeth; Hanna Kennedy | Monique Fowler | Understudy/Swing |
+| Hanna Kennedy; Mary Stuart | Jacqueline Antaramian | Understudy/Swing |
+| Lord Burleigh; Sir Amias Paulet | Guy Paul | Understudy/Swing |
+| Mortimer; Sir WiIliam Davison | Adam Greer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -516,6 +713,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Seth Sklar Heyn |
+| Director | Phyllida Lloyd |
+| Fight Director | Thomas Schall |
+| Marketing Director | Eric Schnall |
 | assistant director | Seth Sklar Heyn |
 | director | Phyllida Lloyd |
 | director of marketing | Eric Schnall |
@@ -525,6 +726,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Daryl A Stone |
+| Associate Hair Design | Luc Verschueren |
+| Associate Lighting Design | Jake DeGroot, Philip S Rosenberg |
+| Associate Scenic Design | Christine Peters |
+| Associate Sound Design | Jeremy Lee |
+| Costume Design | Anthony Ward |
+| Hair Design | Campbell Young Associates |
+| Lighting Design | Hugh Vanstone |
+| Scenic Design | Anthony Ward |
+| Sound Design | Paul Arditti |
 | associate costume designer | Daryl Stone |
 | associate hair designer | Luc Verschueren |
 | associate lighting designer | Philip S Rosenberg |
@@ -538,6 +749,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Daniel Swee |
+| Company Manager | Sean Free |
+| Donmar Warehouse Casting | Anne McNulty |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jim Byk, Rachel Stange |
+| Producer | Arielle Tepper, Barbara Whitman, CarlWend Productions, Caro Newling, Chase Mishkin, Daryl Roth, David Binder, Debra Black, James L Nederlander, Jean Doumanian, Matthew Byam Shaw, Neal Street Productions, Ruth Hendel, Scott M. Delman, Spring Sirkin |
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
 | casting (uk) | Anne McNulty |
@@ -551,6 +769,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | Brandon Kahn |
 | production stage manager | Barclay Stiff |
 | stage manager | Brandon Kahn |
 
@@ -562,6 +782,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptor | Peter Oswald |
+| Dialect Coach | Kate Wilson |
+| Originating Theatre | The Donmar Warehouse |
+| Playwright | Friedrich Schiller |
+| Production Photographer | Joan Marcus |
+| Technical Supervisor | Aurora Productions |
 | adaptation | Peter Oswald |
 | dialect coach | Kate Wilson |
 | playwright | Friedrich Schiller |
@@ -612,13 +838,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

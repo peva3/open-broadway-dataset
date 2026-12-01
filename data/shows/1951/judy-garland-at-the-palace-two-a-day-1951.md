@@ -7,18 +7,23 @@ aliases: []
 show_type: "concert"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1951-10-16"
-  closing: null
+  closing: "1952-02-24"
 counts:
   previews: null
   performances: 266
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Palace Theatre"
+      city: "New York"
+      start: "1951-10-16"
+      end: "1952-02-24"
+      note: null
   pre_broadway:
     flagged: false
     engagements: []
@@ -69,14 +74,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "theatre-unknown"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -97,7 +99,7 @@ sources:
 
 # Judy Garland at the Palace 'Two=A-Day'
 
-*Original concert · opened 16 October 1951 at the venue unknown*
+*Original concert · opened 16 October 1951 at the Palace Theatre, New York*
 
 ## Run
 
@@ -105,12 +107,13 @@ sources:
 | --- | --- |
 | Opened | 1951-10-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1952-02-24 |
 | Performances | 266 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | unknown |
-| Status | open-ended |
+| Broadway theatre | Palace Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -127,6 +130,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -174,9 +181,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -186,7 +191,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `theatre-unknown`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

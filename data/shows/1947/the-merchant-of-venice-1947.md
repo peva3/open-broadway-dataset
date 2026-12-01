@@ -249,6 +249,7 @@ The play contains two famous speeches, that of Shylock, "Hath not a Jew eyes?" o
 | --- | --- |
 | Opened | 1947-02-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-03-06 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -288,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-05-08"
-  closing: null
+  closing: "1933-06-10"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1933-05-08"
-      end: null
+      end: "1933-06-10"
       note: null
   pre_broadway:
     flagged: false
@@ -129,14 +129,25 @@ people:
       role: "director (staging)"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "design"
       role: "scenic designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -173,7 +184,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -203,12 +213,13 @@ sources:
 | --- | --- |
 | Opened | 1933-05-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-06-10 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -238,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,18 +261,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -272,6 +290,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the Italian) | Luigi Chiarelli |
+| Writer | W Somerset Maugham |
 | playwright | W Somerset Maugham |
 
 ## Box Office
@@ -292,7 +312,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -13,8 +13,8 @@ dates:
   opening: "2018-08-13"
   closing: "2018-09-16"
 counts:
-  previews: null
-  performances: 0
+  previews: 30
+  performances: 40
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -184,14 +184,180 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bart Vickers"
+      performer: "Jay Klaitz"
+      person_id: "53300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rummesh \"Robbie\" Patel"
+      performer: "Manu Narayan"
+      person_id: "71899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ricky Bling"
+      performer: "Sawyer Nunes"
+      person_id: "98893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sully Sullivan"
+      performer: "Paul Whitty"
+      person_id: "88090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dani Franco"
+      performer: "Kelli Barrett"
+      person_id: "63054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tygen Billows"
+      performer: "Brandon Williams"
+      person_id: "12677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ritchie Lorenzo"
+      performer: "Garth Kravits"
+      person_id: "37665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxanne Velasco"
+      performer: "Tamika Lawrence"
+      person_id: "103010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tawney Truebody; Ensemble"
+      performer: "Becca Kotte"
+      person_id: "8962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billie Franco"
+      performer: "Noa Solorio"
+      person_id: "85050"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Billie Franco"
+      performer: "Lindsey Brett Carothers"
+      person_id: "67868"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bart Vickers; Tygen Billows; Ritchie Lorenzo"
+      performer: "Scott Richard Foster"
+      person_id: "99043"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Sharon Papadopoulos; Dani Franco"
+      performer: "Jenny Hill"
+      person_id: "54656"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ricky Bling"
+      performer: "Ian Ward"
+      person_id: "47967"
+      covers: null
+      start: null
+      end: null
+    - character: "Mitch Papadopoulos; Sully Sullivan"
+      performer: "Rob Marnell"
+      person_id: "93608"
+      covers: null
+      start: null
+      end: null
+    - character: "Rummesh \"Robbie\" Patel"
+      performer: "Nehal Joshi"
+      person_id: "84087"
+      covers: null
+      start: null
+      end: null
+    - character: "Dani Franco"
+      performer: "Becca Kotte"
+      person_id: "8962"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxanne Velasco"
+      performer: "Jasmin Richardson"
+      person_id: "53099"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Sonny Paladino"
+      person_id: "100565"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Mark Allen"
+      person_id: "74562"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Sonny Paladino"
+      person_id: "100565"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Sonny Paladino"
+      person_id: "100565"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Sonny Paladino"
+      person_id: "100565"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Sonny Paladino"
+      person_id: "100565"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Doug Katsaros"
+      person_id: "25589"
     - department: "direction"
       role: "director"
       name: "John Rando"
       person_id: "58401"
+    - department: "direction"
+      role: "Director"
+      name: "John Rando"
+      person_id: "58401"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Chris Bailey"
+      person_id: "pbp-chrisbailey"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Dan Barron"
+      person_id: "pbp-danbarron"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Beth Crandall"
+      person_id: "pbp-bethcrandall"
     - department: "design"
       role: "set designer"
       name: "Derek McLane"
@@ -208,6 +374,58 @@ people:
       role: "lighting designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Hair/Wig and Makeup Design"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Adam Karavatakis"
+      person_id: "pbp-adamkaravatakis"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Steven Rotramel"
+      person_id: "pbp-stevenrotramel"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarafina Bush"
+      person_id: "pbp-sarafinabush"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Kevin Kennedy"
+      person_id: "pbp-kevinkennedy"
+    - department: "design"
+      role: "Associate Hair and Makeup Designer"
+      name: "Brittany Hartman"
+      person_id: "13025"
+    - department: "design"
+      role: "Assistant Wig & Hair Designer"
+      name: "Stephanie Tomey"
+      person_id: "pbp-stephanietomey"
   producers:
     - role: "associate producer"
       name: "Brian Cromwell Smith"
@@ -215,9 +433,137 @@ people:
     - role: "producer"
       name: "Jim Wagstaffe"
       person_id: "55583"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Roy Putrino"
+      person_id: "pbp-royputrino"
+    - role: "Producer"
+      name: "Scott Abrams"
+      person_id: "pbp-scottabrams"
+    - role: "Producer"
+      name: "Diego Kolankowsky"
+      person_id: "pbp-diegokolankowsky"
+    - role: "Producer"
+      name: "Rob Kolson"
+      person_id: "pbp-robkolson"
+    - role: "Producer"
+      name: "Sandi Moran"
+      person_id: "pbp-sandimoran"
+    - role: "Producer"
+      name: "Carl Daikeler"
+      person_id: "pbp-carldaikeler"
+    - role: "Producer"
+      name: "Broadway Strategic Return Fund"
+      person_id: "pbp-broadwaystrategicreturnfund"
+    - role: "Producer"
+      name: "Radical Ars Productions"
+      person_id: "pbp-radicalarsproductions"
+    - role: "Producer"
+      name: "H. Richard Hopper"
+      person_id: "pbp-hrichardhopper"
+    - role: "Producer"
+      name: "Marie Barton Stevenson"
+      person_id: "pbp-mariebartonstevenson"
+    - role: "Producer"
+      name: "Richard Roth"
+      person_id: "pbp-richardroth"
+    - role: "Producer"
+      name: "Brian Cromwell Smith"
+      person_id: "12826"
+    - role: "Producer"
+      name: "Marguerite Steed Hoffman"
+      person_id: "pbp-margueritesteedhoffman"
+    - role: "Producer"
+      name: "Networks Presentations"
+      person_id: "pbp-networkspresentations"
+    - role: "Producer"
+      name: "Gary Nelson"
+      person_id: "pbp-garynelson"
+    - role: "Producer"
+      name: "Darrell Hankey/Trevor Coates/Ladybug Productions"
+      person_id: "pbp-darrellhankeytrevorcoatesladybugproductions"
+    - role: "Producer"
+      name: "Jim Wagstaffe/Laura Z. Barket/Tamar Tolchin"
+      person_id: "pbp-jimwagstaffelaurazbarkettamartolchin"
+    - role: "Producer"
+      name: "Witzend Productions/David Bryant/Drowos Sunshine"
+      person_id: "pbp-witzendproductionsdavidbryantdrowossunshine"
+    - role: "Producer"
+      name: "Judith Manocherian/John McGrain/Steve Reynolds"
+      person_id: "pbp-judithmanocherianjohnmcgrainstevereynolds"
+    - role: "Producer"
+      name: "The Harbert Family/Keith Cromwell/Red Mountain Theatre Company"
+      person_id: "pbp-theharbertfamilykeithcromwellredmountaintheatrecompany"
+    - role: "Producer"
+      name: "Douglas K. Atamian/Rich Battista/Gitta Jacobs"
+      person_id: "pbp-douglaskatamianrichbattistagittajacobs"
+    - role: "Producer"
+      name: "Frederic J. Siegel/BF Investments/Sean Attebury"
+      person_id: "pbp-fredericjsiegelbfinvestmentsseanattebury"
+    - role: "Producer"
+      name: "Dr. Mojgan Fajiram/Pourrat Monahemi/Grossman-Palamara Productions"
+      person_id: "pbp-drmojganfajirampourratmonahemigrossmanpalamaraproductions"
+    - role: "Producer"
+      name: "The Town of Sayreville, New Jersey"
+      person_id: "pbp-thetownofsayrevillenewjersey"
+    - role: "Associate Producer"
+      name: "Kayla Greenspan"
+      person_id: "62916"
+    - role: "Associate Producer"
+      name: "Valerie Novakoff"
+      person_id: "106619"
+  crew:
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Cherie B. Tay"
+      person_id: "pbp-cheriebtay"
+    - role: "Assistant Stage Manager"
+      name: "Kelly A Martindale"
+      person_id: "63068"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Sonny Paladino"
+      person_id: "100565"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Joe Bergamini"
+      person_id: "pbp-joebergamini"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Justin Rothberg"
+      person_id: "pbp-justinrothberg"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Aurélien Budynek"
+      person_id: "pbp-aurelienbudynek"
+      chair: null
+    - instrument: "Bass"
+      performer: "Winston Roye"
+      person_id: "112047"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Scott Richard Foster"
+      person_id: "99043"
+      character: "Ensemble"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-07-22"
@@ -291,12 +637,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -332,8 +674,9 @@ Gettin' the Band Back Together is a musical with music and lyrics by Mark Allen 
 | --- | --- |
 | Opened | 2018-08-13 |
 | Previewed from | 2018-07-18 |
+| Previews | 30 |
 | Closed | 2018-09-16 |
-| Performances | unknown |
+| Performances | 40 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
@@ -348,8 +691,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bart | Jay Klaitz |
+| Bart Vickers | Jay Klaitz |
 | Billie | Noa Solorio |
+| Billie Franco | Noa Solorio |
 | Dani | Kelli Barrett |
+| Dani Franco | Kelli Barrett |
 | Dr. Rummesh "Robbie" Patel | Manu Narayan |
 | Ensemble | Tad Wilson |
 | Ensemble | J Elaine Marcos |
@@ -363,33 +709,78 @@ No pre-Broadway engagement recorded.
 | Performer | Lindsey Brett Carothers |
 | Performer | Scott Richard Foster |
 | Ricky | Sawyer Nunes |
+| Ricky Bling | Sawyer Nunes |
 | Ritchie | Garth Kravits |
+| Ritchie Lorenzo | Garth Kravits |
+| Roxanne Velasco | Tamika Lawrence |
 | Roxy | Tamika Lawrence |
+| Rummesh "Robbie" Patel | Manu Narayan |
 | Sharon Papadopolous | Marilu Henner |
 | Sully | Paul Whitty |
+| Sully Sullivan | Paul Whitty |
 | Tawney | Becca Kotte |
+| Tawney Truebody; Ensemble | Becca Kotte |
 | Tygen | Brandon Williams |
+| Tygen Billows | Brandon Williams |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dani Franco | Becca Kotte | Understudy/Swing |
+| Mitch Papadopoulos; Sully Sullivan | Rob Marnell | Understudy/Swing |
+| Roxanne Velasco | Jasmin Richardson | Understudy/Swing |
+| Rummesh "Robbie" Patel | Nehal Joshi | Understudy/Swing |
+| Swing; Bart Vickers; Tygen Billows; Ritchie Lorenzo | Scott Richard Foster | Understudy/Swing |
+| Swing; Billie Franco | Lindsey Brett Carothers | Understudy/Swing |
+| Swing; Ricky Bling | Ian Ward | Understudy/Swing |
+| Swing; Sharon Papadopoulos; Dani Franco | Jenny Hill | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Scott Richard Foster | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Conductor | Kevin Ramessar |
+| Conductor | Sonny Paladino |
+| Dance Music Arrangements | Sonny Paladino |
+| Incidental Music | Sonny Paladino |
+| Orchestrations | Doug Katsaros, Sonny Paladino |
+| Vocal Arrangements | Mark Allen, Sonny Paladino |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Beth Crandall |
+| Associate Director | Dan Barron |
+| Choreographer | Chris Bailey |
+| Director | John Rando |
 | director | John Rando |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sarafina Bush |
+| Assistant Wig & Hair Designer | Stephanie Tomey |
+| Associate Costume Designer | Steven Rotramel |
+| Associate Hair and Makeup Designer | Brittany Hartman |
+| Associate Lighting Designer | Aaron Porter |
+| Associate Scenic Designer | Adam Karavatakis |
+| Associate Sound Designer | David Patridge, Kevin Kennedy |
+| Costume Design | Emily Rebholz |
+| Hair/Wig and Makeup Design | J Jared Janas |
+| Lighting Design | Ken Billington |
+| Scenic Design | Derek McLane |
+| Sound Design | John Shivers |
 | costume designer | Emily Rebholz |
 | lighting designer | Ken Billington |
 | set designer | Derek McLane |
@@ -399,21 +790,56 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Marketing | DTE Agency |
+| Advertising/Marketing | AKA |
+| Assistant Company Manager | Andrew Lieberman |
+| Associate General Manager | Robert E. Schneider |
+| Associate Producer | Kayla Greenspan, Valerie Novakoff |
+| Casting | Ally Beans, Daryl Eisenberg, Eisenberg/Beans Casting |
+| Company Manager | Margaret Skoglund |
+| Digital Advertising & Interactive | ARTHOUSE |
+| General Manager | DTE Management, Ryan Conway |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Imani Punch, Jackie Green |
+| Producer | Brian Cromwell Smith, Broadway Strategic Return Fund, Carl Daikeler, Darrell Hankey/Trevor Coates/Ladybug Productions, Diego Kolankowsky, Douglas K. Atamian/Rich Battista/Gitta Jacobs, Dr. Mojgan Fajiram/Pourrat Monahemi/Grossman-Palamara Productions, Frederic J. Siegel/BF Investments/Sean Attebury, Gary Nelson, H. Richard Hopper, Hunter Arnold, Jim Wagstaffe/Laura Z. Barket/Tamar Tolchin, Judith Manocherian/John McGrain/Steve Reynolds, Ken Davenport, Marguerite Steed Hoffman, Marie Barton Stevenson, Networks Presentations, Radical Ars Productions, Richard Roth, Rob Kolson, Roy Putrino, Sandi Moran, Scott Abrams, The Harbert Family/Keith Cromwell/Red Mountain Theatre Company, The Town of Sayreville, New Jersey, Witzend Productions/David Bryant/Drowos Sunshine |
 | associate producer | Brian Cromwell Smith |
 | producer | Jim Wagstaffe |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Kelly A Martindale |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | James Harker |
+| Stage Manager | Cherie B. Tay |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Winston Roye |
+| Drums/Percussion | Joe Bergamini |
+| Guitar | Aurélien Budynek, Justin Rothberg, Kevin Ramessar |
+| Keyboard | Kevin Ramessar, Sonny Paladino |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Sarah Saltzberg |
+| Book | Ken Davenport, The Grundleshotz |
+| Dance Captain | Jenny Hill |
+| Electronic Music Programmer | Jeff Marder |
+| Fight Captain | Scott Richard Foster |
+| Fight Consultant | Robert Westley |
+| Lyrics | Mark Allen |
+| Music | Mark Allen |
+| Music Coordinator | John Miller |
+| Music Copyist | Mike Casteel Music Service |
+| Music Direction | Sonny Paladino |
+| Production Photographer | Joan Marcus |
+| Synth Programming Associate | Alexander Greenberg |
 | additional material | Sarah Saltzberg |
 | book | The Grundleshotz |
 | music and lyrics | Mark Allen |
@@ -452,14 +878,9 @@ The band gets out of jail just in time for the Battle of the Bands, where Jugger
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-11-23"
-  closing: null
+  closing: "1933-12-01"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1933-11-23"
-      end: null
+      end: "1933-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "George McIntyre"
+      performer: "Junior Durkin"
+      person_id: "pbp-juniordurkin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Anna Crouse"
+      person_id: "pbp-annacrouse"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie"
+      performer: "Pauline Myers"
+      person_id: "88288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Patricia Morison"
+      person_id: "87062"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,11 +255,22 @@ people:
       role: "director (staging)"
       name: "Arthur Lubin"
       person_id: "7154"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Lubin"
+      person_id: "7154"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Moore"
       person_id: "46677"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Moore"
+      person_id: "46677"
+  producers:
+    - role: "Producer"
+      name: "Arthur Lubin"
+      person_id: "7154"
   crew: []
   orchestra: []
   replacements: []
@@ -268,7 +307,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -298,12 +336,13 @@ sources:
 | --- | --- |
 | Opened | 1933-11-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-12-01 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -315,13 +354,16 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Spats" | Philippe De Lacy |
 | Alice | Anna Erskine |
+| Alice | Anna Crouse |
 | Brian | Johnny Downs |
 | Clay | Emmett Rogers |
 | Dutch | Charles Eaton |
 | Eddie | William Courtleigh Jr. |
 | Elsie Patterson | Olive Corn |
 | George McIntyre | Durkin |
+| George McIntyre | Junior Durkin |
 | Hal | Garrett Starmer |
+| Helen | Patricia Morison |
 | Helen | Patricia Morrison |
 | Jane | Georgette McKee |
 | Margie | Jacqueline Rusling |
@@ -337,6 +379,7 @@ No pre-Broadway engagement recorded.
 | Sally | Claire McQuillen |
 | Slim | Murry Rhyness |
 | Sophie | Pauline Meyers |
+| Sophie | Pauline Myers |
 | Terry McIntyre | Jean Rouverol |
 | Traffic Officer | Eddie Acuff |
 | Vivian | Beverly Phalon |
@@ -347,6 +390,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -355,17 +402,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Lubin |
 | director (staging) | Arthur Lubin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Herbert Moore |
 | scenic designer | Herbert Moore |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Lubin |
 
 ## Stage Crew
 
@@ -379,6 +430,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Aurania Rouverol |
 | playwright | Aurania Rouverol |
 
 ## Box Office
@@ -399,7 +451,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

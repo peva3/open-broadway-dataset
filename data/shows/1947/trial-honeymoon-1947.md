@@ -94,6 +94,10 @@ people:
       role: "director"
       name: "Edward Ludlum"
       person_id: "28092"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Ludlum"
+      person_id: "28092"
     - department: "design"
       role: "lighting designer"
       name: "Chester Manzer"
@@ -102,14 +106,35 @@ people:
       role: "scenic designer"
       name: "Philip Kessler"
       person_id: "89759"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Philip Kessler"
+      person_id: "89759"
+    - department: "design"
+      role: "Costume Design"
+      name: "Philip Kessler"
+      person_id: "89759"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Chester Manzer"
+      person_id: "17556"
   producers:
     - role: "producer"
+      name: "Harry Rosen"
+      person_id: "44352"
+    - role: "Producer"
       name: "Harry Rosen"
       person_id: "44352"
   crew:
     - role: "stage manager"
       name: "Arthur Rose"
       person_id: "7266"
+    - role: "Stage Manager"
+      name: "Arthur Rose"
+      person_id: "7266"
+    - role: "Assistant Stage Manager"
+      name: "Gerald Lee"
+      person_id: "pbp-geraldlee"
   orchestra: []
   replacements: []
 box_office:
@@ -173,6 +198,7 @@ sources:
 | --- | --- |
 | Opened | 1947-11-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-11-08 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -203,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -211,12 +241,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Ludlum |
 | director | Edward Ludlum |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Philip Kessler |
+| Lighting Design | Chester Manzer |
+| Scenic Design | Philip Kessler |
 | lighting designer | Chester Manzer |
 | scenic designer | Philip Kessler |
 
@@ -224,6 +258,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Joseph Moss |
+| Press Representative | Bernard Simon |
+| Producer | Harry Rosen |
 | business manager | Joseph Moss |
 | press representative | Bernard Simon |
 | producer | Harry Rosen |
@@ -232,6 +269,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gerald Lee |
+| Stage Manager | Arthur Rose |
 | stage manager | Arthur Rose |
 
 ## Orchestra
@@ -242,6 +281,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Conrad S Smith |
 | playwright | Conrad S Smith |
 
 ## Box Office

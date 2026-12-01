@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-12-22"
   opening: "1980-01-05"
   closing: "1980-05-31"
 counts:
-  previews: null
+  previews: 14
   performances: 170
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jerry; Robert"
+      performer: "James Hurdle"
+      person_id: "51674"
+      covers: null
+      start: null
+      end: null
+    - character: "Waiter"
+      performer: "Ian Thomson"
+      person_id: "47961"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Peter Hall"
+      person_id: "89204"
+    - department: "direction"
+      role: "Director"
       name: "Peter Hall"
       person_id: "89204"
     - department: "design"
@@ -95,10 +111,35 @@ people:
       role: "scenic designer"
       name: "John Bury"
       person_id: "57003"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Murdock"
+      person_id: "22087"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
   crew:
     - role: "stage manager"
       name: "Ian Thomson"
@@ -106,8 +147,18 @@ people:
     - role: "production stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "Production Stage Manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
+    - role: "Stage Manager"
+      name: "Ian Thomson"
+      person_id: "47961"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Caroline Lagerfelt"
+      person_id: "14927"
+      character: "Emma"
 box_office:
   source: null
   first_week: null
@@ -167,11 +218,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -208,7 +256,8 @@ Inspired by Pinter's clandestine extramarital affair with BBC Television present
 | Field | Value |
 | --- | --- |
 | Opened | 1980-01-05 |
-| Previewed from | — |
+| Previewed from | 1979-12-22 |
+| Previews | 14 |
 | Closed | 1980-05-31 |
 | Performances | 170 |
 | Intermissions | 0 |
@@ -236,7 +285,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jerry; Robert | James Hurdle | Understudy/Swing |
+| Waiter | Ian Thomson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Emma | Caroline Lagerfelt | Replacement Performer |
 
 ## Music
 
@@ -246,12 +304,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Hall |
 | director | Peter Hall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Bury |
+| Lighting Design | John Bury |
+| Scenic Design | John Bury |
+| Sound Design | David Murdock |
 | scenic designer | John Bury |
 | sound designer | David Murdock |
 
@@ -259,6 +322,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Terry Fay |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
+| Press Assistant | Scott H. Mauro |
+| Press Representative | Patricia Krawitz |
+| Producer | James M Nederlander, Robert Whitehead, Roger L Stevens |
 | advertising | Lawrence Weiner And Associates |
 | casting | Terry Fay |
 | general manager | Oscar E Olesen |
@@ -271,6 +341,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Marnel Sumner |
+| Stage Manager | Ian Thomson |
 | production stage manager | Marnel Sumner |
 | stage manager | Ian Thomson |
 
@@ -282,6 +354,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Speech Coach | Tim Monich |
+| Writer | Harold Pinter |
 | playwright | Harold Pinter |
 | theatre owner / operator | The Nederlander Organization |
 
@@ -335,14 +409,12 @@ During a party Jerry surprises Emma in her bedroom and declares his love for her
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

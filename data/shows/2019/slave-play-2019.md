@@ -13,8 +13,8 @@ dates:
   opening: "2019-10-06"
   closing: "2020-01-19"
 counts:
-  previews: null
-  performances: 0
+  previews: 29
+  performances: 121
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -114,7 +114,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Teá"
+      performer: "Chalia La Tour"
+      person_id: "15786"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gary; Phillip"
+      performer: "Jakeem Dante Powell"
+      person_id: "pbp-jakeemdantepowell"
+      covers: null
+      start: null
+      end: null
+    - character: "Kaneisha; Teá"
+      performer: "Eboni Flowers"
+      person_id: "26510"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim; Dustin"
+      performer: "Thomas Keegan"
+      person_id: "104581"
+      covers: null
+      start: null
+      end: null
+    - character: "Alana; Patricia"
+      performer: "Elizabeth Stahlmann"
+      person_id: "29757"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -134,6 +165,26 @@ people:
       role: "casting director"
       name: "Taylor Williams"
       person_id: "103146"
+    - department: "direction"
+      role: "Director"
+      name: "Robert O'Hara"
+      person_id: "94612"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Nicholas Polonio"
+      person_id: "pbp-nicholaspolonio"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mary E. Hodges"
+      person_id: "pbp-maryehodges"
+    - department: "direction"
+      role: "Intimacy and Fight Director"
+      name: "Claire Warden"
+      person_id: "18422"
+    - department: "direction"
+      role: "Assistant Intimacy and Fight Director"
+      name: "Teniece Divya Johnson"
+      person_id: "pbp-teniecedivyajohnson"
     - department: "design"
       role: "scenic designer"
       name: "Clint Ramos"
@@ -150,8 +201,102 @@ people:
       role: "sound designer"
       name: "Lindsay Jones"
       person_id: "67855"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dede Ayite"
+      person_id: "22756"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jiyoun Chang"
+      person_id: "55736"
+    - department: "design"
+      role: "Sound Design and Original Music"
+      name: "Lindsay Jones"
+      person_id: "67855"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Diggle"
+      person_id: "pbp-diggle"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Kara Branch"
+      person_id: "pbp-karabranch"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Carolina Ortiz Herrera"
+      person_id: "pbp-carolinaortizherrera"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alexander Newman"
+      person_id: "pbp-alexandernewman"
+    - department: "design"
+      role: "Assistant Hair and Wig Designer"
+      name: "Joya Giambrone"
+      person_id: "pbp-joyagiambrone"
+  producers:
+    - role: "Co-Producer"
+      name: "Jeremy O Harris"
+      person_id: "54744"
+    - role: "Executive Producer"
+      name: "Mark Shacket"
+      person_id: "pbp-markshacket"
+    - role: "Producer"
+      name: "Seaview"
+      person_id: "pbp-seaview"
+    - role: "Producer"
+      name: "Troy Carter"
+      person_id: "pbp-troycarter"
+    - role: "Producer"
+      name: "Level Forward"
+      person_id: "pbp-levelforward"
+    - role: "Producer"
+      name: "Nine Stories"
+      person_id: "pbp-ninestories"
+    - role: "Co-Producer"
+      name: "Sing Out, Louise! Productions"
+      person_id: "pbp-singoutlouiseproductions"
+    - role: "Co-Producer"
+      name: "Shooting Star Productions"
+      person_id: "pbp-shootingstarproductions"
+    - role: "Co-Producer"
+      name: "Roth-Manella Productions"
+      person_id: "pbp-rothmanellaproductions"
+    - role: "Co-Producer"
+      name: "Carlin Katler Productions"
+      person_id: "pbp-carlinkatlerproductions"
+    - role: "Co-Producer"
+      name: "Cohen Hopkins Productions"
+      person_id: "pbp-cohenhopkinsproductions"
+    - role: "Co-Producer"
+      name: "Thomas Laub"
+      person_id: "pbp-thomaslaub"
+    - role: "Co-Producer"
+      name: "Blair Russell"
+      person_id: "pbp-blairrussell"
+    - role: "Co-Producer"
+      name: "WEB Productions"
+      person_id: "pbp-webproductions"
+    - role: "Co-Producer"
+      name: "Salman Al-Rashid"
+      person_id: "pbp-salmanalrashid"
+    - role: "Executive Producer"
+      name: "New York Theatre Workshop"
+      person_id: "pbp-newyorktheatreworkshop"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Gwendolyn M Gilliam"
+      person_id: "42443"
+    - role: "Stage Manager"
+      name: "Jhanaë K-C Bonnick"
+      person_id: "pbp-jhanaekcbonnick"
   orchestra: []
   replacements: []
 box_office:
@@ -457,12 +602,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -501,8 +643,9 @@ Harris originally wrote the play in his first year at the Yale School of Drama, 
 | --- | --- |
 | Opened | 2019-10-06 |
 | Previewed from | 2019-09-10 |
+| Previews | 29 |
 | Closed | 2020-01-19 |
-| Performances | unknown |
+| Performances | 121 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -528,12 +671,22 @@ No pre-Broadway engagement recorded.
 | Performer | Jakeem Powell |
 | Phillip | Sullivan Jones |
 | Tea | Chalia La Tour |
+| Teá | Chalia La Tour |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alana; Patricia | Elizabeth Stahlmann | Understudy/Swing |
+| Gary; Phillip | Jakeem Dante Powell | Understudy/Swing |
+| Jim; Dustin | Thomas Keegan | Understudy/Swing |
+| Kaneisha; Teá | Eboni Flowers | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -543,6 +696,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Mary E. Hodges, Nicholas Polonio |
+| Assistant Intimacy and Fight Director | Teniece Divya Johnson |
+| Director | Robert O'Hara |
+| Intimacy and Fight Director | Claire Warden |
 | casting director | Taylor Williams |
 | director | Robert O'Hara |
 | intimacy director | Claire Warden |
@@ -552,6 +709,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair and Wig Designer | Joya Giambrone |
+| Associate Costume Designer | Kara Branch |
+| Associate Lighting Designer | Carolina Ortiz Herrera |
+| Associate Scenic Designer | Diggle |
+| Associate Sound Designer | Alexander Newman |
+| Costume Design | Dede Ayite |
+| Hair and Wig Design | Cookie Jordan |
+| Lighting Design | Jiyoun Chang |
+| Scenic Design | Clint Ramos |
+| Sound Design and Original Music | Lindsay Jones |
 | costume designer | Dede Ayite |
 | lighting designer | Jiyoun Chang |
 | scenic designer | Clint Ramos |
@@ -559,11 +726,26 @@ No music credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | RPM |
+| Associate General Manager | Andrew Joy, Lisa Guzman |
+| Casting | Taylor Williams |
+| Co-Producer | Blair Russell, Carlin Katler Productions, Cohen Hopkins Productions, Jeremy O Harris, Roth-Manella Productions, Salman Al-Rashid, Shooting Star Productions, Sing Out, Louise! Productions, Thomas Laub, WEB Productions |
+| Company Manager | Brian Tucker |
+| Executive Producer | Mark Shacket, New York Theatre Workshop |
+| General Press Representative | DKC/O&amp;M |
+| Marketing Consultant | Damien Hewitt |
+| Press Representative | Aaron Meier, Briana Sanchez, Rick Miramontez |
+| Producer | Level Forward, Nine Stories, Seaview, Troy Carter |
+| Public Relations and Strategic Marketing | The Chamber Group |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Gwendolyn M Gilliam |
+| Stage Manager | Jhanaë K-C Bonnick |
 
 ## Orchestra
 
@@ -573,6 +755,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Developed At | The Eugene O'Neill Memorial Theatre Center |
+| Dialect Coach | Dawn-Elin Fraser |
+| Dramaturg | Amauta Marston Firmino |
+| General Management | Foresight Theatrical, Mark Shacket |
+| Movement | Byron Easley |
+| Playwright | Jeremy O Harris |
+| Production Counsel | Nevin Law Group |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
+| Production Properties | Samantha Shoffner |
+| Social Media | Marathon Digital |
 | author | Jeremy O Harris |
 | dramaturgy | Amauta Marston Firmino |
 | playwright | Jeremy O Harris |
@@ -634,13 +827,9 @@ After Patricia and Teá read back to the group what they have said, Alana points
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,12 +9,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2009-04-10"
   opening: "2009-04-26"
   closing: "2009-06-28"
 counts:
-  previews: null
-  performances: 0
+  previews: 19
+  performances: 73
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -100,7 +100,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Araminta; Celia; Elizabeth"
+      performer: "Janie Brookshire"
+      person_id: "53011"
+      covers: null
+      start: null
+      end: null
+    - character: "Braham; John"
+      performer: "Matthieu Cornillon"
+      person_id: "76801"
+      covers: null
+      start: null
+      end: null
+    - character: "Donald; Philip"
+      performer: "Quentin Maré"
+      person_id: "90590"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -120,6 +138,46 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "David Grindley"
+      person_id: "21797"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lori Wolter Hudson"
+      person_id: "pbp-loriwolterhudson"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "hair and wig designer"
       name: "Ashley Ryan"
@@ -148,10 +206,49 @@ people:
       role: "costume designer"
       name: "Tobin Ost"
       person_id: "105186"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rick Fisher"
+      person_id: "93320"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gregory Clarke"
+      person_id: "41954"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Wig Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "James Vincent"
+      person_id: "52248"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sean Tribble"
+      person_id: "99177"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
@@ -160,6 +257,15 @@ people:
       name: "Aurora Productions"
       person_id: "7773"
     - role: "stage manager"
+      name: "Jamie Greathouse"
+      person_id: "52342"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
       name: "Jamie Greathouse"
       person_id: "52342"
   orchestra: []
@@ -252,11 +358,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -293,9 +396,10 @@ Described by Hampton as a "bourgeois comedy", the piece is set in an "English Un
 | Field | Value |
 | --- | --- |
 | Opened | 2009-04-26 |
-| Previewed from | — |
+| Previewed from | 2009-04-10 |
+| Previews | 19 |
 | Closed | 2009-06-28 |
-| Performances | unknown |
+| Performances | 73 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -324,7 +428,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Araminta; Celia; Elizabeth | Janie Brookshire | Understudy/Swing |
+| Braham; John | Matthieu Cornillon | Understudy/Swing |
+| Donald; Philip | Quentin Maré | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -334,6 +446,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Lori Wolter Hudson |
+| Director | David Grindley |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | Lori Wolter |
 | director | David Grindley |
 | roundabout associate artistic director | Scott Ellis |
@@ -343,6 +465,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sean Tribble |
+| Associate Lighting Designer | Daniel L. Walker |
+| Associate Scenic Designer | Tobin Ost |
+| Costume Design | Tobin Ost |
+| Hair Design | Ashley Ryan |
+| Lighting Design | Rick Fisher |
+| Make-Up Design | James Vincent |
+| Sound Design | Gregory Clarke |
+| Wig Design | Ashley Ryan |
 | assistant costume designer | Sean Tribble |
 | costume designer | Tobin Ost |
 | hair and wig designer | Ashley Ryan |
@@ -355,6 +486,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Rebecca Habel, Sydney Beers |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
 | advertising | Inc. Spotco |
 | casting | Carrie Gardner |
 | company manager | Carly DiFulvio |
@@ -366,6 +504,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Jamie Greathouse |
 | production manager | Aurora Productions |
 | production stage manager | Arthur Gaffin |
 | stage manager | Jamie Greathouse |
@@ -378,6 +519,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Gillian Lane Plescia |
+| Playwright | Christopher Hampton |
+| Produced in 2005 | The Donmar Warehouse |
+| Production Photographer | Joan Marcus |
+| Properties Coordinator | Denise J. Grillo |
+| Set Design | Tim Shortall |
 | dialect coach | Gillian Lane Plescia |
 | playwright | Christopher Hampton |
 | production photographer | Joan Marcus |
@@ -415,14 +562,10 @@ The prelude to the play is so very clever and it must have marked out the young 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

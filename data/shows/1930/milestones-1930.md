@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-06-02"
-  closing: null
+  closing: "1930-06-30"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1930-06-02"
-      end: null
+      end: "1930-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Thompson"
+      performer: "PJ Kelly"
+      person_id: "86510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muriel"
+      performer: "Audrey Ridgewell"
+      person_id: "7642"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,8 +164,15 @@ people:
       role: "director (staging)"
       name: "Henry Stillman"
       person_id: "46399"
+    - department: "direction"
+      role: "Staging"
+      name: "Henry Stillman"
+      person_id: "46399"
   producers:
     - role: "producer"
+      name: "The Players Club"
+      person_id: "103867"
+    - role: "Producer"
       name: "The Players Club"
       person_id: "103867"
   crew: []
@@ -189,7 +210,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -227,12 +247,13 @@ Milestones is a 1912 play by Arnold Bennett and Edward Knoblock (then known as K
 | --- | --- |
 | Opened | 1930-06-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-06-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -249,6 +270,7 @@ No pre-Broadway engagement recorded.
 | John Rhead | Tom Powers |
 | Lord Monkhurst | Gerald Hamer |
 | Mrs. Rhead | Florence Vroom |
+| Muriel | Audrey Ridgewell |
 | Muriel | Audrey Ridgwell |
 | Nancy | Catherine Willard |
 | Ned Pym | Ernest Cossart |
@@ -257,6 +279,7 @@ No pre-Broadway engagement recorded.
 | Rose Sibley | Dorothy Stickney |
 | Sam Sibley | Warburton Gamble |
 | Thompson | P J Kelly |
+| Thompson | PJ Kelly |
 | Webster | William H Sams |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -264,6 +287,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -273,6 +300,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Henry Stillman |
 | director (staging) | Henry Stillman |
 
 ## Design
@@ -283,6 +311,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Players Club |
 | producer | The Players Club |
 
 ## Stage Crew
@@ -297,6 +326,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arnold Bennett, Edward Knoblock |
 | playwright | Arnold Bennett |
 
 ## Box Office
@@ -321,7 +351,6 @@ In 1912, Sir John [is] a doddering old grandfather; Lady Rhead, the sweetest of 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

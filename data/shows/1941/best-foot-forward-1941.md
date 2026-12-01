@@ -478,6 +478,174 @@ people:
       start: null
       end: null
       note: null
+    - character: "Prof. Williams"
+      performer: "Robert E Griffith"
+      person_id: "94023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waitress"
+      performer: "Norma Lehn"
+      person_id: "85311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Delaware Water Gap; Miss Ferguson"
+      performer: "Betty Anne Nyman"
+      person_id: "10462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Daniels"
+      person_id: "21155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy; Ensemble"
+      performer: "Buddy Allen"
+      person_id: "13403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singing Boy"
+      performer: "Van Atkins"
+      person_id: "106662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singing Girl"
+      performer: "Eileen Barton"
+      person_id: "28721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy; Ensemble"
+      performer: "Kenneth Buffett"
+      person_id: "63299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy; Junior"
+      performer: "Danny Daniels"
+      person_id: "21155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy; Ensemble; Freshman"
+      performer: "Richard Dick"
+      person_id: "92659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy; Ensemble"
+      performer: "Stanley Donen"
+      person_id: "100861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singing Girl"
+      performer: "Peggy Anne Ellis"
+      person_id: "88475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Ensemble"
+      performer: "Bee Farnum"
+      person_id: "8994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Ensemble"
+      performer: "Mary Ganley"
+      person_id: "75796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Ensemble"
+      performer: "Rhoda Hoffman"
+      person_id: "92380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singing Girl"
+      performer: "Beverly Hosier"
+      person_id: "10936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Ensemble"
+      performer: "Terry Kelly"
+      person_id: "103556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Eugene Martin"
+      person_id: "80682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy; Ensemble"
+      performer: "Billy Parsons"
+      person_id: "11597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singing Girl"
+      performer: "Marilyn Ross"
+      person_id: "73875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Ensemble"
+      performer: "Rosemary Schaefer"
+      person_id: "96307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy; Ensemble"
+      performer: "George Staisey"
+      person_id: "39431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy; Ensemble"
+      performer: "Art Williams"
+      person_id: "6800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Ensemble"
+      performer: "Doris York"
+      person_id: "24775"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -490,8 +658,28 @@ people:
       role: "orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Conductor"
+      name: "Archey Bleyer"
+      person_id: "6448"
+    - department: "music"
+      role: "Orchestration"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "choreographer"
+      name: "Gene Kelly"
+      person_id: "37970"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreography"
       name: "Gene Kelly"
       person_id: "37970"
     - department: "design"
@@ -502,8 +690,23 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
   producers:
     - role: "producer"
+      name: "George Abbott"
+      person_id: "38274"
+    - role: "Producer"
       name: "George Abbott"
       person_id: "38274"
   crew: []
@@ -580,6 +783,7 @@ The 1963 Off-Broadway revival at Stage 73 ran for 224 performances. It was direc
 | --- | --- |
 | Opened | 1941-10-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-07-04 |
 | Performances | 326 |
 | Intermissions | 1 |
@@ -608,6 +812,14 @@ No pre-Broadway engagement recorded.
 | Dancing Boy | Gil Johnson |
 | Dancing Boy | Kenneth Buffett |
 | Dancing Boy | Perry Jubelirer |
+| Dancing Boy; Ensemble | Stanley Donen |
+| Dancing Boy; Ensemble | Billy Parsons |
+| Dancing Boy; Ensemble | Buddy Allen |
+| Dancing Boy; Ensemble | George Staisey |
+| Dancing Boy; Ensemble | Kenneth Buffett |
+| Dancing Boy; Ensemble | Art Williams |
+| Dancing Boy; Ensemble; Freshman | Richard Dick |
+| Dancing Boy; Junior | Danny Daniels |
 | Dancing Girl | Doris York |
 | Dancing Girl | Dorothy Eden |
 | Dancing Girl | Frances Bryan |
@@ -621,6 +833,12 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Rhoda Hoffman |
 | Dancing Girl | Rose Marie Schiller |
 | Dancing Girl | Rosemary Schaefer |
+| Dancing Girl; Ensemble | Terry Kelly |
+| Dancing Girl; Ensemble | Doris York |
+| Dancing Girl; Ensemble | Mary Ganley |
+| Dancing Girl; Ensemble | Bee Farnum |
+| Dancing Girl; Ensemble | Rhoda Hoffman |
+| Dancing Girl; Ensemble | Rosemary Schaefer |
 | Dr. Reeber | Fleming Ward |
 | Dutch Miller | Jack Jordan Jr. |
 | Ensemble | Terry Kelly |
@@ -633,6 +851,11 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Stanley Donen |
 | Ensemble/Other Roles | Art Williams |
 | Ensemble/Other Roles | Norma Lehn |
+| Ensemble; Singing Boy | Van Atkins |
+| Ensemble; Singing Girl | Beverly Hosier |
+| Ensemble; Singing Girl | Eileen Barton |
+| Ensemble; Singing Girl | Marilyn Ross |
+| Ensemble; Singing Girl | Peggy Anne Ellis |
 | Ethel | Victoria Schools |
 | Fred Jones | Lou Wills Jr. |
 | Freshman | Richard Dick |
@@ -642,8 +865,10 @@ No pre-Broadway engagement recorded.
 | Hunk Hoyt | Kenneth Bowers |
 | Jack Haggerty | Marty May |
 | Minerva | June Allyson |
+| Miss Delaware Water Gap; Miss Ferguson | Betty Anne Nyman |
 | Miss Ferguson | Betty Anne Nyman |
 | Old Grad | Stuart Langley |
+| Prof. Williams | Robert E Griffith |
 | Prof. Williams | Robert Griffith |
 | Professor Lloyd | Roger Hewlett |
 | Satchel Moyer | Bobby Harrell |
@@ -651,6 +876,7 @@ No pre-Broadway engagement recorded.
 | Singing Boy | Eugene Martin |
 | Singing Boy | Harvey Gould |
 | Singing Boy | John Balian |
+| Singing Boy | Eugene Martin |
 | Singing Girl | Betty McCloskey |
 | Singing Girl | Carol Horton |
 | Singing Girl | Eileen Barton |
@@ -659,6 +885,8 @@ No pre-Broadway engagement recorded.
 | Singing Girl | Barbara Grant |
 | Singing Girl | Penny Porter |
 | Singing Girl | Renee Rochelle |
+| Unnamed role | Danny Daniels |
+| Waitress | Norma Lehn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -666,10 +894,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Archey Bleyer |
+| Orchestration | Don Walker, Hans Spialek |
 | conductor | Archey Bleyer |
 | orchestrator | Don Walker |
 
@@ -677,12 +911,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Gene Kelly |
+| Director | George Abbott |
 | choreographer | Gene Kelly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Miles White |
 | lighting designer | Jo Mielziner |
 
@@ -690,6 +929,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Abbott |
 | producer | George Abbott |
 
 ## Stage Crew
@@ -702,7 +942,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | John Cecil Holm |
+| Lyrics | Hugh Martin, Ralph Blane |
+| Music | Hugh Martin, Ralph Blane |
+| Overture | Robert Russell Bennett |
 
 ## Box Office
 

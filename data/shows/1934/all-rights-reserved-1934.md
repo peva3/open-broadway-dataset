@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-11-06"
-  closing: null
+  closing: "1934-12-01"
 counts:
   previews: null
   performances: 31
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1934-11-06"
-      end: null
+      end: "1934-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Robert Bradley"
+      performer: "King Calder"
+      person_id: "pbp-kingcalder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mae"
+      performer: "Helen Dumas"
+      person_id: "45149"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +150,23 @@ people:
       role: "director (staging)"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Staging"
+      name: "Melville Burke"
+      person_id: "78147"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
   producers:
     - role: "producer"
+      name: "Joseph Pollak"
+      person_id: "59923"
+    - role: "Producer"
       name: "Joseph Pollak"
       person_id: "59923"
   crew: []
@@ -179,7 +204,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -219,12 +243,13 @@ It was first performed at the King's Theatre in Hammersmith. It then transferred
 | --- | --- |
 | Opened | 1934-11-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-12-01 |
 | Performances | 31 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -242,18 +267,24 @@ No pre-Broadway engagement recorded.
 | Expressman | C Ellsworth Smith |
 | Jack Huffaker | Thurston Hall |
 | Josie Frampton | Violet Heming |
+| Mae | Helen Dumas |
 | Mae | Helene Dumas |
 | Minnie | Ollie Burgoyne |
 | Miss Tobison | Shirley Gale |
 | Percival Lockwood | Louis Jean Heydt |
 | Philip Frampton | William Harrigan |
 | Robert Bradley | Calder |
+| Robert Bradley | King Calder |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -263,18 +294,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph Pollak |
 | producer | Joseph Pollak |
 
 ## Stage Crew
@@ -289,6 +323,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Irving Kaye Davis |
 | playwright | Irving Kaye Davis |
 
 ## Box Office
@@ -309,7 +344,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

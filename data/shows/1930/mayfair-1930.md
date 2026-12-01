@@ -87,10 +87,17 @@ people:
       role: "director (staging)"
       name: "Laurence Eyre"
       person_id: "65115"
+    - department: "direction"
+      role: "Staging"
+      name: "Laurence Eyre"
+      person_id: "65115"
   producers:
     - role: "producer"
       name: "Richard Herndon"
       person_id: "92815"
+    - role: "Producer"
+      name: "Richard G Herndon"
+      person_id: "92740"
   crew: []
   orchestra: []
   replacements: []
@@ -157,6 +164,7 @@ sources:
 | --- | --- |
 | Opened | 1930-03-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -186,6 +194,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -194,6 +206,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Laurence Eyre |
 | director (staging) | Laurence Eyre |
 
 ## Design
@@ -204,6 +217,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard G Herndon |
 | producer | Richard Herndon |
 
 ## Stage Crew
@@ -218,6 +232,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Laurence Eyre |
 | playwright | Laurence Eyre |
 
 ## Box Office

@@ -219,10 +219,42 @@ people:
       start: null
       end: null
       note: null
+    - character: "Capt. Fisby"
+      performer: "John Forsythe"
+      person_id: "90519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladies League for Democratic Action; Old Woman's Daughter"
+      performer: "Mara Kim"
+      person_id: "71955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladies League for Democratic Action; Old Woman"
+      performer: "Naoe Kondo"
+      person_id: "83656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Astor"
+      performer: "Saki"
+      person_id: "pbp-saki"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Dai-Keong Lee"
+      person_id: "pbp-daikeonglee"
     - department: "direction"
       role: "assistant to the director"
       name: "Judd Mathison"
@@ -231,6 +263,10 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -239,11 +275,26 @@ people:
       role: "lighting designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer (in association with)"
       name: "George Schaefer"
       person_id: "39374"
     - role: "producer"
+      name: "Maurice Evans"
+      person_id: "77141"
+    - role: "Producer"
       name: "Maurice Evans"
       person_id: "77141"
   crew:
@@ -256,8 +307,72 @@ people:
     - role: "stage manager"
       name: "Tom Hughes Sand"
       person_id: "105450"
+    - role: "Assistant Stage Manager"
+      name: "Yuki Shimoda"
+      person_id: "112339"
+    - role: "Production Stage Manager"
+      name: "Billy Matthews"
+      person_id: "11573"
+    - role: "Stage Manager"
+      name: "Tom Hughes Sand"
+      person_id: "105450"
+    - role: "Assistant Stage Manager"
+      name: "Jerry Fujikawa"
+      person_id: "54927"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Scott McKay"
+      person_id: "99022"
+      character: "Capt. Fisby"
+    - role: "Replacement Performer"
+      name: "Jonathan Harris"
+      person_id: "59147"
+      character: "Capt. McLean"
+    - role: "Replacement Performer"
+      name: "Peter Hobbs"
+      person_id: "89222"
+      character: "Capt. McLean"
+    - role: "Replacement Performer"
+      name: "Eileen NaKamura"
+      person_id: "28787"
+      character: "Ladies League for Democratic Action"
+    - role: "Replacement Performer"
+      name: "Barbara Luna"
+      person_id: "8300"
+      character: "Ladies League for Democratic Action"
+    - role: "Replacement Performer"
+      name: "Jerry Fujikawa"
+      person_id: "54927"
+      character: "Mr. Keora"
+    - role: "Replacement Performer"
+      name: "Eli Wallach"
+      person_id: "29303"
+      character: "Sakini"
+    - role: "Replacement Performer"
+      name: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      character: "Sakini"
+    - role: "Replacement Performer"
+      name: "Rudolfo Cornejo"
+      person_id: "96781"
+      character: "The Daughter's Child"
+    - role: "Replacement Performer"
+      name: "Kenneth Chin"
+      person_id: "pbp-kennethchin"
+      character: "The Daughter's Child"
+    - role: "Replacement Performer"
+      name: "Rita Gonzales"
+      person_id: "pbp-ritagonzales"
+      character: "The Daughter's Child"
+    - role: "Replacement Performer"
+      name: "Richard Loo"
+      person_id: "92929"
+      character: "Villager"
+    - role: "Replacement Performer"
+      name: "Gerald Ito"
+      person_id: "pbp-geraldito"
+      character: "Villager"
 box_office:
   source: null
   first_week: null
@@ -333,7 +448,7 @@ awards:
     result: "won"
     recipient: "Peter Larkin"
     recipient_type: "person"
-    person_id: null
+    person_id: "89287"
     productions:
       - "Ondine"
       - "The Teahouse of the August Moon"
@@ -391,6 +506,7 @@ The play opened on Broadway in October 1953. It was a Broadway hit, running for 
 | --- | --- |
 | Opened | 1953-10-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-03-24 |
 | Performances | 1,027 |
 | Intermissions | 0 |
@@ -408,11 +524,15 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ancient Man | Kame Ishikawa |
 | Capt. Fisby | John Forsythe |
+| Capt. Fisby | John Forsythe |
 | Capt. McLean | Larry Gates |
 | Col. Wainright Purdy III | Paul Ford |
 | Ladies League for Democratic Action | Vivian Thom |
 | Ladies League for Democratic Action | Mary Ann Reeve |
 | Ladies League for Democratic Action | Naoe Kondo |
+| Ladies League for Democratic Action; Old Woman | Naoe Kondo |
+| Ladies League for Democratic Action; Old Woman's Daughter | Mara Kim |
+| Lady Astor | Saki |
 | Lotus Blossom | Mariko Niki |
 | Miss Higa Jiga | Shizu Moriya |
 | Mr. Hokaida | Chuck Morgan |
@@ -440,14 +560,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Capt. Fisby | Scott McKay | Replacement Performer |
+| Capt. McLean | Jonathan Harris | Replacement Performer |
+| Capt. McLean | Peter Hobbs | Replacement Performer |
+| Ladies League for Democratic Action | Eileen NaKamura | Replacement Performer |
+| Ladies League for Democratic Action | Barbara Luna | Replacement Performer |
+| Mr. Keora | Jerry Fujikawa | Replacement Performer |
+| Sakini | Eli Wallach | Replacement Performer |
+| Sakini | Burgess Meredith | Replacement Performer |
+| The Daughter's Child | Rudolfo Cornejo | Replacement Performer |
+| The Daughter's Child | Kenneth Chin | Replacement Performer |
+| The Daughter's Child | Rita Gonzales | Replacement Performer |
+| Villager | Richard Loo | Replacement Performer |
+| Villager | Gerald Ito | Replacement Performer |
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Dai-Keong Lee |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Lewis |
 | assistant to the director | Judd Mathison |
 | director | Robert Lewis |
 
@@ -455,6 +596,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Peter Larkin |
+| Scenic Design | Peter Larkin |
 | costume designer | Noel Taylor |
 | lighting designer | Peter Larkin |
 
@@ -462,6 +606,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| General Manager | Robert Rapport |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Maurice Evans |
 | advertising representative | Fred Golden |
 | general manager | Robert Rapport |
 | press representative | Sol Jacobson |
@@ -472,6 +620,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jerry Fujikawa, Yuki Shimoda |
+| Production Stage Manager | Billy Matthews |
+| Stage Manager | Tom Hughes Sand |
 | assistant stage manager | Jerry Fujikawa |
 | production stage manager | Billy Matthews |
 | stage manager | Tom Hughes Sand |
@@ -484,6 +635,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Vernon J Sneider |
+| Miss Niki\'s dance | Yuki Shimoda |
+| Music Contractor | Max Marlin |
+| Produced in association with | George Schaefer |
+| Writer | John Patrick |
 | assistant to mr. evans | Emmett Rogers |
 | assistant to mr. taylor | George Sullivan |
 | music contractor | Max Marlin |

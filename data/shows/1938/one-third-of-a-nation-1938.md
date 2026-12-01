@@ -227,6 +227,10 @@ people:
       role: "director"
       name: "Lem Ward"
       person_id: "65910"
+    - department: "direction"
+      role: "Director"
+      name: "Lem Ward"
+      person_id: "65910"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -235,8 +239,22 @@ people:
       role: "lighting designer"
       name: "Moe Hack"
       person_id: "81456"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Moe Hack"
+      person_id: "81456"
   producers:
     - role: "producer"
+      name: "Philip Barber"
+      person_id: "89657"
+    - role: "Producer"
+      name: "Living Newspaper Unit of the Federal Theatre Project of the WPA"
+      person_id: "pbp-livingnewspaperunitofthefederaltheatreprojectofthewpa"
+    - role: "Producer"
       name: "Philip Barber"
       person_id: "89657"
   crew: []
@@ -304,6 +322,7 @@ sources:
 | --- | --- |
 | Opened | 1938-01-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-10-22 |
 | Performances | 237 |
 | Intermissions | 0 |
@@ -353,6 +372,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -361,12 +384,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lem Ward |
 | director | Lem Ward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Moe Hack |
+| Scenic Design | Howard Bay |
 | lighting designer | Moe Hack |
 | scenic designer | Howard Bay |
 
@@ -374,6 +400,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Living Newspaper Unit of the Federal Theatre Project of the WPA, Philip Barber |
 | producer | Philip Barber |
 
 ## Stage Crew
@@ -388,6 +415,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Arent |
 | playwright | Arthur Arent |
 
 ## Box Office

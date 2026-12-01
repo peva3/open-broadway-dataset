@@ -345,6 +345,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Lisette Braddock"
+      person_id: "68080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gardener"
+      performer: "James Carwin"
+      person_id: "51322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Ladislas"
+      performer: "Roy Cropper"
+      person_id: "96504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vaninka"
+      performer: "Dean Dickens"
+      person_id: "22565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris"
+      performer: "Harry Hermsden"
+      person_id: "44045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irma; Lieutenant Fedor; Musette"
+      performer: "Tessa Kosta"
+      person_id: "103603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Berezowski"
+      performer: "William J McCarthy"
+      person_id: "110924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fresco"
+      performer: "Detmar Poppen"
+      person_id: "23193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Prompter; Rafael; Wakdemar"
+      performer: "Bernie Sager"
+      person_id: "9795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Detective"
+      performer: "Edward Taylor"
+      person_id: "28335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mlle. Pompom"
+      performer: "Charlotte Woodruff"
+      person_id: "17400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Detective"
+      performer: "Francesco Yannelli"
+      person_id: "34928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lieutenant"
+      performer: "Hobson Young"
+      person_id: "47107"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -353,11 +444,26 @@ people:
       role: "musical director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tams"
+      person_id: "pbp-tams"
+  producers:
+    - role: "Producer"
+      name: "Jolson Theatre Musical Comedy Company"
+      person_id: "pbp-jolsontheatremusicalcomedycompany"
   crew: []
   orchestra: []
   replacements: []
@@ -423,6 +529,7 @@ sources:
 | --- | --- |
 | Opened | 1929-11-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-11-16 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -438,6 +545,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Boris | Harry Hermsden |
+| Captain Ladislas | Roy Cropper |
+| Count Berezowski | William J McCarthy |
 | Ensemble | Adele Savage |
 | Ensemble | Wee Griffin |
 | Ensemble | William Burbank |
@@ -462,6 +572,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Hobson Young |
 | Ensemble | Ione Haals |
 | Ensemble | Lillian Wallace |
+| Ensemble | Lisette Braddock |
 | Ensemble | Lizette Braddock |
 | Ensemble | Louis Diamond |
 | Ensemble | Mary Levitt |
@@ -470,7 +581,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nell McCormick |
 | Ensemble | Sally Galbreaith |
 | Ensemble | Bert Melrose |
+| Ensemble; First Detective | Francesco Yannelli |
+| Ensemble; Lieutenant | Hobson Young |
+| Ensemble; Prompter; Rafael; Wakdemar | Bernie Sager |
+| Ensemble; Second Detective | Edward Taylor |
+| Fresco | Detmar Poppen |
+| Gardener | James Carwin |
 | General Korbay | Leslie McLeod |
+| Irma; Lieutenant Fedor; Musette | Tessa Kosta |
+| Mlle. Pompom | Charlotte Woodruff |
 | Musette | Tessa Kosta |
 | Performer | William J McCarthy |
 | Performer | Charlotte Woodruff |
@@ -482,6 +601,7 @@ No pre-Broadway engagement recorded.
 | Performer | Roy Cropper |
 | Sandor | Charles E Galagher |
 | Second Detective | Edward Taylor |
+| Vaninka | Dean Dickens |
 | Wakdemar | Bernie Sager |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -490,25 +610,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | musical director | Louis Kroll |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Tams |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jolson Theatre Musical Comedy Company |
 
 ## Stage Crew
 
@@ -522,6 +652,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Harry B Smith |
+| Music | Victor Herbert |
 | librettist | Harry B Smith |
 
 ## Box Office

@@ -200,6 +200,7 @@ The original 1940 Broadway production was directed by George Abbott and starred 
 | --- | --- |
 | Opened | 2000-03-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -218,6 +219,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

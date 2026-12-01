@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1952-11-26"
       end: "1953-06-27"
@@ -104,8 +104,20 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Shepard Traube"
+      person_id: "99749"
     - department: "design"
       role: "lighting designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Lighting Design"
       name: "Eldon Elder"
       person_id: "28962"
   producers:
@@ -115,6 +127,12 @@ people:
     - role: "producer"
       name: "Shepard Traube"
       person_id: "99749"
+    - role: "Producer"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - role: "Producer"
+      name: "Gordon W Pollock"
+      person_id: "41364"
   crew:
     - role: "assistant stage manager"
       name: "Bruce Savan"
@@ -122,6 +140,12 @@ people:
     - role: "stage manager"
       name: "Daniel S Broun"
       person_id: "21054"
+    - role: "Stage Manager"
+      name: "Daniel Broun"
+      person_id: "20871"
+    - role: "Assistant Stage Manager"
+      name: "Bruce Savan"
+      person_id: "13244"
   orchestra: []
   replacements: []
 box_office:
@@ -181,7 +205,7 @@ sources:
 
 # Time Out for Ginger
 
-*Original play · opened 26 November 1952 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 26 November 1952 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -193,11 +217,12 @@ Time Out for Ginger is a Broadway comedy written by Ronald Alexander, and direct
 | --- | --- |
 | Opened | 1952-11-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-06-27 |
 | Performances | 248 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -225,24 +250,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Shepard Traube |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Eldon Elder |
+| Scenic Design | Eldon Elder |
 | lighting designer | Eldon Elder |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Edward Choate |
+| Company Manager | John H. Del Bondio |
+| Press Associate | Madelin Blitzstein |
+| Press Representative | George Ross |
+| Producer | Gordon W Pollock, Shepard Traube |
 | business manager | Edward Choate |
 | company manager | JH Del Bondio |
 | press associate | Madelin Blitzstein |
@@ -254,6 +292,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bruce Savan |
+| Stage Manager | Daniel Broun |
 | assistant stage manager | Bruce Savan |
 | stage manager | Daniel S Broun |
 
@@ -265,6 +305,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association with | Don Hershey |
+| Production Assistant | Virginia Volland |
+| Writer | Ronald Alexander |
 | playwright | Ronald Alexander |
 | production assistant | Virginia Volland |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

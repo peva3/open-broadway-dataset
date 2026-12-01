@@ -191,6 +191,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Soloist"
+      performer: "Nancy Louise Chismar"
+      person_id: "83532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest Artist"
+      performer: "Harold Cromer"
+      person_id: "43243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Amy Lester"
+      person_id: "4395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest Artist"
+      performer: "Patti Mariano"
+      person_id: "87356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Greg Minahan"
+      person_id: "41896"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,6 +234,134 @@ people:
       role: "dance music arranger"
       name: "Russell Warner"
       person_id: "97010"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Baker"
+      person_id: "21516"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "direction"
+      role: "Featuring choreography from Gentlemen Prefer Blondes, Carousel and Brigadoon"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "Featured Choreography from \"George M!\""
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Featuring choreography from Destry Rides Again and Can Can"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Featuring choreography from The Boy Friend"
+      name: "Buddy Schwab"
+      person_id: "13440"
+    - department: "direction"
+      role: "Featured Choreography from \"Cabaret\""
+      name: "Ron Field"
+      person_id: "95623"
+    - department: "direction"
+      role: "Featuring choreography from Shenandoah"
+      name: "Robert Tucker"
+      person_id: "94909"
+    - department: "direction"
+      role: "Featured Choreography from \"Little Me\""
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Featuring choreography from Half a Sixpence"
+      name: "Onna White"
+      person_id: "86080"
+    - department: "direction"
+      role: "Featuring choreography from Television"
+      name: "Carol Haney"
+      person_id: "14733"
+    - department: "direction"
+      role: "Featuring choreography from The Unsinkable Molly Brown"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Featured Choreography from \"No, No, Nanette\""
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Featuring choreography from Walking Happy"
+      name: "Danny Daniels"
+      person_id: "21155"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Evelyn Taylor"
+      person_id: "33016"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Karin Baker"
+      person_id: "61862"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Patti Mariano"
+      person_id: "87356"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Gemze de Lappe"
+      person_id: "37882"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Swen Swenson"
+      person_id: "102440"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Eleonore Treiber"
+      person_id: "29276"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Marianne Selbert"
+      person_id: "73290"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Gene Gavin"
+      person_id: "37946"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Tom Panko"
+      person_id: "105550"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Ron Bostick"
+      person_id: "pbp-ronbostick"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Eric Paynter"
+      person_id: "pbp-ericpaynter"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Buzz Miller"
+      person_id: "13616"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Vito Durante"
+      person_id: "108100"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "James Jamieson"
+      person_id: "51710"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Ken Urmstrom"
+      person_id: "pbp-kenurmstrom"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Helen Gallagher"
+      person_id: "45199"
+    - department: "direction"
+      role: "Choreographic reconstruction"
+      name: "Richard Korthaze"
+      person_id: "92889"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Baker"
+      person_id: "21516"
     - department: "design"
       role: "lighting designer"
       name: "Jeremy Johnson"
@@ -207,6 +370,18 @@ people:
       role: "costume designer"
       name: "John David Ridge"
       person_id: "57233"
+    - department: "design"
+      role: "Costume Design"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "\"No, No Nanette\" costume designed"
+      name: "Rolande Guizart"
+      person_id: "pbp-rolandeguizart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeremy Johnson"
+      person_id: "54736"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -214,10 +389,28 @@ people:
     - role: "producer"
       name: "Lee Theodore"
       person_id: "65748"
+    - role: "Producer"
+      name: "Lee Theodore"
+      person_id: "65748"
+    - role: "Producer"
+      name: "Louis K Sher"
+      person_id: "69145"
+    - role: "Producer"
+      name: "Gloria Hope Sher"
+      person_id: "41080"
+    - role: "Original Producer"
+      name: "The American Dance Machine"
+      person_id: "pbp-theamericandancemachine"
   crew:
     - role: "production stage manager"
       name: "Bob Tucker"
       person_id: "12169"
+    - role: "Production Stage Manager"
+      name: "Robert Tucker"
+      person_id: "94909"
+    - role: "Production Stage Manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
   orchestra:
     - instrument: "drums"
       performer: "Bernard Karl"
@@ -235,7 +428,75 @@ people:
       performer: "Lou Volpe"
       person_id: "68945"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "David Krane"
+      person_id: "21932"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jack Messing"
+      person_id: "50502"
+      chair: null
+    - instrument: "Drums"
+      performer: "Bernard Karl"
+      person_id: "9626"
+      chair: null
+    - instrument: "Guitar and banjo"
+      performer: "Lou Volpe"
+      person_id: "68945"
+      chair: null
+    - instrument: "Piano"
+      performer: "James Stenborg"
+      person_id: "52177"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Gina Martin"
+      person_id: "40593"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kristina Koebel"
+      person_id: "64174"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Denny Shearer"
+      person_id: "23098"
+      character: "Guest Artist"
+    - role: "Replacement Performer"
+      name: "Janet Eilber"
+      person_id: "52855"
+      character: "Guest Artist"
+    - role: "Replacement Performer"
+      name: "Zan Charisse"
+      person_id: "112512"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Brian Kelly"
+      person_id: "12887"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "David Kottke"
+      person_id: "21930"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "John Jones"
+      person_id: "57846"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Morgan Richardson"
+      person_id: "81808"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Steven Gelfer"
+      person_id: "101649"
+      character: "Soloist"
+    - role: "Replacement Performer"
+      name: "Joe Deer"
+      person_id: "56291"
+      character: "Soloist"
+    - role: "Replacement Performer"
+      name: "Joseph Pugliese"
+      person_id: "59930"
+      character: "Soloist"
 box_office:
   source: null
   first_week: null
@@ -269,6 +530,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -295,6 +557,7 @@ sources:
 | --- | --- |
 | Opened | 1978-06-14 |
 | Previewed from | 1978-06-06 |
+| Previews | unknown |
 | Closed | 1978-12-03 |
 | Performances | 199 |
 | Intermissions | 1 |
@@ -315,10 +578,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Derek Wolshonak |
 | Ensemble | Donald Young |
 | Ensemble | Alexandra Visitor |
+| Ensemble | Greg Minahan |
+| Ensemble | Amy Lester |
 | Ensemble | Helena Andreyko |
 | Ensemble | Kevin Ryan |
 | Ensemble | Liza Gennaro |
 | Guest Artist | Don Swanson |
+| Guest Artist | Harold Cromer |
+| Guest Artist | Patti Mariano |
 | Performer | Steven Gelfer |
 | Performer | Denny Shearer |
 | Performer | Gina Martin |
@@ -333,6 +600,7 @@ No pre-Broadway engagement recorded.
 | Soloist | Don Johanson |
 | Soloist | Louise Hickey |
 | Soloist | Nancy Chismar |
+| Soloist | Nancy Louise Chismar |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -340,20 +608,56 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Gina Martin | Replacement Performer |
+| Ensemble | Kristina Koebel | Replacement Performer |
+| Guest Artist | Denny Shearer | Replacement Performer |
+| Guest Artist | Janet Eilber | Replacement Performer |
+| Performer | Zan Charisse | Replacement Performer |
+| Performer | Brian Kelly | Replacement Performer |
+| Performer | David Kottke | Replacement Performer |
+| Performer | John Jones | Replacement Performer |
+| Performer | Morgan Richardson | Replacement Performer |
+| Soloist | Steven Gelfer | Replacement Performer |
+| Soloist | Joe Deer | Replacement Performer |
+| Soloist | Joseph Pugliese | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | David Baker, David Krane |
 | dance music arranger | Russell Warner |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Director | David Baker |
+| Choreographic reconstruction | Buzz Miller, Eleonore Treiber, Eric Paynter, Evelyn Taylor, Gemze de Lappe, Gene Gavin, Helen Gallagher, James Jamieson, Karin Baker, Ken Urmstrom, Marianne Selbert, Patti Mariano, Richard Korthaze, Ron Bostick, Swen Swenson, Tom Panko, Vito Durante |
+| Featured Choreography from "Cabaret" | Ron Field |
+| Featured Choreography from "George M!" | Joe Layton |
+| Featured Choreography from "Little Me" | Bob Fosse |
+| Featured Choreography from "No, No, Nanette" | Donald Saddler |
+| Featuring choreography from Destry Rides Again and Can Can | Michael Kidd |
+| Featuring choreography from Gentlemen Prefer Blondes, Carousel and Brigadoon | Agnes de+Mille |
+| Featuring choreography from Half a Sixpence | Onna White |
+| Featuring choreography from Shenandoah | Robert Tucker |
+| Featuring choreography from Television | Carol Haney |
+| Featuring choreography from The Boy Friend | Buddy Schwab |
+| Featuring choreography from The Unsinkable Molly Brown | Peter Gennaro |
+| Featuring choreography from Walking Happy | Danny Daniels |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| "No, No Nanette" costume designed | Rolande Guizart |
+| Costume Design | John David Ridge |
+| Lighting Design | Jeremy Johnson |
 | costume designer | John David Ridge |
 | lighting designer | Jeremy Johnson |
 
@@ -361,6 +665,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| General Manager | James Walsh |
+| General Press Representative | Alpert  LeVine |
+| Original Producer | The American Dance Machine |
+| Producer | Gloria Hope Sher, Lee Theodore, Louis K Sher |
 | advertising | Ash  LeDonne |
 | general manager | James Walsh |
 | general press representative | Alpert  LeVine |
@@ -371,12 +680,17 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Murray Gitlin, Robert Tucker |
 | production stage manager | Bob Tucker |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Jack Messing |
+| Drums | Bernard Karl |
+| Guitar and banjo | Lou Volpe |
+| Piano | David Krane, James Stenborg |
 | bass | Jack Messing |
 | drums | Bernard Karl |
 | guitar and banjo | Lou Volpe |
@@ -386,6 +700,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional photography | Kenn Duncan, Martha Swope, Roger Greenawalt |
+| Dance Arrangements | David Baker, Edward Scott, Genevieve Pitot, John Heawood, Laurence Rosenthal, Luther Henderson, Peter Matz, Robert Prince, Robert Wagner, Russell Warner, Sol Berkowitz, Trude Rittman |
+| Dance Captain | Nancy Louise Chismar |
+| Entire Production Directed and Supervised | Lee Theodore |
+| Featured Songs | Cole Porter, Cy Coleman, David Heneker, Duke Ellington, Frederick Loewe, Gary Geld, George M Cohan, Harold J Rome, James Van+Heusen, Jerry Jeff Walker, John Kander, Jule Styne, Meredith Willson, Richard Rodgers, Sandy Wilson, Vincent Youmans |
+| Featured Songs with Lyrics | Alan Jay Lerner, Billy Strayhorn, Carolyn Leigh, Fred Ebb, Frederick Loewe, Irving Caesar, Johnny Mercer, Leo Robin, Oscar Hammerstein II, Sammy Cahn |
+| Historical Material Arrangements | Albert Murray, Harold Cromer |
+| Photographer | Sy Friedman |
+| Special Arrangements | Danny Hurd |
 | conceiver | Lee Theodore |
 | dance captain | Nancy Chismar |
 | production photographer | Sy Friedman |
@@ -408,6 +731,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

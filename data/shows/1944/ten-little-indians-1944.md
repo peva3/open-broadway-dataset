@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Beverly Roberts"
+      person_id: "10959"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,16 +122,33 @@ people:
       role: "director"
       name: "Albert De Courville"
       person_id: "2061"
+    - department: "direction"
+      role: "Director"
+      name: "Albert De Courville"
+      person_id: "2061"
     - department: "design"
       role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
       name: "Howard Bay"
       person_id: "47356"
   producers:
     - role: "producer (by arrangement with)"
       name: "B A Meyer"
       person_id: "7890"
+    - role: "Producer"
+      name: "Albert De Courville"
+      person_id: "2061"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew:
     - role: "stage manager"
+      name: "Patrick O'Connor"
+      person_id: "87238"
+    - role: "Stage Manager"
       name: "Patrick O'Connor"
       person_id: "87238"
   orchestra: []
@@ -190,6 +214,7 @@ sources:
 | --- | --- |
 | Opened | 1944-06-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-06-30 |
 | Performances | 426 |
 | Intermissions | 0 |
@@ -214,6 +239,7 @@ No pre-Broadway engagement recorded.
 | Philip Lombard | Michael Whalen |
 | Rogers | Neil Fitzgerald |
 | Sir Lawrence Wargrave | Halliwell Hobbes |
+| Unnamed role | Beverly Roberts |
 | Vera Claythorne | Claudia Morgan |
 | William Blore | J Pat O'Malley |
 
@@ -223,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -231,18 +261,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Albert De Courville |
 | director | Albert De Courville |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Gerson H Werner |
+| Press Representative | Claude Greneker, Stanley Seiden |
+| Producer | Albert De Courville, Messrs Shubert |
 | company manager | Gerson H Werner |
 | press representative | Stanley Seiden |
 | producer (by arrangement with) | B A Meyer |
@@ -251,6 +286,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Patrick O'Connor |
 | stage manager | Patrick O'Connor |
 
 ## Orchestra
@@ -261,6 +297,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement With | B A Meyer, Farndale Ltd. |
+| Promotions | Richard Falk |
+| Writer | Agatha Christie |
 | promotions | Richard Falk |
 | theatre operator | Plymouth Theatre Corporation |
 | theatre owner / operator | The Shubert Organization |

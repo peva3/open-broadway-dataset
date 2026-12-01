@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-21"
-  closing: null
+  closing: "1929-10-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Gallo Opera House"
       city: "New York"
       start: "1929-10-21"
-      end: null
+      end: "1929-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kitty Dupuy"
+      performer: "Lottie Linthicum"
+      person_id: "68839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fitzmorris; Mr. Whitcombe"
+      performer: "Norman Wendell"
+      person_id: "85522"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,10 +206,21 @@ people:
       role: "director"
       name: "Robert Stevens"
       person_id: "94847"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Stevens"
+      person_id: "94847"
+    - department: "direction"
+      role: "Director"
+      name: "Priestly Morrison"
+      person_id: "90400"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "W. R. Kane, Inc"
+      person_id: "pbp-wrkaneinc"
   crew: []
   orchestra: []
   replacements: []
@@ -231,7 +256,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -274,12 +298,13 @@ The play later led to a 1922 silent film and 1931 film.
 | --- | --- |
 | Opened | 1929-10-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-10-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Gallo Opera House, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -296,9 +321,11 @@ No pre-Broadway engagement recorded.
 | Dr. Gustavus Sonntag | Kenneth Rowland |
 | John Paul Bart | Grant Mitchell |
 | Kitty Dupuy | Lotta Linthicum |
+| Kitty Dupuy | Lottie Linthicum |
 | Miss Shayne | Mary Louise White |
 | Mr. Cain | Frank Hetterick |
 | Mr. Fitzmorris | Norman Wendell |
+| Mr. Fitzmorris; Mr. Whitcombe | Norman Wendell |
 | Mr. Flynn | Charles Douglass |
 | Mr. Grayson | Charles Carey |
 | Mr. Huber | Maurice Franklin |
@@ -318,6 +345,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -326,6 +357,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Priestly Morrison, Robert Stevens |
 | director | Robert Stevens |
 
 ## Design
@@ -336,6 +368,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | W. R. Kane, Inc |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -350,6 +383,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry James Smith |
 | playwright | Harry James Smith |
 
 ## Box Office
@@ -370,7 +404,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

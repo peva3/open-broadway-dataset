@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-01-24"
   opening: "2006-02-16"
   closing: "2006-05-21"
 counts:
-  previews: null
+  previews: 26
   performances: 109
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2006-02-16"
       end: "2006-05-21"
@@ -100,7 +100,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Telephone Repairman"
+      performer: "Adam Sietz"
+      person_id: "825"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Paul Bratter; Telephone Repairman; Delivery Man"
+      performer: "Benim Foster"
+      person_id: "9369"
+      covers: null
+      start: null
+      end: null
+    - character: "Corie Bratter"
+      performer: "Erin Fritch"
+      person_id: "31378"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Banks"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      covers: null
+      start: null
+      end: null
+    - character: "Victor Velasco"
+      performer: "Sullivan Walker"
+      person_id: "101975"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +143,14 @@ people:
       role: "director"
       name: "Scott Elliott"
       person_id: "98959"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Elliott"
+      person_id: "98959"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Marie Masters"
+      person_id: "73598"
     - department: "design"
       role: "assistant costume designer"
       name: "Courtney Logan"
@@ -144,6 +183,34 @@ people:
       role: "associate scenic designer"
       name: "Todd Potter"
       person_id: "105247"
+    - department: "design"
+      role: "Costume Design"
+      name: "Isaac Mizrahi"
+      person_id: "48860"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Rachel Eichorn"
+      person_id: "90838"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Shannon Slaton"
+      person_id: "99500"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Courtney Logan"
+      person_id: "19908"
   producers:
     - role: "producer"
       name: "Geoff Rich"
@@ -157,6 +224,39 @@ people:
     - role: "associate producer (co-associate producer)"
       name: "URL Productions"
       person_id: "106379"
+    - role: "Producer"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Producer"
+      name: "Robyn Goodman"
+      person_id: "pbp-robyngoodman"
+    - role: "Producer"
+      name: "Walter Grossman"
+      person_id: "pbp-waltergrossman"
+    - role: "Producer"
+      name: "Geoff Rich"
+      person_id: "38176"
+    - role: "Producer"
+      name: "Danzansky Partners"
+      person_id: "pbp-danzanskypartners"
+    - role: "Producer"
+      name: "Ergo Entertainment"
+      person_id: "pbp-ergoentertainment"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Associate Producer"
+      name: "Leah and Ed Frankel"
+      person_id: "pbp-leahandedfrankel"
+    - role: "Associate Producer"
+      name: "Oliver Dow"
+      person_id: "pbp-oliverdow"
+    - role: "Associate Producer"
+      name: "CJ Entertainment/ URL Productions"
+      person_id: "pbp-cjentertainmenturlproductions"
+    - role: "Associate Producer"
+      name: "Stephen Kocis"
+      person_id: "101314"
   crew:
     - role: "props coordinator"
       name: "Kathy Fabian"
@@ -170,6 +270,15 @@ people:
     - role: "production stage manager"
       name: "Valerie A Peterson"
       person_id: "106574"
+    - role: "Production Manager"
+      name: "Showman Fabricators"
+      person_id: "100000"
+    - role: "Production Stage Manager"
+      name: "Valerie A Peterson"
+      person_id: "106574"
+    - role: "Stage Manager"
+      name: "Neil Krasnow"
+      person_id: "84137"
   orchestra: []
   replacements: []
 box_office:
@@ -285,11 +394,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -314,7 +420,7 @@ sources:
 
 # Barefoot in the Park
 
-*Revival play · opened 16 February 2006 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 16 February 2006 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -325,12 +431,13 @@ Barefoot in the Park is a romantic comedy stage play by Neil Simon. The play pre
 | Field | Value |
 | --- | --- |
 | Opened | 2006-02-16 |
-| Previewed from | — |
+| Previewed from | 2006-01-24 |
+| Previews | 26 |
 | Closed | 2006-05-21 |
 | Performances | 109 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -350,13 +457,23 @@ No pre-Broadway engagement recorded.
 | Paul Bratter | Benim Foster |
 | Telephone Man | Adam Sietz |
 | Telephone Man | Adam Sietz Sietz |
+| Telephone Repairman | Adam Sietz |
 | Victor Velasco | Tony Roberts |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Corie Bratter | Erin Fritch | Understudy/Swing |
+| Mrs. Banks | Jennifer Harmon | Understudy/Swing |
+| Paul Bratter; Telephone Repairman; Delivery Man | Benim Foster | Understudy/Swing |
+| Victor Velasco | Sullivan Walker | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -366,6 +483,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Marie Masters |
+| Director | Scott Elliott |
 | assistant director | Marie Masters |
 | director | Scott Elliott |
 
@@ -373,6 +492,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Courtney Logan |
+| Associate Lighting Designer | Rachel Eichorn |
+| Associate Set Designer | Todd Potter |
+| Associate Sound Designer | Shannon Slaton |
+| Costume Design | Isaac Mizrahi |
+| Lighting Design | Jason Lyons |
+| Sound Design | Ken Travis |
 | assistant costume designer | Courtney Logan |
 | associate lighting designer | Rachel Eichorn |
 | associate scenic designer | Todd Potter |
@@ -386,6 +512,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | CJ Entertainment/ URL Productions, Leah and Ed Frankel, Oliver Dow, Stephen Kocis |
+| Casting | Judy Henderson |
+| Company Manager | Cheryl Dennis |
+| General Manager | Roy Gabay |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | Margery Singer |
+| Press Representative | Carrie Friedman, Don Summa, Laura Kaplow-Goldman, Tom D'Ambrosio |
+| Producer | Danzansky Partners, Ergo Entertainment, Geoff Rich, Robyn Goodman, Roy Gabay, Ruth Hendel, Walter Grossman |
 | advertising | Inc. Spotco |
 | associate producer | Stephen Kocis |
 | associate producer (co-associate producer) | URL Productions |
@@ -400,6 +535,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Showman Fabricators |
+| Production Stage Manager | Valerie A Peterson |
+| Stage Manager | Neil Krasnow |
 | production manager | Showman Fabricators |
 | production stage manager | Valerie A Peterson |
 | props coordinator | Kathy Fabian |
@@ -413,6 +551,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Carol Rosegg |
+| Playwright | Neil Simon |
+| Produced in Association with | Paramount Pictures Corporation |
+| Properties Coordinator | Kathy FabianPropstar |
+| Set Design | Derek McLane |
 | playwright | Neil Simon |
 | production assistant | Sara S Sahin |
 | production photographer | Carol Rosegg |
@@ -449,14 +592,10 @@ Corie and Paul Bratter are a newlywed couple. For their first home, they live in
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

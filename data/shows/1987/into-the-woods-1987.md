@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-09-29"
   opening: "1987-11-05"
   closing: "1989-09-03"
 counts:
@@ -191,7 +191,259 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mysterious Man; Narrator"
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edmund Lyndeck"
+      person_id: "27326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dick Cavett"
+      person_id: "23448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cynthia Sikes"
+      person_id: "pbp-cynthiasikes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Gordon Murray"
+      person_id: "75813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kay McClelland"
+      person_id: "62860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lauren Mitchell"
+      person_id: "65083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Dussault"
+      person_id: "83467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betsy Joslyn"
+      person_id: "10395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Phylicia Rashad"
+      person_id: "89991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ellen Foley"
+      person_id: "29927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Prince; Wolf"
+      performer: "Robert Westenberg"
+      person_id: "94987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Ben Peterson"
+      person_id: "86922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "LuAnne Ponce"
+      person_id: "pbp-luanneponce"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Grupper"
+      person_id: "783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cindy Robinson"
+      person_id: "18268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Heather Shulman"
+      person_id: "pbp-heathershulman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Mother; Giant; Grandmother"
+      performer: "Merle Louise"
+      person_id: "78268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Teresa Burrell"
+      person_id: "103435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Goodspeed"
+      person_id: "23975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dean Butler"
+      person_id: "pbp-deanbutler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rapunzel"
+      performer: "Pamela Winslow"
+      person_id: "pbp-pamelawinslow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marin Mazzie"
+      person_id: "73897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Blumenkrantz"
+      person_id: "54143"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mysterious Man; Narrator"
+      performer: "Edmund Lyndeck"
+      person_id: "27326"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack; Rapunzel's Prince; Steward"
+      performer: "Jeff Blumenkrantz"
+      person_id: "54143"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Red Riding Hood; Rapunzel; Snow White"
+      performer: "Maureen Davis"
+      person_id: "77063"
+      covers: null
+      start: null
+      end: null
+    - character: "Cinderella; Sleeping Beauty; Witch"
+      performer: "Suzzanne Douglas"
+      person_id: "102418"
+      covers: null
+      start: null
+      end: null
+    - character: "Witch"
+      performer: "Joy Franz"
+      person_id: "60441"
+      covers: null
+      start: null
+      end: null
+    - character: "Baker; Cinderella's Father"
+      performer: "Philip Hoffman"
+      person_id: "89746"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Red Riding Hood; Rapunzel"
+      performer: "Jean Kelly"
+      person_id: "53610"
+      covers: null
+      start: null
+      end: null
+    - character: "Cinderella's Mother; Cinderella's Stepmother; Giant; Grandmother; Jack's Mother"
+      performer: "Carolyn Marlow"
+      person_id: "15040"
+      covers: null
+      start: null
+      end: null
+    - character: "Baker's Wife"
+      performer: "Kay McClelland"
+      person_id: "62860"
+      covers: null
+      start: null
+      end: null
+    - character: "Baker's Wife"
+      performer: "Lauren Mitchell"
+      person_id: "65083"
+      covers: null
+      start: null
+      end: null
+    - character: "Cinderella's Prince; Jack; Rapunzel's Prince; Wolf"
+      performer: "Michael Piontek"
+      person_id: "79068"
+      covers: null
+      start: null
+      end: null
+    - character: "Cinderella's Prince; Wolf"
+      performer: "Chuck Wagner"
+      person_id: "18234"
+      covers: null
+      start: null
+      end: null
+    - character: "Cinderella; Florinda; Lucinda"
+      performer: "Pamela Winslow"
+      person_id: "pbp-pamelawinslow"
+      covers: null
+      start: null
+      end: null
+    - character: "Baker's Wife; Florinda; Lucinda"
+      performer: "Colleen Fitzpatrick"
+      person_id: "19355"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -211,6 +463,22 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Scott Frankel"
+      person_id: "98975"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jeffrey Saver"
+      person_id: "54344"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "director"
       name: "James Lapine"
@@ -227,6 +495,14 @@ people:
       role: "assistant to the director"
       name: "RJ Cutler"
       person_id: "90813"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Lar Lubovitch"
+      person_id: "64610"
     - department: "design"
       role: "sound designer"
       name: "Alan Stieb"
@@ -247,6 +523,30 @@ people:
       role: "scenic designer"
       name: "Tony Straiges"
       person_id: "105972"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Alan Stieb"
+      person_id: "1939"
+    - department: "design"
+      role: "Sound Design"
+      name: "James Brousseau"
+      person_id: "pbp-jamesbrousseau"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -260,6 +560,45 @@ people:
     - role: "producer"
       name: "Rick Steiner"
       person_id: "93364"
+    - role: "Producer"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - role: "Producer"
+      name: "Rocco Landesman"
+      person_id: "95226"
+    - role: "Producer"
+      name: "Rick Steiner"
+      person_id: "93364"
+    - role: "Producer"
+      name: "M. Anthony Fisher"
+      person_id: "pbp-manthonyfisher"
+    - role: "Producer"
+      name: "Frederic H Mayerson"
+      person_id: "36804"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "Greg C. Mosher"
+      person_id: "pbp-gregcmosher"
+    - role: "Associate Producer"
+      name: "Paula Fisher"
+      person_id: "pbp-paulafisher"
+    - role: "Associate Producer"
+      name: "David B. Brode"
+      person_id: "pbp-davidbbrode"
+    - role: "Associate Producer"
+      name: "The Mutual Benefit Companies"
+      person_id: "pbp-themutualbenefitcompanies"
+    - role: "Associate Producer"
+      name: "Fifth Avenue Productions"
+      person_id: "33756"
+    - role: "Executive Producer"
+      name: "Michael David"
+      person_id: "78587"
+    - role: "Original Producer"
+      name: "The Old Globe Theatre"
+      person_id: "pbp-theoldglobetheatre"
   crew:
     - role: "production stage manager"
       name: "Frank Hartenstein"
@@ -270,6 +609,27 @@ people:
     - role: "stage manager"
       name: "Johnna Murray"
       person_id: "58890"
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Stage Manager"
+      name: "Johnna Murray"
+      person_id: "58890"
+    - role: "Assistant Stage Manager"
+      name: "Marianne Cane"
+      person_id: "73274"
+    - role: "Assistant Stage Manager"
+      name: "James Dawson"
+      person_id: "51399"
+    - role: "Stage Manager"
+      name: "Marianne Cane"
+      person_id: "73274"
+    - role: "Assistant Stage Manager"
+      name: "Donna A Drake"
+      person_id: "24428"
+    - role: "Assistant Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
   orchestra:
     - instrument: "cello"
       performer: "Eileen Folson"
@@ -323,7 +683,103 @@ people:
       performer: "Wilmer Wise"
       person_id: "111866"
       chair: null
-  replacements: []
+    - instrument: "Violin 1"
+      performer: "Marilyn Reynolds"
+      person_id: "73871"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "John Campo"
+      person_id: "57068"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eileen Folson"
+      person_id: "28750"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "John J Moses"
+      person_id: "57814"
+      chair: null
+    - instrument: "Flute"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "Horn I"
+      performer: "Ronald Sell"
+      person_id: "95810"
+      chair: null
+    - instrument: "Horn II"
+      performer: "Richard Hagen"
+      person_id: "92787"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Robert Ayers"
+      person_id: "93710"
+      chair: null
+    - instrument: "Piano"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
+    - instrument: "Stand Up Bass"
+      performer: "Joseph Bonjiorno"
+      person_id: "pbp-josephbonjiorno"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wilmer Wise"
+      person_id: "111866"
+      chair: null
+    - instrument: "Viola I"
+      performer: "Karl Bargen"
+      person_id: "61877"
+      chair: null
+    - instrument: "Viola II"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Violin II"
+      performer: "Laura Corcos"
+      person_id: "64881"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jennifer Chatfield"
+      person_id: "pbp-jenniferchatfield"
+      character: "Baker's Wife; Florinda; Lucinda"
+    - role: "Replacement Performer"
+      name: "Adam Grupper"
+      person_id: "783"
+      character: "Baker; Cinderella's Father"
+    - role: "Replacement Performer"
+      name: "Gregory North"
+      person_id: "41997"
+      character: "Baker; Cinderella's Father; Cinderella's Prince; Mysterious Man; Narrator; Steward; Wolf"
+    - role: "Replacement Performer"
+      name: "James Judy"
+      person_id: "51725"
+      character: "Baker; Cinderella's Father; Mysterious Man; Narrator; Steward; Wolf"
+    - role: "Replacement Performer"
+      name: "Judith Moore"
+      person_id: "60721"
+      character: "Cinderella's Mother; Cinderella's Stepmother; Giant; Grandmother; Jack's Mother"
+    - role: "Replacement Performer"
+      name: "Dean Butler"
+      person_id: "pbp-deanbutler"
+      character: "Cinderella's Prince; Wolf"
+    - role: "Replacement Performer"
+      name: "Marin Mazzie"
+      person_id: "73897"
+      character: "Cinderella; Florinda; Lucinda; Witch"
+    - role: "Replacement Performer"
+      name: "Cindy Robinson"
+      person_id: "18268"
+      character: "Cinderella; Little Red Riding Hood; Rapunzel"
+    - role: "Replacement Performer"
+      name: "Jonathan Dokuchitz"
+      person_id: "59120"
+      character: "Jack; Rapunzel's Prince; Wolf"
+    - role: "Replacement Performer"
+      name: "Lauren Velez"
+      person_id: "pbp-laurenvelez"
+      character: "Witch"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-10-04"
@@ -1007,11 +1463,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1049,7 +1503,8 @@ The second collaboration between Sondheim and Lapine after Sunday in the Park wi
 | Field | Value |
 | --- | --- |
 | Opened | 1987-11-05 |
-| Previewed from | — |
+| Previewed from | 1987-09-29 |
+| Previews | unknown |
 | Closed | 1989-09-03 |
 | Performances | 765 |
 | Intermissions | 1 |
@@ -1069,7 +1524,9 @@ No pre-Broadway engagement recorded.
 | Baker's Wife | Joanna Gleason |
 | Cinderella | Kim Crosby |
 | Cinderella's Father | Edmund Lyndeck |
+| Cinderella's Mother; Giant; Grandmother | Merle Louise |
 | Cinderella's Prince | Robert Westenberg |
+| Cinderella's Prince; Wolf | Robert Westenberg |
 | Cinderella's Stepmother | Carolyn Marlow |
 | Cinderella's Stepmother | Joy Franz |
 | Florinda | Kay McClelland |
@@ -1079,13 +1536,35 @@ No pre-Broadway engagement recorded.
 | Jack's Mother | Barbara Bryne |
 | Little Red Riding Hood | Danielle Ferland |
 | Lucinda | Lauren Mitchell |
+| Mysterious Man; Narrator | Tom Aldredge |
 | Narrator | Tom Aldredge |
 | Rapunzel | Pamela Winslow Kashani |
+| Rapunzel | Pamela Winslow |
 | Rapunzel's Prince | Chuck Wagner |
 | Rapunzel's Prince | Michael Piontek |
 | Sleeping Beauty | Maureen Davis |
 | Snow White | Jean Kelly |
 | Steward | Philip Hoffman |
+| Unnamed role | Teresa Burrell |
+| Unnamed role | Betsy Joslyn |
+| Unnamed role | Cindy Robinson |
+| Unnamed role | Dick Cavett |
+| Unnamed role | Don Goodspeed |
+| Unnamed role | Edmund Lyndeck |
+| Unnamed role | Ellen Foley |
+| Unnamed role | Jeff Blumenkrantz |
+| Unnamed role | Kay McClelland |
+| Unnamed role | Lauren Mitchell |
+| Unnamed role | Marin Mazzie |
+| Unnamed role | Mary Gordon Murray |
+| Unnamed role | Adam Grupper |
+| Unnamed role | Nancy Dussault |
+| Unnamed role | Patricia Ben Peterson |
+| Unnamed role | Phylicia Rashad |
+| Unnamed role | Cynthia Sikes |
+| Unnamed role | Dean Butler |
+| Unnamed role | Heather Shulman |
+| Unnamed role | LuAnne Ponce |
 | Witch | Suzzanne Douglas |
 | Witch | Bernadette Peters |
 
@@ -1093,12 +1572,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baker's Wife | Kay McClelland | Understudy/Swing |
+| Baker's Wife | Lauren Mitchell | Understudy/Swing |
+| Baker's Wife; Florinda; Lucinda | Colleen Fitzpatrick | Understudy/Swing |
+| Baker; Cinderella's Father | Philip Hoffman | Understudy/Swing |
+| Cinderella's Mother; Cinderella's Stepmother; Giant; Grandmother; Jack's Mother | Carolyn Marlow | Understudy/Swing |
+| Cinderella's Prince; Jack; Rapunzel's Prince; Wolf | Michael Piontek | Understudy/Swing |
+| Cinderella's Prince; Wolf | Chuck Wagner | Understudy/Swing |
+| Cinderella; Florinda; Lucinda | Pamela Winslow | Understudy/Swing |
+| Cinderella; Sleeping Beauty; Witch | Suzzanne Douglas | Understudy/Swing |
+| Jack; Rapunzel's Prince; Steward | Jeff Blumenkrantz | Understudy/Swing |
+| Little Red Riding Hood; Rapunzel | Jean Kelly | Understudy/Swing |
+| Little Red Riding Hood; Rapunzel; Snow White | Maureen Davis | Understudy/Swing |
+| Mysterious Man; Narrator | Edmund Lyndeck | Understudy/Swing |
+| Witch | Joy Franz | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baker's Wife; Florinda; Lucinda | Jennifer Chatfield | Replacement Performer |
+| Baker; Cinderella's Father | Adam Grupper | Replacement Performer |
+| Baker; Cinderella's Father; Cinderella's Prince; Mysterious Man; Narrator; Steward; Wolf | Gregory North | Replacement Performer |
+| Baker; Cinderella's Father; Mysterious Man; Narrator; Steward; Wolf | James Judy | Replacement Performer |
+| Cinderella's Mother; Cinderella's Stepmother; Giant; Grandmother; Jack's Mother | Judith Moore | Replacement Performer |
+| Cinderella's Prince; Wolf | Dean Butler | Replacement Performer |
+| Cinderella; Florinda; Lucinda; Witch | Marin Mazzie | Replacement Performer |
+| Cinderella; Little Red Riding Hood; Rapunzel | Cindy Robinson | Replacement Performer |
+| Jack; Rapunzel's Prince; Wolf | Jonathan Dokuchitz | Replacement Performer |
+| Witch | Lauren Velez | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Jeffrey Saver, Scott Frankel |
+| Music Orchestrations | Jonathan Tunick |
+| Musical Director | Paul Gemignani |
 | assistant conductor | Jeffrey Saver |
 | composer | Stephen Sondheim |
 | musical director | Paul Gemignani |
@@ -1108,6 +1620,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Lapine |
+| Musical Staging | Lar Lubovitch |
 | assistant to the choreographer | Lila York |
 | assistant to the director | RJ Cutler |
 | choreographer (musical staging) | Lar Lubovitch |
@@ -1117,6 +1631,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Hould Ward |
+| Hair Design | Phyllis Della |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Tony Straiges |
+| Sound Design | Alan Stieb, James Brousseau |
 | costume designer | Ann Hould Ward |
 | hair designer | Phyllis Della Illien |
 | lighting designer | Richard Nelson |
@@ -1127,6 +1646,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner, Jon Wilner, Peter LeDonne, Serino, Coyne &amp; Nappi |
+| Associate Producer | David B. Brode, Fifth Avenue Productions, Greg C. Mosher, Paula Fisher, The Mutual Benefit Companies |
+| Casting | Joanna Merlin |
+| Casting Consultant | Ira Weitzman, John Lyons |
+| Company Manager | Sandra Carlson |
+| Executive Producer | Michael David |
+| General Manager | David, Strong, Warner, Inc. |
+| General Press Representative | The Joshua Ellis Office |
+| Original Producer | The Old Globe Theatre |
+| Producer | Frederic H Mayerson, Heidi Ettinger, Jujamcyn Theaters, M. Anthony Fisher, Rick Steiner, Rocco Landesman |
 | advertising | Jon Wilner |
 | associate producer | Fifth Avenue Productions |
 | casting | Joanna Merlin |
@@ -1142,6 +1671,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donna A Drake, James Dawson, Karen Armstrong, Marianne Cane |
+| Production Stage Manager | Frank Hartenstein |
+| Stage Manager | Johnna Murray, Marianne Cane |
 | assistant stage manager | James Dawson |
 | production stage manager | Frank Hartenstein |
 | stage manager | Johnna Murray |
@@ -1150,6 +1682,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bassoon | John Campo |
+| Cello | Eileen Folson |
+| Clarinet | John J Moses |
+| Flute | Les Scott |
+| Horn I | Ronald Sell |
+| Horn II | Richard Hagen |
+| Percussion | Robert Ayers |
+| Piano | Paul Ford |
+| Stand Up Bass | Joseph Bonjiorno |
+| Trumpet | Wilmer Wise |
+| Viola I | Karl Bargen |
+| Viola II | Maxine Roach |
+| Violin 1 | Marilyn Reynolds |
+| Violin II | Laura Corcos |
 | bassoon | John Campo |
 | cello | Eileen Folson |
 | clarinet | John J Moses |
@@ -1168,6 +1714,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | James Lapine |
+| Concertmistress | Marilyn Reynolds |
+| Costumes based on original concepts by | Patricia Zipprodt |
+| Lyrics | Stephen Sondheim |
+| Magic Consultant | Charles Reynolds |
+| Music | Stephen Sondheim |
+| Music Contractor | Ronald Sell |
+| Music Preparation Supervisor | Chelsea Music Services, Inc., Evan Morris, Mathilde Pincus |
+| Photographer | Martha Swope |
+| Production Supervisor | Pete Feller |
+| Synthesizers | Jeffrey Saver |
+| Vocal Coach | Kristin Linklater |
 | bookwriter | James Lapine |
 | music preparation supervisor | Mathilde Pincus |
 | production photographer | Martha Swope |
@@ -1225,12 +1783,9 @@ The Witch discovers the Prince's visits to Rapunzel and demands she stay shelter
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1957-11-20"
       end: "1958-05-03"
@@ -93,12 +93,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Clementine"
+      performer: "Barbara Ellen Myers"
+      person_id: "pbp-barbaraellenmyers"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Peter Hall"
+      person_id: "89204"
+    - department: "direction"
+      role: "Director"
       name: "Peter Hall"
       person_id: "89204"
     - department: "design"
@@ -109,8 +120,22 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew:
@@ -123,8 +148,21 @@ people:
     - role: "assistant stage manager"
       name: "Richard Bender"
       person_id: "92513"
+    - role: "Production Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Stage Manager"
+      name: "Frank Dudley"
+      person_id: "35402"
+    - role: "Assistant Stage Manager"
+      name: "Richard Bender"
+      person_id: "92513"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bert Freed"
+      person_id: "9854"
+      character: "Dr. Jacobson"
 box_office:
   source: null
   first_week: null
@@ -278,7 +316,7 @@ sources:
 
 # The Rope Dancers
 
-*Original play · opened 20 November 1957 at the Cort Theatre (Broadway), New York*
+*Original play · opened 20 November 1957 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -290,11 +328,12 @@ The Rope Dancers is a dramatic stage play written by American playwright Morton 
 | --- | --- |
 | Opened | 1957-11-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-05-03 |
 | Performances | 189 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -306,6 +345,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Clementine | Barbara Myers |
+| Clementine | Barbara Ellen Myers |
 | Dr. Jacobson | Theodore Bikel |
 | James Hyland | Art Carney |
 | Lameschnik | Joseph Julian |
@@ -321,6 +361,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Jacobson | Bert Freed | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -329,12 +375,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Hall |
 | director | Peter Hall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Scenic Design | Boris Aronson |
 | costume designer | Patricia Zipprodt |
 | scenic designer | Boris Aronson |
 
@@ -342,6 +391,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Morton Gottlieb |
+| General Manager | Victor Samrock |
+| Press Assistant | Mae Lyons |
+| Press Associate | Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
+| Producer | Gilbert Miller, The Playwrights' Company |
 | company manager | Morton Gottlieb |
 | general manager | Victor Samrock |
 | press assistant | Mae Lyons |
@@ -353,6 +408,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Bender |
+| Production Stage Manager | Lucia Victor |
+| Stage Manager | Frank Dudley |
 | assistant stage manager | Richard Bender |
 | production stage manager | Lucia Victor |
 | stage manager | Frank Dudley |
@@ -365,6 +423,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Morton Wishengrad |
 | assistant to mr. aronson | Lisa Jalowetz |
 | playwright | Morton Wishengrad |
 | production assistant | Edward H Davis |

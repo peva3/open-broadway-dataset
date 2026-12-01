@@ -13,8 +13,8 @@ dates:
   opening: "2013-04-16"
   closing: "2013-06-02"
 counts:
-  previews: null
-  performances: 0
+  previews: 29
+  performances: 56
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -107,7 +107,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dixie Evans"
+      performer: "Rachel Brosnahan"
+      person_id: "pbp-rachelbrosnahan"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Connie Bliss; Dixie Evans"
+      performer: "Katya Campbell"
+      person_id: "62798"
+      covers: null
+      start: null
+      end: null
+    - character: "Marion Castle; Patty Benedict"
+      performer: "Erika Rolfsrud"
+      person_id: "31361"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Castle; Smiley Coy"
+      performer: "Lee Aaron Rosen"
+      person_id: "65546"
+      covers: null
+      start: null
+      end: null
+    - character: "Hank Teagle; Buddy Bliss; Russell"
+      performer: "Baylen Thomas"
+      person_id: "8704"
+      covers: null
+      start: null
+      end: null
+    - character: "Nat Danziger; Marcus Hoff"
+      performer: "Mark Zeisler"
+      person_id: "74849"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -135,6 +172,54 @@ people:
       role: "producer (artistic director, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Alexander Greenfield"
+      person_id: "2630"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Steven P. Nemphos"
+      person_id: "pbp-stevenpnemphos"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Tom O'Connor"
+      person_id: "pbp-tomoconnor"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "costumes designer"
       name: "Catherine Schreiber"
@@ -147,11 +232,60 @@ people:
       role: "sets designer"
       name: "John Lee Beatty"
       person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Peter West"
+      person_id: "89473"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "brandon wolcott"
+      person_id: "112665"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Winnie Y Lok"
+      person_id: "112024"
+    - role: "Stage Manager"
+      name: "Carlos Maisonet"
+      person_id: "14519"
   orchestra: []
   replacements: []
 box_office:
@@ -252,12 +386,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -295,8 +426,9 @@ The Big Knife is an American play by Clifford Odets. The original production was
 | --- | --- |
 | Opened | 2013-04-16 |
 | Previewed from | 2013-03-22 |
+| Previews | 29 |
 | Closed | 2013-06-02 |
-| Performances | unknown |
+| Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -314,6 +446,7 @@ No pre-Broadway engagement recorded.
 | Charlie Castle | Bobby Cannavale |
 | Connie Bliss | Ana Reeder |
 | Dixie Evans | Rachel Norton |
+| Dixie Evans | Rachel Brosnahan |
 | Hank Teagle | CJ Wilson |
 | Marcus Hoff | Richard Kind |
 | Marion Castle | Marin Ireland |
@@ -326,7 +459,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie Castle; Smiley Coy | Lee Aaron Rosen | Understudy/Swing |
+| Connie Bliss; Dixie Evans | Katya Campbell | Understudy/Swing |
+| Hank Teagle; Buddy Bliss; Russell | Baylen Thomas | Understudy/Swing |
+| Marion Castle; Patty Benedict | Erika Rolfsrud | Understudy/Swing |
+| Nat Danziger; Marcus Hoff | Mark Zeisler | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -338,6 +481,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Alexander Greenfield, Steven P. Nemphos |
+| Director | Doug Hughes |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Managing Director | Greg Backstrom |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Tom O'Connor |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | director | Doug Hughes |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -348,6 +502,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Aaron Porter |
+| Associate Costume Designer | Ryan Park |
+| Associate Lighting Designer | Peter West |
+| Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Designer | brandon wolcott |
+| Costume Design | Catherine Zuber |
+| Hair & Wig Design | Tom Watson |
+| Lighting Design | James F Ingalls |
+| Make-Up Design | Ashley Ryan |
+| Original Music & Sound Design | David Van+Tieghem |
 | costumes designer | Catherine Schreiber |
 | lighting designer | James F Ingalls |
 | sets designer | John Lee Beatty |
@@ -356,11 +520,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| <i>The Big Knife</i> General Manager | Denise Cooper |
+| Advertising | SpotCo |
+| Casting | Jim Carnahan |
+| Company Manager | Carly DiFulvio Allen |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Steven Pipps |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Winnie Y Lok |
+| Stage Manager | Carlos Maisonet |
 
 ## Orchestra
 
@@ -370,6 +546,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Consultant | J David Brimmer |
+| Playwright | Clifford Odets |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Properties Supervisor | Matthew Hodges |
+| Set Design | John Lee Beatty |
 | playwright | Clifford Odets |
 
 ## Box Office
@@ -409,13 +591,9 @@ Garfield played major movie star Charlie Castle, whose idealistic wife Marion ha
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-10-24"
-  closing: null
+  closing: "1936-09-12"
 counts:
   previews: null
   performances: 373
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1935-10-24"
-      end: null
+      end: "1936-09-12"
       note: null
   pre_broadway:
     flagged: false
@@ -122,11 +122,22 @@ people:
       role: "director (staging)"
       name: "Martin Jones"
       person_id: "75287"
+    - department: "direction"
+      role: "Staging"
+      name: "Martin Jones"
+      person_id: "75287"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Golden"
+      person_id: "82252"
+  producers:
+    - role: "Producer"
+      name: "Martin Jones"
+      person_id: "75287"
   crew: []
   orchestra: []
   replacements: []
@@ -162,7 +173,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -200,12 +210,13 @@ Mulatto: A Tragedy of the Deep South is a tragic play about race issues in the A
 | --- | --- |
 | Opened | 1935-10-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-09-12 |
 | Performances | 373 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,6 +245,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,17 +257,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Martin Jones |
 | director (staging) | Martin Jones |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Golden |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Martin Jones |
 
 ## Stage Crew
 
@@ -266,6 +285,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Langston Hughes |
 | playwright | Langston Hughes |
 
 ## Box Office
@@ -292,7 +312,6 @@ Scene 2: Sam leads the undertaker into the house to retrieve Colonel Norwood's b
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

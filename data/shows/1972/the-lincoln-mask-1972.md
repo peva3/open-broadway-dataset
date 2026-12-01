@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-10-20"
   opening: "1972-10-30"
   closing: "1972-11-04"
 counts:
-  previews: null
+  previews: 19
   performances: 8
   intermissions: 0
 runtime_minutes: null
@@ -142,7 +142,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Georgina; Mrs. Shields"
+      performer: "Jean Bruno"
+      person_id: "53453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Henry; Lord Dundreary"
+      performer: "Alek Primrose"
+      person_id: "2418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenkins; Stewart; Vernon"
+      performer: "Eric Tavaris"
+      person_id: "31266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edwin M. Stanton; Sir Edward"
+      performer: "Joseph Warren"
+      person_id: "60087"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mary Todd"
+      performer: "Ronnie Clair Edwards"
+      person_id: "95853"
+      covers: null
+      start: null
+      end: null
+    - character: "Florence; Georgina; Mary Meredith; Mrs. Shields"
+      performer: "Tanny McDonald"
+      person_id: "103053"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenkins; Shields; Stewart; Vernon; William Herndon"
+      performer: "William Charles Reilly"
+      person_id: "110384"
+      covers: null
+      start: null
+      end: null
+    - character: "Abraham Lincoln; Asa Trenchard; Ninian Edwards"
+      performer: "Ray Stewart"
+      person_id: "91629"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -150,10 +202,22 @@ people:
       role: "composer (incidental music)"
       name: "Ezra Laderman"
       person_id: "33120"
+    - department: "music"
+      role: "Incidental Music by"
+      name: "Ezra Laderman"
+      person_id: "33120"
     - department: "direction"
       role: "director"
       name: "Gene Frankel"
       person_id: "37940"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Frankel"
+      person_id: "37940"
+    - department: "direction"
+      role: "Assistant Director (for the \"Our American Cousin\" sequences)"
+      name: "Patricia Cope"
+      person_id: "86955"
     - department: "design"
       role: "scenic designer"
       name: "Kert F Lundell"
@@ -166,10 +230,28 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer"
       name: "Albert W Selden"
       person_id: "2276"
+    - role: "Producer"
+      name: "Albert Selden"
+      person_id: "2236"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
   crew:
     - role: "stage manager"
       name: "Al Leberfeld"
@@ -177,6 +259,12 @@ people:
     - role: "production stage manager"
       name: "Frank Hamilton"
       person_id: "35530"
+    - role: "Production Stage Manager"
+      name: "Frank Hamilton"
+      person_id: "35530"
+    - role: "Stage Manager"
+      name: "Alfred Leberfeld"
+      person_id: "3001"
   orchestra: []
   replacements: []
 box_office:
@@ -208,12 +296,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -239,7 +324,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1972-10-30 |
-| Previewed from | — |
+| Previewed from | 1972-10-20 |
+| Previews | 19 |
 | Closed | 1972-11-04 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -257,9 +343,13 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Abraham Lincoln | Fred Gwynne |
 | Asa Trenchard | Earl Hindman |
+| Dr. Henry; Lord Dundreary | Alek Primrose |
+| Edwin M. Stanton; Sir Edward | Joseph Warren |
 | Elizabeth Edwards | Tanny McDonald |
 | Florence | Ronnie Clair Edwards |
 | Georgina | Jean Bruno |
+| Georgina; Mrs. Shields | Jean Bruno |
+| Jenkins; Stewart; Vernon | Eric Tavaris |
 | Lincoln at Ford's Theater | Ray Stewart |
 | Lord Dundreary | Alek Primrose |
 | Mary Meredith | Patricia Cope |
@@ -276,24 +366,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abraham Lincoln; Asa Trenchard; Ninian Edwards | Ray Stewart | Understudy/Swing |
+| Florence; Georgina; Mary Meredith; Mrs. Shields | Tanny McDonald | Understudy/Swing |
+| Jenkins; Shields; Stewart; Vernon; William Herndon | William Charles Reilly | Understudy/Swing |
+| Mary Todd | Ronnie Clair Edwards | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music by | Ezra Laderman |
 | composer (incidental music) | Ezra Laderman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director (for the "Our American Cousin" sequences) | Patricia Cope |
+| Director | Gene Frankel |
 | director | Gene Frankel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Quinn Stuart |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Kert F Lundell |
 | costume designer | Patricia Quinn Stuart |
 | lighting designer | Thomas Skelton |
 | scenic designer | Kert F Lundell |
@@ -302,6 +407,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Gifford / Wallace, Inc. |
+| Producer | Albert Selden, Jerome Minskoff |
 | general press representative | Inc. Gifford / Wallace |
 | producer | Albert W Selden |
 
@@ -309,6 +416,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Hamilton |
+| Stage Manager | Alfred Leberfeld |
 | production stage manager | Frank Hamilton |
 | stage manager | Al Leberfeld |
 
@@ -320,6 +429,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Audio | Jack Shearing |
+| Writer | V J Longhi |
 | playwright | V J Longhi |
 
 ## Box Office
@@ -340,8 +451,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -349,7 +458,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

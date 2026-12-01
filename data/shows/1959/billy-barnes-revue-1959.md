@@ -79,6 +79,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Arthur in \"The Pembrooke Story\"; Champ; Fred; Jack; Native; Oed; One of Tanya's Fellas; One of the Ads; Sam; Teacher's Pet"
+      performer: "Ken Berry"
+      person_id: "pbp-kenberry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert Convy; Daddy; Dean; Dick; John; Moderator; Native; One of Tanya's Fellas; One of the Ads"
+      performer: "Bert Convy"
+      person_id: "9834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Mama; Edythe; Forgotten Woman; Girl with Hat; Lolly; Mary Lou; Matron; Ruby; Sour Little Girl; Staff; Turista; Vamp"
+      performer: "Ann Guilbert"
+      person_id: "5283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginger; Jeanette; Lily; Marilyn; Native; P.T.A. Principal; Rosabelle Haley; Sarah; Shirley; Tanya"
+      performer: "Joyce Jameson"
+      person_id: "60522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatnik; Dolly; Gold Digger; Miss O'Brien; Native; One of the Ads; Sweet Little Girl; Wife"
+      performer: "Jackie Joseph"
+      person_id: "50812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatnik; Fire Prevention Queen; Jo; Maggie; Peddler; Staff; Step-Mommy; Teacher; Tramp"
+      performer: "Patti Regan"
+      person_id: "87364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur in \"Safari a la Marilyn\"; Beatnik; Brick; Harry; Herman; Husband; Mr. Lernstein; Narrator; Nelson; Principal"
+      performer: "Bob Rodgers"
+      person_id: "12134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Daddy; Bully; Camp; Forgotten Man; Host; J.N.; Native; Papa; Peter; Poor Soul; Surgeon; The Prophet; Warden"
+      performer: "Len Weinrib"
+      person_id: "65936"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -95,8 +151,20 @@ people:
       role: "musical director"
       name: "Billy Barnes"
       person_id: "11455"
+    - department: "music"
+      role: "Musical Director"
+      name: "Billy Barnes"
+      person_id: "11455"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Armin Hoffman"
+      person_id: "6661"
     - department: "direction"
       role: "director"
+      name: "Bob Rodgers"
+      person_id: "12134"
+    - department: "direction"
+      role: "Director"
       name: "Bob Rodgers"
       person_id: "12134"
     - department: "design"
@@ -107,6 +175,14 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Glenn Holse"
+      person_id: "40971"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer (in association with)"
       name: "Bob Reese"
@@ -114,10 +190,19 @@ people:
     - role: "producer"
       name: "George Eckstein"
       person_id: "38665"
+    - role: "Producer"
+      name: "George Eckstein"
+      person_id: "38665"
   crew:
     - role: "stage manager"
       name: "Howard Ostroff"
       person_id: "47499"
+    - role: "Stage Manager"
+      name: "Howard Ostroff"
+      person_id: "47499"
+    - role: "Stage Manager"
+      name: "John Holden"
+      person_id: "57738"
   orchestra: []
   replacements: []
 box_office:
@@ -181,6 +266,7 @@ sources:
 | --- | --- |
 | Opened | 1959-07-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-10-17 |
 | Performances | 87 |
 | Intermissions | 1 |
@@ -197,9 +283,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Do a Revue" performer | Joyce Jameson |
+| Arthur in "Safari a la Marilyn"; Beatnik; Brick; Harry; Herman; Husband; Mr. Lernstein; Narrator; Nelson; Principal | Bob Rodgers |
+| Arthur in "The Pembrooke Story"; Champ; Fred; Jack; Native; Oed; One of Tanya's Fellas; One of the Ads; Sam; Teacher's Pet | Ken Berry |
 | Beatnik | Bob Rodgers |
 | Beatnik | Jackie Joseph |
+| Beatnik; Dolly; Gold Digger; Miss O'Brien; Native; One of the Ads; Sweet Little Girl; Wife | Jackie Joseph |
+| Beatnik; Fire Prevention Queen; Jo; Maggie; Peddler; Staff; Step-Mommy; Teacher; Tramp | Patti Regan |
+| Bert Convy; Daddy; Dean; Dick; John; Moderator; Native; One of Tanya's Fellas; One of the Ads | Bert Convy |
+| Big Daddy; Bully; Camp; Forgotten Man; Host; J.N.; Native; Papa; Peter; Poor Soul; Surgeon; The Prophet; Warden | Len Weinrib |
+| Big Mama; Edythe; Forgotten Woman; Girl with Hat; Lolly; Mary Lou; Matron; Ruby; Sour Little Girl; Staff; Turista; Vamp | Ann Guilbert |
 | Dick | Bert Convy |
+| Ginger; Jeanette; Lily; Marilyn; Native; P.T.A. Principal; Rosabelle Haley; Sarah; Shirley; Tanya | Joyce Jameson |
 | Lolly | Ann Guilbert |
 | Papa | Len Weinrib |
 | Peddler | Patti Regan |
@@ -210,10 +304,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Director | Armin Hoffman |
+| Musical Director | Billy Barnes |
 | associate musical director | Armin Hoffman |
 | lyricist | Billy Barnes |
 | musical director | Billy Barnes |
@@ -222,12 +322,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bob Rodgers |
 | director | Bob Rodgers |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Glenn Holse |
 | lighting designer | Peggy Clark |
 | scenic designer | Glenn Holse |
 
@@ -235,6 +338,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Benjamin Rothman |
+| Press Representative | Samuel J Friedman |
+| Producer | George Eckstein |
 | press representative | Samuel J Friedman |
 | producer | George Eckstein |
 | producer (in association with) | Bob Reese |
@@ -243,6 +349,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Howard Ostroff, John Holden |
 | stage manager | Howard Ostroff |
 
 ## Orchestra
@@ -253,6 +360,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Bob Rodgers |
+| Costume Supervision | Berman Costume Co., Peggy Morrison |
+| Lyrics | Billy Barnes |
+| Music | Billy Barnes |
+| Musician | Virginia de Luce |
+| Produced in Association With | Bob Reese |
 | bookwriter | Bob Rodgers |
 | costume supervisor | Peggy Morrison |
 

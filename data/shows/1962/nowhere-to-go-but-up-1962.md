@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-11-08"
   opening: "1962-11-10"
   closing: "1962-11-17"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1962-11-10"
       end: "1962-11-17"
@@ -296,7 +296,181 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Moe Smith"
+      performer: "Martin Balsam"
+      person_id: "75212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Dee"
+      performer: "Bert Convy"
+      person_id: "9834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Reporter"
+      performer: "Val Avery"
+      person_id: "106522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar; Member of \"The Gang\""
+      performer: "Bob Avian"
+      person_id: "11920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Vie Girl"
+      performer: "Nicole Barth"
+      person_id: "84768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Vie Girl; Lady with Laundry"
+      performer: "Sally Ann Carlson"
+      person_id: "97880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Vie Girl"
+      performer: "Diane Coup&eacute;"
+      person_id: "pbp-dianecoupeacute"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Vie Girl"
+      performer: "Dorothy D'Honau"
+      person_id: "24976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "HF Green"
+      person_id: "42789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hop Family Member; La Vie Girl; Sally"
+      performer: "Sally Lee"
+      person_id: "97950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hop Wong; Hymie"
+      performer: "Phil Leeds"
+      person_id: "89594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hop Family Member"
+      performer: "Jodi Long"
+      person_id: "56188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"The Gang\""
+      performer: "Larry Merritt"
+      person_id: "64753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"The Gang\""
+      performer: "Frank Pietri"
+      person_id: "35858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hop Family Member; Member of \"The Gang\""
+      performer: "Bill Starr"
+      person_id: "11289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Vie Girl"
+      performer: "Dean Taliaferro"
+      person_id: "22598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hop Family Member; La Vie Girl"
+      performer: "Eleonore Treiber"
+      person_id: "29276"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anthony Baiello"
+      performer: "Val Avery"
+      person_id: "106522"
+      covers: null
+      start: null
+      end: null
+    - character: "Moe Smith"
+      performer: "Don Doherty"
+      person_id: "23946"
+      covers: null
+      start: null
+      end: null
+    - character: "Izzy Einstein"
+      performer: "HF Green"
+      person_id: "42789"
+      covers: null
+      start: null
+      end: null
+    - character: "Wilma Risque"
+      performer: "Dean Taliaferro"
+      person_id: "22598"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Morgan"
+      performer: "Barbara Marcon"
+      person_id: "8308"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Dee"
+      performer: "Joel Craig"
+      person_id: "56570"
+      covers: null
+      start: null
+      end: null
+    - character: "Hop Wong; Hymie"
+      performer: "Art Wallace"
+      person_id: "6799"
+      covers: null
+      start: null
+      end: null
+    - character: "Lupo"
+      performer: "James Weiss"
+      person_id: "52284"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -312,6 +486,18 @@ people:
       role: "composer"
       name: "Sol Berkowitz"
       person_id: "100455"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Michael Bennett"
@@ -324,6 +510,18 @@ people:
       role: "director"
       name: "Sidney Lumet"
       person_id: "100125"
+    - department: "direction"
+      role: "Director"
+      name: "Sidney Lumet"
+      person_id: "100125"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ron Field"
+      person_id: "95623"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
     - department: "design"
       role: "scenic designer"
       name: "Peter Larkin"
@@ -336,10 +534,28 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Stephen H Scheuer"
       person_id: "101285"
+    - role: "Producer"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
   crew:
     - role: "stage manager"
       name: "Don Doherty"
@@ -347,6 +563,15 @@ people:
     - role: "production stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "Production Stage Manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+    - role: "Stage Manager"
+      name: "Don Doherty"
+      person_id: "23946"
+    - role: "Assistant Stage Manager"
+      name: "Rico Froehlich"
+      person_id: "93389"
   orchestra: []
   replacements: []
 box_office:
@@ -378,12 +603,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -402,19 +625,20 @@ sources:
 
 # Nowhere to Go But Up
 
-*Original musical · opened 10 November 1962 at the Winter Garden Theatre (Broadway), New York*
+*Original musical · opened 10 November 1962 at the Winter Garden Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1962-11-10 |
-| Previewed from | — |
+| Previewed from | 1962-11-08 |
+| Previews | unknown |
 | Closed | 1962-11-17 |
 | Performances | 9 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -426,28 +650,42 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anthony Baiello | Bruce Gordon |
+| Beggar; Member of "The Gang" | Bob Avian |
 | Guard | Dan Rehg |
 | Hop Family Member | Jodi Kim Long |
+| Hop Family Member | Jodi Long |
+| Hop Family Member; La Vie Girl | Eleonore Treiber |
+| Hop Family Member; La Vie Girl; Sally | Sally Lee |
+| Hop Family Member; Member of "The Gang" | Bill Starr |
 | Hop Wong | Phil Leeds |
+| Hop Wong; Hymie | Phil Leeds |
 | Izzy Einstein | Tom Bosley |
 | Jean Morgan | Mary Ann Mobley |
+| La Vie Girl | Dean Taliaferro |
 | La Vie Girl | Diane Coupé |
+| La Vie Girl | Dorothy D'Honau |
 | La Vie Girl | Eleonore Treiber |
 | La Vie Girl | Jami Landi |
 | La Vie Girl | Lillian D'Honau |
 | La Vie Girl | Maureen Hopkins |
 | La Vie Girl | Barbara Marcon |
+| La Vie Girl | Nicole Barth |
 | La Vie Girl | Sandra Roveta |
+| La Vie Girl | Diane Coup&eacute; |
+| La Vie Girl; Lady with Laundry | Sally Ann Carlson |
 | Lady with Laundry | Sally Ann Carlson |
 | Lupo | Frank Campanella |
 | Member of "The Gang" | Todd Jackson |
 | Member of "The Gang" | Blair Hammond |
+| Member of "The Gang" | Frank Pietri |
 | Member of "The Gang" | Gerald Teijelo |
 | Member of "The Gang" | James Weiss |
+| Member of "The Gang" | Larry Merritt |
 | Member of "The Gang" | Marty Allen |
 | Member of "The Gang" | Michael Maurer |
 | Member of "The Gang" | Robert Avian |
 | Moe Smith | Don Doherty |
+| Moe Smith | Martin Balsam |
 | Performer | Val Avery |
 | Performer | Bill Starr |
 | Performer | Dean Taliaferro |
@@ -458,22 +696,42 @@ No pre-Broadway engagement recorded.
 | Performer | Nicole Barth |
 | Performer | Rico Froehlich |
 | Performer | Bert Convy |
+| Policeman | Rico Froehlich |
+| Policeman; Reporter | Val Avery |
 | Reporter | H F Green |
+| Reporter | HF Green |
 | Reporter | Art Wallace |
 | Sally | Sally Lee |
 | Stage Manager | Joel Craig |
+| Tommy Dee | Bert Convy |
 | Wilma Risque | Dorothy Loudon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anthony Baiello | Val Avery | Understudy/Swing |
+| Hop Wong; Hymie | Art Wallace | Understudy/Swing |
+| Izzy Einstein | HF Green | Understudy/Swing |
+| Jean Morgan | Barbara Marcon | Understudy/Swing |
+| Lupo | James Weiss | Understudy/Swing |
+| Moe Smith | Don Doherty | Understudy/Swing |
+| Tommy Dee | Joel Craig | Understudy/Swing |
+| Wilma Risque | Dean Taliaferro | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Robert Ginzler |
+| Musical Director | Herbert Greene |
+| Vocal Arrangements | Herbert Greene |
 | composer | Sol Berkowitz |
 | lyricist | James Lipton |
 | music arranger | Robert Ginzler |
@@ -482,6 +740,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographer | Michael Bennett |
+| Choreographer | Ron Field |
+| Director | Sidney Lumet |
 | assistant to the choreographer | Michael Bennett |
 | choreographer | Ronald Field |
 | director | Sidney Lumet |
@@ -490,6 +751,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Peter Larkin |
 | costume designer | Robert Fletcher |
 | lighting designer | Tharon Musser |
 | scenic designer | Peter Larkin |
@@ -498,6 +762,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Milton Pollack |
+| General Manager | Max Allentuck |
+| Press Representative | James D Proctor, Leo Stern |
+| Producer | Herbert Greene, Kermit Bloomgarden |
 | press representative | James D Proctor |
 | producer | Stephen H Scheuer |
 
@@ -505,6 +773,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Rico Froehlich |
+| Production Stage Manager | Kermit Kegley |
+| Stage Manager | Don Doherty |
 | production stage manager | Kermit Kegley |
 | stage manager | Don Doherty |
 
@@ -514,7 +785,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | James Lipton |
+| Lyrics | James Lipton |
+| Music | Sol Berkowitz |
+| Music Arrangements | Robert Ginzler |
+| Produced in Association with | Steven H. Scheuer |
 
 ## Box Office
 
@@ -534,8 +811,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -543,7 +819,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

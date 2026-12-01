@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-12"
-  closing: null
+  closing: "1927-10-31"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1927-10-12"
-      end: null
+      end: "1927-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -122,8 +122,15 @@ people:
       role: "director (staging)"
       name: "Bertram Harrison"
       person_id: "10083"
+    - department: "direction"
+      role: "Staging"
+      name: "Bertram Harrison"
+      person_id: "10083"
   producers:
     - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+    - role: "Producer"
       name: "A H Woods"
       person_id: "211"
   crew: []
@@ -161,7 +168,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -200,12 +206,13 @@ In the United Kingdom, the film is known as A Matrimonial Problem.
 | --- | --- |
 | Opened | 1927-10-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-10-31 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bertram Harrison |
 | director (staging) | Bertram Harrison |
 
 ## Design
@@ -252,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A H Woods |
 | producer | A H Woods |
 
 ## Stage Crew
@@ -266,6 +279,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the French of | Mouesy-Eon, T. Mirande |
+| Writer | Seymour Hicks |
 | playwright | Seymour Hicks |
 
 ## Box Office
@@ -287,7 +302,6 @@ When Leopold shows up at her home, he shocks the servants and his ex-wife. A doc
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

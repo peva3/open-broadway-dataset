@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-02-08"
-  closing: null
+  closing: "1937-02-28"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1937-02-08"
-      end: null
+      end: "1937-02-28"
       note: null
   pre_broadway:
     flagged: false
@@ -100,12 +100,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "George Herzog"
+      performer: "Albert Hecht"
+      person_id: "2105"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Kenneth MacKenna"
+      person_id: "63398"
+    - department: "direction"
+      role: "Staging"
       name: "Kenneth MacKenna"
       person_id: "63398"
   producers:
@@ -115,6 +126,18 @@ people:
     - role: "producer (in association with)"
       name: "Richardson Myers"
       person_id: "93291"
+    - role: "Producer"
+      name: "Richard Skinner"
+      person_id: "93155"
+    - role: "Producer"
+      name: "Hope Lawder"
+      person_id: "47248"
+    - role: "Associated Producer"
+      name: "Aldrich"
+      person_id: "pbp-aldrich"
+    - role: "Associated Producer"
+      name: "Richard Myers"
+      person_id: "92998"
   crew: []
   orchestra: []
   replacements: []
@@ -151,7 +174,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -181,12 +203,13 @@ sources:
 | --- | --- |
 | Opened | 1937-02-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-02-28 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,6 +225,7 @@ No pre-Broadway engagement recorded.
 | Delia Kadan | Eva Langbord |
 | Edith Martinson | Judith Barry |
 | George Herzog | Albert Hayes |
+| George Herzog | Albert Hecht |
 | Miss Payne | Jane Dewey |
 | Mr. Kadan | Francis Pierlot |
 | Mrs. Kadan | Angela Jacobs |
@@ -213,6 +237,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,6 +249,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Kenneth MacKenna |
 | director (staging) | Kenneth MacKenna |
 
 ## Design
@@ -231,6 +260,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Aldrich, Richard Myers |
+| Producer | Hope Lawder, Richard Skinner |
 | producer | Richard Skinner |
 | producer (in association with) | Richardson Myers |
 
@@ -246,6 +277,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sara Sandberg |
 | playwright | Sara Sandberg |
 
 ## Box Office
@@ -266,7 +298,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

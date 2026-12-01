@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-08-31"
-  closing: null
+  closing: "1931-09-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1931-08-31"
-      end: null
+      end: "1931-09-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rudolph Steinert"
+      performer: "Robert Fischer"
+      person_id: "94099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecil"
+      performer: "Clifford L Jones"
+      person_id: "19089"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -116,8 +130,23 @@ people:
       role: "director"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Staging"
+      name: "George M Cohan"
+      person_id: "39064"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Forrest"
+      person_id: "98082"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Max Mazzanovich"
+      person_id: "77371"
   producers:
     - role: "producer"
+      name: "George M Cohan"
+      person_id: "39064"
+    - role: "Producer"
       name: "George M Cohan"
       person_id: "39064"
   crew: []
@@ -156,7 +185,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -186,12 +214,13 @@ sources:
 | --- | --- |
 | Opened | 1931-08-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-09-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -203,12 +232,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alfred | Thomas Gillen |
 | Cecil | Clifford Jones |
+| Cecil | Clifford L Jones |
 | Jenny | Marjorie Dalton |
 | Joan | Helen F Cohan |
 | Joe Townsend | George M Cohan |
 | Louise Dale | Lee Patrick |
 | Mrs. Steinert | Beatrice Moreland |
 | Rudolph Steinert | Robert C Fischer |
+| Rudolph Steinert | Robert Fischer |
 | Stephen West | Minor Watson |
 | Sully | Howard Hull Gibson |
 
@@ -218,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +261,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Forrest |
+| Staging | George M Cohan |
+| Technical Director | Max Mazzanovich |
 | director | Sam Forrest |
 | director (staging) | George M Cohan |
 | technical director | Max Mazzanovich |
@@ -238,6 +276,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | George Cohan |
+| Press Representative | Charles Washburn |
+| Producer | George M Cohan |
 | company manager | George Cohan |
 | press representative | Charles Washburn |
 | producer | George M Cohan |
@@ -254,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George M Cohan |
 | playwright | George M Cohan |
 
 ## Box Office
@@ -274,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

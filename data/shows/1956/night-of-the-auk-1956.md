@@ -73,12 +73,27 @@ people:
       role: "director"
       name: "Sidney Lumet"
       person_id: "100125"
+    - department: "direction"
+      role: "Director"
+      name: "Sidney Lumet"
+      person_id: "100125"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
@@ -88,6 +103,12 @@ people:
     - role: "production stage manager"
       name: "Robert Carrington"
       person_id: "93857"
+    - role: "Production Stage Manager"
+      name: "Robert Carrington"
+      person_id: "93857"
+    - role: "Stage Manager"
+      name: "Ray Boyle"
+      person_id: "91476"
   orchestra: []
   replacements: []
 box_office:
@@ -159,6 +180,7 @@ Night of the Auk is a 1956 Broadway drama in three acts written by Arch Oboler. 
 | --- | --- |
 | Opened | 1956-12-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-12-08 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -186,6 +208,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -194,18 +220,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sidney Lumet |
 | director | Sidney Lumet |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Milton Pollack |
+| General Manager | Max Allentuck |
+| Press Representative | Arthur Cantor, Gertrude Kirschner, Walrath J. Beach |
+| Producer | Kermit Bloomgarden |
 | press representative | Arthur Cantor |
 | producer | Kermit Bloomgarden |
 
@@ -213,6 +246,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Carrington |
+| Stage Manager | Ray Boyle |
 | production stage manager | Robert Carrington |
 | stage manager | Ray Boyle |
 
@@ -224,6 +259,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arch Oboler |
 | playwright | Arch Oboler |
 
 ## Box Office

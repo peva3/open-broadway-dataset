@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-10-26"
-  closing: null
+  closing: "1933-11-01"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1933-10-26"
-      end: null
+      end: "1933-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Putsch"
+      performer: "James C Lane"
+      person_id: "51284"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,11 +129,22 @@ people:
       role: "director (staging)"
       name: "John Golden"
       person_id: "57569"
+    - department: "direction"
+      role: "Staging"
+      name: "John Golden"
+      person_id: "57569"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "Producer"
+      name: "John Golden"
+      person_id: "57569"
   crew: []
   orchestra: []
   replacements: []
@@ -163,7 +181,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -193,12 +210,13 @@ sources:
 | --- | --- |
 | Opened | 1933-10-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-11-01 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,6 +236,7 @@ No pre-Broadway engagement recorded.
 | Markus | Ralf Belmont |
 | Markus | Roman Bohnen |
 | Niko | Walter Abel |
+| Putsch | James C Lane |
 | Putsch | James Lane |
 | Reiffeisen | John Blair |
 
@@ -227,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -235,17 +258,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Golden |
 | director (staging) | John Golden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | John Golden |
 
 ## Stage Crew
 
@@ -259,6 +286,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Golden, Vicki Baum |
 | playwright | John Golden |
 
 ## Box Office
@@ -279,7 +307,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

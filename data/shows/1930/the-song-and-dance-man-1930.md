@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-06-16"
-  closing: null
+  closing: "1930-06-28"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1930-06-16"
-      end: null
+      end: "1930-06-28"
       note: null
   pre_broadway:
     flagged: false
@@ -121,12 +121,36 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tom Crosby"
+      performer: "Joseph Allen"
+      person_id: "pbp-josephallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Craig"
+      performer: "Edward Nannary"
+      person_id: "28167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crowley"
+      performer: "Jack Williams"
+      person_id: "90513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "George M Cohan"
+      person_id: "39064"
+    - role: "Producer"
       name: "George M Cohan"
       person_id: "39064"
   crew: []
@@ -164,7 +188,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -202,12 +225,13 @@ The Song and Dance Man is a 1926 American silent comedy drama film produced by F
 | --- | --- |
 | Opened | 1930-06-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-06-28 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -220,22 +244,29 @@ No pre-Broadway engagement recorded.
 | Anna | Harriet Keen |
 | Charles B. Nelson | Robert Middlemass |
 | Crowley | Jack Williams |
+| Crowley | Jack Williams |
 | Curtis | Harry Lillford |
 | Freddie | Manuel Duarte |
 | Hap Farrell | George M Cohan |
 | Jane Rosemond | Mary Philips |
 | Jim Craig | Edward F Nannary |
+| Jim Craig | Edward Nannary |
 | Joseph Murdoch | Jack Leslie |
 | Leola Lane | Isabel Baring |
 | Miss Davis | Jane Thomas |
 | Mrs. Lane | Eda Von Buelow |
 | Tom Crosby | "i" Joseph Allen |
+| Tom Crosby | Joseph Allen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -253,6 +284,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George M Cohan |
 | producer | George M Cohan |
 
 ## Stage Crew
@@ -267,6 +299,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George M Cohan |
 | playwright | George M Cohan |
 
 ## Box Office
@@ -287,7 +320,6 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

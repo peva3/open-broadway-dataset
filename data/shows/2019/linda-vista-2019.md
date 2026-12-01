@@ -13,13 +13,13 @@ dates:
   opening: "2019-10-10"
   closing: "2019-11-10"
 counts:
-  previews: null
-  performances: 0
+  previews: 25
+  performances: 37
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theater"
       city: "New York"
       start: "2019-10-10"
       end: "2019-11-10"
@@ -72,7 +72,45 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Anita"
+      performer: "Caroline Neff"
+      person_id: "14938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Jim True Frost"
+      person_id: "55575"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Wheeler; Paul; Michael"
+      performer: "Larry Bull"
+      person_id: "64659"
+      covers: null
+      start: null
+      end: null
+    - character: "Margaret"
+      performer: "Denise Cormier"
+      person_id: "pbp-denisecormier"
+      covers: null
+      start: null
+      end: null
+    - character: "Minnie"
+      performer: "Carolina Do"
+      person_id: "pbp-carolinado"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita; Jules"
+      performer: "Kate Eastman"
+      person_id: "pbp-kateeastman"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,6 +118,38 @@ people:
       role: "director"
       name: "Dexter Bullard"
       person_id: "23221"
+    - department: "direction"
+      role: "Director"
+      name: "Dexter Bullard"
+      person_id: "23221"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Juli Del Prete"
+      person_id: "pbp-julidelprete"
+    - department: "direction"
+      role: "Director of Marketing & Communications, Second Stage Theater"
+      name: "Laura DiLorenzo"
+      person_id: "pbp-lauradilorenzo"
+    - department: "direction"
+      role: "Director of Finance, Second Stage Theater"
+      name: "Samuel J. Bellinger"
+      person_id: "pbp-samueljbellinger"
+    - department: "direction"
+      role: "Director of Development, Second Stage Theater"
+      name: "Anne McMillen"
+      person_id: "pbp-annemcmillen"
+    - department: "direction"
+      role: "President & Artistic Director, Second Stage Theater"
+      name: "Carole Rothman"
+      person_id: "14878"
+    - department: "direction"
+      role: "Executive Director, Second Stage Theater"
+      name: "Casey Reitz"
+      person_id: "15245"
+    - department: "direction"
+      role: "Associate Artistic Director, Second Stage Theater"
+      name: "Christie Evangelisto"
+      person_id: "pbp-christieevangelisto"
     - department: "design"
       role: "assistant scenic design"
       name: "Alan E Schwanke"
@@ -116,8 +186,63 @@ people:
       role: "scenic design"
       name: "Todd Rosenthal"
       person_id: "105249"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+    - department: "design"
+      role: "Costume Design"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marcus Doshi"
+      person_id: "72224"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "Hair and Makeup Design"
+      name: "Jessie Mojica"
+      person_id: "pbp-jessiemojica"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Alan E Schwanke"
+      person_id: "1805"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Beth Ann Hoppe"
+      person_id: "10276"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Nathan W Scheuer"
+      person_id: "83954"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Kelsi Halverson"
+      person_id: "pbp-kelsihalverson"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Josh Samuels"
+      person_id: "60325"
+  producers:
+    - role: "Producer"
+      name: "Second Stage Theater"
+      person_id: "99201"
+  crew:
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Kelly A Martindale"
+      person_id: "63068"
+    - role: "Props and Set Dressing"
+      name: "Faye Armon-Troncoso"
+      person_id: "pbp-fayearmontroncoso"
   orchestra: []
   replacements: []
 box_office:
@@ -218,12 +343,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -250,7 +372,7 @@ sources:
 
 # Linda Vista
 
-*Original play · opened 10 October 2019 at the Hayes Theatre, New York*
+*Original play · opened 10 October 2019 at the Helen Hayes Theater, New York*
 
 ## Summary
 
@@ -269,11 +391,12 @@ Linda Vista (play), a 2017 play by Tracy Letts
 | --- | --- |
 | Opened | 2019-10-10 |
 | Previewed from | 2019-09-19 |
+| Previews | 25 |
 | Closed | 2019-11-10 |
-| Performances | unknown |
+| Performances | 37 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -284,18 +407,29 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Anita | Caroline Neff |
 | Jules | Cora Vander+Broek |
 | Margaret | Sally Murphy |
 | Michael | Troy West |
 | Minnie | Chantal Thuy |
 | Paul | Jim True |
+| Paul | Jim True Frost |
 | Wheeler | Ian Barford |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anita; Jules | Kate Eastman | Understudy/Swing |
+| Margaret | Denise Cormier | Understudy/Swing |
+| Minnie | Carolina Do | Understudy/Swing |
+| Wheeler; Paul; Michael | Larry Bull | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -305,12 +439,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Juli Del Prete |
+| Associate Artistic Director, Second Stage Theater | Christie Evangelisto |
+| Director | Dexter Bullard |
+| Director of Development, Second Stage Theater | Anne McMillen |
+| Director of Finance, Second Stage Theater | Samuel J. Bellinger |
+| Director of Marketing & Communications, Second Stage Theater | Laura DiLorenzo |
+| Executive Director, Second Stage Theater | Casey Reitz |
+| President & Artistic Director, Second Stage Theater | Carole Rothman |
 | director | Dexter Bullard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Beth Ann Hoppe |
+| Assistant Lighting Designer | Nathan W Scheuer |
+| Assistant Scenic Designer | Alan E Schwanke |
+| Assistant Sound Designer | Josh Samuels, Kelsi Halverson |
+| Costume Design | Laura Bauer |
+| Hair and Makeup Design | Jessie Mojica |
+| Lighting Design | Marcus Doshi |
+| Scenic Design | Todd Rosenthal |
+| Sound Design | Richard Woodbury |
 | assistant costume design | Beth Ann Hoppe |
 | assistant lighting design | Nathan W Scheuer |
 | assistant scenic design | Alan E Schwanke |
@@ -323,11 +474,24 @@ No music credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | RPM |
+| Associate General Manager, Second Stage Theater | Reed Wilkerson |
+| Casting | JC Clementz, Karyn Casl, Telsey + Company, William Cantler |
+| Company Manager | Lee Poulin |
+| General Manager, Second Stage Theater | Sara Danielsen |
+| General Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk &amp; Co., Tom D'Ambrosio |
+| Producer | Second Stage Theater |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | James Harker |
+| Props and Set Dressing | Faye Armon-Troncoso |
+| Stage Manager | Kelly A Martindale |
 
 ## Orchestra
 
@@ -337,6 +501,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Edward Sobel |
+| In Association With | Center Theatre Group |
+| Intimacy Consultant | Claire Warden |
+| Original Production | Steppenwolf Theatre Company |
+| Playwright | Tracy Letts |
+| Production Photographer | Joan Marcus |
+| Vocal Coach | Gigi Buffington |
 | playwright | Tracy Letts |
 
 ## Box Office
@@ -377,14 +548,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

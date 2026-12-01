@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-12"
-  closing: null
+  closing: "1928-11-17"
 counts:
   previews: null
   performances: 8
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1928-11-12"
-      end: null
+      end: "1928-11-17"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Guadaloupe Gorham"
+      performer: "Gladys Hopeton"
+      person_id: "pbp-gladyshopeton"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,7 +213,14 @@ people:
       role: "director (staging)"
       name: "Arthur Hopkins"
       person_id: "7072"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   crew: []
   orchestra: []
   replacements: []
@@ -243,7 +257,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -265,7 +278,7 @@ sources:
 
 # These Days
 
-*Original play · opened 12 November 1928 at the Cort Theatre (Broadway), New York*
+*Original play · opened 12 November 1928 at the Cort Theatre, New York*
 
 ## Run
 
@@ -273,12 +286,13 @@ sources:
 | --- | --- |
 | Opened | 1928-11-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-11-17 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -297,6 +311,7 @@ No pre-Broadway engagement recorded.
 | Miss Cleo Almeda Young | Ada Potter |
 | Miss Dorothea Utterback | Marie Bruce |
 | Miss Guadaloupe Gorham | Gladys Hopetown |
+| Miss Guadaloupe Gorham | Gladys Hopeton |
 | Miss Serena Lash | Nellie Malcolm |
 | Miss Signhild Valdemir VanAlstyne | Helen Freeman |
 | Miss Wilda Hall | Mary Hubbard |
@@ -319,6 +334,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -327,6 +346,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
 ## Design
@@ -335,7 +355,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hopkins |
 
 ## Stage Crew
 
@@ -349,6 +371,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Katharine Clugston |
 | playwright | Katharine Clugston |
 
 ## Box Office
@@ -369,7 +392,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

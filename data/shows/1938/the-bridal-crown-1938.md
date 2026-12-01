@@ -289,6 +289,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Servant; The Voice of the Child in White"
+      performer: "Karen Johnston"
+      person_id: "61793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mats' Relative; The Headsman"
+      performer: "Lee Kresel"
+      person_id: "65645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lit-Mats; The Voice of the Mocker"
+      performer: "Mildred Loscht"
+      person_id: "79812"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -297,18 +318,33 @@ people:
       role: "composer"
       name: "Michael von Zadora"
       person_id: "79313"
+    - department: "music"
+      role: "Composer"
+      name: "Michael von Zadora"
+      person_id: "79313"
     - department: "direction"
       role: "director (staging)"
+      name: "Andrius Lilinsky"
+      person_id: "4829"
+    - department: "direction"
+      role: "Staging"
       name: "Andrius Lilinsky"
       person_id: "4829"
     - department: "design"
       role: "scenic designer"
       name: "Eugene B Dunkel"
       person_id: "32307"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Experimental Theatre, Inc."
+      person_id: "pbp-theexperimentaltheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -374,6 +410,7 @@ sources:
 | --- | --- |
 | Opened | 1938-02-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-02-05 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -397,6 +434,7 @@ No pre-Broadway engagement recorded.
 | A Servant | Karen Johnston |
 | A Servant | Leafie Wilbur |
 | A Servant | Masha Pankevich |
+| A Servant; The Voice of the Child in White | Karen Johnston |
 | Anna | Elizabeth Edwards |
 | Brita | Marion Rahill |
 | Kersti | Aurora Bonney |
@@ -406,11 +444,13 @@ No pre-Broadway engagement recorded.
 | Kersti's Relative | Martha Mattey |
 | Kersti's Relative | Ralph Portnow |
 | Lit-Karen | Rosalind Carter |
+| Lit-Mats; The Voice of the Mocker | Mildred Loscht |
 | Mats | Dehner Forkum |
 | Mats' Relative | Harold Reifer |
 | Mats' Relative | Leah Margulies |
 | Mats' Relative | May Bolhower |
 | Mats' Relative | Ralph Norton |
+| Mats' Relative; The Headsman | Lee Kresel |
 | Midwife | Aletta Stever |
 | Stig Matsson | Sey Bockner |
 | The Father | Welsey Towner |
@@ -433,28 +473,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Michael von Zadora |
 | composer | Michael von Zadora |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Andrius Lilinsky |
 | director (staging) | Andrius Lilinsky |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Eugene B Dunkel |
 | scenic designer | Eugene B Dunkel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Experimental Theatre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -469,6 +517,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costumes and Marionettes | Mary Towner, New York Players Workshop, Nikita Balieff, Stasy Uskinsky |
+| Writer | August Strindberg |
 | playwright | August Strindberg |
 
 ## Box Office

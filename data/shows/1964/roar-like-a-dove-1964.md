@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-05-20"
   opening: "1964-05-21"
   closing: "1964-06-06"
 counts:
-  previews: null
+  previews: 1
   performances: 20
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1964-05-21"
       end: "1964-06-06"
@@ -114,12 +114,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Muriel Chadwick"
+      performer: "Constance Carpenter"
+      person_id: "19535"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernard Taggart-Stuart; Cousin Edward; Lord Dungavel"
+      performer: "Jonathan Frid"
+      person_id: "59133"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane"
+      performer: "Bridget Knapp"
+      person_id: "12986"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Dungavel"
+      performer: "Martha Randall"
+      person_id: "75152"
+      covers: null
+      start: null
+      end: null
+    - character: "MacIntosh; Tom Chadwick"
+      performer: "Jon Richards"
+      person_id: "59059"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Cyril Ritchard"
+      person_id: "20275"
+    - department: "direction"
+      role: "Director"
       name: "Cyril Ritchard"
       person_id: "20275"
     - department: "design"
@@ -130,14 +164,56 @@ people:
       role: "costume designer"
       name: "J Michael Travis"
       person_id: "49640"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Costume Design"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Hair Styles"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
+      name: "John Herman"
+      person_id: "57709"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Lawrence Carr"
+      person_id: "65265"
+    - role: "Producer"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Producer"
       name: "John Herman"
       person_id: "57709"
   crew:
     - role: "production stage manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "Production Stage Manager"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Stage Manager"
+      name: "Jonathan Frid"
+      person_id: "59133"
   orchestra: []
   replacements: []
 box_office:
@@ -169,12 +245,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -193,19 +266,20 @@ sources:
 
 # Roar Like a Dove
 
-*Original play · opened 21 May 1964 at the Booth Theatre (Broadway), New York*
+*Original play · opened 21 May 1964 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1964-05-21 |
-| Previewed from | — |
+| Previewed from | 1964-05-20 |
+| Previews | 1 |
 | Closed | 1964-06-06 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -233,7 +307,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernard Taggart-Stuart; Cousin Edward; Lord Dungavel | Jonathan Frid | Understudy/Swing |
+| Jane | Bridget Knapp | Understudy/Swing |
+| Lady Dungavel | Martha Randall | Understudy/Swing |
+| MacIntosh; Tom Chadwick | Jon Richards | Understudy/Swing |
+| Muriel Chadwick | Constance Carpenter | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -243,12 +327,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cyril Ritchard |
 | director | Cyril Ritchard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | J Michael Travis |
+| Hair Styles | Ronald Demann |
+| Lighting Design | Helen Pond, Herbert Senn |
+| Scenic Design | Helen Pond, Herbert Senn |
 | costume designer | J Michael Travis |
 | scenic designer | Herbert Senn |
 
@@ -256,6 +345,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Richard Grayson |
+| Press Representative | Betty Lee Hunt |
+| Producer | John Herman, Joseph Harris, Lawrence Carr, Robert Fryer |
 | press representative | Betty Lee Hunt |
 | producer | John Herman |
 
@@ -263,6 +355,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Linden |
+| Stage Manager | Jonathan Frid |
 | production stage manager | Robert Linden |
 
 ## Orchestra
@@ -273,6 +367,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lesley Storm |
 | playwright | Lesley Storm |
 
 ## Box Office
@@ -293,8 +388,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -302,7 +395,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

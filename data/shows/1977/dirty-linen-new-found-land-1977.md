@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-01-04"
   opening: "1977-01-11"
   closing: "1977-05-28"
 counts:
-  previews: null
+  previews: 7
   performances: 159
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Home Secretary"
+      performer: "Stephen Scott"
+      person_id: "pbp-stephenscott"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Arthur; Chamberlain, M.P.; French, M.P."
+      performer: "Edmond Genest"
+      person_id: "27253"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernard"
+      performer: "Daniel Keyes"
+      person_id: "20968"
+      covers: null
+      start: null
+      end: null
+    - character: "Home Secretary; Withenshaw, M.P."
+      performer: "Michael McCarty"
+      person_id: "78956"
+      covers: null
+      start: null
+      end: null
+    - character: "Cocklebury-Smythe, M.P.; McTeazle, M.P."
+      performer: "Stephen Scott"
+      person_id: "pbp-stephenscott"
+      covers: null
+      start: null
+      end: null
+    - character: "Maddie; Mrs. Ebury, M.P."
+      performer: "Lynn Weldon"
+      person_id: "70479"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,8 +173,16 @@ people:
       role: "director"
       name: "\"i\" Ed Berman"
       person_id: "26532"
+    - department: "direction"
+      role: "Director"
+      name: "Ed Berman"
+      person_id: "pbp-edberman"
     - department: "design"
       role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -147,6 +192,12 @@ people:
     - role: "producer"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Inter-Action's British American Repertory Company"
+      person_id: "pbp-interactionsbritishamericanrepertorycompany"
   crew:
     - role: "assistant stage manager"
       name: "Michael McCarty"
@@ -154,6 +205,12 @@ people:
     - role: "production stage manager"
       name: "Wally Peterson"
       person_id: "108881"
+    - role: "Production Stage Manager"
+      name: "Wally Peterson"
+      person_id: "108881"
+    - role: "Assistant Stage Manager"
+      name: "Michael McCarty"
+      person_id: "78956"
   orchestra: []
   replacements: []
 box_office:
@@ -185,12 +242,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -216,7 +270,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1977-01-11 |
-| Previewed from | — |
+| Previewed from | 1977-01-04 |
+| Previews | 7 |
 | Closed | 1977-05-28 |
 | Performances | 159 |
 | Intermissions | 0 |
@@ -239,6 +294,7 @@ No pre-Broadway engagement recorded.
 | Cocklebury-Smythe, M.P. | Remak Ramsay |
 | French, M.P. | Stephen D Newman |
 | Home Secretary | "i" Stephen Scott |
+| Home Secretary | Stephen Scott |
 | M.P. | Edmond Genest |
 | Maddie | Cecilia Hart |
 | McTeazle, M.P. | Francis Bethencourt |
@@ -251,7 +307,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur; Chamberlain, M.P.; French, M.P. | Edmond Genest | Understudy/Swing |
+| Bernard | Daniel Keyes | Understudy/Swing |
+| Cocklebury-Smythe, M.P.; McTeazle, M.P. | Stephen Scott | Understudy/Swing |
+| Home Secretary; Withenshaw, M.P. | Michael McCarty | Understudy/Swing |
+| Maddie; Mrs. Ebury, M.P. | Lynn Weldon | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -261,18 +327,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ed Berman |
 | director | "i" Ed Berman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Martin Aronstein |
 | lighting designer | Martin Aronstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate General Manager | David Relyea |
+| Casting | Marjorie Martin |
+| General Manager | Leonard A Mulhern |
+| General Press Representative | Seymour Krawitz |
+| Producer | Elliot Martin, Inter-Action's British American Repertory Company |
 | associate general manager | David Relyea |
 | casting | Marjorie Martin |
 | general manager | Leonard A Mulhern |
@@ -284,6 +357,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael McCarty |
+| Production Stage Manager | Wally Peterson |
 | assistant stage manager | Michael McCarty |
 | production stage manager | Wally Peterson |
 
@@ -295,6 +370,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original London Production Designed | Gabriella Falk |
+| Produced by Arrangement with | The John F. Kennedy Center for the Performing Arts |
+| Production Associate | Marjorie Martin |
+| Production Crew | Daniel Ostroff |
+| Scenery and Costumes Supervised | Lawrence S King |
+| Scenery and Costumes Supervisor | Michael Yeargan |
+| Writer | Tom Stoppard |
 | playwright | Tom Stoppard |
 | production associate | Marjorie Martin |
 | production coordinator | Daniel Ostroff |
@@ -318,8 +400,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -327,7 +407,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

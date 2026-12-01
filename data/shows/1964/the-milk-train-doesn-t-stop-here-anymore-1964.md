@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-12-30"
   opening: "1964-01-01"
   closing: "1964-01-04"
 counts:
-  previews: null
+  previews: 2
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Stage Assistant"
+      performer: "Robert Hooks"
+      person_id: "94258"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Blackie"
+      performer: "Laurinda Barrett"
+      person_id: "65213"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Goforth; Witch of Capri"
+      performer: "Nancy Cushman"
+      person_id: "83450"
+      covers: null
+      start: null
+      end: null
+    - character: "Christopher Flanders"
+      performer: "Konrad Matthaei"
+      person_id: "64098"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,8 +126,16 @@ people:
       role: "composer (incidental music)"
       name: "Ned Rorem"
       person_id: "84064"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Ned Rorem"
+      person_id: "84064"
     - department: "direction"
       role: "director"
+      name: "Tony Richardson"
+      person_id: "105953"
+    - department: "direction"
+      role: "Director"
       name: "Tony Richardson"
       person_id: "105953"
     - department: "design"
@@ -113,8 +146,23 @@ people:
       role: "costume designer"
       name: "Rouben Ter Arutunian"
       person_id: "96433"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -124,6 +172,15 @@ people:
     - role: "production stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "Production Stage Manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+    - role: "Stage Manager"
+      name: "John Karlen"
+      person_id: "57860"
+    - role: "Stage Manager"
+      name: "George Hyland"
+      person_id: "pbp-georgehyland"
   orchestra: []
   replacements: []
 box_office:
@@ -155,11 +212,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -193,7 +247,8 @@ The Milk Train Doesn't Stop Here Anymore (1963) is a play in a prologue and six 
 | Field | Value |
 | --- | --- |
 | Opened | 1964-01-01 |
-| Previewed from | — |
+| Previewed from | 1963-12-30 |
+| Previews | 2 |
 | Closed | 1964-01-04 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -217,30 +272,44 @@ No pre-Broadway engagement recorded.
 | Rudy | Ralph Roberts |
 | Stage Assistant | Bobby Dean Hooks |
 | Stage Assistant | Konrad Matthaei |
+| Stage Assistant | Robert Hooks |
 | Witch of Capri | Ruth Ford |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blackie | Laurinda Barrett | Understudy/Swing |
+| Christopher Flanders | Konrad Matthaei | Understudy/Swing |
+| Mrs. Goforth; Witch of Capri | Nancy Cushman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Ned Rorem |
 | composer (incidental music) | Ned Rorem |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Tony Richardson |
 | director | Tony Richardson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rouben Ter Arutunian |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Rouben Ter Arutunian |
 | costume designer | Rouben Ter Arutunian |
 | lighting designer | Martin Aronstein |
 
@@ -248,6 +317,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press | Martin Schwartz |
+| Press Representative | Harvey B Sabinson, Lee Solters, Richard Maney |
+| Producer | David Merrick |
 | press representative | Lee Solters |
 | producer | David Merrick |
 
@@ -255,6 +327,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kermit Kegley |
+| Stage Manager | George Hyland, John Karlen |
 | production stage manager | Kermit Kegley |
 | stage manager | John Karlen |
 
@@ -266,6 +340,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Neil C Hartley |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 
 ## Box Office
@@ -286,15 +362,13 @@ The play is set in Italy and centers on an elderly, wealthy, oft-married woman, 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

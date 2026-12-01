@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-03-05"
-  closing: null
+  closing: "1931-07-01"
 counts:
   previews: null
   performances: 148
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1931-03-05"
-      end: null
+      end: "1931-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Emmie Sykes"
+      performer: "Catherine Calhoun Doucet"
+      person_id: "15327"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,8 +122,15 @@ people:
       role: "director (staging)"
       name: "Rachel Crothers"
       person_id: "90835"
+    - department: "direction"
+      role: "Staging"
+      name: "Rachel Crothers"
+      person_id: "90835"
   producers:
     - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+    - role: "Producer"
       name: "John Golden"
       person_id: "57569"
   crew: []
@@ -154,7 +168,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +205,13 @@ As Husbands Go is a 1934 American pre-Code comedy film directed by Hamilton MacF
 | --- | --- |
 | Opened | 1931-03-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-07-01 |
 | Performances | 148 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -209,6 +223,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Charles Lingard | Jay Fassett |
 | Christine | Mathilde Baring |
+| Emmie Sykes | Catherine Calhoun Doucet |
 | Emmie Sykes | Catherine Doucet |
 | Hippolitus Lomi | Roman Bohnen |
 | Jake Canon | Robert Foulk |
@@ -225,6 +240,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -233,6 +252,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rachel Crothers |
 | director (staging) | Rachel Crothers |
 
 ## Design
@@ -243,6 +263,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Golden |
 | producer | John Golden |
 
 ## Stage Crew
@@ -257,6 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rachel Crothers |
 | playwright | Rachel Crothers |
 
 ## Box Office
@@ -277,7 +299,6 @@ Lucille Lingard and her friend Emmie bid farewell to their European friends on t
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

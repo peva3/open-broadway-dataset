@@ -13,8 +13,8 @@ dates:
   opening: "2019-04-18"
   closing: "2019-06-23"
 counts:
-  previews: null
-  performances: 0
+  previews: 37
+  performances: 77
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -58,12 +58,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Hillary"
+      performer: "Deirdre Madigan"
+      person_id: "22802"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark"
+      performer: "Chad Jennings"
+      person_id: "pbp-chadjennings"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill"
+      performer: "Michael Bryan French"
+      person_id: "78498"
+      covers: null
+      start: null
+      end: null
+    - character: "Barack"
+      performer: "Jimonn Cole"
+      person_id: "pbp-jimonncole"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Director"
       name: "Joe Mantello"
       person_id: "56401"
     - department: "design"
@@ -78,6 +106,38 @@ people:
       role: "sound designer"
       name: "Leon Rothenberg"
       person_id: "66264"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Chloe Lamford"
+      person_id: "17648"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rita Ryack"
+      person_id: "93540"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "David L. Arsenault"
+      person_id: "pbp-davidlarsenault"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
   producers:
     - role: "producer"
       name: "Candy Spelling"
@@ -85,7 +145,58 @@ people:
     - role: "associate producer"
       name: "Jillian Robbins"
       person_id: "55428"
-  crew: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Tom Miller"
+      person_id: "pbp-tommiller"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Candy Spelling"
+      person_id: "14150"
+    - role: "Producer"
+      name: "True Love Productions"
+      person_id: "pbp-trueloveproductions"
+    - role: "Producer"
+      name: "Adam Rodner"
+      person_id: "pbp-adamrodner"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Associate Producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+  crew:
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Stage Manager"
+      name: "Devin Day"
+      person_id: "pbp-devinday"
+    - role: "Production Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
   orchestra: []
   replacements: []
 box_office:
@@ -206,12 +317,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -250,8 +358,9 @@ After one month of previews, the play opened on Broadway on April 18, 2019, at t
 | --- | --- |
 | Opened | 2019-04-18 |
 | Previewed from | 2019-03-16 |
+| Previews | 37 |
 | Closed | 2019-06-23 |
-| Performances | unknown |
+| Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -274,7 +383,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barack | Jimonn Cole | Understudy/Swing |
+| Bill | Michael Bryan French | Understudy/Swing |
+| Hillary | Deirdre Madigan | Understudy/Swing |
+| Mark | Chad Jennings | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -284,12 +402,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Mantello |
 | director | Joe Mantello |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Richard Schurkamp |
+| Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Scenic Designer | David L. Arsenault |
+| Associate Sound Designer | Josh Millican |
+| Costume Design | Rita Ryack |
+| Lighting Design | Hugh Vanstone |
+| Scenic Design | Chloe Lamford |
+| Sound Design | Leon Rothenberg |
 | lighting designer | Hugh Vanstone |
 | set designer | Chloe Lamford |
 | sound designer | Leon Rothenberg |
@@ -298,12 +425,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Celina Lam |
+| Associate Producer | Jillian Robbins |
+| Casting | Caparelliotis Casting |
+| Company Manager | Christopher Taggart |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Manager | Joey+Parnes+Productions |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Marie Bshara, Rick Miramontez |
+| Producer | Adam Rodner, Bob Boyett, Candy Spelling, Eli Bush, James L Nederlander, John Gore Organization, Len Blavatnik, Scott Rudin, Tom Miller, True Love Productions |
 | associate producer | Jillian Robbins |
 | producer | Candy Spelling |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Props Supervisor | Ray Wetmore |
+| Production Stage Manager | James FitzSimmons |
+| Stage Manager | Devin Day |
 
 ## Orchestra
 
@@ -313,6 +454,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Sarah Lunnie |
+| Playwright | Lucas Hnath |
+| Production Management | Aurora Productions |
+| Production Photographer | Julieta Cervantes |
 | costume desginer | Rita Ryack |
 | playwright | Lucas Hnath |
 
@@ -353,13 +498,9 @@ The play takes place in an alternate universe and centers on a woman named Hilla
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

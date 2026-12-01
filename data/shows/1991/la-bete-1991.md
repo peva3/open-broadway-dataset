@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-01-29"
   opening: "1991-02-10"
   closing: "1991-03-02"
 counts:
-  previews: null
+  previews: 15
   performances: 25
   intermissions: 0
 runtime_minutes: null
@@ -135,12 +135,65 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "De Brié"
+      performer: "John Michael Higgins"
+      person_id: "58157"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Catherine De Brie; Madeleine Bejart"
+      performer: "Cheryl Gaysunas"
+      person_id: "17501"
+      covers: null
+      start: null
+      end: null
+    - character: "Valere"
+      performer: "John Michael Higgins"
+      person_id: "58157"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorine; Marquise - Theresa Du Parc"
+      performer: "Ellen Kohrman"
+      person_id: "29953"
+      covers: null
+      start: null
+      end: null
+    - character: "Rene Du Parc"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      covers: null
+      start: null
+      end: null
+    - character: "Bejart"
+      performer: "William Mesnik"
+      person_id: "111175"
+      covers: null
+      start: null
+      end: null
+    - character: "Elomire"
+      performer: "Michael James Reed"
+      person_id: "78808"
+      covers: null
+      start: null
+      end: null
+    - character: "De Brie; Prince Conty"
+      performer: "Eric Swanson"
+      person_id: "31262"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Richard Jones"
+      person_id: "92858"
+    - department: "direction"
+      role: "Director"
       name: "Richard Jones"
       person_id: "92858"
     - department: "design"
@@ -155,15 +208,43 @@ people:
       role: "costume designer"
       name: "Richard Hudson"
       person_id: "92832"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Hudson"
+      person_id: "92832"
+    - department: "design"
+      role: "Costume Design"
+      name: "Richard Hudson"
+      person_id: "92832"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "producer"
       name: "Stuart Ostrow"
       person_id: "101861"
+    - role: "Producer"
+      name: "Stuart Ostrow"
+      person_id: "101861"
+    - role: "Producer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
   crew:
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
     - role: "stage manager"
+      name: "Glen Gardali"
+      person_id: "40919"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
       name: "Glen Gardali"
       person_id: "40919"
   orchestra: []
@@ -296,11 +377,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -339,7 +417,8 @@ La Bête is a 1991 comedy play by American playwright David Hirson. Written in r
 | Field | Value |
 | --- | --- |
 | Opened | 1991-02-10 |
-| Previewed from | — |
+| Previewed from | 1991-01-29 |
+| Previews | 15 |
 | Closed | 1991-03-02 |
 | Performances | 25 |
 | Intermissions | 0 |
@@ -358,6 +437,7 @@ No pre-Broadway engagement recorded.
 | Bejart | James Greene |
 | Catherine De Brie | Holly Felton |
 | De Brie | John Michael Higgins |
+| De Brié | John Michael Higgins |
 | Dorine | Johann Carlo |
 | Elomire | Michael Cumpsty |
 | Elomire | Michael James Reed |
@@ -375,7 +455,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bejart | William Mesnik | Understudy/Swing |
+| Catherine De Brie; Madeleine Bejart | Cheryl Gaysunas | Understudy/Swing |
+| De Brie; Prince Conty | Eric Swanson | Understudy/Swing |
+| Dorine; Marquise - Theresa Du Parc | Ellen Kohrman | Understudy/Swing |
+| Elomire | Michael James Reed | Understudy/Swing |
+| Rene Du Parc | Michael McCormick | Understudy/Swing |
+| Valere | John Michael Higgins | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -385,12 +477,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Jones |
 | director | Richard Jones |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Richard Hudson |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | Richard Hudson |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Richard Hudson |
 | lighting designer | Jennifer Tipton |
 | sound designer | Peter Fitzgerald |
@@ -399,6 +496,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Wendy Orshan |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Springer Associates PR |
+| Producer | Andrew Lloyd+Webber, Stuart Ostrow |
 | advertising | Grey Entertainment & Media |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Wendy Orshan |
@@ -410,6 +513,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | Glen Gardali |
 | production stage manager | Bob Borod |
 | stage manager | Glen Gardali |
 
@@ -421,6 +526,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Technical Supervisor | Harris Production Services, Jeremiah J Harris |
+| Writer | David Hirson |
 | playwright | David Hirson |
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -466,14 +573,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

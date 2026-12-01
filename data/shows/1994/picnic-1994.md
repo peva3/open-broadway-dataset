@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-03-30"
   opening: "1994-04-21"
   closing: "1994-05-29"
 counts:
-  previews: null
+  previews: 26
   performances: 45
   intermissions: 0
 runtime_minutes: null
@@ -135,12 +135,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Beano"
+      performer: "William Aaron Harpold"
+      person_id: "pbp-williamaaronharpold"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Madge Owens; Millie Owens"
+      performer: "Kathryn Fiore"
+      person_id: "62615"
+      covers: null
+      start: null
+      end: null
+    - character: "Christine Schoenwalder; Helen Potts; Irma Kronkite"
+      performer: "Mary Fisher"
+      person_id: "75767"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan Seymour; Beano; Hal Carter"
+      performer: "Josh Hopkins"
+      person_id: "60309"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosemary Sydney"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      covers: null
+      start: null
+      end: null
+    - character: "Flo Owens"
+      performer: "Audrie Neenan"
+      person_id: "7659"
+      covers: null
+      start: null
+      end: null
+    - character: "Howard Bevans"
+      performer: "Michael Ouimet"
+      person_id: "79034"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Louis Rosen"
+      person_id: "69241"
+    - department: "music"
+      role: "Incidental Music"
       name: "Louis Rosen"
       person_id: "69241"
     - department: "direction"
@@ -159,6 +206,34 @@ people:
       role: "director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Musical Interludes and Choreography"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Fight Director"
+      name: "David S Leong"
+      person_id: "22237"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Planning and Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "hair designer"
       name: "Paul Huntley"
@@ -183,12 +258,42 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
+    - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
   orchestra: []
@@ -311,11 +416,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -356,7 +458,8 @@ Picnic was Paul Newman's Broadway debut. An unknown at the time, Newman campaign
 | Field | Value |
 | --- | --- |
 | Opened | 1994-04-21 |
-| Previewed from | — |
+| Previewed from | 1994-03-30 |
+| Previews | 26 |
 | Closed | 1994-05-29 |
 | Performances | 45 |
 | Intermissions | 0 |
@@ -374,6 +477,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alan Seymour | Tate Donovan |
 | Beano | W Aaron Harpold |
+| Beano | William Aaron Harpold |
 | Christine Schoenwalder | Charlotte Maier |
 | Christine Schoenwalder | Mary Fisher |
 | Flo Owens | Polly Holliday |
@@ -392,18 +496,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan Seymour; Beano; Hal Carter | Josh Hopkins | Understudy/Swing |
+| Christine Schoenwalder; Helen Potts; Irma Kronkite | Mary Fisher | Understudy/Swing |
+| Flo Owens | Audrie Neenan | Understudy/Swing |
+| Howard Bevans | Michael Ouimet | Understudy/Swing |
+| Madge Owens; Millie Owens | Kathryn Fiore | Understudy/Swing |
+| Rosemary Sydney | Charlotte Maier | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Louis Rosen |
 | composer (incidental music) | Louis Rosen |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Scott Ellis |
+| Fight Director | David S Leong |
+| Musical Interludes and Choreography | Susan Stroman |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Planning and Development | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
 | director | Scott Ellis |
 | fight director | David S Leong |
 | roundabout director of marketing | David B Steffen |
@@ -413,6 +536,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Hair Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Randy Houston Mercer |
+| Scenic Design | Tony Walton |
+| Sound Design | Tony Meola |
 | costume designer | William Ivey Long |
 | hair designer | Paul Huntley |
 | lighting designer | Peter Kaczorowski |
@@ -424,6 +553,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Casting | Pat McCorkle |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
@@ -435,6 +570,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lori M Doyle |
 | production stage manager | Lori M Doyle |
 
 ## Orchestra
@@ -445,6 +581,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Production Supervisor | Jay Adler |
+| Roundabout Artistic Associate | Gloria Muzio |
+| Technical Supervisor | Larry Morley |
+| Writer | William Inge |
 | dialect coach | Deborah Hecht |
 | playwright | William Inge |
 | production supervisor | Jay Adler |
@@ -491,14 +632,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

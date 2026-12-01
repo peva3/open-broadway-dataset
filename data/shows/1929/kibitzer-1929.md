@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-02-18"
-  closing: null
+  closing: "1929-06-01"
 counts:
   previews: null
   performances: 120
@@ -22,7 +22,7 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1929-02-18"
-      end: null
+      end: "1929-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -240,6 +240,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sarnov"
+      performer: "Louis Le Bay"
+      person_id: "69168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wescott"
+      performer: "C Jay Williams"
+      person_id: "13771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Barometer Salesman"
+      performer: "Travis \"Weather\"  Hoke"
+      person_id: "pbp-travisweatherhoke"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; An Officer"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,7 +276,14 @@ people:
       role: "director"
       name: "Patterson McNutt"
       person_id: "87330"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Patterson McNutt"
+      person_id: "87330"
+  producers:
+    - role: "Producer"
+      name: "Patterson McNutt"
+      person_id: "87330"
   crew: []
   orchestra: []
   replacements: []
@@ -284,7 +319,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -325,12 +359,13 @@ Kibitz and kibitzer are derived from German kiebitzen, to look over a card-playe
 | --- | --- |
 | Opened | 1929-02-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-06-01 |
 | Performances | 120 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -347,11 +382,13 @@ No pre-Broadway engagement recorded.
 | 2nd Kibitzer | Rex Boyd |
 | 2nd Neighbor | Beatrice Bayard |
 | A Barometer Salesman | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| A Barometer Salesman | Travis "Weather"  Hoke |
 | A Butcher | Fred M Mitchell |
 | An Officer | George Spelvin |
 | Bill Livingston | Nelan H Jaap |
 | Briggs | Samuel T Godfrey |
 | Customer | George Spelvin Jr. |
+| Customer; An Officer | George Spelvin |
 | Emil Schmidt | Hobart Cavanaugh |
 | Hanson | Charles Hammond |
 | James Livingston | Eugene Powers |
@@ -368,7 +405,9 @@ No pre-Broadway engagement recorded.
 | Photographer | Hunter Kaufman |
 | Reporter | Vincent Strain |
 | Sarnov | Louis La Bey |
+| Sarnov | Louis Le Bay |
 | Wescott | C J Williams |
+| Wescott | C Jay Williams |
 | Yankel | Jacob Katzman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -376,6 +415,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -385,6 +428,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Patterson McNutt |
 | director | Patterson McNutt |
 
 ## Design
@@ -393,7 +437,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Patterson McNutt |
 
 ## Stage Crew
 
@@ -407,6 +453,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward G Robinson, Jo Swerling |
 | playwright | Jo Swerling |
 
 ## Box Office
@@ -427,7 +474,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -128,6 +128,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Walter"
+      performer: "Roger Clark"
+      person_id: "pbp-rogerclark"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Collins"
+      performer: "Thomas McElhany"
+      person_id: "104638"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +150,30 @@ people:
       role: "director"
       name: "Jack Daniels"
       person_id: "50178"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Daniels"
+      person_id: "50178"
     - department: "design"
       role: "lighting designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Marie Louise Elkins"
+      person_id: "73579"
+    - role: "Producer"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Producer"
       name: "Marie Louise Elkins"
       person_id: "73579"
   crew: []
@@ -209,6 +241,7 @@ sources:
 | --- | --- |
 | Opened | 1945-01-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-02-03 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -228,6 +261,7 @@ No pre-Broadway engagement recorded.
 | 2nd Private | Richard Coogan |
 | Alice | Peggy Conklin |
 | Beeker | George Ives |
+| Collins | Thomas McElhany |
 | Collins | Tom McElhany |
 | Colonel Benson | G Albert Smith |
 | Daisy | Florence Shirley |
@@ -237,6 +271,7 @@ No pre-Broadway engagement recorded.
 | Mike | Johnnie Venn |
 | Steve | Kirk Douglas |
 | Walter | "ii" Roger Clark |
+| Walter | Roger Clark |
 | Willis | James O'Neill |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -244,6 +279,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -253,18 +292,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Daniels |
 | director | Jack Daniels |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | lighting designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward Choate, Marie Louise Elkins |
 | producer | Marie Louise Elkins |
 
 ## Stage Crew
@@ -279,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ladislaus Bush Fekete, Mary Helen Fay, Sidney Sheldon |
 | playwright | Sidney Sheldon |
 
 ## Box Office

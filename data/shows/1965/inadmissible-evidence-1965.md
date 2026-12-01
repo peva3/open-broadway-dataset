@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-11-29"
   opening: "1965-11-29"
   closing: "1966-04-23"
 counts:
-  previews: null
+  previews: 1
   performances: 167
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Belasco Theatre"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1965-11-29"
       end: "1966-04-23"
@@ -114,12 +114,48 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Susan Tabor"
+      person_id: "102204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Maitland [Alternate]"
+      performer: "James Patterson"
+      person_id: "52018"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hudson; Jones"
+      performer: "Mitchell Erickson"
+      person_id: "81190"
+      covers: null
+      start: null
+      end: null
+    - character: "Liz; Mrs. Garnsey"
+      performer: "Barbara Lester"
+      person_id: "8291"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane Maitland; Joy; Shirley"
+      performer: "Susan Tabor"
+      person_id: "102204"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Anthony Page"
+      person_id: "6228"
+    - department: "direction"
+      role: "Director"
       name: "Anthony Page"
       person_id: "6228"
     - department: "design"
@@ -130,6 +166,18 @@ people:
       role: "lighting designer"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jocelyn Herbert"
+      person_id: "56168"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jocelyn Herbert"
+      person_id: "56168"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -137,11 +185,23 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick Arts Foundation"
+      person_id: "pbp-davidmerrickartsfoundation"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
   crew:
     - role: "production stage manager"
       name: "Ben Kranz"
       person_id: "9237"
     - role: "stage manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
   orchestra: []
@@ -205,11 +265,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -235,7 +292,7 @@ sources:
 
 # Inadmissible Evidence
 
-*Original play · opened 29 November 1965 at the Belasco Theatre, New York*
+*Original play · opened 29 November 1965 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -246,12 +303,13 @@ Inadmissible Evidence is a play written by John Osborne in 1964. It was film ada
 | Field | Value |
 | --- | --- |
 | Opened | 1965-11-29 |
-| Previewed from | — |
+| Previewed from | 1965-11-29 |
+| Previews | 1 |
 | Closed | 1966-04-23 |
 | Performances | 167 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Belasco Theatre, New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -264,6 +322,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bill Maitland | James Patterson |
 | Bill Maitland | Nicol Williamson |
+| Bill Maitland [Alternate] | James Patterson |
 | Hudson | Peter Sallis |
 | Jane Maitland | Jill Townsend |
 | Jones | Ted Van Griethuysen |
@@ -274,12 +333,21 @@ No pre-Broadway engagement recorded.
 | Mrs. Garnsey | Madeleine Sherwood |
 | Mrs. Garnsey | Barbara Lester |
 | Shirley | Jeanne Hepple |
+| Unnamed role | Susan Tabor |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hudson; Jones | Mitchell Erickson | Understudy/Swing |
+| Jane Maitland; Joy; Shirley | Susan Tabor | Understudy/Swing |
+| Liz; Mrs. Garnsey | Barbara Lester | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -289,12 +357,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Anthony Page |
 | director | Anthony Page |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jocelyn Herbert |
+| Lighting Design | Lloyd Burlingame |
+| Scenic Design | Jocelyn Herbert |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | Jocelyn Herbert |
 
@@ -302,6 +374,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Liff |
+| Press Representative | Carl Samrock, Max Eisen |
+| Producer | David Merrick Arts Foundation |
 | associate producer | Samuel Liff |
 | press representative | Carl Samrock |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -310,6 +385,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Kranz |
+| Stage Manager | Mitchell Erickson |
 | production stage manager | Ben Kranz |
 | stage manager | Mitchell Erickson |
 
@@ -321,6 +398,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Osborne |
 | playwright | John Osborne |
 
 ## Box Office
@@ -348,15 +426,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

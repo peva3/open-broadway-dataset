@@ -583,6 +583,517 @@ people:
       start: null
       end: null
       note: null
+    - character: "Beguine; Billy the Kid; Bluebird; Mercury"
+      performer: "Lloyd \"Skippy\" Baxter"
+      person_id: "pbp-lloydskippybaxter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Highland Laddie; Mammy Mine; Newsboy"
+      performer: "Paul Castle"
+      person_id: "87504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerialist; Pandora; Princess Aurora; Sweetheart"
+      performer: "Jinx Clark"
+      person_id: "55730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giant; Highland Laddie; Hunter; Pilot"
+      performer: "Buster Grace"
+      person_id: "13599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerialist; Kampus Kid; Pilgrim; Pilot; Wicked Fairy"
+      performer: "John Kasper"
+      person_id: "57862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Highland Laddie; Hunter; Prince from the West; Cowboy"
+      performer: "Buck Pennington"
+      person_id: "13360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Mam'zelle"
+      performer: "Mickee Preston"
+      person_id: "79475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Bellhop"
+      performer: "Paul Preston"
+      person_id: "87921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calypso Pete; Featured Performer; Prince from the East; Rajah; Rhythm Man"
+      performer: "Rudy Richards"
+      person_id: "96823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bluebird; Equestrienne; Golden Eagle; Valse"
+      performer: "Eileen Seigh"
+      person_id: "28804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Highland Laddie; Hunter; Pilot"
+      performer: "James Sisk"
+      person_id: "52157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Performer; Prince Desire; Ringmaster; Sweetheart"
+      performer: "Harrison Thomson"
+      person_id: "43690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dynamic Duo; Gold Leopard Trainer; Good Fairy; Sweetheart; Tropical Siren"
+      performer: "Cissy Trenholm"
+      person_id: "18300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Performer"
+      performer: "Trixie"
+      person_id: "pbp-trixie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black Panter Trainer; Dynamic Duo; Mr. Strut; Pilot; Prince from the South; Sweetheart"
+      performer: "John Walsh"
+      person_id: "58778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inquiring Reporter; Principal Vocalist"
+      performer: "Richard Craig"
+      person_id: "92627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King; \"48 States\" Ensemble; Jitterbug; Santa Claus; Strongman; Sweetheart"
+      performer: "Arthur Erickson"
+      person_id: "6982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matron; Principal Vocalist"
+      performer: "Nola Fairbanks"
+      person_id: "85133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen; \"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Showgirl; Black Panther; Boogie Woogie; Maiden; Pilgrim"
+      performer: "Eileen Thompson"
+      person_id: "28815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Showgirl; \"Yuletide\" Townsperson; Black Panther; Boogie Woogie; Easter Lily; Islander; Lady in Waiting"
+      performer: "Margaret Barry"
+      person_id: "72290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; \"Yuletide\" Townsperson; Cakewalker; Courtier; Easter Daffodil; Islander; Ranee"
+      performer: "Peggy Bauer"
+      person_id: "88483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; Blues Girl; Easter Chick; Elephant Girl; Islander; Maid of Honor"
+      performer: "Josephine Belluccia"
+      person_id: "60140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Showgirl; \"Yuletide\" Townsperson; Black Panther; Boogie Woogie; Courtier; Easter Lily; Islander"
+      performer: "Dorothy Bergman"
+      person_id: "24873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; Jitterbug; Landscape Artist; Lion"
+      performer: "Eddie Berry"
+      person_id: "26692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; \"Yuletide\" Townsperson; Cocotte; Easter Daffodil; Gold Leopard; Lady in Waiting"
+      performer: "Evelyn Biderman"
+      person_id: "32811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"Yuletide\" Townsperson; An Archer; Blues Boy; Cakewalker; Islander; Tumbler; Yankee Doodle Dandy"
+      performer: "Ray Blow"
+      person_id: "91472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Girl; \"Yuletide\" Townsperson; Blues Girl; Courtier; Easter Daffodil; Islander"
+      performer: "Ann Boykin"
+      person_id: "5200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"Yuletide\" Townsperson; Aerialist; Cakewalker; Islander; Prince from the North"
+      performer: "Charles Caminiti"
+      person_id: "16043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"Yuletide\" Townsperson; Boogie Woogie; Clown; Islander; Yankee Doodle Dandy"
+      performer: "Nicholas Dantos"
+      person_id: "84554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; \"Yuletide\" Townsperson; Flapper; Gold Leopard; Islander; Maid of Honor"
+      performer: "Bernice Deane"
+      person_id: "9731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; \"Yuletide\" Townsperson; Boogie Woogie; Courtier; Islander; Yankee Doodle Dandy"
+      performer: "Gerry Decker"
+      person_id: "40106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Showgirl; \"Yuletide\" Townsperson; Aerialist; Boogie Woogie; Easter Lily; Islander; Lady in Waiting"
+      performer: "Helen Dutcher"
+      person_id: "45153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; \"Yuletide\" Townsperson; Clown; Islander; Strutter; Yankee Doodle Dandy"
+      performer: "Kurt Fischman"
+      person_id: "64213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; \"Yuletide\" Townsperson; Clown; Courtier; Islander; Yankee Doodle Dandy"
+      performer: "Louis Glessman"
+      person_id: "69095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"Yuletide\" Townsperson; Black Panther; Boogie Woogie; Easter Lily; Islander; Lady in Waiting; Maiden"
+      performer: "Walli Hackman"
+      person_id: "108862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Showgirl; \"Yuletide\" Townsperson; Easter Daffodil; Flapper; Gold Leopard; Islander; Lady in Waiting"
+      performer: "Pat Harrington"
+      person_id: "86803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; Easter Chick; Elephant Girl; Jitterbug; Maid of Honor"
+      performer: "Gloria Haupt"
+      person_id: "41076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; \"Yuletide\" Townsperson; Clown"
+      performer: "Ray Henrickson"
+      person_id: "91537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; \"Yuletide\" Townsperson; Blues Boy; Courtier; Horse; Yankee Doodle Dandy"
+      performer: "Dan Hurley"
+      person_id: "20666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; \"Yuletide\" Townsperson; Aerialist; Easter Chick; Easter Daffodil; Islander; Maid of Honor"
+      performer: "Lynne Immes"
+      person_id: "70502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; \"Yuletide\" Townsperson; Easter Daffodil; Flapper; Gold Leopard; Islander; Maid of Honor"
+      performer: "Joan King"
+      person_id: "55948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In the Pink\" Boy; \"Yuletide\" Townsperson; Boogie Woogie; Clown; Islander; Yankee Doodle Dandy"
+      performer: "George Kramser"
+      person_id: "38979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; Horse; Turkey"
+      performer: "Gene Leff"
+      person_id: "37977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; \"Yuletide\" Townsperson; Aerialist; Blues Girl; Courtier; Easter Daffodil; Elephant Girl; Islander"
+      performer: "Pat Lemaire"
+      person_id: "86818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"Yuletide\" Townsperson; Clown; Islander; Yankee Doodle Dandy"
+      performer: "Kenneth Leslie"
+      person_id: "63389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; \"Yuletide\" Townsperson; Courtier; Horse; Islander; Yankee Doodle Dandy"
+      performer: "Robert Lewis"
+      person_id: "94419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; Easter Daffodil; Flapper; Maid of Honor"
+      performer: "Ann Liff"
+      person_id: "5334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; Courtier; Easter Chick; Islander; Jitterbug; Ranee"
+      performer: "Marjorie Mahne"
+      person_id: "74439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; \"Yuletide\" Townsperson; An Archer; Blues Boy; Islander; Tumbler"
+      performer: "Ernest Mann"
+      person_id: "31540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; \"Yuletide\" Townsperson; Blues Boy; Courtier; Tumbler; Yankee Doodle Dandy"
+      performer: "Mickey Meehan"
+      person_id: "79493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; Clown; Guard; Landscape Artist"
+      performer: "John Melendez"
+      person_id: "58144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Girl; \"Yuletide\" Townsperson; Black Panther; Blues Girl; Easter Daffodil; Islander; Maid of Honor"
+      performer: "Marvette Mosic"
+      person_id: "75454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In The Dark\" Ensemble; \"In the Pink\" Girl; \"Yuletide\" Townsperson; Cocotte; Easter Daffodil; Gold Leopard; Islander; Maid of Honor; Schoolgirl"
+      performer: "Doris Nelson"
+      person_id: "24727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In the Pink\" Boy; Boogie Woogie; Clown; Guard; Islander; Turkey"
+      performer: "Ken Parker"
+      person_id: "63211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; An Archer; Blues Boy; Islander; Tumbler; Turkey"
+      performer: "Gus Patrick"
+      person_id: "42202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; An Archer; Islander; Strutter; Tumbler; Yankee Doodle Dandy"
+      performer: "James Paul"
+      person_id: "52019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; Blues Girl; Easter Chick; Elephant Girl; Islander; Maid of Honor"
+      performer: "Priscilla Paulson"
+      person_id: "90436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; \"Yuletide\" Townsperson; Boogie Woogie; Clown; Islander; Yankee Doodle Dandy"
+      performer: "Sandy Quitne"
+      person_id: "98554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; \"Yuletide\" Townsperson; Elephant Girl; Islander; Kampus Kid; Maid of Honor"
+      performer: "Ragna Ray"
+      person_id: "90963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; \"Yuletide\" Townsperson; Blues Girl; Courtier; Easter Daffodil; Gold Leopard"
+      performer: "Gerri Richardson"
+      person_id: "40086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; Cocotte; Easter Chick; Giantess; Islander; Maid of Honor"
+      performer: "Rusty Rodgers"
+      person_id: "97021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Showgirl; \"Yuletide\" Townsperson; Boogie Woogie; Courtier; Easter Lily; Maiden; Sweetheart"
+      performer: "Lela Rolontz"
+      person_id: "65878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In The Dark\" Ensemble; \"In the Pink\" Girl; \"Yuletide\" Townsperson; Black Panther; Cakewalker; Easter Daffodil; Islander; Maid of Honor; Schoolgirl"
+      performer: "Theresa Rothacker"
+      person_id: "104262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; \"Yuletide\" Townsperson; Aerialist; Easter Chick; Easter Lily; Flapper; Lady in Waiting"
+      performer: "Betty Smith"
+      person_id: "10815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In the Pink\" Girl; Islander"
+      performer: "Beth Stevens"
+      person_id: "10345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In the Pink\" Boy; \"Yuletide\" Townsperson; Assistant; Blues Boy; Courtier; Islander; Tumbler; Yankee Doodle Dandy"
+      performer: "Leonard Stofka"
+      person_id: "66459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; \"Yuletide\" Townsperson; Clown; Islander; Strutter"
+      performer: "Stephen Stofka"
+      person_id: "101408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; \"Yuletide\" Townsperson; Clown; Courtier; Islander"
+      performer: "William Taft"
+      person_id: "111582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; \"Yuletide\" Townsperson; Boogie Woogie; Islander; Yankee Doodle Dandy"
+      performer: "James Toth"
+      person_id: "52227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; \"Yuletide\" Townsperson; An Archer; Islander; Strutter"
+      performer: "Wally Van Sickle"
+      person_id: "108886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; An Archer; Clown; Islander; Strutter; Yankee Doodle Dandy"
+      performer: "William Waldren"
+      person_id: "111667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In The Dark\" Ensemble; \"In the Pink\" Girl; Courtier; Easter Chick; Elephant Girl; Flapper"
+      performer: "Catherine Webber"
+      person_id: "15482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble; \"In the Pink\" Boy; Clown; Courtier; Strutter; Turkey"
+      performer: "Harvey Weber"
+      person_id: "44604"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -611,6 +1122,26 @@ people:
       role: "assistant choreographer"
       name: "Dorothie Littlefield"
       person_id: "24829"
+    - department: "direction"
+      role: "Staging"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Skating Director"
+      name: "May Judels"
+      person_id: "77686"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Dorothie Littlefield"
+      person_id: "24829"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Burton McEvilly"
+      person_id: "13582"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -623,10 +1154,35 @@ people:
       role: "lighting designer"
       name: "Eugene Braun"
       person_id: "32321"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bruno Maine"
+      person_id: "13280"
+    - department: "design"
+      role: "Costume Design"
+      name: "Billy Livingston"
+      person_id: "11564"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kathryn Kuhn"
+      person_id: "62645"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eugene Braun"
+      person_id: "32321"
   producers:
     - role: "producer"
       name: "Arthur M Wirtz"
       person_id: "7161"
+    - role: "Producer"
+      name: "Sonja Henie"
+      person_id: "pbp-sonjahenie"
+    - role: "Producer"
+      name: "Arthur M Wirtz"
+      person_id: "7161"
+    - role: "Producer"
+      name: "Sonart Productions Inc."
+      person_id: "pbp-sonartproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -701,6 +1257,7 @@ Other shows in the series include, It Happens on Ice, Stars on Ice, Hats Off to 
 | --- | --- |
 | Opened | 1948-06-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-04-23 |
 | Performances | 406 |
 | Intermissions | 0 |
@@ -725,31 +1282,92 @@ No pre-Broadway engagement recorded.
 | "48 States" Ensemble | Kenneth Leslie |
 | "48 States" Ensemble | Nicholas Dantos |
 | "48 States" Ensemble | Rusty Rodgers |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; "Yuletide" Townsperson; Aerialist; Blues Girl; Courtier; Easter Daffodil; Elephant Girl; Islander | Pat Lemaire |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; "Yuletide" Townsperson; Aerialist; Easter Chick; Easter Daffodil; Islander; Maid of Honor | Lynne Immes |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; "Yuletide" Townsperson; Aerialist; Easter Chick; Easter Lily; Flapper; Lady in Waiting | Betty Smith |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; "Yuletide" Townsperson; Blues Girl; Courtier; Easter Daffodil; Gold Leopard | Gerri Richardson |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; "Yuletide" Townsperson; Cakewalker; Courtier; Easter Daffodil; Islander; Ranee | Peggy Bauer |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; "Yuletide" Townsperson; Cocotte; Easter Daffodil; Gold Leopard; Lady in Waiting | Evelyn Biderman |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; "Yuletide" Townsperson; Easter Daffodil; Flapper; Gold Leopard; Islander; Maid of Honor | Joan King |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; "Yuletide" Townsperson; Elephant Girl; Islander; Kampus Kid; Maid of Honor | Ragna Ray |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; "Yuletide" Townsperson; Flapper; Gold Leopard; Islander; Maid of Honor | Bernice Deane |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; Blues Girl; Easter Chick; Elephant Girl; Islander; Maid of Honor | Josephine Belluccia |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; Blues Girl; Easter Chick; Elephant Girl; Islander; Maid of Honor | Priscilla Paulson |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; Cocotte; Easter Chick; Giantess; Islander; Maid of Honor | Rusty Rodgers |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; Courtier; Easter Chick; Elephant Girl; Flapper | Catherine Webber |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; Courtier; Easter Chick; Islander; Jitterbug; Ranee | Marjorie Mahne |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; Easter Chick; Elephant Girl; Jitterbug; Maid of Honor | Gloria Haupt |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Girl; Easter Daffodil; Flapper; Maid of Honor | Ann Liff |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Showgirl; "Yuletide" Townsperson; Black Panther; Boogie Woogie; Courtier; Easter Lily; Islander | Dorothy Bergman |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Showgirl; "Yuletide" Townsperson; Black Panther; Boogie Woogie; Easter Lily; Islander; Lady in Waiting | Margaret Barry |
+| "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Showgirl; "Yuletide" Townsperson; Easter Daffodil; Flapper; Gold Leopard; Islander; Lady in Waiting | Pat Harrington |
+| "48 States" Ensemble; "In The Dark" Ensemble; "Yuletide" Townsperson; Black Panther; Boogie Woogie; Easter Lily; Islander; Lady in Waiting; Maiden | Walli Hackman |
+| "48 States" Ensemble; "In the Pink" Boy; "Yuletide" Townsperson; An Archer; Blues Boy; Islander; Tumbler | Ernest Mann |
+| "48 States" Ensemble; "In the Pink" Boy; "Yuletide" Townsperson; An Archer; Islander; Strutter | Wally Van Sickle |
+| "48 States" Ensemble; "In the Pink" Boy; "Yuletide" Townsperson; Blues Boy; Courtier; Horse; Yankee Doodle Dandy | Dan Hurley |
+| "48 States" Ensemble; "In the Pink" Boy; "Yuletide" Townsperson; Blues Boy; Courtier; Tumbler; Yankee Doodle Dandy | Mickey Meehan |
+| "48 States" Ensemble; "In the Pink" Boy; "Yuletide" Townsperson; Boogie Woogie; Clown; Islander; Yankee Doodle Dandy | Sandy Quitne |
+| "48 States" Ensemble; "In the Pink" Boy; "Yuletide" Townsperson; Boogie Woogie; Courtier; Islander; Yankee Doodle Dandy | Gerry Decker |
+| "48 States" Ensemble; "In the Pink" Boy; "Yuletide" Townsperson; Boogie Woogie; Islander; Yankee Doodle Dandy | James Toth |
+| "48 States" Ensemble; "In the Pink" Boy; "Yuletide" Townsperson; Clown | Ray Henrickson |
+| "48 States" Ensemble; "In the Pink" Boy; "Yuletide" Townsperson; Clown; Courtier; Islander | William Taft |
+| "48 States" Ensemble; "In the Pink" Boy; "Yuletide" Townsperson; Clown; Courtier; Islander; Yankee Doodle Dandy | Louis Glessman |
+| "48 States" Ensemble; "In the Pink" Boy; "Yuletide" Townsperson; Clown; Islander; Strutter | Stephen Stofka |
+| "48 States" Ensemble; "In the Pink" Boy; "Yuletide" Townsperson; Clown; Islander; Strutter; Yankee Doodle Dandy | Kurt Fischman |
+| "48 States" Ensemble; "In the Pink" Boy; "Yuletide" Townsperson; Courtier; Horse; Islander; Yankee Doodle Dandy | Robert Lewis |
+| "48 States" Ensemble; "In the Pink" Boy; An Archer; Blues Boy; Islander; Tumbler; Turkey | Gus Patrick |
+| "48 States" Ensemble; "In the Pink" Boy; An Archer; Clown; Islander; Strutter; Yankee Doodle Dandy | William Waldren |
+| "48 States" Ensemble; "In the Pink" Boy; An Archer; Islander; Strutter; Tumbler; Yankee Doodle Dandy | James Paul |
+| "48 States" Ensemble; "In the Pink" Boy; Clown; Courtier; Strutter; Turkey | Harvey Weber |
+| "48 States" Ensemble; "In the Pink" Girl; "Yuletide" Townsperson; Black Panther; Blues Girl; Easter Daffodil; Islander; Maid of Honor | Marvette Mosic |
+| "48 States" Ensemble; "In the Pink" Girl; "Yuletide" Townsperson; Blues Girl; Courtier; Easter Daffodil; Islander | Ann Boykin |
+| "48 States" Ensemble; "In the Pink" Showgirl; "Yuletide" Townsperson; Aerialist; Boogie Woogie; Easter Lily; Islander; Lady in Waiting | Helen Dutcher |
+| "48 States" Ensemble; "In the Pink" Showgirl; "Yuletide" Townsperson; Boogie Woogie; Courtier; Easter Lily; Maiden; Sweetheart | Lela Rolontz |
+| "48 States" Ensemble; "Yuletide" Townsperson; Aerialist; Cakewalker; Islander; Prince from the North | Charles Caminiti |
+| "48 States" Ensemble; "Yuletide" Townsperson; An Archer; Blues Boy; Cakewalker; Islander; Tumbler; Yankee Doodle Dandy | Ray Blow |
+| "48 States" Ensemble; "Yuletide" Townsperson; Boogie Woogie; Clown; Islander; Yankee Doodle Dandy | Nicholas Dantos |
+| "48 States" Ensemble; "Yuletide" Townsperson; Clown; Islander; Yankee Doodle Dandy | Kenneth Leslie |
+| "48 States" Ensemble; Clown; Guard; Landscape Artist | John Melendez |
+| "48 States" Ensemble; Horse; Turkey | Gene Leff |
 | "In The Dark" Ensemble | Margaret Barry |
 | "In The Dark" Ensemble | Pat Harrington |
 | "In The Dark" Ensemble | Ragna Ray |
+| "In The Dark" Ensemble; "In the Pink" Girl; "Yuletide" Townsperson; Black Panther; Cakewalker; Easter Daffodil; Islander; Maid of Honor; Schoolgirl | Theresa Rothacker |
+| "In The Dark" Ensemble; "In the Pink" Girl; "Yuletide" Townsperson; Cocotte; Easter Daffodil; Gold Leopard; Islander; Maid of Honor; Schoolgirl | Doris Nelson |
 | "In The Pink" Boy | Gerry Decker |
 | "In The Pink" Boy | James Toth |
 | "In The Pink" Boy | Ken Parker |
 | "In The Pink" Boy | Ray Henrickson |
+| "In the Pink" Boy; "Yuletide" Townsperson; Assistant; Blues Boy; Courtier; Islander; Tumbler; Yankee Doodle Dandy | Leonard Stofka |
+| "In the Pink" Boy; "Yuletide" Townsperson; Boogie Woogie; Clown; Islander; Yankee Doodle Dandy | George Kramser |
+| "In the Pink" Boy; Boogie Woogie; Clown; Guard; Islander; Turkey | Ken Parker |
 | "In The Pink" Girl | Beth Stevens |
 | "In The Pink" Girl | Ann Boykin |
 | "In The Pink" Girl | Lynne Immes |
 | "In The Pink" Girl | Bernice Deane |
+| "In the Pink" Girl; Islander | Beth Stevens |
 | "Yuletide" Townsperson | Stephen Stofka |
 | "Yuletide" Townsperson | Kurt Fischman |
 | "Yuletide" Townsperson | Sandy Quitne |
+| Acrobat; Bellhop | Paul Preston |
+| Acrobat; Mam'zelle | Mickee Preston |
 | Aerialist | Helen Dutcher |
+| Aerialist; Kampus Kid; Pilgrim; Pilot; Wicked Fairy | John Kasper |
+| Aerialist; Pandora; Princess Aurora; Sweetheart | Jinx Clark |
+| Beguine; Billy the Kid; Bluebird; Mercury | Lloyd "Skippy" Baxter |
 | Bellhop | Paul Preston |
+| Black Panter Trainer; Dynamic Duo; Mr. Strut; Pilot; Prince from the South; Sweetheart | John Walsh |
 | Black Panther | Theresa Rothacker |
 | Black Panther | Dorothy Bergman |
 | Bluebird | "Skippy" Lloyd Baxter |
+| Bluebird; Equestrienne; Golden Eagle; Valse | Eileen Seigh |
 | Blues Boy | Ray Blow |
 | Blues Girl | Gerri Richardson |
 | Blues Girl | Pat Lemaire |
 | Blues Girl | Priscilla Paulson |
 | Boogie Woogie | Walli Hackman |
 | Cakewalker | Peggy Bauer |
+| Calypso Pete; Featured Performer; Prince from the East; Rajah; Rhythm Man | Rudy Richards |
 | Clown | William Waldren |
 | Clown | George Kramser |
 | Cocotte | Evelyn Biderman |
@@ -757,26 +1375,37 @@ No pre-Broadway engagement recorded.
 | Courtier | Lela Rolontz |
 | Courtier | Louis Glessman |
 | Cowboy | Eddie Berry |
+| Cowboy; Jitterbug; Landscape Artist; Lion | Eddie Berry |
 | Dynamic Duo | Cissy Trenholm |
+| Dynamic Duo; Gold Leopard Trainer; Good Fairy; Sweetheart; Tropical Siren | Cissy Trenholm |
 | Easter Daffodil | Marvette Mosic |
 | Equestrienne | Eileen Seigh |
 | Featured Performer | The Bruises |
 | Featured Performer | The Prestons |
 | Featured Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Featured Performer | Trixie |
+| Featured Performer; Prince Desire; Ringmaster; Sweetheart | Harrison Thomson |
 | Flapper | Betty Smith |
+| Giant; Highland Laddie; Hunter; Pilot | Buster Grace |
 | Gold Leopard | Joan King |
 | Highland Laddie | Buster Grace |
+| Highland Laddie; Hunter; Pilot | James Sisk |
+| Highland Laddie; Hunter; Prince from the West; Cowboy | Buck Pennington |
+| Highland Laddie; Mammy Mine; Newsboy | Paul Castle |
 | Hunter | Buck Pennington |
 | Hunter | James Sisk |
+| Inquiring Reporter; Principal Vocalist | Richard Craig |
 | Islander | Wally Van Sickle |
 | Islander | Charles Caminiti |
 | Islander | Ernest Mann |
 | Islander | Robert Lewis |
 | Jitterbug | Marjorie Mahne |
+| King; "48 States" Ensemble; Jitterbug; Santa Claus; Strongman; Sweetheart | Arthur Erickson |
 | Landscape Artist | John Melendez |
 | Maid of Honor | Ann Liff |
 | Mam'zelle | Mickee Preston |
 | Mammy Mine | Paul Castle |
+| Matron; Principal Vocalist | Nola Fairbanks |
 | Pilgrim | John Kasper |
 | Prince from the East | Rudy Richards |
 | Prince from the South | John Walsh |
@@ -785,6 +1414,7 @@ No pre-Broadway engagement recorded.
 | Principal Vocalist | Nola Fairbanks |
 | Principal Vocalist | Richard Craig |
 | Queen | Eileen Thompson |
+| Queen; "48 States" Ensemble; "In The Dark" Ensemble; "In the Pink" Showgirl; Black Panther; Boogie Woogie; Maiden; Pilgrim | Eileen Thompson |
 | Ringmaster | Harrison Thomson |
 | Schoolgirl | Doris Nelson |
 | Strongman | Arthur Erickson |
@@ -802,6 +1432,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -814,6 +1448,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Dorothie Littlefield |
+| Choreographer | Catherine Littlefield |
+| Skating Director | May Judels |
+| Stage Director | Burton McEvilly |
+| Staging | Catherine Littlefield |
 | assistant choreographer | Dorothie Littlefield |
 | choreographer | Catherine Littlefield |
 | director (stage director) | Burton McEvilly |
@@ -822,6 +1461,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Billy Livingston, Kathryn Kuhn |
+| Lighting Design | Eugene Braun |
+| Scenic Design | Bruno Maine |
 | costume designer | Billy Livingston |
 | lighting designer | Eugene Braun |
 | scenic designer | Bruno Maine |
@@ -830,6 +1472,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur M Wirtz, Sonart Productions Inc., Sonja Henie |
 | producer | Arthur M Wirtz |
 
 ## Stage Crew
@@ -844,6 +1487,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conducted | David Mendoza |
+| Lyrics | Alan Moran, Albert Stillman |
+| Music | Alan Moran, Albert Stillman |
+| Music Arrangements | Paul Van Loan |
 | theatre owner / operator | G S Eyssell |
 
 ## Box Office

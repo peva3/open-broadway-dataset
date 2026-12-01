@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-09"
-  closing: null
+  closing: "1929-11-01"
 counts:
   previews: null
   performances: 72
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1929-09-09"
-      end: null
+      end: "1929-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -191,6 +191,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Court Stenographers"
+      performer: "Albert Hall"
+      person_id: "pbp-alberthall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Attendants"
+      performer: "John Swor"
+      person_id: "58631"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,8 +213,15 @@ people:
       role: "director (staging)"
       name: "Ira Hards"
       person_id: "48355"
+    - department: "direction"
+      role: "Staging"
+      name: "Ira Hards"
+      person_id: "48355"
   producers:
     - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+    - role: "Producer"
       name: "A H Woods"
       person_id: "211"
   crew: []
@@ -238,7 +259,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -276,12 +296,13 @@ Scarlet Pages is a 1930 pre-Code American crime drama film with songs starring E
 | --- | --- |
 | Opened | 1929-09-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-01 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -297,7 +318,9 @@ No pre-Broadway engagement recorded.
 | Clerk of the Court | Archie Sayre |
 | Court Attendants | A H Reno |
 | Court Attendants | John Moran |
+| Court Attendants | John Swor |
 | Court Stenographers | Glen Snyder |
+| Court Stenographers | Albert Hall |
 | Frederick Stoner | David Higgins |
 | James McGowan | Henry Pemberton |
 | John Remington | Lee Baker |
@@ -321,6 +344,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -329,6 +356,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ira Hards |
 | director (staging) | Ira Hards |
 
 ## Design
@@ -339,6 +367,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A H Woods |
 | producer | A H Woods |
 
 ## Stage Crew
@@ -353,6 +382,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John B Hymer, Samuel Shipman |
 | playwright | Samuel Shipman |
 
 ## Box Office
@@ -375,7 +405,6 @@ When Nora hears of this sordid deal from the lips of Dr. Mason, she kills him wi
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

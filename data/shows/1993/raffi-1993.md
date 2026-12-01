@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Raffi"
+      person_id: "pbp-raffi"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,6 +185,14 @@ people:
       role: "director"
       name: "Philip Adelman"
       person_id: "89648"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Adelman"
+      person_id: "89648"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Lage"
+      person_id: "pbp-miltonlage"
     - department: "design"
       role: "lighting designer"
       name: "Alan Adelman"
@@ -190,8 +205,32 @@ people:
       role: "costume designer"
       name: "Sue Crystal"
       person_id: "101914"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Yeck"
+      person_id: "58873"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sue Crystal"
+      person_id: "101914"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Alan Adelman"
+      person_id: "1742"
   producers:
     - role: "producer"
+      name: "Lee Moskof"
+      person_id: "65686"
+    - role: "Producer"
+      name: "John Love"
+      person_id: "pbp-johnlove"
+    - role: "Producer"
+      name: "New Vision Communications"
+      person_id: "pbp-newvisioncommunications"
+    - role: "Executive Producer, Video and Album"
+      name: "Phil Ramone"
+      person_id: "89613"
+    - role: "Producer"
       name: "Lee Moskof"
       person_id: "65686"
   crew: []
@@ -259,6 +298,7 @@ sources:
 | --- | --- |
 | Opened | 1993-04-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1993-04-11 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -292,6 +332,7 @@ No pre-Broadway engagement recorded.
 | KSE Chorus Member | Michael Rossinsky |
 | KSE Chorus Member | B J Ramone |
 | KSE Chorus Member | Shannon Dornenmann |
+| Performer | Raffi |
 | Performer - Bass, Accordion, Vocals | Connie Lebeau |
 | Performer - Keyboards, Vocals | Michael Creber |
 
@@ -301,6 +342,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -309,12 +354,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Lage, Philip Adelman |
 | director | Philip Adelman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sue Crystal |
+| Lighting Design | Alan Adelman |
+| Scenic Design | John Yeck |
 | costume designer | Sue Crystal |
 | lighting designer | Alan Adelman |
 | scenic designer | John Yeck |
@@ -323,6 +372,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Broadway General Manager | Peter T Kulok |
+| Executive Producer, Video and Album | Phil Ramone |
+| General Manager, Troubadour Records | Lynne Partridge |
+| Producer | John Love, Lee Moskof, New Vision Communications |
 | producer | Lee Moskof |
 
 ## Stage Crew
@@ -337,6 +390,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| NYC Production Coordinator | Sheryl Nafissian |
+| Presented | James L Nederlander, James M Nederlander |
+| Vancouver Production Coordinator | Fiona Smith, Katherine Belamy |
+| Video | John Love, Milton Lage, New Vision Communications |
 | presenter | James M Nederlander |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

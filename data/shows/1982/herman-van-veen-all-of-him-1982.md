@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-12-07"
   opening: "1982-12-08"
   closing: "1982-12-12"
 counts:
-  previews: null
+  previews: 1
   performances: 6
   intermissions: 1
 runtime_minutes: null
@@ -37,12 +37,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Keyboards"
+      performer: "Erik Van Der Wurff"
+      person_id: "pbp-erikvanderwurff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saxophone"
+      performer: "Nard Reijnders"
+      person_id: "pbp-nardreijnders"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bass, electric bass guitar"
+      performer: "Cees Van Der Laarse"
+      person_id: "pbp-ceesvanderlaarse"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michel La Faille"
+      person_id: "79350"
+    - department: "direction"
+      role: "Director"
       name: "Michel La Faille"
       person_id: "79350"
     - department: "design"
@@ -57,6 +82,26 @@ people:
       role: "lighting designer"
       name: "Rob Munnik"
       person_id: "93617"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gerard Jongerius"
+      person_id: "40037"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ed De Boer"
+      person_id: "pbp-eddeboer"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ellen Van der Horst"
+      person_id: "pbp-ellenvanderhorst"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rob Munnik"
+      person_id: "93617"
+    - department: "design"
+      role: "Sound Design"
+      name: "Hans Van Der Linden"
+      person_id: "pbp-hansvanderlinden"
   producers:
     - role: "producer (in association with)"
       name: "Harlekyn USA"
@@ -64,6 +109,18 @@ people:
     - role: "producer"
       name: "Joost Taverne"
       person_id: "59241"
+    - role: "Producer"
+      name: "Joost Taverne"
+      person_id: "59241"
+    - role: "Producer"
+      name: "Michael Frazier"
+      person_id: "78674"
+    - role: "Producer"
+      name: "Ron Van Eeden"
+      person_id: "pbp-ronvaneeden"
+    - role: "Associate Producer/Translator"
+      name: "Patricia Braun"
+      person_id: "pbp-patriciabraun"
   crew: []
   orchestra: []
   replacements: []
@@ -100,7 +157,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -128,7 +184,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-12-08 |
-| Previewed from | — |
+| Previewed from | 1982-12-07 |
+| Previews | 1 |
 | Closed | 1982-12-12 |
 | Performances | 6 |
 | Intermissions | 1 |
@@ -144,13 +201,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bass, electric bass guitar | Cees Van Der Laarse |
+| Keyboards | Erik Van Der Wurff |
 | Performer | Herman Van Veen |
+| Saxophone | Nard Reijnders |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -160,12 +224,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michel La Faille |
 | director | Michel La Faille |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ellen Van der Horst |
+| Lighting Design | Rob Munnik |
+| Scenic Design | Ed De Boer, Gerard Jongerius |
+| Sound Design | Hans Van Der Linden |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Rob Munnik |
 | scenic designer | Gerard Jongerius |
@@ -174,6 +243,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer/Translator | Patricia Braun |
+| Producer | Joost Taverne, Michael Frazier, Ron Van Eeden |
 | producer | Joost Taverne |
 | producer (in association with) | Harlekyn USA |
 
@@ -187,7 +258,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced in Association with | Harlekyn USA |
 
 ## Box Office
 
@@ -207,7 +280,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

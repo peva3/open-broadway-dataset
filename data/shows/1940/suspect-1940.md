@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Goudie MacIntyre"
+      performer: "Grace Hampton"
+      person_id: "41545"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,12 +101,26 @@ people:
       role: "director (staging)"
       name: "Arthur J Beckhard"
       person_id: "7085"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Beckhard"
+      person_id: "pbp-arthurbeckhard"
     - department: "design"
       role: "scenic designer"
       name: "Ernest Glover"
       person_id: "31497"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ernest Glover"
+      person_id: "31497"
   producers:
     - role: "producer"
+      name: "Douglas MacLean"
+      person_id: "25707"
+    - role: "Producer"
+      name: "Arthur Beckhard"
+      person_id: "pbp-arthurbeckhard"
+    - role: "Producer"
       name: "Douglas MacLean"
       person_id: "25707"
   crew: []
@@ -176,6 +197,7 @@ It was adapted several times for television. In 1939 it was adapted by the BBC f
 | --- | --- |
 | Opened | 1940-04-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-05-04 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -192,6 +214,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Dr. Rendle | Wallis Clark |
+| Goudie MacIntyre | Grace Hampton |
 | Goudie MacIntyre | Grayce Hampton |
 | Janet Rendle | Jane Lauren |
 | Lady Const | Mary Servoss |
@@ -206,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,18 +241,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Beckhard |
 | director (staging) | Arthur J Beckhard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ernest Glover |
 | scenic designer | Ernest Glover |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Beckhard, Douglas MacLean |
 | producer | Douglas MacLean |
 
 ## Stage Crew
@@ -240,6 +270,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Percy, Reginald Denham |
 | playwright | Edward Percy |
 
 ## Box Office

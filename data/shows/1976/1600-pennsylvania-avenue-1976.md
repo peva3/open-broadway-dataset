@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-04-21"
   opening: "1976-05-04"
   closing: "1976-05-08"
 counts:
@@ -409,7 +409,203 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The President"
+      performer: "Ken Howard"
+      person_id: "63167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry; Singing Ensemble"
+      performer: "Raymond Bazemore"
+      person_id: "91670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connecticut; Pratt; Singing Ensemble"
+      performer: "Richard Chappell"
+      person_id: "92592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Jersey; Ordway; Singing Ensemble"
+      performer: "Walter Charles"
+      person_id: "108975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glieg; Maryland; Singing Ensemble"
+      performer: "Raymond Cox"
+      person_id: "91690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Hampshire; Scott; Singing Ensemble"
+      performer: "JT Cromwell"
+      person_id: "49996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pennsylvania"
+      performer: "Ralph Farnworth"
+      person_id: "91056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coley; Singing Ensemble"
+      performer: "Carl Hall"
+      person_id: "14286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Bushrod; Singing Ensemble"
+      performer: "Bruce A Hubbard"
+      person_id: "13112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel; Singing Ensemble"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joby; Singing Ensemble"
+      performer: "Janette Moody"
+      person_id: "52970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Budgen; Singing Ensemble; South Carolina"
+      performer: "Richard Muenz"
+      person_id: "92996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delaware; Maitland"
+      performer: "Alexander Orfaly"
+      person_id: "2683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim; Singing Ensemble"
+      performer: "Cornel Richie"
+      person_id: "19796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgia; Royal Visitor; Singing Ensemble"
+      performer: "Randolph Riscol"
+      person_id: "91334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broom; Massachusetts; Secretary of the Senate"
+      performer: "Howard Ross"
+      person_id: "47525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cockburn; New York; Senator Roscoe Conkling"
+      performer: "Reid Shelton"
+      person_id: "92080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Thomas Stanton"
+      person_id: "104763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Hoban; Judge; Ross; Virginia"
+      performer: "Edwin Steffe"
+      person_id: "28582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Stage Manager"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Auctioneer; Babcock; Barker; Mr. Henry; Rhode Island; Singing Ensemble"
+      performer: "Lee Winston"
+      person_id: "65771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "North Carolina; Pimms"
+      performer: "John Witham"
+      person_id: "58852"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Leah Randolph"
+      person_id: "65510"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Martial Roumain"
+      person_id: "75201"
+      covers: null
+      start: null
+      end: null
+    - character: "Lud"
+      performer: "J Edwards Adams"
+      person_id: "49392"
+      covers: null
+      start: null
+      end: null
+    - character: "The President"
+      performer: "Richard Chappell"
+      person_id: "92592"
+      covers: null
+      start: null
+      end: null
+    - character: "The President's Wife"
+      performer: "Beth Fowler"
+      person_id: "10295"
+      covers: null
+      start: null
+      end: null
+    - character: "Seena"
+      performer: "Luise Heath"
+      person_id: "pbp-luiseheath"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Lud"
+      performer: "Karl M Horton"
+      person_id: "61915"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -429,6 +625,18 @@ people:
       role: "orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
+    - department: "music"
+      role: "Musical Director"
+      name: "Roland Gagnon"
+      person_id: "95495"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "Gilbert Moses"
@@ -441,12 +649,44 @@ people:
       role: "casting director"
       name: "Terry Fay"
       person_id: "103537"
+    - department: "direction"
+      role: "Co-Director"
+      name: "Gilbert Moses"
+      person_id: "40493"
+    - department: "direction"
+      role: "Co-Choreographer"
+      name: "Gilbert Moses"
+      person_id: "40493"
+    - department: "direction"
+      role: "Co-Director"
+      name: "George Faison"
+      person_id: "38704"
+    - department: "direction"
+      role: "Co-Choreographer"
+      name: "George Faison"
+      person_id: "38704"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Renee Rose"
+      person_id: "92224"
     - department: "design"
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
     - department: "design"
       role: "hair designer"
+      name: "Werner Sherer"
+      person_id: "109731"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "John McClure"
+      person_id: "58098"
+    - department: "design"
+      role: "Hair Design"
       name: "Werner Sherer"
       person_id: "109731"
   producers:
@@ -459,6 +699,18 @@ people:
     - role: "producer (by arrangement with)"
       name: "Subber"
       person_id: "97825"
+    - role: "Associate Producer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Associate Producer"
+      name: "Ambergris Corporation"
+      person_id: "4230"
   crew:
     - role: "stage manager"
       name: "Michael Turque"
@@ -466,6 +718,15 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
+    - role: "Stage Manager"
+      name: "Michael Turque"
+      person_id: "79245"
   orchestra: []
   replacements: []
 box_office:
@@ -497,11 +758,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -535,7 +794,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1976-05-04 |
-| Previewed from | — |
+| Previewed from | 1976-04-21 |
+| Previews | unknown |
 | Closed | 1976-05-08 |
 | Performances | 7 |
 | Intermissions | 1 |
@@ -551,10 +811,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Auctioneer; Babcock; Barker; Mr. Henry; Rhode Island; Singing Ensemble | Lee Winston |
+| Broom; Massachusetts; Secretary of the Senate | Howard Ross |
 | Budgen | Richard Muenz |
+| Budgen; Singing Ensemble; South Carolina | Richard Muenz |
 | Cockburn | Reid Shelton |
+| Cockburn; New York; Senator Roscoe Conkling | Reid Shelton |
 | Coley (The Staff) | Carl Hall |
+| Coley; Singing Ensemble | Carl Hall |
+| Connecticut; Pratt; Singing Ensemble | Richard Chappell |
 | Dancing Ensemble | Thomas J Stanton |
+| Dancing Ensemble | Thomas Stanton |
 | Dancing Ensemble | Bob Heath |
 | Dancing Ensemble | Al Perryman |
 | Dancing Ensemble | Clayton Strange |
@@ -571,9 +838,16 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Mimi B Wallace |
 | Dancing Ensemble | Renee Rose |
 | Delaware | Alexander Orfaly |
+| Delaware; Maitland | Alexander Orfaly |
 | Georgia | Randolph Riscol |
+| Georgia; Royal Visitor; Singing Ensemble | Randolph Riscol |
 | Glieg (The British) | Raymond Cox |
+| Glieg; Maryland; Singing Ensemble | Raymond Cox |
+| Henry; Singing Ensemble | Raymond Bazemore |
+| James Hoban; Judge; Ross; Virginia | Edwin Steffe |
+| Jim; Singing Ensemble | Cornel Richie |
 | Joby | Janette Moody |
+| Joby; Singing Ensemble | Janette Moody |
 | Judge | Edwin Steffe |
 | Little Lud | Guy Costley |
 | Little Lud | Karl M Horton |
@@ -581,12 +855,18 @@ No pre-Broadway engagement recorded.
 | Lud | J Edwards Adams |
 | Massachusetts (The Thirteen Delegates) | Howard Ross |
 | Mr. Henry | Lee Winston |
+| New Hampshire; Scott; Singing Ensemble | JT Cromwell |
 | New Jersey (The Thirteen Delegates) | Walter Charles |
+| New Jersey; Ordway; Singing Ensemble | Walter Charles |
 | North Carolina | John Witham |
+| North Carolina; Pimms | John Witham |
+| Pennsylvania | Ralph Farnworth |
 | Pennsylvania (The Thirteen Delegates) | Ralph Farnworth |
 | Performer | Leah Randolph |
 | Performer | Martial Roumain |
 | Rachel | Urylee Leonardos |
+| Rachel; Singing Ensemble | Urylee Leonardos |
+| Rev. Bushrod; Singing Ensemble | Bruce A Hubbard |
 | Sally | Louise Heath |
 | Scott | JT Cromwell |
 | Seena | Emily Yancy |
@@ -602,20 +882,37 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Raymond Bazemore |
 | Singing Ensemble | Richard Chappell |
 | Singing Ensemble | Sharon Powers |
+| The President | Ken Howard |
 | The President | "i" Ken Howard |
 | The President's Wife | Patricia Routledge |
 | The Stage Manager | David E Thomas |
+| The Stage Manager | David Thomas |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Little Lud | Karl M Horton | Understudy/Swing |
+| Lud | J Edwards Adams | Understudy/Swing |
+| Seena | Luise Heath | Understudy/Swing |
+| Swing | Leah Randolph | Understudy/Swing |
+| Swing | Martial Roumain | Understudy/Swing |
+| The President | Richard Chappell | Understudy/Swing |
+| The President's Wife | Beth Fowler | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Sid Ramin |
+| Musical Director | Roland Gagnon |
+| Orchestrator | Hershy Kay |
 | composer | Leonard Bernstein |
 | lyricist | Alan Jay Lerner |
 | musical director | Roland Gagnon |
@@ -625,6 +922,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Renee Rose |
+| Co-Choreographer | George Faison, Gilbert Moses |
+| Co-Director | George Faison, Gilbert Moses |
 | assistant choreographer | Renee Rose |
 | casting director | Terry Fay |
 | choreographer (co-choreographer) | Gilbert Moses |
@@ -633,6 +933,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Hair Design | Werner Sherer |
+| Lighting Design | Tharon Musser |
+| Sound Design | John McClure |
 | hair designer | Werner Sherer |
 | lighting designer | Tharon Musser |
 
@@ -640,6 +943,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Associate Producer | Alan Jay Lerner, Ambergris Corporation |
+| Casting | Doris Blum, Terry Fay |
+| Company Manager | James Walsh |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
+| Producer | Robert Whitehead, Roger L Stevens |
 | advertising | Mike Mones |
 | associate producer | Ambergris Corporation |
 | casting | Doris Blum |
@@ -653,6 +963,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Marnel Sumner, Michael Turque, William Dodds |
 | production stage manager | William Dodds |
 | stage manager | Michael Turque |
 
@@ -664,6 +975,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Alan Jay Lerner |
+| Costumes Supervised | Dona Granata |
+| Costumes Supervisor | Whitney Blausen |
+| Dance Captain | Al Perryman |
+| Lyrics | Alan Jay Lerner |
+| Music | Leonard Bernstein |
+| Photographer | Sy Friedman |
+| Produced by Arrangement with | Arnold Saint Subber |
+| Production Coordinator | Doris Blum |
+| Rehearsal Pianist | David Krane |
+| Scenery Supervisor | Kert F Lundell |
 | costumes (supervision) | Dona Granata |
 | dance captain | Al Perryman |
 | production photographer | Sy Friedman |
@@ -693,15 +1015,14 @@ The four main cast members address the audience and inform them that the play co
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

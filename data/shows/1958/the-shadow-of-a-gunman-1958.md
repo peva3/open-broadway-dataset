@@ -143,6 +143,10 @@ people:
       role: "director"
       name: "Jack Garfein"
       person_id: "50260"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Garfein"
+      person_id: "50260"
     - department: "design"
       role: "scenic designer"
       name: "Peter Larkin"
@@ -155,6 +159,18 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Joel W Schenker"
@@ -162,10 +178,22 @@ people:
     - role: "producer (by arrangement with)"
       name: "The Actors Studio"
       person_id: "103662"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
+      name: "Joel Schenker"
+      person_id: "56611"
   crew:
     - role: "stage manager"
       name: "\"i\" Gene Jones"
       person_id: "37968"
+    - role: "Stage Manager"
+      name: "Irving Buchman"
+      person_id: "48726"
+    - role: "Stage Manager"
+      name: "Gene Jones"
+      person_id: "pbp-genejones"
   orchestra: []
   replacements: []
 box_office:
@@ -237,6 +265,7 @@ It is the first in O'Casey's "Dublin Trilogy" - the other two being Juno and the
 | --- | --- |
 | Opened | 1958-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-01-03 |
 | Performances | 52 |
 | Intermissions | 0 |
@@ -274,6 +303,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,12 +315,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Garfein |
 | director | Jack Garfein |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Peter Larkin |
 | costume designer | Ruth Morley |
 | lighting designer | Tharon Musser |
 | scenic designer | Peter Larkin |
@@ -296,6 +333,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Waxman |
+| Press Representative | Arthur Cantor, Tony Geiss |
+| Producer | Cheryl Crawford, Joel Schenker |
 | general manager | Arthur Waxman |
 | press representative | Tony Geiss |
 | producer | Joel W Schenker |
@@ -305,6 +345,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Gene Jones, Irving Buchman |
 | stage manager | "i" Gene Jones |
 
 ## Orchestra
@@ -315,6 +356,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | The Actors Studio |
+| Writer | Sean O'Casey |
 | playwright | Sean O'Casey |
 
 ## Box Office

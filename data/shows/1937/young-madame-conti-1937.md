@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-03-31"
-  closing: null
+  closing: "1937-04-01"
 counts:
   previews: null
   performances: 22
@@ -22,7 +22,7 @@ venues:
     - name: "Music Box Theatre"
       city: "New York"
       start: "1937-03-31"
-      end: null
+      end: "1937-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -248,12 +248,23 @@ people:
       role: "director (staging)"
       name: "Benn W Levy"
       person_id: "9463"
+    - department: "direction"
+      role: "Staging"
+      name: "Benn W Levy"
+      person_id: "9463"
     - department: "design"
       role: "scenic designer"
       name: "Ernst Stern"
       person_id: "31668"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ernst Stern"
+      person_id: "31668"
   producers:
     - role: "producer"
+      name: "Bernard Klawans"
+      person_id: "9630"
+    - role: "Producer"
       name: "Bernard Klawans"
       person_id: "9630"
   crew: []
@@ -292,7 +303,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -322,12 +332,13 @@ sources:
 | --- | --- |
 | Opened | 1937-03-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-04-01 |
 | Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -374,6 +385,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -382,18 +397,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Benn W Levy |
 | director (staging) | Benn W Levy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ernst Stern |
 | scenic designer | Ernst Stern |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Bernard Klawans |
 | producer | Bernard Klawans |
 
 ## Stage Crew
@@ -406,7 +424,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book Adaptation | Benn W Levy, Hubert Griffith |
+| Source Material | Bruno Frank |
 
 ## Box Office
 
@@ -426,7 +447,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

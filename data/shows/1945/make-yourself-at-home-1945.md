@@ -128,12 +128,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dwight Waring"
+      performer: "Wm. Valentine"
+      person_id: "pbp-wmvalentine"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Johnnie Walker"
+      person_id: "58902"
+    - department: "direction"
+      role: "Director"
       name: "Johnnie Walker"
       person_id: "58902"
     - department: "design"
@@ -144,7 +155,21 @@ people:
       role: "scenic designer"
       name: "William Noel Saulter"
       person_id: "111243"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Noel Saulter"
+      person_id: "111243"
+    - department: "design"
+      role: "Costume Design"
+      name: "Janice Walker"
+      person_id: "53007"
+  producers:
+    - role: "Producer"
+      name: "Johnnie Walker"
+      person_id: "58902"
+    - role: "Producer"
+      name: "Albert Chapereau"
+      person_id: "pbp-albertchapereau"
   crew: []
   orchestra: []
   replacements: []
@@ -210,6 +235,7 @@ sources:
 | --- | --- |
 | Opened | 1945-09-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-09-15 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -229,6 +255,7 @@ No pre-Broadway engagement recorded.
 | Barney | Grey Stafford |
 | Bob | Robert Noeltner |
 | Dwight Waring | Valentine |
+| Dwight Waring | Wm. Valentine |
 | Ferris Delmar | Robert Carleton |
 | Honeybelle Collins | Bonnie Nolan |
 | Ivy | Elizabeth Brew |
@@ -246,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,18 +285,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Johnnie Walker |
 | director | Johnnie Walker |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Janice Walker |
+| Scenic Design | William Noel Saulter |
 | costume designer | Janice Walker |
 | scenic designer | William Noel Saulter |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Albert Chapereau, Johnnie Walker |
 
 ## Stage Crew
 
@@ -279,6 +315,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Vera Mathews |
 | playwright | Vera Mathews |
 
 ## Box Office

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1940-04-01"
       end: "1940-04-27"
@@ -219,6 +219,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Duke of York"
+      performer: "France Bendtsen"
+      person_id: "34516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop of Carlisle; Groom of the King's Stable"
+      performer: "Donald Cameron"
+      person_id: "24197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Surrey; Ensemble; Herald to Bolingbroke"
+      performer: "Alfred Paschall"
+      person_id: "3027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess of Gloucester; Lady attending on the Queen"
+      performer: "Jackson Perkins"
+      person_id: "50855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keeper of the Prison; Lord Willoughby"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Green; Sir Pierce of Exton"
+      performer: "Alexander Scourby"
+      person_id: "2696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Stephen Scroop; Thomas Mowbray"
+      performer: "Sydney Smith"
+      person_id: "102578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Salisbury; Ensemble"
+      performer: "Howard Wierum"
+      person_id: "47569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain of a band of Welshmen; Gardener; Lord Marshal"
+      performer: "Rhys Williams"
+      person_id: "92400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herald to Mowbray; Ensemble"
+      performer: "Walter Williams"
+      person_id: "109368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Gardener; Servant to Exton"
+      performer: "John McQuade"
+      person_id: "58133"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -235,16 +312,43 @@ people:
       role: "music arranger"
       name: "Rupert Graves"
       person_id: "96876"
+    - department: "music"
+      role: "Conductor"
+      name: "George Leonard"
+      person_id: "39029"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Herbert Menges"
+      person_id: "46674"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Staging"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Director of Publicity"
+      name: "S.M. Weller"
+      person_id: "pbp-smweller"
     - department: "design"
       role: "scenic designer"
       name: "David Ffolkes"
       person_id: "21728"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
   producers:
     - role: "producer"
+      name: "Maurice Evans"
+      person_id: "77141"
+    - role: "Producer"
       name: "Maurice Evans"
       person_id: "77141"
   crew:
@@ -254,8 +358,18 @@ people:
     - role: "assistant stage manager"
       name: "Walter Williams"
       person_id: "109368"
+    - role: "Stage Manager"
+      name: "Edward P Dimond"
+      person_id: "28188"
+    - role: "Assistant Stage Manager"
+      name: "Walter Williams"
+      person_id: "109368"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Izetta Jewel"
+      person_id: "49204"
+      character: "Lady attending on the Queen"
 box_office:
   source: null
   first_week: null
@@ -309,7 +423,7 @@ sources:
 
 # King Richard II
 
-*Revival play · opened 01 April 1940 at the St. James Theatre (Broadway), New York*
+*Revival play · opened 01 April 1940 at the St. James Theatre, New York*
 
 ## Run
 
@@ -317,11 +431,12 @@ sources:
 | --- | --- |
 | Opened | 1940-04-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-04-27 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -333,11 +448,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bagot | Everett Ripley |
+| Bishop of Carlisle; Groom of the King's Stable | Donald Cameron |
 | Bushy | Kurt Richards |
+| Captain of a band of Welshmen; Gardener; Lord Marshal | Rhys Williams |
+| Duchess of Gloucester; Lady attending on the Queen | Jackson Perkins |
 | Duke of Aumerle | Lauren Gilbert |
+| Duke of York | France Bendtsen |
 | Duke of York | Franz Bendtsen |
 | Earl of Northumberland | Charles Dalton |
+| Earl of Salisbury; Ensemble | Howard Wierum |
 | Earl of Surrey | Alfred Paschall |
+| Earl of Surrey; Ensemble; Herald to Bolingbroke | Alfred Paschall |
 | Ensemble | Walter Williams |
 | Ensemble | Alex Nicol |
 | Ensemble | Evelyn Hope |
@@ -346,11 +467,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jessie Dimond |
 | Ensemble | John McQuade |
 | Ensemble | Melvin Parks |
+| Ensemble; Second Gardener; Servant to Exton | John McQuade |
 | Green | Alexander Scourby |
+| Green; Sir Pierce of Exton | Alexander Scourby |
 | Groom of the King's Stable | Donald Cameron |
 | Henry Bolingbroke | Donald Randolph |
 | Henry Percy | Emmett Rogers |
+| Herald to Mowbray; Ensemble | Walter Williams |
 | John of Gaunt | John Barclay |
+| Keeper of the Prison; Lord Willoughby | Anthony Ross |
 | King Richard the Second | Maurice Evans |
 | Lady attending on the Queen | Jackson Perkins |
 | Lady attending on the Queen | June Brown |
@@ -358,6 +483,7 @@ No pre-Broadway engagement recorded.
 | Lord Ross | George Keane |
 | Lord Willoughby | Anthony Ross |
 | Queen to King Richard | Carmen Mathews |
+| Sir Stephen Scroop; Thomas Mowbray | Sydney Smith |
 | Thomas Mowbray | Sydney Smith |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -366,10 +492,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lady attending on the Queen | Izetta Jewel | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | George Leonard |
+| Incidental Music | Herbert Menges |
 | composer (incidental music) | Herbert Menges |
 | conductor | George Leonard |
 | music arranger | Rupert Graves |
@@ -378,18 +512,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director of Publicity | S.M. Weller |
+| Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Scenic Design | David Ffolkes |
 | scenic designer | David Ffolkes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Edgar Runkle |
+| Producer | Maurice Evans |
 | general manager | Edgar Runkle |
 | producer | Maurice Evans |
 
@@ -397,6 +537,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Walter Williams |
+| Stage Manager | Edward P Dimond |
 | assistant stage manager | Walter Williams |
 | general stage manager | Edward P Dimond |
 
@@ -408,6 +550,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Rupert Graves |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 | theatre owner / operator | Maurice Evans Productions |
 

@@ -101,16 +101,30 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
     - role: "producer"
       name: "Katharine Cornell"
       person_id: "62156"
+    - role: "Producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
   crew:
     - role: "stage manager"
+      name: "Seymour Milbert"
+      person_id: "99384"
+    - role: "Stage Manager"
       name: "Seymour Milbert"
       person_id: "99384"
   orchestra: []
@@ -185,6 +199,7 @@ The Constant Wife was later published for general sale in April 1927.
 | --- | --- |
 | Opened | 1951-12-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-04-05 |
 | Performances | 138 |
 | Intermissions | 0 |
@@ -216,6 +231,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -224,24 +243,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Katharine Cornell |
 | producer | Katharine Cornell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Seymour Milbert |
 | stage manager | Seymour Milbert |
 
 ## Orchestra
@@ -252,6 +275,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | W Somerset Maugham |
 | playwright | W Somerset Maugham |
 
 ## Box Office

@@ -13,8 +13,8 @@ dates:
   opening: "2017-03-26"
   closing: "2017-06-25"
 counts:
-  previews: null
-  performances: 0
+  previews: 24
+  performances: 105
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -142,7 +142,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Chris; Brucie; Evan"
+      performer: "Benton Greene"
+      person_id: "9515"
+      covers: null
+      start: null
+      end: null
+    - character: "Jason"
+      performer: "Hunter Hoffman"
+      person_id: "47806"
+      covers: null
+      start: null
+      end: null
+    - character: "Stan"
+      performer: "Steve Key"
+      person_id: "101535"
+      covers: null
+      start: null
+      end: null
+    - character: "Tracey; Jesse"
+      performer: "Deirdre Madigan"
+      person_id: "22802"
+      covers: null
+      start: null
+      end: null
+    - character: "Cynthia"
+      performer: "Lisa Renee Pitts"
+      person_id: "68046"
+      covers: null
+      start: null
+      end: null
+    - character: "Oscar"
+      performer: "Reza Salazar"
+      person_id: "92350"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -158,6 +194,18 @@ people:
       role: "producer (executive director, the public theater)"
       name: "Patrick Willingham"
       person_id: "87279"
+    - department: "direction"
+      role: "Director"
+      name: "Kate Whoriskey"
+      person_id: "62140"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Sherri Eden Barber"
+      person_id: "pbp-sherriedenbarber"
+    - department: "direction"
+      role: "Fight Director"
+      name: "U. Jonathan Toppo"
+      person_id: "pbp-ujonathantoppo"
     - department: "design"
       role: "associate costume designer"
       name: "Christopher Metzger"
@@ -202,6 +250,54 @@ people:
       role: "assistant lighting designer"
       name: "Rob Sambrato"
       person_id: "93625"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Moeller"
+      person_id: "54570"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Projection Design"
+      name: "Jeff Sugg"
+      person_id: "54232"
+    - department: "design"
+      role: "Sound Design"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Makeup & Hair Design"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Christopher Metzger"
+      person_id: "18119"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Robert Sambrato"
+      person_id: "pbp-robertsambrato"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Daniel Vatsky"
+      person_id: "21086"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
   producers:
     - role: "producer (world premiere produced by)"
       name: "Oregon+Shakespeare+Festival"
@@ -209,9 +305,61 @@ people:
     - role: "producer"
       name: "Richard Winkler"
       person_id: "93268"
-  crew: []
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Louise L. Gund"
+      person_id: "pbp-louiselgund"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "Shelly Mitchell"
+      person_id: "pbp-shellymitchell"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Ted Snowdon"
+      person_id: "103282"
+    - role: "Producer"
+      name: "Kevin Emrick"
+      person_id: "63635"
+    - role: "Producer"
+      name: "True Love Productions"
+      person_id: "pbp-trueloveproductions"
+    - role: "Producer"
+      name: "John Gore"
+      person_id: "pbp-johngore"
+    - role: "Producer"
+      name: "Deborah Taylor/Richard Winkler"
+      person_id: "pbp-deborahtaylorrichardwinkler"
+    - role: "Producer"
+      name: "The Public Theater"
+      person_id: "103884"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Donald Fried"
+      person_id: "24246"
+    - role: "Stage Manager"
+      name: "Alexandra Hall"
+      person_id: "2750"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Rashad Edwards"
+      person_id: "91434"
+      character: "Chris; Evan"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-03-05"
@@ -370,12 +518,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -413,8 +558,9 @@ Sweat is a 2015 play by American playwright Lynn Nottage. It won the 2017 Pulitz
 | --- | --- |
 | Opened | 2017-03-26 |
 | Previewed from | 2017-03-04 |
+| Previews | 24 |
 | Closed | 2017-06-25 |
-| Performances | unknown |
+| Performances | 105 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -449,7 +595,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chris; Brucie; Evan | Benton Greene | Understudy/Swing |
+| Cynthia | Lisa Renee Pitts | Understudy/Swing |
+| Jason | Hunter Hoffman | Understudy/Swing |
+| Oscar | Reza Salazar | Understudy/Swing |
+| Stan | Steve Key | Understudy/Swing |
+| Tracey; Jesse | Deirdre Madigan | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chris; Evan | Rashad Edwards | Replacement Performer |
 
 ## Music
 
@@ -459,6 +618,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Sherri Eden Barber |
+| Director | Kate Whoriskey |
+| Fight Director | U. Jonathan Toppo |
 | director | Kate Whoriskey |
 | producer (artistic director, the public theater) | Oskar Eustis |
 | producer (executive director, the public theater) | Patrick Willingham |
@@ -467,6 +629,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Robert Sambrato |
+| Assistant Projection Designer | Daniel Vatsky |
+| Associate Costume Designer | Christopher Metzger |
+| Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Designer | Joanna Lynne Staub |
+| Costume Design | Jennifer Moeller |
+| Lighting Design | Peter Kaczorowski |
+| Makeup & Hair Design | Leah J Loukas |
+| Projection Design | Jeff Sugg |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Michael Bodeen, Rob Milburn |
 | assistant lighting designer | Rob Sambrato |
 | assistant projection designer | Daniel Vatsky |
 | associate costume designer | Christopher Metzger |
@@ -483,6 +656,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Daniel Hoyos |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Amy Kass, Chris Boneau |
+| Producer | Deborah Taylor/Richard Winkler, John Gore, Jon B Platt, Kevin Emrick, Len Blavatnik, Louise L. Gund, Roy Furman, Scott Rudin, Shelly Mitchell, Stuart Thompson, Ted Snowdon, The Public Theater, True Love Productions, TulchinBartner Productions |
 | company manager | Daniel Hoyos |
 | general manager | Thompson Turner Productions |
 | producer | Richard Winkler |
@@ -490,7 +669,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Donald Fried |
+| Stage Manager | Alexandra Hall |
 
 ## Orchestra
 
@@ -500,6 +682,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Commissioned by | Arena Stage, Oregon+Shakespeare+Festival |
+| General Management | Daniel Hoyos, Thompson Turner Productions |
+| Playwright | Lynn Nottage |
+| Production Coordinator | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Technical Supervision | Steve Beers |
+| Vocal Coach | Kate Wilson |
 | moving light programmer | Caroline Chao |
 | playwright | Lynn Nottage |
 
@@ -545,13 +734,9 @@ The play also examines the disintegration of a friendship, after two of the wome
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

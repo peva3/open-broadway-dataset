@@ -41,19 +41,44 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Richard Barr"
+      person_id: "92496"
     - department: "design"
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
       person_id: "94480"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
   producers:
     - role: "producer"
+      name: "Charles Bowden"
+      person_id: "15994"
+    - role: "Producer"
+      name: "Richard Barr"
+      person_id: "92496"
+    - role: "Producer"
       name: "Charles Bowden"
       person_id: "15994"
   crew:
     - role: "production stage manager"
       name: "Elliot Martin"
       person_id: "30057"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Elliot Martin"
+      person_id: "30057"
+  orchestra:
+    - instrument: "At the piano"
+      performer: "Reginald Beane"
+      person_id: "92021"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -90,7 +115,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -116,6 +140,7 @@ sources:
 | --- | --- |
 | Opened | 1953-09-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-10-10 |
 | Performances | 23 |
 | Intermissions | 1 |
@@ -139,39 +164,85 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Richard Barr |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Mackintosh |
+| Scenic Design | Oliver Smith |
 | costume designer | "ii" Robert Mackintosh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Bowden, Richard Barr |
 | producer | Charles Bowden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Elliot Martin |
 | production stage manager | Elliot Martin |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| At the piano | Reginald Beane |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| English Lyrics for "My Man" | Channing Pollock |
+| French Lyrics for "My Man" | Albert Willemetz, Jacques Charles |
+| Lyrics for "Am I Blue" | Grant Clarke |
+| Lyrics for "Dinah" | Joe Young |
+| Lyrics for "Go Back Where You Stayed Last Night" | Ethel Waters, Sidney Easton |
+| Lyrics for "Half of Me" | Peter De Rose |
+| Lyrics for "Half of Me" and "Dinah" | Samuel M. Lewis |
+| Lyrics for "Happiness is Jes' a Thing Called Joe" | EY Harburg |
+| Lyrics for "I Ain't Gonna Sin No More" | Con Conrad, Herb Magidson |
+| Lyrics for "Lady Be Good" | Ira Gershwin |
+| Lyrics for "Sleepy Time Down South" | Clarence Muse, Leon René, Otis René |
+| Lyrics for "St. Louis Blues" | W. C. Handy |
+| Lyrics for "Stormy Weather" | Ted Koehler |
+| Lyrics for "Suppertime" | Irving Berlin |
+| Lyrics for "Takin' a Chance on Love" | Ted Fetter |
+| Lyrics for "Takin' a Chance on Love" and "Cabin in the Sky" | John Latouche |
+| Lyrics for "Throw Dirt" | Shelton Brooks |
+| Lyrics for "Washtub Rubstudy," "Dance Hall Hostess" and "Somethin' Told Me..." | Mann Holiner |
+| Music for "Am I Blue" and "Dinah" | Harry Akst |
+| Music for "Bread and Gravy" | Hoagy Carmichael |
+| Music for "Go Back Where You Stayed Last Night" | Ethel Waters, Sidney Easton |
+| Music for "Half of Me" | Peter De Rose, Samuel M. Lewis |
+| Music for "Happiness is Jes' a Thing Called Joe" and "Stormy Weather" | Harold Arlen |
+| Music for "I Ain't Gonna Sin No More" | Con Conrad, Herb Magidson |
+| Music for "Lady Be Good" | George Gershwin |
+| Music for "Love For Sale" | Cole Porter |
+| Music for "My Man" | Maurice Yvain |
+| Music for "Sleepy Time Down South" | Clarence Muse, Leon René, Otis René |
+| Music for "St. Louis Blues" | W. C. Handy |
+| Music for "Suppertime" | Irving Berlin |
+| Music for "Takin' a Chance on Love" and "Cabin in the Sky" | Vernon Duke |
+| Music for "Throw Dirt" | Shelton Brooks |
+| Music for "Washtub Rubstudy," "Dance Hall Hostess" and "Somethin' Told Me..." | Alberta Nichols |
 
 ## Box Office
 
@@ -193,7 +264,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

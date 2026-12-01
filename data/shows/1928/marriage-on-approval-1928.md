@@ -65,12 +65,22 @@ people:
       start: null
       end: null
       note: null
+    - character: "Willard Keane"
+      performer: "Lawrence Fletcher"
+      person_id: "65292"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "Michael Kallesser"
+      person_id: "78829"
+    - role: "Producer"
       name: "Michael Kallesser"
       person_id: "78829"
   crew: []
@@ -139,6 +149,7 @@ sources:
 | --- | --- |
 | Opened | 1928-03-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -159,12 +170,17 @@ No pre-Broadway engagement recorded.
 | Mrs. Miller | Carrie Weller |
 | Mrs. Morley | Lou Ripley |
 | Willard Keane | Larry Fletcher |
+| Willard Keane | Lawrence Fletcher |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -182,6 +198,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Kallesser |
 | producer | Michael Kallesser |
 
 ## Stage Crew
@@ -196,6 +213,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Michael Kallesser |
 | playwright | Michael Kallesser |
 
 ## Box Office

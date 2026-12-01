@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-10-16"
   opening: "2001-11-01"
   closing: "2002-09-01"
 counts:
-  previews: null
+  previews: 20
   performances: 348
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,79 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jane Curtin"
+      person_id: "52526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leigh Lawson"
+      person_id: "65807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Horton"
+      person_id: "57750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kaitlin Hopkins"
+      person_id: "61699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Byron Jennings"
+      person_id: "13638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tim Allgood"
+      performer: "TR Knight"
+      person_id: "102901"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Garry Lejeune; Tim Allgood"
+      performer: "Michael Bakkensen"
+      person_id: "78435"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederick Fellowes; Selsdon Mowbray"
+      performer: "Ross Bickell"
+      person_id: "96384"
+      covers: null
+      start: null
+      end: null
+    - character: "Belinda Blair; Dotty Otley"
+      performer: "Barbara Sims"
+      person_id: "8388"
+      covers: null
+      start: null
+      end: null
+    - character: "Brooke Ashton; Poppy Norton-Taylor"
+      performer: "Virginia Louise Smith"
+      person_id: "107942"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederick Fellowes; Lloyd Dallas"
+      performer: "Doug Stender"
+      person_id: "25612"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -144,6 +216,18 @@ people:
       role: "fight director"
       name: "Tom Schall"
       person_id: "105601"
+    - department: "direction"
+      role: "Director"
+      name: "Jeremy Sams"
+      person_id: "54751"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Anna Linstrum"
+      person_id: "5605"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "associate lighting designer"
       name: "Alexandra Pontone"
@@ -176,6 +260,46 @@ people:
       role: "lighting designer"
       name: "Tim Mitchell"
       person_id: "104974"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Jones"
+      person_id: "94315"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Jones"
+      person_id: "94315"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tim Mitchell"
+      person_id: "104974"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fergus O'Hare"
+      person_id: "33675"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aura Sound Design, Ltd"
+      person_id: "pbp-aurasounddesignltd"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Alexandra Pontone"
+      person_id: "2762"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Robert J Martin"
+      person_id: "94291"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -186,6 +310,36 @@ people:
     - role: "producer"
       name: "USA OSTAR Theatricals"
       person_id: "106380"
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "ACT Productions"
+      person_id: "445"
+    - role: "Producer"
+      name: "Waxman Williams Entertainment"
+      person_id: "pbp-waxmanwilliamsentertainment"
+    - role: "Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Producer"
+      name: "USA OSTAR Theatricals"
+      person_id: "106380"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Associate Producer"
+      name: "Pre-Eminence Ltd."
+      person_id: "pbp-preeminenceltd"
+    - role: "Associate Producer"
+      name: "ICT Productions"
+      person_id: "47887"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "stage manager"
       name: "Allison Sommers"
@@ -193,8 +347,46 @@ people:
     - role: "production stage manager"
       name: "David O'Brien"
       person_id: "22110"
+    - role: "Production Stage Manager"
+      name: "David O'Brien"
+      person_id: "22110"
+    - role: "Stage Manager"
+      name: "Allison Sommers"
+      person_id: "3884"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kate Gleason"
+      person_id: "62039"
+      character: "Belinda Blair; Brooke Ashton; Dotty Otley"
+    - role: "Replacement Performer"
+      name: "Kali Rocha"
+      person_id: "61717"
+      character: "Brooke Ashton"
+    - role: "Replacement Performer"
+      name: "James Riordan"
+      person_id: "52091"
+      character: "Frederick Fellowes; Lloyd Dallas"
+    - role: "Replacement Performer"
+      name: "Paul Fitzgerald"
+      person_id: "pbp-paulfitzgerald"
+      character: "Garry Lejeune"
+    - role: "Replacement Performer"
+      name: "Matthew Schmidt"
+      person_id: "pbp-matthewschmidt"
+      character: "Garry Lejeune; Tim Allgood"
+    - role: "Replacement Performer"
+      name: "Virginia Louise Smith"
+      person_id: "107942"
+      character: "Poppy Norton-Taylor"
+    - role: "Replacement Performer"
+      name: "Mandy Siegfried"
+      person_id: "pbp-mandysiegfried"
+      character: "Poppy Norton-Taylor"
+    - role: "Replacement Performer"
+      name: "Carson Elrod"
+      person_id: "15185"
+      character: "Tim Allgood"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2001-10-21"
@@ -478,11 +670,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -522,7 +711,8 @@ It takes its title from the theatrical stage direction indicating sounds coming 
 | Field | Value |
 | --- | --- |
 | Opened | 2001-11-01 |
-| Previewed from | — |
+| Previewed from | 2001-10-16 |
+| Previews | 20 |
 | Closed | 2002-09-01 |
 | Performances | 348 |
 | Intermissions | 0 |
@@ -552,12 +742,37 @@ No pre-Broadway engagement recorded.
 | Selsdon Mowbray | Richard Easton |
 | Selsdon Mowbray | Ross Bickell |
 | Tim Allgood | T R Knight |
+| Tim Allgood | TR Knight |
+| Unnamed role | Byron Jennings |
+| Unnamed role | Jane Curtin |
+| Unnamed role | John Horton |
+| Unnamed role | Kaitlin Hopkins |
+| Unnamed role | Leigh Lawson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Belinda Blair; Dotty Otley | Barbara Sims | Understudy/Swing |
+| Brooke Ashton; Poppy Norton-Taylor | Virginia Louise Smith | Understudy/Swing |
+| Frederick Fellowes; Lloyd Dallas | Doug Stender | Understudy/Swing |
+| Frederick Fellowes; Selsdon Mowbray | Ross Bickell | Understudy/Swing |
+| Garry Lejeune; Tim Allgood | Michael Bakkensen | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Belinda Blair; Brooke Ashton; Dotty Otley | Kate Gleason | Replacement Performer |
+| Brooke Ashton | Kali Rocha | Replacement Performer |
+| Frederick Fellowes; Lloyd Dallas | James Riordan | Replacement Performer |
+| Garry Lejeune | Paul Fitzgerald | Replacement Performer |
+| Garry Lejeune; Tim Allgood | Matthew Schmidt | Replacement Performer |
+| Poppy Norton-Taylor | Virginia Louise Smith | Replacement Performer |
+| Poppy Norton-Taylor | Mandy Siegfried | Replacement Performer |
+| Tim Allgood | Carson Elrod | Replacement Performer |
 
 ## Music
 
@@ -567,6 +782,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Anna Linstrum |
+| Director | Jeremy Sams |
+| Fight Director | Thomas Schall |
 | associate director | Anna Linstrum |
 | director | Jeremy Sams |
 | fight director | Tom Schall |
@@ -575,6 +793,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Robert J Martin |
+| Assistant Scenic Designer | Rachel Nemec |
+| Associate Costume Designer | Scott Traugott |
+| Associate Lighting Designer | Alexandra Pontone |
+| Associate Scenic Designer | Paul Weimer |
+| Costume Design | Robert Jones |
+| Lighting Design | Tim Mitchell |
+| Scenic Design | Robert Jones |
+| Sound Design | Aura Sound Design, Ltd, Fergus O'Hare |
 | assistant costume designer | Robert J Martin |
 | assistant scenic designer | Rachel Nemec |
 | associate costume designer | Scott Traugott |
@@ -588,6 +815,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Stuart Levy |
+| Associate General Manager | David Auster |
+| Associate Producer | ICT Productions, Pre-Eminence Ltd. |
+| Casting | Jim Carnahan |
+| Company Manager | Barbara Crompton |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Original Producer | National Theatre |
+| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
+| Producer | ACT Productions, ATG Entertainment, Dede Harris, Morton Swinsky, Nederlander Presentations Inc, USA OSTAR Theatricals, Waxman Williams Entertainment |
 | advertising | Inc. Spotco |
 | associate general manager | David Auster |
 | associate producer | ICT Productions |
@@ -603,6 +842,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David O'Brien |
+| Stage Manager | Allison Sommers |
 | production stage manager | David O'Brien |
 | stage manager | Allison Sommers |
 
@@ -614,6 +855,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialectician | Elizabeth Smith |
+| Photographer | Joan Marcus |
+| Production Assistant | Lisa Gilbar |
+| Technical Supervisor | Unitech II, Corp |
+| Writer | Michael Frayn |
 | dialectician | Elizabeth Smith |
 | playwright | Michael Frayn |
 | production assistant | Kelly McGrath |
@@ -664,13 +910,9 @@ Much of the comedy emerges from the subtle variations in each version as charact
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

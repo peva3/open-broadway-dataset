@@ -115,6 +115,14 @@ people:
       role: "director (staging)"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Staging"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -123,6 +131,22 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -130,6 +154,9 @@ people:
     - role: "producer (in association with)"
       name: "Mary K Frank"
       person_id: "75937"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "production stage manager"
       name: "Seymour Milbert"
@@ -137,8 +164,26 @@ people:
     - role: "assistant stage manager"
       name: "Yale Wexler"
       person_id: "112216"
+    - role: "Production Stage Manager"
+      name: "Seymour Milbert"
+      person_id: "99384"
+    - role: "Assistant Stage Manager"
+      name: "Yale Wexler"
+      person_id: "112216"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joan Fontaine"
+      person_id: "pbp-joanfontaine"
+      character: "Laura Reynolds"
+    - role: "Replacement Performer"
+      name: "Mary Fickett"
+      person_id: "75764"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Anthony Perkins"
+      person_id: "6239"
+      character: "Tom Lee"
 box_office:
   source: null
   first_week: null
@@ -226,6 +271,7 @@ Writing in 2013, Everett Evans of the Houston Chronicle called it "one of the fi
 | --- | --- |
 | Opened | 1953-09-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-06-18 |
 | Performances | 712 |
 | Intermissions | 0 |
@@ -259,6 +305,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Laura Reynolds | Joan Fontaine | Replacement Performer |
+| Performer | Mary Fickett | Replacement Performer |
+| Tom Lee | Anthony Perkins | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -267,12 +321,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
+| Staging | Elia Kazan |
 | director (staging) | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer to Mr. Mielziner | John Harvey |
+| Costume Design | Anna Hill Johnstone |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Jo Mielziner |
 
@@ -280,6 +340,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Walter Alford |
+| Business Manager | Victor Samrock |
+| Casting | Karl Malden |
+| Press Representative | William Fields |
+| Producer | The Playwrights' Company |
 | associate press representative | Walter Alford |
 | business manager | Victor Samrock |
 | casting | Karl Malden |
@@ -291,6 +356,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Yale Wexler |
+| Production Stage Manager | Seymour Milbert |
 | assistant stage manager | Yale Wexler |
 | production stage manager | Seymour Milbert |
 
@@ -302,6 +369,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Mary K Frank |
+| Writer | Robert Anderson |
 | playwright | Robert Anderson |
 | production assistant | Malcolm Wells |
 | theatre operator | Barrymore Theatre Corporation |

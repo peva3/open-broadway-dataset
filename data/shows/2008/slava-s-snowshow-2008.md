@@ -13,13 +13,13 @@ dates:
   opening: "2008-12-07"
   closing: "2009-01-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 7
+  performances: 35
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2008-12-07"
       end: "2009-01-04"
@@ -37,6 +37,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Yellow"
+      performer: "Slava Polunin"
+      person_id: "100412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yellow"
+      performer: "Robert Saralp"
+      person_id: "94778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yellow"
+      performer: "Derek Scott"
+      person_id: "pbp-derekscott"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Green Team"
+      performer: "Spencer Chandler"
+      person_id: "100673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Green Team"
+      performer: "Tatiana Karamysheva"
+      person_id: "pbp-tatianakaramysheva"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Green Team"
+      performer: "Dmitry Khamzin"
+      person_id: "pbp-dmitrykhamzin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Green Team"
+      performer: "Christopher Lynam"
+      person_id: "pbp-christopherlynam"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Green Team"
+      performer: "Fyodor Makarov"
+      person_id: "pbp-fyodormakarov"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Green Team"
+      performer: "Vanya Polunin"
+      person_id: "106730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Green Team"
+      performer: "Elena Ushakova"
+      person_id: "29260"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -45,11 +115,55 @@ people:
       role: "director"
       name: "Victor Kramer"
       person_id: "107194"
+    - department: "direction"
+      role: "Staging"
+      name: "Slava Polunin"
+      person_id: "100412"
+    - department: "direction"
+      role: "Art Director"
+      name: "Gary Cherniakhovskii"
+      person_id: "pbp-garycherniakhovskii"
+    - department: "design"
+      role: "Designer"
+      name: "Victor Plotkinov"
+      person_id: "pbp-victorplotkinov"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Alexander Pecherskiy"
+      person_id: "pbp-alexanderpecherskiy"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rastyam Dubinnikov"
+      person_id: "pbp-rastyamdubinnikov"
   producers:
     - role: "producer"
       name: "David J Foster"
       person_id: "21878"
-  crew: []
+    - role: "Producer"
+      name: "David J Foster"
+      person_id: "21878"
+    - role: "Producer"
+      name: "Jared Geller"
+      person_id: "53064"
+    - role: "Producer"
+      name: "Joseph Gordon-Levitt"
+      person_id: "pbp-josephgordonlevitt"
+    - role: "Producer"
+      name: "Judith Marinoff"
+      person_id: "pbp-judithmarinoff"
+    - role: "Producer"
+      name: "John Arthur Pinckard"
+      person_id: "pbp-johnarthurpinckard"
+    - role: "Associate Producer"
+      name: "Jay Kuo"
+      person_id: "53303"
+    - role: "Associate Producer"
+      name: "Lorenzo Thione"
+      person_id: "pbp-lorenzothione"
+  crew:
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
   orchestra: []
   replacements: []
 box_office:
@@ -111,7 +225,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -131,7 +244,7 @@ sources:
 
 # Slava's Snowshow
 
-*Original other · opened 07 December 2008 at the Hayes Theatre, New York*
+*Original other · opened 07 December 2008 at the Helen Hayes Theatre, New York*
 
 ## Run
 
@@ -139,11 +252,12 @@ sources:
 | --- | --- |
 | Opened | 2008-12-07 |
 | Previewed from | 2008-12-02 |
+| Previews | 7 |
 | Closed | 2009-01-04 |
-| Performances | unknown |
+| Performances | 35 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -154,13 +268,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Member of the Green Team | Spencer Chandler |
+| Member of the Green Team | Vanya Polunin |
+| Member of the Green Team | Elena Ushakova |
+| Member of the Green Team | Christopher Lynam |
+| Member of the Green Team | Dmitry Khamzin |
+| Member of the Green Team | Fyodor Makarov |
+| Member of the Green Team | Tatiana Karamysheva |
 | Performer | Slava Polunin |
+| Yellow | Slava Polunin |
+| Yellow | Robert Saralp |
+| Yellow | Derek Scott |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -170,21 +298,36 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Art Director | Gary Cherniakhovskii |
+| Staging | Slava Polunin |
 | director | Victor Kramer |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Designer | Victor Plotkinov |
+| Lighting Design | Alexander Pecherskiy |
+| Sound Design | Rastyam Dubinnikov |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Allied Live |
+| Assistant Company Manager | Michael Altbaum |
+| Associate Producer | Jay Kuo, Lorenzo Thione |
+| General Manager | Foster Entertainment, Jennie Connery |
+| Marketing | Allied Live |
+| Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
+| Producer | David J Foster, Jared Geller, John Arthur Pinckard, Joseph Gordon-Levitt, Judith Marinoff |
 | producer | David J Foster |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Juniper Street Productions |
 
 ## Orchestra
 
@@ -194,6 +337,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| By Arrangement with | Gwenael Allan, Ross Mollison, Slava Polunin |
+| Company Photographer | Veronique Vial |
+| Creator | Slava Polunin |
+| Russian Company Administrator | Nathash Tabachnikova |
+| Slava's Manager | Gwenael Allan |
+| Technical Supervisor | Dmitry Ushakov |
 | playwright | Slava Polunin |
 
 ## Box Office
@@ -229,7 +378,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

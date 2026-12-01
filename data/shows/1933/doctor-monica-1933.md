@@ -59,8 +59,16 @@ people:
       role: "director (staging)"
       name: "Dmitri Ostrov"
       person_id: "23673"
+    - department: "direction"
+      role: "Staging"
+      name: "Dmitri Ostrov"
+      person_id: "23673"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers: []
@@ -130,6 +138,7 @@ sources:
 | --- | --- |
 | Opened | 1933-11-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -155,6 +164,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -163,12 +176,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Dmitri Ostrov |
 | director (staging) | Dmitri Ostrov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -187,6 +202,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the Polish by | Laura Walker |
+| Writer | Marja M Szczepkowska |
 | playwright | Marja M Szczepkowska |
 
 ## Box Office

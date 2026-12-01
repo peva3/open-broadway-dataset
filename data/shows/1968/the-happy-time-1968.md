@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-12-29"
   opening: "1968-01-18"
   closing: "1968-09-28"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1968-01-18"
       end: "1968-09-28"
@@ -387,7 +387,129 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bibi Bonnard"
+      performer: "Michael Rupert"
+      person_id: "79135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvie"
+      performer: "Tammie Fillhart"
+      person_id: "103017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacques Bonnard; Philippe Bonnard"
+      performer: "John Gabriel"
+      person_id: "57510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizette"
+      performer: "Jacki Garland"
+      person_id: "50780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ganache; Dancing Student of the St. Pierre Boys' School"
+      performer: "Dallas Johann"
+      person_id: "20559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorine"
+      performer: "Mary Gail Laverenz"
+      person_id: "75793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bella"
+      performer: "Vicki Powers"
+      person_id: "107105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Student of the St. Pierre Boys' School"
+      performer: "Jovanni Anthony"
+      person_id: "60428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Student of the St. Pierre Boys' School"
+      performer: "Andy Bew"
+      person_id: "pbp-andybew"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Student of the St. Pierre Boys' School"
+      performer: "Blake Bown"
+      person_id: "11707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Student of the St. Pierre Boys' School"
+      performer: "George Connolly"
+      person_id: "38537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Student of the St. Pierre Boys' School"
+      performer: "Steve Reinhart"
+      person_id: "101577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Student of the St. Pierre Boys' School"
+      performer: "Brian Shyer"
+      person_id: "12953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Student of the St. Pierre Boys' School"
+      performer: "Michael Stearns"
+      person_id: "79204"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Grandpere Bonnard; Louis Bonnard"
+      performer: "Ben Kapen"
+      person_id: "9228"
+      covers: null
+      start: null
+      end: null
+    - character: "Felice Bonnard; Suzanne Bonnard"
+      performer: "Iva Withers"
+      person_id: "49087"
+      covers: null
+      start: null
+      end: null
+    - character: "Bibi Bonnard"
+      performer: "Leonard Crofoot"
+      person_id: "66361"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurie Mannon"
+      performer: "Vicki Powers"
+      person_id: "107105"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -411,12 +533,36 @@ people:
       role: "musical director"
       name: "Oscar Kosarin"
       person_id: "86235"
+    - department: "music"
+      role: "Musical Director"
+      name: "Oscar Kosarin"
+      person_id: "86235"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Dance and incidental music arrangements"
+      name: "Marvin Laird"
+      person_id: "75475"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Oscar Kosarin"
+      person_id: "86235"
     - department: "direction"
       role: "director/choreographer"
       name: "Gower Champion"
       person_id: "41384"
     - department: "direction"
       role: "associate choreographer"
+      name: "Kevin Carlisle"
+      person_id: "63606"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Associate Choreographer"
       name: "Kevin Carlisle"
       person_id: "63606"
     - department: "design"
@@ -431,11 +577,29 @@ people:
       role: "scenic designer"
       name: "Peter Wexler"
       person_id: "89474"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
     - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
       name: "Samuel Liff"
       person_id: "98381"
   crew:
@@ -448,8 +612,21 @@ people:
     - role: "production manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "Production Manager"
+      name: "Michael Thoma"
+      person_id: "79226"
+    - role: "Production Stage Manager"
+      name: "Bob D Bernard"
+      person_id: "11969"
+    - role: "Stage Manager"
+      name: "Jeff Chambers"
+      person_id: "54153"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jeffrey Hamilton"
+      person_id: "54297"
+      character: "Foufie"
 box_office:
   source: null
   first_week: null
@@ -629,11 +806,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -658,7 +833,7 @@ sources:
 
 # The Happy Time
 
-*Original musical · opened 18 January 1968 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 18 January 1968 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -670,12 +845,13 @@ The original 1967 Los Angeles and 1968 Broadway productions were directed and ch
 | Field | Value |
 | --- | --- |
 | Opened | 1968-01-18 |
-| Previewed from | — |
+| Previewed from | 1967-12-29 |
+| Previews | unknown |
 | Closed | 1968-09-28 |
 | Performances | 286 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -687,30 +863,41 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Annabelle Bonnard | Kim Freund |
+| Bella | Vicki Powers |
 | Bella [The Six Angels] | Vicki Powers |
+| Bibi Bonnard | Michael Rupert |
 | Bibi Bonnard | Mike Rupert |
 | Dancing Ensemble | Steve Reinhart |
 | Dancing Ensemble | Blake Bown |
 | Dancing Ensemble | Dallas Johann |
 | Dancing Ensemble | Jovanni Anthony |
 | Dancing Ensemble | Michael Stearns |
+| Dancing Student of the St. Pierre Boys' School | Steve Reinhart |
 | Dancing Student of the St. Pierre Boys' School | Wayne Dugger |
+| Dancing Student of the St. Pierre Boys' School | Blake Bown |
 | Dancing Student of the St. Pierre Boys' School | Gene Law |
 | Dancing Student of the St. Pierre Boys' School | Joe Giamalva |
 | Dancing Student of the St. Pierre Boys' School | John Simonson |
+| Dancing Student of the St. Pierre Boys' School | Jovanni Anthony |
 | Dancing Student of the St. Pierre Boys' School | Leonard Crofoot |
+| Dancing Student of the St. Pierre Boys' School | Michael Stearns |
 | Dancing Student of the St. Pierre Boys' School | Quinn Baird |
 | Dancing Student of the St. Pierre Boys' School | Ron Abshire |
 | Dancing Student of the St. Pierre Boys' School | Ron Crofoot |
+| Dancing Student of the St. Pierre Boys' School | Andy Bew |
+| Dorine | Mary Gail Laverenz |
 | Dorine [The Six Angels] | Mary Gail Laverenz |
 | Felice Bonnard | June Squibb |
 | Foufie | Jeffrey Golkin |
+| Ganache; Dancing Student of the St. Pierre Boys' School | Dallas Johann |
 | Gillie Bonnard | Julane Stites |
 | Grace | Susan Sigrist |
 | Grandpere Bonnard | David Wayne |
 | Jacques Bonnard | John Gabriel |
 | Jacques Bonnard | Robert Goulet |
+| Jacques Bonnard; Philippe Bonnard | John Gabriel |
 | Laurie Mannon | Julie Gregg |
+| Lizette | Jacki Garland |
 | Lizette [The Six Angels] | Jacki Garland |
 | Louis Bonnard | Charles Durning |
 | Louis Bonnard | Ben Kapen |
@@ -723,9 +910,11 @@ No pre-Broadway engagement recorded.
 | Singing Student of the St. Pierre Boys' School | Teddy Williams |
 | Singing Student of the St. Pierre Boys' School | Tom De Mastri |
 | Singing Student of the St. Pierre Boys' School | Brandy Wayne |
+| Singing Student of the St. Pierre Boys' School | Brian Shyer |
 | Singing Student of the St. Pierre Boys' School | Alan Blight |
 | Singing Student of the St. Pierre Boys' School | Eric Hamilton |
 | Singing Student of the St. Pierre Boys' School | Gary Hamilton |
+| Singing Student of the St. Pierre Boys' School | George Connolly |
 | Singing Student of the St. Pierre Boys' School | Jeffrey Hamilton |
 | Singing Student of the St. Pierre Boys' School | Kevin Hamilton |
 | Singing Student of the St. Pierre Boys' School | Marc Anthony |
@@ -736,18 +925,34 @@ No pre-Broadway engagement recorded.
 | Suzanne Bonnard | Iva Withers |
 | Suzanne Bonnard | Jeanne Arnold |
 | Swing Dancer | Sammy Williams |
+| Sylvie | Tammie Fillhart |
 | Sylvie [The Six Angels] | Tammie Fillhart |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bibi Bonnard | Leonard Crofoot | Understudy/Swing |
+| Felice Bonnard; Suzanne Bonnard | Iva Withers | Understudy/Swing |
+| Grandpere Bonnard; Louis Bonnard | Ben Kapen | Understudy/Swing |
+| Laurie Mannon | Vicki Powers | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Foufie | Jeffrey Hamilton | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance and incidental music arrangements | Marvin Laird |
+| Music Orchestrations | Don Walker |
+| Musical Director | Oscar Kosarin |
+| Vocal Arrangements | Oscar Kosarin |
 | composer | John Kander |
 | dance/incidental music | Marvin Laird |
 | lyricist | Fred Ebb |
@@ -758,6 +963,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Kevin Carlisle |
+| Choreographer | Gower Champion |
 | associate choreographer | Kevin Carlisle |
 | director/choreographer | Gower Champion |
 
@@ -765,6 +972,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Peter Wexler |
 | costume designer | Freddy Wittop |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Peter Wexler |
@@ -773,6 +983,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Associate Producer | Samuel Liff |
+| Casting | Michael Shurtleff |
+| Company Manager | Fred Cuneo |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | associate producer | Samuel Liff |
 | casting | Michael Shurtleff |
@@ -786,6 +1004,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Michael Thoma |
+| Production Stage Manager | Bob D Bernard |
+| Stage Manager | Jeff Chambers |
 | production manager | Michael Thoma |
 | production stage manager | Bob Bernard |
 | stage manager | Jeff Chambers |
@@ -798,6 +1019,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Lowell Purvis |
+| Based on the book by | Robert Fontaine |
+| Based on the play by | Samuel Taylor |
+| Book | N Richard Nash |
+| Dance Captain | Nicole Barth |
+| Directed and filmed | Gower Champion |
+| Film Sequences created | Christopher Chapman |
+| Film Technical Direction | Barry O. Gordon |
+| Lyrics | Fred Ebb |
+| Music | John Kander |
 | assistant dance captain | Lowell Purvis |
 | assistant to miss. rosenthal | William H Batchelder |
 | bookwriter | N Richard Nash |
@@ -842,14 +1073,13 @@ Meanwhile, Jacques finds it difficult to commit to his former sweetheart Laurie 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

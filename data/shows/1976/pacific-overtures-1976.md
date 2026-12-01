@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-12-31"
   opening: "1976-01-11"
   closing: "1976-06-27"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1976-01-11"
+      end: "1976-06-27"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Kennedy Center [Opera House]"
-        city: "Washington"
-        start: "1976-01-11"
-        end: "1976-06-27"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -240,7 +240,188 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jonathan Goble; Reciter; Shogun"
+      performer: "Mako"
+      person_id: "pbp-mako"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samurai; Storyteller; Swordsman; Tamate"
+      performer: "Soon Teck Oh"
+      person_id: "100592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adams; Noble; Samurai"
+      performer: "Ernest Abuba"
+      person_id: "31436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Admiral; Old Man; Second Councillor"
+      performer: "James Dybas"
+      person_id: "51437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "British Sailor; Girl; Noble; Priest; Proscenium Servant, Sailor and Townsperson; Son"
+      performer: "Timm Fujii"
+      person_id: "105018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commodore Matthew Calbraith Perry; Servant"
+      performer: "Haruki Fujimoto"
+      person_id: "44545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord of the South; Williams"
+      performer: "Larry Hama"
+      person_id: "64714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "British Admiral; Madam; Physician"
+      performer: "Ernest Harada"
+      person_id: "31510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Admiral; Merchant; Observer; Shogun's Mother"
+      performer: "Alvin Y+F Ing"
+      person_id: "4113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "British Sailor; Dutch Admiral; Girl; Proscenium Servant, Sailor and Townsperson; Shogun's Companion"
+      performer: "Patrick Kinser Lau"
+      person_id: "87213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fisherman; Lord of the South; Sumo Wrestler"
+      performer: "Jae Woo Lee"
+      person_id: "51063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samurai's Daughter; Third Councillor"
+      performer: "Freddy Mao"
+      person_id: "36771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proscenium Servant, Sailor and Townsperson"
+      performer: "Simeon Den"
+      person_id: "100259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proscenium Servant, Sailor and Townsperson; Shogun's Wife"
+      performer: "Freda Foh Shen"
+      person_id: "36728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proscenium Servant, Sailor and Townsperson; Russian Admiral; British Sailor; Samurai; Soothsayer; Thief; Warrior"
+      performer: "Mark Syers"
+      person_id: "74816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Observer; Proscenium Servant, Sailor and Townsperson"
+      performer: "Ricardo Tobia"
+      person_id: "92426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Girl; Priest; Proscenium Servant, Sailor and Townsperson"
+      performer: "Gedde Watanabe"
+      person_id: "37867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Proscenium Servant, Sailor and Townsperson"
+      performer: "Leslie Watanabe"
+      person_id: "66790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandmother; Japanese Merchant; Sumo Wrestler"
+      performer: "Conrad Yama"
+      person_id: "19516"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Abe, First Councillor; Swordsman"
+      performer: "Ernest Abuba"
+      person_id: "31436"
+      covers: null
+      start: null
+      end: null
+    - character: "Manjiro"
+      performer: "Patrick Kinser Lau"
+      person_id: "87213"
+      covers: null
+      start: null
+      end: null
+    - character: "Reciter"
+      performer: "Jae Woo Lee"
+      person_id: "51063"
+      covers: null
+      start: null
+      end: null
+    - character: "Samurai; Storyteller"
+      performer: "Freddy Mao"
+      person_id: "36771"
+      covers: null
+      start: null
+      end: null
+    - character: "Third Councillor"
+      performer: "Tony Marinyo"
+      person_id: "105926"
+      covers: null
+      start: null
+      end: null
+    - character: "Kayama"
+      performer: "Tom Matsusaka"
+      person_id: "105503"
+      covers: null
+      start: null
+      end: null
+    - character: "Second Councillor"
+      performer: "Ricardo Tobia"
+      person_id: "92426"
+      covers: null
+      start: null
+      end: null
+    - character: "Tamate"
+      performer: "Gedde Watanabe"
+      person_id: "37867"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -264,12 +445,36 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Les Scott"
+      person_id: "66611"
+    - department: "music"
+      role: "Dance Music"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "assistant to the director"
       name: "Annette Brafman Meyers"
       person_id: "5966"
     - department: "direction"
       role: "choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreographer"
       name: "Patricia Birch"
       person_id: "86926"
     - department: "design"
@@ -296,6 +501,34 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Wig Design"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Harold Prince"
@@ -303,6 +536,9 @@ people:
     - role: "producer (in association with)"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "assistant stage manager"
       name: "Carlos Gorbea"
@@ -313,8 +549,25 @@ people:
     - role: "stage manager"
       name: "John Grigas"
       person_id: "57594"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "George Martin"
+      person_id: "39096"
+    - role: "Stage Manager"
+      name: "John Grigas"
+      person_id: "57594"
+    - role: "Assistant Stage Manager"
+      name: "Carlos Gorbea"
+      person_id: "14511"
+  orchestra:
+    - instrument: "Musician - Percussion"
+      performer: "Genji Ito"
+      person_id: "pbp-genjiito"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Simeon Den"
+      person_id: "100259"
+      character: "Girl"
 box_office:
   source: null
   first_week: null
@@ -345,7 +598,7 @@ awards:
     result: "nominated"
     recipient: "Mako"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-mako"
     productions:
       - "Pacific Overtures"
     production_ids:
@@ -494,18 +747,12 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -526,7 +773,7 @@ sources:
 
 # Pacific Overtures
 
-*Original musical · opened 11 January 1976 at the Kennedy Center [Opera House], Washington*
+*Original musical · opened 11 January 1976 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -540,41 +787,53 @@ The original Broadway production of Pacific Overtures in 1976 was staged in Kabu
 | Field | Value |
 | --- | --- |
 | Opened | 1976-01-11 |
-| Previewed from | — |
+| Previewed from | 1975-12-31 |
+| Previews | unknown |
 | Closed | 1976-06-27 |
 | Performances | 193 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Kennedy Center [Opera House] | Washington | 1976-01-11 | 1976-06-27 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Abe, First Councillor | Yuki Shimoda |
+| Adams; Noble; Samurai | Ernest Abuba |
+| American Admiral; Merchant; Observer; Shogun's Mother | Alvin Y+F Ing |
 | Boy | Gedde Watanabe |
+| Boy; Girl; Priest; Proscenium Servant, Sailor and Townsperson | Gedde Watanabe |
+| British Admiral; Madam; Physician | Ernest Harada |
+| British Sailor; Dutch Admiral; Girl; Proscenium Servant, Sailor and Townsperson; Shogun's Companion | Patrick Kinser Lau |
+| British Sailor; Girl; Noble; Priest; Proscenium Servant, Sailor and Townsperson; Son | Timm Fujii |
 | Commodore Matthew Calbraith Perry | Haruki Fujimoto |
+| Commodore Matthew Calbraith Perry; Servant | Haruki Fujimoto |
+| Fisherman; Lord of the South; Sumo Wrestler | Jae Woo Lee |
 | French Admiral | James Dybas |
+| French Admiral; Old Man; Second Councillor | James Dybas |
 | Girl | Leslie Watanabe |
+| Girl; Proscenium Servant, Sailor and Townsperson | Leslie Watanabe |
+| Grandmother; Japanese Merchant; Sumo Wrestler | Conrad Yama |
 | Imperial Priest | Tom Matsusaka |
 | Japanese Merchant | Conrad Yama |
+| Jonathan Goble; Reciter; Shogun | Mako |
 | Kayama | Isao Sato |
 | Lord of the South | Jae Woo Lee |
+| Lord of the South; Williams | Larry Hama |
 | Madam | Ernest Harada |
 | Manjiro | Sab Shimono |
 | Musician - Shamisen | Fusako Yoshida |
 | Noble | Timm Fujii |
 | Observer | Alvin Ing |
 | Observer | Ricardo Tobia |
+| Observer; Proscenium Servant, Sailor and Townsperson | Ricardo Tobia |
+| Proscenium Servant, Sailor and Townsperson | Simeon Den |
 | Proscenium Servant, Sailor and Townsperson | Susan Kikuchi |
 | Proscenium Servant, Sailor and Townsperson | Tony Marinyo |
 | Proscenium Servant, Sailor and Townsperson | Diane Lam |
@@ -584,8 +843,12 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Proscenium Servant, Sailor and Townsperson | Kevin Maung |
 | Proscenium Servant, Sailor and Townsperson | Kim Miyori |
 | Proscenium Servant, Sailor and Townsperson | Mark Hsu Syers |
+| Proscenium Servant, Sailor and Townsperson; Russian Admiral; British Sailor; Samurai; Soothsayer; Thief; Warrior | Mark Syers |
+| Proscenium Servant, Sailor and Townsperson; Shogun's Wife | Freda Foh Shen |
 | Samurai | Ernest Abuba |
 | Samurai's Daughter | Freddy Mao |
+| Samurai's Daughter; Third Councillor | Freddy Mao |
+| Samurai; Storyteller; Swordsman; Tamate | Soon Teck Oh |
 | Shogun's Companion | Patrick Kinser Lau |
 | Shogun's Wife | Freda Foh Shen |
 | Swordsman | Soon Teck Oh |
@@ -595,12 +858,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abe, First Councillor; Swordsman | Ernest Abuba | Understudy/Swing |
+| Kayama | Tom Matsusaka | Understudy/Swing |
+| Manjiro | Patrick Kinser Lau | Understudy/Swing |
+| Reciter | Jae Woo Lee | Understudy/Swing |
+| Samurai; Storyteller | Freddy Mao | Understudy/Swing |
+| Second Councillor | Ricardo Tobia | Understudy/Swing |
+| Tamate | Gedde Watanabe | Understudy/Swing |
+| Third Councillor | Tony Marinyo | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Girl | Simeon Den | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Les Scott |
+| Dance Music | Danny Troob |
+| Music Orchestrations | Jonathan Tunick |
+| Musical Director | Paul Gemignani |
 | associate conductor | Les Scott |
 | dance music | Danny Troob |
 | lyricist | Stephen Sondheim |
@@ -611,6 +893,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Patricia Birch |
+| Director | Harold Prince |
 | assistant to the director | Annette Brafman Meyers |
 | choreographer | Patricia Birch |
 
@@ -618,6 +902,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Lighting Design | Tharon Musser |
+| Make-Up Design | Richard Allen |
+| Scenic Design | Boris Aronson |
+| Sound Design | Jack Mann |
+| Wig Design | Paul Huntley, Richard Allen |
 | costume designer | Florence Klotz |
 | lighting designer | Tharon Musser |
 | make-up designer | Richard Allen |
@@ -629,6 +919,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Joanna Merlin |
+| Company Manager | Leo K Cohen |
+| General Manager | Howard Haines |
+| Press Representative | Mary Bryant |
+| Producer | Harold Prince |
 | advertising | Ash  LeDonne |
 | casting | Joanna Merlin |
 | company manager | Leo K Cohen |
@@ -641,18 +937,33 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Carlos Gorbea |
+| Production Stage Manager | George Martin |
+| Stage Manager | John Grigas |
 | assistant stage manager | Carlos Gorbea |
 | production stage manager | George Martin |
 | stage manager | John Grigas |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician - Percussion | Genji Ito |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional material | Hugh Wheeler |
+| Book | John Weidman |
+| Dance Captain | Haruki Fujimoto |
+| Kabuki consultant | Haruki Fujimoto |
+| Lyrics | Stephen Sondheim |
+| Martial Arts Sequence | Soon Teck Oh |
+| Masks & Dolls | E.J. Taylor |
+| Music | Stephen Sondheim |
+| Produced in Association with | Ruth Mitchell |
+| Technical Supervisor | John J. Moore |
 | additional material | Hugh Wheeler |
 | assistant to miss klotz | Domingo Rodriguez |
 | assistant to miss musser | Marilyn Rennagel |
@@ -701,16 +1012,12 @@ The child …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

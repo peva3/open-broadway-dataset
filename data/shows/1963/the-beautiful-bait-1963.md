@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "China Institute of America"
+      person_id: "pbp-chinainstituteofamerica"
   crew: []
   orchestra: []
   replacements: []
@@ -105,6 +108,7 @@ sources:
 | --- | --- |
 | Opened | 1963-12-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-01-05 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -124,6 +128,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,6 +148,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | China Institute of America |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

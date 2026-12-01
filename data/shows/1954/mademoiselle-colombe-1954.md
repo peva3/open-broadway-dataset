@@ -143,6 +143,10 @@ people:
       role: "director"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -155,8 +159,22 @@ people:
       role: "hair and wig designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
+      name: "Jay Julien"
+      person_id: "53297"
+    - role: "Producer"
+      name: "Robert L Joseph"
+      person_id: "94368"
+    - role: "Producer"
       name: "Jay Julien"
       person_id: "53297"
   crew:
@@ -164,6 +182,18 @@ people:
       name: "James Gelb"
       person_id: "51555"
     - role: "assistant stage manager"
+      name: "Joanne Taylor"
+      person_id: "56142"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Assistant Stage Manager"
+      name: "Edward Julien"
+      person_id: "28029"
+    - role: "Assistant Stage Manager"
+      name: "John Crawford"
+      person_id: "57183"
+    - role: "Assistant Stage Manager"
       name: "Joanne Taylor"
       person_id: "56142"
   orchestra: []
@@ -229,6 +259,7 @@ sources:
 | --- | --- |
 | Opened | 1954-01-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-02-27 |
 | Performances | 61 |
 | Intermissions | 0 |
@@ -266,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -274,12 +309,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Hair and Wig Design | Ronald Demann |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair and wig designer | Ronald De Mann |
 | production designer | Boris Aronson |
@@ -288,6 +326,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Max Allentuck |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein, Robert Ganshaw |
+| Producer | Jay Julien, Robert L Joseph |
 | general manager | Max Allentuck |
 | press representative | Harvey B Sabinson |
 | producer | Jay Julien |
@@ -296,6 +337,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edward Julien, Joanne Taylor, John Crawford |
+| Production Stage Manager | James S Gelb |
 | assistant stage manager | Joanne Taylor |
 | production stage manager | James Gelb |
 
@@ -307,6 +350,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Louis Kronenberger |
+| Production Design | Boris Aronson |
+| Writer | Jean Anouilh |
 | assistant to mr. aronson | Lisa Jalowetz |
 | playwright | Jean Anouilh |
 | production associate | Shirley Bernstein |

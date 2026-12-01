@@ -13,8 +13,8 @@ dates:
   opening: "2009-10-01"
   closing: "2010-01-03"
 counts:
-  previews: null
-  performances: 0
+  previews: 17
+  performances: 109
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -128,7 +128,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Kevin Magee"
+      performer: "Cliff Chamberlain"
+      person_id: "19023"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lady Boyle; Officer Randy Osteen"
+      performer: "Marilyn Dodds Frank"
+      person_id: "73827"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Przybyszewski"
+      performer: "Stephen Payne"
+      person_id: "101364"
+      covers: null
+      start: null
+      end: null
+    - character: "Kevin Magee; Luther Flynn; Max Tarasov"
+      performer: "Sean Patrick Reilly"
+      person_id: "99166"
+      covers: null
+      start: null
+      end: null
+    - character: "Kiril Ivakina"
+      performer: "Michael Rossmy"
+      person_id: "79128"
+      covers: null
+      start: null
+      end: null
+    - character: "Franco Wicks; Officer James Hailey"
+      performer: "Samuel Stricklen"
+      person_id: "98423"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -144,6 +181,26 @@ people:
       role: "director"
       name: "Tina Landau"
       person_id: "105133"
+    - department: "direction"
+      role: "Director"
+      name: "Tina Landau"
+      person_id: "105133"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Robert Quinlan"
+      person_id: "94690"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Steppenwolf Artistic Director"
+      name: "Martha Lavey"
+      person_id: "pbp-marthalavey"
+    - department: "direction"
+      role: "Steppenwolf Executive Director"
+      name: "David Hawkanson"
+      person_id: "pbp-davidhawkanson"
     - department: "design"
       role: "costume designer"
       name: "Ana Kuzmanic"
@@ -180,6 +237,50 @@ people:
       role: "sound designer"
       name: "Rob Milburn"
       person_id: "93612"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Schuette"
+      person_id: "52137"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ana Kuzmanic"
+      person_id: "4465"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ben Krall"
+      person_id: "9236"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jeremy Lee"
+      person_id: "54741"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jonathan Collins"
+      person_id: "59113"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Andrew Boyce"
+      person_id: "pbp-andrewboyce"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Kristina Lucka"
+      person_id: "64175"
   producers:
     - role: "producer (world premiere)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -190,11 +291,101 @@ people:
     - role: "producer"
       name: "Terry Schnuck"
       person_id: "103583"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jean Doumanian"
+      person_id: "pbp-jeandoumanian"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Awaken Entertainment"
+      person_id: "pbp-awakenentertainment"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Sharon Karmazin"
+      person_id: "99530"
+    - role: "Producer"
+      name: "Michelle Schneider"
+      person_id: "pbp-michelleschneider"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Barry &amp; Carole Kaye"
+      person_id: "pbp-barryampcarolekaye"
+    - role: "Producer"
+      name: "Irving Welzer"
+      person_id: "48814"
+    - role: "Producer"
+      name: "Andrew Asnes"
+      person_id: "4639"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
+      name: "Dasha Epstein"
+      person_id: "21373"
+    - role: "Producer"
+      name: "Kathleen K Johnson"
+      person_id: "62494"
+    - role: "Producer"
+      name: "George Kaufman"
+      person_id: "pbp-georgekaufman"
+    - role: "Producer"
+      name: "Charles McAteer"
+      person_id: "16714"
+    - role: "Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Producer"
+      name: "Michael Gardner"
+      person_id: "pbp-michaelgardner"
+    - role: "Producer"
+      name: "David Jaroslawicz"
+      person_id: "pbp-davidjaroslawicz"
+    - role: "Producer"
+      name: "Roy Gottlieb"
+      person_id: "pbp-roygottlieb"
+    - role: "Producer"
+      name: "Raise the Roof Two"
+      person_id: "pbp-raisetherooftwo"
+    - role: "Producer"
+      name: "Dena Hammerstein/Pam Pariseau"
+      person_id: "pbp-denahammersteinpampariseau"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Associate Producer"
+      name: "Jeremy Scott Blaustein"
+      person_id: "54752"
+    - role: "Associate Producer"
+      name: "Patrick Daly"
+      person_id: "87166"
+    - role: "Associate Producer"
+      name: "Susan Jean Steiger"
+      person_id: "pbp-susanjeansteiger"
+    - role: "Associate Producer"
+      name: "Donna Roehn Ward"
+      person_id: "24477"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "stage manager"
+      name: "Lauren Hickman"
+      person_id: "65074"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
       name: "Lauren Hickman"
       person_id: "65074"
   orchestra: []
@@ -322,10 +513,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -364,8 +553,9 @@ Superior Donuts is a play by American playwright Tracy Letts. Its world premiere
 | --- | --- |
 | Opened | 2009-10-01 |
 | Previewed from | 2009-09-16 |
+| Previews | 17 |
 | Closed | 2010-01-03 |
-| Performances | unknown |
+| Performances | 109 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
@@ -383,6 +573,7 @@ No pre-Broadway engagement recorded.
 | Arthur Przybyszewski | Michael McKean |
 | Franco Wicks | Jon Michael Hill |
 | Franco Wicks | Samuel Stricklen |
+| Kevin Magee | Cliff Chamberlain |
 | Kevin McGee | Cliff Chamberlain |
 | Kiril Ivakina | Michael Garvey |
 | Kiril Ivakina | Michael Rossmy |
@@ -398,7 +589,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Przybyszewski | Stephen Payne | Understudy/Swing |
+| Franco Wicks; Officer James Hailey | Samuel Stricklen | Understudy/Swing |
+| Kevin Magee; Luther Flynn; Max Tarasov | Sean Patrick Reilly | Understudy/Swing |
+| Kiril Ivakina | Michael Rossmy | Understudy/Swing |
+| Lady Boyle; Officer Randy Osteen | Marilyn Dodds Frank | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -408,6 +609,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Robert Quinlan |
+| Director | Tina Landau |
+| Fight Director | Rick Sordelet |
+| Steppenwolf Artistic Director | Martha Lavey |
+| Steppenwolf Executive Director | David Hawkanson |
 | assistant director | Robert Quinlan |
 | director | Tina Landau |
 | fight director | Rick Sordelet |
@@ -416,6 +622,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Kristina Lucka |
+| Assistant Set Designer | Andrew Boyce, Jonathan Collins |
+| Associate Lighting Designer | Ben Krall |
+| Associate Sound Designer | Jeremy Lee |
+| Costume Design | Ana Kuzmanic |
+| Hair & Wig Design | Charles G LaPointe |
+| Lighting Design | Christopher Akerlind |
+| Scenic Design | James Schuette |
+| Sound Design | Michael Bodeen, Rob Milburn |
 | assistant costume designer | Kristina Lucka |
 | assistant scenic designer | Jonathan Collins |
 | associate lighting designer | Ben Krall |
@@ -430,6 +645,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Michael Sag |
+| Associate Producer | Donna Roehn Ward, Jeremy Scott Blaustein, Patrick Daly, Susan Jean Steiger |
+| Company Manager | Mary Miller |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Irene Gandy, Jeffrey Richards Associates |
+| Interactive Marketing | Situation Interactive |
+| New York Casting | Telsey + Company |
+| Original Casting | Erica Daniels |
+| Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg |
+| Producer | Andrew Asnes, Awaken Entertainment, Barry &amp; Carole Kaye, Charles McAteer, Chase Mishkin, Dasha Epstein, David Jaroslawicz, Debra Black, Dena Hammerstein/Pam Pariseau, George Kaufman, Irving Welzer, Jean Doumanian, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Michael Gardner, Michelle Schneider, Raise the Roof Two, Rebecca Gold, Robert G Bartner, Roy Gottlieb, Sharon Karmazin, Stewart F. Lane/Bonnie Comley, Terry Schnuck |
 | advertising | Inc. Spotco |
 | associate producer | Donna Roehn Ward |
 | casting (new york) | Telsey + Company |
@@ -446,6 +672,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Lauren Hickman |
 | production stage manager | Arthur Gaffin |
 | stage manager | Lauren Hickman |
 
@@ -457,6 +685,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Edward Sobel |
+| Fight Captain | Michael Rossmy |
+| Photographer | Robert J Saferstein |
+| Playwright | Tracy Letts |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
+| World Premiere Presented at | Steppenwolf Theatre Company |
 | dramaturg | Edward Sobel |
 | playwright | Tracy Letts |
 | production photographer | Robert J Saferstein |
@@ -500,12 +734,9 @@ The play focuses on the relationship between despondent Arthur Przybyszewski, a 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

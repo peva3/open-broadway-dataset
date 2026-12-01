@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1940-01-09"
       end: "1940-08-03"
@@ -129,11 +129,22 @@ people:
       role: "director (staging)"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Staging"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew: []
   orchestra: []
   replacements: []
@@ -194,7 +205,7 @@ sources:
 
 # The Male Animal
 
-*Original play · opened 09 January 1940 at the Cort Theatre (Broadway), New York*
+*Original play · opened 09 January 1940 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -207,11 +218,12 @@ The film was based on a hit 1940 Broadway play of the same name written by James
 | --- | --- |
 | Opened | 1940-01-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-08-03 |
 | Performances | 243 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -242,6 +254,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,17 +266,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Herman Shumlin |
 
 ## Stage Crew
 
@@ -274,6 +294,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elliott Nugent, James Thurber |
 | playwright | James Thurber |
 
 ## Box Office

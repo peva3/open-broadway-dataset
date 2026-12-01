@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-11-30"
   opening: "1973-12-13"
   closing: "1974-02-16"
 counts:
-  previews: null
+  previews: 14
   performances: 85
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1973-12-13"
       end: "1974-02-16"
@@ -168,6 +168,14 @@ people:
       role: "director"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "Carrie F Robbins"
@@ -180,12 +188,30 @@ people:
       role: "lighting designer"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
   orchestra: []
@@ -222,7 +248,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -246,7 +271,7 @@ sources:
 
 # The Iceman Cometh
 
-*Revival play · opened 13 December 1973 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 13 December 1973 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -259,12 +284,13 @@ During a press conference before the 1946 opening of the stage play, O'Neill sai
 | Field | Value |
 | --- | --- |
 | Opened | 1973-12-13 |
-| Previewed from | — |
+| Previewed from | 1973-11-30 |
+| Previews | 14 |
 | Closed | 1974-02-16 |
 | Performances | 85 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -300,6 +326,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -308,6 +338,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Theodore Mann |
+| Managing Director | Paul Libin |
 | director | Theodore Mann |
 | managing director | Paul Libin |
 
@@ -315,6 +347,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Clarke Dunham |
 | costume designer | Carrie F Robbins |
 | lighting designer | Jules Fisher |
 | scenic designer | Clarke Dunham |
@@ -323,12 +358,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Circle in the Square |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
 | production stage manager | Randall Brooks |
 
 ## Orchestra
@@ -339,6 +376,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office
@@ -362,7 +400,6 @@ Most of the men Hickey talked with do go out into the world—dressed up, hopefu
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

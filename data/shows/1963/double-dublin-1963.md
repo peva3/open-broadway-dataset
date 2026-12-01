@@ -7,13 +7,13 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-12-24"
   opening: "1963-12-26"
-  closing: null
+  closing: "1963-12-28"
 counts:
-  previews: null
+  previews: 4
   performances: 4
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1963-12-26"
-      end: null
+      end: "1963-12-28"
       note: null
   pre_broadway:
     flagged: false
@@ -66,14 +66,37 @@ people:
       role: "musical director"
       name: "Baldwin Bergersen"
       person_id: "8086"
+    - department: "music"
+      role: "Musical Director"
+      name: "Baldwin Bergersen"
+      person_id: "8086"
     - department: "design"
       role: "lighting designer"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Lighting Design"
       name: "Herbert Senn"
       person_id: "46718"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Josephine Forrestal"
+      person_id: "pbp-josephineforrestal"
   crew:
     - role: "stage manager"
       name: "Michael Foley"
@@ -81,6 +104,12 @@ people:
     - role: "production stage manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "Production Stage Manager"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Stage Manager"
+      name: "Michael Foley"
+      person_id: "78667"
   orchestra: []
   replacements: []
 box_office:
@@ -116,8 +145,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -144,13 +171,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1963-12-26 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1963-12-24 |
+| Previews | 4 |
+| Closed | 1963-12-28 |
 | Performances | 4 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -171,10 +199,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Baldwin Bergersen |
 | musical director | Baldwin Bergersen |
 
 ## Direction and Choreography
@@ -185,12 +218,17 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Helen Pond, Herbert Senn |
+| Scenic Design | Helen Pond, Herbert Senn |
 | lighting designer | Herbert Senn |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press | Diane Judge |
+| Press Representative | Betty Lee Hunt |
+| Producer | Josephine Forrestal |
 | press representative | Diane Judge |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -198,6 +236,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Linden |
+| Stage Manager | Michael Foley |
 | production stage manager | Robert Linden |
 | stage manager | Michael Foley |
 
@@ -209,6 +249,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical numbers edited | David Nillo |
+| Production Supervisor | Gus Schirmer |
+| Writer | Deirdre O'Callaghan, John Molloy, Noel Sheridan, Patricia Brogan |
 | playwright | Noel Sheridan |
 | production supervisor | Gus Schirmer |
 
@@ -230,8 +273,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

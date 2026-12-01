@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-05-09"
-  closing: null
+  closing: "1934-05-31"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1934-05-09"
-      end: null
+      end: "1934-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jerry"
+      performer: "Lawrence Bolton"
+      person_id: "65253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Stimpson"
+      performer: "Harry Cooke"
+      person_id: "43856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend MacDonald"
+      performer: "David Hughes"
+      person_id: "21867"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,14 +234,28 @@ people:
       role: "director (staging)"
       name: "Charles Hopkins"
       person_id: "16485"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Hopkins"
+      person_id: "82668"
     - department: "design"
       role: "scenic designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Scenic Design"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
   producers:
     - role: "producer"
       name: "Malcolm L Pearson"
       person_id: "71769"
+    - role: "Producer"
+      name: "Malcolm L Pearson"
+      person_id: "71769"
+    - role: "Producer"
+      name: "Donald E. Baruch"
+      person_id: "pbp-donaldebaruch"
   crew: []
   orchestra: []
   replacements: []
@@ -257,7 +292,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -287,12 +321,13 @@ sources:
 | --- | --- |
 | Opened | 1934-05-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-05-31 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -311,8 +346,10 @@ No pre-Broadway engagement recorded.
 | Connelly | Robert J Mulligan |
 | Dan O'Brien | Walter Baldwin |
 | David Martin | Frank Wilcox |
+| Harry Stimpson | Harry Cooke |
 | Harry Stimpson | Harry M Cooke |
 | Jerry | Larry Bolton |
+| Jerry | Lawrence Bolton |
 | Jim Kallock | David Bern |
 | Merrifield | William David |
 | Mike Butler | Frank Verigun |
@@ -321,6 +358,7 @@ No pre-Broadway engagement recorded.
 | Quartet | Eddie Brennan |
 | Quartet | George Hughes |
 | Quartet | Norvin Mack |
+| Reverend MacDonald | David Hughes |
 | Reverend MacDonald | David Hughes |
 | Squinty Anderson | Frank Roberts |
 | Woman Guest | Constance Brown |
@@ -334,6 +372,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -342,18 +384,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Hopkins |
 | director (staging) | Charles Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Donald E. Baruch, Malcolm L Pearson |
 | producer | Malcolm L Pearson |
 
 ## Stage Crew
@@ -368,6 +413,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Adelyn Bushell |
 | playwright | Adelyn Bushell |
 
 ## Box Office
@@ -388,7 +434,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

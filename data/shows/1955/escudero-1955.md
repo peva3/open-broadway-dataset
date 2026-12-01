@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Maurice Attias"
       person_id: "77096"
+    - role: "Producer"
+      name: "Maurice Attias"
+      person_id: "77096"
   crew: []
   orchestra: []
   replacements: []
@@ -131,6 +134,7 @@ Esteban Escudero (1946–2025), …
 | --- | --- |
 | Opened | 1955-02-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-03-06 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -150,6 +154,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -166,6 +174,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Maurice Attias |
 | producer | Maurice Attias |
 
 ## Stage Crew

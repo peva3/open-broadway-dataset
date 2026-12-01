@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-02-25"
-  closing: null
+  closing: "1936-04-25"
 counts:
   previews: null
   performances: 72
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1936-02-25"
-      end: null
+      end: "1936-04-25"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A State Trooper"
+      performer: "John L Kearney"
+      person_id: "57925"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,12 +129,23 @@ people:
       role: "director (staging)"
       name: "Robert Sinclair"
       person_id: "94820"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Sinclair"
+      person_id: "94820"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Jack Curtis"
+      person_id: "50172"
+    - role: "Producer"
       name: "Jack Curtis"
       person_id: "50172"
   crew: []
@@ -165,7 +183,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,7 +209,7 @@ sources:
 
 # The Postman Always Rings Twice
 
-*Unknown · opened 25 February 1936 at the Lyceum Theatre (Broadway), New York*
+*Unknown · opened 25 February 1936 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -210,12 +227,13 @@ The Postman Always Rings Twice (opera), a 1982 opera based on the novel
 | --- | --- |
 | Opened | 1936-02-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-04-25 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -229,6 +247,7 @@ No pre-Broadway engagement recorded.
 | A Priest | Philip Ryder |
 | A Secretary | May Holsman |
 | A State Trooper | John Kearney |
+| A State Trooper | John L Kearney |
 | An Insurance Adjuster | Walter Vonnegut |
 | Another State Trooper | Al Cunningham |
 | Cora Papadakis | Mary Philips |
@@ -244,6 +263,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -252,18 +275,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Sinclair |
 | director (staging) | Robert Sinclair |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Curtis |
 | producer | Jack Curtis |
 
 ## Stage Crew
@@ -278,6 +304,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James M Cain |
 | playwright | James M Cain |
 
 ## Box Office
@@ -298,7 +325,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

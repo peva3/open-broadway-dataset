@@ -100,7 +100,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nancy Mannigoe"
+      performer: "Bertice Reading"
+      person_id: "10060"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gowan Stevens"
+      performer: "Christian Flanders"
+      person_id: "17817"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Gowan Stevens"
+      performer: "Carol Gustafson"
+      person_id: "14730"
+      covers: null
+      start: null
+      end: null
+    - character: "Gavin Stevens"
+      performer: "House Jameson"
+      person_id: "47338"
+      covers: null
+      start: null
+      end: null
+    - character: "Governor; Mr. Tubbs; Pete"
+      performer: "Alan North"
+      person_id: "1900"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy Mannigoe"
+      performer: "Royce Wallace"
+      person_id: "96679"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,16 +145,47 @@ people:
       role: "director (staging)"
       name: "Tony Richardson"
       person_id: "105953"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Richardson"
+      person_id: "105953"
     - department: "design"
       role: "lighting designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Richard Meyers"
       person_id: "92984"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+    - role: "Producer"
+      name: "Julius Fleischmann"
+      person_id: "61341"
   crew:
     - role: "stage manager"
+      name: "Alan North"
+      person_id: "1900"
+    - role: "Stage Manager"
+      name: "John Cornell"
+      person_id: "57168"
+    - role: "Stage Manager"
       name: "Alan North"
       person_id: "1900"
   orchestra: []
@@ -166,11 +234,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -211,6 +277,7 @@ The English Stage Company at the Royal Court Theatre presented William Faulkner'
 | --- | --- |
 | Opened | 1959-01-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-03-07 |
 | Performances | 43 |
 | Intermissions | 0 |
@@ -233,6 +300,7 @@ No pre-Broadway engagement recorded.
 | Mr. Tubbs | John Dorman |
 | Mrs. Gowan Stevens | Carol Gustafson |
 | Mrs. Gowan Stevens | Ruth Ford |
+| Nancy Mannigoe | Bertice Reading |
 | Nancy Manningoe | Bertice Reading |
 | Nancy Manningoe | Royce Wallace |
 | Pete | Christian Flanders |
@@ -241,7 +309,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gavin Stevens | House Jameson | Understudy/Swing |
+| Governor; Mr. Tubbs; Pete | Alan North | Understudy/Swing |
+| Gowan Stevens | Christian Flanders | Understudy/Swing |
+| Mrs. Gowan Stevens | Carol Gustafson | Understudy/Swing |
+| Nancy Mannigoe | Royce Wallace | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -251,18 +329,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tony Richardson |
 | director (staging) | Tony Richardson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Motley |
+| Scenic Design | Motley |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Charles Mooney |
+| Press Representative | Anne Sloper, Irvin Dorfman, Jane Randall, Nat N Dorfman |
+| Producer | Julius Fleischmann, Richard Meyers, The Theatre Guild |
 | general manager | Charles Mooney |
 | press representative | Anne Sloper |
 | producer | Richard Meyers |
@@ -271,6 +356,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Alan North, John Cornell |
 | stage manager | Alan North |
 
 ## Orchestra
@@ -281,6 +367,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the novel | William Faulkner |
+| American production supervised and lighted | Marvin Reiss |
+| Writer | Ruth Ford, William Faulkner |
 | playwright | William Faulkner |
 
 ## Box Office
@@ -308,14 +397,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

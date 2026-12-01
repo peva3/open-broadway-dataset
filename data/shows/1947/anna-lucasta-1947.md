@@ -128,12 +128,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rudolf"
+      performer: "Duke Williams"
+      person_id: "pbp-dukewilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
+    - department: "direction"
+      role: "Staging"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
     - department: "design"
@@ -144,10 +155,21 @@ people:
       role: "costume designer"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer"
       name: "John Wildberg"
       person_id: "58832"
+    - role: "Producer"
+      name: "John J Wildberg"
+      person_id: "57825"
   crew: []
   orchestra: []
   replacements: []
@@ -220,6 +242,7 @@ Anna Lucasta is a 1944 American play by Philip Yordan. Inspired by Eugene O'Neil
 | --- | --- |
 | Opened | 1947-09-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-10-18 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -246,6 +269,7 @@ No pre-Broadway engagement recorded.
 | Noah | Slim Thompson |
 | Officer | Maxwell Glanville |
 | Rudolf | Williams |
+| Rudolf | Duke Williams |
 | Stanley | Roy Allen |
 | Stella | Rosetta LeNoire |
 | Theresa | Laura Bowman |
@@ -256,6 +280,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -264,12 +292,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | Frederick Fox |
 | costume designer | Paul Du+Pont |
 | scenic designer | Frederick Fox |
 
@@ -277,6 +308,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John J Wildberg |
 | producer | John Wildberg |
 
 ## Stage Crew
@@ -291,6 +323,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Philip Yordan |
 | playwright | Philip Yordan |
 
 ## Box Office

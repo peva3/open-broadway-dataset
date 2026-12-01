@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-04-19"
   opening: "1993-04-26"
   closing: "1994-01-02"
 counts:
-  previews: null
+  previews: 8
   performances: 266
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1993-04-26"
       end: "1994-01-02"
@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "John Clark"
+      person_id: "57127"
     - department: "design"
       role: "associate lighting designer"
       name: "Beverly Emmons"
@@ -53,12 +57,30 @@ people:
       role: "lighting designer"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "Duncan Edwards"
+      person_id: "25927"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
   producers:
     - role: "producer"
       name: "John Clark"
       person_id: "57127"
+    - role: "Producer"
+      name: "John Clark"
+      person_id: "57127"
   crew:
     - role: "production stage manager"
+      name: "CA Clark"
+      person_id: "13882"
+    - role: "Production Stage Manager"
       name: "CA Clark"
       person_id: "13882"
   orchestra: []
@@ -294,7 +316,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -322,7 +343,7 @@ sources:
 
 # Shakespeare for My Father
 
-*Original play · opened 26 April 1993 at the Hayes Theatre, New York*
+*Original play · opened 26 April 1993 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -333,12 +354,13 @@ Shakespeare for My Father is a one-woman play written and performed by Lynn Redg
 | Field | Value |
 | --- | --- |
 | Opened | 1993-04-26 |
-| Previewed from | — |
+| Previewed from | 1993-04-19 |
+| Previews | 8 |
 | Closed | 1994-01-02 |
 | Performances | 266 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -357,18 +379,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | John Clark |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Beverly Emmons |
+| Lighting Design | Thomas R Skelton |
+| Sound Design | Duncan Edwards |
 | associate lighting designer | Beverly Emmons |
 | lighting designer | Thomas R Skelton |
 | sound designer | Duncan Edwards |
@@ -377,6 +408,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Company Manager | Roy Gabay |
+| General Manager | Brent Peek, Elizabeth I McCann |
+| Press Representative | Springer Associates PR |
+| Producer | John Clark |
 | advertising | Grey Entertainment & Media |
 | company manager | Roy Gabay |
 | general manager | Brent Peek |
@@ -387,6 +423,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | CA Clark |
 | production stage manager | CA Clark |
 
 ## Orchestra
@@ -397,6 +434,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Lynn Redgrave |
+| Production Supervisor | David Bosboom |
+| Writer | Lynn Redgrave |
 | playwright | Lynn Redgrave |
 | production supervisor | David Bosboom |
 | theatre owner / operator | Donald Tick |
@@ -438,7 +478,6 @@ Redgrave was a shy, somewhat sickly child who saw little of her busy father when
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.

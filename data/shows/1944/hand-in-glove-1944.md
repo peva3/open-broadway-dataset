@@ -121,12 +121,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Curly Latham"
+      performer: "Victor R Beecroft"
+      person_id: "107221"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "James Whale"
+      person_id: "52290"
+    - department: "direction"
+      role: "Director"
       name: "James Whale"
       person_id: "52290"
     - department: "design"
@@ -137,8 +148,19 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Davison"
+      person_id: "93965"
   producers:
     - role: "producer"
+      name: "Arthur Edison"
+      person_id: "6970"
+    - role: "Producer"
       name: "Arthur Edison"
       person_id: "6970"
   crew: []
@@ -206,6 +228,7 @@ sources:
 | --- | --- |
 | Opened | 1944-12-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-01-06 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -225,6 +248,7 @@ No pre-Broadway engagement recorded.
 | Bowler Hat | Todd Stanton |
 | Chief Constable | Wallace Widdecombe |
 | Curly Latham | Victor Beecroft |
+| Curly Latham | Victor R Beecroft |
 | Jenny | Skelton Knaggs |
 | Jenny | Jean Bellows |
 | Lily Willis | Islay Benson |
@@ -241,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -249,12 +277,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Whale |
 | director | James Whale |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Davison |
+| Scenic Design | Samuel Leve |
 | costume designer | Robert Davison |
 | scenic designer | Samuel Leve |
 
@@ -262,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Edison |
 | producer | Arthur Edison |
 
 ## Stage Crew
@@ -276,6 +308,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel "Hughie Roddis" | Gerald Savory |
+| Writer | Charles K Freeman, Gerald Savory |
 | playwright | Gerald Savory |
 
 ## Box Office

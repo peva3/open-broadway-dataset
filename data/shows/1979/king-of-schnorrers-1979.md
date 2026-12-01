@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-11-21"
   opening: "1979-11-28"
   closing: "1980-01-13"
 counts:
-  previews: null
+  previews: 6
   performances: 63
   intermissions: 1
 runtime_minutes: null
@@ -108,7 +108,106 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Da Costa The King"
+      performer: "Lloyd Battista"
+      person_id: "68212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaron the flower seller; Cosmetician; Wilkinson"
+      performer: "Paul Binotto"
+      person_id: "87462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Tinker the tin smith"
+      performer: "Ralph Bruneau"
+      person_id: "91019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belasco; Chancellor; Isaac the rag peddler"
+      performer: "Ed Dixon"
+      person_id: "26549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Furtado; Mendel the greengrocer; Treasurer"
+      performer: "Jerry Mayer"
+      person_id: "54985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenbaum the butcher"
+      performer: "Rick McElhiney"
+      person_id: "93342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Housekeeper; Sadie the fish peddler"
+      performer: "Angelina Réaux"
+      person_id: "5012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deborah Da Costa"
+      performer: "Sophie Hayden"
+      person_id: "100609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "President; Rodriguez"
+      performer: "Thomas Lee Sinclair"
+      person_id: "104604"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Belasco; Chancellor; Harry Tinker; Isaac"
+      performer: "Paul Binotto"
+      person_id: "87462"
+      covers: null
+      start: null
+      end: null
+    - character: "David Ben Yonkel"
+      performer: "Ralph Bruneau"
+      person_id: "91019"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron; Cosmetician; Greenbaum; Housekeeper; Sadie; Wilkinson"
+      performer: "Jesse Garnee"
+      person_id: "55104"
+      covers: null
+      start: null
+      end: null
+    - character: "Da Costa"
+      performer: "Jerry Mayer"
+      person_id: "54985"
+      covers: null
+      start: null
+      end: null
+    - character: "Butler; Furtado; Mendel; President; Rodriguez; Treasurer"
+      performer: "Rick McElhiney"
+      person_id: "93342"
+      covers: null
+      start: null
+      end: null
+    - character: "Deborah Da Costa"
+      performer: "Angelina Réaux"
+      person_id: "5012"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -132,8 +231,32 @@ people:
       role: "orchestrator"
       name: "Robert M Freedman"
       person_id: "94468"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert M Freedman"
+      person_id: "94468"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Norman L Berman"
+      person_id: "85429"
     - department: "direction"
       role: "director"
+      name: "Grover Dale"
+      person_id: "42124"
+    - department: "direction"
+      role: "Director"
+      name: "Grover Dale"
+      person_id: "42124"
+    - department: "direction"
+      role: "Choreographer"
       name: "Grover Dale"
       person_id: "42124"
     - department: "design"
@@ -144,6 +267,18 @@ people:
       role: "costume designer"
       name: "Patricia Adshead"
       person_id: "86912"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Adshead"
+      person_id: "86912"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "associate producer"
       name: "Linda Canavan"
@@ -151,6 +286,15 @@ people:
     - role: "producer"
       name: "Sam Landis"
       person_id: "98130"
+    - role: "Producer"
+      name: "Eric Krebs"
+      person_id: "31183"
+    - role: "Producer"
+      name: "Sam Landis"
+      person_id: "98130"
+    - role: "Associate Producer"
+      name: "Linda Canavan"
+      person_id: "67724"
   crew:
     - role: "production stage manager"
       name: "Jay Fox"
@@ -158,7 +302,29 @@ people:
     - role: "assistant stage manager"
       name: "Peter J Taylor"
       person_id: "89245"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Jay Fox"
+      person_id: "53273"
+    - role: "Assistant Stage Manager"
+      name: "Peter J Taylor"
+      person_id: "89245"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Robert Billig"
+      person_id: "93771"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Steve Ferrara"
+      person_id: "pbp-steveferrara"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Leo Ursini"
+      person_id: "pbp-leoursini"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -189,13 +355,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -220,7 +382,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1979-11-28 |
-| Previewed from | — |
+| Previewed from | 1979-11-21 |
+| Previews | 6 |
 | Closed | 1980-01-13 |
 | Performances | 63 |
 | Intermissions | 1 |
@@ -236,14 +399,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Aaron the flower seller; Cosmetician; Wilkinson | Paul Binotto |
+| Belasco; Chancellor; Isaac the rag peddler | Ed Dixon |
+| Butler; Furtado; Mendel the greengrocer; Treasurer | Jerry Mayer |
 | Da Costa | Lloyd Battista |
+| Da Costa The King | Lloyd Battista |
 | David Ben Yonkel | John Dossett |
+| Deborah Da Costa | Sophie Hayden |
 | Deborah Da Costa | Sophie Schwab |
 | Greenbaum | Jesse Garnee |
 | Greenbaum | Rick McElhiney |
+| Greenbaum the butcher | Rick McElhiney |
 | Harry Tinker | Ralph Bruneau |
+| Harry Tinker the tin smith | Ralph Bruneau |
+| Housekeeper; Sadie the fish peddler | Angelina Réaux |
 | Isaac | Ed Dixon |
 | President | Thomas Lee Sinclair |
+| President; Rodriguez | Thomas Lee Sinclair |
 | Sadie/Housekeeper | Angelina Réaux |
 | Treasurer | Jerry Mayer |
 | Wilkinson | Paul Binotto |
@@ -252,12 +424,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aaron; Cosmetician; Greenbaum; Housekeeper; Sadie; Wilkinson | Jesse Garnee | Understudy/Swing |
+| Belasco; Chancellor; Harry Tinker; Isaac | Paul Binotto | Understudy/Swing |
+| Butler; Furtado; Mendel; President; Rodriguez; Treasurer | Rick McElhiney | Understudy/Swing |
+| Da Costa | Jerry Mayer | Understudy/Swing |
+| David Ben Yonkel | Ralph Bruneau | Understudy/Swing |
+| Deborah Da Costa | Angelina Réaux | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Robert Billig |
+| Music Orchestrations | Robert M Freedman |
+| Musical Director | Robert Billig |
+| Vocal Arrangements | Norman L Berman |
 | composer | Judd Woldin |
 | conductor | Robert Billig |
 | lyricist (additional) | Amy Seidman |
@@ -268,12 +455,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Grover Dale |
+| Director | Grover Dale |
 | director | Grover Dale |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Adshead |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Ed Wittstein |
 | costume designer | Patricia Adshead |
 | scenic designer | Ed Wittstein |
 
@@ -281,6 +473,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Betty Valdez, Interart, Michael DeLuise |
+| Associate Producer | Linda Canavan |
+| Casting | Fred Kaplan |
+| General Manager | Eric Krebs |
+| General Press Representative | Jan Greenberg, Shirley Herz |
+| Press Assistant | Sam Rudy |
+| Producer | Eric Krebs, Sam Landis |
 | advertising | Betty Valdez |
 | associate producer | Linda Canavan |
 | casting | Fred Kaplan |
@@ -292,17 +491,34 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter J Taylor |
+| Production Stage Manager | Jay Fox |
 | assistant stage manager | Peter J Taylor |
 | production stage manager | Jay Fox |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | John Beal |
+| Keyboards | Robert Billig |
+| Percussion | Steve Ferrara |
+| Reeds | Leo Ursini |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics | Amy Seidman, Herbert Martin, Susan Birkenhead |
+| Book | Edwin Judd Woldin |
+| Dance Captain | Jay Fox |
+| Freely based on The King of Schnorrers | Israel Zangwill |
+| Further developed The Moving Company in October 1979 at the | Harold Clurman Theater |
+| Lyrics | Edwin Judd Woldin |
+| Music | Edwin Judd Woldin |
+| Originally presented in January 1979 | George Street Playhouse |
+| Photographer | Suzanne Karp Krebs |
+| Script Editor | Amy Seidman |
 | production photographer | Suzanne Karp Krebs |
 | source material (based on novel) | Israel Zangwill |
 | theatre owner / operator | Paramount Pictures Corporation |
@@ -325,16 +541,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

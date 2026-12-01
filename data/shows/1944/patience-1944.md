@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1944-02-25"
-  closing: null
+  closing: "1944-03-26"
 counts:
   previews: null
   performances: 4
@@ -23,7 +23,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1944-02-25"
-      end: null
+      end: "1944-03-26"
       note: null
   pre_broadway:
     flagged: false
@@ -116,14 +116,25 @@ people:
       role: "musical director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "director"
+      name: "RH Burnside"
+      person_id: "90787"
+    - department: "direction"
+      role: "Director"
       name: "RH Burnside"
       person_id: "90787"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Gilbert and Sullivan Opera Company"
+      person_id: "pbp-thegilbertandsullivanoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -160,7 +171,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -190,12 +200,13 @@ sources:
 | --- | --- |
 | Opened | 1944-02-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1944-03-26 |
 | Performances | 4 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -223,16 +234,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | musical director | Louis Kroll |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | RH Burnside |
 | director | RH Burnside |
 
 ## Design
@@ -243,6 +260,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Gilbert and Sullivan Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -257,6 +275,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -278,7 +298,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

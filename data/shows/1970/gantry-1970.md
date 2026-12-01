@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-01-17"
   opening: "1970-02-14"
   closing: "1970-02-14"
 counts:
@@ -234,6 +234,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bill Morgan"
+      performer: "Thomas Batten"
+      person_id: "104355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Garrison; Townsperson, Revival Troupe, Student, Workman"
+      performer: "Kenneth Bridges"
+      person_id: "63296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adelberta Shoup; Townsperson, Revival Troupe, Student, Workman"
+      performer: "Gloria Hodes"
+      person_id: "41078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elmer Gantry"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deaf Man; Townsperson, Revival Troupe, Student, Workman"
+      performer: "J Michael Bloom"
+      person_id: "49639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Architect; Townsperson, Revival Troupe, Student, Workman"
+      performer: "Robert Donahue"
+      person_id: "93990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deaf Man's Wife; Townsperson, Revival Troupe, Student, Workman"
+      performer: "Beth Fowler"
+      person_id: "10295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson, Revival Troupe, Student, Workman"
+      performer: "Clyde Laurents"
+      person_id: "19218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Townsperson, Revival Troupe, Student, Workman"
+      performer: "James Maher"
+      person_id: "51856"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -258,6 +321,14 @@ people:
       role: "vocal music arranger"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jim Tyler"
+      person_id: "55579"
     - department: "direction"
       role: "associate director"
       name: "Martin Allen"
@@ -270,6 +341,22 @@ people:
       role: "assistant choreographer"
       name: "Patrick Cummings"
       person_id: "87165"
+    - department: "direction"
+      role: "Director"
+      name: "Onna White"
+      person_id: "86080"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Onna White"
+      person_id: "86080"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Martin Allen"
+      person_id: "75207"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Patrick Cummings"
+      person_id: "87165"
     - department: "design"
       role: "lighting designer"
       name: "Jules Fisher"
@@ -278,6 +365,18 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "associate producer"
       name: "Fred Menowitz"
@@ -285,10 +384,25 @@ people:
     - role: "producer"
       name: "Jerry Schlossberg"
       person_id: "55018"
+    - role: "Producer"
+      name: "Joseph Cates"
+      person_id: "59481"
+    - role: "Producer"
+      name: "Jerry Schlossberg"
+      person_id: "55018"
+    - role: "Associate Producer"
+      name: "Fred Menowitz"
+      person_id: "36556"
   crew:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
+      name: "Will Letters"
+      person_id: "pbp-willletters"
   orchestra: []
   replacements: []
 box_office:
@@ -323,7 +437,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -361,7 +475,8 @@ After 31 previews, the Broadway production, directed and choreographed by Onna W
 | Field | Value |
 | --- | --- |
 | Opened | 1970-02-14 |
-| Previewed from | — |
+| Previewed from | 1970-01-17 |
+| Previews | unknown |
 | Closed | 1970-02-14 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -377,8 +492,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Adelberta Shoup; Townsperson, Revival Troupe, Student, Workman | Gloria Hodes |
+| Architect; Townsperson, Revival Troupe, Student, Workman | Robert Donahue |
+| Bill Morgan | Thomas Batten |
 | Bill Morgan | Tom Batten |
 | Deaf Man's Wife | Beth Fowler |
+| Deaf Man's Wife; Townsperson, Revival Troupe, Student, Workman | Beth Fowler |
+| Deaf Man; Townsperson, Revival Troupe, Student, Workman | J Michael Bloom |
+| Elmer Gantry | Robert Shaw |
 | Elmer Gantry | "ii" Robert Shaw |
 | Ensemble | Clyde Laurents |
 | Ensemble | Kenneth Bridges |
@@ -386,13 +507,16 @@ No pre-Broadway engagement recorded.
 | Gunch | David Sabin |
 | Jim Lefferts | Wayne Tippit |
 | Photographer | James N Maher |
+| Photographer; Townsperson, Revival Troupe, Student, Workman | James Maher |
 | Prout | Zale Kessler |
+| Rev. Garrison; Townsperson, Revival Troupe, Student, Workman | Kenneth Bridges |
 | Rev. Toomis | David Hooks |
 | Sharon Falconer | Rita Moreno |
 | Sister Doretha | Dorothea Freitag |
 | Townsperson, Revival Troupe, Student, Workman | Terry Violino |
 | Townsperson, Revival Troupe, Student, Workman | Carol Estey |
 | Townsperson, Revival Troupe, Student, Workman | Chuck Beard |
+| Townsperson, Revival Troupe, Student, Workman | Clyde Laurents |
 | Townsperson, Revival Troupe, Student, Workman | Diane Tarleton |
 | Townsperson, Revival Troupe, Student, Workman | Dixie Stewart |
 | Townsperson, Revival Troupe, Student, Workman | Gloria Hodes |
@@ -413,10 +537,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Jim Tyler |
+| Vocal Arrangements | Stanley Lebowsky |
 | composer | Stanley Lebowsky |
 | dance music arranger | Dorothea Freitag |
 | lyricist | Fred Tobias |
@@ -427,6 +557,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Patrick Cummings |
+| Associate Director | Martin Allen |
+| Choreographer | Onna White |
+| Director | Onna White |
 | assistant choreographer | Patrick Cummings |
 | associate director | Martin Allen |
 | choreographer | Onna White |
@@ -435,6 +569,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Robin Wagner |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
 
@@ -442,6 +579,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Fred Menowitz |
+| Press Representative | David Powers |
+| Producer | Jerry Schlossberg, Joseph Cates |
 | associate producer | Fred Menowitz |
 | press representative | David Powers |
 | producer | Jerry Schlossberg |
@@ -450,6 +590,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Janney |
+| Stage Manager | Will Letters |
 | production stage manager | Ben Janney |
 
 ## Orchestra
@@ -460,6 +602,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Sinclair Lewis |
+| Book | Peter Bellwood |
+| Dance Arrangements | Dorothea Freitag |
+| Lyrics | Frederick K. Tobias |
+| Music | Stanley Lebowsky |
+| Production Supervisor | Robert Weiner |
 | assistant to ms. roth | Robert Pusilo |
 | bookwriter | Peter Bellwood |
 | source material (based on novel) | Sinclair Lewis |
@@ -482,7 +630,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

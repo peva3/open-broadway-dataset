@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-04-02"
   opening: "1999-04-25"
   closing: "1999-05-09"
 counts:
@@ -121,7 +121,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing"
+      performer: "Brian J Marcum"
+      person_id: "12879"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kenya Unique Massey"
+      person_id: "63535"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -149,6 +161,54 @@ people:
       role: "musical/vocal arrangements"
       name: "Mel Marvin"
       person_id: "78018"
+    - department: "music"
+      role: "Musical Director"
+      name: "Cynthia Kortman Westphal"
+      person_id: "pbp-cynthiakortmanwestphal"
+    - department: "music"
+      role: "Conductor"
+      name: "Cynthia Kortman Westphal"
+      person_id: "pbp-cynthiakortmanwestphal"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Paul J. Ascenzo"
+      person_id: "pbp-pauljascenzo"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Paul Hostetter"
+      person_id: "87703"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jack Cortner"
+      person_id: "pbp-jackcortner"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jay Dryer"
+      person_id: "pbp-jaydryer"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Gary S Fagin"
+      person_id: "37759"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Joe Gianono"
+      person_id: "pbp-joegianono"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Ned Ginsburg"
+      person_id: "pbp-nedginsburg"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Cynthia Kortman Westphal"
+      person_id: "pbp-cynthiakortmanwestphal"
     - department: "direction"
       role: "choreographer"
       name: "David Marques"
@@ -159,6 +219,22 @@ people:
       person_id: "74697"
     - department: "direction"
       role: "associate choreographer"
+      name: "Richard Montoya"
+      person_id: "92989"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Lamos"
+      person_id: "74697"
+    - department: "direction"
+      role: "Choreographer"
+      name: "David Marques"
+      person_id: "22039"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Bill Fennelly"
+      person_id: "pbp-billfennelly"
+    - department: "direction"
+      role: "Associate Choreographer"
       name: "Richard Montoya"
       person_id: "92989"
     - department: "design"
@@ -189,6 +265,42 @@ people:
       role: "lighting designer"
       name: "Peggy Eisenhauer"
       person_id: "88542"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amanda Ford"
+      person_id: "4178"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kenneth L Schutz"
+      person_id: "63381"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -199,6 +311,18 @@ people:
     - role: "associate producer"
       name: "Jerry Frankel"
       person_id: "54925"
+    - role: "Producer"
+      name: "The Columbia Concerts Corporation"
+      person_id: "pbp-thecolumbiaconcertscorporation"
+    - role: "Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Associate Producer"
+      name: "Magicworks Entertainment"
+      person_id: "71663"
+    - role: "Associate Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -207,6 +331,15 @@ people:
       name: "Ruth E Rinklin"
       person_id: "97133"
     - role: "assistant stage manager"
+      name: "Tracy Burns"
+      person_id: "106064"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
+    - role: "Assistant Stage Manager"
       name: "Tracy Burns"
       person_id: "106064"
   orchestra:
@@ -241,6 +374,42 @@ people:
     - instrument: "trombone/tuba"
       performer: "Randy Andos"
       person_id: "91347"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Paul J. Ascenzo"
+      person_id: "pbp-pauljascenzo"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Paul Hostetter"
+      person_id: "87703"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jeff Ganz"
+      person_id: "54174"
+      chair: null
+    - instrument: "Drums"
+      performer: "Gary Seligson"
+      person_id: "37764"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Greg Skaff"
+      person_id: "41910"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Mark Berman"
+      person_id: "74582"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Randall Andos"
+      person_id: "pbp-randallandos"
+      chair: null
+    - instrument: "Trumpet 1"
+      performer: "Danny Cahn"
+      person_id: "21152"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Bud Burridge"
+      person_id: "13367"
       chair: null
   replacements: []
 box_office:
@@ -302,11 +471,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -333,7 +500,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1999-04-25 |
-| Previewed from | — |
+| Previewed from | 1999-04-02 |
+| Previews | unknown |
 | Closed | 1999-05-09 |
 | Performances | 17 |
 | Intermissions | 1 |
@@ -367,12 +535,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Brian J Marcum | Understudy/Swing |
+| Swing | Kenya Unique Massey | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Gary S Fagin, Jack Cortner, Jay Dryer, Joe Gianono, Ned Ginsburg |
+| Associate Conductor | Paul Hostetter, Paul J. Ascenzo |
+| Conductor | Cynthia Kortman Westphal |
+| Musical Director | Cynthia Kortman Westphal |
+| Musical Supervisor | Cynthia Kortman Westphal |
+| Orchestrations | Larry Hochman |
+| Vocal Arrangements | Mel Marvin |
 | composer | George Gershwin |
 | composer/lyricist | Ira Gershwin |
 | lyricist | Ira Gershwin |
@@ -384,6 +566,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Richard Montoya |
+| Associate Director | Bill Fennelly |
+| Choreographer | David Marques |
+| Director | Mark Lamos |
 | associate choreographer | Richard Montoya |
 | choreographer | David Marques |
 | director | Mark Lamos |
@@ -392,6 +578,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amanda Ford, Patrick Chevillot |
+| Assistant Lighting Design | Kenneth L Schutz |
+| Associate Sound Design | Christopher Cronin, Mark Menard |
+| Costume Design | Paul Tazewell |
+| Lighting Design | Peggy Eisenhauer |
+| Scenic Design | Michael Yeargan |
+| Sound Design | Abe Jacob |
 | assistant costume designer | Amanda Ford |
 | assistant lighting designer | Michael Schultz |
 | assistant sound designer | Mark Menard |
@@ -404,6 +597,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Berenter Greenhouse &amp; Webster |
+| Associate Producer | Jerry Frankel, Magicworks Entertainment |
+| Casting | Bernard Telsey |
+| Company Manager | James Lawson |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Karpel Group |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Chris Boneau, Erin Dunn, Matt Polk |
+| Producer | Manny Kladitis, The Columbia Concerts Corporation |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Jerry Frankel |
 | casting | Inc. Bernard Telsey Casting |
@@ -417,6 +619,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tracy Burns |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Ruth E Rinklin |
 | assistant stage manager | Tracy Burns |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
@@ -425,6 +630,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Jeff Ganz |
+| Drums | Gary Seligson |
+| Guitar | Greg Skaff |
+| Keyboard 1 | Mark Berman |
+| Keyboard 2 | Paul J. Ascenzo |
+| Percussion | Paul Hostetter |
+| Trombone | Randall Andos |
+| Trumpet 1 | Danny Cahn |
+| Trumpet 2 | Bud Burridge |
 | bass | Jeff Ganz |
 | drums | Gary Seligson |
 | guitar | Greg Skaff |
@@ -438,6 +652,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Joseph Church, Paul J. Ascenzo |
+| Co-Conceiver | Mark Lamos, Mel Marvin |
+| Dance Captain | Brian J Marcum |
+| Lyrics | Ira Gershwin |
+| Music | George Gershwin |
+| Music Arrangements | Mel Marvin |
+| Music Preparation | Holly Carroll |
+| Musical Coordinator | Michael Keller |
+| Original Production | Hartford Stage |
+| Production Supervisor | Fred Gallo Jr. |
+| Reed 1 | Dennis Anderson |
+| Reed 2 | Edward Salkin |
+| Reed 3 | Frank Santagata |
+| Source Material | Deena Rosenberg |
+| Subsequent Development Production | Arizona Theatre Company |
+| Technical Supervisor | Fred Gallo Jr. |
 | conceiver | Mel Marvin |
 | music arrangements (additional) | Joseph Church |
 | musical coordinator | Michael Keller |
@@ -479,14 +709,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

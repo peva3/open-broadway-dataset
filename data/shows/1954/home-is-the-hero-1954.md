@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1954-09-22"
       end: "1954-10-16"
@@ -108,9 +108,22 @@ people:
       role: "director (staging)"
       name: "Worthington Miner"
       person_id: "112130"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
+  producers:
+    - role: "Producer"
+      name: "Worthington Miner"
+      person_id: "112130"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Stage Manager"
       name: "Elliot Martin"
       person_id: "30057"
   orchestra: []
@@ -168,7 +181,7 @@ sources:
 
 # Home Is the Hero
 
-*Original play · opened 22 September 1954 at the Booth Theatre (Broadway), New York*
+*Original play · opened 22 September 1954 at the Booth Theatre, New York*
 
 ## Run
 
@@ -176,11 +189,12 @@ sources:
 | --- | --- |
 | Opened | 1954-09-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-10-16 |
 | Performances | 30 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -208,6 +222,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -216,6 +234,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Worthington Miner |
 | director (staging) | Worthington Miner |
 
 ## Design
@@ -224,12 +243,15 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | The Theatre Guild, Worthington Miner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Elliot Martin |
 | stage manager | Elliot Martin |
 
 ## Orchestra
@@ -240,6 +262,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Entire Production Design | Marvin Reiss |
+| Writer | Walter Macken |
 | playwright | Walter Macken |
 
 ## Box Office

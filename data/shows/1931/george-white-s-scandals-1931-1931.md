@@ -7,26 +7,26 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-09-14"
-  closing: null
+  closing: "1932-03-05"
 counts:
   previews: null
   performances: 202
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Apollo Theatre"
+      city: "New York"
+      start: "1931-09-14"
+      end: "1932-03-05"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Apollo Theatre"
-        city: "London"
-        start: "1931-09-14"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -422,6 +422,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The Loomis Sisters"
+      person_id: "pbp-theloomissisters"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -438,8 +445,20 @@ people:
       role: "lyricist"
       name: "Lew Brown"
       person_id: "66922"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Howard Jackson"
+      person_id: "47441"
     - department: "direction"
       role: "director (staging)"
+      name: "George White"
+      person_id: "39604"
+    - department: "direction"
+      role: "Staging"
       name: "George White"
       person_id: "39604"
     - department: "design"
@@ -450,7 +469,18 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+  producers:
+    - role: "Producer"
+      name: "George White"
+      person_id: "39604"
   crew: []
   orchestra: []
   replacements: []
@@ -483,13 +513,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -498,7 +525,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -516,7 +542,7 @@ sources:
 
 # George White's Scandals [1931]
 
-*Original revue · opened 14 September 1931 at the Apollo Theatre, London*
+*Original revue · opened 14 September 1931 at the Apollo Theatre, New York*
 
 ## Summary
 
@@ -529,20 +555,17 @@ Several dozen of George Gershwin's songs first appeared in the 1920–24 edition
 | --- | --- |
 | Opened | 1931-09-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-03-05 |
 | Performances | 202 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Apollo Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Apollo Theatre | London | 1931-09-14 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -604,6 +627,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Rose Collins |
 | Performer | Ross McLean |
 | Performer | Rudy Vallee |
+| Performer | The Loomis Sisters |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -611,10 +635,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Howard Jackson |
+| Musical Director | Al Goodman |
 | lyricist | Lew Brown |
 | musical director | Al Goodman |
 | orchestrator | Howard Jackson |
@@ -623,18 +653,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George White |
 | director (staging) | George White |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Joseph Urban |
 | costume designer | Charles LeMaire |
 | scenic designer | Joseph Urban |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George White |
 
 ## Stage Crew
 
@@ -648,6 +683,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Text | Harry Conn |
+| Book | George White, Irving Caesar, Lew Brown |
+| Lyrics | Lew Brown |
+| Music | Ray Henderson |
 | lyrics | Lew Brown |
 | music | Ray Henderson |
 
@@ -669,9 +708,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -680,9 +717,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

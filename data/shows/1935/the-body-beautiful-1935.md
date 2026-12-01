@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-10-31"
-  closing: null
+  closing: "1935-11-01"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1935-10-31"
-      end: null
+      end: "1935-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -185,12 +185,23 @@ people:
       role: "director (staging)"
       name: "Robert Rossen"
       person_id: "94757"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Rossen"
+      person_id: "94757"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
+      name: "Sidney Harmon"
+      person_id: "100106"
+    - role: "Producer"
       name: "Sidney Harmon"
       person_id: "100106"
   crew: []
@@ -228,7 +239,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -271,12 +281,13 @@ In fact, during one …
 | --- | --- |
 | Opened | 1935-10-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-11-01 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -314,6 +325,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -322,18 +337,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Rossen |
 | director (staging) | Robert Rossen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sidney Harmon |
 | producer | Sidney Harmon |
 
 ## Stage Crew
@@ -348,6 +366,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert Rossen |
 | playwright | Robert Rossen |
 
 ## Box Office
@@ -368,7 +387,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

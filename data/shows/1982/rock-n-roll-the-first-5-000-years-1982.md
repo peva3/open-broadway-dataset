@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-10-05"
   opening: "1982-10-24"
   closing: "1982-10-31"
 counts:
-  previews: null
+  previews: 25
   performances: 9
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1982-10-24"
       end: "1982-10-31"
@@ -225,6 +225,34 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Joseph Gianono"
       person_id: "59615"
+    - department: "music"
+      role: "Musical Director"
+      name: "Andrew Dorfman"
+      person_id: "4689"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "John Simon"
+      person_id: "58560"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "John Simon"
+      person_id: "58560"
+    - department: "music"
+      role: "Associate Orchestrator"
+      name: "Steven Wexler"
+      person_id: "pbp-stevenwexler"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Joseph Gianono"
+      person_id: "59615"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jay Dryer"
+      person_id: "pbp-jaydryer"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Joseph Daley"
+      person_id: "pbp-josephdaley"
     - department: "direction"
       role: "technical director"
       name: "Arthur Siccardi"
@@ -241,6 +269,30 @@ people:
       role: "assistant choreographer"
       name: "Ka ron Brown"
       person_id: "61678"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Co-Choreographer"
+      name: "Jerry Grimes"
+      person_id: "54936"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Ka ron Brown"
+      person_id: "61678"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - department: "direction"
+      role: "Director of Photography for Media Presentation"
+      name: "Steve Baum"
+      person_id: "pbp-stevebaum"
     - department: "design"
       role: "sound designer"
       name: "Bran Ferren"
@@ -261,6 +313,26 @@ people:
       role: "scenic designer"
       name: "Mark Ravitz"
       person_id: "74767"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Ravitz"
+      person_id: "74767"
+    - department: "design"
+      role: "Costume Design"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bran Ferren"
+      person_id: "12635"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "associate producer"
       name: "Charles Koppelman"
@@ -268,6 +340,21 @@ people:
     - role: "producer (in association with)"
       name: "Dick Clark Inc"
       person_id: "23450"
+    - role: "Producer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - role: "Original Film Producer for Media Presentation"
+      name: "Ira Halberstadt"
+      person_id: "pbp-irahalberstadt"
+    - role: "Producer"
+      name: "Annie Fargue"
+      person_id: "pbp-anniefargue"
+    - role: "Associate Producer"
+      name: "Charles Koppelman"
+      person_id: "16581"
+    - role: "Associate Producer"
+      name: "Martin Bandier"
+      person_id: "pbp-martinbandier"
   crew:
     - role: "stage manager"
       name: "Jim Woolley"
@@ -276,6 +363,15 @@ people:
       name: "\"i\" Peter Lawrence"
       person_id: "89291"
     - role: "assistant stage manager"
+      name: "Sarah Whitham"
+      person_id: "98824"
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+    - role: "Assistant Stage Manager"
       name: "Sarah Whitham"
       person_id: "98824"
   orchestra: []
@@ -313,7 +409,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -333,19 +428,20 @@ sources:
 
 # Rock 'N' Roll! The First 5,000 Years
 
-*Original revue · opened 24 October 1982 at the St. James Theatre (Broadway), New York*
+*Original revue · opened 24 October 1982 at the St. James Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1982-10-24 |
-| Previewed from | — |
+| Previewed from | 1982-10-05 |
+| Previews | 25 |
 | Closed | 1982-10-31 |
 | Performances | 9 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -388,10 +484,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Jay Dryer, Joseph Daley, Joseph Gianono |
+| Associate Orchestrator | Steven Wexler |
+| Music Orchestrator | John Simon |
+| Musical Director | Andrew Dorfman |
+| Vocal Arrangements | John Simon |
 | music arranger ("star spangled banner") | Jimi Hendrix |
 | musical director | Andrew Dorfman |
 | orchestrator | John Simon |
@@ -401,6 +506,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Ka ron Brown |
+| Choreographer | Joe Layton |
+| Co-Choreographer | Jerry Grimes |
+| Director | Joe Layton |
+| Director of Photography for Media Presentation | Steve Baum |
+| Technical Director | Arthur P Siccardi |
 | assistant choreographer | Ka ron Brown |
 | choreographer | Joe Layton |
 | choreographer (co-choreographer) | Jerry Grimes |
@@ -410,6 +521,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Franne Lee |
+| Hair and Wig Design | Lyn Quiyou |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Mark Ravitz |
+| Sound Design | Bran Ferren |
 | costume designer | Franne Lee |
 | hair and wig designer | Lyn Quiyou |
 | lighting designer | Jules Fisher |
@@ -420,6 +536,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Charles Koppelman, Martin Bandier |
+| Casting | Johnson Liff Associates |
+| General Manager | Marvin A. Krauss Associates |
+| Original Film Producer for Media Presentation | Ira Halberstadt |
+| Producer | Annie Fargue, Jules Fisher |
+| Publicity and Marketing | The Merlin Group, Ltd. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Charles Koppelman |
 | casting | Johnson Liff Associates |
@@ -430,6 +553,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sarah Whitham |
+| Production Stage Manager | Peter Lawrence |
+| Stage Manager | Jim Woolley |
 | assistant stage manager | Sarah Whitham |
 | production stage manager | "i" Peter Lawrence |
 | stage manager | Jim Woolley |
@@ -442,6 +568,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Bob Gill, Robert Rabinowitz |
+| Creative Consultant | Dick Clark |
+| Dance Arrangements | John Simon |
+| Featured Songs | Al Lewis, Alice Cooper, Antoine Domino, Barry Gibb, Bernie Taupin, Berry Gordy, Billy Preston, Bob Dylan, Bob West, Boudleaux Bryant, Brian Holland, Brian Wilson, Bruce Fisher, Carl Feaster, Carl Smith, Carole King, Chosei Funahara, Chris Kenner, Chuck Berry, Claude Feaster, David Bowie, David Gilmour, Dino Fekaris, Don McLean, Don Raye, Donna Summer, Eddie Brigati, Eddie Holland, Ellie Greenwich, Elton John, Elvis Presley, Eric Clapton, Felice Bryant, Felix Cavaliere, Floyd F. McRae, Frankie Lymon, Fred Neil, Frederick J. Perren, Gary Brooker, Gary Jackson, Gene Simmons, George Harrison, Giorgio Moroder, Grace Slick, Hal Davis, Hank Ballard, Hoyt Axton, Hughie Prince, J. Robbie Robertson, Jack Bruce, Jack Hammer, James Brown, James Edwards, James Keyes, James Patrick Page, Jane Weidlin, Jeff Barry, Jerry Leiber, Jimmy DeKnight, Joe McDonald, John Baldwin, John Bonham, John C. Fogarty, John Lennon, John Sebastian, John Stafford Smith, Joni Mitchell, Keith Reid, Keith Richards, Lamont Dozier, Larry Stock, Lou Reed, Mae Boren Axton, Mark Mothersbaugh, Mark Sebastian, Maurice Gibb, Max Friedman, Michael Bruce, Mick Jagger, Mike Love, Mike Oldfield, Mike Stoller, Morris Levy, Otis Blackwell, Otis Redding, Paul McCartney, Paul Simon, Paul Stanley, Pete Bellote, Pete Townshend, Peter Brown, Phil Everly, Phil Spector, Renard Miner, Rick Wright, Robin Gibb, Roger Waters, Sammy Fain, Sonny Bono, Steve Boone, Sylvester Stewart, Terry Hall, Tommy Durden, Vera Matson, Vincent Rose, Willie Hutch |
+| Featured Songs with Lyrics | Francis Scott Key, Paul Francis Webster, Rod Swenson |
+| Media | Gill &amp; Rabinowitz |
+| Musical Continuity and Supervisor | John Simon |
+| Musical Coordinator | John Monaco |
+| Produced in Association with | Dick Clark Inc, Fred Disipio |
+| Supervising Film Editor for Media Presentation | Juliet Weber |
 | conceiver | Robert Rabinowitz |
 | creative consultant | Dick Clark |
 | media | Gill  Rabinowitz |
@@ -468,7 +604,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

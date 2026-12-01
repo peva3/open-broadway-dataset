@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-04-07"
   opening: "1987-04-12"
   closing: "1987-04-26"
 counts:
-  previews: null
+  previews: 7
   performances: 17
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1987-04-12"
       end: "1987-04-26"
@@ -59,6 +59,14 @@ people:
       role: "composer (incidental music)"
       name: "Doug Skinner"
       person_id: "25610"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Doug Skinner"
+      person_id: "25610"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
     - department: "design"
       role: "scenic designer"
       name: "Douglas O Stein"
@@ -67,10 +75,24 @@ people:
       role: "lighting designer"
       name: "Robert W Rosentel"
       person_id: "94948"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert W Rosentel"
+      person_id: "94948"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -79,6 +101,15 @@ people:
       name: "Nancy Harrington"
       person_id: "83494"
     - role: "assistant stage manager"
+      name: "Scott Allison"
+      person_id: "98926"
+    - role: "Production Stage Manager"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Assistant Stage Manager"
       name: "Scott Allison"
       person_id: "98926"
   orchestra: []
@@ -130,7 +161,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -152,19 +182,20 @@ sources:
 
 # The Regard of Flight
 
-*Original production · opened 12 April 1987 at the Vivian Beaumont Theatre, New York*
+*Original production · opened 12 April 1987 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1987-04-12 |
-| Previewed from | — |
+| Previewed from | 1987-04-07 |
+| Previews | 7 |
 | Closed | 1987-04-26 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -185,20 +216,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Doug Skinner |
 | composer (incidental music) | Doug Skinner |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| LCT Artistic Director | Gregory Mosher |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Robert W Rosentel |
+| Scenic Design | Douglas Stein |
 | lighting designer | Robert W Rosentel |
 | scenic designer | Douglas O Stein |
 
@@ -206,6 +246,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lynn Landis |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | company manager | Lynn Landis |
 | lct general manager | Steven C Callahan |
 | lct general press representative | Merle Debuskey |
@@ -215,6 +260,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Scott Allison |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Nancy Harrington |
 | assistant stage manager | Scott Allison |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Nancy Harrington |
@@ -227,6 +275,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Joseph Busheme |
+| Writer | Bill Irwin |
+| Written in Collaboration with | Doug Skinner, MC O'Connor, Nancy Harrington |
 | playwright | Bill Irwin |
 | production supervisor | Joseph Busheme |
 
@@ -261,7 +312,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

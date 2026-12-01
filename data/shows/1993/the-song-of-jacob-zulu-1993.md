@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-03-17"
   opening: "1993-03-24"
   closing: "1993-05-09"
 counts:
-  previews: null
+  previews: 9
   performances: 53
   intermissions: 1
 runtime_minutes: null
@@ -240,7 +240,152 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Guerilla; Ma Bythelezi; Mrs. Ngobese; Mrs. Zulu"
+      performer: "Pat Bowie"
+      person_id: "86764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Shaw; John Dawkins"
+      performer: "David Connelly"
+      person_id: "21634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guerilla; Martin Zulu; Zebulun"
+      performer: "Leelai Demoz"
+      person_id: "65777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beauty Dlamini; Guerilla; Mrs. Sabelo"
+      performer: "Erika L Heard"
+      person_id: "31358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fumani; Guerilla; Mr. Vilakazi"
+      performer: "Danny Johnson"
+      person_id: "21180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guerilla; Mbongeni; Michael Dube; Policeman; Student"
+      performer: "Gary DeWitt Marshall"
+      person_id: "37691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Itshe; Mr. X; Rev. Zulu"
+      performer: "Zakes Mokae"
+      person_id: "112504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magistrate; Mr. Jeppe; Mr. Van Heerden"
+      performer: "Daniel Oreskes"
+      person_id: "21029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Miriam; Guerilla; Ruth Dabe; Student"
+      performer: "Tania Richard"
+      person_id: "103046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Interpreter; Jacob's Superior; Policeman"
+      performer: "Seth Sibanda"
+      person_id: "99349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony Dent; Lt. Malan"
+      performer: "Alan Wilder"
+      person_id: "1960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Kramer; Michael Jeppe"
+      performer: "Nicholas Cross Wodtke"
+      person_id: "84549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissar; Percy; Policeman; Teacher; Uncle Mdishwa"
+      performer: "Cedric Young"
+      person_id: "15691"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "David Connelly"
+      person_id: "21634"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Leelai Demoz"
+      person_id: "65777"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Erika L Heard"
+      person_id: "31358"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Gary DeWitt Marshall"
+      person_id: "37691"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Daniel Oreskes"
+      person_id: "21029"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Tania Richard"
+      person_id: "103046"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Seth Sibanda"
+      person_id: "99349"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Nicholas Cross Wodtke"
+      person_id: "84549"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Cedric Young"
+      person_id: "15691"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -256,6 +401,22 @@ people:
       role: "fight director"
       name: "Ned Mochel"
       person_id: "84054"
+    - department: "direction"
+      role: "Director"
+      name: "Eric Simonson"
+      person_id: "31253"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Ned Mochel"
+      person_id: "84054"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Randall Arney"
+      person_id: "91285"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Stephen Eich"
+      person_id: "101253"
     - department: "design"
       role: "costume designer"
       name: "Erin Quigley"
@@ -272,6 +433,22 @@ people:
       role: "lighting designer"
       name: "Robert Christen"
       person_id: "93878"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Costume Design"
+      name: "Erin Quigley"
+      person_id: "31388"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Christen"
+      person_id: "93878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -285,6 +462,24 @@ people:
     - role: "producer"
       name: "Steppenwolf Theatre"
       person_id: "101444"
+    - role: "Producer"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Producer"
+      name: "Randall Arney"
+      person_id: "91285"
+    - role: "Producer"
+      name: "Stephen Eich"
+      person_id: "101253"
+    - role: "Producer"
+      name: "Steppenwolf Theatre Company"
+      person_id: "101445"
+    - role: "Producer"
+      name: "Susan Liederman"
+      person_id: "pbp-susanliederman"
+    - role: "Producer"
+      name: "Bette Cerf Hill"
+      person_id: "pbp-bettecerfhill"
   crew:
     - role: "stage manager"
       name: "Alden Vasquez"
@@ -292,6 +487,15 @@ people:
     - role: "production stage manager"
       name: "Malcolm Ewen"
       person_id: "71758"
+    - role: "Production Stage Manager"
+      name: "Malcolm Ewen"
+      person_id: "71758"
+    - role: "Stage Manager"
+      name: "Alden Vasquez"
+      person_id: "2363"
+    - role: "Stage Manager"
+      name: "Femi Sarah Heggie"
+      person_id: "pbp-femisarahheggie"
   orchestra: []
   replacements: []
 box_office:
@@ -452,11 +656,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -495,7 +696,8 @@ The Song of Jacob Zulu is an American play that debuted on Broadway in 1993. Wri
 | Field | Value |
 | --- | --- |
 | Opened | 1993-03-24 |
-| Previewed from | — |
+| Previewed from | 1993-03-17 |
+| Previews | 9 |
 | Closed | 1993-05-09 |
 | Performances | 53 |
 | Intermissions | 1 |
@@ -511,6 +713,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Anthony Dent; Lt. Malan | Alan Wilder |
+| Aunt Miriam; Guerilla; Ruth Dabe; Student | Tania Richard |
+| Beauty Dlamini; Guerilla; Mrs. Sabelo | Erika L Heard |
 | Chorus | Albert Mazibuko |
 | Chorus | Geophrey Mdletshe |
 | Chorus | Inos Phungula |
@@ -523,15 +728,25 @@ No pre-Broadway engagement recorded.
 | Chorus | Ben Shabalala |
 | Chorus | Russel Mthembu |
 | Chorus Leader | Joseph Shabala |
+| Commissar; Percy; Policeman; Teacher; Uncle Mdishwa | Cedric Young |
+| Dr. Shaw; John Dawkins | David Connelly |
+| Fumani; Guerilla; Mr. Vilakazi | Danny Johnson |
 | Guerilla | Danny Johnson |
+| Guerilla; Ma Bythelezi; Mrs. Ngobese; Mrs. Zulu | Pat Bowie |
+| Guerilla; Martin Zulu; Zebulun | Leelai Demoz |
+| Guerilla; Mbongeni; Michael Dube; Policeman; Student | Gary DeWitt Marshall |
 | Interpreter | Seth Sibanda |
 | Interpreter/Policeman/Student/Jacob's Superior | Seth Sibaisda |
+| Interpreter; Jacob's Superior; Policeman | Seth Sibanda |
+| Itshe; Mr. X; Rev. Zulu | Zakes Mokae |
 | Jacob Zulu | K Todd Freeman |
 | John Dawkins | David Connelly |
 | Judge Neville | Robert Breuler |
+| Lt. Kramer; Michael Jeppe | Nicholas Cross Wodtke |
 | Lt. Malan | Alan Wilder |
 | Magistrate | Daniel Oreskes |
 | Magistrate/Mr. Van Heerden/Mr. Jeppe | Don Oreskes |
+| Magistrate; Mr. Jeppe; Mr. Van Heerden | Daniel Oreskes |
 | Martin Zulu/Zebulun/Guerrilla | Leelai Demoz |
 | Marty Frankel | Gerry Becker |
 | Michael Dube | Gary DeWitt Marshall |
@@ -546,7 +761,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Tania Richard | Understudy/Swing |
+| Understudy | Cedric Young | Understudy/Swing |
+| Understudy | Daniel Oreskes | Understudy/Swing |
+| Understudy | David Connelly | Understudy/Swing |
+| Understudy | Erika L Heard | Understudy/Swing |
+| Understudy | Gary DeWitt Marshall | Understudy/Swing |
+| Understudy | Leelai Demoz | Understudy/Swing |
+| Understudy | Nicholas Cross Wodtke | Understudy/Swing |
+| Understudy | Seth Sibanda | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -558,6 +787,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Randall Arney |
+| Director | Eric Simonson |
+| Fight Director | Ned Mochel |
+| Managing Director | Stephen Eich |
 | director | Eric Simonson |
 | fight director | Ned Mochel |
 
@@ -565,6 +798,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Erin Quigley |
+| Lighting Design | Robert Christen |
+| Scenic Design | Kevin Rigdon |
+| Sound Design | Rob Milburn |
 | costume designer | Erin Quigley |
 | lighting designer | Robert Christen |
 | scenic designer | Kevin Rigdon |
@@ -574,6 +811,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Mitchell Weiss |
+| General Manager | Albert Poland |
+| General Press Representative | David P Rothenberg |
+| Producer | Albert Poland, Bette Cerf Hill, Randall Arney, Stephen Eich, Steppenwolf Theatre Company, Susan Liederman |
 | advertising | Inc. Serino Coyne |
 | company manager | Mitchell Weiss |
 | general press representative | David Rothenberg Associates |
@@ -586,6 +828,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Malcolm Ewen |
+| Stage Manager | Alden Vasquez, Femi Sarah Heggie |
 | production stage manager | Malcolm Ewen |
 | stage manager | Alden Vasquez |
 
@@ -597,6 +841,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Gillian Lane Plescia |
+| Lyrics | Ladysmith Black Mambazo, Tug Yourgrau |
+| Music | Ladysmith Black Mambazo |
+| Produced in Association with | Maurice Rosenfield |
+| Production Supervisor | Aurora Productions |
+| Writer | Tug Yourgrau |
 | dialect coach | Gillian Lane Plescia |
 | play | Tug Yourgrau |
 | production supervisor | Aurora Productions |
@@ -644,14 +894,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

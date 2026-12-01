@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-01-22"
-  closing: null
+  closing: "1929-03-02"
 counts:
   previews: null
   performances: 47
@@ -22,7 +22,7 @@ venues:
     - name: "Jolson's 59th Street Theatre"
       city: "New York"
       start: "1929-01-22"
-      end: null
+      end: "1929-03-02"
       note: null
   pre_broadway:
     flagged: false
@@ -38,8 +38,15 @@ people:
       role: "director (staging)"
       name: "Nikita Balieff"
       person_id: "84837"
+    - department: "direction"
+      role: "Staging"
+      name: "Nikita Balieff"
+      person_id: "84837"
   producers:
     - role: "producer"
+      name: "Morris Gest"
+      person_id: "81857"
+    - role: "Producer"
       name: "Morris Gest"
       person_id: "81857"
   crew: []
@@ -79,7 +86,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -110,12 +116,13 @@ sources:
 | --- | --- |
 | Opened | 1929-01-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-02 |
 | Performances | 47 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Jolson's 59th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -129,6 +136,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -137,6 +148,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Nikita Balieff |
 | director (staging) | Nikita Balieff |
 
 ## Design
@@ -147,6 +159,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Morris Gest |
 | producer | Morris Gest |
 
 ## Stage Crew
@@ -179,7 +192,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

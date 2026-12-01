@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-12-12"
-  closing: null
+  closing: "1933-03-04"
 counts:
   previews: null
   performances: 119
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1932-12-12"
-      end: null
+      end: "1933-03-04"
       note: null
   pre_broadway:
     flagged: false
@@ -101,76 +101,45 @@ people:
       role: "director"
       name: "Raymond Walburn"
       person_id: "91818"
+    - department: "direction"
+      role: "Director"
+      name: "Raymond Walburn"
+      person_id: "91818"
     - department: "design"
       role: "scenic designer"
+      name: "Philip Maltese"
+      person_id: "89783"
+    - department: "design"
+      role: "Scenic Design"
       name: "Philip Maltese"
       person_id: "89783"
   producers:
     - role: "producer"
       name: "O E Wee"
       person_id: "85604"
+    - role: "Producer"
+      name: "Jules J Leventhal"
+      person_id: "60868"
+    - role: "Producer"
+      name: "O E Wee"
+      person_id: "85604"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1992-10-18"
-  last_week: "1992-12-13"
-  weeks: 9
-  total_gross: 636120
-  total_attendance: 25160
-  total_performances: 45
-  average_ticket: 25.28
-  average_capacity_pct: 70.9
-  best_week: "1992-12-06"
-  best_week_gross: 90600
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1992-10-18"
-      gross: 50347
-      attendance: 2260
-      capacity_pct: 64.7
-      performances: 0
-    - week: "1992-10-25"
-      gross: 66788
-      attendance: 2837
-      capacity_pct: 71.07
-      performances: 0
-    - week: "1992-11-01"
-      gross: 78748
-      attendance: 3207
-      capacity_pct: 80.34
-      performances: 0
-    - week: "1992-11-08"
-      gross: 78977
-      attendance: 3090
-      capacity_pct: 77.4
-      performances: 5
-    - week: "1992-11-15"
-      gross: 82410
-      attendance: 3166
-      capacity_pct: 79.31
-      performances: 8
-    - week: "1992-11-22"
-      gross: 84516
-      attendance: 3294
-      capacity_pct: 82.52
-      performances: 8
-    - week: "1992-11-29"
-      gross: 73720
-      attendance: 2648
-      capacity_pct: 66.33
-      performances: 8
-    - week: "1992-12-06"
-      gross: 90600
-      attendance: 3212
-      capacity_pct: 80.46
-      performances: 8
-    - week: "1992-12-13"
-      gross: 30014
-      attendance: 1446
-      capacity_pct: 36.22
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "The Show-Off"
   url: "https://en.wikipedia.org/wiki/The_Show-Off"
@@ -187,12 +156,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -210,14 +180,11 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # The Show Off
 
-*Revival play · opened 12 December 1932 at the Hudson Theatre (Broadway), New York*
+*Revival play · opened 12 December 1932 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -229,12 +196,13 @@ The Show-Off is a 1924 stage play by George Kelly about a working-class North Ph
 | --- | --- |
 | Opened | 1932-12-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-03-04 |
 | Performances | 119 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -260,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -268,18 +240,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Raymond Walburn |
 | director | Raymond Walburn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Philip Maltese |
 | scenic designer | Philip Maltese |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jules J Leventhal, O E Wee |
 | producer | O E Wee |
 
 ## Stage Crew
@@ -294,24 +269,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Kelly |
 | playwright | George Kelly |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 9 |
-| First report | 1992-10-18 |
-| Last report | 1992-12-13 |
-| Total gross | $636,120 |
-| Paid attendance | 25,160 |
-| Reported performances | 45 |
-| Average ticket | $25.28 |
-| Average capacity | 70.9% |
-| Best week | 1992-12-06 · $90,600 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -327,20 +290,19 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Show-Off](https://en.wikipedia.org/wiki/The_Show-Off) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

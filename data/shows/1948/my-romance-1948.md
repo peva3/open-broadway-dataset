@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1948-10-19"
       end: "1949-01-08"
@@ -268,7 +268,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Tosatti"
+      performer: "Andy Aprea"
+      person_id: "4855"
+      covers: null
+      start: null
+      end: null
+    - character: "Mme. Marguerita Cavallini"
+      performer: "Muriel Birkhead"
+      person_id: "82899"
+      covers: null
+      start: null
+      end: null
+    - character: "Suzette Armstrong"
+      performer: "Patricia Boyer"
+      person_id: "86932"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlotte Armstrong"
+      performer: "Marion Bradley"
+      person_id: "73973"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Potherton; Veronica DeWitt"
+      performer: "Lou Maddox"
+      person_id: "68910"
+      covers: null
+      start: null
+      end: null
+    - character: "Bishop Armstrong"
+      performer: "Melton Moore"
+      person_id: "78136"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosella"
+      performer: "Barbara Patton"
+      person_id: "8348"
+      covers: null
+      start: null
+      end: null
+    - character: "Octavia Fotheringham"
+      performer: "Mary Jane Sloan"
+      person_id: "75908"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Armstrong"
+      performer: "Norval Tormsen"
+      person_id: "85551"
+      covers: null
+      start: null
+      end: null
+    - character: "Cornelius Van Tuyl"
+      performer: "Lawrence Weber"
+      person_id: "65399"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -284,6 +344,14 @@ people:
       role: "composer"
       name: "Sigmund Romberg"
       person_id: "100216"
+    - department: "music"
+      role: "Musical Director"
+      name: "Roland Fiore"
+      person_id: "95493"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "Fredric N Kelly"
@@ -292,6 +360,14 @@ people:
       role: "director (staging)"
       name: "Rowland Leigh"
       person_id: "96455"
+    - department: "direction"
+      role: "Staging"
+      name: "Rowland Leigh"
+      person_id: "96455"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Fredric N Kelly"
+      person_id: "37124"
     - department: "design"
       role: "costume designer"
       name: "Lou Eisele"
@@ -300,10 +376,21 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lou Eisele"
+      person_id: "68881"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -336,11 +423,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -364,7 +449,7 @@ sources:
 
 # My Romance
 
-*Original musical · opened 19 October 1948 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 19 October 1948 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -376,11 +461,12 @@ My Romance is a musical comedy in three acts with book and lyrics by Rowland Lei
 | --- | --- |
 | Opened | 1948-10-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-01-08 |
 | Performances | 95 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -430,12 +516,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bishop Armstrong | Melton Moore | Understudy/Swing |
+| Charlotte Armstrong | Marion Bradley | Understudy/Swing |
+| Cornelius Van Tuyl | Lawrence Weber | Understudy/Swing |
+| Harry Armstrong | Norval Tormsen | Understudy/Swing |
+| Miss Potherton; Veronica DeWitt | Lou Maddox | Understudy/Swing |
+| Mme. Marguerita Cavallini | Muriel Birkhead | Understudy/Swing |
+| Octavia Fotheringham | Mary Jane Sloan | Understudy/Swing |
+| Rosella | Barbara Patton | Understudy/Swing |
+| Suzette Armstrong | Patricia Boyer | Understudy/Swing |
+| Tosatti | Andy Aprea | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Roland Fiore |
+| Orchestrations | Don Walker |
 | composer | Sigmund Romberg |
 | musical director | Roland Fiore |
 | orchestrator | Don Walker |
@@ -444,6 +547,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Fredric N Kelly |
+| Staging | Rowland Leigh |
 | choreographer | Fredric N Kelly |
 | director (staging) | Rowland Leigh |
 
@@ -451,6 +556,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lou Eisele |
+| Scenic Design | Watson Barratt |
 | costume designer | Lou Eisele |
 | scenic designer | Watson Barratt |
 
@@ -458,6 +565,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward Scanlon |
+| General Press Representative | Claude Greneker |
+| Producer | Messrs Shubert |
 | company manager | Edward Scanlon |
 | general press representative | C P Greneker |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -474,6 +584,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Rowland Leigh |
+| From "Romance" | Edward Sheldon |
+| Lyrics | Rowland Leigh |
+| Music | Sigmund Romberg |
 | bookwriter | Rowland Leigh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -496,7 +610,6 @@ No cast recordings, film or television adaptations recorded yet.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -504,7 +617,7 @@ No cast recordings, film or television adaptations recorded yet.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

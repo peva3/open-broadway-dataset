@@ -13,8 +13,8 @@ dates:
   opening: "2018-03-29"
   closing: "2018-06-24"
 counts:
-  previews: null
-  performances: 0
+  previews: 30
+  performances: 102
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -72,7 +72,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Boy [uncredited]"
+      performer: "Joseph Medeiros"
+      person_id: "59844"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "A"
+      performer: "Maureen Anderman"
+      person_id: "77056"
+      covers: null
+      start: null
+      end: null
+    - character: "B"
+      performer: "Mary Gordon Murray"
+      person_id: "75813"
+      covers: null
+      start: null
+      end: null
+    - character: "C"
+      performer: "Bronte England Nelson"
+      person_id: "13060"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,6 +105,14 @@ people:
       role: "director"
       name: "Joe Mantello"
       person_id: "56401"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Joshua Altman"
+      person_id: "pbp-joshuaaltman"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -100,6 +133,58 @@ people:
       role: "scenic designer"
       name: "Miriam Buether"
       person_id: "80375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Miriam Buether"
+      person_id: "80375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair & Makeup Design"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Hair & Makeup Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Hudson"
+      person_id: "pbp-paulhudson"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Samuels"
+      person_id: "60325"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "John Sully"
+      person_id: "pbp-johnsully"
   producers:
     - role: "associate producer"
       name: "Jillian Robbins"
@@ -110,7 +195,97 @@ people:
     - role: "executive producer"
       name: "Sue Wagner"
       person_id: "101953"
-  crew: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Barry Diller"
+      person_id: "pbp-barrydiller"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Candy Spelling"
+      person_id: "14150"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "Rosalind Productions, Inc."
+      person_id: "pbp-rosalindproductionsinc"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Diana DiMenna"
+      person_id: "pbp-dianadimenna"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Wendy Federman &amp; Heni Koenigsberg"
+      person_id: "pbp-wendyfedermanamphenikoenigsberg"
+    - role: "Producer"
+      name: "Benjamin Lowy &amp; Adrian Salpeter"
+      person_id: "pbp-benjaminlowyampadriansalpeter"
+    - role: "Producer"
+      name: "Jason Blum"
+      person_id: "pbp-jasonblum"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Gabrielle Palitz"
+      person_id: "pbp-gabriellepalitz"
+    - role: "Producer"
+      name: "Ted Snowdon"
+      person_id: "103282"
+    - role: "Producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Associate Producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+    - role: "Associate Producer"
+      name: "Tom Ishizuka"
+      person_id: "pbp-tomishizuka"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
   orchestra: []
   replacements: []
 box_office:
@@ -226,12 +401,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -268,8 +440,9 @@ An off-Broadway production of Three Tall Women in 1994 won numerous awards, incl
 | --- | --- |
 | Opened | 2018-03-29 |
 | Previewed from | 2018-03-01 |
+| Previews | 30 |
 | Closed | 2018-06-24 |
-| Performances | unknown |
+| Performances | 102 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -289,12 +462,21 @@ No pre-Broadway engagement recorded.
 | B | Mary Gordon Murray |
 | C | Bronte England Nelson |
 | C | Alison Pill |
+| The Boy [uncredited] | Joseph Medeiros |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A | Maureen Anderman | Understudy/Swing |
+| B | Mary Gordon Murray | Understudy/Swing |
+| C | Bronte England Nelson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -304,12 +486,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Joshua Altman |
+| Director | Joe Mantello |
 | director | Joe Mantello |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | John Sully |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Daniel L. Walker, Paul Hudson |
+| Associate Scenic Designer | Jerome Martin |
+| Associate Sound Designer | Christopher Cronin, Josh Samuels |
+| Costume Design | Ann Roth |
+| Hair & Makeup Design | Campbell Young Associates, Luc Verschueren |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Miriam Buether |
+| Sound Design | Fitz Patton |
 | costume designer | Ann Roth |
 | hair & makeup designer | Campbell Young Associates |
 | lighting designer | Brian MacDevitt |
@@ -320,6 +514,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Dylan Glen |
+| Associate Producer | Jillian Robbins, Tom Ishizuka |
+| Casting | Caparelliotis Casting |
+| Company Manager | Mike McLinden |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Press Representative | Jim Byk |
+| Producer | Barry Diller, Benjamin Lowy &amp; Adrian Salpeter, Candy Spelling, David Mirvish, Diana DiMenna, Eli Bush, Eric Falkenstein, Gabrielle Palitz, James L Nederlander, Jamie deRoy, Jason Blum, Jay Alix &amp; Una Jackman, John Gore Organization, Len Blavatnik, Patty Baker, Peter May, Richard Winkler, Rosalind Productions, Inc., Scott Rudin, Ted Snowdon, Universal Theatrical Group, Wendy Federman &amp; Heni Koenigsberg |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
 | general manager | Joey+Parnes+Productions |
@@ -327,7 +530,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | William Joseph Barnes |
+| Stage Manager | Lisa Buxbaum |
 
 ## Orchestra
 
@@ -335,7 +542,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| General Management | Joey+Parnes+Productions |
+| Playwright | Edward Albee |
+| Production Photographer | Brigitte Lacombe |
 
 ## Box Office
 
@@ -372,14 +583,10 @@ The play ends with A, B, and C debating about the happiest moment in their life.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

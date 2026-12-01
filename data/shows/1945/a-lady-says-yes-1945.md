@@ -262,6 +262,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Captain Desiri; Captain Gordon"
+      performer: "Pittman Corry"
+      person_id: "90240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Dr. Bartoli"
+      performer: "Jack Albertson"
+      person_id: "50041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosa; Third Nurse"
+      performer: "Blanche Grady"
+      person_id: "11787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmela"
+      performer: "Jackson Jordan"
+      person_id: "50852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Nurse; Francesca"
+      performer: "Helena LeBerthon"
+      person_id: "45742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Page Boy"
+      performer: "Francelia Schmidt"
+      person_id: "34520"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -274,10 +316,34 @@ people:
       role: "lyricist"
       name: "Stanley Adams"
       person_id: "100834"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ving Merlin"
+      person_id: "107503"
+    - department: "music"
+      role: "Composer"
+      name: "Fred Spielman"
+      person_id: "36644"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Gershwin"
+      person_id: "pbp-arthurgershwin"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stanley Adams"
+      person_id: "100834"
     - department: "direction"
       role: "choreographer"
       name: "Boots McKenna"
       person_id: "12468"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Boots McKenna"
+      person_id: "12468"
+    - department: "direction"
+      role: "Choreographer for Ballets"
+      name: "Natalie Kamarova"
+      person_id: "83823"
     - department: "design"
       role: "costume designer"
       name: "Lou Eisele"
@@ -290,6 +356,18 @@ people:
       role: "lighting designer"
       name: "William Thomas Evans"
       person_id: "111594"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lou Eisele"
+      person_id: "68881"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Thomas"
+      person_id: "111593"
   producers:
     - role: "producer (in association with)"
       name: "Clayton Ashley"
@@ -297,9 +375,16 @@ people:
     - role: "producer"
       name: "J J Shubert"
       person_id: "49550"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jackson Jordan"
+      person_id: "50852"
+      character: "Second Nurse"
 box_office:
   source: null
   first_week: null
@@ -362,6 +447,7 @@ sources:
 | --- | --- |
 | Opened | 1945-01-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-03-25 |
 | Performances | 87 |
 | Intermissions | 1 |
@@ -378,7 +464,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anthony Caufield | Arthur Maxwell |
+| Captain Desiri; Captain Gordon | Pittman Corry |
 | Captain Gordon | Pittman Corry |
+| Carmela | Jackson Jordan |
 | Christine | Christine Ayres |
 | Dancer | Susan Pearce |
 | Dancer | Albertina Horstmann |
@@ -392,13 +480,16 @@ No pre-Broadway engagement recorded.
 | Dancer | Lucas Aco |
 | Dancer | Madeleine Detry |
 | Dancer | Patricia Leith |
+| Dancer; Page Boy | Francelia Schmidt |
 | Doctor | Jack Albertson |
+| Doctor; Dr. Bartoli | Jack Albertson |
 | Dr. Gaspare | Earl McDonald |
 | Ensemble | Candace Montgomery |
 | Ensemble | Doris Brent |
 | Ensemble | Fredi Sears |
 | Ensemble | Jan Brooks |
 | First Nurse | Helena Le Berthon |
+| First Nurse; Francesca | Helena LeBerthon |
 | Ghisella | Carole Landis |
 | Hildegarde | Jacqueline Susann |
 | Isabella | Martha King |
@@ -407,6 +498,7 @@ No pre-Broadway engagement recorded.
 | Page Boy | Francelia Schmidt |
 | Pantaloon | Steve Mills |
 | Rosa | Blanche Grady |
+| Rosa; Third Nurse | Blanche Grady |
 | Scapino | Bobby Morris |
 | Second | Al Klein |
 | Second Nurse | Jackson Jordan |
@@ -417,10 +509,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Second Nurse | Jackson Jordan | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Gershwin, Fred Spielman |
+| Lyricist | Stanley Adams |
+| Musical Director | Ving Merlin |
 | composer | Fred Spielman |
 | lyricist | Stanley Adams |
 
@@ -428,12 +529,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Boots McKenna |
+| Choreographer for Ballets | Natalie Kamarova |
 | choreographer | Boots McKenna |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lou Eisele |
+| Lighting Design | William Thomas |
+| Scenic Design | Watson Barratt |
 | costume designer | Lou Eisele |
 | lighting designer | William Thomas Evans |
 | scenic designer | Watson Barratt |
@@ -442,6 +548,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert |
 | producer | J J Shubert |
 | producer (in association with) | Clayton Ashley |
 
@@ -457,6 +564,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Clayton Ashley |
+| Featured Songs | Bud Burton |
+| Produced in Association With | Clayton Ashley |
 | bookwriter | Clayton Ashley |
 
 ## Box Office

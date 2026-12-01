@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-03-24"
-  closing: null
+  closing: "1927-04-01"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "Greenwich Village Theatre"
       city: "New York"
       start: "1927-03-24"
-      end: null
+      end: "1927-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Maya"
+      performer: "Princess Almica"
+      person_id: "pbp-princessalmica"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Silver"
+      performer: "Frank De Silver"
+      person_id: "35369"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +136,15 @@ people:
       role: "director (staging)"
       name: "John D Williams"
       person_id: "57219"
+    - department: "direction"
+      role: "Staging"
+      name: "John D Williams"
+      person_id: "57219"
   producers:
     - role: "producer"
+      name: "Carl Reed"
+      person_id: "14362"
+    - role: "Producer"
       name: "Carl Reed"
       person_id: "14362"
   crew: []
@@ -162,7 +183,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +212,13 @@ sources:
 | --- | --- |
 | Opened | 1927-03-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-04-01 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Greenwich Village Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -213,7 +234,9 @@ No pre-Broadway engagement recorded.
 | Edith Brown | Flora Sheffield |
 | Francis Xavier O'Rourke | Louis Calhern |
 | Maya | Almica |
+| Maya | Princess Almica |
 | Old Native | Frank De Silver |
+| Old Silver | Frank De Silver |
 | Prince Hadi | Clay Clement |
 | Rev. Brown | William B Mack |
 | Shorty | Jack Veitch |
@@ -226,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John D Williams |
 | director (staging) | John D Williams |
 
 ## Design
@@ -244,6 +272,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Carl Reed |
 | producer | Carl Reed |
 
 ## Stage Crew
@@ -258,6 +287,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry L. Foster, Wynn Proctor |
 | playwright | Wynn Proctor |
 
 ## Box Office
@@ -278,7 +308,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

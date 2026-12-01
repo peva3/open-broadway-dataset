@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-04-02"
   opening: "1976-04-13"
   closing: "1976-05-01"
 counts:
-  previews: null
+  previews: 15
   performances: 10
   intermissions: 0
 runtime_minutes: null
@@ -156,14 +156,102 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Green; Premiere Announcer"
+      performer: "Joe Grifasi"
+      person_id: "56336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cutter"
+      performer: "Arthur Miller"
+      person_id: "7189"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Miss Crews"
+      performer: "Gwendolyn Brown"
+      person_id: "42430"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert Law"
+      performer: "Joe Grifasi"
+      person_id: "56336"
+      covers: null
+      start: null
+      end: null
+    - character: "Green"
+      performer: "David Harris"
+      person_id: "21819"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Carlyle Benson; Rosetti"
+      performer: "Jeffrey Jones"
+      person_id: "54310"
+      covers: null
+      start: null
+      end: null
+    - character: "Susie"
+      performer: "Ann McDonough"
+      person_id: "5353"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry Toms; Major Thompson"
+      performer: "Moultrie Patten"
+      person_id: "81989"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Friday"
+      performer: "Hansford Rowe"
+      person_id: "43138"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy"
+      performer: "Louise Stubbs"
+      person_id: "69633"
+      covers: null
+      start: null
+      end: null
+    - character: "Rodney Bevan; Slade"
+      performer: "Stuart Warmflash"
+      person_id: "101880"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "John Lithgow"
       person_id: "57989"
+    - department: "direction"
+      role: "Director"
+      name: "John Lithgow"
+      person_id: "57989"
+    - department: "direction"
+      role: "Film Sequences Director"
+      name: "John Lithgow"
+      person_id: "57989"
+    - department: "direction"
+      role: "Phoenix Theatre Executive Director"
+      name: "Marilyn S Miller"
+      person_id: "73876"
+    - department: "direction"
+      role: "Phoenix Theatre Producing Director"
+      name: "Daniel Freudenberger"
+      person_id: "20925"
     - department: "design"
       role: "costume designer"
       name: "Clifford Capone"
@@ -180,10 +268,33 @@ people:
       role: "hair designer"
       name: "Lyn Quiyou"
       person_id: "70367"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Clifford Capone"
+      person_id: "19063"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Rapkin"
+      person_id: "22182"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Phoenix Theatre"
+      person_id: "103864"
   crew:
     - role: "stage manager"
       name: "Jonathan Penzner"
@@ -191,6 +302,15 @@ people:
     - role: "production manager"
       name: "Robert Beard"
       person_id: "93751"
+    - role: "Production Manager"
+      name: "Robert Beard"
+      person_id: "93751"
+    - role: "Stage Manager"
+      name: "Jonathan Penzner"
+      person_id: "59176"
+    - role: "Stage Manager"
+      name: "Peter DeNicola"
+      person_id: "89106"
   orchestra: []
   replacements: []
 box_office:
@@ -222,11 +342,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -261,7 +378,8 @@ The set designs were by Arne Lundborg. The show was a critical and popular succe
 | Field | Value |
 | --- | --- |
 | Opened | 1976-04-13 |
-| Previewed from | — |
+| Previewed from | 1976-04-02 |
+| Previews | 15 |
 | Closed | 1976-05-01 |
 | Performances | 10 |
 | Intermissions | 0 |
@@ -277,8 +395,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cutter | Arthur Miller |
 | Cutter | "ii" Arthur Miller |
 | Green | Joe Grifasi |
+| Green; Premiere Announcer | Joe Grifasi |
 | Hospital Nurse | Louise Stubbs |
 | J. Carlyle Benson | Charles Kimbrough |
 | Larry Toms | Frederick Coffin |
@@ -300,22 +420,47 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Green | David Harris | Understudy/Swing |
+| J. Carlyle Benson; Rosetti | Jeffrey Jones | Understudy/Swing |
+| Larry Toms; Major Thompson | Moultrie Patten | Understudy/Swing |
+| Miss Crews | Gwendolyn Brown | Understudy/Swing |
+| Mr. Friday | Hansford Rowe | Understudy/Swing |
+| Peggy | Louise Stubbs | Understudy/Swing |
+| Robert Law | Joe Grifasi | Understudy/Swing |
+| Rodney Bevan; Slade | Stuart Warmflash | Understudy/Swing |
+| Susie | Ann McDonough | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Arthur Miller |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Lithgow |
+| Film Sequences Director | John Lithgow |
+| Phoenix Theatre Executive Director | Marilyn S Miller |
+| Phoenix Theatre Producing Director | Daniel Freudenberger |
 | director | John Lithgow |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Clifford Capone |
+| Hair Design | Lyn Quiyou |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
+| Sound Design | David Rapkin |
 | costume designer | Clifford Capone |
 | hair designer | Lyn Quiyou |
 | lighting designer | James Tilton |
@@ -325,6 +470,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Bonnie Golub |
+| General Manager | Marilyn S Miller |
+| Press Representative | Gifford / Wallace, Inc. |
+| Producer | The Phoenix Theatre |
 | advertising | Ash  LeDonne |
 | casting | Bonnie Golub |
 | general manager | Marilyn S Miller |
@@ -335,6 +485,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Robert Beard |
+| Stage Manager | Jonathan Penzner, Peter DeNicola |
 | production manager | Robert Beard |
 | stage manager | Jonathan Penzner |
 
@@ -346,6 +498,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Film Sequences Filmed and Edited | Steve Brand |
+| Film Sequences Produced In Association | Fluke Productions |
+| Film Sequences produced | David Fallon |
+| Writer | Bella Spewack, Sam Spewack |
 | playwright | Bella Spewack |
 
 ## Box Office
@@ -366,15 +522,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

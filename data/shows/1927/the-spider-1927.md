@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-03-22"
-  closing: null
+  closing: "1927-12-01"
 counts:
   previews: null
   performances: 319
@@ -22,7 +22,7 @@ venues:
     - name: "Chanin's 46th Street Theatre"
       city: "New York"
       start: "1927-03-22"
-      end: null
+      end: "1927-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Harry"
+      performer: "Edward Mann"
+      person_id: "28110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Inspector"
+      performer: "Thomas B Findlay"
+      person_id: "104344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Chocolate Cake-Eaters"
+      performer: "Lytell &amp; Fant"
+      person_id: "pbp-lytellampfant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Skating Marvels of the Century"
+      performer: "Mack &amp; La Rue"
+      person_id: "pbp-mackamplarue"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Manager"
+      performer: "William E Morris"
+      person_id: "110548"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,15 +262,33 @@ people:
       role: "composer (incidental music)"
       name: "Ray Perkins"
       person_id: "91595"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Ray Perkins"
+      person_id: "91595"
     - department: "direction"
       role: "director"
+      name: "Albert Lewis"
+      person_id: "2146"
+    - department: "direction"
+      role: "Director"
       name: "Albert Lewis"
       person_id: "2146"
     - department: "design"
       role: "scenic designer"
       name: "William Oden Waller"
       person_id: "111263"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Oden Waller"
+      person_id: "111263"
+  producers:
+    - role: "Producer"
+      name: "Albert Lewis"
+      person_id: "2146"
+    - role: "Producer"
+      name: "Sam H Harris"
+      person_id: "98098"
   crew:
     - role: "assistant stage manager"
       name: "Edw Mann"
@@ -243,8 +296,26 @@ people:
     - role: "stage manager"
       name: "Jack Kingsbury"
       person_id: "50384"
+    - role: "Stage Manager"
+      name: "Jack Kingsbury"
+      person_id: "50384"
+    - role: "Assistant Stage Manager"
+      name: "Edward Mann"
+      person_id: "28110"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Pathe News"
+      person_id: "pbp-pathenews"
+      character: "News Reel"
+    - role: "Replacement Performer"
+      name: "John O Hewitt"
+      person_id: "58266"
+      character: "The Electrician"
+    - role: "Replacement Performer"
+      name: "John F Morrissey"
+      person_id: "57420"
+      character: "The Sergeant"
 box_office:
   source: null
   first_week: null
@@ -278,7 +349,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -307,12 +377,13 @@ sources:
 | --- | --- |
 | Opened | 1927-03-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-12-01 |
 | Performances | 319 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Chanin's 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -328,6 +399,7 @@ No pre-Broadway engagement recorded.
 | Dick | Anton Ascher |
 | Estelle | Germaine Giroux |
 | Harry | Edw Mann |
+| Harry | Edward Mann |
 | Mrs. Wimbleton | Priscilla Knowles |
 | Officer Burke | Harry Phillippi |
 | Officer Burke | Henry Phillippi |
@@ -339,15 +411,19 @@ No pre-Broadway engagement recorded.
 | Officer Thornton | Clifford Stone |
 | Overture | Tivoli Theatre Orchestra |
 | The Chocolate Cake-Eaters | Lytell  Fant |
+| The Chocolate Cake-Eaters | Lytell &amp; Fant |
 | The Doctor | Arthur Stuart Hull |
 | The Girl | Eleanor Griffith |
 | The House Leader | Walter Travers |
+| The Inspector | Thomas B Findlay |
 | The Inspector | Thomas Findlay |
 | The Man | Donald MacKenzie |
+| The Manager | William E Morris |
 | The Manager | E. Morris |
 | The Reporter | Murray Alper |
 | The Sergeant | John O Hewitt |
 | The Skating Marvels of The Century | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| The Skating Marvels of the Century | Mack &amp; La Rue |
 | Tommy | H Yano |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -356,28 +432,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| News Reel | Pathe News | Replacement Performer |
+| The Electrician | John O Hewitt | Replacement Performer |
+| The Sergeant | John F Morrissey | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Ray Perkins |
 | composer (incidental music) | Ray Perkins |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Albert Lewis |
 | director | Albert Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | William Oden Waller |
 | scenic designer | William Oden Waller |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | J Frank Gibbons |
+| Press Representative | Alexander Yokel |
+| Producer | Albert Lewis, Sam H Harris |
 | business manager | J Frank Gibbons |
 | general press representative | Alex Yokel |
 
@@ -385,6 +475,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edward Mann |
+| Stage Manager | Jack Kingsbury |
 | assistant stage manager | Edw Mann |
 | stage manager | Jack Kingsbury |
 
@@ -396,6 +488,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Overture | Tivoli Theatre Orchestra |
+| Scenery Painting | William Oden Waller |
+| Writer | Fulton Oursler, Lowell Brentano |
 | playwright | Fulton Oursler |
 
 ## Box Office
@@ -416,7 +511,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

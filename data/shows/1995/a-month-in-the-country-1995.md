@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-04-04"
   opening: "1995-04-25"
   closing: "1995-06-10"
 counts:
-  previews: null
+  previews: 24
   performances: 55
   intermissions: 0
 runtime_minutes: null
@@ -163,7 +163,119 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ignaty Illyich Shpichelsky"
+      performer: "F Murray Abraham"
+      person_id: "33241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalia Petrovna"
+      performer: "Helen Mirren"
+      person_id: "45461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rakitin"
+      performer: "Ron Rifkin"
+      person_id: "95681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katia"
+      performer: "Patricia T. A. Ageheim"
+      person_id: "pbp-patriciataageheim"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yslaev"
+      performer: "Byron Jennings"
+      person_id: "13638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bolshintsov"
+      performer: "John Christopher Jones"
+      person_id: "57120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beliaev"
+      performer: "Alessandro Nivola"
+      person_id: "2438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shaaf"
+      performer: "Rocco Sisto"
+      person_id: "95228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Semyenovna Yslaeva"
+      performer: "Helen Stenborg"
+      person_id: "45616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kolia"
+      performer: "Benjamin N Ungar"
+      person_id: "9430"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Natalia Petrovna"
+      performer: "Suzanna Hay"
+      person_id: "102295"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Semyenovna Yslaeva"
+      performer: "Patricia Baxter"
+      person_id: "86921"
+      covers: null
+      start: null
+      end: null
+    - character: "Beliaev; Matvei"
+      performer: "Ezio Cutarelli"
+      person_id: "33114"
+      covers: null
+      start: null
+      end: null
+    - character: "Kolia"
+      performer: "Paul Dano"
+      person_id: "87536"
+      covers: null
+      start: null
+      end: null
+    - character: "Ignaty Illyich Shpichelsky; Rakitin; Yslaev"
+      performer: "Julian Gamble"
+      person_id: "61074"
+      covers: null
+      start: null
+      end: null
+    - character: "Katia; Verochka"
+      performer: "Jennifer Garner"
+      person_id: "54526"
+      covers: null
+      start: null
+      end: null
+    - character: "Bolshintsov; Shaaf"
+      performer: "Dan Moran"
+      person_id: "20709"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -179,6 +291,26 @@ people:
       role: "director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Planning and Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "lighting designer"
       name: "Brian Nason"
@@ -195,6 +327,22 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -202,6 +350,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Duncan C Weldon"
       person_id: "25925"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Charles Kindl"
@@ -209,6 +360,12 @@ people:
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "Production Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
   orchestra: []
   replacements: []
 box_office:
@@ -304,11 +461,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -346,7 +500,8 @@ A Month in the Country (Russian: Месяц в деревне, romanized: Mesiat
 | Field | Value |
 | --- | --- |
 | Opened | 1995-04-25 |
-| Previewed from | — |
+| Previewed from | 1995-04-04 |
+| Previews | 24 |
 | Closed | 1995-06-10 |
 | Performances | 55 |
 | Intermissions | 0 |
@@ -366,9 +521,15 @@ No pre-Broadway engagement recorded.
 | Aleksei Nikolaevich Belyaev | Alessandro Nivola |
 | Anna Semenovna | Helen Stenborg |
 | Anna Semenovna | Patricia Baxter |
+| Anna Semyenovna Yslaeva | Helen Stenborg |
 | Arkady Sergeich Islaev | Byron Jennings |
+| Beliaev | Alessandro Nivola |
+| Bolshintsov | John Christopher Jones |
 | Ignaty Illich Shpigelsky | F Murray Abraham |
+| Ignaty Illyich Shpichelsky | F Murray Abraham |
+| Katia | Patricia T. A. Ageheim |
 | Katya | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Kolia | Benjamin N Ungar |
 | Kolya | Paul F Dano |
 | Kolya | Benjamin N Ungar |
 | Lizaveta Bogdanovna | Gail Grate |
@@ -376,17 +537,33 @@ No pre-Broadway engagement recorded.
 | Matvei | Ezio Cutarelli |
 | Mikhailo Aleksandrovich Rakitin | Julian Gamble |
 | Mikhailo Aleksandrovich Rakitin | Ron Rifkin |
+| Natalia Petrovna | Helen Mirren |
 | Natalya Petrovna | Suzanna Hay |
 | Natalya Petrovna | Helen Mirren |
+| Rakitin | Ron Rifkin |
 | Schaaf | Rocco Sisto |
+| Shaaf | Rocco Sisto |
 | Verochka | Jennifer Garner |
 | Verochka | Kathryn Erbe |
+| Yslaev | Byron Jennings |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Semyenovna Yslaeva | Patricia Baxter | Understudy/Swing |
+| Beliaev; Matvei | Ezio Cutarelli | Understudy/Swing |
+| Bolshintsov; Shaaf | Dan Moran | Understudy/Swing |
+| Ignaty Illyich Shpichelsky; Rakitin; Yslaev | Julian Gamble | Understudy/Swing |
+| Katia; Verochka | Jennifer Garner | Understudy/Swing |
+| Kolia | Paul Dano | Understudy/Swing |
+| Natalia Petrovna | Suzanna Hay | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -396,6 +573,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Planning and Development | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
 | director | Scott Ellis |
 | roundabout director of marketing | David B Steffen |
 | roundabout director of planning and development | Julia C Levy |
@@ -404,6 +586,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Brian Nason |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Tony Meola |
 | costume designer | Jane Greenwood |
 | lighting designer | Brian Nason |
 | scenic designer | Santo Loquasto |
@@ -413,6 +599,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Casting | Pat McCorkle |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
@@ -425,6 +617,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jay Adler |
+| Stage Manager | Charles Kindl |
 | production stage manager | Jay Adler |
 | stage manager | Charles Kindl |
 
@@ -436,6 +630,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Duncan C Weldon |
+| Roundabout Artistic Associate | Jim Carnahan |
+| Translator | Richard Freeborn |
+| Writer | Ivan Sergeyevitch Turgenev |
 | playwright | Ivan Sergeyevitch Turgenev |
 | roundabout artistic associate | Jim Carnahan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -479,13 +677,9 @@ Rakitin struggles with his love for Natalya, and she wrestles with hers for Alek
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

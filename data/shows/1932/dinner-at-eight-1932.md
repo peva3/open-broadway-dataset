@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-22"
-  closing: null
+  closing: "1933-05-06"
 counts:
   previews: null
   performances: 232
@@ -22,7 +22,7 @@ venues:
     - name: "Music Box Theatre"
       city: "New York"
       start: "1932-10-22"
-      end: null
+      end: "1933-05-06"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Margaret Sullavan"
+      person_id: "72675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Wyatt"
+      person_id: "52810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Trowbridge"
+      person_id: "17065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bellboy"
+      performer: "Robert E Griffith"
+      person_id: "94023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Kane"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,12 +248,27 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "scenic designer"
       name: "Livingston Platt"
       person_id: "68124"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Livingston Platt"
+      person_id: "68124"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew:
@@ -228,72 +278,28 @@ people:
     - role: "general stage manager"
       name: "William McFadden"
       person_id: "111148"
+    - role: "General Stage Manager"
+      name: "William McFadden"
+      person_id: "111148"
+    - role: "Assistant Stage Manager"
+      name: "David M Pardoll"
+      person_id: "22017"
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2002-11-24"
-  last_week: "2003-01-26"
-  weeks: 10
-  total_gross: 2606844
-  total_attendance: 61990
-  total_performances: 45
-  average_ticket: 42.05
-  average_capacity_pct: 76.4
-  best_week: "2003-01-26"
-  best_week_gross: 365765
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2002-11-24"
-      gross: 28721
-      attendance: 647
-      capacity_pct: 59.41
-      performances: 0
-    - week: "2002-12-01"
-      gross: 192815
-      attendance: 4834
-      capacity_pct: 55.49
-      performances: 0
-    - week: "2002-12-08"
-      gross: 257665
-      attendance: 7684
-      capacity_pct: 88.2
-      performances: 0
-    - week: "2002-12-15"
-      gross: 259653
-      attendance: 7162
-      capacity_pct: 82.21
-      performances: 0
-    - week: "2002-12-22"
-      gross: 229143
-      attendance: 6059
-      capacity_pct: 69.55
-      performances: 5
-    - week: "2002-12-29"
-      gross: 286442
-      attendance: 5790
-      capacity_pct: 66.46
-      performances: 8
-    - week: "2003-01-05"
-      gross: 311409
-      attendance: 6674
-      capacity_pct: 76.61
-      performances: 8
-    - week: "2003-01-12"
-      gross: 336054
-      attendance: 7633
-      capacity_pct: 87.61
-      performances: 8
-    - week: "2003-01-19"
-      gross: 339177
-      attendance: 7562
-      capacity_pct: 86.8
-      performances: 8
-    - week: "2003-01-26"
-      gross: 365765
-      attendance: 7945
-      capacity_pct: 91.2
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Dinner at Eight (play)"
   url: "https://en.wikipedia.org/wiki/Dinner_at_Eight_%28play%29"
@@ -310,11 +316,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -332,9 +339,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Dinner at Eight
@@ -351,12 +355,13 @@ Dinner at Eight is a 1932 American play by George S. Kaufman and Edna Ferber. Th
 | --- | --- |
 | Opened | 1932-10-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-06 |
 | Performances | 232 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -377,6 +382,7 @@ No pre-Broadway engagement recorded.
 | Kitty Packard | Judith Wood |
 | Larry Renault | Conway Tearle |
 | Lucy Talbot | Olive Wyndham |
+| Max Kane | Sam Levene |
 | Max Kane | Samuel Levene |
 | Millicent Jordan | Ann Andrews |
 | Miss Alden | Ethel Intropidi |
@@ -388,15 +394,23 @@ No pre-Broadway engagement recorded.
 | Oliver Jordan | Malcolm Duncan |
 | Paula Jordan | Marguerite Churchill |
 | Ricci | Cesar Romero |
+| The Bellboy | Robert E Griffith |
 | The Bellboy | Robert Griffith |
 | The Waiter | James Seeley |
 | Tina | Janet Fox |
+| Unnamed role | Charles Trowbridge |
+| Unnamed role | Jane Wyatt |
+| Unnamed role | Margaret Sullavan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -406,18 +420,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Robert B Sinclair |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Norton |
+| Press Representative | John Peter Toohey |
+| Producer | Sam H Harris |
 | company manager | William G Norton |
 | press representative | John Peter Toohey |
 | producer | Sam H Harris |
@@ -426,6 +446,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David M Pardoll |
+| General Stage Manager | William McFadden |
 | assistant stage manager | David Pardoll |
 | general stage manager | William McFadden |
 
@@ -437,24 +459,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edna Ferber, George S Kaufman |
 | playwright | George S Kaufman |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 10 |
-| First report | 2002-11-24 |
-| Last report | 2003-01-26 |
-| Total gross | $2,606,844 |
-| Paid attendance | 61,990 |
-| Reported performances | 45 |
-| Average ticket | $42.05 |
-| Average capacity | 76.4% |
-| Best week | 2003-01-26 · $365,765 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -470,19 +480,18 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dinner at Eight (play)](https://en.wikipedia.org/wiki/Dinner_at_Eight_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

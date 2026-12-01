@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1941-10-29"
       end: "1943-03-20"
@@ -436,7 +436,286 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "José Ferrer"
+      person_id: "60417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Goodner"
+      person_id: "14726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phillip"
+      performer: "Henry Austin"
+      person_id: "45992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Todd"
+      performer: "Jane Ball"
+      person_id: "52470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sondra Barrett"
+      person_id: "100511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madge Hall; Vocalist"
+      performer: "Marguerite Benton"
+      person_id: "72917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Marcy; Vocalist"
+      performer: "Helen Bliss"
+      person_id: "45018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frances Tanner"
+      person_id: "pbp-francestanner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Fink"
+      performer: "Lois Bolton"
+      person_id: "68301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Maid; Guest"
+      performer: "Sally Bond"
+      person_id: "97895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jules"
+      performer: "Tony Caridi"
+      person_id: "105854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William; Selectee"
+      performer: "Garry Davis"
+      person_id: "37651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fred Nay"
+      person_id: "36568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sigana Earle; Guest"
+      performer: "Miriam Franklin"
+      person_id: "80397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly Wincor; Guest"
+      performer: "Marion Harvey"
+      person_id: "74085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna; Mrs. Wiggins"
+      performer: "Kalita Humphreys"
+      person_id: "61719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly Lee; Vocalist"
+      performer: "Janice Joyce"
+      person_id: "52989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Henry Clay Pigeon"
+      performer: "Fred Irving Lewis"
+      person_id: "36465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Walsh; Selectee"
+      performer: "Fred Nay"
+      person_id: "36568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muriel McGillicuddy"
+      performer: "Sunnie O'Dea"
+      person_id: "101991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Butler Hixson"
+      person_id: "pbp-butlerhixson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret Howard; Vocalist"
+      performer: "Beverly Whitney"
+      person_id: "10976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betty Gilpatrick"
+      person_id: "10610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Hilliard"
+      performer: "Jack Williams"
+      person_id: "90513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Peggy Carroll"
+      person_id: "88503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Pamela Clifford"
+      person_id: "86622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of Dance Team"
+      performer: "Billy Daniel"
+      person_id: "11494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Billie Dee"
+      person_id: "11366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selectee"
+      performer: "George Florence"
+      person_id: "38729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selectee"
+      performer: "Frank Ghegan"
+      person_id: "35482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tommy Gleason and His Royal Guards"
+      person_id: "pbp-tommygleasonandhisroyalguards"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Pat Likely"
+      person_id: "86819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Peggy Littlejohn"
+      person_id: "88611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selectee"
+      performer: "Mickey Moore"
+      person_id: "79495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Mary Ann Parker"
+      person_id: "75550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Marilynn Randels"
+      person_id: "73891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Renee Russell"
+      person_id: "92227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Jean Scott"
+      person_id: "53744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Zynaid Spencer"
+      person_id: "112662"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Maggie Watson"
+      performer: "Carol Channing"
+      person_id: "14687"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -448,6 +727,34 @@ people:
       role: "composer/lyricist (additional)"
       name: "Max Liebman"
       person_id: "77361"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Orchestration"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestration"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Edna Fox"
+      person_id: "pbp-ednafox"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lyn Murray"
+      person_id: "70363"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Carley Mills"
+      person_id: "pbp-carleymills"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar MacGregor"
@@ -456,12 +763,44 @@ people:
       role: "director (stage director)"
       name: "Harry Howell"
       person_id: "44065"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Harry Howell"
+      person_id: "44065"
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Charles Walters"
+      person_id: "17119"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
   producers:
     - role: "associate producer"
       name: "W Horace Schmidlapp"
       person_id: "108480"
+    - role: "Producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
+    - role: "Producer"
+      name: "Richard W Krakauer"
+      person_id: "93230"
+    - role: "Producer"
+      name: "W Horace Schmidlapp"
+      person_id: "108480"
   crew:
     - role: "stage manager"
+      name: "William Lilling"
+      person_id: "111077"
+    - role: "Stage Manager"
       name: "William Lilling"
       person_id: "111077"
   orchestra:
@@ -469,7 +808,79 @@ people:
       performer: "Carl Kent"
       person_id: "14318"
       chair: null
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Dorothy Bennett"
+      person_id: "24869"
+      character: "Guest"
+    - role: "Replacement Performer"
+      name: "Gene Cooke"
+      person_id: "37917"
+      character: "Guest"
+    - role: "Replacement Performer"
+      name: "Jane Ball"
+      person_id: "52470"
+      character: "Guest"
+    - role: "Replacement Performer"
+      name: "Kay Buckley"
+      person_id: "62814"
+      character: "Guest"
+    - role: "Replacement Performer"
+      name: "Mary Lou Reed"
+      person_id: "76006"
+      character: "Guest"
+    - role: "Replacement Performer"
+      name: "Peggy Ann Holmes"
+      person_id: "88474"
+      character: "Guest"
+    - role: "Replacement Performer"
+      name: "Muriel Brunzell"
+      person_id: "pbp-murielbrunzell"
+      character: "Guest"
+    - role: "Replacement Performer"
+      name: "Edward Hackett"
+      person_id: "27947"
+      character: "Selectee"
+    - role: "Replacement Performer"
+      name: "Fred Deming"
+      person_id: "36378"
+      character: "Selectee"
+    - role: "Replacement Performer"
+      name: "Gordon West"
+      person_id: "41369"
+      character: "Selectee"
+    - role: "Replacement Performer"
+      name: "Jack Baker"
+      person_id: "50059"
+      character: "Selectee"
+    - role: "Replacement Performer"
+      name: "Joe Wismak"
+      person_id: "56552"
+      character: "Selectee"
+    - role: "Replacement Performer"
+      name: "Phil Shaw"
+      person_id: "89626"
+      character: "Selectee"
+    - role: "Replacement Performer"
+      name: "Robert Evans"
+      person_id: "94070"
+      character: "Selectee"
+    - role: "Replacement Performer"
+      name: "Don O'Keefe"
+      person_id: "pbp-donokeefe"
+      character: "Selectee"
+    - role: "Replacement Performer"
+      name: "Betty Gilpatrick"
+      person_id: "10610"
+      character: "Vocalist"
+    - role: "Replacement Performer"
+      name: "May Muth"
+      person_id: "77741"
+      character: "Vocalist"
+    - role: "Replacement Performer"
+      name: "June Melville"
+      person_id: "pbp-junemelville"
+      character: "Vocalist"
 box_office:
   source: null
   first_week: null
@@ -499,11 +910,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -525,7 +934,7 @@ sources:
 
 # Let's Face It!
 
-*Original musical · opened 29 October 1941 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 29 October 1941 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -538,11 +947,12 @@ The 1941 Broadway and 1942 West End productions were successful, and a film vers
 | --- | --- |
 | Opened | 1941-10-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-03-20 |
 | Performances | 547 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -553,9 +963,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ann Todd | Jane Ball |
+| Anna; Mrs. Wiggins | Kalita Humphreys |
 | Another Maid | Sally Bond |
+| Another Maid; Guest | Sally Bond |
 | Cornelia Abigail Pigeon | Edith Meiser |
 | Dorothy Carlton | Helen Devlin |
+| Eddie Hilliard | Jack Williams |
 | Eddie Hilliard | Jack Williams |
 | Ensemble/Other Roles | Sunnie O'Dea |
 | Ensemble/Other Roles | Tony Caridi |
@@ -584,44 +998,107 @@ No pre-Broadway engagement recorded.
 | George Collister | James Todd |
 | Gloria Gunther | Betty Moran |
 | Guest | Sondra Barrett |
+| Guest | Zynaid Spencer |
+| Guest | Billie Dee |
 | Guest | Edith Turgell |
+| Guest | Jean Scott |
 | Guest | Jean Trybom |
+| Guest | Marilynn Randels |
+| Guest | Mary Ann Parker |
 | Guest | Miriam Franklin |
+| Guest | Pamela Clifford |
+| Guest | Pat Likely |
+| Guest | Peggy Carroll |
+| Guest | Peggy Littlejohn |
+| Guest | Renee Russell |
+| Helen Marcy; Vocalist | Helen Bliss |
 | Jean Blanchard | Nanette Fabray |
 | Jerry Walker | Danny Kaye |
+| Judge Henry Clay Pigeon | Fred Irving Lewis |
+| Jules | Tony Caridi |
 | Julian Watson | Joseph Macaulay |
 | Lieutenant Wiggins | Houston Richards |
+| Madge Hall; Vocalist | Marguerite Benton |
 | Maggie Watson | Carol Channing |
 | Maggie Watson | Eve Arden |
+| Margaret Howard; Vocalist | Beverly Whitney |
 | Master of Ceremonies | William Lilling |
+| Member of Dance Team | Billy Daniel |
 | Member of Dance Team | Mary Parker |
 | Molly Wincor | Marion Harvey |
+| Molly Wincor; Guest | Marion Harvey |
+| Mrs. Fink | Lois Bolton |
 | Mrs. Wiggins | Kalita Humphreys |
 | Mrs. Wigglesworth | Margie Evans |
+| Muriel McGillicuddy | Sunnie O'Dea |
 | Nancy Collister | Vivian Vance |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Tommy Gleason and His Royal Guards |
+| Phillip | Henry Austin |
 | Polly Lee | Janice Joyce |
+| Polly Lee; Vocalist | Janice Joyce |
+| Private Walsh; Selectee | Fred Nay |
 | Selectee | Dale Priest |
+| Selectee | Frank Ghegan |
 | Selectee | Garry Davis |
 | Selectee | George Deming |
+| Selectee | George Florence |
 | Selectee | Jack Riley |
 | Selectee | Joel Friend |
+| Selectee | Mickey Moore |
 | Selectee | Randolph Hughes |
+| Sigana Earle; Guest | Miriam Franklin |
+| Unnamed role | Sondra Barrett |
+| Unnamed role | Betty Gilpatrick |
+| Unnamed role | Carol Goodner |
+| Unnamed role | Fred Nay |
+| Unnamed role | José Ferrer |
+| Unnamed role | Butler Hixson |
+| Unnamed role | Frances Tanner |
 | Vocalist | Frances Williams |
 | Vocalist | Helen Bliss |
 | Vocalist | Lisa Rutherford |
+| William; Selectee | Garry Davis |
 | Winnie Potter | Mary Jane Walsh |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Maggie Watson | Carol Channing | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Guest | Dorothy Bennett | Replacement Performer |
+| Guest | Gene Cooke | Replacement Performer |
+| Guest | Jane Ball | Replacement Performer |
+| Guest | Kay Buckley | Replacement Performer |
+| Guest | Mary Lou Reed | Replacement Performer |
+| Guest | Peggy Ann Holmes | Replacement Performer |
+| Guest | Muriel Brunzell | Replacement Performer |
+| Selectee | Edward Hackett | Replacement Performer |
+| Selectee | Fred Deming | Replacement Performer |
+| Selectee | Gordon West | Replacement Performer |
+| Selectee | Jack Baker | Replacement Performer |
+| Selectee | Joe Wismak | Replacement Performer |
+| Selectee | Phil Shaw | Replacement Performer |
+| Selectee | Robert Evans | Replacement Performer |
+| Selectee | Don O'Keefe | Replacement Performer |
+| Vocalist | Betty Gilpatrick | Replacement Performer |
+| Vocalist | May Muth | Replacement Performer |
+| Vocalist | June Melville | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Max Meth |
+| Orchestration | Don Walker, Hans Spialek, Ted Royal |
+| Vocal Arrangements | Carley Mills, Edna Fox, Lyn Murray |
 | composer | Cole Porter |
 | composer/lyricist (additional) | Max Liebman |
 
@@ -629,17 +1106,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Charles Walters |
+| Stage Director | Harry Howell |
+| Staging | Edgar MacGregor |
 | director (stage director) | Harry Howell |
 | director (staging) | Edgar MacGregor |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | John Harkrider |
+| Scenic Design | Harry Horner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Thomas Barrows |
+| Business Manager | Ralph Kravette |
+| Press Representative | Karl N Bernstein |
+| Producer | Richard W Krakauer, Vinton Freedley, W Horace Schmidlapp |
 | associate press representative | Thomas Barrows |
 | associate producer | W Horace Schmidlapp |
 | business manager | Ralph Kravette |
@@ -649,6 +1136,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | William Lilling |
 | stage manager | William Lilling |
 
 ## Orchestra
@@ -661,6 +1149,12 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Numbers | Max Liebman, Sylvia Fine |
+| Book | Dorothy Fields, Herbert Fields |
+| Lyrics | Cole Porter |
+| Manager | Ralph Kravette |
+| Music | Cole Porter |
+| Technical Advisor | Edward Kook |
 | bookwriter | Herbert Fields |
 | technical advisor | E. F. Kook |
 | theatre operator | Select Operating Corporation |
@@ -684,13 +1178,12 @@ Three suspicious wives, Maggie Watson, Nancy Collister and Cornelia Pigeon, invi
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

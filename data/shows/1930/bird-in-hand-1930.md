@@ -101,8 +101,15 @@ people:
       role: "director (staging)"
       name: "John Drinkwater"
       person_id: "57312"
+    - department: "direction"
+      role: "Staging"
+      name: "John Drinkwater"
+      person_id: "57312"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -171,6 +178,7 @@ sources:
 | --- | --- |
 | Opened | 1930-11-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 65 |
 | Intermissions | 0 |
@@ -202,6 +210,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +222,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Drinkwater |
 | director (staging) | John Drinkwater |
 
 ## Design
@@ -220,6 +233,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -234,6 +248,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Drinkwater |
 | playwright | John Drinkwater |
 
 ## Box Office

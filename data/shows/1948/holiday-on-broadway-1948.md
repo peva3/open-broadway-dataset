@@ -45,6 +45,9 @@ people:
     - role: "producer"
       name: "Al Wilde"
       person_id: "1710"
+    - role: "Producer"
+      name: "Al Wilde"
+      person_id: "1710"
   crew: []
   orchestra: []
   replacements: []
@@ -110,6 +113,7 @@ sources:
 | --- | --- |
 | Opened | 1948-04-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-05-01 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -133,6 +137,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,6 +157,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Al Wilde |
 | producer | Al Wilde |
 
 ## Stage Crew

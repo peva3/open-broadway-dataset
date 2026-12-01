@@ -115,12 +115,26 @@ people:
       role: "director"
       name: "Luther Greene"
       person_id: "70249"
+    - department: "direction"
+      role: "Director"
+      name: "Luther Greene"
+      person_id: "70249"
     - department: "design"
       role: "scenic designer"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
   producers:
     - role: "producer"
+      name: "James Struthers"
+      person_id: "52187"
+    - role: "Producer"
+      name: "Luther Greene"
+      person_id: "70249"
+    - role: "Producer"
       name: "James Struthers"
       person_id: "52187"
   crew: []
@@ -188,6 +202,7 @@ sources:
 | --- | --- |
 | Opened | 1941-01-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-01-18 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -221,6 +236,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,18 +248,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Luther Greene |
 | director | Luther Greene |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | James Struthers, Luther Greene |
 | producer | James Struthers |
 
 ## Stage Crew
@@ -255,6 +277,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mignon G. Eberhart, Robert Wallsten |
 | playwright | Robert Wallsten |
 
 ## Box Office

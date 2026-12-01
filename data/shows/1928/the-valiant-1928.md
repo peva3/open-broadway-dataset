@@ -65,6 +65,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dan"
+      performer: "Charles D Yuro"
+      person_id: "16144"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,10 +80,20 @@ people:
       role: "director"
       name: "Philip Gross"
       person_id: "89730"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Gross"
+      person_id: "89730"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
+    - role: "Producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
+      name: "The Manhattan Little Theatre Club, Inc."
+      person_id: "pbp-themanhattanlittletheatreclubinc"
   crew: []
   orchestra: []
   replacements: []
@@ -151,6 +168,7 @@ The play was copyrighted in 1920 and first appeared in McClure's magazine in 192
 | --- | --- |
 | Opened | 1928-05-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-05-08 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -167,6 +185,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Dan | Charles D'Yuro |
+| Dan | Charles D Yuro |
 | Father Daly | Samuel Roland |
 | James Dyke | John H Brown |
 | Josephine Paris | Elise Maillard |
@@ -178,6 +197,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -186,6 +209,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Gross |
 | director | Philip Gross |
 
 ## Design
@@ -196,6 +220,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Manhattan Little Theatre Club, Inc., Walter Hartwig |
 | producer | Walter Hartwig |
 
 ## Stage Crew
@@ -210,6 +235,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Holworthy Hall, Robert Middlemass |
 | playwright | Robert Middlemass |
 
 ## Box Office

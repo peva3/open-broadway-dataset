@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-02-24"
   opening: "1987-03-15"
   closing: "1989-01-08"
 counts:
@@ -332,7 +332,333 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Red Caboose"
+      performer: "Barry Bernal"
+      person_id: "8510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Todd Lester"
+      person_id: "105241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buffy"
+      performer: "Jamie Chandler Torns"
+      person_id: "52339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorie Herndon"
+      person_id: "pbp-dorieherndon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lola Knox"
+      person_id: "68425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian Carmack"
+      person_id: "pbp-briancarmack"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ronny DeVito"
+      person_id: "95882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greaseball Gang; Rocky III"
+      performer: "Ronald Garza"
+      person_id: "95758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael O'Steen"
+      person_id: "79028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harold Yi"
+      person_id: "pbp-haroldyi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greaseball Gang; Rocky II"
+      performer: "Sean Grant"
+      person_id: "99136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keith Allen"
+      person_id: "pbp-keithallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ken Rose"
+      person_id: "pbp-kenrose"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danielle Burgio"
+      person_id: "pbp-danielleburgio"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flat-Top; Greaseball Gang"
+      performer: "Todd Lester"
+      person_id: "105241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bryan Batt"
+      person_id: "13289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stacia Goad"
+      person_id: "pbp-staciagoad"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greaseball Gang; Krupp"
+      performer: "Joey McKneely"
+      person_id: "56662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roger Kachel"
+      person_id: "pbp-rogerkachel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greaseball Gang; Purse"
+      performer: "Gordon Owens"
+      person_id: "41334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marvin Engran"
+      person_id: "75462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kimberly Blake"
+      person_id: "pbp-kimberlyblake"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Schiappa"
+      person_id: "58513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greaseball Gang; Rocky IV"
+      performer: "Angel Vargas"
+      person_id: "4933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of the Mother; Starlight Chorus"
+      performer: "Melanie Vaughan"
+      person_id: "78051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stacey Heinz"
+      person_id: "pbp-staceyheinz"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Electra; Purse; Rocky I; Rocky II; Rocky III; Rocky IV; Rusty"
+      performer: "Michael Demby Cain"
+      person_id: "79314"
+      covers: null
+      start: null
+      end: null
+    - character: "Ashley"
+      performer: "Jamie Chandler Torns"
+      person_id: "52339"
+      covers: null
+      start: null
+      end: null
+    - character: "Rocky III"
+      performer: "AC Ciulla"
+      person_id: "389"
+      covers: null
+      start: null
+      end: null
+    - character: "Electra"
+      performer: "Philip Clayton"
+      person_id: "89689"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobo; Espresso; Flat-Top; Greaseball; Hashamoto; Krupp; Prince of Wales; Red Caboose; Turnov; Weltschaft"
+      performer: "Mark Frawley"
+      person_id: "74633"
+      covers: null
+      start: null
+      end: null
+    - character: "Greaseball; Rocky I"
+      performer: "William Frey"
+      person_id: "110642"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobo; Dustin; Flat-Top; Krupp; Red Caboose; Weltschaft"
+      performer: "Anthony Galde"
+      person_id: "6170"
+      covers: null
+      start: null
+      end: null
+    - character: "Rusty"
+      performer: "Sean Grant"
+      person_id: "99136"
+      covers: null
+      start: null
+      end: null
+    - character: "Dustin"
+      performer: "D Michael Heath"
+      person_id: "20358"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle; Buffy; Joule; Pearl; Volta; Wrench"
+      performer: "Lola Knox"
+      person_id: "68425"
+      covers: null
+      start: null
+      end: null
+    - character: "Buffy"
+      performer: "Mary Ann Lamb"
+      person_id: "75541"
+      covers: null
+      start: null
+      end: null
+    - character: "Buffy; Dinah; Joule; Pearl; Volta; Wrench"
+      performer: "Christine Langner"
+      person_id: "17937"
+      covers: null
+      start: null
+      end: null
+    - character: "Red Caboose"
+      performer: "Todd Lester"
+      person_id: "105241"
+      covers: null
+      start: null
+      end: null
+    - character: "Greaseball"
+      performer: "Frank Mastrocola"
+      person_id: "35736"
+      covers: null
+      start: null
+      end: null
+    - character: "Dustin; Rusty"
+      performer: "Sean McDermott"
+      person_id: "99154"
+      covers: null
+      start: null
+      end: null
+    - character: "Flat-Top"
+      performer: "Joey McKneely"
+      person_id: "56662"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobo; Espresso; Hashamoto; Krupp; Prince of Wales; Turnov; Weltschaft"
+      performer: "Ron Morgan"
+      person_id: "95657"
+      covers: null
+      start: null
+      end: null
+    - character: "Electra"
+      performer: "Gordon Owens"
+      person_id: "41334"
+      covers: null
+      start: null
+      end: null
+    - character: "Dinah"
+      performer: "Nicole Picard"
+      person_id: "84793"
+      covers: null
+      start: null
+      end: null
+    - character: "Ashley; Belle; Joule; Wrench"
+      performer: "Amelia Prentice"
+      person_id: "4272"
+      covers: null
+      start: null
+      end: null
+    - character: "Poppa"
+      performer: "Danny Strayhorn"
+      person_id: "21210"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobo; Hashamoto; Krupp; Purse; Rocky II; Rocky III; Rocky IV; Turnov"
+      performer: "Dwight Toppin"
+      person_id: "25989"
+      covers: null
+      start: null
+      end: null
+    - character: "Electra; Espresso; Krupp; Poppa; Prince of Wales; Purse; Rocky I; Rocky II; Rocky IV"
+      performer: "Broderick Wilson"
+      person_id: "13050"
+      covers: null
+      start: null
+      end: null
+    - character: "Ashley; Volta"
+      performer: "Christina Youngman"
+      person_id: "17884"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -360,6 +686,30 @@ people:
       role: "lyricist"
       name: "Richard Stilgoe"
       person_id: "93172"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Caddick"
+      person_id: "21587"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Bogaev"
+      person_id: "87468"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Bogaev"
+      person_id: "87468"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Caddick"
+      person_id: "21587"
     - department: "direction"
       role: "choreographer"
       name: "Arlene Phillips"
@@ -372,6 +722,18 @@ people:
       role: "director"
       name: "Trevor Nunn"
       person_id: "106147"
+    - department: "direction"
+      role: "Director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "direction"
+      role: "Second Director"
+      name: "Dion McHugh"
+      person_id: "pbp-dionmchugh"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Arlene Phillips"
+      person_id: "6580"
     - department: "design"
       role: "wig designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -392,6 +754,50 @@ people:
       role: "sound designer"
       name: "Martin Levan"
       person_id: "75302"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Design"
+      name: "Martin Levan"
+      person_id: "75302"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Costume Design Associate"
+      name: "Ann Emonts"
+      person_id: "5261"
+    - department: "design"
+      role: "Lighting Design Associate"
+      name: "Rick Belzer"
+      person_id: "93311"
+    - department: "design"
+      role: "Scenic Design Assistant (London)"
+      name: "Sue Jenkinson DiAmico"
+      person_id: "101929"
+    - department: "design"
+      role: "Scenic Design Assistant (New York)"
+      name: "Peter David Gould"
+      person_id: "pbp-peterdavidgould"
+    - department: "design"
+      role: "Costume Design Assistant"
+      name: "Alison Todd"
+      person_id: "pbp-alisontodd"
+    - department: "design"
+      role: "Lighting Design Assistant"
+      name: "Debra Dumas"
+      person_id: "22729"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -405,6 +811,15 @@ people:
     - role: "producer"
       name: "Martin Starger"
       person_id: "75371"
+    - role: "Executive Producer"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Producer"
+      name: "Martin Starger"
+      person_id: "75371"
+    - role: "Producer"
+      name: "Lew Grade"
+      person_id: "pbp-lewgrade"
   crew:
     - role: "production stage manager"
       name: "Frank Hartenstein"
@@ -415,8 +830,71 @@ people:
     - role: "assistant stage manager"
       name: "Randall Whitescarver"
       person_id: "91308"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Stage Manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "Assistant Stage Manager"
+      name: "Randall Whitescarver"
+      person_id: "91308"
+    - role: "Assistant Stage Manager"
+      name: "Janet Friedman"
+      person_id: "pbp-janetfriedman"
+    - role: "Assistant Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+  orchestra:
+    - instrument: "Woodwinds"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kimberly Blake"
+      person_id: "pbp-kimberlyblake"
+      character: "Ashley; Buffy; Dinah"
+    - role: "Replacement Performer"
+      name: "Terri Homberg"
+      person_id: "103503"
+      character: "Ashley; Dinah; Wrench"
+    - role: "Replacement Performer"
+      name: "Bryan Batt"
+      person_id: "13289"
+      character: "Greaseball"
+    - role: "Replacement Performer"
+      name: "Ronny DeVito"
+      person_id: "95882"
+      character: "Greaseball"
+    - role: "Replacement Performer"
+      name: "Marvin Engran"
+      person_id: "75462"
+      character: "Krupp"
+    - role: "Replacement Performer"
+      name: "Michael O'Steen"
+      person_id: "79028"
+      character: "Red Caboose"
+    - role: "Replacement Performer"
+      name: "Roger Kachel"
+      person_id: "pbp-rogerkachel"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Marty Simpson"
+      person_id: "pbp-martysimpson"
+      character: "Swing; Ashley; Belle; Joule; Pearl; Volta; Wrench"
+    - role: "Replacement Performer"
+      name: "Dawn Marie Church"
+      person_id: "pbp-dawnmariechurch"
+      character: "Swing; Ashley; Buffy; Dinah; Joule; Volta; Wrench"
+    - role: "Replacement Performer"
+      name: "Janice Lorraine Holt"
+      person_id: "52992"
+      character: "Swing; Belle; Buffy; Joule; Pearl; Volta; Wrench"
+    - role: "Replacement Performer"
+      name: "Jennifer Prescott"
+      person_id: "54585"
+      character: "Swing; Buffy; Dinah; Joule; Pearl; Volta; Wrench"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-03-01"
@@ -1040,12 +1518,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1083,7 +1558,8 @@ Running for 7,409 performances in London, Starlight Express is the tenth-longest
 | Field | Value |
 | --- | --- |
 | Opened | 1987-03-15 |
-| Previewed from | — |
+| Previewed from | 1987-02-24 |
+| Previews | unknown |
 | Closed | 1989-01-08 |
 | Performances | 761 |
 | Intermissions | 1 |
@@ -1103,6 +1579,7 @@ No pre-Broadway engagement recorded.
 | Belle | Janet Williams Adderley |
 | Bobo | AC Ciulla |
 | Buffy | Jamie Beth Chandler |
+| Buffy | Jamie Chandler Torns |
 | Buffy | Janice Lorraine Holt |
 | Dinah | Christine Langner |
 | Dinah | Jane Krakowski |
@@ -1112,9 +1589,15 @@ No pre-Broadway engagement recorded.
 | Espresso | Philip Clayton |
 | Flat-Top | Todd Lester |
 | Flat-Top | Anthony Galde |
+| Flat-Top; Greaseball Gang | Todd Lester |
 | Greaseball | Robert Torti |
 | Greaseball Gang | Angel Vargas |
 | Greaseball Gang | Ronald Garza |
+| Greaseball Gang; Krupp | Joey McKneely |
+| Greaseball Gang; Purse | Gordon Owens |
+| Greaseball Gang; Rocky II | Sean Grant |
+| Greaseball Gang; Rocky III | Ronald Garza |
+| Greaseball Gang; Rocky IV | Angel Vargas |
 | Hashamoto | D Michael Heath |
 | Hashamoto | Dwight Toppin |
 | Joule | Nicole Picard |
@@ -1126,6 +1609,7 @@ No pre-Broadway engagement recorded.
 | Prince of Wales | Ron Morgan |
 | Prince of Wales | Sean McDermott |
 | Purse | Gordon Owens |
+| Red Caboose | Barry Bernal |
 | Red Caboose | Barry K Bernal |
 | Rocky I | Frank Mastrocola |
 | Rocky II | Sean Grant |
@@ -1136,7 +1620,25 @@ No pre-Broadway engagement recorded.
 | Starlight Chorus | Melanie Vaughan |
 | Starlight Chorus | Paul Binotto |
 | Turnov | William Frey |
+| Unnamed role | Todd Lester |
+| Unnamed role | Bryan Batt |
+| Unnamed role | John Schiappa |
+| Unnamed role | Lola Knox |
+| Unnamed role | Marvin Engran |
+| Unnamed role | Michael O'Steen |
+| Unnamed role | Ronny DeVito |
+| Unnamed role | Brian Carmack |
+| Unnamed role | Danielle Burgio |
+| Unnamed role | Dorie Herndon |
+| Unnamed role | Harold Yi |
+| Unnamed role | Keith Allen |
+| Unnamed role | Ken Rose |
+| Unnamed role | Kimberly Blake |
+| Unnamed role | Roger Kachel |
+| Unnamed role | Stacey Heinz |
+| Unnamed role | Stacia Goad |
 | Voice of the Boy | Braden Danner |
+| Voice of the Mother; Starlight Chorus | Melanie Vaughan |
 | Volta | Mary Ann Lamb |
 | Weltschaft | Mark Frawley |
 | Weltschaft | Michael Berglund |
@@ -1147,12 +1649,57 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ashley | Jamie Chandler Torns | Understudy/Swing |
+| Ashley; Belle; Joule; Wrench | Amelia Prentice | Understudy/Swing |
+| Ashley; Volta | Christina Youngman | Understudy/Swing |
+| Belle; Buffy; Joule; Pearl; Volta; Wrench | Lola Knox | Understudy/Swing |
+| Bobo; Dustin; Flat-Top; Krupp; Red Caboose; Weltschaft | Anthony Galde | Understudy/Swing |
+| Bobo; Espresso; Flat-Top; Greaseball; Hashamoto; Krupp; Prince of Wales; Red Caboose; Turnov; Weltschaft | Mark Frawley | Understudy/Swing |
+| Bobo; Espresso; Hashamoto; Krupp; Prince of Wales; Turnov; Weltschaft | Ron Morgan | Understudy/Swing |
+| Bobo; Hashamoto; Krupp; Purse; Rocky II; Rocky III; Rocky IV; Turnov | Dwight Toppin | Understudy/Swing |
+| Buffy | Mary Ann Lamb | Understudy/Swing |
+| Buffy; Dinah; Joule; Pearl; Volta; Wrench | Christine Langner | Understudy/Swing |
+| Dinah | Nicole Picard | Understudy/Swing |
+| Dustin | D Michael Heath | Understudy/Swing |
+| Dustin; Rusty | Sean McDermott | Understudy/Swing |
+| Electra | Gordon Owens | Understudy/Swing |
+| Electra | Philip Clayton | Understudy/Swing |
+| Electra; Espresso; Krupp; Poppa; Prince of Wales; Purse; Rocky I; Rocky II; Rocky IV | Broderick Wilson | Understudy/Swing |
+| Electra; Purse; Rocky I; Rocky II; Rocky III; Rocky IV; Rusty | Michael Demby Cain | Understudy/Swing |
+| Flat-Top | Joey McKneely | Understudy/Swing |
+| Greaseball | Frank Mastrocola | Understudy/Swing |
+| Greaseball; Rocky I | William Frey | Understudy/Swing |
+| Poppa | Danny Strayhorn | Understudy/Swing |
+| Red Caboose | Todd Lester | Understudy/Swing |
+| Rocky III | AC Ciulla | Understudy/Swing |
+| Rusty | Sean Grant | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ashley; Buffy; Dinah | Kimberly Blake | Replacement Performer |
+| Ashley; Dinah; Wrench | Terri Homberg | Replacement Performer |
+| Greaseball | Bryan Batt | Replacement Performer |
+| Greaseball | Ronny DeVito | Replacement Performer |
+| Krupp | Marvin Engran | Replacement Performer |
+| Red Caboose | Michael O'Steen | Replacement Performer |
+| Swing | Roger Kachel | Replacement Performer |
+| Swing; Ashley; Belle; Joule; Pearl; Volta; Wrench | Marty Simpson | Replacement Performer |
+| Swing; Ashley; Buffy; Dinah; Joule; Volta; Wrench | Dawn Marie Church | Replacement Performer |
+| Swing; Belle; Buffy; Joule; Pearl; Volta; Wrench | Janice Lorraine Holt | Replacement Performer |
+| Swing; Buffy; Dinah; Joule; Pearl; Volta; Wrench | Jennifer Prescott | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Paul Bogaev |
+| Music Orchestrations | Andrew Lloyd+Webber, David Cullen |
+| Musical Director | David Caddick, Paul Bogaev |
+| Musical Supervisor | David Caddick |
 | associate conductor | David Caddick |
 | composer | Andrew Lloyd+Webber |
 | conductor | Paul Bogaev |
@@ -1164,6 +1711,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Arlene Phillips |
+| Director | Trevor Nunn |
+| Second Director | Dion McHugh |
 | assistant to the choreographer | Ilse Challis |
 | choreographer | Arlene Phillips |
 | director | Trevor Nunn |
@@ -1172,6 +1722,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Napier |
+| Costume Design Assistant | Alison Todd |
+| Costume Design Associate | Ann Emonts |
+| Lighting Design | David Hersey |
+| Lighting Design Assistant | Debra Dumas |
+| Lighting Design Associate | Rick Belzer |
+| Scenic Design | John Napier |
+| Scenic Design Assistant (London) | Sue Jenkinson DiAmico |
+| Scenic Design Assistant (New York) | Peter David Gould |
+| Sound Design | Martin Levan |
+| Wig Design | Paul Huntley |
 | lighting designer | David Hersey |
 | poster designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Napier |
@@ -1182,6 +1743,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Roger Alan Gindi |
+| Executive Producer | Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Bill Evans |
+| Producer | Lew Grade, Martin Starger |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Roger Gindi |
@@ -1195,18 +1763,30 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Janet Friedman, Michael J Passaro, Randall Whitescarver |
+| Production Stage Manager | Frank Hartenstein |
+| Stage Manager | Perry Cline |
 | assistant stage manager | Randall Whitescarver |
 | production stage manager | Frank Hartenstein |
 | stage manager | Perry Cline |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Woodwinds | Edward Salkin |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Denny Shearer, James Walski |
+| Featuring songs with lyrics ("Engine of Love") | Peter Reeves |
+| Lyrics | Richard Stilgoe |
+| Music | Andrew Lloyd+Webber |
+| Originally produced in London | LW Entertainment |
+| Produced in association with | MCA Music Entertainment Group, Stage Promotions Ltd. &amp; Co., Weintraub Entertainment Group |
+| Technical Supervisor | Peter Fulbright |
 | dance captain | James Walski |
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Gerald Oestreicher |
@@ -1255,13 +1835,9 @@ This synopsis reflects the show as it was first produced, in the West End in 198
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

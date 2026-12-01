@@ -45,18 +45,39 @@ people:
       role: "director"
       name: "John Houseman"
       person_id: "57753"
+    - department: "direction"
+      role: "Director"
+      name: "John Houseman"
+      person_id: "57753"
     - department: "design"
       role: "lighting designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Scenic Design"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Lighting Design"
       name: "H R Poindexter"
       person_id: "42697"
   producers:
     - role: "producer"
       name: "Mike Merrick"
       person_id: "79616"
+    - role: "Producer"
+      name: "Mike Merrick"
+      person_id: "79616"
+    - role: "Producer"
+      name: "Don Gregory"
+      person_id: "23978"
   crew:
     - role: "stage manager"
       name: "Benny Baker"
       person_id: "9492"
+    - role: "Stage Manager"
+      name: "Bernie Baker"
+      person_id: "pbp-berniebaker"
   orchestra: []
   replacements: []
 box_office:
@@ -137,6 +158,7 @@ sources:
 | --- | --- |
 | Opened | 1975-03-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1975-03-22 |
 | Performances | 18 |
 | Intermissions | 0 |
@@ -160,6 +182,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -168,24 +194,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Houseman |
 | director | John Houseman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | H R Poindexter |
+| Scenic Design | H R Poindexter |
 | lighting designer | H R Poindexter |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Patricia Krawitz, Seymour Krawitz |
+| Producer | Don Gregory, Mike Merrick |
 | producer | Mike Merrick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Bernie Baker |
 | stage manager | Benny Baker |
 
 ## Orchestra
@@ -196,6 +228,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Clarence Darrow for the Defense" | Irving Stone |
+| Writer | David W Rintels |
 | playwright | David W Rintels |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-24"
-  closing: null
+  closing: "1929-11-01"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "Nora Bayes Theatre"
       city: "New York"
       start: "1929-10-24"
-      end: null
+      end: "1929-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -108,10 +108,17 @@ people:
       role: "director (staging)"
       name: "Victor Morley"
       person_id: "107212"
+    - department: "direction"
+      role: "Staging"
+      name: "Victor Morley"
+      person_id: "107212"
   producers:
     - role: "producer"
       name: "Inc. Y-Dna"
       person_id: "112196"
+    - role: "Producer"
+      name: "Y-DNA,  Inc"
+      person_id: "pbp-ydnainc"
   crew: []
   orchestra: []
   replacements: []
@@ -148,7 +155,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +184,13 @@ sources:
 | --- | --- |
 | Opened | 1929-10-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-01 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Nora Bayes Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Victor Morley |
 | director (staging) | Victor Morley |
 
 ## Design
@@ -228,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Y-DNA,  Inc |
 | producer | Inc. Y-Dna |
 
 ## Stage Crew
@@ -242,6 +255,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the Viennese of | Armin Friedmann, Louis Nertz |
+| Writer | Nat Reid |
 | playwright | Nat Reid |
 
 ## Box Office
@@ -262,7 +277,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

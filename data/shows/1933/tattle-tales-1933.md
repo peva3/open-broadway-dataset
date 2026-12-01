@@ -275,6 +275,146 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"The Mind Readers\" Performer; The Misses \"Tattle Tales\""
+      performer: "Jerry Archer"
+      person_id: "54880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Jig Saw Jamboree\" Performer; \"Sing American Tunes\" Performer; \"The First Spring Day\" Dancer; \"You Gotta Do Better Than That\" Performer"
+      performer: "Mary Barnett"
+      person_id: "75583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hasta Mañana (So This is Havana)\" Performer; \"Valse Moderniatsic\" Performer; Inspector of Transients"
+      performer: "Beauvell"
+      person_id: "pbp-beauvell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Jig Saw Jamboree\" Performer; \"Sing American Tunes\" Performer; \"The First Spring Day\" Dancer; \"You Gotta Do Better Than That\" Performer"
+      performer: "Les Clark"
+      person_id: "66598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hook & Eye No. 1; Information; Nathan Jackson"
+      performer: "Nick Copeland"
+      person_id: "84655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Meet Our Hero and Heavy\" Performer; Retired Time Table Folder; The Sneak"
+      performer: "Don Cumming"
+      person_id: "23935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Breaking Up a Rhythm\" Performer; \"Sing American Tunes\" Performer"
+      performer: "Dorothy Dell"
+      person_id: "25010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I'll Take an Option on You\" Performer; Specialty Performer"
+      performer: "Betty Doree"
+      person_id: "10569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Mind Readers\" Performer; Announcer; Casting Director; First Interviewer; Hon. Wilbur Peabody"
+      performer: "John Dyer"
+      person_id: "57336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid; The Misses \"Tattle Tales\""
+      performer: "Helen Eades"
+      person_id: "45155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Harlem Lullaby\" Performer; Dot LaMar; Jenny Grab"
+      performer: "Edith Evans"
+      person_id: "27058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Extra Man\" Performer; \"Hang Up Your Hat on Broadway\" Performer; \"I'll Take an Option on You\" Performer; \"Meet Our Hero and Heavy\" Performer; \"Still the Nervous Waltz\" Performer; \"The Nervous Waltz\" Performer; Col. Tapeapeek; The Abused"
+      performer: "Frank Fay"
+      person_id: "35447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hasta Mañana (So This is Havana)\" Performer; \"The First Spring Day\" Performer; Second Interviewer"
+      performer: "William Hargrave"
+      person_id: "110808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baggage Supervisor; Engine Co. No. 2; Sir Herbert Martin"
+      performer: "James T Mack"
+      person_id: "52201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Take; The Official Mr. \"Eh Eh\""
+      performer: "Ray Mayer"
+      person_id: "91577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madamme YO YO; Mrs. Strong"
+      performer: "Jane Morgan"
+      person_id: "52694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Still the Nervous Waltz\" Performer; \"The Nervous Waltz\" Performer; The Misses \"Tattle Tales\""
+      performer: "Evelyn Page"
+      person_id: "32971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Breaking Up a Rhythm\" Performer; \"Jig Saw Jamboree\" Performer; \"Percy With Perserverence\" Performer"
+      performer: "Lillian Reynolds"
+      person_id: "67514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herself; Kay Arnold"
+      performer: "Barbara Stanwyck"
+      person_id: "8396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hasta Manana (So This is Havana)\" Performer; \"Valse Moderniastic\" Performer; Mr.-Mrs. Lady"
+      performer: "Miss Tova"
+      person_id: "pbp-misstova"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -295,12 +435,43 @@ people:
       role: "lyricist"
       name: "William Walsh"
       person_id: "111675"
+    - department: "music"
+      role: "Musical Director"
+      name: "Arnold Johnson"
+      person_id: "6713"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Howard Jackson"
+      person_id: "47441"
+    - department: "music"
+      role: "Composer"
+      name: "Eddie Bienbryer"
+      person_id: "pbp-eddiebienbryer"
+    - department: "direction"
+      role: "Musical Numbers Staging"
+      name: "Danny Dare"
+      person_id: "21156"
+    - department: "direction"
+      role: "Musical Numbers Staging"
+      name: "John Lonergan"
+      person_id: "57998"
+    - department: "direction"
+      role: "Musical Numbers Staging"
+      name: "LeRoy Prinz"
+      person_id: "65462"
     - department: "design"
       role: "costume designer"
       name: "Elizabeth Zook"
       person_id: "29819"
+    - department: "design"
+      role: "Costume Design"
+      name: "Elizabeth Zook"
+      person_id: "29819"
   producers:
     - role: "producer"
+      name: "Frank Fay"
+      person_id: "35447"
+    - role: "Producer"
       name: "Frank Fay"
       person_id: "35447"
   crew: []
@@ -368,6 +539,7 @@ sources:
 | --- | --- |
 | Opened | 1933-06-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-06-24 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -384,21 +556,41 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Breaking Up a Rhythm" Performer | Dorothy Dell |
+| "Breaking Up a Rhythm" Performer; "Jig Saw Jamboree" Performer; "Percy With Perserverence" Performer | Lillian Reynolds |
+| "Breaking Up a Rhythm" Performer; "Sing American Tunes" Performer | Dorothy Dell |
+| "Extra Man" Performer; "Hang Up Your Hat on Broadway" Performer; "I'll Take an Option on You" Performer; "Meet Our Hero and Heavy" Performer; "Still the Nervous Waltz" Performer; "The Nervous Waltz" Performer; Col. Tapeapeek; The Abused | Frank Fay |
+| "Harlem Lullaby" Performer; Dot LaMar; Jenny Grab | Edith Evans |
+| "Hasta Manana (So This is Havana)" Performer; "Valse Moderniastic" Performer; Mr.-Mrs. Lady | Miss Tova |
+| "Hasta Mañana (So This is Havana)" Performer; "The First Spring Day" Performer; Second Interviewer | William Hargrave |
+| "Hasta Mañana (So This is Havana)" Performer; "Valse Moderniatsic" Performer; Inspector of Transients | Beauvell |
 | "I'll Take an Option on You" Performer | Betty Doree |
 | "I'll Take an Option on You" Performer | Frank Fay |
+| "I'll Take an Option on You" Performer; Specialty Performer | Betty Doree |
 | "Jig Saw Jamboree" Performer | Lillian Reynolds |
+| "Jig Saw Jamboree" Performer; "Sing American Tunes" Performer; "The First Spring Day" Dancer; "You Gotta Do Better Than That" Performer | Les Clark |
+| "Jig Saw Jamboree" Performer; "Sing American Tunes" Performer; "The First Spring Day" Dancer; "You Gotta Do Better Than That" Performer | Mary Barnett |
+| "Meet Our Hero and Heavy" Performer; Retired Time Table Folder; The Sneak | Don Cumming |
 | "Sing American Tunes" Performer | Les Clark |
 | "Sing American Tunes" Performer | Mary Barnett |
+| "Still the Nervous Waltz" Performer; "The Nervous Waltz" Performer; The Misses "Tattle Tales" | Evelyn Page |
 | "The First Spring Day" Performer | William Hargrave |
 | "The Mind Readers" Performer | Jerry Archer |
 | "The Mind Readers" Performer | John Dyer |
+| "The Mind Readers" Performer; Announcer; Casting Director; First Interviewer; Hon. Wilbur Peabody | John Dyer |
+| "The Mind Readers" Performer; The Misses "Tattle Tales" | Jerry Archer |
 | A Son of New Rochelle | Eddie Byrnbriar |
+| Baggage Supervisor; Engine Co. No. 2; Sir Herbert Martin | James T Mack |
 | Dot LaMar | Edith Evans |
 | Engine Co. No. 2 | James Mack |
+| Herself; Kay Arnold | Barbara Stanwyck |
+| Hook & Eye No. 1; Information; Nathan Jackson | Nick Copeland |
 | Kay Arnold | Barbara Stanwyck |
+| Madamme YO YO; Mrs. Strong | Jane Morgan |
+| Maid; The Misses "Tattle Tales" | Helen Eades |
 | Mr.-Mrs. Lady | Tova |
 | Mrs. Strong | Jane Morgan |
 | Nathan Jackson | Nick Copeland |
+| Officer Take; The Official Mr. "Eh Eh" | Ray Mayer |
 | The Misses "Tattle Tales" | Sylvia Schiller |
 | The Misses "Tattle Tales" | Betty Norton |
 | The Misses "Tattle Tales" | Beverly Royde |
@@ -425,10 +617,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Eddie Bienbryer |
+| Musical Director | Arnold Johnson |
+| Orchestrations | Howard Jackson |
 | composer | Edward Ward |
 | lyricist | William Walsh |
 | musical director | Arnold Johnson |
@@ -436,18 +635,22 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Numbers Staging | Danny Dare, John Lonergan, LeRoy Prinz |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Elizabeth Zook |
 | costume designer | Elizabeth Zook |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank Fay |
 | producer | Frank Fay |
 
 ## Stage Crew
@@ -462,6 +665,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Bernie Grossman, Dave Silverstein |
+| Entire Production Under the Supervision of | Frank Fay |
+| Lyrics | Edward Eliscu, Frank Fay, George Waggoner, Howard Jackson, Leo Robin, Willard Robison, William Walsh |
+| Music | Edward Ward, Howard Jackson, Ralph Rainger, Willard Robison |
+| Sketches | Frank Fay, Nick Copeland |
 | bookwriter | Frank Fay |
 
 ## Box Office

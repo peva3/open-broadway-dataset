@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1928-10-08"
       end: "1928-12-01"
@@ -485,6 +485,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gertrude; Ensemble"
+      performer: "Rita Crane"
+      person_id: "93460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Page; Ensemble"
+      performer: "Alan Crane"
+      person_id: "1791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scrams; Ensemble"
+      performer: "Alan Fox"
+      person_id: "pbp-alanfox"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Screeves; Ensemble"
+      performer: "Bob Hope"
+      person_id: "12031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary; Ensemble"
+      performer: "Jocelyn Lyle"
+      person_id: "56169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddie; Ensemble"
+      performer: "Fred Maye"
+      person_id: "36541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marigold; Ensemble"
+      performer: "Georgia Moore"
+      person_id: "39745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter; Ensemble"
+      performer: "Billy Neely"
+      person_id: "11588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grace Wright"
+      person_id: "pbp-gracewright"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -505,6 +568,14 @@ people:
       role: "lyricist"
       name: "Robert A Simon"
       person_id: "93670"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gene Salzer"
+      person_id: "38032"
+    - department: "music"
+      role: "Orchestration"
+      name: "Frank Black"
+      person_id: "35229"
     - department: "direction"
       role: "choreographer"
       name: "Earl Lindsay"
@@ -513,6 +584,14 @@ people:
       role: "director"
       name: "Edgar MacGregor"
       person_id: "26928"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Choreography"
+      name: "Earl Lindsey"
+      person_id: "26406"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -521,12 +600,31 @@ people:
       role: "scenic designer"
       name: "John Wenger"
       person_id: "58811"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
       name: "Lewis E Gensler"
       person_id: "67013"
+    - role: "Producer"
+      name: "Lewis E Gensler"
+      person_id: "67013"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Piano"
+      performer: "Constance Mering"
+      person_id: "pbp-constancemering"
+      chair: null
+    - instrument: "Piano"
+      performer: "Muriel Pollock"
+      person_id: "82978"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -563,7 +661,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -582,7 +679,7 @@ sources:
 
 # Ups-a Daisy
 
-*Unknown · opened 08 October 1928 at the Shubert Theatre (Broadway), New York*
+*Unknown · opened 08 October 1928 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -590,11 +687,12 @@ sources:
 | --- | --- |
 | Opened | 1928-10-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-12-01 |
 | Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -606,6 +704,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Pinky" Parks | Buster West |
+| A Page; Ensemble | Alan Crane |
 | Ambrose Wattle | George Pauncefort |
 | Ensemble | Sidney Kane |
 | Ensemble | Sybil Bursk |
@@ -654,22 +753,30 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Hartman |
 | Ensemble | Ruth Timmons |
 | Ensemble | Sam Bradley |
+| Ensemble | Grace Wright |
 | Ethel Billings | Luella Gear |
 | Fletcher | John West |
 | Freddie | Fred Maye |
+| Freddie; Ensemble | Fred Maye |
 | Gertrude | Rita Crane |
+| Gertrude; Ensemble | Rita Crane |
 | Irene | Mildred Tolle |
 | Jimmy Ridgeway | Russ Brown |
 | Lurline | Nell Kelly |
 | Madge Mallory | Joan Carter Waddell |
+| Marigold; Ensemble | Georgia Moore |
 | Mary | Jocelyn Lyle |
+| Mary; Ensemble | Jocelyn Lyle |
 | Montmorency Billings | William Kent |
 | Oskar | Joseph Caits |
 | Polly Mallory | Marie Saxon |
 | Roy Lindbrooke | Roy Royston |
 | Scrams | "iii" Alan Fox |
+| Scrams; Ensemble | Alan Fox |
+| Screeves; Ensemble | Bob Hope |
 | Sepp | Louis Caits |
 | Walter | Billy Neely |
+| Walter; Ensemble | Billy Neely |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -677,10 +784,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gene Salzer |
+| Orchestration | Frank Black |
 | composer | Lewis E Gensler |
 | lyricist | Robert A Simon |
 | musical director | Gene Salzer |
@@ -690,6 +803,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Earl Lindsey |
+| Director | Edgar MacGregor |
 | choreographer | Earl Lindsay |
 | director | Edgar MacGregor |
 
@@ -697,6 +812,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Scenic Design | John Wenger |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Wenger |
 
@@ -704,6 +821,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lewis E Gensler |
 | producer | Lewis E Gensler |
 
 ## Stage Crew
@@ -712,11 +830,18 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano | Constance Mering, Muriel Pollock |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Clifford Grey, Robert A Simon |
+| Lyrics | Clifford Grey, Robert A Simon |
+| Music | Lewis E Gensler |
+| Source Material (from the play) | Curt Kraatz |
 
 ## Box Office
 
@@ -738,7 +863,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

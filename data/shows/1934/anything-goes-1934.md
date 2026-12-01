@@ -19,15 +19,15 @@ counts:
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1934-11-21"
+      end: "1935-11-16"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Colonial Theatre"
-        city: "Boston"
-        start: "1934-11-21"
-        end: "1935-11-16"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -507,6 +507,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Benay Venuta"
+      person_id: "9355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Cameraman; Member of the Ritz Quartette"
+      performer: "Chet Bree"
+      person_id: "17568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Ritz Quartette; Reporter # 1"
+      performer: "Edward Delbridge"
+      person_id: "27813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Ritz Quartette; Second Cameraman"
+      performer: "Neal Evans"
+      person_id: "84010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Foursome"
+      performer: "Ray Johnson"
+      person_id: "91548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Alvin Quartette"
+      performer: "Richard Nealy"
+      person_id: "93002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Foursome"
+      performer: "Dwight Snyder"
+      person_id: "25987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Ritz Quartette; Steward"
+      performer: "William Stamm"
+      person_id: "111528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man # 2; Member of the Alvin Quartette"
+      performer: "John Walsh"
+      person_id: "58778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man # 1"
+      performer: "Harry Wilson"
+      person_id: "44523"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -527,6 +597,14 @@ people:
       role: "vocal music arranger"
       name: "Ray Johnson"
       person_id: "91548"
+    - department: "music"
+      role: "Music Arranger"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Ray Johnson"
+      person_id: "91548"
     - department: "direction"
       role: "director (stage director)"
       name: "Harry Howell"
@@ -543,6 +621,18 @@ people:
       role: "choreographer"
       name: "\"i\" Robert Alton"
       person_id: "93689"
+    - department: "direction"
+      role: "Staging"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Harry Howell"
+      person_id: "44065"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Isaac Benesch"
+      person_id: "48851"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -551,12 +641,22 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Inc. Vinton Freedley"
       person_id: "107519"
+    - role: "Producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
   crew:
     - role: "stage manager"
+      name: "Irvin Pincus"
+      person_id: "48710"
+    - role: "Stage Manager"
       name: "Irvin Pincus"
       person_id: "48710"
   orchestra: []
@@ -590,19 +690,16 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -620,7 +717,7 @@ sources:
 
 # Anything Goes
 
-*Original musical · opened 21 November 1934 at the Colonial Theatre, Boston*
+*Original musical · opened 21 November 1934 at the Alvin Theatre, New York*
 
 ## Summary
 
@@ -633,20 +730,17 @@ Since its November 21, 1934 debut at the Alvin Theatre (now known as the Neil Si
 | --- | --- |
 | Opened | 1934-11-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-11-16 |
 | Performances | 420 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Colonial Theatre | Boston | 1934-11-21 | 1935-11-16 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -663,7 +757,10 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Chief Officer | Houston Richards |
 | Ching | Richard Wang |
 | Elisha J. Whitney | Paul Everton |
+| First Cameraman; Member of the Ritz Quartette | Chet Bree |
 | First Federal Man | Harry Wilson |
+| G-Man # 1 | Harry Wilson |
+| G-Man # 2; Member of the Alvin Quartette | John Walsh |
 | Hope Harcourt | Bettina Hall |
 | Ling | Charlie Fang |
 | Little Boy | Billy Curtis |
@@ -671,10 +768,16 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Member of the Alvin Quartette | Stuart Fraser |
 | Member of the Alvin Quartette | David Glidden |
 | Member of the Alvin Quartette | John Walsh |
+| Member of the Alvin Quartette | Richard Nealy |
 | Member of the Foursome | Del Porter |
+| Member of the Foursome | Dwight Snyder |
 | Member of the Foursome | Marshall Smith |
+| Member of the Foursome | Ray Johnson |
 | Member of the Ritz Quartette | Chet Bree |
 | Member of the Ritz Quartette | Neal Evans |
+| Member of the Ritz Quartette; Reporter # 1 | Edward Delbridge |
+| Member of the Ritz Quartette; Second Cameraman | Neal Evans |
+| Member of the Ritz Quartette; Steward | William Stamm |
 | Moonface Martin | Victor Moore |
 | Mr. Swift | Maurice Elliott |
 | Mrs. Frick | Florence Earle |
@@ -720,6 +823,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | The Foursome | Dwight Snyder |
 | The Foursome | Ray Johnson |
 | The Ritz Quartet | Bill Stamm |
+| Unnamed role | Benay Venuta |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -727,10 +831,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements | Ray Johnson |
+| Music Arranger | Robert Russell Bennett |
 | composer | Cole Porter |
 | music arranger | Hans Spialek |
 | musical director | Earl Busby |
@@ -740,6 +850,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Director | Harry Howell |
+| Staging | Howard Lindsay |
+| Technical Director | Isaac Benesch |
 | choreographer | "i" Robert Alton |
 | director (stage director) | Harry Howell |
 | director (staging) | Howard Lindsay |
@@ -749,6 +862,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -756,6 +870,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Louis Loewenstein |
+| Press Representative | Karl N Bernstein |
+| Producer | Vinton Freedley |
 | general manager | Louis Loewenstein |
 | press representative | Karl N Bernstein |
 | producer | Inc. Vinton Freedley |
@@ -764,6 +881,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Irvin Pincus |
 | stage manager | Irvin Pincus |
 
 ## Orchestra
@@ -774,6 +892,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Guy Bolton, P G Wodehouse |
+| Dances and ensembles | Robert Alton |
+| Gowns | Jenkins |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Music Arrangements | Hans Spialek |
+| Revised Book | Howard Lindsay, Russel Crouse |
 | bookwriter | P G Wodehouse |
 | bookwriter (revised book (1987)) | John Weidman |
 | bookwriter (revised book) | Howard Lindsay |
@@ -798,16 +923,14 @@ Five versions of the libretto of Anything Goes exist: the original 1934 libretto
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

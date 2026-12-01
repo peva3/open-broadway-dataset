@@ -98,6 +98,14 @@ people:
       role: "musical director"
       name: "Victor Trucco"
       person_id: "107255"
+    - department: "music"
+      role: "Musical Director"
+      name: "Anton Coppola"
+      person_id: "6315"
+    - department: "music"
+      role: "Musical Director"
+      name: "Victor Trucco"
+      person_id: "107255"
     - department: "direction"
       role: "choreographer"
       name: "Lucien Prideaux"
@@ -106,6 +114,18 @@ people:
       role: "director (staging)"
       name: "Mario Valle"
       person_id: "73940"
+    - department: "direction"
+      role: "Staging"
+      name: "Mario Valle"
+      person_id: "73940"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lucien Prideaux"
+      person_id: "69804"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lydia Arlova"
+      person_id: "70282"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -113,6 +133,12 @@ people:
     - role: "producer"
       name: "Fortune Gallo"
       person_id: "34460"
+    - role: "Producer"
+      name: "Fortune Gallo"
+      person_id: "34460"
+    - role: "Original Producer"
+      name: "San Carlo Opera Co."
+      person_id: "pbp-sancarlooperaco"
   crew: []
   orchestra: []
   replacements: []
@@ -178,6 +204,7 @@ sources:
 | --- | --- |
 | Opened | 1947-04-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-05-03 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -208,10 +235,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Anton Coppola, Victor Trucco |
 | composer | Giacomo Puccini |
 | musical director | Victor Trucco |
 
@@ -219,6 +251,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Lucien Prideaux, Lydia Arlova |
+| Staging | Mario Valle |
 | choreographer | Lucien Prideaux |
 | director (staging) | Mario Valle |
 
@@ -230,6 +264,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | San Carlo Opera Co. |
+| Producer | Fortune Gallo |
 | producer | Fortune Gallo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

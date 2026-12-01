@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-03-23"
   opening: "1991-04-11"
   closing: "2001-01-28"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1991-04-11"
       end: "2001-01-28"
@@ -345,7 +345,719 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Francis Ruivivar"
+      person_id: "35077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joseph Foronda"
+      person_id: "59596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Herman Sebek"
+      person_id: "46843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Luoyong Wang"
+      person_id: "pbp-luoyongwang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Raul Aranas"
+      person_id: "91444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Muraoka"
+      person_id: "1892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lea Salonga"
+      person_id: "65479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Melinda Chua"
+      person_id: "pbp-melindachua"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rona Figueroa"
+      person_id: "95709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leila Florentino"
+      person_id: "pbp-leilaflorentino"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Paw"
+      person_id: "pbp-elizabethpaw"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Deedee Magno Hall"
+      person_id: "pbp-deedeemagnohall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joan Almedilla"
+      person_id: "pbp-joanalmedilla"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keith Byron Kirk"
+      person_id: "62965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Billy Porter"
+      person_id: "11600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles E Wallace"
+      person_id: "16238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "C.C. Brown"
+      person_id: "pbp-ccbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matthew Dickens"
+      person_id: "76681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Timothy Byron Blivens"
+      person_id: "pbp-timothybyronblivens"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Norm Lewis"
+      person_id: "85263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leonard Joseph"
+      person_id: "66399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Milton Craig Nealy"
+      person_id: "80065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Will Chase"
+      person_id: "109934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pat McRoberts"
+      person_id: "pbp-patmcroberts"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Capone"
+      person_id: "105853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric Kunze"
+      person_id: "pbp-erickunze"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Pecaro"
+      person_id: "18132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sean McDermott"
+      person_id: "99154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Flanigan"
+      person_id: "pbp-michaelflanigan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Bogart"
+      person_id: "76553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Lockyer"
+      person_id: "89301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tyley Ross"
+      person_id: "106354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jarrod Emick"
+      person_id: "53089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruthie Henshall"
+      person_id: "97515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Misty Cotton"
+      person_id: "pbp-mistycotton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Margaret Gates"
+      person_id: "pbp-margaretgates"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacquelyn Piro Donovan"
+      person_id: "pbp-jacquelynpirodonovan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Bodle"
+      person_id: "52485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Candese Marchese"
+      person_id: "pbp-candesemarchese"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anastasia Barzee"
+      person_id: "4482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lucy Vance"
+      person_id: "pbp-lucyvance"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kim [Alternate]"
+      performer: "Kamryn Loy"
+      person_id: "pbp-kamrynloy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chloe Stewart"
+      person_id: "pbp-chloestewart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emy Baysic"
+      person_id: "pbp-emybaysic"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kristine Remigio"
+      person_id: "pbp-kristineremigio"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Annette Calud"
+      person_id: "5967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roxanne Taga"
+      person_id: "pbp-roxannetaga"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex Lee Tano"
+      person_id: "pbp-alexleetano"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thuy"
+      performer: "Barry Bernal"
+      person_id: "8510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Juan P. Pineda"
+      person_id: "pbp-juanppineda"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Ma"
+      person_id: "pbp-jasonma"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael K Lee"
+      person_id: "78826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Welly Yang"
+      person_id: "pbp-wellyyang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edmund Nalzaro"
+      person_id: "pbp-edmundnalzaro"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Yancey Arias"
+      person_id: "112223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barman; Ensemble; Hustler; Soldier"
+      performer: "Zar Acayan"
+      person_id: "112522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barman; Ensemble; Soldier"
+      performer: "Alan Ariano"
+      person_id: "1750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Guard; Vietnamese Customer"
+      performer: "Tony C Avanti"
+      person_id: "105848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tam [Alternate]"
+      performer: "Brian R Baldomero"
+      person_id: "12933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Girl; Ensemble"
+      performer: "Raquel C Brown"
+      person_id: "91424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Girl; Ensemble"
+      performer: "Annette Calud"
+      person_id: "5967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Commissar; Ensemble; Vietnamese Customer"
+      performer: "Eric YL Chan"
+      person_id: "31290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gigi"
+      performer: "Marina Chapa"
+      person_id: "73899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Girl; Ensemble"
+      performer: "Mirla Criste"
+      person_id: "80457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Guard; Owner of the Moulin Rouge; Vietnamese Customer"
+      performer: "Francis J Cruz"
+      person_id: "35024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Yvette"
+      performer: "Imelda de+los+Reyes"
+      person_id: "48177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gibbons; Marine"
+      performer: "Paul Dobie"
+      person_id: "87560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dragon Acrobat; Ensemble; Marine"
+      performer: "Michael Gruber"
+      person_id: "78736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Yvonne"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mimi"
+      performer: "Sala Iwamatsu"
+      person_id: "97839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marine; Troy"
+      performer: "Leonard Joseph"
+      person_id: "66399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tam [Alternate]"
+      performer: "Philip Lyle Kong"
+      person_id: "pbp-philiplylekong"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dragon Acrobat; Ensemble; Vietnamese Customer"
+      performer: "Darren Lee"
+      person_id: "21328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barman; Ensemble; Hustler; Soldier"
+      performer: "Jason Ma"
+      person_id: "pbp-jasonma"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hustler; Marine; Soldier"
+      performer: "Paul Matsumoto"
+      person_id: "87821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Frye; Marine"
+      performer: "Sean McDermott"
+      person_id: "99154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marine; Shultz"
+      performer: "Thomas James O'Leary"
+      person_id: "pbp-thomasjamesoleary"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marine; Nolen"
+      performer: "Gordon Owens"
+      person_id: "41334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marine"
+      performer: "Christopher Pecaro"
+      person_id: "18132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Huston; Marine"
+      performer: "Matthew Pedersen"
+      person_id: "76751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marine"
+      performer: "Kris Phillips"
+      person_id: "64118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marine"
+      performer: "Billy Porter"
+      person_id: "11600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hustler; Soldier; Vietnamese Customer"
+      performer: "Ray Santos"
+      person_id: "91616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Girl; Ensemble"
+      performer: "Jade Kaiwalani Stice"
+      person_id: "51058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Girl; Ensemble"
+      performer: "Melanie Mariko Tojio"
+      person_id: "78044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antoine; Ensemble; Marine"
+      performer: "Alton Fitzgerald White"
+      person_id: "4057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dragon Acrobat; Ensemble; Hustler; Soldier; Vietnamese Customer"
+      performer: "Nephi Jay Wimmer"
+      person_id: "84418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marine; Reeves"
+      performer: "Bruce Winant"
+      person_id: "13268"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Sylvia Dohi"
+      person_id: "102640"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Henry Menendez"
+      person_id: "46275"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Marc Oka"
+      person_id: "72035"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Todd Zamarripa"
+      person_id: "pbp-toddzamarripa"
+      covers: null
+      start: null
+      end: null
+    - character: "The Engineer"
+      performer: "Paul Matsumoto"
+      person_id: "87821"
+      covers: null
+      start: null
+      end: null
+    - character: "The Engineer"
+      performer: "Tony C Avanti"
+      person_id: "105848"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim"
+      performer: "Annette Calud"
+      person_id: "5967"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim"
+      performer: "Imelda de+los+Reyes"
+      person_id: "48177"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim"
+      performer: "Melanie Mariko Tojio"
+      person_id: "78044"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Sean McDermott"
+      person_id: "99154"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Christopher Pecaro"
+      person_id: "18132"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Leonard Joseph"
+      person_id: "66399"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Alton Fitzgerald White"
+      person_id: "4057"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen"
+      performer: "Jane Bodle"
+      person_id: "52485"
+      covers: null
+      start: null
+      end: null
+    - character: "Thuy"
+      performer: "Zar Acayan"
+      person_id: "112522"
+      covers: null
+      start: null
+      end: null
+    - character: "Thuy"
+      performer: "Jason Ma"
+      person_id: "pbp-jasonma"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -369,6 +1081,62 @@ people:
       role: "orchestrator"
       name: "William D Brohn"
       person_id: "110457"
+    - department: "music"
+      role: "Musical Director"
+      name: "Edward G Robinson"
+      person_id: "27900"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jay Alger"
+      person_id: "pbp-jayalger"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Braden Toan"
+      person_id: "12593"
+    - department: "music"
+      role: "Conductor"
+      name: "Edward G Robinson"
+      person_id: "27900"
+    - department: "music"
+      role: "Conductor"
+      name: "Jay Alger"
+      person_id: "pbp-jayalger"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Braden Toan"
+      person_id: "12593"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Matthew Sklar"
+      person_id: "76775"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Deborah Hurwitz"
+      person_id: "22688"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Charles duChateau"
+      person_id: "17185"
+    - department: "music"
+      role: "Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Caddick"
+      person_id: "21587"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Robert Billig"
+      person_id: "93771"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bob Avian"
@@ -389,6 +1157,34 @@ people:
       role: "director"
       name: "Nicholas Hytner"
       person_id: "84579"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Hytner"
+      person_id: "84579"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Mitchell Lemsky"
+      person_id: "81201"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - department: "direction"
+      role: "Associate Choreographer (U.S.)"
+      name: "Jodi Moccia"
+      person_id: "56192"
+    - department: "direction"
+      role: "Associate Choreographer (U.K.)"
+      name: "Maggie Goodwin"
+      person_id: "pbp-maggiegoodwin"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Fred Hanson"
+      person_id: "36433"
     - department: "design"
       role: "costume designer"
       name: "Andreane Neofitou"
@@ -425,6 +1221,74 @@ people:
       role: "associate lighting designer"
       name: "Ted Mather"
       person_id: "103246"
+    - department: "design"
+      role: "Costume Design"
+      name: "Andreane Neofitou"
+      person_id: "4607"
+    - department: "design"
+      role: "Costume Design"
+      name: "Suzy Benzinger"
+      person_id: "102414"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Design"
+      name: "Andrew Bruce"
+      person_id: "4658"
+    - department: "design"
+      role: "Make-Up Coordinator"
+      name: "Chris Evans"
+      person_id: "17701"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Peter David Gould"
+      person_id: "pbp-peterdavidgould"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Benedict Hilliard"
+      person_id: "9359"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "John Glaser"
+      person_id: "57560"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Stephen McCabe"
+      person_id: "pbp-stephenmccabe"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Raymond Huessy"
+      person_id: "91724"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Keith Gonzales"
+      person_id: "62978"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Dana Kenn"
+      person_id: "20795"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Gregory Cohen"
+      person_id: "41955"
   producers:
     - role: "producer"
       name: "Cameron Mackintosh"
@@ -432,6 +1296,24 @@ people:
     - role: "associate producer"
       name: "Martin McCallum"
       person_id: "75315"
+    - role: "Executive Producer"
+      name: "Mitchell Lemsky"
+      person_id: "81201"
+    - role: "Executive Producer"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Producer"
+      name: "Cameron Mackintosh"
+      person_id: "14047"
+    - role: "Associate Producer"
+      name: "Martin McCallum"
+      person_id: "75315"
+    - role: "Executive Producer"
+      name: "Richard Jay Alexander"
+      person_id: "92855"
+    - role: "Executive Producer"
+      name: "Fred Hanson"
+      person_id: "36433"
   crew:
     - role: "production stage manager"
       name: "Fred Hanson"
@@ -439,6 +1321,33 @@ people:
     - role: "stage manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "Production Stage Manager"
+      name: "Fred Hanson"
+      person_id: "36433"
+    - role: "Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+    - role: "Stage Manager"
+      name: "Tom Capps"
+      person_id: "105321"
+    - role: "Technical Production Manager"
+      name: "John H. Paull, III"
+      person_id: "pbp-johnhpaulliii"
+    - role: "Technical Production Managers"
+      name: "Jake Bell"
+      person_id: "51083"
+    - role: "Production Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+    - role: "Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Stage Manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
   orchestra:
     - instrument: "oboe/english horn"
       performer: "Blair Tindall"
@@ -516,7 +1425,511 @@ people:
       performer: "Timothy Malosh"
       person_id: "105081"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Joshua Rosenblum"
+      person_id: "60370"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Braden Toan"
+      person_id: "12593"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Louann Montesi"
+      person_id: "pbp-louannmontesi"
+      chair: null
+    - instrument: "Bamboo Flutes/Flute/Piccolo"
+      performer: "David Weiss"
+      person_id: "22413"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Arbo"
+      person_id: "56780"
+      chair: null
+    - instrument: "Bass"
+      performer: "Douglas Romoff"
+      person_id: "25739"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "John Hahn"
+      person_id: "57635"
+      chair: null
+    - instrument: "Cello"
+      performer: "Julie Green"
+      person_id: "61178"
+      chair: null
+    - instrument: "Cello"
+      performer: "David Bakamjian"
+      person_id: "pbp-davidbakamjian"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Lino Gomez"
+      person_id: "67887"
+      chair: null
+    - instrument: "Clarinet/Saxophone"
+      performer: "Salvatore Spicola"
+      person_id: "98020"
+      chair: null
+    - instrument: "Flute/Piccolo"
+      performer: "Timothy Malosh"
+      person_id: "105081"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Russell Rizner"
+      person_id: "96994"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Daniel Culpepper"
+      person_id: "20887"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Doug Quinn"
+      person_id: "25604"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Peter Calandra"
+      person_id: "89054"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Blair Tindall"
+      person_id: "11699"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Michael Hinton"
+      person_id: "78766"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Howard Joines"
+      person_id: "47447"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jack Gale"
+      person_id: "50255"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Anthony Gorruso"
+      person_id: "6172"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Richard Henly"
+      person_id: "92811"
+      chair: null
+    - instrument: "Viola"
+      performer: "Mitsue Takayama"
+      person_id: "81217"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ming Yeh"
+      person_id: "80253"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sandra Billingslea"
+      person_id: "pbp-sandrabillingslea"
+      chair: null
+    - instrument: "Violin"
+      performer: "Nicholas Milton"
+      person_id: "pbp-nicholasmilton"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Bamboo Flutes/Flute/Piccolo"
+      performer: "Paula Bing"
+      person_id: "88117"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "Dean Plank"
+      person_id: "22588"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Jerry W Peel"
+      person_id: "55043"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Patrick Milando"
+      person_id: "87235"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Lynne Cohen"
+      person_id: "70493"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Keith Crupi"
+      person_id: "pbp-keithcrupi"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jane Bodle"
+      person_id: "52485"
+      character: "Army Nurse"
+    - role: "Replacement Performer"
+      name: "Lucy Vance"
+      person_id: "pbp-lucyvance"
+      character: "Army Nurse"
+    - role: "Replacement Performer"
+      name: "Andrea Rivette"
+      person_id: "pbp-andrearivette"
+      character: "Army Nurse; Ellen"
+    - role: "Replacement Performer"
+      name: "Stephanie Douglas"
+      person_id: "pbp-stephaniedouglas"
+      character: "Army Nurse; Ellen"
+    - role: "Replacement Performer"
+      name: "Jason Ma"
+      person_id: "pbp-jasonma"
+      character: "Assistant Commissar; Vietnamese Customer; Swing"
+    - role: "Replacement Performer"
+      name: "Franne Calma"
+      person_id: "36233"
+      character: "Bar Girl"
+    - role: "Replacement Performer"
+      name: "Lisa Yuen"
+      person_id: "68066"
+      character: "Bar Girl"
+    - role: "Replacement Performer"
+      name: "MaryAnn Hu"
+      person_id: "76367"
+      character: "Bar Girl"
+    - role: "Replacement Performer"
+      name: "Cristina Ablaza"
+      person_id: "pbp-cristinaablaza"
+      character: "Bar Girl"
+    - role: "Replacement Performer"
+      name: "Luzviminda Lor"
+      person_id: "pbp-luzvimindalor"
+      character: "Bar Girl"
+    - role: "Replacement Performer"
+      name: "Roxanne Taga"
+      person_id: "pbp-roxannetaga"
+      character: "Bar Girl"
+    - role: "Replacement Performer"
+      name: "Michelle Nigalan"
+      person_id: "79440"
+      character: "Bar Girl; Kim"
+    - role: "Replacement Performer"
+      name: "Elizabeth Paw"
+      person_id: "pbp-elizabethpaw"
+      character: "Bar Girl; Kim"
+    - role: "Replacement Performer"
+      name: "Susan Ancheta"
+      person_id: "102022"
+      character: "Bar Girl; Mimi"
+    - role: "Replacement Performer"
+      name: "Emy Baysic"
+      person_id: "pbp-emybaysic"
+      character: "Bar Girl; Swing; Kim"
+    - role: "Replacement Performer"
+      name: "Eric YL Chan"
+      person_id: "31290"
+      character: "Barman; Hustler"
+    - role: "Replacement Performer"
+      name: "Ming Lee"
+      person_id: "80251"
+      character: "Barman; Soldier; The Engineer"
+    - role: "Replacement Performer"
+      name: "Rusty Reynolds"
+      person_id: "97020"
+      character: "Bucky; Marine"
+    - role: "Replacement Performer"
+      name: "Paul Canaan"
+      person_id: "87499"
+      character: "Doc; Marine"
+    - role: "Replacement Performer"
+      name: "Erik Bates"
+      person_id: "pbp-erikbates"
+      character: "Doc; Marine; Chris"
+    - role: "Replacement Performer"
+      name: "Jim Berkley Harrison"
+      person_id: "pbp-jimberkleyharrison"
+      character: "Dragon Acrobat; Ensemble"
+    - role: "Replacement Performer"
+      name: "Buddy Casimano"
+      person_id: "pbp-buddycasimano"
+      character: "Dragon Acrobat; Huston; Marine"
+    - role: "Replacement Performer"
+      name: "Steve Geary"
+      person_id: "101515"
+      character: "Dragon Acrobat; Marine"
+    - role: "Replacement Performer"
+      name: "J. T. Moye"
+      person_id: "pbp-jtmoye"
+      character: "Dragon Acrobat; Marine"
+    - role: "Replacement Performer"
+      name: "Robert Weber"
+      person_id: "pbp-robertweber"
+      character: "Dragon Acrobat; Marine"
+    - role: "Replacement Performer"
+      name: "Blake Riley"
+      person_id: "pbp-blakeriley"
+      character: "Dragon Acrobat; Marine; Swing"
+    - role: "Replacement Performer"
+      name: "Darrell Autor"
+      person_id: "pbp-darrellautor"
+      character: "Dragon Acrobat; Soldier; Vietnamese Customer"
+    - role: "Replacement Performer"
+      name: "Jade Kaiwalani Stice"
+      person_id: "51058"
+      character: "Ellen"
+    - role: "Replacement Performer"
+      name: "Tito Abeleda"
+      person_id: "105165"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jenni Padua"
+      person_id: "pbp-jennipadua"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Robert Bartley"
+      person_id: "pbp-robertbartley"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Stephanie Bast"
+      person_id: "101119"
+      character: "Ensemble; Bar Girl"
+    - role: "Replacement Performer"
+      name: "Devanand N Janki"
+      person_id: "23197"
+      character: "Ensemble; Guard; Hustler; Soldier; Vietnamese Customer; Thuy"
+    - role: "Replacement Performer"
+      name: "Frank Baiocchi"
+      person_id: "pbp-frankbaiocchi"
+      character: "Frye; Marine; Chris"
+    - role: "Replacement Performer"
+      name: "Roger Seyer"
+      person_id: "pbp-rogerseyer"
+      character: "Gibbons; Marine"
+    - role: "Replacement Performer"
+      name: "Ronald \"Cadet\" Bastine"
+      person_id: "pbp-ronaldcadetbastine"
+      character: "Gibbons; Marine"
+    - role: "Replacement Performer"
+      name: "Emily Hsu"
+      person_id: "30721"
+      character: "Gigi"
+    - role: "Replacement Performer"
+      name: "Sala Iwamatsu"
+      person_id: "97839"
+      character: "Gigi"
+    - role: "Replacement Performer"
+      name: "Charlene Carabeo"
+      person_id: "pbp-charlenecarabeo"
+      character: "Gigi"
+    - role: "Replacement Performer"
+      name: "Juan P. Pineda"
+      person_id: "pbp-juanppineda"
+      character: "Guard; Soldier; Vietnamese Customer; Thuy"
+    - role: "Replacement Performer"
+      name: "Norman Wendall Kauahi"
+      person_id: "85521"
+      character: "Hustler; Marine; Soldier; The Engineer"
+    - role: "Replacement Performer"
+      name: "Evan D'Angeles"
+      person_id: "32699"
+      character: "Hustler; Soldier; Vietnamese Customer"
+    - role: "Replacement Performer"
+      name: "Robert Tatad"
+      person_id: "94880"
+      character: "Hustler; Soldier; Vietnamese Customer"
+    - role: "Replacement Performer"
+      name: "Glenn Sabalza"
+      person_id: "pbp-glennsabalza"
+      character: "Hustler; Soldier; Vietnamese Customer"
+    - role: "Replacement Performer"
+      name: "Thomas C. Kouo"
+      person_id: "pbp-thomasckouo"
+      character: "Hustler; Soldier; Vietnamese Customer; Thuy"
+    - role: "Replacement Performer"
+      name: "Andrew Driscoll"
+      person_id: "pbp-andrewdriscoll"
+      character: "Huston; Marine"
+    - role: "Replacement Performer"
+      name: "Christopher F Davis"
+      person_id: "18066"
+      character: "Marine"
+    - role: "Replacement Performer"
+      name: "Raymond Patterson"
+      person_id: "91779"
+      character: "Marine"
+    - role: "Replacement Performer"
+      name: "Brad Sharp"
+      person_id: "pbp-bradsharp"
+      character: "Marine"
+    - role: "Replacement Performer"
+      name: "Clifton Hall"
+      person_id: "pbp-cliftonhall"
+      character: "Marine"
+    - role: "Replacement Performer"
+      name: "Curtiss I' Cook"
+      person_id: "pbp-curtissicook"
+      character: "Marine"
+    - role: "Replacement Performer"
+      name: "Kurt Andrew Hansen"
+      person_id: "pbp-kurtandrewhansen"
+      character: "Marine"
+    - role: "Replacement Performer"
+      name: "Jeff Reid"
+      person_id: "pbp-jeffreid"
+      character: "Marine; John"
+    - role: "Replacement Performer"
+      name: "Donnell Aarone"
+      person_id: "pbp-donnellaarone"
+      character: "Marine; Nolen; John"
+    - role: "Replacement Performer"
+      name: "Craig Bennett"
+      person_id: "19952"
+      character: "Marine; Reeves"
+    - role: "Replacement Performer"
+      name: "Tony Capone"
+      person_id: "105853"
+      character: "Marine; Reeves; Chris"
+    - role: "Replacement Performer"
+      name: "Stephen Tewksbury"
+      person_id: "pbp-stephentewksbury"
+      character: "Marine; Shultz; Chris"
+    - role: "Replacement Performer"
+      name: "Frank Wright II"
+      person_id: "36108"
+      character: "Marine; Troy; John"
+    - role: "Replacement Performer"
+      name: "Thos Shipley"
+      person_id: "pbp-thosshipley"
+      character: "Marine; Troy; John"
+    - role: "Replacement Performer"
+      name: "Zoie Lam"
+      person_id: "112625"
+      character: "Mimi"
+    - role: "Replacement Performer"
+      name: "Karl Christian"
+      person_id: "61885"
+      character: "Performer; Swing"
+    - role: "Replacement Performer"
+      name: "Kevin McCready"
+      person_id: "63679"
+      character: "Shultz"
+    - role: "Replacement Performer"
+      name: "Francis J Cruz"
+      person_id: "35024"
+      character: "Soldier"
+    - role: "Replacement Performer"
+      name: "Justin Bohon"
+      person_id: "61558"
+      character: "Soldier"
+    - role: "Replacement Performer"
+      name: "Tina Horii"
+      person_id: "105128"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Howard Kaye"
+      person_id: "47451"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jeff Siebert"
+      person_id: "54224"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Paul Dobie"
+      person_id: "87560"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Shawn Ku"
+      person_id: "99589"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Richard Bassin"
+      person_id: "pbp-richardbassin"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Samuel T. Gerongco"
+      person_id: "pbp-samueltgerongco"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Philipp Lee Carabuena"
+      person_id: "89880"
+      character: "Tam"
+    - role: "Replacement Performer"
+      name: "Ambrose Eng"
+      person_id: "pbp-ambroseeng"
+      character: "Tam"
+    - role: "Replacement Performer"
+      name: "Andrew Goon"
+      person_id: "pbp-andrewgoon"
+      character: "Tam"
+    - role: "Replacement Performer"
+      name: "Geena Quintos"
+      person_id: "pbp-geenaquintos"
+      character: "Tam"
+    - role: "Replacement Performer"
+      name: "Jonathan Regner Kho"
+      person_id: "pbp-jonathanregnerkho"
+      character: "Tam"
+    - role: "Replacement Performer"
+      name: "Kenny Kim"
+      person_id: "pbp-kennykim"
+      character: "Tam"
+    - role: "Replacement Performer"
+      name: "Thi Kim Thu Nguyen"
+      person_id: "pbp-thikimthunguyen"
+      character: "Tam"
+    - role: "Replacement Performer"
+      name: "Albert Yalun"
+      person_id: "pbp-albertyalun"
+      character: "Tam [Alternate]"
+    - role: "Replacement Performer"
+      name: "Christine Sison"
+      person_id: "pbp-christinesison"
+      character: "Tam [Alternate]"
+    - role: "Replacement Performer"
+      name: "Kristofer A. Chow"
+      person_id: "pbp-kristoferachow"
+      character: "Tam [Alternate]"
+    - role: "Replacement Performer"
+      name: "Veronica Kelly"
+      person_id: "pbp-veronicakelly"
+      character: "Tam [Alternate]"
+    - role: "Replacement Performer"
+      name: "Ray Santos"
+      person_id: "91616"
+      character: "The Engineer"
+    - role: "Replacement Performer"
+      name: "Natasha Tabandera"
+      person_id: "pbp-natashatabandera"
+      character: "Yvette"
+    - role: "Replacement Performer"
+      name: "Ai Goeku"
+      person_id: "pbp-aigoeku"
+      character: "Yvette; Ellen"
+    - role: "Replacement Performer"
+      name: "Margaret Gates"
+      person_id: "pbp-margaretgates"
+      character: "Yvette; Ellen"
+    - role: "Replacement Performer"
+      name: "Sekiya Billman"
+      person_id: "pbp-sekiyabillman"
+      character: "Yvette; Ellen"
+    - role: "Replacement Performer"
+      name: "J Elaine Marcos"
+      person_id: "49394"
+      character: "Yvonne"
+    - role: "Replacement Performer"
+      name: "Johanna Tacadena"
+      person_id: "pbp-johannatacadena"
+      character: "Yvonne"
+    - role: "Replacement Performer"
+      name: "Moon Hi Hanson"
+      person_id: "pbp-moonhihanson"
+      character: "Yvonne"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1991-03-24"
@@ -3267,7 +4680,7 @@ awards:
     result: "nominated"
     recipient: "John Napier"
     recipient_type: "person"
-    person_id: null
+    person_id: "58223"
     productions:
       - "Miss Saigon"
     production_ids:
@@ -3280,11 +4693,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -3310,7 +4721,7 @@ sources:
 
 # Miss Saigon
 
-*Original musical · opened 11 April 1991 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 11 April 1991 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -3323,12 +4734,13 @@ The musical was Schönberg and Boublil's second major success, following Les Mis
 | Field | Value |
 | --- | --- |
 | Opened | 1991-04-11 |
-| Previewed from | — |
+| Previewed from | 1991-03-23 |
+| Previews | unknown |
 | Closed | 2001-01-28 |
 | Performances | 4,092 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -3339,11 +4751,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Antoine; Ensemble; Marine | Alton Fitzgerald White |
+| Assistant Commissar; Ensemble; Vietnamese Customer | Eric YL Chan |
 | Bar Girl | Jade Kaiwalani Stice |
 | Bar Girl | Annette Calud |
+| Bar Girl; Ensemble | Jade Kaiwalani Stice |
+| Bar Girl; Ensemble | Annette Calud |
+| Bar Girl; Ensemble | Melanie Mariko Tojio |
+| Bar Girl; Ensemble | Mirla Criste |
+| Bar Girl; Ensemble | Raquel C Brown |
 | Barman | Zar Acayan |
+| Barman; Ensemble; Hustler; Soldier | Zar Acayan |
+| Barman; Ensemble; Hustler; Soldier | Jason Ma |
+| Barman; Ensemble; Soldier | Alan Ariano |
 | Chris | Willy Falk |
 | Dragon Acrobat | Darren Lee |
+| Dragon Acrobat; Ensemble; Hustler; Soldier; Vietnamese Customer | Nephi Jay Wimmer |
+| Dragon Acrobat; Ensemble; Marine | Michael Gruber |
+| Dragon Acrobat; Ensemble; Vietnamese Customer | Darren Lee |
 | Ellen | Liz Callaway |
 | Ensemble | Alan Ariano |
 | Ensemble | Jane Bodle |
@@ -3363,12 +4788,31 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Marina Chapa |
 | Ensemble/Other Roles | Raquel C Brown |
 | Ensemble/Other Roles | Sala Iwamatsu |
+| Ensemble; Frye; Marine | Sean McDermott |
+| Ensemble; Gibbons; Marine | Paul Dobie |
+| Ensemble; Gigi | Marina Chapa |
+| Ensemble; Guard; Owner of the Moulin Rouge; Vietnamese Customer | Francis J Cruz |
+| Ensemble; Guard; Vietnamese Customer | Tony C Avanti |
+| Ensemble; Hustler; Marine; Soldier | Paul Matsumoto |
+| Ensemble; Hustler; Soldier; Vietnamese Customer | Ray Santos |
+| Ensemble; Huston; Marine | Matthew Pedersen |
+| Ensemble; Marine | Billy Porter |
+| Ensemble; Marine | Christopher Pecaro |
+| Ensemble; Marine | Kris Phillips |
+| Ensemble; Marine; Nolen | Gordon Owens |
+| Ensemble; Marine; Reeves | Bruce Winant |
+| Ensemble; Marine; Shultz | Thomas James O'Leary |
+| Ensemble; Marine; Troy | Leonard Joseph |
+| Ensemble; Mimi | Sala Iwamatsu |
+| Ensemble; Yvette | Imelda de+los+Reyes |
+| Ensemble; Yvonne | JoAnn M Hunter |
 | Gibbons | Paul Dobie |
 | Guard | Tony C Avanti |
 | Huston | Matthew Pedersen |
 | John | Hinton Battle |
 | Kim | Kam Cheng |
 | Kim | Lea Salonga |
+| Kim [Alternate] | Kamryn Loy |
 | Marine | Alton F White |
 | Marine | Kris Phillips |
 | Nolen | Gordon Owens |
@@ -3380,8 +4824,64 @@ No pre-Broadway engagement recorded.
 | Soldier | Paul Matsumoto |
 | Tam | Brian R Baldomero |
 | Tam | Phil Kong |
+| Tam [Alternate] | Brian R Baldomero |
+| Tam [Alternate] | Philip Lyle Kong |
 | The Engineer | Jonathan Pryce |
+| Thuy | Barry Bernal |
 | Thuy | Barry K Bernal |
+| Unnamed role | Tony Capone |
+| Unnamed role | Tyley Ross |
+| Unnamed role | Will Chase |
+| Unnamed role | Yancey Arias |
+| Unnamed role | Billy Porter |
+| Unnamed role | Charles E Wallace |
+| Unnamed role | Christopher Pecaro |
+| Unnamed role | Alan Muraoka |
+| Unnamed role | Francis Ruivivar |
+| Unnamed role | Anastasia Barzee |
+| Unnamed role | Herman Sebek |
+| Unnamed role | Jane Bodle |
+| Unnamed role | Jarrod Emick |
+| Unnamed role | Joseph Foronda |
+| Unnamed role | Annette Calud |
+| Unnamed role | Keith Byron Kirk |
+| Unnamed role | Lea Salonga |
+| Unnamed role | Leonard Joseph |
+| Unnamed role | Matt Bogart |
+| Unnamed role | Matthew Dickens |
+| Unnamed role | Michael K Lee |
+| Unnamed role | Milton Craig Nealy |
+| Unnamed role | Norm Lewis |
+| Unnamed role | Peter Lockyer |
+| Unnamed role | Raul Aranas |
+| Unnamed role | Rona Figueroa |
+| Unnamed role | Ruthie Henshall |
+| Unnamed role | Sean McDermott |
+| Unnamed role | Alex Lee Tano |
+| Unnamed role | Candese Marchese |
+| Unnamed role | C.C. Brown |
+| Unnamed role | Chloe Stewart |
+| Unnamed role | Deedee Magno Hall |
+| Unnamed role | Edmund Nalzaro |
+| Unnamed role | Elizabeth Paw |
+| Unnamed role | Emy Baysic |
+| Unnamed role | Eric Kunze |
+| Unnamed role | Jacquelyn Piro Donovan |
+| Unnamed role | Jason Ma |
+| Unnamed role | Joan Almedilla |
+| Unnamed role | Juan P. Pineda |
+| Unnamed role | Kristine Remigio |
+| Unnamed role | Leila Florentino |
+| Unnamed role | Lucy Vance |
+| Unnamed role | Luoyong Wang |
+| Unnamed role | Margaret Gates |
+| Unnamed role | Melinda Chua |
+| Unnamed role | Michael Flanigan |
+| Unnamed role | Misty Cotton |
+| Unnamed role | Pat McRoberts |
+| Unnamed role | Roxanne Taga |
+| Unnamed role | Timothy Byron Blivens |
+| Unnamed role | Welly Yang |
 | Vietnamese Customer | Francis J Cruz |
 | Yvette | Imelda de+los+Reyes |
 
@@ -3389,12 +4889,130 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chris | Christopher Pecaro | Understudy/Swing |
+| Chris | Sean McDermott | Understudy/Swing |
+| Ellen | Jane Bodle | Understudy/Swing |
+| John | Alton Fitzgerald White | Understudy/Swing |
+| John | Leonard Joseph | Understudy/Swing |
+| Kim | Imelda de+los+Reyes | Understudy/Swing |
+| Kim | Annette Calud | Understudy/Swing |
+| Kim | Melanie Mariko Tojio | Understudy/Swing |
+| Swing | Sylvia Dohi | Understudy/Swing |
+| Swing | Henry Menendez | Understudy/Swing |
+| Swing | Marc Oka | Understudy/Swing |
+| Swing | Todd Zamarripa | Understudy/Swing |
+| The Engineer | Tony C Avanti | Understudy/Swing |
+| The Engineer | Paul Matsumoto | Understudy/Swing |
+| Thuy | Zar Acayan | Understudy/Swing |
+| Thuy | Jason Ma | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Army Nurse | Jane Bodle | Replacement Performer |
+| Army Nurse | Lucy Vance | Replacement Performer |
+| Army Nurse; Ellen | Andrea Rivette | Replacement Performer |
+| Army Nurse; Ellen | Stephanie Douglas | Replacement Performer |
+| Assistant Commissar; Vietnamese Customer; Swing | Jason Ma | Replacement Performer |
+| Bar Girl | Franne Calma | Replacement Performer |
+| Bar Girl | Lisa Yuen | Replacement Performer |
+| Bar Girl | MaryAnn Hu | Replacement Performer |
+| Bar Girl | Cristina Ablaza | Replacement Performer |
+| Bar Girl | Luzviminda Lor | Replacement Performer |
+| Bar Girl | Roxanne Taga | Replacement Performer |
+| Bar Girl; Kim | Michelle Nigalan | Replacement Performer |
+| Bar Girl; Kim | Elizabeth Paw | Replacement Performer |
+| Bar Girl; Mimi | Susan Ancheta | Replacement Performer |
+| Bar Girl; Swing; Kim | Emy Baysic | Replacement Performer |
+| Barman; Hustler | Eric YL Chan | Replacement Performer |
+| Barman; Soldier; The Engineer | Ming Lee | Replacement Performer |
+| Bucky; Marine | Rusty Reynolds | Replacement Performer |
+| Doc; Marine | Paul Canaan | Replacement Performer |
+| Doc; Marine; Chris | Erik Bates | Replacement Performer |
+| Dragon Acrobat; Ensemble | Jim Berkley Harrison | Replacement Performer |
+| Dragon Acrobat; Huston; Marine | Buddy Casimano | Replacement Performer |
+| Dragon Acrobat; Marine | Steve Geary | Replacement Performer |
+| Dragon Acrobat; Marine | J. T. Moye | Replacement Performer |
+| Dragon Acrobat; Marine | Robert Weber | Replacement Performer |
+| Dragon Acrobat; Marine; Swing | Blake Riley | Replacement Performer |
+| Dragon Acrobat; Soldier; Vietnamese Customer | Darrell Autor | Replacement Performer |
+| Ellen | Jade Kaiwalani Stice | Replacement Performer |
+| Ensemble | Tito Abeleda | Replacement Performer |
+| Ensemble | Jenni Padua | Replacement Performer |
+| Ensemble | Robert Bartley | Replacement Performer |
+| Ensemble; Bar Girl | Stephanie Bast | Replacement Performer |
+| Ensemble; Guard; Hustler; Soldier; Vietnamese Customer; Thuy | Devanand N Janki | Replacement Performer |
+| Frye; Marine; Chris | Frank Baiocchi | Replacement Performer |
+| Gibbons; Marine | Roger Seyer | Replacement Performer |
+| Gibbons; Marine | Ronald "Cadet" Bastine | Replacement Performer |
+| Gigi | Emily Hsu | Replacement Performer |
+| Gigi | Sala Iwamatsu | Replacement Performer |
+| Gigi | Charlene Carabeo | Replacement Performer |
+| Guard; Soldier; Vietnamese Customer; Thuy | Juan P. Pineda | Replacement Performer |
+| Hustler; Marine; Soldier; The Engineer | Norman Wendall Kauahi | Replacement Performer |
+| Hustler; Soldier; Vietnamese Customer | Evan D'Angeles | Replacement Performer |
+| Hustler; Soldier; Vietnamese Customer | Robert Tatad | Replacement Performer |
+| Hustler; Soldier; Vietnamese Customer | Glenn Sabalza | Replacement Performer |
+| Hustler; Soldier; Vietnamese Customer; Thuy | Thomas C. Kouo | Replacement Performer |
+| Huston; Marine | Andrew Driscoll | Replacement Performer |
+| Marine | Christopher F Davis | Replacement Performer |
+| Marine | Raymond Patterson | Replacement Performer |
+| Marine | Brad Sharp | Replacement Performer |
+| Marine | Clifton Hall | Replacement Performer |
+| Marine | Curtiss I' Cook | Replacement Performer |
+| Marine | Kurt Andrew Hansen | Replacement Performer |
+| Marine; John | Jeff Reid | Replacement Performer |
+| Marine; Nolen; John | Donnell Aarone | Replacement Performer |
+| Marine; Reeves | Craig Bennett | Replacement Performer |
+| Marine; Reeves; Chris | Tony Capone | Replacement Performer |
+| Marine; Shultz; Chris | Stephen Tewksbury | Replacement Performer |
+| Marine; Troy; John | Frank Wright II | Replacement Performer |
+| Marine; Troy; John | Thos Shipley | Replacement Performer |
+| Mimi | Zoie Lam | Replacement Performer |
+| Performer; Swing | Karl Christian | Replacement Performer |
+| Shultz | Kevin McCready | Replacement Performer |
+| Soldier | Francis J Cruz | Replacement Performer |
+| Soldier | Justin Bohon | Replacement Performer |
+| Swing | Tina Horii | Replacement Performer |
+| Swing | Howard Kaye | Replacement Performer |
+| Swing | Jeff Siebert | Replacement Performer |
+| Swing | Paul Dobie | Replacement Performer |
+| Swing | Shawn Ku | Replacement Performer |
+| Swing | Richard Bassin | Replacement Performer |
+| Swing | Samuel T. Gerongco | Replacement Performer |
+| Tam | Philipp Lee Carabuena | Replacement Performer |
+| Tam | Ambrose Eng | Replacement Performer |
+| Tam | Andrew Goon | Replacement Performer |
+| Tam | Geena Quintos | Replacement Performer |
+| Tam | Jonathan Regner Kho | Replacement Performer |
+| Tam | Kenny Kim | Replacement Performer |
+| Tam | Thi Kim Thu Nguyen | Replacement Performer |
+| Tam [Alternate] | Albert Yalun | Replacement Performer |
+| Tam [Alternate] | Christine Sison | Replacement Performer |
+| Tam [Alternate] | Kristofer A. Chow | Replacement Performer |
+| Tam [Alternate] | Veronica Kelly | Replacement Performer |
+| The Engineer | Ray Santos | Replacement Performer |
+| Yvette | Natasha Tabandera | Replacement Performer |
+| Yvette; Ellen | Ai Goeku | Replacement Performer |
+| Yvette; Ellen | Margaret Gates | Replacement Performer |
+| Yvette; Ellen | Sekiya Billman | Replacement Performer |
+| Yvonne | J Elaine Marcos | Replacement Performer |
+| Yvonne | Johanna Tacadena | Replacement Performer |
+| Yvonne | Moon Hi Hanson | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Braden Toan, Charles duChateau, Deborah Hurwitz, Matthew Sklar |
+| Associate Conductor | Braden Toan, Jay Alger, Joshua Rosenblum |
+| Conductor | Edward G Robinson, Jay Alger, Robert Billig |
+| Musical Director | Edward G Robinson |
+| Musical Supervisor | David Caddick, Robert Billig |
+| Orchestrations | William David Brohn |
 | assistant conductor | Braden Toan |
 | composer | Claude Michel Schönberg |
 | conductor | Edward G Robinson |
@@ -3405,6 +5023,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer (U.K.) | Maggie Goodwin |
+| Associate Choreographer (U.S.) | Jodi Moccia |
+| Associate Director | Fred Hanson, Mitchell Lemsky, Peter Lawrence |
+| Director | Nicholas Hytner |
+| Musical Staging | Bob Avian |
 | associate choreographer | Jodi Moccia |
 | associate director | Mitchell Lemsky |
 | choreographer (musical staging) | Bob Avian |
@@ -3415,6 +5038,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | Patrick Chevillot |
+| Assistant to the Lighting Designer | Gregory Cohen, Jeffrey Whitsett |
+| Assistant to the Scenic Designer | Dana Kenn, Keith Gonzales, Raymond Huessy, Stephen McCabe |
+| Associate Costume Design | John Glaser |
+| Associate Lighting Design | Ted Mather |
+| Associate Scenic Design | Benedict Hilliard, Peter David Gould |
+| Associate Sound Design | Mark Menard |
+| Costume Design | Andreane Neofitou, Suzy Benzinger |
+| Lighting Design | David Hersey |
+| Make-Up Coordinator | Chris Evans |
+| Sound Design | Andrew Bruce |
 | assistant scenic designer | Raymond Huessy |
 | associate costume designer | John Glaser |
 | associate lighting designer | Ted Mather |
@@ -3429,6 +5063,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Dave Ehle |
+| Assistant to General Manager | Bill Klemm |
+| Associate Company Manager | Thomas Schlenk |
+| Associate General Manager | Allan Williams |
+| Associate Producer | Martin McCallum |
+| Casting | Johnson Liff Associates |
+| Company Manager | Martin Cohen, Susan Bell |
+| Executive Producer | Fred Hanson, Mitchell Lemsky, Peter Lawrence, Richard Jay Alexander |
+| General Manager | Alan Wasser |
+| General Press Representative | Fred Nathan &amp; Associates, The Publicity Office |
+| Press Associate | Dennis Crowley, Merle Frimark |
+| Press Representative | Marc Thibodeau |
+| Producer | Cameron Mackintosh |
 | advertising | Inc. Serino Coyne |
 | assistant to general manager | Bill Klemm |
 | associate general manager | Allan Williams |
@@ -3443,6 +5091,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Fred Hanson, Sherry Cohen |
+| Stage Manager | Beverly Jenkins, Mark Dobrow, Peter Wolf, Sherry Cohen, Tom Capps |
+| Technical Production Manager | John H. Paull, III |
+| Technical Production Managers | Jake Bell |
 | production stage manager | Fred Hanson |
 | stage manager | Peter Wolf |
 
@@ -3450,6 +5102,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bamboo Flutes/Flute/Piccolo | David Weiss, Paula Bing |
+| Bass | Douglas Romoff, John Arbo |
+| Bass Trombone/Tuba | Dean Plank, John Hahn |
+| Bassoon | Braden Toan |
+| Cello | David Bakamjian, Julie Green |
+| Clarinet | Lino Gomez |
+| Clarinet/Saxophone | Salvatore Spicola |
+| Concertmaster | Louann Montesi, Mineko Yajima |
+| Flute/Piccolo | Timothy Malosh |
+| French Horn | Jerry W Peel, Patrick Milando, Russell Rizner |
+| French Horns | Daniel Culpepper |
+| Guitars | Doug Quinn, Greg Utzig |
+| Keyboard | Peter Calandra |
+| Keyboards | Joshua Rosenblum |
+| Oboe/English Horn | Blair Tindall, Lynne Cohen |
+| Percussion | Howard Joines, Keith Crupi, Michael Hinton |
+| Trombone | Jack Gale |
+| Trumpet | Anthony Gorruso, Richard Henly |
+| Viola | Mitsue Takayama |
+| Violin | Mineko Yajima, Ming Yeh, Nicholas Milton, Robert Shaw, Sandra Billingslea |
 | bamboo flutes/flute/piccolo | Paula Bing |
 | bass | Douglas Romoff |
 | bass trombone/tuba | Dean Plank |
@@ -3474,6 +5146,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Richard Maltby Jr. |
+| Assistant Orchestra Contractor | Louann Montesi |
+| Associate Photographer | Joan Marcus |
+| Book | Alain Boublil, Claude Michel Schönberg |
+| Dance Captain | Howard Kaye, Jeff Siebert |
+| Electronic Music Design/Programming | Brett Alan Sommer |
+| General Management Associate | Michael Gill, Thom Mitchell |
+| Lyrics | Alain Boublil, Richard Maltby Jr. |
+| Music | Claude Michel Schönberg |
+| Musical Preparation Supervisor | Peggy Serra |
+| Orchestra Contractor | Mel Rodnon Music Management, Inc. |
+| Original French Lyrics | Alain Boublil |
+| Production Design | John Napier |
+| Production Photographer | Michael Le Poer Trench |
+| Promotions | The Walton Group |
+| Rehearsal Pianist | Beth Williams, Jay Alger, Peter Calandra |
 | additional material | Richard Maltby Jr. |
 | dance captain | Howard Kaye |
 | promotions | The Walton Group |
@@ -3532,12 +5220,9 @@ The Engineer takes Thuy to where Kim has been hiding. Kim refuses Thuy's renewed
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

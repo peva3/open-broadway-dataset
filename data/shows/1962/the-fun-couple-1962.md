@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-10-25"
   opening: "1962-10-26"
   closing: "1962-10-27"
 counts:
-  previews: null
+  previews: 1
   performances: 3
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1962-10-26"
       end: "1962-10-27"
@@ -65,12 +65,95 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gill Stanford"
+      performer: "Bradford Dillman"
+      person_id: "12596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tish Stanford"
+      performer: "Jane Fonda"
+      person_id: "52571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "El Cobarde"
+      performer: "Daniel Ades"
+      person_id: "20855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathy"
+      performer: "Dyan Cannon"
+      person_id: "25993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Dexter Wade, Jr."
+      performer: "Ivor Francis"
+      person_id: "49162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc"
+      performer: "David Hurst"
+      person_id: "21870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meter Maid"
+      performer: "Mary Mercier"
+      person_id: "76108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leopold"
+      performer: "Ben Piazza"
+      person_id: "9270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Truck Driver"
+      performer: "Delos V. Smith, Jr."
+      person_id: "pbp-delosvsmithjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gill Stanford"
+      performer: "Carlton Colyer"
+      person_id: "14561"
+      covers: null
+      start: null
+      end: null
+    - character: "Tish Stanford"
+      performer: "Loretta Leversee"
+      person_id: "68598"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "Albert Hague"
+      person_id: "2098"
     - department: "direction"
       role: "director"
+      name: "Andreas Voutsinas"
+      person_id: "4616"
+    - department: "direction"
+      role: "Director"
       name: "Andreas Voutsinas"
       person_id: "4616"
     - department: "design"
@@ -81,8 +164,23 @@ people:
       role: "costume designer"
       name: "Ray Diffen"
       person_id: "91501"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ray Diffen"
+      person_id: "91501"
   producers:
     - role: "producer"
+      name: "Jay Julien"
+      person_id: "53297"
+    - role: "Producer"
       name: "Jay Julien"
       person_id: "53297"
   crew:
@@ -90,6 +188,12 @@ people:
       name: "Edward Julien"
       person_id: "28029"
     - role: "stage manager"
+      name: "George Morfogen"
+      person_id: "39150"
+    - role: "Production Stage Manager"
+      name: "Edward Julien"
+      person_id: "28029"
+    - role: "Stage Manager"
       name: "George Morfogen"
       person_id: "39150"
   orchestra: []
@@ -123,12 +227,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -147,19 +248,20 @@ sources:
 
 # The Fun Couple
 
-*Original play · opened 26 October 1962 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 26 October 1962 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1962-10-26 |
-| Previewed from | — |
+| Previewed from | 1962-10-25 |
+| Previews | 1 |
 | Closed | 1962-10-27 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -170,32 +272,54 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Doc | David Hurst |
+| El Cobarde | Daniel Ades |
+| Gill Stanford | Bradford Dillman |
+| Kathy | Dyan Cannon |
+| Leopold | Ben Piazza |
+| Meter Maid | Mary Mercier |
 | Performer | Dyan Cannon |
 | Performer | Jane Fonda |
 | Performer | Mary Mercier |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Ben Piazza |
+| Richard Dexter Wade, Jr. | Ivor Francis |
+| Tish Stanford | Jane Fonda |
+| Truck Driver | Delos V. Smith, Jr. |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gill Stanford | Carlton Colyer | Understudy/Swing |
+| Tish Stanford | Loretta Leversee | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Albert Hague |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Andreas Voutsinas |
 | director | Andreas Voutsinas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ray Diffen |
+| Lighting Design | Eldon Elder |
+| Scenic Design | Eldon Elder |
 | costume designer | Ray Diffen |
 | scenic designer | Eldon Elder |
 
@@ -203,12 +327,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Ben Kornzweig, Karl N Bernstein |
+| Producer | Jay Julien |
 | producer | Jay Julien |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Edward Julien |
+| Stage Manager | George Morfogen |
 | production stage manager | Edward Julien |
 | stage manager | George Morfogen |
 
@@ -220,6 +348,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the novel by | John Haase |
+| Produced in Association with | Andre Goulston, Eldon Elder |
+| Writer | John Haase, Neil Jansen |
 | playwright | Neil Jansen |
 
 ## Box Office
@@ -240,8 +371,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -249,7 +378,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-04-30"
   opening: "1982-05-04"
   closing: "1983-02-26"
 counts:
-  previews: null
+  previews: 5
   performances: 344
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1982-05-04"
       end: "1983-02-26"
@@ -65,7 +65,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Delroy Lindo"
+      person_id: "22906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Earl Jones"
+      person_id: "51464"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sam; Willie"
+      performer: "Bill Cobbs"
+      person_id: "11079"
+      covers: null
+      start: null
+      end: null
+    - character: "Hally"
+      performer: "Charles Michael Wright"
+      person_id: "16749"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -73,6 +99,14 @@ people:
       role: "director"
       name: "Athol Fugard"
       person_id: "7539"
+    - department: "direction"
+      role: "Director"
+      name: "Athol Fugard"
+      person_id: "7539"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Wesley Fata"
+      person_id: "109744"
     - department: "design"
       role: "lighting designer"
       name: "David Noling"
@@ -85,11 +119,41 @@ people:
       role: "costume designer"
       name: "Sheila McLamb"
       person_id: "99648"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jane Clark"
+      person_id: "52510"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sheila McLamb"
+      person_id: "99648"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Noling"
+      person_id: "22105"
   producers:
     - role: "producer"
       name: "Freydberg Bloch Prods"
       person_id: "37154"
     - role: "producer (original producer)"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Freydberg Bloch Prods"
+      person_id: "37154"
+    - role: "Producer"
+      name: "Dasha Epstein"
+      person_id: "21373"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "David Geffen"
+      person_id: "21762"
+    - role: "Original Producer"
       name: "Yale Repertory Theatre"
       person_id: "112215"
   crew:
@@ -99,6 +163,15 @@ people:
     - role: "stage manager"
       name: "Sally J Greenhut"
       person_id: "97937"
+    - role: "Production Stage Manager"
+      name: "Neal Ann Stephens"
+      person_id: "84000"
+    - role: "Stage Manager"
+      name: "Sally Jacobs"
+      person_id: "97939"
+    - role: "Stage Manager"
+      name: "Karen Azenberg"
+      person_id: "pbp-karenazenberg"
   orchestra: []
   replacements: []
 box_office:
@@ -175,12 +248,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -201,19 +271,20 @@ sources:
 
 # "MASTER HAROLD"...and the boys
 
-*Original play · opened 04 May 1982 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 04 May 1982 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1982-05-04 |
-| Previewed from | — |
+| Previewed from | 1982-04-30 |
+| Previews | 5 |
 | Closed | 1983-02-26 |
 | Performances | 344 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -227,6 +298,8 @@ No pre-Broadway engagement recorded.
 | Hally | Charles Michael Wright |
 | Hally | Lonny Price |
 | Sam | Zakes Mokae |
+| Unnamed role | Delroy Lindo |
+| Unnamed role | James Earl Jones |
 | Willie | Bill Cobbs |
 | Willie | Danny Glover |
 
@@ -234,7 +307,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hally | Charles Michael Wright | Understudy/Swing |
+| Sam; Willie | Bill Cobbs | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -244,12 +324,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Athol Fugard |
+| Movement Director | Wesley Fata |
 | director | Athol Fugard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sheila McLamb |
+| Lighting Design | David Noling |
+| Scenic Design | Jane Clark |
 | costume designer | Sheila McLamb |
 | lighting designer | David Noling |
 | scenic designer | Jane Clark |
@@ -258,6 +343,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Linda Cohen |
+| General Manager | Jose Véga |
+| General Press Representative | Bill Evans &amp; Associates |
+| Original Producer | Yale Repertory Theatre |
+| Producer | Dasha Epstein, David Geffen, Emanuel Azenberg, Freydberg Bloch Prods, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Meg Simon |
 | company manager | Linda Cohen |
@@ -270,6 +362,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Neal Ann Stephens |
+| Stage Manager | Karen Azenberg, Sally Jacobs |
 | production stage manager | Neal Ann Stephens |
 | stage manager | Sally J Greenhut |
 
@@ -281,6 +375,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Athol Fugard |
 | playwright | Athol Fugard |
 | production photographer | Martha Swope |
 | technical supervisor | Inc. Theatrical Services |
@@ -311,15 +408,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

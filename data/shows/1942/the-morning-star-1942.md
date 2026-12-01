@@ -94,11 +94,26 @@ people:
       role: "director"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Stewart Chaney"
+      person_id: "101745"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew: []
   orchestra: []
   replacements: []
@@ -173,6 +188,7 @@ It premiered at the Royal Court Theatre in Liverpool before transferring to the 
 | --- | --- |
 | Opened | 1942-09-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-10-03 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -203,6 +219,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -211,17 +231,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic, Stewart Chaney |
 | director | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Guthrie McClintic |
 
 ## Stage Crew
 
@@ -235,6 +259,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Emlyn Williams |
 | playwright | Emlyn Williams |
 
 ## Box Office

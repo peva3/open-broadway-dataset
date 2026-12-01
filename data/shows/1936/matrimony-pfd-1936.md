@@ -101,12 +101,23 @@ people:
       role: "director (staging)"
       name: "José Ruben"
       person_id: "60423"
+    - department: "direction"
+      role: "Staging"
+      name: "José Ruben"
+      person_id: "60423"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
       name: "William A Brady"
       person_id: "110147"
   crew: []
@@ -175,6 +186,7 @@ sources:
 | --- | --- |
 | Opened | 1936-11-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 61 |
 | Intermissions | 0 |
@@ -206,6 +218,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,18 +230,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | José Ruben |
 | director (staging) | José Ruben |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | William A Brady |
 | producer | William A Brady |
 
 ## Stage Crew
@@ -240,6 +259,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Grace George, James Forbes |
+| Writer | Louis Verneuil |
 | playwright | Louis Verneuil |
 
 ## Box Office

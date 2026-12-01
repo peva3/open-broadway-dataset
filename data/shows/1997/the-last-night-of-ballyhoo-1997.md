@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-02-07"
   opening: "1997-02-27"
   closing: "1998-06-28"
 counts:
-  previews: null
+  previews: 24
   performances: 556
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1997-02-27"
       end: "1998-06-28"
@@ -107,12 +107,117 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Kimberly Williams-Paisley"
+      person_id: "pbp-kimberlywilliamspaisley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amy Wilson"
+      person_id: "4456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Michael Goetz"
+      person_id: "89337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ilana Levine"
+      person_id: "48124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cynthia Nixon"
+      person_id: "20224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carole Shelley"
+      person_id: "14880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelly Bishop"
+      person_id: "63072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Todd Weeks"
+      person_id: "105259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Gartin"
+      person_id: "18075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Feuerstein"
+      person_id: "pbp-markfeuerstein"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joanne Camp"
+      person_id: "56116"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lala Levy; Sunny Freitag"
+      performer: "Mandy Fox"
+      person_id: "71851"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Farkas; Peachy Weil"
+      performer: "Robert Gomes"
+      person_id: "94159"
+      covers: null
+      start: null
+      end: null
+    - character: "Adolph Freitag"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      covers: null
+      start: null
+      end: null
+    - character: "Boo Levy; Reba Freitag"
+      performer: "Peggity Price"
+      person_id: "88464"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "music"
+      role: "Incidental Music"
       name: "Robert Waldman"
       person_id: "94954"
     - department: "direction"
@@ -123,6 +228,14 @@ people:
       role: "director"
       name: "Ron Lagomarsino"
       person_id: "95641"
+    - department: "direction"
+      role: "Director"
+      name: "Ron Lagomarsino"
+      person_id: "95641"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Christopher C Wigle"
+      person_id: "18032"
     - department: "design"
       role: "associate costume designer"
       name: "Ilona Somogyi"
@@ -151,11 +264,59 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Marie Renee Foucher"
+      person_id: "73672"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Rob Odorisio"
+      person_id: "pbp-robodorisio"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kenneth L Schutz"
+      person_id: "63381"
   producers:
     - role: "producer"
       name: "Liz Oliver"
       person_id: "68139"
     - role: "associate producer"
+      name: "Valentina Fratti"
+      person_id: "106554"
+    - role: "Producer"
+      name: "Jane Harmon"
+      person_id: "pbp-janeharmon"
+    - role: "Producer"
+      name: "Nina Keneally"
+      person_id: "pbp-ninakeneally"
+    - role: "Producer"
+      name: "Liz Oliver"
+      person_id: "68139"
+    - role: "Associate Producer"
       name: "Valentina Fratti"
       person_id: "106554"
   crew:
@@ -165,6 +326,12 @@ people:
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Stage Manager"
+      name: "Bob E Gasper"
+      person_id: "11978"
   orchestra: []
   replacements: []
 box_office:
@@ -620,11 +787,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -651,7 +815,7 @@ sources:
 
 # The Last Night of Ballyhoo
 
-*Original play · opened 27 February 1997 at the Hayes Theatre, New York*
+*Original play · opened 27 February 1997 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -662,12 +826,13 @@ The Last Night of Ballyhoo is a play by Alfred Uhry that premiered in 1996 in At
 | Field | Value |
 | --- | --- |
 | Opened | 1997-02-27 |
-| Previewed from | — |
+| Previewed from | 1997-02-07 |
+| Previews | 24 |
 | Closed | 1998-06-28 |
 | Performances | 556 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -689,23 +854,46 @@ No pre-Broadway engagement recorded.
 | Peachy Weil | Robert Gomes |
 | Reba Freitag | Celia Weston |
 | Sunny Freitag | Arija Bareikis |
+| Unnamed role | Todd Weeks |
+| Unnamed role | Carole Shelley |
+| Unnamed role | Christopher Gartin |
+| Unnamed role | Cynthia Nixon |
+| Unnamed role | Amy Wilson |
+| Unnamed role | Ilana Levine |
+| Unnamed role | Joanne Camp |
+| Unnamed role | Kelly Bishop |
+| Unnamed role | Peter Michael Goetz |
+| Unnamed role | Kimberly Williams-Paisley |
+| Unnamed role | Mark Feuerstein |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adolph Freitag | Philip LeStrange | Understudy/Swing |
+| Boo Levy; Reba Freitag | Peggity Price | Understudy/Swing |
+| Joe Farkas; Peachy Weil | Robert Gomes | Understudy/Swing |
+| Lala Levy; Sunny Freitag | Mandy Fox | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Robert Waldman |
 | composer (incidental music) | Robert Waldman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Christopher C Wigle |
+| Director | Ron Lagomarsino |
 | assistant director | Christopher Wigle |
 | director | Ron Lagomarsino |
 
@@ -713,6 +901,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Kenneth L Schutz |
+| Assistant Set Designer | Rob Odorisio, Shelley Barclay |
+| Associate Costume Designer | Ilona Somogyi |
+| Associate Sound Designer | Marie Renee Foucher |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Kenneth Posner |
+| Sound Design | Tony Meola |
+| Wig and Hair Design | Paul Huntley |
 | assistant lighting designer | Kenneth L Schutz |
 | associate costume designer | Ilona Somogyi |
 | associate sound designer | Marie Renee Foucher |
@@ -725,6 +921,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
+| Assistant Company Manager | Cheryl Rizzo |
+| Associate Producer | Valentina Fratti |
+| Casting | Jay Binder |
+| Company Manager | Peter Boygo |
+| General Manager | Albert Poland |
+| Press Representative | Aperture Public Relations |
+| Producer | Jane Harmon, Liz Oliver, Nina Keneally |
 | advertising | Grey Entertainment & Media |
 | assistant company manager | Cheryl Rizzo |
 | associate producer | Valentina Fratti |
@@ -738,6 +942,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Franklin Keysar |
+| Stage Manager | Bob E Gasper |
 | production stage manager | Franklin Keysar |
 | stage manager | Bob E Gasper |
 
@@ -749,6 +955,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Commissioned for the 1996 Olympic Arts Festival by | Alliance Theatre, The Atlanta Committee for the Olympic Games Cultural Olympiad |
+| Dialect Coach | Deborah Hecht |
+| Photographer | T Charles Erickson |
+| Playwright | Alfred Uhry |
+| Promotions | Leanne Schanzer Promotions |
+| Set Design | John Lee Beatty |
+| Technical Supervisor | Unitech II, Corp |
 | playwright | Alfred Uhry |
 | technical supervisor | Unitech |
 | theatre owner / operator | Donald Tick |
@@ -793,13 +1006,9 @@ The play is set in the upper class German-Jewish community living in Atlanta, Ge
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

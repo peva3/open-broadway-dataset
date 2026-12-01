@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-03-16"
   opening: "2001-04-08"
   closing: "2001-07-29"
 counts:
-  previews: null
+  previews: 24
   performances: 121
   intermissions: 0
 runtime_minutes: null
@@ -177,7 +177,68 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Patient #1; Technician #1"
+      performer: "Bruce McCarty"
+      person_id: "13215"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dale Harding; Randle P. McMurphy"
+      performer: "Bruce McCarty"
+      person_id: "13215"
+      covers: null
+      start: null
+      end: null
+    - character: "Nurse Ratched; Sandra"
+      performer: "Jeanine Morick"
+      person_id: "53919"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Bibbit"
+      performer: "K Todd Freeman"
+      person_id: "61666"
+      covers: null
+      start: null
+      end: null
+    - character: "Candy Starr; Nurse Flinn"
+      performer: "Sarah Charipar"
+      person_id: "98703"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Spivey"
+      performer: "Misha Kuznetsov"
+      person_id: "80470"
+      covers: null
+      start: null
+      end: null
+    - character: "Cheswick; Colonel Matterson; Martini; Scanlon"
+      performer: "Steven Marcus"
+      person_id: "101685"
+      covers: null
+      start: null
+      end: null
+    - character: "Patient #1; Technician #1"
+      performer: "John Watson Sr."
+      person_id: "58796"
+      covers: null
+      start: null
+      end: null
+    - character: "Aide Turkle"
+      performer: "Afram Bill Williams"
+      person_id: "1256"
+      covers: null
+      start: null
+      end: null
+    - character: "Aide Warren; Aide Williams; Chief Bromden; Patient #2; Ruckly"
+      performer: "Michael Nichols"
+      person_id: "79014"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -189,6 +250,18 @@ people:
       role: "director"
       name: "Terry Kinney"
       person_id: "103560"
+    - department: "direction"
+      role: "Director"
+      name: "Terry Kinney"
+      person_id: "103560"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Carrie Stroud"
+      person_id: "pbp-carriestroud"
+    - department: "direction"
+      role: "Fight Choreographer"
+      name: "Robin H McFarquhar"
+      person_id: "95133"
     - department: "design"
       role: "special effects designer"
       name: "Gregory Meeh"
@@ -213,6 +286,58 @@ people:
       role: "projection designer"
       name: "Sage Marie Carter"
       person_id: "97810"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Costume Design"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Projection Design"
+      name: "Sage Marie Carter"
+      person_id: "97810"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Matthew Anderson"
+      person_id: "pbp-matthewanderson"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Margaret Morettini"
+      person_id: "pbp-margaretmorettini"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Heather Gilbert"
+      person_id: "44856"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Erich Bechtel"
+      person_id: "31316"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Shana Lee Anderson"
+      person_id: "pbp-shanaleeanderson"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Michael Clark"
+      person_id: "78539"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -229,6 +354,42 @@ people:
     - role: "producer (co-producer)"
       name: "Randall L Wreghitt"
       person_id: "91297"
+    - role: "Associate Producer"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "Producer"
+      name: "Michael Leavitt"
+      person_id: "pbp-michaelleavitt"
+    - role: "Producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Producer"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "Associate Producer"
+      name: "Mike Isaacson"
+      person_id: "79602"
+    - role: "Associate Producer"
+      name: "Doug Teitelbaum"
+      person_id: "25616"
+    - role: "Associate Producer"
+      name: "Lynne Peyser"
+      person_id: "70513"
+    - role: "Associate Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Associate Producer"
+      name: "Beth Smith"
+      person_id: "pbp-bethsmith"
+    - role: "Executive Producer"
+      name: "Kristin Caskey"
+      person_id: "64151"
+    - role: "Original Producer"
+      name: "Steppenwolf Theatre Company"
+      person_id: "101445"
   crew:
     - role: "stage manager"
       name: "Michele A Kay"
@@ -236,6 +397,12 @@ people:
     - role: "production stage manager"
       name: "Robert H Satterlee"
       person_id: "94193"
+    - role: "Production Stage Manager"
+      name: "Robert H Satterlee"
+      person_id: "94193"
+    - role: "Stage Manager"
+      name: "Michele A Kay"
+      person_id: "79372"
   orchestra: []
   replacements: []
 box_office:
@@ -396,11 +563,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -443,7 +607,8 @@ One Flew Over the Cuckoo's Nest (film), a 1975 film adaptation of the novel star
 | Field | Value |
 | --- | --- |
 | Opened | 2001-04-08 |
-| Previewed from | — |
+| Previewed from | 2001-03-16 |
+| Previews | 24 |
 | Closed | 2001-07-29 |
 | Performances | 121 |
 | Intermissions | 0 |
@@ -474,6 +639,7 @@ No pre-Broadway engagement recorded.
 | Nurse Flinn | Stephanie Childers |
 | Nurse Ratched | Amy Morton |
 | Patient #1 | Bruce McCarty |
+| Patient #1; Technician #1 | Bruce McCarty |
 | Patient #2 | Steven Marcus |
 | Randle P. McMurphy | Gary Sinise |
 | Ruckly | Misha Kuznetsov |
@@ -485,7 +651,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aide Turkle | Afram Bill Williams | Understudy/Swing |
+| Aide Warren; Aide Williams; Chief Bromden; Patient #2; Ruckly | Michael Nichols | Understudy/Swing |
+| Billy Bibbit | K Todd Freeman | Understudy/Swing |
+| Candy Starr; Nurse Flinn | Sarah Charipar | Understudy/Swing |
+| Cheswick; Colonel Matterson; Martini; Scanlon | Steven Marcus | Understudy/Swing |
+| Dale Harding; Randle P. McMurphy | Bruce McCarty | Understudy/Swing |
+| Dr. Spivey | Misha Kuznetsov | Understudy/Swing |
+| Nurse Ratched; Sandra | Jeanine Morick | Understudy/Swing |
+| Patient #1; Technician #1 | John Watson Sr. | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -495,6 +675,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Carrie Stroud |
+| Director | Terry Kinney |
+| Fight Choreographer | Robin H McFarquhar |
 | director | Terry Kinney |
 | fight director | Robin H McFarquhar |
 
@@ -502,6 +685,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Bobby Tilley, Margaret Morettini |
+| Assistant Lighting Design | Heather Gilbert |
+| Assistant Projection Design | Michael Clark, Shana Lee Anderson |
+| Assistant Scenic Design | Matthew Anderson |
+| Assistant Sound Design | Erich Bechtel, Ken Travis |
+| Costume Design | Laura Bauer |
+| Lighting Design | Kevin Rigdon |
+| Projection Design | Sage Marie Carter |
+| Sound Design | Michael Bodeen, Rob Milburn |
 | costume designer | Laura Bauer |
 | lighting designer | Kevin Rigdon |
 | projection designer | Sage Marie Carter |
@@ -513,6 +705,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Beth Smith, Dede Harris, Doug Teitelbaum, Lynne Peyser, Mike Isaacson, Robert Cole |
+| Casting | Pat McCorkle, Phyllis Schuringa |
+| Company Manager | Lisa M Poyer |
+| Executive Producer | Kristin Caskey |
+| General Manager | Robert Cole |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | The Walton Group |
+| Original Producer | Steppenwolf Theatre Company |
+| Press Representative | Don Summa, Richard Kornberg, Tom D'Ambrosio |
+| Producer | Anita Waxman, Elizabeth Williams, Fox Theatricals, Michael Leavitt |
 | advertising | Inc. Serino Coyne |
 | associate producer | Doug Teitelbaum |
 | casting | Phyllis Schuringa |
@@ -529,6 +732,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert H Satterlee |
+| Stage Manager | Michele A Kay |
 | production stage manager | Robert H Satterlee |
 | stage manager | Michele A Kay |
 
@@ -540,6 +745,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Ken Kesey |
+| Dramaturg | Michele Volansky |
+| Original Music | Michael Bodeen, Rob Milburn |
+| Photographer | Alistair Muir, Sandro, Tristram Kenton |
+| Playwright | Dale Wasserman |
+| Produced in Association with | Dori Berinstein, John York Noble, Randall L Wreghitt |
+| Set Design | Robert Brill |
+| Special Effects | Gregory Meeh |
+| Technical Supervisor | Gene O'Donovan |
 | dramaturg | Michele Volansky |
 | playwright | Dale Wasserman |
 | technical supervisor | Gene O'Donovan |
@@ -583,14 +797,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-10-08"
   opening: "1984-10-21"
   closing: "1985-01-12"
 counts:
-  previews: null
+  previews: 15
   performances: 97
   intermissions: 0
 runtime_minutes: null
@@ -100,10 +100,45 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "George Butler"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "George Butler"
+      performer: "George Guidall"
+      person_id: "38825"
+      covers: null
+      start: null
+      end: null
+    - character: "Helene Butler"
+      performer: "Tudi Wiggins"
+      person_id: "106299"
+      covers: null
+      start: null
+      end: null
+    - character: "Elliott Butler; Keith Butler; Michael Butler"
+      performer: "William Fichtner"
+      person_id: "110607"
+      covers: null
+      start: null
+      end: null
+    - character: "Janie Johnson"
+      performer: "Mary Ellen Stuart"
+      person_id: "75744"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Arnold Mittelman"
+      person_id: "pbp-arnoldmittelman"
     - department: "design"
       role: "lighting designer"
       name: "Arden Fingerhut"
@@ -116,6 +151,18 @@ people:
       role: "scenic designer"
       name: "Karl Eigsti"
       person_id: "61887"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Arden Fingerhut"
+      person_id: "6499"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -123,11 +170,26 @@ people:
     - role: "producer"
       name: "Lynne Peyser"
       person_id: "70513"
+    - role: "Producer"
+      name: "Arnold Mittelman"
+      person_id: "pbp-arnoldmittelman"
+    - role: "Producer"
+      name: "Lynne Peyser"
+      person_id: "70513"
+    - role: "Original Producer"
+      name: "The Whole Theatre Company"
+      person_id: "pbp-thewholetheatrecompany"
   crew:
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
     - role: "stage manager"
+      name: "Mark Rubinsky"
+      person_id: "74779"
+    - role: "Production Stage Manager"
+      name: "Larry Forde"
+      person_id: "64695"
+    - role: "Stage Manager"
       name: "Mark Rubinsky"
       person_id: "74779"
   orchestra: []
@@ -161,12 +223,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -192,7 +251,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1984-10-21 |
-| Previewed from | — |
+| Previewed from | 1984-10-08 |
+| Previews | 15 |
 | Closed | 1985-01-12 |
 | Performances | 97 |
 | Intermissions | 0 |
@@ -211,6 +271,7 @@ No pre-Broadway engagement recorded.
 | Elliott Butler | Kevin O'Rourke |
 | George Butler | George Guidall |
 | George Butler | Kevin McCarthy |
+| George Butler | Kevin Mccarthy |
 | Helene Butler | Tudi Wiggins |
 | Helene Butler | Janis Paige |
 | Janie Johnson | Alexandra Gersten |
@@ -223,7 +284,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elliott Butler; Keith Butler; Michael Butler | William Fichtner | Understudy/Swing |
+| George Butler | George Guidall | Understudy/Swing |
+| Helene Butler | Tudi Wiggins | Understudy/Swing |
+| Janie Johnson | Mary Ellen Stuart | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -231,12 +301,17 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Arnold Mittelman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Arden Fingerhut |
+| Scenic Design | Karl Eigsti |
 | costume designer | Jane Greenwood |
 | lighting designer | Arden Fingerhut |
 | scenic designer | Karl Eigsti |
@@ -245,6 +320,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Casting | Stuart Howard Associates Ltd. |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Mark Goldstaub Public Relations |
+| Original Producer | The Whole Theatre Company |
+| Producer | Arnold Mittelman, Lynne Peyser |
 | advertising | Inc. Attisano Levine |
 | casting | Stuart Howard Associates |
 | general manager | Inc. Theatre Now |
@@ -256,6 +337,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Larry Forde |
+| Stage Manager | Mark Rubinsky |
 | production stage manager | Larry Forde |
 | stage manager | Mark Rubinsky |
 
@@ -267,6 +350,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope and Associates |
+| Technical Supervisor | Jeremiah J Harris |
+| Writer | Lawrence Roman |
 | playwright | Lawrence Roman |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | technical supervisor | Jeremiah J Harris |
@@ -290,8 +376,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -299,7 +383,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

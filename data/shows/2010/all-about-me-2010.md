@@ -14,7 +14,7 @@ dates:
   closing: "2010-04-04"
 counts:
   previews: null
-  performances: 0
+  performances: 20
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -65,27 +65,263 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Barry Humphries"
+      person_id: "8542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruno"
+      performer: "Gregory Butler"
+      person_id: "41952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Manager"
+      performer: "Jodi Capeless"
+      person_id: "56184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benito"
+      performer: "Jon Paul Mateo"
+      person_id: "59080"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Benito; Bruno; Stage Manager"
+      performer: "Patrick Wetzel"
+      person_id: "87275"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Rob Bowman"
+      person_id: "93589"
+    - department: "music"
+      role: "Orchestrations"
+      name: "John Oddo"
+      person_id: "58267"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Rob Bowman"
+      person_id: "93589"
     - department: "direction"
       role: "choreographer"
       name: "Casey Nicholaw"
       person_id: "15244"
+    - department: "direction"
+      role: "Director"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Matt Williams"
+      person_id: "pbp-mattwilliams"
     - department: "design"
       role: "assistant costume designer"
       name: "Aimee B Dombo"
       person_id: "1486"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Heather Dunbar"
+      person_id: "44852"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Hilary Noxon"
+      person_id: "46963"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Aimee B Dombo"
+      person_id: "1486"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Domonic Sack"
+      person_id: "23896"
   producers:
     - role: "producer"
       name: "Jeffrey Richards"
       person_id: "54338"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Eagle Productions LLC"
+      person_id: "pbp-eagleproductionsllc"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Remmel T. Dickinson"
+      person_id: "pbp-remmeltdickinson"
+    - role: "Producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Producer"
+      name: "Dan Frishwasser"
+      person_id: "pbp-danfrishwasser"
+    - role: "Producer"
+      name: "Mallory Factor"
+      person_id: "pbp-malloryfactor"
+    - role: "Producer"
+      name: "Cheryl Lachowicz"
+      person_id: "pbp-cheryllachowicz"
+    - role: "Producer"
+      name: "Chris Yegen"
+      person_id: "pbp-chrisyegen"
+    - role: "Producer"
+      name: "Judith Resnick"
+      person_id: "60725"
+    - role: "Producer"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "Producer"
+      name: "Christopher Hart"
+      person_id: "18088"
+    - role: "Producer"
+      name: "CTM Media Group"
+      person_id: "pbp-ctmmediagroup"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Producer"
+      name: "Michael Filerman"
+      person_id: "78660"
+    - role: "Producer"
+      name: "Barry &amp; Carole Kaye"
+      person_id: "pbp-barryampcarolekaye"
+    - role: "Producer"
+      name: "Irving Welzer"
+      person_id: "48814"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Terrie J. Lootens"
+      person_id: "pbp-terriejlootens"
+    - role: "Producer"
+      name: "Joan Stein"
+      person_id: "56028"
+    - role: "Producer"
+      name: "James Gunderson"
+      person_id: "pbp-jamesgunderson"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Sheila Steinberg"
+      person_id: "pbp-sheilasteinberg"
+    - role: "Producer"
+      name: "Jacki Barlia Florin"
+      person_id: "50779"
+    - role: "Producer"
+      name: "Mickey Conlon"
+      person_id: "pbp-mickeyconlon"
+    - role: "Associate Producer"
+      name: "Jeremy Scott Blaustein"
+      person_id: "54752"
+    - role: "Associate Producer"
+      name: "Rae Rothfield"
+      person_id: "pbp-raerothfield"
   crew:
     - role: "production manager"
       name: "Neil Mazzella"
       person_id: "84144"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "James W Gibbs"
+      person_id: "52258"
+    - role: "Stage Manager"
+      name: "Francesca Russell"
+      person_id: "34916"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Rob Bowman"
+      person_id: "93589"
+      chair: null
+    - instrument: "Bass"
+      performer: "David Finck"
+      person_id: "21731"
+      chair: null
+    - instrument: "Drums"
+      performer: "Albie Berk"
+      person_id: "pbp-albieberk"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Mark Vinci"
+      person_id: "pbp-markvinci"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ronald Jannelli"
+      person_id: "95771"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Aaron Heick"
+      person_id: "479"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Mann"
+      person_id: "22032"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Birch Johnson"
+      person_id: "11648"
+      chair: null
+    - instrument: "Trombone"
+      performer: "John Fedchock"
+      person_id: "pbp-johnfedchock"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kenny Rampton"
+      person_id: "pbp-kennyrampton"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian Pareschi"
+      person_id: "12928"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Craig Johnson"
+      person_id: "19972"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -146,11 +382,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -178,8 +412,9 @@ sources:
 | --- | --- |
 | Opened | 2010-03-18 |
 | Previewed from | 2010-02-22 |
+| Previews | unknown |
 | Closed | 2010-04-04 |
-| Performances | unknown |
+| Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
@@ -193,38 +428,73 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Benito | Jon Paul Mateo |
+| Bruno | Gregory Butler |
 | Performer | Edna Everage |
 | Performer | Gregory Butler |
 | Performer | Jodi Capeless |
 | Performer | Jon Paul Mateo |
 | Performer | Michael Feinstein |
+| Performer | Barry Humphries |
+| Stage Manager | Jodi Capeless |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Benito; Bruno; Stage Manager | Patrick Wetzel | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Conductor | Rob Bowman |
+| Music Supervisor | Rob Bowman |
+| Orchestrations | John Oddo |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Matt Williams |
+| Choreographer | Casey Nicholaw |
+| Director | Casey Nicholaw |
 | choreographer | Casey Nicholaw |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Aimee B Dombo |
+| Assistant Scenic Designer | Hilary Noxon |
+| Assistant Sound Designer | Domonic Sack |
+| Associate Costume Designer | Heather Dunbar |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Designer | Michael Carnahan |
+| Costume Design | Anna Louizos |
+| Lighting Design | Howell Binkley |
+| Scenic Design | Anna Louizos |
+| Sound Design | Peter Fitzgerald |
 | assistant costume designer | Aimee B Dombo |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Jeremy Scott Blaustein, Rae Rothfield |
+| Casting | Telsey + Company |
+| Company Manager | Cassidy J Briggs |
+| General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Diana Rissetto, Elon Rutberg |
+| Producer | Barry &amp; Carole Kaye, CTM Media Group, Cheryl Lachowicz, Chris Yegen, Christopher Hart, Dan Frishwasser, Eagle Productions LLC, Irving Welzer, Jacki Barlia Florin, James Gunderson, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Joan Stein, Jon Bierman, Judith Resnick, Mallory Factor, Michael Filerman, Mickey Conlon, Remmel T. Dickinson, Richard Winkler, Sheila Steinberg, Stewart F. Lane/Bonnie Comley, Terrie J. Lootens, Terry Allen Kramer, Wendy Federman |
 | general manager | Stuart Thompson |
 | general press representative | Jeffrey Richards Associates |
 | producer | Jeffrey Richards |
@@ -233,16 +503,38 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James W Gibbs |
+| Stage Manager | Francesca Russell |
 | production manager | Neil Mazzella |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | David Finck |
+| Drums | Albie Berk |
+| Piano | Rob Bowman |
+| Reeds | Aaron Heick, David Mann, Mark Vinci, Ronald Jannelli |
+| Trombone | Birch Johnson, John Fedchock |
+| Trumpet | Brian Pareschi, Craig Johnson, Kenny Rampton |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Glen Kelly |
+| Author | Barry Humphries, Christopher Durang, Michael Feinstein |
+| Co-Conceiver | Barry Humphries, Lizzie Spender, Michael Feinstein, Terrence Flannery |
+| Dame Edna's Gowns | Stephen Adnitt |
+| Dance Captain | Patrick Wetzel |
+| General Management | Stuart Thompson Productions |
+| Music Coordinator | Michael Keller |
+| Music Copying | Kaye Houston Music |
+| Musical Direction | Rob Bowman |
+| Original Songs | Barry Humphries, Chad Beguelin, Glen Kelly, Matthew Sklar, Michael Feinstein, Nick Rowley, Wayne Barker |
+| Properties Coordinator | Kathy FabianPropstar |
+| Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
+| Video Design | Christopher Cronin |
 | playwright | Barry Humphries |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -277,14 +569,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

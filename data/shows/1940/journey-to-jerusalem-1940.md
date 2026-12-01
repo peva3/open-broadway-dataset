@@ -247,12 +247,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Shadrach"
+      performer: "Charles Desheim"
+      person_id: "16170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Robber; Flaccus"
+      performer: "Paul Genge"
+      person_id: "87629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Centurion"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The 2nd Money Changer; The Beggar"
+      performer: "Joseph Wiseman"
+      person_id: "60114"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "direction"
+      role: "Director"
       name: "Elmer Rice"
       person_id: "30168"
     - department: "design"
@@ -263,10 +295,25 @@ people:
       role: "costume designer"
       name: "Millia Davenport"
       person_id: "79970"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Millia Davenport"
+      person_id: "79970"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew: []
   orchestra: []
   replacements: []
@@ -342,6 +389,7 @@ Although the play was acclaimed, it had an extremely brief run and was not a box
 | --- | --- |
 | Opened | 1940-10-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-10-19 |
 | Performances | 17 |
 | Intermissions | 0 |
@@ -375,8 +423,11 @@ No pre-Broadway engagement recorded.
 | Miriam | Arlene Francis |
 | Reba | Jeannette Chinley |
 | Shadrach | Charles De Sheim |
+| Shadrach | Charles Desheim |
 | The 1st Money Changer | Arnon Ben Ami |
+| The 2nd Money Changer; The Beggar | Joseph Wiseman |
 | The Beggar | Joseph Wiseman |
+| The Centurion | Karl Malden |
 | The Centurion | Karl Malden |
 | The Dove Woman | Juliet Talbot |
 | The Fruit Seller | Joseph Blanton |
@@ -385,6 +436,7 @@ No pre-Broadway engagement recorded.
 | The Pharisee | Henry Walden |
 | The Porter | Walter Kapp |
 | The Robber | Paul Genge |
+| The Robber; Flaccus | Paul Genge |
 | The Scribe | Henry Lascoe |
 | The Soothsayer | Joe De Santis |
 | Zebulon | Alan Manson |
@@ -395,6 +447,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -403,12 +459,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elmer Rice |
 | director | Elmer Rice |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Millia Davenport |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Millia Davenport |
 | scenic designer | Jo Mielziner |
 
@@ -416,6 +476,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Playwrights' Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -430,6 +491,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maxwell Anderson |
 | playwright | Maxwell Anderson |
 
 ## Box Office

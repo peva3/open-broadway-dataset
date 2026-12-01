@@ -465,7 +465,104 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lois and Lucille"
+      performer: "The Barnes Twins"
+      person_id: "103677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clarissa"
+      person_id: "pbp-clarissa"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mavis Mims"
+      person_id: "77280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Porter"
+      person_id: "pbp-nancyporter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Hyers"
+      person_id: "35590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Milton Watson"
+      person_id: "80158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betty Bruce"
+      person_id: "10510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Howard"
+      person_id: "16492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shirl Thomas"
+      person_id: "99872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dody Goodman"
+      person_id: "23706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Mann"
+      person_id: "22032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Remi Martell"
+      person_id: "92103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burke; Singer"
+      performer: "Walter Rinner"
+      person_id: "109282"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Blossom Hart"
+      performer: "Betty Garrett"
+      person_id: "10603"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -481,6 +578,30 @@ people:
       role: "conductor"
       name: "William Parson"
       person_id: "111296"
+    - department: "music"
+      role: "Conductor"
+      name: "William Parson"
+      person_id: "111296"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "William Parson"
+      person_id: "111296"
     - department: "direction"
       role: "director (staging)"
       name: "Hassard Short"
@@ -493,6 +614,18 @@ people:
       role: "choreographer"
       name: "Jack Cole"
       person_id: "50150"
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Additional Staging"
+      name: "Lew Kesler"
+      person_id: "66952"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jack Cole"
+      person_id: "50150"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -501,8 +634,23 @@ people:
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Billy Livingston"
+      person_id: "11564"
   producers:
     - role: "producer"
+      name: "Michael Todd"
+      person_id: "79229"
+    - role: "Producer"
       name: "Michael Todd"
       person_id: "79229"
   crew:
@@ -515,8 +663,129 @@ people:
     - role: "assistant stage manager"
       name: "William Torpey"
       person_id: "111612"
+    - role: "General Stage Manager"
+      name: "Sammy Lambert"
+      person_id: "98280"
+    - role: "Stage Manager"
+      name: "Murray Queen"
+      person_id: "83056"
+    - role: "Assistant Stage Manager"
+      name: "William Torpey"
+      person_id: "111612"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Terry Towne"
+      person_id: "103588"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Forrest Bonshire"
+      person_id: "34431"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "George Sabo"
+      person_id: "39361"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Herbert Ross"
+      person_id: "46704"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jack Malis"
+      person_id: "50457"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jerry Meilan"
+      person_id: "54988"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jules Racine"
+      person_id: "60884"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "June MacLaren"
+      person_id: "61460"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Mischa Pompianov"
+      person_id: "80464"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Muriel Cole"
+      person_id: "82911"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Ruth Ryder"
+      person_id: "97396"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Bobby Preist"
+      person_id: "pbp-bobbypreist"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Dale Preist"
+      person_id: "pbp-dalepreist"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Dick Beard"
+      person_id: "pbp-dickbeard"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Gloria Brooks"
+      person_id: "pbp-gloriabrooks"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jack Foley"
+      person_id: "pbp-jackfoley"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Leon Anthony"
+      person_id: "pbp-leonanthony"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Roma Leigh"
+      person_id: "pbp-romaleigh"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "William Drew"
+      person_id: "pbp-williamdrew"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Ben Murphy"
+      person_id: "9262"
+      character: "M.P.; Singer"
+    - role: "Replacement Performer"
+      name: "Willamae Montur"
+      person_id: "pbp-willamaemontur"
+      character: "Maid"
+    - role: "Replacement Performer"
+      name: "Brayton Lewis"
+      person_id: "12693"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Charles Flynn"
+      person_id: "16289"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "George Lambrose"
+      person_id: "39003"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Gordon Richards"
+      person_id: "41343"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Bob Roland"
+      person_id: "pbp-bobroland"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Edward Cassell"
+      person_id: "pbp-edwardcassell"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Tom Barrigan"
+      person_id: "pbp-tombarrigan"
+      character: "Singer"
 box_office:
   source: null
   first_week: null
@@ -546,11 +815,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -585,6 +852,7 @@ Something for the Boys is a musical with music and lyrics by Cole Porter and a b
 | --- | --- |
 | Opened | 1943-01-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-01-08 |
 | Performances | 422 |
 | Intermissions | 1 |
@@ -602,6 +870,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Betty-Jean | Betty Bruce |
 | Blossom Hart | Ethel Merman |
+| Burke; Singer | Walter Rinner |
 | Chiquita Hart | Paula Laurence |
 | Corp. Burns | William Callahan |
 | Dancer | Stanley Catron |
@@ -612,6 +881,8 @@ No pre-Broadway engagement recorded.
 | Dancer | Bob Davis |
 | Dancer | Albert Gaeta |
 | Dancer | David Mann |
+| Dancer | David Mann |
+| Dancer | Dody Goodman |
 | Dancer | Dolores Goodman |
 | Dancer | Duncan Noble |
 | Dancer | Alice Anthony |
@@ -640,12 +911,14 @@ No pre-Broadway engagement recorded.
 | Dancer | Ruth Godfrey |
 | Harry Hart | Allen Jenkins |
 | Lois & Lucille | The Barnes Twins |
+| Lois and Lucille | The Barnes Twins |
 | Lt. Col. S.D. Grubbs | Jack Hartley |
 | Mary-Frances | Betty Garrett |
 | Melanie Walker | Frances Mercer |
 | Micheala | Anita Alvarez |
 | Mr. Tobias Twitch | William Lynn |
 | Mrs. Grubbs | Madeleine Clive |
+| Performer; Performer | Remi Martell |
 | Roger Calhoun | Jed Prouty |
 | Sgt. Carter | Remi Martell |
 | Sgt. Laddie Green | Stuart Langley |
@@ -662,17 +935,63 @@ No pre-Broadway engagement recorded.
 | Singer | Paul Mario |
 | Singer | Richard Harvey |
 | Staff Sgt. Rocky Fulton | Bill Johnson |
+| Unnamed role | Betty Bruce |
+| Unnamed role | Charles Howard |
+| Unnamed role | Frank Hyers |
+| Unnamed role | Mavis Mims |
+| Unnamed role | Milton Watson |
+| Unnamed role | Shirl Thomas |
+| Unnamed role | Clarissa |
+| Unnamed role | Nancy Porter |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blossom Hart | Betty Garrett | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Terry Towne | Replacement Performer |
+| Dancer | Forrest Bonshire | Replacement Performer |
+| Dancer | George Sabo | Replacement Performer |
+| Dancer | Herbert Ross | Replacement Performer |
+| Dancer | Jack Malis | Replacement Performer |
+| Dancer | Jerry Meilan | Replacement Performer |
+| Dancer | Jules Racine | Replacement Performer |
+| Dancer | June MacLaren | Replacement Performer |
+| Dancer | Mischa Pompianov | Replacement Performer |
+| Dancer | Muriel Cole | Replacement Performer |
+| Dancer | Ruth Ryder | Replacement Performer |
+| Dancer | Bobby Preist | Replacement Performer |
+| Dancer | Dale Preist | Replacement Performer |
+| Dancer | Dick Beard | Replacement Performer |
+| Dancer | Gloria Brooks | Replacement Performer |
+| Dancer | Jack Foley | Replacement Performer |
+| Dancer | Leon Anthony | Replacement Performer |
+| Dancer | Roma Leigh | Replacement Performer |
+| Dancer | William Drew | Replacement Performer |
+| M.P.; Singer | Ben Murphy | Replacement Performer |
+| Maid | Willamae Montur | Replacement Performer |
+| Singer | Brayton Lewis | Replacement Performer |
+| Singer | Charles Flynn | Replacement Performer |
+| Singer | George Lambrose | Replacement Performer |
+| Singer | Gordon Richards | Replacement Performer |
+| Singer | Bob Roland | Replacement Performer |
+| Singer | Edward Cassell | Replacement Performer |
+| Singer | Tom Barrigan | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements | William Parson |
+| Conductor | William Parson |
+| Orchestrations | Don Walker, Hans Spialek, Robert Russell Bennett, Ted Royal |
 | conductor | William Parson |
 | lyricist | Cole Porter |
 | orchestrator | Don Walker |
@@ -681,6 +1000,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Staging | Lew Kesler |
+| Choreographer | Jack Cole |
+| Staging | Hassard Short |
 | choreographer | Jack Cole |
 | director (book direction) | Herbert Fields |
 | director (staging) | Hassard Short |
@@ -689,6 +1011,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Billy Livingston |
+| Lighting Design | Hassard Short |
+| Scenic Design | Howard Bay |
 | costume designer | Billy Livingston |
 | scenic designer | Howard Bay |
 
@@ -696,6 +1021,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | Louis Epstein |
+| General Press Representative | Bill Doll |
+| Press Representative | Frank Goodman, Lewis Harmon |
+| Producer | Michael Todd |
 | advertising | Lawrence Weiner |
 | company manager | Louis Epstein |
 | general press representative | Bill Doll |
@@ -706,6 +1036,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Torpey |
+| General Stage Manager | Sammy Lambert |
+| Stage Manager | Murray Queen |
 | assistant stage manager | William Torpey |
 | general stage manager | Sammy Lambert |
 | stage manager | Murray Queen |
@@ -718,6 +1051,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dorothy Fields, Herbert Fields |
+| Direction of Book | Herbert Fields |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
 | assistant to mr. bay | Albert A Ostrander |
 | assistant to mr. cole | Lauretta Jefferson |
 | assistant to mr. livingston | Grace Houston |
@@ -744,14 +1081,13 @@ Three cousins inherit a Texas ranch that is next to a military base. Blossom Har
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

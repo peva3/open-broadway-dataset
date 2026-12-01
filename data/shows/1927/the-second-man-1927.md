@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-04-11"
-  closing: null
+  closing: "1927-09-01"
 counts:
   previews: null
   performances: 178
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1927-04-11"
-      end: null
+      end: "1927-09-01"
       note: null
   pre_broadway:
     flagged: false
@@ -73,7 +73,17 @@ people:
       role: "director (staging)"
       name: "Philip Moeller"
       person_id: "89798"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
+  producers:
+    - role: "Producer"
+      name: "Philip Moeller"
+      person_id: "89798"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -109,7 +119,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -149,12 +158,13 @@ The Second Man was adapted for a 1930 RKO early sound film called He Knew Women.
 | --- | --- |
 | Opened | 1927-04-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-09-01 |
 | Performances | 178 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -176,6 +186,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -184,6 +198,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
 ## Design
@@ -192,7 +207,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Philip Moeller, The Theatre Guild |
 
 ## Stage Crew
 
@@ -206,6 +223,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | SN Behrman |
 | playwright | SN Behrman |
 
 ## Box Office
@@ -230,7 +248,6 @@ Act III (Same as Act I. Afternoon of the next day.) Unused to alcohol, Austin ha
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

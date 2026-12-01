@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-05-16"
-  closing: null
+  closing: "1939-05-31"
 counts:
   previews: null
   performances: 6
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1939-05-16"
-      end: null
+      end: "1939-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Postman"
+      performer: "Royal Cutter"
+      person_id: "pbp-royalcutter"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,17 +150,32 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
       name: "Louis Kennel"
       person_id: "69152"
   producers:
     - role: "producer"
       name: "Forbes Dawson"
       person_id: "34408"
+    - role: "Producer"
+      name: "Forbes Dawson"
+      person_id: "34408"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sorele Sayer"
+      person_id: "100641"
+      character: "Photographer"
 box_office:
   source: null
   first_week: null
@@ -187,7 +209,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -217,12 +238,13 @@ sources:
 | --- | --- |
 | Opened | 1939-05-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-05-31 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -246,6 +268,7 @@ No pre-Broadway engagement recorded.
 | Miss McLean | Jacqueline DeWit |
 | Photographer | Sorele Sayer |
 | Postman | Cutter |
+| Postman | Royal Cutter |
 | Radio Commentator | Jack Hasler |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -253,6 +276,12 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Photographer | Sorele Sayer | Replacement Performer |
 
 ## Music
 
@@ -262,18 +291,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Forbes Dawson |
 | producer | Forbes Dawson |
 
 ## Stage Crew
@@ -288,6 +320,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward R Sammis, Ernest V. Heyn |
 | playwright | Edward R Sammis |
 
 ## Box Office
@@ -308,7 +341,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

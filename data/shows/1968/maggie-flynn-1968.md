@@ -13,13 +13,13 @@ dates:
   opening: "1968-10-23"
   closing: "1969-01-05"
 counts:
-  previews: null
+  previews: 6
   performances: 82
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1968-10-23"
       end: "1969-01-05"
@@ -338,7 +338,115 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Stiltsy"
+      performer: "Roy Barry"
+      person_id: "96488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Bonnell"
+      person_id: "23915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet"
+      performer: "Sharon Catherine Brown"
+      person_id: "99517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Clown"
+      performer: "Jack Cassidy"
+      person_id: "50132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Evening; Mrs. Savage"
+      performer: "Sandie Fields"
+      person_id: "98455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deaf Lady; Gladys"
+      performer: "Betty Linton"
+      person_id: "pbp-bettylinton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellini; Gen. Parkinton"
+      performer: "Robert Mandan"
+      person_id: "94486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant; Sprague Sergeant"
+      performer: "Larry Pool"
+      person_id: "64773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Piedmont; Carter; Fireman"
+      performer: "Charles Rule"
+      person_id: "16922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Lady; Mrs. Opdyke"
+      performer: "Jeannette Seibert"
+      person_id: "54098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly; Mrs. Van Stock; Tessie"
+      performer: "Hazel Weber Steck"
+      person_id: "44827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chrysanthemum"
+      performer: "Cheri Wells"
+      person_id: "pbp-cheriwells"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Maggie Flynn"
+      performer: "Marilyn Child"
+      person_id: "73817"
+      covers: null
+      start: null
+      end: null
+    - character: "Phineas"
+      performer: "Robert Roman"
+      person_id: "94751"
+      covers: null
+      start: null
+      end: null
+    - character: "Effram"
+      performer: "Derick Jones"
+      person_id: "23140"
+      covers: null
+      start: null
+      end: null
+    - character: "Mick"
+      performer: "George Tregre"
+      person_id: "39500"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -358,8 +466,28 @@ people:
       role: "dance music arranger"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "John Lesko"
+      person_id: "57977"
     - department: "direction"
       role: "choreographer"
+      name: "Brian Macdonald"
+      person_id: "12903"
+    - department: "direction"
+      role: "Director"
+      name: "Morton DaCosta"
+      person_id: "81930"
+    - department: "direction"
+      role: "Choreographer"
       name: "Brian Macdonald"
       person_id: "12903"
     - department: "design"
@@ -378,6 +506,22 @@ people:
       role: "scenic designer"
       name: "William Eckart"
       person_id: "110556"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "W Robert LaVine"
+      person_id: "108582"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "John Bowab"
@@ -385,6 +529,9 @@ people:
     - role: "producer (in association with)"
       name: "Levin Townsend Enterprises"
       person_id: "66915"
+    - role: "Producer"
+      name: "John Bowab"
+      person_id: "56939"
   crew:
     - role: "stage manager"
       name: "Lee Murray"
@@ -395,6 +542,15 @@ people:
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Production Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Stage Manager"
+      name: "Lee Murray"
+      person_id: "65687"
+    - role: "Assistant Stage Manager"
+      name: "Nick Malekos"
+      person_id: "84689"
   orchestra: []
   replacements: []
 box_office:
@@ -441,11 +597,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -470,7 +624,7 @@ sources:
 
 # Maggie Flynn
 
-*Original musical · opened 23 October 1968 at the ANTA Washington Square Theatre, New York*
+*Original musical · opened 23 October 1968 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -483,11 +637,12 @@ Based on an idea by John Flaxman, it was inspired by a true story set in the New
 | --- | --- |
 | Opened | 1968-10-23 |
 | Previewed from | — |
+| Previews | 6 |
 | Closed | 1969-01-05 |
 | Performances | 82 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -498,6 +653,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Lady; Mrs. Opdyke | Jeannette Seibert |
 | 1st Soldier | Roger Bigelow |
 | 2nd Lady | June Eve Story |
 | 2nd Soldier | James Senn |
@@ -506,12 +662,16 @@ No pre-Broadway engagement recorded.
 | Andrew | Giancarlo Esposito |
 | Atlas | Robert Roman |
 | Bellini | Robert Mandan |
+| Bellini; Gen. Parkinton | Robert Mandan |
 | Bob Jefferson | Bill Barrian |
 | Capt. Piedmont | Charles Rule |
+| Capt. Piedmont; Carter; Fireman | Charles Rule |
 | Chrysanthemum | Cheri Welles |
+| Chrysanthemum | Cheri Wells |
 | Clancy | Mario Maroze |
 | Col. John Farraday | Robert Kaye |
 | Deaf Lady | Betty Hyatt Linton |
+| Deaf Lady; Gladys | Betty Linton |
 | Donnelly | Austin Colyer |
 | Effram | Derick Jones |
 | Effram | Peter Oliver Norman |
@@ -520,11 +680,14 @@ No pre-Broadway engagement recorded.
 | Hyacinth | Jewel Hoston |
 | Iris | Irene Cara |
 | Lady of the Evening | Reby Howells |
+| Lady of the Evening; Mrs. Savage | Sandie Fields |
+| Lieutenant; Sprague Sergeant | Larry Pool |
 | Maggie Flynn | Marilyn Child |
 | Maggie Flynn | Shirley Jones |
 | Mary O'Cleary | Jennifer Darling |
 | Mick | John Stanzel |
 | Molly | Hazel Weber Steck |
+| Molly; Mrs. Van Stock; Tessie | Hazel Weber Steck |
 | Mrs. Opdyke | Jeannette Seibert |
 | Mrs. Savage | Sandie Fields |
 | Mrs. Vanderhoff | Sibyl Bowan |
@@ -536,8 +699,12 @@ No pre-Broadway engagement recorded.
 | Phineas | Jack Cassidy |
 | Soldier Ed Walters | Dallas Johann |
 | Sprague Sergeant | Larry Pool |
+| Stiltsy | Roy Barry |
+| The Clown | Jack Cassidy |
 | Timmy | William James |
+| Unnamed role | Don Bonnell |
 | Violet | Sharon Brown |
+| Violet | Sharon Catherine Brown |
 | Walter | Douglas Grant |
 | Will Jefferson | Mitchell Taylor |
 | William | Clarence Espinosa |
@@ -547,12 +714,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Effram | Derick Jones | Understudy/Swing |
+| Maggie Flynn | Marilyn Child | Understudy/Swing |
+| Mick | George Tregre | Understudy/Swing |
+| Phineas | Robert Roman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | John Lesko |
+| Vocal Arrangements | John Lesko |
 | bookwriter/composer/lyricist | George David Weiss |
 | dance music arranger | Trude Rittman |
 | musical director | John Lesko |
@@ -562,12 +741,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Brian Macdonald |
+| Director | Morton DaCosta |
 | choreographer | Brian Macdonald |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | W Robert LaVine |
+| Hair Design | Ronald Demann |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William and Jean Eckart |
 | costume designer | W Robert LaVine |
 | hair designer | Ronald Demann |
 | lighting designer | Tharon Musser |
@@ -577,6 +762,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Paul Phillips |
+| Company Manager | Seth L Schapiro |
+| General Manager | Joseph Harris |
+| Press Representative | Harvey B Sabinson, Lee Solters |
+| Producer | John Bowab |
 | casting | Paul Phillips |
 | company manager | Seth L Schapiro |
 | general manager | Joseph P Harris |
@@ -588,6 +778,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Nick Malekos |
+| Production Stage Manager | Terence J. Little |
+| Stage Manager | Lee Murray |
 | assistant stage manager | Nick Malekos |
 | production stage manager | Terence Little |
 | stage manager | Lee Murray |
@@ -600,6 +793,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on an idea | John Flaxman |
+| Book | George Weiss, Hugo Peretti, Luigi Creatore |
+| Book written in collaboration with | Morton DaCosta |
+| Dance Arrangements | Trude Rittman |
+| Lyrics | George Weiss, Hugo Peretti, Luigi Creatore |
+| Music | George Weiss, Hugo Peretti, Luigi Creatore |
+| Produced in association with | Harris Associates, Levin Townsend Enterprises |
 | bookwriter | Hugo Peretti |
 | bookwriter (additional) | Morton Da Costa |
 | settings | Jean Eckart |
@@ -630,13 +830,12 @@ During the American Civil War, Maggie Flynn, a young Irish woman living in New Y
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

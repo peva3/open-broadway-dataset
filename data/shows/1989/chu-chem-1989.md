@@ -163,7 +163,118 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Kevin Gray"
+      person_id: "63640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Concubine; Na-Mi; Villager"
+      performer: "Simone Gee"
+      person_id: "100316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Concubine; Daf-ah-Dil; Villager"
+      performer: "Zoie Lam"
+      person_id: "112625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ho-Ke; Propman; Villager"
+      performer: "Jason Ma"
+      person_id: "pbp-jasonma"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Propman; Shu-Wo; Villager"
+      performer: "Kenji Nakao"
+      person_id: "63270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nu-Wo; Propman; Villager"
+      performer: "Paul Nakauchi"
+      person_id: "87867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hong Ho (The Governor)"
+      performer: "Shev Rodgers"
+      person_id: "99853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Concubine; Lei-An; Villager"
+      performer: "Keelee Wright"
+      person_id: "pbp-keeleewright"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chueh-Wu; Guard; Propman"
+      performer: "Nephi Jay Wimmer"
+      person_id: "84418"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Chu Chem; Hong Ho (The Governor); Yakob"
+      performer: "Michael Ingram"
+      person_id: "78783"
+      covers: null
+      start: null
+      end: null
+    - character: "Lotte"
+      performer: "Mary Munger"
+      person_id: "76134"
+      covers: null
+      start: null
+      end: null
+    - character: "Daf-ah-Dil"
+      performer: "Simone Gee"
+      person_id: "100316"
+      covers: null
+      start: null
+      end: null
+    - character: "Guard; The Prompter"
+      performer: "Jason Ma"
+      person_id: "pbp-jasonma"
+      covers: null
+      start: null
+      end: null
+    - character: "The Prince; The Prince's Brother"
+      performer: "Paul Nakauchi"
+      person_id: "87867"
+      covers: null
+      start: null
+      end: null
+    - character: "Propman"
+      performer: "David Stoll"
+      person_id: "22319"
+      covers: null
+      start: null
+      end: null
+    - character: "Concubine; Lei-An; Na-Mi; Villager"
+      performer: "Christine Toy Johnson"
+      person_id: "17981"
+      covers: null
+      start: null
+      end: null
+    - character: "The Elder"
+      performer: "Nephi Jay Wimmer"
+      person_id: "84418"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -183,12 +294,32 @@ people:
       role: "composer"
       name: "Mitch Leigh"
       person_id: "81171"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Brett Alan Sommer"
+      person_id: "12774"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Gibson"
+      person_id: "78695"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
       person_id: "2158"
     - department: "direction"
       role: "casting director"
+      name: "Stephanie Klapper"
+      person_id: "101145"
+    - department: "direction"
+      role: "Musical and Vocal Director"
+      name: "Don Jones"
+      person_id: "23999"
+    - department: "direction"
+      role: "Staging"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Casting Director"
       name: "Stephanie Klapper"
       person_id: "101145"
     - department: "design"
@@ -203,11 +334,33 @@ people:
       role: "costume designer"
       name: "Kenneth M Yount"
       person_id: "63396"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert D Mitchell"
+      person_id: "93952"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kenneth M Yount"
+      person_id: "63396"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Sturm"
+      person_id: "53196"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary M Stocker"
+      person_id: "37735"
   producers:
     - role: "assistant to the producer"
       name: "Shelley Nadell"
       person_id: "99717"
     - role: "producer"
+      name: "William D Rollnick"
+      person_id: "110462"
+    - role: "Producer"
+      name: "The Mitch Leigh Company"
+      person_id: "pbp-themitchleighcompany"
+    - role: "Producer"
       name: "William D Rollnick"
       person_id: "110462"
   crew:
@@ -220,6 +373,15 @@ people:
     - role: "stage manager"
       name: "Larry Smith"
       person_id: "64800"
+    - role: "Production Stage Manager"
+      name: "Geraldine Teagarden"
+      person_id: "40015"
+    - role: "Stage Manager"
+      name: "Larry Smith"
+      person_id: "64800"
+    - role: "Assistant Stage Manager"
+      name: "David Stoll"
+      person_id: "22319"
   orchestra:
     - instrument: "keyboard 2"
       performer: "Brett Alan Sommer"
@@ -232,6 +394,22 @@ people:
     - instrument: "electric bass"
       performer: "Ray Kilday"
       person_id: "91552"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Don Jones"
+      person_id: "23999"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Brett Alan Sommer"
+      person_id: "12774"
+      chair: null
+    - instrument: "Electric Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
+    - instrument: "Guitar Synthesizer"
+      performer: "Kevin Kuhn"
+      person_id: "63658"
       chair: null
   replacements: []
 box_office:
@@ -307,11 +485,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -348,6 +524,7 @@ Chu Chem is a musical with a book by Ted Allen, lyrics by Jim Haines and Jack Wo
 | --- | --- |
 | Opened | 1989-03-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1989-05-14 |
 | Performances | 68 |
 | Intermissions | 1 |
@@ -364,22 +541,31 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Chu Chem | Mark Zeller |
+| Chueh-Wu; Guard; Propman | Nephi Jay Wimmer |
 | Concubine | Simone Gee |
 | Concubine | Christine Toy Johnson |
 | Concubine | Keelee Seetoo |
+| Concubine; Daf-ah-Dil; Villager | Zoie Lam |
+| Concubine; Lei-An; Villager | Keelee Wright |
+| Concubine; Na-Mi; Villager | Simone Gee |
+| Ho-Ke; Propman; Villager | Jason Ma |
 | Hong Ho (The Governor) | Chev Rodgers |
 | Hong Ho (The Governor) | Michael Ingram |
+| Hong Ho (The Governor) | Shev Rodgers |
 | Lotte | Emily Zacharias |
 | Lotte | Mary Munger |
 | Nu-Wo | Paul Nakauchi |
+| Nu-Wo; Propman; Villager | Paul Nakauchi |
 | Propman | David Stoll |
 | Propman | "i" Jason Ma |
 | Propman | Kenji Nakao |
 | Propman | Nephi Jay Wimmer |
+| Propman; Shu-Wo; Villager | Kenji Nakao |
 | The Elder | Alvin Lum |
 | The Prince | Thom Sesma |
 | The Prince's Brother | Hechter Ubarry |
 | The Prompter | Timm Fujii |
+| Unnamed role | Kevin Gray |
 | Villager | Zoie Lam |
 | Yakob | Irving Burton |
 
@@ -387,12 +573,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chu Chem; Hong Ho (The Governor); Yakob | Michael Ingram | Understudy/Swing |
+| Concubine; Lei-An; Na-Mi; Villager | Christine Toy Johnson | Understudy/Swing |
+| Daf-ah-Dil | Simone Gee | Understudy/Swing |
+| Guard; The Prompter | Jason Ma | Understudy/Swing |
+| Lotte | Mary Munger | Understudy/Swing |
+| Propman | David Stoll | Understudy/Swing |
+| The Elder | Nephi Jay Wimmer | Understudy/Swing |
+| The Prince; The Prince's Brother | Paul Nakauchi | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Brett Alan Sommer |
+| Music Orchestrations | Michael Gibson |
 | composer | Mitch Leigh |
 | lyricist | Jack Wohl |
 | musical director | "i" Don Jones |
@@ -402,6 +603,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Stephanie Klapper |
+| Musical and Vocal Director | Don Jones |
+| Staging | Albert Marre |
 | casting director | Stephanie Klapper |
 | director | Albert Marre |
 
@@ -409,6 +613,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kenneth M Yount |
+| Lighting Design | Jason Sturm |
+| Scenic Design | Robert D Mitchell |
+| Sound Design | Gary M Stocker |
 | costume designer | Kenneth M Yount |
 | lighting designer | Jason Sturm |
 | sound designer | Gary M Stocker |
@@ -417,6 +625,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Assistant Company Manager | Erich Hamner |
+| General Manager | Abbie M Strassler, Niko Companies, Ltd. |
+| General Press Representative | Glenna Freedman, Sam Rudy, Shirley+Herz+Associates |
+| Press Representative | Pete Sanders |
+| Producer | The Mitch Leigh Company, William D Rollnick |
 | advertising | LeDonne  Wilner |
 | assistant company manager | Erich Hamner |
 | assistant to the general manager | Richard Shulman |
@@ -429,6 +643,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Stoll |
+| Production Stage Manager | Geraldine Teagarden |
+| Stage Manager | Larry Smith |
 | assistant stage manager | David Stoll |
 | production stage manager | Geraldine Teagarden |
 | stage manager | Larry Smith |
@@ -437,6 +654,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Electric Bass | Raymond Kilday |
+| Guitar Synthesizer | Kevin Kuhn |
+| Keyboard 1 | Don Jones |
+| Keyboard 2 | Brett Alan Sommer |
 | electric bass | Ray Kilday |
 | keyboard 1 | Don Jones |
 | keyboard 2 | Brett Alan Sommer |
@@ -445,6 +666,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Ted Allen |
+| Dance Material for the Jewish Repertory Theatre Production | Rosalind Newman |
+| First New York Production | The Jewish Repertory Theatre |
+| Lyrics | Jack Wohl, Jim Haines |
+| Music | Mitch Leigh |
+| Music Contractor | William Meade |
+| Photographer | Carol Rosegg, Martha Swope and Associates |
+| Production Supervisor | Dwight Frye |
+| Wind Synthesizer | William Meade |
 | music contractor | William Meade |
 | production photographer | Carol Rosegg |
 | production supervisor | Dwight Frye |
@@ -482,13 +712,10 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -13,7 +13,7 @@ dates:
   opening: "1970-02-03"
   closing: "1970-02-28"
 counts:
-  previews: null
+  previews: 1
   performances: 23
   intermissions: 1
 runtime_minutes: null
@@ -49,11 +49,18 @@ people:
       role: "composer (additional music)"
       name: "J Plante"
       person_id: "49693"
+    - department: "music"
+      role: "Musical Director"
+      name: "Henri Byrs"
+      person_id: "45895"
   producers:
     - role: "producer (in association with)"
       name: "Albert I Fill"
       person_id: "2117"
     - role: "producer"
+      name: "Norman Twain"
+      person_id: "85512"
+    - role: "Producer"
       name: "Norman Twain"
       person_id: "85512"
   crew: []
@@ -81,6 +88,46 @@ people:
     - instrument: "guitar"
       performer: "Robert Mann"
       person_id: "94488"
+      chair: null
+    - instrument: "Baritone Sax and Bass Clarinet"
+      performer: "Jerome Richardson"
+      person_id: "pbp-jeromerichardson"
+      chair: null
+    - instrument: "Drums"
+      performer: "Allan Schwartzberg"
+      person_id: "3710"
+      chair: null
+    - instrument: "Fender Bass"
+      performer: "Herb Bushler"
+      person_id: "46483"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Robert Mann"
+      person_id: "94488"
+      chair: null
+    - instrument: "Organ and Piano"
+      performer: "Patrick Rebillot"
+      person_id: "pbp-patrickrebillot"
+      chair: null
+    - instrument: "Tenor Sax and Flute"
+      performer: "Lewis Trabackin"
+      person_id: "67067"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Harry Di Vito"
+      person_id: "43909"
+      chair: null
+    - instrument: "Trombone"
+      performer: "David Barageron"
+      person_id: "pbp-davidbarageron"
+      chair: null
+    - instrument: "Trumpet and Fleugelhorn"
+      performer: "Randal Brecker"
+      person_id: "pbp-randalbrecker"
+      chair: null
+    - instrument: "Trumpet and Fleugelhorn"
+      performer: "Alan Rubin"
+      person_id: "1920"
       chair: null
   replacements: []
 box_office:
@@ -144,6 +191,7 @@ sources:
 | --- | --- |
 | Opened | 1970-02-03 |
 | Previewed from | — |
+| Previews | 1 |
 | Closed | 1970-02-28 |
 | Performances | 23 |
 | Intermissions | 1 |
@@ -167,10 +215,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Henri Byrs |
 | composer (additional music) | J Plante |
 | conductor | Henri Byrs |
 
@@ -186,6 +239,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| General Manager | Sherman Gross |
+| General Press Representative | Frank Goodman, Les Schecter |
+| Producer | Norman Twain |
 | advertising | Fred Golden |
 | general manager | Sherman Gross |
 | general press representative | Les Schecter |
@@ -200,6 +257,14 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Baritone Sax and Bass Clarinet | Jerome Richardson |
+| Drums | Allan Schwartzberg |
+| Fender Bass | Herb Bushler |
+| Guitar | Robert Mann |
+| Organ and Piano | Patrick Rebillot |
+| Tenor Sax and Flute | Lewis Trabackin |
+| Trombone | David Barageron, Harry Di Vito |
+| Trumpet and Fleugelhorn | Alan Rubin, Randal Brecker |
 | drums | Allan Schwartzberg |
 | fender bass | Herb Bushler |
 | guitar | Robert Mann |
@@ -211,6 +276,14 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics | G. Gavarantz, J Davis, P. Roche, T. Veran |
+| Additional music | F. Dorin, J Plante |
+| Conducted | Henri Byrs |
+| Featured Songs | Charles Aznavour |
+| Lyrics translated | B. Morrisson, Benjamin M. Kaye, D. Newburg, G. Lees, H. Kretzmer, M. Stellman, R. Deleon |
+| Music Contractor | Herbert Harris |
+| Pianist | Henri Byrs |
+| Production Supervisor | Leon Sanossian |
 | music contractor | Herbert Harris |
 | production supervisor | Leon Sanossian |
 

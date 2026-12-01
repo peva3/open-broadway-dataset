@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-01-21"
   opening: "1975-01-26"
   closing: "1975-03-22"
 counts:
-  previews: null
+  previews: 7
   performances: 65
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1975-01-26"
       end: "1975-03-22"
@@ -79,12 +79,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Charlie"
+      performer: "Barry Nelson"
+      person_id: "90489"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nancy; Sarah"
+      performer: "Augusta Dabney"
+      person_id: "7685"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie"
+      performer: "William Prince"
+      person_id: "111336"
+      covers: null
+      start: null
+      end: null
+    - character: "Leslie"
+      performer: "Allen Williams"
+      person_id: "3831"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "direction"
+      role: "Director"
       name: "Edward Albee"
       person_id: "27657"
     - department: "design"
@@ -95,10 +124,31 @@ people:
       role: "scenic designer"
       name: "James Tilton"
       person_id: "52223"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
   producers:
     - role: "producer"
       name: "Charles Woodward"
       person_id: "17177"
+    - role: "Producer"
+      name: "Richard Barr"
+      person_id: "92496"
+    - role: "Producer"
+      name: "Charles Woodward"
+      person_id: "17177"
+    - role: "Producer"
+      name: "Clinton Wilder"
+      person_id: "19179"
   crew:
     - role: "stage manager"
       name: "Charles Kindl"
@@ -106,6 +156,12 @@ people:
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "Production Stage Manager"
+      name: "Mark Wright"
+      person_id: "74847"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
   orchestra: []
   replacements: []
 box_office:
@@ -182,11 +238,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -212,7 +265,7 @@ sources:
 
 # Seascape
 
-*Original play · opened 26 January 1975 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 26 January 1975 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -223,12 +276,13 @@ Seascape is a two-act play by American playwright Edward Albee.  He completed it
 | Field | Value |
 | --- | --- |
 | Opened | 1975-01-26 |
-| Previewed from | — |
+| Previewed from | 1975-01-21 |
+| Previews | 7 |
 | Closed | 1975-03-22 |
 | Performances | 65 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -241,6 +295,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Charlie | William Prince |
 | Charlie | Barry Nelson |
+| Charlie | Barry Nelson |
 | Leslie | Frank Langella |
 | Leslie | Allen Williams |
 | Nancy | Deborah Kerr |
@@ -251,7 +306,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie | William Prince | Understudy/Swing |
+| Leslie | Allen Williams | Understudy/Swing |
+| Nancy; Sarah | Augusta Dabney | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -261,12 +324,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Albee |
 | director | Edward Albee |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Fred Voelpel |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
 | costume designer | Fred Voelpel |
 | scenic designer | James Tilton |
 
@@ -274,6 +341,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Assistant General Manager | Michael O'Rand |
+| General Manager | Michael Kasdan |
+| General Press Representative | Betty Lee Hunt Associates, Inc. |
+| Press Associate | Maria Cristina Pucci |
+| Press Representative | Stanley F Kamkinsky |
+| Producer | Charles Woodward, Clinton Wilder, Richard Barr |
 | advertising | Mike Mones |
 | assistant general manager | Michael O'Rand |
 | general manager | Michael Kasdan |
@@ -285,6 +359,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mark Wright |
+| Stage Manager | Charles Kindl |
 | production stage manager | Mark Wright |
 | stage manager | Charles Kindl |
 
@@ -296,6 +372,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Friedman-Abeles |
+| Writer | Edward Albee |
 | assistant to mr. tilton | Elizabeth Holloway |
 | playwright | Edward Albee |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -327,15 +405,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

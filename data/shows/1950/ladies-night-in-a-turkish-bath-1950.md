@@ -7,14 +7,14 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1950-02-17"
-  closing: null
+  closing: "1950-03-11"
 counts:
   previews: null
-  performances: 0
+  performances: 105
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1950-02-17"
-      end: null
+      end: "1950-03-11"
       note: null
   pre_broadway:
     flagged: false
@@ -100,12 +100,29 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mike Bonner"
+      performer: "Rodney McLennan"
+      person_id: "95315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dagmar"
+      person_id: "pbp-dagmar"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "George W Brandt"
+      person_id: "39535"
+    - role: "Producer"
       name: "George W Brandt"
       person_id: "39535"
   crew: []
@@ -144,7 +161,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -174,12 +190,13 @@ sources:
 | --- | --- |
 | Opened | 1950-02-17 |
 | Previewed from | — |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 1950-03-11 |
+| Performances | 105 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -191,12 +208,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Mike Bonner | Joe Maross |
 | Mike Bonner | Rod McLennan |
+| Mike Bonner | Rodney McLennan |
 | Performer | Jennie Lewis |
 | Performer | Joyce Randolph |
 | Performer | Lucie Lancaster |
 | Performer | Lucille Benson |
 | Performer | Marian Leeds |
 | Performer | Martha Morton |
+| Performer | Dagmar |
 | Professor Matthews | Dan Frazier |
 | Professor Matthews | Danny Dayton |
 
@@ -205,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -222,6 +245,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George W Brandt |
 | producer | George W Brandt |
 
 ## Stage Crew
@@ -254,7 +278,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

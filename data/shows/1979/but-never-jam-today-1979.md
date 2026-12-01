@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-07-20"
   opening: "1979-07-31"
   closing: "1979-08-05"
 counts:
-  previews: null
+  previews: 6
   performances: 8
   intermissions: 1
 runtime_minutes: null
@@ -128,6 +128,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mushroom; The Cheshire Cat; The Mock Turtle; The White Rabbit"
+      performer: "Jeffrey Anderson Gunter"
+      person_id: "54270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mushroom"
+      performer: "Brenda Braxton"
+      person_id: "12704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mushroom"
+      performer: "Sharon K Brooks"
+      person_id: "99529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Black Queen"
+      performer: "Lynne Clifton Allen"
+      person_id: "70492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cook; Mushroom; The Dormouse"
+      performer: "Celestine DeSaussure"
+      person_id: "15708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caterpillar; Cook; The Seven of Spades; Tweedledee"
+      performer: "Cleavant Derricks"
+      person_id: "18944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cook; The Five of Spades; The March Hare"
+      performer: "Sheila Ellis"
+      person_id: "99626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Queen of Hearts; The White Queen"
+      performer: "Charlene Harris"
+      person_id: "15841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Humpty-Dumpty; The Duchess; The King of Hearts"
+      performer: "Reginald VelJohnson"
+      person_id: "92068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Mushroom"
+      performer: "Garry Q Lewis"
+      person_id: "37657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mad Hatter; The Two of Spades; Tweedledum"
+      performer: "Jai Oscar St. John"
+      person_id: "pbp-jaioscarstjohn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Mushroom"
+      performer: "Clayton Strange"
+      person_id: "18939"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -152,6 +236,50 @@ people:
       role: "orchestrator (special orchestrations)"
       name: "HB Barnum"
       person_id: "42762"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bert Keyes"
+      person_id: "9879"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Dick Loeb"
+      person_id: "23498"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Dick Loeb"
+      person_id: "23498"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Walt Levinsky"
+      person_id: "pbp-waltlevinsky"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Gary Anderson"
+      person_id: "pbp-garyanderson"
+    - department: "music"
+      role: "Special Orchestration"
+      name: "HB Barnum"
+      person_id: "42762"
+    - department: "music"
+      role: "Dance Music"
+      name: "HB Barnum"
+      person_id: "42762"
+    - department: "music"
+      role: "Special Orchestration"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "music"
+      role: "Choral Arrangements and Vocal Preparation"
+      name: "Cleavant Derricks"
+      person_id: "18944"
     - department: "direction"
       role: "choreographer"
       name: "Talley Beatty"
@@ -160,6 +288,10 @@ people:
       role: "director"
       name: "Vinnette Carroll"
       person_id: "107510"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Talley Beatty"
+      person_id: "102963"
     - department: "design"
       role: "special effects designer"
       name: "Chic Silber"
@@ -176,6 +308,22 @@ people:
       role: "scenic designer"
       name: "William Schroder"
       person_id: "111466"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "associate producer"
       name: "Gene Messinger"
@@ -183,6 +331,21 @@ people:
     - role: "producer"
       name: "Urban Arts Theatre"
       person_id: "106450"
+    - role: "Producer"
+      name: "Arch Nadler"
+      person_id: "pbp-archnadler"
+    - role: "Producer"
+      name: "Anita MacShane"
+      person_id: "5136"
+    - role: "Producer"
+      name: "Urban Arts Theatre"
+      person_id: "106450"
+    - role: "Associate Producer"
+      name: "Herb Hugel"
+      person_id: "pbp-herbhugel"
+    - role: "Associate Producer"
+      name: "Gene Messinger"
+      person_id: "37993"
   crew:
     - role: "assistant stage manager"
       name: "Gerard Campbell"
@@ -193,6 +356,15 @@ people:
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
+      name: "Robert Charles"
+      person_id: "93870"
+    - role: "Assistant Stage Manager"
+      name: "Gerard Campbell"
+      person_id: "40028"
   orchestra: []
   replacements: []
 box_office:
@@ -227,7 +399,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -263,7 +434,8 @@ But Never Jam Today is a 1979 musical with music by Bert Keyes and Bob Larimer, 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-07-31 |
-| Previewed from | — |
+| Previewed from | 1979-07-20 |
+| Previews | 6 |
 | Closed | 1979-08-05 |
 | Performances | 8 |
 | Intermissions | 1 |
@@ -282,14 +454,26 @@ No pre-Broadway engagement recorded.
 | Alice | Marilynn Winbush |
 | Black Queen | Lynne Clifton Allen |
 | Caterpillar/Cook/Tweedledee/Seven of Spades | Cleavant Derricks |
+| Caterpillar; Cook; The Seven of Spades; Tweedledee | Cleavant Derricks |
 | Cook | Sheila Ellis |
+| Cook; Mushroom; The Dormouse | Celestine DeSaussure |
+| Cook; The Five of Spades; The March Hare | Sheila Ellis |
+| Guard; Mushroom | Clayton Strange |
+| Guard; Mushroom | Garry Q Lewis |
+| Humpty-Dumpty; The Duchess; The King of Hearts | Reginald VelJohnson |
+| Mushroom | Brenda Braxton |
 | Mushroom | Celestine DeSaussure |
+| Mushroom | Sharon K Brooks |
+| Mushroom; The Cheshire Cat; The Mock Turtle; The White Rabbit | Jeffrey Anderson Gunter |
 | Mushrooms | Brenda Braxton |
 | Mushrooms | Clayton Strange |
 | Mushrooms | Garry Q Lewis |
 | Mushrooms | Sharon K Brooks |
 | Persona Non Grata | Lynne Thigpen |
+| The Black Queen | Lynne Clifton Allen |
 | The King of Hearts | Reginald Vel Johnson |
+| The Mad Hatter; The Two of Spades; Tweedledum | Jai Oscar St. John |
+| The Queen of Hearts; The White Queen | Charlene Harris |
 | The White Queen | Charlene Harris |
 | Tweedledum | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | White Rabbit/Cheshire Cat/Mock Turtle | Jeffrey Anderson Gunter |
@@ -300,10 +484,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Dick Loeb, Gary Anderson, Walt Levinsky |
+| Choral Arrangements and Vocal Preparation | Cleavant Derricks |
+| Dance Music | HB Barnum |
+| Incidental Music | Donald Johnston |
+| Music Orchestrations | Bert Keyes |
+| Musical Director | Donald Johnston |
+| Orchestrator | Dick Loeb |
+| Special Orchestration | HB Barnum, Larry Blank |
 | composer | Bob Larimer |
 | orchestrator | Bert Keyes |
 | orchestrator (additional orchestrations) | Dick Loeb |
@@ -314,6 +510,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Talley Beatty |
 | choreographer | Talley Beatty |
 | director | Vinnette Carroll |
 
@@ -321,6 +518,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Schroder |
+| Lighting Design | Ken Billington |
+| Scenic Design | William Schroder |
+| Sound Design | T Richard Fitzgerald |
 | lighting designer | Ken Billington |
 | scenic designer | William Schroder |
 | sound designer | T Richard Fitzgerald |
@@ -330,6 +531,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Gene Messinger, Herb Hugel |
+| Company Manager | James Kimo Gerald |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| Press Representative | Alpert  LeVine, Mark Goldstaub |
+| Producer | Anita MacShane, Arch Nadler, Urban Arts Theatre |
 | associate producer | Gene Messinger |
 | company manager | James Kimo Gerald |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -340,6 +546,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gerard Campbell |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | Robert Charles |
 | assistant stage manager | Gerard Campbell |
 | production stage manager | Robert L Borod |
 | stage manager | Robert Charles |
@@ -352,6 +561,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the works of | Lewis Carroll |
+| Book | Bob Larimer, Vinnette Carroll |
+| Entire Production Devised and Directed by | Vinnette Carroll |
+| Lyrics | Bob Larimer |
+| Music | Bert Keyes, Bob Larimer |
+| Photographer | Martha Swope |
+| Production Supervisor | Robert L Borod |
+| Special Effects | Chic Silber |
 | production photographer | Martha Swope |
 | source material (based on books) | Lewis Carroll |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -374,7 +591,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

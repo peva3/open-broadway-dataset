@@ -149,12 +149,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Elisha Bly"
+      performer: "Len D Hollister"
+      person_id: "65921"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Whitfield Cook"
+      person_id: "109794"
+    - department: "direction"
+      role: "Director"
       name: "Whitfield Cook"
       person_id: "109794"
     - department: "design"
@@ -165,8 +176,19 @@ people:
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
   producers:
     - role: "producer"
+      name: "Albert Margolies"
+      person_id: "2157"
+    - role: "Producer"
       name: "Albert Margolies"
       person_id: "2157"
   crew: []
@@ -234,6 +256,7 @@ sources:
 | --- | --- |
 | Opened | 1944-10-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-11-11 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -254,6 +277,7 @@ No pre-Broadway engagement recorded.
 | Charlotte Watrous | Joan Vitez |
 | Clarence | John Cherry |
 | Crystal | Fay Baker |
+| Elisha Bly | Len D Hollister |
 | Elisha Bly | Len Hollister |
 | Esther | Paula Trueman |
 | Evelyn | Fuzzy McQuade |
@@ -273,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -281,12 +309,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Whitfield Cook |
 | director | Whitfield Cook |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Grace Houston |
+| Scenic Design | Howard Bay |
 | costume designer | Grace Houston |
 | scenic designer | Howard Bay |
 
@@ -294,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert Margolies |
 | producer | Albert Margolies |
 
 ## Stage Crew
@@ -308,6 +340,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Whitfield Cook |
 | playwright | Whitfield Cook |
 
 ## Box Office

@@ -170,12 +170,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bill the Riveter; First Shoveler; O'Toole"
+      performer: "Richard Cahill"
+      person_id: "92571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Pete"
+      performer: "Allan Frank"
+      person_id: "3668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foreman; Old Peter"
+      performer: "Paul Weaver"
+      person_id: "88078"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Ad Karns"
+      person_id: "645"
+    - department: "direction"
+      role: "Staging"
       name: "Ad Karns"
       person_id: "645"
     - department: "design"
@@ -186,8 +211,19 @@ people:
       role: "scenic designer"
       name: "Melville Bernstein"
       person_id: "78144"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Melville Bernstein"
+      person_id: "78144"
+    - department: "design"
+      role: "Costume Design"
+      name: "Margaret Karns"
+      person_id: "72487"
   producers:
     - role: "producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+    - role: "Producer"
       name: "The Producers Theatre"
       person_id: "103880"
   crew: []
@@ -255,6 +291,7 @@ sources:
 | --- | --- |
 | Opened | 1939-12-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-12-30 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -271,13 +308,16 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bill the Riveter | Richard Cahill |
+| Bill the Riveter; First Shoveler; O'Toole | Richard Cahill |
 | Boy | Allan Vaughan |
 | Butch Mullins | Will Kuluva |
 | Davies | Arthur Lithgow |
 | First Neighbor | Oma Hagar |
 | Foreman | Paul Weaver |
+| Foreman; Old Peter | Paul Weaver |
 | Fourth Neighbor | Bertha Van Zee |
 | Guard | Allan Frank |
+| Guard; Pete | Allan Frank |
 | Hunky | Don DeFore |
 | Joe | Vito Scotti |
 | Marya | Priscilla Jamison |
@@ -297,6 +337,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -305,12 +349,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ad Karns |
 | director (staging) | Ad Karns |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Margaret Karns |
+| Scenic Design | Melville Bernstein |
 | costume designer | Margaret Karns |
 | scenic designer | Melville Bernstein |
 
@@ -318,6 +365,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Producers Theatre |
 | producer | The Producers Theatre |
 
 ## Stage Crew
@@ -332,6 +380,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harold Igo |
 | playwright | Harold Igo |
 
 ## Box Office

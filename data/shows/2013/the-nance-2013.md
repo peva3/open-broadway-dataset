@@ -13,13 +13,13 @@ dates:
   opening: "2013-04-15"
   closing: "2013-08-11"
 counts:
-  previews: null
-  performances: 0
+  previews: 28
+  performances: 136
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2013-04-15"
       end: "2013-08-11"
@@ -79,7 +79,86 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Chauncey"
+      performer: "Nathan Lane"
+      person_id: "83930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joan"
+      performer: "Jenni Barber"
+      person_id: "54427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen"
+      performer: "Andrea Burns"
+      person_id: "4567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvie"
+      performer: "Cady Huffman"
+      person_id: "13959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Efram"
+      performer: "Lewis J Stadlen"
+      person_id: "67033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose, the Wardrobe Mistress"
+      performer: "Mylinda Hull"
+      person_id: "83108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie, a Stagehand"
+      performer: "Geoffrey Allen Murphy"
+      person_id: "pbp-geoffreyallenmurphy"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Chauncey"
+      performer: "Stephen DeRosa"
+      person_id: "101242"
+      covers: null
+      start: null
+      end: null
+    - character: "Ned; Charlie, a Stagehand"
+      performer: "Matthew Goodrich"
+      person_id: "76696"
+      covers: null
+      start: null
+      end: null
+    - character: "Efram"
+      performer: "Michael Kostroff"
+      person_id: "pbp-michaelkostroff"
+      covers: null
+      start: null
+      end: null
+    - character: "Sylvie; Carmen"
+      performer: "Mylinda Hull"
+      person_id: "83108"
+      covers: null
+      start: null
+      end: null
+    - character: "Joan; Carmen; Rose, the Wardrobe Mistress"
+      performer: "Megan Sikora"
+      person_id: "77974"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -91,6 +170,14 @@ people:
       role: "composer (original music)"
       name: "Glen Kelly"
       person_id: "40925"
+    - department: "music"
+      role: "Conductor"
+      name: "David Gursky"
+      person_id: "21803"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Blank"
+      person_id: "64649"
     - department: "direction"
       role: "producer (artistic director, lincoln center theater)"
       name: "Andre Bishop"
@@ -103,6 +190,38 @@ people:
       role: "assistant director"
       name: "Seth Sikes"
       person_id: "99350"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Choreography"
+      name: "Joey Pizzi"
+      person_id: "56667"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jim Borstelmann"
+      person_id: "55444"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Seth Sikes"
+      person_id: "99350"
+    - department: "direction"
+      role: "LCT Managing Director"
+      name: "Adam Siegel"
+      person_id: "824"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "LCT Executive Director of Development & Planning"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "costumes designer"
       name: "Ann Roth"
@@ -119,12 +238,91 @@ people:
       role: "sound designer"
       name: "Leon Rothenberg"
       person_id: "66264"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Design"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Hair/Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Allen Weisinger"
+      person_id: "pbp-allenweisinger"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Justin Partier"
+      person_id: "61588"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Danny Erdberg"
+      person_id: "21166"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jessica Pabst"
+      person_id: "55189"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Weston Wetzel"
+      person_id: "pbp-westonwetzel"
   producers:
     - role: "producer (executive producer, lincoln center theater)"
       name: "Bernard Gersten"
       person_id: "9601"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+  crew:
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Rolt Smith"
+      person_id: "95559"
+    - role: "Assistant Stage Manager"
+      name: "Andrea Saraffian"
+      person_id: "4600"
+  orchestra:
+    - instrument: "Drums/Percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "Piano"
+      performer: "David Gursky"
+      person_id: "21803"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Craig Johnson"
+      person_id: "19972"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "James Ercole"
+      person_id: "pbp-jamesercole"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -334,12 +532,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -365,7 +559,7 @@ sources:
 
 # The Nance
 
-*Original play · opened 15 April 2013 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 15 April 2013 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -377,11 +571,12 @@ The Nance is a play written by Douglas Carter Beane. It involves the lives of bu
 | --- | --- |
 | Opened | 2013-04-15 |
 | Previewed from | 2013-03-21 |
+| Previews | 28 |
 | Closed | 2013-08-11 |
-| Performances | unknown |
+| Performances | 136 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -392,24 +587,43 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Carmen | Andrea Burns |
 | Charley | Matthew Goodrich |
+| Charlie, a Stagehand | Geoffrey Allen Murphy |
+| Chauncey | Nathan Lane |
 | Chauncey Miles | Nathan Lane |
+| Efram | Lewis J Stadlen |
+| Joan | Jenni Barber |
 | Ned | Jon Orsini |
 | Performer | Cady Huffman |
 | Performer | AndrÃ¨a Burns |
 | Performer | Jenni Barber |
 | Performer | Lewis J Stadlen |
+| Rose, the Wardrobe Mistress | Mylinda Hull |
+| Sylvie | Cady Huffman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chauncey | Stephen DeRosa | Understudy/Swing |
+| Efram | Michael Kostroff | Understudy/Swing |
+| Joan; Carmen; Rose, the Wardrobe Mistress | Megan Sikora | Understudy/Swing |
+| Ned; Charlie, a Stagehand | Matthew Goodrich | Understudy/Swing |
+| Sylvie; Carmen | Mylinda Hull | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | David Gursky |
+| Orchestrations | Larry Blank |
 | composer (original music) | Glen Kelly |
 | conductor | David Gursky |
 
@@ -417,6 +631,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Seth Sikes |
+| Associate Choreographer | Jim Borstelmann |
+| Choreography | Joey Pizzi |
+| Director | Jack O'Brien |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Marketing | Linda Mason Ross |
+| LCT Executive Director of Development & Planning | Hattie K Jutagir |
+| LCT Managing Director | Adam Siegel |
 | assistant director | Seth Sikes |
 | director | Jack O'Brien |
 | producer (artistic director, lincoln center theater) | Andre Bishop |
@@ -425,6 +647,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jessica Pabst |
+| Assistant Lighting Designer | Weston Wetzel |
+| Assistant Set Designer | Kacie Hultgren |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Justin Partier |
+| Associate Sound Designer | Danny Erdberg |
+| Costume Design | Ann Roth |
+| Hair/Wig Design | David Brian Brown |
+| Lighting Design | Japhy Weideman |
+| Make-up Designer | Allen Weisinger |
+| Sound Design | Leon Rothenberg |
 | costumes designer | Ann Roth |
 | lighting designer | Japhy Weideman |
 | sets designer | John Lee Beatty |
@@ -434,20 +667,49 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Daniel Swee |
+| Company Manager | Matthew Markoff |
+| General Press Agent | Philip Rinaldi |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Jessica Niebanck |
+| Marketing Promotion | Serino Coyne |
+| Press Associate | Amanda Kaus, Ryan Hallett |
+| Producer | Lincoln Center Theater |
 | producer (executive producer, lincoln center theater) | Bernard Gersten |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Andrea Saraffian |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Rolt Smith |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | John Beal |
+| Drums/Percussion | Bruce Doctor |
+| Piano | David Gursky |
+| Trumpet | Craig Johnson |
+| Woodwinds | James Ercole |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Megan Sikora |
+| Digital Outreach | Serino Coyne |
+| Music Coordinator | Bruce Doctor |
+| Music Copyist | Anixter Rice Music Services |
+| Original Music | Glen Kelly |
+| Playwright | Douglas Carter Beane |
+| Production Photographer | Joan Marcus |
+| Set Design | John Lee Beatty |
+| Synthesizer Programmer | Randy Cohen |
+| Technical Supervision | Patrick Merryman, William Nagle |
 | playwright | Douglas Carter Beane |
 
 ## Box Office
@@ -496,13 +758,8 @@ Finally, Chauncey appears on stage in …
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

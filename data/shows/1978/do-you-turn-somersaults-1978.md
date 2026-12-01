@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-01-04"
   opening: "1978-01-09"
   closing: "1978-01-21"
 counts:
-  previews: null
+  previews: 3
   performances: 16
   intermissions: 0
 runtime_minutes: null
@@ -56,8 +56,16 @@ people:
       role: "lyricist"
       name: "Ian Kellam"
       person_id: "47928"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Charles Gross"
+      person_id: "16376"
     - department: "direction"
       role: "director"
+      name: "Edwin Sherin"
+      person_id: "28576"
+    - department: "direction"
+      role: "Director"
       name: "Edwin Sherin"
       person_id: "28576"
     - department: "design"
@@ -72,6 +80,18 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -82,6 +102,9 @@ people:
     - role: "producer (in association with)"
       name: "Cheryl Crawford"
       person_id: "17495"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "stage manager"
       name: "Marc Schlackman"
@@ -89,6 +112,15 @@ people:
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "Production Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
+    - role: "Stage Manager"
+      name: "Stephen Nasuta"
+      person_id: "101355"
+    - role: "Stage Manager"
+      name: "Marc Schlackman"
+      person_id: "72054"
   orchestra: []
   replacements: []
 box_office:
@@ -124,7 +156,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -151,7 +182,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1978-01-09 |
-| Previewed from | — |
+| Previewed from | 1978-01-04 |
+| Previews | 3 |
 | Closed | 1978-01-21 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -176,10 +208,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Charles Gross |
 | composer (incidental music) | Charles Gross |
 | lyricist | Ian Kellam |
 
@@ -187,12 +224,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin Sherin |
 | director | Edwin Sherin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Ken Billington |
+| Scenic Design | Oliver Smith |
 | costume designer | Ann Roth |
 | lighting designer | Ken Billington |
 | scenic designer | Oliver Smith |
@@ -201,6 +242,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Terry Fay |
+| Company Manager | James Awe |
+| General Manager | Ralph Roseman |
+| General Press Representative | Marilynn LeVine, Michael Alpert |
+| Producer | The John F. Kennedy Center for the Performing Arts |
 | advertising | Lawrence Weiner And Associates |
 | casting | Terry Fay |
 | company manager | James Awe |
@@ -214,6 +261,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Paul Foley |
+| Stage Manager | Marc Schlackman, Stephen Nasuta |
 | production stage manager | Paul A Foley |
 | stage manager | Marc Schlackman |
 
@@ -225,6 +274,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Circus Song Lyrics | Ian Kellam |
+| Produced by Arrangement with | The Royal Shakespeare Company |
+| Produced in Association with | Cheryl Crawford |
+| Translator | Ariadne Nicolaeff |
+| Writer | Aleksei Arbuzov |
 | playwright | Aleksei Arbuzov |
 
 ## Box Office
@@ -245,7 +299,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

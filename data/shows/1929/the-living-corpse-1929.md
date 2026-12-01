@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-12-06"
-  closing: null
+  closing: "1930-05-12"
 counts:
   previews: null
   performances: 33
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1929-12-06"
-      end: null
+      end: "1930-05-12"
       note: null
   pre_broadway:
     flagged: false
@@ -289,12 +289,79 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Doctor; Examining Magistrate"
+      performer: "Walter Beck"
+      person_id: "108930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan Markarovitch; Petrushin"
+      performer: "J Edward Bromberg"
+      person_id: "49387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Army Officer; Voznesensky"
+      performer: "Joseph Kramm"
+      person_id: "59738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Dimitrievna Karenina"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Doctor; Waiter"
+      performer: "Robert Lewis"
+      person_id: "94419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Army Officer; Melnikov"
+      performer: "Herbert Shapiro"
+      person_id: "46719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Gypsy Man; A Young Lawyer; Innkeeper"
+      performer: "David Turk"
+      person_id: "22364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman; Petushkov"
+      performer: "Gordon Wallace"
+      person_id: "41365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy Choir Leader"
+      performer: "Theodore Zarkevich"
+      person_id: "104217"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Jacob Ben Ami"
+      person_id: "50863"
+    - department: "direction"
+      role: "Staging"
       name: "Jacob Ben Ami"
       person_id: "50863"
   producers: []
@@ -333,7 +400,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -371,12 +437,13 @@ The Living Corpse (Russian: Живой труп) is a Russian play by Leo Tolsto
 | --- | --- |
 | Opened | 1929-12-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-05-12 |
 | Performances | 33 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -387,14 +454,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Doctor | Walter Beck |
+| A Doctor; Examining Magistrate | Walter Beck |
+| A Doctor; Waiter | Robert Lewis |
 | A Drunken Woman | Ria Mooney |
 | A Gypsy Girl | Ruth Wilton |
+| A Gypsy Man; A Young Lawyer; Innkeeper | David Turk |
 | A Lady | Elizabeth Shelly |
 | A Musician | Sayre Crawley |
 | A Young Army Officer | Herbert Shapiro |
+| A Young Army Officer; Melnikov | Herbert Shapiro |
 | Afremov | Harold Moulton |
 | An Army Officer | Joseph Kramm |
+| An Army Officer; Voznesensky | Joseph Kramm |
 | Anna Dimitrievna Karenina | Eva Le Gallienne |
+| Anna Dimitrievna Karenina | Eva LeGallienne |
 | Anna Pavlovna | Alma Kruger |
 | Artemyev | Robert H Gordon |
 | Butkevitch | Blake Scott |
@@ -402,11 +475,14 @@ No pre-Broadway engagement recorded.
 | Court Attendant | Robert Ross |
 | Fedya | Jacob Ben Ami |
 | Footman | Lee Hillery |
+| Footman; Petushkov | Gordon Wallace |
+| Gypsy Choir Leader | Theodore Zarkevich |
 | Gypsy Choir Leader | Theodore Zarkevitch |
 | Gypsy Musician | Constantine Shevtchen |
 | Gypsy Musician | Paul Zamulenko |
 | Innkeeper | David Turk |
 | Innkeeper's Assistant | William Steinhorn |
+| Ivan Markarovitch; Petrushin | J Edward Bromberg |
 | Ivan Petrovitch Alexandrov | Egon Brecher |
 | Koratkov | Arnold Moss |
 | Lackey | Leonard Farley |
@@ -430,6 +506,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -438,6 +518,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jacob Ben Ami |
 | director (staging) | Jacob Ben Ami |
 
 ## Design
@@ -460,6 +541,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Leo Nikolayevitch Tolstoy |
 | playwright | Leo Nikolayevitch Tolstoy |
 
 ## Box Office
@@ -481,7 +563,6 @@ Meanwhile, his wife, presuming him dead, has married the other man. When Protaso
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-26"
-  closing: null
+  closing: "1928-12-01"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Klaw Theatre"
       city: "New York"
       start: "1928-11-26"
-      end: null
+      end: "1928-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -178,6 +178,10 @@ people:
       role: "director (staging)"
       name: "Victor Morley"
       person_id: "107212"
+    - department: "direction"
+      role: "Staging"
+      name: "Victor Morley"
+      person_id: "107212"
   producers:
     - role: "producer (in association with)"
       name: "I H Herk"
@@ -185,6 +189,12 @@ people:
     - role: "producer"
       name: "William A Brady"
       person_id: "110147"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Associated Producer"
+      name: "I H Herk"
+      person_id: "47867"
   crew: []
   orchestra: []
   replacements: []
@@ -221,7 +231,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -251,12 +260,13 @@ sources:
 | --- | --- |
 | Opened | 1928-11-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-01 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Klaw Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -293,6 +303,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -301,6 +315,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Victor Morley |
 | director (staging) | Victor Morley |
 
 ## Design
@@ -311,6 +326,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | I H Herk |
+| Producer | William A Brady |
 | producer | William A Brady |
 | producer (in association with) | I H Herk |
 
@@ -326,6 +343,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Olga Printzlau |
 | playwright | Olga Printzlau |
 
 ## Box Office
@@ -346,7 +364,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

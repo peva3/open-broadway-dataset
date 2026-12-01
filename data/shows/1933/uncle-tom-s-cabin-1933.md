@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-05-29"
-  closing: null
+  closing: "1933-06-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Alvin Theatre"
       city: "New York"
       start: "1933-05-29"
-      end: null
+      end: "1933-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -464,6 +464,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Mrs. Edward D. Dunn"
+      person_id: "pbp-mrsedwardddunn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Soprano Soloist"
+      performer: "Patricia O’Connell"
+      person_id: "87078"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -472,16 +486,35 @@ people:
       role: "composer"
       name: "Edward T Emery"
       person_id: "28326"
+    - department: "music"
+      role: "Composer"
+      name: "Edward T Emery"
+      person_id: "28326"
     - department: "direction"
       role: "director (staging)"
       name: "Earle Boothe"
       person_id: "26464"
+    - department: "direction"
+      role: "Staging"
+      name: "Earle Boothe"
+      person_id: "26464"
+    - department: "direction"
+      role: "Musical Program Director"
+      name: "Harry Gilbert"
+      person_id: "43988"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "The Players Club"
+      person_id: "103867"
+    - role: "Producer"
       name: "The Players Club"
       person_id: "103867"
   crew: []
@@ -520,7 +553,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -550,12 +582,13 @@ sources:
 | --- | --- |
 | Opened | 1933-05-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-06-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Alvin Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -591,6 +624,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Owen Culbertson |
 | Ensemble | Richard Hoffmann |
 | Ensemble | Russell Crouse |
+| Ensemble | Mrs. Edward D. Dunn |
+| Ensemble; Soprano Soloist | Patricia O’Connell |
 | Eva | Lois Shore |
 | First Bidder | Francis H Day |
 | George Fisk | Frank Wilcox |
@@ -634,28 +669,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Edward T Emery |
 | composer | Edward T Emery |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Musical Program Director | Harry Gilbert |
+| Staging | Earle Boothe |
 | director (staging) | Earle Boothe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Players Club |
 | producer | The Players Club |
 
 ## Stage Crew
@@ -670,6 +714,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Revision | AE Thomas |
+| Source Material (from the novel) | Harriet Beecher Stowe |
+| Writer | G L Aiken |
 | playwright | G L Aiken |
 
 ## Box Office
@@ -690,7 +737,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

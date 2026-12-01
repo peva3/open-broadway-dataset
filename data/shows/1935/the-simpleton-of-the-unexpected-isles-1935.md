@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-02-18"
-  closing: null
+  closing: "1935-03-23"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1935-02-18"
-      end: null
+      end: "1935-03-23"
       note: null
   pre_broadway:
     flagged: false
@@ -136,14 +136,25 @@ people:
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
     - department: "design"
       role: "scenic designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -179,7 +190,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -218,12 +228,13 @@ The play divided critics. Edmund Wilson described it as Shaw's only "silly play"
 | --- | --- |
 | Opened | 1935-02-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-23 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -254,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,18 +277,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -288,6 +306,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office
@@ -310,7 +329,6 @@ Prola and Pra are left alone. Prola says they will begin anew to embrace the fut
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

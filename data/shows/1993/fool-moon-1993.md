@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-02-12"
   opening: "1993-02-25"
   closing: "1993-09-05"
 counts:
-  previews: null
+  previews: 13
   performances: 215
   intermissions: 1
 runtime_minutes: null
@@ -51,6 +51,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The Red Clay Ramblers"
+      person_id: "pbp-theredclayramblers"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -71,12 +78,43 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Kellard"
+      person_id: "11175"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Nancy Schertler"
+      person_id: "83587"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
   producers:
     - role: "producer"
       name: "James B Freydberg"
       person_id: "51173"
+    - role: "Producer"
+      name: "James B Freydberg"
+      person_id: "51173"
+    - role: "Producer"
+      name: "Kenneth Feld"
+      person_id: "pbp-kennethfeld"
+    - role: "Producer"
+      name: "Jeffrey Ash"
+      person_id: "pbp-jeffreyash"
+    - role: "Producer"
+      name: "Dori Berinstein"
+      person_id: "pbp-doriberinstein"
   crew:
     - role: "production stage manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
   orchestra: []
@@ -132,7 +170,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
@@ -178,7 +215,8 @@ Fool Moon, a 2008 album by Anslom Nakikus
 | Field | Value |
 | --- | --- |
 | Opened | 1993-02-25 |
-| Previewed from | — |
+| Previewed from | 1993-02-12 |
+| Previews | 13 |
 | Closed | 1993-09-05 |
 | Performances | 215 |
 | Intermissions | 1 |
@@ -197,12 +235,17 @@ No pre-Broadway engagement recorded.
 | Performer | Bill Irwin |
 | Performer | David Shiner |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | The Red Clay Ramblers |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -216,6 +259,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Kellard |
+| Lighting Design | Nancy Schertler |
+| Scenic Design | Douglas Stein |
+| Sound Design | Thomas Morse |
 | costume designer | Bill Kellard |
 | lighting designer | Nancy Schertler |
 | scenic designer | Douglas Stein |
@@ -225,6 +272,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Company Manager | Daniel F Kearns |
+| General Manager | Fremont Associates |
+| General Press Representative | Aperture Public Relations |
+| Producer | Dori Berinstein, James B Freydberg, Jeffrey Ash, Kenneth Feld |
 | advertising | Grey Entertainment & Media |
 | company manager | Daniel Kearns |
 | general manager | Inc. Fremont Associates |
@@ -235,6 +287,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Harker |
 | production stage manager | James Harker |
 
 ## Orchestra
@@ -245,6 +298,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creator | Bill Irwin, David Shiner |
+| Flying Effects | Flying by Foy |
+| Technical | Arthur P Siccardi |
 | production associate | Nancy Harrington |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -280,7 +336,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.

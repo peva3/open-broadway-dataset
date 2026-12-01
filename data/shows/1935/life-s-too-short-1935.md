@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-09-20"
-  closing: null
+  closing: "1935-09-30"
 counts:
   previews: null
   performances: 10
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1935-09-20"
-      end: null
+      end: "1935-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Alfred"
+      performer: "Eddie Bracken"
+      person_id: "26694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Joseph Monneret De Villard"
+      person_id: "pbp-josephmonneretdevillard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Fowler"
+      performer: "John Litel"
+      person_id: "57988"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,11 +143,22 @@ people:
       role: "director (staging)"
       name: "Jed Harris"
       person_id: "54127"
+    - department: "direction"
+      role: "Staging"
+      name: "Jed Harris"
+      person_id: "54127"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "Producer"
+      name: "Jed Harris"
+      person_id: "54127"
   crew: []
   orchestra: []
   replacements: []
@@ -163,7 +195,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -193,12 +224,13 @@ sources:
 | --- | --- |
 | Opened | 1935-09-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-09-30 |
 | Performances | 10 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -208,8 +240,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alfred | Eddie Bracken |
 | Alfred | Edward Bracken |
 | Edward Fowler | John B Litel |
+| Edward Fowler | John Litel |
 | Ethel Rosenberg | Janet Fox |
 | Hannah Priest | Katherine Squire |
 | Helen Fowler | Doris Dalton |
@@ -220,12 +254,17 @@ No pre-Broadway engagement recorded.
 | Mrs. Remson | Ethel Wilson |
 | Ruth Fogarty | Evelyn Varden |
 | Waiter | Joseph De Villarde |
+| Waiter | Joseph Monneret De Villard |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -235,17 +274,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jed Harris |
 | director (staging) | Jed Harris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jed Harris |
 
 ## Stage Crew
 
@@ -259,6 +302,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Caplan, John Whedon |
 | playwright | John Whedon |
 
 ## Box Office
@@ -279,7 +323,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Coronet Theatre"
+      city: "New York"
+      start: "1950-01-06"
+      end: "1950-01-07"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Coronet Theatre"
-        city: "Los Angeles"
-        start: "1950-01-06"
-        end: "1950-01-07"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -149,6 +149,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Larry"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seamus"
+      performer: "Irwin Corey"
+      person_id: "90450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sixth Tailor"
+      performer: "Bill Hogue"
+      person_id: "11159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Tailor"
+      performer: "Himself"
+      person_id: "pbp-himself"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -173,6 +201,22 @@ people:
       role: "composer"
       name: "Wesley Portnoff"
       person_id: "109756"
+    - department: "music"
+      role: "Musical Director"
+      name: "Franz Allers"
+      person_id: "36242"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charles Cook"
+      person_id: "16114"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Rudolph Goehr"
+      person_id: "96798"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "direction"
       role: "choreographer"
       name: "Anna Sokolow"
@@ -181,12 +225,31 @@ people:
       role: "director (staging)"
       name: "Meredith"
       person_id: "13490"
+    - department: "direction"
+      role: "Staging"
+      name: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anna Sokolow"
+      person_id: "5696"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - role: "Producer"
       name: "Leonard Sillman"
       person_id: "66451"
   crew:
@@ -224,13 +287,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -238,7 +299,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -251,7 +311,7 @@ sources:
 
 # Happy as Larry
 
-*Original musical · opened 06 January 1950 at the Coronet Theatre, Los Angeles*
+*Original musical · opened 06 January 1950 at the Coronet Theatre, New York*
 
 ## Run
 
@@ -259,20 +319,17 @@ sources:
 | --- | --- |
 | Opened | 1950-01-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-01-07 |
 | Performances | 3 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Coronet Theatre | Los Angeles | 1950-01-06 | 1950-01-07 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -286,11 +343,15 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Fourth Tailor | Harry Allen |
 | Lachesis | Diane Sinclair |
 | Larry | Meredith |
+| Larry | Burgess Meredith |
 | Mrs. Larry | Barbara Perry |
 | Seamus | Irwin Corey |
+| Seamus | Irwin Corey |
 | Second Tailor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Second Tailor | Himself |
 | Seventh Tailor | Jack Warner |
 | Sixth Tailor | William Hogue |
+| Sixth Tailor | Bill Hogue |
 | The Doctor | Gene Barry |
 | The Gravedigger | Ralph Hertz |
 | The Widow | Marguerite Piazza |
@@ -302,10 +363,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Franz Allers |
+| Orchestrator | Charles Cook, Rudolph Goehr |
+| Vocal Arrangements | Herbert Greene |
 | composer | Wesley Portnoff |
 | lyricist | Donagh MacDonagh |
 | musical director | Franz Allers |
@@ -316,6 +384,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Anna Sokolow |
+| Staging | Burgess Meredith |
 | choreographer | Anna Sokolow |
 | director (staging) | Meredith |
 
@@ -323,12 +393,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Leonard Sillman |
 | producer | Leonard Sillman |
 
 ## Stage Crew
@@ -343,7 +416,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on the play of the same name by | Donagh MacDonagh |
+| Book | Donagh MacDonagh |
+| Lyrics | Donagh MacDonagh |
+| Music | Mischa Portnoff, Wesley Portnoff |
 
 ## Box Office
 
@@ -364,7 +442,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -372,9 +449,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

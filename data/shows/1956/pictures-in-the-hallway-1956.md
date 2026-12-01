@@ -80,12 +80,22 @@ people:
       role: "director (staging)"
       name: "Stuart Vaughan"
       person_id: "101876"
+    - department: "direction"
+      role: "Staging"
+      name: "Stuart Vaughan"
+      person_id: "101876"
   producers:
     - role: "producer"
       name: "The Playhouse"
       person_id: "103872"
+    - role: "Producer"
+      name: "The Playhouse"
+      person_id: "103872"
   crew:
     - role: "stage manager"
+      name: "Robert Paschall"
+      person_id: "94640"
+    - role: "Stage Manager"
       name: "Robert Paschall"
       person_id: "94640"
   orchestra: []
@@ -151,6 +161,7 @@ sources:
 | --- | --- |
 | Opened | 1956-09-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-11-04 |
 | Performances | 19 |
 | Intermissions | 0 |
@@ -179,6 +190,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -187,6 +202,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Stuart Vaughan |
 | director (staging) | Stuart Vaughan |
 
 ## Design
@@ -197,6 +213,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Martin Shwartz, Richard Maney |
+| Producer | The Playhouse |
 | press representative | Martin Shwartz |
 | producer | The Playhouse |
 
@@ -204,6 +222,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Robert Paschall |
 | stage manager | Robert Paschall |
 
 ## Orchestra
@@ -214,6 +233,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Paul Shyre |
+| Flutist | Dorothy Tutt |
+| Writer | Sean O'Casey |
 | flutist | Dorothy Tutt |
 | playwright | Sean O'Casey |
 

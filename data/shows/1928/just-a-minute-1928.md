@@ -212,6 +212,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Joe Winston; Kid Williams"
+      performer: "Arthur Havel"
+      person_id: "7056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May; Miss Reynolds"
+      performer: "Helen Lockhart"
+      person_id: "45377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Battling Brown"
+      performer: "Al Mario"
+      person_id: "pbp-almario"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancers"
+      performer: "16 Russell Market Girls"
+      person_id: "pbp-16russellmarketgirls"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Policeman"
+      performer: "Dave Bender"
+      person_id: "21387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancers; Stage Director"
+      performer: "Burt Harger"
+      person_id: "13551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Referee; Specialty Dancers"
+      performer: "Flavio Theodore"
+      person_id: "33803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancers"
+      performer: "Walker"
+      person_id: "82595"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -232,8 +288,28 @@ people:
       role: "orchestrator"
       name: "William G Moore"
       person_id: "110651"
+    - department: "music"
+      role: "Musical Director"
+      name: "Count Berni Vici"
+      person_id: "pbp-countbernivici"
+    - department: "music"
+      role: "Orchestration"
+      name: "Claude MacArthur"
+      person_id: "18794"
+    - department: "music"
+      role: "Orchestration"
+      name: "William G Moore"
+      person_id: "110651"
     - department: "direction"
       role: "choreographer"
+      name: "Russell Markert"
+      person_id: "96977"
+    - department: "direction"
+      role: "Director"
+      name: "H C Greene"
+      person_id: "42535"
+    - department: "direction"
+      role: "Choreographer"
       name: "Russell Markert"
       person_id: "96977"
     - department: "design"
@@ -244,8 +320,22 @@ people:
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mahieu"
+      person_id: "pbp-mahieu"
   producers:
     - role: "producer"
+      name: "Phil Morris"
+      person_id: "89604"
+    - role: "Producer"
+      name: "H C Greene"
+      person_id: "42535"
+    - role: "Producer"
       name: "Phil Morris"
       person_id: "89604"
   crew: []
@@ -313,6 +403,7 @@ sources:
 | --- | --- |
 | Opened | 1928-10-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-12-15 |
 | Performances | 160 |
 | Intermissions | 0 |
@@ -329,6 +420,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Announcer | Dave Bender |
+| Announcer; Policeman | Dave Bender |
+| Battling Brown | Al Mario |
 | Bev Johnson | Virginia Smith |
 | Carlson | Harry Holbrook |
 | Charlie Winston | Morton Havel |
@@ -337,19 +430,25 @@ No pre-Broadway engagement recorded.
 | Helen | Gypsy Byrne |
 | Jerry Conklin | John Hundley |
 | Joe Winston | Arthur Havel |
+| Joe Winston; Kid Williams | Arthur Havel |
 | Kay Bolton | Brenda Bond |
 | Kid Gans | Frankie Stevens |
 | Louis Schultz | Sam Sidman |
 | Mandy | Billie Yarbo |
+| May; Miss Reynolds | Helen Lockhart |
 | Miss Reynolds | Helen Lockhart |
 | Mr. O'Brien | Tommy Havel |
 | Mrs. Callahan | Madeline Grey |
 | Patricia Callahan | Helen Patterson |
 | Referee | Flavio Theodore |
+| Referee; Specialty Dancers | Flavio Theodore |
 | Soubrette | Maude Russell |
 | Specialty Dancers | Ebony Steppers |
 | Specialty Dancers | Helen Howell |
 | Specialty Dancers | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Specialty Dancers | Walker |
+| Specialty Dancers | 16 Russell Market Girls |
+| Specialty Dancers; Stage Director | Burt Harger |
 | Spike | George Leonard |
 | Stage Director | Burt Harger |
 | Tom | Dale Jones |
@@ -361,10 +460,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Count Berni Vici |
+| Orchestration | Claude MacArthur, William G Moore |
 | composer | Harry Archer |
 | lyricist | Walter O'Keefe |
 | musical director | Berni Vici |
@@ -374,12 +479,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Russell Markert |
+| Director | H C Greene |
 | choreographer | Russell Markert |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mahieu |
+| Scenic Design | P Dodd Ackerman |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | P Dodd Ackerman |
 
@@ -387,6 +496,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | H C Greene, Phil Morris |
 | producer | Phil Morris |
 
 ## Stage Crew
@@ -401,6 +511,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | H C Greene |
+| Lyrics | Walter O'Keefe |
+| Music | Harry Archer |
+| Orchestra | Count Berni Vici and his Symphonic Girls |
+| Pickings Club Orchestra | Peek-A-Boo Jimmie and His Band |
 | bookwriter | H C Greene |
 
 ## Box Office

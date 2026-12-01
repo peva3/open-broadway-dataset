@@ -261,6 +261,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Warren"
+      performer: "Albert Bergh"
+      person_id: "2020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Ginsberg"
+      performer: "Robert Fischer"
+      person_id: "94099"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -269,8 +283,15 @@ people:
       role: "director (staging)"
       name: "Bertram Harrison"
       person_id: "10083"
+    - department: "direction"
+      role: "Staging"
+      name: "Bertram Harrison"
+      person_id: "10083"
   producers:
     - role: "producer"
+      name: "James W Elliott"
+      person_id: "52256"
+    - role: "Producer"
       name: "James W Elliott"
       person_id: "52256"
   crew: []
@@ -339,6 +360,7 @@ sources:
 | --- | --- |
 | Opened | 1931-11-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -375,6 +397,7 @@ No pre-Broadway engagement recorded.
 | Millie | Allys Dwyer |
 | Mr. Christanopolos | Henry De Koven |
 | Mr. Ginsberg | Robert C Fischer |
+| Mr. Ginsberg | Robert Fischer |
 | Mrs. Miller | Suzanne Jackson |
 | Mrs. Pachinelli | Alma Ross |
 | Oscar Brown | Jack Winne |
@@ -386,6 +409,7 @@ No pre-Broadway engagement recorded.
 | Second Workman | R Le Page |
 | Stanislaus | Morton Ullman |
 | Warren | Albert Berg |
+| Warren | Albert Bergh |
 | Wm. Hastings | Edwin Redding |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -393,6 +417,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -402,6 +430,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bertram Harrison |
 | director (staging) | Bertram Harrison |
 
 ## Design
@@ -412,6 +441,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James W Elliott |
 | producer | James W Elliott |
 
 ## Stage Crew
@@ -426,6 +456,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Aben Kandel |
 | playwright | Aben Kandel |
 
 ## Box Office

@@ -359,6 +359,7 @@ sources:
 | --- | --- |
 | Opened | 1931-07-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-08-08 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -419,6 +420,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1969-10-03"
       end: "1969-10-25"
@@ -65,6 +65,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rugby"
+      performer: "George Ede"
+      person_id: "38666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Finache"
+      performer: "Harry Frazier"
+      person_id: "43974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poche; Victor-Emmanuel Chandel"
+      performer: "Robert Gerringer"
+      person_id: "94146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Romain Tournel"
+      performer: "Philip Kerr"
+      person_id: "89758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olivia"
+      performer: "Ruth Kobart"
+      person_id: "97255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baptistin"
+      performer: "Robert Lanchester"
+      person_id: "94383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Etienne"
+      performer: "Barry MacGregor"
+      person_id: "8563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Camille Chandel"
+      performer: "Michael O'Sullivan"
+      person_id: "79029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Carlos"
+      performer: "Herman Poppe"
+      person_id: "pbp-hermanpoppe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ferraillon"
+      performer: "Ray Reinhardt"
+      person_id: "91604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugenie"
+      performer: "Izetta Smith"
+      person_id: "pbp-izettasmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antoinette"
+      performer: "Deborah Sussel"
+      person_id: "pbp-deborahsussel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvonne Chandel"
+      performer: "Carol Teitel"
+      person_id: "14835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serrita"
+      performer: "Ann Weldon"
+      person_id: "pbp-annweldon"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,6 +171,14 @@ people:
       role: "director"
       name: "Gower Champion"
       person_id: "41384"
+    - department: "direction"
+      role: "Director"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Eugene Barcone"
+      person_id: "pbp-eugenebarcone"
     - department: "design"
       role: "lighting designer"
       name: "John McLain"
@@ -85,11 +191,35 @@ people:
       role: "scenic designer"
       name: "Stuart Wurtzel"
       person_id: "101883"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lewis Brown"
+      person_id: "67000"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
   producers:
     - role: "producer"
       name: "Jean Dalrymple"
       person_id: "53503"
-  crew: []
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
+      name: "Jean Dalrymple"
+      person_id: "53503"
+  crew:
+    - role: "Stage Manager"
+      name: "Mark Rodgers"
+      person_id: "pbp-markrodgers"
   orchestra: []
   replacements: []
 box_office:
@@ -127,7 +257,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -149,7 +278,7 @@ sources:
 
 # A Flea in Her Ear
 
-*Revival play · opened 03 October 1969 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 03 October 1969 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -162,11 +291,12 @@ The plot hinges on the central characters having a double: a middle class busine
 | --- | --- |
 | Opened | 1969-10-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1969-10-25 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -177,17 +307,35 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Antoinette | Deborah Sussel |
+| Baptistin | Robert Lanchester |
+| Camille Chandel | Michael O'Sullivan |
+| Don Carlos | Herman Poppe |
+| Etienne | Barry MacGregor |
+| Eugenie | Izetta Smith |
+| Ferraillon | Ray Reinhardt |
+| Finache | Harry Frazier |
+| Olivia | Ruth Kobart |
 | Performer | Carol Teitel |
 | Performer | Harry Frazier |
 | Performer | Ray Reinhardt |
 | Performer | Robert Gerringer |
 | Performer | Ruth Kobart |
+| Poche; Victor-Emmanuel Chandel | Robert Gerringer |
+| Romain Tournel | Philip Kerr |
+| Rugby | George Ede |
+| Serrita | Ann Weldon |
+| Yvonne Chandel | Carol Teitel |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -197,12 +345,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Eugene Barcone |
+| Director | Gower Champion |
 | director | Gower Champion |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lewis Brown |
+| Lighting Design | John McLain |
+| Scenic Design | Stuart Wurtzel |
 | costume designer | Lewis Brown |
 | lighting designer | John McLain |
 | scenic designer | Stuart Wurtzel |
@@ -211,11 +364,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Roggensack, Dennis Powers, Howard Atlee, Stanley F. Kaminsky |
+| Producer | Alfred De Liagre, Jr., Jean Dalrymple, The American National Theatre and Academy |
 | producer | Jean Dalrymple |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Mark Rodgers |
 
 ## Orchestra
 
@@ -223,7 +380,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Barnett Shaw, Georges Feydeau |
 
 ## Box Office
 
@@ -253,7 +412,6 @@ The confusion persists even after all are reunited again at Victor Emmanuel's ho
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

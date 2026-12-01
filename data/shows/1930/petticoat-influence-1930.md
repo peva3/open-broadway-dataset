@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-12-15"
-  closing: null
+  closing: "1931-03-07"
 counts:
   previews: null
   performances: 98
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1930-12-15"
-      end: null
+      end: "1931-03-07"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Peggy Chalfont"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,7 +101,14 @@ people:
       role: "director (staging)"
       name: "Gilbert Miller"
       person_id: "40491"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  producers:
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew: []
   orchestra: []
   replacements: []
@@ -131,7 +145,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -161,12 +174,13 @@ sources:
 | --- | --- |
 | Opened | 1930-12-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-03-07 |
 | Performances | 98 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -179,6 +193,7 @@ No pre-Broadway engagement recorded.
 | Daincourt | Mary Heberden |
 | Lord Algernon Raytoun | Eric Cowley |
 | Peggy Chalfont | "i" Helen Hayes |
+| Peggy Chalfont | Helen Hayes |
 | Reggie Melcombe | Reginald Owen |
 | Richard Chalfont | John Williams |
 | Talbot | Henry Vincent |
@@ -191,6 +206,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -199,6 +218,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
 ## Design
@@ -207,7 +227,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gilbert Miller |
 
 ## Stage Crew
 
@@ -221,6 +243,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Neil Grant |
 | playwright | Neil Grant |
 | theatre owner / operator | Inc. Charles Frohman |
 
@@ -242,7 +265,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-03-05"
   opening: "1970-03-22"
   closing: "1970-03-22"
 counts:
@@ -107,7 +107,99 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Private John Smalls"
+      performer: "Phil Bruns"
+      person_id: "pbp-philbruns"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Crabbe; Bessie Bellwood; Florence Nightingale; Queen Victoria"
+      performer: "Jeannie Carson"
+      person_id: "54105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Napoleon III"
+      performer: "Keene Curtis"
+      person_id: "62943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grenadier Guard"
+      performer: "Bill Gibbens"
+      person_id: "11132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "W. H. Russell"
+      performer: "Jay Gregory"
+      person_id: "53282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornet Edwin May"
+      performer: "Lowell Harris"
+      person_id: "69694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evans; Grenadier Guard"
+      performer: "William Tost"
+      person_id: "111613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fitzroy Somerset Lord Raglan"
+      performer: "Sydney Walker"
+      person_id: "102585"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bessie Bellwood; Florence Nightingale; Queen Victoria"
+      performer: "Frances Sternhagen"
+      person_id: "34832"
+      covers: null
+      start: null
+      end: null
+    - character: "Private John Smalls"
+      performer: "Charles Abbott"
+      person_id: "15879"
+      covers: null
+      start: null
+      end: null
+    - character: "Fitzroy Somerset Lord Raglan; Private William Cockroft"
+      performer: "Bill Gibbens"
+      person_id: "11132"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Albert"
+      performer: "Jay Gregory"
+      person_id: "53282"
+      covers: null
+      start: null
+      end: null
+    - character: "Napoleon III; W. H. Russell"
+      performer: "Lowell Harris"
+      person_id: "69694"
+      covers: null
+      start: null
+      end: null
+    - character: "Cornet Edwin May; Russian Soldier"
+      performer: "William Tost"
+      person_id: "111613"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -127,6 +219,18 @@ people:
       role: "musical director"
       name: "Milton Setzer"
       person_id: "80137"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Setzer"
+      person_id: "80137"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Julian Stein"
+      person_id: "61109"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Abba Bogin"
+      person_id: "513"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -147,6 +251,18 @@ people:
       role: "assistant to the director"
       name: "Rhoda Grauer"
       person_id: "92379"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Joan Thorne"
+      person_id: "56039"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Larry Fuller"
+      person_id: "64698"
     - department: "design"
       role: "costume designer"
       name: "Deirdre Cartier"
@@ -159,6 +275,18 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Design"
+      name: "Deirdre Cartier"
+      person_id: "22798"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer (in association with)"
       name: "Bjorn I Swanstrom"
@@ -166,6 +294,12 @@ people:
     - role: "producer"
       name: "Seymour Vall"
       person_id: "99394"
+    - role: "Producer"
+      name: "Seymour Vall"
+      person_id: "99394"
+    - role: "Producer"
+      name: "Louis S. Goldman"
+      person_id: "pbp-louissgoldman"
   crew:
     - role: "assistant stage manager"
       name: "Louis Pulvino"
@@ -173,6 +307,12 @@ people:
     - role: "production stage manager"
       name: "Richard Thayer"
       person_id: "93193"
+    - role: "Production Stage Manager"
+      name: "Richard Thayer"
+      person_id: "93193"
+    - role: "Assistant Stage Manager"
+      name: "Louis Pulvino"
+      person_id: "69231"
   orchestra: []
   replacements: []
 box_office:
@@ -204,12 +344,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -235,7 +373,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1970-03-22 |
-| Previewed from | — |
+| Previewed from | 1970-03-05 |
+| Previews | unknown |
 | Closed | 1970-03-22 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -251,7 +390,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alice Crabbe; Bessie Bellwood; Florence Nightingale; Queen Victoria | Jeannie Carson |
+| Cornet Edwin May | Lowell Harris |
+| Evans; Grenadier Guard | William Tost |
+| Fitzroy Somerset Lord Raglan | Sydney Walker |
+| Grenadier Guard | Bill Gibbens |
 | Grenadier Guard | William Tost |
+| Napoleon III | Keene Curtis |
 | Performer | Sydney Walker |
 | Performer | Bill Gibbens |
 | Performer | Jay Gregory |
@@ -260,19 +405,34 @@ No pre-Broadway engagement recorded.
 | Performer | Michael Valenti |
 | Prince Albert | Ronald Drake |
 | Private John Smalls | Philip Bruns |
+| Private John Smalls | Phil Bruns |
 | Private William Cockroft | Jess Richards |
 | Russian Soldier | Charles Abbott |
+| W. H. Russell | Jay Gregory |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bessie Bellwood; Florence Nightingale; Queen Victoria | Frances Sternhagen | Understudy/Swing |
+| Cornet Edwin May; Russian Soldier | William Tost | Understudy/Swing |
+| Fitzroy Somerset Lord Raglan; Private William Cockroft | Bill Gibbens | Understudy/Swing |
+| Napoleon III; W. H. Russell | Lowell Harris | Understudy/Swing |
+| Prince Albert | Jay Gregory | Understudy/Swing |
+| Private John Smalls | Charles Abbott | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Abba Bogin, Julian Stein |
+| Musical Director | Milton Setzer |
 | composer | Michael Valenti |
 | lyricist | John Lewin |
 | musical director | Milton Setzer |
@@ -282,6 +442,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Joan Thorne |
+| Director | Alan Schneider |
+| Musical Staging | Larry Fuller |
 | assistant director | Joan Thorne |
 | assistant to the choreographer | Merry Lynn Katis |
 | assistant to the director | Rhoda Grauer |
@@ -292,6 +455,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Deirdre Cartier |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Ed Wittstein |
 | costume designer | Deirdre Cartier |
 | lighting designer | Tharon Musser |
 | scenic designer | Ed Wittstein |
@@ -300,6 +466,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones |
+| Company Manager | Paul Groll |
+| General Manager | Diana Shumlin |
+| General Press Representative | Abby Quinn Hirsch |
+| Press Representative | Ellen Rosenberg |
+| Producer | Louis S. Goldman, Seymour Vall |
 | advertising | Mike Mones |
 | company manager | Paul Groll |
 | general manager | Diana Shumlin |
@@ -312,6 +484,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Louis Pulvino |
+| Production Stage Manager | Richard Thayer |
 | assistant stage manager | Louis Pulvino |
 | production stage manager | Richard Thayer |
 
@@ -323,6 +497,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | John Lewin |
+| Lyrics | John Lewin |
+| Music | Michael Valenti |
+| Music Preparation | Jack Hansen |
+| Produced in Association with | Bjorn I Swanstrom, Rick Mandell |
 | assistant to mr. musser | Ken Billington |
 | assistant to mr. wittstein | Joel Cook |
 | music preparation | Jack Hansen |
@@ -346,8 +525,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -355,7 +533,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

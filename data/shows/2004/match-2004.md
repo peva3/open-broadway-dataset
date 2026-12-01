@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-03-13"
   opening: "2004-04-08"
   closing: "2004-05-23"
 counts:
-  previews: null
+  previews: 28
   performances: 53
   intermissions: 0
 runtime_minutes: null
@@ -72,7 +72,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Melora Walters"
+      person_id: "pbp-melorawalters"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tobi"
+      performer: "Malcolm Ingram"
+      person_id: "71767"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike"
+      performer: "Karl Bury"
+      person_id: "61883"
+      covers: null
+      start: null
+      end: null
+    - character: "Lisa"
+      performer: "Alexandra Neil"
+      person_id: "2759"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -88,6 +113,14 @@ people:
       role: "fight director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Martin"
+      person_id: "84592"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jessica Stone"
+      person_id: "55205"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -124,6 +157,34 @@ people:
       role: "assistant scenic designer"
       name: "Vicki Davis"
       person_id: "107096"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kurt Kellenberger"
+      person_id: "64223"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jerry M Yager"
+      person_id: "54974"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Vicki Davis"
+      person_id: "107096"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Charles Pennebaker"
+      person_id: "16828"
   producers:
     - role: "producer"
       name: "Chase Mishkin"
@@ -134,11 +195,41 @@ people:
     - role: "producer (in association with)"
       name: "Kit Sawyer"
       person_id: "63959"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "East of Doheny"
+      person_id: "pbp-eastofdoheny"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Kit Sawyer"
+      person_id: "63959"
+    - role: "Producer"
+      name: "Ray Sawyer"
+      person_id: "pbp-raysawyer"
+    - role: "Producer"
+      name: "Carol Grose"
+      person_id: "pbp-carolgrose"
+    - role: "Associate Producer"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "Associate Producer"
+      name: "Clint Bond Jr."
+      person_id: "19141"
   crew:
     - role: "production stage manager"
       name: "\"Spook\" Andrea Testani"
       person_id: "4561"
     - role: "stage manager"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "Production Stage Manager"
+      name: "Andrea J Testani"
+      person_id: "4585"
+    - role: "Stage Manager"
       name: "Stephen M Kaus"
       person_id: "101330"
   orchestra: []
@@ -241,11 +332,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -283,7 +371,8 @@ Match is a dramatic comedy by Stephen Belber.
 | Field | Value |
 | --- | --- |
 | Opened | 2004-04-08 |
-| Previewed from | — |
+| Previewed from | 2004-03-13 |
+| Previews | 28 |
 | Closed | 2004-05-23 |
 | Performances | 53 |
 | Intermissions | 0 |
@@ -305,12 +394,21 @@ No pre-Broadway engagement recorded.
 | Mike | Ray Liotta |
 | Tobi | Frank Langella |
 | Tobi | Malcolm Ingram |
+| Unnamed role | Melora Walters |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lisa | Alexandra Neil | Understudy/Swing |
+| Mike | Karl Bury | Understudy/Swing |
+| Tobi | Malcolm Ingram | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -320,6 +418,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jessica Stone |
+| Director | Nicholas Martin |
 | assistant director | Jessica Stone |
 | director | Nicholas Martin |
 | fight director | Rick Sordelet |
@@ -328,6 +428,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Tracy Christensen |
+| Assistant Lighting Designer | Charles Pennebaker |
+| Assistant Scenic Designer | Vicki Davis |
+| Costume Design | Michael Krass |
+| Lighting Design | Brian MacDevitt |
+| Sound Design | Jerry M Yager, Kurt Kellenberger |
 | assistant costume designer | Tracy Christensen |
 | assistant scenic designer | Vicki Davis |
 | assistant to the costume designer | Stephen Brackett |
@@ -342,6 +448,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Clint Bond Jr., Edward J Nelson |
+| Casting | Bernard Telsey |
+| Company Manager | Julie Crosby |
+| General Manager | The Araca Group |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Araca Group |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Joe Perrotta |
+| Producer | Carol Grose, Chase Mishkin, East of Doheny, Kit Sawyer, Ray Sawyer, The Araca Group |
 | advertising | Inc. Spotco |
 | associate producer | Edward Nelson |
 | company manager | Julie Crosby |
@@ -354,6 +469,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Andrea J Testani |
+| Stage Manager | Stephen M Kaus |
 | production stage manager | "Spook" Andrea Testani |
 | stage manager | Stephen M Kaus |
 
@@ -365,6 +482,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Consultant | Nancy Bannon |
+| Fight Captain | Karl Bury |
+| Fight Direction | Rick Sordelet |
+| Photographer | Joan Marcus |
+| Playwright | Stephen Belber |
+| Production Supervisor | Bridget Markov, Kai Brothers |
+| Set Design | James Noone |
+| Vocal Coach | Normi Noel |
 | assistant to nicholas martin | Henry Wishcamper |
 | dance consultant | Nancy Bannon |
 | fight captain | Karl Bury |
@@ -411,13 +536,9 @@ Tobi is an aging dancer, choreographer and teacher who enjoys knitting. His quie
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

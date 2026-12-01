@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-12-06"
   opening: "1979-12-16"
   closing: "1980-01-06"
 counts:
-  previews: null
+  previews: 12
   performances: 25
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Beadle Leib"
+      performer: "Stephan Mark Weyte"
+      person_id: "101109"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Alchonon"
+      performer: "Steven Gilborn"
+      person_id: "101651"
+      covers: null
+      start: null
+      end: null
+    - character: "Genendel; Teibele"
+      performer: "Mimi Turque"
+      person_id: "80197"
+      covers: null
+      start: null
+      end: null
+    - character: "Rabbi"
+      performer: "Ron Perlman"
+      person_id: "95672"
+      covers: null
+      start: null
+      end: null
+    - character: "Menasha"
+      performer: "Stephan Mark Weyte"
+      person_id: "101109"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,8 +132,16 @@ people:
       role: "composer (incidental music)"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Richard Peaslee"
+      person_id: "93038"
     - department: "direction"
       role: "director"
+      name: "Stephen Kanee"
+      person_id: "101305"
+    - department: "direction"
+      role: "Director"
       name: "Stephen Kanee"
       person_id: "101305"
     - department: "design"
@@ -117,6 +156,18 @@ people:
       role: "logo designer"
       name: "John Melo"
       person_id: "58145"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Costume Design"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Duane Schuler"
+      person_id: "25869"
   producers:
     - role: "associate producer"
       name: "Charlotte Dicker"
@@ -127,8 +178,26 @@ people:
     - role: "producer (original producer)"
       name: "Tyrone Guthrie Theatre"
       person_id: "106369"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+    - role: "Producer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - role: "Producer"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Associate Producer"
+      name: "Charlotte Dicker"
+      person_id: "17296"
+    - role: "Associate Producer"
+      name: "Dorothy Dicker"
+      person_id: "pbp-dorothydicker"
   crew:
     - role: "assistant stage manager"
+      name: "Mimi Turque"
+      person_id: "80197"
+    - role: "Assistant Stage Manager"
       name: "Mimi Turque"
       person_id: "80197"
   orchestra: []
@@ -162,12 +231,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -193,7 +259,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1979-12-16 |
-| Previewed from | — |
+| Previewed from | 1979-12-06 |
+| Previews | 12 |
 | Closed | 1980-01-06 |
 | Performances | 25 |
 | Intermissions | 0 |
@@ -211,6 +278,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alchonon | Steven Gilborn |
 | Alchonon | F Murray Abraham |
+| Beadle Leib | Stephan Mark Weyte |
 | Beadle Leib | Stephan Weyte |
 | Beadle Treitel | Ron Perlman |
 | Genendel | Lee Lawson |
@@ -223,24 +291,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alchonon | Steven Gilborn | Understudy/Swing |
+| Genendel; Teibele | Mimi Turque | Understudy/Swing |
+| Menasha | Stephan Mark Weyte | Understudy/Swing |
+| Rabbi | Ron Perlman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Richard Peaslee |
 | composer (incidental music) | Richard Peaslee |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Kanee |
 | director | Stephen Kanee |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Desmond Heeley |
+| Lighting Design | Duane Schuler |
+| Scenic Design | Desmond Heeley |
 | costume designer | Desmond Heeley |
 | lighting designer | Duane Schuler |
 | logo designer | John Melo |
@@ -249,6 +331,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant General Manager | Gary Gunas |
+| Associate Producer | Charlotte Dicker, Dorothy Dicker |
+| Casting | Peter Cereghetti |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Patricia Krawitz, Seymour Krawitz |
+| Producer | Joseph Kipness, Jule Styne, Marvin A Krauss |
 | advertising | Ash  LeDonne |
 | associate general manager | Gary Gunas |
 | associate producer | Charlotte Dicker |
@@ -263,6 +352,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Mimi Turque |
 | assistant stage manager | Mimi Turque |
 
 ## Orchestra
@@ -273,6 +363,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Coordinator | Earl Shendell |
+| Originally Produced by | Guthrie Theater |
+| Photographer | Sy Friedman |
+| Production Supervisor | Fritz Holt |
+| Writen | Isaac Bashevis Singer |
+| Writer | Eve Friedman |
 | musical coordinator | Earl Shendell |
 | playwright | Isaac Bashevis Singer |
 | production photographer | Sy Friedman |
@@ -297,8 +393,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -306,7 +400,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

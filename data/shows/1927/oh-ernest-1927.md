@@ -205,6 +205,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hon. John Worthing, J.P."
+      performer: "Hal Ford"
+      person_id: "42884"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -217,6 +224,10 @@ people:
       role: "musical director"
       name: "Robert Hood Bowers"
       person_id: "94257"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Hood Bowers"
+      person_id: "94257"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Ralph Riggs"
@@ -225,6 +236,14 @@ people:
       role: "director (staging)"
       name: "William J Wilson"
       person_id: "110943"
+    - department: "direction"
+      role: "Staging"
+      name: "William J Wilson"
+      person_id: "110943"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Ralph Riggs"
+      person_id: "91162"
     - department: "design"
       role: "costume designer"
       name: "Nesor Costume Company"
@@ -233,8 +252,19 @@ people:
       role: "scenic designer"
       name: "Walter Harvey"
       person_id: "109099"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Walter Harvey"
+      person_id: "109099"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nesor Costume Company"
+      person_id: "84425"
   producers:
     - role: "producer"
+      name: "P T Rossiter"
+      person_id: "86494"
+    - role: "Producer"
       name: "P T Rossiter"
       person_id: "86494"
   crew: []
@@ -302,6 +332,7 @@ sources:
 | --- | --- |
 | Opened | 1927-05-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-06-25 |
 | Performances | 56 |
 | Intermissions | 0 |
@@ -331,6 +362,7 @@ No pre-Broadway engagement recorded.
 | Friend | Mae Bligh |
 | Friend | Margot Miller |
 | Hon. Gwendolen Fairfax | Marjorie Gateson |
+| Hon. John Worthing, J.P. | Hal Ford |
 | Hon. John Worthing, J.P. | Hal Forde |
 | James Lane | Ralph Riggs |
 | Jane | Vivian Marlowe |
@@ -349,10 +381,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Robert Hood Bowers |
 | composer | Robert Hood Bowers |
 | musical director | Robert Hood Bowers |
 
@@ -360,6 +397,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Ralph Riggs |
+| Staging | William J Wilson |
 | choreographer (musical staging) | Ralph Riggs |
 | director (staging) | William J Wilson |
 
@@ -367,6 +406,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nesor Costume Company |
+| Scenic Design | Walter Harvey |
 | costume designer | Nesor Costume Company |
 | scenic designer | Walter Harvey |
 
@@ -374,6 +415,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | P T Rossiter |
 | producer | P T Rossiter |
 
 ## Stage Crew
@@ -388,6 +430,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Francis DeWill |
+| Lyrics | Francis DeWill |
+| Music | Robert Hood Bowers |
+| Source Material (from "The Importance of Being Ernest") | Oscar Wilde |
 | bookwriter | Francis DeWill |
 
 ## Box Office

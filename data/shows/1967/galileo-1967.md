@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-04-08"
   opening: "1967-04-13"
   closing: "1967-06-17"
 counts:
-  previews: null
+  previews: 4
   performances: 76
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1967-04-13"
       end: "1967-06-17"
@@ -165,6 +165,10 @@ people:
       role: "director"
       name: "John Hirsch"
       person_id: "57730"
+    - department: "direction"
+      role: "Director"
+      name: "John Hirsch"
+      person_id: "57730"
     - department: "design"
       role: "costume designer"
       name: "James Hart Stearns"
@@ -177,12 +181,30 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "stage manager"
+      name: "James Kershaw"
+      person_id: "51750"
+    - role: "Stage Manager"
       name: "James Kershaw"
       person_id: "51750"
   orchestra: []
@@ -220,7 +242,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -240,19 +261,20 @@ sources:
 
 # Galileo
 
-*Revival play · opened 13 April 1967 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 13 April 1967 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1967-04-13 |
-| Previewed from | — |
+| Previewed from | 1967-04-08 |
+| Previews | 4 |
 | Closed | 1967-06-17 |
 | Performances | 76 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -287,6 +309,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -298,12 +324,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Hirsch |
 | director | John Hirsch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Hart Stearns |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Robin Wagner |
 | costume designer | James Hart Stearns |
 | lighting designer | Martin Aronstein |
 | scenic designer | Robin Wagner |
@@ -312,12 +342,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James Kershaw |
 | stage manager | James Kershaw |
 
 ## Orchestra
@@ -328,6 +360,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Hanns Eisler, Stanley Silverman |
+| Writer | Bertolt Brecht |
 | playwright | Bertolt Brecht |
 
 ## Box Office
@@ -348,7 +382,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

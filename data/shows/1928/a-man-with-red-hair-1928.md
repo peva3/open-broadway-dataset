@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-08"
-  closing: null
+  closing: "1928-12-01"
 counts:
   previews: null
   performances: 20
@@ -22,7 +22,7 @@ venues:
     - name: "Garrick Theatre"
       city: "New York"
       start: "1928-11-08"
-      end: null
+      end: "1928-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Herrick Crispin"
+      performer: "J Kerby Hawkes"
+      person_id: "49575"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,10 +108,20 @@ people:
       role: "director (staging)"
       name: "John D Williams"
       person_id: "57219"
+    - department: "direction"
+      role: "Staging"
+      name: "John D Williams"
+      person_id: "57219"
   producers:
     - role: "producer"
       name: "Charles L Wagner"
       person_id: "16603"
+    - role: "Producer"
+      name: "Charles L Wagner"
+      person_id: "16603"
+    - role: "Producer"
+      name: "The Garrick Players"
+      person_id: "103774"
   crew: []
   orchestra: []
   replacements: []
@@ -141,7 +158,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,12 +187,13 @@ sources:
 | --- | --- |
 | Opened | 1928-11-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-01 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Garrick Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -189,6 +206,7 @@ No pre-Broadway engagement recorded.
 | Charles Percy Harkness | Harold Vermilyea |
 | David Dunbar | Barry O'Neill |
 | Dr. Tobin | Henry Carvill |
+| Herrick Crispin | J Kerby Hawkes |
 | Herrick Crispin | Kirby Hawkes |
 | Hesther Tobin | Mary Kennedy |
 | Mr. Crispin | Edward G Robinson |
@@ -202,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +232,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John D Williams |
 | director (staging) | John D Williams |
 
 ## Design
@@ -220,6 +243,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles L Wagner, The Garrick Players |
 | producer | Charles L Wagner |
 
 ## Stage Crew
@@ -234,6 +258,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the novel) | Hugh Walpole |
+| Writer | Benn W Levy |
 | playwright | Benn W Levy |
 
 ## Box Office
@@ -254,7 +280,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

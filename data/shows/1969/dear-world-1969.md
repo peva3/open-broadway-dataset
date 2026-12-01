@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-12-18"
   opening: "1969-02-06"
   closing: "1969-05-31"
 counts:
@@ -331,7 +331,127 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Countess Aurelia, the Madwoman of Chaillot"
+      performer: "Angela Lansbury"
+      person_id: "4963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabrielle, the Madwoman of Montmartre"
+      performer: "Jane Connell"
+      person_id: "52516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance, the Madwoman of the Flea Market"
+      performer: "Carmen Mathews"
+      person_id: "14632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Eugene Kelton"
+      person_id: "pbp-eugenekelton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Board Member; Policeman"
+      performer: "Zale Kessler"
+      person_id: "112506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "James Maher"
+      person_id: "51856"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Countess Aurelia"
+      performer: "M'el Dowd"
+      person_id: "70546"
+      covers: null
+      start: null
+      end: null
+    - character: "Constance; Gabrielle"
+      performer: "Camila Ashland"
+      person_id: "14056"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble; The Flowergirl"
+      performer: "Barbara Blair"
+      person_id: "8142"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "John Grigas"
+      person_id: "57594"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble; Nina; The Housewife"
+      performer: "Merrill Leighton"
+      person_id: "78287"
+      covers: null
+      start: null
+      end: null
+    - character: "The Waiter"
+      performer: "Jack Davison"
+      person_id: "50183"
+      covers: null
+      start: null
+      end: null
+    - character: "The Chairman of The Board"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      covers: null
+      start: null
+      end: null
+    - character: "The Peddler"
+      performer: "Charles Karel"
+      person_id: "16551"
+      covers: null
+      start: null
+      end: null
+    - character: "The Busboy; The Juggler"
+      performer: "Eugene Kelton"
+      person_id: "pbp-eugenekelton"
+      covers: null
+      start: null
+      end: null
+    - character: "The Sewerman"
+      performer: "Zale Kessler"
+      person_id: "112506"
+      covers: null
+      start: null
+      end: null
+    - character: "Julian"
+      performer: "Ty McConnell"
+      person_id: "106334"
+      covers: null
+      start: null
+      end: null
+    - character: "The Doorman; The Prospector"
+      performer: "Larry Merritt"
+      person_id: "64753"
+      covers: null
+      start: null
+      end: null
+    - character: "Person of Paris"
+      performer: "Joseph Nelson"
+      person_id: "59883"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -355,8 +475,32 @@ people:
       role: "assistant conductor"
       name: "Skip Redwine"
       person_id: "100388"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Skip Redwine"
+      person_id: "100388"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "director/choreographer"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Choreographer"
       name: "Joe Layton"
       person_id: "56380"
     - department: "design"
@@ -379,11 +523,41 @@ people:
       role: "hair designer"
       name: "Vincent Prestia"
       person_id: "107458"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Liftin"
+      person_id: "94422"
+    - department: "design"
+      role: "Hair Design"
+      name: "Vincent Prestia"
+      person_id: "107458"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Dick Smith"
+      person_id: "23525"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
       person_id: "2633"
     - role: "associate producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Associate Producer"
       name: "Hildy Parks"
       person_id: "47057"
   crew:
@@ -393,8 +567,22 @@ people:
     - role: "assistant stage manager"
       name: "Sal Pernice"
       person_id: "97835"
+    - role: "Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Assistant Stage Manager"
+      name: "Sal Pernice"
+      person_id: "97835"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jack Davison"
+      person_id: "50183"
+      character: "Board Member"
+    - role: "Replacement Performer"
+      name: "Peter Walker"
+      person_id: "89464"
+      character: "The Waiter"
 box_office:
   source: null
   first_week: null
@@ -440,7 +628,7 @@ awards:
     result: "nominated"
     recipient: "Oliver Smith"
     recipient_type: "person"
-    person_id: null
+    person_id: "85993"
     productions:
       - "Dear World"
     production_ids:
@@ -454,11 +642,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -495,7 +681,8 @@ Based on The Madwoman of Chaillot by French dramatist Jean Giraudoux, as adapted
 | Field | Value |
 | --- | --- |
 | Opened | 1969-02-06 |
-| Previewed from | — |
+| Previewed from | 1968-12-18 |
+| Previews | unknown |
 | Closed | 1969-05-31 |
 | Performances | 132 |
 | Intermissions | 1 |
@@ -515,11 +702,15 @@ No pre-Broadway engagement recorded.
 | Board Member | Charles Karel |
 | Board Member | Charles Welch |
 | Board Member | Clifford Fearl |
+| Board Member; Policeman | Zale Kessler |
 | Constance | Camila Ashland |
 | Constance | Carmen Mathews |
+| Constance, the Madwoman of the Flea Market | Carmen Mathews |
 | Countess Aurelia | Angela Lansbury |
 | Countess Aurelia | M'el Dowd |
+| Countess Aurelia, the Madwoman of Chaillot | Angela Lansbury |
 | Gabrielle | Jane Connell |
+| Gabrielle, the Madwoman of Montmartre | Jane Connell |
 | Julian | Kurt Peterson |
 | Nina | Merrill Leighton |
 | Nina | Pamela Hall |
@@ -532,6 +723,7 @@ No pre-Broadway engagement recorded.
 | Person of Paris | Gene Kelton |
 | Person of Paris | Jack Davison |
 | Person of Paris | Jacque Dean |
+| Person of Paris | James Maher |
 | Person of Paris | Jane Coleman |
 | Person of Paris | Joe Nelson |
 | Person of Paris | John Grigas |
@@ -544,6 +736,7 @@ No pre-Broadway engagement recorded.
 | Person of Paris | Patsy Sabline |
 | Person of Paris | Richard Dodd |
 | Person of Paris | Ruth Ramsey |
+| Person of Paris | Eugene Kelton |
 | The Busboy | Ty McConnell |
 | The Chairman of The Board | William Larsen |
 | The Deaf-Mute | Miguel Godreau |
@@ -559,12 +752,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Constance; Gabrielle | Camila Ashland | Understudy/Swing |
+| Countess Aurelia | M'el Dowd | Understudy/Swing |
+| Ensemble | John Grigas | Understudy/Swing |
+| Ensemble; Nina; The Housewife | Merrill Leighton | Understudy/Swing |
+| Ensemble; The Flowergirl | Barbara Blair | Understudy/Swing |
+| Julian | Ty McConnell | Understudy/Swing |
+| Person of Paris | Joseph Nelson | Understudy/Swing |
+| The Busboy; The Juggler | Eugene Kelton | Understudy/Swing |
+| The Chairman of The Board | Clifford Fearl | Understudy/Swing |
+| The Doorman; The Prospector | Larry Merritt | Understudy/Swing |
+| The Peddler | Charles Karel | Understudy/Swing |
+| The Sewerman | Zale Kessler | Understudy/Swing |
+| The Waiter | Jack Davison | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Board Member | Jack Davison | Replacement Performer |
+| The Waiter | Peter Walker | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Skip Redwine |
+| Musical Director | Donald Pippin |
+| Orchestrations | Philip J Lang |
+| Vocal Arrangements | Donald Pippin |
 | assistant conductor | Skip Redwine |
 | composer | Jerry Herman |
 | dance/incidental music | Dorothea Freitag |
@@ -575,12 +793,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Joe Layton |
+| Director | Joe Layton |
 | director/choreographer | Joe Layton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Hair Design | Vincent Prestia |
+| Lighting Design | Jean Rosenthal |
+| Make-Up Design | Dick Smith |
+| Scenic Design | Oliver Smith |
+| Sound Design | Robert Liftin |
 | costume designer | Freddy Wittop |
 | hair designer | Vincent Prestia |
 | lighting designer | Jean Rosenthal |
@@ -591,6 +817,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Ingram Ash |
+| Associate Producer | Hildy Parks |
+| Casting | Linda Otto |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | James D Proctor |
+| Press Representative | Ted Goldsmith |
+| Producer | Alexander H Cohen |
 | advertising | Ingram Ash |
 | associate producer | Hildy Parks |
 | casting | Linda Otto |
@@ -604,6 +838,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sal Pernice |
+| Stage Manager | Robert L Borod |
 | assistant stage manager | Sal Pernice |
 | stage manager | Robert L Borod |
 
@@ -615,6 +851,20 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Layton | Jay Norman |
+| Based on <i>The Madwoman of Chaillot</i> | Jean Giraudoux |
+| Based on the adaptation of <i>The Madwoman of Chaillot</i> by | Maurice Valency |
+| Book | Jerome Lawrence, Robert E Lee |
+| Dance Arrangements | John Morris |
+| Dance Captain | Nicole Barth |
+| Incidental Arrangements | Dorothea Freitag |
+| Lyrics | Jerry Herman |
+| Music | Jerry Herman |
+| Music Contractor | Morris Stonzek |
+| Music Copying Services | Thomas Brown |
+| Production Assistant | Ann Levack, Sally Black |
+| Production Associate | Roy A Somlyo |
+| Production Supervisor | Jerry Adler |
 | assistant to miss rosenthal | William H Batchelder |
 | assistant to mr. layton | Wakefield Poole |
 | assistant to mr. wittop | Harry Curtis |
@@ -654,14 +904,13 @@ A corporation has discovered oil under the streets of Paris, directly under a bi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

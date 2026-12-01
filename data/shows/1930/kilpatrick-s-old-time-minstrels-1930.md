@@ -228,8 +228,19 @@ people:
       role: "technical director"
       name: "Walter F Scott"
       person_id: "109042"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Donald Heywood"
+      person_id: "24272"
+    - department: "direction"
+      role: "Staging"
+      name: "Jesse A Shipp"
+      person_id: "55095"
   producers:
     - role: "producer"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
+    - role: "Producer"
       name: "Thomas Kilpatrick"
       person_id: "104588"
   crew: []
@@ -297,6 +308,7 @@ sources:
 | --- | --- |
 | Opened | 1930-04-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-04-26 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -345,6 +357,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -353,6 +369,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Donald Heywood |
+| Staging | Jesse A Shipp |
 | choreographer (musical staging) | Donald Heywood |
 | director (staging) | Jesse A Shipp |
 | technical director | Walter F Scott |
@@ -365,6 +383,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Thomas Kilpatrick |
 | producer | Thomas Kilpatrick |
 
 ## Stage Crew
@@ -379,6 +398,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs | Banks Winter, Cecil Mack, Chris Smith, Elmer Bowman, George Evans, James Weldon Johnson, Theo A. Metz |
+| Featured Songs with Lyrics | Banks Winter, Cecil Mack, Chris Smith, Elmer Bowman, Ren Shields, Robert Cole, Theo A. Metz |
+| Material Selected and Edited by | Henry Meyers |
+| Technical Staff | Walter F Scott |
 | playwright | Henry Meyers |
 
 ## Box Office

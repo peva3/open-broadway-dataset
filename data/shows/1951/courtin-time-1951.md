@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1951-06-14"
+      end: "1951-07-14"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "National Theatre"
-        city: "Washington"
-        start: "1951-06-14"
-        end: "1951-07-14"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -352,6 +352,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sadie; Singing Ensemble"
+      performer: "Rosemary Kuhlmann"
+      person_id: "96288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly; Singing Ensemble"
+      performer: "May Muth"
+      person_id: "77741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura; Singing Ensemble"
+      performer: "Mary O'Fallon"
+      person_id: "76153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Brat; Dancing Ensemble"
+      performer: "Pat Poole"
+      person_id: "86853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hearn"
+      performer: "Joseph F Sweeney"
+      person_id: "59585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millie; Singing Ensemble"
+      performer: "Teddy Tavenner"
+      person_id: "103358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Lawson"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -364,12 +413,28 @@ people:
       role: "lyricist"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Musical Director"
+      name: "Bill Jonson"
+      person_id: "11171"
+    - department: "music"
+      role: "Music and Vocal Arrangements"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director (staging)"
       name: "Alfred Drake"
       person_id: "2918"
     - department: "direction"
       role: "choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Staging"
+      name: "Alfred Drake"
+      person_id: "2918"
+    - department: "direction"
+      role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
     - department: "design"
@@ -380,15 +445,40 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Saul Bolasni"
+      person_id: "pbp-saulbolasni"
   producers:
     - role: "producer (in association with)"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Michael Ellis"
+      person_id: "78632"
+    - role: "Producer"
+      name: "James Russo"
+      person_id: "52109"
+    - role: "Associated Producer"
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
     - role: "stage manager"
       name: "James Gelb"
       person_id: "51555"
-  orchestra: []
+  orchestra:
+    - instrument: "Concert Grand Piano"
+      performer: "Dorothea Freitag"
+      person_id: "24805"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -419,20 +509,16 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -450,7 +536,7 @@ sources:
 
 # Courtin' Time
 
-*Original musical · opened 14 June 1951 at the National Theatre, Washington*
+*Original musical · opened 14 June 1951 at the National Theatre, New York*
 
 ## Summary
 
@@ -464,20 +550,17 @@ Courtin' Time premiered on Broadway at the National Theatre on June 13, 1951 in 
 | --- | --- |
 | Opened | 1951-06-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-07-14 |
 | Performances | 37 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | National Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| National Theatre | Washington | 1951-06-14 | 1951-07-14 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -502,17 +585,23 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancing Ensemble | Patricia Poole |
 | Dancing Ensemble | Peter Deign |
 | Fred Lawson | David E Thomas |
+| Fred Lawson | David Thomas |
 | George Mullins | Peter Conlow |
 | Harriet Hearn | Effie Afton |
 | Larry Walton | Earl William |
 | Laura | Mary O'Falion |
+| Laura; Singing Ensemble | Mary O'Fallon |
 | Louisa Windeatt | Katherine Anderson |
 | Millie | Teddy Taverner |
+| Millie; Singing Ensemble | Teddy Tavenner |
+| Mr. Hearn | Joseph F Sweeney |
 | Mr. Hearn | Joseph Sweeney |
 | Nell Rilling | Gloria Patrice |
 | Polly | May Muth |
+| Polly; Singing Ensemble | May Muth |
 | Sadie | Rosemary Kuhlman |
 | Sadie | Rosemary Kuhlmann |
+| Sadie; Singing Ensemble | Rosemary Kuhlmann |
 | Samuel Rilling | Joe E Brown |
 | Singing Ensemble | Teddy Tavenner |
 | Singing Ensemble | Betty Jane Cocho |
@@ -528,6 +617,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singing Ensemble | Michael T Carolan |
 | Singing Ensemble | Peggy Gavan |
 | Singing Ensemble | Robert Strobel |
+| The Brat; Dancing Ensemble | Pat Poole |
 | Theresa Tapper | Carmen Mathews |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -536,10 +626,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music and Vocal Arrangements | Don Walker |
+| Musical Director | Bill Jonson |
 | lyricist | Don Walker |
 | musical director | Bill Jonson |
 
@@ -547,6 +643,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Staging | Alfred Drake |
 | choreographer | George Balanchine |
 | director (staging) | Alfred Drake |
 
@@ -554,6 +652,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Saul Bolasni |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | lighting designer | Hassard Short |
 | scenic designer | Ralph Alswang |
 
@@ -561,6 +662,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Alexander H Cohen |
+| Producer | James Russo, Michael Ellis |
 | producer (in association with) | Alexander H Cohen |
 
 ## Stage Crew
@@ -571,12 +674,19 @@ No understudies, standbys or swings recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Concert Grand Piano | Dorothea Freitag |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | William Roos |
+| Dance Captain | Audrey Keane |
+| Lyrics | Don Walker, Jack Lawrence |
+| Music | Don Walker, Jack Lawrence |
+| Source Material (from the play "The Farmer's Wife") | Eden Phillpotts |
 | bookwriter | William Roos |
 | dance captain | Audrey Keane |
 | source material (based on play) | Eden Philpotts |
@@ -601,17 +711,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

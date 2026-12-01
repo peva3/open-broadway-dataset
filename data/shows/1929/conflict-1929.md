@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-03-06"
-  closing: null
+  closing: "1929-04-01"
 counts:
   previews: null
   performances: 37
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1929-03-06"
-      end: null
+      end: "1929-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lieut. Anderson"
+      performer: "David Mann"
+      person_id: "22032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Von Mueller"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,10 +157,17 @@ people:
       role: "director (staging)"
       name: "Edward Clarke Lilley"
       person_id: "27770"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Spad Producing Co., Inc."
+      person_id: "pbp-spadproducingcoinc"
   crew: []
   orchestra: []
   replacements: []
@@ -182,7 +203,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -221,12 +241,13 @@ Conflict subsequently went unproduced for nearly a century, eventually having it
 | --- | --- |
 | Opened | 1929-03-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-04-01 |
 | Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -239,10 +260,12 @@ No pre-Broadway engagement recorded.
 | A Bartender | Jack Bennett |
 | A Batman | Charles Scott |
 | A Maid | Lois Arnold |
+| Baron Von Mueller | Albert Dekker |
 | Baron Von Mueller | Albert Van Dekker |
 | Chet Touteen | George Meeker |
 | Daisy Hall | Mabel Allyn |
 | Lieut. "Pop" Touso | Seth Arnold |
+| Lieut. Anderson | David Mann |
 | Lieut. Anderson | David Mann |
 | Lieut. Scott | Joseph Boland |
 | Lieut. Williams | Jack Mead |
@@ -258,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -266,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Clarke Lilley |
 | director (staging) | Edward Clarke Lilley |
 
 ## Design
@@ -276,6 +304,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Spad Producing Co., Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -290,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Warren F Lawrence |
 | playwright | Warren F Lawrence |
 
 ## Box Office
@@ -311,7 +341,6 @@ The political contest between Ronald and Tom—who are opposing candidates in an
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-05-18"
   opening: "1995-06-15"
   closing: "1995-07-16"
 counts:
@@ -205,7 +205,81 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Margot"
+      performer: "René Ceballos"
+      person_id: "92260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Santiago Nasar"
+      performer: "George de la Peña"
+      person_id: "pbp-georgedelapena"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Pura Vicario"
+      performer: "René Ceballos"
+      person_id: "92260"
+      covers: null
+      start: null
+      end: null
+    - character: "Angela Vicario; Divina; Flora; Placida"
+      performer: "Marina Chapa"
+      person_id: "73899"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Aponte; Father Amador; Faustino; Xius"
+      performer: "Edouard DeSoto"
+      person_id: "27596"
+      covers: null
+      start: null
+      end: null
+    - character: "Divina; Flora; Margot"
+      performer: "Marianne Filali"
+      person_id: "73280"
+      covers: null
+      start: null
+      end: null
+    - character: "Bayardo San Roman; Colonel Aponte; Cristo; Pablo Vicario; Pedro Vicario; Santiago Nasar"
+      performer: "Edgard Gallardo"
+      person_id: "26967"
+      covers: null
+      start: null
+      end: null
+    - character: "Bayardo San Roman; Cristo; Faustino; Pablo Vicario; Pedro Vicario; Xius"
+      performer: "Colton Green"
+      person_id: "19389"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Amador"
+      performer: "Nelson Roberto Landrieu"
+      person_id: "84402"
+      covers: null
+      start: null
+      end: null
+    - character: "Santiago Nasar"
+      performer: "Julio Monge"
+      person_id: "61321"
+      covers: null
+      start: null
+      end: null
+    - character: "Angela Vicario; Clotilde; Placida; Victoria"
+      performer: "Susan Pilar"
+      person_id: "102161"
+      covers: null
+      start: null
+      end: null
+    - character: "Clotilde; Margot; Maria; Pura Vicario; Victoria"
+      performer: "Eyan Williams"
+      person_id: "33110"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -219,6 +293,14 @@ people:
       person_id: "12165"
     - department: "music"
       role: "musical director"
+      name: "Steve Sandberg"
+      person_id: "101586"
+    - department: "music"
+      role: "Musical Director"
+      name: "Steve Sandberg"
+      person_id: "101586"
+    - department: "music"
+      role: "Conductor"
       name: "Steve Sandberg"
       person_id: "101586"
     - department: "direction"
@@ -237,6 +319,38 @@ people:
       role: "associate choreographer"
       name: "Willie Rosario"
       person_id: "111775"
+    - department: "direction"
+      role: "Director"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Willie Rosario"
+      person_id: "111775"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
+    - department: "direction"
+      role: "LCT Director of Musical Theater"
+      name: "Ira Weitzman"
+      person_id: "48377"
     - department: "design"
       role: "scenic designer"
       name: "Christopher Barecca"
@@ -253,6 +367,42 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christopher Barecca"
+      person_id: "18012"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Design"
+      name: "Linda Rice"
+      person_id: "67813"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Veronica Worts"
+      person_id: "107047"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jason P Krueger"
+      person_id: "53169"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -260,6 +410,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -270,7 +426,51 @@ people:
     - role: "stage manager"
       name: "Valerie Lau Kee"
       person_id: "106605"
-  orchestra: []
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Leslie Loeb"
+      person_id: "66721"
+    - role: "Stage Manager"
+      name: "Valerie Lau Kee"
+      person_id: "106605"
+    - role: "Stage Manager"
+      name: "Robert Castro"
+      person_id: "93865"
+  orchestra:
+    - instrument: "Piano/ Synthesizer"
+      performer: "Steve Sandberg"
+      person_id: "101586"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Yury Lemeshev"
+      person_id: "pbp-yurylemeshev"
+      chair: null
+    - instrument: "Drums"
+      performer: "Leroy Clouden"
+      person_id: "pbp-leroyclouden"
+      chair: null
+    - instrument: "Electric/ Acoustic Bass"
+      performer: "Gary Haase"
+      person_id: "37709"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Dominic Kanza"
+      person_id: "pbp-dominickanza"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Roger Squitero"
+      person_id: "95465"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Cyro Baptista"
+      person_id: "pbp-cyrobaptista"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dan Reagan"
+      person_id: "pbp-danreagan"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -390,12 +590,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -432,7 +629,8 @@ Chronicle of a Death Foretold is a musical with a book and lyrics by Graciela Da
 | Field | Value |
 | --- | --- |
 | Opened | 1995-06-15 |
-| Previewed from | — |
+| Previewed from | 1995-05-18 |
+| Previews | unknown |
 | Closed | 1995-07-16 |
 | Performances | 37 |
 | Intermissions | 1 |
@@ -461,6 +659,7 @@ No pre-Broadway engagement recorded.
 | Faustino | Lazaro Perez |
 | Flora | Lisa Leguillou |
 | Flora | Marina Chapa |
+| Margot | René Ceballos |
 | Margot | René M Ceballos |
 | Maria | Denise Faye |
 | Maria | Eyan Williams |
@@ -471,6 +670,7 @@ No pre-Broadway engagement recorded.
 | Placida | Yolande Bavan |
 | Pura Vicario | Ivonne Coll |
 | Santiago Nasar | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Santiago Nasar | George de la Peña |
 | Victoria | Myra Lucretia Taylor |
 | Xius | Norberto Kerner |
 
@@ -478,12 +678,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angela Vicario; Clotilde; Placida; Victoria | Susan Pilar | Understudy/Swing |
+| Angela Vicario; Divina; Flora; Placida | Marina Chapa | Understudy/Swing |
+| Bayardo San Roman; Colonel Aponte; Cristo; Pablo Vicario; Pedro Vicario; Santiago Nasar | Edgard Gallardo | Understudy/Swing |
+| Bayardo San Roman; Cristo; Faustino; Pablo Vicario; Pedro Vicario; Xius | Colton Green | Understudy/Swing |
+| Clotilde; Margot; Maria; Pura Vicario; Victoria | Eyan Williams | Understudy/Swing |
+| Colonel Aponte; Father Amador; Faustino; Xius | Edouard DeSoto | Understudy/Swing |
+| Divina; Flora; Margot | Marianne Filali | Understudy/Swing |
+| Father Amador | Nelson Roberto Landrieu | Understudy/Swing |
+| Pura Vicario | René Ceballos | Understudy/Swing |
+| Santiago Nasar | Julio Monge | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Steve Sandberg |
+| Musical Director | Steve Sandberg |
 | composer | Bob Telson |
 | music arranger | Bob Telson |
 | musical director | Steve Sandberg |
@@ -492,6 +709,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Willie Rosario |
+| Choreographer | Graciela Daniele |
+| Director | Graciela Daniele |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
+| LCT Director of Musical Theater | Ira Weitzman |
 | associate choreographer | Willie Rosario |
 | director | Graciela Daniele |
 | lct casting director | Daniel Swee |
@@ -501,6 +726,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Veronica Worts |
+| Assistant Lighting Design | David Lander |
+| Assistant Sound Design | Jason P Krueger |
+| Costume Design | Toni Leslie James |
+| Hair Design | Linda Rice |
+| Lighting Design | Beverly Emmons, Jules Fisher |
+| Scenic Design | Christopher Barecca |
+| Sound Design | Tony Meola |
 | costume designer | Toni Leslie James |
 | lighting designer | Jules Fisher |
 | scenic designer | Christopher Barecca |
@@ -510,6 +743,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Florie Seery |
+| LCT Associate General Manager | Patrick Herold |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Florie Seery |
 | lct general manager | Steven C Callahan |
@@ -521,18 +761,44 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Leslie Loeb |
+| Stage Manager | Robert Castro, Valerie Lau Kee |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Leslie Loeb |
 | stage manager | Valerie Lau Kee |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Accordion | Yury Lemeshev |
+| Drums | Leroy Clouden |
+| Electric/ Acoustic Bass | Gary Haase |
+| Guitar | Dominic Kanza |
+| Percussion | Cyro Baptista, Roger Squitero |
+| Piano/ Synthesizer | Steve Sandberg |
+| Trombone | Dan Reagan |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Adaptor | Graciela Daniele, Jim Lewis |
+| Additional Material | Michael John LaChiusa |
+| Assistant Set Design | Kis Knekt, Trui Malten |
+| Associate Set Design | Zhanna Gurvich |
+| Based on the Novel by | Gabriel García Márquez |
+| Conceiver | Graciela Daniele |
+| Dance Arrangements | Steve Sandberg |
+| Dialect Coach | Deborah Hecht |
+| Flamenco Instructor | Liliana Morales |
+| Music | Bob Telson |
+| Music Arrangements | Bob Telson |
+| Music Preparation | Emily Grishman |
+| Musical Coordinator | Seymour Red Press |
+| Photographer | Joan Marcus |
+| Produced by Arrangement with | INTAR Hispanic American Arts Center |
 | adaptation | Jim Lewis |
 | additional material | Michael John LaChiusa |
 | bookwriter | Jim Lewis |
@@ -581,13 +847,9 @@ In a small town in South America, Bayardo San Roman, a newly married man rejects
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

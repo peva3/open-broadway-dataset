@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-09-25"
   opening: "2006-10-26"
   closing: "2006-11-19"
 counts:
-  previews: null
+  previews: 35
   performances: 28
   intermissions: 0
 runtime_minutes: null
@@ -157,7 +157,68 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Caren Lyn Manuel"
+      person_id: "14190"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Coyote"
+      performer: "Jason Wooten"
+      person_id: "53211"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Ahrab"
+      performer: "John Herrera"
+      person_id: "57712"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleo"
+      performer: "Katie Klaus"
+      person_id: "62764"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Alexander Brady"
+      person_id: "2585"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Alaine Kashian"
+      person_id: "1739"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Keith Kühl"
+      person_id: "62993"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Marty Lawson"
+      person_id: "75419"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Joseph Putignano"
+      person_id: "59931"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Cary Tedder"
+      person_id: "15211"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -173,6 +234,30 @@ people:
       role: "musical director"
       name: "Henry Aronson"
       person_id: "45987"
+    - department: "music"
+      role: "Musical Director"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Conductor"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bob Dylan"
+      person_id: "11977"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Dansicker"
+      person_id: "78581"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Michael Dansicker"
+      person_id: "78581"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Michael Dansicker"
+      person_id: "78581"
     - department: "direction"
       role: "resident director"
       name: "Kim Craven"
@@ -181,6 +266,26 @@ people:
       role: "choreographer"
       name: "Twyla Tharp"
       person_id: "106328"
+    - department: "direction"
+      role: "Director"
+      name: "Twyla Tharp"
+      person_id: "106328"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Twyla Tharp"
+      person_id: "106328"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Kim Craven"
+      person_id: "63785"
+    - department: "direction"
+      role: "Artistic Director, Old Globe Theatre"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Executive Director, Old Globe Theatre"
+      name: "Louis G. Spisto"
+      person_id: "pbp-louisgspisto"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -217,6 +322,74 @@ people:
       role: "assistant sound designer"
       name: "T J McEvoy"
       person_id: "102803"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aland Henderson"
+      person_id: "1974"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Sarah Sophia Turner"
+      person_id: "98806"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ben Krall"
+      person_id: "9236"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "T J McEvoy"
+      person_id: "102803"
+    - department: "design"
+      role: "Assistant to the Set Designer - San Diego"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Associate Costume Design - San Diego"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant to the Costume Designer - San Diego"
+      name: "Charlotte DeVaux Shields"
+      person_id: "pbp-charlottedevauxshields"
   producers:
     - role: "associate producer"
       name: "Ginger Montel"
@@ -224,6 +397,48 @@ people:
     - role: "producer"
       name: "Warren Trepp"
       person_id: "109555"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Producer"
+      name: "Warren Trepp"
+      person_id: "109555"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "East of Doheny"
+      person_id: "pbp-eastofdoheny"
+    - role: "Producer"
+      name: "Rick Steiner"
+      person_id: "93364"
+    - role: "Producer"
+      name: "The Mayerson Bell Staton Group"
+      person_id: "pbp-themayersonbellstatongroup"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Roland Sturm"
+      person_id: "pbp-rolandsturm"
+    - role: "Associate Producer"
+      name: "Jesse Huot"
+      person_id: "pbp-jessehuot"
+    - role: "Associate Producer"
+      name: "Ginger Montel"
+      person_id: "40619"
+    - role: "Associate Producer"
+      name: "Rhoda Mayerson"
+      person_id: "92386"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
@@ -232,6 +447,15 @@ people:
       name: "David Sugarman"
       person_id: "22327"
     - role: "assistant stage manager"
+      name: "Justin Scribner"
+      person_id: "61599"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "David Sugarman"
+      person_id: "22327"
+    - role: "Assistant Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
   orchestra:
@@ -250,6 +474,26 @@ people:
     - instrument: "electric and upright basses"
       performer: "Paul Ossola"
       person_id: "87889"
+      chair: null
+    - instrument: "Keyboards, Accordion, Percussion"
+      performer: "Henry Aronson"
+      person_id: "45987"
+      chair: null
+    - instrument: "Drums, Percussion"
+      performer: "Brian Doherty"
+      person_id: "12839"
+      chair: null
+    - instrument: "Electric and Upright Basses"
+      performer: "Paul Ossola"
+      person_id: "87889"
+      chair: null
+    - instrument: "Guitars, Banjo"
+      performer: "Dave MacNab"
+      person_id: "21419"
+      chair: null
+    - instrument: "Guitars, Banjo, Dobro, Harmonica"
+      performer: "John \"J.J.\" Jackson"
+      person_id: "pbp-johnjjjackson"
       chair: null
   replacements: []
 box_office:
@@ -320,11 +564,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -367,7 +608,8 @@ The Times They Are a-Changin, a 1966 EP by The Byrds
 | Field | Value |
 | --- | --- |
 | Opened | 2006-10-26 |
-| Previewed from | — |
+| Previewed from | 2006-09-25 |
+| Previews | 35 |
 | Closed | 2006-11-19 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -401,17 +643,37 @@ No pre-Broadway engagement recorded.
 | Performer | Joseph Putignano |
 | Performer | Keith Kühl |
 | Performer | Marty Lawson |
+| Unnamed role | Caren Lyn Manuel |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Ahrab | John Herrera | Understudy/Swing |
+| Cleo | Katie Klaus | Understudy/Swing |
+| Coyote | Jason Wooten | Understudy/Swing |
+| Swing | Cary Tedder | Understudy/Swing |
+| Swing | Alaine Kashian | Understudy/Swing |
+| Swing | Alexander Brady | Understudy/Swing |
+| Swing | Joseph Putignano | Understudy/Swing |
+| Swing | Keith Kühl | Understudy/Swing |
+| Swing | Marty Lawson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Henry Aronson |
+| Musical Director | Henry Aronson |
+| Musical Supervisor | Michael Dansicker |
+| Orchestrations | Bob Dylan, Michael Dansicker |
+| Vocal Arrangements | Michael Dansicker |
 | composer | Bob Dylan |
 | musical director | Henry Aronson |
 | orchestrator | Bob Dylan |
@@ -420,6 +682,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Old Globe Theatre | Jack O'Brien |
+| Choreographer | Twyla Tharp |
+| Director | Twyla Tharp |
+| Executive Director, Old Globe Theatre | Louis G. Spisto |
+| Resident Director | Kim Craven |
 | choreographer | Twyla Tharp |
 | resident director | Kim Craven |
 
@@ -427,6 +694,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ben Krall, Caroline Chao, Carolyn Wong, Hilary Manners |
+| Assistant Sound Design | T J McEvoy |
+| Assistant to the Costume Designer | Sarah Sophia Turner |
+| Assistant to the Costume Designer - San Diego | Charlotte DeVaux Shields |
+| Assistant to the Set Designer - San Diego | Amanda Stephens |
+| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design - San Diego | Mitchell Bloom |
+| Associate Lighting Design | Aland Henderson, Jeanne Koenig |
+| Costume Design | Santo Loquasto |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Peter Hylenski |
 | assistant lighting designer | Carolyn Wong |
 | assistant sound designer | T J McEvoy |
 | associate costume designer | Matthew Pachtman |
@@ -441,6 +721,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Alexandra Gushin |
+| Associate Producer | Ginger Montel, Jesse Huot, Rhoda Mayerson |
+| Casting | Jack Bowdan, Jay Binder, Megan Larche Dominick |
+| Company Manager | James Lawson |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Adriana Douzos, Bill Coyle, Jeremy Shaffer, Shaffer Coyle Public Relations |
+| Producer | Debra Black, East of Doheny, Hal Luftig, James L Nederlander, Jon B Platt, Patrick Catullo, Rick Steiner, Roland Sturm, Terry Allen Kramer, The Mayerson Bell Staton Group, Warren Trepp |
 | advertising | Inc. Spotco |
 | associate company manager | Alexandra Gushin |
 | associate producer | Ginger Montel |
@@ -454,6 +742,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Justin Scribner |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | David Sugarman |
 | assistant stage manager | Justin Scribner |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
@@ -462,6 +753,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Drums, Percussion | Brian Doherty |
+| Electric and Upright Basses | Paul Ossola |
+| Guitars, Banjo | Dave MacNab |
+| Guitars, Banjo, Dobro, Harmonica | John "J.J." Jackson |
+| Keyboards, Accordion, Percussion | Henry Aronson |
 | drums, percussion | Brian Doherty |
 | electric and upright basses | Paul Ossola |
 | guitars, banjo | Dave MacNab |
@@ -471,6 +767,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Set Design | Wilson Chin |
+| Associate Set Design - San Diego | Jenny Sawyers |
+| Conceiver | Twyla Tharp |
+| Dance Arrangements | Michael Dansicker |
+| Dance Captain | Alexander Brady |
+| Dance Supervisor | Kim Craven |
+| Lyrics | Bob Dylan |
+| Music | Bob Dylan |
+| Music Coordinator | Howard Joines |
+| Musical Adaptation | Michael Dansicker |
+| Production Photographer | Bruce Glikas, Richard Termine |
+| Technical Supervisor | Smitty/Theatersmith, Inc. |
+| World Premiere | The Old Globe Theatre |
 | automated lighting programmer | Aland Henderson |
 | conceiver | Twyla Tharp |
 | dance captain | Alexander Brady |
@@ -511,14 +820,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

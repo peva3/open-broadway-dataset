@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-08-05"
-  closing: null
+  closing: "1929-08-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1929-08-05"
-      end: null
+      end: "1929-08-31"
       note: null
   pre_broadway:
     flagged: false
@@ -108,8 +108,15 @@ people:
       role: "director (staging)"
       name: "Jessie Bonstelle"
       person_id: "55228"
+    - department: "direction"
+      role: "Staging"
+      name: "Jessie Bonstelle"
+      person_id: "55228"
   producers:
     - role: "producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
       name: "William A Brady"
       person_id: "110147"
   crew: []
@@ -148,7 +155,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +184,13 @@ sources:
 | --- | --- |
 | Opened | 1929-08-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-08-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jessie Bonstelle |
 | director (staging) | Jessie Bonstelle |
 
 ## Design
@@ -228,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | William A Brady |
 | producer | William A Brady |
 
 ## Stage Crew
@@ -242,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur F Brash |
 | playwright | Arthur F Brash |
 
 ## Box Office
@@ -262,7 +276,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

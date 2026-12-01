@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2012-08-21"
   opening: "2012-09-10"
   closing: "2013-01-06"
 counts:
-  previews: null
+  previews: 24
   performances: 135
   intermissions: 0
 runtime_minutes: null
@@ -198,7 +198,122 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Boy/Usher"
+      performer: "Ethan Khusidman"
+      person_id: "31916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mack Sennett, Charlie Chaplin Sr., McGranery"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Charlie Chaplin, Jackie Coogan"
+      performer: "Zachary Unger"
+      person_id: "112487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joan Barry; Ensemble"
+      performer: "Emilee Dupré"
+      person_id: "pbp-emileedupre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Renee Marino"
+      person_id: "92210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mildred Harris; Ensemble"
+      performer: "Hayley Podschun"
+      person_id: "44689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Karno; Ensemble"
+      performer: "William Ryall"
+      person_id: "111426"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Hannah Chaplin; Hedda Hopper; Oona O'Neill"
+      performer: "Leslie Donna Flesner"
+      person_id: "66677"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Charlie Chaplin; Sydney Chaplin; Alf Reeves; Mack Sennett, Charlie Chaplin Sr., McGranery"
+      performer: "Eric Santagata"
+      person_id: "31242"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Chaplin"
+      performer: "Justin Bowen"
+      person_id: "61560"
+      covers: null
+      start: null
+      end: null
+    - character: "Hannah Chaplin"
+      performer: "Emilee Dupré"
+      person_id: "pbp-emileedupre"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Charlie Chaplin, Jackie Coogan"
+      performer: "Ethan Khusidman"
+      person_id: "31916"
+      covers: null
+      start: null
+      end: null
+    - character: "Sydney Chaplin"
+      performer: "Ian Liberto"
+      person_id: "47932"
+      covers: null
+      start: null
+      end: null
+    - character: "Alf Reeves"
+      performer: "Michael Mendez"
+      person_id: "78979"
+      covers: null
+      start: null
+      end: null
+    - character: "Mack Sennett, Charlie Chaplin Sr., McGranery"
+      performer: "William Ryall"
+      person_id: "111426"
+      covers: null
+      start: null
+      end: null
+    - character: "Hedda Hopper"
+      performer: "Lisa Gajda"
+      person_id: "67984"
+      covers: null
+      start: null
+      end: null
+    - character: "Oona O'Neill"
+      performer: "Emily Tyra"
+      person_id: "30798"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy/Usher"
+      performer: "Renee Marino"
+      person_id: "92210"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -214,6 +329,30 @@ people:
       role: "orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "music"
+      role: "Music Director"
+      name: "Bryan Perri"
+      person_id: "pbp-bryanperri"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Gardos"
+      person_id: "21757"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Bryan Perri"
+      person_id: "pbp-bryanperri"
     - department: "direction"
       role: "assistant director"
       name: "Andy Madson"
@@ -226,6 +365,22 @@ people:
       role: "director"
       name: "Warren Carlyle"
       person_id: "109480"
+    - department: "direction"
+      role: "Director"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Tanya Birl"
+      person_id: "103057"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Andy Madson"
+      person_id: "4886"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -254,6 +409,94 @@ people:
       role: "hair & wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Design"
+      name: "Amy Clark"
+      person_id: "4349"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Video/Projection Design"
+      name: "Jon Driscoll"
+      person_id: "59025"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Amanda Seymour"
+      person_id: "pbp-amandaseymour"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Hawthorn"
+      person_id: "2495"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Gemma Carrington"
+      person_id: "pbp-gemmacarrington"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Associate Wig Design & Supervisor"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "Associate Wig & Hair Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Beth Goldenburg"
+      person_id: "pbp-bethgoldenburg"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Valerie Marcus Ramshur"
+      person_id: "106616"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "James Milkey"
+      person_id: "51919"
   producers:
     - role: "associate producer"
       name: "Emily Smucker"
@@ -267,6 +510,33 @@ people:
     - role: "producer"
       name: "Tom Viertel"
       person_id: "105659"
+    - role: "Producer"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Producer"
+      name: "Rich Entertainment Group"
+      person_id: "92437"
+    - role: "Producer"
+      name: "John &amp; Claire Caudwell"
+      person_id: "pbp-johnampclairecaudwell"
+    - role: "Producer"
+      name: "The RFBV Group"
+      person_id: "103889"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Chunsoo Shin"
+      person_id: "18242"
+    - role: "Producer"
+      name: "Waxman-Dokton"
+      person_id: "pbp-waxmandokton"
+    - role: "Associate Producer"
+      name: "Richard &amp; Emily Smucker"
+      person_id: "pbp-richardampemilysmucker"
+    - role: "Associate Producer"
+      name: "Jon Luther"
+      person_id: "pbp-jonluther"
   crew:
     - role: "production stage manager"
       name: "Kim Vernace"
@@ -277,7 +547,56 @@ people:
     - role: "assistant stage manager"
       name: "Michael Cohen"
       person_id: "78544"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Kim Vernace"
+      person_id: "63829"
+    - role: "Stage Manager"
+      name: "Megan Schneid"
+      person_id: "77973"
+    - role: "Assistant Stage Manager"
+      name: "Michael Rico Cohen"
+      person_id: "pbp-michaelricocohen"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Bryan Perri"
+      person_id: "pbp-bryanperri"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "David Gardos"
+      person_id: "21757"
+      chair: null
+    - instrument: "Violin"
+      performer: "David Gardos"
+      person_id: "21757"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Blanco"
+      person_id: "78472"
+      chair: null
+    - instrument: "Cello"
+      performer: "Tara Chambers"
+      person_id: "103077"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Shannon Ford"
+      person_id: "99491"
+      chair: null
+    - instrument: "Horn"
+      performer: "David Peel"
+      person_id: "pbp-davidpeel"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Daniel Urness"
+      person_id: "21083"
+      chair: null
+    - instrument: "Violin"
+      performer: "Erin Benim"
+      person_id: "pbp-erinbenim"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -423,12 +742,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -457,7 +772,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2012-09-10 |
-| Previewed from | — |
+| Previewed from | 2012-08-21 |
+| Previews | 24 |
 | Closed | 2013-01-06 |
 | Performances | 135 |
 | Intermissions | 0 |
@@ -474,6 +790,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alf Reeves | Jim Borstelmann |
+| Boy/Usher | Ethan Khusidman |
 | Charlie Chaplin | Rob McClure |
 | Ensemble | Timothy Hughes |
 | Ensemble | William Ryall |
@@ -488,26 +805,53 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lisa Gajda |
 | Ensemble | Michael Mendez |
 | Ensemble | Adam Rogers |
+| Ensemble | Renee Marino |
 | Ensemble | Renã©e Marino |
 | Ensemble | Sara Edwards |
 | Ensemble | Sarah O’Gleby |
+| Fred Karno; Ensemble | William Ryall |
 | Hannah Chaplin | Christiane Noll |
 | Hedda Hopper | Jenn Colella |
 | Jackie | Zachary Unger |
+| Joan Barry; Ensemble | Emilee Dupré |
+| Mack Sennett, Charlie Chaplin Sr., McGranery | Michael McCormick |
 | McGranery | Michael McCormick |
+| Mildred Harris; Ensemble | Hayley Podschun |
 | Oona O'Neill | Erin Mackey |
 | Sydney Chaplin | Wayne Alan Wilcox |
+| Young Charlie Chaplin, Jackie Coogan | Zachary Unger |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alf Reeves | Michael Mendez | Understudy/Swing |
+| Boy/Usher | Renee Marino | Understudy/Swing |
+| Charlie Chaplin | Justin Bowen | Understudy/Swing |
+| Hannah Chaplin | Emilee Dupré | Understudy/Swing |
+| Hedda Hopper | Lisa Gajda | Understudy/Swing |
+| Mack Sennett, Charlie Chaplin Sr., McGranery | William Ryall | Understudy/Swing |
+| Oona O'Neill | Emily Tyra | Understudy/Swing |
+| Swing; Charlie Chaplin; Sydney Chaplin; Alf Reeves; Mack Sennett, Charlie Chaplin Sr., McGranery | Eric Santagata | Understudy/Swing |
+| Swing; Hannah Chaplin; Hedda Hopper; Oona O'Neill | Leslie Donna Flesner | Understudy/Swing |
+| Sydney Chaplin | Ian Liberto | Understudy/Swing |
+| Young Charlie Chaplin, Jackie Coogan | Ethan Khusidman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Jonathan Tunick, Michael Starobin |
+| Associate Conductor | David Gardos |
+| Music Director | Bryan Perri |
+| Orchestrations | Larry Hochman |
+| Vocal Arrangements | Bryan Perri |
 | associate musical director | David Gardos |
 | composer | Christopher Curtis |
 | orchestrator | Larry Hochman |
@@ -516,6 +860,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Andy Madson |
+| Associate Choreographer | Tanya Birl |
+| Choreographer | Warren Carlyle |
+| Director | Warren Carlyle |
 | assistant director | Andy Madson |
 | associate choreographer | Tanya Birl |
 | director | Warren Carlyle |
@@ -524,6 +872,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Beth Goldenburg, Heather Lockard |
+| Assistant Lighting Designer | James Milkey |
+| Assistant to the Costume Designer | Valerie Marcus Ramshur |
+| Associate Costume Designer | Amanda Seymour |
+| Associate Lighting Designer | John Demous |
+| Associate Projection Designer | Gemma Carrington, Michael Clark |
+| Associate Scenic Designer | Edward Pierce, Nick Francone |
+| Associate Sound Designer | Alex Hawthorn |
+| Associate Wig & Hair Designer | Giovanna Calabretta |
+| Associate Wig Design & Supervisor | Edward J Wilson |
+| Costume Design | Amy Clark, Martin Pakledinaz |
+| Hair & Wig Design | Paul Huntley |
+| Lighting Design | Ken Billington |
+| Make-up Design | Angelina Avallone |
+| Scenic Design | Beowulf Boritt |
+| Sound Design | Drew Levy, Scott Lehrer |
+| Video/Projection Design | Jon Driscoll |
 | costume designer | Martin Pakledinaz |
 | hair & wig designer | Paul Huntley |
 | lighting designer | Ken Billington |
@@ -536,6 +901,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Mandy Tate |
+| Associate Producer | Jon Luther, Richard &amp; Emily Smucker |
+| Casting | Patrick Goodwin, Telsey + Company |
+| Company Manager | Bruce Kagel |
+| General Manager | Roy Gabay |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Serino Coyne |
+| Marketing Consultant | Jeffrey Solis |
+| Press Representative | Chris Boneau, Michael Strassheim, Susanne Tighe |
+| Producer | Broadway+Across+America, Chunsoo Shin, John &amp; Claire Caudwell, Rich Entertainment Group, Roy Gabay, The RFBV Group, Waxman-Dokton |
 | associate producer | Emily Smucker |
 | casting | Telsey + Company |
 | general manager | Roy Gabay Productions |
@@ -547,18 +923,51 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael Rico Cohen |
+| Production Stage Manager | Kim Vernace |
+| Stage Manager | Megan Schneid |
 | assistant stage manager | Michael Cohen |
 | production stage manager | Kim Vernace |
 | stage manager | Megan Scheid |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Michael Blanco |
+| Cello | Tara Chambers |
+| Drums/Percussion | Shannon Ford |
+| Horn | David Peel |
+| Keyboard | David Gardos |
+| Keyboard Programmer | Randy Cohen |
+| Piano | Bryan Perri |
+| Trumpet | Daniel Urness |
+| Violin | David Gardos, Erin Benim |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Christopher Curtis, Thomas Meehan |
+| Chaplin Consultant | Dan Kamin |
+| Dance Arrangements | Bryan Perri, Christopher Curtis |
+| Dance Captain | Sara Edwards |
+| Digital Outreach & Website | Serino Coyne |
+| Flying Effects | Flying by Foy |
+| Lyrics | Christopher Curtis |
+| Music | Christopher Curtis |
+| Music Coordinator | Howard Joines |
+| Music Copying/Music Preparation | Emily Grishman |
+| Originally Presented in 2006 | New York Musical Theatre Festival |
+| Produced by Special Arrangement with | Bubbles Incorporated, S.A., Roy Export, S.A.S. |
+| Production Photography | Joan Marcus |
+| Properties Coordinator | Kathy FabianPropstar |
+| Reed 1 | Charles Pillow |
+| Reed 2 | Alden Banta |
+| Technical Supervisor | Christopher C Smith, Full Stage Productions, LLC |
+| Tightrope Trainer | Bobby Hedglin Taylor |
+| Vocal & Dialect Coach | Beth McGuire |
+| World Premiere produced by | LaJolla Playhouse |
 | bookwriter | Thomas Meehan |
 | dialect coach | Beth McGuire |
 | music coordinator | Howard Joines |
@@ -602,14 +1011,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

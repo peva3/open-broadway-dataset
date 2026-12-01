@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-12-16"
   opening: "1964-12-22"
   closing: "1965-01-30"
 counts:
-  previews: null
+  previews: 8
   performances: 51
   intermissions: 0
 runtime_minutes: null
@@ -51,12 +51,29 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "\"Erie\" Smith"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Dana Elcar"
+      person_id: "20786"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Director"
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
@@ -67,6 +84,18 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer (in association with)"
       name: "Katzka Berne Productions"
@@ -74,8 +103,17 @@ people:
     - role: "producer"
       name: "Theodore Mann"
       person_id: "104166"
+    - role: "Producer"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - role: "Producer"
+      name: "Joseph E Levine"
+      person_id: "59560"
   crew:
     - role: "production stage manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+    - role: "Production Stage Manager"
       name: "Richard Blofson"
       person_id: "92533"
   orchestra: []
@@ -124,11 +162,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -167,7 +202,8 @@ Hughie has been produced on Broadway …
 | Field | Value |
 | --- | --- |
 | Opened | 1964-12-22 |
-| Previewed from | — |
+| Previewed from | 1964-12-16 |
+| Previews | 8 |
 | Closed | 1965-01-30 |
 | Performances | 51 |
 | Intermissions | 0 |
@@ -184,6 +220,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Erie" Smith | Jason Robards |
+| "Erie" Smith | Jason Robards Jr. |
 | A Night Clerk | Jack Dodson |
 | Performer | Dana Elcar |
 
@@ -191,7 +228,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Dana Elcar | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -201,12 +244,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Noel Taylor |
 | lighting designer | David Hays |
 
@@ -214,6 +261,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bob Perilla, Marc Olden |
+| Producer | Joseph E Levine, Theodore Mann |
 | press representative | Bob Perilla |
 | producer | Theodore Mann |
 | producer (in association with) | Katzka Berne Productions |
@@ -222,6 +271,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Blofson |
 | production stage manager | Richard Blofson |
 
 ## Orchestra
@@ -232,6 +282,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Katzka Berne Productions |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office
@@ -258,15 +310,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

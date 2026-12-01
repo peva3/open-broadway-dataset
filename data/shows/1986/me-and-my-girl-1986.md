@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-08-01"
   opening: "1986-08-10"
   closing: "1989-12-31"
 counts:
@@ -324,7 +324,398 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "James Brennan"
+      person_id: "51252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jim Dale"
+      person_id: "55467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Judy Blazer"
+      person_id: "60764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ellen Foley"
+      person_id: "29927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jay Garner"
+      person_id: "53274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Jane Connell"
+      person_id: "52516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sylvia O'Brien"
+      person_id: "102701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Janet Aldrich"
+      person_id: "52824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Hess"
+      person_id: "83500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dee Hoty"
+      person_id: "22768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lauren Mitchell"
+      person_id: "65083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Herb Foster"
+      person_id: "46490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Merwin Goldsmith"
+      person_id: "78323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert Parchester"
+      performer: "Tim Jerome"
+      person_id: "pbp-timjerome"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Walter Charles"
+      person_id: "108975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Diss; Mrs. Brown"
+      performer: "Elizabeth Larner"
+      person_id: "29648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eleanor Glockner"
+      person_id: "29054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donna Monroe"
+      person_id: "24470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Stout"
+      person_id: "76275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "JB Adams"
+      person_id: "49851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Heathersett"
+      performer: "Thomas Toner"
+      person_id: "104776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Hon. Gerald Bolingbroke"
+      performer: "Nick Ullett"
+      person_id: "84722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Cromwell"
+      person_id: "21646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edward Hibbert"
+      person_id: "27970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Telegraph Boy; Ensemble"
+      performer: "Bill Brassea"
+      person_id: "11054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jamie Torcellini"
+      person_id: "52365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John M. Wiltberger"
+      person_id: "pbp-johnmwiltberger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Brighton; Ensemble"
+      performer: "Susan Cella"
+      person_id: "102054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Heinricher"
+      person_id: "5292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman; Ensemble"
+      performer: "Larry Hansen"
+      person_id: "64716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stockbroker; Ensemble"
+      performer: "Randy Hills"
+      person_id: "91371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John MacInnis"
+      person_id: "58035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roger Preston Smith"
+      person_id: "95447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Worthington-Worthington; Ensemble"
+      performer: "Gloria Hodes"
+      person_id: "41078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable; Ensemble"
+      performer: "Eric Johnson"
+      person_id: "31176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Jellison"
+      person_id: "57838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stockbroker; Ensemble"
+      performer: "Robert Longbottom"
+      person_id: "94441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stockbroker; Ensemble"
+      performer: "Barry McNabb"
+      person_id: "8571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pub Pianist; Ensemble"
+      performer: "John Spalla"
+      person_id: "58582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Brody"
+      person_id: "59103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Barking; Ensemble"
+      performer: "Kenneth H Waller"
+      person_id: "63349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anne Marie Gerard"
+      person_id: "5955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ida Gilliams"
+      person_id: "48016"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Corinne Melançon"
+      person_id: "pbp-corinnemelancon"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Tony Parise"
+      person_id: "105946"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Snibson; The Hon. Gerald Bolingbroke"
+      performer: "James Brennan"
+      person_id: "51252"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob Barking"
+      performer: "Jonathan Brody"
+      person_id: "59103"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Jaqueline Carstone"
+      performer: "Susan Cella"
+      person_id: "102054"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Smith"
+      performer: "Sheri Cowart"
+      person_id: "99763"
+      covers: null
+      start: null
+      end: null
+    - character: "The Hon. Gerald Bolingbroke"
+      performer: "Larry Hansen"
+      person_id: "64716"
+      covers: null
+      start: null
+      end: null
+    - character: "Constable"
+      performer: "Michael Hayward Jones"
+      person_id: "78758"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir John Tremayne"
+      performer: "Eric Hutson"
+      person_id: "31167"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Justine Johnston"
+      person_id: "61618"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Battersby"
+      performer: "Elizabeth Larner"
+      person_id: "29648"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Brown"
+      performer: "Donna Monroe"
+      person_id: "24470"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Brighton; Lady Diss"
+      performer: "Barbara Moroz"
+      person_id: "8332"
+      covers: null
+      start: null
+      end: null
+    - character: "Herbert Parchester"
+      performer: "John Spalla"
+      person_id: "58582"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Heathersett; Lord Battersby; Sir Jasper Tring"
+      performer: "Kenneth H Waller"
+      person_id: "63349"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -348,6 +739,22 @@ people:
       role: "assistant conductor"
       name: "Sue Anderson"
       person_id: "101902"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Sue Anderson"
+      person_id: "101902"
+    - department: "music"
+      role: "Musical Director"
+      name: "Thomas Helm"
+      person_id: "104529"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Chris Walker"
+      person_id: "17780"
     - department: "direction"
       role: "choreographer"
       name: "Gillian Gregory"
@@ -360,6 +767,18 @@ people:
       role: "director"
       name: "Mike Ockrent"
       person_id: "79629"
+    - department: "direction"
+      role: "Director"
+      name: "Mike Ockrent"
+      person_id: "79629"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gillian Gregory"
+      person_id: "40556"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - department: "design"
       role: "costume designer"
       name: "Ann Curtis"
@@ -380,10 +799,50 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Martin Johns"
+      person_id: "75286"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Curtis"
+      person_id: "5232"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Chris Ellis"
+      person_id: "pbp-chrisellis"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Tina Charney"
+      person_id: "105122"
   producers:
     - role: "assistant to the producer"
       name: "Jenny Montefiore"
       person_id: "54666"
+    - role: "Producer"
+      name: "Richard Armitage"
+      person_id: "pbp-richardarmitage"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Stage Promotions Ltd. &amp; Co."
+      person_id: "pbp-stagepromotionsltdampco"
   crew:
     - role: "stage manager"
       name: "Arturo E Porazzi"
@@ -394,8 +853,163 @@ people:
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Assistant Stage Manager"
+      name: "Tracy Crum"
+      person_id: "106066"
+    - role: "Assistant Stage Manager"
+      name: "John J Bonanni"
+      person_id: "57788"
+    - role: "Assistant Stage Manager"
+      name: "Cheryl Mintz"
+      person_id: "17509"
+  orchestra:
+    - instrument: "Trombone"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Eric Johnson"
+      person_id: "31176"
+      character: "Charles Heathersett"
+    - role: "Replacement Performer"
+      name: "Wiley Kidd"
+      person_id: "109859"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "William Alan Coats"
+      person_id: "110170"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ann Heinricher"
+      person_id: "5292"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "John MacInnis"
+      person_id: "58035"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Karen Curlee"
+      person_id: "61770"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mark Agnes"
+      person_id: "74556"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Martin Van Treuren"
+      person_id: "75383"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Michael Duran"
+      person_id: "78614"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Roger Spivy"
+      person_id: "95464"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ann Nieman"
+      person_id: "pbp-annnieman"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Cheryl Spencer"
+      person_id: "pbp-cherylspencer"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dana Walker"
+      person_id: "pbp-danawalker"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "John M. Wiltberger"
+      person_id: "pbp-johnmwiltberger"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kristine Kepright"
+      person_id: "pbp-kristinekepright"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Nancy Hess"
+      person_id: "83500"
+      character: "Ensemble; Lady Jaqueline Carstone"
+    - role: "Replacement Performer"
+      name: "Gail Benedict"
+      person_id: "37504"
+      character: "Ensemble; Lady Jaqueline Carstone; Lady Jaqueline Carstone"
+    - role: "Replacement Performer"
+      name: "Bill Nolte"
+      person_id: "11226"
+      character: "Ensemble; Lord Battersby"
+    - role: "Replacement Performer"
+      name: "Kenneth Kantor"
+      person_id: "63371"
+      character: "Ensemble; Lord Battersby"
+    - role: "Replacement Performer"
+      name: "Stanley Bojarski"
+      person_id: "pbp-stanleybojarski"
+      character: "Ensemble; Lord Battersby"
+    - role: "Replacement Performer"
+      name: "JB Adams"
+      person_id: "49851"
+      character: "Ensemble; Pub Pianist; Sir Jasper Tring"
+    - role: "Replacement Performer"
+      name: "Jane Bodle"
+      person_id: "52485"
+      character: "Ensemble; Sally Smith"
+    - role: "Replacement Performer"
+      name: "Peggy Taphorn"
+      person_id: "pbp-peggytaphorn"
+      character: "Ensemble; Sally Smith"
+    - role: "Replacement Performer"
+      name: "John Jellison"
+      person_id: "57838"
+      character: "Herbert Parchester"
+    - role: "Replacement Performer"
+      name: "Gloria Hodes"
+      person_id: "41078"
+      character: "Lady Battersby"
+    - role: "Replacement Performer"
+      name: "Eleanor Glockner"
+      person_id: "29054"
+      character: "Lady Battersby; Maria"
+    - role: "Replacement Performer"
+      name: "Donna Monroe"
+      person_id: "24470"
+      character: "Lady Diss"
+    - role: "Replacement Performer"
+      name: "Mary Stout"
+      person_id: "76275"
+      character: "Maria"
+    - role: "Replacement Performer"
+      name: "Jonathan Brody"
+      person_id: "59103"
+      character: "Pub Pianist"
+    - role: "Replacement Performer"
+      name: "Herb Foster"
+      person_id: "46490"
+      character: "Sir John Tremayne"
+    - role: "Replacement Performer"
+      name: "Merwin Goldsmith"
+      person_id: "78323"
+      character: "Sir John Tremayne"
+    - role: "Replacement Performer"
+      name: "Gregory Garrison"
+      person_id: "41969"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michael Graham"
+      person_id: "pbp-michaelgraham"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kimberly Kalember"
+      person_id: "pbp-kimberlykalember"
+      character: "Swing; Lady Brighton"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1986-08-03"
@@ -1514,12 +2128,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1558,7 +2169,8 @@ After returning to the West End briefly in 1952, the musical's book received a r
 | Field | Value |
 | --- | --- |
 | Opened | 1986-08-10 |
-| Previewed from | — |
+| Previewed from | 1986-08-01 |
+| Previews | unknown |
 | Closed | 1989-12-31 |
 | Performances | 1,420 |
 | Intermissions | 1 |
@@ -1576,7 +2188,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bill Snibson | Robert Lindsay |
 | Bob Barking | Kenneth H Waller |
+| Bob Barking; Ensemble | Kenneth H Waller |
+| Charles Heathersett | Thomas Toner |
 | Charles Hethersett | Thomas Toner |
+| Constable; Ensemble | Eric Johnson |
 | Duchess of Dene | Jane Connell |
 | Ensemble | Susan Cella |
 | Ensemble | William Ryall |
@@ -1589,9 +2204,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Eric Johnson |
 | Ensemble | Frankie Cassady |
 | Ensemble | Gloria Hodes |
+| Ensemble | Ida Gilliams |
 | Ensemble | Ida Henry |
 | Ensemble | Ann Marie Gerard |
 | Ensemble | Jonathan Brody |
+| Ensemble | Anne Marie Gerard |
 | Ensemble | K Craig Innes |
 | Ensemble | Michael Hayward Jones |
 | Ensemble | Michael Turner |
@@ -1599,34 +2216,130 @@ No pre-Broadway engagement recorded.
 | Ensemble | Barbara Moroz |
 | Ensemble | Sheri Cowart |
 | Footman | Larry Hansen |
+| Footman; Ensemble | Larry Hansen |
 | Herbert Parchester | Timothy Jerome |
+| Herbert Parchester | Tim Jerome |
 | Hon. Gerald Bolingbroke | Nick Ullett |
 | Lady Battersby | Justine Johnston |
+| Lady Brighton; Ensemble | Susan Cella |
 | Lady Diss | Elizabeth Larner |
+| Lady Diss; Mrs. Brown | Elizabeth Larner |
 | Lady Jaqueline Carstone | Jane Summerhays |
 | Lambeth Girl | Ann Heinricher |
 | Lord Battersby | Eric Hutson |
+| Maria | Jane Connell |
+| Mrs. Worthington-Worthington; Ensemble | Gloria Hodes |
 | Performer | Tony Parise |
 | Performer | Corinne MelanÃ§on |
 | Pub Pianist | John Spalla |
+| Pub Pianist; Ensemble | John Spalla |
 | Sally Smith | Maryann Plunkett |
 | Sir Jasper Tring | Leo Leyden |
 | Sir John Tremayne | George S Irving |
 | Stockbroker | Barry McNabb |
 | Stockbroker | Randy Hills |
+| Stockbroker; Ensemble | Barry McNabb |
+| Stockbroker; Ensemble | Randy Hills |
+| Stockbroker; Ensemble | Robert Longbottom |
 | Telegraph Boy | Bill Brassea |
+| Telegraph Boy; Ensemble | Bill Brassea |
 | The Hon. Gerald Bolingbroke | James Brennan |
+| The Hon. Gerald Bolingbroke | Nick Ullett |
+| Unnamed role | Sylvia O'Brien |
+| Unnamed role | Walter Charles |
+| Unnamed role | David Cromwell |
+| Unnamed role | Dee Hoty |
+| Unnamed role | Donna Monroe |
+| Unnamed role | Edward Hibbert |
+| Unnamed role | Eleanor Glockner |
+| Unnamed role | Ellen Foley |
+| Unnamed role | Herb Foster |
+| Unnamed role | JB Adams |
+| Unnamed role | James Brennan |
+| Unnamed role | Jamie Torcellini |
+| Unnamed role | Janet Aldrich |
+| Unnamed role | Ann Heinricher |
+| Unnamed role | Jay Garner |
+| Unnamed role | Jim Dale |
+| Unnamed role | John Jellison |
+| Unnamed role | John MacInnis |
+| Unnamed role | Jonathan Brody |
+| Unnamed role | Judy Blazer |
+| Unnamed role | Lauren Mitchell |
+| Unnamed role | Mary Stout |
+| Unnamed role | Merwin Goldsmith |
+| Unnamed role | Nancy Hess |
+| Unnamed role | Roger Preston Smith |
+| Unnamed role | John M. Wiltberger |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bill Snibson; The Hon. Gerald Bolingbroke | James Brennan | Understudy/Swing |
+| Bob Barking | Jonathan Brody | Understudy/Swing |
+| Charles Heathersett; Lord Battersby; Sir Jasper Tring | Kenneth H Waller | Understudy/Swing |
+| Constable | Michael Hayward Jones | Understudy/Swing |
+| Herbert Parchester | John Spalla | Understudy/Swing |
+| Lady Battersby | Elizabeth Larner | Understudy/Swing |
+| Lady Brighton; Lady Diss | Barbara Moroz | Understudy/Swing |
+| Lady Jaqueline Carstone | Susan Cella | Understudy/Swing |
+| Maria | Justine Johnston | Understudy/Swing |
+| Mrs. Brown | Donna Monroe | Understudy/Swing |
+| Sally Smith | Sheri Cowart | Understudy/Swing |
+| Sir John Tremayne | Eric Hutson | Understudy/Swing |
+| Swing | Tony Parise | Understudy/Swing |
+| Swing | Corinne Melançon | Understudy/Swing |
+| The Hon. Gerald Bolingbroke | Larry Hansen | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles Heathersett | Eric Johnson | Replacement Performer |
+| Ensemble | Wiley Kidd | Replacement Performer |
+| Ensemble | William Alan Coats | Replacement Performer |
+| Ensemble | Ann Heinricher | Replacement Performer |
+| Ensemble | John MacInnis | Replacement Performer |
+| Ensemble | Karen Curlee | Replacement Performer |
+| Ensemble | Mark Agnes | Replacement Performer |
+| Ensemble | Martin Van Treuren | Replacement Performer |
+| Ensemble | Michael Duran | Replacement Performer |
+| Ensemble | Roger Spivy | Replacement Performer |
+| Ensemble | Ann Nieman | Replacement Performer |
+| Ensemble | Cheryl Spencer | Replacement Performer |
+| Ensemble | Dana Walker | Replacement Performer |
+| Ensemble | John M. Wiltberger | Replacement Performer |
+| Ensemble | Kristine Kepright | Replacement Performer |
+| Ensemble; Lady Jaqueline Carstone | Nancy Hess | Replacement Performer |
+| Ensemble; Lady Jaqueline Carstone; Lady Jaqueline Carstone | Gail Benedict | Replacement Performer |
+| Ensemble; Lord Battersby | Bill Nolte | Replacement Performer |
+| Ensemble; Lord Battersby | Kenneth Kantor | Replacement Performer |
+| Ensemble; Lord Battersby | Stanley Bojarski | Replacement Performer |
+| Ensemble; Pub Pianist; Sir Jasper Tring | JB Adams | Replacement Performer |
+| Ensemble; Sally Smith | Jane Bodle | Replacement Performer |
+| Ensemble; Sally Smith | Peggy Taphorn | Replacement Performer |
+| Herbert Parchester | John Jellison | Replacement Performer |
+| Lady Battersby | Gloria Hodes | Replacement Performer |
+| Lady Battersby; Maria | Eleanor Glockner | Replacement Performer |
+| Lady Diss | Donna Monroe | Replacement Performer |
+| Maria | Mary Stout | Replacement Performer |
+| Pub Pianist | Jonathan Brody | Replacement Performer |
+| Sir John Tremayne | Herb Foster | Replacement Performer |
+| Sir John Tremayne | Merwin Goldsmith | Replacement Performer |
+| Swing | Gregory Garrison | Replacement Performer |
+| Swing | Michael Graham | Replacement Performer |
+| Swing; Lady Brighton | Kimberly Kalember | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Sue Anderson |
+| Music Orchestrations | Chris Walker |
+| Musical Director | Stanley Lebowsky, Thomas Helm |
 | assistant conductor | Sue Anderson |
 | composer | Noel Gay |
 | lyricist | L Arthur Rose |
@@ -1637,6 +2350,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Gillian Gregory |
+| Director | Mike Ockrent |
+| Technical Director | Jeremiah J Harris |
 | choreographer | Gillian Gregory |
 | director | Mike Ockrent |
 | technical director | Jeremiah Harris |
@@ -1645,6 +2361,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Tina Charney |
+| Costume Design | Ann Curtis |
+| Hair Design | Paul Huntley |
+| Lighting Design | Chris Ellis, Roger Morgan |
+| Scenic Design | Martin Johns |
+| Sound Design | Thomas Morse |
 | assistant lighting designer | Tina Charney |
 | costume designer | Ann Curtis |
 | hair designer | Paul Huntley |
@@ -1655,6 +2377,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | Howard Feuer, Johnson Liff Associates |
+| Company Manager | Robb Lady |
+| General Manager | Ralph Roseman |
+| General Press Representative | Ben Morse, C George Willard, Diane Judge, Irene Gandy, Jeffrey Richards, Ken Mandlebaum, Marie-Louise Silva, Susan Chicoine, Susan E. Lee |
+| Producer | James M Nederlander, Richard Armitage, Stage Promotions Ltd. &amp; Co., Terry Allen Kramer |
 | advertising | Lawrence Weiner And Associates |
 | assistant to the producer | Jenny Montefiore |
 | casting | Johnson Liff  Zerman |
@@ -1667,18 +2395,33 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Cheryl Mintz, John J Bonanni, Tracy Crum |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Arturo E Porazzi |
 | assistant stage manager | Cheryl Mintz |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Arturo E Porazzi |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Trombone | Larry Farrell |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Douglas Furber, L Arthur Rose |
+| Contributions to the revisions | Mike Ockrent |
+| Dance Arrangements | Chris Walker |
+| Dance Captain | Tony Parise |
+| Dialect Coach | Elizabeth Smith |
+| Lyrics | Douglas Furber, L Arthur Rose |
+| Music | Noel Gay |
+| Music Preparation | Chelsea Music Services, Inc. |
+| Revised Book | Stephen Fry |
+| Synthesizer Programmer | Andrew Barrett |
 | assistant to miss curtis | Bushy Westfallen |
 | assistant to mr. johns | Durfee |
 | book revisions | Stephen Fry |
@@ -1747,13 +2490,9 @@ Bill constantly bemoans his separation from Sally.  Preparing another party for 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

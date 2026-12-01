@@ -13,13 +13,13 @@ dates:
   opening: "2017-04-05"
   closing: "2017-07-02"
 counts:
-  previews: null
-  performances: 0
+  previews: 28
+  performances: 101
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "2017-04-05"
       end: "2017-07-02"
@@ -135,7 +135,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Joanna Lyppiatt"
+      performer: "Cobie Smulders"
+      person_id: "19238"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Daphne Stillington; Joanna Lyppiatt; Miss Erikson; Monica Reed; Lady Saltburn"
+      performer: "Kelley Curran"
+      person_id: "63047"
+      covers: null
+      start: null
+      end: null
+    - character: "Liz Essendine; Monica Reed; Lady Saltburn; Daphne Stillington; Miss Erikson"
+      performer: "Rachel Pickup"
+      person_id: "90863"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Lyppiatt; Morris Dixon; Fred; Garry Essendine"
+      performer: "James Riordan"
+      person_id: "52091"
+      covers: null
+      start: null
+      end: null
+    - character: "Roland Maule; Fred; Henry Lyppiatt; Morris Dixon"
+      performer: "David L Townsend"
+      person_id: "21946"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -143,6 +174,14 @@ people:
       role: "director"
       name: "Moritz von Stuelpnagel"
       person_id: "81827"
+    - department: "direction"
+      role: "Director"
+      name: "Moritz von Stuelpnagel"
+      person_id: "81827"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Annie Tippe"
+      person_id: "pbp-annietippe"
     - department: "design"
       role: "set designer"
       name: "David Zinn"
@@ -163,6 +202,38 @@ people:
       role: "costume designer"
       name: "Susan Hilferty"
       person_id: "102108"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair Design"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Mark Koss"
+      person_id: "pbp-markkoss"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Shannon Slaton"
+      person_id: "99500"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Patrick LaChance"
+      person_id: "87216"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Sabana Majeed"
+      person_id: "pbp-sabanamajeed"
   producers:
     - role: "producer (senior vice president, jujamcyn theaters)"
       name: "Jack Viertel"
@@ -179,7 +250,49 @@ people:
     - role: "producer (president emeritus, jujamcyn theaters)"
       name: "Rocco Landesman"
       person_id: "95226"
-  crew: []
+    - role: "Producer"
+      name: "Jordan Roth"
+      person_id: "59264"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Spencer B. Ross"
+      person_id: "pbp-spencerbross"
+    - role: "Producer"
+      name: "Bruce Robert Harris and Jack W. Batman"
+      person_id: "pbp-brucerobertharrisandjackwbatman"
+    - role: "Producer"
+      name: "A.C. Orange International"
+      person_id: "pbp-acorangeinternational"
+    - role: "Producer"
+      name: "Grove Entertainment"
+      person_id: "pbp-groveentertainment"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Harbor Entertainment"
+      person_id: "pbp-harborentertainment"
+    - role: "Producer"
+      name: "Joe Everett Michaels/Robert F. Ryan"
+      person_id: "pbp-joeeverettmichaelsrobertfryan"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Executive Producer"
+      name: "Red Awning"
+      person_id: "91923"
+  crew:
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Assistant Stage Manager"
+      name: "Jereme Kyle Lewis"
+      person_id: "pbp-jeremekylelewis"
   orchestra: []
   replacements: []
 box_office:
@@ -355,12 +468,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -386,7 +496,7 @@ sources:
 
 # Present Laughter
 
-*Revival play · opened 05 April 2017 at the St. James Theatre (Broadway), New York*
+*Revival play · opened 05 April 2017 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -400,11 +510,12 @@ Coward starred as Garry during the original run, which began with a long provinc
 | --- | --- |
 | Opened | 2017-04-05 |
 | Previewed from | 2017-03-10 |
+| Previews | 28 |
 | Closed | 2017-07-02 |
-| Performances | unknown |
+| Performances | 101 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -421,6 +532,7 @@ No pre-Broadway engagement recorded.
 | Henry Lyppiatt | David L Townsend |
 | Henry Lyppiatt | Peter Francis James |
 | Joana Lyppiatt | Cobie Smulders |
+| Joanna Lyppiatt | Cobie Smulders |
 | Lady Saltburn | Kelley Curran |
 | Lady Saltburn | Sandra Shipley |
 | Liz Essendine | Kate Burton |
@@ -435,7 +547,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Daphne Stillington; Joanna Lyppiatt; Miss Erikson; Monica Reed; Lady Saltburn | Kelley Curran | Understudy/Swing |
+| Henry Lyppiatt; Morris Dixon; Fred; Garry Essendine | James Riordan | Understudy/Swing |
+| Liz Essendine; Monica Reed; Lady Saltburn; Daphne Stillington; Miss Erikson | Rachel Pickup | Understudy/Swing |
+| Roland Maule; Fred; Henry Lyppiatt; Morris Dixon | David L Townsend | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -445,12 +566,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Annie Tippe |
+| Director | Moritz von Stuelpnagel |
 | director | Moritz von Stuelpnagel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Mark Koss |
+| Associate Hair Designer | Sabana Majeed |
+| Associate Sound Designer | Patrick LaChance, Shannon Slaton |
+| Costume Design | Susan Hilferty |
+| Hair Design | Josh Marquette |
+| Lighting Design | Justin Townsend |
+| Sound Design | Fitz Patton |
 | costume designer | Susan Hilferty |
 | hair designer | Josh Marquette |
 | lighting designer | Justin Townsend |
@@ -461,6 +591,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Adam Caldwell, Telsey + Company |
+| Company Manager | Beverly Edwards, Thom Clay |
+| Executive Producer | Red Awning |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Collin Yarusso, Michael Jorgensen, Rick Miramontez, Scott Braun |
+| Producer | A.C. Orange International, Bruce Robert Harris and Jack W. Batman, Daryl Roth, Eric Falkenstein, Grove Entertainment, Harbor Entertainment, Joe Everett Michaels/Robert F. Ryan, Jordan Roth, Jujamcyn Theaters, Spencer B. Ross, Stephanie P McClelland |
 | casting | Telsey + Company |
 | company manager | Thom Clay |
 | executive producer | Nicole Kastrinos |
@@ -472,7 +610,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jereme Kyle Lewis |
+| Production Stage Manager | James FitzSimmons |
 
 ## Orchestra
 
@@ -482,6 +623,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Desogmer | Tricia Barsamian |
+| Associate Lighting Desogmer | Kirk Fitzgerald |
+| Associate Scenic Desogmer | Tim McMath |
+| Dialect Coach | Stephen Gabis |
+| Playwright | Noel Coward |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
+| Set Design | David Zinn |
 | dialect coach | Stephen Gabis |
 | playwright | Noel Coward |
 
@@ -525,13 +674,9 @@ All three acts of the play are set in Garry Essendine's London flat. He is a suc
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

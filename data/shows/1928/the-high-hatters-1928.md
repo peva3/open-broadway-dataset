@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-05-10"
-  closing: null
+  closing: "1928-05-19"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "Klaw Theatre"
       city: "New York"
       start: "1928-05-10"
-      end: null
+      end: "1928-05-19"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chief of Police Halloran"
+      performer: "Robert W Lawrence"
+      person_id: "94945"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,10 +129,17 @@ people:
       role: "director (staging)"
       name: "Ralph Murphy"
       person_id: "91136"
+    - department: "direction"
+      role: "Staging"
+      name: "Ralph Murphy"
+      person_id: "91136"
   producers:
     - role: "producer"
       name: "Inc. Louis Isquith"
       person_id: "69130"
+    - role: "Producer"
+      name: "Louis Isquith"
+      person_id: "pbp-louisisquith"
   crew: []
   orchestra: []
   replacements: []
@@ -162,7 +176,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +205,13 @@ sources:
 | --- | --- |
 | Opened | 1928-05-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-05-19 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Klaw Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -209,6 +223,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bim | Gilbert Douglas |
 | Carabelli | Walter Pearson |
+| Chief of Police Halloran | Robert W Lawrence |
 | Chief of Police Halloran | Robert Webb Lawrence |
 | Cookie | Thomas H Manning |
 | Dick Halloway | Robert Montgomery |
@@ -226,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ralph Murphy |
 | director (staging) | Ralph Murphy |
 
 ## Design
@@ -244,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Louis Isquith |
 | producer | Inc. Louis Isquith |
 
 ## Stage Crew
@@ -258,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Louis Sobol |
 | playwright | Louis Sobol |
 
 ## Box Office
@@ -278,7 +300,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

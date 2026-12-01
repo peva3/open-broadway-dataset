@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-05-17"
   opening: "1982-05-26"
   closing: "1982-06-13"
 counts:
-  previews: null
+  previews: 11
   performances: 21
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,29 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Andrew"
+      performer: "David Hyde Pierce"
+      person_id: "21872"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bruce; Stuart"
+      performer: "James Eckhouse"
+      person_id: "51468"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Madden"
+      person_id: "58043"
+    - department: "direction"
+      role: "Director"
       name: "John Madden"
       person_id: "58043"
     - department: "design"
@@ -103,8 +120,30 @@ people:
       role: "lighting designer"
       name: "Paul Gallo"
       person_id: "87618"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Charles Bugbee III"
+      person_id: "16020"
   producers:
     - role: "producer"
+      name: "FDM Productions"
+      person_id: "33352"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc."
+      person_id: "pbp-warnertheatreproductionsinc"
+    - role: "Producer"
       name: "FDM Productions"
       person_id: "33352"
   crew:
@@ -112,6 +151,12 @@ people:
       name: "Craig Jacobs"
       person_id: "19971"
     - role: "stage manager"
+      name: "Trey Hunt"
+      person_id: "106155"
+    - role: "Production Stage Manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "Stage Manager"
       name: "Trey Hunt"
       person_id: "106155"
   orchestra: []
@@ -145,11 +190,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -183,7 +225,8 @@ Beyond Therapy is a 1981 American play written by Christopher Durang.
 | Field | Value |
 | --- | --- |
 | Opened | 1982-05-26 |
-| Previewed from | — |
+| Previewed from | 1982-05-17 |
+| Previews | 11 |
 | Closed | 1982-06-13 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -199,6 +242,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Andrew | David Hyde Pierce |
 | Andrew | David Pierce |
 | Bob | Jack Gilpin |
 | Bruce | John Lithgow |
@@ -211,7 +255,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bruce; Stuart | James Eckhouse | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -221,12 +271,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Madden |
 | director | John Madden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Andrew Jackness |
+| Sound Design | Charles Bugbee III |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Paul Gallo |
 | scenic designer | Andrew Jackness |
@@ -236,6 +291,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Mary Colquhoun |
+| Company Manager | Roger Alan Gindi |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | FDM Productions, Warner Theatre Productions, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mary Colquhoun |
 | company manager | Roger Gindi |
@@ -247,6 +308,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Craig Jacobs |
+| Stage Manager | Trey Hunt |
 | production stage manager | Craig Jacobs |
 | stage manager | Trey Hunt |
 
@@ -258,6 +321,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Commissioned and Originally Produced | The Phoenix Theatre |
+| Musical Coordinator | Jack Feldman |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Christopher Durang |
 | musical coordinator | Jack Feldman |
 | playwright | Christopher Durang |
 | technical supervisor | Inc. Theatrical Services |
@@ -281,15 +348,13 @@ This farcical comedy focuses on Prudence and Bruce, two Manhattanites who are se
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-04-24"
-  closing: null
+  closing: "1933-05-03"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1933-04-24"
-      end: null
+      end: "1933-05-03"
       note: null
   pre_broadway:
     flagged: false
@@ -268,6 +268,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pieface"
+      performer: "Eddie Craven"
+      person_id: "26715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red Barry"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Possum"
+      performer: "Frankie Thomas"
+      person_id: "pbp-frankiethomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monitor"
+      performer: "Clement Wilenchick"
+      person_id: "18975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Frederick Kaufman"
+      person_id: "36954"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -276,14 +311,25 @@ people:
       role: "director (staging)"
       name: "Joseph Losey"
       person_id: "59780"
+    - department: "direction"
+      role: "Staging"
+      name: "Joseph Losey"
+      person_id: "59780"
     - department: "design"
       role: "scenic designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Scenic Design"
       name: "Mordecai Gorelik"
       person_id: "81777"
   producers:
     - role: "producer"
       name: "Inc. Henry Hammond"
       person_id: "46170"
+    - role: "Producer"
+      name: "Henry Hammond, Inc."
+      person_id: "pbp-henryhammondinc"
   crew: []
   orchestra: []
   replacements: []
@@ -320,7 +366,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -350,12 +395,13 @@ sources:
 | --- | --- |
 | Opened | 1933-04-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-03 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -368,6 +414,7 @@ No pre-Broadway engagement recorded.
 | Boy | Boris Vodeski |
 | Boy | Alex Ferency |
 | Boy | Fred Kaufman |
+| Boy | Frederick Kaufman |
 | Boy | George Leland |
 | Boy | Henry De Koven |
 | Boy | Joe Zito |
@@ -385,14 +432,18 @@ No pre-Broadway engagement recorded.
 | Johnny Hamilton | Warren Bryan |
 | Little Deadman | Roy Le May |
 | Monitor | Clem Wilenchick |
+| Monitor | Clement Wilenchick |
 | Mr. Leach | Leo Curley |
 | Mr. Sanger | William Lynn |
 | Ossie Prater | Josef Lazarovici |
 | Pee Wee | Richard Segal |
 | Penitentiary Guard | Jack Howard |
+| Pieface | Eddie Craven |
 | Pieface | Edward Craven |
 | Possum | Frank M. Thomas Jr. |
+| Possum | Frankie Thomas |
 | Red Barry | Meredith |
+| Red Barry | Burgess Meredith |
 | Robert Lockert | Edwin Philips |
 | Roy Wells | John Drew Colt |
 | Smithy | Otto Frederick |
@@ -406,6 +457,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -414,18 +469,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Joseph Losey |
 | director (staging) | Joseph Losey |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Henry Hammond, Inc. |
 | producer | Inc. Henry Hammond |
 
 ## Stage Crew
@@ -440,6 +498,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Albert Bein |
 | playwright | Albert Bein |
 
 ## Box Office
@@ -460,7 +519,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

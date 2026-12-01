@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-03-22"
-  closing: null
+  closing: "1933-03-31"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "Heckscher Theatre"
       city: "New York"
       start: "1933-03-22"
-      end: null
+      end: "1933-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -143,10 +143,17 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
   producers:
     - role: "producer"
       name: "Ltd. Snarks"
       person_id: "100438"
+    - role: "Producer"
+      name: "The Snarks"
+      person_id: "103919"
   crew: []
   orchestra: []
   replacements: []
@@ -183,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1933-03-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-03-31 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Heckscher Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -250,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
 ## Design
@@ -268,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Snarks |
 | producer | Ltd. Snarks |
 
 ## Stage Crew
@@ -282,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Langdon Mitchell |
 | playwright | Langdon Mitchell |
 
 ## Box Office
@@ -302,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

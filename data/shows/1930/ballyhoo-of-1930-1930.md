@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-12-22"
-  closing: null
+  closing: "1931-02-21"
 counts:
   previews: null
   performances: 68
@@ -22,7 +22,7 @@ venues:
     - name: "Hammerstein's Theatre"
       city: "New York"
       start: "1930-12-22"
-      end: null
+      end: "1931-02-21"
       note: null
   pre_broadway:
     flagged: false
@@ -555,6 +555,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Harry; Cowboy"
+      performer: "Al H Downing"
+      person_id: "1594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Junior"
+      performer: "Max Hoffman"
+      person_id: "77349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Patricia Murphy"
+      person_id: "pbp-patriciamurphy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whitey Duke"
+      performer: "Andy Rice"
+      person_id: "pbp-andyrice"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brown; Jones; Smith; Cowboys"
+      performer: "The Slate Brothers"
+      person_id: "103918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Collector; Ensemble"
+      performer: "James Cushman"
+      person_id: "51380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Landlord; Manager"
+      performer: "Neil Moore"
+      person_id: "84153"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -571,6 +620,10 @@ people:
       role: "musical director"
       name: "Oscar Bradley"
       person_id: "86209"
+    - department: "music"
+      role: "Musical Director"
+      name: "Oscar Bradley"
+      person_id: "86209"
     - department: "direction"
       role: "choreographer"
       name: "Earl Lindsey"
@@ -579,6 +632,14 @@ people:
       role: "director"
       name: "Reginald Hammerstein"
       person_id: "92043"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Hammerstein"
+      person_id: "92043"
+    - department: "direction"
+      role: "Choreography"
+      name: "Earl Lindsey"
+      person_id: "26406"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -587,8 +648,19 @@ people:
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
+      name: "Arthur Hammerstein"
+      person_id: "7048"
+    - role: "Producer"
       name: "Arthur Hammerstein"
       person_id: "7048"
   crew: []
@@ -627,7 +699,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -657,12 +728,13 @@ sources:
 | --- | --- |
 | Opened | 1930-12-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-02-21 |
 | Performances | 68 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Hammerstein's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -675,7 +747,10 @@ No pre-Broadway engagement recorded.
 | A Gourmand | Chaz Chase |
 | Bank President | Anthony O'Dea |
 | Betty | "ii" Patricia Murphy |
+| Betty | Patricia Murphy |
 | Bill Collector | James Cushman |
+| Bill Collector; Ensemble | James Cushman |
+| Brown; Jones; Smith; Cowboys | The Slate Brothers |
 | Camera Man | Craig Kershaw |
 | Cheer Leader | Charles Fowler |
 | Cheer Leader | Fred Shawhan |
@@ -721,9 +796,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Sara Jane |
 | Flora Fay | Grace Hayes |
 | Goldie La Marr | Janet Reade |
+| Harry; Cowboy | Al H Downing |
 | Jim | Douglas Alene |
 | Jones | The Slate Brothers |
+| Junior | Max Hoffman |
 | Junior | Max Hoffmann Jr. |
+| Landlord; Manager | Neil Moore |
 | Larry | Jack Colby |
 | Manager | Neil Moore |
 | Mr. Miner | Arthur Cardinal |
@@ -747,6 +825,7 @@ No pre-Broadway engagement recorded.
 | Ted Black's Band | Sherman Brande |
 | The King | Richard Lambert |
 | Vera | Floria Vestoff |
+| Whitey Duke | Andy Rice |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -754,10 +833,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Oscar Bradley |
 | composer | Louis Alter |
 | lyricist | Harry Ruskin |
 | musical director | Oscar Bradley |
@@ -766,6 +850,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Earl Lindsey |
+| Director | Reginald Hammerstein |
 | choreographer | Earl Lindsey |
 | director | Reginald Hammerstein |
 
@@ -773,6 +859,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Cirker &amp; Robbins |
 | costume designer | Charles LeMaire |
 | scenic designer | Cirker  Robbins |
 
@@ -780,6 +868,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Hammerstein |
 | producer | Arthur Hammerstein |
 
 ## Stage Crew
@@ -792,7 +881,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Lyrics | Oscar Hammerstein II |
+| Book | Harry Ruskin, Leighton K Brill |
+| Featured Song Lyrics | Otto Harbach |
+| Featured Songs | Rudolf Friml |
+| Lyrics | Harry Ruskin, Leighton K Brill |
+| Music | Louis Alter |
 
 ## Box Office
 
@@ -812,7 +908,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

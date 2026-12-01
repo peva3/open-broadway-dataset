@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Prince Nicolai Toradje"
+      performer: "Charles Korvin"
+      person_id: "pbp-charleskorvin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pearl"
+      performer: "Maude Russell"
+      person_id: "77015"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,13 +122,27 @@ people:
       role: "director (staging)"
       name: "Jed Harris"
       person_id: "54127"
+    - department: "direction"
+      role: "Staging"
+      name: "Jed Harris"
+      person_id: "54127"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "Producer"
+      name: "Jed Harris"
+      person_id: "54127"
   crew:
     - role: "stage manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
   orchestra: []
@@ -187,6 +215,7 @@ Dark Eyes is a play written by Elena Miramova (in collaboration with Eugenie Leo
 | --- | --- |
 | Opened | 1943-01-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-07-31 |
 | Performances | 230 |
 | Intermissions | 0 |
@@ -209,7 +238,9 @@ No pre-Broadway engagement recorded.
 | Natasha Rapakovitch | Eugenie Leontovich |
 | Olga Shmilevskaya | Ludmilla Toretzka |
 | Pearl | Maud Russell |
+| Pearl | Maude Russell |
 | Prince Nicolai Toradje | Geza Korvin |
+| Prince Nicolai Toradje | Charles Korvin |
 | Tonia Karpova | Elena Miramova |
 | Willoughby | Oscar Polk |
 
@@ -219,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -227,18 +262,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jed Harris |
 | director (staging) | Jed Harris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Jane Broder |
+| General Manager | Hugo Schaaf |
+| Press Representative | Richard Maney, Sol Jacobson |
+| Producer | Jed Harris |
 | casting | Jane Broder |
 | general manager | Hugo Schaaf |
 | press representative | Richard Maney |
@@ -247,6 +288,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Del Hughes |
 | stage manager | Del Hughes |
 
 ## Orchestra
@@ -257,6 +299,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elena Miramova |
+| Written in Collaboration With | Eugenie Leontovich |
 | assistant to mr. chaney | John Sutton |
 | playwright | Elena Miramova |
 | theatre owner / operator | Select Operating Corporation |

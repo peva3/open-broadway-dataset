@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-01-03"
-  closing: null
+  closing: "1934-01-06"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1934-01-03"
-      end: null
+      end: "1934-01-06"
       note: null
   pre_broadway:
     flagged: false
@@ -164,12 +164,23 @@ people:
       role: "director (staging)"
       name: "Samson Raphaelson"
       person_id: "98291"
+    - department: "direction"
+      role: "Staging"
+      name: "Samson Raphaelson"
+      person_id: "98291"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -208,7 +219,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -238,12 +248,13 @@ sources:
 | --- | --- |
 | Opened | 1934-01-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-01-06 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -278,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -286,18 +301,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Samson Raphaelson |
 | director (staging) | Samson Raphaelson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -312,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Samson Raphaelson |
 | playwright | Samson Raphaelson |
 
 ## Box Office
@@ -332,7 +351,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

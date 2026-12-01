@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-10-11"
   opening: "1970-11-16"
   closing: "1970-12-19"
 counts:
-  previews: null
+  previews: 30
   performances: 40
   intermissions: 0
 runtime_minutes: null
@@ -177,7 +177,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "First African; Second African; Third African"
+      performer: "Charles Briggs"
+      person_id: "16006"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Willy Dekoven"
+      performer: "Gwyllum Evans"
+      person_id: "42466"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter"
+      performer: "George Fairley"
+      person_id: "38703"
+      covers: null
+      start: null
+      end: null
+    - character: "Abioseh Matoseh"
+      performer: "Clebert Ford"
+      person_id: "18946"
+      covers: null
+      start: null
+      end: null
+    - character: "Tshembe Matoseh"
+      performer: "Earle Hyman"
+      person_id: "26475"
+      covers: null
+      start: null
+      end: null
+    - character: "Drummers"
+      performer: "Butch Jackson"
+      person_id: "13605"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Morris; Major George Rice"
+      performer: "Garry Mitchell"
+      person_id: "37656"
+      covers: null
+      start: null
+      end: null
+    - character: "Eric"
+      performer: "Dennis Tate"
+      person_id: "23086"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -185,6 +233,10 @@ people:
       role: "director"
       name: "\"i\" John Berry"
       person_id: "56898"
+    - department: "direction"
+      role: "Director"
+      name: "John Berry"
+      person_id: "pbp-johnberry"
     - department: "design"
       role: "sound designer"
       name: "Jack Shearing"
@@ -201,8 +253,27 @@ people:
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
   producers:
     - role: "producer"
+      name: "Konrad Matthaei"
+      person_id: "64098"
+    - role: "Producer"
       name: "Konrad Matthaei"
       person_id: "64098"
   crew:
@@ -212,8 +283,30 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "Charles Briggs"
+      person_id: "16006"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "George Fairley"
+      person_id: "38703"
+      character: "Ngago"
+    - role: "Replacement Performer"
+      name: "William Ware"
+      person_id: "111680"
+      character: "Second African"
+    - role: "Replacement Performer"
+      name: "Charles Moore"
+      person_id: "16759"
+      character: "Witch Doctor"
+    - role: "Replacement Performer"
+      name: "Joan Derby"
+      person_id: "55883"
+      character: "Woman Dancer"
 box_office:
   source: null
   first_week: null
@@ -273,11 +366,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -315,7 +405,8 @@ The title is an echo reference to Jean Genet's 1959 play Les Negres (The Blacks)
 | Field | Value |
 | --- | --- |
 | Opened | 1970-11-16 |
-| Previewed from | — |
+| Previewed from | 1970-10-11 |
+| Previews | 30 |
 | Closed | 1970-12-19 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -357,7 +448,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abioseh Matoseh | Clebert Ford | Understudy/Swing |
+| Charlie Morris; Major George Rice | Garry Mitchell | Understudy/Swing |
+| Dr. Willy Dekoven | Gwyllum Evans | Understudy/Swing |
+| Drummers | Butch Jackson | Understudy/Swing |
+| Eric | Dennis Tate | Understudy/Swing |
+| First African; Second African; Third African | Charles Briggs | Understudy/Swing |
+| Peter | George Fairley | Understudy/Swing |
+| Tshembe Matoseh | Earle Hyman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ngago | George Fairley | Replacement Performer |
+| Second African | William Ware | Replacement Performer |
+| Witch Doctor | Charles Moore | Replacement Performer |
+| Woman Dancer | Joan Derby | Replacement Performer |
 
 ## Music
 
@@ -367,12 +476,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Berry |
 | director | "i" John Berry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Peter Larkin |
+| Sound Design | Jack Shearing |
 | costume designer | Jane Greenwood |
 | lighting designer | Neil Peter Jampolis |
 | scenic designer | Peter Larkin |
@@ -382,6 +496,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward A Blatt |
+| General Manager | Paul B Berkowsky |
+| Press Representative | Max Eisen, Milly Schoenbaum, Warren Pincus |
+| Producer | Konrad Matthaei |
 | company manager | Edward A Blatt |
 | general manager | Paul B Berkowsky |
 | press representative | Milly Schoenbaum |
@@ -391,6 +509,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Gold |
+| Stage Manager | Charles Briggs |
 | production stage manager | Martin Gold |
 | stage manager | Charles Briggs |
 
@@ -402,6 +522,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| African Language Consultant | Josiah Ade Ilori |
+| Final Text adapted | Robert Nemiroff |
+| General Advisor | Abe Enklewitz |
+| Production Staff | Stephanie Bass |
+| Ritual | Louis Johnson |
+| Script Associate | Charlotte Zaltzberg |
+| Writer | Lorraine Hansberry |
 | playwright | Lorraine Hansberry |
 | staff associate | Stephanie Bass |
 
@@ -438,14 +565,12 @@ Charlie questions Dr. Gotterling about …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

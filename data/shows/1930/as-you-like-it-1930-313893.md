@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Ambassador Theatre"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1930-12-25"
       end: null
@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Fritz Leiber"
       person_id: "37203"
+    - role: "Producer"
+      name: "Chicago Civic Shakespeare Society"
+      person_id: "pbp-chicagocivicshakespearesociety"
   crew: []
   orchestra: []
   replacements: []
@@ -98,7 +101,7 @@ sources:
 
 # As You Like It
 
-*Revival play · opened 25 December 1930 at the Ambassador Theatre, New York*
+*Revival play · opened 25 December 1930 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -106,11 +109,12 @@ sources:
 | --- | --- |
 | Opened | 1930-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Ambassador Theatre, New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -124,6 +128,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -141,6 +149,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Chicago Civic Shakespeare Society |
 | producer | Fritz Leiber |
 
 ## Stage Crew
@@ -155,6 +164,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

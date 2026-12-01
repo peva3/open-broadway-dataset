@@ -114,12 +114,22 @@ people:
       start: null
       end: null
       note: null
+    - character: "Council"
+      performer: "Robert Dean"
+      person_id: "pbp-robertdean"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "Luther Greene"
+      person_id: "70249"
+    - role: "Producer"
       name: "Luther Greene"
       person_id: "70249"
   crew: []
@@ -188,6 +198,7 @@ sources:
 | --- | --- |
 | Opened | 1937-02-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -207,6 +218,7 @@ No pre-Broadway engagement recorded.
 | Council | Gary Mohr |
 | Council | James Hurd |
 | Council | Peter Mitchell |
+| Council | Robert Dean |
 | David Franks | A J Herbert |
 | Edward Shippen | Alexander F Frank |
 | Hannah Arnold | Florence Reed |
@@ -221,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -238,6 +254,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Luther Greene |
 | producer | Luther Greene |
 
 ## Stage Crew
@@ -252,6 +269,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jo Eisinger, Stephen Van Gluck |
 | playwright | Stephen Van Gluck |
 
 ## Box Office

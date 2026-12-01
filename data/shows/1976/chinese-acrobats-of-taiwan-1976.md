@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Michael Ries"
       person_id: "79109"
+    - role: "Producer"
+      name: "Michael Ries"
+      person_id: "79109"
   crew: []
   orchestra: []
   replacements: []
@@ -105,6 +108,7 @@ sources:
 | --- | --- |
 | Opened | 1976-11-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-12-05 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -124,6 +128,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,6 +148,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Ries |
 | producer | Michael Ries |
 
 ## Stage Crew

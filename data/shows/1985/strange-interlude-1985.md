@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-02-14"
   opening: "1985-02-21"
   closing: "1985-05-05"
 counts:
-  previews: null
+  previews: 7
   performances: 63
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gordon Evans"
+      performer: "Charley Lang"
+      person_id: "17191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon Evans (as a child)"
+      performer: "Patrick Wilcox"
+      person_id: "87277"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gordon Evans"
+      performer: "Tim Choate"
+      person_id: "104929"
+      covers: null
+      start: null
+      end: null
+    - character: "Madeline Arnold"
+      performer: "Jane Fleiss"
+      person_id: "52569"
+      covers: null
+      start: null
+      end: null
+    - character: "Gordon Evans (as a child)"
+      performer: "Jordan Marder"
+      person_id: "59260"
+      covers: null
+      start: null
+      end: null
+    - character: "Edmund Darrell"
+      performer: "Ken Ryan"
+      person_id: "63227"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Marsden; Professor Henry Leeds"
+      performer: "Neil Vipond"
+      person_id: "84174"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,8 +180,16 @@ people:
       role: "composer (incidental music)"
       name: "Benedict Mason"
       person_id: "9362"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Benedict Mason"
+      person_id: "9362"
     - department: "direction"
       role: "director"
+      name: "Keith Hack"
+      person_id: "62981"
+    - department: "direction"
+      role: "Director"
       name: "Keith Hack"
       person_id: "62981"
     - department: "design"
@@ -160,6 +212,26 @@ people:
       role: "sound designer"
       name: "Valerie Spradling"
       person_id: "106627"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Voytek"
+      person_id: "pbp-voytek"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Levine"
+      person_id: "78896"
+    - department: "design"
+      role: "Costume Design"
+      name: "Deirdre Clancy"
+      person_id: "22799"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Sound Design"
+      name: "Valerie Spradling"
+      person_id: "106627"
   producers:
     - role: "producer"
       name: "Douglas Urbanski"
@@ -167,6 +239,18 @@ people:
     - role: "producer (in association with)"
       name: "Duncan C Weldon"
       person_id: "25925"
+    - role: "Producer"
+      name: "Robert Michael Geisler"
+      person_id: "pbp-robertmichaelgeisler"
+    - role: "Producer"
+      name: "John Roberdeau"
+      person_id: "58441"
+    - role: "Producer"
+      name: "Douglas Urbanski"
+      person_id: "25757"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
   crew:
     - role: "production stage manager"
       name: "Jane E Neufeld"
@@ -174,8 +258,26 @@ people:
     - role: "stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Stage Manager"
+      name: "Jane E Neufeld"
+      person_id: "52548"
+    - role: "Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mary Hara"
+      person_id: "75837"
+      character: "Mrs. Amos Evans"
+    - role: "Replacement Performer"
+      name: "Joanne Dorian"
+      person_id: "56122"
+      character: "Nina Leeds"
+    - role: "Replacement Performer"
+      name: "Peter McRobbie"
+      person_id: "89334"
+      character: "Sam Evans"
 box_office:
   source: null
   first_week: null
@@ -295,11 +397,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -338,7 +437,8 @@ paternity – were controversial in the 1920s. It was censored or banned in many
 | Field | Value |
 | --- | --- |
 | Opened | 1985-02-21 |
-| Previewed from | — |
+| Previewed from | 1985-02-14 |
+| Previews | 7 |
 | Closed | 1985-05-05 |
 | Performances | 63 |
 | Intermissions | 0 |
@@ -358,9 +458,11 @@ No pre-Broadway engagement recorded.
 | Edmund Darrell | Brian Cox |
 | Edmund Darrell | Ken Ryan |
 | Gordon Evans | Tim Choate |
+| Gordon Evans | Charley Lang |
 | Gordon Evans | Patrick Wilcox |
 | Gordon Evans (as a child) | Charley Lang |
 | Gordon Evans (as a child) | Jordan Marder |
+| Gordon Evans (as a child) | Patrick Wilcox |
 | Madeline Arnold | Caitlin Clarke |
 | Mary | Jane Fleiss |
 | Mrs. Amos Evans | Elizabeth Lawrence |
@@ -373,24 +475,44 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles Marsden; Professor Henry Leeds | Neil Vipond | Understudy/Swing |
+| Edmund Darrell | Ken Ryan | Understudy/Swing |
+| Gordon Evans | Tim Choate | Understudy/Swing |
+| Gordon Evans (as a child) | Jordan Marder | Understudy/Swing |
+| Madeline Arnold | Jane Fleiss | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mrs. Amos Evans | Mary Hara | Replacement Performer |
+| Nina Leeds | Joanne Dorian | Replacement Performer |
+| Sam Evans | Peter McRobbie | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Benedict Mason |
 | composer (incidental music) | Benedict Mason |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Keith Hack |
 | director | Keith Hack |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Deirdre Clancy |
+| Lighting Design | Allen Lee Hughes |
+| Scenic Design | Michael Levine, Voytek |
+| Sound Design | Valerie Spradling |
 | costume designer | Deirdre Clancy |
 | lighting designer | Allen Lee Hughes |
 | poster designer | Daniel Geisler |
@@ -401,6 +523,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Leonard A Mulhern |
+| General Manager | Kingwill &amp; Goossen, Inc. |
+| General Press Representative | Marilynn LeVine, Meg Gordean, Merle Frimark, PR Partners |
+| Producer | Douglas Urbanski, James M Nederlander, John Roberdeau, Robert Michael Geisler |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant general manager | Lora Wiley |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -414,6 +542,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jane E Neufeld |
+| Stage Manager | Wm. Hare |
 | production stage manager | Jane E Neufeld |
 | stage manager | Hare |
 
@@ -425,6 +555,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Peter Cunningham |
+| Produced in association with | Duncan C Weldon, Jerome Minskoff, Lionel Becker, Paul Gregg |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 | production photographer | Peter Cunningham |
 | theatre owner / operator | The Nederlander Organization |
@@ -459,14 +592,12 @@ The meaning of the title is suggested by the aging Nina in a speech near the end
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

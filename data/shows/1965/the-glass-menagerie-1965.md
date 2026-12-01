@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-05-03"
   opening: "1965-05-04"
   closing: "1965-10-02"
 counts:
-  previews: null
+  previews: 1
   performances: 175
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Farley Granger"
+      person_id: "33475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hal Holbrook"
+      person_id: "42902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Rossen"
+      person_id: "14816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jo Van Fleet"
+      person_id: "55787"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Daughter"
+      performer: "Maureen McNally"
+      person_id: "77075"
+      covers: null
+      start: null
+      end: null
+    - character: "The Son"
+      performer: "James Ray"
+      person_id: "52071"
+      covers: null
+      start: null
+      end: null
+    - character: "The Mother"
+      performer: "Florence Stanley"
+      person_id: "34264"
+      covers: null
+      start: null
+      end: null
+    - character: "The Gentleman Caller"
+      performer: "William Traylor"
+      person_id: "111620"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +146,14 @@ people:
       role: "composer (incidental music)"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
+    - department: "direction"
+      role: "Director"
+      name: "George Keathley"
+      person_id: "38957"
     - department: "design"
       role: "costume designer"
       name: "Patton Campbell"
@@ -106,11 +166,33 @@ people:
       role: "lighting designer"
       name: "V C Fuqua"
       person_id: "106487"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James A Taylor"
+      person_id: "51142"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert T Williams"
+      person_id: "94871"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "V C Fuqua"
+      person_id: "106487"
   producers:
     - role: "assistant to the producers"
       name: "Angelo Del Rossi"
       person_id: "5021"
     - role: "producer"
+      name: "Orrin Christy Jr."
+      person_id: "86167"
+    - role: "Producer"
+      name: "Claude Giroux"
+      person_id: "pbp-claudegiroux"
+    - role: "Producer"
       name: "Orrin Christy Jr."
       person_id: "86167"
   crew:
@@ -120,8 +202,18 @@ people:
     - role: "production stage manager"
       name: "Wade Miller"
       person_id: "108754"
+    - role: "Production Stage Manager"
+      name: "Wade Miller"
+      person_id: "108754"
+    - role: "Stage Manager"
+      name: "Donald Bumgardner"
+      person_id: "24187"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nancy Pinkerton"
+      person_id: "83566"
+      character: "The Daughter"
 box_office:
   source: null
   first_week: null
@@ -151,11 +243,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -190,7 +279,8 @@ The play premiered in Chicago on 26 December 1944. After a shaky start, it was c
 | Field | Value |
 | --- | --- |
 | Opened | 1965-05-04 |
-| Previewed from | — |
+| Previewed from | 1965-05-03 |
+| Previews | 1 |
 | Closed | 1965-10-02 |
 | Performances | 175 |
 | Intermissions | 0 |
@@ -214,27 +304,48 @@ No pre-Broadway engagement recorded.
 | The Mother | Maureen Stapleton |
 | The Son | George Grizzard |
 | The Son | James Ray |
+| Unnamed role | Carol Rossen |
+| Unnamed role | Farley Granger |
+| Unnamed role | Hal Holbrook |
+| Unnamed role | Jo Van Fleet |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Daughter | Maureen McNally | Understudy/Swing |
+| The Gentleman Caller | William Traylor | Understudy/Swing |
+| The Mother | Florence Stanley | Understudy/Swing |
+| The Son | James Ray | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Daughter | Nancy Pinkerton | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | George Keathley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Patton Campbell |
+| Lighting Designer | V C Fuqua |
+| Scenic Designer | James A Taylor, Robert T Williams |
 | costume designer | Patton Campbell |
 | lighting designer | V C Fuqua |
 | scenic designer | Robert T Williams |
@@ -243,6 +354,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Business Manager | Alexander Holt |
+| Company Manager | Richard Grayson |
+| General Manager | George Banyai |
+| General Press Representative | John Springer Associates |
+| Press Associate | Mary Ward |
+| Press Representative | Walter Alford |
+| Producer | Claude Giroux, Orrin Christy Jr. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producers | Angelo Del Rossi |
 | business manager | Alexander Holt |
@@ -256,6 +375,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Wade Miller |
+| Stage Manager | Donald Bumgardner |
 | production stage manager | Wade Miller |
 | stage manager | Donald Bumgardner |
 
@@ -267,6 +388,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Werner Kuhn |
+| Scenery Supervisor | James A Taylor |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 | production photographer | Werner Kuhn |
 | scenery supervisor | James A Taylor |
@@ -295,15 +419,13 @@ The play concludes with Tom saying that he left home soon afterward and never re
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

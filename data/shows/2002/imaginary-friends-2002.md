@@ -9,24 +9,24 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-11-25"
   opening: "2002-12-12"
   closing: "2003-02-16"
 counts:
-  previews: null
+  previews: 20
   performances: 76
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "2002-12-12"
+      end: "2003-02-16"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Old Globe Theatre"
-        city: "San Diego"
-        start: "2002-12-12"
-        end: "2003-02-16"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -135,7 +135,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Stillman & Others"
+      performer: "Rosena M Hill+Jackson"
+      person_id: "96317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vic & Others"
+      performer: "Perry Laylon Ojeda"
+      person_id: "88944"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lillian Hellman; Mary McCarthy"
+      performer: "Susan Pellegrino"
+      person_id: "102158"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jim Osorno"
+      person_id: "55532"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Melanie Vaughan"
+      person_id: "78051"
+      covers: null
+      start: null
+      end: null
+    - character: "The Man"
+      performer: "Dirk Lumbard"
+      person_id: "23641"
+      covers: null
+      start: null
+      end: null
+    - character: "A Woman"
+      performer: "Anne Allgood"
+      person_id: "5770"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -159,6 +203,30 @@ people:
       role: "orchestrator"
       name: "Torrie Zito"
       person_id: "106016"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Conductor"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jonathan Smith"
+      person_id: "59201"
+    - department: "music"
+      role: "Composer"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Torrie Zito"
+      person_id: "106016"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Ron Melrose"
+      person_id: "95652"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -175,6 +243,22 @@ people:
       role: "associate director"
       name: "Matt August"
       person_id: "76545"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Mathew August"
+      person_id: "76514"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jim Osorno"
+      person_id: "55532"
     - department: "design"
       role: "associate sound designer"
       name: "Jason Strangfeld"
@@ -207,6 +291,58 @@ people:
       role: "costume designer"
       name: "Robert Morgan"
       person_id: "94566"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Levine"
+      person_id: "78896"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Morgan"
+      person_id: "94566"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Video Projection Design"
+      name: "Jan Hartley"
+      person_id: "pbp-janhartley"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kip Marsh"
+      person_id: "63899"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Lara Dubin"
+      person_id: "64611"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Paul Vershbow"
+      person_id: "88064"
+    - department: "design"
+      role: "Assistant Scenic Design in San Diego"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Assistant Costume Design in San Diego"
+      name: "Charlotte DeVaux Shields"
+      person_id: "pbp-charlottedevauxshields"
+    - department: "design"
+      role: "Assistant Costume Design in New York"
+      name: "Michele K Short"
+      person_id: "79382"
+    - department: "design"
+      role: "Assistant Lighting Design in San Diego"
+      name: "Travis C. Richardson"
+      person_id: "pbp-traviscrichardson"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -214,6 +350,12 @@ people:
     - role: "producer"
       name: "USA OSTAR Theatricals"
       person_id: "106380"
+    - role: "Producer"
+      name: "USA OSTAR Theatricals"
+      person_id: "106380"
+    - role: "Original Producer"
+      name: "The Globe Theatres"
+      person_id: "pbp-theglobetheatres"
   crew:
     - role: "production stage manager"
       name: "Evan Ensign"
@@ -221,6 +363,15 @@ people:
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Production Stage Manager"
+      name: "Evan Ensign"
+      person_id: "32703"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+    - role: "Stage Manager"
+      name: "Joel Rosen"
+      person_id: "pbp-joelrosen"
   orchestra:
     - instrument: "guitar/banjo/ukelele"
       performer: "Brian Koonin"
@@ -241,6 +392,34 @@ people:
     - instrument: "trombone/tuba"
       performer: "Randy Andos"
       person_id: "91347"
+      chair: null
+    - instrument: "Piano"
+      performer: "Ron Melrose"
+      person_id: "95652"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Michael Keller"
+      person_id: "78841"
+      chair: null
+    - instrument: "Bass"
+      performer: "Maryann McSweeney"
+      person_id: "76376"
+      chair: null
+    - instrument: "Guitar/Banjo/Ukelele"
+      performer: "Brian Koonin"
+      person_id: "12891"
+      chair: null
+    - instrument: "Saxophone/Woodwinds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Trombone/Tuba"
+      performer: "Randall Andos"
+      person_id: "pbp-randallandos"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
       chair: null
   replacements: []
 box_office:
@@ -332,18 +511,12 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -359,28 +532,25 @@ sources:
 
 # Imaginary Friends
 
-*Original production · opened 12 December 2002 at the Old Globe Theatre, San Diego*
+*Original production · opened 12 December 2002 at the Ethel Barrymore Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2002-12-12 |
-| Previewed from | — |
+| Previewed from | 2002-11-25 |
+| Previews | 20 |
 | Closed | 2003-02-16 |
 | Performances | 76 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Old Globe Theatre | San Diego | 2002-12-12 | 2003-02-16 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -397,21 +567,39 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Lillian Hellman | Swoosie Kurtz |
 | Mary McCarthy | Cherry Jones |
 | Mrs. Stillman & Others | Rosena M. Hill |
+| Mrs. Stillman & Others | Rosena M Hill+Jackson |
 | Performer | Jim Osorno |
 | Performer | Melanie Vaughan |
 | The Man | Harry Groener |
+| Vic & Others | Perry Laylon Ojeda |
 | Vic & Others | Perry Ojeda |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Woman | Anne Allgood | Understudy/Swing |
+| Lillian Hellman; Mary McCarthy | Susan Pellegrino | Understudy/Swing |
+| Swing | Jim Osorno | Understudy/Swing |
+| Swing | Melanie Vaughan | Understudy/Swing |
+| The Man | Dirk Lumbard | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Jonathan Smith |
+| Composer | Marvin Hamlisch |
+| Conductor | Ron Melrose |
+| Music Orchestrations | Torrie Zito |
+| Musical Director | Ron Melrose |
+| Musical Supervisor | Ron Melrose |
 | assistant conductor | Jonathan Smith |
 | composer | Marvin Hamlisch |
 | dance music arranger | Ron Melrose |
@@ -422,6 +610,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Jim Osorno |
+| Associate Director | Mathew August |
+| Choreographer | Jerry Mitchell |
+| Director | Jack O'Brien |
 | associate choreographer | Jim Osorno |
 | associate director | Matt August |
 | choreographer | Jerry Mitchell |
@@ -431,6 +623,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design in New York | Michele K Short |
+| Assistant Costume Design in San Diego | Charlotte DeVaux Shields |
+| Assistant Lighting Design in San Diego | Travis C. Richardson |
+| Assistant Scenic Design in San Diego | Amanda Stephens |
+| Associate Lighting Design | Lara Dubin |
+| Associate Projection Design | Paul Vershbow |
+| Associate Scenic Design | Kip Marsh |
+| Associate Sound Design | Jason Strangfeld |
+| Costume Design | Robert Morgan |
+| Lighting Design | Kenneth Posner |
+| Scenic Design | Michael Levine |
+| Sound Design | Jon Weston |
+| Video Projection Design | Jan Hartley |
 | associate lighting designer | Lara Dubin |
 | associate projection designer | Paul Vershbow |
 | associate scenic designer | Kip Marsh |
@@ -444,6 +649,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Assistant Company Manager | Benny Burnett |
+| Associate General Manager | Maggie Edelman |
+| Casting | The TRC Company |
+| Company Manager | LA Glassburn |
+| General Manager | Nina Lannan Associates |
+| General Press Representative | The Publicity Office |
+| Marketing | The Nancy Richards Group |
+| Original Producer | The Globe Theatres |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
+| Producer | USA OSTAR Theatricals |
 | assistant company manager | Benny Burnett |
 | associate general manager | Maggie Edelman |
 | casting | Tara Rubin Casting |
@@ -458,6 +674,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Evan Ensign |
+| Stage Manager | Jim Woolley, Joel Rosen |
 | production stage manager | Evan Ensign |
 | stage manager | Jim Woolley |
 
@@ -465,6 +683,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Maryann McSweeney |
+| Drums/Percussion | Michael Keller |
+| Guitar/Banjo/Ukelele | Brian Koonin |
+| Piano | Ron Melrose |
+| Saxophone/Woodwinds | Charles Pillow |
+| Trombone/Tuba | Randall Andos |
+| Trumpet | Bud Burridge |
 | bass | Mary Ann McSweeney |
 | guitar/banjo/ukelele | Brian Koonin |
 | saxophone/woodwinds | Charles Pillow |
@@ -475,6 +700,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Arrangements | Ron Melrose |
+| Dance Captain | Jim Osorno |
+| Lyrics | Craig Carnelia |
+| Music Preparation | JoAnn Kane Music Service |
+| Musical Coordinator | Michael Keller |
+| Photographer | Joan Marcus |
+| Playwright | Nora Ephron |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Full Stage Productions, LLC |
 | creative consultant | Mary Pat Walsh |
 | music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | Michael Keller |
@@ -514,16 +748,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

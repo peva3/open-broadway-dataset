@@ -436,6 +436,223 @@ people:
       start: null
       end: null
       note: null
+    - character: "Barnaby Goodchild"
+      performer: "Alfred Drake"
+      person_id: "2918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bluenose; Commander; Lieutenant; Mary Jane's Father; Parson Killjoy; Sheriff; Villian"
+      performer: "Philip Coolidge"
+      person_id: "89693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Man; Bartender in \"Speakeasy Night Club\"; Captain; Fat Tramp"
+      performer: "Charles Hart"
+      person_id: "16450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Soldier; Bonaforte; Fiddler; Jolly Tramp; Petty Officer"
+      performer: "Burl Ives"
+      person_id: "13505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby; Daisy; Frankie; Mohee; Patriot's Daughter; Priscilla"
+      performer: "Alma Kaye"
+      person_id: "3939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charity Wouldlove; Frankie's Mother; Tough Woman; Verse Chorus"
+      performer: "Ellen Love"
+      person_id: "29961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman Tramp; Johnny; The Patriot; Tycoon"
+      performer: "John McCauley"
+      person_id: "58096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm Woman; Maxie; Mrs. Casey Jones"
+      performer: "Bibi Osterwald"
+      person_id: "11000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Man; Murph; Puritan; Sad Tramp; Trasker"
+      performer: "Robert Penn"
+      person_id: "94656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Man; Bear; Bluecoat; Drunk"
+      performer: "Jules Racine"
+      person_id: "60884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender in \"Mississippi Boat\"; Bill; Corporal; Tom; Jack"
+      performer: "Ted Tiller"
+      person_id: "103296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Bear of a Man; Trigger; Yard Boss"
+      performer: "James Westerfield"
+      person_id: "52288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jones' Daughters; Verse Chorus; Vocal Ensemble"
+      performer: "Dorothy Baxter"
+      person_id: "24861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spiritual Ensemble"
+      performer: "Harry Bolden"
+      person_id: "pbp-harrybolden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mrs. Jones' Daughters"
+      performer: "Peggy Campbell"
+      person_id: "88502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry; Verse Chorus; Vocal Ensemble"
+      performer: "George Cassidy"
+      person_id: "38502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Verse Chorus"
+      performer: "Joseph Gifford"
+      person_id: "59616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick; Vocal Ensemble"
+      performer: "Lawrence Gilbert"
+      person_id: "65297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George; Verse Chorus; Vocal Ensemble"
+      performer: "Sam Green"
+      person_id: "98092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Verse Chorus; Vocal Ensemble"
+      performer: "Carol Hall"
+      person_id: "14731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spiritual Ensemble; Watermelon Woman"
+      performer: "Juanita Hall"
+      person_id: "60620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bluejeans; Specialty Dancer in \"Mississippi Boat\"; Specialty Dancer in \"Speakeasy Night Club\""
+      performer: "Peter Hamilton"
+      person_id: "89205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancer in \"Mississippi Boat\"; Specialty Dancer in \"Speakeasy Night Club\""
+      performer: "Irene Hawthorne"
+      person_id: "48462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Jane; Verse Chorus; Vocal Ensemble"
+      performer: "Irene Jordan"
+      person_id: "48480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Nellie Bly; Verse Chorus"
+      performer: "Christine Karner"
+      person_id: "17934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Red Light Girl; Verse Chorus"
+      performer: "Ethel Mann"
+      person_id: "32117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Verse Chorus"
+      performer: "Robert Mayo"
+      person_id: "94510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Verse Chorus"
+      performer: "Patricia Newman"
+      person_id: "87070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Verse Chorus"
+      performer: "Frances Rainer"
+      person_id: "34787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Verse Chorus; Vocal Ensemble"
+      performer: "Fred Rivett"
+      person_id: "36613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Timer; Verse Chorus"
+      performer: "Mortimer V Halpern"
+      person_id: "81921"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -448,6 +665,10 @@ people:
       role: "composer (original)"
       name: "Elie Siegmeister"
       person_id: "29320"
+    - department: "music"
+      role: "Conductor"
+      name: "Elie Siegmaster"
+      person_id: "29319"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -456,6 +677,18 @@ people:
       role: "director (book direction)"
       name: "Walter Kerr"
       person_id: "109151"
+    - department: "direction"
+      role: "Staging"
+      name: "Leon Leonidoff"
+      person_id: "66236"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Doris Humphrey"
+      person_id: "24694"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Charles Weidman"
+      person_id: "17134"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
@@ -464,12 +697,35 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "assistant stage manager"
+      name: "Jules Racine"
+      person_id: "60884"
+    - role: "Production Manager"
+      name: "Harry Essex"
+      person_id: "43945"
+    - role: "Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Assistant Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Assistant Stage Manager"
       name: "Jules Racine"
       person_id: "60884"
   orchestra: []
@@ -535,6 +791,7 @@ sources:
 | --- | --- |
 | Opened | 1944-12-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-03-24 |
 | Performances | 102 |
 | Intermissions | 1 |
@@ -550,10 +807,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Man; Murph; Puritan; Sad Tramp; Trasker | Robert Penn |
+| 1st Soldier; Bonaforte; Fiddler; Jolly Tramp; Petty Officer | Burl Ives |
 | 2nd Man | Charles Hart |
+| 2nd Man; Bartender in "Speakeasy Night Club"; Captain; Fat Tramp | Charles Hart |
+| 3rd Man; Bear; Bluecoat; Drunk | Jules Racine |
+| Baby; Daisy; Frankie; Mohee; Patriot's Daughter; Priscilla | Alma Kaye |
+| Barnaby Goodchild | Alfred Drake |
+| Bartender in "Mississippi Boat"; Bill; Corporal; Tom; Jack | Ted Tiller |
 | Big Bear of a Man | James Westerfield |
+| Big Bear of a Man; Trigger; Yard Boss | James Westerfield |
 | Bluecoat | Jules Racine |
+| Bluejeans; Specialty Dancer in "Mississippi Boat"; Specialty Dancer in "Speakeasy Night Club" | Peter Hamilton |
+| Bluenose; Commander; Lieutenant; Mary Jane's Father; Parson Killjoy; Sheriff; Villian | Philip Coolidge |
 | Blues Singer | Ruth Tyler |
+| Charity Wouldlove; Frankie's Mother; Tough Woman; Verse Chorus | Ellen Love |
 | Dancer | Bill Weaver |
 | Dancer | Christine Karner |
 | Dancer | Ethel Mann |
@@ -567,19 +835,35 @@ No pre-Broadway engagement recorded.
 | Dancer | Miriam Pandor |
 | Dancer | Patricia Newman |
 | Dancer | Roberta Cassell |
+| Dancer; Mrs. Jones' Daughters | Peggy Campbell |
+| Dancer; Nellie Bly; Verse Chorus | Christine Karner |
+| Dancer; Red Light Girl; Verse Chorus | Ethel Mann |
+| Dancer; Verse Chorus | Frances Rainer |
+| Dancer; Verse Chorus | Joseph Gifford |
+| Dancer; Verse Chorus | Patricia Newman |
+| Dancer; Verse Chorus | Robert Mayo |
+| Dick; Vocal Ensemble | Lawrence Gilbert |
 | Farm Girl | Adrienne Gray |
+| Farm Woman; Maxie; Mrs. Casey Jones | Bibi Osterwald |
 | Fiddler | Burl Ives |
+| Gentleman Tramp; Johnny; The Patriot; Tycoon | John McCauley |
+| George; Verse Chorus; Vocal Ensemble | Sam Green |
+| Harry; Verse Chorus; Vocal Ensemble | George Cassidy |
 | Jack | Ted Tiller |
 | Johnny | Jack McCauley |
 | Mary Jane's Father | Philip Coolidge |
+| Mary Jane; Verse Chorus; Vocal Ensemble | Irene Jordan |
 | Maxie | Bibi Osterwald |
 | Mrs. Jones' Daughters | Pat Newman |
 | Mrs. Jones' Daughters | Peggy Campbell |
+| Mrs. Jones' Daughters; Verse Chorus; Vocal Ensemble | Dorothy Baxter |
+| Old Timer; Verse Chorus | Mortimer V Halpern |
 | Performer | Alfred Drake |
 | Performer | Alma Kaye |
 | Performer | Herk Armstrong |
 | Police Chief | William Sharon |
 | Puritan | Robert Penn |
+| Specialty Dancer in "Mississippi Boat"; Specialty Dancer in "Speakeasy Night Club" | Irene Hawthorne |
 | Specialty Dancer in "Speakeasy Night Club" | Irene Hawthorne |
 | Specialty Dancer in "Speakeasy Night Club" | Peter Hamilton |
 | Spiritual Ensemble | Virtes Reese |
@@ -590,6 +874,8 @@ No pre-Broadway engagement recorded.
 | Spiritual Ensemble | Hercules Armstrong |
 | Spiritual Ensemble | Juanita Hall |
 | Spiritual Ensemble | Rhoda Boggs |
+| Spiritual Ensemble | Harry Bolden |
+| Spiritual Ensemble; Watermelon Woman | Juanita Hall |
 | Verse Chorus | Ellen Love |
 | Verse Chorus | Frances Rainer |
 | Verse Chorus | Fred Rivetti |
@@ -597,6 +883,8 @@ No pre-Broadway engagement recorded.
 | Verse Chorus | Morty Halpern |
 | Verse Chorus | Robert Mayo |
 | Verse Chorus | Sam Green |
+| Verse Chorus; Vocal Ensemble | Carol Hall |
+| Verse Chorus; Vocal Ensemble | Fred Rivett |
 | Vocal Ensemble | Carol Hall |
 | Vocal Ensemble | Cathleen Chambers |
 | Vocal Ensemble | Charles Ford |
@@ -615,10 +903,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Elie Siegmaster |
 | composer (original) | Elie Siegmeister |
 | music arranger | Elie Siegmaster |
 
@@ -626,6 +919,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Charles Weidman, Doris Humphrey |
+| Staging | Leon Leonidoff |
 | choreographer | Charles Weidman |
 | director (book direction) | Walter Kerr |
 
@@ -633,6 +928,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Scenic Design | Albert R Johnson |
 | costume designer | Lucinda Ballard |
 | scenic designer | Albert R Johnson |
 
@@ -640,6 +937,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Essex |
+| Press Representative | Alfred H Tamarin, Dick Weaver |
+| Producer | The Theatre Guild |
 | company manager | Harry Essex |
 | press representative | Dick Weaver |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -648,6 +948,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jules Racine, Mortimer V Halpern |
+| Production Manager | Harry Essex |
+| Stage Manager | Peter Lawrence |
 | assistant stage manager | Jules Racine |
 
 ## Orchestra
@@ -658,6 +961,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Walter Kerr |
+| Direction of Book | Walter Kerr |
+| Music Arrangements | Elie Siegmaster |
+| Music Contractor | Sol Gusikoff |
+| Production Assistant | Peter Lawrence |
+| Special Music | Elie Siegmaster |
 | assistant to lucinda ballard | Johnnie Johnson |
 | conceiver | Walter Kerr |
 | music contractor | Sol Gusikoff |

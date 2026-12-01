@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-12-08"
-  closing: null
+  closing: "1939-02-25"
 counts:
   previews: null
   performances: 98
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1938-12-08"
-      end: null
+      end: "1939-02-25"
       note: null
   pre_broadway:
     flagged: false
@@ -105,8 +105,20 @@ people:
       role: "director"
       name: "John Gielgud"
       person_id: "57551"
+    - department: "direction"
+      role: "Director"
+      name: "John Gielgud"
+      person_id: "100351"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Hal Burton"
+      person_id: "42865"
     - department: "design"
       role: "scenic designer"
+      name: "Roger K Furse"
+      person_id: "95403"
+    - department: "design"
+      role: "Scenic Design"
       name: "Roger K Furse"
       person_id: "95403"
   producers:
@@ -116,11 +128,20 @@ people:
     - role: "producer"
       name: "Philip Merivale"
       person_id: "89793"
+    - role: "Producer"
+      name: "Gladys Merivale"
+      person_id: "pbp-gladysmerivale"
+    - role: "Producer"
+      name: "Philip Merivale"
+      person_id: "89793"
   crew:
     - role: "assistant stage manager"
       name: "Betty Hare"
       person_id: "10629"
     - role: "stage manager"
+      name: "John Dodsworth"
+      person_id: "57285"
+    - role: "Stage Manager"
       name: "John Dodsworth"
       person_id: "57285"
   orchestra: []
@@ -157,7 +178,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -194,12 +214,13 @@ Spring Meeting is a 1938 British comedy play written by Molly Keane (as M.J. Far
 | --- | --- |
 | Opened | 1938-12-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-02-25 |
 | Performances | 98 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -225,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -233,6 +258,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Gielgud |
+| Stage Director | Hal Burton |
 | director | John Gielgud |
 | director (stage director) | Hal Burton |
 
@@ -240,12 +267,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Roger K Furse |
 | scenic designer | Roger K Furse |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Albert A Cohen |
+| Press Representitive | Reuben Rabinovitch |
+| Producer | Gladys Merivale, Philip Merivale |
 | company manager | Albert A Cohen |
 | general press representative | C P Greneker |
 | press representative | Reuben Rabinovitch |
@@ -256,6 +287,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | John Dodsworth |
 | assistant stage manager | Betty Hare |
 | stage manager | John Dodsworth |
 
@@ -267,6 +299,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | George Jessel, Lee Ephraim |
+| Writer | John Perry, M. J. Farrell |
 | playwright | John Perry |
 
 ## Box Office
@@ -287,7 +321,6 @@ Tiny Fox-Collier, a penniless and divorced adventuress brings her son Tony with 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

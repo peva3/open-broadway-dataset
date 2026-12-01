@@ -87,8 +87,20 @@ people:
       role: "director"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Director"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -98,8 +110,20 @@ people:
     - role: "producer"
       name: "Michael Abbott"
       person_id: "78405"
+    - role: "Producer"
+      name: "Michael Abbott"
+      person_id: "78405"
+    - role: "Associate Producer"
+      name: "Howard Erskine"
+      person_id: "47400"
+    - role: "Associate Producer"
+      name: "Bonnie Alden"
+      person_id: "12385"
   crew:
     - role: "stage manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+    - role: "Stage Manager"
       name: "Ward Bishop"
       person_id: "109429"
   orchestra: []
@@ -165,6 +189,7 @@ sources:
 | --- | --- |
 | Opened | 1953-10-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-01-02 |
 | Performances | 95 |
 | Intermissions | 0 |
@@ -194,6 +219,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,18 +231,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John C Wilson |
 | director | John C Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bonnie Alden, Howard Erskine |
+| Producer | Michael Abbott |
 | associate producer | Howard Erskine |
 | producer | Michael Abbott |
 
@@ -221,6 +255,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Ward Bishop |
 | stage manager | Ward Bishop |
 
 ## Orchestra
@@ -231,6 +266,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rosemary Casey |
 | playwright | Rosemary Casey |
 
 ## Box Office

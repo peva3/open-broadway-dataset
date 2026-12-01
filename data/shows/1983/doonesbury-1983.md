@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-11-03"
   opening: "1983-11-21"
   closing: "1984-02-19"
 counts:
-  previews: null
+  previews: 20
   performances: 104
   intermissions: 1
 runtime_minutes: null
@@ -135,7 +135,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Roland; Voice of President Reagan"
+      performer: "Reathel Bean"
+      person_id: "91845"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Boopsie; J.J."
+      performer: "Eve Bennett Gordon"
+      person_id: "32757"
+      covers: null
+      start: null
+      end: null
+    - character: "B.D.; Mark; Mike Doonesbury; Provost"
+      performer: "Max Cantor"
+      person_id: "77306"
+      covers: null
+      start: null
+      end: null
+    - character: "Joanie"
+      performer: "Deborah Darr"
+      person_id: "22676"
+      covers: null
+      start: null
+      end: null
+    - character: "Zonker"
+      performer: "Scott Evans"
+      person_id: "pbp-scottevans"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke; Roland"
+      performer: "Peter Shawn"
+      person_id: "89430"
+      covers: null
+      start: null
+      end: null
+    - character: "Honey"
+      performer: "Janet Wong"
+      person_id: "52966"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -155,12 +198,36 @@ people:
       role: "assistant conductor"
       name: "Steve Skinner"
       person_id: "101598"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jeffrey Waxman"
+      person_id: "54366"
+    - department: "music"
+      role: "Conductor"
+      name: "Jeffrey Waxman"
+      person_id: "54366"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Steve Skinner"
+      person_id: "101598"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Elizabeth Swados"
+      person_id: "29770"
     - department: "direction"
       role: "director"
       name: "Jacques Levy"
       person_id: "51029"
     - department: "direction"
       role: "choreographer"
+      name: "Margo Sappington"
+      person_id: "72861"
+    - department: "direction"
+      role: "Director"
+      name: "Jacques Levy"
+      person_id: "51029"
+    - department: "direction"
+      role: "Choreographer"
       name: "Margo Sappington"
       person_id: "72861"
     - department: "design"
@@ -179,10 +246,29 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia McGourty"
+      person_id: "87050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
   producers:
     - role: "producer (in association with)"
       name: "Universal Pictures"
       person_id: "106438"
+    - role: "Producer"
+      name: "James Walsh"
+      person_id: "52272"
   crew:
     - role: "stage manager"
       name: "Deborah Clelland"
@@ -190,6 +276,15 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "Deborah Clelland"
+      person_id: "22671"
+    - role: "Stage Manager"
+      name: "Scott Evans"
+      person_id: "pbp-scottevans"
   orchestra: []
   replacements: []
 box_office:
@@ -221,11 +316,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -261,7 +353,8 @@ Trudeau took a nearly two-year sabbatical from writing the comic strip to develo
 | Field | Value |
 | --- | --- |
 | Opened | 1983-11-21 |
-| Previewed from | — |
+| Previewed from | 1983-11-03 |
+| Previews | 20 |
 | Closed | 1984-02-19 |
 | Performances | 104 |
 | Intermissions | 1 |
@@ -290,6 +383,7 @@ No pre-Broadway engagement recorded.
 | Mark | Mark Linn Baker |
 | Mike Doonesbury | Ralph Bruneau |
 | Provost | Peter Shawn |
+| Roland; Voice of President Reagan | Reathel Bean |
 | Voice of President Reagan | Reathel Bean |
 | Zonker | Albert Macklin |
 
@@ -297,12 +391,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| B.D.; Mark; Mike Doonesbury; Provost | Max Cantor | Understudy/Swing |
+| Boopsie; J.J. | Eve Bennett Gordon | Understudy/Swing |
+| Duke; Roland | Peter Shawn | Understudy/Swing |
+| Honey | Janet Wong | Understudy/Swing |
+| Joanie | Deborah Darr | Understudy/Swing |
+| Zonker | Scott Evans | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Steve Skinner |
+| Conductor | Jeffrey Waxman |
+| Music Orchestrations | Elizabeth Swados |
+| Musical Director | Jeffrey Waxman |
 | assistant conductor | Steve Skinner |
 | composer | Elizabeth Swados |
 | musical director | Jeff Waxman |
@@ -312,6 +421,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Margo Sappington |
+| Director | Jacques Levy |
 | choreographer | Margo Sappington |
 | director | Jacques Levy |
 
@@ -319,6 +430,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia McGourty |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | Peter Larkin |
+| Sound Design | Thomas Morse |
 | costume designer | Patricia McGourty |
 | lighting designer | Beverly Emmons |
 | scenic designer | Peter Larkin |
@@ -328,6 +443,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Casting | Juliet Taylor |
+| Company Manager | Susan Bell |
+| General Manager | James Walsh |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | James Walsh |
 | advertising | Scott Mauro |
 | casting | Juliet Taylor |
 | company manager | Susan Bell |
@@ -338,6 +459,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Deborah Clelland, Scott Evans |
 | production stage manager | Warren Crane |
 | stage manager | Deborah Clelland |
 
@@ -349,6 +472,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the comic strip | Garry Trudeau |
+| Book | Garry Trudeau |
+| Dance Captain | Lauren Tom |
+| Lyrics | Garry Trudeau |
+| Music | Elizabeth Swados |
+| Music Arrangements | Jeffrey Waxman |
+| Musical Coordinator | Earl Shendell |
+| Produced in Association with | Universal Theatrical Group |
+| Puppet Design | Edward G Christie |
 | dance captain | Lauren Tom |
 | musical coordinator | Earl Shendell |
 | puppets | Edward G Christie |
@@ -387,15 +519,13 @@ Boopsie and B.D. attempt to discuss the future of their relationship when B.D. r
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

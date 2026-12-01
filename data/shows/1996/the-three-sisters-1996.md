@@ -177,6 +177,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Masker, Victim of Fire, Soldier"
+      performer: "Vladislav Fedchenko"
+      person_id: "108283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masker, Victim of Fire, Soldier"
+      performer: "Sergei Garmash"
+      person_id: "99298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masker, Victim of Fire, Soldier"
+      performer: "Alexander Kakhun"
+      person_id: "2646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masker, Victim of Fire, Soldier"
+      performer: "Marina Khazova"
+      person_id: "73903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rode"
+      performer: "Alexey Kutuzov"
+      person_id: "2796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masker, Victim of Fire, Soldier"
+      performer: "Vassily Mishchenko"
+      person_id: "106744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irina"
+      performer: "Ekaterina Semyonova"
+      person_id: "28835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masker, Victim of Fire, Soldier"
+      performer: "Inna Timofeeva"
+      person_id: "48309"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -193,6 +249,26 @@ people:
       role: "director"
       name: "Galina Volchek"
       person_id: "37566"
+    - department: "direction"
+      role: "Director"
+      name: "Galina Volchek"
+      person_id: "37566"
+    - department: "direction"
+      role: "The Moscow Sovremennik Theatre Company Artistic Director"
+      name: "Galina Volchek"
+      person_id: "37566"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Galina Sokolova"
+      person_id: "37564"
+    - department: "direction"
+      role: "Mechanical Director"
+      name: "Vladimir Ezakov"
+      person_id: "pbp-vladimirezakov"
+    - department: "direction"
+      role: "The Moscow Sovremennik Theatre Company Managing Director"
+      name: "Leonid Erman"
+      person_id: "pbp-leoniderman"
     - department: "design"
       role: "sound designer"
       name: "Sergei Platonov"
@@ -201,6 +277,30 @@ people:
       role: "production designer"
       name: "Vyacheslav Zaitsev"
       person_id: "108304"
+    - department: "design"
+      role: "Costume Design"
+      name: "Vyacheslav Zaitsev"
+      person_id: "108304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Vladimir Urazbahtin"
+      person_id: "pbp-vladimirurazbahtin"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Vladimir Ishkov"
+      person_id: "pbp-vladimirishkov"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Vladimir Korneev"
+      person_id: "pbp-vladimirkorneev"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Alexander Zeygerman"
+      person_id: "pbp-alexanderzeygerman"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sergei Platonov"
+      person_id: "99301"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -208,11 +308,26 @@ people:
     - role: "producer"
       name: "Marina Kovalyov"
       person_id: "73904"
+    - role: "Producer"
+      name: "Marina Kovalyov"
+      person_id: "73904"
+    - role: "Producer"
+      name: "Rina Kovalyov"
+      person_id: "93419"
+    - role: "Original Producer"
+      name: "The Moscow Sovremennik Theatre Company"
+      person_id: "pbp-themoscowsovremenniktheatrecompany"
   crew:
     - role: "production stage manager"
       name: "Joe Valentino"
       person_id: "56529"
     - role: "stage manager"
+      name: "Olga Sultanova"
+      person_id: "85803"
+    - role: "Production Stage Manager"
+      name: "Joe Valentino"
+      person_id: "56529"
+    - role: "Stage Manager"
       name: "Olga Sultanova"
       person_id: "85803"
   orchestra: []
@@ -278,6 +393,7 @@ sources:
 | --- | --- |
 | Opened | 1996-11-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1996-11-13 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -300,18 +416,26 @@ No pre-Broadway engagement recorded.
 | Fedotik | Avangard Leontiev |
 | Ferapont | Rogwold Sukhoverko |
 | Irina | Yekaterina Semyonova |
+| Irina | Ekaterina Semyonova |
 | Kulygin | Gennady Frolov |
 | Masha | Marina Neyolova |
 | Masha | Olga Drozdova |
 | Masker, victim of fire, soldier | Vassily Mishchenko |
+| Masker, Victim of Fire, Soldier | Vassily Mishchenko |
 | Masker, victim of fire, soldier | Vladislav Fedchenko |
+| Masker, Victim of Fire, Soldier | Vladislav Fedchenko |
 | Masker, victim of fire, soldier | Alexander Kakhun |
+| Masker, Victim of Fire, Soldier | Alexander Kakhun |
 | Masker, victim of fire, soldier | Inna Timofeeva |
+| Masker, Victim of Fire, Soldier | Inna Timofeeva |
 | Masker, victim of fire, soldier | Marina Khazova |
+| Masker, Victim of Fire, Soldier | Marina Khazova |
 | Masker, victim of fire, soldier | Sergei Garmash |
+| Masker, Victim of Fire, Soldier | Sergei Garmash |
 | Natalya Ivanovna | Yelena Yakovleva |
 | Olga | Galina Petrova |
 | Rode | Alexei Kutuzov |
+| Rode | Alexey Kutuzov |
 | Solyony | Mikhail Zhigalov |
 | Vershinin | Valentin Gaft |
 
@@ -320,6 +444,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -331,6 +459,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Galina Sokolova |
+| Director | Galina Volchek |
+| Mechanical Director | Vladimir Ezakov |
+| The Moscow Sovremennik Theatre Company Artistic Director | Galina Volchek |
+| The Moscow Sovremennik Theatre Company Managing Director | Leonid Erman |
 | assistant director | Galina Sokolova |
 | director | Galina Volchek |
 
@@ -338,6 +471,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Vyacheslav Zaitsev |
+| Lighting Design | Alexander Zeygerman, Vladimir Ishkov, Vladimir Korneev, Vladimir Urazbahtin |
+| Sound Design | Sergei Platonov |
 | production designer | Vyacheslav Zaitsev |
 | sound designer | Sergei Platonov |
 
@@ -345,6 +481,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Cantor |
+| General Press Representative | Arthur Cantor, Denise Robert, Raisa Chernina |
+| Original Producer | The Moscow Sovremennik Theatre Company |
+| Producer | Marina Kovalyov, Rina Kovalyov |
 | general manager | Arthur Cantor |
 | general press representative | Denise Robert |
 | producer | Marina Kovalyov |
@@ -354,6 +494,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joe Valentino |
+| Stage Manager | Olga Sultanova |
 | production stage manager | Joe Valentino |
 | stage manager | Olga Sultanova |
 
@@ -365,6 +507,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Moisey Vainberg |
+| Playwright | Anton Chekhov |
+| Production Design | Pytor Kirillov, Vyacheslav Zaitsev |
+| Simultaneous Translation | Erika Warmbrunn |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-25"
-  closing: null
+  closing: "1930-05-31"
 counts:
   previews: null
   performances: 216
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Ritz Theatre"
+    - name: "Sam H. Harris Theatre"
       city: "New York"
       start: "1929-11-25"
-      end: null
+      end: "1930-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jakie"
+      performer: "Master Lester Salkow"
+      person_id: "pbp-masterlestersalkow"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -154,8 +161,23 @@ people:
       role: "director (stage director)"
       name: "Ralph Sanford"
       person_id: "91172"
+    - department: "direction"
+      role: "Staging"
+      name: "Lew Cantor"
+      person_id: "66924"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Ralph Sanford"
+      person_id: "91172"
+    - department: "direction"
+      role: "Assistant Stage Director"
+      name: "Phil White"
+      person_id: "89638"
   producers:
     - role: "producer"
+      name: "Lew Cantor"
+      person_id: "66924"
+    - role: "Producer"
       name: "Lew Cantor"
       person_id: "66924"
   crew: []
@@ -194,7 +216,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -216,7 +237,7 @@ sources:
 
 # Mendel, Inc.
 
-*Unknown · opened 25 November 1929 at the Ritz Theatre, New York*
+*Unknown · opened 25 November 1929 at the Sam H. Harris Theatre, New York*
 
 ## Run
 
@@ -224,12 +245,13 @@ sources:
 | --- | --- |
 | Opened | 1929-11-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-05-31 |
 | Performances | 216 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Sam H. Harris Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -245,6 +267,7 @@ No pre-Broadway engagement recorded.
 | Bernard Shnaps | Joseph Smith |
 | Bessie Bloom | Anna Chandler |
 | Jakie | Lester Salkow |
+| Jakie | Master Lester Salkow |
 | Lillian | Helen Dumas |
 | Mendel Marantz | Alexander Carr |
 | Milton Kahn | Joseph Striker |
@@ -262,6 +285,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -270,6 +297,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Director | Phil White |
+| Stage Director | Ralph Sanford |
+| Staging | Lew Cantor |
 | director (stage director) | Ralph Sanford |
 | technical director | George Holtrey |
 
@@ -281,6 +311,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Murray Ross |
+| Producer | Lew Cantor |
 | business manager | Murray Ross |
 | producer | Lew Cantor |
 
@@ -296,6 +328,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Technical Staff | George Holtrey |
+| Writer | David Freedman |
 | playwright | David Freedman |
 
 ## Box Office
@@ -316,7 +350,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

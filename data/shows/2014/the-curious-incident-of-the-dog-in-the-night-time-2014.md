@@ -14,7 +14,7 @@ dates:
   closing: "2016-09-04"
 counts:
   previews: null
-  performances: 0
+  performances: 800
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -135,7 +135,129 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Tyler Lea"
+      person_id: "pbp-tylerlea"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christopher [at certain performances]"
+      performer: "Taylor Trensch"
+      person_id: "103145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Benjamin Wheelwright"
+      person_id: "9457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rosie Benton"
+      person_id: "96328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Long"
+      person_id: "4751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Alexander/Posh Woman/Voice Six"
+      performer: "Helen Carey"
+      person_id: "45052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Robinette"
+      person_id: "pbp-nancyrobinette"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Shears/Mrs. Gascoyne/Woman on Train/Shopkeeper/Voice One"
+      performer: "Mercedes Herrero"
+      person_id: "78209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger Shears/Duty Sergeant/Mr. Wise/Man behind Counter/Drunk One/Voice Two"
+      performer: "Richard Hollis"
+      person_id: "92825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Thompson/Policeman 1/Drunk Two/Man with Socks/London Policeman/Voice Three"
+      performer: "Ben Horner"
+      person_id: "9217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "No. 37/Lady in Street/Information/Punk Girl/Voice Five"
+      performer: "Jocelyn Bioh"
+      person_id: "56161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Peters/Uncle Terry/Station Policeman/Station Guard/Voice Four"
+      performer: "David Manis"
+      person_id: "22029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tom Stephens"
+      person_id: "pbp-tomstephens"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tim Wright"
+      person_id: "105013"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Siobhan; Judy; Mrs. Alexander/Posh Woman/Voice Six"
+      performer: "Stephanie Roth Haberle"
+      person_id: "101167"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed; Reverend Peters/Uncle Terry/Station Policeman/Station Guard/Voice Four"
+      performer: "Tim Wright"
+      person_id: "105013"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Shears/Mrs. Gascoyne/Woman on Train/Shopkeeper/Voice One; No. 37/Lady in Street/Information/Punk Girl/Voice Five"
+      performer: "Keren Dukes"
+      person_id: "63544"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Thompson/Policeman 1/Drunk Two/Man with Socks/London Policeman/Voice Three; Roger Shears/Duty Sergeant/Mr. Wise/Man behind Counter/Drunk One/Voice Two"
+      performer: "Tom Stephens"
+      person_id: "pbp-tomstephens"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -143,6 +265,46 @@ people:
       role: "director"
       name: "Marianne Elliott"
       person_id: "73279"
+    - department: "direction"
+      role: "Director"
+      name: "Marianne Elliott"
+      person_id: "73279"
+    - department: "direction"
+      role: "Choreography"
+      name: "Scott Graham"
+      person_id: "98981"
+    - department: "direction"
+      role: "Choreography"
+      name: "Steven Hoggett"
+      person_id: "101660"
+    - department: "direction"
+      role: "Associate Director (US)"
+      name: "Benjamin Endsley Klein"
+      person_id: "9388"
+    - department: "direction"
+      role: "Associate Director (UK)"
+      name: "Katy Rudd"
+      person_id: "pbp-katyrudd"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Lorin Latarro"
+      person_id: "68668"
+    - department: "direction"
+      role: "Recast Fight Choreography"
+      name: "Scott Graham"
+      person_id: "98981"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Yasmine Lee"
+      person_id: "112244"
+    - department: "direction"
+      role: "Recast Fight Choreography"
+      name: "Steven Hoggett"
+      person_id: "101660"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Hannah Ryan"
+      person_id: "pbp-hannahryan"
     - department: "design"
       role: "designer"
       name: "Bunny Christie"
@@ -155,6 +317,54 @@ people:
       role: "lighting designer"
       name: "Paule Constable"
       person_id: "88198"
+    - department: "design"
+      role: "Scenic and Costume Design"
+      name: "Bunny Christie"
+      person_id: "13468"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ian Dickinson"
+      person_id: "47908"
+    - department: "design"
+      role: "Sound Design"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "US Associate Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "UK Associate Costume Designer"
+      name: "Lydia Crimp"
+      person_id: "pbp-lydiacrimp"
+    - department: "design"
+      role: "US Associate Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "UK Associate Lighting Designer"
+      name: "Rob Casey"
+      person_id: "pbp-robcasey"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Shawn Duan"
+      person_id: "pbp-shawnduan"
   producers:
     - role: "associate producer"
       name: "Franki De La Vega"
@@ -165,7 +375,82 @@ people:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
-  crew: []
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Tim Levy"
+      person_id: "104963"
+    - role: "Producer"
+      name: "Warner Brothers Theatre Ventures"
+      person_id: "pbp-warnerbrotherstheatreventures"
+    - role: "Producer"
+      name: "Nick Starr"
+      person_id: "84719"
+    - role: "Producer"
+      name: "Chris Harper"
+      person_id: "pbp-chrisharper"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Glass Half Full Productions"
+      person_id: "pbp-glasshalffullproductions"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Prime Number Group"
+      person_id: "pbp-primenumbergroup"
+    - role: "Producer (2)"
+      name: "Prime Number Group"
+      person_id: "pbp-primenumbergroup"
+    - role: "Producer"
+      name: "Just+For+Laughs+Theatricals"
+      person_id: "61553"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Triple Play Broadway"
+      person_id: "pbp-tripleplaybroadway"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "NT Productions"
+      person_id: "pbp-ntproductions"
+    - role: "Associate Producer"
+      name: "Franki De La Vega"
+      person_id: "36123"
+    - role: "Associate Producer"
+      name: "Kevin Emrick"
+      person_id: "63635"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "Stage Manager"
+      name: "Glynn David Turner"
+      person_id: "41180"
+    - role: "Assistant Stage Manager"
+      name: "Emily Hayes"
+      person_id: "pbp-emilyhayes"
+    - role: "Assistant Stage Manager"
+      name: "Luke Anderson"
+      person_id: "pbp-lukeanderson"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -175,7 +460,19 @@ people:
       performer: "Robert E Wankel"
       person_id: "94036"
       chair: null
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tiffany Rachelle Stewart"
+      person_id: "pbp-tiffanyrachellestewart"
+      character: "Ensemble; No. 37/Lady in Street/Information/Punk Girl/Voice Five; Siobhan/Mrs. Shears/Mrs. Gascoyne/Woman on Train/Shopkeeper/Voice One"
+    - role: "Replacement Performer"
+      name: "Tom Stephens"
+      person_id: "pbp-tomstephens"
+      character: "Mr. Thompson/Policeman 1/Drunk Two/Man with Socks/London Policeman/Voice Three"
+    - role: "Replacement Performer"
+      name: "Keren Dukes"
+      person_id: "63544"
+      character: "No. 37/Lady in Street/Information/Punk Girl/Voice Five"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-09-14"
@@ -814,11 +1111,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -858,8 +1153,9 @@ The Broadway production debuted at the Ethel Barrymore Theatre on 5 October 2014
 | --- | --- |
 | Opened | 2014-10-05 |
 | Previewed from | 2014-09-10 |
+| Previews | unknown |
 | Closed | 2016-09-04 |
-| Performances | unknown |
+| Performances | 800 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
@@ -875,8 +1171,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Christopher | Taylor Trensch |
 | Christopher | Alex Sharp |
+| Christopher [at certain performances] | Taylor Trensch |
 | Ed | Ian Barford |
 | Ensemble | Stephanie Roth Haberle |
+| Ensemble | Tim Wright |
 | Ensemble | Timothy Wright |
 | Ensemble | Tom Patrick Stephens |
 | Ensemble | David Manis |
@@ -885,15 +1183,40 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mercedes Herrero |
 | Ensemble | Ben Horner |
 | Ensemble | Richard Hollis |
+| Ensemble | Tom Stephens |
 | Judy | Enid Graham |
+| Mr. Thompson/Policeman 1/Drunk Two/Man with Socks/London Policeman/Voice Three | Ben Horner |
 | Mrs. Alexander | Helen Carey |
+| Mrs. Alexander/Posh Woman/Voice Six | Helen Carey |
+| Mrs. Shears/Mrs. Gascoyne/Woman on Train/Shopkeeper/Voice One | Mercedes Herrero |
+| No. 37/Lady in Street/Information/Punk Girl/Voice Five | Jocelyn Bioh |
+| Reverend Peters/Uncle Terry/Station Policeman/Station Guard/Voice Four | David Manis |
+| Roger Shears/Duty Sergeant/Mr. Wise/Man behind Counter/Drunk One/Voice Two | Richard Hollis |
 | Siobhan | Francesca Faridany |
+| Unnamed role | Andrew Long |
+| Unnamed role | Benjamin Wheelwright |
+| Unnamed role | Rosie Benton |
+| Unnamed role | Nancy Robinette |
+| Unnamed role | Tyler Lea |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ed; Reverend Peters/Uncle Terry/Station Policeman/Station Guard/Voice Four | Tim Wright | Understudy/Swing |
+| Mr. Thompson/Policeman 1/Drunk Two/Man with Socks/London Policeman/Voice Three; Roger Shears/Duty Sergeant/Mr. Wise/Man behind Counter/Drunk One/Voice Two | Tom Stephens | Understudy/Swing |
+| Mrs. Shears/Mrs. Gascoyne/Woman on Train/Shopkeeper/Voice One; No. 37/Lady in Street/Information/Punk Girl/Voice Five | Keren Dukes | Understudy/Swing |
+| Siobhan; Judy; Mrs. Alexander/Posh Woman/Voice Six | Stephanie Roth Haberle | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; No. 37/Lady in Street/Information/Punk Girl/Voice Five; Siobhan/Mrs. Shears/Mrs. Gascoyne/Woman on Train/Shopkeeper/Voice One | Tiffany Rachelle Stewart | Replacement Performer |
+| Mr. Thompson/Policeman 1/Drunk Two/Man with Socks/London Policeman/Voice Three | Tom Stephens | Replacement Performer |
+| No. 37/Lady in Street/Information/Punk Girl/Voice Five | Keren Dukes | Replacement Performer |
 
 ## Music
 
@@ -903,12 +1226,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Hannah Ryan |
+| Associate Choreographer | Lorin Latarro, Yasmine Lee |
+| Associate Director (UK) | Katy Rudd |
+| Associate Director (US) | Benjamin Endsley Klein |
+| Choreography | Scott Graham, Steven Hoggett |
+| Director | Marianne Elliott |
+| Recast Fight Choreography | Scott Graham, Steven Hoggett |
 | director | Marianne Elliott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Set Designer | Paul Weimer |
+| Associate Sound Designer | Joanna Lynne Staub |
+| Associate Video Designer | Shawn Duan |
+| Hair and Wig Design | David Brian Brown |
+| Lighting Design | Paule Constable |
+| Scenic and Costume Design | Bunny Christie |
+| Sound Design | Autograph, Ian Dickinson |
+| UK Associate Costume Designer | Lydia Crimp |
+| UK Associate Lighting Designer | Rob Casey |
+| US Associate Costume Designer | China Lee |
+| US Associate Lighting Designer | Gina Scherr |
 | designer | Bunny Christie |
 | lighting designer | Paule Constable |
 | video designer | Finn Ross |
@@ -917,6 +1258,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Associate Producer | Franki De La Vega, Kevin Emrick |
+| Casting | Cindy Tolan, Daniel Swee |
+| Company Manager | Elizabeth M Talmadge, Lisa Jaeger, Lizbeth Cone |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Christine Olver, Kelly Guiod, Susanne Tighe |
+| Producer | Bob Boyett, Chris Harper, Glass Half Full Productions, Jon B Platt, Just+For+Laughs+Theatricals, NT Productions, Nick Starr, Prime Number Group, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Stuart Thompson, The Shubert Organization, Tim Levy, Triple Play Broadway, Warner Brothers Theatre Ventures |
+| Producer (2) | Prime Number Group |
 | associate producer | Franki De La Vega |
 | casting | Cindy Tolan |
 | general manager | Bespoke Theatricals |
@@ -925,7 +1275,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Emily Hayes, Luke Anderson |
+| Production Stage Manager | Kristen Harris |
+| Stage Manager | Glynn David Turner |
 
 ## Orchestra
 
@@ -938,6 +1292,18 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | Lydia DesRoche |
+| Based on the novel by | Mark Haddon |
+| Dance Captain | Tim Wright |
+| Fight Captain | Tom Stephens |
+| Music | Adrian Sutton |
+| NT Productions | Ros Brooke-Taylor, Stephen Rebbeck |
+| Original Production | National Theatre |
+| Playwright | Simon Stephens |
+| Production Management | Aurora Productions |
+| Support for the work of the National Theatre in the United States is led by | American Associates of the National Theatre |
+| Video Design | Finn Ross |
+| Voice and Dialect Coach | Ben Furey |
 | adaptor | Simon Stephens |
 | movement | Steven Hoggett |
 | music | Adrian Sutton |
@@ -991,12 +1357,9 @@ In a short scene after the curtain call, Christopher reappears to brilliantly so
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

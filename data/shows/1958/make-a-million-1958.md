@@ -156,12 +156,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bradford; Reardon"
+      performer: "Ed Crowley"
+      person_id: "26546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernie Leeds"
+      performer: "William Hickey"
+      person_id: "110852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Howard Freeman"
+      person_id: "47408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Fairbanks"
+      performer: "Ty Perry"
+      person_id: "pbp-typerry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Welch"
+      person_id: "17136"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Jerome Chodorov"
+      person_id: "54786"
+    - department: "direction"
+      role: "Staging"
       name: "Jerome Chodorov"
       person_id: "54786"
     - department: "design"
@@ -172,15 +211,39 @@ people:
       role: "lighting designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "producer"
       name: "Joel Spector"
       person_id: "56619"
+    - role: "Producer"
+      name: "Joel Spector"
+      person_id: "56619"
+    - role: "Producer"
+      name: "Sylvia Harris"
+      person_id: "102658"
   crew:
     - role: "stage manager"
       name: "Bruce Laffey"
       person_id: "13201"
     - role: "assistant stage manager"
+      name: "Edgar Hess"
+      person_id: "26912"
+    - role: "Production Stage Manager"
+      name: "Bruce Laffey"
+      person_id: "13201"
+    - role: "Stage Manager"
       name: "Edgar Hess"
       person_id: "26912"
   orchestra: []
@@ -246,6 +309,7 @@ sources:
 | --- | --- |
 | Opened | 1958-10-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-07-18 |
 | Performances | 308 |
 | Intermissions | 0 |
@@ -261,14 +325,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bernie Leeds | William Hickey |
 | Bernie Leeds | Bill Hickey |
 | Betty Phillips | Joy Harmon |
 | Bradford | Ed Crowley |
+| Bradford; Reardon | Ed Crowley |
 | Claire Manning | Neva Patterson |
 | Ferris | Richard Blair |
 | General Potter | Donald Wilson |
 | George Winters | Charles Welch |
 | Harold Fairbanks | "i" Ty Perry |
+| Harold Fairbanks | Ty Perry |
 | Henry Whipple | Hoke Howell |
 | Howard Conklin | Donald Marye |
 | Juliano | Guy Perone |
@@ -279,12 +346,18 @@ No pre-Broadway engagement recorded.
 | Mrs. Winters | Barbara Barkley |
 | Reeves | Dennis Richards |
 | Sid Gray | Sam Levene |
+| Unnamed role | Charles Welch |
+| Unnamed role | Howard Freeman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -294,12 +367,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jerome Chodorov |
 | director (staging) | Jerome Chodorov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | costume designer | Ann Roth |
 | lighting designer | Paul Morrison |
 
@@ -307,6 +384,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Essex |
+| General Manager | Paul Vroom |
+| Press Representative | David Lipsky, Phillip Bloom |
+| Producer | Joel Spector, Sylvia Harris |
 | company manager | Harry Essex |
 | general manager | Paul Vroom |
 | press representative | David Lipsky |
@@ -316,6 +397,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bruce Laffey |
+| Stage Manager | Edgar Hess |
 | assistant stage manager | Edgar Hess |
 | stage manager | Bruce Laffey |
 
@@ -327,6 +410,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Carroll Moore, Norman Barasch |
 | playwright | Carroll Moore |
 
 ## Box Office

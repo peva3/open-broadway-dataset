@@ -13,8 +13,8 @@ dates:
   opening: "2015-10-29"
   closing: "2016-01-03"
 counts:
-  previews: null
-  performances: 0
+  previews: 30
+  performances: 75
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -107,7 +107,66 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Thérèse Raquin"
+      performer: "Keira Knightley"
+      person_id: "62952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Camille Raquin"
+      performer: "Gabriel Ebert"
+      person_id: "37432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Superintendent Michaud"
+      performer: "David Patrick Kelly"
+      person_id: "22122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsieur Grivet"
+      performer: "Jeff Still"
+      person_id: "54229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sara Topham"
+      person_id: "98672"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Madame Raquin"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurent; Camille Raquin"
+      performer: "Alex Mickiewicz"
+      person_id: "2523"
+      covers: null
+      start: null
+      end: null
+    - character: "Thérèse Raquin; Suzanne"
+      performer: "Sara Topham"
+      person_id: "98672"
+      covers: null
+      start: null
+      end: null
+    - character: "Superintendent Michaud; Monsieur Grivet"
+      performer: "Ray Virta"
+      person_id: "91643"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -131,6 +190,50 @@ people:
       role: "producer (artistic director, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Evan Cabnet"
+      person_id: "32698"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Danya Taymor"
+      person_id: "pbp-danyataymor"
+    - department: "direction"
+      role: "Associate Managing Director"
+      name: "Steve Dow"
+      person_id: "101508"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J David Brimmer"
+      person_id: "49359"
+    - department: "direction"
+      role: "Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Director of Marketing & Audience Development"
+      name: "Robert Sweibel"
+      person_id: "pbp-robertsweibel"
+    - department: "direction"
+      role: "Artistic Director, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Managing Director, Roundabout Theatre Company"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "costume design"
       name: "Jane Greenwood"
@@ -147,6 +250,50 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Keith Parham"
+      person_id: "63009"
+    - department: "design"
+      role: "Sound Design and Original Compositions"
+      name: "Josh Schmidt"
+      person_id: "60326"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Jason Lajka"
+      person_id: "pbp-jasonlajka"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daniel Urie"
+      person_id: "pbp-danielurie"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Ben Truppin-Brown"
+      person_id: "pbp-bentruppinbrown"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Kristin Isola"
+      person_id: "pbp-kristinisola"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -154,9 +301,28 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Stage Manager"
+      name: "Jeffrey Rodriguez"
+      person_id: "pbp-jeffreyrodriguez"
+    - role: "Production Stage Manager"
+      name: "Jeffrey Rodriguez"
+      person_id: "pbp-jeffreyrodriguez"
+    - role: "Stage Manager"
+      name: "Amanda Michaels"
+      person_id: "4190"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jessica Cummings"
+      person_id: "55157"
+      character: "Ensemble; Suzanne; Thérèse Raquin"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-10-04"
@@ -271,12 +437,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -306,8 +469,9 @@ sources:
 | --- | --- |
 | Opened | 2015-10-29 |
 | Previewed from | 2015-10-01 |
+| Previews | 30 |
 | Closed | 2016-01-03 |
-| Performances | unknown |
+| Performances | 75 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -322,22 +486,38 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Camille | Gabriel Ebert |
+| Camille Raquin | Gabriel Ebert |
 | Ensemble | Alex Mickiewicz |
 | Ensemble | Glynis Bell |
 | Ensemble | Ray Virta |
+| Ensemble | Sara Topham |
 | Ensemble | Sarah Topham |
 | Grivet | Jeff Still |
 | Laurent | Matt Ryan |
 | Madame Raquin | Judith Light |
 | Michaud | David Patrick Kelly |
+| Monsieur Grivet | Jeff Still |
 | Performer | Keira Knightley |
+| Superintendent Michaud | David Patrick Kelly |
 | Suzanne | Mary Wiseman |
+| Thérèse Raquin | Keira Knightley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Laurent; Camille Raquin | Alex Mickiewicz | Understudy/Swing |
+| Madame Raquin | Glynis Bell | Understudy/Swing |
+| Superintendent Michaud; Monsieur Grivet | Ray Virta | Understudy/Swing |
+| Thérèse Raquin; Suzanne | Sara Topham | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Suzanne; Thérèse Raquin | Jessica Cummings | Replacement Performer |
 
 ## Music
 
@@ -347,6 +527,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director | Scott Ellis |
+| Artistic Director, Roundabout Theatre Company | Todd Haimes |
+| Assistant Director | Danya Taymor |
+| Associate Managing Director | Steve Dow |
+| Director | Evan Cabnet |
+| Director of Development | Lynne Gugenheim Gregory |
+| Director of Marketing & Audience Development | Robert Sweibel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Fight Director | J David Brimmer |
+| Founding Director | Gene Feist |
+| Managing Director, Roundabout Theatre Company | Harold Wolpert |
 | director | Evan Cabnet |
 | fight director | J David Brimmer |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
@@ -357,6 +548,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Kristin Isola |
+| Associate Costume Designer | Daniel Urie |
+| Associate Lighting Designer | Travis McHale |
+| Associate Set Designer | Alexis Distler, Jason Lajka |
+| Associate Sound Designer | Ben Truppin-Brown |
+| Costume Design | Jane Greenwood |
+| Hair & Wig Design | Tom Watson |
+| Lighting Design | Keith Parham |
+| Makeup Design | Tommy Kurzman |
+| Sound Design and Original Compositions | Josh Schmidt |
 | costume design | Jane Greenwood |
 | hair and wig designer | Tom Watson |
 | lighting design | Keith Parham |
@@ -366,12 +567,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Roseanna Sharrow |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Jeffrey Rodriguez, Peter Hanson |
+| Stage Manager | Amanda Michaels, Jeffrey Rodriguez |
 
 ## Orchestra
 
@@ -381,6 +593,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel | Emile Zola |
+| Dialect Coach | Kate Wilson |
+| Movement Consultant | Jim Calder |
+| Playwright | Helen Edmundson |
+| Properties Supervisor | Buist Bickley |
+| Set Design | Beowulf Boritt |
+| Technical Supervision | Hudson Theatrical Associates |
 | dialect coach | Kate Wilson |
 | playwright | Helen Edmundson |
 | properties supervisor | Buist Bickley |
@@ -424,14 +643,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

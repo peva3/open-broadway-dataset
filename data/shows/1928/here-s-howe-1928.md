@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-05-01"
-  closing: null
+  closing: "1928-06-30"
 counts:
   previews: null
   performances: 71
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1928-05-01"
-      end: null
+      end: "1928-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -394,6 +394,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Marian Bonnell"
+      person_id: "73185"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -402,8 +409,16 @@ people:
       role: "musical director"
       name: "Paul Lannin"
       person_id: "87772"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Lannin"
+      person_id: "87772"
     - department: "direction"
       role: "choreographer"
+      name: "Sammy Lee"
+      person_id: "98282"
+    - department: "direction"
+      role: "Choreographer"
       name: "Sammy Lee"
       person_id: "98282"
     - department: "design"
@@ -414,8 +429,22 @@ people:
       role: "scenic designer"
       name: "John Wenger"
       person_id: "58811"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
+    - role: "Producer"
+      name: "Alex A Aarons"
+      person_id: "2565"
+    - role: "Producer"
       name: "Vinton Freedley"
       person_id: "107518"
   crew: []
@@ -453,7 +482,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -492,12 +520,13 @@ Here's Howe! is a musical in two acts with music by Roger Wolfe Kahn and Joseph 
 | --- | --- |
 | Opened | 1928-05-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-06-30 |
 | Performances | 71 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -543,6 +572,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kendall Northrop |
 | Ensemble | Lee Stockton |
 | Ensemble | Madeline Janis |
+| Ensemble | Marian Bonnell |
 | Ensemble | Marion Bonnell |
 | Ensemble | Nesha Medwin |
 | Ensemble | Nitza Andre |
@@ -566,22 +596,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Paul Lannin |
 | musical director | Paul Lannin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Sammy Lee |
 | choreographer | Sammy Lee |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Scenic Design | John Wenger |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Wenger |
 
@@ -589,6 +627,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alex A Aarons, Vinton Freedley |
 | producer | Vinton Freedley |
 
 ## Stage Crew
@@ -603,6 +642,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Fred Thompson, Paul Gerard Smith |
+| Lyrics | Irving Caesar |
+| Music | Joseph Meyer, Roger Wolfe Kahn |
 | bookwriter | Paul Gerard Smith |
 
 ## Box Office
@@ -623,7 +665,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

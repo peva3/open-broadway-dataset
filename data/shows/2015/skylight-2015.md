@@ -13,8 +13,8 @@ dates:
   opening: "2015-04-02"
   closing: "2015-06-14"
 counts:
-  previews: null
-  performances: 0
+  previews: 21
+  performances: 85
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -51,14 +51,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Kyra Hollis"
+      performer: "Carey Mulligan"
+      person_id: "14201"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Kyra Hollis"
+      performer: "Ryman Sneed"
+      person_id: "pbp-rymansneed"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Sergeant"
+      performer: "David Andrew Macdonald"
+      person_id: "21496"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward Sergeant"
+      performer: "Stephen James Anthony"
+      person_id: "101299"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Paul Englishby"
+      person_id: "87587"
     - department: "direction"
       role: "director"
       name: "Stephen Daldry"
       person_id: "101237"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Daldry"
+      person_id: "101237"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Justin Martin"
+      person_id: "pbp-justinmartin"
     - department: "design"
       role: "set and costume design"
       name: "Bob Crowley"
@@ -71,6 +108,34 @@ people:
       role: "sound design"
       name: "Paul Arditti"
       person_id: "87427"
+    - department: "design"
+      role: "Set and Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Rosalind Coombes"
+      person_id: "95974"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Cubbage"
+      person_id: "98709"
   producers:
     - role: "producer"
       name: "Stuart Thompson"
@@ -78,7 +143,82 @@ people:
     - role: "executive producer"
       name: "Sue Wagner"
       person_id: "101953"
-  crew: []
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "William Berlind"
+      person_id: "pbp-williamberlind"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Catherine Adler"
+      person_id: "pbp-catherineadler"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Heni Koenigsberg"
+      person_id: "pbp-henikoenigsberg"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "True Love Productions"
+      person_id: "pbp-trueloveproductions"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Carlos Arana"
+      person_id: "pbp-carlosarana"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -292,11 +432,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -335,8 +472,9 @@ Skylight is a play by British dramatist David Hare. The play premiered in the We
 | --- | --- |
 | Opened | 2015-04-02 |
 | Previewed from | 2015-03-13 |
+| Previews | 21 |
 | Closed | 2015-06-14 |
-| Performances | unknown |
+| Performances | 85 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -352,28 +490,48 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Edward Sergeant | Matthew Beard |
 | Krya Hollis | Carey Mulligan |
+| Kyra Hollis | Carey Mulligan |
 | Tom Sergeant | Bill Nighy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edward Sergeant | Stephen James Anthony | Understudy/Swing |
+| Kyra Hollis | Ryman Sneed | Understudy/Swing |
+| Tom Sergeant | David Andrew Macdonald | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Paul Englishby |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Justin Martin |
+| Director | Stephen Daldry |
 | director | Stephen Daldry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sarah Cubbage |
+| Associate Lighting Designer | Jake DeGroot |
+| Associate Scenic Designer | Rosalind Coombes |
+| Associate Sound Designer | Tony Smolenski IV |
+| Lighting Design | Natasha Katz |
+| Set and Costume Design | Bob Crowley |
+| Sound Design | Paul Arditti |
 | lighting design | Natasha Katz |
 | set and costume design | Bob Crowley |
 | sound design | Paul Arditti |
@@ -382,12 +540,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Mike McLinden |
+| Casting | Jim Carnahan |
+| Company Manager | David Van+Zyll+de+Jong |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Representative | Alex Hawkins, Amanda Kaus, Juliana Hannett, Philip Rinaldi |
+| Producer | Carlos Arana, Catherine Adler, David Mirvish, Eli Bush, Heni Koenigsberg, Jay Alix &amp; Una Jackman, Jon B Platt, Robert Fox, Roger Berlind, Roy Furman, Scott M. Delman, Scott Rudin, Spring Sirkin, Stephanie P McClelland, Stuart Thompson, The Araca Group, The Shubert Organization, True Love Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Stuart Thompson |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | William Joseph Barnes |
+| Stage Manager | Laurie Goldfeder |
 
 ## Orchestra
 
@@ -400,6 +570,9 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Joey+Parnes+Productions |
+| Playwright | David Hare |
+| Vocal Coach | Kate Wilson |
 | original music | Paul Englishby |
 | playwright | David Hare |
 
@@ -446,13 +619,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

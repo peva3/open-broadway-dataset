@@ -9,12 +9,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-03-12"
   opening: "2010-04-04"
   closing: "2010-08-15"
 counts:
-  previews: null
-  performances: 0
+  previews: 25
+  performances: 153
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -114,12 +114,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Diana; Maggie"
+      performer: "Jessie Austrian"
+      person_id: "55222"
+      covers: null
+      start: null
+      end: null
+    - character: "Saunders; Tito Merelli"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Julia; Maria"
+      performer: "Donna English"
+      person_id: "24444"
+      covers: null
+      start: null
+      end: null
+    - character: "Bellhop; Max"
+      performer: "Brian Sears"
+      person_id: "12948"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical supervisor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Patrick Vaccariello"
       person_id: "87266"
     - department: "direction"
@@ -130,6 +158,14 @@ people:
       role: "director"
       name: "Stanley Tucci"
       person_id: "100968"
+    - department: "direction"
+      role: "Director"
+      name: "Stanley Tucci"
+      person_id: "100968"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kristin McLaughlin"
+      person_id: "64162"
     - department: "design"
       role: "associate lighting designer"
       name: "Aaron Spivey"
@@ -170,6 +206,46 @@ people:
       role: "associate costume designer"
       name: "Sarah Sophia Lidz"
       person_id: "98805"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Wig & Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Sophia Lidz"
+      person_id: "98805"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Keith Caggiano"
+      person_id: "62966"
   producers:
     - role: "executive producer"
       name: "Amanda Watkins"
@@ -180,6 +256,30 @@ people:
     - role: "producer (in association with)"
       name: "Spring Sirkin"
       person_id: "100712"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Producer"
+      name: "Rodney Rigby"
+      person_id: "95318"
+    - role: "Producer"
+      name: "Olympus Theatricals"
+      person_id: "86056"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Executive Producer"
+      name: "Amanda Watkins"
+      person_id: "4206"
   crew:
     - role: "production stage manager"
       name: "David O'Brien"
@@ -191,6 +291,12 @@ people:
       name: "Kelly Glasgow"
       person_id: "63085"
     - role: "stage manager"
+      name: "Rachel Wolff"
+      person_id: "90886"
+    - role: "Production Stage Manager"
+      name: "David O'Brien"
+      person_id: "22110"
+    - role: "Stage Manager"
       name: "Rachel Wolff"
       person_id: "90886"
   orchestra: []
@@ -383,11 +489,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -425,9 +528,10 @@ Lend Me a Tenor is a comedy by Ken Ludwig.  The play was produced on both the We
 | Field | Value |
 | --- | --- |
 | Opened | 2010-04-04 |
-| Previewed from | — |
+| Previewed from | 2010-03-12 |
+| Previews | 25 |
 | Closed | 2010-08-15 |
-| Performances | unknown |
+| Performances | 153 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
@@ -458,18 +562,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bellhop; Max | Brian Sears | Understudy/Swing |
+| Diana; Maggie | Jessie Austrian | Understudy/Swing |
+| Julia; Maria | Donna English | Understudy/Swing |
+| Saunders; Tito Merelli | Tony Carlin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Patrick Vaccariello |
 | musical supervisor | Patrick Vaccariello |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kristin McLaughlin |
+| Director | Stanley Tucci |
 | assistant director | Kristin McLaughlin |
 | director | Stanley Tucci |
 
@@ -477,6 +593,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Sarah Sophia Lidz |
+| Associate Lighting Designer | Aaron Spivey |
+| Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Designer | Keith Caggiano |
+| Costume Design | Martin Pakledinaz |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Joe Dulude II |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Peter Hylenski |
+| Wig & Hair Design | Paul Huntley |
 | associate costume designer | Sarah Sophia Lidz |
 | associate lighting designer | Aaron Spivey |
 | associate scenic designer | Kacie Hultgren |
@@ -492,6 +618,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | David Turner |
+| Casting | David Caparelliotis, Melcap Casting |
+| Company Manager | Adam J Miller |
+| Executive Producer | Amanda Watkins |
+| Internet Marketing | The Araca Group |
+| Marketing | Type A Marketing |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Emily Meagher, Jackie Green |
+| Producer | Broadway+Across+America, Carl Moellenberg, Olympus Theatricals, Rodney Rigby, Stuart Thompson, The Araca Group, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | casting | Melcap Casting |
 | company manager | Adam J Miller |
@@ -507,6 +642,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David O'Brien |
+| Stage Manager | Rachel Wolff |
 | production manager | Juniper Street Productions |
 | production stage manager | David O'Brien |
 | stage manager | Rachel Wolff |
@@ -520,6 +657,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Author | Ken Ludwig |
+| Dialect Coach | Stephen Gabis |
+| General Management | Stuart Thompson Productions |
+| Photographer | Joan Marcus |
+| Produced in Association with | Jamie deRoy, Lisa Cartwright, Richard Winkler, Spring Sirkin, Wendy Federman, Zeilinger Productions |
+| Production Management | Juniper Street Productions, Kevin Broomell |
 | dialect coach | Stephen Gabis |
 | playwright | Ken Ludwig |
 | production photographer | Joan Marcus |
@@ -564,13 +707,9 @@ The play takes place in 1934, in a hotel suite in Cleveland, Ohio. The two-room 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

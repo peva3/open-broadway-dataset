@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1955-05-04"
-  closing: null
+  closing: "1955-05-15"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1955-05-04"
-      end: null
+      end: "1955-05-15"
       note: null
   pre_broadway:
     flagged: false
@@ -289,6 +289,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lt. Joseph Cable, U.S.M.C."
+      performer: "Herbert Banke"
+      person_id: "46523"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -309,10 +316,22 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frederick Dvonch"
+      person_id: "36905"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Atkin"
       person_id: "15912"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Atkin"
+      person_id: "99413"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -321,10 +340,21 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew:
     - role: "production stage manager"
       name: "Bernard Gersten"
@@ -332,672 +362,28 @@ people:
     - role: "stage manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "Production Stage Manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Stage Manager"
+      name: "Richard Blofson"
+      person_id: "92533"
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2008-03-02"
-  last_week: "2010-08-22"
-  weeks: 130
-  total_gross: 96488869
-  total_attendance: 965647
-  total_performances: 996
-  average_ticket: 99.92
-  average_capacity_pct: 89.8
-  best_week: "2009-01-11"
-  best_week_gross: 950130
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2008-03-02"
-      gross: 154065
-      attendance: 1999
-      capacity_pct: 95.1
-      performances: 0
-    - week: "2008-03-09"
-      gross: 535671
-      attendance: 7575
-      capacity_pct: 90.96
-      performances: 0
-    - week: "2008-03-16"
-      gross: 579322
-      attendance: 8106
-      capacity_pct: 97.33
-      performances: 0
-    - week: "2008-03-23"
-      gross: 551704
-      attendance: 7903
-      capacity_pct: 95.0
-      performances: 0
-    - week: "2008-03-30"
-      gross: 528077
-      attendance: 7821
-      capacity_pct: 93.91
-      performances: 0
-    - week: "2008-04-06"
-      gross: 578037
-      attendance: 7361
-      capacity_pct: 88.39
-      performances: 5
-    - week: "2008-04-13"
-      gross: 706979
-      attendance: 7950
-      capacity_pct: 95.46
-      performances: 8
-    - week: "2008-04-20"
-      gross: 744929
-      attendance: 8185
-      capacity_pct: 98.28
-      performances: 8
-    - week: "2008-04-27"
-      gross: 738433
-      attendance: 8213
-      capacity_pct: 98.62
-      performances: 8
-    - week: "2008-05-04"
-      gross: 748618
-      attendance: 8235
-      capacity_pct: 98.88
-      performances: 8
-    - week: "2008-05-11"
-      gross: 725485
-      attendance: 8059
-      capacity_pct: 96.77
-      performances: 8
-    - week: "2008-05-18"
-      gross: 704978
-      attendance: 8108
-      capacity_pct: 97.36
-      performances: 8
-    - week: "2008-05-25"
-      gross: 753648
-      attendance: 8110
-      capacity_pct: 97.38
-      performances: 8
-    - week: "2008-06-01"
-      gross: 767639
-      attendance: 8115
-      capacity_pct: 97.44
-      performances: 8
-    - week: "2008-06-08"
-      gross: 763341
-      attendance: 8134
-      capacity_pct: 97.67
-      performances: 8
-    - week: "2008-06-15"
-      gross: 785862
-      attendance: 8224
-      capacity_pct: 98.75
-      performances: 8
-    - week: "2008-06-22"
-      gross: 811173
-      attendance: 8294
-      capacity_pct: 99.59
-      performances: 8
-    - week: "2008-06-29"
-      gross: 858729
-      attendance: 8299
-      capacity_pct: 99.65
-      performances: 8
-    - week: "2008-07-06"
-      gross: 874602
-      attendance: 8304
-      capacity_pct: 99.71
-      performances: 8
-    - week: "2008-07-13"
-      gross: 883096
-      attendance: 8298
-      capacity_pct: 99.64
-      performances: 8
-    - week: "2008-07-20"
-      gross: 899258
-      attendance: 8299
-      capacity_pct: 99.65
-      performances: 8
-    - week: "2008-07-27"
-      gross: 905905
-      attendance: 8315
-      capacity_pct: 99.84
-      performances: 8
-    - week: "2008-08-03"
-      gross: 910864
-      attendance: 8284
-      capacity_pct: 99.47
-      performances: 8
-    - week: "2008-08-10"
-      gross: 904316
-      attendance: 8316
-      capacity_pct: 99.86
-      performances: 8
-    - week: "2008-08-17"
-      gross: 919658
-      attendance: 8312
-      capacity_pct: 99.81
-      performances: 8
-    - week: "2008-08-24"
-      gross: 909164
-      attendance: 8320
-      capacity_pct: 99.9
-      performances: 8
-    - week: "2008-08-31"
-      gross: 922096
-      attendance: 8327
-      capacity_pct: 99.99
-      performances: 8
-    - week: "2008-09-07"
-      gross: 919818
-      attendance: 8311
-      capacity_pct: 99.8
-      performances: 8
-    - week: "2008-09-14"
-      gross: 907972
-      attendance: 8320
-      capacity_pct: 99.9
-      performances: 8
-    - week: "2008-09-21"
-      gross: 913774
-      attendance: 8311
-      capacity_pct: 99.8
-      performances: 8
-    - week: "2008-09-28"
-      gross: 921833
-      attendance: 8310
-      capacity_pct: 99.78
-      performances: 8
-    - week: "2008-10-05"
-      gross: 917533
-      attendance: 8296
-      capacity_pct: 99.62
-      performances: 8
-    - week: "2008-10-12"
-      gross: 927306
-      attendance: 8302
-      capacity_pct: 99.69
-      performances: 8
-    - week: "2008-10-19"
-      gross: 923928
-      attendance: 8309
-      capacity_pct: 99.77
-      performances: 8
-    - week: "2008-10-26"
-      gross: 920904
-      attendance: 8313
-      capacity_pct: 99.82
-      performances: 8
-    - week: "2008-11-02"
-      gross: 920519
-      attendance: 8296
-      capacity_pct: 99.62
-      performances: 8
-    - week: "2008-11-09"
-      gross: 920876
-      attendance: 8295
-      capacity_pct: 99.6
-      performances: 8
-    - week: "2008-11-16"
-      gross: 914515
-      attendance: 8278
-      capacity_pct: 99.4
-      performances: 8
-    - week: "2008-11-23"
-      gross: 907702
-      attendance: 8312
-      capacity_pct: 99.81
-      performances: 8
-    - week: "2008-11-30"
-      gross: 938779
-      attendance: 8318
-      capacity_pct: 99.88
-      performances: 8
-    - week: "2008-12-07"
-      gross: 905508
-      attendance: 8280
-      capacity_pct: 99.42
-      performances: 8
-    - week: "2008-12-14"
-      gross: 926002
-      attendance: 8308
-      capacity_pct: 99.76
-      performances: 8
-    - week: "2008-12-21"
-      gross: 922124
-      attendance: 8251
-      capacity_pct: 99.08
-      performances: 8
-    - week: "2008-12-28"
-      gross: 943208
-      attendance: 8324
-      capacity_pct: 99.95
-      performances: 8
-    - week: "2009-01-04"
-      gross: 940747
-      attendance: 8318
-      capacity_pct: 99.88
-      performances: 8
-    - week: "2009-01-11"
-      gross: 950130
-      attendance: 8315
-      capacity_pct: 99.84
-      performances: 8
-    - week: "2009-01-18"
-      gross: 928947
-      attendance: 8173
-      capacity_pct: 98.14
-      performances: 8
-    - week: "2009-01-25"
-      gross: 871715
-      attendance: 7808
-      capacity_pct: 93.76
-      performances: 8
-    - week: "2009-02-01"
-      gross: 856605
-      attendance: 7482
-      capacity_pct: 89.84
-      performances: 8
-    - week: "2009-02-08"
-      gross: 798900
-      attendance: 7049
-      capacity_pct: 84.64
-      performances: 8
-    - week: "2009-02-15"
-      gross: 810535
-      attendance: 7184
-      capacity_pct: 86.26
-      performances: 8
-    - week: "2009-02-22"
-      gross: 921580
-      attendance: 8162
-      capacity_pct: 98.01
-      performances: 8
-    - week: "2009-03-01"
-      gross: 817550
-      attendance: 7337
-      capacity_pct: 88.1
-      performances: 8
-    - week: "2009-03-08"
-      gross: 823607
-      attendance: 7441
-      capacity_pct: 89.35
-      performances: 8
-    - week: "2009-03-15"
-      gross: 813402
-      attendance: 7385
-      capacity_pct: 88.68
-      performances: 8
-    - week: "2009-03-22"
-      gross: 889051
-      attendance: 8168
-      capacity_pct: 98.08
-      performances: 8
-    - week: "2009-03-29"
-      gross: 882694
-      attendance: 8032
-      capacity_pct: 96.45
-      performances: 8
-    - week: "2009-04-05"
-      gross: 829112
-      attendance: 7514
-      capacity_pct: 90.23
-      performances: 8
-    - week: "2009-04-12"
-      gross: 874820
-      attendance: 7908
-      capacity_pct: 94.96
-      performances: 8
-    - week: "2009-04-19"
-      gross: 906795
-      attendance: 8108
-      capacity_pct: 97.36
-      performances: 8
-    - week: "2009-04-26"
-      gross: 842947
-      attendance: 7573
-      capacity_pct: 90.93
-      performances: 8
-    - week: "2009-05-03"
-      gross: 820656
-      attendance: 7392
-      capacity_pct: 88.76
-      performances: 8
-    - week: "2009-05-10"
-      gross: 856924
-      attendance: 7703
-      capacity_pct: 92.5
-      performances: 8
-    - week: "2009-05-17"
-      gross: 872028
-      attendance: 7936
-      capacity_pct: 95.29
-      performances: 8
-    - week: "2009-05-24"
-      gross: 869244
-      attendance: 7964
-      capacity_pct: 95.63
-      performances: 8
-    - week: "2009-05-31"
-      gross: 784560
-      attendance: 7093
-      capacity_pct: 85.17
-      performances: 8
-    - week: "2009-06-07"
-      gross: 812945
-      attendance: 7376
-      capacity_pct: 88.57
-      performances: 8
-    - week: "2009-06-14"
-      gross: 816098
-      attendance: 7469
-      capacity_pct: 89.69
-      performances: 8
-    - week: "2009-06-21"
-      gross: 868240
-      attendance: 8103
-      capacity_pct: 97.3
-      performances: 8
-    - week: "2009-06-28"
-      gross: 888140
-      attendance: 8255
-      capacity_pct: 99.12
-      performances: 8
-    - week: "2009-07-05"
-      gross: 745970
-      attendance: 7519
-      capacity_pct: 90.29
-      performances: 8
-    - week: "2009-07-12"
-      gross: 817716
-      attendance: 7917
-      capacity_pct: 95.06
-      performances: 8
-    - week: "2009-07-19"
-      gross: 802183
-      attendance: 7801
-      capacity_pct: 93.67
-      performances: 8
-    - week: "2009-07-26"
-      gross: 806680
-      attendance: 7948
-      capacity_pct: 95.44
-      performances: 8
-    - week: "2009-08-02"
-      gross: 803356
-      attendance: 7875
-      capacity_pct: 94.56
-      performances: 8
-    - week: "2009-08-09"
-      gross: 840955
-      attendance: 8190
-      capacity_pct: 98.34
-      performances: 8
-    - week: "2009-08-16"
-      gross: 815233
-      attendance: 7797
-      capacity_pct: 93.62
-      performances: 8
-    - week: "2009-08-23"
-      gross: 781930
-      attendance: 7554
-      capacity_pct: 90.71
-      performances: 8
-    - week: "2009-08-30"
-      gross: 702306
-      attendance: 6969
-      capacity_pct: 83.68
-      performances: 8
-    - week: "2009-09-06"
-      gross: 765124
-      attendance: 7411
-      capacity_pct: 88.99
-      performances: 8
-    - week: "2009-09-13"
-      gross: 623833
-      attendance: 6094
-      capacity_pct: 73.17
-      performances: 8
-    - week: "2009-09-20"
-      gross: 646966
-      attendance: 6695
-      capacity_pct: 80.39
-      performances: 8
-    - week: "2009-09-27"
-      gross: 703758
-      attendance: 6950
-      capacity_pct: 83.45
-      performances: 8
-    - week: "2009-10-04"
-      gross: 710499
-      attendance: 7023
-      capacity_pct: 84.33
-      performances: 8
-    - week: "2009-10-11"
-      gross: 776735
-      attendance: 7493
-      capacity_pct: 89.97
-      performances: 8
-    - week: "2009-10-18"
-      gross: 798463
-      attendance: 7756
-      capacity_pct: 93.13
-      performances: 8
-    - week: "2009-10-25"
-      gross: 784183
-      attendance: 7653
-      capacity_pct: 91.89
-      performances: 8
-    - week: "2009-11-01"
-      gross: 609001
-      attendance: 6154
-      capacity_pct: 73.9
-      performances: 8
-    - week: "2009-11-08"
-      gross: 704615
-      attendance: 7026
-      capacity_pct: 84.37
-      performances: 8
-    - week: "2009-11-15"
-      gross: 713666
-      attendance: 7036
-      capacity_pct: 84.49
-      performances: 8
-    - week: "2009-11-22"
-      gross: 651648
-      attendance: 6512
-      capacity_pct: 78.19
-      performances: 8
-    - week: "2009-11-29"
-      gross: 805444
-      attendance: 7580
-      capacity_pct: 91.02
-      performances: 8
-    - week: "2009-12-06"
-      gross: 712430
-      attendance: 6707
-      capacity_pct: 80.54
-      performances: 8
-    - week: "2009-12-13"
-      gross: 724151
-      attendance: 6895
-      capacity_pct: 82.79
-      performances: 8
-    - week: "2009-12-20"
-      gross: 598560
-      attendance: 5842
-      capacity_pct: 70.15
-      performances: 8
-    - week: "2009-12-27"
-      gross: 764658
-      attendance: 7042
-      capacity_pct: 84.56
-      performances: 8
-    - week: "2010-01-03"
-      gross: 865225
-      attendance: 7769
-      capacity_pct: 93.29
-      performances: 8
-    - week: "2010-01-10"
-      gross: 603983
-      attendance: 6350
-      capacity_pct: 76.25
-      performances: 8
-    - week: "2010-01-17"
-      gross: 645498
-      attendance: 6901
-      capacity_pct: 82.87
-      performances: 8
-    - week: "2010-01-24"
-      gross: 582601
-      attendance: 6269
-      capacity_pct: 75.28
-      performances: 8
-    - week: "2010-01-31"
-      gross: 541860
-      attendance: 5768
-      capacity_pct: 69.26
-      performances: 8
-    - week: "2010-02-07"
-      gross: 443995
-      attendance: 4889
-      capacity_pct: 58.71
-      performances: 8
-    - week: "2010-02-14"
-      gross: 516653
-      attendance: 5441
-      capacity_pct: 65.33
-      performances: 8
-    - week: "2010-02-21"
-      gross: 623420
-      attendance: 6701
-      capacity_pct: 80.46
-      performances: 8
-    - week: "2010-02-28"
-      gross: 399741
-      attendance: 4314
-      capacity_pct: 51.8
-      performances: 8
-    - week: "2010-03-07"
-      gross: 430278
-      attendance: 5041
-      capacity_pct: 60.53
-      performances: 8
-    - week: "2010-03-14"
-      gross: 575662
-      attendance: 6754
-      capacity_pct: 81.1
-      performances: 8
-    - week: "2010-03-21"
-      gross: 528578
-      attendance: 6242
-      capacity_pct: 74.95
-      performances: 8
-    - week: "2010-03-28"
-      gross: 541568
-      attendance: 6520
-      capacity_pct: 78.29
-      performances: 8
-    - week: "2010-04-04"
-      gross: 644714
-      attendance: 7421
-      capacity_pct: 89.11
-      performances: 8
-    - week: "2010-04-11"
-      gross: 626776
-      attendance: 6536
-      capacity_pct: 78.48
-      performances: 8
-    - week: "2010-04-18"
-      gross: 558644
-      attendance: 6451
-      capacity_pct: 77.46
-      performances: 8
-    - week: "2010-04-25"
-      gross: 598348
-      attendance: 6774
-      capacity_pct: 81.34
-      performances: 8
-    - week: "2010-05-02"
-      gross: 482479
-      attendance: 5654
-      capacity_pct: 67.89
-      performances: 8
-    - week: "2010-05-09"
-      gross: 491904
-      attendance: 6051
-      capacity_pct: 72.66
-      performances: 8
-    - week: "2010-05-16"
-      gross: 538769
-      attendance: 6321
-      capacity_pct: 75.9
-      performances: 8
-    - week: "2010-05-23"
-      gross: 570973
-      attendance: 6793
-      capacity_pct: 81.57
-      performances: 8
-    - week: "2010-05-30"
-      gross: 530676
-      attendance: 6451
-      capacity_pct: 77.46
-      performances: 8
-    - week: "2010-06-06"
-      gross: 446727
-      attendance: 5767
-      capacity_pct: 69.25
-      performances: 8
-    - week: "2010-06-13"
-      gross: 488409
-      attendance: 6251
-      capacity_pct: 75.06
-      performances: 8
-    - week: "2010-06-20"
-      gross: 474824
-      attendance: 5839
-      capacity_pct: 70.11
-      performances: 8
-    - week: "2010-06-27"
-      gross: 526973
-      attendance: 6551
-      capacity_pct: 78.66
-      performances: 8
-    - week: "2010-07-04"
-      gross: 523948
-      attendance: 7260
-      capacity_pct: 87.18
-      performances: 8
-    - week: "2010-07-11"
-      gross: 530779
-      attendance: 7195
-      capacity_pct: 86.4
-      performances: 8
-    - week: "2010-07-18"
-      gross: 603601
-      attendance: 7823
-      capacity_pct: 93.94
-      performances: 8
-    - week: "2010-07-25"
-      gross: 637096
-      attendance: 8040
-      capacity_pct: 96.54
-      performances: 8
-    - week: "2010-08-01"
-      gross: 628794
-      attendance: 7685
-      capacity_pct: 92.28
-      performances: 8
-    - week: "2010-08-08"
-      gross: 600907
-      attendance: 7193
-      capacity_pct: 86.37
-      performances: 8
-    - week: "2010-08-15"
-      gross: 681968
-      attendance: 8061
-      capacity_pct: 96.79
-      performances: 8
-    - week: "2010-08-22"
-      gross: 626513
-      attendance: 7284
-      capacity_pct: 99.96
-      performances: 7
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "South Pacific (musical)"
   url: "https://en.wikipedia.org/wiki/South_Pacific_%28musical%29"
@@ -1014,11 +400,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -1035,9 +422,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # South Pacific
@@ -1055,12 +439,13 @@ The plot centers on an American nurse stationed on a South Pacific island during
 | --- | --- |
 | Opened | 1955-05-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1955-05-15 |
 | Performances | 15 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -1091,6 +476,7 @@ No pre-Broadway engagement recorded.
 | Lt. Buzz Adams | Don Fellows |
 | Lt. Genevieve Marshall | Eileen Moran |
 | Lt. Joseph Cable, U.S.M.C. | Herb Banke |
+| Lt. Joseph Cable, U.S.M.C. | Herbert Banke |
 | Luther Billis | Henry Slate |
 | Marcel | Nick Gentile |
 | Michel | Balentin Obregon |
@@ -1114,10 +500,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Robert Russell Bennett |
+| Musical Director | Frederick Dvonch |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
 | musical director | Frederick Dvonch |
@@ -1127,12 +519,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Atkin |
 | director (staging) | Charles Atkin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
 
@@ -1140,12 +535,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Center Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bernard Gersten |
+| Stage Manager | Richard Blofson |
 | production stage manager | Bernard Gersten |
 | stage manager | Richard Blofson |
 
@@ -1157,26 +555,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from "Tales of the South Pacific" by | James A Michener |
+| Costume Supervisor | Frank Spencer |
+| Lyrics | Joshua Logan, Oscar Hammerstein II |
+| Music | Richard Rodgers |
 | bookwriter | Joshua Logan |
 | costume supervisor | Frank Spencer |
 | source material (based on book "tales of the south pacific") | James A Michener |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 130 |
-| First report | 2008-03-02 |
-| Last report | 2010-08-22 |
-| Total gross | $96,488,869 |
-| Paid attendance | 965,647 |
-| Reported performances | 996 |
-| Average ticket | $99.92 |
-| Average capacity | 89.8% |
-| Best week | 2009-01-11 · $950,130 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -1198,18 +587,17 @@ Cable's mission is to land on a Japanese-held island and report on Japanese ship
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [South Pacific (musical)](https://en.wikipedia.org/wiki/South_Pacific_%28musical%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

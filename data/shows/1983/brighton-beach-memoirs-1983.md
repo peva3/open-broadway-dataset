@@ -9,18 +9,18 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-03-22"
   opening: "1983-03-27"
   closing: "1986-05-11"
 counts:
-  previews: null
+  previews: 7
   performances: 1299
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "3/22/1983 - 6/22/1983 Alvin Theatre"
-      city: null
+    - name: "Alvin Theatre"
+      city: "New York"
       start: "1983-03-27"
       end: "1986-05-11"
       note: null
@@ -121,7 +121,233 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Robert Sean Leonard"
+      person_id: "94791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roger Raines"
+      person_id: "pbp-rogerraines"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jon Cryer"
+      person_id: "pbp-joncryer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Silverman"
+      person_id: "59200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicholas Strouse"
+      person_id: "pbp-nicholasstrouse"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fisher Stevens"
+      person_id: "33789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorothy Holland"
+      person_id: "25146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marilyn Chris"
+      person_id: "73818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maggie Burke"
+      person_id: "71618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Tarbuck"
+      person_id: "8398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dick Latessa"
+      person_id: "23494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Margulies"
+      person_id: "22036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurie Morton"
+      performer: "Mandy Ingber"
+      person_id: "71855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Blanc"
+      person_id: "pbp-jenniferblanc"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Ward"
+      person_id: "pbp-elizabethward"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Olivia Laurel Mates"
+      person_id: "pbp-olivialaurelmates"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Breen"
+      person_id: "87152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Nelson"
+      person_id: "74748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Birkenhead"
+      person_id: "89029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nora Morton"
+      performer: "Jodi Thelen"
+      person_id: "56195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wendy Gazelle"
+      person_id: "pbp-wendygazelle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Perkins"
+      person_id: "pbp-elizabethperkins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marissa Chibas"
+      person_id: "74275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robin Morse"
+      person_id: "95162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanche Morton"
+      performer: "Joyce Van+Patten"
+      person_id: "60565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Verna Bloom"
+      person_id: "106965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathleen Widdoes"
+      person_id: "62566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anita Gillette"
+      person_id: "5116"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Stanley Jerome"
+      performer: "Patrick Breen"
+      person_id: "87152"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Jerome; Stanley Jerome"
+      performer: "Timothy Busfield"
+      person_id: "105038"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack Jerome"
+      performer: "Stefan Gierasch"
+      person_id: "101015"
+      covers: null
+      start: null
+      end: null
+    - character: "Nora Morton"
+      performer: "Robin Morse"
+      person_id: "95162"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurie Morton"
+      performer: "Pamela Segall"
+      person_id: "86681"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -133,6 +359,10 @@ people:
       role: "assistant to the director"
       name: "Jane E Cooper"
       person_id: "52546"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Saks"
+      person_id: "38031"
     - department: "design"
       role: "scenic designer"
       name: "David Mitchell"
@@ -145,6 +375,18 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -155,12 +397,82 @@ people:
     - role: "producer"
       name: "Wayne M Rogers"
       person_id: "109608"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Wayne M Rogers"
+      person_id: "109608"
+    - role: "Producer"
+      name: "Radio City Music Hall Productions"
+      person_id: "pbp-radiocitymusichallproductions"
   crew:
     - role: "stage manager"
       name: "David Rubenstein"
       person_id: "22224"
+    - role: "Stage Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+    - role: "Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Stage Manager"
+      name: "David Rubenstein"
+      person_id: "22224"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Donna Haley"
+      person_id: "24449"
+      character: "Blanche Morton; Kate Jerome"
+    - role: "Replacement Performer"
+      name: "Dorothy Holland"
+      person_id: "25146"
+      character: "Blanche Morton; Kate Jerome"
+    - role: "Replacement Performer"
+      name: "Josh Hamilton"
+      person_id: "60306"
+      character: "Eugene Jerome"
+    - role: "Replacement Performer"
+      name: "Jon Cryer"
+      person_id: "pbp-joncryer"
+      character: "Eugene Jerome"
+    - role: "Replacement Performer"
+      name: "Marc Riffon"
+      person_id: "pbp-marcriffon"
+      character: "Eugene Jerome"
+    - role: "Replacement Performer"
+      name: "Roger Raines"
+      person_id: "pbp-rogerraines"
+      character: "Eugene Jerome"
+    - role: "Replacement Performer"
+      name: "Robert Levine"
+      person_id: "94416"
+      character: "Jack Jerome"
+    - role: "Replacement Performer"
+      name: "Sarah Rose"
+      person_id: "pbp-sarahrose"
+      character: "Laurie Morton"
+    - role: "Replacement Performer"
+      name: "Theresa Diane"
+      person_id: "pbp-theresadiane"
+      character: "Laurie Morton"
+    - role: "Replacement Performer"
+      name: "Louise Roberts"
+      person_id: "69599"
+      character: "Nora Morton"
+    - role: "Replacement Performer"
+      name: "Marissa Chibas"
+      person_id: "74275"
+      character: "Nora Morton"
+    - role: "Replacement Performer"
+      name: "Stanley Tucci"
+      person_id: "100968"
+      character: "Stanley Jerome"
+    - role: "Replacement Performer"
+      name: "Peter Birkenhead"
+      person_id: "89029"
+      character: "Stanley Jerome"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -304,11 +616,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -336,7 +645,7 @@ sources:
 
 # Brighton Beach Memoirs
 
-*Original play · opened 27 March 1983 at the 3/22/1983 - 6/22/1983 Alvin Theatre*
+*Original play · opened 27 March 1983 at the Alvin Theatre, New York*
 
 ## Summary
 
@@ -348,12 +657,13 @@ Brighton Beach Memoirs premiered in December 1982. In 1983, it received the New 
 | Field | Value |
 | --- | --- |
 | Opened | 1983-03-27 |
-| Previewed from | — |
+| Previewed from | 1983-03-22 |
+| Previews | 7 |
 | Closed | 1986-05-11 |
 | Performances | 1,299 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | 3/22/1983 - 6/22/1983 Alvin Theatre |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -365,6 +675,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Blanche | Joyce Van+Patten |
+| Blanche Morton | Joyce Van+Patten |
 | Eugene Jerome | Matthew Broderick |
 | Jack Jerome | Stefan Gierasch |
 | Jack Jerome | Peter Michael Goetz |
@@ -372,17 +683,68 @@ No pre-Broadway engagement recorded.
 | Kate Jerome | Elizabeth Franz |
 | Laurie | Mandy Ingber |
 | Laurie | Pamela Segall |
+| Laurie Morton | Mandy Ingber |
 | Nora | Jodi Thelen |
 | Nora | Robin Morse |
+| Nora Morton | Jodi Thelen |
 | Stanley Jerome | Timothy Busfield |
 | Stanley Jerome | Željko Ivanek |
 | Stanley Jerome | J Patrick Breen |
+| Unnamed role | Verna Bloom |
+| Unnamed role | David Margulies |
+| Unnamed role | Dick Latessa |
+| Unnamed role | Dorothy Holland |
+| Unnamed role | Fisher Stevens |
+| Unnamed role | Anita Gillette |
+| Unnamed role | Jonathan Silverman |
+| Unnamed role | Kathleen Widdoes |
+| Unnamed role | Maggie Burke |
+| Unnamed role | Marilyn Chris |
+| Unnamed role | Marissa Chibas |
+| Unnamed role | Mark Nelson |
+| Unnamed role | Barbara Tarbuck |
+| Unnamed role | Patrick Breen |
+| Unnamed role | Peter Birkenhead |
+| Unnamed role | Robert Sean Leonard |
+| Unnamed role | Robin Morse |
+| Unnamed role | Elizabeth Perkins |
+| Unnamed role | Elizabeth Ward |
+| Unnamed role | Jennifer Blanc |
+| Unnamed role | Jon Cryer |
+| Unnamed role | Nicholas Strouse |
+| Unnamed role | Olivia Laurel Mates |
+| Unnamed role | Roger Raines |
+| Unnamed role | Wendy Gazelle |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eugene Jerome; Stanley Jerome | Timothy Busfield | Understudy/Swing |
+| Jack Jerome | Stefan Gierasch | Understudy/Swing |
+| Laurie Morton | Pamela Segall | Understudy/Swing |
+| Nora Morton | Robin Morse | Understudy/Swing |
+| Stanley Jerome | Patrick Breen | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blanche Morton; Kate Jerome | Donna Haley | Replacement Performer |
+| Blanche Morton; Kate Jerome | Dorothy Holland | Replacement Performer |
+| Eugene Jerome | Josh Hamilton | Replacement Performer |
+| Eugene Jerome | Jon Cryer | Replacement Performer |
+| Eugene Jerome | Marc Riffon | Replacement Performer |
+| Eugene Jerome | Roger Raines | Replacement Performer |
+| Jack Jerome | Robert Levine | Replacement Performer |
+| Laurie Morton | Sarah Rose | Replacement Performer |
+| Laurie Morton | Theresa Diane | Replacement Performer |
+| Nora Morton | Louise Roberts | Replacement Performer |
+| Nora Morton | Marissa Chibas | Replacement Performer |
+| Stanley Jerome | Stanley Tucci | Replacement Performer |
+| Stanley Jerome | Peter Birkenhead | Replacement Performer |
 
 ## Music
 
@@ -392,6 +754,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
 | assistant to the director | Jane E Cooper |
 | director | Gene Saks |
 
@@ -399,6 +762,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | Tharon Musser |
+| Scenic Design | David Mitchell |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Tharon Musser |
 | scenic designer | David Mitchell |
@@ -407,6 +773,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mark Schoenfeld, Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Jane Robinson |
+| California Casting | Hank McCann |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Bruce Birkenhead, Maria Anderson |
+| General Manager | Jose Véga, Robert Kamlot |
+| General Press Representative | Bill Evans |
+| New York Casting | Jane E Cooper, Marilyn Szatmary |
+| Press Associate | Jim Baldassare, Sandra Manley |
+| Producer | Emanuel Azenberg, Radio City Music Hall Productions, Wayne M Rogers |
 | advertising | Mark Schoenfeld |
 | assistant company manager | Jane Robinson |
 | assistant to the producer | Leslie Butler |
@@ -422,6 +798,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Barbara Mae Phillips, David Rubenstein, Martin Herzer |
 | stage manager | David Rubenstein |
 
 ## Orchestra
@@ -432,6 +809,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Literary Manager | Ginger Montel |
+| Photographer | Jay Thompson Visuals, Martha Swope |
+| Produced in Association with | Center Theatre Group |
+| Production Supervisor | Martin Herzer |
+| Sound Consultant | Bill Hennigh |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Neil Simon |
 | assistant to mr. mitchell | Steve Saklad |
 | assistant to ms. musser | Kirk Bookman |
 | assistant to ms. zipprodt | Richard Hornung |
@@ -482,14 +866,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

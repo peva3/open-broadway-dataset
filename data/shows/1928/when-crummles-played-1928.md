@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-01"
-  closing: null
+  closing: "1928-12-01"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "Garrick Theatre"
       city: "New York"
       start: "1928-10-01"
-      end: null
+      end: "1928-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Bravassa; The Entertainment"
+      performer: "Nancy Bevill"
+      person_id: "83426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Millwood; Mrs. Vincent Crummles"
+      performer: "Nell Carter"
+      person_id: "84203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harlequin; Miss Belvawney; Officer and Jailer"
+      performer: "Margaret De Mille"
+      person_id: "72371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fluggers; Servant, Crowd, etc."
+      performer: "Lee Elmore"
+      person_id: "65608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederic Trueman; Master P. Crummles; Plantaloon"
+      performer: "Geoffrey Harwood"
+      person_id: "38196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Folair; The Entertainment"
+      performer: "Harry Hilliard"
+      person_id: "44048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thorowgood; Vincent Crummles"
+      performer: "Halliwell Hobbes"
+      person_id: "42997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy (Servant); Miss Snevellicci"
+      performer: "Nancie B Marsland"
+      person_id: "83403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Barnwell; Master Crummles"
+      performer: "Hugh Miller"
+      person_id: "47711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Columbine; Maria; Miss Ninetta Crummles"
+      performer: "Maureen O'Moor"
+      person_id: "77082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Grudden; Officer and Jailer"
+      performer: "Hilda Plowright"
+      person_id: "47019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blun (Servant); Mr. Snittle Timberry"
+      performer: "Byron Russell"
+      person_id: "13654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lenville; Clown; Servant, Crowd, etc."
+      performer: "John Troughton"
+      person_id: "58700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Snevellicci; Uncle Barnwell"
+      performer: "J P Wilson"
+      person_id: "49675"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,8 +248,15 @@ people:
       role: "director"
       name: "Halliwell Hobbes"
       person_id: "42997"
+    - department: "direction"
+      role: "Director"
+      name: "Halliwell Hobbes"
+      person_id: "42997"
   producers:
     - role: "producer"
+      name: "Charles L Wagner"
+      person_id: "16603"
+    - role: "Producer"
       name: "Charles L Wagner"
       person_id: "16603"
   crew: []
@@ -190,7 +295,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,12 +324,13 @@ sources:
 | --- | --- |
 | Opened | 1928-10-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-01 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Garrick Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -236,13 +341,26 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Blun (Servant) | Byron Russell |
+| Blun (Servant); Mr. Snittle Timberry | Byron Russell |
 | Columbine | Maureen O'Moor |
+| Columbine; Maria; Miss Ninetta Crummles | Maureen O'Moor |
+| Frederic Trueman; Master P. Crummles; Plantaloon | Geoffrey Harwood |
+| George Barnwell; Master Crummles | Hugh Miller |
 | Harlequin | Margaret De Mille |
+| Harlequin; Miss Belvawney; Officer and Jailer | Margaret De Mille |
+| Lucy (Servant); Miss Snevellicci | Nancie B Marsland |
 | Master Crummles | Hugh Miller |
 | Miss Bravassa | Nancy Bevill |
+| Miss Bravassa; The Entertainment | Nancy Bevill |
 | Miss Snevellicci | Nancie B Marsland |
 | Mr. Fluggers | Lee Elmore |
+| Mr. Fluggers; Servant, Crowd, etc. | Lee Elmore |
 | Mr. Folair | Harry Hilliard |
+| Mr. Folair; The Entertainment | Harry Hilliard |
+| Mr. Lenville; Clown; Servant, Crowd, etc. | John Troughton |
+| Mr. Snevellicci; Uncle Barnwell | J P Wilson |
+| Mrs. Grudden; Officer and Jailer | Hilda Plowright |
+| Mrs. Millwood; Mrs. Vincent Crummles | Nell Carter |
 | Mrs. Vincent Crummles | Nell Carter |
 | Nicholas Nickleby | Mylor Merriam |
 | Officer and Jailer | Hilda Plowright |
@@ -250,6 +368,7 @@ No pre-Broadway engagement recorded.
 | Servant, Crowd, etc. | John Troughton |
 | Smike | Parker Mills |
 | Thorowgood | Halliwell Hobbes |
+| Thorowgood; Vincent Crummles | Halliwell Hobbes |
 | Uncle Barnwell | J P Wilson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -257,6 +376,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -266,6 +389,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Halliwell Hobbes |
 | director | Halliwell Hobbes |
 
 ## Design
@@ -276,6 +400,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles L Wagner |
 | producer | Charles L Wagner |
 
 ## Stage Crew
@@ -290,6 +415,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Nigel Playfair |
 | playwright | Nigel Playfair |
 
 ## Box Office
@@ -310,7 +436,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

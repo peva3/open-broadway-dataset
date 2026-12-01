@@ -13,8 +13,8 @@ dates:
   opening: "2017-12-12"
   closing: "2018-02-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 15
+  performances: 63
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -51,7 +51,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Rose"
+      performer: "Francesca Annis"
+      person_id: "34892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robin"
+      performer: "Ron Cook"
+      person_id: "95608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hazel"
+      performer: "Deborah Findlay"
+      person_id: "22679"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Robin"
+      performer: "C David Johnson"
+      person_id: "13713"
+      covers: null
+      start: null
+      end: null
+    - character: "Rose; Hazel"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -67,6 +100,46 @@ people:
       role: "producer (artistic director, the royal court theatre)"
       name: "Vicky Featherstone"
       person_id: "107120"
+    - department: "direction"
+      role: "Director"
+      name: "James Macdonald"
+      person_id: "51852"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Osheen Jones"
+      person_id: "pbp-osheenjones"
+    - department: "direction"
+      role: "Director of Production, Manhattan Theatre Club"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "Director of Artistic Operations, Manhattan Theatre Club"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "Director of Marketing, Manhattan Theatre Club"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Associate Artistic Director, Manhattan Theatre Club"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - department: "direction"
+      role: "Director of Play Development, Manhattan Theatre Club"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "Director of Development, Manhattan Theatre Club"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "Artistic Director, Manhattan Theatre Club"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Artistic Director, The Royal Court Theatre"
+      name: "Vicky Featherstone"
+      person_id: "107120"
     - department: "design"
       role: "sound design"
       name: "Max Pappenheim"
@@ -79,6 +152,42 @@ people:
       role: "lighting design"
       name: "Peter Mumford"
       person_id: "89348"
+    - department: "design"
+      role: "Scenic and Costume Design"
+      name: "Miriam Buether"
+      person_id: "80375"
+    - department: "design"
+      role: "Lighting and Projection Design"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Sound Design"
+      name: "Max Pappenheim"
+      person_id: "77380"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Carole Hancock"
+      person_id: "14866"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Ann Beyersdorfer"
+      person_id: "5198"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Dale Knoth"
+      person_id: "20528"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Joey Frangieh"
+      person_id: "pbp-joeyfrangieh"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Patrick LaChance"
+      person_id: "87216"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -86,7 +195,28 @@ people:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
       person_id: "8536"
-  crew: []
+    - role: "Line Producer, Manhattan Theatre Club"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Executive Producer, Manhattan Theatre Club"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
+    - role: "Executive Producer, The Royal Court Theatre"
+      name: "Lucy Davies"
+      person_id: "70012"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Martha Donaldson"
+      person_id: "75062"
+    - role: "Stage Manager"
+      name: "Amanda Michaels"
+      person_id: "4190"
   orchestra: []
   replacements: []
 box_office:
@@ -167,12 +297,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -208,8 +335,9 @@ The Children is a play written by Lucy Kirkwood which premiered in London in 201
 | --- | --- |
 | Opened | 2017-12-12 |
 | Previewed from | 2017-11-28 |
+| Previews | 15 |
 | Closed | 2018-02-04 |
-| Performances | unknown |
+| Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -223,15 +351,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Hazel | Deborah Findlay |
 | Performer | Deborah Findlay |
 | Performer | Francesca Annis |
 | Performer | Ron Cook |
+| Robin | Ron Cook |
+| Rose | Francesca Annis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Robin | C David Johnson | Understudy/Swing |
+| Rose; Hazel | Charlotte Maier | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -241,6 +379,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Manhattan Theatre Club | Lynne Meadow |
+| Artistic Director, The Royal Court Theatre | Vicky Featherstone |
+| Associate Artistic Director, Manhattan Theatre Club | Stephen M Kaus |
+| Associate Director | Osheen Jones |
+| Director | James Macdonald |
+| Director of Artistic Operations, Manhattan Theatre Club | Amy Gilkes Loe |
+| Director of Development, Manhattan Theatre Club | Lynne Randall |
+| Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
+| Director of Play Development, Manhattan Theatre Club | Elizabeth Rothman |
+| Director of Production, Manhattan Theatre Club | Joshua Helman |
 | director | James Macdonald |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
 | producer (artistic director, the royal court theatre) | Vicky Featherstone |
@@ -249,6 +397,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Daryl A Stone |
+| Assistant Projection Designer | Joey Frangieh |
+| Assistant Sound Designer | Patrick LaChance |
+| Associate Lighting Designer | Dale Knoth |
+| Associate Scenic Designer | Ann Beyersdorfer |
+| Lighting and Projection Design | Peter Mumford |
+| Scenic and Costume Design | Miriam Buether |
+| Sound Design | Max Pappenheim |
+| Wig Designer | Carole Hancock |
 | lighting design | Peter Mumford |
 | scenic design | Miriam Buether |
 | sound design | Max Pappenheim |
@@ -257,13 +414,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Nancy Piccione |
+| Company Manager | Robert Carroll |
+| Executive Producer, Manhattan Theatre Club | Barry Grove |
+| Executive Producer, The Royal Court Theatre | Lucy Davies |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Line Producer, Manhattan Theatre Club | Nicki Hunter |
+| Original Casting | Amy Ball |
+| Press Representative | Adriana Douzos, Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Producer | Manhattan+Theatre+Club, The Royal Court Theatre |
 | general manager | Florie Seery |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Martha Donaldson |
+| Stage Manager | Amanda Michaels |
 
 ## Orchestra
 
@@ -271,7 +441,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Dialect Coach | Ben Furey |
+| Fight Consultant | Lisa Kopitsky |
+| Playwright | Lucy Kirkwood |
+| Producing Fund Partner | Andrew Martin Weber |
+| Production Photography | Matthew Murphy |
 
 ## Box Office
 
@@ -305,14 +481,10 @@ The event that served as the inspiration for the play was the 2011 Fukushima nuc
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

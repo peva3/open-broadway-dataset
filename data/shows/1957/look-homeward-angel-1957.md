@@ -177,12 +177,100 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Victor Kilian"
+      person_id: "107189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Bolt"
+      person_id: "59099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Prine"
+      person_id: "4776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Miriam Hopkins"
+      person_id: "80406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Gant"
+      performer: "Arthur Hill"
+      person_id: "7063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patience Cleveland"
+      person_id: "86893"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Eliza Gant"
+      performer: "Mary Farrell"
+      person_id: "75758"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Elizabeth; Mrs. Marie \"Fatty\" Pert"
+      performer: "Julia Johnston"
+      person_id: "60974"
+      covers: null
+      start: null
+      end: null
+    - character: "W.O. Gant"
+      performer: "Victor Kilian"
+      person_id: "107189"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Gant"
+      performer: "Lionel Kranitz"
+      person_id: "67919"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen Gant Barton; Laura James"
+      performer: "Elizabeth Lawrence"
+      person_id: "29650"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Gant"
+      performer: "Leonard Stone"
+      person_id: "66461"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Anne Shropshire"
+      person_id: "5913"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George Roy Hill"
+      person_id: "39335"
+    - department: "direction"
+      role: "Director"
       name: "George Roy Hill"
       person_id: "39335"
     - department: "design"
@@ -201,10 +289,40 @@ people:
       role: "assistant scenic designer"
       name: "Ming Cho Lee"
       person_id: "80250"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Associate Designer to Mr. Melziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
   producers:
     - role: "producer"
       name: "Inc. Theatre 200"
       person_id: "103980"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
+      name: "Theatre 200 Inc."
+      person_id: "pbp-theatre200inc"
   crew:
     - role: "stage manager"
       name: "Clifford Cothren"
@@ -215,8 +333,45 @@ people:
     - role: "assistant stage manager"
       name: "Lionel Kranitz"
       person_id: "67919"
+    - role: "Production Stage Manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+    - role: "Stage Manager"
+      name: "Clifford Cothren"
+      person_id: "19065"
+    - role: "Assistant Stage Manager"
+      name: "Lionel Kranitz"
+      person_id: "67919"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Boruff"
+      person_id: "56933"
+      character: "Dr. McGuire"
+    - role: "Replacement Performer"
+      name: "Jonathan Bolt"
+      person_id: "59099"
+      character: "Eugene Gant"
+    - role: "Replacement Performer"
+      name: "Jeremy Slate"
+      person_id: "pbp-jeremyslate"
+      character: "Luke Gant; Ben Gant"
+    - role: "Replacement Performer"
+      name: "Nancy Cushman"
+      person_id: "83450"
+      character: "Madame Elizabeth; Mrs. Marie \"Fatty\" Pert"
+    - role: "Replacement Performer"
+      name: "Anne Shropshire"
+      person_id: "5913"
+      character: "Mrs. Snowden"
+    - role: "Replacement Performer"
+      name: "Eugene R Wood"
+      person_id: "32423"
+      character: "Tarkinton; Will Pentland"
+    - role: "Replacement Performer"
+      name: "Donald Hylan"
+      person_id: "24278"
+      character: "Will Pentland"
 box_office:
   source: null
   first_week: null
@@ -292,7 +447,7 @@ awards:
     result: "nominated"
     recipient: "Motley"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-motley"
     productions:
       - "Look Back in Anger"
       - "Look Homeward, Angel"
@@ -367,12 +522,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -401,6 +554,7 @@ sources:
 | --- | --- |
 | Opened | 1957-11-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-04-04 |
 | Performances | 564 |
 | Intermissions | 0 |
@@ -416,6 +570,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ben Gant | Arthur Hill |
 | Ben Gant | Arthur Hill |
 | Dr. McGuire | Victor Kilian |
 | Eliza Gant | Jo Van Fleet |
@@ -435,6 +590,11 @@ No pre-Broadway engagement recorded.
 | Mrs. Marie "Fatty" Pert | Florence Sundstrom |
 | Mrs. Snowden | Julia Johnston |
 | Tarkinton | Jack Sheehan |
+| Unnamed role | Victor Kilian |
+| Unnamed role | Andrew Prine |
+| Unnamed role | Jonathan Bolt |
+| Unnamed role | Miriam Hopkins |
+| Unnamed role | Patience Cleveland |
 | W.O. Gant | Hugh Griffith |
 | Will Pentland | Tom Flatley Reynolds |
 
@@ -442,7 +602,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben Gant | Leonard Stone | Understudy/Swing |
+| Eliza Gant | Mary Farrell | Understudy/Swing |
+| Eugene Gant | Lionel Kranitz | Understudy/Swing |
+| Helen Gant Barton; Laura James | Elizabeth Lawrence | Understudy/Swing |
+| Madame Elizabeth; Mrs. Marie "Fatty" Pert | Julia Johnston | Understudy/Swing |
+| Understudy | Anne Shropshire | Understudy/Swing |
+| W.O. Gant | Victor Kilian | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. McGuire | John Boruff | Replacement Performer |
+| Eugene Gant | Jonathan Bolt | Replacement Performer |
+| Luke Gant; Ben Gant | Jeremy Slate | Replacement Performer |
+| Madame Elizabeth; Mrs. Marie "Fatty" Pert | Nancy Cushman | Replacement Performer |
+| Mrs. Snowden | Anne Shropshire | Replacement Performer |
+| Tarkinton; Will Pentland | Eugene R Wood | Replacement Performer |
+| Will Pentland | Donald Hylan | Replacement Performer |
 
 ## Music
 
@@ -452,12 +632,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Roy Hill |
 | director | George Roy Hill |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Ming Cho Lee |
+| Associate Designer to Mr. Melziner | John Harvey |
+| Costume Design | Motley |
+| Hair Design | Ernest Adler |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant scenic designer | Ming Cho Lee |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | Ernest Adler |
@@ -467,6 +654,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Vaughan Bellaver |
+| Company Manager | Chandos Sweet |
+| General Manager | Max Allentuck |
+| Press Representative | James D Proctor, Merle Debuskey, Sheldon Secunda |
+| Producer | Kermit Bloomgarden, Theatre 200 Inc. |
 | casting | Vaughan Bellaver |
 | company manager | Chandos Sweet |
 | general manager | Max Allentuck |
@@ -477,6 +669,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lionel Kranitz |
+| Production Stage Manager | Kermit Kegley |
+| Stage Manager | Clifford Cothren |
 | assistant stage manager | Lionel Kranitz |
 | production stage manager | Kermit Kegley |
 | stage manager | Clifford Cothren |
@@ -489,6 +684,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Thomas Wolfe |
+| Playwright | Ketti Frings |
 | assistant to motley | Betty Coe Armstrong |
 | playwright | Ketti Frings |
 | theatre owner / operator | The Shubert Organization |
@@ -524,14 +721,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

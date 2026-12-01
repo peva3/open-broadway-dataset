@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-03-16"
-  closing: null
+  closing: "1933-05-20"
 counts:
   previews: null
   performances: 76
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1933-03-16"
-      end: null
+      end: "1933-05-20"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ed Rimplegar"
+      performer: "Elisha Cook"
+      person_id: "29451"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +108,26 @@ people:
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "direction"
+      role: "Staging"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
     - department: "design"
       role: "scenic designer"
       name: "Arthur P Segal"
       person_id: "7223"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Arthur P Segal"
+      person_id: "7223"
   producers:
     - role: "producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
       name: "Richard Aldrich"
       person_id: "92464"
   crew: []
@@ -144,7 +165,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -170,7 +190,7 @@ sources:
 
 # Three-Cornered Moon
 
-*Original play · opened 16 March 1933 at the Cort Theatre (Broadway), New York*
+*Original play · opened 16 March 1933 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -182,12 +202,13 @@ Three Cornered Moon is a 1933 American pre-Code comedy film directed by Elliott 
 | --- | --- |
 | Opened | 1933-03-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-20 |
 | Performances | 76 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -200,6 +221,7 @@ No pre-Broadway engagement recorded.
 | Donald | Richard Whorf |
 | Douglas Rimplegar | John Eldredge |
 | Dr. Alan Stevens | Brian Donlevy |
+| Ed Rimplegar | Elisha Cook |
 | Ed Rimplegar | Elisha Cook Jr. |
 | Elizabeth Rimplegar | Ruth Gordon |
 | Jenny | Paula Bauersmith |
@@ -213,6 +235,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,18 +247,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alfred De Liagre, Jr. |
 | director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Arthur P Segal |
 | scenic designer | Arthur P Segal |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alfred De Liagre, Jr., Richard Aldrich |
 | producer | Richard Aldrich |
 
 ## Stage Crew
@@ -247,6 +276,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gertrude Tokonogy |
 | playwright | Gertrude Tokonogy |
 
 ## Box Office
@@ -267,7 +297,6 @@ Difficulties overtake a well-to-do family in New York when, due to margin calls,
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

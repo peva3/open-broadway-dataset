@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-01-05"
-  closing: null
+  closing: "1932-01-31"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1932-01-05"
-      end: null
+      end: "1932-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gould"
+      performer: "Ralph W Chambers"
+      person_id: "91214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "John Garfield"
+      person_id: "57526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Alexander Smith"
+      person_id: "pbp-alexandersmith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +185,15 @@ people:
       role: "director (staging)"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Staging"
+      name: "James Light"
+      person_id: "51810"
   producers:
     - role: "producer"
+      name: "Burton Harfod"
+      person_id: "13575"
+    - role: "Producer"
       name: "Burton Harfod"
       person_id: "13575"
   crew: []
@@ -204,7 +232,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -234,12 +261,13 @@ sources:
 | --- | --- |
 | Opened | 1932-01-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-01-31 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -251,12 +279,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aggie Demarco | Ann Thomas |
 | Albert | Richard Ross |
+| Bill | John Garfield |
 | Bill | Jules Garfield |
 | Court Stenographer | Peter Xantho |
 | Dick | Charles Berre |
 | Dr. Stewart | Clyde Franklin |
 | Francis Demarco | Elisha Cook |
 | Gould | Ralph Chambers |
+| Gould | Ralph W Chambers |
 | Jimmy | Gilbert Squarey |
 | Joe Hebert | Edgar Barrier |
 | Judge Donnelly | George Price |
@@ -266,6 +296,7 @@ No pre-Broadway engagement recorded.
 | Mr. Gilkey | William Balfour |
 | Mrs. Demarco | Ruth Chorpenning |
 | Mrs. Hazelton | Carrie Weller |
+| Policeman | Alexander Smith |
 | Toivo | Mooney Diamond |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -273,6 +304,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,6 +317,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | James Light |
 | director (staging) | James Light |
 
 ## Design
@@ -292,6 +328,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Burton Harfod |
 | producer | Burton Harfod |
 
 ## Stage Crew
@@ -306,6 +343,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | T C Upham |
 | playwright | T C Upham |
 
 ## Box Office
@@ -326,7 +364,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

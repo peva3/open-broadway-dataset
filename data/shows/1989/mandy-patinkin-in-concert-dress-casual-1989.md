@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1989-07-25"
       end: "1989-09-16"
@@ -45,16 +45,30 @@ people:
       role: "lighting designer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer"
+      name: "Ron Delsener"
+      person_id: "95614"
+    - role: "Producer"
       name: "Ron Delsener"
       person_id: "95614"
   crew:
     - role: "production stage manager"
       name: "Brian A Kaufman"
       person_id: "12792"
+    - role: "Production Stage Manager"
+      name: "Brian A Kaufman"
+      person_id: "12792"
   orchestra:
     - instrument: "piano"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
+    - instrument: "Piano"
       performer: "Paul Ford"
       person_id: "87607"
       chair: null
@@ -152,7 +166,7 @@ sources:
 
 # Mandy Patinkin in Concert: Dress Casual
 
-*Original musical · opened 25 July 1989 at the Hayes Theatre, New York*
+*Original musical · opened 25 July 1989 at the Helen Hayes Theatre, New York*
 
 ## Run
 
@@ -160,11 +174,12 @@ sources:
 | --- | --- |
 | Opened | 1989-07-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1989-09-16 |
 | Performances | 62 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -183,6 +198,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -195,12 +214,17 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Richard Nelson |
 | lighting designer | Richard Nelson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| General Manager | David, Strong, Warner, Inc. |
+| General Press Representative | PMK-BNC |
+| Producer | Ron Delsener |
 | advertising | LeDonne  Wilner |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | PMK Public Relations |
@@ -210,18 +234,24 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Brian A Kaufman |
 | production stage manager | Brian A Kaufman |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Piano | Paul Ford |
 | piano | Paul Ford |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Audio Consultant | Otts Munderloh |
+| Originally Presented at the Public Theater | New York Shakespeare Festival |
+| Photographer | Peter Cunningham |
+| Scenic Consultant | Tony Straiges |
 | production photographer | Peter Cunningham |
 | scenic consultant | Tony Straiges |
 | theatre owner / operator | Donald Tick |

@@ -177,6 +177,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sydney Tarleton"
+      performer: "Glenn Ford"
+      person_id: "pbp-glennford"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Chorus Girl"
+      performer: "Helena LeBerthon"
+      person_id: "45742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ella Mimms"
+      performer: "Ellen Lowe"
+      person_id: "29962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stenographer; Turnkey"
+      performer: "Paul Marion"
+      person_id: "87813"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -189,12 +217,23 @@ people:
       role: "director (staging)"
       name: "Eugene Schulz Breiden"
       person_id: "32441"
+    - department: "direction"
+      role: "Director"
+      name: "Eugene Schulz Breiden"
+      person_id: "32441"
     - department: "design"
       role: "scenic designer"
       name: "Norman Rock"
       person_id: "85481"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norman Rock"
+      person_id: "85481"
   producers:
     - role: "producer"
+      name: "Henry Weissman"
+      person_id: "46447"
+    - role: "Producer"
       name: "Henry Weissman"
       person_id: "46447"
   crew: []
@@ -263,6 +302,7 @@ sources:
 | --- | --- |
 | Opened | 1938-11-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -283,6 +323,7 @@ No pre-Broadway engagement recorded.
 | Ann Jerkins | Helen Craig |
 | Eddie Page | Alexander Lockwood |
 | Ella Mimms | Ellen E Lowe |
+| Ella Mimms | Ellen Lowe |
 | First Chorus Girl | Katherine York |
 | Girl at Summer Resort | Ruth Meredith |
 | Jimmy Mimms/Jimmy's Thoughts | John Beal |
@@ -297,7 +338,10 @@ No pre-Broadway engagement recorded.
 | Mrs. McCorkle | Daisy Belmore |
 | Reporter Johnson | George Reynolds |
 | Second Chorus Girl | Helena Le Berthon |
+| Second Chorus Girl | Helena LeBerthon |
 | Sidney Tarleton | Gwyllyn Ford |
+| Stenographer; Turnkey | Paul Marion |
+| Sydney Tarleton | Glenn Ford |
 | Turnkey | Paul Marion |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -305,6 +349,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -316,18 +364,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eugene Schulz Breiden |
 | director (staging) | Eugene Schulz Breiden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Norman Rock |
 | scenic designer | Norman Rock |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Henry Weissman |
 | producer | Henry Weissman |
 
 ## Stage Crew
@@ -342,6 +393,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Adrian Mack |
+| Writer | Victor Victor |
 | playwright | Victor Victor |
 
 ## Box Office

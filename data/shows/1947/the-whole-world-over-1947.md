@@ -108,17 +108,39 @@ people:
       role: "director"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
     - department: "design"
       role: "costume designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
     - role: "producer"
       name: "Paul F Moss"
       person_id: "87592"
+    - role: "Producer"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Producer"
+      name: "Paul F Moss"
+      person_id: "87592"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Herbert Berghof"
+      person_id: "46528"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -181,6 +203,7 @@ sources:
 | --- | --- |
 | Opened | 1947-03-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-06-21 |
 | Performances | 100 |
 | Intermissions | 0 |
@@ -213,6 +236,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Herbert Berghof | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -221,18 +250,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Paul F Moss, Walter Fried |
 | producer | Paul F Moss |
 
 ## Stage Crew
@@ -247,6 +280,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Thelma Schnee |
+| Writer | Konstantine Simonov |
 | playwright | Konstantine Simonov |
 
 ## Box Office

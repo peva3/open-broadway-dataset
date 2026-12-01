@@ -13,8 +13,8 @@ dates:
   opening: "2012-04-18"
   closing: "2012-09-02"
 counts:
-  previews: null
-  performances: 0
+  previews: 13
+  performances: 159
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -149,7 +149,142 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Stephen Pilkington"
+      person_id: "101369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan"
+      performer: "Daniel Rigby"
+      person_id: "21052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brian Gonzales"
+      person_id: "12858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eli James"
+      person_id: "29298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gareth; Ensemble"
+      performer: "Ben Livingston"
+      person_id: "9246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sarah Manton"
+      person_id: "98766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stephen Pilkington"
+      person_id: "101369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Ryan Smith"
+      person_id: "22231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Natalie Smith"
+      person_id: "83853"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Francis Henshall"
+      performer: "Brian Gonzales"
+      person_id: "12858"
+      covers: null
+      start: null
+      end: null
+    - character: "Stanley Stubbers"
+      performer: "Eli James"
+      person_id: "29298"
+      covers: null
+      start: null
+      end: null
+    - character: "Rachel Crabbe"
+      performer: "Natalie Smith"
+      person_id: "83853"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Clench"
+      performer: "Martyn Ellis"
+      person_id: "75435"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Clench; Harry Dangle"
+      performer: "Ben Livingston"
+      person_id: "9246"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolly; Pauline Clench"
+      performer: "Sarah Manton"
+      person_id: "98766"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan; Alfie"
+      performer: "Stephen Pilkington"
+      person_id: "101369"
+      covers: null
+      start: null
+      end: null
+    - character: "Lloyd Boateng; Gareth"
+      performer: "David Ryan Smith"
+      person_id: "22231"
+      covers: null
+      start: null
+      end: null
+    - character: "Female Ensemble"
+      performer: "Liz Baltes"
+      person_id: "pbp-lizbaltes"
+      covers: null
+      start: null
+      end: null
+    - character: "Lead Guitar, Drums, Lead Singer"
+      performer: "Charlie Rosen"
+      person_id: "17233"
+      covers: null
+      start: null
+      end: null
+    - character: "Bass, Lead Singer"
+      performer: "Matt Cusack"
+      person_id: "76565"
+      covers: null
+      start: null
+      end: null
+    - character: "Lead Singer, Drums"
+      performer: "Zach Jones"
+      person_id: "pbp-zachjones"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,6 +292,14 @@ people:
       role: "music director"
       name: "Charlie Rosen"
       person_id: "17233"
+    - department: "music"
+      role: "Music Director"
+      name: "Charlie Rosen"
+      person_id: "17233"
+    - department: "music"
+      role: "Composer"
+      name: "Grant Olding"
+      person_id: "pbp-grantolding"
     - department: "direction"
       role: "physical comedy director"
       name: "Cal McCrystal"
@@ -165,6 +308,26 @@ people:
       role: "director"
       name: "Nicholas Hytner"
       person_id: "84579"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Hytner"
+      person_id: "84579"
+    - department: "direction"
+      role: "NT Director"
+      name: "Nicholas Hytner"
+      person_id: "84579"
+    - department: "direction"
+      role: "Physical Comedy Director"
+      name: "Cal McCrystal"
+      person_id: "13988"
+    - department: "direction"
+      role: "Associate Director/Choreographer"
+      name: "Adam Penford"
+      person_id: "pbp-adampenford"
+    - department: "direction"
+      role: "NT Executive Director"
+      name: "Nick Starr"
+      person_id: "84719"
     - department: "design"
       role: "lighting designer"
       name: "Mark Henderson"
@@ -177,6 +340,42 @@ people:
       role: "sound designer"
       name: "Paul Arditti"
       person_id: "87427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "UK Associate Lighting Designer"
+      name: "Tom Snell"
+      person_id: "pbp-tomsnell"
+    - department: "design"
+      role: "US Associate Lighting Designer"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "UK Associate Sound Designer"
+      name: "John Owens"
+      person_id: "58275"
+    - department: "design"
+      role: "US Associate Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
   producers:
     - role: "producers"
       name: "Bob Boyett"
@@ -184,8 +383,86 @@ people:
     - role: "producer"
       name: "Richard Willis"
       person_id: "93266"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
+    - role: "NT Technical Producer"
+      name: "Katrina Gilroy"
+      person_id: "pbp-katrinagilroy"
+    - role: "NT Administrative Producer"
+      name: "Robin Hawkes"
+      person_id: "pbp-robinhawkes"
+    - role: "Producer"
+      name: "National Angels Limited"
+      person_id: "pbp-nationalangelslimited"
+    - role: "Producer"
+      name: "Chris Harper"
+      person_id: "pbp-chrisharper"
+    - role: "Producer"
+      name: "Tim Levy"
+      person_id: "104963"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Harris Karma Productions"
+      person_id: "pbp-harriskarmaproductions"
+    - role: "Producer"
+      name: "Deborah Barrera"
+      person_id: "pbp-deborahbarrera"
+    - role: "Producer"
+      name: "Richard Willis"
+      person_id: "93266"
+  crew:
+    - role: "UK Production Manager"
+      name: "Anna Anderson"
+      person_id: "pbp-annaanderson"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Chris Zaccardi"
+      person_id: "17787"
+    - role: "Assistant Stage Manager"
+      name: "Liz Baltes"
+      person_id: "pbp-lizbaltes"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Charlie Rosen"
+      person_id: "17233"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Jacob Colin Cohen"
+      person_id: "pbp-jacobcolincohen"
+      chair: null
+    - instrument: "Lead Guitar"
+      performer: "Austin Moorhead"
+      person_id: "pbp-austinmoorhead"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -430,12 +707,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -475,8 +748,9 @@ One Man, Two Guvnors is a play by Richard Bean, an English adaptation of The Ser
 | --- | --- |
 | Opened | 2012-04-18 |
 | Previewed from | 2012-04-06 |
+| Previews | 13 |
 | Closed | 2012-09-02 |
-| Performances | unknown |
+| Performances | 159 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
@@ -490,11 +764,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alan | Daniel Rigby |
 | Alan Dangle | Daniel Rigby |
 | Alfie | Tom Edden |
 | Charlie Clench | Fred Ridgeway |
 | Dolly | Suzie Toase |
+| Ensemble | Stephen Pilkington |
+| Ensemble | Brian Gonzales |
+| Ensemble | David Ryan Smith |
+| Ensemble | Eli James |
+| Ensemble | Natalie Smith |
+| Ensemble | Sarah Manton |
 | Francis Henshall | James Corden |
+| Gareth; Ensemble | Ben Livingston |
 | Harry Dangle | Martyn Ellis |
 | Lloyd Boateng | Trevor Laird |
 | Pauline Clench | Claire Lams |
@@ -507,23 +789,48 @@ No pre-Broadway engagement recorded.
 | Performer | Sarah Manton |
 | Rachel Crabbe | Jemima Rooper |
 | Stanley Stubbers | Oliver Chris |
+| Unnamed role | Stephen Pilkington |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan; Alfie | Stephen Pilkington | Understudy/Swing |
+| Bass, Lead Singer | Matt Cusack | Understudy/Swing |
+| Charlie Clench | Martyn Ellis | Understudy/Swing |
+| Charlie Clench; Harry Dangle | Ben Livingston | Understudy/Swing |
+| Dolly; Pauline Clench | Sarah Manton | Understudy/Swing |
+| Female Ensemble | Liz Baltes | Understudy/Swing |
+| Francis Henshall | Brian Gonzales | Understudy/Swing |
+| Lead Guitar, Drums, Lead Singer | Charlie Rosen | Understudy/Swing |
+| Lead Singer, Drums | Zach Jones | Understudy/Swing |
+| Lloyd Boateng; Gareth | David Ryan Smith | Understudy/Swing |
+| Rachel Crabbe | Natalie Smith | Understudy/Swing |
+| Stanley Stubbers | Eli James | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Grant Olding |
+| Music Director | Charlie Rosen |
 | music director | Charlie Rosen |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director/Choreographer | Adam Penford |
+| Director | Nicholas Hytner |
+| NT Director | Nicholas Hytner |
+| NT Executive Director | Nick Starr |
+| Physical Comedy Director | Cal McCrystal |
 | director | Nicholas Hytner |
 | physical comedy director | Cal McCrystal |
 
@@ -531,6 +838,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Daryl A Stone |
+| Associate Scenic Designer | Peter Eastman |
+| Costume Design | Mark Thompson |
+| Lighting Design | Mark Henderson |
+| Sound Design | Paul Arditti |
+| UK Associate Lighting Designer | Tom Snell |
+| UK Associate Sound Designer | John Owens |
+| US Associate Lighting Designer | Michael Jones |
+| US Associate Sound Designer | Drew Levy |
 | lighting designer | Mark Henderson |
 | set designer | Mark Thompson |
 | sound designer | Paul Arditti |
@@ -539,21 +855,47 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Company Manager | Elizabeth M Talmadge |
+| General Manager | James Triner |
+| NT Administrative Producer | Robin Hawkes |
+| NT Technical Producer | Katrina Gilroy |
+| Original UK Casting | Alastair Coomer+CDG |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Christine Olver, Jessica Johnson |
+| Producer | Bob Boyett, Broadway+Across+America, Chris Harper, Daryl Roth, Deborah Barrera, Harriet Newman Leve, Harris Karma Productions, JAM Theatricals, National Angels Limited, National Theatre, Richard Willis, Roger Berlind, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Tim Levy |
+| US Casting | The TRC Company |
 | producer | Richard Willis |
 | producers | Bob Boyett |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Liz Baltes |
+| Production Stage Manager | William Joseph Barnes |
+| Stage Manager | Chris Zaccardi |
+| UK Production Manager | Anna Anderson |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Charlie Rosen |
+| Drums/Percussion | Jacob Colin Cohen |
+| Lead Guitar | Austin Moorhead |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Author | Richard Bean |
+| Based on <i>The Servant of Two Masters</i> by | Carlo Goldoni |
+| Dance Captain/Fight Captain | David Ryan Smith |
+| Lead Vocals | Jason Rabinowitz |
+| Production Management | David Benken, Rose Palombo |
+| Production Staff | Actors' Equity Association |
+| Set Design | Mark Thompson |
+| Technical Supervisor | David Benken |
 | playwright | Richard Bean |
 | source material (based on play) | Carlo Goldoni |
 
@@ -600,13 +942,8 @@ In 1963 Brighton, out-of-work skiffle player Francis Henshall becomes separately
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

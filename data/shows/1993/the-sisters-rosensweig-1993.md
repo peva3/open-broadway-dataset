@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-03-03"
   opening: "1993-03-18"
   closing: "1994-07-16"
 counts:
-  previews: null
+  previews: 18
   performances: 556
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,106 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Michael Learned"
+      person_id: "78885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Linda Lavin"
+      person_id: "67778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hal Linden"
+      person_id: "42911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Roberts"
+      person_id: "105955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joanne Camp"
+      person_id: "56116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Hewitt"
+      person_id: "105440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rex Robbins"
+      person_id: "92332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amy Ryan"
+      person_id: "4427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian F O'Byrne"
+      person_id: "12850"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tom Valiunus"
+      performer: "Jonathan Friedman"
+      person_id: "59134"
+      covers: null
+      start: null
+      end: null
+    - character: "Mervyn Kant; Nicholas Pym"
+      performer: "Stan Lachow"
+      person_id: "100796"
+      covers: null
+      start: null
+      end: null
+    - character: "Gorgeous Teitelbaum; Sara Goode"
+      performer: "Lucy Martin"
+      person_id: "70037"
+      covers: null
+      start: null
+      end: null
+    - character: "Pfeni Rosensweig; Sara Goode"
+      performer: "Robin Moseley"
+      person_id: "95163"
+      covers: null
+      start: null
+      end: null
+    - character: "Tess Goode"
+      performer: "Chiara Peacock"
+      person_id: "17586"
+      covers: null
+      start: null
+      end: null
+    - character: "Geoffrey Duncan"
+      performer: "Stephen Stout"
+      person_id: "101409"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -148,6 +247,30 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Dance Sequence Staging"
+      name: "Christopher Chadman"
+      person_id: "18039"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Susan Kee Young Park"
+      person_id: "102117"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "hair designer"
       name: "Antonio Soddu"
@@ -172,10 +295,44 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Guy Sherman"
+      person_id: "42374"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair Design"
+      name: "Antonio Soddu"
+      person_id: "6380"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "stage manager"
       name: "Elise Ann Konstantin"
@@ -186,8 +343,24 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Elise Ann Konstantin"
+      person_id: "29448"
+    - role: "Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nile Lanning"
+      person_id: "pbp-nilelanning"
+      character: "Tess Goode"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-03-07"
@@ -651,11 +824,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -693,7 +863,8 @@ The Sisters Rosensweig is a play by Wendy Wasserstein. The play focuses on three
 | Field | Value |
 | --- | --- |
 | Opened | 1993-03-18 |
-| Previewed from | — |
+| Previewed from | 1993-03-03 |
+| Previews | 18 |
 | Closed | 1994-07-16 |
 | Performances | 556 |
 | Intermissions | 0 |
@@ -723,12 +894,34 @@ No pre-Broadway engagement recorded.
 | Tess Goode | Julie Dretzin |
 | Tom Valiunus | Jonathan Friedman |
 | Tom Valiunus | Patrick Fitzgerald |
+| Unnamed role | Tom Hewitt |
+| Unnamed role | Tony Roberts |
+| Unnamed role | Brian F O'Byrne |
+| Unnamed role | Hal Linden |
+| Unnamed role | Amy Ryan |
+| Unnamed role | Joanne Camp |
+| Unnamed role | Linda Lavin |
+| Unnamed role | Michael Learned |
+| Unnamed role | Rex Robbins |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Geoffrey Duncan | Stephen Stout | Understudy/Swing |
+| Gorgeous Teitelbaum; Sara Goode | Lucy Martin | Understudy/Swing |
+| Mervyn Kant; Nicholas Pym | Stan Lachow | Understudy/Swing |
+| Pfeni Rosensweig; Sara Goode | Robin Moseley | Understudy/Swing |
+| Tess Goode | Chiara Peacock | Understudy/Swing |
+| Tom Valiunus | Jonathan Friedman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Tess Goode | Nile Lanning | Replacement Performer |
 
 ## Music
 
@@ -738,6 +931,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Susan Kee Young Park |
+| Dance Sequence Staging | Christopher Chadman |
+| Director | Daniel Sullivan |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | assistant director | Susan Kee Young Park |
 | director | Daniel Sullivan |
 | lct director of development | Hattie K Jutagir |
@@ -747,6 +946,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair Design | Antonio Soddu |
+| Lighting Design | Pat Collins |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Aural Fixation, Guy Sherman |
+| Wig Design | Paul Huntley |
 | costume designer | Jane Greenwood |
 | hair designer | Antonio Soddu |
 | lighting designer | Pat Collins |
@@ -758,6 +963,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Edward J Nelson, Florie Seery |
+| LCT Casting | Daniel Swee |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Florie Seery |
 | lct casting | Daniel Swee |
@@ -769,6 +981,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Elise Ann Konstantin, Rick Steiger |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Roy Harris |
 | stage manager | Elise Ann Konstantin |
@@ -781,6 +996,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Scarlet Pimpernel" song | William Finn |
+| Dialect Coach | Lilene Mansell |
+| First performed in workshop in association with Lincoln Center | Seattle Repertory Theatre |
+| LCT Dramaturg | Anne Cattaneo |
+| Playwright | Wendy Wasserstein |
 | dialect coach | Lilene Mansell |
 | lct dramaturg | Anne Cattaneo |
 | playwright | Wendy Wasserstein |
@@ -827,13 +1047,9 @@ Sara, who lives in London, is a representative for a major Hong Kong bank and is
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

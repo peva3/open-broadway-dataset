@@ -13,13 +13,13 @@ dates:
   opening: "2017-04-02"
   closing: "2019-01-06"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 737
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2017-04-02"
       end: "2019-01-06"
@@ -100,7 +100,128 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jason Bowen"
+      person_id: "pbp-jasonbowen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Akron Watson"
+      person_id: "1529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex Mandell"
+      person_id: "2516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Preston Truman Boyd"
+      person_id: "90393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clifton Duncan"
+      person_id: "pbp-cliftonduncan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mara Davi"
+      person_id: "71949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amelia McClain"
+      person_id: "4268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harrison Unger"
+      person_id: "pbp-harrisonunger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Evans"
+      person_id: "pbp-markevans"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Fielding"
+      person_id: "59129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ned Noyes"
+      person_id: "84058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Toccarra Cash"
+      person_id: "pbp-toccarracash"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashley Bryant"
+      person_id: "7472"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Max; Chris; Dennis; Jonathan; Trevor"
+      performer: "Matthew Cavendish"
+      person_id: "76673"
+      covers: null
+      start: null
+      end: null
+    - character: "Max; Chris; Dennis; Jonathan; Robert"
+      performer: "Jonathan Fielding"
+      person_id: "59129"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandra; Annie"
+      performer: "Bryony Corrigan"
+      person_id: "13346"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandra; Annie; Trevor"
+      performer: "Amelia McClain"
+      person_id: "4268"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert"
+      performer: "Greg Tannahill"
+      person_id: "41916"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,6 +229,14 @@ people:
       role: "director"
       name: "Mark Bell"
       person_id: "74577"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Bell"
+      person_id: "74577"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Matt DiCarlo"
+      person_id: "pbp-mattdicarlo"
     - department: "design"
       role: "sound designer"
       name: "Andy Johnson"
@@ -124,13 +253,135 @@ people:
       role: "costume designer"
       name: "Roberto Surace"
       person_id: "95105"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nigel Hook"
+      person_id: "84817"
+    - department: "design"
+      role: "Costume Design"
+      name: "Roberto Surace"
+      person_id: "95105"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ric Mountjoy"
+      person_id: "92403"
+    - department: "design"
+      role: "Sound Design"
+      name: "Andrew Johnson"
+      person_id: "pbp-andrewjohnson"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Lisa Zinni"
+      person_id: "68067"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Jenks"
+      person_id: "pbp-amandajenks"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jeremy Cunningham"
+      person_id: "54722"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Beth Lake"
+      person_id: "pbp-bethlake"
   producers:
     - role: "producer"
       name: "John Yonover"
       person_id: "58874"
-  crew: []
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "J.J. Abrams"
+      person_id: "pbp-jjabrams"
+    - role: "Producer"
+      name: "Kenny Wax"
+      person_id: "pbp-kennywax"
+    - role: "Producer"
+      name: "Stage Presence Ltd."
+      person_id: "pbp-stagepresenceltd"
+    - role: "Producer"
+      name: "Catherine Schreiber"
+      person_id: "15458"
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "Double Gemini Productions / deRoy-Brunish"
+      person_id: "pbp-doublegeminiproductionsderoybrunish"
+    - role: "Producer"
+      name: "Damian Arnold / TC Beech"
+      person_id: "pbp-damianarnoldtcbeech"
+    - role: "Producer"
+      name: "Greenleaf Productions / Bard-Roth"
+      person_id: "pbp-greenleafproductionsbardroth"
+    - role: "Producer"
+      name: "Martian Entertainment / Jack Lane / John Yonover"
+      person_id: "pbp-martianentertainmentjacklanejohnyonover"
+    - role: "Producer"
+      name: "Lucas McMahon"
+      person_id: "69742"
+    - role: "Originating Producer"
+      name: "Mischief Worldwide Ltd."
+      person_id: "pbp-mischiefworldwideltd"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Matt DiCarlo"
+      person_id: "pbp-mattdicarlo"
+    - role: "Stage Manager"
+      name: "Sharika Niles"
+      person_id: "99509"
+    - role: "Production Stage Manager"
+      name: "Sharika Niles"
+      person_id: "99509"
+    - role: "Stage Manager"
+      name: "Alfredo Macias"
+      person_id: "pbp-alfredomacias"
+    - role: "Stage Manager"
+      name: "Rachel Bauder"
+      person_id: "pbp-rachelbauder"
+    - role: "Stage Manager"
+      name: "David Sugarman"
+      person_id: "22327"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ashley Reyes"
+      person_id: "pbp-ashleyreyes"
+      character: "Annie; Sandra"
+    - role: "Replacement Performer"
+      name: "Katie Sexton"
+      person_id: "pbp-katiesexton"
+      character: "Annie; Sandra"
+    - role: "Replacement Performer"
+      name: "Ned Noyes"
+      person_id: "84058"
+      character: "Chris; Dennis; Max; Jonathan; Trevor"
+    - role: "Replacement Performer"
+      name: "Adam Daveline"
+      person_id: "pbp-adamdaveline"
+      character: "Chris; Dennis; Max; Robert; Trevor"
+    - role: "Replacement Performer"
+      name: "Quinn VanAntwerp"
+      person_id: "pbp-quinnvanantwerp"
+      character: "Dennis; Jonathan; Max; Trevor"
+    - role: "Replacement Performer"
+      name: "Jason Bowen"
+      person_id: "pbp-jasonbowen"
+      character: "Jonathan"
+    - role: "Replacement Performer"
+      name: "Michael Thatcher"
+      person_id: "pbp-michaelthatcher"
+      character: "Jonathan; Robert; Trevor"
+    - role: "Replacement Performer"
+      name: "Akron Watson"
+      person_id: "1529"
+      character: "Robert"
+    - role: "Replacement Performer"
+      name: "Preston Truman Boyd"
+      person_id: "90393"
+      character: "Robert; Dennis; Jonathan; Max; Trevor"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-03-12"
@@ -649,12 +900,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -680,7 +928,7 @@ sources:
 
 # The Play That Goes Wrong
 
-*Original play · opened 02 April 2017 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 02 April 2017 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -693,11 +941,12 @@ The original production has been running since 2012 in London, where it won Best
 | --- | --- |
 | Opened | 2017-04-02 |
 | Previewed from | 2017-03-09 |
+| Previews | 27 |
 | Closed | 2019-01-06 |
-| Performances | unknown |
+| Performances | 737 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -718,12 +967,45 @@ No pre-Broadway engagement recorded.
 | Robert | Henry Lewis |
 | Sandra | Charlie Russell |
 | Trevor | Rob Falconer |
+| Unnamed role | Akron Watson |
+| Unnamed role | Alex Mandell |
+| Unnamed role | Amelia McClain |
+| Unnamed role | Jonathan Fielding |
+| Unnamed role | Mara Davi |
+| Unnamed role | Ashley Bryant |
+| Unnamed role | Ned Noyes |
+| Unnamed role | Preston Truman Boyd |
+| Unnamed role | Clifton Duncan |
+| Unnamed role | Harrison Unger |
+| Unnamed role | Jason Bowen |
+| Unnamed role | Mark Evans |
+| Unnamed role | Toccarra Cash |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Max; Chris; Dennis; Jonathan; Robert | Jonathan Fielding | Understudy/Swing |
+| Max; Chris; Dennis; Jonathan; Trevor | Matthew Cavendish | Understudy/Swing |
+| Robert | Greg Tannahill | Understudy/Swing |
+| Sandra; Annie | Bryony Corrigan | Understudy/Swing |
+| Sandra; Annie; Trevor | Amelia McClain | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie; Sandra | Ashley Reyes | Replacement Performer |
+| Annie; Sandra | Katie Sexton | Replacement Performer |
+| Chris; Dennis; Max; Jonathan; Trevor | Ned Noyes | Replacement Performer |
+| Chris; Dennis; Max; Robert; Trevor | Adam Daveline | Replacement Performer |
+| Dennis; Jonathan; Max; Trevor | Quinn VanAntwerp | Replacement Performer |
+| Jonathan | Jason Bowen | Replacement Performer |
+| Jonathan; Robert; Trevor | Michael Thatcher | Replacement Performer |
+| Robert | Akron Watson | Replacement Performer |
+| Robert; Dennis; Jonathan; Max; Trevor | Preston Truman Boyd | Replacement Performer |
 
 ## Music
 
@@ -733,12 +1015,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Matt DiCarlo |
+| Director | Mark Bell |
 | director | Mark Bell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amanda Jenks |
+| Associate Costume Designer | Lisa Zinni |
+| Associate Lighting Designer | Jeremy Cunningham |
+| Associate Sound Designer | Beth Lake |
+| Costume Design | Roberto Surace |
+| Lighting Design | Ric Mountjoy |
+| Scenic Design | Nigel Hook |
+| Sound Design | Andrew Johnson |
 | costume designer | Roberto Surace |
 | lighting designer | Ric Mountjoy |
 | set designer | Nigel Hook |
@@ -748,11 +1040,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Company Manager | Jim Brady, Michelle Tamagawa |
+| General Press Representative | Aperture Public Relations |
+| Originating Producer | Mischief Worldwide Ltd. |
+| Press Representative | Adrian Bryan Brown, Imani Punch, Jackie Green, Joe Perrotta, Michelle Farabaugh |
+| Producer | Catherine Schreiber, Damian Arnold / TC Beech, Double Gemini Productions / deRoy-Brunish, Greenleaf Productions / Bard-Roth, J.J. Abrams, Ken Davenport, Kenny Wax, Kevin McCollum, Lucas McMahon, Martian Entertainment / Jack Lane / John Yonover, Stage Presence Ltd. |
+| U.S. Casting | Stephen Kopel |
 | producer | John Yonover |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Matt DiCarlo, Sharika Niles |
+| Stage Manager | Alfredo Macias, David Sugarman, Rachel Bauder, Sharika Niles |
 
 ## Orchestra
 
@@ -762,6 +1064,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Bespoke Theatricals |
+| Original Music | Rob Falconer |
+| Playwright | Henry Lewis, Henry Shields, Jonathan Sayer |
+| Production Management | David Benken |
+| U.S. Production Photographer | Jeremy Daniel |
+| UK Production Management | Digby Robinson |
+| Vocal Coach | Kate Wilson |
 | author | Henry Shields |
 
 ## Box Office
@@ -803,13 +1112,9 @@ During the performance, a plethora of disasters befalls the actors, including do
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-10-27"
   opening: "1970-11-03"
   closing: "1971-01-03"
 counts:
-  previews: null
+  previews: 4
   performances: 72
   intermissions: 1
 runtime_minutes: null
@@ -123,6 +123,10 @@ people:
       role: "musical director"
       name: "Murray Rumshinsky"
       person_id: "83060"
+    - department: "music"
+      role: "Musical Director"
+      name: "Murray Rumshinsky"
+      person_id: "83060"
     - department: "direction"
       role: "choreographer"
       name: "Henrietta Jacobson"
@@ -131,9 +135,27 @@ people:
       role: "director"
       name: "Jacob Jacobs"
       person_id: "50878"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Jacob Jacobs"
+      person_id: "50878"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Henrietta Jacobson"
+      person_id: "45940"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Barry Arnold"
+      person_id: "8507"
+  producers:
+    - role: "Producer"
+      name: "Jacob Jacobs"
+      person_id: "50878"
   crew:
     - role: "stage manager"
+      name: "Mordecai Yachson"
+      person_id: "81781"
+    - role: "Stage Manager"
       name: "Mordecai Yachson"
       person_id: "81781"
   orchestra: []
@@ -171,7 +193,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -198,7 +219,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1970-11-03 |
-| Previewed from | — |
+| Previewed from | 1970-10-27 |
+| Previews | 4 |
 | Closed | 1971-01-03 |
 | Performances | 72 |
 | Intermissions | 1 |
@@ -232,10 +254,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Murray Rumshinsky |
 | composer | Murray Rumshinsky |
 | lyricist | Jacob Jacobs |
 | musical director | Murray Rumshinsky |
@@ -244,17 +271,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Henrietta Jacobson |
+| Director | Jacob Jacobs |
 | choreographer | Henrietta Jacobson |
 | director | Jacob Jacobs |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Barry Arnold |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Rose Goldstein |
+| General Manager | Joseph R Burstin |
+| Press Representative | William Mercur |
+| Producer | Jacob Jacobs |
 | company manager | Rose Goldstein |
 | general manager | Joseph R Burstin |
 | press representative | William Mercur |
@@ -263,6 +298,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Mordecai Yachson |
 | stage manager | Mordecai Yachson |
 
 ## Orchestra
@@ -273,6 +309,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Harry Kalmanowich |
+| Lyrics | Jacob Jacobs |
+| Music | Murray Rumshinsky |
 | bookwriter | H Kalmanov |
 | production design | Barry Arnold |
 
@@ -294,7 +333,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

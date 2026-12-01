@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-09-02"
   opening: "1975-09-18"
   closing: "1975-11-23"
 counts:
-  previews: null
+  previews: 19
   performances: 85
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1975-09-18"
       end: "1975-11-23"
@@ -156,7 +156,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Salesman"
+      performer: "Donald Gantry"
+      person_id: "24250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wint Selby"
+      performer: "Seán Griffin"
+      person_id: "99398"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Essie Miller; Lily Miller"
+      performer: "Shirley Bryan"
+      person_id: "99893"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Miller; Richard Miller; Wint Selby"
+      performer: "Thomas Leopold"
+      person_id: "104606"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle; Mildred Miller; Muriel McComber; Norah"
+      performer: "Alexandra Stoddart"
+      person_id: "2766"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -164,6 +196,18 @@ people:
       role: "director"
       name: "Arvin Brown"
       person_id: "7444"
+    - department: "direction"
+      role: "Director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "Bill Walker"
@@ -176,6 +220,18 @@ people:
       role: "scenic designer"
       name: "Steven Rubin"
       person_id: "101702"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Steven Rubin"
+      person_id: "101702"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ronald Wallace"
+      person_id: "95820"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -183,6 +239,12 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+    - role: "Producer"
+      name: "The Long Wharf Theatre"
+      person_id: "pbp-thelongwharftheatre"
   crew:
     - role: "stage manager"
       name: "James Bernardi"
@@ -190,6 +252,12 @@ people:
     - role: "production stage manager"
       name: "Nina Seely"
       person_id: "84976"
+    - role: "Production Stage Manager"
+      name: "Nina Seely"
+      person_id: "84976"
+    - role: "Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
   orchestra: []
   replacements: []
 box_office:
@@ -236,11 +304,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -266,7 +331,7 @@ sources:
 
 # Ah, Wilderness!
 
-*Revival play · opened 18 September 1975 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 18 September 1975 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -278,12 +343,13 @@ The play was successful in its first Broadway production and the touring product
 | Field | Value |
 | --- | --- |
 | Opened | 1975-09-18 |
-| Previewed from | — |
+| Previewed from | 1975-09-02 |
+| Previews | 19 |
 | Closed | 1975-11-23 |
 | Performances | 85 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -308,16 +374,26 @@ No pre-Broadway engagement recorded.
 | Norah | Linda Hunt |
 | Richard Miller | Richard Backus |
 | Salesman | Don Gantry |
+| Salesman | Donald Gantry |
 | Sid Davis | John Braden |
 | Tommy Miller | Glenn Zachar |
 | Wint Selby | Thomas Leopold |
 | Wint Selby | Sean G Griffin |
+| Wint Selby | Seán Griffin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Miller; Richard Miller; Wint Selby | Thomas Leopold | Understudy/Swing |
+| Belle; Mildred Miller; Muriel McComber; Norah | Alexandra Stoddart | Understudy/Swing |
+| Essie Miller; Lily Miller | Shirley Bryan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -327,12 +403,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Arvin Brown |
+| Managing Director | Paul Libin |
 | director | Arvin Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Walker |
+| Lighting Design | Ronald Wallace |
+| Scenic Design | Steven Rubin |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | Steven Rubin |
@@ -341,6 +423,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Advertising | Don Josephson, The Blaine Thompson Agency |
+| Circle in the Square General Press Representative | Merle Debuskey |
+| Press | Susan L Schulman |
+| Producer | Circle in the Square, The Long Wharf Theatre |
 | circle in the square advertising | Don Josephson |
 | circle in the square general press representative | Merle Debuskey |
 | circle in the square press representative | Susan L Schulman |
@@ -352,6 +438,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Nina Seely |
+| Stage Manager | James Bernardi |
 | production stage manager | Nina Seely |
 | stage manager | James Bernardi |
 
@@ -363,6 +451,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Manager | William Conn |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -390,15 +480,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

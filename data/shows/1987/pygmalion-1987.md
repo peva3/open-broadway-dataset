@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-04-14"
   opening: "1987-04-26"
   closing: "1987-08-02"
 counts:
-  previews: null
+  previews: 15
   performances: 113
   intermissions: 0
 runtime_minutes: null
@@ -150,12 +150,77 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Freddy Eynsford Hill"
+      performer: "Osmund Bullock"
+      person_id: "pbp-osmundbullock"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Professor Higgins"
+      performer: "Ivar Brogger"
+      person_id: "49145"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara Eynsford Hill"
+      performer: "Selena Carey Jones"
+      person_id: "99223"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred Doolittle; Sarcastic Bystander"
+      performer: "Edward Conery"
+      person_id: "27780"
+      covers: null
+      start: null
+      end: null
+    - character: "Freddy Eynsford Hill"
+      performer: "Robertson Dean"
+      person_id: "95111"
+      covers: null
+      start: null
+      end: null
+    - character: "Parlourmaid"
+      performer: "Wendy Makkena"
+      person_id: "109701"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Eynsford Hill; Mrs. Pearce"
+      performer: "Lucy Martin"
+      person_id: "70037"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Pickering"
+      performer: "Richard Neilson"
+      person_id: "93004"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Doolittle"
+      performer: "Kirstie Pooley"
+      person_id: "63949"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Eynsford Hill; Mrs. Higgins"
+      performer: "Angela Thornton"
+      person_id: "4992"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Val May"
+      person_id: "106532"
+    - department: "direction"
+      role: "Director"
       name: "Val May"
       person_id: "106532"
     - department: "design"
@@ -170,8 +235,29 @@ people:
       role: "costume designer"
       name: "Terence Emery"
       person_id: "103417"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas Heap"
+      person_id: "25686"
+    - department: "design"
+      role: "Costume Design"
+      name: "Terence Emery"
+      person_id: "103417"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
+      name: "Duncan C Weldon"
+      person_id: "25925"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
+    - role: "Producer"
       name: "Duncan C Weldon"
       person_id: "25925"
   crew:
@@ -181,6 +267,12 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "John Vivian"
+      person_id: "58740"
   orchestra: []
   replacements: []
 box_office:
@@ -316,11 +408,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -359,7 +448,8 @@ Pygmalion became Shaw's most popular play, enduring in popular culture as the he
 | Field | Value |
 | --- | --- |
 | Opened | 1987-04-26 |
-| Previewed from | — |
+| Previewed from | 1987-04-14 |
+| Previews | 15 |
 | Closed | 1987-08-02 |
 | Performances | 113 |
 | Intermissions | 0 |
@@ -385,6 +475,7 @@ No pre-Broadway engagement recorded.
 | Colonel Pickering | Lionel Jeffries |
 | Eliza Doolittle | Amanda Plummer |
 | Freddy Eynsford Hill | Osmond Bullock |
+| Freddy Eynsford Hill | Osmund Bullock |
 | Mrs. Eynsford Hill | Mary Peach |
 | Mrs. Higgins | Joyce Redman |
 | Mrs. Pearce | Dora Bryan |
@@ -397,7 +488,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfred Doolittle; Sarcastic Bystander | Edward Conery | Understudy/Swing |
+| Clara Eynsford Hill | Selena Carey Jones | Understudy/Swing |
+| Colonel Pickering | Richard Neilson | Understudy/Swing |
+| Eliza Doolittle | Kirstie Pooley | Understudy/Swing |
+| Freddy Eynsford Hill | Robertson Dean | Understudy/Swing |
+| Mrs. Eynsford Hill; Mrs. Higgins | Angela Thornton | Understudy/Swing |
+| Mrs. Eynsford Hill; Mrs. Pearce | Lucy Martin | Understudy/Swing |
+| Parlourmaid | Wendy Makkena | Understudy/Swing |
+| Professor Higgins | Ivar Brogger | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -407,12 +512,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Val May |
 | director | Val May |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Terence Emery |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Douglas Heap |
 | costume designer | Terence Emery |
 | lighting designer | Martin Aronstein |
 | scenic designer | Douglas Heap |
@@ -421,6 +530,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| American Casting | Hughes / Moss Casting |
+| Company Manager | Kathy Lowe |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Duncan C Weldon, Jerome Minskoff, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Kathleen Lowe |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -431,6 +546,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Gold |
+| Stage Manager | John Vivian |
 | production stage manager | Martin Gold |
 | stage manager | John Vivian |
 
@@ -442,6 +559,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Production Supervisor | Jeremiah Harris Associates |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 | production photographer | Martha Swope |
 | production supervisor | Jeremiah Harris Associates |
@@ -492,13 +612,9 @@ Alfred Doolittle, Eliza's father and a dustman, then arrives. He first appears t
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

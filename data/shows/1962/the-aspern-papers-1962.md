@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-02-06"
   opening: "1962-02-07"
   closing: "1962-04-28"
 counts:
-  previews: null
+  previews: 1
   performances: 93
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Assunta; Miss Bordereau; Miss Tina"
+      performer: "Olympia Dukakis"
+      person_id: "86053"
+      covers: null
+      start: null
+      end: null
+    - character: "Pasquale"
+      performer: "Alan Foster"
+      person_id: "1816"
+      covers: null
+      start: null
+      end: null
+    - character: "\"H.J.\""
+      performer: "Patrick Horgan"
+      person_id: "87200"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Prest"
+      performer: "Doreen Richards"
+      person_id: "24585"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Director"
       name: "Margaret Webster"
       person_id: "72713"
     - department: "design"
@@ -116,6 +144,18 @@ people:
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
   producers:
     - role: "producer"
       name: "David Black"
@@ -123,6 +163,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Michael Redgrave Productions"
       person_id: "79101"
+    - role: "Producer"
+      name: "David Black"
+      person_id: "21551"
   crew:
     - role: "stage manager"
       name: "Alan Foster"
@@ -133,6 +176,15 @@ people:
     - role: "production stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "Production Stage Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Stage Manager"
+      name: "Alan Foster"
+      person_id: "1816"
+    - role: "Assistant Stage Manager"
+      name: "Doreen Richards"
+      person_id: "24585"
   orchestra: []
   replacements: []
 box_office:
@@ -164,12 +216,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -195,7 +244,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1962-02-07 |
-| Previewed from | — |
+| Previewed from | 1962-02-06 |
+| Previews | 1 |
 | Closed | 1962-04-28 |
 | Performances | 93 |
 | Intermissions | 0 |
@@ -226,7 +276,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "H.J." | Patrick Horgan | Understudy/Swing |
+| Assunta; Miss Bordereau; Miss Tina | Olympia Dukakis | Understudy/Swing |
+| Mrs. Prest | Doreen Richards | Understudy/Swing |
+| Pasquale | Alan Foster | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -236,12 +295,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Webster |
 | director | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Alvin Colt |
 | scenic designer | Ben Edwards |
 
@@ -249,6 +312,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Assistant Press Representative | Mary Bryant |
+| Company Manager | Herb Cherin |
+| General Manager | Richard Horner |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | David Black |
 | advertising | Fred Golden |
 | assistant press representative | Mary Bryant |
 | company manager | Herb Cherin |
@@ -261,6 +330,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Doreen Richards |
+| Production Stage Manager | Jose Véga |
+| Stage Manager | Alan Foster |
 | assistant stage manager | Doreen Richards |
 | production stage manager | Jose Véga |
 | stage manager | Alan Foster |
@@ -273,6 +345,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a story by | Henry James |
+| Produced by Arrangement with | F. E. S. Plays, Ltd., Michael Redgrave Productions, Peter Daubeny |
+| Writer | Michael Redgrave |
 | assistant to mr. edwards | Robin Wagner |
 | playwright | Michael Redgrave |
 
@@ -294,8 +369,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -303,7 +376,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

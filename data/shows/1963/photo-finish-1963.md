@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-02-11"
   opening: "1963-02-12"
   closing: "1963-06-27"
 counts:
-  previews: null
+  previews: 1
   performances: 159
   intermissions: 0
 runtime_minutes: null
@@ -114,7 +114,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sam Young; Tommy"
+      performer: "John Horton"
+      person_id: "57750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ada Cooney; Clarice"
+      performer: "Jessica Walter"
+      person_id: "55211"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Stella"
+      performer: "Patricia Cutts"
+      person_id: "86960"
+      covers: null
+      start: null
+      end: null
+    - character: "Reginald Kinsale, Esq.; Sam Elderly; Sam Old"
+      performer: "Stephen Elliott"
+      person_id: "101254"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam Young"
+      performer: "Ronald Colby"
+      person_id: "95735"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,6 +154,14 @@ people:
       role: "director"
       name: "Peter Ustinov"
       person_id: "89452"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Ustinov"
+      person_id: "89452"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Garland"
+      person_id: "pbp-nicholasgarland"
     - department: "design"
       role: "lighting designer"
       name: "Charles Elson"
@@ -130,15 +170,35 @@ people:
       role: "scenic designer"
       name: "Don Ashton"
       person_id: "23903"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Don Ashton"
+      person_id: "23903"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer"
       name: "Joseph E Levine"
       person_id: "59560"
+    - role: "Producer"
+      name: "Joseph E Levine"
+      person_id: "59560"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   crew:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
     - role: "stage manager"
+      name: "Ronald Colby"
+      person_id: "95735"
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
       name: "Ronald Colby"
       person_id: "95735"
   orchestra: []
@@ -187,11 +247,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -241,7 +298,8 @@ Photo finishing, the chemical means by which photographic film and paper are tre
 | Field | Value |
 | --- | --- |
 | Opened | 1963-02-12 |
-| Previewed from | — |
+| Previewed from | 1963-02-11 |
+| Previews | 1 |
 | Closed | 1963-06-27 |
 | Performances | 159 |
 | Intermissions | 0 |
@@ -257,6 +315,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ada Cooney; Clarice | Jessica Walter |
 | Alice | Paddy Edwards |
 | Clarice | Jessica Walter |
 | Mrs. Kinsale | Cynthia Latham |
@@ -266,6 +325,7 @@ No pre-Broadway engagement recorded.
 | Sam in Middle Age | Donald Davis |
 | Sam Old | Peter Ustinov |
 | Sam Young | Ronald Colby |
+| Sam Young; Tommy | John Horton |
 | Stella | Eileen Herlie |
 | Stella | Patricia Cutts |
 | Tommy | John Horton |
@@ -274,7 +334,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Reginald Kinsale, Esq.; Sam Elderly; Sam Old | Stephen Elliott | Understudy/Swing |
+| Sam Young | Ronald Colby | Understudy/Swing |
+| Stella | Patricia Cutts | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -284,12 +352,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Nicholas Garland, Peter Ustinov |
 | director | Peter Ustinov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Charles Elson |
+| Scenic Design | Don Ashton |
 | lighting designer | Charles Elson |
 | scenic designer | Don Ashton |
 
@@ -297,6 +368,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| General Manager | C Edwin Knill |
+| Press Representative | Ben Washer, Frank Goodman |
+| Producer | Alfred De Liagre, Jr., Joseph E Levine |
 | advertising | Fred Golden |
 | general manager | C Edwin Knill |
 | press representative | Ben Washer |
@@ -306,6 +381,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Janney |
+| Stage Manager | Ronald Colby |
 | production stage manager | Ben Janney |
 | stage manager | Ronald Colby |
 
@@ -317,6 +394,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Frank Thompson |
+| Writer | Peter Ustinov |
 | costume supervisor | Frank Thompson |
 | playwright | Peter Ustinov |
 | theatre owner / operator | Michael Myerberg |
@@ -345,15 +424,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,22 +7,22 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-11-14"
   opening: "1963-11-18"
-  closing: null
+  closing: "1963-11-23"
 counts:
-  previews: null
+  previews: 4
   performances: 7
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1963-11-18"
-      end: null
+      end: "1963-11-23"
       note: null
   pre_broadway:
     flagged: false
@@ -91,14 +91,31 @@ people:
       role: "musical director"
       name: "Sydney Beck"
       person_id: "102515"
+    - department: "music"
+      role: "Musical Director"
+      name: "Sydney Beck"
+      person_id: "102515"
     - department: "direction"
       role: "director"
+      name: "Douglas Campbell"
+      person_id: "25644"
+    - department: "direction"
+      role: "Director"
       name: "Douglas Campbell"
       person_id: "25644"
   producers:
     - role: "producer"
       name: "E E Fogelson"
       person_id: "26074"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "E E Fogelson"
+      person_id: "26074"
+    - role: "Producer"
+      name: "Santa Fe Productions, Inc."
+      person_id: "pbp-santafeproductionsinc"
   crew:
     - role: "stage manager"
       name: "Douglas Rain"
@@ -106,6 +123,12 @@ people:
     - role: "production stage manager"
       name: "Edward Payson Call"
       person_id: "28199"
+    - role: "Production Stage Manager"
+      name: "Edward Payson Call"
+      person_id: "28199"
+    - role: "Stage Manager"
+      name: "Douglas Rain"
+      person_id: "25735"
   orchestra: []
   replacements: []
 box_office:
@@ -141,8 +164,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -162,20 +183,21 @@ sources:
 
 # The Golden Age
 
-*Original production · opened 18 November 1963 at the Lyceum Theatre (Broadway), New York*
+*Original production · opened 18 November 1963 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1963-11-18 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1963-11-14 |
+| Previews | 4 |
+| Closed | 1963-11-23 |
 | Performances | 7 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -199,10 +221,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Sydney Beck |
 | composer | Sydney Beck |
 | musical director | Sydney Beck |
 
@@ -210,6 +237,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Douglas Campbell |
 | director | Douglas Campbell |
 
 ## Design
@@ -220,12 +248,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arthur Cantor |
+| Producer | Arthur Cantor, E E Fogelson, Santa Fe Productions, Inc. |
 | producer | E E Fogelson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Edward Payson Call |
+| Stage Manager | Douglas Rain |
 | production stage manager | Edward Payson Call |
 | stage manager | Douglas Rain |
 
@@ -237,6 +269,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Writings | Thomas Dekker, William Shakespeare |
+| Music | Sydney Beck |
+| Writer | Richard Johnson |
 | playwright | Richard Johnson |
 
 ## Box Office
@@ -257,8 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

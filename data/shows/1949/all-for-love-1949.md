@@ -121,6 +121,195 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singing Ensemble"
+      performer: "Gloria Benson"
+      person_id: "41024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Janet Bethel"
+      person_id: "52834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Ann Blackburn"
+      person_id: "pbp-annblackburn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Thomas Bowman"
+      person_id: "104366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Arthur Carroll"
+      person_id: "6904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Cary Conway"
+      person_id: "pbp-caryconway"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Norma Doggett"
+      person_id: "85284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Ruth Edberg"
+      person_id: "pbp-ruthedberg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Arlyne Frank"
+      person_id: "6626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Marilyn Frechette"
+      person_id: "73832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peter Gladke"
+      person_id: "89170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Jean Handzlik"
+      person_id: "53581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "John Henson"
+      person_id: "57705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Janie Janvier"
+      person_id: "53015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Sid Lawson"
+      person_id: "100032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Carol Lee"
+      person_id: "14761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Verne Rogers"
+      person_id: "pbp-vernerogers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Helena Schurgot"
+      person_id: "45753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Shawley"
+      person_id: "94808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Tiny Shimp"
+      person_id: "pbp-tinyshimp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Frank Stevens"
+      person_id: "35984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Yvonne Tibor"
+      person_id: "112445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Prue Ward"
+      person_id: "90468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Jack Warner"
+      person_id: "50730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Helen Wenzel"
+      person_id: "45691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Onna White"
+      person_id: "86080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Patricia Wymore"
+      person_id: "pbp-patriciawymore"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -133,12 +322,36 @@ people:
       role: "musical director"
       name: "Clay Warnick"
       person_id: "18917"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestration"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestration"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Reveaux"
       person_id: "28245"
     - department: "direction"
       role: "choreographer"
+      name: "Eric Victor"
+      person_id: "31279"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Reveaux"
+      person_id: "28245"
+    - department: "direction"
+      role: "Choreography"
       name: "Eric Victor"
       person_id: "31279"
     - department: "design"
@@ -149,8 +362,22 @@ people:
       role: "scenic designer"
       name: "Edward Gilbert"
       person_id: "27913"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Design"
+      name: "Billy Livingston"
+      person_id: "11564"
   producers:
     - role: "producer"
+      name: "Sammy Lambert"
+      person_id: "98280"
+    - role: "Producer"
+      name: "Anthony B Farrell"
+      person_id: "6123"
+    - role: "Producer"
       name: "Sammy Lambert"
       person_id: "98280"
   crew: []
@@ -218,6 +445,7 @@ sources:
 | --- | --- |
 | Opened | 1949-01-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-05-07 |
 | Performances | 121 |
 | Intermissions | 1 |
@@ -233,6 +461,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dancing Ensemble | Yvonne Tibor |
+| Dancing Ensemble | Carol Lee |
+| Dancing Ensemble | Helen Wenzel |
+| Dancing Ensemble | Jack Warner |
+| Dancing Ensemble | Janet Bethel |
+| Dancing Ensemble | Jean Handzlik |
+| Dancing Ensemble | Norma Doggett |
+| Dancing Ensemble | Onna White |
+| Dancing Ensemble | Prue Ward |
+| Dancing Ensemble | Tiny Shimp |
+| Dancing Ensemble | Verne Rogers |
 | Performer | Budd Rogerson |
 | Performer | Dick Smart |
 | Performer | Grace Hartman |
@@ -244,8 +483,24 @@ No pre-Broadway engagement recorded.
 | Performer | Patrice Wymore |
 | Performer | Paul Hartman |
 | Performer | Paul Reed |
+| Performer | Peter Gladke |
 | Performer | Richard D'Arcy |
+| Performer | Robert Shawley |
 | Performer | Bert Wheeler |
+| Performer | Patricia Wymore |
+| Singing Ensemble | Sid Lawson |
+| Singing Ensemble | Thomas Bowman |
+| Singing Ensemble | Frank Stevens |
+| Singing Ensemble | Gloria Benson |
+| Singing Ensemble | Helena Schurgot |
+| Singing Ensemble | Janie Janvier |
+| Singing Ensemble | John Henson |
+| Singing Ensemble | Arlyne Frank |
+| Singing Ensemble | Arthur Carroll |
+| Singing Ensemble | Marilyn Frechette |
+| Singing Ensemble | Ann Blackburn |
+| Singing Ensemble | Cary Conway |
+| Singing Ensemble | Ruth Edberg |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -253,10 +508,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestration | Don Walker, Hans Spialek, Robert Russell Bennett, Ted Royal |
 | composer/lyricist | Allan Roberts |
 | musical director | Clay Warnick |
 
@@ -264,6 +524,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Eric Victor |
+| Staging | Edward Reveaux |
 | choreographer | Eric Victor |
 | director (staging) | Edward Reveaux |
 
@@ -271,6 +533,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Billy Livingston |
+| Scenic Design | Edward Gilbert |
 | costume designer | Billy Livingston |
 | scenic designer | Edward Gilbert |
 
@@ -278,6 +542,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Anthony B Farrell, Sammy Lambert |
 | producer | Sammy Lambert |
 
 ## Stage Crew
@@ -292,6 +557,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Allan Roberts, Lester Lee |
+| Music | Allan Roberts, Lester Lee |
+| Sketch Editor | Max Shulman |
 | sketches | Billy K Wells |
 
 ## Box Office

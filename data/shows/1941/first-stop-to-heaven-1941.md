@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Parsons"
+      performer: "Frances E Brandt"
+      person_id: "34607"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,12 +157,23 @@ people:
       role: "director"
       name: "Robert Henderson"
       person_id: "94239"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Henderson"
+      person_id: "94239"
     - department: "design"
       role: "scenic designer"
       name: "Louis Kennel"
       person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
   producers:
     - role: "producer"
+      name: "Margaret Hewes"
+      person_id: "72461"
+    - role: "Producer"
       name: "Margaret Hewes"
       person_id: "72461"
   crew: []
@@ -223,6 +241,7 @@ sources:
 | --- | --- |
 | Opened | 1941-01-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-01-11 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -249,6 +268,7 @@ No pre-Broadway engagement recorded.
 | Mailman | Willard Cary |
 | Mike | Edward Jurist |
 | Mrs. Parsons | Frances Brandt |
+| Mrs. Parsons | Frances E Brandt |
 | Policeman | Robert K Adams |
 | Richard | Erik Walz |
 | Ruth | Elena Ryerson |
@@ -261,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -269,18 +293,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Henderson |
 | director | Robert Henderson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Margaret Hewes |
 | producer | Margaret Hewes |
 
 ## Stage Crew
@@ -295,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Norman Rosten |
 | playwright | Norman Rosten |
 
 ## Box Office

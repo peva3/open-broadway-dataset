@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1927-04-25"
       end: "1927-10-08"
@@ -422,6 +422,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Porter; Ensemble"
+      performer: "William Culloo"
+      person_id: "110453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bus Boy; First Cossack"
+      performer: "Poodles Hanneford"
+      person_id: "90332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barmaid; Ensemble"
+      performer: "Virginia Hassell"
+      person_id: "107896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Petrovitch; Ensemble"
+      performer: "Frank Horn"
+      person_id: "35576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grand Duke's Adjutant; Nicholas; Ensemble"
+      performer: "Starr West Jones"
+      person_id: "101004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Officer; Paul; Ensemble"
+      performer: "Herbert Lyle"
+      person_id: "46660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Waiter; Pinelli; Second Cossack"
+      performer: "James C Morton"
+      person_id: "51290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanislavsky"
+      performer: "Robert E O'Connor"
+      person_id: "94031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. X; Prince Alexis Orloff"
+      performer: "Guy Robertson"
+      person_id: "42372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissionaire; Majordomo"
+      performer: "Edmund Ruffner"
+      person_id: "27346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constantine; Ensemble"
+      performer: "Harry Shackelford"
+      person_id: "44387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loris; Ensemble"
+      performer: "Roy Vitalis"
+      person_id: "96646"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -434,6 +518,10 @@ people:
       role: "composer"
       name: "Emmerich Kalman"
       person_id: "30940"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
     - department: "direction"
       role: "choreographer"
       name: "Allan K Foster"
@@ -442,6 +530,18 @@ people:
       role: "director (staging)"
       name: "Marcel Varneli"
       person_id: "72097"
+    - department: "direction"
+      role: "Staging"
+      name: "JC Huffman"
+      person_id: "49872"
+    - department: "direction"
+      role: "Staging"
+      name: "Marcel Varneli"
+      person_id: "72097"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Allan K Foster"
+      person_id: "3682"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -450,10 +550,24 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -511,7 +625,7 @@ sources:
 
 # The Circus Princess
 
-*Original musical · opened 25 April 1927 at the Winter Garden Theatre (Broadway), New York*
+*Original musical · opened 25 April 1927 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -519,11 +633,12 @@ sources:
 | --- | --- |
 | Opened | 1927-04-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-10-08 |
 | Performances | 192 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -535,10 +650,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Clown | Oscar Lowande |
+| An Officer; Paul; Ensemble | Herbert Lyle |
 | An Old Clown | Fred Derrick |
 | Archbishop | John Henry |
+| Barmaid; Ensemble | Virginia Hassell |
 | Baron Sakuskine | Stanley Harrison |
+| Bus Boy; First Cossack | Poodles Hanneford |
+| Commissionaire; Majordomo | Edmund Ruffner |
 | Constantine | Harry Shackelford |
+| Constantine; Ensemble | Harry Shackelford |
 | Ensemble | Starr West Jones |
 | Ensemble | Stella Shields |
 | Ensemble | Thomas Coppe |
@@ -577,17 +697,24 @@ No pre-Broadway engagement recorded.
 | Ensemble | Sam True |
 | First Cossack | Poodles Hanneford |
 | First Waiter | James C Morton |
+| First Waiter; Pinelli; Second Cossack | James C Morton |
 | Footman | Edouard Grobe |
 | Frau Schlumberger | Florence Morrison |
 | Grand Duke Sergius | George Hassell |
+| Grand Duke's Adjutant; Nicholas; Ensemble | Starr West Jones |
 | Ivan Panin | Joseph Toner |
+| Lieutenant Petrovitch; Ensemble | Frank Horn |
 | Loris | Roy Vitalis |
+| Loris; Ensemble | Roy Vitalis |
 | Mabel Gibson | Gloria Foy |
 | Majordomo | Edmund Ruffner |
+| Mr. X; Prince Alexis Orloff | Guy Robertson |
 | Pelican | George Bickel |
+| Porter; Ensemble | William Culloo |
 | Prince Alexis Orloff | Guy Robertson |
 | Prince Palinsky | Arthur Barry |
 | Princess Fedora Palinska | Desiree Tabor |
+| Stanislavsky | Robert E O'Connor |
 | Stanislavsky | Robert O'Connor |
 | Toni Schlumberger | Ted Doner |
 
@@ -597,10 +724,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Goodman |
 | composer | Emmerich Kalman |
 | musical director | Alfred Goodman |
 
@@ -608,6 +740,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Allan K Foster |
+| Staging | JC Huffman, Marcel Varneli |
 | choreographer | Allan K Foster |
 | director (staging) | Marcel Varneli |
 
@@ -615,6 +749,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -622,6 +758,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -636,6 +773,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Harry B Smith |
+| Music | Emmerich Kalman |
+| Source Material (from the Viennese) | Alfred Grunwald, Julius Brammer |
 | bookwriter | Harry B Smith |
 
 ## Box Office

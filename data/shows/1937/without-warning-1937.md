@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Private Pratt"
+      performer: "Eddie Craven"
+      person_id: "26715"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,14 +136,25 @@ people:
       role: "director (staging)"
       name: "John Hayden"
       person_id: "57677"
+    - department: "direction"
+      role: "Staging"
+      name: "John Hayden"
+      person_id: "57677"
     - department: "design"
       role: "scenic designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Scenic Design"
       name: "Nat Karson"
       person_id: "83728"
   producers:
     - role: "producer"
       name: "A L Jones"
       person_id: "254"
+    - role: "Producer"
+      name: "Al Jones"
+      person_id: "1610"
   crew: []
   orchestra: []
   replacements: []
@@ -203,6 +221,7 @@ sources:
 | --- | --- |
 | Opened | 1937-05-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 17 |
 | Intermissions | 0 |
@@ -229,6 +248,7 @@ No pre-Broadway engagement recorded.
 | Private of the Guard | DAVID RUBIN |
 | Private of the Guard | Frank Ellis |
 | Private of the Guard | Lee Worth |
+| Private Pratt | Eddie Craven |
 | Private Pratt | Edward Craven |
 | Sally | Claire Carleton |
 
@@ -238,6 +258,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,18 +270,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Hayden |
 | director (staging) | John Hayden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Nat Karson |
 | scenic designer | Nat Karson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Al Jones |
 | producer | A L Jones |
 
 ## Stage Crew
@@ -272,6 +299,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ralph Spencer Zink |
 | playwright | Ralph Spencer Zink |
 
 ## Box Office

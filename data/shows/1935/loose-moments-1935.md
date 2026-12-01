@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-02-04"
-  closing: null
+  closing: "1935-02-09"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1935-02-04"
-      end: null
+      end: "1935-02-09"
       note: null
   pre_broadway:
     flagged: false
@@ -122,11 +122,22 @@ people:
       role: "director (staging)"
       name: "Walter Hartwig"
       person_id: "109098"
+    - department: "direction"
+      role: "Staging"
+      name: "Walter Hartwig"
+      person_id: "109098"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
+  producers:
+    - role: "Producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
   crew: []
   orchestra: []
   replacements: []
@@ -163,7 +174,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -193,12 +203,13 @@ sources:
 | --- | --- |
 | Opened | 1935-02-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-02-09 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -227,6 +238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -235,17 +250,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Walter Hartwig |
 | director (staging) | Walter Hartwig |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Walter Hartwig |
 
 ## Stage Crew
 
@@ -259,6 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bertram Hobbs, Courtenay Savage |
 | playwright | Courtenay Savage |
 
 ## Box Office
@@ -279,7 +299,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

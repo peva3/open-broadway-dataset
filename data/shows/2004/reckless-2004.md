@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-09-23"
   opening: "2004-10-14"
   closing: "2004-12-19"
 counts:
-  previews: null
+  previews: 24
   performances: 77
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hostess; Trish; Woman Patient"
+      performer: "Olga Merediz"
+      person_id: "85775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctors One Through Six"
+      performer: "Debra Monk"
+      person_id: "22741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pooty; Sue"
+      performer: "Rosie Perez"
+      person_id: "96336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man in Ski Mask; Tom; Tom Jr."
+      performer: "Thomas Sadoski"
+      person_id: "104737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy; Talk Show Host; Tim Timko"
+      performer: "Jeremy Shamos"
+      person_id: "54754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carson Elrod"
+      person_id: "15185"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Pooty; Rachel; Sue"
+      performer: "Jennifer Mudge"
+      person_id: "54573"
+      covers: null
+      start: null
+      end: null
+    - character: "Lloyd; Man in Ski Mask; Roy; Talk Show Host; Tim Timko; Tom; Tom Jr."
+      performer: "Curtis Mark Williams"
+      person_id: "20139"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,6 +190,58 @@ people:
       role: "fight director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Brokaw"
+      person_id: "74594"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Hilary Adams"
+      person_id: "46948"
+    - department: "direction"
+      role: "MTC Technical Director"
+      name: "William Mohney"
+      person_id: "pbp-williammohney"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Casting Director"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jennifer Zaslow"
+      person_id: "54634"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Director of Artistic Production"
+      name: "Michael Bush"
+      person_id: "78508"
+    - department: "direction"
+      role: "MTC Director of Artistic Operactions"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "Second Stage Artistic Director"
+      name: "Carole Rothman"
+      person_id: "14878"
+    - department: "direction"
+      role: "Second Stage Executive Director"
+      name: "Timothy J. McClimon"
+      person_id: "pbp-timothyjmcclimon"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -168,10 +274,51 @@ people:
       role: "assistant scenic designer"
       name: "Warren Karp"
       person_id: "109519"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Warren Carp"
+      person_id: "pbp-warrencarp"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Justin Townsend"
+      person_id: "61605"
   producers:
     - role: "producer"
       name: "Second Stage Theatre"
       person_id: "99202"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - role: "Producer"
+      name: "Second Stage Theater"
+      person_id: "99201"
   crew:
     - role: "production stage manager"
       name: "James FitzSimmons"
@@ -182,6 +329,18 @@ people:
     - role: "mtc production manager"
       name: "Ryan McMahon"
       person_id: "97548"
+    - role: "MTC Production Manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+    - role: "MTC Associate Production Manager"
+      name: "Bridget Markov"
+      person_id: "12987"
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
   orchestra: []
   replacements: []
 box_office:
@@ -292,11 +451,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -334,7 +490,8 @@ Reckless is a 1995 American black comedy Christmas film directed by Norman René
 | Field | Value |
 | --- | --- |
 | Opened | 2004-10-14 |
-| Previewed from | — |
+| Previewed from | 2004-09-23 |
+| Previews | 24 |
 | Closed | 2004-12-19 |
 | Performances | 77 |
 | Intermissions | 0 |
@@ -351,21 +508,34 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Doctor | Debra Monk |
+| Doctors One Through Six | Debra Monk |
+| Hostess; Trish; Woman Patient | Olga Merediz |
 | Lloyd | Michael O'Keefe |
+| Man in Ski Mask; Tom; Tom Jr. | Thomas Sadoski |
 | Pooty | Jennifer L Mudge |
+| Pooty; Sue | Rosie Perez |
 | Rachel | Jennifer Mudge |
 | Rachel | Mary Louise Parker |
+| Roy; Talk Show Host; Tim Timko | Jeremy Shamos |
 | Sue | Rosie Perez |
 | Tim Timko | Jeremy Shamos |
 | Tom | Thomas Sadoski |
 | Tom Jr. | Curtis Mark Williams |
+| Unnamed role | Carson Elrod |
 | Woman Patient | Olga Merediz |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lloyd; Man in Ski Mask; Roy; Talk Show Host; Tim Timko; Tom; Tom Jr. | Curtis Mark Williams | Understudy/Swing |
+| Pooty; Rachel; Sue | Jennifer Mudge | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -375,6 +545,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Hilary Adams |
+| Director | Mark Brokaw |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Casting Director | David Caparelliotis |
+| MTC Director of Artistic Development | Paige Evans |
+| MTC Director of Artistic Operactions | Mandy Greenfield |
+| MTC Director of Artistic Production | Michael Bush |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Jennifer Zaslow |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Technical Director | William Mohney |
+| Second Stage Artistic Director | Carole Rothman |
+| Second Stage Executive Director | Timothy J. McClimon |
 | assistant director | Hilary Adams |
 | director | Mark Brokaw |
 | fight director | Rick Sordelet |
@@ -388,6 +571,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Tracy Christensen |
+| Assistant Lighting Designer | Justin Townsend |
+| Assistant Set Designer | Warren Carp |
+| Associate Sound Designer | Jill Bc Du Boff |
+| Costume Design | Michael Krass |
+| Lighting Design | Christopher Akerlind |
+| Sound Design | David Van+Tieghem |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Tracy Christensen |
 | assistant lighting designer | Justin Townsend |
 | assistant scenic designer | Warren Karp |
@@ -401,6 +592,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | The TRC Company |
+| Company Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Seth Shepsle |
+| MTC Executive Producer | Lynne Meadow |
+| MTC General Manager | Harold Wolpert |
+| Marketing Consultant | TMG - The Marketing Group |
+| Press Representative | Aaron Meier, Chris Boneau, Jim Byk |
+| Producer | Manhattan+Theatre+Club, Second Stage Theater |
 | casting | Tara Rubin |
 | company manager | Denise Cooper |
 | mtc general manager | Harold Wolpert |
@@ -412,6 +613,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Associate Production Manager | Bridget Markov |
+| MTC Production Manager | Ryan McMahon |
+| Production Stage Manager | James FitzSimmons |
+| Stage Manager | Jill Cordle |
 | mtc production manager | Ryan McMahon |
 | production stage manager | James FitzSimmons |
 | stage manager | Jill Cordle |
@@ -424,6 +629,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Direction | Rick Sordelet |
+| MTC Literary Manager | Emily Shooltz |
+| Original Music | David Van+Tieghem |
+| Photographer | Joan Marcus |
+| Playwright | Craig Lucas |
+| Set Design | Allen Moyer |
+| Sign Language Consultant | Lewis Merkin |
 | playwright | Craig Lucas |
 | playwright assistant | Marc Parees |
 | production assistant | Christine Zinno |
@@ -470,13 +682,9 @@ Several years later, Rachel has started a new life and become a therapist. The w
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

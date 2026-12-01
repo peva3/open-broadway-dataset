@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-03-12"
-  closing: null
+  closing: "1928-03-31"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Century Theatre"
       city: "New York"
       start: "1928-03-12"
-      end: null
+      end: "1928-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -240,6 +240,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Tillinghast; Ruth"
+      performer: "Lotta Fanning"
+      person_id: "68795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bowery Rose; Miss Nembury"
+      performer: "Eunice Hall"
+      person_id: "32542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie Fletcher; Miss Butterfield"
+      performer: "Eve Johnston"
+      person_id: "32767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mac"
+      performer: "John L Kearney"
+      person_id: "57925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bandit; Phil; Victor"
+      performer: "Jean Kirkland"
+      person_id: "53615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flower Girl; Miss Glendening"
+      performer: "Gladys Lake"
+      person_id: "40818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scats"
+      performer: "Vera Myers"
+      person_id: "106911"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,7 +297,14 @@ people:
       role: "director"
       name: "Gene Buck"
       person_id: "37905"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Gene Buck"
+      person_id: "37905"
+  producers:
+    - role: "Producer"
+      name: "Gene Buck"
+      person_id: "37905"
   crew: []
   orchestra: []
   replacements: []
@@ -285,7 +341,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -315,12 +370,13 @@ sources:
 | --- | --- |
 | Opened | 1928-03-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-31 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Century Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -331,8 +387,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Bowery Rose | Eunice Hall |
+| A Bowery Rose; Miss Nembury | Eunice Hall |
 | Abe Levy | Earl Van Horn |
 | Bandit | Jean Kirkland |
+| Bandit; Phil; Victor | Jean Kirkland |
 | Bonzolino | Victor Casmore |
 | Chang | Forrest Yarnall |
 | Chinese Girl | Dolly Pross |
@@ -340,10 +398,13 @@ No pre-Broadway engagement recorded.
 | Cynthia Jones | Inez Van Horn |
 | Diana | Elizabeth Duray |
 | Dinty Moore | Tom Waters |
+| Flower Girl; Miss Glendening | Gladys Lake |
 | J. P. Stillwell | Theodore Babcock |
 | Joey Ling | Jack Stanley |
 | Mac | John Kearney |
+| Mac | John L Kearney |
 | Mary Stillwell | Evelyn Hoey |
+| Minnie Fletcher; Miss Butterfield | Eve Johnston |
 | Miss Buskminster | Queenie French |
 | Miss Butterfield | Eve Johnston |
 | Miss Fairweather | Valerie Raemere |
@@ -354,9 +415,11 @@ No pre-Broadway engagement recorded.
 | Miss Northcliffe | Betty MacDonald |
 | Miss Southworth | Olive Manlet |
 | Miss Stuyvesant | Edith Babson |
+| Miss Tillinghast; Ruth | Lotta Fanning |
 | Paquita | Marguerite Marano |
 | Ruth | Lotta Fanning |
 | Scats | Vera Meyers |
+| Scats | Vera Myers |
 | Shuffling Bill | Irving Fisher |
 | Tillie Dupont | Valerie Raemore |
 | Truly | Leon Errol |
@@ -367,6 +430,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -375,6 +442,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Buck |
 | director | Gene Buck |
 
 ## Design
@@ -383,7 +451,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gene Buck |
 
 ## Stage Crew
 
@@ -395,7 +465,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Clyde North |
+| Lyrics | Anne Caldwell |
+| Music | Raymond Hubbell |
 
 ## Box Office
 
@@ -415,7 +489,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

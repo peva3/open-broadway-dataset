@@ -10,17 +10,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-11-01"
   opening: "2007-11-09"
   closing: "2008-01-06"
 counts:
-  previews: null
+  previews: 13
   performances: 96
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "2007-11-09"
       end: "2008-01-06"
@@ -304,7 +304,231 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cindy Lou Who - Red Cast"
+      performer: "Caroline London"
+      person_id: "14931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cindy Lou Who - White Cast"
+      performer: "Athena Ripka"
+      person_id: "7534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Who - White Cast"
+      performer: "Juliette Allen Angelo"
+      person_id: "61294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty-Lou Who - White Cast"
+      performer: "Jahaan Amin"
+      person_id: "51065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Who - White Cast"
+      performer: "Caitlin Belcik"
+      person_id: "13970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny Who - Red Cast"
+      performer: "Sky Flaherty"
+      person_id: "100397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie Who - White Cast"
+      performer: "Sami Gayle"
+      person_id: "98262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Who - Red Cast"
+      performer: "Brianna Gentilella"
+      person_id: "12979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Who - White Cast"
+      performer: "Joseph Harrington"
+      person_id: "59655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Who - Red Cast"
+      performer: "Michael Hoey"
+      person_id: "78768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Who - Red Cast"
+      performer: "Marina Micalizzi"
+      person_id: "73906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie Who - Red Cast"
+      performer: "Katie Micha"
+      person_id: "62770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Who - White Cast"
+      performer: "Jillian Mueller"
+      person_id: "55427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Who - White Cast"
+      performer: "Jacob Pincus"
+      person_id: "50894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Who - Red Cast"
+      performer: "Simon Pincus"
+      person_id: "100302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny Who - White Cast"
+      performer: "Andy Richardson"
+      person_id: "4897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boo Who - Red Cast"
+      performer: "Jordan Samuels"
+      person_id: "59265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boo Who - White Cast"
+      performer: "Johnny Schaffer"
+      person_id: "58972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Who - Red Cast"
+      performer: "Tianna Jane Stevens"
+      person_id: "104878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty-Lou Who - Red Cast"
+      performer: "Janelle Viscomi"
+      person_id: "52819"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing (Red Cast)"
+      performer: "Eamon Foley"
+      person_id: "26337"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing (Red Cast)"
+      performer: "Amy Griffin"
+      person_id: "4367"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing (Red Cast)"
+      performer: "Liesl Jaye"
+      person_id: "67174"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing (Red Cast); Young Max"
+      performer: "Kurt Kelly"
+      person_id: "64225"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing (White Cast)"
+      performer: "Jess LeProtto"
+      person_id: "55081"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing (White Cast)"
+      performer: "Heather Tepe"
+      person_id: "44889"
+      covers: null
+      start: null
+      end: null
+    - character: "Old Max; The Grinch"
+      performer: "William Ryall"
+      person_id: "111426"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandpa Who; The Grinch"
+      performer: "Jeff Skowron"
+      person_id: "54226"
+      covers: null
+      start: null
+      end: null
+    - character: "Old Max"
+      performer: "Darin DePaul"
+      person_id: "21267"
+      covers: null
+      start: null
+      end: null
+    - character: "Papa Who; Young Max"
+      performer: "Hunter Bell"
+      person_id: "47801"
+      covers: null
+      start: null
+      end: null
+    - character: "Mama Who"
+      performer: "Carly Hughes"
+      person_id: "14577"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Who"
+      performer: "Janet Dickinson"
+      person_id: "52852"
+      covers: null
+      start: null
+      end: null
+    - character: "Cindy Lou Who - White Cast"
+      performer: "Juliette Allen Angelo"
+      person_id: "61294"
+      covers: null
+      start: null
+      end: null
+    - character: "Cindy Lou Who - Red Cast"
+      performer: "Tianna Jane Stevens"
+      person_id: "104878"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -336,6 +560,38 @@ people:
       role: "lyricist"
       name: "Timothy Mason"
       person_id: "105082"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - department: "music"
+      role: "Conductor"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Sue Anschutz"
+      person_id: "101905"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Mark Mitchell"
+      person_id: "74734"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "David Krane"
+      person_id: "21932"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "Bob Richard"
@@ -360,6 +616,30 @@ people:
       role: "associate choreographer (to mr. richard)"
       name: "Shane Rhoades"
       person_id: "99477"
+    - department: "direction"
+      role: "Original Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Director"
+      name: "Mathew August"
+      person_id: "76514"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "John DeLuca"
+      person_id: "57249"
+    - department: "direction"
+      role: "Co-Choreographer"
+      name: "Bob Richard"
+      person_id: "12130"
+    - department: "direction"
+      role: "Associate Choreographer to Mr. Richard"
+      name: "Shane Rhoades"
+      person_id: "99477"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Caitlin Moon"
+      person_id: "13978"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -424,6 +704,70 @@ people:
       role: "assistant scenic designer"
       name: "Yoshinori Tanokura"
       person_id: "112317"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Morgan"
+      person_id: "94566"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair Design"
+      name: "Thomas Augustine"
+      person_id: "104342"
+    - department: "design"
+      role: "Wig Design"
+      name: "Thomas Augustine"
+      person_id: "104342"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sarah Smith"
+      person_id: "98801"
+    - department: "design"
+      role: "1st Assistant Lighting Design"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - department: "design"
+      role: "2nd Assistant Lighting Design"
+      name: "Lauren Phillips"
+      person_id: "65089"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
+    - department: "design"
+      role: "Special Effects Designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "Assistant Special Effects Designer"
+      name: "Jeremy Chernick"
+      person_id: "54717"
   producers:
     - role: "executive producer"
       name: "James Sanna"
@@ -434,6 +778,54 @@ people:
     - role: "original producer"
       name: "The Children's Theatre"
       person_id: "103715"
+    - role: "Producer"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - role: "Producer"
+      name: "Running Subway"
+      person_id: "96866"
+    - role: "Executive Producer"
+      name: "James Sanna"
+      person_id: "52127"
+    - role: "Producer"
+      name: "EMI Music Publishing"
+      person_id: "pbp-emimusicpublishing"
+    - role: "Producer"
+      name: "Michael Speyer"
+      person_id: "79193"
+    - role: "Producer"
+      name: "Bernard Abrams"
+      person_id: "pbp-bernardabrams"
+    - role: "Producer"
+      name: "Aubrey Dan"
+      person_id: "pbp-aubreydan"
+    - role: "Producer"
+      name: "Allen Spivak"
+      person_id: "3817"
+    - role: "Producer"
+      name: "Janet Pailet"
+      person_id: "pbp-janetpailet"
+    - role: "Producer"
+      name: "P2 Creations"
+      person_id: "pbp-p2creations"
+    - role: "Producer"
+      name: "Spark Productions"
+      person_id: "pbp-sparkproductions"
+    - role: "Producer"
+      name: "MEP"
+      person_id: "pbp-mep"
+    - role: "Producer"
+      name: "Amy Jen Sharyn"
+      person_id: "pbp-amyjensharyn"
+    - role: "Associate Producer"
+      name: "Audrey Geisel"
+      person_id: "pbp-audreygeisel"
+    - role: "Original Producer"
+      name: "The Old Globe Theatre"
+      person_id: "pbp-theoldglobetheatre"
+    - role: "Original Producer"
+      name: "The Children's Theatre Company"
+      person_id: "pbp-thechildrenstheatrecompany"
   crew:
     - role: "production stage manager"
       name: "Daniel S Rosokoff"
@@ -444,6 +836,18 @@ people:
     - role: "2nd assistant stage manager"
       name: "Nancy Elizabeth West"
       person_id: "83472"
+    - role: "Production Stage Manager"
+      name: "Daniel S Rosokoff"
+      person_id: "21055"
+    - role: "1st Assistant Stage Manager"
+      name: "James Latus"
+      person_id: "51788"
+    - role: "2nd Assistant Stage Manager"
+      name: "Pamela Edington"
+      person_id: "86630"
+    - role: "2nd Assistant Stage Manager"
+      name: "Nancy Elizabeth Vest"
+      person_id: "83471"
   orchestra:
     - instrument: "trumpet"
       performer: "Christian Jaudes"
@@ -472,6 +876,62 @@ people:
     - instrument: "trombone"
       performer: "Wayne Goodman"
       person_id: "109599"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Sue Anschutz"
+      person_id: "101905"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Mark Mitchell"
+      person_id: "74734"
+      chair: null
+    - instrument: "Bass"
+      performer: "Louis Bruno"
+      person_id: "69008"
+      chair: null
+    - instrument: "Drums"
+      performer: "Gregory Landes"
+      person_id: "41984"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dave Roth"
+      person_id: "21444"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Wayne Goodman"
+      person_id: "109599"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Robert Fournier"
+      person_id: "pbp-robertfournier"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Christian Jaudes"
+      person_id: "17826"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Robert DeBellis"
+      person_id: "93971"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Terrence Cook"
+      person_id: "103487"
       chair: null
   replacements: []
 box_office:
@@ -552,11 +1012,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -581,7 +1038,7 @@ sources:
 
 # Dr. Seuss' How the Grinch Stole Christmas!
 
-*Original musical · opened 09 November 2007 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 09 November 2007 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -592,12 +1049,13 @@ Dr. Seuss' How the Grinch Stole Christmas! The Musical, or simply How the Grinch
 | Field | Value |
 | --- | --- |
 | Opened | 2007-11-09 |
-| Previewed from | — |
+| Previewed from | 2007-11-01 |
+| Previews | 13 |
 | Closed | 2008-01-06 |
 | Performances | 96 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -610,12 +1068,20 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Annie Who | Katie Micha |
 | Annie Who | Sami Gayle |
+| Annie Who - Red Cast | Katie Micha |
+| Annie Who - White Cast | Sami Gayle |
 | Betty-Lou Who | Jahaan Amin |
 | Betty-Lou Who | Janelle Viscomi |
+| Betty-Lou Who - Red Cast | Janelle Viscomi |
+| Betty-Lou Who - White Cast | Jahaan Amin |
 | Boo Who | Johnny Schaffer |
 | Boo Who | Jordan Samuels |
+| Boo Who - Red Cast | Jordan Samuels |
+| Boo Who - White Cast | Johnny Schaffer |
 | Cindy Lou Who | Caroline London |
 | Cindy Lou Who | Athena Ripka |
+| Cindy Lou Who - Red Cast | Caroline London |
+| Cindy Lou Who - White Cast | Athena Ripka |
 | Citizen of Whoville | William Ryall |
 | Citizen of Whoville | Carly Hughes |
 | Citizen of Whoville | Hunter Bell |
@@ -624,6 +1090,8 @@ No pre-Broadway engagement recorded.
 | Citizen of Whoville | Josephine Rose Roberts |
 | Danny Who | Sky Flaherty |
 | Danny Who | Andy Richardson |
+| Danny Who - Red Cast | Sky Flaherty |
+| Danny Who - White Cast | Andy Richardson |
 | Grandma Who | Jan Neuberger |
 | Grandpa Who | Darin DePaul |
 | Little Who | Simon Pincus |
@@ -636,6 +1104,16 @@ No pre-Broadway engagement recorded.
 | Little Who | Juliette Allen Angelo |
 | Little Who | Marina Micalizzi |
 | Little Who | Michael Hoey |
+| Little Who - Red Cast | Simon Pincus |
+| Little Who - Red Cast | Tianna Jane Stevens |
+| Little Who - Red Cast | Brianna Gentilella |
+| Little Who - Red Cast | Marina Micalizzi |
+| Little Who - Red Cast | Michael Hoey |
+| Little Who - White Cast | Caitlin Belcik |
+| Little Who - White Cast | Jacob Pincus |
+| Little Who - White Cast | Jillian Mueller |
+| Little Who - White Cast | Joseph Harrington |
+| Little Who - White Cast | Juliette Allen Angelo |
 | Mama Who | Tari Kelly |
 | Old Max | Ed Dixon |
 | Papa Who | Aaron Galligan Stierle |
@@ -652,12 +1130,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cindy Lou Who - Red Cast | Tianna Jane Stevens | Understudy/Swing |
+| Cindy Lou Who - White Cast | Juliette Allen Angelo | Understudy/Swing |
+| Grandma Who | Janet Dickinson | Understudy/Swing |
+| Grandpa Who; The Grinch | Jeff Skowron | Understudy/Swing |
+| Mama Who | Carly Hughes | Understudy/Swing |
+| Old Max | Darin DePaul | Understudy/Swing |
+| Old Max; The Grinch | William Ryall | Understudy/Swing |
+| Papa Who; Young Max | Hunter Bell | Understudy/Swing |
+| Swing (Red Cast) | Eamon Foley | Understudy/Swing |
+| Swing (Red Cast) | Amy Griffin | Understudy/Swing |
+| Swing (Red Cast) | Liesl Jaye | Understudy/Swing |
+| Swing (Red Cast); Young Max | Kurt Kelly | Understudy/Swing |
+| Swing (White Cast) | Heather Tepe | Understudy/Swing |
+| Swing (White Cast) | Jess LeProtto | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Mark Mitchell |
+| Associate Conductor | Sue Anschutz |
+| Conductor | Joshua Rosenblum |
+| Dance Music Arrangements | David Krane |
+| Incidental Music | Joshua Rosenblum |
+| Music Orchestrations | Michael Starobin |
+| Musical Director | Joshua Rosenblum |
+| Vocal Arrangements | Joshua Rosenblum |
 | associate conductor | Sue Anschutz |
 | composer | Mel Marvin |
 | composer (additional) | Albert Hague |
@@ -670,6 +1175,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Caitlin Moon |
+| Associate Choreographer to Mr. Richard | Shane Rhoades |
+| Co-Choreographer | Bob Richard |
+| Director | Mathew August |
+| Original Choreography | John DeLuca |
+| Original Director | Jack O'Brien |
 | assistant director | Caitlin Moon |
 | associate choreographer (to mr. richard) | Shane Rhoades |
 | choreographer (co-choreographer) | Bob Richard |
@@ -681,8 +1192,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Assistant Lighting Design | Benjamin Travis |
 | 1st assistant lighting designer | Benjamin Travis |
+| 2nd Assistant Lighting Design | Lauren Phillips |
 | 2nd assistant lighting designer | Lauren Phillips |
+| Assistant Costume Design | Sarah Smith |
+| Assistant Scenic Design | Yoshinori Tanokura |
+| Assistant Sound Design | Jeffrey Yoshi Lee |
+| Assistant Special Effects Designer | Jeremy Chernick |
+| Associate Costume Design | Nancy Palmatier |
+| Associate Lighting Design | D M Wood |
+| Costume Design | Robert Morgan |
+| Hair Design | Thomas Augustine |
+| Lighting Design | Pat Collins |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | John Lee Beatty |
+| Sound Design | ACME Sound Partners |
+| Special Effects Designer | Gregory Meeh |
+| Wig Design | Thomas Augustine |
 | assistant costume designer | Sarah Smith |
 | assistant scenic designer | Yoshinori Tanokura |
 | assistant sound designer | Jeffrey Yoshi Lee |
@@ -702,6 +1229,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Running Subway |
+| Assistant Company Manager | Bruce Perry, Erica Ezold |
+| Associate Producer | Audrey Geisel |
+| Casting | Telsey + Company |
+| Company Manager | Heidi Neven |
+| Executive Producer | James Sanna |
+| General Manager | David Waggett, Running Subway |
+| General Press Representative | Alison Brod Public Relations |
+| Marketing | Running Subway |
+| Original Producer | The Children's Theatre Company, The Old Globe Theatre |
+| Press Representative | Alison Brod, Annabelle Abouab, Jen Roche, Jodi Hassan |
+| Producer | Allen Spivak, Amy Jen Sharyn, Aubrey Dan, Bernard Abrams, EMI Music Publishing, Janet Pailet, Joshua Rosenblum, MEP, Michael Speyer, P2 Creations, Running Subway, Spark Productions |
+| VP Marketing | Tomm Miller |
 | assistant company manager | Bruce Perry |
 | assistant general manager | Kathryn Schwarz |
 | casting | Bernard Telsey |
@@ -717,14 +1257,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Assistant Stage Manager | James Latus |
 | 1st assistant stage manager | James D Latus |
+| 2nd Assistant Stage Manager | Nancy Elizabeth Vest, Pamela Edington |
 | 2nd assistant stage manager | Nancy Elizabeth West |
+| Production Stage Manager | Daniel S Rosokoff |
 | production stage manager | Daniel S Rosokoff |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Louis Bruno |
+| Drums | Gregory Landes |
+| Keyboards | Mark Mitchell, Sue Anschutz |
+| Percussion | Dave Roth |
+| Trombones | Robert Fournier, Wayne Goodman |
+| Trumpets | Christian Jaudes, Phil Granger, Wayne duMaine |
+| Woodwinds | John Winder, Robert DeBellis, Steven Kenyon, Terrence Cook |
 | bass | Louis Bruno |
 | drums | Gregory Landes |
 | keyboards | Mark Mitchell |
@@ -737,6 +1287,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music and Lyrics | Albert Hague, Theodor Seuss Geisel |
+| Book | Timothy Mason |
+| Dance Captain | Kurt Kelly |
+| Lyrics | Timothy Mason |
+| Music | Mel Marvin |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Seymour Red Press |
+| Original Conceiver | Jack O'Brien |
+| Presenter | Citi |
+| Puppet Design | Michael Curry |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Don S Gilmore |
+| Writer | Theodor Seuss Geisel |
 | conceiver (original) | Jack O'Brien |
 | dance captain | Kurt Kelly |
 | moving light programmer | David Arch |
@@ -778,14 +1341,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

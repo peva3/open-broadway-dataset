@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1950-10-07"
       end: "1950-11-11"
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Warder"
+      performer: "Charles K Gerard"
+      person_id: "16545"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,9 +108,23 @@ people:
       role: "director"
       name: "Shepard Traube"
       person_id: "99749"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+  producers:
+    - role: "Producer"
+      name: "Shepard Traube"
+      person_id: "99749"
   crew:
     - role: "stage manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
   orchestra: []
@@ -161,7 +182,7 @@ sources:
 
 # The Gioconda Smile
 
-*Original play · opened 07 October 1950 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 07 October 1950 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -169,11 +190,12 @@ sources:
 | --- | --- |
 | Opened | 1950-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-11-11 |
 | Performances | 41 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -193,12 +215,17 @@ No pre-Broadway engagement recorded.
 | Maid | Emily Lawrence |
 | Nurse Braddock | Mercia Swinburne |
 | Warder | Charles Gerrard |
+| Warder | Charles K Gerard |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -208,20 +235,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Shepard Traube |
 | director | Shepard Traube |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Feder |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Shepard Traube |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Bill Ross |
 | stage manager | Bill Ross |
 
 ## Orchestra
@@ -232,6 +265,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Aldous Huxley |
 | playwright | Aldous Huxley |
 
 ## Box Office

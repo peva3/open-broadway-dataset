@@ -136,6 +136,10 @@ people:
       role: "director"
       name: "Sam Levene"
       person_id: "98139"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Levene"
+      person_id: "98139"
     - department: "design"
       role: "scenic designer"
       name: "Ralph Alswang"
@@ -144,14 +148,35 @@ people:
       role: "costume designer"
       name: "Virginia Volland"
       person_id: "108058"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Virginia Volland"
+      person_id: "108058"
   producers:
     - role: "producer"
+      name: "Eleanore Saidenberg"
+      person_id: "29228"
+    - role: "Producer"
       name: "Eleanore Saidenberg"
       person_id: "29228"
   crew:
     - role: "stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
+    - role: "Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Stage Manager"
+      name: "David Tucker"
+      person_id: "pbp-davidtucker"
   orchestra: []
   replacements: []
 box_office:
@@ -215,6 +240,7 @@ sources:
 | --- | --- |
 | Opened | 1956-01-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-01-28 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -251,6 +277,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -259,12 +289,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Levene |
 | director | Sam Levene |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Virginia Volland |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Virginia Volland |
 | scenic designer | Ralph Alswang |
 
@@ -272,12 +306,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | John H. Del Bondio |
+| General Press Representative | George Ross, Madelin Blitzstein |
+| Producer | Eleanore Saidenberg |
 | producer | Eleanore Saidenberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | David Tucker, Leonard Auerbach |
 | stage manager | Leonard Auerbach |
 
 ## Orchestra
@@ -288,6 +326,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Allen Boretz, Ruby Sully Boretz |
 | playwright | Allen Boretz |
 
 ## Box Office

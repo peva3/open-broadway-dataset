@@ -466,6 +466,22 @@ people:
       role: "composer"
       name: "Irving Berlin"
       person_id: "48723"
+    - department: "music"
+      role: "Conductor"
+      name: "Emil Newman"
+      person_id: "30596"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestration"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Orchestration"
+      name: "Frank Tours"
+      person_id: "36025"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -478,15 +494,53 @@ people:
       role: "director"
       name: "Hassard Short"
       person_id: "44615"
+    - department: "direction"
+      role: "Production Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Book Director"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "General Stage Director"
+      name: "Jerome Whyte"
+      person_id: "90515"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
       person_id: "2202"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Design"
+      name: "Weld"
+      person_id: "pbp-weld"
   producers:
     - role: "producer"
       name: "Inc. Producing Associates"
       person_id: "90448"
     - role: "producer (by arrangement with)"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
+      name: "Producing Associates, Inc"
+      person_id: "pbp-producingassociatesinc"
+    - role: "Associated Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew: []
@@ -561,6 +615,7 @@ Face the Music is a musical, the first collaboration between Moss Hart (book) an
 | --- | --- |
 | Opened | 1933-01-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-02-25 |
 | Performances | 31 |
 | Intermissions | 1 |
@@ -643,10 +698,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Emil Newman |
+| Orchestration | Frank Tours, Maurice DePackh, Robert Russell Bennett |
 | composer | Irving Berlin |
 | conductor | Emil Newman |
 | orchestrator | Frank Tours |
@@ -655,6 +716,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Director | George S Kaufman |
+| Choreographer | Albertina Rasch |
+| General Stage Director | Jerome Whyte |
+| Production Staging | Hassard Short |
 | choreographer | Albertina Rasch |
 | director | Hassard Short |
 | director (book direction) | George S Kaufman |
@@ -663,12 +728,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette, Weld |
+| Lighting Design | Hassard Short |
+| Scenic Design | Albert R Johnson |
 | scenic designer | Albert R Johnson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Sam H Harris |
+| Producer | Producing Associates, Inc |
 | producer | Inc. Producing Associates |
 | producer (by arrangement with) | Sam H Harris |
 
@@ -684,6 +754,38 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Sister Team | Colleen Ward, Inez Goetz |
+| Bartender | Bob Baldwin |
+| Book | Moss Hart |
+| Boy | Bert Doughty, Bob Grey, Bob Long, ED Howell, Ed Crosswell, Ed Murray, Frank Conway, Fred Nay, Howard Morgan, Jack Richards, Jack Wolfe, James Babbitt, Martin Dennis, Marty Rhiele, Ray Santos |
+| Detective | Thomas Arace |
+| Ensemble | Guy Daly |
+| Girl | Alice Brent, Carol Clyde, Colleen Ward, Dolly Widell, Inez Goetz, Janet Biesantz, Joan Abbey, Kay Apgar, Louise Taylor, Margaret Fitzpatrick, Margot Adams, Marie Gale, Martha Tibbetts, Pat O'Keefe, Virginia Mandracia, Vivian Roscoe |
+| Hal Reisman | Robert Emmett Keane |
+| Joe | Jack Good |
+| Judge Furioso | Thomas Reynolds |
+| Kit Baker | Nancy McCord |
+| Louis | Don Costello |
+| Lyrics | Irving Berlin |
+| Martin van Buren Meshbesher | Charles Lawrence |
+| May | Pat O'Keefe |
+| Miss Eisenheimer | Margot Adams |
+| Mme. Elise | Dorothy Drum |
+| Mme. Elise's Assistant | Martha Tibbetts |
+| Mr. O'Rourke | George Anderson |
+| Mr. O'Ryan | Don Costello |
+| Mrs. Meshbesher | Mary Boland |
+| Mrs. Meshbesher's Footman | Peter Sargent |
+| Music | Irving Berlin |
+| Pat Mason, Jr. | John Barker |
+| Pickles | Margaret Lee |
+| Postman | Daniel Sullivan |
+| Prosecuting Attorney | John W Ehrle |
+| Rivington | Oscar Polk |
+| Rodney St. Clair | John W Ehrle |
+| Sheriff | Frank Dobson |
+| Stage Doorman | George Marshall |
+| The Albertina Rasch Dancers | Betty Eisner, Janet Carver, Martha Merrill, Peggy Dell, Vera Fredericks |
 | bookwriter | Moss Hart |
 
 ## Box Office

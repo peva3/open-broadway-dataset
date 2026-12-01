@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-02-18"
   opening: "1994-03-24"
   closing: "1995-01-15"
 counts:
-  previews: null
+  previews: 38
   performances: 337
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1994-03-24"
       end: "1995-01-15"
@@ -359,7 +359,336 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "James Barbour"
+      person_id: "51196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enoch Snow, Jr.; Orrin Peesley"
+      performer: "Duane Boutté"
+      person_id: "25857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fairground Boy"
+      performer: "Jonathan Sharp"
+      person_id: "59196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Warshofsky"
+      person_id: "22404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Seldon; Starkeeper"
+      performer: "Jeff Weiss"
+      person_id: "54240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Maloney"
+      person_id: "89312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Bentley, Jr.; Policeman"
+      performer: "Tony Capone"
+      person_id: "105853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Berresse"
+      person_id: "78466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonathan Chase; Louise's Friend"
+      performer: "Robert Cary"
+      person_id: "93860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snow Child"
+      performer: "Cece Cortes"
+      person_id: "15543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abbie Chase"
+      performer: "Natascia Diaz"
+      person_id: "83873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyrus Hamlin; Policeman"
+      performer: "Taye Diggs"
+      person_id: "103131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia Frazer"
+      performer: "Rebecca Eichenberger"
+      person_id: "91861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Peters"
+      performer: "Linda Romoff"
+      person_id: "67816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penny Sinclair; Snow Child"
+      performer: "Lovette George"
+      person_id: "69684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Sperry; Louise's Friend"
+      performer: "Glen Harris"
+      person_id: "40921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle Robbins"
+      performer: "Lacey Kohl"
+      person_id: "64483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kayoko Yoshioka"
+      person_id: "62922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; Hudson Livermore; Principal"
+      performer: "Brian d'Arcy James"
+      person_id: "12974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Sears"
+      performer: "Jeffrey James"
+      person_id: "54309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arminy Livermore"
+      performer: "Paula Newsome"
+      person_id: "88164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise's Friend; Robert Allen"
+      performer: "Steven Ochoa"
+      person_id: "101693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abner Sperry; Louise's Friend"
+      performer: "Michael O'Donnell"
+      person_id: "79020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy Hamlin"
+      performer: "Devin Richards"
+      person_id: "23204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah Bentley; Snow Child"
+      performer: "Cindy Robinson"
+      person_id: "18268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie \"Chip\" Chase; Louise's Friend"
+      performer: "Alex Sanchez"
+      person_id: "2543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sadie Sperry"
+      performer: "Dana Stackpole"
+      person_id: "20816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise's Friend; William Osgood"
+      performer: "Rocker Verastique"
+      person_id: "95244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heavenly Friend; Jenny Sanborn"
+      performer: "Lauren Ward"
+      person_id: "65103"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Lisa A. Mayer"
+      person_id: "pbp-lisaamayer"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Louise"
+      performer: "Donna Rubin"
+      person_id: "24478"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Enoch Snow"
+      performer: "Thomas Titone"
+      person_id: "104774"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Reggie Valdez"
+      person_id: "91977"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Jennifer Alexander"
+      person_id: "54495"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Bigelow"
+      performer: "Duane Boutté"
+      person_id: "25857"
+      covers: null
+      start: null
+      end: null
+    - character: "Starkeeper"
+      performer: "Robert Breuler"
+      person_id: "93796"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Bigelow"
+      performer: "Tony Capone"
+      person_id: "105853"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Mullin"
+      performer: "Natascia Diaz"
+      person_id: "83873"
+      covers: null
+      start: null
+      end: null
+    - character: "Jigger Craigin"
+      performer: "Taye Diggs"
+      person_id: "103131"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Mullin; Nettie Fowler"
+      performer: "Rebecca Eichenberger"
+      person_id: "91861"
+      covers: null
+      start: null
+      end: null
+    - character: "Carrie Pipperidge"
+      performer: "Lovette George"
+      person_id: "69684"
+      covers: null
+      start: null
+      end: null
+    - character: "Fairground Boy"
+      performer: "Glen Harris"
+      person_id: "40921"
+      covers: null
+      start: null
+      end: null
+    - character: "David Bascombe; Jigger Craigin"
+      performer: "Brian d'Arcy James"
+      person_id: "12974"
+      covers: null
+      start: null
+      end: null
+    - character: "Carrie Pipperidge; Nettie Fowler"
+      performer: "Paula Newsome"
+      person_id: "88164"
+      covers: null
+      start: null
+      end: null
+    - character: "David Bascombe; Starkeeper"
+      performer: "Devin Richards"
+      person_id: "23204"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie Jordan"
+      performer: "Cindy Robinson"
+      person_id: "18268"
+      covers: null
+      start: null
+      end: null
+    - character: "Fairground Boy"
+      performer: "Alex Sanchez"
+      person_id: "2543"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Dana Stackpole"
+      person_id: "20816"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Mullin"
+      performer: "Endalyn Taylor Shellman"
+      person_id: "31011"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie Jordan"
+      performer: "Lauren Ward"
+      person_id: "65103"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -381,6 +710,22 @@ people:
       person_id: "93093"
     - department: "music"
       role: "orchestrator"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Musical Director"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Conductor"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Lawrence Goldberg"
+      person_id: "65298"
+    - department: "music"
+      role: "Music Orchestrations"
       name: "William David Brohn"
       person_id: "110475"
     - department: "direction"
@@ -423,6 +768,54 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Hytner"
+      person_id: "84579"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sir Kenneth MacMillan"
+      person_id: "pbp-sirkennethmacmillan"
+    - department: "direction"
+      role: "Staging of Sir Kenneth MacMillan's Choreography"
+      name: "Jane Elliott"
+      person_id: "52553"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Fred Hanson"
+      person_id: "36433"
+    - department: "direction"
+      role: "Assistant Dance Director"
+      name: "Ginger Thatcher"
+      person_id: "40623"
+    - department: "direction"
+      role: "Fight Director"
+      name: "David S Leong"
+      person_id: "22237"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "Tim Carryer"
+      person_id: "pbp-timcarryer"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Musical Theater"
+      name: "Ira Weitzman"
+      person_id: "48377"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -467,6 +860,58 @@ people:
       role: "sound designer"
       name: "Steve Canyon Kennedy"
       person_id: "101493"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Pyant"
+      person_id: "87923"
+    - department: "design"
+      role: "Sound Design"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Hair Design"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Stephan Olson"
+      person_id: "101110"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Christine Rowland"
+      person_id: "17971"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Christina Giannelli"
+      person_id: "17861"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jim Bay"
+      person_id: "55438"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Guy Nicholson"
+      person_id: "42362"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Gerry Amies"
+      person_id: "pbp-gerryamies"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kevin Lawson"
+      person_id: "63662"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -480,6 +925,15 @@ people:
     - role: "producer (by arrangement with)"
       name: "Theatre"
       person_id: "96665"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -491,6 +945,27 @@ people:
       name: "Peter Von Mayrhauser"
       person_id: "89459"
     - role: "assistant stage manager"
+      name: "Robert Kellogg"
+      person_id: "94342"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Peter von+Mayrhauser"
+      person_id: "89497"
+    - role: "Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Valerie Lau Kee"
+      person_id: "106605"
+    - role: "Assistant Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
+    - role: "Assistant Stage Manager"
       name: "Robert Kellogg"
       person_id: "94342"
   orchestra:
@@ -534,7 +1009,175 @@ people:
       performer: "Susan Evans"
       person_id: "102083"
       chair: null
-  replacements: []
+    - instrument: "Bass"
+      performer: "Richard Sarpola"
+      person_id: "93119"
+      chair: null
+    - instrument: "Cello"
+      performer: "Matthias Naegele"
+      person_id: "76800"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eileen Folson"
+      person_id: "28750"
+      chair: null
+    - instrument: "Cello"
+      performer: "Beverly Lauridsen"
+      person_id: "10943"
+      chair: null
+    - instrument: "Harp"
+      performer: "Beth Robinson"
+      person_id: "10338"
+      chair: null
+    - instrument: "Horns"
+      performer: "Paul Riggio"
+      person_id: "87942"
+      chair: null
+    - instrument: "Horns"
+      performer: "Janet Lantz"
+      person_id: "52892"
+      chair: null
+    - instrument: "Horns"
+      performer: "Christopher Costanzi"
+      person_id: "pbp-christophercostanzi"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Susan Evans"
+      person_id: "102083"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dave Bargeron"
+      person_id: "pbp-davebargeron"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Ed Neumeister"
+      person_id: "26606"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Frosk"
+      person_id: "pbp-johnfrosk"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Darryl Shaw"
+      person_id: "21350"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Spencer"
+      person_id: "93164"
+      chair: null
+    - instrument: "Viola"
+      performer: "John Dexter"
+      person_id: "57270"
+      chair: null
+    - instrument: "Violin"
+      performer: "Susan Lorentsen"
+      person_id: "pbp-susanlorentsen"
+      chair: null
+    - instrument: "Violin"
+      performer: "Heidi Stubner"
+      person_id: "44936"
+      chair: null
+    - instrument: "Violin"
+      performer: "Janine Kam-Lal"
+      person_id: "pbp-janinekamlal"
+      chair: null
+    - instrument: "Violin"
+      performer: "Alicia Edelberg"
+      person_id: "pbp-aliciaedelberg"
+      chair: null
+    - instrument: "Violin"
+      performer: "Martha Mott-Gale"
+      person_id: "pbp-marthamottgale"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maura Giannini"
+      person_id: "pbp-mauragiannini"
+      chair: null
+    - instrument: "Violin"
+      performer: "Blair Lawhead"
+      person_id: "pbp-blairlawhead"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Virgil Blackwell"
+      person_id: "pbp-virgilblackwell"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Josh Siegel"
+      person_id: "pbp-joshsiegel"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Charles Wilson"
+      person_id: "17166"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Diva Goodfriend Koven"
+      person_id: "23645"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ethan Bauch"
+      person_id: "pbp-ethanbauch"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "James Barbour"
+      person_id: "51196"
+      character: "Billy Bigelow"
+    - role: "Replacement Performer"
+      name: "Michael Park"
+      person_id: "79046"
+      character: "Billy Bigelow"
+    - role: "Replacement Performer"
+      name: "Thomas Titone"
+      person_id: "104774"
+      character: "Captain"
+    - role: "Replacement Performer"
+      name: "Devin Richards"
+      person_id: "23204"
+      character: "Captain"
+    - role: "Replacement Performer"
+      name: "Peter Maloney"
+      person_id: "89312"
+      character: "David Bascombe; Starkeeper"
+    - role: "Replacement Performer"
+      name: "Darius de Haas"
+      person_id: "21281"
+      character: "Enoch Snow; Hudson Livermore; David Bascombe; Enoch Snow"
+    - role: "Replacement Performer"
+      name: "Jennifer Prescott"
+      person_id: "54585"
+      character: "Hannah Bentley; Julie Jordan"
+    - role: "Replacement Performer"
+      name: "Jeffrey James"
+      person_id: "54309"
+      character: "Jigger Craigin"
+    - role: "Replacement Performer"
+      name: "Heather McFadden"
+      person_id: "44880"
+      character: "Sadie Sperry; Louise"
+    - role: "Replacement Performer"
+      name: "Lauren Chan"
+      person_id: "pbp-laurenchan"
+      character: "Snow Child"
+    - role: "Replacement Performer"
+      name: "Scott O. Cumberbatch"
+      person_id: "pbp-scottocumberbatch"
+      character: "Snow Child"
+    - role: "Replacement Performer"
+      name: "Scott Jovovich"
+      person_id: "99005"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Gregg Engle"
+      person_id: "pbp-greggengle"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Ilene Bergelson"
+      person_id: "pbp-ilenebergelson"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Anne Allgood"
+      person_id: "5770"
+      character: "Townsperson; Virginia Frazer; Mrs. Mullin; Nettie Fowler"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-02-20"
@@ -820,7 +1463,7 @@ awards:
     result: "won"
     recipient: "Sir Kenneth MacMillan"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-sirkennethmacmillan"
     productions:
       - "Carousel"
     production_ids:
@@ -878,11 +1521,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -908,7 +1548,7 @@ sources:
 
 # Carousel
 
-*Revival musical · opened 24 March 1994 at the Vivian Beaumont Theatre, New York*
+*Revival musical · opened 24 March 1994 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -920,12 +1560,13 @@ Following the spectacular success of the first Rodgers and Hammerstein musical, 
 | Field | Value |
 | --- | --- |
 | Opened | 1994-03-24 |
-| Previewed from | — |
+| Previewed from | 1994-02-18 |
+| Previews | 38 |
 | Closed | 1995-01-15 |
 | Performances | 337 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -936,15 +1577,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abbie Chase | Natascia Diaz |
 | Abner Sperry | Michael O'Donnell |
+| Abner Sperry; Louise's Friend | Michael O'Donnell |
+| Arminy Livermore | Paula Newsome |
+| Ben Sperry; Louise's Friend | Glen Harris |
 | Billy Bigelow | Michael Hayden |
+| Buddy Hamlin | Devin Richards |
 | Captain | Brian d'Arcy James |
+| Captain; Hudson Livermore; Principal | Brian d'Arcy James |
 | Carrie Pipperidge | Audra Ann McDonald |
 | Carrie Pipperidge | Audra McDonald |
+| Charlie "Chip" Chase; Louise's Friend | Alex Sanchez |
+| Cyrus Hamlin; Policeman | Taye Diggs |
 | David Bascombe | Robert Breuler |
 | Dr. Seldon | Jeff Weiss |
+| Dr. Seldon; Starkeeper | Jeff Weiss |
 | Ella Sanborn | Alexia Hess |
 | Enoch Snow | Eddie Korbich |
+| Enoch Snow, Jr.; Orrin Peesley | Duane Boutté |
 | Ensemble/Other Roles | Cece Cortes |
 | Ensemble/Other Roles | Dana Stackpole |
 | Ensemble/Other Roles | Devin Richards |
@@ -958,42 +1609,107 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Paula Newsome |
 | Ensemble/Other Roles | Rebecca Eichenberger |
 | Ensemble/Other Roles | Robert Cary |
+| Fairground Boy | Jonathan Sharp |
 | Hannah Bentley | Cindy Robinson |
+| Hannah Bentley; Snow Child | Cindy Robinson |
 | Heavenly Friend | Lauren Ward |
+| Heavenly Friend; Jenny Sanborn | Lauren Ward |
+| Henry Sears | Jeffrey James |
 | Hudson Livermore | Darius de Haas |
 | Jigger Craigin | Fisher Stevens |
+| Jonathan Chase; Louise's Friend | Robert Cary |
 | Julie Jordan | Sally Murphy |
 | Liza Sinclair | Endalyn Taylor Shellman |
 | Louise | Jennifer Alexander |
 | Louise | Sandra Brown |
+| Louise's Friend; Robert Allen | Steven Ochoa |
+| Louise's Friend; William Osgood | Rocker Verastique |
 | Martha Sewell | Keri Lee |
 | Mrs. Mullin | Kate Buddeke |
+| Myrtle Robbins | Lacey Kohl |
 | Nettie Fowler | Shirley Verrett |
+| Penny Sinclair; Snow Child | Lovette George |
 | Performer | Thomas Titone |
 | Performer | Donna Rubin |
 | Performer | Lisa Mayer |
 | Performer | Reggie Valdez |
+| Peter Bentley, Jr.; Policeman | Tony Capone |
 | Policeman | Taye Diggs |
 | Policeman | Tony Capone |
 | Robert Allen | Steven Ochoa |
+| Sadie Sperry | Dana Stackpole |
 | Snow Child | Tiffany Sampson |
 | Snow Child | Tse mach Washington |
+| Snow Child | Cece Cortes |
 | Snow Child | Lovette George |
 | Snow Child | Lyn Nagel |
 | Snow Child | Philipp Lee Carabuena |
 | Susan Peters | Linda Gabler |
+| Susan Peters | Linda Romoff |
+| Unnamed role | David Warshofsky |
+| Unnamed role | James Barbour |
+| Unnamed role | Kayoko Yoshioka |
+| Unnamed role | Michael Berresse |
+| Unnamed role | Peter Maloney |
+| Virginia Frazer | Rebecca Eichenberger |
 | William Osgood | Rocker Verastique |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy Bigelow | Tony Capone | Understudy/Swing |
+| Billy Bigelow | Duane Boutté | Understudy/Swing |
+| Carrie Pipperidge | Lovette George | Understudy/Swing |
+| Carrie Pipperidge; Nettie Fowler | Paula Newsome | Understudy/Swing |
+| David Bascombe; Jigger Craigin | Brian d'Arcy James | Understudy/Swing |
+| David Bascombe; Starkeeper | Devin Richards | Understudy/Swing |
+| Fairground Boy | Alex Sanchez | Understudy/Swing |
+| Fairground Boy | Glen Harris | Understudy/Swing |
+| Jigger Craigin | Taye Diggs | Understudy/Swing |
+| Julie Jordan | Cindy Robinson | Understudy/Swing |
+| Julie Jordan | Lauren Ward | Understudy/Swing |
+| Louise | Dana Stackpole | Understudy/Swing |
+| Louise | Jennifer Alexander | Understudy/Swing |
+| Mrs. Mullin | Endalyn Taylor Shellman | Understudy/Swing |
+| Mrs. Mullin | Natascia Diaz | Understudy/Swing |
+| Mrs. Mullin; Nettie Fowler | Rebecca Eichenberger | Understudy/Swing |
+| Starkeeper | Robert Breuler | Understudy/Swing |
+| Swing | Reggie Valdez | Understudy/Swing |
+| Swing | Lisa A. Mayer | Understudy/Swing |
+| Swing; Enoch Snow | Thomas Titone | Understudy/Swing |
+| Swing; Louise | Donna Rubin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy Bigelow | James Barbour | Replacement Performer |
+| Billy Bigelow | Michael Park | Replacement Performer |
+| Captain | Thomas Titone | Replacement Performer |
+| Captain | Devin Richards | Replacement Performer |
+| David Bascombe; Starkeeper | Peter Maloney | Replacement Performer |
+| Enoch Snow; Hudson Livermore; David Bascombe; Enoch Snow | Darius de Haas | Replacement Performer |
+| Hannah Bentley; Julie Jordan | Jennifer Prescott | Replacement Performer |
+| Jigger Craigin | Jeffrey James | Replacement Performer |
+| Sadie Sperry; Louise | Heather McFadden | Replacement Performer |
+| Snow Child | Lauren Chan | Replacement Performer |
+| Snow Child | Scott O. Cumberbatch | Replacement Performer |
+| Swing | Scott Jovovich | Replacement Performer |
+| Swing | Gregg Engle | Replacement Performer |
+| Swing | Ilene Bergelson | Replacement Performer |
+| Townsperson; Virginia Frazer; Mrs. Mullin; Nettie Fowler | Anne Allgood | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Lawrence Goldberg |
+| Conductor | Eric Stern |
+| Music Orchestrations | William David Brohn |
+| Musical Director | Eric Stern |
 | associate conductor | Lawrence Goldberg |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
@@ -1004,6 +1720,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Director | Ginger Thatcher |
+| Assistant Fight Director | Tim Carryer |
+| Associate Director | Fred Hanson |
+| Choreographer | Sir Kenneth MacMillan |
+| Director | Nicholas Hytner |
+| Fight Director | David S Leong |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
+| LCT Director of Musical Theater | Ira Weitzman |
+| Staging of Sir Kenneth MacMillan's Choreography | Jane Elliott |
 | assistant dance director | Ginger Thatcher |
 | associate director | Fred Hanson |
 | choreographer | Kenneth Macmillan |
@@ -1019,6 +1747,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Gerry Amies, Kevin Lawson |
+| Assistant Scenic Design | Guy Nicholson |
+| Associate Costume Design | Christine Rowland, Mitchell Bloom |
+| Associate Lighting Design | Christina Giannelli |
+| Associate Scenic Design | Stephan Olson |
+| Associate Sound Design | Jim Bay |
+| Costume Design | Bob Crowley |
+| Hair Design | Angela Gari |
+| Lighting Design | Paul Pyant |
+| Scenic Design | Bob Crowley |
+| Sound Design | Steve Canyon Kennedy |
 | assistant lighting designer | Kevin Lawson |
 | assistant scenic designer | Guy Nicholson |
 | associate costume designer | Christine Rowland |
@@ -1035,6 +1774,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Edward J Nelson |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
+| Original Producer | National Theatre |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Edward J Nelson |
 | lct general manager | Steven C Callahan |
@@ -1047,6 +1793,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Paul J Smith, Robert Kellogg |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Michael J Passaro, Peter von+Mayrhauser |
+| Stage Manager | Michael J Passaro, Valerie Lau Kee |
 | assistant stage manager | Robert Kellogg |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Peter Von Mayrhauser |
@@ -1056,6 +1806,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Richard Sarpola |
+| Cello | Beverly Lauridsen, Eileen Folson, Matthias Naegele |
+| Harp | Beth Robinson |
+| Horns | Christopher Costanzi, Janet Lantz, Paul Riggio |
+| Percussion | Susan Evans |
+| Trombone | Dave Bargeron, Ed Neumeister |
+| Trumpet | Darryl Shaw, John Frosk |
+| Viola | John Dexter, Richard Spencer |
+| Violin | Alicia Edelberg, Blair Lawhead, Heidi Stubner, Janine Kam-Lal, Martha Mott-Gale, Maura Giannini, Susan Lorentsen |
+| Woodwinds | Charles Wilson, Diva Goodfriend Koven, Ethan Bauch, Josh Siegel, Virgil Blackwell |
 | bass | Richard Sarpola |
 | cello | Matthias Naegele |
 | harp | Beth Robinson |
@@ -1071,6 +1831,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from <i>Liliom</i> | Benjamin F Glazer |
+| Assistant Dance Captain | Donna Rubin |
+| Based on the play <i>Liliom</i> | Ferenc Molnár |
+| Book | Oscar Hammerstein II |
+| Dance Captain | Rocker Verastique |
+| Dances for the Original Theatre Guild Production | Agnes de+Mille |
+| LCT Dramaturg | Anne Cattaneo |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Musical Coordinator | Seymour Red Press |
+| Produced by Arrangement with | Cameron Mackintosh, National Theatre, The Rodgers &amp; Hammerstein Organization |
 | assistant dance captain | Donna Rubin |
 | dance captain | Rocker Verastique |
 | lct dramaturg | Anne Cattaneo |
@@ -1127,12 +1898,8 @@ As they wait, Jigger and Billy gamble with cards. They stake their shares of the
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

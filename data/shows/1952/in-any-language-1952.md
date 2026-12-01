@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1952-10-07"
       end: "1952-11-15"
@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Porter; Waiter"
+      performer: "Fred Porcelli"
+      person_id: "36597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Porter"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,12 +192,30 @@ people:
       role: "director"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "producer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
+    - role: "Producer"
       name: "Jule Styne"
       person_id: "60836"
   crew:
@@ -193,6 +225,12 @@ people:
     - role: "stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "Stage Manager"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Assistant Stage Manager"
+      name: "Lee Papell"
+      person_id: "65696"
   orchestra: []
   replacements: []
 box_office:
@@ -248,7 +286,7 @@ sources:
 
 # In Any Language
 
-*Original play · opened 07 October 1952 at the Cort Theatre (Broadway), New York*
+*Original play · opened 07 October 1952 at the Cort Theatre, New York*
 
 ## Run
 
@@ -256,11 +294,12 @@ sources:
 | --- | --- |
 | Opened | 1952-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-11-15 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -286,6 +325,8 @@ No pre-Broadway engagement recorded.
 | Mama Carmenelli | Rossana San Marco |
 | Marchesa Del Veccio Sporenza | Nita Naldi |
 | Porter | Fred Porcelli |
+| Porter; Waiter | Fred Porcelli |
+| Second Porter | George Spelvin |
 | Second Porter | Giorgio Spelvino |
 | Signore Mazzi | Alfred Bascetta |
 | Signore Rossi | Dino Terranova |
@@ -298,6 +339,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -306,18 +351,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | director | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Scenic Design | Raoul Pène+Du+Bois |
 | scenic designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Carl Fisher |
+| Press Representative | Arthur Cantor, John L Toohey |
+| Producer | George Abbott, Jule Styne |
 | business manager | Carl Fisher |
 | press representative | John L Toohey |
 | producer | Jule Styne |
@@ -326,6 +377,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lee Papell |
+| Stage Manager | Robert E Griffith |
 | assistant stage manager | Lee Papell |
 | stage manager | Robert Griffith |
 
@@ -337,6 +390,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From A Story By | Henry Garson |
+| Writer | Edmond Beloin, Henry Garson |
 | playwright | Henry Garson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singer"
+      performer: "Alberta Bradford"
+      person_id: "2297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Bobby Hill"
+      person_id: "103688"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,6 +143,10 @@ people:
       role: "lyricist"
       name: "Micki Grant"
       person_id: "79504"
+    - department: "music"
+      role: "Musical Director"
+      name: "Danny Holgate"
+      person_id: "21177"
     - department: "direction"
       role: "choreographer"
       name: "George Faison"
@@ -137,6 +155,14 @@ people:
       role: "director"
       name: "Vinnette Carroll"
       person_id: "107510"
+    - department: "direction"
+      role: "Director"
+      name: "Vinnette Carroll"
+      person_id: "107510"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Faison"
+      person_id: "38704"
     - department: "design"
       role: "lighting designer"
       name: "B J Sammler"
@@ -149,6 +175,18 @@ people:
       role: "scenic designer"
       name: "Richard A Miller"
       person_id: "92452"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard A Miller"
+      person_id: "92452"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edna Watson"
+      person_id: "27578"
+    - department: "design"
+      role: "Lighting Design"
+      name: "B J Sammler"
+      person_id: "7935"
   producers:
     - role: "producer"
       name: "Edward Padula"
@@ -156,8 +194,20 @@ people:
     - role: "associate producer"
       name: "Gordon Gray Jr."
       person_id: "41283"
+    - role: "Producer"
+      name: "Edward Padula"
+      person_id: "28192"
+    - role: "Producer"
+      name: "Arch Lustberg"
+      person_id: "pbp-archlustberg"
+    - role: "Associate Producer"
+      name: "Gordon Gray Jr."
+      person_id: "41283"
   crew:
     - role: "stage manager"
+      name: "Robert Moeser"
+      person_id: "94557"
+    - role: "Stage Manager"
       name: "Robert Moeser"
       person_id: "94557"
   orchestra:
@@ -173,7 +223,27 @@ people:
       performer: "Rudy Stevenson"
       person_id: "96827"
       chair: null
-  replacements: []
+    - instrument: "Drums"
+      performer: "Danny Holgate"
+      person_id: "21177"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Lucien"
+      person_id: "58007"
+      chair: null
+    - instrument: "Drums"
+      performer: "Herb Lovell"
+      person_id: "46494"
+      chair: null
+    - instrument: "Guitar and flute"
+      performer: "Rudy Stevenson"
+      person_id: "96827"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ronald Dennis"
+      person_id: "95744"
+      character: "Dancer"
 box_office:
   source: null
   first_week: null
@@ -304,6 +374,7 @@ Don't Bother Me, I Can't Cope is a musical revue first staged in 1971 with music
 | --- | --- |
 | Opened | 1972-04-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1974-10-27 |
 | Performances | 1,065 |
 | Intermissions | 1 |
@@ -323,6 +394,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Gerald G Francis |
 | Dancer | Leona Johnson |
 | Dancer | Ben Harney |
+| Performer | The Bobby Hill |
 | Performer | Bobby Hill |
 | Performer | "ii" Charles Campbell |
 | Performer | Alberta Bradford |
@@ -331,6 +403,7 @@ No pre-Broadway engagement recorded.
 | Performer | Arnold Wilkerson |
 | Performer | Micki Grant |
 | Singer | Charles Campbell |
+| Singer | Alberta Bradford |
 | Singer | Marie Thomas |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -339,16 +412,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Ronald Dennis | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Danny Holgate |
 | lyricist | Micki Grant |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Faison |
+| Director | Vinnette Carroll |
 | choreographer | George Faison |
 | director | Vinnette Carroll |
 
@@ -356,6 +438,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edna Watson |
+| Lighting Design | B J Sammler |
+| Scenic Design | Richard A Miller |
 | costume designer | Edna Watson |
 | lighting designer | B J Sammler |
 | scenic designer | Richard A Miller |
@@ -364,6 +449,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Gordon Gray Jr. |
+| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
+| Producer | Arch Lustberg, Edward Padula |
 | associate producer | Gordon Gray Jr. |
 | press representative | Harriett Trachtenberg |
 | producer | Edward Padula |
@@ -372,12 +460,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Robert Moeser |
 | stage manager | Robert Moeser |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | John Lucien |
+| Drums | Danny Holgate, Herb Lovell |
+| Guitar and flute | Rudy Stevenson |
 | bass | John Lucien |
 | drums | Herb Lovell |
 | guitar and flute | Rudy Stevenson |
@@ -386,6 +478,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Micki Grant |
+| Conception | Vinnette Carroll |
+| Costumes Supervisor | Sara Brook |
+| Dance Arrangements | Danny Holgate |
+| Lighting Supervisor | Ken Billington |
+| Lyrics | Micki Grant |
+| Music | Micki Grant |
+| Presented in association with | Ford's Theatre |
+| Production Supervisor | Sam Ellis |
+| Scenery Supervisor | Neil Peter Jampolis |
 | costumes supervisor | Sara Brook |
 | lighting supervisor | Ken Billington |
 | production supervisor | Sam Ellis |

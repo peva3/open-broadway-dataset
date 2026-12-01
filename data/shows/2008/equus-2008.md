@@ -9,12 +9,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-09-05"
   opening: "2008-09-25"
   closing: "2009-02-08"
 counts:
-  previews: null
-  performances: 0
+  previews: 21
+  performances: 156
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -170,7 +170,75 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hesther Saloman"
+      performer: "Kate Mulgrew"
+      person_id: "62095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nugget; Young Horseman"
+      performer: "Lorenzo Pisoni"
+      person_id: "68570"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Martin Dysart"
+      performer: "Bill Buell"
+      person_id: "11058"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Strang; Harry Dalton; Martin Dysart"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan Strang"
+      performer: "Paul David Story"
+      person_id: "87540"
+      covers: null
+      start: null
+      end: null
+    - character: "Hesther Saloman"
+      performer: "Sandra Shipley"
+      person_id: "98513"
+      covers: null
+      start: null
+      end: null
+    - character: "Jill Mason; Nurse"
+      performer: "Amanda Quaid"
+      person_id: "4195"
+      covers: null
+      start: null
+      end: null
+    - character: "Dora Strang; Nurse"
+      performer: "Susan Pellegrino"
+      person_id: "102158"
+      covers: null
+      start: null
+      end: null
+    - character: "Nugget; Young Horseman"
+      performer: "Spencer Liff"
+      person_id: "100685"
+      covers: null
+      start: null
+      end: null
+    - character: "Nugget; Young Horseman"
+      performer: "Adesola Osakalumi"
+      person_id: "1088"
+      covers: null
+      start: null
+      end: null
+    - character: "Horses"
+      performer: "Kevin Boseman"
+      person_id: "63596"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -182,6 +250,18 @@ people:
       role: "director"
       name: "Thea Sharrock"
       person_id: "103971"
+    - department: "direction"
+      role: "Director"
+      name: "Thea Sharrock"
+      person_id: "103971"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Rachel Russell"
+      person_id: "90871"
+    - department: "direction"
+      role: "Assistant to the Movement Director"
+      name: "Spencer Liff"
+      person_id: "100685"
     - department: "design"
       role: "associate costume designer"
       name: "Chloe Chapin"
@@ -206,10 +286,73 @@ people:
       role: "associate lighting designer"
       name: "Ted Mather"
       person_id: "103246"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gregory Clarke"
+      person_id: "41954"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Raymond Huessy"
+      person_id: "91724"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Chloe Chapin"
+      person_id: "17645"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ted Mather"
+      person_id: "103246"
   producers:
     - role: "producer"
       name: "Spring Sirkin"
       person_id: "100712"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "John Gore"
+      person_id: "pbp-johngore"
+    - role: "Producer"
+      name: "Hirschfeld Productions"
+      person_id: "pbp-hirschfeldproductions"
+    - role: "Producer"
+      name: "Bill Kenwright"
+      person_id: "11177"
+    - role: "Producer"
+      name: "Emily Landau"
+      person_id: "pbp-emilylandau"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Original Producer in London"
+      name: "David Pugh"
+      person_id: "22163"
+    - role: "Original Producer in London"
+      name: "Dafydd Rogers"
+      person_id: "20414"
   crew:
     - role: "stage manager"
       name: "Allison Sommers"
@@ -220,6 +363,15 @@ people:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Stage Manager"
+      name: "Allison Sommers"
+      person_id: "3884"
+    - role: "Assistant Stage Manager"
+      name: "Brian Rardin"
+      person_id: "12934"
   orchestra: []
   replacements: []
 box_office:
@@ -395,11 +547,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -439,9 +588,10 @@ The original stage production ran at the National Theatre in London from 1973 to
 | Field | Value |
 | --- | --- |
 | Opened | 2008-09-25 |
-| Previewed from | — |
+| Previewed from | 2008-09-05 |
+| Previews | 21 |
 | Closed | 2009-02-08 |
-| Performances | unknown |
+| Performances | 156 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
@@ -460,6 +610,7 @@ No pre-Broadway engagement recorded.
 | Dora Strang | Carolyn McCormick |
 | Frank Strang | T Ryder Smith |
 | Harry Dalton | Graeme Malcolm |
+| Hesther Saloman | Kate Mulgrew |
 | Hesther Salomon | Kate Mulgrew |
 | Horse | Spencer Liff |
 | Horse | Tyrone Jackson |
@@ -472,6 +623,7 @@ No pre-Broadway engagement recorded.
 | Martin Dysart | Bill Buell |
 | Martin Dysart | Paul O'Brien |
 | Martin Dysart | Richard Griffiths |
+| Nugget; Young Horseman | Lorenzo Pisoni |
 | Nurse | Susan Pellegrino |
 | Nurse | Sandra Shipley |
 | Young Horseman | Lorenzo Pisoni |
@@ -480,7 +632,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan Strang | Paul David Story | Understudy/Swing |
+| Dora Strang; Nurse | Susan Pellegrino | Understudy/Swing |
+| Frank Strang; Harry Dalton; Martin Dysart | Paul O’Brien | Understudy/Swing |
+| Hesther Saloman | Sandra Shipley | Understudy/Swing |
+| Horses | Kevin Boseman | Understudy/Swing |
+| Jill Mason; Nurse | Amanda Quaid | Understudy/Swing |
+| Martin Dysart | Bill Buell | Understudy/Swing |
+| Nugget; Young Horseman | Spencer Liff | Understudy/Swing |
+| Nugget; Young Horseman | Adesola Osakalumi | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -490,6 +656,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Movement Director | Spencer Liff |
+| Associate Director | Rachel Russell |
+| Director | Thea Sharrock |
 | associate director | Rachel Russell |
 | director | Thea Sharrock |
 
@@ -497,6 +666,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Chloe Chapin |
+| Associate Lighting Designer | Ted Mather |
+| Associate Set Designer | Raymond Huessy |
+| Lighting Design | David Hersey |
+| Scenic Design | John Napier |
+| Sound Design | Gregory Clarke |
 | associate costume designer | Chloe Chapin |
 | associate lighting designer | Ted Mather |
 | associate scenic designer | Raymond Huessy |
@@ -508,6 +683,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Bernard Telsey, Telsey + Company |
+| Company Manager | Kim Sellon |
+| General Manager | Joey Parnes |
+| General Press Representative | Sam Rudy |
+| Original Producer in London | Dafydd Rogers, David Pugh |
+| Press Representative | Dale R. Heller, Jim Randolph, Robert Lasko, Sam Rudy |
+| Producer | Arielle Tepper, Bill Kenwright, Chase Mishkin, Elizabeth I McCann, Emily Landau, Hirschfeld Productions, John Gore, Peter May, Roger Berlind, Spring Sirkin, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Kim Sellon |
@@ -519,6 +702,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Brian Rardin |
+| Production Stage Manager | Susie Cordon |
+| Stage Manager | Allison Sommers |
 | assistant stage manager | Brian Rardin |
 | production stage manager | Susie Cordon |
 | stage manager | Allison Sommers |
@@ -531,6 +717,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Spencer Liff |
+| Dialect & Vocal Coach | Deborah Hecht |
+| Movement | Fin Walker |
+| Production Photographer | Carol Rosegg |
+| Writer | Peter Shaffer |
 | dance captain | Spencer Liff |
 | dialect coach | Deborah Hecht |
 | movement | Fin Walker |
@@ -583,13 +774,9 @@ Dysart meets with Dalton, who tells him that he first held Alan to be a model wo
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

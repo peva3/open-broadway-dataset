@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-12-29"
-  closing: null
+  closing: "1931-02-01"
 counts:
   previews: null
   performances: 48
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1930-12-29"
-      end: null
+      end: "1931-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Edgar Ingersoll"
+      performer: "Frederick Sullivan"
+      person_id: "37062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Mannheim"
+      performer: "Royal Dana Tracey"
+      person_id: "pbp-royaldanatracey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Reporter"
+      performer: "Tom H. A. Lewis"
+      person_id: "pbp-tomhalewis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,10 +213,17 @@ people:
       role: "director (staging)"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -232,7 +260,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -262,12 +289,13 @@ sources:
 | --- | --- |
 | Opened | 1930-12-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-02-01 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -281,10 +309,13 @@ No pre-Broadway engagement recorded.
 | Arthur Weldon | Clifford Odets |
 | Bob Nolan | Glenn Anders |
 | Dr. Mannheim | Dana Tracey |
+| Dr. Mannheim | Royal Dana Tracey |
 | Edgar Ingersoll | Fred Sullivan |
+| Edgar Ingersoll | Frederick Sullivan |
 | Edward Weldon | Frederick Perry |
 | Elizabeth McGrath | Maud Allan |
 | First Reporter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| First Reporter | Tom H. A. Lewis |
 | Gar Boni | Jack La Rue |
 | Joe Biggers | Harold Vermilyea |
 | Messenger Boy | Charles Powers |
@@ -306,6 +337,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -314,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
 ## Design
@@ -324,6 +360,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -338,6 +375,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Claire Sifton, Paul Sifton |
 | playwright | Claire Sifton |
 
 ## Box Office
@@ -358,7 +396,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

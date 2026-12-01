@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-02-20"
   opening: "1962-02-22"
   closing: "1962-05-12"
 counts:
-  previews: null
+  previews: 2
   performances: 92
   intermissions: 0
 runtime_minutes: null
@@ -226,7 +226,103 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dr. Barcet; Thomas Loring"
+      performer: "John MacKay"
+      person_id: "58036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter; An Orderly; Dr. Gershkorn; Mr. Allen"
+      performer: "Guy Danfort"
+      person_id: "42326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Patient; A Visitor; The Man's Wife; The Ship's Nurse"
+      performer: "Virginia Downing"
+      person_id: "107854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nursing Mother; Miss Pieroni; Mrs. Allen"
+      performer: "Ann Draper"
+      person_id: "5249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Counterman; A Patient; A Very Old Man; Frédéric Etchegarry"
+      performer: "Sol Frieder"
+      person_id: "100466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man; A One-Armed Man; Deck Steward; Dr. Ross; Miguel Telleria"
+      performer: "Philip Huston"
+      person_id: "89749"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Charles Christian Wertenbaker"
+      performer: "John MacKay"
+      person_id: "58036"
+      covers: null
+      start: null
+      end: null
+    - character: "Lael Tucker Wertenbaker"
+      performer: "Marian Seldes"
+      person_id: "73238"
+      covers: null
+      start: null
+      end: null
+    - character: "Daniel Stein"
+      performer: "Leo Bloom"
+      person_id: "66039"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlos; Dr. Barcet; Dr. Martinez"
+      performer: "Guy Danfort"
+      person_id: "42326"
+      covers: null
+      start: null
+      end: null
+    - character: "Mirentchu Etchegarry; Miss Wills; Susan Loring"
+      performer: "Ann Draper"
+      person_id: "5249"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Cartier"
+      performer: "Sol Frieder"
+      person_id: "100466"
+      covers: null
+      start: null
+      end: null
+    - character: "A News Vendor; Christian Wertenbaker"
+      performer: "Alan Howard"
+      person_id: "1843"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Allen"
+      performer: "Carol Joplin"
+      person_id: "14749"
+      covers: null
+      start: null
+      end: null
+    - character: "Michel Etchegarry; Timberlake Wertenbaker"
+      performer: "Sindee Ann Richards"
+      person_id: "100330"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -236,6 +332,14 @@ people:
       person_id: "37660"
     - department: "direction"
       role: "assistant director"
+      name: "Russell McCaig"
+      person_id: "96979"
+    - department: "direction"
+      role: "Director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Russell McCaig"
       person_id: "96979"
     - department: "design"
@@ -250,11 +354,22 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edith Lutyens"
+      person_id: "27129"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer (in association with)"
       name: "David Shaber"
       person_id: "22267"
     - role: "producer"
+      name: "William Hammerstein"
+      person_id: "110796"
+    - role: "Producer"
       name: "William Hammerstein"
       person_id: "110796"
   crew:
@@ -264,8 +379,22 @@ people:
     - role: "assistant stage manager"
       name: "Peter Levin"
       person_id: "89296"
+    - role: "Stage Manager"
+      name: "Paul Leaf"
+      person_id: "87777"
+    - role: "Assistant Stage Manager"
+      name: "Peter Levin"
+      person_id: "89296"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "José Greco"
+      person_id: "60418"
+      character: "Michel Etchegarry; A News Vendor; Christian Wertenbaker"
+    - role: "Replacement Performer"
+      name: "Karen Thorsell"
+      person_id: "61845"
+      character: "Miss Wills; Mrs. Allen"
 box_office:
   source: null
   first_week: null
@@ -310,12 +439,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -343,7 +469,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1962-02-22 |
-| Previewed from | — |
+| Previewed from | 1962-02-20 |
+| Previews | 2 |
 | Closed | 1962-05-12 |
 | Performances | 92 |
 | Intermissions | 0 |
@@ -360,16 +487,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Counterman | Perry Kirk |
+| A Counterman; A Patient; A Very Old Man; Frédéric Etchegarry | Sol Frieder |
+| A Man; A One-Armed Man; Deck Steward; Dr. Ross; Miguel Telleria | Philip Huston |
 | A Monk | Dan Henry |
 | A Monk | Alex Easton |
 | A News Vendor | Kris Davis |
+| A Nursing Mother; Miss Pieroni; Mrs. Allen | Ann Draper |
+| A Patient; A Visitor; The Man's Wife; The Ship's Nurse | Virginia Downing |
 | A Very Old Man | Sol Frieder |
+| A Waiter; An Orderly; Dr. Gershkorn; Mr. Allen | Guy Danfort |
 | An Orderly | Jon Paul |
 | Carlos | Leo Bloom |
 | Charles Christian Wertenbaker | Henry Fonda |
 | Christian Wertenbaker | Gary Morgan |
 | Daniel Stein | Joseph Campanella |
 | Dr. Barcet | John MacKay |
+| Dr. Barcet; Thomas Loring | John MacKay |
 | Dr. Cartier | Guy Sorel |
 | Dr. James Danielson | Rufus Smith |
 | Dr. Martinez | Peter Levin |
@@ -392,7 +525,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A News Vendor; Christian Wertenbaker | Alan Howard | Understudy/Swing |
+| Carlos; Dr. Barcet; Dr. Martinez | Guy Danfort | Understudy/Swing |
+| Charles Christian Wertenbaker | John MacKay | Understudy/Swing |
+| Daniel Stein | Leo Bloom | Understudy/Swing |
+| Dr. Cartier | Sol Frieder | Understudy/Swing |
+| Lael Tucker Wertenbaker | Marian Seldes | Understudy/Swing |
+| Michel Etchegarry; Timberlake Wertenbaker | Sindee Ann Richards | Understudy/Swing |
+| Mirentchu Etchegarry; Miss Wills; Susan Loring | Ann Draper | Understudy/Swing |
+| Mrs. Allen | Carol Joplin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Michel Etchegarry; A News Vendor; Christian Wertenbaker | José Greco | Replacement Performer |
+| Miss Wills; Mrs. Allen | Karen Thorsell | Replacement Performer |
 
 ## Music
 
@@ -402,6 +552,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Russell McCaig |
+| Director | Garson Kanin |
 | assistant director | Russell McCaig |
 | director | Garson Kanin |
 
@@ -409,6 +561,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edith Lutyens |
+| Lighting Design | Jean Rosenthal |
 | costume designer | Edith Lutyens |
 | lighting designer | Jean Rosenthal |
 | production designer | Boris Aronson |
@@ -417,6 +571,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate Press Representative | Leo Stern |
+| Casting | Helen Clayton |
+| General Manager | Al Goldin |
+| General Press Representative | James D Proctor |
+| Press Assistant | Louise Weiner |
+| Producer | William Hammerstein |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate press representative | Leo Stern |
 | casting | Helen Clayton |
@@ -430,6 +591,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter Levin |
+| Stage Manager | Paul Leaf |
 | assistant stage manager | Peter Levin |
 | stage manager | Paul Leaf |
 
@@ -441,6 +604,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the book <i>Death of a Man</i> | Lael Tucker Wertenbaker |
+| Coiffures | Michel Kazan |
+| Produced in Association with | David Shaber, William Snyder, Jr. |
+| Production Design | Boris Aronson |
+| Production Supervisor | David M Pardoll |
+| Writer | Garson Kanin |
 | assistant to mr. aronson | Lisa Jalowetz |
 | assistant to mr. kanin | Joan Suny |
 | playwright | Garson Kanin |
@@ -471,15 +640,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

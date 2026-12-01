@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-09-25"
-  closing: null
+  closing: "1930-11-01"
 counts:
   previews: null
   performances: 61
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Republic"
       city: "New York"
       start: "1930-09-25"
-      end: null
+      end: "1930-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -241,8 +241,15 @@ people:
       role: "director"
       name: "Lee Elmore"
       person_id: "65608"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Elmore"
+      person_id: "65608"
   producers:
     - role: "producer"
+      name: "John M Kirkland"
+      person_id: "58021"
+    - role: "Producer"
       name: "John M Kirkland"
       person_id: "58021"
   crew: []
@@ -281,7 +288,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -311,12 +317,13 @@ sources:
 | --- | --- |
 | Opened | 1930-09-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-11-01 |
 | Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Republic, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -362,6 +369,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -370,6 +381,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Elmore |
 | director | Lee Elmore |
 
 ## Design
@@ -380,6 +392,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John M Kirkland |
 | producer | John M Kirkland |
 
 ## Stage Crew
@@ -394,6 +407,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John M Kirkland |
 | playwright | John M Kirkland |
 
 ## Box Office
@@ -414,7 +428,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

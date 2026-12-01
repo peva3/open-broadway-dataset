@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Wrangle"
+      performer: "Victor R Beecroft"
+      person_id: "107221"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,12 +101,27 @@ people:
       role: "director (staging)"
       name: "John Huston"
       person_id: "57775"
+    - department: "direction"
+      role: "Staging"
+      name: "John Huston"
+      person_id: "57775"
     - department: "design"
       role: "scenic designer"
       name: "Lawrence Goldwasser"
       person_id: "65299"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lawrence L Goldwasser"
+      person_id: "65335"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
+      name: "Montgomery Ford"
+      person_id: "81751"
+    - role: "Producer"
       name: "Montgomery Ford"
       person_id: "81751"
   crew: []
@@ -167,6 +189,7 @@ sources:
 | --- | --- |
 | Opened | 1940-03-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-03-16 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -189,6 +212,7 @@ No pre-Broadway engagement recorded.
 | Minheer Van Matsys | Edgar Stehli |
 | Mr. Slaughter | William Harrigan |
 | Mr. Wrangle | Victor Beecroft |
+| Mr. Wrangle | Victor R Beecroft |
 | Rev. Mr. Walkes | Walter Huston |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -196,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -205,18 +233,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Huston |
 | director (staging) | John Huston |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Feder |
+| Scenic Design | Lawrence L Goldwasser |
 | scenic designer | Lawrence Goldwasser |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Montgomery Ford |
 | producer | Montgomery Ford |
 
 ## Stage Crew
@@ -231,6 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ellis St Joseph |
 | playwright | Ellis St Joseph |
 
 ## Box Office

@@ -184,12 +184,72 @@ people:
       start: null
       end: null
       note: null
+    - character: "Olpides; Second Old Man"
+      performer: "Jack Bittner"
+      person_id: "50085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John McLiam"
+      person_id: "58127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeanne Jerrems"
+      person_id: "53986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abneos; First Old Man"
+      performer: "Howard Caine"
+      person_id: "47374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Hogan"
+      person_id: "pbp-michaelhogan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Louis Criss"
+      person_id: "69028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ernest Graves"
+      person_id: "31504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Bittner"
+      person_id: "50085"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Lennox Berkeley"
+      person_id: "65972"
+    - department: "music"
+      role: "Composer"
       name: "Lennox Berkeley"
       person_id: "65972"
     - department: "direction"
@@ -200,10 +260,30 @@ people:
       role: "director"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "scenic designer"
       name: "Loudon Sainthill"
       person_id: "68960"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loudon Sainthill"
+      person_id: "68960"
+    - department: "design"
+      role: "Costume Design"
+      name: "Loudon Sainthill"
+      person_id: "68960"
+    - department: "design"
+      role: "New York Production Supervising Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer (in association with)"
       name: "Henry M Margolis"
@@ -217,6 +297,12 @@ people:
     - role: "producer"
       name: "The Playwrights' Company"
       person_id: "103876"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Original Producer"
+      name: "Robert Joseph"
+      person_id: "94316"
   crew:
     - role: "production stage manager"
       name: "James Gelb"
@@ -227,6 +313,15 @@ people:
     - role: "stage manager"
       name: "Louis Criss"
       person_id: "69028"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
+      name: "Louis Criss"
+      person_id: "69028"
+    - role: "Assistant Stage Manager"
+      name: "Joanne Taylor"
+      person_id: "56142"
   orchestra: []
   replacements: []
 box_office:
@@ -356,6 +451,7 @@ sources:
 | --- | --- |
 | Opened | 1955-10-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-04-07 |
 | Performances | 217 |
 | Intermissions | 0 |
@@ -373,6 +469,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Topman | Nehemiah Persoff |
 | Abneos | Howard Caine |
+| Abneos; First Old Man | Howard Caine |
 | Ajax | Felix Munso |
 | Andromache | Barbara Jefford |
 | Busiris | Wyndham Goldie |
@@ -385,6 +482,7 @@ No pre-Broadway engagement recorded.
 | Laundress | Judith Braun |
 | Mathematician | Milton Selzer |
 | Messenger | Ernest Graves |
+| Olpides; Second Old Man | Jack Bittner |
 | Paris | Leo Ciceri |
 | Polyxene | Ellen Christopher |
 | Priam | Morris Carnovsky |
@@ -393,6 +491,12 @@ No pre-Broadway engagement recorded.
 | Senator | Tom McDermott |
 | Troilus | Peter Kerr |
 | Ulysses | Walter Fitzgerald |
+| Unnamed role | Ernest Graves |
+| Unnamed role | Jack Bittner |
+| Unnamed role | Jeanne Jerrems |
+| Unnamed role | John McLiam |
+| Unnamed role | Louis Criss |
+| Unnamed role | Michael Hogan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -400,16 +504,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Lennox Berkeley |
 | composer (incidental music) | Lennox Berkeley |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
+| Managing Director | Louis A Lotito |
 | assistant to the director | Diana Boddington |
 | director | Harold Clurman |
 
@@ -417,12 +528,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Loudon Sainthill |
+| New York Production Supervising Designer | Paul Morrison |
+| Scenic Design | Loudon Sainthill |
 | scenic designer | Loudon Sainthill |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | George Oshrin, Morry Efron |
+| Original Producer | Robert Joseph |
+| Press Representative | David Powers, Harvey B Sabinson, Karl N Bernstein |
+| Producer | The Playwrights' Company |
 | assistant to the producer | Malcolm Wells |
 | business manager | Victor Samrock |
 | company manager | George Oshrin |
@@ -435,6 +554,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joanne Taylor |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Louis Criss |
 | assistant stage manager | Joanne Taylor |
 | production stage manager | James Gelb |
 | stage manager | Louis Criss |
@@ -447,6 +569,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Contractor | Meyer Davis |
+| Produced In Association With | Henry M Margolis |
+| Translator | Christopher Fry |
+| Writer | Jean Giraudoux |
 | music contractor | Meyer Davis |
 | playwright | Jean Giraudoux |
 | production assistant | Jemison Hammond |

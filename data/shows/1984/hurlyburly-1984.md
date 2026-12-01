@@ -107,7 +107,122 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "John Christopher Jones"
+      person_id: "57120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Langella"
+      person_id: "35664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Rubinstein"
+      person_id: "58464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christine Baranski"
+      person_id: "17891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Aiello"
+      person_id: "21141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harris Laskawy"
+      person_id: "43652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alison Bartlett"
+      person_id: "3581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lauren Tom"
+      person_id: "65101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Walken"
+      person_id: "18170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Spacey"
+      person_id: "63721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Anton"
+      person_id: "pbp-susananton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Candice Bergen"
+      person_id: "14128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Natalia Nogulich"
+      person_id: "83778"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Donna"
+      performer: "Alison Bartlett"
+      person_id: "3581"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie; Mickey"
+      performer: "John Christopher Jones"
+      person_id: "57120"
+      covers: null
+      start: null
+      end: null
+    - character: "Artie; Phil"
+      performer: "Harris Laskawy"
+      person_id: "43652"
+      covers: null
+      start: null
+      end: null
+    - character: "Bonnie"
+      performer: "Natalia Nogulich"
+      person_id: "83778"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,6 +230,14 @@ people:
       role: "director"
       name: "Mike Nichols"
       person_id: "79625"
+    - department: "direction"
+      role: "Director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -135,6 +258,22 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -148,6 +287,18 @@ people:
     - role: "associate producer"
       name: "William P Suter"
       person_id: "111283"
+    - role: "Producer"
+      name: "Icarus Productions"
+      person_id: "47976"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Associate Producer"
+      name: "William P Suter"
+      person_id: "111283"
+    - role: "Original Producer"
+      name: "The Goodman Theatre"
+      person_id: "pbp-thegoodmantheatre"
   crew:
     - role: "stage manager"
       name: "Jim Woolley"
@@ -155,6 +306,12 @@ people:
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
   orchestra: []
   replacements: []
 box_office:
@@ -246,11 +403,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -287,6 +442,7 @@ Hurlyburly is a dark comedy play by David Rabe, first staged in 1984. The title 
 | --- | --- |
 | Opened | 1984-08-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1985-06-02 |
 | Performances | 343 |
 | Intermissions | 0 |
@@ -313,12 +469,34 @@ No pre-Broadway engagement recorded.
 | Mickey | Ron Silver |
 | Phil | Harris Laskawy |
 | Phil | Harvey Keitel |
+| Unnamed role | Candice Bergen |
+| Unnamed role | Christine Baranski |
+| Unnamed role | Christopher Walken |
+| Unnamed role | Danny Aiello |
+| Unnamed role | Frank Langella |
+| Unnamed role | Alison Bartlett |
+| Unnamed role | Harris Laskawy |
+| Unnamed role | John Christopher Jones |
+| Unnamed role | John Rubinstein |
+| Unnamed role | Kevin Spacey |
+| Unnamed role | Lauren Tom |
+| Unnamed role | Natalia Nogulich |
+| Unnamed role | Susan Anton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Artie; Phil | Harris Laskawy | Understudy/Swing |
+| Bonnie | Natalia Nogulich | Understudy/Swing |
+| Donna | Alison Bartlett | Understudy/Swing |
+| Eddie; Mickey | John Christopher Jones | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -328,12 +506,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Gregory Mosher |
+| Director | Mike Nichols |
 | director | Mike Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | Tony Walton |
+| Sound Design | Otts Munderloh |
 | costume designer | Ann Roth |
 | lighting designer | Jennifer Tipton |
 | make-up consultant | J Roy Helland |
@@ -344,6 +528,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | William P Suter |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Roger Alan Gindi |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Bill Evans &amp; Associates |
+| Original Producer | The Goodman Theatre |
+| Producer | Frederick Zollo, Icarus Productions |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | William P Suter |
 | casting | Meg Simon |
@@ -358,6 +550,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Lawrence |
+| Stage Manager | Jim Woolley |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 
@@ -369,6 +563,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope and Associates |
+| Produced in association with | Estrin Rose Berman Productions, Ivan Bloch |
+| Writer | David Rabe |
 | playwright | David Rabe |
 | production associate | Georgianne Walken |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -402,13 +599,12 @@ Hurlyburly depicts the intersecting lives of several low-to-mid-level Hollywood 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

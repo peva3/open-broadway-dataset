@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "never-opened"
 dates:
-  preview_start: null
+  preview_start: "1975-09-06"
   opening: null
   closing: "1975-09-11"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Lyceum Theatre"
+      city: "New York"
+      start: null
+      end: "1975-09-11"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Lyceum Theatre"
-        city: "London"
-        start: null
-        end: "1975-09-11"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -191,6 +191,10 @@ people:
       performer: "Steve Mack"
       person_id: "101541"
       chair: null
+    - instrument: "Drums"
+      performer: "Ted Sommer"
+      person_id: "103284"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -223,21 +227,18 @@ recordings: []
 flags:
   - "never-opened"
   - "missing-opening-date"
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No opening date in the seed source."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -250,28 +251,25 @@ sources:
 
 # Truckload
 
-*Original musical · opened date unknown at the Lyceum Theatre, London*
+*Original musical · opened date unknown at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | unknown |
-| Previewed from | — |
+| Previewed from | 1975-09-06 |
+| Previews | unknown |
 | Closed | 1975-09-11 |
 | Performances | unknown |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | never-opened |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Lyceum Theatre | London | — | 1975-09-11 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -298,6 +296,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -340,6 +342,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Drums | Ted Sommer |
 | bass | Steve Mack |
 | drums | Jimmie Young |
 | guitar | Dickie Frank |
@@ -368,17 +371,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No opening date in the seed source.
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `never-opened`, `missing-opening-date`, `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `never-opened`, `missing-opening-date`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

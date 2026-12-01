@@ -108,8 +108,19 @@ people:
       role: "director"
       name: "Richard Whorf"
       person_id: "93261"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Whorf"
+      person_id: "93261"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Whorf"
+      person_id: "93261"
   producers:
     - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+    - role: "Producer"
       name: "John Golden"
       person_id: "57569"
   crew: []
@@ -177,6 +188,7 @@ sources:
 | --- | --- |
 | Opened | 1944-04-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-04-29 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -209,6 +221,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -217,16 +233,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Whorf |
 | director | Richard Whorf |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Richard Whorf |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John Golden |
 | producer | John Golden |
 
 ## Stage Crew
@@ -241,6 +261,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Seaton |
 | playwright | George Seaton |
 
 ## Box Office

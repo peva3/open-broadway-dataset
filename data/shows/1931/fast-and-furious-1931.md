@@ -142,6 +142,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Clinton \"Dusty\" Fletcher"
+      person_id: "pbp-clintondustyfletcher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Moms Mabley"
+      person_id: "pbp-momsmabley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Al Richard"
+      person_id: "pbp-alrichard"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -162,7 +183,18 @@ people:
       role: "choreographer"
       name: "Jack Donohue"
       person_id: "50203"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Forbes Randolph"
+      person_id: "34409"
+    - department: "direction"
+      role: "Choreography"
+      name: "Jack Donohue"
+      person_id: "50203"
+  producers:
+    - role: "Producer"
+      name: "Forbes Randolph"
+      person_id: "34409"
   crew: []
   orchestra: []
   replacements: []
@@ -228,6 +260,7 @@ sources:
 | --- | --- |
 | Opened | 1931-09-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-09-19 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -259,12 +292,19 @@ No pre-Broadway engagement recorded.
 | Performer | Midgie Lane |
 | Performer | Baby Goins |
 | Performer | Neeka Shaw |
+| Performer | Al Richard |
+| Performer | Clinton "Dusty" Fletcher |
+| Performer | Moms Mabley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -277,6 +317,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Jack Donohue |
+| Director | Forbes Randolph |
 | choreographer | Jack Donohue |
 | director | Forbes Randolph |
 
@@ -286,7 +328,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Forbes Randolph |
 
 ## Stage Crew
 
@@ -300,6 +344,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Mack Gordon |
+| Music | Harry Revel |
+| Sketches | Clinton "Dusty" Fletcher, Forbes Randolph, John Wells, Leighton K Brill, Lottie Meaney, Moms Mabley, Sigmund Herzig, Tim Moore, Zora Neale Hurston |
 | bookwriter | John Wells |
 
 ## Box Office

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1958-10-07"
       end: "1958-10-12"
@@ -135,12 +135,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer; Singer"
+      performer: "Maria Fabregas"
+      person_id: "73084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cantaor; Cantaor"
+      performer: "Pepe Segundo"
+      person_id: "88798"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "conductor"
+      name: "Silvio Masciarelli"
+      person_id: "100255"
+    - department: "music"
+      role: "Musical Director"
+      name: "Marina Alonso"
+      person_id: "73898"
+    - department: "music"
+      role: "Conductor"
       name: "Silvio Masciarelli"
       person_id: "100255"
     - department: "direction"
@@ -155,20 +177,98 @@ people:
       role: "director"
       name: "Roberto Iglesias"
       person_id: "95101"
+    - department: "direction"
+      role: "Director"
+      name: "Roberto Iglesias"
+      person_id: "95101"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Roberto Iglesias"
+      person_id: "95101"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ana Mercedes"
+      person_id: "4468"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rosario Escudero"
+      person_id: "96023"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Guillermo Keys Arenas"
+      person_id: "42153"
     - department: "design"
       role: "scenic designer"
       name: "Maria Pas Jimenez"
       person_id: "73137"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Maria Pas Jimenez"
+      person_id: "73137"
+    - department: "design"
+      role: "Costume Design"
+      name: "Maria Pas Jimenez"
+      person_id: "73137"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Trabal Altes"
+      person_id: "pbp-trabalaltes"
+    - department: "design"
+      role: "Costume Design"
+      name: "Trabal Altes"
+      person_id: "pbp-trabalaltes"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Guinovart"
+      person_id: "pbp-guinovart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Guinovart"
+      person_id: "pbp-guinovart"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Pala and Espada"
+      person_id: "pbp-palaandespada"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pala and Espada"
+      person_id: "pbp-palaandespada"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Luis Covarrubias"
+      person_id: "pbp-luiscovarrubias"
+    - department: "design"
+      role: "Costume Design"
+      name: "Luis Covarrubias"
+      person_id: "pbp-luiscovarrubias"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Manolo Galán"
+      person_id: "71889"
+    - department: "design"
+      role: "Costume Design"
+      name: "Manolo Galán"
+      person_id: "71889"
   producers:
     - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
       name: "S Hurok"
       person_id: "97617"
   crew:
     - role: "stage manager"
       name: "George Bardyguine"
       person_id: "38342"
+    - role: "Stage Manager"
+      name: "George Bardyguine"
+      person_id: "38342"
   orchestra:
     - instrument: "guitarist"
+      performer: "Felix De Utrera"
+      person_id: "33606"
+      chair: null
+    - instrument: "Guitarist"
       performer: "Felix De Utrera"
       person_id: "33606"
       chair: null
@@ -225,7 +325,7 @@ sources:
 
 # Ballet Espanol
 
-*Original production · opened 07 October 1958 at the Broadway Theatre (Broadway), New York*
+*Original production · opened 07 October 1958 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -233,11 +333,12 @@ sources:
 | --- | --- |
 | Opened | 1958-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-10-12 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -249,6 +350,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Cantaor | Pepe Segundo |
+| Cantaor; Cantaor | Pepe Segundo |
 | Dancer | Carlos Camara |
 | Dancer | Carlos Vega |
 | Dancer | Esperanza Galán |
@@ -262,6 +364,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Rosalia Lorca |
 | Dancer | Rosario Escudero |
 | Dancer | Rosario Galán |
+| Dancer; Singer | Maria Fabregas |
 | Singer | Maria Fabregas |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -270,16 +373,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Silvio Masciarelli |
+| Musical Director | Marina Alonso |
 | conductor | Silvio Masciarelli |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ana Mercedes, Guillermo Keys Arenas, Roberto Iglesias, Rosario Escudero |
+| Director | Roberto Iglesias |
 | assistant director | Guillermo Keys Arenas |
 | choreographer | Ana Mercedes |
 | director | Roberto Iglesias |
@@ -288,12 +399,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Guinovart, Luis Covarrubias, Manolo Galán, Maria Pas Jimenez, Pala and Espada, Trabal Altes |
+| Scenic Design | Guinovart, Luis Covarrubias, Manolo Galán, Maria Pas Jimenez, Pala and Espada, Trabal Altes |
 | scenic designer | Maria Pas Jimenez |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Alfred Fischer |
+| Press Representative | Martin Feinstein, Michael Sweeley |
+| Producer | S Hurok |
 | company manager | Alfred Fischer |
 | press representative | Michael Sweeley |
 | producer | S Hurok |
@@ -302,18 +418,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | George Bardyguine |
 | stage manager | George Bardyguine |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Guitarist | Felix De Utrera |
 | guitarist | Felix De Utrera |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Pianist | Marina Alonso |
 | librettist | Xavier Lavalle |
 | pianist | Marina Alonso |
 

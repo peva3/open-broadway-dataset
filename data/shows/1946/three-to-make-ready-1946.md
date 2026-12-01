@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1946-03-07"
+      end: "1946-12-14"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Adelphi Theatre"
-        city: "London"
-        start: "1946-03-07"
-        end: "1946-12-14"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -191,6 +191,146 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"A Lovely Lazy Kind of Day\" Dancer; \"If It's Love\" Dancer; \"The Old Soft Shoe\" Singer & Dancer; Clyde Griffiths; He; Jo; Principal; Salesman; Solo Act; The Sack"
+      performer: "Ray Bolger"
+      person_id: "91473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"If It's Love\" Performer; \"It's a Nice Night For It\" Ensemble; Capulet; Principal; Samba Dancer"
+      performer: "Mary Alice Bingham"
+      person_id: "75515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy; Principal; Slug; Stangehand"
+      performer: "Carleton Carpenter"
+      person_id: "14452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's a Nice Night For It\" Ensemble; Goldbricks; Judge; Principal"
+      performer: "Irwin Charles"
+      person_id: "48823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexandre Bernier; Captain; Colonel; General; Principal; Solo Act; Stage Manager; Yellow Belly"
+      performer: "Garry Davis"
+      person_id: "37651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Barnaby Beach\" Dancer; \"If It's Love\" Performer; Ballerina; Juliet; June Alden; Principal"
+      performer: "Jane Deering"
+      person_id: "52534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Barnaby Beach\" Singer; \"If It's Love\" Performer; \"It's a Nice Night For It\" Ensemble; Capulet; Principal"
+      performer: "Althea Elder"
+      person_id: "4046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "James Elsegood"
+      person_id: "51479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"And Why Not I?\" Singer; Ido Wanny; Lady; Marilyn; Miss Umstedder; Principal"
+      performer: "Brenda Forbes"
+      person_id: "12713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"If It's Love\" Singer; \"Tell Me the Story\" Singer; Mary; Mrs. Budge; Principal; Roberta; She"
+      performer: "Rose Ingraham"
+      person_id: "96135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's a Nice Night For It\" Ensemble; Montague; Principal; Samba Dancer; Sergeant"
+      performer: "Joe Jonson"
+      person_id: "56355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's a Nice Night For It\" Ensemble; M.P.; Montague; Principal; Waiter"
+      performer: "Martin Kraft"
+      person_id: "75293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Barnaby Beach\" Dancer; \"Kenosha Canoe Ballet\" Dancer; Ballet Dancer; Lieutenant; Principal; Romeo"
+      performer: "Harold Lang"
+      person_id: "43345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Lovely Lazy Kind of Day\" Singer; \"Barnaby Beach\" Singer; \"If It's Love\" Singer; \"It's a Nice Night For It\" Singer; \"Tell Me the Story\" Singer; Mr. Snow; Principal"
+      performer: "Gordon MacRae"
+      person_id: "41312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"If It's Love\" Performer; \"It's a Nice Night For It\" Ensemble; Capulet; Jitterbug; Principal"
+      performer: "Mary McDonnell"
+      person_id: "76085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's a Nice Night For It\" Ensemble; Principal; The Nurse"
+      performer: "Candace Montgomery"
+      person_id: "14121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hot December\" Singer; Auntie Plum; Lucy; Milkmaid; Mrs. Wattrous; Principal; Wardrobe Mistress"
+      performer: "Bibi Osterwald"
+      person_id: "11000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's a Nice Night For It\" Ensemble; Greeley; Jitterbug; Montague; Principal"
+      performer: "Jack Purcell"
+      person_id: "50575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"If It's Love\" Performer; \"It's a Nice Night For It\" Ensemble; Capulet; Principal"
+      performer: "Edythia Turnell"
+      person_id: "28669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It's a Nice Night For It\" Ensemble; Montague; Principal; Sleeper"
+      performer: "Jimmy Venable"
+      person_id: "55715"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -211,6 +351,42 @@ people:
       role: "musical director"
       name: "Ray Kavanaugh"
       person_id: "91551"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ray Kavanaugh"
+      person_id: "91551"
+    - department: "music"
+      role: "Conductor"
+      name: "Ray Kavanaugh"
+      person_id: "91551"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charles L Cooke"
+      person_id: "16590"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Elliott Jacoby"
+      person_id: "30075"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Walter Paul"
+      person_id: "pbp-walterpaul"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Joe Moon"
+      person_id: "56433"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Robert Sidney"
@@ -219,20 +395,56 @@ people:
       role: "assistant to the director"
       name: "Tom Bryson"
       person_id: "105316"
+    - department: "direction"
+      role: "Staging"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Robert Sidney"
+      person_id: "99439"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Audré"
+      person_id: "pbp-audre"
   producers:
     - role: "producer"
+      name: "Barbara Payne"
+      person_id: "8349"
+    - role: "Producer"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "Producer"
       name: "Barbara Payne"
       person_id: "8349"
   crew:
     - role: "production manager"
       name: "Francis Spencer"
       person_id: "35084"
+    - role: "Production Manager"
+      name: "Francis Spencer"
+      person_id: "35084"
+    - role: "General Stage Manager"
+      name: "Francis Spencer"
+      person_id: "35084"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jutta Wolf"
+      person_id: "61630"
+      character: "\"It's a Nice Night For It\" Ensemble; Mrs. Pellobie; Principal"
+    - role: "Replacement Performer"
+      name: "Julie Wilson"
+      person_id: "61255"
+      character: "Ensemble"
 box_office:
   source: null
   first_week: null
@@ -262,12 +474,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -275,7 +485,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -293,7 +502,7 @@ sources:
 
 # Three to Make Ready
 
-*Original revue · opened 07 March 1946 at the Adelphi Theatre, London*
+*Original revue · opened 07 March 1946 at the Adelphi Theatre, New York*
 
 ## Summary
 
@@ -305,32 +514,48 @@ Three to Make Ready is an American revue in two acts with a sketches and lyrics 
 | --- | --- |
 | Opened | 1946-03-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-12-14 |
 | Performances | 327 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Adelphi Theatre | London | 1946-03-07 | 1946-12-14 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| "A Lovely Lazy Kind of Day" Dancer; "If It's Love" Dancer; "The Old Soft Shoe" Singer & Dancer; Clyde Griffiths; He; Jo; Principal; Salesman; Solo Act; The Sack | Ray Bolger |
+| "A Lovely Lazy Kind of Day" Singer; "Barnaby Beach" Singer; "If It's Love" Singer; "It's a Nice Night For It" Singer; "Tell Me the Story" Singer; Mr. Snow; Principal | Gordon MacRae |
+| "And Why Not I?" Singer; Ido Wanny; Lady; Marilyn; Miss Umstedder; Principal | Brenda Forbes |
+| "Barnaby Beach" Dancer; "If It's Love" Performer; Ballerina; Juliet; June Alden; Principal | Jane Deering |
+| "Barnaby Beach" Dancer; "Kenosha Canoe Ballet" Dancer; Ballet Dancer; Lieutenant; Principal; Romeo | Harold Lang |
+| "Barnaby Beach" Singer; "If It's Love" Performer; "It's a Nice Night For It" Ensemble; Capulet; Principal | Althea Elder |
+| "Hot December" Singer; Auntie Plum; Lucy; Milkmaid; Mrs. Wattrous; Principal; Wardrobe Mistress | Bibi Osterwald |
 | "If It's Love" Dancer | Ray Bolger |
 | "If It's Love" Performer | Althea Elder |
 | "If It's Love" Performer | Mary McDonnell |
+| "If It's Love" Performer; "It's a Nice Night For It" Ensemble; Capulet; Jitterbug; Principal | Mary McDonnell |
+| "If It's Love" Performer; "It's a Nice Night For It" Ensemble; Capulet; Principal | Edythia Turnell |
+| "If It's Love" Performer; "It's a Nice Night For It" Ensemble; Capulet; Principal; Samba Dancer | Mary Alice Bingham |
+| "If It's Love" Singer; "Tell Me the Story" Singer; Mary; Mrs. Budge; Principal; Roberta; She | Rose Ingraham |
 | "It's a Nice Night For It" Ensemble | Irwin Charles |
 | "It's a Nice Night For It" Ensemble | Joe Jonson |
+| "It's a Nice Night For It" Ensemble; Goldbricks; Judge; Principal | Irwin Charles |
+| "It's a Nice Night For It" Ensemble; Greeley; Jitterbug; Montague; Principal | Jack Purcell |
+| "It's a Nice Night For It" Ensemble; M.P.; Montague; Principal; Waiter | Martin Kraft |
+| "It's a Nice Night For It" Ensemble; Montague; Principal; Samba Dancer; Sergeant | Joe Jonson |
+| "It's a Nice Night For It" Ensemble; Montague; Principal; Sleeper | Jimmy Venable |
+| "It's a Nice Night For It" Ensemble; Principal; The Nurse | Candace Montgomery |
 | "It's a Nice Night For It" Singer | Gordon MacRae |
+| Alexandre Bernier; Captain; Colonel; General; Principal; Solo Act; Stage Manager; Yellow Belly | Garry Davis |
 | Bellboy | Carleton Carpenter |
+| Bellboy; Principal; Slug; Stangehand | Carleton Carpenter |
 | Greeley | Jack Purcell |
 | Ido Wanny | Brenda Forbes |
 | June Alden | Jane Deering |
@@ -340,6 +565,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Principal | Edythia Turnell |
 | Principal | Garry Davis |
 | Principal | Iris Linde |
+| Principal | James Elsegood |
 | Principal | Jim Elsegood |
 | Principal | Jimmy Venable |
 | Principal | Arthur Godfrey |
@@ -354,10 +580,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "It's a Nice Night For It" Ensemble; Mrs. Pellobie; Principal | Jutta Wolf | Replacement Performer |
+| Ensemble | Julie Wilson | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Ray Kavanaugh |
+| Musical Director | Ray Kavanaugh |
+| Orchestrator | Charles L Cooke, Elliott Jacoby, Hans Spialek, Robert Russell Bennett, Ted Royal, Walter Paul |
+| Vocal Arrangements | Joe Moon |
 | lyricist | Nancy Hamilton |
 | musical director | Ray Kavanaugh |
 | orchestrator | Hans Spialek |
@@ -367,6 +604,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Robert Sidney |
+| Staging | John Murray Anderson |
 | assistant to the director | Tom Bryson |
 | choreographer (musical staging) | Robert Sidney |
 
@@ -374,12 +613,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Audré |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Warren P. Munsell, Jr. |
+| Press Representative | Sol Jacobson |
+| Producer | Barbara Payne, Stanley Gilkey |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Sol Jacobson |
 | producer | Barbara Payne |
@@ -388,6 +632,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Francis Spencer |
+| Production Manager | Francis Spencer |
 | production manager | Francis Spencer |
 
 ## Orchestra
@@ -396,7 +642,15 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Conception | John Murray Anderson |
+| Direction of Sketches | Margaret Webster |
+| Lyrics | Nancy Hamilton |
+| Music | Morgan Lewis |
+| Music Arrangements | Joe Moon |
+| Musical Continuity | Joe Moon |
+| Sketches | Nancy Hamilton |
 
 ## Box Office
 
@@ -417,7 +671,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -425,9 +678,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1948-05-15"
       end: "1948-06-10"
@@ -59,8 +59,16 @@ people:
       role: "director"
       name: "B Varshilov"
       person_id: "7977"
+    - department: "direction"
+      role: "Director"
+      name: "B Varshilov"
+      person_id: "7977"
     - department: "design"
       role: "scenic designer"
+      name: "J Nievinsky"
+      person_id: "49659"
+    - department: "design"
+      role: "Scenic Design"
       name: "J Nievinsky"
       person_id: "49659"
   producers:
@@ -70,6 +78,18 @@ people:
     - role: "producer"
       name: "Incorporated"
       person_id: "103985"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "American Fund for Palestinian Institutions"
+      person_id: "pbp-americanfundforpalestinianinstitutions"
+    - role: "Producer"
+      name: "Theatre Incorporated"
+      person_id: "pbp-theatreincorporated"
+    - role: "Original Producer"
+      name: "Habimah"
+      person_id: "pbp-habimah"
   crew: []
   orchestra: []
   replacements: []
@@ -127,7 +147,7 @@ sources:
 
 # The Golem
 
-*Original play · opened 15 May 1948 at the Broadway Theatre (Broadway), New York*
+*Original play · opened 15 May 1948 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -135,11 +155,12 @@ sources:
 | --- | --- |
 | Opened | 1948-05-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-06-10 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -160,6 +181,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -168,18 +193,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | B Varshilov |
 | director | B Varshilov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | J Nievinsky |
 | scenic designer | J Nievinsky |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Original Producer | Habimah |
+| Producer | American Fund for Palestinian Institutions, The Theatre Guild, Theatre Incorporated |
 | producer | Incorporated |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -195,6 +224,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | H Levik |
 | playwright | H Levik |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-05-01"
-  closing: null
+  closing: "1934-05-12"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1934-05-01"
-      end: null
+      end: "1934-05-12"
       note: null
   pre_broadway:
     flagged: false
@@ -87,12 +87,23 @@ people:
       role: "director (staging)"
       name: "John Houseman"
       person_id: "57753"
+    - department: "direction"
+      role: "Staging"
+      name: "John Houseman"
+      person_id: "57753"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Nathan Zatkin"
+      person_id: "83957"
+    - role: "Producer"
       name: "Nathan Zatkin"
       person_id: "83957"
   crew: []
@@ -130,7 +141,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -168,12 +178,13 @@ The Lady from the Sea (Norwegian: Fruen fra havet) is a play written in 1888 by 
 | --- | --- |
 | Opened | 1934-05-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-05-12 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -197,6 +208,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -205,18 +220,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Houseman |
 | director (staging) | John Houseman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Nathan Zatkin |
 | producer | Nathan Zatkin |
 
 ## Stage Crew
@@ -231,6 +249,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office
@@ -252,7 +271,6 @@ Some years earlier Ellida was deeply in love and engaged to a sailor, but becaus
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

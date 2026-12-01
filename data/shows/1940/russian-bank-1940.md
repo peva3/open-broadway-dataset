@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1940-05-24"
       end: "1940-06-01"
@@ -233,6 +233,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Katie; Serova"
+      performer: "Natalie Harris"
+      person_id: "83815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy; Revolutionary"
+      performer: "Boris Belostozky"
+      person_id: "12478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy; Revolutionary; Tipoff"
+      performer: "Alexis Bolan"
+      person_id: "2802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy; Masha"
+      performer: "Natasha Boleslavsky"
+      person_id: "83874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy; Revolutionary"
+      performer: "Michel Greben"
+      person_id: "79345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy Man; Revolutionary"
+      performer: "Michel Michon"
+      person_id: "79355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schnizel; Serov; The Lame Commissar"
+      performer: "Mikhail Rasumny"
+      person_id: "79664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy; Poushnoff; Revolutionary"
+      performer: "Arcady Stoyanovsky"
+      person_id: "6436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cleopatra; Gypsy Girl"
+      performer: "Marjorie Tas"
+      person_id: "74507"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,11 +304,22 @@ people:
       role: "director (staging)"
       name: "Theodore Komisarjevsky"
       person_id: "104156"
+    - department: "direction"
+      role: "Staging"
+      name: "Theodore Komisarjevsky"
+      person_id: "104156"
     - department: "design"
       role: "scenic designer"
       name: "Louis Bromberg"
       person_id: "69005"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Bromberg"
+      person_id: "69005"
+  producers:
+    - role: "Producer"
+      name: "Theodore Komisarjevsky"
+      person_id: "104156"
   crew: []
   orchestra: []
   replacements: []
@@ -307,7 +381,7 @@ sources:
 
 # Russian Bank
 
-*Original play · opened 24 May 1940 at the St. James Theatre (Broadway), New York*
+*Original play · opened 24 May 1940 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -321,11 +395,12 @@ Commercially produced versions of Russian bank include Skip-Bo and Spite and Mal
 | --- | --- |
 | Opened | 1940-05-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-06-01 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -340,6 +415,7 @@ No pre-Broadway engagement recorded.
 | Butienko | James Rennie |
 | Cameron | John Adair |
 | Cleopatra | Marjorie Tas |
+| Cleopatra; Gypsy Girl | Marjorie Tas |
 | Count Malsky | Gerald Kean |
 | Grand Duke Nikita | Tonio Selwart |
 | Gypsy | Boris Belostozky |
@@ -351,6 +427,13 @@ No pre-Broadway engagement recorded.
 | Gypsy | Michel Greben |
 | Gypsy | Natasha Boleslavsky |
 | Gypsy Man | Michel Michon |
+| Gypsy Man; Revolutionary | Michel Michon |
+| Gypsy; Masha | Natasha Boleslavsky |
+| Gypsy; Poushnoff; Revolutionary | Arcady Stoyanovsky |
+| Gypsy; Revolutionary | Boris Belostozky |
+| Gypsy; Revolutionary | Michel Greben |
+| Gypsy; Revolutionary; Tipoff | Alexis Bolan |
+| Katie; Serova | Natalie Harris |
 | Koulnis | George Andre |
 | Lisa | Jay Mannering |
 | Madame Le Generale Denisova | Jeanne Palmer |
@@ -359,6 +442,7 @@ No pre-Broadway engagement recorded.
 | Patterson | Ralph Morehouse |
 | Petrova | Geena Goodwin |
 | Revolutionary | Ivan Triesault |
+| Schnizel; Serov; The Lame Commissar | Mikhail Rasumny |
 | Serov | Mikhail Rasumny |
 | Serova | Natalie Harris |
 | Shubina | Elena Karam |
@@ -372,6 +456,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -380,17 +468,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Theodore Komisarjevsky |
 | director (staging) | Theodore Komisarjevsky |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Bromberg |
 | scenic designer | Louis Bromberg |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Theodore Komisarjevsky |
 
 ## Stage Crew
 
@@ -404,6 +496,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on an Idea | Boris Said |
+| Writer | Stuart Mims, Theodore Komisarjevsky |
 | playwright | Stuart Mims |
 
 ## Box Office

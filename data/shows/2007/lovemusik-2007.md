@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-04-12"
   opening: "2007-05-03"
   closing: "2007-06-24"
 counts:
-  previews: null
+  previews: 24
   performances: 60
   intermissions: 1
 runtime_minutes: null
@@ -114,7 +114,79 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Woman on Stairs; Brecht's Woman"
+      performer: "Judy Blazer"
+      person_id: "60764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Auditioner; Magistrate/Judge"
+      performer: "Herndon Lackey"
+      person_id: "46885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Handyman; Interviewer"
+      performer: "Erik Liberman"
+      person_id: "31345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brecht's Woman; Photographer"
+      performer: "Ann Morrison"
+      person_id: "5369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto; Allen Lake"
+      performer: "Graham Rowat"
+      person_id: "41786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Auditioner; Brecht's Woman; Court Secretary"
+      performer: "Rachel Ulanet"
+      person_id: "90883"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Bertolt Brecht; Kurt Weill"
+      performer: "Edwin Cahill"
+      person_id: "28451"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jessica Tyler Wright"
+      person_id: "pbp-jessicatylerwright"
+      covers: null
+      start: null
+      end: null
+    - character: "Bertolt Brecht"
+      performer: "Erik Liberman"
+      person_id: "31345"
+      covers: null
+      start: null
+      end: null
+    - character: "Lotte Lenya"
+      performer: "Ann Morrison"
+      person_id: "5369"
+      covers: null
+      start: null
+      end: null
+    - character: "George Davis"
+      performer: "Graham Rowat"
+      person_id: "41786"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -146,6 +218,30 @@ people:
       role: "associate conductor"
       name: "Stan Tucker"
       person_id: "100815"
+    - department: "music"
+      role: "Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Stan Tucker"
+      person_id: "100815"
+    - department: "music"
+      role: "Lyricist"
+      name: "Maurice Magre"
+      person_id: "pbp-mauricemagre"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
+    - department: "music"
+      role: "Additional Vocal Arrangements"
+      name: "Milton Granger"
+      person_id: "80078"
     - department: "direction"
       role: "assistant choreographer"
       name: "Deanna Dys"
@@ -174,6 +270,38 @@ people:
       role: "choreographer (musical staging)"
       name: "Patricia Birch"
       person_id: "86926"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Deanna Dys"
+      person_id: "22616"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -218,11 +346,100 @@ people:
       role: "associate lighting designer"
       name: "Ryan O'Gara"
       person_id: "97551"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judith Dolan"
+      person_id: "60683"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Duncan Edwards"
+      person_id: "25927"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jo Winiarski"
+      person_id: "55792"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Camille Connolly"
+      person_id: "pbp-camilleconnolly"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jessie Moore"
+      person_id: "55281"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jason Lajka"
+      person_id: "pbp-jasonlajka"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rebecca Lustig"
+      person_id: "91882"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Bradley King"
+      person_id: "12615"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Nathaniel Hare"
+      person_id: "83967"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer (by arrangement with)"
+      name: "Ted Snowdon"
+      person_id: "103282"
+    - role: "Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Producer"
+      name: "Marty Bell"
+      person_id: "pbp-martybell"
+    - role: "Producer"
+      name: "Aldo Scrofani"
+      person_id: "2370"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Tracy Aron"
+      person_id: "pbp-tracyaron"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
       name: "Ted Snowdon"
       person_id: "103282"
   crew:
@@ -235,6 +452,18 @@ people:
     - role: "production manager"
       name: "Ryan McMahon"
       person_id: "97548"
+    - role: "Production Manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+    - role: "Production Manager"
+      name: "Bridget Markov"
+      person_id: "12987"
+    - role: "Production Stage Manager"
+      name: "Joshua Halperin"
+      person_id: "60355"
+    - role: "Stage Manager"
+      name: "Jason Brouillard"
+      person_id: "53109"
   orchestra:
     - instrument: "drums/percussion"
       performer: "Billy Miller"
@@ -263,6 +492,46 @@ people:
     - instrument: "violin"
       performer: "Suzy Perelman"
       person_id: "102417"
+      chair: null
+    - instrument: "Piano"
+      performer: "Nicholas Archer"
+      person_id: "84531"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jeff Cooper"
+      person_id: "54157"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Billy Miller"
+      person_id: "11581"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Christian Jaudes"
+      person_id: "17826"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Blinn"
+      person_id: "21553"
+      chair: null
+    - instrument: "Violin"
+      performer: "Suzy Perelman"
+      person_id: "102417"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "James Ercole"
+      person_id: "pbp-jamesercole"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Winder"
+      person_id: "58848"
       chair: null
   replacements: []
 box_office:
@@ -408,11 +677,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -450,7 +716,8 @@ LoveMusik is a musical written by Alfred Uhry, using a selection of music by Kur
 | Field | Value |
 | --- | --- |
 | Opened | 2007-05-03 |
-| Previewed from | — |
+| Previewed from | 2007-04-12 |
+| Previews | 24 |
 | Closed | 2007-06-24 |
 | Performances | 60 |
 | Intermissions | 1 |
@@ -468,27 +735,49 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Allen Lake | Graham Rowat |
 | Auditioner | Rachel Ulanet |
+| Auditioner; Brecht's Woman; Court Secretary | Rachel Ulanet |
+| Auditioner; Magistrate/Judge | Herndon Lackey |
 | Bertolt Brecht | David Pittu |
 | Brecht's Woman | Ann Morrison |
+| Brecht's Woman; Photographer | Ann Morrison |
 | George Davis | John Scherer |
 | Handyman | Erik Liberman |
+| Handyman; Interviewer | Erik Liberman |
 | Kurt Weill | Michael Cerveris |
 | Lotte Lenya | Donna Murphy |
 | Magistrate/Judge | Herndon Lackey |
+| Otto; Allen Lake | Graham Rowat |
 | Performer | Edwin Cahill |
 | Performer | Jessica Wright |
 | Tilly Losch | Judith Blazer |
+| Woman on Stairs; Brecht's Woman | Judy Blazer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bertolt Brecht | Erik Liberman | Understudy/Swing |
+| George Davis | Graham Rowat | Understudy/Swing |
+| Lotte Lenya | Ann Morrison | Understudy/Swing |
+| Swing | Jessica Tyler Wright | Understudy/Swing |
+| Swing; Bertolt Brecht; Kurt Weill | Edwin Cahill | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Vocal Arrangements | Milton Granger |
+| Associate Conductor | Stan Tucker |
+| Conductor | Nicholas Archer |
+| Lyricist | Maurice Magre |
+| Music Supervisor | Kristen Allen Blodgette |
+| Orchestrations | Jonathan Tunick |
 | associate conductor | Stan Tucker |
 | composer | Kurt Weill |
 | conductor | Nicholas Archer |
@@ -501,6 +790,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Lynne Meadow |
+| Assistant Choreographer | Deanna Dys |
+| Director | Harold Prince |
+| Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Artistic Development | Paige Evans |
+| MTC Director of Artistic Operations | Mandy Greenfield |
+| MTC Director of Development | Jill Turner Lloyd |
+| Musical Staging | Patricia Birch |
 | assistant choreographer | Deanna Dys |
 | choreographer (musical staging) | Patricia Birch |
 | director | Harold Prince |
@@ -513,6 +810,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Rebecca Lustig |
+| Assistant Lighting Design | Bradley King |
+| Assistant Scenic Design | Camille Connolly, Jason Lajka, Jessie Moore |
+| Assistant Sound Design | Nathaniel Hare |
+| Associate Lighting Design | Ryan O'Gara |
+| Associate Scenic Design | Jo Winiarski |
+| Costume Design | Judith Dolan |
+| Lighting Design | Howell Binkley |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Beowulf Boritt |
+| Sound Design | Duncan Edwards |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Rebecca Lustig |
 | assistant scenic designer | Jessie Moore |
 | assistant sound designer | Nathaniel Hare |
@@ -529,6 +838,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Lindsey Sag |
+| Casting | Mark Simon |
+| Company Manager | Seth Shepsle |
+| Executive Producer | Barry Grove |
+| General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver, Heath Schwartz, Jim Byk |
+| MTC General Manager | Florie Seery |
+| Producer | Aldo Scrofani, Bob Boyett, Chase Mishkin, Debra Black, Manhattan+Theatre+Club, Marty Bell, Ostar Productions, Roger Berlind, Ted Snowdon, Tracy Aron |
 | advertising | Inc. Spotco |
 | casting | Mark Simon |
 | company manager | Seth Shepsle |
@@ -542,6 +859,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Bridget Markov, Ryan McMahon |
+| Production Stage Manager | Joshua Halperin |
+| Stage Manager | Jason Brouillard |
 | production manager | Ryan McMahon |
 | production stage manager | Joshua Halperin |
 | stage manager | Jason Brouillard |
@@ -550,6 +870,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Jeff Cooper |
+| Cello | Mairi Dorman Phaneuf |
+| Drums/Percussion | Billy Miller |
+| Piano | Nicholas Archer |
+| Trumpet | Christian Jaudes |
+| Viola | David Blinn |
+| Violin | Katherine Livolsi-Landau, Suzy Perelman |
+| Woodwinds | James Ercole, John Winder |
 | bass | Jeff Cooper |
 | cello | Mairi Dorman |
 | drums/percussion | Billy Miller |
@@ -562,6 +890,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Prince | Daniel Kutner |
+| Assistant to Paul Huntley | Darlene Dannenfelser |
+| Book | Alfred Uhry |
+| Dance Captain | Ann Morrison |
+| Dialect Coach | Stephen Gabis |
+| Lyrics | Alan Jay Lerner, Bertolt Brecht, Elmer Rice, Howard Dietz, Ira Gershwin, Kurt Weill, Langston Hughes, Maxwell Anderson, Ogden Nash, Oscar Hammerstein II, Roger Fernay |
+| Music | Kurt Weill |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Seymour Red Press |
+| Production Photographer | Carol Rosegg |
+| Rehearsal Pianist | Stan Tucker |
+| Suggested by the Letters of | Kurt Weill, Lotte Lenya |
 | bookwriter | Alfred Uhry |
 | dance captain | Ann Morrison |
 | dialect consultant | Stephen Gabis |
@@ -610,13 +950,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -29,11 +29,127 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "The Unusualist"
+      performer: "Raymond Crowe"
+      person_id: "pbp-raymondcrowe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Daredevil"
+      performer: "Jonathan Goodwin"
+      person_id: "59141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Trickster"
+      performer: "Jeff Hobson"
+      person_id: "pbp-jeffhobson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Manipulator"
+      performer: "Yu Ho-Jin"
+      person_id: "pbp-yuhojin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Deceptionist"
+      performer: "James More"
+      person_id: "pbp-jamesmore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Anti-Conjurer"
+      performer: "Dan Sperry"
+      person_id: "pbp-dansperry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Futurist"
+      performer: "Adam Trent"
+      person_id: "833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magician Assistant"
+      performer: "Kenny Bermudez"
+      person_id: "pbp-kennybermudez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magician Assistant"
+      performer: "Tenealle Farragher"
+      person_id: "pbp-teneallefarragher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magician Assistant"
+      performer: "Katy Goodwin"
+      person_id: "pbp-katygoodwin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magician Assistant"
+      performer: "Todd Hampton"
+      person_id: "pbp-toddhampton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magician Assistant"
+      performer: "Tiffany Marie"
+      person_id: "pbp-tiffanymarie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magician Assistant"
+      performer: "Chris Matesevac"
+      person_id: "pbp-chrismatesevac"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magician Assistant"
+      performer: "Nicole Medoro"
+      person_id: "pbp-nicolemedoro"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magician Assistant"
+      performer: "Ida Nash"
+      person_id: "pbp-idanash"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magician Assistant"
+      performer: "Eddie Shellman"
+      person_id: "pbp-eddieshellman"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Evan Jolly"
+      person_id: "pbp-evanjolly"
     - department: "direction"
       role: "associate director/associate choreographer"
       name: "Jenn Rapp"
@@ -46,6 +162,26 @@ people:
       role: "director"
       name: "Neil Dorward"
       person_id: "84116"
+    - department: "direction"
+      role: "Director/Choreographer"
+      name: "Neil Dorward"
+      person_id: "84116"
+    - department: "direction"
+      role: "Illusion Director"
+      name: "Mark Kalin"
+      person_id: "74682"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Kirsty Painter"
+      person_id: "63952"
+    - department: "direction"
+      role: "Associate Director/Choreographer"
+      name: "Jenn Rapp"
+      person_id: "54414"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Rachel Bickerton"
+      person_id: "pbp-rachelbickerton"
     - department: "design"
       role: "costume designer"
       name: "Angela Aaron"
@@ -66,6 +202,18 @@ people:
       role: "hair designer"
       name: "Wade Lee"
       person_id: "108753"
+    - department: "design"
+      role: "Illusion Designer"
+      name: "Don Wayne"
+      person_id: "24136"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Angela Aaron"
+      person_id: "4934"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jared Sayeg"
+      person_id: "53072"
   producers:
     - role: "associate producer"
       name: "Hollie Sanford"
@@ -76,9 +224,31 @@ people:
     - role: "executive producer"
       name: "Tim Lawson"
       person_id: "104961"
-  crew: []
+    - role: "Creative Producer"
+      name: "Neil Dorward"
+      person_id: "84116"
+    - role: "Creative Producer"
+      name: "Simon Painter"
+      person_id: "100299"
+    - role: "Executive Producer"
+      name: "Tim Lawson"
+      person_id: "104961"
+    - role: "Producer"
+      name: "MagicSpace Entertainment"
+      person_id: "71662"
+    - role: "Producer"
+      name: "Road Show Theatrical"
+      person_id: "93573"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Rob Coglitore"
+      person_id: "pbp-robcoglitore"
+      character: "Magician's Assistant"
 box_office:
   source: null
   first_week: null
@@ -108,15 +278,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No cast credits recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -142,6 +310,7 @@ sources:
 | --- | --- |
 | Opened | 2015-11-19 |
 | Previewed from | 2015-11-19 |
+| Previews | unknown |
 | Closed | 2016-01-03 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -155,20 +324,52 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Magician Assistant | Chris Matesevac |
+| Magician Assistant | Eddie Shellman |
+| Magician Assistant | Ida Nash |
+| Magician Assistant | Katy Goodwin |
+| Magician Assistant | Kenny Bermudez |
+| Magician Assistant | Nicole Medoro |
+| Magician Assistant | Tenealle Farragher |
+| Magician Assistant | Tiffany Marie |
+| Magician Assistant | Todd Hampton |
+| The Anti-Conjurer | Dan Sperry |
+| The Daredevil | Jonathan Goodwin |
+| The Deceptionist | James More |
+| The Futurist | Adam Trent |
+| The Manipulator | Yu Ho-Jin |
+| The Trickster | Jeff Hobson |
+| The Unusualist | Raymond Crowe |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Magician's Assistant | Rob Coglitore | Replacement Performer |
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Evan Jolly |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Kirsty Painter |
+| Associate Director/Choreographer | Jenn Rapp |
+| Director/Choreographer | Neil Dorward |
+| Illusion Director | Mark Kalin |
+| Resident Director | Rachel Bickerton |
 | associate director | Kirsty Painter |
 | associate director/associate choreographer | Jenn Rapp |
 | director | Neil Dorward |
@@ -177,6 +378,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Angela Aaron |
+| Illusion Designer | Don Wayne |
+| Lighting Designer | Jared Sayeg |
 | costume designer | Angela Aaron |
 | hair designer | Wade Lee |
 | illusion designer | Don Wayne |
@@ -187,6 +391,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Creative Producer | Neil Dorward, Simon Painter |
+| Executive Producer | Tim Lawson |
+| General Press Representative | Aperture Public Relations |
+| National Publicity | DKC |
+| Producer | MagicSpace Entertainment, Road Show Theatrical |
 | associate producer | Hollie Sanford |
 | company manager | Susan Guszynski |
 | executive producer | Tim Lawson |
@@ -195,7 +405,9 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Mark Dobrow |
 
 ## Orchestra
 
@@ -205,6 +417,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Compositions | Dustin Moore, Eddie Cole |
+| Band | Z |
+| Engagement Management | Alchemy Production Group LLC |
+| Video Design | NICE Studios |
 | engagement management | Alchemy Production Group |
 
 ## Box Office
@@ -225,17 +441,16 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No cast credits recorded.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

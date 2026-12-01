@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1947-10-21"
       end: "1948-01-10"
@@ -87,16 +87,41 @@ people:
       role: "director (staging)"
       name: "Cedric Hardwicke"
       person_id: "15686"
+    - department: "direction"
+      role: "Staging"
+      name: "Cedric Hardwicke"
+      person_id: "100346"
     - department: "design"
       role: "lighting designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
     - role: "producer"
       name: "Lassor H Grosberg"
       person_id: "64840"
+    - role: "Producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Producer"
+      name: "Lassor H Grosberg"
+      person_id: "64840"
   crew:
     - role: "stage manager"
+      name: "Frank S Stevens"
+      person_id: "35928"
+    - role: "Stage Manager"
       name: "Frank S Stevens"
       person_id: "35928"
   orchestra: []
@@ -157,7 +182,7 @@ sources:
 
 # An Inspector Calls
 
-*Original play · opened 21 October 1947 at the Booth Theatre (Broadway), New York*
+*Original play · opened 21 October 1947 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -170,11 +195,12 @@ The play is a three-act drama which takes place on a single night in 1912. The p
 | --- | --- |
 | Opened | 1947-10-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-01-10 |
 | Performances | 95 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -199,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -207,18 +237,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Cedric Hardwicke |
 | director (staging) | Cedric Hardwicke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Lighting Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | lighting designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Albert H Rosen |
+| Press Representative | Marian Byram, Phyllis Perlman |
+| Producer | Courtney Burr, Lassor H Grosberg |
 | general manager | Albert H Rosen |
 | press representative | Phyllis Perlman |
 | producer | Lassor H Grosberg |
@@ -227,6 +264,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Frank S Stevens |
 | stage manager | Frank S Stevens |
 
 ## Orchestra
@@ -237,6 +275,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Sound Effects | Masque Sound Engineering Company |
+| Writer | JB Priestley |
 | playwright | JB Priestley |
 | production assistant | Al Checco |
 

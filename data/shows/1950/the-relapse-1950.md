@@ -177,6 +177,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Coupler"
+      performer: "Jerome Kilty"
+      person_id: "54815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeremy; Shoemaker"
+      performer: "Carl Don"
+      person_id: "14259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bull; Syringe"
+      performer: "Earl Montgomery"
+      person_id: "26418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir John Friendly; Taylor"
+      performer: "Donald Stevens"
+      person_id: "24378"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -193,6 +221,10 @@ people:
       role: "conductor"
       name: "Thomas Philips"
       person_id: "104703"
+    - department: "music"
+      role: "Conductor"
+      name: "Thomas Philips"
+      person_id: "104703"
     - department: "direction"
       role: "associate director"
       name: "Albert Marre"
@@ -201,8 +233,24 @@ people:
       role: "director"
       name: "Cyril Ritchard"
       person_id: "20275"
+    - department: "direction"
+      role: "Director"
+      name: "Cyril Ritchard"
+      person_id: "20275"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Albert Marre"
+      person_id: "2158"
     - department: "design"
       role: "costume designer"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Costume Design"
       name: "Robert O'Hearn"
       person_id: "94613"
   producers:
@@ -212,6 +260,12 @@ people:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Original Producer"
+      name: "The Brattle Theatre Company"
+      person_id: "pbp-thebrattletheatrecompany"
   crew:
     - role: "general stage manager"
       name: "Burry Frederick"
@@ -219,6 +273,12 @@ people:
     - role: "production stage manager"
       name: "Miles Morgan"
       person_id: "79941"
+    - role: "Production Stage Manager"
+      name: "Miles Morgan"
+      person_id: "79941"
+    - role: "General Stage Manager"
+      name: "Burry Fredrik"
+      person_id: "13535"
   orchestra: []
   replacements: []
 box_office:
@@ -293,6 +353,7 @@ Unlike Love's Last Shift, which never again …
 | --- | --- |
 | Opened | 1950-11-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-12-16 |
 | Performances | 30 |
 | Intermissions | 0 |
@@ -312,9 +373,12 @@ No pre-Broadway engagement recorded.
 | Amanda | Ruth Matteson |
 | Berinthia | Madge Elliott |
 | Bull | Earl Montgomery |
+| Bull; Syringe | Earl Montgomery |
+| Coupler | Jerome Kilty |
 | Coupler | Jerry Kilty |
 | Foretop | Skedge Miller |
 | Jeremy | Carl Don |
+| Jeremy; Shoemaker | Carl Don |
 | La Varole | Albert Marre |
 | Lord Foppington | Cyril Ritchard |
 | Lory | Bryant Haliday |
@@ -325,6 +389,7 @@ No pre-Broadway engagement recorded.
 | Nurse | Philippa Bevans |
 | Page | Kenneth Scott |
 | Sir John Friendly | Donald Stevens |
+| Sir John Friendly; Taylor | Donald Stevens |
 | Sir Tunbelly Clumsey | Thayer David |
 | Tugg | Monford Trull |
 | Worthy | Murray Matheson |
@@ -336,10 +401,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Thomas Philips |
 | composer | Leslie Bridgewater |
 | conductor | Thomas Philips |
 | lyricist | Clifford Bax |
@@ -348,6 +418,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Albert Marre |
+| Director | Cyril Ritchard |
 | associate director | Albert Marre |
 | director | Cyril Ritchard |
 
@@ -355,12 +427,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert O'Hearn |
+| Scenic Design | Robert O'Hearn |
 | costume designer | Robert O'Hearn |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Peter Davis |
+| Original Producer | The Brattle Theatre Company |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | The Theatre Guild |
 | company manager | Peter Davis |
 | press representative | Richard Maney |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -370,6 +448,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Burry Fredrik |
+| Production Stage Manager | Miles Morgan |
 | general stage manager | Burry Frederick |
 | production stage manager | Miles Morgan |
 
@@ -381,6 +461,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Clifford Bax |
+| Music | Leslie Bridgewater |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Writer | Sir John Vanbrugh |
 | orchestra personnel manager | Sol Gusikoff |
 | playwright | John Vanbrugh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

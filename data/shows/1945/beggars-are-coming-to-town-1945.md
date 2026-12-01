@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1945-10-27"
       end: "1945-11-17"
@@ -156,12 +156,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dave"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Staging"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -172,8 +183,23 @@ people:
       role: "costume designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
+      name: "Oscar Serlin"
+      person_id: "86268"
+    - role: "Producer"
       name: "Oscar Serlin"
       person_id: "86268"
   crew: []
@@ -233,7 +259,7 @@ sources:
 
 # Beggars Are Coming to Town
 
-*Original play · opened 27 October 1945 at the Walter Kerr Theatre, New York*
+*Original play · opened 27 October 1945 at the Coronet Theatre, New York*
 
 ## Run
 
@@ -241,11 +267,12 @@ sources:
 | --- | --- |
 | Opened | 1945-10-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-11-17 |
 | Performances | 25 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -258,6 +285,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bennett Richardson | Austin Fairman |
 | Dave | E G Marshall |
+| Dave | EG Marshall |
 | Emile | Julius Bing |
 | Felix | Alfred Linder |
 | Florrie Dushaye | Dorothy Comingore |
@@ -281,6 +309,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -289,12 +321,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harold Clurman |
 | director (staging) | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ralph Alswang |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ralph Alswang |
 | scenic designer | Jo Mielziner |
 
@@ -302,6 +338,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Oscar Serlin |
 | producer | Oscar Serlin |
 
 ## Stage Crew
@@ -316,6 +353,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Theodore Reeves |
 | playwright | Theodore Reeves |
 
 ## Box Office

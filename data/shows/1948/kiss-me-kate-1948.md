@@ -325,7 +325,210 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ted Scott"
+      person_id: "pbp-tedscott"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Wright"
+      person_id: "95018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keith Andes"
+      person_id: "62959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Holly Harris"
+      person_id: "47148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anne Jeffreys"
+      person_id: "5841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betty Ann Grove"
+      person_id: "10460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marc Platt"
+      person_id: "72040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Daniels"
+      person_id: "21155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Helen Dowdy"
+      person_id: "45144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Man"
+      performer: "Harry Clark"
+      person_id: "pbp-harryclark"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Montell"
+      person_id: "105938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bobby Vail"
+      person_id: "12347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "John Castello"
+      person_id: "57101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gremio (First Suitor)"
+      performer: "Edwin Clay"
+      person_id: "28457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ingrid Secretan"
+      person_id: "48300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jean Tachau"
+      person_id: "53771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hortensio (Second Suitor); Singing Ensemble"
+      performer: "Charles Wood"
+      person_id: "17176"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Haberdasher"
+      performer: "Marc Breaux"
+      person_id: "71984"
+      covers: null
+      start: null
+      end: null
+    - character: "Cab Driver; Stage Doorman"
+      performer: "George Cassidy"
+      person_id: "38502"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred Graham / Petruchio"
+      performer: "Edwin Clay"
+      person_id: "28457"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul"
+      performer: "Fred Davis"
+      person_id: "36372"
+      covers: null
+      start: null
+      end: null
+    - character: "Lilli Vanessi / Katharine"
+      performer: "Peggy Ferris"
+      person_id: "88549"
+      covers: null
+      start: null
+      end: null
+    - character: "Hortensio (Second Suitor)"
+      performer: "Herbert Fields"
+      person_id: "46593"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Another O'p'nin\""
+      performer: "Lorenzo Fuller"
+      person_id: "68563"
+      covers: null
+      start: null
+      end: null
+    - character: "First Man; Gremio (First Suitor); Ralph; Second Man"
+      performer: "Noel Gordon"
+      person_id: "85095"
+      covers: null
+      start: null
+      end: null
+    - character: "Lois Lane / Bianca"
+      performer: "Gay Laurence"
+      person_id: "37832"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Trevor / Baptista"
+      performer: "Allan Lowell"
+      person_id: "3692"
+      covers: null
+      start: null
+      end: null
+    - character: "Harrison Howell"
+      performer: "Don Mayo"
+      person_id: "24034"
+      covers: null
+      start: null
+      end: null
+    - character: "Hattie"
+      performer: "Matilda Strazza"
+      person_id: "76542"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Calhoun / Lucentio"
+      performer: "Rudy Tone"
+      person_id: "96828"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred Graham / Petruchio"
+      performer: "Ted Scott"
+      person_id: "pbp-tedscott"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -341,6 +544,14 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -353,6 +564,22 @@ people:
       role: "assistant to the choreographer"
       name: "Ray Harrison"
       person_id: "91530"
+    - department: "direction"
+      role: "Director"
+      name: "John C Wilson"
+      person_id: "57054"
+    - department: "direction"
+      role: "Staging"
+      name: "John C Wilson"
+      person_id: "57054"
+    - department: "direction"
+      role: "Choreography"
+      name: "Hanya Holm"
+      person_id: "43141"
+    - department: "direction"
+      role: "Asst. to the Choreographer"
+      name: "Ray Harrison"
+      person_id: "91530"
     - department: "design"
       role: "lighting designer"
       name: "Al Alloy"
@@ -361,7 +588,25 @@ people:
       role: "costume designer"
       name: "Lemuel Ayers"
       person_id: "65915"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert Alloy"
+      person_id: "1997"
+  producers:
+    - role: "Producer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
   crew:
     - role: "assistant stage manager"
       name: "Bill Lilling"
@@ -372,8 +617,68 @@ people:
     - role: "production stage manager"
       name: "Ward Bishop"
       person_id: "109429"
+    - role: "Production Stage Manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+    - role: "Stage Manager"
+      name: "Don Mayo"
+      person_id: "24034"
+    - role: "Assistant Stage Manager"
+      name: "William Lilling"
+      person_id: "111077"
+    - role: "Assistant Stage Manager"
+      name: "Dan Brennan"
+      person_id: "20602"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Harry Asmus"
+      person_id: "43729"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Janet Gaylord"
+      person_id: "52866"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Cynthia Riseley"
+      person_id: "pbp-cynthiariseley"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Doreen Oswald"
+      person_id: "pbp-doreenoswald"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jean Haas"
+      person_id: "pbp-jeanhaas"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Tom Hanson"
+      person_id: "pbp-tomhanson"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Dan Brennan"
+      person_id: "20602"
+      character: "Doorman; Second Man; Second Man"
+    - role: "Replacement Performer"
+      name: "John Castello"
+      person_id: "57101"
+      character: "Haberdasher"
+    - role: "Replacement Performer"
+      name: "Christine Matsios"
+      person_id: "17948"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "June Reimer"
+      person_id: "61495"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Richard Wicks"
+      person_id: "pbp-richardwicks"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Joan Kibrig"
+      person_id: "55946"
+      character: "Singing Ensemble; Lois Lane / Bianca"
 box_office:
   source: null
   first_week: null
@@ -478,11 +783,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -520,6 +823,7 @@ Kiss Me, Kate was Porter's response to Rodgers and Hammerstein's Oklahoma! and o
 | --- | --- |
 | Opened | 1948-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-07-28 |
 | Performances | 1,077 |
 | Intermissions | 1 |
@@ -540,22 +844,28 @@ No pre-Broadway engagement recorded.
 | Dancer | Victor Duntiere |
 | Dancer | Gisella Svetlik |
 | Dancer | Glen Tetley |
+| Dancer | Ingrid Secretan |
 | Dancer | Ann Dunbar |
 | Dancer | Jean Houloose |
+| Dancer | Jean Tachau |
+| Dancer | John Castello |
 | Dancer | Paul Olson |
 | Dancer | Rudy Tone |
 | Dancer | Shirley Eckl |
 | Dancing Ensemble | Ingrid Secretan |
 | Dancing Ensemble | Jean Tachau |
 | Dancing Ensemble | Mark Breaux |
+| First Man | Harry Clark |
 | Fred Graham / Petruchio | Alfred Drake |
 | Gremio | Edwin Clay |
+| Gremio (First Suitor) | Edwin Clay |
 | Haberdasher | John Castello |
 | Haberdasher | Marc Breaux |
 | Harrison Howell | Denis Green |
 | Harry Trevor / Baptista | Thomas Hoier |
 | Hattie | Annabelle Hill |
 | Hortensio (Second Suitor) | Herbert Fields |
+| Hortensio (Second Suitor); Singing Ensemble | Charles Wood |
 | Lilli Vanessi / Katharine | Patricia Morison |
 | Lois Lane / Bianca | Lisa Kirk |
 | Paul | Lorenzo Fuller |
@@ -577,17 +887,62 @@ No pre-Broadway engagement recorded.
 | Specialty Dancer | Eddie Sledge |
 | Specialty Dancer | Fred Davis |
 | Stage Doorman | Bill Lilling |
+| Unnamed role | Betty Ann Grove |
+| Unnamed role | Tony Montell |
+| Unnamed role | Bobby Vail |
+| Unnamed role | Danny Daniels |
+| Unnamed role | Helen Dowdy |
+| Unnamed role | Holly Harris |
+| Unnamed role | Anne Jeffreys |
+| Unnamed role | Keith Andes |
+| Unnamed role | Marc Platt |
+| Unnamed role | Robert Wright |
+| Unnamed role | Ted Scott |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Another O'p'nin" | Lorenzo Fuller | Understudy/Swing |
+| Bill Calhoun / Lucentio | Rudy Tone | Understudy/Swing |
+| Cab Driver; Stage Doorman | George Cassidy | Understudy/Swing |
+| First Man; Gremio (First Suitor); Ralph; Second Man | Noel Gordon | Understudy/Swing |
+| Fred Graham / Petruchio | Edwin Clay | Understudy/Swing |
+| Fred Graham / Petruchio | Ted Scott | Understudy/Swing |
+| Haberdasher | Marc Breaux | Understudy/Swing |
+| Harrison Howell | Don Mayo | Understudy/Swing |
+| Harry Trevor / Baptista | Allan Lowell | Understudy/Swing |
+| Hattie | Matilda Strazza | Understudy/Swing |
+| Hortensio (Second Suitor) | Herbert Fields | Understudy/Swing |
+| Lilli Vanessi / Katharine | Peggy Ferris | Understudy/Swing |
+| Lois Lane / Bianca | Gay Laurence | Understudy/Swing |
+| Paul | Fred Davis | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Harry Asmus | Replacement Performer |
+| Dancer | Janet Gaylord | Replacement Performer |
+| Dancer | Cynthia Riseley | Replacement Performer |
+| Dancer | Doreen Oswald | Replacement Performer |
+| Dancer | Jean Haas | Replacement Performer |
+| Dancer | Tom Hanson | Replacement Performer |
+| Doorman; Second Man; Second Man | Dan Brennan | Replacement Performer |
+| Haberdasher | John Castello | Replacement Performer |
+| Singing Ensemble | Christine Matsios | Replacement Performer |
+| Singing Ensemble | June Reimer | Replacement Performer |
+| Singing Ensemble | Richard Wicks | Replacement Performer |
+| Singing Ensemble; Lois Lane / Bianca | Joan Kibrig | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Robert Russell Bennett |
+| Musical Director | Pembroke Davenport |
 | composer | Cole Porter |
 | musical director | Pembroke Davenport |
 | orchestrator | Robert Russell Bennett |
@@ -596,6 +951,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Asst. to the Choreographer | Ray Harrison |
+| Choreography | Hanya Holm |
+| Director | John C Wilson |
+| Staging | John C Wilson |
 | assistant to the choreographer | Ray Harrison |
 | choreographer | Hanya Holm |
 | director (staging) | John C Wilson |
@@ -604,6 +963,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lemuel Ayers |
+| Lighting Design | Albert Alloy |
+| Scenic Design | Lemuel Ayers |
 | costume designer | Lemuel Ayers |
 | lighting designer | Al Alloy |
 
@@ -611,6 +973,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | C Edwin Knill |
+| Press Assistant | Madelin Blitzstein |
+| Press Representative | Dorothy Ross, George Ross |
+| Producer | Arnold Saint Subber, Lemuel Ayers |
 | general manager | C Edwin Knill |
 | press assistant | Madelin Blitzstein |
 | press representative | George Ross |
@@ -619,6 +985,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dan Brennan, William Lilling |
+| Production Stage Manager | Ward Bishop |
+| Stage Manager | Don Mayo |
 | assistant stage manager | Bill Lilling |
 | production stage manager | Ward Bishop |
 | stage manager | Don Mayo |
@@ -631,6 +1000,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Ayers (Costumes) | Forrest Thayer |
+| Assistant to Mr. Ayers (Scenery) | Peter Wolf |
+| Based on "The Taming of the Shrew" | William Shakespeare |
+| Book | Bella Spewack, Sam Spewack |
+| Dance Captain | Glen Tetley |
+| Incidental Ballet Music Arrangements | Genevieve Pitot |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Music Contractor | Morris Stonzek |
 | assistant to mr. ayers (costumes) | Forrest Thayer |
 | assistant to mr. ayers (scenery) | Peter Wolf |
 | bookwriter | Sam Spewack |
@@ -676,13 +1054,12 @@ During the show's intermission, the cast and crew relax in the alley behind the 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

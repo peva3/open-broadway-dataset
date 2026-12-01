@@ -59,10 +59,20 @@ people:
       role: "director"
       name: "C B Purdom"
       person_id: "13678"
+    - department: "direction"
+      role: "Director"
+      name: "C B Purdom"
+      person_id: "13678"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
+    - role: "Producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
+      name: "The Manhattan Little Theatre Club, Inc."
+      person_id: "pbp-themanhattanlittletheatreclubinc"
   crew: []
   orchestra: []
   replacements: []
@@ -128,6 +138,7 @@ sources:
 | --- | --- |
 | Opened | 1927-05-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-05-05 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -153,6 +164,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -161,6 +176,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | C B Purdom |
 | director | C B Purdom |
 
 ## Design
@@ -171,6 +187,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Manhattan Little Theatre Club, Inc., Walter Hartwig |
 | producer | Walter Hartwig |
 
 ## Stage Crew
@@ -185,6 +202,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Lee |
 | playwright | Charles Lee |
 
 ## Box Office

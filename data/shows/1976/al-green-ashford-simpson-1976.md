@@ -60,6 +60,15 @@ people:
     - role: "producer"
       name: "Fluellen Prods"
       person_id: "34396"
+    - role: "Producer"
+      name: "Fluellen Prods"
+      person_id: "34396"
+    - role: "Producer"
+      name: "Reginald Fluellen"
+      person_id: "pbp-reginaldfluellen"
+    - role: "Producer"
+      name: "George Fluellen"
+      person_id: "pbp-georgefluellen"
   crew: []
   orchestra: []
   replacements: []
@@ -125,6 +134,7 @@ sources:
 | --- | --- |
 | Opened | 1976-06-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-06-06 |
 | Performances | 7 |
 | Intermissions | 1 |
@@ -149,6 +159,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -169,6 +183,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Fluellen Prods, George Fluellen, Reginald Fluellen |
 | press | Carl Samrock |
 | producer | Fluellen Prods |
 

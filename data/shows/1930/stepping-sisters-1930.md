@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-04-22"
-  closing: null
+  closing: "1931-01-31"
 counts:
   previews: null
   performances: 333
@@ -22,7 +22,7 @@ venues:
     - name: "Belmont Theatre"
       city: "New York"
       start: "1930-04-22"
-      end: null
+      end: "1931-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Henry Chambers"
+      performer: "Marjorie Dalton"
+      person_id: "74353"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,7 +136,14 @@ people:
       role: "director (staging)"
       name: "Albert Bannister"
       person_id: "2009"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Albert Bannister"
+      person_id: "2009"
+  producers:
+    - role: "Producer"
+      name: "Albert Bannister"
+      person_id: "2009"
   crew: []
   orchestra: []
   replacements: []
@@ -166,7 +180,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -196,12 +209,13 @@ sources:
 | --- | --- |
 | Opened | 1930-04-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-01-31 |
 | Performances | 333 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belmont Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,6 +232,7 @@ No pre-Broadway engagement recorded.
 | Lucile Dawson | Roslyn Harvey |
 | Mrs. Donaldson | Lorna Elliott |
 | Mrs. Henry Chambers | Margery Dalton |
+| Mrs. Henry Chambers | Marjorie Dalton |
 | Mrs. Tremaine | Hope Landin |
 | Norma Ramsey | Gertrude Moran |
 | Regina Chetworth-Lynde | Helen Raymond |
@@ -231,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Albert Bannister |
 | director (staging) | Albert Bannister |
 
 ## Design
@@ -247,7 +267,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Albert Bannister |
 
 ## Stage Crew
 
@@ -261,6 +283,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Howard Warren Comstock |
 | playwright | Howard Warren Comstock |
 
 ## Box Office
@@ -281,7 +304,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

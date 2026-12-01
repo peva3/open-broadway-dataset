@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1942-11-10"
       end: "1943-02-13"
@@ -107,6 +107,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Grant Vincent"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lauren Gilbert"
+      person_id: "65069"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,14 +129,33 @@ people:
       role: "director (staging)"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert B Sinclair"
+      person_id: "93721"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "lighting designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Lighting Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "assistant stage manager"
       name: "Hugh Franklin"
@@ -130,6 +163,12 @@ people:
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Assistant Stage Manager"
+      name: "Hugh Franklin"
+      person_id: "47666"
   orchestra: []
   replacements: []
 box_office:
@@ -188,7 +227,7 @@ sources:
 
 # Without Love
 
-*Original play · opened 10 November 1942 at the St. James Theatre (Broadway), New York*
+*Original play · opened 10 November 1942 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -200,11 +239,12 @@ Without Love is a 1945 romantic comedy film directed by Harold S. Bucquet and st
 | --- | --- |
 | Opened | 1942-11-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-02-13 |
 | Performances | 113 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -217,6 +257,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anna | Emily Massey |
 | Grant Vincent | Beal |
+| Grant Vincent | Royal Beal |
 | Jamie Coe Rowan | Katharine Hepburn |
 | Kitty Trimble | Audrey Christie |
 | Martha Ladd | Ellen Morgan |
@@ -226,12 +267,17 @@ No pre-Broadway engagement recorded.
 | Quentin Ladd | Tony Bickley |
 | Richard Hood | Robert Chisholm |
 | Robert Emmet Riordan | Neil Fitzgerald |
+| Unnamed role | Lauren Gilbert |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -241,18 +287,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins, Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Robert Edmond Jones |
+| Scenic Design | Robert Edmond Jones |
 | lighting designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Essex |
+| Press Associate | Ben Kornzweig |
+| Press Representative | Joseph Heidt |
+| Producer | The Theatre Guild |
 | company manager | Harry Essex |
 | press associate | Ben Kornzweig |
 | press representative | Joseph Heidt |
@@ -262,6 +315,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Hugh Franklin |
+| Stage Manager | Karl Nielsen |
 | assistant stage manager | Hugh Franklin |
 | stage manager | Karl Nielsen |
 
@@ -273,6 +328,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Hepburn's Costumes | Valentina |
+| Writer | Philip Barry |
 | playwright | Philip Barry |
 | theatre owner / operator | Select Operating Corporation |
 

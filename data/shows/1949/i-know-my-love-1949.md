@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1949-11-02"
       end: "1950-06-03"
@@ -177,6 +177,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Renee Orsell"
+      person_id: "92216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes"
+      performer: "Lillian Kemble Cooper"
+      person_id: "67430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Fickett"
+      person_id: "75764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Neva Patterson"
+      person_id: "84461"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -189,6 +217,14 @@ people:
       role: "publicity director"
       name: "Joseph Heidt"
       person_id: "59664"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred Lunt"
+      person_id: "3008"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Joseph Heidt"
+      person_id: "90523"
     - department: "design"
       role: "wig designer"
       name: "Alfred Barris"
@@ -201,8 +237,34 @@ people:
       role: "lighting designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Eddie Senz"
+      person_id: "26816"
+    - department: "design"
+      role: "Wig Design"
+      name: "Alfred Barris"
+      person_id: "2867"
   producers:
     - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
   crew:
@@ -210,6 +272,15 @@ people:
       name: "Charva Chester"
       person_id: "17421"
     - role: "associate stage manager"
+      name: "Roy Johnson"
+      person_id: "96556"
+    - role: "Stage Manager"
+      name: "Charva Chester"
+      person_id: "17421"
+    - role: "Associate Stage Manager"
+      name: "Charles Bowden"
+      person_id: "15994"
+    - role: "Associate Stage Manager"
       name: "Roy Johnson"
       person_id: "96556"
   orchestra: []
@@ -267,7 +338,7 @@ sources:
 
 # I Know My Love
 
-*Original play · opened 02 November 1949 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 02 November 1949 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -275,11 +346,12 @@ sources:
 | --- | --- |
 | Opened | 1949-11-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-06-03 |
 | Performances | 247 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -290,6 +362,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Agnes | Lillian Kemble Cooper |
 | Agnes | Lily Kemble Cooper |
 | Blanche Chanler | Doreen Lang |
 | Claire Ballard | Katharine Bard |
@@ -310,6 +383,9 @@ No pre-Broadway engagement recorded.
 | Richard Chanler | Henry Barnard |
 | Second Photographer | Sandy Campbell |
 | Thomas Chanler | Alfred Lunt |
+| Unnamed role | Mary Fickett |
+| Unnamed role | Neva Patterson |
+| Unnamed role | Renee Orsell |
 | William | William LeMassena |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -317,6 +393,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -326,6 +406,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred Lunt |
+| Publicity Director | Joseph Heidt |
 | director | Alfred Lunt |
 | publicity director | Joseph Heidt |
 
@@ -333,6 +415,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Lighting Design | Stewart Chaney |
+| Make-Up Design | Eddie Senz |
+| Scenic Design | Stewart Chaney |
+| Wig Design | Alfred Barris |
 | lighting designer | Stewart Chaney |
 | make-up designer | Eddie Senz |
 | wig designer | Alfred Barris |
@@ -341,6 +428,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Sherlee Weingarten |
+| Company Manager | Lawrence Farrell |
+| General Manager for John C. Wilson | C Edwin Knill |
+| Press Representative | Carlton Miles |
+| Producer | John C Wilson, The Theatre Guild |
 | casting | Sherlee Weingarten |
 | company manager | Lawrence Farrell |
 | press representative | Carlton Miles |
@@ -350,6 +442,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Stage Manager | Charles Bowden, Roy Johnson |
+| Stage Manager | Charva Chester |
 | associate stage manager | Roy Johnson |
 | stage manager | Charva Chester |
 
@@ -361,6 +455,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted From "Auprès de Ma Blonde" | Marcel Achard |
+| Writer | SN Behrman |
 | assistant to mr. chaney | Tricia Broham |
 | playwright | SN Behrman |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

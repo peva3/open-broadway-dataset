@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-02-11"
-  closing: null
+  closing: "1932-03-01"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1932-02-11"
-      end: null
+      end: "1932-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Officer McSweeney"
+      performer: "Edward J McNamara"
+      person_id: "28006"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,7 +136,14 @@ people:
       role: "director"
       name: "Robert Sparks"
       person_id: "94828"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Robert Sparks"
+      person_id: "94828"
+  producers:
+    - role: "Producer"
+      name: "Robert Sparks"
+      person_id: "94828"
   crew: []
   orchestra: []
   replacements: []
@@ -166,7 +180,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -196,12 +209,13 @@ sources:
 | --- | --- |
 | Opened | 1932-02-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-03-01 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -222,6 +236,7 @@ No pre-Broadway engagement recorded.
 | Joe Banning | Clifford L Jones |
 | Medical Examiner Hughes | Dann Malloy |
 | Murlen | Houston Richards |
+| Officer McSweeney | Edward J McNamara |
 | Officer McSweeney | Edward McNamara |
 | Robert Kenmore | Wright Kramer |
 
@@ -231,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Sparks |
 | director | Robert Sparks |
 
 ## Design
@@ -247,7 +267,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Robert Sparks |
 
 ## Stage Crew
 
@@ -261,6 +283,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sam Janney |
 | playwright | Sam Janney |
 
 ## Box Office
@@ -281,7 +304,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

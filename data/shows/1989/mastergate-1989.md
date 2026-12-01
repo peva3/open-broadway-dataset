@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-09-22"
   opening: "1989-10-12"
   closing: "1989-12-10"
 counts:
-  previews: null
+  previews: 23
   performances: 69
   intermissions: 0
 runtime_minutes: null
@@ -156,7 +156,78 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Clay Fielder; Vice President Burden"
+      performer: "Joseph Daly"
+      person_id: "59524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Boyle; Mr. Carver; Mr. Child; Mr. Picker"
+      performer: "Zach Grenier"
+      person_id: "112460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Representative Byers; Senator Knight; Steward Butler"
+      performer: "Wayne Knight"
+      person_id: "109606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Representative Proctor; Secretary of State Bishop"
+      performer: "Tom McDermott"
+      person_id: "105505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Representative Sellers; Senator Bunting; Wylie Slaughter"
+      performer: "Jeff Weiss"
+      person_id: "54240"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Clay Fielder; Representative Proctor; Secretary of State Bishop; Senator Bowman; Vice President Burden"
+      performer: "William Cain"
+      person_id: "110345"
+      covers: null
+      start: null
+      end: null
+    - character: "Major Manley Battle; Mr. Boyle; Mr. Carver; Mr. Child; Mr. Picker; Representative Byers; Senator Knight; Steward Butler"
+      performer: "Charles Geyer"
+      person_id: "16347"
+      covers: null
+      start: null
+      end: null
+    - character: "Representative Sellers; Senator Bunting; Wylie Slaughter"
+      performer: "Zach Grenier"
+      person_id: "112460"
+      covers: null
+      start: null
+      end: null
+    - character: "Merry Chase; Wife"
+      performer: "Priscilla Shanks"
+      person_id: "90440"
+      covers: null
+      start: null
+      end: null
+    - character: "TNN Cameraman"
+      performer: "Katrina Stevens"
+      person_id: "62788"
+      covers: null
+      start: null
+      end: null
+    - character: "Abel Lamb; Shepherd Hunter"
+      performer: "Isiah Whitlock Jr."
+      person_id: "49026"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -166,6 +237,14 @@ people:
       person_id: "78636"
     - department: "direction"
       role: "assistant director"
+      name: "Michael Sexton"
+      person_id: "79164"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Engler"
+      person_id: "78636"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Michael Sexton"
       person_id: "79164"
     - department: "design"
@@ -188,6 +267,30 @@ people:
       role: "wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Philipp Jung"
+      person_id: "89879"
+    - department: "design"
+      role: "Costume Design"
+      name: "Candice Donnelly"
+      person_id: "14129"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stephen Strawbridge"
+      person_id: "101410"
+    - department: "design"
+      role: "Sound Design"
+      name: "Marc Salzberg"
+      person_id: "72053"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dennis Diamond"
+      person_id: "23028"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -198,11 +301,23 @@ people:
     - role: "producer"
       name: "Gene Wolsk"
       person_id: "38058"
+    - role: "Producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Original Producer"
+      name: "American Repertory Theater"
+      person_id: "pbp-americanrepertorytheater"
   crew:
     - role: "production stage manager"
       name: "Cathy B Blaser"
       person_id: "15512"
     - role: "stage manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Production Stage Manager"
+      name: "Cathy B Blaser"
+      person_id: "15512"
+    - role: "Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
   orchestra: []
@@ -295,11 +410,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -335,7 +447,8 @@ Mastergate is a play by Larry Gelbart, which he describes as "A Play On Words". 
 | Field | Value |
 | --- | --- |
 | Opened | 1989-10-12 |
-| Previewed from | — |
+| Previewed from | 1989-09-22 |
+| Previews | 23 |
 | Closed | 1989-12-10 |
 | Performances | 69 |
 | Intermissions | 0 |
@@ -352,14 +465,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abel Lamb | Steve Hofvendahl |
+| Clay Fielder; Vice President Burden | Joseph Daly |
 | Major Manley Battle | Daniel von Bargen |
 | Merry Chase | Melinda Mullins |
+| Mr. Boyle; Mr. Carver; Mr. Child; Mr. Picker | Zach Grenier |
 | Mr. Picker | Zach Grenier |
 | Page | Charles Geyer |
 | Page | Isiah Whitlock Jr. |
 | Page | Priscilla Shanks |
+| Representative Byers; Senator Knight; Steward Butler | Wayne Knight |
 | Representative Proctor | Tom McDermott |
+| Representative Proctor; Secretary of State Bishop | Tom McDermott |
 | Representative Sellers | Jeff Weiss |
+| Representative Sellers; Senator Bunting; Wylie Slaughter | Jeff Weiss |
 | Senator Bowman | Jerome Kilty |
 | Senator Knight | Wayne Knight |
 | Senior Staffer | William Cain |
@@ -374,7 +492,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abel Lamb; Shepherd Hunter | Isiah Whitlock Jr. | Understudy/Swing |
+| Clay Fielder; Representative Proctor; Secretary of State Bishop; Senator Bowman; Vice President Burden | William Cain | Understudy/Swing |
+| Major Manley Battle; Mr. Boyle; Mr. Carver; Mr. Child; Mr. Picker; Representative Byers; Senator Knight; Steward Butler | Charles Geyer | Understudy/Swing |
+| Merry Chase; Wife | Priscilla Shanks | Understudy/Swing |
+| Representative Sellers; Senator Bunting; Wylie Slaughter | Zach Grenier | Understudy/Swing |
+| TNN Cameraman | Katrina Stevens | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -384,6 +513,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Michael Sexton |
+| Director | Michael Engler |
 | assistant director | Michael Sexton |
 | director | Michael Engler |
 
@@ -391,6 +522,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Candice Donnelly |
+| Lighting Design | Stephen Strawbridge |
+| Scenic Design | Philipp Jung |
+| Sound Design | Dennis Diamond, Marc Salzberg |
+| Wig Design | Tom Watson |
 | costume designer | Candice Donnelly |
 | lighting designer | Stephen Strawbridge |
 | scenic designer | Philipp Jung |
@@ -401,6 +537,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | A. C. &amp; R. Advertising |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | Steven Suskin |
+| General Press Representative | Merle Debuskey |
+| Original Producer | American Repertory Theater |
+| Producer | Eugene V Wolsk |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Dorsie Hecht |
 | casting | Meg Simon |
@@ -413,6 +555,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Cathy B Blaser |
+| Stage Manager | Pat Sosnow |
 | production stage manager | Cathy B Blaser |
 | stage manager | Pat Sosnow |
 
@@ -424,6 +568,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Video Design | Dennis Diamond |
+| Video Music | Glen Roven |
+| Writer | Larry Gelbart |
 | playwright | Larry Gelbart |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -461,14 +608,10 @@ It has been argued  that several of the characters have real-life counterparts, 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

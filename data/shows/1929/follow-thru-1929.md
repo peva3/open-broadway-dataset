@@ -534,6 +534,230 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Manning"
+      performer: "Al H Downing"
+      person_id: "1594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cynthia; Lady"
+      performer: "Sherry Pelham"
+      person_id: "99830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.C. Effingham"
+      performer: "Jack Sheehan"
+      person_id: "50651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Jane Brown"
+      person_id: "52492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Country Club Boy"
+      performer: "Arthur Bryan"
+      person_id: "6880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Dorothy Day"
+      person_id: "24997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Zilpha De+Witt"
+      person_id: "112592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Dorothea Dunn"
+      person_id: "24801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Phil Farley"
+      person_id: "89570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Country Club Boy"
+      performer: "John Hammond Jr."
+      person_id: "57649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Claire Joyce"
+      person_id: "18364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Ruth Kent"
+      person_id: "97253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Philip King"
+      person_id: "89760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Country Club Boy"
+      performer: "Fred Kuhnly"
+      person_id: "36506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Ethel Lawrence"
+      person_id: "32094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Bodil Lund"
+      person_id: "12362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Jocelyn Lyle"
+      person_id: "56169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Ned Lynn"
+      person_id: "84050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Paul Mann"
+      person_id: "87809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "John McCahill"
+      person_id: "58093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Gordon Merrick"
+      person_id: "41319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Harry Moore"
+      person_id: "44251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Fred Murray"
+      person_id: "36565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Mortimer O'Brien"
+      person_id: "81918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Samuel Quinn"
+      person_id: "98403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Richard Renaud"
+      person_id: "93081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Herbert Rothwell"
+      person_id: "46707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Country Club Boy"
+      performer: "Maurice Siegel"
+      person_id: "77228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Drucilla Strain"
+      person_id: "25850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Irene Warner"
+      person_id: "48580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Jerry White"
+      person_id: "55047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Arlyne White"
+      person_id: "6628"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -542,6 +766,10 @@ people:
       role: "conductor"
       name: "Alfred Goodman"
       person_id: "2946"
+    - department: "music"
+      role: "Conductor"
+      name: "Al Goodman"
+      person_id: "1586"
     - department: "direction"
       role: "choreographer"
       name: "Bobby Connolly"
@@ -554,14 +782,32 @@ people:
       role: "technical director"
       name: "George Dunlap"
       person_id: "38633"
+    - department: "direction"
+      role: "Musical Number Staging"
+      name: "Bobby Connolly"
+      person_id: "12262"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
       name: "Laurence Schwab"
       person_id: "65142"
+    - role: "Producer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - role: "Producer"
+      name: "Frank Mandel"
+      person_id: "35716"
   crew:
     - role: "assistant stage manager"
       name: "Arthur Appel"
@@ -569,6 +815,12 @@ people:
     - role: "stage manager"
       name: "Edwin Saulpaugh"
       person_id: "28575"
+    - role: "Stage Manager"
+      name: "Edwin Saulpaugh"
+      person_id: "28575"
+    - role: "Assistant Stage Manager"
+      name: "Arthur Appel"
+      person_id: "6822"
   orchestra: []
   replacements: []
 box_office:
@@ -642,6 +894,7 @@ Called “a musical slice of country club life”, the plot involved a golf matc
 | --- | --- |
 | Opened | 1929-01-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-12-21 |
 | Performances | 401 |
 | Intermissions | 1 |
@@ -662,8 +915,13 @@ No pre-Broadway engagement recorded.
 | Babs Bascomb | Margaret Lee |
 | Country Club Boy | WE Critzer |
 | Country Club Boy | Carrick Douglas |
+| Country Club Boy | Fred Kuhnly |
 | Country Club Boy | Jack Lawrence |
+| Country Club Boy | John Hammond Jr. |
+| Country Club Boy | Arthur Bryan |
+| Country Club Boy | Maurice Siegel |
 | Country Club Boy | Oscar Ellinger |
+| Cynthia; Lady | Sherry Pelham |
 | Ensemble/Other Roles | Zilpha De+Witt |
 | Ensemble/Other Roles | Bodil Lund |
 | Ensemble/Other Roles | Claire Joyce |
@@ -697,32 +955,59 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Samuel Quinn |
 | Ensemble/Other Roles | Sherry Pelham |
 | Gentleman | William Sahner |
+| Gentleman | Fred Murray |
+| Gentleman | Gordon Merrick |
+| Gentleman | Harry Moore |
+| Gentleman | Herbert Rothwell |
+| Gentleman | Jerry White |
+| Gentleman | John McCahill |
 | Gentleman | Joseph Evans |
 | Gentleman | Arthur Craig |
+| Gentleman | Mortimer O'Brien |
+| Gentleman | Ned Lynn |
+| Gentleman | Paul Mann |
+| Gentleman | Phil Farley |
+| Gentleman | Philip King |
 | Gentleman | Richard Neely |
+| Gentleman | Richard Renaud |
+| Gentleman | Samuel Quinn |
 | Glenna | Yvonne Grey |
+| J.C. Effingham | Jack Sheehan |
 | J.C. Effingham | John Sheehan |
 | Jack Martin | Jack Haley |
 | Jerry Downs | John Barker |
+| Lady | Zilpha De+Witt |
+| Lady | Bodil Lund |
 | Lady | Christine Ecklund |
+| Lady | Claire Joyce |
 | Lady | Dody Donnelly |
+| Lady | Dorothea Dunn |
+| Lady | Dorothy Day |
+| Lady | Drucilla Strain |
 | Lady | Elaine Lank |
+| Lady | Ethel Lawrence |
 | Lady | Hilda Burkhart |
 | Lady | Irene Hamlin |
 | Lady | Irene Warner |
+| Lady | Irene Warner |
 | Lady | Anita Pam |
+| Lady | Jane Brown |
 | Lady | Ann Lomax |
+| Lady | Jocelyn Lyle |
 | Lady | Katherine Cornell |
+| Lady | Arlyne White |
 | Lady | Margaret Banks |
 | Lady | Marguerite Kennedy |
 | Lady | Mildred Stevens |
 | Lady | Mildred Webb |
 | Lady | Minerva Wilson |
 | Lady | Renee Vilon |
+| Lady | Ruth Kent |
 | Lora Moore | Irene Delroy |
 | Martin Bascomb | Frank Kingdon |
 | Molly | Eleanor Powell |
 | Mr. Manning | Al Downing |
+| Mr. Manning | Al H Downing |
 | Mrs. Bascomb | Edith Campbell |
 | Olive | Dorothy Christie |
 | Ruth Van Horn | Madeline Cameron |
@@ -736,16 +1021,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Al Goodman |
 | conductor | Alfred Goodman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Musical Number Staging | Bobby Connolly |
 | choreographer | Bobby Connolly |
 | director (book direction) | Edgar MacGregor |
 | technical director | George Dunlap |
@@ -754,12 +1045,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Charles L Hertzman |
+| General Press Representative | Milton Raison |
+| Producer | Frank Mandel, Laurence Schwab |
 | general manager | Charles L Hertzman |
 | general press representative | Milton Raison |
 | producer | Laurence Schwab |
@@ -768,6 +1064,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Arthur Appel |
+| Stage Manager | Edwin Saulpaugh |
 | assistant stage manager | Arthur Appel |
 | stage manager | Edwin Saulpaugh |
 
@@ -779,6 +1077,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Buddy DeSylva, Laurence Schwab |
+| Book Directed | Edgar MacGregor |
+| Lyrics | Buddy DeSylva, Lew Brown |
+| Music | Ray Henderson |
+| Musician | Billy Artzt, Bobby Dolan, Carl Loeffler, Charles Springer, David Rose, Harry Gompers, Hayden Sheppard, Irving Prager, Jack Scherr, Manny Klein, Max Weiser, Mel Franza, Nat Kass, Perry Billitzer, Rudy Sims, Sam Gurski, Sol Deutsch, Tom Gott |
+| Technical Staff | George Dunlap |
 | alfred goodman's musical ensemble | Max Weiser |
 | bookwriter | Laurence Schwab |
 

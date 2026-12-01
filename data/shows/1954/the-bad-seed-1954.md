@@ -114,12 +114,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Ted Mann"
+      person_id: "pbp-tedmann"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "direction"
+      role: "Staging"
       name: "Reginald Denham"
       person_id: "92035"
     - department: "design"
@@ -130,12 +141,30 @@ people:
       role: "costume designer"
       name: "Sal Anthony"
       person_id: "97829"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sal Anthony"
+      person_id: "97829"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "production stage manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Production Stage Manager"
       name: "Porter Van Zandt"
       person_id: "90351"
   orchestra: []
@@ -225,6 +254,7 @@ The Bad Seed is a 1954 play by American playwright Maxwell Anderson, adapted fro
 | --- | --- |
 | Opened | 1954-12-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-09-27 |
 | Performances | 334 |
 | Intermissions | 0 |
@@ -252,12 +282,17 @@ No pre-Broadway engagement recorded.
 | Reginald Takser | Lloyd Gough |
 | Rhoda Penmark | Patty McCormack |
 | Richard Bravo | Thomas Chalmers |
+| Unnamed role | Ted Mann |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -267,12 +302,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sal Anthony |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Sal Anthony |
 | lighting designer | George Jenkins |
 
@@ -280,6 +319,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Reginald Denenholz |
+| Business Manager | Victor Samrock |
+| Company Manager | Ben Rosenberg |
+| Press Assistant | Betty Burkhalter |
+| Press Representative | William Fields |
+| Producer | The Playwrights' Company |
 | associate press representative | Reginald Denenholz |
 | business manager | Victor Samrock |
 | company manager | Ben Rosenberg |
@@ -291,6 +336,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Porter Van Zandt |
 | production stage manager | Porter Van Zandt |
 
 ## Orchestra
@@ -301,6 +347,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the Novel by | William March |
+| Writer | Maxwell Anderson |
 | playwright | Maxwell Anderson |
 | production assistant | Malcolm Wells |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

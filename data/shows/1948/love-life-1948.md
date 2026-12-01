@@ -409,7 +409,334 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sam Cooper"
+      performer: "Ray Middleton"
+      person_id: "99438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mother"
+      performer: "Wana Allison"
+      person_id: "109385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Tot"
+      performer: "Rosalie Alter"
+      person_id: "95939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Dorthea Berthelsen"
+      person_id: "pbp-dortheaberthelsen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Speedy Pair"
+      performer: "Bill Bradley"
+      person_id: "11051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Go-Getter; Hank; Singer"
+      performer: "Robert Byrn"
+      person_id: "93829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Lawyer"
+      performer: "Tony Charmoli"
+      person_id: "105861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Go-Getter; Boylan; Charlie Hamilton; Interlocutor; Singer"
+      performer: "Victor Clarke"
+      person_id: "107146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Father; Hep Cat"
+      performer: "Jack Claus"
+      person_id: "50142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Go-Getter; Leffcourt; Singer"
+      performer: "David Collyer"
+      person_id: "21630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Entertainer"
+      performer: "Virginia Conwell"
+      person_id: "107836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben; Child; Tot"
+      performer: "Lenn Dale"
+      person_id: "65966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Quartette"
+      performer: "John Diggs"
+      person_id: "57276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Dancer"
+      performer: "Nina Frenkin"
+      person_id: "84928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trapeze Artist"
+      performer: "Elizabeth Gibson"
+      person_id: "29580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Tot"
+      performer: "Vincent Gugleotti"
+      person_id: "107430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Jo; Miss Horoscope; Singer"
+      performer: "Holly Harris"
+      person_id: "47148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Quartette"
+      performer: "Joseph James"
+      person_id: "59694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Correspondent; Dancer; Hep Cat; One of the Flighty Pair"
+      performer: "Jean Kinsella"
+      person_id: "53614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Go-Getter; Singer; Will"
+      performer: "Mark Kramer"
+      person_id: "74689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Singer"
+      performer: "Josephine Lambert"
+      person_id: "60218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Singer"
+      performer: "Marie Leidal"
+      person_id: "73569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Hep Cat"
+      performer: "Jay Lloyd"
+      person_id: "53311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Mysticism; Singer"
+      performer: "Carolyn Maye"
+      person_id: "15041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Judy"
+      performer: "Barbara McCutcheon"
+      person_id: "8316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bell Hop; Dancer; Hep Cat; One of the Flighty Pair"
+      performer: "Scott Merrill"
+      person_id: "99025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Hep Cat"
+      performer: "Mariane Oliphant"
+      person_id: "73263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Soloist"
+      performer: "Lily Paget"
+      person_id: "67665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Punch"
+      performer: "Arthur Partington"
+      person_id: "7227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Go-Getter; Judge"
+      performer: "Jules Racine"
+      person_id: "60884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Go-Getter; Singer; Slade"
+      performer: "Larry Robbins"
+      person_id: "64783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Stanley Simmons"
+      person_id: "100957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Soloist"
+      performer: "Faye Elizabeth Smith"
+      person_id: "33549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Ideal Man; Singer"
+      performer: "Sylvia Stahlman"
+      person_id: "102726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Go-Getter; George Hamilton Beacon; Harvey; Leader; Mr. Cynic; Singer"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Tim; Walt"
+      performer: "Evans Thornton"
+      person_id: "32750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Go-Getter; Jonathan Anderson; Singer"
+      performer: "Gene Tobin"
+      person_id: "38043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Quartette"
+      performer: "William Veasey"
+      person_id: "111639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Lawyer"
+      performer: "Frank Westbrook"
+      person_id: "36082"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Miss Horoscope; Miss Ideal Man; Miss Mysticism"
+      performer: "Wana Allison"
+      person_id: "109385"
+      covers: null
+      start: null
+      end: null
+    - character: "Interlocutor"
+      performer: "Robert Byrn"
+      person_id: "93829"
+      covers: null
+      start: null
+      end: null
+    - character: "Leader"
+      performer: "Victor Clarke"
+      person_id: "107146"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Cynic"
+      performer: "David Collyer"
+      person_id: "21630"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnny Cooper"
+      performer: "Lenn Dale"
+      person_id: "65966"
+      covers: null
+      start: null
+      end: null
+    - character: "Susan Cooper"
+      performer: "Holly Harris"
+      person_id: "47148"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Cooper"
+      performer: "Carol O'Donnell"
+      person_id: "14790"
+      covers: null
+      start: null
+      end: null
+    - character: "The Magician; Walt"
+      performer: "Jules Racine"
+      person_id: "60884"
+      covers: null
+      start: null
+      end: null
+    - character: "Hobo; Sam Cooper; Will"
+      performer: "Evans Thornton"
+      person_id: "32750"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -421,7 +748,42 @@ people:
       role: "orchestrator"
       name: "Kurt Weill"
       person_id: "64241"
-  producers: []
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph Littau"
+      person_id: "59774"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Press Director"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers:
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   crew:
     - role: "stage manager"
       name: "James C Wicker"
@@ -429,8 +791,21 @@ people:
     - role: "production stage manager"
       name: "Robert Calley"
       person_id: "93844"
+    - role: "Production Stage Manager"
+      name: "Robert Calley"
+      person_id: "93844"
+    - role: "Stage Manager"
+      name: "James C Wicker"
+      person_id: "51297"
+    - role: "Stage Manager"
+      name: "Jules Racine"
+      person_id: "60884"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nina Frenkin"
+      person_id: "84928"
+      character: "Entertainer"
 box_office:
   source: null
   first_week: null
@@ -475,11 +850,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -517,6 +890,7 @@ The musical opened at the 46th Street Theatre on Broadway (now the Richard Rodge
 | --- | --- |
 | Opened | 1948-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-05-14 |
 | Performances | 252 |
 | Intermissions | 1 |
@@ -535,14 +909,37 @@ No pre-Broadway engagement recorded.
 | A Go-Getter | Gene Tobin |
 | A Go-Getter | Larry Robbins |
 | A Go-Getter | Robert Byrn |
+| A Go-Getter; Boylan; Charlie Hamilton; Interlocutor; Singer | Victor Clarke |
+| A Go-Getter; George Hamilton Beacon; Harvey; Leader; Mr. Cynic; Singer | David Thomas |
+| A Go-Getter; Hank; Singer | Robert Byrn |
+| A Go-Getter; Jonathan Anderson; Singer | Gene Tobin |
+| A Go-Getter; Judge | Jules Racine |
+| A Go-Getter; Leffcourt; Singer | David Collyer |
+| A Go-Getter; Singer; Slade | Larry Robbins |
+| A Go-Getter; Singer; Will | Mark Kramer |
+| Bell Hop; Dancer; Hep Cat; One of the Flighty Pair | Scott Merrill |
+| Ben; Child; Tot | Lenn Dale |
 | Boylan | Victor Clarke |
 | Child | Vincent Gugleotti |
 | Child | Nina Frenkin |
+| Child; Dancer | Nina Frenkin |
+| Child; Tot | Vincent Gugleotti |
+| Child; Tot | Rosalie Alter |
 | Correspondent | Jean Kinsella |
+| Correspondent; Dancer; Hep Cat; One of the Flighty Pair | Jean Kinsella |
+| Dancer | Stanley Simmons |
 | Dancer | Stanley Simmons |
 | Dancer | Wana Allison |
 | Dancer | Janet Gaylord |
 | Dancer | Arthur Partington |
+| Dancer; Father; Hep Cat | Jack Claus |
+| Dancer; Hep Cat | Jay Lloyd |
+| Dancer; Hep Cat | Mariane Oliphant |
+| Dancer; Judy | Barbara McCutcheon |
+| Dancer; Lawyer | Tony Charmoli |
+| Dancer; Lawyer | Frank Westbrook |
+| Dancer; Mother | Wana Allison |
+| Dancer; Punch | Arthur Partington |
 | Elizabeth Cooper | Carol O'Donnell |
 | Elizabeth Cooper | Cheryl Archer |
 | Ensemble/Other Roles | "ii" Stanley Simmons |
@@ -564,24 +961,40 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Barbara McCutcheon |
 | Ensemble/Other Roles | Pat Hammerlee |
 | Ensemble/Other Roles | Rosalie Alter |
+| Entertainer | Virginia Conwell |
+| Girl; Singer | Josephine Lambert |
+| Girl; Singer | Marie Leidal |
 | Harvey | "ii" David Thomas |
 | Hep Cat | Scott Merrill |
 | Hobo | Johnny Thompson |
 | Johnny Cooper | Johnny Stewart |
 | Lawyer | Frank Westbrook |
+| Mary Jo; Miss Horoscope; Singer | Holly Harris |
 | Miss Horoscope | Holly Harris |
+| Miss Ideal Man; Singer | Sylvia Stahlman |
 | Miss Mysticism | Carolyn Maye |
+| Miss Mysticism; Singer | Carolyn Maye |
+| One of the Quartette | William Veasey |
 | One of the Quartette | James Young |
+| One of the Quartette | John Diggs |
+| One of the Quartette | Joseph James |
 | One of the Speedy Pair | Bill Bradley |
+| One of the Speedy Pair | Bill Bradley |
+| Sam Cooper | Ray Middleton |
 | Sam Cooper | Ray Middleton |
 | Singer | David Collyer |
 | Singer | Dorothea Berthelson |
 | Singer | Marie Leidal |
 | Singer | Peggy Turnley |
+| Singer | Dorthea Berthelsen |
+| Singer; Soloist | Faye Elizabeth Smith |
+| Singer; Soloist | Lily Paget |
+| Singer; Tim; Walt | Evans Thornton |
 | Soloist | Faye Elizabeth Smith |
 | Susan Cooper | Nanette Fabray |
 | The Magician | Jay Marshall |
 | Tot | Lenn Dale |
+| Trapeze Artist | Elizabeth Gibson |
 | Trapeze Artist | Elly Ardelty |
 | Walt | Evans Thornton |
 | Will | Mark Kramer |
@@ -591,33 +1004,63 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elizabeth Cooper | Carol O'Donnell | Understudy/Swing |
+| Hobo; Sam Cooper; Will | Evans Thornton | Understudy/Swing |
+| Interlocutor | Robert Byrn | Understudy/Swing |
+| Johnny Cooper | Lenn Dale | Understudy/Swing |
+| Leader | Victor Clarke | Understudy/Swing |
+| Miss Horoscope; Miss Ideal Man; Miss Mysticism | Wana Allison | Understudy/Swing |
+| Mr. Cynic | David Collyer | Understudy/Swing |
+| Susan Cooper | Holly Harris | Understudy/Swing |
+| The Magician; Walt | Jules Racine | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Entertainer | Nina Frenkin | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Joseph Littau |
+| Orchestrations | Kurt Weill |
 | bookwriter/lyricist | Alan Jay Lerner |
 | orchestrator | Kurt Weill |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Michael Kidd |
+| Director | Elia Kazan |
+| Press Director | Wolfe Kaufman |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | John Yorke |
+| Producer | Cheryl Crawford |
 | general manager | John Yorke |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Calley |
+| Stage Manager | James C Wicker, Jules Racine |
 | production stage manager | Robert Calley |
 | stage manager | James C Wicker |
 
@@ -629,6 +1072,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Ballard | Anna Hill Johnstone |
+| Assistant to Mr. Weill on Ballet Music | Irving Schlein |
+| Book | Alan Jay Lerner |
+| Lyrics | Alan Jay Lerner |
+| Music | Kurt Weill |
+| Music Arrangements | Kurt Weill |
+| Orchestra Manager | Morris Stonzek |
 | assistant to miss ballard | Anna Hill Johnstone |
 | assistant to mr. weill on ballet music | Irving Schlein |
 | orchestra manager | Morris Stonzek |
@@ -659,13 +1109,12 @@ The show told the story of a married couple, Sam and Susan Cooper, who never age
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

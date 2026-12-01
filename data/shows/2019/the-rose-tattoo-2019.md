@@ -13,8 +13,8 @@ dates:
   opening: "2019-10-15"
   closing: "2019-12-08"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 63
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -156,22 +156,249 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Peppina"
+      performer: "Andrea Burns"
+      person_id: "4567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Florrie Bagel"
+      person_id: "pbp-florriebagel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giuseppino"
+      performer: "Susan Cella"
+      person_id: "102054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "Jacob Michael Laval"
+      person_id: "50889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assunta"
+      performer: "Carolyn Mignini"
+      person_id: "15048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serafina Delle Rose"
+      performer: "Marisa Tomei"
+      person_id: "74266"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Serafina Delle Rose"
+      performer: "Andrea Burns"
+      person_id: "4567"
+      covers: null
+      start: null
+      end: null
+    - character: "Giuseppina; Mariella; Peppina; Violetta"
+      performer: "Florrie Bagel"
+      person_id: "pbp-florriebagel"
+      covers: null
+      start: null
+      end: null
+    - character: "Vivi; Billy"
+      performer: "Alexander Bello"
+      person_id: "2580"
+      covers: null
+      start: null
+      end: null
+    - character: "Assunta; The Strega"
+      performer: "Susan Cella"
+      person_id: "102054"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy; Salvatore"
+      performer: "Isabella Iannelli"
+      person_id: "48959"
+      covers: null
+      start: null
+      end: null
+    - character: "Salvatore; Vivi"
+      performer: "Jacob Michael Laval"
+      person_id: "50889"
+      covers: null
+      start: null
+      end: null
+    - character: "Flora; Bessie"
+      performer: "Ellyn Marie Marsh"
+      person_id: "30128"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosa"
+      performer: "Katerina McCrimmon"
+      person_id: "pbp-katerinamccrimmon"
+      covers: null
+      start: null
+      end: null
+    - character: "The Salesman; Jack; Alvaro Mangiacavallo"
+      performer: "Michelangelo Milano"
+      person_id: "pbp-michelangelomilano"
+      covers: null
+      start: null
+      end: null
+    - character: "Estelle Hohengarten; Miss Yorke"
+      performer: "Jennifer Sanchez"
+      person_id: "54600"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Jacinth Greywoode"
+      person_id: "pbp-jacinthgreywoode"
     - department: "direction"
       role: "director"
       name: "Trip Cullman"
       person_id: "106178"
+    - department: "direction"
+      role: "Director"
+      name: "Trip Cullman"
+      person_id: "106178"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Zi Alikhan"
+      person_id: "pbp-zialikhan"
+    - department: "direction"
+      role: "Fight Choreographer"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Director of Marketing, Roundabout Theatre Company"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Adams Deputy Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Associate Artistic Director, Roundabout Theatre Company"
+      name: "Jill Rafson"
+      person_id: "pbp-jillrafson"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Christopher Nave"
+      person_id: "pbp-christophernave"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Artistic Director/CEO, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "projections"
       name: "Lucy Mackinnon"
       person_id: "70034"
-  producers: []
-  crew: []
-  orchestra: []
-  replacements: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Design"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Projection Design"
+      name: "Lucy Mackinnon"
+      person_id: "70034"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Theron Wineinger"
+      person_id: "pbp-theronwineinger"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michelle Ridley"
+      person_id: "79447"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Brandon Bagwell"
+      person_id: "pbp-brandonbagwell"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Stivo Arnoczy"
+      person_id: "pbp-stivoarnoczy"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Sun Hee Kil"
+      person_id: "pbp-sunheekil"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Brad Ward"
+      person_id: "pbp-bradward"
+    - department: "design"
+      role: "Associate Make-up Designer"
+      name: "La Sonya Gunter"
+      person_id: "pbp-lasonyagunter"
+  producers:
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Arabella Powell"
+      person_id: "6431"
+    - role: "Assistant Stage Manager"
+      name: "Benjamin E.C. Pfister"
+      person_id: "pbp-benjaminecpfister"
+  orchestra:
+    - instrument: "Guitar"
+      performer: "Jonathan Linden"
+      person_id: "pbp-jonathanlinden"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Katerina McCrimmon"
+      person_id: "pbp-katerinamccrimmon"
+      character: "Peppina"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-09-22"
@@ -290,12 +517,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -335,8 +558,9 @@ The setting is a place in proximity to Biloxi. Jacob Adler stated that the story
 | --- | --- |
 | Opened | 2019-10-15 |
 | Previewed from | 2019-09-19 |
+| Previews | 27 |
 | Closed | 2019-12-08 |
-| Performances | unknown |
+| Performances | 63 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -351,21 +575,27 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alvaro Mangiacavallo | Emun Elliott |
+| Assunta | Carolyn Mignini |
 | Assunta | Kecia Lewis |
 | Bessie | Paige Gilbert |
+| Billy | Jacob Michael Laval |
 | Bruno | Jacob Michael Laval |
 | Estelle Hoehengarten | Tina Benko |
 | Flora | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Giuseppina | Susan Cella |
+| Giuseppino | Susan Cella |
 | Jack | Burke Swanson |
 | Mariella | Jennifer Sanchez |
 | Miss Yorke | Cassie Beck |
+| Peppina | Andrea Burns |
 | Peppina | Antoinette Lavecchia |
 | Rosa | Ella Rubin |
 | Salvatore | Alexander Bello |
 | Serafina | Marisa Tomei |
+| Serafina Delle Rose | Marisa Tomei |
 | The Salesman | Greg Hildreth |
 | The Strega | Constance Shulman |
+| Unnamed role | Florrie Bagel |
 | Violetta | Ellyn Marie Marsh |
 | Vivi | Isabella Iannelli |
 
@@ -373,40 +603,107 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Assunta; The Strega | Susan Cella | Understudy/Swing |
+| Billy; Salvatore | Isabella Iannelli | Understudy/Swing |
+| Estelle Hohengarten; Miss Yorke | Jennifer Sanchez | Understudy/Swing |
+| Flora; Bessie | Ellyn Marie Marsh | Understudy/Swing |
+| Giuseppina; Mariella; Peppina; Violetta | Florrie Bagel | Understudy/Swing |
+| Rosa | Katerina McCrimmon | Understudy/Swing |
+| Salvatore; Vivi | Jacob Michael Laval | Understudy/Swing |
+| Serafina Delle Rose | Andrea Burns | Understudy/Swing |
+| The Salesman; Jack; Alvaro Mangiacavallo | Michelangelo Milano | Understudy/Swing |
+| Vivi; Billy | Alexander Bello | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Peppina | Katerina McCrimmon | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Music Director | Jacinth Greywoode |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Adams Deputy Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Artistic Director/CEO, Roundabout Theatre Company | Todd Haimes |
+| Associate Artistic Director, Roundabout Theatre Company | Jill Rafson |
+| Associate Director | Zi Alikhan |
+| Director | Trip Cullman |
+| Director of Development, Roundabout Theatre Company | Christopher Nave |
+| Director of Marketing, Roundabout Theatre Company | Elizabeth Kandel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Fight Choreographer | Thomas Schall |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
 | director | Trip Cullman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Projection Designer | Stivo Arnoczy |
+| Assistant Scenic Designer | A Ram Kim, Rachel Nemec, Theron Wineinger |
+| Assistant Sound Designer | Brad Ward, Sun Hee Kil |
+| Associate Costume Designer | Michelle Ridley |
+| Associate Lighting Designer | Brandon Bagwell |
+| Associate Make-up Designer | La Sonya Gunter |
+| Costume Design | Clint Ramos |
+| Hair & Wig Design | Tom Watson |
+| Lighting Design | Ben Stanton |
+| Make-up Design | Joe Dulude II |
+| Original Music & Sound Design | Fitz Patton |
+| Projection Design | Lucy Mackinnon |
+| Scenic Design | Mark Wendland |
 | projections | Lucy Mackinnon |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Kathryn McCumber |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Benjamin E.C. Pfister |
+| Production Stage Manager | Arabella Powell |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Guitar | Jonathan Linden |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
+| Dialect Coach | Charlotte Fleck |
+| Fight Captain | Burke Swanson |
+| Italian Dramaturg | Marco Calvani |
+| Original Music, Arrangement & Music Direction | Jason Michael Webb |
+| Playwright | Tennessee Williams |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Kathy FabianPropstar |
+| Southern Italian Folklore Consultant | Alessandra Belloni |
 | costumes | Clint Ramos |
 | lights | Ben Stanton |
 | original music & sound | Fitz Patton |
@@ -451,14 +748,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1946-10-14"
       end: "1947-04-26"
@@ -205,6 +205,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Rufford"
+      performer: "Paul Russell"
+      person_id: "87959"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,12 +220,32 @@ people:
       role: "composer (incidental music)"
       name: "Leslie Bridgewater"
       person_id: "66658"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Leslie Bridgewater"
+      person_id: "66658"
     - department: "direction"
       role: "director"
       name: "Jack Minster"
       person_id: "50509"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Minster"
+      person_id: "50509"
     - department: "design"
       role: "costume designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Design"
       name: "Cecil Beaton"
       person_id: "15567"
   producers:
@@ -228,6 +255,9 @@ people:
     - role: "producer (in association with)"
       name: "Howard Young"
       person_id: "47575"
+    - role: "Producer"
+      name: "Homer Curran"
+      person_id: "47177"
   crew:
     - role: "assistant stage manager"
       name: "Guy Blake"
@@ -235,8 +265,22 @@ people:
     - role: "stage manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "Stage Manager"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Assistant Stage Manager"
+      name: "Guy Blake"
+      person_id: "42311"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Richard Burns"
+      person_id: "92565"
+      character: "Mr. Rufford"
+    - role: "Replacement Performer"
+      name: "Pamela Wright"
+      person_id: "86698"
+      character: "Rosalie"
 box_office:
   source: null
   first_week: null
@@ -293,7 +337,7 @@ sources:
 
 # Lady Windermere's Fan
 
-*Revival play · opened 14 October 1946 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 14 October 1946 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -306,11 +350,12 @@ The story concerns Lady Windermere, who suspects that her husband is having an a
 | --- | --- |
 | Opened | 1946-10-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-04-26 |
 | Performances | 228 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -337,6 +382,7 @@ No pre-Broadway engagement recorded.
 | Mr. Cecil Graham | Cecil Beaton |
 | Mr. Dumby | Evan Thomas |
 | Mr. Hopper | Stanley Bell |
+| Mr. Rufford | Paul Russell |
 | Mr. Rufford | "iii" Paul Russell |
 | Mrs. Cowper-Cowper | Leonore Elliott |
 | Mrs. Erlynne | Cornelia Otis Skinner |
@@ -353,28 +399,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mr. Rufford | Richard Burns | Replacement Performer |
+| Rosalie | Pamela Wright | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Leslie Bridgewater |
 | composer (incidental music) | Leslie Bridgewater |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Minster |
 | director | Jack Minster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Cecil Beaton |
+| Lighting Design | Cecil Beaton |
+| Scenic Design | Cecil Beaton |
 | costume designer | Cecil Beaton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Emmett R Callahan |
+| Press Representative | Helen Hoerle |
+| Producer | Homer Curran |
 | company manager | Emmett R Callahan |
 | press representative | Helen Hoerle |
 | producer | Homer Curran |
@@ -384,6 +445,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Guy Blake |
+| Stage Manager | Robert Linden |
 | assistant stage manager | Guy Blake |
 | stage manager | Robert Linden |
 
@@ -395,6 +458,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Howard Young, Russell Lewis |
+| Writer | Oscar Wilde |
 | playwright | Oscar Wilde |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

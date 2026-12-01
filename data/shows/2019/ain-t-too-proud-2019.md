@@ -7,22 +7,22 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "2019-02-28"
   opening: "2019-03-21"
-  closing: null
+  closing: "2022-01-16"
 counts:
   previews: null
-  performances: 0
+  performances: 480
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "2019-03-21"
-      end: null
+      end: "2022-01-16"
       note: null
   pre_broadway:
     flagged: false
@@ -163,7 +163,147 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Nik Walker"
+      person_id: "84833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jelani Remy"
+      person_id: "54382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Manuel"
+      person_id: "pbp-mattmanuel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Straight Talk Fella; Dennis Edwards; Ensemble"
+      performer: "Saint Aubyn"
+      person_id: "pbp-saintaubyn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lamont; Ensemble"
+      performer: "Shawn Bowers"
+      person_id: "99584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Gloria\" Soloist; Interviewer; Delivery Man; Richard Street; Ensemble"
+      performer: "E Clayton Cornelious"
+      person_id: "26059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnnie Mae; Mary Wilson; Ensemble"
+      performer: "Taylor Symone Jackson"
+      person_id: "103144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berry Gordy; Ensemble"
+      performer: "Jahi Kearse"
+      person_id: "51067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Bryant; Norman Whitfield; Ensemble"
+      performer: "Jarvis B. Manning Jr."
+      person_id: "53091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shelly Berger; Ensemble"
+      performer: "Joshua Morgan"
+      person_id: "60365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josephine; Ensemble"
+      performer: "Rashidra Scott"
+      person_id: "91437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mama Rose; Florence Ballard; Tammi Terrell; Ensemble"
+      performer: "Nasia Thomas"
+      person_id: "83702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slick Talk Fella; Smokey Robinson; Smokey Robinson; Damon Harris; Ensemble"
+      performer: "Christian Thompson"
+      person_id: "17838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diana Ross; Ensemble"
+      performer: "Candice Marie Woods"
+      person_id: "14131"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Esther Antoine"
+      person_id: "pbp-estherantoine"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Otis Williams; Melvin Franklin; David Ruffin"
+      performer: "Marcus Paul James"
+      person_id: "72233"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Otis Williams; Eddie Kendricks; David Ruffin"
+      performer: "Jelani Remy"
+      person_id: "54382"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Otis Williams; Paul Williams; Eddie Kendricks"
+      performer: "Curtis Wiley"
+      person_id: "20149"
+      covers: null
+      start: null
+      end: null
+    - character: "David Ruffin"
+      performer: "Saint Aubyn"
+      person_id: "pbp-saintaubyn"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Williams; Melvin Franklin"
+      performer: "Shawn Bowers"
+      person_id: "99584"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie Kendricks"
+      performer: "E Clayton Cornelious"
+      person_id: "26059"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -175,6 +315,22 @@ people:
       role: "music director and arranger"
       name: "Kenny Seymour"
       person_id: "63510"
+    - department: "music"
+      role: "Conductor"
+      name: "Kenny Seymour"
+      person_id: "63510"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Rick Hip Flores"
+      person_id: "93329"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Seth Farber"
+      person_id: "99334"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "direction"
       role: "director"
       name: "Des McAnuff"
@@ -191,6 +347,34 @@ people:
       role: "fight director"
       name: "Steve Rankin"
       person_id: "101574"
+    - department: "direction"
+      role: "Director"
+      name: "Des McAnuff"
+      person_id: "23162"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sergio Trujillo"
+      person_id: "99320"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Nicholas Kowerko"
+      person_id: "pbp-nicholaskowerko"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kimille Howard"
+      person_id: "pbp-kimillehoward"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Edgar Godineaux"
+      person_id: "26904"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Drew Wildman Foster"
+      person_id: "pbp-drewwildmanfoster"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Drew Wildman Foster"
+      person_id: "pbp-drewwildmanfoster"
     - department: "design"
       role: "hair and wig designer"
       name: "Charles G LaPointe"
@@ -215,6 +399,62 @@ people:
       role: "sound designer"
       name: "Steve Canyon Kennedy"
       person_id: "101493"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Projection Design"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Sound Design"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Justin Humphres"
+      person_id: "pbp-justinhumphres"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Naftali Wayne"
+      person_id: "pbp-naftaliwayne"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Robert Figueira"
+      person_id: "pbp-robertfigueira"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "John Daniel McKenna"
+      person_id: "pbp-johndanielmckenna"
+    - department: "design"
+      role: "Associate Wig Designer"
+      name: "Ashley Rae Callahan"
+      person_id: "pbp-ashleyraecallahan"
   producers:
     - role: "producer"
       name: "Inc. Emi Entertainment World"
@@ -222,12 +462,309 @@ people:
     - role: "associate producer"
       name: "Melanie Bafitis"
       person_id: "78033"
+    - role: "Executive Producer"
+      name: "Otis Williams"
+      person_id: "pbp-otiswilliams"
+    - role: "Producer"
+      name: "SonyATV+Music+Publishing"
+      person_id: "100578"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Producer"
+      name: "Tom Hulce"
+      person_id: "105451"
+    - role: "Producer"
+      name: "Berkeley Repertory Theatre"
+      person_id: "pbp-berkeleyrepertorytheatre"
+    - role: "Producer"
+      name: "EMI Music Publishing"
+      person_id: "pbp-emimusicpublishing"
+    - role: "Producer"
+      name: "Josh Berger"
+      person_id: "pbp-joshberger"
+    - role: "Producer"
+      name: "Ken Schur"
+      person_id: "pbp-kenschur"
+    - role: "Producer"
+      name: "Ron Simons"
+      person_id: "95691"
+    - role: "Producer"
+      name: "Stephen C. Byrd"
+      person_id: "pbp-stephencbyrd"
+    - role: "Producer"
+      name: "Alia Jones-Harvey"
+      person_id: "pbp-aliajonesharvey"
+    - role: "Producer"
+      name: "Ruth &amp; Stephen Hendel"
+      person_id: "pbp-ruthampstephenhendel"
+    - role: "Producer"
+      name: "Cheryl Wiesenfeld"
+      person_id: "17520"
+    - role: "Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
+    - role: "Producer"
+      name: "Jeffrey Finn"
+      person_id: "54293"
+    - role: "Producer"
+      name: "Stephen &amp; Nancy Gabriel"
+      person_id: "pbp-stephenampnancygabriel"
+    - role: "Producer"
+      name: "Darren Bagert"
+      person_id: "pbp-darrenbagert"
+    - role: "Producer"
+      name: "David Binder"
+      person_id: "pbp-davidbinder"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Susan Quint Gallin"
+      person_id: "pbp-susanquintgallin"
+    - role: "Producer"
+      name: "Mickey Liddell"
+      person_id: "pbp-mickeyliddell"
+    - role: "Producer"
+      name: "Robert Ahrens"
+      person_id: "93677"
+    - role: "Producer"
+      name: "Christopher Maring"
+      person_id: "pbp-christophermaring"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Stacy Jacobs"
+      person_id: "pbp-stacyjacobs"
+    - role: "Producer"
+      name: "Marianne Mills"
+      person_id: "pbp-mariannemills"
+    - role: "Producer"
+      name: "Loraine Alterman Boyle"
+      person_id: "pbp-lorainealtermanboyle"
+    - role: "Producer"
+      name: "deRoy/Winkler"
+      person_id: "pbp-deroywinkler"
+    - role: "Producer"
+      name: "Karmazin-McCabe"
+      person_id: "pbp-karmazinmccabe"
+    - role: "Producer"
+      name: "Koenigsberg-Krauss"
+      person_id: "pbp-koenigsbergkrauss"
+    - role: "Producer"
+      name: "Zell/Kierstead"
+      person_id: "pbp-zellkierstead"
+    - role: "Producer"
+      name: "Deborah Barrera"
+      person_id: "pbp-deborahbarrera"
+    - role: "Producer"
+      name: "Robyn &amp; Larry Gottesdiener"
+      person_id: "pbp-robynamplarrygottesdiener"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Rashad V. Chambers"
+      person_id: "pbp-rashadvchambers"
+    - role: "Producer"
+      name: "Mike Evans"
+      person_id: "pbp-mikeevans"
+    - role: "Producer"
+      name: "Hani Farsi"
+      person_id: "pbp-hanifarsi"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Mike Karns"
+      person_id: "pbp-mikekarns"
+    - role: "Producer"
+      name: "Willette &amp; Manny Klausner"
+      person_id: "pbp-willetteampmannyklausner"
+    - role: "Producer"
+      name: "Gabrielle Palitz"
+      person_id: "pbp-gabriellepalitz"
+    - role: "Producer"
+      name: "No Guarantees Productions"
+      person_id: "pbp-noguaranteesproductions"
+    - role: "Producer"
+      name: "Sheldon Stone"
+      person_id: "pbp-sheldonstone"
+    - role: "Producer"
+      name: "Stuart Weitzman"
+      person_id: "pbp-stuartweitzman"
+    - role: "Producer"
+      name: "Universal Music Theatrical"
+      person_id: "pbp-universalmusictheatrical"
+    - role: "Executive Producer"
+      name: "Danielle Brooks"
+      person_id: "21111"
+    - role: "Associate Producer"
+      name: "Melanie Bafitis"
+      person_id: "78033"
+    - role: "Producer"
+      name: "Get Lifted"
+      person_id: "pbp-getlifted"
   crew:
     - role: "production stage manager"
       name: "Molly Meg Legal"
       person_id: "81549"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Molly Meg Legal"
+      person_id: "81549"
+    - role: "Stage Manager"
+      name: "Jay Carey"
+      person_id: "pbp-jaycarey"
+    - role: "Assistant Stage Manager"
+      name: "Karen Szpaller"
+      person_id: "pbp-karenszpaller"
+  orchestra:
+    - instrument: "Keyboard 1"
+      performer: "Kenny Seymour"
+      person_id: "63510"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Rick Hip Flores"
+      person_id: "93329"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Seth Farber"
+      person_id: "99334"
+      chair: null
+    - instrument: "Alto Sax/Tenor Sax/Bari Sax/Flute"
+      performer: "Mark Gross"
+      person_id: "74642"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Shawn Edmonds"
+      person_id: "pbp-shawnedmonds"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dan Levine"
+      person_id: "20684"
+      chair: null
+    - instrument: "Drums"
+      performer: "Clayton Craddock"
+      person_id: "18930"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Roger Squitero"
+      person_id: "95465"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Javier Diaz"
+      person_id: "53220"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Keith Robinson"
+      person_id: "pbp-keithrobinson"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Larry Saltzman"
+      person_id: "64790"
+      chair: null
+    - instrument: "Bass"
+      performer: "George Farmer"
+      person_id: "38705"
+      chair: null
+    - instrument: "Violin/Concertmaster"
+      performer: "Orlando Wells"
+      person_id: "86155"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Rieko Kawabata"
+      person_id: "pbp-riekokawabata"
+      chair: null
+    - instrument: "Violin"
+      performer: "Eddie Venegas"
+      person_id: "pbp-eddievenegas"
+      chair: null
+    - instrument: "Violin"
+      performer: "Melissa Tong"
+      person_id: "pbp-melissatong"
+      chair: null
+    - instrument: "Viola"
+      performer: "Andrew Griffin"
+      person_id: "pbp-andrewgriffin"
+      chair: null
+    - instrument: "Cello"
+      performer: "Caryl Paisner"
+      person_id: "15221"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Tim Crook"
+      person_id: "pbp-timcrook"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jarvis B. Manning Jr."
+      person_id: "53091"
+      character: "David Ruffin"
+    - role: "Replacement Performer"
+      name: "Elijah Ahmad Lewis"
+      person_id: "29325"
+      character: "David Ruffin; Eddie Kendricks; Otis Williams"
+    - role: "Replacement Performer"
+      name: "Tiffany Francès"
+      person_id: "pbp-tiffanyfrances"
+      character: "Josephine; Ensemble"
+    - role: "Replacement Performer"
+      name: "Darius Jordan Lee"
+      person_id: "pbp-dariusjordanlee"
+      character: "Lamont; Ensemble; Paul Williams; Melvin Franklin"
+    - role: "Replacement Performer"
+      name: "Morgan McGhee"
+      person_id: "pbp-morganmcghee"
+      character: "Mama Rose; Florence Ballard; Tammi Terrell; Ensemble"
+    - role: "Replacement Performer"
+      name: "Christian Thompson"
+      person_id: "17838"
+      character: "Paul Williams"
+    - role: "Replacement Performer"
+      name: "Talya Groves"
+      person_id: "102969"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jeremy Cohen"
+      person_id: "54719"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Drew Wildman Foster"
+      person_id: "pbp-drewwildmanfoster"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Ta'Nika Gibson"
+      person_id: "pbp-tanikagibson"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sir Brock Warren"
+      person_id: "pbp-sirbrockwarren"
+      character: "Swing; David Ruffin"
+    - role: "Replacement Performer"
+      name: "Jamari Johnson Williams"
+      person_id: "pbp-jamarijohnsonwilliams"
+      character: "Swing; David Ruffin; Eddie Kendricks; Melvin Franklin"
+    - role: "Replacement Performer"
+      name: "Jarran Muse"
+      person_id: "53087"
+      character: "Swing; David Ruffin; Eddie Kendricks; Otis Williams"
+    - role: "Replacement Performer"
+      name: "Aaron Nicholas Patterson"
+      person_id: "pbp-aaronnicholaspatterson"
+      character: "Swing; Eddie Kendricks; Melvin Franklin"
+    - role: "Replacement Performer"
+      name: "Correy West"
+      person_id: "pbp-correywest"
+      character: "Swing; Eddie Kendricks; Otis Williams; Paul Williams"
+    - role: "Replacement Performer"
+      name: "J. Daughtry"
+      person_id: "pbp-jdaughtry"
+      character: "Swing; Melvin Franklin; Otis Williams"
 box_office:
   source: null
   first_week: null
@@ -437,12 +974,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -467,7 +1001,7 @@ sources:
 
 # Ain't Too Proud
 
-*Original musical · opened 21 March 2019 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 21 March 2019 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -479,12 +1013,13 @@ Ain't Too Proud: The Life and Times of The Temptations is a 2017 jukebox musical
 | --- | --- |
 | Opened | 2019-03-21 |
 | Previewed from | 2019-02-28 |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 2022-01-16 |
+| Performances | 480 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Imperial Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -494,8 +1029,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Gloria" Soloist; Interviewer; Delivery Man; Richard Street; Ensemble | E Clayton Cornelious |
+| Al Bryant; Norman Whitfield; Ensemble | Jarvis B. Manning Jr. |
+| Berry Gordy; Ensemble | Jahi Kearse |
 | David Ruffin | Ephraim Sykes |
 | David Ruffin | Marcus Paul James |
+| Diana Ross; Ensemble | Candice Marie Woods |
 | Eddie Kendricks | Jelani Remy |
 | Eddie Kendricks | Jeremy Pope |
 | Ensemble | Taylor Symone Jackson |
@@ -510,20 +1049,63 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rashidra Scott |
 | Ensemble | Aubyn |
 | Ensemble | Shawn Bowers |
+| Johnnie Mae; Mary Wilson; Ensemble | Taylor Symone Jackson |
+| Josephine; Ensemble | Rashidra Scott |
+| Lamont; Ensemble | Shawn Bowers |
+| Mama Rose; Florence Ballard; Tammi Terrell; Ensemble | Nasia Thomas |
 | Melvin Franklin | Jawan M Jackson |
 | Otis Williams | Derrick Baskin |
 | Paul Williams | James Harkness |
+| Shelly Berger; Ensemble | Joshua Morgan |
+| Slick Talk Fella; Smokey Robinson; Smokey Robinson; Damon Harris; Ensemble | Christian Thompson |
+| Straight Talk Fella; Dennis Edwards; Ensemble | Saint Aubyn |
+| Unnamed role | Jelani Remy |
+| Unnamed role | Nik Walker |
+| Unnamed role | Matt Manuel |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| David Ruffin | Saint Aubyn | Understudy/Swing |
+| Eddie Kendricks | E Clayton Cornelious | Understudy/Swing |
+| Paul Williams; Melvin Franklin | Shawn Bowers | Understudy/Swing |
+| Swing | Esther Antoine | Understudy/Swing |
+| Swing; Otis Williams; Eddie Kendricks; David Ruffin | Jelani Remy | Understudy/Swing |
+| Swing; Otis Williams; Melvin Franklin; David Ruffin | Marcus Paul James | Understudy/Swing |
+| Swing; Otis Williams; Paul Williams; Eddie Kendricks | Curtis Wiley | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| David Ruffin | Jarvis B. Manning Jr. | Replacement Performer |
+| David Ruffin; Eddie Kendricks; Otis Williams | Elijah Ahmad Lewis | Replacement Performer |
+| Josephine; Ensemble | Tiffany Francès | Replacement Performer |
+| Lamont; Ensemble; Paul Williams; Melvin Franklin | Darius Jordan Lee | Replacement Performer |
+| Mama Rose; Florence Ballard; Tammi Terrell; Ensemble | Morgan McGhee | Replacement Performer |
+| Paul Williams | Christian Thompson | Replacement Performer |
+| Swing | Talya Groves | Replacement Performer |
+| Swing | Jeremy Cohen | Replacement Performer |
+| Swing | Drew Wildman Foster | Replacement Performer |
+| Swing | Ta'Nika Gibson | Replacement Performer |
+| Swing; David Ruffin | Sir Brock Warren | Replacement Performer |
+| Swing; David Ruffin; Eddie Kendricks; Melvin Franklin | Jamari Johnson Williams | Replacement Performer |
+| Swing; David Ruffin; Eddie Kendricks; Otis Williams | Jarran Muse | Replacement Performer |
+| Swing; Eddie Kendricks; Melvin Franklin | Aaron Nicholas Patterson | Replacement Performer |
+| Swing; Eddie Kendricks; Otis Williams; Paul Williams | Correy West | Replacement Performer |
+| Swing; Melvin Franklin; Otis Williams | J. Daughtry | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Seth Farber |
+| Associate Conductor | Rick Hip Flores |
+| Conductor | Kenny Seymour |
+| Orchestrations | Harold Wheeler |
 | music director and arranger | Kenny Seymour |
 | orchestrator | Harold Wheeler |
 
@@ -531,6 +1113,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Drew Wildman Foster, Kimille Howard, Nicholas Kowerko |
+| Associate Choreographer | Edgar Godineaux |
+| Choreographer | Sergio Trujillo |
+| Director | Des McAnuff |
+| Resident Director | Drew Wildman Foster |
 | associate choreographer | Edgar Godineaux |
 | choreographer | Sergio Trujillo |
 | director | Des McAnuff |
@@ -540,6 +1127,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Naftali Wayne |
+| Assistant Sound Designer | John Daniel McKenna |
+| Associate Costume Designer | Rachel Attridge |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Projection Designer | Robert Figueira |
+| Associate Scenic Designer | Justin Humphres |
+| Associate Wig Designer | Ashley Rae Callahan |
+| Costume Design | Paul Tazewell |
+| Hair and Wig Design | Charles G LaPointe |
+| Lighting Design | Howell Binkley |
+| Projection Design | Peter Nigrini |
+| Scenic Design | Robert Brill |
+| Sound Design | Steve Canyon Kennedy |
+| Sound Designer | Walter Trarbach |
 | costume designer | Paul Tazewell |
 | hair and wig designer | Charles G LaPointe |
 | lighting designer | Howell Binkley |
@@ -551,6 +1152,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Katie Andrew, Rosa Taylor |
+| Associate Producer | Melanie Bafitis |
+| Casting | Merri Sugarman, The TRC Company |
+| Company Manager | J Anthony Magner |
+| Executive Producer | Danielle Brooks, Otis Williams |
+| General Manager | Corker Group LLC, John S Corker, RCI Theatricals |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Briana Sanchez, Gerilyn Shur, Michael Jorgensen, Rick Miramontez, Sammy Wolfin |
+| Press and Marketing Outreach | Linda J. Stewart |
+| Producer | Alia Jones-Harvey, Berkeley Repertory Theatre, Cheryl Wiesenfeld, Christopher Maring, Darren Bagert, David Binder, David Mirvish, Deborah Barrera, EMI Music Publishing, Gabrielle Palitz, Get Lifted, Hani Farsi, Harriet Newman Leve, Ira Pittelman, Jeffrey Finn, John Gore Organization, Josh Berger, Karmazin-McCabe, Ken Schur, Koenigsberg-Krauss, Loraine Alterman Boyle, Marianne Mills, Mickey Liddell, Mike Evans, Mike Karns, No Guarantees Productions, Rashad V. Chambers, Robert Ahrens, Robyn &amp; Larry Gottesdiener, Ron Simons, Ruth &amp; Stephen Hendel, Sheldon Stone, SonyATV+Music+Publishing, Stacy Jacobs, Stephen &amp; Nancy Gabriel, Stephen C. Byrd, Stuart Weitzman, Susan Quint Gallin, The Araca Group, Tom Hulce, Universal Music Theatrical, Wendy Federman, Willette &amp; Manny Klausner, Zell/Kierstead, deRoy/Winkler |
 | associate producer | Melanie Bafitis |
 | producer | Inc. Emi Entertainment World |
 
@@ -558,16 +1170,53 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Karen Szpaller |
+| Production Stage Manager | Molly Meg Legal |
+| Stage Manager | Jay Carey |
 | production stage manager | Molly Meg Legal |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Alto Sax/Tenor Sax/Bari Sax/Flute | Mark Gross |
+| Associate Keyboard Programmer | Tim Crook |
+| Bass | George Farmer |
+| Cello | Caryl Paisner |
+| Drums | Clayton Craddock |
+| Guitar | Keith Robinson, Larry Saltzman |
+| Keyboard 1 | Kenny Seymour |
+| Keyboard 2 | Rick Hip Flores |
+| Keyboard 3 | Seth Farber |
+| Keyboard Programmer | Randy Cohen |
+| Percussion | Javier Diaz, Roger Squitero |
+| Trumpet | Dan Levine |
+| Trumpet/Flugelhorn | Shawn Edmonds |
+| Viola | Andrew Griffin |
+| Violin | Eddie Venegas, Melissa Tong |
+| Violin/Concertmaster | Orlando Wells |
+| Violin/Viola | Rieko Kawabata |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Kenny Seymour |
+| Assistant Dance Captain | Christian Thompson, Drew Wildman Foster, Shawn Bowers, Sir Brock Warren |
+| Based on the Book Entitled The Temptations by | Otis Williams |
+| Based on the Book Entitled The Temptations by Otis Williams with | Patricia Romanowski |
+| Book | Dominique Morisseau |
+| Creative Consultant | Shelly Berger |
+| Dance Captain | Christian Thompson, Esther Antoine |
+| Dialect Coach | Charley Layton, Quentin Moore |
+| Fight Captain | Saint Aubyn |
+| Fight Direction | Steve Rankin |
+| Music Coordinator | John Miller |
+| Music Direction | Kenny Seymour |
+| Music Preparation | Steven M Alper |
+| Music by Arrangement with | SonyATV+Music+Publishing |
+| Social Media | Marathon Digital |
+| Vocal Supervisor | Liz Caplan |
 | bookwriter | Dominique Morisseau |
 | music coordinator | John Miller |
 
@@ -606,15 +1255,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

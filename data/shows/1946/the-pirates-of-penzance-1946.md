@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1946-05-12"
-  closing: null
+  closing: "1946-05-31"
 counts:
   previews: null
   performances: 4
@@ -23,7 +23,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1946-05-12"
-      end: null
+      end: "1946-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -108,12 +108,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Major General Stanley"
+      performer: "John Dudley"
+      person_id: "57322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel"
+      performer: "Earle MacVeigh"
+      person_id: "26478"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Julius Rudel"
+      person_id: "61356"
+    - department: "music"
+      role: "Musical Director"
       name: "Julius Rudel"
       person_id: "61356"
     - department: "direction"
@@ -124,8 +142,20 @@ people:
       role: "choreographer"
       name: "Igor Schwezoff"
       person_id: "48107"
+    - department: "direction"
+      role: "Staging"
+      name: "Eugene S Bryden"
+      person_id: "32433"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Igor Schwezoff"
+      person_id: "48107"
     - department: "design"
       role: "scenic designer"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Scenic Design"
       name: "HA Condell"
       person_id: "42755"
   producers: []
@@ -164,7 +194,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -204,12 +233,13 @@ The Pirates of Penzance was the fifth Gilbert and …
 | --- | --- |
 | Opened | 1946-05-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1946-05-31 |
 | Performances | 4 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -224,8 +254,10 @@ No pre-Broadway engagement recorded.
 | Isabel | Mary Polynack |
 | Kate | Lenore Parker |
 | Mabel | Virginia MacWatters |
+| Major General Stanley | John Dudley |
 | Major-General Stanley | John Dudley |
 | Ruth | Catherine Judah |
+| Samuel | Earle MacVeigh |
 | Samuel | Hubert Norville |
 | The Pirate King | Gean Greenwell |
 | The Pirate King | James Pease |
@@ -237,16 +269,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Julius Rudel |
 | musical director | Julius Rudel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Igor Schwezoff |
+| Staging | Eugene S Bryden |
 | choreographer | Igor Schwezoff |
 | director (staging) | Eugene S Bryden |
 
@@ -254,6 +293,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | HA Condell |
 | scenic designer | HA Condell |
 
 ## Producing and Management
@@ -272,6 +312,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -301,7 +343,6 @@ Left alone, Frederic, who is to lead the police, reflects on his opportunity to 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

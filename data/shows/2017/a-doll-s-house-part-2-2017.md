@@ -13,8 +13,8 @@ dates:
   opening: "2017-04-27"
   closing: "2017-09-24"
 counts:
-  previews: null
-  performances: 0
+  previews: 30
+  performances: 172
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -86,7 +86,80 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nora"
+      performer: "Laurie Metcalf"
+      person_id: "65196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julie White"
+      person_id: "61253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Torvald"
+      performer: "Chris Cooper"
+      person_id: "17686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen McKinley+Henderson"
+      person_id: "101343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Marie"
+      performer: "Jayne Houdyshell"
+      person_id: "53388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emmy"
+      performer: "Condola Rashad"
+      person_id: "19425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erin Wilhelmi"
+      person_id: "31397"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anne Marie"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      covers: null
+      start: null
+      end: null
+    - character: "Nora"
+      performer: "Angela Reed"
+      person_id: "4985"
+      covers: null
+      start: null
+      end: null
+    - character: "Torvald"
+      performer: "Michael Bryan French"
+      person_id: "78498"
+      covers: null
+      start: null
+      end: null
+    - character: "Emmy"
+      performer: "Ashlei Sharpe Chestnut"
+      person_id: "7462"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +167,14 @@ people:
       role: "director"
       name: "Sam Gold"
       person_id: "98086"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Gold"
+      person_id: "98086"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Osheen Jones"
+      person_id: "pbp-osheenjones"
     - department: "design"
       role: "costume designer"
       name: "David Zinn"
@@ -102,6 +183,54 @@ people:
       role: "scenic designer"
       name: "Miriam Buether"
       person_id: "80375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Miriam Buether"
+      person_id: "80375"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Projection Design"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Sound Design"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Hair & Makeup Design"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Hair & Makeup Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Oliver Wason"
+      person_id: "pbp-oliverwason"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "C. Andrew Bauer"
+      person_id: "pbp-candrewbauer"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "producer"
       name: "Scott Rudin"
@@ -109,7 +238,91 @@ people:
     - role: "producer"
       name: "Stephanie P McClelland"
       person_id: "101159"
-  crew: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Barry Diller"
+      person_id: "pbp-barrydiller"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Seth A. Goldstein"
+      person_id: "pbp-sethagoldstein"
+    - role: "Producer"
+      name: "Heni Koenigsberg"
+      person_id: "pbp-henikoenigsberg"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Producer"
+      name: "True Love Productions"
+      person_id: "pbp-trueloveproductions"
+    - role: "Producer"
+      name: "Diana DiMenna"
+      person_id: "pbp-dianadimenna"
+    - role: "Producer"
+      name: "Just+For+Laughs+Theatricals"
+      person_id: "61553"
+    - role: "Producer"
+      name: "Barbara Freitag &amp; Patty Baker"
+      person_id: "pbp-barbarafreitagamppattybaker"
+    - role: "Producer"
+      name: "Benjamin Lowy &amp; Adrian Salpeter"
+      person_id: "pbp-benjaminlowyampadriansalpeter"
+    - role: "Producer"
+      name: "John Mara, Jr. &amp; Benjamin Simpson"
+      person_id: "pbp-johnmarajrampbenjaminsimpson"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "J. Jason Daunter"
+      person_id: "pbp-jjasondaunter"
+    - role: "Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+    - role: "Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
   orchestra: []
   replacements: []
 box_office:
@@ -362,7 +575,7 @@ awards:
     result: "nominated"
     recipient: "Jennifer Tipton"
     recipient_type: "person"
-    person_id: null
+    person_id: "54612"
     productions:
       - "A Doll's House, Part 2"
     production_ids:
@@ -390,12 +603,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -433,8 +643,9 @@ A Doll's House, Part 2 is a 2017 play written by Lucas Hnath. The play premiered
 | --- | --- |
 | Opened | 2017-04-27 |
 | Previewed from | 2017-03-30 |
+| Previews | 30 |
 | Closed | 2017-09-24 |
-| Performances | unknown |
+| Performances | 172 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -449,19 +660,35 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anne Marie | Glynis Bell |
+| Anne Marie | Jayne Houdyshell |
+| Emmy | Condola Rashad |
 | Emmy | Ashlei Sharpe Chestnut |
 | Nora | Angela Reed |
+| Nora | Laurie Metcalf |
 | Performer | Chris Cooper |
 | Performer | Condola Rashad |
 | Performer | Jayne Houdyshell |
 | Performer | Laurie Metcalf |
+| Torvald | Chris Cooper |
 | Torvald | Michael Bryan French |
+| Unnamed role | Stephen McKinley+Henderson |
+| Unnamed role | Erin Wilhelmi |
+| Unnamed role | Julie White |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne Marie | Glynis Bell | Understudy/Swing |
+| Emmy | Ashlei Sharpe Chestnut | Understudy/Swing |
+| Nora | Angela Reed | Understudy/Swing |
+| Torvald | Michael Bryan French | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -471,12 +698,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Osheen Jones |
+| Director | Sam Gold |
 | director | Sam Gold |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Sarah Laux |
+| Associate Lighting Designer | Oliver Wason |
+| Associate Projection Designer | C. Andrew Bauer |
+| Associate Scenic Designer | Jerome Martin |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | David Zinn |
+| Hair & Makeup Design | Campbell Young Associates, Luc Verschueren |
+| Lighting Design | Jennifer Tipton |
+| Projection Design | Peter Nigrini |
+| Scenic Design | Miriam Buether |
+| Sound Design | Leon Rothenberg |
 | costume designer | David Zinn |
 | scenic designer | Miriam Buether |
 
@@ -484,11 +724,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Tyler Siems |
+| Casting | Caparelliotis Casting |
+| Company Manager | Kendall Booher |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Andy Snyder, Matthew Troillett, Rick Miramontez, Scott Braun |
+| Producer | ATG Entertainment, Al Nocciolino, Barbara Freitag &amp; Patty Baker, Barry Diller, Benjamin Lowy &amp; Adrian Salpeter, Carole Shorenstein Hays, Diana DiMenna, Eli Bush, Heni Koenigsberg, James L Nederlander, Jay Alix &amp; Una Jackman, John Gore Organization, John Mara, Jr. &amp; Benjamin Simpson, Just+For+Laughs+Theatricals, Len Blavatnik, Peter May, Scott Rudin, Seth A. Goldstein, Stephanie P McClelland, True Love Productions, Universal Theatrical Group |
 | producer | Scott Rudin, Stephanie P McClelland |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | J. Jason Daunter |
+| Stage Manager | Lisa Buxbaum, Sherry Cohen |
 
 ## Orchestra
 
@@ -498,6 +750,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Joey+Parnes+Productions |
+| Playwright | Lucas Hnath |
+| Production Photographer | Brigitte Lacombe |
 | playwright | Lucas Hnath |
 
 ## Box Office
@@ -544,13 +799,9 @@ The play begins with a knock on the door — the same door that was slammed shut
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

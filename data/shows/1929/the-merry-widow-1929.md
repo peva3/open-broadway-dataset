@@ -185,6 +185,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Do-Do"
+      performer: "Amy Alexander"
+      person_id: "4330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jou-Jou"
+      performer: "Frances Bariello"
+      person_id: "34542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raoul de St. Brioche"
+      performer: "Paul Catlin"
+      person_id: "87506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalie"
+      performer: "Dean Dickens"
+      person_id: "22565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lo-Lo"
+      performer: "Wee Griffin"
+      person_id: "109639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zo-Zo"
+      performer: "Ethel Lynne"
+      person_id: "32109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nish"
+      performer: "William J McCarthy"
+      person_id: "110924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Waiter"
+      performer: "Leslie McCloud"
+      person_id: "66730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Novikovich"
+      performer: "William Phite"
+      person_id: "111314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquis Cascada"
+      performer: "Francesco Yannelli"
+      person_id: "34928"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -201,7 +271,14 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+  producers:
+    - role: "Producer"
+      name: "Jolson Theatre Musical Comedy Company"
+      person_id: "pbp-jolsontheatremusicalcomedycompany"
   crew: []
   orchestra: []
   replacements: []
@@ -275,6 +352,7 @@ The operetta has enjoyed extraordinary international success since its 1905 prem
 | --- | --- |
 | Opened | 1929-12-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-12-14 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -292,13 +370,21 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Camille de Jolidon | Roy Cropper |
 | Clo-Clo | Helen Etheridge |
+| Do-Do | Amy Alexander |
 | Frou-Frou | Eleanor Gilmore |
+| General Novikovich | William Phite |
+| Head Waiter | Leslie McCloud |
 | Head Waiter | Leslie McLeod |
+| Jou-Jou | Frances Bariello |
 | Khadja | Clarence Harvey |
 | Little Willie | Bernie Sager |
+| Lo-Lo | Wee Griffin |
 | Margot | Mary Thurman |
+| Marquis Cascada | Francesco Yannelli |
+| Natalie | Dean Dickens |
 | Natalie | Dene Dickens |
 | Nish | WJ McCarthy |
+| Nish | William J McCarthy |
 | Olga | Mary Patterson |
 | Performer | W J McCarthy |
 | Performer | Wee Griffin |
@@ -311,13 +397,19 @@ No pre-Broadway engagement recorded.
 | Performer | Paul Catlin |
 | Popoff | Richard Powell |
 | Prince Danilo | Evan Thomas |
+| Raoul de St. Brioche | Paul Catlin |
 | Sonia | Beppe De+Vries |
+| Zo-Zo | Ethel Lynne |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -330,6 +422,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
@@ -338,7 +431,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jolson Theatre Musical Comedy Company |
 
 ## Stage Crew
 
@@ -352,6 +447,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Leo Stein, Victor Leon |
+| Music | Franz Lehár |
 | bookwriter | Leo Stein |
 | lyrics (english) | Adrian Ross |
 

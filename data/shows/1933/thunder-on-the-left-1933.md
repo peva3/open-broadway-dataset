@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-10-31"
-  closing: null
+  closing: "1933-11-01"
 counts:
   previews: null
   performances: 31
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1933-10-31"
-      end: null
+      end: "1933-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -143,12 +143,23 @@ people:
       role: "director (staging)"
       name: "Anton Bundsmann"
       person_id: "6314"
+    - department: "direction"
+      role: "Staging"
+      name: "Anton Bundsmann"
+      person_id: "6314"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
+      name: "Henry B Forbes"
+      person_id: "45995"
+    - role: "Producer"
       name: "Henry B Forbes"
       person_id: "45995"
   crew: []
@@ -186,7 +197,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -226,12 +236,13 @@ Movie rights in perpetuity were sold to Picture Entertainment International, Lee
 | --- | --- |
 | Opened | 1933-10-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-11-01 |
 | Performances | 31 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -263,6 +274,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -271,18 +286,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anton Bundsmann |
 | director (staging) | Anton Bundsmann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Henry B Forbes |
 | producer | Henry B Forbes |
 
 ## Stage Crew
@@ -297,6 +315,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the Novel by | Christopher Morley |
+| Writer | Jean Ferguson Black |
 | playwright | Jean Ferguson Black |
 
 ## Box Office
@@ -317,7 +337,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

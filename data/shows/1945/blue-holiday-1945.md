@@ -13,7 +13,7 @@ dates:
   opening: "1945-05-21"
   closing: "1945-05-26"
 counts:
-  previews: null
+  previews: 2
   performances: 8
   intermissions: 1
 runtime_minutes: null
@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Katherine Dunham"
+      person_id: "62242"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -152,6 +159,10 @@ people:
       person_id: "1644"
     - department: "music"
       role: "musical director"
+      name: "Hall Johnson"
+      person_id: "42977"
+    - department: "music"
+      role: "Musical Director"
       name: "Hall Johnson"
       person_id: "42977"
     - department: "direction"
@@ -166,14 +177,36 @@ people:
       role: "director (staging)"
       name: "Moe Hack"
       person_id: "81456"
+    - department: "direction"
+      role: "Director"
+      name: "Moe Hack"
+      person_id: "81456"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Katherine Dunham"
+      person_id: "62242"
     - department: "design"
       role: "scenic designer"
       name: "Perry Watkins"
       person_id: "88952"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kasia"
+      person_id: "pbp-kasia"
   producers:
     - role: "producer"
       name: "Irvin Shapiro"
       person_id: "48712"
+    - role: "Producer"
+      name: "Irvin Shapiro"
+      person_id: "48712"
+    - role: "Producer"
+      name: "Doris Cole Abrahams"
+      person_id: "pbp-doriscoleabrahams"
   crew: []
   orchestra: []
   replacements: []
@@ -239,6 +272,7 @@ sources:
 | --- | --- |
 | Opened | 1945-05-21 |
 | Previewed from | — |
+| Previews | 2 |
 | Closed | 1945-05-26 |
 | Performances | 8 |
 | Intermissions | 1 |
@@ -265,6 +299,7 @@ No pre-Broadway engagement recorded.
 | Performer | Hall Johnson Choir |
 | Performer | Josephine Premice |
 | Performer | Josh White |
+| Performer | Katherine Dunham |
 | Performer | Lavinia Williams |
 | Performer | Lillian Fitzgerald |
 | Performer | Mary Lou Williams |
@@ -277,10 +312,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Hall Johnson |
 | composer/lyricist | Al Moritz |
 | musical director | Hall Johnson |
 
@@ -288,6 +328,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Katherine Dunham |
+| Director | Moe Hack |
 | choreographer | Katherine Dunham |
 | director | Jed Harris |
 | director (staging) | Moe Hack |
@@ -296,12 +338,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kasia |
+| Scenic Design | Perry Watkins |
 | scenic designer | Perry Watkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Doris Cole Abrahams, Irvin Shapiro |
 | producer | Irvin Shapiro |
 
 ## Stage Crew
@@ -314,7 +359,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Al Moritz, Duke Ellington, EY Harburg, Morey Amsterdam |
+| Music | Al Moritz, Duke Ellington, EY Harburg, Morey Amsterdam |
 
 ## Box Office
 

@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-04-12"
   opening: "1977-04-14"
   closing: "1977-07-30"
 counts:
-  previews: null
+  previews: 3
   performances: 124
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1977-04-14"
       end: "1977-07-30"
@@ -107,7 +107,58 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Postman; Johnson"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry; Sailor"
+      performer: "Ken Harrison"
+      person_id: "63161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Longshoreman; Sailor"
+      performer: "Vic Polizos"
+      person_id: "107078"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Marthy Owen"
+      performer: "Elsa Raven"
+      person_id: "30262"
+      covers: null
+      start: null
+      end: null
+    - character: "A Longshoreman; A Postman; Johnson; Sailor"
+      performer: "Alan Coleridge"
+      person_id: "1787"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnny-the-Priest"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris Christopherson"
+      performer: "Richard Hamilton"
+      person_id: "92792"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry; Mat Burke; Sailor"
+      performer: "Edwin J McDonough"
+      person_id: "28512"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -117,6 +168,10 @@ people:
       person_id: "9242"
     - department: "direction"
       role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Director"
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
@@ -135,6 +190,26 @@ people:
       role: "poster designer"
       name: "Jim McMullan"
       person_id: "55517"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -145,6 +220,15 @@ people:
     - role: "producer (co-producer)"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Co-Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Co-Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
   crew:
     - role: "stage manager"
       name: "Alan Coleridge"
@@ -152,6 +236,12 @@ people:
     - role: "production stage manager"
       name: "George Martin"
       person_id: "39096"
+    - role: "Production Stage Manager"
+      name: "George Martin"
+      person_id: "39096"
+    - role: "Stage Manager"
+      name: "Alan Coleridge"
+      person_id: "1787"
   orchestra: []
   replacements: []
 box_office:
@@ -213,11 +303,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -242,7 +329,7 @@ sources:
 
 # Anna Christie
 
-*Revival play · opened 14 April 1977 at the Imperial Theatre (Broadway), New York*
+*Revival play · opened 14 April 1977 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -253,12 +340,13 @@ Anna Christie is a play in four acts by Eugene O'Neill. It made its Broadway deb
 | Field | Value |
 | --- | --- |
 | Opened | 1977-04-14 |
-| Previewed from | — |
+| Previewed from | 1977-04-12 |
+| Previews | 3 |
 | Closed | 1977-07-30 |
 | Performances | 124 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -271,10 +359,13 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Longshoreman | Alan Coleridge |
 | A Longshoreman | Edwin J McDonough |
+| A Longshoreman; Sailor | Vic Polizos |
 | A Postman | Jack Davidson |
+| A Postman; Johnson | Jack Davidson |
 | Anna Christopherson | Liv Ullmann |
 | Chris Christopherson | Robert Donley |
 | Johnny-the-Priest | Richard Hamilton |
+| Larry; Sailor | Ken Harrison |
 | Marthy Owen | Elsa Raven |
 | Marthy Owen | Mary McCarty |
 | Mat Burke | John Lithgow |
@@ -285,7 +376,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Longshoreman; A Postman; Johnson; Sailor | Alan Coleridge | Understudy/Swing |
+| Chris Christopherson | Richard Hamilton | Understudy/Swing |
+| Johnny-the-Priest | Jack Davidson | Understudy/Swing |
+| Larry; Mat Burke; Sailor | Edwin J McDonough | Understudy/Swing |
+| Marthy Owen | Elsa Raven | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -295,6 +396,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | assistant to the director | Ben Levit |
 | director | José Quintero |
 
@@ -302,6 +404,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair Design | J Roy Helland |
+| Lighting Design | Ben Edwards |
+| Make-Up Design | J Roy Helland |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Ben Edwards |
 | make-up designer | J Roy Helland |
@@ -311,6 +418,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jeffrey Ash |
+| Casting | Meg Simon |
+| Co-Producer | Hildy Parks, Roy A Somlyo |
+| Company Manager | Charles Willard |
+| Press Assistant | Kathleen Mazzocco |
+| Press Representative | Richard Hummler |
+| Producer | Alexander H Cohen |
 | advertising | Ash  LeDonne |
 | casting | Meg Simon |
 | company manager | Charles Willard |
@@ -324,6 +438,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | George Martin |
+| Stage Manager | Alan Coleridge |
 | production stage manager | George Martin |
 | stage manager | Alan Coleridge |
 
@@ -335,6 +451,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Edwards | Shirley Prendergast |
+| Assistant to Ms. Greenwood | David Charles |
+| Poster Design | James McMullan |
+| Produced by Arrangement with | Edward L Schuman, Gabriel Katzka |
+| Production Associate | Seymour Herscher |
+| Technical Staff | Joseph Monaco |
+| Technical Supervisor | Arthur P Siccardi |
+| Writer | Eugene O'Neill |
 | assistant to mr. edwards | Shirley Prendergast |
 | assistant to ms. greenwood | David Charles |
 | playwright | Eugene O'Neill |
@@ -367,14 +491,12 @@ Anna Christie is the story of a former prostitute who falls in love, but runs in
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

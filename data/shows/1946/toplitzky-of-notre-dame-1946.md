@@ -275,12 +275,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Angelo"
+      performer: "Ray Dooley"
+      person_id: "91503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Army Angel; Patti"
+      performer: "Phyllis Lynne"
+      person_id: "90076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McCormack"
+      performer: "Gus Van"
+      person_id: "pbp-gusvan"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Leon Leonardi"
+      person_id: "66235"
+    - department: "music"
+      role: "Musical Director"
       name: "Leon Leonardi"
       person_id: "66235"
     - department: "direction"
@@ -291,6 +316,14 @@ people:
       role: "choreographer"
       name: "Robert Sidney"
       person_id: "94814"
+    - department: "direction"
+      role: "Director"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Sidney"
+      person_id: "99439"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
@@ -299,8 +332,19 @@ people:
       role: "costume designer"
       name: "Kenn Barr"
       person_id: "63272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kenn Barr"
+      person_id: "63272"
   producers:
     - role: "producer"
+      name: "William Cahn"
+      person_id: "110344"
+    - role: "Producer"
       name: "William Cahn"
       person_id: "110344"
   crew: []
@@ -368,6 +412,7 @@ sources:
 | --- | --- |
 | Opened | 1946-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-02-15 |
 | Performances | 60 |
 | Intermissions | 1 |
@@ -385,7 +430,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Girl | Betty Jane Watson |
 | Angelo | Warde Donovan |
+| Angelo | Ray Dooley |
 | Army Angel | Phyllis Lynne |
+| Army Angel; Patti | Phyllis Lynne |
 | Betty | Marion Colby |
 | Dancer | Thomas Kenny |
 | Dancer | C P Jaeger |
@@ -414,6 +461,7 @@ No pre-Broadway engagement recorded.
 | Male Quartet | John Frederick |
 | Male Quartet | Oliver Boersma |
 | McCormack | Gus Van Schenck |
+| McCormack | Gus Van |
 | Mrs. Strutt | Doris Patston |
 | Recording Angel | Candace Montgomery |
 | Roger | Walter Long |
@@ -425,16 +473,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Leon Leonardi |
 | musical director | Leon Leonardi |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Sidney |
+| Director | José Ruben |
 | choreographer | Robert Sidney |
 | director | José Ruben |
 
@@ -442,6 +497,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kenn Barr |
+| Scenic Design | Edward Gilbert |
 | costume designer | Kenn Barr |
 | scenic designer | Edward Gilbert |
 
@@ -449,6 +506,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | William Cahn |
 | producer | William Cahn |
 
 ## Stage Crew
@@ -461,7 +519,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Lyrics | Jack Barnett |
+| Additional Text | Jack Barnett |
+| Book | George Marion Jr. |
+| Lyrics | George Marion Jr. |
+| Music | Sammy Fain |
 
 ## Box Office
 

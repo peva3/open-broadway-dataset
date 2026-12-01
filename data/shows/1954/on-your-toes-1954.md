@@ -331,6 +331,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Junior"
+      performer: "Bobby Van"
+      person_id: "12348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Boy; Dimitri"
+      performer: "Ted Adkins"
+      person_id: "103161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Boy"
+      performer: "Tim Everett"
+      person_id: "104940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Boy; Cop"
+      performer: "Arthur Grahl"
+      person_id: "7026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Girl; Lola"
+      performer: "Dorene Kilmer"
+      person_id: "24590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Boy; Leon"
+      performer: "Robert Lindgren"
+      person_id: "94426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Boy; Ivan"
+      performer: "John Nola"
+      person_id: "58241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Boy; Vassilli"
+      performer: "Edward Pfeiffer"
+      person_id: "28206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Girl"
+      performer: "Sigyn"
+      person_id: "pbp-sigyn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil Dolan II"
+      performer: "Jack Williams"
+      person_id: "90513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -351,22 +421,56 @@ people:
       role: "musical director"
       name: "Salvatore Dell'Isola"
       person_id: "98017"
+    - department: "music"
+      role: "Musical Director"
+      name: "Salvatore Dell'Isola"
+      person_id: "98017"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
     - department: "design"
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
+      name: "George Abbott"
+      person_id: "38274"
+    - role: "Producer"
       name: "George Abbott"
       person_id: "38274"
   crew:
     - role: "production stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "Production Stage Manager"
+      name: "Robert E Griffith"
+      person_id: "94023"
   orchestra: []
   replacements: []
 box_office:
@@ -439,6 +543,7 @@ On Your Toes marked the first time a Broadway musical made dramatic use of class
 | --- | --- |
 | Opened | 1954-10-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-12-04 |
 | Performances | 64 |
 | Intermissions | 1 |
@@ -457,6 +562,7 @@ No pre-Broadway engagement recorded.
 | Anushka | Patricia Wilkes |
 | Ballet Stage Manager | Bertram Wood |
 | Chorus Boy | Ted Adkins |
+| Chorus Boy | Tim Everett |
 | Chorus Boy | Timmy Everett |
 | Chorus Boy | Edward Kerrigan |
 | Chorus Boy | Jack Leigh |
@@ -464,6 +570,11 @@ No pre-Broadway engagement recorded.
 | Chorus Boy | Johnny Bowen |
 | Chorus Boy | Arthur Grahl |
 | Chorus Boy | Marvin Arnold |
+| Chorus Boy; Cop | Arthur Grahl |
+| Chorus Boy; Dimitri | Ted Adkins |
+| Chorus Boy; Ivan | John Nola |
+| Chorus Boy; Leon | Robert Lindgren |
+| Chorus Boy; Vassilli | Edward Pfeiffer |
 | Chorus Girl | Sonya Lindgren |
 | Chorus Girl | Wendy Winn |
 | Chorus Girl | Carol Stevens |
@@ -480,13 +591,17 @@ No pre-Broadway engagement recorded.
 | Chorus Girl | Paula Lloyd |
 | Chorus Girl | Phyllis Campbell |
 | Chorus Girl | Ruth Sobotka |
+| Chorus Girl | Sigyn |
+| Chorus Girl; Lola | Dorene Kilmer |
 | Frankie Frayne | Kay Coulter |
+| Junior | Bobby Van |
 | Konstantine Morrosine | Nicholas Orloff |
 | Leon | Robert Lindgren |
 | Lil Dolan | Eleanor Williams |
 | Lola | Dorene Kilmer |
 | Mishka | Patrick Welch |
 | Peggy Porterfield | Elaine Stritch |
+| Phil Dolan II | Jack Williams |
 | Phil Dolan II | Jack Williams |
 | Phil Dolan III (Junior) | Bobby Van |
 | Sergei Alexandrovitch | John Robb |
@@ -504,10 +619,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Salvatore Dell'Isola |
+| Orchestrations | Don Walker |
 | composer | Richard Rodgers |
 | lyricist | Lorenz Hart |
 | musical director | Salvatore Dell'Isola |
@@ -517,24 +638,31 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Staging | George Abbott |
 | choreographer | George Balanchine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | lighting designer | Peggy Clark |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George Abbott |
 | producer | George Abbott |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert E Griffith |
 | production stage manager | Robert Griffith |
 
 ## Orchestra
@@ -545,6 +673,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George Abbott, Lorenz Hart, Richard Rodgers |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
 | costumes | Irene Sharaff |
 
 ## Box Office

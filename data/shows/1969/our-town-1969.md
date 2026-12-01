@@ -13,13 +13,13 @@ dates:
   opening: "1969-11-27"
   closing: "1969-12-27"
 counts:
-  previews: null
+  previews: 3
   performances: 36
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1969-11-27"
       end: "1969-12-27"
@@ -247,12 +247,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Joe Crowell; Si Crowell"
+      performer: "Bryant Fraser"
+      person_id: "13324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in the Box; Woman in the Balcony"
+      performer: "Enid Kent"
+      person_id: "31032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baseball Player; Man in The Auditorium; Sam Craig"
+      performer: "Martin Shakar"
+      person_id: "75356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmer McCarty"
+      performer: "Delos V. Smith, Jr."
+      person_id: "pbp-delosvsmithjr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Donald Driver"
+      person_id: "24226"
+    - department: "direction"
+      role: "Director"
       name: "Donald Driver"
       person_id: "24226"
     - department: "design"
@@ -267,12 +299,33 @@ people:
       role: "lighting designer"
       name: "Jennifer Tipton"
       person_id: "54612"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   crew:
     - role: "production stage manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+    - role: "Production Stage Manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
   orchestra: []
@@ -333,7 +386,7 @@ sources:
 
 # Our Town
 
-*Revival play · opened 27 November 1969 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 27 November 1969 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -347,11 +400,12 @@ The first performance of Our Town was at the McCarter Theatre in Princeton, New 
 | --- | --- |
 | Opened | 1969-11-27 |
 | Previewed from | — |
+| Previews | 3 |
 | Closed | 1969-12-27 |
 | Performances | 36 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -367,13 +421,17 @@ No pre-Broadway engagement recorded.
 | Baseball Player | John Ventantonio |
 | Baseball Player | Lee Danielson |
 | Baseball Player | Martin Shakar |
+| Baseball Player; Man in The Auditorium; Sam Craig | Martin Shakar |
 | Constable Warren | Milo Boulton |
 | Dr. Gibbs | Ed Begley |
 | Emily Webb | Elizabeth Hartman |
 | Farmer McCarty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Farmer McCarty | Delos V. Smith, Jr. |
 | George Gibbs | Harvey Evans |
 | Howie Newsome | Thomas Coley |
+| Joe Crowell; Si Crowell | Bryant Fraser |
 | Joe Stoddard | William Robertson |
+| Lady in the Box; Woman in the Balcony | Enid Kent |
 | Mr. Webb | John Randolph |
 | Mrs. Gibbs | Mildred Natwick |
 | Mrs. Soames | Margaret Hamilton |
@@ -400,6 +458,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -408,12 +470,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald Driver |
 | director | Donald Driver |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Toser |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | Edward Burbridge |
 | costume designer | David Toser |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Edward Burbridge |
@@ -422,6 +488,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Howard Haines, John Springer Associates, Louise Weiner |
+| Producer | Alfred De Liagre, Jr., The American National Theatre and Academy |
 | press representative | Louise Weiner |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -429,6 +497,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Nicholas Russiyan |
 | production stage manager | Nicholas Russiyan |
 
 ## Orchestra
@@ -439,6 +508,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Thornton Wilder |
 | playwright | Thornton Wilder |
 
 ## Box Office

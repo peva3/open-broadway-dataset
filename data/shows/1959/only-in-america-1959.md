@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1959-11-19"
       end: "1959-12-12"
@@ -198,12 +198,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fred"
+      performer: "Daniel Keyes"
+      person_id: "20968"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "direction"
+      role: "Director"
       name: "Herman Shumlin"
       person_id: "46845"
     - department: "design"
@@ -218,7 +229,22 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew:
     - role: "stage manager"
       name: "Edmund Williams"
@@ -226,6 +252,15 @@ people:
     - role: "production stage manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "Production Stage Manager"
+      name: "Michael Thoma"
+      person_id: "79226"
+    - role: "Stage Manager"
+      name: "Edmund Williams"
+      person_id: "27359"
+    - role: "Stage Manager"
+      name: "Evelyn Mando"
+      person_id: "32943"
   orchestra: []
   replacements: []
 box_office:
@@ -281,7 +316,7 @@ sources:
 
 # Only in America
 
-*Original play · opened 19 November 1959 at the Cort Theatre (Broadway), New York*
+*Original play · opened 19 November 1959 at the Cort Theatre, New York*
 
 ## Run
 
@@ -289,11 +324,12 @@ sources:
 | --- | --- |
 | Opened | 1959-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-12-12 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -309,6 +345,7 @@ No pre-Broadway engagement recorded.
 | Calvin | David Baker |
 | Chairman | Vincent Gardenia |
 | Dr. Leota Patterson | Flora Campbell |
+| Fred | Daniel Keyes |
 | Fred | Daniel Keyes |
 | Harry Golden | Nehemiah Persoff |
 | Helen Cheney | Lynn Hamilton |
@@ -335,6 +372,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -343,12 +384,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | director | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Peter Larkin |
 | costume designer | Ruth Morley |
 | lighting designer | Tharon Musser |
 | scenic designer | Peter Larkin |
@@ -357,12 +402,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Thomas Kilpatrick |
+| General Manager | Herman Bernstein |
+| Press Representative | Reuben Rabinovitch |
+| Producer | Herman Shumlin |
 | press representative | Reuben Rabinovitch |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Thoma |
+| Stage Manager | Edmund Williams, Evelyn Mando |
 | production stage manager | Michael Thoma |
 | stage manager | Edmund Williams |
 
@@ -374,6 +425,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the book by | Harry Golden |
+| Writer | Jerome Lawrence, Robert E Lee |
 | playwright | Robert E Lee |
 
 ## Box Office

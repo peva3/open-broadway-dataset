@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1942-01-14"
       end: "1942-02-28"
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sir Lucius O'Trigger"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,14 +136,29 @@ people:
       role: "director (staging)"
       name: "Eva Le Gallienne"
       person_id: "32623"
+    - department: "direction"
+      role: "Staging"
+      name: "Eva LeGallienne"
+      person_id: "32624"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -197,7 +219,7 @@ sources:
 
 # The Rivals
 
-*Revival play · opened 14 January 1942 at the Shubert Theatre (Broadway), New York*
+*Revival play · opened 14 January 1942 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -211,11 +233,12 @@ The play was not well received at its premiere and was taken off after a single 
 | --- | --- |
 | Opened | 1942-01-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-02-28 |
 | Performances | 54 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -239,12 +262,17 @@ No pre-Broadway engagement recorded.
 | Mrs. Malaprop | Mary Boland |
 | Sir Anthony Absolute | Walter Hampden |
 | Sir Lucius O'Trigger | Philip Bourneuf |
+| Sir Lucius O'Trigger | Philip Bourneuf |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -254,18 +282,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Eva LeGallienne |
 | director (staging) | Eva Le Gallienne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Watson Barratt |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -280,6 +312,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs | Macklin Marrow |
+| Lyrics | Arthur Guiterman |
+| Writer | Richard Brinsley Sheridan |
 | playwright | Richard Brinsley Sheridan |
 
 ## Box Office

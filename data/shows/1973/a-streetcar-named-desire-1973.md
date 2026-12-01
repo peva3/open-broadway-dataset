@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-04-14"
   opening: "1973-04-26"
   closing: "1973-07-29"
 counts:
-  previews: null
+  previews: 13
   performances: 110
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1973-04-26"
       end: "1973-07-29"
@@ -170,10 +170,114 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Habitué of the Quarter"
+      performer: "Donald M Griffith"
+      person_id: "24305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Habitué of the Quarter"
+      performer: "Ellen Newman"
+      person_id: "29985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Habitué of the Quarter"
+      performer: "John Newton"
+      person_id: "58236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pablo Gonzales"
+      performer: "Daniel Sullivan"
+      person_id: "21069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Habitué of the Quarter"
+      performer: "Alyce Webb"
+      person_id: "4137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Habitué of the Quarter"
+      performer: "Jimmie Ray Weeks"
+      person_id: "55624"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Blanche Du Bois"
+      performer: "Penelope Allen"
+      person_id: "88745"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor"
+      performer: "Frank Dwyer"
+      person_id: "35407"
+      covers: null
+      start: null
+      end: null
+    - character: "Mexican Man; Pablo Gonzales"
+      performer: "Donald M Griffith"
+      person_id: "24305"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Collector"
+      performer: "Everett McGill"
+      person_id: "33071"
+      covers: null
+      start: null
+      end: null
+    - character: "Eunice Hubbell; Nurse; Stella Kowalski"
+      performer: "Ellen Newman"
+      person_id: "29985"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Mitchell"
+      performer: "John Newton"
+      person_id: "58236"
+      covers: null
+      start: null
+      end: null
+    - character: "Pablo Gonzales; Steve Hubbell"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      covers: null
+      start: null
+      end: null
+    - character: "Stanley Kowalski"
+      performer: "Daniel Sullivan"
+      person_id: "21069"
+      covers: null
+      start: null
+      end: null
+    - character: "Woman"
+      performer: "Alyce Webb"
+      person_id: "4137"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Lyricist for Miss Lenoire's Songs"
+      name: "Barbara Bonfigli"
+      person_id: "8143"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Cathy MacDonald"
+      person_id: "15523"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -190,6 +294,10 @@ people:
       role: "lincoln center public relations director"
       name: "Susan Bloch"
       person_id: "102039"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -210,10 +318,37 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jim Sullivan"
+      person_id: "55570"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Jim Sullivan"
+      person_id: "55570"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
@@ -224,8 +359,33 @@ people:
     - role: "stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "Production Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lois Nettleton"
+      person_id: "68366"
+      character: "Blanche Du Bois"
+    - role: "Replacement Performer"
+      name: "Robert Forster"
+      person_id: "94113"
+      character: "Stanley Kowalski"
+    - role: "Replacement Performer"
+      name: "Barbara Eda Young"
+      person_id: "8204"
+      character: "Stella Kowalski"
+    - role: "Replacement Performer"
+      name: "Tom Rosqui"
+      person_id: "105591"
+      character: "Steve Hubbell"
 box_office:
   source: null
   first_week: null
@@ -255,11 +415,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -282,7 +439,7 @@ sources:
 
 # A Streetcar Named Desire
 
-*Revival play · opened 26 April 1973 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 26 April 1973 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -294,12 +451,13 @@ A Streetcar Named Desire is one of Williams' most influential plays. It still ra
 | Field | Value |
 | --- | --- |
 | Opened | 1973-04-26 |
-| Previewed from | — |
+| Previewed from | 1973-04-14 |
+| Previews | 13 |
 | Closed | 1973-07-29 |
 | Performances | 110 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -313,14 +471,20 @@ No pre-Broadway engagement recorded.
 | Blanche Du Bois | Rosemary Harris |
 | Doctor | Ray Fry |
 | Eunice Hubbell | Priscilla Pointer |
+| Habitué of the Quarter | Donald M Griffith |
+| Habitué of the Quarter | Ellen Newman |
 | Habitué of the Quarter | Everett McGill |
 | Habitué of the Quarter | Frank Dwyer |
+| Habitué of the Quarter | Alyce Webb |
 | Habitué of the Quarter | James Ray Weeks |
+| Habitué of the Quarter | Jimmie Ray Weeks |
+| Habitué of the Quarter | John Newton |
 | Habitué of the Quarter | Robert Phalen |
 | Harold Mitchell | Philip Bosco |
 | Mexican Man | Sydney Walker |
 | Nurse | Penelope Allen |
 | Pablo Gonzales | Dan Sullivan |
+| Pablo Gonzales | Daniel Sullivan |
 | Stanley Kowalski | James Farentino |
 | Stella Kowalski | Patricia Conolly |
 | Steve Hubbell | Robert Symonds |
@@ -335,16 +499,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blanche Du Bois | Penelope Allen | Understudy/Swing |
+| Doctor | Frank Dwyer | Understudy/Swing |
+| Eunice Hubbell; Nurse; Stella Kowalski | Ellen Newman | Understudy/Swing |
+| Harold Mitchell | John Newton | Understudy/Swing |
+| Mexican Man; Pablo Gonzales | Donald M Griffith | Understudy/Swing |
+| Pablo Gonzales; Steve Hubbell | Robert Phalen | Understudy/Swing |
+| Stanley Kowalski | Daniel Sullivan | Understudy/Swing |
+| Woman | Alyce Webb | Understudy/Swing |
+| Young Collector | Everett McGill | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blanche Du Bois | Lois Nettleton | Replacement Performer |
+| Stanley Kowalski | Robert Forster | Replacement Performer |
+| Stella Kowalski | Barbara Eda Young | Replacement Performer |
+| Steve Hubbell | Tom Rosqui | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Cathy MacDonald |
+| Lyricist for Miss Lenoire's Songs | Barbara Bonfigli |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Ellis Rabb |
 | assistant to the director | Joan Houseman |
 | director | Ellis Rabb |
 | lincoln center casting director | Frederick Brahms |
@@ -354,6 +541,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Hair Design | Jim Sullivan |
+| Lighting Design | John Gleason |
+| Make-Up Design | Jim Sullivan |
+| Scenic Design | Douglas W Schmidt |
+| Sound Design | Gary Harris |
 | costume designer | Nancy Potts |
 | lighting designer | John Gleason |
 | make-up designer | Jim Sullivan |
@@ -364,6 +557,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner |
+| General Manager | Alan Mandell |
+| Producer | Lincoln Center Theater |
 | advertising | Hy Jacobs |
 | general manager | Alan Mandell |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -372,6 +568,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Bruce A Hoover |
+| Production Stage Manager | Barbara Mae Phillips |
+| Stage Manager | Patrick Horrigan |
 | production manager | Bruce A Hoover |
 | production stage manager | Barbara Mae Phillips |
 | stage manager | Patrick Horrigan |
@@ -384,6 +583,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Production Supervisor | Frank Bayer |
+| Speech Consultant | Edith Skinner |
+| Writer | Tennessee Williams |
 | assistant to mr. schmidt | Paul Zalon |
 | assistant to ms. potts | Steve Atha |
 | lincoln center public relations assistant | Norman J F Lombino |
@@ -419,15 +622,13 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

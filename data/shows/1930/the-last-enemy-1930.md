@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-30"
-  closing: null
+  closing: "1930-11-01"
 counts:
   previews: null
   performances: 4
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1930-10-30"
-      end: null
+      end: "1930-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Alexander McKenzie"
+      performer: "George Merritt"
+      person_id: "39130"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,10 +115,20 @@ people:
       role: "director"
       name: "Nicholas Hannen"
       person_id: "84574"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Hannen"
+      person_id: "84574"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -147,7 +164,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -173,7 +189,7 @@ sources:
 
 # The Last Enemy
 
-*Original play · opened 30 October 1930 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 30 October 1930 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -187,12 +203,13 @@ It had a run in Sydney in November 1930 and again in 1947.
 | --- | --- |
 | Opened | 1930-10-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-11-01 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -204,6 +221,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Clara Perry | Gwen Day Burroughs |
 | Cynthia Perry | Jessica Tandy |
+| Dr. Alexander McKenzie | George Merritt |
 | Dr. Alexander McKenzie | "ii" George Merritt |
 | Harry Graham | Robert Douglas |
 | James Churchill | Donald Eccles |
@@ -219,6 +237,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -227,6 +249,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Nicholas Hannen |
 | director | Nicholas Hannen |
 
 ## Design
@@ -237,6 +260,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -251,6 +275,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Harvey |
 | playwright | Frank Harvey |
 
 ## Box Office
@@ -271,7 +296,6 @@ Two explorers die in the Antarctic but live on as spiritual guides to their chil
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

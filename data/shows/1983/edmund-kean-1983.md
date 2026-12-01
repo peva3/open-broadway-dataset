@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-09-22"
   opening: "1983-09-27"
   closing: "1983-10-29"
 counts:
-  previews: null
+  previews: 6
   performances: 29
   intermissions: 0
 runtime_minutes: null
@@ -53,6 +53,18 @@ people:
       role: "choreographer"
       name: "Cleoné Rive"
       person_id: "19004"
+    - department: "direction"
+      role: "Director"
+      name: "Alison Sutcliffe"
+      person_id: "3611"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Cleoné Rive"
+      person_id: "19004"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Carol Thorpe"
+      person_id: "14836"
     - department: "design"
       role: "lighting designer"
       name: "John Watt"
@@ -61,6 +73,22 @@ people:
       role: "costume designer"
       name: "Martin Tilley"
       person_id: "75378"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Martin Tilley"
+      person_id: "75378"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Tilley"
+      person_id: "75378"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Watt"
+      person_id: "58797"
+    - department: "design"
+      role: "Wig Maintained"
+      name: "Joseph Dal Corso"
+      person_id: "59522"
   producers:
     - role: "producer"
       name: "Hildy Parks"
@@ -71,11 +99,26 @@ people:
     - role: "coordinating producer"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Coordinating Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "stage manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
   orchestra: []
@@ -113,7 +156,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -140,7 +182,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1983-09-27 |
-| Previewed from | — |
+| Previewed from | 1983-09-22 |
+| Previews | 6 |
 | Closed | 1983-10-29 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -164,6 +207,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -172,6 +219,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Carol Thorpe |
+| Choreographer | Cleoné Rive |
+| Director | Alison Sutcliffe |
 | assistant director | Carol Thorpe |
 | choreographer | Cleoné Rive |
 | director | Alison Sutcliffe |
@@ -180,6 +230,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Martin Tilley |
+| Lighting Design | John Watt |
+| Scenic Design | Martin Tilley |
+| Wig Maintained | Joseph Dal Corso |
 | costume designer | Martin Tilley |
 | lighting designer | John Watt |
 
@@ -187,6 +241,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Company Manager | Jodi Moss |
+| Coordinating Producer | Roy A Somlyo |
+| Press Representative | David Roggensack |
+| Producer | Alexander H Cohen, Hildy Parks |
 | advertising | Scott Mauro |
 | company manager | Jodi Moss |
 | coordinating producer | Roy A Somlyo |
@@ -198,6 +257,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Ruth E Rinklin |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 
@@ -209,6 +270,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| First Produced in August 1981 at | Harrogate Theatre |
+| Produced in Association with | Duncan C Weldon, Lionel Becker, Paul Gregg, Peter Wilson |
+| Public Relations | Merle Debuskey Associates |
+| Technical Coordinator | Arthur P Siccardi |
+| Technical Supervisor | Joseph Monaco |
+| Writer | Raymund Fitzsimons |
 | playwright | Raymund Fitzsimons |
 | production associate | Seymour Herscher |
 | public relations | Merle Debuskey Associates |
@@ -234,7 +301,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

@@ -80,6 +80,14 @@ people:
       role: "composer (incidental music)"
       name: "Peter Matz"
       person_id: "89326"
+    - department: "music"
+      role: "Musical Director"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Peter Matz"
+      person_id: "89326"
     - department: "direction"
       role: "director (staging)"
       name: "Charlene Painter"
@@ -92,6 +100,22 @@ people:
       role: "assistant choreographer"
       name: "Victor Heineman"
       person_id: "107171"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Henning"
+      person_id: "25584"
+    - department: "direction"
+      role: "Staging"
+      name: "Charlene Painter"
+      person_id: "15843"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Charlene Painter"
+      person_id: "15843"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Victor Heineman"
+      person_id: "107171"
     - department: "design"
       role: "scenic designer"
       name: "Bill Bohnert"
@@ -100,12 +124,33 @@ people:
       role: "costume designer"
       name: "Jef Billings"
       person_id: "54134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bill Bohnert"
+      person_id: "11047"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jef Billings"
+      person_id: "54134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael McGiveney"
+      person_id: "78967"
   producers:
     - role: "producer"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Arthur Rubin"
+      person_id: "7274"
   crew:
     - role: "stage manager"
+      name: "Michael McGiveney"
+      person_id: "78967"
+    - role: "Stage Manager"
       name: "Michael McGiveney"
       person_id: "78967"
   orchestra: []
@@ -171,6 +216,7 @@ sources:
 | --- | --- |
 | Opened | 1984-12-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1985-01-27 |
 | Performances | 60 |
 | Intermissions | 1 |
@@ -199,16 +245,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Peter Matz |
+| Musical Director | Peter Matz |
 | composer (incidental music) | Peter Matz |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Victor Heineman |
+| Choreographer | Charlene Painter |
+| Director | Doug Henning |
+| Staging | Charlene Painter |
 | assistant choreographer | Victor Heineman |
 | director | Doug Henning |
 | director (staging) | Charlene Painter |
@@ -217,6 +273,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jef Billings |
+| Lighting Design | Michael McGiveney |
+| Scenic Design | Bill Bohnert |
 | costume designer | Jef Billings |
 | scenic designer | Bill Bohnert |
 
@@ -224,6 +283,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher |
+| Company Manager | Gino Giglio |
+| NY General Manager | Camille Ranson |
+| Press Representative | Michael Alpert Public Relations |
+| Producer | Arthur Rubin, James M Nederlander |
+| Tour General Manager | Steve Kirsner |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Gino Giglio |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -233,6 +298,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Michael McGiveney |
 | stage manager | Michael McGiveney |
 
 ## Orchestra
@@ -243,6 +309,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Costumes | Bill Hargate |
+| Animal Trainer | Rick Glassey |
+| Conception | Doug Henning |
+| Musical Coordinator | Jim Steinmeyer |
+| Personal Manager to Mr. Henning | Jerry Goldstein |
+| Photographer | Allan S. Adler, ITC Entertainment, Jim Ward, John Zimmerman, NBC Photo Department, Peter Cunningham, Zox |
+| Sound Engineer | Bud Beauchamp |
 | musical coordinator | Jim Steinmeyer |
 | production photographer | John Zimmerman |
 | theatre owner / operator | The Messrs Nederlander |

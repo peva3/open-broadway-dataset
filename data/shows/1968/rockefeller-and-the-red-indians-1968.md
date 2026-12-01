@@ -13,7 +13,7 @@ dates:
   opening: "1968-10-24"
   closing: "1968-10-26"
 counts:
-  previews: null
+  previews: 4
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -51,12 +51,96 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Tom Rockefeller"
+      performer: "Norman Allen"
+      person_id: "85353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Butler"
+      performer: "Peter Bayliss"
+      person_id: "89017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lynx Eye; Patridge Eye"
+      performer: "John Golightly"
+      person_id: "pbp-johngolightly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caroline Rockefeller"
+      performer: "Joyce Grant"
+      person_id: "pbp-joycegrant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia"
+      performer: "Ann Hamilton"
+      person_id: "pbp-annhamilton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Emery Rockefeller"
+      performer: "Frankie Howerd"
+      person_id: "pbp-frankiehowerd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wayne Nelson"
+      performer: "Simon Oates"
+      person_id: "pbp-simonoates"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pamela Rockefeller"
+      performer: "Jennie Woodford"
+      person_id: "pbp-jenniewoodford"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Pamela Rockefeller"
+      performer: "Katherine Glass"
+      person_id: "pbp-katherineglass"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Rockefeller"
+      performer: "Bruce Heighley"
+      person_id: "13184"
+      covers: null
+      start: null
+      end: null
+    - character: "Caroline Rockefeller; Virginia"
+      performer: "Rosalind Ross"
+      person_id: "95988"
+      covers: null
+      start: null
+      end: null
+    - character: "Lynx Eye; Patridge Eye; Wayne Nelson"
+      performer: "Lucas White"
+      person_id: "pbp-lucaswhite"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "direction"
+      role: "Director"
       name: "Burt Shevelove"
       person_id: "13562"
     - department: "design"
@@ -67,6 +151,18 @@ people:
       role: "lighting designer"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hayden Griffin"
+      person_id: "44671"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hayden Griffin"
+      person_id: "44671"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -74,7 +170,19 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
-  crew: []
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Arthur Lewis"
+      person_id: "7145"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+  crew:
+    - role: "Stage Manager"
+      name: "James Stevenson"
+      person_id: "52179"
   orchestra: []
   replacements: []
 box_office:
@@ -106,14 +214,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -139,6 +244,7 @@ sources:
 | --- | --- |
 | Opened | 1968-10-24 |
 | Previewed from | — |
+| Previews | 4 |
 | Closed | 1968-10-26 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -154,15 +260,32 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Caroline Rockefeller | Joyce Grant |
+| John Emery Rockefeller | Frankie Howerd |
+| Lynx Eye; Patridge Eye | John Golightly |
+| Pamela Rockefeller | Jennie Woodford |
 | Performer | Bruce Heighley |
 | Performer | Norman Allen |
 | Performer | Peter Bayliss |
+| Tom Rockefeller | Norman Allen |
+| Virginia | Ann Hamilton |
+| Wayne Nelson | Simon Oates |
+| William Butler | Peter Bayliss |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Caroline Rockefeller; Virginia | Rosalind Ross | Understudy/Swing |
+| Lynx Eye; Patridge Eye; Wayne Nelson | Lucas White | Understudy/Swing |
+| Pamela Rockefeller | Katherine Glass | Understudy/Swing |
+| Tom Rockefeller | Bruce Heighley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -172,12 +295,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Burt Shevelove |
 | director | Burt Shevelove |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hayden Griffin |
+| Lighting Design | Lloyd Burlingame |
+| Scenic Design | Hayden Griffin |
 | costume designer | Hayden Griffin |
 | lighting designer | Lloyd Burlingame |
 
@@ -185,13 +312,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Liff |
+| Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern |
+| Producer | Arthur Lewis, David Merrick |
 | associate producer | Samuel Liff |
 | press representative | Leo Stern |
 | producer | David Merrick |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | James Stevenson |
 
 ## Orchestra
 
@@ -201,6 +333,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from a play by | Rene De Obaldia |
+| Writer | Alan Simpson, Ray Galton |
 | playwright | Alan Simpson |
 
 ## Box Office
@@ -222,16 +356,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

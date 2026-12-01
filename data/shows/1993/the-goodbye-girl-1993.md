@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-02-13"
   opening: "1993-03-04"
   closing: "1993-08-15"
 counts:
@@ -233,7 +233,184 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Elliot"
+      performer: "Martin Short"
+      person_id: "75363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harrison Beal"
+      person_id: "43667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cast of Richard III; Stage Manager"
+      performer: "Darlesia Cearcy"
+      person_id: "21302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cast of Richard III"
+      performer: "Jamie Chandler Torns"
+      person_id: "52339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audience at Richard III; Ricky Simpson Announcer; Second Man at Theatre; TV Stage Manager"
+      performer: "Rick Crom"
+      person_id: "93314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Malinda Farrington"
+      person_id: "71803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donna"
+      performer: "Susann Fletcher"
+      person_id: "102229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audience at Richard III; Mark's Mother"
+      performer: "Ruth Gottschall"
+      person_id: "97182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark; Ricky Simpson"
+      performer: "John Christopher Jones"
+      person_id: "57120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audience at Richard III; Woman at Theatre"
+      performer: "Mary Ann Lamb"
+      person_id: "75541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cast of Richard III"
+      performer: "Rick Negron"
+      person_id: "pbp-ricknegron"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cast of Richard III; Jenna"
+      performer: "Cynthia Onrubia"
+      person_id: "20226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audience at Richard III; First Man at Theatre"
+      performer: "Larry Sousa"
+      person_id: "64801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cynthia"
+      performer: "Erin Torpey"
+      person_id: "31395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy; Cast of Richard III"
+      performer: "Scott Wise"
+      person_id: "99089"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Paula"
+      performer: "Betsy Joslyn"
+      person_id: "10395"
+      covers: null
+      start: null
+      end: null
+    - character: "Elliot"
+      performer: "Michael McGrath"
+      person_id: "78970"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ned Hannah"
+      person_id: "84043"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Michele Pigliavento"
+      person_id: "79391"
+      covers: null
+      start: null
+      end: null
+    - character: "Cynthia; Melanie"
+      performer: "Ibijoke Akinola"
+      person_id: "47974"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Crosby"
+      performer: "Darlesia Cearcy"
+      person_id: "21302"
+      covers: null
+      start: null
+      end: null
+    - character: "Elliot; Mark; Ricky Simpson"
+      performer: "Rick Crom"
+      person_id: "93314"
+      covers: null
+      start: null
+      end: null
+    - character: "Donna"
+      performer: "Ruth Gottschall"
+      person_id: "97182"
+      covers: null
+      start: null
+      end: null
+    - character: "Paula"
+      performer: "Nancy Hess"
+      person_id: "83500"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucy"
+      performer: "Lisa Molina"
+      person_id: "68033"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy"
+      performer: "Rick Negron"
+      person_id: "pbp-ricknegron"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucy"
+      performer: "Erin Torpey"
+      person_id: "31395"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -265,6 +442,18 @@ people:
       role: "orchestrator"
       name: "Torrie Zito"
       person_id: "106016"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jack Everly"
+      person_id: "50231"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Torrie Zito"
+      person_id: "106016"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Graciela Daniele"
@@ -275,6 +464,18 @@ people:
       person_id: "78848"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Willie Rosario"
+      person_id: "111775"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Willie Rosario"
       person_id: "111775"
     - department: "design"
@@ -309,11 +510,80 @@ people:
       role: "sound designer"
       name: "Tom Clark"
       person_id: "105334"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert Perdziola"
+      person_id: "pbp-robertperdziola"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Peter Rogness"
+      person_id: "pbp-peterrogness"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "James Schuette"
+      person_id: "52137"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Claudia Stephens"
+      person_id: "18863"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Stephen Erb"
+      person_id: "101257"
   producers:
     - role: "producer"
       name: "Gladys Nederlander"
       person_id: "40848"
     - role: "associate producer"
+      name: "Kaede Seville"
+      person_id: "61685"
+    - role: "Producer"
+      name: "Office Two-One, Inc"
+      person_id: "pbp-officetwooneinc"
+    - role: "Producer"
+      name: "Gladys Nederlander"
+      person_id: "40848"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Richard M Kagan"
+      person_id: "92938"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Associate Producer"
       name: "Kaede Seville"
       person_id: "61685"
   crew:
@@ -323,6 +593,12 @@ people:
     - role: "stage manager"
       name: "Thomas A Bartlett"
       person_id: "104319"
+    - role: "Stage Manager"
+      name: "Thomas A Bartlett"
+      person_id: "104319"
+    - role: "Assistant Stage Manager"
+      name: "Greta Minsky"
+      person_id: "42049"
   orchestra:
     - instrument: "bass"
       performer: "Bill Sloat"
@@ -376,7 +652,103 @@ people:
       performer: "Myles Chase"
       person_id: "83101"
       chair: null
-  replacements: []
+    - instrument: "Drums"
+      performer: "Michael Keller"
+      person_id: "78841"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ron Oakland"
+      person_id: "95665"
+      chair: null
+    - instrument: "Bass"
+      performer: "William Sloat"
+      person_id: "111512"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "George Flynn"
+      person_id: "38730"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mark Shuman"
+      person_id: "74803"
+      chair: null
+    - instrument: "Cello"
+      performer: "Ellen Westerman"
+      person_id: "30024"
+      chair: null
+    - instrument: "Cello"
+      performer: "Alvin McCall"
+      person_id: "4104"
+      chair: null
+    - instrument: "French Horn"
+      performer: "John Clark"
+      person_id: "57127"
+      chair: null
+    - instrument: "Harp"
+      performer: "Lise Nadeau"
+      person_id: "68076"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Lee Musiker"
+      person_id: "65688"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Myles Chase"
+      person_id: "83101"
+      chair: null
+    - instrument: "Percussion"
+      performer: "James Saporito"
+      person_id: "52129"
+      chair: null
+    - instrument: "Reeds"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Albert Regni"
+      person_id: "2209"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Edward Zuhlke"
+      person_id: "28408"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Bob Keller"
+      person_id: "12049"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Danny Cahn"
+      person_id: "21152"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Darryl Shaw"
+      person_id: "21350"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Violin"
+      performer: "Janet Hill"
+      person_id: "52878"
+      chair: null
+    - instrument: "Violin"
+      performer: "Deborah Wong"
+      person_id: "22719"
+      chair: null
+    - instrument: "Violin"
+      performer: "Claudia Hafer Tondi"
+      person_id: "18840"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Malinda Farrington"
+      person_id: "71803"
+      character: "Donna"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-02-21"
@@ -600,11 +972,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -641,7 +1011,8 @@ The Goodbye Girl is a musical with a book by Neil Simon, lyrics by David Zippel,
 | Field | Value |
 | --- | --- |
 | Opened | 1993-03-04 |
-| Previewed from | — |
+| Previewed from | 1993-02-13 |
+| Previews | unknown |
 | Closed | 1993-08-15 |
 | Performances | 188 |
 | Intermissions | 1 |
@@ -660,21 +1031,34 @@ No pre-Broadway engagement recorded.
 | Audience at Richard III | Mary Ann Lamb |
 | Audience at Richard III | Ruth Gottschall |
 | Audience at Richard III | Sean Grant |
+| Audience at Richard III; First Man at Theatre | Larry Sousa |
+| Audience at Richard III; Mark's Mother | Ruth Gottschall |
+| Audience at Richard III; Ricky Simpson Announcer; Second Man at Theatre; TV Stage Manager | Rick Crom |
+| Audience at Richard III; Woman at Theatre | Mary Ann Lamb |
+| Billy; Cast of Richard III | Scott Wise |
 | Cast of Richard III | Darlesia Cearcy |
 | Cast of Richard III | Denise Faye |
 | Cast of Richard III | Dennis Daniels |
 | Cast of Richard III | Jamie Beth Chandler |
+| Cast of Richard III | Jamie Chandler Torns |
 | Cast of Richard III | Joe Locarro |
 | Cast of Richard III | Linda Talcott |
 | Cast of Richard III | Nancy Hess |
 | Cast of Richard III | Barry Bernal |
 | Cast of Richard III | Rick Manning |
 | Cast of Richard III | Scott Wise |
+| Cast of Richard III | Rick Negron |
+| Cast of Richard III; Jenna | Cynthia Onrubia |
+| Cast of Richard III; Stage Manager | Darlesia Cearcy |
+| Cynthia | Erin Torpey |
 | Cynthia | Ibijoke Akinola |
+| Donna | Susann Fletcher |
+| Elliot | Martin Short |
 | Elliot | Michael McGrath |
 | First Man at Theatre | Larry Sousa |
 | Jenna | Cynthia Onrubia |
 | Lucy | Tammy Minoff |
+| Mark; Ricky Simpson | John Christopher Jones |
 | Melanie | Lisa Molina |
 | Mrs. Crosby | Carol Woods |
 | Paula | Betsy Joslyn |
@@ -686,17 +1070,40 @@ No pre-Broadway engagement recorded.
 | Performer | Ned Hannah |
 | Ricky Simpson | John Christopher Jones |
 | Ricky Simpson Announcer | Rick Crom |
+| Unnamed role | Harrison Beal |
+| Unnamed role | Malinda Farrington |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy | Rick Negron | Understudy/Swing |
+| Cynthia; Melanie | Ibijoke Akinola | Understudy/Swing |
+| Donna | Ruth Gottschall | Understudy/Swing |
+| Elliot | Michael McGrath | Understudy/Swing |
+| Elliot; Mark; Ricky Simpson | Rick Crom | Understudy/Swing |
+| Lucy | Erin Torpey | Understudy/Swing |
+| Lucy | Lisa Molina | Understudy/Swing |
+| Mrs. Crosby | Darlesia Cearcy | Understudy/Swing |
+| Paula | Betsy Joslyn | Understudy/Swing |
+| Paula | Nancy Hess | Understudy/Swing |
+| Swing | Michele Pigliavento | Understudy/Swing |
+| Swing | Ned Hannah | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Donna | Malinda Farrington | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Bill Byers, Torrie Zito |
+| Musical Director | Jack Everly |
 | assistant conductor | Fran L Forchetti |
 | composer | Marvin Hamlisch |
 | dance music arranger | Mark Hummel |
@@ -709,6 +1116,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Willie Rosario |
+| Choreographer | Graciela Daniele |
+| Director | Michael Kidd |
 | assistant choreographer | Willie Rosario |
 | choreographer (musical staging) | Graciela Daniele |
 | director | Michael Kidd |
@@ -717,6 +1127,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Claudia Stephens, Mitchell Bloom |
+| Assistant Scenic Design | James Schuette, Peter Rogness, Robert Perdziola |
+| Assistant Sound Design | Stephen Erb |
+| Associate Lighting Design | Marilyn Rennagel |
+| Associate Scenic Design | Peter Eastman |
+| Costume Design | Santo Loquasto |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Tom Clark |
 | assistant costume designer | Claudia Stephens |
 | assistant scenic designer | James Schuette |
 | assistant sound designer | Stephen Erb |
@@ -730,6 +1149,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Kaede Seville |
+| Casting | Jay Binder |
+| Company Manager | Dana Sherman |
+| General Manager | Leonard Soloway |
+| Press Representative | Bill Evans |
+| Producer | Emanuel Azenberg, Gladys Nederlander, James M Nederlander, Office Two-One, Inc, Richard M Kagan, Stewart F Lane |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Sammy Ledbetter |
 | associate producer | Kaede Seville |
@@ -743,6 +1169,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Greta Minsky |
+| Stage Manager | Thomas A Bartlett |
 | assistant stage manager | Greta Minsky |
 | stage manager | Thomas A Bartlett |
 
@@ -750,6 +1178,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | William Sloat |
+| Bass Trombone | George Flynn |
+| Cello | Alvin McCall, Ellen Westerman, Mark Shuman |
+| Drums | Michael Keller |
+| French Horn | John Clark |
+| Harp | Lise Nadeau |
+| Keyboard | Lee Musiker, Myles Chase |
+| Percussion | James Saporito |
+| Reeds | Albert Regni, Bob Keller, Edward Zuhlke, John Winder |
+| Trombone | Keith O'Quinn |
+| Trumpet | Danny Cahn, Darryl Shaw, Robert Millikan |
+| Violin | Claudia Hafer Tondi, Deborah Wong, Janet Hill, Ron Oakland |
 | bass | Bill Sloat |
 | bass trombone | George Flynn |
 | cello | Ellen Westerman |
@@ -768,6 +1208,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Neil Simon |
+| Concert Master | Ron Oakland |
+| Conducted | Jack Everly |
+| Dance Arrangements | Mark Hummel |
+| Dance Captain | Cynthia Onrubia |
+| Lyrics | David Zippel |
+| Music | Marvin Hamlisch |
+| Musical Coordinator | Michael Keller |
+| Production Supervisor | Peter Lawrence |
+| Technical | Arthur P Siccardi, Pete Feller |
 | bookwriter | Neil Simon |
 | dance captain | Cynthia Onrubia |
 | production supervisor | Peter Lawrence |
@@ -816,12 +1266,9 @@ While attempting to cohabit as peacefully as possible, despite their differences
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

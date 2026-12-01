@@ -10,17 +10,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-08-05"
   opening: "1989-09-14"
   closing: "1990-02-25"
 counts:
-  previews: null
+  previews: 47
   performances: 188
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1989-09-14"
       end: "1990-02-25"
@@ -178,7 +178,79 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Sweeney Todd"
+      performer: "David Chaney"
+      person_id: "21612"
+      covers: null
+      start: null
+      end: null
+    - character: "Bird Seller; Jonas Fogg; Sweeney Todd"
+      performer: "R F Daley"
+      person_id: "90656"
+      covers: null
+      start: null
+      end: null
+    - character: "Anthony Hope; Pirelli; Tobias Ragg"
+      performer: "Franc D'Ambrosio"
+      person_id: "34506"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Turpin"
+      performer: "Tony Gilbert"
+      person_id: "105895"
+      covers: null
+      start: null
+      end: null
+    - character: "Beggar Woman"
+      performer: "Rebecca Judd"
+      person_id: "91875"
+      covers: null
+      start: null
+      end: null
+    - character: "Anthony Hope"
+      performer: "Ted Keegan"
+      person_id: "103228"
+      covers: null
+      start: null
+      end: null
+    - character: "Dora; Johanna"
+      performer: "Carol Logan"
+      person_id: "14768"
+      covers: null
+      start: null
+      end: null
+    - character: "Tobias Ragg"
+      performer: "David E Mallard"
+      person_id: "21689"
+      covers: null
+      start: null
+      end: null
+    - character: "Beggar Woman; Mrs. Lovett"
+      performer: "Annie McGreevey"
+      person_id: "6063"
+      covers: null
+      start: null
+      end: null
+    - character: "The Beadle"
+      performer: "Bill Nabel"
+      person_id: "11220"
+      covers: null
+      start: null
+      end: null
+    - character: "Beggar Woman; Johanna"
+      performer: "Sylvia Rhyne"
+      person_id: "102711"
+      covers: null
+      start: null
+      end: null
+    - character: "Pirelli; The Beadle"
+      performer: "David Vosburgh"
+      person_id: "22386"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -194,6 +266,14 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Jan Rosenberg"
+      person_id: "52429"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Andrew Cooke"
+      person_id: "pbp-andrewcooke"
     - department: "direction"
       role: "assistant director"
       name: "Frank Lombardi"
@@ -206,6 +286,30 @@ people:
       role: "director"
       name: "Susan H Schulman"
       person_id: "102102"
+    - department: "direction"
+      role: "Director"
+      name: "Susan H Schulman"
+      person_id: "102102"
+    - department: "direction"
+      role: "Original Broadway Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Lichtefeld"
+      person_id: "78900"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - department: "direction"
+      role: "Circle in the Square Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Circle in the Square Producing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "Beba Shamash"
@@ -234,10 +338,57 @@ people:
       role: "assistant lighting designer"
       name: "Steven Rust"
       person_id: "101703"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Morgan"
+      person_id: "51938"
+    - department: "design"
+      role: "Costume Design"
+      name: "Beba Shamash"
+      person_id: "8951"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Additional Wig Design"
+      name: "Linda Rice"
+      person_id: "67813"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Steven Perty"
+      person_id: "101697"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "James Kronzer"
+      person_id: "51764"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lawrence Edward Nussbaum"
+      person_id: "pbp-lawrenceedwardnussbaum"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Barbara Beccio"
+      person_id: "pbp-barbarabeccio"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Stephen L Bornstein"
+      person_id: "101318"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Steven Rust"
+      person_id: "101703"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Perry Cline"
@@ -248,12 +399,51 @@ people:
     - role: "production manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Production Stage Manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "Stage Manager"
+      name: "Trey Hunt"
+      person_id: "106155"
+    - role: "Production Stage Manager"
+      name: "Trey Hunt"
+      person_id: "106155"
+    - role: "Assistant Stage Manager"
+      name: "Elisabeth Farwell"
+      person_id: "pbp-elisabethfarwell"
   orchestra:
     - instrument: "keyboards"
       performer: "Steve Marzullo"
       person_id: "101550"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Andrew Cooke"
+      person_id: "pbp-andrewcooke"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Steve Marzullo"
+      person_id: "101550"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Sariva Goetz"
+      person_id: "98841"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael Brian"
+      person_id: "pbp-michaelbrian"
+      character: "Anthony Hope; Pirelli; Policeman; Tobias Ragg"
+    - role: "Replacement Performer"
+      name: "David Chaney"
+      person_id: "21612"
+      character: "Judge Turpin"
+    - role: "Replacement Performer"
+      name: "Rebecca Judd"
+      person_id: "91875"
+      character: "Mrs. Lovett; Mrs. Mooney"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-08-06"
@@ -492,11 +682,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -522,7 +709,7 @@ sources:
 
 # Sweeney Todd
 
-*Revival musical · opened 14 September 1989 at the Circle in the Square (Broadway), New York*
+*Revival musical · opened 14 September 1989 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -534,12 +721,13 @@ Sweeney Todd opened on Broadway in 1979 and in the West End in 1980. It won the 
 | Field | Value |
 | --- | --- |
 | Opened | 1989-09-14 |
-| Previewed from | — |
+| Previewed from | 1989-08-05 |
+| Previews | 47 |
 | Closed | 1990-02-25 |
 | Performances | 188 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -576,12 +764,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anthony Hope | Ted Keegan | Understudy/Swing |
+| Anthony Hope; Pirelli; Tobias Ragg | Franc D'Ambrosio | Understudy/Swing |
+| Beggar Woman | Rebecca Judd | Understudy/Swing |
+| Beggar Woman; Johanna | Sylvia Rhyne | Understudy/Swing |
+| Beggar Woman; Mrs. Lovett | Annie McGreevey | Understudy/Swing |
+| Bird Seller; Jonas Fogg; Sweeney Todd | R F Daley | Understudy/Swing |
+| Dora; Johanna | Carol Logan | Understudy/Swing |
+| Judge Turpin | Tony Gilbert | Understudy/Swing |
+| Pirelli; The Beadle | David Vosburgh | Understudy/Swing |
+| Sweeney Todd | David Chaney | Understudy/Swing |
+| The Beadle | Bill Nabel | Understudy/Swing |
+| Tobias Ragg | David E Mallard | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anthony Hope; Pirelli; Policeman; Tobias Ragg | Michael Brian | Replacement Performer |
+| Judge Turpin | David Chaney | Replacement Performer |
+| Mrs. Lovett; Mrs. Mooney | Rebecca Judd | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Andrew Cooke |
+| Assistant Musical Director | Jan Rosenberg |
 | assistant musical director | Jan Rosenberg |
 | lyricist | Stephen Sondheim |
 | musical director | David Krane |
@@ -590,6 +801,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Frank Lombardi |
+| Choreographer | Michael Lichtefeld |
+| Circle in the Square Artistic Director | Theodore Mann |
+| Circle in the Square Producing Director | Paul Libin |
+| Director | Susan H Schulman |
+| Original Broadway Director | Harold Prince |
 | assistant director | Frank Lombardi |
 | choreographer | Michael Lichtefeld |
 | director | Susan H Schulman |
@@ -598,6 +815,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Wig Design | Linda Rice |
+| Assistant Costume Design | Barbara Beccio, Stephen L Bornstein |
+| Assistant Lighting Design | Steven Rust |
+| Assistant Scenic Design | James Kronzer, Lawrence Edward Nussbaum, Steven Perty |
+| Costume Design | Beba Shamash |
+| Lighting Design | Mary Jo Dondlinger |
+| Scenic Design | James Morgan |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Stephen L Bornstein |
 | assistant lighting designer | Steven Rust |
 | assistant scenic designer | Steven Perty |
@@ -610,6 +835,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Circle in the Square Press Representative | Leo Stern |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
+| Company Manager | Susan Elrod |
+| Producer | Circle in the Square |
+| York Theatre Production Casting | Robert Strickstein |
 | advertising | The Golden Group |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | Leo Stern |
@@ -621,6 +853,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Elisabeth Farwell |
+| Production Manager | Wm. Hare |
+| Production Stage Manager | Perry Cline, Trey Hunt |
+| Stage Manager | Trey Hunt |
 | production manager | Hare |
 | production stage manager | Perry Cline |
 | stage manager | Trey Hunt |
@@ -629,12 +865,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Keyboards | Andrew Cooke, Sariva Goetz, Steve Marzullo |
 | keyboards | Steve Marzullo |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on a version of "Sweeney Todd" | Christopher Bond |
+| Book | Hugh Wheeler |
+| Book Adaptor | Christopher Bond |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Direction and Design | David Krane |
+| Originally Produced on Broadway | Charles Woodward, Martin Richards, Mary Lea Johnson, Richard Barr, Robert Fryer |
+| Originally Produced on Broadway in Association with | Dean Manos, Judy Manos |
+| Produced Off-Off Broadway | The York Theatre Company |
 | bookwriter | Hugh Wheeler |
 | source material (based on play) | Christopher Bond |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -679,12 +925,8 @@ The citizens of London, who act as a Greek chorus throughout the play, drop a bo
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

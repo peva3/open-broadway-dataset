@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-04-16"
   opening: "1983-05-11"
   closing: "1983-05-11"
 counts:
@@ -219,7 +219,129 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hotel Guest; Ice Skater"
+      performer: "Colleen Ashton"
+      person_id: "19345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Guest; Omaha Person"
+      performer: "Candy Cook"
+      person_id: "14143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Rich Man; Hotel Guest; Rink Attendant; Violinist"
+      performer: "James Fatta"
+      person_id: "51505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy; Harry; Hotel Guest"
+      performer: "Philip Mollet"
+      person_id: "89799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elaine"
+      performer: "Alyson Reed"
+      person_id: "4154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Cynthia's Double\"; Hotel Guest; Omaha Person"
+      performer: "Robin Stephens"
+      person_id: "95180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Harry's Double\"; Harry; Hotel Guest; Waiter"
+      performer: "Brian Sutherland"
+      person_id: "12961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry; Hotel Guest; Omaha Person"
+      performer: "Peter Wandel"
+      person_id: "89465"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Bebe"
+      performer: "Joanne Genelle"
+      person_id: "56125"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Mark LaManna"
+      person_id: "74695"
+      covers: null
+      start: null
+      end: null
+    - character: "Elaine"
+      performer: "Colleen Ashton"
+      person_id: "19345"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Aikens"
+      performer: "Don Chastain"
+      person_id: "23925"
+      covers: null
+      start: null
+      end: null
+    - character: "Shirley"
+      performer: "Candy Cook"
+      person_id: "14143"
+      covers: null
+      start: null
+      end: null
+    - character: "Cynthia Brookfield-Bailey"
+      performer: "Elizabeth Hubbard"
+      person_id: "29614"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Mueller"
+      performer: "Philip Mollet"
+      person_id: "89799"
+      covers: null
+      start: null
+      end: null
+    - character: "Contessa Carla Pirianno; Hester Boyle"
+      performer: "Linda Poser"
+      person_id: "67807"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Josef Winkler"
+      performer: "Reuben Singer"
+      person_id: "92294"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Castleton; Edward Dunlop; Heinrich Halloway"
+      performer: "Brian Sutherland"
+      person_id: "12961"
+      covers: null
+      start: null
+      end: null
+    - character: "Waiter"
+      performer: "Peter Wandel"
+      person_id: "89465"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -247,10 +369,38 @@ people:
       role: "musical director"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Musical Director"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Les Scott"
+      person_id: "66611"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Dance Music"
+      name: "Glen Kelly"
+      person_id: "40925"
     - department: "direction"
       role: "director"
       name: "Alan Jay Lerner"
       person_id: "1849"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Billy Wilson"
+      person_id: "11637"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Billy Wilson"
+      person_id: "11637"
     - department: "design"
       role: "scenic designer"
       name: "David Mitchell"
@@ -267,6 +417,26 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "John McClure"
+      person_id: "58098"
+    - department: "design"
+      role: "Hair Design"
+      name: "Joe Tubens"
+      person_id: "56528"
   producers:
     - role: "assistant to the producer"
       name: "Dwight Frye"
@@ -275,6 +445,21 @@ people:
       name: "James M Nederlander"
       person_id: "51839"
     - role: "associate producer"
+      name: "Paul N Temple"
+      person_id: "87866"
+    - role: "Producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Associate Producer"
       name: "Paul N Temple"
       person_id: "87866"
   crew:
@@ -287,6 +472,15 @@ people:
     - role: "stage manager"
       name: "Steven Adler"
       person_id: "101615"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Steven Adler"
+      person_id: "101615"
+    - role: "Assistant Stage Manager"
+      name: "Dianne Trulock"
+      person_id: "23429"
   orchestra: []
   replacements: []
 box_office:
@@ -318,11 +512,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -357,7 +549,8 @@ Dance a Little Closer is a musical with a book and lyrics by Alan Jay Lerner and
 | Field | Value |
 | --- | --- |
 | Opened | 1983-05-11 |
-| Previewed from | — |
+| Previewed from | 1983-04-16 |
+| Previews | unknown |
 | Closed | 1983-05-11 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -373,17 +566,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Cynthia's Double"; Hotel Guest; Omaha Person | Robin Stephens |
+| "Harry's Double"; Harry; Hotel Guest; Waiter | Brian Sutherland |
+| A Rich Man; Hotel Guest; Rink Attendant; Violinist | James Fatta |
 | Bebe | Cheryl Howard |
 | Bellboy | Philip Mollet |
+| Bellboy; Harry; Hotel Guest | Philip Mollet |
 | Captain Mueller | Noel Craig |
 | Charles Castleton | Brent Barrett |
 | Contessa Carla Pirianno | Elizabeth Hubbard |
 | Cynthia Brookfield-Bailey | Liz Robertson |
 | Dr. Josef Winkler | George Rose |
 | Edward Dunlop | Jeff Keller |
+| Elaine | Alyson Reed |
 | Elaine (The Delights) | Alyson Reed |
 | Harry Aikens | Len Cariou |
 | Harry's Double (Pas de deux) | Brian Sutherland |
+| Harry; Hotel Guest; Omaha Person | Peter Wandel |
 | Heinrich Halloway | Joseph Kolinski |
 | Hester Boyle | Joyce Worsley |
 | Hotel Guest | Candy Cook |
@@ -391,6 +590,8 @@ No pre-Broadway engagement recorded.
 | Hotel Guest | Linda Poser |
 | Hotel Guest | Mary Dale |
 | Hotel Guest | Peter Wandel |
+| Hotel Guest; Ice Skater | Colleen Ashton |
+| Hotel Guest; Omaha Person | Candy Cook |
 | Ice Skater | Colleen Ashton |
 | Johannes Hartog | Reuben Singer |
 | Omaha Person | Robin Stephens |
@@ -405,12 +606,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Mueller | Philip Mollet | Understudy/Swing |
+| Charles Castleton; Edward Dunlop; Heinrich Halloway | Brian Sutherland | Understudy/Swing |
+| Contessa Carla Pirianno; Hester Boyle | Linda Poser | Understudy/Swing |
+| Cynthia Brookfield-Bailey | Elizabeth Hubbard | Understudy/Swing |
+| Dr. Josef Winkler | Reuben Singer | Understudy/Swing |
+| Elaine | Colleen Ashton | Understudy/Swing |
+| Harry Aikens | Don Chastain | Understudy/Swing |
+| Shirley | Candy Cook | Understudy/Swing |
+| Swing | Mark LaManna | Understudy/Swing |
+| Swing; Bebe | Joanne Genelle | Understudy/Swing |
+| Waiter | Peter Wandel | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Les Scott |
+| Dance Music | Glen Kelly |
+| Music Orchestrations | Jonathan Tunick |
+| Musical Director | Peter Howard |
 | assistant conductor | Les Scott |
 | bookwriter/lyricist | Alan Jay Lerner |
 | composer | Charles Strouse |
@@ -422,12 +643,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Billy Wilson |
+| Director | Alan Jay Lerner |
+| Musical Staging | Billy Wilson |
 | director | Alan Jay Lerner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Hair Design | Joe Tubens |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | David Mitchell |
+| Sound Design | John McClure |
 | costume designer | Donald Brooks |
 | hair designer | Joe Tubens |
 | lighting designer | Thomas Skelton |
@@ -437,6 +666,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Paul N Temple |
+| Company Manager | Mitzi C Harder |
+| General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Frederick Brisson, James M Nederlander, Jerome Minskoff, The John F. Kennedy Center for the Performing Arts |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Dwight Frye |
 | associate producer | Paul N Temple |
@@ -450,6 +685,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dianne Trulock |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Steven Adler |
 | assistant stage manager | Dianne Trulock |
 | production stage manager | Alan Hall |
 | stage manager | Steven Adler |
@@ -462,6 +700,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on <i>Idiot's Delight</i> by | Robert E Sherwood |
+| Book | Alan Jay Lerner |
+| Dance Captain | Candy Cook |
+| Lyrics | Alan Jay Lerner |
+| Music | Charles Strouse |
+| Music Contractor | Barbara Strouse |
+| Photographer | Peter Cunningham |
+| Production Supervisor | Stone Widney |
+| Skating Coached and Staged | Blair Hammond |
+| Technical Supervisor | Jeremiah J Harris |
 | dance captain | Candy Cook |
 | music contractor | Barbara Strouse |
 | production photographer | Peter Cunningham |
@@ -487,8 +735,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -496,7 +743,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

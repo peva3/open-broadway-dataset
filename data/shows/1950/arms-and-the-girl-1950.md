@@ -359,6 +359,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Son of Liberty; Singer"
+      performer: "Andy Aprea"
+      person_id: "4855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abigail; Singer"
+      performer: "Mimi Cabanne"
+      person_id: "80170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew; Singer"
+      performer: "Joseph Caruso"
+      person_id: "59478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Lucius Curtis"
+      performer: "Clifford Dunstan"
+      person_id: "19072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben; Singer"
+      performer: "Sterling Hall"
+      person_id: "101451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betsy; Singer"
+      performer: "Joan Keenan"
+      person_id: "55943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Militiaman; Singer"
+      performer: "Peter Miceli"
+      person_id: "89336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummer"
+      performer: "Jerry Miller"
+      person_id: "pbp-jerrymiller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aide to General Curtis; Singer"
+      performer: "Dan O'Brien"
+      person_id: "20716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aide to General Curtis; Singer"
+      performer: "Robert Rippy"
+      person_id: "94737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant; Singer"
+      performer: "Norman Weise"
+      person_id: "85518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Son of Liberty"
+      performer: "Victor Young"
+      person_id: "107268"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -375,6 +459,18 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Conductor"
+      name: "Frederick Dvonch"
+      person_id: "36905"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Morton Gould"
+      person_id: "81934"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "direction"
       role: "choreographer"
       name: "Michael Kidd"
@@ -383,15 +479,40 @@ people:
       role: "director"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
     - department: "design"
       role: "scenic designer"
+      name: "Horace Armistead"
+      person_id: "47264"
+    - department: "design"
+      role: "Costume Design"
+      name: "Audré"
+      person_id: "pbp-audre"
+    - department: "design"
+      role: "Scenic Design"
       name: "Horace Armistead"
       person_id: "47264"
   producers:
     - role: "producer (in association with)"
       name: "Anthony Brady Farrell"
       person_id: "6133"
-  crew: []
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+  crew:
+    - role: "Stage Manager"
+      name: "John Cornell"
+      person_id: "57168"
+    - role: "Stage Manager"
+      name: "Herman Magidson"
+      person_id: "46818"
   orchestra: []
   replacements: []
 box_office:
@@ -429,7 +550,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -463,6 +583,7 @@ Arms and the Girl is a 1950 Broadway musical with a book by Herbert Fields, Doro
 | --- | --- |
 | Opened | 1950-02-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-05-27 |
 | Performances | 134 |
 | Intermissions | 1 |
@@ -479,8 +600,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Militiaman | Peter Miceli |
+| A Militiaman; Singer | Peter Miceli |
+| Abigail; Singer | Mimi Cabanne |
 | Aide to General Curtis | Dan O'Brien |
+| Aide to General Curtis; Singer | Dan O'Brien |
+| Aide to General Curtis; Singer | Robert Rippy |
 | Ben | Sterling Hall |
+| Ben; Singer | Sterling Hall |
+| Betsy; Singer | Joan Keenan |
 | Capt. Aaron Kirkland | Florenz Ames |
 | Col. Mortimer Sherwood | John Conte |
 | Comfort Kirkland | Lulu Belle Clarke |
@@ -500,13 +627,17 @@ No pre-Broadway engagement recorded.
 | Dancer | Peter Gennaro |
 | Dancer | Robert Josias |
 | David | Philip Rodd |
+| Drummer | Jerry Miller |
 | Franz | Georges Guétary |
 | General George Washington | Arthur Vinton |
 | General Lucius Curtis | Cliff Dunstan |
+| General Lucius Curtis | Clifford Dunstan |
 | Jo Kirkland | Nanette Fabray |
 | John | Paul Fitzpatrick |
+| Matthew; Singer | Joseph Caruso |
 | Prudence Kirkland | Eda Heinemann |
 | Sergeant | Norman Weise |
+| Sergeant; Singer | Norman Weise |
 | Singer | Bettina Thayer |
 | Singer | Victor Young |
 | Singer | William Thunhurst |
@@ -523,6 +654,8 @@ No pre-Broadway engagement recorded.
 | Singer | Patricia Rogers |
 | Singer | Robert Rippy |
 | Singer | Shirley Robbins |
+| Singer; Son of Liberty | Victor Young |
+| Son of Liberty; Singer | Andy Aprea |
 | Thad Jennings | Seth Arnold |
 | Town Crier | William J McCarthy |
 
@@ -532,10 +665,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Frederick Dvonch |
+| Orchestrations | Morton Gould, Philip J Lang |
 | composer | Morton Gould |
 | conductor | Frederick Dvonch |
 | orchestrator | Philip J Lang |
@@ -544,6 +683,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Kidd |
+| Director | Rouben Mamoulian |
 | choreographer | Michael Kidd |
 | director | Rouben Mamoulian |
 
@@ -551,17 +692,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Audré |
+| Scenic Design | Horace Armistead |
 | scenic designer | Horace Armistead |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer (in association with) | Anthony Brady Farrell |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Herman Magidson, John Cornell |
 
 ## Orchestra
 
@@ -571,6 +717,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play "The Pursuit of Happiness" | Armina Marshall |
+| Based on the play "The Pursuit of Happiness" by | Lawrence Langner |
+| Book | Dorothy Fields, Herbert Fields, Rouben Mamoulian |
+| Lyrics | Dorothy Fields |
+| Music | Morton Gould |
+| Produced In Association with | Anthony B Farrell |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | bookwriter | Rouben Mamoulian |
 | source material (based on play) | Armina Marshall |
 
@@ -595,7 +748,6 @@ During the American Revolution, an American revolutionary named Jo, who lives in
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

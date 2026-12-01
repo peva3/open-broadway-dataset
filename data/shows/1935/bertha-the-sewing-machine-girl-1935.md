@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-11-05"
-  closing: null
+  closing: "1935-11-16"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Fifth Avenue Theatre"
       city: "New York"
       start: "1935-11-05"
-      end: null
+      end: "1935-11-16"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hanna Williams"
+      performer: "Mary Galin"
+      person_id: "75794"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,12 +150,30 @@ people:
       role: "director (staging)"
       name: "George Damroth"
       person_id: "38570"
+    - department: "direction"
+      role: "Staging"
+      name: "George Damroth"
+      person_id: "38570"
     - department: "design"
       role: "costume designer"
       name: "Ilmar and Tames"
       person_id: "48146"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ilmar and Tames"
+      person_id: "48146"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ilmar and Tames"
+      person_id: "48146"
   producers:
     - role: "producer"
+      name: "Jack Stern"
+      person_id: "50682"
+    - role: "Producer"
+      name: "George Damroth"
+      person_id: "38570"
+    - role: "Producer"
       name: "Jack Stern"
       person_id: "50682"
   crew: []
@@ -186,7 +211,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -225,12 +249,13 @@ Bertha, the Sewing Machine Girl is a 1926 American drama film directed by Irving
 | --- | --- |
 | Opened | 1935-11-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-11-16 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fifth Avenue Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -243,6 +268,7 @@ No pre-Broadway engagement recorded.
 | Bertha Bascome | Evelyn Barrows |
 | Conrad Bascome | Otto Neff |
 | David Carter | George Sheldon |
+| Hanna Williams | Mary Galin |
 | Hannah Williams | Mary Galin |
 | Jane Pinch | Edna Gordon |
 | Jason Skinner | Theodore Tiller |
@@ -262,6 +288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -270,18 +300,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Damroth |
 | director (staging) | George Damroth |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ilmar and Tames |
+| Scenic Design | Ilmar and Tames |
 | costume designer | Ilmar and Tames |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George Damroth, Jack Stern |
 | producer | Jack Stern |
 
 ## Stage Crew
@@ -296,6 +330,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | George Damroth |
+| Writer | Charles Foster |
 | playwright | "iii" Charles Foster |
 
 ## Box Office
@@ -316,7 +352,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

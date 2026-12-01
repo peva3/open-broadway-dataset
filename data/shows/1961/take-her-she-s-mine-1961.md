@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-12-20"
   opening: "1961-12-21"
   closing: "1962-12-08"
 counts:
-  previews: null
+  previews: 2
   performances: 404
   intermissions: 0
 runtime_minutes: null
@@ -170,7 +170,69 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "1st Freshman"
+      performer: "Martin Huston"
+      person_id: "75279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Freshman; Airline Clerk"
+      performer: "Ron Welsh"
+      person_id: "95707"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anne Michaelson"
+      performer: "Judith Abbott"
+      person_id: "60666"
+      covers: null
+      start: null
+      end: null
+    - character: "Adele McDougall; Linda Lehman; Liz Michaelson"
+      performer: "Karen Black"
+      person_id: "61758"
+      covers: null
+      start: null
+      end: null
+    - character: "Emmett Whitmyer"
+      performer: "Martin Huston"
+      person_id: "75279"
+      covers: null
+      start: null
+      end: null
+    - character: "Mollie Michaelson"
+      performer: "Jean McClintock"
+      person_id: "53660"
+      covers: null
+      start: null
+      end: null
+    - character: "Alex Loomis"
+      performer: "Walter Moulder"
+      person_id: "109214"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Michaelson; Mr. Hibbetts; Mr. Whitmyer"
+      performer: "Nicholas Saunders"
+      person_id: "84612"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah Walker"
+      performer: "Susan Stein"
+      person_id: "102197"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Freshman; 2nd Freshman"
+      performer: "Ron Welsh"
+      person_id: "95707"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -182,6 +244,10 @@ people:
       role: "assistant to the director"
       name: "Judith Abbott"
       person_id: "60666"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -194,10 +260,29 @@ people:
       role: "costume designer"
       name: "Florence Klotz"
       person_id: "34110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Hair Design"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
   producers:
     - role: "producer"
       name: "Harold S Prince"
       person_id: "43416"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "stage manager"
       name: "Paul J Phillips"
@@ -205,8 +290,26 @@ people:
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Production Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Stage Manager"
+      name: "Paul Phillips"
+      person_id: "87907"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "George Linjeris"
+      person_id: "pbp-georgelinjeris"
+      character: "1st Freshman; Emmett Whitmyer"
+    - role: "Replacement Performer"
+      name: "Joanna Pettet"
+      person_id: "56100"
+      character: "Adele McDougall; Mollie Michaelson"
+    - role: "Replacement Performer"
+      name: "Nathaniel Smart"
+      person_id: "pbp-nathanielsmart"
+      character: "Alfred Greiffinger"
 box_office:
   source: null
   first_week: null
@@ -251,11 +354,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -292,7 +392,8 @@ In the film, a Californian lawyer happens to be an overprotective father to his 
 | Field | Value |
 | --- | --- |
 | Opened | 1961-12-21 |
-| Previewed from | — |
+| Previewed from | 1961-12-20 |
+| Previews | 2 |
 | Closed | 1962-12-08 |
 | Performances | 404 |
 | Intermissions | 0 |
@@ -308,8 +409,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Freshman | Martin Huston |
 | 1st Freshman | Marty Huston |
 | 2nd Freshman | Ron Welsh |
+| 2nd Freshman; Airline Clerk | Ron Welsh |
 | Adele McDougall | Jean McClintock |
 | Adele McDougall | Karen Black |
 | Alex Loomis | Richard Jordan |
@@ -333,7 +436,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Freshman; 2nd Freshman | Ron Welsh | Understudy/Swing |
+| Adele McDougall; Linda Lehman; Liz Michaelson | Karen Black | Understudy/Swing |
+| Alex Loomis | Walter Moulder | Understudy/Swing |
+| Anne Michaelson | Judith Abbott | Understudy/Swing |
+| Emmett Whitmyer | Martin Huston | Understudy/Swing |
+| Frank Michaelson; Mr. Hibbetts; Mr. Whitmyer | Nicholas Saunders | Understudy/Swing |
+| Mollie Michaelson | Jean McClintock | Understudy/Swing |
+| Sarah Walker | Susan Stein | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Freshman; Emmett Whitmyer | George Linjeris | Replacement Performer |
+| Adele McDougall; Mollie Michaelson | Joanna Pettet | Replacement Performer |
+| Alfred Greiffinger | Nathaniel Smart | Replacement Performer |
 
 ## Music
 
@@ -343,6 +463,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | assistant to the director | Judith Abbott |
 | director | George Abbott |
 
@@ -350,6 +471,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Hair Design | D Rusty Bonaccorso |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
 | costume designer | Florence Klotz |
 | hair designer | D Rusty Bonaccorso |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -358,6 +483,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant Press Representative | Mary Bryant |
+| General Manager | Carl Fisher |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Harold Prince |
 | advertising | Ingram Ash |
 | assistant press representative | Mary Bryant |
 | general manager | Carl Fisher |
@@ -368,6 +498,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ruth Mitchell |
+| Stage Manager | Paul Phillips |
 | production stage manager | Ruth Mitchell |
 | stage manager | Paul J Phillips |
 
@@ -379,6 +511,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henry Ephron, Phoebe Ephron |
 | playwright | Henry Ephron |
 | theatre owner / operator | David J Cogan |
 
@@ -406,14 +539,12 @@ Los Angeles attorney Frank Michaelson is overprotective concerning his teenage d
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1931-10-05"
       end: null
@@ -135,6 +135,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Don Chandler"
+      performer: "Walter Greaza"
+      person_id: "109081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Moran"
+      performer: "Samuel John Park"
+      person_id: "98360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete"
+      performer: "Royal C. Stout"
+      person_id: "pbp-royalcstout"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,7 +164,14 @@ people:
       role: "director (staging)"
       name: "Roy Walling"
       person_id: "96647"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Roy Walling"
+      person_id: "96647"
+  producers:
+    - role: "Producer"
+      name: "Roy Walling"
+      person_id: "96647"
   crew: []
   orchestra: []
   replacements: []
@@ -202,7 +230,7 @@ sources:
 
 # Enemy Within
 
-*Original play · opened 05 October 1931 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 05 October 1931 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -210,11 +238,12 @@ sources:
 | --- | --- |
 | Opened | 1931-10-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -227,16 +256,19 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Uncle" Wolfe | Arthur S Ross |
 | Don Candler | Walter N Greaza |
+| Don Chandler | Walter Greaza |
 | Edgar "Count" Muller | Herbert Ashton |
 | Frank Henderson | Lew Eckels |
 | Izzy Rabinowitz | Milton Wallace |
 | Jim Moran | Sam J Park |
+| Jim Moran | Samuel John Park |
 | Judge Gibbons | Benedict MacQuarrie |
 | Kenneth Mason | Edwin Whitner |
 | Leslie Van Ingen | Wilbur De Rouge |
 | Lily McNab | Eleanor Williams |
 | Nicoletti | Edward Colebrook |
 | Pete | C. Stout |
+| Pete | Royal C. Stout |
 | Qualino | Ricardo Bengali |
 | Regan | George MacQuarrie |
 | Selma Wolfe | Anne Forrest |
@@ -247,6 +279,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -255,6 +291,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Roy Walling |
 | director (staging) | Roy Walling |
 
 ## Design
@@ -263,7 +300,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Roy Walling |
 
 ## Stage Crew
 
@@ -277,6 +316,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lois Howell, Will Piper |
 | playwright | Will Piper |
 
 ## Box Office

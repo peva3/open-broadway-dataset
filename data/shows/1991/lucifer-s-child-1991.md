@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-03-26"
   opening: "1991-04-04"
   closing: "1991-04-27"
 counts:
-  previews: null
+  previews: 6
   performances: 28
   intermissions: 0
 runtime_minutes: null
@@ -45,8 +45,16 @@ people:
       role: "composer (incidental music)"
       name: "Charles Gross"
       person_id: "16376"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Charles Gross"
+      person_id: "16376"
     - department: "direction"
       role: "director"
+      name: "Tony Abatemarco"
+      person_id: "105830"
+    - department: "direction"
+      role: "Director"
       name: "Tony Abatemarco"
       person_id: "105830"
     - department: "design"
@@ -65,8 +73,27 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer"
+      name: "Ronald S Lee"
+      person_id: "95807"
+    - role: "Producer"
       name: "Ronald S Lee"
       person_id: "95807"
   crew:
@@ -76,6 +103,12 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Stage Manager"
+      name: "Jack Doulin"
+      person_id: "50205"
   orchestra: []
   replacements: []
 box_office:
@@ -150,7 +183,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -181,7 +213,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1991-04-04 |
-| Previewed from | — |
+| Previewed from | 1991-03-26 |
+| Previews | 6 |
 | Closed | 1991-04-27 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -205,22 +238,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Charles Gross |
 | composer (incidental music) | Charles Gross |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Tony Abatemarco |
 | director | Tony Abatemarco |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Pat Collins |
+| Scenic Design | Marjorie Kellogg |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Noel Taylor |
 | lighting designer | Pat Collins |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -230,6 +273,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Charlie Willard |
+| General Press Representative | David P Rothenberg |
+| Producer | Ronald S Lee |
 | company manager | Charlie Willard |
 | general press representative | David Rothenberg Associates |
 | producer | Ronald S Lee |
@@ -238,6 +284,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Patrick Horrigan |
+| Stage Manager | Jack Doulin |
 | production stage manager | Patrick Horrigan |
 | stage manager | Jack Doulin |
 
@@ -249,6 +297,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the writings by | Isak Dinesen |
+| Developed and First Performed at | Duke University |
+| Writer | William Luce |
 | playwright | William Luce |
 | theatre owner / operator | Irving Berlin |
 
@@ -289,7 +340,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

@@ -261,6 +261,195 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Miss Platt Selects Mate\" Performer; \"This Had Better Be Love\" Performer; \"Wish Me Luck\" Performer; Barbara; First Sister; Queen"
+      performer: "Nancy Andrews"
+      person_id: "83413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Girl Friend; Villager"
+      performer: "Eleanor Boleyn"
+      person_id: "28985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Men of the Water-Mark\" Performer; Assistant Director; Boy; Father"
+      performer: "Art Carroll"
+      person_id: "6781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moonbeam; Olivia; Second Sister"
+      performer: "Peggy Cass"
+      person_id: "88506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Men of the Water-Mark\" Performer; Cameraman; First Aide"
+      performer: "Nathaniel Frey"
+      person_id: "83963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daughter; Neighbor; The Girl; Theatregoer"
+      performer: "Helen Gallagher"
+      person_id: "45199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Pearl Hacker"
+      person_id: "88375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Men of the Water-Mark\" Performer; C.O.; Director; Muffins; Polonius; Theatregoer"
+      performer: "George Hall"
+      person_id: "38858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"American Primitive\" Dancer; \"Broadway Love Song\" Performer; Carita"
+      performer: "Pearl Lang"
+      person_id: "88388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"American Primitive\" Dancer; \"Mr. Brown, Miss Dupree\" Dancer; Croupier; Francesco; The Other Man"
+      performer: "David Lober"
+      person_id: "22000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"American Primitive\" Dancer; The Girl Friend; Villager"
+      performer: "Greb Lober"
+      person_id: "41866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Broadway Love Song\" Performer; \"Highbrow, Lowbrow\" Performer; Kerrigan; Mr. Brown; Newsboy in \"Cinderella\"; Skeets; Theatregoer"
+      performer: "Jonathan Lucas"
+      person_id: "59162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella; Girl; Jane; Miss Dupree; Miss Hilton; Ophelia"
+      performer: "Kyle MacDonnell"
+      person_id: "64271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carita's Sister; \"Mr. Brown, Miss Dupree\" Dancer"
+      performer: "Ilona Murai"
+      person_id: "48149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"American Primitive\" Dancer; Felipe; Laertes; The Man"
+      performer: "Daniel Nagrin"
+      person_id: "21019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Men of the Water-Mark\" Performer"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Men of the Water-Mark\" Performer; Papa; Prince; Second Aide; Trainer"
+      performer: "Louis Nye"
+      person_id: "69212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"American Primitive\" Performer; Mama; Stepmother"
+      performer: "Muriel O'Malley"
+      person_id: "82974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mr. Brown, Miss Dupree\" Dancer; Villager"
+      performer: "Richard Reed"
+      person_id: "93077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Highbrow, Lowbrow\" Performer; \"Men of the Water-Mark\" Performer; Malloy; Page; Pilgrim"
+      performer: "Larry Robbins"
+      person_id: "64783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mr. Brown, Miss Dupree\" Dancer; Villager"
+      performer: "George Reich"
+      person_id: "39303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"American Primitive\" Dancer; \"Mr. Brown, Miss Dupree\" Dancer; Villager"
+      performer: "Dorothy Scott"
+      person_id: "25385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"American Primitive\" Dancer; Newsboy in \"Disenchantment\"; Villager"
+      performer: "William Sumner"
+      person_id: "111558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Highbrow, Lowbrow\" Performer; \"This Had Better Be Love\" Performer; General; Hamlet; Old Gent"
+      performer: "Dick Sykes"
+      person_id: "23531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"American Primitive\" Dancer; \"Mr. Brown, Miss Dupree\" Dancer; Villager"
+      performer: "Beverly Tassoni"
+      person_id: "10967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"American Primitive\" Dancer; \"Mr. Brown, Miss Dupree\" Dancer; Villager"
+      performer: "Merritt Thompson"
+      person_id: "78300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"American Primitive\" Dancer; Villager"
+      performer: "Parker Wilson"
+      person_id: "86745"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -273,11 +462,38 @@ people:
       role: "dance music (ballet)"
       name: "Genevieve Pitot"
       person_id: "38123"
+    - department: "music"
+      role: "Musical Director"
+      name: "Antonio Morelli"
+      person_id: "pbp-antoniomorelli"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Antonio Morelli"
+      person_id: "pbp-antoniomorelli"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Kerr"
+      person_id: "109151"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Helen Tamiris"
+      person_id: "45632"
     - department: "design"
       role: "production designer"
       name: "John Robert Lloyd"
       person_id: "58444"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers:
+    - role: "Producer"
+      name: "George Hall"
+      person_id: "38858"
   crew: []
   orchestra: []
   replacements: []
@@ -311,7 +527,7 @@ awards:
     result: "won"
     recipient: "Helen Tamiris"
     recipient_type: "person"
-    person_id: null
+    person_id: "45632"
     productions:
       - "Touch and Go"
     production_ids:
@@ -360,6 +576,7 @@ sources:
 | --- | --- |
 | Opened | 1949-10-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-03-18 |
 | Performances | 176 |
 | Intermissions | 1 |
@@ -380,15 +597,40 @@ No pre-Broadway engagement recorded.
 | "American Primitive" Dancer | Dorothy Scott |
 | "American Primitive" Dancer | Greb Lober |
 | "American Primitive" Dancer | Parker Wilson |
+| "American Primitive" Dancer; "Broadway Love Song" Performer; Carita | Pearl Lang |
+| "American Primitive" Dancer; "Mr. Brown, Miss Dupree" Dancer; Croupier; Francesco; The Other Man | David Lober |
+| "American Primitive" Dancer; "Mr. Brown, Miss Dupree" Dancer; Villager | Beverly Tassoni |
+| "American Primitive" Dancer; "Mr. Brown, Miss Dupree" Dancer; Villager | Dorothy Scott |
+| "American Primitive" Dancer; "Mr. Brown, Miss Dupree" Dancer; Villager | Merritt Thompson |
+| "American Primitive" Dancer; Felipe; Laertes; The Man | Daniel Nagrin |
+| "American Primitive" Dancer; Newsboy in "Disenchantment"; Villager | William Sumner |
+| "American Primitive" Dancer; The Girl Friend; Villager | Greb Lober |
+| "American Primitive" Dancer; Villager | Parker Wilson |
+| "American Primitive" Performer; Mama; Stepmother | Muriel O'Malley |
+| "Broadway Love Song" Performer; "Highbrow, Lowbrow" Performer; Kerrigan; Mr. Brown; Newsboy in "Cinderella"; Skeets; Theatregoer | Jonathan Lucas |
+| "Highbrow, Lowbrow" Performer; "Men of the Water-Mark" Performer; Malloy; Page; Pilgrim | Larry Robbins |
+| "Highbrow, Lowbrow" Performer; "This Had Better Be Love" Performer; General; Hamlet; Old Gent | Dick Sykes |
+| "Men of the Water-Mark" Performer | Carl Nicholas |
 | "Men of the Water-Mark" Performer | George Hall |
+| "Men of the Water-Mark" Performer; Assistant Director; Boy; Father | Art Carroll |
+| "Men of the Water-Mark" Performer; C.O.; Director; Muffins; Polonius; Theatregoer | George Hall |
+| "Men of the Water-Mark" Performer; Cameraman; First Aide | Nathaniel Frey |
+| "Men of the Water-Mark" Performer; Papa; Prince; Second Aide; Trainer | Louis Nye |
+| "Miss Platt Selects Mate" Performer; "This Had Better Be Love" Performer; "Wish Me Luck" Performer; Barbara; First Sister; Queen | Nancy Andrews |
 | "Mr. Brown, Miss Dupree" Dancer | Ilona Murrai |
 | "Mr. Brown, Miss Dupree" Dancer | Mary Anthony |
+| "Mr. Brown, Miss Dupree" Dancer; Villager | George Reich |
+| "Mr. Brown, Miss Dupree" Dancer; Villager | Richard Reed |
 | "This Had Better Be Love" Performer | Dick Sykes |
 | Assistant Director | Art Carroll |
 | Carita | Pearl Lang |
+| Carita's Sister; "Mr. Brown, Miss Dupree" Dancer | Ilona Murai |
+| Cinderella; Girl; Jane; Miss Dupree; Miss Hilton; Ophelia | Kyle MacDonnell |
+| Daughter; Neighbor; The Girl; Theatregoer | Helen Gallagher |
 | First Sister | Nancy Andrews |
 | King | Ray Page |
 | Mama | Muriel O'Malley |
+| Moonbeam; Olivia; Second Sister | Peggy Cass |
 | Olivia | Peggy Cass |
 | Ophelia | Kyle MacDonnell |
 | Papa | Lewis Nye |
@@ -402,6 +644,8 @@ No pre-Broadway engagement recorded.
 | Singer | Beverly Purvin |
 | Singer | Arlyne Frank |
 | Singer | Lydia Fredericks |
+| Singer | Pearl Hacker |
+| The Girl Friend; Villager | Eleanor Boleyn |
 | The Man | Daniel Nagrin |
 | Theatregoer | Helen Gallagher |
 | Theatregoer | Jonathan Lucas |
@@ -415,26 +659,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Antonio Morelli |
+| Orchestrations | Don Walker |
+| Vocal Arrangements | Antonio Morelli |
 | composer | Genevieve Pitot |
 | dance music (ballet) | Genevieve Pitot |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Helen Tamiris |
+| Director | Walter Kerr |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Peggy Clark |
 | production designer | John Robert Lloyd |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George Hall |
 
 ## Stage Crew
 
@@ -448,6 +705,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Music | Genevieve Pitot |
+| Lyrics | Jean Kerr, Walter Kerr |
+| Music | Jay Gorney |
+| Presenter | George Abbott |
+| Production Design | John Robert Lloyd |
+| Sketches | Jean Kerr, Walter Kerr |
 | bookwriter | Walter Kerr |
 
 ## Box Office

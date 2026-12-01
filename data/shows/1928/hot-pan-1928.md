@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-15"
-  closing: null
+  closing: "1928-03-01"
 counts:
   previews: null
   performances: 19
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1928-02-15"
-      end: null
+      end: "1928-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Buttonhole\" Cloves; Guzman"
+      performer: "Charles Ashton"
+      person_id: "15910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Inche; Galen Hudgkins"
+      performer: "Harold Johnson"
+      person_id: "43330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man; Jonathan Mindmender; Roderigo"
+      performer: "Charles Stepanek"
+      person_id: "17006"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,8 +213,15 @@ people:
       role: "director (staging)"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Staging"
+      name: "James Light"
+      person_id: "51810"
   producers:
     - role: "producer"
+      name: "The Provincetown Players"
+      person_id: "103883"
+    - role: "Producer"
       name: "The Provincetown Players"
       person_id: "103883"
   crew: []
@@ -232,7 +260,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -262,12 +289,13 @@ sources:
 | --- | --- |
 | Opened | 1928-02-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-01 |
 | Performances | 19 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -279,9 +307,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Barefoot" Finnegan | Michael Gray |
 | "Buttonhole" Cloves | Charles Ashton |
+| "Buttonhole" Cloves; Guzman | Charles Ashton |
 | "Cargo" Casey | William Challee |
+| A Man; Jonathan Mindmender; Roderigo | Charles Stepanek |
 | Alonzo Goodball | Michael Lucy |
 | Andrew Inche | Harold Johnson |
+| Andrew Inche; Galen Hudgkins | Harold Johnson |
 | Anthony Maloney | Maxwell Sholes |
 | Don Armidio Herrera | Eduard Franz |
 | Elam Hallow | Charles P Thompson |
@@ -306,6 +337,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -314,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | James Light |
 | director (staging) | James Light |
 
 ## Design
@@ -324,6 +360,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Provincetown Players |
 | producer | The Provincetown Players |
 
 ## Stage Crew
@@ -338,6 +375,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Michael Swift |
 | playwright | Michael Swift |
 
 ## Box Office
@@ -358,7 +396,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

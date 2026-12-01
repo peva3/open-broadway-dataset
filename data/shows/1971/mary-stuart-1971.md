@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-10-30"
   opening: "1971-11-12"
   closing: "1971-12-18"
 counts:
-  previews: null
+  previews: 13
   performances: 44
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1971-11-12"
       end: "1971-12-18"
@@ -219,7 +219,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Serving Girl"
+      performer: "Caryll Coan"
+      person_id: "15224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Amius Paulet"
+      performer: "Robert Symonds"
+      person_id: "94863"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lord Burleigh"
+      performer: "Ray Fry"
+      person_id: "91512"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert Dudley"
+      performer: "Richard Greene"
+      person_id: "92777"
+      covers: null
+      start: null
+      end: null
+    - character: "Page; Sir Edward Mortimer"
+      performer: "Richard Kline"
+      person_id: "92881"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Stuart; Queen Elizabeth"
+      performer: "Frances Sternhagen"
+      person_id: "34832"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Andrew Melvil; Talbot"
+      performer: "Rey Stewart"
+      person_id: "92342"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -227,8 +271,16 @@ people:
       role: "composer (incidental music)"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "direction"
       role: "director"
+      name: "Jules Irving"
+      person_id: "60865"
+    - department: "direction"
+      role: "Director"
       name: "Jules Irving"
       person_id: "60865"
     - department: "design"
@@ -243,15 +295,36 @@ people:
       role: "costume designer"
       name: "Malcolm McCornick"
       person_id: "71776"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Malcolm McCornick"
+      person_id: "71776"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Gleason"
+      person_id: "51565"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
     - role: "stage manager"
+      name: "Craig Anderson"
+      person_id: "19949"
+    - role: "Production Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Stage Manager"
       name: "Craig Anderson"
       person_id: "19949"
   orchestra: []
@@ -285,12 +358,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -309,19 +379,20 @@ sources:
 
 # Mary Stuart
 
-*Revival play · opened 12 November 1971 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 12 November 1971 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1971-11-12 |
-| Previewed from | — |
+| Previewed from | 1971-10-30 |
+| Previews | 13 |
 | Closed | 1971-12-18 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -350,9 +421,11 @@ No pre-Broadway engagement recorded.
 | Page | Mark Woods |
 | Queen Elizabeth | Nancy Marchand |
 | Robert Dudley | Philip Bosco |
+| Serving Girl | Caryll Coan |
 | Serving Girl | Crickett Coan |
 | Sheriff of Northampton | Stuart Pankin |
 | Sir Amias Paulet | Robert Symonds |
+| Sir Amius Paulet | Robert Symonds |
 | Sir Andrew Melvil | Joseph Maher |
 | Sir Drue Drury | Seth Allen |
 | Sir Edward Mortimer | Robert Phalen |
@@ -364,24 +437,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lord Burleigh | Ray Fry | Understudy/Swing |
+| Mary Stuart; Queen Elizabeth | Frances Sternhagen | Understudy/Swing |
+| Page; Sir Edward Mortimer | Richard Kline | Understudy/Swing |
+| Robert Dudley | Richard Greene | Understudy/Swing |
+| Sir Andrew Melvil; Talbot | Rey Stewart | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jules Irving |
 | director | Jules Irving |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Malcolm McCornick |
+| Lighting Design | James Gleason |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Malcolm McCornick |
 | lighting designer | James Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -390,6 +478,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Sedgwick Clark, Susan Bloch, William Schelble |
+| Producer | Lincoln Center Theater |
 | press representative | William Schelble |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -397,6 +487,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Barbara Mae Phillips |
+| Stage Manager | Craig Anderson |
 | production stage manager | Barbara Mae Phillips |
 | stage manager | Craig Anderson |
 
@@ -408,6 +500,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Stephen Spender |
+| Writer | Friedrich Schiller |
 | playwright | Friedrich Schiller |
 
 ## Box Office
@@ -428,8 +522,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -437,7 +529,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

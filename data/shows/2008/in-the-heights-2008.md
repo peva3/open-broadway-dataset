@@ -10,12 +10,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-02-14"
   opening: "2008-03-09"
   closing: "2011-01-09"
 counts:
   previews: null
-  performances: 0
+  performances: 1184
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -220,7 +220,301 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lin Manuel Miranda"
+      person_id: "67693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kyle Beltran"
+      person_id: "64251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Noah Rivera"
+      person_id: "85062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Balderrama"
+      person_id: "78437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Seth Stewart"
+      person_id: "99353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Corbin Bleu"
+      person_id: "19721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Javier Muñoz"
+      person_id: "53223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bianca Marroquin"
+      person_id: "10992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Justina Machado"
+      person_id: "61609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gabrielle Ruiz"
+      person_id: "pbp-gabrielleruiz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Courtney Reed"
+      person_id: "19914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jon Rua"
+      person_id: "59062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Del Rio"
+      person_id: "pbp-daviddelrio"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shaun Taylor Corbett"
+      person_id: "99577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rick Negron"
+      person_id: "pbp-ricknegron"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Bolero"
+      person_id: "21149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordin Sparks"
+      person_id: "pbd-jordinsparks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Janet Dacal"
+      person_id: "52848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nina Lafarga"
+      person_id: "84945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Arielle Jacobs"
+      person_id: "pbp-ariellejacobs"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Jackson"
+      person_id: "18098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clifton Oliver"
+      person_id: "pbp-cliftonoliver"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Olga Merediz"
+      person_id: "85775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Blanca Camacho"
+      person_id: "11721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vanessa"
+      performer: "KO"
+      person_id: "pbp-ko"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marcy Harriell"
+      person_id: "72241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grafitti Pete"
+      performer: "Seth Stewart"
+      person_id: "99353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Will Wingfield"
+      person_id: "pbp-willwingfield"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bolero Singer [Recorded voice]; Ensemble"
+      performer: "Doreen Montalvo"
+      person_id: "24584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Piragua Guy"
+      performer: "Eliseo Roman"
+      person_id: "29450"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Grafitti Pete; Usnavi"
+      performer: "Michael Balderrama"
+      person_id: "78437"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Abuela Claudia; Camila; Daniela"
+      performer: "Blanca Camacho"
+      person_id: "11721"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Benny"
+      performer: "Rogelio Douglas Jr."
+      person_id: "95334"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Carla"
+      performer: "Stephanie Klemons"
+      person_id: "101147"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny; Usnavi"
+      performer: "Javier Muñoz"
+      person_id: "53223"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny; Usnavi"
+      performer: "Shaun Taylor Corbett"
+      person_id: "99577"
+      covers: null
+      start: null
+      end: null
+    - character: "Abuela Claudia; Camila; Daniela"
+      performer: "Doreen Montalvo"
+      person_id: "24584"
+      covers: null
+      start: null
+      end: null
+    - character: "Nina; Vanessa"
+      performer: "Janet Dacal"
+      person_id: "52848"
+      covers: null
+      start: null
+      end: null
+    - character: "Nina"
+      performer: "Nina Lafarga"
+      person_id: "84945"
+      covers: null
+      start: null
+      end: null
+    - character: "Carla; Nina; Vanessa"
+      performer: "Krysta Rodriguez"
+      person_id: "64196"
+      covers: null
+      start: null
+      end: null
+    - character: "Benny"
+      performer: "Joshua Henry"
+      person_id: "60359"
+      covers: null
+      start: null
+      end: null
+    - character: "Kevin; Piragua Guy"
+      performer: "Tony Chiroldes"
+      person_id: "105862"
+      covers: null
+      start: null
+      end: null
+    - character: "Kevin"
+      performer: "Eliseo Roman"
+      person_id: "29450"
+      covers: null
+      start: null
+      end: null
+    - character: "Grafitti Pete"
+      performer: "Rickey Tripp"
+      person_id: "93371"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -232,6 +526,30 @@ people:
       role: "composer"
       name: "Lin Manuel Miranda"
       person_id: "67693"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Conductor"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Zachary Dietz"
+      person_id: "pbp-zacharydietz"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Joseph Church"
+      person_id: "59488"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Bill Sherman"
+      person_id: "11274"
     - department: "direction"
       role: "choreographer"
       name: "Andy Blankenbuehler"
@@ -256,6 +574,34 @@ people:
       role: "director"
       name: "Thomas Kail"
       person_id: "104579"
+    - department: "direction"
+      role: "Director"
+      name: "Thomas Kail"
+      person_id: "104579"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Andy Blankenbuehler"
+      person_id: "4859"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Joey Dowling"
+      person_id: "56653"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Casey Hushion"
+      person_id: "15237"
+    - department: "direction"
+      role: "Latin Assistant Choreographer"
+      name: "Luis Salgado"
+      person_id: "70143"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Ron Piretti"
+      person_id: "95673"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Scott A Moore"
+      person_id: "98924"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -304,6 +650,58 @@ people:
       role: "associate sound designer"
       name: "Sten Severson"
       person_id: "101103"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Sten Severson"
+      person_id: "101103"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Hilary Noxon"
+      person_id: "46963"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Heather Dunbar"
+      person_id: "44852"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Caitlin Hunt"
+      person_id: "13975"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Greg Bloxham"
+      person_id: "41876"
   producers:
     - role: "associate producer"
       name: "Harold Newman"
@@ -311,6 +709,39 @@ people:
     - role: "producer"
       name: "Mike Skipper"
       person_id: "79641"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Jeffrey Seller"
+      person_id: "54348"
+    - role: "Producer"
+      name: "Jill Furman"
+      person_id: "pbp-jillfurman"
+    - role: "Producer"
+      name: "Sander Jacobs"
+      person_id: "pbp-sanderjacobs"
+    - role: "Producer"
+      name: "Robyn Goodman"
+      person_id: "pbp-robyngoodman"
+    - role: "Producer"
+      name: "Walter Grossman"
+      person_id: "pbp-waltergrossman"
+    - role: "Producer"
+      name: "Peter Fine"
+      person_id: "pbp-peterfine"
+    - role: "Producer"
+      name: "Sonny Everett"
+      person_id: "pbp-sonnyeverett"
+    - role: "Producer"
+      name: "Michael Skipper"
+      person_id: "79186"
+    - role: "Associate Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Associate Producer"
+      name: "Hal Newman"
+      person_id: "pbp-halnewman"
   crew:
     - role: "stage manager"
       name: "Amber Wedin"
@@ -321,6 +752,24 @@ people:
     - role: "assistant stage manager"
       name: "Heather Hogan"
       person_id: "44865"
+    - role: "Production Stage Manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Stage Manager"
+      name: "Amber White"
+      person_id: "pbp-amberwhite"
+    - role: "Assistant Stage Manager"
+      name: "Heather Hogan"
+      person_id: "44865"
+    - role: "Production Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Assistant Stage Manager"
+      name: "Michael T. Clarkston"
+      person_id: "pbp-michaeltclarkston"
   orchestra:
     - instrument: "keyboard 1"
       performer: "Alex Lacamoire"
@@ -374,7 +823,207 @@ people:
       performer: "Wilson Torres"
       person_id: "111900"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 1"
+      performer: "Alex Lacamoire"
+      person_id: "2509"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Zachary Dietz"
+      person_id: "pbp-zacharydietz"
+      chair: null
+    - instrument: "Bass"
+      performer: "Irio O'Farrill Jr."
+      person_id: "48605"
+      chair: null
+    - instrument: "Drums"
+      performer: "Andres Forero"
+      person_id: "4634"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Manny Moreira"
+      person_id: "71883"
+      chair: null
+    - instrument: "Keyboard Programming"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Raul Agraz"
+      person_id: "91443"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Wilson Torres"
+      person_id: "111900"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Doug Hinrichs"
+      person_id: "25585"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Kristy Norter"
+      person_id: "64192"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dave Richards"
+      person_id: "21441"
+      chair: null
+    - instrument: "Trombone 1"
+      performer: "Joe Fiedler"
+      person_id: "56315"
+      chair: null
+    - instrument: "Trombone 2"
+      performer: "Ryan Keberle"
+      person_id: "97538"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Joseph Church"
+      person_id: "59488"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Zachary Dietz"
+      person_id: "pbp-zacharydietz"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jennifer Locke"
+      person_id: "pbp-jenniferlocke"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Willis White"
+      person_id: "111815"
+      character: "Ensemble; Benny"
+    - role: "Replacement Performer"
+      name: "Dwayne Clark"
+      person_id: "25961"
+      character: "Ensemble; Benny"
+    - role: "Replacement Performer"
+      name: "Marcus Paul James"
+      person_id: "72233"
+      character: "Ensemble; Benny"
+    - role: "Replacement Performer"
+      name: "Gabrielle Ruiz"
+      person_id: "pbp-gabrielleruiz"
+      character: "Ensemble; Carla; Nina; Vanessa"
+    - role: "Replacement Performer"
+      name: "Rickey Tripp"
+      person_id: "93371"
+      character: "Ensemble; Graffiti Pete"
+    - role: "Replacement Performer"
+      name: "Danny Bolero"
+      person_id: "21149"
+      character: "Ensemble; Piragua Guy"
+    - role: "Replacement Performer"
+      name: "Tony Chiroldes"
+      person_id: "105862"
+      character: "Ensemble; Piragua Guy; Kevin; Piragua Guy"
+    - role: "Replacement Performer"
+      name: "Noah Rivera"
+      person_id: "85062"
+      character: "Ensemble; Sonny; Piragua Guy; Usnavi"
+    - role: "Replacement Performer"
+      name: "Marcos Santana"
+      person_id: "72215"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Sharona D'Ornellas"
+      person_id: "99562"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Antuan Magic Raimone"
+      person_id: "pbp-antuanmagicraimone"
+      character: "Ensemble; Swing; Grafitti Pete"
+    - role: "Replacement Performer"
+      name: "Ruben Flores"
+      person_id: "pbp-rubenflores"
+      character: "Ensemble; Swing; Kevin; Piragua Guy"
+    - role: "Replacement Performer"
+      name: "Alicia Taylor Tomasko"
+      person_id: "pbp-aliciataylortomasko"
+      character: "Ensemble; Swing; Nina; Vanessa"
+    - role: "Replacement Performer"
+      name: "Javier Muñoz"
+      person_id: "53223"
+      character: "Piragua Guy"
+    - role: "Replacement Performer"
+      name: "Shaun Taylor Corbett"
+      person_id: "99577"
+      character: "Piragua Guy; Usnavi"
+    - role: "Replacement Performer"
+      name: "Afra Hines"
+      person_id: "1255"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Joshua Henry"
+      person_id: "60359"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "José-Luis Lopez"
+      person_id: "pbp-joseluislopez"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kristina Fernandez"
+      person_id: "pbp-kristinafernandez"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michael Fielder"
+      person_id: "pbp-michaelfielder"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Noemi Del Rio"
+      person_id: "pbp-noemidelrio"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Blanca Camacho"
+      person_id: "11721"
+      character: "Swing; Abuela Claudia"
+    - role: "Replacement Performer"
+      name: "Elise Santora"
+      person_id: "29440"
+      character: "Swing; Abuela Claudia; Camila; Daniela"
+    - role: "Replacement Performer"
+      name: "Nancy Ticotin"
+      person_id: "83601"
+      character: "Swing; Abuela Claudia; Camila; Daniela"
+    - role: "Replacement Performer"
+      name: "Alejandra Reyes"
+      person_id: "2415"
+      character: "Swing; Carla"
+    - role: "Replacement Performer"
+      name: "Allison Thomas Lee"
+      person_id: "pbp-allisonthomaslee"
+      character: "Swing; Carla"
+    - role: "Replacement Performer"
+      name: "Daniel J Watts"
+      person_id: "20953"
+      character: "Swing; Graffiti Pete"
+    - role: "Replacement Performer"
+      name: "Michael Balderrama"
+      person_id: "78437"
+      character: "Swing; Graffiti Pete; Usnavi"
+    - role: "Replacement Performer"
+      name: "Sandy Alvarez"
+      person_id: "pbp-sandyalvarez"
+      character: "Swing; Sonny"
+    - role: "Replacement Performer"
+      name: "Seth Stewart"
+      person_id: "99353"
+      character: "Swing; Sonny; Usnavi; Graffiti Pete"
+    - role: "Replacement Performer"
+      name: "Jon Rua"
+      person_id: "59062"
+      character: "Swing; Sonny; Usnavi; Grafitti Pete"
+    - role: "Replacement Performer"
+      name: "Courtney Reed"
+      person_id: "19914"
+      character: "Vanessa; Nina"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-02-17"
@@ -1358,11 +2007,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1400,9 +2047,10 @@ After a 2005 tryout in Waterford, Connecticut and a 2007 Off-Broadway run, the s
 | Field | Value |
 | --- | --- |
 | Opened | 2008-03-09 |
-| Previewed from | — |
+| Previewed from | 2008-02-14 |
+| Previews | unknown |
 | Closed | 2011-01-09 |
-| Performances | unknown |
+| Performances | 1,184 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Richard Rodgers Theatre, New York |
@@ -1418,6 +2066,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Abuela Claudia | Olga Merediz |
 | Benny | Christopher Jackson |
+| Bolero Singer [Recorded voice]; Ensemble | Doreen Montalvo |
 | Camila | Priscilla Lopez |
 | Carla | Janet Dacal |
 | Daniela | Andrea Burns |
@@ -1433,7 +2082,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rickey Tripp |
 | Ensemble | Rosie Lani Fiedelman |
 | Ensemble | Shaun Taylor Corbett |
+| Ensemble; Piragua Guy | Eliseo Roman |
 | Graffiti Pete | Seth Stewart |
+| Grafitti Pete | Seth Stewart |
 | Kevin | Carlos Gomez |
 | Nina | Mandy Gonzalez |
 | Performer | Stephanie Klemons |
@@ -1441,19 +2092,103 @@ No pre-Broadway engagement recorded.
 | Performer | Michael Balderrama |
 | Performer | Rogelio Douglas Jr. |
 | Sonny | Robin de+Jesus |
+| Unnamed role | Bianca Marroquin |
+| Unnamed role | Blanca Camacho |
+| Unnamed role | Christopher Jackson |
+| Unnamed role | Corbin Bleu |
+| Unnamed role | Courtney Reed |
+| Unnamed role | Danny Bolero |
+| Unnamed role | Janet Dacal |
+| Unnamed role | Javier Muñoz |
+| Unnamed role | Jon Rua |
+| Unnamed role | Justina Machado |
+| Unnamed role | Kyle Beltran |
+| Unnamed role | Lin Manuel Miranda |
+| Unnamed role | Marcy Harriell |
+| Unnamed role | Michael Balderrama |
+| Unnamed role | Nina Lafarga |
+| Unnamed role | Noah Rivera |
+| Unnamed role | Olga Merediz |
+| Unnamed role | Seth Stewart |
+| Unnamed role | Shaun Taylor Corbett |
+| Unnamed role | Jordin Sparks |
+| Unnamed role | Arielle Jacobs |
+| Unnamed role | Clifton Oliver |
+| Unnamed role | David Del Rio |
+| Unnamed role | Gabrielle Ruiz |
+| Unnamed role | Rick Negron |
+| Unnamed role | Will Wingfield |
 | Usnavi | Lin Manuel Miranda |
 | Vanessa | Karen Olivo |
+| Vanessa | KO |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abuela Claudia; Camila; Daniela | Doreen Montalvo | Understudy/Swing |
+| Benny | Joshua Henry | Understudy/Swing |
+| Carla; Nina; Vanessa | Krysta Rodriguez | Understudy/Swing |
+| Grafitti Pete | Rickey Tripp | Understudy/Swing |
+| Kevin | Eliseo Roman | Understudy/Swing |
+| Kevin; Piragua Guy | Tony Chiroldes | Understudy/Swing |
+| Nina | Nina Lafarga | Understudy/Swing |
+| Nina; Vanessa | Janet Dacal | Understudy/Swing |
+| Sonny; Usnavi | Javier Muñoz | Understudy/Swing |
+| Sonny; Usnavi | Shaun Taylor Corbett | Understudy/Swing |
+| Swing; Abuela Claudia; Camila; Daniela | Blanca Camacho | Understudy/Swing |
+| Swing; Benny | Rogelio Douglas Jr. | Understudy/Swing |
+| Swing; Carla | Stephanie Klemons | Understudy/Swing |
+| Swing; Grafitti Pete; Usnavi | Michael Balderrama | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Jennifer Locke | Replacement Performer |
+| Ensemble; Benny | Willis White | Replacement Performer |
+| Ensemble; Benny | Dwayne Clark | Replacement Performer |
+| Ensemble; Benny | Marcus Paul James | Replacement Performer |
+| Ensemble; Carla; Nina; Vanessa | Gabrielle Ruiz | Replacement Performer |
+| Ensemble; Graffiti Pete | Rickey Tripp | Replacement Performer |
+| Ensemble; Piragua Guy | Danny Bolero | Replacement Performer |
+| Ensemble; Piragua Guy; Kevin; Piragua Guy | Tony Chiroldes | Replacement Performer |
+| Ensemble; Sonny; Piragua Guy; Usnavi | Noah Rivera | Replacement Performer |
+| Ensemble; Swing | Marcos Santana | Replacement Performer |
+| Ensemble; Swing | Sharona D'Ornellas | Replacement Performer |
+| Ensemble; Swing; Grafitti Pete | Antuan Magic Raimone | Replacement Performer |
+| Ensemble; Swing; Kevin; Piragua Guy | Ruben Flores | Replacement Performer |
+| Ensemble; Swing; Nina; Vanessa | Alicia Taylor Tomasko | Replacement Performer |
+| Piragua Guy | Javier Muñoz | Replacement Performer |
+| Piragua Guy; Usnavi | Shaun Taylor Corbett | Replacement Performer |
+| Swing | Afra Hines | Replacement Performer |
+| Swing | Joshua Henry | Replacement Performer |
+| Swing | José-Luis Lopez | Replacement Performer |
+| Swing | Kristina Fernandez | Replacement Performer |
+| Swing | Michael Fielder | Replacement Performer |
+| Swing | Noemi Del Rio | Replacement Performer |
+| Swing; Abuela Claudia | Blanca Camacho | Replacement Performer |
+| Swing; Abuela Claudia; Camila; Daniela | Elise Santora | Replacement Performer |
+| Swing; Abuela Claudia; Camila; Daniela | Nancy Ticotin | Replacement Performer |
+| Swing; Carla | Alejandra Reyes | Replacement Performer |
+| Swing; Carla | Allison Thomas Lee | Replacement Performer |
+| Swing; Graffiti Pete | Daniel J Watts | Replacement Performer |
+| Swing; Graffiti Pete; Usnavi | Michael Balderrama | Replacement Performer |
+| Swing; Sonny | Sandy Alvarez | Replacement Performer |
+| Swing; Sonny; Usnavi; Graffiti Pete | Seth Stewart | Replacement Performer |
+| Swing; Sonny; Usnavi; Grafitti Pete | Jon Rua | Replacement Performer |
+| Vanessa; Nina | Courtney Reed | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Joseph Church, Zachary Dietz |
+| Conductor | Alex Lacamoire |
+| Music Orchestrator | Alex Lacamoire, Bill Sherman |
+| Musical Director | Alex Lacamoire |
 | composer | Lin Manuel Miranda |
 | music arranger | Bill Sherman |
 
@@ -1461,6 +2196,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Casey Hushion |
+| Associate Choreographer | Joey Dowling |
+| Choreographer | Andy Blankenbuehler |
+| Director | Thomas Kail |
+| Director of Marketing | Scott A Moore |
+| Fight Director | Ron Piretti |
+| Latin Assistant Choreographer | Luis Salgado |
 | assistant director | Casey Hushion |
 | associate choreographer | Joey Dowling |
 | choreographer | Andy Blankenbuehler |
@@ -1472,6 +2214,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Caitlin Hunt |
+| Assistant Lighting Designer | Greg Bloxham |
+| Assistant Scenic Designer | Heather Dunbar, Hilary Noxon |
+| Associate Costume Designer | Michael Zecker |
+| Associate Lighting Designer | Mark T Simpson |
+| Associate Scenic Designer | Donyale Werle, Todd Potter |
+| Associate Sound Designer | Sten Severson |
+| Costume Design | Paul Tazewell |
+| Lighting Design | Howell Binkley |
+| Sound Design | ACME Sound Partners |
+| Wig Design | Charles G LaPointe |
 | assistant costume designer | Caitlin Hunt |
 | assistant lighting designer | Ryan O'Gara |
 | assistant scenic designer | Hilary Noxon |
@@ -1489,6 +2242,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Hal Newman, Ruth Hendel |
+| Casting | Telsey + Company |
+| Company Manager | Brig Berney |
+| General Manager | John S Corker, Lizbeth Cone |
+| General Press Representative | Barlow Hartman |
+| Press Representative | John Barlow, Matt Ross, Melissa Bixler, Michael Hartman, Wayne Wolfe |
+| Producer | Jeffrey Seller, Jill Furman, Kevin McCollum, Michael Skipper, Peter Fine, Robyn Goodman, Sander Jacobs, Sonny Everett, Walter Grossman |
 | advertising | Inc. Spotco |
 | associate producer | Harold Newman |
 | casting | Telsey + Company |
@@ -1502,6 +2263,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Heather Hogan, Michael T. Clarkston |
+| Production Stage Manager | Beverly Jenkins, J Philip Bassett |
+| Stage Manager | Amber White, Kenneth J McGee |
 | assistant stage manager | Heather Hogan |
 | production stage manager | Beverly Jenkins |
 | stage manager | Amber Wedin |
@@ -1510,6 +2274,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Irio O'Farrill Jr. |
+| Drums | Andres Forero |
+| Guitar | Manny Moreira |
+| Keyboard 1 | Alex Lacamoire, Zachary Dietz |
+| Keyboard 2 | Joseph Church, Zachary Dietz |
+| Keyboard Programming | Randy Cohen |
+| Lead Trumpet | Raul Agraz |
+| Percussion | Doug Hinrichs, Wilson Torres |
+| Reeds | Dave Richards, Kristy Norter |
+| Trombone 1 | Joe Fiedler |
+| Trombone 2 | Ryan Keberle |
+| Trumpet | Scott Wendholt, Trevor Neumann |
 | bass/fretless electric bass | Irio O'Farrill Jr. |
 | drums, latin/brazilian percussion | Andres Forero |
 | guitar, acoustic nylon/steel-string guitars | Manny Moreira |
@@ -1528,6 +2304,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Alejandra Reyes, Michael Fielder, Stephanie Klemons |
+| Book | Quiara Alegría Hudes |
+| Copyist | Emily Grishman Music Preparation |
+| Dance Captain | Alejandra Reyes, Michael Balderrama, Seth Stewart |
+| Fight Captain | Michael Balderrama |
+| Lyrics | Lin Manuel Miranda |
+| Music | Lin Manuel Miranda |
+| Music Arrangements | Alex Lacamoire, Bill Sherman |
+| Musical Coordinator | Michael Keller |
+| Original Concept | Lin Manuel Miranda |
+| Photographer | Joan Marcus |
+| Set Design | Anna Louizos |
+| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | assistant dance captain | Alejandra Reyes |
 | bookwriter | Quiara Alegría Hudes |
 | fight captain | Michael Balderrama |
@@ -1592,12 +2381,9 @@ Kevin and Camila host Nina, Benny, Usnavi, Vanessa, and Abuela Claudia for dinne
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

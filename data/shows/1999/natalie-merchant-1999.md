@@ -37,13 +37,31 @@ people:
       start: null
       end: null
       note: null
+    - character: "Vocalist/Pianist"
+      performer: "Natalie Merchant"
+      person_id: "83833"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Lighting Director"
+      name: "Jason Boyd"
+      person_id: "pbp-jasonboyd"
+    - department: "direction"
+      role: "Assistant Lighting Director"
+      name: "Megan Ingalls"
+      person_id: "pbp-meganingalls"
   producers: []
   crew:
     - role: "production manager"
+      name: "Stephen Nimmer"
+      person_id: "101356"
+    - role: "Production Manager"
       name: "Stephen Nimmer"
       person_id: "101356"
   orchestra:
@@ -66,6 +84,54 @@ people:
     - instrument: "bassist"
       performer: "Graham Maby"
       person_id: "41782"
+      chair: null
+    - instrument: "Bassist"
+      performer: "Graham Maby"
+      person_id: "41782"
+      chair: null
+    - instrument: "Guest Percussionist"
+      performer: "Vincius Cantuária"
+      person_id: "pbp-vinciuscantuaria"
+      chair: null
+    - instrument: "Guest Percussionist"
+      performer: "Paulo Braga"
+      person_id: "pbp-paulobraga"
+      chair: null
+    - instrument: "Guitarist"
+      performer: "Erik Della Penna"
+      person_id: "31337"
+      chair: null
+    - instrument: "Guitarist/Backing Vocalist"
+      performer: "Gabriel Gordon"
+      person_id: "37435"
+      chair: null
+    - instrument: "Keyboardist"
+      performer: "Elizabeth Steen"
+      person_id: "29760"
+      chair: null
+    - instrument: "Percussionist"
+      performer: "Doug Stringer"
+      person_id: "25614"
+      chair: null
+    - instrument: "Trumpeter"
+      performer: "Michael Leonhart"
+      person_id: "pbp-michaelleonhart"
+      chair: null
+    - instrument: "Guitar Tech"
+      performer: "Erik Porter"
+      person_id: "pbp-erikporter"
+      chair: null
+    - instrument: "Chairman Emeritus of the Nederlander Organization"
+      performer: "James M Nederlander"
+      person_id: "51839"
+      chair: null
+    - instrument: "Chairman of the Nederlander Organization"
+      performer: "James L Nederlander"
+      person_id: "51770"
+      chair: null
+    - instrument: "President of the Nederlander Organization"
+      performer: "Robert E. Nederlander"
+      person_id: "pbp-robertenederlander"
       chair: null
   replacements: []
 box_office:
@@ -128,6 +194,7 @@ sources:
 | --- | --- |
 | Opened | 1999-06-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1999-06-13 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -144,6 +211,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Vocalist, Pianist | Natalie Merchant |
+| Vocalist/Pianist | Natalie Merchant |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -151,13 +219,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Lighting Director | Megan Ingalls |
+| Lighting Director | Jason Boyd |
 
 ## Design
 
@@ -171,12 +246,24 @@ No producing and management credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Stephen Nimmer |
 | production manager | Stephen Nimmer |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bassist | Graham Maby |
+| Chairman Emeritus of the Nederlander Organization | James M Nederlander |
+| Chairman of the Nederlander Organization | James L Nederlander |
+| Guest Percussionist | Paulo Braga, Vincius Cantuária |
+| Guitar Tech | Erik Porter |
+| Guitarist | Erik Della Penna |
+| Guitarist/Backing Vocalist | Gabriel Gordon |
+| Keyboardist | Elizabeth Steen |
+| Percussionist | Doug Stringer |
+| President of the Nederlander Organization | Robert E. Nederlander |
+| Trumpeter | Michael Leonhart |
 | bassist | Graham Maby |
 | guitarist | Erik Della Penna |
 | guitarist, backing vocalist | Gabriel Gordon |
@@ -187,6 +274,17 @@ No producing and management credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Drum Tech | Joe Paul Slaby |
+| Drummer | Peter Yanowitz |
+| Guest Vocalist | Susan McKeown |
+| Lighting Tech | Tiffany McLane |
+| Manager | Gary Smith |
+| Monitor Engineer | Scott Scherban |
+| Presenter | The Nederlander Organization |
+| Saxophonist/Trombonist | David Ralicke |
+| Sound Engineer | George Cowan |
+| Sound Tech | Meegan Holmes |
+| Tour Manager | Dean Lawrence |
 | drummer | Peter Yanowitz |
 | saxophonist, trombonist | David Ralicke |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

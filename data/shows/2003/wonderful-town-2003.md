@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-11-05"
   opening: "2003-11-23"
   closing: "2005-01-30"
 counts:
@@ -254,7 +254,228 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Brooke Shields"
+      person_id: "13075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Hope Wills"
+      person_id: "pbp-jenniferhopewills"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Mardirosian"
+      person_id: "105500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ray Wills"
+      person_id: "91650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joyce Chittick"
+      person_id: "60497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kate Baldwin"
+      person_id: "61985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Associate Editor; Greenwich Villager; Policeman; Tour Guide"
+      performer: "Ken Barnett"
+      person_id: "63136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Clow"
+      person_id: "51338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Darrin Baker"
+      person_id: "21337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martha Hawley"
+      person_id: "75095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Toni diBuono"
+      person_id: "105822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager; Violet"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Associate Editor; Greenwich Villager; Policeman; Shore Patrolman; Strange Man"
+      performer: "Ray Wills"
+      person_id: "91650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager"
+      performer: "Joyce Chittick"
+      person_id: "60497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager"
+      performer: "Susan Derry"
+      person_id: "102066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet; Drunk; Greenwich Villager; Policeman"
+      performer: "David Eggers"
+      person_id: "21695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet; Greenwich Villager; Italian Waiter"
+      performer: "Rick Faugno"
+      person_id: "93319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager"
+      performer: "Tina Ou"
+      person_id: "105141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet; Greenwich Villager; Italian Chef; Policeman"
+      performer: "Vince Pesce"
+      person_id: "107385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet; Greenwich Villager; Kid"
+      performer: "Mark Price"
+      person_id: "74766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet; Drunk; Greenwich Villager; Policeman"
+      performer: "Devin Richards"
+      person_id: "23204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet; Greenwich Villager; Policeman"
+      performer: "JD Webster"
+      person_id: "49886"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Speedy Valenti"
+      performer: "Randy Donaldson"
+      person_id: "91360"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Stephanie Fredricks"
+      person_id: "101136"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Lisa A. Mayer"
+      person_id: "pbp-lisaamayer"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Officer Lonigan; Robert Baker; Wreck"
+      performer: "Matthew Shepard"
+      person_id: "76771"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Wade; Ruth Sherwood"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      covers: null
+      start: null
+      end: null
+    - character: "Eileen Sherwood"
+      performer: "Nancy Anderson"
+      person_id: "83412"
+      covers: null
+      start: null
+      end: null
+    - character: "Eileen Sherwood"
+      performer: "Susan Derry"
+      person_id: "102066"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Lippencott"
+      performer: "David Eggers"
+      person_id: "21695"
+      covers: null
+      start: null
+      end: null
+    - character: "Appopolous; Chick Clark"
+      performer: "Ray Wills"
+      person_id: "91650"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen"
+      performer: "Joyce Chittick"
+      person_id: "60497"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -274,6 +495,34 @@ people:
       role: "musical director"
       name: "Rob Fisher"
       person_id: "93597"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rob Fisher"
+      person_id: "93597"
+    - department: "music"
+      role: "Conductor"
+      name: "Rob Fisher"
+      person_id: "93597"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Conductor [at certain performances]"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Leslie Stifelman"
+      person_id: "66774"
+    - department: "music"
+      role: "Original Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Rob Fisher"
+      person_id: "93597"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Chase Brock"
@@ -290,6 +539,26 @@ people:
       role: "associate choreographer"
       name: "Vince Pesce"
       person_id: "107385"
+    - department: "direction"
+      role: "Director"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Vince Pesce"
+      person_id: "107385"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Chase Brock"
+      person_id: "17428"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -342,6 +611,70 @@ people:
       role: "associate costume designer"
       name: "Tracy Christensen"
       person_id: "106065"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Lewis Mead"
+      person_id: "67042"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Mick Smith"
+      person_id: "79474"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Sten Severson"
+      person_id: "101103"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Janine McCabe"
+      person_id: "53023"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Dennis Ballard"
+      person_id: "22999"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "James Milkey"
+      person_id: "51919"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ed McCarthy"
+      person_id: "26599"
   producers:
     - role: "executive producer"
       name: "Alecia Parker"
@@ -355,6 +688,18 @@ people:
     - role: "producer"
       name: "Roger Berlind"
       person_id: "95353"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Executive Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "Associate Producer"
+      name: "Daniel M Posener"
+      person_id: "20989"
   crew:
     - role: "stage manager"
       name: "Maximo Torres"
@@ -362,8 +707,172 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Stage Manager"
+      name: "Kimberly Russell"
+      person_id: "63860"
+    - role: "Stage Manager"
+      name: "Maximo Torres"
+      person_id: "77462"
+    - role: "Stage Manager"
+      name: "Valerie Lau Kee"
+      person_id: "106605"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Leslie Stifelman"
+      person_id: "66774"
+      chair: null
+    - instrument: "Bass"
+      performer: "Louis Bruno"
+      person_id: "69008"
+      chair: null
+    - instrument: "Cello"
+      performer: "Diane Barere"
+      person_id: "23341"
+      chair: null
+    - instrument: "Cello"
+      performer: "Lanny Paykin"
+      person_id: "64603"
+      chair: null
+    - instrument: "Drums & Percussion"
+      performer: "Dave Ratajczak"
+      person_id: "21438"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jack Gale"
+      person_id: "50255"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jason Jackson"
+      person_id: "53139"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dave Trigg"
+      person_id: "21456"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Gale"
+      person_id: "21752"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Ron Tooley"
+      person_id: "95702"
+      chair: null
+    - instrument: "Viola"
+      performer: "Jill Jaffe"
+      person_id: "55387"
+      chair: null
+    - instrument: "Viola"
+      performer: "Crystal Garner"
+      person_id: "20077"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lisa Matricardi"
+      person_id: "pbp-lisamatricardi"
+      chair: null
+    - instrument: "Violin"
+      performer: "Masako Yanagita"
+      person_id: "pbp-masakoyanagita"
+      chair: null
+    - instrument: "Violin"
+      performer: "Marilyn Reynolds"
+      person_id: "73871"
+      chair: null
+    - instrument: "Violin"
+      performer: "Christoph Franzgrote"
+      person_id: "pbp-christophfranzgrote"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rebekah Johnson"
+      person_id: "pbp-rebekahjohnson"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Lino Gomez"
+      person_id: "67887"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Fred DeChristofaro"
+      person_id: "pbp-freddechristofaro"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jeffrey Schecter"
+      person_id: "54345"
+      character: "Cadet; Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Dennis Stowe"
+      person_id: "23085"
+      character: "Drunk"
+    - role: "Replacement Performer"
+      name: "Carol Bentley"
+      person_id: "14673"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Carolyn Ockert Haythe"
+      person_id: "15052"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Alex Sanchez"
+      person_id: "2543"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "J Elaine Marcos"
+      person_id: "49394"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Laurie Williamson"
+      person_id: "65207"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Ashley Hull"
+      person_id: "7480"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Michael O'Donnell"
+      person_id: "79020"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Sarah Jane Everman"
+      person_id: "98742"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Sarah Jayne Jensen"
+      person_id: "98745"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Jordan Cable"
+      person_id: "pbp-jordancable"
+      character: "Italian Waiter"
+    - role: "Replacement Performer"
+      name: "Lee A Wilkins"
+      person_id: "65545"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Melissa Swender"
+      person_id: "pbp-melissaswender"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-11-09"
@@ -792,12 +1301,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -835,7 +1341,8 @@ After a pre-Broadway try-out at the Forrest Theatre in Philadelphia, Wonderful T
 | Field | Value |
 | --- | --- |
 | Opened | 2003-11-23 |
-| Previewed from | — |
+| Previewed from | 2003-11-05 |
+| Previews | unknown |
 | Closed | 2005-01-30 |
 | Performances | 497 |
 | Intermissions | 1 |
@@ -852,6 +1359,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Appopolous | David Margulies |
+| Associate Editor; Greenwich Villager; Policeman; Shore Patrolman; Strange Man | Ray Wills |
+| Associate Editor; Greenwich Villager; Policeman; Tour Guide | Ken Barnett |
+| Cadet; Drunk; Greenwich Villager; Policeman | David Eggers |
+| Cadet; Drunk; Greenwich Villager; Policeman | Devin Richards |
+| Cadet; Greenwich Villager; Italian Chef; Policeman | Vince Pesce |
+| Cadet; Greenwich Villager; Italian Waiter | Rick Faugno |
+| Cadet; Greenwich Villager; Kid | Mark Price |
+| Cadet; Greenwich Villager; Policeman | JD Webster |
 | Chick Clark | Michael McGrath |
 | Drunk | David Eggers |
 | Eileen Sherwood | Jennifer Westfeldt |
@@ -865,12 +1380,17 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Matthew Shepherd |
 | Ensemble/Other Roles | Randy Donaldson |
 | Frank Lippencott | Peter Benson |
+| Greenwich Villager | Susan Derry |
+| Greenwich Villager | Tina Ou |
 | Greenwich Villager | Devin Richards |
 | Greenwich Villager | Angela Robinson |
+| Greenwich Villager | Joyce Chittick |
 | Greenwich Villager | Linda Mugleston |
+| Greenwich Villager | Lorin Latarro |
 | Greenwich Villager | Ashley Hull |
 | Greenwich Villager | Megan Sikora |
 | Greenwich Villager | Rick Faugno |
+| Greenwich Villager; Violet | Linda Mugleston |
 | Helen | Nancy Anderson |
 | Italian Chef | Vince Pesce |
 | Kid | Mark Price |
@@ -882,18 +1402,65 @@ No pre-Broadway engagement recorded.
 | Robert Baker | Matthew Shepard |
 | Ruth Sherwood | Donna Murphy |
 | Speedy Valenti | Stanley Wayne Mathis |
+| Unnamed role | Tom Mardirosian |
+| Unnamed role | Toni diBuono |
+| Unnamed role | Brooke Shields |
+| Unnamed role | Darrin Baker |
+| Unnamed role | James Clow |
+| Unnamed role | Joyce Chittick |
+| Unnamed role | Kate Baldwin |
+| Unnamed role | Martha Hawley |
+| Unnamed role | Ray Wills |
+| Unnamed role | Jennifer Hope Wills |
 | Wreck | Raymond Jaramillo McLeod |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Appopolous; Chick Clark | Ray Wills | Understudy/Swing |
+| Eileen Sherwood | Susan Derry | Understudy/Swing |
+| Eileen Sherwood | Nancy Anderson | Understudy/Swing |
+| Frank Lippencott | David Eggers | Understudy/Swing |
+| Helen | Joyce Chittick | Understudy/Swing |
+| Mrs. Wade; Ruth Sherwood | Linda Mugleston | Understudy/Swing |
+| Swing | Stephanie Fredricks | Understudy/Swing |
+| Swing | Lisa A. Mayer | Understudy/Swing |
+| Swing; Officer Lonigan; Robert Baker; Wreck | Matthew Shepard | Understudy/Swing |
+| Swing; Speedy Valenti | Randy Donaldson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cadet; Greenwich Villager | Jeffrey Schecter | Replacement Performer |
+| Drunk | Dennis Stowe | Replacement Performer |
+| Greenwich Villager | Carol Bentley | Replacement Performer |
+| Greenwich Villager | Carolyn Ockert Haythe | Replacement Performer |
+| Greenwich Villager | Alex Sanchez | Replacement Performer |
+| Greenwich Villager | J Elaine Marcos | Replacement Performer |
+| Greenwich Villager | Laurie Williamson | Replacement Performer |
+| Greenwich Villager | Ashley Hull | Replacement Performer |
+| Greenwich Villager | Michael O'Donnell | Replacement Performer |
+| Greenwich Villager | Sarah Jane Everman | Replacement Performer |
+| Greenwich Villager | Sarah Jayne Jensen | Replacement Performer |
+| Italian Waiter | Jordan Cable | Replacement Performer |
+| Swing | Lee A Wilkins | Replacement Performer |
+| Swing | Melissa Swender | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Leslie Stifelman |
+| Associate Musical Director | Robert Berman |
+| Conductor | Rob Fisher |
+| Conductor [at certain performances] | Robert Berman |
+| Musical Director | Rob Fisher |
+| Original Orchestrations | Don Walker |
+| Vocal Arrangements | Rob Fisher |
 | associate conductor | Leslie Stifelman |
 | composer | Leonard Bernstein |
 | lyricist | Adolph Green |
@@ -903,6 +1470,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Marc Bruni |
+| Assistant to the Choreographer | Chase Brock |
+| Associate Choreographer | Vince Pesce |
+| Choreographer | Kathleen Marshall |
+| Director | Kathleen Marshall |
 | assistant director | Marc Bruni |
 | assistant to the choreographer | Chase Brock |
 | associate choreographer | Vince Pesce |
@@ -912,6 +1484,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Dennis Ballard, Janine McCabe |
+| Assistant Lighting Designer | Ed McCarthy, James Milkey |
+| Assistant Scenic Designer | Chad Owens |
+| Associate Costume Designer | Tracy Christensen |
+| Associate Lighting Designer | Mick Smith |
+| Associate Scenic Designer | Eric Renschler |
+| Associate Sound Designer | Sten Severson, Tony Smolenski IV |
+| Costume Design | Martin Pakledinaz |
+| Hair Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Lewis Mead |
 | assistant costume designer | Janine McCabe |
 | assistant lighting designer | James Milkey |
 | assistant scenic designer | Chad Owens |
@@ -930,6 +1515,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Daniel M Posener |
+| Casting | Jay Binder, Laura Stanczyk |
+| Company Manager | Bobby Driggers, Hilary Hamilton, Penelope Daulton |
+| Executive Producer | Alecia Parker |
+| General Manager | BJ Holt |
+| Press Associate | Glenna Freedman, Jim Mannino |
+| Press Representative | The Pete Sanders Group |
+| Producer | Barry &amp; Fran Weissler, Roger Berlind |
+| V.P. Worldwide Marketing | Scott A Moore |
+| Website/Internet Marketing | Late August Design |
 | advertising | Inc. Spotco |
 | associate producer | Daniel M Posener |
 | casting | Laura Stanczyk |
@@ -944,17 +1540,40 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Hanson |
+| Stage Manager | Kimberly Russell, Maximo Torres, Valerie Lau Kee |
 | production stage manager | Peter Hanson |
 | stage manager | Maximo Torres |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Louis Bruno |
+| Cello | Diane Barere, Lanny Paykin |
+| Drums & Percussion | Dave Ratajczak |
+| Piano | Leslie Stifelman |
+| Trombone | Jack Gale, Jack Schatz, Jason Jackson |
+| Trumpet | Dave Trigg, David Gale, Ron Tooley, Stu Satalof |
+| Viola | Crystal Garner, Jill Jaffe |
+| Violin | Christoph Franzgrote, Lisa Matricardi, Marilyn Reynolds, Masako Yanagita, Rebekah Johnson |
+| Woodwinds | Edward Salkin, Fred DeChristofaro, John Winder, Lino Gomez, Steven Kenyon |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on the play "My Sister Eileen" by | Jerome Chodorov, Joseph A Fields |
+| Based on the stories by | Ruth McKenney |
+| Book | Jerome Chodorov, Joseph A Fields |
+| Dance Captain | Vince Pesce |
+| In Association with | Allen Spivak, Clear Channel Entertainment, Edwin W Schloss, Harvey Weinstein, Larry Magid |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Leonard Bernstein |
+| Musical Coordinator | Seymour Red Press |
+| Photographer | Paul Kolnik |
+| Production Supervisor | Arthur P Siccardi |
+| Script Adaptation | David Ives |
 | bookwriter | Joseph A Fields |
 | moving light programmer | Josh Weitzman |
 | musical coordinator | "Red" Seymour Press |
@@ -1037,13 +1656,9 @@ In the local jail Eileen finds herself practically running the place, with Offic
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

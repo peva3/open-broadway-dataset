@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1969-03-21"
   opening: "1969-06-14"
   closing: "1969-06-14"
 counts:
-  previews: null
+  previews: 97
   performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1969-06-14"
       end: "1969-06-14"
@@ -101,8 +101,16 @@ people:
       role: "composer (incidental music)"
       name: "Joe Raposo"
       person_id: "56476"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Joe Raposo"
+      person_id: "56476"
     - department: "direction"
       role: "director"
+      name: "Jeremy Stevens"
+      person_id: "54756"
+    - department: "direction"
+      role: "Director"
       name: "Jeremy Stevens"
       person_id: "54756"
     - department: "design"
@@ -117,8 +125,23 @@ people:
       role: "costume designer"
       name: "Winn Morton"
       person_id: "111991"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Winn Morton"
+      person_id: "111991"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jay Moore"
+      person_id: "53326"
   producers:
     - role: "producer"
+      name: "Bernard M Weber"
+      person_id: "9642"
+    - role: "Producer"
       name: "Bernard M Weber"
       person_id: "9642"
   crew:
@@ -128,6 +151,12 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
   orchestra: []
   replacements: []
 box_office:
@@ -162,7 +191,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -186,7 +214,7 @@ sources:
 
 # A Teaspoon Every Four Hours
 
-*Original play · opened 14 June 1969 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 14 June 1969 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -198,12 +226,13 @@ The play became the subject of public attention once again in 2011, when the mus
 | Field | Value |
 | --- | --- |
 | Opened | 1969-06-14 |
-| Previewed from | — |
+| Previewed from | 1969-03-21 |
+| Previews | 97 |
 | Closed | 1969-06-14 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -230,22 +259,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Joe Raposo |
 | composer (incidental music) | Joe Raposo |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jeremy Stevens |
 | director | Jeremy Stevens |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Winn Morton |
+| Lighting Design | Jay Moore |
+| Scenic Design | Robert Randolph |
 | costume designer | Winn Morton |
 | lighting designer | Jay Moore |
 | scenic designer | Robert Randolph |
@@ -254,6 +292,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ellen Levene, Seymour Krawitz |
+| Producer | Bernard M Weber |
 | press representative | Ellen Levene |
 | producer | Bernard M Weber |
 
@@ -261,6 +301,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Leonard Auerbach |
 | production stage manager | Mortimer Halpern |
 | stage manager | Leonard Auerbach |
 
@@ -272,6 +314,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jackie Mason, Mike Mortman |
 | playwright | Mike Mortman |
 
 ## Box Office
@@ -292,7 +335,6 @@ Nat Weiss (played by Mason himself in the Broadway production) is a Jewish widow
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

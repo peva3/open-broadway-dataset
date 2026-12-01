@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-02-10"
-  closing: null
+  closing: "1931-06-06"
 counts:
   previews: null
   performances: 135
@@ -23,7 +23,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1931-02-10"
-      end: null
+      end: "1931-06-06"
       note: null
   pre_broadway:
     flagged: false
@@ -178,6 +178,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Georgia"
+      performer: "Hilda Forman"
+      person_id: "pbp-hildaforman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgiana"
+      performer: "Louise Forman"
+      person_id: "pbp-louiseforman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgette"
+      performer: "Maxine Forman"
+      person_id: "pbp-maxineforman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geraldine March"
+      performer: "Hariette Lake"
+      person_id: "pbp-hariettelake"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Booking Agent"
+      performer: "Al H Downing"
+      person_id: "1594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Jean Fursa"
+      person_id: "pbp-jeanfursa"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Florence Spink"
+      person_id: "34261"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -190,6 +239,14 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "choreographer"
       name: "Bobby Connolly"
@@ -198,6 +255,14 @@ people:
       role: "director"
       name: "Monty Woolley"
       person_id: "81761"
+    - department: "direction"
+      role: "Director"
+      name: "Monty Woolley"
+      person_id: "81761"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bobby Connolly"
+      person_id: "12262"
     - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
@@ -206,8 +271,22 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - role: "Producer"
+      name: "Frank Mandel"
+      person_id: "35716"
+    - role: "Producer"
       name: "Laurence Schwab"
       person_id: "65142"
   crew: []
@@ -245,7 +324,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -283,12 +361,13 @@ America's Sweetheart is a musical comedy with music by Richard Rodgers, lyrics b
 | --- | --- |
 | Opened | 1931-02-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-06 |
 | Performances | 135 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -299,12 +378,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Booking Agent | Al Downing |
+| A Booking Agent | Al H Downing |
 | A Policeman | O J Vanasse |
 | A Stenographer | Terry Carroll |
 | Denise Torel | Jeanne Aubert |
 | Dolores | Francetta Malloy |
 | Dorith | Dorothy Dare |
+| Georgette | Maxine Forman |
+| Georgia | Hilda Forman |
+| Georgiana | Louise Forman |
 | Geraldine March | Harriette Lake |
+| Geraldine March | Hariette Lake |
+| Girl | Florence Spink |
+| Girl | Jean Fursa |
 | Larry Pitkin | Gus Shy |
 | Lottie | Sue Moore |
 | Madge Farrell | Inez Courtney |
@@ -326,10 +412,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Goodman |
+| Orchestration | Robert Russell Bennett |
 | musical director | Alfred Goodman |
 | orchestrator | Robert Russell Bennett |
 
@@ -337,6 +429,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bobby Connolly |
+| Director | Monty Woolley |
 | choreographer | Bobby Connolly |
 | director | Monty Woolley |
 
@@ -344,6 +438,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Donald Oenslager |
 | costume designer | Charles Le Maire |
 | scenic designer | Donald Oenslager |
 
@@ -351,6 +447,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank Mandel, Laurence Schwab |
 | producer | Laurence Schwab |
 
 ## Stage Crew
@@ -365,6 +462,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Herbert Fields |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
+| Production Supervisor | Bobby Connolly |
 | bookwriter | Herbert Fields |
 
 ## Box Office
@@ -385,7 +486,6 @@ The show is a Hollywood satire, and is mainly set in Los Angeles but with some s
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

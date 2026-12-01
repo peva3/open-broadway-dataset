@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-10-20"
   opening: "1983-11-20"
   closing: "1983-12-03"
 counts:
-  previews: null
+  previews: 34
   performances: 17
   intermissions: 1
 runtime_minutes: null
@@ -275,7 +275,190 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Norma Jean / Marilyn Monroe"
+      performer: "Alyson Reed"
+      person_id: "4154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elda; Ensemble; Factory Girl; Louella"
+      performer: "Melissa Bailey"
+      person_id: "78087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acting Coach; Asistant Director; Ensemble"
+      performer: "Ty Crowley"
+      person_id: "106331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Director; Ensemble; Serviceman"
+      performer: "Gary Michael Davies"
+      person_id: "37791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Factory Girl; Hairdresser; Ramona"
+      performer: "Deborah Dotson"
+      person_id: "22677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Camera Man; Ensemble"
+      performer: "Ed Forsyth"
+      person_id: "26561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Jamie Haskins"
+      person_id: "52346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babs; Sis"
+      performer: "Lise Lang"
+      person_id: "68075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Factory Girl; Virginia"
+      performer: "Jodi Marzorati"
+      person_id: "56189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Pat"
+      performer: "Debi Monahan"
+      person_id: "22653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Designer; Ensemble"
+      performer: "Michael Rivera"
+      person_id: "79113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Strasberg"
+      performer: "Steve Shocket"
+      person_id: "101592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dottie; Ensemble; Factory Girl; Hedda"
+      performer: "Mary Testa"
+      person_id: "76296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coach; Companion; Ensemble; Factory Girl; Madge"
+      performer: "Dooba Wilkins"
+      person_id: "24511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Serviceman"
+      performer: "Mark Ziebell"
+      person_id: "74852"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Ivson Polk"
+      person_id: "49166"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Maryellen Scilla"
+      person_id: "76390"
+      covers: null
+      start: null
+      end: null
+    - character: "Photographer"
+      performer: "Andrew Charles"
+      person_id: "4674"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe DiMaggio"
+      performer: "Gary Michael Davies"
+      person_id: "37791"
+      covers: null
+      start: null
+      end: null
+    - character: "Destiny"
+      performer: "Deborah Dotson"
+      person_id: "22677"
+      covers: null
+      start: null
+      end: null
+    - character: "Sis"
+      performer: "Christine Gradl"
+      person_id: "17925"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Miller"
+      performer: "Mitchell Greenberg"
+      person_id: "81192"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Dougherty"
+      performer: "Jamie Haskins"
+      person_id: "52346"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Norma Jean"
+      performer: "Sarah E. Litzsinger"
+      person_id: "pbp-sarahelitzsinger"
+      covers: null
+      start: null
+      end: null
+    - character: "Norma Jean / Marilyn Monroe"
+      performer: "Marguerite Lowell"
+      person_id: "72978"
+      covers: null
+      start: null
+      end: null
+    - character: "Destiny"
+      performer: "Michael Rivera"
+      person_id: "79113"
+      covers: null
+      start: null
+      end: null
+    - character: "Agent; Studio Head"
+      performer: "Steve Shocket"
+      person_id: "101592"
+      covers: null
+      start: null
+      end: null
+    - character: "Destiny; Tommy"
+      performer: "Mark Ziebell"
+      person_id: "74852"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -295,6 +478,30 @@ people:
       role: "composer/lyricist"
       name: "Norman Thalheimer"
       person_id: "85504"
+    - department: "music"
+      role: "Musical Director"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Donald Rebic"
+      person_id: "24357"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Alan Leichtling"
+      person_id: "1863"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Steve Margoshes"
+      person_id: "101546"
     - department: "direction"
       role: "assistant director"
       name: "Greg Smith"
@@ -305,6 +512,22 @@ people:
       person_id: "63506"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Veda Jackson"
+      person_id: "106772"
+    - department: "direction"
+      role: "Director"
+      name: "Kenny Ortega"
+      person_id: "63506"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kenny Ortega"
+      person_id: "63506"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Greg Smith"
+      person_id: "41911"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Veda Jackson"
       person_id: "106772"
     - department: "design"
@@ -327,6 +550,34 @@ people:
       role: "scenic designer"
       name: "Tom H John"
       person_id: "105423"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom H John"
+      person_id: "105423"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marcia Madeira"
+      person_id: "72173"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Marilyn's Make-Up Design"
+      name: "Vince Bonelli"
+      person_id: "pbp-vincebonelli"
+    - department: "design"
+      role: "Marilyn's Wigs Maintained"
+      name: "Joseph Dal Corso"
+      person_id: "59522"
   producers:
     - role: "associate producer"
       name: "France Weiner"
@@ -343,6 +594,54 @@ people:
     - role: "producer"
       name: "Leo Rosenthal"
       person_id: "66136"
+    - role: "Producer"
+      name: "Malcolm Cooke"
+      person_id: "pbp-malcolmcooke"
+    - role: "Producer"
+      name: "William May"
+      person_id: "111137"
+    - role: "Producer"
+      name: "Dolores Quinton"
+      person_id: "pbp-doloresquinton"
+    - role: "Producer"
+      name: "James Kabler"
+      person_id: "pbp-jameskabler"
+    - role: "Producer"
+      name: "Joseph DioGuardi"
+      person_id: "pbp-josephdioguardi"
+    - role: "Producer"
+      name: "John Ricciardelli"
+      person_id: "pbp-johnricciardelli"
+    - role: "Producer"
+      name: "Arnold Bruck"
+      person_id: "pbp-arnoldbruck"
+    - role: "Producer"
+      name: "Tom Kaye"
+      person_id: "pbp-tomkaye"
+    - role: "Producer"
+      name: "Leo Rosenthal"
+      person_id: "66136"
+    - role: "Co-Producer"
+      name: "Harper Sibley"
+      person_id: "43500"
+    - role: "Co-Producer"
+      name: "June Curtis"
+      person_id: "61403"
+    - role: "Co-Producer"
+      name: "Renee Blau"
+      person_id: "pbp-reneeblau"
+    - role: "Associate Producer"
+      name: "Peter Duke"
+      person_id: "pbp-peterduke"
+    - role: "Associate Producer"
+      name: "Paul Faske"
+      person_id: "pbp-paulfaske"
+    - role: "Associate Producer"
+      name: "France Weiner"
+      person_id: "34519"
+    - role: "Consulting Producer"
+      name: "Janet Robinson"
+      person_id: "52937"
   crew:
     - role: "stage manager"
       name: "Arturo E Porazzi"
@@ -353,6 +652,15 @@ people:
     - role: "production stage manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Assistant Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
   orchestra: []
   replacements: []
 box_office:
@@ -384,12 +692,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -415,7 +720,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1983-11-20 |
-| Previewed from | — |
+| Previewed from | 1983-10-20 |
+| Previews | 34 |
 | Closed | 1983-12-03 |
 | Performances | 17 |
 | Intermissions | 1 |
@@ -432,13 +738,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Acting Coach | Ty Crowley |
+| Acting Coach; Asistant Director; Ensemble | Ty Crowley |
 | Agent | Mitchell Greenberg |
 | Arthur Miller | Will Gerard |
 | Babs | Lise Lang |
+| Babs; Sis | Lise Lang |
 | Camera Man | Ed Forsyth |
+| Camera Man; Ensemble | Ed Forsyth |
+| Coach; Companion; Ensemble; Factory Girl; Madge | Dooba Wilkins |
+| Designer; Ensemble | Michael Rivera |
 | Destiny | T A Stephens |
 | Destiny | Michael Kubala |
 | Destiny | Peggie Blue |
+| Director; Ensemble; Serviceman | Gary Michael Davies |
+| Dottie; Ensemble; Factory Girl; Hedda | Mary Testa |
+| Elda; Ensemble; Factory Girl; Louella | Melissa Bailey |
 | Ensemble | Christine Gradl |
 | Ensemble | Eileen Casey |
 | Ensemble | Gary Michael Davies |
@@ -449,16 +763,23 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mark Esposito |
 | Ensemble | Melissa Bailey |
 | Ensemble | Michael Rivera |
+| Ensemble; Factory Girl; Hairdresser; Ramona | Deborah Dotson |
+| Ensemble; Factory Girl; Virginia | Jodi Marzorati |
+| Ensemble; Pat | Debi Monahan |
+| Ensemble; Serviceman | Mark Ziebell |
+| Ensemble; Strasberg | Steve Shocket |
 | Factory Girl | Dooba Wilkins |
 | Factory Girl | Jodi Marzorati |
 | Hedda | Mary Testa |
 | Jim Dougherty | George Dvorsky |
 | Joe DiMaggio | Scott Bakula |
+| Norma Jean / Marilyn Monroe | Alyson Reed |
 | Norma Jean/Marilyn Monroe | Alyson Reed |
 | Pat | Debi Monahan |
 | Performer | Ivson Polk |
 | Performer | Maryellen Scilla |
 | Photographer | James Haskins |
+| Photographer | Jamie Haskins |
 | Ramona | Deborah Dotson |
 | Servicemen | Mark Ziebell |
 | Strasberg | Steve Shocket |
@@ -471,12 +792,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agent; Studio Head | Steve Shocket | Understudy/Swing |
+| Arthur Miller | Mitchell Greenberg | Understudy/Swing |
+| Destiny | Deborah Dotson | Understudy/Swing |
+| Destiny | Michael Rivera | Understudy/Swing |
+| Destiny; Tommy | Mark Ziebell | Understudy/Swing |
+| Jim Dougherty | Jamie Haskins | Understudy/Swing |
+| Joe DiMaggio | Gary Michael Davies | Understudy/Swing |
+| Norma Jean / Marilyn Monroe | Marguerite Lowell | Understudy/Swing |
+| Photographer | Andrew Charles | Understudy/Swing |
+| Sis | Christine Gradl | Understudy/Swing |
+| Swing | Ivson Polk | Understudy/Swing |
+| Swing | Maryellen Scilla | Understudy/Swing |
+| Young Norma Jean | Sarah E. Litzsinger | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Alan Leichtling, Donald Johnston |
+| Assistant Conductor | Donald Rebic |
+| Music Orchestrations | William David Brohn |
+| Musical Director | Steve Margoshes |
+| Musical Supervisor | Steve Margoshes |
 | assistant conductor | Donald Rebic |
 | composer/lyricist | Norman Thalheimer |
 | orchestrator | Bill Brohn |
@@ -486,6 +830,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Veda Jackson |
+| Assistant Director | Greg Smith |
+| Choreographer | Kenny Ortega |
+| Director | Kenny Ortega |
 | assistant choreographer | Veda Jackson |
 | assistant director | Greg Smith |
 | director/choreographer | Kenny Ortega |
@@ -494,6 +842,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Hair Design | Phyllis Della |
+| Lighting Design | Marcia Madeira |
+| Marilyn's Make-Up Design | Vince Bonelli |
+| Marilyn's Wigs Maintained | Joseph Dal Corso |
+| Scenic Design | Tom H John |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Joseph G Aulisi |
 | hair designer | Phyllis Della |
 | lighting designer | Marcia Madeira |
@@ -504,6 +859,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant Company Manager | Tom Santopietro |
+| Associate Producer | France Weiner, Paul Faske, Peter Duke |
+| Casting | Barry Moss, Julie Hughes |
+| Co-Producer | Harper Sibley, June Curtis, Renee Blau |
+| Company Manager | Jean Rocco |
+| Consulting Producer | Janet Robinson |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Shirley+Herz+Associates |
+| Juvenile Casting | Audrey Stier Adams |
+| Press Associate | Peter Cromarty, Sam Rudy |
+| Producer | Arnold Bruck, Dolores Quinton, James Kabler, John Ricciardelli, Joseph DioGuardi, Leo Rosenthal, Malcolm Cooke, Tom Kaye, William May |
 | advertising | Ash  LeDonne |
 | assistant company manager | Thomas P Santopietro |
 | associate producer | France Weiner |
@@ -521,6 +888,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sherry Cohen |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Arturo E Porazzi |
 | assistant stage manager | Sherry Cohen |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Arturo E Porazzi |
@@ -533,6 +903,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dance Arrangements | Ron Melrose |
+| Dance Arrangements | Donald Johnston |
+| Dance Captain | Ivson Polk |
+| Libretto | Patricia Michaels |
+| Lyrics | Beth Lawrence, Doug Frank, Gary Portnoy, Jeanne Napoli, Norman Thalheimer |
+| Music | Beth Lawrence, Doug Frank, Gary Portnoy, Jeanne Napoli, Norman Thalheimer |
+| Music Arrangements | Steve Margoshes |
+| Music Contractor | Seymour Red Press |
+| Photographer | Martha Swope |
+| Produced in Association with | Jerome Minskoff |
+| Promotions | Peter W. Duke Associates, Inc. |
+| Technical Supervisor | Jeremiah J Harris |
 | additional dance arrangements by | Ronald Melrose |
 | dance captain | Ivson Polk |
 | libretto | Patricia Michaels |
@@ -562,8 +944,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -571,7 +951,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

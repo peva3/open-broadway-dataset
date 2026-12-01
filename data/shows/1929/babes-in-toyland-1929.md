@@ -240,6 +240,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Uncle Barnaby"
+      performer: "William Balfour"
+      person_id: "110219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Tucker"
+      performer: "Evelyn Brown"
+      person_id: "32818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bo-Peep"
+      performer: "Margaret Byers"
+      person_id: "72324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fairy; Boy Blue"
+      performer: "Dean Dickens"
+      person_id: "22565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jill"
+      performer: "Wee Griffin"
+      person_id: "109639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Shaftoe; Gonzorgo; The Baby Bear"
+      performer: "Barry Lupino"
+      person_id: "8559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frances"
+      performer: "Frances Moore"
+      person_id: "34760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda"
+      performer: "Mona Moray"
+      person_id: "81615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adele"
+      performer: "Adele Savoye"
+      person_id: "1043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "Mary Thurman"
+      person_id: "76300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Dandy; Max"
+      performer: "Frank Yanelli"
+      person_id: "36114"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -256,7 +333,14 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+  producers:
+    - role: "Producer"
+      name: "Jolson Theatre Musical Comedy Company"
+      person_id: "pbp-jolsontheatremusicalcomedycompany"
   crew: []
   orchestra: []
   replacements: []
@@ -292,6 +376,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -338,6 +423,7 @@ Babes in Toyland (band), an American punk rock band
 | --- | --- |
 | Opened | 1929-12-23 |
 | Previewed from | 1929-12-23 |
+| Previews | unknown |
 | Closed | 1930-01-11 |
 | Performances | 32 |
 | Intermissions | 1 |
@@ -354,15 +440,24 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Dandy | Frank Yanelli |
+| 1st Dandy; Max | Frank Yanelli |
 | 2nd Dandy | Donald Catlin |
 | A Fairy | Dene Dickens |
+| A Fairy; Boy Blue | Dean Dickens |
+| Adele | Adele Savoye |
 | Alan | Frank Gallagher |
+| Bo-Peep | Margaret Byers |
 | Bobby Shaftoe | Barry Lupino |
+| Bobby Shaftoe; Gonzorgo; The Baby Bear | Barry Lupino |
 | Contrary Mary | Leotabel Lane |
 | Curly Locks | Martha Gale |
+| Frances | Frances Moore |
 | Grumio | Chester Herman |
+| Hilda | Mona Moray |
 | Inspector Marmaduke | WJ McCarthy |
+| Jack | Mary Thurman |
 | Jane | Betty Byron |
+| Jill | Wee Griffin |
 | Little Red Riding Hood | Ethel Lynne |
 | Miss Muffett | Helen Etheridge |
 | Performer | Adele Savoye |
@@ -383,12 +478,18 @@ No pre-Broadway engagement recorded.
 | The Master Toymaker | Dean Raymond |
 | The Widow Piper | Jayne Waterous |
 | Tom Tom | Marcella Swanson |
+| Tommy Tucker | Evelyn Brown |
+| Uncle Barnaby | William Balfour |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -401,6 +502,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
@@ -409,7 +511,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jolson Theatre Musical Comedy Company |
 
 ## Stage Crew
 
@@ -421,7 +525,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Glen MacDonough |
+| Music | Victor Herbert |
 
 ## Box Office
 
@@ -441,6 +548,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

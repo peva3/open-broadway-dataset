@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1958-04-03"
       end: "1959-01-17"
@@ -261,7 +261,97 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Arlene McKee; Kid in the Show"
+      performer: "Wana Allison"
+      person_id: "109385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl Jorgeson; Kid in the Show"
+      performer: "Elliott Gould"
+      person_id: "30074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Accompanist; Sideman"
+      performer: "Peter Howard"
+      person_id: "89231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joyce; Kid in the Show"
+      performer: "Kelly Leigh"
+      person_id: "63091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennifer Stevenson; Kid in the Show; Tatiana"
+      performer: "Jean Mattox"
+      person_id: "53656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Waiter"
+      performer: "Jack Naughton"
+      person_id: "50527"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Morty Krebs; Schatzie Harris"
+      performer: "Gordon B Clarke"
+      person_id: "41236"
+      covers: null
+      start: null
+      end: null
+    - character: "Rudy Lorraine"
+      performer: "Bill Heyer"
+      person_id: "11153"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Hackett"
+      performer: "Walter Klavun"
+      person_id: "109157"
+      covers: null
+      start: null
+      end: null
+    - character: "Frankie Jordan"
+      performer: "Eileen Letchworth"
+      person_id: "28771"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack Jordan"
+      performer: "Jack Manning"
+      person_id: "50461"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene Lovelle"
+      performer: "Virginia Martin"
+      person_id: "107955"
+      covers: null
+      start: null
+      end: null
+    - character: "Ted Snow"
+      performer: "Jack Naughton"
+      person_id: "50527"
+      covers: null
+      start: null
+      end: null
+    - character: "Boris Reshevsky"
+      performer: "Richard Tone"
+      person_id: "93204"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -273,10 +363,36 @@ people:
       role: "choreographer"
       name: "Matt Mattox"
       person_id: "76606"
+    - department: "direction"
+      role: "Director"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Assistant Designer to Oliver Smith"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Assistant Designer to Alvin Colt"
+      name: "Stanley Simmons"
+      person_id: "100957"
   producers:
     - role: "associate producer"
       name: "George Gilbert"
       person_id: "38784"
+    - role: "Producer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
   crew:
     - role: "stage manager"
       name: "Daniel S Broun"
@@ -287,8 +403,50 @@ people:
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
+      name: "Daniel Broun"
+      person_id: "20871"
+  orchestra:
+    - instrument: "At the pianos"
+      performer: "Colin Romoff"
+      person_id: "19336"
+      chair: null
+    - instrument: "At the pianos"
+      performer: "Peter Howard"
+      person_id: "89231"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Paula Wayne"
+      person_id: "88195"
+      character: "Cheryl Merrill"
+    - role: "Replacement Performer"
+      name: "Eddie Albert"
+      person_id: "26683"
+      character: "Jack Jordan"
+    - role: "Replacement Performer"
+      name: "Wana Allison"
+      person_id: "109385"
+      character: "Joyce"
+    - role: "Replacement Performer"
+      name: "Kelly Leigh"
+      person_id: "63091"
+      character: "June"
+    - role: "Replacement Performer"
+      name: "Hal England"
+      person_id: "42882"
+      character: "Photographer"
+    - role: "Replacement Performer"
+      name: "Lou Stein"
+      person_id: "pbp-loustein"
+      character: "Sideman"
+    - role: "Replacement Performer"
+      name: "Marcella Dodge"
+      person_id: "72109"
+      character: "Tatiana"
 box_office:
   source: null
   first_week: null
@@ -333,12 +491,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -363,7 +518,7 @@ sources:
 
 # Say, Darling
 
-*Original production · opened 03 April 1958 at the ANTA Washington Square Theatre, New York*
+*Original production · opened 03 April 1958 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -375,11 +530,12 @@ Say, Darling is a three-act comic play by Abe Burrows and Richard and Marian Bis
 | --- | --- |
 | Opened | 1958-04-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-01-17 |
 | Performances | 332 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -391,13 +547,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Accompanist | Peter Howard |
+| Accompanist; Sideman | Peter Howard |
 | Arlene McKee | Wana Allison |
+| Arlene McKee; Kid in the Show | Wana Allison |
 | Boris Reshevsky | Matt Mattox |
 | Charlie Williams | Robert Downing |
 | Cheryl Merrill | Virginia Martin |
+| Earl Jorgeson; Kid in the Show | Elliott Gould |
 | Frankie Jordan | Constance Ford |
 | Irene Lovelle | Vivian Blaine |
 | Jack Jordan | David Wayne |
+| Jennifer Stevenson; Kid in the Show; Tatiana | Jean Mattox |
+| Joyce; Kid in the Show | Kelly Leigh |
 | June | Eileen Letchworth |
 | Kid in the Show | Calvin von Reinhold |
 | Kid in the Show | Carolyn Morris |
@@ -412,6 +573,7 @@ No pre-Broadway engagement recorded.
 | Morty Krebs | Walter Klavun |
 | Mr. Schneider | Gordon B Clarke |
 | Photographer | Jack Naughton |
+| Photographer; Waiter | Jack Naughton |
 | Pilot Roy Peters | Jack Manning |
 | Rex Dexter | Mitchell Gregg |
 | Richard Hackett | Jerome Cowan |
@@ -428,7 +590,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Boris Reshevsky | Richard Tone | Understudy/Swing |
+| Frankie Jordan | Eileen Letchworth | Understudy/Swing |
+| Irene Lovelle | Virginia Martin | Understudy/Swing |
+| Jack Jordan | Jack Manning | Understudy/Swing |
+| Morty Krebs; Schatzie Harris | Gordon B Clarke | Understudy/Swing |
+| Richard Hackett | Walter Klavun | Understudy/Swing |
+| Rudy Lorraine | Bill Heyer | Understudy/Swing |
+| Ted Snow | Jack Naughton | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cheryl Merrill | Paula Wayne | Replacement Performer |
+| Jack Jordan | Eddie Albert | Replacement Performer |
+| Joyce | Wana Allison | Replacement Performer |
+| June | Kelly Leigh | Replacement Performer |
+| Photographer | Hal England | Replacement Performer |
+| Sideman | Lou Stein | Replacement Performer |
+| Tatiana | Marcella Dodge | Replacement Performer |
 
 ## Music
 
@@ -440,16 +623,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Abe Burrows |
 | choreographer | Matt Mattox |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Designer to Alvin Colt | Stanley Simmons |
+| Assistant Designer to Oliver Smith | Robert O'Hearn |
+| Costume Design | Alvin Colt |
+| Lighting Design | Peggy Clark |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Business Manager | Michael Goldreyer |
+| General Manager | Sylvia Herscher |
+| Press Representative | John L Toohey |
+| Producer | Jule Styne, Lester Osterman Jr. |
 | advertising | Lawrence Weiner |
 | associate producer | George Gilbert |
 | business manager | Michael Goldreyer |
@@ -460,18 +654,29 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Downing |
+| Stage Manager | Daniel Broun |
 | assistant stage manager | Michael Wettach |
 | production stage manager | Robert Downing |
 | stage manager | Daniel S Broun |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| At the pianos | Colin Romoff, Peter Howard |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on the best-selling novel | Richard Bissell |
+| Book | Abe Burrows, Marian Bissell, Richard Bissell |
+| Dance Arrangements | Peter Howard |
+| Dances | Matt Mattox |
+| Designed | Oliver Smith |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Jule Styne |
 | assistant to abe burrows | Evelyn Greene |
 | production | Oliver Smith |
 | source material (based on novel) | Richard Bissell |
@@ -502,14 +707,12 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

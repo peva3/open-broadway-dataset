@@ -13,8 +13,8 @@ dates:
   opening: "2015-09-27"
   closing: "2016-01-24"
 counts:
-  previews: null
-  performances: 0
+  previews: 23
+  performances: 135
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -219,7 +219,131 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Frau Bergmann; Fräulein Knuppeldick; Fräulein GroÃŸebüstenhalter"
+      performer: "Camryn Manheim"
+      person_id: "14112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herr Sonnenstich; Herr Rilow; Father Kaulbach; Doctor Von Brausepulver; Herr Gabor"
+      performer: "Patrick Page"
+      person_id: "87246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Headmaster Knochenbruch; Herr Stiefel; Father Kaulbach"
+      performer: "Russell Harvard"
+      person_id: "96958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Gabor; Frau Bessell; Frau Schmidt"
+      performer: "Marlee Matlin"
+      person_id: "74872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Wendla/Guitar/Piano"
+      performer: "Katie Boeck"
+      person_id: "62746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moritz"
+      performer: "Daniel N. Durant"
+      person_id: "pbp-danielndurant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melitta/Voice of Thea"
+      performer: "Lauren Luiz"
+      person_id: "65081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melchior"
+      performer: "Austin P. McKenzie"
+      person_id: "pbp-austinpmckenzie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Ernst/Piano"
+      performer: "Daniel David Stewart"
+      person_id: "20895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greta/Harp"
+      performer: "Alexandra Winter"
+      person_id: "2772"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Melchior; Hanschen; Georg; Otto"
+      performer: "Robert Ariza"
+      person_id: "93701"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Voice of Wendla/Guitar/Piano; Voice of Martha/Guitar; Greta/Harp"
+      performer: "Lizzy Cuesta"
+      person_id: "68201"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Voice of Moritz/Guitar; Voice of Otto/Bass; Voice of Ernst/Piano"
+      performer: "Van Hughes"
+      person_id: "106674"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Wendla; Martha; Thea"
+      performer: "Ren"
+      person_id: "92115"
+      covers: null
+      start: null
+      end: null
+    - character: "Moritz; Ernst"
+      performer: "Miles Barbee"
+      person_id: "79931"
+      covers: null
+      start: null
+      end: null
+    - character: "Ilse"
+      performer: "Lauren Luiz"
+      person_id: "65081"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna; Melitta/Voice of Thea"
+      performer: "Alexandra Winter"
+      person_id: "2772"
+      covers: null
+      start: null
+      end: null
+    - character: "The Adult Women"
+      performer: "Elizabeth Greene"
+      person_id: "29586"
+      covers: null
+      start: null
+      end: null
+    - character: "The Adult Men"
+      performer: "Daniel Marmion"
+      person_id: "20999"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -235,6 +359,22 @@ people:
       role: "lyricist"
       name: "Steven Sater"
       person_id: "101704"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jared Stein"
+      person_id: "53074"
+    - department: "music"
+      role: "Conductor"
+      name: "Sean Grandillo"
+      person_id: "99135"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Van Hughes"
+      person_id: "106674"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Duncan Sheik"
+      person_id: "25938"
     - department: "direction"
       role: "director"
       name: "Michael Arden"
@@ -243,6 +383,34 @@ people:
       role: "choreographer"
       name: "Spencer Liff"
       person_id: "100685"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Arden"
+      person_id: "78420"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Spencer Liff"
+      person_id: "100685"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Blake Silver"
+      person_id: "pbp-blakesilver"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Alexandria Wailes"
+      person_id: "2785"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Srda Vasiljevic"
+      person_id: "pbp-srdavasiljevic"
+    - department: "direction"
+      role: "Producer and Artistic Director, Deaf West Theatre)"
+      name: "David J. Kurs"
+      person_id: "pbp-davidjkurs"
+    - department: "direction"
+      role: "Founding Artistic Director, Deaf West Theatre"
+      name: "Ed Waterstreet"
+      person_id: "pbp-edwaterstreet"
     - department: "design"
       role: "lighting designer"
       name: "Ben Stanton"
@@ -263,6 +431,62 @@ people:
       role: "projection designer"
       name: "Lucy Mackinnon"
       person_id: "70034"
+    - department: "design"
+      role: "Scenic & Costume Design"
+      name: "Dane Laffrey"
+      person_id: "20838"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Projection Design"
+      name: "Lucy Mackinnon"
+      person_id: "70034"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gareth Owen"
+      person_id: "37598"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Carol F Doran"
+      person_id: "14715"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Ásta Bennie Hostetter"
+      person_id: "pbp-astabenniehostetter"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Rose Malone"
+      person_id: "pbp-rosemalone"
+    - department: "design"
+      role: "Second Assistant Lighting Designer"
+      name: "Annie Wiegand"
+      person_id: "pbp-anniewiegand"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Darwin"
+      person_id: "pbp-darwin"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Russell Godwin"
+      person_id: "pbp-russellgodwin"
+    - department: "design"
+      role: "Makeup Designer, Assistant Hair Designer"
+      name: "Emilia Martin"
+      person_id: "pbp-emiliamartin"
+    - department: "design"
+      role: "Vocal Designer"
+      name: "AnnMarie Milazzo"
+      person_id: "5475"
   producers:
     - role: "associate producer"
       name: "Alice Rix"
@@ -270,9 +494,87 @@ people:
     - role: "producer"
       name: "RD Theatricals"
       person_id: "90612"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "Cody Lassen"
+      person_id: "pbp-codylassen"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Carl Daikeler"
+      person_id: "pbp-carldaikeler"
+    - role: "Producer"
+      name: "Sandi Moran"
+      person_id: "pbp-sandimoran"
+    - role: "Producer"
+      name: "Chockstone Pictures"
+      person_id: "pbp-chockstonepictures"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "H. Richard Hopper"
+      person_id: "pbp-hrichardhopper"
+    - role: "Producer"
+      name: "Learytodd Productions"
+      person_id: "pbp-learytoddproductions"
+    - role: "Producer"
+      name: "R&amp;D Theatricals"
+      person_id: "pbp-rampdtheatricals"
+    - role: "Producer"
+      name: "Brian Cromwell Smith"
+      person_id: "12826"
+    - role: "Producer"
+      name: "Invisible Wall Productions"
+      person_id: "pbp-invisiblewallproductions"
+    - role: "Producer"
+      name: "Monica Horan Rosenthal"
+      person_id: "pbp-monicahoranrosenthal"
+    - role: "Associate Producer"
+      name: "Kayla Greenspan"
+      person_id: "62916"
+    - role: "Associate Producer"
+      name: "Alice Rix"
+      person_id: "3445"
+  crew:
+    - role: "Production Stage Manager"
+      name: "T.J. Kearney"
+      person_id: "pbp-tjkearney"
+    - role: "Stage Manager"
+      name: "David Sugarman"
+      person_id: "22327"
+    - role: "Assistant Stage Manager"
+      name: "Jennifer Wheeler Kahn"
+      person_id: "pbp-jenniferwheelerkahn"
+  orchestra:
+    - instrument: "Violin"
+      performer: "Christian Hebel"
+      person_id: "17822"
+      chair: null
+    - instrument: "Drums"
+      performer: "Marques Walls"
+      person_id: "pbp-marqueswalls"
+      chair: null
+    - instrument: "Viola"
+      performer: "Hiroko Taguchi"
+      person_id: "47090"
+      chair: null
+    - instrument: "Cello"
+      performer: "Alon Bisk"
+      person_id: "pbp-alonbisk"
+      chair: null
+    - instrument: "String Orchestrations"
+      performer: "Simon Hale"
+      person_id: "100284"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ren"
+      person_id: "92115"
+      character: "Otto"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-09-13"
@@ -446,12 +748,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -491,8 +789,9 @@ The success of the Broadway production has …
 | --- | --- |
 | Opened | 2015-09-27 |
 | Previewed from | 2015-09-08 |
+| Previews | 23 |
 | Closed | 2016-01-24 |
-| Performances | unknown |
+| Performances | 135 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Brooks Atkinson Theatre, New York |
@@ -508,14 +807,22 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anna | Ali Stroker |
 | Ernst | Joshua Castille |
+| Frau Bergmann; Fräulein Knuppeldick; Fräulein GroÃŸebüstenhalter | Camryn Manheim |
+| Frau Gabor; Frau Bessell; Frau Schmidt | Marlee Matlin |
 | Georg | Alex Wyse |
+| Greta/Harp | Alexandra Winter |
 | Hanschen | Andy Mientus |
 | Harp/Gretl | Alexandra Winter |
+| Headmaster Knochenbruch; Herr Stiefel; Father Kaulbach | Russell Harvard |
 | Heidi/Voice of Thea | Lauren Luiz |
+| Herr Sonnenstich; Herr Rilow; Father Kaulbach; Doctor Von Brausepulver; Herr Gabor | Patrick Page |
 | Ilse | Krysta Rodriguez |
 | Martha | Treshelle Edmond |
 | Melchior | Austin McKenzie |
+| Melchior | Austin P. McKenzie |
+| Melitta/Voice of Thea | Lauren Luiz |
 | Moritz | Daniel Durant |
+| Moritz | Daniel N. Durant |
 | Otto | Miles Barbee |
 | Swing | Van Hughes |
 | Swing | Daniel Marmion |
@@ -528,9 +835,11 @@ No pre-Broadway engagement recorded.
 | The Adult Women | Marlee Matlin |
 | Thea | Amelia Hensley |
 | Voice of Ernst | Daniel David Stewart |
+| Voice of Ernst/Piano | Daniel David Stewart |
 | Voice of Martha/Guitar | Kathryn Gallagher |
 | Voice of Moritz/Guitar | Alex Boniello |
 | Voice of Otto/Bass | Sean Grandillo |
+| Voice of Wendla/Guitar/Piano | Katie Boeck |
 | Voice of Wendla/Guitars, Piano | Katie Boeck |
 | Wendla | Sandra Mae Frank |
 
@@ -538,12 +847,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna; Melitta/Voice of Thea | Alexandra Winter | Understudy/Swing |
+| Ilse | Lauren Luiz | Understudy/Swing |
+| Moritz; Ernst | Miles Barbee | Understudy/Swing |
+| Swing; Melchior; Hanschen; Georg; Otto | Robert Ariza | Understudy/Swing |
+| Swing; Voice of Moritz/Guitar; Voice of Otto/Bass; Voice of Ernst/Piano | Van Hughes | Understudy/Swing |
+| Swing; Voice of Wendla/Guitar/Piano; Voice of Martha/Guitar; Greta/Harp | Lizzy Cuesta | Understudy/Swing |
+| Swing; Wendla; Martha; Thea | Ren | Understudy/Swing |
+| The Adult Men | Daniel Marmion | Understudy/Swing |
+| The Adult Women | Elizabeth Greene | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Otto | Ren | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Van Hughes |
+| Conductor | Sean Grandillo |
+| Musical Supervisor | Jared Stein |
+| Orchestrations | Duncan Sheik |
 | composer | Duncan Sheik |
 | lyricist | Steven Sater |
 | orchestrations | Duncan Sheik |
@@ -552,6 +881,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Srda Vasiljevic |
+| Associate Choreographer | Alexandria Wailes |
+| Associate Director | Blake Silver |
+| Choreographer | Spencer Liff |
+| Director | Michael Arden |
+| Founding Artistic Director, Deaf West Theatre | Ed Waterstreet |
+| Producer and Artistic Director, Deaf West Theatre) | David J. Kurs |
 | choreographer | Spencer Liff |
 | director | Michael Arden |
 
@@ -559,6 +895,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Rose Malone |
+| Assistant Projection Designer | Darwin |
+| Assistant Sound Designer | Russell Godwin |
+| Associate Costume Designer | Ásta Bennie Hostetter |
+| Associate Lighting Designer | Ken Elliott |
+| Associate Scenic Designer | Tim McMath |
+| Hair & Wig Design | Carol F Doran |
+| Lighting Design | Ben Stanton |
+| Makeup Designer, Assistant Hair Designer | Emilia Martin |
+| Projection Design | Lucy Mackinnon |
+| Scenic & Costume Design | Dane Laffrey |
+| Second Assistant Lighting Designer | Annie Wiegand |
+| Sound Design | Gareth Owen |
+| Vocal Designer | AnnMarie Milazzo |
 | hair and wig designer | Carol F Doran |
 | lighting designer | Ben Stanton |
 | projection designer | Lucy Mackinnon |
@@ -569,21 +919,57 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Laura Quintela |
+| Associate Producer | Alice Rix, Kayla Greenspan |
+| Company Manager | Kristin Stewart |
+| General Press Representative | Aperture Public Relations |
+| New York Casting | Craig Burns, Telsey + Company |
+| Original Casting | Beth Lipari, Bruce H Newberg |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
+| Producer | Brian Cromwell Smith, Caiola Productions, Carl Daikeler, Chockstone Pictures, Cody Lassen, H. Richard Hopper, Hunter Arnold, Invisible Wall Productions, Ken Davenport, Learytodd Productions, Monica Horan Rosenthal, R&amp;D Theatricals, Sandi Moran |
 | associate producer | Alice Rix |
 | producer | RD Theatricals |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jennifer Wheeler Kahn |
+| Production Stage Manager | T.J. Kearney |
+| Stage Manager | David Sugarman |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Cello | Alon Bisk |
+| Drums | Marques Walls |
+| String Orchestrations | Simon Hale |
+| Viola | Hiroko Taguchi |
+| Violin | Christian Hebel |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| ASL Captain | Elizabeth Greene |
+| ASL Consultant | Linda Bove |
+| ASL Master | Anthony Natale, Elizabeth Greene, Shoshannah Stern |
+| Based on the play by | Frank Wedekind |
+| Book | Steven Sater |
+| Co-Originating Theatre | Wallis Annenberg Center |
+| Dance Captain | Kathryn Gallagher |
+| Fight Captain | Daniel Marmion |
+| General Management | DTE Management, Ryan Conway |
+| Lyrics | Steven Sater |
+| Music | Duncan Sheik |
+| Music Contractor | Christian Hebel |
+| Music Coordinator | Christian Hebel |
+| Producing Theatre | Deaf West Theatre |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
+| US Sound Associate | Josh Liebert |
 | general management | DTE Management |
 | source material (based on play) | Frank Wedekind |
 
@@ -632,13 +1018,8 @@ Martha accidentally admits to her friends that her father abuses her physically 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

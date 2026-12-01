@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-08-23"
   opening: "1982-08-30"
   closing: "1982-10-02"
 counts:
-  previews: null
+  previews: 8
   performances: 40
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Oswald Alving"
+      performer: "John Bellucci"
+      person_id: "56885"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob Engstrand; Pastor Manders"
+      performer: "Tom Klunis"
+      person_id: "105471"
+      covers: null
+      start: null
+      end: null
+    - character: "Regina Engstrand"
+      performer: "Madeleine Potter"
+      person_id: "71271"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -96,6 +114,14 @@ people:
       person_id: "58233"
     - department: "direction"
       role: "casting director"
+      name: "Terry Fay"
+      person_id: "103537"
+    - department: "direction"
+      role: "Director"
+      name: "John Neville"
+      person_id: "58233"
+    - department: "direction"
+      role: "Casting Director"
       name: "Terry Fay"
       person_id: "103537"
     - department: "design"
@@ -110,8 +136,29 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kevin Rupnik"
+      person_id: "63709"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "CBS"
+      person_id: "pbp-cbs"
+    - role: "Producer"
       name: "James M Nederlander"
       person_id: "51839"
   crew:
@@ -121,6 +168,12 @@ people:
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
   orchestra: []
   replacements: []
 box_office:
@@ -152,11 +205,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -195,7 +245,8 @@ Ibsen disliked the English translator William Archer's use of the word "Ghosts" 
 | Field | Value |
 | --- | --- |
 | Opened | 1982-08-30 |
-| Previewed from | — |
+| Previewed from | 1982-08-23 |
+| Previews | 8 |
 | Closed | 1982-10-02 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -224,7 +275,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jacob Engstrand; Pastor Manders | Tom Klunis | Understudy/Swing |
+| Oswald Alving | John Bellucci | Understudy/Swing |
+| Regina Engstrand | Madeleine Potter | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -234,6 +293,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Terry Fay |
+| Director | John Neville |
 | casting director | Terry Fay |
 | director | John Neville |
 
@@ -241,6 +302,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Kevin Rupnik |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | scenic designer | Kevin Rupnik |
@@ -249,6 +313,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | DeLuise, Hirschman &amp; Holley |
+| Coordinator for CBS Broadcasting Group | Richard Horner |
+| General Manager | Alan Wasser |
+| General Press Representative | John Springer |
+| John F. Kennedy Center Press Representative | Tiki Davies |
+| Press Representative | Meg Gordean |
+| Producer | CBS, James M Nederlander, The John F. Kennedy Center for the Performing Arts |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | coordinator for cbs broadcasting group | Richard Horner |
 | general manager | Alan Wasser |
@@ -260,6 +331,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | John Handy |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
 
@@ -271,6 +344,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Arthur Kopit |
+| Produced for the John F. Kennedy Center | Ralph G. Allen, Roger L Stevens |
+| Production Coordinator | Chic Silber |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 | production coordinator | Chic Silber |
 | theatre owner / operator | The Messrs Nederlander |
@@ -293,8 +370,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -302,7 +377,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -101,16 +101,30 @@ people:
       role: "director (staging)"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
       name: "John Root"
       person_id: "58457"
   producers:
     - role: "producer"
       name: "A H Woods"
       person_id: "211"
+    - role: "Producer"
+      name: "A H Woods"
+      person_id: "211"
   crew:
     - role: "stage manager"
+      name: "Ronald T Hammond"
+      person_id: "95817"
+    - role: "Stage Manager"
       name: "Ronald T Hammond"
       person_id: "95817"
   orchestra: []
@@ -183,6 +197,7 @@ Nine Girls is a 1944 American mystery film directed by Leigh Jason from a screen
 | --- | --- |
 | Opened | 1943-01-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-01-16 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -214,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -222,18 +241,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Sam Merin |
+| Company Manager | John Tuerk |
+| Press Representative | Nat N Dorfman |
+| Producer | A H Woods |
 | associate press representative | Sam Merin |
 | company manager | John Tuerk |
 | press representative | Nat N Dorfman |
@@ -243,6 +268,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Ronald T Hammond |
 | stage manager | Ronald T Hammond |
 
 ## Orchestra
@@ -253,6 +279,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Bianca Stroock |
+| Writer | Wilfred H Pettitt |
 | costume supervisor | Bianca Stroock |
 | playwright | Wilfred H Pettitt |
 | theatre owner / operator | Select Operating Corporation |

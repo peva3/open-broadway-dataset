@@ -13,7 +13,7 @@ dates:
   opening: "1969-03-04"
   closing: "1969-03-08"
 counts:
-  previews: null
+  previews: 17
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -142,12 +142,148 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Miss Sullivan"
+      performer: "Mildred Clinton"
+      person_id: "79728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolores Gonzales"
+      performer: "Miriam Colon"
+      person_id: "80382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlton Devereaux"
+      performer: "Lawrence Cook"
+      person_id: "65273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Officer"
+      performer: "George Guidall"
+      person_id: "38825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Belknap"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnie Erickson"
+      performer: "Daniel Keyes"
+      person_id: "20968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Colvin"
+      performer: "John McCurry"
+      person_id: "58106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Devereaux"
+      performer: "Claudia McNeil"
+      person_id: "18851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joshua Chibuchnick"
+      performer: "Donnie Melvin"
+      person_id: "24496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Axman"
+      performer: "James Patterson"
+      person_id: "52018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Rosen"
+      performer: "Nancy R Pollock"
+      person_id: "83572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus Haber"
+      performer: "Sammy Smith"
+      person_id: "98286"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Rosen"
+      performer: "Mildred Clinton"
+      person_id: "79728"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolores Gonzales"
+      performer: "Irene De Bari"
+      person_id: "48426"
+      covers: null
+      start: null
+      end: null
+    - character: "Joshua Chibuchnick"
+      performer: "Lee Franklin"
+      person_id: "65611"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Axman"
+      performer: "George Guidall"
+      person_id: "38825"
+      covers: null
+      start: null
+      end: null
+    - character: "Sergeant Colvin"
+      performer: "Lloyd Hollar"
+      person_id: "68236"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlton Devereaux"
+      performer: "John McCurry"
+      person_id: "58106"
+      covers: null
+      start: null
+      end: null
+    - character: "Arnie Erickson; Gus Haber; Judge Belknap"
+      performer: "Ralph Stantley"
+      person_id: "91190"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Devereaux"
+      performer: "Alyce Webb"
+      person_id: "4137"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Director"
       name: "Stephen Porter"
       person_id: "101373"
     - department: "design"
@@ -158,6 +294,18 @@ people:
       role: "costume designer"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
   producers:
     - role: "producer (by arrangement with)"
       name: "Bella Productions"
@@ -165,10 +313,19 @@ people:
     - role: "producer"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
   crew:
     - role: "production stage manager"
       name: "Ben D Kranz"
       person_id: "9162"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "Stage Manager"
+      name: "Alfred Hinckley"
+      person_id: "2970"
   orchestra: []
   replacements: []
 box_office:
@@ -200,12 +357,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -232,6 +387,7 @@ sources:
 | --- | --- |
 | Opened | 1969-03-04 |
 | Previewed from | — |
+| Previews | 17 |
 | Closed | 1969-03-08 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -247,6 +403,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Arnie Erickson | Daniel Keyes |
+| Carlton Devereaux | Lawrence Cook |
+| Dolores Gonzales | Miriam Colon |
+| Gus Haber | Sammy Smith |
+| Harold Axman | James Patterson |
+| Joshua Chibuchnick | Donnie Melvin |
+| Judge Belknap | Barnard Hughes |
+| Miss Sullivan | Mildred Clinton |
+| Mrs. Devereaux | Claudia McNeil |
+| Mrs. Rosen | Nancy R Pollock |
 | Performer | Claudia McNeil |
 | Performer | Daniel Keyes |
 | Performer | Donnie Melvin |
@@ -263,12 +429,27 @@ No pre-Broadway engagement recorded.
 | Performer | Barnard Hughes |
 | Performer | Ralph Stanley |
 | Performer | Sammy Smith |
+| Police Officer | George Guidall |
+| Sergeant Colvin | John McCurry |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arnie Erickson; Gus Haber; Judge Belknap | Ralph Stantley | Understudy/Swing |
+| Carlton Devereaux | John McCurry | Understudy/Swing |
+| Dolores Gonzales | Irene De Bari | Understudy/Swing |
+| Harold Axman | George Guidall | Understudy/Swing |
+| Joshua Chibuchnick | Lee Franklin | Understudy/Swing |
+| Mrs. Devereaux | Alyce Webb | Understudy/Swing |
+| Mrs. Rosen | Mildred Clinton | Understudy/Swing |
+| Sergeant Colvin | Lloyd Hollar | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -278,12 +459,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Porter |
 | director | Stephen Porter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Jane Greenwood |
 | lighting designer | Donald Oenslager |
 
@@ -291,6 +476,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Nat N Dorfman |
+| Producer | Elliot Martin |
 | press representative | Nat Dorfman |
 | producer | Elliot Martin |
 | producer (by arrangement with) | Bella Productions |
@@ -299,6 +486,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Kranz |
+| Stage Manager | Alfred Hinckley |
 | production stage manager | Ben D Kranz |
 
 ## Orchestra
@@ -309,6 +498,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | Bella Productions |
+| Writer | Leonard Spigelgass |
 | playwright | Leonard Spigelgass |
 
 ## Box Office
@@ -330,7 +521,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -338,7 +528,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

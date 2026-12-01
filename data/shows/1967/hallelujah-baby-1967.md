@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-04-06"
   opening: "1967-04-26"
   closing: "1968-01-13"
 counts:
@@ -184,7 +184,96 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Billy Dee Williams"
+      person_id: "11500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cutie"
+      performer: "Michele Murray"
+      person_id: "79389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Maid"
+      performer: "Hope Clarke"
+      person_id: "47230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy; Ethel; Mistress; Mrs. Charles"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mister Charles; Timmy"
+      performer: "Frank Hamilton"
+      person_id: "35530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G.I.; Tip"
+      performer: "Winston DeWitt Hemsley"
+      person_id: "112041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Yankee; Ensemble"
+      performer: "Justin McDonough"
+      person_id: "61584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Prover"
+      performer: "Garrett Morris"
+      person_id: "37636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master; Sugar Daddy"
+      performer: "Don Strong"
+      person_id: "24115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Prince"
+      performer: "Bud Vest"
+      person_id: "13390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G.I.; Prover; Tap"
+      performer: "Alan Weeks"
+      person_id: "1956"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Georgina"
+      performer: "Norma Donaldson"
+      person_id: "85285"
+      covers: null
+      start: null
+      end: null
+    - character: "Harvey"
+      performer: "Justin McDonough"
+      person_id: "61584"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -204,12 +293,32 @@ people:
       role: "orchestrator"
       name: "Peter Matz"
       person_id: "89326"
+    - department: "music"
+      role: "Musical Director"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "direction"
       role: "director"
       name: "Burt Shevelove"
       person_id: "13562"
     - department: "direction"
       role: "choreographer"
+      name: "Kevin Carlisle"
+      person_id: "63606"
+    - department: "direction"
+      role: "Director"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "direction"
+      role: "Choreographer"
       name: "Kevin Carlisle"
       person_id: "63606"
     - department: "design"
@@ -224,10 +333,38 @@ people:
       role: "scenic designer"
       name: "William Eckart"
       person_id: "110556"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Albert W Selden"
       person_id: "2276"
+    - role: "Producer"
+      name: "Albert Selden"
+      person_id: "2236"
+    - role: "Producer"
+      name: "Hal James"
+      person_id: "42905"
+    - role: "Producer"
+      name: "Jane C Nussbaum"
+      person_id: "52500"
+    - role: "Producer"
+      name: "Harry Rigby"
+      person_id: "44342"
   crew:
     - role: "stage manager"
       name: "Ernest Austin"
@@ -235,8 +372,94 @@ people:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
+      name: "Ernest Austin"
+      person_id: "31444"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael Beirne"
+      person_id: "pbp-michaelbeirne"
+      character: "Captain Yankee; Ensemble; Harvey"
+    - role: "Replacement Performer"
+      name: "Lincoln Kilpatrick"
+      person_id: "67709"
+      character: "Clem"
+    - role: "Replacement Performer"
+      name: "Gerrianne Raphael"
+      person_id: "40088"
+      character: "Dorothy; Ethel; Mistress; Mrs. Charles"
+    - role: "Replacement Performer"
+      name: "Carolyn Kirsch"
+      person_id: "15031"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Don Strong"
+      person_id: "24115"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ella Thompson"
+      person_id: "29881"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lee Hooper"
+      person_id: "65631"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lou Angel"
+      person_id: "68863"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Judith Austin"
+      person_id: "pbp-judithaustin"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Carol Flemming"
+      person_id: "14717"
+      character: "Ensemble; Ethel"
+    - role: "Replacement Performer"
+      name: "Clifford Allen"
+      person_id: "19055"
+      character: "Ensemble; G.I.; Prover"
+    - role: "Replacement Performer"
+      name: "Kenneth Scott"
+      person_id: "63448"
+      character: "Ensemble; G.I.; Prover"
+    - role: "Replacement Performer"
+      name: "Bernard Johnson"
+      person_id: "9623"
+      character: "Ensemble; G.I.; Tip"
+    - role: "Replacement Performer"
+      name: "Saundra McPherson"
+      person_id: "98880"
+      character: "Ensemble; Maid"
+    - role: "Replacement Performer"
+      name: "Chad Block"
+      person_id: "15763"
+      character: "Ensemble; Official"
+    - role: "Replacement Performer"
+      name: "Larry Roquemore"
+      person_id: "64787"
+      character: "Ensemble; Prince"
+    - role: "Replacement Performer"
+      name: "Louis Johnson"
+      person_id: "69140"
+      character: "Ensemble; Tap; Tip"
+    - role: "Replacement Performer"
+      name: "Freda Payne"
+      person_id: "pbp-fredapayne"
+      character: "Georgina"
+    - role: "Replacement Performer"
+      name: "Suzanne Rogers"
+      person_id: "102379"
+      character: "Mary"
+    - role: "Replacement Performer"
+      name: "Lu Parks"
+      person_id: "pbp-luparks"
+      character: "Momma"
 box_office:
   source: null
   first_week: null
@@ -401,11 +624,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -442,7 +663,8 @@ The musical premiered on Broadway in 1967 and made a young Leslie Uggams a star.
 | Field | Value |
 | --- | --- |
 | Opened | 1967-04-26 |
-| Previewed from | — |
+| Previewed from | 1967-04-06 |
+| Previews | unknown |
 | Closed | 1968-01-13 |
 | Performances | 293 |
 | Intermissions | 1 |
@@ -462,35 +684,77 @@ No pre-Broadway engagement recorded.
 | Brenda | Ann Rachel |
 | Calhoun | Lou Angel |
 | Captain Yankee | Justin McDonough |
+| Captain Yankee; Ensemble | Justin McDonough |
 | Clem | Robert Hooks |
+| Cutie | Michele Murray |
 | Cutie | Saundra McPherson |
 | Director | Alan Peterson |
+| Dorothy; Ethel; Mistress; Mrs. Charles | Marilyn Cooper |
 | Ensemble | Bud Vest |
 | Ensemble/Other Roles | Garrett Morris |
 | Ensemble/Other Roles | Hope Clarke |
 | Ensemble/Other Roles | Michele Murray |
+| Ensemble; Maid | Hope Clarke |
+| Ensemble; Prince | Bud Vest |
+| Ensemble; Prover | Garrett Morris |
+| G.I.; Prover; Tap | Alan Weeks |
+| G.I.; Tip | Winston DeWitt Hemsley |
 | Georgina | Leslie Uggams |
 | Georgina | Norma Donaldson |
 | Harvey | Allen Case |
 | Mary | Barbara Sharma |
+| Master; Sugar Daddy | Don Strong |
 | Mister Charles | Frank Hamilton |
+| Mister Charles; Timmy | Frank Hamilton |
 | Momma | Lillian Hayman |
 | Mrs. Charles/Mistress/Ethel/Dorothy | Marilyn Cooper |
 | Princess | Carol Flemming |
 | Prover | Alan Weeks |
 | Sugar Daddy/Master | Don Strong |
 | Tip/G.I. | Winston DeWitt Hemsley |
+| Unnamed role | Billy Dee Williams |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Georgina | Norma Donaldson | Understudy/Swing |
+| Harvey | Justin McDonough | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Yankee; Ensemble; Harvey | Michael Beirne | Replacement Performer |
+| Clem | Lincoln Kilpatrick | Replacement Performer |
+| Dorothy; Ethel; Mistress; Mrs. Charles | Gerrianne Raphael | Replacement Performer |
+| Ensemble | Carolyn Kirsch | Replacement Performer |
+| Ensemble | Don Strong | Replacement Performer |
+| Ensemble | Ella Thompson | Replacement Performer |
+| Ensemble | Lee Hooper | Replacement Performer |
+| Ensemble | Lou Angel | Replacement Performer |
+| Ensemble | Judith Austin | Replacement Performer |
+| Ensemble; Ethel | Carol Flemming | Replacement Performer |
+| Ensemble; G.I.; Prover | Clifford Allen | Replacement Performer |
+| Ensemble; G.I.; Prover | Kenneth Scott | Replacement Performer |
+| Ensemble; G.I.; Tip | Bernard Johnson | Replacement Performer |
+| Ensemble; Maid | Saundra McPherson | Replacement Performer |
+| Ensemble; Official | Chad Block | Replacement Performer |
+| Ensemble; Prince | Larry Roquemore | Replacement Performer |
+| Ensemble; Tap; Tip | Louis Johnson | Replacement Performer |
+| Georgina | Freda Payne | Replacement Performer |
+| Mary | Suzanne Rogers | Replacement Performer |
+| Momma | Lu Parks | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Peter Matz |
+| Musical Director | Buster Davis |
+| Vocal Arrangements | Buster Davis |
 | composer | Jule Styne |
 | lyricist | Adolph Green |
 | orchestrator | Peter Matz |
@@ -500,6 +764,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Kevin Carlisle |
+| Director | Burt Shevelove |
 | choreographer | Kevin Carlisle |
 | director | Burt Shevelove |
 
@@ -507,6 +773,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Hair Design | Ronald Demann |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William and Jean Eckart |
 | hair designer | Ronald De Mann |
 | lighting designer | Tharon Musser |
 | scenic designer | William Eckart |
@@ -515,6 +785,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | James Awe |
+| General Manager | Walter Fried |
+| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
+| Producer | Albert Selden, Hal James, Harry Rigby, Jane C Nussbaum |
 | company manager | James Awe |
 | general manager | Walter Fried |
 | press representative | Violet Welles |
@@ -524,6 +798,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Ernest Austin |
 | production stage manager | James Gelb |
 | stage manager | Ernest Austin |
 
@@ -535,6 +811,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Arthur Laurents |
+| Dance Arrangements | Luther Henderson |
+| Dance Captain | Alan Weeks |
+| Head Copyist | Bill Forman |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Jule Styne |
+| Technical Advisor | John Higgins |
 | assistant to miss sharaff | Joseph E Miller |
 | assistant to mr. shevelove | Bill Schelble |
 | assistant to the eckarts | Richard Casler |
@@ -578,14 +861,13 @@ Two men vie for Georgina's attention. Harvey, who is white, is able to provide o
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

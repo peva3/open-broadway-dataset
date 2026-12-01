@@ -177,12 +177,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Carl Randolph"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "direction"
+      role: "Director"
       name: "Edward Clarke Lilley"
       person_id: "27770"
     - department: "design"
@@ -193,8 +204,19 @@ people:
       role: "costume designer"
       name: "Kenn Barr"
       person_id: "63272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ernest Glover"
+      person_id: "31497"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kenn Barr"
+      person_id: "63272"
   producers:
     - role: "producer"
+      name: "Howard Lang"
+      person_id: "47461"
+    - role: "Producer"
       name: "Howard Lang"
       person_id: "47461"
   crew: []
@@ -262,6 +284,7 @@ sources:
 | --- | --- |
 | Opened | 1942-12-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-12-12 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -281,6 +304,7 @@ No pre-Broadway engagement recorded.
 | Bell Captain | Regis Joyce |
 | Bessie | Georgia Burke |
 | Bill Doyle | Robert Lynn |
+| Carl Randolph | Karl Malden |
 | Carl Randolph | Karl Malden |
 | George Wallace | Donald Randolph |
 | Hugh Coler | Richard H Gordon |
@@ -305,6 +329,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -313,12 +341,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Clarke Lilley |
 | director | Edward Clarke Lilley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kenn Barr |
+| Scenic Design | Ernest Glover |
 | costume designer | Kenn Barr |
 | scenic designer | Ernest Glover |
 
@@ -326,6 +357,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Howard Lang |
 | producer | Howard Lang |
 
 ## Stage Crew
@@ -340,6 +372,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Heywood Broun |
+| Writer | Milton Lazarus |
 | playwright | Milton Lazarus |
 
 ## Box Office

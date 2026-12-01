@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Apollo Theatre"
+      city: "New York"
+      start: "1930-03-03"
+      end: "1931-01-03"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Apollo Theatre"
-        city: "London"
-        start: "1930-03-03"
-        end: "1931-01-03"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -527,6 +527,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Eileen Cassidy"
+      performer: "Grace Brinkley"
+      person_id: "41419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sport Wardell"
+      performer: "Russ Brown"
+      person_id: "96900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Charles"
+      performer: "Jack Bruns"
+      person_id: "50104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rusty Krause"
+      performer: "Bert Lahr"
+      person_id: "9880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Lewis"
+      person_id: "94419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Watts, M.D."
+      performer: "Fred Manatt"
+      person_id: "36532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tod Addison"
+      performer: "Oscar Shaw"
+      person_id: "86270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pansy Sparks"
+      performer: "Kate Smith"
+      person_id: "62129"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -539,8 +595,24 @@ people:
       role: "lyricist"
       name: "B G DeSylva"
       person_id: "7917"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
     - department: "direction"
       role: "choreographer"
+      name: "Bobby Connolly"
+      person_id: "12262"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "direction"
+      role: "Director"
+      name: "George White"
+      person_id: "39604"
+    - department: "direction"
+      role: "Choreographer"
       name: "Bobby Connolly"
       person_id: "12262"
     - department: "design"
@@ -551,7 +623,18 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+  producers:
+    - role: "Producer"
+      name: "George White"
+      person_id: "39604"
   crew: []
   orchestra: []
   replacements: []
@@ -584,12 +667,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -598,7 +679,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -616,7 +696,7 @@ sources:
 
 # Flying High
 
-*Original musical · opened 03 March 1930 at the Apollo Theatre, London*
+*Original musical · opened 03 March 1930 at the Apollo Theatre, New York*
 
 ## Summary
 
@@ -631,26 +711,24 @@ It was adapted into a 1931 film of the same name.
 | --- | --- |
 | Opened | 1930-03-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-01-03 |
 | Performances | 355 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Apollo Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Apollo Theatre | London | 1930-03-03 | 1931-01-03 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Bunny McHugh | Pearl Osgood |
+| Eileen Cassidy | Grace Brinkley |
 | Ensemble | Beth Holt |
 | Ensemble | Virginia Case |
 | Ensemble | Vivian Mathison |
@@ -702,12 +780,16 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Renee Johnson |
 | Ensemble | Rita Horgan |
 | Ensemble | Robert Lewis |
+| Ensemble | Robert Lewis |
 | Ensemble | Benjamin Tilberg |
 | Ensemble | Robert Silva |
 | Ensemble | Bernie Dossitt |
 | Gordon Turner | Henry Whittemore |
 | Judy Trent | Dorothy Hall |
+| Major Watts, M.D. | Fred Manatt |
+| Mr. Charles | Jack Bruns |
 | Mr. Henry | Len Shaw |
+| Pansy Sparks | Kate Smith |
 | Performer | Fred Manatt |
 | Performer | Grace Brinkley |
 | Performer | Jack Bruns |
@@ -716,11 +798,14 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Robert Lewis |
 | Performer | Russ Brown |
 | Performer | Bert Lahr |
+| Rusty Krause | Bert Lahr |
+| Sport Wardell | Russ Brown |
 | The Gale Quadruplets | Jane Gale |
 | The Gale Quadruplets | Jean Gale |
 | The Gale Quadruplets | Joan Gale |
 | The Gale Quadruplets | June Gale |
 | Tim | Bob Lively |
+| Tod Addison | Oscar Shaw |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -728,10 +813,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Goodman |
 | lyricist | B G DeSylva |
 | musical director | Al Goodman |
 
@@ -739,18 +829,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bobby Connolly |
+| Director | Edward Clarke Lilley, George White |
 | choreographer | Bobby Connolly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Joseph Urban |
 | costume designer | Charles LeMaire |
 | scenic designer | Joseph Urban |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George White |
 
 ## Stage Crew
 
@@ -764,6 +860,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Buddy DeSylva, John McGowan, Lew Brown |
+| Lyrics | Buddy DeSylva, Lew Brown |
+| Music | Ray Henderson |
 | bookwriter | "i" John Mcgowan |
 
 ## Box Office
@@ -785,7 +884,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -794,9 +892,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

@@ -153,6 +153,7 @@ sources:
 | --- | --- |
 | Opened | 1940-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-10-19 |
 | Performances | 6 |
 | Intermissions | 1 |
@@ -180,6 +181,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-10-16"
   opening: "2001-11-11"
   closing: "2002-01-13"
 counts:
-  previews: null
+  previews: 31
   performances: 73
   intermissions: 0
 runtime_minutes: null
@@ -170,7 +170,76 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Joan Copeland"
+      person_id: "55873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Woods"
+      person_id: "14844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cindy"
+      performer: "Judy Blazer"
+      person_id: "60764"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Solomon Mantutu"
+      performer: "Teagle F Bougere"
+      person_id: "103151"
+      covers: null
+      start: null
+      end: null
+    - character: "Rayleen; Zelda"
+      performer: "Maggie Burke"
+      person_id: "71618"
+      covers: null
+      start: null
+      end: null
+    - character: "Mickey Fox"
+      performer: "Adam Grupper"
+      person_id: "783"
+      covers: null
+      start: null
+      end: null
+    - character: "Bessie James"
+      performer: "Tonye Patano"
+      person_id: "105999"
+      covers: null
+      start: null
+      end: null
+    - character: "Arleen; Cindy"
+      performer: "Marisa Redanty"
+      person_id: "74264"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernie; Harry Fox"
+      performer: "Herbert Rubens"
+      person_id: "46708"
+      covers: null
+      start: null
+      end: null
+    - character: "Megan Woods"
+      performer: "Rhea Seehorn"
+      person_id: "92361"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew Duncan; Charles W. Browning III"
+      performer: "James A Stephens"
+      person_id: "51141"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -180,6 +249,14 @@ people:
       person_id: "55057"
     - department: "direction"
       role: "assistant director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Marc Bruni"
       person_id: "71986"
     - department: "design"
@@ -206,6 +283,46 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brian K. Mear"
+      person_id: "pbp-briankmear"
+    - department: "design"
+      role: "Assistant Effects Designer"
+      name: "Miriam Crowe"
+      person_id: "80386"
   producers:
     - role: "associate producer"
       name: "Ginger Montel"
@@ -213,8 +330,32 @@ people:
     - role: "producer"
       name: "Ira Pittelman"
       person_id: "48369"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Scott Nederlander"
+      person_id: "99031"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Associate Producer"
+      name: "Ginger Montel"
+      person_id: "40619"
   crew:
     - role: "stage manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
   orchestra: []
@@ -312,11 +453,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -353,7 +491,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2001-11-11 |
-| Previewed from | — |
+| Previewed from | 2001-10-16 |
+| Previews | 31 |
 | Closed | 2002-01-13 |
 | Performances | 73 |
 | Intermissions | 0 |
@@ -379,6 +518,7 @@ No pre-Broadway engagement recorded.
 | Charles W. Browning III | Bill Moor |
 | Charles W. Browning III | James A Stephens |
 | Cindy | Judith Blazer |
+| Cindy | Judy Blazer |
 | Harry Fox | David Margulies |
 | Megan Woods | Julie Lund |
 | Megan Woods | Rhea Seehorn |
@@ -387,6 +527,8 @@ No pre-Broadway engagement recorded.
 | Rayleen | Marian Seldes |
 | Solomon Mantutu | Teagle F Bougere |
 | Solomon Mantutu | Kevin Carroll |
+| Unnamed role | Carol Woods |
+| Unnamed role | Joan Copeland |
 | Zelda | Maggie Burke |
 | Zelda | Rebecca Schull |
 
@@ -394,7 +536,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew Duncan; Charles W. Browning III | James A Stephens | Understudy/Swing |
+| Arleen; Cindy | Marisa Redanty | Understudy/Swing |
+| Bernie; Harry Fox | Herbert Rubens | Understudy/Swing |
+| Bessie James | Tonye Patano | Understudy/Swing |
+| Megan Woods | Rhea Seehorn | Understudy/Swing |
+| Mickey Fox | Adam Grupper | Understudy/Swing |
+| Rayleen; Zelda | Maggie Burke | Understudy/Swing |
+| Solomon Mantutu | Teagle F Bougere | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -404,6 +559,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Marc Bruni |
+| Director | Jerry Zaks |
 | assistant director | Marc Bruni |
 | director | Jerry Zaks |
 
@@ -411,6 +568,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Brian K. Mear |
+| Assistant Effects Designer | Miriam Crowe |
+| Associate Costume Design | Thomas M Beall |
+| Associate Lighting Design | Philip S Rosenberg |
+| Costume Design | William Ivey Long |
+| Hair Design | Paul Huntley |
+| Lighting Design | Paul Gallo |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Peter Fitzgerald |
+| Wig Design | Paul Huntley |
 | costume designer | William Ivey Long |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Paul Gallo |
@@ -422,6 +589,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Ginger Montel |
+| Casting | Jay Binder |
+| Company Manager | Edward J Nelson |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Jim Randolph, Terry M. Lilly |
+| Producer | Emanuel Azenberg, Ira Pittelman, James L Nederlander, James M Nederlander, Kevin McCollum, Scott Nederlander |
 | advertising | Inc. Serino Coyne |
 | associate producer | Ginger Montel |
 | casting | Jay Binder |
@@ -434,6 +609,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | J Philip Bassett |
 | stage manager | J Philip Bassett |
 
 ## Orchestra
@@ -444,6 +620,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Set Design | Eric Renschler |
+| Media Advisor | Alan Bernhard |
+| Photographer | Carol Rosegg |
+| Playwright | Neil Simon |
+| Production Supervisor | Steven Beckler |
+| Special Effects | Gregory Meeh |
+| Technical Supervisor | Brian Lynch, Neil A Mazzella |
 | playwright | Neil Simon |
 | production photographer | Carol Rosegg |
 | production supervisor | Steven Beckler |
@@ -481,15 +664,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

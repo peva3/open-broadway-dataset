@@ -515,6 +515,7 @@ This musical, building on the innovations of the earlier Show Boat, epitomized t
 | --- | --- |
 | Opened | 1969-06-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1969-09-06 |
 | Performances | 88 |
 | Intermissions | 1 |
@@ -590,6 +591,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

@@ -13,13 +13,13 @@ dates:
   opening: "1969-05-08"
   closing: "1969-06-21"
 counts:
-  previews: null
+  previews: 13
   performances: 52
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1969-05-08"
       end: "1969-06-21"
@@ -184,7 +184,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Marianne"
+      performer: "Jane Altman"
+      person_id: "52456"
+      covers: null
+      start: null
+      end: null
+    - character: "Frosine"
+      performer: "Leta Bonynge"
+      person_id: "66881"
+      covers: null
+      start: null
+      end: null
+    - character: "Harpagon"
+      performer: "Jerome Dempsey"
+      person_id: "54795"
+      covers: null
+      start: null
+      end: null
+    - character: "Elise"
+      performer: "Joan Jeffri"
+      person_id: "55938"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleante"
+      performer: "Joseph Schroer"
+      person_id: "60003"
+      covers: null
+      start: null
+      end: null
+    - character: "Valere"
+      performer: "Jean Pierre Stewart"
+      person_id: "53846"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -192,8 +228,16 @@ people:
       role: "composer (incidental music)"
       name: "William Bolcom"
       person_id: "110271"
+    - department: "music"
+      role: "Incidental Music"
+      name: "William Bolcom"
+      person_id: "110271"
     - department: "direction"
       role: "director"
+      name: "Carl Weber"
+      person_id: "14411"
+    - department: "direction"
+      role: "Director"
       name: "Carl Weber"
       person_id: "14411"
     - department: "design"
@@ -208,10 +252,25 @@ people:
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "stage manager"
       name: "Barnett Epstein"
@@ -219,6 +278,12 @@ people:
     - role: "production stage manager"
       name: "Frank Bayer"
       person_id: "35210"
+    - role: "Production Stage Manager"
+      name: "Frank Bayer"
+      person_id: "35210"
+    - role: "Stage Manager"
+      name: "Barnett Epstein"
+      person_id: "8454"
   orchestra: []
   replacements: []
 box_office:
@@ -250,11 +315,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -277,7 +340,7 @@ sources:
 
 # The Miser
 
-*Revival play · opened 08 May 1969 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 08 May 1969 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -291,11 +354,12 @@ The characters break the fourth wall by speaking to the audience, though the oth
 | --- | --- |
 | Opened | 1969-05-08 |
 | Previewed from | — |
+| Previews | 13 |
 | Closed | 1969-06-21 |
 | Performances | 52 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -333,24 +397,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cleante | Joseph Schroer | Understudy/Swing |
+| Elise | Joan Jeffri | Understudy/Swing |
+| Frosine | Leta Bonynge | Understudy/Swing |
+| Harpagon | Jerome Dempsey | Understudy/Swing |
+| Marianne | Jane Altman | Understudy/Swing |
+| Valere | Jean Pierre Stewart | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | William Bolcom |
 | composer (incidental music) | William Bolcom |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Carl Weber |
 | director | Carl Weber |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Hart Stearns |
+| Lighting Design | John Gleason |
+| Scenic Design | David Hays |
 | costume designer | James Hart Stearns |
 | lighting designer | John Gleason |
 | scenic designer | David Hays |
@@ -359,12 +439,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Bayer |
+| Stage Manager | Barnett Epstein |
 | production stage manager | Frank Bayer |
 | stage manager | Barnett Epstein |
 
@@ -376,6 +459,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Molière |
 | playwright | Molière |
 
 ## Box Office
@@ -404,14 +488,13 @@ Harpagon sees Cléante kissing Mariane's hand and suspects that something is hap
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

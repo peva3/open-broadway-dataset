@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-03-07"
   opening: "2000-03-19"
   closing: "2000-07-02"
 counts:
-  previews: null
+  previews: 15
   performances: 120
   intermissions: 0
 runtime_minutes: null
@@ -79,10 +79,48 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Phil Hogan"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
+    - character: "Josie Hogan"
+      performer: "Effie Johnson"
+      person_id: "28684"
+      covers: null
+      start: null
+      end: null
+    - character: "James Tyrone, Jr."
+      performer: "Tuck Milligan"
+      person_id: "106291"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Pam MacKinnon"
+      person_id: "86599"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "Executive Director"
+      name: "Roche E. Schulfer"
+      person_id: "pbp-rocheeschulfer"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -91,6 +129,34 @@ people:
       role: "sound designer"
       name: "Richard Woodbury"
       person_id: "93270"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Harry Matheu"
+      person_id: "pbp-harrymatheu"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "D M Wood"
+      person_id: "20355"
   producers:
     - role: "producer"
       name: "Chase Mishkin"
@@ -101,6 +167,18 @@ people:
     - role: "producer (in association with)"
       name: "Elizabeth Williamson"
       person_id: "29808"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
   crew:
     - role: "stage manager"
       name: "Denise Yaney"
@@ -108,6 +186,12 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
   replacements: []
 box_office:
@@ -283,11 +367,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -325,7 +406,8 @@ A Moon for the Misbegotten is a play in four acts by Eugene O'Neill. The play is
 | Field | Value |
 | --- | --- |
 | Opened | 2000-03-19 |
-| Previewed from | — |
+| Previewed from | 2000-03-07 |
+| Previews | 15 |
 | Closed | 2000-07-02 |
 | Performances | 120 |
 | Intermissions | 0 |
@@ -353,20 +435,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| James Tyrone, Jr. | Tuck Milligan | Understudy/Swing |
+| Josie Hogan | Effie Johnson | Understudy/Swing |
+| Phil Hogan | Jack Davidson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Richard Woodbury |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Artistic Director | Robert Falls |
+| Assistant Director | Pam MacKinnon |
+| Director | Daniel Sullivan |
+| Executive Director | Roche E. Schulfer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | MaryAnn D Smith |
+| Associate Lighting Design | D M Wood |
+| Associate Scenic Design | Harry Matheu |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Pat Collins |
+| Scenic Design | Eugene Lee |
+| Sound Design | Richard Woodbury |
 | costume designer | Jane Greenwood |
 | sound designer | Richard Woodbury |
 
@@ -374,6 +478,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Company Manager | Brannon Wiles |
+| Casting | Telsey + Company |
+| Company Manager | Lisa M Poyer |
+| General Manager | Robert Cole Productions, Inc. |
+| Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
+| Producer | Chase Mishkin, Elliot Martin, Jujamcyn Theaters, Max Cooper |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Lisa M Poyer |
 | general manager | Robert Cole Productions |
@@ -384,6 +495,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Denise Yaney |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 
@@ -395,6 +508,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Elizabeth Smith |
+| Photographer | Eric Y. Exit |
+| Produced in Association with | Anita Waxman, Elizabeth Williams, The Goodman Theatre |
+| Technical Supervisor | Gene O'Donovan |
+| Writer | Eugene O'Neill |
 | technical supervisor | Gene O'Donovan |
 
 ## Box Office
@@ -440,13 +558,9 @@ The four-act play ends with James Tyrone leaving for New York to handle his moth
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

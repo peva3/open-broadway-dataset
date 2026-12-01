@@ -7,14 +7,14 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1986-12-26"
-  closing: null
+  closing: "1986-12-31"
 counts:
   previews: null
-  performances: 0
+  performances: 6
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "Mark Hellinger Theatre"
       city: "New York"
       start: "1986-12-26"
-      end: null
+      end: "1986-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -52,6 +52,10 @@ people:
       role: "lighting designer"
       name: "Michael Lamar"
       person_id: "78871"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Lamar"
+      person_id: "78871"
   producers:
     - role: "associate producer"
       name: "Arthur Rubin"
@@ -59,6 +63,12 @@ people:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Associate Producer"
+      name: "Arthur Rubin"
+      person_id: "7274"
   crew: []
   orchestra: []
   replacements: []
@@ -95,7 +105,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -125,12 +134,13 @@ sources:
 | --- | --- |
 | Opened | 1986-12-26 |
 | Previewed from | — |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 1986-12-31 |
+| Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mark Hellinger Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -149,6 +159,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -161,12 +175,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Michael Lamar |
 | lighting designer | Michael Lamar |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Arthur Rubin |
+| Producer | James M Nederlander |
 | associate producer | Arthur Rubin |
 | producer | James M Nederlander |
 
@@ -200,7 +217,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

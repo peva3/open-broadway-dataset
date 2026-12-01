@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-12-16"
-  closing: null
+  closing: "1939-04-15"
 counts:
   previews: null
   performances: 104
@@ -22,7 +22,7 @@ venues:
     - name: "Lafayette Theatre"
       city: "New York"
       start: "1938-12-16"
-      end: null
+      end: "1939-04-15"
       note: null
   pre_broadway:
     flagged: false
@@ -156,12 +156,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Menagerie Keeper"
+      performer: "Alonzo Bozan"
+      person_id: "4014"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Samuel Rosen"
+      person_id: "98410"
+    - department: "direction"
+      role: "Staging"
       name: "Samuel Rosen"
       person_id: "98410"
     - department: "design"
@@ -172,8 +183,26 @@ people:
       role: "costume designer"
       name: "Perry Watkins"
       person_id: "88952"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Manuel Essman"
+      person_id: "71914"
+    - department: "design"
+      role: "Costume Design"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
+      name: "Philip Barber"
+      person_id: "89657"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
+    - role: "Producer"
       name: "Philip Barber"
       person_id: "89657"
   crew: []
@@ -211,7 +240,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -249,12 +277,13 @@ Androcles and the Lion (Shavian: ·𐑨𐑯𐑛𐑮𐑩𐑒𐑤𐑰𐑟 𐑯 �
 | --- | --- |
 | Opened | 1938-12-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-04-15 |
 | Performances | 104 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Lafayette Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -277,6 +306,7 @@ No pre-Broadway engagement recorded.
 | Lion | Add Bates |
 | Megaera | Hilda Offley |
 | Menagerie Keeper | Alonzo Bosan |
+| Menagerie Keeper | Alonzo Bozan |
 | Metellus | Al Moore |
 | Ox-driver | Julian Costello |
 | Retiarius | Joseph Pope Jones |
@@ -289,6 +319,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -297,12 +331,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Samuel Rosen |
 | director (staging) | Samuel Rosen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Perry Watkins |
+| Lighting Design | Feder |
+| Scenic Design | Manuel Essman |
 | costume designer | Perry Watkins |
 | scenic designer | Manuel Essman |
 
@@ -310,6 +348,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Theatre Project of The WPA, Philip Barber |
 | producer | Philip Barber |
 
 ## Stage Crew
@@ -324,6 +363,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | George Couvreur |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office
@@ -345,7 +386,6 @@ Androcles is captured and is sent to the Colosseum to be executed with other Chr
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

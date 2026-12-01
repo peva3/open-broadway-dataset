@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-10-31"
   opening: "1973-11-07"
   closing: "1973-11-24"
 counts:
-  previews: null
+  previews: 8
   performances: 21
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1973-11-07"
       end: "1973-11-24"
@@ -72,12 +72,109 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Russian Captain"
+      performer: "David Ackroyd"
+      person_id: "pbp-davidackroyd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna"
+      performer: "Bibi Andersson"
+      person_id: "10998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Koerner"
+      performer: "Max Brandt"
+      person_id: "pbp-maxbrandt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grete"
+      performer: "Linda Carlson"
+      person_id: "67726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rohde"
+      performer: "Leonard Nimoy"
+      person_id: "66426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schmidt"
+      performer: "Josef Sommer"
+      person_id: "59351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katz"
+      performer: "James Tolkan"
+      person_id: "52226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mack; Russian Sergeant"
+      performer: "Peter Weller"
+      person_id: "89471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maurer; Russian Soldier"
+      performer: "Stan Wiklin"
+      person_id: "pbp-stanwiklin"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rohde"
+      performer: "David Ackroyd"
+      person_id: "pbp-davidackroyd"
+      covers: null
+      start: null
+      end: null
+    - character: "Katz; Koerner; Mack; Maurer; Russian Sergeant"
+      performer: "Marnel Sumner"
+      person_id: "74908"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna; Grete"
+      performer: "Paula Wagner"
+      person_id: "88193"
+      covers: null
+      start: null
+      end: null
+    - character: "Russian Captain"
+      performer: "Peter Weller"
+      person_id: "89471"
+      covers: null
+      start: null
+      end: null
+    - character: "Schmidt"
+      performer: "Stan Wiklin"
+      person_id: "pbp-stanwiklin"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Otto Preminger"
+      person_id: "86374"
+    - department: "direction"
+      role: "Director"
       name: "Otto Preminger"
       person_id: "86374"
     - department: "design"
@@ -92,9 +189,34 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hope Bryce"
+      person_id: "47225"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
+  producers:
+    - role: "Producer"
+      name: "Otto Preminger"
+      person_id: "86374"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "stage manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
       name: "William Dodds"
       person_id: "110504"
   orchestra: []
@@ -128,12 +250,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -152,19 +271,20 @@ sources:
 
 # Full Circle
 
-*Revival play · opened 07 November 1973 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 07 November 1973 at the ANTA Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1973-11-07 |
-| Previewed from | — |
+| Previewed from | 1973-10-31 |
+| Previews | 8 |
 | Closed | 1973-11-24 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -175,18 +295,37 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Anna | Bibi Andersson |
+| Grete | Linda Carlson |
+| Katz | James Tolkan |
+| Koerner | Max Brandt |
+| Mack; Russian Sergeant | Peter Weller |
+| Maurer; Russian Soldier | Stan Wiklin |
 | Performer | Bibi Andersson |
 | Performer | James Tolkan |
 | Performer | Josef Sommer |
 | Performer | Leonard Nimoy |
 | Performer | Peter Ackroyd |
 | Performer | Peter Weller |
+| Rohde | Leonard Nimoy |
+| Russian Captain | David Ackroyd |
+| Schmidt | Josef Sommer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna; Grete | Paula Wagner | Understudy/Swing |
+| Katz; Koerner; Mack; Maurer; Russian Sergeant | Marnel Sumner | Understudy/Swing |
+| Rohde | David Ackroyd | Understudy/Swing |
+| Russian Captain | Peter Weller | Understudy/Swing |
+| Schmidt | Stan Wiklin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -196,12 +335,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Otto Preminger |
 | director | Otto Preminger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hope Bryce |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Robin Wagner |
+| Sound Design | Gary Harris |
 | costume designer | Hope Bryce |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
@@ -210,6 +354,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | James Walsh |
+| Press Representative | Arlene Wolf, Frank Goodman, Susan L Schulman |
+| Producer | Otto Preminger, The John F. Kennedy Center for the Performing Arts |
 | general manager | James Walsh |
 | press representative | Arlene Wolf |
 
@@ -217,6 +364,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | William Dodds |
 | stage manager | William Dodds |
 
 ## Orchestra
@@ -227,6 +375,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Peter Stone |
+| Writer | Erich Maria Remarque |
 | playwright | Erich Maria Remarque |
 
 ## Box Office
@@ -247,8 +397,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -256,7 +404,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

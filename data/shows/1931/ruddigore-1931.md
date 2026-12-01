@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-08-10"
-  closing: null
+  closing: "1931-08-31"
 counts:
   previews: null
   performances: 16
@@ -23,7 +23,7 @@ venues:
     - name: "Erlanger's Theatre"
       city: "New York"
       start: "1931-08-10"
-      end: null
+      end: "1931-08-31"
       note: null
   pre_broadway:
     flagged: false
@@ -290,6 +290,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ghost of Sir Gilbert Murgatroyd; Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Francis Clark"
+      person_id: "34977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Desmond Murgatroyd; Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Frank Dowling"
+      person_id: "35398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Conrad Murgatroyd; Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Harrison Fuller"
+      person_id: "43679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Lionel Murgatroyd; Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Felix Noonan"
+      person_id: "33630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Mervyn Murgatroyd; Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Patrick Quinton"
+      person_id: "87249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Joseph Murgatroyd; Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Allan Ware"
+      person_id: "3726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Rupert Murgatroyd; Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Hobson Young"
+      person_id: "47107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Bernard J. Lane"
+      person_id: "pbp-bernardjlane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Mary Jo Matthews"
+      person_id: "75925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Rosalind Shaw"
+      person_id: "95991"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -302,10 +372,17 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -342,7 +419,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -372,12 +448,13 @@ sources:
 | --- | --- |
 | Opened | 1931-08-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-08-31 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Erlanger's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -401,21 +478,31 @@ No pre-Broadway engagement recorded.
 | Chorus of Officers, Ancestors, Professional Brides | Marie Kelley |
 | Chorus of Officers, Ancestors, Professional Brides | Martin Lilienfield |
 | Chorus of Officers, Ancestors, Professional Brides | Mary Harper |
+| Chorus of Officers, Ancestors, Professional Brides | Mary Jo Matthews |
 | Chorus of Officers, Ancestors, Professional Brides | Mary Joe Matthews |
 | Chorus of Officers, Ancestors, Professional Brides | Marynia Apel |
 | Chorus of Officers, Ancestors, Professional Brides | Olga Schumacher |
 | Chorus of Officers, Ancestors, Professional Brides | Patricia Clark |
 | Chorus of Officers, Ancestors, Professional Brides | Patrick Quinton |
 | Chorus of Officers, Ancestors, Professional Brides | Rosa Rubenstein |
+| Chorus of Officers, Ancestors, Professional Brides | Rosalind Shaw |
 | Chorus of Officers, Ancestors, Professional Brides | Rosalyn Shaw |
 | Chorus of Officers, Ancestors, Professional Brides | Bernard Lane |
 | Chorus of Officers, Ancestors, Professional Brides | Bert Melrose |
+| Chorus of Officers, Ancestors, Professional Brides | Bernard J. Lane |
 | Dame Hannah | Sarah Edwards |
 | Ghost of Sir Conrad Murgatroyd | Harrison Fuller |
+| Ghost of Sir Conrad Murgatroyd; Chorus of Officers, Ancestors, Professional Brides | Harrison Fuller |
+| Ghost of Sir Desmond Murgatroyd; Chorus of Officers, Ancestors, Professional Brides | Frank Dowling |
 | Ghost of Sir Gilbert Murgatroyd | Francis Clark |
+| Ghost of Sir Gilbert Murgatroyd; Chorus of Officers, Ancestors, Professional Brides | Francis Clark |
+| Ghost of Sir Joseph Murgatroyd; Chorus of Officers, Ancestors, Professional Brides | Allan Ware |
 | Ghost of Sir Lionel Murgatroyd | Felix Noonan |
+| Ghost of Sir Lionel Murgatroyd; Chorus of Officers, Ancestors, Professional Brides | Felix Noonan |
+| Ghost of Sir Mervyn Murgatroyd; Chorus of Officers, Ancestors, Professional Brides | Patrick Quinton |
 | Ghost of Sir Roderic Murgatroyd | Herbert L Waterous |
 | Ghost of Sir Rupert Murgatroyd | Hobson Young |
+| Ghost of Sir Rupert Murgatroyd; Chorus of Officers, Ancestors, Professional Brides | Hobson Young |
 | Mad Margaret | Ann Carey |
 | Old Adam Goodheart | Sano Marco |
 | Richard Dauntless | Craig Campbell |
@@ -431,6 +518,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -441,6 +532,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
@@ -451,6 +543,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Civic Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -465,6 +558,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 
 ## Box Office
@@ -485,7 +580,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

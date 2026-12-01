@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-04-06"
   opening: "1990-04-26"
   closing: "1990-06-10"
 counts:
-  previews: null
+  previews: 23
   performances: 52
   intermissions: 0
 runtime_minutes: null
@@ -66,8 +66,16 @@ people:
       role: "composer (incidental music)"
       name: "Rupert Holmes"
       person_id: "96883"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Rupert Holmes"
+      person_id: "96883"
     - department: "direction"
       role: "director"
+      name: "Art Wolff"
+      person_id: "6801"
+    - department: "direction"
+      role: "Director"
       name: "Art Wolff"
       person_id: "6801"
     - department: "design"
@@ -94,10 +102,42 @@ people:
       role: "sound designer"
       name: "Peter J Fitzgerald"
       person_id: "89241"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Cranzano"
+      person_id: "56281"
   producers:
     - role: "producer"
       name: "Hildy Parks"
       person_id: "47057"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Normand Kurtz"
+      person_id: "85532"
   crew:
     - role: "stage manager"
       name: "Glen Gardali"
@@ -105,6 +145,12 @@ people:
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
+    - role: "Production Stage Manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Stage Manager"
+      name: "Glen Gardali"
+      person_id: "40919"
   orchestra: []
   replacements: []
 box_office:
@@ -189,7 +235,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -218,7 +263,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1990-04-26 |
-| Previewed from | — |
+| Previewed from | 1990-04-06 |
+| Previews | 23 |
 | Closed | 1990-06-10 |
 | Performances | 52 |
 | Intermissions | 0 |
@@ -245,22 +291,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Rupert Holmes |
 | composer (incidental music) | Rupert Holmes |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Art Wolff |
 | director | Art Wolff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Martin Aronstein |
+| Make-Up Design | Joe Cranzano |
+| Scenic Design | David Jenkins |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Alvin Colt |
 | lighting designer | Martin Aronstein |
 | make-up designer | Joe Cranzano |
@@ -272,6 +329,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Pat McCorkle |
+| Company Manager | Gerri Higgins |
+| General Manager | Joseph Harris, Peter T Kulok |
+| General Press Representative | Springer Associates PR |
+| Producer | Alexander H Cohen, Hildy Parks, Max Cooper, Normand Kurtz |
 | advertising | Grey Entertainment & Media |
 | casting | Pat McCorkle |
 | company manager | Gerri Higgins |
@@ -283,6 +346,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Thomas A Kelly |
+| Stage Manager | Glen Gardali |
 | production stage manager | Thomas A Kelly |
 | stage manager | Glen Gardali |
 
@@ -294,6 +359,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Robert Easton |
+| Musician | Deborah Grunfeld |
+| Pyrotechnist | Tony De Paulo |
+| Special Effects | Gregory Meeh |
+| Technical Supervisor | Jeremiah Harris Associates |
+| Writer | Rupert Holmes |
 | dialect coach | Robert Easton |
 | musician | Deborah Grunfeld |
 | playwright | Rupert Holmes |
@@ -332,7 +403,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

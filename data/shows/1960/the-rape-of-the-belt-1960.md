@@ -218,6 +218,7 @@ The Rape of the Belt is a 1964 Australian television film based on the play by B
 | --- | --- |
 | Opened | 1960-11-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-11-12 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -249,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

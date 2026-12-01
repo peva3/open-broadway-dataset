@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-01-04"
   opening: "1978-01-15"
   closing: "1978-02-11"
 counts:
-  previews: null
+  previews: 11
   performances: 33
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Grace; Monica"
+      performer: "Doris Belack"
+      person_id: "24618"
+      covers: null
+      start: null
+      end: null
+    - character: "Michelle"
+      performer: "Arlene Grayson"
+      person_id: "6573"
+      covers: null
+      start: null
+      end: null
+    - character: "Howard; Sam"
+      performer: "Kurt Knudson"
+      person_id: "64226"
+      covers: null
+      start: null
+      end: null
+    - character: "Allen"
+      performer: "Steve Scott"
+      person_id: "101590"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert Drivas"
+      person_id: "94004"
+    - department: "direction"
+      role: "Director"
       name: "Robert Drivas"
       person_id: "94004"
     - department: "design"
@@ -120,6 +148,18 @@ people:
       role: "scenic designer"
       name: "Lawrence King"
       person_id: "65331"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lawrence S King"
+      person_id: "65379"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ian Calderon"
+      person_id: "47902"
   producers:
     - role: "associate producer"
       name: "Donald Tick"
@@ -127,11 +167,35 @@ people:
     - role: "producer"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "Producer"
+      name: "Ken Marsolais"
+      person_id: "63194"
+    - role: "Producer"
+      name: "Philip M Getter"
+      person_id: "89781"
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Associate Producer"
+      name: "Donald Tick"
+      person_id: "24389"
+    - role: "Associate Producer"
+      name: "Martin Markinson"
+      person_id: "pbp-martinmarkinson"
   crew:
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
     - role: "stage manager"
+      name: "Steve Scott"
+      person_id: "101590"
+    - role: "Production Stage Manager"
+      name: "Larry Forde"
+      person_id: "64695"
+    - role: "Stage Manager"
+      name: "Arlene Grayson"
+      person_id: "6573"
+    - role: "Stage Manager"
       name: "Steve Scott"
       person_id: "101590"
   orchestra: []
@@ -165,12 +229,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -196,7 +257,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1978-01-15 |
-| Previewed from | — |
+| Previewed from | 1978-01-04 |
+| Previews | 11 |
 | Closed | 1978-02-11 |
 | Performances | 33 |
 | Intermissions | 0 |
@@ -227,7 +289,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Allen | Steve Scott | Understudy/Swing |
+| Grace; Monica | Doris Belack | Understudy/Swing |
+| Howard; Sam | Kurt Knudson | Understudy/Swing |
+| Michelle | Arlene Grayson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -237,12 +308,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Drivas |
 | director | Robert Drivas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Ian Calderon |
+| Scenic Design | Lawrence S King |
 | costume designer | Jane Greenwood |
 | lighting designer | Ian Calderon |
 | scenic designer | Lawrence King |
@@ -251,6 +326,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino |
+| Associate Producer | Donald Tick, Martin Markinson |
+| Casting Consultant | Elizabeth R Woodman |
+| Company Manager | Rob Wallner |
+| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
+| Producer | Ken Marsolais, Leonard Soloway, Philip M Getter |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Donald Tick |
 | casting consultant | Elizabeth R Woodman |
@@ -262,6 +343,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Larry Forde |
+| Stage Manager | Arlene Grayson, Steve Scott |
 | production stage manager | Larry Forde |
 | stage manager | Steve Scott |
 
@@ -273,6 +356,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Logo Art | Frank Verlizzo |
+| Photographer | Joe Abeles Studio |
+| Production Supervisor | Larry Forde |
+| Writer | Michael Jacobs |
 | playwright | Michael Jacobs |
 | production photographer | Joe Abeles Studio |
 | theatre operator | Arthur Rubin |
@@ -296,8 +383,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -305,7 +390,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

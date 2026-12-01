@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-11"
-  closing: null
+  closing: "1932-10-29"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Waldorf Theatre"
       city: "New York"
       start: "1932-10-11"
-      end: null
+      end: "1932-10-29"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Schuyler"
+      performer: "Julie Johnson"
+      person_id: "61199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Faranald"
+      performer: "Richard Keith"
+      person_id: "92869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kartzag"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +185,18 @@ people:
       role: "director (staging)"
       name: "Gustav Bowhan"
       person_id: "42248"
+    - department: "direction"
+      role: "Staging"
+      name: "Gustav Bowhan"
+      person_id: "42248"
   producers:
     - role: "producer"
+      name: "O E Wee"
+      person_id: "85604"
+    - role: "Producer"
+      name: "Jules J Leventhal"
+      person_id: "60868"
+    - role: "Producer"
       name: "O E Wee"
       person_id: "85604"
   crew: []
@@ -203,7 +234,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -251,12 +281,13 @@ The Great Lover (novel), a novel by Jill Dawson inspired by the Brooke poem
 | --- | --- |
 | Opened | 1932-10-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-10-29 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Waldorf Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -273,13 +304,16 @@ No pre-Broadway engagement recorded.
 | Dr. Stetson | Maurice Morris |
 | Ethel Warren | Ilse Marvenga |
 | Faranald | Richard K Keith |
+| Faranald | Richard Keith |
 | Giulia Sabittini | Marguerita Sylva |
 | Jean Paurel | Lou Tellegen |
 | Kartzag | Le Roi Operti |
+| Kartzag | LeRoi Operti |
 | Madame Trellerbeinbrich | Elsa Leon |
 | Maestro Cereale | William Ricciardi |
 | Mr. Stapleton | Leo Kennedy |
 | Mrs. Schuyler | Julia Johnson |
+| Mrs. Schuyler | Julie Johnson |
 | Mrs. Van Ness | Alice Frost |
 | Posansky | Alexis Polianov |
 | Sparapani | Leo Leone |
@@ -291,6 +325,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -299,6 +337,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gustav Bowhan |
 | director (staging) | Gustav Bowhan |
 
 ## Design
@@ -309,6 +348,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jules J Leventhal, O E Wee |
 | producer | O E Wee |
 
 ## Stage Crew
@@ -323,6 +363,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Fanny Hatton, Frederic Hatton, Leo Ditrichstein |
 | playwright | Frederic Hatton |
 
 ## Box Office
@@ -343,7 +384,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -93,6 +93,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Mueller"
+      performer: "Stephen Clark"
+      person_id: "pbp-stephenclark"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl"
+      performer: "Jesse W. Le Roy"
+      person_id: "pbp-jessewleroy"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,10 +115,21 @@ people:
       role: "director"
       name: "Joseph Soraghan"
       person_id: "60031"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Soraghan"
+      person_id: "60031"
+    - department: "direction"
+      role: "Director"
+      name: "Herschel Mayall"
+      person_id: "46893"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "J. W. Von Barre"
+      person_id: "pbp-jwvonbarre"
   crew: []
   orchestra: []
   replacements: []
@@ -171,6 +196,7 @@ sources:
 | --- | --- |
 | Opened | 1929-10-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -188,9 +214,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Baron Von Sturm | Jack Soanes |
 | Dr. Mueller | "ii" Stephen Clark |
+| Dr. Mueller | Stephen Clark |
 | Ghekko | Alfred Fink |
 | Greta | Frances Johnson |
 | Karl | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Karl | Jesse W. Le Roy |
 | Marie | Angie Allen |
 | Martha | Helen Spring |
 | Meena | Elizabeth Delmore Ferris |
@@ -202,6 +230,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +242,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herschel Mayall, Joseph Soraghan |
 | director | Joseph Soraghan |
 
 ## Design
@@ -220,6 +253,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | J. W. Von Barre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -234,6 +268,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | J. W. Von Barre, Paul Krafft |
 | playwright | Paul Krafft |
 
 ## Box Office

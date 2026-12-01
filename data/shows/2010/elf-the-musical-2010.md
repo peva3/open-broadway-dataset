@@ -391,6 +391,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -417,6 +418,7 @@ sources:
 | --- | --- |
 | Opened | 2010-11-14 |
 | Previewed from | 2010-11-02 |
+| Previews | unknown |
 | Closed | 2011-01-02 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -464,6 +466,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -571,6 +577,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

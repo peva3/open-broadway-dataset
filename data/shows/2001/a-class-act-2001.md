@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-02-14"
   opening: "2001-03-11"
   closing: "2001-06-10"
 counts:
-  previews: null
+  previews: 30
   performances: 105
   intermissions: 1
 runtime_minutes: null
@@ -114,7 +114,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Michele Ragusa"
+      person_id: "79392"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ed; Lehman"
+      performer: "Danny Burstein"
+      person_id: "21151"
+      covers: null
+      start: null
+      end: null
+    - character: "Mona"
+      performer: "Jamie Chandler Torns"
+      person_id: "52339"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby; Charley; Lehman"
+      performer: "Jonathan Hadley"
+      person_id: "59145"
+      covers: null
+      start: null
+      end: null
+    - character: "Felicia; Lucy; Sophie"
+      performer: "Ann Van Cleave"
+      person_id: "5450"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -132,6 +163,26 @@ people:
       person_id: "64720"
     - department: "music"
       role: "composer (incidental music)"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Conductor"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Dan Riddle"
+      person_id: "20735"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Incidental Music"
       name: "Todd Ellison"
       person_id: "105223"
     - department: "direction"
@@ -154,6 +205,26 @@ people:
       role: "associate director"
       name: "Stafford Arima"
       person_id: "100769"
+    - department: "direction"
+      role: "Director"
+      name: "Lonny Price"
+      person_id: "68495"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Marguerite Derricks"
+      person_id: "72941"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Stafford Arima"
+      person_id: "100769"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jennifer Hamilton"
+      person_id: "pbp-jenniferhamilton"
+    - department: "direction"
+      role: "Technical Director"
+      name: "David Benken"
+      person_id: "21536"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -186,6 +257,42 @@ people:
       role: "assistant scenic designer"
       name: "William Moser"
       person_id: "111210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Geoff Zink"
+      person_id: "38177"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "William Moser"
+      person_id: "111210"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jane Epperson"
+      person_id: "52558"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Gary May"
+      person_id: "pbp-garymay"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ben Stanton"
+      person_id: "9304"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -196,6 +303,30 @@ people:
     - role: "associate producer"
       name: "Kumiko Yoshii"
       person_id: "64204"
+    - role: "Producer"
+      name: "Marty Bell"
+      person_id: "pbp-martybell"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Associate Producer"
+      name: "Robyn Goodman"
+      person_id: "pbp-robyngoodman"
+    - role: "Associate Producer"
+      name: "Tokyo Broadcasting System Intl., Inc."
+      person_id: "pbp-tokyobroadcastingsystemintlinc"
+    - role: "Associate Producer"
+      name: "Kumiko Yoshii"
+      person_id: "64204"
+    - role: "Executive Producer"
+      name: "East Egg Entertainment"
+      person_id: "pbp-easteggentertainment"
+    - role: "Original Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
   crew:
     - role: "stage manager"
       name: "Heather Fields"
@@ -206,6 +337,15 @@ people:
     - role: "production stage manager"
       name: "Jeffrey M Markowitz"
       person_id: "54326"
+    - role: "Production Stage Manager"
+      name: "Jeffrey M Markowitz"
+      person_id: "54326"
+    - role: "Stage Manager"
+      name: "Heather Fields"
+      person_id: "44855"
+    - role: "Assistant Stage Manager"
+      name: "Jamie Chandler Torns"
+      person_id: "52339"
   orchestra:
     - instrument: "keyboards"
       performer: "Dan Riddle"
@@ -227,7 +367,47 @@ people:
       performer: "William Sneddon"
       person_id: "111515"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "David Loud"
+      person_id: "22008"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Dan Riddle"
+      person_id: "20735"
+      chair: null
+    - instrument: "Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
+    - instrument: "Drums"
+      performer: "Peter Grant"
+      person_id: "89185"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Patrick Hallaran"
+      person_id: "pbp-patrickhallaran"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "William Sneddon"
+      person_id: "111515"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Adam Heller"
+      person_id: "786"
+      character: "Ed"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2001-02-18"
@@ -416,11 +596,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -459,7 +636,8 @@ In addition to serving as a tribute to one of the award-winning collaborators of
 | Field | Value |
 | --- | --- |
 | Opened | 2001-03-11 |
-| Previewed from | — |
+| Previewed from | 2001-02-14 |
+| Previews | 30 |
 | Closed | 2001-06-10 |
 | Performances | 105 |
 | Intermissions | 1 |
@@ -487,17 +665,34 @@ No pre-Broadway engagement recorded.
 | Mona | Nancy Anderson |
 | Sophie | Ann Van Cleave |
 | Sophie | Randy Graff |
+| Unnamed role | Michele Ragusa |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby; Charley; Lehman | Jonathan Hadley | Understudy/Swing |
+| Ed; Lehman | Danny Burstein | Understudy/Swing |
+| Felicia; Lucy; Sophie | Ann Van Cleave | Understudy/Swing |
+| Mona | Jamie Chandler Torns | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ed | Adam Heller | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Dan Riddle |
+| Conductor | David Loud |
+| Incidental Music | Todd Ellison |
+| Music Orchestrations | Larry Hochman |
+| Musical Director | David Loud |
 | composer (incidental music) | Todd Ellison |
 | conductor | David Loud |
 | lyricist | Edward Kleban |
@@ -507,6 +702,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Jennifer Hamilton |
+| Associate Director | Stafford Arima |
+| Choreographer | Marguerite Derricks |
+| Director | Lonny Price |
+| Technical Director | David Benken |
 | assistant to the director | Ben Rimalower |
 | associate director | Stafford Arima |
 | choreographer | Marguerite Derricks |
@@ -517,6 +717,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ben Stanton |
+| Assistant Set Designer | Gary May, Jane Epperson, William Moser |
+| Associate Sound Designer | Geoff Zink |
+| Costume Design | Carrie F Robbins |
+| Lighting Design | Kevin Adams |
+| Scenic Design | James Noone |
+| Sound Design | ACME Sound Partners |
 | assistant lighting designer | Ben Stanton |
 | assistant scenic designer | William Moser |
 | assistant to the costume designer | Harry Nadal |
@@ -530,6 +737,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Kumiko Yoshii, Robyn Goodman, Tokyo Broadcasting System Intl., Inc. |
+| Casting | Jay Binder |
+| Company Manager | Richard Biederman |
+| Executive Producer | East Egg Entertainment |
+| General Manager | Donald B. Frantz |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | TMG - The Marketing Group |
+| Original Producer | Manhattan+Theatre+Club |
+| Press Representative | Don Summa, Richard Kornberg, Tom D'Ambrosio |
+| Producer | Arielle Tepper, Chase Mishkin, Marty Bell |
 | advertising | Inc. Spotco |
 | associate producer | Kumiko Yoshii |
 | casting | Jay Binder |
@@ -544,6 +762,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jamie Chandler Torns |
+| Production Stage Manager | Jeffrey M Markowitz |
+| Stage Manager | Heather Fields |
 | assistant stage manager | Jamie Chandler Torns |
 | production stage manager | Jeffrey M Markowitz |
 | stage manager | Heather Fields |
@@ -552,6 +773,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Raymond Kilday |
+| Drums | Peter Grant |
+| Keyboards | Dan Riddle, David Loud |
+| Trombone | Patrick Hallaran |
+| Trumpet | Bud Burridge, Matthew Peterson |
+| Woodwind | Edward Salkin, William Sneddon |
 | bass | Ray Kilday |
 | drums | Peter Grant |
 | keyboards | Dan Riddle |
@@ -562,6 +789,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | David Loud |
+| Additional Lyrics for "Light on My Feet" | Brian Stein |
+| Additional Lyrics for "Paris Through The Window" | Glenn Slater |
+| Book | Linda Kline, Lonny Price |
+| Dance Captain | Jamie Chandler Torns |
+| Lyrics | Edward Kleban |
+| Music | Edward Kleban |
+| Music Copyist Supervisor | Paul Holderbaum |
+| Musical Coordinator | John Miller |
+| Photographer | Joan Marcus |
+| Previously Developed | Musical Theatre Works, Inc. |
 | bookwriter | Lonny Price |
 | musical coordinator | John Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -607,12 +845,8 @@ In 1988, a memorial service to Ed Kleban is being held at the Shubert Theatre.  
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

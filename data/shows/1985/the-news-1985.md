@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-10-18"
   opening: "1985-11-07"
   closing: "1985-11-09"
 counts:
-  previews: null
+  previews: 22
   performances: 4
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1985-11-07"
       end: "1985-11-09"
@@ -121,7 +121,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Reporter #3"
+      performer: "Cheryl Alexander"
+      person_id: "17487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter #1"
+      performer: "Patrick Jude"
+      person_id: "87206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter #2"
+      performer: "Charles Pistone"
+      person_id: "16840"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Reporter #1; Reporter #2"
+      performer: "Anthony Hoylen"
+      person_id: "6183"
+      covers: null
+      start: null
+      end: null
+    - character: "Killer"
+      performer: "Patrick Jude"
+      person_id: "87206"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -137,12 +170,44 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Peter Valentine"
       person_id: "89453"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Paul Schierhorn"
+      person_id: "87971"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "John Rinehimer"
+      person_id: "58437"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "David Rinehimer"
+      person_id: "pbp-davidrinehimer"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jeffrey Silverman"
+      person_id: "pbp-jeffreysilverman"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Leon Pendarvis"
+      person_id: "pbp-leonpendarvis"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Peter Valentine"
+      person_id: "89453"
     - department: "direction"
       role: "director"
       name: "David Rotenberg"
       person_id: "22218"
     - department: "direction"
       role: "choreographer"
+      name: "Wesley Fata"
+      person_id: "109744"
+    - department: "direction"
+      role: "Director"
+      name: "David Rotenberg"
+      person_id: "22218"
+    - department: "direction"
+      role: "Choreographer"
       name: "Wesley Fata"
       person_id: "109744"
     - department: "design"
@@ -157,6 +222,34 @@ people:
       role: "costume designer"
       name: "Richard Hornung"
       person_id: "92829"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jane Musky"
+      person_id: "52703"
+    - department: "design"
+      role: "Costume Design"
+      name: "Richard Hornung"
+      person_id: "92829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Norman Coates"
+      person_id: "85378"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Scott Peck"
+      person_id: "37763"
+    - department: "design"
+      role: "Sound Design"
+      name: "ATI"
+      person_id: "pbp-ati"
+    - department: "design"
+      role: "Hair Design"
+      name: "Franko"
+      person_id: "pbp-franko"
+    - department: "design"
+      role: "Wig Design"
+      name: "Franko"
+      person_id: "pbp-franko"
   producers:
     - role: "associate producer"
       name: "Annette R McDonald"
@@ -167,6 +260,27 @@ people:
     - role: "producer"
       name: "R Vincent Park"
       person_id: "90758"
+    - role: "Producer"
+      name: "R Vincent Park"
+      person_id: "90758"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Kathleen Lindsey"
+      person_id: "pbp-kathleenlindsey"
+    - role: "Producer"
+      name: "Nicholas Neubauer"
+      person_id: "pbp-nicholasneubauer"
+    - role: "Associate Producer"
+      name: "Patricia Bayer"
+      person_id: "pbp-patriciabayer"
+    - role: "Associate Producer"
+      name: "Annette R McDonald"
+      person_id: "6000"
+    - role: "Associate Producer"
+      name: "Quentin H. McDonald"
+      person_id: "pbp-quentinhmcdonald"
   crew:
     - role: "assistant stage manager"
       name: "Jay Adler"
@@ -177,6 +291,15 @@ people:
     - role: "production stage manager"
       name: "Robert I Cohen"
       person_id: "94278"
+    - role: "Production Stage Manager"
+      name: "Robert I Cohen"
+      person_id: "94278"
+    - role: "Stage Manager"
+      name: "K R Williams"
+      person_id: "61659"
+    - role: "Assistant Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
   orchestra: []
   replacements: []
 box_office:
@@ -223,11 +346,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -252,7 +372,7 @@ sources:
 
 # The News
 
-*Original musical · opened 07 November 1985 at the Hayes Theatre, New York*
+*Original musical · opened 07 November 1985 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -264,12 +384,13 @@ After tryouts in Florida and Connecticut, The News premiered on Broadway on Nove
 | Field | Value |
 | --- | --- |
 | Opened | 1985-11-07 |
-| Previewed from | — |
+| Previewed from | 1985-10-18 |
+| Previews | 22 |
 | Closed | 1985-11-09 |
 | Performances | 4 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -290,6 +411,9 @@ No pre-Broadway engagement recorded.
 | Reporter | Charles Pistone |
 | Reporter | Cheryl Alexander |
 | Reporter | Patrick Jude |
+| Reporter #1 | Patrick Jude |
+| Reporter #2 | Charles Pistone |
+| Reporter #3 | Cheryl Alexander |
 | Sports Editor | John Rinehimer |
 | Style Editor | Peter Valentine |
 | Talk Show Host | Anthony Hoylen |
@@ -298,12 +422,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Killer | Patrick Jude | Understudy/Swing |
+| Reporter #1; Reporter #2 | Anthony Hoylen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | David Rinehimer, Jeffrey Silverman, Leon Pendarvis, Paul Schierhorn, Peter Valentine |
+| Music Orchestrations | John Rinehimer |
 | composer/lyricist | Paul Schierhorn |
 | musical director | John Rinehimer |
 | orchestrator (additional orchestrations) | Peter Valentine |
@@ -312,6 +445,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Wesley Fata |
+| Director | David Rotenberg |
 | choreographer | Wesley Fata |
 | director | David Rotenberg |
 
@@ -319,6 +454,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Richard Hornung |
+| Hair Design | Franko |
+| Lighting Design | Norman Coates |
+| Scenic Design | Jane Musky |
+| Sound Design | ATI, Gary Scott Peck |
+| Wig Design | Franko |
 | costume designer | Richard Hornung |
 | hair and wig designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | sound designer | Gary Scott Peck |
@@ -327,6 +468,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Associate Producer | Annette R McDonald, Patricia Bayer, Quentin H. McDonald |
+| Casting | David Tochterman |
+| General Manager | Dorothy Olim Associates, Inc., George Elmer |
+| General Press Representative | Ben Morse, Bill Shuttleworth, C George Willard, Jeffrey Richards Associates, Susan E. Lee |
+| Producer | Kathleen Lindsey, Nicholas Neubauer, R Vincent Park, Zev Buffman |
 | advertising | The Golden Group |
 | associate producer | Annette R McDonald |
 | casting | David Tochterman |
@@ -339,6 +486,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jay Adler |
+| Production Stage Manager | Robert I Cohen |
+| Stage Manager | K R Williams |
 | assistant stage manager | Jay Adler |
 | production stage manager | Robert I Cohen |
 | stage manager | K R Williams |
@@ -351,6 +501,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | David Rotenberg, Paul Schierhorn, R Vincent Park |
+| Conducted | John Rinehimer |
+| Dance Captain | Cheryl Alexander |
+| Lyrics | Paul Schierhorn |
+| Music | Paul Schierhorn |
+| Music Arrangements | John Rinehimer, Paul Schierhorn |
+| Originally performed in concert version in April 1984 at | West Bank Cafe / Downstairs Theatre Bar |
+| Originally presented | The Burt Reynolds Jupiter Theatre |
+| Photographer | Ray Fisher |
+| Produced in association with | Janice Barandes, Martin Barandes |
 | dance captain | Cheryl Alexander |
 | music contractor | Billy Ward |
 | production photographer | Ray Fisher |
@@ -386,14 +546,12 @@ In a climax which commentators have described as "confusing", and "unbelievable"
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

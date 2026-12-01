@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-10-05"
   opening: "1995-10-12"
   closing: "1995-11-25"
 counts:
-  previews: null
+  previews: 8
   performances: 45
   intermissions: 1
 runtime_minutes: null
@@ -77,23 +77,81 @@ people:
       role: "music arranger"
       name: "John McDaniel"
       person_id: "58107"
+    - department: "music"
+      role: "Musical Director"
+      name: "Dick Gallagher"
+      person_id: "23469"
+    - department: "music"
+      role: "Conductor"
+      name: "Dick Gallagher"
+      person_id: "23469"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Andrew Lippa"
+      person_id: "4749"
     - department: "direction"
       role: "director"
+      name: "Scott Wittman"
+      person_id: "99090"
+    - department: "direction"
+      role: "Director"
       name: "Scott Wittman"
       person_id: "99090"
     - department: "design"
       role: "sound designer"
       name: "Otts Munderloh"
       person_id: "86389"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Hastings"
+      person_id: "57671"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Lighting Design Assistant"
+      name: "Michael Gottlieb"
+      person_id: "78717"
+    - department: "design"
+      role: "Sound Design Assistant"
+      name: "Geoff Fishburne"
+      person_id: "pbp-geofffishburne"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
   crew:
     - role: "production stage manager"
       name: "George Darveris"
       person_id: "38575"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "George Darveris"
+      person_id: "38575"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+    - instrument: "Drums"
+      performer: "Steve Bartosik"
+      person_id: "101478"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Rodney Jones"
+      person_id: "pbp-rodneyjones"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Mark Sherman"
+      person_id: "74800"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Tom Christensen"
+      person_id: "pbp-tomchristensen"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -167,9 +225,7 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -196,7 +252,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1995-10-12 |
-| Previewed from | — |
+| Previewed from | 1995-10-05 |
+| Previews | 8 |
 | Closed | 1995-11-25 |
 | Performances | 45 |
 | Intermissions | 1 |
@@ -224,10 +281,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Andrew Lippa |
+| Conductor | Dick Gallagher |
+| Musical Director | Dick Gallagher |
 | associate conductor | Andrew Lippa |
 | music arranger | John McDaniel |
 
@@ -235,18 +299,29 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Scott Wittman |
 | director | Scott Wittman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | John Hastings |
+| Lighting Design Assistant | Michael Gottlieb |
+| Sound Design | Otts Munderloh |
+| Sound Design Assistant | Geoff Fishburne |
 | sound designer | Otts Munderloh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Mark Andrews |
+| General Manager | Marvin A. Krauss Associates, Nina Skriloff |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Representative | James LL Morrison, Philip Rinaldi |
+| Producer | Jujamcyn Theaters |
 | advertising | Inc. Serino Coyne |
 | company manager | Mark Andrews |
 | general manager | Nina Skriloff |
@@ -257,16 +332,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | George Darveris |
 | production stage manager | George Darveris |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Bill Ellison |
+| Drums | Steve Bartosik |
+| Guitar | Rodney Jones |
+| Percussion | Mark Sherman |
+| Woodwinds | Tom Christensen |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Musical Arrangements | Dick Gallagher, Glen Roven, Jonathan Tunick, Marc Shaiman, Steven D. Bowen |
+| Conception | Scott Wittman |
+| Featured Songs | Julie Gold |
+| Featured Songs with Lyrics | Matt Dennis |
+| Musical Arrangements | John McDaniel |
+| Musical Coordinator | John Monaco |
+| Photographer | Joan Marcus |
+| Synthesizer | Andrew Lippa |
+| Writer | Jeffrey Richman |
 | bookwriter | Jeffrey Richman |
 | music arrangements (additional) | Marc Shaiman |
 | musical coordinator | John Monaco |
@@ -303,9 +394,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

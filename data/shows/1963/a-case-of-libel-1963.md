@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-10-07"
   opening: "1963-10-10"
   closing: "1964-05-09"
 counts:
-  previews: null
+  previews: 4
   performances: 242
   intermissions: 0
 runtime_minutes: null
@@ -163,12 +163,65 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Colonel Douglas"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Colonel Douglas"
+      performer: "Alexander Clark Jr."
+      person_id: "2598"
+      covers: null
+      start: null
+      end: null
+    - character: "David Strong"
+      performer: "Tom Hammond"
+      person_id: "105427"
+      covers: null
+      start: null
+      end: null
+    - character: "Abner Coles; Fred Alston; James Baldwin"
+      performer: "William Hindman"
+      person_id: "110853"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge"
+      performer: "Douglas McLean"
+      person_id: "25713"
+      covers: null
+      start: null
+      end: null
+    - character: "Dennis Corcoran"
+      performer: "Richard McMurray"
+      person_id: "92977"
+      covers: null
+      start: null
+      end: null
+    - character: "Boyd Bendix; Paul Cleary"
+      performer: "Wendell K Phillips"
+      person_id: "109671"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita Corcoran; Claire Marshall"
+      performer: "Lesley Woods"
+      person_id: "66632"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Sam Wanamaker"
+      person_id: "98223"
+    - department: "direction"
+      role: "Director"
       name: "Sam Wanamaker"
       person_id: "98223"
     - department: "design"
@@ -179,10 +232,28 @@ people:
       role: "lighting designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Joel Schenker"
+      person_id: "56611"
   crew:
     - role: "production stage manager"
       name: "Henri Caubisens"
@@ -190,8 +261,18 @@ people:
     - role: "stage manager"
       name: "Jack Woods"
       person_id: "50765"
+    - role: "Production Stage Manager"
+      name: "Henri Caubisens"
+      person_id: "45897"
+    - role: "Stage Manager"
+      name: "Jack Woods"
+      person_id: "50765"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Audra Lindley"
+      person_id: "7580"
+      character: "Anita Corcoran"
 box_office:
   source: null
   first_week: null
@@ -236,11 +317,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -277,7 +355,8 @@ A Case of Libel is a 1963 novel by the British writer John Bingham. Unlike his u
 | Field | Value |
 | --- | --- |
 | Opened | 1963-10-10 |
-| Previewed from | — |
+| Previewed from | 1963-10-07 |
+| Previews | 4 |
 | Closed | 1964-05-09 |
 | Performances | 242 |
 | Intermissions | 0 |
@@ -301,6 +380,7 @@ No pre-Broadway engagement recorded.
 | Cleary's Assistant | Tom Hammond |
 | Colonel Douglas | Alexander Clark Jr. |
 | Colonel Douglas | Philip Bourneuf |
+| Colonel Douglas | Philip Bourneuf |
 | Court Clerk | Douglas McLean |
 | Court Stenographer | William Hindman |
 | David Strong | Joel Crothers |
@@ -317,7 +397,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abner Coles; Fred Alston; James Baldwin | William Hindman | Understudy/Swing |
+| Anita Corcoran; Claire Marshall | Lesley Woods | Understudy/Swing |
+| Boyd Bendix; Paul Cleary | Wendell K Phillips | Understudy/Swing |
+| Colonel Douglas | Alexander Clark Jr. | Understudy/Swing |
+| David Strong | Tom Hammond | Understudy/Swing |
+| Dennis Corcoran | Richard McMurray | Understudy/Swing |
+| Judge | Douglas McLean | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anita Corcoran | Audra Lindley | Replacement Performer |
 
 ## Music
 
@@ -327,12 +421,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Wanamaker |
 | director | Sam Wanamaker |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ann Roth |
 | lighting designer | Donald Oenslager |
 
@@ -340,6 +438,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | John Larson |
+| General Manager | Victor Samrock |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Joel Schenker, Roger L Stevens |
 | casting | Terry Fay |
 | company manager | John Larson |
 | general manager | Victor Samrock |
@@ -350,6 +453,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Henri Caubisens |
+| Stage Manager | Jack Woods |
 | production stage manager | Henri Caubisens |
 | stage manager | Jack Woods |
 
@@ -361,6 +466,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Book "My Life in Court" | Louis Nizer |
+| Writer | Henry Denker |
 | assistant to donald oenslager | Klaus Holm |
 | assistant to miss roth | Albert Wolsky |
 | playwright | Henry Denker |
@@ -389,15 +496,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

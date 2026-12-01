@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-04-05"
   opening: "2001-04-17"
   closing: "2001-09-23"
 counts:
-  previews: null
+  previews: 13
   performances: 180
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2001-04-17"
       end: "2001-09-23"
@@ -464,6 +464,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Alan \"Otto\" Compton"
+      person_id: "pbp-alanottocompton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jim Moore"
+      person_id: "55521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jonathan L. Schwartz"
+      person_id: "pbp-jonathanlschwartz"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -472,10 +493,30 @@ people:
       role: "orchestrator"
       name: "James Prime"
       person_id: "52036"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "James Prime"
+      person_id: "52036"
     - department: "direction"
       role: "choreographer"
       name: "Jonathan Vanderkolff"
       person_id: "59212"
+    - department: "direction"
+      role: "Director"
+      name: "James Mason"
+      person_id: "51872"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jonathan Vanderkolff"
+      person_id: "59212"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Pinney"
+      person_id: "pbp-georgepinney"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jim Moore"
+      person_id: "55521"
     - department: "design"
       role: "lighting designer"
       name: "Hugh Vanstone"
@@ -492,6 +533,50 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mark Hood"
+      person_id: "pbp-markhood"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bobby Aitken"
+      person_id: "12236"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "US Associate Lighting Design"
+      name: "Traci Klainer"
+      person_id: "106052"
+    - department: "design"
+      role: "UK Associate Lighting Design"
+      name: "Oliver Fenwick"
+      person_id: "pbp-oliverfenwick"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Frank DenDanto"
+      person_id: "pbp-frankdendanto"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Tucker Howard"
+      person_id: "pbp-tuckerhoward"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -502,6 +587,21 @@ people:
     - role: "associate producer"
       name: "Donnie Vandoren"
       person_id: "24500"
+    - role: "Executive Producer"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "Producer"
+      name: "Cook Group Incorporated"
+      person_id: "19662"
+    - role: "Producer"
+      name: "Star of Indiana"
+      person_id: "pbp-starofindiana"
+    - role: "Associate Producer"
+      name: "Donnie Vandoren"
+      person_id: "24500"
+    - role: "Executive Producer"
+      name: "Matt Olin"
+      person_id: "pbp-mattolin"
   crew:
     - role: "stage manager"
       name: "Victor Lukas"
@@ -509,6 +609,18 @@ people:
     - role: "production stage manager"
       name: "William Coiner"
       person_id: "110402"
+    - role: "Production Manager"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Production Stage Manager"
+      name: "William Coiner"
+      person_id: "110402"
+    - role: "Stage Manager"
+      name: "Victor Lukas"
+      person_id: "107201"
+    - role: "Assistant Stage Manager"
+      name: "Janine Pangburn"
+      person_id: "pbp-janinepangburn"
   orchestra: []
   replacements: []
 box_office:
@@ -682,7 +794,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
@@ -711,7 +822,7 @@ sources:
 
 # Blast!
 
-*Original revue · opened 17 April 2001 at the Broadway Theatre (Broadway), New York*
+*Original revue · opened 17 April 2001 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -725,12 +836,13 @@ Blast! II Shockwave was written to include woodwind instruments, such as flute a
 | Field | Value |
 | --- | --- |
 | Opened | 2001-04-17 |
-| Previewed from | — |
+| Previewed from | 2001-04-05 |
+| Previews | 13 |
 | Closed | 2001-09-23 |
 | Performances | 180 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -777,6 +889,7 @@ No pre-Broadway engagement recorded.
 | Performer | Jeremiah Todd Huber |
 | Performer | Jesus Cantu Jr. |
 | Performer | Jim Moore |
+| Performer | Jim Moore |
 | Performer | "ii" Jim Moore |
 | Performer | Jodina Rosario Carey |
 | Performer | Joe Haworth |
@@ -803,6 +916,8 @@ No pre-Broadway engagement recorded.
 | Performer | Benjamin W Harloff |
 | Performer | Sanford R Jones |
 | Performer | Sean Terrell |
+| Performer | Alan "Otto" Compton |
+| Performer | Jonathan L. Schwartz |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -810,22 +925,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | James Prime |
 | orchestrator | James Prime |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Pinney, Jim Moore, Jonathan Vanderkolff |
+| Director | James Mason |
 | choreographer | Jonathan Vanderkolff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Frank DenDanto |
+| Assistant Sound Design | Tucker Howard |
+| Associate Scenic Design | Nancy Thun |
+| Costume Design | Mark Thompson |
+| Lighting Design | Hugh Vanstone |
+| Scenic Design | Mark Thompson |
+| Sound Design | Bobby Aitken, Mark Hood, Thomas Morse |
+| UK Associate Lighting Design | Oliver Fenwick |
+| US Associate Lighting Design | Traci Klainer |
 | associate scenic designer | Nancy Thun |
 | lighting designer | Hugh Vanstone |
 | scenic designer | Mark Thompson |
@@ -835,6 +966,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Donnie Vandoren |
+| Company Manager | Bill Schaeffer |
+| Executive Producer | Dodger Management Group, Matt Olin |
+| General Manager | Dodger Management Group |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Jacobs, Jackie Green, Susanne Tighe |
+| Producer | Cook Group Incorporated, Star of Indiana |
 | advertising | Inc. Serino Coyne |
 | associate producer | Donnie Vandoren |
 | company manager | William Schaeffer |
@@ -849,6 +990,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Janine Pangburn |
+| Production Manager | Tech Production Services, Inc. |
+| Production Stage Manager | William Coiner |
+| Stage Manager | Victor Lukas |
 | production stage manager | William Coiner |
 | stage manager | Victor Lukas |
 
@@ -860,6 +1005,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Jim Moore |
+| Music Arrangements | Chris Rasmussen, James Ancona, James Prime, Jeff Lee, Jonathan Vanderkolff, Josh Talbott, Michael Spiro, Paul Rennick, Thom Hannum, Wayne Downey |
+| Special Effects | Flying by Foy |
+| Technical Supervision | Tech Production Services, Inc. |
+| Tour Direction | Big League Theatricals, Dodger Touring Limited |
 | production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -900,7 +1050,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.

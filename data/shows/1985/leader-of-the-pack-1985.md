@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-02-21"
   opening: "1985-04-08"
   closing: "1985-07-21"
 counts:
-  previews: null
+  previews: 53
   performances: 120
   intermissions: 1
 runtime_minutes: null
@@ -170,7 +170,146 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ellie Greenwich (1980s)"
+      performer: "Ellie Greenwich"
+      person_id: "30036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Ellie Greenwich (1960s)"
+      performer: "Dinah Manoff"
+      person_id: "23598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus Sharkey"
+      performer: "Dennis Bailey"
+      person_id: "22998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Couple - Woman; Ensemble"
+      performer: "Shirley Black Brown"
+      person_id: "99890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lounge Singer"
+      performer: "Pattie Darcy Jones"
+      person_id: "87374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie Golden"
+      performer: "Annie Golden"
+      person_id: "6040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mickey; Waitress"
+      performer: "Jasmine Guy"
+      person_id: "pbp-jasmineguy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Darlene Love"
+      performer: "Darlene Love"
+      person_id: "21297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Couple - Man; Ensemble"
+      performer: "Keith McDaniel"
+      person_id: "63001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D.J. Voice; Ensemble"
+      performer: "Peter Neptune"
+      person_id: "89353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rosie"
+      performer: "Zora Rasmussen"
+      person_id: "112637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gina"
+      performer: "Gina Taylor"
+      person_id: "40605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Shelley"
+      performer: "Barbara Yeager"
+      person_id: "8429"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Young Ellie Greenwich (1960s)"
+      performer: "Pattie Darcy Jones"
+      person_id: "87374"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Lisa Grant"
+      person_id: "67988"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Golden"
+      performer: "Jasmine Guy"
+      person_id: "pbp-jasmineguy"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Kevyn Morrow"
+      person_id: "63734"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeff Barry"
+      performer: "Peter Neptune"
+      person_id: "89353"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellie Greenwich (1980s)"
+      performer: "Zora Rasmussen"
+      person_id: "112637"
+      covers: null
+      start: null
+      end: null
+    - character: "Gus Sharkey"
+      performer: "Joey Sheck"
+      person_id: "56670"
+      covers: null
+      start: null
+      end: null
+    - character: "Darlene Love"
+      performer: "Gina Taylor"
+      person_id: "40605"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -194,12 +333,40 @@ people:
       role: "dance music arranger"
       name: "Timothy Graphenreed"
       person_id: "105058"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jimmy Vivino"
+      person_id: "55716"
+    - department: "music"
+      role: "Conductor"
+      name: "Jimmy Vivino"
+      person_id: "55716"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Opening Dance Sequence Orchestrated"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Marc Shaiman"
+      person_id: "72057"
     - department: "direction"
       role: "assistant to the director"
       name: "Geneva Burke"
       person_id: "38066"
     - department: "direction"
       role: "director"
+      name: "Michael Peters"
+      person_id: "79062"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Peters"
+      person_id: "79062"
+    - department: "direction"
+      role: "Choreographer"
       name: "Michael Peters"
       person_id: "79062"
     - department: "design"
@@ -226,10 +393,51 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert De Mora"
+      person_id: "93968"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pamela Cooper"
+      person_id: "86623"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
   producers:
     - role: "producer"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Francine LeFrak"
+      person_id: "pbp-francinelefrak"
+    - role: "Producer"
+      name: "Clive Davis"
+      person_id: "pbp-clivedavis"
+    - role: "Producer"
+      name: "John Hart Associates, Inc."
+      person_id: "pbp-johnhartassociatesinc"
+    - role: "Producer"
+      name: "Rodger Hess"
+      person_id: "95295"
+    - role: "Producer"
+      name: "Richard M Kagan"
+      person_id: "92938"
   crew:
     - role: "assistant stage manager"
       name: "Christopher Gregory"
@@ -240,8 +448,21 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Kenneth Hanson"
+      person_id: "63352"
+    - role: "Assistant Stage Manager"
+      name: "Christopher Gregory"
+      person_id: "18083"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Rick Negron"
+      person_id: "pbp-ricknegron"
+      character: "Ensemble"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -320,11 +541,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -363,7 +581,8 @@ The musical had a brief off-Broadway run in 1984, followed by a 120-performance 
 | Field | Value |
 | --- | --- |
 | Opened | 1985-04-08 |
-| Previewed from | — |
+| Previewed from | 1985-02-21 |
+| Previews | 53 |
 | Closed | 1985-07-21 |
 | Performances | 120 |
 | Intermissions | 1 |
@@ -379,9 +598,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Annie Golden | Annie Golden |
 | D.J. Voice | Peter Neptune |
+| D.J. Voice; Ensemble | Peter Neptune |
+| Dance Couple - Man; Ensemble | Keith McDaniel |
 | Dance Couple - Woman | Shirley Black Brown |
+| Dance Couple - Woman; Ensemble | Shirley Black Brown |
+| Darlene Love | Darlene Love |
 | Ellie Greenwich (1980's) | Ellie Greenwich |
+| Ellie Greenwich (1980s) | Ellie Greenwich |
 | Ensemble | Christopher Gregory |
 | Ensemble | Danny Herman |
 | Ensemble | Jodi Moccia |
@@ -390,7 +615,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kevyn Morrow |
 | Ensemble | Lisa Grant |
 | Ensemble | Lon Hoyt |
+| Ensemble; Gina | Gina Taylor |
+| Ensemble; Lounge Singer | Pattie Darcy Jones |
+| Ensemble; Mickey; Waitress | Jasmine Guy |
+| Ensemble; Rosie | Zora Rasmussen |
+| Ensemble; Shelley | Barbara Yeager |
 | Gina | Gina Taylor |
+| Gus Sharkey | Dennis Bailey |
 | Jeff Barry | Patrick Cassidy |
 | Lounge Singer | Pattie Darcy |
 | Performer | Darlene Love |
@@ -399,17 +630,38 @@ No pre-Broadway engagement recorded.
 | Performer | Annie Golden |
 | Rosie | Zora Rasmussen |
 | Shelley | Barbara Yeager |
+| Young Ellie Greenwich (1960s) | Dinah Manoff |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie Golden | Jasmine Guy | Understudy/Swing |
+| Darlene Love | Gina Taylor | Understudy/Swing |
+| Ellie Greenwich (1980s) | Zora Rasmussen | Understudy/Swing |
+| Ensemble | Kevyn Morrow | Understudy/Swing |
+| Ensemble | Lisa Grant | Understudy/Swing |
+| Gus Sharkey | Joey Sheck | Understudy/Swing |
+| Jeff Barry | Peter Neptune | Understudy/Swing |
+| Young Ellie Greenwich (1960s) | Pattie Darcy Jones | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Rick Negron | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Daryl Waters |
+| Conductor | Jimmy Vivino |
+| Musical Director | Jimmy Vivino |
+| Opening Dance Sequence Orchestrated | Harold Wheeler |
+| Vocal Arrangements | Marc Shaiman |
 | associate conductor | Daryl Waters |
 | composer/lyricist | Phil Spector |
 | conductor | Jimmy Vivino |
@@ -420,6 +672,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Peters |
+| Director | Michael Peters |
 | assistant to the director | Geneva Burke |
 | director | Michael Peters |
 
@@ -427,6 +681,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert De Mora |
+| Hair Design | Phyllis Della |
+| Lighting Design | Pamela Cooper |
+| Scenic Design | Tony Walton |
+| Sound Design | Abe Jacob |
 | costume designer | Robert De Mora |
 | hair designer | Phyllis Della |
 | lighting designer | Pamela Cooper |
@@ -438,6 +697,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher |
+| Business Manager | Daniel F Kearns |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Susan Gustafson |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
+| Producer | Clive Davis, Elizabeth I McCann, Francine LeFrak, John Hart Associates, Inc., Nelle Nugent, Richard M Kagan, Rodger Hess |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | business manager | Daniel Kearns |
 | casting | Barry Moss |
@@ -450,6 +716,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Christopher Gregory |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Kenneth Hanson |
 | assistant stage manager | Christopher Gregory |
 | production stage manager | William Dodds |
 | stage manager | Kenneth Hanson |
@@ -462,6 +731,20 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Jack Heifner |
+| Assistant to Mr. Peters | Karen Burke |
+| Based on an Original Concept | Melanie Mintz |
+| Dance Arrangements | Timothy Graphenreed |
+| Dance Captain | Keith McDaniel |
+| Featured Songs | Ellen Foley, Ellie Greenwich, George "Shadow" Morton, Jeff Barry, Jeff Kent, Phil Spector, Tony Powers |
+| Liner Notes | Anne Beatts |
+| Music Adaptation | Jimmy Vivino |
+| Musical Coordinator | Mel Rodnon |
+| Opening Dance Sequence Composed | Harold Wheeler |
+| Photographer | Martha Swope |
+| Production Coordinator | Mary T Nealon |
+| Production Logo and Playbill Cover Design | Tony Walton |
+| Special Effects | Chic Silber |
 | bookwriter | Melanie Mintz |
 | dance captain | Keith McDaniel |
 | musical coordinator | Mel Rodnon |
@@ -511,13 +794,9 @@ After a brief flash-forward into the 1980s, we see a renewed adult Ellie Greenwi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

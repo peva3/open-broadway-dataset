@@ -310,7 +310,100 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Charmian; Egyptian"
+      performer: "Diana Corto"
+      person_id: "23259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roman Sentry; Roman Soldier"
+      performer: "George Blackwell"
+      person_id: "38387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Egyptian; Palace Official"
+      performer: "Marc Jordan"
+      person_id: "72013"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Caesar"
+      performer: "Larry Douglas"
+      person_id: "64682"
+      covers: null
+      start: null
+      end: null
+    - character: "Ftatateeta"
+      performer: "Fran Stevens"
+      person_id: "34500"
+      covers: null
+      start: null
+      end: null
+    - character: "Achillas"
+      performer: "John Baylis"
+      person_id: "56867"
+      covers: null
+      start: null
+      end: null
+    - character: "Britannus"
+      performer: "George Blackwell"
+      person_id: "38387"
+      covers: null
+      start: null
+      end: null
+    - character: "Roman Centurion"
+      performer: "Robert Carle"
+      person_id: "93851"
+      covers: null
+      start: null
+      end: null
+    - character: "Apollodorus"
+      performer: "Gordon Cook"
+      person_id: "41260"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleopatra"
+      performer: "Diana Corto"
+      person_id: "23259"
+      covers: null
+      start: null
+      end: null
+    - character: "Rufio"
+      performer: "Jack Dabdoub"
+      person_id: "50175"
+      covers: null
+      start: null
+      end: null
+    - character: "Ptolemy"
+      performer: "Jason Howard"
+      person_id: "53133"
+      covers: null
+      start: null
+      end: null
+    - character: "Charmian"
+      performer: "Geri Seignious"
+      person_id: "40062"
+      covers: null
+      start: null
+      end: null
+    - character: "Iris"
+      performer: "Priscilla Lopez"
+      person_id: "90430"
+      covers: null
+      start: null
+      end: null
+    - character: "Pothinus"
+      performer: "Alexander Orfaly"
+      person_id: "2683"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -334,8 +427,28 @@ people:
       role: "lyricist (additional)"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Dance and incidental music"
+      name: "Peter Howard"
+      person_id: "89231"
     - department: "direction"
       role: "director"
+      name: "Derek Goldby"
+      person_id: "23118"
+    - department: "direction"
+      role: "Director"
       name: "Derek Goldby"
       person_id: "23118"
     - department: "design"
@@ -346,6 +459,18 @@ people:
       role: "costume designer"
       name: "Michael Annals"
       person_id: "78419"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Henry Fownes"
@@ -353,6 +478,12 @@ people:
     - role: "producer (in association with)"
       name: "Seven Arts Corp"
       person_id: "99357"
+    - role: "Producer"
+      name: "Joseph Cates"
+      person_id: "59481"
+    - role: "Producer"
+      name: "Henry Fownes"
+      person_id: "46126"
   crew:
     - role: "stage manager"
       name: "Ellen Wittman"
@@ -360,6 +491,15 @@ people:
     - role: "production manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Production Manager"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Stage Manager"
+      name: "George Rondo"
+      person_id: "39327"
+    - role: "Stage Manager"
+      name: "Ellen Wittman"
+      person_id: "30026"
   orchestra: []
   replacements: []
 box_office:
@@ -391,11 +531,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -431,6 +569,7 @@ Her First Roman is a musical with music, lyrics, and book by Ervin Drake, based 
 | --- | --- |
 | Opened | 1968-10-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1968-11-02 |
 | Performances | 17 |
 | Intermissions | 1 |
@@ -450,6 +589,7 @@ No pre-Broadway engagement recorded.
 | Apollodorus | Cal Bellini |
 | Britannus | Brooks Morton |
 | Caesar | Richard Kiley |
+| Charmian; Egyptian | Diana Corto |
 | Cleopatra | Leslie Uggams |
 | Egyptian | Suzanne Rogers |
 | Egyptian | Trina Parks |
@@ -464,6 +604,7 @@ No pre-Broadway engagement recorded.
 | Egyptian | Priscilla Lopez |
 | Egyptian | Renee Rose |
 | Egyptian | Sally Neal |
+| Egyptian; Palace Official | Marc Jordan |
 | Ftatateeta | Claudia McNeil |
 | Iris | Barbara Sharma |
 | Palace Official | Marc Jordan |
@@ -472,6 +613,7 @@ No pre-Broadway engagement recorded.
 | Ptolemy | Philip Graves |
 | Roman Centurion | Jack Dabdoub |
 | Roman Sentry | George Blackwell |
+| Roman Sentry; Roman Soldier | George Blackwell |
 | Roman Soldier | Bill Gibbens |
 | Roman Soldier | Don Stomsvik |
 | Roman Soldier | Doug Spingler |
@@ -491,12 +633,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Achillas | John Baylis | Understudy/Swing |
+| Apollodorus | Gordon Cook | Understudy/Swing |
+| Britannus | George Blackwell | Understudy/Swing |
+| Caesar | Larry Douglas | Understudy/Swing |
+| Charmian | Geri Seignious | Understudy/Swing |
+| Cleopatra | Diana Corto | Understudy/Swing |
+| Ftatateeta | Fran Stevens | Understudy/Swing |
+| Iris | Priscilla Lopez | Understudy/Swing |
+| Pothinus | Alexander Orfaly | Understudy/Swing |
+| Ptolemy | Jason Howard | Understudy/Swing |
+| Roman Centurion | Robert Carle | Understudy/Swing |
+| Rufio | Jack Dabdoub | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance and incidental music | Peter Howard |
+| Music Orchestrations | Don Walker |
+| Musical Director | Peter Howard |
+| Vocal Arrangements | Don Walker |
 | composer (additional) | Jerry Bock |
 | lyricist | Ervin Drake |
 | lyricist (additional) | Sheldon Harnick |
@@ -507,12 +670,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Derek Goldby |
 | director | Derek Goldby |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Annals |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Michael Annals |
 | costume designer | Michael Annals |
 | lighting designer | Martin Aronstein |
 
@@ -520,6 +687,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Carl Samrock, Max Eisen |
+| Producer | Henry Fownes, Joseph Cates |
 | press representative | Carl Samrock |
 | producer | Henry Fownes |
 | producer (in association with) | Seven Arts Corp |
@@ -528,6 +697,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Tom Porter |
+| Stage Manager | Ellen Wittman, George Rondo |
 | production manager | Tom Porter |
 | stage manager | Ellen Wittman |
 
@@ -539,6 +710,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Caesar and Cleopatra" by | George Bernard Shaw |
+| Book | Ervin Drake |
+| Lyrics | Ervin Drake |
+| Music | Ervin Drake |
+| Produced in association with | Seven Arts Corp, Warner Brothers Theatre Ventures |
 | source material (based on play) | George Bernard Shaw |
 
 ## Box Office
@@ -560,7 +736,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -568,7 +743,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

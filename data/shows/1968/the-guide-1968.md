@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-02-19"
   opening: "1968-03-06"
   closing: "1968-03-09"
 counts:
-  previews: null
+  previews: 12
   performances: 5
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1968-03-06"
       end: "1968-03-09"
@@ -44,12 +44,150 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Villager"
+      performer: "Osceola Archer"
+      person_id: "86280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Officer"
+      performer: "John Branon"
+      person_id: "56959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Angela D'Ambrosia"
+      person_id: "pbp-angeladambrosia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chandra"
+      performer: "Peter DeAnda"
+      person_id: "89104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muthu"
+      performer: "Richard Dmitri"
+      person_id: "92665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shopkeeper"
+      performer: "Ian Edward"
+      person_id: "pbp-ianedward"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Vincente Elias"
+      person_id: "pbp-vincenteelias"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "John Patrick Hart"
+      person_id: "pbp-johnpatrickhart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Devi"
+      performer: "Madhur Jaffrey"
+      person_id: "71471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Velan"
+      performer: "Michael Kermoyan"
+      person_id: "78847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soma"
+      performer: "Martin Meyers"
+      person_id: "75319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raju"
+      performer: "Zia Mohyeddin"
+      person_id: "112589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Jerry Ram"
+      person_id: "pbp-jerryram"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Shireen Subramanya"
+      person_id: "pbp-shireensubramanya"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bhabani"
+      performer: "Titos Vandis"
+      person_id: "105172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ramu"
+      performer: "Vikas"
+      person_id: "pbp-vikas"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Raju"
+      performer: "Peter DeAnda"
+      person_id: "89104"
+      covers: null
+      start: null
+      end: null
+    - character: "Velan"
+      performer: "Ian Edward"
+      person_id: "pbp-ianedward"
+      covers: null
+      start: null
+      end: null
+    - character: "Bhabani"
+      performer: "Martin Meyers"
+      person_id: "75319"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Ravi Shankar"
+      person_id: "pbp-ravishankar"
     - department: "direction"
       role: "director"
+      name: "George L Sherman"
+      person_id: "38991"
+    - department: "direction"
+      role: "Director"
       name: "George L Sherman"
       person_id: "38991"
     - department: "design"
@@ -60,11 +198,24 @@ people:
       role: "scenic designer"
       name: "William Pitkin"
       person_id: "111320"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Noel Weiss"
       person_id: "85114"
-  crew: []
+    - role: "Producer"
+      name: "Noel Weiss"
+      person_id: "85114"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Roger Johnson Jr."
+      person_id: "95402"
+    - role: "Stage Manager"
+      name: "Donald King"
+      person_id: "pbp-donaldking"
   orchestra: []
   replacements: []
 box_office:
@@ -96,14 +247,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -121,19 +268,20 @@ sources:
 
 # The Guide
 
-*Original play · opened 06 March 1968 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 06 March 1968 at the Hudson Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1968-03-06 |
-| Previewed from | — |
+| Previewed from | 1968-02-19 |
+| Previews | 12 |
 | Closed | 1968-03-09 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -144,29 +292,57 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bhabani | Titos Vandis |
+| Boy | Jerry Ram |
+| Chandra | Peter DeAnda |
+| Devi | Madhur Jaffrey |
+| Muthu | Richard Dmitri |
 | Performer | Madhur Jaffrey |
 | Performer | Michael Kermoyan |
+| Police Officer | John Branon |
+| Raju | Zia Mohyeddin |
+| Ramu | Vikas |
+| Shopkeeper | Ian Edward |
+| Soma | Martin Meyers |
+| Velan | Michael Kermoyan |
+| Villager | Osceola Archer |
+| Villager | Angela D'Ambrosia |
+| Villager | John Patrick Hart |
+| Villager | Shireen Subramanya |
+| Villager | Vincente Elias |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bhabani | Martin Meyers | Understudy/Swing |
+| Raju | Peter DeAnda | Understudy/Swing |
+| Velan | Ian Edward | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Supervisor | Ravi Shankar |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | George L Sherman |
 | director | George L Sherman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Martin Aronstein |
 | lighting designer | Martin Aronstein |
 | scenic designer | William Pitkin |
 
@@ -174,11 +350,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Harvey B Sabinson, Jay Russell, Lee Solters |
+| Producer | Noel Weiss |
 | producer | Noel Weiss |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Roger Johnson Jr. |
+| Stage Manager | Donald King |
 
 ## Orchestra
 
@@ -188,6 +369,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | R. K. Narayan |
+| Temple Dance staged | Matteo |
+| Writer | Harvey Breit, Patricia Rinehart |
 | playwright | Patricia Rinehart |
 
 ## Box Office
@@ -208,17 +392,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

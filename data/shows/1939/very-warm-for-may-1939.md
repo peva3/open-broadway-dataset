@@ -415,6 +415,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miriam"
+      performer: "Miriam Franklin"
+      person_id: "80397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel"
+      performer: "Ethel Lynne"
+      person_id: "32109"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -431,6 +445,18 @@ people:
       role: "orchestrator"
       name: "Russell Bennett"
       person_id: "96925"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Emmett Dolan"
+      person_id: "94059"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Emmett Dolan"
+      person_id: "94059"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -443,8 +469,31 @@ people:
       role: "director (staging)"
       name: "Vincente Minnelli"
       person_id: "107491"
+    - department: "direction"
+      role: "Staging"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Harry Losee"
+      person_id: "44189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Costume Design"
+      name: "Vincente Minnelli"
+      person_id: "107491"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew:
@@ -454,6 +503,15 @@ people:
     - role: "assistant stage manager"
       name: "William Torpey"
       person_id: "111612"
+    - role: "Stage Manager"
+      name: "Frank Hall"
+      person_id: "35527"
+    - role: "Assistant Stage Manager"
+      name: "William Torpey"
+      person_id: "111612"
+    - role: "Assistant Stage Manager"
+      name: "Bernard C. Hayman"
+      person_id: "pbp-bernardchayman"
   orchestra: []
   replacements: []
 box_office:
@@ -527,6 +585,7 @@ Billboard magazine saw the show pre-Broadway, and was enthusiastic: "Prophesied 
 | --- | --- |
 | Opened | 1939-11-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-01-06 |
 | Performances | 59 |
 | Intermissions | 1 |
@@ -556,6 +615,7 @@ No pre-Broadway engagement recorded.
 | Eleanor | Eleanor Eberle |
 | Electrician | Bruce Evans |
 | Ethel | Ethel Lynn |
+| Ethel | Ethel Lynne |
 | Helen | Helen Bliss |
 | Helen II | Helen Donovan |
 | Homer | Charles Marlowe |
@@ -574,6 +634,7 @@ No pre-Broadway engagement recorded.
 | Lowell Pennyfeather | Max Showalter |
 | Marshal | Marshal Fisher |
 | May Graham | Grace McDonald |
+| Miriam | Miriam Franklin |
 | Miriam | Miriam Franklyn |
 | Miss Hyde | Kay Picture |
 | Miss Wasserman | Virginia Card |
@@ -604,10 +665,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Robert Emmett Dolan |
+| Musical Director | Robert Emmett Dolan |
+| Orchestrator | Robert Russell Bennett |
 | conductor | Robert Emmett Dolan |
 | lyricist | Oscar Hammerstein II |
 | orchestrator | Russell Bennett |
@@ -616,18 +684,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Albertina Rasch, Harry Losee |
+| Staging | Vincente Minnelli |
 | choreographer | Albertina Rasch |
 | director (book direction) | Oscar Hammerstein II |
 | director (staging) | Vincente Minnelli |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Vincente Minnelli |
+| Scenic Design | Vincente Minnelli |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Rowland Field |
+| General Manager | Robert Milford |
+| Press Representative | Nat N Dorfman |
+| Producer | Max Gordon |
 | associate press representative | Rowland Field |
 | general manager | Robert Milford |
 | press representative | Nat Dorfman |
@@ -637,6 +714,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bernard C. Hayman, William Torpey |
+| Stage Manager | Frank Hall |
 | assistant stage manager | William Torpey |
 | stage manager | Frank Hall |
 
@@ -648,6 +727,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Oscar Hammerstein II |
+| Direction of Book | Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Music | Jerome Kern |
+| Music Arrangements | Robert Russell Bennett |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -185,12 +185,28 @@ people:
       role: "director"
       name: "Tyrone Guthrie"
       person_id: "106367"
+    - department: "direction"
+      role: "Director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
     - department: "design"
       role: "lighting designer"
       name: "David Hays"
       person_id: "21829"
     - department: "design"
       role: "costume designer"
+      name: "Marie Day"
+      person_id: "73410"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
       name: "Marie Day"
       person_id: "73410"
   producers:
@@ -203,8 +219,14 @@ people:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
+      name: "Jack Hutt"
+      person_id: "50349"
+    - role: "Stage Manager"
       name: "Jack Hutt"
       person_id: "50349"
   orchestra: []
@@ -270,6 +292,7 @@ sources:
 | --- | --- |
 | Opened | 1960-12-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-12-10 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -313,6 +336,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -321,12 +348,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tyrone Guthrie |
 | director | Tyrone Guthrie |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Marie Day |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Marie Day |
 | lighting designer | David Hays |
 
@@ -334,6 +365,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Nat N Dorfman |
+| Producer | The Theatre Guild |
 | press representative | Nat Dorfman |
 | producer | Guild |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -343,6 +376,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Jack Hutt |
 | stage manager | Jack Hutt |
 
 ## Orchestra
@@ -353,6 +387,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Canadian Theatre Exchange, Ltd. |
+| Produced in Association with | Don Herbert |
+| Writer | Robertson Davies |
 | playwright | Robertson Davies |
 
 ## Box Office

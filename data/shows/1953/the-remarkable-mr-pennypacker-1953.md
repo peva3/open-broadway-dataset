@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1953-12-30"
       end: "1954-07-10"
@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pa Pennypacker"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Pennypacker"
+      performer: "Jackie Scholle"
+      person_id: "pbp-jackiescholle"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,14 +192,32 @@ people:
       role: "director"
       name: "Alan Schneider"
       person_id: "1926"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
     - department: "design"
       role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
       name: "Ben Edwards"
       person_id: "9169"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "stage manager"
       name: "Frederic de Wilde"
@@ -193,8 +225,26 @@ people:
     - role: "assistant stage manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Assistant Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Patricia Fay"
+      person_id: "86976"
+      character: "2nd Pupil"
+    - role: "Replacement Performer"
+      name: "Jada Rowland"
+      person_id: "51056"
+      character: "Elizabeth Pennypacker"
+    - role: "Replacement Performer"
+      name: "Jack Mullaney"
+      person_id: "pbp-jackmullaney"
+      character: "Wilbur Fifield"
 box_office:
   source: null
   first_week: null
@@ -251,7 +301,7 @@ sources:
 
 # The Remarkable Mr. Pennypacker
 
-*Original play · opened 30 December 1953 at the Walter Kerr Theatre, New York*
+*Original play · opened 30 December 1953 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -264,11 +314,12 @@ At the turn of the 20th century, businessman Horace Pennypacker Jr., has two fam
 | --- | --- |
 | Opened | 1953-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-07-10 |
 | Performances | 221 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -287,6 +338,7 @@ No pre-Broadway engagement recorded.
 | David Pennypacker | Lewis Scholle |
 | Dr. Fifield | Glenn Anders |
 | Edward Pennypacker | Jack Scholle |
+| Edward Pennypacker | Jackie Scholle |
 | Elizabeth Pennypacker | Roni Dengel |
 | Grampa Pennypacker | Thomas Chalmers |
 | Henry Pennypacker | John Reese |
@@ -294,6 +346,7 @@ No pre-Broadway engagement recorded.
 | Laurie Pennypacker | Nancy Devlin |
 | Ma Pennypacker | Martha Scott |
 | Pa Pennypacker | Meredith |
+| Pa Pennypacker | Burgess Meredith |
 | Policeman | James Holden |
 | Quinlan | William Lanteau |
 | Sheriff | Howard Fischer |
@@ -306,6 +359,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 2nd Pupil | Patricia Fay | Replacement Performer |
+| Elizabeth Pennypacker | Jada Rowland | Replacement Performer |
+| Wilbur Fifield | Jack Mullaney | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -314,18 +375,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | Oscar E Olesen |
+| Press Representative | Barry Hyams, Martin Shwartz |
+| Producer | Robert Whitehead, Roger L Stevens |
 | casting | Terry Fay |
 | company manager | Oscar E Olesen |
 | press representative | Martin Shwartz |
@@ -335,6 +403,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Howard Fischer |
+| Stage Manager | Frederic de Wilde |
 | assistant stage manager | Howard Fischer |
 | stage manager | Frederic de Wilde |
 
@@ -346,6 +416,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Schneider | Joy Small |
+| Music | Jack Kelly's Ensemble |
+| Radio-TV Representative | Maxine Keith |
+| Writer | Liam O'Brien |
 | assistant to mr. schneider | Joy Small |
 | playwright | Liam O'Brien |
 | production associate | Virginia Bolen |

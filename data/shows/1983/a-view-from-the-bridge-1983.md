@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-01-27"
   opening: "1983-02-03"
   closing: "1983-06-12"
 counts:
-  previews: null
+  previews: 5
   performances: 149
   intermissions: 0
 runtime_minutes: null
@@ -149,7 +149,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Rodolpho"
+      performer: "Joseph Adams"
+      person_id: "59378"
+      covers: null
+      start: null
+      end: null
+    - character: "Beatrice"
+      performer: "Rose Arrick"
+      person_id: "96046"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie; Second Immigration Officer"
+      performer: "Michael Baseleon"
+      person_id: "78452"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfieri"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine"
+      performer: "Yolanda Lloyd"
+      person_id: "112289"
+      covers: null
+      start: null
+      end: null
+    - character: "Marco"
+      performer: "Stephen Mendillo"
+      person_id: "101346"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Tom Nardini"
+      person_id: "105530"
+      covers: null
+      start: null
+      end: null
+    - character: "First Immigration Officer; Mr. Lipari"
+      performer: "Paul Perri"
+      person_id: "87904"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,6 +205,14 @@ people:
       role: "director"
       name: "Arvin Brown"
       person_id: "7444"
+    - department: "direction"
+      role: "Director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "direction"
+      role: "Fight Staging"
+      name: "BH Barry"
+      person_id: "7994"
     - department: "design"
       role: "costume designer"
       name: "Bill Walker"
@@ -167,6 +223,18 @@ people:
       person_id: "47695"
     - department: "design"
       role: "lighting designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hugh Landwehr"
+      person_id: "47695"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ronald Wallace"
       person_id: "95820"
   producers:
@@ -182,6 +250,21 @@ people:
     - role: "producer"
       name: "Sidney Shlenker"
       person_id: "100172"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Sidney Shlenker"
+      person_id: "100172"
+    - role: "Associate Producer"
+      name: "Barbara Livitz"
+      person_id: "8294"
+    - role: "Executive Producer"
+      name: "M Bufman"
+      person_id: "70583"
+    - role: "Original Producer"
+      name: "The Long Wharf Theatre"
+      person_id: "pbp-thelongwharftheatre"
   crew:
     - role: "assistant stage manager"
       name: "Barbara Schneider"
@@ -189,6 +272,12 @@ people:
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Assistant Stage Manager"
+      name: "Barbara Schneider"
+      person_id: "8380"
   orchestra: []
   replacements: []
 box_office:
@@ -250,11 +339,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -291,7 +377,8 @@ The play is set in 1950s America, in an Italian-American neighborhood near the B
 | Field | Value |
 | --- | --- |
 | Opened | 1983-02-03 |
-| Previewed from | — |
+| Previewed from | 1983-01-27 |
+| Previews | 5 |
 | Closed | 1983-06-12 |
 | Performances | 149 |
 | Intermissions | 0 |
@@ -329,7 +416,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfieri | Mitchell Jason | Understudy/Swing |
+| Beatrice | Rose Arrick | Understudy/Swing |
+| Catherine | Yolanda Lloyd | Understudy/Swing |
+| Eddie; Second Immigration Officer | Michael Baseleon | Understudy/Swing |
+| First Immigration Officer; Mr. Lipari | Paul Perri | Understudy/Swing |
+| Marco | Stephen Mendillo | Understudy/Swing |
+| Rodolpho | Joseph Adams | Understudy/Swing |
+| Tony | Tom Nardini | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -339,12 +439,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arvin Brown |
+| Fight Staging | BH Barry |
 | director | Arvin Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Walker |
+| Lighting Design | Ronald Wallace |
+| Scenic Design | Hugh Landwehr |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | Hugh Landwehr |
@@ -353,6 +458,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Barbara Livitz |
+| Casting | Deborah Brown |
+| Casting Consultant | McCorkle/Sturtevant |
+| Company Manager | Helen V Meier |
+| Executive Producer | M Bufman |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Fred Nathan &amp; Associates |
+| National Press Representative | Charles Cinnamon |
+| Original Producer | The Long Wharf Theatre |
+| Producer | Sidney Shlenker, Zev Buffman |
 | advertising | Ash  LeDonne |
 | associate producer | Barbara Livitz |
 | casting | Deborah Brown |
@@ -369,6 +485,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Barbara Schneider |
+| Production Stage Manager | James Harker |
 | assistant stage manager | Barbara Schneider |
 | production stage manager | James Harker |
 
@@ -380,6 +498,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Consultant | Tim Monich |
+| Photographer | Martha Swope |
+| Technical Supervisor | Jeremiah J Harris |
+| Writer | Arthur Miller |
 | dialect consultant | Tim Monich |
 | playwright | Arthur Miller |
 | production photographer | Martha Swope |
@@ -411,14 +533,12 @@ The action is narrated by Alfieri, who was raised in 1900s Italy but is now work
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

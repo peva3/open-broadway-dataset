@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-10-03"
   opening: "1984-10-11"
   closing: "1985-06-09"
 counts:
-  previews: null
+  previews: 9
   performances: 276
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1984-10-11"
       end: "1985-06-09"
@@ -128,7 +128,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Irvin; Policeman; Sturdyvant"
+      performer: "Peter Boyden"
+      person_id: "89037"
+      covers: null
+      start: null
+      end: null
+    - character: "Cutler"
+      performer: "Bill Cobbs"
+      person_id: "11079"
+      covers: null
+      start: null
+      end: null
+    - character: "Slow Drag; Toledo"
+      performer: "Arthur French"
+      person_id: "7004"
+      covers: null
+      start: null
+      end: null
+    - character: "Dussie Mae; Ma Rainey"
+      performer: "Ebony Jo Ann"
+      person_id: "26511"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,8 +160,16 @@ people:
       role: "musical director"
       name: "Dwight Andrews"
       person_id: "25966"
+    - department: "music"
+      role: "Musical Director"
+      name: "Dwight D Andrews"
+      person_id: "25972"
     - department: "direction"
       role: "director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "direction"
+      role: "Director"
       name: "Lloyd Richards"
       person_id: "68260"
     - department: "design"
@@ -156,6 +188,22 @@ people:
       role: "lighting designer"
       name: "Peter Maradudin"
       person_id: "89313"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Henry McClennahan"
+      person_id: "16467"
+    - department: "design"
+      role: "Costume Design"
+      name: "Daphne Pascucci"
+      person_id: "21240"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Maradudin"
+      person_id: "89313"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
   producers:
     - role: "producer"
       name: "Frederick M Zollo"
@@ -166,6 +214,30 @@ people:
     - role: "producer (original producer)"
       name: "Yale Repertory Theatre"
       person_id: "112215"
+    - role: "Producer"
+      name: "Ivan Bloch"
+      person_id: "pbp-ivanbloch"
+    - role: "Producer"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Associate Producer"
+      name: "Bart Berman"
+      person_id: "pbp-bartberman"
+    - role: "Associate Producer"
+      name: "Hart Productions"
+      person_id: "pbp-hartproductions"
+    - role: "Associate Producer"
+      name: "William P Suter"
+      person_id: "111283"
+    - role: "Producer (Uncredited)"
+      name: "Nicholas Paleologos"
+      person_id: "pbp-nicholaspaleologos"
+    - role: "Original Producer"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
   crew:
     - role: "stage manager"
       name: "K White"
@@ -173,6 +245,12 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "K White"
+      person_id: "61668"
   orchestra: []
   replacements: []
 box_office:
@@ -249,11 +327,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -278,7 +353,7 @@ sources:
 
 # Ma Rainey's Black Bottom
 
-*Original play · opened 11 October 1984 at the Cort Theatre (Broadway), New York*
+*Original play · opened 11 October 1984 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -290,12 +365,13 @@ Ma Rainey's Black Bottom was published in the early 1980s and premiered at the E
 | Field | Value |
 | --- | --- |
 | Opened | 1984-10-11 |
-| Previewed from | — |
+| Previewed from | 1984-10-03 |
+| Previews | 9 |
 | Closed | 1985-06-09 |
 | Performances | 276 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -325,24 +401,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cutler | Bill Cobbs | Understudy/Swing |
+| Dussie Mae; Ma Rainey | Ebony Jo Ann | Understudy/Swing |
+| Irvin; Policeman; Sturdyvant | Peter Boyden | Understudy/Swing |
+| Slow Drag; Toledo | Arthur French | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Dwight D Andrews |
 | musical director | Dwight Andrews |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Lloyd Richards |
 | director | Lloyd Richards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Daphne Pascucci |
+| Lighting Design | Peter Maradudin |
+| Scenic Design | Charles Henry McClennahan |
+| Sound Design | Jan Nebozenko |
 | costume designer | Daphne Pascucci |
 | lighting designer | Peter Maradudin |
 | scenic designer | Charles Henry McClennahan |
@@ -352,6 +443,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Bart Berman, Hart Productions, William P Suter |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | Kingwill &amp; Goossen, Inc. |
+| Original Producer | Yale Repertory Theatre |
+| Press Representative | Jeffrey Richards Associates |
+| Producer | Frederick Zollo, Ivan Bloch, Robert Cole |
+| Producer (Uncredited) | Nicholas Paleologos |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the general managers | Susan Sampliner |
 | associate producer | William P Suter |
@@ -365,6 +464,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | K White |
 | production stage manager | Mortimer Halpern |
 | stage manager | K White |
 
@@ -376,6 +477,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featuring "Doctor Jazz" written | Walter Melrose |
+| Featuring "Doctor Jazz" written by | Joseph Oliver |
+| Featuring "Hear Me Talking to You" written | Louis Armstrong |
+| Featuring "Ma Rainey's Black Bottom" and "See See Rider" written by | Ma Rainey |
+| Featuring "Trust No Man" written by | Lillian Hardeway Henderson |
+| Musician | Angela Bassett |
+| Photographer | Bert Andrews |
+| Writer | August Wilson |
 | associate to the production | Georgianne Walken |
 | playwright | August Wilson |
 | production photographer | Bert Andrews |
@@ -408,14 +517,12 @@ By the time Ma Rainey arrives with entourage in tow, recording has fallen badly 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

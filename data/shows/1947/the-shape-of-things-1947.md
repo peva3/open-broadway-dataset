@@ -116,6 +116,7 @@ The Shape of Things is a 2003 romantic drama film written and directed by Neil L
 | --- | --- |
 | Opened | 1947-07-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-08-09 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -138,6 +139,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

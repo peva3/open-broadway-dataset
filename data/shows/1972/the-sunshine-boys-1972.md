@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-12-18"
   opening: "1972-12-20"
   closing: "1974-04-21"
 counts:
-  previews: null
+  previews: 2
   performances: 538
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Patient"
+      performer: "Joe Young"
+      person_id: "pbp-joeyoung"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Registered Nurse"
+      performer: "Cynthia Belgrave"
+      person_id: "20178"
+      covers: null
+      start: null
+      end: null
+    - character: "Al Lewis"
+      performer: "Clement Fowler"
+      person_id: "18962"
+      covers: null
+      start: null
+      end: null
+    - character: "Sketch Nurse"
+      performer: "Darlene Parks"
+      person_id: "21298"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie; Patient"
+      performer: "George Rando"
+      person_id: "39291"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -119,6 +150,10 @@ people:
       role: "assistant to the director"
       name: "Theodore S Chapin"
       person_id: "104188"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Arkin"
+      person_id: "1751"
     - department: "design"
       role: "costume designer"
       name: "Albert Wolsky"
@@ -135,6 +170,22 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Costume Design"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "John D Quaglia"
+      person_id: "57215"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
@@ -142,6 +193,12 @@ people:
     - role: "producer (original producer)"
       name: "Inc. Nancy Enterprises"
       person_id: "83475"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
   crew:
     - role: "assistant stage manager"
       name: "James Bernardi"
@@ -149,8 +206,56 @@ people:
     - role: "stage manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Stage Manager"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "Assistant Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "Stage Manager"
+      name: "Joe Calvan"
+      person_id: "56263"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lou Jacobi"
+      person_id: "68898"
+      character: "Al Lewis"
+    - role: "Replacement Performer"
+      name: "John Batiste"
+      person_id: "56862"
+      character: "Ben Silverman"
+    - role: "Replacement Performer"
+      name: "Jeremy Stevens"
+      person_id: "54756"
+      character: "Eddie; Ben Silverman"
+    - role: "Replacement Performer"
+      name: "James Bernardi"
+      person_id: "51218"
+      character: "Eddie; Patient"
+    - role: "Replacement Performer"
+      name: "Rosetta LeNoire"
+      person_id: "96322"
+      character: "Registered Nurse"
+    - role: "Replacement Performer"
+      name: "Rosette LeNoir"
+      person_id: "pbp-rosettelenoir"
+      character: "Registered Nurse"
+    - role: "Replacement Performer"
+      name: "Sandra O'Neil"
+      person_id: "pbp-sandraoneil"
+      character: "Sketch Nurse"
+    - role: "Replacement Performer"
+      name: "Jack Gilford"
+      person_id: "50271"
+      character: "Willie Clark"
+    - role: "Replacement Performer"
+      name: "Arny Freeman"
+      person_id: "6764"
+      character: "Willie Clark"
 box_office:
   source: null
   first_week: null
@@ -225,11 +330,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -265,7 +367,8 @@ The Sunshine Boys is an original two-act play written by Neil Simon that premier
 | Field | Value |
 | --- | --- |
 | Opened | 1972-12-20 |
-| Previewed from | — |
+| Previewed from | 1972-12-18 |
+| Previews | 2 |
 | Closed | 1974-04-21 |
 | Performances | 538 |
 | Intermissions | 0 |
@@ -286,6 +389,7 @@ No pre-Broadway engagement recorded.
 | Ben Silverman | Lewis J Stadlen |
 | Eddie | George Rando |
 | Eddie | John Batiste |
+| Patient | Joe Young |
 | Registered Nurse | Cynthia Belgrave |
 | Registered Nurse | Minnie Gentry |
 | Sketch Nurse | Darlene Parks |
@@ -297,7 +401,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al Lewis | Clement Fowler | Understudy/Swing |
+| Eddie; Patient | George Rando | Understudy/Swing |
+| Registered Nurse | Cynthia Belgrave | Understudy/Swing |
+| Sketch Nurse | Darlene Parks | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al Lewis | Lou Jacobi | Replacement Performer |
+| Ben Silverman | John Batiste | Replacement Performer |
+| Eddie; Ben Silverman | Jeremy Stevens | Replacement Performer |
+| Eddie; Patient | James Bernardi | Replacement Performer |
+| Registered Nurse | Rosetta LeNoire | Replacement Performer |
+| Registered Nurse | Rosette LeNoir | Replacement Performer |
+| Sketch Nurse | Sandra O'Neil | Replacement Performer |
+| Willie Clark | Jack Gilford | Replacement Performer |
+| Willie Clark | Arny Freeman | Replacement Performer |
 
 ## Music
 
@@ -307,6 +430,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Arkin |
 | assistant to the director | Theodore S Chapin |
 | director | Alan Arkin |
 
@@ -314,6 +438,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Albert Wolsky |
+| Hair Design | John D Quaglia |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Kert F Lundell |
 | costume designer | Albert Wolsky |
 | hair designer | John Quaglia |
 | lighting designer | Tharon Musser |
@@ -323,6 +451,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, The Blaine Thompson Agency |
+| Casting | Otto &amp; Windsor |
+| General Manager | Jose Véga |
+| Press Representative | Cheryl Sue Dolby, Harvey B Sabinson, Solters / Sabinson / Roskin Inc. |
+| Producer | Emanuel Azenberg, Eugene V Wolsk |
 | advertising | Matthew Serino |
 | general manager | Jose Véga |
 | press representative | Harvey B Sabinson |
@@ -333,6 +466,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Bernardi |
+| Stage Manager | James Bernardi, Joe Calvan, Tom Porter |
 | assistant stage manager | James Bernardi |
 | stage manager | Tom Porter |
 
@@ -344,6 +479,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Lipton Tea Commercial" arranged | Lee Schumer |
+| All voices and instruments in "Lipton Tea Commerical" | Don Elliott |
+| Assistant | Douglas Baker |
+| Assistant to Ms. Musser | Spencer Mosse |
+| Photographer | Martha Swope |
+| Production Supervisor | Tom Porter |
+| Writer | Neil Simon |
 | assistant to ms. musser | Spencer Mosse |
 | playwright | Neil Simon |
 | production photographer | Martha Swope |
@@ -379,14 +521,12 @@ Neil Simon was inspired by two venerable vaudeville teams. The longevity of "Lew
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

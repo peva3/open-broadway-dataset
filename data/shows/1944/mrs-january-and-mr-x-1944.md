@@ -143,6 +143,14 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Elliott Nugent"
+      person_id: "30081"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -151,8 +159,19 @@ people:
       role: "scenic designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Adrian"
+      person_id: "pbp-adrian"
   producers:
     - role: "producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+    - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
   crew:
@@ -160,6 +179,12 @@ people:
       name: "John Holden"
       person_id: "57738"
     - role: "assistant stage manager"
+      name: "Robert F Simon"
+      person_id: "94080"
+    - role: "Stage Manager"
+      name: "John Holden"
+      person_id: "57738"
+    - role: "Assistant Stage Manager"
       name: "Robert F Simon"
       person_id: "94080"
   orchestra: []
@@ -225,6 +250,7 @@ sources:
 | --- | --- |
 | Opened | 1944-03-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-05-06 |
 | Performances | 43 |
 | Intermissions | 0 |
@@ -262,6 +288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -270,12 +300,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Sircom, Elliott Nugent |
 | director (staging) | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Adrian |
+| Scenic Design | Paul Morrison |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Paul Morrison |
 
@@ -283,6 +316,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Marian Byram, Phyllis Perlman |
+| Producer | Richard Meyers |
 | press representative | Phyllis Perlman |
 | producer | Richard Meyers |
 
@@ -290,6 +325,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert F Simon |
+| Stage Manager | John Holden |
 | assistant stage manager | Robert F Simon |
 | stage manager | John Holden |
 
@@ -301,6 +338,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Zoe Akins |
 | playwright | Zoe Akins |
 
 ## Box Office

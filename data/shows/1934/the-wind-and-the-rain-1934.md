@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-02-01"
-  closing: null
+  closing: "1934-05-12"
 counts:
   previews: null
   performances: 119
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1934-02-01"
-      end: null
+      end: "1934-05-12"
       note: null
   pre_broadway:
     flagged: false
@@ -101,14 +101,28 @@ people:
       role: "director (staging)"
       name: "Walter Hart"
       person_id: "109097"
+    - department: "direction"
+      role: "Staging"
+      name: "Walter Hart"
+      person_id: "109097"
     - department: "design"
       role: "scenic designer"
+      name: "Philip Gelb"
+      person_id: "89721"
+    - department: "design"
+      role: "Scenic Design"
       name: "Philip Gelb"
       person_id: "89721"
   producers:
     - role: "producer"
       name: "George Kondolf"
       person_id: "38976"
+    - role: "Producer"
+      name: "George Kondolf"
+      person_id: "38976"
+    - role: "Producer"
+      name: "Walter Hart"
+      person_id: "109097"
   crew: []
   orchestra: []
   replacements: []
@@ -145,7 +159,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -175,12 +188,13 @@ sources:
 | --- | --- |
 | Opened | 1934-02-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-05-12 |
 | Performances | 119 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -206,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,18 +232,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Walter Hart |
 | director (staging) | Walter Hart |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Philip Gelb |
 | scenic designer | Philip Gelb |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George Kondolf, Walter Hart |
 | producer | George Kondolf |
 
 ## Stage Crew
@@ -240,6 +261,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Merton Hodge |
 | playwright | Merton Hodge |
 
 ## Box Office
@@ -260,7 +282,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

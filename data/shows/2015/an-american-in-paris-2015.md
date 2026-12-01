@@ -14,12 +14,12 @@ dates:
   closing: "2016-10-09"
 counts:
   previews: null
-  performances: 0
+  performances: 623
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "2015-04-12"
       end: "2016-10-09"
@@ -254,7 +254,208 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jerry Mulligan"
+      performer: "Robert Fairchild"
+      person_id: "94084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dimitri Kleioris"
+      person_id: "pbp-dimitrikleioris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Garen Scribner"
+      person_id: "37589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lise Dassin"
+      performer: "Leanne Cope"
+      person_id: "65523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milo Davenport"
+      performer: "Jill Paice"
+      person_id: "55402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adam Hochberg"
+      performer: "Brandon Uranowitz"
+      person_id: "12674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matthew Scott"
+      person_id: "76768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henri Baurel"
+      performer: "Max von Essen"
+      person_id: "77447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Cusumano"
+      person_id: "78570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Taeler Elyse Cyrus"
+      person_id: "102928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga; Ensemble"
+      performer: "Rebecca Eichenberger"
+      person_id: "91861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sara Esty"
+      person_id: "98623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Garen Scribner"
+      person_id: "37589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsieur Baurel; Ensemble"
+      performer: "Scott Willis"
+      person_id: "99087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Z; Ensemble"
+      performer: "Victor J. Wisehart"
+      person_id: "pbp-victorjwisehart"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Olga"
+      performer: "Caitlin Abraham"
+      person_id: "13968"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ashlee Dupre"
+      person_id: "7460"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Madame Baurel; Olga"
+      performer: "Jennie Ford"
+      person_id: "54457"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kurt Froman"
+      person_id: "64215"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Gia Mongell"
+      person_id: "40405"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Adam Rogers"
+      person_id: "820"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Mr. Z"
+      performer: "Sam Rogers"
+      person_id: "98181"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Adam Hochberg; Mr. Z; Monsieur Baurel"
+      performer: "Sam Strasfeld"
+      person_id: "98211"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry Mulligan"
+      performer: "Garen Scribner"
+      person_id: "37589"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry Mulligan; Henri Baurel"
+      performer: "Nathan Madden"
+      person_id: "83934"
+      covers: null
+      start: null
+      end: null
+    - character: "Lise Dassin"
+      performer: "Sara Esty"
+      person_id: "98623"
+      covers: null
+      start: null
+      end: null
+    - character: "Lise Dassin"
+      performer: "Allison Walsh"
+      person_id: "3889"
+      covers: null
+      start: null
+      end: null
+    - character: "Adam Hochberg; Henri Baurel"
+      performer: "Will Burton"
+      person_id: "109929"
+      covers: null
+      start: null
+      end: null
+    - character: "Milo Davenport"
+      performer: "Rebecca Riker"
+      person_id: "91890"
+      covers: null
+      start: null
+      end: null
+    - character: "Milo Davenport"
+      performer: "Sarrah Strimel"
+      person_id: "98845"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Baurel"
+      performer: "Rebecca Eichenberger"
+      person_id: "91861"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -282,6 +483,50 @@ people:
       role: "music supervisor"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "music"
+      role: "Music Director"
+      name: "Brad Haak"
+      person_id: "12570"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Conductor"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Greg Anthony Rassen"
+      person_id: "41873"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Andrew Blanco"
+      person_id: "pbp-andrewblanco"
+    - department: "music"
+      role: "Conductor"
+      name: "Brad Haak"
+      person_id: "12570"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Andrew Blanco"
+      person_id: "pbp-andrewblanco"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Joey Chancey"
+      person_id: "56649"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Christopher Austin"
+      person_id: "18006"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Bill Elliott"
+      person_id: "11116"
     - department: "direction"
       role: "director and choreographer"
       name: "Christopher Wheeldon"
@@ -298,6 +543,38 @@ people:
       role: "fight director"
       name: "Unkledave's Fight House"
       person_id: "106441"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Wheeldon"
+      person_id: "18174"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Christopher Wheeldon"
+      person_id: "18174"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jacquelin Barrett"
+      person_id: "50918"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Dontee Kiehn"
+      person_id: "24509"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Dontee Kiehn"
+      person_id: "24509"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Unkledave's Fight House"
+      person_id: "106441"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Hannah Ryan"
+      person_id: "pbp-hannahryan"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Sean Maurice Kelly"
+      person_id: "pbp-seanmauricekelly"
     - department: "design"
       role: "projection design"
       name: "59+Productions"
@@ -314,6 +591,66 @@ people:
       role: "lighting design"
       name: "Natasha Katz"
       person_id: "83878"
+    - department: "design"
+      role: "Set and Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Projection Design"
+      name: "59 Studio"
+      person_id: "pbp-59studio"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Makeup"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Lynette Mauro"
+      person_id: "70399"
+    - department: "design"
+      role: "Associate Costume Designer (U.S.)"
+      name: "Lisa Zinni"
+      person_id: "68067"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jaimie Todd"
+      person_id: "pbp-jaimietodd"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Betsy Dodd"
+      person_id: "pbp-betsydodd"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Jenks"
+      person_id: "pbp-amandajenks"
   producers:
     - role: "producer"
       name: "Adam Zotovich"
@@ -327,6 +664,81 @@ people:
     - role: "producer (as a member of kallish-weinstein)"
       name: "Jan Kallish"
       person_id: "52400"
+    - role: "Producer"
+      name: "Stuart Oken"
+      person_id: "101859"
+    - role: "Producer"
+      name: "Van Kaplan"
+      person_id: "pbp-vankaplan"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Darren Bagert"
+      person_id: "pbp-darrenbagert"
+    - role: "Producer"
+      name: "Carole L. Haber"
+      person_id: "pbp-carolelhaber"
+    - role: "Producer"
+      name: "James Nederlander"
+      person_id: "pbp-jamesnederlander"
+    - role: "Producer"
+      name: "Five Cent Productions"
+      person_id: "pbp-fivecentproductions"
+    - role: "Producer"
+      name: "Michael Leavitt"
+      person_id: "pbp-michaelleavitt"
+    - role: "Producer"
+      name: "Apples and Oranges Studios/Dominion Pictures"
+      person_id: "pbp-applesandorangesstudiosdominionpictures"
+    - role: "Producer"
+      name: "Roger Berlind/Arch Road"
+      person_id: "pbp-rogerberlindarchroad"
+    - role: "Producer"
+      name: "Simone Genatt Haft/Marc Routh"
+      person_id: "pbp-simonegenatthaftmarcrouth"
+    - role: "Producer"
+      name: "Triptyk Studios/Spencer Ross"
+      person_id: "pbp-triptykstudiosspencerross"
+    - role: "Producer"
+      name: "Ed Walson/Peter May"
+      person_id: "pbp-edwalsonpetermay"
+    - role: "Producer"
+      name: "Adam Zotovich/Celia Atkin"
+      person_id: "pbp-adamzotovichceliaatkin"
+    - role: "Producer"
+      name: "Eugene Beard/Julie Boardman/Kallish-Weinstein"
+      person_id: "pbp-eugenebeardjulieboardmankallishweinstein"
+    - role: "Producer"
+      name: "Stuart Ditsky/Jim Herbert/Sandy Robertson"
+      person_id: "pbp-stuartditskyjimherbertsandyrobertson"
+    - role: "Producer"
+      name: "Suzanne Friedman/Independent Presenters Network/Wonderful Productions"
+      person_id: "pbp-suzannefriedmanindependentpresentersnetworkwonderfulproducti"
+    - role: "Producer"
+      name: "The Leonore S. Gershwin 1987 Trust/Jenkins-Taylor/Proctors"
+      person_id: "pbp-theleonoresgershwin1987trustjenkinstaylorproctors"
+    - role: "Producer"
+      name: "Harriet Newman Leve/Jane Dubin/Sarahbeth Grossman"
+      person_id: "pbp-harrietnewmanlevejanedubinsarahbethgrossman"
+    - role: "Producer"
+      name: "Caiola Productions/Jennifer Isaacson/Raise the Curtain"
+      person_id: "pbp-caiolaproductionsjenniferisaacsonraisethecurtain"
+    - role: "Associate Producer"
+      name: "Gloria Gracia Alanis"
+      person_id: "pbp-gloriagraciaalanis"
+    - role: "Associate Producer"
+      name: "Amuse Inc"
+      person_id: "4329"
+    - role: "Associate Producer"
+      name: "Lun-Yun Chang"
+      person_id: "pbp-lunyunchang"
+    - role: "Associate Producer"
+      name: "Ivy Zhong/Sean Hsu"
+      person_id: "pbp-ivyzhongseanhsu"
   crew:
     - role: "assistant stage manager"
       name: "Christopher R Munnell"
@@ -340,8 +752,232 @@ people:
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
-  orchestra: []
-  replacements: []
+    - role: "Production Props Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
+    - role: "Associate Props Supervisor"
+      name: "Eric Reynolds"
+      person_id: "pbp-ericreynolds"
+    - role: "Associate Props Supervisor"
+      name: "John Estep"
+      person_id: "pbp-johnestep"
+    - role: "Production Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Assistant Stage Manager"
+      name: "Christopher Munnell"
+      person_id: "pbp-christophermunnell"
+    - role: "Stage Manager"
+      name: "Kim Vernace"
+      person_id: "63829"
+    - role: "Stage Manager"
+      name: "Julia P Jones"
+      person_id: "61008"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Greg Anthony Rassen"
+      person_id: "41873"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Andrew Blanco"
+      person_id: "pbp-andrewblanco"
+      chair: null
+    - instrument: "Flute"
+      performer: "Kathleen Nester"
+      person_id: "62537"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Lino Gomez"
+      person_id: "67887"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Deborah Avery"
+      person_id: "pbp-deborahavery"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Russell Rizner"
+      person_id: "96994"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Alex Holton"
+      person_id: "2497"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Eidem"
+      person_id: "13161"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jeff Caswell"
+      person_id: "54152"
+      chair: null
+    - instrument: "Drums"
+      performer: "Warren Odze"
+      person_id: "109541"
+      chair: null
+    - instrument: "Accordion"
+      performer: "William Schimmel"
+      person_id: "111461"
+      chair: null
+    - instrument: "Violin/Concert Master"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robin Zeh"
+      person_id: "95198"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+    - instrument: "Cello"
+      performer: "Alisa Horn"
+      person_id: "pbp-alisahorn"
+      chair: null
+    - instrument: "Bass"
+      performer: "Mark Vanderpoel"
+      person_id: "74830"
+      chair: null
+    - instrument: "Piano"
+      performer: "Joey Chancey"
+      person_id: "56649"
+      chair: null
+    - instrument: "Piano"
+      performer: "Jihwan Kim"
+      person_id: "pbp-jihwankim"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kristin Piro"
+      person_id: "64166"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Alex Aquilino"
+      person_id: "pbp-alexaquilino"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Charlotte O'Dowd"
+      person_id: "pbp-charlotteodowd"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dimitri Kleioris"
+      person_id: "pbp-dimitrikleioris"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Megan Dickinson"
+      person_id: "pbp-megandickinson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Cory Lingner"
+      person_id: "19856"
+      character: "Ensemble; Adam Hochberg"
+    - role: "Replacement Performer"
+      name: "Stephen Hanna"
+      person_id: "101290"
+      character: "Ensemble; Lise's Ballet Partner; Monsieur Baurel"
+    - role: "Replacement Performer"
+      name: "Kurt Froman"
+      person_id: "64215"
+      character: "Ensemble; Lise's Ballet Partner; Monsieur Baurel; Returning Soldier; Store Manager"
+    - role: "Replacement Performer"
+      name: "Adam Rogers"
+      person_id: "820"
+      character: "Ensemble; Lise's Ballet Partner; Returning Soldier"
+    - role: "Replacement Performer"
+      name: "Bruce Winant"
+      person_id: "13268"
+      character: "Ensemble; Monsieur Baurel; Store Manager"
+    - role: "Replacement Performer"
+      name: "Aaron Felske"
+      person_id: "pbp-aaronfelske"
+      character: "Ensemble; Mr. Z"
+    - role: "Replacement Performer"
+      name: "Derek Hanson"
+      person_id: "23119"
+      character: "Ensemble; Mr. Z; Monsieur Baurel"
+    - role: "Replacement Performer"
+      name: "Christy Morton"
+      person_id: "pbp-christymorton"
+      character: "Ensemble; Olga; Madame Baurel; Milo Davenport"
+    - role: "Replacement Performer"
+      name: "Shannon Rugani"
+      person_id: "99499"
+      character: "Lise Dassin"
+    - role: "Replacement Performer"
+      name: "Kyle Brown"
+      person_id: "64253"
+      character: "Lise's Ballet Partner; Ensemble; Returning Soldier; Henri Baurel"
+    - role: "Replacement Performer"
+      name: "Jeffrey C Sousa"
+      person_id: "54278"
+      character: "Lise's Ballet Partner; Mr. Z; Returning Soldier"
+    - role: "Replacement Performer"
+      name: "Caitlin Abraham"
+      person_id: "13968"
+      character: "Madame Baurel"
+    - role: "Replacement Performer"
+      name: "Victor J. Wisehart"
+      person_id: "pbp-victorjwisehart"
+      character: "Monsieur Baurel"
+    - role: "Replacement Performer"
+      name: "Allison Walsh"
+      person_id: "3889"
+      character: "Returning Soldier's Wife"
+    - role: "Replacement Performer"
+      name: "Gia Mongell"
+      person_id: "40405"
+      character: "Returning Soldier's Wife"
+    - role: "Replacement Performer"
+      name: "Ashlee Dupre"
+      person_id: "7460"
+      character: "Returning Soldier's Wife"
+    - role: "Replacement Performer"
+      name: "Nathan Madden"
+      person_id: "83934"
+      character: "Returning Soldier; Lise's Ballet Partner"
+    - role: "Replacement Performer"
+      name: "Sam Strasfeld"
+      person_id: "98211"
+      character: "Store Manager"
+    - role: "Replacement Performer"
+      name: "Scott Willis"
+      person_id: "99087"
+      character: "Store Manager"
+    - role: "Replacement Performer"
+      name: "Leslie Donna Flesner"
+      person_id: "66677"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Dustin Layton"
+      person_id: "25954"
+      character: "Swing; Jerry Mulligan; Lise's Ballet Partner; Returning Soldier; Store Manager"
+    - role: "Replacement Performer"
+      name: "Bradley Schlagheck"
+      person_id: "pbp-bradleyschlagheck"
+      character: "Swing; Lise's Ballet Partner; Returning Soldier"
+    - role: "Replacement Performer"
+      name: "Tory Trowbridge"
+      person_id: "106021"
+      character: "Swing; Olga"
+    - role: "Replacement Performer"
+      name: "Mindy Wallace"
+      person_id: "80232"
+      character: "Swing; Returning Soldier's Wife"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-03-15"
@@ -965,11 +1601,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -995,7 +1629,7 @@ sources:
 
 # An American in Paris
 
-*Revival musical · opened 12 April 2015 at the Palace Theatre (Broadway), New York*
+*Revival musical · opened 12 April 2015 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -1008,11 +1642,12 @@ The Broadway production closed in October 2016. A US national tour opened in the
 | --- | --- |
 | Opened | 2015-04-12 |
 | Previewed from | 2015-03-13 |
+| Previews | unknown |
 | Closed | 2016-10-09 |
-| Performances | unknown |
+| Performances | 623 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1024,48 +1659,121 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adam | Brandon Uranowitz |
+| Adam Hochberg | Brandon Uranowitz |
 | Ensemble | Taeler Cyrus |
+| Ensemble | Taeler Elyse Cyrus |
 | Ensemble | Victor Wisehart |
 | Ensemble | Will Burton |
 | Ensemble | Candy Olsen |
 | Ensemble | Charlie Sutton |
 | Ensemble | Dustin Layton |
+| Ensemble | Garen Scribner |
 | Ensemble | Allison Walsh |
 | Ensemble | Gia Mongell |
 | Ensemble | Heather Lang |
 | Ensemble | Laura Feig |
 | Ensemble | Attila Joey Csiki |
+| Ensemble | Michael Cusumano |
 | Ensemble | Adam Rogers |
 | Ensemble | Nathan Madden |
 | Ensemble | Rebecca Riker |
+| Ensemble | Sara Esty |
 | Ensemble | Sarrah Strimel |
 | Ensemble | Scott Willis |
 | Ensemble | Shannon Rugani |
 | Henri | Max von Essen |
+| Henri Baurel | Max von Essen |
 | Jerry | Garen Scribner |
 | Jerry | Robert Fairchild |
+| Jerry Mulligan | Robert Fairchild |
 | Lise | Leanne Cope |
 | Lise | Sara Esty |
+| Lise Dassin | Leanne Cope |
 | Madame Baurel | Veanne Cox |
 | Madame Dutois | Rebecca Eichenberger |
 | Milo | Jill Paice |
+| Milo Davenport | Jill Paice |
+| Monsieur Baurel; Ensemble | Scott Willis |
+| Mr. Z; Ensemble | Victor J. Wisehart |
+| Olga; Ensemble | Rebecca Eichenberger |
 | Performer | Caitlin Abraham |
 | Performer | Jennie Ford |
 | Performer | Kurt Froman |
 | Performer | Ashlee Dupre |
 | Performer | Sam Rogers |
 | Performer | Sam Strasfeld |
+| Unnamed role | Garen Scribner |
+| Unnamed role | Matthew Scott |
+| Unnamed role | Dimitri Kleioris |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adam Hochberg; Henri Baurel | Will Burton | Understudy/Swing |
+| Jerry Mulligan | Garen Scribner | Understudy/Swing |
+| Jerry Mulligan; Henri Baurel | Nathan Madden | Understudy/Swing |
+| Lise Dassin | Allison Walsh | Understudy/Swing |
+| Lise Dassin | Sara Esty | Understudy/Swing |
+| Madame Baurel | Rebecca Eichenberger | Understudy/Swing |
+| Milo Davenport | Rebecca Riker | Understudy/Swing |
+| Milo Davenport | Sarrah Strimel | Understudy/Swing |
+| Swing | Gia Mongell | Understudy/Swing |
+| Swing | Kurt Froman | Understudy/Swing |
+| Swing | Ashlee Dupre | Understudy/Swing |
+| Swing | Adam Rogers | Understudy/Swing |
+| Swing; Adam Hochberg; Mr. Z; Monsieur Baurel | Sam Strasfeld | Understudy/Swing |
+| Swing; Madame Baurel; Olga | Jennie Ford | Understudy/Swing |
+| Swing; Mr. Z | Sam Rogers | Understudy/Swing |
+| Swing; Olga | Caitlin Abraham | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Kristin Piro | Replacement Performer |
+| Ensemble | Alex Aquilino | Replacement Performer |
+| Ensemble | Charlotte O'Dowd | Replacement Performer |
+| Ensemble | Dimitri Kleioris | Replacement Performer |
+| Ensemble | Megan Dickinson | Replacement Performer |
+| Ensemble; Adam Hochberg | Cory Lingner | Replacement Performer |
+| Ensemble; Lise's Ballet Partner; Monsieur Baurel | Stephen Hanna | Replacement Performer |
+| Ensemble; Lise's Ballet Partner; Monsieur Baurel; Returning Soldier; Store Manager | Kurt Froman | Replacement Performer |
+| Ensemble; Lise's Ballet Partner; Returning Soldier | Adam Rogers | Replacement Performer |
+| Ensemble; Monsieur Baurel; Store Manager | Bruce Winant | Replacement Performer |
+| Ensemble; Mr. Z | Aaron Felske | Replacement Performer |
+| Ensemble; Mr. Z; Monsieur Baurel | Derek Hanson | Replacement Performer |
+| Ensemble; Olga; Madame Baurel; Milo Davenport | Christy Morton | Replacement Performer |
+| Lise Dassin | Shannon Rugani | Replacement Performer |
+| Lise's Ballet Partner; Ensemble; Returning Soldier; Henri Baurel | Kyle Brown | Replacement Performer |
+| Lise's Ballet Partner; Mr. Z; Returning Soldier | Jeffrey C Sousa | Replacement Performer |
+| Madame Baurel | Caitlin Abraham | Replacement Performer |
+| Monsieur Baurel | Victor J. Wisehart | Replacement Performer |
+| Returning Soldier's Wife | Allison Walsh | Replacement Performer |
+| Returning Soldier's Wife | Gia Mongell | Replacement Performer |
+| Returning Soldier's Wife | Ashlee Dupre | Replacement Performer |
+| Returning Soldier; Lise's Ballet Partner | Nathan Madden | Replacement Performer |
+| Store Manager | Sam Strasfeld | Replacement Performer |
+| Store Manager | Scott Willis | Replacement Performer |
+| Swing | Leslie Donna Flesner | Replacement Performer |
+| Swing; Jerry Mulligan; Lise's Ballet Partner; Returning Soldier; Store Manager | Dustin Layton | Replacement Performer |
+| Swing; Lise's Ballet Partner; Returning Soldier | Bradley Schlagheck | Replacement Performer |
+| Swing; Olga | Tory Trowbridge | Replacement Performer |
+| Swing; Returning Soldier's Wife | Mindy Wallace | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Bill Elliott, Don Sebesky |
+| Assistant Conductor | Andrew Blanco |
+| Associate Music Director | Andrew Blanco, Greg Anthony Rassen, Joey Chancey |
+| Conductor | Brad Haak, Todd Ellison |
+| Music Director | Brad Haak |
+| Music Supervisor | Todd Ellison |
+| Orchestrations | Christopher Austin |
 | additional orchestrations | Don Sebesky |
 | associate musical director | Greg Anthony Rassen |
 | dance arranger | Sam Davis |
@@ -1077,6 +1785,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Dontee Kiehn, Sean Maurice Kelly |
+| Associate Director | Dontee Kiehn, Jacquelin Barrett |
+| Choreographer | Christopher Wheeldon |
+| Director | Christopher Wheeldon |
+| Fight Director | Unkledave's Fight House |
+| Resident Director | Hannah Ryan |
 | associate choreographer | Dontee Kiehn |
 | associate director | Jacquelin Barrett |
 | director and choreographer | Christopher Wheeldon |
@@ -1086,6 +1800,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amanda Jenks |
+| Assistant Lighting Designer | Jon Goldman |
+| Assistant Projection Designer | Betsy Dodd |
+| Assistant Scenic Designer | Jaimie Todd, Jeffrey Hinchee |
+| Associate Costume Designer | Lynette Mauro |
+| Associate Costume Designer (U.S.) | Lisa Zinni |
+| Associate Lighting Designer | Anthony Pearson |
+| Associate Scenic Designer | Frank McCullough |
+| Associate Sound Designer | Josh Millican |
+| Lighting Design | Natasha Katz |
+| Makeup | Ashley Ryan |
+| Projection Design | 59 Studio |
+| Set and Costume Design | Bob Crowley |
+| Sound Design | Jon Weston |
 | lighting design | Natasha Katz |
 | projection design | 59+Productions |
 | set and costume design | Bob Crowley |
@@ -1095,6 +1823,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Katie Pope, Michael Altbaum |
+| Associate General Manager | Chris Morey |
+| Associate Producer | Amuse Inc, Gloria Gracia Alanis, Ivy Zhong/Sean Hsu, Lun-Yun Chang |
+| Ballet Casting Consultant | Laurie Kanyok |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Company Manager | Katie Pope, Rina L Saltzman |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Emily Meagher, Jennie Mamary, Melissa Cohen, Susanne Tighe |
+| Producer | Adam Zotovich/Celia Atkin, Apples and Oranges Studios/Dominion Pictures, Caiola Productions/Jennifer Isaacson/Raise the Curtain, Carole L. Haber, Darren Bagert, Ed Walson/Peter May, Eugene Beard/Julie Boardman/Kallish-Weinstein, Five Cent Productions, Harriet Newman Leve/Jane Dubin/Sarahbeth Grossman, James Nederlander, Michael Leavitt, Roger Berlind/Arch Road, Roy Furman, Simone Genatt Haft/Marc Routh, Stephanie P McClelland, Stuart Ditsky/Jim Herbert/Sandy Robertson, Stuart Oken, Suzanne Friedman/Independent Presenters Network/Wonderful Productions, The Leonore S. Gershwin 1987 Trust/Jenkins-Taylor/Proctors, Triptyk Studios/Spencer Ross, Van Kaplan |
 | associate producer | Ivy Zhong |
 | casting | Rachel Hoffman |
 | general manager | Ltd. 101 Productions |
@@ -1106,6 +1845,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Christopher Munnell |
+| Associate Props Supervisor | Eric Reynolds, John Estep |
+| Production Props Supervisor | Kathy FabianPropstar |
+| Production Stage Manager | Rick Steiger |
+| Stage Manager | Julia P Jones, Kenneth J McGee, Kim Vernace |
 | assistant stage manager | Christopher R Munnell |
 | production props | Kathy Fabian |
 | production stage manager | Rick Steiger |
@@ -1113,12 +1857,40 @@ No understudies, standbys or swings recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Accordion | William Schimmel |
+| Bass | Mark Vanderpoel |
+| Cello | Alisa Horn, Stephanie Cummins |
+| Drums | Warren Odze |
+| Flute | Kathleen Nester |
+| French Horn | Russell Rizner |
+| Percussion | Andrew Blanco |
+| Piano | Greg Anthony Rassen, Jihwan Kim, Joey Chancey |
+| Trombone | Bruce Eidem, Jeff Caswell |
+| Trumpet | Alex Holton, Dominic Derasse |
+| Viola | Richard Brice |
+| Violin | Robin Zeh |
+| Violin/Concert Master | Martin Agee |
+| Woodwinds | Deborah Avery, John Winder, Lino Gomez |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Allison Walsh, Dustin Layton, Gia Mongell |
+| Book | Craig Lucas |
+| Dance Arrangements | Sam Davis |
+| Dance Captain | Allison Walsh, Dustin Layton, Kurt Froman |
+| Lyrics | Ira Gershwin |
+| Music | George Gershwin |
+| Music Coordinator | Seymour Red Press |
+| Music Copying | Emily Grishman |
+| Music Preparation | Emily Grishman, Katharine Edmonds |
+| Musical Score Adapted, Arranged, and Supervised by | Rob Fisher |
+| Produced by Special Arrangement with | Elephant Eye Theatrical, Pittsburgh CLO, Théâtre du Châtelet |
+| Production Supervisor | Jake Bell |
+| Technical Supervisor | Jake Bell |
 | book | Craig Lucas |
 | music and lyrics | Ira Gershwin |
 | music coordinator | Seymour Red Press |
@@ -1179,12 +1951,9 @@ At the Baurel home, Henri attempts to write a letter proposing to his girlfriend
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

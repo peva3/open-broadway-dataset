@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1956-10-29"
   opening: "1956-10-30"
   closing: "1957-05-18"
 counts:
-  previews: null
+  previews: 1
   performances: 231
   intermissions: 0
 runtime_minutes: null
@@ -142,12 +142,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Anne Jackson"
+      person_id: "5840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adolphus Cusins"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roger Boxill"
+      person_id: "95356"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Charles Laughton"
+      person_id: "16624"
+    - department: "direction"
+      role: "Director"
       name: "Charles Laughton"
       person_id: "16624"
     - department: "design"
@@ -158,8 +183,26 @@ people:
       role: "costume designer"
       name: "Dorothy Jenkins"
       person_id: "25172"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
   producers:
     - role: "producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+    - role: "Producer"
+      name: "Robert L Joseph"
+      person_id: "94368"
+    - role: "Producer"
       name: "The Producers Theatre"
       person_id: "103880"
   crew:
@@ -175,6 +218,15 @@ people:
     - role: "production manager"
       name: "Louis Criss"
       person_id: "69028"
+    - role: "Production Manager"
+      name: "Louis Criss"
+      person_id: "69028"
+    - role: "Production Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Stage Manager"
+      name: "Joanne Taylor"
+      person_id: "56142"
   orchestra: []
   replacements: []
 box_office:
@@ -207,7 +259,7 @@ awards:
     result: "nominated"
     recipient: "Dorothy Jeakins"
     recipient_type: "person"
-    person_id: null
+    person_id: "25169"
     productions:
       - "Major Barbara"
       - "Too Late The Phalarope"
@@ -256,7 +308,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -294,7 +345,8 @@ The play script displays typical Shavian techniques in the omission of apostroph
 | Field | Value |
 | --- | --- |
 | Opened | 1956-10-30 |
-| Previewed from | — |
+| Previewed from | 1956-10-29 |
+| Previews | 1 |
 | Closed | 1957-05-18 |
 | Performances | 231 |
 | Intermissions | 0 |
@@ -311,6 +363,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adolphus Cusins | Meredith |
+| Adolphus Cusins | Burgess Meredith |
 | Andrew Undershaft | Charles Laughton |
 | Barbara Undershaft | Glynis Johns |
 | Bill Walker | Eli Wallach |
@@ -326,12 +379,18 @@ No pre-Broadway engagement recorded.
 | Sarah Undershaft | Myra Carter |
 | Snobby Price | Walter Burke |
 | Stephen Undershaft | Frederic Warriner |
+| Unnamed role | Anne Jackson |
+| Unnamed role | Roger Boxill |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -341,12 +400,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Laughton |
 | director | Charles Laughton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Dorothy Jeakins |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Dorothy Jenkins |
 | lighting designer | Donald Oenslager |
 
@@ -354,6 +417,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | George Oshrin |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Anne Sloper, Glendon Allvine, Robert Feinberg |
+| Producer | Robert L Joseph, The Producers Theatre |
 | advertising | Lawrence Weiner |
 | company manager | George Oshrin |
 | general manager | Oscar Olesen |
@@ -365,6 +434,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Louis Criss |
+| Production Stage Manager | Harry Young |
+| Stage Manager | Joanne Taylor |
 | master carpenter | Howard McDonald |
 | production manager | Louis Criss |
 | production stage manager | Harry Young |
@@ -378,6 +450,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Oenslager | Klaus Holm |
+| Playwright | George Bernard Shaw |
+| Production Coordinator | Ira Bernstein |
 | assistant to mr. oenslager | Klaus Holm |
 | playwright | George Bernard Shaw |
 | production assistant | Shirley Farmer |
@@ -414,7 +489,6 @@ According to tradition, the heir to the Undershaft fortune must be an orphan who
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

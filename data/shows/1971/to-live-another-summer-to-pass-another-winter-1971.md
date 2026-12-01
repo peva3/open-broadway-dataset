@@ -7,22 +7,22 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-10-06"
   opening: "1971-10-21"
-  closing: null
+  closing: "1972-03-19"
 counts:
-  previews: null
+  previews: 14
   performances: 173
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1971-10-21"
-      end: null
+      end: "1972-03-19"
       note: null
   pre_broadway:
     flagged: false
@@ -281,8 +281,20 @@ people:
       role: "composer (additional music)"
       name: "Naomi Shemer"
       person_id: "83689"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Gary McFarland"
+      person_id: "37739"
     - department: "direction"
       role: "choreographer"
+      name: "Jonathan Karmon"
+      person_id: "59153"
+    - department: "direction"
+      role: "Director"
+      name: "Jonathan Karmon"
+      person_id: "59153"
+    - department: "direction"
+      role: "Choreographer"
       name: "Jonathan Karmon"
       person_id: "59153"
     - department: "design"
@@ -297,12 +309,30 @@ people:
       role: "scenic designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lydia Pincus Gany"
+      person_id: "70311"
+    - department: "design"
+      role: "Sound Design"
+      name: "Anthony Alloy"
+      person_id: "6115"
   producers:
     - role: "producer"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
   crew:
     - role: "production stage manager"
+      name: "Moshe Raz"
+      person_id: "81981"
+    - role: "Production Stage Manager"
       name: "Moshe Raz"
       person_id: "81981"
   orchestra: []
@@ -340,8 +370,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -361,20 +389,21 @@ sources:
 
 # To Live Another Summer, To Pass Another Winter
 
-*Original musical · opened 21 October 1971 at the Hayes Theatre, New York*
+*Original musical · opened 21 October 1971 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1971-10-21 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1971-10-06 |
+| Previews | 14 |
+| Closed | 1972-03-19 |
 | Performances | 173 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Helen Hayes Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -424,10 +453,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Gary McFarland |
 | composer | Dov Seltzer |
 | composer (additional music) | Naomi Shemer |
 | lyricist | Naomi Shemer |
@@ -437,12 +471,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jonathan Karmon |
+| Director | Jonathan Karmon |
 | choreographer | Jonathan Karmon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lydia Pincus Gany |
+| Scenic Design | Neil Peter Jampolis |
+| Sound Design | Anthony Alloy |
 | costume designer | Lydia Pincus Gany |
 | scenic designer | Neil Peter Jampolis |
 | sound designer | Anthony Alloy |
@@ -451,6 +490,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
+| Producer | Leonard Soloway |
 | press representative | Harriett Trachtenberg |
 | producer | Leonard Soloway |
 
@@ -458,6 +499,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Moshe Raz |
 | production stage manager | Moshe Raz |
 
 ## Orchestra
@@ -468,6 +510,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional music | Alexander Argov, David Krivoshei, Naomi Shemer |
+| Book | Hayim Hefer |
+| Conducted | David Krivoshei |
+| Lyrics | Hayim Hefer, Naomi Shemer |
+| Lyrics translated | David Paulsen |
+| Music | Dov Seltzer |
+| Music Arrangements | David Krivoshei |
 | bookwriter | Hayim Hefer |
 
 ## Box Office
@@ -488,8 +537,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

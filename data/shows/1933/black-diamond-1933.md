@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-02-23"
-  closing: null
+  closing: "1933-03-01"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1933-02-23"
-      end: null
+      end: "1933-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mead Gleason"
+      performer: "Schuyler MacGuffin"
+      person_id: "98915"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,12 +115,23 @@ people:
       role: "director (staging)"
       name: "Ralph MacBane"
       person_id: "91116"
+    - department: "direction"
+      role: "Staging"
+      name: "Ralph MacBane"
+      person_id: "91116"
     - department: "design"
       role: "scenic designer"
       name: "Wendell K Phillips"
       person_id: "109671"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Wendell K Phillips"
+      person_id: "109671"
   producers:
     - role: "producer"
+      name: "Donald Lamotte Hathway"
+      person_id: "24296"
+    - role: "Producer"
       name: "Donald Lamotte Hathway"
       person_id: "24296"
   crew: []
@@ -152,7 +170,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -182,12 +199,13 @@ sources:
 | --- | --- |
 | Opened | 1933-02-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-03-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -200,6 +218,7 @@ No pre-Broadway engagement recorded.
 | Bill Phillips | Lewis Leverett |
 | Laura | Margaret Barker |
 | Len Phillips | Ralph Young |
+| Mead Gleason | Schuyler MacGuffin |
 | Mead Gleason | Schuyler McGuffin |
 | Mike McDonnell | Lawrence Menkin |
 | Minnie Gleason | Celia Haskell |
@@ -214,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -222,18 +245,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ralph MacBane |
 | director (staging) | Ralph MacBane |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Wendell K Phillips |
 | scenic designer | Wendell K Phillips |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Donald Lamotte Hathway |
 | producer | Donald Lamotte Hathway |
 
 ## Stage Crew
@@ -248,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Stanley Kimmel |
 | playwright | Stanley Kimmel |
 
 ## Box Office
@@ -268,7 +295,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

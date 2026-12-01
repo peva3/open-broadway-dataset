@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-08-08"
   opening: "1987-08-20"
   closing: "1987-12-06"
 counts:
-  previews: null
+  previews: 12
   performances: 124
   intermissions: 0
 runtime_minutes: null
@@ -114,7 +114,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Doctor Watson; Inspector Lestrade"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
+    - character: "Liza"
+      performer: "Marcia Kash"
+      person_id: "72163"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Hudson"
+      performer: "Jeanette Landis"
+      person_id: "53887"
+      covers: null
+      start: null
+      end: null
+    - character: "Sherlock Holmes"
+      performer: "Graeme Malcolm"
+      person_id: "41758"
+      covers: null
+      start: null
+      end: null
+    - character: "An Imposter; Damion"
+      performer: "Mark Ashica"
+      person_id: "74569"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,10 +152,18 @@ people:
       role: "composer (incidental music)"
       name: "Michael Ward"
       person_id: "79275"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Michael Ward"
+      person_id: "79275"
     - department: "direction"
       role: "director"
       name: "A J Antoon"
       person_id: "229"
+    - department: "direction"
+      role: "Director"
+      name: "AJ Antoon"
+      person_id: "409"
     - department: "design"
       role: "scenic designer"
       name: "David Jenkins"
@@ -142,6 +180,30 @@ people:
       role: "costume designer"
       name: "Robert Morgan"
       person_id: "94566"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Morgan"
+      person_id: "94566"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Steve Atha"
+      person_id: "101472"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Steve Atha"
+      person_id: "101472"
   producers:
     - role: "producer"
       name: "Alfie Productions"
@@ -149,11 +211,32 @@ people:
     - role: "producer (by arrangement with)"
       name: "Gerry Roberts"
       person_id: "40125"
+    - role: "Producer"
+      name: "Alfie Productions"
+      person_id: "2837"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "Ray Larsen"
+      person_id: "pbp-raylarsen"
+    - role: "Producer"
+      name: "The Landmark Entertainment Group"
+      person_id: "pbp-thelandmarkentertainmentgroup"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "stage manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
   orchestra: []
@@ -277,11 +360,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -309,7 +389,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1987-08-20 |
-| Previewed from | — |
+| Previewed from | 1987-08-08 |
+| Previews | 12 |
 | Closed | 1987-12-06 |
 | Performances | 124 |
 | Intermissions | 0 |
@@ -342,24 +423,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| An Imposter; Damion | Mark Ashica | Understudy/Swing |
+| Doctor Watson; Inspector Lestrade | Jack Davidson | Understudy/Swing |
+| Liza | Marcia Kash | Understudy/Swing |
+| Mrs. Hudson | Jeanette Landis | Understudy/Swing |
+| Sherlock Holmes | Graeme Malcolm | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Michael Ward |
 | composer (incidental music) | Michael Ward |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | AJ Antoon |
 | director | A J Antoon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Morgan |
+| Hair Design | Steve Atha |
+| Lighting Design | Pat Collins |
+| Make-Up Design | Steve Atha |
+| Scenic Design | David Jenkins |
+| Sound Design | Otts Munderloh |
 | costume designer | Robert Morgan |
 | lighting designer | Pat Collins |
 | scenic designer | David Jenkins |
@@ -369,6 +468,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Jodi Moss |
+| General Manager | Roy A Somlyo |
+| General Press Representative | The Joshua Ellis Office |
+| Producer | Alfie Productions, Ray Larsen, The American National Theatre and Academy, The John F. Kennedy Center for the Performing Arts, The Landmark Entertainment Group |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jodi Moss |
@@ -381,6 +486,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Ruth E Rinklin |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 
@@ -392,6 +499,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Gerry Roberts, Herbert Kendall, R. K. Theatres, Inc. |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Charles Marowitz |
 | playwright | Charles Marowitz |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -427,15 +537,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

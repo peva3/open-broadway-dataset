@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-10-13"
-  closing: null
+  closing: "1932-02-13"
 counts:
   previews: null
   performances: 139
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1931-10-13"
-      end: null
+      end: "1932-02-13"
       note: null
   pre_broadway:
     flagged: false
@@ -317,6 +317,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dora; Ensemble"
+      performer: "Mary Brooks"
+      person_id: "75629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy Hill; Specialty Dancer"
+      performer: "Andrew Carr"
+      person_id: "4669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane; Ensemble"
+      performer: "Elsie Duffy"
+      person_id: "30326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Platt; Ensemble"
+      performer: "Charles Garland"
+      person_id: "16334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen; Ensemble"
+      performer: "Edna Hedin"
+      person_id: "27448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Cathway"
+      performer: "Ann Sothern"
+      person_id: "5428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trixie; Ensemble"
+      performer: "Naida Pahl"
+      person_id: "83328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kelly; Ensemble"
+      performer: "Jack Ross"
+      person_id: "50618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Girl; Premier Danseuse"
+      performer: "Louise Hansen"
+      person_id: "69471"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -333,6 +396,10 @@ people:
       role: "musical director"
       name: "\"ii\" Tom Jones"
       person_id: "105460"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Jones"
+      person_id: "105459"
     - department: "direction"
       role: "choreographer"
       name: "William Holbrook"
@@ -341,6 +408,18 @@ people:
       role: "director"
       name: "William Mollison"
       person_id: "111192"
+    - department: "direction"
+      role: "Director"
+      name: "William Mollison"
+      person_id: "111192"
+    - department: "direction"
+      role: "Choreography"
+      name: "William Holbrook"
+      person_id: "110863"
+    - department: "direction"
+      role: "Supervisor of Choreography"
+      name: "Albertina Rasch"
+      person_id: "2325"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -349,10 +428,28 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alison McLellan Hunter"
+      person_id: "pbp-alisonmclellanhunter"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -388,7 +485,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -414,7 +510,7 @@ sources:
 
 # Everybody's Welcome
 
-*Original musical · opened 13 October 1931 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 13 October 1931 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -427,12 +523,13 @@ The musical ran at the Shubert Theater in New York City from October 31, 1931, t
 | --- | --- |
 | Opened | 1931-10-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-13 |
 | Performances | 139 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -448,10 +545,14 @@ No pre-Broadway engagement recorded.
 | Albertina Rasch Girl | Louise Hansen |
 | Albertina Rasch Girl | Beatrice Lauri |
 | Albertina Rasch Girl | Ruth Cook |
+| Albertina Rasch Girl; Premier Danseuse | Louise Hansen |
 | Ann Cathway | Harriette Lake |
+| Ann Cathway | Ann Sothern |
 | Betty | Phoebe Wallace |
 | Biny Hatfield | Jack Sheehan |
 | Buddy Hill | Andrew Carr |
+| Buddy Hill; Specialty Dancer | Andrew Carr |
+| Dora; Ensemble | Mary Brooks |
 | Ensemble | Virginia Davis |
 | Ensemble | Carl Duart |
 | Ensemble | Charles Garland |
@@ -474,15 +575,20 @@ No pre-Broadway engagement recorded.
 | Gilbert Morrell | Roy Roberts |
 | Grace | Bernice Lee |
 | Helen | Edna Hedin |
+| Helen; Ensemble | Edna Hedin |
+| Jane; Ensemble | Elsie Duffy |
 | Kelly | Jack Ross |
+| Kelly; Ensemble | Jack Ross |
 | Laundryman | Spencer Barnes |
 | Louella Carroll | Ann Pennington |
+| Mr. Platt; Ensemble | Charles Garland |
 | Mrs. Geroge Kent | Jean Newcombe |
 | Mrs. Platt | Lucille Osborne |
 | Polly Bascom | Frances Williams |
 | Specialty Dancer | Louise Carr |
 | Steve Merrick | Oscar Shaw |
 | Trixie | Naida Pahl |
+| Trixie; Ensemble | Naida Pahl |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -490,10 +596,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Tom Jones |
 | composer (additional music) | Manning Sherwin |
 | lyricist | Irving Kahal |
 | musical director | "ii" Tom Jones |
@@ -502,6 +613,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | William Holbrook |
+| Director | William Mollison |
+| Supervisor of Choreography | Albertina Rasch |
 | choreographer | William Holbrook |
 | director | William Mollison |
 
@@ -509,6 +623,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alison McLellan Hunter, Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -516,6 +632,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -530,6 +647,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Arthur Lippmann, Edward Eliscu, Herman Hupfeld, Mack Gordon, Milton Pascal |
+| Additional Music | Harry Revel, Herman Hupfeld, Manning Sherwin |
+| Book | Lambert Carroll |
+| Lyrics | Irving Kahal |
+| Music | Sammy Fain |
+| Source Material ("Up Pops the Devil") | Albert Hackett, Frances Goodrich |
 | bookwriter | Lambert Carroll |
 
 ## Box Office
@@ -551,7 +674,6 @@ Steve, an aspiring novelist, is suffering from writer's block. His live-in girlf
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

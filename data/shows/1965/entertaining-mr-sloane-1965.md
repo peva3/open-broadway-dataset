@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-10-01"
   opening: "1965-10-12"
   closing: "1965-10-23"
 counts:
-  previews: null
+  previews: 4
   performances: 13
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1965-10-12"
       end: "1965-10-23"
@@ -58,7 +58,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Ed; The Dadda"
+      performer: "Harry Bergman"
+      person_id: "43764"
+      covers: null
+      start: null
+      end: null
+    - character: "Sloane"
+      performer: "Geoff Garland"
+      person_id: "38168"
+      covers: null
+      start: null
+      end: null
+    - character: "Kath"
+      performer: "Michaele Myers"
+      person_id: "79321"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,8 +84,20 @@ people:
       role: "director"
       name: "Alan Schneider"
       person_id: "1926"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
     - department: "design"
       role: "scenic designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
       name: "William Ritman"
       person_id: "111395"
   producers:
@@ -77,10 +107,25 @@ people:
     - role: "producer (in association with)"
       name: "Michael Codron"
       person_id: "78543"
+    - role: "Producer"
+      name: "L Slade Brown"
+      person_id: "64400"
+    - role: "Producer"
+      name: "Tanya Chasman"
+      person_id: "pbp-tanyachasman"
+    - role: "Producer"
+      name: "E A Gilbert"
+      person_id: "26016"
   crew:
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "Production Stage Manager"
+      name: "Mark Wright"
+      person_id: "74847"
+    - role: "Production Stage Manager"
+      name: "Duane Camp"
+      person_id: "25859"
   orchestra: []
   replacements: []
 box_office:
@@ -127,11 +172,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -156,7 +198,7 @@ sources:
 
 # Entertaining Mr. Sloane
 
-*Original play · opened 12 October 1965 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 12 October 1965 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -167,12 +209,13 @@ Entertaining Mr Sloane is a three-act play written in 1963 by the English playwr
 | Field | Value |
 | --- | --- |
 | Opened | 1965-10-12 |
-| Previewed from | — |
+| Previewed from | 1965-10-01 |
+| Previews | 4 |
 | Closed | 1965-10-23 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -192,7 +235,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ed; The Dadda | Harry Bergman | Understudy/Swing |
+| Kath | Michaele Myers | Understudy/Swing |
+| Sloane | Geoff Garland | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -202,18 +253,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ritman |
+| Scenic Design | William Ritman |
 | scenic designer | William Ritman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Dorothy Ross, Richard O'Brien |
+| Producer | E A Gilbert, L Slade Brown, Tanya Chasman |
 | press representative | Dorothy Ross |
 | producer | E A Gilbert |
 | producer (in association with) | Michael Codron |
@@ -222,6 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Duane Camp, Mark Wright |
 | production stage manager | Mark Wright |
 
 ## Orchestra
@@ -232,6 +289,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Donald Albery, Michael Codron |
+| Writer | Joe Orton |
 | playwright | Joe Orton |
 
 ## Box Office
@@ -262,14 +321,12 @@ Upon finding his dead father, Ed is initially insistent that justice be served a
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

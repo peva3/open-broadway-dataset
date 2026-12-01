@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-04-03"
   opening: "2008-04-27"
   closing: "2008-07-20"
 counts:
-  previews: null
+  previews: 25
   performances: 97
   intermissions: 1
 runtime_minutes: null
@@ -107,7 +107,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Bernie Dodd; Larry"
+      performer: "Joe Roland"
+      person_id: "56494"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy Stoddard"
+      performer: "Amanda Leigh Cobb"
+      person_id: "4187"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Elgin"
+      performer: "Peter Ratray"
+      person_id: "89393"
+      covers: null
+      start: null
+      end: null
+    - character: "Georgie Elgin"
+      performer: "Angela Reed"
+      person_id: "4985"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -119,6 +143,14 @@ people:
       role: "director"
       name: "Mike Nichols"
       person_id: "79625"
+    - department: "direction"
+      role: "Director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Associate Director"
+      name: "BT McNicholl"
+      person_id: "8013"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -151,6 +183,46 @@ people:
       role: "associate lighting designer"
       name: "Yael Lubetzky"
       person_id: "112207"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Costume Design"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Wig & Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Susan Kowarsh Hall"
+      person_id: "pbp-susankowarshhall"
   producers:
     - role: "producer"
       name: "JAM Theatricals"
@@ -158,6 +230,42 @@ people:
     - role: "producer (in association with)"
       name: "Max OnStage"
       person_id: "77379"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Lawrence Horowitz"
+      person_id: "pbp-lawrencehorowitz"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Bill Rollnick"
+      person_id: "11256"
+    - role: "Producer"
+      name: "Nancy Ellison Rollnick"
+      person_id: "pbp-nancyellisonrollnick"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
   crew:
     - role: "stage manager"
       name: "Alexis Shorter"
@@ -168,6 +276,15 @@ people:
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Stage Manager"
+      name: "Alexis Shorter"
+      person_id: "2820"
   orchestra: []
   replacements: []
 box_office:
@@ -278,11 +395,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -326,7 +440,8 @@ The Country Girls,   Edna O'Brien's first novel  1960
 | Field | Value |
 | --- | --- |
 | Opened | 2008-04-27 |
-| Previewed from | — |
+| Previewed from | 2008-04-03 |
+| Previews | 25 |
 | Closed | 2008-07-20 |
 | Performances | 97 |
 | Intermissions | 1 |
@@ -358,7 +473,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernie Dodd; Larry | Joe Roland | Understudy/Swing |
+| Frank Elgin | Peter Ratray | Understudy/Swing |
+| Georgie Elgin | Angela Reed | Understudy/Swing |
+| Nancy Stoddard | Amanda Leigh Cobb | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -368,6 +492,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | BT McNicholl |
+| Director | Mike Nichols |
 | associate director | BT McNicholl |
 | director | Mike Nichols |
 
@@ -375,6 +501,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | Susan Kowarsh Hall |
+| Associate Costume Design | MaryAnn D Smith |
+| Associate Lighting Design | Yael Lubetzky |
+| Associate Sound Design | Jeffrey Yoshi Lee |
+| Costume Design | Albert Wolsky |
+| Lighting Design | Natasha Katz |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Tim Hatley |
+| Sound Design | ACME Sound Partners |
+| Wig & Hair Design | David Brian Brown |
 | associate costume designer | MaryAnn D Smith |
 | associate lighting designer | Yael Lubetzky |
 | costume designer | Albert Wolsky |
@@ -388,6 +524,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | The TRC Company |
+| Company Manager | Barbara Crompton, Steven Lukens |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Matt Ross |
+| Producer | Bill Rollnick, Bob Boyett, Daryl Roth, Debra Black, Eric Falkenstein, JAM Theatricals, Lawrence Horowitz, Nancy Ellison Rollnick, Ostar Productions, Roy Furman, Stephanie P McClelland, The Shubert Organization |
 | casting | Tara Rubin Casting |
 | company manager | Steven Lukens |
 | general manager | Ltd. 101 Productions |
@@ -399,6 +542,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | Alexis Shorter |
 | production manager | Aurora Productions |
 | production stage manager | Barclay Stiff |
 | stage manager | Alexis Shorter |
@@ -411,6 +557,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Nichols | Colleen O'Donnell, Daniel Murray |
+| Associate Set Design | Ted LeFevre |
+| Material Revisions | Jon Robin Baitz |
+| Photographer | Brigitte Lacombe |
+| Playwright | Clifford Odets |
+| Produced in Association with | Donald Keough, Jamie deRoy, Jon Avnet, Mary Lu Roffe, Max OnStage, Michael Coppel, Michael Filerman, Philip Geier, Ralph Guild |
 | playwright | Clifford Odets |
 
 ## Box Office
@@ -444,15 +596,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-11-03"
-  closing: null
+  closing: "1938-11-12"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "Windsor Theatre"
       city: "New York"
       start: "1938-11-03"
-      end: null
+      end: "1938-11-12"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fred Buker"
+      performer: "Alison Ewing"
+      person_id: "pbp-alisonewing"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nine"
+      performer: "Dick Van Patten"
+      person_id: "23535"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,12 +206,26 @@ people:
       role: "director (staging)"
       name: "Donald Blackwell"
       person_id: "24178"
+    - department: "direction"
+      role: "Staging"
+      name: "Donald Blackwell"
+      person_id: "24178"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "Raymond Curtis"
+      person_id: "91694"
+    - role: "Producer"
+      name: "Donald Blackwell"
+      person_id: "24178"
+    - role: "Producer"
       name: "Raymond Curtis"
       person_id: "91694"
   crew: []
@@ -236,7 +264,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -266,12 +293,13 @@ sources:
 | --- | --- |
 | Opened | 1938-11-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-11-12 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Windsor Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -289,6 +317,7 @@ No pre-Broadway engagement recorded.
 | Emily Terhune | Enid Markey |
 | Fred Buker | William Bendix |
 | Fred Buker | "ii" Alison Ewing |
+| Fred Buker | Alison Ewing |
 | George | Peter Goo Chong |
 | Hermy Rogers | George Ewing Jr. |
 | Kenneth Goodspeed | Leo Kennedy |
@@ -298,6 +327,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Hopple | Zamah Cunningham |
 | Mrs. Kenneth Goodspeed | Regina Wallace |
 | Mrs. Potter | Beatrice Herford |
+| Nine | Dick Van Patten |
 | Nine | Dickie Van Patten |
 | Phyllis Goodspeed | Virginia Campbell |
 | Steve Bellows | James Corner |
@@ -310,6 +340,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -318,18 +352,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Donald Blackwell |
 | director (staging) | Donald Blackwell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Donald Blackwell, Raymond Curtis |
 | producer | Raymond Curtis |
 
 ## Stage Crew
@@ -344,6 +381,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Raymond Knight |
 | playwright | Raymond Knight |
 
 ## Box Office
@@ -364,7 +402,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

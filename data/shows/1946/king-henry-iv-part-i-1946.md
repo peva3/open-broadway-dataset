@@ -226,6 +226,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Earl of Warwick; Vitntner of the Boar's Head"
+      performer: "Kenneth Edwards"
+      person_id: "63332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archibald; Sheriff"
+      performer: "William Monk"
+      person_id: "111194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Traveler; Ensemble; Sir Richard Vernon"
+      performer: "Frank Duncan"
+      person_id: "35404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Francis"
+      performer: "John Garley"
+      person_id: "57527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Servant to Hotspur"
+      performer: "Joseph James"
+      person_id: "59694"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -234,8 +269,16 @@ people:
       role: "composer (incidental music)"
       name: "Herbert Menges"
       person_id: "46674"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Herbert Menges"
+      person_id: "46674"
     - department: "direction"
       role: "director"
+      name: "John Burrell"
+      person_id: "57000"
+    - department: "direction"
+      role: "Director"
       name: "John Burrell"
       person_id: "57000"
     - department: "design"
@@ -250,10 +293,28 @@ people:
       role: "costume designer"
       name: "Roger Furse"
       person_id: "95381"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gower Parks"
+      person_id: "41385"
+    - department: "design"
+      role: "Costume Design"
+      name: "Roger K Furse"
+      person_id: "95403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Sullivan"
+      person_id: "58623"
   producers:
     - role: "producer"
       name: "Old Vic"
       person_id: "85704"
+    - role: "Producer"
+      name: "Theatre Incorporated"
+      person_id: "pbp-theatreincorporated"
+    - role: "Producer"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -319,6 +380,7 @@ sources:
 | --- | --- |
 | Opened | 1946-05-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-22 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -334,11 +396,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Traveler; Ensemble; Sir Richard Vernon | Frank Duncan |
 | Another Traveler | William Squire |
 | Archibald | William Monk |
+| Archibald; Sheriff | William Monk |
 | Bardolph | Michael Raghan |
 | Earl of Northumberland | Miles Malleson |
 | Earl of Warwick | Kenneth Edwards |
+| Earl of Warwick; Vitntner of the Boar's Head | Kenneth Edwards |
 | Earl of Westmoreland | Peter Copley |
 | Earl of Worcester | George Relph |
 | Ensemble | Carl James |
@@ -347,6 +412,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | John Reilly |
 | Ensemble | Lawrence Carr |
 | Ensemble | Sandy Roe |
+| Ensemble; Francis | John Garley |
+| Ensemble; Servant to Hotspur | Joseph James |
 | Francis | John Garley |
 | Henry Percy | Laurence Olivier |
 | Henry, Prince of Wales | Michael Warre |
@@ -369,22 +436,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Herbert Menges |
 | composer (incidental music) | Herbert Menges |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Burrell |
 | director | John Burrell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Roger K Furse |
+| Lighting Design | John Sullivan |
+| Scenic Design | Gower Parks |
 | costume designer | Roger Furse |
 | lighting designer | John Sullivan |
 | scenic designer | Gower Parks |
@@ -393,6 +469,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Old Vic Theatre, Theatre Incorporated |
 | producer | Old Vic |
 
 ## Stage Crew
@@ -407,6 +484,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

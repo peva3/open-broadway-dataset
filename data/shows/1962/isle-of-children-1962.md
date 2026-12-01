@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1962-03-16"
       end: "1962-03-24"
@@ -79,12 +79,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cathy Lanen"
+      performer: "Bonnie Bedelia"
+      person_id: "12391"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "Victor Ziskin"
+      person_id: "107270"
     - department: "direction"
       role: "director"
+      name: "Jules Dassin"
+      person_id: "60849"
+    - department: "direction"
+      role: "Director"
       name: "Jules Dassin"
       person_id: "60849"
     - department: "design"
@@ -95,6 +110,18 @@ people:
       role: "lighting designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "producer"
       name: "Lester Osterman Jr."
@@ -102,11 +129,20 @@ people:
     - role: "producer (in association with)"
       name: "Shirley Bernstein"
       person_id: "99889"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
   crew:
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
     - role: "stage manager"
+      name: "Nicholas Gray"
+      person_id: "84568"
+    - role: "Production Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Stage Manager"
       name: "Nicholas Gray"
       person_id: "84568"
   orchestra: []
@@ -164,7 +200,7 @@ sources:
 
 # Isle of Children
 
-*Original play · opened 16 March 1962 at the Cort Theatre (Broadway), New York*
+*Original play · opened 16 March 1962 at the Cort Theatre, New York*
 
 ## Run
 
@@ -172,11 +208,12 @@ sources:
 | --- | --- |
 | Opened | 1962-03-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-03-24 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -187,6 +224,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cathy Lanen | Bonnie Bedelia |
 | Cathy Lanene | Bonnie Bedelia |
 | Deirdre Striden | Patty Duke |
 | Eugene Striden | Noel Willman |
@@ -201,20 +239,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Victor Ziskin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jules Dassin |
 | director | Jules Dassin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Ann Roth |
 | lighting designer | Howard Bay |
 
@@ -222,6 +270,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
+| Producer | Lester Osterman Jr. |
 | press representative | Harvey B Sabinson |
 | producer | Lester Osterman Jr. |
 | producer (in association with) | Shirley Bernstein |
@@ -230,6 +280,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Harry Young |
+| Stage Manager | Nicholas Gray |
 | production stage manager | Harry Young |
 | stage manager | Nicholas Gray |
 
@@ -241,6 +293,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Shirley Bernstein |
+| Writer | Robert L Joseph |
 | playwright | Robert L Joseph |
 
 ## Box Office

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-11-16"
   opening: "1983-12-21"
   closing: "1985-08-11"
 counts:
@@ -254,7 +254,178 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Eugene Fleming"
+      person_id: "32350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginnie"
+      performer: "Hattie Winston"
+      person_id: "44657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William"
+      performer: "Samuel E Wright"
+      person_id: "98331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma"
+      performer: "Martine Allard"
+      person_id: "75397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carole"
+      performer: "Jacqueline Lowe"
+      person_id: "50969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie"
+      performer: "Alfonso Ribeiro"
+      person_id: "2848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jimmy Tate"
+      person_id: "55711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Savion Glover"
+      person_id: "98884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker; Winslow"
+      performer: "Michael Blevins"
+      person_id: "78474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "Karen Curlee"
+      person_id: "61770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "Rick Emery"
+      person_id: "93318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "JJ Jepson"
+      person_id: "49931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker; Mona"
+      performer: "Karen Paskow"
+      person_id: "61824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "Mayme Paul"
+      person_id: "77858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "Ken Prescott"
+      person_id: "63216"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "William"
+      performer: "Donnie Burks"
+      person_id: "24493"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Lloyd Culbreath"
+      person_id: "68225"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Linda Von Germer"
+      person_id: "67835"
+      covers: null
+      start: null
+      end: null
+    - character: "Carole; Dulcie"
+      performer: "Leah Bass"
+      person_id: "65484"
+      covers: null
+      start: null
+      end: null
+    - character: "Willie"
+      performer: "David Calloway"
+      person_id: "21595"
+      covers: null
+      start: null
+      end: null
+    - character: "Ginnie"
+      performer: "Suzzanne Douglas"
+      person_id: "102418"
+      covers: null
+      start: null
+      end: null
+    - character: "Winslow"
+      performer: "D J Giagni"
+      person_id: "20337"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma"
+      performer: "Tracy Mitchem"
+      person_id: "106082"
+      covers: null
+      start: null
+      end: null
+    - character: "Daddy Bates; Dipsey"
+      performer: "Jackie Patterson"
+      person_id: "50827"
+      covers: null
+      start: null
+      end: null
+    - character: "Mona"
+      performer: "Jamie M Pisano"
+      person_id: "52354"
+      covers: null
+      start: null
+      end: null
+    - character: "Willie"
+      performer: "Jimmy Tate"
+      person_id: "55711"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -278,6 +449,18 @@ people:
       role: "lyricist"
       name: "Robert Lorick"
       person_id: "94449"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jerry Sternbach"
+      person_id: "55029"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "direction"
       role: "associate choreographer"
       name: "D J Giagni"
@@ -290,6 +473,22 @@ people:
       role: "director"
       name: "Vivian Matalon"
       person_id: "108185"
+    - department: "direction"
+      role: "Musical and Vocal Director"
+      name: "Don Jones"
+      person_id: "23999"
+    - department: "direction"
+      role: "Director"
+      name: "Vivian Matalon"
+      person_id: "108185"
+    - department: "direction"
+      role: "Musical Staging and Dances"
+      name: "Danny Daniels"
+      person_id: "21155"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "D J Giagni"
+      person_id: "20337"
     - department: "design"
       role: "scenic designer"
       name: "Michael Hotopp"
@@ -302,6 +501,22 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (in association with)"
       name: "Michael Kleinman Productions"
@@ -312,6 +527,24 @@ people:
     - role: "producer"
       name: "Stanley White"
       person_id: "100977"
+    - role: "Producer"
+      name: "Stanley White"
+      person_id: "100977"
+    - role: "Producer"
+      name: "Evelyn Barron"
+      person_id: "pbp-evelynbarron"
+    - role: "Producer"
+      name: "Harvey J. Klaris"
+      person_id: "pbp-harveyjklaris"
+    - role: "Producer"
+      name: "Michel Stuart"
+      person_id: "79367"
+    - role: "Associate Producer"
+      name: "Mark Beigelman"
+      person_id: "74575"
+    - role: "Associate Producer"
+      name: "Richard Chwatt"
+      person_id: "92598"
   crew:
     - role: "assistant stage manager"
       name: "Ed Fitzgerald"
@@ -322,8 +555,21 @@ people:
     - role: "production stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "Production Stage Manager"
+      name: "Joe Lorden"
+      person_id: "56387"
+    - role: "Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "Assistant Stage Manager"
+      name: "Ed Fitzgerald"
+      person_id: "26559"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Byron Easley"
+      person_id: "13632"
+      character: "Swing; Winslow"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -507,11 +753,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -549,7 +793,8 @@ The Tap Dance Kid is a musical based on the novel Nobody's Family is Going to Ch
 | Field | Value |
 | --- | --- |
 | Opened | 1983-12-21 |
-| Previewed from | — |
+| Previewed from | 1983-11-16 |
+| Previews | unknown |
 | Closed | 1985-08-11 |
 | Performances | 669 |
 | Intermissions | 1 |
@@ -566,24 +811,34 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Carole | Jackie Lowe |
+| Carole | Jacqueline Lowe |
 | Daddy Bates | Alan Weeks |
 | Dipsey | Hinton Battle |
 | Dulcie | Barbara Montgomery |
 | Emma | Tracy Mitchem |
+| Emma | Martine Allard |
 | Emma Sheridan | Martine Allard |
+| Ginnie | Hattie Winston |
 | Ginnie Sheridan | Hattie Winston |
 | Little Rio Dancer and New Yorker | Suzzanne Douglas |
 | Little Rio Dancer and New Yorker | D J Giagni |
 | Little Rio Dancer and New Yorker | J J Jepson |
+| Little Rio Dancer and New Yorker | JJ Jepson |
 | Little Rio Dancer and New Yorker | Jackie Patterson |
 | Little Rio Dancer and New Yorker | James Young |
 | Little Rio Dancer and New Yorker | Jamie M Pisano |
+| Little Rio Dancer and New Yorker | Karen Curlee |
 | Little Rio Dancer and New Yorker | Karen E Fraction |
+| Little Rio Dancer and New Yorker | Ken Prescott |
 | Little Rio Dancer and New Yorker | Kevin Berdini |
 | Little Rio Dancer and New Yorker | Leah Bass |
+| Little Rio Dancer and New Yorker | Mayme Paul |
 | Little Rio Dancer and New Yorker | Michael Blevins |
 | Little Rio Dancer and New Yorker | Oliver Woodall |
+| Little Rio Dancer and New Yorker | Rick Emery |
 | Little Rio Dancer and New Yorker | Rodney Alan McGuire |
+| Little Rio Dancer and New Yorker; Mona | Karen Paskow |
+| Little Rio Dancer and New Yorker; Winslow | Michael Blevins |
 | Little Rio Dancer/New Yorker | JJ Jepson |
 | Little Rio Dancer/New Yorker | Karen Curlee |
 | Little Rio Dancer/New Yorker | Ken Prescott |
@@ -592,9 +847,14 @@ No pre-Broadway engagement recorded.
 | Mona | Karen Paskow |
 | Performer | Linda Von Germer |
 | Performer | Lloyd Culbreath |
+| Unnamed role | Eugene Fleming |
+| Unnamed role | Jimmy Tate |
+| Unnamed role | Savion Glover |
 | William | Donny Burks |
+| William | Samuel E Wright |
 | William Sheridan | Samuel E Wright |
 | Willie | David Calloway |
+| Willie | Alfonso Ribeiro |
 | Willie | Jimmy Tate |
 | Willie Sheridan | Alfonso Ribeiro |
 
@@ -602,12 +862,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carole; Dulcie | Leah Bass | Understudy/Swing |
+| Daddy Bates; Dipsey | Jackie Patterson | Understudy/Swing |
+| Emma | Tracy Mitchem | Understudy/Swing |
+| Ginnie | Suzzanne Douglas | Understudy/Swing |
+| Mona | Jamie M Pisano | Understudy/Swing |
+| Swing | Linda Von Germer | Understudy/Swing |
+| Swing | Lloyd Culbreath | Understudy/Swing |
+| William | Donnie Burks | Understudy/Swing |
+| Willie | David Calloway | Understudy/Swing |
+| Willie | Jimmy Tate | Understudy/Swing |
+| Winslow | D J Giagni | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing; Winslow | Byron Easley | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Jerry Sternbach |
+| Musical Supervisor | Harold Wheeler |
+| Vocal Arrangements | Harold Wheeler |
 | assistant conductor | Jerry Sternbach |
 | composer | Henry Krieger |
 | dance music arranger | Peter Howard |
@@ -618,6 +899,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | D J Giagni |
+| Director | Vivian Matalon |
+| Musical Staging and Dances | Danny Daniels |
+| Musical and Vocal Director | Don Jones |
 | associate choreographer | D J Giagni |
 | choreographer | Danny Daniels |
 | director | Vivian Matalon |
@@ -626,6 +911,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Lighting Design | Richard Nelson |
+| Sound Design | Jack Mann |
+| Wig Design | Paul Huntley |
 | costume designer | William Ivey Long |
 | scenic designer | Michael Hotopp |
 | wig designer | Paul Huntley |
@@ -634,6 +923,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Mark Beigelman, Richard Chwatt |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Mark A Schweppe |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Jacksina and Freedman |
+| Producer | Evelyn Barron, Harvey J. Klaris, Michel Stuart, Stanley White |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Richard Chwatt |
 | casting | Barry Moss |
@@ -647,6 +943,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ed Fitzgerald |
+| Production Stage Manager | Joe Lorden |
+| Stage Manager | Jack Gianino |
 | assistant stage manager | Ed Fitzgerald |
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
@@ -659,6 +958,20 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Arrangements | Glen Kelly |
+| Based on the novel <i>Nobody's Family is Going to Change</i> | Louise Fitzhugh |
+| Book | Charles Blackwell |
+| Dance Arrangements | Peter Howard |
+| Dance Captain | Leah Bass |
+| Lyrics | Robert Lorick |
+| Music | Henry Krieger |
+| Music Arrangements | Harold Wheeler |
+| Music Contractor | Seymour Red Press |
+| Photographer | Kenn Duncan, Marc Raboy |
+| Produced in Association with | Michael Kleinman Productions |
+| Scenic Photography | Mark Feldstein |
+| Scenic Production | Michael J Hotopp, Paul dePass |
+| Technical Supervisor | Jeremiah J Harris |
 | dance captain | Leah Bass |
 | music contractor | "Red" Seymour Press |
 | production associate | Roberta Haze |
@@ -717,13 +1030,10 @@ Ginnie comes to Dipsey's loft, confused and upset, not knowing how to cheer up W
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

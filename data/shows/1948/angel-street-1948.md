@@ -87,6 +87,10 @@ people:
       role: "director (staging)"
       name: "Richard Barr"
       person_id: "92496"
+    - department: "direction"
+      role: "Staging"
+      name: "Richard Barr"
+      person_id: "92496"
     - department: "design"
       role: "costume designer"
       name: "Emeline C Roche"
@@ -95,10 +99,25 @@ people:
       role: "scenic designer"
       name: "Herbert Brodkin"
       person_id: "46539"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -177,6 +196,7 @@ Angel Street, London
 | --- | --- |
 | Opened | 1948-01-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-02-01 |
 | Performances | 14 |
 | Intermissions | 0 |
@@ -206,6 +226,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,12 +238,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Richard Barr |
 | director (staging) | Richard Barr |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Lighting Design | Herbert Brodkin |
+| Scenic Design | Herbert Brodkin |
 | costume designer | Emeline C Roche |
 | scenic designer | Herbert Brodkin |
 
@@ -227,6 +255,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -241,6 +270,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Patrick Hamilton |
 | playwright | Patrick Hamilton |
 
 ## Box Office

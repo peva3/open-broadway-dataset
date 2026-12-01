@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-10-24"
   opening: "1964-10-28"
   closing: "1964-11-21"
 counts:
-  previews: null
+  previews: 4
   performances: 29
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,89 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Martin Lynch-Gibbon"
+      performer: "Robin Bailey"
+      person_id: "95115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honor Klein"
+      performer: "Sheila Burrell"
+      person_id: "pbp-sheilaburrell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonia"
+      performer: "Heather Chasen"
+      person_id: "pbp-heatherchasen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Palmer Anderson"
+      performer: "Paul Eddington"
+      person_id: "pbp-pauleddington"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexander"
+      performer: "Robert Milli"
+      person_id: "94547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosemary"
+      performer: "Christina Pickles"
+      person_id: "17872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgie Hands"
+      performer: "Jessica Walter"
+      person_id: "55211"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Georgie Hands; Rosemary"
+      performer: "Barbara Caruso"
+      person_id: "8168"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander; Martin Lynch-Gibbon"
+      performer: "John D Irving"
+      person_id: "57210"
+      covers: null
+      start: null
+      end: null
+    - character: "Palmer Anderson"
+      performer: "Robert Milli"
+      person_id: "94547"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonia; Honor Klein"
+      performer: "Angela Wood"
+      person_id: "4996"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Val May"
+      person_id: "106532"
+    - department: "direction"
+      role: "Director"
       name: "Val May"
       person_id: "106532"
     - department: "design"
@@ -95,12 +172,33 @@ people:
       role: "costume designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Donald Albery"
+      person_id: "pbp-donaldalbery"
   crew:
     - role: "stage manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
+    - role: "Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
   orchestra: []
@@ -134,12 +232,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -165,7 +260,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1964-10-28 |
-| Previewed from | — |
+| Previewed from | 1964-10-24 |
+| Previews | 4 |
 | Closed | 1964-11-21 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -181,6 +277,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alexander | Robert Milli |
+| Antonia | Heather Chasen |
+| Georgie Hands | Jessica Walter |
+| Honor Klein | Sheila Burrell |
+| Martin Lynch-Gibbon | Robin Bailey |
+| Palmer Anderson | Paul Eddington |
 | Performer | Christine Pickles |
 | Performer | Angela Wood |
 | Performer | Jessica Walter |
@@ -188,12 +290,22 @@ No pre-Broadway engagement recorded.
 | Performer | Barbara Caruso |
 | Performer | Robert Milli |
 | Performer | Robin Bailey |
+| Rosemary | Christina Pickles |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alexander; Martin Lynch-Gibbon | John D Irving | Understudy/Swing |
+| Antonia; Honor Klein | Angela Wood | Understudy/Swing |
+| Georgie Hands; Rosemary | Barbara Caruso | Understudy/Swing |
+| Palmer Anderson | Robert Milli | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -203,12 +315,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Val May |
 | director | Val May |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Stewart Chaney |
 | costume designer | Stewart Chaney |
 | lighting designer | Martin Aronstein |
 
@@ -216,6 +332,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Jay Russell |
+| Producer | David Merrick, Donald Albery |
 | press representative | Jay Russell |
 | producer | David Merrick |
 
@@ -223,6 +341,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Marnel Sumner |
 | stage manager | Marnel Sumner |
 
 ## Orchestra
@@ -233,6 +352,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Samuel Liff |
+| Writer | Iris Murdoch, JB Priestley |
 | playwright | JB Priestley |
 | production supervisor | Samuel Liff |
 
@@ -254,8 +375,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -263,7 +382,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

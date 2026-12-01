@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-03-19"
   opening: "2010-04-22"
   closing: "2010-06-27"
 counts:
-  previews: null
-  performances: 0
+  previews: 37
+  performances: 76
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -100,7 +100,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Vanessa Williams"
+      person_id: "106718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leslie Rodriguez Kritzer"
+      person_id: "pbp-leslierodriguezkritzer"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Kyle Harris"
+      person_id: "64268"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "N'Kenge"
+      person_id: "83238"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -120,6 +146,30 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Music Director"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Conductor"
+      name: "Andy Einhorn"
+      person_id: "4862"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Mark Hartman"
+      person_id: "74657"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "David Dabbon"
+      person_id: "21654"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "David Loud"
+      person_id: "22008"
     - department: "direction"
       role: "assistant choreographer (musical staging)"
       name: "DJ Gray"
@@ -144,6 +194,50 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Dan Knechtges"
+      person_id: "20677"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sarna Lapine"
+      person_id: "98842"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "associate video designer"
       name: "Austin Switser"
@@ -200,6 +294,66 @@ people:
       role: "associate costume designer"
       name: "Tricia Barsamian"
       person_id: "106162"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Video & Projection Design"
+      name: "Peter Flaherty"
+      person_id: "89145"
+    - department: "design"
+      role: "Hair Design"
+      name: "John Barrett"
+      person_id: "56848"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Jo Winiarski"
+      person_id: "55792"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Associate Video Designer/Programmer"
+      name: "Austin Switser"
+      person_id: "7802"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jason Lajka"
+      person_id: "pbp-jasonlajka"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Maiko Chii"
+      person_id: "pbp-maikochii"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jeremy Cunningham"
+      person_id: "54722"
+    - department: "design"
+      role: "Assistant Video Designer"
+      name: "Daniel Brodie"
+      person_id: "20870"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -207,11 +361,23 @@ people:
     - role: "executive producer"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Executive Producer"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
     - role: "stage manager"
+      name: "Shawn Pennington"
+      person_id: "99593"
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Stage Manager"
       name: "Shawn Pennington"
       person_id: "99593"
   orchestra:
@@ -234,6 +400,38 @@ people:
     - instrument: "cello"
       performer: "Sarah J Seiver"
       person_id: "98741"
+      chair: null
+    - instrument: "Piano"
+      performer: "Andy Einhorn"
+      person_id: "4862"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Mark Hartman"
+      person_id: "74657"
+      chair: null
+    - instrument: "Violin"
+      performer: "Christian Hebel"
+      person_id: "17822"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Seiver"
+      person_id: "pbp-sarahseiver"
+      chair: null
+    - instrument: "French Horn"
+      performer: "RJ Kelley"
+      person_id: "90790"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Alden Banta"
+      person_id: "2356"
       chair: null
   replacements: []
 box_office:
@@ -369,11 +567,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -411,9 +606,10 @@ Sondheim on Sondheim is a musical revue consisting of music and lyrics written b
 | Field | Value |
 | --- | --- |
 | Opened | 2010-04-22 |
-| Previewed from | — |
+| Previewed from | 2010-03-19 |
+| Previews | 37 |
 | Closed | 2010-06-27 |
-| Performances | unknown |
+| Performances | 76 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -429,6 +625,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Performer | Tom Wopat |
 | Performer | Vanessa Williams |
+| Performer | Vanessa Williams |
 | Performer | Erin Mackey |
 | Performer | Euan Morton |
 | Performer | Kyle Harris |
@@ -437,17 +634,31 @@ No pre-Broadway engagement recorded.
 | Performer | Barbara Cook |
 | Performer | N'Kenge |
 | Performer | Norm Lewis |
+| Performer | Leslie Rodriguez Kritzer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Kyle Harris | Understudy/Swing |
+| Understudy | N'Kenge | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | David Dabbon |
+| Assistant Conductor | Mark Hartman |
+| Conductor | Andy Einhorn |
+| Music Director | David Loud |
+| Orchestrations | Michael Starobin |
+| Vocal Arrangements | David Loud |
 | composer | Stephen Sondheim |
 | conductor | Andy Einhorn |
 | musical director | David Loud |
@@ -457,6 +668,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Sarna Lapine |
+| Director | James Lapine |
+| Musical Staging | Dan Knechtges |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant choreographer (musical staging) | DJ Gray |
 | assistant director | Sarna Lapine |
 | choreographer (musical staging) | Dan Knechtges |
@@ -468,6 +690,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Jeremy Cunningham |
+| Assistant Set Designer | Jason Lajka, Maiko Chii |
+| Assistant Video Designer | Daniel Brodie |
+| Associate Costume Designer | Tricia Barsamian |
+| Associate Lighting Designer | John Demous |
+| Associate Set Designer | Jo Winiarski |
+| Associate Sound Designer | David Bullard |
+| Associate Video Designer/Programmer | Austin Switser |
+| Costume Design | Susan Hilferty |
+| Hair Design | John Barrett |
+| Lighting Design | Ken Billington |
+| Sound Design | Dan Moses Schreier |
+| Video & Projection Design | Peter Flaherty |
+| Wig Design | Tom Watson |
 | assistant lighting designer | Jeremy Cunningham |
 | assistant video designer | Daniel Brodie |
 | associate costume designer | Tricia Barsamian |
@@ -487,6 +723,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Stephen Kopel |
+| Company Manager | Denise Cooper |
+| Executive Producer | Sydney Beers |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Inc. Spotco |
 | casting | Stephen Kopel |
 | company manager | Denise Cooper |
@@ -499,6 +744,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Hanson |
+| Stage Manager | Shawn Pennington |
 | production stage manager | Peter Hanson |
 | stage manager | Shawn Pennington |
 
@@ -506,6 +753,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Bill Ellison |
+| Cello | Sarah Seiver |
+| French Horn | RJ Kelley |
+| Keyboard | Mark Hartman |
+| Piano | Andy Einhorn |
+| Violin | Christian Hebel |
+| Woodwinds | Alden Banta, Rick Heckman |
 | bass | Bill Ellison |
 | cello | Sarah J Seiver |
 | french horn | RJ Kelley |
@@ -516,6 +770,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Stager | DJ Gray |
+| Conception | James Lapine |
+| Concert Master | Christian Hebel |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Coordinator | John Miller |
+| Music Copying | Emily Grishman Music Preparation |
+| Photographer | Joan Marcus |
+| Rehearsal Pianist | Andy Einhorn |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | Beowulf Boritt |
+| Synthesizer Programmer | Randy Cohen |
 | conceiver | James Lapine |
 | concert master | Christian Hebel |
 | music copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |
@@ -563,13 +829,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

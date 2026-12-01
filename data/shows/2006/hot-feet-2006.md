@@ -13,20 +13,20 @@ dates:
   opening: "2006-04-30"
   closing: "2006-07-23"
 counts:
-  previews: null
+  previews: 12
   performances: 97
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Foxwoods Theatre"
+      city: "New York"
+      start: "2006-04-30"
+      end: "2006-07-23"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "National Theatre"
-        city: "Washington"
-        start: "2006-04-30"
-        end: "2006-07-23"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -546,17 +546,14 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -577,7 +574,7 @@ sources:
 
 # Hot Feet
 
-*Original musical · opened 30 April 2006 at the National Theatre, Washington*
+*Original musical · opened 30 April 2006 at the Foxwoods Theatre, New York*
 
 ## Summary
 
@@ -589,20 +586,17 @@ Hot Feet is a jukebox musical featuring the music of Earth, Wind & Fire, a book 
 | --- | --- |
 | Opened | 2006-04-30 |
 | Previewed from | — |
+| Previews | 12 |
 | Closed | 2006-07-23 |
 | Performances | 97 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Foxwoods Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| National Theatre | Washington | 2006-04-30 | 2006-07-23 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -655,6 +649,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -766,15 +764,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`
+Flags: `no-understudies`
 
 ## Sources
 

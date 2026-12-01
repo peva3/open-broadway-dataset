@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-11-25"
   opening: "1962-11-26"
   closing: "1965-04-24"
 counts:
-  previews: null
+  previews: 1
   performances: 1007
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "John Alexander"
+      person_id: "56758"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Kate"
+      performer: "Nancy Donohue"
+      person_id: "83464"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. James Kimbrough"
+      performer: "Wallace Engelhardt"
+      person_id: "108820"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie"
+      performer: "Ed Griffith"
+      person_id: "26569"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor Crane"
+      performer: "House Jameson"
+      person_id: "47338"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith Lambert; Grace Kimbrough"
+      performer: "Lorraine MacMartin"
+      person_id: "68746"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -119,6 +156,10 @@ people:
       role: "composer (incidental music)"
       name: "John Kander"
       person_id: "57857"
+    - department: "music"
+      role: "Incidental Music"
+      name: "John Kander"
+      person_id: "57857"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -127,6 +168,14 @@ people:
       role: "choreographer"
       name: "Jerry Bock"
       person_id: "54890"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -135,10 +184,28 @@ people:
       role: "costume designer"
       name: "Florence Klotz"
       person_id: "34110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
   producers:
     - role: "producer"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Daniel Hollywood"
+      person_id: "pbp-danielhollywood"
   crew:
     - role: "stage manager"
       name: "Wallace Engelhardt"
@@ -146,8 +213,30 @@ people:
     - role: "production stage manager"
       name: "Wally Peterson"
       person_id: "108881"
+    - role: "Production Stage Manager"
+      name: "Wally Peterson"
+      person_id: "108881"
+    - role: "Stage Manager"
+      name: "Wallace Engelhardt"
+      person_id: "108820"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Wallace Engelhardt"
+      person_id: "108820"
+      character: "Dr. James Kimbrough; Mayor Crane"
+    - role: "Replacement Performer"
+      name: "House Jameson"
+      person_id: "47338"
+      character: "Mayor Crane; Harry Lambert"
+    - role: "Replacement Performer"
+      name: "John Allen"
+      person_id: "56762"
+      character: "Mr. Foley"
+    - role: "Replacement Performer"
+      name: "Richard Mulligan"
+      person_id: "92997"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -207,11 +296,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -249,7 +335,8 @@ Never Too Late starred Paul Ford and Maureen O'Sullivan as Harry and Edith Lambe
 | Field | Value |
 | --- | --- |
 | Opened | 1962-11-26 |
-| Previewed from | — |
+| Previewed from | 1962-11-25 |
+| Previews | 1 |
 | Closed | 1965-04-24 |
 | Performances | 1,007 |
 | Intermissions | 0 |
@@ -276,17 +363,34 @@ No pre-Broadway engagement recorded.
 | Mayor Crane | John Alexander |
 | Mr. Foley | Wallace Engelhardt |
 | Policeman | Ed Griffith |
+| Unnamed role | John Alexander |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie | Ed Griffith | Understudy/Swing |
+| Dr. James Kimbrough | Wallace Engelhardt | Understudy/Swing |
+| Edith Lambert; Grace Kimbrough | Lorraine MacMartin | Understudy/Swing |
+| Kate | Nancy Donohue | Understudy/Swing |
+| Mayor Crane | House Jameson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. James Kimbrough; Mayor Crane | Wallace Engelhardt | Replacement Performer |
+| Mayor Crane; Harry Lambert | House Jameson | Replacement Performer |
+| Mr. Foley | John Allen | Replacement Performer |
+| Performer | Richard Mulligan | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | John Kander |
 | composer (incidental music) | John Kander |
 | lyricist | Jerry Bock |
 
@@ -294,6 +398,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jerry Bock |
+| Director | George Abbott |
 | choreographer | Jerry Bock |
 | director | George Abbott |
 
@@ -301,6 +407,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
 | costume designer | Florence Klotz |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -308,6 +417,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Helen Richards |
+| General Manager | C Edwin Knill |
+| Press Representative | Mary Bryant |
+| Producer | Daniel Hollywood, Elliot Martin |
 | advertising | Ingram Ash |
 | company manager | Helen Richards |
 | general manager | C Edwin Knill |
@@ -318,6 +432,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Wally Peterson |
+| Stage Manager | Wallace Engelhardt |
 | production stage manager | Wally Peterson |
 | stage manager | Wallace Engelhardt |
 
@@ -329,6 +445,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Never Too Late Cha-Cha" | Jerry Bock |
+| Lyrics for "Never Too Late Cha-Cha" | Sheldon Harnick |
+| Writer | Sumner Arthur Long |
 | assistant to mr. abbott | Judith Abbott |
 | playwright | Sumner Arthur Long |
 
@@ -357,15 +476,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

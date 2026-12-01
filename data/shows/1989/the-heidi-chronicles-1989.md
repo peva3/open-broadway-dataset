@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-03-01"
   opening: "1989-03-09"
   closing: "1990-09-01"
 counts:
-  previews: null
+  previews: 8
   performances: 622
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,151 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Mary McDonnell"
+      person_id: "76085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brooke Adams"
+      person_id: "13064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christine Lahti"
+      person_id: "17936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Shalhoub"
+      person_id: "105966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Hyde Pierce"
+      person_id: "21872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Lansbury"
+      person_id: "21959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hilary Bailey Smith"
+      person_id: "pbp-hilarybaileysmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amy Aquino"
+      person_id: "pbp-amyaquino"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "April; Betsy; Fran; Molly"
+      performer: "Joanne Camp"
+      person_id: "56116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Deborah Hedwall"
+      person_id: "22687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debbie; Jill; Lisa"
+      performer: "Anne Lange"
+      person_id: "5852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julie White"
+      person_id: "61253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris Boxer; Mark; Ray; TV Attendant; Waiter"
+      performer: "Drew McVety"
+      person_id: "25827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James G. Macdonald"
+      person_id: "pbp-jamesgmacdonald"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Becky; Clara; Denise"
+      performer: "Cynthia Nixon"
+      person_id: "20224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marita Geraghty"
+      person_id: "74287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wendy Lawless"
+      person_id: "pbp-wendylawless"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "April; Becky; Betsy; Clara; Debbie; Denise; Fran; Jill; Lisa; Molly"
+      performer: "Amanda Carlin"
+      person_id: "4170"
+      covers: null
+      start: null
+      end: null
+    - character: "Heidi Holland; Susan Johnston"
+      performer: "Laura Hicks"
+      person_id: "64927"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris Boxer; Mark; Peter Patrone; Ray; Scoop Rosenbaum; TV Attendant; Waiter"
+      performer: "Stephen Stout"
+      person_id: "101409"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -117,6 +261,14 @@ people:
       person_id: "21069"
     - department: "direction"
       role: "assistant director"
+      name: "Leonard Foglia"
+      person_id: "66372"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Leonard Foglia"
       person_id: "66372"
     - department: "design"
@@ -143,6 +295,34 @@ people:
       role: "projection designer"
       name: "Wendall Harrington"
       person_id: "109665"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Lighting Design Associate"
+      name: "Mimi Jordan Sherin"
+      person_id: "80178"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -150,6 +330,18 @@ people:
     - role: "producer"
       name: "James Walsh"
       person_id: "52272"
+    - role: "Producer"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Suntory International Corporation"
+      person_id: "102013"
+    - role: "First Producer"
+      name: "Playwrights Horizons"
+      person_id: "90253"
   crew:
     - role: "stage manager"
       name: "Peter B Mumford"
@@ -157,8 +349,25 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Mary Fran Loftus"
+      person_id: "75779"
+    - role: "Stage Manager"
+      name: "Peter B Mumford"
+      person_id: "89005"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Theresa McElwee"
+      person_id: "pbp-theresamcelwee"
+      character: "April; Becky; Betsy; Clara; Debbie; Denise; Fran; Jill; Lisa; Molly"
+    - role: "Replacement Performer"
+      name: "Brooke Adams"
+      person_id: "13064"
+      character: "Heidi Holland"
 box_office:
   source: null
   first_week: null
@@ -278,11 +487,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -318,7 +524,8 @@ The Heidi Chronicles is a 1988 play by Wendy Wasserstein. The play won the 1989 
 | Field | Value |
 | --- | --- |
 | Opened | 1989-03-09 |
-| Previewed from | — |
+| Previewed from | 1989-03-01 |
+| Previews | 8 |
 | Closed | 1990-09-01 |
 | Performances | 622 |
 | Intermissions | 0 |
@@ -335,9 +542,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | April | Joanne Camp |
+| April; Betsy; Fran; Molly | Joanne Camp |
 | Becky | Cynthia Nixon |
+| Becky; Clara; Denise | Cynthia Nixon |
 | Chris Boxer | Stephen Stout |
+| Chris Boxer; Mark; Ray; TV Attendant; Waiter | Drew McVety |
 | Clara | Amanda Carlin |
+| Debbie; Jill; Lisa | Anne Lange |
 | Heidi Holland | Joan Allen |
 | Jill | Anne Lange |
 | Peter Patrone | Boyd Gaines |
@@ -345,12 +556,37 @@ No pre-Broadway engagement recorded.
 | Susan Johnston | Ellen Parker |
 | Susan Johnston | Laura Hicks |
 | TV Attendant | Drew McVety |
+| Unnamed role | Tony Shalhoub |
+| Unnamed role | Brooke Adams |
+| Unnamed role | Christine Lahti |
+| Unnamed role | David Hyde Pierce |
+| Unnamed role | David Lansbury |
+| Unnamed role | Deborah Hedwall |
+| Unnamed role | Alma Cuervo |
+| Unnamed role | Julie White |
+| Unnamed role | Marita Geraghty |
+| Unnamed role | Mary McDonnell |
+| Unnamed role | Amy Aquino |
+| Unnamed role | Hilary Bailey Smith |
+| Unnamed role | James G. Macdonald |
+| Unnamed role | Wendy Lawless |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| April; Becky; Betsy; Clara; Debbie; Denise; Fran; Jill; Lisa; Molly | Amanda Carlin | Understudy/Swing |
+| Chris Boxer; Mark; Peter Patrone; Ray; Scoop Rosenbaum; TV Attendant; Waiter | Stephen Stout | Understudy/Swing |
+| Heidi Holland; Susan Johnston | Laura Hicks | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| April; Becky; Betsy; Clara; Debbie; Denise; Fran; Jill; Lisa; Molly | Theresa McElwee | Replacement Performer |
+| Heidi Holland | Brooke Adams | Replacement Performer |
 
 ## Music
 
@@ -360,6 +596,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Leonard Foglia |
+| Director | Daniel Sullivan |
 | assistant director | Leonard Foglia |
 | director | Daniel Sullivan |
 
@@ -367,6 +605,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Pat Collins |
+| Lighting Design Associate | Mimi Jordan Sherin |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Thomas Lynch |
+| Sound Design | Scott Lehrer |
+| Wig Design | Paul Huntley |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Pat Collins |
 | projection designer | Wendall Harrington |
@@ -378,6 +623,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Daniel Swee |
+| Company Manager | Florie Seery |
+| First Producer | Playwrights Horizons |
+| General Manager | James Walsh |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Press Representative | Marc Thibodeau |
+| Press Representative for Playwrights Horizons | Philip Rinaldi |
+| Producer | James Walsh, Suntory International Corporation, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | casting | Daniel Swee |
 | company manager | Florie Seery |
@@ -389,6 +643,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Mary Fran Loftus, Peter B Mumford |
 | production stage manager | Roy Harris |
 | stage manager | Peter B Mumford |
 
@@ -400,6 +656,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Lynch | Matthew Bliss, Thomas Peter Sarr |
+| Associate to Wendell Harrington | Bo G Eriksson |
+| Original Workshop | Seattle Repertory Theatre |
+| Photographer | Gerry Goodstein, Peter Cunningham |
+| Produced in Association with | Playwrights Horizons |
+| Production Coordinator | Carl Mulert |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Wendy Wasserstein |
 | assistant to mr. lynch | Thomas Peter Sarr |
 | assistant to ms. von mayrhauser | Connie Singer |
 | associate to wendell harrington | Bo G Eriksson |
@@ -439,14 +703,12 @@ Heidi realizes that remaining unmarried does not mean she cannot be a mother, an
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

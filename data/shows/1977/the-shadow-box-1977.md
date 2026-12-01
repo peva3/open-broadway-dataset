@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-03-26"
   opening: "1977-03-31"
   closing: "1977-12-31"
 counts:
-  previews: null
+  previews: 5
   performances: 315
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,93 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Sloane Shelton"
+      person_id: "100420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gwyda DonHowe"
+      person_id: "42465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Carver"
+      person_id: "75654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Georgia Southcotte"
+      person_id: "pbp-georgiasouthcotte"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Josef Sommer"
+      person_id: "59351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thomas Hill"
+      person_id: "104531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clifton James"
+      person_id: "19130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Rasche"
+      person_id: "22183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Timothy Crowe"
+      person_id: "pbp-timothycrowe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen Keep"
+      person_id: "pbp-stephenkeep"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dai Stockton"
+      person_id: "pbp-daistockton"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - department: "direction"
+      role: "Director"
       name: "Gordon Davidson"
       person_id: "41263"
     - department: "design"
@@ -113,6 +194,22 @@ people:
       role: "lighting designer"
       name: "Ronald Wallace"
       person_id: "95820"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "Miss Elliott's Hair Styled"
+      name: "Patrick D. Morton"
+      person_id: "pbp-patrickdmorton"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -123,12 +220,74 @@ people:
     - role: "producer"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
+    - role: "Producer"
+      name: "Ken Marsolais"
+      person_id: "63194"
+    - role: "Producer"
+      name: "Allan Francis"
+      person_id: "3667"
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Associate Producer"
+      name: "Philip M Getter"
+      person_id: "89781"
+    - role: "Associate Producer"
+      name: "Bernard Stuchin"
+      person_id: "9692"
+    - role: "Original Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Original Producer"
+      name: "The Long Wharf Theatre"
+      person_id: "pbp-thelongwharftheatre"
   crew:
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Stage Manager"
+      name: "Bethe Ward"
+      person_id: "10365"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Claudette Sutherland"
+      person_id: "18822"
+      character: "Agnes; Beverly"
+    - role: "Replacement Performer"
+      name: "Pamela Lincoln"
+      person_id: "pbp-pamelalincoln"
+      character: "Agnes; Beverly"
+    - role: "Replacement Performer"
+      name: "Stephen Keep"
+      person_id: "pbp-stephenkeep"
+      character: "Brian"
+    - role: "Replacement Performer"
+      name: "Sloane Shelton"
+      person_id: "100420"
+      character: "Felicity"
+    - role: "Replacement Performer"
+      name: "Richard Kuss"
+      person_id: "92893"
+      character: "Joe; The Interviewer"
+    - role: "Replacement Performer"
+      name: "Georgia Southcotte"
+      person_id: "pbp-georgiasouthcotte"
+      character: "Maggie"
+    - role: "Replacement Performer"
+      name: "Victor Garber"
+      person_id: "107161"
+      character: "Mark"
+    - role: "Replacement Performer"
+      name: "Dai Stockton"
+      person_id: "pbp-daistockton"
+      character: "Steve"
 box_office:
   source: null
   first_week: null
@@ -236,7 +395,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -273,7 +431,8 @@ The Shadow Box is a play written by actor Michael Cristofer. The play made its B
 | Field | Value |
 | --- | --- |
 | Opened | 1977-03-31 |
-| Previewed from | — |
+| Previewed from | 1977-03-26 |
+| Previews | 5 |
 | Closed | 1977-12-31 |
 | Performances | 315 |
 | Intermissions | 0 |
@@ -298,12 +457,36 @@ No pre-Broadway engagement recorded.
 | Mark | Mandy Patinkin |
 | Steve | Vincent Stewart |
 | The Interviewer | Josef Sommer |
+| Unnamed role | Sloane Shelton |
+| Unnamed role | Thomas Hill |
+| Unnamed role | Clifton James |
+| Unnamed role | David Rasche |
+| Unnamed role | Gwyda DonHowe |
+| Unnamed role | Josef Sommer |
+| Unnamed role | Mary Carver |
+| Unnamed role | Dai Stockton |
+| Unnamed role | Georgia Southcotte |
+| Unnamed role | Stephen Keep |
+| Unnamed role | Timothy Crowe |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes; Beverly | Claudette Sutherland | Replacement Performer |
+| Agnes; Beverly | Pamela Lincoln | Replacement Performer |
+| Brian | Stephen Keep | Replacement Performer |
+| Felicity | Sloane Shelton | Replacement Performer |
+| Joe; The Interviewer | Richard Kuss | Replacement Performer |
+| Maggie | Georgia Southcotte | Replacement Performer |
+| Mark | Victor Garber | Replacement Performer |
+| Steve | Dai Stockton | Replacement Performer |
 
 ## Music
 
@@ -313,12 +496,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gordon Davidson |
 | director | Gordon Davidson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Walker |
+| Lighting Design | Ronald Wallace |
+| Miss Elliott's Hair Styled | Patrick D. Morton |
+| Scenic Design | Ming Cho Lee |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | Ming Cho Lee |
@@ -327,6 +515,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate Producer | Bernard Stuchin, Philip M Getter |
+| Company Manager | Rob Wallner |
+| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
+| Original Producer | Center Theatre Group, The Long Wharf Theatre |
+| Producer | Allan Francis, Ken Marsolais, Leonard Soloway, Lester Osterman Jr. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Bernard Stuchin |
 | company manager | Robert H Wallner |
@@ -338,6 +532,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Franklin Keysar |
+| Stage Manager | Bethe Ward |
 | production stage manager | Franklin Keysar |
 
 ## Orchestra
@@ -348,6 +544,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Michael Cristofer |
 | playwright | Michael Cristofer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -388,7 +585,6 @@ It is nearing evening. Joe is still coaxing Maggie to come into the cabin, Brian
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

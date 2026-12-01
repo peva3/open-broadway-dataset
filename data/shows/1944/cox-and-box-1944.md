@@ -64,10 +64,21 @@ people:
       role: "musical director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "direction"
+      role: "Director"
+      name: "RH Burnside"
+      person_id: "90787"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Gilbert and Sullivan Opera Company"
+      person_id: "pbp-thegilbertandsullivanoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -133,6 +144,7 @@ sources:
 | --- | --- |
 | Opened | 1944-02-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-03-19 |
 | Performances | 10 |
 | Intermissions | 1 |
@@ -158,16 +170,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | composer | Arthur Sullivan |
 | musical director | Louis Kroll |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | RH Burnside |
 
 ## Design
 
@@ -177,6 +196,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Gilbert and Sullivan Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -191,6 +211,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | bookwriter | FC Burnand |
 | librettist | W S Gilbert |
 | source material (based on play) | J Madison Morton |

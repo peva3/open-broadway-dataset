@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1984-07-17"
       end: "1984-07-22"
@@ -38,6 +38,10 @@ people:
       role: "director"
       name: "Minos Volanakis"
       person_id: "80347"
+    - department: "direction"
+      role: "Director"
+      name: "Minos Volanakis"
+      person_id: "80347"
     - department: "design"
       role: "costume designer"
       name: "Dionysis Fotopoulos"
@@ -46,6 +50,14 @@ people:
       role: "scenic designer"
       name: "Robert D Mitchell"
       person_id: "93952"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert D Mitchell"
+      person_id: "93952"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dionysis Fotopoulos"
+      person_id: "23636"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -56,6 +68,15 @@ people:
     - role: "producer"
       name: "Mel Howard"
       person_id: "78011"
+    - role: "Producer"
+      name: "Mel Howard"
+      person_id: "78011"
+    - role: "Producer"
+      name: "World Festival Corporation"
+      person_id: "pbp-worldfestivalcorporation"
+    - role: "Original Producer"
+      name: "Greek National Theatre"
+      person_id: "41868"
   crew: []
   orchestra: []
   replacements: []
@@ -118,7 +139,7 @@ sources:
 
 # Oedipus Rex
 
-*Revival play · opened 17 July 1984 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 17 July 1984 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -132,11 +153,12 @@ Prior to the start of Oedipus Rex, Oedipus has become the king of Thebes while u
 | --- | --- |
 | Opened | 1984-07-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1984-07-22 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -151,6 +173,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -159,12 +185,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Minos Volanakis |
 | director | Minos Volanakis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Dionysis Fotopoulos |
+| Scenic Design | Robert D Mitchell |
 | costume designer | Dionysis Fotopoulos |
 | scenic designer | Robert D Mitchell |
 
@@ -172,6 +201,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | Greek National Theatre |
+| Producer | Mel Howard, World Festival Corporation |
 | producer | Mel Howard |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Greek National Theatre |
@@ -188,6 +219,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | The American Hellenic Alliance |
+| Translator | Minos Volanakis |
+| Writer | Sophocles |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

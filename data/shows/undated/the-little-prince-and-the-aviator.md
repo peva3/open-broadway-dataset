@@ -7,22 +7,22 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "never-opened"
+status: "closed"
 dates:
   preview_start: null
   opening: null
-  closing: "1982-01-17"
+  closing: "2022-05-08"
 counts:
   previews: null
-  performances: 0
+  performances: 32
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Alvin Theatre"
+    - name: "Broadway Theatre"
       city: "New York"
       start: null
-      end: "1982-01-17"
+      end: "2022-05-08"
       note: null
   pre_broadway:
     flagged: false
@@ -275,7 +275,6 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "never-opened"
   - "missing-opening-date"
   - "no-understudies"
   - "no-box-office"
@@ -306,7 +305,7 @@ sources:
 
 # The Little Prince and the Aviator
 
-*Original musical · opened date unknown at the Alvin Theatre, New York*
+*Original musical · opened date unknown at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -321,12 +320,13 @@ Previews were originally scheduled to begin on December 31, 1981, at the Alvin T
 | --- | --- |
 | Opened | unknown |
 | Previewed from | — |
-| Closed | 1982-01-17 |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 2022-05-08 |
+| Performances | 32 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Alvin Theatre, New York |
-| Status | never-opened |
+| Broadway theatre | Broadway Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -366,6 +366,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -451,7 +455,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `never-opened`, `missing-opening-date`, `no-understudies`, `no-box-office`
+Flags: `missing-opening-date`, `no-understudies`, `no-box-office`
 
 ## Sources
 

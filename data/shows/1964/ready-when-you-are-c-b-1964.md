@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-11-30"
   opening: "1964-12-07"
   closing: "1965-02-13"
 counts:
-  previews: null
+  previews: 8
   performances: 80
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Annie; Fran"
+      performer: "Lynn Bernay"
+      person_id: "70408"
+      covers: null
+      start: null
+      end: null
+    - character: "Felicia; Sadie"
+      performer: "Ann Mitchell"
+      person_id: "5365"
+      covers: null
+      start: null
+      end: null
+    - character: "Jonas"
+      performer: "Bob Monroe"
+      person_id: "12096"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -98,6 +116,10 @@ people:
       role: "director"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "design"
       role: "costume designer"
       name: "Theoni V Aldredge"
@@ -106,10 +128,25 @@ people:
       role: "lighting designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
   producers:
     - role: "producer"
       name: "David Black"
       person_id: "21550"
+    - role: "Producer"
+      name: "David Black"
+      person_id: "21551"
   crew:
     - role: "assistant stage manager"
       name: "Bob Monroe"
@@ -120,6 +157,15 @@ people:
     - role: "production manager"
       name: "Ross Bowman"
       person_id: "96385"
+    - role: "Production Manager"
+      name: "Ross Bowman"
+      person_id: "96385"
+    - role: "Stage Manager"
+      name: "Doreen Richards"
+      person_id: "24585"
+    - role: "Assistant Stage Manager"
+      name: "Bob Monroe"
+      person_id: "12096"
   orchestra: []
   replacements: []
 box_office:
@@ -151,12 +197,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -182,7 +225,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1964-12-07 |
-| Previewed from | — |
+| Previewed from | 1964-11-30 |
+| Previews | 8 |
 | Closed | 1965-02-13 |
 | Performances | 80 |
 | Intermissions | 0 |
@@ -211,7 +255,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie; Fran | Lynn Bernay | Understudy/Swing |
+| Felicia; Sadie | Ann Mitchell | Understudy/Swing |
+| Jonas | Bob Monroe | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -221,6 +273,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joshua Logan |
 | assistant to the director | Joseph Curtis |
 | director | Joshua Logan |
 
@@ -228,6 +281,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Will Steven Armstrong |
 
@@ -235,6 +291,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant Press Representative | Paul Solomon |
+| Casting Consultant | Michael Shurtleff |
+| General Manager | Eugene V Wolsk |
+| Press Representative | Robert Ganshaw |
+| Press Representative for David Black | Ben Kornzweig, Frank Goodman |
+| Producer | David Black |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant press representative | Paul Solomon |
 | casting consultant | Michael Shurtleff |
@@ -246,6 +309,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bob Monroe |
+| Production Manager | Ross Bowman |
+| Stage Manager | Doreen Richards |
 | assistant stage manager | Bob Monroe |
 | production manager | Ross Bowman |
 | stage manager | Doreen Richards |
@@ -258,6 +324,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Susan Slade |
 | assistant to mr. armstrong | Robert Darling |
 | playwright | Susan Slade |
 | theatre owner / operator | Michael Myerberg |
@@ -280,8 +347,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -289,7 +354,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

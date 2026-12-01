@@ -170,12 +170,70 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Alice Russell; Mabel Cantwell"
+      performer: "Barbara Berjer"
+      person_id: "8139"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Blades; Joseph Cantwell"
+      performer: "Tony Bickley"
+      person_id: "105845"
+      covers: null
+      start: null
+      end: null
+    - character: "Fourth Reporter"
+      performer: "John Dorrin"
+      person_id: "57294"
+      covers: null
+      start: null
+      end: null
+    - character: "First Reporter"
+      performer: "Mitchell Erickson"
+      person_id: "81190"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Hockstader; Senator Carlin"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      covers: null
+      start: null
+      end: null
+    - character: "Dick Jensen; William Russell"
+      performer: "Hugh Franklin"
+      person_id: "47666"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Gamadge"
+      performer: "Ruth Maynard"
+      person_id: "97310"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Artinian; Sheldon Marcus"
+      performer: "Tom McDermott"
+      person_id: "105505"
+      covers: null
+      start: null
+      end: null
+    - character: "Assistant to Dick Jensen; Third Reporter"
+      performer: "Ruth Tobin"
+      person_id: "97449"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
     - department: "design"
@@ -194,11 +252,45 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Hugh Hardy"
+      person_id: "47673"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Associate Producer"
       name: "Lyn Austin"
       person_id: "70353"
   crew:
@@ -211,8 +303,52 @@ people:
     - role: "assistant stage manager"
       name: "Martin Fried"
       person_id: "75252"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Assistant Stage Manager"
+      name: "Martin Fried"
+      person_id: "75252"
+    - role: "Stage Manager"
+      name: "Tom Gorman"
+      person_id: "105410"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Arthur Storch"
+      person_id: "7327"
+      character: "Bill Blades; Joseph Cantwell"
+    - role: "Replacement Performer"
+      name: "Tom McDermott"
+      person_id: "105505"
+      character: "Dr. Artinian"
+    - role: "Replacement Performer"
+      name: "Douglas McLean"
+      person_id: "25713"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Tom Gorman"
+      person_id: "105410"
+      character: "First Reporter; Arthur Hockstader; Senator Carlin"
+    - role: "Replacement Performer"
+      name: "George Spelvin"
+      person_id: "39424"
+      character: "Fourth Reporter"
+    - role: "Replacement Performer"
+      name: "Lewis Steel"
+      person_id: "pbp-lewissteel"
+      character: "Mike; Second Reporter"
+    - role: "Replacement Performer"
+      name: "Roy Stone"
+      person_id: "pbp-roystone"
+      character: "Second Reporter"
+    - role: "Replacement Performer"
+      name: "Hugh Franklin"
+      person_id: "47666"
+      character: "William Russell"
 box_office:
   source: null
   first_week: null
@@ -332,11 +468,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -375,6 +509,7 @@ Lee Tracy, playing Art Hockstader, repeated his performance in the 1964 film ada
 | --- | --- |
 | Opened | 1960-03-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-07-08 |
 | Performances | 520 |
 | Intermissions | 0 |
@@ -415,7 +550,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Russell; Mabel Cantwell | Barbara Berjer | Understudy/Swing |
+| Arthur Hockstader; Senator Carlin | Howard Fischer | Understudy/Swing |
+| Assistant to Dick Jensen; Third Reporter | Ruth Tobin | Understudy/Swing |
+| Bill Blades; Joseph Cantwell | Tony Bickley | Understudy/Swing |
+| Dick Jensen; William Russell | Hugh Franklin | Understudy/Swing |
+| Dr. Artinian; Sheldon Marcus | Tom McDermott | Understudy/Swing |
+| First Reporter | Mitchell Erickson | Understudy/Swing |
+| Fourth Reporter | John Dorrin | Understudy/Swing |
+| Mrs. Gamadge | Ruth Maynard | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bill Blades; Joseph Cantwell | Arthur Storch | Replacement Performer |
+| Dr. Artinian | Tom McDermott | Replacement Performer |
+| Ensemble | Douglas McLean | Replacement Performer |
+| First Reporter; Arthur Hockstader; Senator Carlin | Tom Gorman | Replacement Performer |
+| Fourth Reporter | George Spelvin | Replacement Performer |
+| Mike; Second Reporter | Lewis Steel | Replacement Performer |
+| Second Reporter | Roy Stone | Replacement Performer |
+| William Russell | Hugh Franklin | Replacement Performer |
 
 ## Music
 
@@ -425,12 +583,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Hugh Hardy, Ming Cho Lee |
+| Associate Lighting Design | John Harvey |
+| Associate Scenic Designer | John Harvey |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant scenic designer | Ming Cho Lee |
 | associate scenic designer | John Harvey |
 | costume designer | Theoni V Aldredge |
@@ -440,6 +605,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Lyn Austin |
+| Casting | Terry Fay |
+| Company Manager | Morton Gottlieb |
+| Press Representative | Abner D Klipstein, George Ross, Seymour Krawitz |
+| Producer | The Playwrights' Company |
 | associate producer | Lyn Austin |
 | casting | Terry Fay |
 | company manager | Morton Gottlieb |
@@ -450,6 +620,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Martin Fried |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Howard Fischer, Tom Gorman |
 | assistant stage manager | Martin Fried |
 | production stage manager | Bill Ross |
 | stage manager | Howard Fischer |
@@ -462,6 +635,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gore Vidal |
 | playwright | Gore Vidal |
 | theatre owner / operator | The Shubert Organization |
 
@@ -495,14 +669,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

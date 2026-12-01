@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-03-24"
   opening: "1989-04-27"
   closing: "1989-06-18"
 counts:
-  previews: null
+  previews: 35
   performances: 60
   intermissions: 1
 runtime_minutes: null
@@ -156,7 +156,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bizarbara; Eleanor"
+      performer: "Liz Larsen"
+      person_id: "68132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shotzi"
+      performer: "Mary Kate Law"
+      person_id: "75945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diva; Mother"
+      performer: "Sharon McNight"
+      person_id: "99537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canibelle"
+      performer: "Gwen Stewart"
+      person_id: "42419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balbraka"
+      performer: "Freida Ann Williams"
+      person_id: "37142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dazzle Razzledorf"
+      performer: "Christopher Zelno"
+      person_id: "18181"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Diva; Mother"
+      performer: "Janet Aldrich"
+      person_id: "52824"
+      covers: null
+      start: null
+      end: null
+    - character: "Shak Graa; Spacepunk; Trinkulus"
+      performer: "John Michael Flate"
+      person_id: "58886"
+      covers: null
+      start: null
+      end: null
+    - character: "Ack Ack Ackerman; Dazzle Razzledorf; Herbie Harrison"
+      performer: "Ric Ryder"
+      person_id: "92405"
+      covers: null
+      start: null
+      end: null
+    - character: "Balbraka; Bizarbara; Canibelle; Droid; Eleanor; Maligna; Shotzi"
+      performer: "Wendy Jo Vaughn"
+      person_id: "109721"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -180,12 +246,44 @@ people:
       role: "orchestrator"
       name: "James McElwaine"
       person_id: "51892"
+    - department: "music"
+      role: "Musical Director"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Dianne Adams McDowell"
+      person_id: "23424"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "James McElwaine"
+      person_id: "51892"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Dianne Adams McDowell"
+      person_id: "23424"
     - department: "direction"
       role: "choreographer"
       name: "Michele Assaf"
       person_id: "79373"
     - department: "direction"
       role: "assistant choreographer"
+      name: "TC Charlton"
+      person_id: "102869"
+    - department: "direction"
+      role: "Director"
+      name: "Larry Carpenter"
+      person_id: "64662"
+    - department: "direction"
+      role: "Staging"
+      name: "Larry Carpenter"
+      person_id: "64662"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michele Assaf"
+      person_id: "79373"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "TC Charlton"
       person_id: "102869"
     - department: "design"
@@ -212,6 +310,26 @@ people:
       role: "costume designer"
       name: "Susan Hirschfeld"
       person_id: "102109"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lowell Detweiler"
+      person_id: "69691"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hirschfeld"
+      person_id: "102109"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Kilgore"
+      person_id: "57885"
+    - department: "design"
+      role: "Hair Design"
+      name: "John D Quaglia"
+      person_id: "57215"
   producers:
     - role: "associate producer"
       name: "Severn Sandt"
@@ -219,6 +337,24 @@ people:
     - role: "producer"
       name: "Steven Warnick"
       person_id: "101729"
+    - role: "Producer"
+      name: "Hinks Shimberg"
+      person_id: "47078"
+    - role: "Producer"
+      name: "Mary Keil"
+      person_id: "pbp-marykeil"
+    - role: "Producer"
+      name: "Steven Warnick"
+      person_id: "101729"
+    - role: "Associate Producer"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "Associate Producer"
+      name: "John Burt"
+      person_id: "pbp-johnburt"
+    - role: "Associate Producer"
+      name: "Severn Sandt"
+      person_id: "99361"
   crew:
     - role: "assistant stage manager"
       name: "Mary Ellen Allison"
@@ -226,7 +362,40 @@ people:
     - role: "stage manager"
       name: "Zoya Wyeth"
       person_id: "112642"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Zoya Kachadurian"
+      person_id: "pbp-zoyakachadurian"
+    - role: "Stage Manager"
+      name: "Zoya Kachadurian"
+      person_id: "pbp-zoyakachadurian"
+    - role: "Assistant Stage Manager"
+      name: "Mary Ellen Allison"
+      person_id: "75732"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Henry Aronson"
+      person_id: "45987"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Dianne Adams McDowell"
+      person_id: "23424"
+      chair: null
+    - instrument: "Bass Guitar"
+      performer: "Brian Hamm"
+      person_id: "12865"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Robert Kirshoff"
+      person_id: "94353"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Jeffrey Potter"
+      person_id: "54335"
+      chair: null
+    - instrument: "Percussion Arrangements"
+      performer: "Jeffrey Potter"
+      person_id: "54335"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -383,7 +552,7 @@ awards:
     result: "nominated"
     recipient: "Larry Carpenter"
     recipient_type: "person"
-    person_id: null
+    person_id: "64662"
     productions:
       - "Starmites"
     production_ids:
@@ -411,12 +580,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -453,7 +618,8 @@ Starmites is a musical with music and lyrics by Barry Keating and a book by Stua
 | Field | Value |
 | --- | --- |
 | Opened | 1989-04-27 |
-| Previewed from | — |
+| Previewed from | 1989-03-24 |
+| Previews | 35 |
 | Closed | 1989-06-18 |
 | Performances | 60 |
 | Intermissions | 1 |
@@ -471,7 +637,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ack Ack Ackerman | Bennett Cale |
 | Balbraka | Wendy Jo Vaughn |
+| Balbraka | Freida Ann Williams |
 | Balbraka | Freida Williams |
+| Bizarbara; Eleanor | Liz Larsen |
+| Canibelle | Gwen Stewart |
+| Dazzle Razzledorf | Christopher Zelno |
+| Diva; Mother | Sharon McNight |
 | Droid | John Michael Flate |
 | Droid | Ric Ryder |
 | Eleanor | Liz Larsen |
@@ -485,6 +656,7 @@ No pre-Broadway engagement recorded.
 | Performer | Jo Vaughn |
 | Performer | Mary Kate Law |
 | Shak Graa | Ariel Grabber |
+| Shotzi | Mary Kate Law |
 | Spacepunk | Brian Lane Green |
 | Trinkulus | Gabriel Barre |
 
@@ -492,12 +664,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ack Ack Ackerman; Dazzle Razzledorf; Herbie Harrison | Ric Ryder | Understudy/Swing |
+| Balbraka; Bizarbara; Canibelle; Droid; Eleanor; Maligna; Shotzi | Wendy Jo Vaughn | Understudy/Swing |
+| Diva; Mother | Janet Aldrich | Understudy/Swing |
+| Shak Graa; Spacepunk; Trinkulus | John Michael Flate | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Director | Dianne Adams McDowell |
+| Music Orchestrations | James McElwaine |
+| Musical Director | Henry Aronson |
+| Vocal Arrangements | Dianne Adams McDowell |
 | composer (additional music) | Freida Williams |
 | composer/lyricist | Barry Keating |
 | musical director | Henry Aronson |
@@ -508,6 +693,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | TC Charlton |
+| Choreographer | Michele Assaf |
+| Director | Larry Carpenter |
+| Staging | Larry Carpenter |
 | assistant choreographer | TC Charlton |
 | choreographer | Michele Assaf |
 
@@ -515,6 +704,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Susan Hirschfeld |
+| Hair Design | John D Quaglia |
+| Lighting Design | Jason Kantrowitz |
+| Scenic Design | Lowell Detweiler |
+| Sound Design | John Kilgore |
 | costume designer | Susan Hirschfeld |
 | hair designer | John Quaglia |
 | lighting designer | Jason Kantrowitz |
@@ -526,6 +720,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Great Scott Advertising |
+| Associate Producer | John Burt, Peter Bogyo, Severn Sandt |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Mitchell Weiss |
+| General Manager | Albert Poland |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Representative | Glenna Freedman |
+| Producer | Hinks Shimberg, Mary Keil, Steven Warnick |
 | advertising | Great Scott Advertising |
 | associate producer | Severn Sandt |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -538,17 +740,39 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Mary Ellen Allison |
+| Production Stage Manager | Zoya Kachadurian |
+| Stage Manager | Zoya Kachadurian |
 | assistant stage manager | Mary Ellen Allison |
 | stage manager | Zoya Wyeth |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass Guitar | Brian Hamm |
+| Guitars | Robert Kirshoff |
+| Keyboards | Dianne Adams McDowell, Henry Aronson |
+| Percussion | Jeffrey Potter |
+| Percussion Arrangements | Jeffrey Potter |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Freida Ann Williams |
+| Additional Music | Freida Ann Williams |
+| Book | Barry Keating, Stuart Ross |
+| Dance Arrangements | Henry Aronson |
+| First Presented at | Ark Theatre Company |
+| Lyrics | Barry Keating |
+| Music | Barry Keating |
+| Photographer | Armen Kachaturian, Martha Swope and Associates |
+| Sound Effects | James McElwaine |
+| Special Effects | Gregory Meeh |
+| Subsequently Developed and Produced at | American Stage Festival |
+| Subsequently Produced | Musical Theatre Works, Inc. |
+| Technical Supervisor | Jeremiah Harris Associates |
 | production photographer | Armen Kachaturian |
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -595,13 +819,8 @@ Eleanor, a shy teenager from the 80s, creates and explores a dream world (Inners
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

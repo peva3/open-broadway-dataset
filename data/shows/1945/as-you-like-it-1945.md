@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1945-07-03"
-  closing: null
+  closing: "1945-07-31"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "President Theatre"
       city: "New York"
       start: "1945-07-03"
-      end: null
+      end: "1945-07-31"
       note: null
   pre_broadway:
     flagged: false
@@ -38,6 +38,10 @@ people:
       role: "director"
       name: "Beverly Bush"
       person_id: "10924"
+    - department: "direction"
+      role: "Director"
+      name: "Beverly Bush"
+      person_id: "10924"
     - department: "design"
       role: "scenic designer"
       name: "Charles Elson"
@@ -46,7 +50,21 @@ people:
       role: "lighting designer"
       name: "Stanley Jennings"
       person_id: "100900"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stanley Jennings"
+      person_id: "100900"
+  producers:
+    - role: "Producer"
+      name: "Beverly Bush"
+      person_id: "10924"
+    - role: "Producer"
+      name: "John Burgess"
+      person_id: "56994"
   crew: []
   orchestra: []
   replacements: []
@@ -84,7 +102,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -115,12 +132,13 @@ sources:
 | --- | --- |
 | Opened | 1945-07-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1945-07-31 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | President Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -134,6 +152,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -142,18 +164,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Beverly Bush |
 | director | Beverly Bush |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Stanley Jennings |
+| Scenic Design | Charles Elson |
 | lighting designer | Stanley Jennings |
 | scenic designer | Charles Elson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Beverly Bush, John Burgess |
 
 ## Stage Crew
 
@@ -167,6 +194,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
@@ -187,7 +215,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

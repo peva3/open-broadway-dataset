@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-10-30"
   opening: "1999-11-21"
   closing: "2000-02-20"
 counts:
@@ -100,7 +100,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Wife [at certain performances]"
+      performer: "Kathie Lee Gifford"
+      person_id: "62429"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Wife"
+      performer: "Rhonda Farer"
+      person_id: "pbp-rhondafarer"
+      covers: null
+      start: null
+      end: null
+    - character: "The Husband"
+      performer: "John Jellison"
+      person_id: "57838"
+      covers: null
+      start: null
+      end: null
+    - character: "The Observer; The Younger Man"
+      performer: "David Engel"
+      person_id: "21707"
+      covers: null
+      start: null
+      end: null
+    - character: "The Younger Woman"
+      performer: "Christina Marie Norrup"
+      person_id: "17868"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -116,6 +147,26 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Raiman"
+      person_id: "87927"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Raiman"
+      person_id: "87927"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Matthew Sklar"
+      person_id: "76775"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bob Avian"
@@ -128,6 +179,26 @@ people:
       role: "associate director"
       name: "Jodi Moccia"
       person_id: "56192"
+    - department: "direction"
+      role: "Director"
+      name: "Eric Schaeffer"
+      person_id: "31244"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jodi Moccia"
+      person_id: "56192"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jodi Moccia"
+      person_id: "56192"
+    - department: "direction"
+      role: "Center Theatre Group / Mark Taper Forum Artistic Director"
+      name: "Gordon Davidson"
+      person_id: "41263"
     - department: "design"
       role: "costume designer"
       name: "Bob Crowley"
@@ -176,6 +247,62 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Ms. Burnett's Costume Design"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Harrison"
+      person_id: "47427"
+    - department: "design"
+      role: "Sound Design"
+      name: "Andrew Bruce"
+      person_id: "4658"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Chelsea Pennebaker"
+      person_id: "17462"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Stephan Olson"
+      person_id: "101110"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rory Powers"
+      person_id: "95897"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jason Livingston"
+      person_id: "53153"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Tim Pritchard"
+      person_id: "104987"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Michael Clark"
+      person_id: "78539"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -186,6 +313,18 @@ people:
     - role: "executive producer"
       name: "Martin McCallum"
       person_id: "75315"
+    - role: "Producer"
+      name: "Cameron Mackintosh"
+      person_id: "14047"
+    - role: "Executive Producer"
+      name: "Martin McCallum"
+      person_id: "75315"
+    - role: "Executive Producer"
+      name: "David Caddick"
+      person_id: "21587"
+    - role: "Original Producer of the 1993 New York City Production"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
   crew:
     - role: "production stage manager"
       name: "Peter Von Mayrhauser"
@@ -193,6 +332,27 @@ people:
     - role: "stage manager"
       name: "Robert Witherow"
       person_id: "95008"
+    - role: "Production Stage Manager"
+      name: "Peter von+Mayrhauser"
+      person_id: "89497"
+    - role: "Stage Manager"
+      name: "Robert Witherow"
+      person_id: "95008"
+    - role: "Stage Manager"
+      name: "Susie Walsh"
+      person_id: "pbp-susiewalsh"
+    - role: "Technical Production Manager"
+      name: "John H. Paull, III"
+      person_id: "pbp-johnhpaulliii"
+    - role: "Technical Production Manager"
+      name: "Jake Bell"
+      person_id: "51083"
+    - role: "Associate Technical Production Manager"
+      name: "Jack Anderson"
+      person_id: "pbp-jackanderson"
+    - role: "Assistant Technical Production Manager"
+      name: "Laura Eichholz"
+      person_id: "64897"
   orchestra:
     - instrument: "oboe/english horn"
       performer: "Elizabeth Kieronski"
@@ -215,6 +375,38 @@ people:
       person_id: "76775"
       chair: null
     - instrument: "trumpet"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+    - instrument: "Piano"
+      performer: "Paul Raiman"
+      person_id: "87927"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Matthew Sklar"
+      person_id: "76775"
+      chair: null
+    - instrument: "Bass"
+      performer: "Louis Bruno"
+      person_id: "69008"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "John Campo"
+      person_id: "57068"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "Drum/Percussion"
+      performer: "David Silliman"
+      person_id: "pbp-davidsilliman"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Elizabeth Kieronski"
+      person_id: "29644"
+      chair: null
+    - instrument: "Trumpet"
       performer: "Stu Satalof"
       person_id: "101802"
       chair: null
@@ -347,11 +539,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -389,7 +579,8 @@ Putting it Together is a musical revue showcasing the songs of Stephen Sondheim.
 | Field | Value |
 | --- | --- |
 | Opened | 1999-11-21 |
-| Previewed from | — |
+| Previewed from | 1999-10-30 |
+| Previews | unknown |
 | Closed | 2000-02-20 |
 | Performances | 101 |
 | Intermissions | 1 |
@@ -412,6 +603,7 @@ No pre-Broadway engagement recorded.
 | The Wife | Carol Burnett |
 | The Wife | Kathie Lee Gifford |
 | The Wife | Ronnie Farer |
+| The Wife [at certain performances] | Kathie Lee Gifford |
 | The Younger Man | John Barrowman |
 | The Younger Woman | Christina Marie Norrup |
 | The Younger Woman | Ruthie Henshall |
@@ -420,12 +612,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Husband | John Jellison | Understudy/Swing |
+| The Observer; The Younger Man | David Engel | Understudy/Swing |
+| The Wife | Rhonda Farer | Understudy/Swing |
+| The Younger Woman | Christina Marie Norrup | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Matthew Sklar |
+| Associate Conductor | Nicholas Archer |
+| Conductor | Paul Raiman |
+| Musical Director | Paul Raiman |
+| Orchestrations | Jonathan Tunick |
 | lyricist | Stephen Sondheim |
 | musical director | Paul Raiman |
 | orchestrator | Jonathan Tunick |
@@ -434,6 +640,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Jodi Moccia |
+| Associate Director | Jodi Moccia |
+| Center Theatre Group / Mark Taper Forum Artistic Director | Gordon Davidson |
+| Director | Eric Schaeffer |
+| Musical Staging | Bob Avian |
 | associate director | Jodi Moccia |
 | choreographer (musical staging) | Bob Avian |
 | director | Eric D Schaeffer |
@@ -442,6 +653,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Rory Powers |
+| Assistant Lighting Design | Ed McCarthy, Jason Livingston |
+| Assistant Projection Design | Michael Clark |
+| Assistant Scenic Design | Stephan Olson |
+| Assistant Sound Design | Tim Pritchard |
+| Associate Projection Design | Chelsea Pennebaker |
+| Costume Design | Bob Crowley |
+| Lighting Design | Howard Harrison |
+| Ms. Burnett's Costume Design | Bob Mackie |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Bob Crowley |
+| Sound Design | Andrew Bruce, Mark Menard |
 | assistant costume designer | Rory Powers |
 | assistant lighting designer | Jason Livingston |
 | assistant projection designer | Michael Clark |
@@ -459,6 +682,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Allan Williams |
+| Casting | Johnson Liff Associates |
+| Company Manager | Gillian Roth |
+| Executive Producer | David Caddick, Martin McCallum |
+| General Manager | Alan Wasser |
+| General Press Representative | The Publicity Office |
+| Original Producer of the 1993 New York City Production | Manhattan+Theatre+Club |
+| Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski |
+| Producer | Cameron Mackintosh |
 | assistant to the general manager | Bill Klemm |
 | associate general manager | Allan Williams |
 | casting | Johnson Liff Associates |
@@ -473,6 +706,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Technical Production Manager | Laura Eichholz |
+| Associate Technical Production Manager | Jack Anderson |
+| Production Stage Manager | Peter von+Mayrhauser |
+| Stage Manager | Robert Witherow, Susie Walsh |
+| Technical Production Manager | Jake Bell, John H. Paull, III |
 | production stage manager | Peter Von Mayrhauser |
 | stage manager | Robert Witherow |
 
@@ -480,6 +718,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Louis Bruno |
+| Bassoon | John Campo |
+| Clarinet | Les Scott |
+| Drum/Percussion | David Silliman |
+| Keyboards | Matthew Sklar |
+| Oboe/English Horn | Elizabeth Kieronski |
+| Piano | Paul Raiman |
+| Trumpet | Stu Satalof |
 | bass | Lou Bruno |
 | bassoon | John Campo |
 | clarinet | Les Scott |
@@ -491,6 +737,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Christina Marie Norrup |
+| General Management Associate | Robert Nolan, Thom Mitchell |
+| Los Angeles Premiere October 25,1998 at | Center Theatre Group |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Seymour Red Press |
+| Original 1992 Production Devised by | Julia McKenzie, Stephen Sondheim |
+| Original 1992 production produced at the Old Fire Station, Oxford, England | Cameron Mackintosh |
+| Produced In Association with | Center Theatre Group |
+| Produced Original 1993 New York City Production | Cameron Mackintosh |
+| Production Photographer | Joan Marcus, Michael Le Poer Trench |
+| Synthesizer | Nicholas Archer |
+| Synthesizer Programmer | Bruce Samuels |
 | dance captain | Christina Marie Norrup |
 | music copyist | Emily Grishman Music Preparation |
 | production photographer | Joan Marcus |
@@ -534,13 +794,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

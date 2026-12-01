@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1962-01-08"
       end: "1962-01-13"
@@ -65,12 +65,139 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mlle. Duvant; Mme. Berthoullet; Woman in Subway"
+      performer: "Mabel Albertson"
+      person_id: "pbp-mabelalbertson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in Park"
+      performer: "Vilma Auld"
+      person_id: "107363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Photographer; Waiter"
+      performer: "James Beard"
+      person_id: "pbp-jamesbeard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Justine"
+      performer: "Sudie Bond"
+      person_id: "101898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugene; Gustave"
+      performer: "Michael Constantine"
+      person_id: "78548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Clerk"
+      performer: "Don Dwyer"
+      person_id: "pbp-dondwyer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heloise; The Mother"
+      performer: "Paddy Edwards"
+      person_id: "86547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbedart; Judge; Uncle"
+      performer: "Lou Gilbert"
+      person_id: "68887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte; Georgette; Young Girl"
+      performer: "Marcia Levant"
+      person_id: "72166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Concierge; Lucy"
+      performer: "Lola Lynch"
+      person_id: "pbp-lolalynch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gendarmes"
+      performer: "George Poulas"
+      person_id: "pbp-georgepoulas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dugommier; Raffard; The Doctor"
+      performer: "Frederick Rolf"
+      person_id: "37031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emile Magis"
+      performer: "Richy Shawn"
+      person_id: "93306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Card Player; Jacques; Joseph; Prosecutor"
+      performer: "Arnold Soboloff"
+      person_id: "6744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gendarmes"
+      performer: "Harold Spelvin"
+      person_id: "pbp-haroldspelvin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berthoullet; Defense Attorney; Dufiquet"
+      performer: "Michael Vale"
+      person_id: "79254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose; Woman in Cafe"
+      performer: "Janet Ward"
+      person_id: "52961"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "Gerald Fried"
+      person_id: "pbp-geraldfried"
     - department: "direction"
       role: "director"
+      name: "Lamont Johnson"
+      person_id: "64539"
+    - department: "direction"
+      role: "Director"
       name: "Lamont Johnson"
       person_id: "64539"
     - department: "design"
@@ -85,11 +212,35 @@ people:
       role: "scenic designer"
       name: "Robert Kelly"
       person_id: "94343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Kelly"
+      person_id: "94343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ray Aghayan"
+      person_id: "91460"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Brannigan"
+      person_id: "93793"
   producers:
     - role: "producer"
       name: "Alexander Ince"
       person_id: "2641"
-  crew: []
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Alexander Ince"
+      person_id: "2641"
+    - role: "Producer"
+      name: "Pierre Cossette"
+      person_id: "pbp-pierrecossette"
+  crew:
+    - role: "Stage Manager"
+      name: "Chris Ryan"
+      person_id: "17768"
   orchestra: []
   replacements: []
 box_office:
@@ -128,7 +279,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -146,7 +296,7 @@ sources:
 
 # The Egg
 
-*Original play · opened 08 January 1962 at the Cort Theatre (Broadway), New York*
+*Original play · opened 08 January 1962 at the Cort Theatre, New York*
 
 ## Run
 
@@ -154,11 +304,12 @@ sources:
 | --- | --- |
 | Opened | 1962-01-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-01-13 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -169,11 +320,28 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Barbedart; Judge; Uncle | Lou Gilbert |
+| Berthoullet; Defense Attorney; Dufiquet | Michael Vale |
+| Card Player; Jacques; Joseph; Prosecutor | Arnold Soboloff |
+| Charlotte; Georgette; Young Girl | Marcia Levant |
+| Concierge; Lucy | Lola Lynch |
+| Court Clerk | Don Dwyer |
+| Customer; Photographer; Waiter | James Beard |
+| Dugommier; Raffard; The Doctor | Frederick Rolf |
+| Emile Magis | Richy Shawn |
+| Eugene; Gustave | Michael Constantine |
+| Gendarmes | George Poulas |
+| Gendarmes | Harold Spelvin |
+| Girl in Park | Vilma Auld |
+| Heloise; The Mother | Paddy Edwards |
+| Justine | Sudie Bond |
+| Mlle. Duvant; Mme. Berthoullet; Woman in Subway | Mabel Albertson |
 | Performer | Dick Shawn |
 | Performer | Frederick Rolf |
 | Performer | Arnold Soboloff |
 | Performer | Michael Constantine |
 | Performer | Michael Vale |
+| Rose; Woman in Cafe | Janet Ward |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -181,20 +349,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Gerald Fried |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Lamont Johnson |
 | director | Lamont Johnson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ray Aghayan |
+| Lighting Design | Robert Brannigan |
+| Scenic Design | Robert Kelly |
 | costume designer | Ray Aghayan |
 | lighting designer | Robert Brannigan |
 | scenic designer | Robert Kelly |
@@ -203,12 +381,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll |
+| Producer | Alexander Ince, Pierre Cossette, Zev Buffman |
 | press representative | Bill Doll |
 | producer | Alexander Ince |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Chris Ryan |
 
 ## Orchestra
 
@@ -218,6 +400,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Robert Schlitt |
+| Writer | Félicien Marceau |
 | playwright | Félicien Marceau |
 
 ## Box Office
@@ -241,7 +425,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

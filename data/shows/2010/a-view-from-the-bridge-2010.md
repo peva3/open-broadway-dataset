@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2009-12-28"
   opening: "2010-01-24"
   closing: "2010-04-04"
 counts:
-  previews: null
+  previews: 30
   performances: 81
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2010-01-24"
       end: "2010-04-04"
@@ -142,7 +142,90 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Santino Fontana"
+      person_id: "98588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; Submarine #2"
+      performer: "Alex Cendese"
+      person_id: "2466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Immigration Officer; Guard"
+      performer: "Anthony DeSando"
+      person_id: "6159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; Submarine #1; Tony"
+      performer: "Matthew Montelongo"
+      person_id: "76740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Immigration Officer; Guard"
+      performer: "Marco Verna"
+      person_id: "72212"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Eddie"
+      performer: "Anthony DeSando"
+      person_id: "6159"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine; Mrs. Lipari"
+      performer: "Bonnie Dennison"
+      person_id: "12409"
+      covers: null
+      start: null
+      end: null
+    - character: "Beatrice"
+      performer: "Antoinette Lavecchia"
+      person_id: "6304"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfieri"
+      performer: "Mark Morettini"
+      person_id: "74738"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis; Marco; Mike"
+      performer: "Marco Verna"
+      person_id: "72212"
+      covers: null
+      start: null
+      end: null
+    - character: "Marco"
+      performer: "Matthew Montelongo"
+      person_id: "76740"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Immigration Officer; 2nd Immigration Officer; Louis; Mike; Mr. Lipari; Submarine"
+      performer: "Jim Iorio"
+      person_id: "55496"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Immigration Officer; 2nd Immigration Officer; Submarine; Tony"
+      performer: "Alex Cendese"
+      person_id: "2466"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -154,6 +237,18 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Cindy Tolan"
+      person_id: "18270"
     - department: "design"
       role: "associate sound designer"
       name: "Alex Hawthorn"
@@ -190,10 +285,97 @@ people:
       role: "associate costume designer"
       name: "Ward Laboissonneire"
       person_id: "109436"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Hawthorn"
+      person_id: "2495"
   producers:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Jeffrey Finn"
+      person_id: "54293"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Olympus Theatricals"
+      person_id: "86056"
+    - role: "Producer"
+      name: "Marisa Sechrest"
+      person_id: "74265"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Producer"
+      name: "Joseph Deitch"
+      person_id: "pbp-josephdeitch"
+    - role: "Producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Orin Wolf"
+      person_id: "86137"
+    - role: "Producer"
+      name: "Shelter Island Enterprises"
+      person_id: "pbp-shelterislandenterprises"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "production manager"
       name: "Hudson Theatrical Associates"
@@ -204,8 +386,22 @@ people:
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Thea Bradshaw Scott"
+      person_id: "103965"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Matthew Montelongo"
+      person_id: "76740"
+      character: "1st Immigration Officer; 2nd Immigration Officer"
+    - role: "Replacement Performer"
+      name: "William Connell"
+      person_id: "110413"
+      character: "1st Immigration Officer; 2nd Immigration Officer; Rodolpho; Submarine; Tony"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-01-03"
@@ -394,11 +590,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -425,7 +618,7 @@ sources:
 
 # A View From The Bridge
 
-*Revival play · opened 24 January 2010 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 24 January 2010 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -437,12 +630,13 @@ The play is set in 1950s America, in an Italian-American neighborhood near the B
 | Field | Value |
 | --- | --- |
 | Opened | 2010-01-24 |
-| Previewed from | — |
+| Previewed from | 2009-12-28 |
+| Previews | 30 |
 | Closed | 2010-04-04 |
 | Performances | 81 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -453,6 +647,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Immigration Officer; Guard | Anthony DeSando |
+| 2nd Immigration Officer; Guard | Marco Verna |
 | Alfieri | Michael Cristofer |
 | Beatrice | Jessica Hecht |
 | Catherine | Scarlett Johansson |
@@ -464,17 +660,36 @@ No pre-Broadway engagement recorded.
 | Mr. Lipari | Mark Morettini |
 | Mrs. Lipari | Bonnie Dennison |
 | Mrs. Lipari | Antoinette Lavecchia |
+| Neighbor; Submarine #1; Tony | Matthew Montelongo |
+| Neighbor; Submarine #2 | Alex Cendese |
 | Rodolpho | Morgan Spector |
 | Second Immigration Officer | Marco Verna |
 | Submarine | Alex Cendese |
 | Submarine | Jim Iorio |
 | Submarine | Matthew Montelongo |
+| Unnamed role | Santino Fontana |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Immigration Officer; 2nd Immigration Officer; Louis; Mike; Mr. Lipari; Submarine | Jim Iorio | Understudy/Swing |
+| 1st Immigration Officer; 2nd Immigration Officer; Submarine; Tony | Alex Cendese | Understudy/Swing |
+| Alfieri | Mark Morettini | Understudy/Swing |
+| Beatrice | Antoinette Lavecchia | Understudy/Swing |
+| Catherine; Mrs. Lipari | Bonnie Dennison | Understudy/Swing |
+| Eddie | Anthony DeSando | Understudy/Swing |
+| Louis; Marco; Mike | Marco Verna | Understudy/Swing |
+| Marco | Matthew Montelongo | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Immigration Officer; 2nd Immigration Officer | Matthew Montelongo | Replacement Performer |
+| 1st Immigration Officer; 2nd Immigration Officer; Rodolpho; Submarine; Tony | William Connell | Replacement Performer |
 
 ## Music
 
@@ -484,6 +699,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Cindy Tolan |
+| Director | Gregory Mosher |
+| Fight Director | Thomas Schall |
 | director | Gregory Mosher |
 | fight director | Thomas Schall |
 
@@ -491,6 +709,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Wade Laboissonniere |
+| Associate Lighting Designer | John Viesta |
+| Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Designer | Alex Hawthorn |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Scott Lehrer |
 | associate costume designer | Ward Laboissonneire |
 | associate lighting designer | John Viesta |
 | associate scenic designer | Kacie Hultgren |
@@ -505,6 +732,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Nathan Gehan |
+| Internet Marketing | The Araca Group |
+| Marketing Direction | Type A Marketing |
+| Press Representative | Aperture Public Relations, Chris Boneau, Christine Olver, Susanne Tighe |
+| Producer | Adam Zotovich, Broadway+Across+America, Jeffrey Finn, Jon B Platt, Joseph Deitch, Marisa Sechrest, Morton Swinsky, Olympus Theatricals, Orin Wolf, Robert G Bartner, Ruth Hendel, Shelter Island Enterprises, Sonia Friedman Productions, Stuart Thompson, The Araca Group, The Shubert Organization, Weinstein Live Entertainment |
 | advertising | Inc. Spotco |
 | casting | Cindy Tolan |
 | company manager | Nathan Gehan |
@@ -517,6 +750,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Joseph Barnes |
+| Stage Manager | Thea Bradshaw Scott |
 | production manager | Hudson Theatrical Associates |
 | production stage manager | William Joseph Barnes |
 | stage manager | Thea Bradshaw Scott |
@@ -529,6 +764,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Corey Stoll |
+| General Management | David Turner, Stuart Thompson Productions |
+| Photographer | Joan Marcus |
+| Playwright | Arthur Miller |
+| Production Management | Hudson Theatrical Associates, Neil A Mazzella |
 | dialect coach | Stephen Gabis |
 | playwright | Arthur Miller |
 | production photographer | Joan Marcus |
@@ -576,13 +817,9 @@ The action is narrated by Alfieri, who was raised in 1900s Italy but is now work
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

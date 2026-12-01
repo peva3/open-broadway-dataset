@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-12-05"
   opening: "1972-12-10"
   closing: "1973-01-13"
 counts:
-  previews: null
+  previews: 7
   performances: 19
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1972-12-10"
       end: "1973-01-13"
@@ -149,7 +149,56 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Anthony"
+      performer: "Charlotte Moore"
+      person_id: "pbp-charlottemoore"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Brown; Cybel"
+      performer: "Bonnie Gallup"
+      person_id: "12415"
+      covers: null
+      start: null
+      end: null
+    - character: "Dion Anthony"
+      performer: "Clyde Burton"
+      person_id: "19199"
+      covers: null
+      start: null
+      end: null
+    - character: "William A. Brown"
+      performer: "David Dukes"
+      person_id: "21685"
+      covers: null
+      start: null
+      end: null
+    - character: "Younger Draftsman"
+      performer: "Robert Ginty"
+      person_id: "94154"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Anthony; Mr. Brown"
+      performer: "Bill Moor"
+      person_id: "11217"
+      covers: null
+      start: null
+      end: null
+    - character: "Margaret"
+      performer: "Charlotte Moore"
+      person_id: "pbp-charlottemoore"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Anthony; Mrs. Brown"
+      performer: "Ellen Tovatt"
+      person_id: "30018"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -159,6 +208,14 @@ people:
       person_id: "43400"
     - department: "direction"
       role: "assistant director"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Ruth Mitchell"
       person_id: "97326"
     - department: "design"
@@ -173,14 +230,35 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carolyn Parker"
+      person_id: "15054"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New Phoenix Repertory Co."
+      person_id: "pbp-newphoenixrepertoryco"
   crew:
     - role: "production stage manager"
       name: "Daniel Freudenberger"
       person_id: "20925"
+    - role: "Production Stage Manager"
+      name: "Daniel Freudenberger"
+      person_id: "20925"
+    - role: "Production Stage Manager"
+      name: "Anne Sullivan"
+      person_id: "pbp-annesullivan"
   orchestra: []
   replacements: []
 box_office:
@@ -227,11 +305,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -256,7 +331,7 @@ sources:
 
 # The Great God Brown
 
-*Revival play · opened 10 December 1972 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 10 December 1972 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -267,12 +342,13 @@ The Great God Brown is a play by Eugene O'Neill, first staged on January 23, 192
 | Field | Value |
 | --- | --- |
 | Opened | 1972-12-10 |
-| Previewed from | — |
+| Previewed from | 1972-12-05 |
+| Previews | 7 |
 | Closed | 1973-01-13 |
 | Performances | 19 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -292,6 +368,7 @@ No pre-Broadway engagement recorded.
 | Mr. Anthony | James Greene |
 | Mr. Brown | Paul Hecht |
 | Mrs. Anthony | "US" Charlotte Moore |
+| Mrs. Anthony | Charlotte Moore |
 | Mrs. Brown | Bonnie Gallup |
 | Older Draftsman | Bill Moor |
 | Older Son | Robert Phelps |
@@ -305,7 +382,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dion Anthony | Clyde Burton | Understudy/Swing |
+| Margaret | Charlotte Moore | Understudy/Swing |
+| Mr. Anthony; Mr. Brown | Bill Moor | Understudy/Swing |
+| Mrs. Anthony; Mrs. Brown | Ellen Tovatt | Understudy/Swing |
+| Mrs. Brown; Cybel | Bonnie Gallup | Understudy/Swing |
+| William A. Brown | David Dukes | Understudy/Swing |
+| Younger Draftsman | Robert Ginty | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -315,6 +404,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Ruth Mitchell |
+| Director | Harold Prince |
 | assistant director | Ruth Mitchell |
 | director | Harold Prince |
 
@@ -322,6 +413,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carolyn Parker |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Boris Aronson |
 | lighting designer | Tharon Musser |
 | mask designer | Carolyn Parker |
 | scenic designer | Boris Aronson |
@@ -330,6 +424,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Dan Langan |
+| Producer | New Phoenix Repertory Co. |
 | press representative | Dan Langan |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -337,6 +433,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Anne Sullivan, Daniel Freudenberger |
 | production stage manager | Daniel Freudenberger |
 
 ## Orchestra
@@ -347,6 +444,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Mask Design | Carolyn Parker |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office
@@ -373,14 +472,12 @@ Dion Anthony and his friend William A. "Billy" Brown are sons of business partne
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Globe Theatre"
+      city: "New York"
+      start: "1931-10-15"
+      end: "1932-09-24"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Globe Theatre"
-        city: "London"
-        start: "1931-10-15"
-        end: "1932-09-24"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -170,6 +170,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Karl Theman"
+      person_id: "61932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudine; Mme. Abajoue"
+      performer: "Lucette Valsy"
+      person_id: "69752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Dancer"
+      performer: "Lisa Guigon"
+      person_id: "67990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Dancer"
+      performer: "Dorothy Lane"
+      person_id: "25218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Dancer"
+      performer: "Georgianna Orr"
+      person_id: "39774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Dancer"
+      performer: "Frances Wise"
+      person_id: "34881"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -198,6 +240,14 @@ people:
       role: "musical director"
       name: "Victor Baravalle"
       person_id: "107128"
+    - department: "music"
+      role: "Conductor"
+      name: "Richard Baravelle"
+      person_id: "92493"
+    - department: "music"
+      role: "Orchestration"
+      name: "Jerome Kern"
+      person_id: "54814"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -210,19 +260,55 @@ people:
       role: "technical director"
       name: "Macklin Megley"
       person_id: "71209"
+    - department: "direction"
+      role: "Staging"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "direction"
+      role: "Ensemble Dance Staging"
+      name: "Albertina Rasch"
+      person_id: "2325"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Macklin Megley"
+      person_id: "71209"
     - department: "design"
       role: "costume designer"
       name: "Thomas Dennis Williams"
       person_id: "104428"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Design"
+      name: "Constance Ripley"
+      person_id: "pbp-constanceripley"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Erlanger Productions"
       person_id: "31401"
+    - role: "Producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Associated Producer"
+      name: "Erlanger Productions, Inc."
+      person_id: "pbp-erlangerproductionsinc"
   crew:
     - role: "stage manager"
       name: "Edwin Saulpaugh"
       person_id: "28575"
     - role: "assistant stage manager"
+      name: "William Torpey"
+      person_id: "111612"
+    - role: "Stage Manager"
+      name: "Edwin Saulpaugh"
+      person_id: "28575"
+    - role: "Assistant Stage Manager"
       name: "William Torpey"
       person_id: "111612"
   orchestra:
@@ -286,6 +372,70 @@ people:
       performer: "Wendell Keeney"
       person_id: "109672"
       chair: null
+    - instrument: "Oboe - Saxophone"
+      performer: "Milton Cassel"
+      person_id: "80061"
+      chair: null
+    - instrument: "Bass - Tuba"
+      performer: "Henry Cocozza"
+      person_id: "46055"
+      chair: null
+    - instrument: "Clarinet - Bass Clarinet - Saxophone"
+      performer: "Joseph Colon"
+      person_id: "59495"
+      chair: null
+    - instrument: "1st Trumpet"
+      performer: "Robert Denti"
+      person_id: "93981"
+      chair: null
+    - instrument: "Viola"
+      performer: "Sol Deutsch"
+      person_id: "100460"
+      chair: null
+    - instrument: "Flute - Saxophone"
+      performer: "Ben Gaskins"
+      person_id: "9186"
+      chair: null
+    - instrument: "1st Violin"
+      performer: "Josef Gingold"
+      person_id: "59343"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Vincent Grande"
+      person_id: "107428"
+      chair: null
+    - instrument: "3rd Piano"
+      performer: "Horace Grenell"
+      person_id: "47275"
+      chair: null
+    - instrument: "Cello"
+      performer: "Julian Kahn"
+      person_id: "61081"
+      chair: null
+    - instrument: "2nd Piano"
+      performer: "Wendell Keeney"
+      person_id: "109672"
+      chair: null
+    - instrument: "1st Piano -- Celeste, etc."
+      performer: "Cyril Mockridge"
+      person_id: "20268"
+      chair: null
+    - instrument: "3rd Trumpet"
+      performer: "Morris Selzer"
+      person_id: "81882"
+      chair: null
+    - instrument: "2nd Violin"
+      performer: "Sylvan Shulman"
+      person_id: "102598"
+      chair: null
+    - instrument: "Tympani - Drums, etc."
+      performer: "Jack Stein"
+      person_id: "pbp-jackstein"
+      chair: null
+    - instrument: "2nd Trumpet"
+      performer: "Frank Witriol"
+      person_id: "36100"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -316,19 +466,16 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -346,7 +493,7 @@ sources:
 
 # The Cat and the Fiddle
 
-*Original musical · opened 15 October 1931 at the Globe Theatre, London*
+*Original musical · opened 15 October 1931 at the Globe Theatre, New York*
 
 ## Summary
 
@@ -359,31 +506,33 @@ The original Broadway production opened on October 15, 1931, and ran for 395 per
 | --- | --- |
 | Opened | 1931-10-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-09-24 |
 | Performances | 395 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Globe Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Globe Theatre | London | 1931-10-15 | 1932-09-24 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | A Waiter | George Magis |
+| Albertina Rasch Dancer | Dorothy Lane |
+| Albertina Rasch Dancer | Frances Wise |
+| Albertina Rasch Dancer | Georgianna Orr |
+| Albertina Rasch Dancer | Lisa Guigon |
 | Alexander Sheridan | Eddie Foy Jr. |
 | Angie Sheridan | Doris Carson |
 | Book Vendor | George Kirk |
 | Chester Biddlesby | Fred Walton |
 | Claudine | Lucette Valsy |
+| Claudine; Mme. Abajoue | Lucette Valsy |
 | Clement Daudet | José Ruben |
 | Constance Carrington | Margaret Adams |
 | Ensemble | Dorothy Lane |
@@ -397,6 +546,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Odette | Odette Myrtil |
 | Pompineau | George Meader |
 | Shirley Sheridan | Bettina Hall |
+| Unnamed role | Karl Theman |
 | Victor Florescu | Georges Metaxa |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -405,10 +555,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Richard Baravelle |
+| Orchestration | Jerome Kern |
 | bookwriter/lyricist | Otto Harbach |
 | composer | Clarence N Sinn |
 | conductor | Richard Baravelle |
@@ -420,6 +576,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Ensemble Dance Staging | Albertina Rasch |
+| Staging | José Ruben |
+| Technical Director | Macklin Megley |
 | choreographer | Albertina Rasch |
 | director (staging) | José Ruben |
 | technical director | Macklin Megley |
@@ -428,12 +587,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Constance Ripley, Kiviette |
+| Scenic Design | Henry Dreyfuss |
 | costume designer | Thomas Dennis Williams |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Erlanger Productions, Inc. |
+| General Manager | Ben A Boyar |
+| Press Representative | Howard S Benedict |
+| Producer | Max Gordon |
 | general manager | Ben A Boyar |
 | press representative | Howard S Benedict |
 | producer (in association with) | Inc. Erlanger Productions |
@@ -442,6 +607,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Torpey |
+| Stage Manager | Edwin Saulpaugh |
 | assistant stage manager | William Torpey |
 | stage manager | Edwin Saulpaugh |
 
@@ -449,14 +616,30 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Piano -- Celeste, etc. | Cyril Mockridge |
+| 1st Trumpet | Robert Denti |
+| 1st Violin | Josef Gingold |
 | 1st piano - celeste and others | Cyril Mockridge |
 | 1st trumpet | Robert Denti |
 | 1st violin | Josef Gingold |
+| 2nd Piano | Wendell Keeney |
+| 2nd Trumpet | Frank Witriol |
+| 2nd Violin | Sylvan Shulman |
 | 2nd piano | Wendell Keeney |
 | 2nd trumpet | Frank Witriol |
 | 2nd violin | Sylvan Shulman |
+| 3rd Piano | Horace Grenell |
+| 3rd Trumpet | Morris Selzer |
 | 3rd piano | Horace Grenell |
 | 3rd trumpet | Morris Selzer |
+| Bass - Tuba | Henry Cocozza |
+| Cello | Julian Kahn |
+| Clarinet - Bass Clarinet - Saxophone | Joseph Colon |
+| Flute - Saxophone | Ben Gaskins |
+| Oboe - Saxophone | Milton Cassel |
+| Trombone | Vincent Grande |
+| Tympani - Drums, etc. | Jack Stein |
+| Viola | Sol Deutsch |
 | bass - tuba | Henry Cocozza |
 | cello | Julian Kahn |
 | clarinet - bass clarinet - saxophone | Joseph Colon |
@@ -469,6 +652,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Jerome Kern, Otto Harbach |
+| Concert Master | Fredric Fradkin |
+| Lyrics | Jerome Kern, Otto Harbach |
+| Marimba - Xylophone - Glockenspiel, etc. | Lee Perrin |
+| Music | Jerome Kern, Otto Harbach |
+| Music Contractor | Al Goodman |
+| Scoring | Robert Russell Bennett |
 | bookwriter | Lincoln J Carter |
 | concert master | Fredric Fradkin |
 | music contractor | Al Goodman |
@@ -492,16 +682,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

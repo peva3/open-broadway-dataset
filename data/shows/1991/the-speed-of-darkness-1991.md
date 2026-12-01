@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-02-14"
   opening: "1991-02-28"
   closing: "1991-03-30"
 counts:
-  previews: null
+  previews: 16
   performances: 36
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Eddie"
+      performer: "Alan Mozes"
+      person_id: "1890"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary"
+      performer: "Abigael Sanders"
+      person_id: "586"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne"
+      performer: "Lisa Sloan"
+      person_id: "68056"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe; Lou"
+      performer: "William Wise"
+      person_id: "111719"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,8 +125,16 @@ people:
       role: "composer (incidental music)"
       name: "Rob Milburn"
       person_id: "93612"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Rob Milburn"
+      person_id: "93612"
     - department: "direction"
       role: "director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "Director"
       name: "Robert Falls"
       person_id: "94085"
     - department: "design"
@@ -117,6 +149,22 @@ people:
       role: "scenic designer"
       name: "Thomas Lynch"
       person_id: "104615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "Merrily Murray Walsh"
+      person_id: "78295"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael S Philippi"
+      person_id: "79138"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -127,6 +175,33 @@ people:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Robert L. Sachter"
+      person_id: "pbp-robertlsachter"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Associate Producer"
+      name: "Howard Platt"
+      person_id: "pbp-howardplatt"
+    - role: "Associate Producer"
+      name: "Sheila Henaghan"
+      person_id: "pbp-sheilahenaghan"
+    - role: "Associate Producer"
+      name: "Michael Cullen"
+      person_id: "78561"
+    - role: "Associate Producer"
+      name: "Constance Towers"
+      person_id: "19612"
+    - role: "Original Producer"
+      name: "The Goodman Theatre"
+      person_id: "pbp-thegoodmantheatre"
   crew:
     - role: "stage manager"
       name: "Jay Adler"
@@ -134,6 +209,12 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
   orchestra: []
   replacements: []
 box_office:
@@ -229,11 +310,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -272,7 +350,8 @@ The play opened in Chicago at the Goodman Theatre in 1989 and debuted on Broadwa
 | Field | Value |
 | --- | --- |
 | Opened | 1991-02-28 |
-| Previewed from | — |
+| Previewed from | 1991-02-14 |
+| Previews | 16 |
 | Closed | 1991-03-30 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -302,24 +381,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne | Lisa Sloan | Understudy/Swing |
+| Eddie | Alan Mozes | Understudy/Swing |
+| Joe; Lou | William Wise | Understudy/Swing |
+| Mary | Abigael Sanders | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Rob Milburn |
 | composer (incidental music) | Rob Milburn |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Falls |
 | director | Robert Falls |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Merrily Murray Walsh |
+| Lighting Design | Michael S Philippi |
+| Scenic Design | Thomas Lynch |
+| Sound Design | Rob Milburn |
 | costume designer | Merrily Murray Walsh |
 | lighting designer | Michael S Philippi |
 | scenic designer | Thomas Lynch |
@@ -328,6 +422,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Associate Producer | Constance Towers, Howard Platt, Michael Cullen, Sheila Henaghan |
+| Casting | Terry Fay |
+| Company Manager | Nancy Nagel Gibbs |
+| General Manager | Stuart Thompson |
+| General Press Representative | David Powers |
+| Original Producer | The Goodman Theatre |
+| Producer | Robert L. Sachter, Robert Whitehead, Roger L Stevens, The American National Theatre and Academy |
 | advertising | The Golden Group |
 | associate producer | Constance Towers |
 | casting | Terry Fay |
@@ -341,6 +443,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Jay Adler |
 | production stage manager | William Dodds |
 | stage manager | Jay Adler |
 
@@ -352,6 +456,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Gene O'Donovan |
+| The premiere production of | The Broadway Alliance |
+| Writer | Steve Tesich |
 | playwright | Steve Tesich |
 | production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -396,13 +503,9 @@ Joe's fortune was based on a crime. Both Joe and Lou were complicit. They had il
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

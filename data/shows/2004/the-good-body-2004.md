@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-10-22"
   opening: "2004-11-15"
   closing: "2004-12-19"
 counts:
-  previews: null
+  previews: 27
   performances: 40
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2004-11-15"
       end: "2004-12-19"
@@ -43,6 +43,10 @@ people:
   creative:
     - department: "direction"
       role: "director"
+      name: "Peter Askin"
+      person_id: "89004"
+    - department: "direction"
+      role: "Director"
       name: "Peter Askin"
       person_id: "89004"
     - department: "design"
@@ -77,6 +81,38 @@ people:
       role: "video designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Co-Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Dustin O'Neill"
+      person_id: "25955"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Maiko Matsushima"
+      person_id: "71700"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Elizabeth Gaines"
+      person_id: "29574"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -87,11 +123,38 @@ people:
     - role: "associate producer"
       name: "Laura Wagner"
       person_id: "65029"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
+    - role: "Producer"
+      name: "East of Doheny"
+      person_id: "pbp-eastofdoheny"
+    - role: "Associate Producer"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "Associate Producer"
+      name: "Clint Bond Jr."
+      person_id: "19141"
+    - role: "Associate Producer"
+      name: "Allison Prouty"
+      person_id: "pbp-allisonprouty"
+    - role: "Associate Producer"
+      name: "Laura Wagner"
+      person_id: "65029"
   crew:
     - role: "production stage manager"
       name: "Arabella Powell"
       person_id: "6431"
     - role: "stage manager"
+      name: "Elisa Guthertz"
+      person_id: "29382"
+    - role: "Production Stage Manager"
+      name: "Arabella Powell"
+      person_id: "6431"
+    - role: "Assistant Stage Manager"
       name: "Elisa Guthertz"
       person_id: "29382"
   orchestra: []
@@ -173,7 +236,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -195,19 +257,20 @@ sources:
 
 # The Good Body
 
-*Original play · opened 15 November 2004 at the Booth Theatre (Broadway), New York*
+*Original play · opened 15 November 2004 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2004-11-15 |
-| Previewed from | — |
+| Previewed from | 2004-10-22 |
+| Previews | 27 |
 | Closed | 2004-12-19 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -226,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,12 +301,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Askin |
 | director | Peter Askin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Maiko Matsushima |
+| Assistant Lighting Designer | Elizabeth Gaines |
+| Assistant Scenic Designer | Dustin O'Neill, Jenny Sawyers |
+| Co-Sound Design | Jill Bc Du Boff |
+| Costume Design | Susan Hilferty |
+| Lighting Design | Kevin Adams |
+| Original Music and Sound Design | David Van+Tieghem |
 | assistant costume designer | Maiko Matsushima |
 | assistant lighting designer | Elizabeth Gaines |
 | assistant scenic designer | Jenny Sawyers |
@@ -253,6 +328,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Allison Prouty, Clint Bond Jr., Edward J Nelson, Laura Wagner |
+| Company Manager | Julie Crosby |
+| General Manager | Leve Productions, The Araca Group |
+| General Press Representative | The Publicity Office |
+| Marketing | The Araca Group |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
+| Producer | East of Doheny, Harriet Newman Leve, The Araca Group |
 | advertising | Inc. Spotco |
 | associate producer | Laura Wagner |
 | company manager | Julie Crosby |
@@ -266,6 +349,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Elisa Guthertz |
+| Production Stage Manager | Arabella Powell |
 | production stage manager | Arabella Powell |
 | stage manager | Elisa Guthertz |
 
@@ -277,6 +362,20 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Video Design | Zachary Borovay |
+| Dialect Coach | Deborah Hecht |
+| Dramaturg | Priya Parmar |
+| In Association with | American Conservatory Theatre |
+| Movement Consultant | Lisa Leguillou |
+| Original Workshop | Seattle Repertory Theatre |
+| Performance Consultant | Carol Fox Prescott |
+| Photographer | Joan Marcus |
+| Production Staff | V-Day |
+| Production Supervisor | Drew Siccardi |
+| Set Design | Robert Brill |
+| Video Design | Wendall K Harrington |
+| Vocal Coach | Deborah Hecht |
+| Writer | Eve Ensler |
 | dialect coach | Deborah Hecht |
 | dramaturg | Priya Parmar |
 | original workshop | Seattle Repertory Theatre |
@@ -317,7 +416,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

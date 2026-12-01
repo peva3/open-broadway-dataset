@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-24"
-  closing: null
+  closing: "1927-03-01"
 counts:
   previews: null
   performances: 57
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1927-01-24"
-      end: null
+      end: "1927-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Ruth Wilton"
+      person_id: "97489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donald Cameron"
+      person_id: "24197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Oahlee Hubbard"
+      person_id: "85636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Josephine Hutchinson"
+      person_id: "60205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,14 +206,29 @@ people:
       role: "director"
       name: "Eva Le Gallienne"
       person_id: "32623"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
     - department: "design"
       role: "costume designer"
       name: "GE Calthrop"
       person_id: "37405"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew:
     - role: "assistant stage manager"
       name: "Francoise Du Moulin"
@@ -186,8 +236,29 @@ people:
     - role: "stage manager"
       name: "Walter Tupper Jones"
       person_id: "109341"
+    - role: "Stage Manager"
+      name: "Walter Tupper Jones"
+      person_id: "109341"
+    - role: "Assistant Stage Manager"
+      name: "Francoise Du Moulin"
+      person_id: "35150"
+    - role: "Assistant Stage Manager"
+      name: "Landon Herrick"
+      person_id: "64569"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Charlotte Burdenski"
+      person_id: "pbp-charlotteburdenski"
+      character: "Monitors/Nuns"
+    - role: "Replacement Performer"
+      name: "Hortense Bleker"
+      person_id: "pbp-hortensebleker"
+      character: "Monitors/Nuns"
+    - role: "Replacement Performer"
+      name: "Mary Jo Walker"
+      person_id: "pbp-maryjowalker"
+      character: "Monitors/Nuns"
 box_office:
   source: null
   first_week: null
@@ -221,7 +292,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -250,12 +320,13 @@ sources:
 | --- | --- |
 | Opened | 1927-01-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-03-01 |
 | Performances | 57 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -284,12 +355,25 @@ No pre-Broadway engagement recorded.
 | The Mistress of Novices | Mary Ward |
 | The Poet | Sayre Crawley |
 | The Prioress | Alma Kruger |
+| Unnamed role | Donald Cameron |
+| Unnamed role | Eva LeGallienne |
+| Unnamed role | Josephine Hutchinson |
+| Unnamed role | Oahlee Hubbard |
+| Unnamed role | Ruth Wilton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Monitors/Nuns | Charlotte Burdenski | Replacement Performer |
+| Monitors/Nuns | Hortense Bleker | Replacement Performer |
+| Monitors/Nuns | Mary Jo Walker | Replacement Performer |
 
 ## Music
 
@@ -299,18 +383,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eva LeGallienne |
 | director | Eva Le Gallienne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Gladys E Calthrop |
+| Scenic Design | Gladys E Calthrop |
 | costume designer | GE Calthrop |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Caroline King Drum |
+| Producer | Civic Repertory Theatre, Inc. |
 | business manager | Caroline King Drum |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -318,6 +407,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Francoise Du Moulin, Landon Herrick |
+| Stage Manager | Walter Tupper Jones |
 | assistant stage manager | Francoise Du Moulin |
 | stage manager | Walter Tupper Jones |
 
@@ -329,6 +420,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | John Garrett Underhill |
+| Writer | Gregorio Martinez Sierra, Maria Martinez Sierra |
 | playwright | Gregorio Martinez Sierra |
 
 ## Box Office
@@ -349,7 +442,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

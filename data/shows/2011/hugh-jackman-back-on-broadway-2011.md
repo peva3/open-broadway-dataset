@@ -13,8 +13,8 @@ dates:
   opening: "2011-11-10"
   closing: "2012-01-01"
 counts:
-  previews: null
-  performances: 0
+  previews: 18
+  performances: 61
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -51,6 +51,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Robin Campbell"
+      person_id: "95123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kearran Giovanni"
+      person_id: "62930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anne Otto"
+      person_id: "pbp-anneotto"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lara Seibert Young"
+      person_id: "pbp-laraseibertyoung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hilary Michael Thompson"
+      person_id: "46962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emily Tyra"
+      person_id: "30798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocalist"
+      performer: "Clifton Bieundurry"
+      person_id: "pbp-cliftonbieundurry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Didgeridoo Player"
+      performer: "Paul Boon"
+      person_id: "pbp-paulboon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocalist"
+      performer: "Olive Knight"
+      person_id: "pbp-oliveknight"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Didgeridoo Player"
+      performer: "Nathan Mundraby"
+      person_id: "pbp-nathanmundraby"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -59,10 +129,26 @@ people:
       role: "musical director"
       name: "Patrick Vaccariello"
       person_id: "87266"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jim Laev"
+      person_id: "55503"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Warren Carlyle"
       person_id: "109480"
+    - department: "direction"
+      role: "Direction & Choreography"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Angie Canuel"
+      person_id: "5035"
     - department: "design"
       role: "projection designer"
       name: "Alexander V Nichols"
@@ -83,13 +169,141 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Projection & Video Design"
+      name: "Alexander V Nichols"
+      person_id: "2717"
+    - department: "design"
+      role: "Hair Design"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Brandon Baker"
+      person_id: "12644"
   producers:
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Kim Vernace"
+      person_id: "63829"
+    - role: "Stage Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+  orchestra:
+    - instrument: "Piano/Synth"
+      performer: "Jim Laev"
+      person_id: "55503"
+      chair: null
+    - instrument: "Bass"
+      performer: "Paul Nowinski"
+      person_id: "pbp-paulnowinski"
+      chair: null
+    - instrument: "Cello"
+      performer: "Peter Prosser"
+      person_id: "89385"
+      chair: null
+    - instrument: "Cello"
+      performer: "Vivian Israel"
+      person_id: "108165"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brian Brake"
+      person_id: "12807"
+      chair: null
+    - instrument: "Guitars"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ben Kono"
+      person_id: "9234"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Adam Kolker"
+      person_id: "799"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Young"
+      person_id: "22448"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ronald Jannelli"
+      person_id: "95771"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Tim Albright"
+      person_id: "104920"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
+    - instrument: "Violin"
+      performer: "Fritz Krakowski"
+      person_id: "pbp-fritzkrakowski"
+      chair: null
+    - instrument: "Violin"
+      performer: "Dana Ianculovici"
+      person_id: "20790"
+      chair: null
+    - instrument: "Piano Vocal Score Preparation"
+      performer: "Tim Brown"
+      person_id: "104924"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Hilary Michael Thompson"
+      person_id: "46962"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-10-30"
@@ -173,8 +387,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -202,8 +414,9 @@ sources:
 | --- | --- |
 | Opened | 2011-11-10 |
 | Previewed from | 2011-10-25 |
+| Previews | 18 |
 | Closed | 2012-01-01 |
-| Performances | unknown |
+| Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
@@ -217,9 +430,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Didgeridoo Player | Nathan Mundraby |
+| Didgeridoo Player | Paul Boon |
+| Ensemble | Emily Tyra |
+| Ensemble | Hilary Michael Thompson |
+| Ensemble | Kearran Giovanni |
+| Ensemble | Robin Campbell |
+| Ensemble | Anne Otto |
+| Ensemble | Lara Seibert Young |
 | Performer | Emily Tyra |
 | Performer | Hilary Michael Thompson |
 | Performer | Hugh Jackman |
+| Vocalist | Clifton Bieundurry |
+| Vocalist | Olive Knight |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -227,22 +450,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Hilary Michael Thompson | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jim Laev |
+| Conductor | Patrick Vaccariello |
 | musical director | Patrick Vaccariello |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Angie Canuel |
+| Direction & Choreography | Warren Carlyle |
 | choreographer (musical staging) | Warren Carlyle |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Lighting Designer | Brandon Baker |
+| Associate Costume Designer | Martha Bromelmeier |
+| Associate Lighting Designer | Anthony Pearson, John Demous |
+| Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Designer | David Patridge |
+| Costume Design | William Ivey Long |
+| Hair Design | Edward J Wilson |
+| Lighting Design | Ken Billington |
+| Projection & Video Design | Alexander V Nichols |
+| Sound Design | John Shivers |
 | costume designer | William Ivey Long |
 | lighting designer | Ken Billington |
 | projection designer | Alexander V Nichols |
@@ -253,19 +496,48 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | The TRC Company |
+| Company Manager | Heidi Neven |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
+| Producer | Robert Fox, The Shubert Organization |
 | producer | The Shubert Organization |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Kim Vernace |
+| Stage Manager | Charles Underhill |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Paul Nowinski |
+| Cello | Peter Prosser, Vivian Israel |
+| Drums | Brian Brake |
+| Guitars | JJ McGeehan |
+| Piano Vocal Score Preparation | Tim Brown |
+| Piano/Synth | Jim Laev |
+| Reeds | Adam Kolker, Ben Kono, David Young, Ronald Jannelli |
+| Trombone | Jack Schatz, Tim Albright |
+| Trumpet | Scott Wendholt, Trevor Neumann |
+| Violin | Dana Ianculovici, Fritz Krakowski |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Concert Master | Martin Agee |
+| General Management | Bespoke Theatricals |
+| Music Copying | Kaye Houston Music |
+| Musical Direction | Patrick Vaccariello |
+| Photographer | Joan Marcus |
+| Scenic Consultant | John Lee Beatty |
+| Synthesizer Programmer | Jim Abbott |
+| Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 
 ## Box Office
 
@@ -299,8 +571,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

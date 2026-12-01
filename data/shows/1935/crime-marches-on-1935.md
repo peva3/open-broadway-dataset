@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-10-23"
-  closing: null
+  closing: "1935-12-01"
 counts:
   previews: null
   performances: 45
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1935-10-23"
-      end: null
+      end: "1935-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Russell Gibbons"
+      performer: "Elisha Cook"
+      person_id: "29451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bus Guide; Charlie"
+      performer: "Edward Emerson"
+      person_id: "27847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonathan Foster; Photographer"
+      performer: "Bruce Evans"
+      person_id: "13164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magnolia; Stenographer"
+      performer: "Elaine Ivans"
+      person_id: "28887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolan; Hank Gibbons"
+      performer: "F Charles Keane"
+      person_id: "33160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddie; John Gibbons"
+      performer: "John Kries"
+      person_id: "57907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lester Gibbons; Page Boy"
+      performer: "Lester Lonergan III"
+      person_id: "66845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milly; Fourth Woman"
+      performer: "May Marshal"
+      person_id: "77717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Gibbons; Mrs. Finkelstein"
+      performer: "Grace Mills"
+      person_id: "41637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Forsythe; Mrs. Whetmore"
+      performer: "Jean Shelby"
+      person_id: "53748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clancy; Tenant"
+      performer: "Foster J Williams"
+      person_id: "34466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Woman; Woman Visitor"
+      performer: "Minnette Barrett"
+      person_id: "80276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Husband; Radio Actor"
+      performer: "John M James"
+      person_id: "58018"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,12 +353,26 @@ people:
       role: "director (staging)"
       name: "Edward Clarke Lilley"
       person_id: "27770"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Producer"
+      name: "George Bushar"
+      person_id: "38447"
+    - role: "Producer"
       name: "John Tuerk"
       person_id: "58702"
   crew: []
@@ -306,7 +411,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -336,12 +440,13 @@ sources:
 | --- | --- |
 | Opened | 1935-10-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-12-01 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -354,22 +459,33 @@ No pre-Broadway engagement recorded.
 | B. Wellington Carlisle | Donald Randolph |
 | Bud Gibbons | R Birrell Rawls |
 | Bus Guide | Edward Emerson |
+| Bus Guide; Charlie | Edward Emerson |
+| Clancy; Tenant | Foster J Williams |
 | Claribel Gibbons | Claribel Bressel |
 | Clerk | Henry Brooks |
 | Dolan | F Charles Keane |
+| Dolan; Hank Gibbons | F Charles Keane |
 | Editor Fitch | Arling Alcine |
 | Elevator Starter | Walter Wagner |
+| First Husband; Radio Actor | John M James |
 | First Woman | Edith Shayne |
+| Freddie; John Gibbons | John Kries |
 | Grace | Gay Seabrook |
 | Horace P. Swan | Charles Halton |
 | J.J. Smith | Charles D Brown |
 | John Gibbons | John Kries |
+| Jonathan Foster; Photographer | Bruce Evans |
 | Lenore Gibbons | Lenore Lonergan |
 | Lester Gibbons | Lester Lonergan III |
+| Lester Gibbons; Page Boy | Lester Lonergan III |
 | Lieutenant Fiore | Paul Huber |
 | Magnolia | Elaine Ivans |
+| Magnolia; Stenographer | Elaine Ivans |
+| Martha Gibbons; Mrs. Finkelstein | Grace Mills |
 | Milly | May Marshal |
+| Milly; Fourth Woman | May Marshal |
 | Mrs. Finkelstein | Grace Mills |
+| Mrs. Forsythe; Mrs. Whetmore | Jean Shelby |
 | Mrs. Whetmore | Jean Shelby |
 | Nonnie Gibbons | Nonnie Edwards |
 | Orchestra Leader | Edward Lissman |
@@ -377,18 +493,24 @@ No pre-Broadway engagement recorded.
 | Phyllis | Mary Rogers |
 | Professor Wheeler | Robert E Perry |
 | Radio Actor | John M James |
+| Russell Gibbons | Elisha Cook |
 | Russell Gibbons | Elisha Cook Jr. |
 | Second Business Man | Karl Kohrs |
 | Second Husband | Frank Watts |
 | Second Woman | Minna Watts |
 | Tenant | Foster J Williams |
 | Third Woman | Minnette Barrett |
+| Third Woman; Woman Visitor | Minnette Barrett |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -398,18 +520,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Clarke Lilley |
 | director (staging) | Edward Clarke Lilley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George Bushar, John Tuerk |
 | producer | John Tuerk |
 
 ## Stage Crew
@@ -424,6 +549,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bertrand Robinson, Maxwell Hawkins |
 | playwright | Bertrand Robinson |
 
 ## Box Office
@@ -444,7 +570,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

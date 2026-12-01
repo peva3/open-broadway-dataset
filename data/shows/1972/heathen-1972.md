@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-05-13"
   opening: "1972-05-21"
   closing: "1972-05-21"
 counts:
-  previews: null
+  previews: 6
   performances: 1
   intermissions: 1
 runtime_minutes: null
@@ -170,7 +170,122 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Kalia; Kalialani"
+      performer: "Yolande Bavan"
+      person_id: "112298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alika"
+      performer: "Mokihana"
+      person_id: "pbp-mokihana"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Jonathan Beacon; Jonathan"
+      performer: "Russ Thacker"
+      person_id: "96908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Church Elder; Policeman"
+      performer: "Christopher Barrett"
+      person_id: "18013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kaha Kai; Mugger; One of the Girls and Boys of Past and Present; The Chanter"
+      performer: "Dennis Dennehy"
+      person_id: "23027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in Jail; Church Elder; One of the Girls and Boys of Past and Present"
+      performer: "Quitman Fludd III"
+      person_id: "90610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Boy in Jail; Hawaiian Boy; One of the Girls and Boys of Past and Present"
+      performer: "Charles Goeddertz"
+      person_id: "16357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hepsibah Burnham; Tourist"
+      performer: "Ann Hodges"
+      person_id: "5299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Hiram Burnham; Tourist"
+      performer: "Dan Merriman"
+      person_id: "20704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mugger; One of the Girls and Boys of Past and Present"
+      performer: "Sal Pernice"
+      person_id: "97835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in Jail; Church Elder; One of the Girls and Boys of Past and Present"
+      performer: "Michael Serrecchia"
+      person_id: "79162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mugger; One of the Girls and Boys of Past and Present"
+      performer: "Justis Skae"
+      person_id: "61627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Church Elder; One of the Girls and Boys of Past and Present"
+      performer: "Mary Walling"
+      person_id: "76323"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jonathan"
+      performer: "Christopher Barrett"
+      person_id: "18013"
+      covers: null
+      start: null
+      end: null
+    - character: "Mano; Policeman"
+      performer: "Dennis Dennehy"
+      person_id: "23027"
+      covers: null
+      start: null
+      end: null
+    - character: "Kalia"
+      performer: "Karen Kristin"
+      person_id: "61799"
+      covers: null
+      start: null
+      end: null
+    - character: "Alika"
+      performer: "Honey Sanders"
+      person_id: "47205"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -186,6 +301,26 @@ people:
       role: "composer (incidental music)"
       name: "Mel Marvin"
       person_id: "78018"
+    - department: "music"
+      role: "Musical Director"
+      name: "Clay Fullum"
+      person_id: "18899"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Larry Fallon"
+      person_id: "64689"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Mel Marvin"
+      person_id: "78018"
     - department: "direction"
       role: "associate choreographer"
       name: "Dan Siretta"
@@ -198,6 +333,18 @@ people:
       role: "choreographer"
       name: "Sammy Bayes"
       person_id: "98269"
+    - department: "direction"
+      role: "Director"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sammy Bayes"
+      person_id: "98269"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Dan Siretta"
+      person_id: "20749"
     - department: "design"
       role: "costume designer"
       name: "Bruce Harrow"
@@ -218,6 +365,30 @@ people:
       role: "make-up designer"
       name: "Ted Azar"
       person_id: "103171"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jack Brown"
+      person_id: "50103"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bruce Harrow"
+      person_id: "13181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Sullivan"
+      person_id: "88034"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Hugh Sherrer"
+      person_id: "47731"
   producers:
     - role: "producer"
       name: "Leonard J Goldberg"
@@ -225,6 +396,12 @@ people:
     - role: "producer (in association with)"
       name: "R Paul Woodville"
       person_id: "90733"
+    - role: "Producer"
+      name: "Leonard J Goldberg"
+      person_id: "66394"
+    - role: "Producer"
+      name: "Ken Gaston"
+      person_id: "pbp-kengaston"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -233,6 +410,15 @@ people:
       name: "Jack Craig"
       person_id: "50163"
     - role: "assistant stage manager"
+      name: "Karen Kristin"
+      person_id: "61799"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Jack Craig"
+      person_id: "50163"
+    - role: "Assistant Stage Manager"
       name: "Karen Kristin"
       person_id: "61799"
   orchestra: []
@@ -266,12 +452,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -297,7 +480,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1972-05-21 |
-| Previewed from | — |
+| Previewed from | 1972-05-13 |
+| Previews | 6 |
 | Closed | 1972-05-21 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -314,23 +498,36 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alika | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Alika | Mokihana |
 | Boy in Jail | Quitman Fludd III |
+| Boy in Jail; Church Elder; One of the Girls and Boys of Past and Present | Michael Serrecchia |
+| Boy in Jail; Church Elder; One of the Girls and Boys of Past and Present | Quitman Fludd III |
 | Church Elder | Michael Serrecchia |
+| Church Elder; One of the Girls and Boys of Past and Present | Mary Walling |
+| Church Elder; Policeman | Christopher Barrett |
 | Hawaiian Boy | Charles Goeddertz |
 | Hepsibah Burnham | Ann Hodges |
+| Hepsibah Burnham; Tourist | Ann Hodges |
+| Kaha Kai; Mugger; One of the Girls and Boys of Past and Present; The Chanter | Dennis Dennehy |
+| Kalia; Kalialani | Yolande Bavan |
 | Kalialani | Yolande Bavan |
 | Mano'ula | Edward Rambeau |
 | Momona-Nui | Tina Santiago |
 | Mugger | Sal Pernice |
+| Mugger; One of the Girls and Boys of Past and Present | Justis Skae |
+| Mugger; One of the Girls and Boys of Past and Present | Sal Pernice |
 | One of the Girls and Boys of Past and Present | Jaclynn Villamil |
 | One of the Girls and Boys of Past and Present | Justis Skae |
 | One of the Girls and Boys of Past and Present | Karen Kristin |
 | One of the Girls and Boys of Past and Present | Mary Walling |
 | One of the Girls and Boys of Past and Present | Nancy Dafgek |
 | One of the Girls and Boys of Past and Present | Randy Di Grazio |
+| Performer; Boy in Jail; Hawaiian Boy; One of the Girls and Boys of Past and Present | Charles Goeddertz |
 | Policeman | Christopher Barrett |
 | Pueo | Honey Sanders |
+| Rev. Hiram Burnham; Tourist | Dan Merriman |
 | Rev. Jonathan Beacon | Russ Thacker |
+| Rev. Jonathan Beacon; Jonathan | Russ Thacker |
 | The Chanter | Dennis Dennehy |
 | Tourist | Dan Merriman |
 
@@ -338,12 +535,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alika | Honey Sanders | Understudy/Swing |
+| Jonathan | Christopher Barrett | Understudy/Swing |
+| Kalia | Karen Kristin | Understudy/Swing |
+| Mano; Policeman | Dennis Dennehy | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Mel Marvin |
+| Music Orchestrations | Larry Fallon |
+| Musical Director | Clay Fullum |
+| Musical Supervisor | Mel Marvin |
+| Vocal Arrangements | Mel Marvin |
 | composer (incidental music) | Mel Marvin |
 | musical director | Clay Fullum |
 | orchestrator | Larry Fallon |
@@ -352,6 +563,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Dan Siretta |
+| Choreographer | Sammy Bayes |
+| Director | Lucia Victor |
 | associate choreographer | Dan Siretta |
 | choreographer | Sammy Bayes |
 | director | Lucia Victor |
@@ -360,6 +574,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Hugh Sherrer |
+| Costume Design | Bruce Harrow |
+| Hair Design | Ted Azar |
+| Lighting Design | Paul Sullivan |
+| Make-Up Design | Ted Azar |
+| Scenic Design | Jack Brown |
 | associate costume designer | Hugh Sherrer |
 | costume designer | Bruce Harrow |
 | lighting designer | Paul Sullivan |
@@ -370,6 +590,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner |
+| General Manager | Sherman Gross |
+| General Press Representative | Max Eisen |
+| Press Representative | Milly Schoenbaum |
+| Producer | Ken Gaston, Leonard J Goldberg |
 | advertising | Hy Jacobs |
 | general manager | Sherman Gross |
 | general press representative | Max Eisen |
@@ -381,6 +606,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Karen Kristin |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Jack Craig |
 | assistant stage manager | Karen Kristin |
 | production stage manager | Alan Hall |
 | stage manager | Jack Craig |
@@ -393,6 +621,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Eaton Magoon Jr. |
+| Book by | Robert Helpmann |
+| Dance Arrangements | Mel Marvin |
+| Dance Captain | Charles Goeddertz |
+| Lyrics | Eaton Magoon Jr. |
+| Music | Eaton Magoon Jr. |
+| Produced in association with | R Paul Woodville |
 | dance captain | Charles Goeddertz |
 
 ## Box Office
@@ -413,8 +648,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -422,7 +655,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

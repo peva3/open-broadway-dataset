@@ -13,8 +13,8 @@ dates:
   opening: "2015-10-06"
   closing: "2015-11-29"
 counts:
-  previews: null
-  performances: 0
+  previews: 21
+  performances: 64
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -65,7 +65,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Deeley"
+      performer: "Patrick Boll"
+      person_id: "87149"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna; Kate"
+      performer: "Carly Street"
+      person_id: "14583"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -85,6 +97,46 @@ people:
       role: "producer (artistic director, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Douglas Hodge"
+      person_id: "25690"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Nathan Shreeve"
+      person_id: "pbp-nathanshreeve"
+    - department: "direction"
+      role: "Associate Managing Director"
+      name: "Steve Dow"
+      person_id: "101508"
+    - department: "direction"
+      role: "Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Director of Marketing & Audience Development"
+      name: "Robert Sweibel"
+      person_id: "pbp-robertsweibel"
+    - department: "direction"
+      role: "Artistic Director, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Managing Director, Roundabout Theatre Company"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "set designer"
       name: "Christine Jones"
@@ -101,6 +153,54 @@ people:
       role: "lighting designer"
       name: "Japhy Weideman"
       person_id: "53051"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Costume Design"
+      name: "Constance Hoffman"
+      person_id: "19564"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Design"
+      name: "Clive Goodwin"
+      person_id: "19186"
+    - department: "design"
+      role: "Hair Design"
+      name: "Amanda Miller"
+      person_id: "pbp-amandamiller"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Amanda Miller"
+      person_id: "pbp-amandamiller"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Carolyn Mraz"
+      person_id: "pbp-carolynmraz"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sara Jean Tosetti"
+      person_id: "98633"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Alex Jainchill"
+      person_id: "pbp-alexjainchill"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Gary Slootskiy"
+      person_id: "37769"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -108,7 +208,19 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Props"
+      name: "Buist Bickley"
+      person_id: "13458"
+    - role: "Production Stage Manager"
+      name: "Nevin Hedley"
+      person_id: "84482"
+    - role: "Stage Manager"
+      name: "Janet Takami"
+      person_id: "52955"
   orchestra: []
   replacements: []
 box_office:
@@ -194,12 +306,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -236,8 +345,9 @@ Peter Hall also directed the Broadway première, which opened at the Billy Rose 
 | --- | --- |
 | Opened | 2015-10-06 |
 | Previewed from | 2015-09-17 |
+| Previews | 21 |
 | Closed | 2015-11-29 |
-| Performances | unknown |
+| Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -261,7 +371,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna; Kate | Carly Street | Understudy/Swing |
+| Deeley | Patrick Boll | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -271,6 +388,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director | Scott Ellis |
+| Artistic Director, Roundabout Theatre Company | Todd Haimes |
+| Assistant Director | Nathan Shreeve |
+| Associate Managing Director | Steve Dow |
+| Director | Douglas Hodge |
+| Director of Development | Lynne Gugenheim Gregory |
+| Director of Marketing & Audience Development | Robert Sweibel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Founding Director | Gene Feist |
+| Managing Director, Roundabout Theatre Company | Harold Wolpert |
 | director | Douglas Hodge |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -280,6 +407,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Gary Slootskiy |
+| Associate Costume Designer | Sara Jean Tosetti |
+| Associate Lighting Designer | Alex Jainchill |
+| Associate Set Designer | Brett J Banakis, Carolyn Mraz |
+| Associate Sound Designer | Charles Coes |
+| Costume Design | Constance Hoffman |
+| Hair Design | Amanda Miller |
+| Lighting Design | Japhy Weideman |
+| Makeup Design | Amanda Miller |
+| Scenic Design | Christine Jones |
+| Sound Design | Clive Goodwin |
 | costume designer | Constance Hoffman |
 | lighting designer | Japhy Weideman |
 | set designer | Christine Jones |
@@ -289,13 +427,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Producer | Roundabout Theatre Company |
 | general manager | Denise Cooper |
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Props | Buist Bickley |
+| Production Stage Manager | Nevin Hedley |
+| Stage Manager | Janet Takami |
 
 ## Orchestra
 
@@ -305,6 +453,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| Music | Thom Yorke |
+| Playwright | Harold Pinter |
+| Production Management | Aurora Productions |
 | original music | Thom Yorke |
 | playwright | Harold Pinter |
 
@@ -342,14 +494,10 @@ Kate returns in her bathrobe, and the two compete for her attention, while she c
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

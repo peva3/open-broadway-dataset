@@ -14,7 +14,7 @@ dates:
   closing: null
 counts:
   previews: null
-  performances: 0
+  performances: 5819
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -233,7 +233,445 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Diego Enrico"
+      person_id: "pbp-diegoenrico"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordan Matthew Brown"
+      person_id: "pbp-jordanmatthewbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Noah Marlowe"
+      person_id: "85060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian Sears"
+      person_id: "12948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nyk Bielak"
+      person_id: "pbp-nykbielak"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher John O'Neill"
+      person_id: "pbp-christopherjohnoneill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Platt"
+      person_id: "9272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cody Jamison Strand"
+      person_id: "pbp-codyjamisonstrand"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jon Bass"
+      person_id: "pbp-jonbass"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Will Blum"
+      person_id: "109925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cale Krise"
+      person_id: "pbp-calekrise"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jared Gertner"
+      person_id: "53065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Clay"
+      person_id: "pbp-kevinclay"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ryan Bondy"
+      person_id: "pbp-ryanbondy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dave Thomas Brown"
+      person_id: "21455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kyle Selig"
+      person_id: "64278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gavin Creel"
+      person_id: "37808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Doyle"
+      person_id: "76572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nic Rouleau"
+      person_id: "84525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nabulungi"
+      performer: "Nikki M James"
+      person_id: "84847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kim Exum"
+      person_id: "pbp-kimexum"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nikki Renee Daniels"
+      person_id: "84849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Syesha Mercado"
+      person_id: "pbp-syeshamercado"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Asmeret Ghebremichael"
+      person_id: "7506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Samantha Marie Ware"
+      person_id: "pbp-samanthamarieware"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elder McKinley; Moroni"
+      performer: "Rory O'Malley"
+      person_id: "95896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charlie Franklin"
+      person_id: "17208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "PJ Adzima"
+      person_id: "pbp-pjadzima"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jake Morrissy"
+      person_id: "pbp-jakemorrissy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen Ashfield"
+      person_id: "pbp-stephenashfield"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Grey Henson"
+      person_id: "42111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Loehr"
+      person_id: "76600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacques C. Smith"
+      person_id: "pbp-jacquescsmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Vincent Meredith"
+      person_id: "52250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sterling Jarvis"
+      person_id: "pbp-sterlingjarvis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Billy Eugene Jones"
+      person_id: "11507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tyson Jennette"
+      person_id: "106376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel Breaker"
+      person_id: "20869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stanley Wayne Mathis"
+      person_id: "100973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mission President; Price's Dad"
+      performer: "Lewis Cleale"
+      person_id: "67007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mike McGowan"
+      person_id: "79615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jay Wilkison"
+      person_id: "pbp-jaywilkison"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Scott Barnhardt"
+      person_id: "98932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Justin Bohon"
+      person_id: "61558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cunningham's Dad; Ensemble"
+      performer: "Kevin Duda"
+      person_id: "63633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; General"
+      performer: "Brian Tyree Henry"
+      person_id: "12966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Derrick Williams"
+      person_id: "23160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Arbender J Robinson"
+      person_id: "6434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Teddy Trice"
+      person_id: "pbp-teddytrice"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Ensemble"
+      performer: "John Eric Parker"
+      person_id: "57395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Ensemble"
+      performer: "Michael James Scott"
+      person_id: "78809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mormon"
+      performer: "Jason Michael Snow"
+      person_id: "53162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Brown"
+      performer: "Rema Webb"
+      person_id: "92100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Ensemble"
+      performer: "Tommar Wilson"
+      person_id: "105700"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Elder Cunningham"
+      performer: "Jared Gertner"
+      person_id: "53065"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Graham Bowen"
+      person_id: "41764"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Mafala Hatimbi"
+      performer: "Tyson Jennette"
+      person_id: "106376"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Elder Price"
+      performer: "Nick Spangler"
+      person_id: "84716"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder Price; Mission President; Price's Dad"
+      performer: "Kevin Duda"
+      person_id: "63633"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder Cunningham; Mission President; Price's Dad"
+      performer: "Benjamin Schrader"
+      person_id: "9442"
+      covers: null
+      start: null
+      end: null
+    - character: "Mafala Hatimbi"
+      performer: "John Eric Parker"
+      person_id: "57395"
+      covers: null
+      start: null
+      end: null
+    - character: "Nabulungi"
+      performer: "Asmeret Ghebremichael"
+      person_id: "7506"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder McKinley"
+      performer: "Scott Barnhardt"
+      person_id: "98932"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder McKinley"
+      performer: "Brian Sears"
+      person_id: "12948"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -261,6 +699,58 @@ people:
       role: "conductor"
       name: "Stephen Oremus"
       person_id: "101358"
+    - department: "music"
+      role: "Music Director"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Conductor"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Adam Ben David"
+      person_id: "756"
+    - department: "music"
+      role: "Conductor"
+      name: "Justin Mendoza"
+      person_id: "61586"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Remy Kurs"
+      person_id: "92113"
+    - department: "music"
+      role: "Conductor"
+      name: "Remy Kurs"
+      person_id: "92113"
+    - department: "music"
+      role: "Conductor"
+      name: "Cian McCarthy"
+      person_id: "pbp-cianmccarthy"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Co-Orchestrator"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
+      role: "Associate Music Supervisor"
+      name: "Brian Usifer"
+      person_id: "12968"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Adam Ben David"
+      person_id: "756"
     - department: "direction"
       role: "choreographer"
       name: "Casey Nicholaw"
@@ -277,6 +767,42 @@ people:
       role: "co-director"
       name: "Trey Parker"
       person_id: "106157"
+    - department: "direction"
+      role: "Co-Director"
+      name: "Trey Parker"
+      person_id: "106157"
+    - department: "direction"
+      role: "Co-Director"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jennifer Werner"
+      person_id: "54624"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "John MacInnis"
+      person_id: "58035"
+    - department: "direction"
+      role: "Supervising Associate Director"
+      name: "Jennifer Werner"
+      person_id: "54624"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Steve Bebout"
+      person_id: "pbp-stevebebout"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Stephen Sposito"
+      person_id: "101407"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Steven Cardwell"
+      person_id: "pbp-stevencardwell"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -321,6 +847,66 @@ people:
       role: "scenic designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair Design"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Ashley Hanson"
+      person_id: "7479"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Carl Faber"
+      person_id: "14269"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Cody Spencer"
+      person_id: "19254"
   producers:
     - role: "producer"
       name: "Scott Rudin"
@@ -328,6 +914,45 @@ people:
     - role: "executive producer"
       name: "Stuart Thompson"
       person_id: "101874"
+    - role: "Producer"
+      name: "Anne Garefino"
+      person_id: "pbp-annegarefino"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Jean Doumanian"
+      person_id: "pbp-jeandoumanian"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Important Musicals"
+      person_id: "pbp-importantmusicals"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Kevin Morris"
+      person_id: "pbp-kevinmorris"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Executive Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Associate Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -341,6 +966,51 @@ people:
     - role: "stage manager"
       name: "Rachel S McCutchen"
       person_id: "90873"
+    - role: "Production Stage Manager"
+      name: "Karen Moore"
+      person_id: "61815"
+    - role: "Stage Manager"
+      name: "Rachel S McCutchen"
+      person_id: "90873"
+    - role: "Assistant Stage Manager"
+      name: "Michael P Zaleski"
+      person_id: "79040"
+    - role: "Production Stage Manager"
+      name: "Glynn David Turner"
+      person_id: "41180"
+    - role: "Production Stage Manager"
+      name: "Martha Donaldson"
+      person_id: "75062"
+    - role: "Stage Manager"
+      name: "Sara Cox Bradley"
+      person_id: "pbp-saracoxbradley"
+    - role: "Assistant Stage Manager"
+      name: "Sara Cox Bradley"
+      person_id: "pbp-saracoxbradley"
+    - role: "Stage Manager"
+      name: "Michael P Zaleski"
+      person_id: "79040"
+    - role: "Production Stage Manager"
+      name: "Michael P Zaleski"
+      person_id: "79040"
+    - role: "Assistant Stage Manager"
+      name: "Alex Eberle"
+      person_id: "pbp-alexeberle"
+    - role: "Assistant Stage Manager"
+      name: "Mandisa Reed"
+      person_id: "pbp-mandisareed"
+    - role: "Assistant Stage Manager"
+      name: "Joyce Davidson"
+      person_id: "pbp-joycedavidson"
+    - role: "Assistant Stage Manager"
+      name: "Robbie Young"
+      person_id: "93648"
+    - role: "Assistant Stage Manager"
+      name: "Rachel Zack"
+      person_id: "90888"
+    - role: "Assistant Stage Manager"
+      name: "Derric Nolte"
+      person_id: "23152"
   orchestra:
     - instrument: "keyboard"
       performer: "Adam Ben David"
@@ -374,7 +1044,619 @@ people:
       performer: "Sean McDaniel"
       person_id: "99153"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Stephen Oremus"
+      person_id: "101358"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Adam Ben David"
+      person_id: "756"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Randall Andos"
+      person_id: "pbp-randallandos"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Raul Agraz"
+      person_id: "91443"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Sean McDaniel"
+      person_id: "99153"
+      chair: null
+    - instrument: "Bass"
+      performer: "Dave Phillips"
+      person_id: "21435"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Jake Schwartz"
+      person_id: "51103"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Bryan Crook"
+      person_id: "13292"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Entcho Todorov"
+      person_id: "31068"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Justin Mendoza"
+      person_id: "61586"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Remy Kurs"
+      person_id: "92113"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Cliff Almond"
+      person_id: "pbp-cliffalmond"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mike Boschen"
+      person_id: "79572"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dylan Schwab"
+      person_id: "26006"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Cian McCarthy"
+      person_id: "pbp-cianmccarthy"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nick Spangler"
+      person_id: "84716"
+      character: "Cunningham's Dad; Ensemble; Elder McKinley"
+    - role: "Replacement Performer"
+      name: "Kyle Selig"
+      person_id: "64278"
+      character: "Cunningham's Dad; Ensemble; Elder Price; Elder Price"
+    - role: "Replacement Performer"
+      name: "Bud Weber"
+      person_id: "13391"
+      character: "Cunningham's Dad; Ensemble; Elder Price; Elder Price; Elder McKinley"
+    - role: "Replacement Performer"
+      name: "J. Casey Barrett"
+      person_id: "pbp-jcaseybarrett"
+      character: "Cunningham's Dad; Ensemble; Missionary Training Center Voice; Price's Dad; Joseph Smith; Mission President"
+    - role: "Replacement Performer"
+      name: "Tommar Wilson"
+      person_id: "105700"
+      character: "Doctor"
+    - role: "Replacement Performer"
+      name: "Brett Michael Lockley"
+      person_id: "pbp-brettmichaellockley"
+      character: "Doctor; Ensemble"
+    - role: "Replacement Performer"
+      name: "Isaiah Tyrelle Boyd"
+      person_id: "pbp-isaiahtyrelleboyd"
+      character: "Doctor; Ensemble"
+    - role: "Replacement Performer"
+      name: "Donell James Foreman"
+      person_id: "pbp-donelljamesforeman"
+      character: "Doctor; Ensemble; General"
+    - role: "Replacement Performer"
+      name: "Christian Dante White"
+      person_id: "17813"
+      character: "Doctor; Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Will Blum"
+      person_id: "109925"
+      character: "Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "Jack Ball"
+      person_id: "50060"
+      character: "Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "Noah Marlowe"
+      person_id: "85060"
+      character: "Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "A.J. Holmes"
+      person_id: "pbp-ajholmes"
+      character: "Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "Chandler Reed"
+      person_id: "pbp-chandlerreed"
+      character: "Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "Chase Ramsey"
+      person_id: "pbp-chaseramsey"
+      character: "Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "Coby Getzug"
+      person_id: "pbp-cobygetzug"
+      character: "Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "Conner Peirson"
+      person_id: "pbp-connerpeirson"
+      character: "Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "John Michael Finley"
+      person_id: "pbp-johnmichaelfinley"
+      character: "Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "Jordan Matthew Brown"
+      person_id: "pbp-jordanmatthewbrown"
+      character: "Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "Lee Slobotkin"
+      person_id: "pbp-leeslobotkin"
+      character: "Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "Nyk Bielak"
+      person_id: "pbp-nykbielak"
+      character: "Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "Rob Colletti"
+      person_id: "pbp-robcolletti"
+      character: "Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "Naysh Fox"
+      person_id: "pbp-nayshfox"
+      character: "Elder McKinley; Elder Price"
+    - role: "Replacement Performer"
+      name: "Graham Bowen"
+      person_id: "41764"
+      character: "Elder McKinley; Missionary Training Center Voice; Price's Dad; Joseph Smith; Mission President"
+    - role: "Replacement Performer"
+      name: "Stephen Mark Lukas"
+      person_id: "101337"
+      character: "Elder Price"
+    - role: "Replacement Performer"
+      name: "Nic Rouleau"
+      person_id: "84525"
+      character: "Elder Price"
+    - role: "Replacement Performer"
+      name: "Alex Ross"
+      person_id: "pbp-alexross"
+      character: "Elder Price"
+    - role: "Replacement Performer"
+      name: "Dom Simpson"
+      person_id: "pbp-domsimpson"
+      character: "Elder Price"
+    - role: "Replacement Performer"
+      name: "Gabe Gibbs"
+      person_id: "pbp-gabegibbs"
+      character: "Elder Price"
+    - role: "Replacement Performer"
+      name: "Jack Baugh"
+      person_id: "pbp-jackbaugh"
+      character: "Elder Price"
+    - role: "Replacement Performer"
+      name: "Jimmy Nicholas"
+      person_id: "pbp-jimmynicholas"
+      character: "Elder Price"
+    - role: "Replacement Performer"
+      name: "Liam Tobin"
+      person_id: "pbp-liamtobin"
+      character: "Elder Price"
+    - role: "Replacement Performer"
+      name: "Miles Jacoby"
+      person_id: "pbp-milesjacoby"
+      character: "Elder Price"
+    - role: "Replacement Performer"
+      name: "Paul Schwensen"
+      person_id: "pbp-paulschwensen"
+      character: "Elder Price"
+    - role: "Replacement Performer"
+      name: "Ryan Bondy"
+      person_id: "pbp-ryanbondy"
+      character: "Elder Price"
+    - role: "Replacement Performer"
+      name: "Arica Jackson"
+      person_id: "6529"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Phyre Hawkins"
+      person_id: "90129"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dayna Jarae Dantzler"
+      person_id: "pbd-daynajaraedantzler"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Amanda Felicia Foote"
+      person_id: "pbp-amandafeliciafoote"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ben Estus"
+      person_id: "pbp-benestus"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bryonha Marie"
+      person_id: "pbp-bryonhamarie"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jacob Haren"
+      person_id: "pbp-jacobharen"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jimmy Bain"
+      person_id: "pbp-jimmybain"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Josh Daniel"
+      person_id: "pbp-joshdaniel"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Keisha Gilles"
+      person_id: "pbp-keishagilles"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Nichole Turner"
+      person_id: "pbp-nicholeturner"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Oyoyo Joi"
+      person_id: "pbp-oyoyojoi"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Terrie Lynne"
+      person_id: "pbp-terrielynne"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Blake Morgan Ferris"
+      person_id: "pbp-blakemorganferris"
+      character: "Ensemble; Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "Andrew Stevens Purdy"
+      person_id: "pbp-andrewstevenspurdy"
+      character: "Ensemble; Elder Cunningham; Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "Brian Sears"
+      person_id: "12948"
+      character: "Ensemble; Elder Cunningham; Elder Cunningham; Elder McKinley; Elder Cunningham; Elder McKinley"
+    - role: "Replacement Performer"
+      name: "Ryan Breslin"
+      person_id: "97524"
+      character: "Ensemble; Elder Cunningham; Elder McKinley"
+    - role: "Replacement Performer"
+      name: "Christian Delcroix"
+      person_id: "17815"
+      character: "Ensemble; Elder Cunningham; Joseph Smith; Mission President; Missionary Training Center Voice; Price's Dad"
+    - role: "Replacement Performer"
+      name: "Tony Moreno"
+      person_id: "pbp-tonymoreno"
+      character: "Ensemble; Elder Cunningham; Swing; Elder Cunningham"
+    - role: "Replacement Performer"
+      name: "David Hull"
+      person_id: "21869"
+      character: "Ensemble; Elder McKinley"
+    - role: "Replacement Performer"
+      name: "Jacob ben Widmar"
+      person_id: "50910"
+      character: "Ensemble; Elder McKinley; Joseph Smith; Mission President; Missionary Training Center Voice; Price's Dad"
+    - role: "Replacement Performer"
+      name: "Hardy Weaver"
+      person_id: "pbp-hardyweaver"
+      character: "Ensemble; Elder McKinley; Joseph Smith; Mission President; Missionary Training Center Voice; Price's Dad"
+    - role: "Replacement Performer"
+      name: "John K. Kramer"
+      person_id: "pbp-johnkkramer"
+      character: "Ensemble; Elder McKinley; Joseph Smith; Mission President; Missionary Training Center Voice; Price's Dad"
+    - role: "Replacement Performer"
+      name: "Henry McGinniss"
+      person_id: "pbp-henrymcginniss"
+      character: "Ensemble; Elder McKinley; Missionary Training Center Voice; Price's Dad; Joseph Smith; Mission President"
+    - role: "Replacement Performer"
+      name: "KJ Hippensteel"
+      person_id: "pbp-kjhippensteel"
+      character: "Ensemble; Elder Price"
+    - role: "Replacement Performer"
+      name: "Ben Laxton"
+      person_id: "pbp-benlaxton"
+      character: "Ensemble; Elder Price; Missionary Training Center Voice; Price's Dad; Joseph Smith; Mission President"
+    - role: "Replacement Performer"
+      name: "Vance Klassen"
+      person_id: "pbp-vanceklassen"
+      character: "Ensemble; Elder Price; Missionary Training Center Voice; Price's Dad; Joseph Smith; Mission President"
+    - role: "Replacement Performer"
+      name: "Terren Wooten Clarke"
+      person_id: "pbp-terrenwootenclarke"
+      character: "Ensemble; Guard; General"
+    - role: "Replacement Performer"
+      name: "Arbender J Robinson"
+      person_id: "6434"
+      character: "Ensemble; Guard; Swing; Mafala Hatimbi; General"
+    - role: "Replacement Performer"
+      name: "Darius Nichols"
+      person_id: "21279"
+      character: "Ensemble; Mafala Hatimbi"
+    - role: "Replacement Performer"
+      name: "John Pinto, Jr."
+      person_id: "pbp-johnpintojr"
+      character: "Ensemble; Mormon"
+    - role: "Replacement Performer"
+      name: "Stephen Christopher Anthony"
+      person_id: "pbp-stephenchristopheranthony"
+      character: "Ensemble; Mormon; Elder McKinley"
+    - role: "Replacement Performer"
+      name: "Daniel Fetter"
+      person_id: "pbp-danielfetter"
+      character: "Ensemble; Mormon; Elder Price"
+    - role: "Replacement Performer"
+      name: "Tamika Lawrence"
+      person_id: "103010"
+      character: "Ensemble; Mrs. Brown"
+    - role: "Replacement Performer"
+      name: "Carly Hughes"
+      person_id: "14577"
+      character: "Ensemble; Mrs. Brown"
+    - role: "Replacement Performer"
+      name: "Anastacia McCleskey"
+      person_id: "4481"
+      character: "Ensemble; Mrs. Brown"
+    - role: "Replacement Performer"
+      name: "Marja Harmon"
+      person_id: "74298"
+      character: "Ensemble; Mrs. Brown"
+    - role: "Replacement Performer"
+      name: "Ashley Jenkins"
+      person_id: "pbp-ashleyjenkins"
+      character: "Ensemble; Mrs. Brown"
+    - role: "Replacement Performer"
+      name: "Nedra Marie Taylor"
+      person_id: "pbp-nedramarietaylor"
+      character: "Ensemble; Mrs. Brown"
+    - role: "Replacement Performer"
+      name: "Destinee Rea"
+      person_id: "23191"
+      character: "Ensemble; Mrs. Brown; Swing; Nabulungi"
+    - role: "Replacement Performer"
+      name: "Rosharra Francis"
+      person_id: "pbp-rosharrafrancis"
+      character: "Ensemble; Nabalungi"
+    - role: "Replacement Performer"
+      name: "Candice Marie Woods"
+      person_id: "14131"
+      character: "Ensemble; Nabulungi"
+    - role: "Replacement Performer"
+      name: "Carole Denise Jones"
+      person_id: "pbp-caroledenisejones"
+      character: "Ensemble; Nabulungi"
+    - role: "Replacement Performer"
+      name: "Kristen Jeter"
+      person_id: "pbp-kristenjeter"
+      character: "Ensemble; Nabulungi"
+    - role: "Replacement Performer"
+      name: "Shanel Bailey"
+      person_id: "pbp-shanelbailey"
+      character: "Ensemble; Nabulungi"
+    - role: "Replacement Performer"
+      name: "Stoney B. Mootoo"
+      person_id: "pbp-stoneybmootoo"
+      character: "Ensemble; Nabulungi"
+    - role: "Replacement Performer"
+      name: "Tallia Brinson"
+      person_id: "pbp-talliabrinson"
+      character: "Ensemble; Nabulungi"
+    - role: "Replacement Performer"
+      name: "Taprena Michelle Augustine"
+      person_id: "103074"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Bre Jackson"
+      person_id: "12694"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "J Nycole Ralph"
+      person_id: "pbp-jnycoleralph"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Daxton Bloomquist"
+      person_id: "pbp-daxtonbloomquist"
+      character: "Ensemble; Swing; Elder McKinley"
+    - role: "Replacement Performer"
+      name: "Eddie Grey"
+      person_id: "pbp-eddiegrey"
+      character: "Ensemble; Swing; Elder McKinley"
+    - role: "Replacement Performer"
+      name: "Tyson Jennette"
+      person_id: "106376"
+      character: "General"
+    - role: "Replacement Performer"
+      name: "David Aron Damane"
+      person_id: "21504"
+      character: "General"
+    - role: "Replacement Performer"
+      name: "John Eric Parker"
+      person_id: "57395"
+      character: "General"
+    - role: "Replacement Performer"
+      name: "Ryan Allen"
+      person_id: "pbp-ryanallen"
+      character: "General"
+    - role: "Replacement Performer"
+      name: "Garfield Hammonds"
+      person_id: "pbp-garfieldhammonds"
+      character: "Guard; Ensemble"
+    - role: "Replacement Performer"
+      name: "Teddy Trice"
+      person_id: "pbp-teddytrice"
+      character: "Guard; Ensemble; Mafala Hatimbi; General"
+    - role: "Replacement Performer"
+      name: "Kevin Duda"
+      person_id: "63633"
+      character: "Joseph Smith; Missionary Training Center Voice"
+    - role: "Replacement Performer"
+      name: "Benjamin Schrader"
+      person_id: "9442"
+      character: "Joseph Smith; Missionary Training Center Voice"
+    - role: "Replacement Performer"
+      name: "Charlie Franklin"
+      person_id: "17208"
+      character: "Mormon; Ensemble"
+    - role: "Replacement Performer"
+      name: "Thomas Doelger"
+      person_id: "pbp-thomasdoelger"
+      character: "Mormon; Ensemble; Elder Price"
+    - role: "Replacement Performer"
+      name: "Jasmin Richardson"
+      person_id: "53099"
+      character: "Mrs. Brown; Ensemble"
+    - role: "Replacement Performer"
+      name: "Trevon Davis"
+      person_id: "106131"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Eric Giancola"
+      person_id: "31155"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Gilbert L. Bailey II"
+      person_id: "40484"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michael D Jablonski"
+      person_id: "78575"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Randy Aaron"
+      person_id: "91346"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Andrew Nelin"
+      person_id: "pbp-andrewnelin"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Austin Nedrow"
+      person_id: "pbp-austinnedrow"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Charity Arianna"
+      person_id: "pbp-charityarianna"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Christian Probst"
+      person_id: "pbp-christianprobst"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Christopher Rice"
+      person_id: "pbp-christopherrice"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "CoCo Smith"
+      person_id: "pbp-cocosmith"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Connor Olney"
+      person_id: "pbp-connorolney"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Corey Hummerston"
+      person_id: "pbp-coreyhummerston"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Eddie Olmo II"
+      person_id: "pbp-eddieolmoii"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jamard Richardson"
+      person_id: "pbp-jamardrichardson"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jeff Heimbrock"
+      person_id: "pbp-jeffheimbrock"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "JJ Niemann"
+      person_id: "pbp-jjniemann"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Joshua Keen"
+      person_id: "pbp-joshuakeen"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kenny Francoeur"
+      person_id: "pbp-kennyfrancoeur"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Leonard E. Sullivan"
+      person_id: "pbp-leonardesullivan"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Matthew Marks"
+      person_id: "pbp-matthewmarks"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Nurney"
+      person_id: "pbp-nurney"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Scott Difford"
+      person_id: "pbp-scottdifford"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Travis Robertson"
+      person_id: "pbp-travisrobertson"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Douglas Lyons"
+      person_id: "25706"
+      character: "Swing; General"
+    - role: "Replacement Performer"
+      name: "Delius Doherty"
+      person_id: "pbp-deliusdoherty"
+      character: "Swing; General"
+    - role: "Replacement Performer"
+      name: "Jamaal Wilson"
+      person_id: "pbp-jamaalwilson"
+      character: "Swing; General; Mafala Hatimbi"
+    - role: "Replacement Performer"
+      name: "Trevor Leaderbrand"
+      person_id: "pbp-trevorleaderbrand"
+      character: "Swing; Joseph Smith; Mission President; Missionary Training Center Voice; Price's Dad"
+    - role: "Replacement Performer"
+      name: "CK Edwards"
+      person_id: "13923"
+      character: "Swing; Mafala Hatimbi; General"
+    - role: "Replacement Performer"
+      name: "Jevares Myrick"
+      person_id: "pbp-jevaresmyrick"
+      character: "Swing; Mafala Hatimbi; General"
+    - role: "Replacement Performer"
+      name: "Ayla Stackhouse"
+      person_id: "pbp-aylastackhouse"
+      character: "Swing; Nabalungi"
+    - role: "Replacement Performer"
+      name: "Racquel Williams"
+      person_id: "pbp-racquelwilliams"
+      character: "Swing; Nabalungi"
+    - role: "Replacement Performer"
+      name: "Teralin Elise Jones"
+      person_id: "pbp-teralinelisejones"
+      character: "Swing; Nabalungi"
+    - role: "Replacement Performer"
+      name: "Ta’Rea Campbell"
+      person_id: "103149"
+      character: "Swing; Nabulungi"
+    - role: "Replacement Performer"
+      name: "Valisia LeKae"
+      person_id: "106651"
+      character: "Swing; Nabulungi"
+    - role: "Replacement Performer"
+      name: "Allison Semmes"
+      person_id: "3883"
+      character: "Swing; Nabulungi"
+    - role: "Replacement Performer"
+      name: "Camille Eanga-Selenge"
+      person_id: "pbp-camilleeangaselenge"
+      character: "Swing; Nabulungi"
+    - role: "Replacement Performer"
+      name: "Keziah John-Paul"
+      person_id: "pbp-keziahjohnpaul"
+      character: "Swing; Nabulungi"
+    - role: "Replacement Performer"
+      name: "Melanie Brezill"
+      person_id: "pbp-melaniebrezill"
+      character: "Swing; Nabulungi"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-02-27"
@@ -4273,11 +5555,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -4317,8 +5598,9 @@ The Book of Mormon has grossed over $900 million, making it one of the most succ
 | --- | --- |
 | Opened | 2011-03-24 |
 | Previewed from | 2011-02-24 |
+| Previews | unknown |
 | Closed | open-ended |
-| Performances | unknown |
+| Performances | 5,819 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Eugene O'Neill Theatre, New York |
@@ -4332,10 +5614,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cunningham's Dad; Ensemble | Kevin Duda |
 | Doctor | Michael James Scott |
+| Doctor; Ensemble | Michael James Scott |
 | Elder Cunningham | Jared Gertner |
 | Elder Cunningham | Josh Gad |
 | Elder McKinley | Rory O'Malley |
+| Elder McKinley; Moroni | Rory O'Malley |
 | Elder Price | Andrew Rannells |
 | Elder Price | Nic Rouleau |
 | Ensemble | Tommar Wilson |
@@ -4344,34 +5629,248 @@ No pre-Broadway engagement recorded.
 | Ensemble | Clark Johnsen |
 | Ensemble | Darlesia Cearcy |
 | Ensemble | John Eric Parker |
+| Ensemble | Justin Bohon |
 | Ensemble | Kevin Duda |
 | Ensemble | Lawrence Stallings |
 | Ensemble | Maia Nkenge Wilson |
 | Ensemble | Asmeret Ghebremichael |
 | Ensemble | Benjamin Schrader |
+| Ensemble | Scott Barnhardt |
+| Ensemble; General | Brian Tyree Henry |
+| Ensemble; Mormon | Jason Michael Snow |
+| Ensemble; Mrs. Brown | Rema Webb |
+| Guard; Ensemble | Tommar Wilson |
+| Guard; Ensemble | John Eric Parker |
 | Joseph Smith | Lewis Cleale |
 | Mafala Hatimbi | Tyson Jennette |
 | Mafala HaTimbi | Daniel Breaker |
 | Mafala Hatimbi | Michael Potts |
+| Mission President; Price's Dad | Lewis Cleale |
 | Mormon | Jason Michael Snow |
 | Mrs. Brown | Rema Webb |
 | Nabalungi | Ta'Rea Campbell |
 | Nabalungi | Nikki M James |
+| Nabulungi | Nikki M James |
 | Performer | Stephen Mark Lukas |
 | Performer | Justin Bohon |
 | Performer | Nick Spangler |
 | Performer | Scott Barnhardt |
+| Unnamed role | Stanley Wayne Mathis |
+| Unnamed role | Tyson Jennette |
+| Unnamed role | Will Blum |
+| Unnamed role | Billy Eugene Jones |
+| Unnamed role | Brian Sears |
+| Unnamed role | Charlie Franklin |
+| Unnamed role | Daniel Breaker |
+| Unnamed role | Dave Thomas Brown |
+| Unnamed role | Derrick Williams |
+| Unnamed role | Gavin Creel |
+| Unnamed role | Grey Henson |
+| Unnamed role | James Vincent Meredith |
+| Unnamed role | Jared Gertner |
+| Unnamed role | Kyle Selig |
+| Unnamed role | Arbender J Robinson |
+| Unnamed role | Asmeret Ghebremichael |
+| Unnamed role | Matt Doyle |
+| Unnamed role | Matt Loehr |
+| Unnamed role | Mike McGowan |
+| Unnamed role | Nic Rouleau |
+| Unnamed role | Nikki Renee Daniels |
+| Unnamed role | Noah Marlowe |
+| Unnamed role | Ben Platt |
+| Unnamed role | Cale Krise |
+| Unnamed role | Christopher John O'Neill |
+| Unnamed role | Cody Jamison Strand |
+| Unnamed role | Diego Enrico |
+| Unnamed role | Jacques C. Smith |
+| Unnamed role | Jake Morrissy |
+| Unnamed role | Jay Wilkison |
+| Unnamed role | Jon Bass |
+| Unnamed role | Jordan Matthew Brown |
+| Unnamed role | Kevin Clay |
+| Unnamed role | Kim Exum |
+| Unnamed role | Nyk Bielak |
+| Unnamed role | PJ Adzima |
+| Unnamed role | Ryan Bondy |
+| Unnamed role | Samantha Marie Ware |
+| Unnamed role | Stephen Ashfield |
+| Unnamed role | Sterling Jarvis |
+| Unnamed role | Syesha Mercado |
+| Unnamed role | Teddy Trice |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elder Cunningham | Jared Gertner | Understudy/Swing |
+| Elder Cunningham; Mission President; Price's Dad | Benjamin Schrader | Understudy/Swing |
+| Elder McKinley | Brian Sears | Understudy/Swing |
+| Elder McKinley | Scott Barnhardt | Understudy/Swing |
+| Elder Price; Mission President; Price's Dad | Kevin Duda | Understudy/Swing |
+| Mafala Hatimbi | John Eric Parker | Understudy/Swing |
+| Nabulungi | Asmeret Ghebremichael | Understudy/Swing |
+| Swing | Graham Bowen | Understudy/Swing |
+| Swing; Elder Price | Nick Spangler | Understudy/Swing |
+| Swing; Mafala Hatimbi | Tyson Jennette | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cunningham's Dad; Ensemble; Elder McKinley | Nick Spangler | Replacement Performer |
+| Cunningham's Dad; Ensemble; Elder Price; Elder Price | Kyle Selig | Replacement Performer |
+| Cunningham's Dad; Ensemble; Elder Price; Elder Price; Elder McKinley | Bud Weber | Replacement Performer |
+| Cunningham's Dad; Ensemble; Missionary Training Center Voice; Price's Dad; Joseph Smith; Mission President | J. Casey Barrett | Replacement Performer |
+| Doctor | Tommar Wilson | Replacement Performer |
+| Doctor; Ensemble | Brett Michael Lockley | Replacement Performer |
+| Doctor; Ensemble | Isaiah Tyrelle Boyd | Replacement Performer |
+| Doctor; Ensemble; General | Donell James Foreman | Replacement Performer |
+| Doctor; Ensemble; Swing | Christian Dante White | Replacement Performer |
+| Elder Cunningham | Will Blum | Replacement Performer |
+| Elder Cunningham | Jack Ball | Replacement Performer |
+| Elder Cunningham | Noah Marlowe | Replacement Performer |
+| Elder Cunningham | A.J. Holmes | Replacement Performer |
+| Elder Cunningham | Chandler Reed | Replacement Performer |
+| Elder Cunningham | Chase Ramsey | Replacement Performer |
+| Elder Cunningham | Coby Getzug | Replacement Performer |
+| Elder Cunningham | Conner Peirson | Replacement Performer |
+| Elder Cunningham | John Michael Finley | Replacement Performer |
+| Elder Cunningham | Jordan Matthew Brown | Replacement Performer |
+| Elder Cunningham | Lee Slobotkin | Replacement Performer |
+| Elder Cunningham | Nyk Bielak | Replacement Performer |
+| Elder Cunningham | Rob Colletti | Replacement Performer |
+| Elder McKinley; Elder Price | Naysh Fox | Replacement Performer |
+| Elder McKinley; Missionary Training Center Voice; Price's Dad; Joseph Smith; Mission President | Graham Bowen | Replacement Performer |
+| Elder Price | Stephen Mark Lukas | Replacement Performer |
+| Elder Price | Nic Rouleau | Replacement Performer |
+| Elder Price | Alex Ross | Replacement Performer |
+| Elder Price | Dom Simpson | Replacement Performer |
+| Elder Price | Gabe Gibbs | Replacement Performer |
+| Elder Price | Jack Baugh | Replacement Performer |
+| Elder Price | Jimmy Nicholas | Replacement Performer |
+| Elder Price | Liam Tobin | Replacement Performer |
+| Elder Price | Miles Jacoby | Replacement Performer |
+| Elder Price | Paul Schwensen | Replacement Performer |
+| Elder Price | Ryan Bondy | Replacement Performer |
+| Ensemble | Arica Jackson | Replacement Performer |
+| Ensemble | Phyre Hawkins | Replacement Performer |
+| Ensemble | Dayna Jarae Dantzler | Replacement Performer |
+| Ensemble | Amanda Felicia Foote | Replacement Performer |
+| Ensemble | Ben Estus | Replacement Performer |
+| Ensemble | Bryonha Marie | Replacement Performer |
+| Ensemble | Jacob Haren | Replacement Performer |
+| Ensemble | Jimmy Bain | Replacement Performer |
+| Ensemble | Josh Daniel | Replacement Performer |
+| Ensemble | Keisha Gilles | Replacement Performer |
+| Ensemble | Nichole Turner | Replacement Performer |
+| Ensemble | Oyoyo Joi | Replacement Performer |
+| Ensemble | Terrie Lynne | Replacement Performer |
+| Ensemble; Elder Cunningham | Blake Morgan Ferris | Replacement Performer |
+| Ensemble; Elder Cunningham; Elder Cunningham | Andrew Stevens Purdy | Replacement Performer |
+| Ensemble; Elder Cunningham; Elder Cunningham; Elder McKinley; Elder Cunningham; Elder McKinley | Brian Sears | Replacement Performer |
+| Ensemble; Elder Cunningham; Elder McKinley | Ryan Breslin | Replacement Performer |
+| Ensemble; Elder Cunningham; Joseph Smith; Mission President; Missionary Training Center Voice; Price's Dad | Christian Delcroix | Replacement Performer |
+| Ensemble; Elder Cunningham; Swing; Elder Cunningham | Tony Moreno | Replacement Performer |
+| Ensemble; Elder McKinley | David Hull | Replacement Performer |
+| Ensemble; Elder McKinley; Joseph Smith; Mission President; Missionary Training Center Voice; Price's Dad | Jacob ben Widmar | Replacement Performer |
+| Ensemble; Elder McKinley; Joseph Smith; Mission President; Missionary Training Center Voice; Price's Dad | Hardy Weaver | Replacement Performer |
+| Ensemble; Elder McKinley; Joseph Smith; Mission President; Missionary Training Center Voice; Price's Dad | John K. Kramer | Replacement Performer |
+| Ensemble; Elder McKinley; Missionary Training Center Voice; Price's Dad; Joseph Smith; Mission President | Henry McGinniss | Replacement Performer |
+| Ensemble; Elder Price | KJ Hippensteel | Replacement Performer |
+| Ensemble; Elder Price; Missionary Training Center Voice; Price's Dad; Joseph Smith; Mission President | Ben Laxton | Replacement Performer |
+| Ensemble; Elder Price; Missionary Training Center Voice; Price's Dad; Joseph Smith; Mission President | Vance Klassen | Replacement Performer |
+| Ensemble; Guard; General | Terren Wooten Clarke | Replacement Performer |
+| Ensemble; Guard; Swing; Mafala Hatimbi; General | Arbender J Robinson | Replacement Performer |
+| Ensemble; Mafala Hatimbi | Darius Nichols | Replacement Performer |
+| Ensemble; Mormon | John Pinto, Jr. | Replacement Performer |
+| Ensemble; Mormon; Elder McKinley | Stephen Christopher Anthony | Replacement Performer |
+| Ensemble; Mormon; Elder Price | Daniel Fetter | Replacement Performer |
+| Ensemble; Mrs. Brown | Tamika Lawrence | Replacement Performer |
+| Ensemble; Mrs. Brown | Carly Hughes | Replacement Performer |
+| Ensemble; Mrs. Brown | Anastacia McCleskey | Replacement Performer |
+| Ensemble; Mrs. Brown | Marja Harmon | Replacement Performer |
+| Ensemble; Mrs. Brown | Ashley Jenkins | Replacement Performer |
+| Ensemble; Mrs. Brown | Nedra Marie Taylor | Replacement Performer |
+| Ensemble; Mrs. Brown; Swing; Nabulungi | Destinee Rea | Replacement Performer |
+| Ensemble; Nabalungi | Rosharra Francis | Replacement Performer |
+| Ensemble; Nabulungi | Candice Marie Woods | Replacement Performer |
+| Ensemble; Nabulungi | Carole Denise Jones | Replacement Performer |
+| Ensemble; Nabulungi | Kristen Jeter | Replacement Performer |
+| Ensemble; Nabulungi | Shanel Bailey | Replacement Performer |
+| Ensemble; Nabulungi | Stoney B. Mootoo | Replacement Performer |
+| Ensemble; Nabulungi | Tallia Brinson | Replacement Performer |
+| Ensemble; Swing | Taprena Michelle Augustine | Replacement Performer |
+| Ensemble; Swing | Bre Jackson | Replacement Performer |
+| Ensemble; Swing | J Nycole Ralph | Replacement Performer |
+| Ensemble; Swing; Elder McKinley | Daxton Bloomquist | Replacement Performer |
+| Ensemble; Swing; Elder McKinley | Eddie Grey | Replacement Performer |
+| General | Tyson Jennette | Replacement Performer |
+| General | David Aron Damane | Replacement Performer |
+| General | John Eric Parker | Replacement Performer |
+| General | Ryan Allen | Replacement Performer |
+| Guard; Ensemble | Garfield Hammonds | Replacement Performer |
+| Guard; Ensemble; Mafala Hatimbi; General | Teddy Trice | Replacement Performer |
+| Joseph Smith; Missionary Training Center Voice | Kevin Duda | Replacement Performer |
+| Joseph Smith; Missionary Training Center Voice | Benjamin Schrader | Replacement Performer |
+| Mormon; Ensemble | Charlie Franklin | Replacement Performer |
+| Mormon; Ensemble; Elder Price | Thomas Doelger | Replacement Performer |
+| Mrs. Brown; Ensemble | Jasmin Richardson | Replacement Performer |
+| Swing | Trevon Davis | Replacement Performer |
+| Swing | Eric Giancola | Replacement Performer |
+| Swing | Gilbert L. Bailey II | Replacement Performer |
+| Swing | Michael D Jablonski | Replacement Performer |
+| Swing | Randy Aaron | Replacement Performer |
+| Swing | Andrew Nelin | Replacement Performer |
+| Swing | Austin Nedrow | Replacement Performer |
+| Swing | Charity Arianna | Replacement Performer |
+| Swing | Christian Probst | Replacement Performer |
+| Swing | Christopher Rice | Replacement Performer |
+| Swing | CoCo Smith | Replacement Performer |
+| Swing | Connor Olney | Replacement Performer |
+| Swing | Corey Hummerston | Replacement Performer |
+| Swing | Eddie Olmo II | Replacement Performer |
+| Swing | Jamard Richardson | Replacement Performer |
+| Swing | Jeff Heimbrock | Replacement Performer |
+| Swing | JJ Niemann | Replacement Performer |
+| Swing | Joshua Keen | Replacement Performer |
+| Swing | Kenny Francoeur | Replacement Performer |
+| Swing | Leonard E. Sullivan | Replacement Performer |
+| Swing | Matthew Marks | Replacement Performer |
+| Swing | Nurney | Replacement Performer |
+| Swing | Scott Difford | Replacement Performer |
+| Swing | Travis Robertson | Replacement Performer |
+| Swing; General | Douglas Lyons | Replacement Performer |
+| Swing; General | Delius Doherty | Replacement Performer |
+| Swing; General; Mafala Hatimbi | Jamaal Wilson | Replacement Performer |
+| Swing; Joseph Smith; Mission President; Missionary Training Center Voice; Price's Dad | Trevor Leaderbrand | Replacement Performer |
+| Swing; Mafala Hatimbi; General | CK Edwards | Replacement Performer |
+| Swing; Mafala Hatimbi; General | Jevares Myrick | Replacement Performer |
+| Swing; Nabalungi | Ayla Stackhouse | Replacement Performer |
+| Swing; Nabalungi | Racquel Williams | Replacement Performer |
+| Swing; Nabalungi | Teralin Elise Jones | Replacement Performer |
+| Swing; Nabulungi | Ta’Rea Campbell | Replacement Performer |
+| Swing; Nabulungi | Valisia LeKae | Replacement Performer |
+| Swing; Nabulungi | Allison Semmes | Replacement Performer |
+| Swing; Nabulungi | Camille Eanga-Selenge | Replacement Performer |
+| Swing; Nabulungi | Keziah John-Paul | Replacement Performer |
+| Swing; Nabulungi | Melanie Brezill | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Adam Ben David |
+| Associate Music Director | Remy Kurs |
+| Associate Music Supervisor | Brian Usifer |
+| Associate Musical Director | Adam Ben David |
+| Co-Orchestrator | Stephen Oremus |
+| Conductor | Cian McCarthy, Justin Mendoza, Remy Kurs, Stephen Oremus |
+| Dance Music Arrangements | Glen Kelly |
+| Music Director | Stephen Oremus |
+| Orchestrator | Larry Hochman |
+| Vocal Arrangements | Stephen Oremus |
 | associate music supervisor | Brian Usifer |
 | conductor | Stephen Oremus |
 | dance music arranger | Glen Kelly |
@@ -4383,6 +5882,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | John MacInnis |
+| Associate Director | Jennifer Werner, Stephen Sposito, Steve Bebout |
+| Choreographer | Casey Nicholaw |
+| Co-Director | Casey Nicholaw, Trey Parker |
+| Marketing Director | Steven Cardwell |
+| Supervising Associate Director | Jennifer Werner |
 | associate choreographer | John MacInnis |
 | associate director | Jennifer Werner |
 | choreographer | Casey Nicholaw |
@@ -4392,6 +5897,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Carl Faber |
+| Assistant Scenic Designer | Christine Peters, Lauren Alvarez |
+| Associate Costume Designer | Matthew Pachtman, Michelle Matland |
+| Associate Lighting Designer | Benjamin Travis |
+| Associate Scenic Designer | Frank McCullough |
+| Associate Sound Designer | Ashley Hanson, Cody Spencer |
+| Costume Design | Ann Roth |
+| Hair Design | Josh Marquette |
+| Lighting Design | Brian MacDevitt |
+| Make-Up Design | Randy Houston Mercer |
+| Scenic Design | Scott Pask |
+| Sound Design | Brian Ronan |
 | assistant lighting designer | Benjamin Travis |
 | assistant scenic designer | Christine Peters |
 | associate costume designer | Matthew Pachtman |
@@ -4408,6 +5925,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Alexa Bishop, Brad Broman, Christopher Taggart, Jasmin Jakobsen, Megan Curren |
+| Associate Company Manager | Brittany Weber, James Ogden II, Jasmin Jakobsen, Kristopher Thompson-Bolden, Megan Curren |
+| Associate General Manager | Adam J Miller |
+| Associate Producer | Eli Bush |
+| Casting | Carrie Gardner |
+| Company Manager | Adam J Miller, Caitlyn Thomson, James Lawson, Justin Gleiberman, Shaun Moorman, Spencer Smith |
+| Digital Advertising | SINE Digital |
+| Executive Producer | Stuart Thompson |
+| General Manager | David Turner |
+| Marketing | Serino Coyne |
+| Marketing Consultant | Crispin Ollington, Laura Matalon |
+| Marketing, Web Interactive | AKA |
+| Press Representative | Aperture Public Relations, Chris Boneau, Christian Heino, Christine Olver, Diane Vadnal, Gerilyn Shur, Jim Byk, Kelly Guiod, Louisa Pancoast, Maddie Greenberg, Michelle Farabaugh, Nathan Souza, Nina Ward, Shane Marshall Brown, The Press Room |
+| Producer | Anne Garefino, Important Musicals, Jean Doumanian, Jon B Platt, Kevin Morris, Roger Berlind, Roy Furman, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland |
 | advertising | SpotcoDrew+Hodges |
 | assistant company manager | Megan Curren |
 | casting | Carrie Gardner |
@@ -4421,6 +5953,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alex Eberle, Derric Nolte, Joyce Davidson, Mandisa Reed, Michael P Zaleski, Rachel Zack, Robbie Young, Sara Cox Bradley |
+| Production Stage Manager | Glynn David Turner, Karen Moore, Martha Donaldson, Michael P Zaleski |
+| Stage Manager | Michael P Zaleski, Rachel S McCutchen, Sara Cox Bradley |
 | assistant stage manager | Michael P Zaleski |
 | production manager | Aurora Productions |
 | production stage manager | Karen Moore |
@@ -4430,6 +5965,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Dave Phillips |
+| Drums/Percussion | Cliff Almond, Sean McDaniel |
+| Guitars | Jake Schwartz |
+| Keyboard Programmer | Randy Cohen |
+| Keyboards | Adam Ben David, Cian McCarthy, Justin Mendoza, Remy Kurs, Stephen Oremus |
+| Reeds | Bryan Crook |
+| Trombone | Mike Boschen, Randall Andos |
+| Trumpet | Dylan Schwab, Raul Agraz |
+| Violin/Viola | Entcho Todorov |
 | bass | Dave Phillips |
 | drums/percussion | Sean McDaniel |
 | guitars | Jake Schwartz |
@@ -4443,6 +5987,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Asmeret Ghebremichael, CK Edwards, Camille Eanga-Selenge, Jevares Myrick, Joshua Keen, Scott Barnhardt |
+| Book | Matt Stone, Robert Lopez, Trey Parker |
+| Co-Dance Captain | Jevares Myrick |
+| Dance Captain | Corey Hummerston, Joshua Keen |
+| Digital Outreach | BLT Communications, Serino Coyne |
+| Drum Programmer | Sean McDaniel |
+| Electronic Music Programmer | Randy Cohen |
+| General Management | Adam J Miller, Stuart Thompson Productions, TT Partners, Thompson Turner Productions |
+| Lyrics | Matt Stone, Robert Lopez, Trey Parker |
+| Music | Matt Stone, Robert Lopez, Trey Parker |
+| Music Coordinator | Michael Keller |
+| Music Copyist | Emily Grishman Music Preparation |
+| Music Direction | Cian McCarthy, Justin Mendoza |
+| Music Supervision | Stephen Oremus |
+| Photographer | Joan Marcus, Julieta Cervantes |
+| Production Management | Aurora Productions |
+| Rehearsal Pianist | Brian Usifer |
+| Resident Dance Captain | Graham Bowen |
+| Vocal Coach | Liz Caplan |
 | assistant dance captain | Scott Barnhardt |
 | bookwriter | Matt Stone |
 | dance captain | Graham Bowen |
@@ -4507,11 +6070,9 @@ Cunningham attempts to teach the Book of Mormon to the villagers, but when they 
 ## Data Gaps
 
 - No closing date recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

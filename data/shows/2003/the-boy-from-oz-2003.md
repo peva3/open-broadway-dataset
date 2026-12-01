@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-09-16"
   opening: "2003-10-16"
   closing: "2004-09-12"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "2003-10-16"
       end: "2004-09-12"
@@ -276,7 +276,171 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Young Peter"
+      performer: "Mitchel Federan"
+      person_id: "pbp-mitchelfederan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dee Anthony; Dick Woolnough"
+      performer: "Michael Mulheren"
+      person_id: "79006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leslie Alexander"
+      person_id: "66639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mark Herron; Trick"
+      performer: "Brad Anderson"
+      person_id: "12556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kelly Crandall"
+      person_id: "63079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris Bell; Ensemble"
+      performer: "Timothy A Fitzgerald"
+      person_id: "105029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christopher Freeman"
+      person_id: "18072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Member of Trio"
+      performer: "Colleen Hawks"
+      person_id: "19357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mark Herron"
+      performer: "John Hill"
+      person_id: "57724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Member of Trio"
+      performer: "Tari Kelly"
+      person_id: "103097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Member of Trio"
+      performer: "Stephanie Kurtzuba"
+      person_id: "101149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brian J Marcum"
+      person_id: "12879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice the Rockette; Ensemble"
+      performer: "Jennifer Savelli"
+      person_id: "54601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; George Woolnough"
+      performer: "Matthew Stocke"
+      person_id: "76780"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Peter Allen; Greg Connell"
+      performer: "Kevin Spirtas"
+      person_id: "63722"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Todd Anderson"
+      person_id: "105214"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jessica Hartman"
+      person_id: "55165"
+      covers: null
+      start: null
+      end: null
+    - character: "Greg Connell; Peter Allen"
+      performer: "John Hill"
+      person_id: "57724"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy (Young Peter)"
+      performer: "P J Verhoest"
+      person_id: "86468"
+      covers: null
+      start: null
+      end: null
+    - character: "Marion Woolnough"
+      performer: "Leslie Alexander"
+      person_id: "66639"
+      covers: null
+      start: null
+      end: null
+    - character: "Dee Anthony; Dick Woolnough"
+      performer: "Matthew Stocke"
+      person_id: "76780"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy Garland"
+      performer: "Stephanie Kurtzuba"
+      person_id: "101149"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy Garland; Liza Minnelli"
+      performer: "Heather Laws"
+      person_id: "44869"
+      covers: null
+      start: null
+      end: null
+    - character: "Liza Minnelli"
+      performer: "Tari Kelly"
+      person_id: "103097"
+      covers: null
+      start: null
+      end: null
+    - character: "Greg Connell; Peter Allen"
+      performer: "Brad Anderson"
+      person_id: "12556"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -312,6 +476,30 @@ people:
       role: "composer (additional)"
       name: "Tom Keane"
       person_id: "105463"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jim Laev"
+      person_id: "55503"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Incidental Music and Vocal Arrangements"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Mark Hummel"
+      person_id: "74669"
     - department: "direction"
       role: "assistant choreographer"
       name: "Jessica Hartman"
@@ -324,6 +512,22 @@ people:
       role: "director"
       name: "Philip William McKinley"
       person_id: "89874"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Wm. McKinley"
+      person_id: "pbp-philipwmmckinley"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joey McKneely"
+      person_id: "56662"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jessica Hartman"
+      person_id: "55165"
+    - department: "direction"
+      role: "Technical Director"
+      name: "David Benken"
+      person_id: "21536"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -368,8 +572,90 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michelle Habeck"
+      person_id: "79423"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Evan Alexander"
+      person_id: "pbp-evanalexander"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Kevin Draves"
+      person_id: "pbp-kevindraves"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Philip Heckman"
+      person_id: "89741"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Traci Klainer"
+      person_id: "106052"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Hilary Manners"
+      person_id: "46961"
   producers:
     - role: "producer"
+      name: "Ben Gannon"
+      person_id: "9185"
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
       name: "Ben Gannon"
       person_id: "9185"
   crew:
@@ -380,6 +666,15 @@ people:
       name: "Richard Rauscher"
       person_id: "93074"
     - role: "assistant stage manager"
+      name: "Tina M Newhauser"
+      person_id: "105135"
+    - role: "Production Stage Manager"
+      name: "Eileen F Haggerty"
+      person_id: "28749"
+    - role: "Stage Manager"
+      name: "Richard Rauscher"
+      person_id: "93074"
+    - role: "Assistant Stage Manager"
       name: "Tina M Newhauser"
       person_id: "105135"
   orchestra:
@@ -423,7 +718,147 @@ people:
       performer: "Wende Namkung"
       person_id: "109667"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Jim Laev"
+      person_id: "55503"
+      chair: null
+    - instrument: "Bass"
+      performer: "Cary Potts"
+      person_id: "15209"
+      chair: null
+    - instrument: "Cello"
+      performer: "Vivian Israel"
+      person_id: "108165"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brian Brake"
+      person_id: "12807"
+      chair: null
+    - instrument: "Guitars"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Mark Berman"
+      person_id: "74582"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Jeffrey Kievit"
+      person_id: "54311"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dan McMillan"
+      person_id: "20702"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Kenneth Dybisz"
+      person_id: "pbp-kennethdybisz"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ted Nash"
+      person_id: "103255"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ben Kono"
+      person_id: "9234"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Clint Sharman"
+      person_id: "19147"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Randall Andos"
+      person_id: "pbp-randallandos"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tino Gagliardi"
+      person_id: "105155"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Earl Gardner"
+      person_id: "26380"
+      chair: null
+    - instrument: "Violin"
+      performer: "Nina Evtuhov"
+      person_id: "pbp-ninaevtuhov"
+      chair: null
+    - instrument: "Violin"
+      performer: "Victor Heifets"
+      person_id: "pbp-victorheifets"
+      chair: null
+    - instrument: "Violin"
+      performer: "Wende Namkung"
+      person_id: "109667"
+      chair: null
+    - instrument: "Violin"
+      performer: "Fritz Krakowski"
+      person_id: "pbp-fritzkrakowski"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cecelia Hobbs Gardner"
+      person_id: "15554"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Josh Rhodes"
+      person_id: "60323"
+      character: "Announcer; Ensemble; Trick"
+    - role: "Replacement Performer"
+      name: "Shane Rhoades"
+      person_id: "99477"
+      character: "Announcer; Ensemble; Trick"
+    - role: "Replacement Performer"
+      name: "Jess LeProtto"
+      person_id: "55081"
+      character: "Boy (Young Peter)"
+    - role: "Replacement Performer"
+      name: "Curtis Holbrook"
+      person_id: "20133"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jessica Lea Patty"
+      person_id: "55177"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ashley Amber"
+      person_id: "7463"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Nathan Peck"
+      person_id: "83941"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ramón Flowers"
+      person_id: "91272"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Emily Hsu"
+      person_id: "30721"
+      character: "Ensemble; Girl"
+    - role: "Replacement Performer"
+      name: "Roxane Barlow"
+      person_id: "96457"
+      character: "Ensemble; Girl"
+    - role: "Replacement Performer"
+      name: "Victoria Lecta Cave"
+      person_id: "107293"
+      character: "Ensemble; Judy Garland"
+    - role: "Replacement Performer"
+      name: "Trisha Rapier"
+      person_id: "106194"
+      character: "Ensemble; Member of Trio"
+    - role: "Replacement Performer"
+      name: "Michael Halling"
+      person_id: "78745"
+      character: "Peter Allen; Chris Bell; Greg Connell"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-09-21"
@@ -782,11 +1217,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -812,7 +1245,7 @@ sources:
 
 # The Boy From Oz
 
-*Original musical · opened 16 October 2003 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 16 October 2003 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -825,12 +1258,13 @@ At the ARIA Music Awards of 1998 the cast recording won the ARIA Award for Best 
 | Field | Value |
 | --- | --- |
 | Opened | 2003-10-16 |
-| Previewed from | — |
+| Previewed from | 2003-09-16 |
+| Previews | unknown |
 | Closed | 2004-09-12 |
 | Performances | 364 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -842,14 +1276,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice the Rockette | Jennifer Savelli |
+| Alice the Rockette; Ensemble | Jennifer Savelli |
 | Boy | Mitchel David Federan |
 | Boy | P J Verhoest |
 | Chris Bell | Timothy A Fitz gerald |
+| Chris Bell; Ensemble | Timothy A Fitzgerald |
+| Dee Anthony; Dick Woolnough | Michael Mulheren |
 | Dick Woolnough/Dee Anthony | Michael Mulheren |
 | Ensemble | Tyler Hanes |
 | Ensemble | Victoria Lecta Cave |
+| Ensemble | Brian J Marcum |
+| Ensemble | Christopher Freeman |
 | Ensemble | Colleen Hawks |
 | Ensemble | Heather Laws |
+| Ensemble | Kelly Crandall |
+| Ensemble | Leslie Alexander |
 | Ensemble | Naleah Dey |
 | Ensemble | Nicolas Dromard |
 | Ensemble | Pamela Jordan |
@@ -865,6 +1306,12 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Leslie Alexander |
 | Ensemble/Other Roles | Matthew Stocke |
 | Ensemble/Other Roles | Nicholas Dromard |
+| Ensemble; George Woolnough | Matthew Stocke |
+| Ensemble; Mark Herron | John Hill |
+| Ensemble; Mark Herron; Trick | Brad Anderson |
+| Ensemble; Member of Trio | Stephanie Kurtzuba |
+| Ensemble; Member of Trio | Tari Kelly |
+| Ensemble; Member of Trio | Colleen Hawks |
 | Greg Connell | Jarrod Emick |
 | Judy Garland | Isabel Keating |
 | Liza Minnelli | Stephanie J Block |
@@ -875,18 +1322,55 @@ No pre-Broadway engagement recorded.
 | Peter Allen | Hugh Jackman |
 | Peter Allen | Kevin Spirtas |
 | Peter Allen | Michael Evan Halling |
+| Young Peter | Mitchel Federan |
 | Young Peter Allen | "ii" Mitchel Federan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Boy (Young Peter) | P J Verhoest | Understudy/Swing |
+| Dee Anthony; Dick Woolnough | Matthew Stocke | Understudy/Swing |
+| Greg Connell; Peter Allen | Brad Anderson | Understudy/Swing |
+| Greg Connell; Peter Allen | John Hill | Understudy/Swing |
+| Judy Garland | Stephanie Kurtzuba | Understudy/Swing |
+| Judy Garland; Liza Minnelli | Heather Laws | Understudy/Swing |
+| Liza Minnelli | Tari Kelly | Understudy/Swing |
+| Marion Woolnough | Leslie Alexander | Understudy/Swing |
+| Peter Allen; Greg Connell | Kevin Spirtas | Understudy/Swing |
+| Swing | Todd Anderson | Understudy/Swing |
+| Swing | Jessica Hartman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Announcer; Ensemble; Trick | Josh Rhodes | Replacement Performer |
+| Announcer; Ensemble; Trick | Shane Rhoades | Replacement Performer |
+| Boy (Young Peter) | Jess LeProtto | Replacement Performer |
+| Ensemble | Curtis Holbrook | Replacement Performer |
+| Ensemble | Jessica Lea Patty | Replacement Performer |
+| Ensemble | Ashley Amber | Replacement Performer |
+| Ensemble | Nathan Peck | Replacement Performer |
+| Ensemble | Ramón Flowers | Replacement Performer |
+| Ensemble; Girl | Emily Hsu | Replacement Performer |
+| Ensemble; Girl | Roxane Barlow | Replacement Performer |
+| Ensemble; Judy Garland | Victoria Lecta Cave | Replacement Performer |
+| Ensemble; Member of Trio | Trisha Rapier | Replacement Performer |
+| Peter Allen; Chris Bell; Greg Connell | Michael Halling | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jim Laev |
+| Conductor | Patrick Vaccariello |
+| Dance Music Arrangements | Mark Hummel |
+| Incidental Music and Vocal Arrangements | Patrick Vaccariello |
+| Musical Director | Patrick Vaccariello |
+| Orchestrations | Michael Gibson |
 | associate conductor | Jim Laev |
 | composer (additional music) | Marsha Malamet |
 | composer (additional) | Tom Keane |
@@ -900,6 +1384,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Jessica Hartman |
+| Choreographer | Joey McKneely |
+| Director | Philip Wm. McKinley |
+| Technical Director | David Benken |
 | assistant choreographer | Jessica Hartman |
 | choreographer | Joey McKneely |
 | director | Philip William McKinley |
@@ -908,6 +1396,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Brian Russman, Kevin Draves, Philip Heckman, Rachel Attridge |
+| Assistant Lighting Design | Hilary Manners, Michael Jones, Traci Klainer |
+| Assistant Scenic Design | Atkin Pace, Evan Alexander, Thomas Peter Sarr |
+| Associate Costume Design | Scott Traugott |
+| Associate Lighting Design | Michelle Habeck |
+| Associate Scenic Design | David Peterson |
+| Costume Design | William Ivey Long |
+| Hair Design | Paul Huntley |
+| Lighting Design | Donald Holder |
+| Scenic Design | Robin Wagner |
+| Sound Design | ACME Sound Partners |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Brian Russman |
 | assistant lighting designer | Michael Patterson |
 | assistant scenic designer | Thomas Peter Sarr |
@@ -924,6 +1424,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Connie Yung |
+| Casting | Dave Clemmons, Joseph McConnell |
+| Company Manager | Lane Marsh, Mark Shacket |
+| General Manager | Albert Poland |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Joe Perrotta |
+| Producer | Ben Gannon, Robert Fox |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Connie Yung |
 | casting | Joseph McConnell |
@@ -936,6 +1445,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tina M Newhauser |
+| Production Stage Manager | Eileen F Haggerty |
+| Stage Manager | Richard Rauscher |
 | assistant stage manager | Tina M Newhauser |
 | production stage manager | Eileen F Haggerty |
 | stage manager | Richard Rauscher |
@@ -944,6 +1456,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Cary Potts |
+| Cello | Mairi Dorman Phaneuf, Vivian Israel |
+| Drums | Brian Brake |
+| Guitars | JJ McGeehan |
+| Keyboards | Jim Laev, Mark Berman |
+| Lead Trumpet | Jeffrey Kievit |
+| Percussion | Dan McMillan |
+| Reeds | Ben Kono, Don McGeen, Kenneth Dybisz, Ted Nash |
+| Trombone | Clint Sharman |
+| Trombones | Randall Andos |
+| Trumpet | Earl Gardner, Tino Gagliardi |
+| Violin | Cecelia Hobbs Gardner, Fritz Krakowski, Nina Evtuhov, Victor Heifets, Wende Namkung |
 | bass | Cary Potts |
 | cello | Vivian Israel |
 | drums | Brian Brake |
@@ -959,6 +1483,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | A.B. "Banjo" Paterson, Adrienne Anderson, Carole Bayer Sager, Dean Pitchford, Marie Cowan |
+| Additional Music | Burt Bacharach, Christopher Cross, David Foster, Jeff Barry, Marsha Malamet, Michael Callen, Tom Keane |
+| Assistant Dance Captain | Todd Anderson |
+| Book | Martin Sherman |
+| Concert Master | Sylvia D'Avanzo |
+| Consultant | Stephen MacLean |
+| Dance Captain | Jessica Hartman |
+| Dialect Coach | Stephen Gabis |
+| Lyrics | Peter Allen |
+| Music | Peter Allen |
+| Music Copying | Kaye Houston Music |
+| Musical Consultant | Carole Bayer Sager |
+| Musical Coordinator | Michael Keller |
+| Original Book | Nick Enright |
+| Photographer | Joan Marcus |
+| Synthesizer Programmer | Jim Abbott |
+| Technical Supervisor | Neil A Mazzella |
 | assistant dance captain | Todd Anderson |
 | assistant to mr. long | Donald Sanders |
 | assistant to mr. mckinley | Ryan Mackey |
@@ -1026,12 +1567,9 @@ Peter returns to Australia and tries to tell his mother about his illness, but u
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

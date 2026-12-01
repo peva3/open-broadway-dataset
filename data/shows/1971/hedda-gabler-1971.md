@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-02-02"
   opening: "1971-02-17"
   closing: "1971-06-19"
 counts:
-  previews: null
+  previews: 19
   performances: 56
   intermissions: 0
 runtime_minutes: null
@@ -87,8 +87,24 @@ people:
       role: "director"
       name: "Patrick Garland"
       person_id: "87179"
+    - department: "direction"
+      role: "Director"
+      name: "Patrick Garland"
+      person_id: "87179"
     - department: "design"
       role: "lighting designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Design"
       name: "John Bury"
       person_id: "57003"
   producers:
@@ -98,6 +114,12 @@ people:
     - role: "producer"
       name: "Hillard Elkins"
       person_id: "47061"
+    - role: "Producer"
+      name: "Hillard Elkins"
+      person_id: "47061"
+    - role: "Associate Producer"
+      name: "George Platt"
+      person_id: "39251"
   crew: []
   orchestra: []
   replacements: []
@@ -133,7 +155,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -171,7 +192,8 @@ Hedda's married name is Hedda Tesman; Gabler is her maiden name. On the subject 
 | Field | Value |
 | --- | --- |
 | Opened | 1971-02-17 |
-| Previewed from | — |
+| Previewed from | 1971-02-02 |
+| Previews | 19 |
 | Closed | 1971-06-19 |
 | Performances | 56 |
 | Intermissions | 0 |
@@ -201,6 +223,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -209,18 +235,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Patrick Garland |
 | director | Patrick Garland |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Bury |
+| Lighting Design | John Bury |
+| Scenic Design | John Bury |
 | lighting designer | John Bury |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | George Platt |
+| Press Representative | Samuel J Friedman, Shirley Herz |
+| Producer | Hillard Elkins |
 | associate producer | George Platt |
 | press representative | Shirley Herz |
 | producer | Hillard Elkins |
@@ -237,6 +270,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office
@@ -261,7 +295,6 @@ Almost immediately the news comes that Eilert has killed himself after the party
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

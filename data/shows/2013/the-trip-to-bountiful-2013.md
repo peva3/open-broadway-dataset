@@ -13,8 +13,8 @@ dates:
   opening: "2013-04-23"
   closing: "2013-10-09"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 187
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -128,7 +128,161 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Carrie Watts"
+      performer: "Cicely Tyson"
+      person_id: "18256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ludie Watts"
+      performer: "Cuba Gooding Jr."
+      person_id: "20086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leon Addison Brown"
+      person_id: "66163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessie Mae Watts"
+      performer: "Vanessa Williams"
+      person_id: "106718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thelma"
+      performer: "Condola Rashad"
+      person_id: "19425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adepero Oduye"
+      person_id: "pbp-adeperooduye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff"
+      performer: "Tom Wopat"
+      person_id: "105682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Houston Ticket Agent; Ensemble"
+      performer: "Devon Abner"
+      person_id: "23205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Houston Ticket Agent; Ensemble"
+      performer: "Curtis Billings"
+      person_id: "20125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pat Bowie"
+      person_id: "86764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leon Addison Brown"
+      person_id: "66163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy"
+      performer: "Arthur French"
+      person_id: "7004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Susan Heyward"
+      person_id: "102107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bill Kux"
+      person_id: "11180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Linda Powell"
+      person_id: "67808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Turner"
+      person_id: "17067"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Carrie Watts"
+      performer: "Pat Bowie"
+      person_id: "86764"
+      covers: null
+      start: null
+      end: null
+    - character: "Ludie Watts"
+      performer: "Leon Addison Brown"
+      person_id: "66163"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessie Mae Watts"
+      performer: "Linda Powell"
+      person_id: "67808"
+      covers: null
+      start: null
+      end: null
+    - character: "Thelma"
+      performer: "Susan Heyward"
+      person_id: "102107"
+      covers: null
+      start: null
+      end: null
+    - character: "Roy"
+      performer: "Charles Turner"
+      person_id: "17067"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheriff"
+      performer: "Devon Abner"
+      person_id: "23205"
+      covers: null
+      start: null
+      end: null
+    - character: "Houston Ticket Agent; Second Houston Ticket Agent"
+      performer: "Bill Kux"
+      person_id: "11180"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,10 +290,22 @@ people:
       role: "composer (original music)"
       name: "John Gromada"
       person_id: "57599"
+    - department: "music"
+      role: "Conductor"
+      name: "Lynne Shankel"
+      person_id: "70517"
     - department: "direction"
       role: "director"
       name: "Michael Wilson"
       person_id: "79298"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Wilson"
+      person_id: "79298"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Alpert"
+      person_id: "pbp-davidalpert"
     - department: "design"
       role: "associate scenic designer"
       name: "Aimee B Dombo"
@@ -156,6 +322,50 @@ people:
       role: "costumes designer"
       name: "Van Broughton Ramsey"
       person_id: "106664"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jeff Cowie"
+      person_id: "54158"
+    - department: "design"
+      role: "Costume Design"
+      name: "Van Broughton Ramsey"
+      person_id: "106664"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Aimee B Dombo"
+      person_id: "1486"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Leon Dobkowski"
+      person_id: "66196"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Mandi Effpie"
+      person_id: "pbp-mandieffpie"
   producers:
     - role: "producer"
       name: "David R Weinreb"
@@ -166,9 +376,106 @@ people:
     - role: "producer (in association with)"
       name: "Joseph Sirola"
       person_id: "60023"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Kevin Liles"
+      person_id: "pbp-kevinliles"
+    - role: "Producer"
+      name: "Paula Marie Black"
+      person_id: "pbp-paulamarieblack"
+    - role: "Producer"
+      name: "David R Weinreb"
+      person_id: "22171"
+    - role: "Producer"
+      name: "Stephen C. Byrd"
+      person_id: "pbp-stephencbyrd"
+    - role: "Producer"
+      name: "Alia Jones-Harvey"
+      person_id: "pbp-aliajonesharvey"
+    - role: "Producer"
+      name: "Kenneth Teaton"
+      person_id: "63456"
+    - role: "Producer"
+      name: "Carole L. Haber"
+      person_id: "pbp-carolelhaber"
+    - role: "Producer"
+      name: "Philip Geier"
+      person_id: "pbp-philipgeier"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Producer"
+      name: "Ricardo Hornos"
+      person_id: "pbp-ricardohornos"
+    - role: "Producer"
+      name: "Fifty Church Street Productions"
+      person_id: "pbp-fiftychurchstreetproductions"
+    - role: "Producer"
+      name: "Hallie Foote"
+      person_id: "42993"
+    - role: "Producer"
+      name: "Tyson Chandler"
+      person_id: "pbp-tysonchandler"
+    - role: "Producer"
+      name: "Kimberly Chandler"
+      person_id: "pbp-kimberlychandler"
+    - role: "Associate Producer"
+      name: "Francesca Zambello"
+      person_id: "34921"
+    - role: "Associate Producer"
+      name: "Faith Gay"
+      person_id: "pbp-faithgay"
+    - role: "Associate Producer"
+      name: "Marvet Britto"
+      person_id: "75453"
+    - role: "Associate Producer"
+      name: "Randolph Sturrup"
+      person_id: "91340"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
+    - role: "Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+    - role: "Stage Manager"
+      name: "Jereme Kyle Lewis"
+      person_id: "pbp-jeremekylelewis"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Lynne Shankel"
+      person_id: "70517"
+      chair: null
+    - instrument: "Bass"
+      performer: "Dave Phillips"
+      person_id: "21435"
+      chair: null
+    - instrument: "Cello"
+      performer: "Daniel D Miller"
+      person_id: "20890"
+      chair: null
+    - instrument: "Clarinet, Flute"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Billy Eugene Jones"
+      person_id: "11507"
+      character: "Ensemble; Ludie Watts"
+    - role: "Replacement Performer"
+      name: "Pascale Armand"
+      person_id: "86752"
+      character: "Ensemble; Thelma"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-03-31"
@@ -402,12 +709,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -448,8 +751,9 @@ The play was adapted into a film of the same name, released in 1985.
 | --- | --- |
 | Opened | 2013-04-23 |
 | Previewed from | 2013-03-30 |
+| Previews | 27 |
 | Closed | 2013-10-09 |
-| Performances | unknown |
+| Performances | 187 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Stephen Sondheim Theatre, New York |
@@ -464,7 +768,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Carrie Watts | Cicely Tyson |
+| Ensemble | Susan Heyward |
+| Ensemble | Bill Kux |
+| Ensemble | Charles Turner |
+| Ensemble | Leon Addison Brown |
+| Ensemble | Linda Powell |
+| Ensemble | Pat Bowie |
+| Houston Ticket Agent; Ensemble | Devon Abner |
+| Jessie Mae Watts | Vanessa Williams |
 | Ludie | Cuba Gooding Jr. |
+| Ludie Watts | Cuba Gooding Jr. |
+| Mrs. Carrie Watts | Cicely Tyson |
 | Performer | Susan Heyward |
 | Performer | Tom Wopat |
 | Performer | Vanessa Williams |
@@ -477,29 +791,64 @@ No pre-Broadway engagement recorded.
 | Performer | Linda Powell |
 | Performer | Arthur French |
 | Performer | Pat Bowie |
+| Roy | Arthur French |
+| Second Houston Ticket Agent; Ensemble | Curtis Billings |
+| Sheriff | Tom Wopat |
+| Thelma | Condola Rashad |
+| Unnamed role | Leon Addison Brown |
+| Unnamed role | Adepero Oduye |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Houston Ticket Agent; Second Houston Ticket Agent | Bill Kux | Understudy/Swing |
+| Jessie Mae Watts | Linda Powell | Understudy/Swing |
+| Ludie Watts | Leon Addison Brown | Understudy/Swing |
+| Mrs. Carrie Watts | Pat Bowie | Understudy/Swing |
+| Roy | Charles Turner | Understudy/Swing |
+| Sheriff | Devon Abner | Understudy/Swing |
+| Thelma | Susan Heyward | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Ludie Watts | Billy Eugene Jones | Replacement Performer |
+| Ensemble; Thelma | Pascale Armand | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Lynne Shankel |
 | composer (original music) | John Gromada |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | David Alpert |
+| Director | Michael Wilson |
 | director | Michael Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Lighting Designer | Mandi Effpie |
+| Associate Costume Designer | Leon Dobkowski |
+| Associate Lighting Designer | John Viesta |
+| Associate Set Designer | Aimee B Dombo |
+| Associate Sound Designer | Alex Neumann |
+| Costume Design | Van Broughton Ramsey |
+| Lighting Design | Rui Rita |
+| Make-Up Design | Angelina Avallone |
+| Original Music and Sound Design | John Gromada |
+| Scenic Design | Jeff Cowie |
+| Wig and Hair Design | Paul Huntley |
 | associate scenic designer | Aimee B Dombo |
 | costumes designer | Van Broughton Ramsey |
 | lighting designer | Rui Rita |
@@ -509,6 +858,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
+| Associate Producer | Faith Gay, Francesca Zambello, Marvet Britto, Randolph Sturrup |
+| Casting | Caparelliotis Casting |
+| Company Manager | Elizabeth M Talmadge, Jennifer Hindman Kemp |
+| General Manager | Peter Bogyo |
+| General Press Representative | The Hartman Group |
+| Press Representative | Frances White, Michael Hartman, Tom D'Ambrosio |
+| Producer | Alia Jones-Harvey, Carl Moellenberg, Carole L. Haber, David R Weinreb, Fifty Church Street Productions, Hallie Foote, Kenneth Teaton, Kevin Liles, Kimberly Chandler, Nelle Nugent, Paula Marie Black, Philip Geier, Ricardo Hornos, Stephen C. Byrd, Tyson Chandler, Wendy Federman |
 | associate producer | Francesca Zambello |
 | general manager | Peter Bogyo |
 | producer | David R Weinreb |
@@ -516,16 +873,34 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Robert Bennett |
+| Stage Manager | Diane DiVita, Jereme Kyle Lewis |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Dave Phillips |
+| Cello | Daniel D Miller |
+| Clarinet, Flute | Rick Heckman |
+| Piano | Lynne Shankel |
+| Trumpet | Robert Millikan |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Digital | AKA |
+| Playwright | Horton Foote |
+| Produced in Association with | Andrea M. Price, Charles Salameno, Howard &amp; Janet Kagan, Joe Sirola, Patricia R. Klausner, Ray Gaspard, Reginald M. Browne, Sharon A. Carr, Willette Murphy Klausner |
+| Production Coordinator | Patrick Mediate |
+| Production Photography | Joan Marcus |
+| Special Promotions | Jeffrey Solis |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Vocals | Aisha de+Haas |
+| Voice Coach | Kate Wilson |
 | playwright | Horton Foote |
 
 ## Box Office
@@ -568,14 +943,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

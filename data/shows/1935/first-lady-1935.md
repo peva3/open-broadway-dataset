@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-11-26"
-  closing: null
+  closing: "1936-06-20"
 counts:
   previews: null
   performances: 246
@@ -22,7 +22,7 @@ venues:
     - name: "Music Box Theatre"
       city: "New York"
       start: "1935-11-26"
-      end: null
+      end: "1936-06-20"
       note: null
   pre_broadway:
     flagged: false
@@ -247,6 +247,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tom Hartwick"
+      performer: "Thomas B Findlay"
+      person_id: "104344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason Fleming"
+      performer: "Don Beddoe"
+      person_id: "pbp-donbeddoe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend"
+      performer: "Leslie Bingham"
+      person_id: "66656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A General"
+      performer: "Donald MacKenzie"
+      person_id: "24310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Chinese"
+      performer: "Hon. Wu"
+      person_id: "pbp-honwu"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -255,12 +290,23 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew:
@@ -270,6 +316,12 @@ people:
     - role: "stage manager"
       name: "William McFadden"
       person_id: "111148"
+    - role: "Stage Manager"
+      name: "William McFadden"
+      person_id: "111148"
+    - role: "Assistant Stage Manager"
+      name: "Armand Cortes"
+      person_id: "6636"
   orchestra: []
   replacements: []
 box_office:
@@ -304,7 +356,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -342,12 +393,13 @@ It was first produced by Sam H. Harris, staged by George S. Kaufman, with sets b
 | --- | --- |
 | Opened | 1935-11-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-06-20 |
 | Performances | 246 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -358,7 +410,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Chinese | Wu |
+| A Chinese | Hon. Wu |
 | A Congressman's Wife | Margherita Sargent |
+| A General | Donald MacKenzie |
 | A General | Donald McKenzie |
 | Ann Forrester | Rita Vale |
 | Belle Hardwick | Jessie Busley |
@@ -367,6 +421,7 @@ No pre-Broadway engagement recorded.
 | Charles | James Seeley |
 | Ellsworth T. Ganning | Florenz Ames |
 | Emmy Paige | Helen Brooks |
+| Friend | Leslie Bingham |
 | George Mason | Frank Dae |
 | Guest | Susan Powers |
 | Guest | Bradford Hunt |
@@ -378,6 +433,7 @@ No pre-Broadway engagement recorded.
 | Herbert Sedgwick | George Parsons |
 | Irene Hibbard | Lily Cahill |
 | Jason Fleming | Donald Beddoe |
+| Jason Fleming | Don Beddoe |
 | Lucy Chase Wayne | Jane Cowl |
 | Mrs. Creevey | Ethel Wilson |
 | Mrs. Davenport | Lillian Norton |
@@ -387,6 +443,7 @@ No pre-Broadway engagement recorded.
 | Sophy Prescott | Diantha Pattison |
 | Stephen Wayne | Stanley Ridges |
 | The Baroness | Ruth Hovey |
+| Tom Hartwick | Thomas B Findlay |
 | Tom Hartwick | Thomas Findlay |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -394,6 +451,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -403,18 +464,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Ben Kornzweig |
+| Company Manager | William G Norton |
+| Press Representative | John Peter Toohey |
+| Producer | Sam H Harris |
 | assistant press representative | Ben Kornzweig |
 | company manager | William G Norton |
 | press representative | John Peter Toohey |
@@ -424,6 +491,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Armand Cortes |
+| Stage Manager | William McFadden |
 | assistant stage manager | Armand Cortes |
 | stage manager | William McFadden |
 
@@ -435,6 +504,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | John Hambleton |
+| Technical assistant to Mr. Oenslager | Isaac Benesch |
+| Writer | George S Kaufman, Katharine Dayton |
 | playwright | George S Kaufman |
 
 ## Box Office
@@ -456,7 +528,6 @@ To thwart Irene, Lucy creates a rumor that Carter is highly thought of for his p
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

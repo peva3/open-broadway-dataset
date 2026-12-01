@@ -849,6 +849,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lady Mary; Chorus"
+      performer: "Roberta Curry"
+      person_id: "95047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy"
+      performer: "Royal Cutter"
+      person_id: "pbp-royalcutter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thunder Face; Chorus"
+      performer: "Michael Evans"
+      person_id: "78642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Indian Dancer"
+      performer: "Aysa Kass"
+      person_id: "7881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Dancer; Lily"
+      performer: "Paula Lind"
+      person_id: "88152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Bill"
+      performer: "Mark Smith"
+      person_id: "82779"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -869,6 +911,18 @@ people:
       role: "lyricist"
       name: "William H Post"
       person_id: "110766"
+    - department: "music"
+      role: "Musical Director"
+      name: "Anton Heindl"
+      person_id: "6322"
+    - department: "music"
+      role: "Composer"
+      name: "Rudolf Friml"
+      person_id: "96776"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Joseph Majer"
+      person_id: "59810"
     - department: "direction"
       role: "choreographer"
       name: "Busby Berkeley"
@@ -881,6 +935,22 @@ people:
       role: "director (staging)"
       name: "Richard Boleslavsky"
       person_id: "92538"
+    - department: "direction"
+      role: "Staging"
+      name: "Richard Boleslavsky"
+      person_id: "92538"
+    - department: "direction"
+      role: "Director"
+      name: "Russell Janney"
+      person_id: "96966"
+    - department: "direction"
+      role: "Director"
+      name: "Olga Treskoff"
+      person_id: "85805"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Busby Berkeley"
+      person_id: "13591"
     - department: "design"
       role: "scenic designer"
       name: "James Reynolds"
@@ -889,8 +959,23 @@ people:
       role: "lighting designer"
       name: "Ray Barnet"
       person_id: "91467"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ray Barnet"
+      person_id: "91467"
   producers:
     - role: "producer"
+      name: "Russell Janney"
+      person_id: "96966"
+    - role: "Producer"
       name: "Russell Janney"
       person_id: "96966"
   crew: []
@@ -958,6 +1043,7 @@ sources:
 | --- | --- |
 | Opened | 1927-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-02-04 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -974,7 +1060,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andy | Cutter |
+| Andy | Royal Cutter |
 | Bates | Walter Cross |
+| Big Bill | Mark Smith |
 | Big Bill | Mark Smith |
 | Bud Hardy | Charles Henderson |
 | Capt. James Wynnegate | Allan Prior |
@@ -1071,9 +1159,11 @@ No pre-Broadway engagement recorded.
 | Earl of Kerhill | Fred Tiden |
 | English Dancer | Helen Grenelle |
 | English Dancer | Paula Lind |
+| English Dancer; Lily | Paula Lind |
 | Gloomy | Earl Mayne |
 | Happy | Jay Fassett |
 | Lady Mabel | Blanche Fleming |
+| Lady Mary; Chorus | Roberta Curry |
 | Lieut. Alex. McGrath | Arthur Kellar |
 | Lieut. Henry George | Carlton Neville |
 | Little Hal | Albert Shaw |
@@ -1087,9 +1177,11 @@ No pre-Broadway engagement recorded.
 | Sir John Applegate | Lawrence D'Orsay |
 | Tabywana | Charles E Galagher |
 | The Dowager Lady Kerhill | Isabel O'Madigan |
+| The Indian Dancer | Aysa Kass |
 | The Indian Dancer | Aysa Kaz |
 | The Medicine Man of the Utes | John Mealey |
 | The Sun Watcher | Ralph Moana |
+| Thunder Face; Chorus | Michael Evans |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1097,10 +1189,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Rudolf Friml |
+| Music Orchestrations | Joseph Majer |
+| Musical Director | Anton Heindl |
 | composer | Rudolf Friml |
 | lyricist | William H Post |
 | musical director | Anton Heindl |
@@ -1110,6 +1209,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Busby Berkeley |
+| Director | Olga Treskoff, Russell Janney |
+| Staging | Richard Boleslavsky |
 | choreographer | Busby Berkeley |
 | director | Olga Treskoff |
 | director (staging) | Richard Boleslavsky |
@@ -1118,6 +1220,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Reynolds |
+| Lighting Design | Ray Barnet |
+| Scenic Design | James Reynolds |
 | lighting designer | Ray Barnet |
 | scenic designer | James Reynolds |
 
@@ -1125,6 +1230,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Russell Janney |
 | producer | Russell Janney |
 
 ## Stage Crew
@@ -1137,7 +1243,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Brian Hooker, William H Post |
+| Lyrics | Brian Hooker, William H Post |
+| Source Material (from "The Squaw Man") | Edwin Milton Royle |
 
 ## Box Office
 

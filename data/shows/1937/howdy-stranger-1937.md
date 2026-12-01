@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-01-14"
-  closing: null
+  closing: "1937-03-01"
 counts:
   previews: null
   performances: 77
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1937-01-14"
-      end: null
+      end: "1937-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "From the Beacon"
+      performer: "Rudolf Brooks"
+      person_id: "96773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pa Hardy"
+      performer: "Royal C. Stout"
+      person_id: "pbp-royalcstout"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,8 +241,16 @@ people:
       role: "director (staging)"
       name: "Carl Hunt"
       person_id: "14301"
+    - department: "direction"
+      role: "Staging"
+      name: "Carl Hunt"
+      person_id: "14301"
     - department: "design"
       role: "scenic designer"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "Scenic Design"
       name: "Karl O Amend"
       person_id: "61923"
   producers:
@@ -238,6 +260,12 @@ people:
     - role: "producer"
       name: "Theodore J Hammerstein"
       person_id: "104151"
+    - role: "Producer"
+      name: "Theodore Hammerstein"
+      person_id: "104142"
+    - role: "Producer"
+      name: "Denis Du-For"
+      person_id: "pbp-denisdufor"
   crew: []
   orchestra: []
   replacements: []
@@ -274,7 +302,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -304,12 +331,13 @@ sources:
 | --- | --- |
 | Opened | 1937-01-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-03-01 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -325,6 +353,7 @@ No pre-Broadway engagement recorded.
 | Camera Man | Al Waldron |
 | Elly Jordan | Frank Parker |
 | From The Beacon | Rudolf Brooks |
+| From the Beacon | Rudolf Brooks |
 | From The Chronicle | Peter Van Buren |
 | From The Star | Arthur Uttry |
 | From The Transcript | Joseph Kleema |
@@ -340,6 +369,7 @@ No pre-Broadway engagement recorded.
 | Mr. Jordan | Hans Robert |
 | Mrs. Jordan | Catherine Proctor |
 | Pa Hardy | C. Stout |
+| Pa Hardy | Royal C. Stout |
 | Panthia | Tonia Lawton |
 | Pat Dunn | Russ Brown |
 | Professor Landis | Walter Scott Weeks |
@@ -353,6 +383,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -361,18 +395,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Carl Hunt |
 | director (staging) | Carl Hunt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Karl O Amend |
 | scenic designer | Karl O Amend |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Denis Du-For, Theodore Hammerstein |
 | producer | Theodore J Hammerstein |
 | producer (in association with) | Robert Goldstein |
 
@@ -388,6 +425,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Louis Pelletier, Jr., Robert Sloane |
 | playwright | Robert Sloane |
 
 ## Box Office
@@ -408,7 +446,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

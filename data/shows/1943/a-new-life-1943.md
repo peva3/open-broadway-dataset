@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Samuel Cleghorne"
+      performer: "Walter Greaza"
+      person_id: "109081"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -203,10 +210,21 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew: []
   orchestra: []
   replacements: []
@@ -272,6 +290,7 @@ sources:
 | --- | --- |
 | Opened | 1943-09-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-11-13 |
 | Performances | 70 |
 | Intermissions | 0 |
@@ -308,6 +327,7 @@ No pre-Broadway engagement recorded.
 | Mollie Kleinberger | Dora Weissman |
 | Olive Rapallo | Ann Thomas |
 | Ruth Emery | Helen Kingstead |
+| Samuel Cleghorne | Walter Greaza |
 | Samuel Cleghorne | Walter N Greaza |
 | Theodore Emery | Sanford McCauley |
 
@@ -316,6 +336,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -329,6 +353,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Scenic Design | Howard Bay |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Howard Bay |
 
@@ -336,6 +362,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Playwrights' Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -350,6 +377,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Rice |
 | playwright | Elmer Rice |
 
 ## Box Office

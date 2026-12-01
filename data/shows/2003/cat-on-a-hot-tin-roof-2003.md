@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-10-09"
   opening: "2003-11-02"
   closing: "2004-03-07"
 counts:
-  previews: null
+  previews: 28
   performances: 145
   intermissions: 1
 runtime_minutes: null
@@ -156,12 +156,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Margaret"
+      performer: "Ashley Judd"
+      person_id: "7481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelly McAndrew"
+      person_id: "63095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly"
+      performer: "Muireann Phelan"
+      person_id: "pbp-muireannphelan"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Brick; Gooper; Rev. Tooker"
+      performer: "Ted Koch"
+      person_id: "103232"
+      covers: null
+      start: null
+      end: null
+    - character: "Mae; Margaret"
+      performer: "Kelly McAndrew"
+      person_id: "63095"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Daddy"
+      performer: "Edwin C Owens"
+      person_id: "28450"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Mama"
+      performer: "Jo Twiss"
+      person_id: "55786"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Baugh"
+      performer: "Patrick Collins"
+      person_id: "87160"
+      covers: null
+      start: null
+      end: null
+    - character: "Lacey"
+      performer: "Starla Benford"
+      person_id: "100997"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Neil McArthur"
+      person_id: "84145"
+    - department: "music"
+      role: "Composer"
       name: "Neil McArthur"
       person_id: "84145"
     - department: "direction"
@@ -176,6 +237,10 @@ people:
       role: "fight director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Anthony Page"
+      person_id: "6228"
     - department: "design"
       role: "sound designer"
       name: "Christopher Cronin"
@@ -208,11 +273,42 @@ people:
       role: "assistant to the sound designer"
       name: "William Lewis"
       person_id: "111072"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Harrison"
+      person_id: "47427"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Robert Halliday"
+      person_id: "94201"
   producers:
     - role: "producer (by special arrangement)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Bill Kenwright"
+      person_id: "11177"
+    - role: "Producer"
       name: "Bill Kenwright"
       person_id: "11177"
   crew:
@@ -222,6 +318,15 @@ people:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Production Manager"
+      name: "David Stothard"
+      person_id: "pbp-davidstothard"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Stage Manager"
+      name: "Allison Sommers"
+      person_id: "3884"
   orchestra: []
   replacements: []
 box_office:
@@ -377,11 +482,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -421,7 +523,8 @@ Williams made substantial excisions and alterations to the play for a revival in
 | Field | Value |
 | --- | --- |
 | Opened | 2003-11-02 |
-| Previewed from | — |
+| Previewed from | 2003-10-09 |
+| Previews | 28 |
 | Closed | 2004-03-07 |
 | Performances | 145 |
 | Intermissions | 1 |
@@ -450,28 +553,44 @@ No pre-Broadway engagement recorded.
 | Mae | Amy Hohn |
 | Mae | Kelly McAndrew |
 | Maggie | Ashley Judd |
+| Margaret | Ashley Judd |
 | Nursemaid | Jo Twiss |
 | Polly | Murieann Phelan |
+| Polly | Muireann Phelan |
 | Rev. Tooker | Patrick Collins |
 | Sonny | Zachary Ross |
 | Trixie | Pamela Jane Henning |
+| Unnamed role | Kelly McAndrew |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Big Daddy | Edwin C Owens | Understudy/Swing |
+| Big Mama | Jo Twiss | Understudy/Swing |
+| Brick; Gooper; Rev. Tooker | Ted Koch | Understudy/Swing |
+| Dr. Baugh | Patrick Collins | Understudy/Swing |
+| Lacey | Starla Benford | Understudy/Swing |
+| Mae; Margaret | Kelly McAndrew | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Neil McArthur |
 | composer (incidental music) | Neil McArthur |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Anthony Page |
 | assistant to the director | Kahan James |
 | director | Anthony Page |
 | fight director | Rick Sordelet |
@@ -480,6 +599,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | MaryAnn D Smith |
+| Associate Lighting Designer | Robert Halliday |
+| Associate Scenic Designer | Michael Brown |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Howard Harrison |
+| Sound Design | Christopher Cronin |
+| Wig Design | Tom Watson |
 | assistant costume designer | Wade Laboissonniere |
 | assistant to the sound designer | William Lewis |
 | associate costume designer | MaryAnn D Smith |
@@ -493,6 +619,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Bonnie Grisan, Pat McCorkle |
+| Company Manager | Eric Muratalla |
+| General Manager | Lisa M Poyer, Robert Cole |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Marketing | HHC Marketing |
+| Press Representative | Barbara Carroll, Philip Rinaldi |
+| Producer | Bill Kenwright |
 | advertising | Jon Bierman |
 | casting | Pat McCorkle |
 | company manager | G Eric Muratalla |
@@ -505,6 +639,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | David Stothard |
+| Production Stage Manager | Susie Cordon |
+| Stage Manager | Allison Sommers |
 | production stage manager | Susie Cordon |
 | stage manager | Allison Sommers |
 
@@ -516,6 +653,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Direction | Rick Sordelet |
+| Photographer | Joan Marcus |
+| Presented through special arrangement with | The University of the South, Sewanee, Tennessee |
+| Set Design | Maria Björnson |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan |
+| Vocal Coach | Charlotte Fleck |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 | poster photo | Jean Marie Guyaux |
 | production photographer | Joan Marcus |
@@ -565,13 +709,9 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

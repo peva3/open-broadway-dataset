@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1993-04-11"
       end: "1993-04-12"
@@ -151,6 +151,14 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "director"
       name: "Barry Brown"
@@ -159,6 +167,18 @@ people:
       role: "choreographer (musical staging)"
       name: "George Martin"
       person_id: "39096"
+    - department: "direction"
+      role: "Director"
+      name: "Barry M Brown"
+      person_id: "8562"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "George Martin"
+      person_id: "39096"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "sound designer"
       name: "Jon Weston"
@@ -171,10 +191,21 @@ people:
       role: "scenic designer"
       name: "Thomas Lynch"
       person_id: "104615"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew: []
   orchestra: []
   replacements: []
@@ -235,7 +266,7 @@ sources:
 
 # Company
 
-*Revival musical · opened 11 April 1993 at the Vivian Beaumont Theatre, New York*
+*Revival musical · opened 11 April 1993 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -247,11 +278,12 @@ Company is a musical with music and lyrics by Stephen Sondheim and book by Georg
 | --- | --- |
 | Opened | 1993-04-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1993-04-12 |
 | Performances | 2 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -284,10 +316,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Jonathan Tunick |
+| Musical Director | John McDaniel |
 | composer | Stephen Sondheim |
 | musical director | John McDaniel |
 | orchestrator | Jonathan Tunick |
@@ -296,6 +334,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Barry M Brown |
+| LCT Artistic Director | Andre Bishop |
+| Musical Staging | George Martin |
 | choreographer (musical staging) | George Martin |
 | director | Barry Brown |
 
@@ -303,6 +344,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Natasha Katz |
+| Sound Design | Jon Weston |
 | lighting designer | Natasha Katz |
 | scenic designer | Thomas Lynch |
 | sound designer | Jon Weston |
@@ -311,6 +354,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Executive Producer | Bernard Gersten |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -325,6 +369,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "My Favorite Year" set courtesy of | Thomas Lynch |
+| Book | George Furth |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Presenter | Barry M Brown, Broadway Cares / Equity Fights AIDS, New York Magazine |
+| Produced in Association with | Lincoln Center Theater |
 | bookwriter | George Furth |
 | presenter | New York Magazine |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

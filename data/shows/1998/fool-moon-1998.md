@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-11-17"
   opening: "1998-11-23"
   closing: "1999-01-03"
 counts:
-  previews: null
+  previews: 7
   performances: 49
   intermissions: 1
 runtime_minutes: null
@@ -51,6 +51,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The Red Clay Ramblers"
+      person_id: "pbp-theredclayramblers"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -71,6 +78,30 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Kellard"
+      person_id: "11175"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Nancy Schertler"
+      person_id: "83587"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Steven L Shelley"
+      person_id: "101670"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Terry Roberson"
+      person_id: "pbp-terryroberson"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jack Babin"
+      person_id: "pbp-jackbabin"
   producers:
     - role: "producer"
       name: "James B Freydberg"
@@ -78,11 +109,55 @@ people:
     - role: "associate producer"
       name: "Sammi Rose Cannold"
       person_id: "98267"
+    - role: "Producer"
+      name: "James B Freydberg"
+      person_id: "51173"
+    - role: "Producer"
+      name: "Jeffrey Ash"
+      person_id: "pbp-jeffreyash"
+    - role: "Producer"
+      name: "Dori Berinstein"
+      person_id: "pbp-doriberinstein"
+    - role: "Producer"
+      name: "CTM Productions"
+      person_id: "pbp-ctmproductions"
+    - role: "Associate Producer"
+      name: "Sammi Cannold"
+      person_id: "98266"
   crew:
     - role: "stage manager"
       name: "Julie Baldauff"
       person_id: "61136"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - role: "Stage Manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
+    - role: "Assistant Stage Manager"
+      name: "Elizabeth Valsing"
+      person_id: "pbp-elizabethvalsing"
+  orchestra:
+    - instrument: "Banjo, Flute, Oboe, Tin Whistle, Keyboard"
+      performer: "Mark Roberts"
+      person_id: "74775"
+      chair: null
+    - instrument: "Bass, Trumpet, Mandolin, Tin Whistle, Concertina"
+      performer: "Jack Herrick"
+      person_id: "pbp-jackherrick"
+      chair: null
+    - instrument: "Drums, Ukulele"
+      performer: "Rob Ladd"
+      person_id: "pbp-robladd"
+      chair: null
+    - instrument: "Fiddle, Harmonica"
+      performer: "Clay Buckner"
+      person_id: "pbp-claybuckner"
+      chair: null
+    - instrument: "Piano, Accordion, Trombone, Ukulele, Tuba, Guitar"
+      performer: "Chris Frank"
+      person_id: "pbp-chrisfrank"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -150,9 +225,7 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -196,7 +269,8 @@ Fool Moon, a 2008 album by Anslom Nakikus
 | Field | Value |
 | --- | --- |
 | Opened | 1998-11-23 |
-| Previewed from | — |
+| Previewed from | 1998-11-17 |
+| Previews | 7 |
 | Closed | 1999-01-03 |
 | Performances | 49 |
 | Intermissions | 1 |
@@ -215,12 +289,17 @@ No pre-Broadway engagement recorded.
 | Performer | Bill Irwin |
 | Performer | David Shiner |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | The Red Clay Ramblers |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -234,6 +313,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Terry Roberson |
+| Assistant Sound Design | Jack Babin |
+| Associate Lighting Design | Steven L Shelley |
+| Costume Design | Bill Kellard |
+| Lighting Design | Nancy Schertler |
+| Sound Design | Thomas Morse |
 | costume designer | Bill Kellard |
 | lighting designer | Nancy Schertler |
 | scenic designer | Douglas Stein |
@@ -243,6 +328,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | Sammi Cannold |
+| Company Manager | Nick Kaledin |
+| General Manager | Fremont Associates, Robert Cole, Steven Chaikelson |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Cindy Valk, Colleen Hughes, Jackie Green, Matt Polk |
+| Producer | CTM Productions, Dori Berinstein, James B Freydberg, Jeffrey Ash |
 | advertising | Grey Entertainment & Media |
 | associate producer | Sammi Rose Cannold |
 | company manager | Nick Kaledin |
@@ -254,16 +346,32 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Elizabeth Valsing |
+| Production Stage Manager | Nancy Harrington |
+| Stage Manager | Julie Baldauff |
 | stage manager | Julie Baldauff |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Banjo, Flute, Oboe, Tin Whistle, Keyboard | Mark Roberts |
+| Bass, Trumpet, Mandolin, Tin Whistle, Concertina | Jack Herrick |
+| Drums, Ukulele | Rob Ladd |
+| Fiddle, Harmonica | Clay Buckner |
+| Piano, Accordion, Trombone, Ukulele, Tuba, Guitar | Chris Frank |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Creator | Bill Irwin, David Shiner |
+| Flying Effects | Flying by Foy |
+| Photographer | Joan Marcus |
+| Producing Associate | Nancy Harrington |
+| Production Coordinator | Doug MacArthur |
+| Set Design | Douglas Stein |
+| Technical Supervision | Unitech II, Corp |
 | production associate | Nancy Harrington |
 | production coordinator | Doug MacArthur |
 | technical supervisor | Unitech |
@@ -300,9 +408,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

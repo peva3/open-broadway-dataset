@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-11-12"
-  closing: null
+  closing: "1934-12-15"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1934-11-12"
-      end: null
+      end: "1934-12-15"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Bargain; A Voice; Corporal Stoddart"
+      performer: "PJ Carolan"
+      person_id: "86509"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,6 +136,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Abbey Theatre of Dublin"
+      person_id: "pbp-theabbeytheatreofdublin"
   crew: []
   orchestra: []
   replacements: []
@@ -164,7 +174,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -203,12 +212,13 @@ It is the third play of O'Casey's well-known "Dublin Trilogy" – the other two 
 | --- | --- |
 | Opened | 1934-11-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-12-15 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -219,6 +229,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Bargain | PJ Carolan |
+| A Bargain; A Voice; Corporal Stoddart | PJ Carolan |
 | Bessie Burgess | Maureen Delany |
 | Capt. Brennan | Denis O'Dea |
 | Fluther Good | Barry Fitzgerald |
@@ -238,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,6 +269,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Abbey Theatre of Dublin |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -268,6 +284,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | Elbert A Wickes |
+| Writer | Sean O'Casey |
 | playwright | Sean O'Casey |
 | presenter | Elbert A Wickes |
 
@@ -289,7 +307,6 @@ The first two acts take place in November 1915, looking forward to the liberatio
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

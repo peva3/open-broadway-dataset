@@ -185,6 +185,10 @@ people:
       role: "director"
       name: "Lester Vail"
       person_id: "66875"
+    - department: "direction"
+      role: "Director"
+      name: "Lester Vail"
+      person_id: "66875"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -193,8 +197,23 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
   producers:
     - role: "producer"
+      name: "Edward Gross"
+      person_id: "27932"
+    - role: "Producer"
       name: "Edward Gross"
       person_id: "27932"
   crew: []
@@ -269,6 +288,7 @@ Chicken Every Sunday is a 1949 American comedy film directed by George Seaton. T
 | --- | --- |
 | Opened | 1944-04-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-01-06 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -312,6 +332,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -320,12 +344,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lester Vail |
 | director | Lester Vail |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Howard Bay |
 
@@ -333,6 +361,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward Gross |
 | producer | Edward Gross |
 
 ## Stage Crew
@@ -347,6 +376,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Rosemary Taylor |
+| Writer | Julius J Epstein, Philip G. Epstein |
 | playwright | Julius J Epstein |
 
 ## Box Office

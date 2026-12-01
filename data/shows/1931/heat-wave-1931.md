@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-02-17"
-  closing: null
+  closing: "1931-03-01"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1931-02-17"
-      end: null
+      end: "1931-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "George March"
+      performer: "Henry Daniell"
+      person_id: "46073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bahadur"
+      performer: "WW Sinigh"
+      person_id: "108745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Club Servant"
+      performer: "K Andre Fernando"
+      person_id: "61640"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,10 +164,17 @@ people:
       role: "director"
       name: "Stanley Bell"
       person_id: "100844"
+    - department: "direction"
+      role: "Director"
+      name: "Stanley Bell"
+      person_id: "100844"
   producers:
     - role: "producer"
       name: "Ltd. Stratford Productions"
       person_id: "101793"
+    - role: "Producer"
+      name: "Stratford Productions, Ltd."
+      person_id: "pbp-stratfordproductionsltd"
   crew: []
   orchestra: []
   replacements: []
@@ -183,7 +211,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +240,13 @@ sources:
 | --- | --- |
 | Opened | 1931-02-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-03-01 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -229,13 +257,16 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bahadur | W Wana Singh |
+| Bahadur | WW Sinigh |
 | Club Servant | Fred K Chandrasakara |
+| Club Servant | K Andre Fernando |
 | Club Servant | KA Fernando |
 | Dawltry's Boy | William Cooray |
 | Dr. Muir | Lionel Pape |
 | Duckworth | Arthur Stenning |
 | Everard | Frank Henderson |
 | George March | Henry Daniel |
+| George March | Henry Daniell |
 | Hugh Dawltry | Basil Rathbone |
 | Irene March | Betty Lawford |
 | James Weysmith | Hugh Buckler |
@@ -250,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stanley Bell |
 | director | Stanley Bell |
 
 ## Design
@@ -268,6 +304,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Stratford Productions, Ltd. |
 | producer | Ltd. Stratford Productions |
 
 ## Stage Crew
@@ -282,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Roland Pertwee |
 | playwright | Roland Pertwee |
 
 ## Box Office
@@ -302,7 +340,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

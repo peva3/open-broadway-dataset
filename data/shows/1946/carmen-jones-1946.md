@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1946-04-07"
-  closing: null
+  closing: "1946-05-04"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1946-04-07"
-      end: null
+      end: "1946-05-04"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sally; Sally"
+      performer: "Sibol Cain"
+      person_id: "100014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Higgins; Sergeant Brown"
+      performer: "Jack Carr"
+      person_id: "50127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Morrell; Soldier"
+      performer: "Robert Clarke"
+      person_id: "93885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dink"
+      performer: "Ford Lee \"Buck\" Washington"
+      person_id: "pbp-fordleebuckwashington"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Card Player; Miss Higgins"
+      performer: "Fredye Marshall"
+      person_id: "37131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Frankie"
+      performer: "Theresa Merritt"
+      person_id: "104254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rum"
+      performer: "John William \"Bubbles\" Sublett"
+      person_id: "pbp-johnwilliambubblessublett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bullett Head; Foreman; Soldier"
+      performer: "George Willis"
+      person_id: "39615"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -274,6 +330,18 @@ people:
       role: "choral director"
       name: "\"iii\" Robert Shaw"
       person_id: "94805"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Mordecai"
+      person_id: "22078"
+    - department: "music"
+      role: "Choral Director"
+      name: "Robert Shaw"
+      person_id: "94803"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "choreographer"
       name: "Eugene Loring"
@@ -282,6 +350,18 @@ people:
       role: "director (staging)"
       name: "Hassard Short"
       person_id: "44615"
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Libretto Director"
+      name: "Charles Friedman"
+      person_id: "16313"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Eugene Loring"
+      person_id: "32387"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -290,7 +370,18 @@ people:
       role: "costume designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+  producers:
+    - role: "Producer"
+      name: "Billy Rose"
+      person_id: "pbp-billyrose"
   crew: []
   orchestra: []
   replacements: []
@@ -326,7 +417,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -368,12 +458,13 @@ In 2018, it was revived off-Broadway at the Classic Stage …
 | --- | --- |
 | Opened | 1946-04-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1946-05-04 |
 | Performances | 32 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -386,16 +477,20 @@ No pre-Broadway engagement recorded.
 | Bartender | Andrew Taylor |
 | Boy | Bill O'Neil |
 | Bullett Head | George Willis |
+| Bullett Head; Foreman; Soldier | George Willis |
 | Card Player | Doris Brown |
 | Card Player | Fredye Marshall |
+| Card Player; Miss Higgins | Fredye Marshall |
 | Carmen | Urylee Leonardos |
 | Carmen | Muriel Smith |
 | Cindy Lou | Coreania Hayman |
 | Cindy Lou | Elton J Warren |
+| Corporal Morrell; Soldier | Robert Clarke |
 | Dancing Boxer | Randolph Sawyer |
 | Dancing Boxer | Sheldon B Hoskins |
 | Dancing Girl | Audrey Vanterpool |
 | Dink | Ford L Buck |
+| Dink | Ford Lee "Buck" Washington |
 | Drummer | Oliver Coleman |
 | Frankie | Theresa Merritt |
 | Girl | Erona Harris |
@@ -403,11 +498,15 @@ No pre-Broadway engagement recorded.
 | Joe | LeVern Hutcherson |
 | Joe | Napoleon Reed |
 | Mr. Higgins | Jack Carr |
+| Mr. Higgins; Sergeant Brown | Jack Carr |
 | Myrt | Ruth Crumpton |
+| Performer; Frankie | Theresa Merritt |
 | Photographer | Harold Taylor |
 | Poncho | Frank Palmer |
 | Rum | John W Bubbles |
+| Rum | John William "Bubbles" Sublett |
 | Sally | Sibol Cain |
+| Sally; Sally | Sibol Cain |
 | Soldier | Elijah Hodges |
 | Soldier | Randall Steplight |
 | Soldier | Robert Clarke |
@@ -422,10 +521,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Robert Shaw |
+| Music Orchestration | Robert Russell Bennett |
+| Musical Director | David Mordecai |
 | choral director | "iii" Robert Shaw |
 | lyricist | Oscar Hammerstein II |
 | musical director | David Mordecai |
@@ -435,6 +541,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Eugene Loring |
+| Libretto Director | Charles Friedman |
+| Staging | Hassard Short |
 | choreographer | Eugene Loring |
 | director (staging) | Hassard Short |
 
@@ -442,12 +551,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Scenic Design | Howard Bay |
 | costume designer | Raoul Pène+Du+Bois |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Billy Rose |
 
 ## Stage Crew
 
@@ -461,6 +574,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Henri Meilhac, Ludovic Halévy |
+| Based on "Carmen" | Prosper Merimee |
+| Libretto | Oscar Hammerstein II |
+| Music | Georges Bizet |
 | source material (based on novel) | Prosper Merimee |
 | source material (based on opera) | Henri Meilhac |
 
@@ -490,7 +607,6 @@ Cindy Lou comes to look for Joe, but he is still in love with Carmen and spurns 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

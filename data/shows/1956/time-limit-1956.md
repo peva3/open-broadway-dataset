@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1956-01-24"
       end: "1956-05-12"
@@ -163,12 +163,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Chao Li"
+      person_id: "15816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "WAC Corporal Jean Evans"
+      performer: "Allyn Ann McLerie"
+      person_id: "3894"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Windsor Lewis"
+      person_id: "111919"
+    - department: "direction"
+      role: "Staging"
       name: "Windsor Lewis"
       person_id: "111919"
     - department: "design"
@@ -179,10 +197,25 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Karl Nielsen"
@@ -190,8 +223,18 @@ people:
     - role: "assistant stage manager"
       name: "Robert Livingston"
       person_id: "94432"
+    - role: "Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Assistant Stage Manager"
+      name: "Robert Livingston"
+      person_id: "94432"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Clark Winters"
+      person_id: "pbp-clarkwinters"
+      character: "Capt. Gus Jablonski"
 box_office:
   source: null
   first_week: null
@@ -245,7 +288,7 @@ sources:
 
 # Time Limit!
 
-*Original play · opened 24 January 1956 at the Booth Theatre (Broadway), New York*
+*Original play · opened 24 January 1956 at the Booth Theatre, New York*
 
 ## Run
 
@@ -253,11 +296,12 @@ sources:
 | --- | --- |
 | Opened | 1956-01-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-05-12 |
 | Performances | 127 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -281,11 +325,13 @@ No pre-Broadway engagement recorded.
 | Maj. General Joseph Connors | Harvey Stephens |
 | Major Harry Cargill | Richard Kiley |
 | Mrs. Mary Cargill | Patricia Benoit |
+| Performer | Chao Li |
 | Prisoner of War | John Horrigan |
 | Prisoner of War | Paul Carr |
 | Prisoner of War | Robert Dowdell |
 | Sentry | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | T/Sgt. Charles Baker | Frank Aletter |
+| WAC Corporal Jean Evans | Allyn Ann McLerie |
 | WAC Corporal Jean Evans | Allyn McLerie |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -293,6 +339,12 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Capt. Gus Jablonski | Clark Winters | Replacement Performer |
 
 ## Music
 
@@ -302,12 +354,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Windsor Lewis |
 | director (staging) | Windsor Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Noel Taylor |
 | scenic designer | Ralph Alswang |
 
@@ -315,6 +371,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Representative | Ruth Frankenstein |
+| General Manager | Peter Davis |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | The Theatre Guild |
 | general manager | Peter Davis |
 | press representative | Irvin Dorfman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -323,6 +383,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Livingston |
+| Stage Manager | Karl Nielsen |
 | assistant stage manager | Robert Livingston |
 | stage manager | Karl Nielsen |
 
@@ -334,6 +396,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henry Denker, Ralph Berkey |
 | playwright | Henry Denker |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-10-06"
-  closing: null
+  closing: "1931-12-01"
 counts:
   previews: null
   performances: 67
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1931-10-06"
-      end: null
+      end: "1931-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -87,7 +87,14 @@ people:
       role: "director (staging)"
       name: "Carol Sax"
       person_id: "14819"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Carol Sax"
+      person_id: "14819"
+  producers:
+    - role: "Producer"
+      name: "Carol Sax"
+      person_id: "14819"
   crew: []
   orchestra: []
   replacements: []
@@ -124,7 +131,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -154,12 +160,13 @@ sources:
 | --- | --- |
 | Opened | 1931-10-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-12-01 |
 | Performances | 67 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -183,6 +190,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -191,6 +202,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Carol Sax |
 | director (staging) | Carol Sax |
 
 ## Design
@@ -199,7 +211,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Carol Sax |
 
 ## Stage Crew
 
@@ -213,6 +227,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Wilmurt |
 | playwright | Arthur Wilmurt |
 
 ## Box Office
@@ -233,7 +248,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

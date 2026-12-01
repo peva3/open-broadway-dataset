@@ -9,24 +9,24 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-07-08"
   opening: "2005-07-17"
   closing: "2005-07-23"
 counts:
-  previews: null
+  previews: 10
   performances: 9
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "2005-07-17"
+      end: "2005-07-23"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Princess of Wales Theatre"
-        city: "Toronto"
-        start: "2005-07-17"
-        end: "2005-07-23"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -57,10 +57,22 @@ people:
       role: "composer/lyricist (original)"
       name: "Mitzie Welch"
       person_id: "81244"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Doug Walter"
+      person_id: "25622"
     - department: "direction"
       role: "director"
       name: "Mitzie Welch"
       person_id: "81244"
+    - department: "direction"
+      role: "Director"
+      name: "Mitzie Welch"
+      person_id: "81244"
+    - department: "direction"
+      role: "Director"
+      name: "Ken Welch"
+      person_id: "63247"
     - department: "design"
       role: "hair designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -69,14 +81,40 @@ people:
       role: "sound designer"
       name: "Robert Ludwig"
       person_id: "94459"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Roger Ball"
+      person_id: "95348"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Ball"
+      person_id: "95348"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Ludwig"
+      person_id: "94459"
+    - department: "design"
+      role: "Hair Design"
+      name: "Mooney"
+      person_id: "pbp-mooney"
+    - department: "design"
+      role: "Assistant Lighting Designer/Programmer"
+      name: "Bennett Horowitz"
+      person_id: "pbp-bennetthorowitz"
   producers:
     - role: "producer"
+      name: "Alan Hamel"
+      person_id: "1835"
+    - role: "Producer"
       name: "Alan Hamel"
       person_id: "1835"
   crew:
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "Production Stage Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
   orchestra: []
   replacements: []
 box_office:
@@ -123,19 +161,15 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -151,28 +185,25 @@ sources:
 
 # The Blonde in the Thunderbird
 
-*Original play · opened 17 July 2005 at the Princess of Wales Theatre, Toronto*
+*Original play · opened 17 July 2005 at the Brooks Atkinson Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2005-07-17 |
-| Previewed from | — |
+| Previewed from | 2005-07-08 |
+| Previews | 10 |
 | Closed | 2005-07-23 |
 | Performances | 9 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Princess of Wales Theatre | Toronto | 2005-07-17 | 2005-07-23 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -186,10 +217,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestrations | Doug Walter |
 | composer | Ken Welch |
 | composer/lyricist (original) | Mitzie Welch |
 | lyricist | Ken Welch |
@@ -199,12 +235,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ken Welch, Mitzie Welch |
 | director | Mitzie Welch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer/Programmer | Bennett Horowitz |
+| Hair Design | Mooney |
+| Lighting Design | Roger Ball |
+| Scenic Design | Roger Ball |
+| Sound Design | Robert Ludwig |
 | hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | sound designer | Robert Ludwig |
 
@@ -212,6 +254,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Apprentice Company Manager | David Van+Zyll+de+Jong |
+| General Manager | Peter Bogyo |
+| General Press Representative | The Publicity Office |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
+| Producer | Alan Hamel |
 | advertising | Inc. Serino Coyne |
 | general manager | The Sprecher Organization |
 | press representative | The Publicity Office |
@@ -221,6 +269,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Bennett |
 | production stage manager | "i" Robert Bennett |
 
 ## Orchestra
@@ -231,6 +280,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on <i>Keeping Secrets</i> and <i>After the Fall</i> by | Suzanne Somers |
+| Conception | Suzanne Somers |
+| General Management | Ben Sprecher, The Sprecher Organization |
+| Music Coordinator | John Miller |
+| Music Direction | Doug Walter |
+| Original Music and Lyrics | Ken Welch, Mitzie Welch |
+| Production Photography | Joan Marcus |
+| Production Supervisor | Roger Ball |
+| Technical Supervision | Overlap Productions, Tony Hauser |
+| Writer | Ken Welch, Mitzie Welch |
 | musical coordinator | John Miller |
 | production assistant | Cyrille Blackburn |
 | production photographer | Joan Marcus |
@@ -270,17 +329,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 

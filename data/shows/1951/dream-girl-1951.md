@@ -149,6 +149,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Clark Redfield; Mexican"
+      performer: "Don DeFore"
+      person_id: "23943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur; Other Mexican"
+      performer: "Joseph Dooley"
+      person_id: "59549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luigi; Other Mexican"
+      performer: "Arny Freeman"
+      person_id: "6764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "District Attorney; Headwaiter; Radio Announcer"
+      performer: "William LeMassena"
+      person_id: "111054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. J. Gilmore Percival; George Allerton; Judge; Justice of the Peace Billings; Obstetrician; Theatre Manager"
+      performer: "William A Lee"
+      person_id: "110155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Allerton; Nurse"
+      performer: "Ann Shoemaker"
+      person_id: "5423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Waiter"
+      performer: "J English Smith"
+      person_id: "49401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio; Bert; Doctor"
+      performer: "Donald Symington"
+      person_id: "24385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salarino; Waiter"
+      performer: "Theodore Tenley"
+      person_id: "104204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arabella; Miriam Allerton Lucas"
+      performer: "Marian Winters"
+      person_id: "73256"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,6 +227,10 @@ people:
       role: "director (staging)"
       name: "Morton Da Costa"
       person_id: "81929"
+    - department: "direction"
+      role: "Staging"
+      name: "Morton DaCosta"
+      person_id: "81930"
     - department: "design"
       role: "scenic designer"
       name: "Eldon Elder"
@@ -165,12 +239,26 @@ people:
       role: "costume designer"
       name: "Emeline C Roche"
       person_id: "30543"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "stage manager"
+      name: "Scott Jackson"
+      person_id: "98998"
+    - role: "Stage Manager"
       name: "Scott Jackson"
       person_id: "98998"
   orchestra: []
@@ -244,6 +332,7 @@ Dream Girl was first produced by the Playwrights' Company, of which Rice was a m
 | --- | --- |
 | Opened | 1951-05-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-05-20 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -259,20 +348,30 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Antonio; Bert; Doctor | Donald Symington |
+| Arabella; Miriam Allerton Lucas | Marian Winters |
 | Bert | Donald Symington |
+| Chauffeur; Other Mexican | Joseph Dooley |
 | Claire Blakeley | Mary Welch |
+| Clark Redfield; Mexican | Don DeFore |
+| District Attorney; Headwaiter; Radio Announcer | William LeMassena |
+| Dr. J. Gilmore Percival; George Allerton; Judge; Justice of the Peace Billings; Obstetrician; Theatre Manager | William A Lee |
 | George Allerton | William A Lee |
 | George Hand | Edmon Ryan |
 | Georgina Allerton | Judy Holliday |
 | Headwaiter | William LeMassena |
 | Jim Lucas | Walter Klavun |
 | Lucy Allerton | Ann Shoemaker |
+| Lucy Allerton; Nurse | Ann Shoemaker |
 | Luigi | Arny Freeman |
+| Luigi; Other Mexican | Arny Freeman |
 | Mexican | Don DeFore |
 | Miriam Allerton Lucas | Marian Winters |
 | Miss Delehanty | Adrienne Moore |
 | Other Mexican | Joseph Dooley |
 | Policeman | J English Smith |
+| Policeman; Waiter | J English Smith |
+| Salarino; Waiter | Theodore Tenley |
 | Stout Woman | Sylvia Syms |
 | Usher | Sarah Marshall |
 | Waiter | Theodore Tenley |
@@ -283,6 +382,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -291,12 +394,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Morton DaCosta |
 | director (staging) | Morton Da Costa |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Scenic Design | Eldon Elder |
 | costume designer | Emeline C Roche |
 | scenic designer | Eldon Elder |
 
@@ -304,12 +410,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Scott Jackson |
 | stage manager | Scott Jackson |
 
 ## Orchestra
@@ -320,6 +428,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | William Brooks |
+| Writer | Elmer Rice |
 | playwright | Elmer Rice |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "concert"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1959-09-22"
-  closing: null
+  closing: "1959-10-31"
 counts:
   previews: null
   performances: 42
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Henry Miller's Theatre"
+    - name: "Longacre Theatre"
       city: "New York"
       start: "1959-09-22"
-      end: null
+      end: "1959-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -37,6 +37,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Himself"
+      performer: "Yves Montand"
+      person_id: "112367"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -45,12 +52,57 @@ people:
       role: "director"
       name: "Yves Montand"
       person_id: "112367"
+    - department: "direction"
+      role: "Director"
+      name: "Yves Montand"
+      person_id: "112367"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Yves Montand"
+      person_id: "112367"
   producers:
     - role: "producer"
       name: "Norman Granz"
       person_id: "85410"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Norman Granz"
+      person_id: "85410"
+    - role: "Producer"
+      name: "Jacques Canetti"
+      person_id: "pbp-jacquescanetti"
+  crew:
+    - role: "Stage Manager"
+      name: "John Effrat"
+      person_id: "57372"
+  orchestra:
+    - instrument: "Accordion"
+      performer: "Nick Perito"
+      person_id: "pbp-nickperito"
+      chair: null
+    - instrument: "Bass"
+      performer: "Al Hall"
+      person_id: "pbp-alhall"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Jimmy Guiffre"
+      person_id: "pbp-jimmyguiffre"
+      chair: null
+    - instrument: "Drums"
+      performer: "Charles Persip"
+      person_id: "16830"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jim Hall"
+      person_id: "55484"
+      chair: null
+    - instrument: "Piano"
+      performer: "Bob Castella"
+      person_id: "11957"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bill Byers"
+      person_id: "11063"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -85,11 +137,8 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -107,7 +156,7 @@ sources:
 
 # An Evening With Yves Montand
 
-*Original concert · opened 22 September 1959 at the Henry Miller's Theatre, New York*
+*Original concert · opened 22 September 1959 at the Longacre Theatre, New York*
 
 ## Run
 
@@ -115,12 +164,13 @@ sources:
 | --- | --- |
 | Opened | 1959-09-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1959-10-31 |
 | Performances | 42 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Longacre Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -130,6 +180,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Himself | Yves Montand |
 | Performer | Yves Montand |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -137,6 +188,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -146,26 +201,42 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Yves Montand |
 | director | Yves Montand |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Design | Yves Montand |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| General Press Representative | Martin Shwartz, Richard Maney, Tom Trenkle |
+| Producer | Jacques Canetti, Norman Granz |
 | general manager | Roy A Somlyo |
 | producer | Norman Granz |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | John Effrat |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Accordion | Nick Perito |
+| Bass | Al Hall |
+| Clarinet | Jimmy Guiffre |
+| Drums | Charles Persip |
+| Guitar | Jim Hall |
+| Piano | Bob Castella |
+| Trombone | Bill Byers |
 
 ## Other Credits
 
@@ -189,11 +260,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

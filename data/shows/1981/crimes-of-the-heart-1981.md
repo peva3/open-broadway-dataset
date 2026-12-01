@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-10-23"
   opening: "1981-11-04"
   closing: "1983-02-13"
 counts:
-  previews: null
+  previews: 13
   performances: 535
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,83 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "J Smith Cameron"
+      person_id: "49770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meg MaGrath"
+      performer: "Marybeth Hurt"
+      person_id: "76384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Holly Hunter"
+      person_id: "47150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathy Danzer"
+      person_id: "pbp-kathydanzer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Caryn West"
+      person_id: "15226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jana Robbins"
+      person_id: "52445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tim Choate"
+      person_id: "104929"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Barnette Lloyd; Doc Porter"
+      performer: "Harley Venton"
+      person_id: "43189"
+      covers: null
+      start: null
+      end: null
+    - character: "Babe Botrelle; Chick Boyle"
+      performer: "Susan Greenhill"
+      person_id: "102098"
+      covers: null
+      start: null
+      end: null
+    - character: "Lenny MaGrath; Meg MaGrath"
+      performer: "Caryn West"
+      person_id: "15226"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Melvin Bernhardt"
+      person_id: "78163"
+    - department: "direction"
+      role: "Director"
       name: "Melvin Bernhardt"
       person_id: "78163"
     - department: "design"
@@ -121,6 +192,22 @@ people:
       role: "costume designer"
       name: "Patricia McGourty"
       person_id: "87050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia McGourty"
+      person_id: "87050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "Louis Shapiro"
+      person_id: "69262"
   producers:
     - role: "associate producer"
       name: "Ethel Watt"
@@ -128,6 +215,24 @@ people:
     - role: "producer"
       name: "Martin Richards"
       person_id: "75342"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc."
+      person_id: "pbp-warnertheatreproductionsinc"
+    - role: "Producer"
+      name: "Mary Lea Johnson"
+      person_id: "pbp-maryleajohnson"
+    - role: "Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Producer"
+      name: "Francine LeFrak"
+      person_id: "pbp-francinelefrak"
+    - role: "Associate Producer"
+      name: "Ethel Watt"
+      person_id: "32225"
+    - role: "Producer of the New York Premiere in 1980"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
   crew:
     - role: "assistant stage manager"
       name: "David Caine"
@@ -135,8 +240,22 @@ people:
     - role: "production stage manager"
       name: "James Pentecost"
       person_id: "52023"
+    - role: "Production Stage Manager"
+      name: "James Pentecost"
+      person_id: "52023"
+    - role: "Assistant Stage Manager"
+      name: "David Caine"
+      person_id: "21590"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Richard Cottrell"
+      person_id: "92621"
+      character: "Barnette Lloyd; Doc Porter"
+    - role: "Replacement Performer"
+      name: "Tom Stechschulte"
+      person_id: "105624"
+      character: "Doc Porter"
 box_office:
   source: null
   first_week: null
@@ -182,7 +301,7 @@ awards:
     result: "nominated"
     recipient: "Mary Beth Hurt"
     recipient_type: "person"
-    person_id: "75596"
+    person_id: null
     productions:
       - "Crimes of the Heart"
     production_ids:
@@ -226,11 +345,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -266,7 +382,8 @@ Crimes of the Heart is a play by American playwright Beth Henley. It is set in H
 | Field | Value |
 | --- | --- |
 | Opened | 1981-11-04 |
-| Previewed from | — |
+| Previewed from | 1981-10-23 |
+| Previews | 13 |
 | Closed | 1983-02-13 |
 | Performances | 535 |
 | Intermissions | 0 |
@@ -291,12 +408,30 @@ No pre-Broadway engagement recorded.
 | Lenny MaGrath | Caryn West |
 | Lenny MaGrath | Lizbeth MacKay |
 | Meg MaGrath | Mary Beth Hurt |
+| Meg MaGrath | Marybeth Hurt |
+| Unnamed role | Tim Choate |
+| Unnamed role | Caryn West |
+| Unnamed role | Holly Hunter |
+| Unnamed role | J Smith Cameron |
+| Unnamed role | Jana Robbins |
+| Unnamed role | Kathy Danzer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Babe Botrelle; Chick Boyle | Susan Greenhill | Understudy/Swing |
+| Barnette Lloyd; Doc Porter | Harley Venton | Understudy/Swing |
+| Lenny MaGrath; Meg MaGrath | Caryn West | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barnette Lloyd; Doc Porter | Richard Cottrell | Replacement Performer |
+| Doc Porter | Tom Stechschulte | Replacement Performer |
 
 ## Music
 
@@ -306,12 +441,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melvin Bernhardt |
 | director | Melvin Bernhardt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia McGourty |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Louis Shapiro |
 | costume designer | Patricia McGourty |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -322,6 +462,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Mary Kelley |
+| Associate Producer | Ethel Watt |
+| Casting | Shirley Rich |
+| Company Manager | Sam Pagliaro |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Hunt / Pucci Associates |
+| MTC Casting | Deborah Brown |
+| Producer | Francine LeFrak, Martin Richards, Mary Lea Johnson, Warner Theatre Productions, Inc. |
+| Producer of the New York Premiere in 1980 | Manhattan+Theatre+Club |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Mary Kelley |
 | associate producer | Ethel Watt |
@@ -336,6 +486,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Caine |
+| Production Stage Manager | James Pentecost |
 | assistant stage manager | David Caine |
 | production stage manager | James Pentecost |
 
@@ -347,6 +499,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Managerial Associate | Sam Crothers |
+| Originally Produced in 1979 | Actors Theatre of Louisville |
+| Photographer | Gerry Goodstein, Martha Swope |
+| Production Coordinator | Brent Peek |
+| Special Effects | Chic Silber |
+| Writer | Beth Henley |
 | production coordinator | Brent Peek |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -378,14 +536,12 @@ The tragicomedy relates the story of the three Magrath sisters, Meg, Babe, and L
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-05-26"
   opening: "1978-06-15"
   closing: "1978-08-27"
 counts:
-  previews: null
+  previews: 21
   performances: 85
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1978-06-15"
       end: "1978-08-27"
@@ -233,6 +233,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Helen Hobart"
+      performer: "Jayne Meadows"
+      person_id: "53391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boom Man; Mr. Flick; Norton"
+      performer: "Peter Bosché"
+      person_id: "89035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biographer; Couple #1; Electrician"
+      performer: "Michael Brindisi"
+      person_id: "78492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Coat Check Girl"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Leigh's Chauffer; Reporter; Sullivan; Truckman"
+      performer: "Lance Davis"
+      person_id: "64554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fulton; Miss Fontaine's Chauffer; Painter; Porter"
+      performer: "Bob Harper"
+      person_id: "12019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy; Jolson; Page"
+      performer: "Michael Jeter"
+      person_id: "78815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #2; Miss Leigh's Maid; Script Girl; Woman"
+      performer: "Elizabeth Kemp"
+      person_id: "29638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Cigarette Girl"
+      performer: "Ellen March"
+      person_id: "29967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cameraman; Ernest; Necktie Man"
+      performer: "Keith Perry"
+      person_id: "63011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jolson; Leading Man; Moulton"
+      performer: "Richard Peterson"
+      person_id: "93040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #1; George's Secretary; Miss Fontaine's Maid"
+      performer: "Jill P Rose"
+      person_id: "55401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy; Jolson; Page"
+      performer: "Jim Shankman"
+      person_id: "55555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop; Policeman; Reporter"
+      performer: "Jack Straw"
+      person_id: "50690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #2; Electrician; Photographer"
+      performer: "Eric Uhler"
+      person_id: "31274"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -245,6 +350,14 @@ people:
       role: "director"
       name: "Tom Moore"
       person_id: "105521"
+    - department: "direction"
+      role: "Director"
+      name: "Tom Moore"
+      person_id: "105521"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "costume designer"
       name: "Carol Luiken"
@@ -261,15 +374,40 @@ people:
       role: "hair and wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carol Luiken"
+      person_id: "14772"
+    - department: "design"
+      role: "Lighting Design"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
     - role: "stage manager"
+      name: "Rick Ralston"
+      person_id: "93351"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
       name: "Rick Ralston"
       person_id: "93351"
   orchestra: []
@@ -306,7 +444,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -330,7 +467,7 @@ sources:
 
 # Once in a Lifetime
 
-*Revival play · opened 15 June 1978 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 15 June 1978 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -343,12 +480,13 @@ Hart was a 25-year-old unknown at the time. Kaufman was quite renowned, and it w
 | Field | Value |
 | --- | --- |
 | Opened | 1978-06-15 |
-| Previewed from | — |
+| Previewed from | 1978-05-26 |
+| Previews | 21 |
 | Closed | 1978-08-27 |
 | Performances | 85 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -360,25 +498,40 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bellboy | Michael Jeter |
+| Bellboy; Jolson; Page | Jim Shankman |
+| Bellboy; Jolson; Page | Michael Jeter |
 | Biographer | Michael Brindisi |
+| Biographer; Couple #1; Electrician | Michael Brindisi |
+| Bishop; Policeman; Reporter | Jack Straw |
+| Boom Man; Mr. Flick; Norton | Peter Bosché |
+| Bridesmaid; Cigarette Girl | Ellen March |
+| Bridesmaid; Coat Check Girl | Alma Cuervo |
+| Cameraman; Ernest; Necktie Man | Keith Perry |
 | Cigarette Girl | Ellen March |
 | Coat Check Girl | Alma Cuervo |
+| Couple #1; George's Secretary; Miss Fontaine's Maid | Jill P Rose |
+| Couple #2; Electrician; Photographer | Eric Uhler |
+| Couple #2; Miss Leigh's Maid; Script Girl; Woman | Elizabeth Kemp |
 | Electrician | Eric Uhler |
 | Ernest | Keith Perry |
 | Florabel Leigh | Lee Meredith |
 | Fulton | Bob Harper |
+| Fulton; Miss Fontaine's Chauffer; Painter; Porter | Bob Harper |
 | George Lewis | John Lithgow |
+| Helen Hobart | Jayne Meadows |
 | Helen Hobart | Jayne Meadows Allen |
 | Herman Glogauer | George S Irving |
 | Jerry Hyland | Treat Williams |
 | Jolson | Jim Shankman |
 | Jolson | Richard Peterson |
+| Jolson; Leading Man; Moulton | Richard Peterson |
 | Lawrence Vail | Max Wright |
 | May Daniels | Deborah May |
 | Meterstein | Peter J Saputo |
 | Miss Chasen | Phyllis Somerville |
 | Miss Fontaine's Maid | Jill P Rose |
 | Miss Leigh's Chauffer | Lance Davis |
+| Miss Leigh's Chauffer; Reporter; Sullivan; Truckman | Lance Davis |
 | Miss Leighton | Bella Jarrett |
 | Mrs. Walker | Beverly May |
 | Norton | Peter Bosché |
@@ -395,6 +548,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -403,6 +560,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Public Relations Director | Merle Debuskey |
+| Director | Tom Moore |
 | circle in the square public relations director | Merle Debuskey |
 | director | Tom Moore |
 
@@ -410,6 +569,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carol Luiken |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | F Mitchell Dana |
+| Scenic Design | Karl Eigsti |
 | costume designer | Carol Luiken |
 | hair and wig designer | Paul Huntley |
 | lighting designer | F Mitchell Dana |
@@ -419,6 +582,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
 | advertising | Ash  LeDonne |
 | company manager | William Conn |
 | press representative | David Roggensack |
@@ -428,6 +595,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | Rick Ralston |
 | production stage manager | Randall Brooks |
 | stage manager | Rick Ralston |
 
@@ -439,6 +608,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Writer | George S Kaufman, Moss Hart |
 | playwright | George S Kaufman |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -463,7 +634,6 @@ Dimwitted George becomes a director who shoots the wrong script, forgets to turn
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

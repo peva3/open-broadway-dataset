@@ -251,6 +251,7 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -282,6 +283,7 @@ sources:
 | --- | --- |
 | Opened | 2009-11-19 |
 | Previewed from | 2009-10-22 |
+| Previews | unknown |
 | Closed | 2010-01-10 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -310,6 +312,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -398,6 +404,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

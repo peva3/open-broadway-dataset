@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-10-02"
-  closing: null
+  closing: "1934-06-02"
 counts:
   previews: null
   performances: 289
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1933-10-02"
-      end: null
+      end: "1934-06-02"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Richard Miller"
+      performer: "Elisha Cook"
+      person_id: "29451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid Davis"
+      performer: "Eugene Lockhart"
+      person_id: "32386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Miller"
+      performer: "William Post"
+      person_id: "111328"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,86 +164,42 @@ people:
       role: "director (staging)"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "design"
       role: "scenic designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1998-02-22"
-  last_week: "1998-05-03"
-  weeks: 11
-  total_gross: 1721052
-  total_attendance: 66008
-  total_performances: 54
-  average_ticket: 26.07
-  average_capacity_pct: 73.0
-  best_week: "1998-05-03"
-  best_week_gross: 195458
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1998-02-22"
-      gross: 77935
-      attendance: 3143
-      capacity_pct: 72.96
-      performances: 0
-    - week: "1998-03-01"
-      gross: 142168
-      attendance: 6316
-      capacity_pct: 73.31
-      performances: 0
-    - week: "1998-03-08"
-      gross: 151868
-      attendance: 6858
-      capacity_pct: 80.0
-      performances: 0
-    - week: "1998-03-15"
-      gross: 147657
-      attendance: 6415
-      capacity_pct: 74.45
-      performances: 0
-    - week: "1998-03-22"
-      gross: 159847
-      attendance: 6528
-      capacity_pct: 75.77
-      performances: 6
-    - week: "1998-03-29"
-      gross: 170584
-      attendance: 5871
-      capacity_pct: 68.14
-      performances: 8
-    - week: "1998-04-05"
-      gross: 178928
-      attendance: 6472
-      capacity_pct: 75.12
-      performances: 8
-    - week: "1998-04-12"
-      gross: 130449
-      attendance: 4565
-      capacity_pct: 52.98
-      performances: 8
-    - week: "1998-04-19"
-      gross: 182174
-      attendance: 6319
-      capacity_pct: 73.34
-      performances: 8
-    - week: "1998-04-26"
-      gross: 183984
-      attendance: 6685
-      capacity_pct: 77.59
-      performances: 8
-    - week: "1998-05-03"
-      gross: 195458
-      attendance: 6836
-      capacity_pct: 79.34
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Ah, Wilderness!"
   url: "https://en.wikipedia.org/wiki/Ah%2C_Wilderness%21"
@@ -239,12 +216,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -262,9 +240,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Ah, Wilderness!
@@ -282,12 +257,13 @@ The play was successful in its first Broadway production and the touring product
 | --- | --- |
 | Opened | 1933-10-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-06-02 |
 | Performances | 289 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -297,6 +273,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Arthur Miller | William Post |
 | Arthur Miller | William Post Jr. |
 | Bartender | Donald McClelland |
 | Belle | Ruth Holden |
@@ -307,8 +284,10 @@ No pre-Broadway engagement recorded.
 | Muriel McComber | Ruth Gilbert |
 | Nat Miller | George M Cohan |
 | Norah | Ruth Chorpenning |
+| Richard Miller | Elisha Cook |
 | Richard Miller | Elisha Cook Jr. |
 | Salesman | John Butler |
+| Sid Davis | Eugene Lockhart |
 | Sid Davis | Gene Lockhart |
 | Tommy Miller | Walter Vonnegut Jr. |
 | Wint Selby | John Wynne |
@@ -319,6 +298,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -327,18 +310,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -353,24 +339,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 11 |
-| First report | 1998-02-22 |
-| Last report | 1998-05-03 |
-| Total gross | $1,721,052 |
-| Paid attendance | 66,008 |
-| Reported performances | 54 |
-| Average ticket | $26.07 |
-| Average capacity | 73.0% |
-| Best week | 1998-05-03 · $195,458 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -386,20 +360,19 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ah, Wilderness!](https://en.wikipedia.org/wiki/Ah%2C_Wilderness%21) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

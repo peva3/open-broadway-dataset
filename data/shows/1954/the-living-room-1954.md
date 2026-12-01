@@ -79,12 +79,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marythe daily woman"
+      performer: "Hazel Jones"
+      person_id: "44770"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Hugh Hunt"
+      person_id: "47678"
+    - department: "direction"
+      role: "Staging"
       name: "Hugh Hunt"
       person_id: "47678"
     - department: "design"
@@ -95,10 +106,24 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kathryn B Miller"
+      person_id: "62580"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
       person_id: "40491"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
+      name: "Donald Albery"
+      person_id: "pbp-donaldalbery"
   crew:
     - role: "stage manager"
       name: "Daniel S Broun"
@@ -106,6 +131,12 @@ people:
     - role: "production stage manager"
       name: "Richard Bender"
       person_id: "92513"
+    - role: "Production Stage Manager"
+      name: "Richard Bender"
+      person_id: "92513"
+    - role: "Stage Manager"
+      name: "Daniel Broun"
+      person_id: "20871"
   orchestra: []
   replacements: []
 box_office:
@@ -176,6 +207,7 @@ The Living Room is a 1953 play by Graham Greene.
 | --- | --- |
 | Opened | 1954-11-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-12-04 |
 | Performances | 22 |
 | Intermissions | 0 |
@@ -193,6 +225,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Father James Browne | Walter Fitzgerald |
 | Mary | Hazel Jones |
+| Marythe daily woman | Hazel Jones |
 | Michael Dennis | Michael Goodliffe |
 | Miss Helen Browne | Ann Shoemaker |
 | Miss Teresa Browne | Nora Nicholson |
@@ -205,6 +238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,12 +250,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Hugh Hunt |
 | director (staging) | Hugh Hunt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kathryn B Miller |
+| Scenic Design | Raymond Sovey |
 | costume designer | Kathryn B Miller |
 | scenic designer | Raymond Sovey |
 
@@ -226,12 +266,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Donald Albery, Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Bender |
+| Stage Manager | Daniel Broun |
 | production stage manager | Richard Bender |
 | stage manager | Daniel S Broun |
 
@@ -243,6 +286,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Graham Greene |
 | playwright | Graham Greene |
 
 ## Box Office

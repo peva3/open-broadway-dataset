@@ -58,6 +58,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Inez"
+      performer: "Annabella"
+      person_id: "pbp-annabella"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -66,12 +73,30 @@ people:
       role: "director"
       name: "John Huston"
       person_id: "57775"
+    - department: "direction"
+      role: "Director"
+      name: "John Huston"
+      person_id: "57775"
     - department: "design"
       role: "lighting designer"
       name: "Frederick Kiesler"
       person_id: "36957"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Kiesler"
+      person_id: "36957"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Kiesler"
+      person_id: "36957"
   producers:
     - role: "producer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - role: "Producer"
+      name: "Herman Levin"
+      person_id: "46811"
+    - role: "Producer"
       name: "Oliver Smith"
       person_id: "85993"
   crew: []
@@ -147,6 +172,7 @@ English translations have also been performed under the titles  In Camera, No Wa
 | --- | --- |
 | Opened | 1946-11-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-12-21 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -166,12 +192,17 @@ No pre-Broadway engagement recorded.
 | Cradeau | Claude Dauphin |
 | Estelle | Ruth Ford |
 | Inez | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Inez | Annabella |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -181,18 +212,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Huston |
 | director | John Huston |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frederick Kiesler |
+| Scenic Design | Frederick Kiesler |
 | lighting designer | Frederick Kiesler |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Herman Levin, Oliver Smith |
 | producer | Oliver Smith |
 
 ## Stage Crew
@@ -207,6 +242,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Paul Bowles |
+| Writer | Jean Paul Sartre |
 | playwright | Jean Paul Sartre |
 
 ## Box Office

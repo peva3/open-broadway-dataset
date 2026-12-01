@@ -147,10 +147,21 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Johannes Larsen"
+      person_id: "56706"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Surrey Theatre"
+      person_id: "pbp-thesurreytheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -216,6 +227,7 @@ sources:
 | --- | --- |
 | Opened | 1939-10-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-10-21 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -253,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -265,6 +281,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Scenic Design | Johannes Larsen |
 | costume designer | Lucinda Ballard |
 | scenic designer | Johannes Larsen |
 
@@ -272,6 +290,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Surrey Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -284,7 +303,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Acting Version | Samuel Rosen |
+| Translation | Guilbert Guerney |
+| Writer | Anton Chekhov |
 
 ## Box Office
 

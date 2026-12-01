@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1963-10-03"
       end: "1964-07-25"
@@ -310,7 +310,237 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Marvin Shellhammer"
+      performer: "Fred Gwynne"
+      person_id: "36426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; Dancer"
+      performer: "Diane Ball"
+      person_id: "23339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; Dancer"
+      performer: "Michael Bennett"
+      person_id: "78460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; Dancer"
+      performer: "Elaine Cancilla"
+      person_id: "28854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Hendrika"
+      performer: "Kathy Cody"
+      person_id: "62711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; Dancer"
+      performer: "Patrick Cummings"
+      person_id: "87165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Hendrika's New Mother"
+      performer: "Suzanne France"
+      person_id: "102334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Gimbel; Murphy"
+      performer: "William Griffis"
+      person_id: "110713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Martin Group"
+      performer: "Cliff Hall"
+      person_id: "19036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff; Singer"
+      performer: "Del Horstmann"
+      person_id: "22820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Miss Crookshank"
+      performer: "Reby Howells"
+      person_id: "91921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; Dancer"
+      performer: "Eugene Kelton"
+      person_id: "pbp-eugenekelton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Thomas Mara, Jr."
+      performer: "Ronnie Kroll"
+      person_id: "95864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Scout Leader; Mrs. Finfer; Singer"
+      performer: "Mara Landi"
+      person_id: "71956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Walker"
+      performer: "Valerie Lee"
+      person_id: "106607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Lober"
+      person_id: "22000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Harry Finfer"
+      performer: "Sal Lombardo"
+      person_id: "97831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara; Singer"
+      performer: "Mary Louise"
+      person_id: "76012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mailman; Mayor; Singer"
+      performer: "Hal Norman"
+      person_id: "42921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; Dancer"
+      performer: "Patti Pappathatos"
+      person_id: "87360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "R. H. Macy"
+      performer: "Paul Reed"
+      person_id: "87933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; Dancer"
+      performer: "Sandra Roveta"
+      person_id: "98509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor; Marine; Singer"
+      performer: "Darrell Sandeen"
+      person_id: "21318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Marine"
+      performer: "John Sharpe"
+      person_id: "58541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; Dancer"
+      performer: "Bill Stanton"
+      person_id: "11288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse; Singer"
+      performer: "Leesa Troy"
+      person_id: "65780"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Susan Walker"
+      performer: "Debbie Breen"
+      person_id: "22629"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred Gaily"
+      performer: "Larry Douglas"
+      person_id: "64682"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Martin Group; Mr. Kris Kringle"
+      performer: "William Griffis"
+      person_id: "110713"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Gimbel; Mr. Psawyer"
+      performer: "Del Horstmann"
+      person_id: "22820"
+      covers: null
+      start: null
+      end: null
+    - character: "Marvin Shellhammer; Tammany O'Halloran"
+      performer: "Robert McClure"
+      person_id: "94517"
+      covers: null
+      start: null
+      end: null
+    - character: "R. H. Macy"
+      performer: "Hal Norman"
+      person_id: "42921"
+      covers: null
+      start: null
+      end: null
+    - character: "District Attorney Thomas Mara"
+      performer: "Darrell Sandeen"
+      person_id: "21318"
+      covers: null
+      start: null
+      end: null
+    - character: "Doris Walker"
+      performer: "Leesa Troy"
+      person_id: "65780"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -334,6 +564,22 @@ people:
       role: "dance music arranger"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Musical Director"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Donald Smith"
+      person_id: "24375"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Elliot Lawrence"
+      person_id: "30056"
     - department: "direction"
       role: "choreographer"
       name: "Michael Kidd"
@@ -342,6 +588,18 @@ people:
       role: "director"
       name: "Stuart Ostrow"
       person_id: "101861"
+    - department: "direction"
+      role: "Director"
+      name: "Stuart Ostrow"
+      person_id: "101861"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Director"
+      name: "Norman Jewison"
+      person_id: "pbp-normanjewison"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -362,7 +620,34 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Frank Spencer"
+      person_id: "35974"
+  producers:
+    - role: "Producer"
+      name: "Stuart Ostrow"
+      person_id: "101861"
   crew:
     - role: "stage manager"
       name: "Arthur Rubin"
@@ -370,8 +655,25 @@ people:
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Production Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Stage Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "Stage Manager"
+      name: "Ralph Linn"
+      person_id: "91110"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lisa Kirk"
+      person_id: "68007"
+      character: "Doris Walker"
+    - role: "Replacement Performer"
+      name: "Dom DeLuise"
+      person_id: "23854"
+      character: "Mr. Psawyer"
 box_office:
   source: null
   first_week: null
@@ -401,11 +703,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -428,7 +728,7 @@ sources:
 
 # Here's Love
 
-*Original musical · opened 03 October 1963 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 03 October 1963 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -441,11 +741,12 @@ The musical, much like the film that inspired it, tells the tale of a skeptical 
 | --- | --- |
 | Opened | 1963-10-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-07-25 |
 | Performances | 334 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -457,43 +758,69 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bailiff | Del Horstmann |
+| Bailiff; Singer | Del Horstmann |
 | Child | Terrin Miles |
 | Child | Debbie Breen |
 | Child | Sal Lombardo |
+| Child; Harry Finfer | Sal Lombardo |
+| Child; Hendrika | Kathy Cody |
+| Child; Thomas Mara, Jr. | Ronnie Kroll |
+| Clara; Singer | Mary Louise |
 | Clerk | Bill Stanton |
 | Clerk | Diane Ball |
 | Clerk | Gene Kelton |
 | Clerk | Michael Bennett |
 | Clerk, Dancer | Patrick Cummings |
+| Clerk; Dancer | Bill Stanton |
+| Clerk; Dancer | Diane Ball |
+| Clerk; Dancer | Elaine Cancilla |
+| Clerk; Dancer | Michael Bennett |
+| Clerk; Dancer | Patrick Cummings |
+| Clerk; Dancer | Patti Pappathatos |
+| Clerk; Dancer | Sandra Roveta |
+| Clerk; Dancer | Eugene Kelton |
 | Dancer | Suzanne France |
 | Dancer | William Louther |
 | Dancer | Carolsue Shaer |
+| Dancer | David Lober |
 | Dancer | "ii" David Lober |
 | Dancer | Duane Bodin |
 | Dancer | Elaine Cancilla |
 | Dancer | Baayork Lee |
 | Dancer | Patti Pappathatos |
 | Dancer | Sandra Roveta |
+| Dancer; Hendrika's New Mother | Suzanne France |
+| Dancer; Marine | John Sharpe |
+| Dancer; Miss Crookshank | Reby Howells |
 | District Attorney Thomas Mara | Larry Douglas |
 | Doris Walker | Janis Paige |
 | Fred Gaily | Craig Stevens |
+| Girl Scout Leader; Mrs. Finfer; Singer | Mara Landi |
 | Governor | Darrell Sandeen |
+| Governor; Marine; Singer | Darrell Sandeen |
 | Hendrika | Kathy Cody |
+| Judge Martin Group | Cliff Hall |
 | Mailman | Hal Norman |
+| Mailman; Mayor; Singer | Hal Norman |
 | Marine | John Sharpe |
+| Marvin Shellhammer | Fred Gwynne |
 | Miss Crookshank | Reby Howells |
+| Mr. Gimbel; Murphy | William Griffis |
 | Mr. Kris Kringle | Laurence Naismith |
 | Mr. Psawyer | David Doyle |
 | Nurse | Leesa Troy |
+| Nurse; Singer | Leesa Troy |
 | Performer | Valerie Lee |
 | Performer | William Griffis |
 | Performer | Cliff Hall |
 | Performer | Fred Gwynne |
 | Performer | Paul Reed |
 | Policeman | Bob McClure |
+| R. H. Macy | Paul Reed |
 | Singer | Ceil Delli |
 | Singer | Mara Landi |
 | Singer | Penny Gaston |
+| Susan Walker | Valerie Lee |
 | Tammany O'Halloran | Arthur Rubin |
 | Thomas Mara, Jr. | Ronnie Kroll |
 
@@ -501,12 +828,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| District Attorney Thomas Mara | Darrell Sandeen | Understudy/Swing |
+| Doris Walker | Leesa Troy | Understudy/Swing |
+| Fred Gaily | Larry Douglas | Understudy/Swing |
+| Judge Martin Group; Mr. Kris Kringle | William Griffis | Understudy/Swing |
+| Marvin Shellhammer; Tammany O'Halloran | Robert McClure | Understudy/Swing |
+| Mr. Gimbel; Mr. Psawyer | Del Horstmann | Understudy/Swing |
+| R. H. Macy | Hal Norman | Understudy/Swing |
+| Susan Walker | Debbie Breen | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Doris Walker | Lisa Kirk | Replacement Performer |
+| Mr. Psawyer | Dom DeLuise | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Donald Smith |
+| Music Orchestrations | Don Walker |
+| Musical Director | Elliot Lawrence |
+| Vocal Arrangements | Elliot Lawrence |
 | associate conductor | Donald Smith |
 | dance music arranger | Peter Howard |
 | lyricist | Meredith Willson |
@@ -517,6 +864,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Kidd |
+| Director | Norman Jewison, Stuart Ostrow |
 | choreographer | Michael Kidd |
 | director | Stuart Ostrow |
 
@@ -524,6 +873,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Frank Spencer, Stanley Simmons |
+| Costume Design | Alvin Colt |
+| Hair Design | Ernest Adler |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William and Jean Eckart |
 | assistant costume designer | Frank Spencer |
 | costume designer | Alvin Colt |
 | hair designer | Ernest Adler |
@@ -534,6 +888,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Assistant | Edith Hamlin |
+| General Manager | Joseph Harris |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Harry Nigro |
+| Producer | Stuart Ostrow |
 | general manager | Joseph Harris |
 | general press representative | Harvey B Sabinson |
 | press representative | Harry Nigro |
@@ -542,6 +901,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Terence J. Little |
+| Stage Manager | Arthur Rubin, Ralph Linn |
 | production stage manager | Terence Little |
 | stage manager | Arthur Rubin |
 
@@ -553,6 +914,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional scoring | Elliot Lawrence |
+| Based on "Miracle on 34th Street" | George Seaton, Valentine Davies |
+| Book | Meredith Willson |
+| Dance Arrangements | Peter Howard |
+| Lyrics | Meredith Willson |
+| Music | Meredith Willson |
 | assistant to mr. kidd | John Sharpe |
 | assistant to the eckarts | Richard Casler |
 
@@ -575,14 +942,13 @@ Susan Walker and her mother, Doris, live alone in New York City in the 1960s.  D
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

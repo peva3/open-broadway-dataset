@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1941-01-07"
-  closing: null
+  closing: "1941-01-11"
 counts:
   previews: null
   performances: 7
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1941-01-07"
-      end: null
+      end: "1941-01-11"
       note: null
   pre_broadway:
     flagged: false
@@ -137,8 +137,20 @@ people:
       role: "composer"
       name: "Robert Stolz"
       person_id: "94853"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph Littau"
+      person_id: "59774"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "George Lessner"
+      person_id: "39033"
     - department: "direction"
       role: "director"
+      name: "Barrie O'Daniels"
+      person_id: "8498"
+    - department: "direction"
+      role: "Director"
       name: "Barrie O'Daniels"
       person_id: "8498"
     - department: "design"
@@ -149,10 +161,21 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -189,7 +212,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -211,7 +233,7 @@ sources:
 
 # Night of Love
 
-*Original musical · opened 07 January 1941 at the Hudson Theatre (Broadway), New York*
+*Original musical · opened 07 January 1941 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -219,12 +241,13 @@ sources:
 | --- | --- |
 | Opened | 1941-01-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1941-01-11 |
 | Performances | 7 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -254,10 +277,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | George Lessner |
+| Musical Director | Joseph Littau |
 | composer | Robert Stolz |
 | musical director | Joseph Littau |
 | orchestrator | George Lessner |
@@ -266,12 +295,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Barrie O'Daniels |
 | director | Barrie O'Daniels |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -279,6 +311,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -293,6 +326,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Play | Lili Hatvany |
+| Book | Rowland Leigh |
+| Lyrics | Rowland Leigh |
+| Music | Robert Stolz |
 | bookwriter | Rowland Leigh |
 
 ## Box Office
@@ -313,7 +350,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -1,206 +1,157 @@
 ---
 schema_version: 2
-id: "bway-332123"
+id: "pb-beetlejuice-2022-04-10"
 title: "Beetlejuice"
 slug: "beetlejuice-2019"
 aliases: []
 show_type: "musical"
-production_type: "original"
+production_type: "return engagement"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: "2019-03-28"
+  preview_start: null
   opening: "2019-04-25"
-  closing: "2020-06-06"
+  closing: "2023-01-08"
 counts:
   previews: null
-  performances: 0
-  intermissions: 1
+  performances: 312
+  intermissions: null
 runtime_minutes: null
 venues:
-  broadway:
-    - name: "Winter Garden Theatre (Broadway)"
-      city: "New York"
-      start: "2019-04-25"
-      end: "2020-06-06"
-      note: null
+  broadway: []
   pre_broadway:
-    flagged: false
-    engagements: []
+    flagged: true
+    engagements:
+      - name: "Winter Garden Theatre"
+        city: "London"
+        start: "2019-04-25"
+        end: "2023-01-08"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Abe Goldfarb"
-      person_id: "560"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Charles"
-      performer: "Adam Dannheisser"
-      person_id: "767"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Beetlejuice"
+    - character: "Unnamed role"
       performer: "Alex Brightman"
       person_id: "2461"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Brooke Engen"
-      person_id: "13068"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl Scout"
-      performer: "Dana Steingold"
-      person_id: "20817"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maxie Dean"
-      performer: "Danny Rutigliano"
-      person_id: "21201"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Elliott Mattox"
-      person_id: "30080"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Eric Anthony Johnson"
-      person_id: "31103"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Gilbert L. Bailey II"
-      person_id: "40484"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Juno"
-      performer: "Jill Abramovitz"
-      person_id: "55361"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Johnny Brantley III"
-      person_id: "58910"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Otho"
-      performer: "Kelvin Moon Loh"
-      person_id: "63125"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Barbara"
-      performer: "Kerry Butler"
-      person_id: "63562"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Kim Sava"
-      person_id: "63816"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Delia"
-      performer: "Leslie Kritzer"
-      person_id: "66715"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Mateo Melendez"
-      person_id: "76512"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Natalie Charle Ellis"
-      person_id: "83793"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Presley Ryan"
-      person_id: "90381"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ramone Owens"
-      person_id: "91263"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Adam"
-      performer: "Rob McClure"
-      person_id: "93611"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Ryan Breslin"
-      person_id: "97524"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Sean Montgomery"
-      person_id: "99157"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Lydia"
+    - character: "Unnamed role"
       performer: "Sophia Anne Caruso"
       person_id: "100593"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Ensemble"
+    - character: "Unnamed role"
+      performer: "Kerry Butler"
+      person_id: "63562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rob McClure"
+      person_id: "93611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leslie Kritzer"
+      person_id: "66715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Dannheisser"
+      person_id: "767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jill Abramovitz"
+      person_id: "55361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelvin Moon Loh"
+      person_id: "63125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Rutigliano"
+      person_id: "21201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dana Steingold"
+      person_id: "20817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
       performer: "Tessa Alves"
       person_id: "103602"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Will Blum"
-      person_id: "109925"
+    - character: "Unnamed role"
+      performer: "Gilbert L. Bailey II"
+      person_id: "40484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ryan Breslin"
+      person_id: "97524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elliott Mattox"
+      person_id: "30080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ramone Owens"
+      person_id: "91263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Presley Ryan"
+      person_id: "90381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Josefsberg"
+      person_id: "21896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Morgan Harrison"
+      person_id: "pbd-morganharrison"
       billing: null
       start: null
       end: null
@@ -208,99 +159,23 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative:
-    - department: "music"
-      role: "dance arranger"
-      name: "David Dabbon"
-      person_id: "21654"
-    - department: "music"
-      role: "composer & lyricist"
-      name: "Eddie Perfect"
-      person_id: "26797"
-    - department: "music"
-      role: "music supervision, orchestrations and incidental music"
-      name: "Kris Kukul"
-      person_id: "64116"
-    - department: "direction"
-      role: "director"
-      name: "Alex Timbers"
-      person_id: "2555"
-    - department: "direction"
-      role: "associate director"
-      name: "Catie Davis"
-      person_id: "15531"
-    - department: "direction"
-      role: "choreographer"
-      name: "Connor Gallagher"
-      person_id: "19483"
-    - department: "direction"
-      role: "associate choreographer"
-      name: "Nancy Renee Braun"
-      person_id: "83577"
-    - department: "design"
-      role: "hair & wig designer"
-      name: "Charles G LaPointe"
-      person_id: "16325"
-    - department: "design"
-      role: "scenic designer"
-      name: "David Korins"
-      person_id: "21926"
-    - department: "design"
-      role: "special effects designer"
-      name: "Jeremy Chernick"
-      person_id: "54717"
-    - department: "design"
-      role: "make-up designer"
-      name: "Joe Dulude"
-      person_id: "56304"
-    - department: "design"
-      role: "lighting designer"
-      name: "Kenneth Posner"
-      person_id: "63422"
-    - department: "design"
-      role: "puppet designer"
-      name: "Michael Curry"
-      person_id: "78568"
-    - department: "design"
-      role: "sound designer"
-      name: "Peter Hylenski"
-      person_id: "89234"
-    - department: "design"
-      role: "projection designer"
-      name: "Peter Nigrini"
-      person_id: "89359"
-    - department: "design"
-      role: "costume designer"
-      name: "William Ivey Long"
-      person_id: "110901"
-  producers:
-    - role: "producer"
-      name: "JAM Theatricals"
-      person_id: "50021"
-    - role: "line producer"
-      name: "Jenny Gersten"
-      person_id: "54652"
-    - role: "music producer"
-      name: "Matt Stine"
-      person_id: "76630"
-  crew:
-    - role: "production stage manager"
-      name: "Matthew Dicarlo"
-      person_id: "76680"
+  creative: []
+  producers: []
+  crew: []
   orchestra: []
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-03-31"
-  last_week: "2020-03-08"
-  weeks: 50
-  total_gross: 51789629
-  total_attendance: 539484
-  total_performances: 364
-  average_ticket: 96.0
-  average_capacity_pct: 92.6
-  best_week: "2019-12-29"
-  best_week_gross: 2175859
+  last_week: "2023-01-08"
+  weeks: 90
+  total_gross: 97142204
+  total_attendance: 924455
+  total_performances: 676
+  average_ticket: 105.08
+  average_capacity_pct: 85.9
+  best_week: "2023-01-01"
+  best_week_gross: 2462831
   coverage_end: "2026-11-22"
   weekly:
     - week: "2019-03-31"
@@ -553,223 +428,299 @@ box_office:
       attendance: 10802
       capacity_pct: 90.44
       performances: 8
+    - week: "2022-04-10"
+      gross: 395704
+      attendance: 3204
+      capacity_pct: 100.0
+      performances: 2
+    - week: "2022-04-17"
+      gross: 1457718
+      attendance: 10729
+      capacity_pct: 95.68
+      performances: 7
+    - week: "2022-04-24"
+      gross: 1368436
+      attendance: 10338
+      capacity_pct: 80.66
+      performances: 8
+    - week: "2022-05-01"
+      gross: 875738
+      attendance: 7336
+      capacity_pct: 57.24
+      performances: 8
+    - week: "2022-05-08"
+      gross: 900622
+      attendance: 8042
+      capacity_pct: 62.75
+      performances: 8
+    - week: "2022-05-15"
+      gross: 886771
+      attendance: 8067
+      capacity_pct: 62.94
+      performances: 8
+    - week: "2022-05-22"
+      gross: 903330
+      attendance: 8118
+      capacity_pct: 63.34
+      performances: 8
+    - week: "2022-05-29"
+      gross: 1067929
+      attendance: 9174
+      capacity_pct: 71.58
+      performances: 8
+    - week: "2022-06-05"
+      gross: 1019501
+      attendance: 8894
+      capacity_pct: 69.4
+      performances: 8
+    - week: "2022-06-12"
+      gross: 1160587
+      attendance: 9870
+      capacity_pct: 77.01
+      performances: 8
+    - week: "2022-06-19"
+      gross: 1197586
+      attendance: 10194
+      capacity_pct: 79.54
+      performances: 8
+    - week: "2022-06-26"
+      gross: 1231851
+      attendance: 10427
+      capacity_pct: 81.36
+      performances: 8
+    - week: "2022-07-03"
+      gross: 1074541
+      attendance: 9388
+      capacity_pct: 73.25
+      performances: 8
+    - week: "2022-07-10"
+      gross: 1056462
+      attendance: 9055
+      capacity_pct: 70.65
+      performances: 8
+    - week: "2022-07-17"
+      gross: 1115467
+      attendance: 9432
+      capacity_pct: 73.6
+      performances: 8
+    - week: "2022-07-24"
+      gross: 1001209
+      attendance: 8447
+      capacity_pct: 75.33
+      performances: 7
+    - week: "2022-07-31"
+      gross: 1125301
+      attendance: 9837
+      capacity_pct: 76.76
+      performances: 8
+    - week: "2022-08-07"
+      gross: 1092503
+      attendance: 9393
+      capacity_pct: 73.29
+      performances: 8
+    - week: "2022-08-14"
+      gross: 929210
+      attendance: 8281
+      capacity_pct: 64.61
+      performances: 8
+    - week: "2022-08-21"
+      gross: 924600
+      attendance: 8597
+      capacity_pct: 67.08
+      performances: 8
+    - week: "2022-08-28"
+      gross: 762166
+      attendance: 7711
+      capacity_pct: 60.17
+      performances: 8
+    - week: "2022-09-04"
+      gross: 930550
+      attendance: 9050
+      capacity_pct: 70.61
+      performances: 8
+    - week: "2022-09-11"
+      gross: 875625
+      attendance: 9941
+      capacity_pct: 77.57
+      performances: 8
+    - week: "2022-09-18"
+      gross: 930797
+      attendance: 10597
+      capacity_pct: 82.69
+      performances: 8
+    - week: "2022-09-25"
+      gross: 1063969
+      attendance: 11698
+      capacity_pct: 91.28
+      performances: 8
+    - week: "2022-10-02"
+      gross: 797880
+      attendance: 7759
+      capacity_pct: 60.54
+      performances: 8
+    - week: "2022-10-09"
+      gross: 1283973
+      attendance: 10559
+      capacity_pct: 82.39
+      performances: 8
+    - week: "2022-10-16"
+      gross: 1092675
+      attendance: 9997
+      capacity_pct: 78.0
+      performances: 8
+    - week: "2022-10-23"
+      gross: 1165763
+      attendance: 10586
+      capacity_pct: 82.6
+      performances: 8
+    - week: "2022-10-30"
+      gross: 1028980
+      attendance: 9286
+      capacity_pct: 72.46
+      performances: 8
+    - week: "2022-11-06"
+      gross: 1044376
+      attendance: 9551
+      capacity_pct: 74.52
+      performances: 8
+    - week: "2022-11-13"
+      gross: 1200873
+      attendance: 10566
+      capacity_pct: 82.44
+      performances: 8
+    - week: "2022-11-20"
+      gross: 1053973
+      attendance: 8978
+      capacity_pct: 70.05
+      performances: 8
+    - week: "2022-11-27"
+      gross: 1458060
+      attendance: 10765
+      capacity_pct: 84.0
+      performances: 8
+    - week: "2022-12-04"
+      gross: 1123021
+      attendance: 10125
+      capacity_pct: 79.0
+      performances: 8
+    - week: "2022-12-11"
+      gross: 1301397
+      attendance: 11000
+      capacity_pct: 85.83
+      performances: 8
+    - week: "2022-12-18"
+      gross: 1449958
+      attendance: 11720
+      capacity_pct: 91.45
+      performances: 8
+    - week: "2022-12-25"
+      gross: 1394442
+      attendance: 10778
+      capacity_pct: 96.11
+      performances: 7
+    - week: "2023-01-01"
+      gross: 2462831
+      attendance: 14537
+      capacity_pct: 100.83
+      performances: 9
+    - week: "2023-01-08"
+      gross: 2146200
+      attendance: 12944
+      capacity_pct: 101.0
+      performances: 8
 wikipedia:
-  title: "Beetlejuice (musical)"
-  url: "https://en.wikipedia.org/wiki/Beetlejuice_%28musical%29"
-  pageid: 57651994
-  match_score: 13
-  summary: "Beetlejuice The Musical. The Musical. The Musical., or simply Beetlejuice, is a musical with music and lyrics by Eddie Perfect and book by Scott Brown and Anthony King. It is based on the 1988 film of the same name. The story concerns a deceased couple who try to haunt the new inhabitants of their former home and call for help from a devious bio-exorcist ghost named after the star Betelgeuse (which is pronounced, and often spelled, \"Beetlejuice\"), who is summoned by saying his name three times. One of the new inhabitants is a young girl, Lydia, who is dealing with her mother's death and her neglectful father.\nThe musical had a tryout at the National Theatre, Washington, D.C., in October 2018, prior to opening on Broadway at the Winter Garden Theatre on April 25, 2019. It is produced by Warner Bros. Theatre Ventures (a unit of franchise owner Warner Bros.). Due to the COVID-19 pandemic, the show played its final performance at the Winter Garden on March 10, 2020. It reopened at the Marquis Theatre on Broadway on April 8, 2022, and closed on January 8, 2023. The show reopened again at the Palace Theatre on October 8, 2025, in a limited engagement that ran until January 3, 2026. A US …"
-  plot: "A group of people at a graveyard mourn the passing of Emily Deetz. Emily's daughter, Lydia, reflects on the death of her mother and her own inability to be noticed by her father, Charles (\"Prologue: Invisible\"). A millennia-old demon named Beetlejuice appears and mocks the idea of living life to the fullest, as it will all be worthless once death comes (\"The Whole 'Being Dead' Thing\"). Beetlejuice then addresses the audience directly, explaining that, as a demon, he is invisible to all living beings unless he gets a living person to say his name three times, and reveals that he has come up with a plan to accomplish this.\nBeetlejuice then introduces Adam and Barbara Maitland, a normal married couple who desperately want to start a family, who are not emotionally ready and project their insecurities onto their hobbies. As the Maitlands reason to themselves why they are not ready for a child, they fall to their deaths through unstable floorboards in their home (\"Ready, Set, Not Yet\"). The Handbook for the Recently Deceased falls from the sky, but Beetlejuice burns it, wanting the newly deceased Maitlands to haunt their house and get a living person to say his name three times. When the Maitlands awaken from their fall and realize that they are dead, Beetlejuice reveals himself to the couple and offers to help them adjust to the Afterlife (\"The Whole 'Being Dead' Thing, Pt. 2\"). He reveals to the Maitlands that a new family, the Deetzes, have bought their house and that in order to remain alone, they will have to scare them away, so the Maitlands accept his help (\"The Whole 'Being Dead' Thing, Pt. 3\").\nWhile moving in, Charles reveals to Lydia that he wants to start a gated community, using the house as a flagship model home, and is holding a dinner party with some business friends. Lydia expresses her desire for her mother to return, mentioning the fact that nobody seems to care that she is gone. Praying for her to send a sign that she is still there, Lydia vows to make her father acknowledge the fact that tragedy struck their family (\"Dead Mom\"). In the attic, Beetlejuice is trying to teach the Maitlands how to be scary. Despite his best attempts, they prove to be not scary at all (\"Fright of Their Lives\"). Beetlejuice becomes frustrated with the couple and abandons them, so they vow to scare the Deetz family away themselves (\"Ready, Set, Not Yet\" (reprise)). Meanwhile, Delia, a woman whom Charles hired to be Lydia's life coach and his secret lover, tells Lydia how everything happens for a reason but fails to get her in a positive state of mind (\"No Reason\"). After their session, Lydia meets the Maitlands as they are roaming the house trying to scare the Deetzes. Lydia wants to leave the house just as much as the Maitlands want her family out, so she tries to convince her dad that the house is haunted, only to find out that he and Delia are engaged.\nFeeling as if Charles is just trying to replace her mother, Lydia flees to the roof, considering suicide, where a depressed Beetlejuice laments that he will never be seen (\"Invisible\" (reprise)). He becomes ecstatic however when he realizes Lydia can see him; he advises her not to kill herself, with the intention of getting her to free him from his curse. Lydia teases Beetlejuice but does not say his name the necessary three times. The Maitlands come to check on Lydia, only to be possessed by Beetlejuice into saying positive things about him to further convince Lydia. Upon learning about possession and that any ghost can do it, regardless of skill, Lydia decides not to work with Beetlejuice and instead work with the Maitlands to ruin Charles' party (\"Say My Name\").\nAt the dinner party, Barbara and Adam possess Charles, Delia, and their guests (\"Day-O (The Banana Boat Song)\"). However, instead of being scared, the investors see the ghosts as a selling point; making them more interested in Charles' project. Feeling desperate, Lydia resorts to summoning Beetlejuice. Now visible to the …"
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
   awards_text: null
-awards:
-  - id: "tony-2019-best-musical-02"
-    award: "tony"
-    year: 2019
-    category: "Best Musical"
-    result: "nominated"
-    recipient: "Beetlejuice"
-    recipient_type: "show"
-    person_id: null
-    productions:
-      - "Beetlejuice"
-    production_ids:
-      - "bway-332123"
-    note: null
-    source: "tonyawards"
-    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
-  - id: "tony-2019-best-book-of-a-musical-02"
-    award: "tony"
-    year: 2019
-    category: "Best Book of a Musical"
-    result: "nominated"
-    recipient: "Beetlejuice"
-    recipient_type: "show"
-    person_id: null
-    productions:
-      - "Beetlejuice"
-    production_ids:
-      - "bway-332123"
-    note: null
-    source: "tonyawards"
-    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
-  - id: "tony-2019-best-original-score-music-and-or-lyrics-written-for-the-theatre-02"
-    award: "tony"
-    year: 2019
-    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
-    result: "nominated"
-    recipient: "Beetlejuice"
-    recipient_type: "show"
-    person_id: null
-    productions:
-      - "Beetlejuice"
-    production_ids:
-      - "bway-332123"
-    note: "Music & Lyrics: Eddie Perfect"
-    source: "tonyawards"
-    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
-  - id: "tony-2019-best-performance-by-an-actor-in-a-leading-role-in-a-musical-03"
-    award: "tony"
-    year: 2019
-    category: "Best Performance by an Actor in a Leading Role in a Musical"
-    result: "nominated"
-    recipient: "Alex Brightman"
-    recipient_type: "person"
-    person_id: "2461"
-    productions:
-      - "Beetlejuice"
-    production_ids:
-      - "bway-332123"
-    note: null
-    source: "tonyawards"
-    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
-  - id: "tony-2019-best-scenic-design-of-a-musical-04"
-    award: "tony"
-    year: 2019
-    category: "Best Scenic Design of a Musical"
-    result: "nominated"
-    recipient: "David Korins"
-    recipient_type: "person"
-    person_id: "21926"
-    productions:
-      - "Beetlejuice"
-    production_ids:
-      - "bway-332123"
-    note: null
-    source: "tonyawards"
-    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
-  - id: "tony-2019-best-costume-design-of-a-musical-02"
-    award: "tony"
-    year: 2019
-    category: "Best Costume Design of a Musical"
-    result: "nominated"
-    recipient: "William Ivey Long"
-    recipient_type: "person"
-    person_id: "110901"
-    productions:
-      - "Beetlejuice"
-    production_ids:
-      - "bway-332123"
-    note: null
-    source: "tonyawards"
-    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
-  - id: "tony-2019-best-lighting-design-of-a-musical-04"
-    award: "tony"
-    year: 2019
-    category: "Best Lighting Design of a Musical"
-    result: "nominated"
-    recipient: "Kenneth Posner and Peter Nigrini"
-    recipient_type: "person"
-    person_id: null
-    productions:
-      - "Beetlejuice"
-    production_ids:
-      - "bway-332123"
-    note: null
-    source: "tonyawards"
-    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
-  - id: "tony-2019-best-sound-design-of-a-musical-01"
-    award: "tony"
-    year: 2019
-    category: "Best Sound Design of a Musical"
-    result: "nominated"
-    recipient: "Peter Hylenski"
-    recipient_type: "person"
-    person_id: "89234"
-    productions:
-      - "Beetlejuice"
-    production_ids:
-      - "bway-332123"
-    note: null
-    source: "tonyawards"
-    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+awards: []
 source_material:
   work: null
   author: null
 adaptations: []
 recordings: []
 flags:
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-wikipedia-match"
+  - "discovered-from-box-office"
+  - "return-engagement"
 gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
+  - "No Tony Award nominations or wins recorded for this production."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
+  - "This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record."
+  - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
+  - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
-  - id: "obd-ibdb-2020"
+  - id: "playbill-weekly"
     fields:
-      - "dates"
+      - "discovery"
       - "venues"
-      - "production_type"
-      - "credits"
       - "performances"
-  - id: "wikipedia"
-    fields:
-      - "summary"
-      - "plot"
-      - "awards_text"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
-    fields:
-      - "awards"
 ---
 
 # Beetlejuice
 
-*Original musical · opened 25 April 2019 at the Winter Garden Theatre (Broadway), New York*
-
-## Summary
-
-Beetlejuice The Musical. The Musical. The Musical., or simply Beetlejuice, is a musical with music and lyrics by Eddie Perfect and book by Scott Brown and Anthony King. It is based on the 1988 film of the same name. The story concerns a deceased couple who try to haunt the new inhabitants of their former home and call for help from a devious bio-exorcist ghost named after the star Betelgeuse (which is pronounced, and often spelled, "Beetlejuice"), who is summoned by saying his name three times. One of the new inhabitants is a young girl, Lydia, who is dealing with her mother's death and her neglectful father.
-The musical had a tryout at the National Theatre, Washington, D.C., in October 2018, prior to opening on Broadway at the Winter Garden Theatre on April 25, 2019. It is produced by Warner Bros. Theatre Ventures (a unit of franchise owner Warner Bros.). Due to the COVID-19 pandemic, the show played its final performance at the Winter Garden on March 10, 2020. It reopened at the Marquis Theatre on Broadway on April 8, 2022, and closed on January 8, 2023. The show reopened again at the Palace Theatre on October 8, 2025, in a limited engagement that ran until January 3, 2026. A US …
+*Return engagement musical · opened 25 April 2019 at the Winter Garden Theatre, London*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2019-04-25 |
-| Previewed from | 2019-03-28 |
-| Closed | 2020-06-06 |
-| Performances | unknown |
-| Intermissions | 1 |
+| Previewed from | — |
+| Previews | unknown |
+| Closed | 2023-01-08 |
+| Performances | 312 |
+| Intermissions | unknown |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-No pre-Broadway engagement recorded.
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Winter Garden Theatre | London | 2019-04-25 | 2023-01-08 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Adam | Rob McClure |
-| Barbara | Kerry Butler |
-| Beetlejuice | Alex Brightman |
-| Charles | Adam Dannheisser |
-| Delia | Leslie Kritzer |
-| Ensemble | Tessa Alves |
-| Ensemble | Elliott Mattox |
-| Ensemble | Gilbert L. Bailey II |
-| Ensemble | Johnny Brantley III |
-| Ensemble | Kim Sava |
-| Ensemble | Mateo Melendez |
-| Ensemble | Presley Ryan |
-| Ensemble | Ramone Owens |
-| Ensemble | Ryan Breslin |
-| Girl Scout | Dana Steingold |
-| Juno | Jill Abramovitz |
-| Lydia | Sophia Anne Caruso |
-| Maxie Dean | Danny Rutigliano |
-| Otho | Kelvin Moon Loh |
-| Performer | Will Blum |
-| Performer | Brooke Engen |
-| Performer | Eric Anthony Johnson |
-| Performer | Abe Goldfarb |
-| Performer | Natalie Charle Ellis |
-| Performer | Sean Montgomery |
+| Unnamed role | Sophia Anne Caruso |
+| Unnamed role | Tessa Alves |
+| Unnamed role | Dana Steingold |
+| Unnamed role | Danny Rutigliano |
+| Unnamed role | David Josefsberg |
+| Unnamed role | Alex Brightman |
+| Unnamed role | Elliott Mattox |
+| Unnamed role | Gilbert L. Bailey II |
+| Unnamed role | Jill Abramovitz |
+| Unnamed role | Kelvin Moon Loh |
+| Unnamed role | Kerry Butler |
+| Unnamed role | Leslie Kritzer |
+| Unnamed role | Adam Dannheisser |
+| Unnamed role | Presley Ryan |
+| Unnamed role | Ramone Owens |
+| Unnamed role | Rob McClure |
+| Unnamed role | Ryan Breslin |
+| Unnamed role | Morgan Harrison |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -777,51 +728,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-| Role | Person |
-| --- | --- |
-| composer & lyricist | Eddie Perfect |
-| dance arranger | David Dabbon |
-| music supervision, orchestrations and incidental music | Kris Kukul |
+No music credits recorded.
 
 ## Direction and Choreography
 
-| Role | Person |
-| --- | --- |
-| associate choreographer | Nancy Renee Braun |
-| associate director | Catie Davis |
-| choreographer | Connor Gallagher |
-| director | Alex Timbers |
+No direction and choreography credits recorded.
 
 ## Design
 
-| Role | Person |
-| --- | --- |
-| costume designer | William Ivey Long |
-| hair & wig designer | Charles G LaPointe |
-| lighting designer | Kenneth Posner |
-| make-up designer | Joe Dulude |
-| projection designer | Peter Nigrini |
-| puppet designer | Michael Curry |
-| scenic designer | David Korins |
-| sound designer | Peter Hylenski |
-| special effects designer | Jeremy Chernick |
+No design credits recorded.
 
 ## Producing and Management
 
-| Role | Person |
-| --- | --- |
-| casting | Rachel Hoffman |
-| line producer | Jenny Gersten |
-| music producer | Matt Stine |
-| producer | JAM Theatricals |
+No producing and management credits recorded.
 
 ## Stage Crew
 
-| Role | Person |
-| --- | --- |
-| production stage manager | Matthew Dicarlo |
+No stage crew credits recorded.
 
 ## Orchestra
 
@@ -829,45 +758,28 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| bookwriter | Anthony King |
-| illusions | Michael Weber |
-| physical movement coordinator | Lorenzo Pisoni |
+No other credits credits recorded.
 
 ## Box Office
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 50 |
+| Reported weeks | 90 |
 | First report | 2019-03-31 |
-| Last report | 2020-03-08 |
-| Total gross | $51,789,629 |
-| Paid attendance | 539,484 |
-| Reported performances | 364 |
-| Average ticket | $96.00 |
-| Average capacity | 92.6% |
-| Best week | 2019-12-29 · $2,175,859 |
+| Last report | 2023-01-08 |
+| Total gross | $97,142,204 |
+| Paid attendance | 924,455 |
+| Reported performances | 676 |
+| Average ticket | $105.08 |
+| Average capacity | 85.9% |
+| Best week | 2023-01-01 · $2,462,831 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 8 nominations.
-
-| Year | Category | Recipient | Result |
-| --- | --- | --- | --- |
-| 2019 | Best Musical | Beetlejuice | nominated |
-| 2019 | Best Book of a Musical | Beetlejuice | nominated |
-| 2019 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Beetlejuice | nominated |
-| 2019 | Best Performance by an Actor in a Leading Role in a Musical | Alex Brightman | nominated |
-| 2019 | Best Scenic Design of a Musical | David Korins | nominated |
-| 2019 | Best Costume Design of a Musical | William Ivey Long | nominated |
-| 2019 | Best Lighting Design of a Musical | Kenneth Posner and Peter Nigrini | nominated |
-| 2019 | Best Sound Design of a Musical | Peter Hylenski | nominated |
-
-Only Tony Awards are imported so far; other awards are not yet covered.
+No Tony Award nominations or wins recorded for this production.
 
 ## Adaptations and Recordings
 
@@ -875,24 +787,27 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-A group of people at a graveyard mourn the passing of Emily Deetz. Emily's daughter, Lydia, reflects on the death of her mother and her own inability to be noticed by her father, Charles ("Prologue: Invisible"). A millennia-old demon named Beetlejuice appears and mocks the idea of living life to the fullest, as it will all be worthless once death comes ("The Whole 'Being Dead' Thing"). Beetlejuice then addresses the audience directly, explaining that, as a demon, he is invisible to all living beings unless he gets a living person to say his name three times, and reveals that he has come up with a plan to accomplish this.
-Beetlejuice then introduces Adam and Barbara Maitland, a normal married couple who desperately want to start a family, who are not emotionally ready and project their insecurities onto their hobbies. As the Maitlands reason to themselves why they are not ready for a child, they fall to their deaths through unstable floorboards in their home ("Ready, Set, Not Yet"). The Handbook for the Recently Deceased falls from the sky, but Beetlejuice burns it, wanting the newly deceased Maitlands to haunt their house and get a living person to say his name three times. When the Maitlands awaken from their fall and realize that they are dead, Beetlejuice reveals himself to the couple and offers to help them adjust to the Afterlife ("The Whole 'Being Dead' Thing, Pt. 2"). He reveals to the Maitlands that a new family, the Deetzes, have bought their house and that in order to remain alone, they will have to scare them away, so the Maitlands accept his help ("The Whole 'Being Dead' Thing, Pt. 3").
-While moving in, Charles reveals to Lydia that he wants to start a gated community, using the house as a flagship model home, and is holding a dinner party with some business friends. Lydia expresses her desire for her mother to return, mentioning the fact that nobody seems to care that she is gone. Praying for her to send a sign that she is still there, Lydia vows to make her father acknowledge the fact that tragedy struck their family ("Dead Mom"). In the attic, Beetlejuice is trying to teach the Maitlands how to be scary. Despite his best attempts, they prove to be not scary at all ("Fright of Their Lives"). Beetlejuice becomes frustrated with the couple and abandons them, so they vow to scare the Deetz family away themselves ("Ready, Set, Not Yet" (reprise)). Meanwhile, Delia, a woman whom Charles hired to be Lydia's life coach and his secret lover, tells Lydia how everything happens for a reason but fails to get her in a positive state of mind ("No Reason"). After their session, Lydia meets the Maitlands as they are roaming the house trying to scare the Deetzes. Lydia wants to leave the house just as much as the Maitlands want her family out, so she tries to convince her dad that the house is haunted, only to find out that he and Delia are engaged.
-Feeling as if Charles is just trying to replace her mother, Lydia flees to the roof, considering suicide, where a depressed Beetlejuice laments that he will never be seen ("Invisible" (reprise)). He becomes ecstatic however when he realizes Lydia can see him; he advises her not to kill herself, with the intention of getting her to free him from his curse. Lydia teases Beetlejuice but does not say his name the necessary three times. The Maitlands come to check on Lydia, only to be possessed by Beetlejuice into saying positive things about him to further convince Lydia. Upon learning about possession and that any ghost can do it, regardless of skill, Lydia decides not to work with Beetlejuice and instead work with the Maitlands to ruin Charles' party ("Say My Name").
-At the dinner party, Barbara and Adam possess Charles, Delia, and their guests ("Day-O (The Banana Boat Song)"). However, instead of being scared, the investors see the ghosts as a selling point; making them more interested in Charles' project. Feeling desperate, Lydia resorts to summoning Beetlejuice. Now visible to the …
+No plot summary recorded.
 
 ## Data Gaps
 
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No stage crew recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
+- No Tony Award nominations or wins recorded for this production.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
+- This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record.
+- This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
+- The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`, `return-engagement`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `wikipedia` — [Beetlejuice (musical)](https://en.wikipedia.org/wiki/Beetlejuice_%28musical%29) (CC BY-SA).
+- `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
-- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

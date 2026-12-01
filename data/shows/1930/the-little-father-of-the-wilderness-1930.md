@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-06-02"
-  closing: null
+  closing: "1930-06-30"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1930-06-02"
-      end: null
+      end: "1930-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -317,6 +317,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Louis XV"
+      performer: "Frederick G Lewis"
+      person_id: "36922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frere Gregoire"
+      performer: "Eugene Lockhart"
+      person_id: "32386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman"
+      performer: "Abram Gillette"
+      person_id: "630"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -325,8 +346,15 @@ people:
       role: "director (staging)"
       name: "Austin Strong"
       person_id: "7801"
+    - department: "direction"
+      role: "Staging"
+      name: "Austin Strong"
+      person_id: "7801"
   producers:
     - role: "producer"
+      name: "The Players Club"
+      person_id: "103867"
+    - role: "Producer"
       name: "The Players Club"
       person_id: "103867"
   crew: []
@@ -365,7 +393,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -395,12 +422,13 @@ sources:
 | --- | --- |
 | Opened | 1930-06-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-06-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -424,6 +452,8 @@ No pre-Broadway engagement recorded.
 | Duchesse de Fronsac | Margherita Sargent |
 | First Guard | Raymond Thayer |
 | Footman | Abraham Gillette |
+| Footman | Abram Gillette |
+| Frere Gregoire | Eugene Lockhart |
 | Frere Gregoire | Gene Lockhart |
 | Lieutenant Candon | Jack O'Donnell |
 | Lieutenant Colonel De Fayols | George Riddell |
@@ -431,6 +461,7 @@ No pre-Broadway engagement recorded.
 | Lieutenant d'Artois | George Vandergrift |
 | Lieutenant Franval | Doan Borup |
 | Lieutenant General Dulong | Frazer Coulter |
+| Louis XV | Frederick G Lewis |
 | Louis XV | Frederick Lewis |
 | Madame d'Epernon | Olga Birkbeck |
 | Madame de Sancy | Jane Hamilton |
@@ -458,6 +489,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -466,6 +501,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Austin Strong |
 | director (staging) | Austin Strong |
 
 ## Design
@@ -476,6 +512,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Players Club |
 | producer | The Players Club |
 
 ## Stage Crew
@@ -490,6 +527,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Austin Strong, Lloyd Osbourne |
 | playwright | Austin Strong |
 
 ## Box Office
@@ -510,7 +548,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1946-12-26"
       end: "1947-03-29"
@@ -276,6 +276,153 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lead Dancer; The Girl; The Lookout"
+      performer: "Marjorie Belle"
+      person_id: "74320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Highbinder; Member of Mac's Gang"
+      performer: "Jack Bittner"
+      person_id: "50085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of Mac's Gang; Mooch; The Foot"
+      performer: "Perry Bruskin"
+      person_id: "88929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fingersmith; Member of Mac's Gang"
+      performer: "Stanley Carlson"
+      person_id: "100851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Drunk; Member of Mac's Gang"
+      performer: "Lewis Charles"
+      person_id: "67005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of Mac's Gang; The Horn"
+      performer: "William Dillard"
+      person_id: "110499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Trixy Turner"
+      performer: "Malka Farber"
+      person_id: "71806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lead Dancer; The Boy; Wire Boy"
+      performer: "Paul Godkin"
+      person_id: "87643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Other Eye; The Pursued"
+      performer: "Thomas Gomez"
+      person_id: "104488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mrs. Trapes"
+      performer: "Doris Goodwin"
+      person_id: "24684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby Mildred; Dancer"
+      performer: "Claire Hale"
+      person_id: "18354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Policeman; Strip"
+      performer: "Lucas Hoving"
+      person_id: "69740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Buns; Dancer"
+      performer: "Elmira Jones Bey"
+      person_id: "30174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black Marketeer; Customer; Member of Mac's Gang; O'Heister"
+      performer: "Gordon Nelson"
+      person_id: "41329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Dolly Trull"
+      performer: "Lavina Nielson"
+      person_id: "65226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Plainclothesman; Slam"
+      performer: "Albert Popwell"
+      person_id: "2198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Dancer; Policeman"
+      performer: "Herbert Ross"
+      person_id: "46704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop; Dancer; Gunsel"
+      performer: "Archie Savage"
+      person_id: "6482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blenkinsop; The Eye"
+      performer: "Pan Theodore"
+      person_id: "86701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie Coaxer; Dancer"
+      performer: "Royce Wallace"
+      person_id: "96679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Flora"
+      performer: "Enid Williams"
+      person_id: "31048"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -296,12 +443,20 @@ people:
       role: "musical director"
       name: "Max Meth"
       person_id: "77372"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
     - department: "direction"
       role: "director (book direction)"
       name: "Nicholas Ray"
       person_id: "84605"
     - department: "direction"
       role: "choreographer"
+      name: "Valerie Bettis"
+      person_id: "106579"
+    - department: "direction"
+      role: "Choreographer"
       name: "Valerie Bettis"
       person_id: "106579"
     - department: "design"
@@ -316,10 +471,24 @@ people:
       role: "costume designer"
       name: "Walter Florrell"
       person_id: "109059"
+    - department: "design"
+      role: "Costume Design"
+      name: "Walter Florrell"
+      person_id: "109059"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Perry Watkins"
       person_id: "88952"
+    - role: "Producer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - role: "Producer"
+      name: "John R. Sheppard, Jr."
+      person_id: "pbp-johnrsheppardjr"
   crew:
     - role: "general stage manager"
       name: "Frank Coletti"
@@ -327,6 +496,15 @@ people:
     - role: "stage manager"
       name: "Kevin Smith"
       person_id: "63718"
+    - role: "General Stage Manager"
+      name: "Frank Coletti"
+      person_id: "35308"
+    - role: "Stage Manager"
+      name: "Kevin Smith"
+      person_id: "63719"
+    - role: "Stage Manager"
+      name: "Charles O. Carey"
+      person_id: "pbp-charlesocarey"
   orchestra: []
   replacements: []
 box_office:
@@ -385,7 +563,7 @@ sources:
 
 # Beggar's Holiday
 
-*Original musical · opened 26 December 1946 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 26 December 1946 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -397,11 +575,12 @@ Beggar's Holiday is a musical with a book and lyrics by John La Touche and music
 | --- | --- |
 | Opened | 1946-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-03-29 |
 | Performances | 111 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -412,30 +591,51 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Drunk; Member of Mac's Gang | Lewis Charles |
 | Annie Coaxer | Royce Wallace |
+| Annie Coaxer; Dancer | Royce Wallace |
 | Baby Mildred | Claire Hale |
+| Baby Mildred; Dancer | Claire Hale |
+| Bartender; Dancer; Policeman | Herbert Ross |
 | Bessie Buns | Elmira Jones Bey |
+| Bessie Buns; Dancer | Elmira Jones Bey |
 | Betty Doxy | Leonne Hall |
+| Black Marketeer; Customer; Member of Mac's Gang; O'Heister | Gordon Nelson |
+| Blenkinsop; The Eye | Pan Theodore |
 | Careless Love | Avon Long |
 | Chief Lockit | Rollin Smith |
+| Cop; Dancer; Gunsel | Archie Savage |
 | Customer | Hy Anzell |
 | Dancer | Albert Popwell |
 | Dancer | Doris Goodwin |
 | Dancer | Enid Williams |
 | Dancer | Archie Savage |
 | Dancer | Lucas Hoving |
+| Dancer; Dolly Trull | Lavina Nielson |
+| Dancer; Flora | Enid Williams |
+| Dancer; Mrs. Trapes | Doris Goodwin |
+| Dancer; Plainclothesman; Slam | Albert Popwell |
+| Dancer; Policeman; Strip | Lucas Hoving |
+| Dancer; The Other Eye; The Pursued | Thomas Gomez |
+| Dancer; Trixy Turner | Malka Farber |
 | Dolly Trull | Lavina Nielson |
+| Fingersmith; Member of Mac's Gang | Stanley Carlson |
 | Hamilton Peachum | Zero Mostel |
 | Highbinder | Jack Bittner |
+| Highbinder; Member of Mac's Gang | Jack Bittner |
 | Jenny | Bernice Parks |
 | Lead Dancer | Marjorie Belle |
 | Lead Dancer | Paul Godkin |
+| Lead Dancer; The Boy; Wire Boy | Paul Godkin |
+| Lead Dancer; The Girl; The Lookout | Marjorie Belle |
 | Lucy Lockit | Mildred Joanne Smith |
 | MacHeath | Alfred Drake |
 | Member of Mac's Gang | Stanley Carlson |
 | Member of Mac's Gang | Gordon Nelson |
 | Member of Mac's Gang | Lewis Charles |
 | Member of Mac's Gang | Perry Bruskin |
+| Member of Mac's Gang; Mooch; The Foot | Perry Bruskin |
+| Member of Mac's Gang; The Horn | William Dillard |
 | Minute Lou | Nina Korda |
 | Mrs. Peachum | Dorothy Johnson |
 | Policeman | Herbert Ross |
@@ -454,10 +654,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Max Meth |
 | bookwriter/lyricist | John Latouche |
 | composer | Ellington |
 | lyricist | John La Touche |
@@ -467,6 +672,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Valerie Bettis |
 | choreographer | Valerie Bettis |
 | director (book direction) | Nicholas Ray |
 
@@ -474,6 +680,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Walter Florrell |
+| Lighting Design | Peggy Clark |
 | costume designer | Walter Florrell |
 | lighting designer | Peggy Clark |
 | production designer | Oliver Smith |
@@ -482,6 +690,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Leo Rose |
+| Press Representative | Lorella Val Mery |
+| Producer | John R. Sheppard, Jr., Perry Watkins |
 | general manager | Leo Rose |
 | press representative | Lorella Val Mery |
 | producer | Perry Watkins |
@@ -490,6 +701,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Frank Coletti |
+| Stage Manager | Charles O. Carey, Kevin Smith |
 | general stage manager | Frank Coletti |
 | stage manager | Kevin Smith |
 
@@ -501,6 +714,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Beggar's Opera" | John Gay |
+| Book | John Latouche |
+| Book Direction | Nicholas Ray |
+| Lyrics | John Latouche |
+| Lyrics of "Brown Penny" based on poem | William Butler Yeats |
+| Music | Duke Ellington |
+| Orchestra Personnel Manager | Albert Pearl |
+| Production Design | Oliver Smith |
+| Technical Supervisor | Peggy Clark |
 | assistant to miss bettis | Paul Godkin |
 | assistant to mr. florrell | Patricia Brohan |
 | orchestra personnel manager | Al Pearl |

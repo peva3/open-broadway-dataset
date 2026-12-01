@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1930-02-25"
       end: "1930-05-17"
@@ -30,7 +30,140 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Performer"
+      performer: "Argentinita"
+      person_id: "pbp-argentinita"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bernioff"
+      person_id: "pbp-bernioff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bernice &amp; Emily"
+      person_id: "pbp-berniceampemily"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Conche"
+      person_id: "93903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosemary Deering"
+      person_id: "96274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anton Dolin"
+      person_id: "6319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Hobbs"
+      person_id: "94251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jans &amp; Whalen"
+      person_id: "pbp-jansampwhalen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Babe La Valle"
+      person_id: "8026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gertrude Lawrence"
+      person_id: "40282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Livia Marracci"
+      person_id: "68122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Florence Moore"
+      person_id: "34179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Moss &amp; Fontana"
+      person_id: "pbp-mossampfontana"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Esther Muir"
+      person_id: "31872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Pearl"
+      person_id: "50554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Radaelli"
+      person_id: "pbp-radaelli"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harry Richman"
+      person_id: "44340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Ryan"
+      person_id: "93106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eulalie Young"
+      person_id: "32528"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -43,7 +176,26 @@ people:
       role: "composer"
       name: "Jimmy McHugh"
       person_id: "55682"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Lew Leslie"
+      person_id: "66955"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Busby Berkeley"
+      person_id: "13591"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Harry Crosley"
+      person_id: "43872"
+  producers:
+    - role: "Producer"
+      name: "Lew Leslie"
+      person_id: "66955"
   crew: []
   orchestra: []
   replacements: []
@@ -76,13 +228,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -103,7 +253,7 @@ sources:
 
 # International Review
 
-*Original musical · opened 25 February 1930 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 25 February 1930 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -111,11 +261,12 @@ sources:
 | --- | --- |
 | Opened | 1930-02-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-17 |
 | Performances | 95 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -124,11 +275,37 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Performer | Esther Muir |
+| Performer | Eulalie Young |
+| Performer | Florence Moore |
+| Performer | Gertrude Lawrence |
+| Performer | Harry Richman |
+| Performer | Jack Pearl |
+| Performer | Anton Dolin |
+| Performer | Livia Marracci |
+| Performer | Babe La Valle |
+| Performer | Richard Ryan |
+| Performer | Robert Conche |
+| Performer | Robert Hobbs |
+| Performer | Rosemary Deering |
+| Performer | Argentinita |
+| Performer | Bernice &amp; Emily |
+| Performer | Bernioff |
+| Performer | Jans &amp; Whalen |
+| Performer | Moss &amp; Fontana |
+| Performer | Radaelli |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -139,7 +316,10 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Busby Berkeley, Harry Crosley |
+| Director | Edward Clarke Lilley, Lew Leslie |
 
 ## Design
 
@@ -147,7 +327,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Lew Leslie |
 
 ## Stage Crew
 
@@ -161,6 +343,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Lew Leslie, Nat N Dorfman |
+| Lyrics | Dorothy Fields, Jimmy McHugh |
+| Music | Dorothy Fields, Jimmy McHugh |
 | sketches | Lew Leslie |
 
 ## Box Office
@@ -182,7 +367,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -192,7 +376,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

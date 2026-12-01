@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-10-26"
-  closing: null
+  closing: "1932-04-16"
 counts:
   previews: null
   performances: 150
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1931-10-26"
-      end: null
+      end: "1932-04-16"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lavinia Mannon"
+      performer: "Alice Brady"
+      person_id: "3166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ira Mackel; Everett Hills"
+      performer: "Oliver Putnam"
+      person_id: "85988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abner Small; Dr. Joseph Blake"
+      performer: "Erskine Sanford"
+      person_id: "31685"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,14 +185,29 @@ people:
       role: "director (staging)"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
     - department: "design"
       role: "scenic designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -207,7 +243,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -245,12 +280,13 @@ Mourning Becomes Electra is a play cycle written by American playwright Eugene O
 | --- | --- |
 | Opened | 1931-10-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-04-16 |
 | Performances | 150 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -261,6 +297,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abner Small | Erskine Sanford |
+| Abner Small; Dr. Joseph Blake | Erskine Sanford |
 | Amos Ames | Jack Byrne |
 | Brigadier Gen. Ezra Mannon | Lee Baker |
 | Capt. Adam Brant | Thomas Chalmers |
@@ -270,8 +307,10 @@ No pre-Broadway engagement recorded.
 | Emma Borden | Augusta Durgeon |
 | Everett Hills | Oliver Putnam |
 | Hazel Niles | Mary Arbenz |
+| Ira Mackel; Everett Hills | Oliver Putnam |
 | Joe Silva | Grant Gordon |
 | Josiah Borden | James Boshell |
+| Lavinia Mannon | Alice Brady |
 | Lavinia Mannon | Alice Brady |
 | Louisa Ames | Bernice Elliott |
 | Minnie | Emily Lorraine |
@@ -285,6 +324,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -293,18 +336,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Edmond Jones |
+| Scenic Design | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -319,6 +366,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office
@@ -356,7 +404,6 @@ The night after Ezra's funeral, Brant's clipper ship …
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

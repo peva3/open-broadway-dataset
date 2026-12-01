@@ -143,14 +143,32 @@ people:
       role: "director"
       name: "Frank Merlin"
       person_id: "35770"
+    - department: "direction"
+      role: "Director"
+      name: "Rowland Leigh"
+      person_id: "96455"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Merlin"
+      person_id: "35770"
     - department: "design"
       role: "scenic designer"
+      name: "Johannes Larsen"
+      person_id: "56706"
+    - department: "design"
+      role: "Scenic Design"
       name: "Johannes Larsen"
       person_id: "56706"
   producers:
     - role: "producer"
       name: "W Horace Schmidlapp"
       person_id: "108480"
+    - role: "Producer"
+      name: "W Horace Schmidlapp"
+      person_id: "108480"
+    - role: "Producer"
+      name: "Joseph M Gaites"
+      person_id: "59791"
   crew: []
   orchestra: []
   replacements: []
@@ -232,6 +250,7 @@ Settling Accounts: Return Engagement, a novel by Harry Turtledove
 | --- | --- |
 | Opened | 1940-11-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-11-07 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -269,6 +288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -277,18 +300,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Merlin, Rowland Leigh |
 | director | Frank Merlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Johannes Larsen |
 | scenic designer | Johannes Larsen |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph M Gaites, W Horace Schmidlapp |
 | producer | W Horace Schmidlapp |
 
 ## Stage Crew
@@ -303,6 +329,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lawrence Riley |
 | playwright | Lawrence Riley |
 
 ## Box Office

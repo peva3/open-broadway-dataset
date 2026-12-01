@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-09"
-  closing: null
+  closing: "1932-02-27"
 counts:
   previews: null
   performances: 129
@@ -22,7 +22,7 @@ venues:
     - name: "Belasco Theatre"
       city: "New York"
       start: "1931-11-09"
-      end: null
+      end: "1932-02-27"
       note: null
   pre_broadway:
     flagged: false
@@ -101,13 +101,27 @@ people:
       role: "director"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "production designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew:
     - role: "stage manager"
+      name: "Edwin Morse"
+      person_id: "28552"
+    - role: "Stage Manager"
       name: "Edwin Morse"
       person_id: "28552"
   orchestra: []
@@ -144,7 +158,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -181,12 +194,13 @@ Brief Moment is a 1933 American pre-Code drama film directed by David Burton and
 | --- | --- |
 | Opened | 1931-11-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-27 |
 | Performances | 129 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -212,6 +226,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -220,18 +238,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | director | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | production designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Alan Attwater |
+| Press Representative | Ruth Benedict |
+| Producer | Guthrie McClintic |
 | general manager | Alan Attwater |
 | press representative | Ruth Benedict |
 
@@ -239,6 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Edwin Morse |
 | stage manager | Edwin Morse |
 
 ## Orchestra
@@ -249,6 +273,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | SN Behrman |
 | playwright | SN Behrman |
 
 ## Box Office
@@ -269,7 +294,6 @@ Rodney Deane (Gene Raymond) is a rich playboy who falls in love with nightclub s
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

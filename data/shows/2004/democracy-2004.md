@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-11-03"
   opening: "2004-11-18"
   closing: "2005-04-17"
 counts:
-  previews: null
+  previews: 17
   performances: 173
   intermissions: 1
 runtime_minutes: null
@@ -135,7 +135,45 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Günter Guillaume"
+      performer: "Richard Thomas"
+      person_id: "93194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horst Ehmke"
+      performer: "Richard Masur"
+      person_id: "92964"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Günter Guillaume; Ulrich Bauhaus"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Arno Kretschmann; Horst Ehmke; Reinhard Wilke"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      covers: null
+      start: null
+      end: null
+    - character: "Günther Nollau; Hans-Dietrich Genscher; Herbert Wehner"
+      performer: "Martin Shakar"
+      person_id: "75356"
+      covers: null
+      start: null
+      end: null
+    - character: "Helmut Schmidt; Willy Brandt"
+      performer: "Ray Virta"
+      person_id: "91643"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -147,6 +185,14 @@ people:
       role: "director"
       name: "Michael Blakemore"
       person_id: "78471"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jenny Eastop"
+      person_id: "54647"
     - department: "design"
       role: "associate sound designer"
       name: "Christopher Cronin"
@@ -175,6 +221,38 @@ people:
       role: "costume designer"
       name: "Sue Wilmington"
       person_id: "101954"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sue Wilmington"
+      person_id: "101954"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "Neil Alexander"
+      person_id: "84095"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Philip Heckman"
+      person_id: "89741"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -182,11 +260,47 @@ people:
     - role: "producer"
       name: "Boyett Ostar Productions"
       person_id: "12551"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "Jean Doumanian"
+      person_id: "pbp-jeandoumanian"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "Amy Nederlander"
+      person_id: "pbp-amynederlander"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "stage manager"
+      name: "Deirdre McCrane"
+      person_id: "22803"
+    - role: "Production Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "Stage Manager"
       name: "Deirdre McCrane"
       person_id: "22803"
   orchestra: []
@@ -354,11 +468,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -401,7 +512,8 @@ The play, based on actual events, deals with the decision West German chancellor
 | Field | Value |
 | --- | --- |
 | Opened | 2004-11-18 |
-| Previewed from | — |
+| Previewed from | 2004-11-03 |
+| Previews | 17 |
 | Closed | 2005-04-17 |
 | Performances | 173 |
 | Intermissions | 1 |
@@ -419,6 +531,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Arno Kretschmann | Michael Cumpsty |
 | Günter Guillaume | Tony Carlin |
+| Günter Guillaume | Richard Thomas |
 | Günther Nollau | Lee Wilkof |
 | Hans-Dietrich Genscher | John Christopher Jones |
 | Helmut Schmidt | John Dossett |
@@ -426,6 +539,7 @@ No pre-Broadway engagement recorded.
 | Herbert Wehner | Martin Shakar |
 | Herbert Wehner | Robert Prosky |
 | Horst Ehmke | Richard D Masur |
+| Horst Ehmke | Richard Masur |
 | Reinhard Wilke | Terry Beaver |
 | Reinhard Wilke | Paul O'Brien |
 | Ulrich Bauhaus | Julian Gamble |
@@ -437,7 +551,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arno Kretschmann; Horst Ehmke; Reinhard Wilke | Paul O’Brien | Understudy/Swing |
+| Günter Guillaume; Ulrich Bauhaus | Tony Carlin | Understudy/Swing |
+| Günther Nollau; Hans-Dietrich Genscher; Herbert Wehner | Martin Shakar | Understudy/Swing |
+| Helmut Schmidt; Willy Brandt | Ray Virta | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -447,6 +570,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jenny Eastop |
+| Director | Michael Blakemore |
 | associate director | Jenny Eastop |
 | director | Michael Blakemore |
 
@@ -454,6 +579,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Philip Heckman |
+| Associate Costume Designer | Scott Traugott |
+| Associate Lighting Designer | Daniel L. Walker |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Sue Wilmington |
+| Lighting Design | Mark Henderson |
+| Scenic Design | Peter J Davison |
+| Sound Design | Neil Alexander |
 | assistant costume designer | Philip Heckman |
 | associate costume designer | Scott Traugott |
 | associate sound designer | Christopher Cronin |
@@ -466,6 +599,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jim Carnahan |
+| Company Manager | Shawn M Fertitta |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Jim Byk, Juliana Hannett |
+| Producer | Amy Nederlander, Arielle Tepper, Bob Boyett, Eric Falkenstein, Jean Doumanian, National Theatre, Nederlander Presentations Inc, Ostar Productions, Roy Furman, Stephanie P McClelland |
 | advertising | Inc. Spotco |
 | company manager | Shawn M Fertitta |
 | general manager | Ltd. 101 Productions |
@@ -478,6 +619,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Hyslop |
+| Stage Manager | Deirdre McCrane |
 | production stage manager | David Hyslop |
 | stage manager | Deirdre McCrane |
 
@@ -489,6 +632,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Technical Supervisor | Rose Palombo |
+| Photographer | Don Purdue |
+| Playwright | Michael Frayn |
+| Technical Supervisor | David Benken |
 | playwright | Michael Frayn |
 | production photographer | Don Purdue |
 | technical supervisor | David Benken |
@@ -530,14 +677,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

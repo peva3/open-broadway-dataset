@@ -168,12 +168,40 @@ people:
       role: "orchestrator"
       name: "Joe Jordan"
       person_id: "56356"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gerald Dolin"
+      person_id: "pbp-geralddolin"
+    - department: "music"
+      role: "Orchestration"
+      name: "Gerald Dolin"
+      person_id: "pbp-geralddolin"
+    - department: "music"
+      role: "Orchestration"
+      name: "Joe Jordan"
+      person_id: "56356"
+    - department: "music"
+      role: "Orchestration"
+      name: "LeRoy Harris"
+      person_id: "pbp-leroyharris"
+    - department: "music"
+      role: "Orchestration"
+      name: "Paul Hill"
+      person_id: "pbp-paulhill"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Merlin"
       person_id: "35770"
     - department: "direction"
       role: "choreographer"
+      name: "Paul Florenz"
+      person_id: "87603"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Merlin"
+      person_id: "35770"
+    - department: "direction"
+      role: "Choreography"
       name: "Paul Florenz"
       person_id: "87603"
     - department: "design"
@@ -184,8 +212,19 @@ people:
       role: "scenic designer"
       name: "Karl Amend"
       person_id: "61876"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dorothy Van Winkle"
+      person_id: "25453"
   producers:
     - role: "producer"
+      name: "Harold K Berg"
+      person_id: "43332"
+    - role: "Producer"
       name: "Harold K Berg"
       person_id: "43332"
   crew: []
@@ -253,6 +292,7 @@ sources:
 | --- | --- |
 | Opened | 1935-08-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-09-14 |
 | Performances | 27 |
 | Intermissions | 0 |
@@ -293,10 +333,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gerald Dolin |
+| Orchestration | Gerald Dolin, Joe Jordan, LeRoy Harris, Paul Hill |
 | composer | Grace Lambert |
 | orchestrator | Joe Jordan |
 
@@ -304,6 +350,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Paul Florenz |
+| Staging | Frank Merlin |
 | choreographer | Paul Florenz |
 | director (staging) | Frank Merlin |
 
@@ -311,6 +359,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Dorothy Van Winkle |
+| Scenic Design | Karl O Amend |
 | costume designer | Dorothy Van Winkle |
 | scenic designer | Karl Amend |
 
@@ -318,6 +368,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Harold K Berg |
 | producer | Harold K Berg |
 
 ## Stage Crew
@@ -332,6 +383,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dances and Ensembles | Paul Lorenz |
+| Lyrics | Edward J Lambert |
+| Lyrics for "Is This The End?" | Grace Lambert |
+| Music | Edward J Lambert, Gerald Dolin |
+| Music for "Is This The End?" | Grace Lambert |
+| Sketches | Edward J Lambert |
+| Writer, "Life Begins at Four" | Jack Osterman |
 | bookwriter | Jack Osterman |
 
 ## Box Office

@@ -13,8 +13,8 @@ dates:
   opening: "2013-08-08"
   closing: "2014-01-05"
 counts:
-  previews: null
-  performances: 0
+  previews: 34
+  performances: 174
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -107,7 +107,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Eric Ankrim"
+      person_id: "31102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman #1 (Grandma Ida/Lauren/Aaron's Mother)"
+      performer: "Sara Chase"
+      person_id: "98616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man #2 (Reggie/Aaron's Future Son/Edgy Rocker Guy)"
+      performer: "Kristoffer Cusick"
+      person_id: "64186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man #3 (Waiter/Casey's Father/Friendly Therapist)"
+      performer: "Blake Hammond"
+      person_id: "11714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman #2 (Allison/Google)"
+      performer: "Kate Loprest"
+      person_id: "62074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man #1 (Gabe/Edgy British Guy)"
+      performer: "Bryce Ryness"
+      person_id: "13336"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Aaron; Man #1; Man #2; Man #3"
+      performer: "Eric Ankrim"
+      person_id: "31102"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron; Man #1; Man #2; Man #3"
+      performer: "Kevin Kern"
+      person_id: "63653"
+      covers: null
+      start: null
+      end: null
+    - character: "Casey; Woman #1; Woman #2"
+      performer: "Vicki Noon"
+      person_id: "107103"
+      covers: null
+      start: null
+      end: null
+    - character: "Casey; Woman #1; Woman #2"
+      performer: "Sydney Shepherd"
+      person_id: "102575"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -119,6 +185,26 @@ people:
       role: "orchestrator"
       name: "August Eriksmoen"
       person_id: "7666"
+    - department: "music"
+      role: "Music Director"
+      name: "Dominick Amendum"
+      person_id: "23880"
+    - department: "music"
+      role: "Conductor"
+      name: "Dominick Amendum"
+      person_id: "23880"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matt Hinkley"
+      person_id: "76587"
+    - department: "music"
+      role: "Orchestrations"
+      name: "August Eriksmoen"
+      person_id: "7666"
+    - department: "music"
+      role: "Vocal and Incidental Music Arrangements"
+      name: "Dominick Amendum"
+      person_id: "23880"
     - department: "direction"
       role: "director"
       name: "Bill Berry"
@@ -135,6 +221,22 @@ people:
       role: "associate choreographer"
       name: "Lee A Wilkins"
       person_id: "65545"
+    - department: "direction"
+      role: "Director"
+      name: "Bill Berry"
+      person_id: "11042"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Josh Rhodes"
+      person_id: "60323"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Lee A Wilkins"
+      person_id: "65545"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Brandon Ivie"
+      person_id: "12653"
     - department: "design"
       role: "associate video designer"
       name: "Brad Peterson"
@@ -175,6 +277,50 @@ people:
       role: "associate scenic designer"
       name: "Steven C Kemp"
       person_id: "101634"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair Design"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Steven Kemp"
+      person_id: "pbp-stevenkemp"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jana Hoglund"
+      person_id: "52443"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Brad Peterson"
+      person_id: "12581"
+    - department: "design"
+      role: "Assistant Scenic and Video Designer"
+      name: "Hana S. Kim"
+      person_id: "pbp-hanaskim"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Kara Harmon"
+      person_id: "pbp-karaharmon"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
   producers:
     - role: "co-producer (original)"
       name: "A Contemporary Theatre"
@@ -188,6 +334,24 @@ people:
     - role: "producer (in association with )"
       name: "Yasuhiro Kawana"
       person_id: "112247"
+    - role: "Producer"
+      name: "Junkyard+Dog+Productions"
+      person_id: "61547"
+    - role: "Producer"
+      name: "Stem Productions"
+      person_id: "pbp-stemproductions"
+    - role: "Producer"
+      name: "Altar Identity Studios"
+      person_id: "pbp-altaridentitystudios"
+    - role: "Producer"
+      name: "Alex and Katya Lukianov"
+      person_id: "pbp-alexandkatyalukianov"
+    - role: "Producer"
+      name: "Jim and Susan Blair"
+      person_id: "pbp-jimandsusanblair"
+    - role: "Producer"
+      name: "Linda and Bill Potter"
+      person_id: "pbp-lindaandbillpotter"
   crew:
     - role: "production stage manager"
       name: "Arturo E Porazzi"
@@ -199,6 +363,15 @@ people:
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "assistant stage manager"
+      name: "Laura Wilson"
+      person_id: "65036"
+    - role: "Production Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Stage Manager"
+      name: "Gary Mickelson"
+      person_id: "37743"
+    - role: "Assistant Stage Manager"
       name: "Laura Wilson"
       person_id: "65036"
   orchestra:
@@ -229,6 +402,38 @@ people:
     - instrument: "drums"
       performer: "Steve Bartosik"
       person_id: "101478"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Dominick Amendum"
+      person_id: "23880"
+      chair: null
+    - instrument: "Keyboard 2/Guitars"
+      performer: "Matt Hinkley"
+      person_id: "76587"
+      chair: null
+    - instrument: "Bass"
+      performer: "Randy Landau"
+      person_id: "91378"
+      chair: null
+    - instrument: "Drums"
+      performer: "Steve Bartosik"
+      person_id: "101478"
+      chair: null
+    - instrument: "Guitars"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+    - instrument: "Reeds/Keyboard 3"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Keyboard/Drum Programmer"
+      performer: "Bryan Crook"
+      person_id: "13292"
+      chair: null
+    - instrument: "Reeds/Keyboard 3"
+      performer: "Marc Phaneuf"
+      person_id: "72038"
       chair: null
   replacements: []
 box_office:
@@ -389,10 +594,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -428,8 +631,9 @@ First Date is a musical with a book by Austin Winsberg and music and lyrics by A
 | --- | --- |
 | Opened | 2013-08-08 |
 | Previewed from | 2013-07-09 |
+| Previews | 34 |
 | Closed | 2014-01-05 |
-| Performances | unknown |
+| Performances | 174 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
@@ -447,24 +651,44 @@ No pre-Broadway engagement recorded.
 | Aaron | Kevin Kern |
 | Casey | Krysta Rodriguez |
 | Man #1 | Bryce Ryness |
+| Man #1 (Gabe/Edgy British Guy) | Bryce Ryness |
 | Man #2 | Eric Ankrim |
 | Man #2 | Kristoffer Cusick |
+| Man #2 (Reggie/Aaron's Future Son/Edgy Rocker Guy) | Kristoffer Cusick |
 | Man #3 | Blake Hammond |
+| Man #3 (Waiter/Casey's Father/Friendly Therapist) | Blake Hammond |
+| Unnamed role | Eric Ankrim |
 | Woman #1 | Sydney Shepherd |
 | Woman #1 | Sara Chase |
+| Woman #1 (Grandma Ida/Lauren/Aaron's Mother) | Sara Chase |
 | Woman #2 | Vicki Noon |
 | Woman #2 | Kate Loprest |
+| Woman #2 (Allison/Google) | Kate Loprest |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aaron; Man #1; Man #2; Man #3 | Eric Ankrim | Understudy/Swing |
+| Aaron; Man #1; Man #2; Man #3 | Kevin Kern | Understudy/Swing |
+| Casey; Woman #1; Woman #2 | Sydney Shepherd | Understudy/Swing |
+| Casey; Woman #1; Woman #2 | Vicki Noon | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Matt Hinkley |
+| Conductor | Dominick Amendum |
+| Music Director | Dominick Amendum |
+| Orchestrations | August Eriksmoen |
+| Vocal and Incidental Music Arrangements | Dominick Amendum |
 | lyricist | Alan Zachary |
 | orchestrator | August Eriksmoen |
 
@@ -472,6 +696,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Brandon Ivie |
+| Associate Choreographer | Lee A Wilkins |
+| Director | Bill Berry |
+| Musical Staging | Josh Rhodes |
 | assistant director | Brandon Ivie |
 | associate choreographer | Lee A Wilkins |
 | choreographer (musical staging) | Josh Rhodes |
@@ -481,6 +709,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Justin Hall |
+| Assistant Lighting Designer | Karen Spahn |
+| Assistant Scenic and Video Designer | Hana S. Kim |
+| Assistant to the Costume Designer | Kara Harmon |
+| Associate Scenic Designer | Steven Kemp |
+| Associate Sound Designer | Jana Hoglund |
+| Associate Video Designer | Brad Peterson |
+| Costume Design | David C Woolard |
+| Hair Design | Josh Marquette |
+| Lighting Design | Mike Baldassari |
+| Sound Design | Kai Harada |
 | assistant costume designer | Justin Hall |
 | assistant lighting designer | Karen Spahn |
 | associate scenic designer | Steven C Kemp |
@@ -496,6 +735,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | AKA |
+| Assistant Company Manager | Amanda Coleman |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Company Manager | Jim Brandeberry |
+| General Manager | Alchemy Production Group LLC, Carl Pasbjerg, Frank Scardino |
+| General Press Representative | The Hartman Group |
+| Press Representative | Emily McGill, Michael Hartman, Wayne Wolfe |
+| Producer | Alex and Katya Lukianov, Altar Identity Studios, Jim and Susan Blair, Junkyard+Dog+Productions, Linda and Bill Potter, Stem Productions |
 | assistant company manager | Amanda S Coleman |
 | casting | Rachel Hoffman CSA |
 | co-producer (original) | A Contemporary Theatre |
@@ -510,6 +757,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Laura Wilson |
+| Production Stage Manager | Arturo E Porazzi |
+| Stage Manager | Gary Mickelson |
 | assistant stage manager | Laura Wilson |
 | production manager | Juniper Street Productions |
 | production stage manager | Arturo E Porazzi |
@@ -519,6 +769,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Randy Landau |
+| Drums | Steve Bartosik |
+| Guitars | JJ McGeehan |
+| Keyboard 1 | Dominick Amendum |
+| Keyboard 2/Guitars | Matt Hinkley |
+| Keyboard/Drum Programmer | Bryan Crook |
+| Reeds/Keyboard 3 | Charles Pillow, Marc Phaneuf |
 | bass | Randy Landau |
 | drums | Steve Bartosik |
 | guitars | JJ McGeehan |
@@ -531,6 +788,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Austin Winsberg |
+| Dance Captain | Kevin Kern |
+| Music Coordinator | Michael Keller |
+| Music Preparation | Ryan Driscoll, Zach Redler |
+| Music Supervision | Dominick Amendum |
+| Music and Lyrics | Alan Zachary, Michael Weiner |
+| Originally co-produced by | ACT Theatre, The 5th Avenue Theatre |
+| Produced in Association with | Alhadeff Productions, Edward and Mimi Kirsch, Frank and Denise Phillips, Jeff and Julie Goldstein, John Yonover, Kevin and Lynn Foley, Land Line Productions, Laura Little Productions, Pat Halloran, Remmel T. Dickinson, ShadowCatcher Entertainment, Sheri Biller &amp; Les Biller, Steve &amp; Paula Reynolds, Tom and Connie Walsh, Tony Meola, Vijay and Sita Vashee, Yasuhiro Kawana |
+| Production Management | Juniper Street Productions |
+| Scenic and Media Design | David Gallo |
 | bookwriter | Austin Winsberg |
 | dance captain | Kevin Kern |
 | moving light programmer | Jason Marin |
@@ -573,12 +840,9 @@ Having overheard Casey talking to herself about wanting a burger, Aaron asks her
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

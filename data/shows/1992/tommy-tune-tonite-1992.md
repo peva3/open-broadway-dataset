@@ -7,13 +7,13 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-12-25"
   opening: "1992-12-28"
-  closing: null
+  closing: "1993-01-03"
 counts:
-  previews: null
+  previews: 4
   performances: 10
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Gershwin Theatre"
       city: "New York"
       start: "1992-12-28"
-      end: null
+      end: "1993-01-03"
       note: null
   pre_broadway:
     flagged: false
@@ -58,7 +58,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Frantz Hall"
+      person_id: "36240"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby for Robert Fowler and Frantz Hall"
+      performer: "David Jackson"
+      person_id: "21882"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,10 +79,86 @@ people:
       role: "musical director"
       name: "Michael Biagi"
       person_id: "78469"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Biagi"
+      person_id: "78469"
+    - department: "music"
+      role: "Overture and other numbers orchestrated"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Arrangements and/or orchestrations"
+      name: "Michael Biagi"
+      person_id: "78469"
+    - department: "music"
+      role: "Arrangements and/or orchestrations"
+      name: "Randall Biagi"
+      person_id: "pbp-randallbiagi"
+    - department: "music"
+      role: "Arrangements and/or orchestrations"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
+      role: "Arrangements and/or orchestrations"
+      name: "Bob Holloway"
+      person_id: "pbp-bobholloway"
+    - department: "music"
+      role: "Arrangements and/or orchestrations"
+      name: "Dick Lieb"
+      person_id: "23497"
+    - department: "music"
+      role: "Arrangements and/or orchestrations"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "Arrangements and/or orchestrations"
+      name: "Michael Reeder"
+      person_id: "pbp-michaelreeder"
+    - department: "music"
+      role: "Arrangements and/or orchestrations"
+      name: "Alex Rybeck"
+      person_id: "2542"
+    - department: "music"
+      role: "Arrangements and/or orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "direction"
       role: "director"
       name: "Jeff Calhoun"
       person_id: "54150"
+    - department: "direction"
+      role: "Director"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Choreographic contributions"
+      name: "Charles \"Honi\" Coles"
+      person_id: "pbp-charleshonicoles"
+    - department: "direction"
+      role: "Choreographic contributions"
+      name: "Tripp Hanson"
+      person_id: "106181"
+    - department: "direction"
+      role: "Choreographic contributions"
+      name: "Alan Johnson"
+      person_id: "1852"
+    - department: "direction"
+      role: "Choreographic contributions"
+      name: "Leslie J. Lockery"
+      person_id: "pbp-lesliejlockery"
+    - department: "direction"
+      role: "Choreographic contributions"
+      name: "Ann Reinking"
+      person_id: "5393"
+    - department: "direction"
+      role: "Choreographic contributions"
+      name: "Hal Shane"
+      person_id: "42936"
+    - department: "direction"
+      role: "Choreographic contributions"
+      name: "Ronald Young"
+      person_id: "95829"
     - department: "design"
       role: "sound designer"
       name: "David Dansky"
@@ -90,6 +179,26 @@ people:
       role: "costume designer"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Dansky"
+      person_id: "21658"
   producers:
     - role: "associate producer"
       name: "David Wolfe"
@@ -97,8 +206,23 @@ people:
     - role: "producer"
       name: "William E Simon"
       person_id: "110553"
+    - role: "Producer"
+      name: "Pierre Cossette"
+      person_id: "pbp-pierrecossette"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "William E Simon"
+      person_id: "110553"
+    - role: "Associate Producer"
+      name: "Phillip Oesterman"
+      person_id: "89924"
   crew:
     - role: "stage manager"
+      name: "Jay Rabins"
+      person_id: "53339"
+    - role: "Stage Manager"
       name: "Jay Rabins"
       person_id: "53339"
   orchestra: []
@@ -142,12 +266,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -175,13 +295,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1992-12-28 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1992-12-25 |
+| Previews | 4 |
+| Closed | 1993-01-03 |
 | Performances | 10 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Gershwin Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,30 +315,46 @@ No pre-Broadway engagement recorded.
 | Performer | Tommy Tune |
 | Performer | David Jackson |
 | Performer | Frantz G Hall |
+| Performer | Frantz Hall |
 | Performer | Robert Fowler |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby for Robert Fowler and Frantz Hall | David Jackson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Arrangements and/or orchestrations | Alex Rybeck, Bob Holloway, Dick Lieb, Harold Wheeler, Michael Biagi, Michael Reeder, Peter Matz, Randall Biagi, Wally Harper |
+| Musical Director | Michael Biagi |
+| Overture and other numbers orchestrated | Don Sebesky |
 | musical director | Michael Biagi |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographic contributions | Alan Johnson, Ann Reinking, Charles "Honi" Coles, Hal Shane, Leslie J. Lockery, Ronald Young, Tripp Hanson |
+| Director | Jeff Calhoun |
 | director | Jeff Calhoun |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Willa Kim |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Scenic Design | Tony Walton |
+| Sound Design | David Dansky |
 | costume designer | Willa Kim |
 | lighting designer | Jules Fisher |
 | logo designer | Todd Ruff |
@@ -228,6 +365,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Phillip Oesterman |
+| Company Manager | Alan R Markinson |
+| General Manager | Stuart Thompson |
+| General Press Representative | Aperture Public Relations |
+| Producer | James M Nederlander, Pierre Cossette, William E Simon |
 | associate producer | David Wolfe |
 | company manager | Alan R Markinson |
 | general manager | Stuart Thompson |
@@ -238,6 +380,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Jay Rabins |
 | stage manager | Jay Rabins |
 
 ## Orchestra
@@ -248,6 +391,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Produce | David Wolfe |
+| Overture Arrangements | Mark Hummel |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -281,16 +426,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

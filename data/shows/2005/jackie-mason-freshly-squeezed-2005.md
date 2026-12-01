@@ -13,13 +13,13 @@ dates:
   opening: "2005-03-23"
   closing: "2005-09-04"
 counts:
-  previews: null
+  previews: 14
   performances: 172
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2005-03-23"
       end: "2005-09-04"
@@ -247,7 +247,7 @@ sources:
 
 # Jackie Mason: Freshly Squeezed
 
-*Original play · opened 23 March 2005 at the Hayes Theatre, New York*
+*Original play · opened 23 March 2005 at the Helen Hayes Theatre, New York*
 
 ## Run
 
@@ -255,11 +255,12 @@ sources:
 | --- | --- |
 | Opened | 2005-03-23 |
 | Previewed from | — |
+| Previews | 14 |
 | Closed | 2005-09-04 |
 | Performances | 172 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -277,6 +278,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

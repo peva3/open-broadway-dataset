@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "St. James Theatre"
+      city: "New York"
+      start: "1948-10-11"
+      end: "1950-09-09"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Forrest Theatre"
-        city: "Philadelphia"
-        start: "1948-10-11"
-        end: "1950-09-09"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -345,7 +345,123 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Joan Chandler"
+      person_id: "55858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Reggie"
+      performer: "Douglas Deane"
+      person_id: "25657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Patricia"
+      performer: "Marie Foster"
+      person_id: "73462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Professor; Dancer"
+      performer: "John Friend"
+      person_id: "57495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Dan Gallagher"
+      person_id: "pbp-dangallagher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "James C Lane"
+      person_id: "51284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Weber"
+      person_id: "111691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kenneth Whelan"
+      person_id: "63477"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Photographer; Reggie"
+      performer: "James Bird"
+      person_id: "51223"
+      covers: null
+      start: null
+      end: null
+    - character: "Charley Wykeham"
+      performer: "Douglas Deane"
+      person_id: "25657"
+      covers: null
+      start: null
+      end: null
+    - character: "Amy Spettigue"
+      performer: "Marie Foster"
+      person_id: "73462"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Francis Chesney"
+      performer: "Dan Gallagher"
+      person_id: "pbp-dangallagher"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Spettigue"
+      performer: "James C Lane"
+      person_id: "51284"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack Chesney"
+      performer: "Cornell MacNeil"
+      person_id: "19831"
+      covers: null
+      start: null
+      end: null
+    - character: "Kitty Verdun"
+      performer: "Betty Oakes"
+      person_id: "10762"
+      covers: null
+      start: null
+      end: null
+    - character: "Brassett"
+      performer: "Stowe Phelps"
+      person_id: "101789"
+      covers: null
+      start: null
+      end: null
+    - character: "Donna Lucia D'Alvadorez"
+      performer: "Katharine Reeve"
+      person_id: "62175"
+      covers: null
+      start: null
+      end: null
+    - character: "Wilkinson"
+      performer: "Ernest Taylor"
+      person_id: "31589"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -365,6 +481,30 @@ people:
       role: "orchestrator"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Goberman"
+      person_id: "77335"
+    - department: "music"
+      role: "Musical Director"
+      name: "Edward Simons"
+      person_id: "28298"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements and Direction"
+      name: "Gerry Dolin"
+      person_id: "40107"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Fred Danielli"
@@ -377,6 +517,22 @@ people:
       role: "choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
   producers:
     - role: "producer"
       name: "Ernest H Martin"
@@ -384,6 +540,12 @@ people:
     - role: "producer (in association with)"
       name: "Gwen Rickard"
       person_id: "42415"
+    - role: "Producer"
+      name: "Cy Feuer"
+      person_id: "20160"
+    - role: "Producer"
+      name: "Ernest H Martin"
+      person_id: "31506"
   crew:
     - role: "stage manager"
       name: "Dan Sattler"
@@ -394,8 +556,37 @@ people:
     - role: "production stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "Production Stage Manager"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Stage Manager"
+      name: "Dan W Sattler"
+      person_id: "20764"
+    - role: "Assistant Stage Manager"
+      name: "John Friend"
+      person_id: "57495"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Toni Stuart"
+      person_id: "105814"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Dusty McCaffrey"
+      person_id: "25957"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Gordon West"
+      person_id: "41369"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Ruth McVayne"
+      person_id: "97317"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "William Scully"
+      person_id: "pbp-williamscully"
+      character: "Singer; Photographer; Reggie"
 box_office:
   source: null
   first_week: null
@@ -440,18 +631,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -472,7 +658,7 @@ sources:
 
 # Where's Charley?
 
-*Original musical · opened 11 October 1948 at the Forrest Theatre, Philadelphia*
+*Original musical · opened 11 October 1948 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -484,31 +670,30 @@ Where's Charley? is a musical with music and lyrics by Frank Loesser and book by
 | --- | --- |
 | Opened | 1948-10-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-09-09 |
 | Performances | 792 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Forrest Theatre | Philadelphia | 1948-10-11 | 1950-09-09 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| A Professor; Dancer | John Friend |
 | Amy Spettigue | Allyn Ann McLerie |
 | Brassett | John Lynds |
 | Charley Wykeham | Ray Bolger |
 | Dancer | Susan Stewart |
 | Dancer | Vicki Barrett |
 | Dancer | Walter Rinner |
+| Dancer | William Weber |
 | Dancer | Bill Weber |
 | Dancer | Bobby Harrell |
 | Dancer | Alex Dunaeff |
@@ -516,16 +701,20 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Geraldine Delaney |
 | Dancer | Hazel Patterson |
 | Dancer | Ken Whelan |
+| Dancer | Kenneth Whelan |
 | Dancer | Marcia Maier |
 | Dancer | Marge Ellis |
 | Dancer | Mary Alice Bingham |
 | Dancer | Nina Starkey |
 | Dancer | Ray Kyle |
+| Dancer; Patricia | Marie Foster |
+| Dancer; Reggie | Douglas Deane |
 | Donna Lucia D'Alvadorez | Jane Lawrence |
 | Jack Chesney | Byron Palmer |
 | Kitty Verdun | Doretta Morrow |
 | Mr. Spettigue | Horace Cooper |
 | Patricia | Marie Foster |
+| Photographer | James C Lane |
 | Photographer | James Lane |
 | Professor | John Friend |
 | Reggie | Douglas Deane |
@@ -546,19 +735,46 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singer | Marian Baird |
 | Singer | Rae Abruzzo |
 | Singer | Robert Baird |
+| Singer | Dan Gallagher |
 | Sir Francis Chesney | Paul England |
+| Unnamed role | Joan Chandler |
 | Wilkinson | Edgar Kent |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amy Spettigue | Marie Foster | Understudy/Swing |
+| Brassett | Stowe Phelps | Understudy/Swing |
+| Charley Wykeham | Douglas Deane | Understudy/Swing |
+| Donna Lucia D'Alvadorez | Katharine Reeve | Understudy/Swing |
+| Jack Chesney | Cornell MacNeil | Understudy/Swing |
+| Kitty Verdun | Betty Oakes | Understudy/Swing |
+| Mr. Spettigue | James C Lane | Understudy/Swing |
+| Photographer; Reggie | James Bird | Understudy/Swing |
+| Sir Francis Chesney | Dan Gallagher | Understudy/Swing |
+| Wilkinson | Ernest Taylor | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Toni Stuart | Replacement Performer |
+| Dancer | Dusty McCaffrey | Replacement Performer |
+| Dancer | Gordon West | Replacement Performer |
+| Singer | Ruth McVayne | Replacement Performer |
+| Singer; Photographer; Reggie | William Scully | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Hans Spialek, Ted Royal |
+| Musical Director | Edward Simons, Max Goberman |
+| Orchestrations | Philip J Lang |
+| Vocal Arrangements and Direction | Gerry Dolin |
 | lyricist | Frank Loesser |
 | musical director | Edward Simons |
 | orchestrator | Hans Spialek |
@@ -568,18 +784,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Director | George Abbott |
 | assistant to the choreographer | Fred Danielli |
 | choreographer | George Balanchine |
 | director | George Abbott |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | David Ffolkes |
+| Scenic Design | David Ffolkes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Leo Rose |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Mary March |
+| Producer | Cy Feuer, Ernest H Martin |
 | general manager | Leo Rose |
 | general press representative | Karl Bernstein |
 | press representative | Mary March |
@@ -590,6 +815,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Friend |
+| Production Stage Manager | Robert E Griffith |
+| Stage Manager | Dan W Sattler |
 | assistant stage manager | John Friend |
 | production stage manager | Robert Griffith |
 | stage manager | Dan Sattler |
@@ -602,6 +830,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to David Ffolkes | Frank Thompson |
+| Based on the play "Charley's Aunt" | Brandon Thomas |
+| Book | George Abbott |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
+| Music Contractor | Henry Topper |
+| Produced in Association with | Gwen Rickard |
 | assistant to david ffolkes | Frank Thompson |
 | bookwriter | George Abbott |
 | music contractor | Henry Topper |
@@ -642,15 +877,12 @@ In a garden, Charley is returning from having …
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

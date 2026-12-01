@@ -667,6 +667,174 @@ people:
       start: null
       end: null
       note: null
+    - character: "Geranium"
+      performer: "Geranium"
+      person_id: "pbp-geranium"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosamanda; Ensemble"
+      performer: "Lilian Bond"
+      person_id: "67232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucetta; Ensemble"
+      performer: "Louise Brooks"
+      person_id: "69367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain of the Guard"
+      performer: "G Davidson Clark"
+      person_id: "37288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice; Ensemble"
+      performer: "Elsie Connor"
+      person_id: "30317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guiseppa; Ensemble"
+      performer: "Rita Crane"
+      person_id: "93460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer from Paris; Ensemble"
+      performer: "Evelyn Crowell"
+      person_id: "32844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giacomo; Ensemble"
+      performer: "Frank Cullen"
+      person_id: "35341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Turnkey; Ensemble"
+      performer: "Jackson Fairchild"
+      person_id: "50849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paulo; Ensemble"
+      performer: "David Gerry"
+      person_id: "21765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tito; Ensemble"
+      performer: "Harry Goldberg"
+      person_id: "43994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop; Ensemble"
+      performer: "Gean Greenwald"
+      person_id: "37862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spanish Ambassador's Daughter; Ensemble"
+      performer: "Carol Kingsbury"
+      person_id: "14754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Bishop; Ensemble"
+      performer: "Wallace Magill"
+      person_id: "108838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady from Milan; Ensemble"
+      performer: "Margaret Manners"
+      person_id: "72547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Herald; Ensemble"
+      performer: "Alphonso Mullarkey"
+      person_id: "4037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady from Pisa; Ensemble"
+      performer: "Elsie Pedrick"
+      person_id: "30410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady from Naples; Ensemble"
+      performer: "Irma Philbin"
+      person_id: "48684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady from Rome; Ensemble"
+      performer: "Blanche Satchell"
+      person_id: "11853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marco; Ensemble"
+      performer: "Sidney Schlesser"
+      person_id: "100164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant; Ensemble"
+      performer: "Martin Sheppard"
+      person_id: "75361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jester; Ensemble"
+      performer: "Clement Taylor"
+      person_id: "18973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silvia; Ensemble"
+      performer: "Vivian Wilson"
+      person_id: "108221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Martin Leroy"
+      person_id: "75301"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -683,12 +851,32 @@ people:
       role: "musical director"
       name: "Han Fredhoven"
       person_id: "43031"
+    - department: "music"
+      role: "Musical Director"
+      name: "Han Fredhoven"
+      person_id: "43031"
+    - department: "music"
+      role: "Orchestration"
+      name: "Domenico Savino"
+      person_id: "23862"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar J MacGregor"
       person_id: "26915"
     - department: "direction"
       role: "choreographer"
+      name: "LeRoy Prinz"
+      person_id: "65462"
+    - department: "direction"
+      role: "Staging"
+      name: "Clifford Brooke"
+      person_id: "19059"
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Choreographer"
       name: "LeRoy Prinz"
       person_id: "65462"
     - department: "design"
@@ -699,7 +887,22 @@ people:
       role: "costume designer"
       name: "William H Matthews"
       person_id: "110759"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Design"
+      name: "W.h. Matthews Jr."
+      person_id: "108695"
+  producers:
+    - role: "Producer"
+      name: "Earl Carroll"
+      person_id: "26358"
   crew: []
   orchestra: []
   replacements: []
@@ -765,6 +968,7 @@ sources:
 | --- | --- |
 | Opened | 1929-02-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-05-11 |
 | Performances | 111 |
 | Intermissions | 0 |
@@ -781,12 +985,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Herald | Alphonso Mullarkey |
+| A Herald; Ensemble | Alphonso Mullarkey |
+| Another Bishop; Ensemble | Wallace Magill |
 | Another Harlequin | Charles Columbus |
+| Beatrice; Ensemble | Elsie Connor |
+| Bishop; Ensemble | Gean Greenwald |
 | Caponetti | Jay Brennan |
+| Captain of the Guard | G Davidson Clark |
 | Captain of the Guard | G Davison Clark |
 | Corporal | Stuart N Farrington |
 | Count Matteo Di Brozzo | Lionel Atwill |
 | Dancer from Paris | Evelyn Crowell |
+| Dancer from Paris; Ensemble | Evelyn Crowell |
 | Duchess of Venice | Ethel Jane Walker |
 | Duke of Venice | Theo Karle |
 | Enrico | Frank Fiore |
@@ -836,6 +1046,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Margaret Manners |
 | Ensemble | Marion Harcke |
 | Ensemble | Martin Le Roy |
+| Ensemble | Martin Leroy |
 | Ensemble | Autumn Simms |
 | Ensemble | Nelda Kincaid |
 | Ensemble | Odessa Morgan |
@@ -851,25 +1062,42 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Patterson |
 | Fioretta Pepoli | Dorothy Knapp |
 | Geranium | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Geranium | Geranium |
 | Giacomo | Frank Cullen |
+| Giacomo; Ensemble | Frank Cullen |
+| Guiseppa; Ensemble | Rita Crane |
 | Harlequin | Nelson Snow |
 | Jester | Clement Taylor |
+| Jester; Ensemble | Clement Taylor |
 | Julio Pepoli | Leon Errol |
+| Lady from Milan; Ensemble | Margaret Manners |
+| Lady from Naples; Ensemble | Irma Philbin |
 | Lady from Pisa | Elsie Pedrick |
+| Lady from Pisa; Ensemble | Elsie Pedrick |
 | Lady from Rome | Blanche Satchell |
+| Lady from Rome; Ensemble | Blanche Satchell |
 | Lucetta | Louise Brooks |
+| Lucetta; Ensemble | Louise Brooks |
 | Luigi | Giovanni Guerreri |
 | Marchesa Vera Di Livio | Fanny Brice |
 | Marco | Sidney Schlesser |
+| Marco; Ensemble | Sidney Schlesser |
 | Marquis Filippo Di Livio | Charles Howard |
 | Orsino (Count di Rovani) | George Houston |
+| Paulo; Ensemble | David Gerry |
 | Pietro | Leonard Trion |
 | Roberto | August Lindauer |
 | Rosa | Peggy Taylor |
+| Rosamanda; Ensemble | Lilian Bond |
 | Sergeant | Martin Sheppard |
+| Sergeant; Ensemble | Martin Sheppard |
 | Silvia | Vivian Wilson |
+| Silvia; Ensemble | Vivian Wilson |
 | Soldier | Vic Banks |
+| Spanish Ambassador's Daughter; Ensemble | Carol Kingsbury |
 | Tito | Harry Goldberg |
+| Tito; Ensemble | Harry Goldberg |
+| Turnkey; Ensemble | Jackson Fairchild |
 | Ugo | Leo Pardello |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -878,10 +1106,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Han Fredhoven |
+| Orchestration | Domenico Savino |
 | lyricist | G Romilli |
 | musical director | Han Fredhoven |
 | orchestrator | Domenico Savino |
@@ -890,6 +1124,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | LeRoy Prinz |
+| Staging | Clifford Brooke, Edgar MacGregor |
 | choreographer | LeRoy Prinz |
 | director (staging) | Edgar J MacGregor |
 
@@ -897,12 +1133,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire, W.h. Matthews Jr. |
+| Scenic Design | Clark Robinson |
 | costume designer | William H Matthews |
 | scenic designer | Clark Robinson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Earl Carroll |
 
 ## Stage Crew
 
@@ -916,6 +1156,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Billy Rose, Grace Henry, Jo Trent |
+| Book | Earl Carroll |
+| Book Adaptor | Charlton Andrews |
+| Lyrics | G Romilli, George Babgy |
+| Music | G Romilli, George Babgy |
+| Production Supervisor | Earl Carroll |
 | bookwriter | Earl Carroll |
 | production supervisor | Earl Carroll |
 

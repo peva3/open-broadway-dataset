@@ -387,7 +387,188 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Policewoman; Singer"
+      performer: "Dorothy Aull"
+      person_id: "24844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Expert"
+      performer: "Kevin Carlisle"
+      person_id: "63606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Expert; Rookie Cop; Singer"
+      performer: "John Dorrin"
+      person_id: "57294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Expert"
+      performer: "Jeff Duncan"
+      person_id: "54166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Expert; Roderick"
+      performer: "David Gold"
+      person_id: "pbp-davidgold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policewoman; Professor's Girl; Singer"
+      performer: "Bette Graham"
+      person_id: "10416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Expert; Rookie Cop; Singer"
+      performer: "Sam Greene"
+      person_id: "98093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policewoman; Singer; Woman in the Window"
+      performer: "Joy Lane"
+      person_id: "60452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant; Singer"
+      performer: "Bruce MacKay"
+      person_id: "13213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Expert; Piggy; Singer"
+      performer: "Byron Mitchell"
+      person_id: "13647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rookie Cop; Singer"
+      performer: "Larry Mitchell"
+      person_id: "64755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Rookie Cop"
+      performer: "Jack Moore"
+      person_id: "50513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Dancer; Expert"
+      performer: "Stan Papich"
+      person_id: "100801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Mr. Morphky; Rookie Cop; Singer"
+      performer: "Michael Roberts"
+      person_id: "79117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Expert; Rookie Cop; Singer"
+      performer: "Robert Roman"
+      person_id: "94751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Instructor; Singer"
+      performer: "Clyde Turner"
+      person_id: "19227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Limey's Wife; Singer"
+      performer: "Elton J Warren"
+      person_id: "30467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Slam's Girl"
+      performer: "Elmarie Wendel"
+      person_id: "30139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rookie Cop; Singer"
+      performer: "Nat Wright"
+      person_id: "83764"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Katey O'Shea"
+      performer: "Dorothy Aull"
+      person_id: "24844"
+      covers: null
+      start: null
+      end: null
+    - character: "Brains"
+      performer: "Kevin Carlisle"
+      person_id: "63606"
+      covers: null
+      start: null
+      end: null
+    - character: "Brawn"
+      performer: "Buzz Halliday"
+      person_id: "13615"
+      covers: null
+      start: null
+      end: null
+    - character: "Estelle O'Shea"
+      performer: "Doreen McLean"
+      person_id: "24582"
+      covers: null
+      start: null
+      end: null
+    - character: "Principal"
+      performer: "Alice Nunn"
+      person_id: "3407"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain"
+      performer: "Michael Roberts"
+      person_id: "79117"
+      covers: null
+      start: null
+      end: null
+    - character: "George"
+      performer: "Doug Rogers"
+      person_id: "25607"
+      covers: null
+      start: null
+      end: null
+    - character: "Ethel Potts; Mary Potts"
+      performer: "Joanne Spiller"
+      person_id: "56141"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -399,8 +580,28 @@ people:
       role: "orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice Levine"
+      person_id: "77183"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Maurice Levine"
+      person_id: "77183"
     - department: "direction"
       role: "choreographer"
+      name: "Anna Sokolow"
+      person_id: "5696"
+    - department: "direction"
+      role: "Director"
+      name: "Marc Daniels"
+      person_id: "71993"
+    - department: "direction"
+      role: "Choreographer"
       name: "Anna Sokolow"
       person_id: "5696"
     - department: "design"
@@ -411,11 +612,21 @@ people:
       role: "costume designer"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
   producers:
     - role: "producer (in association with)"
       name: "Anderson Lawler"
       person_id: "4504"
     - role: "producer"
+      name: "Thomas Noyes"
+      person_id: "104679"
+    - role: "Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+    - role: "Producer"
       name: "Thomas Noyes"
       person_id: "104679"
   crew:
@@ -425,6 +636,15 @@ people:
     - role: "production stage manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "Production Stage Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Stage Manager"
+      name: "Beau Tilden"
+      person_id: "8943"
   orchestra: []
   replacements: []
 box_office:
@@ -456,12 +676,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -488,6 +706,7 @@ sources:
 | --- | --- |
 | Opened | 1957-10-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-11-16 |
 | Performances | 36 |
 | Intermissions | 1 |
@@ -503,6 +722,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Boy; Dancer; Expert | Stan Papich |
 | Brains | Peter Conlow |
 | Brawn | Norma Douglas |
 | Captain | Alan Bunce |
@@ -522,27 +742,44 @@ No pre-Broadway engagement recorded.
 | Dancer | Judith Coy |
 | Dancer | Kate Friedlich |
 | Dancer | Shawneequa Baker |
+| Dancer; Expert | Jeff Duncan |
+| Dancer; Expert | Kevin Carlisle |
+| Dancer; Expert; Roderick | David Gold |
+| Dancer; Rookie Cop | Jack Moore |
 | Estelle O'Shea | Benay Venuta |
 | Ethel Potts | Michele Burke |
 | Expert | Stan Papich |
 | Expert | Byron Mitchell |
 | Expert | Kevin Carlisle |
+| Expert; Piggy; Singer | Byron Mitchell |
+| Expert; Rookie Cop; Singer | John Dorrin |
+| Expert; Rookie Cop; Singer | Robert Roman |
+| Expert; Rookie Cop; Singer | Sam Greene |
 | George | Dick Williams |
+| Guard; Mr. Morphky; Rookie Cop; Singer | Michael Roberts |
 | Instructor | Clyde Turner |
+| Instructor; Singer | Clyde Turner |
 | Katey O'Shea | Nancy Walker |
 | Limey | Hank Jones |
 | Limey's Wife | Elton J Warren |
+| Limey's Wife; Singer | Elton J Warren |
 | Mary Potts | Evelyn Russell |
 | Mr. Morphky | Michael Roberts |
 | Mrs. Morphky | Doreen McLean |
 | Mrs. Zimmer | Alice Nunn |
 | Policewoman | Dorothy Aull |
 | Policewoman | Joy Lane |
+| Policewoman; Professor's Girl; Singer | Bette Graham |
+| Policewoman; Singer | Dorothy Aull |
+| Policewoman; Singer; Woman in the Window | Joy Lane |
 | Principal | Alice Pearce |
 | Professor | Ernie Furtado |
 | Rookie Cop | Bob Roman |
 | Rookie Cop | Larry Mitchell |
+| Rookie Cop; Singer | Larry Mitchell |
+| Rookie Cop; Singer | Nat Wright |
 | Sergeant | Bruce MacKay |
+| Sergeant; Singer | Bruce MacKay |
 | Singer | Bette Graham |
 | Singer | Buzz Halliday |
 | Singer | Elmarie Wendel |
@@ -552,6 +789,7 @@ No pre-Broadway engagement recorded.
 | Singer | Michael Roberts |
 | Singer | Nat Wright |
 | Singer | Sam Greene |
+| Singer; Slam's Girl | Elmarie Wendel |
 | Slam | Doug Rogers |
 | Traintime | Frank Rehak |
 
@@ -559,12 +797,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brains | Kevin Carlisle | Understudy/Swing |
+| Brawn | Buzz Halliday | Understudy/Swing |
+| Captain | Michael Roberts | Understudy/Swing |
+| Estelle O'Shea | Doreen McLean | Understudy/Swing |
+| Ethel Potts; Mary Potts | Joanne Spiller | Understudy/Swing |
+| George | Doug Rogers | Understudy/Swing |
+| Katey O'Shea | Dorothy Aull | Understudy/Swing |
+| Principal | Alice Nunn | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Maurice Levine |
+| Orchestrations | Ralph Burns |
+| Vocal Arrangements | Maurice Levine |
 | lyricist | David Craig |
 | orchestrator | Ralph Burns |
 
@@ -572,12 +826,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Anna Sokolow |
+| Director | Marc Daniels |
 | choreographer | Anna Sokolow |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
 | costume designer | Alvin Colt |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -585,6 +842,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Norman Maibaum |
+| General Manager | Richard Horner |
+| Press Representative | Barry Hyams |
+| Producer | Lyn Austin, Thomas Noyes |
 | press representative | Barry Hyams |
 | producer | Thomas Noyes |
 | producer (in association with) | Anderson Lawler |
@@ -593,6 +854,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jean Barrere |
+| Stage Manager | Beau Tilden, Harry Young |
 | production stage manager | Jean Barrere |
 | stage manager | Harry Young |
 
@@ -604,6 +867,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | David Craig, Ellen Violett |
+| Dance Arrangements | John Morris |
+| Lyrics | David Craig |
+| Music | David Baker |
+| Produced In Association with | Anderson Lawler |
 | bookwriter | Ellen Violett |
 | settings/lighting | Jean Eckart |
 
@@ -626,7 +894,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -634,7 +901,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

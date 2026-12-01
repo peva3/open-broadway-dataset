@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-01-29"
   opening: "2004-02-19"
   closing: "2004-04-04"
 counts:
-  previews: null
+  previews: 23
   performances: 54
   intermissions: 0
 runtime_minutes: null
@@ -156,10 +156,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Okra"
+      performer: "Baron Vaughn"
+      person_id: "pbp-baronvaughn"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jackie; Josephine Nicholas Ark Trip; Paula Andrea Bow"
+      performer: "Caroline Stefanie Clay"
+      person_id: "14966"
+      covers: null
+      start: null
+      end: null
+    - character: "Okra; Robert Alexander Trigor; Simon; Yak"
+      performer: "Joseph Edward"
+      person_id: "59568"
+      covers: null
+      start: null
+      end: null
+    - character: "Constantine Trip"
+      performer: "Peter Macon"
+      person_id: "89311"
+      covers: null
+      start: null
+      end: null
+    - character: "Hannah Jordan; Mary Bow"
+      performer: "Tiffany Thompson"
+      person_id: "104893"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Dawn; Peter Nicholas; Sammy Bow"
+      performer: "Ronald Wyche"
+      person_id: "95826"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Vocal Arrangements for \"Didn't It Rain\" and \"Ship of Zion\""
+      name: "Ebony Jo Ann"
+      person_id: "26511"
     - department: "direction"
       role: "assistant director"
       name: "Alyse Rothman"
@@ -188,6 +229,46 @@ people:
       role: "mtc director of artistic development"
       name: "Paige Evans"
       person_id: "86564"
+    - department: "direction"
+      role: "Director"
+      name: "Marion McClinton"
+      person_id: "74142"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ken Roberson"
+      person_id: "63223"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Alyse Rothman"
+      person_id: "4147"
+    - department: "direction"
+      role: "MTC Production Manager / Director of Capital Projects"
+      name: "Michael R Moody"
+      person_id: "79086"
+    - department: "direction"
+      role: "MTC Casting Casting Director"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Andrew D Hamingson"
+      person_id: "4683"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -228,10 +309,71 @@ people:
       role: "video designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Wigs"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Ken Larson"
+      person_id: "pbp-kenlarson"
+    - department: "design"
+      role: "Assistant Set Designers"
+      name: "Dan Kucher"
+      person_id: "pbp-dankucher"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael McAleer"
+      person_id: "78950"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "John McKernon"
+      person_id: "58124"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Assistant Video Designer"
+      name: "Miranda Hardy"
+      person_id: "80360"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Original Producer"
+      name: "The Goodman Theatre"
+      person_id: "pbp-thegoodmantheatre"
   crew:
     - role: "stage manager"
       name: "Cynthia Kocher"
@@ -239,6 +381,12 @@ people:
     - role: "production stage manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "Production Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+    - role: "Stage Manager"
+      name: "Cynthia Kocher"
+      person_id: "20211"
   orchestra: []
   replacements: []
 box_office:
@@ -320,11 +468,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -352,7 +497,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2004-02-19 |
-| Previewed from | — |
+| Previewed from | 2004-01-29 |
+| Previews | 23 |
 | Closed | 2004-04-04 |
 | Performances | 54 |
 | Intermissions | 0 |
@@ -378,6 +524,7 @@ No pre-Broadway engagement recorded.
 | Josephine Nicholas Ark Trip | Alfre Woodard |
 | Mary Bow | Tracie Thoms |
 | Okra | Vaughn |
+| Okra | Baron Vaughn |
 | Paula Andrea Bow | Stephanie Berry |
 | Peter Nicholas | Paul Butler |
 | Robert Alexander Trigor | Peter Francis James |
@@ -391,16 +538,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Constantine Trip | Peter Macon | Understudy/Swing |
+| Eugene Dawn; Peter Nicholas; Sammy Bow | Ronald Wyche | Understudy/Swing |
+| Hannah Jordan; Mary Bow | Tiffany Thompson | Understudy/Swing |
+| Jackie; Josephine Nicholas Ark Trip; Paula Andrea Bow | Caroline Stefanie Clay | Understudy/Swing |
+| Okra; Robert Alexander Trigor; Simon; Yak | Joseph Edward | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Vocal Arrangements for "Didn't It Rain" and "Ship of Zion" | Ebony Jo Ann |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Alyse Rothman |
+| Choreographer | Ken Roberson |
+| Director | Marion McClinton |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Casting Casting Director | David Caparelliotis |
+| MTC Director of Artistic Development | Paige Evans |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Andrew D Hamingson |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Production Manager / Director of Capital Projects | Michael R Moody |
 | assistant director | Alyse Rothman |
 | choreographer | Ken Roberson |
 | director | Marion McClinton |
@@ -413,6 +582,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Michael McAleer |
+| Assistant Lighting Designer | John McKernon |
+| Assistant Set Designer | Josh Zangen, Ken Larson |
+| Assistant Set Designers | Dan Kucher |
+| Assistant Sound Designer | Tony Smolenski IV |
+| Assistant Video Designer | Miranda Hardy |
+| Costume Design | Paul Tazewell |
+| Lighting Design | Ken Billington |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | David Gallo |
+| Sound Design | Dan Moses Schreier |
+| Wigs | Tom Watson |
 | assistant costume designer | Michael McAleer |
 | assistant lighting designer | John McKernon |
 | assistant scenic designer | Josh Zangen |
@@ -428,6 +609,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Gilbert Medina |
+| Company Manager | Denise Cooper |
+| MTC Business Manager | Jeffrey Bledsoe |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Harold Wolpert |
+| Original Producer | The Goodman Theatre |
+| Press Associate | Aaron Meier, Chris Boneau, Jim Byk, Karalee Dawn |
+| Press Representative | Aperture Public Relations |
+| Producer | Manhattan+Theatre+Club |
 | advertising | Inc. Spotco |
 | casting | Nancy Piccione |
 | company manager | Denise Cooper |
@@ -440,6 +631,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Diane DiVita |
+| Stage Manager | Cynthia Kocher |
 | production stage manager | Diane DiVita |
 | stage manager | Cynthia Kocher |
 
@@ -451,6 +644,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "The Seagull" Translation | Curt Columbus |
+| Dance Captain | Stephanie Berry |
+| Inspired by "The Seagull" | Anton Chekhov |
+| MTC Literary Manager | Elizabeth Bennett |
+| Original Music | Daryl Waters |
+| Photographer | Jean Marie Guyaux, Joan Marcus |
+| Playwright | Regina Taylor |
+| Video Design | Wendall K Harrington |
 | cover photography | Jean Marie Guyaux |
 | dance captain | Stephanie Berry |
 | playwright | Regina Taylor |
@@ -488,15 +689,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

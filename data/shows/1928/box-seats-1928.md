@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-04-19"
-  closing: null
+  closing: "1928-05-01"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1928-04-19"
-      end: null
+      end: "1928-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Saxophone Player"
+      performer: "Ted Sutherland"
+      person_id: "pbp-tedsutherland"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +143,15 @@ people:
       role: "director (staging)"
       name: "Edward Massey"
       person_id: "28119"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Massey"
+      person_id: "28119"
   producers:
     - role: "producer"
+      name: "Gordon M Leland"
+      person_id: "41311"
+    - role: "Producer"
       name: "Gordon M Leland"
       person_id: "41311"
   crew: []
@@ -176,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1928-04-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-05-01 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -235,12 +249,17 @@ No pre-Broadway engagement recorded.
 | Noah Lawrence | George N Price |
 | Piano Player | Henry G Hoffschmidt |
 | Saxophone Player | "I" Ted Sutherland |
+| Saxophone Player | Ted Sutherland |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -250,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Massey |
 | director (staging) | Edward Massey |
 
 ## Design
@@ -260,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Gordon M Leland |
 | producer | Gordon M Leland |
 
 ## Stage Crew
@@ -274,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Massey |
 | playwright | Edward Massey |
 
 ## Box Office
@@ -294,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

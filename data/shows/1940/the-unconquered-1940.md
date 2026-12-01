@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Upravdom"
+      performer: "Clifford Dunstan"
+      person_id: "19072"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,11 +192,22 @@ people:
       role: "director (staging)"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+  producers:
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
   crew: []
   orchestra: []
   replacements: []
@@ -263,6 +281,7 @@ Rand sold an option for the adaptation to producer Jerome Mayer and wrote a scri
 | --- | --- |
 | Opened | 1940-02-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-02-17 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -299,12 +318,17 @@ No pre-Broadway engagement recorded.
 | Pavel Syerov | Arthur Pierson |
 | Stephan Timoshenko | George Cotton |
 | Upravdom | Cliff Dunstan |
+| Upravdom | Clifford Dunstan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -314,17 +338,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George Abbott |
 
 ## Stage Crew
 
@@ -338,6 +366,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from "We the Living" | Ayn Rand |
+| Writer | Ayn Rand |
 | playwright | Ayn Rand |
 
 ## Box Office

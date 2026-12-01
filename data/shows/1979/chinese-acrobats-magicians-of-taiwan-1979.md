@@ -38,6 +38,12 @@ people:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
   crew: []
   orchestra: []
   replacements: []
@@ -105,6 +111,7 @@ sources:
 | --- | --- |
 | Opened | 1979-12-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1979-12-30 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -124,6 +131,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,6 +151,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James M Nederlander, Jerome Minskoff |
 | producer | James M Nederlander |
 
 ## Stage Crew

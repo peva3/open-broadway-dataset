@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-03-27"
   opening: "1962-03-28"
   closing: "1962-04-07"
 counts:
-  previews: null
+  previews: 1
   performances: 13
   intermissions: 0
 runtime_minutes: null
@@ -136,6 +136,10 @@ people:
       role: "director"
       name: "José Quintero"
       person_id: "60421"
+    - department: "direction"
+      role: "Director"
+      name: "José Quintero"
+      person_id: "60421"
     - department: "design"
       role: "scenic designer"
       name: "Lester Polakov"
@@ -144,10 +148,31 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Theatre of Michigan Company"
+      person_id: "pbp-theatreofmichigancompany"
+    - role: "Producer"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - role: "Producer"
+      name: "George C Scott"
+      person_id: "38473"
   crew:
     - role: "stage manager"
       name: "Don Garner"
@@ -155,6 +180,12 @@ people:
     - role: "production stage manager"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "Production Stage Manager"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Stage Manager"
+      name: "Don Garner"
+      person_id: "23968"
   orchestra: []
   replacements: []
 box_office:
@@ -219,7 +250,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -257,7 +287,8 @@ Great Day in the Morning is a dramatic stage play written by American playwright
 | Field | Value |
 | --- | --- |
 | Opened | 1962-03-28 |
-| Previewed from | — |
+| Previewed from | 1962-03-27 |
+| Previews | 1 |
 | Closed | 1962-04-07 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -294,6 +325,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -302,12 +337,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Lester Polakov |
+| Scenic Design | Lester Polakov |
 | costume designer | Noel Taylor |
 | scenic designer | Lester Polakov |
 
@@ -315,6 +354,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | James D Proctor |
+| Producer | George C Scott, Theatre of Michigan Company, Theodore Mann |
 | press representative | James D Proctor |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -322,6 +363,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Elliot Martin |
+| Stage Manager | Don Garner |
 | production stage manager | Elliot Martin |
 | stage manager | Don Garner |
 
@@ -333,6 +376,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alice Cannon |
 | playwright | Alice Cannon |
 
 ## Box Office
@@ -360,7 +404,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

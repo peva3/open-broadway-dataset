@@ -142,12 +142,58 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Tradesman; Prologue; Second Priest"
+      performer: "Elliot Bergfeld"
+      person_id: "30049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Greek Woman; First Handmaiden"
+      performer: "Eloise Frazier"
+      person_id: "30195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Shepherd; Amos"
+      performer: "Ben Fry"
+      person_id: "9182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Greek; Servant to Caiaphas"
+      performer: "Percy Ramsey"
+      person_id: "88883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Priest; Hillel; Second Tradesman"
+      performer: "Gordon Sommers"
+      person_id: "41352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Egyptian; Ezra"
+      performer: "George Wendling"
+      person_id: "39596"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Frederick Kitson Cowley"
+      person_id: "36959"
+    - department: "direction"
+      role: "Director"
       name: "Frederick Kitson Cowley"
       person_id: "36959"
     - department: "design"
@@ -158,6 +204,18 @@ people:
       role: "costume designer"
       name: "Ernest Sachs"
       person_id: "82695"
+    - department: "design"
+      role: "Scenic Design"
+      name: "F Ray Leimkuehler"
+      person_id: "33254"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mrs. Ernest Sachs"
+      person_id: "pbp-mrsernestsachs"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mrs. George C. Smith"
+      person_id: "pbp-mrsgeorgecsmith"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -165,8 +223,14 @@ people:
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
+    - role: "Producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
   crew:
     - role: "stage manager"
+      name: "Archer O'Reilly"
+      person_id: "6446"
+    - role: "Stage Manager"
       name: "Archer O'Reilly"
       person_id: "6446"
   orchestra: []
@@ -232,6 +296,7 @@ sources:
 | --- | --- |
 | Opened | 1930-05-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-16 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -248,16 +313,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Greek | Percy Ramsey |
+| A Greek Woman; First Handmaiden | Eloise Frazier |
+| A Greek; Servant to Caiaphas | Percy Ramsey |
 | A Shepherd | Ben Fry |
+| A Shepherd; Amos | Ben Fry |
 | A Vendor | Maudean Jones Crane |
 | A Young Maidservant | Kathryn Cravens |
 | An Egyptian | George Wendling |
+| An Egyptian; Ezra | George Wendling |
 | An Old Woman | Adelaide Kalkman |
 | Annas | Bruce McFarlane |
 | Another Old Woman | Irene Deicke |
 | Caiaphas | Samuel Goddard |
 | First Handmaiden | Eloise Frazier |
+| First Priest; Hillel; Second Tradesman | Gordon Sommers |
 | First Tradesman | Elliot Bergfeld |
+| First Tradesman; Prologue; Second Priest | Elliot Bergfeld |
 | Hillel | Gordon Sommers |
 | Judas Iscariot | Charles Dillon |
 | Rachel | Marion Epstein |
@@ -270,6 +341,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,12 +353,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frederick Kitson Cowley |
 | director | Frederick Kitson Cowley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mrs. Ernest Sachs, Mrs. George C. Smith |
+| Scenic Design | F Ray Leimkuehler |
 | costume designer | Ernest Sachs |
 | scenic designer | F Ray Leimkuehler |
 
@@ -291,6 +369,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -298,6 +377,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Archer O'Reilly |
 | stage manager | Archer O'Reilly |
 
 ## Orchestra
@@ -308,6 +388,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | The Manhattan Little Theatre Club, Inc. |
+| Writer | Mary Parmly Koues Sachs |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

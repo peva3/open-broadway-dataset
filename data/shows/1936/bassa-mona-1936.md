@@ -38,7 +38,14 @@ people:
       role: "director"
       name: "Momodu Johnson"
       person_id: "81578"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Momodu Johnson"
+      person_id: "81578"
+  producers:
+    - role: "Producer"
+      name: "Momodu Johnson"
+      person_id: "81578"
   crew: []
   orchestra: []
   replacements: []
@@ -106,6 +113,7 @@ sources:
 | --- | --- |
 | Opened | 1936-12-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-02-27 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -125,6 +133,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -133,6 +145,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Momodu Johnson |
 | director | Momodu Johnson |
 
 ## Design
@@ -141,7 +154,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Momodu Johnson |
 
 ## Stage Crew
 

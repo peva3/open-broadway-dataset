@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-19"
-  closing: null
+  closing: "1929-01-31"
 counts:
   previews: null
   performances: 80
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1928-11-19"
-      end: null
+      end: "1929-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chamberlain Kasperson"
+      performer: "Frank Frayne"
+      person_id: "35459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chamberlain Balle"
+      performer: "Frank A Howson"
+      person_id: "35156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Sörby"
+      performer: "Claire Townshend"
+      person_id: "18417"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,8 +213,15 @@ people:
       role: "director"
       name: "Blanche Yurka"
       person_id: "11886"
+    - department: "direction"
+      role: "Director"
+      name: "Blanche Yurka"
+      person_id: "11886"
   producers:
     - role: "producer"
+      name: "The Actors Theatre"
+      person_id: "103663"
+    - role: "Producer"
       name: "The Actors Theatre"
       person_id: "103663"
   crew: []
@@ -231,7 +259,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -270,12 +297,13 @@ Themes of visibility and recognition permeate the narrative, featuring character
 | --- | --- |
 | Opened | 1928-11-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-31 |
 | Performances | 80 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -285,8 +313,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Chamberlain Balle | Frank A Howson |
 | Chamberlain Balle | Frank Howson |
 | Chamberlain Flor | Orrin Burke |
+| Chamberlain Kasperson | Frank Frayne |
 | Chamberlain Kasperson | Frank I Frayne |
 | Gina | Blanche Yurka |
 | Graaberg | Richard Skinner |
@@ -302,6 +332,7 @@ No pre-Broadway engagement recorded.
 | Jensen | Jack Daniels |
 | Lt. Ekdal | John Daly Murphy |
 | Molvik | Cecil Clovelly |
+| Mrs. Sörby | Claire Townshend |
 | Petterson | George Bratt |
 | Relling | Frank Monroe |
 | Unnamed role | Claire Townshend |
@@ -314,6 +345,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -322,6 +357,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Blanche Yurka |
 | director | Blanche Yurka |
 
 ## Design
@@ -332,6 +368,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Actors Theatre |
 | producer | The Actors Theatre |
 
 ## Stage Crew
@@ -346,6 +383,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | William Archer |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office
@@ -371,7 +410,6 @@ In the midst of the argument, Gregers returns, stunned to find that the couple a
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

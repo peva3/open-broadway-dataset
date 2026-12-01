@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-09-22"
   opening: "1973-10-03"
   closing: "1973-12-08"
 counts:
-  previews: null
+  previews: 16
   performances: 79
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1973-10-03"
       end: "1973-12-08"
@@ -114,12 +114,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "King Edward VIII"
+      performer: "Anthony Call"
+      person_id: "6140"
+      covers: null
+      start: null
+      end: null
+    - character: "Duchess of Gloucester; Duchess of York; Mary, Princess Royal"
+      performer: "Diana Kirkwood"
+      person_id: "23288"
+      covers: null
+      start: null
+      end: null
+    - character: "Queen Mary"
+      performer: "Carol Teitel"
+      person_id: "14835"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Peter Dews"
+      person_id: "89109"
+    - department: "direction"
+      role: "Director"
       name: "Peter Dews"
       person_id: "89109"
     - department: "design"
@@ -134,6 +156,22 @@ people:
       role: "hair designer"
       name: "Ray Iagnocco"
       person_id: "91545"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Finlay James"
+      person_id: "33768"
+    - department: "design"
+      role: "Costume Design"
+      name: "Finlay James"
+      person_id: "33768"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ray Iagnocco"
+      person_id: "91545"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -141,11 +179,20 @@ people:
     - role: "producer (in association with)"
       name: "Michael Codron"
       person_id: "78543"
+    - role: "Producer"
+      name: "Lester Osterman Productions"
+      person_id: "66857"
   crew:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
     - role: "stage manager"
+      name: "Richard Sterne"
+      person_id: "93169"
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
       name: "Richard Sterne"
       person_id: "93169"
   orchestra: []
@@ -194,11 +241,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -224,7 +268,7 @@ sources:
 
 # Crown Matrimonial
 
-*Original play · opened 03 October 1973 at the Hayes Theatre, New York*
+*Original play · opened 03 October 1973 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -239,12 +283,13 @@ Reviewing the 1973 Broadway production, Clive Barnes called it "a strongly conce
 | Field | Value |
 | --- | --- |
 | Opened | 1973-10-03 |
-| Previewed from | — |
+| Previewed from | 1973-09-22 |
+| Previews | 16 |
 | Closed | 1973-12-08 |
 | Performances | 79 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -272,7 +317,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Duchess of Gloucester; Duchess of York; Mary, Princess Royal | Diana Kirkwood | Understudy/Swing |
+| King Edward VIII | Anthony Call | Understudy/Swing |
+| Queen Mary | Carol Teitel | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,12 +335,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Dews |
 | director | Peter Dews |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Finlay James |
+| Hair Design | Ray Iagnocco |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Finlay James |
 | hair designer | Ray Iagnocco |
 | lighting designer | Neil Peter Jampolis |
 | scenic designer | Finlay James |
@@ -296,6 +354,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Leonard Soloway |
+| Press Representative | Patricia Krawitz, Seymour Krawitz |
+| Producer | Lester Osterman Productions |
 | general manager | Leonard Soloway |
 | press representative | Patricia McLean Krawitz |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -305,6 +366,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Janney |
+| Stage Manager | Richard Sterne |
 | production stage manager | Ben Janney |
 | stage manager | Richard Sterne |
 
@@ -316,6 +379,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Production Design Supervised | Neil Peter Jampolis |
+| Produced in association with | Michael Codron |
+| Writer | Royce Ryton |
 | assistant to mr. jampolis | Karen Roston |
 | playwright | Royce Ryton |
 
@@ -343,15 +409,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

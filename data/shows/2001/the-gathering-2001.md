@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-04-13"
   opening: "2001-04-24"
   closing: "2001-05-13"
 counts:
-  previews: null
+  previews: 12
   performances: 24
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2001-04-24"
       end: "2001-05-13"
@@ -93,7 +93,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Gabe"
+      performer: "Ben Hammer"
+      person_id: "9201"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael"
+      performer: "Ricky Ashley"
+      person_id: "93377"
+      covers: null
+      start: null
+      end: null
+    - character: "Diane"
+      performer: "Ru Flynn"
+      person_id: "96693"
+      covers: null
+      start: null
+      end: null
+    - character: "Egon; Stuart"
+      performer: "Myk Watford"
+      person_id: "83098"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,8 +125,16 @@ people:
       role: "composer (incidental music)"
       name: "Andy Stein"
       person_id: "4908"
+    - department: "music"
+      role: "Composer"
+      name: "Andy Stein"
+      person_id: "4908"
     - department: "direction"
       role: "director"
+      name: "Rebecca Taylor"
+      person_id: "91904"
+    - department: "direction"
+      role: "Director"
       name: "Rebecca Taylor"
       person_id: "91904"
     - department: "design"
@@ -121,6 +153,34 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Anania"
+      person_id: "78417"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Soetaert"
+      person_id: "102193"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Scott Clyve"
+      person_id: "98946"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Regina Garcia"
+      person_id: "pbp-reginagarcia"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ted Simpson"
+      person_id: "pbp-tedsimpson"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Shawn Kaufman"
+      person_id: "pbp-shawnkaufman"
   producers:
     - role: "producer"
       name: "Daniel S Wise"
@@ -129,6 +189,36 @@ people:
       name: "Diaspora Productions"
       person_id: "23434"
     - role: "associate producer"
+      name: "Esther Shaw"
+      person_id: "31885"
+    - role: "Producer"
+      name: "Martin Markinson"
+      person_id: "pbp-martinmarkinson"
+    - role: "Producer"
+      name: "Lawrence S Toppall"
+      person_id: "65381"
+    - role: "Producer"
+      name: "Bruce Lazarus"
+      person_id: "pbp-brucelazarus"
+    - role: "Producer"
+      name: "Daniel S Wise"
+      person_id: "21056"
+    - role: "Producer"
+      name: "Martha R. Gasparian"
+      person_id: "pbp-marthargasparian"
+    - role: "Producer"
+      name: "Steve Alpert"
+      person_id: "101466"
+    - role: "Producer"
+      name: "Robert Massimi"
+      person_id: "pbp-robertmassimi"
+    - role: "Associate Producer"
+      name: "Michael H. Goldsmith"
+      person_id: "pbp-michaelhgoldsmith"
+    - role: "Associate Producer"
+      name: "Elsa Daspin Suisman"
+      person_id: "30227"
+    - role: "Associate Producer"
       name: "Esther Shaw"
       person_id: "31885"
   crew:
@@ -141,6 +231,21 @@ people:
     - role: "stage manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Manager"
+      name: "John H. Paull, III"
+      person_id: "pbp-johnhpaulliii"
+    - role: "Production Manager"
+      name: "Hillary Blanken"
+      person_id: "47063"
+    - role: "Production Stage Manager"
+      name: "Dom Ruggerio"
+      person_id: "23855"
+    - role: "Stage Manager"
+      name: "Betsy Herst"
+      person_id: "10391"
   orchestra: []
   replacements: []
 box_office:
@@ -197,11 +302,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -222,19 +324,20 @@ sources:
 
 # The Gathering
 
-*Original production · opened 24 April 2001 at the Cort Theatre (Broadway), New York*
+*Original production · opened 24 April 2001 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2001-04-24 |
-| Previewed from | — |
+| Previewed from | 2001-04-13 |
+| Previews | 12 |
 | Closed | 2001-05-13 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -259,24 +362,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Diane | Ru Flynn | Understudy/Swing |
+| Egon; Stuart | Myk Watford | Understudy/Swing |
+| Gabe | Ben Hammer | Understudy/Swing |
+| Michael | Ricky Ashley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Andy Stein |
 | composer (incidental music) | Andy Stein |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Rebecca Taylor |
 | director | Rebecca Taylor |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Shawn Kaufman |
+| Assistant Scenic Design | Regina Garcia, Ted Simpson |
+| Costume Design | Susan Soetaert |
+| Lighting Design | Scott Clyve |
+| Scenic Design | Michael Anania |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Susan Soetaert |
 | lighting designer | Scott Clyve |
 | scenic designer | Michael Anania |
@@ -286,6 +406,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Producer | Elsa Daspin Suisman, Esther Shaw, Michael H. Goldsmith |
+| Casting | Laurie Smith |
+| Company Manager | Bobby Driggers |
+| General Manager | Roger Alan Gindi |
+| General Press Representative | Keith Sherman &amp; Associates |
+| Producer | Bruce Lazarus, Daniel S Wise, Lawrence S Toppall, Martha R. Gasparian, Martin Markinson, Robert Massimi, Steve Alpert |
 | advertising | Jon Bierman |
 | associate producer | Esther Shaw |
 | casting | Laurie Smith |
@@ -299,6 +426,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Hillary Blanken, John H. Paull, III, Juniper Street Productions |
+| Production Stage Manager | Dom Ruggerio |
+| Stage Manager | Betsy Herst |
 | production manager | Juniper Street Productions |
 | production stage manager | Dom Ruggerio |
 | stage manager | Robert Kellogg |
@@ -311,6 +441,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Presenter | The Jewish Repertory Theatre |
+| Photographer | Carol Rosegg |
+| Playwright | Arje Shaw |
+| Produced in Association with | Diaspora Productions |
+| Promotions | The Walton Group |
+| Sound Effects Design | Jeremy Posner |
 | playwright | Arje Shaw |
 | promotions | The Walton Group |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -346,15 +482,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

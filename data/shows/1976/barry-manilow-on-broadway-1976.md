@@ -51,6 +51,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Lady Flash"
+      person_id: "pbp-ladyflash"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -63,12 +70,61 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Joe Renzetti"
       person_id: "56483"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Barry Manilow"
+      person_id: "8566"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Gerald Alters"
+      person_id: "39846"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Joe Renzetti"
+      person_id: "56483"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Dick Berkhe"
+      person_id: "pbp-dickberkhe"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Arif Mardin"
+      person_id: "pbp-arifmardin"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Norman Harris"
+      person_id: "pbp-normanharris"
+    - department: "direction"
+      role: "Staging Consultant"
+      name: "Jack Hofsiss"
+      person_id: "50335"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Barry Manilow"
+      person_id: "8566"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lady Flash"
+      person_id: "pbp-ladyflash"
     - department: "design"
       role: "lighting designer"
       name: "Michael Newton Brown"
       person_id: "79012"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Newton Brown"
+      person_id: "79012"
   producers:
     - role: "producer"
+      name: "Miles Lourie"
+      person_id: "79937"
+    - role: "Producer"
+      name: "Lee Guber"
+      person_id: "65622"
+    - role: "Producer"
+      name: "Shelly Gross"
+      person_id: "99733"
+    - role: "Producer"
       name: "Miles Lourie"
       person_id: "79937"
   crew: []
@@ -136,6 +192,7 @@ sources:
 | --- | --- |
 | Opened | 1976-12-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1977-01-02 |
 | Performances | 12 |
 | Intermissions | 1 |
@@ -154,6 +211,7 @@ No pre-Broadway engagement recorded.
 | Performer | City Rhythm Band |
 | Performer | Flash |
 | Performer | Barry Manilow |
+| Performer | Lady Flash |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -161,27 +219,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Arif Mardin, Barry Manilow, Dick Berkhe, Joe Renzetti, Norman Harris |
+| Music Orchestrations | Gerald Alters |
 | orchestrator | Gerald Alters |
 | orchestrator (additional orchestrations) | Joe Renzetti |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Barry Manilow, Lady Flash |
+| Staging Consultant | Jack Hofsiss |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Michael Newton Brown |
 | lighting designer | Michael Newton Brown |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Tract Advertising |
+| Company Manager | David Lawlor |
+| General Press Representative | Solters &amp; Roskin, Inc. |
+| Press Representative | Joshua Ellis |
+| Producer | Lee Guber, Miles Lourie, Shelly Gross |
 | advertising | Tract Advertising |
 | company manager | David Lawlor |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -200,6 +273,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Supervisor | Ken Ranaldi |
+| Lady Flash's Clothes | Arthur Boccia |
+| Lighting Supervisor | Spencer Mosse |
+| Mr. Manilow's Clothes | Patrick Elliott |
+| Production Coordinator | Rick Gross |
+| Sound Engineer | John Venable |
+| Special Material | Bruce Sussman |
 | lighting supervisor | Spencer Mosse |
 | production coordinator | Rick Gross |
 | theatre owner / operator | Gerald Oestreicher |

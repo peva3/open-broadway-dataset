@@ -157,6 +157,10 @@ people:
       role: "director (staging)"
       name: "Morton Da Costa"
       person_id: "81929"
+    - department: "direction"
+      role: "Staging"
+      name: "Morton DaCosta"
+      person_id: "81930"
     - department: "design"
       role: "scenic designer"
       name: "Eldon Elder"
@@ -165,10 +169,25 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Albert W Selden"
       person_id: "2276"
+    - role: "Producer"
+      name: "Albert Selden"
+      person_id: "2236"
   crew: []
   orchestra: []
   replacements: []
@@ -234,6 +253,7 @@ sources:
 | --- | --- |
 | Opened | 1952-12-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-12-20 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -273,6 +293,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -281,12 +305,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Morton DaCosta |
 | director (staging) | Morton Da Costa |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Eldon Elder |
+| Scenic Design | Eldon Elder |
 | costume designer | Noel Taylor |
 | scenic designer | Eldon Elder |
 
@@ -294,6 +322,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert Selden |
 | producer | Albert W Selden |
 
 ## Stage Crew
@@ -308,6 +337,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John D Hess |
 | playwright | John D Hess |
 
 ## Box Office

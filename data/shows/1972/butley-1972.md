@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-10-21"
   opening: "1972-10-31"
   closing: "1973-02-24"
 counts:
-  previews: null
+  previews: 14
   performances: 135
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Joseph Keyston; Mr. Gardner; Reg Nuttall"
+      performer: "David Leary"
+      person_id: "21972"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Butley"
+      performer: "Ron Randell"
+      person_id: "95677"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Heasman"
+      performer: "Andrea Stonorov"
+      person_id: "4602"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +130,10 @@ people:
       role: "director"
       name: "Nicholas Martin"
       person_id: "84592"
+    - department: "direction"
+      role: "Director"
+      name: "James Hammerstein"
+      person_id: "51616"
     - department: "design"
       role: "scenic designer"
       name: "Alexander Dodge"
@@ -152,6 +174,18 @@ people:
       role: "associate lighting designer"
       name: "Stephen Boulmetis"
       person_id: "101207"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eileen Diss"
+      person_id: "28741"
+    - department: "design"
+      role: "Costume Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
   producers:
     - role: "producer"
       name: "Frederick Zollo"
@@ -168,8 +202,17 @@ people:
     - role: "associate producer"
       name: "Tommy DeMaio"
       person_id: "105720"
+    - role: "Producer"
+      name: "Lester Osterman Productions"
+      person_id: "66857"
   crew:
     - role: "stage manager"
+      name: "Andrea Stonorov"
+      person_id: "4602"
+    - role: "Production Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Stage Manager"
       name: "Andrea Stonorov"
       person_id: "4602"
   orchestra: []
@@ -248,11 +291,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -289,7 +329,8 @@ Butley is a play by Simon Gray set in the office of an English lecturer at a uni
 | Field | Value |
 | --- | --- |
 | Opened | 1972-10-31 |
-| Previewed from | — |
+| Previewed from | 1972-10-21 |
+| Previews | 14 |
 | Closed | 1973-02-24 |
 | Performances | 135 |
 | Intermissions | 0 |
@@ -320,7 +361,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben Butley | Ron Randell | Understudy/Swing |
+| Joseph Keyston; Mr. Gardner; Reg Nuttall | David Leary | Understudy/Swing |
+| Miss Heasman | Andrea Stonorov | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -330,6 +379,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Hammerstein |
 | assistant director | Michael Matthews |
 | director | Nicholas Martin |
 
@@ -337,6 +387,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Neil Peter Jampolis |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Eileen Diss |
 | assistant costume designer | Michelle Matland |
 | assistant scenic designer | Kevin Judge |
 | assistant sound designer | David S Baker |
@@ -352,6 +405,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Abby Quinn Hirsch, Tobi Louis |
+| Producer | Lester Osterman Productions |
 | advertising | Inc. Spotco |
 | assistant company manager | Kit Ingui |
 | assistant general manager | John Johnson |
@@ -370,6 +425,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Harry Young |
+| Stage Manager | Andrea Stonorov |
 | stage manager | Andrea Stonorov |
 
 ## Orchestra
@@ -380,6 +437,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original production directed | Harold Pinter |
+| Produced in association with | Michael Codron |
+| Writer | Simon Gray |
 | dialect coach | Stephen Gabis |
 | playwright | Simon Gray |
 
@@ -409,15 +469,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

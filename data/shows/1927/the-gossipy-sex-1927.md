@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-04-19"
-  closing: null
+  closing: "1927-05-07"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1927-04-19"
-      end: null
+      end: "1927-05-07"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dany Grundy"
+      performer: "Lynne Overman"
+      person_id: "70511"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +143,15 @@ people:
       role: "director (staging)"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Staging"
+      name: "Sam Forrest"
+      person_id: "98082"
   producers:
     - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+    - role: "Producer"
       name: "John Golden"
       person_id: "57569"
   crew: []
@@ -176,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1927-04-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-07 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -226,6 +240,7 @@ No pre-Broadway engagement recorded.
 | Briggs | Harry Forsman |
 | Chief Mason | Ralph Theodore |
 | Danny Grundy | Lynne Overman |
+| Dany Grundy | Lynne Overman |
 | Flossie Baxter | Helen Weir |
 | Gerald Kenyon | Norval Keedwell |
 | Hilda Norris | Eva Condon |
@@ -242,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sam Forrest |
 | director (staging) | Sam Forrest |
 
 ## Design
@@ -260,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Golden |
 | producer | John Golden |
 
 ## Stage Crew
@@ -274,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lawrence Grattan |
 | playwright | Lawrence Grattan |
 
 ## Box Office
@@ -294,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

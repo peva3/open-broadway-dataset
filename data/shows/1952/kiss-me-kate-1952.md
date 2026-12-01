@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1952-01-08"
       end: "1952-01-12"
@@ -332,6 +332,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Ralph"
+      performer: "Emory Bass"
+      person_id: "30985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cab Driver; Ensemble"
+      performer: "Max Hart"
+      person_id: "77344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Man"
+      performer: "Hank Henry"
+      person_id: "43048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hortensio (Second Suitor)"
+      performer: "Alfred Homan"
+      person_id: "2975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Man"
+      performer: "Sparky Kaye"
+      person_id: "100661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Haberdasher"
+      performer: "Jan Kovac"
+      person_id: "52403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Graham / Petruchio"
+      performer: "Robert Wright"
+      person_id: "95018"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -344,6 +393,10 @@ people:
       role: "musical director"
       name: "George Hirst"
       person_id: "38894"
+    - department: "music"
+      role: "Musical Director"
+      name: "George Hirst"
+      person_id: "38894"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -352,6 +405,14 @@ people:
       role: "director (staging)"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Staging"
+      name: "John C Wilson"
+      person_id: "57054"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hanya Holm"
+      person_id: "43141"
     - department: "design"
       role: "lighting designer"
       name: "Al Alloy"
@@ -360,9 +421,26 @@ people:
       role: "costume designer"
       name: "Lemuel Ayers"
       person_id: "65915"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+  producers:
+    - role: "Producer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
   crew:
     - role: "production stage manager"
+      name: "Milton Stern"
+      person_id: "80149"
+    - role: "Production Stage Manager"
       name: "Milton Stern"
       person_id: "80149"
   orchestra: []
@@ -423,7 +501,7 @@ sources:
 
 # Kiss Me, Kate
 
-*Revival musical · opened 08 January 1952 at the Broadway Theatre (Broadway), New York*
+*Revival musical · opened 08 January 1952 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -436,11 +514,12 @@ Kiss Me, Kate was Porter's response to Rodgers and Hammerstein's Oklahoma! and o
 | --- | --- |
 | Opened | 1952-01-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-01-12 |
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -455,6 +534,7 @@ No pre-Broadway engagement recorded.
 | 2d Man | Sparky Kaye |
 | Bill Calhoun / Lucentio | Frank Derbas |
 | Cab Driver | Max Hart |
+| Cab Driver; Ensemble | Max Hart |
 | Ensemble | Sylvia Chaney |
 | Ensemble | Bill Harris |
 | Ensemble | Bobra Suitor |
@@ -480,6 +560,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Naomi Boneck |
 | Ensemble | Pat Sayers |
 | Ensemble | Roland Landry |
+| Ensemble; Haberdasher | Jan Kovac |
+| Ensemble; Hortensio (Second Suitor) | Alfred Homan |
+| Ensemble; Ralph | Emory Bass |
+| First Man | Hank Henry |
+| Fred Graham / Petruchio | Robert Wright |
 | Fred Graham / Petruchio | Robert Wright |
 | Fred Graham / Petruchio | "ii" Robert Wright |
 | Gremio (First Suitor) | Jim Howard |
@@ -491,6 +576,7 @@ No pre-Broadway engagement recorded.
 | Lilli Vanessi / Katharine | Holly Harris |
 | Lois Lane / Bianca | Marilyn Day |
 | Paul | Bobby Johnson |
+| Second Man | Sparky Kaye |
 | Specialty Dancer | Charles Cook |
 | Specialty Dancer | Ernest Brown |
 | Stage Doorman | Bruce Laffey |
@@ -501,10 +587,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | George Hirst |
 | composer | Cole Porter |
 | musical director | George Hirst |
 
@@ -512,6 +603,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Hanya Holm |
+| Staging | John C Wilson |
 | choreographer | Hanya Holm |
 | director (staging) | John C Wilson |
 
@@ -519,17 +612,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lemuel Ayers |
+| Scenic Design | Lemuel Ayers |
 | costume designer | Lemuel Ayers |
 | lighting designer | Al Alloy |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arnold Saint Subber, Lemuel Ayers |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Milton Stern |
 | production stage manager | Milton Stern |
 
 ## Orchestra
@@ -540,6 +638,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Bella Spewack, Sam Spewack |
+| From "The Taming of the Shrew" | William Shakespeare |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
 | bookwriter | Sam Spewack |
 | source material (based on play) | William Shakespeare |
 | theatre owner / operator | The Shubert Organization |

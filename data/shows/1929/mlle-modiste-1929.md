@@ -520,6 +520,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fanchette; Ensemble"
+      performer: "Edith Artley"
+      person_id: "26996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bebe"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nannette"
+      performer: "Florence Cazelle"
+      person_id: "33971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francois"
+      performer: "Lee Daly"
+      person_id: "65593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Le Marquis de Villefranche"
+      performer: "William J McCarthy"
+      person_id: "110924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henri de Bouvray"
+      performer: "Detmar Poppen"
+      person_id: "23193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hiram Bent"
+      performer: "Richard Powell"
+      person_id: "93052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifi"
+      performer: "Fritzi Scheff"
+      person_id: "37225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roy Miller"
+      person_id: "96585"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -536,6 +599,10 @@ people:
       role: "composer"
       name: "Victor Herbert"
       person_id: "107173"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -544,11 +611,30 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
     - department: "design"
       role: "costume designer"
       name: "Rose Mandel"
       person_id: "96171"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Tams"
+      person_id: "pbp-tams"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Mandel"
+      person_id: "96171"
+  producers:
+    - role: "Producer"
+      name: "Jolson Theatre Musical Comedy Company"
+      person_id: "pbp-jolsontheatremusicalcomedycompany"
   crew: []
   orchestra: []
   replacements: []
@@ -622,6 +708,7 @@ After tryouts in Trenton, New Jersey and Washington, D.C., in October 1905, and 
 | --- | --- |
 | Opened | 1929-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-11-16 |
 | Performances | 48 |
 | Intermissions | 1 |
@@ -637,6 +724,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bebe | Frances Baviello |
 | Capt. Etienne de Bouvray | Robert Rhodes |
 | Ensemble | Theresa Masters |
 | Ensemble | Betty Hines |
@@ -689,16 +777,24 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peggy Guilbert |
 | Ensemble | Ralph Hoyt |
 | Ensemble | Roy Miller |
+| Ensemble | Roy Miller |
 | Ensemble | Ruth Sharpe |
 | Ensemble | Sally Galbreaith |
 | Ensemble | Bernie Sager |
 | Ensemble | Bert Melrose |
+| Fanchette; Ensemble | Edith Artley |
+| Fifi | Fritzi Scheff |
+| Francois | Lee Daly |
 | Gaston | Arthur Burckley |
+| General Le Marquis de Villefranche | William J McCarthy |
+| Henri de Bouvray | Detmar Poppen |
+| Hiram Bent | Richard Powell |
 | Lieut. Rene La Motte | Roland Tudor |
 | Marie Louise de Bouvray | Lucyle Keeling |
 | Mme. Cecile | Flavia Arcaro |
 | Mrs. Hiram Bent | Bernice Mershon |
 | Nanette | Florence Caselle |
+| Nannette | Florence Cazelle |
 | Performer | William J McCarthy |
 | Performer | Detmar Poppen |
 | Performer | Edith Artley |
@@ -714,10 +810,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | bookwriter/lyricist | Henry Blossom |
 | composer | Victor Herbert |
 | musical director | Louis Kroll |
@@ -726,6 +827,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Albertina Rasch |
+| Staging | Milton Aborn |
 | choreographer | Albertina Rasch |
 | director (staging) | Milton Aborn |
 
@@ -733,11 +836,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Mandel, Tams |
 | costume designer | Rose Mandel |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jolson Theatre Musical Comedy Company |
 
 ## Stage Crew
 
@@ -749,7 +855,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Henry Blossom |
+| Lyrics | Henry Blossom |
+| Music | Victor Herbert |
 
 ## Box Office
 

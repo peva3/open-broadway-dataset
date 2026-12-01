@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-10-11"
   opening: "1965-10-13"
   closing: "1967-05-27"
 counts:
-  previews: null
+  previews: 2
   performances: 670
   intermissions: 0
 runtime_minutes: null
@@ -170,12 +170,107 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ed McMahon"
+      person_id: "pbp-edmcmahon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gale Dixon"
+      person_id: "37543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Nesbitt"
+      person_id: "pbp-paulnesbitt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Jundelin"
+      person_id: "94321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Cumins"
+      person_id: "pbp-davidcumins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leland Mayforth"
+      person_id: "65888"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Andy; Dennis; Ricky Fleisher"
+      performer: "Kenneth Carr"
+      person_id: "63307"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Merrick"
+      performer: "Robert Jundelin"
+      person_id: "94321"
+      covers: null
+      start: null
+      end: null
+    - character: "Francine"
+      performer: "Pamela Murphy"
+      person_id: "86663"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Kingsley; Miss Hammer"
+      performer: "Eulalie Noble"
+      person_id: "32526"
+      covers: null
+      start: null
+      end: null
+    - character: "Abbey Kingsley"
+      performer: "Jan Rhodes"
+      person_id: "52428"
+      covers: null
+      start: null
+      end: null
+    - character: "Bartholomew Smuts"
+      performer: "Jeff Siggins"
+      person_id: "54225"
+      covers: null
+      start: null
+      end: null
+    - character: "Arnold Brecher; Dr. Harold Fleisher; Dr. Jack Kingsley"
+      performer: "Jack Sorian"
+      person_id: "50668"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arthur Storch"
+      person_id: "7327"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Storch"
       person_id: "7327"
     - department: "design"
@@ -194,8 +289,30 @@ people:
       role: "scenic designer"
       name: "William Pitkin"
       person_id: "111320"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair Design"
+      name: "The Kenneth Salon"
+      person_id: "103811"
   producers:
     - role: "producer"
+      name: "Walter A Hyman"
+      person_id: "108905"
+    - role: "Producer"
+      name: "David Black"
+      person_id: "21551"
+    - role: "Producer"
       name: "Walter A Hyman"
       person_id: "108905"
   crew:
@@ -208,8 +325,47 @@ people:
     - role: "stage manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
+      name: "Doreen Richards"
+      person_id: "24585"
+    - role: "Assistant Stage Manager"
+      name: "Robert Jundelin"
+      person_id: "94321"
+    - role: "Production Stage Manager"
+      name: "Charles Gray"
+      person_id: "16370"
+    - role: "Stage Manager"
+      name: "Robert Schear"
+      person_id: "94783"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Viveca Tedesco"
+      person_id: "pbp-vivecatedesco"
+      character: "Abbey Kingsley"
+    - role: "Replacement Performer"
+      name: "Paul Nesbitt"
+      person_id: "pbp-paulnesbitt"
+      character: "Andy; Dennis; Ricky Fleisher"
+    - role: "Replacement Performer"
+      name: "Robert Jundelin"
+      person_id: "94321"
+      character: "Bartholomew Smuts"
+    - role: "Replacement Performer"
+      name: "David Cumins"
+      person_id: "pbp-davidcumins"
+      character: "Bartholomew Smuts"
+    - role: "Replacement Performer"
+      name: "Gale Dixon"
+      person_id: "37543"
+      character: "Linda Kingsley"
+    - role: "Replacement Performer"
+      name: "Charles Gray"
+      person_id: "16370"
+      character: "Richard Merrick"
 box_office:
   source: null
   first_week: null
@@ -239,11 +395,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -279,7 +432,8 @@ After the Broadway production closed, Sam Levene starred in the first U.S. natio
 | Field | Value |
 | --- | --- |
 | Opened | 1965-10-13 |
-| Previewed from | — |
+| Previewed from | 1965-10-11 |
+| Previews | 2 |
 | Closed | 1967-05-27 |
 | Performances | 670 |
 | Intermissions | 0 |
@@ -314,13 +468,39 @@ No pre-Broadway engagement recorded.
 | Richard Merrick | Robert Jundelin |
 | Richard Merrick | Bert Convy |
 | Ricky Fleisher | Terrence Logan |
+| Unnamed role | Gale Dixon |
+| Unnamed role | Leland Mayforth |
+| Unnamed role | Robert Jundelin |
+| Unnamed role | Sam Levene |
+| Unnamed role | David Cumins |
+| Unnamed role | Ed McMahon |
+| Unnamed role | Paul Nesbitt |
 | Wally | Kenneth Carr |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abbey Kingsley | Jan Rhodes | Understudy/Swing |
+| Alice Kingsley; Miss Hammer | Eulalie Noble | Understudy/Swing |
+| Andy; Dennis; Ricky Fleisher | Kenneth Carr | Understudy/Swing |
+| Arnold Brecher; Dr. Harold Fleisher; Dr. Jack Kingsley | Jack Sorian | Understudy/Swing |
+| Bartholomew Smuts | Jeff Siggins | Understudy/Swing |
+| Francine | Pamela Murphy | Understudy/Swing |
+| Richard Merrick | Robert Jundelin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abbey Kingsley | Viveca Tedesco | Replacement Performer |
+| Andy; Dennis; Ricky Fleisher | Paul Nesbitt | Replacement Performer |
+| Bartholomew Smuts | Robert Jundelin | Replacement Performer |
+| Bartholomew Smuts | David Cumins | Replacement Performer |
+| Linda Kingsley | Gale Dixon | Replacement Performer |
+| Richard Merrick | Charles Gray | Replacement Performer |
 
 ## Music
 
@@ -330,12 +510,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Storch |
 | director | Arthur Storch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | The Kenneth Salon |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | William Pitkin |
 | costume designer | Ann Roth |
 | hair designer | The Kenneth Salon |
 | lighting designer | Martin Aronstein |
@@ -345,6 +530,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant Company Manager | R. Tyler Gatchell, Jr. |
+| Casting | Alan Shayne Associates |
+| Company Manager | Emanuel Azenberg |
+| General Manager | Eugene V Wolsk |
+| Press Representative | Frank Goodman, Martin Shwartz |
+| Producer | David Black, Walter A Hyman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Alan Shayne Associates |
@@ -357,6 +549,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Jundelin |
+| Production Stage Manager | Charles Gray, James S Gelb |
+| Stage Manager | Doreen Richards, Robert Schear |
 | assistant stage manager | Robert Jundelin |
 | production stage manager | James Gelb |
 | stage manager | Robert Schear |
@@ -369,6 +564,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Marx, Robert Fisher |
 | assistant to miss roth | Ramse Mostoller |
 | playwright | Arthur Marx |
 
@@ -390,15 +586,13 @@ The comedy revolves around Jonathan Kingsley, a teaching psychiatrist at the loc
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

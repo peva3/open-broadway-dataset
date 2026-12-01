@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1960-11-09"
   opening: "1960-11-10"
   closing: "1961-03-04"
 counts:
-  previews: null
+  previews: 2
   performances: 132
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1960-11-10"
       end: "1961-03-04"
@@ -107,7 +107,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dorothea Bates; Mrs. McGillicuddy"
+      performer: "Esther Benson"
+      person_id: "31832"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. McGillicuddy; Police Officer"
+      performer: "Arthur Marlowe"
+      person_id: "7171"
+      covers: null
+      start: null
+      end: null
+    - character: "George Haverstick; Ralph Bates"
+      performer: "Charles McDaniel"
+      person_id: "16719"
+      covers: null
+      start: null
+      end: null
+    - character: "Isabel Haverstick"
+      performer: "Ann Wedgeworth"
+      person_id: "5458"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -119,6 +143,10 @@ people:
       role: "assistant to the director"
       name: "Nora Ahern"
       person_id: "85170"
+    - department: "direction"
+      role: "Director"
+      name: "George Roy Hill"
+      person_id: "39335"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -131,6 +159,26 @@ people:
       role: "assistant scenic designer"
       name: "Richard Casler"
       person_id: "92584"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Associate Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Richard Casler"
+      person_id: "92584"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
@@ -138,6 +186,9 @@ people:
     - role: "assistant to the producer"
       name: "Richard R Chandler"
       person_id: "93067"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   crew:
     - role: "stage manager"
       name: "Arthur Marlowe"
@@ -145,6 +196,12 @@ people:
     - role: "production stage manager"
       name: "William Chambers"
       person_id: "110378"
+    - role: "Production Stage Manager"
+      name: "William Chambers"
+      person_id: "110378"
+    - role: "Stage Manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
   orchestra: []
   replacements: []
 box_office:
@@ -206,11 +263,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -236,7 +290,7 @@ sources:
 
 # Period of Adjustment
 
-*Original play · opened 10 November 1960 at the Hayes Theatre, New York*
+*Original play · opened 10 November 1960 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -249,12 +303,13 @@ Williams wrote the first draft of the play in November 1958 "in a rush of activi
 | Field | Value |
 | --- | --- |
 | Opened | 1960-11-10 |
-| Previewed from | — |
+| Previewed from | 1960-11-09 |
+| Previews | 2 |
 | Closed | 1961-03-04 |
 | Performances | 132 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -281,7 +336,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dorothea Bates; Mrs. McGillicuddy | Esther Benson | Understudy/Swing |
+| George Haverstick; Ralph Bates | Charles McDaniel | Understudy/Swing |
+| Isabel Haverstick | Ann Wedgeworth | Understudy/Swing |
+| Mr. McGillicuddy; Police Officer | Arthur Marlowe | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -291,6 +355,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Roy Hill |
 | assistant to the director | Nora Ahern |
 | director | George Roy Hill |
 
@@ -298,6 +363,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Richard Casler |
+| Associate Designer to Mr. Mielziner | John Harvey |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant scenic designer | Richard Casler |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Jo Mielziner |
@@ -306,6 +376,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Arthur Waxman |
+| General Manager | Joseph Harris |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
+| Producer | Cheryl Crawford |
 | assistant to the producer | Richard R Chandler |
 | company manager | Arthur Waxman |
 | general manager | Joseph Harris |
@@ -317,6 +392,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Chambers |
+| Stage Manager | Arthur Marlowe |
 | production stage manager | William Chambers |
 | stage manager | Arthur Marlowe |
 
@@ -328,6 +405,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bessie is trained and supplied by Howard Finkelstein of | Animal Artists |
+| Writer | Tennessee Williams |
 | assistant to miss zipprodt | Joe Codori |
 | playwright | Tennessee Williams |
 
@@ -356,15 +435,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

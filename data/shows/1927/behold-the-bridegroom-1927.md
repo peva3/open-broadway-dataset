@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-12-26"
-  closing: null
+  closing: "1928-03-10"
 counts:
   previews: null
   performances: 88
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1927-12-26"
-      end: null
+      end: "1928-03-10"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nurse"
+      performer: "Marion Evensen"
+      person_id: "74039"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +129,15 @@ people:
       role: "director (staging)"
       name: "George Kelly"
       person_id: "38959"
+    - department: "direction"
+      role: "Staging"
+      name: "George Kelly"
+      person_id: "38959"
   producers:
     - role: "producer"
+      name: "Rosalie Stewart"
+      person_id: "95961"
+    - role: "Producer"
       name: "Rosalie Stewart"
       person_id: "95961"
   crew: []
@@ -162,7 +176,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -184,7 +197,7 @@ sources:
 
 # Behold the Bridegroom
 
-*Original play · opened 26 December 1927 at the Majestic Theatre (Broadway), New York*
+*Original play · opened 26 December 1927 at the Cort Theatre, New York*
 
 ## Run
 
@@ -192,12 +205,13 @@ sources:
 | --- | --- |
 | Opened | 1927-12-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-10 |
 | Performances | 88 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -215,6 +229,7 @@ No pre-Broadway engagement recorded.
 | Gehring Fitler | Lester Vail |
 | Mary McGrath | Virginia Russell |
 | Mrs. Eleanor Ridgway | Mary Servoss |
+| Nurse | Marion Evensen |
 | Nurse | Marion Evenson |
 | Robert Lyle | Thurston Hall |
 | Sheppard | Mary Gildea |
@@ -226,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Kelly |
 | director (staging) | George Kelly |
 
 ## Design
@@ -244,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Rosalie Stewart |
 | producer | Rosalie Stewart |
 
 ## Stage Crew
@@ -258,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Kelly |
 | playwright | George Kelly |
 
 ## Box Office
@@ -278,7 +300,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

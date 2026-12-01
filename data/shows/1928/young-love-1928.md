@@ -66,16 +66,33 @@ people:
       role: "director"
       name: "George Cukor"
       person_id: "38559"
+    - department: "direction"
+      role: "Director"
+      name: "George Cukor"
+      person_id: "38559"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barrett"
       person_id: "109570"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
       name: "Sidney Ross"
       person_id: "100158"
+    - role: "Producer"
+      name: "Kenneth MacGowan"
+      person_id: "63397"
+    - role: "Producer"
+      name: "Sidney Ross"
+      person_id: "100158"
   crew:
     - role: "stage manager"
+      name: "Julius Evans"
+      person_id: "61339"
+    - role: "Stage Manager"
       name: "Julius Evans"
       person_id: "61339"
   orchestra: []
@@ -142,6 +159,7 @@ sources:
 | --- | --- |
 | Opened | 1928-10-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 87 |
 | Intermissions | 0 |
@@ -168,6 +186,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -176,18 +198,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Cukor |
 | director | George Cukor |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barrett |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Kenneth MacGowan, Sidney Ross |
 | business manager | PD Kramer |
 | producer | Sidney Ross |
 
@@ -195,6 +220,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Julius Evans |
 | stage manager | Julius Evans |
 
 ## Orchestra
@@ -205,6 +231,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Manager | PD Kramer |
+| Writer | Samson Raphaelson |
 | playwright | Samson Raphaelson |
 | theatre owner / operator | Royma Corporation |
 

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-03-05"
   opening: "1982-03-21"
   closing: "1982-03-21"
 counts:
-  previews: null
+  previews: 29
   performances: 1
   intermissions: 1
 runtime_minutes: null
@@ -240,7 +240,48 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Announcer at English Derby; Captain Squirvy; Starter at the Hotel Cecil"
+      performer: "Jack Bittner"
+      person_id: "50085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Boy, Porter and Sailor; Newsboy"
+      performer: "David Fredericks"
+      person_id: "21741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Boy, Porter and Sailor"
+      performer: "Robert Longbottom"
+      person_id: "94441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Boy, Porter and Sailor; Bellboy"
+      performer: "Al Micacchion"
+      person_id: "1639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Boy, Porter and Sailor"
+      performer: "David Monzione"
+      person_id: "22075"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Johnny Jones; Swing"
+      performer: "Jamie Torcellini"
+      person_id: "52365"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -260,6 +301,22 @@ people:
       role: "dance music arranger"
       name: "Russell Warner"
       person_id: "97010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lynn Crigler"
+      person_id: "70421"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Eddie Sauter"
+      person_id: "26814"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Mack Schlefer"
+      person_id: "71197"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Robert Fisher"
+      person_id: "94100"
     - department: "direction"
       role: "choreographer"
       name: "Dan Siretta"
@@ -268,6 +325,14 @@ people:
       role: "director"
       name: "Gerald Gutierrez"
       person_id: "39886"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dan Siretta"
+      person_id: "20749"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -280,10 +345,38 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Steven E Leber"
+      person_id: "101641"
+    - role: "Producer"
+      name: "David Krebs"
+      person_id: "pbp-davidkrebs"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew: []
   orchestra: []
   replacements: []
@@ -316,11 +409,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -355,7 +445,8 @@ Little Johnny Jones is a musical by George M. Cohan.  The show introduced Cohan'
 | Field | Value |
 | --- | --- |
 | Opened | 1982-03-21 |
-| Previewed from | — |
+| Previewed from | 1982-03-05 |
+| Previews | 29 |
 | Closed | 1982-03-21 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -373,10 +464,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | American Boy | David Monzione |
 | American Boy, Porter and Sailor | Bobby Longbottom |
+| American Boy, Porter and Sailor | David Monzione |
 | American Boy, Porter and Sailor | Gary Kirsch |
 | American Boy, Porter and Sailor | James Homan |
 | American Boy, Porter and Sailor | Keith Savage |
 | American Boy, Porter and Sailor | Richard Dodd |
+| American Boy, Porter and Sailor | Robert Longbottom |
+| American Boy, Porter and Sailor; Bellboy | Al Micacchion |
+| American Boy, Porter and Sailor; Newsboy | David Fredericks |
 | American Girl | Susan Fenner |
 | American Girl | Susie Fenner |
 | American Girl | Teri Corcoran |
@@ -388,6 +483,7 @@ No pre-Broadway engagement recorded.
 | American Girl | Linda Gradl |
 | American Girl | Lori Lynott |
 | American Girl | Mayme Paul |
+| Announcer at English Derby; Captain Squirvy; Starter at the Hotel Cecil | Jack Bittner |
 | Anthony Anstey | Peter Van Norden |
 | Bellboy | Al Micacchion |
 | Florabelle Fly | Jane Galloway |
@@ -406,12 +502,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Johnny Jones; Swing | Jamie Torcellini | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Lynn Crigler |
+| Orchestrator | Eddie Sauter, Mack Schlefer |
+| Vocal Arrangements | Robert Fisher |
 | dance music arranger | Russell Warner |
 | lyricist | George M Cohan |
 | musical director | Lynn Crigler |
@@ -421,6 +526,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dan Siretta |
+| Director | Gerald Gutierrez |
 | choreographer | Dan Siretta |
 | director | Gerald Gutierrez |
 
@@ -428,6 +535,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Toser |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Robert Randolph |
+| Sound Design | Abe Jacob |
 | costume designer | David Toser |
 | lighting designer | Thomas Skelton |
 | sound designer | Abe Jacob |
@@ -436,6 +547,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Marvin A Krauss |
+| Producer | David Krebs, James M Nederlander, Steven E Leber, The John F. Kennedy Center for the Performing Arts |
 | general manager | Marvin A Krauss |
 | producer | James M Nederlander |
 
@@ -451,6 +564,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dance Arrangements | Robert Fisher |
+| Book | George M Cohan |
+| Book Adaptation | Alfred Uhry |
+| Dance Arrangements | Russell Warner |
+| Lyrics | George M Cohan |
+| Music | George M Cohan |
+| Music Consultant | Alfred Simon |
+| Production Supervisor | Robert V Straus |
 | adaptation | Alfred Uhry |
 | dance arrangements (additional) | Robert Fisher |
 | production associate | Warren Pincus |
@@ -475,8 +596,6 @@ A brash, patriotic American jockey, Johnny Jones, goes to England to ride his ho
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -484,7 +603,7 @@ A brash, patriotic American jockey, Johnny Jones, goes to England to ride his ho
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

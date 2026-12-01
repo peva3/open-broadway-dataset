@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-27"
-  closing: null
+  closing: "1929-12-01"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1929-11-27"
-      end: null
+      end: "1929-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Norman Ware"
+      performer: "King Calder"
+      person_id: "pbp-kingcalder"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,7 +136,14 @@ people:
       role: "director (staging)"
       name: "Max Marcin"
       person_id: "77366"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Max Marcin"
+      person_id: "77366"
+  producers:
+    - role: "Producer"
+      name: "Max Marcin"
+      person_id: "77366"
   crew: []
   orchestra: []
   replacements: []
@@ -166,7 +180,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -196,12 +209,13 @@ sources:
 | --- | --- |
 | Opened | 1929-11-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-12-01 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -214,6 +228,7 @@ No pre-Broadway engagement recorded.
 | Alice Trask | Eleanor Griffith |
 | Dr. Alexis Collender | John Halliday |
 | Dr. Norman Ware | Calder |
+| Dr. Norman Ware | King Calder |
 | Lawson Coombs | Wheeler Dryden |
 | Louise | Dorothy Lyons |
 | Mr. Dobbs | Jack Bennett |
@@ -231,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Max Marcin |
 | director (staging) | Max Marcin |
 
 ## Design
@@ -247,7 +267,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Max Marcin |
 
 ## Stage Crew
 
@@ -261,6 +283,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Max Marcin |
 | playwright | Max Marcin |
 
 ## Box Office
@@ -281,7 +304,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

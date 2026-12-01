@@ -72,12 +72,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Leon Rollo"
+      performer: "Thomas Ewell"
+      person_id: "104450"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jed Horner"
+      person_id: "54128"
+    - department: "direction"
+      role: "Director"
       name: "Jed Horner"
       person_id: "54128"
     - department: "design"
@@ -88,8 +99,19 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kathryn B Miller"
+      person_id: "62580"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew:
@@ -99,6 +121,12 @@ people:
     - role: "production stage manager"
       name: "Richard Bender"
       person_id: "92513"
+    - role: "Production Stage Manager"
+      name: "Richard Bender"
+      person_id: "92513"
+    - role: "Stage Manager"
+      name: "Eugene Stuckmann"
+      person_id: "32454"
   orchestra: []
   replacements: []
 box_office:
@@ -162,6 +190,7 @@ sources:
 | --- | --- |
 | Opened | 1958-10-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-11-01 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -180,6 +209,7 @@ No pre-Broadway engagement recorded.
 | Alexa Rollo | Susan Oliver |
 | Butler | George Turner |
 | Edith Rollo | Haila Stoddard |
+| Leon Rollo | Thomas Ewell |
 | Leon Rollo | Tom Ewell |
 | Noel Taillade | Lee Bowman |
 | Veronique Taillade | Murial Williams |
@@ -190,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -198,12 +232,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jed Horner |
 | director | Jed Horner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kathryn B Miller |
+| Scenic Design | Raymond Sovey |
 | costume designer | Kathryn B Miller |
 | scenic designer | Raymond Sovey |
 
@@ -211,6 +248,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Roy A Somlyo |
+| General Manager | George Banyai |
+| Press Representative | Martin Shwartz, Richard Maney |
+| Producer | Gilbert Miller |
 | company manager | Roy A Somlyo |
 | general manager | George Banyai |
 | press representative | Martin Shwartz |
@@ -220,6 +261,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Bender |
+| Stage Manager | Eugene Stuckmann |
 | production stage manager | Richard Bender |
 | stage manager | Eugene Stuckmann |
 
@@ -231,6 +274,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Irwin Shaw |
+| Writer | Marcel Achard |
 | playwright | Marcel Achard |
 
 ## Box Office

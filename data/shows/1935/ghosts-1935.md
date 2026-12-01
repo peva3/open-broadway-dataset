@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-12-12"
-  closing: null
+  closing: "1936-02-01"
 counts:
   previews: null
   performances: 81
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1935-12-12"
-      end: null
+      end: "1936-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -73,12 +73,23 @@ people:
       role: "director"
       name: "Alla Nazimova"
       person_id: "3641"
+    - department: "direction"
+      role: "Director"
+      name: "Alla Nazimova"
+      person_id: "3641"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
+      name: "Luther Greene"
+      person_id: "70249"
+    - role: "Producer"
       name: "Luther Greene"
       person_id: "70249"
   crew: []
@@ -116,7 +127,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -159,12 +169,13 @@ Ibsen disliked the English translator William Archer's use of the word "Ghosts" 
 | --- | --- |
 | Opened | 1935-12-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-02-01 |
 | Performances | 81 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -186,6 +197,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -194,18 +209,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alla Nazimova |
 | director | Alla Nazimova |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Luther Greene |
 | producer | Luther Greene |
 
 ## Stage Crew
@@ -220,6 +238,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office
@@ -240,7 +259,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

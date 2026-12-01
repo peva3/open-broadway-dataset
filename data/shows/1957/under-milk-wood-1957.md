@@ -254,12 +254,170 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mary Ann Sailors; Mrs. Utah Watkins; Third Woman; Waldo's Mother"
+      performer: "Muriel Ault"
+      person_id: "82891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherry Owen; Dai Bread; Fisherman; Mr. Pritchard"
+      performer: "Tom Clancy"
+      person_id: "105333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwenny; One of Mr. Waldo's"
+      performer: "Ina Beth Cummins"
+      person_id: "48197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Woman; Lily Smalls"
+      performer: "Patricia Devon"
+      person_id: "86966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Neighbor; Mrs. Dai Bread Two; Rosie Probert"
+      performer: "Catherine Dolan"
+      person_id: "15358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Cut-Glass; Mog Edwards; The Guide Book; Utah Watkins"
+      performer: "Alastair Duncan"
+      person_id: "1979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Our Sal"
+      performer: "KC Ligon"
+      person_id: "61670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Ogmore; Nogood Boyo"
+      performer: "Donald Moffat"
+      person_id: "24336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifth Drowned; Fisherman; Jack Black; P.C. Atilla Rees"
+      performer: "Donald Ewer"
+      person_id: "24235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Neighbor; Mrs. Benyon; Mrs. Willy Nilly"
+      performer: "Joan Newell"
+      person_id: "55993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Bighead; Mrs. Cherry Owen; Second Neighbor"
+      performer: "Buddug Mair Powell"
+      person_id: "13402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Pugh; Third Neighbor"
+      performer: "Pauline Flanagan"
+      person_id: "88248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ogmore-Pritchard"
+      performer: "Audrey Ridgewell"
+      person_id: "7642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ocky Milkman; Second Drowned; Mr. Pugh"
+      performer: "Richard Longman"
+      person_id: "92928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackie with the Sniff; Matti Richards"
+      performer: "Suzanne Shell"
+      person_id: "102385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butcher Benyon; Mr. Waldo"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Drowned; Sinbad Sailors"
+      performer: "Pirie MacDonald"
+      person_id: "90235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Dai Bread One; Mrs. Organ Morgan; Waldo's Wife"
+      performer: "Christine Thomas"
+      person_id: "17980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Drowned; Willy Nilly"
+      performer: "Walter Thomson"
+      person_id: "109332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matti's Mother; Second Woman"
+      performer: "Peggy Turnley"
+      person_id: "88709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evans the Death; Organ Morgan; Third Drowned"
+      performer: "Charles Tyner"
+      person_id: "17068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Swansea; Little Boy Waldo"
+      performer: "Carson Woods"
+      person_id: "15189"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Douglas Cleverdon"
+      person_id: "25649"
+    - department: "direction"
+      role: "Staging"
       name: "Douglas Cleverdon"
       person_id: "25649"
     - department: "design"
@@ -270,8 +428,25 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kathryn B Miller"
+      person_id: "62580"
   producers:
     - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
+      name: "Henry Sherek"
+      person_id: "46376"
+    - role: "Producer"
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
@@ -281,6 +456,15 @@ people:
     - role: "production stage manager"
       name: "Richard Bender"
       person_id: "92513"
+    - role: "Production Stage Manager"
+      name: "Richard Bender"
+      person_id: "92513"
+    - role: "Stage Manager"
+      name: "Elbert Gruver"
+      person_id: "28950"
+    - role: "Stage Manager"
+      name: "Eugene Stuckmann"
+      person_id: "32454"
   orchestra: []
   replacements: []
 box_office:
@@ -354,6 +538,7 @@ They include Mrs. Ogmore-Pritchard, relentlessly nagging her two dead husbands; 
 | --- | --- |
 | Opened | 1957-10-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-11-16 |
 | Performances | 39 |
 | Intermissions | 0 |
@@ -369,29 +554,51 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bessie Bighead; Mrs. Cherry Owen; Second Neighbor | Buddug Mair Powell |
+| Billy Swansea; Little Boy Waldo | Carson Woods |
 | Butcher Benyon | Guy Spaull |
+| Butcher Benyon; Mr. Waldo | Guy Spaull |
 | Captain Cat | Francis Compton |
+| Cherry Owen; Dai Bread; Fisherman; Mr. Pritchard | Tom Clancy |
 | Child | Katharine Dunfee |
+| Child; Our Sal | KC Ligon |
+| Evans the Death; Organ Morgan; Third Drowned | Charles Tyner |
+| Fifth Drowned; Fisherman; Jack Black; P.C. Atilla Rees | Donald Ewer |
 | First Drowned | Pirie MacDonald |
+| First Drowned; Sinbad Sailors | Pirie MacDonald |
+| First Neighbor; Mrs. Benyon; Mrs. Willy Nilly | Joan Newell |
+| First Woman; Lily Smalls | Patricia Devon |
+| Fourth Drowned; Willy Nilly | Walter Thomson |
 | Fourth Neighbor | Catherine Dolan |
+| Fourth Neighbor; Mrs. Dai Bread Two; Rosie Probert | Catherine Dolan |
 | Gossamer Benyon | Lisa Daniels |
+| Gwenny; One of Mr. Waldo's | Ina Beth Cummins |
 | Jack Black | Donald Ewer |
 | Jackie with the Sniff | Suzanne Shell |
+| Jackie with the Sniff; Matti Richards | Suzanne Shell |
 | Lily Smalls | Patricia Devon |
 | Little Boy Waldo | Carson Woods |
+| Lord Cut-Glass; Mog Edwards; The Guide Book; Utah Watkins | Alastair Duncan |
 | Mae Rose Cottage | Dorothy Rice |
 | Maggy Richards | Toby Stevens |
 | Mary Ann Sailors | Muriel Ault |
+| Mary Ann Sailors; Mrs. Utah Watkins; Third Woman; Waldo's Mother | Muriel Ault |
+| Matti's Mother; Second Woman | Peggy Turnley |
 | Mog Edwards | Alastair Duncan |
+| Mr. Ogmore; Nogood Boyo | Donald Moffat |
 | Mr. Pritchard | Tom Clancy |
 | Mrs. Cherry Owen | Buddug Mair Powell |
 | Mrs. Dai Bread One | Christine Thomas |
+| Mrs. Dai Bread One; Mrs. Organ Morgan; Waldo's Wife | Christine Thomas |
+| Mrs. Ogmore-Pritchard | Audrey Ridgewell |
 | Mrs. Ogmore-Pritchard | Audrey Ridgwell |
 | Mrs. Pugh | Pauline Flanagan |
+| Mrs. Pugh; Third Neighbor | Pauline Flanagan |
 | Mrs. Willy Nilly | Joan Newell |
 | Myfawny Price | Olive Dunbar |
 | Nasty Humphrey | Tony Atkins |
 | Nogood Boyo | Donald Moffat |
+| Ocky Milkman; Second Drowned; Mr. Pugh | Richard Longman |
 | One of Mr. Waldo's | Ina Beth Cummins |
 | Onlooker | Donald Houston |
 | Organ Morgan | Charles Tyner |
@@ -408,6 +615,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -416,12 +627,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Douglas Cleverdon |
 | director (staging) | Douglas Cleverdon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kathryn B Miller |
+| Scenic Design | Raymond Sovey |
 | costume designer | Kathryn B Miller |
 | scenic designer | Raymond Sovey |
 
@@ -429,6 +643,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph Moss |
+| General Manager | George Banyai |
+| Press Representative | Martin Shwartz, Richard Maney |
+| Producer | Gilbert Miller, Henry Sherek, Roger L Stevens |
 | press representative | Martin Shwartz |
 | producer | Roger L Stevens |
 
@@ -436,6 +654,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Bender |
+| Stage Manager | Elbert Gruver, Eugene Stuckmann |
 | production stage manager | Richard Bender |
 | stage manager | Bert Gruver |
 
@@ -447,6 +667,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dylan Thomas |
 | playwright | Dylan Thomas |
 
 ## Box Office

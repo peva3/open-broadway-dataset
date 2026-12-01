@@ -62,6 +62,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Harald Bromley"
+      person_id: "43151"
     - department: "design"
       role: "costume designer"
       name: "David Ffolkes"
@@ -70,6 +74,14 @@ people:
       role: "scenic designer"
       name: "HA Condell"
       person_id: "42755"
+    - department: "design"
+      role: "Scenic Design"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
   producers:
     - role: "producer"
       name: "Harald Bromley"
@@ -77,8 +89,17 @@ people:
     - role: "producer (in association with)"
       name: "Richard Doscher"
       person_id: "92671"
+    - role: "Producer"
+      name: "Harald Bromley"
+      person_id: "43151"
+    - role: "Producer"
+      name: "George W Brandt"
+      person_id: "39535"
   crew:
     - role: "stage manager"
+      name: "James Hagerman"
+      person_id: "51609"
+    - role: "Stage Manager"
       name: "James Hagerman"
       person_id: "51609"
   orchestra: []
@@ -151,6 +172,7 @@ Springtime for Henry is a 1934 American comedy film directed by Frank Tuttle and
 | --- | --- |
 | Opened | 1951-03-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-04-28 |
 | Performances | 53 |
 | Intermissions | 0 |
@@ -177,18 +199,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Harald Bromley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Scenic Design | HA Condell |
 | costume designer | David Ffolkes |
 | scenic designer | HA Condell |
 
@@ -196,6 +226,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George W Brandt, Harald Bromley |
 | producer | Harald Bromley |
 | producer (in association with) | Richard Doscher |
 
@@ -203,6 +234,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James Hagerman |
 | stage manager | James Hagerman |
 
 ## Orchestra
@@ -213,6 +245,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Richard Doscher |
+| Writer | Benn W Levy |
 | playwright | Benn W Levy |
 
 ## Box Office

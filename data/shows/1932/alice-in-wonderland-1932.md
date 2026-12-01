@@ -240,6 +240,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "White Queen"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Humpty Dumpty; Lory"
+      performer: "Walter Beck"
+      person_id: "108930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caterpillar; Old Frog"
+      performer: "Sayre Crawley"
+      person_id: "98901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cook; White Knight"
+      performer: "Howard Da Silva"
+      person_id: "47388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shrill Voice; Singer"
+      performer: "Adelaide Finch"
+      person_id: "893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beetle Voice; Cheshire Cat"
+      performer: "Florida Friebus"
+      person_id: "34345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eaglet; Train Guard"
+      performer: "Robert H Gordon"
+      person_id: "94187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crab; Tweedledum"
+      performer: "Landon Herrick"
+      person_id: "64569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dormouse; Duck; Tweedledee"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frog Footman; Front of Horse; Man in White Paper"
+      performer: "Robert F Ross"
+      person_id: "94079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoarse Voice; Knave of Hearts"
+      performer: "David Turk"
+      person_id: "22364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goat; White Rabbit"
+      performer: "Richard Waring"
+      person_id: "93241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gryphon; Mouse"
+      performer: "Nelson Welch"
+      person_id: "84407"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -256,6 +347,18 @@ people:
       role: "choreographer"
       name: "Ruth Wilton"
       person_id: "97489"
+    - department: "direction"
+      role: "Staging"
+      name: "Eva LeGallienne"
+      person_id: "32624"
+    - department: "direction"
+      role: "Choreography"
+      name: "Ruth Wilton"
+      person_id: "97489"
+    - department: "direction"
+      role: "Press Director"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
     - department: "design"
       role: "scenic designer"
       name: "Irene Sharaff"
@@ -264,10 +367,17 @@ people:
       role: "puppet designer"
       name: "Remo Bufano"
       person_id: "92106"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
       name: "Civic Repertory Company"
       person_id: "18303"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew:
     - role: "assistant stage manager"
       name: "Donald Keyes"
@@ -275,6 +385,18 @@ people:
     - role: "stage manager"
       name: "Thelma Chandler"
       person_id: "104016"
+    - role: "Stage Manager"
+      name: "Emery Battis"
+      person_id: "30564"
+    - role: "Stage Manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
+    - role: "Assistant Stage Manager"
+      name: "Donald Keyes"
+      person_id: "24292"
+    - role: "Assistant Stage Manager"
+      name: "Cavada Humphrey"
+      person_id: "15536"
   orchestra: []
   replacements: []
 box_office:
@@ -338,6 +460,7 @@ sources:
 | --- | --- |
 | Opened | 1932-12-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-12-01 |
 | Performances | 127 |
 | Intermissions | 1 |
@@ -356,16 +479,27 @@ No pre-Broadway engagement recorded.
 | Alice | Josephine Hutchinson |
 | Back of Horse | William S Phillips |
 | Beetle Voice | Florida Friebus |
+| Beetle Voice; Cheshire Cat | Florida Friebus |
 | Caterpillar | Sayre Crawley |
+| Caterpillar; Old Frog | Sayre Crawley |
+| Cook; White Knight | Howard Da Silva |
+| Crab; Tweedledum | Landon Herrick |
 | Dodo | Joseph Kramm |
+| Dormouse; Duck; Tweedledee | Burgess Meredith |
 | Duchess | Charles Ellis |
 | Duck | Meredith |
+| Eaglet; Train Guard | Robert H Gordon |
 | Fish Footman | Tonio Selwart |
 | Five of Spades | Arthur Swenson |
+| Frog Footman; Front of Horse; Man in White Paper | Robert F Ross |
 | Gentle Voice | Agnes McCarthy |
 | Gnat Voice | Mary Sarton |
 | Goat | Richard Waring |
+| Goat; White Rabbit | Richard Waring |
+| Gryphon; Mouse | Nelson Welch |
+| Hoarse Voice; Knave of Hearts | David Turk |
 | Humpty Dumpty | Walter Beck |
+| Humpty Dumpty; Lory | Walter Beck |
 | King of Hearts | Harold Moulton |
 | Knave of Hearts | David Turk |
 | Man in White Paper | Robert F Ross |
@@ -377,18 +511,24 @@ No pre-Broadway engagement recorded.
 | Seven of Spades | Whitner Bissell |
 | Sheep | Margaret Love |
 | Shrill Voice | Adelaide Finch |
+| Shrill Voice; Singer | Adelaide Finch |
 | Singer | Ruth Wilton |
 | Train Guard | Robert H Gordon |
 | Tweedledum | Landon Herrick |
 | Two of Spades | David Marks |
 | White Knight | Howard Da Silva |
 | White Queen | Eva Le Gallienne |
+| White Queen | Eva LeGallienne |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -400,6 +540,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Ruth Wilton |
+| Press Director | Wolfe Kaufman |
+| Staging | Eva LeGallienne |
 | choreographer | Ruth Wilton |
 | director (staging) | Eva Le Gallienne |
 
@@ -407,6 +550,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Irene Sharaff |
 | puppet designer | Remo Bufano |
 | scenic designer | Irene Sharaff |
 
@@ -414,6 +558,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Mary Ward |
+| Producer | Civic Repertory Theatre, Inc. |
 | press representative | Mary Ward |
 | producer | Civic Repertory Company |
 
@@ -421,6 +567,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Cavada Humphrey, Donald Keyes |
+| Stage Manager | Emery Battis, Thelma Chandler |
 | assistant stage manager | Donald Keyes |
 | stage manager | Thelma Chandler |
 
@@ -432,6 +580,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Orchestra Manager | Sol Gusikoff |
+| Puppet Design | Remo Bufano |
+| Source Material | Lewis Carroll |
+| Writer | Eva LeGallienne, Florida Friebus |
 | bookwriter | Lewis Carroll |
 | orchestra manager | Sol Gusikoff |
 | playwright | Eva Le Gallienne |

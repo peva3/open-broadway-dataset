@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1928-12-28"
       end: null
@@ -122,8 +122,15 @@ people:
       role: "director (staging)"
       name: "Philip Bartholomae"
       person_id: "89663"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Bartholomae"
+      person_id: "89663"
   producers:
     - role: "producer"
+      name: "John Ashley"
+      person_id: "56791"
+    - role: "Producer"
       name: "John Ashley"
       person_id: "56791"
   crew: []
@@ -184,7 +191,7 @@ sources:
 
 # To-Morrow
 
-*Original play · opened 28 December 1928 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 28 December 1928 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -192,11 +199,12 @@ sources:
 | --- | --- |
 | Opened | 1928-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -226,6 +234,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Bartholomae |
 | director (staging) | Philip Bartholomae |
 
 ## Design
@@ -244,6 +257,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Ashley |
 | producer | John Ashley |
 
 ## Stage Crew
@@ -258,6 +272,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hull Gould, Saxon Kling |
 | playwright | Saxon Kling |
 
 ## Box Office

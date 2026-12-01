@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Sam S. Shubert Theatre"
+      city: "New York"
+      start: "1953-05-07"
+      end: "1955-06-25"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Forrest Theatre"
-        city: "Philadelphia"
-        start: "1953-05-07"
-        end: "1955-06-25"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -317,7 +317,244 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "La Mome Pistache"
+      performer: "Lilo"
+      person_id: "pbp-lilo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Norwood Smith"
+      person_id: "85557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudine; Eve"
+      performer: "Gwen Verdon"
+      person_id: "42421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Leopard; Policeman"
+      performer: "Ralph Beaumont"
+      person_id: "90999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Inchworm; Policeman"
+      performer: "Socrates Birsky"
+      person_id: "100446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Registrar"
+      performer: "Michael Cavallaro"
+      person_id: "78527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cafe Customer; Policeman"
+      performer: "Joe Cusanelli"
+      person_id: "56282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Policeman"
+      performer: "Michael DeMarco"
+      person_id: "78597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Flamingo"
+      performer: "Shelah Hackett"
+      person_id: "99668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Inchworm"
+      performer: "Ina Hahn"
+      person_id: "48205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Prosecutor; Second Waiter"
+      performer: "Ferdinand Hilt"
+      person_id: "33667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mimi"
+      performer: "Dania Krupska"
+      person_id: "20848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Frog"
+      performer: "Al Lanti"
+      person_id: "1623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Frog"
+      performer: "Vera Lee"
+      person_id: "106882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Snake"
+      performer: "Bert May"
+      person_id: "9891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sea Horse"
+      performer: "Tom Panko"
+      person_id: "105550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Flamingo"
+      performer: "Arthur Partington"
+      person_id: "7227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Penguin"
+      performer: "Eddie Phillips"
+      person_id: "26799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Second"
+      performer: "Arthur Rubin"
+      person_id: "7274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Kangaroo"
+      performer: "Michael Scrittorale"
+      person_id: "79156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cafe Waiter; Policeman"
+      performer: "Jon Silo"
+      person_id: "59065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Kangaroo"
+      performer: "Beverly Tassoni"
+      person_id: "10967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court President; Customer"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Leopard; Model"
+      performer: "Pat Turner"
+      person_id: "86877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sea Horse"
+      performer: "Ruth Vernon"
+      person_id: "97461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Jailer; Penguin"
+      performer: "Deedee Wood"
+      person_id: "22781"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "La Mome Pistache"
+      performer: "Sheila Arnold"
+      person_id: "99613"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Aristide Forestier; Hilaire Jussac"
+      performer: "Ferdinand Hilt"
+      person_id: "33667"
+      covers: null
+      start: null
+      end: null
+    - character: "Claudine"
+      performer: "Ina Hahn"
+      person_id: "48205"
+      covers: null
+      start: null
+      end: null
+    - character: "Boris Adzinidzinadze"
+      performer: "Phil Leeds"
+      person_id: "89594"
+      covers: null
+      start: null
+      end: null
+    - character: "Theophile"
+      performer: "Jon Silo"
+      person_id: "59065"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Paul Barriere"
+      performer: "David Collyer"
+      person_id: "21630"
+      covers: null
+      start: null
+      end: null
+    - character: "Etienne"
+      performer: "Michael Cavallaro"
+      person_id: "78527"
+      covers: null
+      start: null
+      end: null
+    - character: "Hercule"
+      performer: "Clarence Hoffman"
+      person_id: "18622"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -341,10 +578,30 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Robert Noeltner"
       person_id: "94599"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Robert Noeltner"
+      person_id: "94599"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Genevieve Pitot"
+      person_id: "38123"
     - department: "direction"
       role: "choreographer"
       name: "Michael Kidd"
       person_id: "78848"
+    - department: "direction"
+      role: "Director"
+      name: "Abe Burrows"
+      person_id: "554"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -357,10 +614,33 @@ people:
       role: "hair and wig designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "Feuer  Martin"
       person_id: "33736"
+    - role: "Producer"
+      name: "Feuer &amp; Martin"
+      person_id: "pbp-feuerampmartin"
   crew:
     - role: "assistant stage manager"
       name: "David Collyer"
@@ -371,8 +651,97 @@ people:
     - role: "stage manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "Production Stage Manager"
+      name: "Henri Caubisens"
+      person_id: "45897"
+    - role: "Stage Manager"
+      name: "Herman Magidson"
+      person_id: "46818"
+    - role: "Assistant Stage Manager"
+      name: "David Collyer"
+      person_id: "21630"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Deedee Wood"
+      person_id: "22781"
+      character: "Claudine"
+    - role: "Replacement Performer"
+      name: "Beverly Tassoni"
+      person_id: "10967"
+      character: "Customer"
+    - role: "Replacement Performer"
+      name: "Chita Rivera"
+      person_id: "17643"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Janyce Ann Wagner"
+      person_id: "53047"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "John Nola"
+      person_id: "58241"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Julie Marlowe"
+      person_id: "61216"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Phyllis Dorne"
+      person_id: "90035"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Mary Jane Doerr"
+      person_id: "75902"
+      character: "Dancer; Flamingo"
+    - role: "Replacement Performer"
+      name: "Ronnie Landry"
+      person_id: "95866"
+      character: "Dancer; Flamingo"
+    - role: "Replacement Performer"
+      name: "Eleonore Treiber"
+      person_id: "29276"
+      character: "Dancer; Frog"
+    - role: "Replacement Performer"
+      name: "Lynn Bernay"
+      person_id: "70408"
+      character: "Dancer; Inchworm; Model"
+    - role: "Replacement Performer"
+      name: "Ann Sparkman"
+      person_id: "pbp-annsparkman"
+      character: "Dancer; Leopard; Mimi"
+    - role: "Replacement Performer"
+      name: "Joe Milan"
+      person_id: "56430"
+      character: "Dancer; Leopard; Policeman"
+    - role: "Replacement Performer"
+      name: "Marcella Dodge"
+      person_id: "72109"
+      character: "Dancer; Model; Sea Horse"
+    - role: "Replacement Performer"
+      name: "Carol Stevens"
+      person_id: "14830"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gail Adams"
+      person_id: "37500"
+      character: "Gabrielle"
+    - role: "Replacement Performer"
+      name: "Rita Dmitri"
+      person_id: "93466"
+      character: "La Mome Pistache"
+    - role: "Replacement Performer"
+      name: "Deborah Remsen"
+      person_id: "22707"
+      character: "Marie"
+    - role: "Replacement Performer"
+      name: "Basha Regis"
+      person_id: "8652"
+      character: "Marie"
+    - role: "Replacement Performer"
+      name: "Joan Holloway"
+      person_id: "55930"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -432,18 +801,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -464,7 +828,7 @@ sources:
 
 # Can-Can
 
-*Original musical · opened 07 May 1953 at the Forrest Theatre, Philadelphia*
+*Original musical · opened 07 May 1953 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -477,20 +841,17 @@ The original Broadway production ran for over two years beginning in 1953, and t
 | --- | --- |
 | Opened | 1953-05-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-06-25 |
 | Performances | 892 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Forrest Theatre | Philadelphia | 1953-05-07 | 1955-06-25 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -498,10 +859,15 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | --- | --- |
 | Bailiff | David Collyer |
 | Boris Adzinidzinadze | Hans Conried |
+| Cafe Customer; Policeman | Joe Cusanelli |
+| Cafe Waiter; Policeman | Jon Silo |
 | Celestine | Jean Kraemer |
+| Claudine; Eve | Gwen Verdon |
+| Court President; Customer | David Thomas |
 | Customer | "ii" David Thomas |
 | Customer | Ferdinand Hilt |
 | Customer | Sheila Arnold |
+| Customer; Prosecutor; Second Waiter | Ferdinand Hilt |
 | Dancer | Tom Panko |
 | Dancer | Vera Lee |
 | Dancer | Beverly Tassoni |
@@ -511,6 +877,24 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Meredith Baylis |
 | Dancer | Michael De Marco |
 | Dancer | Michael Scrittorale |
+| Dancer; Flamingo | Arthur Partington |
+| Dancer; Flamingo | Shelah Hackett |
+| Dancer; Frog | Vera Lee |
+| Dancer; Frog | Al Lanti |
+| Dancer; Inchworm | Ina Hahn |
+| Dancer; Inchworm; Policeman | Socrates Birsky |
+| Dancer; Jailer; Penguin | Deedee Wood |
+| Dancer; Kangaroo | Beverly Tassoni |
+| Dancer; Kangaroo | Michael Scrittorale |
+| Dancer; Leopard; Model | Pat Turner |
+| Dancer; Leopard; Policeman | Ralph Beaumont |
+| Dancer; Mimi | Dania Krupska |
+| Dancer; Penguin | Eddie Phillips |
+| Dancer; Policeman | Michael DeMarco |
+| Dancer; Sea Horse | Tom Panko |
+| Dancer; Sea Horse | Ruth Vernon |
+| Dancer; Snake | Bert May |
+| Doctor; Registrar | Michael Cavallaro |
 | Etienne | Richard Purdy |
 | Eve | Gwen Verdon |
 | Flamingo | Arthur Partington |
@@ -523,6 +907,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Judge Aristide Forestier | Peter Cookson |
 | Judge Paul Barriere | C K Alexander |
 | La Mome Pistache | Rita Dmitri |
+| La Mome Pistache | Lilo |
 | Leopard | Pat Turner |
 | Marie | Beverly Purvin |
 | Mimi | Dania Krupska |
@@ -531,23 +916,64 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Policeman | Jon Silo |
 | Policeman | Michael DeMarco |
 | Policeman | Ralph Beaumont |
+| Policeman; Second | Arthur Rubin |
 | Registrar | Michael Cavallaro |
 | Sea Horse | Ruth Vernon |
 | Second | Arthur Rubin |
 | Snake | Bert May |
 | Theophile | Phil Leeds |
+| Unnamed role | George S Irving |
+| Unnamed role | Norwood Smith |
 | Waiter | Clarence Hoffman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Boris Adzinidzinadze | Phil Leeds | Understudy/Swing |
+| Claudine | Ina Hahn | Understudy/Swing |
+| Etienne | Michael Cavallaro | Understudy/Swing |
+| Hercule | Clarence Hoffman | Understudy/Swing |
+| Judge Aristide Forestier; Hilaire Jussac | Ferdinand Hilt | Understudy/Swing |
+| Judge Paul Barriere | David Collyer | Understudy/Swing |
+| La Mome Pistache | Sheila Arnold | Understudy/Swing |
+| Theophile | Jon Silo | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Claudine | Deedee Wood | Replacement Performer |
+| Customer | Beverly Tassoni | Replacement Performer |
+| Dancer | Chita Rivera | Replacement Performer |
+| Dancer | Janyce Ann Wagner | Replacement Performer |
+| Dancer | John Nola | Replacement Performer |
+| Dancer | Julie Marlowe | Replacement Performer |
+| Dancer | Phyllis Dorne | Replacement Performer |
+| Dancer; Flamingo | Mary Jane Doerr | Replacement Performer |
+| Dancer; Flamingo | Ronnie Landry | Replacement Performer |
+| Dancer; Frog | Eleonore Treiber | Replacement Performer |
+| Dancer; Inchworm; Model | Lynn Bernay | Replacement Performer |
+| Dancer; Leopard; Mimi | Ann Sparkman | Replacement Performer |
+| Dancer; Leopard; Policeman | Joe Milan | Replacement Performer |
+| Dancer; Model; Sea Horse | Marcella Dodge | Replacement Performer |
+| Ensemble | Carol Stevens | Replacement Performer |
+| Gabrielle | Gail Adams | Replacement Performer |
+| La Mome Pistache | Rita Dmitri | Replacement Performer |
+| Marie | Deborah Remsen | Replacement Performer |
+| Marie | Basha Regis | Replacement Performer |
+| Performer | Joan Holloway | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Robert Noeltner |
+| Dance Music Arrangements | Genevieve Pitot |
+| Musical Director | Milton Rosenstock |
+| Orchestrations | Philip J Lang |
 | composer | Cole Porter |
 | dance music arranger | Genevieve Pitot |
 | musical director | Milton Rosenstock |
@@ -558,12 +984,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Abe Burrows |
 | choreographer | Michael Kidd |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer to Mr. Mielziner | John Harvey |
+| Costume Design | Motley |
+| Hair and Wig Design | Ronald Demann |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair and wig designer | Ronald De Mann |
 | scenic designer | Jo Mielziner |
@@ -572,6 +1004,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Ira Bernstein |
+| Company Manager | Joseph Harris |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson |
+| Producer | Feuer &amp; Martin |
 | casting | Ira Bernstein |
 | company manager | Joseph Harris |
 | general press representative | Karl Bernstein |
@@ -582,6 +1019,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Collyer |
+| Production Stage Manager | Henri Caubisens |
+| Stage Manager | Herman Magidson |
 | assistant stage manager | David Collyer |
 | production stage manager | Henri Caubisens |
 | stage manager | Herman Magidson |
@@ -594,6 +1034,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Abe Burrows |
+| Dance and Musical Numbers Staged by | Michael Kidd |
+| Lyrics | Cole Porter |
+| Managing Executive | Monty Shaff |
+| Music | Cole Porter |
+| Music Contractor | Henry Topper |
 | assistant to mr. mielziner | John Harvey |
 | bookwriter | Abe Burrows |
 | music contractor | Henry Topper |
@@ -627,15 +1073,12 @@ Hilaire criticises Boris's sculptures, and the cowardly artist manages to challe
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

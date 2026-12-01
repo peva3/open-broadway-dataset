@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-10-30"
   opening: "2007-12-06"
   closing: "2008-03-30"
 counts:
-  previews: null
+  previews: 19
   performances: 133
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2007-12-06"
       end: "2008-03-30"
@@ -79,7 +79,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nicky Giblin"
+      performer: "Sean Mahon"
+      person_id: "pbp-seanmahon"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ivan Curry; James \"Sharky\" Harkin; Nicky Giblin"
+      performer: "Declan Mooney"
+      person_id: "22755"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Lockhart; Richard Harkin"
+      performer: "Peter Rogan"
+      person_id: "89404"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -93,6 +112,18 @@ people:
       person_id: "74792"
     - department: "direction"
       role: "fight director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Conor McPherson"
+      person_id: "19490"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "Fight Director"
       name: "Thomas Schall"
       person_id: "104739"
     - department: "design"
@@ -119,6 +150,30 @@ people:
       role: "website designer"
       name: "Situation Marketing"
       person_id: "100363"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Sound Design"
+      name: "Matthew Smethurst Evans"
+      person_id: "76776"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Barry Doss"
+      person_id: "8525"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -126,6 +181,54 @@ people:
     - role: "producer"
       name: "JAM Theatricals"
       person_id: "50021"
+    - role: "Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Lawrence Horowitz"
+      person_id: "pbp-lawrencehorowitz"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Bill Rollnick"
+      person_id: "11256"
+    - role: "Producer"
+      name: "Nancy Ellison Rollnick"
+      person_id: "pbp-nancyellisonrollnick"
+    - role: "Producer"
+      name: "James D'Orta"
+      person_id: "pbp-jamesdorta"
+    - role: "Producer"
+      name: "Thomas S. Murphy"
+      person_id: "pbp-thomassmurphy"
+    - role: "Producer"
+      name: "Ralph Guild"
+      person_id: "pbp-ralphguild"
+    - role: "Producer"
+      name: "Jon Avnet"
+      person_id: "pbp-jonavnet"
+    - role: "Producer"
+      name: "Philip Geier"
+      person_id: "pbp-philipgeier"
+    - role: "Producer"
+      name: "Donald Keough"
+      person_id: "pbp-donaldkeough"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Max OnStage"
+      person_id: "77379"
   crew:
     - role: "production stage manager"
       name: "Barclay Stiff"
@@ -136,6 +239,18 @@ people:
     - role: "production manager"
       name: "Rose Palombo"
       person_id: "96204"
+    - role: "Production Manager"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Production Manager"
+      name: "Rose Palombo"
+      person_id: "96204"
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Stage Manager"
+      name: "Mary Kathryn Flynt"
+      person_id: "75948"
   orchestra: []
   replacements: []
 box_office:
@@ -336,11 +451,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -368,7 +480,7 @@ sources:
 
 # The Seafarer
 
-*Original play · opened 06 December 2007 at the Booth Theatre (Broadway), New York*
+*Original play · opened 06 December 2007 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -380,12 +492,13 @@ The name of the play links it to the Anglo-Saxon poem The Seafarer.
 | Field | Value |
 | --- | --- |
 | Opened | 2007-12-06 |
-| Previewed from | — |
+| Previewed from | 2007-10-30 |
+| Previews | 19 |
 | Closed | 2008-03-30 |
 | Performances | 133 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -401,6 +514,7 @@ No pre-Broadway engagement recorded.
 | Mr. Lockhart | CiarÃ¡n Hinds |
 | Nicky Giblin | Declan Mooney |
 | Nicky Giblin | "i" Sean Mahon |
+| Nicky Giblin | Sean Mahon |
 | Richard Harkin | Jim Norton |
 | Richard Harkin | Peter Rogan |
 
@@ -408,7 +522,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ivan Curry; James "Sharky" Harkin; Nicky Giblin | Declan Mooney | Understudy/Swing |
+| Mr. Lockhart; Richard Harkin | Peter Rogan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -418,6 +539,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Mark Schneider |
+| Director | Conor McPherson |
+| Fight Director | Thomas Schall |
 | associate director | Mark Schneider |
 | director | Conor McPherson |
 | fight director | Thomas Schall |
@@ -426,6 +550,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Barry Doss |
+| Associate Lighting Designer | Aaron Spivey |
+| Costume Design | Rae Smith |
+| Lighting Design | Neil Austin |
+| Scenic Design | Rae Smith |
+| Sound Design | Matthew Smethurst Evans |
 | assistant costume designer | Barry Doss |
 | associate lighting designer | Aaron Spivey |
 | lighting designer | Neil Austin |
@@ -437,6 +567,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | StanczykCherpakov Casting |
+| Company Manager | Thom Clay |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Christine Olver |
+| Producer | Bill Rollnick, Bob Boyett, Donald Keough, Eric Falkenstein, JAM Theatricals, James D'Orta, Jon Avnet, Lawrence Horowitz, Max OnStage, Nancy Ellison Rollnick, National Theatre, Ostar Productions, Philip Geier, Ralph Guild, Roy Furman, Thomas S. Murphy |
 | advertising | Inc. Serino Coyne |
 | casting | Laura Stanczyk |
 | company manager | Thom Clay |
@@ -450,6 +587,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | David Benken, Rose Palombo |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | Mary Kathryn Flynt |
 | production manager | Rose Palombo |
 | production stage manager | Barclay Stiff |
 | stage manager | Mary Kathryn Flynt |
@@ -462,6 +602,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | 101 Productions, Ltd. |
+| Playwright | Conor McPherson |
+| Production Staff | Actors' Equity Association |
+| Technical Supervisor | David Benken |
 | playwright | Conor McPherson |
 | technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -506,14 +650,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

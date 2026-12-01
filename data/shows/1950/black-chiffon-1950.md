@@ -87,6 +87,10 @@ people:
       role: "director"
       name: "Charles Hickman"
       person_id: "16473"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Hickman"
+      person_id: "16473"
     - department: "design"
       role: "scenic designer"
       name: "Larry Eggleton"
@@ -95,12 +99,26 @@ people:
       role: "costume designer"
       name: "Natalie Barth Walker"
       person_id: "83782"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Larry Eggleton"
+      person_id: "64684"
+    - department: "design"
+      role: "Costume Design"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
   producers:
     - role: "producer"
       name: "John J Wildberg"
       person_id: "57825"
+    - role: "Producer"
+      name: "John J Wildberg"
+      person_id: "57825"
   crew:
     - role: "stage manager"
+      name: "Philippa Hastings"
+      person_id: "89883"
+    - role: "Stage Manager"
       name: "Philippa Hastings"
       person_id: "89883"
   orchestra: []
@@ -173,6 +191,7 @@ Black Chiffon is a play in two acts written by Lesley Storm. Starring Flora Robs
 | --- | --- |
 | Opened | 1950-09-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-01-13 |
 | Performances | 109 |
 | Intermissions | 0 |
@@ -202,6 +221,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,12 +233,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Hickman |
 | director | Charles Hickman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Natalie Barth Walker |
+| Scenic Design | Larry Eggleton |
 | costume designer | Natalie Barth Walker |
 | scenic designer | Larry Eggleton |
 
@@ -223,12 +249,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John J Wildberg |
 | producer | John J Wildberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Philippa Hastings |
 | stage manager | Philippa Hastings |
 
 ## Orchestra
@@ -239,6 +267,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lesley Storm |
 | playwright | Lesley Storm |
 
 ## Box Office

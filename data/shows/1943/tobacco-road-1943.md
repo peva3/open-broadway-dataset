@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Captain Tim"
+      performer: "John Michael King"
+      person_id: "58158"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,12 +122,26 @@ people:
       role: "director (staging)"
       name: "Anthony Brown"
       person_id: "6135"
+    - department: "direction"
+      role: "Staging"
+      name: "Anthony Brown"
+      person_id: "6135"
     - department: "design"
       role: "scenic designer"
       name: "Robert Redington Sharpe"
       person_id: "94715"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Redington Sharpe"
+      person_id: "94715"
   producers:
     - role: "producer"
+      name: "Harry H Oshrin"
+      person_id: "44017"
+    - role: "Producer"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - role: "Producer"
       name: "Harry H Oshrin"
       person_id: "44017"
   crew: []
@@ -196,6 +217,7 @@ Tobacco Road is a play by Jack Kirkland first performed in 1933, based on the 19
 | --- | --- |
 | Opened | 1943-09-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-10-30 |
 | Performances | 66 |
 | Intermissions | 0 |
@@ -212,6 +234,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ada Lester | Sara Perry |
+| Captain Tim | John Michael King |
 | Captain Tim | Michael King |
 | Dude Lester | Dan Danton |
 | Ellie May | Barbara Joyce |
@@ -229,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,18 +264,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anthony Brown |
 | director (staging) | Anthony Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Robert Redington Sharpe |
 | scenic designer | Robert Redington Sharpe |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry H Oshrin, Jack Kirkland |
 | producer | Harry H Oshrin |
 
 ## Stage Crew
@@ -263,6 +293,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Erskine Caldwell |
+| Writer | Jack Kirkland |
 | playwright | Jack Kirkland |
 
 ## Box Office

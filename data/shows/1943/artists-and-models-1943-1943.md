@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1943-11-05"
       end: "1943-11-27"
@@ -296,6 +296,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Harold and Lola"
+      person_id: "pbp-haroldandlola"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Naldi"
+      person_id: "pbp-naldi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Radio Aces"
+      person_id: "pbp-radioaces"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nick Long"
+      person_id: "pbp-nicklong"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Worth Sisters"
+      person_id: "pbp-theworthsisters"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancer"
+      performer: "The Mullen Twins"
+      person_id: "pbp-themullentwins"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -308,6 +350,14 @@ people:
       role: "choreographer"
       name: "Natalie Kamarova"
       person_id: "83823"
+    - department: "direction"
+      role: "Director"
+      name: "Lou Walters"
+      person_id: "68947"
+    - department: "direction"
+      role: "Choreography"
+      name: "Natalie Kamarova"
+      person_id: "83823"
     - department: "design"
       role: "costume designer"
       name: "Kathryn Kuhn"
@@ -316,11 +366,31 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kathryn Kuhn"
+      person_id: "62645"
   producers:
     - role: "producer"
       name: "Lou Walters"
       person_id: "68947"
     - role: "producer (in association with)"
+      name: "Michael Redstone"
+      person_id: "79103"
+    - role: "Producer"
+      name: "Don Ross"
+      person_id: "24092"
+    - role: "Producer"
+      name: "Lou Walters"
+      person_id: "68947"
+    - role: "Associated Producer"
+      name: "E. M. Loew"
+      person_id: "pbp-emloew"
+    - role: "Associated Producer"
       name: "Michael Redstone"
       person_id: "79103"
   crew: []
@@ -383,7 +453,7 @@ sources:
 
 # Artists and Models [1943]
 
-*Original musical · opened 05 November 1943 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 05 November 1943 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -395,11 +465,12 @@ Artists and Models is a 1955 American musical romantic comedy film in VistaVisio
 | --- | --- |
 | Opened | 1943-11-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-11-27 |
 | Performances | 27 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -439,6 +510,11 @@ No pre-Broadway engagement recorded.
 | Performer | Barbara Bannister |
 | Performer | Aces |
 | Performer | Ben Yost |
+| Performer | Harold and Lola |
+| Performer | Naldi |
+| Performer | Nick Long |
+| Performer | Radio Aces |
+| Performer | The Worth Sisters |
 | Specialty Dancer | Betty Jane Hunt |
 | Specialty Dancer | Gertrude Erdey |
 | Specialty Dancer | Gloria LeRoy |
@@ -448,12 +524,17 @@ No pre-Broadway engagement recorded.
 | Specialty Dancer | Mullen Twins |
 | Specialty Dancer | Patsy Lu Rains |
 | Specialty Dancer | Sheila Bond |
+| Specialty Dancer | The Mullen Twins |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -465,12 +546,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Natalie Kamarova |
+| Director | Lou Walters |
 | choreographer | Natalie Kamarova |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kathryn Kuhn |
+| Scenic Design | Watson Barratt |
 | costume designer | Kathryn Kuhn |
 | scenic designer | Watson Barratt |
 
@@ -478,6 +563,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | E. M. Loew, Michael Redstone |
+| Producer | Don Ross, Lou Walters |
 | producer | Lou Walters |
 | producer (in association with) | Michael Redstone |
 
@@ -493,6 +580,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Don Ross, Frank Luther, Lou Walters |
+| Lyrics | Dan Shapiro, Milton Pascal, Philip Charig |
+| Music | Dan Shapiro, Milton Pascal, Philip Charig |
 | bookwriter | Lou Walters |
 
 ## Box Office

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-03-11"
   opening: "1976-03-17"
   closing: "1976-04-03"
 counts:
-  previews: null
+  previews: 5
   performances: 22
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1976-03-17"
       end: "1976-04-03"
@@ -177,7 +177,74 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "2nd Guard; Cantor"
+      performer: "John Jellison"
+      person_id: "57838"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mischa"
+      performer: "Jonathan Weisgal"
+      person_id: "59219"
+      covers: null
+      start: null
+      end: null
+    - character: "The Rabbi"
+      performer: "Irwin Atkins"
+      person_id: "48821"
+      covers: null
+      start: null
+      end: null
+    - character: "The Chairman of The Synagogue Council; The Doctor"
+      performer: "Edwin Bordo"
+      person_id: "28438"
+      covers: null
+      start: null
+      end: null
+    - character: "Avrom"
+      performer: "Carl Don"
+      person_id: "14259"
+      covers: null
+      start: null
+      end: null
+    - character: "Feige; Nina"
+      performer: "Nancy Dutton"
+      person_id: "83468"
+      covers: null
+      start: null
+      end: null
+    - character: "Chaim"
+      performer: "Michael Haney"
+      person_id: "78748"
+      covers: null
+      start: null
+      end: null
+    - character: "The Inspector from The Ministry of Religious Affairs"
+      performer: "Jack Hollander"
+      person_id: "50337"
+      covers: null
+      start: null
+      end: null
+    - character: "Zalmen; Srul"
+      performer: "John Jellison"
+      person_id: "57838"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexei"
+      performer: "David Reinhardsen"
+      person_id: "22192"
+      covers: null
+      start: null
+      end: null
+    - character: "The Commissar"
+      performer: "Sanford Seeger"
+      person_id: "98579"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -187,6 +254,14 @@ people:
       person_id: "1926"
     - department: "direction"
       role: "assistant director"
+      name: "Susan Einhorn"
+      person_id: "102080"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Susan Einhorn"
       person_id: "102080"
     - department: "design"
@@ -201,6 +276,18 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Marjorie Slaiman"
+      person_id: "74494"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -208,6 +295,12 @@ people:
     - role: "producer"
       name: "Moe Septee"
       person_id: "81460"
+    - role: "Producer"
+      name: "Moe Septee"
+      person_id: "81460"
+    - role: "Original Producer"
+      name: "Arena Stage"
+      person_id: "pbp-arenastage"
   crew:
     - role: "assistant stage manager"
       name: "Michael Haney"
@@ -218,6 +311,15 @@ people:
     - role: "stage manager"
       name: "Ted Harris"
       person_id: "103215"
+    - role: "Production Stage Manager"
+      name: "R Derek Swire"
+      person_id: "90648"
+    - role: "Stage Manager"
+      name: "Ted Harris"
+      person_id: "103215"
+    - role: "Assistant Stage Manager"
+      name: "Michael Haney"
+      person_id: "78748"
   orchestra: []
   replacements: []
 box_office:
@@ -249,12 +351,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -273,19 +372,20 @@ sources:
 
 # Zalmen or The Madness of God
 
-*Original play · opened 17 March 1976 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 17 March 1976 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1976-03-17 |
-| Previewed from | — |
+| Previewed from | 1976-03-11 |
+| Previews | 5 |
 | Closed | 1976-04-03 |
 | Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -298,6 +398,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Guard | Michael Haney |
 | 2nd Guard | John B Jellison |
+| 2nd Guard; Cantor | John Jellison |
 | 3rd Guard | Irwin Atkins |
 | Alexei | David Little |
 | Avrom | Michael Gorrin |
@@ -322,7 +423,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alexei | David Reinhardsen | Understudy/Swing |
+| Avrom | Carl Don | Understudy/Swing |
+| Chaim | Michael Haney | Understudy/Swing |
+| Feige; Nina | Nancy Dutton | Understudy/Swing |
+| Mischa | Jonathan Weisgal | Understudy/Swing |
+| The Chairman of The Synagogue Council; The Doctor | Edwin Bordo | Understudy/Swing |
+| The Commissar | Sanford Seeger | Understudy/Swing |
+| The Inspector from The Ministry of Religious Affairs | Jack Hollander | Understudy/Swing |
+| The Rabbi | Irwin Atkins | Understudy/Swing |
+| Zalmen; Srul | John Jellison | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -332,6 +448,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Susan Einhorn |
+| Director | Alan Schneider |
 | assistant director | Susan Einhorn |
 | director | Alan Schneider |
 
@@ -339,6 +457,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Marjorie Slaiman |
+| Lighting Design | Richard Nelson |
+| Scenic Design | William Ritman |
 | costume designer | Marjorie Slaiman |
 | lighting designer | Richard Nelson |
 | scenic designer | William Ritman |
@@ -347,6 +468,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Company Manager | Donald Tirabassi |
+| General Manager | Laurel Ann Wilson |
+| General Press Representative | Max Eisen |
+| Original Producer | Arena Stage |
+| Press Assistant | Judy Jacksina |
+| Press Representative | Barbara Glenn |
+| Producer | Moe Septee |
 | advertising | Matthew Serino |
 | company manager | Donald Tirabassi |
 | general manager | Laurel Ann Wilson |
@@ -360,6 +489,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael Haney |
+| Production Stage Manager | R Derek Swire |
+| Stage Manager | Ted Harris |
 | assistant stage manager | Michael Haney |
 | production stage manager | R Derek Swire |
 | stage manager | Ted Harris |
@@ -372,6 +504,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Adaption | Marion Wiesel |
+| Writer | Elie Wiesel |
 | playwright | Elie Wiesel |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -393,8 +527,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -402,7 +534,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

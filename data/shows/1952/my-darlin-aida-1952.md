@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1952-10-27"
+      end: "1953-01-10"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1952-10-27"
-        end: "1953-01-10"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -597,6 +597,223 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer; Maid; Rebecca"
+      performer: "Billie Allen"
+      person_id: "11336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie; Singer"
+      performer: "Muriel Birckhead"
+      person_id: "82898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Steve"
+      performer: "Robert Busch"
+      person_id: "93828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bettie; Singer"
+      performer: "Jane Copeland"
+      person_id: "52521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Handy; Singer"
+      performer: "Calvin Dash"
+      person_id: "14013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Susie"
+      performer: "Gloria Davy"
+      person_id: "41046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bonnie; Singer"
+      performer: "Sue Dorris"
+      person_id: "101917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Wheat"
+      performer: "George Fisher"
+      person_id: "38721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurie; Singer"
+      performer: "Lola Fisher"
+      person_id: "68416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frog; Singer"
+      performer: "John Fleming"
+      person_id: "57460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Sis"
+      performer: "Ruth Anne Fleming"
+      person_id: "97042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie; Singer"
+      performer: "Martha Flynn"
+      person_id: "75080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Soloist; Singer"
+      performer: "Theresa Green"
+      person_id: "104239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Flower; Maid"
+      performer: "Jacqueline Hairston"
+      person_id: "50958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Magician"
+      performer: "Gordon Hamilton"
+      person_id: "41287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lilly; Singer"
+      performer: "Charlotte Holloman"
+      person_id: "17315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morning Star; Singer"
+      performer: "Ida Johnson"
+      person_id: "48035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Onnie; Singer"
+      performer: "Carol Jones"
+      person_id: "14748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howie; Singer"
+      performer: "Walter Kelvin"
+      person_id: "109148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hutch; Singer"
+      performer: "Thornton Marker"
+      person_id: "104849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liz; Singer"
+      performer: "Fredye Marshall"
+      person_id: "37131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly; Singer"
+      performer: "Ruth McVayne"
+      person_id: "97317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary; Singer"
+      performer: "Ruth Schumacher"
+      person_id: "97408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy; Singer"
+      performer: "Joyce Sellinger"
+      person_id: "60557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Stanhope; Singer; Yancey Hoyt"
+      performer: "William Sutherland"
+      person_id: "111560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Sourby; Singer"
+      performer: "Joanne Taylor"
+      person_id: "56142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Edgar F Thompson"
+      person_id: "26896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nellie; Singer"
+      performer: "Mary Ann Tomlinson"
+      person_id: "75555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bull; Singer"
+      performer: "Edward Wellman"
+      person_id: "28381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Maid; Zeporah"
+      performer: "Lavinia Williams"
+      person_id: "65236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pork; Singer"
+      performer: "Ned Wright"
+      person_id: "84073"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -609,11 +826,53 @@ people:
       role: "choral director"
       name: "\"iii\" Robert Shaw"
       person_id: "94805"
+    - department: "music"
+      role: "Musical Director"
+      name: "Franz Allers"
+      person_id: "36242"
+    - department: "music"
+      role: "Choral Director"
+      name: "Robert Shaw"
+      person_id: "94803"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "David Sackson"
+      person_id: "22244"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Friedman"
+      person_id: "16313"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hanya Holm"
+      person_id: "43141"
     - department: "design"
       role: "production designer"
       name: "Lemuel Ayers"
       person_id: "65915"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+  producers:
+    - role: "Associate Producer"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Producer"
+      name: "Robert L Joseph"
+      person_id: "94368"
   crew:
     - role: "production stage manager"
       name: "Ben Kranz"
@@ -624,6 +883,15 @@ people:
     - role: "stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "Stage Manager"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Assistant Stage Manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
   orchestra: []
   replacements: []
 box_office:
@@ -655,12 +923,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -668,7 +934,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -686,7 +951,7 @@ sources:
 
 # My Darlin' Aida
 
-*Original opera · opened 27 October 1952 at the Winter Garden Theatre, London*
+*Original opera · opened 27 October 1952 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -698,20 +963,17 @@ My Darlin’ Aida  is a 1952 Broadway musical play with music by Giuseppe Verdi,
 | --- | --- |
 | Opened | 1952-10-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-01-10 |
 | Performances | 89 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1952-10-27 | 1953-01-10 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -719,15 +981,20 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | --- | --- |
 | Adam Brown | William Dillard |
 | Aggie | Martha Flynn |
+| Aggie; Singer | Martha Flynn |
 | Aida | Eileen Schauler |
 | Aida | Elaine Malbin |
 | Bettie | Jane Copeland |
+| Bettie; Singer | Jane Copeland |
 | Bonnie | Sue Dorris |
+| Bonnie; Singer | Sue Dorris |
+| Bull; Singer | Edward Wellman |
 | Child | Vincent Yearwood |
 | Child | Denis Bradler |
 | Child | Gail Culberson |
 | Child | Paula Anderson |
 | Child | Sharyn Kenney |
+| Choir Soloist; Singer | Theresa Green |
 | Dancer | Betty Buday |
 | Dancer | Bettye Grifin |
 | Dancer | Walter Nicks |
@@ -749,23 +1016,44 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Nanci Darken |
 | Dancer | Paul Gannon |
 | Dancer | Paul Olson |
+| Dancer; Flower; Maid | Jacqueline Hairston |
+| Dancer; Magician | Gordon Hamilton |
+| Dancer; Maid; Rebecca | Billie Allen |
+| Dancer; Maid; Zeporah | Lavinia Williams |
 | Dolly | Ruth McVayne |
+| Dolly; Singer | Ruth McVayne |
 | Frog | John Fleming |
+| Frog; Singer | John Fleming |
 | General Farrow | Kenneth Schon |
+| Handy; Singer | Calvin Dash |
 | Howie | Walter Kelvin |
+| Howie; Singer | Walter Kelvin |
+| Hutch; Singer | Thornton Marker |
 | Jason | Alonzo Bosan |
 | Jessica Farrow | Bette Dubro |
 | Jessica Farrow | Dorothy Sarnoff |
 | Laurie | Lola Fisher |
+| Laurie; Singer | Lola Fisher |
+| Lilly; Singer | Charlotte Holloman |
 | Liz | Fredye Marshall |
+| Liz; Singer | Fredye Marshall |
 | Lolly | Olive Moorefield |
 | Lucy | Joyce Sellinger |
+| Lucy; Singer | Joyce Sellinger |
+| Maggie; Singer | Muriel Birckhead |
 | Magician | Gordon Hamilton |
+| Major Stanhope; Singer; Yancey Hoyt | William Sutherland |
 | Mary | Ruth Schumacher |
+| Mary; Singer | Ruth Schumacher |
 | Mayor Brad Sourby | Stanley Carlson |
 | Morning Star | Ida Johnson |
+| Morning Star; Singer | Ida Johnson |
+| Mrs. Sourby; Singer | Joanne Taylor |
+| Nellie; Singer | Mary Ann Tomlinson |
 | Onnie | Carol Jones |
+| Onnie; Singer | Carol Jones |
 | Pork | Ned Wright |
+| Pork; Singer | Ned Wright |
 | Raymond Demarest | William Olvis |
 | Raymond Demarest | Howard Jarrett |
 | Rumford | William Wilderman |
@@ -777,6 +1065,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singer | Charles O'Neill |
 | Singer | Charlotte Holloman |
 | Singer | Dorothy Candee |
+| Singer | Edgar F Thompson |
 | Singer | Edgar Thompson |
 | Singer | Edward Wellman |
 | Singer | George Fisher |
@@ -795,6 +1084,10 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singer | Robert Price |
 | Singer | Robert Watts |
 | Singer | Robert Yeager |
+| Singer; Sis | Ruth Anne Fleming |
+| Singer; Steve | Robert Busch |
+| Singer; Susie | Gloria Davy |
+| Singer; Wheat | George Fisher |
 | Sis | Ruth Anne Fleming |
 | Steve | Robert Busch |
 | Yancey Hoyt | William Sutherland |
@@ -805,27 +1098,47 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | David Sackson |
+| Choral Director | Robert Shaw |
+| Music Orchestrations | Hans Spialek |
+| Musical Director | Franz Allers |
 | assistant conductor | David Sackson |
 | choral director | "iii" Robert Shaw |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Hanya Holm |
+| Director | Charles Friedman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lemuel Ayers |
+| Lighting Design | Hassard Short |
+| Scenic Design | Lemuel Ayers |
 | production designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Associate Producer | Paul Vroom |
+| Company Manager | Clarence Taylor |
+| General Manager | Paul Vroom |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein |
+| Producer | Robert L Joseph |
 | advertising | Lawrence Weiner |
 | company manager | Clarence Taylor |
 | general manager | Paul Vroom |
@@ -835,6 +1148,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gene Perlowin |
+| Production Stage Manager | Ben Kranz |
+| Stage Manager | Samuel Liff |
 | assistant stage manager | Gene Perlowin |
 | production stage manager | Ben Kranz |
 | stage manager | Samuel Liff |
@@ -847,6 +1163,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Aida" | Giuseppe Verdi |
+| Book | Charles Friedman |
+| Music | Giuseppe Verdi |
+| Music Contractor | Meyer Davis |
+| Production Associate | Shirley Bernstein |
+| Production Design | Lemuel Ayers |
+| Production Supervisor | Hassard Short |
+| Vocal Coach | Elizabeth Westmoreland |
 | assistant to miss holm | Ray Harrison |
 | assistant to mr. ayers | Frank Thompson |
 | assistant to mr. friedman | Philip Mathias |
@@ -874,7 +1198,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -882,9 +1205,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-01-12"
-  closing: null
+  closing: "1935-01-19"
 counts:
   previews: null
   performances: 9
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1935-01-12"
-      end: null
+      end: "1935-01-19"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Logan"
+      performer: "John Bramhall"
+      person_id: "56955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garret Gale"
+      performer: "John Harrington"
+      person_id: "57663"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,14 +192,25 @@ people:
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -222,7 +247,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -252,12 +276,13 @@ sources:
 | --- | --- |
 | Opened | 1935-01-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-01-19 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -272,6 +297,7 @@ No pre-Broadway engagement recorded.
 | Detective Inspector Webster | Boyd Davis |
 | Dr. Lingard | Frank Kingdon |
 | Edward Tottenham | Alf Helton |
+| Garret Gale | John Harrington |
 | Garrett Gale | John Harrington |
 | George Winthrop | Guy Standing |
 | H. Ashley Montague | Charles Esdale |
@@ -280,6 +306,7 @@ No pre-Broadway engagement recorded.
 | Henry Pryor | Percy Waram |
 | Lady Annerley | Gertrude Maitland |
 | Logan | John Bramall |
+| Logan | John Bramhall |
 | Major Courtney Williams | Neville Percy |
 | Mr. Lloyd, K.C. | Kenneth Hunter |
 | Sir Barnaby Rutland | Reginald Carrington |
@@ -294,6 +321,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -302,18 +333,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -328,6 +362,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Gregory, Reginald Simpson |
 | playwright | Reginald Simpson |
 
 ## Box Office
@@ -348,7 +383,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

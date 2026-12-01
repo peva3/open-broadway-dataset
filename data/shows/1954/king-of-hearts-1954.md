@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1954-04-01"
       end: "1954-11-27"
@@ -115,12 +115,27 @@ people:
       role: "director"
       name: "Walter Kerr"
       person_id: "109151"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Kerr"
+      person_id: "109151"
     - department: "design"
       role: "lighting designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Elaine Perry"
+      person_id: "28916"
+    - role: "Producer"
       name: "Elaine Perry"
       person_id: "28916"
   crew:
@@ -128,6 +143,12 @@ people:
       name: "Ben Kranz"
       person_id: "9237"
     - role: "assistant stage manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "Assistant Stage Manager"
       name: "John Drew Devereaux"
       person_id: "57310"
   orchestra: []
@@ -189,7 +210,7 @@ sources:
 
 # King of Hearts
 
-*Original play · opened 01 April 1954 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 01 April 1954 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -203,11 +224,12 @@ refer to:
 | --- | --- |
 | Opened | 1954-04-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-11-27 |
 | Performances | 279 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -236,6 +258,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -244,18 +270,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Walter Kerr |
 | director | Walter Kerr |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | lighting designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Edward Choate |
+| Company Manager | George Banyai |
+| National Press Representative | Bill Doll |
+| Press Representative | Bob Ullman |
+| Producer | Elaine Perry |
 | business manager | Edward Choate |
 | company manager | George Banyai |
 | national press representative | Bill Doll |
@@ -266,6 +300,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Drew Devereaux |
+| Production Stage Manager | Ben Kranz |
 | assistant stage manager | John Drew Devereaux |
 | production stage manager | Ben Kranz |
 
@@ -277,6 +313,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant | Margery Quitzau |
+| Radio and Television Promotion | Seymour Krawitz |
+| Writer | Eleanor Brooke, Jean Kerr |
 | assistant to mr. fox | Margery Quitzau |
 | playwright | Jean Kerr |
 

@@ -66,8 +66,20 @@ people:
       role: "director"
       name: "Alexander H Cohen"
       person_id: "2633"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander H Cohen"
+      person_id: "2633"
     - department: "design"
       role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Wyckham"
+      person_id: "58866"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -77,8 +89,17 @@ people:
     - role: "producer (by arrangement with)"
       name: "William Donaldson"
       person_id: "110507"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Original Producer"
+      name: "Nine O'Clock Theatre"
+      person_id: "84997"
   crew:
     - role: "production stage manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
   orchestra: []
@@ -144,6 +165,7 @@ sources:
 | --- | --- |
 | Opened | 1964-12-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1965-01-09 |
 | Performances | 30 |
 | Intermissions | 1 |
@@ -170,6 +192,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -178,18 +204,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alexander H Cohen |
 | director | Alexander H Cohen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | John Wyckham |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Original Producer | Nine O'Clock Theatre |
+| Press Representative | Max Gendel |
+| Producer | Alexander H Cohen |
 | press representative | Max Gendel |
 | producer (by arrangement with) | William Donaldson |
 | producer (original producer) | Nine O'Clock Theatre |
@@ -198,6 +230,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Hall |
 | production stage manager | Alan Hall |
 
 ## Orchestra
@@ -208,6 +241,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced By Arrangement With | Donald Albery, William Donaldson |
 | settings | John Wyckham |
 
 ## Box Office

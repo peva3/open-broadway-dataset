@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-09-18"
   opening: "2001-10-11"
   closing: "2002-01-13"
 counts:
-  previews: null
+  previews: 27
   performances: 108
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,45 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Maja"
+      performer: "Anne Pitoniak"
+      person_id: "5895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sentry"
+      performer: "Eric Martin Brown"
+      person_id: "31199"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Edgar"
+      performer: "Edmond Genest"
+      person_id: "27253"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice"
+      performer: "Suzanna Hay"
+      person_id: "102295"
+      covers: null
+      start: null
+      end: null
+    - character: "Kurt; Sentry"
+      performer: "James Riordan"
+      person_id: "52091"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny; Old Woman"
+      performer: "Alicia Roper"
+      person_id: "3539"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -116,6 +154,18 @@ people:
       role: "director"
       name: "Sean Mathias"
       person_id: "99150"
+    - department: "direction"
+      role: "Director"
+      name: "Sean Mathias"
+      person_id: "99150"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "John Carrafa"
+      person_id: "57088"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Barbara Rubin"
+      person_id: "8372"
     - department: "design"
       role: "special effects designer"
       name: "Chic Silber"
@@ -148,10 +198,74 @@ people:
       role: "assistant sound designer"
       name: "Simon Matthews"
       person_id: "100289"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Wig Design"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "David Swayze"
+      person_id: "pbp-davidswayze"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Simon Matthews"
+      person_id: "100289"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Catherine D Mardis"
+      person_id: "15353"
   producers:
     - role: "producer"
       name: "USA OSTAR Theatricals"
       person_id: "106380"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "USA OSTAR Theatricals"
+      person_id: "106380"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
@@ -159,7 +273,20 @@ people:
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
-  orchestra: []
+    - role: "Production Manager"
+      name: "O'Donovan &amp; Bradford"
+      person_id: "pbp-odonovanampbradford"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "David Sugarman"
+      person_id: "22327"
+  orchestra:
+    - instrument: "Shubert Organization Creative Projects Director"
+      performer: "D.S. Moynihan"
+      person_id: "pbp-dsmoynihan"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -290,12 +417,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -324,7 +447,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2001-10-11 |
-| Previewed from | — |
+| Previewed from | 2001-09-18 |
+| Previews | 27 |
 | Closed | 2002-01-13 |
 | Performances | 108 |
 | Intermissions | 0 |
@@ -349,13 +473,24 @@ No pre-Broadway engagement recorded.
 | Kurt | David Strathairn |
 | Kurt | James Riordan |
 | Lieutenant | Eric Martin Brown |
+| Maja | Anne Pitoniak |
 | Old Woman | Anne Pitoniak |
+| Sentry | Eric Martin Brown |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice | Suzanna Hay | Understudy/Swing |
+| Edgar | Edmond Genest | Understudy/Swing |
+| Jenny; Old Woman | Alicia Roper | Understudy/Swing |
+| Kurt; Sentry | James Riordan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -367,6 +502,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Barbara Rubin |
+| Director | Sean Mathias |
+| Musical Staging | John Carrafa |
 | choreographer (musical staging) | John Carrafa |
 | director | Sean Mathias |
 
@@ -374,6 +512,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Michael Jones |
+| Assistant Sound Designer | Catherine D Mardis, David Bullard, Simon Matthews |
+| Associate Costume Designer | Mitchell Bloom |
+| Associate Set Designer | David Swayze, Emily Beck |
+| Costume Design | Santo Loquasto |
+| Hair Design | Robert Charles Vallance |
+| Lighting Design | Natasha Katz |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Dan Moses Schreier |
+| Wig Design | Robert Charles Vallance |
 | assistant lighting designer | Michael Jones |
 | assistant sound designer | Simon Matthews |
 | associate costume designer | Mitchell Bloom |
@@ -387,6 +535,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Casting | Ilene Starger |
+| Company Manager | Lane Marsh, Sean Free |
+| General Manager | Stuart Thompson |
+| General Press Representative | Barlow Hartman |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Bill Coyle, John Barlow, Michael Hartman |
+| Producer | Chase Mishkin, Roger Berlind, The Shubert Organization, USA OSTAR Theatricals |
 | casting | Ilene Starger |
 | company manager | Lane Marsh |
 | general manager | Stuart Thompson |
@@ -398,17 +554,31 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | O'Donovan &amp; Bradford |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | David Sugarman |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Shubert Organization Creative Projects Director | D.S. Moynihan |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Richard Greenberg |
+| Animal Handler | Daniel Kopulos, James Kinney |
+| Kundalini Yoga Instructor | Sat Jivan Kaur Khalsa |
+| Original Music | Dan Moses Schreier |
+| Photographer | Joan Marcus |
+| Promotions | The Nancy Richards Group |
+| Special Effects | Chic Silber |
+| Technical Supervisor | O'Donovan &amp; Bradford |
+| Writer | August Strindberg |
 | playwright | August Strindberg |
 | production photographer | Joan Marcus |
 | technical supervisor | O'Donovan  Bradford |
@@ -451,14 +621,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

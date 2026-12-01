@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-01-20"
   opening: "1988-02-09"
   closing: "1988-02-20"
 counts:
-  previews: null
+  previews: 21
   performances: 15
   intermissions: 0
 runtime_minutes: null
@@ -142,7 +142,91 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Billy Corman; Grimes"
+      performer: "Alec Baldwin"
+      person_id: "2379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duckett; Durkfeld; Gleason; Greville Todd; Soat"
+      performer: "Allan Corduner"
+      person_id: "3657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ms. Biddulph; Scilla Todd"
+      performer: "Melinda Mullins"
+      person_id: "78080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolcie Starr; Marylou Baines; Mrs. Etherington"
+      performer: "Kate Nelligan"
+      person_id: "62097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merrison; Nigel Ajibala; T. K."
+      performer: "Wendell Pierce"
+      person_id: "109677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frosby; Grevett; Jake Todd"
+      performer: "Michael Wincott"
+      person_id: "79299"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ms. Biddulph; Scilla Todd"
+      performer: "Christine Dunford"
+      person_id: "17915"
+      covers: null
+      start: null
+      end: null
+    - character: "Zackerman"
+      performer: "Gregory Jbara"
+      person_id: "41982"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacinta Condor"
+      performer: "Olivia Negrón"
+      person_id: "86020"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolcie Starr; Marylou Baines; Mrs. Etherington"
+      performer: "Liann Pattison"
+      person_id: "67130"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Corman; Grimes"
+      performer: "Stephen Rowe"
+      person_id: "101391"
+      covers: null
+      start: null
+      end: null
+    - character: "Duckett; Durkfeld; Frosby; Gleason; Grevett; Greville Todd; Jake Todd; Soat"
+      performer: "Michael Rudko"
+      person_id: "79133"
+      covers: null
+      start: null
+      end: null
+    - character: "Merrison; Nigel Ajibala; T. K."
+      performer: "Harold J Surratt"
+      person_id: "43328"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -154,6 +238,10 @@ people:
       role: "music arranger"
       name: "Colin Sell"
       person_id: "19339"
+    - department: "music"
+      role: "Choral Director"
+      name: "Allan Corduner"
+      person_id: "3657"
     - department: "direction"
       role: "assistant to the director (new york)"
       name: "Bonnie Mark"
@@ -166,6 +254,10 @@ people:
       role: "director"
       name: "Max Stafford Clark"
       person_id: "77418"
+    - department: "direction"
+      role: "Director"
+      name: "Max Stafford Clark"
+      person_id: "77418"
     - department: "design"
       role: "scenic designer"
       name: "Peter Hartwell"
@@ -174,6 +266,22 @@ people:
       role: "lighting designer"
       name: "Rick Fisher"
       person_id: "93320"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Hartwell"
+      person_id: "89212"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peter Hartwell"
+      person_id: "89212"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rick Fisher"
+      person_id: "93320"
+    - department: "design"
+      role: "Miss Nelligan's Wig"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -187,11 +295,29 @@ people:
     - role: "producer"
       name: "Joseph Papp"
       person_id: "59906"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Associate Producer"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
+    - role: "Original Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Original Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
   crew:
     - role: "production stage manager"
       name: "James Bernardi"
       person_id: "51218"
     - role: "stage manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Production Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
   orchestra: []
@@ -264,11 +390,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -306,7 +429,8 @@ Serious Money is a satirical play written by Caryl Churchill first staged in Lon
 | Field | Value |
 | --- | --- |
 | Opened | 1988-02-09 |
-| Previewed from | — |
+| Previewed from | 1988-01-20 |
+| Previews | 21 |
 | Closed | 1988-02-20 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -323,7 +447,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Billy Corman | Alec Baldwin |
+| Billy Corman; Grimes | Alec Baldwin |
+| Dolcie Starr; Marylou Baines; Mrs. Etherington | Kate Nelligan |
+| Duckett; Durkfeld; Gleason; Greville Todd; Soat | Allan Corduner |
 | Frosby | Michael Wincott |
+| Frosby; Grevett; Jake Todd | Michael Wincott |
 | Jacinta Condor | Cordelia González |
 | LIFFE Member and Trader | Stephen Rowe |
 | LIFFE Member and Trader | Valerie Bahakel |
@@ -333,7 +461,9 @@ No pre-Broadway engagement recorded.
 | LIFFE Member and Trader | Liann Pattison |
 | LIFFE Member and Trader | Michael Rudko |
 | LIFFE Member and Trader | Olivia Negrón |
+| Merrison; Nigel Ajibala; T. K. | Wendell Pierce |
 | Mrs. Etherington | Kate Nelligan |
+| Ms. Biddulph; Scilla Todd | Melinda Mullins |
 | Scilla Todd | Melinda Mullins |
 | Soat | Allan Corduner |
 | T. K. | Wendell Pierce |
@@ -343,12 +473,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy Corman; Grimes | Stephen Rowe | Understudy/Swing |
+| Dolcie Starr; Marylou Baines; Mrs. Etherington | Liann Pattison | Understudy/Swing |
+| Duckett; Durkfeld; Frosby; Gleason; Grevett; Greville Todd; Jake Todd; Soat | Michael Rudko | Understudy/Swing |
+| Jacinta Condor | Olivia Negrón | Understudy/Swing |
+| Merrison; Nigel Ajibala; T. K. | Harold J Surratt | Understudy/Swing |
+| Ms. Biddulph; Scilla Todd | Christine Dunford | Understudy/Swing |
+| Zackerman | Gregory Jbara | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Allan Corduner |
 | choral director | Allan Corduner |
 | music arranger | Colin Sell |
 
@@ -356,6 +499,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Max Stafford Clark |
 | assistant to the director (london) | Hettie Macdonald |
 | assistant to the director (new york) | Bonnie Mark |
 | director | Max Stafford Clark |
@@ -364,6 +508,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peter Hartwell |
+| Lighting Design | Rick Fisher |
+| Miss Nelligan's Wig | Paul Huntley |
+| Scenic Design | Peter Hartwell |
 | lighting designer | Rick Fisher |
 | scenic designer | Peter Hartwell |
 
@@ -371,6 +519,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Company Manager | Mary Miller |
+| Associate Producer | Jason Steven Cohen |
+| Casting | James Mulkin, Rosemarie Tichler |
+| Company Manager | Steven H David |
+| General Manager | Bob MacDonald |
+| General Press Representative | Richard Kornberg |
+| Original Producer | New York Shakespeare Festival, The Royal Court Theatre |
+| Producer | Joseph Papp |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate company manager | Mary C Miller |
 | associate producer | Jason Steven Cohen |
@@ -386,6 +543,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Bernardi |
+| Stage Manager | Pat Sosnow |
 | production stage manager | James Bernardi |
 | stage manager | Pat Sosnow |
 
@@ -397,6 +556,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Elizabeth Himelstein |
+| Featured Songs | Chas Jankel, Mickey Gallagher |
+| Featured Songs with Lyrics | Ian Drury |
+| Music Arrangements | Colin Sell |
+| Photographer | Martha Swope |
+| Produced in Association with | The Shubert Organization |
+| Scene from "The Volunteers or The Stock Jobbers" by | Thomas Shadwell |
+| Writer | Caryl Churchill |
 | dialect coach | Elizabeth Himelstein |
 | playwright | Caryl Churchill |
 | production photographer | Martha Swope |
@@ -442,13 +609,9 @@ The plot ends with Greville Todd in jail, Corman appointed as a Lord, and Scilla
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

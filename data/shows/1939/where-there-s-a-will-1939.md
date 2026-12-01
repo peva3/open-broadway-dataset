@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-01-17"
-  closing: null
+  closing: "1939-01-31"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1939-01-17"
-      end: null
+      end: "1939-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -94,11 +94,22 @@ people:
       role: "director"
       name: "Edward Stirling"
       person_id: "28316"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Stirling"
+      person_id: "28316"
     - department: "design"
       role: "scenic designer"
       name: "Albert A Ostrander"
       person_id: "1992"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert A Ostrander"
+      person_id: "1992"
+  producers:
+    - role: "Producer"
+      name: "Edward Stirling"
+      person_id: "28316"
   crew: []
   orchestra: []
   replacements: []
@@ -135,7 +146,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -165,12 +175,13 @@ sources:
 | --- | --- |
 | Opened | 1939-01-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-01-31 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -195,6 +206,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -203,17 +218,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Stirling |
 | director | Edward Stirling |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Albert A Ostrander |
 | scenic designer | Albert A Ostrander |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Edward Stirling |
 
 ## Stage Crew
 
@@ -227,6 +246,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From a French Play by | Sacha Guitry |
+| Writer | Edward Stirling |
 | playwright | Edward Stirling |
 
 ## Box Office
@@ -247,7 +268,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

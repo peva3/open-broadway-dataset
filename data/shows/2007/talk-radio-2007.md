@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-02-15"
   opening: "2007-03-11"
   closing: "2007-06-24"
 counts:
-  previews: null
+  previews: 29
   performances: 121
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,103 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Rachael; Caller's Voices"
+      performer: "Christine Pedi"
+      person_id: "17963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Susan Fleming; Caller's Voices"
+      performer: "Barbara Rosenblat"
+      person_id: "8369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid Greenberg; Caller's Voices"
+      performer: "Adam Sietz"
+      person_id: "825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vince Farber; Caller's Voices"
+      performer: "Marc Thompson"
+      person_id: "72064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernie; Caller's Voices"
+      performer: "Cornell Womack"
+      person_id: "19835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jordan Grant; Caller's Voices"
+      performer: "Christy Pusz"
+      person_id: "18187"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Barry Champlain; Dan Woodruff"
+      performer: "Michael Laurence"
+      person_id: "78882"
+      covers: null
+      start: null
+      end: null
+    - character: "Dan Woodruff; Spike; Stu Noonan"
+      performer: "Lee Sellars"
+      person_id: "65727"
+      covers: null
+      start: null
+      end: null
+    - character: "Male Callers; Stu Noonan"
+      performer: "Cornell Womack"
+      person_id: "19835"
+      covers: null
+      start: null
+      end: null
+    - character: "Female Callers; Linda MacArthur; Rachael"
+      performer: "Christy Pusz"
+      person_id: "18187"
+      covers: null
+      start: null
+      end: null
+    - character: "Kent"
+      performer: "Kit Williamson"
+      person_id: "63960"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernie; Male Callers; Sid Greenberg; Vince Farber"
+      performer: "Oliver Vaquer"
+      person_id: "85999"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Susan Fleming; Female Callers"
+      performer: "Christine Pedi"
+      person_id: "17963"
+      covers: null
+      start: null
+      end: null
+    - character: "Male Callers"
+      performer: "Adam Sietz"
+      person_id: "825"
+      covers: null
+      start: null
+      end: null
+    - character: "Male Callers"
+      performer: "Marc Thompson"
+      person_id: "72064"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -140,6 +236,14 @@ people:
       role: "director"
       name: "Robert Falls"
       person_id: "94085"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jose Zayas"
+      person_id: "59338"
     - department: "design"
       role: "assistant lighting designer"
       name: "Ben Krall"
@@ -172,6 +276,38 @@ people:
       role: "sound designer"
       name: "Richard Woodbury"
       person_id: "93270"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Design"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jeremy Lee"
+      person_id: "54741"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ben Krall"
+      person_id: "9236"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -179,11 +315,74 @@ people:
     - role: "producer"
       name: "Irving Welzer"
       person_id: "48814"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Francis Finlay"
+      person_id: "35001"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "James Fuld Jr."
+      person_id: "51533"
+    - role: "Producer"
+      name: "Steve Green"
+      person_id: "pbp-stevegreen"
+    - role: "Producer"
+      name: "Judith Hansen"
+      person_id: "pbp-judithhansen"
+    - role: "Producer"
+      name: "Patty Ann Lacerte"
+      person_id: "pbp-pattyannlacerte"
+    - role: "Producer"
+      name: "James Riley"
+      person_id: "52090"
+    - role: "Producer"
+      name: "Mary Lu Roffe"
+      person_id: "pbp-maryluroffe"
+    - role: "Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Producer"
+      name: "Sheldon Stein"
+      person_id: "pbp-sheldonstein"
+    - role: "Producer"
+      name: "Irving Welzer"
+      person_id: "48814"
+    - role: "Producer"
+      name: "Herb Blodgett"
+      person_id: "pbp-herbblodgett"
+    - role: "Producer"
+      name: "Terri B. Childs"
+      person_id: "pbp-terribchilds"
+    - role: "Producer"
+      name: "Timothy Childs"
+      person_id: "105040"
+    - role: "Producer"
+      name: "StylesFour Productions"
+      person_id: "pbp-stylesfourproductions"
+    - role: "Original Producer"
+      name: "Portland Center for Visual Arts"
+      person_id: "pbp-portlandcenterforvisualarts"
   crew:
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
     - role: "stage manager"
+      name: "Matthew Farrell"
+      person_id: "76688"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
   orchestra: []
@@ -341,11 +540,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -383,7 +579,8 @@ Talk Radio is a 1987 Pulitzer Prize-nominated play written by Eric Bogosian, bas
 | Field | Value |
 | --- | --- |
 | Opened | 2007-03-11 |
-| Previewed from | — |
+| Previewed from | 2007-02-15 |
+| Previews | 29 |
 | Closed | 2007-06-24 |
 | Performances | 121 |
 | Intermissions | 0 |
@@ -401,24 +598,44 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Barry Champlain | Liev Schreiber |
 | Bernie | Cornell Womack |
+| Bernie; Caller's Voices | Cornell Womack |
 | Caller's Voices | Christine Pedi |
 | Caller's Voices | Christy Pusz |
 | Caller's Voices | Marc Thompson |
 | Caller's Voices | Adam Sietz |
 | Caller's Voices | Barbara Rosenblat |
 | Dan Woodruff | Peter Hermann |
+| Dr. Susan Fleming; Caller's Voices | Barbara Rosenblat |
+| Jordan Grant; Caller's Voices | Christy Pusz |
 | Kent | Sebastian Stan |
 | Linda MacArthur | Stephanie March |
+| Rachael; Caller's Voices | Christine Pedi |
 | Sid Greenberg | Oliver Vaquer |
+| Sid Greenberg; Caller's Voices | Adam Sietz |
 | Spike | Kit Williamson |
 | Stu Noonan | Lee Sellars |
 | Stu Noonan | Michael Laurence |
+| Vince Farber; Caller's Voices | Marc Thompson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barry Champlain; Dan Woodruff | Michael Laurence | Understudy/Swing |
+| Bernie; Male Callers; Sid Greenberg; Vince Farber | Oliver Vaquer | Understudy/Swing |
+| Dan Woodruff; Spike; Stu Noonan | Lee Sellars | Understudy/Swing |
+| Dr. Susan Fleming; Female Callers | Christine Pedi | Understudy/Swing |
+| Female Callers; Linda MacArthur; Rachael | Christy Pusz | Understudy/Swing |
+| Kent | Kit Williamson | Understudy/Swing |
+| Male Callers | Marc Thompson | Understudy/Swing |
+| Male Callers | Adam Sietz | Understudy/Swing |
+| Male Callers; Stu Noonan | Cornell Womack | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -428,6 +645,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jose Zayas |
+| Director | Robert Falls |
 | assistant director | Jose Zayas |
 | director | Robert Falls |
 
@@ -435,6 +654,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ben Krall |
+| Assistant Set Designer | Rachel Nemec |
+| Associate Costume Designer | Bobby Tilley |
+| Associate Sound Designer | Jeremy Lee |
+| Costume Design | Laura Bauer |
+| Lighting Design | Christopher Akerlind |
+| Scenic Design | Mark Wendland |
+| Sound Design | Richard Woodbury |
 | assistant lighting designer | Ben Krall |
 | assistant scenic designer | Rachel Nemec |
 | associate costume designer | Bobby Tilley |
@@ -448,6 +675,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Telsey + Company |
+| Company Manager | Daniel Kuney |
+| General Manager | Albert Poland |
+| General Press Representative | Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Mark Barber, Matt Greenstein, Nicole Lee |
+| Original Producer | Portland Center for Visual Arts |
+| Producer | Francis Finlay, Herb Blodgett, Irving Welzer, JAM Theatricals, James Fuld Jr., James Riley, Jeffrey Richards, Jerry Frankel, Judith Hansen, Mary Lu Roffe, Morton Swinsky, Patty Ann Lacerte, Ronald Frankel, Sheldon Stein, Steve Green, StylesFour Productions, Terri B. Childs, Timothy Childs |
+| Web Design/Web Marketing | Situation Interactive |
 | advertising | Inc. Serino Coyne |
 | casting | Bernard Telsey |
 | company manager | Daniel Kuney |
@@ -461,6 +696,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jane Grey-Jones |
+| Stage Manager | Matthew Farrell |
 | production stage manager | Jane Grey |
 | stage manager | Matthew Farrell |
 
@@ -472,6 +709,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Technical Supervisor | Sam Ellis |
+| Co-Creator | Eric Bogosian, Tad Savinar |
+| Dialect Coach | Kate Wilson |
+| Original New York Production by | New York Shakespeare Festival |
+| Playwright | Eric Bogosian |
+| Presented in Association with | Atlantic Theater Company |
+| Production Photographer | Joan Marcus |
+| Properties Coordinator | Kathy FabianPropstar |
+| Technical Supervisor | Neil A Mazzella |
 | creator | Tad Savinar |
 | dialect coach | Kate Maré |
 | playwright | Eric Bogosian |
@@ -518,13 +764,9 @@ The story follows Barry Champlain, a Cleveland-area shock jock, on the eve of hi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

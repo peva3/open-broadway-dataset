@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-09-28"
   opening: "1999-10-21"
   closing: "2000-12-30"
 counts:
-  previews: null
+  previews: 27
   performances: 501
   intermissions: 1
 runtime_minutes: null
@@ -373,7 +373,280 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Sean Palmer"
+      person_id: "99164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andy Karl"
+      person_id: "4877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Paternostro"
+      person_id: "79051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Pistone"
+      person_id: "16840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "JD Aubrey Smith"
+      person_id: "49879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ryan Ashley"
+      person_id: "pbp-ryanashley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Wall"
+      person_id: "76639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jim Ambler"
+      person_id: "55432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Josh Prince"
+      person_id: "60320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roberto"
+      performer: "Ottavio"
+      person_id: "pbp-ottavio"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jody Reynard"
+      person_id: "56210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shirley"
+      performer: "Karine Plantadit"
+      person_id: "61873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rebecca Kupka"
+      person_id: "pbp-rebeccakupka"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Suzanne Harrer"
+      person_id: "pbp-suzanneharrer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lola"
+      performer: "Jennifer Harrison Newman"
+      person_id: "pbp-jenniferharrisonnewman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richie Mastascusa"
+      person_id: "93296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dove Dellos"
+      person_id: "pbp-dovedellos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flo Manero; Lucille"
+      performer: "Suzanne Costallos"
+      person_id: "102327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al; Fusco"
+      performer: "Frank Mastrone"
+      person_id: "35737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Becker; Jay Langhart"
+      performer: "David Coburn"
+      person_id: "21624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda Manero; Patti"
+      performer: "Aliane Baquerot"
+      person_id: "3115"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Anne Nicole Biancofiore"
+      person_id: "5890"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Gus"
+      performer: "Kristoffer Cusick"
+      person_id: "64186"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Becker; Frank Junior; Jay Langhart"
+      performer: "Karl duHoffmann"
+      person_id: "61940"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Al; Becker; Fusco; Jay Langhart"
+      performer: "David Eggers"
+      person_id: "21695"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Roger Lee Israel"
+      person_id: "95411"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Annette"
+      performer: "Gina Philistine"
+      person_id: "40598"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Amanda Plesa"
+      person_id: "4193"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Marcia Urani"
+      person_id: "72191"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony Manero"
+      performer: "Richard H Blake"
+      person_id: "92782"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony Manero"
+      performer: "Sean Palmer"
+      person_id: "99164"
+      covers: null
+      start: null
+      end: null
+    - character: "Annette; Stephanie Mangano"
+      performer: "Jeanine Meyers"
+      person_id: "53918"
+      covers: null
+      start: null
+      end: null
+    - character: "Flo Manero; Lucille; Stephanie Mangano"
+      performer: "Angela Pupello"
+      person_id: "4983"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby C; Gus"
+      performer: "Miles Alden"
+      person_id: "79928"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby C; Joey"
+      performer: "Rick Spaans"
+      person_id: "93360"
+      covers: null
+      start: null
+      end: null
+    - character: "Double J; Joey"
+      performer: "Chris Ghelfi"
+      person_id: "17709"
+      covers: null
+      start: null
+      end: null
+    - character: "Double J; Gus"
+      performer: "Danial Jerod Brown"
+      person_id: "20849"
+      covers: null
+      start: null
+      end: null
+    - character: "Al; Frank Manero; Fusco; Monty"
+      performer: "David Coburn"
+      person_id: "21624"
+      covers: null
+      start: null
+      end: null
+    - character: "Monty"
+      performer: "Jerry Tellier"
+      person_id: "55037"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Manero"
+      performer: "Frank Mastrone"
+      person_id: "35737"
+      covers: null
+      start: null
+      end: null
+    - character: "Flo Manero; Lucille"
+      performer: "Deanna Dys"
+      person_id: "22616"
+      covers: null
+      start: null
+      end: null
+    - character: "Al; Frank Junior; Fusco"
+      performer: "Brian J Marcum"
+      person_id: "12879"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -409,6 +682,30 @@ people:
       role: "composer"
       name: "The Bee Gees"
       person_id: "103681"
+    - department: "music"
+      role: "Musical Director"
+      name: "Martyn Axe"
+      person_id: "75434"
+    - department: "music"
+      role: "Conductor"
+      name: "Martyn Axe"
+      person_id: "75434"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Nigel Wright"
+      person_id: "84829"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Phil Edwards"
+      person_id: "89565"
+    - department: "music"
+      role: "Dance and Vocal Arrangements"
+      name: "Phil Edwards"
+      person_id: "89565"
     - department: "direction"
       role: "choreographer"
       name: "Arlene Phillips"
@@ -425,6 +722,30 @@ people:
       role: "assistant director"
       name: "Tony Edge"
       person_id: "105882"
+    - department: "direction"
+      role: "Director"
+      name: "Arlene Phillips"
+      person_id: "6580"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Arlene Phillips"
+      person_id: "6580"
+    - department: "direction"
+      role: "Resident Choreographer"
+      name: "James Walski"
+      person_id: "52273"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Karen Bruce"
+      person_id: "61761"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Tony Edge"
+      person_id: "105882"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J Allen Suddeth"
+      person_id: "49245"
     - department: "design"
       role: "lighting designer"
       name: "Andrew Bridge"
@@ -473,6 +794,62 @@ people:
       role: "associate lighting designer"
       name: "Vivien Leone"
       person_id: "108228"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Andy Edwards"
+      person_id: "4861"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Andrew Bridge"
+      person_id: "4655"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Projection Consultant"
+      name: "Paul Vershbow"
+      person_id: "88064"
+    - department: "design"
+      role: "Hair Design"
+      name: "Leon Gagliardi"
+      person_id: "66207"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "John Gibson"
+      person_id: "57550"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patrick Wiley"
+      person_id: "87278"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Paul Miller"
+      person_id: "87847"
   producers:
     - role: "associate producer"
       name: "David Rocksavage"
@@ -483,6 +860,18 @@ people:
     - role: "producer"
       name: "Robert Stigwood"
       person_id: "94850"
+    - role: "Producer"
+      name: "Robert Stigwood"
+      person_id: "94850"
+    - role: "Executive Producer"
+      name: "Patrick Bywalski"
+      person_id: "87153"
+    - role: "Associate Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Associate Producer"
+      name: "David Rocksavage"
+      person_id: "22203"
   crew:
     - role: "stage manager"
       name: "Maximo Torres"
@@ -493,6 +882,33 @@ people:
     - role: "assistant stage manager"
       name: "Rebecca C Monroe"
       person_id: "91855"
+    - role: "Production Stage Manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "Stage Manager"
+      name: "Maximo Torres"
+      person_id: "77462"
+    - role: "Assistant Stage Manager"
+      name: "Rebecca C Monroe"
+      person_id: "91855"
+    - role: "Production Stage Manager"
+      name: "David Lober"
+      person_id: "22000"
+    - role: "Production Stage Manager"
+      name: "Jimmie Lee Smith"
+      person_id: "55618"
+    - role: "Stage Manager"
+      name: "Jimmie Lee Smith"
+      person_id: "55618"
+    - role: "Assistant Stage Manager"
+      name: "Dana Williams"
+      person_id: "20823"
+    - role: "Assistant Stage Manager"
+      name: "Eric Insko"
+      person_id: "31169"
+    - role: "Assistant Stage Manager"
+      name: "Jill Gounder"
+      person_id: "pbp-jillgounder"
   orchestra:
     - instrument: "drums"
       performer: "Christopher Aaron Parker"
@@ -534,7 +950,143 @@ people:
       performer: "Will Parker"
       person_id: "110025"
       chair: null
-  replacements: []
+    - instrument: "Reeds"
+      performer: "William Meade"
+      person_id: "111167"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Henry Aronson"
+      person_id: "45987"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ian Stewart"
+      person_id: "47958"
+      chair: null
+    - instrument: "Drums"
+      performer: "Chris Parker"
+      person_id: "pbp-chrisparker"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Will Parker"
+      person_id: "110025"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Jeffrey Lee Campbell"
+      person_id: "54321"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Johan Nilson"
+      person_id: "56676"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Eddie Rabin"
+      person_id: "pbp-eddierabin"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Philip Fortenberry"
+      person_id: "89715"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "John Samorian"
+      person_id: "58498"
+      chair: null
+    - instrument: "Percussion"
+      performer: "James Musto"
+      person_id: "pbp-jamesmusto"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Jon Berger"
+      person_id: "pbp-jonberger"
+      chair: null
+    - instrument: "Piano / Vocals"
+      performer: "Julie Danao Salkin"
+      person_id: "pbp-juliedanaosalkin"
+      chair: null
+    - instrument: "Piano / Vocals"
+      performer: "Scott Beck"
+      person_id: "98935"
+      chair: null
+    - instrument: "Piano / Vocals"
+      performer: "Farah Alvin"
+      person_id: "33473"
+      chair: null
+    - instrument: "Piano / Vocals"
+      performer: "Donna Vivino"
+      person_id: "24487"
+      chair: null
+    - instrument: "Piano / Vocals"
+      performer: "Alan Souza"
+      person_id: "1936"
+      chair: null
+    - instrument: "Piano/Vocals"
+      performer: "Solomon"
+      person_id: "82535"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Lawrence Feldman"
+      person_id: "65291"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Randall Andos"
+      person_id: "pbp-randallandos"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "David Stahl"
+      person_id: "22307"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Earl Gardner"
+      person_id: "26380"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Rebecca Kupka"
+      person_id: "pbp-rebeccakupka"
+      character: "Annette; Stephanie Mangano"
+    - role: "Replacement Performer"
+      name: "Jim Ambler"
+      person_id: "55432"
+      character: "Bobby C"
+    - role: "Replacement Performer"
+      name: "Josh Prince"
+      person_id: "60320"
+      character: "Bobby C"
+    - role: "Replacement Performer"
+      name: "Ryan Ashley"
+      person_id: "pbp-ryanashley"
+      character: "Cesar; Double J; Gus; Joey"
+    - role: "Replacement Performer"
+      name: "Jody Reynard"
+      person_id: "56210"
+      character: "Chester"
+    - role: "Replacement Performer"
+      name: "Richie Mastascusa"
+      person_id: "93296"
+      character: "Chester; Gus"
+    - role: "Replacement Performer"
+      name: "Dove Dellos"
+      person_id: "pbp-dovedellos"
+      character: "Doreen; Linda Manero; Maria; Patti; Shirley"
+    - role: "Replacement Performer"
+      name: "Casey Miles Good"
+      person_id: "15243"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Wes Pope"
+      person_id: "109735"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Regina Ahlgren"
+      person_id: "pbp-reginaahlgren"
+      character: "Swing; Connie; Doreen; Gina; Linda Manero; Patti"
+    - role: "Replacement Performer"
+      name: "Rod Weber"
+      person_id: "95273"
+      character: "Vocals; Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-10-03"
@@ -893,11 +1445,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -934,7 +1483,8 @@ The musical focuses on Tony Manero, an Italian-American Brooklyn youth whose wee
 | Field | Value |
 | --- | --- |
 | Opened | 1999-10-21 |
-| Previewed from | — |
+| Previewed from | 1999-09-28 |
+| Previews | 27 |
 | Closed | 2000-12-30 |
 | Performances | 501 |
 | Intermissions | 1 |
@@ -950,11 +1500,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Al; Fusco | Frank Mastrone |
 | Angela | Gina Philistine |
 | Ann Marie | Marcia Urani |
 | Annette | Orfeh + |
 | Antonio | Drisco Fernandez |
 | Becker | David Coburn |
+| Becker; Jay Langhart | David Coburn |
 | Bobby C | Paul Castree |
 | Cesar | Michael Balderrama |
 | Chester | Andre Ward |
@@ -965,6 +1517,7 @@ No pre-Broadway engagement recorded.
 | Doreen | Angela Pupello |
 | Double J | Andy Blankenbuehler |
 | Flo Manero | Suzanne Costallos |
+| Flo Manero; Lucille | Suzanne Costallos |
 | Frank Junior | Jerry Tellier |
 | Frank Manero | Casey Nicholaw |
 | Gina | Rebecca Sherman |
@@ -974,7 +1527,9 @@ No pre-Broadway engagement recorded.
 | Joey | Sean Palmer |
 | Kenny | Kristoffer Cusick |
 | Linda Manero / Patti | Aliane Baquerot |
+| Linda Manero; Patti | Aliane Baquerot |
 | Lola | Jennifer Newman |
+| Lola | Jennifer Harrison Newman |
 | Lorelle | Stacey Martin |
 | Lou | Rick Spaans |
 | Maria | Natalie Willes |
@@ -985,13 +1540,29 @@ No pre-Broadway engagement recorded.
 | Performer | Amanda Plesa |
 | Performer | Richie Mastascusa |
 | Pusci / Al | Frank Mastrone |
+| Roberto | Ottavio |
 | Rocker | Roger Lee Israel |
 | Rosalie | Deanna Dys |
 | Sal | Danial Jerod Brown |
+| Shirley | Karine Plantadit |
 | Shirley | Karine Plantadit Bageot |
 | Sophia | Paula Wise |
 | Stephanie Mangano | Paige Price |
 | Tony Manero | James Carpinello |
+| Unnamed role | Charles Pistone |
+| Unnamed role | Andy Karl |
+| Unnamed role | JD Aubrey Smith |
+| Unnamed role | Jim Ambler |
+| Unnamed role | Jody Reynard |
+| Unnamed role | Josh Prince |
+| Unnamed role | Matt Wall |
+| Unnamed role | Michael Paternostro |
+| Unnamed role | Richie Mastascusa |
+| Unnamed role | Sean Palmer |
+| Unnamed role | Dove Dellos |
+| Unnamed role | Rebecca Kupka |
+| Unnamed role | Ryan Ashley |
+| Unnamed role | Suzanne Harrer |
 | Vinnie | Chris Ghelfi |
 | Vocals | Alan Souza |
 | Vocals | Donna Vivino |
@@ -1004,12 +1575,56 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al; Frank Junior; Fusco | Brian J Marcum | Understudy/Swing |
+| Al; Frank Manero; Fusco; Monty | David Coburn | Understudy/Swing |
+| Annette; Stephanie Mangano | Jeanine Meyers | Understudy/Swing |
+| Bobby C; Gus | Miles Alden | Understudy/Swing |
+| Bobby C; Joey | Rick Spaans | Understudy/Swing |
+| Double J; Gus | Danial Jerod Brown | Understudy/Swing |
+| Double J; Joey | Chris Ghelfi | Understudy/Swing |
+| Flo Manero; Lucille | Deanna Dys | Understudy/Swing |
+| Flo Manero; Lucille; Stephanie Mangano | Angela Pupello | Understudy/Swing |
+| Frank Manero | Frank Mastrone | Understudy/Swing |
+| Monty | Jerry Tellier | Understudy/Swing |
+| Swing | Amanda Plesa | Understudy/Swing |
+| Swing | Anne Nicole Biancofiore | Understudy/Swing |
+| Swing | Marcia Urani | Understudy/Swing |
+| Swing | Roger Lee Israel | Understudy/Swing |
+| Swing; Al; Becker; Fusco; Jay Langhart | David Eggers | Understudy/Swing |
+| Swing; Annette | Gina Philistine | Understudy/Swing |
+| Swing; Becker; Frank Junior; Jay Langhart | Karl duHoffmann | Understudy/Swing |
+| Swing; Gus | Kristoffer Cusick | Understudy/Swing |
+| Tony Manero | Richard H Blake | Understudy/Swing |
+| Tony Manero | Sean Palmer | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annette; Stephanie Mangano | Rebecca Kupka | Replacement Performer |
+| Bobby C | Jim Ambler | Replacement Performer |
+| Bobby C | Josh Prince | Replacement Performer |
+| Cesar; Double J; Gus; Joey | Ryan Ashley | Replacement Performer |
+| Chester | Jody Reynard | Replacement Performer |
+| Chester; Gus | Richie Mastascusa | Replacement Performer |
+| Doreen; Linda Manero; Maria; Patti; Shirley | Dove Dellos | Replacement Performer |
+| Performer | Casey Miles Good | Replacement Performer |
+| Swing | Wes Pope | Replacement Performer |
+| Swing; Connie; Doreen; Gina; Linda Manero; Patti | Regina Ahlgren | Replacement Performer |
+| Vocals; Swing | Rod Weber | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Henry Aronson |
+| Conductor | Martyn Axe |
+| Dance and Vocal Arrangements | Phil Edwards |
+| Music Orchestrator | Nigel Wright |
+| Musical Director | Martyn Axe |
+| Musical Supervisor | Phil Edwards |
 | associate conductor | Henry Aronson |
 | composer | The Bee Gees |
 | composer/lyricist | Maurice Gibb |
@@ -1023,6 +1638,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Tony Edge |
+| Associate Choreographer | Karen Bruce |
+| Choreographer | Arlene Phillips |
+| Director | Arlene Phillips |
+| Fight Director | J Allen Suddeth |
+| Resident Choreographer | James Walski |
 | assistant director | Tony Edge |
 | associate choreographer | Karen Bruce |
 | choreographer | Arlene Phillips |
@@ -1032,6 +1653,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Patrick Wiley |
+| Assistant Lighting Designer | Paul Miller, Philip S Rosenberg |
+| Assistant Scenic Designer | Atkin Pace, David Peterson |
+| Associate Costume Designer | Patrick Chevillot |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Sound Designer | John Gibson |
+| Costume Design | Andy Edwards |
+| Hair Design | Leon Gagliardi |
+| Lighting Design | Andrew Bridge |
+| Projection Consultant | Paul Vershbow |
+| Scenic Design | Robin Wagner |
+| Sound Design | Mick Potter |
 | assistant costume designer | Patrick Wiley |
 | assistant lighting designer | Philip S Rosenberg |
 | assistant scenic designer | David Peterson |
@@ -1049,6 +1682,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Wilner Advertising |
+| Associate Producer | David Rocksavage, Manny Kladitis |
+| Casting | Bernard Telsey, David Vaccari, Heidi Marshall, Lori Saposnick, Telsey + Company, William Cantler |
+| Company Manager | Dan Swartz, James Lawson |
+| Executive Producer | Patrick Bywalski |
+| General Manager | Carl Pasbjerg, Erich Hamner, Jeffrey Chrzczon, Keith Lepan, Niko Companies, Ltd. |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | Craig Karpel, Evan James Schapiro, Kristin Kopp, Scott B. Rosen, The Karpel Group |
+| Press Representative | Bill Evans, Jim Randolph, Jonathan Schwartz, Terry Lilly |
+| Producer | Robert Stigwood |
 | associate producer | David Rocksavage |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Dan Swartz |
@@ -1062,6 +1705,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dana Williams, Eric Insko, Jill Gounder, Rebecca C Monroe |
+| Production Stage Manager | David Lober, Jimmie Lee Smith, Perry Cline |
+| Stage Manager | Jimmie Lee Smith, Maximo Torres |
 | assistant stage manager | Rebecca C Monroe |
 | production stage manager | Perry Cline |
 | stage manager | Maximo Torres |
@@ -1070,6 +1716,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Ian Stewart |
+| Drums | Chris Parker |
+| French Horn | Will Parker |
+| Guitars | Jeffrey Lee Campbell, Johan Nilson |
+| Keyboards | Eddie Rabin, Henry Aronson, John Samorian, Philip Fortenberry |
+| Percussion | James Musto, Jon Berger |
+| Piano / Vocals | Alan Souza, Donna Vivino, Farah Alvin, Julie Danao Salkin, Scott Beck |
+| Piano/Vocals | Solomon |
+| Reeds | Lawrence Feldman, William Meade |
+| Trombones | Larry Farrell, Randall Andos |
+| Trumpets | David Stahl, Earl Gardner |
 | bass | Ian Stewart |
 | drums | Christopher Aaron Parker |
 | french horn | Will Parker |
@@ -1085,6 +1742,33 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation in Collaboration with | Arlene Phillips, Paul Nicholas, Robert Stigwood |
+| Based on a Story by | Nik Cohn |
+| Based on the Picture Owned by | Paramount Pictures Corporation |
+| Based on the Screenplay by | Norman Wexler |
+| Broadway Costumes | Suzy Benzinger |
+| Dance Captain | Marcia Urani |
+| Dialect Coach | Robert Blumenfeld |
+| Featured Songs ["A Fifth of Beethoven"] | Walter Murphy |
+| Featured Songs ["Also Sprach Zarathustra"] | Richard Strauss |
+| Featured Songs ["Boogie Shoes"] | Harry Casey, Richard Finch |
+| Featured Songs ["Disco Duck"] | Rick Dees |
+| Featured Songs ["Disco Inferno"] | Leroy Green, Ron Kersey |
+| Featured Songs ["Night on Disco Mountain" and "Salsation"] | David Shire |
+| Featured Songs ["Open Sesame"] | R. Bell/Kool and the Gang |
+| Featured Songs ["What Kind of Fool"] | Albhy Galuten, Barry Gibb |
+| Fight Captain | Ottavio |
+| Flying Effects | ZFX, Inc. |
+| Music | The Bee Gees |
+| Music Preparation | Larry H. Abel, Music Preparation International |
+| Musical Coordinator | William Meade |
+| Originally produced in London's West End | David Ian, Paul Nicholas, Robert Stigwood |
+| Photographer | Joan Marcus |
+| Production Supervisor | Arthur P Siccardi |
+| Public Relations | Chuck Mirarchi, Howard Rubenstein, Marcia Horowitz, Rubenstein Associates |
+| Rehearsal Pianist | Eddie Rabin, Lon Hoyt |
+| Stage Adaptation | Nan Knighton |
+| ZFX Flying Supervisor | Paul Rubin |
 | bookwriter | Nan Knighton |
 | bookwriter (in collaboration with) | Robert Stigwood |
 | dance captain | Marcia Urani |
@@ -1129,14 +1813,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

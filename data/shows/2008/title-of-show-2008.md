@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-07-05"
   opening: "2008-07-17"
   closing: "2008-10-12"
 counts:
-  previews: null
+  previews: 13
   performances: 110
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2008-07-17"
       end: "2008-10-12"
@@ -72,7 +72,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Heidi; Susan"
+      performer: "Courtney Balan"
+      person_id: "19899"
+      covers: null
+      start: null
+      end: null
+    - character: "Hunter; Jeff"
+      performer: "Benjamin Howes"
+      person_id: "9411"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -84,8 +96,28 @@ people:
       role: "musical director"
       name: "Larry Pressgrove"
       person_id: "64775"
+    - department: "music"
+      role: "Musical Director"
+      name: "Larry Pressgrove"
+      person_id: "64775"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jeff Bowen"
+      person_id: "54144"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Larry Pressgrove"
+      person_id: "64775"
     - department: "direction"
       role: "choreographer"
+      name: "Michael Berresse"
+      person_id: "78466"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Berresse"
+      person_id: "78466"
+    - department: "direction"
+      role: "Choreographer"
       name: "Michael Berresse"
       person_id: "78466"
     - department: "design"
@@ -116,6 +148,38 @@ people:
       role: "associate sound designer"
       name: "Nick Borisjuk"
       person_id: "84646"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Neil Patel"
+      person_id: "84157"
+    - department: "design"
+      role: "Costume Design"
+      name: "Chase Tyler"
+      person_id: "17436"
+    - department: "design"
+      role: "Co-Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Co-Lighting Design"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "David Barber"
+      person_id: "21519"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
   producers:
     - role: "associate producer"
       name: "Tom Smedes"
@@ -123,6 +187,42 @@ people:
     - role: "producer"
       name: "Vineyard Theatre"
       person_id: "107502"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Jeffrey Seller"
+      person_id: "54348"
+    - role: "Producer"
+      name: "Laura Camien"
+      person_id: "pbp-lauracamien"
+    - role: "Producer"
+      name: "Roy Miller"
+      person_id: "96585"
+    - role: "Producer"
+      name: "Kris Stewart"
+      person_id: "pbp-krisstewart"
+    - role: "Producer"
+      name: "Vineyard Theatre"
+      person_id: "107502"
+    - role: "Associate Producer"
+      name: "Rachel Helson"
+      person_id: "pbp-rachelhelson"
+    - role: "Associate Producer"
+      name: "Sara Mercer"
+      person_id: "pbp-saramercer"
+    - role: "Associate Producer"
+      name: "LAMS Productions, Inc."
+      person_id: "pbp-lamsproductionsinc"
+    - role: "Associate Producer"
+      name: "Jaimie Mayer"
+      person_id: "pbp-jaimiemayer"
+    - role: "Associate Producer"
+      name: "Heather Provost"
+      person_id: "pbp-heatherprovost"
+    - role: "Associate Producer"
+      name: "Tom Smedes"
+      person_id: "105618"
   crew:
     - role: "production stage manager"
       name: "Martha Donaldson"
@@ -130,7 +230,17 @@ people:
     - role: "stage manager"
       name: "Tom Reynolds"
       person_id: "105576"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Martha Donaldson"
+      person_id: "75062"
+    - role: "Stage Manager"
+      name: "Tom Reynolds"
+      person_id: "105576"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Larry Pressgrove"
+      person_id: "64775"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -251,12 +361,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -278,19 +384,20 @@ sources:
 
 # [title of show]
 
-*Original musical · opened 17 July 2008 at the Lyceum Theatre (Broadway), New York*
+*Original musical · opened 17 July 2008 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2008-07-17 |
-| Previewed from | — |
+| Previewed from | 2008-07-05 |
+| Previews | 13 |
 | Closed | 2008-10-12 |
 | Performances | 110 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -312,12 +419,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Heidi; Susan | Courtney Balan | Understudy/Swing |
+| Hunter; Jeff | Benjamin Howes | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Larry Pressgrove |
+| Vocal Arrangements | Jeff Bowen, Larry Pressgrove |
 | composer | Jeff Bowen |
 | musical director | Larry Pressgrove |
 
@@ -325,12 +441,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Berresse |
+| Director | Michael Berresse |
 | choreographer | Michael Berresse |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Craig Stelzenmuller |
+| Associate Scenic Designer | David Barber |
+| Associate Sound Designer | Nick Borisjuk |
+| Co-Lighting Design | Jason Kantrowitz, Ken Billington |
+| Costume Design | Chase Tyler |
+| Scenic Design | Neil Patel |
+| Sound Design | ACME Sound Partners |
 | assistant lighting designer | Craig Stelzenmuller |
 | associate scenic designer | David Barber |
 | associate sound designer | Nick Borisjuk |
@@ -343,6 +468,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Website Design | SpotCo |
+| Associate Producer | Heather Provost, Jaimie Mayer, LAMS Productions, Inc., Rachel Helson, Sara Mercer, Tom Smedes |
+| Casting | Telsey + Company |
+| Company Manager | Alexandra Agosta |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Marketing | Scott A Moore |
+| Press Representative | Dale R. Heller, Robert Lasko, Sam Rudy |
+| Producer | Jeffrey Seller, Kevin McCollum, Kris Stewart, Laura Camien, Roy Miller, Vineyard Theatre |
 | advertising | Inc. Spotco |
 | associate producer | Tom Smedes |
 | casting | Inc. Bernard Telsey Casting |
@@ -356,17 +490,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martha Donaldson |
+| Stage Manager | Tom Reynolds |
 | production stage manager | Martha Donaldson |
 | stage manager | Tom Reynolds |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano | Larry Pressgrove |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Hunter Bell |
+| Dance Captain | Benjamin Howes |
+| Lyrics | Jeff Bowen |
+| Music | Jeff Bowen |
+| Music Arrangements | Larry Pressgrove |
+| Originally Presented in 2004 | New York Musical Theatre Festival |
+| Partially Developed at | The Eugene O'Neill Memorial Theatre Center |
+| Production Photographer | Carol Rosegg |
+| Production Supervisor | Brian Lynch, Theatretech, Inc. |
+| Promotions | HHC Marketing |
+| Technical Supervisor | Brian Lynch |
 | bookwriter | Hunter Bell |
 | dance captain | Benjamin Howes |
 | technical supervisor | Brian Lynch |
@@ -409,14 +558,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

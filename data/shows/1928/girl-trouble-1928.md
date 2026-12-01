@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-25"
-  closing: null
+  closing: "1928-11-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Belmont Theatre"
       city: "New York"
       start: "1928-10-25"
-      end: null
+      end: "1928-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bill Carson"
+      performer: "Jack MacBride"
+      person_id: "50443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur"
+      performer: "Charles Peterson"
+      person_id: "16832"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,10 +136,17 @@ people:
       role: "director (staging)"
       name: "Alan Dinehart"
       person_id: "1800"
+    - department: "direction"
+      role: "Staging"
+      name: "Alan Dinehart"
+      person_id: "1800"
   producers:
     - role: "producer"
       name: "Richard Herndon"
       person_id: "92815"
+    - role: "Producer"
+      name: "Richard G Herndon"
+      person_id: "92740"
   crew: []
   orchestra: []
   replacements: []
@@ -162,7 +183,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +212,13 @@ sources:
 | --- | --- |
 | Opened | 1928-10-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-11-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belmont Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -209,7 +230,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Waiter | Richard N Gregg |
 | Angela Cadwell | Sara Haden |
+| Bill Carson | Jack MacBride |
 | Bill Carson | Jack MacBryde |
+| Chauffeur | Charles Peterson |
 | Chauffeur | "I" Charles Peterson |
 | Cissy Willard | Georgia Lee Hall |
 | Dr. Coleman | Wallace Erskine |
@@ -226,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alan Dinehart |
 | director (staging) | Alan Dinehart |
 
 ## Design
@@ -244,6 +272,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard G Herndon |
 | producer | Richard Herndon |
 
 ## Stage Crew
@@ -258,6 +287,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Barry Conners |
 | playwright | Barry Conners |
 
 ## Box Office
@@ -278,7 +308,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -37,12 +37,25 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Bil Baird"
+      person_id: "11019"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
       name: "Joseph Harris"
       person_id: "59656"
   crew: []
@@ -110,6 +123,7 @@ sources:
 | --- | --- |
 | Opened | 1959-03-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-04-11 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -125,6 +139,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Performer | Bil Baird |
 | Performer | Bil Baird's Marionettes |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -132,6 +147,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -149,6 +168,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Cantor, Joseph Harris |
 | producer | Joseph Harris |
 
 ## Stage Crew
@@ -163,6 +183,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Burns |
 | playwright | Arthur Burns |
 
 ## Box Office

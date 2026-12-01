@@ -8,26 +8,26 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-06-29"
-  closing: null
+  closing: "1931-10-24"
 counts:
   previews: null
   performances: 24
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1931-06-29"
+      end: "1931-10-24"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1931-06-29"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -360,13 +360,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -374,7 +371,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -392,7 +388,7 @@ sources:
 
 # The Pirates of Penzance
 
-*Revival musical · opened 29 June 1931 at the Erlanger Theatre, Philadelphia*
+*Revival musical · opened 29 June 1931 at the Erlanger's Theatre, New York*
 
 ## Summary
 
@@ -406,20 +402,17 @@ The Pirates of Penzance was the fifth Gilbert and …
 | --- | --- |
 | Opened | 1931-06-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-10-24 |
 | Performances | 24 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Erlanger's Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1931-06-29 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -471,6 +464,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -534,9 +531,7 @@ Left alone, Frederic, who is to lead the police, reflects on his opportunity to 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -544,9 +539,8 @@ Left alone, Frederic, who is to lead the police, reflects on his opportunity to 
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

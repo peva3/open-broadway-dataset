@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-02-14"
   opening: "1987-03-04"
   closing: "1988-01-03"
 counts:
-  previews: null
+  previews: 20
   performances: 350
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1987-03-04"
       end: "1988-01-03"
@@ -121,14 +121,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Leo Hart"
+      performer: "Tim Daly"
+      person_id: "pbp-timdaly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ariel Took"
+      performer: "Jeanne DeBaer"
+      person_id: "53959"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Andre Sor; Dr. Hamilton Adams"
+      performer: "David Cryer"
+      person_id: "21649"
+      covers: null
+      start: null
+      end: null
+    - character: "Winston Took"
+      performer: "Christopher Cunningham Jr."
+      person_id: "18049"
+      covers: null
+      start: null
+      end: null
+    - character: "Leo Hart"
+      performer: "Donald E Fischer"
+      person_id: "24229"
+      covers: null
+      start: null
+      end: null
+    - character: "Ariel Took; Faith Bigelow; Holly Dancer"
+      performer: "Susan Wands"
+      person_id: "102217"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music from the album \"Past Light\""
+      name: "William Ackerman"
+      person_id: "pbp-williamackerman"
     - department: "direction"
       role: "director"
       name: "Carole Rothman"
       person_id: "14878"
+    - department: "direction"
+      role: "Director"
+      name: "Carole Rothman"
+      person_id: "14878"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
     - department: "design"
       role: "hair designer"
       name: "Antonio Soddu"
@@ -149,6 +199,26 @@ people:
       role: "costume designer"
       name: "Susan Hilferty"
       person_id: "102108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Shaw"
+      person_id: "12147"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Hair Design"
+      name: "Antonio Soddu"
+      person_id: "6380"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -156,11 +226,23 @@ people:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+    - role: "Original Producer"
+      name: "Second Stage Theater"
+      person_id: "99201"
   crew:
     - role: "production manager"
       name: "Michael F Ritchie"
       person_id: "78646"
     - role: "production stage manager"
+      name: "Pamela Edington"
+      person_id: "86630"
+    - role: "Production Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Production Stage Manager"
       name: "Pamela Edington"
       person_id: "86630"
   orchestra: []
@@ -473,11 +555,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -504,7 +583,7 @@ sources:
 
 # Coastal Disturbances
 
-*Original play · opened 04 March 1987 at the Circle in the Square (Broadway), New York*
+*Original play · opened 04 March 1987 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -515,12 +594,13 @@ Coastal Disturbances is a play by Tina Howe, which premiered Off-Broadway in 198
 | Field | Value |
 | --- | --- |
 | Opened | 1987-03-04 |
-| Previewed from | — |
+| Previewed from | 1987-02-14 |
+| Previews | 20 |
 | Closed | 1988-01-03 |
 | Performances | 350 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -533,6 +613,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Andre Sor | Ronald Guttman |
 | Ariel Took | Jean DeBaer |
+| Ariel Took | Jeanne DeBaer |
 | Dr. Hamilton Adams | David Cryer |
 | Dr. Hamilton Adams | Addison Powell |
 | Faith Bigelow | Heather MacRae |
@@ -540,6 +621,7 @@ No pre-Broadway engagement recorded.
 | Holly Dancer | Annette Bening |
 | Leo Hart | Timothy Daly |
 | Leo Hart | Don Fischer |
+| Leo Hart | Tim Daly |
 | M. J. Adams | Rosemary Murphy |
 | Miranda Bigelow | Angela Goethals |
 | Winston Took | Christopher Cunningham Jr. |
@@ -549,22 +631,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andre Sor; Dr. Hamilton Adams | David Cryer | Understudy/Swing |
+| Ariel Took; Faith Bigelow; Holly Dancer | Susan Wands | Understudy/Swing |
+| Leo Hart | Donald E Fischer | Understudy/Swing |
+| Winston Took | Christopher Cunningham Jr. | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music from the album "Past Light" | William Ackerman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Carole Rothman |
 | director | Carole Rothman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Susan Hilferty |
+| Hair Design | Antonio Soddu |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | Bob Shaw |
+| Sound Design | Gary Harris |
 | costume designer | Susan Hilferty |
 | hair designer | Antonio Soddu |
 | lighting designer | Dennis Parichy |
@@ -575,6 +675,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Circle in the Square Press Representative | William Schelble |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
+| Company Manager | William Conn |
+| Original Producer | Second Stage Theater |
+| Producer | Circle in the Square |
 | advertising | Don Josephson |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | William Schelble |
@@ -587,6 +694,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Michael Ritchie |
+| Production Stage Manager | Pamela Edington |
 | production manager | Michael F Ritchie |
 | production stage manager | Pamela Edington |
 
@@ -598,6 +707,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Tina Howe |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -639,13 +749,9 @@ Artist M.J. Adams, a senior, paints at a private beach on the north shore of Mas
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

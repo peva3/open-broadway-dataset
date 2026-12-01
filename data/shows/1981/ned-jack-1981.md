@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-10-31"
   opening: "1981-11-08"
   closing: "1981-11-08"
 counts:
@@ -72,7 +72,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Charlie"
+      performer: "Barton"
+      person_id: "82065"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Danny; John (Jack) Barrymore"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward (Ned) Sheldon"
+      performer: "Seán Griffin"
+      person_id: "99398"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -84,6 +103,18 @@ people:
       role: "director"
       name: "Colleen Dewhurst"
       person_id: "19352"
+    - department: "direction"
+      role: "Director"
+      name: "Colleen Dewhurst"
+      person_id: "19352"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Bonnie Timmermann"
+      person_id: "12451"
+    - department: "direction"
+      role: "Hudson Guild Theatre Producing Director"
+      name: "David Kerry Heefner"
+      person_id: "21914"
     - department: "design"
       role: "costume designer"
       name: "David Murin"
@@ -104,10 +135,42 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Leonard Joy"
+      person_id: "pbp-jamesleonardjoy"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robby Monk"
+      person_id: "93655"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Eduardo Sicangco"
+      person_id: "27628"
   producers:
     - role: "producer"
       name: "Ken Marsolais"
       person_id: "63194"
+    - role: "Producer"
+      name: "Ken Marsolais"
+      person_id: "63194"
+    - role: "Producer"
+      name: "Martin Markinson"
+      person_id: "pbp-martinmarkinson"
+    - role: "Producer"
+      name: "All Starr Productions, Inc."
+      person_id: "pbp-allstarrproductionsinc"
+    - role: "Producer"
+      name: "Axbell Productions, Inc."
+      person_id: "pbp-axbellproductionsinc"
   crew:
     - role: "stage manager"
       name: "Buzz Cohen"
@@ -115,6 +178,12 @@ people:
     - role: "production stage manager"
       name: "Richard Elkow"
       person_id: "92689"
+    - role: "Production Stage Manager"
+      name: "Richard Elkow"
+      person_id: "92689"
+    - role: "Stage Manager"
+      name: "Buzz Cohen"
+      person_id: "13614"
   orchestra: []
   replacements: []
 box_office:
@@ -146,12 +215,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -177,7 +244,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1981-11-08 |
-| Previewed from | — |
+| Previewed from | 1981-10-31 |
+| Previews | unknown |
 | Closed | 1981-11-08 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -194,6 +262,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Charlie | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Charlie | Barton |
 | Danny | Munson Hicks |
 | Danny | Seán Griffin |
 | Edward (Ned) Sheldon | John Vickery |
@@ -204,7 +273,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Danny; John (Jack) Barrymore | Munson Hicks | Understudy/Swing |
+| Edward (Ned) Sheldon | Seán Griffin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -214,6 +290,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Bonnie Timmermann |
+| Director | Colleen Dewhurst |
+| Hudson Guild Theatre Producing Director | David Kerry Heefner |
 | casting director | Bonnie G Timmermann |
 | director | Colleen Dewhurst |
 
@@ -221,6 +300,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Eduardo Sicangco |
+| Costume Design | David Murin |
+| Lighting Design | Robby Monk |
+| Scenic Design | James Leonard Joy |
+| Sound Design | Tony Meola |
 | assistant scenic designer | Eduardo Sicangco |
 | costume designer | David Murin |
 | lighting designer | Robby Monk |
@@ -231,6 +315,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Associate | Peter Cromarty, Sam Rudy |
+| Producer | All Starr Productions, Inc., Axbell Productions, Inc., Ken Marsolais, Martin Markinson |
 | advertising | Ash  LeDonne |
 | general manager | Peter T Kulok |
 | general press representative | Shirley+Herz+Associates |
@@ -241,6 +330,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Elkow |
+| Stage Manager | Buzz Cohen |
 | production stage manager | Richard Elkow |
 | stage manager | Buzz Cohen |
 
@@ -252,6 +343,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animals | Ernie Karpelea |
+| Original New York Production | The Hudson Guild Theatre |
+| Photographer | Martha Swope |
+| Technical Supervisor | Jeremiah J Harris |
+| Writer | Sheldon Rosen |
 | associate to mr. harris | Nancy Simmons |
 | playwright | Sheldon Rosen |
 | production photographer | Martha Swope |
@@ -276,8 +372,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -285,7 +380,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

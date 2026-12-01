@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-08-18"
-  closing: null
+  closing: "1927-09-01"
 counts:
   previews: null
   performances: 20
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1927-08-18"
-      end: null
+      end: "1927-09-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,12 +135,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Wife"
+      performer: "Mrs. Gene Hughes"
+      person_id: "pbp-mrsgenehughes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Clerk"
+      performer: "Victor Kilian"
+      person_id: "107189"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "John Cromwell"
+      person_id: "57187"
+    - department: "direction"
+      role: "Staging"
       name: "John Cromwell"
       person_id: "57187"
   producers: []
@@ -180,7 +198,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -210,12 +227,13 @@ sources:
 | --- | --- |
 | Opened | 1927-08-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-09-01 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -231,6 +249,7 @@ No pre-Broadway engagement recorded.
 | Cuthbert St. Clair, Ph.D | Herbert Yost |
 | Daphne | Ruth Abbott |
 | Fifi | Galina Kopernak |
+| Hotel Clerk | Victor Kilian |
 | Hotel Clerk | Victor Killian |
 | House Detective | A O Huhn |
 | Husband | Carye Gillen |
@@ -239,6 +258,7 @@ No pre-Broadway engagement recorded.
 | Office Nurse | Eden Gray |
 | Thomas Foster, M.D | Hale Hamilton |
 | Wife | Gene Hughes |
+| Wife | Mrs. Gene Hughes |
 | Will Scott | Frank Allworth |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -246,6 +266,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -255,6 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Cromwell |
 | director (staging) | John Cromwell |
 
 ## Design
@@ -277,6 +302,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Caesar Dunn |
 | playwright | Caesar Dunn |
 
 ## Box Office
@@ -297,7 +323,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

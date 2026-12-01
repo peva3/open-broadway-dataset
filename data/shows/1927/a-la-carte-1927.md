@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-08-17"
-  closing: null
+  closing: "1927-09-24"
 counts:
   previews: null
   performances: 45
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1927-08-17"
-      end: null
+      end: "1927-09-24"
       note: null
   pre_broadway:
     flagged: false
@@ -422,6 +422,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Fred A Bishop"
+      person_id: "36278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mr. Kotchetovski"
+      person_id: "pbp-mrkotchetovski"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -462,6 +476,10 @@ people:
       role: "ballet staging"
       name: "Theodore Bekefi"
       person_id: "104115"
+    - department: "direction"
+      role: "Staging"
+      name: "George Kelly"
+      person_id: "38959"
     - department: "design"
       role: "scenic designer"
       name: "Livingston Platt"
@@ -472,6 +490,9 @@ people:
       person_id: "73168"
   producers:
     - role: "producer"
+      name: "Rosalie Stewart"
+      person_id: "95961"
+    - role: "Producer"
       name: "Rosalie Stewart"
       person_id: "95961"
   crew: []
@@ -510,7 +531,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -540,12 +560,13 @@ sources:
 | --- | --- |
 | Opened | 1927-08-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-09-24 |
 | Performances | 45 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -587,6 +608,7 @@ No pre-Broadway engagement recorded.
 | Performer | Elvira Giersdorf |
 | Performer | Frances Stein |
 | Performer | Frank Rowan |
+| Performer | Fred A Bishop |
 | Performer | Fred Bishop |
 | Performer | Giersdorf Sisters |
 | Performer | Harriet Hoctor |
@@ -611,12 +633,17 @@ No pre-Broadway engagement recorded.
 | Performer | Rae Giersdorf |
 | Performer | Rose King |
 | Performer | Roy Fant |
+| Performer | Mr. Kotchetovski |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -633,6 +660,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Kelly |
 | ballet staging | Theodore Bekefi |
 | dance/ensemble staging | Sam Rose |
 | director (staging) | George Kelly |
@@ -648,6 +676,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Rosalie Stewart |
 | producer | Rosalie Stewart |
 
 ## Stage Crew
@@ -662,6 +691,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George Kelly |
+| Lyrics | Creamer and Johnson, Henry Creamer, Herman Hupfeld, Louis Alter, Norma Gregg, Paul Lannin |
+| Music | Creamer and Johnson, Herman Hupfeld, Louis Alter, Norma Gregg, Paul Lannin |
 | bookwriter | George Kelly |
 | vocal harmony arrangements (giersdorf sisters) | Arthur Johnston |
 
@@ -683,7 +715,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -4,13 +4,22 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
-from .discover import build as build_discovered
+from .discover import build as build_discovered, merge_cancelled
+from .dramanerds import apply as apply_dramanerds
+from .dramanerds import bucket as bucket_dramanerds
+from .dramanerds import choose as choose_dramanerds
+from .dramanerds import load as load_dramanerds
 from .grosses import BoxOffice, load_corgis, load_playbill, match, merge
 from .obd import Dataset, Show
 from .playbill import fetch_range
+from .playbill_shows import apply as apply_playbill
+from .playbill_shows import cached_credits, choose as choose_playbill
+from .playbill_shows import fetch_credits, fill as fill_playbill, person_index, person_key
+from .playbill_shows import load_entries, save_entries, search, title_key
 from .render import file_slug, render_show
 from .roles import department
 from .tony import FIRST_YEAR as TONY_FIRST_YEAR
@@ -51,6 +60,30 @@ def main(argv: list[str] | None = None) -> int:
         "--no-discover", action="store_true",
         help="do not add runs found in the box-office cache but missing from the seed",
     )
+    gen.add_argument(
+        "--vault", type=Path, default=Path("data/cache/playbill_shows/entries.json"),
+        help="Playbill production matches written by the vault command",
+    )
+    gen.add_argument(
+        "--credits", type=Path, default=Path("data/cache/playbill_credits"),
+        help="Playbill credit cache written by the vault command",
+    )
+    gen.add_argument(
+        "--dramanerds", type=Path, default=Path("data/cache/dramanerds"),
+        help="Drama Nerds export directory from the fetch command",
+    )
+
+    vault = sub.add_parser("vault", help="match productions to Playbill and cache full credits")
+    vault.add_argument("--data", type=Path, default=Path("data/raw/obd"))
+    vault.add_argument("--playbill", type=Path, default=Path("data/cache/playbill"))
+    vault.add_argument("--index", type=Path, default=Path("data/cache/playbill_shows/index.json"))
+    vault.add_argument("--out", type=Path, default=Path("data/cache/playbill_shows/entries.json"))
+    vault.add_argument("--credits", type=Path, default=Path("data/cache/playbill_credits"))
+    vault.add_argument("--min-year", type=int, default=1927)
+    vault.add_argument("--limit", type=int, default=0)
+    vault.add_argument("--workers", type=int, default=8)
+    vault.add_argument("--refresh", action="store_true")
+    vault.add_argument("--no-discover", action="store_true")
 
     enrich = sub.add_parser("enrich", help="resolve productions to Wikipedia articles")
     enrich.add_argument("--data", type=Path, default=Path("data/raw/obd"))
@@ -89,6 +122,8 @@ def main(argv: list[str] | None = None) -> int:
         return _generate(dataset, args)
     if args.command == "enrich":
         return _enrich(dataset, args)
+    if args.command == "vault":
+        return _vault(dataset, args)
     return _stats(dataset, args.min_year)
 
 
@@ -98,7 +133,10 @@ def _selected(dataset: Dataset, min_year: int) -> list[Show]:
             show
             for show in dataset.shows.values()
             if (show.opening_date and show.opening_year and show.opening_year >= min_year)
-            or (show.opening_date is None and (show.never_opened or show.discovered))
+            or (
+                show.opening_date is None
+                and (show.never_opened or show.discovered or show.box_start is not None)
+            )
         ),
         key=lambda show: (show.opening_date or date.min, show.id),
     )
@@ -128,19 +166,48 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
         datasets.append(load_corgis(args.grosses))
     grosses = merge(datasets[0], datasets[1]) if len(datasets) == 2 else (datasets[0] if datasets else None)
 
-    if not args.no_discover and args.playbill.is_dir() and any(args.playbill.glob("*.json.gz")):
-        discovered, new_theatres = build_discovered(dataset, args.playbill)
-        dataset.shows.update(discovered)
-        dataset.theatres.update(new_theatres)
-        if discovered:
-            print(f"discovered {len(discovered)} runs missing from the seed dataset")
-            if args.show_id:
-                shows = [dataset.shows[args.show_id]] if args.show_id in dataset.shows else []
-            else:
-                shows = _selected(dataset, args.min_year)
+    if _discover(dataset, args):
+        if args.show_id:
+            shows = [dataset.shows[args.show_id]] if args.show_id in dataset.shows else []
+        else:
+            shows = _selected(dataset, args.min_year)
 
     if args.limit:
         shows = shows[: args.limit]
+
+    entries = load_entries(args.vault)
+    dramas = load_dramanerds(args.dramanerds) if args.dramanerds.is_dir() else []
+    drama_index = bucket_dramanerds(dramas)
+
+    person_by_name = person_index(dataset.people)
+    for show in shows:
+        playbill = entries.get(show.id)
+        credit_id = show.id
+        if playbill is None and show.box_start is not None:
+            # A run merged into a seed record keeps the seed id, but its
+            # Playbill entry and credit cache were filed under the id discovery
+            # created for it.
+            playbill = choose_playbill(show, list(entries.values()))
+            if playbill is not None:
+                credit_id = next(
+                    key for key, entry in entries.items() if entry is playbill
+                )
+        if playbill:
+            apply_playbill(show, playbill, dataset.theatres)
+            credits = cached_credits(args.credits, credit_id)
+            if credits:
+                new_credits, new_people = fill_playbill(show, credits, dataset.people, person_by_name)
+                show.credits = show.credits + tuple(new_credits)
+                dataset.people.update({person.id: person for person in new_people})
+        drama = choose_dramanerds(show, drama_index.get(title_key(show.title), []))
+        if drama:
+            changed, new_people, new_theatres = apply_dramanerds(
+                show, drama, dataset.people, dataset.theatres
+            )
+            dataset.people.update({person.id: person for person in new_people})
+            dataset.theatres.update({theatre.id: theatre for theatre in new_theatres})
+            for person in new_people:
+                person_by_name.setdefault(person_key(person.name), person.id)
 
     tony_awards, _missing = load_awards(args.tony) if args.tony.is_dir() else ([], [])
     awards_by_show = link_awards(tony_awards, dataset) if tony_awards else {}
@@ -179,6 +246,61 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
         f"wrote {written} files under {args.out} "
         f"(wikipedia {matched_wiki}, box office {matched_box}, awards {matched_awards})"
     )
+    return 0
+
+
+def _discover(dataset: Dataset, args: argparse.Namespace) -> bool:
+    if args.no_discover or not args.playbill.is_dir():
+        return False
+    if not any(args.playbill.glob("*.json.gz")):
+        return False
+    discovered, new_theatres = build_discovered(dataset, args.playbill)
+    merged = merge_cancelled(dataset, discovered)
+    dataset.shows.update(discovered)
+    dataset.theatres.update(new_theatres)
+    if merged:
+        print(f"merged {merged} later runs into seed productions marked never-opened")
+    if discovered:
+        print(f"discovered {len(discovered)} runs missing from the seed dataset")
+    return bool(discovered)
+
+
+def _vault(dataset: Dataset, args: argparse.Namespace) -> int:
+    _discover(dataset, args)
+    shows = _selected(dataset, args.min_year)
+    if args.limit:
+        shows = shows[: args.limit]
+    by_key = {title_key(show.title): show.title for show in shows}
+    print(f"searching Playbill for {len(shows)} productions")
+    results = search(list(by_key.values()), args.index)
+    entries = {}
+    for show in shows:
+        entry = choose_playbill(show, results.get(title_key(show.title), []))
+        if entry:
+            entries[show.id] = entry
+    save_entries(entries, args.out)
+    print(f"matched {len(entries)} of {len(shows)} productions to Playbill")
+    if not entries:
+        return 0
+
+    def task(item):
+        show_id, entry = item
+        return show_id, fetch_credits(entry, args.credits, show_id, refresh=args.refresh)
+
+    downloaded = failures = 0
+    with ThreadPoolExecutor(max_workers=args.workers) as pool:
+        futures = [pool.submit(task, item) for item in sorted(entries.items())]
+        for index, future in enumerate(futures, 1):
+            try:
+                future.result()
+                downloaded += 1
+            except Exception as exc:  # network or parse failure; report and continue
+                failures += 1
+                if failures <= 5:
+                    print(f"  failed: {exc}")
+            if index % 250 == 0:
+                print(f"  credits {index}/{len(futures)}", flush=True)
+    print(f"cached {downloaded} credit lists ({failures} failed)")
     return 0
 
 

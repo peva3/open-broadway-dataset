@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-10-05"
-  closing: null
+  closing: "1934-10-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre of Young America"
       city: "New York"
       start: "1934-10-05"
-      end: null
+      end: "1934-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -177,6 +177,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Japanese Doctor; First Soldier"
+      performer: "Richard Allen"
+      person_id: "92466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Japanese Doctor; Second Soldier"
+      performer: "Howard Bird"
+      person_id: "47358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zoölogist"
+      performer: "Percival Vivian"
+      person_id: "88830"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -189,14 +210,29 @@ people:
       role: "director (staging)"
       name: "Percival Vivian"
       person_id: "88830"
+    - department: "direction"
+      role: "Staging"
+      name: "Lasar Galpern"
+      person_id: "pbp-lasargalpern"
+    - department: "direction"
+      role: "Staging"
+      name: "Percival Vivian"
+      person_id: "88830"
     - department: "design"
       role: "scenic designer"
+      name: "Sergei Soudeikine"
+      person_id: "99304"
+    - department: "design"
+      role: "Scenic Design"
       name: "Sergei Soudeikine"
       person_id: "99304"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The American Children's Theatre"
+      person_id: "pbp-theamericanchildrenstheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -233,7 +269,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -263,12 +298,13 @@ sources:
 | --- | --- |
 | Opened | 1934-10-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-10-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre of Young America, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -284,6 +320,7 @@ No pre-Broadway engagement recorded.
 | Emperor | Fuller Mellish |
 | Fifth Court Lady | Jacqueline Hoyt |
 | First Court Lady | Vivian Giesen |
+| First Japanese Doctor; First Soldier | Richard Allen |
 | First Soldier | Richard Allen |
 | Fourth Court Lady | Eugenia Tucker |
 | Fourth Japanese Doctor | Jane Oakley |
@@ -294,17 +331,23 @@ No pre-Broadway engagement recorded.
 | Poet | Rolla Nuckles |
 | Prime Minister | Cooksey Curtiss |
 | Second Court Lady | Frederica Going |
+| Second Japanese Doctor; Second Soldier | Howard Bird |
 | Second Soldier | Howard Bird |
 | Third Court Lady | Ruth Vivian |
 | Third Japanese Doctor | Jerry Sylvon |
 | Umbrella Bearer | Baruch Lumet |
 | Unnamed role | Percival Vivian |
+| Zoölogist | Percival Vivian |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -316,18 +359,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lasar Galpern, Percival Vivian |
 | director (staging) | Percival Vivian |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Sergei Soudeikine |
 | scenic designer | Sergei Soudeikine |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The American Children's Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -342,6 +388,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | James L. A. Burrell |
+| From A Story By | Hans Christian Andersen |
+| Masks and marionettes | Remo Bufano |
+| Music | Alan Shulman |
+| Writer | Hans Schmiedel, Lasar Galpern |
 | playwright | Hans Schmiedel |
 
 ## Box Office
@@ -362,7 +413,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

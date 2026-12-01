@@ -7,22 +7,22 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-11-07"
   opening: "1974-11-10"
-  closing: null
+  closing: "1974-11-10"
 counts:
-  previews: null
+  previews: 4
   performances: 1
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1974-11-10"
-      end: null
+      end: "1974-11-10"
       note: null
   pre_broadway:
     flagged: false
@@ -79,12 +79,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Abigail"
+      performer: "Leslie Ackerman"
+      person_id: "66636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Berryman; Dr. Cassidy; Dr. Potter; Dr. Rumbach"
+      performer: "Philip Carlson"
+      person_id: "89680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie"
+      performer: "Leora Dana"
+      person_id: "66575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Dorothea Joyce"
+      person_id: "24809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David"
+      performer: "Daniel Landon"
+      person_id: "20979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip"
+      performer: "Donald Symington"
+      person_id: "24385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret"
+      performer: "Kathryn Walker"
+      person_id: "62694"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "Susan Ain"
+      person_id: "pbp-susanain"
     - department: "direction"
       role: "director"
+      name: "Kay Carney"
+      person_id: "62819"
+    - department: "direction"
+      role: "Director"
       name: "Kay Carney"
       person_id: "62819"
     - department: "design"
@@ -99,15 +156,51 @@ people:
       role: "costume designer"
       name: "Whitney Blausen"
       person_id: "109802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Jacobsen"
+      person_id: "57829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Whitney Blausen"
+      person_id: "109802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Spencer Mosse"
+      person_id: "100687"
   producers:
     - role: "producer"
       name: "Samuel H Schwartz"
       person_id: "98347"
+    - role: "Producer"
+      name: "Samuel H Schwartz"
+      person_id: "98347"
+    - role: "Producer"
+      name: "Lenox Arts Center"
+      person_id: "pbp-lenoxartscenter"
   crew:
     - role: "production stage manager"
       name: "Frank Marino"
       person_id: "35723"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Stage Manager"
+      name: "Duane F Mazey"
+      person_id: "25862"
+  orchestra:
+    - instrument: "Electric and acoustic piano"
+      performer: "Amy Rubin"
+      person_id: "pbp-amyrubin"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joe Passaro"
+      person_id: "56456"
+      chair: null
+    - instrument: "Soprano and alto flute"
+      performer: "Sue Ann Kahn"
+      person_id: "pbp-sueannkahn"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -142,10 +235,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -163,20 +253,21 @@ sources:
 
 # Mourning Pictures
 
-*Original production · opened 10 November 1974 at the Lyceum Theatre (Broadway), New York*
+*Original production · opened 10 November 1974 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1974-11-10 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1974-11-07 |
+| Previews | 4 |
+| Closed | 1974-11-10 |
 | Performances | 1 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -186,6 +277,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abigail | Leslie Ackerman |
+| David | Daniel Landon |
+| Dr. Berryman; Dr. Cassidy; Dr. Potter; Dr. Rumbach | Philip Carlson |
+| Maggie | Leora Dana |
+| Margaret | Kathryn Walker |
 | Performer | Donald Landon |
 | Performer | Donald Symington |
 | Performer | Dorothea Joyce |
@@ -193,6 +289,8 @@ No pre-Broadway engagement recorded.
 | Performer | Leora Dana |
 | Performer | Leslie Ackerman |
 | Performer | Philip Carlson |
+| Philip | Donald Symington |
+| Singer | Dorothea Joyce |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -200,20 +298,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Susan Ain |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Kay Carney |
 | director | Kay Carney |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Whitney Blausen |
+| Lighting Design | Spencer Mosse |
+| Scenic Design | John Jacobsen |
 | costume designer | Whitney Blausen |
 | lighting designer | Spencer Mosse |
 | scenic designer | John Jacobsen |
@@ -222,22 +330,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Elizabeth Rodman, Harriett Trachtenberg, The Merlin Group, Ltd. |
+| Producer | Lenox Arts Center, Samuel H Schwartz |
 | producer | Samuel H Schwartz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Marino |
+| Stage Manager | Duane F Mazey |
 | production stage manager | Frank Marino |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Electric and acoustic piano | Amy Rubin |
+| Percussion | Joe Passaro |
+| Soprano and alto flute | Sue Ann Kahn |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Acoustic and Fender Base | John Carbonne |
+| Writer | Honor Moore |
 | playwright | Honor Moore |
 
 ## Box Office
@@ -258,10 +376,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

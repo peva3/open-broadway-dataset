@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-11-05"
   opening: "1964-11-12"
   closing: "1964-11-14"
 counts:
-  previews: null
+  previews: 8
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,72 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lucas"
+      performer: "Hal England"
+      person_id: "42882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ricardo"
+      performer: "Eduard Franz"
+      person_id: "27613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Al Freeman Jr."
+      person_id: "1579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merton"
+      performer: "Larry Gates"
+      person_id: "64701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pygmalion"
+      performer: "Sandy Kenyon"
+      person_id: "pbp-sandykenyon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Metcalf"
+      performer: "George Murdock"
+      person_id: "39166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl"
+      performer: "James Patterson"
+      person_id: "52018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anselmo"
+      performer: "John Randolph"
+      person_id: "58402"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert Gist"
+      person_id: "94156"
+    - department: "direction"
+      role: "Director"
       name: "Robert Gist"
       person_id: "94156"
     - department: "design"
@@ -95,6 +155,14 @@ people:
       role: "scenic designer"
       name: "Charles T Morrison"
       person_id: "17034"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles T Morrison"
+      person_id: "17034"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Barry Garlinger"
+      person_id: "8533"
   producers:
     - role: "producer (in association with)"
       name: "Susan Davis"
@@ -102,8 +170,17 @@ people:
     - role: "producer"
       name: "Worley Thorne"
       person_id: "112124"
+    - role: "Producer"
+      name: "Worley Thorne"
+      person_id: "112124"
   crew:
     - role: "stage manager"
+      name: "George Murdock"
+      person_id: "39166"
+    - role: "Production Stage Manager"
+      name: "Peter Marko"
+      person_id: "pbp-petermarko"
+    - role: "Stage Manager"
       name: "George Murdock"
       person_id: "39166"
   orchestra: []
@@ -141,7 +218,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -168,7 +244,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1964-11-12 |
-| Previewed from | — |
+| Previewed from | 1964-11-05 |
+| Previews | 8 |
 | Closed | 1964-11-14 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -184,6 +261,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Anselmo | John Randolph |
+| Carl | James Patterson |
+| John | Al Freeman Jr. |
+| Lucas | Hal England |
+| Merton | Larry Gates |
+| Metcalf | George Murdock |
 | Performer | Al Freeman Jr. |
 | Performer | Eduard Franz |
 | Performer | George Murdock |
@@ -191,12 +274,18 @@ No pre-Broadway engagement recorded.
 | Performer | James Patterson |
 | Performer | John Randolph |
 | Performer | Larry Gates |
+| Pygmalion | Sandy Kenyon |
+| Ricardo | Eduard Franz |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -206,12 +295,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Gist |
 | director | Robert Gist |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Barry Garlinger |
+| Scenic Design | Charles T Morrison |
 | lighting designer | Barry Garlinger |
 | scenic designer | Charles T Morrison |
 
@@ -219,6 +311,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll, Midori Tsuji, Shirley Herz |
+| Producer | Worley Thorne |
 | press representative | Shirley Herz |
 | producer | Worley Thorne |
 | producer (in association with) | Susan Davis |
@@ -227,6 +321,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Marko |
+| Stage Manager | George Murdock |
 | stage manager | George Murdock |
 
 ## Orchestra
@@ -237,6 +333,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Susan Davis |
+| Writer | Edna St. Vincent Millay |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -257,7 +355,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

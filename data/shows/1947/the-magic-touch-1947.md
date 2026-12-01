@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Baker"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,12 +115,23 @@ people:
       role: "director (staging)"
       name: "Herman Rosten"
       person_id: "46840"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Rosten"
+      person_id: "46840"
     - department: "design"
       role: "scenic designer"
       name: "Louis Kennel"
       person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
   producers:
     - role: "producer"
+      name: "John Morris Chanin"
+      person_id: "58198"
+    - role: "Producer"
       name: "John Morris Chanin"
       person_id: "58198"
   crew: []
@@ -181,6 +199,7 @@ sources:
 | --- | --- |
 | Opened | 1947-09-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-09-13 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -198,6 +217,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Amy Thompson | Frances Comstock |
 | Baker | Le Roi Operti |
+| Baker | LeRoi Operti |
 | Cathy Turner | Sara Anderson |
 | Eddie Mitchell | Sid Melton |
 | Flossie Claypool | Hope Emerson |
@@ -213,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,18 +245,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Rosten |
 | director (staging) | Herman Rosten |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John Morris Chanin |
 | producer | John Morris Chanin |
 
 ## Stage Crew
@@ -247,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Raddock, Charles Sherman |
 | playwright | Charles Sherman |
 
 ## Box Office

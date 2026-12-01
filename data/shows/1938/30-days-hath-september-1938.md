@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-09-30"
-  closing: null
+  closing: "1938-10-01"
 counts:
   previews: null
   performances: 16
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1938-09-30"
-      end: null
+      end: "1938-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Punk"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward"
+      performer: "Eugene Gericke"
+      person_id: "32357"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,14 +171,25 @@ people:
       role: "director (staging)"
       name: "Bertram Harrison"
       person_id: "10083"
+    - department: "direction"
+      role: "Staging"
+      name: "Bertram Harrison"
+      person_id: "10083"
     - department: "design"
       role: "scenic designer"
       name: "Jules Laurents Studios"
       person_id: "60872"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jules Laurents"
+      person_id: "60871"
   producers:
     - role: "producer"
       name: "Inc. Kirby Grant"
       person_id: "63910"
+    - role: "Producer"
+      name: "Kirby Grant, Inc"
+      person_id: "pbp-kirbygrantinc"
   crew: []
   orchestra: []
   replacements: []
@@ -201,7 +226,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -223,7 +247,7 @@ sources:
 
 # 30 Days Hath September
 
-*Production · opened 30 September 1938 at the Hudson Theatre (Broadway), New York*
+*Production · opened 30 September 1938 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -231,12 +255,13 @@ sources:
 | --- | --- |
 | Opened | 1938-09-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-10-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -248,6 +273,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Chic Collins | Willis Claire |
 | Dr. Parson | William Crimans |
+| Edward | Eugene Gericke |
 | Edward | Gene Gericke |
 | Ella | Leyla Tyler |
 | Grandma Henny | Alison Skipworth |
@@ -259,6 +285,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Gleason | Rose Flynn |
 | Mrs. Hartford | Florence Vroom |
 | Mrs. Johnstone | Alice Fleming |
+| Punk | David Evans |
 | Punk | "iv" David Evans |
 | Robert Barnes | Harry Antrim |
 | Rork | Thomas Patrick Dillon |
@@ -270,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,18 +309,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bertram Harrison |
 | director (staging) | Bertram Harrison |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jules Laurents |
 | scenic designer | Jules Laurents Studios |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Kirby Grant, Inc |
 | producer | Inc. Kirby Grant |
 
 ## Stage Crew
@@ -304,6 +338,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Irving Gaumont, Jack Sobell |
 | playwright | Jack Sobell |
 
 ## Box Office
@@ -324,7 +359,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

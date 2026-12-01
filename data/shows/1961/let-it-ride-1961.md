@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-10-11"
   opening: "1961-10-12"
   closing: "1961-12-09"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "1961-10-12"
+      end: "1961-12-09"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1961-10-12"
-        end: "1961-12-09"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -303,6 +303,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Birthday Girl; Dancer"
+      performer: "Sandra Devlin"
+      person_id: "98476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Cop; Singer"
+      performer: "John Ford"
+      person_id: "90518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birthday Girl; Singer"
+      performer: "Carol Glade"
+      person_id: "14724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birthday Girl; Dancer"
+      performer: "Ann Johnson"
+      person_id: "5310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birthday Girl; Dancer"
+      performer: "Sally Kirk"
+      person_id: "97946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birthday Girl; Dancer"
+      performer: "Sally Lee"
+      person_id: "97950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Singer"
+      performer: "Jack Leigh"
+      person_id: "50413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birthday Girl; Dancer"
+      performer: "Barbara Marcon"
+      person_id: "8308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birthday Girl; Dancer"
+      performer: "Rae McLean"
+      person_id: "90923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer's Voice; Chief Schermerhorn"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birthday Girl; Dancer"
+      performer: "Pat Turner"
+      person_id: "86877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birthday Girl; Dancer"
+      performer: "Sandy Walsh"
+      person_id: "98563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother; Singer"
+      performer: "Maggie Worth"
+      person_id: "71660"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -327,6 +418,14 @@ people:
       role: "orchestrations (vocal)"
       name: "Raymond Jaimes"
       person_id: "91733"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ray Jaimes"
+      person_id: "pbp-rayjaimes"
     - department: "direction"
       role: "choreographer"
       name: "Onna White"
@@ -335,6 +434,18 @@ people:
       role: "director"
       name: "Stanley Prager"
       person_id: "100933"
+    - department: "direction"
+      role: "Vocal Director"
+      name: "Jerry Packer"
+      person_id: "55002"
+    - department: "direction"
+      role: "Director"
+      name: "Stanley Prager"
+      person_id: "100933"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Onna White"
+      person_id: "86080"
     - department: "design"
       role: "lighting designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -343,8 +454,23 @@ people:
       role: "costume designer"
       name: "Guy Kent"
       person_id: "42343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Guy Kent"
+      person_id: "42343"
   producers:
     - role: "producer"
+      name: "Joel Spector"
+      person_id: "56619"
+    - role: "Producer"
       name: "Joel Spector"
       person_id: "56619"
   crew:
@@ -354,6 +480,12 @@ people:
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Production Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Stage Manager"
+      name: "Ralph Linn"
+      person_id: "91110"
   orchestra: []
   replacements: []
 box_office:
@@ -385,13 +517,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -399,7 +529,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -412,37 +541,44 @@ sources:
 
 # Let it Ride
 
-*Original musical · opened 12 October 1961 at the Erlanger Theatre, Philadelphia*
+*Original musical · opened 12 October 1961 at the Eugene O'Neill Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1961-10-12 |
-| Previewed from | — |
+| Previewed from | 1961-10-11 |
+| Previews | unknown |
 | Closed | 1961-12-09 |
 | Performances | 68 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1961-10-12 | 1961-12-09 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| Announcer's Voice; Chief Schermerhorn | Ted Thurston |
 | Audrey | Paula Stewart |
 | Birthday Girl | Sally Kirk |
 | Birthday Girl | Sally Lee |
 | Birthday Girl | Sandy Walsh |
+| Birthday Girl; Dancer | Ann Johnson |
+| Birthday Girl; Dancer | Barbara Marcon |
+| Birthday Girl; Dancer | Pat Turner |
+| Birthday Girl; Dancer | Rae McLean |
+| Birthday Girl; Dancer | Sally Kirk |
+| Birthday Girl; Dancer | Sally Lee |
+| Birthday Girl; Dancer | Sandra Devlin |
+| Birthday Girl; Dancer | Sandy Walsh |
+| Birthday Girl; Singer | Carol Glade |
 | Carver | Stanley Grover |
 | Charlie | Albert Linville |
 | Chief Schermerhorn | Ted Thurston |
@@ -461,11 +597,14 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Robert Bakanic |
 | Dancer | Sandra Devlin |
 | Dancer | Sandra Walsh |
+| Dancer; Singer | Jack Leigh |
 | Erwin | George Gobel |
+| First Cop; Singer | John Ford |
 | Frankie | Larry Alpert |
 | Harry | Harold Gary |
 | Mabel | Barbara Nichols |
 | Mother | Maggie Worth |
+| Mother; Singer | Maggie Worth |
 | Nice Nose Brophy | Dort Clark |
 | Patsy | Sam Levene |
 | Repulski | Stanley Simmonds |
@@ -485,10 +624,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jay Blackton |
+| Orchestrator | Ray Jaimes |
 | composer | Jay Livingston |
 | dance music arranger | Billy Goldenberg |
 | musical director | Jay Blackton |
@@ -499,6 +644,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Onna White |
+| Director | Stanley Prager |
+| Vocal Director | Jerry Packer |
 | choreographer | Onna White |
 | director | Stanley Prager |
 
@@ -506,6 +654,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Guy Kent |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
 | costume designer | Guy Kent |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -513,6 +664,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Chester Fox, David Lipsky |
+| Producer | Joel Spector |
 | press | Chester Pox |
 | producer | Joel Spector |
 
@@ -520,6 +673,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Terence J. Little |
+| Stage Manager | Ralph Linn |
 | production stage manager | Terence Little |
 | stage manager | Ralph Linn |
 
@@ -531,6 +686,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Ronny Graham |
+| Based on <i>Three Men on a Horse</i> | George Abbott, John Cecil Holm |
+| Book | Abram S Ginnes |
+| Dance Arrangements | Billy Goldenberg |
+| Lyrics | Jay Livingston, Ray Evans |
+| Music | Jay Livingston, Ray Evans |
 | additional material | Ronny Graham |
 | bookwriter | Abram S Ginnes |
 | scenery/lighting | Jean Eckart |
@@ -554,8 +715,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -563,9 +723,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

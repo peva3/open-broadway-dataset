@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-10-19"
   opening: "1966-10-27"
   closing: "1966-11-05"
 counts:
-  previews: null
+  previews: 8
   performances: 12
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1966-10-27"
       end: "1966-11-05"
@@ -58,12 +58,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Cop (Part I)"
+      performer: "Hazen Gifford"
+      person_id: "44835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Faufill (Part I); Pennington (Part III); Solomon Ithimar (Part II)"
+      performer: "Harry Towb"
+      person_id: "44463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flora Sharkey (Part I); Hilda (Part III); Marcella Vankuchen (Part II)"
+      performer: "Shelley Winters"
+      person_id: "99724"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Harry Faufill; Pennington; Solomon Ithimar"
+      performer: "Hazen Gifford"
+      person_id: "44835"
+      covers: null
+      start: null
+      end: null
+    - character: "Flora Sharkey; Hilda; Marcella Vankuchen"
+      performer: "Doris Roberts"
+      person_id: "24745"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arthur Storch"
+      person_id: "7327"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Storch"
       person_id: "7327"
     - department: "design"
@@ -74,8 +111,19 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "producer"
+      name: "Theodore R Brauer"
+      person_id: "104181"
+    - role: "Producer"
       name: "Theodore R Brauer"
       person_id: "104181"
   crew:
@@ -83,6 +131,12 @@ people:
       name: "Harry Young"
       person_id: "44530"
     - role: "stage manager"
+      name: "Robert Hewitt"
+      person_id: "94243"
+    - role: "Production Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Stage Manager"
       name: "Robert Hewitt"
       person_id: "94243"
   orchestra: []
@@ -116,12 +170,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -140,19 +191,20 @@ sources:
 
 # Under the Weather
 
-*Original play · opened 27 October 1966 at the Cort Theatre (Broadway), New York*
+*Original play · opened 27 October 1966 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1966-10-27 |
-| Previewed from | — |
+| Previewed from | 1966-10-19 |
+| Previews | 8 |
 | Closed | 1966-11-05 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -164,7 +216,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Cop | Hazen Gifford |
+| A Cop (Part I) | Hazen Gifford |
+| Flora Sharkey (Part I); Hilda (Part III); Marcella Vankuchen (Part II) | Shelley Winters |
 | Harry Faufill | Harry Towb |
+| Harry Faufill (Part I); Pennington (Part III); Solomon Ithimar (Part II) | Harry Towb |
 | Hilda | Doris Roberts |
 | Hilda | Shelley Winters |
 
@@ -172,7 +227,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Flora Sharkey; Hilda; Marcella Vankuchen | Doris Roberts | Understudy/Swing |
+| Harry Faufill; Pennington; Solomon Ithimar | Hazen Gifford | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -182,12 +244,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Storch |
 | director | Arthur Storch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Kert F Lundell |
 | lighting designer | Roger Morgan |
 | scenic designer | Kert F Lundell |
 
@@ -195,6 +260,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Frank Goodman, Martin Shwartz, Ruth Cage |
+| Producer | Theodore R Brauer |
 | press representative | Martin Shwartz |
 | producer | Theodore R Brauer |
 
@@ -202,6 +269,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Harry Young |
+| Stage Manager | Robert Hewitt |
 | production stage manager | Harry Young |
 | stage manager | Robert Hewitt |
 
@@ -213,6 +282,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Saul Bellow |
 | playwright | Saul Bellow |
 
 ## Box Office
@@ -233,8 +303,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -242,7 +310,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

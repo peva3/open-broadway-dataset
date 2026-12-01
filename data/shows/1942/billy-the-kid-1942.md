@@ -45,10 +45,24 @@ people:
       role: "composer"
       name: "Aaron Copeland"
       person_id: "463"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "Eugene Loring"
+      person_id: "32387"
+    - department: "direction"
+      role: "Re-Staging"
+      name: "Michael Kidd"
+      person_id: "78848"
   producers:
     - role: "producer"
       name: "Eugene Loring"
       person_id: "32387"
+    - role: "Producer"
+      name: "Eugene Loring"
+      person_id: "32387"
+    - role: "Producer"
+      name: "Dance Players, Inc."
+      person_id: "pbp-danceplayersinc"
   crew: []
   orchestra: []
   replacements: []
@@ -125,6 +139,7 @@ After killing a blacksmith during an altercation in August 1877, Bonney became a
 | --- | --- |
 | Opened | 1942-04-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -148,6 +163,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -156,7 +175,10 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Original Choreography | Eugene Loring |
+| Re-Staging | Michael Kidd |
 
 ## Design
 
@@ -166,6 +188,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dance Players, Inc., Eugene Loring |
 | producer | Eugene Loring |
 
 ## Stage Crew
@@ -178,7 +201,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Aaron Copland |
 
 ## Box Office
 

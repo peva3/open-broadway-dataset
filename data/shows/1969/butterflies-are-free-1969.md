@@ -13,13 +13,13 @@ dates:
   opening: "1969-10-21"
   closing: "1972-07-02"
 counts:
-  previews: null
+  previews: 12
   performances: 1128
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1969-10-21"
       end: "1972-07-02"
@@ -79,7 +79,95 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "David Huffman"
+      person_id: "pbp-davidhuffman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kipp Osborne"
+      person_id: "63905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rosemary Murphy"
+      person_id: "96296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gloria Swanson"
+      person_id: "41144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Bellwood"
+      person_id: "86610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathleen Miller"
+      person_id: "62528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Anthony"
+      person_id: "93697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Fasciano"
+      person_id: "pbp-richardfasciano"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Fuccello"
+      person_id: "105396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Shannon"
+      person_id: "79165"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jill Tanner"
+      performer: "Pamela Kingsley"
+      person_id: "86656"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Baker"
+      performer: "Jan Miner"
+      person_id: "52417"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Baker; Ralph Austin"
+      performer: "Kipp Osborne"
+      person_id: "63905"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -89,6 +177,10 @@ people:
       person_id: "101397"
     - department: "direction"
       role: "director"
+      name: "Milton Katselas"
+      person_id: "80091"
+    - department: "direction"
+      role: "Director"
       name: "Milton Katselas"
       person_id: "80091"
     - department: "design"
@@ -107,11 +199,39 @@ people:
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
       person_id: "94480"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Seger"
+      person_id: "93137"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Joe Tubens"
+      person_id: "56528"
   producers:
     - role: "producer"
       name: "Arthur Whitelaw"
       person_id: "7390"
     - role: "associate producer"
+      name: "Ruth Bailey"
+      person_id: "97047"
+    - role: "Producer"
+      name: "Arthur Whitelaw"
+      person_id: "7390"
+    - role: "Producer"
+      name: "Max J. Brown"
+      person_id: "pbp-maxjbrown"
+    - role: "Producer"
+      name: "Byron Goldman"
+      person_id: "13634"
+    - role: "Associate Producer"
       name: "Ruth Bailey"
       person_id: "97047"
   crew:
@@ -121,8 +241,42 @@ people:
     - role: "assistant stage manager"
       name: "Preston Fischer"
       person_id: "90385"
+    - role: "Production Stage Manager"
+      name: "Elizabeth Caldwell"
+      person_id: "29513"
+    - role: "Assistant Stage Manager"
+      name: "Preston Fischer"
+      person_id: "90385"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Will Sharpe Marshall"
+      person_id: "110046"
+      character: "Don Baker; Ralph Austin"
+    - role: "Replacement Performer"
+      name: "Richard Backus"
+      person_id: "92486"
+      character: "Don Baker; Ralph Austin"
+    - role: "Replacement Performer"
+      name: "Karen Grassle"
+      person_id: "61785"
+      character: "Jill Tanner"
+    - role: "Replacement Performer"
+      name: "Kathleen Miller"
+      person_id: "62528"
+      character: "Jill Tanner"
+    - role: "Replacement Performer"
+      name: "Kristina Callahan"
+      person_id: "64172"
+      character: "Jill Tanner"
+    - role: "Replacement Performer"
+      name: "Lynn Archer"
+      person_id: "70403"
+      character: "Mrs. Baker"
+    - role: "Replacement Performer"
+      name: "Patricia Wheel"
+      person_id: "87124"
+      character: "Mrs. Baker"
 box_office:
   source: null
   first_week: null
@@ -197,11 +351,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -226,7 +378,7 @@ sources:
 
 # Butterflies Are Free
 
-*Original production · opened 21 October 1969 at the Booth Theatre (Broadway), New York*
+*Original production · opened 21 October 1969 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -240,11 +392,12 @@ At the 30th Golden Globe Awards, the film received five nominations including Be
 | --- | --- |
 | Opened | 1969-10-21 |
 | Previewed from | — |
+| Previews | 12 |
 | Closed | 1972-07-02 |
 | Performances | 1,128 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -262,12 +415,38 @@ No pre-Broadway engagement recorded.
 | Mrs. Baker | Jan Miner |
 | Ralph Austin | Kipp Osborne |
 | Ralph Austin | Michael Glaser |
+| Unnamed role | Tom Fuccello |
+| Unnamed role | Gloria Swanson |
+| Unnamed role | Kathleen Miller |
+| Unnamed role | Kipp Osborne |
+| Unnamed role | Michael Shannon |
+| Unnamed role | Pamela Bellwood |
+| Unnamed role | Robert Anthony |
+| Unnamed role | Rosemary Murphy |
+| Unnamed role | David Huffman |
+| Unnamed role | Richard Fasciano |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Don Baker; Ralph Austin | Kipp Osborne | Understudy/Swing |
+| Jill Tanner | Pamela Kingsley | Understudy/Swing |
+| Mrs. Baker | Jan Miner | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Don Baker; Ralph Austin | Will Sharpe Marshall | Replacement Performer |
+| Don Baker; Ralph Austin | Richard Backus | Replacement Performer |
+| Jill Tanner | Karen Grassle | Replacement Performer |
+| Jill Tanner | Kathleen Miller | Replacement Performer |
+| Jill Tanner | Kristina Callahan | Replacement Performer |
+| Mrs. Baker | Lynn Archer | Replacement Performer |
+| Mrs. Baker | Patricia Wheel | Replacement Performer |
 
 ## Music
 
@@ -279,12 +458,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Katselas |
 | director | Milton Katselas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Mackintosh |
+| Hair Stylist | Joe Tubens |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Richard Seger |
 | costume designer | "ii" Robert Mackintosh |
 | hair designer | Joe Tubens |
 | lighting designer | Jules Fisher |
@@ -294,6 +478,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate Producer | Ruth Bailey |
+| Company Manager | David Wyler, John Corkill |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Max Eisen |
+| Press Representative | Cheryl Sue Dolby, Warren Pincus |
+| Producer | Arthur Whitelaw, Byron Goldman, Max J. Brown |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Ruth Bailey |
 | company manager | David Wyler |
@@ -307,6 +498,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Preston Fischer |
+| Production Stage Manager | Elizabeth Caldwell |
 | assistant stage manager | Preston Fischer |
 | production stage manager | Elizabeth Caldwell |
 
@@ -318,6 +511,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featuring the song "Butterflies Are Free" by | Stephen Schwartz |
+| Playwright | Leonard Gershe |
 | bookwriter | Leonard Gershe |
 | theatre owner / operator | The Shubert Organization |
 
@@ -356,13 +551,12 @@ As Jill returns to Don's apartment to say goodbye, he deduces that she does not 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

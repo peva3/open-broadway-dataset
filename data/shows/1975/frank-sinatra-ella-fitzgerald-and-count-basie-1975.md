@@ -14,7 +14,7 @@ dates:
   closing: "1975-09-20"
 counts:
   previews: null
-  performances: 0
+  performances: 16
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -47,6 +47,13 @@ people:
     - character: "Performer"
       performer: "Frank Sinatra"
       person_id: "35961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Count Basie"
+      person_id: "pbp-countbasie"
       billing: null
       start: null
       end: null
@@ -121,8 +128,9 @@ sources:
 | --- | --- |
 | Opened | 1975-09-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1975-09-20 |
-| Performances | unknown |
+| Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Uris Theatre, New York |
@@ -139,12 +147,17 @@ No pre-Broadway engagement recorded.
 | Performer | Basie |
 | Performer | Ella Fitzgerald |
 | Performer | Frank Sinatra |
+| Performer | Count Basie |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -172,7 +185,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Presented by | Jerry Weintraub |
 
 ## Box Office
 

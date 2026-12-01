@@ -13,7 +13,7 @@ dates:
   opening: "1970-04-06"
   closing: "1970-04-11"
 counts:
-  previews: null
+  previews: 5
   performances: 8
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Candida; Miss Proserpine Garnett"
+      performer: "Paddy Croft"
+      person_id: "86545"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Marchbanks; The Reverend Alexander Mill"
+      performer: "William McLuckey"
+      person_id: "111160"
+      covers: null
+      start: null
+      end: null
+    - character: "The Reverend James Mavor Morell"
+      performer: "Paxton Whitehead"
+      person_id: "88339"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Lawrence Carra"
+      person_id: "65266"
+    - department: "direction"
+      role: "Director"
       name: "Lawrence Carra"
       person_id: "65266"
     - department: "design"
@@ -106,15 +128,42 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Braden"
+      person_id: "56950"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Virginia Show"
       person_id: "108028"
+    - role: "Producer"
+      name: "Virginia Show"
+      person_id: "108028"
+    - role: "Producer"
+      name: "John Carter"
+      person_id: "57094"
+    - role: "Producer"
+      name: "Cash Baxter"
+      person_id: "pbp-cashbaxter"
   crew:
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
     - role: "stage manager"
+      name: "William McLuckey"
+      person_id: "111160"
+    - role: "Production Stage Manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "Stage Manager"
       name: "William McLuckey"
       person_id: "111160"
   orchestra: []
@@ -148,11 +197,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -188,6 +235,7 @@ Shaw attempted but failed to have a London production of the play put on in the 
 | --- | --- |
 | Opened | 1970-04-06 |
 | Previewed from | — |
+| Previews | 5 |
 | Closed | 1970-04-11 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -216,7 +264,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Candida; Miss Proserpine Garnett | Paddy Croft | Understudy/Swing |
+| Eugene Marchbanks; The Reverend Alexander Mill | William McLuckey | Understudy/Swing |
+| The Reverend James Mavor Morell | Paxton Whitehead | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -226,12 +282,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lawrence Carra |
 | director | Lawrence Carra |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | John Gleason |
+| Scenic Design | John Braden |
 | costume designer | Miles White |
 | lighting designer | John Gleason |
 | scenic designer | John Braden |
@@ -240,6 +300,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Sherman Gross |
+| Press Representative | Frank Goodman, Les Schecter |
+| Producer | Cash Baxter, John Carter, Virginia Show |
 | general manager | Sherman Gross |
 | press representative | Les Schecter |
 | producer | Virginia Show |
@@ -248,6 +311,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mary Porter Hall |
+| Stage Manager | William McLuckey |
 | production stage manager | Mary Porter Hall |
 | stage manager | William McLuckey |
 
@@ -257,7 +322,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | George Bernard Shaw |
 
 ## Box Office
 
@@ -279,14 +346,13 @@ Marchbanks is in love with Candida and believes she deserves something more than
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

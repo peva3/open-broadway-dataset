@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-12-27"
-  closing: null
+  closing: "1938-12-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1938-12-27"
-      end: null
+      end: "1938-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -94,11 +94,25 @@ people:
       role: "director (staging)"
       name: "Edward Massey"
       person_id: "28119"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Massey"
+      person_id: "28119"
     - department: "design"
       role: "scenic designer"
       name: "Eleanor Farrington"
       person_id: "29038"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eleanor Farrington"
+      person_id: "29038"
+  producers:
+    - role: "Producer"
+      name: "Edward Massey"
+      person_id: "28119"
+    - role: "Producer"
+      name: "Marie Louise Elkins"
+      person_id: "73579"
   crew: []
   orchestra: []
   replacements: []
@@ -135,7 +149,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -165,12 +178,13 @@ sources:
 | --- | --- |
 | Opened | 1938-12-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-12-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -195,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -203,17 +221,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Massey |
 | director (staging) | Edward Massey |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Eleanor Farrington |
 | scenic designer | Eleanor Farrington |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Edward Massey, Marie Louise Elkins |
 
 ## Stage Crew
 
@@ -227,6 +249,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Du Bois |
 | playwright | William Du Bois |
 
 ## Box Office
@@ -247,7 +270,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

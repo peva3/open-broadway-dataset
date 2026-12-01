@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1960-02-26"
-  closing: null
+  closing: "1960-11-26"
 counts:
   previews: null
   performances: 223
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1960-02-26"
-      end: null
+      end: "1960-11-26"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lou; Miss Alma Winege; Mrs. Mitty; Mrs. Preble; Mrs. Sheep; Narrator; She"
+      performer: "Peggy Cass"
+      person_id: "88506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Bright"
+      person_id: "86933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anderson; Grant; James Thurber; Narrator; The Pet Counsellor; Walter Mitty"
+      performer: "Thomas Ewell"
+      person_id: "104450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Ford"
+      person_id: "87607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eddie Mayehoff"
+      person_id: "26783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John McGiver"
+      person_id: "58117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailey; Clint Jordan; Darrel Darke; John; Lee; Man; Mr. Pritchard-Mitford; Mr. Sheep; Preble; Secretary Bird; The Leader; Wolf"
+      performer: "Paul Ford"
+      person_id: "87607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeanette Gaines; Miss Whittaker; Narrator; Nellie; Salesgirl; She"
+      performer: "Alice Ghostley"
+      person_id: "3278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peggy Cass"
+      person_id: "88506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bargirl; Daughter; Girl; Little Girl; Luna Moth; Miss Daley; Miss Wynne; Nurse"
+      performer: "Wynne Miller"
+      person_id: "112173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joan Anderson"
+      person_id: "pbp-joananderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elinor Wright"
+      person_id: "29367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Bagley; Red Fox"
+      performer: "Margo Lungreen"
+      person_id: "72857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Renshaw; H. F. Cluffman; Lee's Staff Man; Owl; Psychiatrist; Visitor; Westwater"
+      performer: "John McGiver"
+      person_id: "58117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Dr. Remington; Lt. Berg; Mole; Narrator; Officer"
+      performer: "Peter Turgeon"
+      person_id: "89450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clothes Moth; Dr. Benbow; First Voice; Mole; Policeman; Schultz; Wolf"
+      performer: "Charles Braswell"
+      person_id: "16004"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -116,6 +228,14 @@ people:
       role: "associate director"
       name: "James Starbuck"
       person_id: "52174"
+    - department: "direction"
+      role: "Director"
+      name: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+    - department: "direction"
+      role: "ANTA Theatre Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "scenic designer"
       name: "Marvin Reiss"
@@ -124,8 +244,25 @@ people:
       role: "lighting designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marvin Reiss"
+      person_id: "75486"
   producers:
     - role: "producer"
+      name: "Haila Stoddard"
+      person_id: "42849"
+    - role: "Producer"
+      name: "Michael Davis"
+      person_id: "78590"
+    - role: "Producer"
+      name: "Helen Bonfils"
+      person_id: "45023"
+    - role: "Producer"
       name: "Haila Stoddard"
       person_id: "42849"
   crew:
@@ -138,6 +275,15 @@ people:
     - role: "assistant stage manager"
       name: "Sherwood Goozee"
       person_id: "99844"
+    - role: "Production Stage Manager"
+      name: "Daniel Broun"
+      person_id: "20871"
+    - role: "Stage Manager"
+      name: "Malcolm Marmorstein"
+      person_id: "71774"
+    - role: "Production Stage Manager"
+      name: "Walter Neal"
+      person_id: "109225"
   orchestra: []
   replacements: []
 box_office:
@@ -172,7 +318,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -198,7 +343,7 @@ sources:
 
 # A Thurber Carnival
 
-*Original production · opened 26 February 1960 at the ANTA Washington Square Theatre, New York*
+*Original production · opened 26 February 1960 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -210,12 +355,13 @@ A Thurber Carnival is a revue by James Thurber, adapted by the author from his s
 | --- | --- |
 | Opened | 1960-02-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1960-11-26 |
 | Performances | 223 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | ANTA Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -226,14 +372,30 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "If Grant Had Been Drinking at Appomattox" Narrator | Peter Turgeon |
+| Anderson; Grant; James Thurber; Narrator; The Pet Counsellor; Walter Mitty | Thomas Ewell |
+| Announcer; Dr. Remington; Lt. Berg; Mole; Narrator; Officer | Peter Turgeon |
+| Bailey; Clint Jordan; Darrel Darke; John; Lee; Man; Mr. Pritchard-Mitford; Mr. Sheep; Preble; Secretary Bird; The Leader; Wolf | Paul Ford |
+| Bargirl; Daughter; Girl; Little Girl; Luna Moth; Miss Daley; Miss Wynne; Nurse | Wynne Miller |
 | Clothes Moth | Charles Braswell |
+| Clothes Moth; Dr. Benbow; First Voice; Mole; Policeman; Schultz; Wolf | Charles Braswell |
 | Daughter | Wynne Miller |
+| Dr. Renshaw; H. F. Cluffman; Lee's Staff Man; Owl; Psychiatrist; Visitor; Westwater | John McGiver |
 | Jeanette Gaines | Alice Ghostley |
+| Jeanette Gaines; Miss Whittaker; Narrator; Nellie; Salesgirl; She | Alice Ghostley |
+| Lou; Miss Alma Winege; Mrs. Mitty; Mrs. Preble; Mrs. Sheep; Narrator; She | Peggy Cass |
+| Miss Bagley; Red Fox | Margo Lungreen |
 | Mrs. Mitty | Peggy Cass |
 | Performer | Tom Ewell |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Preble | Paul Ford |
 | Red Fox | Margo Lungreen |
+| Unnamed role | Eddie Mayehoff |
+| Unnamed role | Elinor Wright |
+| Unnamed role | John McGiver |
+| Unnamed role | Patricia Bright |
+| Unnamed role | Paul Ford |
+| Unnamed role | Peggy Cass |
+| Unnamed role | Joan Anderson |
 | Visitor | John McGiver |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -241,6 +403,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -252,6 +418,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| ANTA Theatre Managing Director | Louis A Lotito |
+| Director | Burgess Meredith |
 | associate director | James Starbuck |
 | director | Meredith |
 
@@ -259,6 +427,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Marvin Reiss |
 | lighting designer | Paul Morrison |
 | scenic designer | Marvin Reiss |
 
@@ -266,6 +436,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Edward Choate |
+| Press Representative | George Ross |
+| Producer | Haila Stoddard, Helen Bonfils, Michael Davis |
 | business manager | Edward Choate |
 | press representative | George Ross |
 | producer | Haila Stoddard |
@@ -274,6 +447,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Daniel Broun, Walter Neal |
+| Stage Manager | Malcolm Marmorstein |
 | assistant stage manager | Sherwood Goozee |
 | production stage manager | Daniel S Broun |
 | stage manager | Malcolm Marmorstein |
@@ -286,6 +461,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on works | James Thurber |
+| Men's Costumes | Ramsé Stevens |
+| Writer | James Thurber |
 | sketches | James Thurber |
 
 ## Box Office
@@ -306,7 +484,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

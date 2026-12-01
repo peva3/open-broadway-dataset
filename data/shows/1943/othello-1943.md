@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1943-10-19"
       end: "1944-07-01"
@@ -205,6 +205,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Bruce Fernald"
+      person_id: "13169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Venice; Gratiano"
+      performer: "Robert E Perry"
+      person_id: "94032"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -217,12 +231,32 @@ people:
       role: "composer (incidental music)"
       name: "Tom Bennett"
       person_id: "105295"
+    - department: "music"
+      role: "Conductor"
+      name: "Milan Hartz"
+      person_id: "79681"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Tom Bennett"
+      person_id: "105295"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Staging"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "scenic designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Lighting Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
@@ -232,12 +266,28 @@ people:
     - role: "associate producer"
       name: "John Haggott"
       person_id: "57634"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Associate Producer"
+      name: "John Haggott"
+      person_id: "57634"
   crew:
     - role: "assistant stage manager"
       name: "John Ireys"
       person_id: "57783"
+    - role: "Assistant Stage Manager"
+      name: "Rosalind Fradkin"
+      person_id: "pbp-rosalindfradkin"
+    - role: "Assistant Stage Manager"
+      name: "John Ireys"
+      person_id: "57783"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jay Brassfield"
+      person_id: "53248"
+      character: "Ensemble"
 box_office:
   source: null
   first_week: null
@@ -294,7 +344,7 @@ sources:
 
 # Othello
 
-*Revival play · opened 19 October 1943 at the Shubert Theatre (Broadway), New York*
+*Revival play · opened 19 October 1943 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -307,11 +357,12 @@ Othello has been one of Shakespeare's most popular plays, both among playgoers a
 | --- | --- |
 | Opened | 1943-10-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-07-01 |
 | Performances | 296 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -326,6 +377,7 @@ No pre-Broadway engagement recorded.
 | Brabantio | Averell Harris |
 | Cassio | James Monks |
 | Desdemona | Uta Hagen |
+| Duke of Venice; Gratiano | Robert E Perry |
 | Emilia | Margaret Webster |
 | Ensemble | Timothy Lynn Kearse |
 | Ensemble | Albert Hachmeister |
@@ -347,6 +399,7 @@ No pre-Broadway engagement recorded.
 | Second Senator | Graham Velsey |
 | Third Cypriot Soldier | Bruce Brighton |
 | Third Senator | John Ireys |
+| Unnamed role | Bruce Fernald |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -354,10 +407,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Jay Brassfield | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Milan Hartz |
+| Incidental Music | Tom Bennett |
 | composer (incidental music) | Tom Bennett |
 | conductor | Milan Hartz |
 
@@ -365,18 +426,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Robert Edmond Jones |
+| Scenic Design | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | June Greenwall |
+| Associate Producer | John Haggott |
+| Company Manager | John Yorke |
+| General Press Representative | Alfred H Tamarin |
+| Producer | The Theatre Guild |
 | associate press representative | June Greenwall |
 | associate producer | John Haggott |
 | company manager | John Yorke |
@@ -387,6 +456,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Ireys, Rosalind Fradkin |
 | assistant stage manager | John Ireys |
 
 ## Orchestra
@@ -397,6 +467,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |

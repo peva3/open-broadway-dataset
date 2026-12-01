@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-12-17"
   opening: "1963-12-19"
   closing: "1964-06-20"
 counts:
-  previews: null
+  previews: 3
   performances: 212
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1963-12-19"
       end: "1964-06-20"
@@ -135,12 +135,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sarah Washington"
+      performer: "Gertrude Jeannette"
+      person_id: "40269"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mike Harper; Victor Talsey"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Hart; Linda"
+      performer: "Beverly Penberthy"
+      person_id: "10954"
+      covers: null
+      start: null
+      end: null
+    - character: "Hildy Jones; Marge Weber"
+      performer: "Evelyn Russell"
+      person_id: "32996"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Director"
       name: "Gene Saks"
       person_id: "38031"
     - department: "design"
@@ -151,8 +180,26 @@ people:
       role: "scenic designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
   producers:
     - role: "producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
       name: "Philip Rose"
       person_id: "89832"
   crew:
@@ -162,8 +209,30 @@ people:
     - role: "production stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
+    - role: "Production Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Stage Manager"
+      name: "Joseph Bernard"
+      person_id: "59422"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Clifford Carpenter"
+      person_id: "19064"
+      character: "Bert Howell"
+    - role: "Replacement Performer"
+      name: "Jane Manning"
+      person_id: "pbp-janemanning"
+      character: "Jean Hart"
+    - role: "Replacement Performer"
+      name: "Alan Manson"
+      person_id: "1875"
+      character: "Nat Bentley"
+    - role: "Replacement Performer"
+      name: "Barry Nelson"
+      person_id: "90489"
+      character: "Nat Bentley"
 box_office:
   source: null
   first_week: null
@@ -193,11 +262,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -221,7 +287,7 @@ sources:
 
 # Nobody Loves an Albatross
 
-*Original play · opened 19 December 1963 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 19 December 1963 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -233,12 +299,13 @@ It was produced by Elliot Martin and Philip Rose, directed by Gene Saks, scenery
 | Field | Value |
 | --- | --- |
 | Opened | 1963-12-19 |
-| Previewed from | — |
+| Previewed from | 1963-12-17 |
+| Previews | 3 |
 | Closed | 1964-06-20 |
 | Performances | 212 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -262,6 +329,7 @@ No pre-Broadway engagement recorded.
 | Nat Bentley | Robert Preston |
 | Phil Matthews | Richard Mulligan |
 | Sarah Washington | Gertrude Jeanette |
+| Sarah Washington | Gertrude Jeannette |
 | Sean O'Loughlin | Jack Bittner |
 | Victor Talsey | Phil Leeds |
 
@@ -269,7 +337,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hildy Jones; Marge Weber | Evelyn Russell | Understudy/Swing |
+| Jean Hart; Linda | Beverly Penberthy | Understudy/Swing |
+| Mike Harper; Victor Talsey | Barnard Hughes | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bert Howell | Clifford Carpenter | Replacement Performer |
+| Jean Hart | Jane Manning | Replacement Performer |
+| Nat Bentley | Alan Manson | Replacement Performer |
+| Nat Bentley | Barry Nelson | Replacement Performer |
 
 ## Music
 
@@ -279,12 +360,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
 | director | Gene Saks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Florence Klotz |
 | scenic designer | Will Steven Armstrong |
 
@@ -292,6 +377,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
+| Producer | Elliot Martin, Philip Rose |
 | press representative | Seymour Krawitz |
 | producer | Philip Rose |
 
@@ -299,6 +386,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Leonard Auerbach |
+| Stage Manager | Joseph Bernard |
 | production stage manager | Leonard Auerbach |
 | stage manager | Joseph Bernard |
 
@@ -310,6 +399,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ronald Alexander |
 | playwright | Ronald Alexander |
 
 ## Box Office
@@ -330,8 +420,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -339,7 +427,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

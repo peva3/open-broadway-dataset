@@ -196,6 +196,7 @@ A Successful Calamity is a 1932 American pre-Code comedy film starring George Ar
 | --- | --- |
 | Opened | 1934-02-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -229,6 +230,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

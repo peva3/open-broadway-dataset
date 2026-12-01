@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-02-22"
-  closing: null
+  closing: "1927-08-01"
 counts:
   previews: null
   performances: 186
@@ -22,7 +22,7 @@ venues:
     - name: "Eltinge 42nd Street Theatre"
       city: "New York"
       start: "1927-02-22"
-      end: null
+      end: "1927-08-01"
       note: null
   pre_broadway:
     flagged: false
@@ -275,6 +275,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lieut. Tierney; Man"
+      performer: "Charles P Mather"
+      person_id: "16815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry; Officer"
+      performer: "Clifton Self"
+      person_id: "19135"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -283,8 +297,15 @@ people:
       role: "director (staging)"
       name: "AH Van Buren"
       person_id: "407"
+    - department: "direction"
+      role: "Staging"
+      name: "AH Van Buren"
+      person_id: "407"
   producers:
     - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+    - role: "Producer"
       name: "A H Woods"
       person_id: "211"
   crew: []
@@ -323,7 +344,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -353,12 +373,13 @@ sources:
 | --- | --- |
 | Opened | 1927-02-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-08-01 |
 | Performances | 186 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Eltinge 42nd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -378,11 +399,13 @@ No pre-Broadway engagement recorded.
 | Fluffy Girl | Marie Cole |
 | Frank Smiley | Gustav Yorke |
 | Henry | Clifton Self |
+| Henry; Officer | Clifton Self |
 | Hortense | Barbara Barondess |
 | Inspector McGuinness | Elwood F Bostwick |
 | Jimmy | Walter Powers |
 | Ken | Phillip M Sheridan |
 | Lieut. Tierney | Charles P Mather |
+| Lieut. Tierney; Man | Charles P Mather |
 | Manager of Club | William Boulias |
 | Marjorie Grey | Katharine Francis |
 | Milly | Carol Baldwin |
@@ -410,6 +433,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -418,6 +445,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | AH Van Buren |
 | director (staging) | AH Van Buren |
 
 ## Design
@@ -428,6 +456,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A H Woods |
 | producer | A H Woods |
 
 ## Stage Crew
@@ -442,6 +471,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John B Hymer, Samuel Shipman |
 | playwright | Samuel Shipman |
 
 ## Box Office
@@ -462,7 +492,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

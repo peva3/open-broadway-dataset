@@ -94,14 +94,25 @@ people:
       role: "director (staging)"
       name: "William A Brady"
       person_id: "110147"
+    - department: "direction"
+      role: "Staging"
+      name: "William A Brady"
+      person_id: "110147"
     - department: "design"
       role: "scenic designer"
+      name: "Robert Barnhart"
+      person_id: "93741"
+    - department: "design"
+      role: "Scenic Design"
       name: "Robert Barnhart"
       person_id: "93741"
   producers:
     - role: "producer (in association with)"
       name: "Leon M Lion"
       person_id: "66241"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
   crew: []
   orchestra: []
   replacements: []
@@ -175,6 +186,7 @@ While Parents Sleep is a comedy play by the British writer Anthony Kimmins, whic
 | --- | --- |
 | Opened | 1934-06-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -205,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,18 +229,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William A Brady |
 | director (staging) | William A Brady |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Robert Barnhart |
 | scenic designer | Robert Barnhart |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | William A Brady |
 | producer (in association with) | Leon M Lion |
 
 ## Stage Crew
@@ -239,6 +258,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Leon M Lion |
+| Writer | Anthony Kimmins |
 | playwright | Anthony Kimmins |
 
 ## Box Office

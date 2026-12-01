@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Billy Barnes"
+      performer: "Josephine Hull"
+      person_id: "60202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antoinette Martin"
+      performer: "Judith Parrish"
+      person_id: "60724"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,14 +122,25 @@ people:
       role: "director"
       name: "Lester Vail"
       person_id: "66875"
+    - department: "direction"
+      role: "Director"
+      name: "Lester Vail"
+      person_id: "66875"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -181,6 +206,7 @@ sources:
 | --- | --- |
 | Opened | 1941-11-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-12-27 |
 | Performances | 38 |
 | Intermissions | 0 |
@@ -196,8 +222,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Antoinette Martin | Judith Parrish |
 | Antoinette Martin | Judy Parrish |
 | Bertha Barnes | Edith King |
+| Billy Barnes | Josephine Hull |
 | Billy Barnes | Shelley Hull |
 | Carlotta Thatcher | Florence Eldridge |
 | Elliott Martin | Fredric March |
@@ -213,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,18 +253,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lester Vail |
 | director | Lester Vail |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -247,6 +282,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sophie Treadwell |
 | playwright | Sophie Treadwell |
 
 ## Box Office

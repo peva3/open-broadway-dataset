@@ -115,6 +115,10 @@ people:
       role: "director (staging)"
       name: "Albert Marre"
       person_id: "2158"
+    - department: "direction"
+      role: "Staging"
+      name: "Albert Marre"
+      person_id: "2158"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -123,6 +127,18 @@ people:
       role: "lighting designer"
       name: "Robert O'Hearn"
       person_id: "94613"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer (in association with)"
       name: "Felix Brentano"
@@ -130,11 +146,20 @@ people:
     - role: "producer"
       name: "Walter Fried"
       person_id: "109066"
+    - role: "Producer"
+      name: "Walter Fried"
+      person_id: "109066"
   crew:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
     - role: "stage manager"
+      name: "Richard Baldridge"
+      person_id: "92488"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
       name: "Richard Baldridge"
       person_id: "92488"
   orchestra: []
@@ -200,6 +225,7 @@ sources:
 | --- | --- |
 | Opened | 1955-01-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-02-05 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -233,6 +259,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -241,12 +271,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Albert Marre |
 | director (staging) | Albert Marre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Robert O'Hearn |
+| Scenic Design | Robert O'Hearn |
 | costume designer | Noel Taylor |
 | lighting designer | Robert O'Hearn |
 
@@ -254,6 +288,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Fried |
 | producer | Walter Fried |
 | producer (in association with) | Felix Brentano |
 
@@ -261,6 +296,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Richard Baldridge |
 | production stage manager | James Gelb |
 | stage manager | Richard Baldridge |
 
@@ -272,6 +309,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association with | Felix Brentano |
+| Writer | Bella Spewack, Sam Spewack |
 | playwright | Bella Spewack |
 
 ## Box Office

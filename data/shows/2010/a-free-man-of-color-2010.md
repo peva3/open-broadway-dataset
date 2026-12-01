@@ -13,13 +13,13 @@ dates:
   opening: "2010-11-18"
   closing: "2011-01-09"
 counts:
-  previews: null
-  performances: 0
+  previews: 29
+  performances: 61
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2010-11-18"
       end: "2011-01-09"
@@ -247,7 +247,239 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cupidon Murmur; Toussaint Louverture"
+      performer: "Mos Def"
+      person_id: "81965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tallyrand; Zeus-Marie Pincepousse"
+      performer: "Reg Rogers"
+      person_id: "91966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slave"
+      performer: "Yao Ababio"
+      person_id: "112233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Achille Creux; Mercure"
+      performer: "Peter Bartlett"
+      person_id: "89015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Monroe; Remy Dorilante"
+      performer: "Arnie Burton"
+      person_id: "6687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Sparks; Terpsichore; The Infanta"
+      performer: "Rosal Colon"
+      person_id: "95934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doña Polissena; Mme. Mandragola; Robert Livingston"
+      performer: "Veanne Cox"
+      person_id: "106769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meriwether Lewis"
+      performer: "Paul Dano"
+      person_id: "87536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calliope; Doña Athenee"
+      performer: "Sara Gettelfinger"
+      person_id: "98626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slave"
+      performer: "Derric Harris"
+      person_id: "23151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doña Smeralda; Josephine"
+      performer: "Justina Machado"
+      person_id: "61609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Toubib"
+      performer: "Joe Marcell"
+      person_id: "56403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General LeClerc; King Carlos Cuarto; Pythagore"
+      performer: "Nick Mennell"
+      person_id: "84692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leda; Melpomene; Mme. Dorilante"
+      performer: "Teyonah Parris"
+      person_id: "pbp-teyonahparris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slave"
+      performer: "Postell Pringle"
+      person_id: "90363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonathan Sparks; Major Walter Reed"
+      performer: "Brian Reddy"
+      person_id: "12936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Intendante Juan Ventura Morales; Napoleon Bonaparte"
+      performer: "Triney Sandoval"
+      person_id: "106173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georges Feydeau; LeClerc's Captain; Lord Harcourt"
+      performer: "Robert Stanton"
+      person_id: "94836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Euterpe; Lady Harcourt"
+      performer: "Wendy Rich Stetson"
+      person_id: "109708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slave"
+      performer: "Jerome Stigler"
+      person_id: "54850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slave"
+      performer: "Senfuab Stoney"
+      person_id: "pbp-senfuabstoney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alcibiade"
+      performer: "David Toney"
+      person_id: "22353"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jacques Cornet"
+      performer: "Howard W Overshown"
+      person_id: "47558"
+      covers: null
+      start: null
+      end: null
+    - character: "Cupidon Murmur"
+      performer: "Postell Pringle"
+      person_id: "90363"
+      covers: null
+      start: null
+      end: null
+    - character: "Margery Jolicoeur"
+      performer: "Teyonah Parris"
+      person_id: "pbp-teyonahparris"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Toubib"
+      performer: "David Toney"
+      person_id: "22353"
+      covers: null
+      start: null
+      end: null
+    - character: "Toussaint Louverture"
+      performer: "Esau Pritchett"
+      person_id: "31698"
+      covers: null
+      start: null
+      end: null
+    - character: "Intendante Juan Ventura Morales; Jonathan Sparks; Major Walter Reed; Napoleon Bonaparte; Remy Dorilante"
+      performer: "Kyle Fabel"
+      person_id: "64265"
+      covers: null
+      start: null
+      end: null
+    - character: "Doña Smeralda; Josephine"
+      performer: "Rosal Colon"
+      person_id: "95934"
+      covers: null
+      start: null
+      end: null
+    - character: "Alcibiade; Orphee"
+      performer: "Derric Harris"
+      person_id: "23151"
+      covers: null
+      start: null
+      end: null
+    - character: "Leda; Melpomene; Mme. Dorilante"
+      performer: "Ashley Bryant"
+      person_id: "7472"
+      covers: null
+      start: null
+      end: null
+    - character: "Calliope; Doña Athene; Euterpe; Lady Harcourt; Mrs. Sparks; Terpsichore; The Infanta"
+      performer: "Stephanie DiMaggio"
+      person_id: "101131"
+      covers: null
+      start: null
+      end: null
+    - character: "General LeClerc; Georges Feydeau; James Monroe; King Carlos Cuarto; LeClerc's Captain; Lord Harcourt; Meriwether Lewis; Pythagore"
+      performer: "David Graham Jones"
+      person_id: "21788"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Achille Creux; Mercure; Thomas Jefferson"
+      performer: "David Manis"
+      person_id: "22029"
+      covers: null
+      start: null
+      end: null
+    - character: "Doña Polissena; Mme. Mandragola; Robert Livingston"
+      performer: "Wendy Rich Stetson"
+      person_id: "109708"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -283,6 +515,42 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hope Clarke"
+      person_id: "47230"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Saheem Ali"
+      person_id: "97814"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
+    - department: "direction"
+      role: "The Public Theater Executive Director"
+      name: "Mara Manus"
+      person_id: "pbp-maramanus"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -331,7 +599,88 @@ people:
       role: "assistant scenic designer"
       name: "Todd Potter"
       person_id: "105247"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - department: "design"
+      role: "Projection Design"
+      name: "batwin + robin productions"
+      person_id: "pbp-batwinrobinproductions"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Cynthia Demand"
+      person_id: "20196"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Gaetane Bertol"
+      person_id: "pbp-gaetanebertol"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Ann Bartok"
+      person_id: "pbp-annbartok"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Christopher Vergara"
+      person_id: "18167"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Patricia Nichols"
+      person_id: "87071"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Dan Ozminkowski"
+      person_id: "20721"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Benjamin Furiga"
+      person_id: "9397"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Bridget O'Connor"
+      person_id: "12989"
+  producers:
+    - role: "The Public Theater Producer"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "stage manager"
       name: "Gwendolyn M Gilliam"
@@ -340,6 +689,15 @@ people:
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "assistant stage manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Gwendolyn M Gilliam"
+      person_id: "42443"
+    - role: "Assistant Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
   orchestra: []
@@ -432,10 +790,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -461,7 +817,7 @@ sources:
 
 # A Free Man Of Color
 
-*Original play · opened 18 November 2010 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 18 November 2010 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -473,11 +829,12 @@ A Free Man of Color is a play written by John Guare. The play is set in New Orle
 | --- | --- |
 | Opened | 2010-11-18 |
 | Previewed from | 2010-10-21 |
+| Previews | 29 |
 | Closed | 2011-01-09 |
-| Performances | unknown |
+| Performances | 61 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -489,34 +846,56 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alcibiade | David Emerson Toney |
+| Alcibiade | David Toney |
 | Calliope | Sara Gettelfinger |
+| Calliope; Doña Athenee | Sara Gettelfinger |
 | Count Achille Creux | Peter Bartlett |
+| Count Achille Creux; Mercure | Peter Bartlett |
+| Cupidon Murmur; Toussaint Louverture | Mos Def |
+| Doña Polissena; Mme. Mandragola; Robert Livingston | Veanne Cox |
 | Doña Smeralda | Justina Machado |
+| Doña Smeralda; Josephine | Justina Machado |
+| Dr. Toubib | Joe Marcell |
 | Dr. Toubib | Joseph Marcell |
 | Euterpe | Stephanie DiMaggio |
 | Euterpe | Wendy Rich Stetson |
+| Euterpe; Lady Harcourt | Wendy Rich Stetson |
+| General LeClerc; King Carlos Cuarto; Pythagore | Nick Mennell |
 | Georges Feydeau | Robert Stanton |
+| Georges Feydeau; LeClerc's Captain; Lord Harcourt | Robert Stanton |
 | Intendante Juan Ventura Morales | Triney Sandoval |
+| Intendante Juan Ventura Morales; Napoleon Bonaparte | Triney Sandoval |
 | Jacques Cornet | Howard W Overshown |
 | Jacques Cornet | Jeffrey Wright |
+| James Monroe; Remy Dorilante | Arnie Burton |
+| Jonathan Sparks; Major Walter Reed | Brian Reddy |
 | King Carlos Cuarto | Nick Mennell |
 | LeClerc's Captain | David Graham Jones |
+| Leda; Melpomene; Mme. Dorilante | Teyonah Parris |
 | Major Walter Reed | Brian Reddy |
 | Major Walter Reed | Kyle Fabel |
 | Margery Jolicoeur | Nicole Beharie |
 | Melpomene | Ashley Bryant |
 | Mercure | David Manis |
+| Meriwether Lewis | Paul Dano |
 | Meriwether Lewis | Paul F Dano |
 | Mme. Dorilante | Teyonnah Parris |
+| Mrs. Sparks; Terpsichore; The Infanta | Rosal Colon |
 | Orphee | Esau Pritchett |
 | Remy Dorilante | Arnie Burton |
 | Robert Livingston | Veanne Cox |
+| Slave | Yao Ababio |
+| Slave | Derric Harris |
+| Slave | Jerome Stigler |
+| Slave | Postell Pringle |
+| Slave | Senfuab Stoney |
 | Slave of New Orleans | Yao Ababio |
 | Slave of New Orleans | Derric Harris |
 | Slave of New Orleans | Jerome Stigler |
 | Slave of New Orleans | Postell Pringle |
 | Slave of New Orleans | Senfaub Stoney |
 | Tallyrand | Reg Rogers |
+| Tallyrand; Zeus-Marie Pincepousse | Reg Rogers |
 | The Infanta | Rosal Colon |
 | Thomas Jefferson | John McMartin |
 
@@ -524,7 +903,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alcibiade; Orphee | Derric Harris | Understudy/Swing |
+| Calliope; Doña Athene; Euterpe; Lady Harcourt; Mrs. Sparks; Terpsichore; The Infanta | Stephanie DiMaggio | Understudy/Swing |
+| Count Achille Creux; Mercure; Thomas Jefferson | David Manis | Understudy/Swing |
+| Cupidon Murmur | Postell Pringle | Understudy/Swing |
+| Doña Polissena; Mme. Mandragola; Robert Livingston | Wendy Rich Stetson | Understudy/Swing |
+| Doña Smeralda; Josephine | Rosal Colon | Understudy/Swing |
+| Dr. Toubib | David Toney | Understudy/Swing |
+| General LeClerc; Georges Feydeau; James Monroe; King Carlos Cuarto; LeClerc's Captain; Lord Harcourt; Meriwether Lewis; Pythagore | David Graham Jones | Understudy/Swing |
+| Intendante Juan Ventura Morales; Jonathan Sparks; Major Walter Reed; Napoleon Bonaparte; Remy Dorilante | Kyle Fabel | Understudy/Swing |
+| Jacques Cornet | Howard W Overshown | Understudy/Swing |
+| Leda; Melpomene; Mme. Dorilante | Ashley Bryant | Understudy/Swing |
+| Margery Jolicoeur | Teyonah Parris | Understudy/Swing |
+| Toussaint Louverture | Esau Pritchett | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -536,6 +933,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Saheem Ali |
+| Choreographer | Hope Clarke |
+| Director | George C Wolfe |
+| Fight Director | Thomas Schall |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Linda Mason Ross |
+| The Public Theater Executive Director | Mara Manus |
 | assistant director | Saheem Ali |
 | choreographer | Hope Clarke |
 | director | George C Wolfe |
@@ -548,6 +954,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Christopher Vergara |
+| Assistant Lighting Designer | Dan Ozminkowski, Patricia Nichols |
+| Assistant Set Designer | Ann Bartok, Christine Peters, Gaetane Bertol, TJ Greenway, Todd Potter |
+| Assistant Sound Designer | Benjamin Furiga, Bridget O'Connor |
+| Associate Set Designer | Richard Jaris |
+| Costume Design | Ann Hould Ward |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Make-Up Design | Cynthia Demand |
+| Projection Design | batwin + robin productions |
+| Sound Design | Scott Stauffer |
 | assistant costume designer | Christopher Vergara |
 | assistant lighting designer | Dan Ozminkowski |
 | assistant scenic designer | Todd Potter |
@@ -565,6 +982,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Daniel Hoyos |
+| Company Manager | Jessica Perlmeter Cochrane |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Amanda Kaus, Barbara Carroll |
+| Producer | Lincoln Center Theater |
+| The Public Theater Producer | George C Wolfe |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Daniel Hoyos |
 | associate general manager | Jessica Niebanck |
@@ -576,6 +1002,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kevin Bertolacci |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Gwendolyn M Gilliam |
 | assistant stage manager | Kevin Bertolacci |
 | production manager | Jeff Hamlin |
 | stage manager | Gwendolyn M Gilliam |
@@ -588,6 +1017,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Fight Captain | Howard W Overshown |
+| Original Music | Jeanine Tesori |
+| Originally Commissioned by | The Public Theater |
+| Photographer | T Charles Erickson |
+| Playwright | John Guare |
+| Set Design | David Rockwell |
 | dialect coach | Deborah Hecht |
 | original commissioner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | playwright | John Guare |
@@ -625,14 +1061,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

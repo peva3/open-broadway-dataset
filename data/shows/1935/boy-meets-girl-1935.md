@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-11-27"
-  closing: null
+  closing: "1937-06-19"
 counts:
   previews: null
   performances: 669
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1935-11-27"
-      end: null
+      end: "1937-06-19"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Friday"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hume Cronyn"
+      person_id: "47793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosetti"
+      performer: "Everett Sloane"
+      person_id: "33076"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,11 +192,22 @@ people:
       role: "director (staging)"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Arne Lundborg"
       person_id: "6682"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Arne Lundborg"
+      person_id: "6682"
+  producers:
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
   crew: []
   orchestra: []
   replacements: []
@@ -211,7 +243,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -237,7 +268,7 @@ sources:
 
 # Boy Meets Girl
 
-*Original play · opened 27 November 1935 at the Cort Theatre (Broadway), New York*
+*Original play · opened 27 November 1935 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -250,12 +281,13 @@ The set designs were by Arne Lundborg. The show was a critical and popular succe
 | --- | --- |
 | Opened | 1935-11-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-06-19 |
 | Performances | 669 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -275,14 +307,17 @@ No pre-Broadway engagement recorded.
 | Major Thompson | John Clarke |
 | Miss Crews | Lea Penman |
 | Mr. Friday | Beal |
+| Mr. Friday | Royal Beal |
 | Peggy | Peggy Hart |
 | Robert Law | Allyn Morgan Joslyn |
 | Rodney Bevan | James MacColl |
 | Rosetti | Everett H Sloane |
+| Rosetti | Everett Sloane |
 | Slade | Maurice Sommers |
 | Studio Nurse | Marjorie Lytell |
 | Studio Officer | George W Smith |
 | Susie | Joyce Arling |
+| Unnamed role | Hume Cronyn |
 | Young Man | Philip Faversham |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -290,6 +325,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -299,17 +338,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Arne Lundborg |
 | scenic designer | Arne Lundborg |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George Abbott |
 
 ## Stage Crew
 
@@ -323,6 +366,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bella Spewack, Sam Spewack |
 | playwright | Bella Spewack |
 
 ## Box Office
@@ -343,7 +387,6 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

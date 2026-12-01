@@ -199,14 +199,28 @@ people:
       role: "director (staging)"
       name: "Robert Ross"
       person_id: "94755"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Ross"
+      person_id: "94755"
     - department: "design"
       role: "scenic designer"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+    - department: "design"
+      role: "Scenic Design"
       name: "Nicholas Yellenti"
       person_id: "84631"
   producers:
     - role: "producer"
       name: "Harry R Irving"
       person_id: "44326"
+    - role: "Producer"
+      name: "Harry R Irving"
+      person_id: "44326"
+    - role: "Producer"
+      name: "Michael Dolan"
+      person_id: "78606"
   crew: []
   orchestra: []
   replacements: []
@@ -272,6 +286,7 @@ sources:
 | --- | --- |
 | Opened | 1939-11-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-11-25 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -317,6 +332,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -325,18 +344,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Ross |
 | director (staging) | Robert Ross |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Nicholas Yellenti |
 | scenic designer | Nicholas Yellenti |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry R Irving, Michael Dolan |
 | producer | Harry R Irving |
 
 ## Stage Crew
@@ -351,6 +373,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Caroline North, Earl Blackwell |
 | playwright | Caroline North |
 
 ## Box Office

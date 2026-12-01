@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-05-05"
-  closing: null
+  closing: "1933-05-31"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1933-05-05"
-      end: null
+      end: "1933-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Lobb"
+      performer: "Ashley Cooper"
+      person_id: "pbp-ashleycooper"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,11 +143,29 @@ people:
       role: "director (staging)"
       name: "D Frank Marcus"
       person_id: "20324"
+    - department: "direction"
+      role: "Staging"
+      name: "D Frank Marcus"
+      person_id: "20324"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Ward"
       person_id: "46750"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Walter Harvey"
+      person_id: "109099"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Ward"
+      person_id: "46750"
+  producers:
+    - role: "Producer"
+      name: "Leo A. Levy"
+      person_id: "pbp-leoalevy"
+    - role: "Producer"
+      name: "D Frank Marcus"
+      person_id: "20324"
   crew: []
   orchestra: []
   replacements: []
@@ -176,7 +201,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -214,12 +238,13 @@ It Happened Tomorrow is a 1944 American fantasy film directed by René Clair, st
 | --- | --- |
 | Opened | 1933-05-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-31 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -238,6 +263,7 @@ No pre-Broadway engagement recorded.
 | Mehitabel Leoni | Helen Raymond |
 | Moda Ramsbo | Ann Deighton |
 | Mr. Lobb | "i" Ashley Cooper |
+| Mr. Lobb | Ashley Cooper |
 | Ronald Ramsbo | France Bendtsen |
 | The Doctor's Assistant | Alfred Jenkin |
 | The Escaped Convict | Marjory Hays |
@@ -250,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,17 +288,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | D Frank Marcus |
 | director (staging) | D Frank Marcus |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Herbert Ward, Walter Harvey |
 | scenic designer | Herbert Ward |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | D Frank Marcus, Leo A. Levy |
 
 ## Stage Crew
 
@@ -282,6 +316,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | D Frank Marcus, Leo A. Levy |
 | playwright | D Frank Marcus |
 
 ## Box Office
@@ -307,7 +342,6 @@ Stevens does not die in the hotel lobby, and he and Sylvia celebrate their 50th 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

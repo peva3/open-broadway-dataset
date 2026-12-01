@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-03-25"
   opening: "1968-03-27"
   closing: "1968-04-20"
 counts:
-  previews: null
+  previews: 2
   performances: 29
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Chicken"
+      performer: "Don Barnett"
+      person_id: "23906"
+      covers: null
+      start: null
+      end: null
+    - character: "Myrtle"
+      performer: "Marilyn Chris"
+      person_id: "73818"
+      covers: null
+      start: null
+      end: null
+    - character: "Lot"
+      performer: "Michael Stoddard"
+      person_id: "79210"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Director"
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
@@ -88,6 +110,18 @@ people:
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -95,8 +129,17 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
   crew:
     - role: "production stage manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
   orchestra: []
@@ -145,11 +188,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -185,7 +225,8 @@ The Seven Descents of Myrtle is a play in seven scenes by Tennessee Williams. It
 | Field | Value |
 | --- | --- |
 | Opened | 1968-03-27 |
-| Previewed from | — |
+| Previewed from | 1968-03-25 |
+| Previews | 2 |
 | Closed | 1968-04-20 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -212,7 +253,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chicken | Don Barnett | Understudy/Swing |
+| Lot | Michael Stoddard | Understudy/Swing |
+| Myrtle | Marilyn Chris | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -222,12 +271,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Jane Greenwood |
 | lighting designer | Jo Mielziner |
 
@@ -235,6 +288,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Liff |
+| Press Representative | Harvey B Sabinson, Lee Solters, Robert Larkin |
+| Producer | David Merrick |
 | associate producer | Samuel Liff |
 | press representative | Lee Solters |
 | producer | David Merrick |
@@ -243,6 +299,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles Blackwell |
 | production stage manager | Charles Blackwell |
 
 ## Orchestra
@@ -253,6 +310,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 
 ## Box Office
@@ -280,14 +338,12 @@ Once he meets Myrtle, he gets some romantic designs of his own. In the end of th
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-04-08"
   opening: "1989-04-30"
   closing: "1989-05-28"
 counts:
-  previews: null
+  previews: 25
   performances: 33
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1989-04-30"
       end: "1989-05-28"
@@ -205,7 +205,57 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Reed Player"
+      performer: "David Hopkins"
+      person_id: "pbp-davidhopkins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Gottlieb; The Hassid"
+      performer: "Jerry Matz"
+      person_id: "54983"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hayyah; Ooma"
+      performer: "Julie Anne Eigenberg"
+      person_id: "61133"
+      covers: null
+      start: null
+      end: null
+    - character: "Srulik"
+      performer: "Jerry Matz"
+      person_id: "54983"
+      covers: null
+      start: null
+      end: null
+    - character: "Kittel"
+      performer: "Spike McClure"
+      person_id: "100701"
+      covers: null
+      start: null
+      end: null
+    - character: "Kruk"
+      performer: "David Rosenbaum"
+      person_id: "22212"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Gottlieb; The Hassid"
+      performer: "Ahvi Spindell"
+      person_id: "1413"
+      covers: null
+      start: null
+      end: null
+    - character: "Gens"
+      performer: "William Verderber"
+      person_id: "111642"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -221,6 +271,10 @@ people:
       role: "musical director"
       name: "William Schimmel"
       person_id: "111461"
+    - department: "music"
+      role: "Musical Director"
+      name: "William Schimmel"
+      person_id: "111461"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -229,6 +283,30 @@ people:
       role: "director"
       name: "Gedalia Besser"
       person_id: "37865"
+    - department: "direction"
+      role: "Director"
+      name: "Gedalia Besser"
+      person_id: "37865"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Nir Ben-Gal"
+      person_id: "pbp-nirbengal"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Liat Dror"
+      person_id: "pbp-liatdror"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Producing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "scenic designer"
       name: "Adrian Vaux"
@@ -249,10 +327,37 @@ people:
       role: "assistant scenic designer"
       name: "Sharon Sprague"
       person_id: "99550"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Adrian Vaux"
+      person_id: "1179"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edna Sobol"
+      person_id: "27553"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Sharon Sprague"
+      person_id: "99550"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Cynthia Boty"
+      person_id: "pbp-cynthiaboty"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Leslie McGovern"
+      person_id: "66732"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "A Robert Scott"
@@ -260,6 +365,12 @@ people:
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Stage Manager"
+      name: "A Robert Scott"
+      person_id: "319"
   orchestra: []
   replacements: []
 box_office:
@@ -306,11 +417,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -336,7 +444,7 @@ sources:
 
 # Ghetto
 
-*Original play · opened 30 April 1989 at the Circle in the Square (Broadway), New York*
+*Original play · opened 30 April 1989 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -348,12 +456,13 @@ It was performed in the Olivier Theatre at the Royal National Theatre, London, i
 | Field | Value |
 | --- | --- |
 | Opened | 1989-04-30 |
-| Previewed from | — |
+| Previewed from | 1989-04-08 |
+| Previews | 25 |
 | Closed | 1989-05-28 |
 | Performances | 33 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -368,6 +477,7 @@ No pre-Broadway engagement recorded.
 | A Woman | Julie Anne Eigenberg |
 | Accordian Player | William Swindler |
 | Dessler | William Verderber |
+| Dr. Gottlieb; The Hassid | Jerry Matz |
 | Elia Geivish | Jonathan Mann |
 | Gens | George Hearn |
 | German Soldier | Spike McClure |
@@ -382,6 +492,7 @@ No pre-Broadway engagement recorded.
 | Luba | Andrea Clark Libin |
 | Miriam | Julie Goell |
 | Ooma | Alma Cuervo |
+| Reed Player | David Hopkins |
 | Srulik | Avner Eisenberg |
 | The Dummy | Gordon Joseph Weiss |
 | The Hassid | Jerry Matz |
@@ -394,12 +505,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Gottlieb; The Hassid | Ahvi Spindell | Understudy/Swing |
+| Gens | William Verderber | Understudy/Swing |
+| Hayyah; Ooma | Julie Anne Eigenberg | Understudy/Swing |
+| Kittel | Spike McClure | Understudy/Swing |
+| Kruk | David Rosenbaum | Understudy/Swing |
+| Srulik | Jerry Matz | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | William Schimmel |
 | composer | Gary William Friedman |
 | lyricist | Jeremy Sams |
 | musical director | William Schimmel |
@@ -408,6 +531,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Gedalia Besser |
+| Fight Director | BH Barry |
+| Movement Director | Liat Dror, Nir Ben-Gal |
+| Producing Director | Paul Libin |
 | director | Gedalia Besser |
 | fight director | B H Barry |
 
@@ -415,6 +543,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Cynthia Boty, Leslie McGovern |
+| Assistant Scenic Design | Sharon Sprague |
+| Costume Design | Edna Sobol |
+| Lighting Design | Kevin Rigdon |
+| Scenic Design | Adrian Vaux |
 | assistant costume designer | Leslie McGovern |
 | assistant scenic designer | Sharon Sprague |
 | costume designer | Edna Sobol |
@@ -425,6 +558,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Associate Company Manager | Bill Schaeffer |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Susan Elrod |
+| Press Representative | Leo Stern |
+| Producer | Circle in the Square |
+| Senior Press Agent | Merle Debuskey |
 | advertising | The Golden Group |
 | associate company manager | William Schaeffer |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -437,6 +577,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Wm. Hare |
+| Stage Manager | A Robert Scott |
 | production stage manager | Hare |
 | stage manager | A Robert Scott |
 
@@ -448,6 +590,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangements of Authentic Ghetto Songs | William Schimmel |
+| English Lyrics | Jeremy Sams |
+| Fight Captain | William Verderber |
+| Translation Commissioned by and London Premiere | National Theatre |
+| Translator | David Lan |
+| Ventriloquism Coach | George Schindler |
+| Writer | Joshua Sobol |
 | adaptation | Jack Viertel |
 | bookwriter | Joshua Sobol |
 | fight captain | William Verderber |
@@ -478,15 +627,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

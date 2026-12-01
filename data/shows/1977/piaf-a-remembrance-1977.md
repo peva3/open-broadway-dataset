@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-02-01"
   opening: "1977-02-14"
   closing: "1977-03-06"
 counts:
-  previews: null
+  previews: 16
   performances: 24
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,80 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Edith Piaf"
+      performer: "Juliette Koka"
+      person_id: "61305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loulou Barrier"
+      performer: "Douglas Andros"
+      person_id: "25627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcel Cerdan"
+      performer: "Lou Bedford"
+      person_id: "68868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald Hampton; Young Doctor"
+      performer: "Donald Hampton"
+      person_id: "24260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Leplee"
+      performer: "Edmund Lyndeck"
+      person_id: "27326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theo Sarapo"
+      performer: "Gregory Salata"
+      person_id: "42007"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Marcel Cerdan; Theo Sarapo"
+      performer: "Donald Hampton"
+      person_id: "24260"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith Piaf"
+      performer: "Monique Leboeuf"
+      person_id: "pbp-moniqueleboeuf"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis Leplee; Loulou Barrier"
+      performer: "Owen Rachleff"
+      person_id: "pbp-owenrachleff"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Conductor"
+      name: "John Marino"
+      person_id: "pbp-johnmarino"
     - department: "direction"
       role: "director"
+      name: "Lee Rachman"
+      person_id: "65708"
+    - department: "direction"
+      role: "Director"
       name: "Lee Rachman"
       person_id: "65708"
     - department: "design"
@@ -88,12 +156,33 @@ people:
       role: "costume designer"
       name: "Robert Troie"
       person_id: "94907"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Troie"
+      person_id: "94907"
   producers:
     - role: "producer"
       name: "Eddie Vallone"
       person_id: "26826"
+    - role: "Producer"
+      name: "Michael Ross"
+      person_id: "79126"
+    - role: "Producer"
+      name: "Eddie Vallone"
+      person_id: "26826"
   crew:
     - role: "production stage manager"
+      name: "Robert Bruyr"
+      person_id: "93813"
+    - role: "Production Stage Manager"
       name: "Robert Bruyr"
       person_id: "93813"
   orchestra: []
@@ -127,12 +216,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -158,7 +244,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1977-02-14 |
-| Previewed from | — |
+| Previewed from | 1977-02-01 |
+| Previews | 16 |
 | Closed | 1977-03-06 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -174,33 +261,53 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Donald Hampton; Young Doctor | Donald Hampton |
+| Edith Piaf | Juliette Koka |
+| Louis Leplee | Edmund Lyndeck |
+| Loulou Barrier | Douglas Andros |
+| Marcel Cerdan | Lou Bedford |
 | Performer | Donald Hampton |
 | Performer | Douglas Andros |
 | Performer | Edmund Lyndeck |
 | Performer | Gregory Salata |
 | Performer | Juliette Koka |
 | Performer | Lou Bedford |
+| Theo Sarapo | Gregory Salata |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edith Piaf | Monique Leboeuf | Understudy/Swing |
+| Louis Leplee; Loulou Barrier | Owen Rachleff | Understudy/Swing |
+| Marcel Cerdan; Theo Sarapo | Donald Hampton | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Conductor | John Marino |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Rachman |
 | director | Lee Rachman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Troie |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Robert Troie |
 | scenic designer | Ralph Alswang |
 
@@ -208,12 +315,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | David Powers, Owen Levy |
+| Producer | Eddie Vallone, Michael Ross |
 | producer | Eddie Vallone |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Bruyr |
 | production stage manager | Robert Bruyr |
 
 ## Orchestra
@@ -224,6 +334,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Milli Janz |
+| Music Arrangements | John Marino |
+| Writer | David Cohen |
 | playwright | David Cohen |
 
 ## Box Office
@@ -244,8 +357,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -253,7 +364,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

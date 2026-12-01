@@ -317,6 +317,314 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ellen Lawrence"
+      performer: "Elaine Barry"
+      person_id: "28846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Connolly"
+      performer: "George C Lane"
+      person_id: "38462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosie Moore"
+      performer: "Maureen Cannon"
+      person_id: "77061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Matthews"
+      performer: "Wilbur Evans"
+      person_id: "109838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Morris"
+      performer: "Kay Griffith"
+      person_id: "pbp-kaygriffith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Child"
+      performer: "Mary Alice Evans"
+      person_id: "pbp-maryaliceevans"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Peggy Ann Nilsson"
+      person_id: "pbp-peggyannnilsson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Saul Bolasni"
+      person_id: "pbp-saulbolasni"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara Manning; Singing Girl"
+      performer: "Martha Burnett"
+      person_id: "75051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Page Boy"
+      performer: "Henri Capri"
+      person_id: "pbp-henricapri"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "James Caputo"
+      person_id: "pbp-jamescaputo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Jerome Cardinale"
+      person_id: "54785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Finch; Dancer"
+      performer: "Wally Coyle"
+      person_id: "108870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Leonard Daye"
+      person_id: "pbp-leonarddaye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Dubois"
+      person_id: "pbp-joandubois"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mildred Wincor; Singing Girl"
+      performer: "Lydia Fredericks"
+      person_id: "70294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Joan Gladding"
+      person_id: "pbp-joangladding"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bagpipe Player"
+      performer: "Isobel Glasgow"
+      person_id: "pbp-isobelglasgow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governess"
+      performer: "Louise Holden"
+      person_id: "69485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Lillian Horn"
+      person_id: "67420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Donna Hughes"
+      person_id: "pbp-donnahughes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Elyse Jahoda"
+      person_id: "pbp-elysejahoda"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Miriam Kornfield"
+      person_id: "pbp-miriamkornfield"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Child"
+      performer: "Janet Lally"
+      person_id: "52890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Child"
+      performer: "Joanne Lally"
+      person_id: "56130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Beatrice Lind"
+      person_id: "pbp-beatricelind"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Laborer; Singing Boy"
+      performer: "Bruce Lord"
+      person_id: "13208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bagpipe Player"
+      performer: "Thomas Lorimar"
+      person_id: "pbp-thomaslorimar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bagpipe Player"
+      performer: "Thomas Lorimer"
+      person_id: "pbp-thomaslorimer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Phil Lowry"
+      person_id: "pbp-phillowry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter; Singing Boy"
+      performer: "Harry Matlock"
+      person_id: "pbp-harrymatlock"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bagpipe Player"
+      performer: "James McFadden"
+      person_id: "51893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Daniel"
+      performer: "Daniel Nagrin"
+      person_id: "21019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Organ Grinder; Singing Boy"
+      performer: "William Nuss"
+      person_id: "111251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Sidney Paul"
+      person_id: "pbp-sidneypaul"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Headwaiter; William Dutton"
+      performer: "John Quigg"
+      person_id: "58373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Kenneth Renner"
+      person_id: "63427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Hazel Roy"
+      person_id: "44804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Rudy Rudisill"
+      person_id: "96825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Claire Saunders"
+      person_id: "pbp-clairesaunders"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "William Sydenstricker"
+      person_id: "111565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gregor Taksa"
+      person_id: "pbp-gregortaksa"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Organ Grinder; Singing Boy"
+      performer: "Charles Wood"
+      person_id: "17176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Bob Woodward"
+      person_id: "pbp-bobwoodward"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -333,16 +641,54 @@ people:
       role: "musical director"
       name: "Max Meth"
       person_id: "77372"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director (staging)"
       name: "John Kennedy"
       person_id: "57874"
+    - department: "direction"
+      role: "Director"
+      name: "John Kennedy"
+      person_id: "57874"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Helen Tamiris"
+      person_id: "45632"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+  producers:
+    - role: "Producer"
+      name: "Michael Todd"
+      person_id: "79229"
+  crew:
+    - role: "Stage Manager"
+      name: "Sammy Lambert"
+      person_id: "98280"
   orchestra: []
   replacements: []
 box_office:
@@ -380,7 +726,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -418,6 +763,7 @@ He falls in love with the daughter of one of the Boss’ ward heelers, who marri
 | --- | --- |
 | Opened | 1945-01-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-04-13 |
 | Performances | 504 |
 | Intermissions | 1 |
@@ -434,42 +780,86 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Laborer | Bruce Lord |
+| A Laborer; Singing Boy | Bruce Lord |
 | Andrew Munroe | Robert Field |
 | Arthur Finch | Wally Coyle |
+| Arthur Finch; Dancer | Wally Coyle |
+| Bagpipe Player | James McFadden |
+| Bagpipe Player | Isobel Glasgow |
+| Bagpipe Player | Thomas Lorimar |
+| Bagpipe Player | Thomas Lorimer |
 | Bessie O'Cahane | Betty Bruce |
 | Butler | Herman Glazer |
+| Clara Manning; Singing Girl | Martha Burnett |
 | Dancer | Wana Allison |
 | Dancer | Bolasni |
 | Dancer | Evelyn Shaw |
 | Dancer | George Bockman |
 | Dancer | Gloria Stevens |
+| Dancer | Hazel Roy |
 | Dancer | Margaret Gibson |
 | Dancer | Natalie Wynn |
 | Dancer | Payne Converse |
 | Dancer | Rebecca Lee |
 | Dancer | Ruth Lowe |
+| Dancer | Gregor Taksa |
+| Dancer | Joan Dubois |
+| Dancer | Miriam Kornfield |
+| Dancer | Peggy Ann Nilsson |
+| Dancer | Saul Bolasni |
+| Dancer; Daniel | Daniel Nagrin |
+| Dancer; Page Boy | Henri Capri |
 | Daniel | Daniel Nagrin |
 | Danny O'Cahane | Walter Burke |
+| Ellen Lawrence | Elaine Barry |
+| Fanny Morris | Kay Griffith |
 | First Child | Ann Hermann |
+| Fourth Child | Mary Alice Evans |
 | George Jones | Guy Standing Jr. |
+| Governess | Louise Holden |
 | Headwaiter | John Quigg |
+| Headwaiter; William Dutton | John Quigg |
 | James Fisk, Jr. | Watson White |
 | Joe Stewart | Fred Barry |
+| John Matthews | Wilbur Evans |
 | Lotta Stevens | Delma Byron |
 | Mayor A. Oakey Hall | Rowan Tudor |
 | Mildred Wincor | Lydia Fredericks |
+| Mildred Wincor; Singing Girl | Lydia Fredericks |
 | Newsboy | Teddy Casey |
 | Newsboy | Kenneth Casey |
 | Organ Grinder | William Nuss |
+| Organ Grinder; Singing Boy | William Nuss |
+| Organ Grinder; Singing Boy | Charles Wood |
 | Performer | Wilbur Evans |
 | Performer | Elaine Barry |
 | Performer | Maureen Cannon |
 | Peter Sweeney | Harry Meehan |
+| Porter; Singing Boy | Harry Matlock |
+| Richard Connolly | George C Lane |
+| Rosie Moore | Maureen Cannon |
+| Second Child | Joanne Lally |
 | Singing Boy | Stanley Turner |
+| Singing Boy | William Sydenstricker |
 | Singing Boy | Charles Wood |
+| Singing Boy | Jerome Cardinale |
+| Singing Boy | Kenneth Renner |
+| Singing Boy | Rudy Rudisill |
+| Singing Boy | Bob Woodward |
+| Singing Boy | James Caputo |
+| Singing Boy | Leonard Daye |
+| Singing Boy | Phil Lowry |
+| Singing Boy | Sidney Paul |
+| Singing Girl | Lillian Horn |
 | Singing Girl | Martha Burnett |
 | Singing Girl | Mildred Jocelyn |
 | Singing Girl | Rose Marie Patane |
+| Singing Girl | Beatrice Lind |
+| Singing Girl | Claire Saunders |
+| Singing Girl | Donna Hughes |
+| Singing Girl | Elyse Jahoda |
+| Singing Girl | Joan Gladding |
+| Third Child | Janet Lally |
 | Thomas Nast | Maurice Burke |
 | Timothy Moore | Charles Irwin |
 | Vincent Peters | Paul Reed |
@@ -481,10 +871,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Don Walker |
+| Musical Director | Max Meth |
 | lyricist | Dorothy Fields |
 | musical director | Max Meth |
 | orchestrator | Don Walker |
@@ -493,21 +889,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Helen Tamiris |
+| Director | John Kennedy |
 | director (staging) | John Kennedy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps, Grace Houston |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | James Colligan |
+| Press Representative | Mary March, Mort Nathanson |
+| Producer | Michael Todd |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Sammy Lambert |
 
 ## Orchestra
 
@@ -517,6 +924,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dorothy Fields, Herbert Fields |
+| Lyrics | Dorothy Fields |
+| Music | Sigmund Romberg |
 | bookwriter | Herbert Fields |
 
 ## Box Office
@@ -540,7 +950,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

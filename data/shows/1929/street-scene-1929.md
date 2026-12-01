@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-01-10"
-  closing: null
+  closing: "1930-05-24"
 counts:
   previews: null
   performances: 601
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1929-01-10"
-      end: null
+      end: "1930-05-24"
       note: null
   pre_broadway:
     flagged: false
@@ -380,7 +380,83 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Alice Simpson; Passer-By"
+      performer: "Emily Hamill"
+      person_id: "30717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bobby Jordan"
+      person_id: "12298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "College Girl; Nursemaid"
+      performer: "Astrid Alwynn"
+      person_id: "7516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ice Man; Interne; Passer-By"
+      performer: "Samuel S Bonnell"
+      person_id: "98412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apartment Hunter; Passer-By"
+      performer: "Otto Frederick"
+      person_id: "86346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Letter Carrier; Passer-By"
+      performer: "Herbert Lindholm"
+      person_id: "46656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Furniture Mover; Passer-By"
+      performer: "Ed A McHugh"
+      person_id: "26518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passer-By; Policeman"
+      performer: "Carl C Milter"
+      person_id: "14237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambulance Driver; Passer-By; Policeman"
+      performer: "Anthony Pawley"
+      person_id: "6234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milkman; Passer-By"
+      performer: "Ralph Willard"
+      person_id: "91228"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Samuel Kaplan"
+      performer: "Sam Levene"
+      person_id: "98139"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -388,14 +464,25 @@ people:
       role: "director (staging)"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "direction"
+      role: "Staging"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "William A. Brady, Ltd."
+      person_id: "pbp-williamabradyltd"
   crew:
     - role: "assistant stage manager"
       name: "Emily Hamill"
@@ -406,6 +493,21 @@ people:
     - role: "house manager"
       name: "William A Brady"
       person_id: "110147"
+    - role: "Stage Manager"
+      name: "Glenn Coulter"
+      person_id: "40959"
+    - role: "Assistant Stage Manager"
+      name: "Samuel S Bonnell"
+      person_id: "98412"
+    - role: "Assistant Stage Manager"
+      name: "John Crump"
+      person_id: "57193"
+    - role: "Assistant Stage Manager"
+      name: "Edward Downes"
+      person_id: "27823"
+    - role: "Assistant Stage Manager"
+      name: "Emily Hamill"
+      person_id: "30717"
   orchestra: []
   replacements: []
 box_office:
@@ -437,12 +539,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -478,12 +577,13 @@ Street Scene is a 1929 American play by Elmer Rice. It opened January 10, 1929, 
 | --- | --- |
 | Opened | 1929-01-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-05-24 |
 | Performances | 601 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -496,12 +596,16 @@ No pre-Broadway engagement recorded.
 | Abraham Kaplan | Leo Bulgakov |
 | Agnes Cushing | Jane Corcoran |
 | Alice Simpson | Emily Hamill |
+| Alice Simpson; Passer-By | Emily Hamill |
+| Ambulance Driver; Passer-By; Policeman | Anthony Pawley |
 | Anna Moran | Mary Servoss |
 | Apartment Hunter | Francis F Golden |
+| Apartment Hunter; Passer-By | Otto Frederick |
 | Carl Olsen | John M Qualen |
 | Charlie Hildebrand | Alexander Lewis |
 | College Girl | Astrid Alwynn |
 | College Girl | Rose Lerner |
+| College Girl; Nursemaid | Astrid Alwynn |
 | Daniel Buchanan | Conway Washburne |
 | Dick McGann | Joseph Lee |
 | Dr. John Wilson | John Crump |
@@ -510,15 +614,19 @@ No pre-Broadway engagement recorded.
 | Frank Moran | Robert Kelly |
 | Fred Cullen | Jean Sidney |
 | Furniture Mover | Ed A McHugh |
+| Furniture Mover; Passer-By | Ed A McHugh |
 | George Jones | T H Manning |
 | Greta Fiorentino | Eleanor Wesselhoeft |
 | Harry Easter | Glenn Coulter |
+| Ice Man; Interne; Passer-By | Samuel S Bonnell |
 | Interne | Samuel S Bonnell |
 | Laura Hildebrand | Frederica Going |
 | Letter Carrier | Herbert Lindholm |
+| Letter Carrier; Passer-By | Herbert Lindholm |
 | Mae Jones | Millicent Green |
 | Marshall James Henry | Ellsworth Jones |
 | Mary Hildebrand | Eileen Smith |
+| Milkman; Passer-By | Ralph Willard |
 | Music Pupil | Mary Emerson |
 | Nursemaid | Nelly Neil |
 | Officer Harry Murphy | Edward Downes |
@@ -534,6 +642,7 @@ No pre-Broadway engagement recorded.
 | Passer-By | Robert Mack |
 | Passer-By | Benn Trivers |
 | Passer-By | Ruth Randolph |
+| Passer-By; Policeman | Carl C Milter |
 | Performer | Edward Pawley |
 | Policeman | Carl C Milter |
 | Policeman | John Kelly |
@@ -541,6 +650,7 @@ No pre-Broadway engagement recorded.
 | Samuel Kaplan | Horace Braham |
 | Shirley Kaplan | Anna Kostant |
 | Steve Sankey | Joseph Baird |
+| Unnamed role | Bobby Jordan |
 | Vincent Jones | Matt McHugh |
 | Willie Moran | Russell Griffin |
 
@@ -548,7 +658,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Samuel Kaplan | Sam Levene | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -558,24 +674,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elmer Rice |
 | director (staging) | Elmer Rice |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | William A. Brady, Ltd. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edward Downes, Emily Hamill, John Crump, Samuel S Bonnell |
+| Stage Manager | Glenn Coulter |
 | assistant stage manager | Emily Hamill |
 | house manager | William A Brady |
 | stage manager | Glenn Coulter |
@@ -588,6 +709,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Rice |
 | playwright | Elmer Rice |
 | theatre owner / operator | Inc. Brady Enterprises |
 
@@ -609,9 +731,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -619,7 +739,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

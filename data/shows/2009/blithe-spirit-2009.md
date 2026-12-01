@@ -13,13 +13,13 @@ dates:
   opening: "2009-03-15"
   closing: "2009-07-19"
 counts:
-  previews: null
-  performances: 0
+  previews: 20
+  performances: 145
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "2009-03-15"
       end: "2009-07-19"
@@ -100,7 +100,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Charles; Doctor Bradman"
+      performer: "Mark Capri"
+      person_id: "74598"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith; Elvira; Ruth"
+      performer: "Elizabeth Norment"
+      person_id: "29697"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Arcati; Mrs. Bradman"
+      performer: "Sandra Shipley"
+      person_id: "98513"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +130,14 @@ people:
       role: "director"
       name: "Michael Blakemore"
       person_id: "78471"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Kim Weild"
+      person_id: "63830"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -148,10 +174,117 @@ people:
       role: "scenic designer"
       name: "Peter J Davison"
       person_id: "89239"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Jason Hayes"
+      person_id: "53128"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Megan Henninger"
+      person_id: "77960"
   producers:
     - role: "producer"
       name: "Steve Traxler"
       person_id: "101604"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Steve Traxler"
+      person_id: "101604"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Bat-Barry Productions"
+      person_id: "pbp-batbarryproductions"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "Michael Filerman"
+      person_id: "78660"
+    - role: "Producer"
+      name: "Jeffrey Finn"
+      person_id: "54293"
+    - role: "Producer"
+      name: "Arlene Scanlan"
+      person_id: "pbp-arlenescanlan"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "JK Productions"
+      person_id: "pbp-jkproductions"
+    - role: "Producer"
+      name: "Kathleen K Johnson"
+      person_id: "62494"
+    - role: "Producer"
+      name: "Patty Ann McKinnon"
+      person_id: "pbp-pattyannmckinnon"
+    - role: "Producer"
+      name: "Judith Resnick"
+      person_id: "60725"
+    - role: "Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Alan D. Marks"
+      person_id: "pbp-alandmarks"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Barbara &amp; Buddy Freitag"
+      person_id: "pbp-barbaraampbuddyfreitag"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -160,6 +293,15 @@ people:
       name: "Steven Zweigbaum"
       person_id: "101734"
     - role: "stage manager"
+      name: "Àra Marx"
+      person_id: "112673"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
       name: "Àra Marx"
       person_id: "112673"
   orchestra: []
@@ -327,10 +469,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -357,7 +497,7 @@ sources:
 
 # Blithe Spirit
 
-*Revival play · opened 15 March 2009 at the Shubert Theatre (Broadway), New York*
+*Revival play · opened 15 March 2009 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -370,11 +510,12 @@ The play was first seen in the West End in 1941 and ran for 1,997 performances, 
 | --- | --- |
 | Opened | 2009-03-15 |
 | Previewed from | 2009-02-26 |
+| Previews | 20 |
 | Closed | 2009-07-19 |
-| Performances | unknown |
+| Performances | 145 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -400,7 +541,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles; Doctor Bradman | Mark Capri | Understudy/Swing |
+| Edith; Elvira; Ruth | Elizabeth Norment | Understudy/Swing |
+| Madame Arcati; Mrs. Bradman | Sandra Shipley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -410,6 +559,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Kim Weild |
+| Director | Michael Blakemore |
 | associate director | Kim Weild |
 | director | Michael Blakemore |
 
@@ -417,6 +568,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Peter Hoerburger |
+| Assistant Sound Designer | Megan Henninger |
+| Associate Costume Designer | MaryAnn D Smith |
+| Associate Lighting Designer | Caroline Chao |
+| Associate Scenic Designer | Ted LeFevre |
+| Costume Design | Martin Pakledinaz |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Brian MacDevitt |
+| Makeup Design | Jason Hayes |
+| Scenic Design | Peter J Davison |
+| Sound Design | Peter Fitzgerald |
 | assistant sound designer | Megan Henninger |
 | associate costume designer | MaryAnn D Smith |
 | associate lighting designer | Caroline Chao |
@@ -431,6 +593,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | John E Gendron |
+| Casting | Telsey + Company |
+| Company Manager | Bruce Klinger |
+| General Manager | RichardsCliman Inc |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Shane Marshall Brown |
+| Producer | Alan D. Marks, Arlene Scanlan, Barbara &amp; Buddy Freitag, Bat-Barry Productions, Broadway+Across+America, JK Productions, Jamie deRoy, Jeffrey Finn, Jeffrey Richards, Jerry Frankel, Judith Resnick, Kathleen K Johnson, Ken Davenport, Michael Filerman, Patty Ann McKinnon, Ronald Frankel, Scott M. Delman, Steve Traxler, Terry Schnuck, Wendy Federman, Zev Buffman |
 | advertising | Inc. Serino Coyne |
 | associate general manager | John Gendron |
 | casting | Telsey + Company |
@@ -445,6 +615,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Àra Marx |
 | production manager | Aurora Productions |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Àra Marx |
@@ -457,6 +630,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management Assistant | Cesar Hawas |
+| General Management Associate | Jeromy Smith |
+| Playwright | Noel Coward |
+| Production Photographer | Robert J Saferstein |
+| Production Supervisor | Steven Zweigbaum |
+| Psychic Consultant | Paula Roberts |
 | playwright | Noel Coward |
 | production photographer | Robert J Saferstein |
 | psychic consultant | Paula Roberts |
@@ -502,12 +681,9 @@ Ruth's ghost immediately comes back for revenge on Elvira, and though Charles ca
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

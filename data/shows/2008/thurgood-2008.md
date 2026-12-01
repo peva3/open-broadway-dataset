@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-04-12"
   opening: "2008-04-30"
   closing: "2008-08-17"
 counts:
-  previews: null
+  previews: 19
   performances: 126
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2008-04-30"
       end: "2008-08-17"
@@ -49,6 +49,14 @@ people:
       role: "director"
       name: "Leonard Foglia"
       person_id: "66372"
+    - department: "direction"
+      role: "Director"
+      name: "Leonard Foglia"
+      person_id: "66372"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Cat Williams"
+      person_id: "15292"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -89,6 +97,46 @@ people:
       role: "associate scenic designer"
       name: "Warren Karp"
       person_id: "109519"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ryan Rumery"
+      person_id: "97556"
+    - department: "design"
+      role: "Projection Design"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael Barczys"
+      person_id: "78444"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Christina Bullard"
+      person_id: "17856"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Shawn E Boyle"
+      person_id: "99586"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -99,6 +147,51 @@ people:
     - role: "producer (in association with)"
       name: "Ostar Productions"
       person_id: "86294"
+    - role: "Producer"
+      name: "Vernon Jordan"
+      person_id: "pbp-vernonjordan"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Bill Rollnick"
+      person_id: "11256"
+    - role: "Producer"
+      name: "Nancy Ellison Rollnick"
+      person_id: "pbp-nancyellisonrollnick"
+    - role: "Producer"
+      name: "Matt Murphy"
+      person_id: "76615"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Lawrence Horowitz"
+      person_id: "pbp-lawrencehorowitz"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Max OnStage"
+      person_id: "77379"
+    - role: "Producer"
+      name: "James D'Orta"
+      person_id: "pbp-jamesdorta"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Amy Nederlander"
+      person_id: "pbp-amynederlander"
   crew:
     - role: "stage manager"
       name: "Bernita Robinson"
@@ -109,6 +202,15 @@ people:
     - role: "production stage manager"
       name: "Marti McIntosh"
       person_id: "75194"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Marti McIntosh"
+      person_id: "75194"
+    - role: "Stage Manager"
+      name: "Bernita Robinson"
+      person_id: "9805"
   orchestra: []
   replacements: []
 box_office:
@@ -252,7 +354,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -280,7 +381,7 @@ sources:
 
 # Thurgood
 
-*Original play · opened 30 April 2008 at the Booth Theatre (Broadway), New York*
+*Original play · opened 30 April 2008 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -291,12 +392,13 @@ Thurgood is a one-man play depicting the life and career of Thurgood Marshall. W
 | Field | Value |
 | --- | --- |
 | Opened | 2008-04-30 |
-| Previewed from | — |
+| Previewed from | 2008-04-12 |
+| Previews | 19 |
 | Closed | 2008-08-17 |
 | Performances | 126 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -315,6 +417,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -323,6 +429,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Cat Williams |
+| Director | Leonard Foglia |
 | assistant director | Cat Williams |
 | director | Leonard Foglia |
 
@@ -330,6 +438,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Christina Bullard |
+| Assistant Projection Design | Shawn E Boyle |
+| Associate Lighting Design | Michael Barczys |
+| Associate Scenic Design | Warren Karp |
+| Associate Sound Design | Christopher Cronin |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Brian Nason |
+| Projection Design | Elaine J McCarthy |
+| Scenic Design | Allen Moyer |
+| Sound Design | Ryan Rumery |
 | assistant costume designer | Christina Bullard |
 | assistant lighting designer | Michael Barczys |
 | assistant projection designer | Shawn E Boyle |
@@ -345,6 +463,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Dwayne Mann |
+| General Manager | Alan Wasser, Allan Williams |
+| General Press Representative | Fifteen Minutes Public Relations |
+| Marketing | Type A Marketing |
+| Press Representative | Clifton Guterman, Cory Martin, Pete Sanders |
+| Producer | Amy Nederlander, Bill Rollnick, Daryl Roth, Debra Black, Eric Falkenstein, JAM Theatricals, James D'Orta, Jamie deRoy, Lawrence Horowitz, Matt Murphy, Max OnStage, Nancy Ellison Rollnick, Roy Furman, The Shubert Organization, Vernon Jordan |
 | advertising | Barbara Eliran |
 | company manager | Dwayne Mann |
 | general manager | Allan Williams |
@@ -356,6 +481,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Marti McIntosh |
+| Stage Manager | Bernita Robinson |
 | production manager | Juniper Street Productions |
 | production stage manager | Marti McIntosh |
 | stage manager | Bernita Robinson |
@@ -368,6 +496,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Suzanne Celeste Brown |
+| Playwright | George Stevens Jr. |
+| Produced in Association with | Ostar Productions |
+| Produced in Association with/Originating Theatre | Westport Country Playhouse |
+| Technical Supervision | Juniper Street Productions |
 | dialect coach | Suzanne Celeste Brown |
 | playwright | George Stevens Jr. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -409,7 +542,6 @@ The one-man play follows Marshall from his childhood in Baltimore to his work as
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.

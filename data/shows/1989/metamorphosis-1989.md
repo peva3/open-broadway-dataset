@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-03-02"
   opening: "1989-03-06"
   closing: "1989-07-01"
 counts:
-  previews: null
+  previews: 5
   performances: 96
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Musician"
+      performer: "Louis Oddo"
+      person_id: "69214"
+      covers: null
+      start: null
+      end: null
+    - character: "The Lodger"
+      performer: "Mitch Kreindel"
+      person_id: "81170"
+      covers: null
+      start: null
+      end: null
+    - character: "Chief Clerk; Mr. Samsa"
+      performer: "T J Meyers"
+      person_id: "102806"
+      covers: null
+      start: null
+      end: null
+    - character: "Greta; Mrs. Samsa"
+      performer: "Joanna Peled"
+      person_id: "56099"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Larry Spivack"
+      person_id: "64804"
+    - department: "music"
+      role: "Musical Director"
       name: "Larry Spivack"
       person_id: "64804"
     - department: "direction"
@@ -109,6 +137,14 @@ people:
       role: "director"
       name: "Steven Berkoff"
       person_id: "101622"
+    - department: "direction"
+      role: "Director"
+      name: "Steven Berkoff"
+      person_id: "101622"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - department: "design"
       role: "costume designer"
       name: "Jacques Schmidt"
@@ -117,8 +153,22 @@ people:
       role: "hair designer"
       name: "Michael Kriston"
       person_id: "78864"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jacques Schmidt"
+      person_id: "51039"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michael Kriston"
+      person_id: "78864"
   producers:
     - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Lars Schmidt"
+      person_id: "pbp-larsschmidt"
+    - role: "Producer"
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
@@ -128,6 +178,12 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Stage Manager"
+      name: "Brian Meister"
+      person_id: "12913"
   orchestra: []
   replacements: []
 box_office:
@@ -254,11 +310,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -288,7 +341,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1989-03-06 |
-| Previewed from | — |
+| Previewed from | 1989-03-02 |
+| Previews | 5 |
 | Closed | 1989-07-01 |
 | Performances | 96 |
 | Intermissions | 0 |
@@ -318,18 +372,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chief Clerk; Mr. Samsa | T J Meyers | Understudy/Swing |
+| Greta; Mrs. Samsa | Joanna Peled | Understudy/Swing |
+| Musician | Louis Oddo | Understudy/Swing |
+| The Lodger | Mitch Kreindel | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Larry Spivack |
 | musical director | Larry Spivack |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Steven Berkoff |
+| Technical Director | Jeremiah J Harris |
 | director | Steven Berkoff |
 | technical director | Jeremiah Harris |
 
@@ -337,6 +403,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jacques Schmidt |
+| Hair Design | Michael Kriston |
 | costume designer | Jacques Schmidt |
 | hair designer | Michael Kriston |
 
@@ -344,6 +412,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Press Representative | David Roggensack |
+| Casting | Pat McCorkle |
+| Company Manager | Michael Lonergan |
+| General Manager | Ralph Roseman |
+| General Press Representative | David Powers |
+| Producer | Lars Schmidt, Roger L Stevens |
 | advertising | Inc. Serino Coyne |
 | associate press representative | David Roggensack |
 | casting | Pat McCorkle |
@@ -356,6 +431,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Patrick Horrigan |
+| Stage Manager | Brian Meister |
 | production stage manager | Patrick Horrigan |
 | stage manager | Brian Meister |
 
@@ -367,6 +444,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted | Steven Berkoff |
+| Costume Supervisor | Susan O'Donnell |
+| From a story by | Franz Kafka |
+| Lighting Supervisor | Brian Nason |
+| Originally Produced by Duke Drama at | Duke University |
+| Photographer | Martha Swope |
+| Scenic Supervisor | Duke Durfee |
+| Sound Consultant | Peter Fitzgerald |
+| Vocal Coach | Robert Neff Williams |
 | lighting supervisor | Brian Nason |
 | playwright | Steven Berkoff |
 | production photographer | Martha Swope |
@@ -412,14 +498,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

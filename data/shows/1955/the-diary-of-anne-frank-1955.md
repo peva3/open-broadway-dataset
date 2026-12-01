@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1955-10-05"
       end: "1957-06-22"
@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Dina Doronne"
+      person_id: "pbp-dinadoronne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Van Daan"
+      performer: "Peter Levin"
+      person_id: "89296"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -112,6 +126,10 @@ people:
       role: "assistant to the director"
       name: "Kip Good"
       person_id: "63896"
+    - department: "direction"
+      role: "Director"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -132,8 +150,23 @@ people:
       role: "sound designer"
       name: "Saki Oura"
       person_id: "97827"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leland Watson"
+      person_id: "65897"
+    - department: "design"
+      role: "Sound Design"
+      name: "Saki Oura"
+      person_id: "97827"
   producers:
     - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
@@ -146,8 +179,53 @@ people:
     - role: "production stage manager"
       name: "William Hammerstein"
       person_id: "110796"
+    - role: "Production Stage Manager"
+      name: "William Hammerstein"
+      person_id: "110796"
+    - role: "Stage Manager"
+      name: "Walter Neal"
+      person_id: "109225"
+    - role: "Production Manager"
+      name: "Hal Gerson"
+      person_id: "42889"
+    - role: "Stage Manager"
+      name: "Clifford Cothren"
+      person_id: "19065"
+    - role: "Assistant Stage Manager"
+      name: "George Brenlin"
+      person_id: "38419"
+    - role: "Assistant Stage Manager"
+      name: "Morton Lichter"
+      person_id: "pbp-mortonlichter"
+    - role: "Assistant Stage Manager"
+      name: "Richard Striker"
+      person_id: "pbp-richardstriker"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Judith Doty"
+      person_id: "60685"
+      character: "Margot Frank"
+    - role: "Replacement Performer"
+      name: "Linda Seff"
+      person_id: "67821"
+      character: "Margot Frank"
+    - role: "Replacement Performer"
+      name: "Hale Gabrielson"
+      person_id: "42958"
+      character: "Miep Gies"
+    - role: "Replacement Performer"
+      name: "Lilia Skala"
+      person_id: "67231"
+      character: "Mrs. Frank"
+    - role: "Replacement Performer"
+      name: "Margalo Gillmore"
+      person_id: "72266"
+      character: "Mrs. Van Daan"
+    - role: "Replacement Performer"
+      name: "Arnold Margolin"
+      person_id: "pbp-arnoldmargolin"
+      character: "Peter Van Daan"
 box_office:
   source: null
   first_week: null
@@ -307,7 +385,7 @@ sources:
 
 # The Diary of Anne Frank
 
-*Original play · opened 05 October 1955 at the Cort Theatre (Broadway), New York*
+*Original play · opened 05 October 1955 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -319,11 +397,12 @@ The Diary of Anne Frank is a stage adaptation of the posthumously published 1947
 | --- | --- |
 | Opened | 1955-10-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-06-22 |
 | Performances | 717 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -344,12 +423,25 @@ No pre-Broadway engagement recorded.
 | Mrs. Van Daan | Dennie Moore |
 | Otto Frank | Joseph Schildkraut |
 | Peter Van Daan | David Levin |
+| Peter Van Daan | Peter Levin |
+| Unnamed role | Dina Doronne |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Margot Frank | Judith Doty | Replacement Performer |
+| Margot Frank | Linda Seff | Replacement Performer |
+| Miep Gies | Hale Gabrielson | Replacement Performer |
+| Mrs. Frank | Lilia Skala | Replacement Performer |
+| Mrs. Van Daan | Margalo Gillmore | Replacement Performer |
+| Peter Van Daan | Arnold Margolin | Replacement Performer |
 
 ## Music
 
@@ -359,6 +451,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Garson Kanin |
 | assistant to the director | Kip Good |
 | director | Garson Kanin |
 
@@ -366,6 +459,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Leland Watson |
+| Sound Design | Saki Oura |
 | costume designer | Helene Pons |
 | lighting designer | Leland Watson |
 | make-up consultant for mr. schildkraut | Eddie Senz |
@@ -376,6 +472,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Gerald O'Connell |
+| General Manager | Max Allentuck |
+| Press Representative | James D Proctor, Merle Debuskey |
+| Producer | Kermit Bloomgarden |
 | assistant press representative | Shelly Secunda |
 | company manager | Gerald O'Connell |
 | general manager | Max Allentuck |
@@ -386,6 +486,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | George Brenlin, Morton Lichter, Richard Striker |
+| Production Manager | Hal Gerson |
+| Production Stage Manager | William Hammerstein |
+| Stage Manager | Clifford Cothren, Walter Neal |
 | production manager | Hal Gerson |
 | production stage manager | William Hammerstein |
 | stage manager | Walter Neal |
@@ -398,6 +502,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramatized | Albert Hackett, Frances Goodrich |
+| Dramaturg | Anne Gordon |
+| Production Designed | Boris Aronson |
 | assistant to mr. aronson | Lisa Jalowetz |
 | playwright | Albert Hackett |
 | source material | Anne Frank |

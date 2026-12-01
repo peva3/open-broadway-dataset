@@ -234,6 +234,14 @@ people:
       role: "director (staging)"
       name: "Joseph Kramm"
       person_id: "59738"
+    - department: "direction"
+      role: "Staging"
+      name: "Joseph Kramm"
+      person_id: "59738"
+    - department: "direction"
+      role: "Staging"
+      name: "José Ferrer"
+      person_id: "60417"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -242,15 +250,36 @@ people:
       role: "lighting designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "production stage manager"
       name: "Buford Armitage"
       person_id: "13456"
     - role: "stage manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Production Stage Manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
   orchestra: []
@@ -323,6 +352,7 @@ The Shrike is a play written by American dramatist Joseph Kramm. The play won th
 | --- | --- |
 | Opened | 1953-11-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-12-06 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -373,6 +403,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -381,12 +415,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Joseph Kramm, José Ferrer |
 | director (staging) | Joseph Kramm |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Emeline Roche |
 | lighting designer | Howard Bay |
 
@@ -394,12 +432,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Buford Armitage |
+| Stage Manager | Herman Shapiro |
 | production stage manager | Buford Armitage |
 | stage manager | Herman Shapiro |
 
@@ -411,6 +452,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| In charge of the production | Jean Dalrymple |
+| Writer | Joseph Kramm |
 | playwright | Joseph Kramm |
 
 ## Box Office

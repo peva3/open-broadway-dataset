@@ -7,22 +7,22 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1988-06-19"
-  closing: null
+  closing: "1988-06-27"
 counts:
   previews: null
-  performances: 0
+  performances: 3
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1988-06-19"
-      end: null
+      end: "1988-06-27"
       note: null
   pre_broadway:
     flagged: false
@@ -40,11 +40,22 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Producing Director"
+      name: "Paul Libin"
+      person_id: "87782"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew: []
   orchestra: []
   replacements: []
@@ -81,7 +92,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -103,7 +113,7 @@ sources:
 
 # An Evening With Robert Klein
 
-*Original production · opened 19 June 1988 at the Circle in the Square (Broadway), New York*
+*Original production · opened 19 June 1988 at the Circle in the Square Theatre, New York*
 
 ## Run
 
@@ -111,12 +121,13 @@ sources:
 | --- | --- |
 | Opened | 1988-06-19 |
 | Previewed from | — |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 1988-06-27 |
+| Performances | 3 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Circle in the Square Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -134,13 +145,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Artistic Director | Theodore Mann |
+| Producing Director | Paul Libin |
 
 ## Design
 
@@ -150,6 +168,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Circle in the Square |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -164,6 +183,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert Klein |
 | playwright | Robert Klein |
 
 ## Box Office
@@ -184,7 +204,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

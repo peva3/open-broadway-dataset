@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1966-12-20"
-  closing: null
+  closing: "1966-12-31"
 counts:
   previews: null
   performances: 11
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1966-12-20"
-      end: null
+      end: "1966-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mother [Alternate]"
+      performer: "Esther Benson"
+      person_id: "31832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walt Whitman [Alternate]"
+      performer: "Dan Bly"
+      person_id: "20601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Woman [Alternate]"
+      performer: "Olivia Cole"
+      person_id: "86013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Walt [Alternate]"
+      performer: "Clayton Corzatte"
+      person_id: "18929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Woman [Alternate]"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Woman [Alternate]"
+      performer: "Rosemary Harris"
+      person_id: "96280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,6 +171,14 @@ people:
       role: "director"
       name: "Ellis Rabb"
       person_id: "30110"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Director"
+      name: "Hal George"
+      person_id: "42888"
     - department: "design"
       role: "lighting designer"
       name: "Gilbert V. Hemsley Jr."
@@ -134,8 +191,23 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer"
+      name: "APA Phoenix Repertory Company"
+      person_id: "450"
+    - role: "Producer"
       name: "APA Phoenix Repertory Company"
       person_id: "450"
   crew: []
@@ -174,7 +246,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -196,7 +267,7 @@ sources:
 
 # We, Comrades Three
 
-*Production · opened 20 December 1966 at the Lyceum Theatre (Broadway), New York*
+*Production · opened 20 December 1966 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -204,12 +275,13 @@ sources:
 | --- | --- |
 | Opened | 1966-12-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1966-12-31 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -221,22 +293,33 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Mother | Esther Benson |
 | Mother | "i" Helen Hayes |
+| Mother | Helen Hayes |
+| Mother [Alternate] | Esther Benson |
 | Walt | Sydney Walker |
 | Walt | Alan Fudge |
 | Walt Whitman | Will Geer |
 | Walt Whitman | Dan Bly |
+| Walt Whitman [Alternate] | Dan Bly |
 | Young Walt | Clayton Corzatte |
 | Young Walt | Marco St John |
+| Young Walt [Alternate] | Clayton Corzatte |
 | Young Woman | Jennifer Harmon |
 | Young Woman | Olivia Cole |
 | Young Woman | Patricia Conolly |
 | Young Woman | Rosemary Harris |
+| Young Woman [Alternate] | Jennifer Harmon |
+| Young Woman [Alternate] | Olivia Cole |
+| Young Woman [Alternate] | Rosemary Harris |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -246,12 +329,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ellis Rabb, Hal George |
 | director | Ellis Rabb |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | Gilbert V. Hemsley Jr. |
+| Scenic Design | James Tilton |
 | costume designer | Nancy Potts |
 | lighting designer | Gilbert V. Hemsley Jr. |
 | scenic designer | James Tilton |
@@ -260,6 +347,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | APA Phoenix Repertory Company |
 | producer | APA Phoenix Repertory Company |
 
 ## Stage Crew
@@ -274,6 +362,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From works by | Walt Whitman |
+| Writer | Richard Baldridge |
 | playwright | Richard Baldridge |
 
 ## Box Office
@@ -294,7 +384,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

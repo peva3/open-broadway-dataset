@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-03-09"
   opening: "1963-03-11"
   closing: "1963-06-29"
 counts:
-  previews: null
+  previews: 1
   performances: 97
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1963-03-11"
       end: "1963-06-29"
@@ -121,12 +121,54 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Collin Wilcox"
+      person_id: "19378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rip Torn"
+      person_id: "93428"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nina Leeds"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Amos Evans"
+      performer: "Sally Alex"
+      person_id: "97877"
+      covers: null
+      start: null
+      end: null
+    - character: "Gordon Evans"
+      performer: "Donald Moreland"
+      person_id: "24337"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Marsden; Edmund Darrell; Sam Evans"
+      performer: "James Noble"
+      person_id: "51975"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Director"
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
@@ -141,10 +183,33 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Miss Page's Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Actors Studio"
+      person_id: "103662"
   crew:
     - role: "stage manager"
       name: "D S Wilson"
@@ -155,6 +220,15 @@ people:
     - role: "production stage manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "Production Stage Manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+    - role: "Stage Manager"
+      name: "D S Wilson"
+      person_id: "20369"
+    - role: "Assistant Stage Manager"
+      name: "Donald Moreland"
+      person_id: "24337"
   orchestra: []
   replacements: []
 box_office:
@@ -201,11 +275,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -230,7 +301,7 @@ sources:
 
 # Strange Interlude
 
-*Revival play · opened 11 March 1963 at the Hudson Theatre (Broadway), New York*
+*Revival play · opened 11 March 1963 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -244,12 +315,13 @@ paternity – were controversial in the 1920s. It was censored or banned in many
 | Field | Value |
 | --- | --- |
 | Opened | 1963-03-11 |
-| Previewed from | — |
+| Previewed from | 1963-03-09 |
+| Previews | 1 |
 | Closed | 1963-06-29 |
 | Performances | 97 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -273,12 +345,23 @@ No pre-Broadway engagement recorded.
 | Professor Henry Leeds | Franchot Tone |
 | Sam Evans | James Noble |
 | Sam Evans | Pat Hingle |
+| Unnamed role | Collin Wilcox |
+| Unnamed role | Rip Torn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles Marsden; Edmund Darrell; Sam Evans | James Noble | Understudy/Swing |
+| Gordon Evans | Donald Moreland | Understudy/Swing |
+| Mrs. Amos Evans | Sally Alex | Understudy/Swing |
+| Nina Leeds | Nancy Marchand | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -288,12 +371,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Hair Design | Ronald Demann |
+| Lighting Design | David Hays |
+| Miss Page's Costume Design | Theoni V Aldredge |
+| Scenic Design | David Hays |
 | costume designer | Noel Taylor |
 | hair designer | Ronald De Mann |
 | lighting designer | David Hays |
@@ -302,6 +391,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| General Manager | Robert Alex Baron |
+| General Press Representative | Howard Atlee |
+| Press Representative | Michael Sean O'Shea, Ruth Cage |
+| Producer | The Actors Studio |
 | advertising | Fred Golden |
 | general manager | Robert Alex Baron |
 | general press representative | Howard Atlee |
@@ -312,6 +406,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donald Moreland |
+| Production Stage Manager | Richard Blofson |
+| Stage Manager | D S Wilson |
 | assistant stage manager | Donald Moreland |
 | production stage manager | Richard Blofson |
 | stage manager | D S Wilson |
@@ -324,6 +421,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Circle in the Square |
+| Speech Consultant | Dr. Simon R. Mitchneck |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 | production assistant to mr. hays | Keith Cuerden |
 | speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -354,14 +454,12 @@ The meaning of the title is suggested by the aging Nina in a speech near the end
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

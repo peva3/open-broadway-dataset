@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-05-30"
-  closing: null
+  closing: "1932-09-17"
 counts:
   previews: null
   performances: 128
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1932-05-30"
-      end: null
+      end: "1932-09-17"
       note: null
   pre_broadway:
     flagged: false
@@ -129,8 +129,15 @@ people:
       role: "director (staging)"
       name: "Frank Craven"
       person_id: "35336"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Craven"
+      person_id: "35336"
   producers:
     - role: "producer"
+      name: "Sigourney Thayer"
+      person_id: "100232"
+    - role: "Producer"
       name: "Sigourney Thayer"
       person_id: "100232"
   crew: []
@@ -169,7 +176,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -191,7 +197,7 @@ sources:
 
 # Bridal Wise
 
-*Original play · opened 30 May 1932 at the Cort Theatre (Broadway), New York*
+*Original play · opened 30 May 1932 at the Cort Theatre, New York*
 
 ## Run
 
@@ -199,12 +205,13 @@ sources:
 | --- | --- |
 | Opened | 1932-05-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-09-17 |
 | Performances | 128 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Craven |
 | director (staging) | Frank Craven |
 
 ## Design
@@ -252,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sigourney Thayer |
 | producer | Sigourney Thayer |
 
 ## Stage Crew
@@ -266,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Albert Hackett, Frances Goodrich |
 | playwright | Albert Hackett |
 
 ## Box Office
@@ -286,7 +300,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

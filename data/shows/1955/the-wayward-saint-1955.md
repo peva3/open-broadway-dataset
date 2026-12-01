@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1955-02-17"
       end: "1955-03-06"
@@ -115,14 +115,34 @@ people:
       role: "composer (incidental music)"
       name: "Sylvan Levin"
       person_id: "102596"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Sylvan Levin"
+      person_id: "102596"
     - department: "direction"
       role: "director (staging)"
+      name: "John Gerstad"
+      person_id: "57545"
+    - department: "direction"
+      role: "Staging"
       name: "John Gerstad"
       person_id: "57545"
     - department: "design"
       role: "lighting designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Audré"
+      person_id: "pbp-audre"
   producers:
     - role: "producer (in association with)"
       name: "Elliott Nugent"
@@ -130,11 +150,23 @@ people:
     - role: "producer"
       name: "John Byram"
       person_id: "57008"
+    - role: "Producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Producer"
+      name: "John Byram"
+      person_id: "57008"
   crew:
     - role: "general stage manager"
       name: "Charles Durand"
       person_id: "16204"
     - role: "stage manager"
+      name: "Murray Queen"
+      person_id: "83056"
+    - role: "General Stage Manager"
+      name: "Charles Durand"
+      person_id: "16204"
+    - role: "Stage Manager"
       name: "Murray Queen"
       person_id: "83056"
   orchestra: []
@@ -192,7 +224,7 @@ sources:
 
 # The Wayward Saint
 
-*Original play · opened 17 February 1955 at the Cort Theatre (Broadway), New York*
+*Original play · opened 17 February 1955 at the Cort Theatre, New York*
 
 ## Run
 
@@ -200,11 +232,12 @@ sources:
 | --- | --- |
 | Opened | 1955-02-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-03-06 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -233,28 +266,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Sylvan Levin |
 | composer (incidental music) | Sylvan Levin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | John Gerstad |
 | director (staging) | John Gerstad |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Audré |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | lighting designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Fred Golden |
+| Associate Press Representative | David Powers |
+| General Manager | Richard E French |
+| Press Representative | Marian Byram, Phyllis Perlman |
+| Producer | Courtney Burr, John Byram |
 | advertising representative | Fred Golden |
 | associate press representative | David Powers |
 | general manager | Richard E French |
@@ -266,6 +313,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Charles Durand |
+| Stage Manager | Murray Queen |
 | general stage manager | Charles Durand |
 | stage manager | Murray Queen |
 
@@ -277,6 +326,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramatic Pantomime | Betty Luster |
+| Produced In Association with | Elliott Nugent |
+| Production Supervisor | Elliott Nugent |
+| Writer | Paul Vincent Carroll |
 | playwright | Paul Vincent Carroll |
 | production assistant | Nella Hinton |
 

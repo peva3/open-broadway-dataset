@@ -142,12 +142,58 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mr. Mendelsohn; Mr. Scarborough"
+      performer: "Joseph Boland"
+      person_id: "59432"
+      covers: null
+      start: null
+      end: null
+    - character: "Thompson Bates"
+      performer: "Drummond Erskine"
+      person_id: "25852"
+      covers: null
+      start: null
+      end: null
+    - character: "Lon Keiler; Robie Sellers; Warren Holly"
+      performer: "Peter Gumeny"
+      person_id: "89195"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend Furze"
+      performer: "James Knight"
+      person_id: "51759"
+      covers: null
+      start: null
+      end: null
+    - character: "Dora"
+      performer: "Eulabelle Moore"
+      person_id: "32524"
+      covers: null
+      start: null
+      end: null
+    - character: "David Adams"
+      performer: "Ellis Rabb"
+      person_id: "30110"
+      covers: null
+      start: null
+      end: null
+    - character: "Jolly Rivers"
+      performer: "Cicely Tyson"
+      person_id: "18256"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Alex Segal"
+      person_id: "2546"
+    - department: "direction"
+      role: "Director"
       name: "Alex Segal"
       person_id: "2546"
     - department: "design"
@@ -162,8 +208,26 @@ people:
       role: "scenic designer"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gene Coffin"
+      person_id: "37914"
+    - department: "design"
+      role: "Sound Design"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
   producers:
     - role: "producer"
+      name: "Arthur Loew"
+      person_id: "7153"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
       name: "Arthur Loew"
       person_id: "7153"
   crew:
@@ -171,6 +235,12 @@ people:
       name: "Karl Nielsen"
       person_id: "61921"
     - role: "assistant stage manager"
+      name: "Peter Gumeny"
+      person_id: "89195"
+    - role: "Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Assistant Stage Manager"
       name: "Peter Gumeny"
       person_id: "89195"
   orchestra: []
@@ -204,12 +274,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -236,6 +304,7 @@ sources:
 | --- | --- |
 | Opened | 1959-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-12-12 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -272,7 +341,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| David Adams | Ellis Rabb | Understudy/Swing |
+| Dora | Eulabelle Moore | Understudy/Swing |
+| Jolly Rivers | Cicely Tyson | Understudy/Swing |
+| Lon Keiler; Robie Sellers; Warren Holly | Peter Gumeny | Understudy/Swing |
+| Mr. Mendelsohn; Mr. Scarborough | Joseph Boland | Understudy/Swing |
+| Reverend Furze | James Knight | Understudy/Swing |
+| Thompson Bates | Drummond Erskine | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,12 +363,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alex Segal |
 | director | Alex Segal |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Gene Coffin |
+| Scenic Design | George Jenkins |
+| Sound Design | Masque Sound Engineering Company |
 | costume designer | Gene Coffin |
 | scenic designer | George Jenkins |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -296,6 +381,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Ruth Frankenstein |
+| Company Manager | Arthur Waxman |
+| General Manager | Peter Davis |
+| General Press Representative | Nat N Dorfman |
+| Press Associate | Frank Perry, Marshall Young, Philip Langner, Warren Caro |
+| Press Representative | Dick Weaver |
+| Producer | Arthur Loew, The Theatre Guild |
 | casting | Ruth Frankenstein |
 | company manager | Arthur Waxman |
 | general manager | Peter Davis |
@@ -308,6 +400,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter Gumeny |
+| Stage Manager | Karl Nielsen |
 | assistant stage manager | Peter Gumeny |
 | stage manager | Karl Nielsen |
 
@@ -319,6 +413,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Adam\'s Way" | Lonnie Coleman |
+| Writer | Lonnie Coleman |
 | assistant to mr. coffin | Joe Codari |
 | assistant to mr. jenkins | William Wallace Bellin |
 | playwright | Lonnie Coleman |
@@ -343,7 +439,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -351,7 +446,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

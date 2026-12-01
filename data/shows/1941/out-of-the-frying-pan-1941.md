@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Coburn"
+      performer: "Harry Antrim"
+      person_id: "43722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Henry Lascoe"
+      person_id: "46228"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,13 +136,30 @@ people:
       role: "director (staging)"
       name: "Alexander Kirkland"
       person_id: "2649"
+    - department: "direction"
+      role: "Staging"
+      name: "Alexander Kirkland"
+      person_id: "2649"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
+  producers:
+    - role: "Producer"
+      name: "Alexander Kirkland"
+      person_id: "2649"
+    - role: "Producer"
+      name: "William Deering"
+      person_id: "pbp-williamdeering"
   crew:
     - role: "stage manager"
+      name: "Neylon Harris"
+      person_id: "84508"
+    - role: "Stage Manager"
       name: "Neylon Harris"
       person_id: "84508"
   orchestra: []
@@ -194,6 +225,7 @@ sources:
 | --- | --- |
 | Opened | 1941-02-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-05-10 |
 | Performances | 104 |
 | Intermissions | 0 |
@@ -215,18 +247,24 @@ No pre-Broadway engagement recorded.
 | Kate Ault | Nancy Douglass |
 | Mac | Arthur Holland |
 | Marge Benson | Louise Snyder |
+| Mr. Coburn | Harry Antrim |
 | Mr. Coburn | Henry Antrim |
 | Mr. Kenny | Reynolds Evans |
 | Mrs. Garnet | Mabel Paige |
 | Muriel Foster | Florence MacMichael |
 | Norman Reese | Alfred Drake |
 | Tony Dennison | Sellwyn Myers |
+| Unnamed role | Henry Lascoe |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -236,18 +274,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alexander Kirkland |
 | director (staging) | Alexander Kirkland |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Chandos Sweet |
+| Press | Zac Freedman |
+| Producer | Alexander Kirkland, William Deering |
 | company manager | Chandos Sweet |
 | press representative | Zac Freedman |
 
@@ -255,6 +298,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Neylon Harris |
 | stage manager | Neylon Harris |
 
 ## Orchestra
@@ -265,6 +309,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Francis Swann |
 | playwright | Francis Swann |
 
 ## Box Office

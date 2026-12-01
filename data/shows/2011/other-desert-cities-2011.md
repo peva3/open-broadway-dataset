@@ -13,13 +13,13 @@ dates:
   opening: "2011-11-03"
   closing: "2012-06-17"
 counts:
-  previews: null
-  performances: 0
+  previews: 25
+  performances: 261
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2011-11-03"
       end: "2012-06-17"
@@ -93,7 +93,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lauren Klein"
+      person_id: "65077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Marvel"
+      person_id: "29670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Justin Kirk"
+      person_id: "61576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matthew Risch\\"
+      person_id: "76761"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Polly Wyeth; Silda Grauman"
+      performer: "Lauren Klein"
+      person_id: "65077"
+      covers: null
+      start: null
+      end: null
+    - character: "Lyman Wyeth"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
+    - character: "Brooke Wyeth"
+      performer: "Liz Wisan"
+      person_id: "68147"
+      covers: null
+      start: null
+      end: null
+    - character: "Trip Wyeth"
+      performer: "Matthew Risch\\"
+      person_id: "76761"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -121,6 +173,30 @@ people:
       role: "lct director of marketing"
       name: "Linda Mason Ross"
       person_id: "67793"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Managing Director"
+      name: "Adam Siegel"
+      person_id: "824"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "LCT Executive Director of Development & Planning"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -161,6 +237,42 @@ people:
       role: "assistant sound designer"
       name: "brandon wolcott"
       person_id: "112665"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -168,6 +280,12 @@ people:
     - role: "producer (in association with)"
       name: "Bob Boyett"
       person_id: "11941"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "production stage manager"
       name: "James FitzSimmons"
@@ -178,8 +296,36 @@ people:
     - role: "assistant stage manager"
       name: "Jenn McNeil"
       person_id: "54413"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Assistant Stage Manager"
+      name: "Jenn McNeil"
+      person_id: "54413"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Karen Walsh"
+      person_id: "61852"
+      character: "Brooke Wyeth"
+    - role: "Replacement Performer"
+      name: "Jennifer Harmon"
+      person_id: "54538"
+      character: "Polly Wyeth; Silda Grauman"
+    - role: "Replacement Performer"
+      name: "Jed Orlemann"
+      person_id: "54130"
+      character: "Trip Wyeth"
+    - role: "Replacement Performer"
+      name: "Robbie Collier Sublett"
+      person_id: "pbp-robbiecolliersublett"
+      character: "Trip Wyeth"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-10-16"
@@ -463,10 +609,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -493,7 +637,7 @@ sources:
 
 # Other Desert Cities
 
-*Original play · opened 03 November 2011 at the Booth Theatre (Broadway), New York*
+*Original play · opened 03 November 2011 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -505,11 +649,12 @@ Other Desert Cities is a play by Jon Robin Baitz. The play premiered Off-Broadwa
 | --- | --- |
 | Opened | 2011-11-03 |
 | Previewed from | 2011-10-12 |
+| Previews | 25 |
 | Closed | 2012-06-17 |
-| Performances | unknown |
+| Performances | 261 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -529,12 +674,30 @@ No pre-Broadway engagement recorded.
 | Silda Grauman | Lauren Klein |
 | Trip Wyeth | Thomas Sadoski |
 | Tripp Wyeth | Matthew Risch\ |
+| Unnamed role | Elizabeth Marvel |
+| Unnamed role | Justin Kirk |
+| Unnamed role | Lauren Klein |
+| Unnamed role | Matthew Risch\ |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brooke Wyeth | Liz Wisan | Understudy/Swing |
+| Lyman Wyeth | Jack Davidson | Understudy/Swing |
+| Polly Wyeth; Silda Grauman | Lauren Klein | Understudy/Swing |
+| Trip Wyeth | Matthew Risch\ | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brooke Wyeth | Karen Walsh | Replacement Performer |
+| Polly Wyeth; Silda Grauman | Jennifer Harmon | Replacement Performer |
+| Trip Wyeth | Jed Orlemann | Replacement Performer |
+| Trip Wyeth | Robbie Collier Sublett | Replacement Performer |
 
 ## Music
 
@@ -546,6 +709,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Mantello |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Marketing | Linda Mason Ross |
+| LCT Executive Director of Development & Planning | Hattie K Jutagir |
+| LCT Managing Director | Adam Siegel |
 | director | Joe Mantello |
 | lct director of casting | Daniel Swee |
 | lct director of development and planning | Hattie K Jutagir |
@@ -556,6 +725,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Anthony Pearson |
+| Assistant Set Designer | Kacie Hultgren |
+| Associate Costume Designer | Jacob A Climer |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | David Zinn |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Jill Bc Du Boff |
 | assistant lighting designer | Anthony Pearson |
 | assistant scenic designer | Kacie Hultgren |
 | assistant sound designer | brandon wolcott |
@@ -571,6 +749,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Matthew Markoff |
+| LCT Associate General Manager | Meghan Lantzy |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Jessica Niebanck |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Amanda Kaus, Barbara Carroll |
+| Producer | Lincoln Center Theater |
 | advertising | Inc. Serino Coyne |
 | company manager | Matthew Markoff |
 | general press representative | Philip Rinaldi |
@@ -582,6 +768,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jenn McNeil |
+| LCT Associate Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | James FitzSimmons |
 | assistant stage manager | Jenn McNeil |
 | production manager | Jeff Hamlin |
 | production stage manager | James FitzSimmons |
@@ -594,6 +784,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | Justin Ellington |
+| Photographer | Joan Marcus |
+| Playwright | Jon Robin Baitz |
+| Produced in Association with | Bob Boyett |
+| Rachel Griffiths is appearing with the permission of | Actors' Equity Association |
+| Set Design | John Lee Beatty |
+| Technical Supervision | Patrick Merryman, William Nagle |
 | playwright | Jon Robin Baitz |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -645,12 +842,9 @@ An epilogue reveals Brooke at her memoir's publishing, years after Polly and Lym
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

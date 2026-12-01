@@ -185,7 +185,156 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Featured Dancer; Lavinia, the Girl; Nanty; Poor Kid; Townsperson"
+      performer: "Virginia Bosler"
+      person_id: "107803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy; Featured Dancer; Featured Singer; Lavinia; Miss Leigh; Stenographer; Woman"
+      performer: "June Carroll"
+      person_id: "61393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Croupier; Featured Singer; Pierre"
+      performer: "Robert Clary"
+      person_id: "93886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Dancer; Featured Performer; Guest; Highlander; Policeman; Polyniesan Man; Townsperson"
+      performer: "Allen Conroy"
+      person_id: "3752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Blonde; Featured Dancer; Girl; Guest; Switchboard Operator; Townsperson"
+      performer: "Virginia de Luce"
+      person_id: "108085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Dancer; Guest; Rich Kid; Townsperson"
+      performer: "Michael Dominico"
+      person_id: "78607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie; Featured Singer; John Jerome's Wife; Lady Sylvia Malpractice; Madame Flora; Mae; Marcella; Mother"
+      performer: "Alice Ghostley"
+      person_id: "3278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dazz Rocco; Featured Performer; Featured Singer; John Jerome; Reader; Sir Laurence; Stanley; Toby"
+      performer: "Ronny Graham"
+      person_id: "95883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Dancer; Featured Performer; Girl; Huntress; Lizzie; Simple"
+      performer: "Patricia Hammerlee"
+      person_id: "87001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Dancer; Featured Singer; Polynesian Girl"
+      performer: "Eartha Kitt"
+      person_id: "26495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "District Attorney; Father; Featured Performer; Featured Singer; Introduction; Man; Senator Marble; Sir Militant Malpractice; The Father"
+      performer: "Joe Lautner"
+      person_id: "56379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Dancer; Gussie; Moroccan Girl; Townsperson"
+      performer: "Carol Lawrence"
+      person_id: "14759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Counsellor Holly; Featured Dancer; Featured Performer; Harry; Judge; Sir Solemnity Sourpuss; The Explorer"
+      performer: "Paul Lynde"
+      person_id: "87795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother; Call Boy; Candy Vendor; Chorus; Featured Dancer; Featured Performer; Man; Reporter; Senator Hutchinson"
+      performer: "Bill Mullikin"
+      person_id: "11219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Mademoiselle; Featured Dancer; Marcella, the Girl; Rich Kid; Townsperson"
+      performer: "Carol Nelson"
+      person_id: "14789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Effie; Featured Performer; Featured Singer; Girl; Maid; Miss Logan; The Mother; Townsperson; Wife"
+      performer: "Rosemary O'Reilly"
+      person_id: "96297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman; Featured Dancer; Husband; John; Poor Kid; The Man; Townsperson"
+      performer: "Jimmy Russell"
+      person_id: "55697"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Lance Avant"
+      person_id: "64549"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Jimmie Komack"
+      person_id: "55616"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Dorothy Love"
+      person_id: "25243"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Clark Ranger"
+      person_id: "18726"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Dinnie Smith"
+      person_id: "23606"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -193,6 +342,18 @@ people:
       role: "composer/lyricist"
       name: "Arthur Siegel"
       person_id: "7305"
+    - department: "music"
+      role: "Musical Director"
+      name: "Anton Coppola"
+      person_id: "6315"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Special orchestrator"
+      name: "Anton Coppola"
+      person_id: "6315"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Edith Barstow"
@@ -205,10 +366,44 @@ people:
       role: "choreographer (musical staging)"
       name: "Richard Barstow"
       person_id: "92501"
+    - department: "direction"
+      role: "Sketches director"
+      name: "John Beal"
+      person_id: "56869"
+    - department: "direction"
+      role: "Staging"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Richard Barstow"
+      person_id: "92501"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Richard Barstow"
+      person_id: "92501"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Thomas Becher"
+      person_id: "104357"
   producers:
     - role: "assistant to the producer"
       name: "J M Stern"
       person_id: "49615"
+    - role: "Producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - role: "Assistant to the Producer"
+      name: "Jacqueline Adams"
+      person_id: "50921"
   crew:
     - role: "production stage manager"
       name: "Arthur Barkow"
@@ -219,6 +414,15 @@ people:
     - role: "stage manager"
       name: "Morty Halpern"
       person_id: "81961"
+    - role: "Production Stage Manager"
+      name: "Arthur Barkow"
+      person_id: "6840"
+    - role: "Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Assistant Stage Manager"
+      name: "Clark Ranger"
+      person_id: "18726"
   orchestra: []
   replacements: []
 box_office:
@@ -250,12 +454,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -282,6 +484,7 @@ sources:
 | --- | --- |
 | Opened | 1952-05-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-03-28 |
 | Performances | 365 |
 | Intermissions | 1 |
@@ -297,8 +500,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Blonde; Featured Dancer; Girl; Guest; Switchboard Operator; Townsperson | Virginia de Luce |
 | A Mademoiselle | Carol Nelson |
+| A Mademoiselle; Featured Dancer; Marcella, the Girl; Rich Kid; Townsperson | Carol Nelson |
+| A Policeman; Featured Dancer; Husband; John; Poor Kid; The Man; Townsperson | Jimmy Russell |
+| Boy; Croupier; Featured Singer; Pierre | Robert Clary |
+| Brother; Call Boy; Candy Vendor; Chorus; Featured Dancer; Featured Performer; Man; Reporter; Senator Hutchinson | Bill Mullikin |
+| Counsellor Holly; Featured Dancer; Featured Performer; Harry; Judge; Sir Solemnity Sourpuss; The Explorer | Paul Lynde |
+| Dazz Rocco; Featured Performer; Featured Singer; John Jerome; Reader; Sir Laurence; Stanley; Toby | Ronny Graham |
+| District Attorney; Father; Featured Performer; Featured Singer; Introduction; Man; Senator Marble; Sir Militant Malpractice; The Father | Joe Lautner |
+| Dorothy; Featured Dancer; Featured Singer; Lavinia; Miss Leigh; Stenographer; Woman | June Carroll |
+| Effie; Featured Performer; Featured Singer; Girl; Maid; Miss Logan; The Mother; Townsperson; Wife | Rosemary O'Reilly |
+| Elsie; Featured Singer; John Jerome's Wife; Lady Sylvia Malpractice; Madame Flora; Mae; Marcella; Mother | Alice Ghostley |
 | Featured Dancer | June Carroll |
+| Featured Dancer; Featured Performer; Girl; Huntress; Lizzie; Simple | Patricia Hammerlee |
+| Featured Dancer; Featured Performer; Guest; Highlander; Policeman; Polyniesan Man; Townsperson | Allen Conroy |
+| Featured Dancer; Featured Singer; Polynesian Girl | Eartha Kitt |
+| Featured Dancer; Guest; Rich Kid; Townsperson | Michael Dominico |
+| Featured Dancer; Gussie; Moroccan Girl; Townsperson | Carol Lawrence |
+| Featured Dancer; Lavinia, the Girl; Nanty; Poor Kid; Townsperson | Virginia Bosler |
 | Featured Performer | Bill Mullikin |
 | Featured Singer | Ronny Graham |
 | Guest | Michael Dominico |
@@ -324,30 +544,54 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Clark Ranger | Understudy/Swing |
+| Understudy | Dinnie Smith | Understudy/Swing |
+| Understudy | Dorothy Love | Understudy/Swing |
+| Understudy | Jimmie Komack | Understudy/Swing |
+| Understudy | Lance Avant | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Ted Royal |
+| Musical Director | Anton Coppola |
+| Special orchestrator | Anton Coppola |
 | composer/lyricist | Arthur Siegel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Richard Barstow |
+| Musical Staging | Richard Barstow |
+| Sketches director | John Beal |
+| Staging | John Murray Anderson |
 | assistant to the choreographer | Edith Barstow |
 | choreographer (musical staging) | Richard Barstow |
 | director (sketches) | John Beal |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Raoul Pène+Du+Bois, Thomas Becher |
+| Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Jacqueline Adams |
+| General Manager | Elias Goldin |
+| National Press Representative | Bill Doll &amp; Company, Inc. |
+| Producer | Leonard Sillman |
 | assistant to the producer | J M Stern |
 | general manager | Elias Goldin |
 | national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -356,6 +600,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Clark Ranger |
+| Production Stage Manager | Arthur Barkow |
+| Stage Manager | Mortimer V Halpern |
 | assistant stage manager | Clark Ranger |
 | production stage manager | Arthur Barkow |
 | stage manager | Morty Halpern |
@@ -368,6 +615,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional text | Alan Melville, John Cleveland, Luther Davis, Paul Lynde, Peter DeVries, Roger Price |
+| Assistant to Mr. Becher | Jocelyn |
+| Assistant to Mr. du Bois | Mason Arvold |
+| Conception | John Murray Anderson |
+| Featured Songs | Arthur Siegel, Francis Lemarque, June Carroll, Michael Brown, Murray Grand, Ronny Graham, Sheldon Harnick |
+| Featured Songs with Lyrics | Alan Melville, Arthur Siegel, Elisse Boyd, Francis Lemarque, Herbert Farjeon, June Carroll, Michael Brown, Peter DeVries, Ronny Graham, Sheldon Harnick |
+| Orchestra Manager | Meyer Davis |
+| Production Supervisor | Leonard Sillman |
+| Sketches | Mel Brooks, Ronny Graham |
 | additional material | Roger Price |
 | assistant to mr. becher | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mr. du bois | Mason Arvold |
@@ -398,7 +654,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -406,7 +661,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

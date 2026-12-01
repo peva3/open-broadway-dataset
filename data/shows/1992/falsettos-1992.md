@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-04-08"
   opening: "1992-04-29"
   closing: "1993-06-27"
 counts:
@@ -100,7 +100,103 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Sean McDermott"
+      person_id: "99154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sal Viviano"
+      person_id: "97838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mandy Patinkin"
+      person_id: "71856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gregg Edelman"
+      person_id: "41933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adrian Zmed"
+      person_id: "pbp-adrianzmed"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Graae"
+      person_id: "53125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason"
+      performer: "Jonathan C. Kaplan"
+      person_id: "pbp-jonathanckaplan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sivan Cotel"
+      person_id: "pbp-sivancotel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason [Alternate]"
+      performer: "Andrew Harrison Leeds"
+      person_id: "4716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeffrey Landman"
+      person_id: "pbp-jeffreylandman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Randy Graff"
+      person_id: "91366"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Marvin; Mendel"
+      performer: "Philip Hoffman"
+      person_id: "89746"
+      covers: null
+      start: null
+      end: null
+    - character: "Whizzer"
+      performer: "John Ruess"
+      person_id: "58466"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -116,12 +212,56 @@ people:
       role: "lyricist"
       name: "William Finn"
       person_id: "110610"
+    - department: "music"
+      role: "Musical Director"
+      name: "Scott Frankel"
+      person_id: "98975"
+    - department: "music"
+      role: "Conductor"
+      name: "Scott Frankel"
+      person_id: "98975"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Musical Director"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Conductor"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - department: "music"
+      role: "Conductor"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - department: "music"
+      role: "Additional Vocal Arrangements"
+      name: "Alison Fraser"
+      person_id: "3592"
     - department: "direction"
       role: "director"
       name: "James Lapine"
       person_id: "51785"
     - department: "direction"
       role: "assistant director"
+      name: "Michael Sexton"
+      person_id: "79164"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Michael Sexton"
       person_id: "79164"
     - department: "design"
@@ -148,6 +288,30 @@ people:
       role: "hair designer"
       name: "Phyllis Della"
       person_id: "90032"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frances Aronson"
+      person_id: "34536"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Denise Spatarella"
+      person_id: "22981"
   producers:
     - role: "associate producer"
       name: "Alecia Parker"
@@ -161,6 +325,12 @@ people:
     - role: "assistant to the producer"
       name: "Nancy Wilson"
       person_id: "83621"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Associate Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
   crew:
     - role: "production stage manager"
       name: "Beverley Randolph"
@@ -168,6 +338,21 @@ people:
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Production Stage Manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "Production Stage Manager"
+      name: "Maureen F Gibson"
+      person_id: "77067"
+    - role: "Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Stage Manager"
+      name: "Kate Riddle"
+      person_id: "62116"
   orchestra:
     - instrument: "percussion"
       performer: "Greg Landis"
@@ -181,7 +366,43 @@ people:
       performer: "Rick Heckman"
       person_id: "93327"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Scott Frankel"
+      person_id: "98975"
+      chair: null
+    - instrument: "Flute/Oboe/Clarinet/Alto Sax"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Gregory Landes"
+      person_id: "41984"
+      chair: null
+    - instrument: "Piano"
+      performer: "Steve Margoshes"
+      person_id: "101546"
+      chair: null
+    - instrument: "Piano"
+      performer: "Joshua Rosenblum"
+      person_id: "60370"
+      chair: null
+    - instrument: "Flute/Oboe/Clarinet/Alto Sax"
+      performer: "Kenneth Dybisz"
+      person_id: "pbp-kennethdybisz"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sal Viviano"
+      person_id: "97838"
+      character: "Marvin; Whizzer"
+    - role: "Replacement Performer"
+      name: "Susan Goodman"
+      person_id: "102096"
+      character: "Trina"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1992-04-12"
@@ -635,11 +856,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -677,7 +896,8 @@ Falsettos premiered on Broadway in 1992 and was nominated for seven Tony Awards,
 | Field | Value |
 | --- | --- |
 | Opened | 1992-04-29 |
-| Previewed from | — |
+| Previewed from | 1992-04-08 |
+| Previews | unknown |
 | Closed | 1993-06-27 |
 | Performances | 486 |
 | Intermissions | 1 |
@@ -697,10 +917,22 @@ No pre-Broadway engagement recorded.
 | Cordelia | Carolee Carmello |
 | Jason | Andrew Harrison Leeds |
 | Jason | Jonathan Kaplan |
+| Jason | Jonathan C. Kaplan |
+| Jason [Alternate] | Andrew Harrison Leeds |
 | Marvin | Michael Rupert |
 | Mendel | Chip Zien |
 | Mendel | Philip Hoffman |
 | Trina | Barbara Walsh |
+| Unnamed role | Gregg Edelman |
+| Unnamed role | Jason Graae |
+| Unnamed role | Mandy Patinkin |
+| Unnamed role | Maureen Moore |
+| Unnamed role | Randy Graff |
+| Unnamed role | Sal Viviano |
+| Unnamed role | Sean McDermott |
+| Unnamed role | Adrian Zmed |
+| Unnamed role | Jeffrey Landman |
+| Unnamed role | Sivan Cotel |
 | Whizzer | Stephen Bogardus |
 | Whizzer | John Ruess |
 
@@ -708,12 +940,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Marvin; Mendel | Philip Hoffman | Understudy/Swing |
+| Whizzer | John Ruess | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Marvin; Whizzer | Sal Viviano | Replacement Performer |
+| Trina | Susan Goodman | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Vocal Arrangements | Alison Fraser |
+| Associate Conductor | Joshua Rosenblum, Ted Sperling |
+| Conductor | Joshua Rosenblum, Scott Frankel, Steve Margoshes |
+| Musical Director | Joshua Rosenblum, Scott Frankel, Steve Margoshes |
 | associate conductor | Ted Sperling |
 | lyricist | William Finn |
 | vocal music arranger (additional arrangements) | Alison Fraser |
@@ -722,6 +968,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Michael Sexton |
+| Director | James Lapine |
 | assistant director | Michael Sexton |
 | director | James Lapine |
 
@@ -729,6 +977,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Hould Ward |
+| Hair Design | Phyllis Della |
+| Lighting Design | Frances Aronson |
+| Make-Up Design | Denise Spatarella |
+| Scenic Design | Douglas Stein |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Ann Hould Ward |
 | hair designer | Phyllis Della |
 | lighting designer | Frances Aronson |
@@ -740,6 +994,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc., LeDonne, Wilner &amp; Weiner, Inc. |
+| Associate Producer | Alecia Parker |
+| Casting | Amy Schecter, Stuart Howard, Wendy Ettinger |
+| Company Manager | Kim Sellon, Robb Lady |
+| General Manager | Barbara Darwall, Lynn Landis |
+| Marketing Consultant | Dan Klores Associates, Inc., Hayley Sumner |
+| Press Representative | The Pete Sanders Group |
+| Producer | Barry &amp; Fran Weissler |
 | advertising | Grey Entertainment & Media |
 | assistant to the producer | Nancy Wilson |
 | associate producer | Alecia Parker |
@@ -755,6 +1017,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Beverley Randolph, Maureen F Gibson |
+| Stage Manager | Karen Armstrong, Kate Riddle, Rick Steiger |
 | production stage manager | Beverley Randolph |
 | stage manager | Rick Steiger |
 
@@ -762,6 +1026,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Flute/Oboe/Clarinet/Alto Sax | Kenneth Dybisz, Rick Heckman |
+| Percussion | Bruce Doctor, Gregory Landes |
+| Piano | Joshua Rosenblum, Scott Frankel, Steve Margoshes |
 | flute/oboe/clarinet/alto sax | Rick Heckman |
 | percussion | Greg Landis |
 | piano | Joshua Rosenblum |
@@ -770,6 +1037,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | James Lapine, William Finn |
+| FALSETTOLAND was produced off-Broadway by | Lois F Rosenfield, Maurice Rosenfield, Steven Suskin |
+| Lyrics | William Finn |
+| Music | William Finn |
+| Music Arrangements | Michael Starobin |
+| Music Contractor | John Monaco |
+| Music Preparation | Emily Grishman |
+| Photographer | Carol Rosegg, Martha Swope and Associates |
+| Produced in Association with | Broadway Pacific, James Cushing, Masakazu Shibaoka, Maureen O'Sullivan |
+| Production Supervisor | Craig Jacobs |
+| Rehearsal Pianist | Paul Ford |
+| Synthesizer | Joshua Rosenblum, Ted Sperling |
+| Technical Supervisor | Arthur P Siccardi |
 | assistant to mr. stein | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to ms. hould-ward | Claudia Stephens |
 | bookwriter | James Lapine |
@@ -829,12 +1109,9 @@ It is 1981, two years later. Two new characters are introduced: Marvin's lesbian
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

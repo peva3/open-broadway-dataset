@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-04-17"
-  closing: null
+  closing: "1930-05-01"
 counts:
   previews: null
   performances: 28
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1930-04-17"
-      end: null
+      end: "1930-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -94,10 +94,20 @@ people:
       role: "director"
       name: "Rollo Wayne"
       person_id: "95554"
+    - department: "direction"
+      role: "Director"
+      name: "Rollo Wayne"
+      person_id: "95554"
   producers:
     - role: "producer"
       name: "Aimee Stuart"
       person_id: "1499"
+    - role: "Producer"
+      name: "Aimee Stuart"
+      person_id: "1499"
+    - role: "Producer"
+      name: "Philip Stuart"
+      person_id: "pbp-philipstuart"
   crew: []
   orchestra: []
   replacements: []
@@ -134,7 +144,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -156,7 +165,7 @@ sources:
 
 # Lady Clara
 
-*Original play · opened 17 April 1930 at the Booth Theatre (Broadway), New York*
+*Original play · opened 17 April 1930 at the Booth Theatre, New York*
 
 ## Run
 
@@ -164,12 +173,13 @@ sources:
 | --- | --- |
 | Opened | 1930-04-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-05-01 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,6 +204,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +216,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rollo Wayne |
 | director | Rollo Wayne |
 
 ## Design
@@ -212,6 +227,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Aimee Stuart, Philip Stuart |
 | producer | Aimee Stuart |
 
 ## Stage Crew
@@ -226,6 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Aimee Stuart, Philip Stuart |
 | playwright | Aimee Stuart |
 
 ## Box Office
@@ -246,7 +263,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

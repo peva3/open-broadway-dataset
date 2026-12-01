@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-10-30"
-  closing: null
+  closing: "1935-01-26"
 counts:
   previews: null
   performances: 104
@@ -22,7 +22,7 @@ venues:
     - name: "46th Street Theatre"
       city: "New York"
       start: "1934-10-30"
-      end: null
+      end: "1935-01-26"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Fisher"
+      performer: "Joseph F Sweeney"
+      person_id: "59585"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -210,12 +217,27 @@ people:
       role: "director (staging)"
       name: "Marc Connelly"
       person_id: "71990"
+    - department: "direction"
+      role: "Staging"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Isaac Benesch"
+      person_id: "48851"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew:
@@ -223,6 +245,12 @@ people:
       name: "Albert Cowles"
       person_id: "2054"
     - role: "assistant stage manager"
+      name: "Don Wayne"
+      person_id: "24136"
+    - role: "Stage Manager"
+      name: "Albert Cowles"
+      person_id: "2054"
+    - role: "Assistant Stage Manager"
       name: "Don Wayne"
       person_id: "24136"
   orchestra: []
@@ -259,7 +287,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -297,12 +324,13 @@ The Farmer Takes a Wife is a 1934 play by Frank B. Elser and Marc Connelly based
 | --- | --- |
 | Opened | 1934-10-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-01-26 |
 | Performances | 104 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -328,6 +356,7 @@ No pre-Broadway engagement recorded.
 | Lucy Gurget | Margaret Hamilton |
 | Luke | Lewis Martin |
 | Molly Larkins | June Walker |
+| Mr. Fisher | Joseph F Sweeney |
 | Mr. Fisher | Joseph Sweeney |
 | Mrs. Howard | Ruth Gillmore |
 | Otway | Charles F O'Connor |
@@ -343,6 +372,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -351,6 +384,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Marc Connelly |
+| Technical Director | Isaac Benesch |
 | director (staging) | Marc Connelly |
 | technical director | Isaac Benesch |
 
@@ -358,12 +393,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben A Boyar |
+| Press Representative | Howard S Benedict |
+| Producer | Max Gordon |
 | general manager | Ben A Boyar |
 | press representative | Howard S Benedict |
 | producer | Max Gordon |
@@ -372,6 +411,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Don Wayne |
+| Stage Manager | Albert Cowles |
 | assistant stage manager | Don Wayne |
 | stage manager | Albert Cowles |
 
@@ -383,6 +424,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the Novel "Rome Haul" | Walter D. Edmonds |
+| Writer | Frank B Elser, Marc Connelly |
 | playwright | Frank B Elser |
 
 ## Box Office
@@ -403,7 +446,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

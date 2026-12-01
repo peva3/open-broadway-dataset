@@ -13,8 +13,8 @@ dates:
   opening: "2013-07-14"
   closing: "2013-09-15"
 counts:
-  previews: null
-  performances: 0
+  previews: 7
+  performances: 73
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -163,14 +163,174 @@ people:
       start: null
       end: null
       note: null
+    - character: "Guest Star Vocalist"
+      performer: "Gilberto Santa Rosa"
+      person_id: "40522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Luis Enrique"
+      person_id: "70127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Luis Fonsi"
+      person_id: "pbp-luisfonsi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martin De Leon"
+      person_id: "pbp-martindeleon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest Star"
+      performer: "Karina Smirnoff"
+      person_id: "61871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest Star"
+      performer: "Maksim Chmerkovskiy"
+      person_id: "71731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marcela Durán"
+      person_id: "72100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers"
+      performer: "Sebastián Ripoll &amp; Mariana Bojanich"
+      person_id: "pbp-sebastianripollampmarianabojanich"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers"
+      performer: "Soledad Buss &amp; César Peral"
+      person_id: "pbp-soledadbussampcesarperal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers"
+      performer: "Ariel Manzanares &amp; Natalia Turelli"
+      person_id: "pbp-arielmanzanaresampnataliaturelli"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers"
+      performer: "Diego Ortega &amp; Aldana Silveyra"
+      person_id: "pbp-diegoortegaampaldanasilveyra"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers"
+      performer: "“Zumo Leguizamón &amp; Belén Bartolomé"
+      person_id: "pbp-zumoleguizamonampbelenbartolome"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Orchestra Conductor"
+      name: "Victor Lavallén"
+      person_id: "107197"
+    - department: "music"
+      role: "Arrangements & Orchestrations"
+      name: "Lisandro Adrover"
+      person_id: "68071"
     - department: "direction"
       role: "creator and director"
       name: "Luis Bravo"
       person_id: "70121"
+    - department: "direction"
+      role: "Director"
+      name: "Luis Bravo"
+      person_id: "70121"
+    - department: "direction"
+      role: "Choreography"
+      name: "Florencia Blanco"
+      person_id: "34326"
+    - department: "direction"
+      role: "Choreography"
+      name: "Soledad Buss &amp; César Peral"
+      person_id: "pbp-soledadbussampcesarperal"
+    - department: "direction"
+      role: "Choreography"
+      name: "Marcela Durán"
+      person_id: "72100"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Marcela Durán"
+      person_id: "72100"
+    - department: "direction"
+      role: "Choreography"
+      name: "Victoria Galoto"
+      person_id: "107284"
+    - department: "direction"
+      role: "Choreography"
+      name: "Gaspar Godoy"
+      person_id: "37792"
+    - department: "direction"
+      role: "Choreography"
+      name: "Juan Paulo Horvath"
+      person_id: "60594"
+    - department: "direction"
+      role: "Choreography"
+      name: "“Zumo Leguizamón &amp; Belén Bartolomé"
+      person_id: "pbp-zumoleguizamonampbelenbartolome"
+    - department: "direction"
+      role: "Choreography"
+      name: "Hernan Lazart"
+      person_id: "46883"
+    - department: "direction"
+      role: "Choreography"
+      name: "Ariel Manzanares &amp; Natalia Turelli"
+      person_id: "pbp-arielmanzanaresampnataliaturelli"
+    - department: "direction"
+      role: "Choreography"
+      name: "Diego Ortega &amp; Aldana Silveyra"
+      person_id: "pbp-diegoortegaampaldanasilveyra"
+    - department: "direction"
+      role: "Choreography"
+      name: "Sebastián Ripoll &amp; Mariana Bojanich"
+      person_id: "pbp-sebastianripollampmarianabojanich"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Luis Bravo"
+      person_id: "70121"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miro Affonso"
+      person_id: "pbp-miroaffonso"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rolando Obregón"
+      person_id: "pbp-rolandoobregon"
+    - department: "design"
+      role: "Make-up and Hair Design"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
   producers:
     - role: "associate producer"
       name: "Christine L Barkley"
@@ -190,8 +350,51 @@ people:
     - role: "producer (president emeritus, jujamcyn theaters)"
       name: "Rocco Landesman"
       person_id: "95226"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Luis Bravo"
+      person_id: "70121"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Executive Producer"
+      name: "Red Awning"
+      person_id: "91923"
+    - role: "Associate Producer"
+      name: "Christine L Barkley"
+      person_id: "17935"
+  crew:
+    - role: "Production Manager"
+      name: "Carlos Diaz"
+      person_id: "14503"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Hector Pineda"
+      person_id: "pbp-hectorpineda"
+      chair: null
+    - instrument: "Cello"
+      performer: "Luis Bravo"
+      person_id: "70121"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Maurizio Najt"
+      person_id: "pbp-maurizionajt"
+      chair: null
+    - instrument: "Piano"
+      performer: "Jorge Vernieri"
+      person_id: "59290"
+      chair: null
+    - instrument: "Viola"
+      performer: "Washington Williman"
+      person_id: "pbp-washingtonwilliman"
+      chair: null
+    - instrument: "Violin"
+      performer: "Leonardo Ferreyra"
+      person_id: "pbp-leonardoferreyra"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jose Luis Marina"
+      person_id: "pbp-joseluismarina"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -276,8 +479,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -305,8 +506,9 @@ sources:
 | --- | --- |
 | Opened | 2013-07-14 |
 | Previewed from | 2013-07-09 |
+| Previews | 7 |
 | Closed | 2013-09-15 |
-| Performances | unknown |
+| Performances | 73 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Walter Kerr Theatre, New York |
@@ -332,13 +534,25 @@ No pre-Broadway engagement recorded.
 | Dancer | Juan Paulo Horvath |
 | Dancer | Ariel Manzanares |
 | Dancer | Marcela Duran |
+| Dancer | Marcela Durán |
 | Dancer | Mariana Bojanich |
 | Dancer | Natalia Turelli |
 | Dancer | Belen Bartolome |
 | Dancer | Sebastian Ripoll |
+| Dancers | Ariel Manzanares &amp; Natalia Turelli |
+| Dancers | Diego Ortega &amp; Aldana Silveyra |
+| Dancers | Sebastián Ripoll &amp; Mariana Bojanich |
+| Dancers | Soledad Buss &amp; César Peral |
+| Dancers | “Zumo Leguizamón &amp; Belén Bartolomé |
+| Guest Star | Karina Smirnoff |
+| Guest Star | Maksim Chmerkovskiy |
+| Guest Star Vocalist | Gilberto Santa Rosa |
 | Performer | Gilberto Santa Rosa |
 | Performer | Karina Smirnoff |
 | Performer | Luis Enrique |
+| Unnamed role | Luis Enrique |
+| Unnamed role | Luis Fonsi |
+| Unnamed role | Martin De Leon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -346,24 +560,48 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Arrangements & Orchestrations | Lisandro Adrover |
+| Orchestra Conductor | Victor Lavallén |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Marcela Durán |
+| Choreography | Ariel Manzanares &amp; Natalia Turelli, Diego Ortega &amp; Aldana Silveyra, Florencia Blanco, Gaspar Godoy, Hernan Lazart, Juan Paulo Horvath, Marcela Durán, Sebastián Ripoll &amp; Mariana Bojanich, Soledad Buss &amp; César Peral, Victoria Galoto, “Zumo Leguizamón &amp; Belén Bartolomé |
+| Director | Luis Bravo |
 | creator and director | Luis Bravo |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Miro Affonso |
+| Lighting Design | Luis Bravo |
+| Make-up and Hair Design | Jean Luc Don Vito |
+| Sound Design | Rolando Obregón |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Associate Producer | Christine L Barkley |
+| Company Manager | Oscar Leguizamón |
+| Executive Producer | Red Awning |
+| General Press Representative | DKC/O&amp;M |
+| Hispanic Marketing & Press Consultant | Publi-City |
+| New York Company Manager | Sammy Ledbetter |
+| Press Representative | Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
+| Producer | Jujamcyn Theaters, Luis Bravo |
 | associate producer | Christine L Barkley |
 | press agent | O+M Co |
 | producer | Luis Bravo Productions |
@@ -374,16 +612,31 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Carlos Diaz |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Hector Pineda |
+| Cello | Luis Bravo |
+| Keyboard | Maurizio Najt |
+| Piano | Jorge Vernieri |
+| Viola | Washington Williman |
+| Violin | Jose Luis Marina, Leonardo Ferreyra |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Bandoneon | Carlos Niesi, Eduardo Miceli, Jorge Trivisonno, Victor Lavallén |
+| Creator | Luis Bravo |
+| Dance Captain | Juan Paulo Horvath |
+| Digital Outreach & Website | Serino Coyne |
+| General Management | Frankel Green Theatrical Management, Joe Watson |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | conceiver | Luis Bravo |
 
 ## Box Office
@@ -418,8 +671,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

@@ -422,7 +422,110 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancer"
+      performer: "Julius C Fields"
+      person_id: "61332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mammy Trader; Singer"
+      performer: "Lillian Hayman"
+      person_id: "67406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alla; Singer"
+      performer: "Rosalie Maxwell"
+      person_id: "95953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Policeman"
+      performer: "Ronald Platts"
+      person_id: "95793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Seabrook"
+      person_id: "56017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Policeman"
+      performer: "Edward Thomas"
+      person_id: "28339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Myrna White"
+      person_id: "83153"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Eve"
+      performer: "Elizabeth Hubbard"
+      person_id: "29614"
+      covers: null
+      start: null
+      end: null
+    - character: "Kojo"
+      performer: "Vaughn Fubler"
+      person_id: "106760"
+      covers: null
+      start: null
+      end: null
+    - character: "Alla"
+      performer: "Mary Louise"
+      person_id: "76012"
+      covers: null
+      start: null
+      end: null
+    - character: "Akufo; Nana Mwalla; Obitsebi"
+      performer: "Clark Morgan"
+      person_id: "18724"
+      covers: null
+      start: null
+      end: null
+    - character: "Mammy Trader"
+      performer: "Helen Phillips"
+      person_id: "45517"
+      covers: null
+      start: null
+      end: null
+    - character: "Kwamina (Peter)"
+      performer: "Rawn Spearman"
+      person_id: "91458"
+      covers: null
+      start: null
+      end: null
+    - character: "Ako"
+      performer: "George Tipton"
+      person_id: "39483"
+      covers: null
+      start: null
+      end: null
+    - character: "Naii"
+      performer: "Glory Van Scott"
+      person_id: "41172"
+      covers: null
+      start: null
+      end: null
+    - character: "Blair"
+      performer: "William Weaver"
+      person_id: "111687"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -442,6 +545,26 @@ people:
       role: "orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
+    - department: "music"
+      role: "Musical and Choral Direction"
+      name: "Colin Romoff"
+      person_id: "19336"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "John Berkman"
+      person_id: "56897"
+    - department: "music"
+      role: "Choral Assistant to Mr. Romoff"
+      name: "Joseph Crawford"
+      person_id: "59511"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Irwin Kostal"
+      person_id: "48834"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -458,6 +581,14 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94419"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -470,14 +601,42 @@ people:
       role: "scenic designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Wig Design"
+      name: "Bob Kelly"
+      person_id: "12050"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   crew:
     - role: "production stage manager"
       name: "James E Wall"
       person_id: "51458"
+    - role: "Production Stage Manager"
+      name: "James E Wall"
+      person_id: "51458"
+    - role: "Stage Manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
+    - role: "Stage Manager"
+      name: "William Weaver"
+      person_id: "111687"
   orchestra: []
   replacements: []
 box_office:
@@ -510,7 +669,7 @@ awards:
     result: "won"
     recipient: "Agnes de Mille"
     recipient_type: "person"
-    person_id: "1295"
+    person_id: null
     productions:
       - "Kwamina"
     production_ids:
@@ -525,7 +684,7 @@ awards:
     result: "nominated"
     recipient: "Motley"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-motley"
     productions:
       - "Kwamina"
     production_ids:
@@ -554,11 +713,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -595,6 +752,7 @@ Kwamina is a musical with the libretto by Robert Alan Aurthur and music and lyri
 | --- | --- |
 | Opened | 1961-10-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-11-18 |
 | Performances | 32 |
 | Intermissions | 1 |
@@ -612,6 +770,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ako | Robert Guillaume |
 | Akufo | Joseph Attles |
+| Alla; Singer | Rosalie Maxwell |
 | Blair | William Weaver |
 | Blair | Norman Barrs |
 | Child | Vaughn Fubler |
@@ -626,14 +785,19 @@ No pre-Broadway engagement recorded.
 | Dancer | Glory Van Scott |
 | Dancer | Hope Clarke |
 | Dancer | Joan Peters |
+| Dancer | Joan Seabrook |
+| Dancer | Julius C Fields |
 | Dancer | Julius Fields |
 | Dancer | Louis Johnson |
 | Dancer | Lucinda Ransom |
 | Dancer | Mike Quashie |
 | Dancer | Minnie Marshall |
 | Dancer | Barbara Ann Teer |
+| Dancer | Myrna White |
 | Dancer | Pepsi Bethel |
 | Dancer | Phillip Stamps |
+| Dancer; Policeman | Edward Thomas |
+| Dancer; Policeman | Ronald Platts |
 | Drummer | Montego Joe |
 | Drummer | Robert Crowder |
 | Eve | Elizabeth Hubbard |
@@ -643,6 +807,7 @@ No pre-Broadway engagement recorded.
 | Kojo | Ainsley Sigmond |
 | Kwamina (Peter) | Terry Carter |
 | Mammy Trader | Lillian Hayman |
+| Mammy Trader; Singer | Lillian Hayman |
 | Naii | Ethel Ayler |
 | Nana Mwalla | Rex Ingram |
 | Obitsebi | Brock Peters |
@@ -671,12 +836,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ako | George Tipton | Understudy/Swing |
+| Akufo; Nana Mwalla; Obitsebi | Clark Morgan | Understudy/Swing |
+| Alla | Mary Louise | Understudy/Swing |
+| Blair | William Weaver | Understudy/Swing |
+| Eve | Elizabeth Hubbard | Understudy/Swing |
+| Kojo | Vaughn Fubler | Understudy/Swing |
+| Kwamina (Peter) | Rawn Spearman | Understudy/Swing |
+| Mammy Trader | Helen Phillips | Understudy/Swing |
+| Naii | Glory Van Scott | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | John Berkman |
+| Choral Assistant to Mr. Romoff | Joseph Crawford |
+| Music Orchestrations | Irwin Kostal, Sid Ramin |
+| Musical and Choral Direction | Colin Romoff |
 | assistant conductor | John Berkman |
 | lyricist | Richard Adler |
 | musical director | Colin Romoff |
@@ -686,6 +869,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Director | Robert Lewis |
 | assistant to the choreographer | Mavis Ray |
 | assistant to the director | Judd Mathison |
 | choreographer | Agnes De Mille |
@@ -695,6 +880,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
+| Wig Design | Bob Kelly |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Will Steven Armstrong |
 | wig designer | Bob Kelly |
@@ -703,6 +892,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Charles Gnys |
+| General Manager | C Edwin Knill |
+| Press Assistant | Fred Weterick |
+| Press Representative | Ben Washer, Frank Goodman |
+| Producer | Alfred De Liagre, Jr. |
 | company manager | Charles Gnys |
 | general manager | C Edwin Knill |
 | press assistant | Fred Weterick |
@@ -713,6 +907,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James E Wall |
+| Stage Manager | Arthur Marlowe, William Weaver |
 | production stage manager | James E Wall |
 
 ## Orchestra
@@ -723,6 +919,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Motley | Thea Neu |
+| Assistant to Will Steven Armstrong | Lloyd Burlingame |
+| Book | Robert Alan Aurthur |
+| Dance Arrangements | John Morris |
+| Drummer | Montego Joe, Robert Crowder |
+| Lyrics | Richard Adler |
+| Music | Richard Adler |
+| Music Contractor | Harold Hastings |
+| Music Copyist Supervisor | Bert Clayton Williams |
+| Technical Consultant | Albert Opoku |
 | assistant to motley | Thea Neu |
 | assistant to will steven armstrong | Lloyd Burlingame |
 | bookwriter | Robert Alan Aurthur |
@@ -759,13 +965,12 @@ The son of an African tribal chief returns home after attending medical school i
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

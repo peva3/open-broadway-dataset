@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-08-19"
   opening: "2008-09-18"
   closing: "2008-11-16"
 counts:
@@ -296,7 +296,188 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Barsad"
+      performer: "Nick Wyman"
+      person_id: "84730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Young Man"
+      performer: "Drew Aber"
+      person_id: "25812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attorney General; Ensemble"
+      performer: "William Thomas Evans"
+      person_id: "111594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gabelle"
+      performer: "Kevin Greene"
+      person_id: "63641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gaspard"
+      performer: "Michael Halling"
+      person_id: "78745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Crony; Ensemble"
+      performer: "Tim Hartman"
+      person_id: "104948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Stryver"
+      performer: "Fred Inkley"
+      person_id: "36464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Turnkey"
+      performer: "Jay Lusteck"
+      person_id: "53312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Seamstress"
+      performer: "Mackenzie Mauzy"
+      person_id: "71172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; French President"
+      performer: "Raymond Jaramillo McLeod"
+      person_id: "91734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Judge; Ensemble"
+      performer: "James Moye"
+      person_id: "51948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Crony; Ensemble"
+      performer: "Walter Winston Oneil"
+      person_id: "109373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Number Keeper"
+      performer: "Devin Richards"
+      person_id: "23204"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Jennifer Evans"
+      person_id: "54519"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Dr. Alexandre Manette; Marquis St. Evremonde"
+      performer: "Randy Glass"
+      person_id: "91365"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Charles Darnay"
+      performer: "Eric Van Tielen"
+      person_id: "31278"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucie Manette"
+      performer: "Catherine Brunell"
+      person_id: "15319"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Jarvis Lorry"
+      performer: "William Thomas Evans"
+      person_id: "111594"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Darnay"
+      performer: "Michael Halling"
+      person_id: "78745"
+      covers: null
+      start: null
+      end: null
+    - character: "John Barsad; Mr. Jarvis Lorry"
+      performer: "Tim Hartman"
+      person_id: "104948"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Alexandre Manette; Jerry Cruncher; John Barsad"
+      performer: "Fred Inkley"
+      person_id: "36464"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Gaspard; Little Lucie"
+      performer: "Georgi James"
+      person_id: "39686"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernest Defarge; Jerry Cruncher"
+      performer: "Jay Lusteck"
+      person_id: "53312"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernest Defarge; Marquis St. Evremonde; Sydney Carton"
+      performer: "James Moye"
+      person_id: "51948"
+      covers: null
+      start: null
+      end: null
+    - character: "Sydney Carton"
+      performer: "Rob Richardson"
+      person_id: "93621"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucie Manette; Madame Therese Defarge"
+      performer: "Rebecca Robbins"
+      person_id: "91891"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Pross"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Therese Defarge; Miss Pross"
+      performer: "Anne Tolpegin"
+      person_id: "5930"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -316,6 +497,30 @@ people:
       role: "associate conductor"
       name: "Paul Raiman"
       person_id: "87927"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Conductor"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Paul Raiman"
+      person_id: "87927"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Edward B. Kessel"
+      person_id: "pbp-edwardbkessel"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Kevin Stites"
+      person_id: "63724"
     - department: "direction"
       role: "assistant director"
       name: "Michael Arden"
@@ -332,6 +537,34 @@ people:
       role: "choreographer"
       name: "Warren Carlyle"
       person_id: "109480"
+    - department: "direction"
+      role: "Director"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Original Director"
+      name: "Michael Donald Edwards"
+      person_id: "pbp-michaeldonaldedwards"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Parker Esse"
+      person_id: "86734"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Arden"
+      person_id: "78420"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Michael Rossmy"
+      person_id: "79128"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Sharon A Fordham"
+      person_id: "99513"
     - department: "design"
       role: "assistant costume designer"
       name: "Amelia Dombrowski"
@@ -388,6 +621,78 @@ people:
       role: "associate sound designer"
       name: "Wallace Flores"
       person_id: "108824"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Sound Design"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Sound Design"
+      name: "Domonic Sack"
+      person_id: "23896"
+    - department: "design"
+      role: "Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Jon Carter"
+      person_id: "59015"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Heather Wolensky"
+      person_id: "44892"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Michael Gottlieb"
+      person_id: "78717"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Wallace Flores"
+      person_id: "108824"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amelia Dombrowski"
+      person_id: "4252"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kathleen Dobbins"
+      person_id: "62466"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Graham Kindred"
+      person_id: "pbp-grahamkindred"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jay Scott"
+      person_id: "53350"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "General Assistant to the Set Designer"
+      name: "Rebecca Lustig"
+      person_id: "91882"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Caitlin Hunt"
+      person_id: "13975"
   producers:
     - role: "producer (in association with)"
       name: "Harry Casey"
@@ -398,6 +703,72 @@ people:
     - role: "producer"
       name: "Ron Sharpe"
       person_id: "95688"
+    - role: "Producer"
+      name: "Sharon A Fordham"
+      person_id: "99513"
+    - role: "Producer"
+      name: "Ron Sharpe"
+      person_id: "95688"
+    - role: "Executive Producer"
+      name: "Ron Sharpe"
+      person_id: "95688"
+    - role: "Producer"
+      name: "Barbra Russell"
+      person_id: "pbp-barbrarussell"
+    - role: "Executive Producer"
+      name: "Barbra Russell"
+      person_id: "pbp-barbrarussell"
+    - role: "Producer"
+      name: "Bernard Brogan"
+      person_id: "pbp-bernardbrogan"
+    - role: "Producer"
+      name: "Theater Associates"
+      person_id: "pbp-theaterassociates"
+    - role: "Producer"
+      name: "The Monagle Group"
+      person_id: "pbp-themonaglegroup"
+    - role: "Producer"
+      name: "Joseph J. Grano"
+      person_id: "pbp-josephjgrano"
+    - role: "Producer"
+      name: "Fanok Entertainment"
+      person_id: "pbp-fanokentertainment"
+    - role: "Producer"
+      name: "Mary Laminack"
+      person_id: "pbp-marylaminack"
+    - role: "Producer"
+      name: "Paul Audet"
+      person_id: "pbp-paulaudet"
+    - role: "Producer"
+      name: "Nancy Audet"
+      person_id: "pbp-nancyaudet"
+    - role: "Producer"
+      name: "Jim Barry"
+      person_id: "pbp-jimbarry"
+    - role: "Producer"
+      name: "Gasperino Entertainment"
+      person_id: "pbp-gasperinoentertainment"
+    - role: "Producer"
+      name: "Vincent Russell"
+      person_id: "pbp-vincentrussell"
+    - role: "Producer"
+      name: "William Broderick"
+      person_id: "110302"
+    - role: "Producer"
+      name: "Alex Santoriello"
+      person_id: "2544"
+    - role: "Associate Producer"
+      name: "David Bryant"
+      person_id: "pbp-davidbryant"
+    - role: "Associate Producer"
+      name: "Spencer S. Brody"
+      person_id: "pbp-spencersbrody"
+    - role: "Associate Producer"
+      name: "Harry Casey"
+      person_id: "43830"
+    - role: "World Premiere Producer"
+      name: "Asolo Repertory Theatre"
+      person_id: "pbp-asolorepertorytheatre"
   crew:
     - role: "production stage manager"
       name: "Kim Vernace"
@@ -408,6 +779,18 @@ people:
     - role: "stage manager"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "Production Stage Manager"
+      name: "Kim Vernace"
+      person_id: "63829"
+    - role: "Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
+    - role: "Assistant Stage Manager"
+      name: "Jason A. Quinn"
+      person_id: "pbp-jasonaquinn"
+    - role: "Assistant Stage Manager"
+      name: "Megan Schneid"
+      person_id: "77973"
   orchestra:
     - instrument: "tenor trombone/bass trombone/tuba"
       performer: "Chris Olness"
@@ -457,7 +840,91 @@ people:
       performer: "William De Vos"
       person_id: "110484"
       chair: null
-  replacements: []
+    - instrument: "Bass"
+      performer: "Dave Phillips"
+      person_id: "21435"
+      chair: null
+    - instrument: "Cello"
+      performer: "Laura Bontrager"
+      person_id: "64859"
+      chair: null
+    - instrument: "Clarinet/Bass Clarinet/Bassoon"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "James Musto III"
+      person_id: "51955"
+      chair: null
+    - instrument: "Flute/Piccolo"
+      performer: "Judith Mendenhall"
+      person_id: "60719"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Anthony Cecere"
+      person_id: "6143"
+      chair: null
+    - instrument: "French Horn"
+      performer: "William De Vos"
+      person_id: "110484"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Matt Dine"
+      person_id: "pbp-mattdine"
+      chair: null
+    - instrument: "Tenor Trombone/Bass Trombone/Tuba"
+      performer: "Chris Olness"
+      person_id: "17752"
+      chair: null
+    - instrument: "Timpani/Percussion"
+      performer: "Kory Grossman"
+      person_id: "64106"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Timothy Schadt"
+      person_id: "105097"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Terry Szor"
+      person_id: "103587"
+      chair: null
+    - instrument: "Viola"
+      performer: "Debra Shufelt Dine"
+      person_id: "22746"
+      chair: null
+    - instrument: "Violin"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Violin"
+      performer: "Conrad Harris"
+      person_id: "19497"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Randy Glass"
+      person_id: "91365"
+      character: "A Crony; English Judge; Gaspard; Turnkey"
+    - role: "Replacement Performer"
+      name: "Eric Van Tielen"
+      person_id: "31278"
+      character: "A Crony; Gabelle; Number Keeper"
+    - role: "Replacement Performer"
+      name: "Raymond Jaramillo McLeod"
+      person_id: "91734"
+      character: "Attorney General; Stryver"
+    - role: "Replacement Performer"
+      name: "Rob Richardson"
+      person_id: "93621"
+      character: "French President"
+    - role: "Replacement Performer"
+      name: "Dan Petrotta"
+      person_id: "20723"
+      character: "Gabelle; The Young Man"
+    - role: "Replacement Performer"
+      name: "Alison Walla"
+      person_id: "3614"
+      character: "Seamstress"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-08-24"
@@ -546,11 +1013,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -586,7 +1051,8 @@ After tryouts at the Asolo Repertory Theatre in Sarasota, Florida, in October an
 | Field | Value |
 | --- | --- |
 | Opened | 2008-09-18 |
-| Previewed from | — |
+| Previewed from | 2008-08-19 |
+| Previews | unknown |
 | Closed | 2008-11-16 |
 | Performances | 60 |
 | Intermissions | 1 |
@@ -602,8 +1068,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Crony; Ensemble | Tim Hartman |
+| A Crony; Ensemble | Walter Winston Oneil |
+| Attorney General; Ensemble | William Thomas Evans |
+| Barsad | Nick Wyman |
 | Charles Darnay | Aaron Lazar |
 | Dr. Alexandre Manette | Gregg Edelman |
+| English Judge; Ensemble | James Moye |
 | Ensemble | Tim Hartman |
 | Ensemble | Walter Winston Oneil |
 | Ensemble | William Thomas Evans |
@@ -622,6 +1093,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Raymond Jaramillo McLeod |
 | Ensemble | Rebecca Robbins |
 | Ensemble | Rob Richardson |
+| Ensemble; French President | Raymond Jaramillo McLeod |
+| Ensemble; Gabelle | Kevin Greene |
+| Ensemble; Gaspard | Michael Halling |
+| Ensemble; Number Keeper | Devin Richards |
+| Ensemble; Seamstress | Mackenzie Mauzy |
+| Ensemble; Stryver | Fred Inkley |
+| Ensemble; The Young Man | Drew Aber |
+| Ensemble; Turnkey | Jay Lusteck |
 | Ernest Defarge | Kevin Earley |
 | Gabelle | Kevin Greene |
 | Gaspard | Michael Evan Halling |
@@ -645,12 +1124,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles Darnay | Michael Halling | Understudy/Swing |
+| Dr. Alexandre Manette; Jerry Cruncher; John Barsad | Fred Inkley | Understudy/Swing |
+| Ernest Defarge; Jerry Cruncher | Jay Lusteck | Understudy/Swing |
+| Ernest Defarge; Marquis St. Evremonde; Sydney Carton | James Moye | Understudy/Swing |
+| John Barsad; Mr. Jarvis Lorry | Tim Hartman | Understudy/Swing |
+| Little Gaspard; Little Lucie | Georgi James | Understudy/Swing |
+| Lucie Manette | Catherine Brunell | Understudy/Swing |
+| Lucie Manette; Madame Therese Defarge | Rebecca Robbins | Understudy/Swing |
+| Madame Therese Defarge; Miss Pross | Anne Tolpegin | Understudy/Swing |
+| Miss Pross | Jennifer Smith | Understudy/Swing |
+| Mr. Jarvis Lorry | William Thomas Evans | Understudy/Swing |
+| Swing | Jennifer Evans | Understudy/Swing |
+| Swing; Charles Darnay | Eric Van Tielen | Understudy/Swing |
+| Swing; Dr. Alexandre Manette; Marquis St. Evremonde | Randy Glass | Understudy/Swing |
+| Sydney Carton | Rob Richardson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Crony; English Judge; Gaspard; Turnkey | Randy Glass | Replacement Performer |
+| A Crony; Gabelle; Number Keeper | Eric Van Tielen | Replacement Performer |
+| Attorney General; Stryver | Raymond Jaramillo McLeod | Replacement Performer |
+| French President | Rob Richardson | Replacement Performer |
+| Gabelle; The Young Man | Dan Petrotta | Replacement Performer |
+| Seamstress | Alison Walla | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Nicholas Archer |
+| Associate Conductor | Paul Raiman |
+| Conductor | Kevin Stites |
+| Music Orchestrations | Edward B. Kessel |
+| Musical Director | Kevin Stites |
+| Musical Supervisor | Kevin Stites |
 | associate conductor | Paul Raiman |
 | lyricist | Jill Santoriello |
 | music arranger (additional arrangements) | Kevin Stites |
@@ -660,6 +1172,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Michael Arden |
+| Associate Choreographer | Parker Esse |
+| Choreographer | Warren Carlyle |
+| Director | Warren Carlyle |
+| Fight Director | Michael Rossmy |
+| Marketing Director | Sharon A Fordham |
+| Original Director | Michael Donald Edwards |
 | assistant director | Michael Arden |
 | associate choreographer | Parker Esse |
 | choreographer | Warren Carlyle |
@@ -669,6 +1188,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amelia Dombrowski |
+| Assistant Hair Designer | Ashley Ryan |
+| Assistant Lighting Designer | Graham Kindred, Jay Scott, Kathleen Dobbins |
+| Assistant to the Costume Designer | Caitlin Hunt |
+| Associate Costume Designer | Jacob A Climer |
+| Associate Lighting Designer | Michael Gottlieb |
+| Associate Set Designer | Heather Wolensky |
+| Associate Sound Designer | Wallace Flores |
+| Costume Design | David Zinn |
+| General Assistant to the Set Designer | Rebecca Lustig |
+| Hair Design | Tom Watson |
+| Lighting Design | Richard Pilbrow |
+| Make-Up Design | Jon Carter |
+| Scenic Design | Tony Walton |
+| Sound Design | Carl Casella, Domonic Sack |
 | assistant costume designer | Amelia Dombrowski |
 | assistant hair designer | Ashley Ryan |
 | assistant lighting designer | Jay Scott |
@@ -688,6 +1222,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Austin Nathaniel |
+| Associate Producer | David Bryant, Harry Casey, Spencer S. Brody |
+| Casting | Barry Moss, Bob Kale |
+| Company Manager | Robert Nolan |
+| Executive Producer | Barbra Russell, Ron Sharpe |
+| General Manager | Donald B. Frantz, Town Square Productions |
+| Press Representative | Jamie Morris, Judy Jacksina, Kaitlyn Marie Berg, The Jacksina Company, Inc. |
+| Producer | Alex Santoriello, Barbra Russell, Bernard Brogan, Fanok Entertainment, Gasperino Entertainment, Jim Barry, Joseph J. Grano, Mary Laminack, Nancy Audet, Paul Audet, Ron Sharpe, Sharon A Fordham, The Monagle Group, Theater Associates, Vincent Russell, William Broderick |
+| World Premiere Producer | Asolo Repertory Theatre |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Austin Nathaniel |
 | assistant to lead producer | Jordan Scott Gilbert |
@@ -703,6 +1247,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jason A. Quinn, Megan Schneid |
+| Production Stage Manager | Kim Vernace |
+| Stage Manager | Paul J Smith |
 | assistant stage manager | Megan Schneid |
 | production stage manager | Kim Vernace |
 | stage manager | Paul J Smith |
@@ -711,6 +1258,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Dave Phillips |
+| Cello | Laura Bontrager |
+| Clarinet/Bass Clarinet/Bassoon | Mark Thrasher |
+| Drums/Percussion | James Musto III |
+| Flute/Piccolo | Judith Mendenhall |
+| French Horn | Anthony Cecere, William De Vos |
+| Oboe/English Horn | Matt Dine |
+| Tenor Trombone/Bass Trombone/Tuba | Chris Olness |
+| Timpani/Percussion | Kory Grossman |
+| Trumpet | Terry Szor, Timothy Schadt |
+| Viola | Debra Shufelt Dine |
+| Violin | Conrad Harris, Martin Agee |
 | bass | Dave Phillips |
 | cello | Laura Bontrager |
 | clarinet/bass clarinet/bassoon | Mark Thrasher |
@@ -728,6 +1287,29 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Bob Krogstad, Kevin Stites, Wendy Bobbitt Cavett |
+| Associate Production Supervisor | Donald Oberpriller |
+| Associate Special Effects Design | Jeremy Chernick |
+| Based on the Novel <i>A Tale Of Two Cities</i> | Charles Dickens |
+| Book | Jill Santoriello |
+| Dance Captain | Randy Glass |
+| Dialect & Vocal Coach | Deborah Hecht |
+| Dramaturg | Tommy McArdle |
+| Fight Captain | Jay Lusteck |
+| Lyrics | Jill Santoriello |
+| Music | Jill Santoriello |
+| Music Arrangements | Edward B. Kessel |
+| Music Preparation | Anixter Rice Music Services |
+| Musical Coordinator | James Neglia |
+| Production Photographer | Carol Rosegg |
+| Production Supervisor | Christopher C Smith |
+| Promotions | Margery Singer Company |
+| Rehearsal Pianist | Annbritt duChateau, Nicholas Archer, Paul Raiman |
+| Special Effects Design | Gregory Meeh |
+| Special Effects Design Assistant | James Milkey |
+| Synthesizer | Nicholas Archer, Paul Raiman |
+| Synthesizer Programmer | David Rosenthal |
+| Technical Supervisor | Smitty/Theatersmith, Inc. |
 | dance captain | Randy Glass |
 | fight captain | Jay Lusteck |
 | musical coordinator | James Neglia |
@@ -780,13 +1362,10 @@ Act 2 opens with the storming of the Bastille. The Defarges have found the notes
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -198,6 +198,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; William"
+      performer: "John Dallimore"
+      person_id: "57222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amiens; Hymen"
+      performer: "Ian Hanson"
+      person_id: "47919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jaques de Boys"
+      performer: "Adam Kurakin"
+      person_id: "801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Forest Lord"
+      performer: "David Mace"
+      person_id: "22024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sir Oliver Martext"
+      performer: "Christopher Robb"
+      person_id: "18143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dennis; Ensemble"
+      performer: "Rod Willmott"
+      person_id: "95274"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,12 +248,28 @@ people:
       role: "director"
       name: "Clifford Williams"
       person_id: "19124"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Williams"
+      person_id: "19124"
     - department: "design"
       role: "costume designer"
       name: "Ralph Koltai"
       person_id: "91100"
     - department: "design"
       role: "lighting designer"
+      name: "Robert Ornbo"
+      person_id: "94623"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Lighting Design"
       name: "Robert Ornbo"
       person_id: "94623"
   producers:
@@ -224,8 +282,14 @@ people:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
   crew:
     - role: "production stage manager"
+      name: "Robert Findlay"
+      person_id: "94097"
+    - role: "Stage Manager"
       name: "Robert Findlay"
       person_id: "94097"
   orchestra: []
@@ -291,6 +355,7 @@ sources:
 | --- | --- |
 | Opened | 1974-12-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1974-12-08 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -307,10 +372,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adam | Blake Butler |
+| Amiens; Hymen | Ian Hanson |
 | Audrey | Gordon Kaye |
 | Celia | David Schofield |
 | Charles | John Flint |
 | Corin | John Gay |
+| Dennis; Ensemble | Rod Willmott |
 | Duke | Michael Beint |
 | Ensemble | Christopher Robb |
 | Ensemble | David Mace |
@@ -320,6 +387,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Adam Kurakin |
 | Ensemble | Raymund Dring |
 | Ensemble | Rod Willmott |
+| Ensemble; First Forest Lord | David Mace |
+| Ensemble; Jaques de Boys | Adam Kurakin |
+| Ensemble; Sir Oliver Martext | Christopher Robb |
+| Ensemble; William | John Dallimore |
 | Frederick | Gilbert Wynne |
 | Hymen | Ian Hanson |
 | Jacques | John Nettleton |
@@ -337,6 +408,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -345,12 +420,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Williams |
 | director | Clifford Williams |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ralph Koltai |
+| Lighting Design | Robert Ornbo |
+| Scenic Design | Ralph Koltai |
 | costume designer | Ralph Koltai |
 | lighting designer | Robert Ornbo |
 
@@ -358,6 +437,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Gifford / Wallace, Inc. |
+| Producer | S Hurok |
 | press representative | Inc. Gifford / Wallace |
 | producer | S Hurok |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -367,6 +448,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Robert Findlay |
 | production stage manager | Robert Findlay |
 
 ## Orchestra
@@ -377,6 +459,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | National Theatre |
+| Produced in Association with | Diana Shumlin, Herman Shumlin |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

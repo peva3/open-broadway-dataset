@@ -653,6 +653,272 @@ people:
       start: null
       end: null
       note: null
+    - character: "Petion"
+      performer: "Sy Altman"
+      person_id: "102443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Banjo"
+      performer: "Ismay Andrews"
+      person_id: "49039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Singing Ensemble"
+      performer: "Dora Bacote"
+      person_id: "24515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moca"
+      performer: "Isaac Baker"
+      person_id: "48849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "Thomas Bolden"
+      person_id: "104364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Siloka"
+      performer: "Rooney Branch"
+      person_id: "95888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Singing Ensemble"
+      performer: "Edna Brevard"
+      person_id: "27386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Wilhelmina Bridgewater"
+      person_id: "109904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Ena Brown"
+      person_id: "31003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "Ernest Brown"
+      person_id: "31457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Yafouoba"
+      performer: "Jack Carr"
+      person_id: "50127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper; Sanja"
+      performer: "Margaret Clinton"
+      person_id: "72342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Marie Clinton"
+      person_id: "73390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Darna; Ju-ju Stomper"
+      performer: "Ruby Cole"
+      person_id: "96716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corima"
+      performer: "Sally Ellis"
+      person_id: "97916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Adrienne Petain"
+      performer: "Nita Gale"
+      person_id: "85030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Singing Ensemble"
+      performer: "Millie Holmes"
+      person_id: "80011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Singing Ensemble"
+      performer: "Lillian Howard"
+      person_id: "67421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Victoria Hunt"
+      person_id: "107292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lemo; Men Singing Ensemble"
+      performer: "EA Jackson"
+      person_id: "26262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "Murray Jackson"
+      person_id: "83040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Augustine Joseph"
+      person_id: "7721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "Fred Lane"
+      person_id: "36509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kunka; Men Singing Ensemble"
+      performer: "Mulford Lee"
+      person_id: "82871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper; Trema"
+      performer: "Emma Moorehead"
+      person_id: "30880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "Arnold Nelson"
+      person_id: "6729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "Ed Perkins"
+      person_id: "26610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Lillian Pryor"
+      person_id: "67508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Geneva Reed"
+      person_id: "38078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Singing Ensemble"
+      performer: "Virginia Robinson"
+      person_id: "108008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble; Roko"
+      performer: "Walter Roper"
+      person_id: "109288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "Jo Stripling"
+      person_id: "55781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jubo; Luka"
+      performer: "Leonard Sturrup"
+      person_id: "66462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leoni"
+      performer: "Jerry Sylvon"
+      person_id: "55036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Capitola Taylor"
+      person_id: "14159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "William Waters"
+      person_id: "111683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bastaboo"
+      performer: "Richard Webb"
+      person_id: "93248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tanganya"
+      performer: "Ethel Williams"
+      person_id: "32235"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -677,15 +943,42 @@ people:
       role: "choral director"
       name: "Philomena Perry"
       person_id: "89951"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Heyward"
+      person_id: "24271"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip Ellis"
+      person_id: "pbp-philipellis"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Fredda Feranda"
+      person_id: "36743"
+    - department: "music"
+      role: "Choral Director"
+      name: "Philomena Perry"
+      person_id: "89951"
     - department: "direction"
       role: "director (staging)"
+      name: "Peter Morell"
+      person_id: "89344"
+    - department: "direction"
+      role: "Staging"
       name: "Peter Morell"
       person_id: "89344"
     - department: "design"
       role: "scenic designer"
       name: "Anthony Continer"
       person_id: "6150"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anthony Continer"
+      person_id: "6150"
+  producers:
+    - role: "Producer"
+      name: "John Mason"
+      person_id: "58075"
   crew: []
   orchestra: []
   replacements: []
@@ -751,6 +1044,7 @@ sources:
 | --- | --- |
 | Opened | 1934-11-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-11-28 |
 | Performances | 3 |
 | Intermissions | 1 |
@@ -767,21 +1061,30 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alvarez | Charles Ware |
+| Banjo | Ismay Andrews |
 | Banjo (Witch Woman) | Ismay Andrews |
+| Bastaboo | Richard Webb |
 | Bastaboo (Witch Doctor) | Richard Webb |
 | Bayla | Joseph Nealy |
 | Colonel Henri Petain | Howard Gould |
 | Congi | Olivette Miller |
+| Corima | Sally Ellis |
 | Corinna | Sally Ellis |
 | Court Crier | Ivan Lewis |
 | Court Guard | C M Davis |
 | Court Guard | CM Bootsie Davis |
 | Court Guard | James Cooper |
+| Darna; Ju-ju Stomper | Ruby Cole |
 | Francois | Barrington Guy |
+| Girl Singing Ensemble | Virginia Robinson |
+| Girl Singing Ensemble | Dora Bacote |
+| Girl Singing Ensemble | Edna Brevard |
 | Girl Singing Ensemble | Ethel Owen |
 | Girl Singing Ensemble | Hannah Lance |
+| Girl Singing Ensemble | Lillian Howard |
 | Girl Singing Ensemble | Mary Alice Stripling |
 | Girl Singing Ensemble | Mary Brown |
+| Girl Singing Ensemble | Millie Holmes |
 | Girl Singing Ensemble | Ora Hines |
 | Girls' Singing Ensemble | Virginia Robinson |
 | Girls' Singing Ensemble | Dora Bacote |
@@ -800,33 +1103,57 @@ No pre-Broadway engagement recorded.
 | Ju-Ju Stamper | Margaret Clinton |
 | Ju-Ju Stamper | Marie Clinton |
 | Ju-Ju Stamper | Augustine Joseph |
+| Ju-ju Stomper | Victoria Hunt |
 | Ju-ju Stomper | Viola Gibson |
+| Ju-ju Stomper | Wilhelmina Bridgewater |
+| Ju-ju Stomper | Capitola Taylor |
 | Ju-ju Stomper | Elmina Padgett |
 | Ju-ju Stomper | Emily Malloy |
 | Ju-ju Stomper | Emma Moorehead |
+| Ju-ju Stomper | Ena Brown |
 | Ju-ju Stomper | Ernestine Robinson |
 | Ju-ju Stomper | Evelyn Brevard |
 | Ju-ju Stomper | Florence Gould |
+| Ju-ju Stomper | Geneva Reed |
 | Ju-ju Stomper | Helen Taylor |
+| Ju-ju Stomper | Lillian Pryor |
+| Ju-ju Stomper | Marie Clinton |
 | Ju-ju Stomper | Mary Lewis |
+| Ju-ju Stomper | Augustine Joseph |
 | Ju-ju Stomper | Mildred Kelly |
 | Ju-ju Stomper | Nancy Hunt |
 | Ju-ju Stomper | Beatrice Lewis |
 | Ju-ju Stomper | Ruby Cole |
+| Ju-ju Stomper; Sanja | Margaret Clinton |
+| Ju-ju Stomper; Trema | Emma Moorehead |
 | Jubo | Leonard Sturrup |
+| Jubo; Luka | Leonard Sturrup |
 | King Yafouba | Jack Carr |
+| King Yafouoba | Jack Carr |
 | Kini | Douglas Martin |
 | Kunka | Mulford Lee |
+| Kunka; Men Singing Ensemble | Mulford Lee |
+| Lemo; Men Singing Ensemble | EA Jackson |
+| Leoni | Jerry Sylvon |
 | Leoni (Officer of the Foreign Legion) | Jerry Sylvon |
+| Men Singing Ensemble | Thomas Bolden |
+| Men Singing Ensemble | William Waters |
 | Men Singing Ensemble | Cashious Hall |
 | Men Singing Ensemble | Charles Ford |
 | Men Singing Ensemble | EA Jackson |
+| Men Singing Ensemble | Ed Perkins |
+| Men Singing Ensemble | Ernest Brown |
+| Men Singing Ensemble | Fred Lane |
 | Men Singing Ensemble | Gordon Osborne |
 | Men Singing Ensemble | Andrew Harding |
+| Men Singing Ensemble | Jo Stripling |
 | Men Singing Ensemble | Lee David |
 | Men Singing Ensemble | Leon Threadgill |
+| Men Singing Ensemble | Arnold Nelson |
+| Men Singing Ensemble | Murray Jackson |
 | Men Singing Ensemble | Robert Price |
 | Men Singing Ensemble | Roy De+Lapina |
+| Men Singing Ensemble; Roko | Walter Roper |
 | Mens' Singing Ensemble | Thomas Bolden |
 | Mens' Singing Ensemble | William Waters |
 | Mens' Singing Ensemble | E A Jackson |
@@ -837,9 +1164,12 @@ No pre-Broadway engagement recorded.
 | Mens' Singing Ensemble | Arnold Nelson |
 | Mens' Singing Ensemble | Mulforo Lee |
 | Mens' Singing Ensemble | Murray Jackson |
+| Mme. Adrienne Petain | Nita Gale |
 | Mme. Adrienne Retain | Nita Gale |
+| Moca | Isaac Baker |
 | Moca (African Jumper) | Isaac Baker |
 | Nuba | Alexander Adderly |
+| Petion | Sy Altman |
 | Petion (Officer of the Foreign Legion) | Sy Altman |
 | Poungla | Earl Carter |
 | Prince Sayonga | Walter Richardson |
@@ -850,8 +1180,10 @@ No pre-Broadway engagement recorded.
 | Rastus | Dan C Michaels |
 | Roko | Walter Roper |
 | Rufus | Joseph Byrd |
+| Siloka | Rooney Branch |
 | Siloka (African Jumper) | Rooney Branch |
 | Sonny | Leo Bailey |
+| Tanganya | Ethel Williams |
 | Tanganya (Ritual Dancer) | Ethel Williams |
 | Wamba | Gretchen Branch |
 | Zebo | Ernest Adderly |
@@ -862,10 +1194,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Philomena Perry |
+| Musical Director | Donald Heyward |
+| Orchestrator | Fredda Feranda, Philip Ellis |
 | choral director | Philomena Perry |
 | composer | Donald Heyward |
 | lyricist (additional) | Abe Tuvim |
@@ -876,17 +1215,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Peter Morell |
 | director (staging) | Peter Morell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Anthony Continer |
 | scenic designer | Anthony Continer |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | John Mason |
 
 ## Stage Crew
 
@@ -898,7 +1241,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Lyrics | Abe Tuvim |
+| Book | Donald Heyward |
+| Lyrics | Donald Heyward |
+| Music | Donald Heyward |
 
 ## Box Office
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1927-07-05"
       end: "1927-09-24"
@@ -422,6 +422,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Snowball"
+      person_id: "pbp-snowball"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -442,6 +449,18 @@ people:
       role: "music arranger"
       name: "Joseph Nussbaum"
       person_id: "59889"
+    - department: "music"
+      role: "Musical Director"
+      name: "Carlton Kelsey"
+      person_id: "14566"
+    - department: "music"
+      role: "Conductor"
+      name: "Anthony Giannitto"
+      person_id: "6171"
+    - department: "music"
+      role: "Composer"
+      name: "Milton Ager"
+      person_id: "80048"
     - department: "direction"
       role: "choreographer"
       name: "John Boyle"
@@ -450,14 +469,37 @@ people:
       role: "director"
       name: "W J Wilson"
       person_id: "108516"
+    - department: "direction"
+      role: "Director"
+      name: "W J Wilson"
+      person_id: "108516"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Boyle"
+      person_id: "56947"
     - department: "design"
       role: "costume designer"
       name: "Robert Stevenson"
       person_id: "94848"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Stevenson"
+      person_id: "94848"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mahieu"
+      person_id: "pbp-mahieu"
+    - department: "design"
+      role: "Costume Design"
+      name: "Orry Kelly"
+      person_id: "86174"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Duo Art Productions, Inc."
+      person_id: "pbp-duoartproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -515,7 +557,7 @@ sources:
 
 # Padlocks of 1927
 
-*Original musical · opened 05 July 1927 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 05 July 1927 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -523,11 +565,12 @@ sources:
 | --- | --- |
 | Opened | 1927-07-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-09-24 |
 | Performances | 95 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -594,6 +637,7 @@ No pre-Broadway engagement recorded.
 | Performer | Rosalie Williams |
 | Performer | Rosemary Ryder |
 | Performer | Ruth Grady |
+| Performer | Snowball |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -601,10 +645,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Milton Ager |
+| Conductor | Anthony Giannitto |
+| Musical Director | Carlton Kelsey |
 | composer | Henry H Tobias |
 | conductor | Anthony Giannitto |
 | music arranger | Joseph Nussbaum |
@@ -614,6 +665,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | John Boyle |
+| Director | W J Wilson |
 | choreographer | John Boyle |
 | director | W J Wilson |
 
@@ -621,12 +674,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mahieu, Orry Kelly, Robert Stevenson |
 | costume designer | Robert Stevenson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Duo Art Productions, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -641,6 +696,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Ballard MacDonald, Paul Gerard Smith |
+| Featured Songs | Billy Rose |
+| Featured Songs with Lyrics | Ballard MacDonald, Jack Yellen |
+| Lyrics | Billy Rose |
+| Music | Henry H Tobias, Jesse Greer, Lee David |
+| Music Arrangements | Joseph Nussbaum |
 | bookwriter | Paul Gerard Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

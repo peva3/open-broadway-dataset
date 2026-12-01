@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-01-30"
   opening: "1983-02-22"
   closing: "1983-02-22"
 counts:
-  previews: null
+  previews: 13
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Eve Arden"
+      person_id: "32752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stinky Holloway"
+      performer: "Scott Evans"
+      person_id: "pbp-scottevans"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hedda Holloway; Lauraine Holloway Fay; Nurse Dagmar; Snooks Keene"
+      performer: "Suzanne Henry"
+      person_id: "102343"
+      covers: null
+      start: null
+      end: null
+    - character: "Howie Keene; Joe Buffalo Dance; Sidney Holloway; Stinky Holloway"
+      performer: "Anderson Matthews"
+      person_id: "4508"
+      covers: null
+      start: null
+      end: null
+    - character: "Nelson Fay"
+      performer: "Dennis Florzak"
+      person_id: "23036"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,8 +147,16 @@ people:
       role: "musical supervisor"
       name: "Ken Lundie"
       person_id: "63188"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Ken Lundie"
+      person_id: "63188"
     - department: "direction"
       role: "director"
+      name: "John Roach"
+      person_id: "58439"
+    - department: "direction"
+      role: "Director"
       name: "John Roach"
       person_id: "58439"
     - department: "design"
@@ -135,11 +175,37 @@ people:
       role: "sound designer"
       name: "Stewart Werner"
       person_id: "101766"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Carver Sullivan"
+      person_id: "57097"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Chuck London Media"
+      person_id: "pbp-chucklondonmedia"
+    - department: "design"
+      role: "Sound Design"
+      name: "Stewart Werner"
+      person_id: "101766"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "Ricka Kanter Fisher"
+      person_id: "93369"
+    - role: "Producer"
+      name: "Force Ten Productions, Inc."
+      person_id: "pbp-forcetenproductionsinc"
+    - role: "Associate Producer"
       name: "Ricka Kanter Fisher"
       person_id: "93369"
   crew:
@@ -149,6 +215,12 @@ people:
     - role: "production stage manager"
       name: "Jerry Bihm"
       person_id: "54888"
+    - role: "Production Stage Manager"
+      name: "Jerry Bihm"
+      person_id: "54888"
+    - role: "Stage Manager"
+      name: "Clifford Schwartz"
+      person_id: "19112"
   orchestra: []
   replacements: []
 box_office:
@@ -180,11 +252,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -219,7 +288,8 @@ A notorious flop, it is now widely considered the standard of awfulness against 
 | Field | Value |
 | --- | --- |
 | Opened | 1983-02-22 |
-| Previewed from | — |
+| Previewed from | 1983-01-30 |
+| Previews | 13 |
 | Closed | 1983-02-22 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -246,29 +316,45 @@ No pre-Broadway engagement recorded.
 | Sidney Holloway | Dennis Florzak |
 | Sidney Holloway | Anderson Matthews |
 | Snooks Keene | June Gable |
+| Stinky Holloway | Scott Evans |
+| Unnamed role | Eve Arden |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hedda Holloway; Lauraine Holloway Fay; Nurse Dagmar; Snooks Keene | Suzanne Henry | Understudy/Swing |
+| Howie Keene; Joe Buffalo Dance; Sidney Holloway; Stinky Holloway | Anderson Matthews | Understudy/Swing |
+| Nelson Fay | Dennis Florzak | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Supervisor | Ken Lundie |
 | musical supervisor | Ken Lundie |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Roach |
 | director | John Roach |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Carver Sullivan |
+| Lighting Design | Pat Collins |
+| Scenic Design | Marjorie Kellogg |
+| Sound Design | Chuck London Media, Stewart Werner |
 | costume designer | John Carver Sullivan |
 | lighting designer | Pat Collins |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -278,6 +364,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant to the General Manager | Dorothy Finn |
+| Associate Producer | Ricka Kanter Fisher |
+| Casting | Pulvino &amp; Howard, Ltd., Stuart Howard |
+| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
+| General Press Representative | Betty Lee Hunt, Hunt / Pucci Associates, James Sapp, Maria Cristina Pucci, Maurice Turet |
+| Producer | Force Ten Productions, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Ricka Kanter Fisher |
 | casting | Stuart Howard |
@@ -289,6 +382,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jerry Bihm |
+| Stage Manager | Clifford Schwartz |
 | production stage manager | Jerry Bihm |
 | stage manager | Clifford Schwartz |
 
@@ -300,6 +395,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Kellogg | Matthew Bliss |
+| Dance Coordinator | Mary Jane Houdina |
+| Logo Art | Joseph Bahl |
+| Playwright | Arthur Bicknell |
+| Production Photographer | Gerry Goodstein |
+| Production Property Person | Laura Koch |
+| Set Decoration | David Smith |
+| Stage Violence | Kent Shelton |
+| Technical Supervisor | Jeremiah J Harris |
 | playwright | Arthur Bicknell |
 | production photographer | Gerry Goodstein |
 | technical supervisor | Jeremiah Harris |
@@ -323,15 +427,13 @@ The Holloway family arrives at the "Wild Moose Lodge", which they have recently 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

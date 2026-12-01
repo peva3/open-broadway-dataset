@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-03-24"
   opening: "2010-04-20"
   closing: "2011-04-24"
 counts:
   previews: null
-  performances: 0
+  performances: 422
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "2010-04-20"
       end: "2011-04-24"
@@ -205,7 +205,149 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Van Hughes"
+      person_id: "106674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Davey Havok"
+      person_id: "pbp-daveyhavok"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Melissa Etheridge"
+      person_id: "pbp-melissaetheridge"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Billie Joe Armstrong"
+      person_id: "pbp-billiejoearmstrong"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Kappus"
+      person_id: "pbp-jasonkappus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Larsen"
+      person_id: "21961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Justin Guarini"
+      person_id: "61570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Libby Winters"
+      person_id: "67153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeanna de+Waal"
+      person_id: "53924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Andrew Call"
+      person_id: "4667"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Johnny; Tunny; Will"
+      performer: "Van Hughes"
+      person_id: "106674"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; St. Jimmy"
+      performer: "Joshua Kobak"
+      person_id: "60361"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Omar Lopez Cepero"
+      person_id: "86064"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; The Extraordinary Girl"
+      performer: "Aspen Vincent"
+      person_id: "7507"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnny"
+      performer: "Chase Peacock"
+      person_id: "17433"
+      covers: null
+      start: null
+      end: null
+    - character: "Will"
+      performer: "Declan Bennett"
+      person_id: "22754"
+      covers: null
+      start: null
+      end: null
+    - character: "Tunny"
+      performer: "Ben Thompson"
+      person_id: "9319"
+      covers: null
+      start: null
+      end: null
+    - character: "Heather; Whatsername"
+      performer: "Leslie McDonel"
+      person_id: "66731"
+      covers: null
+      start: null
+      end: null
+    - character: "Heather; The Extraordinary Girl"
+      performer: "Libby Winters"
+      person_id: "67153"
+      covers: null
+      start: null
+      end: null
+    - character: "Whatsername"
+      performer: "Christina Sajous"
+      person_id: "17877"
+      covers: null
+      start: null
+      end: null
+    - character: "St. Jimmy"
+      performer: "Andrew Call"
+      person_id: "4667"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -215,6 +357,26 @@ people:
       person_id: "53074"
     - department: "music"
       role: "music arranger"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Music Director"
+      name: "Carmel Dean"
+      person_id: "14595"
+    - department: "music"
+      role: "Conductor"
+      name: "Carmel Dean"
+      person_id: "14595"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jared Stein"
+      person_id: "53074"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Music Supervisor"
       name: "Tom Kitt"
       person_id: "105470"
     - department: "direction"
@@ -233,6 +395,34 @@ people:
       role: "choreographer"
       name: "Steven Hoggett"
       person_id: "101660"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Steven Hoggett"
+      person_id: "101660"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Johanna McKeon"
+      person_id: "56696"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Lorin Latarro"
+      person_id: "68668"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Austin Regan"
+      person_id: "7799"
+    - department: "direction"
+      role: "Artistic Director, Berkeley Repertory Theatre"
+      name: "Tony Taccone"
+      person_id: "105977"
+    - department: "direction"
+      role: "Managing Director, Berkeley Repertory Theatre"
+      name: "Susan Medak"
+      person_id: "102146"
     - department: "design"
       role: "associate lighting designer"
       name: "Aaron Sporer"
@@ -297,6 +487,70 @@ people:
       role: "wig designer"
       name: "Leah Loukas"
       person_id: "65503"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Costume Design"
+      name: "Andrea Lauer"
+      person_id: "4588"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Video and Projection Design"
+      name: "Darrel Maloney"
+      person_id: "21308"
+    - department: "design"
+      role: "Hair Design"
+      name: "Brandon Dailey"
+      person_id: "12646"
+    - department: "design"
+      role: "Wig Design"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Amy Jean Wright"
+      person_id: "pbp-amyjeanwright"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Edward Coco"
+      person_id: "27773"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Chloe Chapin"
+      person_id: "17645"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Sporer"
+      person_id: "505"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Ashley Hanson"
+      person_id: "7479"
+    - department: "design"
+      role: "Associate Video/Projection Designer"
+      name: "Dan Scully"
+      person_id: "20743"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Damon Pelletier"
+      person_id: "20592"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Janice Lopez"
+      person_id: "52991"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Benjamin Travis"
+      person_id: "9453"
   producers:
     - role: "producer (in association with)"
       name: "John Pinckard"
@@ -307,6 +561,87 @@ people:
     - role: "associate producer"
       name: "Tix Productions"
       person_id: "105176"
+    - role: "Producer"
+      name: "Tom Hulce"
+      person_id: "105451"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Stephen Hendel"
+      person_id: "pbp-stephenhendel"
+    - role: "Producer"
+      name: "Vivek J. Tiwary"
+      person_id: "pbp-vivekjtiwary"
+    - role: "Producer"
+      name: "Gary Kaplan"
+      person_id: "37722"
+    - role: "Producer"
+      name: "Aged in Wood"
+      person_id: "pbp-agedinwood"
+    - role: "Producer"
+      name: "Burnt Umber Productions"
+      person_id: "13526"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Latitude Link"
+      person_id: "pbp-latitudelink"
+    - role: "Producer"
+      name: "Hop Theatricals"
+      person_id: "47222"
+    - role: "Producer"
+      name: "Jeffrey Finn"
+      person_id: "54293"
+    - role: "Producer"
+      name: "Larry Welk"
+      person_id: "64823"
+    - role: "Producer"
+      name: "Chris Bensinger"
+      person_id: "pbp-chrisbensinger"
+    - role: "Producer"
+      name: "Michael Filerman"
+      person_id: "78660"
+    - role: "Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Producer"
+      name: "Deborah Barrera"
+      person_id: "pbp-deborahbarrera"
+    - role: "Producer"
+      name: "Allan S. Gordon"
+      person_id: "pbp-allansgordon"
+    - role: "Producer"
+      name: "Elan McAllister"
+      person_id: "pbp-elanmcallister"
+    - role: "Producer"
+      name: "Berkeley Repertory Theatre"
+      person_id: "pbp-berkeleyrepertorytheatre"
+    - role: "Associate Producer"
+      name: "SenovvA"
+      person_id: "pbp-senovva"
+    - role: "Associate Producer"
+      name: "Tix Productions"
+      person_id: "105176"
+    - role: "Associate Producer"
+      name: "Tracy Straus and Barney Straus"
+      person_id: "pbp-tracystrausandbarneystraus"
+    - role: "Associate Producer"
+      name: "Lorenzo Thione"
+      person_id: "pbp-lorenzothione"
+    - role: "Associate Producer"
+      name: "Jay Kuo"
+      person_id: "53303"
+    - role: "Associate Producer"
+      name: "Pat Magnarella"
+      person_id: "pbp-patmagnarella"
+    - role: "Associate Producer"
+      name: "Christopher Maring"
+      person_id: "pbp-christophermaring"
   crew:
     - role: "assistant stage manager"
       name: "Bethany Russell"
@@ -317,6 +652,15 @@ people:
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Freda Farrell"
+      person_id: "36726"
+    - role: "Assistant Stage Manager"
+      name: "Bethany Russell"
+      person_id: "10363"
   orchestra:
     - instrument: "guitar 2"
       performer: "Alec Berlin"
@@ -354,7 +698,87 @@ people:
       performer: "Trey Files"
       person_id: "106154"
       chair: null
-  replacements: []
+    - instrument: "Keyboard/Accordion"
+      performer: "Carmel Dean"
+      person_id: "14595"
+      chair: null
+    - instrument: "Bass"
+      performer: "Dan Grennes"
+      person_id: "20655"
+      chair: null
+    - instrument: "Cello"
+      performer: "Amy Ralske"
+      person_id: "4419"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Trey Files"
+      person_id: "106154"
+      chair: null
+    - instrument: "Guitar 1"
+      performer: "Michael Aarons"
+      person_id: "78404"
+      chair: null
+    - instrument: "Guitar 2"
+      performer: "Alec Berlin"
+      person_id: "2381"
+      chair: null
+    - instrument: "Viola"
+      performer: "Alissa Smith"
+      person_id: "3617"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Wallace Smith"
+      person_id: "108853"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sean Wing"
+      person_id: "pbp-seanwing"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Chase Peacock"
+      person_id: "17433"
+      character: "Ensemble; Johnny; St. Jimmy"
+    - role: "Replacement Performer"
+      name: "Krystina Alabado"
+      person_id: "64199"
+      character: "Ensemble; The Extraordinary Girl; Whatsername"
+    - role: "Replacement Performer"
+      name: "Jason Kappus"
+      person_id: "pbp-jasonkappus"
+      character: "Ensemble; Tunny; Will"
+    - role: "Replacement Performer"
+      name: "Sydney James Harcourt"
+      person_id: "102546"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Mikey Winslow"
+      person_id: "79660"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jennifer Bowles"
+      person_id: "pbp-jenniferbowles"
+      character: "Swing; Heather"
+    - role: "Replacement Performer"
+      name: "Sean Michael Murray"
+      person_id: "pbp-seanmichaelmurray"
+      character: "Swing; Johnny"
+    - role: "Replacement Performer"
+      name: "P. J. Griffith"
+      person_id: "pbp-pjgriffith"
+      character: "Swing; St. Jimmy"
+    - role: "Replacement Performer"
+      name: "Corbin Reid"
+      person_id: "19722"
+      character: "Swing; Whatsername"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-03-28"
@@ -713,11 +1137,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -743,7 +1165,7 @@ sources:
 
 # American Idiot
 
-*Original musical · opened 20 April 2010 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 20 April 2010 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -756,12 +1178,13 @@ The book was written by Armstrong and …
 | Field | Value |
 | --- | --- |
 | Opened | 2010-04-20 |
-| Previewed from | — |
+| Previewed from | 2010-03-24 |
+| Previews | unknown |
 | Closed | 2011-04-24 |
-| Performances | unknown |
+| Performances | 422 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -779,6 +1202,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Gerard Canonico |
 | Ensemble | Alysha Umphress |
 | Ensemble | Andrew C Call |
+| Ensemble | Andrew Call |
 | Ensemble | Joshua Henry |
 | Ensemble | Krystina Alabado |
 | Ensemble | Leslie McDonel |
@@ -794,6 +1218,15 @@ No pre-Broadway engagement recorded.
 | St. Jimmy | Tony Vincent |
 | The Extraordinary Girl | Christina Sajous |
 | Tunny | Stark Sands |
+| Unnamed role | Van Hughes |
+| Unnamed role | David Larsen |
+| Unnamed role | Jeanna de+Waal |
+| Unnamed role | Justin Guarini |
+| Unnamed role | Libby Winters |
+| Unnamed role | Billie Joe Armstrong |
+| Unnamed role | Davey Havok |
+| Unnamed role | Jason Kappus |
+| Unnamed role | Melissa Etheridge |
 | Whatsername | Rebecca Naomi Jones |
 | Will | Van Hughes |
 | Will | Michael Esper |
@@ -802,12 +1235,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Heather; The Extraordinary Girl | Libby Winters | Understudy/Swing |
+| Heather; Whatsername | Leslie McDonel | Understudy/Swing |
+| Johnny | Chase Peacock | Understudy/Swing |
+| Johnny; Tunny; Will | Van Hughes | Understudy/Swing |
+| St. Jimmy | Andrew Call | Understudy/Swing |
+| Swing | Lorin Latarro | Understudy/Swing |
+| Swing | Omar Lopez Cepero | Understudy/Swing |
+| Swing; St. Jimmy | Joshua Kobak | Understudy/Swing |
+| Swing; The Extraordinary Girl | Aspen Vincent | Understudy/Swing |
+| Tunny | Ben Thompson | Understudy/Swing |
+| Whatsername | Christina Sajous | Understudy/Swing |
+| Will | Declan Bennett | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Wallace Smith | Replacement Performer |
+| Ensemble | Sean Wing | Replacement Performer |
+| Ensemble; Johnny; St. Jimmy | Chase Peacock | Replacement Performer |
+| Ensemble; The Extraordinary Girl; Whatsername | Krystina Alabado | Replacement Performer |
+| Ensemble; Tunny; Will | Jason Kappus | Replacement Performer |
+| Swing | Sydney James Harcourt | Replacement Performer |
+| Swing | Mikey Winslow | Replacement Performer |
+| Swing; Heather | Jennifer Bowles | Replacement Performer |
+| Swing; Johnny | Sean Michael Murray | Replacement Performer |
+| Swing; St. Jimmy | P. J. Griffith | Replacement Performer |
+| Swing; Whatsername | Corbin Reid | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jared Stein |
+| Conductor | Carmel Dean |
+| Music Director | Carmel Dean |
+| Music Orchestrations | Tom Kitt |
+| Music Supervisor | Tom Kitt |
 | associate conductor | Jared Stein |
 | music arranger | Tom Kitt |
 
@@ -815,6 +1282,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Berkeley Repertory Theatre | Tony Taccone |
+| Assistant Director | Austin Regan |
+| Associate Choreographer | Lorin Latarro |
+| Associate Director | Johanna McKeon |
+| Choreographer | Steven Hoggett |
+| Director | Michael Mayer |
+| Managing Director, Berkeley Repertory Theatre | Susan Medak |
 | assistant director | Austin Regan |
 | associate director | Johanna McKeon |
 | choreographer | Steven Hoggett |
@@ -824,6 +1298,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Janice Lopez |
+| Assistant Lighting Designer | Benjamin Travis |
+| Assistant Set Designer | Damon Pelletier |
+| Associate Costume Designer | Chloe Chapin |
+| Associate Lighting Designer | Aaron Sporer |
+| Associate Set Designer | Edward Coco |
+| Associate Sound Designer | Ashley Hanson |
+| Associate Video/Projection Designer | Dan Scully |
+| Costume Design | Andrea Lauer |
+| Hair Design | Brandon Dailey |
+| Lighting Design | Kevin Adams |
+| Make-Up Design | Amy Jean Wright |
+| Scenic Design | Christine Jones |
+| Sound Design | Brian Ronan |
+| Video and Projection Design | Darrel Maloney |
+| Wig Design | Leah J Loukas |
 | assistant costume designer | Janice Lopez |
 | assistant lighting designer | Benjamin Travis |
 | assistant scenic designer | Damon Pelletier |
@@ -845,6 +1335,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Rachel Scheer |
+| Associate Producer | Christopher Maring, Jay Kuo, Lorenzo Thione, Pat Magnarella, SenovvA, Tix Productions, Tracy Straus and Barney Straus |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Kimberly Helms |
+| General Manager | Abbie M Strassler |
+| General Press Representative | The Hartman Group |
+| Interactive Marketing | Situation Interactive |
+| Marketing | Type A Marketing |
+| Press Representative | Alyssa Hart, Leslie Papa, Michael Hartman |
+| Producer | Aged in Wood, Allan S. Gordon, Berkeley Repertory Theatre, Burnt Umber Productions, Carl Moellenberg, Chris Bensinger, Deborah Barrera, Elan McAllister, Gary Kaplan, Hop Theatricals, Ira Pittelman, Jeffrey Finn, Larry Welk, Latitude Link, Michael Filerman, Ruth Hendel, Scott M. Delman, Stephen Hendel, Tom Hulce, Vivek J. Tiwary |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Rachel Scheer |
 | associate producer | Tix Productions |
@@ -860,6 +1361,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bethany Russell |
+| Production Stage Manager | James Harker |
+| Stage Manager | Freda Farrell |
 | assistant stage manager | Bethany Russell |
 | production stage manager | James Harker |
 | stage manager | Freda Farrell |
@@ -868,6 +1372,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Dan Grennes |
+| Cello | Amy Ralske |
+| Drums/Percussion | Trey Files |
+| Guitar 1 | Michael Aarons |
+| Guitar 2 | Alec Berlin |
+| Keyboard Programmer | Randy Cohen |
+| Keyboard/Accordion | Carmel Dean |
+| Viola | Alissa Smith |
+| Violin | Cenovia Cummins |
 | bass | Dan Grennes |
 | cello | Amy Ralske |
 | drums/percussion | Trey Files |
@@ -882,6 +1395,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Ben Thompson |
+| Book | Billie Joe Armstrong, Michael Mayer |
+| Dance Captain | Lorin Latarro |
+| Flying | Flying by Foy |
+| Lyrics | Billie Joe Armstrong, Green Day |
+| Music | Green Day |
+| Music Arrangements | Tom Kitt |
+| Music Coordinator | Michael Keller |
+| Music Preparation | Colleen Darnall |
+| Photographer | Doug Hamilton |
+| Produced in Association with | Awaken Entertainment, John Arthur Pinckard, John Domo |
+| Production Vocal Supervisor | Liz Caplan |
+| Technical Supervisor | Hudson Theatrical Associates |
+| World Premiere Produced in September 2009 by | Berkeley Repertory Theatre |
 | assistant dance captain | Ben Thompson |
 | bookwriter | Michael Mayer |
 | dance captain | Lorin Latarro |
@@ -936,12 +1463,9 @@ Back in the city, Johnny refuses some dope from Jimmy and instead chooses to rev
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

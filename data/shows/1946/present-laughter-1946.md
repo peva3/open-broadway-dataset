@@ -115,6 +115,10 @@ people:
       role: "director (staging)"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Staging"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -123,7 +127,18 @@ people:
       role: "costume designer"
       name: "Sylvia Saal"
       person_id: "102714"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sylvia Saal"
+      person_id: "102714"
+  producers:
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
   crew: []
   orchestra: []
   replacements: []
@@ -198,6 +213,7 @@ Coward starred as Garry during the original run, which began with a long provinc
 | --- | --- |
 | Opened | 1946-10-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-03-15 |
 | Performances | 158 |
 | Intermissions | 0 |
@@ -231,6 +247,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,18 +259,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John C Wilson |
 | director (staging) | John C Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sylvia Saal |
+| Scenic Design | Donald Oenslager |
 | costume designer | Sylvia Saal |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | John C Wilson |
 
 ## Stage Crew
 
@@ -264,6 +289,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 
 ## Box Office

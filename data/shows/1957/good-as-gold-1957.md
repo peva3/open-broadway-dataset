@@ -142,12 +142,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "McFadden; Policeman"
+      performer: "Dana Elcar"
+      person_id: "20786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Committeemen; U.S. Storage Vault Director"
+      performer: "Hugh Evans"
+      person_id: "47659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commentator; Radio Announcer"
+      performer: "Edward Fuller"
+      person_id: "27897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Committeemen; Pilsudski"
+      performer: "Lou Gilbert"
+      person_id: "68887"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Director"
       name: "Albert Marre"
       person_id: "2158"
     - department: "design"
@@ -162,6 +194,18 @@ people:
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert Alloy"
+      person_id: "1997"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. Angus Equities"
@@ -172,10 +216,22 @@ people:
     - role: "producer (in association with)"
       name: "William Myers"
       person_id: "111219"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   crew:
     - role: "stage manager"
       name: "Paul Davis"
       person_id: "87542"
+    - role: "Production Manager"
+      name: "Billy Matthews"
+      person_id: "11573"
+    - role: "Stage Manager"
+      name: "Paul Davis"
+      person_id: "87543"
+    - role: "Stage Manager"
+      name: "Clarence Stemler"
+      person_id: "18656"
   orchestra: []
   replacements: []
 box_office:
@@ -262,6 +318,7 @@ sources:
 | --- | --- |
 | Opened | 1957-03-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-03-09 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -280,6 +337,9 @@ No pre-Broadway engagement recorded.
 | Barbara | Loretta Leversee |
 | Benjamin | Roddy McDowall |
 | Caucus Room Guard | Clement Brace |
+| Commentator; Radio Announcer | Edward Fuller |
+| Committeemen; Pilsudski | Lou Gilbert |
+| Committeemen; U.S. Storage Vault Director | Hugh Evans |
 | Congressman Fairweather | Paul Ford |
 | Congressman Jason | Robert Emhardt |
 | Doc Penny | Zero Mostel |
@@ -287,6 +347,7 @@ No pre-Broadway engagement recorded.
 | Jail Officer | Tom Ahearne |
 | McDougal | John Harkins |
 | McFadden | Dana Elcar |
+| McFadden; Policeman | Dana Elcar |
 | Photographer | Todd Patterson |
 | Pilsudski | Lou Gilbert |
 | Radio Announcer | Edward Fuller |
@@ -300,6 +361,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -308,12 +373,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Albert Marre |
 | director | Albert Marre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Albert Alloy |
+| Scenic Design | Peter Larkin |
 | costume designer | Noel Taylor |
 | lighting designer | Albert Alloy |
 | scenic designer | Peter Larkin |
@@ -322,6 +391,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Samuel H Schwartz |
+| Press Representative | Ben Washer |
+| Producer | Cheryl Crawford |
 | press representative | Ben Washer |
 | producer | Cheryl Crawford |
 | producer (by arrangement with) | Ltd. Angus Equities |
@@ -331,6 +403,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Billy Matthews |
+| Stage Manager | Clarence Stemler, Paul Davis |
 | stage manager | Paul Davis |
 
 ## Orchestra
@@ -341,6 +415,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Book by | Alfred Toombs |
+| Produced by Arrangement with | Angus Equities, Ltd. |
+| Produced in Association With | William Myers |
+| Writer | John Patrick |
 | playwright | John Patrick |
 | production assistant | Sylvia Drulie |
 

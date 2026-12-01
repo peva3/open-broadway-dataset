@@ -13,8 +13,8 @@ dates:
   opening: "2008-10-23"
   closing: "2009-02-22"
 counts:
-  previews: null
-  performances: 0
+  previews: 24
+  performances: 140
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -65,7 +65,54 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bobby Gould"
+      performer: "Jeremy Piven"
+      person_id: "54745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William H. Macy"
+      person_id: "pbp-williamhmacy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordan Lage"
+      person_id: "59258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Norbert Leo Butz"
+      person_id: "85246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Fox"
+      performer: "Raul Esparza"
+      person_id: "91447"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bobby Gould; Charlie Fox"
+      performer: "Jordan Lage"
+      person_id: "59258"
+      covers: null
+      start: null
+      end: null
+    - character: "Karen"
+      performer: "Eloise Mumford"
+      person_id: "30202"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -81,6 +128,18 @@ people:
       role: "director"
       name: "Neil Pepe"
       person_id: "84160"
+    - department: "direction"
+      role: "Director"
+      name: "Neil Pepe"
+      person_id: "84160"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jaime Castaneda"
+      person_id: "51072"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J David Brimmer"
+      person_id: "49359"
     - department: "design"
       role: "associate costume designer"
       name: "Bobby Tilley"
@@ -105,6 +164,42 @@ people:
       role: "scenic designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Michael O'Connor"
+      person_id: "79019"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
   producers:
     - role: "producer"
       name: "JAM Theatricals"
@@ -112,6 +207,72 @@ people:
     - role: "associate producer"
       name: "Rebecca Gold"
       person_id: "91869"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "JK Productions"
+      person_id: "pbp-jkproductions"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Peggy Hill"
+      person_id: "pbp-peggyhill"
+    - role: "Producer"
+      name: "Bat-Barry Productions"
+      person_id: "pbp-batbarryproductions"
+    - role: "Producer"
+      name: "Blue Spruce Productions"
+      person_id: "pbp-bluespruceproductions"
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Ergo Entertainment"
+      person_id: "pbp-ergoentertainment"
+    - role: "Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Producer"
+      name: "Alan D. Marks"
+      person_id: "pbp-alandmarks"
+    - role: "Producer"
+      name: "Patty Ann McKinnon"
+      person_id: "pbp-pattyannmckinnon"
+    - role: "Producer"
+      name: "Nicholas Quinn Rosenkranz"
+      person_id: "pbp-nicholasquinnrosenkranz"
+    - role: "Producer"
+      name: "Adam Sansiveri"
+      person_id: "821"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Associate Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Associate Producer"
+      name: "Debbie Bisno"
+      person_id: "22628"
+    - role: "Original Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "stage manager"
       name: "David H Lurie"
@@ -119,6 +280,12 @@ people:
     - role: "production stage manager"
       name: "Matthew Silver"
       person_id: "76773"
+    - role: "Production Stage Manager"
+      name: "Matthew Silver"
+      person_id: "76773"
+    - role: "Stage Manager"
+      name: "David H Lurie"
+      person_id: "21810"
   orchestra: []
   replacements: []
 box_office:
@@ -270,10 +437,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -304,8 +469,9 @@ sources:
 | --- | --- |
 | Opened | 2008-10-23 |
 | Previewed from | 2008-10-03 |
+| Previews | 24 |
 | Closed | 2009-02-22 |
-| Performances | unknown |
+| Performances | 140 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
@@ -319,17 +485,29 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bobby Gould | Jeremy Piven |
 | Bobby Gould | Raul Esparza |
 | Charlie Fox | Jeremy Piven |
 | Charlie Fox | Jordan Lage |
+| Charlie Fox | Raul Esparza |
 | Karen | Elisabeth Moss |
 | Karen | Eloise Mumford |
+| Unnamed role | Jordan Lage |
+| Unnamed role | Norbert Leo Butz |
+| Unnamed role | William H. Macy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby Gould; Charlie Fox | Jordan Lage | Understudy/Swing |
+| Karen | Eloise Mumford | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -339,6 +517,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jaime Castaneda |
+| Director | Neil Pepe |
+| Fight Director | J David Brimmer |
 | assistant director | Jaime Castaneda |
 | director | Neil Pepe |
 | fight director | J David Brimmer |
@@ -347,6 +528,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Jeffrey Hinchee, Lauren Alvarez, Orit Jacoby Carroll |
+| Associate Costume Designer | Bobby Tilley |
+| Associate Lighting Designer | Caroline Chao, Michael O'Connor |
+| Costume Design | Laura Bauer |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | Scott Pask |
 | assistant scenic designer | Jeffrey Hinchee |
 | associate costume designer | Bobby Tilley |
 | associate lighting designer | Michael O'Connor |
@@ -358,6 +545,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | John E Gendron |
+| Associate Producer | Debbie Bisno, Rebecca Gold |
+| Casting | Telsey + Company |
+| Company Manager | Bruce Klinger |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg, Irene Gandy, Jeffrey Richards Associates |
+| Interactive Marketing | Situation Interactive |
+| Original Producer | Lincoln Center Theater |
+| Producer | Adam Sansiveri, Alan D. Marks, Bat-Barry Productions, Blue Spruce Productions, Carl Moellenberg, Dede Harris, Ergo Entertainment, JAM Theatricals, JK Productions, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Ken Davenport, Nicholas Quinn Rosenkranz, Ostar Productions, Patty Ann McKinnon, Peggy Hill, Ronald Frankel, Scott M. Delman |
 | advertising | Inc. Serino Coyne |
 | associate general manager | John E Gendron |
 | associate producer | Rebecca Gold |
@@ -372,6 +569,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Matthew Silver |
+| Stage Manager | David H Lurie |
 | production stage manager | Matthew Silver |
 | stage manager | David H Lurie |
 
@@ -383,6 +582,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | David Mamet |
+| Presented in Association with | Atlantic Theater Company |
+| Production Photographer | Brigitte Lacombe |
+| Technical Supervisor | Larry Morley |
 | playwright | David Mamet |
 | production photographer | Brigitte Lacombe |
 | technical supervisor | Larry Morley |
@@ -424,13 +627,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

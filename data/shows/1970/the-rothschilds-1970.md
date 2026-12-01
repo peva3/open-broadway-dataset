@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-10-07"
   opening: "1970-10-19"
   closing: "1972-01-01"
 counts:
@@ -310,7 +310,198 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Herries; Joseph Fouche; Prince Metternich; Prince William of Hesse"
+      performer: "Keene Curtis"
+      person_id: "62943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Urchin; Young Solomon Rothschild"
+      performer: "Robby Benson"
+      person_id: "93651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Vendor"
+      performer: "Kenneth Bridges"
+      person_id: "63296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hank Brunjes"
+      person_id: "43044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Peasant"
+      performer: "Christopher Chadman"
+      person_id: "18039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Segal"
+      performer: "Peggy Cooper"
+      person_id: "88516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Kaufman"
+      performer: "Nina Dova"
+      person_id: "84918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broker; Ensemble; Guard"
+      performer: "Roger Hamilton"
+      person_id: "95392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blum; Ensemble"
+      performer: "Howard Honig"
+      person_id: "47434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amshel Rothschild"
+      performer: "Tim Jerome"
+      person_id: "pbp-timjerome"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Urchin; Young Nathan Rothschild"
+      performer: "Michael Maitland"
+      person_id: "78930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Urchin"
+      performer: "Kim Michels"
+      person_id: "63807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Banker"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Third Vendor"
+      performer: "Jonathan Peck"
+      person_id: "59175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Banker"
+      performer: "Elliott Savage"
+      person_id: "30086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; General; Sceptic"
+      performer: "Paul Tracey"
+      person_id: "88048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Vendor"
+      performer: "Thomas Trelfa"
+      person_id: "104779"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Solomon Rothschild"
+      performer: "Hank Brunjes"
+      person_id: "43044"
+      covers: null
+      start: null
+      end: null
+    - character: "Gutele (Mama) Rothschild"
+      performer: "Nina Dova"
+      person_id: "84918"
+      covers: null
+      start: null
+      end: null
+    - character: "First Urchin; Second Urchin; Third Urchin"
+      performer: "Lee Franklin"
+      person_id: "65611"
+      covers: null
+      start: null
+      end: null
+    - character: "Herries; Joseph Fouche; Prince Metternich; Prince William of Hesse"
+      performer: "Roger Hamilton"
+      person_id: "95392"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayer Rothschild"
+      performer: "Howard Honig"
+      person_id: "47434"
+      covers: null
+      start: null
+      end: null
+    - character: "Amshel Rothschild; Solomon Rothschild"
+      performer: "Del Lewis"
+      person_id: "22824"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Amshel Rothschild; Young Jacob Rothschild; Young Nathan Rothschild; Young Solomon Rothschild"
+      performer: "Kim Michels"
+      person_id: "63807"
+      covers: null
+      start: null
+      end: null
+    - character: "Kalman Rothschild"
+      performer: "John Mineo"
+      person_id: "58173"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob Rothschild"
+      performer: "Ted Pejovich"
+      person_id: "103262"
+      covers: null
+      start: null
+      end: null
+    - character: "Hannah Cohen"
+      performer: "Jean Richards"
+      person_id: "53722"
+      covers: null
+      start: null
+      end: null
+    - character: "Nathan Rothschild"
+      performer: "Chris Sarandon"
+      person_id: "17769"
+      covers: null
+      start: null
+      end: null
+    - character: "Budurus"
+      performer: "Elliott Savage"
+      person_id: "30086"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -326,6 +517,22 @@ people:
       role: "assistant conductor"
       name: "Frederick Vogelgesang"
       person_id: "37079"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Greene"
+      person_id: "80080"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Frederick Vogelgesang"
+      person_id: "37079"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Milton Greene"
+      person_id: "80080"
     - department: "direction"
       role: "assistant to the director"
       name: "Janet O'Morrison"
@@ -336,6 +543,18 @@ people:
       person_id: "78848"
     - department: "direction"
       role: "publicity director"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Publicity Director"
       name: "Samuel J Friedman"
       person_id: "98353"
     - department: "design"
@@ -354,6 +573,30 @@ people:
       role: "lighting designer"
       name: "Richard Pilbrow"
       person_id: "93041"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Wigs and Make-up styled"
+      name: "Bob Kelly"
+      person_id: "12050"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Ann Curtis"
+      person_id: "5232"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Molly Friedel"
+      person_id: "81534"
   producers:
     - role: "producer (original producer)"
       name: "Hillard Elkins"
@@ -361,6 +604,12 @@ people:
     - role: "producer"
       name: "Lester Osterman"
       person_id: "66856"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
+    - role: "Producer"
+      name: "Robert Malina"
+      person_id: "pbp-robertmalina"
   crew:
     - role: "production stage manager"
       name: "Charlie Gray"
@@ -368,8 +617,139 @@ people:
     - role: "stage manager"
       name: "Mitch Dana"
       person_id: "81163"
+    - role: "Production Stage Manager"
+      name: "Charles Gray"
+      person_id: "16370"
+    - role: "Stage Manager"
+      name: "John Actman"
+      person_id: "56735"
+    - role: "Stage Manager"
+      name: "Mitch Dana"
+      person_id: "81163"
+    - role: "Production Stage Manager"
+      name: "John Actman"
+      person_id: "56735"
+    - role: "Stage Manager"
+      name: "Larry Forde"
+      person_id: "64695"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sidney Ben-Zali"
+      person_id: "pbp-sidneybenzali"
+      character: "Amshel Rothschild"
+    - role: "Replacement Performer"
+      name: "Guy Sorel"
+      person_id: "42377"
+      character: "Budurus"
+    - role: "Replacement Performer"
+      name: "Bill Stanton"
+      person_id: "11288"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Deborah St Darr"
+      person_id: "22713"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Diane Blair"
+      person_id: "23343"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Alice Evans"
+      person_id: "3250"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Genette Lane"
+      person_id: "38065"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Richard Dodd"
+      person_id: "92666"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Robert LuPone"
+      person_id: "94456"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Randi Zinn"
+      person_id: "pbp-randizinn"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Chuck Beard"
+      person_id: "18201"
+      character: "Ensemble; Jacob Rothschild"
+    - role: "Replacement Performer"
+      name: "Dallas Johann"
+      person_id: "20559"
+      character: "Ensemble; Peasant; Kalman Rothschild"
+    - role: "Replacement Performer"
+      name: "Ray LaManna"
+      person_id: "pbp-raylamanna"
+      character: "Ensemble; Second Broker; Nathan Rothschild"
+    - role: "Replacement Performer"
+      name: "Sean J Walsh"
+      person_id: "99140"
+      character: "Ensemble; Third Vendor; Town Crier"
+    - role: "Replacement Performer"
+      name: "Lee Franklin"
+      person_id: "65611"
+      character: "First Urchin"
+    - role: "Replacement Performer"
+      name: "Vicki Frederick"
+      person_id: "107097"
+      character: "Hannah Cohen"
+    - role: "Replacement Performer"
+      name: "Caroline McWilliams"
+      person_id: "14934"
+      character: "Hannah Cohen"
+    - role: "Replacement Performer"
+      name: "Francesca James"
+      person_id: "pbp-francescajames"
+      character: "Hannah Cohen"
+    - role: "Replacement Performer"
+      name: "Reid Shelton"
+      person_id: "92080"
+      character: "Herries; Joseph Fouche; Prince Metternich; Prince William of Hesse"
+    - role: "Replacement Performer"
+      name: "Del Lewis"
+      person_id: "22824"
+      character: "Jacob Rothschild"
+    - role: "Replacement Performer"
+      name: "David Rounds"
+      person_id: "22222"
+      character: "Jacob Rothschild; Nathan Rothschild"
+    - role: "Replacement Performer"
+      name: "Kenneth Bridges"
+      person_id: "63296"
+      character: "Mayer Rothschild"
+    - role: "Replacement Performer"
+      name: "Ann Hodges"
+      person_id: "5299"
+      character: "Mrs. Segal"
+    - role: "Replacement Performer"
+      name: "Howard Ross"
+      person_id: "47525"
+      character: "Nathan Rothschild"
+    - role: "Replacement Performer"
+      name: "Tim Jerome"
+      person_id: "pbp-timjerome"
+      character: "Nathan Rothschild"
+    - role: "Replacement Performer"
+      name: "Brian Hall"
+      person_id: "12864"
+      character: "Third Urchin; Young Solomon Rothschild"
+    - role: "Replacement Performer"
+      name: "Howard Honig"
+      person_id: "47434"
+      character: "Young Jacob Rothschild"
+    - role: "Replacement Performer"
+      name: "Paris Themmen"
+      person_id: "pbp-paristhemmen"
+      character: "Young Jacob Rothschild"
+    - role: "Replacement Performer"
+      name: "Jason Howard"
+      person_id: "53133"
+      character: "Young Nathan Rothschild"
 box_office:
   source: null
   first_week: null
@@ -430,7 +810,7 @@ awards:
     result: "nominated"
     recipient: "Sherman Yellen"
     recipient_type: "person"
-    person_id: null
+    person_id: "99802"
     productions:
       - "The Rothschilds"
     production_ids:
@@ -490,7 +870,7 @@ awards:
     result: "nominated"
     recipient: "Sheldon Harnick"
     recipient_type: "person"
-    person_id: null
+    person_id: "99680"
     productions:
       - "The Rothschilds"
     production_ids:
@@ -505,7 +885,7 @@ awards:
     result: "nominated"
     recipient: "Jerry Bock"
     recipient_type: "person"
-    person_id: null
+    person_id: "54890"
     productions:
       - "The Rothschilds"
     production_ids:
@@ -549,11 +929,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -591,7 +969,8 @@ The Rothschilds was the last collaboration between Bock and Harnick. The musical
 | Field | Value |
 | --- | --- |
 | Opened | 1970-10-19 |
-| Previewed from | — |
+| Previewed from | 1970-10-07 |
+| Previews | unknown |
 | Closed | 1972-01-01 |
 | Performances | 507 |
 | Intermissions | 1 |
@@ -608,7 +987,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Amshel Rothschild | Timothy Jerome |
+| Amshel Rothschild | Tim Jerome |
+| Blum; Ensemble | Howard Honig |
 | Broker | Roger Hamilton |
+| Broker; Ensemble; Guard | Roger Hamilton |
 | Budurus | Leo Leyden |
 | Ensemble | Steven Boockvor |
 | Ensemble | Ted Pejovich |
@@ -617,6 +999,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Christopher Chadman |
 | Ensemble | Del Lewis |
 | Ensemble | Denise Pence |
+| Ensemble | Hank Brunjes |
 | Ensemble | Henry Brunjes |
 | Ensemble | Howard Honig |
 | Ensemble | Ann Hodges |
@@ -627,10 +1010,21 @@ No pre-Broadway engagement recorded.
 | Ensemble | Patrick Cummings |
 | Ensemble | Penny Guerard |
 | Ensemble | Rick Atwell |
+| Ensemble; First Banker | Elliott Savage |
+| Ensemble; First Vendor | Thomas Trelfa |
+| Ensemble; General; Sceptic | Paul Tracey |
+| Ensemble; Mrs. Kaufman | Nina Dova |
+| Ensemble; Mrs. Segal | Peggy Cooper |
+| Ensemble; Peasant | Christopher Chadman |
+| Ensemble; Second Banker | Carl Nicholas |
+| Ensemble; Second Vendor | Kenneth Bridges |
+| Ensemble; Third Vendor | Jonathan Peck |
 | First Banker | Elliott Savage |
+| First Urchin; Young Nathan Rothschild | Michael Maitland |
 | General/Sceptic | Paul Tracey |
 | Gutele (Mama) Rothschild | Leila Martin |
 | Hannah Cohen | Jill Clayburgh |
+| Herries; Joseph Fouche; Prince Metternich; Prince William of Hesse | Keene Curtis |
 | Jacob Rothschild | Chris Sarandon |
 | Kalman Rothschild | Allan Gruet |
 | Mayer Rothschild | Hal Linden |
@@ -638,7 +1032,9 @@ No pre-Broadway engagement recorded.
 | Nathan Rothschild | Paul Hecht |
 | Prince Metternich | Keene Curtis |
 | Second Banker | Carl Nicholas |
+| Second Urchin | Kim Michels |
 | Solomon Rothschild | David Garfield |
+| Third Urchin; Young Solomon Rothschild | Robby Benson |
 | Third Vendor | Jonathan Peck |
 | Urchin | Kim Michels |
 | Urchin | Michael Maitland |
@@ -652,12 +1048,63 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amshel Rothschild; Solomon Rothschild | Del Lewis | Understudy/Swing |
+| Budurus | Elliott Savage | Understudy/Swing |
+| First Urchin; Second Urchin; Third Urchin | Lee Franklin | Understudy/Swing |
+| Gutele (Mama) Rothschild | Nina Dova | Understudy/Swing |
+| Hannah Cohen | Jean Richards | Understudy/Swing |
+| Herries; Joseph Fouche; Prince Metternich; Prince William of Hesse | Roger Hamilton | Understudy/Swing |
+| Jacob Rothschild | Ted Pejovich | Understudy/Swing |
+| Kalman Rothschild | John Mineo | Understudy/Swing |
+| Mayer Rothschild | Howard Honig | Understudy/Swing |
+| Nathan Rothschild | Chris Sarandon | Understudy/Swing |
+| Solomon Rothschild | Hank Brunjes | Understudy/Swing |
+| Young Amshel Rothschild; Young Jacob Rothschild; Young Nathan Rothschild; Young Solomon Rothschild | Kim Michels | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amshel Rothschild | Sidney Ben-Zali | Replacement Performer |
+| Budurus | Guy Sorel | Replacement Performer |
+| Ensemble | Bill Stanton | Replacement Performer |
+| Ensemble | Deborah St Darr | Replacement Performer |
+| Ensemble | Diane Blair | Replacement Performer |
+| Ensemble | Alice Evans | Replacement Performer |
+| Ensemble | Genette Lane | Replacement Performer |
+| Ensemble | Richard Dodd | Replacement Performer |
+| Ensemble | Robert LuPone | Replacement Performer |
+| Ensemble | Randi Zinn | Replacement Performer |
+| Ensemble; Jacob Rothschild | Chuck Beard | Replacement Performer |
+| Ensemble; Peasant; Kalman Rothschild | Dallas Johann | Replacement Performer |
+| Ensemble; Second Broker; Nathan Rothschild | Ray LaManna | Replacement Performer |
+| Ensemble; Third Vendor; Town Crier | Sean J Walsh | Replacement Performer |
+| First Urchin | Lee Franklin | Replacement Performer |
+| Hannah Cohen | Vicki Frederick | Replacement Performer |
+| Hannah Cohen | Caroline McWilliams | Replacement Performer |
+| Hannah Cohen | Francesca James | Replacement Performer |
+| Herries; Joseph Fouche; Prince Metternich; Prince William of Hesse | Reid Shelton | Replacement Performer |
+| Jacob Rothschild | Del Lewis | Replacement Performer |
+| Jacob Rothschild; Nathan Rothschild | David Rounds | Replacement Performer |
+| Mayer Rothschild | Kenneth Bridges | Replacement Performer |
+| Mrs. Segal | Ann Hodges | Replacement Performer |
+| Nathan Rothschild | Howard Ross | Replacement Performer |
+| Nathan Rothschild | Tim Jerome | Replacement Performer |
+| Third Urchin; Young Solomon Rothschild | Brian Hall | Replacement Performer |
+| Young Jacob Rothschild | Howard Honig | Replacement Performer |
+| Young Jacob Rothschild | Paris Themmen | Replacement Performer |
+| Young Nathan Rothschild | Jason Howard | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Frederick Vogelgesang |
+| Music Orchestrations | Don Walker |
+| Musical Director | Milton Greene |
+| Vocal Arrangements | Milton Greene |
 | assistant conductor | Frederick Vogelgesang |
 | dance music arranger | Clay Fullum |
 | orchestrator | Don Walker |
@@ -666,6 +1113,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Kidd |
+| Director | Michael Kidd |
+| Publicity Director | Samuel J Friedman |
 | assistant to the director | Janet O'Morrison |
 | director | Michael Kidd |
 | publicity director | Samuel J Friedman |
@@ -674,6 +1124,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Ann Curtis |
+| Assistant Lighting Design | Molly Friedel |
+| Costume Design | John Bury |
+| Lighting Design | Richard Pilbrow |
+| Scenic Design | John Bury |
+| Wigs and Make-up styled | Bob Kelly |
 | assistant costume designer | Ann Curtis |
 | assistant lighting designer | Molly Friedel |
 | lighting designer | Richard Pilbrow |
@@ -683,6 +1139,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency |
+| Casting Consultant | Linda Otto |
+| Company Manager | Edmonstone F. Thompson, Jr. |
+| General Manager | Emanuel Azenberg |
+| Press Assistant | Rod Jacobsen |
+| Press Representative | Louise Weiner Ment, Shirley Herz |
+| Producer | Lester Osterman Jr., Robert Malina |
 | advertising | Matthew Serino |
 | casting consultant | Linda Otto |
 | company manager | Edmonstone Thompson Jr. |
@@ -696,6 +1159,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles Gray, John Actman |
+| Stage Manager | John Actman, Larry Forde, Mitch Dana |
 | production stage manager | Charlie Gray |
 | stage manager | Mitch Dana |
 
@@ -707,6 +1172,19 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Rothschilds" | Frederic Morton |
+| Book | Sherman Yellen |
+| Dance Arrangements | Clay Fullum |
+| Dance Captain | Patrick Cummings |
+| For Elkins Productions International Corp. | Emanuel Azenberg, George Platt |
+| For Lester Osterman Productions | Richard Horner |
+| Lyrics | Sheldon Harnick |
+| Music | Jerry Bock |
+| Music Contractor | Mel Rodnon |
+| Music Preparation | Al Miller, Mathilde Pincus |
+| Production Assistant | Nicholas Gill, Ted Chapin |
+| Production Supervisor | Michael Thoma |
+| Scenery and Costume Supervisor | Fred Voelpel |
 | assistant to mr. kidd/dance captain | Patrick Cummings |
 | music contractor | Mel Rodnon |
 | music preparation | Mathilde Pincus |
@@ -749,14 +1227,13 @@ Initially awkward in England, Nathan soon displays considerable investing talent
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

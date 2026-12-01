@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1931-11-02"
       end: "1932-05-21"
@@ -422,6 +422,153 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Boy; An Acrobat; Bench Sitter; Himself in \"A New Place\"; Himself in \"A Nice Place\"; Himself in \"The Starting Place\"; Johnny; Picture Patron; Punch and Judy Man; The Actor; The Cameleer; The Producer"
+      performer: "Ed Wynn"
+      person_id: "26649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeanne in \"A Meeting Place\"; Jeanne in \"A Nice Place\"; Jeanne in \"The Foolish Place\"; \"Ooh! That Kiss\" Singer; \"You're My Everything\" Singer; A Star"
+      performer: "Jeanne Aubert"
+      person_id: "53928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al; Johnnie; Shaw; A Chorus Boy; Policeman; Proprietor; The Policeman"
+      performer: "Al Baron"
+      person_id: "1535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate; Marline; Keep Kissable Girls"
+      performer: "Kathleen Bryan"
+      person_id: "62446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alf.; \"Excuse for Song and Dance\" Singer; \"Got to Go to Town\" Singer"
+      performer: "Eddie Cheney"
+      person_id: "26705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diana; Chorus Girl; Keep Kissable Girls"
+      performer: "Dianne Curzon"
+      person_id: "23426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virge; Chorus Girl; Keep Kissable Girls"
+      performer: "Virgil Dodd"
+      person_id: "107765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maddy; Chorus Girl; Keep Kissable Girls"
+      performer: "Madeline Dunbar"
+      person_id: "71306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawrence in \"A Meeting Place\"; Lawrence in \"A Nice Place\"; \"Ooh! That Kiss\" Singer; \"You're My Everything\" Singer"
+      performer: "Lawrence Gray"
+      person_id: "65303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilbur in \"A Corking Place\"; Wilbur in \"A New Place\"; Delivery Boy; Musician"
+      performer: "Wilbur Hall"
+      person_id: "109839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara in \"A Corking Place\"; Sara in \"A Nice Place\"; A Modern Girl; Bicycler; Chorus Girl; Customer"
+      performer: "Sara Jane"
+      person_id: "98629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frieda; A Beautiful Woman; A Tourist; An Actress; The Captain"
+      performer: "Frieda Mierse"
+      person_id: "37168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnnie II; Street Cleaner"
+      performer: "Jack Powell"
+      person_id: "50569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry in \"A Corking Place\"; Jerry in \"A Dandy Place\"; Keep Kissable Girls"
+      performer: "Jerry Rogers"
+      person_id: "55012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noria; Chorus Girl"
+      performer: "Levenoria Sabalis"
+      person_id: "66909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Johnnie; An Iceman"
+      performer: "Harry Seaman"
+      person_id: "44376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eins.; Another Acrobat"
+      performer: "Frank Seaman"
+      person_id: "35944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bart; Johnnie III; \"The Laugh Parade\" Singer; \"The Torch Song\" Singer; Customer; He Who Sings"
+      performer: "Bartlett Simmons"
+      person_id: "8631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joyce; Keep Kissable Girls"
+      performer: "Joyce Whitney"
+      person_id: "60568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Excuse for Song and Dance\" Singer; \"Punch and Judy Man\" Singer; Customer; She Who Dances"
+      performer: "Eunice Healey"
+      person_id: "32544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Mary Philips"
+      person_id: "76179"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -438,6 +585,22 @@ people:
       role: "musical director"
       name: "John McManus"
       person_id: "58129"
+    - department: "music"
+      role: "Musical Director"
+      name: "John L McManus"
+      person_id: "57928"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestration"
+      name: "Henry Sallinger"
+      person_id: "pbp-henrysallinger"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -446,11 +609,34 @@ people:
       role: "director (staging)"
       name: "Ed Wynn"
       person_id: "26649"
+    - department: "direction"
+      role: "Staging"
+      name: "Ed Wynn"
+      person_id: "26649"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
     - department: "design"
       role: "lighting designer"
       name: "Clark Robinson"
       person_id: "18727"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Weld"
+      person_id: "pbp-weld"
+    - department: "design"
+      role: "Costume Design"
+      name: "Weld"
+      person_id: "pbp-weld"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+  producers:
+    - role: "Producer"
+      name: "Ed Wynn"
+      person_id: "26649"
   crew:
     - role: "assistant stage manager"
       name: "Al Barron"
@@ -458,6 +644,12 @@ people:
     - role: "stage manager"
       name: "William C Schrode"
       person_id: "110338"
+    - role: "Stage Manager"
+      name: "William C Schrode"
+      person_id: "110338"
+    - role: "Assistant Stage Manager"
+      name: "Al Baron"
+      person_id: "1535"
   orchestra: []
   replacements: []
 box_office:
@@ -513,7 +705,7 @@ sources:
 
 # The Laugh Parade
 
-*Original revue · opened 02 November 1931 at the Imperial Theatre (Broadway), New York*
+*Original revue · opened 02 November 1931 at the Imperial Theatre, New York*
 
 ## Run
 
@@ -521,11 +713,12 @@ sources:
 | --- | --- |
 | Opened | 1931-11-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-05-21 |
 | Performances | 231 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -536,37 +729,57 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Excuse for Song and Dance" Singer; "Punch and Judy Man" Singer; Customer; She Who Dances | Eunice Healey |
 | "Got to Go to Town" Singer | Eddie Cheney |
 | "You're My Everything" Singer | Jeanne Aubert |
+| A Boy; An Acrobat; Bench Sitter; Himself in "A New Place"; Himself in "A Nice Place"; Himself in "The Starting Place"; Johnny; Picture Patron; Punch and Judy Man; The Actor; The Cameleer; The Producer | Ed Wynn |
 | A Housewife | Amelia De Gatano |
+| A Johnnie; An Iceman | Harry Seaman |
+| Al; Johnnie; Shaw; A Chorus Boy; Policeman; Proprietor; The Policeman | Al Baron |
 | Albertina Rasch Dancer | Florence Nelson |
 | Albertina Rasch Dancer | Mabel Barry |
 | Albertina Rasch Dancer | Mary Wilkinson |
+| Alf.; "Excuse for Song and Dance" Singer; "Got to Go to Town" Singer | Eddie Cheney |
 | An Actress | Kathryn Bryan |
 | An Iceman | Harry Seaman |
 | Another Acrobat | Frank Seaman |
 | Bart | Bartlett Simmons |
+| Bart; Johnnie III; "The Laugh Parade" Singer; "The Torch Song" Singer; Customer; He Who Sings | Bartlett Simmons |
 | Cal. | William Crowley |
 | Chorus Girl | Virgil Dodd |
 | Dancers | De Gatanos |
 | Delivery Boy | Wilbur Hall |
+| Diana; Chorus Girl; Keep Kissable Girls | Dianne Curzon |
+| Eins.; Another Acrobat | Frank Seaman |
+| Frieda; A Beautiful Woman; A Tourist; An Actress; The Captain | Frieda Mierse |
 | Himself in "The Starting Place" | Ed Wynn |
+| Jeanne in "A Meeting Place"; Jeanne in "A Nice Place"; Jeanne in "The Foolish Place"; "Ooh! That Kiss" Singer; "You're My Everything" Singer; A Star | Jeanne Aubert |
+| Jerry in "A Corking Place"; Jerry in "A Dandy Place"; Keep Kissable Girls | Jerry Rogers |
 | Jerry in "A Dandy Place" | Jerry Rogers |
 | Johnnie | Al Barron |
+| Johnnie II; Street Cleaner | Jack Powell |
+| Joyce; Keep Kissable Girls | Joyce Whitney |
 | Kate | Kathleen Bryan |
+| Kate; Marline; Keep Kissable Girls | Kathleen Bryan |
 | Keep Kissable Girls | Dianne Curzon |
 | Keep Kissable Girls | Joyce Whitney |
 | Keep Kissable Girls | Levenoria Saballs |
 | Keep Kissable Girls | Madeline Dunbar |
 | Keep Kissable Girls | Madge Smylee |
 | Lawrence in "A Meeting Place" | Lawrence Gray |
+| Lawrence in "A Meeting Place"; Lawrence in "A Nice Place"; "Ooh! That Kiss" Singer; "You're My Everything" Singer | Lawrence Gray |
+| Maddy; Chorus Girl; Keep Kissable Girls | Madeline Dunbar |
 | Muss. | Adam De Gatano |
 | Noria | Levenoria Sabalis |
+| Noria; Chorus Girl | Levenoria Sabalis |
 | Sara in "A Corking Place" | Sara Jane |
+| Sara in "A Corking Place"; Sara in "A Nice Place"; A Modern Girl; Bicycler; Chorus Girl; Customer | Sara Jane |
 | She Who Dances | Eunice Healey |
 | Street Cleaner | Jack Powell |
 | The Captain | Frieda Mierse |
 | The Drunk | George Prentice |
+| Virge; Chorus Girl; Keep Kissable Girls | Virgil Dodd |
+| Wilbur in "A Corking Place"; Wilbur in "A New Place"; Delivery Boy; Musician | Wilbur Hall |
 | Wynnsome Dancing Girl | Sunny Reddy |
 | Wynnsome Dancing Girl | Viola Paulson |
 | Wynnsome Dancing Girl | Virginia Case |
@@ -588,6 +801,7 @@ No pre-Broadway engagement recorded.
 | Wynnsome Dancing Girl | Margaret Dawn |
 | Wynnsome Dancing Girl | Marjorie Bailey |
 | Wynnsome Dancing Girl | Mary Aster |
+| Wynnsome Dancing Girl | Mary Philips |
 | Wynnsome Dancing Girl | Mary Phillips |
 | Wynnsome Dancing Girl | Mimi Sherman |
 | Wynnsome Dancing Girl | Renee Havel |
@@ -599,10 +813,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | John L McManus |
+| Orchestration | Hans Spialek, Henry Sallinger, Robert Russell Bennett |
 | lyricist | "i" Joe Young |
 | musical director | John McManus |
 | orchestrator | Hans Spialek |
@@ -611,6 +831,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Albertina Rasch |
+| Staging | Ed Wynn |
 | choreographer | Albertina Rasch |
 | director (staging) | Ed Wynn |
 
@@ -618,12 +840,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Weld |
+| Lighting Design | Clark Robinson |
+| Scenic Design | Weld |
 | lighting designer | Clark Robinson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | George A Florida |
+| Company Manager | Fred R Zweifel |
+| Producer | Ed Wynn |
 | business manager | George A Florida |
 | company manager | Fred R Zweifel |
 
@@ -631,6 +859,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Al Baron |
+| Stage Manager | William C Schrode |
 | assistant stage manager | Al Barron |
 | stage manager | William C Schrode |
 
@@ -642,6 +872,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Ed Preble, Ed Wynn |
+| Conception | Ed Wynn |
+| Lyrics | Joseph Young, Mort Dixon |
+| Music | Harry Warren |
 | bookwriter | Ed Wynn |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -13,13 +13,13 @@ dates:
   opening: "1969-05-14"
   closing: "1969-06-21"
 counts:
-  previews: null
+  previews: 25
   performances: 47
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1969-05-14"
       end: "1969-06-21"
@@ -93,7 +93,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Maggie Gordon; Sally Ellis"
+      performer: "Merle Albertson"
+      person_id: "78257"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Ellis"
+      performer: "William C Poore"
+      person_id: "110335"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -103,6 +115,10 @@ people:
       person_id: "52476"
     - department: "direction"
       role: "director"
+      name: "Larry Arrick"
+      person_id: "64638"
+    - department: "direction"
+      role: "Director"
       name: "Larry Arrick"
       person_id: "64638"
     - department: "design"
@@ -117,8 +133,26 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
+      name: "Chandler Warren"
+      person_id: "15800"
+    - role: "Producer"
+      name: "David Hocker"
+      person_id: "pbp-davidhocker"
+    - role: "Producer"
       name: "Chandler Warren"
       person_id: "15800"
   crew:
@@ -126,6 +160,12 @@ people:
       name: "D W Koehler"
       person_id: "20376"
     - role: "stage manager"
+      name: "William C Poore"
+      person_id: "110335"
+    - role: "Production Stage Manager"
+      name: "D W Koehler"
+      person_id: "20376"
+    - role: "Stage Manager"
       name: "William C Poore"
       person_id: "110335"
   orchestra: []
@@ -159,12 +199,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -183,7 +221,7 @@ sources:
 
 # My Daughter, Your Son
 
-*Original play · opened 14 May 1969 at the Booth Theatre (Broadway), New York*
+*Original play · opened 14 May 1969 at the Booth Theatre, New York*
 
 ## Run
 
@@ -191,11 +229,12 @@ sources:
 | --- | --- |
 | Opened | 1969-05-14 |
 | Previewed from | — |
+| Previews | 25 |
 | Closed | 1969-06-21 |
 | Performances | 47 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -220,7 +259,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Joe Ellis | William C Poore | Understudy/Swing |
+| Maggie Gordon; Sally Ellis | Merle Albertson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -230,6 +276,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Larry Arrick |
 | assistant to the director | Jane Becker |
 | director | Larry Arrick |
 
@@ -237,6 +284,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | John Harvey |
+| Scenic Design | Robin Wagner |
 | costume designer | Ann Roth |
 | lighting designer | John Harvey |
 | scenic designer | Robin Wagner |
@@ -245,6 +295,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Streisand Zuch &amp; Freedman, Inc. |
+| General Manager | Elias Goldin |
+| General Press Representative | Nat N Dorfman |
+| Producer | Chandler Warren, David Hocker |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate press representative | Marcia Katz |
 | general manager | Elias Goldin |
@@ -255,6 +309,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | D W Koehler |
+| Stage Manager | William C Poore |
 | production stage manager | D W Koehler |
 | stage manager | William C Poore |
 
@@ -266,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henry Ephron, Phoebe Ephron |
 | playwright | Henry Ephron |
 | production assistant | Jonathan Galente |
 | theatre owner / operator | The Shubert Organization |
@@ -289,7 +346,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -297,7 +353,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-10-07"
   opening: "2003-10-29"
   closing: "2003-11-23"
 counts:
-  previews: null
+  previews: 26
   performances: 28
   intermissions: 0
 runtime_minutes: null
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Lily Harrison"
+      performer: "Kathleen Doyle"
+      person_id: "62468"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael Minetti"
+      performer: "Joseph Kolinski"
+      person_id: "59737"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -72,6 +84,14 @@ people:
       person_id: "53061"
     - department: "direction"
       role: "choreographer"
+      name: "Kay Cole"
+      person_id: "62820"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur A Seidelman"
+      person_id: "6812"
+    - department: "direction"
+      role: "Choreographer"
       name: "Kay Cole"
       person_id: "62820"
     - department: "design"
@@ -102,6 +122,30 @@ people:
       role: "lighting designer"
       name: "Tom Ruzika"
       person_id: "105596"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Roy Christopher"
+      person_id: "96499"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helen Butler"
+      person_id: "45043"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tom Ruzika"
+      person_id: "105596"
+    - department: "design"
+      role: "Sound Design"
+      name: "Philip G Allen"
+      person_id: "89719"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rob Bevenger"
+      person_id: "93587"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
   producers:
     - role: "producer"
       name: "Marcia Seligson"
@@ -109,11 +153,62 @@ people:
     - role: "associate producer"
       name: "Nathan Rundlett"
       person_id: "83944"
+    - role: "Producer"
+      name: "Rodger Hess"
+      person_id: "95295"
+    - role: "Producer"
+      name: "Marcia Seligson"
+      person_id: "72186"
+    - role: "Producer"
+      name: "Entpro Plays, Inc."
+      person_id: "pbp-entproplaysinc"
+    - role: "Producer"
+      name: "Carolyn S. Chambers"
+      person_id: "pbp-carolynschambers"
+    - role: "Producer"
+      name: "Sight, Sound, And Action, Ltd."
+      person_id: "pbp-sightsoundandactionltd"
+    - role: "Producer"
+      name: "Brantley M. Dunaway"
+      person_id: "pbp-brantleymdunaway"
+    - role: "Producer"
+      name: "Judy Arnold"
+      person_id: "pbp-judyarnold"
+    - role: "Producer"
+      name: "Patricia Greenwald"
+      person_id: "pbp-patriciagreenwald"
+    - role: "Associate Producer"
+      name: "Marilyn Gilbert"
+      person_id: "pbp-marilyngilbert"
+    - role: "Associate Producer"
+      name: "Nathan Rundlett"
+      person_id: "83944"
+    - role: "Associate Producer"
+      name: "Etelvina Hutchins"
+      person_id: "pbp-etelvinahutchins"
+    - role: "Associate Producer"
+      name: "Scottie Held"
+      person_id: "pbp-scottieheld"
+    - role: "Associate Producer"
+      name: "Joseph M. Eastwood"
+      person_id: "pbp-josephmeastwood"
+    - role: "Original Producer"
+      name: "Geffen Playhouse"
+      person_id: "37872"
+    - role: "Original Producer"
+      name: "The Coconut Grove Playhouse"
+      person_id: "pbp-thecoconutgroveplayhouse"
   crew:
     - role: "production stage manager"
       name: "Jim Semmelman"
       person_id: "55554"
     - role: "stage manager"
+      name: "Marci Glotzer"
+      person_id: "72140"
+    - role: "Production Stage Manager"
+      name: "Jim Semmelman"
+      person_id: "55554"
+    - role: "Stage Manager"
       name: "Marci Glotzer"
       person_id: "72140"
   orchestra: []
@@ -181,11 +276,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -221,7 +313,8 @@ Six Dance Lessons in Six Weeks is a 2001 play by American playwright Richard Alf
 | Field | Value |
 | --- | --- |
 | Opened | 2003-10-29 |
-| Previewed from | — |
+| Previewed from | 2003-10-07 |
+| Previews | 26 |
 | Closed | 2003-11-23 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -246,7 +339,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lily Harrison | Kathleen Doyle | Understudy/Swing |
+| Michael Minetti | Joseph Kolinski | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -256,6 +356,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Kay Cole |
+| Director | Arthur A Seidelman |
 | assistant to the director | Jared Coseglia |
 | choreographer | Kay Cole |
 | director | Arthur Allan Seidelman |
@@ -264,6 +366,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Rob Bevenger |
+| Assistant Lighting Designer | Stephen Boulmetis |
+| Costume Design | Helen Butler |
+| Lighting Design | Tom Ruzika |
+| Scenic Design | Roy Christopher |
+| Sound Design | Philip G Allen |
 | assistant costume designer | Rob Bevenger |
 | assistant lighting designer | Stephen Boulmetis |
 | assistant to the set designer | Jim O'Donnell |
@@ -276,6 +384,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Etelvina Hutchins, Joseph M. Eastwood, Marilyn Gilbert, Nathan Rundlett, Scottie Held |
+| Casting | Cindi Rush Casting |
+| Company Manager | Laura Janik Cronin |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Leanne Schanzer Promotions |
+| Original Producer | Geffen Playhouse, The Coconut Grove Playhouse |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Juliana Hannett, Susanne Tighe |
+| Producer | Brantley M. Dunaway, Carolyn S. Chambers, Entpro Plays, Inc., Judy Arnold, Marcia Seligson, Patricia Greenwald, Rodger Hess, Sight, Sound, And Action, Ltd. |
 | advertising | Inc. Spotco |
 | associate producer | Nathan Rundlett |
 | casting (additional casting) | Cindi Rush Casting |
@@ -290,6 +408,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jim Semmelman |
+| Stage Manager | Marci Glotzer |
 | production stage manager | Jim Semmelman |
 | stage manager | Marci Glotzer |
 
@@ -301,6 +421,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Carol Rosegg |
+| Playwright | Richard Alfieri |
+| Technical Supervisor | Larry Morley |
 | playwright | Richard Alfieri |
 | production assistant | Ryan Mekenian |
 | production photographer | Joan Marcus |
@@ -338,14 +461,10 @@ Lily Harrison is a self-described "tight-arsed old biddy" living alone in St Pet
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

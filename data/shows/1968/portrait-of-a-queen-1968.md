@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-02-22"
   opening: "1968-02-28"
   closing: "1968-04-20"
 counts:
-  previews: null
+  previews: 6
   performances: 60
   intermissions: 0
 runtime_minutes: null
@@ -142,12 +142,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Archbishop of Canterbury; Editor of the \"Times\""
+      performer: "Thomas Barbour"
+      person_id: "104350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Melbourne; Minister"
+      performer: "Michael Barrington"
+      person_id: "78449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman; Gentleman of the Press"
+      performer: "Michael Bradshaw"
+      person_id: "78486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Leopold of the Belgians; Viscount Palmerston"
+      performer: "Richard Waring"
+      person_id: "93241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop of Durham; Gentleman of the Press"
+      performer: "Frederic Warriner"
+      person_id: "36842"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Val May"
+      person_id: "106532"
+    - department: "direction"
+      role: "Director"
       name: "Val May"
       person_id: "106532"
     - department: "design"
@@ -158,14 +197,38 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
   producers:
     - role: "producer"
       name: "Albert W Selden"
       person_id: "2276"
+    - role: "Producer"
+      name: "H Clay Blaney"
+      person_id: "42546"
+    - role: "Producer"
+      name: "Albert Selden"
+      person_id: "2236"
+    - role: "Producer"
+      name: "Hal James"
+      person_id: "42905"
   crew:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
   orchestra: []
   replacements: []
 box_office:
@@ -215,7 +278,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -254,7 +316,8 @@ The play was profiled in the William Goldman book The Season: A Candid Look at B
 | Field | Value |
 | --- | --- |
 | Opened | 1968-02-28 |
-| Previewed from | — |
+| Previewed from | 1968-02-22 |
+| Previews | 6 |
 | Closed | 1968-04-20 |
 | Performances | 60 |
 | Intermissions | 0 |
@@ -271,16 +334,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Archbishop of Canterbury | Thomas Barbour |
+| Archbishop of Canterbury; Editor of the "Times" | Thomas Barbour |
 | Balladsinger | Nicholas Smith |
 | Benjamin Disraeli | Dennis King |
+| Bishop of Durham; Gentleman of the Press | Frederic Warriner |
 | First Lady in Waiting to the Queen | Nancy Acly |
 | Footman | Christopher Flavell |
 | Footman | Harlan Cary Poe |
 | Footman | John Milligan |
 | Footman | Michael Bradshaw |
 | Footman | Bernard Taylor |
+| Footman; Gentleman of the Press | Michael Bradshaw |
 | Gentleman of the Press | Frederic Warriner |
+| King Leopold of the Belgians; Viscount Palmerston | Richard Waring |
 | Lord Melbourne | Michael Barrington |
+| Lord Melbourne; Minister | Michael Barrington |
 | Prince Albert | Derek Waring |
 | Second Lady in Waiting to the Queen | Holly Brooke |
 | Victoria | Dorothy Tutin |
@@ -293,6 +361,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -301,12 +373,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Val May |
 | director | Val May |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Marvin Reiss |
+| Scenic Design | Marvin Reiss |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Marvin Reiss |
 
@@ -314,6 +390,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | James Awe |
+| General Manager | Walter Fried |
+| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
+| Producer | Albert Selden, H Clay Blaney, Hal James |
 | company manager | James Awe |
 | general manager | Walter Fried |
 | press representative | Violet Welles |
@@ -323,6 +403,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
 | production stage manager | James Gelb |
 
 ## Orchestra
@@ -333,6 +414,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballad selection and arrangement | Charles Chilton, William Francis |
+| Edited and arranged as a play | William Francis |
 | playwright | William Francis |
 | theatre owner / operator | The Messrs Nederlander |
 
@@ -360,7 +443,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

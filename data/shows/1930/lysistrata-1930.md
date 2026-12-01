@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-06-05"
-  closing: null
+  closing: "1931-01-10"
 counts:
   previews: null
   performances: 252
@@ -22,7 +22,7 @@ venues:
     - name: "44th Street Theatre"
       city: "New York"
       start: "1930-06-05"
-      end: null
+      end: "1931-01-10"
       note: null
   pre_broadway:
     flagged: false
@@ -513,6 +513,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lycon"
+      performer: "Jerome Lawler"
+      person_id: "54817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; First Young Man"
+      performer: "John F Clearman"
+      person_id: "57406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Senator"
+      performer: "John Davis"
+      person_id: "57237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Third Policeman"
+      performer: "John Glenn"
+      person_id: "57564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Fourth Athenian Woman"
+      performer: "Ilse Gronau"
+      person_id: "48161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Fifth Athenian Woman"
+      performer: "Ernestine Henoch"
+      person_id: "31615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Second Theban Woman"
+      performer: "Letitia Ide"
+      person_id: "66892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Second Young Man"
+      performer: "Burton McEvilly"
+      person_id: "13582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; First Spartan Woman"
+      performer: "Miriam Schiller"
+      person_id: "80440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sixth Athenian Woman"
+      performer: "Betty Schlaffer"
+      person_id: "10802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; First Policeman"
+      performer: "Lucian Scott"
+      person_id: "69774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Second Athenian Woman"
+      performer: "Helen Strumlauf"
+      person_id: "45624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; Dancer"
+      performer: "Elliot Sullivan"
+      person_id: "90498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Second Policeman"
+      performer: "Howard Wilson"
+      person_id: "47570"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -529,10 +627,29 @@ people:
       role: "director (staging)"
       name: "Norman Bel Geddes"
       person_id: "85359"
+    - department: "direction"
+      role: "Staging"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Doris Humphrey"
+      person_id: "24694"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Charles Weidman"
+      person_id: "17134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Philadelphia Theatre Association, Inc."
+      person_id: "pbp-philadelphiatheatreassociationinc"
   crew:
     - role: "assistant stage manager"
       name: "Charles Peyton Glockner"
@@ -540,6 +657,15 @@ people:
     - role: "stage manager"
       name: "William P Adams"
       person_id: "111276"
+    - role: "Stage Manager"
+      name: "William Adams"
+      person_id: "110166"
+    - role: "Assistant Stage Manager"
+      name: "Ray Clifford"
+      person_id: "91484"
+    - role: "Assistant Stage Manager"
+      name: "Charles Peyton Glockner"
+      person_id: "16836"
   orchestra: []
   replacements: []
 box_office:
@@ -574,7 +700,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -612,12 +737,13 @@ The play's structure represents a shift from the conventions of Old Comedy, a tr
 | --- | --- |
 | Opened | 1930-06-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-01-10 |
 | Performances | 252 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 44th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -628,6 +754,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Herald from Sparta | Eric Dressler |
+| Clerk; Dancer | Elliot Sullivan |
 | Dancer | Burton McEvilly |
 | Dancer | Charles Laskey |
 | Dancer | Dave DeSin |
@@ -642,6 +769,17 @@ No pre-Broadway engagement recorded.
 | Dancer | Louise Closser Hale |
 | Dancer | Mary Ann Holt |
 | Dancer | Bernard Jay |
+| Dancer; Fifth Athenian Woman | Ernestine Henoch |
+| Dancer; First Policeman | Lucian Scott |
+| Dancer; First Spartan Woman | Miriam Schiller |
+| Dancer; First Young Man | John F Clearman |
+| Dancer; Fourth Athenian Woman | Ilse Gronau |
+| Dancer; Second Athenian Woman | Helen Strumlauf |
+| Dancer; Second Policeman | Howard Wilson |
+| Dancer; Second Theban Woman | Letitia Ide |
+| Dancer; Second Young Man | Burton McEvilly |
+| Dancer; Sixth Athenian Woman | Betty Schlaffer |
+| Dancer; Third Policeman | John Glenn |
 | Fifth Athenian Woman | Ernestine Henoch |
 | Fifth Old Man | Conrad Cantzen |
 | Fifth Senator | Thornton Whitney |
@@ -650,6 +788,7 @@ No pre-Broadway engagement recorded.
 | First Old Man | Ian Wolfe |
 | First Policeman | Lucian Scott |
 | First Senator | John C Davis |
+| First Senator | John Davis |
 | First Spartan Woman | Miriam Schiller |
 | First Theban Woman | Consuelo Flowerton |
 | First Young Man | John F Clearman |
@@ -659,6 +798,7 @@ No pre-Broadway engagement recorded.
 | Kinesias | Ernest Truex |
 | Lampito | Hope Emerson |
 | Leader of Old Women | Mary Morris |
+| Lycon | Jerome Lawler |
 | Lycon | Jerome Lawlor |
 | Lysistrata | Violet Kemble Cooper |
 | Myrrhine | Hortense Alden |
@@ -703,6 +843,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -713,23 +857,30 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Charles Weidman, Doris Humphrey |
+| Staging | Norman Bel Geddes |
 | choreographer | Charles Weidman |
 | director (staging) | Norman Bel Geddes |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Norman Bel Geddes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Philadelphia Theatre Association, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles Peyton Glockner, Ray Clifford |
+| Stage Manager | William Adams |
 | assistant stage manager | Charles Peyton Glockner |
 | stage manager | William P Adams |
 
@@ -741,6 +892,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Gilbert Seldes |
+| Music | Leo Ornstein |
+| Writer | Aristophanes |
 | bookwriter | Michael Cacoyannis |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -777,7 +931,6 @@ A man suddenly appears, desperate for sex. It is Kinesias, the husband of Myrrhi
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

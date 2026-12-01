@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-11-24"
-  closing: null
+  closing: "1933-12-01"
 counts:
   previews: null
   performances: 11
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1933-11-24"
-      end: null
+      end: "1933-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -206,12 +206,26 @@ people:
       role: "director (staging)"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer"
+      name: "Philip Dunning"
+      person_id: "89708"
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
+    - role: "Producer"
       name: "Philip Dunning"
       person_id: "89708"
   crew: []
@@ -250,7 +264,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -272,7 +285,7 @@ sources:
 
 # The Drums Begin
 
-*Original play · opened 24 November 1933 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 24 November 1933 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -280,12 +293,13 @@ sources:
 | --- | --- |
 | Opened | 1933-11-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-12-01 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -326,6 +340,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -334,18 +352,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George Abbott, Philip Dunning |
 | producer | Philip Dunning |
 
 ## Stage Crew
@@ -360,6 +381,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Howard Irving Young |
 | playwright | Howard Irving Young |
 
 ## Box Office
@@ -380,7 +402,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

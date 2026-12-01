@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-05-29"
   opening: "1978-06-01"
   closing: "1978-12-02"
 counts:
-  previews: null
+  previews: 4
   performances: 212
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Sally Haines"
+      performer: "Laura Beattie"
+      person_id: "64854"
+      covers: null
+      start: null
+      end: null
+    - character: "Jud Templeton"
+      performer: "Tom Capps"
+      person_id: "105321"
+      covers: null
+      start: null
+      end: null
+    - character: "Lou Daniels; Scottie Templeton"
+      performer: "John Carpenter"
+      person_id: "57085"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Gladys Petrelli; Hilary; Maggie Stratton; Mrs. Everhardt"
+      performer: "Anita Keal"
+      person_id: "5129"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arthur Storch"
+      person_id: "7327"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Storch"
       person_id: "7327"
     - department: "design"
@@ -138,8 +166,33 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lowell Detweiler"
+      person_id: "69691"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "Angela Gari"
+      person_id: "4952"
   producers:
     - role: "producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Associate Producer"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Associate Producer"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Producer"
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
@@ -149,6 +202,15 @@ people:
     - role: "assistant stage manager"
       name: "Tom Capps"
       person_id: "105321"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Assistant Stage Manager"
+      name: "Tom Capps"
+      person_id: "105321"
+    - role: "2nd Assistant Stage Manager"
+      name: "Laura Beattie"
+      person_id: "64854"
   orchestra: []
   replacements: []
 box_office:
@@ -195,12 +257,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -228,7 +287,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1978-06-01 |
-| Previewed from | — |
+| Previewed from | 1978-05-29 |
+| Previews | 4 |
 | Closed | 1978-12-02 |
 | Performances | 212 |
 | Intermissions | 0 |
@@ -261,7 +321,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Gladys Petrelli; Hilary; Maggie Stratton; Mrs. Everhardt | Anita Keal | Understudy/Swing |
+| Jud Templeton | Tom Capps | Understudy/Swing |
+| Lou Daniels; Scottie Templeton | John Carpenter | Understudy/Swing |
+| Sally Haines | Laura Beattie | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -271,12 +340,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Storch |
 | director | Arthur Storch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lowell Detweiler |
+| Hair Design | Angela Gari |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William Ritman |
 | costume designer | Lowell Detweiler |
 | hair designer | Angela Gari |
 | lighting designer | Tharon Musser |
@@ -286,6 +360,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino |
+| Associate Producer | Ben Rosenberg, Warren Crane |
+| Company Manager | Martin Cohen |
+| General Manager | Ben Rosenberg |
+| General Press Representative | Solters &amp; Roskin, Inc. |
+| Press Representative | Fred Nathan |
+| Producer | Morton Gottlieb |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Martin Cohen |
 | general manager | Ben Rosenberg |
@@ -297,7 +378,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| 2nd Assistant Stage Manager | Laura Beattie |
 | 2nd assistant stage manager | Laura Beattie |
+| Assistant Stage Manager | Tom Capps |
+| Production Stage Manager | Warren Crane |
 | assistant stage manager | Tom Capps |
 
 ## Orchestra
@@ -308,6 +392,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| The song "Scottie's Unfinished" | Jack Lemmon |
+| Writer | Bernard Slade |
 | playwright | Bernard Slade |
 | production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
@@ -336,15 +423,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-04-19"
   opening: "1984-04-29"
   closing: "1984-05-13"
 counts:
-  previews: null
+  previews: 13
   performances: 17
   intermissions: 1
 runtime_minutes: null
@@ -366,7 +366,275 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dr. Grimwig; Londoner"
+      performer: "Louis Beachner"
+      person_id: "68994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Londoner; Noah Claypool"
+      performer: "Alan Braunstein"
+      person_id: "1771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bullseye [Alternate]"
+      performer: "Buffy"
+      person_id: "pbp-buffy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Robert David Cavanaugh"
+      person_id: "93962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Samir Chowdhury"
+      person_id: "98264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Londoner; Mrs. Sowerberry"
+      performer: "Frances Cuka"
+      person_id: "34583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Roshi Handwerger"
+      person_id: "96326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Sowerberry; Londoner"
+      performer: "Andi Henig"
+      person_id: "4510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Londoner; Mr. Sowerberry"
+      performer: "Roderick Horn"
+      person_id: "95286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver Twist [Alternate]; Workhouse Boy / Fagin's Gang"
+      performer: "Cameron Johann"
+      person_id: "14044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bedwin; Mrs. Bumble"
+      performer: "Elizabeth Larner"
+      person_id: "29648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bet"
+      performer: "Sarah E. Litzsinger"
+      person_id: "pbp-sarahelitzsinger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Mark Manasseri"
+      person_id: "74717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Michael Manasseri"
+      person_id: "78932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Kip Marcus"
+      person_id: "63898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Londoner; Mr. Bumble"
+      performer: "Michael McCarty"
+      person_id: "78956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Londoner"
+      performer: "Marcia Mitzman"
+      person_id: "pbp-marciamitzman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Shawn Morgal"
+      person_id: "99591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Roy Nygaard"
+      person_id: "96594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Dennis Singletary"
+      person_id: "23082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Zachary A Stier"
+      person_id: "112467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bullseye [Alternate]"
+      performer: "Vito"
+      person_id: "pbp-vito"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fagin"
+      performer: "Stephen Hanan"
+      person_id: "101289"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Edward Prostak"
+      person_id: "28224"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Carrie Wilder"
+      person_id: "15148"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Joe Anthony Wright"
+      person_id: "56217"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Bedwin"
+      performer: "Diane Armistead"
+      person_id: "23337"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Brownlow"
+      performer: "Louis Beachner"
+      person_id: "68994"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Grimwig"
+      performer: "WP Dremak"
+      person_id: "108728"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Sikes"
+      performer: "Tony Gilbert"
+      person_id: "105895"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Bumble"
+      performer: "Eleanor Glockner"
+      person_id: "29054"
+      covers: null
+      start: null
+      end: null
+    - character: "Bet"
+      performer: "Andi Henig"
+      person_id: "4510"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver Twist"
+      performer: "Cameron Johann"
+      person_id: "14044"
+      covers: null
+      start: null
+      end: null
+    - character: "The Artful Dodger"
+      performer: "Michael Manasseri"
+      person_id: "78932"
+      covers: null
+      start: null
+      end: null
+    - character: "The Artful Dodger"
+      performer: "Kip Marcus"
+      person_id: "63898"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Sowerberry"
+      performer: "William McClary"
+      person_id: "111142"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy"
+      performer: "Marcia Mitzman"
+      person_id: "pbp-marciamitzman"
+      covers: null
+      start: null
+      end: null
+    - character: "Noah Claypool"
+      performer: "Martin Moran"
+      person_id: "75325"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver Twist"
+      performer: "Zachary A Stier"
+      person_id: "112467"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlotte Sowerberry"
+      performer: "Jane Strauss"
+      person_id: "52770"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Sowerberry"
+      performer: "Susan Willis"
+      person_id: "102224"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -386,6 +654,18 @@ people:
       role: "lyricist"
       name: "Lionel Bart"
       person_id: "67897"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Arthur Wagner"
+      person_id: "7374"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Eric Rogers"
+      person_id: "31238"
     - department: "direction"
       role: "associate director"
       name: "Geoffrey Ferris"
@@ -394,6 +674,14 @@ people:
       role: "director"
       name: "Peter Coe"
       person_id: "89070"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Coe"
+      person_id: "89070"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Geoffrey Ferris"
+      person_id: "38193"
     - department: "design"
       role: "lighting designer"
       name: "Andrew Bridge"
@@ -410,6 +698,34 @@ people:
       role: "associate lighting designer"
       name: "Ruth Roberts"
       person_id: "97385"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Andrew Bridge"
+      person_id: "4655"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Charles Schoonmaker"
+      person_id: "16959"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ruth Roberts"
+      person_id: "97385"
   producers:
     - role: "producer"
       name: "Carole J Shorenstein"
@@ -420,6 +736,21 @@ people:
     - role: "producer (by arrangement with)"
       name: "Southbrook Group"
       person_id: "100651"
+    - role: "Producer"
+      name: "Cameron Mackintosh"
+      person_id: "14047"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Executive Producer"
+      name: "R. Tyler Gatchell, Jr."
+      person_id: "pbp-rtylergatchelljr"
+    - role: "Executive Producer"
+      name: "Peter Neufeld"
+      person_id: "89354"
   crew:
     - role: "stage manager"
       name: "Bethe Ward"
@@ -433,7 +764,23 @@ people:
     - role: "production stage manager"
       name: "Sam Stickler"
       person_id: "98209"
-  orchestra: []
+    - role: "Production Manager"
+      name: "Paul MacKay"
+      person_id: "87802"
+    - role: "Production Stage Manager"
+      name: "Sam Stickler"
+      person_id: "98209"
+    - role: "Stage Manager"
+      name: "Bethe Ward"
+      person_id: "10365"
+    - role: "Assistant Stage Manager"
+      name: "Richard Jay Alexander"
+      person_id: "92855"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -479,12 +826,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -521,7 +864,8 @@ Oliver! received thousands of performances in British schools, becoming one of t
 | Field | Value |
 | --- | --- |
 | Opened | 1984-04-29 |
-| Previewed from | — |
+| Previewed from | 1984-04-19 |
+| Previews | 13 |
 | Closed | 1984-05-13 |
 | Performances | 17 |
 | Intermissions | 1 |
@@ -538,9 +882,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bet | Sarah Litzsinger |
+| Bet | Sarah E. Litzsinger |
 | Bill Sikes | Graeme Campbell |
+| Bullseye [Alternate] | Buffy |
+| Bullseye [Alternate] | Vito |
 | Charlotte Sowerberry | Andi Henig |
+| Charlotte Sowerberry; Londoner | Andi Henig |
 | Dr. Grimwig | Louis Beachner |
+| Dr. Grimwig; Londoner | Louis Beachner |
 | Fagin | Stephen Hanan |
 | Fagin | Ron Moody |
 | Londoner | Susan Willis |
@@ -561,20 +910,37 @@ No pre-Broadway engagement recorded.
 | Londoner | Martin Moran |
 | Londoner | Barbara Moroz |
 | Londoner | Roderick Horn |
+| Londoner | Marcia Mitzman |
+| Londoner; Mr. Bumble | Michael McCarty |
+| Londoner; Mr. Sowerberry | Roderick Horn |
+| Londoner; Mrs. Sowerberry | Frances Cuka |
+| Londoner; Noah Claypool | Alan Braunstein |
 | Mr. Brownlow | Michael Allinson |
 | Mr. Bumble | Michael McCarty |
+| Mrs. Bedwin; Mrs. Bumble | Elizabeth Larner |
 | Mrs. Bumble/Mrs. Bedwin | Elizabeth Larner |
 | Nancy | Patti LuPone |
 | Noah Claypool | Alan Braunstein |
 | Oliver Twist | Braden Danner |
 | Oliver Twist | Cameron Johann |
+| Oliver Twist [Alternate]; Workhouse Boy / Fagin's Gang | Cameron Johann |
 | Performer | Carrie Wilder |
 | Performer | Edward Prostak |
 | Performer | Joe Anthony Wright |
 | The Artful Dodger | David Garlick |
+| Workhouse Boy / Fagin's Gang | Zachary A Stier |
 | Workhouse Boy / Fagin's Gang | Brian Noodt |
+| Workhouse Boy / Fagin's Gang | Dennis Singletary |
+| Workhouse Boy / Fagin's Gang | Kip Marcus |
+| Workhouse Boy / Fagin's Gang | Mark Manasseri |
+| Workhouse Boy / Fagin's Gang | Michael Manasseri |
 | Workhouse Boy / Fagin's Gang | R D Robb |
+| Workhouse Boy / Fagin's Gang | Robert David Cavanaugh |
+| Workhouse Boy / Fagin's Gang | Roshi Handwerger |
+| Workhouse Boy / Fagin's Gang | Roy Nygaard |
 | Workhouse Boy / Fagin's Gang | Ruben Cuevas |
+| Workhouse Boy / Fagin's Gang | Samir Chowdhury |
+| Workhouse Boy / Fagin's Gang | Shawn Morgal |
 | Workhouse Boy/Fagin's Gang | Zachary A Stier |
 | Workhouse Boy/Fagin's Gang | Dennis Singletary |
 | Workhouse Boy/Fagin's Gang | Kip Marcus |
@@ -590,12 +956,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bet | Andi Henig | Understudy/Swing |
+| Bill Sikes | Tony Gilbert | Understudy/Swing |
+| Charlotte Sowerberry | Jane Strauss | Understudy/Swing |
+| Dr. Grimwig | WP Dremak | Understudy/Swing |
+| Fagin | Stephen Hanan | Understudy/Swing |
+| Mr. Brownlow | Louis Beachner | Understudy/Swing |
+| Mr. Sowerberry | William McClary | Understudy/Swing |
+| Mrs. Bedwin | Diane Armistead | Understudy/Swing |
+| Mrs. Bumble | Eleanor Glockner | Understudy/Swing |
+| Mrs. Sowerberry | Susan Willis | Understudy/Swing |
+| Nancy | Marcia Mitzman | Understudy/Swing |
+| Noah Claypool | Martin Moran | Understudy/Swing |
+| Oliver Twist | Zachary A Stier | Understudy/Swing |
+| Oliver Twist | Cameron Johann | Understudy/Swing |
+| Swing | Carrie Wilder | Understudy/Swing |
+| Swing | Edward Prostak | Understudy/Swing |
+| Swing | Joe Anthony Wright | Understudy/Swing |
+| The Artful Dodger | Kip Marcus | Understudy/Swing |
+| The Artful Dodger | Michael Manasseri | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Arthur Wagner |
+| Musical Director | John Lesko |
+| Orchestrator | Eric Rogers |
 | assistant musical director | Arthur Wagner |
 | lyricist | Lionel Bart |
 | musical director | John Lesko |
@@ -605,6 +998,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Geoffrey Ferris |
+| Director | Peter Coe |
 | associate director | Geoffrey Ferris |
 | director | Peter Coe |
 
@@ -612,6 +1007,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Charles Schoonmaker |
+| Associate Lighting Design | Ruth Roberts |
+| Associate Scenic Design | David Chapman |
+| Costume Design | Sean Kenny |
+| Lighting Design | Andrew Bridge |
+| Scenic Design | Sean Kenny |
+| Sound Design | Jack Mann |
 | associate costume designer | Charles Schoonmaker |
 | associate lighting designer | Ruth Roberts |
 | associate scenic designer | David Chapman |
@@ -621,6 +1023,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Steven H David |
+| Executive Producer | Peter Neufeld, R. Tyler Gatchell, Jr. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Cameron Mackintosh, Carole Shorenstein Hays, James M Nederlander |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Steven H David |
@@ -634,6 +1043,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Jay Alexander |
+| Production Manager | Paul MacKay |
+| Production Stage Manager | Sam Stickler |
+| Stage Manager | Bethe Ward |
 | assistant stage manager | Richard Jay Alexander |
 | production manager | Paul MacKay |
 | production stage manager | Sam Stickler |
@@ -641,12 +1054,23 @@ No understudies, standbys or swings recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Bill Ellison |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Animals | William Berloni Theatrical Animals, Inc. |
+| Based on <i>Oliver Twist</i> | Charles Dickens |
+| Book | Lionel Bart |
+| Dance Captain | Richard Jay Alexander |
+| Lyrics | Lionel Bart |
+| Music | Lionel Bart |
+| Photographer | Martha Swope |
+| Produced by Arrangement with | Southbrook Group |
+| Technical Supervisor | Theatrical Services, Inc. |
 | production photographer | Martha Swope |
 | settings/costumes | Sean Kenny |
 | source material (based on novel) | Charles Dickens |
@@ -682,14 +1106,11 @@ The next morning, at Mr. Brownlow's house in Bloomsbury, Mrs. Bedwin, the housek
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -143,14 +143,46 @@ people:
       role: "director (staging)"
       name: "Hilton Edwards"
       person_id: "47075"
+    - department: "direction"
+      role: "Staging"
+      name: "Hilton Edwards"
+      person_id: "47075"
     - department: "design"
       role: "costume designer"
       name: "Michéal MacLiammóir"
       person_id: "79468"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hilton Edwards"
+      person_id: "47075"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michéal MacLiammóir"
+      person_id: "79468"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michéal MacLiammóir"
+      person_id: "79468"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Molly MacEwen"
+      person_id: "81543"
   producers:
     - role: "producer"
       name: "Dublin Gate Theatre"
       person_id: "25873"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+    - role: "Producer"
+      name: "Brian Doherty"
+      person_id: "12839"
+    - role: "Producer"
+      name: "The Dublin Gate Theatre"
+      person_id: "pbp-thedublingatetheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -216,6 +248,7 @@ sources:
 | --- | --- |
 | Opened | 1948-02-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-02-22 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -253,6 +286,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -261,18 +298,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Hilton Edwards |
 | director (staging) | Hilton Edwards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michéal MacLiammóir |
+| Lighting Design | Hilton Edwards |
+| Scenic Design | Michéal MacLiammóir, Molly MacEwen |
 | costume designer | Michéal MacLiammóir |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Brian Doherty, Richard Aldrich, Richard Meyers, The Dublin Gate Theatre |
 | producer | Dublin Gate Theatre |
 
 ## Stage Crew
@@ -287,6 +329,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Denis Johnston |
 | playwright | Denis Johnston |
 
 ## Box Office

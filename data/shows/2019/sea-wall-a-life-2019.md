@@ -13,13 +13,13 @@ dates:
   opening: "2019-08-08"
   closing: "2019-09-29"
 counts:
-  previews: null
-  performances: 0
+  previews: 14
+  performances: 60
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "2019-08-08"
       end: "2019-09-29"
@@ -44,6 +44,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Jake Gyllenhaal"
+      person_id: "51092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tom Sturridge"
+      person_id: "105631"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -52,6 +66,30 @@ people:
       role: "director"
       name: "Carrie Cracknell"
       person_id: "15093"
+    - department: "direction"
+      role: "Director"
+      name: "Carrie Cracknell"
+      person_id: "15093"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Rory McGregor"
+      person_id: "pbp-rorymcgregor"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Damien Hewitt"
+      person_id: "pbp-damienhewitt"
+    - department: "direction"
+      role: "Artistic Director, The Public Theater"
+      name: "Oskar Eustis"
+      person_id: "86284"
+    - department: "direction"
+      role: "Executive Director, The Public Theater"
+      name: "Patrick Willingham"
+      person_id: "87279"
+    - department: "direction"
+      role: "Director of Public Theater Productions, The Public Theater"
+      name: "Mandy Hackett"
+      person_id: "71854"
     - department: "design"
       role: "sound design"
       name: "Daniel Kluger"
@@ -68,8 +106,112 @@ people:
       role: "scenic designer"
       name: "Laura Jellinek"
       person_id: "64939"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lee Jellinek"
+      person_id: "pbp-leejellinek"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kaye Voyce"
+      person_id: "62912"
+    - department: "design"
+      role: "Costume Design"
+      name: "Christopher Peterson"
+      person_id: "pbp-christopherpeterson"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Guy Hoare"
+      person_id: "42341"
+    - department: "design"
+      role: "Projection Design"
+      name: "Luke Halls"
+      person_id: "70164"
+    - department: "design"
+      role: "Sound Design"
+      name: "Daniel Kluger"
+      person_id: "20970"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Catherine A. McCrea"
+      person_id: "pbp-catherineamccrea"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Blake Manns"
+      person_id: "pbp-blakemanns"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+  producers:
+    - role: "Producer"
+      name: "Nine Stories"
+      person_id: "pbp-ninestories"
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "Seaview"
+      person_id: "pbp-seaview"
+    - role: "Producer"
+      name: "Benjamin Lowy Productions"
+      person_id: "pbp-benjaminlowyproductions"
+    - role: "Co-Producer"
+      name: "LFG Theatrical"
+      person_id: "pbp-lfgtheatrical"
+    - role: "Co-Producer"
+      name: "Audible"
+      person_id: "pbp-audible"
+    - role: "Co-Producer"
+      name: "Gavin Kalin Productions"
+      person_id: "pbp-gavinkalinproductions"
+    - role: "Co-Producer"
+      name: "Glass Half Full Productions"
+      person_id: "pbp-glasshalffullproductions"
+    - role: "Co-Producer"
+      name: "Jacob Langfelder"
+      person_id: "pbp-jacoblangfelder"
+    - role: "Co-Producer"
+      name: "Brian Anthony Moreland"
+      person_id: "pbp-briananthonymoreland"
+    - role: "Co-Producer"
+      name: "Roth-Manella Productions"
+      person_id: "pbp-rothmanellaproductions"
+    - role: "Co-Producer"
+      name: "Salman Vienn Al-Rashid Friends"
+      person_id: "pbp-salmanviennalrashidfriends"
+    - role: "Co-Producer"
+      name: "SLSM Theatricals"
+      person_id: "pbp-slsmtheatricals"
+    - role: "Co-Producer"
+      name: "Teresa Tsai"
+      person_id: "pbp-teresatsai"
+    - role: "Co-Producer"
+      name: "Dunetz Restieri Productions"
+      person_id: "pbp-dunetzrestieriproductions"
+    - role: "Co-Producer"
+      name: "Morwin Schmookler"
+      person_id: "81964"
+    - role: "Co-Producer"
+      name: "Jane and Mark Wilf"
+      person_id: "pbp-janeandmarkwilf"
+    - role: "Producer"
+      name: "The Public Theater"
+      person_id: "103884"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
+      name: "Kate Croasdale"
+      person_id: "pbp-katecroasdale"
   orchestra: []
   replacements: []
 box_office:
@@ -216,7 +358,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -238,7 +379,7 @@ sources:
 
 # Sea Wall / A Life
 
-*Original play · opened 08 August 2019 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 08 August 2019 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -246,11 +387,12 @@ sources:
 | --- | --- |
 | Opened | 2019-08-08 |
 | Previewed from | 2019-07-26 |
+| Previews | 14 |
 | Closed | 2019-09-29 |
-| Performances | unknown |
+| Performances | 60 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -263,12 +405,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Abe | Jake Gyllenhaal |
 | Alex | Tom Sturridge |
+| Performer | Tom Sturridge |
+| Performer | Jake Gyllenhaal |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -278,12 +426,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, The Public Theater | Oskar Eustis |
+| Associate Director | Rory McGregor |
+| Director | Carrie Cracknell |
+| Director of Public Theater Productions, The Public Theater | Mandy Hackett |
+| Executive Director, The Public Theater | Patrick Willingham |
+| Marketing Director | Damien Hewitt |
 | director | Carrie Cracknell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Daniel L. Walker |
+| Associate Projection Designer | Blake Manns |
+| Associate Scenic Designer | Catherine A. McCrea, Grace Laubacher |
+| Associate Sound Designer | Alex Neumann |
+| Costume Design | Christopher Peterson, Kaye Voyce |
+| Lighting Design | Guy Hoare |
+| Projection Design | Luke Halls |
+| Scenic Design | Lee Jellinek |
+| Sound Design | Daniel Kluger |
 | costume designer | Kaye Voyce |
 | lighting designer | Guy Hoare |
 | scenic designer | Laura Jellinek |
@@ -291,11 +454,21 @@ No music credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | AKA |
+| Co-Producer | Audible, Brian Anthony Moreland, Dunetz Restieri Productions, Gavin Kalin Productions, Glass Half Full Productions, Jacob Langfelder, Jane and Mark Wilf, LFG Theatrical, Morwin Schmookler, Roth-Manella Productions, SLSM Theatricals, Salman Vienn Al-Rashid Friends, Teresa Tsai |
+| Company Manager | Katie Pope |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Alana Karpoff, Briana Sanchez, Rick Miramontez |
+| Producer | ATG Entertainment, Benjamin Lowy Productions, Nine Stories, Seaview, The Public Theater |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Peter Lawrence |
+| Stage Manager | Kate Croasdale |
 
 ## Orchestra
 
@@ -305,6 +478,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Aaron Lustbader, Foresight Theatrical |
+| Original Music | Stuart Earl |
+| Playwright | Nick Payne, Simon Stephens |
+| Production Management | Aurora Productions |
+| Production Photographer | Richard Hubert Smith |
 | original music | Stuart Earl |
 
 ## Box Office
@@ -349,7 +527,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

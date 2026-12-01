@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2023-03-08"
   opening: "2023-03-08"
   closing: "2024-01-14"
 counts:
@@ -29,15 +29,427 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Gordy"
+      performer: "John Behlmann"
+      person_id: "56881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peanut"
+      performer: "Kevin Cahoon"
+      person_id: "63605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beau"
+      performer: "Andrew Durand"
+      person_id: "4692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Storyteller 2"
+      performer: "Grey Henson"
+      person_id: "42111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maizy"
+      performer: "Caroline Innerbichler"
+      person_id: "pbp-carolineinnerbichler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Isabelle McCalla"
+      person_id: "48989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Storyteller 1"
+      performer: "Ashley D. Kelley"
+      person_id: "pbp-ashleydkelley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lulu"
+      performer: "Alex Newell"
+      person_id: "2528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jimmy Brewer"
+      person_id: "pbp-jimmybrewer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Audrey Cardwell"
+      person_id: "pbp-audreycardwell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandpa; Ensemble"
+      performer: "Dwayne Clark"
+      person_id: "25961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rheaume Crenshaw"
+      person_id: "92362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jaygee Macapugay"
+      person_id: "53376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tank; Ensemble"
+      performer: "Scott Stangland"
+      person_id: "99065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Yasmeen Sulieman"
+      person_id: "pbp-yasmeensulieman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Quinn VanAntwerp"
+      person_id: "pbp-quinnvanantwerp"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Lulu"
+      performer: "Miki Abraham"
+      person_id: "pbp-mikiabraham"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Beau"
+      performer: "Ken Wulf Clark"
+      person_id: "pbp-kenwulfclark"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Maizy"
+      performer: "Traci Elaine Lee"
+      person_id: "pbp-tracielainelee"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Alan Wiggins"
+      person_id: "1959"
+      covers: null
+      start: null
+      end: null
+    - character: "Gordy; Beau; Storyteller 2"
+      performer: "Jimmy Brewer"
+      person_id: "pbp-jimmybrewer"
+      covers: null
+      start: null
+      end: null
+    - character: "Maizy"
+      performer: "Audrey Cardwell"
+      person_id: "pbp-audreycardwell"
+      covers: null
+      start: null
+      end: null
+    - character: "Storyteller 1; Lulu"
+      performer: "Rheaume Crenshaw"
+      person_id: "92362"
+      covers: null
+      start: null
+      end: null
+    - character: "Peanut; Storyteller 2"
+      performer: "Scott Stangland"
+      person_id: "99065"
+      covers: null
+      start: null
+      end: null
+    - character: "Storyteller 1"
+      performer: "Yasmeen Sulieman"
+      person_id: "pbp-yasmeensulieman"
+      covers: null
+      start: null
+      end: null
+    - character: "Gordy; Peanut"
+      performer: "Quinn VanAntwerp"
+      person_id: "pbp-quinnvanantwerp"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
-  replacements: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Daniel Edmonds"
+      person_id: "pbp-danieledmonds"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Choreography"
+      name: "Sarah O’Gleby"
+      person_id: "98781"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Stephen Kopel"
+      person_id: "101315"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Derek Kolluri"
+      person_id: "pbp-derekkolluri"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Robin Masella"
+      person_id: "95157"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jennie Ford"
+      person_id: "54457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tilly Grimes"
+      person_id: "pbp-tillygrimes"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Mia Neal"
+      person_id: "pbp-mianeal"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Stephen Carmody"
+      person_id: "pbp-stephencarmody"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Mike Kaukl"
+      person_id: "pbp-mikekaukl"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Richie Ouellette"
+      person_id: "pbp-richieouellette"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Caity Mulkearns"
+      person_id: "pbp-caitymulkearns"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Amina Alexander"
+      person_id: "pbp-aminaalexander"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Kevin Kennedy"
+      person_id: "pbp-kevinkennedy"
+    - department: "design"
+      role: "Associate Hair and Wig Designer"
+      name: "Sun Ju Kim"
+      person_id: "pbp-sunjukim"
+  producers:
+    - role: "Producer"
+      name: "Mike Bosner"
+      person_id: "pbp-mikebosner"
+    - role: "Producer"
+      name: "Jason Owen"
+      person_id: "pbp-jasonowen"
+    - role: "Producer"
+      name: "AEG Presents/Jay Marciano/Gary Gersh"
+      person_id: "pbp-aegpresentsjaymarcianogarygersh"
+    - role: "Co-Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Co-Producer"
+      name: "Richard A Smith"
+      person_id: "92454"
+    - role: "Co-Producer"
+      name: "Silvia Schmid"
+      person_id: "pbp-silviaschmid"
+    - role: "Co-Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Co-Producer"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "Co-Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Co-Producer"
+      name: "EST/Emily Tisch"
+      person_id: "pbp-estemilytisch"
+    - role: "Co-Producer"
+      name: "Sony Music Entertainment"
+      person_id: "pbp-sonymusicentertainment"
+    - role: "Co-Producer"
+      name: "DudaAllen"
+      person_id: "pbp-dudaallen"
+    - role: "Co-Producer"
+      name: "David W. Busch"
+      person_id: "pbp-davidwbusch"
+    - role: "Co-Producer"
+      name: "Karen Fairchild"
+      person_id: "pbp-karenfairchild"
+    - role: "Co-Producer"
+      name: "HoriPro, Inc."
+      person_id: "pbp-horiproinc"
+    - role: "Co-Producer"
+      name: "Gordon-Helfner"
+      person_id: "pbp-gordonhelfner"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "Madison Wells Live"
+      person_id: "pbp-madisonwellslive"
+    - role: "Co-Producer"
+      name: "S&amp;Co."
+      person_id: "pbp-sampco"
+    - role: "Co-Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Co-Producer"
+      name: "Jimi Westbrook"
+      person_id: "pbp-jimiwestbrook"
+    - role: "Co-Producer"
+      name: "ZKM Media"
+      person_id: "pbp-zkmmedia"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Michelle Bosch"
+      person_id: "79412"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Henao"
+      person_id: "pbp-matthewhenao"
+    - role: "Production Props Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
+    - role: "Production Stage Manager"
+      name: "Michelle Bosch"
+      person_id: "79412"
+    - role: "Stage Manager"
+      name: "Noam Lautman"
+      person_id: "pbp-noamlautman"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Jason Howland"
+      person_id: "53134"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+      chair: null
+    - instrument: "Drums"
+      performer: "Chris Jago"
+      person_id: "17720"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Chris Jago"
+      person_id: "17720"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Marc Copely"
+      person_id: "pbp-marccopely"
+      chair: null
+    - instrument: "Mandolin"
+      performer: "Antoine Silverman"
+      person_id: "6293"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Antoine Silverman"
+      person_id: "6293"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lexi Bodick"
+      person_id: "67085"
+      chair: null
+    - instrument: "Drums"
+      performer: "Emma Ford"
+      person_id: "pbp-emmaford"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Emma Ford"
+      person_id: "pbp-emmaford"
+      chair: null
+    - instrument: "Additional Guitar Arrangements"
+      performer: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nyla Sostre"
+      person_id: "pbp-nylasostre"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Colin Cunliffe"
+      person_id: "19308"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Robin Masella"
+      person_id: "95157"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-03-12"
@@ -338,7 +750,7 @@ awards:
     result: "won"
     recipient: "Alex Newell"
     recipient_type: "person"
-    person_id: null
+    person_id: "2528"
     productions:
       - "Shucked"
     production_ids:
@@ -353,7 +765,7 @@ awards:
     result: "nominated"
     recipient: "Kevin Cahoon"
     recipient_type: "person"
-    person_id: null
+    person_id: "63605"
     productions:
       - "Shucked"
     production_ids:
@@ -368,7 +780,7 @@ awards:
     result: "nominated"
     recipient: "Scott Pask"
     recipient_type: "person"
-    person_id: null
+    person_id: "99036"
     productions:
       - "Shucked"
     production_ids:
@@ -383,7 +795,7 @@ awards:
     result: "nominated"
     recipient: "John Shivers"
     recipient_type: "person"
-    person_id: null
+    person_id: "58553"
     productions:
       - "Shucked"
     production_ids:
@@ -398,7 +810,7 @@ awards:
     result: "nominated"
     recipient: "Jack O'Brien"
     recipient_type: "person"
-    person_id: null
+    person_id: "50540"
     productions:
       - "Shucked"
     production_ids:
@@ -413,7 +825,7 @@ awards:
     result: "nominated"
     recipient: "Jason Howland"
     recipient_type: "person"
-    person_id: null
+    person_id: "53134"
     productions:
       - "Shucked"
     production_ids:
@@ -427,17 +839,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -466,7 +871,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2023-03-08 |
-| Previewed from | — |
+| Previewed from | 2023-03-08 |
+| Previews | unknown |
 | Closed | 2024-01-14 |
 | Performances | 327 |
 | Intermissions | unknown |
@@ -480,39 +886,147 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Beau | Andrew Durand |
+| Ensemble | Jaygee Macapugay |
+| Ensemble | Rheaume Crenshaw |
+| Ensemble | Audrey Cardwell |
+| Ensemble | Jimmy Brewer |
+| Ensemble | Quinn VanAntwerp |
+| Ensemble | Yasmeen Sulieman |
+| Gordy | John Behlmann |
+| Grandpa; Ensemble | Dwayne Clark |
+| Lulu | Alex Newell |
+| Maizy | Caroline Innerbichler |
+| Peanut | Kevin Cahoon |
+| Storyteller 1 | Ashley D. Kelley |
+| Storyteller 2 | Grey Henson |
+| Tank; Ensemble | Scott Stangland |
+| Unnamed role | Isabelle McCalla |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gordy; Beau; Storyteller 2 | Jimmy Brewer | Understudy/Swing |
+| Gordy; Peanut | Quinn VanAntwerp | Understudy/Swing |
+| Maizy | Audrey Cardwell | Understudy/Swing |
+| Peanut; Storyteller 2 | Scott Stangland | Understudy/Swing |
+| Storyteller 1 | Yasmeen Sulieman | Understudy/Swing |
+| Storyteller 1; Lulu | Rheaume Crenshaw | Understudy/Swing |
+| Swing | Alan Wiggins | Understudy/Swing |
+| Swing; Beau | Ken Wulf Clark | Understudy/Swing |
+| Swing; Lulu | Miki Abraham | Understudy/Swing |
+| Swing; Maizy | Traci Elaine Lee | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Nyla Sostre | Replacement Performer |
+| Swing | Colin Cunliffe | Replacement Performer |
+| Swing | Robin Masella | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Conductor | Daniel Edmonds |
+| Associate Conductor | Kevin Ramessar |
+| Associate Music Director | Kevin Ramessar |
+| Conductor | Jason Howland |
+| Orchestrations | Jason Howland |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Choreographer | Jennie Ford, Robin Masella |
+| Associate Director | Derek Kolluri |
+| Casting Director | Stephen Kopel |
+| Choreography | Sarah O’Gleby |
+| Director | Jack O'Brien |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Lighting Designer | Amina Alexander |
+| Assistant Scenic Designer | Mike Kaukl, Richie Ouellette, Stephen Carmody |
+| Associate Costume Designer | Caity Mulkearns |
+| Associate Hair and Wig Designer | Sun Ju Kim |
+| Associate Lighting Designer | Ken Wills |
+| Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Designer | Kevin Kennedy |
+| Costume Design | Tilly Grimes |
+| Hair and Wig Design | Mia Neal |
+| Lighting Design | Japhy Weideman |
+| Scenic Design | Scott Pask |
+| Sound Design | John Shivers |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising & Marketing | RPM, Serino Coyne |
+| Assistant Company Manager | Luca Fontes |
+| Associate General Manager | Kyle Christopher |
+| Casting | C12 Casting |
+| Co-Producer | Bob Boyett, David W. Busch, DudaAllen, EST/Emily Tisch, Gordon-Helfner, HoriPro, Inc., James L Nederlander, Jeffrey A. Sine, Jeremiah J Harris, Jimi Westbrook, John Gore Organization, Karen Fairchild, Madison Wells Live, Richard A Smith, S&amp;Co., Silvia Schmid, Sony Music Entertainment, Terry Schnuck, ZKM Media |
+| Company Manager | Claire Trempe |
+| Digital Advertising | ARTHOUSE |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez, Timmy Boyko |
+| Producer | AEG Presents/Jay Marciano/Gary Gersh, Jason Owen, Mike Bosner |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Matthew Henao |
+| Production Props Supervisor | Buist Bickley |
+| Production Stage Manager | Michael J Passaro, Michelle Bosch |
+| Stage Manager | Michelle Bosch, Noam Lautman |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Guitar Arrangements | Kevin Ramessar |
+| Bass | Lexi Bodick |
+| Drums | Chris Jago, Emma Ford |
+| Guitar | Kevin Ramessar, Marc Copely |
+| Keyboard | Antoine Silverman, Jason Howland |
+| Mandolin | Antoine Silverman |
+| Percussion | Chris Jago, Emma Ford |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Drum Arrangements | Chris Jago |
+| Arrangements | Jason Howland |
+| Assistant Dance Captain | Traci Elaine Lee |
+| Book | Robert Horn |
+| DEI + Human Resources Partner | Hummingbird Humanity |
+| Dance Captain | Alan Wiggins |
+| Developmental Theatre | Pioneer Theatre Company |
+| Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
+| Fiddle | Antoine Silverman |
+| General Management | RCI Theatricals |
+| Music & Lyrics | Brandy Clark, Shane McAnally |
+| Music Coordinator | John Miller |
+| Music Direction | Jason Howland |
+| Music Preparation | JoAnn Kane Music Service, Megan Sperger, Russell Bartmus |
+| Music Supervision | Jason Howland |
+| Produced by Special Arrangement with | Opry Entertainment |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
+| Production Supervisor | Michael J Passaro |
+| Social Media | Marathon Digital |
 
 ## Box Office
 
@@ -559,18 +1073,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

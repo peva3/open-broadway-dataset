@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-11-26"
   opening: "1962-11-29"
   closing: "1962-12-15"
 counts:
-  previews: null
+  previews: 4
   performances: 20
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1962-11-29"
       end: "1962-12-15"
@@ -128,12 +128,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Harold Selbar"
+      performer: "Stephen Brooks"
+      person_id: "101214"
+      covers: null
+      start: null
+      end: null
+    - character: "Fatto Kleest; Obee Zwick; Tango Eddie Frecker"
+      performer: "Joe Calvan"
+      person_id: "56263"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Prose"
+      performer: "Anne Hegira"
+      person_id: "5833"
+      covers: null
+      start: null
+      end: null
+    - character: "Iris Munger"
+      performer: "Carla Huston"
+      person_id: "14427"
+      covers: null
+      start: null
+      end: null
+    - character: "Lew Brindle; Mr. Gottlieb; Mr. Wong"
+      performer: "Ted Tesser"
+      person_id: "103291"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Larry Blyden"
+      person_id: "64651"
+    - department: "direction"
+      role: "Director"
       name: "Larry Blyden"
       person_id: "64651"
     - department: "design"
@@ -148,6 +182,22 @@ people:
       role: "costume designer"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Sound Design"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
   producers:
     - role: "producer"
       name: "Subber"
@@ -155,11 +205,20 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Wigwam Productions"
       person_id: "109815"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
   crew:
     - role: "production stage manager"
       name: "Burry Fredrik"
       person_id: "13535"
     - role: "stage manager"
+      name: "Joe Calvan"
+      person_id: "56263"
+    - role: "Production Stage Manager"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Stage Manager"
       name: "Joe Calvan"
       person_id: "56263"
   orchestra: []
@@ -193,12 +252,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -217,19 +273,20 @@ sources:
 
 # Harold
 
-*Original play · opened 29 November 1962 at the Cort Theatre (Broadway), New York*
+*Original play · opened 29 November 1962 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1962-11-29 |
-| Previewed from | — |
+| Previewed from | 1962-11-26 |
+| Previews | 4 |
 | Closed | 1962-12-15 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -259,7 +316,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Fatto Kleest; Obee Zwick; Tango Eddie Frecker | Joe Calvan | Understudy/Swing |
+| Harold Selbar | Stephen Brooks | Understudy/Swing |
+| Iris Munger | Carla Huston | Understudy/Swing |
+| Lew Brindle; Mr. Gottlieb; Mr. Wong | Ted Tesser | Understudy/Swing |
+| Miss Prose | Anne Hegira | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -269,12 +336,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Larry Blyden |
 | director | Larry Blyden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
+| Sound Design | Masque Sound Engineering Company |
 | costume designer | Frank Thompson |
 | scenic designer | Ben Edwards |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -283,6 +355,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | William Craver |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | Lila Glaser King |
+| Producer | Arnold Saint Subber |
 | advertising | Ingram Ash |
 | company manager | William Craver |
 | general manager | C Edwin Knill |
@@ -295,6 +373,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Burry Fredrik |
+| Stage Manager | Joe Calvan |
 | production stage manager | Burry Fredrik |
 | stage manager | Joe Calvan |
 
@@ -306,6 +386,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Edwards | Robin Wagner |
+| Produced in Association with | Ben Edwards, Wigwam Productions, Inc. |
+| Writer | Herman Raucher |
 | assistant to mr. edwards | Robin Wagner |
 | playwright | Herman Raucher |
 | theatre owner / operator | The Shubert Organization |
@@ -328,8 +411,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -337,7 +418,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

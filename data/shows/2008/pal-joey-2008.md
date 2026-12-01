@@ -13,8 +13,8 @@ dates:
   opening: "2008-12-11"
   closing: "2009-03-01"
 counts:
-  previews: null
-  performances: 0
+  previews: 37
+  performances: 85
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -170,7 +170,167 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Christian Hoff"
+      person_id: "17823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Robert Clohessy"
+      person_id: "93889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Seaver Swift"
+      performer: "Timothy J Alex"
+      person_id: "105069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hank Armour"
+      performer: "Brian Barry"
+      person_id: "12800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bahiyah Hibah"
+      person_id: "8076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie; Ensemble"
+      performer: "Lisa Gajda"
+      person_id: "67984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tailor Shop Customer; Ted"
+      performer: "Anthony Holds"
+      person_id: "6179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Val"
+      performer: "Nadine Isenegger"
+      person_id: "83306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Workman"
+      performer: "Mark Morettini"
+      person_id: "74738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diane; Ensemble"
+      performer: "Kathryn Mowat Murphy"
+      person_id: "62669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Club Patron"
+      performer: "Nicole Orth Pallavicini"
+      person_id: "84790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Kid"
+      performer: "Hayley Podschun"
+      person_id: "44689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Krista Saab"
+      person_id: "64125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummer; Ensemble"
+      performer: "Eric Sciotto"
+      person_id: "31248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Club Patron"
+      performer: "Meredith Forlenza"
+      person_id: "78231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Club Patron"
+      performer: "Quinn Mattfeld"
+      person_id: "90604"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Kurt Froman"
+      person_id: "64215"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Abbey O'Brien"
+      person_id: "518"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey Evans"
+      performer: "Eric Sciotto"
+      person_id: "31248"
+      covers: null
+      start: null
+      end: null
+    - character: "Vera Simpson"
+      performer: "Nicole Orth Pallavicini"
+      person_id: "84790"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladys Bumps"
+      performer: "Lisa Gajda"
+      person_id: "67984"
+      covers: null
+      start: null
+      end: null
+    - character: "Linda English; Val"
+      performer: "Hayley Podschun"
+      person_id: "44689"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernest; Mike"
+      performer: "Mark Morettini"
+      person_id: "74738"
+      covers: null
+      start: null
+      end: null
+    - character: "Ludlow Lowell"
+      performer: "Anthony Holds"
+      person_id: "6179"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -186,6 +346,34 @@ people:
       role: "musical director"
       name: "Paul Gemignani"
       person_id: "87628"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Larry Lelli"
+      person_id: "64743"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Larry Lelli"
+      person_id: "64743"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Sebesky"
+      person_id: "24103"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
@@ -194,6 +382,54 @@ people:
       role: "director"
       name: "Joe Mantello"
       person_id: "56401"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Dave Solomon"
+      person_id: "21449"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Madeleine Kelly"
+      person_id: "71258"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "lighting designer"
       name: "Jules Fisher"
@@ -210,6 +446,74 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Zach Williamson"
+      person_id: "112465"
+    - department: "design"
+      role: "Associate Wig and Hair Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Donald Sanders"
+      person_id: "24366"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Sarah Jakubasz"
+      person_id: "pbp-sarahjakubasz"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Joel Silver"
+      person_id: "56617"
   producers:
     - role: "producer (in association with)"
       name: "Marc Platt"
@@ -217,9 +521,88 @@ people:
     - role: "producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
-  crew: []
+    - role: "Executive Producer"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Stage Manager"
+      name: "Jason Hindelang"
+      person_id: "53129"
+    - role: "Assistant Stage Manager"
+      name: "John Bantay"
+      person_id: "56834"
   orchestra:
     - instrument: "keyboard"
+      performer: "Matt Gallagher"
+      person_id: "76580"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Annbritt duChateau"
+      person_id: "5767"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Larry Lelli"
+      person_id: "64743"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Cello"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Ronald Sell"
+      person_id: "95810"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Robert Suttmann"
+      person_id: "94862"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Mike Ponella"
+      person_id: "79630"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Violin"
+      performer: "Matthew Lehmann"
+      person_id: "76725"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Scott Shachter"
+      person_id: "99058"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Tom Christensen"
+      person_id: "pbp-tomchristensen"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Eric Weidman"
+      person_id: "31282"
+      chair: null
+    - instrument: "Keyboards"
       performer: "Matt Gallagher"
       person_id: "76580"
       chair: null
@@ -392,11 +775,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -435,8 +815,9 @@ The original 1940 Broadway production was directed by George Abbott and starred 
 | --- | --- |
 | Opened | 2008-12-11 |
 | Previewed from | 2008-11-14 |
+| Previews | 37 |
 | Closed | 2009-03-01 |
-| Performances | unknown |
+| Performances | 85 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -450,11 +831,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Club Patron | Meredith Forlenza |
+| Club Patron | Nicole Orth Pallavicini |
+| Club Patron | Quinn Mattfeld |
+| Cookie; Ensemble | Lisa Gajda |
+| Diane; Ensemble | Kathryn Mowat Murphy |
+| Drummer; Ensemble | Eric Sciotto |
+| Ensemble | Krista Saab |
+| Ensemble | Bahiyah Hibah |
+| Ensemble; Hank Armour | Brian Barry |
+| Ensemble; Seaver Swift | Timothy J Alex |
+| Ensemble; Tailor Shop Customer; Ted | Anthony Holds |
+| Ensemble; The Kid | Hayley Podschun |
+| Ensemble; Val | Nadine Isenegger |
+| Ensemble; Workman | Mark Morettini |
 | Ernest | Steven Skybell |
 | Gladys Bumps | Martha Plimpton |
 | Joey Evans | Matthew Risch\ |
 | Linda English | Jenny Fellner |
 | Ludlow Lowell | Daniel Marcus |
+| Mike | Robert Clohessy |
 | Mike Spears | Robert Clohessy |
 | Performer | Timothy J Alex |
 | Performer | Brian Barry |
@@ -469,18 +865,38 @@ No pre-Broadway engagement recorded.
 | Performer | Mark Morettini |
 | Performer | Bahiyah Sayyed Gaines |
 | Performer | Nadine Isenegger |
+| Unnamed role | Christian Hoff |
 | Vera Simpson | Stockard Channing |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ernest; Mike | Mark Morettini | Understudy/Swing |
+| Gladys Bumps | Lisa Gajda | Understudy/Swing |
+| Joey Evans | Eric Sciotto | Understudy/Swing |
+| Linda English; Val | Hayley Podschun | Understudy/Swing |
+| Ludlow Lowell | Anthony Holds | Understudy/Swing |
+| Swing | Abbey O'Brien | Understudy/Swing |
+| Swing | Kurt Froman | Understudy/Swing |
+| Vera Simpson | Nicole Orth Pallavicini | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Larry Lelli |
+| Associate Conductor | Annbritt duChateau, Larry Lelli |
+| Associate Music Director | Annbritt duChateau |
+| Conductor | Paul Gemignani |
+| Musical Director | Paul Gemignani |
+| Orchestrations | Don Sebesky |
 | dance music arranger | Eric Stern |
 | musical director | Paul Gemignani |
 | orchestrator | Don Sebesky |
@@ -489,6 +905,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Madeleine Kelly |
+| Associate Director | Dave Solomon |
+| Choreographer | Graciela Daniele |
+| Director | Joe Mantello |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | choreographer | Graciela Daniele |
 | director | Joe Mantello |
 
@@ -496,6 +924,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Joel Silver, Sarah Jakubasz |
+| Assistant Set Designer | Jeffrey Hinchee, Lauren Alvarez |
+| Assistant to the Costume Designer | Donald Sanders |
+| Associate Costume Designer | Thomas M Beall |
+| Associate Lighting Designer | Paul Toben |
+| Associate Set Designer | Frank McCullough, Orit Jacoby Carroll |
+| Associate Sound Designer | Zach Williamson |
+| Associate Wig and Hair Designer | Giovanna Calabretta |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Paul Gallo |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Scott Pask |
+| Sound Design | Tony Meola |
 | costume designer | William Ivey Long |
 | lighting designer | Jules Fisher |
 | scenic designer | Scott Pask |
@@ -505,24 +947,64 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Telsey + Company |
+| Company Manager | Denise Cooper |
+| Executive Producer | Sydney Beers |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | general manager | Sydney Beers |
 | producer | Roundabout Theatre Company |
 | producer (in association with) | Marc Platt |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | John Bantay |
+| Production Stage Manager | Tripp Phillips |
+| Stage Manager | Jason Hindelang |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | John Beal |
+| Cello | Roger Shell |
+| Drums/Percussion | Larry Lelli |
+| French Horn | Ronald Sell |
+| Keyboards | Annbritt duChateau, Matt Gallagher |
+| Trombone | Robert Suttmann |
+| Trumpet | Dominic Derasse, Mike Ponella |
+| Viola | Richard Brice |
+| Violin | Matthew Lehmann, Sylvia D'Avanzo |
+| Woodwinds | Don McGeen, Eric Weidman, Scott Shachter, Tom Christensen |
 | keyboard | Matt Gallagher |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Synthesizer Programmer | Bryan Crook, Jim Mironchik |
+| Assistant to Paul Gallo | Jeremy Cunningham |
+| Concertmistress | Sylvia D'Avanzo |
+| Dance Arrangements | Eric Stern |
+| Dance Captain | Brian Barry |
+| In-House Contractor | Ronald Sell |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
+| Music Preparation | Emily Grishman Music Preparation |
+| New Book | Richard Greenberg |
+| Original Book | John O'Hara |
+| Produced in Association with | Marc Platt |
+| Production Photographer | Joan Marcus |
+| Properties Coordinator | Kathy FabianPropstar |
+| Rehearsal Drummer | Larry Lelli |
+| Rehearsal Pianist | Paul Ford |
+| Roundabout Technical Supervisor | Steve Beers |
+| Synthesizer Programmer | Randy Cohen |
 | bookwriter (new book) | Richard Greenberg |
 
 ## Box Office
@@ -571,12 +1053,8 @@ The chorus girls and singers from the old club have relocated to "Chez Joey", wh
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

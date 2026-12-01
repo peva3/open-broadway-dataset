@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-03-31"
-  closing: null
+  closing: "1932-04-01"
 counts:
   previews: null
   performances: 12
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1932-03-31"
-      end: null
+      end: "1932-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Man from the Provinces"
+      performer: "George V Dill"
+      person_id: "39514"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,7 +136,18 @@ people:
       role: "director"
       name: "Leslie Howard"
       person_id: "66701"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "William A Brady"
+      person_id: "110147"
+    - department: "direction"
+      role: "Director"
+      name: "Leslie Howard"
+      person_id: "66701"
+  producers:
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
   crew: []
   orchestra: []
   replacements: []
@@ -166,7 +184,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -188,7 +205,7 @@ sources:
 
 # We Are No Longer Children
 
-*Original play · opened 31 March 1932 at the Booth Theatre (Broadway), New York*
+*Original play · opened 31 March 1932 at the Booth Theatre, New York*
 
 ## Run
 
@@ -196,12 +213,13 @@ sources:
 | --- | --- |
 | Opened | 1932-03-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-04-01 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -212,6 +230,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Man from the Provinces | George Dill |
+| A Man from the Provinces | George V Dill |
 | Aristide Breton | Frederick Roland |
 | Cecile Breton | Freya Leigh |
 | Count de Moreau | Wallace Widdecombe |
@@ -231,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,6 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leslie Howard, William A Brady |
 | director | Leslie Howard |
 
 ## Design
@@ -247,7 +271,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | William A Brady |
 
 ## Stage Crew
 
@@ -261,6 +287,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Ilka Chase, William Murray |
+| Writer | Leopold Marchand |
 | playwright | Leopold Marchand |
 
 ## Box Office
@@ -281,7 +309,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

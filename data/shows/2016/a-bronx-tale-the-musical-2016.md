@@ -240,7 +240,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing; Rosina"
+      performer: "Michelle Aravena"
+      person_id: "79408"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Tyrone"
+      performer: "Gerald Caesar"
+      person_id: "39853"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Sonny; Lorenzo"
+      performer: "Charlie Marcus"
+      person_id: "17222"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Jane"
+      performer: "Wonu Ogunfowora"
+      person_id: "112092"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Calogero"
+      performer: "Joseph J Simeone"
+      person_id: "59691"
+      covers: null
+      start: null
+      end: null
+    - character: "Calogero"
+      performer: "Rory Max Kaplan"
+      person_id: "95895"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny"
+      performer: "Joe Barbara"
+      person_id: "56223"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorenzo"
+      performer: "Joey Sorge"
+      person_id: "56672"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane"
+      performer: "Christiani Pitts"
+      person_id: "17844"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosina"
+      performer: "Kaleigh Cronin"
+      person_id: "61712"
+      covers: null
+      start: null
+      end: null
+    - character: "Tyrone"
+      performer: "Gilbert L. Bailey II"
+      person_id: "40484"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -256,6 +322,18 @@ people:
       role: "music supervisor and arranger"
       name: "Ron Melrose"
       person_id: "95652"
+    - department: "music"
+      role: "Conductor"
+      name: "Jonathan Smith"
+      person_id: "59201"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "John Samorian"
+      person_id: "58498"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
@@ -268,6 +346,26 @@ people:
       role: "choreographer"
       name: "Sergio Trujillo"
       person_id: "99320"
+    - department: "direction"
+      role: "Director"
+      name: "Robert De+Niro"
+      person_id: "93969"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sergio Trujillo"
+      person_id: "99320"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Stephen Edlund"
+      person_id: "pbp-stephenedlund"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Marc Kimelman"
+      person_id: "72016"
     - department: "design"
       role: "makeup designer"
       name: "Anne Ford Coates"
@@ -292,6 +390,58 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gareth Owen"
+      person_id: "37598"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jared Rutherford"
+      person_id: "pbp-jaredrutherford"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Mariah Hale"
+      person_id: "73172"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Tina McCartney"
+      person_id: "pbp-tinamccartney"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
   producers:
     - role: "producer"
       name: "Cohen Private Ventures"
@@ -299,9 +449,200 @@ people:
     - role: "associate producer"
       name: "Todd Schmidt"
       person_id: "105251"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Tommy Mottola"
+      person_id: "pbp-tommymottola"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "Tribeca Productions"
+      person_id: "pbp-tribecaproductions"
+    - role: "Producer"
+      name: "Evamere Entertainment"
+      person_id: "pbp-evamereentertainment"
+    - role: "Producer"
+      name: "Neighborhood Films"
+      person_id: "pbp-neighborhoodfilms"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Steven A. &amp; Alexandra Cohen"
+      person_id: "pbp-stevenaampalexandracohen"
+    - role: "Producer"
+      name: "Grant Johnson"
+      person_id: "pbp-grantjohnson"
+    - role: "Associate Producer"
+      name: "Lauren Mitchell"
+      person_id: "65083"
+    - role: "Executive Producer"
+      name: "Sally Campbell Morse"
+      person_id: "97900"
+    - role: "Executive Producer"
+      name: "Dana Sherman"
+      person_id: "20810"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Stage Manager"
+      name: "Michael Rico Cohen"
+      person_id: "pbp-michaelricocohen"
+    - role: "Assistant Stage Manager"
+      name: "Andrea Cibelli"
+      person_id: "pbp-andreacibelli"
+    - role: "Production Stage Manager"
+      name: "Michael Rico Cohen"
+      person_id: "pbp-michaelricocohen"
+    - role: "Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
+    - role: "Assistant Stage Manager"
+      name: "Joseph Heaton"
+      person_id: "pbp-josephheaton"
+  orchestra:
+    - instrument: "Woodwinds"
+      performer: "Kristy Norter"
+      person_id: "64192"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John De Simini"
+      person_id: "pbp-johndesimini"
+      chair: null
+    - instrument: "Trumpet/Flugel"
+      performer: "Jami Dauber"
+      person_id: "pbp-jamidauber"
+      chair: null
+    - instrument: "Trombone/Tuba"
+      performer: "Clint Sharman"
+      person_id: "19147"
+      chair: null
+    - instrument: "Drums"
+      performer: "Perry Cavari"
+      person_id: "88932"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Kenny Brescia"
+      person_id: "63493"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Bernd Schoenhart"
+      person_id: "9718"
+      chair: null
+    - instrument: "Acoustic and Electric Bass"
+      performer: "Francisco Centeno"
+      person_id: "35115"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Assistant Keyboard Programmer"
+      performer: "Jeremy King"
+      person_id: "pbp-jeremyking"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Gardiner"
+      person_id: "pbp-johngardiner"
+      character: "Carmine; Ensemble; Police Officer; Swing"
+    - role: "Replacement Performer"
+      name: "Joseph Sammour"
+      person_id: "pbp-josephsammour"
+      character: "Crazy Mario; Doo-Wop Guy; Ensemble"
+    - role: "Replacement Performer"
+      name: "Brianna-Marie Bell"
+      person_id: "pbp-briannamariebell"
+      character: "Denise; Ensemble; Jane"
+    - role: "Replacement Performer"
+      name: "Christopher Messina"
+      person_id: "pbp-christophermessina"
+      character: "Doo-Wop Guy; Ensemble; Handsome Nick; Swing"
+    - role: "Replacement Performer"
+      name: "Darius Wright"
+      person_id: "21280"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sam Edgerly"
+      person_id: "pbp-samedgerly"
+      character: "Ensemble; Doo-Wop Guy; Handsome Nick; Calogero"
+    - role: "Replacement Performer"
+      name: "Janelle McDermoth"
+      person_id: "pbp-janellemcdermoth"
+      character: "Ensemble; Frieda"
+    - role: "Replacement Performer"
+      name: "Christopher Henry Young"
+      person_id: "pbp-christopherhenryyoung"
+      character: "Ensemble; Jesse; Swing; Tyrone"
+    - role: "Replacement Performer"
+      name: "Dani Spieler"
+      person_id: "pbp-danispieler"
+      character: "Ensemble; Rosina"
+    - role: "Replacement Performer"
+      name: "Brandon O'Neill"
+      person_id: "12665"
+      character: "Ensemble; Sonny; Ensemble; Carmine; Gang Leader; Police Officer; Sonny"
+    - role: "Replacement Performer"
+      name: "Alex Dreschke"
+      person_id: "pbp-alexdreschke"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Hillary Porter"
+      person_id: "pbp-hillaryporter"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Shannon Mullen"
+      person_id: "pbp-shannonmullen"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "David Michael Garry"
+      person_id: "22063"
+      character: "Man with Bat"
+    - role: "Replacement Performer"
+      name: "Kirstin Tucker"
+      person_id: "63950"
+      character: "Rosina"
+    - role: "Replacement Performer"
+      name: "Robert Neary"
+      person_id: "pbp-robertneary"
+      character: "Sonny; Gang Leader; Ensemble; Man with Bat; Sonny"
+    - role: "Replacement Performer"
+      name: "Trista Dollison"
+      person_id: "106195"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michael Fatica"
+      person_id: "78651"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Alexandra Matteo"
+      person_id: "pbp-alexandramatteo"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Brandi Porter"
+      person_id: "pbp-brandiporter"
+      character: "Swing; Jane"
+    - role: "Replacement Performer"
+      name: "Jhardon DiShon Milton"
+      person_id: "55354"
+      character: "Swing; Tyrone"
+    - role: "Replacement Performer"
+      name: "Alex Joseph Grayson"
+      person_id: "pbp-alexjosephgrayson"
+      character: "Swing; Tyrone"
+    - role: "Replacement Performer"
+      name: "Cary Tedder"
+      person_id: "15211"
+      character: "Young Lorenzo"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-11-06"
@@ -790,12 +1131,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -833,6 +1171,7 @@ The original Broadway production was co-directed by Robert De Niro, who had dire
 | --- | --- |
 | Opened | 2016-12-01 |
 | Previewed from | 2016-11-03 |
+| Previews | unknown |
 | Closed | 2018-08-19 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -883,12 +1222,55 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Calogero | Rory Max Kaplan | Understudy/Swing |
+| Jane | Christiani Pitts | Understudy/Swing |
+| Lorenzo | Joey Sorge | Understudy/Swing |
+| Rosina | Kaleigh Cronin | Understudy/Swing |
+| Sonny | Joe Barbara | Understudy/Swing |
+| Swing; Calogero | Joseph J Simeone | Understudy/Swing |
+| Swing; Jane | Wonu Ogunfowora | Understudy/Swing |
+| Swing; Rosina | Michelle Aravena | Understudy/Swing |
+| Swing; Sonny; Lorenzo | Charlie Marcus | Understudy/Swing |
+| Swing; Tyrone | Gerald Caesar | Understudy/Swing |
+| Tyrone | Gilbert L. Bailey II | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carmine; Ensemble; Police Officer; Swing | John Gardiner | Replacement Performer |
+| Crazy Mario; Doo-Wop Guy; Ensemble | Joseph Sammour | Replacement Performer |
+| Denise; Ensemble; Jane | Brianna-Marie Bell | Replacement Performer |
+| Doo-Wop Guy; Ensemble; Handsome Nick; Swing | Christopher Messina | Replacement Performer |
+| Ensemble | Darius Wright | Replacement Performer |
+| Ensemble; Doo-Wop Guy; Handsome Nick; Calogero | Sam Edgerly | Replacement Performer |
+| Ensemble; Frieda | Janelle McDermoth | Replacement Performer |
+| Ensemble; Jesse; Swing; Tyrone | Christopher Henry Young | Replacement Performer |
+| Ensemble; Rosina | Dani Spieler | Replacement Performer |
+| Ensemble; Sonny; Ensemble; Carmine; Gang Leader; Police Officer; Sonny | Brandon O'Neill | Replacement Performer |
+| Ensemble; Swing | Alex Dreschke | Replacement Performer |
+| Ensemble; Swing | Hillary Porter | Replacement Performer |
+| Ensemble; Swing | Shannon Mullen | Replacement Performer |
+| Man with Bat | David Michael Garry | Replacement Performer |
+| Rosina | Kirstin Tucker | Replacement Performer |
+| Sonny; Gang Leader; Ensemble; Man with Bat; Sonny | Robert Neary | Replacement Performer |
+| Swing | Trista Dollison | Replacement Performer |
+| Swing | Michael Fatica | Replacement Performer |
+| Swing | Alexandra Matteo | Replacement Performer |
+| Swing; Jane | Brandi Porter | Replacement Performer |
+| Swing; Tyrone | Jhardon DiShon Milton | Replacement Performer |
+| Swing; Tyrone | Alex Joseph Grayson | Replacement Performer |
+| Young Lorenzo | Cary Tedder | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | John Samorian |
+| Conductor | Jonathan Smith |
+| Orchestrations | Doug Besterman |
 | music supervisor and arranger | Ron Melrose |
 | musical director | Jonathan Smith |
 | orchestrator | Doug Besterman |
@@ -897,6 +1279,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Marc Kimelman |
+| Associate Director | Stephen Edlund |
+| Choreographer | Sergio Trujillo |
+| Director | Jerry Zaks, Robert De+Niro |
 | choreographer | Sergio Trujillo |
 | co-director | Robert De+Niro |
 | director | Jerry Zaks |
@@ -905,6 +1291,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Tina McCartney |
+| Assistant Lighting Designer | Amanda Zieve |
+| Associate Costume Designer | Mariah Hale |
+| Associate Hair & Wig Designer | Giovanna Calabretta |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Designer | Jared Rutherford |
+| Associate Sound Designer | Josh Liebert |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Howell Binkley |
+| Makeup Design | Anne Ford Coates |
+| Scenic Design | Beowulf Boritt |
+| Sound Design | Gareth Owen |
 | costume designer | William Ivey Long |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Howell Binkley |
@@ -916,22 +1315,93 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Associate Company Manager | Reeve Pierson |
+| Associate General Manager | Caitlyn Thomson |
+| Associate Producer | Lauren Mitchell |
+| Casting | Merri Sugarman, The TRC Company |
+| Company Manager | Kimberly Shaw, Miguel Ortiz |
+| Executive Producer | Dana Sherman, Sally Campbell Morse |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Michelle Farabaugh, Susanne Tighe |
+| Producer | Evamere Entertainment, Grant Johnson, Jeffrey A. Sine, Neighborhood Films, Steven A. &amp; Alexandra Cohen, The+Dodgers, Tommy Mottola, Tribeca Productions |
 | associate producer | Todd Schmidt |
 | casting | Tara Rubin Casting |
 | producer | Cohen Private Ventures |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Andrea Cibelli, Joseph Heaton |
+| Production Stage Manager | Beverly Jenkins, Michael Rico Cohen |
+| Stage Manager | Michael Rico Cohen, Paul J Smith |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Acoustic and Electric Bass | Francisco Centeno |
+| Assistant Keyboard Programmer | Jeremy King |
+| Associate Keyboard Programmer | Taylor Williams |
+| Drums | Perry Cavari |
+| Guitars | Bernd Schoenhart, Kenny Brescia |
+| Keyboard Programmer | Randy Cohen |
+| Percussion | Bill Hayes |
+| Trombone/Tuba | Clint Sharman |
+| Trumpet/Flugel | Jami Dauber |
+| Woodwinds | John De Simini, Kristy Norter |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Ron Melrose |
+| Assistant Dance Captain | Michelle Aravena, Shannon Mullen |
+| Assistant Fight Coordinator | Leighton Samuels |
+| Based on the Play by | Chazz Palminteri |
+| Book | Chazz Palminteri |
+| Calogero | Bobby Conte |
+| Carmine | Joe Barbara |
+| Crazy Mario | Dominic Nolfi |
+| Dance Captain | Brittany Conigatti |
+| Denise | Christiani Pitts |
+| Doo-Wop Guy | Cary Tedder, Dominic Nolfi, Keith White, Rory Max Kaplan |
+| Eddie Mush | Jonathan Brody |
+| Ensemble | Brittany Conigatti, Cary Tedder, Christiani Pitts, David Michael Garry, Dominic Nolfi, Gilbert L. Bailey II, Joe Barbara, Joey Sorge, Jonathan Brody, Kaleigh Cronin, Keith White, Kirstin Tucker, Michael Barra, Paul Salvatoriello, Rory Max Kaplan, Ted Brunetti, Trista Dollison |
+| Fight Captain | Michael Barra, Wonu Ogunfowora |
+| Fight Coordinator | Robert Westley |
+| Frankie Coffeecake | Ted Brunetti |
+| Frieda | Trista Dollison |
+| Gang Leader | Joe Barbara |
+| General Management | Dodger Management Group |
+| Handsome Nick | Rory Max Kaplan |
+| Jane | Ariana DeBose |
+| Jesse | Gilbert L. Bailey II |
+| JoJo the Whale | Michael Barra |
+| Keys | John Samorian, Jonathan Smith, Logan Medland |
+| Lorenzo | Richard H Blake |
+| Lyrics | Glenn Slater |
+| Music | Alan Menken |
+| Music Coordinator | John Miller |
+| Music Copying | Anixter Rice Music Services |
+| Music Direction | Jonathan Smith |
+| Music Supervision | Ron Melrose |
+| Musician | Adam Kaplan, Chazz Palminteri, Christiani Pitts, Frankie Leoni, Gerald Caesar, Hudson Loverro, Joe Barbara, Jonah Mussolino, Kimber Elayne Sprawl, Levi Smith, Will Coombs |
+| Period Music Consultant | Johnny Gale |
+| Police Officer | Joe Barbara |
+| Produced in association with | Paper Mill Playhouse |
+| Production Photographer | Joan Marcus |
+| Promotions | Red Rising Marketing |
+| Rosina | Lucia Giannetta |
+| Rudy the Voice | Joey Sorge |
+| Sally Slick | Keith White |
+| Sonny | Nick Cordero |
+| Technical Supervision | Hudson Theatrical Associates |
+| Tony-Ten-To-Two | Paul Salvatoriello |
+| Tyrone | Bradley Gibson |
+| Young Calogero | Hudson Loverro |
+| Young Calogero [at certain performances] | Athan Sporek |
 | book | Chazz Palminteri |
 | fight coordinator | Robert Westley |
 | lyrics | Glenn Slater |
@@ -968,15 +1438,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

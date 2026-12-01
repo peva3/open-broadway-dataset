@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-12-18"
   opening: "1982-01-05"
   closing: "1982-05-23"
 counts:
-  previews: null
+  previews: 21
   performances: 160
   intermissions: 1
 runtime_minutes: null
@@ -58,6 +58,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Melvin Van Peebles"
+      person_id: "78184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bob Carten"
+      person_id: "11956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "CJ Critt"
+      person_id: "13918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mario Van Peebles"
+      person_id: "73941"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -78,8 +106,20 @@ people:
       role: "composer (additional music)"
       name: "Ted Hayes"
       person_id: "103217"
+    - department: "music"
+      role: "Musical Director"
+      name: "Bob Carten"
+      person_id: "11956"
     - department: "direction"
       role: "assistant to the director"
+      name: "Nate Barnett"
+      person_id: "83883"
+    - department: "direction"
+      role: "Director"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
+    - department: "direction"
+      role: "Assistant to the Director"
       name: "Nate Barnett"
       person_id: "83883"
     - department: "design"
@@ -98,12 +138,30 @@ people:
       role: "lighting designer"
       name: "Shirley Prendergast"
       person_id: "99946"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - department: "design"
+      role: "Sound Design"
+      name: "Lou Gonzales"
+      person_id: "68889"
   producers:
     - role: "producer"
       name: "Melvin Van Peebles"
       person_id: "78184"
   crew:
     - role: "stage manager"
+      name: "John N Concannon"
+      person_id: "58219"
+    - role: "Stage Manager"
+      name: "Nate Barnett"
+      person_id: "83883"
+    - role: "Stage Manager"
       name: "John N Concannon"
       person_id: "58219"
   orchestra: []
@@ -140,7 +198,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -178,7 +235,8 @@ The song "The Apple Stretching", featured in this play, was later covered by Gra
 | Field | Value |
 | --- | --- |
 | Opened | 1982-01-05 |
-| Previewed from | — |
+| Previewed from | 1981-12-18 |
+| Previews | 21 |
 | Closed | 1982-05-23 |
 | Performances | 160 |
 | Intermissions | 1 |
@@ -195,6 +253,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Edward Aloysius Younger | Melvin Van Peebles |
+| Performer | Bob Carten |
+| Performer | CJ Critt |
+| Performer | Mario Van Peebles |
+| Performer | Melvin Van Peebles |
 | Phantoms / Memories / Backup vocals | Mario Van Peebles |
 | Phantoms/Memories/Backup Vocals | CJ Critt |
 | Stillman | Bob Carten |
@@ -205,10 +267,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Bob Carten |
 | composer | Melvin Van Peebles |
 | composer (additional music) | Ted Hayes |
 | composer/lyricist (additional) | Ted Hayes |
@@ -218,12 +285,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Nate Barnett |
+| Director | Melvin Van Peebles |
 | assistant to the director | Nate Barnett |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Shirley Prendergast |
+| Scenic Design | Kert F Lundell |
+| Sound Design | Lou Gonzales |
 | lighting designer | Shirley Prendergast |
 | scenic designer | Kert Lundell |
 | sound designer | Lou Gonzalez |
@@ -233,6 +305,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| Press Representative | Bruce Lynn, Susan L Schulman |
 | advertising | Michael DeLuise |
 | company manager | Robb Lady |
 | general manager | Inc. Theatre Now |
@@ -243,6 +318,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | John N Concannon, Nate Barnett |
 | stage manager | John N Concannon |
 
 ## Orchestra
@@ -253,6 +329,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music and Lyrics | Mark Barkan, Ted Hayes |
+| Book | Melvin Van Peebles |
+| Costumes | Bernard Johnson |
+| Lyrics | Melvin Van Peebles |
+| Movement Coordinator | Andy Torres |
+| Music | Melvin Van Peebles |
+| Special Effects | David Rapkin |
 | production photographer | Gerry Goodstein |
 
 ## Box Office
@@ -273,7 +356,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

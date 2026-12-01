@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-02-01"
-  closing: null
+  closing: "1935-03-31"
 counts:
   previews: null
   performances: 0
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1935-02-01"
-      end: null
+      end: "1935-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -74,7 +74,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -101,7 +100,7 @@ sources:
 
 # Marriage
 
-*Original play · opened 01 February 1935 at the Majestic Theatre (Broadway), New York*
+*Original play · opened 01 February 1935 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -113,12 +112,13 @@ Marriage (Russian: «Женитьба», Zhenit'ba) is a two-act play by the Rus
 | --- | --- |
 | Opened | 1935-02-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-31 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -131,6 +131,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -187,7 +191,6 @@ Kochkaryov insists that the wedding must take place immediately as he has alread
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

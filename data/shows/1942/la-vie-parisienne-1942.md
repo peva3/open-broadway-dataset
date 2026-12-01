@@ -7,11 +7,11 @@ aliases: []
 show_type: "opera"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1942-11-10"
-  closing: null
+  closing: "1942-12-07"
 counts:
   previews: null
   performances: 17
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1942-11-10"
-      end: null
+      end: "1942-12-07"
       note: null
   pre_broadway:
     flagged: false
@@ -415,6 +415,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Alphonse; Gontran"
+      performer: "Paul Kwartin"
+      person_id: "87765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Anne Barlow"
+      person_id: "pbp-annebarlow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Revolutionary; Station Master"
+      performer: "Stanley Carlson"
+      person_id: "100851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Tradesperson"
+      performer: "Mary Davis"
+      person_id: "75698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Tradesperson"
+      performer: "Josephine Griffin"
+      person_id: "60189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tradesperson; Chorus"
+      performer: "Cynthia Rose"
+      person_id: "20233"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -431,18 +473,37 @@ people:
       role: "musical director"
       name: "Paul Breisach"
       person_id: "87475"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Breisach"
+      person_id: "87475"
     - department: "direction"
       role: "director"
+      name: "Felix Brentano"
+      person_id: "33602"
+    - department: "direction"
+      role: "Director"
       name: "Felix Brentano"
       person_id: "33602"
     - department: "design"
       role: "costume designer"
       name: "Marco Montedoro"
       person_id: "72204"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marco Montedoro"
+      person_id: "72204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Marco Montedoro"
+      person_id: "72204"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The New Opera Company"
+      person_id: "pbp-thenewoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -479,7 +540,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -501,7 +561,7 @@ sources:
 
 # La Vie Parisienne
 
-*Original opera · opened 10 November 1942 at the Broadway Theatre (Broadway), New York*
+*Original opera · opened 10 November 1942 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -509,12 +569,13 @@ sources:
 | --- | --- |
 | Opened | 1942-11-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1942-12-07 |
 | Performances | 17 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Broadway Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -524,6 +585,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alphonse; Gontran | Paul Kwartin |
 | Ballet | Stanley Zompakos |
 | Ballet | Francisco Moncion |
 | Ballet | Georgia Hiden |
@@ -537,6 +599,7 @@ No pre-Broadway engagement recorded.
 | Ballet | Nora White |
 | Ballet | Pauline Goddard |
 | Ballet | Beatrice Tompkins |
+| Ballet | Anne Barlow |
 | Baron Bobinet | Wilbur Evans |
 | Chorus | Bertram Briess |
 | Chorus | Tony Gardell |
@@ -569,6 +632,8 @@ No pre-Broadway engagement recorded.
 | Chorus | Romeo Rim |
 | Chorus | Sam Adams |
 | Chorus | Sebastian Engelberg |
+| Chorus; Tradesperson | Josephine Griffin |
+| Chorus; Tradesperson | Mary Davis |
 | Comte Raoul de Gardefu | Donald Burr |
 | Evelyn | Virginia Card |
 | Gabrielle | Andzia Kuzak |
@@ -578,7 +643,9 @@ No pre-Broadway engagement recorded.
 | Mr. Hutchinson | Hugh Thompson |
 | Premiere Dansueuse | Gisella Caccialanza |
 | Revolutionary | Stanley Carlson |
+| Revolutionary; Station Master | Stanley Carlson |
 | Tradesperson | Mary Davis |
+| Tradesperson; Chorus | Cynthia Rose |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -586,10 +653,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Paul Breisach |
 | composer | Jacques Offenbach |
 | lyricist | Marion Farquhar |
 | musical director | Paul Breisach |
@@ -598,18 +670,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Felix Brentano |
 | director | Felix Brentano |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Marco Montedoro |
+| Scenic Design | Marco Montedoro |
 | costume designer | Marco Montedoro |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The New Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -624,6 +700,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dialogue | Frank Torloff, Leo Riskin |
+| Based on the French Opera | Henri Meilhac |
+| Based on the French Opera by | Ludovic Halévy |
+| Music | Jacques Offenbach |
+| New English Book | Felix Brentano, Louis Verneuil |
+| New Lyrics | Marian Farquhar |
 | bookwriter | Frank Torloff |
 
 ## Box Office
@@ -644,7 +726,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

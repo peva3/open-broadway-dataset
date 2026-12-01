@@ -135,7 +135,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "T.T. Williams"
+      performer: "Harry Bolden"
+      person_id: "pbp-harrybolden"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Frederic de Wilde"
+      person_id: "36846"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -143,14 +156,39 @@ people:
       role: "director"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
     - department: "design"
       role: "lighting designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Lighting Design"
       name: "Lester Polakov"
       person_id: "66863"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Oliver Rea"
+      person_id: "85990"
+    - role: "Producer"
+      name: "Stanley Martineau"
+      person_id: "pbp-stanleymartineau"
   crew:
     - role: "stage manager"
       name: "Jus Addiss"
@@ -158,7 +196,26 @@ people:
     - role: "assistant stage manager"
       name: "Louis Peterson"
       person_id: "69224"
-  orchestra: []
+    - role: "Stage Manager"
+      name: "Jus Addiss"
+      person_id: "61551"
+    - role: "Assistant Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Stage Manager"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - role: "Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Assistant Stage Manager"
+      name: "Louis Peterson"
+      person_id: "69224"
+  orchestra:
+    - instrument: "Trumpet Player"
+      performer: "Bill Robbins"
+      person_id: "pbp-billrobbins"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -189,13 +246,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -221,6 +275,7 @@ sources:
 | --- | --- |
 | Opened | 1950-01-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-03-17 |
 | Performances | 501 |
 | Intermissions | 0 |
@@ -251,12 +306,19 @@ No pre-Broadway engagement recorded.
 | Royal Addams | William Hansen |
 | Sis Laura | Phyllis Walker |
 | T.T. Williams | G. I. Harry Bolden |
+| T.T. Williams | Harry Bolden |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Frederic de Wilde | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -266,18 +328,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lester Polakov |
+| Lighting Design | Lester Polakov |
+| Scenic Design | Lester Polakov |
 | lighting designer | Lester Polakov |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Robert Hector |
+| Casting | Terry Fay |
+| Company Manager | Thomas V Bodkin |
+| Press Representative | Barry Hyams |
+| Producer | Oliver Rea, Robert Whitehead, Stanley Martineau |
 | associate press representative | Robert Hector |
 | casting | Terry Fay |
 | company manager | Thomas Bodkin |
@@ -288,17 +359,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Howard Fischer, Louis Peterson |
+| Stage Manager | Howard Fischer, Jus Addiss, Lester Polakov |
 | assistant stage manager | Louis Peterson |
 | stage manager | Jus Addiss |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Trumpet Player | Bill Robbins |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Writer | Carson McCullers |
 | playwright | Carson McCullers |
 | production associate | Virginia Bolen |
 | theatre owner / operator | Al Hayman |
@@ -322,15 +398,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

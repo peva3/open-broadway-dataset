@@ -14,12 +14,12 @@ dates:
   closing: "2016-06-26"
 counts:
   previews: null
-  performances: 0
+  performances: 114
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2016-03-24"
       end: "2016-06-26"
@@ -184,7 +184,135 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "County Clerk; Ensemble"
+      performer: "Allison Briner-Dardenne"
+      person_id: "pbp-allisonbrinerdardenne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max; Ensemble"
+      performer: "Max Chernin"
+      person_id: "77309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stationmaster; Ensemble"
+      performer: "Patrick Cummings"
+      person_id: "87165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna; Ensemble"
+      performer: "Sandra DeNise"
+      person_id: "98473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Norquist; Ensemble"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tony Roach"
+      person_id: "105954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florence; Ensemble"
+      performer: "Sarah Jane Shanks"
+      person_id: "98744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanford Adams; Ensemble"
+      performer: "William Youmans"
+      person_id: "111739"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Margo Crawford"
+      performer: "Maddie Shea Baldwin"
+      person_id: "71231"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Daryl Ames"
+      performer: "Richard Gatta"
+      person_id: "92755"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Margo Crawford"
+      performer: "Lizzie Klemperer"
+      person_id: "68187"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Daddy Cane; Mayor Josiah Dobbs"
+      performer: "William Michals"
+      person_id: "111181"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Murphy; Lucy Grant; Mama Murphy"
+      performer: "Sandra DeNise"
+      person_id: "98473"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Murphy; Lucy Grant"
+      performer: "Sarah Jane Shanks"
+      person_id: "98744"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Ray Dobbs"
+      performer: "Patrick Cummings"
+      person_id: "87165"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Ray Dobbs; Billy Cane"
+      performer: "Tony Roach"
+      person_id: "105954"
+      covers: null
+      start: null
+      end: null
+    - character: "Daryl Ames; Billy Cane"
+      performer: "Max Chernin"
+      person_id: "77309"
+      covers: null
+      start: null
+      end: null
+    - character: "Daddy Cane; Daddy Murphy"
+      performer: "William Youmans"
+      person_id: "111739"
+      covers: null
+      start: null
+      end: null
+    - character: "Daddy Murphy; Mayor Josiah Dobbs"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      covers: null
+      start: null
+      end: null
+    - character: "Mama Murphy"
+      performer: "Allison Briner-Dardenne"
+      person_id: "pbp-allisonbrinerdardenne"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -200,6 +328,26 @@ people:
       role: "musical director and vocal arranger"
       name: "Rob Berman"
       person_id: "93584"
+    - department: "music"
+      role: "Music Director"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Anthony De Angelis"
+      person_id: "pbp-anthonydeangelis"
+    - department: "music"
+      role: "Vocal Arranger"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Orchestrations"
+      name: "August Eriksmoen"
+      person_id: "7666"
     - department: "direction"
       role: "associate director"
       name: "Andrew Britt"
@@ -216,6 +364,26 @@ people:
       role: "director"
       name: "Walter Bobbie"
       person_id: "108942"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Bobbie"
+      person_id: "108942"
+    - department: "direction"
+      role: "Choreography"
+      name: "Josh Rhodes"
+      person_id: "60323"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Andrew Britt"
+      person_id: "4656"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Lee A Wilkins"
+      person_id: "65545"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Christian Kelly Sordelet"
+      person_id: "17828"
     - department: "design"
       role: "scenic design supervision"
       name: "Edward Pierce"
@@ -240,10 +408,119 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Scenic Design Supervision"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Makeup Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Assistant Hair and Wig Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Justin Partier"
+      person_id: "61588"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Stephen Davan"
+      person_id: "101239"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Armond Francone"
+      person_id: "pbp-armondfrancone"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jennifer Price Fick"
+      person_id: "54586"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kate Bashore"
+      person_id: "pbp-katebashore"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Elize Simon"
+      person_id: "pbp-elizesimon"
   producers:
     - role: "producer"
       name: "Sue Wagner"
       person_id: "101953"
+    - role: "Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Producer"
+      name: "Zebulon LLC"
+      person_id: "pbp-zebulonllc"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Joseph &amp; Carson Gleberman"
+      person_id: "pbp-josephampcarsongleberman"
+    - role: "Producer"
+      name: "Balboa Park Productions"
+      person_id: "pbp-balboaparkproductions"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Jamie deRoy/Catherine Adler/Cricket Jiranek"
+      person_id: "pbp-jamiederoycatherineadlercricketjiranek"
   crew:
     - role: "stage manager"
       name: "Anjee Nero"
@@ -254,6 +531,18 @@ people:
     - role: "assistant stage manager"
       name: "Michelle Bosch"
       person_id: "79412"
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Anjee Nero"
+      person_id: "5177"
+    - role: "Assistant Stage Manager"
+      name: "Michelle Bosch"
+      person_id: "79412"
+    - role: "Assistant Stage Manager"
+      name: "Michael Ulreich"
+      person_id: "pbp-michaelulreich"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -262,6 +551,58 @@ people:
     - instrument: "producer (president, the shubert organization)"
       performer: "Robert E Wankel"
       person_id: "94036"
+      chair: null
+    - instrument: "Piano/Accordion"
+      performer: "Robert Berman"
+      person_id: "pbp-robertberman"
+      chair: null
+    - instrument: "Keyboard/Accordion/Autoharp"
+      performer: "Anthony De Angelis"
+      person_id: "pbp-anthonydeangelis"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Steve Bartosik"
+      person_id: "101478"
+      chair: null
+    - instrument: "Banjo/Guitar"
+      performer: "Bennett Sullivan"
+      person_id: "pbp-bennettsullivan"
+      chair: null
+    - instrument: "Acoustic Guitar/Electric Guitar"
+      performer: "Kenny Brescia"
+      person_id: "63493"
+      chair: null
+    - instrument: "Mandolin/Guitar"
+      performer: "Bobby Baxmeyer"
+      person_id: "pbp-bobbybaxmeyer"
+      chair: null
+    - instrument: "Concertmaster/Fiddle/Violin"
+      performer: "Martha McDonnell"
+      person_id: "pbp-marthamcdonnell"
+      chair: null
+    - instrument: "Viola/Violin"
+      performer: "David Creswell"
+      person_id: "21644"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Pearce"
+      person_id: "79055"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Assistant Keyboard Programmer"
+      performer: "Jeremy King"
+      person_id: "pbp-jeremyking"
       chair: null
   replacements: []
 box_office:
@@ -457,10 +798,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -486,7 +826,7 @@ sources:
 
 # Bright Star
 
-*Original musical · opened 24 March 2016 at the Cort Theatre (Broadway), New York*
+*Original musical · opened 24 March 2016 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -498,11 +838,12 @@ Bright Star is a musical written and composed by Steve Martin and Edie Brickell.
 | --- | --- |
 | Opened | 2016-03-24 |
 | Previewed from | 2016-02-25 |
+| Previews | unknown |
 | Closed | 2016-06-26 |
-| Performances | unknown |
+| Performances | 114 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -517,35 +858,65 @@ No pre-Broadway engagement recorded.
 | Billy Cane | AJ Shively |
 | Billy Cane | Max Chernin |
 | County Clerk | Allison Briner |
+| County Clerk; Ensemble | Allison Briner-Dardenne |
 | Daddy Cane | Stephen Bogardus |
 | Daddy Murphy | Stephen Lee Anderson |
 | Daryl Ames | Jeff Blumenkrantz |
 | Dr. Norquist | Michael X Martin |
+| Dr. Norquist; Ensemble | Michael X Martin |
 | Edna | Sandra DeNise |
+| Edna; Ensemble | Sandra DeNise |
+| Ensemble | Tony Roach |
 | Ensemble | William Youmans |
 | Florence | Sarah Jane Shanks |
+| Florence; Ensemble | Sarah Jane Shanks |
 | Ivan | Tony Roach |
 | Jimmy Ray Dobbs | Paul Alexander Nolan |
 | Lucy Grant | Emily Padgett |
 | Mama Murphy | Dee Hoty |
 | Margo Crawford | Hannah Elless |
+| Max; Ensemble | Max Chernin |
 | Mayor Josiah Dobbs | Michael Mulheren |
 | Performer | William Michals |
 | Performer | Lizzie Klemperer |
 | Performer | Maddie Shea Baldwin |
 | Performer | Richard Gatta |
+| Stanford Adams; Ensemble | William Youmans |
 | Station Master | Patrick Cummings |
+| Stationmaster; Ensemble | Patrick Cummings |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Murphy; Lucy Grant | Sarah Jane Shanks | Understudy/Swing |
+| Alice Murphy; Lucy Grant; Mama Murphy | Sandra DeNise | Understudy/Swing |
+| Daddy Cane; Daddy Murphy | William Youmans | Understudy/Swing |
+| Daddy Murphy; Mayor Josiah Dobbs | Michael X Martin | Understudy/Swing |
+| Daryl Ames; Billy Cane | Max Chernin | Understudy/Swing |
+| Jimmy Ray Dobbs | Patrick Cummings | Understudy/Swing |
+| Jimmy Ray Dobbs; Billy Cane | Tony Roach | Understudy/Swing |
+| Mama Murphy | Allison Briner-Dardenne | Understudy/Swing |
+| Swing; Daddy Cane; Mayor Josiah Dobbs | William Michals | Understudy/Swing |
+| Swing; Daryl Ames | Richard Gatta | Understudy/Swing |
+| Swing; Margo Crawford | Lizzie Klemperer | Understudy/Swing |
+| Swing; Margo Crawford | Maddie Shea Baldwin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Music Director | Anthony De Angelis |
+| Conductor | Robert Berman |
+| Music Director | Robert Berman |
+| Orchestrations | August Eriksmoen |
+| Vocal Arranger | Robert Berman |
 | musical director and vocal arranger | Rob Berman |
 | musical supervisor | Peter Asher |
 | orchestrator | August Eriksmoen |
@@ -554,6 +925,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Lee A Wilkins |
+| Associate Director | Andrew Britt |
+| Choreography | Josh Rhodes |
+| Director | Walter Bobbie |
+| Fight Director | Christian Kelly Sordelet |
 | associate choreographer | Lee Wilkins |
 | associate director | Andrew Britt |
 | choreographer | Josh Rhodes |
@@ -563,6 +939,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | China Lee |
+| Assistant Hair and Wig Designer | Tommy Kurzman |
+| Assistant Lighting Designer | Amanda Zieve, Kate Bashore |
+| Assistant Scenic Designer | Armond Francone, Jennifer Price Fick, Stephen Davan |
+| Assistant Sound Designer | Elize Simon |
+| Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Designer | Justin Partier |
+| Associate Scenic Design | Edward Pierce |
+| Associate Sound Designer | Jason Crystal |
+| Costume Design | Jane Greenwood |
+| Hair & Wig Design | Tom Watson |
+| Lighting Design | Japhy Weideman |
+| Makeup Designer | Tommy Kurzman |
+| Scenic Design | Eugene Lee |
+| Scenic Design Supervision | Edward Pierce |
+| Sound Design | Nevin Steinberg |
 | costume designer | Jane Greenwood |
 | hair and wig designer | Tom Watson |
 | lighting designer | Japhy Weideman |
@@ -574,6 +966,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Kendall Booher |
+| Associate Company Manager | Tegan Meyer |
+| Casting | Howie Cherpakov |
+| Company Manager | Cathy Kwon |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Andy Snyder, Matthew Troillett, Michael Jorgensen, Rick Miramontez |
+| Producer | Balboa Park Productions, James L Nederlander, Jamie deRoy/Catherine Adler/Cricket Jiranek, Jay Alix &amp; Una Jackman, Joey Parnes, John Johnson, Joseph &amp; Carson Gleberman, Len Blavatnik, Sue Wagner, The Shubert Organization, Zebulon LLC |
 | casting | Howie Cherpakov |
 | general manager | Joey+Parnes+Productions |
 | producer | Sue Wagner |
@@ -582,6 +982,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael Ulreich, Michelle Bosch |
+| Production Stage Manager | Michael J Passaro |
+| Stage Manager | Anjee Nero |
 | assistant stage manager | Michelle Bosch |
 | production stage manager | Michael J Passaro |
 | stage manager | Anjee Nero |
@@ -590,6 +993,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Acoustic Guitar/Electric Guitar | Kenny Brescia |
+| Assistant Keyboard Programmer | Jeremy King |
+| Associate Keyboard Programmer | Taylor Williams |
+| Banjo/Guitar | Bennett Sullivan |
+| Bass | Michael Pearce |
+| Cello | Deborah Assael Migliore |
+| Concertmaster/Fiddle/Violin | Martha McDonnell |
+| Drums/Percussion | Steve Bartosik |
+| Keyboard Programmer | Randy Cohen |
+| Keyboard/Accordion/Autoharp | Anthony De Angelis |
+| Mandolin/Guitar | Bobby Baxmeyer |
+| Piano/Accordion | Robert Berman |
+| Viola/Violin | David Creswell |
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the shubert organization) | Robert E Wankel |
 
@@ -597,6 +1013,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Steve Martin |
+| Dance Captain | Richard Gatta |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Richard Gatta |
+| General Management | Joey+Parnes+Productions |
+| Lyrics | Edie Brickell |
+| Music | Edie Brickell, Steve Martin |
+| Music Coordinator | Seymour Red Press |
+| Music Preparation | Ryan Driscoll, Zach Redler |
+| Music Supervision | Peter Asher |
+| Originating Theatre | The Old Globe Theatre |
+| Produced in association with | Agnes Gund, Broadway+Across+America, Diana DiMenna, Exeter Capital, Rodger Hess A.C. Orange International, Sally Jacobs &amp; Warren Baker, True Love Productions |
+| Story | Edie Brickell, Steve Martin |
 | book and music | Steve Martin |
 | dialect coach | Kate Wilson |
 | music and lyrics | Edie Brickell |
@@ -652,11 +1081,9 @@ In Raleigh, Alice requests permission to look through adoption papers drafted du
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

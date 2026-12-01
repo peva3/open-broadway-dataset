@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1949-04-25"
       end: "1949-04-30"
@@ -100,7 +100,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bertram Graves"
+      performer: "Richard S Bishop"
+      person_id: "93109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Johnson"
+      performer: "Judith Parrish"
+      person_id: "60724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Johnson"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joan Miller; Martha Johnson"
+      performer: "Ludi Claire"
+      person_id: "70071"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,12 +135,23 @@ people:
       role: "director (staging)"
       name: "James Neilson"
       person_id: "51964"
+    - department: "direction"
+      role: "Staging"
+      name: "James Neilson"
+      person_id: "51964"
     - department: "design"
       role: "scenic designer"
       name: "James Russell"
       person_id: "52108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Russell"
+      person_id: "52108"
   producers:
     - role: "producer"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "Producer"
       name: "Gertrude Macy"
       person_id: "40294"
   crew:
@@ -123,6 +161,12 @@ people:
     - role: "stage manager"
       name: "Shelly Hull"
       person_id: "99735"
+    - role: "Stage Manager"
+      name: "Shelly Hull"
+      person_id: "99735"
+    - role: "Assistant Stage Manager"
+      name: "David Weaver"
+      person_id: "22409"
   orchestra: []
   replacements: []
 box_office:
@@ -154,12 +198,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -178,7 +220,7 @@ sources:
 
 # The Happiest Years
 
-*Original play · opened 25 April 1949 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 25 April 1949 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -186,11 +228,12 @@ sources:
 | --- | --- |
 | Opened | 1949-04-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-04-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -203,20 +246,29 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alida Wentworth | Jessie Busley |
 | Bertram Graves | Richard Bishop |
+| Bertram Graves | Richard S Bishop |
 | Clara Graves | Peggy Wood |
 | Florence Graves | June Walker |
 | Joan Miller | Louisa Horton |
+| Martha Johnson | Judith Parrish |
 | Martha Johnson | Judy Parrish |
 | Martha Johnson | Ludi Claire |
 | Morton Graves | Loring Smith |
 | Richard Johnson | Douglas Watson |
+| Richard Johnson | Douglass Watson |
 | Roger Littlefield | James Goodwin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Joan Miller; Martha Johnson | Ludi Claire | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -226,18 +278,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | James Neilson |
 | director (staging) | James Neilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | James Russell |
 | scenic designer | James Russell |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Gertrude Macy |
 | company manager | William Tisdale |
 | press representative | Sol Jacobson |
 | producer | Gertrude Macy |
@@ -246,6 +302,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Weaver |
+| Stage Manager | Shelly Hull |
 | assistant stage manager | David Weaver |
 | stage manager | Shelly Hull |
 
@@ -257,6 +315,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Thomas Coley, William Roerick |
 | playwright | William Roerick |
 | theatre operator | George S Kaufman |
 
@@ -279,7 +338,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -287,7 +345,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

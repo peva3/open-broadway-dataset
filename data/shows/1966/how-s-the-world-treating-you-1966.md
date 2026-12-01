@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-10-12"
   opening: "1966-10-24"
   closing: "1966-11-26"
 counts:
-  previews: null
+  previews: 15
   performances: 40
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,80 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mr. Cross; Mr. Scace; The Colonel"
+      performer: "Peter Bayliss"
+      person_id: "89017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank More"
+      performer: "James Bolam"
+      person_id: "51230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Clark; Miss Clegg; Stephanie Cork"
+      performer: "Denise Huot"
+      person_id: "22968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diedre"
+      performer: "Margaret Linn"
+      person_id: "72530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nell; Rover; Violet"
+      performer: "Patricia Routledge"
+      person_id: "87108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Mike Holden; Geoff Horton; Jack Robinson"
+      performer: "John Tillinger"
+      person_id: "58682"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nell; Rover; Violet"
+      performer: "Margaret Braidwood"
+      person_id: "72310"
+      covers: null
+      start: null
+      end: null
+    - character: "Corporal Clark; Diedre; Miss Clegg; Stephanie Cork"
+      performer: "Veronica Castang"
+      person_id: "107031"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Mike Holden; Frank More; Geoff Horton; Jack Robinson"
+      performer: "Russell Horton"
+      person_id: "96964"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "Ian Kellam"
+      person_id: "47928"
     - department: "direction"
       role: "director"
+      name: "Philip Grout"
+      person_id: "89731"
+    - department: "direction"
+      role: "Director"
       name: "Philip Grout"
       person_id: "89731"
     - department: "design"
@@ -109,15 +177,39 @@ people:
       role: "costume designer"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
   producers:
     - role: "producer"
       name: "Elaine Perry"
       person_id: "28916"
+    - role: "Producer"
+      name: "Elaine Perry"
+      person_id: "28916"
+    - role: "Producer"
+      name: "Charles Hollerith, Jr."
+      person_id: "pbp-charleshollerithjr"
   crew:
     - role: "production stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
     - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+    - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -151,12 +243,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -182,7 +271,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1966-10-24 |
-| Previewed from | — |
+| Previewed from | 1966-10-12 |
+| Previews | 15 |
 | Closed | 1966-11-26 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -198,6 +288,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Captain Mike Holden; Geoff Horton; Jack Robinson | John Tillinger |
+| Corporal Clark; Miss Clegg; Stephanie Cork | Denise Huot |
+| Diedre | Margaret Linn |
+| Frank More | James Bolam |
+| Mr. Cross; Mr. Scace; The Colonel | Peter Bayliss |
+| Nell; Rover; Violet | Patricia Routledge |
 | Performer | Veronica Castang |
 | Performer | Denise Huot |
 | Performer | James Bolam |
@@ -212,22 +308,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Mike Holden; Frank More; Geoff Horton; Jack Robinson | Russell Horton | Understudy/Swing |
+| Corporal Clark; Diedre; Miss Clegg; Stephanie Cork | Veronica Castang | Understudy/Swing |
+| Nell; Rover; Violet | Margaret Braidwood | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Ian Kellam |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Grout |
 | director | Philip Grout |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | scenic designer | Ben Edwards |
 
@@ -235,6 +345,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll, Midori Tsuji, Ted Goldsmith, Virginia Holden |
+| Producer | Charles Hollerith, Jr., Elaine Perry |
 | press representative | Bill Doll |
 | producer | Elaine Perry |
 
@@ -242,6 +354,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Drew Devereaux |
+| Stage Manager | Wayne Carson |
 | production stage manager | John Drew Devereaux |
 | stage manager | Wayne Carson |
 
@@ -253,6 +367,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Roger Milner |
 | playwright | Roger Milner |
 
 ## Box Office
@@ -273,8 +388,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -282,7 +395,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

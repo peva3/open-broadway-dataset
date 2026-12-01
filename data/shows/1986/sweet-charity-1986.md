@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-04-15"
   opening: "1986-04-27"
   closing: "1987-03-15"
 counts:
@@ -233,7 +233,211 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Charity"
+      performer: "Debbie Allen"
+      person_id: "22625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Reinking"
+      person_id: "5393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daddy Johann Sebastian Brubeck"
+      performer: "Irving Lee"
+      person_id: "48777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Stovall"
+      person_id: "52183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helene"
+      performer: "Allison Williams"
+      person_id: "pbp-allisonwilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Married Couple (man)"
+      performer: "Quinn Baird"
+      person_id: "90603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Married Couple (woman); Old Maid; Ensemble"
+      performer: "Jan Horvath"
+      person_id: "52395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manfred; Ensemble"
+      performer: "Fred C. Mann III"
+      person_id: "pbp-fredcmanniii"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Harold; First Cop; Ensemble"
+      performer: "Tanis Michaels"
+      person_id: "103051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosie; Ensemble"
+      performer: "Dana Moore"
+      person_id: "20806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ice Cream Vendor; Ensemble"
+      performer: "Kelly Patterson"
+      person_id: "63102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Ray; Ensemble"
+      performer: "Stanley Wesley Perryman"
+      person_id: "100975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi; Ensemble"
+      performer: "Mimi Quillin"
+      person_id: "80189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Spanish Man; Ensemble"
+      performer: "Adrian Rosario"
+      person_id: "1171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Young Man; Ensemble"
+      performer: "Jeff Shade"
+      person_id: "54223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Good Fairy; Panhandler; Receptionist; Woman with Hat"
+      performer: "Celia Tackaberry"
+      person_id: "15736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dark Glasses; Ensemble"
+      performer: "David Warren+Gibson"
+      person_id: "22403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorman; Ensemble; Waiter"
+      performer: "Tom Wierney"
+      person_id: "105675"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Charity"
+      performer: "Bebe Neuwirth"
+      person_id: "8957"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Michelle O'Steen"
+      person_id: "79442"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Chet Walker"
+      person_id: "17577"
+      covers: null
+      start: null
+      end: null
+    - character: "Helene"
+      performer: "Kirsten Childs"
+      person_id: "63942"
+      covers: null
+      start: null
+      end: null
+    - character: "Ursula"
+      performer: "Christine Colby"
+      person_id: "17902"
+      covers: null
+      start: null
+      end: null
+    - character: "Charity"
+      performer: "Kim Morgan Greene"
+      person_id: "63811"
+      covers: null
+      start: null
+      end: null
+    - character: "Good Fairy; Panhandler; Receptionist; Woman with Hat"
+      performer: "Jan Horvath"
+      person_id: "52395"
+      covers: null
+      start: null
+      end: null
+    - character: "Oscar; Vittorio Vidal"
+      performer: "Michael Licata"
+      person_id: "78899"
+      covers: null
+      start: null
+      end: null
+    - character: "Daddy Johann Sebastian Brubeck"
+      performer: "Tanis Michaels"
+      person_id: "103051"
+      covers: null
+      start: null
+      end: null
+    - character: "Nickie"
+      performer: "Dana Moore"
+      person_id: "20806"
+      covers: null
+      start: null
+      end: null
+    - character: "Vittorio Vidal"
+      performer: "Kelly Patterson"
+      person_id: "63102"
+      covers: null
+      start: null
+      end: null
+    - character: "Oscar"
+      performer: "David Warren+Gibson"
+      person_id: "22403"
+      covers: null
+      start: null
+      end: null
+    - character: "Herman"
+      performer: "Tom Wierney"
+      person_id: "105675"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -257,8 +461,36 @@ people:
       role: "orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Musical Director"
+      name: "Fred Werner"
+      person_id: "36710"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Billy May"
+      person_id: "pbp-billymay"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Fred Werner"
+      person_id: "36710"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Richard Bellis"
+      person_id: "92512"
     - department: "direction"
       role: "choreographer"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Director"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Choreographer"
       name: "Bob Fosse"
       person_id: "11992"
     - department: "design"
@@ -277,10 +509,42 @@ people:
       role: "lighting designer"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
   producers:
     - role: "producer"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "Producer"
+      name: "Joseph Harris"
+      person_id: "59656"
   crew:
     - role: "production stage manager"
       name: "Craig Jacobs"
@@ -294,6 +558,18 @@ people:
     - role: "production manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "Production Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Production Stage Manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "Stage Manager"
+      name: "Lani Ball"
+      person_id: "64594"
+    - role: "Assistant Stage Manager"
+      name: "David Blackwell"
+      person_id: "21552"
   orchestra:
     - instrument: "trombone"
       performer: "Bob Hankle"
@@ -327,7 +603,103 @@ people:
       performer: "Joseph Passaro"
       person_id: "59909"
       chair: null
-  replacements: []
+    - instrument: "Bass"
+      performer: "David Finck"
+      person_id: "21731"
+      chair: null
+    - instrument: "Cello"
+      performer: "Avron Coleman"
+      person_id: "7864"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eileen Folson"
+      person_id: "28750"
+      chair: null
+    - instrument: "Drums"
+      performer: "Jimmie Young"
+      person_id: "55632"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Donald Rebic"
+      person_id: "24357"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joe Passaro"
+      person_id: "56456"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ken Hitchcock"
+      person_id: "63166"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Alva Hunt"
+      person_id: "4071"
+      chair: null
+    - instrument: "Reeds"
+      performer: "John Campo"
+      person_id: "57068"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jerry Dodgion"
+      person_id: "54918"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Sy Berger"
+      person_id: "pbp-syberger"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Garfield Fobbs"
+      person_id: "37603"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bob Hankle"
+      person_id: "12017"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Frank Fighera"
+      person_id: "pbp-frankfighera"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Rogers"
+      person_id: "22205"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sidney Kaufman"
+      person_id: "pbp-sidneykaufman"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sang Kim"
+      person_id: "pbp-sangkim"
+      chair: null
+    - instrument: "Violin"
+      performer: "Abraham Appleman"
+      person_id: "pbp-abrahamappleman"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ray Henrickson"
+      person_id: "91537"
+      chair: null
+    - instrument: "Violin"
+      performer: "Deborah Wong"
+      person_id: "22719"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephanie Pope"
+      person_id: "101163"
+      character: "Ensemble; Charity"
+    - role: "Replacement Performer"
+      name: "Bill Hastings"
+      person_id: "11146"
+      character: "Ensemble; Lead Frug Dancer"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1986-04-20"
@@ -671,11 +1043,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -713,7 +1083,8 @@ The musical premiered on Broadway in 1966, where it was nominated for nine Tony 
 | Field | Value |
 | --- | --- |
 | Opened | 1986-04-27 |
-| Previewed from | — |
+| Previewed from | 1986-04-15 |
+| Previews | unknown |
 | Closed | 1987-03-15 |
 | Performances | 369 |
 | Intermissions | 1 |
@@ -729,8 +1100,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Brother Harold; First Cop; Ensemble | Tanis Michaels |
+| Brother Ray; Ensemble | Stanley Wesley Perryman |
+| Charity | Debbie Allen |
 | Charity Hope Valentine | Debbie Allen |
 | Daddy Johann Sebastian Brubeck | Irving Allen Lee |
+| Daddy Johann Sebastian Brubeck | Irving Lee |
+| Dark Glasses; Ensemble | David Warren+Gibson |
+| Doorman; Ensemble; Waiter | Tom Wierney |
 | Ensemble | Stanley Wesley Perryman |
 | Ensemble | Tanis Michaels |
 | Ensemble | Tom Wierney |
@@ -743,32 +1120,68 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kim Morgan Greene |
 | Ensemble | Michelle O'Steen |
 | Ensemble | Mimi Quillin |
+| Ensemble; Married Couple (man) | Quinn Baird |
 | First Young Man | Jeff Shade |
+| First Young Man; Ensemble | Jeff Shade |
+| Good Fairy; Panhandler; Receptionist; Woman with Hat | Celia Tackaberry |
 | Helene | Kirsten Childs |
+| Helene | Allison Williams |
 | Herman | Lee Wilkof |
+| Ice Cream Vendor; Ensemble | Kelly Patterson |
 | Manfred | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Manfred; Ensemble | Fred C. Mann III |
 | Married Couple | Quinn Baird |
 | Married Couple (woman) | Jan Horvath |
+| Married Couple (woman); Old Maid; Ensemble | Jan Horvath |
+| Mimi; Ensemble | Mimi Quillin |
 | Nickie | Bebe Neuwirth |
 | Oscar | Michael Licata |
 | Oscar | Michael Rupert |
 | Performer | Chet Walker |
 | Rosie | Dana Moore |
+| Rosie; Ensemble | Dana Moore |
+| Unnamed role | James Stovall |
+| Unnamed role | Ann Reinking |
 | Ursula | Carrie Nygren |
 | Vittorio Vidal | Mark Jacoby |
 | Woman with Hat | Celia Tackaberry |
 | Young Spanish Man | Adrian Rosario |
+| Young Spanish Man; Ensemble | Adrian Rosario |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charity | Kim Morgan Greene | Understudy/Swing |
+| Charity | Bebe Neuwirth | Understudy/Swing |
+| Daddy Johann Sebastian Brubeck | Tanis Michaels | Understudy/Swing |
+| Good Fairy; Panhandler; Receptionist; Woman with Hat | Jan Horvath | Understudy/Swing |
+| Helene | Kirsten Childs | Understudy/Swing |
+| Herman | Tom Wierney | Understudy/Swing |
+| Nickie | Dana Moore | Understudy/Swing |
+| Oscar | David Warren+Gibson | Understudy/Swing |
+| Oscar; Vittorio Vidal | Michael Licata | Understudy/Swing |
+| Swing | Chet Walker | Understudy/Swing |
+| Swing | Michelle O'Steen | Understudy/Swing |
+| Ursula | Christine Colby | Understudy/Swing |
+| Vittorio Vidal | Kelly Patterson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Charity | Stephanie Pope | Replacement Performer |
+| Ensemble; Lead Frug Dancer | Bill Hastings | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Billy May, Fred Werner, Richard Bellis |
+| Music Orchestrations | Ralph Burns |
+| Musical Director | Fred Werner |
 | assistant conductor | Don Rebic |
 | composer | Cy Coleman |
 | lyricist | Dorothy Fields |
@@ -779,12 +1192,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bob Fosse |
+| Director | Bob Fosse |
 | choreographer | Bob Fosse |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Phyllis Della |
+| Lighting Design | Robert Randolph |
+| Scenic Design | Robert Randolph |
+| Sound Design | Otts Munderloh |
 | costume designer | Patricia Zipprodt |
 | hair designer | Phyllis Della |
 | lighting designer | Robert Randolph |
@@ -794,6 +1214,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher &amp; Co. |
+| Casting | Howard Feuer |
+| Company Manager | Kathy Lowe |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Arthur Rubin, James M Nederlander, Jerome Minskoff, Joseph Harris |
 | advertising | Fisher  Co |
 | casting | Howard Feuer |
 | company manager | Kathleen Lowe |
@@ -805,6 +1231,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Blackwell |
+| Production Manager | Phil Friedman |
+| Production Stage Manager | Craig Jacobs |
+| Stage Manager | Lani Ball |
 | assistant stage manager | David Blackwell |
 | production manager | Phil Friedman |
 | production stage manager | Craig Jacobs |
@@ -814,6 +1244,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | David Finck |
+| Cello | Avron Coleman, Eileen Folson |
+| Drums | Jimmie Young |
+| Keyboards | Donald Rebic |
+| Percussion | Joe Passaro |
+| Reeds | Alva Hunt, Edward Salkin, Jerry Dodgion, John Campo, Ken Hitchcock |
+| Trombone | Bob Hankle, Garfield Fobbs, Sy Berger |
+| Trumpet | David Rogers, Frank Fighera, Glenn Drewes |
+| Violin | Abraham Appleman, Deborah Wong, Ray Henrickson, Sang Kim, Sidney Kaufman |
 | bass | David Finck |
 | cello | Eileen Folson |
 | drums | Jimmie Young |
@@ -827,6 +1266,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based upon an original screenplay | Ennio Flaiano, Federico Fellini, Tullio Pinelli |
+| Book | Neil Simon |
+| Dance Captain | Mimi Quillin |
+| Lyrics | Dorothy Fields |
+| Music | Cy Coleman |
+| Musician | Craig Snyder |
+| Technical Supervisor | Jeremiah Harris Associates |
 | assistant to mr. fosse | Gwen Verdon |
 | bookwriter | Neil Simon |
 | conceiver | Bob Fosse |
@@ -883,12 +1329,9 @@ After being trapped in a broken elevator, Oscar and Charity are finally rescued 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

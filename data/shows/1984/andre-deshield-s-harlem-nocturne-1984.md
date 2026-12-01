@@ -178,6 +178,7 @@ sources:
 | --- | --- |
 | Opened | 1984-11-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1984-12-30 |
 | Performances | 49 |
 | Intermissions | 0 |
@@ -203,6 +204,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

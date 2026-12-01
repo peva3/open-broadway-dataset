@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1933-09-25"
+      end: "1933-12-09"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1933-09-25"
-        end: "1933-12-09"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -632,6 +632,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lillian Russell; Showgirl"
+      performer: "Phyllis Carroll"
+      person_id: "90021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Chorus Girl; Showgirl"
+      performer: "Emeeta Casanova"
+      person_id: "30541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Chorus Girl; Stenographer"
+      performer: "Margie Finley"
+      person_id: "72815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Held; Showgirl"
+      performer: "Frances Ford"
+      person_id: "34629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Milquetoast; Nervy Nat"
+      performer: "Jimmie Fox"
+      person_id: "55614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G.A.R. Veteran; Patron at Nigger Mike's"
+      performer: "Clarence Harvey"
+      person_id: "18620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dowager; Showgirl"
+      performer: "Maurine Holmes"
+      person_id: "77265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diamond Jim Brady; Dick Canfield"
+      performer: "Jack Howard"
+      person_id: "50344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Lila Manors"
+      person_id: "67205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hold-Up Man"
+      performer: "Robert J Mulligan"
+      person_id: "94292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Brody; Three-Card Monte Man"
+      performer: "Eugene Winchester"
+      person_id: "32478"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -648,6 +725,18 @@ people:
       role: "orchestrator"
       name: "Russell Bennett"
       person_id: "96925"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gene Salzer"
+      person_id: "38032"
+    - department: "music"
+      role: "Conductor"
+      name: "Gene Salzer"
+      person_id: "38032"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "director"
       name: "John Shubert"
@@ -656,14 +745,39 @@ people:
       role: "director (book staging)"
       name: "RH Burnside"
       person_id: "90787"
+    - department: "direction"
+      role: "Book Staging"
+      name: "RH Burnside"
+      person_id: "90787"
+    - department: "direction"
+      role: "Director"
+      name: "John Shubert"
+      person_id: "58555"
     - department: "design"
       role: "scenic designer"
+      name: "Russell Patterson"
+      person_id: "96987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Russell Patterson"
+      person_id: "96987"
+    - department: "design"
+      role: "Costume Design"
       name: "Russell Patterson"
       person_id: "96987"
   producers:
     - role: "producer"
       name: "Inc. Producing Associates"
       person_id: "90448"
+    - role: "Producer"
+      name: "Joe Cook"
+      person_id: "56279"
+    - role: "Producer"
+      name: "Producing Associates, Inc"
+      person_id: "pbp-producingassociatesinc"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew:
     - role: "stage manager"
       name: "Fred De Cordova"
@@ -671,8 +785,22 @@ people:
     - role: "assistant stage manager"
       name: "Sam Wiser"
       person_id: "98234"
+    - role: "Stage Manager"
+      name: "Frederick De Cordova"
+      person_id: "36901"
+    - role: "Assistant Stage Manager"
+      name: "Sam Wiser"
+      person_id: "98234"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Cecile Klancy"
+      person_id: "pbp-cecileklancy"
+      character: "Dowager"
+    - role: "Replacement Performer"
+      name: "Maurine Holmes"
+      person_id: "77265"
+      character: "Lillian Russell"
 box_office:
   source: null
   first_week: null
@@ -702,13 +830,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -716,7 +842,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -729,7 +854,7 @@ sources:
 
 # Hold Your Horses
 
-*Original musical · opened 25 September 1933 at the Winter Garden Theatre, London*
+*Original musical · opened 25 September 1933 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -737,20 +862,17 @@ sources:
 | --- | --- |
 | Opened | 1933-09-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-12-09 |
 | Performances | 88 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1933-09-25 | 1933-12-09 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -759,6 +881,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Al Smith | Dick Wallace |
 | Alan Donovan | Stanley Smith |
 | Ambrose McGillicuddy | George Schiller |
+| Anna Held; Showgirl | Frances Ford |
 | Bartender at Nigger Mike's | Walter Palm |
 | Big Bill Haenckle | C Ellsworth Smith |
 | Bill | Rex Weber |
@@ -789,6 +912,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancing Girl | Jeryl Joyce |
 | Dancing Girl | Josephine Kaye |
 | Dancing Girl | Lila Manor |
+| Dancing Girl | Lila Manors |
 | Dancing Girl | Lola Manor |
 | Dancing Girl | Marguerite Kennedy |
 | Dancing Girl | Marion Farrish |
@@ -802,29 +926,37 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancing Girl | Rosalie McCallion |
 | Dancing Girl | Ruth Gormley |
 | Diamond Jim Brady | Jack Howard |
+| Diamond Jim Brady; Dick Canfield | Jack Howard |
 | Dolly Montague | Frances Upton |
+| Dowager; Showgirl | Maurine Holmes |
 | Felix | Joe McKeon |
 | First Chorus Girl | Margie Finley |
+| First Chorus Girl; Stenographer | Margie Finley |
 | First Croupier | Jack Byrne |
 | Flash Ricardo | Douglas Gilmore |
 | Fourth Chorus Girl | Dorothy Drum |
 | Frothington | Dave Chasen |
+| G.A.R. Veteran; Patron at Nigger Mike's | Clarence Harvey |
 | Guiseppe | Harry Rogers |
 | Gwen Fordyce | Inez Courtney |
 | Hold-Up Man | R J Mulligan |
+| Hold-Up Man | Robert J Mulligan |
 | Irving | Lehman Byck |
 | John L. Sullivan | Edwin Guhl |
 | Kid Hogan | Tom Patricola |
 | Kid Hogan's Second | Olaf Olsen |
 | Lillian Russell | Phyllis Carroll |
+| Lillian Russell; Showgirl | Phyllis Carroll |
 | Luigi | Jack Anthony |
 | Magnolia | Ernest Recco |
 | Magnolia | Jack Burleigh |
 | Marjory Ellis | Ona Munson |
 | Mr. Milquetoast | Jimmie Fox |
+| Mr. Milquetoast; Nervy Nat | Jimmie Fox |
 | Patron at Nigger Mike's | Clarence Harvey |
 | Peanut Vendor | Charles Senna |
 | Second Chorus Girl | Emeeta Casanova |
+| Second Chorus Girl; Showgirl | Emeeta Casanova |
 | Showgirl | Virginia Howard |
 | Showgirl | Carmen Cuyler |
 | Showgirl | Cecile Clancy |
@@ -840,6 +972,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Showgirl | Maurine Holmes |
 | Showgirl | Meredith Howard |
 | Spike Ahearn | WK Brady |
+| Steve Brody; Three-Card Monte Man | Eugene Winchester |
 | Third Chorus Girl | Hene Damur |
 | Three-Card Monte Man | Eugene Winchester |
 
@@ -849,10 +982,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dowager | Cecile Klancy | Replacement Performer |
+| Lillian Russell | Maurine Holmes | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Gene Salzer |
+| Musical Director | Gene Salzer |
+| Orchestrations | Robert Russell Bennett |
 | composer | Arthur Swanstrom |
 | conductor | Gene Salzer |
 | orchestrator | Russell Bennett |
@@ -861,6 +1004,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Staging | RH Burnside |
+| Director | John Shubert |
 | director | John Shubert |
 | director (book staging) | RH Burnside |
 
@@ -868,18 +1013,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Russell Patterson |
+| Scenic Design | Russell Patterson |
 | scenic designer | Russell Patterson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Joe Cook, Messrs Shubert, Producing Associates, Inc |
 | producer | Inc. Producing Associates |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sam Wiser |
+| Stage Manager | Frederick De Cordova |
 | assistant stage manager | Sam Wiser |
 | stage manager | Fred De Cordova |
 
@@ -891,6 +1041,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| All Dances, Ensembles and Principals' Dances | Robert Alton |
+| Ballets Created and Staged by | Harriet Hoctor |
+| Book | Corey Ford, Russel Crouse |
+| Featured Songs | Leslie Stuart, Margot Millham |
+| Featured Songs with Lyrics | JP Murray, Margot Millham, Owen Hall |
+| From a Play by | Charles Beahan, Corey Ford, Russel Crouse |
+| Lyrics | Arthur Swanstrom, Ben Oakland, Louis Alter, Owen Murphy, Robert A Simon, Robert Russell Bennett |
+| Music | Arthur Swanstrom, Ben Oakland, Louis Alter, Owen Murphy, Robert A Simon, Robert Russell Bennett |
+| Produced Under the Supervision of | John Shubert |
+| With Many Nonsensical Moments by | Joe Cook |
 | bookwriter | Corey Ford |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -913,7 +1073,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -921,9 +1080,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

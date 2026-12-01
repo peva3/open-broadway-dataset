@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-12-15"
-  closing: null
+  closing: "1936-12-31"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1936-12-15"
-      end: null
+      end: "1936-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Thomas Firth"
+      performer: "Joseph F Sweeney"
+      person_id: "59585"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,11 +122,22 @@ people:
       role: "director (staging)"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Staging"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew: []
   orchestra: []
   replacements: []
@@ -156,7 +174,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -186,12 +203,13 @@ sources:
 | --- | --- |
 | Opened | 1936-12-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-12-31 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -211,6 +229,7 @@ No pre-Broadway engagement recorded.
 | Lucy | Muriel Gallick |
 | Mossie Dowel | Jack Carr |
 | Sam Wilkie | Charles Dingle |
+| Thomas Firth | Joseph F Sweeney |
 | Thomas Firth | Joseph Sweeney |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -218,6 +237,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -227,17 +250,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Herman Shumlin |
 
 ## Stage Crew
 
@@ -251,6 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lillian Hellman |
 | playwright | Lillian Hellman |
 
 ## Box Office
@@ -271,7 +299,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

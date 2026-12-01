@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-12-02"
   opening: "1983-12-11"
   closing: "1985-04-06"
 counts:
-  previews: null
+  previews: 12
   performances: 553
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,74 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Randle Mell"
+      person_id: "91318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carole Shelley"
+      person_id: "14880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Hecht"
+      person_id: "87682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Concetta Tomei"
+      person_id: "19420"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Brooke Ashton; Poppy Norton-Taylor"
+      performer: "Elizabeth Austin"
+      person_id: "29490"
+      covers: null
+      start: null
+      end: null
+    - character: "Garry Lejeune; Tim Allgood"
+      performer: "Patrick Clear"
+      person_id: "87159"
+      covers: null
+      start: null
+      end: null
+    - character: "Selsdon Mowbray"
+      performer: "Herb Foster"
+      person_id: "46490"
+      covers: null
+      start: null
+      end: null
+    - character: "Belinda Blair; Dotty Otley"
+      performer: "Patricia Kilgarriff"
+      person_id: "87027"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederick Fellowes; Lloyd Dallas"
+      performer: "Rudolph Willrich"
+      person_id: "96811"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "direction"
+      role: "Director"
       name: "Michael Blakemore"
       person_id: "78471"
     - department: "design"
@@ -144,6 +206,22 @@ people:
       role: "scenic designer"
       name: "Michael Annals"
       person_id: "78419"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Miss Loudon's Hair"
+      name: "Joe Domino"
+      person_id: "pbp-joedomino"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -151,6 +229,24 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Mtm Enterprises"
       person_id: "70900"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Michael Codron"
+      person_id: "78543"
+    - role: "Original Producer in London"
+      name: "Michael Codron"
+      person_id: "78543"
   crew:
     - role: "stage manager"
       name: "Laura deBuys"
@@ -161,8 +257,33 @@ people:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Stage Manager"
+      name: "Laura deBuys"
+      person_id: "65041"
+    - role: "Assistant Stage Manager"
+      name: "Patrick Clear"
+      person_id: "87159"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Catherine Byers"
+      person_id: "15323"
+      character: "Belinda Blair; Dotty Otley"
+    - role: "Replacement Performer"
+      name: "Rex Robbins"
+      person_id: "92332"
+      character: "Frederick Fellowes; Lloyd Dallas"
+    - role: "Replacement Performer"
+      name: "George Hall"
+      person_id: "38858"
+      character: "Selsdon Mowbray"
+    - role: "Replacement Performer"
+      name: "Randle Mell"
+      person_id: "91318"
+      character: "Tim Allgood"
 box_office:
   source: null
   first_week: null
@@ -252,11 +373,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -294,7 +412,8 @@ It takes its title from the theatrical stage direction indicating sounds coming 
 | Field | Value |
 | --- | --- |
 | Opened | 1983-12-11 |
-| Previewed from | — |
+| Previewed from | 1983-12-02 |
+| Previews | 12 |
 | Closed | 1985-04-06 |
 | Performances | 553 |
 | Intermissions | 0 |
@@ -324,12 +443,31 @@ No pre-Broadway engagement recorded.
 | Selsdon Mowbray | Douglas Seale |
 | Selsdon Mowbray | Herb Foster |
 | Tim Allgood | Jim Piddock |
+| Unnamed role | Carole Shelley |
+| Unnamed role | Concetta Tomei |
+| Unnamed role | Paul Hecht |
+| Unnamed role | Randle Mell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Belinda Blair; Dotty Otley | Patricia Kilgarriff | Understudy/Swing |
+| Brooke Ashton; Poppy Norton-Taylor | Elizabeth Austin | Understudy/Swing |
+| Frederick Fellowes; Lloyd Dallas | Rudolph Willrich | Understudy/Swing |
+| Garry Lejeune; Tim Allgood | Patrick Clear | Understudy/Swing |
+| Selsdon Mowbray | Herb Foster | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Belinda Blair; Dotty Otley | Catherine Byers | Replacement Performer |
+| Frederick Fellowes; Lloyd Dallas | Rex Robbins | Replacement Performer |
+| Selsdon Mowbray | George Hall | Replacement Performer |
+| Tim Allgood | Randle Mell | Replacement Performer |
 
 ## Music
 
@@ -339,12 +477,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Blakemore |
 | director | Michael Blakemore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Annals |
+| Lighting Design | Martin Aronstein |
+| Miss Loudon's Hair | Joe Domino |
+| Scenic Design | Michael Annals |
 | lighting designer | Martin Aronstein |
 | scenic designer | Michael Annals |
 
@@ -352,6 +495,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant Company Manager | Tom Santopietro |
+| Casting | Feuer &amp; Ritzer |
+| Company Manager | David Conte |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Original Producer in London | Michael Codron |
+| Producer | James M Nederlander, Jerome Minskoff, Michael Codron, Robert Fryer, The John F. Kennedy Center for the Performing Arts |
 | advertising | Ash  LeDonne |
 | assistant company manager | Tom Santopietro |
 | casting | Feuer  Ritzer |
@@ -365,6 +516,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Patrick Clear |
+| Production Stage Manager | Susie Cordon |
+| Stage Manager | Laura deBuys |
 | assistant stage manager | Patrick Clear |
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
@@ -377,6 +531,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Thorson's Dress Design | Giovanni de Moura |
+| Produced in association with | Jonathan Farkas, MTM Enterprises, Inc. |
+| Stunt Coordinator | BH Barry |
+| Technical Supervisor | Jeremiah J Harris |
+| Writer | Michael Frayn |
 | assistant to mr. annals | John Dunn |
 | assistant to mr. aronstein | Lawrence Metzler |
 | assistant to mr. blakemore | Elizabeth Cameron |
@@ -416,14 +575,12 @@ Much of the comedy emerges from the subtle variations in each version as charact
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

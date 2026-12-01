@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-03-08"
-  closing: null
+  closing: "1932-06-18"
 counts:
   previews: null
   performances: 119
@@ -22,7 +22,7 @@ venues:
     - name: "Ziegfeld Theatre"
       city: "New York"
       start: "1932-03-08"
-      end: null
+      end: "1932-06-18"
       note: null
   pre_broadway:
     flagged: false
@@ -688,6 +688,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Manuel; Store Keeper"
+      performer: "Jules Epailly"
+      person_id: "60852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Tony De+Marco"
+      person_id: "105872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brakeman; Ensemble"
+      performer: "Louis Delgado"
+      person_id: "69043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gendarme"
+      performer: "John Fulco"
+      person_id: "57499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in Compartment"
+      performer: "Gypsy Rose Lee"
+      person_id: "42489"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -698,6 +733,14 @@ people:
       person_id: "1586"
     - department: "music"
       role: "orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "music"
+      role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "direction"
@@ -712,6 +755,22 @@ people:
       role: "technical director"
       name: "TB MacDonald"
       person_id: "102868"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bobby Connolly"
+      person_id: "12262"
+    - department: "direction"
+      role: "Technical Director"
+      name: "TB MacDonald"
+      person_id: "102868"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -720,10 +779,21 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
       person_id: "34331"
+    - role: "Producer"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
   crew: []
   orchestra: []
   replacements: []
@@ -760,7 +830,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -790,12 +859,13 @@ sources:
 | --- | --- |
 | Opened | 1932-03-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-06-18 |
 | Performances | 119 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ziegfeld Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -806,6 +876,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alky Schmidt | Bert Lahr |
+| Brakeman; Ensemble | Louis Delgado |
 | Bus Boy | Nick Basil |
 | Conchita | Lupe Velez |
 | Conductor | Jack Daley |
@@ -881,7 +952,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Prudence Edgar |
 | Ensemble | Rosalie Milan |
 | Ensemble | Sherry Pelham |
+| Ensemble; Gendarme | John Fulco |
 | Gendarme | John Fulco |
+| Girl in Compartment | Gypsy Rose Lee |
 | Girl in Compartment | Rose Louise |
 | Hap Wilson | Lynne Overman |
 | Hoffman | Arthur Page |
@@ -889,10 +962,12 @@ No pre-Broadway engagement recorded.
 | Jose Diaz | Robert Gleckler |
 | Lopez | Vic Monroe |
 | Mae Devlin | June MacCloy |
+| Manuel; Store Keeper | Jules Epailly |
 | Ramon La Grande | Tito Coral |
 | Ramona | Miriam Battista |
 | Revenue Man | Roy Sedley |
 | Servant | Alma Ross |
+| Specialty | Tony De+Marco |
 | Specialty | Veloz and Yolanda |
 | Specialty | Antonio De Marco |
 | Specialty | Renee De Marco |
@@ -906,10 +981,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Goodman |
+| Orchestration | Robert Russell Bennett |
 | musical director | Al Goodman |
 | orchestrator | Robert Russell Bennett |
 
@@ -917,6 +998,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bobby Connolly |
+| Staging | Edgar MacGregor, Edward Clarke Lilley |
+| Technical Director | TB MacDonald |
 | choreographer | Bobby Connolly |
 | director (staging) | Edgar McGregor |
 | technical director | TB MacDonald |
@@ -925,6 +1009,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Joseph Urban |
 | costume designer | Charles LeMaire |
 | scenic designer | Joseph Urban |
 
@@ -932,6 +1018,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Florenz Ziegfeld Jr. |
 | producer | Florenz Ziegfeld Jr. |
 
 ## Stage Crew
@@ -946,6 +1033,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | HS Kraft, Lew Brown, Mark Hellinger, Ray Henderson |
+| Lyrics | Lew Brown |
+| Music | Ray Henderson |
+| Source Material | HS Kraft |
 | bookwriter | HS Kraft |
 
 ## Box Office
@@ -966,7 +1057,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

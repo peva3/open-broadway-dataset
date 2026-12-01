@@ -13,8 +13,8 @@ dates:
   opening: "2019-01-08"
   closing: "2019-03-10"
 counts:
-  previews: null
-  performances: 0
+  previews: 31
+  performances: 72
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -107,10 +107,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jonathan Burke"
+      person_id: "59104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony Justin 'AJ' James"
+      performer: "John Clay III"
+      person_id: "57132"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anthony Justin 'AJ' James"
+      performer: "Daniel Bellomy"
+      person_id: "20864"
+      covers: null
+      start: null
+      end: null
+    - character: "Pharus Jonathan Young"
+      performer: "Jonathan Burke"
+      person_id: "59104"
+      covers: null
+      start: null
+      end: null
+    - character: "David Heard; Bobby Marrow"
+      performer: "Gerald Caesar"
+      person_id: "39853"
+      covers: null
+      start: null
+      end: null
+    - character: "Headmaster Marrow"
+      performer: "Michael Genet"
+      person_id: "78690"
+      covers: null
+      start: null
+      end: null
+    - character: "Junior Davis"
+      performer: "Marcus Gladney"
+      person_id: "72227"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Pendleton"
+      performer: "Gordon Joseph Weiss"
+      person_id: "41302"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Justin Hornback"
+      person_id: "pbp-justinhornback"
     - department: "direction"
       role: "producer (executive director, manhattan theatre club)"
       name: "Barry Grove"
@@ -131,6 +185,42 @@ people:
       role: "director"
       name: "Trip Cullman"
       person_id: "106178"
+    - department: "direction"
+      role: "Director"
+      name: "Trip Cullman"
+      person_id: "106178"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Susanna Wolk"
+      person_id: "pbp-susannawolk"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Rickey Tripp"
+      person_id: "93371"
+    - department: "direction"
+      role: "Director of Artistic Operations, Manhattan Theatre Club"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "Director of Development, Manhattan Theatre Club"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "Director of Marketing, Manhattan Theatre Club"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Director of Play Development, Manhattan Theatre Club"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "Director of Production, Manhattan Theatre Club"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "Artistic Director, Manhattan Theatre Club"
+      name: "Lynne Meadow"
+      person_id: "70508"
     - department: "design"
       role: "hair & make-up designer"
       name: "Cookie Jordan"
@@ -147,13 +237,74 @@ people:
       role: "lighting designer"
       name: "Peter Kaczorowski"
       person_id: "89260"
+    - department: "design"
+      role: "Scenic & Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair & Make-Up Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Evan Prizant"
+      person_id: "pbp-evanprizant"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ethan Steimel"
+      person_id: "pbp-ethansteimel"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Brad Ward"
+      person_id: "pbp-bradward"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Sun Hee Kil"
+      person_id: "pbp-sunheekil"
   producers:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
-  crew: []
+    - role: "Associate Artistic Producer, Manhattan Theatre Club"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "Line Producer, Manhattan Theatre Club"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Executive Producer, Manhattan Theatre Club"
+      name: "Barry Grove"
+      person_id: "8536"
+  crew:
+    - role: "Production Manager"
+      name: "Celeste Lagrotteria"
+      person_id: "pbp-celestelagrotteria"
+    - role: "Production Stage Manager"
+      name: "Narda Alcorn"
+      person_id: "83699"
+    - role: "Stage Manager"
+      name: "Benjamin E.C. Pfister"
+      person_id: "pbp-benjaminecpfister"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ryan Jamaal Swain"
+      person_id: "pbp-ryanjamaalswain"
+      character: "Ensemble; Pharus Jonathan Young"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-12-16"
@@ -307,12 +458,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -350,8 +498,9 @@ Choir Boy is a coming-of-age play by American playwright Tarell Alvin McCraney. 
 | --- | --- |
 | Opened | 2019-01-08 |
 | Previewed from | 2018-12-12 |
+| Previews | 31 |
 | Closed | 2019-03-10 |
-| Performances | unknown |
+| Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -366,6 +515,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anthony Justin "AJ" James | John Clay III |
+| Anthony Justin 'AJ' James | John Clay III |
 | Bobby Marrow | J Quinton Johnson |
 | David Heard | Caleb Eberhardt |
 | Ensemble | Daniel Bellomy |
@@ -376,21 +526,46 @@ No pre-Broadway engagement recorded.
 | Junior Davis | Nicholas L Ashe |
 | Mr. Pendleton | Austin Pendleton |
 | Pharus Jonathan Young | Jeremy Pope |
+| Unnamed role | Jonathan Burke |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anthony Justin 'AJ' James | Daniel Bellomy | Understudy/Swing |
+| David Heard; Bobby Marrow | Gerald Caesar | Understudy/Swing |
+| Headmaster Marrow | Michael Genet | Understudy/Swing |
+| Junior Davis | Marcus Gladney | Understudy/Swing |
+| Mr. Pendleton | Gordon Joseph Weiss | Understudy/Swing |
+| Pharus Jonathan Young | Jonathan Burke | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Pharus Jonathan Young | Ryan Jamaal Swain | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Music Director | Justin Hornback |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Manhattan Theatre Club | Lynne Meadow |
+| Associate Choreographer | Rickey Tripp |
+| Associate Director | Susanna Wolk |
+| Director | Trip Cullman |
+| Director of Artistic Operations, Manhattan Theatre Club | Amy Gilkes Loe |
+| Director of Development, Manhattan Theatre Club | Lynne Randall |
+| Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
+| Director of Play Development, Manhattan Theatre Club | Elizabeth Rothman |
+| Director of Production, Manhattan Theatre Club | Joshua Helman |
 | choreographer | Camille A Brown |
 | director | Trip Cullman |
 | fight director | Thomas Schall |
@@ -401,6 +576,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ethan Steimel |
+| Associate Costume Designer | Evan Prizant |
+| Associate Scenic Designer | Tim McMath |
+| Associate Sound Designer | Brad Ward, Sun Hee Kil |
+| Hair & Make-Up Design | Cookie Jordan |
+| Lighting Design | Peter Kaczorowski |
+| Original Music & Sound Design | Fitz Patton |
+| Scenic & Costume Design | David Zinn |
 | hair & make-up designer | Cookie Jordan |
 | lighting designer | Peter Kaczorowski |
 | original music & sound design | Fitz Patton |
@@ -410,11 +593,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Artistic Producer, Manhattan Theatre Club | Stephen M Kaus |
+| Associate General Manager | Lindsey Sag |
+| Casting | Kelly Gillespie, Nancy Piccione |
+| Company Manager | Robert Carroll |
+| Executive Producer, Manhattan Theatre Club | Barry Grove |
+| General Manager | Florie Seery |
+| General Press Representative | Amy Kass, Aperture Public Relations, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Line Producer, Manhattan Theatre Club | Nicki Hunter |
+| Producer | Manhattan+Theatre+Club |
 | producer | Manhattan+Theatre+Club |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Celeste Lagrotteria |
+| Production Stage Manager | Narda Alcorn |
+| Stage Manager | Benjamin E.C. Pfister |
 
 ## Orchestra
 
@@ -424,6 +621,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Jason Michael Webb |
+| Choroegraphy | Camille A Brown |
+| Dance Captain | Jonathan Burke |
+| Fight Direction | Thomas Schall |
+| Music Direction | Jason Michael Webb |
+| Original Music | Jason Michael Webb |
+| Playwright | Tarell Alvin McCraney |
+| Production Photographer | Matthew Murphy |
+| Song Captain | Nicholas L Ashe |
 | music direction, arrangements, & original music | Jason Michael Webb |
 | playwright | Tarell Alvin McCraney |
 
@@ -471,13 +677,9 @@ The day before commencement, Pharus wakes AJ up with his practicing in hopes tha
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2009-03-27"
   opening: "2009-04-15"
   closing: "2011-01-16"
 counts:
   previews: null
-  performances: 0
+  performances: 733
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2009-04-15"
       end: "2011-01-16"
@@ -100,7 +100,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Marin Mazzie"
+      person_id: "73897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Danieley"
+      person_id: "53113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian d'Arcy James"
+      person_id: "12974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aaron Tveit"
+      person_id: "506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kyle Dean Massey"
+      person_id: "64261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Meghann Fahy"
+      person_id: "77986"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dan; Dr. Madden/Dr. Fine"
+      performer: "Michael Berry"
+      person_id: "78467"
+      covers: null
+      start: null
+      end: null
+    - character: "Natalie"
+      performer: "Meghann Fahy"
+      person_id: "77986"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana"
+      performer: "Jessica Phillips"
+      person_id: "55196"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabe; Henry"
+      performer: "Tim Young"
+      person_id: "105014"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -128,6 +194,30 @@ people:
       role: "composer"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charlie Alterman"
+      person_id: "17195"
+    - department: "music"
+      role: "Conductor"
+      name: "Charlie Alterman"
+      person_id: "17195"
+    - department: "music"
+      role: "Assistant Music Director"
+      name: "Mat Eisenstein"
+      person_id: "76504"
+    - department: "music"
+      role: "Co-Orchestrator"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Co-Orchestrator"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "AnnMarie Milazzo"
+      person_id: "5475"
     - department: "direction"
       role: "associate choreographer"
       name: "Dontee Kiehn"
@@ -144,6 +234,22 @@ people:
       role: "choreographer (musical staging)"
       name: "Sergio Trujillo"
       person_id: "99320"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Greif"
+      person_id: "78731"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Sergio Trujillo"
+      person_id: "99320"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Dontee Kiehn"
+      person_id: "24509"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Laura Pietropinto"
+      person_id: "64996"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -176,6 +282,46 @@ people:
       role: "assistant scenic designer"
       name: "Rachel Nemec"
       person_id: "90860"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeff Mahshie"
+      person_id: "54199"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Stollings"
+      person_id: "22320"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Jonathan Collins"
+      person_id: "59113"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Sporer"
+      person_id: "505"
   producers:
     - role: "producer (world premiere)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -186,6 +332,30 @@ people:
     - role: "producer"
       name: "Barbara Whitman"
       person_id: "8419"
+    - role: "Producer"
+      name: "David Stone"
+      person_id: "22321"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "Second Stage Theater"
+      person_id: "99201"
+    - role: "World Premiere Producer"
+      name: "Second Stage Theater"
+      person_id: "99201"
+    - role: "Producer"
+      name: "Carole Rothman"
+      person_id: "14878"
+    - role: "Producer"
+      name: "Ellen Richard"
+      person_id: "29995"
   crew:
     - role: "production stage manager"
       name: "Judith Schoenfeld"
@@ -196,6 +366,18 @@ people:
     - role: "assistant stage manager"
       name: "Sally Sibson"
       person_id: "97986"
+    - role: "Production Stage Manager"
+      name: "Judith Schoenfeld"
+      person_id: "60736"
+    - role: "Stage Manager"
+      name: "Martha Donaldson"
+      person_id: "75062"
+    - role: "Assistant Stage Manager"
+      name: "Sally Sibson"
+      person_id: "97986"
+    - role: "Stage Manager"
+      name: "Shawn Pennington"
+      person_id: "99593"
   orchestra:
     - instrument: "cello"
       performer: "Ben Kalb"
@@ -221,7 +403,95 @@ people:
       performer: "Yuiko Kamakari"
       person_id: "112335"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Charlie Alterman"
+      person_id: "17195"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Blanco"
+      person_id: "78472"
+      chair: null
+    - instrument: "Cello"
+      performer: "Ben Kalb"
+      person_id: "9227"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Damien Bassman"
+      person_id: "20582"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Eric B Davis"
+      person_id: "31106"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Yuiko Kamakari"
+      person_id: "112335"
+      chair: null
+    - instrument: "Violin"
+      performer: "Yuiko Kamakari"
+      person_id: "112335"
+      chair: null
+    - instrument: "Cello"
+      performer: "Alisa Horn"
+      person_id: "pbp-alisahorn"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Shannon Ford"
+      person_id: "99491"
+      chair: null
+    - instrument: "Drum and Additional Percussion Arrangements"
+      performer: "Damien Bassman"
+      person_id: "20582"
+      chair: null
+    - instrument: "Additional Guitar Arrangements"
+      performer: "Michael Aarons"
+      person_id: "78404"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Asa Somers"
+      person_id: "7449"
+      character: "Dan; Dr. Madden/Dr. Fine"
+    - role: "Replacement Performer"
+      name: "Kathy Voytko"
+      person_id: "62738"
+      character: "Diana"
+    - role: "Replacement Performer"
+      name: "Sarah Uriarte Berry"
+      person_id: "98820"
+      character: "Diana"
+    - role: "Replacement Performer"
+      name: "Catherine Porter"
+      person_id: "pbp-catherineporter"
+      character: "Diana"
+    - role: "Replacement Performer"
+      name: "Joseph Cassidy"
+      person_id: "59480"
+      character: "Dr. Madden/Dr. Fine"
+    - role: "Replacement Performer"
+      name: "Michael McElroy"
+      person_id: "78963"
+      character: "Dr. Madden/Dr. Fine"
+    - role: "Replacement Performer"
+      name: "Curt Hansen"
+      person_id: "pbp-curthansen"
+      character: "Gabe"
+    - role: "Replacement Performer"
+      name: "Brian Crum"
+      person_id: "pbp-briancrum"
+      character: "Gabe; Henry"
+    - role: "Replacement Performer"
+      name: "Adam Kantor"
+      person_id: "796"
+      character: "Henry"
+    - role: "Replacement Performer"
+      name: "Mackenzie Mauzy"
+      person_id: "71172"
+      character: "Natalie"
+    - role: "Replacement Performer"
+      name: "Emma Hunton"
+      person_id: "pbp-emmahunton"
+      character: "Natalie"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-03-29"
@@ -890,11 +1160,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -920,7 +1188,7 @@ sources:
 
 # Next to Normal
 
-*Original musical · opened 15 April 2009 at the Booth Theatre (Broadway), New York*
+*Original musical · opened 15 April 2009 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -933,12 +1201,13 @@ The musical opened on Broadway in April 2009. It was nominated for eleven Tony A
 | Field | Value |
 | --- | --- |
 | Opened | 2009-04-15 |
-| Previewed from | — |
+| Previewed from | 2009-03-27 |
+| Previews | unknown |
 | Closed | 2011-01-16 |
-| Performances | unknown |
+| Performances | 733 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -959,17 +1228,49 @@ No pre-Broadway engagement recorded.
 | Henry | Adam Chanler Berat |
 | Natalie | Jennifer Damiano |
 | Natalie | Meghann Fahy |
+| Unnamed role | Brian d'Arcy James |
+| Unnamed role | Aaron Tveit |
+| Unnamed role | Jason Danieley |
+| Unnamed role | Kyle Dean Massey |
+| Unnamed role | Marin Mazzie |
+| Unnamed role | Meghann Fahy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dan; Dr. Madden/Dr. Fine | Michael Berry | Understudy/Swing |
+| Diana | Jessica Phillips | Understudy/Swing |
+| Gabe; Henry | Tim Young | Understudy/Swing |
+| Natalie | Meghann Fahy | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dan; Dr. Madden/Dr. Fine | Asa Somers | Replacement Performer |
+| Diana | Kathy Voytko | Replacement Performer |
+| Diana | Sarah Uriarte Berry | Replacement Performer |
+| Diana | Catherine Porter | Replacement Performer |
+| Dr. Madden/Dr. Fine | Joseph Cassidy | Replacement Performer |
+| Dr. Madden/Dr. Fine | Michael McElroy | Replacement Performer |
+| Gabe | Curt Hansen | Replacement Performer |
+| Gabe; Henry | Brian Crum | Replacement Performer |
+| Henry | Adam Kantor | Replacement Performer |
+| Natalie | Mackenzie Mauzy | Replacement Performer |
+| Natalie | Emma Hunton | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Music Director | Mat Eisenstein |
+| Co-Orchestrator | Michael Starobin, Tom Kitt |
+| Conductor | Charlie Alterman |
+| Musical Director | Charlie Alterman |
+| Vocal Arrangements | AnnMarie Milazzo |
 | assistant musical director | Mat Eisenstein |
 | composer | Tom Kitt |
 | conductor | Charlie Alterman |
@@ -981,6 +1282,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Laura Pietropinto |
+| Associate Choreographer | Dontee Kiehn |
+| Director | Michael Greif |
+| Musical Staging | Sergio Trujillo |
 | assistant director | Laura Pietropinto |
 | associate choreographer | Dontee Kiehn |
 | choreographer (musical staging) | Sergio Trujillo |
@@ -990,6 +1295,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Aaron Sporer, Paul Toben |
+| Assistant Scenic Designer | Rachel Nemec |
+| Associate Lighting Designer | Joel Silver |
+| Associate Sound Designer | David Stollings |
+| Costume Design | Jeff Mahshie |
+| Lighting Design | Kevin Adams |
+| Scenic Design Assistant | Jonathan Collins, Shoko Kambara |
+| Sound Design | Brian Ronan |
 | assistant lighting designer | Paul Tobin |
 | assistant scenic designer | Rachel Nemec |
 | associate lighting designer | Joel Silver |
@@ -1003,6 +1316,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Telsey + Company |
+| Company Manager | Eric Cornell, Lisa Koch Rao, Marc Borsak |
+| General Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
+| Interactive Marketing | Situation Interactive |
+| Producer | Barbara Whitman, Carole Rothman, David Stone, Ellen Richard, James L Nederlander, Patrick Catullo, Second Stage Theater |
+| World Premiere Producer | Second Stage Theater |
 | advertising | Inc. Serino Coyne |
 | casting | Telsey + Company |
 | company manager | Lisa Koch Rao |
@@ -1016,6 +1336,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sally Sibson |
+| Production Stage Manager | Judith Schoenfeld |
+| Stage Manager | Martha Donaldson, Shawn Pennington |
 | assistant stage manager | Sally Sibson |
 | production stage manager | Judith Schoenfeld |
 | stage manager | Martha Donaldson |
@@ -1024,6 +1347,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Guitar Arrangements | Michael Aarons |
+| Bass | Michael Blanco |
+| Cello | Alisa Horn, Ben Kalb |
+| Drum and Additional Percussion Arrangements | Damien Bassman |
+| Drums/Percussion | Damien Bassman, Shannon Ford |
+| Guitars | Eric B Davis |
+| Keyboard | Yuiko Kamakari |
+| Piano | Charlie Alterman |
+| Violin | Yuiko Kamakari |
 | bass | Michael Blanco |
 | cello | Ben Kalb |
 | drums/percussion | Shannon Ford |
@@ -1035,6 +1367,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Technical Supervisor | Bradley Thompson |
+| Book | Brian Yorkey |
+| Dance Captain | Brian Crum, Jessica Phillips |
+| General Management | 321 Theatrical Management |
+| Lyrics | Brian Yorkey |
+| Music | Tom Kitt |
+| Music Coordinator | Michael Keller |
+| Music Copyist | Emily Grishman Music Preparation |
+| Production Photographer | Joan Marcus |
+| Set Design | Mark Wendland |
+| Subsequently Produced | Arena Stage |
+| Technical Supervisor | Larry Morley |
 | associate technical supervisor | Bradley Thompson |
 | dance captain | Jessica Phillips |
 | interactive | Situation Marketing |
@@ -1098,12 +1442,9 @@ Dr. Madden assures Dan that Diana's memory loss from ECT is normal. Dan is hesit
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

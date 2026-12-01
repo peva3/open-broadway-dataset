@@ -322,6 +322,7 @@ In 1681, after the English Restoration, Nahum Tate produced a revised version wi
 | --- | --- |
 | Opened | 1950-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-02-03 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -371,6 +372,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

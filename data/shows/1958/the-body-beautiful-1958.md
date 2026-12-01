@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1958-01-23"
       end: "1958-03-15"
@@ -415,7 +415,158 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Campbell"
+      performer: "Mark Allen"
+      person_id: "74562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dominic; Singer"
+      performer: "Edward Becker"
+      person_id: "27690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie; Singer"
+      performer: "Thomas Raskin"
+      person_id: "104723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben; Singer"
+      performer: "Joe Ross"
+      person_id: "56496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Handler; Man; Singer"
+      performer: "Knute Sullivan"
+      person_id: "64089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richie; Boxer; Singer"
+      performer: "Robert Weinsko"
+      person_id: "94980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter; Singer"
+      performer: "Mace Barrett"
+      person_id: "71176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Man; Singer"
+      performer: "Jack DeLon"
+      person_id: "50187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Reporter"
+      performer: "Mitchell Nutick"
+      person_id: "81207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Reporter"
+      performer: "Stan Papich"
+      person_id: "100801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Trainer"
+      performer: "Albert Popwell"
+      person_id: "2198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boxer; Dancer; Referee"
+      performer: "Bill Richards"
+      person_id: "11253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Reporter"
+      performer: "Harry Lee Rogers"
+      person_id: "44170"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ann"
+      performer: "Dorothy Aull"
+      person_id: "24844"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob"
+      performer: "Mace Barrett"
+      person_id: "71176"
+      covers: null
+      start: null
+      end: null
+    - character: "Dave"
+      performer: "Henry Beckman"
+      person_id: "46008"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank"
+      performer: "Armand Bonay"
+      person_id: "6635"
+      covers: null
+      start: null
+      end: null
+    - character: "Florence"
+      performer: "Bette Graham"
+      person_id: "10416"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane"
+      performer: "Buzz Halliday"
+      person_id: "13615"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria"
+      performer: "Patti Karr"
+      person_id: "87352"
+      covers: null
+      start: null
+      end: null
+    - character: "Marge"
+      performer: "Mary Louise"
+      person_id: "76012"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry"
+      performer: "Brock Peters"
+      person_id: "13046"
+      covers: null
+      start: null
+      end: null
+    - character: "Campbell"
+      performer: "Knute Sullivan"
+      person_id: "64089"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -423,16 +574,54 @@ people:
       role: "dance music arranger"
       name: "Genevieve Pitot"
       person_id: "38123"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Greene"
+      person_id: "80080"
+    - department: "music"
+      role: "Orchestration"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Milton Greene"
+      person_id: "80080"
     - department: "direction"
       role: "choreographer"
       name: "\"ii\" Herbert Ross"
       person_id: "46706"
+    - department: "direction"
+      role: "Director"
+      name: "George Schaefer"
+      person_id: "39374"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Herbert Ross"
+      person_id: "46704"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
+      name: "Albert Selden"
+      person_id: "2236"
+    - role: "Producer"
+      name: "Richard Kollmar"
+      person_id: "92886"
+    - role: "Producer"
       name: "Albert Selden"
       person_id: "2236"
   crew:
@@ -440,6 +629,12 @@ people:
       name: "Michael Ellis"
       person_id: "78632"
     - role: "stage manager"
+      name: "Paul Leaf"
+      person_id: "87777"
+    - role: "Production Stage Manager"
+      name: "Michael Ellis"
+      person_id: "78632"
+    - role: "Stage Manager"
       name: "Paul Leaf"
       person_id: "87777"
   orchestra: []
@@ -473,11 +668,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -501,7 +694,7 @@ sources:
 
 # The Body Beautiful
 
-*Original musical · opened 23 January 1958 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 23 January 1958 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -517,11 +710,12 @@ In fact, during one …
 | --- | --- |
 | Opened | 1958-01-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-03-15 |
 | Performances | 60 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -534,10 +728,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Albert | William Hickey |
 | Ann | Mindy Carson |
+| Announcer; Man; Singer | Jack DeLon |
 | Artie | Jeff Roberts |
 | Ben | Joe Ross |
+| Ben; Singer | Joe Ross |
 | Bob | Steve Forrest |
 | Boxer | Bill Richards |
+| Boxer; Dancer; Referee | Bill Richards |
+| Campbell | Mark Allen |
 | Campbell | "I" Mark Allen |
 | Dancer | Stan Papich |
 | Dancer | Stanley Papich |
@@ -555,15 +753,22 @@ No pre-Broadway engagement recorded.
 | Dancer | Patti Karr |
 | Dancer | Ralph McWilliams |
 | Dancer | Shellie Farrell |
+| Dancer; Reporter | Stan Papich |
+| Dancer; Reporter | Harry Lee Rogers |
+| Dancer; Reporter | Mitchell Nutick |
+| Dancer; Trainer | Albert Popwell |
 | Danny | Tommy Halloran |
 | Dave | Jack Warden |
 | Dominic | Edward Becker |
+| Dominic; Singer | Edward Becker |
 | Eddie | Thomas Raskin |
 | Eddie | Tom Raskin |
+| Eddie; Singer | Thomas Raskin |
 | Florence | Jane Romano |
 | Frank | Richard Chitos |
 | George | Armand Bonay |
 | Gloria | Mara Lynn |
+| Handler; Man; Singer | Knute Sullivan |
 | Harry | Lonnie Sattin |
 | Jane | Helen Silver |
 | Josh | Alan Weeks |
@@ -574,7 +779,9 @@ No pre-Broadway engagement recorded.
 | Pete | Richard DeBella |
 | Phil | Edmund Gaynes |
 | Reporter | Mace Barren |
+| Reporter; Singer | Mace Barrett |
 | Richie | Bob Wiensko |
+| Richie; Boxer; Singer | Robert Weinsko |
 | Singer | Bette Graham |
 | Singer | Broc Peters |
 | Singer | Brock Peters |
@@ -592,30 +799,56 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ann | Dorothy Aull | Understudy/Swing |
+| Bob | Mace Barrett | Understudy/Swing |
+| Campbell | Knute Sullivan | Understudy/Swing |
+| Dave | Henry Beckman | Understudy/Swing |
+| Florence | Bette Graham | Understudy/Swing |
+| Frank | Armand Bonay | Understudy/Swing |
+| Gloria | Patti Karr | Understudy/Swing |
+| Harry | Brock Peters | Understudy/Swing |
+| Jane | Buzz Halliday | Understudy/Swing |
+| Marge | Mary Louise | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Milton Greene |
+| Orchestration | Ted Royal |
+| Vocal Arrangements | Milton Greene |
 | dance music arranger | Genevieve Pitot |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Herbert Ross |
+| Director | George Schaefer |
 | choreographer | "ii" Herbert Ross |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Walter Fried |
+| Press Representative | Frank Goodman |
+| Producer | Albert Selden, Richard Kollmar |
 | press representative | Frank Goodman |
 | producer | Albert Selden |
 
@@ -623,6 +856,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ellis |
+| Stage Manager | Paul Leaf |
 | production stage manager | Michael Ellis |
 | stage manager | Paul Leaf |
 
@@ -634,6 +869,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Joseph Stein, Will Glickman |
+| Dance Arrangements | Genevieve Pitot |
+| Lyrics | Sheldon Harnick |
+| Music | Jerry Bock |
 | settings/lighting | Jean Eckart |
 
 ## Box Office
@@ -655,7 +894,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -663,7 +901,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

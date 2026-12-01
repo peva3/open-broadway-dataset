@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1976-09-27"
-  closing: null
+  closing: "1976-10-02"
 counts:
   previews: null
   performances: 8
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1976-09-27"
-      end: null
+      end: "1976-10-02"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Solo Singer; The Shoemaker"
+      performer: "Sean Ahern"
+      person_id: "99110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solo Singer; The Gardener"
+      performer: "Liam Heaslip"
+      person_id: "67108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solo Singer; The Merrymaker"
+      performer: "Sean O'Mahony"
+      person_id: "99163"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -186,12 +207,34 @@ people:
       role: "choreographer"
       name: "Patricia Hanafin"
       person_id: "87002"
+    - department: "direction"
+      role: "Director"
+      name: "Pat Ahern"
+      person_id: "86761"
+    - department: "direction"
+      role: "Siamsa Artistic Director"
+      name: "Pat Ahern"
+      person_id: "86761"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patricia Hanafin"
+      person_id: "87002"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Bernard Brannigan"
+      person_id: "9569"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Brannigan-Eisler Performing Arts International"
+      person_id: "pbp-branniganeislerperformingartsinternational"
   crew:
     - role: "stage manager"
+      name: "Jimmy McDonnell"
+      person_id: "55681"
+    - role: "Stage Manager"
       name: "Jimmy McDonnell"
       person_id: "55681"
   orchestra: []
@@ -229,7 +272,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -250,7 +292,7 @@ sources:
 
 # Siamsa
 
-*Original production · opened 27 September 1976 at the Palace Theatre (Broadway), New York*
+*Original production · opened 27 September 1976 at the Palace Theatre, New York*
 
 ## Run
 
@@ -258,12 +300,13 @@ sources:
 | --- | --- |
 | Opened | 1976-09-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1976-10-02 |
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Palace Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -292,6 +335,9 @@ No pre-Broadway engagement recorded.
 | Solo Singer | Liam Heaslip |
 | Solo Singer | Mary Deady |
 | Solo Singer | Sean Ahern |
+| Solo Singer; The Gardener | Liam Heaslip |
+| Solo Singer; The Merrymaker | Sean O'Mahony |
+| Solo Singer; The Shoemaker | Sean Ahern |
 | The Merrymaker | Sean O'Mahony |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -299,6 +345,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -308,6 +358,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Patricia Hanafin |
+| Director | Pat Ahern |
+| Siamsa Artistic Director | Pat Ahern |
+| Technical Director | Bernard Brannigan |
 | choreographer | Patricia Hanafin |
 | director | Pat Ahern |
 | technical director | Bernard Brannigan |
@@ -320,6 +374,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Ronald Pine |
+| Company Manager | Martin Whelan |
+| Press Representative | Langan Communications |
+| Producer | Brannigan-Eisler Performing Arts International |
 | advertising | Ronald Pine |
 | company manager | Martin Whelan |
 | press representative | Langan Communications |
@@ -329,6 +387,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Jimmy McDonnell |
 | stage manager | Jimmy McDonnell |
 
 ## Orchestra
@@ -339,6 +398,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Design Consultant | Lona Moran |
+| Devised by | Pat Ahern |
+| Musician | Audrey O'Carroll, Gerard Buckley, Nicholas McAuliffe, Pat Kennington, Pierce Heaslip, Timmy O'Shea |
 | musician | Timmy O'Shea |
 | production assistant | Betsy Ross |
 | theatre owner / operator | The Nederlander Organization |
@@ -361,7 +423,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

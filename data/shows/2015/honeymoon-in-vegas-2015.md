@@ -14,7 +14,7 @@ dates:
   closing: "2015-04-05"
 counts:
   previews: null
-  performances: 0
+  performances: 93
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -191,7 +191,178 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Betsy Nolan; Donna Korman"
+      performer: "Brynn O'Malley"
+      person_id: "13341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy Rocky; Roy Bacon"
+      performer: "David Josefsberg"
+      person_id: "21896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Manager; Flying Elvis; Ensemble"
+      performer: "Matt Allen"
+      person_id: "76544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ticket Agent; Ensemble"
+      performer: "Tracee Beazer"
+      person_id: "106041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flying Elvis; Ensemble"
+      performer: "Grady McLeod Bowman"
+      person_id: "41753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy's Showgirl; Rose; Ensemble"
+      performer: "Leslie Donna Flesner"
+      person_id: "66677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanne Klein; Ticket Agent; Voiceover Announcements; Ensemble"
+      performer: "Gaelen Gilliland"
+      person_id: "37490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flying Elvis; Ensemble"
+      performer: "Albert Guerzon"
+      person_id: "2094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chan Elvis Park; Raymond; Flying Elvis; Ensemble"
+      performer: "Raymond J Lee"
+      person_id: "91731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dougie Cataracts; Ticket Agent; Teihutu; Voiceover Announcements; Ensemble"
+      performer: "George Merrick"
+      person_id: "39129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex; Ensemble"
+      performer: "Zachary Prince"
+      person_id: "112480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mahi; Ensemble"
+      performer: "Catherine Ricafort"
+      person_id: "15446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy's Showgirl; Ensemble"
+      performer: "Erica Sweany"
+      person_id: "31311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flying Elvis; Ensemble"
+      performer: "Cary Tedder"
+      person_id: "15211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cranberry Waitress; Sapphire de la Tour; Flying Elvis; Ensemble"
+      performer: "Katie Webber"
+      person_id: "62777"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Barry Busby"
+      person_id: "8515"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Betsy Nolan"
+      performer: "Jessica Naimy"
+      person_id: "55187"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Betsy Nolan"
+      performer: "Jonalyn Saxer"
+      person_id: "59085"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Brendon Stimson"
+      person_id: "12746"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Korman"
+      performer: "Sean Allan Krill"
+      person_id: "99112"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Korman; Buddy Rocky; Roy Bacon"
+      performer: "George Merrick"
+      person_id: "39129"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack Singer"
+      performer: "Zachary Prince"
+      person_id: "112480"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack Singer"
+      performer: "Cary Tedder"
+      person_id: "15211"
+      covers: null
+      start: null
+      end: null
+    - character: "Bea Singer"
+      performer: "Gaelen Gilliland"
+      person_id: "37490"
+      covers: null
+      start: null
+      end: null
+    - character: "Bea Singer"
+      performer: "Katie Webber"
+      person_id: "62777"
+      covers: null
+      start: null
+      end: null
+    - character: "Buddy Rocky; Roy Bacon; Johnny Sandwich"
+      performer: "Matt Allen"
+      person_id: "76544"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -211,6 +382,38 @@ people:
       role: "music director"
       name: "Tom Murray"
       person_id: "105529"
+    - department: "music"
+      role: "Music Director"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Conductor"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "James Sampliner"
+      person_id: "52125"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Charlie Rosen"
+      person_id: "17233"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "James Sampliner"
+      person_id: "52125"
     - department: "direction"
       role: "choreographer"
       name: "Denis Jones"
@@ -227,6 +430,26 @@ people:
       role: "producer (managing director, paper mill playhouse)"
       name: "Todd Schmidt"
       person_id: "105251"
+    - department: "direction"
+      role: "Director"
+      name: "Gary Griffin"
+      person_id: "37706"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Denis Jones"
+      person_id: "22941"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jen Bender"
+      person_id: "54391"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Kim Craven"
+      person_id: "63785"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Barry Busby"
+      person_id: "8515"
     - department: "design"
       role: "scenic design"
       name: "Anna Louizos"
@@ -247,6 +470,62 @@ people:
       role: "lighting design"
       name: "Howell Binkley"
       person_id: "47577"
+    - department: "design"
+      role: "Scenic & Projection Design"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brian C. Hemesath"
+      person_id: "pbp-brianchemesath"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jeremy W Foil"
+      person_id: "54761"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Associate Hair/Wig Designer"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sam Brooks"
+      person_id: "pbp-sambrooks"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Nick Flinn"
+      person_id: "pbp-nickflinn"
   producers:
     - role: "associate producer"
       name: "David Goldyn"
@@ -257,12 +536,129 @@ people:
     - role: "producer (in association with)"
       name: "Rick Steiner"
       person_id: "93364"
+    - role: "Producer"
+      name: "Dena Hammerstein"
+      person_id: "pbp-denahammerstein"
+    - role: "Producer"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Producer"
+      name: "Rich Entertainment Group"
+      person_id: "92437"
+    - role: "Producer"
+      name: "Dan Farah"
+      person_id: "pbp-danfarah"
+    - role: "Producer"
+      name: "Metro Card"
+      person_id: "pbp-metrocard"
+    - role: "Producer"
+      name: "King's Leaves"
+      person_id: "pbp-kingsleaves"
+    - role: "Producer"
+      name: "Dan Frishwasser"
+      person_id: "pbp-danfrishwasser"
+    - role: "Producer"
+      name: "Leslie Greif/Thom Beers"
+      person_id: "pbp-lesliegreifthombeers"
+    - role: "Producer"
+      name: "Susan Dietz &amp; Lenny Beer"
+      person_id: "pbp-susandietzamplennybeer"
+    - role: "Producer"
+      name: "Howard Hoffman/Anna Czekaj"
+      person_id: "pbp-howardhoffmanannaczekaj"
+    - role: "Producer"
+      name: "Important Musicals"
+      person_id: "pbp-importantmusicals"
+    - role: "Producer"
+      name: "Sharon Karmazin"
+      person_id: "99530"
+    - role: "Producer"
+      name: "LG Scott"
+      person_id: "64424"
+    - role: "Producer"
+      name: "Martin Markinson"
+      person_id: "pbp-martinmarkinson"
+    - role: "Associate Producer"
+      name: "David Goldyn"
+      person_id: "21779"
   crew:
     - role: "props supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
-  orchestra: []
-  replacements: []
+    - role: "Props"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
+    - role: "Production Stage Manager"
+      name: "Matt DiCarlo"
+      person_id: "pbp-mattdicarlo"
+    - role: "Stage Manager"
+      name: "Rachel Bauder"
+      person_id: "pbp-rachelbauder"
+    - role: "Assistant Stage Manager"
+      name: "Andrea Cibelli"
+      person_id: "pbp-andreacibelli"
+  orchestra:
+    - instrument: "Piano"
+      performer: "James Sampliner"
+      person_id: "52125"
+      chair: null
+    - instrument: "Violin (Concertmaster)"
+      performer: "Todd Reynolds"
+      person_id: "105248"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Monica K. Davis"
+      person_id: "pbp-monicakdavis"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Giuseppe Fusco"
+      person_id: "pbp-giuseppefusco"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Marc Phaneuf"
+      person_id: "72038"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jay Brandford"
+      person_id: "pbp-jaybrandford"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jami Dauber"
+      person_id: "pbp-jamidauber"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Clint Sharman"
+      person_id: "19147"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Shelagh Abate"
+      person_id: "pbp-shelaghabate"
+      chair: null
+    - instrument: "Guitar/Ukulele"
+      performer: "Gary Sieger"
+      person_id: "37766"
+      chair: null
+    - instrument: "Bass"
+      performer: "Robert Renino"
+      person_id: "94725"
+      chair: null
+    - instrument: "Drums"
+      performer: "Jamie Eblen"
+      person_id: "pbp-jamieeblen"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "George Merrick"
+      person_id: "39129"
+      character: "Tiffany's Salesman"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-11-23"
@@ -391,11 +787,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -431,8 +825,9 @@ Honeymoon in Vegas is a musical with a book by Andrew Bergman and music and lyri
 | --- | --- |
 | Opened | 2015-01-15 |
 | Previewed from | 2014-11-18 |
+| Previews | unknown |
 | Closed | 2015-04-05 |
-| Performances | unknown |
+| Performances | 93 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Nederlander Theatre, New York |
@@ -446,9 +841,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alex; Ensemble | Zachary Prince |
 | Bea Singer | Nancy Opel |
 | Betsy Nolan | Brynn O'Malley |
+| Betsy Nolan; Donna Korman | Brynn O'Malley |
 | Buddy Rocky | David Josefsberg |
+| Buddy Rocky; Roy Bacon | David Josefsberg |
+| Buddy's Showgirl; Ensemble | Erica Sweany |
+| Buddy's Showgirl; Rose; Ensemble | Leslie Donna Flesner |
+| Chan Elvis Park; Raymond; Flying Elvis; Ensemble | Raymond J Lee |
+| Cranberry Waitress; Sapphire de la Tour; Flying Elvis; Ensemble | Katie Webber |
+| Dougie Cataracts; Ticket Agent; Teihutu; Voiceover Announcements; Ensemble | George Merrick |
 | Ensemble | Tracee Beazer |
 | Ensemble | Zachary Prince |
 | Ensemble | Cary Tedder |
@@ -463,23 +866,53 @@ No pre-Broadway engagement recorded.
 | Ensemble | Leslie Donna Flesner |
 | Ensemble | Matt Allen |
 | Ensemble | Raymond J Lee |
+| Flying Elvis; Ensemble | Cary Tedder |
+| Flying Elvis; Ensemble | Albert Guerzon |
+| Flying Elvis; Ensemble | Grady McLeod Bowman |
+| Hotel Manager; Flying Elvis; Ensemble | Matt Allen |
 | Jack Singer | Rob McClure |
+| Joanne Klein; Ticket Agent; Voiceover Announcements; Ensemble | Gaelen Gilliland |
 | Johnny Sandwich | Matthew Saldivar |
+| Mahi; Ensemble | Catherine Ricafort |
 | Performer | Brendon Stimson |
 | Performer | Barry Busby |
 | Perforner | Jonalyn Saxer |
+| Ticket Agent; Ensemble | Tracee Beazer |
 | Tommy Korman | Tony Danza |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bea Singer | Gaelen Gilliland | Understudy/Swing |
+| Bea Singer | Katie Webber | Understudy/Swing |
+| Buddy Rocky; Roy Bacon; Johnny Sandwich | Matt Allen | Understudy/Swing |
+| Jack Singer | Zachary Prince | Understudy/Swing |
+| Jack Singer | Cary Tedder | Understudy/Swing |
+| Swing | Brendon Stimson | Understudy/Swing |
+| Swing | Barry Busby | Understudy/Swing |
+| Swing; Betsy Nolan | Jessica Naimy | Understudy/Swing |
+| Swing; Betsy Nolan | Jonalyn Saxer | Understudy/Swing |
+| Tommy Korman | Sean Allan Krill | Understudy/Swing |
+| Tommy Korman; Buddy Rocky; Roy Bacon | George Merrick | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Tiffany's Salesman | George Merrick | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | James Sampliner |
+| Associate Conductor | James Sampliner |
+| Conductor | Tom Murray |
+| Music Director | Tom Murray |
+| Orchestrations | Charlie Rosen, Don Sebesky, Jason Robert Brown, Larry Blank |
 | additional orchestrations | Charlie Rosen |
 | composer | Jason Robert Brown |
 | music director | Tom Murray |
@@ -489,6 +922,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Barry Busby |
+| Associate Choreographer | Kim Craven |
+| Associate Director | Jen Bender |
+| Choreographer | Denis Jones |
+| Director | Gary Griffin |
 | choreographer | Denis Jones |
 | director | Gary Griffin |
 | producer (managing director, paper mill playhouse) | Todd Schmidt |
@@ -498,6 +936,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | China Lee, Sam Brooks |
+| Assistant Lighting Designer | Nick Flinn |
+| Assistant Scenic Designer | Todd Potter |
+| Associate Hair/Wig Designer | Liz Printz |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Designer | Jeremy W Foil |
+| Associate Sound Designer | Will Pickens |
+| Costume Design | Brian C. Hemesath |
+| Hair and Wig Design | Charles G LaPointe |
+| Lighting Design | Howell Binkley |
+| Scenic & Projection Design | Anna Louizos |
+| Sound Design | Drew Levy, Scott Lehrer |
 | costume design | Brian Hemesath |
 | hair and wig design | Charles G LaPointe |
 | lighting design | Howell Binkley |
@@ -508,6 +958,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Advertising/Marketing | SpotCo |
+| Associate Producer | David Goldyn |
+| Casting | Justin Huff, Telsey + Company |
+| Company Manager | Chris Aniello |
+| General Manager | Roy Gabay Productions |
+| General Press Representative | Aperture Public Relations, DKC/O&amp;M |
+| Interactive Marketing | Damian Bazadona, Eric Bornemann, Katryn Geane, Serino Coyne, Situation Interactive |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass, Matthew Troillett, Rick Miramontez, Ryan Ratelle |
+| Producer | Dan Farah, Dan Frishwasser, Dena Hammerstein, Howard Hoffman/Anna Czekaj, Important Musicals, King's Leaves, LG Scott, Leslie Greif/Thom Beers, Martin Markinson, Metro Card, Rich Entertainment Group, Roy Gabay, Sharon Karmazin, Susan Dietz &amp; Lenny Beer |
 | associate producer | David Goldyn |
 | general manager | Roy Gabay Productions |
 | producer | LG Scott |
@@ -517,16 +977,47 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andrea Cibelli |
+| Production Stage Manager | Matt DiCarlo |
+| Props | Kathy FabianPropstar |
+| Stage Manager | Rachel Bauder |
 | props supervisor | Kathy FabianPropstar |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Robert Renino |
+| Drums | Jamie Eblen |
+| French Horn | Shelagh Abate |
+| Guitar/Ukulele | Gary Sieger |
+| Piano | James Sampliner |
+| Reeds | Giuseppe Fusco, Jay Brandford, Marc Phaneuf |
+| Trombone | Clint Sharman |
+| Trumpet | Jami Dauber, Tony Kadleck |
+| Violin | Katherine Livolsi-Landau |
+| Violin (Concertmaster) | Todd Reynolds |
+| Violin/Viola | Monica K. Davis |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Associate Music Coordinator | Michael Aarons |
+| Associate Prop Supervisor | John Estep, Michael Billings |
+| Based on the Motion Picture | Castle Rock Entertainment |
+| Book | Andrew Bergman |
+| Dance Captain | Barry Busby |
+| Flight Effects | Flying by Foy |
+| Lyrics | Jason Robert Brown |
+| Music | Jason Robert Brown |
+| Music Coordinator | Michael Keller |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
+| Produced in Association with | Ken Greiner/Ruth Hendel, Krauss Freitag/Boyle Koenigsberg, Pam Pariseau, Paper Mill Playhouse, Rick Steiner/Bell-Staton Group |
+| Production Management | Aurora Productions |
+| Production Photography | Joan Marcus |
+| Vocal and Dance Arrangements | Jason Robert Brown |
+| World premiere production presented in October 2013 by | Paper Mill Playhouse |
 | book | Andrew Bergman |
 | bookwriter | Andrew Bergman |
 | music and lyrics | Jason Robert Brown |
@@ -564,13 +1055,10 @@ The travelers arrive in Hawaii ("Hawaii/Waiting for You"). Jack is approached by
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-11-04"
-  closing: null
+  closing: "1936-11-30"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1936-11-04"
-      end: null
+      end: "1936-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -94,14 +94,32 @@ people:
       role: "director (staging)"
       name: "Milton Shubert"
       person_id: "80139"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Bach"
+      person_id: "92018"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Shubert"
+      person_id: "80139"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -137,7 +155,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -176,12 +193,13 @@ Green Waters is a 1936 play by the British author Max Catto. It ran for 80 perfo
 | --- | --- |
 | Opened | 1936-11-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-11-30 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -206,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,18 +236,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Shubert, Reginald Bach |
 | director (staging) | Milton Shubert |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -240,6 +265,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Max Catto |
 | playwright | Max Catto |
 
 ## Box Office
@@ -260,7 +286,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

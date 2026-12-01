@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-18"
-  closing: null
+  closing: "1927-03-01"
 counts:
   previews: null
   performances: 63
@@ -22,7 +22,7 @@ venues:
     - name: "Princess Theatre"
       city: "New York"
       start: "1927-01-18"
-      end: null
+      end: "1927-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -87,8 +87,15 @@ people:
       role: "director"
       name: "William Francis Dugan"
       person_id: "110628"
+    - department: "direction"
+      role: "Director"
+      name: "William Francis Dugan"
+      person_id: "110628"
   producers:
     - role: "producer"
+      name: "Times Square Productions"
+      person_id: "105017"
+    - role: "Producer"
       name: "Times Square Productions"
       person_id: "105017"
   crew: []
@@ -127,7 +134,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -157,12 +163,13 @@ sources:
 | --- | --- |
 | Opened | 1927-01-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-03-01 |
 | Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Princess Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -186,6 +193,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -194,6 +205,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Francis Dugan |
 | director | William Francis Dugan |
 
 ## Design
@@ -204,6 +216,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Times Square Productions |
 | producer | Times Square Productions |
 
 ## Stage Crew
@@ -218,6 +231,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Francis Dugan |
 | playwright | William Francis Dugan |
 
 ## Box Office
@@ -238,7 +252,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

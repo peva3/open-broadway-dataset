@@ -114,6 +114,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Angela Adamides (The Play); Tina (The Opera)"
+      performer: "Angela Adamides"
+      person_id: "4935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hughie (The Opera); Paul Carter (The Play)"
+      performer: "Paul Carter"
+      person_id: "87502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Catal (The Play); Gay (The Opera)"
+      performer: "Frank Catal"
+      person_id: "35290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman Del Mar (The Play)"
+      performer: "Norman Del Mar"
+      person_id: "85392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arlyne Frank (The Play); Rowan (The Opera)"
+      performer: "Arlyne Frank"
+      person_id: "6626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Baggott (The Opera); Rosalind Nadell (The Play)"
+      performer: "Rosalind Nadell"
+      person_id: "95984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claire Richard (The Play); Sophie (The Opera)"
+      performer: "Claire Richard"
+      person_id: "18406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny (The Opera); Mario Santamaria (The Play)"
+      performer: "Mario Santamaria"
+      person_id: "73937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred (The Opera); Clem (The Opera); Rawn Spearman (The Play)"
+      performer: "Rawn Spearman"
+      person_id: "91458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jo Sullivan (The Play); Juliet (The Opera)"
+      performer: "Jo Sullivan"
+      person_id: "55782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Bob (The Opera); Randolph Symonette (The Play); Tom (The Opera)"
+      performer: "Randolph Symonette"
+      person_id: "91341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawrence Young (The Play); Sammy (The Opera)"
+      performer: "Lawerence Young"
+      person_id: "65241"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -130,8 +214,20 @@ people:
       role: "conductor"
       name: "Norman Del Mar"
       person_id: "85392"
+    - department: "music"
+      role: "Musical Director"
+      name: "Norman Del Mar"
+      person_id: "85392"
+    - department: "music"
+      role: "Conductor"
+      name: "Norman Del Mar"
+      person_id: "85392"
     - department: "direction"
       role: "director"
+      name: "Marc Blitzstein"
+      person_id: "71981"
+    - department: "direction"
+      role: "Director"
       name: "Marc Blitzstein"
       person_id: "71981"
     - department: "design"
@@ -142,14 +238,38 @@ people:
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "Producer"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Producer"
+      name: "Show-of-the-Month Club"
+      person_id: "pbp-showofthemonthclub"
+    - role: "Producer"
+      name: "Herbert L. Berger"
+      person_id: "pbp-herbertlberger"
   crew:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
   orchestra: []
   replacements: []
 box_office:
@@ -213,6 +333,7 @@ sources:
 | --- | --- |
 | Opened | 1950-12-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-12-16 |
 | Performances | 5 |
 | Intermissions | 1 |
@@ -228,15 +349,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alfred (The Opera); Clem (The Opera); Rawn Spearman (The Play) | Rawn Spearman |
 | Angela Adamides | Angela Adamides |
+| Angela Adamides (The Play); Tina (The Opera) | Angela Adamides |
 | Arlyne Frank | Arlyne Frank |
+| Arlyne Frank (The Play); Rowan (The Opera) | Arlyne Frank |
+| Big Bob (The Opera); Randolph Symonette (The Play); Tom (The Opera) | Randolph Symonette |
+| Claire Richard (The Play); Sophie (The Opera) | Claire Richard |
 | Clem | Rawn Spearman |
 | Frank Catal | Frank Catal |
+| Frank Catal (The Play); Gay (The Opera) | Frank Catal |
+| Hughie (The Opera); Paul Carter (The Play) | Paul Carter |
 | Jo Sullivan | Jo Sullivan |
+| Jo Sullivan (The Play); Juliet (The Opera) | Jo Sullivan |
 | Johnny | Mario Santamaria |
+| Johnny (The Opera); Mario Santamaria (The Play) | Mario Santamaria |
 | Lawrence Young | Lawerence Young |
+| Lawrence Young (The Play); Sammy (The Opera) | Lawerence Young |
 | Mrs. Baggott | Rosalind Nadell |
+| Mrs. Baggott (The Opera); Rosalind Nadell (The Play) | Rosalind Nadell |
 | Norman Del Mar | Norman Del Mar |
+| Norman Del Mar (The Play) | Norman Del Mar |
 | Paul Carter | Paul Carter |
 | Sophie | Claire Richard |
 | Tom | Randolph Symonette |
@@ -247,10 +380,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Norman Del Mar |
+| Musical Director | Norman Del Mar |
 | composer | Benjamin Britten |
 | conductor | Norman Del Mar |
 | lyricist | Eric Crozier |
@@ -259,12 +398,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marc Blitzstein |
 | director | Marc Blitzstein |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Aline Bernstein |
 | lighting designer | Ralph Alswang |
 
@@ -272,12 +415,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Herbert L. Berger, Peter Lawrence, Show-of-the-Month Club |
 | producer | Peter Lawrence |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
 | production stage manager | Mortimer Halpern |
 
 ## Orchestra
@@ -286,7 +431,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Eric Crozier |
+| Music | Benjamin Britten |
+| Writer | Eric Crozier |
 
 ## Box Office
 

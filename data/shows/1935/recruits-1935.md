@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-04-18"
-  closing: null
+  closing: "1935-08-01"
 counts:
   previews: null
   performances: 132
@@ -22,7 +22,7 @@ venues:
     - name: "Artef Theatre"
       city: "New York"
       start: "1935-04-18"
-      end: null
+      end: "1935-08-01"
       note: null
   pre_broadway:
     flagged: false
@@ -296,6 +296,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Second Dayon; Second Invalid"
+      performer: "N Gwirtzman"
+      person_id: "83252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Peasant"
+      performer: "D. Holz"
+      person_id: "pbp-dholz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lackey; Agofonovitch"
+      performer: "M Kirsch"
+      person_id: "70701"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -312,14 +333,29 @@ people:
       role: "choreographer"
       name: "Lily Mailman"
       person_id: "67660"
+    - department: "direction"
+      role: "Staging"
+      name: "Benno Schneider"
+      person_id: "9491"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lily Mailman"
+      person_id: "67660"
     - department: "design"
       role: "scenic designer"
+      name: "M Solotaroff"
+      person_id: "70822"
+    - department: "design"
+      role: "Scenic Design"
       name: "M Solotaroff"
       person_id: "70822"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Jewish Workers' Art Theatre"
+      person_id: "pbp-jewishworkersarttheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -356,7 +392,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -386,12 +421,13 @@ sources:
 | --- | --- |
 | Opened | 1935-04-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-08-01 |
 | Performances | 132 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Artef Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -402,6 +438,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Drummer | J Gostinsky |
+| A Lackey; Agofonovitch | M Kirsch |
 | Aaron Kluger | S Eisikoff |
 | Agofonovitch | M Kirsch |
 | Bahelfer | Ch Brisman |
@@ -425,12 +462,14 @@ No pre-Broadway engagement recorded.
 | Nachman | S Levin |
 | Nachmen's Mother | T Todrina |
 | Old Peasant | D Holtz |
+| Old Peasant | D. Holz |
 | Perele | F Biro |
 | Pinches der Roiter | S Anisfeld |
 | Reb-Motele Chernobiler | S Nagoshiner |
 | Rochele | L Eisenberg |
 | Rochele | B Lelchuk |
 | Schloime Psayoches | O Schreiber |
+| Second Dayon; Second Invalid | N Gwirtzman |
 | Second Haidamack | D Farber |
 | Second Invalid | N Gwirtzman |
 | Second Tailor Apprentice | J Shrogin |
@@ -446,6 +485,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -456,6 +499,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Lily Mailman |
+| Staging | Benno Schneider |
 | choreographer | Lily Mailman |
 | director (staging) | Benno Schneider |
 
@@ -463,12 +508,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | M Solotaroff |
 | scenic designer | M Solotaroff |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jewish Workers' Art Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -483,6 +530,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Ben Yomen |
+| Writer | L Resnick |
 | playwright | L Resnick |
 
 ## Box Office
@@ -503,7 +552,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

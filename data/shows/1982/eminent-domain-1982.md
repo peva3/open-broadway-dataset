@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-03-19"
   opening: "1982-03-28"
   closing: "1982-05-23"
 counts:
-  previews: null
+  previews: 11
   performances: 57
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1982-03-28"
       end: "1982-05-23"
@@ -65,7 +65,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Holmes Bradford; James Ramsey"
+      performer: "Thomas Carlin"
+      person_id: "104386"
+      covers: null
+      start: null
+      end: null
+    - character: "Katie Bradford"
+      performer: "Nancy Franklin"
+      person_id: "83484"
+      covers: null
+      start: null
+      end: null
+    - character: "Stoddard Oates; Victor Salt"
+      performer: "Tom Everett"
+      person_id: "105378"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -77,6 +95,22 @@ people:
       role: "director"
       name: "Paul Austin"
       person_id: "87437"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Austin"
+      person_id: "87437"
+    - department: "direction"
+      role: "Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "Jennifer Von+Mayrhauser"
@@ -89,12 +123,30 @@ people:
       role: "scenic designer"
       name: "\"ii\" Michael Miller"
       person_id: "78987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "R Michael Miller"
+      person_id: "90719"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lowell Achziger"
+      person_id: "69689"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
   orchestra: []
@@ -128,12 +180,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -152,19 +201,20 @@ sources:
 
 # Eminent Domain
 
-*Original play · opened 28 March 1982 at the Circle in the Square (Broadway), New York*
+*Original play · opened 28 March 1982 at the Circle in the Square Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1982-03-28 |
-| Previewed from | — |
+| Previewed from | 1982-03-19 |
+| Previews | 11 |
 | Closed | 1982-05-23 |
 | Performances | 57 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -185,7 +235,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Holmes Bradford; James Ramsey | Thomas Carlin | Understudy/Swing |
+| Katie Bradford | Nancy Franklin | Understudy/Swing |
+| Stoddard Oates; Victor Salt | Tom Everett | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -195,6 +253,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Paul Austin |
+| Managing Director | Paul Libin |
+| Public Relations Director | Merle Debuskey |
 | director | Paul Austin |
 | public relations director | Merle Debuskey |
 
@@ -202,6 +264,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Lowell Achziger |
+| Scenic Design | R Michael Miller |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Lowell Achziger |
 | scenic designer | "ii" Michael Miller |
@@ -210,6 +275,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
 | advertising | Ash  LeDonne |
 | casting | Lynn Kressel |
 | company manager | William Conn |
@@ -220,6 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
 | production stage manager | Michael Ritchie |
 
 ## Orchestra
@@ -230,6 +301,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Previously Produced at | McCarter Theatre, The Eugene O'Neill Memorial Theatre Center |
+| Production Coordinator | Lee Blattau |
+| Writer | Percy Granger |
 | playwright | Percy Granger |
 | production coordinator | Lee Blattau |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -252,8 +326,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -261,7 +333,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

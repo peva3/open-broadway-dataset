@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-06-18"
   opening: "1982-06-23"
   closing: "1982-06-23"
 counts:
-  previews: null
+  previews: 6
   performances: 1
   intermissions: 1
 runtime_minutes: null
@@ -105,8 +105,16 @@ people:
       role: "conductor"
       name: "Keith Thompson"
       person_id: "63029"
+    - department: "music"
+      role: "Conductor"
+      name: "Keith Thompson"
+      person_id: "63029"
     - department: "direction"
       role: "director"
+      name: "Rita Baker"
+      person_id: "93443"
+    - department: "direction"
+      role: "Director"
       name: "Rita Baker"
       person_id: "93443"
     - department: "design"
@@ -125,8 +133,27 @@ people:
       role: "assistant to the lighting designer"
       name: "Norman Coates"
       person_id: "85378"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Morris Taylor"
+      person_id: "81888"
+    - department: "design"
+      role: "Costume Design"
+      name: "James M Miller"
+      person_id: "51838"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael J Hotopp"
+      person_id: "78792"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul dePass"
+      person_id: "pbp-pauldepass"
   producers:
     - role: "producer"
+      name: "Up Front Prods"
+      person_id: "106443"
+    - role: "Producer"
       name: "Up Front Prods"
       person_id: "106443"
   crew:
@@ -136,7 +163,29 @@ people:
     - role: "production stage manager"
       name: "Gary Ware"
       person_id: "37782"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Gary Ware"
+      person_id: "37782"
+    - role: "Stage Manager"
+      name: "Arlene Grayson"
+      person_id: "6573"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Keith Thompson"
+      person_id: "63029"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jeff Myers"
+      person_id: "pbp-jeffmyers"
+      chair: null
+    - instrument: "Drums"
+      performer: "Howard Joines"
+      person_id: "47447"
+      chair: null
+    - instrument: "Piano and Synthesizer"
+      performer: "Philip Fortenberry"
+      person_id: "89715"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -171,9 +220,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -198,7 +245,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-06-23 |
-| Previewed from | — |
+| Previewed from | 1982-06-18 |
+| Previews | 6 |
 | Closed | 1982-06-23 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -230,10 +278,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Keith Thompson |
 | composer | Buddy Sheffield |
 | conductor | Keith Thompson |
 
@@ -241,12 +294,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rita Baker |
 | director | Rita Baker |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James M Miller |
+| Lighting Design | Michael J Hotopp, Paul dePass |
+| Scenic Design | Morris Taylor |
 | assistant to the lighting designer | Norman Coates |
 | costume designer | James M Miller |
 | lighting designer | Michael J Hotopp |
@@ -256,6 +313,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Assistant Company Manager | Kathryn Frawley |
+| Associate General Manager | Charlotte W Wilcox |
+| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
+| General Press Representative | Susan L Schulman |
+| Producer | Up Front Prods |
 | advertising | Jon Wilner |
 | assistant company manager | Kathryn Frawley |
 | associate general manager | Charlotte W Wilcox |
@@ -267,17 +330,31 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gary Ware |
+| Stage Manager | Arlene Grayson |
 | production stage manager | Gary Ware |
 | stage manager | Arlene Grayson |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Jeff Myers |
+| Drums | Howard Joines |
+| Keyboards | Keith Thompson |
+| Piano and Synthesizer | Philip Fortenberry |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Buddy Sheffield, David Sheffield |
+| Lyrics | Buddy Sheffield |
+| Music | Buddy Sheffield |
+| Musical Arrangements | Keith Thompson |
+| Musical Numbers Staged | Alton Geno |
+| Photographer | Martha Swope |
+| Technical Supervisor | Jeremiah J Harris |
 | bookwriter | David Sheffield |
 | production photographer | Martha Swope |
 | technical supervisor | Jeremiah Harris |
@@ -300,9 +377,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

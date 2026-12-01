@@ -13,7 +13,7 @@ dates:
   opening: "1950-02-01"
   closing: "1950-06-03"
 counts:
-  previews: null
+  previews: 4
   performances: 141
   intermissions: 0
 runtime_minutes: null
@@ -66,8 +66,16 @@ people:
       role: "composer (incidental music)"
       name: "Alex North"
       person_id: "2530"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Alex North"
+      person_id: "2530"
     - department: "direction"
       role: "director"
+      name: "Peter Glenville"
+      person_id: "89174"
+    - department: "direction"
+      role: "Director"
       name: "Peter Glenville"
       person_id: "89174"
     - department: "design"
@@ -78,8 +86,23 @@ people:
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
+      name: "Peter Cookson"
+      person_id: "89077"
+    - role: "Producer"
       name: "Peter Cookson"
       person_id: "89077"
   crew:
@@ -89,6 +112,12 @@ people:
     - role: "stage manager"
       name: "Stanley Gould"
       person_id: "100878"
+    - role: "Stage Manager"
+      name: "Stanley Gould"
+      person_id: "100878"
+    - role: "Assistant Stage Manager"
+      name: "Jeffrey Potter"
+      person_id: "54335"
   orchestra: []
   replacements: []
 box_office:
@@ -169,6 +198,7 @@ sources:
 | --- | --- |
 | Opened | 1950-02-01 |
 | Previewed from | — |
+| Previews | 4 |
 | Closed | 1950-06-03 |
 | Performances | 141 |
 | Intermissions | 0 |
@@ -195,22 +225,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Alex North |
 | composer (incidental music) | Alex North |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Glenville |
 | director | Peter Glenville |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 
@@ -218,6 +257,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Robert Rapport |
+| Press Representative | Harry Forwood |
+| Producer | Peter Cookson |
 | general manager | Robert Rapport |
 | press representative | Harry Forwood |
 | producer | Peter Cookson |
@@ -226,6 +268,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jeffrey Potter |
+| Stage Manager | Stanley Gould |
 | assistant stage manager | Jeffrey Potter |
 | stage manager | Stanley Gould |
 
@@ -237,6 +281,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Turn of the Screw" | Henry James |
+| Original Ballads | Alex North, William Archibald |
+| Writer | William Archibald |
 | assistant to mr. mielziner | John Harvey |
 | playwright | William Archibald |
 | theatre operator | Inc. Playhouse Enterprises |

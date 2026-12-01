@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-10-23"
   opening: "1993-11-23"
   closing: "1994-12-04"
 counts:
-  previews: null
+  previews: 26
   performances: 217
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,183 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Council of Principalities; Ethel Rosenberg; Hannah Pitt; Henry; Prelapsarianov; Rabbi Chemelwitz"
+      performer: "Kathleen Chalfant"
+      person_id: "62449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laurie Kennedy"
+      person_id: "65193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Council of Principalities; Joe Pitt"
+      performer: "David Marshall Grant"
+      person_id: "22041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jay Goede"
+      person_id: "53278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Council of Principalities; Harper Pitt"
+      performer: "Marcia Gay Harden"
+      person_id: "72148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Bruce"
+      person_id: "102045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Megan Gallagher"
+      person_id: "77959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cynthia Nixon"
+      person_id: "20224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tracy Sallows"
+      person_id: "106087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Council of Principalities; Roy Cohn"
+      performer: "Ron Leibman"
+      person_id: "95642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "F Murray Abraham"
+      person_id: "33241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Margulies"
+      person_id: "22036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Pine"
+      person_id: "64772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Council of Principalities; Louis Ironson; Sarah Ironson"
+      performer: "Joe Mantello"
+      person_id: "56401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dan Futterman"
+      person_id: "pbp-danfutterman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel; Emily; Mormon Mother"
+      performer: "Ellen McLaughlin"
+      person_id: "29976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cherry Jones"
+      person_id: "17485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel Jenkins"
+      person_id: "20959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belize; Council of Principalities; Mr. Lies"
+      performer: "Jeffrey Wright"
+      person_id: "54370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Carroll"
+      person_id: "63610"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Angel; Harper Pitt"
+      performer: "Susan Bruce"
+      person_id: "102045"
+      covers: null
+      start: null
+      end: null
+    - character: "Angel; Hannah Pitt"
+      performer: "Beth McDonald"
+      person_id: "10316"
+      covers: null
+      start: null
+      end: null
+    - character: "Roy Cohn"
+      performer: "Larry Pine"
+      person_id: "64772"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis Ironson; Roy Cohn"
+      performer: "Matthew Sussman"
+      person_id: "76782"
+      covers: null
+      start: null
+      end: null
+    - character: "Belize"
+      performer: "Darnell Williams"
+      person_id: "21306"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Pitt; Prior Walter"
+      performer: "Daniel Zelman"
+      person_id: "21101"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -138,6 +314,14 @@ people:
       person_id: "38480"
     - department: "direction"
       role: "fight director"
+      name: "J Allen Suddeth"
+      person_id: "49245"
+    - department: "direction"
+      role: "Director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Fight Director"
       name: "J Allen Suddeth"
       person_id: "49245"
     - department: "design"
@@ -168,6 +352,34 @@ people:
       role: "costume designer"
       name: "Toni Leslie James"
       person_id: "105802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jeffrey Frank"
+      person_id: "54294"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Jeffrey Frank"
+      person_id: "54294"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
   producers:
     - role: "executive producer"
       name: "Benjamin Mordecai"
@@ -181,6 +393,51 @@ people:
     - role: "associate producer"
       name: "Suki Sandler"
       person_id: "101969"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "Producer"
+      name: "Susan Quint Gallin"
+      person_id: "pbp-susanquintgallin"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "The RFBV Group"
+      person_id: "103889"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Associate Producer"
+      name: "Dennis Grimaldi"
+      person_id: "23037"
+    - role: "Associate Producer"
+      name: "Marilyn Hall"
+      person_id: "pbp-marilynhall"
+    - role: "Associate Producer"
+      name: "Ron Kastner"
+      person_id: "95636"
+    - role: "Associate Producer"
+      name: "126 Second Avenue Corporation"
+      person_id: "pbp-126secondavenuecorporation"
+    - role: "Associate Producer"
+      name: "Suki Sandler"
+      person_id: "101969"
+    - role: "Producer"
+      name: "Nicholas Paleologos"
+      person_id: "pbp-nicholaspaleologos"
+    - role: "Executive Producer"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
+    - role: "Executive Producer"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
   crew:
     - role: "production stage manager"
       name: "Mary K Klinger"
@@ -188,8 +445,31 @@ people:
     - role: "stage manager"
       name: "Maximo Torres"
       person_id: "77462"
+    - role: "Production Stage Manager"
+      name: "Mary K Klinger"
+      person_id: "75936"
+    - role: "Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Maximo Torres"
+      person_id: "77462"
+    - role: "Stage Manager"
+      name: "Eric S Osbun"
+      person_id: "31240"
+    - role: "Stage Manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lance Reddick"
+      person_id: "pbp-lancereddick"
+      character: "Belize"
+    - role: "Replacement Performer"
+      name: "Tracy Sallows"
+      person_id: "106087"
+      character: "Harper Pitt"
 box_office:
   source: null
   first_week: null
@@ -309,12 +589,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -342,7 +619,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1993-11-23 |
-| Previewed from | — |
+| Previewed from | 1993-10-23 |
+| Previews | 26 |
 | Closed | 1994-12-04 |
 | Performances | 217 |
 | Intermissions | 0 |
@@ -360,10 +638,17 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Angel | Susan Bruce |
 | Angel | Ellen McLaughlin |
+| Angel; Emily; Mormon Mother | Ellen McLaughlin |
 | Belize | Darnell Williams |
+| Belize; Council of Principalities; Mr. Lies | Jeffrey Wright |
 | Council of Principalities | Joe Mantello |
 | Council of Principalities | Kathleen Chalfant |
 | Council of Principalities | Marcia Gay Harden |
+| Council of Principalities; Ethel Rosenberg; Hannah Pitt; Henry; Prelapsarianov; Rabbi Chemelwitz | Kathleen Chalfant |
+| Council of Principalities; Harper Pitt | Marcia Gay Harden |
+| Council of Principalities; Joe Pitt | David Marshall Grant |
+| Council of Principalities; Louis Ironson; Sarah Ironson | Joe Mantello |
+| Council of Principalities; Roy Cohn | Ron Leibman |
 | Hannah Pitt | Beth McDonald |
 | Joe Pitt | Daniel Zelman |
 | Joe Pitt | David Marshall Grant |
@@ -372,12 +657,39 @@ No pre-Broadway engagement recorded.
 | Prior Walter | Stephen Spinella |
 | Roy Cohn | Larry Pine |
 | Roy Cohn | Ron Leibman |
+| Unnamed role | Susan Bruce |
+| Unnamed role | Tracy Sallows |
+| Unnamed role | Cherry Jones |
+| Unnamed role | Cynthia Nixon |
+| Unnamed role | Daniel Jenkins |
+| Unnamed role | David Margulies |
+| Unnamed role | F Murray Abraham |
+| Unnamed role | Jay Goede |
+| Unnamed role | Kevin Carroll |
+| Unnamed role | Larry Pine |
+| Unnamed role | Laurie Kennedy |
+| Unnamed role | Megan Gallagher |
+| Unnamed role | Dan Futterman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angel; Hannah Pitt | Beth McDonald | Understudy/Swing |
+| Angel; Harper Pitt | Susan Bruce | Understudy/Swing |
+| Belize | Darnell Williams | Understudy/Swing |
+| Joe Pitt; Prior Walter | Daniel Zelman | Understudy/Swing |
+| Louis Ironson; Roy Cohn | Matthew Sussman | Understudy/Swing |
+| Roy Cohn | Larry Pine | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Belize | Lance Reddick | Replacement Performer |
+| Harper Pitt | Tracy Sallows | Replacement Performer |
 
 ## Music
 
@@ -387,6 +699,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George C Wolfe |
+| Fight Director | J Allen Suddeth |
 | director | George C Wolfe |
 | fight director | J Allen Suddeth |
 
@@ -394,6 +708,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Thomas Peter Sarr |
+| Costume Design | Toni Leslie James |
+| Hair Design | Jeffrey Frank |
+| Lighting Design | Jules Fisher |
+| Make-Up Design | Jeffrey Frank |
+| Scenic Design | Robin Wagner |
+| Sound Design | Scott Lehrer |
 | assistant scenic designer | Thomas Peter Sarr |
 | costume designer | Toni Leslie James |
 | lighting designer | Jules Fisher |
@@ -406,6 +727,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | 126 Second Avenue Corporation, Dennis Grimaldi, Marilyn Hall, Ron Kastner, Suki Sandler |
+| Casting | Meg Simon, Stanley Soble |
+| Company Manager | Lisa M Poyer |
+| Executive Producer | Benjamin Mordecai, Robert Cole |
+| General Manager | Mordecai / Cole Productions |
+| Marketing Manager | Phillip K. Matthews |
+| Press Representative | Aperture Public Relations |
+| Producer | Center Theatre Group, Frederick Zollo, Jon B Platt, Jujamcyn Theaters, Margo Lion, Nicholas Paleologos, Susan Quint Gallin, The RFBV Group |
 | advertising | Inc. Serino Coyne |
 | associate producer | Suki Sandler |
 | casting | Stanley Soble |
@@ -420,6 +750,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mary K Klinger |
+| Stage Manager | Eric S Osbun, Maximo Torres, Michael J Passaro, Ruth E Rinklin |
 | production stage manager | Mary K Klinger |
 | stage manager | Maximo Torres |
 
@@ -431,6 +763,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Cat Puppet Design | Barbara Pollitt |
+| Original Music | Anthony Davis |
+| Produced in Association with | Herb Alpert, The Joseph Papp Public Theater / New York Shakespeare Festival |
+| Special Effects | Gregory Meeh |
+| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
+| Writer | Tony Kushner |
 | playwright | Tony Kushner |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -464,15 +802,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

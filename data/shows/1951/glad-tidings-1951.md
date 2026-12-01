@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1951-10-11"
       end: "1952-01-05"
@@ -101,6 +101,10 @@ people:
       role: "director"
       name: "Melvyn Douglas"
       person_id: "78186"
+    - department: "direction"
+      role: "Director"
+      name: "Melvyn Douglas"
+      person_id: "78186"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -109,12 +113,26 @@ people:
       role: "costume designer"
       name: "John Derro"
       person_id: "57264"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Derro"
+      person_id: "57264"
   producers:
     - role: "producer"
       name: "Harald Bromley"
       person_id: "43151"
+    - role: "Producer"
+      name: "Harald Bromley"
+      person_id: "43151"
   crew:
     - role: "production stage manager"
+      name: "John Holden"
+      person_id: "57738"
+    - role: "Production Stage Manager"
       name: "John Holden"
       person_id: "57738"
   orchestra: []
@@ -172,7 +190,7 @@ sources:
 
 # Glad Tidings
 
-*Original play · opened 11 October 1951 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 11 October 1951 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -180,11 +198,12 @@ sources:
 | --- | --- |
 | Opened | 1951-10-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-01-05 |
 | Performances | 100 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -211,6 +230,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -219,12 +242,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melvyn Douglas |
 | director | Melvyn Douglas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Derro |
+| Scenic Design | William and Jean Eckart |
 | costume designer | John Derro |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -232,12 +258,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Harald Bromley |
 | producer | Harald Bromley |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Holden |
 | production stage manager | John Holden |
 
 ## Orchestra
@@ -248,6 +276,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Mabley |
 | playwright | Edward Mabley |
 
 ## Box Office

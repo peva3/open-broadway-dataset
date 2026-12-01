@@ -13,7 +13,7 @@ dates:
   opening: "1982-01-28"
   closing: "1982-02-14"
 counts:
-  previews: null
+  previews: 19
   performances: 21
   intermissions: 0
 runtime_minutes: null
@@ -304,6 +304,7 @@ sources:
 | --- | --- |
 | Opened | 1982-01-28 |
 | Previewed from | — |
+| Previews | 19 |
 | Closed | 1982-02-14 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -349,6 +350,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

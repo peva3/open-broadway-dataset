@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-04-15"
   opening: "1987-04-23"
   closing: "1987-05-17"
 counts:
-  previews: null
+  previews: 11
   performances: 28
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Fanya Kekana"
+      person_id: "33472"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Michael Xulu"
+      person_id: "79306"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,8 +99,16 @@ people:
       role: "director"
       name: "Mbongeni Ngema"
       person_id: "77900"
+    - department: "direction"
+      role: "Director"
+      name: "Mbongeni Ngema"
+      person_id: "77900"
     - department: "design"
       role: "lighting designer"
+      name: "Wesley France"
+      person_id: "109745"
+    - department: "design"
+      role: "Lighting Design"
       name: "Wesley France"
       person_id: "109745"
   producers:
@@ -98,11 +118,32 @@ people:
     - role: "producer (in association with)"
       name: "Paul Simon"
       person_id: "87990"
+    - role: "Producer"
+      name: "Kenneth Waissman"
+      person_id: "63471"
+    - role: "Producer"
+      name: "Robert A Buckley"
+      person_id: "93662"
+    - role: "Producer"
+      name: "Jane Harmon"
+      person_id: "pbp-janeharmon"
+    - role: "Producer"
+      name: "Nina Keneally"
+      person_id: "pbp-ninakeneally"
+    - role: "Producer"
+      name: "Edward L Schuman"
+      person_id: "28056"
   crew:
     - role: "production stage manager"
       name: "Bruce Hoover"
       person_id: "13186"
     - role: "stage manager"
+      name: "Judith Binus"
+      person_id: "60673"
+    - role: "Production Stage Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "Stage Manager"
       name: "Judith Binus"
       person_id: "60673"
   orchestra: []
@@ -171,11 +212,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -205,7 +243,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1987-04-23 |
-| Previewed from | — |
+| Previewed from | 1987-04-15 |
+| Previews | 11 |
 | Closed | 1987-05-17 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -233,7 +272,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Fanya Kekana | Understudy/Swing |
+| Understudy | Michael Xulu | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -243,18 +289,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mbongeni Ngema |
 | director | Mbongeni Ngema |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Wesley France |
 | lighting designer | Wesley France |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Associate General Manager | Karen Leahy |
+| General Manager | Waissman and Buckley Associates |
+| Press Representative | Jeffrey Richards Associates |
+| Producer | Edward L Schuman, Jane Harmon, Kenneth Waissman, Nina Keneally, Robert A Buckley |
 | advertising | Inc. Attisano Levine |
 | associate general manager | Karen Leahy |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -266,6 +319,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bruce A Hoover |
+| Stage Manager | Judith Binus |
 | production stage manager | Bruce Hoover |
 | stage manager | Judith Binus |
 
@@ -277,6 +332,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally presented in the United States at | Roger Furman New Heritage Theatre |
+| Photographer | Pamela Frank |
+| Produced in association with | Duma Ndlovu, Hamilton Fish III, Harry Belafonte, Miriam Makeba, Paul Simon |
+| Production Supervisor | Makalo Mofokeng |
+| Writer | Mbongeni Ngema |
 | production photographer | Pamela Frank |
 | production supervisor | Makalo Mofokeng |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -318,14 +378,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-09-25"
-  closing: null
+  closing: "1937-12-01"
 counts:
   previews: null
   performances: 91
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1937-09-25"
-      end: null
+      end: "1937-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Count Gyorgy"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,11 +115,25 @@ people:
       role: "director (staging)"
       name: "Rufus Phillips"
       person_id: "96851"
+    - department: "direction"
+      role: "Staging"
+      name: "Rufus Phillips"
+      person_id: "96851"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "Producer"
+      name: "Rufus Phillips"
+      person_id: "96851"
+    - role: "Producer"
+      name: "Watson Barratt"
+      person_id: "109569"
   crew: []
   orchestra: []
   replacements: []
@@ -149,7 +170,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -179,12 +199,13 @@ sources:
 | --- | --- |
 | Opened | 1937-09-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-12-01 |
 | Performances | 91 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -195,6 +216,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Count Gyorgy | Beal |
+| Count Gyorgy | Royal Beal |
 | Electrician | Richard Bowler |
 | Ferencz | Tom Bate |
 | His Excellency, Count Albert Marisassy | Lumsden Hare |
@@ -211,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -219,17 +245,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rufus Phillips |
 | director (staging) | Rufus Phillips |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Rufus Phillips, Watson Barratt |
 
 ## Stage Crew
 
@@ -243,6 +273,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Edward Roberts |
+| Writer | Ladislaus Bush Fekete |
 | playwright | Ladislaus Bush Fekete |
 
 ## Box Office
@@ -263,7 +295,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

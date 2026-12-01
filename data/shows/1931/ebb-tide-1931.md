@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-06-08"
-  closing: null
+  closing: "1931-06-30"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "New Yorker Theatre"
       city: "New York"
       start: "1931-06-08"
-      end: null
+      end: "1931-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -108,10 +108,17 @@ people:
       role: "director (staging)"
       name: "J Kent Thurber"
       person_id: "49574"
+    - department: "direction"
+      role: "Staging"
+      name: "J Kent Thurber"
+      person_id: "49574"
   producers:
     - role: "producer"
       name: "Inc. Artmart Productions"
       person_id: "7431"
+    - role: "Producer"
+      name: "Artmart Productions, Inc."
+      person_id: "pbp-artmartproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -148,7 +155,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +184,13 @@ sources:
 | --- | --- |
 | Opened | 1931-06-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-30 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | New Yorker Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | J Kent Thurber |
 | director (staging) | J Kent Thurber |
 
 ## Design
@@ -228,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Artmart Productions, Inc. |
 | producer | Inc. Artmart Productions |
 
 ## Stage Crew
@@ -242,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Chapman Ford |
 | playwright | Harry Chapman Ford |
 
 ## Box Office
@@ -262,7 +276,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-05-03"
-  closing: null
+  closing: "1927-11-12"
 counts:
   previews: null
   performances: 174
@@ -22,7 +22,7 @@ venues:
     - name: "44th Street Theatre"
       city: "New York"
       start: "1927-05-03"
-      end: null
+      end: "1927-11-12"
       note: null
   pre_broadway:
     flagged: false
@@ -569,6 +569,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "George Anderson"
+      person_id: "pbp-georgeanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barbera"
+      person_id: "pbp-barbera"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -589,12 +603,28 @@ people:
       role: "composer (additional music)"
       name: "Sid Silvers"
       person_id: "100044"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Hoffman Sr."
+      person_id: "77350"
     - department: "direction"
       role: "director"
       name: "Charles Judels"
       person_id: "16537"
     - department: "direction"
       role: "choreographer"
+      name: "Ralph Reader"
+      person_id: "91157"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Judels"
+      person_id: "16537"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gertrude Hoffman"
+      person_id: "40260"
+    - department: "direction"
+      role: "Choreographer"
       name: "Ralph Reader"
       person_id: "91157"
     - department: "design"
@@ -605,10 +635,24 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -644,7 +688,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -683,12 +726,13 @@ A Night in Spain is a musical revue with a book by Harold R. Atteridge, music by
 | --- | --- |
 | Opened | 1927-05-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-11-12 |
 | Performances | 174 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | 44th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -775,6 +819,8 @@ No pre-Broadway engagement recorded.
 | Performer | Bert Gardener |
 | Performer | Bert Haines |
 | Performer | Shemp Howard |
+| Performer | Barbera |
+| Performer | George Anderson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -782,10 +828,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Max Hoffman Sr. |
 | composer | Jean Schwartz |
 | composer (additional music) | Sid Silvers |
 | lyricist | Alfred Bryan |
@@ -795,6 +846,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Gertrude Hoffman, Ralph Reader |
+| Director | Charles Judels |
 | choreographer | Ralph Reader |
 | director | Charles Judels |
 
@@ -802,6 +855,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -809,6 +864,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -823,6 +879,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Phil Baker, Sid Silvers, Ted Healy |
+| Additional Music | Phil Baker, Sid Silvers, Ted Healy |
+| Book | Harold Atteridge |
+| Lyrics | Alfred Bryan |
+| Music | Jean Schwartz |
+| Musician | Ben Goldstein, Harold Van Emberg, Jack Kotek, Jack Russell, Jack Scherr, Louis Horvath, Martin Tracy, Ted Zapt, Walker O'Neill, William MacMurray |
 | bookwriter | Harold Atteridge |
 | musician | Ted Zapt |
 
@@ -844,7 +906,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

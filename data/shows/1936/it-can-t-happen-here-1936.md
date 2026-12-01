@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Henry Veeder"
+      performer: "Halliam Bosworth"
+      person_id: "42991"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,8 +206,16 @@ people:
       role: "composer (incidental music)"
       name: "Hans Bruno Meyer"
       person_id: "43092"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Hans Bruno Meyer"
+      person_id: "43092"
     - department: "direction"
       role: "director (staging)"
+      name: "Vincent Sherman"
+      person_id: "107470"
+    - department: "direction"
+      role: "Staging"
       name: "Vincent Sherman"
       person_id: "107470"
     - department: "design"
@@ -211,10 +226,21 @@ people:
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles Hawkins"
+      person_id: "16458"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Living Newspaper Unit of the Federal Theatre Project of the WPA"
+      person_id: "pbp-livingnewspaperunitofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -289,6 +315,7 @@ The novel was adapted into a play by Lewis and John C. Moffitt in 1936.
 | --- | --- |
 | Opened | 1936-10-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 95 |
 | Intermissions | 0 |
@@ -314,6 +341,7 @@ No pre-Broadway engagement recorded.
 | Effingham Swan | Frederic Tozere |
 | Francis Tasbrough | Gustave Gordon |
 | Henry Veeder | Hallam Bosworth |
+| Henry Veeder | Halliam Bosworth |
 | Julian Falck | Ben Starkie |
 | Lee Sarason | Maurice Burke |
 | Lieutenant Peabody | Jack Foss |
@@ -334,22 +362,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Hans Bruno Meyer |
 | composer (incidental music) | Hans Bruno Meyer |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Vincent Sherman |
 | director (staging) | Vincent Sherman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles Hawkins |
+| Scenic Design | Tom Adrian Cracraft |
 | costume designer | Charles Hawkins |
 | scenic designer | Tom Adrian Cracraft |
 
@@ -357,6 +393,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Living Newspaper Unit of the Federal Theatre Project of the WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -371,6 +408,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Sinclair Lewis |
+| Writer | John C Moffitt, Sinclair Lewis |
 | playwright | John C Moffitt |
 
 ## Box Office

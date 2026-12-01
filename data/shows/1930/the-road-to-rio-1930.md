@@ -73,6 +73,10 @@ people:
       role: "director"
       name: "David Barr"
       person_id: "21521"
+    - department: "direction"
+      role: "Director"
+      name: "David Barr"
+      person_id: "21521"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -80,6 +84,12 @@ people:
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
+    - role: "Producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Associated Producer"
+      name: "The Manhattan Little Theatre Club, Inc."
+      person_id: "pbp-themanhattanlittletheatreclubinc"
   crew: []
   orchestra: []
   replacements: []
@@ -145,6 +155,7 @@ sources:
 | --- | --- |
 | Opened | 1930-05-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-06 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -172,6 +183,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -180,6 +195,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Barr |
 | director | David Barr |
 
 ## Design
@@ -190,6 +206,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | The Manhattan Little Theatre Club, Inc. |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -205,6 +223,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph R Fleisler |
 | playwright | Joseph R Fleisler |
 
 ## Box Office

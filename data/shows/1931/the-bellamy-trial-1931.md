@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-04-22"
-  closing: null
+  closing: "1931-05-01"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1931-04-22"
-      end: null
+      end: "1931-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -157,7 +157,14 @@ people:
       role: "director (staging)"
       name: "EE Clive"
       person_id: "26272"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "EE Clive"
+      person_id: "26272"
+  producers:
+    - role: "Producer"
+      name: "EE Clive"
+      person_id: "26272"
   crew: []
   orchestra: []
   replacements: []
@@ -193,7 +200,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -231,12 +237,13 @@ The Bellamy Trial is a 1929 sound part-talkie American drama film directed by Mo
 | --- | --- |
 | Opened | 1931-04-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-05-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -270,6 +277,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,6 +289,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | EE Clive |
 | director (staging) | EE Clive |
 
 ## Design
@@ -286,7 +298,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | EE Clive |
 
 ## Stage Crew
 
@@ -300,6 +314,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Frances Noyes Hart |
+| Writer | Frances Noyes Hart, Frank E. Carstarphen |
 | playwright | Frances Noyes Hart |
 
 ## Box Office
@@ -320,7 +336,6 @@ For the murder of his wife, a husband along with a suspected female accomplice a
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

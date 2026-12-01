@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-02-03"
-  closing: null
+  closing: "1931-02-28"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1931-02-03"
-      end: null
+      end: "1931-02-28"
       note: null
   pre_broadway:
     flagged: false
@@ -108,8 +108,18 @@ people:
       role: "director (staging)"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Staging"
+      name: "James Light"
+      person_id: "51810"
   producers:
     - role: "producer"
+      name: "Morris Green"
+      person_id: "81858"
+    - role: "Producer"
+      name: "Lewis E Gensler"
+      person_id: "67013"
+    - role: "Producer"
       name: "Morris Green"
       person_id: "81858"
   crew: []
@@ -148,7 +158,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +187,13 @@ sources:
 | --- | --- |
 | Opened | 1931-02-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-02-28 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +232,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | James Light |
 | director (staging) | James Light |
 
 ## Design
@@ -228,6 +243,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lewis E Gensler, Morris Green |
 | producer | Morris Green |
 
 ## Stage Crew
@@ -242,6 +258,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Kenneth Raisbeck |
 | playwright | Kenneth Raisbeck |
 
 ## Box Office
@@ -262,7 +279,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

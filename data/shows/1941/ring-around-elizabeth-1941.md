@@ -122,8 +122,16 @@ people:
       role: "director"
       name: "William W Schorr"
       person_id: "111656"
+    - department: "direction"
+      role: "Director"
+      name: "William Schorr"
+      person_id: "111463"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -133,6 +141,15 @@ people:
     - role: "producer"
       name: "William Schorr"
       person_id: "111463"
+    - role: "Producer"
+      name: "William Schorr"
+      person_id: "111463"
+    - role: "Producer"
+      name: "Allen Boretz"
+      person_id: "3743"
+    - role: "Associated Producer"
+      name: "Alfred Bloomingdale"
+      person_id: "2876"
   crew: []
   orchestra: []
   replacements: []
@@ -198,6 +215,7 @@ sources:
 | --- | --- |
 | Opened | 1941-11-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-11-25 |
 | Performances | 10 |
 | Intermissions | 0 |
@@ -232,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -240,18 +262,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Schorr |
 | director | William W Schorr |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Alfred Bloomingdale |
+| Producer | Allen Boretz, William Schorr |
 | producer | William Schorr |
 | producer (in association with) | Alfred Bloomingdale |
 
@@ -267,6 +293,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charlotte Armstrong |
 | playwright | Charlotte Armstrong |
 
 ## Box Office

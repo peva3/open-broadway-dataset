@@ -122,6 +122,10 @@ people:
       role: "director (staging)"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "costume designer"
       name: "Bianca Stroock"
@@ -130,8 +134,19 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bianca Stroock"
+      person_id: "10996"
   producers:
     - role: "producer"
+      name: "Clifford Hayman"
+      person_id: "19081"
+    - role: "Producer"
       name: "Clifford Hayman"
       person_id: "19081"
   crew: []
@@ -199,6 +214,7 @@ sources:
 | --- | --- |
 | Opened | 1945-05-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-06-02 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -233,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -241,12 +261,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bianca Stroock |
+| Scenic Design | Samuel Leve |
 | costume designer | Bianca Stroock |
 | scenic designer | Samuel Leve |
 
@@ -254,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Clifford Hayman |
 | producer | Clifford Hayman |
 
 ## Stage Crew
@@ -268,6 +292,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mary Orr, Reginald Denham |
 | playwright | Mary Orr |
 
 ## Box Office

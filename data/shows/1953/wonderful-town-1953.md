@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1953-02-25"
+      end: "1954-07-03"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1953-02-25"
-        end: "1954-07-03"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -317,7 +317,222 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Carol Channing"
+      person_id: "14687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eileen Sherwood"
+      performer: "Edie Adams"
+      person_id: "pbp-edieadams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunk; Greenwich Villager; Italian Waiter; Policeman"
+      performer: "Delbert Anderson"
+      person_id: "22834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager"
+      performer: "Edmund Balin"
+      person_id: "27276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delivery Boy; Greenwich Villager"
+      performer: "Alvin Beam"
+      person_id: "4085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager"
+      performer: "Marta Becket"
+      person_id: "75021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager"
+      performer: "Margaret Caddy"
+      person_id: "72326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager"
+      performer: "Carol Cole"
+      person_id: "14694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager; Second Cadet"
+      performer: "Ray Dorian"
+      person_id: "91504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Italian Chef; Policeman; Strange Man"
+      performer: "Nathaniel Frey"
+      person_id: "83963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Associate Editor; Greenwich Villager; Policeman; Tour Guide"
+      performer: "Warren Galjour"
+      person_id: "109505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager; Violet"
+      performer: "Dody Goodman"
+      person_id: "23706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager"
+      performer: "Edward J Heim"
+      person_id: "28000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager"
+      performer: "Pat Johnson"
+      person_id: "86812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager; Policeman"
+      performer: "Robert Kole"
+      person_id: "94356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Associate Editor; Policeman"
+      performer: "Albert Linville"
+      person_id: "2147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Cadet; Greenwich Villager"
+      performer: "David Lober"
+      person_id: "22000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager"
+      performer: "Victor Moreno"
+      person_id: "107210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunk; Greenwich Villager; Policeman; Shore Patrolman"
+      performer: "Lee Papell"
+      person_id: "65696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager; Policeman; Ruth's Escort"
+      performer: "Chris Robinson"
+      person_id: "pbp-chrisrobinson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager"
+      performer: "Helena Seroy"
+      person_id: "45755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager"
+      performer: "William Weslow"
+      person_id: "111698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greenwich Villager"
+      performer: "Patricia Wilkes"
+      person_id: "87129"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Chick Clark"
+      performer: "Delbert Anderson"
+      person_id: "22834"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen"
+      performer: "Geraldine Delaney"
+      person_id: "39974"
+      covers: null
+      start: null
+      end: null
+    - character: "Speedy Valenti"
+      performer: "Warren Galjour"
+      person_id: "109505"
+      covers: null
+      start: null
+      end: null
+    - character: "Eileen Sherwood"
+      performer: "Betty Gillette"
+      person_id: "10609"
+      covers: null
+      start: null
+      end: null
+    - character: "Wreck"
+      performer: "Joe Layton"
+      person_id: "56380"
+      covers: null
+      start: null
+      end: null
+    - character: "Appopolous"
+      performer: "Lee Papell"
+      person_id: "65696"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Lippencott"
+      performer: "Harold Prince"
+      person_id: "43400"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Wade"
+      performer: "Helen Rice"
+      person_id: "45549"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert Baker"
+      performer: "Chris Robinson"
+      person_id: "pbp-chrisrobinson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -341,6 +556,22 @@ people:
       role: "composer"
       name: "Leonard Bernstein"
       person_id: "66345"
+    - department: "music"
+      role: "Musical Director"
+      name: "Bill Jonson"
+      person_id: "11171"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -349,12 +580,39 @@ people:
       role: "director"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Dance and Musical Number Staging"
+      name: "Donald Saddler"
+      person_id: "24365"
     - department: "design"
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Miss Russell's Costume Designer"
+      name: "Mainbocher"
+      person_id: "pbp-mainbocher"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
       name: "Robert Fryer"
       person_id: "94126"
   crew:
@@ -367,8 +625,92 @@ people:
     - role: "production stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "Production Stage Manager"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Stage Manager"
+      name: "Harold Prince"
+      person_id: "43400"
+    - role: "Assistant Stage Manager"
+      name: "Edmund Balin"
+      person_id: "27276"
+    - role: "Assistant Stage Manager"
+      name: "Walter Rinner"
+      person_id: "109282"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Pat Johnson"
+      person_id: "86812"
+      character: "Eileen Sherwood"
+    - role: "Replacement Performer"
+      name: "Virginia Poe"
+      person_id: "107996"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Walter Rinner"
+      person_id: "109282"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Donald Barton"
+      person_id: "24173"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Doris Wright"
+      person_id: "24773"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Eva Ralf"
+      person_id: "32662"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Hugh Lambert"
+      person_id: "47694"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Marion Lauer"
+      person_id: "74116"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Paul Lyday"
+      person_id: "87794"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Ray Kirchner"
+      person_id: "91555"
+      character: "Greenwich Villager"
+    - role: "Replacement Performer"
+      name: "Ruth Anne Fleming"
+      person_id: "97042"
+      character: "Greenwich Villager; Eileen Sherwood"
+    - role: "Replacement Performer"
+      name: "David Neuman"
+      person_id: "22097"
+      character: "Greenwich Villager; Hermit"
+    - role: "Replacement Performer"
+      name: "Mike Mason"
+      person_id: "79613"
+      character: "Greenwich Villager; Policeman; Wreck"
+    - role: "Replacement Performer"
+      name: "Jean Sincere"
+      person_id: "53752"
+      character: "Greenwich Villager; Ruth Sherwood"
+    - role: "Replacement Performer"
+      name: "Diana Herbert"
+      person_id: "23280"
+      character: "Helen"
+    - role: "Replacement Performer"
+      name: "Barbara Heath"
+      person_id: "8249"
+      character: "Helen"
+    - role: "Replacement Performer"
+      name: "Joe Layton"
+      person_id: "56380"
+      character: "Hermit"
+    - role: "Replacement Performer"
+      name: "Patricia Wilkes"
+      person_id: "87129"
+      character: "Ruth Sherwood"
 box_office:
   source: null
   first_week: null
@@ -474,7 +816,7 @@ awards:
     result: "won"
     recipient: "Raoul Pene Du Bois"
     recipient_type: "person"
-    person_id: null
+    person_id: "91409"
     productions:
       - "Wonderful Town"
     production_ids:
@@ -488,18 +830,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -520,7 +857,7 @@ sources:
 
 # Wonderful Town
 
-*Original musical · opened 25 February 1953 at the Winter Garden Theatre, London*
+*Original musical · opened 25 February 1953 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -533,20 +870,17 @@ After a pre-Broadway try-out at the Forrest Theatre in Philadelphia, Wonderful T
 | --- | --- |
 | Opened | 1953-02-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-07-03 |
 | Performances | 559 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1953-02-25 | 1954-07-03 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -554,9 +888,15 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | --- | --- |
 | Appopolous | Henry Lascoe |
 | Associate Editor | Warren Galjour |
+| Associate Editor; Greenwich Villager; Policeman; Tour Guide | Warren Galjour |
+| Associate Editor; Policeman | Albert Linville |
 | Chick Clark | Dort Clark |
+| Delivery Boy; Greenwich Villager | Alvin Beam |
+| Drunk; Greenwich Villager; Italian Waiter; Policeman | Delbert Anderson |
+| Drunk; Greenwich Villager; Policeman; Shore Patrolman | Lee Papell |
 | Eileen Sherwood | Betty Gillette |
 | Eileen Sherwood | Edith Adams |
+| Eileen Sherwood | Edie Adams |
 | Ensemble/Other Roles | Victor Moreno |
 | Ensemble/Other Roles | William Weslow |
 | Ensemble/Other Roles | Carol Cole |
@@ -571,19 +911,35 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble/Other Roles | Marta Becket |
 | Ensemble/Other Roles | Pat Johnson |
 | Ensemble/Other Roles | Ray Dorian |
+| First Cadet; Greenwich Villager | David Lober |
 | Frank Lippencott | Cris Alexander |
 | Frank Lippencott | Hal Prince |
+| Greenwich Villager | Victor Moreno |
+| Greenwich Villager | William Weslow |
+| Greenwich Villager | Carol Cole |
 | Greenwich Villager | "ii" David Lober |
 | Greenwich Villager | Dody Goodman |
+| Greenwich Villager | Edmund Balin |
+| Greenwich Villager | Edward J Heim |
 | Greenwich Villager | Evelyn Page |
 | Greenwich Villager | Geraldine Delaney |
 | Greenwich Villager | Helen Rice |
+| Greenwich Villager | Helena Seroy |
 | Greenwich Villager | Jean Eliot |
 | Greenwich Villager | Joe Layton |
 | Greenwich Villager | Libi Staiger |
+| Greenwich Villager | Margaret Caddy |
+| Greenwich Villager | Marta Becket |
 | Greenwich Villager | Maxine Berke |
+| Greenwich Villager | Pat Johnson |
+| Greenwich Villager | Patricia Wilkes |
 | Greenwich Villager | Patty Wilkes |
+| Greenwich Villager; Policeman | Robert Kole |
+| Greenwich Villager; Policeman; Ruth's Escort | Chris Robinson |
+| Greenwich Villager; Second Cadet | Ray Dorian |
+| Greenwich Villager; Violet | Dody Goodman |
 | Helen | Michele Burke |
+| Italian Chef; Policeman; Strange Man | Nathaniel Frey |
 | Mrs. Wade | Isabella Hoopes |
 | Officer Lonigan | Walter Kelvin |
 | Policeman | Nathaniel Frey |
@@ -592,18 +948,55 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ruth Sherwood | Rosalind Russell |
 | Ruth's Escort | "ii" Chris Robinson |
 | Speedy Valenti | Ted Beniades |
+| Unnamed role | Carol Channing |
 | Wreck | Jordan Bentley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Appopolous | Lee Papell | Understudy/Swing |
+| Chick Clark | Delbert Anderson | Understudy/Swing |
+| Eileen Sherwood | Betty Gillette | Understudy/Swing |
+| Frank Lippencott | Harold Prince | Understudy/Swing |
+| Helen | Geraldine Delaney | Understudy/Swing |
+| Mrs. Wade | Helen Rice | Understudy/Swing |
+| Robert Baker | Chris Robinson | Understudy/Swing |
+| Speedy Valenti | Warren Galjour | Understudy/Swing |
+| Wreck | Joe Layton | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eileen Sherwood | Pat Johnson | Replacement Performer |
+| Greenwich Villager | Virginia Poe | Replacement Performer |
+| Greenwich Villager | Walter Rinner | Replacement Performer |
+| Greenwich Villager | Donald Barton | Replacement Performer |
+| Greenwich Villager | Doris Wright | Replacement Performer |
+| Greenwich Villager | Eva Ralf | Replacement Performer |
+| Greenwich Villager | Hugh Lambert | Replacement Performer |
+| Greenwich Villager | Marion Lauer | Replacement Performer |
+| Greenwich Villager | Paul Lyday | Replacement Performer |
+| Greenwich Villager | Ray Kirchner | Replacement Performer |
+| Greenwich Villager; Eileen Sherwood | Ruth Anne Fleming | Replacement Performer |
+| Greenwich Villager; Hermit | David Neuman | Replacement Performer |
+| Greenwich Villager; Policeman; Wreck | Mike Mason | Replacement Performer |
+| Greenwich Villager; Ruth Sherwood | Jean Sincere | Replacement Performer |
+| Helen | Diana Herbert | Replacement Performer |
+| Helen | Barbara Heath | Replacement Performer |
+| Hermit | Joe Layton | Replacement Performer |
+| Ruth Sherwood | Patricia Wilkes | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Don Walker |
+| Musical Director | Bill Jonson, Lehman Engel |
+| Vocal Arrangements | Lehman Engel |
 | composer | Leonard Bernstein |
 | lyricist | Adolph Green |
 | musical director | Lehmen Engel |
@@ -614,6 +1007,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance and Musical Number Staging | Donald Saddler |
+| Director | George Abbott |
 | choreographer | Donald Saddler |
 | director | Jerome Robbins |
 
@@ -621,12 +1016,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | Peggy Clark |
+| Miss Russell's Costume Designer | Mainbocher |
+| Scenic Design | Raoul Pène+Du+Bois |
 | lighting designer | Peggy Clark |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | David Powers |
+| General Manager | Charles Harris |
+| Press Representative | Marian Byram, Phyllis Perlman |
+| Producer | Robert Fryer |
 | associate press representative | David Powers |
 | general manager | Charles Harris |
 | press representative | Phyllis Perlman |
@@ -636,6 +1039,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edmund Balin, Walter Rinner |
+| Production Stage Manager | Robert E Griffith |
+| Stage Manager | Harold Prince |
 | assistant stage manager | Edmund Balin |
 | production stage manager | Robert Griffith |
 | stage manager | Hal Prince |
@@ -648,6 +1054,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On Stories By | Ruth McKenney |
+| Based on "My Sister Eileen" | Jerome Chodorov |
+| Based on "My Sister Eileen" by | Joseph A Fields |
+| Book | Jerome Chodorov, Joseph A Fields |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Leonard Bernstein |
+| Music Contractor | Morris Stonzek |
+| Music Copyist | Mathilde Pincus |
+| Uncredited Show Doctoring | Jerome Robbins |
 | assistant to don walker | Sid Ramin |
 | assistant to donald saddler | Albia Kavan |
 | assistant to lehman engel | Bill Jonson |
@@ -720,15 +1135,12 @@ In the local jail Eileen finds herself practically running the place, with Offic
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

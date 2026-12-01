@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-10-16"
   opening: "1989-11-12"
   closing: "1992-04-25"
 counts:
@@ -290,7 +290,242 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Caitlin Brown"
+      person_id: "pbp-caitlinbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hildegarde Bratts; Trudie"
+      performer: "Jennifer Lee Andrews"
+      person_id: "54561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Walter Willison"
+      person_id: "109369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brent Barrett"
+      person_id: "12752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rex Smith"
+      person_id: "92333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Schneider"
+      person_id: "pbp-johnschneider"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gregory North"
+      person_id: "41997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kurt Krönenberg"
+      performer: "Keith Crowningshield"
+      person_id: "62971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carlos Lopez"
+      person_id: "14517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rohna"
+      performer: "Rex Hays"
+      person_id: "92323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sigfriede Holzhiem; The Hotel Courtesan"
+      performer: "Suzanne Henderson"
+      person_id: "102342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Director Preysing, Saxonia Mills"
+      performer: "Tim Jerome"
+      person_id: "pbp-timjerome"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chip Zien"
+      person_id: "17640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Austin Pendleton"
+      person_id: "7797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lynnette Perry"
+      person_id: "70523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Dudley"
+      person_id: "pbp-georgedudley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pascale Faye"
+      person_id: "86753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "René Ceballos"
+      person_id: "92260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zina Bethune"
+      person_id: "112593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cyd Charisse"
+      person_id: "pbp-cydcharisse"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Meg Tolin"
+      person_id: "77949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Merwin Goldsmith"
+      person_id: "78323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franz Kohl; The Detective"
+      performer: "William Ryall"
+      person_id: "111426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jerry Ball"
+      person_id: "pbp-jerryball"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of The Jimmys"
+      performer: "Danny Strayhorn"
+      person_id: "21210"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Colonel Doctor Otternschlag; Felix Von Gaigern; General Director Preysing, Saxonia Mills"
+      performer: "Mark Jacoby"
+      person_id: "74675"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizaveta Grushinskaya; Madame Peepee; Raffaela"
+      performer: "Penny Worth"
+      person_id: "88791"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Erik; Zinnowitz"
+      performer: "Michael DeVries"
+      person_id: "78598"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; The Countess"
+      performer: "Niki Harris"
+      person_id: "84835"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; One of The Jimmys"
+      performer: "Glenn Turner"
+      person_id: "41003"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandor"
+      performer: "Gerrit de Beer"
+      person_id: "40093"
+      covers: null
+      start: null
+      end: null
+    - character: "Witt"
+      performer: "Ken Jennings"
+      person_id: "63174"
+      covers: null
+      start: null
+      end: null
+    - character: "Otto Kringelein; The Gigolo"
+      performer: "JJ Jepson"
+      person_id: "49931"
+      covers: null
+      start: null
+      end: null
+    - character: "Flaemmchen"
+      performer: "Lynnette Perry"
+      person_id: "70523"
+      covers: null
+      start: null
+      end: null
+    - character: "Rohna; The Chauffeur"
+      performer: "William Ryall"
+      person_id: "111426"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -322,6 +557,26 @@ people:
       role: "musical supervisor"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "First Associate Conductor"
+      name: "Sande Campbell"
+      person_id: "98442"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Peter Matz"
+      person_id: "89326"
     - department: "direction"
       role: "associate choreographer"
       name: "Ken Tosti"
@@ -334,6 +589,38 @@ people:
       role: "choreographer (ballroom choreography)"
       name: "Yvonne Marceau"
       person_id: "112427"
+    - department: "direction"
+      role: "Director"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "direction"
+      role: "Ballroom Choreography"
+      name: "Yvonne Marceau"
+      person_id: "112427"
+    - department: "direction"
+      role: "Ballroom Choreography"
+      name: "Pierre Dulaine"
+      person_id: "90167"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Bruce Lumpkin"
+      person_id: "13209"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Niki Harris"
+      person_id: "84835"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Ken Tosti"
+      person_id: "63237"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "JJ Jepson"
+      person_id: "49931"
     - department: "design"
       role: "assistant scenic designer"
       name: "Ann Sheffield"
@@ -370,6 +657,50 @@ people:
       role: "hair designer"
       name: "Werner Sherer"
       person_id: "109731"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Werner Sherer"
+      person_id: "109731"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Stephan Olson"
+      person_id: "101110"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ann Sheffield"
+      person_id: "5418"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Maud Kersnowski"
+      person_id: "pbp-maudkersnowski"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Ellen Ryba"
+      person_id: "30001"
   producers:
     - role: "associate producer"
       name: "Kim Poster"
@@ -383,10 +714,49 @@ people:
     - role: "producer (by arrangement with)"
       name: "Turner Entertainment Co"
       person_id: "106319"
+    - role: "Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Producer"
+      name: "Mary Lea Johnson"
+      person_id: "pbp-maryleajohnson"
+    - role: "Producer"
+      name: "Sam Crothers"
+      person_id: "98065"
+    - role: "Producer"
+      name: "Sander Jacobs"
+      person_id: "pbp-sanderjacobs"
+    - role: "Producer"
+      name: "Kenneth D. Greenblatt"
+      person_id: "pbp-kennethdgreenblatt"
+    - role: "Producer"
+      name: "Paramount Pictures Corporation"
+      person_id: "86722"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "Sandra B. Greenblatt"
+      person_id: "pbp-sandrabgreenblatt"
+    - role: "Associate Producer"
+      name: "Martin R. Kaufman"
+      person_id: "pbp-martinrkaufman"
+    - role: "Associate Producer"
+      name: "Kim Poster"
+      person_id: "63814"
   crew:
     - role: "stage manager"
       name: "David Wolfe"
       person_id: "22432"
+    - role: "Stage Manager"
+      name: "Bruce Lumpkin"
+      person_id: "13209"
+    - role: "Stage Manager"
+      name: "David Wolfe"
+      person_id: "22432"
+    - role: "Stage Manager"
+      name: "Robert Kellogg"
+      person_id: "94342"
   orchestra:
     - instrument: "bass trombone"
       performer: "Alan Ralph"
@@ -436,7 +806,95 @@ people:
       performer: "Sharon Moe"
       person_id: "99538"
       chair: null
-  replacements: []
+    - instrument: "Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Alan Ralph"
+      person_id: "1913"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anne Callahan"
+      person_id: "5787"
+      chair: null
+    - instrument: "Cello"
+      performer: "Allesandro Benetello"
+      person_id: "pbp-allesandrobenetello"
+      chair: null
+    - instrument: "Drums"
+      performer: "Ronald Zito"
+      person_id: "95830"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Sharon Moe"
+      person_id: "99538"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Alex Rybeck"
+      person_id: "2542"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Beth Ravin"
+      person_id: "10335"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Arthur Baron"
+      person_id: "6843"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Greg Ruvolo"
+      person_id: "41906"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Bova"
+      person_id: "pbp-johnbova"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Burt Collins"
+      person_id: "pbp-burtcollins"
+      chair: null
+    - instrument: "Viola"
+      performer: "Al Brown"
+      person_id: "pbp-albrown"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Spencer"
+      person_id: "93164"
+      chair: null
+    - instrument: "Violin"
+      performer: "Marion Guest"
+      person_id: "74074"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ethel Abelson"
+      person_id: "31923"
+      chair: null
+    - instrument: "Violin"
+      performer: "Erle Grubb"
+      person_id: "pbp-erlegrubb"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Walter Kane"
+      person_id: "109144"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Edward Zulhke"
+      person_id: "28409"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Mort Silver"
+      person_id: "81907"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Walter Willison"
+      person_id: "109369"
+      character: "Felix Von Gaigern"
+    - role: "Replacement Performer"
+      name: "Meg Tolin"
+      person_id: "77949"
+      character: "Flaemmchen"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-11-19"
@@ -710,11 +1168,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -753,7 +1209,8 @@ The show's 1989 Broadway production garnered 12 Tony Award nominations and won f
 | Field | Value |
 | --- | --- |
 | Opened | 1989-11-12 |
-| Previewed from | — |
+| Previewed from | 1989-10-16 |
+| Previews | unknown |
 | Closed | 1992-04-25 |
 | Performances | 1,017 |
 | Intermissions | 1 |
@@ -778,11 +1235,16 @@ No pre-Broadway engagement recorded.
 | Ernst Schmidt | Henry Grossman |
 | Felix Von Gaigern | David Carroll |
 | Flaemmchen | Jane Krakowski |
+| Franz Kohl; The Detective | William Ryall |
 | General Director Preysing, Saxonia Mills | Timothy Jerome |
+| General Director Preysing, Saxonia Mills | Tim Jerome |
 | Georg Strunk | Ken Jennings |
 | Gunther Gustafsson | Walter Willison |
 | Hanns Bittner | Gerrit de Beer |
+| Hildegarde Bratts; Trudie | Jennifer Lee Andrews |
+| Kurt Krönenberg | Keith Crowningshield |
 | Madame Peepee | Kathi Moss |
+| One of The Jimmys | Danny Strayhorn |
 | One of The Jimmys | David Jackson |
 | Other Roles | Suzanne Henderson |
 | Otto Kringelein | Michael Jeter |
@@ -791,7 +1253,9 @@ No pre-Broadway engagement recorded.
 | Performer | Niki Harris |
 | Raffaela | Karen Akers |
 | Rohna | Rex D Hays |
+| Rohna | Rex Hays |
 | Sandor | Mitchell Jason |
+| Sigfriede Holzhiem; The Hotel Courtesan | Suzanne Henderson |
 | The Chauffeur | Ben George |
 | The Countess | Yvonne Marceau |
 | The Detective | William Ryall |
@@ -799,7 +1263,25 @@ No pre-Broadway engagement recorded.
 | The Gigolo | Pierre Dulaine |
 | The Jimmys | Danny Strayhorn |
 | Trudie | Jennifer Lee Andrews |
+| Unnamed role | Walter Willison |
+| Unnamed role | Zina Bethune |
+| Unnamed role | Brent Barrett |
+| Unnamed role | Carlos Lopez |
+| Unnamed role | Chip Zien |
+| Unnamed role | Gregory North |
 | Unnamed role | Keith Crowningshield |
+| Unnamed role | Lynnette Perry |
+| Unnamed role | Meg Tolin |
+| Unnamed role | Austin Pendleton |
+| Unnamed role | Merwin Goldsmith |
+| Unnamed role | Pascale Faye |
+| Unnamed role | René Ceballos |
+| Unnamed role | Rex Smith |
+| Unnamed role | Caitlin Brown |
+| Unnamed role | Cyd Charisse |
+| Unnamed role | George Dudley |
+| Unnamed role | Jerry Ball |
+| Unnamed role | John Schneider |
 | Werner Holst | David Elledge |
 | Willibald | J J Jepson |
 | Willibald | JJ Jepson |
@@ -811,12 +1293,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Colonel Doctor Otternschlag; Felix Von Gaigern; General Director Preysing, Saxonia Mills | Mark Jacoby | Understudy/Swing |
+| Elizaveta Grushinskaya; Madame Peepee; Raffaela | Penny Worth | Understudy/Swing |
+| Flaemmchen | Lynnette Perry | Understudy/Swing |
+| Otto Kringelein; The Gigolo | JJ Jepson | Understudy/Swing |
+| Rohna; The Chauffeur | William Ryall | Understudy/Swing |
+| Sandor | Gerrit de Beer | Understudy/Swing |
+| Swing; Erik; Zinnowitz | Michael DeVries | Understudy/Swing |
+| Swing; One of The Jimmys | Glenn Turner | Understudy/Swing |
+| Swing; The Countess | Niki Harris | Understudy/Swing |
+| Witt | Ken Jennings | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Felix Von Gaigern | Walter Willison | Replacement Performer |
+| Flaemmchen | Meg Tolin | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Michael Kosarin |
+| Conductor | Michael Kosarin |
+| First Associate Conductor | Sande Campbell |
+| Music Orchestrations | Peter Matz |
+| Musical Supervisor | Wally Harper |
 | composer (additional music) | Maury Yeston |
 | composer/lyricist | Robert Wright |
 | composer/lyricist (additional) | Maury Yeston |
@@ -829,6 +1334,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | JJ Jepson, Ken Tosti, Niki Harris |
+| Associate Director | Bruce Lumpkin |
+| Ballroom Choreography | Pierre Dulaine, Yvonne Marceau |
+| Choreographer | Tommy Tune |
+| Director | Tommy Tune |
 | associate choreographer | Ken Tosti |
 | choreographer | Tommy Tune |
 | choreographer (ballroom choreography) | Yvonne Marceau |
@@ -837,6 +1347,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Ellen Ryba, Maud Kersnowski, Mitchell Bloom |
+| Assistant Scenic Design | Ann Sheffield |
+| Associate Lighting Design | Peggy Eisenhauer |
+| Associate Scenic Design | Stephan Olson |
+| Costume Design | Santo Loquasto |
+| Hair Design | Werner Sherer |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Tony Walton |
+| Sound Design | Otts Munderloh |
 | assistant costume designer | Ellen Ryba |
 | assistant scenic designer | Ann Sheffield |
 | associate lighting designer | Peggy Eisenhauer |
@@ -851,6 +1370,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jeff Capitola |
+| Associate Producer | Kim Poster, Martin R. Kaufman, Sandra B. Greenblatt |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Nina Skriloff |
+| General Manager | Joey Parnes, Marvin A. Krauss Associates |
+| General Press Representative | Judy Jacksina |
+| Producer | Jujamcyn Theaters, Kenneth D. Greenblatt, Martin Richards, Mary Lea Johnson, Paramount Pictures Corporation, Sam Crothers, Sander Jacobs |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Jeff Capitola |
 | associate producer | Kim Poster |
@@ -866,12 +1393,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Bruce Lumpkin, David Wolfe, Robert Kellogg |
 | stage manager | David Wolfe |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Raymond Kilday |
+| Bass Trombone | Alan Ralph |
+| Cello | Allesandro Benetello, Anne Callahan |
+| Drums | Ronald Zito |
+| French Horn | Sharon Moe |
+| Keyboards | Alex Rybeck |
+| Percussion | Beth Ravin |
+| Trombone | Arthur Baron |
+| Trumpet | Burt Collins, Greg Ruvolo, John Bova |
+| Viola | Al Brown, Richard Spencer |
+| Violin | Erle Grubb, Ethel Abelson, Marion Guest |
+| Woodwinds | Edward Zulhke, Mort Silver, Walter Kane |
 | bass | Ray Kilday |
 | bass trombone | Alan Ralph |
 | cello | Anne Callahan |
@@ -889,6 +1429,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Maury Yeston |
+| Additional Music | Maury Yeston, Wally Harper |
+| Based on "Grand Hotel" | Vicki Baum |
+| Book | Luther Davis |
+| By arrangement with the owner of the motion picture "Grand Hotel" | Turner Entertainment Co |
+| Concert Master | Elliot Rosoff |
+| Dance Captain | Niki Harris |
+| Dialect Coach | Lilene Mansell |
+| In Association with | Marvin A Krauss, Patty Grubman |
+| Incidental French Dialogue | Michel Moinot |
+| Lyrics | George Forrest, Robert Wright |
+| Music | George Forrest, Robert Wright |
+| Musical Coordinator | John Monaco |
+| Musical and Vocal Direction | Jack Lee |
+| Photographer | Martha Swope |
+| Production Pianist | Michael Kosarin |
 | bookwriter | Luther Davis |
 | concert master | Elliot Rosoff |
 | dialect coach | Lilene Mansell |
@@ -949,12 +1505,9 @@ Otto offers to take Flaemmchen to Paris; he has plenty of money now, so they can
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

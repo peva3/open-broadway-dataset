@@ -240,6 +240,153 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble at the Fiesta; Lobo"
+      performer: "Ronnie Aul"
+      person_id: "95848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bum in a Window; Ensemble at the Fiesta; Guest; Pilot of the Fugitivo"
+      performer: "Martin Balsam"
+      person_id: "75212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at the Fiesta; Rosita; Street Vendor"
+      performer: "Aza Bard"
+      person_id: "7883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A. Ratt; Ensemble at the Fiesta; Passenger"
+      performer: "Mike Gazzo"
+      person_id: "79597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abdullah; Ensemble at the Fiesta; Street Vendor"
+      performer: "Ernesto Gonzalez"
+      person_id: "31630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at the Fiesta; Eva; Guest; Passenger"
+      performer: "Mary Grey"
+      person_id: "75823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Romantic Poet; An Ancient Knight"
+      performer: "Hurd Hatfield"
+      person_id: "47819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Medical Student; Passenger; Waiter"
+      performer: "Page Johnson"
+      person_id: "86558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at the Fiesta; Market Woman; Passenger; Street Vendor"
+      performer: "Charlotte Jones"
+      person_id: "17320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Officer; Ensemble at the Fiesta; Passenger"
+      performer: "William Lennard"
+      person_id: "111062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nursie; Passenger; The Loan Shark"
+      performer: "Salem Ludwig"
+      person_id: "97843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest; Lady Mulligan"
+      performer: "Lucille Patton"
+      person_id: "69937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Street Cleaner; Ensemble at the Fiesta"
+      performer: "Nehemiah Persoff"
+      person_id: "84089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Street Cleaner; Ensemble at the Fiesta"
+      performer: "Fred Sadoff"
+      person_id: "36624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Grotesque Mummer; Ensemble at the Fiesta; Street Vendor"
+      performer: "Gluck Sandor"
+      person_id: "41175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Baron; The Instructor"
+      performer: "David J Stewart"
+      person_id: "21880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Survivor"
+      performer: "Guy Edward Thomajan"
+      person_id: "pbp-guyedwardthomajan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Market Woman; Ensemble at the Fiesta; Guest; Passenger; Street Vendor"
+      performer: "Joanna Vischer"
+      person_id: "56105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at the Fiesta; Passenger; Street Vendor"
+      performer: "Ruth Volner"
+      person_id: "97466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble at the Fiesta; Navigator of the Fugitivo; Street Vendor"
+      performer: "Antony Vorno"
+      person_id: "6397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Instructor; Ensemble at the Fiesta; Guest; Lord Mulligan"
+      performer: "Parker Wilson"
+      person_id: "86745"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -252,6 +399,14 @@ people:
       role: "musical director"
       name: "Betty Walberg"
       person_id: "10844"
+    - department: "music"
+      role: "Musical Director"
+      name: "Betty Walberg"
+      person_id: "10844"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Bernardo Ségall"
+      person_id: "9717"
     - department: "direction"
       role: "assistant to the director"
       name: "Anna Sokolow"
@@ -260,8 +415,16 @@ people:
       role: "director"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "scenic designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lemuel Ayers"
       person_id: "65915"
   producers:
@@ -271,6 +434,9 @@ people:
     - role: "producer"
       name: "Ethel Reiner"
       person_id: "32170"
+    - role: "Producer"
+      name: "Ethel Reiner"
+      person_id: "32170"
   crew:
     - role: "stage manager"
       name: "Guy Thomajan"
@@ -278,6 +444,12 @@ people:
     - role: "production stage manager"
       name: "Seymour Milbert"
       person_id: "99384"
+    - role: "Stage Manager"
+      name: "Seymour Milbert"
+      person_id: "99384"
+    - role: "Stage Manager"
+      name: "Guy Edward Thomajan"
+      person_id: "pbp-guyedwardthomajan"
   orchestra: []
   replacements: []
 box_office:
@@ -348,6 +520,7 @@ Camino Real is a 1953 play by Tennessee Williams.
 | --- | --- |
 | Opened | 1953-03-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-05-09 |
 | Performances | 60 |
 | Intermissions | 0 |
@@ -365,25 +538,44 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Officer | Henry Silva |
 | 1st Street Cleaner | Nehemiah Persoff |
+| 1st Street Cleaner; Ensemble at the Fiesta | Nehemiah Persoff |
+| 2nd Market Woman; Ensemble at the Fiesta; Guest; Passenger; Street Vendor | Joanna Vischer |
+| 2nd Officer; Ensemble at the Fiesta; Passenger | William Lennard |
 | 2nd Street Cleaner | Fred Sadoff |
+| 2nd Street Cleaner; Ensemble at the Fiesta | Fred Sadoff |
+| A Bum in a Window; Ensemble at the Fiesta; Guest; Pilot of the Fugitivo | Martin Balsam |
 | A Gentleman of Fortune | Joseph Anthony |
+| A Grotesque Mummer; Ensemble at the Fiesta; Street Vendor | Gluck Sandor |
 | A Lady of Legend | Jo Van Fleet |
 | A Romantic Poet | Hurd Hatfield |
+| A Romantic Poet; An Ancient Knight | Hurd Hatfield |
+| A. Ratt; Ensemble at the Fiesta; Passenger | Mike Gazzo |
 | Abdullah | Ernesto Gonzalez |
+| Abdullah; Ensemble at the Fiesta; Street Vendor | Ernesto Gonzalez |
+| Assistant Instructor; Ensemble at the Fiesta; Guest; Lord Mulligan | Parker Wilson |
 | Ensemble at the Fiesta | Charlotte Jones |
 | Ensemble at the Fiesta | Gluck Sandor |
 | Ensemble at the Fiesta | Antony Vorno |
 | Ensemble at the Fiesta | Martin Balsam |
 | Ensemble at the Fiesta | Mike Gazzo |
+| Ensemble at the Fiesta; Eva; Guest; Passenger | Mary Grey |
+| Ensemble at the Fiesta; Lobo | Ronnie Aul |
+| Ensemble at the Fiesta; Market Woman; Passenger; Street Vendor | Charlotte Jones |
+| Ensemble at the Fiesta; Navigator of the Fugitivo; Street Vendor | Antony Vorno |
+| Ensemble at the Fiesta; Passenger; Street Vendor | Ruth Volner |
+| Ensemble at the Fiesta; Rosita; Street Vendor | Aza Bard |
 | Esmeralda | Barbara Baxley |
 | Guest | Joanna Vischer |
 | Guest | Mary Grey |
+| Guest; Lady Mulligan | Lucille Patton |
 | Gutman | Frank Silvera |
 | Kilroy | Eli Wallach |
 | La Madrecita de los Perdidos | Vivian Nathan |
 | Lady Mulligan | Lucille Patton |
 | Lobo | Ronnie Aul |
 | Lord Mulligan | Parker Wilson |
+| Medical Student; Passenger; Waiter | Page Johnson |
+| Nursie; Passenger; The Loan Shark | Salem Ludwig |
 | Passenger | William Lennard |
 | Passenger | Page Johnson |
 | Passenger | Salem Ludwig |
@@ -391,6 +583,8 @@ No pre-Broadway engagement recorded.
 | Street Vendor | Aza Bard |
 | Street Vendor | Ruth Volner |
 | Survivor | Guy Thomajan |
+| Survivor | Guy Edward Thomajan |
+| The Baron; The Instructor | David J Stewart |
 | The Gypsy | Jennie Goldstein |
 | The Instructor | David J Stewart |
 
@@ -400,10 +594,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Bernardo Ségall |
+| Musical Director | Betty Walberg |
 | composer (incidental music) | Bernardo Ségall |
 | musical director | Betty Walberg |
 
@@ -411,6 +611,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | assistant to the director | Anna Sokolow |
 | director | Elia Kazan |
 
@@ -418,12 +619,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Robert C Schnitzer |
+| Press Representative | Ben Washer |
+| Producer | Ethel Reiner |
 | company manager | Robert C Schnitzer |
 | press representative | Ben Washer |
 | producer | Ethel Reiner |
@@ -433,6 +638,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Guy Edward Thomajan, Seymour Milbert |
 | production stage manager | Seymour Milbert |
 | stage manager | Guy Thomajan |
 
@@ -444,6 +650,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produce4 | Cheryl Crawford |
+| Produced in Association with | Walter P. Chrysler, Jr. |
+| Production Assistant | Hope Abelson |
+| Production Associate | Anderson Lawler |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 | production assistant | Hope Abelson |
 | production associate | Anderson Lawler |

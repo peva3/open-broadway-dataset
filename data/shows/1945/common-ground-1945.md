@@ -122,12 +122,31 @@ people:
       role: "director"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Chodorov"
+      person_id: "27765"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "scenic designer"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Producer"
       name: "Edward Choate"
       person_id: "27764"
   crew: []
@@ -195,6 +214,7 @@ sources:
 | --- | --- |
 | Opened | 1945-04-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-06-23 |
 | Performances | 69 |
 | Intermissions | 0 |
@@ -229,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,18 +261,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Chodorov, Jerome Robbins |
 | director | Jerome Robbins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | scenic designer | George Jenkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward Choate |
 | producer | Edward Choate |
 
 ## Stage Crew
@@ -263,6 +291,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Chodorov |
 | playwright | Edward Chodorov |
 
 ## Box Office

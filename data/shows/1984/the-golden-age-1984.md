@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-03-30"
   opening: "1984-04-12"
   closing: "1984-05-06"
 counts:
-  previews: null
+  previews: 15
   performances: 29
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Tom"
+      performer: "Scott Lafeber"
+      person_id: "99010"
+      covers: null
+      start: null
+      end: null
+    - character: "Isabel Hastings Hoyt"
+      performer: "Betty Low"
+      person_id: "10710"
+      covers: null
+      start: null
+      end: null
+    - character: "Virginia"
+      performer: "Joan Wooters"
+      person_id: "56065"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "Director"
       name: "John Tillinger"
       person_id: "58682"
     - department: "design"
@@ -92,6 +114,22 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Ms. Worth's Hair Design"
+      name: "Paul Huntley Productions, Inc."
+      person_id: "pbp-paulhuntleyproductionsinc"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -99,11 +137,32 @@ people:
     - role: "producer"
       name: "Brent Peek"
       person_id: "12761"
+    - role: "Producer"
+      name: "Nicholas Benton"
+      person_id: "pbp-nicholasbenton"
+    - role: "Producer"
+      name: "Stanley Flink"
+      person_id: "pbp-stanleyflink"
+    - role: "Producer"
+      name: "Brent Peek"
+      person_id: "12761"
+    - role: "Producer"
+      name: "Force Ten Productions, Inc."
+      person_id: "pbp-forcetenproductionsinc"
+    - role: "Original Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "stage manager"
+      name: "Jody Boese"
+      person_id: "56201"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Stage Manager"
       name: "Jody Boese"
       person_id: "56201"
   orchestra: []
@@ -137,11 +196,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -175,7 +231,8 @@ The Golden Age is a 1985 play written by Australian writer and playwright Louis 
 | Field | Value |
 | --- | --- |
 | Opened | 1984-04-12 |
-| Previewed from | — |
+| Previewed from | 1984-03-30 |
+| Previews | 15 |
 | Closed | 1984-05-06 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -202,7 +259,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Isabel Hastings Hoyt | Betty Low | Understudy/Swing |
+| Tom | Scott Lafeber | Understudy/Swing |
+| Virginia | Joan Wooters | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -212,12 +277,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Tillinger |
 | director | John Tillinger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Arden Fingerhut |
+| Ms. Worth's Hair Design | Paul Huntley Productions, Inc. |
+| Scenic Design | Oliver Smith |
 | costume designer | Jane Greenwood |
 | lighting designer | Arden Fingerhut |
 | scenic designer | Oliver Smith |
@@ -226,6 +296,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Don Josephson |
+| Company Manager | Claire Abel |
+| General Manager | Brent Peek Productions |
+| General Press Representative | David Powers |
+| Original Producer | The John F. Kennedy Center for the Performing Arts |
+| Press Representative | Leo Stern |
+| Producer | Brent Peek, Force Ten Productions, Inc., Nicholas Benton, Stanley Flink |
 | advertising | Ash  LeDonne |
 | company manager | Claire Abel |
 | general manager | Brent Peek Productions |
@@ -238,6 +315,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Franklin Keysar |
+| Stage Manager | Jody Boese |
 | production stage manager | Franklin Keysar |
 | stage manager | Jody Boese |
 
@@ -249,6 +328,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Suggested by <i>The Aspern Papers</i> | Henry James |
+| Writer | AR Gurney |
 | production associate | Scott Green |
 | theatre owner / operator | Jack Lawrence |
 
@@ -273,15 +354,13 @@ Francis is eventually sent back to Australia. Having been disillusioned and trau
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

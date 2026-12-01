@@ -7,13 +7,13 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1969-10-02"
-  closing: null
+  closing: "1969-11-29"
 counts:
-  previews: null
+  previews: 3
   performances: 77
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Lunt-Fontanne Theatre"
       city: "New York"
       start: "1969-10-02"
-      end: null
+      end: "1969-11-29"
       note: null
   pre_broadway:
     flagged: false
@@ -132,7 +132,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -162,12 +161,13 @@ sources:
 | --- | --- |
 | Opened | 1969-10-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | 3 |
+| Closed | 1969-11-29 |
 | Performances | 77 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Lunt-Fontanne Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -189,6 +189,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -246,7 +250,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

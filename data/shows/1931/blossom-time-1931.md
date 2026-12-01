@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-03-04"
-  closing: null
+  closing: "1931-03-28"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1931-03-04"
-      end: null
+      end: "1931-03-28"
       note: null
   pre_broadway:
     flagged: false
@@ -247,6 +247,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kranz"
+      performer: "Robert Lee Allen"
+      person_id: "94402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erkmann"
+      performer: "Truman Gaige"
+      person_id: "106273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franz Schubert"
+      performer: "John Charles Gilbert"
+      person_id: "57112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Franz Schober"
+      performer: "Clifford Newdahl"
+      person_id: "19100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Novotny"
+      performer: "Robert E O'Connor"
+      person_id: "94031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kuepelweiser"
+      performer: "Harry Rabke"
+      person_id: "44330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitzi"
+      performer: "Marie Starner"
+      person_id: "73705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Binder"
+      performer: "Maurice Tyler"
+      person_id: "77243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fritzi"
+      performer: "Mary Wilkins"
+      person_id: "76338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vogel"
+      performer: "Joseph Wilkins"
+      person_id: "60106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Violinist"
+      performer: "Howard Samples"
+      person_id: "47528"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -259,10 +336,20 @@ people:
       role: "director (staging)"
       name: "Edward Scanlon"
       person_id: "28274"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Scanlon"
+      person_id: "28274"
   producers:
     - role: "producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -298,7 +385,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -341,12 +427,13 @@ Blossom Time (1940 film), a Swedish drama film
 | --- | --- |
 | Opened | 1931-03-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-03-28 |
 | Performances | 29 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -356,7 +443,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Violinist | Howard Samples |
+| Baron Franz Schober | Clifford Newdahl |
 | Bella Bruna | Gladys Baxter |
+| Binder | Maurice Tyler |
 | Chorus | Agatha Phillips |
 | Chorus | Dorothy Drum |
 | Chorus | Eleanor Lewis |
@@ -372,10 +462,17 @@ No pre-Broadway engagement recorded.
 | Dancer | Peggy Baldwin |
 | Domeyer | Walter Wahl |
 | Erkmann | Trueman Gaige |
+| Erkmann | Truman Gaige |
+| Franz Schubert | John Charles Gilbert |
+| Fritzi | Mary Wilkins |
 | Greta | Marice Christie |
+| Kitzi | Marie Starner |
+| Kranz | Robert Lee Allen |
+| Kuepelweiser | Harry Rabke |
 | Mitzi | Greta Alpeter |
 | Mrs. Coberg | Millie Freeman |
 | Mrs. Kranz | Evelyn Reide |
+| Novotny | Robert E O'Connor |
 | Novotny | Robert O'Connor |
 | Performer | Clifford Newdahl |
 | Performer | Harry Rabke |
@@ -386,6 +483,7 @@ No pre-Broadway engagement recorded.
 | Performer | Mary Wilkins |
 | Performer | Maurice Tyler |
 | Performer | Robert Lee Allen |
+| Vogel | Joseph Wilkins |
 | Von Schwind | Joseph Toner |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -393,6 +491,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -404,6 +506,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Scanlon |
 | director (staging) | Edward Scanlon |
 
 ## Design
@@ -414,6 +517,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -428,6 +532,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dorothy Donnelly |
+| Music | Sigmund Romberg |
+| Source Material | Dr. A. M. Willner, Heinz Reichert |
+| Source Material (Melodies) | Franz Schubert, Heinrich Berte |
 | bookwriter | Dorothy Donnelly |
 | source material (based on arrangements) | Heinrich Berte |
 | source material (based on music) | Franz Schubert |
@@ -452,7 +560,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

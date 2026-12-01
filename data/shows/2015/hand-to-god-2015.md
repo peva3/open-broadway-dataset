@@ -13,13 +13,13 @@ dates:
   opening: "2015-04-07"
   closing: "2016-01-03"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 311
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2015-04-07"
       end: "2016-01-03"
@@ -86,7 +86,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jason/Tyrone"
+      performer: "Steven Boyer"
+      person_id: "101630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timothy"
+      performer: "Michael Oberholtzer"
+      person_id: "79030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bob Saget"
+      person_id: "pbp-bobsaget"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jason/Tyrone; Timothy"
+      performer: "Alex Mandell"
+      person_id: "2516"
+      covers: null
+      start: null
+      end: null
+    - character: "Margery; Jessica"
+      performer: "Pamela Bob"
+      person_id: "86614"
+      covers: null
+      start: null
+      end: null
+    - character: "Pastor Greg"
+      performer: "Beau Baxter"
+      person_id: "8937"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -102,6 +141,18 @@ people:
       role: "director"
       name: "Moritz von Stuelpnagel"
       person_id: "81827"
+    - department: "direction"
+      role: "Director"
+      name: "Moritz von Stuelpnagel"
+      person_id: "81827"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Robert Westley"
+      person_id: "94988"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Taylor Haven Holt"
+      person_id: "pbp-taylorhavenholt"
     - department: "design"
       role: "scenic design"
       name: "Beowulf Boritt"
@@ -118,6 +169,54 @@ people:
       role: "costume design"
       name: "Sydney Maresca"
       person_id: "102555"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sydney Maresca"
+      person_id: "102555"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jeremy Cunningham"
+      person_id: "54722"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Grant Wilcoxen"
+      person_id: "pbp-grantwilcoxen"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jason Lajka"
+      person_id: "pbp-jasonlajka"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jared Rutherford"
+      person_id: "pbp-jaredrutherford"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patrick M. Johnson"
+      person_id: "pbp-patrickmjohnson"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Janie Bullard"
+      person_id: "pbp-janiebullard"
   producers:
     - role: "producer"
       name: "Broadway Global Ventures"
@@ -125,7 +224,64 @@ people:
     - role: "associate producer"
       name: "Lucas McMahon"
       person_id: "69742"
-  crew: []
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Broadway Global Ventures"
+      person_id: "13040"
+    - role: "Producer"
+      name: "CMC"
+      person_id: "pbp-cmc"
+    - role: "Producer"
+      name: "Morris Berchard"
+      person_id: "pbp-morrisberchard"
+    - role: "Producer"
+      name: "Mariano Tolentino Jr."
+      person_id: "73297"
+    - role: "Producer"
+      name: "Stephanie Kramer"
+      person_id: "pbp-stephaniekramer"
+    - role: "Producer"
+      name: "LAMS Productions, Inc."
+      person_id: "pbp-lamsproductionsinc"
+    - role: "Producer"
+      name: "DeSimone/Winkler"
+      person_id: "pbp-desimonewinkler"
+    - role: "Producer"
+      name: "Joan Raffe &amp; Jhett Tolentino"
+      person_id: "pbp-joanraffeampjhetttolentino"
+    - role: "Producer"
+      name: "Timothy Laczynski"
+      person_id: "pbp-timothylaczynski"
+    - role: "Producer"
+      name: "Lily Fan"
+      person_id: "pbp-lilyfan"
+    - role: "Producer"
+      name: "Ayal Miodovnik"
+      person_id: "pbp-ayalmiodovnik"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "The Ensemble Studio Theatre"
+      person_id: "pbp-theensemblestudiotheatre"
+    - role: "Producer"
+      name: "MCC Theater"
+      person_id: "70890"
+    - role: "Associate Producer"
+      name: "Lucas McMahon"
+      person_id: "69742"
+  crew:
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Assistant Stage Manager"
+      name: "Jenn McNeil"
+      person_id: "54413"
+    - role: "Production Stage Manager"
+      name: "Charles M. Turner III"
+      person_id: "16671"
   orchestra: []
   replacements: []
 box_office:
@@ -446,12 +602,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -477,7 +630,7 @@ sources:
 
 # Hand to God
 
-*Original play · opened 07 April 2015 at the Booth Theatre (Broadway), New York*
+*Original play · opened 07 April 2015 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -489,11 +642,12 @@ Hand to God is a play written by Robert Askins. The play was produced Off-Broadw
 | --- | --- |
 | Opened | 2015-04-07 |
 | Previewed from | 2015-03-14 |
+| Previews | 26 |
 | Closed | 2016-01-03 |
-| Performances | unknown |
+| Performances | 311 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -505,6 +659,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Jason and Tyrone | Steven Boyer |
+| Jason/Tyrone | Steven Boyer |
 | Jessica | Pamela Bob |
 | Jessica | Sarah Stiles |
 | Margery | Geneva Carr |
@@ -512,12 +667,22 @@ No pre-Broadway engagement recorded.
 | Pastor Greg | Beau Baxter |
 | Timmy | Michael Oberholtzer |
 | Timothy | Alex Mandell |
+| Timothy | Michael Oberholtzer |
+| Unnamed role | Bob Saget |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jason/Tyrone; Timothy | Alex Mandell | Understudy/Swing |
+| Margery; Jessica | Pamela Bob | Understudy/Swing |
+| Pastor Greg | Beau Baxter | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -527,6 +692,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Taylor Haven Holt |
+| Director | Moritz von Stuelpnagel |
+| Fight Director | Robert Westley |
 | director | Moritz von Stuelpnagel |
 | producer (artistic director, mcc theater) | Bernard Telsey |
 | producer (executive director, mcc theater) | Blake West |
@@ -535,6 +703,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Patrick M. Johnson |
+| Assistant Set Designer | Jared Rutherford, Jason Lajka |
+| Assistant Sound Designer | Janie Bullard |
+| Associate Lighting Designer | Grant Wilcoxen, Jeremy Cunningham |
+| Associate Set Designer | Alexis Distler |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | Sydney Maresca |
+| Lighting Design | Jason Lyons |
+| Scenic Design | Beowulf Boritt |
+| Sound Design | Jill Bc Du Boff |
 | costume design | Sydney Maresca |
 | lighting design | Jason Lyons |
 | scenic design | Beowulf Boritt |
@@ -544,13 +722,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing/Insights | AKA |
+| Associate Producer | Lucas McMahon |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Brig Berney, Jeff Klein, Jim Brady |
+| General Manager | Corker Group LLC, John S Corker |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Andrew Esposito, Lily Robinson, Michael Jorgensen, Rick Miramontez, Scott Braun |
+| Producer | Ayal Miodovnik, Broadway Global Ventures, CMC, DeSimone/Winkler, JAM Theatricals, Joan Raffe &amp; Jhett Tolentino, Kevin McCollum, LAMS Productions, Inc., Lily Fan, MCC Theater, Mariano Tolentino Jr., Morris Berchard, Stephanie Kramer, The Ensemble Studio Theatre, Timothy Laczynski |
 | associate producer | Lucas McMahon |
 | general manager | Llc Corker Group |
 | producer | Broadway Global Ventures |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jenn McNeil |
+| Production Stage Manager | Charles M. Turner III, James FitzSimmons |
 
 ## Orchestra
 
@@ -560,6 +749,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Alex Mandell, James FitzSimmons |
+| Playwright | Robert Askins |
+| Production Photographer | Joan Marcus |
+| Production Prop Supervisor | Susan Barras |
+| Production Supervisor | Brian Lynch, Theatretech, Inc. |
+| Puppet Design | Marte Johanne Ekhougen |
+| Puppet Design Assistant | Dorthy Thielsen, Kathleen Doyle |
+| Special FX | The Specialist Ltd. |
+| Vocal Coach | Ellen Lettrich |
 | fight direction | Robert Westley |
 | playwright | Robert Askins |
 | puppet design | Marte Johanne Ekhougen |
@@ -611,13 +809,9 @@ The rest of the group gathers in …
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

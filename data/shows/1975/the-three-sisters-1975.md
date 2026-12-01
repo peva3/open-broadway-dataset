@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-11-03"
   opening: "1975-11-04"
   closing: "1975-11-08"
 counts:
-  previews: null
+  previews: 1
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -184,12 +184,82 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Rode; Solyony"
+      performer: "Robert Bacigalupi"
+      person_id: "93727"
+      covers: null
+      start: null
+      end: null
+    - character: "Olga"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      covers: null
+      start: null
+      end: null
+    - character: "Dounyasha; Natalya Ivanovna"
+      performer: "Cynthia Dickason"
+      person_id: "20197"
+      covers: null
+      start: null
+      end: null
+    - character: "Fedotik; Member of the Prozorov Household"
+      performer: "Gerald Gutierrez"
+      person_id: "39886"
+      covers: null
+      start: null
+      end: null
+    - character: "Chebutykin"
+      performer: "J W Harper"
+      person_id: "49804"
+      covers: null
+      start: null
+      end: null
+    - character: "Anfisa; Irina"
+      performer: "Elaine Hausman"
+      person_id: "28882"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron Tuzenbach; Vershinin"
+      performer: "Kevin Kline"
+      person_id: "63655"
+      covers: null
+      start: null
+      end: null
+    - character: "Masha"
+      performer: "Mary Lou Rosato"
+      person_id: "76007"
+      covers: null
+      start: null
+      end: null
+    - character: "Kulygin"
+      performer: "Nicolas Surovy"
+      person_id: "84763"
+      covers: null
+      start: null
+      end: null
+    - character: "Ferapont"
+      performer: "Michael Tolaydo"
+      person_id: "79234"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrei Prozorov"
+      performer: "Sam Tsoutsouvas"
+      person_id: "98221"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "music"
+      role: "Musical Director"
       name: "Gerald Gutierrez"
       person_id: "39886"
     - department: "direction"
@@ -200,6 +270,30 @@ people:
       role: "technical director"
       name: "Richard Elkow"
       person_id: "92689"
+    - department: "direction"
+      role: "Director"
+      name: "Boris Tumarin"
+      person_id: "12506"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Richard Elkow"
+      person_id: "92689"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Producing Director"
+      name: "Margot Harley"
+      person_id: "72877"
+    - department: "direction"
+      role: "Executive Director"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - department: "direction"
+      role: "Producing Director"
+      name: "F G Harley"
+      person_id: "33184"
     - department: "design"
       role: "lighting designer"
       name: "David F Segal"
@@ -216,10 +310,29 @@ people:
       role: "hair designer"
       name: "John Quaglia"
       person_id: "58371"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Hair Designer"
+      name: "John D Quaglia"
+      person_id: "57215"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Acting Company"
+      person_id: "103661"
   crew:
     - role: "production stage manager"
       name: "Howard Crampton Smith"
@@ -230,8 +343,21 @@ people:
     - role: "stage manager"
       name: "Sam Clester"
       person_id: "98058"
+    - role: "Stage Manager"
+      name: "Howard Crampton Smith"
+      person_id: "47384"
+    - role: "Stage Manager"
+      name: "Sam Clester"
+      person_id: "98058"
+    - role: "Assistant Stage Manager"
+      name: "Jo Mayer"
+      person_id: "55768"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Glynis Bell"
+      person_id: "41177"
+      character: "Anfisa"
 box_office:
   source: null
   first_week: null
@@ -261,12 +387,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -292,7 +415,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1975-11-04 |
-| Previewed from | — |
+| Previewed from | 1975-11-03 |
+| Previews | 1 |
 | Closed | 1975-11-08 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -335,18 +459,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrei Prozorov | Sam Tsoutsouvas | Understudy/Swing |
+| Anfisa; Irina | Elaine Hausman | Understudy/Swing |
+| Baron Tuzenbach; Vershinin | Kevin Kline | Understudy/Swing |
+| Chebutykin | J W Harper | Understudy/Swing |
+| Dounyasha; Natalya Ivanovna | Cynthia Dickason | Understudy/Swing |
+| Fedotik; Member of the Prozorov Household | Gerald Gutierrez | Understudy/Swing |
+| Ferapont | Michael Tolaydo | Understudy/Swing |
+| Kulygin | Nicolas Surovy | Understudy/Swing |
+| Masha | Mary Lou Rosato | Understudy/Swing |
+| Olga | Glynis Bell | Understudy/Swing |
+| Rode; Solyony | Robert Bacigalupi | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anfisa | Glynis Bell | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gerald Gutierrez |
 | musical director | Gerald Gutierrez |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | John Houseman |
+| Director | Boris Tumarin |
+| Executive Director | Porter Van Zandt |
+| Producing Director | F G Harley, Margot Harley |
+| Technical Director | Richard Elkow |
 | director | Boris Tumarin |
 | technical director | Richard Elkow |
 
@@ -354,6 +502,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John David Ridge |
+| Hair Designer | John D Quaglia |
+| Lighting Design | David F Segal |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | John David Ridge |
 | hair designer | John Quaglia |
 | lighting designer | David F Segal |
@@ -363,6 +515,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Michael DeLuise, The Blaine Thompson Agency |
+| Company Manager | Manny Kladitis |
+| General Press Representative | Gifford / Wallace, Inc. |
+| Producer | The Acting Company |
 | advertising | Michael DeLuise |
 | company manager | Manny Kladitis |
 | general press representative | Inc. Gifford / Wallace |
@@ -372,6 +528,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jo Mayer |
+| Stage Manager | Howard Crampton Smith, Sam Clester |
 | assistant stage manager | Jo Mayer |
 | production stage manager | Howard Crampton Smith |
 | stage manager | Sam Clester |
@@ -384,6 +542,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dances staged | Elizabeth Keen |
+| Translator | Leonid Kipnis, Tyrone Guthrie |
+| Voice Consultant | Elizabeth Smith |
+| Writer | Anton Chekhov |
 | theatre owner / operator | Rebekah Harkness |
 
 ## Box Office
@@ -404,8 +566,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -413,7 +573,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

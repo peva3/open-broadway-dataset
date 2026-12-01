@@ -597,6 +597,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Patricia Marshall"
+      person_id: "87043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frederick Kaufman"
+      person_id: "36954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Ensemble"
+      performer: "Claire Wilkins"
+      person_id: "18431"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -613,12 +634,36 @@ people:
       role: "music arranger"
       name: "Paul Van Loan"
       person_id: "88061"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Mendoza"
+      person_id: "22056"
     - department: "direction"
       role: "director (staging)"
       name: "Catherine Littlefield"
       person_id: "15412"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Dorothie Littlefield"
+      person_id: "24829"
+    - department: "direction"
+      role: "Staging"
+      name: "William H Burke"
+      person_id: "110730"
+    - department: "direction"
+      role: "Staging"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Skating Director"
+      name: "May Judels"
+      person_id: "77686"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Dorothie Littlefield"
       person_id: "24829"
     - department: "design"
@@ -633,8 +678,26 @@ people:
       role: "costume designer"
       name: "Grace Houston"
       person_id: "41564"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bruno Maine"
+      person_id: "13280"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eugene Braun"
+      person_id: "32321"
   producers:
     - role: "producer"
+      name: "Arthur M Wirtz"
+      person_id: "7161"
+    - role: "Producer"
+      name: "Sonja Henie"
+      person_id: "pbp-sonjahenie"
+    - role: "Producer"
       name: "Arthur M Wirtz"
       person_id: "7161"
   crew: []
@@ -710,6 +773,7 @@ Hats Off to Ice was an ice show originally conceived by figure skating champion 
 | --- | --- |
 | Opened | 1944-06-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-04-02 |
 | Performances | 889 |
 | Intermissions | 0 |
@@ -742,6 +806,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Alice Farrar |
 | Ensemble | Fred Griffith |
 | Ensemble | Fred Kaufman |
+| Ensemble | Frederick Kaufman |
 | Ensemble | Garry Kerman |
 | Ensemble | George Wagner |
 | Ensemble | Gordon Harris |
@@ -802,10 +867,12 @@ No pre-Broadway engagement recorded.
 | Performer | John Patterson |
 | Performer | Lucille Page |
 | Performer | Pat Marshall |
+| Performer | Patricia Marshall |
 | Performer | Paul Castle |
 | Performer | Peggy Whight |
 | Performer | Robert Uksila |
 | Performer | Rudy Richards |
+| Performer; Ensemble | Claire Wilkins |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -813,10 +880,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | David Mendoza |
 | lyricist | James Littlefield |
 | music arranger | Paul Van Loan |
 | musical director | David Mendoza |
@@ -825,6 +897,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Dorothie Littlefield |
+| Choreographer | Catherine Littlefield |
+| Skating Director | May Judels |
+| Staging | Catherine Littlefield, William H Burke |
 | assistant choreographer | Dorothie Littlefield |
 | director (staging) | Catherine Littlefield |
 
@@ -832,6 +908,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Grace Houston |
+| Lighting Design | Eugene Braun |
+| Scenic Design | Bruno Maine |
 | costume designer | Grace Houston |
 | lighting designer | Eugene Braun |
 | scenic designer | Bruno Maine |
@@ -840,6 +919,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur M Wirtz, Sonja Henie |
 | producer | Arthur M Wirtz |
 
 ## Stage Crew
@@ -852,7 +932,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | James Littlefield, John Fortis |
+| Music | James Littlefield, John Fortis |
+| Music Arrangements | Paul Van Loan |
 
 ## Box Office
 

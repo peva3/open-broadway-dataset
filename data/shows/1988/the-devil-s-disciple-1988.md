@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-10-21"
   opening: "1988-11-13"
   closing: "1989-02-19"
 counts:
-  previews: null
+  previews: 26
   performances: 113
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1988-11-13"
       end: "1989-02-19"
@@ -156,7 +156,110 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lee Richardson"
+      person_id: "65713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Philip Casnoff"
+      person_id: "89686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Cunningham"
+      person_id: "57197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Grant Albrecht"
+      person_id: "41803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brudenell; Officer; William Dudgeon"
+      performer: "David Cryer"
+      person_id: "21649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Robert Emmet"
+      person_id: "pbp-robertemmet"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer; Titus Dudgeon"
+      performer: "Russell Leib"
+      person_id: "96971"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Christie; Sergeant"
+      performer: "Grant Albrecht"
+      person_id: "41803"
+      covers: null
+      start: null
+      end: null
+    - character: "General Burgoyne"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      covers: null
+      start: null
+      end: null
+    - character: "Anthony Anderson"
+      performer: "David Cryer"
+      person_id: "21649"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Dudgeon"
+      performer: "Robert Emmet"
+      person_id: "pbp-robertemmet"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Dudgeon"
+      performer: "Carol Goodheart"
+      person_id: "14725"
+      covers: null
+      start: null
+      end: null
+    - character: "Essie; Judith Anderson"
+      performer: "Chandra Lee"
+      person_id: "15804"
+      covers: null
+      start: null
+      end: null
+    - character: "Lawyer Hawkins; Major Swindon"
+      performer: "Russell Leib"
+      person_id: "96971"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Titus Dudgeon; Mrs. William Dudgeon"
+      performer: "Connie Roderick"
+      person_id: "19468"
+      covers: null
+      start: null
+      end: null
+    - character: "Brudenell; Titus Dudgeon; William Dudgeon"
+      performer: "Tom Sminkey"
+      person_id: "105619"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -168,6 +271,22 @@ people:
       role: "circle in the square director of marketing"
       name: "William Schaeffer"
       person_id: "111456"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Bill Schaeffer"
+      person_id: "pbp-billschaeffer"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Producing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "lighting designer"
       name: "Curt Ostermann"
@@ -180,10 +299,33 @@ people:
       role: "costume designer"
       name: "Zack Brown"
       person_id: "112489"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Curt Ostermann"
+      person_id: "20118"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Bill Braden"
@@ -191,6 +333,12 @@ people:
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Stage Manager"
+      name: "Bill Braden"
+      person_id: "11049"
   orchestra: []
   replacements: []
 box_office:
@@ -306,11 +454,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -335,7 +480,7 @@ sources:
 
 # The Devil's Disciple
 
-*Revival play · opened 13 November 1988 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 13 November 1988 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -346,12 +491,13 @@ The Devil's Disciple  is an 1897 play written by Irish dramatist George Bernard 
 | Field | Value |
 | --- | --- |
 | Opened | 1988-11-13 |
-| Previewed from | — |
+| Previewed from | 1988-10-21 |
+| Previews | 26 |
 | Closed | 1989-02-19 |
 | Performances | 113 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -364,6 +510,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anthony Anderson | Remak Ramsay |
 | Brudenell | David Cryer |
+| Brudenell; Officer; William Dudgeon | David Cryer |
 | Christie | Adam LeFevre |
 | Essie | Marguerite Kelly |
 | General Burgoyne | Philip Bosco |
@@ -374,18 +521,38 @@ No pre-Broadway engagement recorded.
 | Mrs. Titus Dudgeon | Chandra Lee |
 | Mrs. William Dudgeon | Carol Goodheart |
 | Officer | Russell Leib |
+| Officer; Titus Dudgeon | Russell Leib |
 | Richard Dudgeon | Victor Garber |
 | Sergeant | Paul Ukena Jr. |
+| Soldier | Grant Albrecht |
 | Soldier | J Grant Albrecht |
 | Soldier | "ii" Robert Emmet |
+| Soldier | Robert Emmet |
 | Townsperson | Tom Sminkey |
 | Townsperson | Connie Roderick |
+| Unnamed role | John Cunningham |
+| Unnamed role | Lee Richardson |
+| Unnamed role | Philip Casnoff |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anthony Anderson | David Cryer | Understudy/Swing |
+| Brudenell; Titus Dudgeon; William Dudgeon | Tom Sminkey | Understudy/Swing |
+| Christie; Sergeant | Grant Albrecht | Understudy/Swing |
+| Essie; Judith Anderson | Chandra Lee | Understudy/Swing |
+| General Burgoyne | Richard Clarke | Understudy/Swing |
+| Lawyer Hawkins; Major Swindon | Russell Leib | Understudy/Swing |
+| Mrs. Dudgeon | Carol Goodheart | Understudy/Swing |
+| Mrs. Titus Dudgeon; Mrs. William Dudgeon | Connie Roderick | Understudy/Swing |
+| Richard Dudgeon | Robert Emmet | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -395,6 +562,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Stephen Porter |
+| Director of Marketing | Bill Schaeffer |
+| Producing Director | Paul Libin |
 | circle in the square director of marketing | William Schaeffer |
 | director | Stephen Porter |
 
@@ -402,6 +573,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Zack Brown |
+| Hair Design | Paul Huntley |
+| Lighting Design | Curt Ostermann |
+| Scenic Design | Zack Brown |
+| Wig Design | Paul Huntley |
 | costume designer | Zack Brown |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Curt Ostermann |
@@ -410,6 +586,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Susan Elrod |
+| Press Representative | Leo Stern |
+| Producer | Circle in the Square |
+| Senior Press Agent | Merle Debuskey |
 | advertising | The Golden Group |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | Leo Stern |
@@ -421,6 +603,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Wm. Hare |
+| Stage Manager | Bill Braden |
 | production stage manager | Hare |
 | stage manager | Bill Braden |
 
@@ -432,6 +616,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Vocal Coach | Nora Dunfee |
+| Writer | George Bernard Shaw |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Nora Dunfee |
 
@@ -466,14 +652,10 @@ The setting is in the Fall of 1777, during the Saratoga Campaign.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

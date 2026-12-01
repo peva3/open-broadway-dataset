@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1960-02-29"
       end: "1960-03-12"
@@ -149,7 +149,27 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancer; Waiter"
+      performer: "Val Ruffino"
+      person_id: "106537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Policeman"
+      performer: "Mark Slade"
+      person_id: "74806"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dancer"
+      performer: "Barbara Davis"
+      person_id: "8197"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,8 +177,16 @@ people:
       role: "composer (incidental music)"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Director"
       name: "Joshua Logan"
       person_id: "60363"
     - department: "design"
@@ -177,6 +205,26 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Associate Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -184,6 +232,12 @@ people:
     - role: "producer"
       name: "Robert Fryer"
       person_id: "94126"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Lawrence Carr"
+      person_id: "65265"
   crew:
     - role: "stage manager"
       name: "Howard Whitfield"
@@ -194,6 +248,12 @@ people:
     - role: "assistant stage manager"
       name: "Val Ruffino"
       person_id: "106537"
+    - role: "Stage Manager"
+      name: "Howard Whitfield"
+      person_id: "47567"
+    - role: "Production Manager"
+      name: "Robert Linden"
+      person_id: "94425"
   orchestra: []
   replacements: []
 box_office:
@@ -240,12 +300,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -266,7 +324,7 @@ sources:
 
 # There Was a Little Girl
 
-*Original play · opened 29 February 1960 at the Cort Theatre (Broadway), New York*
+*Original play · opened 29 February 1960 at the Cort Theatre, New York*
 
 ## Run
 
@@ -274,11 +332,12 @@ sources:
 | --- | --- |
 | Opened | 1960-02-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-03-12 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -294,6 +353,8 @@ No pre-Broadway engagement recorded.
 | Dancer | Mark Slade |
 | Dancer | Barbara Davis |
 | Dancer | Sharon Forsmoe |
+| Dancer; Policeman | Mark Slade |
+| Dancer; Waiter | Val Ruffino |
 | Harry Adams | Michael Vandever |
 | Lt. Goldman | William Adler |
 | Lucille Newton | Joey Heatherton |
@@ -311,24 +372,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Barbara Davis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Joshua Logan |
 | director | Joshua Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Designer to Mr. Mielziner | John Harvey |
+| Costume Design | Patton Campbell |
+| Hair Design | Ronald Demann |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant scenic designer | Ming Cho Lee |
 | costume designer | Patton Campbell |
 | hair designer | Ronald De Mann |
@@ -338,6 +412,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, Fred Golden |
+| Company Manager | David Lawlor |
+| General Manager | Ben F Stein |
+| Press Representative | Betty Lee Hunt |
+| Producer | Lawrence Carr, Robert Fryer |
 | advertising | Don Josephson |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | David Lawlor |
@@ -349,6 +428,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Robert Linden |
+| Stage Manager | Howard Whitfield |
 | assistant stage manager | Val Ruffino |
 | production manager | Robert Linden |
 | stage manager | Howard Whitfield |
@@ -361,6 +442,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Christopher Davis |
+| Writer | Daniel Taradash |
 | assistant to mr. logan | Joseph Curtis |
 | playwright | Daniel Taradash |
 | theatre owner / operator | The Shubert Organization |
@@ -390,14 +473,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

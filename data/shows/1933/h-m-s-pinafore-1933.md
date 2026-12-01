@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1933-05-08"
       end: "1933-05-20"
@@ -304,6 +304,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Josephine the Captain's Daughter"
+      performer: "Ruth Altman"
+      person_id: "97036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Bobstay"
+      performer: "Frederic Persson"
+      person_id: "36828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensmeble"
+      performer: "Catherine Cale"
+      person_id: "15325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Cardini"
+      person_id: "57075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frank Clarke"
+      person_id: "35304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Harrison Fuller"
+      person_id: "43679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Rudolph Glaisek"
+      person_id: "96797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Tom Green"
+      person_id: "pbp-tomgreen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frederick Grieve"
+      person_id: "36927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Gus Loring"
+      person_id: "42195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bert Melrose"
+      person_id: "9895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Leo Nash"
+      person_id: "66119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Basil Prock"
+      person_id: "8675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Donald Smith"
+      person_id: "24375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Norman Van Emburgh"
+      person_id: "85514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Willard"
+      person_id: "58836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Hobson Young"
+      person_id: "47107"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -316,12 +435,31 @@ people:
       role: "bookwriter/lyricist"
       name: "William S Gilbert"
       person_id: "111432"
+    - department: "music"
+      role: "Conductor"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "J Albert Hurley"
+      person_id: "49240"
     - department: "direction"
       role: "director"
       name: "Lee Daly"
       person_id: "65593"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Lee Daly"
+      person_id: "65593"
   producers:
     - role: "producer"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - role: "Producer"
       name: "Milton Aborn"
       person_id: "80047"
   crew: []
@@ -384,7 +522,7 @@ sources:
 
 # H.M.S. Pinafore
 
-*Revival musical · opened 08 May 1933 at the St. James Theatre (Broadway), New York*
+*Revival musical · opened 08 May 1933 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -398,11 +536,12 @@ Drawing on several of his earlier "Bab Ballad" poems, Gilbert imbued this plot w
 | --- | --- |
 | Opened | 1933-05-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-05-20 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -413,8 +552,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bill Bobstay | Frederic Persson |
 | Bill Bobstay | Frederick Persson |
 | Captain Corcoran | Allen Waterous |
+| Chorus | Donald Smith |
+| Chorus | Frank Clarke |
+| Chorus | Frederick Grieve |
+| Chorus | Gus Loring |
+| Chorus | Harrison Fuller |
+| Chorus | Hobson Young |
+| Chorus | John Cardini |
+| Chorus | John Willard |
+| Chorus | Leo Nash |
+| Chorus | Norman Van Emburgh |
+| Chorus | Basil Prock |
+| Chorus | Rudolph Glaisek |
+| Chorus | Bert Melrose |
+| Chorus | Tom Green |
 | Cousin Hebe | Laura Ferguson |
 | Dick Deadeye | William Danforth |
 | Ensemble | Adele Story |
@@ -432,7 +586,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Paula Rodes |
 | Ensemble | Pearl Olmstead |
 | Ensemble | Rebecca Wilkison |
+| Ensmeble | Catherine Cale |
 | Josephine | Ruth Altman |
+| Josephine the Captain's Daughter | Ruth Altman |
 | Little Buttercup | Vera Ross |
 | Midshipmate | Ramon Perez |
 | Midshipmate | Royce Perez |
@@ -459,10 +615,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | J Albert Hurley |
+| Conductor | Louis Kroll |
 | bookwriter/lyricist | William S Gilbert |
 | musical director | Louis Kroll |
 
@@ -470,6 +632,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Director | Lee Daly |
+| Staging | Milton Aborn |
 | director | Lee Daly |
 
 ## Design
@@ -480,6 +644,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | William G Tisdale |
+| Press Representative | Charles Baker |
+| Producer | Milton Aborn |
 | producer | Milton Aborn |
 
 ## Stage Crew
@@ -494,6 +661,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 
 ## Box Office

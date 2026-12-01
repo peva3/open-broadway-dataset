@@ -13,13 +13,13 @@ dates:
   opening: "2019-11-20"
   closing: "2020-01-05"
 counts:
-  previews: null
-  performances: 0
+  previews: 12
+  performances: 57
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2019-11-20"
       end: "2020-01-05"
@@ -149,10 +149,107 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ghost of Christmas Present; Mrs. Fezziwig"
+      performer: "LaChanze"
+      person_id: "64465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George; Young Ebenezer"
+      performer: "Dan Piering"
+      person_id: "20724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father; Marley"
+      performer: "Chris Hoch"
+      person_id: "17717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Matthew Labanca"
+      person_id: "76721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ferdy; Nicholas"
+      performer: "Alex Nee"
+      person_id: "2526"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Cratchit; Jess"
+      performer: "Celia Mei Rubin"
+      person_id: "15728"
+      covers: null
+      start: null
+      end: null
+    - character: "Ghost of Christmas Past; Ghost of Christmas Present; Mrs. Fezziwig"
+      performer: "Erica Dorfler"
+      person_id: "31294"
+      covers: null
+      start: null
+      end: null
+    - character: "Ebenezer Scrooge"
+      performer: "Dashiell Eaves"
+      person_id: "21374"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Fan; Belle"
+      performer: "Hannah Elless"
+      person_id: "43066"
+      covers: null
+      start: null
+      end: null
+    - character: "Father; Marley"
+      performer: "Evan Harrington"
+      person_id: "32708"
+      covers: null
+      start: null
+      end: null
+    - character: "Ebenezer Scrooge; Ferdy; Nicholas; Fezziwig"
+      performer: "Chris Hoch"
+      person_id: "17717"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred; Bob Cratchit; George; Young Ebenezer"
+      performer: "Alex Nee"
+      person_id: "2526"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Gacetta"
+      person_id: "78682"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Paul Staroba"
+      person_id: "88017"
+    - department: "music"
+      role: "Music Director"
+      name: "Michael Gacetta"
+      person_id: "78682"
+    - department: "music"
+      role: "Composer/Orchestrator/Arranger"
+      name: "Chris Nightingale"
+      person_id: "pbp-chrisnightingale"
+    - department: "music"
+      role: "Associate Musical Supervisor"
+      name: "Will Stuart"
+      person_id: "pbp-willstuart"
     - department: "direction"
       role: "movement director"
       name: "Lizzi Gee"
@@ -161,6 +258,26 @@ people:
       role: "director"
       name: "Matthew Warchus"
       person_id: "76790"
+    - department: "direction"
+      role: "Director"
+      name: "Matthew Warchus"
+      person_id: "76790"
+    - department: "direction"
+      role: "U.K. Associate Director"
+      name: "Jamie Manton"
+      person_id: "pbp-jamiemanton"
+    - department: "direction"
+      role: "U.S. Associate Director"
+      name: "Thomas Caruso"
+      person_id: "104391"
+    - department: "direction"
+      role: "Voice and Dialect Director"
+      name: "Andrew Wade"
+      person_id: "4817"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Victoria Cairl"
+      person_id: "pbp-victoriacairl"
     - department: "design"
       role: "lighting designer"
       name: "Hugh Vanstone"
@@ -173,9 +290,169 @@ people:
       role: "sound designer"
       name: "Simon Baker"
       person_id: "100271"
-  producers: []
-  crew: []
-  orchestra: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Wigs, Hair, & Make-up Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "U.K. Associate Scenic Designer"
+      name: "Ben Davies"
+      person_id: "pbp-bendavies"
+    - department: "design"
+      role: "U.S. Associate Scenic Designer"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "U.K. Associate Costume Designer"
+      name: "Irene Bohan"
+      person_id: "48397"
+    - department: "design"
+      role: "U.S. Associate Costume Designer"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Maria Kenny"
+      person_id: "pbp-mariakenny"
+    - department: "design"
+      role: "U.K. Associate Lighting Designer"
+      name: "Sam Waddington"
+      person_id: "pbp-samwaddington"
+    - department: "design"
+      role: "U.S. Associate Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jessica Creager"
+      person_id: "pbp-jessicacreager"
+  producers:
+    - role: "Producer"
+      name: "Nathan Gehan"
+      person_id: "83920"
+    - role: "Producer"
+      name: "Tom Smedes"
+      person_id: "105618"
+    - role: "Producer"
+      name: "Heather Shields"
+      person_id: "pbp-heathershields"
+    - role: "Producer"
+      name: "Jamison Scott"
+      person_id: "52375"
+    - role: "Producer"
+      name: "Catherine Schreiber"
+      person_id: "15458"
+    - role: "Co-Producer"
+      name: "Peter Stern"
+      person_id: "89438"
+    - role: "Co-Producer"
+      name: "Cornice Productions"
+      person_id: "pbp-corniceproductions"
+    - role: "Co-Producer"
+      name: "Xin Wen"
+      person_id: "pbp-xinwen"
+    - role: "Co-Producer"
+      name: "Jack Lane"
+      person_id: "pbp-jacklane"
+    - role: "Co-Producer"
+      name: "InStone Productions"
+      person_id: "pbp-instoneproductions"
+    - role: "Co-Producer"
+      name: "Nancy Gibbs/Joseph Longthorne"
+      person_id: "pbp-nancygibbsjosephlongthorne"
+    - role: "Co-Producer"
+      name: "Mark Lonow &amp; JoAnne Astrow"
+      person_id: "pbp-marklonowampjoanneastrow"
+    - role: "Co-Producer"
+      name: "J. Scott &amp; Sylvia G. Bechtel"
+      person_id: "pbp-jscottampsylviagbechtel"
+    - role: "Co-Producer"
+      name: "Walport Productions"
+      person_id: "pbp-walportproductions"
+    - role: "Co-Producer"
+      name: "Alexandra Weinstein &amp; Tobi Pilavin Weinstein"
+      person_id: "pbp-alexandraweinsteinamptobipilavinweinstein"
+    - role: "Co-Producer"
+      name: "Propaganda Productions/42nd.Club"
+      person_id: "pbp-propagandaproductions42ndclub"
+    - role: "Co-Producer"
+      name: "CHKL Productions/Louise H. Beard &amp; Seriff Productions"
+      person_id: "pbp-chklproductionslouisehbeardampseriffproductions"
+    - role: "Co-Producer"
+      name: "Mark Lippman"
+      person_id: "pbp-marklippman"
+    - role: "Co-Producer"
+      name: "Fiona Howe Rudin/Sammy Lopez"
+      person_id: "pbp-fionahowerudinsammylopez"
+    - role: "Co-Producer"
+      name: "David Lambert/Shawn Arani"
+      person_id: "pbp-davidlambertshawnarani"
+    - role: "Co-Producer"
+      name: "Brian Mutert &amp; Derek Perrigo/Gary &amp; Reenie Heath"
+      person_id: "pbp-brianmutertampderekperrigogaryampreenieheath"
+    - role: "Producer"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
+    - role: "Associate Producer"
+      name: "Chase Thomas"
+      person_id: "pbp-chasethomas"
+    - role: "Co-Producer"
+      name: "Beth Lenke/Wolfstone Productions"
+      person_id: "pbp-bethlenkewolfstoneproductions"
+    - role: "Co-Producer"
+      name: "CHK Productions/Louise H. Beard &amp; Seriff Productions"
+      person_id: "pbp-chkproductionslouisehbeardampseriffproductions"
+  crew:
+    - role: "Production Stage Manager"
+      name: "David Lober"
+      person_id: "22000"
+    - role: "Stage Manager"
+      name: "Melissa M Spengler"
+      person_id: "78105"
+    - role: "Assistant Stage Manager"
+      name: "Joan Wyatt"
+      person_id: "pbp-joanwyatt"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Michael Gacetta"
+      person_id: "78682"
+      chair: null
+    - instrument: "Cello"
+      performer: "Summer Boggess"
+      person_id: "101984"
+      chair: null
+    - instrument: "Mandolin"
+      performer: "Hannah Elless"
+      person_id: "43066"
+      chair: null
+    - instrument: "Cello/Bass"
+      performer: "Dan Piering"
+      person_id: "20724"
+      chair: null
+    - instrument: "Clarinet/Bass Clarinet/Whistles"
+      performer: "Sam Sadigursky"
+      person_id: "98189"
+      chair: null
+    - instrument: "Violin"
+      performer: "Chelsea Starbuck Smith"
+      person_id: "pbp-chelseastarbucksmith"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -326,12 +603,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -353,7 +626,7 @@ sources:
 
 # A Christmas Carol
 
-*Original play · opened 20 November 2019 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 20 November 2019 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -361,11 +634,12 @@ sources:
 | --- | --- |
 | Opened | 2019-11-20 |
 | Previewed from | 2019-11-07 |
+| Previews | 12 |
 | Closed | 2020-01-05 |
-| Performances | unknown |
+| Performances | 57 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -380,11 +654,16 @@ No pre-Broadway engagement recorded.
 | Bob Cratchit | Dashiell Eaves |
 | Ebenezer Scrooge | Campbell Scott |
 | Father/Marley | Chris Hoch |
+| Father; Marley | Chris Hoch |
 | Ferdy | Alex Nee |
+| Ferdy; Nicholas | Alex Nee |
 | Fezziwig | Evan Harrington |
 | Fred | Brandon Gill |
+| George | Matthew Labanca |
+| George; Young Ebenezer | Dan Piering |
 | Ghost of Christmas Past | Andrea Martin |
 | Ghost of Christmas Present/Mrs. Fezziwig | LaChanze |
+| Ghost of Christmas Present; Mrs. Fezziwig | LaChanze |
 | Jess | Hannah Elless |
 | Little Fan | Rachel Prather |
 | Mrs. Cratchit | Erica Dorfler |
@@ -398,16 +677,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ebenezer Scrooge | Dashiell Eaves | Understudy/Swing |
+| Ebenezer Scrooge; Ferdy; Nicholas; Fezziwig | Chris Hoch | Understudy/Swing |
+| Father; Marley | Evan Harrington | Understudy/Swing |
+| Fred; Bob Cratchit; George; Young Ebenezer | Alex Nee | Understudy/Swing |
+| Ghost of Christmas Past; Ghost of Christmas Present; Mrs. Fezziwig | Erica Dorfler | Understudy/Swing |
+| Little Fan; Belle | Hannah Elless | Understudy/Swing |
+| Mrs. Cratchit; Jess | Celia Mei Rubin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Conductor | Paul Staroba |
+| Associate Musical Supervisor | Will Stuart |
+| Composer/Orchestrator/Arranger | Chris Nightingale |
+| Conductor | Michael Gacetta |
+| Music Director | Michael Gacetta |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Matthew Warchus |
+| Director of Marketing | Victoria Cairl |
+| U.K. Associate Director | Jamie Manton |
+| U.S. Associate Director | Thomas Caruso |
+| Voice and Dialect Director | Andrew Wade |
 | director | Matthew Warchus |
 | movement director | Lizzi Gee |
 
@@ -415,26 +717,73 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Maria Kenny |
+| Assistant Lighting Designer | Jessica Creager |
+| Costume Design | Rob Howell |
+| Lighting Design | Hugh Vanstone |
+| Scenic Design | Rob Howell |
+| Sound Design | Simon Baker |
+| U.K. Associate Costume Designer | Irene Bohan |
+| U.K. Associate Lighting Designer | Sam Waddington |
+| U.K. Associate Scenic Designer | Ben Davies |
+| U.S. Associate Costume Designer | Nancy Palmatier |
+| U.S. Associate Lighting Designer | Craig Stelzenmuller |
+| U.S. Associate Scenic Designer | Michael Carnahan |
+| Wigs, Hair, & Make-up Design | Campbell Young Associates |
 | lighting designer | Hugh Vanstone |
 | scenic and costume designer | Rob Howell |
 | sound designer | Simon Baker |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | SpotCo |
+| Assistant General Manager | Samuel Dallas |
+| Associate Producer | Chase Thomas |
+| Casting | Jillian Cimini, Jim Carnahan |
+| Co-Producer | Alexandra Weinstein &amp; Tobi Pilavin Weinstein, Beth Lenke/Wolfstone Productions, Brian Mutert &amp; Derek Perrigo/Gary &amp; Reenie Heath, CHK Productions/Louise H. Beard &amp; Seriff Productions, CHKL Productions/Louise H. Beard &amp; Seriff Productions, Cornice Productions, David Lambert/Shawn Arani, Fiona Howe Rudin/Sammy Lopez, InStone Productions, J. Scott &amp; Sylvia G. Bechtel, Jack Lane, Mark Lippman, Mark Lonow &amp; JoAnne Astrow, Nancy Gibbs/Joseph Longthorne, Peter Stern, Propaganda Productions/42nd.Club, Walport Productions, Xin Wen |
+| Company Manager | Deirdre Murphy |
+| General Press Representative | Rubenstein |
+| Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder |
+| Producer | Catherine Schreiber, Heather Shields, Jamison Scott, Nathan Gehan, The Old Vic Theatre, Tom Smedes |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Joan Wyatt |
+| Production Stage Manager | David Lober |
+| Stage Manager | Melissa M Spengler |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Cello | Summer Boggess |
+| Cello/Bass | Dan Piering |
+| Clarinet/Bass Clarinet/Whistles | Sam Sadigursky |
+| Keyboard | Michael Gacetta |
+| Mandolin | Hannah Elless |
+| Violin | Chelsea Starbuck Smith |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Adaptor | Jack Thorne |
+| Based On | Charles Dickens |
+| Dance Captain | Celia Mei Rubin |
+| Drum | Evan Harrington |
+| General Management | 5EE, Nathan Gehan |
+| Movement | Lizzi Gee |
+| Music Coordinator | Howard Joines |
+| Music Copyist | Adriana Grace, Alden Terry, Emily Grishman Music Preparation |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Social Media | Marathon Digital |
+| Synthesizer Technician | Randy Cohen, Randy Cohen Keyboards |
+| Whistles/Accordian | Matthew Labanca |
 | author | Jack Thorne |
 | music and arrangements | Christopher Nightingale |
 
@@ -479,14 +828,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

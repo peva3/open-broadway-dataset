@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-01-06"
-  closing: null
+  closing: "1934-01-13"
 counts:
   previews: null
   performances: 9
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1934-01-06"
-      end: null
+      end: "1934-01-13"
       note: null
   pre_broadway:
     flagged: false
@@ -115,12 +115,23 @@ people:
       role: "director (staging)"
       name: "Rowland Leigh"
       person_id: "96455"
+    - department: "direction"
+      role: "Staging"
+      name: "Rowland Leigh"
+      person_id: "96455"
     - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
   producers:
     - role: "producer"
+      name: "Peggy Fears"
+      person_id: "88547"
+    - role: "Producer"
       name: "Peggy Fears"
       person_id: "88547"
   crew: []
@@ -159,7 +170,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -189,12 +199,13 @@ sources:
 | --- | --- |
 | Opened | 1934-01-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-01-13 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -222,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -230,18 +245,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rowland Leigh |
 | director (staging) | Rowland Leigh |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Peggy Fears |
 | producer | Peggy Fears |
 
 ## Stage Crew
@@ -256,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert Hare Powel |
 | playwright | Robert Hare Powel |
 
 ## Box Office
@@ -276,7 +295,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

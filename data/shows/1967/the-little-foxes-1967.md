@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-10-20"
   opening: "1967-10-26"
   closing: "1968-01-20"
 counts:
-  previews: null
+  previews: 4
   performances: 100
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1967-10-26"
       end: "1968-01-20"
@@ -156,12 +156,113 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Margaret Leighton"
+      person_id: "72521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Felicia Montealegre"
+      person_id: "33584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Hubbard"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Scott McKay"
+      person_id: "99022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Liam Sullivan"
+      person_id: "67116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Geraldine Chaplin"
+      person_id: "pbp-geraldinechaplin"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Birdie Hubbard; Regina Giddens"
+      performer: "Elizabeth Wilson"
+      person_id: "29809"
+      covers: null
+      start: null
+      end: null
+    - character: "Addie"
+      performer: "Ruth Attaway"
+      person_id: "97046"
+      covers: null
+      start: null
+      end: null
+    - character: "Leo Hubbard"
+      performer: "Frank Bayer"
+      person_id: "35210"
+      covers: null
+      start: null
+      end: null
+    - character: "Oscar Hubbard; William Marshall"
+      performer: "John Braden"
+      person_id: "56950"
+      covers: null
+      start: null
+      end: null
+    - character: "Cal"
+      performer: "George Carter"
+      person_id: "38498"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexandra Giddens"
+      performer: "Kathleen Eric"
+      person_id: "62474"
+      covers: null
+      start: null
+      end: null
+    - character: "Horace Giddens"
+      performer: "Ray Fry"
+      person_id: "91512"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin Hubbard"
+      performer: "Robert Symonds"
+      person_id: "94863"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Director"
       name: "Mike Nichols"
       person_id: "79625"
     - department: "design"
@@ -176,10 +277,29 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "stage manager"
       name: "Brent Sutton"
@@ -187,8 +307,21 @@ people:
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Production Stage Manager"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Stage Manager"
+      name: "Frank Bayer"
+      person_id: "35210"
+    - role: "Stage Manager"
+      name: "Brent Sutton"
+      person_id: "12767"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Russell Gold"
+      person_id: "pbp-russellgold"
+      character: "Horace Giddens; William Marshall"
 box_office:
   source: null
   first_week: null
@@ -218,11 +351,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -245,7 +375,7 @@ sources:
 
 # The Little Foxes
 
-*Revival play · opened 26 October 1967 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 26 October 1967 at the Ethel Barrymore Theatre, New York*
 
 ## Summary
 
@@ -256,12 +386,13 @@ The Little Foxes is a 1939 play by Lillian Hellman, considered a classic of 20th
 | Field | Value |
 | --- | --- |
 | Opened | 1967-10-26 |
-| Previewed from | — |
+| Previewed from | 1967-10-20 |
+| Previews | 4 |
 | Closed | 1968-01-20 |
 | Performances | 100 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -287,7 +418,14 @@ No pre-Broadway engagement recorded.
 | Leo Hubbard | Frank Bayer |
 | Leo Hubbard | Austin Pendleton |
 | Oscar Hubbard | E G Marshall |
+| Oscar Hubbard | EG Marshall |
 | Regina Giddens | Anne Bancroft |
+| Unnamed role | EG Marshall |
+| Unnamed role | Felicia Montealegre |
+| Unnamed role | Liam Sullivan |
+| Unnamed role | Margaret Leighton |
+| Unnamed role | Scott McKay |
+| Unnamed role | Geraldine Chaplin |
 | William Marshall | William Prince |
 | William Marshall | John Braden |
 
@@ -295,7 +433,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Addie | Ruth Attaway | Understudy/Swing |
+| Alexandra Giddens | Kathleen Eric | Understudy/Swing |
+| Benjamin Hubbard | Robert Symonds | Understudy/Swing |
+| Birdie Hubbard; Regina Giddens | Elizabeth Wilson | Understudy/Swing |
+| Cal | George Carter | Understudy/Swing |
+| Horace Giddens | Ray Fry | Understudy/Swing |
+| Leo Hubbard | Frank Bayer | Understudy/Swing |
+| Oscar Hubbard; William Marshall | John Braden | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Horace Giddens; William Marshall | Russell Gold | Replacement Performer |
 
 ## Music
 
@@ -305,12 +458,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Nichols |
 | director | Mike Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Ernest Adler |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Patricia Zipprodt |
 | hair designer | Ernest Adler |
 | lighting designer | Howard Bay |
@@ -319,6 +477,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Morry Efron |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Harry Nigro |
+| Producer | Lincoln Center Theater |
 | company manager | Morry Efron |
 | general manager | C Edwin Knill |
 | general press representative | Lee Solters |
@@ -329,6 +492,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Tom Porter |
+| Stage Manager | Brent Sutton, Frank Bayer |
 | production stage manager | Tom Porter |
 | stage manager | Brent Sutton |
 
@@ -340,6 +505,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Marguerite Lamkin |
+| Writer | Lillian Hellman |
 | assistant to miss zipprodt | Patricia Quinn Stuart |
 | assistant to mr. adler | Steve Atha |
 | assistant to mr. bay | Robert Guerra |
@@ -366,15 +533,13 @@ Horace, after discovering this, tells Regina he is going to change his will in f
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

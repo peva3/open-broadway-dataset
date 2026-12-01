@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-11-20"
   opening: "1998-11-23"
   closing: "1999-01-03"
 counts:
-  previews: null
+  previews: 5
   performances: 48
   intermissions: 1
 runtime_minutes: null
@@ -220,7 +220,178 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Captain Hook; Mr. Darling"
+      performer: "Paul Schoeffler"
+      person_id: "87975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mermaid; Mrs. Darling; Wendy (Grown Up)"
+      performer: "Barbara McCulloh"
+      person_id: "8315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liza; Tiger Lily"
+      performer: "Dana Solimando"
+      person_id: "20814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barry Cavanagh"
+      person_id: "8516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane; Tootles"
+      performer: "Aileen Quinn"
+      person_id: "1465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hally McGehean"
+      person_id: "42998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noodler; Indian"
+      performer: "Randy A Davis"
+      person_id: "91345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Jukes; Crocodile; Nana; Indian"
+      performer: "Buck Mason"
+      person_id: "13359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steven Petrillo"
+      person_id: "pbp-stevenpetrillo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecco; Indian"
+      performer: "Tony Spinosa"
+      person_id: "105970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman Starkey; Pirate"
+      performer: "Sam Zeller"
+      person_id: "98240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Pirate"
+      performer: "Jeffrey Elsass"
+      person_id: "54291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Pirate"
+      performer: "Casey Miles Good"
+      person_id: "15243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Pirate"
+      performer: "Brian Shepard"
+      person_id: "12951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Pirate"
+      performer: "Roger Preston Smith"
+      person_id: "95447"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Crocodile; Mr. Smee; Nana"
+      performer: "William Alan Coats"
+      person_id: "110170"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Pan"
+      performer: "Janet Higgins"
+      person_id: "52877"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Hook; Mr. Darling"
+      performer: "Sam Zeller"
+      person_id: "98240"
+      covers: null
+      start: null
+      end: null
+    - character: "Liza; Mermaid; Mrs. Darling; Tiger Lily; Wendy (Grown Up)"
+      performer: "Kim Arnett"
+      person_id: "63778"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Smee"
+      performer: "Roger Preston Smith"
+      person_id: "95447"
+      covers: null
+      start: null
+      end: null
+    - character: "Wendy Darling"
+      performer: "Aileen Quinn"
+      person_id: "1465"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael Darling"
+      performer: "Michael Kirsch"
+      person_id: "78854"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane"
+      performer: "Elisa Sagardia"
+      person_id: "29387"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Twin; 2nd Twin; Curly; Indian; Jane; Tootles"
+      performer: "Michelle Berti"
+      person_id: "79410"
+      covers: null
+      start: null
+      end: null
+    - character: "John Darling; Liza; Slightly"
+      performer: "Doreen Chila"
+      person_id: "24574"
+      covers: null
+      start: null
+      end: null
+    - character: "Gentleman Starkey"
+      performer: "Jeffrey Elsass"
+      person_id: "54291"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -260,6 +431,54 @@ people:
       role: "assistant conductor"
       name: "Michael Rice"
       person_id: "79108"
+    - department: "music"
+      role: "Musical Director (Touring Orchestra)"
+      name: "Craig Barna"
+      person_id: "19951"
+    - department: "music"
+      role: "Conductor (Touring Orchestra)"
+      name: "Craig Barna"
+      person_id: "19951"
+    - department: "music"
+      role: "Associate Conductor (Touring Orchestra)"
+      name: "Bruce Barnes"
+      person_id: "13123"
+    - department: "music"
+      role: "Assistant Conductor (Touring Orchestra)"
+      name: "Michael Rice"
+      person_id: "79108"
+    - department: "music"
+      role: "\"Ugg-a-Wugg\" Orchestrations"
+      name: "Steve Bartosik"
+      person_id: "101478"
+    - department: "music"
+      role: "New Orchestrations"
+      name: "Kevin Farrell"
+      person_id: "63636"
+    - department: "music"
+      role: "New Dance Music Arrangements"
+      name: "Kevin Farrell"
+      person_id: "63636"
+    - department: "music"
+      role: "New Orchestrations"
+      name: "Michael Fauss"
+      person_id: "78652"
+    - department: "music"
+      role: "New Orchestrations"
+      name: "Brian Tidwell"
+      person_id: "12964"
+    - department: "music"
+      role: "New Orchestrations / \"Ugg-a-Wugg\" Orchestrations"
+      name: "Craig Barna"
+      person_id: "19951"
+    - department: "music"
+      role: "New Dance Music Arrangements"
+      name: "Craig Barna"
+      person_id: "19951"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Craig Barna"
+      person_id: "19951"
     - department: "direction"
       role: "director"
       name: "Glenn Casale"
@@ -272,6 +491,30 @@ people:
       role: "choreographer"
       name: "Patti Colombo"
       person_id: "87340"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "Glenn Casale"
+      person_id: "40957"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patti Colombo"
+      person_id: "87340"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "John Charron"
+      person_id: "57114"
+    - department: "direction"
+      role: "Sword Choreographer"
+      name: "Jan Bryant"
+      person_id: "pbp-janbryant"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Julia Flores"
+      person_id: "60944"
     - department: "design"
       role: "sound designer"
       name: "Francois Bergeron"
@@ -292,6 +535,58 @@ people:
       role: "costume designer"
       name: "Shigeru Yaji"
       person_id: "99860"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Iacovelli"
+      person_id: "57778"
+    - department: "design"
+      role: "Costume Design"
+      name: "Shigeru Yaji"
+      person_id: "99860"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Francois Bergeron"
+      person_id: "35139"
+    - department: "design"
+      role: "Wig Design"
+      name: "Robert Cybula"
+      person_id: "93948"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jeremiah Small"
+      person_id: "pbp-jeremiahsmall"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jen Vogt"
+      person_id: "pbp-jenvogt"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Kis Knect"
+      person_id: "pbp-kisknect"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Amy Shock"
+      person_id: "pbp-amyshock"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Tim Earls"
+      person_id: "pbp-timearls"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Kevin Morrissey"
+      person_id: "pbp-kevinmorrissey"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Lawrence Metzler"
+      person_id: "65355"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Joaquin Romaguera"
+      person_id: "56151"
   producers:
     - role: "producer (in association with)"
       name: "J Lynn Singleton"
@@ -299,6 +594,24 @@ people:
     - role: "producer"
       name: "Nederlander Organization"
       person_id: "84077"
+    - role: "Executive Producer"
+      name: "McCoy Rigby Entertainment"
+      person_id: "77911"
+    - role: "Producer"
+      name: "The Nederlander Organization"
+      person_id: "103852"
+    - role: "Producer"
+      name: "La Mirada Theatre for the Performing Arts"
+      person_id: "pbp-lamiradatheatrefortheperformingarts"
+    - role: "Associate Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Associate Producer"
+      name: "Larry Payton"
+      person_id: "64771"
+    - role: "Associate Producer"
+      name: "J Lynn Singleton"
+      person_id: "49608"
   crew:
     - role: "assistant stage manager"
       name: "Gina Farina"
@@ -309,6 +622,18 @@ people:
     - role: "stage manager"
       name: "Nevin Hedley"
       person_id: "84482"
+    - role: "Production Manager"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Production Stage Manager"
+      name: "Michael McEowen"
+      person_id: "78964"
+    - role: "Stage Manager"
+      name: "Nevin Hedley"
+      person_id: "84482"
+    - role: "Assistant Stage Manager"
+      name: "Gina Farina"
+      person_id: "40582"
   orchestra:
     - instrument: "trombone"
       performer: "Bill Whitaker"
@@ -342,7 +667,127 @@ people:
       performer: "Tom Mendel"
       person_id: "105517"
       chair: null
-  replacements: []
+    - instrument: "Keyboard I (Touring Orchestra)"
+      performer: "Bruce Barnes"
+      person_id: "13123"
+      chair: null
+    - instrument: "Keyboard II (Touring Orchestra)"
+      performer: "Michael Rice"
+      person_id: "79108"
+      chair: null
+    - instrument: "Bass"
+      performer: "Tom Mendel"
+      person_id: "105517"
+      chair: null
+    - instrument: "Cellos"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Cellos"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "Drums"
+      performer: "Steve Bartosik"
+      person_id: "101478"
+      chair: null
+    - instrument: "Drums (Touring Orchestra)"
+      performer: "Tod Barnard"
+      person_id: "pbp-todbarnard"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Richard Tremarello"
+      person_id: "93209"
+      chair: null
+    - instrument: "Harp"
+      performer: "Laura Sherman"
+      person_id: "65007"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Ed Shea"
+      person_id: "26631"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Phil Chester"
+      person_id: "pbp-philchester"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Michael Migliore"
+      person_id: "pbp-michaelmigliore"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Wechsler"
+      person_id: "22410"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Tom Christensen"
+      person_id: "pbp-tomchristensen"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Tuck Lee"
+      person_id: "106290"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Jason Ingram"
+      person_id: "pbp-jasoningram"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Bill Whitaker"
+      person_id: "11321"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Jon Owens"
+      person_id: "59053"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Larry Pyatt"
+      person_id: "pbp-larrypyatt"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Joe Reardon"
+      person_id: "56478"
+      chair: null
+    - instrument: "Violins"
+      performer: "Heidi Stubner"
+      person_id: "44936"
+      chair: null
+    - instrument: "Violins"
+      performer: "Maura Giannini"
+      person_id: "pbp-mauragiannini"
+      chair: null
+    - instrument: "Violins"
+      performer: "Margaret Jones"
+      person_id: "pbp-margaretjones"
+      chair: null
+    - instrument: "Violins"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephen Campanella"
+      person_id: "101217"
+      character: "Indian"
+    - role: "Replacement Performer"
+      name: "Christopher F Davis"
+      person_id: "18066"
+      character: "Indian; Pirate"
+    - role: "Replacement Performer"
+      name: "Jeffrey J. Bateman"
+      person_id: "pbp-jeffreyjbateman"
+      character: "Indian; Pirate"
+    - role: "Replacement Performer"
+      name: "Steven Petrillo"
+      person_id: "pbp-stevenpetrillo"
+      character: "Indian; Pirate"
+    - role: "Replacement Performer"
+      name: "Hally McGehean"
+      person_id: "42998"
+      character: "Jane; Tootles"
+    - role: "Replacement Performer"
+      name: "Harrison Chad"
+      person_id: "43673"
+      character: "Michael Darling"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1998-11-22"
@@ -406,11 +851,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -450,7 +892,8 @@ Peter Pan may also refer to:
 | Field | Value |
 | --- | --- |
 | Opened | 1998-11-23 |
-| Previewed from | — |
+| Previewed from | 1998-11-20 |
+| Previews | 5 |
 | Closed | 1999-01-03 |
 | Performances | 48 |
 | Intermissions | 1 |
@@ -469,15 +912,26 @@ No pre-Broadway engagement recorded.
 | 1st Twin | Janet Higgins |
 | 2nd Twin | Doreen Chila |
 | 2nd Twin | Michelle Berti |
+| Bill Jukes; Crocodile; Nana; Indian | Buck Mason |
+| Captain Hook; Mr. Darling | Paul Schoeffler |
 | Cecco | Tony Spinosa |
+| Cecco; Indian | Tony Spinosa |
 | Curly | Alon Williams |
 | Ensemble | Casey Miles Good |
 | Ensemble | Randy Davis |
 | Ensemble | Roger Preston Smith |
 | Ensemble | Sam Zeller |
+| Gentleman Starkey; Pirate | Sam Zeller |
 | Indian | Buck Mason |
 | Indian | Kim Arnett |
+| Indian; Pirate | Brian Shepard |
+| Indian; Pirate | Casey Miles Good |
+| Indian; Pirate | Jeffrey Elsass |
+| Indian; Pirate | Roger Preston Smith |
+| Jane; Tootles | Aileen Quinn |
 | John Darling | Chase Kniffen |
+| Liza; Tiger Lily | Dana Solimando |
+| Mermaid; Mrs. Darling; Wendy (Grown Up) | Barbara McCulloh |
 | Michael Darling | Drake English |
 | Michael Darling | Harrison Chad |
 | Michael Darling | Michael Kirsch |
@@ -485,6 +939,7 @@ No pre-Broadway engagement recorded.
 | Mr. Smee | Michael Nostrand |
 | Mrs. Darling/Mermaid/Wendy (Grown-Up) | Barbara McCulloh |
 | Noodler | Randy A Davis |
+| Noodler; Indian | Randy A Davis |
 | Performer | William Alan Coats |
 | Peter Pan | Cathy Rigby |
 | Pirate | Brian Shepard |
@@ -492,18 +947,53 @@ No pre-Broadway engagement recorded.
 | Slightly | Scott Bridges |
 | Tiger Lily | Dana Solimando |
 | Tootles | Aileen Quinn |
+| Unnamed role | Hally McGehean |
+| Unnamed role | Barry Cavanagh |
+| Unnamed role | Steven Petrillo |
 | Wendy Darling | Elisa Sagardia |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Twin; 2nd Twin; Curly; Indian; Jane; Tootles | Michelle Berti | Understudy/Swing |
+| Captain Hook; Mr. Darling | Sam Zeller | Understudy/Swing |
+| Gentleman Starkey | Jeffrey Elsass | Understudy/Swing |
+| Jane | Elisa Sagardia | Understudy/Swing |
+| John Darling; Liza; Slightly | Doreen Chila | Understudy/Swing |
+| Liza; Mermaid; Mrs. Darling; Tiger Lily; Wendy (Grown Up) | Kim Arnett | Understudy/Swing |
+| Michael Darling | Michael Kirsch | Understudy/Swing |
+| Mr. Smee | Roger Preston Smith | Understudy/Swing |
+| Peter Pan | Janet Higgins | Understudy/Swing |
+| Swing; Crocodile; Mr. Smee; Nana | William Alan Coats | Understudy/Swing |
+| Wendy Darling | Aileen Quinn | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Indian | Stephen Campanella | Replacement Performer |
+| Indian; Pirate | Christopher F Davis | Replacement Performer |
+| Indian; Pirate | Jeffrey J. Bateman | Replacement Performer |
+| Indian; Pirate | Steven Petrillo | Replacement Performer |
+| Jane; Tootles | Hally McGehean | Replacement Performer |
+| Michael Darling | Harrison Chad | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| "Ugg-a-Wugg" Orchestrations | Steve Bartosik |
+| Assistant Conductor (Touring Orchestra) | Michael Rice |
+| Associate Conductor (Touring Orchestra) | Bruce Barnes |
+| Conductor (Touring Orchestra) | Craig Barna |
+| Musical Director (Touring Orchestra) | Craig Barna |
+| New Dance Music Arrangements | Craig Barna, Kevin Farrell |
+| New Orchestrations | Brian Tidwell, Kevin Farrell, Michael Fauss |
+| New Orchestrations / "Ugg-a-Wugg" Orchestrations | Craig Barna |
+| Vocal Arrangements | Craig Barna |
 | assistant conductor | Michael Rice |
 | associate conductor | Bruce Barnes |
 | composer | Mark Charlap |
@@ -518,6 +1008,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | John Charron |
+| Casting Director | Julia Flores |
+| Choreographer | Patti Colombo |
+| Director | Glenn Casale |
+| Original Choreography | Jerome Robbins |
+| Sword Choreographer | Jan Bryant |
 | associate choreographer | John Charron |
 | choreographer | Patti Colombo |
 | director | Glenn Casale |
@@ -526,6 +1022,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair Design | Joaquin Romaguera |
+| Assistant Lighting Design | Lawrence Metzler |
+| Assistant Scenic Design | Amy Shock, Jen Vogt, Jeremiah Small, Kevin Morrissey, Kis Knect, Tim Earls |
+| Costume Design | Shigeru Yaji |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | John Iacovelli |
+| Sound Design | Francois Bergeron |
+| Wig Design | Robert Cybula |
 | costume designer | Shigeru Yaji |
 | lighting designer | Martin Aronstein |
 | scenic designer | John Iacovelli |
@@ -536,6 +1040,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Company Manager | Matthew Lambert |
+| Associate General Manager | David Auster |
+| Associate Producer | Al Nocciolino, J Lynn Singleton, Larry Payton |
+| Boston Advertising | Stevens Advertising |
+| Company Manager | Robert Tevyaw |
+| Executive Producer | McCoy Rigby Entertainment |
+| General Manager | 101 Productions, Ltd., Frank Scardino |
+| General Press Representative | The Pete Sanders Group |
+| NY Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| NY Marketing | FourFront, Inc. |
+| National Press Representative | David Balsom &amp; Associates |
+| Press Associate | Glenna Freedman |
+| Press Representative | Clint Bond Jr., Glenna Freedman, Miguel Tuason, Pete Sanders |
+| Producer | La Mirada Theatre for the Performing Arts, The Nederlander Organization |
 | assistant company manager | Matthew Lambert |
 | associate general manager | David Auster |
 | casting | Julia Flores |
@@ -550,6 +1068,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gina Farina |
+| Production Manager | David Benken |
+| Production Stage Manager | Michael McEowen |
+| Stage Manager | Nevin Hedley |
 | assistant stage manager | Gina Farina |
 | production stage manager | Michael McEowen |
 | stage manager | Nevin Hedley |
@@ -558,6 +1080,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Tom Mendel |
+| Cellos | Deborah Assael Migliore, Roger Shell |
+| Drums | Steve Bartosik |
+| Drums (Touring Orchestra) | Tod Barnard |
+| French Horn | Richard Tremarello |
+| Harp | Laura Sherman |
+| Keyboard I (Touring Orchestra) | Bruce Barnes |
+| Keyboard II (Touring Orchestra) | Michael Rice |
+| Percussion | Ed Shea |
+| Reeds | David Wechsler, Michael Migliore, Phil Chester, Tom Christensen, Tuck Lee |
+| Trombones | Bill Whitaker, Jason Ingram |
+| Trumpets | Joe Reardon, Jon Owens, Larry Pyatt |
+| Violins | Heidi Stubner, Margaret Jones, Maura Giannini, Sylvia D'Avanzo |
 | bass | Tom Mendel |
 | cello | Roger Shell |
 | drums | Steve Bartosik |
@@ -571,6 +1106,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Adolph Green, Betty Comden |
+| Additional Music | Jule Styne |
+| Based on the play "Peter Pan; or The Boy Who Wouldn't Grow Up" | James M Barrie |
+| Dance Captain | William Alan Coats |
+| Dialect Coach | Anne McVey |
+| Exclusive Tour Direction | Dodger Touring Limited |
+| Fight Captain | Sam Zeller |
+| Flying Illusions | ZFX, Inc. |
+| Lyrics | Carolyn Leigh |
+| Master ZFX Flying Illusionist | Paul Rubin |
+| Music | Jule Styne, Mark Charlap |
+| Original Conception | Jerome Robbins |
+| Original Direction | Jerome Robbins |
+| Photographer | Craig Schwartz, Michael Lamont |
+| Rehearsal Pianist | Bruce Barnes |
+| Special Effects | Bear Burge, Dark Hoffman |
 | bookwriter | James M Barrie |
 | dance captain | William Alan Coats |
 | flying effects | Inc. Zfx |
@@ -609,14 +1160,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-03-30"
-  closing: null
+  closing: "1932-04-01"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1932-03-30"
-      end: null
+      end: "1932-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ulysses Clark"
+      performer: "Hayes L Pryor"
+      person_id: "44683"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,8 +122,15 @@ people:
       role: "director (staging)"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Staging"
+      name: "James Light"
+      person_id: "51810"
   producers:
     - role: "producer"
+      name: "William Stahl"
+      person_id: "111527"
+    - role: "Producer"
       name: "William Stahl"
       person_id: "111527"
   crew: []
@@ -154,7 +168,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +205,13 @@ Black Souls is a play in six scenes by Annie Nathan Meyer. The play depicts the 
 | --- | --- |
 | Opened | 1932-03-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-04-01 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -217,6 +231,7 @@ No pre-Broadway engagement recorded.
 | Luella | Guerita Donneley |
 | Phyllis | Rose McClendon |
 | Senator Verne | Alven Dexter |
+| Ulysses Clark | Hayes L Pryor |
 | Ulysses Clark | Hayes Pryor |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -224,6 +239,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -233,6 +252,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | James Light |
 | director (staging) | James Light |
 
 ## Design
@@ -243,6 +263,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | William Stahl |
 | producer | William Stahl |
 
 ## Stage Crew
@@ -257,6 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Annie Nathan Meyer |
 | playwright | Annie Nathan Meyer |
 
 ## Box Office
@@ -280,7 +302,6 @@ Luella convinces David to go with her to a cabin in some woods nearby and they a
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

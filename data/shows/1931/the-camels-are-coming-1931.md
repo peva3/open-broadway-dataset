@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Alice Buckley"
+      performer: "Rosemary King"
+      person_id: "96285"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,7 +157,14 @@ people:
       role: "director (staging)"
       name: "Don Mullally"
       person_id: "24051"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Don Mullally"
+      person_id: "24051"
+  producers:
+    - role: "Producer"
+      name: "Don Mullally"
+      person_id: "24051"
   crew: []
   orchestra: []
   replacements: []
@@ -217,6 +231,7 @@ sources:
 | --- | --- |
 | Opened | 1931-10-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -233,6 +248,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice Buckley | Rose Mary King |
+| Alice Buckley | Rosemary King |
 | Bell Boy | Clyde Stone |
 | Bobby Marchante | Shirley Booth |
 | Charlie Evans | Jack Reed |
@@ -255,6 +271,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -263,6 +283,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Don Mullally |
 | director (staging) | Don Mullally |
 
 ## Design
@@ -271,7 +292,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Don Mullally |
 
 ## Stage Crew
 
@@ -285,6 +308,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Don Mullally |
 | playwright | Don Mullally |
 
 ## Box Office

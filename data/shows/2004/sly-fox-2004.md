@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-03-13"
   opening: "2004-04-01"
   closing: "2004-08-29"
 counts:
-  previews: null
+  previews: 22
   performances: 173
   intermissions: 0
 runtime_minutes: null
@@ -149,7 +149,159 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Foxwell J. Sly; The Judge"
+      performer: "Richard Dreyfuss"
+      person_id: "92675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Kind"
+      person_id: "92878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bronson Pinchot"
+      person_id: "13059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Libertini"
+      person_id: "92921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Kravits"
+      person_id: "53145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Kane"
+      person_id: "14751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel York"
+      person_id: "90887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Crouch"
+      performer: "Nick Wyman"
+      person_id: "84730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Storch"
+      person_id: "64811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Servant"
+      performer: "Charles Antalosky"
+      person_id: "15900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Servant"
+      performer: "Linda Halaska"
+      person_id: "67757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Servant"
+      performer: "Jeremy Hollingworth"
+      person_id: "54731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crouch's Servant"
+      performer: "Jason Ma"
+      person_id: "pbp-jasonma"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Policeman; Bailiff"
+      performer: "Gordon Joseph Weiss"
+      person_id: "41302"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Simon Able"
+      performer: "Jeremy Hollingworth"
+      person_id: "54731"
+      covers: null
+      start: null
+      end: null
+    - character: "Abner Truckle; Lawyer Craven"
+      performer: "Peter Scolari"
+      person_id: "89426"
+      covers: null
+      start: null
+      end: null
+    - character: "Abner Truckle; Lawyer Craven; The Chief of Police"
+      performer: "Gordon Joseph Weiss"
+      person_id: "41302"
+      covers: null
+      start: null
+      end: null
+    - character: "Jethro Crouch"
+      performer: "Irwin Corey"
+      person_id: "90450"
+      covers: null
+      start: null
+      end: null
+    - character: "Court Clerk; Jethro Crouch; The Chief of Police"
+      performer: "Charles Antalosky"
+      person_id: "15900"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Fancy; Mrs. Truckle"
+      performer: "Linda Halaska"
+      person_id: "67757"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Crouch"
+      performer: "Robert LaVelle"
+      person_id: "94377"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Policeman; 2nd Policeman; Bailiff; Crouch's Servant; Sly's Servant"
+      performer: "Jeff Talbott"
+      person_id: "54233"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Policeman; 2nd Policeman; 3rd Policeman"
+      performer: "Jason Ma"
+      person_id: "pbp-jasonma"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -165,6 +317,14 @@ people:
       role: "assistant to the director"
       name: "Jessica Brickman"
       person_id: "55150"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
     - department: "design"
       role: "costume designer"
       name: "Albert Wolsky"
@@ -201,6 +361,54 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "Costume Design"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Phil Monat"
+      person_id: "89603"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Sound Design"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "John Tees, III"
+      person_id: "pbp-johnteesiii"
+    - department: "design"
+      role: "2nd Assistant Lighting Designer"
+      name: "George Gountas"
+      person_id: "38799"
+    - department: "design"
+      role: "Hair Supervisor"
+      name: "Marty Kopulsky"
+      person_id: "75418"
   producers:
     - role: "producer (by arrangement with)"
       name: "Andrew Braunsberg"
@@ -211,6 +419,42 @@ people:
     - role: "associate producer"
       name: "Peter Mayer"
       person_id: "89328"
+    - role: "Producer"
+      name: "Julian Schlossberg"
+      person_id: "61107"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Ben Sprecher"
+      person_id: "9303"
+    - role: "Producer"
+      name: "Michael Gardner"
+      person_id: "pbp-michaelgardner"
+    - role: "Producer"
+      name: "James Fantaci"
+      person_id: "pbp-jamesfantaci"
+    - role: "Producer"
+      name: "Cheryl Lachowicz"
+      person_id: "pbp-cheryllachowicz"
+    - role: "Producer"
+      name: "Christine Duncan"
+      person_id: "pbp-christineduncan"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Associate Producer"
+      name: "Aaron Levy"
+      person_id: "pbp-aaronlevy"
+    - role: "Associate Producer"
+      name: "Jill Furman"
+      person_id: "pbp-jillfurman"
+    - role: "Associate Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Associate Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
   crew:
     - role: "stage manager"
       name: "Andrew Neal"
@@ -218,6 +462,15 @@ people:
     - role: "production stage manager"
       name: "Marybeth Abel"
       person_id: "76381"
+    - role: "Production Stage Manager"
+      name: "Marybeth Abel"
+      person_id: "76381"
+    - role: "Stage Manager"
+      name: "Bryan Landrine"
+      person_id: "13303"
+    - role: "Stage Manager"
+      name: "Andrew Neal"
+      person_id: "4769"
   orchestra: []
   replacements: []
 box_office:
@@ -373,11 +626,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -416,7 +666,8 @@ It premiered on Broadway December 14, 1976 at the Broadhurst Theatre. Directed b
 | Field | Value |
 | --- | --- |
 | Opened | 2004-04-01 |
-| Previewed from | — |
+| Previewed from | 2004-03-13 |
+| Previews | 22 |
 | Closed | 2004-08-29 |
 | Performances | 173 |
 | Intermissions | 0 |
@@ -434,27 +685,55 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Policeman | Robert LaVelle |
 | 2nd Policeman | Gordon Joseph Weiss |
+| 2nd Policeman; Bailiff | Gordon Joseph Weiss |
 | 3rd Policeman | Jeff Talbott |
 | Abner Truckle | Bob Dishy |
 | Captain Crouch | Nicholas Wyman |
+| Captain Crouch | Nick Wyman |
 | Court Clerk | Irwin Corey |
 | Crouch's Servant | "i" Jason Ma |
+| Crouch's Servant | Jason Ma |
+| First Servant | Jeremy Hollingworth |
 | Foxwell J. Sly | Richard Dreyfuss |
+| Foxwell J. Sly; The Judge | Richard Dreyfuss |
 | Jethro Crouch | René Auberjonois |
 | Lawyer Craven | Bronson Pinchot |
 | Miss Fancy | Rachel York |
 | Mrs. Truckle | Elizabeth Berkley |
+| Second Servant | Charles Antalosky |
 | Simon Able | Eric Stoltz |
 | Sly's Servant | Charles Antalosky |
 | Sly's Servant | Jeremy Hollingworth |
 | Sly's Servant | Linda Halaska |
 | The Chief of Police | Peter Scolari |
+| Third Servant | Linda Halaska |
+| Unnamed role | Bronson Pinchot |
+| Unnamed role | Carol Kane |
+| Unnamed role | Jason Kravits |
+| Unnamed role | Larry Storch |
+| Unnamed role | Rachel York |
+| Unnamed role | Richard Kind |
+| Unnamed role | Richard Libertini |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Policeman; 2nd Policeman; 3rd Policeman | Jason Ma | Understudy/Swing |
+| 1st Policeman; 2nd Policeman; Bailiff; Crouch's Servant; Sly's Servant | Jeff Talbott | Understudy/Swing |
+| Abner Truckle; Lawyer Craven | Peter Scolari | Understudy/Swing |
+| Abner Truckle; Lawyer Craven; The Chief of Police | Gordon Joseph Weiss | Understudy/Swing |
+| Captain Crouch | Robert LaVelle | Understudy/Swing |
+| Court Clerk; Jethro Crouch; The Chief of Police | Charles Antalosky | Understudy/Swing |
+| Jethro Crouch | Irwin Corey | Understudy/Swing |
+| Miss Fancy; Mrs. Truckle | Linda Halaska | Understudy/Swing |
+| Simon Able | Jeremy Hollingworth | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -464,6 +743,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Penn |
+| Fight Director | BH Barry |
 | assistant to the director | Jessica Brickman |
 | director | Arthur Penn |
 | fight staging | BH Barry |
@@ -472,7 +753,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| 2nd Assistant Lighting Designer | George Gountas |
 | 2nd assistant lighting designer | George Gountas |
+| Assistant Lighting Designer | John Tees, III |
+| Assistant Set Designer | Frank McCullough |
+| Associate Costume Designer | MaryAnn D Smith |
+| Costume Design | Albert Wolsky |
+| Hair Supervisor | Marty Kopulsky |
+| Lighting Design | Phil Monat |
+| Scenic Design | George Jenkins, Jesse Poleshuck |
+| Sound Design | Carl Casella, T Richard Fitzgerald |
+| Wig Design | Paul Huntley |
 | assistant lighting designer | John Sloan III |
 | associate costume designer | MaryAnn D Smith |
 | costume designer | Albert Wolsky |
@@ -486,6 +777,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Aaron Levy, Debra Black, Jill Furman, Peter May |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Chris Morey, Laura Heller |
+| General Manager | Peter Bogyo |
+| General Press Representative | The Publicity Office |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
+| Producer | Ben Sprecher, Cheryl Lachowicz, Christine Duncan, James Fantaci, Julian Schlossberg, Michael Gardner, Nelle Nugent, Roy Furman |
 | advertising | Inc. Serino Coyne |
 | associate producer | Peter Mayer |
 | casting | Amy Schecter |
@@ -500,6 +800,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Marybeth Abel |
+| Stage Manager | Andrew Neal, Bryan Landrine |
 | production stage manager | Marybeth Abel |
 | stage manager | Andrew Neal |
 
@@ -511,6 +813,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Volpone" | Ben Jonson |
+| By Arrangement with | Andrew Braunsberg |
+| Fight Captain | Gordon Joseph Weiss |
+| Photographer | Carol Rosegg |
+| Technical Supervisor | Kenneth G Keneally, Teckeneally, Inc. |
+| Writer | Larry Gelbart |
 | logo artwork | Chava Ben Amos |
 | playwright | Larry Gelbart |
 | pre-show announcement | Don LaFontaine |
@@ -550,15 +858,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

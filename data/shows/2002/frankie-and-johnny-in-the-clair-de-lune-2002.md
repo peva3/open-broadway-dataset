@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-07-26"
   opening: "2002-08-08"
   closing: "2003-03-09"
 counts:
-  previews: null
+  previews: 15
   performances: 243
   intermissions: 0
 runtime_minutes: null
@@ -58,7 +58,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Rosie Perez"
+      person_id: "96336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joe Pantoliano"
+      person_id: "pbp-joepantoliano"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Frankie"
+      performer: "Lisa Leguillou"
+      person_id: "68013"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnny"
+      performer: "Tim Cummings"
+      person_id: "104935"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,6 +92,14 @@ people:
       role: "director"
       name: "Joe Mantello"
       person_id: "56401"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Clint Bond Jr."
+      person_id: "19141"
     - department: "design"
       role: "associate costume designer"
       name: "Bobby Tilley"
@@ -102,6 +136,46 @@ people:
       role: "sound designer"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Marc Salzberg"
+      person_id: "72053"
   producers:
     - role: "associate producer"
       name: "Clint Bond Jr."
@@ -112,6 +186,24 @@ people:
     - role: "producer"
       name: "USA OSTAR Theatricals"
       person_id: "106380"
+    - role: "Associate Producer"
+      name: "Clint Bond Jr."
+      person_id: "19141"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Jean Doumanian"
+      person_id: "pbp-jeandoumanian"
+    - role: "Producer"
+      name: "USA OSTAR Theatricals"
+      person_id: "106380"
+    - role: "Associate Producer"
+      name: "Aaron Harnick"
+      person_id: "pbp-aaronharnick"
+    - role: "Associate Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
   crew:
     - role: "production stage manager"
       name: "Andrea J Testani"
@@ -122,6 +214,18 @@ people:
     - role: "production manager"
       name: "Kai Brothers"
       person_id: "61690"
+    - role: "Production Manager"
+      name: "Kai Brothers"
+      person_id: "61690"
+    - role: "Associate Production Manager"
+      name: "Bridget Markov"
+      person_id: "12987"
+    - role: "Production Stage Manager"
+      name: "Andrea J Testani"
+      person_id: "4585"
+    - role: "Stage Manager"
+      name: "Bess Marie Glorioso"
+      person_id: "10148"
   orchestra: []
   replacements: []
 box_office:
@@ -348,11 +452,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -382,7 +483,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2002-08-08 |
-| Previewed from | — |
+| Previewed from | 2002-07-26 |
+| Previews | 15 |
 | Closed | 2003-03-09 |
 | Performances | 243 |
 | Intermissions | 0 |
@@ -402,12 +504,21 @@ No pre-Broadway engagement recorded.
 | Frankie | Lisa Leguillou |
 | Johnny | Stanley Tucci |
 | Johnny | Tim Cummings |
+| Unnamed role | Rosie Perez |
+| Unnamed role | Joe Pantoliano |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frankie | Lisa Leguillou | Understudy/Swing |
+| Johnny | Tim Cummings | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -417,12 +528,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Clint Bond Jr. |
+| Director | Joe Mantello |
 | director | Joe Mantello |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Bobby Tilley |
+| Associate Lighting Designer | Jason Lyons |
+| Associate Set Designer | Eric Renschler, Shelley Barclay |
+| Associate Sound Designer | Marc Salzberg |
+| Costume Design | Laura Bauer |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Scott Lehrer |
+| Wig Design | Paul Huntley |
 | associate costume designer | Bobby Tilley |
 | associate lighting designer | Jason Lyons |
 | associate scenic designer | Eric Renschler |
@@ -437,6 +559,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Aaron Harnick, Clint Bond Jr., Eric Falkenstein |
+| Company Manager | Edward J Nelson |
+| General Manager | The Araca Group |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Araca Group |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Jackie Green, Martine Sainvil |
+| Producer | Jean Doumanian, The Araca Group, USA OSTAR Theatricals |
 | advertising | Inc. Spotco |
 | associate producer | Clint Bond Jr. |
 | company manager | Edward Nelson |
@@ -448,6 +578,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Production Manager | Bridget Markov |
+| Production Manager | Kai Brothers |
+| Production Stage Manager | Andrea J Testani |
+| Stage Manager | Bess Marie Glorioso |
 | production manager | Kai Brothers |
 | production stage manager | Andrea J Testani |
 | stage manager | Bess Marie Glorioso |
@@ -460,6 +594,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| In Association with | JAM Theatricals, Kit Sawyer, Ray Sawyer |
+| Originally Produced on June 2, 1987 | Manhattan+Theatre+Club |
+| Photographer | Joan Marcus |
+| Produced Off-Broadway in 1987 | Jujamcyn Theaters, Margo Lion, Richard Frankel, Steven Baruch, Tom Viertel |
+| Writer | Terrence McNally |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -501,14 +640,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

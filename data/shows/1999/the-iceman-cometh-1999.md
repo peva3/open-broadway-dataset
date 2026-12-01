@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-03-29"
   opening: "1999-04-08"
   closing: "1999-07-17"
 counts:
-  previews: null
+  previews: 10
   performances: 102
   intermissions: 0
 runtime_minutes: null
@@ -198,7 +198,63 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "James Cameron (Jimmy Tomorrow)"
+      performer: "Paul Giamatti"
+      person_id: "87638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecil Lewis"
+      performer: "Patrick Godfrey"
+      person_id: "87183"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Cecil Lewis; Ed Mosher; Harry Hope; Hugo Kalmar; Pat McGloin"
+      performer: "Jarlath Conroy"
+      person_id: "53078"
+      covers: null
+      start: null
+      end: null
+    - character: "Cecil Lewis; Ed Mosher; Larry Slade; Pat McGloin; Piet Wetjoen"
+      performer: "Julian Gamble"
+      person_id: "61074"
+      covers: null
+      start: null
+      end: null
+    - character: "Cora; Margie; Pearl"
+      performer: "Teri Lamm"
+      person_id: "103475"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Parritt; Rocky Pioggi; Willie Oban"
+      performer: "Matthew Mabe"
+      person_id: "76732"
+      covers: null
+      start: null
+      end: null
+    - character: "Chuck Morello; Piet Wetjoen; Rocky Pioggi"
+      performer: "Steve Ryan"
+      person_id: "101584"
+      covers: null
+      start: null
+      end: null
+    - character: "Hugo Kalmar; James Cameron (Jimmy Tomorrow); Moran"
+      performer: "Ned Van Zandt"
+      person_id: "84068"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Mott; Lieb"
+      performer: "Isiah Whitlock Jr."
+      person_id: "49026"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -214,6 +270,18 @@ people:
       role: "associate director"
       name: "Jonathan Bernstein"
       person_id: "59097"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Davies"
+      person_id: "47389"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jonathan Bernstein"
+      person_id: "59097"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "costume designer"
       name: "Bob Crowley"
@@ -226,6 +294,34 @@ people:
       role: "lighting designer"
       name: "Mark Henderson"
       person_id: "74662"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Leonard"
+      person_id: "57972"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Lynette Mauro"
+      person_id: "70399"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Bobby Harrell"
+      person_id: "12287"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Mike Britton"
+      person_id: "pbp-mikebritton"
   producers:
     - role: "associate producer"
       name: "Ginger Montel"
@@ -233,6 +329,27 @@ people:
     - role: "producer"
       name: "Trigger Street Productions"
       person_id: "106169"
+    - role: "Producer"
+      name: "Allan S. Gordon"
+      person_id: "pbp-allansgordon"
+    - role: "Producer"
+      name: "Bill Haber"
+      person_id: "11140"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Producer"
+      name: "Elan McAllister"
+      person_id: "pbp-elanmcallister"
+    - role: "Producer"
+      name: "Trigger Street Productions"
+      person_id: "106169"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Associate Producer"
+      name: "Ginger Montel"
+      person_id: "40619"
   crew:
     - role: "stage manager"
       name: "Rolt Smith"
@@ -240,6 +357,12 @@ people:
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Rolt Smith"
+      person_id: "95559"
   orchestra: []
   replacements: []
 box_office:
@@ -425,11 +548,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -469,7 +589,8 @@ During a press conference before the 1946 opening of the stage play, O'Neill sai
 | Field | Value |
 | --- | --- |
 | Opened | 1999-04-08 |
-| Previewed from | — |
+| Previewed from | 1999-03-29 |
+| Previews | 10 |
 | Closed | 1999-07-17 |
 | Performances | 102 |
 | Intermissions | 0 |
@@ -485,6 +606,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cecil Lewis | Patrick Godfrey |
 | Cecil Lewis | Patrick L Godfrey |
 | Chuck Morello | Skipp Sudduth |
 | Cora | Teri Lamm |
@@ -496,6 +618,7 @@ No pre-Broadway engagement recorded.
 | Hugo Kalmar | Stephen Singer |
 | Hugo Kalmar | Jarlath Conroy |
 | James Cameron | Paul Giamatti |
+| James Cameron (Jimmy Tomorrow) | Paul Giamatti |
 | Joe Mott | Clarke Peters |
 | Larry Slade | Tim Pigott Smith |
 | Lieb | Isiah Whitlock Jr. |
@@ -514,7 +637,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cecil Lewis; Ed Mosher; Harry Hope; Hugo Kalmar; Pat McGloin | Jarlath Conroy | Understudy/Swing |
+| Cecil Lewis; Ed Mosher; Larry Slade; Pat McGloin; Piet Wetjoen | Julian Gamble | Understudy/Swing |
+| Chuck Morello; Piet Wetjoen; Rocky Pioggi | Steve Ryan | Understudy/Swing |
+| Cora; Margie; Pearl | Teri Lamm | Understudy/Swing |
+| Don Parritt; Rocky Pioggi; Willie Oban | Matthew Mabe | Understudy/Swing |
+| Hugo Kalmar; James Cameron (Jimmy Tomorrow); Moran | Ned Van Zandt | Understudy/Swing |
+| Joe Mott; Lieb | Isiah Whitlock Jr. | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -526,6 +661,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jonathan Bernstein |
+| Director | Howard Davies |
+| Fight Director | Thomas Schall |
 | associate director | Jonathan Bernstein |
 | director | Howard Davies |
 
@@ -533,6 +671,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Mike Britton |
+| Associate Costume Designer | Lynette Mauro |
+| Associate Lighting Designer | Bobby Harrell |
+| Costume Design | Bob Crowley |
+| Lighting Design | Mark Henderson |
+| Scenic Design | Bob Crowley |
+| Sound Design | John Leonard |
 | costume designer | Bob Crowley |
 | lighting designer | Mark Henderson |
 | sound designer | John A Leonard |
@@ -541,6 +686,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Ginger Montel |
+| Casting | Jay Binder |
+| Company Manager | Edward J Nelson |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Chris Boneau, Michael Hartman, Steven Padla |
+| Producer | Allan S. Gordon, Bill Haber, Elan McAllister, Emanuel Azenberg, Ira Pittelman, Trigger Street Productions |
 | associate producer | Ginger Montel |
 | casting | Jay Binder |
 | company manager | Edward J Nelson |
@@ -552,6 +705,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Rolt Smith |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Rolt Smith |
 
@@ -563,6 +718,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on an original production by | The Almeida Theatre |
+| Dialect Coach | Lilene Mansell |
+| Original Music | Paddy Cunneen |
+| Photographer | Joan Marcus |
+| Technical Supervisor | Unitech II, Corp |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -611,13 +772,9 @@ Most of the men Hickey talked with do go out into the world—dressed up, hopefu
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

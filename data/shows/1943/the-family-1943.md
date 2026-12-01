@@ -198,12 +198,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Peter"
+      performer: "Richard Conte"
+      person_id: "pbp-richardconte"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dog"
+      performer: "Miranda"
+      person_id: "pbp-miranda"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "direction"
+      role: "Director"
       name: "Bretaigne Windust"
       person_id: "12773"
     - department: "design"
@@ -222,8 +240,27 @@ people:
       role: "sound designer"
       name: "Saki Oura"
       person_id: "97827"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carolyn Hancock"
+      person_id: "15016"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Moe Hack"
+      person_id: "81456"
+    - department: "design"
+      role: "Sound Design"
+      name: "Saki Oura"
+      person_id: "97827"
   producers:
     - role: "producer"
+      name: "Oscar Serlin"
+      person_id: "86268"
+    - role: "Producer"
       name: "Oscar Serlin"
       person_id: "86268"
   crew: []
@@ -291,6 +328,7 @@ sources:
 | --- | --- |
 | Opened | 1943-03-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-04-03 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -312,6 +350,7 @@ No pre-Broadway engagement recorded.
 | Chinese Gentleman Next Door | Ping Yuen Zi |
 | Dima | Alec Englander |
 | Dog | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Dog | Miranda |
 | Dr. Isaacs | Boris Tumarin |
 | Granny | Lucile Watson |
 | Japanese Lodger | Takashi Ohta |
@@ -326,6 +365,7 @@ No pre-Broadway engagement recorded.
 | Mr. Sung | Yung Ying Hsu |
 | Mrs. Parrish | Carol Goodner |
 | Peter | Nicholas Conte |
+| Peter | Richard Conte |
 | Phillip Stowne | Lowell Gilmore |
 | Professor Chernov | Arnold Korff |
 | Tania | Marion Evensen |
@@ -337,6 +377,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -345,12 +389,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bretaigne Windust |
 | director | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carolyn Hancock |
+| Lighting Design | Moe Hack |
+| Scenic Design | Boris Aronson |
+| Sound Design | Saki Oura |
 | costume designer | Carolyn Hancock |
 | lighting designer | Moe Hack |
 | scenic designer | Boris Aronson |
@@ -360,6 +409,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Oscar Serlin |
 | producer | Oscar Serlin |
 
 ## Stage Crew
@@ -374,6 +424,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Nina Federova |
+| Writer | Victor Wolfson |
 | playwright | Victor Wolfson |
 
 ## Box Office

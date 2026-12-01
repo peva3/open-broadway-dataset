@@ -205,7 +205,162 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cumie Barrow; Governor Ferguson"
+      performer: "Leslie Becker"
+      person_id: "66654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma Parker"
+      performer: "Mimi Bessette"
+      person_id: "80168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella; Ensemble"
+      performer: "Alison Cimmet"
+      person_id: "3586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minister; First Penitentiary Guard; Detective Alcorn; Ensemble"
+      performer: "Daniel Cooney"
+      person_id: "pbp-danielcooney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shopkeeper; Deputy Johnson; Ensemble"
+      performer: "Jon Fletcher"
+      person_id: "59030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Barrow"
+      performer: "Victor Hernandez"
+      person_id: "107175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preacher; Second Judge; Ensemble"
+      performer: "Michael Lanning"
+      person_id: "78879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanore; Ensemble"
+      performer: "Garrett Long"
+      person_id: "37633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bud; Ensemble"
+      performer: "Matt Lutz"
+      person_id: "76602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trish; Ensemble"
+      performer: "Marissa McGowan"
+      person_id: "74282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Judge; Bank Teller; Captain Frank Hamer; Ensemble"
+      performer: "Tad Wilson"
+      person_id: "102925"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Young Bonnie"
+      performer: "Rozi Baker"
+      person_id: "pbp-rozibaker"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Clyde"
+      performer: "Jack Tartaglia"
+      person_id: "50700"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Blanche Barrow"
+      performer: "Katie Klaus"
+      person_id: "62764"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Henry Barrow"
+      performer: "Sean Jenness"
+      person_id: "99142"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bonnie Parker"
+      performer: "Cassie Okenka"
+      person_id: "15276"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Clyde Barrow; Buck Barrow; Ted Hinton; Henry Barrow"
+      performer: "Justin Matthew Sargent"
+      person_id: "61583"
+      covers: null
+      start: null
+      end: null
+    - character: "Bonnie Parker"
+      performer: "Marissa McGowan"
+      person_id: "74282"
+      covers: null
+      start: null
+      end: null
+    - character: "Clyde Barrow"
+      performer: "Jon Fletcher"
+      person_id: "59030"
+      covers: null
+      start: null
+      end: null
+    - character: "Buck Barrow; Ted Hinton"
+      performer: "Matt Lutz"
+      person_id: "76602"
+      covers: null
+      start: null
+      end: null
+    - character: "Blanche Barrow; Emma Parker; Cumie Barrow; Governor Ferguson"
+      performer: "Alison Cimmet"
+      person_id: "3586"
+      covers: null
+      start: null
+      end: null
+    - character: "Blanche Barrow; Emma Parker; Cumie Barrow; Governor Ferguson"
+      performer: "Garrett Long"
+      person_id: "37633"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheriff Schmid; Preacher"
+      performer: "Daniel Cooney"
+      person_id: "pbp-danielcooney"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheriff Schmid; Preacher"
+      performer: "Tad Wilson"
+      person_id: "102925"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -221,6 +376,22 @@ people:
       role: "music arranger"
       name: "John McDaniel"
       person_id: "58107"
+    - department: "music"
+      role: "Music Director"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Conductor"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jeff Tanski"
+      person_id: "54235"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "John McDaniel"
+      person_id: "58107"
     - department: "direction"
       role: "assistant director"
       name: "J Scott Lapp"
@@ -229,12 +400,237 @@ people:
       role: "director"
       name: "Jeff Calhoun"
       person_id: "54150"
+    - department: "direction"
+      role: "Director"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Coy Middlebrook"
+      person_id: "19919"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Corey Brunish"
+      person_id: "pbp-coreybrunish"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "J Scott Lapp"
+      person_id: "49760"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "Shad Ramsey"
+      person_id: "99452"
+    - department: "direction"
+      role: "La Jolla Playhouse Artistic Director"
+      name: "Christopher Ashley"
+      person_id: "18005"
+    - department: "direction"
+      role: "La Jolla Playhouse Managing Director"
+      name: "Michael S Rosenberg"
+      person_id: "79139"
+    - department: "direction"
+      role: "Asolo Repertory Theatre Producing Artistic Director"
+      name: "Michael Donald Edwards"
+      person_id: "pbp-michaeldonaldedwards"
+    - department: "direction"
+      role: "Asolo Repertory Theatre Managing Director"
+      name: "Linda DiGabriele"
+      person_id: "pbp-lindadigabriele"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Gilliam"
+      person_id: "78699"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Projection Design"
+      name: "Aaron Rhyne"
+      person_id: "497"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Leslie Malitz"
+      person_id: "pbp-lesliemalitz"
+    - department: "design"
+      role: "Associate Lighting Designer/Automated Lights"
+      name: "Warren Flynn"
+      person_id: "109503"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Ned Stresen-Reuter"
+      person_id: "pbp-nedstresenreuter"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Brian Kalin"
+      person_id: "pbp-briankalin"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Christian DeAngelis"
+      person_id: "17814"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Daniel Durkin"
+      person_id: "pbp-danieldurkin"
   producers:
     - role: "producer"
       name: "Irving Welzer"
       person_id: "48814"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Corey Brunish"
+      person_id: "pbp-coreybrunish"
+    - role: "Producer"
+      name: "Kathleen Raitt"
+      person_id: "62546"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Barry Satchwell Smith"
+      person_id: "pbp-barrysatchwellsmith"
+    - role: "Producer"
+      name: "Michael Jenkins"
+      person_id: "pbp-michaeljenkins"
+    - role: "Producer"
+      name: "Howard Caplan"
+      person_id: "pbp-howardcaplan"
+    - role: "Producer"
+      name: "Bernard Abrams"
+      person_id: "pbp-bernardabrams"
+    - role: "Producer"
+      name: "Michael Speyer"
+      person_id: "79193"
+    - role: "Producer"
+      name: "Howard Kagan"
+      person_id: "pbp-howardkagan"
+    - role: "Producer"
+      name: "Barry &amp; Carole Kaye"
+      person_id: "pbp-barryampcarolekaye"
+    - role: "Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "Brisa Trinchero"
+      person_id: "pbp-brisatrinchero"
+    - role: "Producer"
+      name: "Michael A. Alden"
+      person_id: "pbp-michaelaalden"
+    - role: "Producer"
+      name: "Dale Badway"
+      person_id: "pbp-dalebadway"
+    - role: "Producer"
+      name: "Albert Podell"
+      person_id: "pbp-albertpodell"
+    - role: "Producer"
+      name: "The Broadway Consortium"
+      person_id: "pbp-thebroadwayconsortium"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Bazinet &amp; Company"
+      person_id: "pbp-bazinetampcompany"
+    - role: "Producer"
+      name: "UniteUs Entertainment"
+      person_id: "pbp-uniteusentertainment"
+    - role: "Producer"
+      name: "Ken Mahoney"
+      person_id: "pbp-kenmahoney"
+    - role: "Producer"
+      name: "Jeremy Scott Blaustein"
+      person_id: "54752"
+    - role: "Assistant Producer"
+      name: "Michael Crea"
+      person_id: "78554"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
+    - role: "Stage Manager"
+      name: "Megan Schneid"
+      person_id: "77973"
+    - role: "Assistant Stage Manager"
+      name: "Jason Brouillard"
+      person_id: "53109"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Jason Howland"
+      person_id: "53134"
+      chair: null
+    - instrument: "Bass"
+      performer: "Chris Lightcap"
+      person_id: "pbp-chrislightcap"
+      chair: null
+    - instrument: "Drums"
+      performer: "Clint de Ganon"
+      person_id: "19149"
+      chair: null
+    - instrument: "Guitar 1"
+      performer: "Brian Koonin"
+      person_id: "12891"
+      chair: null
+    - instrument: "Guitar 2/Banjo/Pedal Steel"
+      performer: "Gordon Titcomb"
+      person_id: "41362"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rob Jacoby"
+      person_id: "pbp-robjacoby"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dan Willis"
+      person_id: "20772"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -339,12 +735,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -383,6 +776,7 @@ The musical debuted on Broadway in December 2011. It was nominated for three Out
 | --- | --- |
 | Opened | 2011-12-01 |
 | Previewed from | 2011-11-04 |
+| Previews | unknown |
 | Closed | 2011-12-30 |
 | Performances | 69 |
 | Intermissions | 1 |
@@ -402,8 +796,12 @@ No pre-Broadway engagement recorded.
 | Bonnie Parker | Laura Osnes |
 | Buck Barrow | Claybourne Elder |
 | Bud | Matt Lutz |
+| Bud; Ensemble | Matt Lutz |
 | Clyde Barrow | Jeremy Jordan |
+| Cumie Barrow; Governor Ferguson | Leslie Becker |
+| Eleanore; Ensemble | Garrett Long |
 | Emma | Mimi Bessette |
+| Emma Parker | Mimi Bessette |
 | Ensemble | Tad Wilson |
 | Ensemble | Victor Hernandez |
 | Ensemble | Cassie Okenka |
@@ -415,10 +813,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Katie Klaus |
 | Ensemble | Marissa McGowan |
 | Ensemble | Michael Lanning |
+| First Judge; Bank Teller; Captain Frank Hamer; Ensemble | Tad Wilson |
 | Governor Ferguson | Leslie Becker |
+| Henry Barrow | Victor Hernandez |
+| Minister; First Penitentiary Guard; Detective Alcorn; Ensemble | Daniel Cooney |
 | Performer | Sean Jenness |
+| Preacher; Second Judge; Ensemble | Michael Lanning |
 | Sheriff Schmid | Joe Hart |
+| Shopkeeper; Deputy Johnson; Ensemble | Jon Fletcher |
+| Stella; Ensemble | Alison Cimmet |
 | Ted Hinton | Louis Hobson |
+| Trish; Ensemble | Marissa McGowan |
 | Young Bonnie | Kelsey Fowler |
 | Young Bonnie | Rosie Baker |
 | Young Clyde | Talon Ackerman |
@@ -428,12 +833,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blanche Barrow; Emma Parker; Cumie Barrow; Governor Ferguson | Alison Cimmet | Understudy/Swing |
+| Blanche Barrow; Emma Parker; Cumie Barrow; Governor Ferguson | Garrett Long | Understudy/Swing |
+| Bonnie Parker | Marissa McGowan | Understudy/Swing |
+| Buck Barrow; Ted Hinton | Matt Lutz | Understudy/Swing |
+| Clyde Barrow | Jon Fletcher | Understudy/Swing |
+| Sheriff Schmid; Preacher | Tad Wilson | Understudy/Swing |
+| Sheriff Schmid; Preacher | Daniel Cooney | Understudy/Swing |
+| Swing; Blanche Barrow | Katie Klaus | Understudy/Swing |
+| Swing; Bonnie Parker | Cassie Okenka | Understudy/Swing |
+| Swing; Clyde Barrow; Buck Barrow; Ted Hinton; Henry Barrow | Justin Matthew Sargent | Understudy/Swing |
+| Swing; Henry Barrow | Sean Jenness | Understudy/Swing |
+| Young Bonnie | Rozi Baker | Understudy/Swing |
+| Young Clyde | Jack Tartaglia | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jeff Tanski |
+| Conductor | Jason Howland |
+| Music Director | Jason Howland |
+| Music Orchestrations | John McDaniel |
 | composer | Frank Wildhorn |
 | lyricist | Don Black |
 | music arranger | John McDaniel |
@@ -442,31 +869,97 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Asolo Repertory Theatre Managing Director | Linda DiGabriele |
+| Asolo Repertory Theatre Producing Artistic Director | Michael Donald Edwards |
+| Assistant Director | Corey Brunish, J Scott Lapp |
+| Assistant Fight Director | Shad Ramsey |
+| Associate Director | Coy Middlebrook |
+| Choreographer | Jeff Calhoun |
+| Director | Jeff Calhoun |
+| La Jolla Playhouse Artistic Director | Christopher Ashley |
+| La Jolla Playhouse Managing Director | Michael S Rosenberg |
 | assistant director | J Scott Lapp |
 | director | Jeff Calhoun |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Lighting Designer | Christian DeAngelis |
+| Assistant Projection Designer | Daniel Durkin |
+| Assistant Scenic Designer | Brian Kalin, Frank McCullough |
+| Associate Costume Designer | Leslie Malitz |
+| Associate Hair Designer | Leah J Loukas |
+| Associate Lighting Designer | John Viesta |
+| Associate Lighting Designer/Automated Lights | Warren Flynn |
+| Associate Projection Designer | Ned Stresen-Reuter |
+| Associate Scenic Designer | Christine Peters |
+| Associate Sound Designer | David Patridge |
+| Costume Design | Tobin Ost |
+| Hair & Wig Design | Charles G LaPointe |
+| Lighting Design | Michael Gilliam |
+| Make-Up Design | Ashley Ryan |
+| Projection Design | Aaron Rhyne |
+| Scenic Design | Tobin Ost |
+| Sound Design | John Shivers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Producer | Michael Crea |
+| Associate Company Manager | Roseanna Sharrow |
+| Casting | Telsey + Company |
+| Company Manager | Doug Gaeta |
+| General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
+| Press Representative | Elon Rutberg, Ryan Hallett |
+| Producer | Albert Podell, Barry &amp; Carole Kaye, Barry Satchwell Smith, Bazinet &amp; Company, Bernard Abrams, Brisa Trinchero, Corey Brunish, Dale Badway, Howard Caplan, Howard Kagan, Jeffrey Richards, Jeremy Scott Blaustein, Jerry Frankel, Kathleen Raitt, Ken Mahoney, Michael A. Alden, Michael Jenkins, Michael Speyer, Nederlander Presentations Inc, Patty Baker, Terry Schnuck, The Broadway Consortium, UniteUs Entertainment |
+| Website Design/Online Marketing Strategy | Situation Interactive |
 | producer | Irving Welzer |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jason Brouillard |
+| Production Stage Manager | Paul J Smith |
+| Stage Manager | Megan Schneid |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Chris Lightcap |
+| Drums | Clint de Ganon |
+| Guitar 1 | Brian Koonin |
+| Guitar 2/Banjo/Pedal Steel | Gordon Titcomb |
+| Piano | Jason Howland |
+| Violin | Cenovia Cummins |
+| Woodwinds | Dan Willis, Rob Jacoby |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Ivan Menchell |
+| Dialect Consultant | Shane Ann Younts |
+| Fight Captain | Daniel Cooney |
+| Fight Direction | Steve Rankin |
+| General Management | Bespoke Theatricals |
+| Lyrics | Don Black |
+| Music | Frank Wildhorn |
+| Music Arrangements | John McDaniel |
+| Music Contractor | David Lai |
+| Music Preparation | Music Ink |
+| Music Supervision | John McDaniel |
+| Photographer | Nathan Johnson |
+| Produced in Association with | ATG Entertainment, BGM, Broadway+Across+America, Bruce Robert Harris, Cynthia Stroum, DSM/Gabriel Kamel, INFINITY Stages, Irving Welzer, Jack W. Batman, Lloyd Fruge, Mary Cossette, Michael D. Coit, Robert G Bartner, Ronald Frankel, Stage Ventures |
+| Subsequently Produced at | Asolo Repertory Theatre |
+| Synthesizer | Jeff Tanski |
+| Synthesizer Programmer | Randy Cohen |
+| Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
+| World Premiere Produced by | LaJolla Playhouse |
 | bookwriter | Ivan Menchell |
 
 ## Box Office
@@ -515,13 +1008,9 @@ The infamous duo, meanwhile, continues on their robbery spree, growing increasin
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

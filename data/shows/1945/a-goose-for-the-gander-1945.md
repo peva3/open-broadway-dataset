@@ -86,6 +86,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jonathan"
+      performer: "John S. Clubley"
+      person_id: "pbp-johnsclubley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wally"
+      performer: "David Tyrrell"
+      person_id: "22369"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,12 +108,26 @@ people:
       role: "director"
       name: "Tommy Ward"
       person_id: "105775"
+    - department: "direction"
+      role: "Director"
+      name: "Tommy Ward"
+      person_id: "105775"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Frank McCoy"
+      person_id: "35745"
+    - role: "Producer"
+      name: "Jules J Leventhal"
+      person_id: "60868"
+    - role: "Producer"
       name: "Frank McCoy"
       person_id: "35745"
   crew: []
@@ -167,6 +195,7 @@ sources:
 | --- | --- |
 | Opened | 1945-01-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-02-03 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -186,16 +215,22 @@ No pre-Broadway engagement recorded.
 | Chauffeur | George Margolis |
 | David | Conrad Nagel |
 | Jonathan | John Clubley |
+| Jonathan | John S. Clubley |
 | Katherine | Gloria Swanson |
 | Lorraine | Choo Choo Johnson |
 | Suzy | Maxine Stuart |
 | Tony | Harold J Kennedy |
+| Wally | David Tyrrell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -205,18 +240,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tommy Ward |
 | director | Tommy Ward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank McCoy, Jules J Leventhal |
 | producer | Frank McCoy |
 
 ## Stage Crew
@@ -231,6 +269,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harold J Kennedy |
 | playwright | Harold J Kennedy |
 
 ## Box Office

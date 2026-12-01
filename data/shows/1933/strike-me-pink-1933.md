@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1933-03-04"
       end: "1933-06-10"
@@ -584,6 +584,132 @@ people:
       start: null
       end: null
       note: null
+    - character: "Butler in \"The Trip\"; Ernest; Husband in \"Ultra Modern\"; \"An Old Hollywood Custom\" Performer"
+      performer: "Roy Atwell"
+      person_id: "96482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler in \"Design for Loving\"; Will Vodery Singer"
+      performer: "James Brown"
+      person_id: "51259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baldo; Butler in \"Speed -- Roy Atwell Explains\"; Orator; Pest"
+      performer: "Frank Conlan"
+      person_id: "35316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid; Nurse; Professor's Secretary"
+      performer: "Wilma Cox"
+      person_id: "111840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Son's Wife; \"I Hate to Think...\" Performer; \"Strike Me Pink\" Performer"
+      performer: "Dorothy Dare"
+      person_id: "24988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pat; The Duncans' Son; \"I Hate to Think...\" Performer; \"Strike Me Pink\" Performer"
+      performer: "Johnny Downs"
+      person_id: "58926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Husband in \"External Triangle\"; Mr. Duncan; Otto; Professor; \"A Bit of Temperment\" Performer; \"An Old Hollywood Custom\" Performer; \"Dinner at Ten\" Performer; \"Hollywood, Park Avenue and Broadway\" Performer; \"On Any Street\" Performer; \"Ooh, I'm Thinking\" Performer"
+      performer: "Jimmy Durante"
+      person_id: "55655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hawker; Leo; \"An Old Hollywood Custom\" Performer; Man"
+      performer: "Eddie Garr"
+      person_id: "26735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby; \"I Hate to Think...\" Dancer; \"Strike Me Pink\" Dancer"
+      performer: "Hal LeRoy"
+      person_id: "42910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Duncan; \"Let's Call It a Day\" Performer; \"Restless\" Performer"
+      performer: "Carolyn Nolte"
+      person_id: "15050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry; Wife in \"External Triangle\"; \"A Bit of Temperment\" Performer; \"An Old Hollywood Custom\" Performer; \"Dinner at Ten\" Performer; \"Hollywood, Park Avenue and Broadway\" Performer; \"Love and Rhythm\" Performer; \"Ooh, I'm Thinking\" Performer; Woman"
+      performer: "Lupe Velez"
+      person_id: "70228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Friend; Conductor; Lover; Mrs. Thomas; \"Let's Call It a Day\" Performer"
+      performer: "Milton Watson"
+      person_id: "80158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilda; Mrs. Laura Thomas; Wife in \"Ultra Modern\"; \"An Old Hollywood Custom\" Performer; \"Dinner at Ten\" Performer; \"Hollywood, Park Avenue and Broadway\" Performer"
+      performer: "Hope Williams"
+      person_id: "47259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I Hate to Think...\" Dancer"
+      performer: "The Aber Twins"
+      person_id: "pbp-theabertwins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Strike Me Pink\" Performer; Dancer"
+      performer: "Norma Butler"
+      person_id: "85272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Strike Me Pink\" Performer; Dancer"
+      performer: "Peggy Gallimore"
+      person_id: "88562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Strike Me Pink\" Performer; Dancer"
+      performer: "Mary Joan Martin"
+      person_id: "75927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Strike Me Pink\" Performer; Dancer"
+      performer: "Jewel Morse"
+      person_id: "55344"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -596,10 +722,26 @@ people:
       role: "orchestrator"
       name: "Edward Powell"
       person_id: "28218"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "music"
+      role: "Orchestration"
+      name: "Edward Powell"
+      person_id: "28218"
     - department: "direction"
       role: "director (sketches director)"
       name: "Jack McGowan"
       person_id: "50487"
+    - department: "direction"
+      role: "Sketches Director"
+      name: "John McGowan"
+      person_id: "pbp-johnmcgowan"
+    - department: "direction"
+      role: "Dance and Ensemble Staging"
+      name: "Seymour Felix"
+      person_id: "99370"
     - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
@@ -608,10 +750,31 @@ people:
       role: "scenic designer"
       name: "Henry Dreyfuss"
       person_id: "46095"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
       name: "Ray Henderson"
       person_id: "91535"
+    - role: "Producer"
+      name: "Lew Brown"
+      person_id: "66922"
+    - role: "Producer"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - role: "Producer"
+      name: "Waxey Gordon"
+      person_id: "pbp-waxeygordon"
   crew: []
   orchestra: []
   replacements: []
@@ -669,7 +832,7 @@ sources:
 
 # Strike Me Pink
 
-*Original revue · opened 04 March 1933 at the Majestic Theatre (Broadway), New York*
+*Original revue · opened 04 March 1933 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -677,11 +840,12 @@ sources:
 | --- | --- |
 | Opened | 1933-03-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-06-10 |
 | Performances | 122 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -698,6 +862,7 @@ No pre-Broadway engagement recorded.
 | "Home to Harlem" Performer | George Dewey Washington |
 | "I Hate to Think..." Dancer | Hal Le Roy |
 | "I Hate to Think..." Dancer | Aber Twins |
+| "I Hate to Think..." Dancer | The Aber Twins |
 | "It's Great To Be Alive" Performer | Gracie Barrie |
 | "Restless" Dancer | Alex Fisher |
 | "Restless" Dancer | Ruth Harrison |
@@ -706,7 +871,14 @@ No pre-Broadway engagement recorded.
 | "Strike Me Pink" Performer | Mary Joan Martin |
 | "Strike Me Pink" Performer | Matthew Vodnoy |
 | "Strike Me Pink" Performer | Norma Butler |
+| "Strike Me Pink" Performer; Dancer | Jewel Morse |
+| "Strike Me Pink" Performer; Dancer | Mary Joan Martin |
+| "Strike Me Pink" Performer; Dancer | Norma Butler |
+| "Strike Me Pink" Performer; Dancer | Peggy Gallimore |
+| A Friend; Conductor; Lover; Mrs. Thomas; "Let's Call It a Day" Performer | Milton Watson |
 | Baldo | Frank Conlon |
+| Baldo; Butler in "Speed -- Roy Atwell Explains"; Orator; Pest | Frank Conlan |
+| Bobby; "I Hate to Think..." Dancer; "Strike Me Pink" Dancer | Hal LeRoy |
 | Boy | Ted Schultz |
 | Boy | Bill Douglas |
 | Boy | Clark Leston |
@@ -718,6 +890,8 @@ No pre-Broadway engagement recorded.
 | Boy | Jack Ross |
 | Boy | Jimmy Ryan |
 | Butler in "Design for Loving" | James Brown |
+| Butler in "Design for Loving"; Will Vodery Singer | James Brown |
+| Butler in "The Trip"; Ernest; Husband in "Ultra Modern"; "An Old Hollywood Custom" Performer | Roy Atwell |
 | Concert Singer | David Johns |
 | Concert Singer | Earl Mason |
 | Concert Singer | Jack Harcourt |
@@ -753,9 +927,16 @@ No pre-Broadway engagement recorded.
 | Dancer | Phyllis Lynd |
 | Dancer | Rosalie McCallion |
 | Dancer | Ruth Grady |
+| Gilda; Mrs. Laura Thomas; Wife in "Ultra Modern"; "An Old Hollywood Custom" Performer; "Dinner at Ten" Performer; "Hollywood, Park Avenue and Broadway" Performer | Hope Williams |
+| Hawker; Leo; "An Old Hollywood Custom" Performer; Man | Eddie Garr |
+| Husband in "External Triangle"; Mr. Duncan; Otto; Professor; "A Bit of Temperment" Performer; "An Old Hollywood Custom" Performer; "Dinner at Ten" Performer; "Hollywood, Park Avenue and Broadway" Performer; "On Any Street" Performer; "Ooh, I'm Thinking" Performer | Jimmy Durante |
 | Husband in "Ultra Modern" | Roy Atwell |
+| Jerry; Wife in "External Triangle"; "A Bit of Temperment" Performer; "An Old Hollywood Custom" Performer; "Dinner at Ten" Performer; "Hollywood, Park Avenue and Broadway" Performer; "Love and Rhythm" Performer; "Ooh, I'm Thinking" Performer; Woman | Lupe Velez |
+| Maid; Nurse; Professor's Secretary | Wilma Cox |
 | Mrs. Duncan | Carolyn Nolte |
+| Mrs. Duncan; "Let's Call It a Day" Performer; "Restless" Performer | Carolyn Nolte |
 | Pat | Johnny Downs |
+| Pat; The Duncans' Son; "I Hate to Think..." Performer; "Strike Me Pink" Performer | Johnny Downs |
 | Professor | Jimmy Durante |
 | Professor's Secretary | Wilma Cox |
 | Show Girl | Claiborne Arms |
@@ -768,6 +949,7 @@ No pre-Broadway engagement recorded.
 | Show Girl | Peggy Fish |
 | Show Girl | Ricky Newell |
 | Show Girl | Ruth Dod |
+| Son's Wife; "I Hate to Think..." Performer; "Strike Me Pink" Performer | Dorothy Dare |
 | Will Vodery Singer | Charles Lawrence |
 | Will Vodery Singer | Daniel Johnson |
 | Will Vodery Singer | George Duke |
@@ -778,10 +960,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Goodman |
+| Orchestration | Edward Powell |
 | musical director | Al Goodman |
 | orchestrator | Edward Powell |
 
@@ -789,12 +977,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance and Ensemble Staging | Seymour Felix |
+| Sketches Director | John McGowan |
 | director (sketches director) | Jack McGowan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire, Kiviette |
+| Scenic Design | Henry Dreyfuss |
 | costume designer | Charles Le Maire |
 | scenic designer | Henry Dreyfuss |
 
@@ -802,6 +994,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lew Brown, Ray Henderson, Waxey Gordon |
 | producer | Ray Henderson |
 
 ## Stage Crew
@@ -816,6 +1009,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional dialogue | John McGowan, Mack Gordon, Richard Jerome |
+| Lyrics | Lew Brown |
+| Music | Ray Henderson |
+| Production Supervisor | Lew Brown, Ray Henderson |
+| Sketches | Lew Brown, Ray Henderson |
 | bookwriter | Jack McGowan |
 
 ## Box Office

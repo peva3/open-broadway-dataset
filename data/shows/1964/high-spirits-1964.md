@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-03-24"
   opening: "1964-04-07"
   closing: "1965-02-27"
 counts:
@@ -282,7 +282,175 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dr. Bradman"
+      performer: "Larry Keith"
+      person_id: "64732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Adrienne Angel"
+      person_id: "1204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Syndee Balaber"
+      person_id: "102745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rupert"
+      performer: "Gene Castle"
+      person_id: "37912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jerry Craig"
+      person_id: "54907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Altovise Gore"
+      person_id: "4066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Forever and a Day\" Singer [Recorded voice]"
+      performer: "Timothy Gray"
+      person_id: "105059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Judith Haskell"
+      person_id: "60699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beth; Ensemble"
+      performer: "Beth Howland"
+      person_id: "10309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Kauflin"
+      person_id: "50368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Al Lanti"
+      person_id: "1623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Renee Lee"
+      person_id: "92206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob; Ensemble"
+      performer: "Robert Lenn"
+      person_id: "94407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jacqueline Maria"
+      person_id: "50971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kathy Preston"
+      person_id: "62730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tom Thornton"
+      person_id: "105640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christopher Walken"
+      person_id: "18170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anne Wallace"
+      person_id: "5939"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Madame Arcati"
+      performer: "Beulah Garrick"
+      person_id: "10896"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth Condomine"
+      performer: "Lynne Stuart"
+      person_id: "70518"
+      covers: null
+      start: null
+      end: null
+    - character: "Elvira"
+      performer: "Iva Withers"
+      person_id: "49087"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Bradman; Ruth Condomine"
+      performer: "Adrienne Angel"
+      person_id: "1204"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Condomine"
+      performer: "Larry Keith"
+      person_id: "64732"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Bradman"
+      performer: "Robert Lenn"
+      person_id: "94407"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith"
+      performer: "Jacqueline Maria"
+      person_id: "50971"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -302,6 +470,22 @@ people:
       role: "assistant conductor"
       name: "Rudolph Bennett"
       person_id: "96786"
+    - department: "music"
+      role: "Musical Director"
+      name: "Fred Werner"
+      person_id: "36710"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Rudolph Bennett"
+      person_id: "96786"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Harry Zimmerman"
+      person_id: "44532"
+    - department: "music"
+      role: "Dance Music"
+      name: "Billy Goldenberg"
+      person_id: "11523"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Danny Daniels"
@@ -310,6 +494,14 @@ people:
       role: "director"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "direction"
+      role: "Director"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Danny Daniels"
+      person_id: "21155"
     - department: "design"
       role: "wig designer"
       name: "Ira Senz"
@@ -326,10 +518,50 @@ people:
       role: "costume designer"
       name: "Robert Fletcher"
       person_id: "94108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Tolbutt"
+      person_id: "50708"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Phil Leto"
+      person_id: "89595"
+    - department: "design"
+      role: "Wig Design"
+      name: "Bob Kelly"
+      person_id: "12050"
+    - department: "design"
+      role: "Wig Design"
+      name: "Ira Senz"
+      person_id: "48371"
   producers:
     - role: "producer"
       name: "Lester Osterman"
       person_id: "66856"
+    - role: "Producer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
+    - role: "Producer"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Original Producer"
+      name: "On-Stage"
+      person_id: "pbp-onstage"
   crew:
     - role: "stage manager"
       name: "Bruce Laffey"
@@ -343,8 +575,50 @@ people:
     - role: "production manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "Production Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Stage Manager"
+      name: "Frank Gero"
+      person_id: "35480"
+    - role: "Associate Stage Manager"
+      name: "Bruce Laffey"
+      person_id: "13201"
+    - role: "Production Stage Manager"
+      name: "Frank Gero"
+      person_id: "35480"
+    - role: "Stage Manager"
+      name: "Bruce Laffey"
+      person_id: "13201"
+    - role: "Assistant Stage Manager"
+      name: "George Spelvin"
+      person_id: "39424"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Daniel Joel"
+      person_id: "20960"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Frank Derbas"
+      person_id: "35383"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ian Garry"
+      person_id: "47916"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Michael Davis"
+      person_id: "78590"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Barbara Newman"
+      person_id: "8341"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ray Kirchner"
+      person_id: "91555"
+      character: "Ensemble"
 box_office:
   source: null
   first_week: null
@@ -494,11 +768,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -535,7 +807,8 @@ Martin and Gray adhered closely to Coward's original text, while expanding the m
 | Field | Value |
 | --- | --- |
 | Opened | 1964-04-07 |
-| Previewed from | — |
+| Previewed from | 1964-03-24 |
+| Previews | unknown |
 | Closed | 1965-02-27 |
 | Performances | 375 |
 | Intermissions | 1 |
@@ -552,20 +825,37 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Forever and a Day" Singer | Timothy Gray |
+| "Forever and a Day" Singer [Recorded voice] | Timothy Gray |
+| Beth; Ensemble | Beth Howland |
+| Bob; Ensemble | Robert Lenn |
 | Charles Condomine | Edward Woodward |
+| Dr. Bradman | Larry Keith |
 | Dr. Bradman | Lawrence Keith |
 | Edith | Carol Arthur |
 | Elvira | Tammy Grimes |
 | Elvira | Iva Withers |
 | Ensemble | Stan Mazin |
 | Ensemble | Sybil Scotford |
+| Ensemble | Syndee Balaber |
+| Ensemble | Tom Thornton |
 | Ensemble | Bill Kennedy |
+| Ensemble | Adrienne Angel |
+| Ensemble | Al Lanti |
+| Ensemble | Christopher Walken |
 | Ensemble | Don Percassi |
 | Ensemble | Alex MacKay |
 | Ensemble | Gene Castle |
+| Ensemble | Altovise Gore |
+| Ensemble | Jack Kauflin |
 | Ensemble | Jackie Cronin |
+| Ensemble | Jacqueline Maria |
+| Ensemble | Jerry Craig |
 | Ensemble | Joe McGrath |
+| Ensemble | Anne Wallace |
+| Ensemble | Judith Haskell |
+| Ensemble | Kathy Preston |
 | Ensemble | Miriam Lawrence |
+| Ensemble | Renee Lee |
 | Ensemble | Robert Lenn |
 | Ensemble/Other Roles | Syndee Balaber |
 | Ensemble/Other Roles | Beth Howland |
@@ -582,6 +872,7 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Kathy Preston |
 | Ensemble/Other Roles | Renee Lee |
 | Ensemble/Other Roles | Ronnie Walken |
+| Ensemble; Rupert | Gene Castle |
 | Madame Arcati | Beulah Garrick |
 | Madame Arcati | Beatrice Lillie |
 | Mrs. Bradman | Margaret Hall |
@@ -592,12 +883,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles Condomine | Larry Keith | Understudy/Swing |
+| Dr. Bradman | Robert Lenn | Understudy/Swing |
+| Edith | Jacqueline Maria | Understudy/Swing |
+| Elvira | Iva Withers | Understudy/Swing |
+| Madame Arcati | Beulah Garrick | Understudy/Swing |
+| Mrs. Bradman; Ruth Condomine | Adrienne Angel | Understudy/Swing |
+| Ruth Condomine | Lynne Stuart | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Daniel Joel | Replacement Performer |
+| Ensemble | Frank Derbas | Replacement Performer |
+| Ensemble | Ian Garry | Replacement Performer |
+| Ensemble | Michael Davis | Replacement Performer |
+| Ensemble | Barbara Newman | Replacement Performer |
+| Ensemble | Ray Kirchner | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Rudolph Bennett |
+| Dance Music | Billy Goldenberg |
+| Musical Director | Fred Werner |
+| Orchestrator | Harry Zimmerman |
 | assistant conductor | Rudolph Bennett |
 | bookwriter/composer/lyricist | Hugh Martin |
 | musical director | Fred Werner |
@@ -607,6 +921,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Noel Coward |
+| Musical Staging | Danny Daniels |
 | choreographer (musical staging) | Danny Daniels |
 | director | Noel Coward |
 
@@ -614,6 +930,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Hair Stylist | Phil Leto |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Robert Fletcher |
+| Sound Design | Jack Tolbutt |
+| Wig Design | Bob Kelly, Ira Senz |
 | costume designer | Robert Fletcher |
 | lighting designer | Jules Fisher |
 | sound designer | Jack Tolbutt |
@@ -623,6 +945,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Nicholas Gray |
+| General Manager | Richard Horner |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Original Producer | On-Stage |
+| Press Representative | Leo Stern |
+| Producer | Lester Osterman Jr., Richard Horner, Robert Fletcher |
 | advertising | Lawrence Weiner And Associates |
 | casting | Nicholas Gray |
 | general press representative | Lee Solters |
@@ -633,6 +962,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | George Spelvin |
+| Associate Stage Manager | Bruce Laffey |
+| Production Manager | Jose Véga |
+| Production Stage Manager | Frank Gero |
+| Stage Manager | Bruce Laffey, Frank Gero |
 | assistant stage manager | George Spelvin |
 | production manager | Jose Véga |
 | production stage manager | Frank Gero |
@@ -646,6 +980,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Direction | Gower Champion |
+| Based upon <i>Blithe Spirit</i> by | Noel Coward |
+| Book | Hugh Martin, Timothy Gray |
+| Dance Captain | Anne Wallace |
+| Flying Supervisor | Fred Gallo |
+| Lyrics | Hugh Martin, Timothy Gray |
+| Miss Grimes' Costume | Valentina |
+| Music | Hugh Martin, Timothy Gray |
+| Music Copyist Supervisor | Bert Clayton Williams |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Vocal Coach | Hugh Martin, Timothy Gray |
+| Vocal Direction and Arrangements | Hugh Martin, Timothy Gray |
 | assistant to mr. fletcher | Irving Miller |
 | dance captain | Anne Wallace |
 | music copyist supervisor | Bert Clayton Williams |
@@ -687,14 +1033,13 @@ Ruth points out to Charles, who as a result of his plunge has a bandaged head, t
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

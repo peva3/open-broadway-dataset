@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1945-05-02"
-  closing: null
+  closing: "1945-05-19"
 counts:
   previews: null
   performances: 21
@@ -22,7 +22,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1945-05-02"
-      end: null
+      end: "1945-05-19"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Carmen [Alternate]"
+      performer: "Inez Matthews"
+      person_id: "48256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen [Alternate]"
+      performer: "Muriel Smith"
+      person_id: "82993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cindy Lou [Alternate]"
+      performer: "Carlotta Franzell"
+      person_id: "14549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dink"
+      performer: "Ford Lee \"Buck\" Washington"
+      person_id: "pbp-fordleebuckwashington"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cindy Lou [Alternate]"
+      performer: "Elton J Warren"
+      person_id: "30467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rum"
+      performer: "John William \"Bubbles\" Sublett"
+      person_id: "pbp-johnwilliambubblessublett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lee Allen"
+      person_id: "65548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Card Player"
+      performer: "Sibol Cain"
+      person_id: "100014"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -221,6 +277,14 @@ people:
       role: "choral director"
       name: "\"iii\" Robert Shaw"
       person_id: "94805"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Mordecai"
+      person_id: "22078"
+    - department: "music"
+      role: "Choral Director"
+      name: "Robert Shaw"
+      person_id: "94803"
     - department: "direction"
       role: "choreographer"
       name: "Eugene Loring"
@@ -229,6 +293,18 @@ people:
       role: "director (staging)"
       name: "Hassard Short"
       person_id: "44615"
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Libretto Director"
+      name: "Charles Friedman"
+      person_id: "16313"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Eugene Loring"
+      person_id: "32387"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -237,7 +313,18 @@ people:
       role: "costume designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+  producers:
+    - role: "Producer"
+      name: "Billy Rose"
+      person_id: "pbp-billyrose"
   crew: []
   orchestra: []
   replacements: []
@@ -273,7 +360,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -315,12 +401,13 @@ In 2018, it was revived off-Broadway at the Classic Stage …
 | --- | --- |
 | Opened | 1945-05-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1945-05-19 |
 | Performances | 21 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -333,14 +420,21 @@ No pre-Broadway engagement recorded.
 | Bartender | Maithe Marshall |
 | Boy | Bill O'Neil |
 | Bullett Head | Lee Allen |
+| Card Player | Sibol Cain |
 | Carmen | Inez Matthews |
 | Carmen | Muriel Smith |
+| Carmen [Alternate] | Inez Matthews |
+| Carmen [Alternate] | Muriel Smith |
 | Cindy Lou | Carlotta Franzell |
 | Cindy Lou | Elton J Warren |
+| Cindy Lou [Alternate] | Carlotta Franzell |
+| Cindy Lou [Alternate] | Elton J Warren |
 | Corporal Morrell | Robert Clarke |
 | Dancing Girl | Ruth Crumpton |
 | Dink | Ford L Buck |
+| Dink | Ford Lee "Buck" Washington |
 | Drummer | Cosy Cole |
+| Ensemble | Lee Allen |
 | Foreman | George Willis |
 | Frankie | Theresa Merritt |
 | Girl | Erona Harris |
@@ -350,6 +444,7 @@ No pre-Broadway engagement recorded.
 | Myrt | June Hawkins |
 | Poncho | Elijah Hodges |
 | Rum | John W Bubbles |
+| Rum | John William "Bubbles" Sublett |
 | Sally | Sibol Cain |
 | Sergeant Brown | Jack Carr |
 | T-Bone | Edward Roche |
@@ -362,10 +457,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Robert Shaw |
+| Musical Director | David Mordecai |
 | choral director | "iii" Robert Shaw |
 | lyricist | Oscar Hammerstein II |
 | musical director | David Mordecai |
@@ -374,6 +475,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Eugene Loring |
+| Libretto Director | Charles Friedman |
+| Staging | Hassard Short |
 | choreographer | Eugene Loring |
 | director (staging) | Hassard Short |
 
@@ -381,12 +485,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Scenic Design | Howard Bay |
 | costume designer | Raoul Pène+Du+Bois |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Billy Rose |
 
 ## Stage Crew
 
@@ -400,6 +508,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Henri Meilhac |
+| Adaptation from Prosper Merimee's "Carmen" by | Ludovic Halévy |
+| Based on "Carmen" | Prosper Merimee |
+| Music | Georges Bizet |
+| New Orchestral Arrangements | Robert Russell Bennett |
 | source material (based on novel) | Prosper Merimee |
 | source material (based on opera) | Henri Meilhac |
 
@@ -429,7 +542,6 @@ Cindy Lou comes to look for Joe, but he is still in love with Carmen and spurns 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

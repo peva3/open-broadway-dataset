@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-01-31"
   opening: "1966-02-02"
   closing: "1966-12-31"
 counts:
-  previews: null
+  previews: 7
   performances: 374
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,60 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "James Tolkan"
+      person_id: "52226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Ebert"
+      person_id: "78624"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Susy Hendrix"
+      performer: "Dixie Marquis"
+      person_id: "23663"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria"
+      performer: "Susan Dunfee"
+      person_id: "102074"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike Talman; Sam Hendrix"
+      performer: "William Jordan"
+      person_id: "110965"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Roat, Jr.; Sgt. Carlino"
+      performer: "Richard Kuss"
+      person_id: "92893"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Roat, Jr."
+      performer: "James Tolkan"
+      person_id: "52226"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Penn"
       person_id: "7233"
     - department: "design"
@@ -131,6 +179,30 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Liftin"
+      person_id: "94422"
+    - department: "design"
+      role: "Wig Design"
+      name: "Dick Smith"
+      person_id: "23525"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Dick Smith"
+      person_id: "23525"
   producers:
     - role: "producer"
       name: "Fred Coe"
@@ -138,12 +210,26 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. Hiller Productions"
       person_id: "47067"
+    - role: "Producer"
+      name: "Fred Coe"
+      person_id: "36352"
   crew:
     - role: "stage manager"
       name: "Ellen Wittman"
       person_id: "30026"
+    - role: "Stage Manager"
+      name: "Ellen Wittman"
+      person_id: "30026"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael Ebert"
+      person_id: "78624"
+      character: "Mike Talman; Sam Hendrix"
+    - role: "Replacement Performer"
+      name: "Claudette Nevins"
+      person_id: "18820"
+      character: "Susy Hendrix"
 box_office:
   source: null
   first_week: null
@@ -188,11 +274,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -228,7 +311,8 @@ Wait Until Dark is a play by Frederick Knott, first performed on Broadway in 196
 | Field | Value |
 | --- | --- |
 | Opened | 1966-02-02 |
-| Previewed from | — |
+| Previewed from | 1966-01-31 |
+| Previews | 7 |
 | Closed | 1966-12-31 |
 | Performances | 374 |
 | Intermissions | 0 |
@@ -255,12 +339,27 @@ No pre-Broadway engagement recorded.
 | Sgt. Carlino | Val Bisoglio |
 | Susy Hendrix | Dixie Marquis |
 | Susy Hendrix | Lee Remick |
+| Unnamed role | James Tolkan |
+| Unnamed role | Michael Ebert |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gloria | Susan Dunfee | Understudy/Swing |
+| Harry Roat, Jr. | James Tolkan | Understudy/Swing |
+| Harry Roat, Jr.; Sgt. Carlino | Richard Kuss | Understudy/Swing |
+| Mike Talman; Sam Hendrix | William Jordan | Understudy/Swing |
+| Susy Hendrix | Dixie Marquis | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mike Talman; Sam Hendrix | Michael Ebert | Replacement Performer |
+| Susy Hendrix | Claudette Nevins | Replacement Performer |
 
 ## Music
 
@@ -270,12 +369,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Penn |
 | director | Arthur Penn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | George Jenkins |
+| Make-Up Design | Dick Smith |
+| Scenic Design | George Jenkins |
+| Sound Design | Robert Liftin |
+| Wig Design | Dick Smith |
 | costume designer | Ruth Morley |
 | lighting designer | George Jenkins |
 | sound designer | Robert Liftin |
@@ -285,6 +391,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Business Manager | Harold Kusell |
+| Casting | Alixe Gordon |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Michael Bruno |
+| Producer | Fred Coe |
 | advertising | Ingram Ash |
 | assistant to general managers | Nancy Simmons |
 | business manager | Harold Kussell |
@@ -299,6 +412,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Ellen Wittman |
 | stage manager | Ellen Wittman |
 
 ## Orchestra
@@ -309,6 +423,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Hiller Productions Ltd. |
+| Production Supervisor | Porter Van Zandt |
+| Writer | Frederick Knott |
 | assistant to mr. jenkins | Beeb Salzer |
 | playwright | Frederick Knott |
 | production supervisor | Porter Van Zandt |
@@ -345,14 +462,12 @@ Sam bursts in with the police and finds that Susy has already dealt with Roat.  
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

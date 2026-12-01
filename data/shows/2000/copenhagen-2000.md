@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-03-23"
   opening: "2000-04-11"
   closing: "2001-01-21"
 counts:
-  previews: null
+  previews: 21
   performances: 326
   intermissions: 0
 runtime_minutes: null
@@ -72,7 +72,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Niels Bohr"
+      performer: "Patrick Tovatt"
+      person_id: "87263"
+      covers: null
+      start: null
+      end: null
+    - character: "Margrethe Bohr"
+      performer: "Laurie Kennedy"
+      person_id: "65193"
+      covers: null
+      start: null
+      end: null
+    - character: "Werner Heisenberg"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,6 +98,14 @@ people:
       role: "director"
       name: "Michael Blakemore"
       person_id: "78471"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Jennifer Uphoff Gray"
+      person_id: "54615"
     - department: "design"
       role: "lighting designer"
       name: "Michael Lincoln"
@@ -96,6 +122,38 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charlotte Bird"
+      person_id: "17267"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Steve Brady"
+      person_id: "101488"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jordan Pankin"
+      person_id: "pbp-jordanpankin"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -106,6 +164,30 @@ people:
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Ray Larsen"
+      person_id: "pbp-raylarsen"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Byron Goldman"
+      person_id: "13634"
+    - role: "Producer"
+      name: "Scott Nederlander"
+      person_id: "99031"
   crew:
     - role: "stage manager"
       name: "Deirdre McCrane"
@@ -113,6 +195,12 @@ people:
     - role: "production stage manager"
       name: "R Wade Jackson"
       person_id: "90763"
+    - role: "Production Stage Manager"
+      name: "R Wade Jackson"
+      person_id: "90763"
+    - role: "Stage Manager"
+      name: "Deirdre McCrane"
+      person_id: "22803"
   orchestra: []
   replacements: []
 box_office:
@@ -408,11 +496,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -453,7 +538,8 @@ In 2002, the play was adapted as a film by Howard Davies, produced by the BBC an
 | Field | Value |
 | --- | --- |
 | Opened | 2000-04-11 |
-| Previewed from | — |
+| Previewed from | 2000-03-23 |
+| Previews | 21 |
 | Closed | 2001-01-21 |
 | Performances | 326 |
 | Intermissions | 0 |
@@ -480,7 +566,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Margrethe Bohr | Laurie Kennedy | Understudy/Swing |
+| Niels Bohr | Patrick Tovatt | Understudy/Swing |
+| Werner Heisenberg | Tony Carlin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -490,12 +584,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Blakemore |
+| Resident Director | Jennifer Uphoff Gray |
 | director | Michael Blakemore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Steve Brady |
+| Assistant Sound Design | Jordan Pankin |
+| Costume Design | Charlotte Bird |
+| Lighting Design | Mark Henderson, Michael Lincoln |
+| Scenic Design | Peter J Davison |
+| Sound Design | Tony Meola |
+| Wig Design | Paul Huntley |
 | lighting designer | Michael Lincoln |
 | scenic designer | Peter J Davison |
 | sound designer | Tony Meola |
@@ -505,6 +608,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jim Carnahan |
+| Company Manager | Elizabeth M Blitzer |
+| General Manager | Joey Parnes |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Dennis Crowley |
+| Producer | Byron Goldman, Elizabeth I McCann, James M Nederlander, Jon B Platt, Ray Larsen, Roger Berlind, Scott Nederlander, Scott Rudin |
 | company manager | Elizabeth M Blitzer |
 | general manager | Joey Parnes |
 | press representative | Boneau  Bryan Brown |
@@ -515,6 +625,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | R Wade Jackson |
+| Stage Manager | Deirdre McCrane |
 | production stage manager | R Wade Jackson |
 | stage manager | Deirdre McCrane |
 
@@ -526,6 +638,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Management Associate | Gretchen Wagner |
+| Photographer | Joan Marcus |
+| Playwright | Michael Frayn |
+| Produced By Arrangement with | Lee Dean, Michael Codron, National Theatre |
 | costume supervisor | Charlotte Bird |
 | playwright | Michael Frayn |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -569,14 +685,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

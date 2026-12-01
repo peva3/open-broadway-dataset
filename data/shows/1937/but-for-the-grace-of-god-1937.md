@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-01-12"
-  closing: null
+  closing: "1937-02-01"
 counts:
   previews: null
   performances: 42
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1937-01-12"
-      end: null
+      end: "1937-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "York"
+      performer: "Robert Gordon"
+      person_id: "pbp-robertgordon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilson"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert; Steve"
+      performer: "Phil Sheridan"
+      person_id: "89627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mac; Rusek"
+      performer: "Clem Willenchik"
+      person_id: "18956"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,8 +290,16 @@ people:
       role: "director (staging)"
       name: "Benno Schneider"
       person_id: "9491"
+    - department: "direction"
+      role: "Staging"
+      name: "Benno Schneider"
+      person_id: "9491"
     - department: "design"
       role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -273,6 +309,12 @@ people:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Associated Producer"
+      name: "Sidney Harmon"
+      person_id: "100106"
   crew: []
   orchestra: []
   replacements: []
@@ -308,7 +350,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -347,12 +388,13 @@ But for the Grace of God is a play by the British writer Frederick Lonsdale. A m
 | --- | --- |
 | Opened | 1937-01-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-02-01 |
 | Performances | 42 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -363,6 +405,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bert | Phil Sheridan |
+| Bert; Steve | Phil Sheridan |
 | Bertha | Harriet Caron |
 | Bosco | PA Xantho |
 | Bugsey | Jack Arnold |
@@ -377,6 +420,7 @@ No pre-Broadway engagement recorded.
 | Josey | James McCallion |
 | Julius | Stanley Povitch |
 | Kababian | Joseph Greenwald |
+| Mac; Rusek | Clem Willenchik |
 | Marty | Robert Reeves |
 | Mickey | Leslie Klein |
 | Mooch | Arthur Bruce |
@@ -392,7 +436,9 @@ No pre-Broadway engagement recorded.
 | Uncle Louis | Harry Levian |
 | Whitey | Lester Lonergan III |
 | Wilson | Anthony Ross |
+| Wilson | Anthony Ross |
 | York | "i" Robert Gordon |
+| York | Robert Gordon |
 | Zhlub | John Call |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -400,6 +446,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -409,18 +459,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Benno Schneider |
 | director (staging) | Benno Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Sidney Harmon |
+| Producer | The Theatre Guild |
 | producer | Guild |
 | producer (by arrangement with) | Sidney Harmon |
 
@@ -436,6 +490,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Leopold L Atlas |
 | playwright | Leopold L Atlas |
 
 ## Box Office
@@ -456,7 +511,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

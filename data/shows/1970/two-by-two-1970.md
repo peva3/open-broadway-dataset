@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-10-28"
   opening: "1970-11-10"
   closing: "1971-09-11"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1970-11-10"
       end: "1971-09-11"
@@ -121,7 +121,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Shem"
+      performer: "John Davison"
+      person_id: "57238"
+      covers: null
+      start: null
+      end: null
+    - character: "Noah"
+      performer: "Harry Goz"
+      person_id: "44000"
+      covers: null
+      start: null
+      end: null
+    - character: "Esther; Leah"
+      performer: "Janet McCall"
+      person_id: "52909"
+      covers: null
+      start: null
+      end: null
+    - character: "Shem"
+      performer: "Stephen Pearlman"
+      person_id: "101365"
+      covers: null
+      start: null
+      end: null
+    - character: "Ham; Japheth"
+      performer: "Jess Richards"
+      person_id: "55086"
+      covers: null
+      start: null
+      end: null
+    - character: "Goldie; Rachel"
+      performer: "Caryl Tenney"
+      person_id: "15223"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -145,8 +181,28 @@ people:
       role: "vocal music arranger"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Robert Stanley"
+      person_id: "94835"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Eddie Sauter"
+      person_id: "26814"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Trude Rittman"
+      person_id: "106238"
     - department: "direction"
       role: "director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Director"
       name: "Joe Layton"
       person_id: "56380"
     - department: "design"
@@ -169,7 +225,34 @@ people:
       role: "projection consultant"
       name: "William H Batchelder"
       person_id: "110724"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Projection Design"
+      name: "Cris Alexander"
+      person_id: "20036"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Projection Consultant"
+      name: "William H Batchelder"
+      person_id: "110724"
+  producers:
+    - role: "Producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
   crew:
     - role: "production stage manager"
       name: "Harry Young"
@@ -180,6 +263,15 @@ people:
     - role: "stage manager"
       name: "Phil King"
       person_id: "89588"
+    - role: "Production Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Stage Manager"
+      name: "Phil King"
+      person_id: "89588"
+    - role: "Assistant Stage Manager"
+      name: "Jess Richards"
+      person_id: "55086"
   orchestra: []
   replacements: []
 box_office:
@@ -226,11 +318,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -256,7 +346,7 @@ sources:
 
 # Two By Two
 
-*Original musical · opened 10 November 1970 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 10 November 1970 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -270,12 +360,13 @@ Michael Karm, Tricia O'Neil, and Walter Willison.
 | Field | Value |
 | --- | --- |
 | Opened | 1970-11-10 |
-| Previewed from | — |
+| Previewed from | 1970-10-28 |
+| Previews | unknown |
 | Closed | 1971-09-11 |
 | Performances | 343 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -304,12 +395,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Esther; Leah | Janet McCall | Understudy/Swing |
+| Goldie; Rachel | Caryl Tenney | Understudy/Swing |
+| Ham; Japheth | Jess Richards | Understudy/Swing |
+| Noah | Harry Goz | Understudy/Swing |
+| Shem | Stephen Pearlman | Understudy/Swing |
+| Shem | John Davison | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Robert Stanley |
+| Musical Director | Jay Blackton |
+| Orchestrator | Eddie Sauter |
+| Vocal Arrangements | Trude Rittman |
 | associate conductor | Robert Stanley |
 | lyricist | Martin Charnin |
 | musical director | Jay Blackton |
@@ -320,12 +426,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Layton |
 | director | Joe Layton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Fred Voelpel |
+| Hair Stylist | Ronald Demann |
+| Lighting Design | John Gleason |
+| Projection Consultant | William H Batchelder |
+| Projection Design | Cris Alexander |
+| Scenic Design | David Hays |
 | costume designer | Fred Voelpel |
 | lighting designer | John Gleason |
 | projection consultant | William H Batchelder |
@@ -336,6 +449,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | Maurice Winters |
+| General Manager | Morris Jacobs |
+| Press Representative | Frank Goodman, Les Schecter |
+| Producer | Richard Rodgers |
 | advertising | Lawrence Weiner And Associates |
 | company manager | Maurice Winters |
 | general manager | Morris Jacobs |
@@ -345,6 +463,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jess Richards |
+| Production Stage Manager | Harry Young |
+| Stage Manager | Phil King |
 | assistant stage manager | Jess Richards |
 | production stage manager | Harry Young |
 | stage manager | Phil King |
@@ -357,6 +478,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play "The Flowering Peach" | Clifford Odets |
+| Conception | Joe Layton |
+| Dance Arrangements | Trude Rittman |
+| Lyrics | Martin Charnin |
+| Music | Richard Rodgers |
+| Music Preparation | Al Miller, Mathilde Pincus |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Production Crew | Rita Chambers |
+| Production Supervisor | Jerome Whyte |
+| Technical Advisor | Mitch Miller |
+| Writer | Peter Stone |
 | assistant to mr. gleason | Spencer Mosse |
 | assistant to mr. hays | Marsha L Eck |
 | assistant to mr. layton | Scott Salmon |
@@ -393,15 +525,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

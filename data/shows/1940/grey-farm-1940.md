@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1940-05-03"
       end: "1940-06-01"
@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Judith Weaver"
+      performer: "Jan Sterling"
+      person_id: "52432"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,12 +94,23 @@ people:
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "direction"
+      role: "Director"
+      name: "Berthold Viertel"
+      person_id: "10058"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "Producer"
       name: "Irving Cooper"
       person_id: "48733"
   crew: []
@@ -152,7 +170,7 @@ sources:
 
 # Grey Farm
 
-*Original play · opened 03 May 1940 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 03 May 1940 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -160,11 +178,12 @@ sources:
 | --- | --- |
 | Opened | 1940-05-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-06-01 |
 | Performances | 35 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -177,6 +196,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ellen | Vera Fuller Mellish |
 | James Grantham | Oscar Homolka |
+| Judith Weaver | Jan Sterling |
 | Judith Weaver | Jane Sterling |
 | Lady Weaver | Adrienne Morrison |
 | Mavis | Maria Temple |
@@ -189,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -197,18 +221,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Berthold Viertel |
 | director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Irving Cooper |
 | producer | Irving Cooper |
 
 ## Stage Crew
@@ -223,6 +250,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hector Bolitho, Terence Rattigan |
 | playwright | Terence Rattigan |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-03-11"
-  closing: null
+  closing: "1932-05-21"
 counts:
   previews: null
   performances: 83
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1932-03-11"
-      end: null
+      end: "1932-05-21"
       note: null
   pre_broadway:
     flagged: false
@@ -282,6 +282,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Homer"
+      performer: "Don Beddoe"
+      person_id: "pbp-donbeddoe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amazon Huntress"
+      performer: "Mary Stuart"
+      person_id: "pbp-marystuart"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -290,16 +304,39 @@ people:
       role: "composer (incidental music)"
       name: "Richard Malaby"
       person_id: "92945"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Richard Malaby"
+      person_id: "92945"
     - department: "direction"
       role: "director"
       name: "Burk Symon"
       person_id: "13491"
+    - department: "direction"
+      role: "Director"
+      name: "Burk Symon"
+      person_id: "13491"
+    - department: "direction"
+      role: "Combat Staging"
+      name: "Randolph Leyman"
+      person_id: "91330"
     - department: "design"
       role: "costume designer"
       name: "Thompson"
       person_id: "112104"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+    - department: "design"
+      role: "Costume Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
   producers:
     - role: "producer"
+      name: "Harry Moses"
+      person_id: "44258"
+    - role: "Producer"
       name: "Harry Moses"
       person_id: "44258"
   crew:
@@ -310,6 +347,15 @@ people:
       name: "Phyllis Loughton"
       person_id: "90073"
     - role: "assistant stage manager"
+      name: "Thaddeus Clancy"
+      person_id: "103635"
+    - role: "Production Manager"
+      name: "Brewster Morgan"
+      person_id: "12791"
+    - role: "Stage Manager"
+      name: "Phyllis Loughton"
+      person_id: "90073"
+    - role: "Assistant Stage Manager"
       name: "Thaddeus Clancy"
       person_id: "103635"
   orchestra: []
@@ -346,7 +392,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -383,12 +428,13 @@ The Warrior's Husband is a 1933 American pre-Code comedy film directed by Walter
 | --- | --- |
 | Opened | 1932-03-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-05-21 |
 | Performances | 83 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -404,6 +450,7 @@ No pre-Broadway engagement recorded.
 | Amazon Huntress | "i" Mary Stuart |
 | Amazon Huntress | Miriam Schiller |
 | Amazon Huntress | Barbara Dugan |
+| Amazon Huntress | Mary Stuart |
 | Amazon Sentry/Guard | Agnes George |
 | Amazon Sentry/Guard | Clara Waring |
 | Amazon Sentry/Guard | Dorothy Fowler Gillam |
@@ -426,6 +473,7 @@ No pre-Broadway engagement recorded.
 | Heroica | Dorothy Walters |
 | Hippolyta | Irby Marshall |
 | Homer | Donald Beddoe |
+| Homer | Don Beddoe |
 | Pomposia | Jane Wheatley |
 | Runner | Nancy Hamilton |
 | Sapeins Major | Arthur Bowyer |
@@ -441,28 +489,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Richard Malaby |
 | composer (incidental music) | Richard Malaby |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Combat Staging | Randolph Leyman |
+| Director | Burk Symon |
 | director | Burk Symon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Woodman Thompson |
+| Scenic Design | Woodman Thompson |
 | costume designer | Thompson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Berger |
+| Press Representative | Milton Raison |
+| Producer | Harry Moses |
 | company manager | 4Leaf+Music+Productions |
 | press representative | Milton Raison |
 | producer | Harry Moses |
@@ -471,6 +531,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Thaddeus Clancy |
+| Production Manager | Brewster Morgan |
+| Stage Manager | Phyllis Loughton |
 | assistant stage manager | Thaddeus Clancy |
 | production manager | Brewster Morgan |
 | stage manager | Phyllis Loughton |
@@ -483,6 +546,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting effects | Louis Hartman |
+| Musical Contractor | Allen Robbins |
+| Writer | Julian F Thompson |
 | music contractor | Allen Robbins |
 | playwright | Julian F Thompson |
 
@@ -505,7 +571,6 @@ Just like the relationships are reversed, so too are the Greeks for the Amazons 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-04-11"
-  closing: null
+  closing: "1927-04-30"
 counts:
   previews: null
   performances: 11
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "American Laboratory"
+    - name: "American Laboratory Theatre"
       city: "New York"
       start: "1927-04-11"
-      end: null
+      end: "1927-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sheriff"
+      performer: "Louis Veda Quince"
+      person_id: "69297"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,10 +115,17 @@ people:
       role: "director"
       name: "George Auerbach"
       person_id: "38308"
+    - department: "direction"
+      role: "Director"
+      name: "George Auerbach"
+      person_id: "38308"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Four American Laboratory Theatre Company"
+      person_id: "pbp-thefouramericanlaboratorytheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -148,7 +162,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -170,7 +183,7 @@ sources:
 
 # Big Lake
 
-*Original play · opened 11 April 1927 at the American Laboratory, New York*
+*Original play · opened 11 April 1927 at the American Laboratory Theatre, New York*
 
 ## Run
 
@@ -178,12 +191,13 @@ sources:
 | --- | --- |
 | Opened | 1927-04-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-04-30 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | American Laboratory, New York |
-| Status | open-ended |
+| Broadway theatre | American Laboratory Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,6 +216,7 @@ No pre-Broadway engagement recorded.
 | Miss Meredith | Frances Williams |
 | Plank | John S Clarke |
 | Sheriff | Louis V Quince |
+| Sheriff | Louis Veda Quince |
 | The Davis Boy | Harold Hecht |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -209,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,6 +237,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Auerbach |
 | director | George Auerbach |
 
 ## Design
@@ -228,6 +248,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Four American Laboratory Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -242,6 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lynn Riggs |
 | playwright | Lynn Riggs |
 
 ## Box Office
@@ -262,7 +284,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-05-17"
-  closing: null
+  closing: "1939-06-01"
 counts:
   previews: null
   performances: 21
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1939-05-17"
-      end: null
+      end: "1939-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lieut. Grenzel"
+      performer: "Francis Grover Cleveland"
+      person_id: "35013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Inspector; A Trooper"
+      performer: "William Shea"
+      person_id: "111488"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,14 +234,25 @@ people:
       role: "director (staging)"
       name: "George Somnes"
       person_id: "39418"
+    - department: "direction"
+      role: "Staging"
+      name: "George Somnes"
+      person_id: "39418"
     - department: "design"
       role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
       name: "John Root"
       person_id: "58457"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Bonfils &amp; Somnes, Inc."
+      person_id: "pbp-bonfilsampsomnesinc"
   crew: []
   orchestra: []
   replacements: []
@@ -264,7 +289,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -286,7 +310,7 @@ sources:
 
 # Brown Danube
 
-*Unknown · opened 17 May 1939 at the Lyceum Theatre (Broadway), New York*
+*Unknown · opened 17 May 1939 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -294,12 +318,13 @@ sources:
 | --- | --- |
 | Opened | 1939-05-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-06-01 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -310,6 +335,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Inspector | Albert Ward |
+| 2nd Inspector; A Trooper | William Shea |
 | A Trooper | William Shea |
 | Anton | Albert Bergh |
 | Cardinal von Urbas | John McKee |
@@ -322,6 +348,7 @@ No pre-Broadway engagement recorded.
 | Heinrich | Damian O'Flynn |
 | Johann | Paul Ballantyne |
 | Lieut. Grenzel | Francis G Cleveland |
+| Lieut. Grenzel | Francis Grover Cleveland |
 | Lieut. Schultz | Edward Franz |
 | Ludwig | Edward Fielding |
 | Mr. Mueller | Edgar Stehli |
@@ -342,6 +369,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -350,18 +381,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Somnes |
 | director (staging) | George Somnes |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Bonfils &amp; Somnes, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -376,6 +410,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Burnet Hershey |
 | playwright | Burnet Hershey |
 
 ## Box Office
@@ -396,7 +431,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

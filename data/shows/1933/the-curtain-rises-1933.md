@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-10-19"
-  closing: null
+  closing: "1933-12-01"
 counts:
   previews: null
   performances: 61
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1933-10-19"
-      end: null
+      end: "1933-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rudolph Dortman"
+      performer: "G Albert Smith"
+      person_id: "37259"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,12 +94,26 @@ people:
       role: "director (staging)"
       name: "Philip Truex"
       person_id: "89864"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Truex"
+      person_id: "89864"
     - department: "design"
       role: "scenic designer"
       name: "Nicholas Yellenti"
       person_id: "84631"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
   producers:
     - role: "producer"
+      name: "Frank McCoy"
+      person_id: "35745"
+    - role: "Producer"
+      name: "Morris Green"
+      person_id: "81858"
+    - role: "Producer"
       name: "Frank McCoy"
       person_id: "35745"
   crew: []
@@ -131,7 +152,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -161,12 +181,13 @@ sources:
 | --- | --- |
 | Opened | 1933-10-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-12-01 |
 | Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -181,6 +202,7 @@ No pre-Broadway engagement recorded.
 | Franz Kermann | Donald Foster |
 | Poldi | Helen Salinger |
 | Rudolf Dortman | G Albert Smith |
+| Rudolph Dortman | G Albert Smith |
 | Thona Landorf | Millicent Hanley |
 | Wilhelm Meissinger | Kenneth Harlan |
 
@@ -190,6 +212,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -198,18 +224,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Truex |
 | director (staging) | Philip Truex |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Nicholas Yellenti |
 | scenic designer | Nicholas Yellenti |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank McCoy, Morris Green |
 | producer | Frank McCoy |
 
 ## Stage Crew
@@ -222,7 +251,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Benjamin M. Kaye |
 
 ## Box Office
 
@@ -242,7 +273,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

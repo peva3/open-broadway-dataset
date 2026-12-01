@@ -13,8 +13,8 @@ dates:
   opening: "2018-09-27"
   closing: "2018-11-11"
 counts:
-  previews: null
-  performances: 0
+  previews: 25
+  performances: 53
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -100,7 +100,72 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Abdul Fattah; Baghawi Quereshi"
+      performer: "Ahmed Aly Elsayed"
+      person_id: "1409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Referee; Seth"
+      performer: "Ethan Hova"
+      person_id: "31915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor Lavery"
+      performer: "Heather Lind"
+      person_id: "44873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony DanLino; MC"
+      performer: "Max Gordon Moore"
+      person_id: "77338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Security Guard"
+      performer: "John Wojda"
+      person_id: "58854"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mohammad Butt; Tony DanLino; MC"
+      performer: "Ethan Hova"
+      person_id: "31915"
+      covers: null
+      start: null
+      end: null
+    - character: "Waxy Bush; Stella Spokes"
+      performer: "Bianca Leigh"
+      person_id: "pbp-biancaleigh"
+      covers: null
+      start: null
+      end: null
+    - character: "Eleanor Lavery"
+      performer: "Kathleen Littlefield"
+      person_id: "62507"
+      covers: null
+      start: null
+      end: null
+    - character: "Dylan Spokes; Abdul Fattah; Baghawi Quereshi; Referee; Seth"
+      performer: "Jack Mikesell"
+      person_id: "pbp-jackmikesell"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby Spokes; Danny Killeen"
+      performer: "John Wojda"
+      person_id: "58854"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -116,6 +181,42 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Rachel Dart"
+      person_id: "pbp-racheldart"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Director of Artistic Operations, Manhattan Theatre Club"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "Director of Development, Manhattan Theatre Club"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "Director of Marketing, Manhattan Theatre Club"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Director of Play Development, Manhattan Theatre Club"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "Director of Production, Manhattan Theatre Club"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "Artistic Director, Manhattan Theatre Club"
+      name: "Lynne Meadow"
+      person_id: "70508"
     - department: "design"
       role: "hair and make-up designer"
       name: "Anne Ford Coates"
@@ -136,6 +237,46 @@ people:
       role: "sound designer"
       name: "Lindsay Jones"
       person_id: "67855"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kaye Voyce"
+      person_id: "62912"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Lindsay Jones"
+      person_id: "67855"
+    - department: "design"
+      role: "Hair & Makeup Design"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Gladu"
+      person_id: "pbp-amandagladu"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Sarah Johnston"
+      person_id: "98747"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Brandon Bagwell"
+      person_id: "pbp-brandonbagwell"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Patrick Calhoun"
+      person_id: "pbp-patrickcalhoun"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -143,7 +284,25 @@ people:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
-  crew: []
+    - role: "Associate Artistic Producer, Manhattan Theatre Club"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "Line Producer, Manhattan Theatre Club"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Executive Producer, Manhattan Theatre Club"
+      name: "Barry Grove"
+      person_id: "8536"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
+    - role: "Stage Manager"
+      name: "Janet Takami"
+      person_id: "52955"
   orchestra: []
   replacements: []
 box_office:
@@ -225,12 +384,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -258,8 +414,9 @@ sources:
 | --- | --- |
 | Opened | 2018-09-27 |
 | Previewed from | 2018-09-05 |
+| Previews | 25 |
 | Closed | 2018-11-11 |
-| Performances | unknown |
+| Performances | 53 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -273,22 +430,37 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abdul Fattah; Baghawi Quereshi | Ahmed Aly Elsayed |
 | Baghawi Quereshi | Ahmed Aly Elsayed |
 | Bobby Spokes | John Ellison+Conlee |
 | Danny Killeen | Thomas Jay Ryan |
 | Dylan Spokes | Ben Schnetzer |
 | Eleanor Lavery | Heather Lind |
+| Eleanor Lavery | Heather Lind |
 | MC | Max Gordon Moore |
 | Mohammad Butt | Bhavesh Patel |
 | Referee | Ethan Hova |
+| Referee; Seth | Ethan Hova |
+| Security Guard | John Wojda |
 | Stella Spokes | Johanna Day |
+| Tony DanLino; MC | Max Gordon Moore |
 | Waxy Bush | Alexandra Billings |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby Spokes; Danny Killeen | John Wojda | Understudy/Swing |
+| Dylan Spokes; Abdul Fattah; Baghawi Quereshi; Referee; Seth | Jack Mikesell | Understudy/Swing |
+| Eleanor Lavery | Kathleen Littlefield | Understudy/Swing |
+| Mohammad Butt; Tony DanLino; MC | Ethan Hova | Understudy/Swing |
+| Waxy Bush; Stella Spokes | Bianca Leigh | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -298,6 +470,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Manhattan Theatre Club | Lynne Meadow |
+| Assistant Director | Rachel Dart |
+| Director | Daniel Sullivan |
+| Director of Artistic Operations, Manhattan Theatre Club | Amy Gilkes Loe |
+| Director of Development, Manhattan Theatre Club | Lynne Randall |
+| Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
+| Director of Play Development, Manhattan Theatre Club | Elizabeth Rothman |
+| Director of Production, Manhattan Theatre Club | Joshua Helman |
+| Fight Director | Thomas Schall |
 | director | Daniel Sullivan |
 | fight director | Thomas Schall |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
@@ -306,6 +487,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amanda Gladu |
+| Associate Lighting Designer | Brandon Bagwell, Sarah Johnston |
+| Associate Scenic Designer | Richard Jaris |
+| Associate Sound Designer | Patrick Calhoun |
+| Costume Design | Kaye Voyce |
+| Hair & Makeup Design | Anne Ford Coates |
+| Lighting Design | Justin Townsend |
+| Original Music & Sound Design | Lindsay Jones |
+| Scenic Design | David Rockwell |
 | costume designer | Kaye Voyce |
 | hair and make-up designer | Anne Ford Coates |
 | lighting designer | Justin Townsend |
@@ -316,13 +506,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Artistic Producer, Manhattan Theatre Club | Stephen M Kaus |
+| Casting | Caparelliotis Casting, Kelly Gillespie, Nancy Piccione |
+| Company Manager | Robert Carroll |
+| Executive Producer, Manhattan Theatre Club | Barry Grove |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Line Producer, Manhattan Theatre Club | Nicki Hunter |
+| Press Representative | Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Producer | Manhattan+Theatre+Club |
 | general manager | Florie Seery |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Kevin Bertolacci |
+| Stage Manager | Janet Takami |
 
 ## Orchestra
 
@@ -332,6 +535,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Ben Furey |
+| Playwright | Richard Bean |
+| Production Photographer | Joan Marcus |
+| Snooker Coach | Ahmed Aly Elsayed |
 | dialect coach | Ben Furey |
 | playwright | Richard Bean |
 
@@ -366,15 +573,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

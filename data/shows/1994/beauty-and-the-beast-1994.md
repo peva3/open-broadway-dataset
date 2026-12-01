@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-03-09"
   opening: "1994-04-18"
   closing: "2007-07-29"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Lunt-Fontanne Theatre"
       city: "New York"
       start: "1994-04-18"
       end: "2007-07-29"
@@ -339,7 +339,974 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Anneliese Van Der Pol"
+      person_id: "pbp-anneliesevanderpol"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashley Brown"
+      person_id: "7471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christy Carlson Romano"
+      person_id: "18185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Megan McGinnis"
+      person_id: "77965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jamie-Lynn Sigler"
+      person_id: "pbp-jamielynnsigler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Sanders"
+      person_id: "5409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah E. Litzsinger"
+      person_id: "pbp-sarahelitzsinger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrea McArdle"
+      person_id: "4595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Deborah Gibson"
+      person_id: "pbp-deborahgibson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah Uriarte Berry"
+      person_id: "98820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Deborah Lew"
+      person_id: "22696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Toni Braxton"
+      person_id: "pbp-tonibraxton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kim Huber"
+      person_id: "63799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brooke Tansley"
+      person_id: "13077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christianne Tisdale"
+      person_id: "17846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kerry Butler"
+      person_id: "63562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff McCarthy"
+      person_id: "54203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steven Blanchard"
+      person_id: "101624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chuck Wagner"
+      person_id: "18234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Michals"
+      person_id: "111181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Barbour"
+      person_id: "51196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Tartaglia"
+      person_id: "58667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacob Young"
+      person_id: "pbp-jacobyoung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bryan Batt"
+      person_id: "13289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rob Lorey"
+      person_id: "93604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Page"
+      person_id: "87246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Quinn"
+      person_id: "87248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Meshach Taylor"
+      person_id: "pbp-meshachtaylor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David de Vries"
+      person_id: "pbp-daviddevries"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stuart Marland"
+      person_id: "101852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Flynn"
+      person_id: "89150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lee Roy Reams"
+      person_id: "65718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Prince; Townsperson, Enchanted Object"
+      performer: "Harrison Beal"
+      person_id: "43667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Donald"
+      person_id: "pbp-michaeldonald"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Raftery"
+      person_id: "pbp-mattraftery"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian Collier"
+      person_id: "12818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Lang"
+      person_id: "pbp-michaellang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Pardoe"
+      person_id: "pbp-tompardoe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Tabeek"
+      person_id: "52210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "JB Adams"
+      person_id: "49851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "MacIntyre Dixon"
+      person_id: "71171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jamie Ross"
+      person_id: "52360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kurt Knudson"
+      person_id: "64226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tim Jerome"
+      person_id: "pbp-timjerome"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeanne Lehman"
+      person_id: "54002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beth Fowler"
+      person_id: "10295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cass Morgan"
+      person_id: "15264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Marineau"
+      person_id: "8309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Stout"
+      person_id: "76275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marguerite Willbanks"
+      person_id: "73030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sherry Anderson"
+      person_id: "pbp-sherryanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Judith Moore"
+      person_id: "60721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gina Ferrall"
+      person_id: "40584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gibby Brand"
+      person_id: "40419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Brooks"
+      person_id: "54148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Duva"
+      person_id: "18061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Bartlett"
+      person_id: "89015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Freeman"
+      person_id: "59132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Christopher Jones"
+      person_id: "57120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leslie Castay"
+      person_id: "66665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Shrader"
+      person_id: "pbp-jennifershrader"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pam Klinger"
+      person_id: "86596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Winslow"
+      person_id: "pbp-pamelawinslow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Meredith Inglesby"
+      person_id: "78234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Mandrella"
+      person_id: "pbp-annmandrella"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donny Osmond"
+      person_id: "24504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Sieber"
+      person_id: "18151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen R Buntrock"
+      person_id: "101377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris Hoch"
+      person_id: "17717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Ryan Sullivan"
+      person_id: "87253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marc Kudisch"
+      person_id: "72019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Grant Norman"
+      person_id: "pbp-grantnorman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enchantress; Townsperson, Enchanted Object"
+      performer: "Wendy Oliver"
+      person_id: "109703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lisa A. Mayer"
+      person_id: "pbp-lisaamayer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leigh Anne Wencker"
+      person_id: "65818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Polito"
+      person_id: "pbp-elizabethpolito"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah Solie"
+      person_id: "98803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ricky Ashley"
+      person_id: "93377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matthew Dotzman"
+      person_id: "pbp-matthewdotzman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Keenan Bolger"
+      person_id: "4732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Andrew Bleicher"
+      person_id: "pbp-jonathanandrewbleicher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Ullrich"
+      person_id: "111628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silly Girl; Townsperson, Enchanted Object"
+      performer: "Paige Price"
+      person_id: "86570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elisa Van Duyne"
+      person_id: "29389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michelle Schumacher"
+      person_id: "79450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Marcum"
+      person_id: "pbp-jennifermarcum"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Cody"
+      person_id: "54509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lauren Goler"
+      person_id: "65070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michelle Lookadoo"
+      person_id: "pbp-michellelookadoo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tracey Generalovich"
+      person_id: "pbp-traceygeneralovich"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tia Marie Zorne"
+      person_id: "pbp-tiamariezorne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erin Stoddard"
+      person_id: "31394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stacee Raber"
+      person_id: "pbp-staceeraber"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amanda Watkins"
+      person_id: "4206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brad Aspel"
+      person_id: "12557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Skowron"
+      person_id: "54226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeffrey Schecter"
+      person_id: "54345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jay Brian Winnick"
+      person_id: "53250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harrison Deal"
+      person_id: "pbp-harrisondeal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aldrin Gonzalez"
+      person_id: "2376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harrison Beal"
+      person_id: "43667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jamie Torcellini"
+      person_id: "52365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steve Lavner"
+      person_id: "pbp-stevelavner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silly Girl; Townsperson, Enchanted Object"
+      performer: "Sarah Solie"
+      person_id: "98803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bookseller; Monsieur D'Arque; Townsperson, Enchanted Object"
+      performer: "Gordon Stanley"
+      person_id: "41355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Glenn Rainey"
+      person_id: "40987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Skip Harris"
+      person_id: "100382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prologue Narrator [Recorded voice only]"
+      performer: "David Ogden Stiers"
+      person_id: "22112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silly Girl; Townsperson, Enchanted Object"
+      performer: "Linda Talcott"
+      person_id: "67828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson, Enchanted Object"
+      performer: "Joan Susswein Barber"
+      person_id: "56034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson, Enchanted Object"
+      performer: "Roxane Barlow"
+      person_id: "96457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson, Enchanted Object"
+      performer: "Michael Demby Cain"
+      person_id: "79314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson, Enchanted Object"
+      performer: "David Elder"
+      person_id: "21698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson, Enchanted Object"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson, Enchanted Object"
+      performer: "Elmore James"
+      person_id: "30179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson, Enchanted Object"
+      performer: "Patrick Loy"
+      person_id: "pbp-patrickloy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson, Enchanted Object"
+      performer: "Barbara Marineau"
+      person_id: "8309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson, Enchanted Object"
+      performer: "Joanne McHugh"
+      person_id: "56137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson, Enchanted Object"
+      performer: "Bill Nabel"
+      person_id: "11220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson, Enchanted Object"
+      performer: "Vince Pesce"
+      person_id: "107385"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Beast; Gaston"
+      performer: "Chuck Wagner"
+      person_id: "18234"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Joan Susswein Barber"
+      person_id: "56034"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Doormat; Enchantress; Silly Girl"
+      performer: "Kate Dowe"
+      person_id: "62022"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Connor Gallagher"
+      person_id: "19483"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Young Prince"
+      performer: "Gregory Garrison"
+      person_id: "41969"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Enchantress; Silly Girl"
+      performer: "Alisa Klein"
+      person_id: "3576"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Monsieur D'Arque"
+      performer: "Rob Lorey"
+      person_id: "93604"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Young Prince"
+      performer: "Dan Mojica"
+      person_id: "20707"
+      covers: null
+      start: null
+      end: null
+    - character: "Lefou"
+      performer: "Harrison Beal"
+      person_id: "43667"
+      covers: null
+      start: null
+      end: null
+    - character: "Beast"
+      performer: "David Elder"
+      person_id: "21698"
+      covers: null
+      start: null
+      end: null
+    - character: "Gaston"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Kim Huber"
+      person_id: "63799"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame de la Grande Bouche; Mrs. Potts"
+      performer: "Barbara Marineau"
+      person_id: "8309"
+      covers: null
+      start: null
+      end: null
+    - character: "Babette"
+      performer: "Joanne McHugh"
+      person_id: "56137"
+      covers: null
+      start: null
+      end: null
+    - character: "Cogsworth; Lumiere; Maurice"
+      performer: "Bill Nabel"
+      person_id: "11220"
+      covers: null
+      start: null
+      end: null
+    - character: "Lefou"
+      performer: "Vince Pesce"
+      person_id: "107385"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Paige Price"
+      person_id: "86570"
+      covers: null
+      start: null
+      end: null
+    - character: "Babette"
+      performer: "Sarah Solie"
+      person_id: "98803"
+      covers: null
+      start: null
+      end: null
+    - character: "Cogsworth; Lumiere; Maurice"
+      performer: "Gordon Stanley"
+      person_id: "41355"
+      covers: null
+      start: null
+      end: null
+    - character: "Chip"
+      performer: "Linda Talcott"
+      person_id: "67828"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -379,6 +1346,50 @@ people:
       role: "lyricist"
       name: "Tim Rice"
       person_id: "104990"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Kathy Sommer"
+      person_id: "62735"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Joe Passaro"
+      person_id: "56456"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Brent-Alan Huffman"
+      person_id: "pbp-brentalanhuffman"
+    - department: "music"
+      role: "Second Assistant Conductor"
+      name: "Steven Tyler"
+      person_id: "101724"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Friedman"
+      person_id: "21746"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "David Friedman"
+      person_id: "21746"
     - department: "direction"
       role: "choreographer"
       name: "Matt West"
@@ -395,6 +1406,22 @@ people:
       role: "director"
       name: "Robert Jess Roth"
       person_id: "94310"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Jess Roth"
+      person_id: "94310"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Matt West"
+      person_id: "76641"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Dan Mojica"
+      person_id: "20707"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -431,6 +1458,62 @@ people:
       role: "projection effects"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stan Meyer"
+      person_id: "100798"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "David C Paulin"
+      person_id: "21583"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Gregory Cohen"
+      person_id: "41955"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gregory Cohen"
+      person_id: "41955"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Rob Cangemi"
+      person_id: "pbp-robcangemi"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Maura Sheridan"
+      person_id: "77053"
   producers:
     - role: "associate producer"
       name: "Donald Frantz"
@@ -441,6 +1524,24 @@ people:
     - role: "producer"
       name: "Walt Disney Productions"
       person_id: "108892"
+    - role: "Producer"
+      name: "Disney Theatrical Productions"
+      person_id: "23644"
+    - role: "Vice President and Producer, Walt Disney Theatrical Productions"
+      name: "Robert McTyre"
+      person_id: "pbp-robertmctyre"
+    - role: "Associate Producer"
+      name: "Donald B. Frantz"
+      person_id: "pbp-donaldbfrantz"
+    - role: "Associate Producer"
+      name: "Tony McLean"
+      person_id: "pbp-tonymclean"
+    - role: "Associate Producer"
+      name: "Pam Young"
+      person_id: "86605"
+    - role: "Associate Producer"
+      name: "Ken Silverman"
+      person_id: "63232"
   crew:
     - role: "production stage manager"
       name: "James Harker"
@@ -448,6 +1549,27 @@ people:
     - role: "stage manager"
       name: "Kim Vernace"
       person_id: "63829"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "John M Atherlay"
+      person_id: "58015"
+    - role: "Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Stage Manager"
+      name: "Kim Vernace"
+      person_id: "63829"
+    - role: "Production Stage Manager"
+      name: "John Brigleb"
+      person_id: "56967"
+    - role: "Stage Manager"
+      name: "M A Howard"
+      person_id: "70549"
+    - role: "Stage Manager"
+      name: "Jill Larmett"
+      person_id: "pbp-jilllarmett"
   orchestra:
     - instrument: "clarinet/flute"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -505,7 +1627,519 @@ people:
       performer: "Vicki Bodner"
       person_id: "107091"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Kathy Sommer"
+      person_id: "62735"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joe Passaro"
+      person_id: "56456"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jeffrey Carney"
+      person_id: "54281"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "Paul Faulise"
+      person_id: "87599"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Marc Goldberg"
+      person_id: "72001"
+      chair: null
+    - instrument: "Cello"
+      performer: "Joseph Kimura"
+      person_id: "pbp-josephkimura"
+      chair: null
+    - instrument: "Cello"
+      performer: "Caryl Paisner"
+      person_id: "15221"
+      chair: null
+    - instrument: "Clarinet/Flute"
+      performer: "KeriAnn Kathryn Di Bari"
+      person_id: "pbp-keriannkathryndibari"
+      chair: null
+    - instrument: "Drums"
+      performer: "John Redsecker"
+      person_id: "58415"
+      chair: null
+    - instrument: "Flute"
+      performer: "Katherine Fink"
+      person_id: "62253"
+      chair: null
+    - instrument: "Flute/Clarinet"
+      performer: "Alva Hunt"
+      person_id: "4071"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Jeffrey Lang"
+      person_id: "54319"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Anthony Cecere"
+      person_id: "6143"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Glen Estrin"
+      person_id: "40918"
+      chair: null
+    - instrument: "Harp"
+      performer: "Stacey Shames"
+      person_id: "100748"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Glen Kelly"
+      person_id: "40925"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Vicki Bodner"
+      person_id: "107091"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Neil Balm"
+      person_id: "84100"
+      chair: null
+    - instrument: "Violin"
+      performer: "George Wozniak"
+      person_id: "39626"
+      chair: null
+    - instrument: "Violin"
+      performer: "Evan Johnson"
+      person_id: "pbp-evanjohnson"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jean \"Rudy\" Perrault"
+      person_id: "pbp-jeanrudyperrault"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Violins"
+      performer: "Ann Labin"
+      person_id: "5321"
+      chair: null
+    - instrument: "Contrabassoon"
+      performer: "Charles McCracken"
+      person_id: "pbp-charlesmccracken"
+      chair: null
+    - instrument: "Flute/Clarinet"
+      performer: "Tony Brackett"
+      person_id: "pbp-tonybrackett"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Robert Carlisle"
+      person_id: "pbp-robertcarlisle"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Madelyn Rubinstein"
+      person_id: "pbp-madelynrubinstein"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "James de+la+Garza"
+      person_id: "52324"
+      chair: null
+    - instrument: "Violin"
+      performer: "Roy Lewis"
+      person_id: "96570"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kristina Musser Gitterman"
+      person_id: "pbp-kristinamussergitterman"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lorra Aldridge"
+      person_id: "pbp-lorraaldridge"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Steven Blanchard"
+      person_id: "101624"
+      character: "Beast"
+    - role: "Replacement Performer"
+      name: "Stephen Bishop"
+      person_id: "pbp-stephenbishop"
+      character: "Beast; Gaston"
+    - role: "Replacement Performer"
+      name: "Rob Lorey"
+      person_id: "93604"
+      character: "Bookseller; Lumiere"
+    - role: "Replacement Performer"
+      name: "Gregory Garrison"
+      person_id: "41969"
+      character: "Cheesegrater; Doormat; Pepper; Salt"
+    - role: "Replacement Performer"
+      name: "Pierce Cravens"
+      person_id: "90141"
+      character: "Chip"
+    - role: "Replacement Performer"
+      name: "Anna McNeely"
+      person_id: "5645"
+      character: "Madame de la Grande Bouche; Mrs. Potts"
+    - role: "Replacement Performer"
+      name: "Wendy Oliver"
+      person_id: "109703"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Mark S Hoebee"
+      person_id: "74784"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Carol Lee Meadows"
+      person_id: "14763"
+      character: "Swing; Babette; Silly Girl; Enchantress"
+    - role: "Replacement Performer"
+      name: "Joseph Favalora"
+      person_id: "pbp-josephfavalora"
+      character: "Swing; Cheesegrater; Doormat; Lefou; Pepper; Salt; Wolf; Young Prince"
+    - role: "Replacement Performer"
+      name: "Cheryl Swift"
+      person_id: "pbp-cherylswift"
+      character: "Swing; Enchantress; Silly Girl"
+    - role: "Replacement Performer"
+      name: "Steve Konopelski"
+      person_id: "101536"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Steven Sofia"
+      person_id: "101712"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Teri Furr"
+      person_id: "103469"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Christophe Caballero"
+      person_id: "17993"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Denny Paschall"
+      person_id: "23097"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Elisa Van Duyne"
+      person_id: "29389"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Ellen Hoffman"
+      person_id: "29944"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Erin Stoddard"
+      person_id: "31394"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Alisa Klein"
+      person_id: "3576"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Jennifer Hampton"
+      person_id: "54537"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Jerry Godfrey"
+      person_id: "54931"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Karl duHoffmann"
+      person_id: "61940"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Kevin M Burrows"
+      person_id: "63666"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Leigh Anne Wencker"
+      person_id: "65818"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Matthew Shepard"
+      person_id: "76771"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Michael Clowers"
+      person_id: "78542"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Michelle Schumacher"
+      person_id: "79450"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Angela Piccinni"
+      person_id: "pbp-angelapiccinni"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "David A. Wood"
+      person_id: "pbp-davidawood"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Garrett Miller"
+      person_id: "pbp-garrettmiller"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Ken McMullen"
+      person_id: "pbp-kenmcmullen"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Lisa A. Mayer"
+      person_id: "pbp-lisaamayer"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Rod Roberts"
+      person_id: "pbp-rodroberts"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Stacee Raber"
+      person_id: "pbp-staceeraber"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Tia Marie Zorne"
+      person_id: "pbp-tiamariezorne"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Tom Pardoe"
+      person_id: "pbp-tompardoe"
+      character: "Townsperson, Enchanted Object"
+    - role: "Replacement Performer"
+      name: "Amanda Watkins"
+      person_id: "4206"
+      character: "Townsperson, Enchanted Object; Babette"
+    - role: "Replacement Performer"
+      name: "Lauren Goler"
+      person_id: "65070"
+      character: "Townsperson, Enchanted Object; Babette"
+    - role: "Replacement Performer"
+      name: "Pam Klinger"
+      person_id: "86596"
+      character: "Townsperson, Enchanted Object; Babette"
+    - role: "Replacement Performer"
+      name: "Sally Mae Dunn"
+      person_id: "97955"
+      character: "Townsperson, Enchanted Object; Babette"
+    - role: "Replacement Performer"
+      name: "Sarah Solie"
+      person_id: "98803"
+      character: "Townsperson, Enchanted Object; Babette"
+    - role: "Replacement Performer"
+      name: "Elizabeth Polito"
+      person_id: "pbp-elizabethpolito"
+      character: "Townsperson, Enchanted Object; Babette"
+    - role: "Replacement Performer"
+      name: "Jennifer Marcum"
+      person_id: "pbp-jennifermarcum"
+      character: "Townsperson, Enchanted Object; Babette"
+    - role: "Replacement Performer"
+      name: "Michelle Lookadoo"
+      person_id: "pbp-michellelookadoo"
+      character: "Townsperson, Enchanted Object; Babette"
+    - role: "Replacement Performer"
+      name: "Tracey Generalovich"
+      person_id: "pbp-traceygeneralovich"
+      character: "Townsperson, Enchanted Object; Babette"
+    - role: "Replacement Performer"
+      name: "Graham Rowat"
+      person_id: "41786"
+      character: "Townsperson, Enchanted Object; Beast; Gaston"
+    - role: "Replacement Performer"
+      name: "Joseph Savant"
+      person_id: "59995"
+      character: "Townsperson, Enchanted Object; Beast; Gaston"
+    - role: "Replacement Performer"
+      name: "Christopher Monteleone"
+      person_id: "pbp-christophermonteleone"
+      character: "Townsperson, Enchanted Object; Beast; Gaston"
+    - role: "Replacement Performer"
+      name: "Rob Sutton"
+      person_id: "pbp-robsutton"
+      character: "Townsperson, Enchanted Object; Beast; Gaston"
+    - role: "Replacement Performer"
+      name: "Steven Ted Beckler"
+      person_id: "pbp-steventedbeckler"
+      character: "Townsperson, Enchanted Object; Beast; Gaston"
+    - role: "Replacement Performer"
+      name: "William Michals"
+      person_id: "111181"
+      character: "Townsperson, Enchanted Object; Beast; Gaston; Beast; Gaston"
+    - role: "Replacement Performer"
+      name: "Brian O'Brien"
+      person_id: "12922"
+      character: "Townsperson, Enchanted Object; Beast; Gaston; Monsieur D'Arque"
+    - role: "Replacement Performer"
+      name: "Brek Williams"
+      person_id: "pbp-brekwilliams"
+      character: "Townsperson, Enchanted Object; Beast; Gaston; Monsieur D'Arque"
+    - role: "Replacement Performer"
+      name: "Brynn O'Malley"
+      person_id: "13341"
+      character: "Townsperson, Enchanted Object; Belle"
+    - role: "Replacement Performer"
+      name: "Ana Maria Andricain"
+      person_id: "4467"
+      character: "Townsperson, Enchanted Object; Belle"
+    - role: "Replacement Performer"
+      name: "Andrea Burns"
+      person_id: "4567"
+      character: "Townsperson, Enchanted Object; Belle"
+    - role: "Replacement Performer"
+      name: "Ann Sanders"
+      person_id: "5409"
+      character: "Townsperson, Enchanted Object; Belle"
+    - role: "Replacement Performer"
+      name: "Rachel Ulanet"
+      person_id: "90883"
+      character: "Townsperson, Enchanted Object; Belle"
+    - role: "Replacement Performer"
+      name: "Jennifer Hope Wills"
+      person_id: "pbp-jenniferhopewills"
+      character: "Townsperson, Enchanted Object; Belle"
+    - role: "Replacement Performer"
+      name: "Jennifer Shrader"
+      person_id: "pbp-jennifershrader"
+      character: "Townsperson, Enchanted Object; Belle"
+    - role: "Replacement Performer"
+      name: "Michelle Mallardi"
+      person_id: "pbp-michellemallardi"
+      character: "Townsperson, Enchanted Object; Belle"
+    - role: "Replacement Performer"
+      name: "Sarah E. Litzsinger"
+      person_id: "pbp-sarahelitzsinger"
+      character: "Townsperson, Enchanted Object; Belle"
+    - role: "Replacement Performer"
+      name: "Skip Harris"
+      person_id: "100382"
+      character: "Townsperson, Enchanted Object; Cogsworth; Maurice"
+    - role: "Replacement Performer"
+      name: "Glenn Rainey"
+      person_id: "40987"
+      character: "Townsperson, Enchanted Object; Cogsworth; Maurice"
+    - role: "Replacement Performer"
+      name: "Brian Collier"
+      person_id: "12818"
+      character: "Townsperson, Enchanted Object; Lefou"
+    - role: "Replacement Performer"
+      name: "Connor Gallagher"
+      person_id: "19483"
+      character: "Townsperson, Enchanted Object; Lefou"
+    - role: "Replacement Performer"
+      name: "James Tabeek"
+      person_id: "52210"
+      character: "Townsperson, Enchanted Object; Lefou"
+    - role: "Replacement Performer"
+      name: "Matt Raftery"
+      person_id: "pbp-mattraftery"
+      character: "Townsperson, Enchanted Object; Lefou"
+    - role: "Replacement Performer"
+      name: "Michael Donald"
+      person_id: "pbp-michaeldonald"
+      character: "Townsperson, Enchanted Object; Lefou"
+    - role: "Replacement Performer"
+      name: "Michael Lang"
+      person_id: "pbp-michaellang"
+      character: "Townsperson, Enchanted Object; Lefou"
+    - role: "Replacement Performer"
+      name: "Robert Fowler"
+      person_id: "94118"
+      character: "Townsperson, Enchanted Object; Lumiere"
+    - role: "Replacement Performer"
+      name: "Billy Sprague, Jr."
+      person_id: "pbp-billyspraguejr"
+      character: "Townsperson, Enchanted Object; Lumiere"
+    - role: "Replacement Performer"
+      name: "Bret Hanna-Shuford"
+      person_id: "pbp-brethannashuford"
+      character: "Townsperson, Enchanted Object; Lumiere"
+    - role: "Replacement Performer"
+      name: "Christopher Deangelis"
+      person_id: "pbp-christopherdeangelis"
+      character: "Townsperson, Enchanted Object; Lumiere"
+    - role: "Replacement Performer"
+      name: "Stacia Fernandez"
+      person_id: "100755"
+      character: "Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts"
+    - role: "Replacement Performer"
+      name: "Beth McVey"
+      person_id: "10320"
+      character: "Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts"
+    - role: "Replacement Performer"
+      name: "Ann Arvia"
+      person_id: "5187"
+      character: "Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts"
+    - role: "Replacement Performer"
+      name: "Anne Allgood"
+      person_id: "5770"
+      character: "Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts"
+    - role: "Replacement Performer"
+      name: "Janet MacEwen"
+      person_id: "pbp-janetmacewen"
+      character: "Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts"
+    - role: "Replacement Performer"
+      name: "Jill Hayman"
+      person_id: "pbp-jillhayman"
+      character: "Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts"
+    - role: "Replacement Performer"
+      name: "Marguerite Shannon"
+      person_id: "pbp-margueriteshannon"
+      character: "Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts"
+    - role: "Replacement Performer"
+      name: "Stephanie Lynge"
+      person_id: "pbp-stephanielynge"
+      character: "Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts"
+    - role: "Replacement Performer"
+      name: "Bill Nabel"
+      person_id: "11220"
+      character: "Townsperson, Enchanted Object; Monsieur D'Arque"
+    - role: "Replacement Performer"
+      name: "Kevin Berdini"
+      person_id: "63591"
+      character: "Townsperson, Enchanted Object; Monsieur D'Arque"
+    - role: "Replacement Performer"
+      name: "Marguerite Willbanks"
+      person_id: "73030"
+      character: "Townsperson, Enchanted Object; Mrs. Potts"
+    - role: "Replacement Performer"
+      name: "Cory Boyas"
+      person_id: "pbp-coryboyas"
+      character: "Townsperson, Enchanted Object; Pepper; Salt"
+    - role: "Replacement Performer"
+      name: "John Salvatore"
+      person_id: "58496"
+      character: "Townsperson, Enchanted Object; Swing"
+    - role: "Replacement Performer"
+      name: "Barbara Folts"
+      person_id: "8219"
+      character: "Townsperson, Enchanted Object; Swing; Belle; Enchantress; Silly Girl; Wolf"
+    - role: "Replacement Performer"
+      name: "Keith Fortner"
+      person_id: "pbp-keithfortner"
+      character: "Townsperson, Enchanted Object; Swing; Bookseller; Cheesegrater; Doormat; Lefou; Pepper; Salt; Wolf; Young Prince"
+    - role: "Replacement Performer"
+      name: "Karl Christian"
+      person_id: "61885"
+      character: "Townsperson, Enchanted Object; Swing; Bookseller; Cheesegrater; Doormat; Lefou; Salt; Wolf; Young Prince"
+    - role: "Replacement Performer"
+      name: "David E. Liddell"
+      person_id: "pbp-davideliddell"
+      character: "Townsperson, Enchanted Object; Swing; Bookseller; Cheesegrater; Doormat; Pepper; Wolf; Young Prince"
+    - role: "Replacement Performer"
+      name: "Robin Lewis"
+      person_id: "pbp-robinlewis"
+      character: "Townsperson, Enchanted Object; Swing; Bookseller; Cheesegrater; Pepper; Salt; Wolf; Young Prince"
+    - role: "Replacement Performer"
+      name: "Raymond Sage"
+      person_id: "91792"
+      character: "Townsperson, Enchanted Object; Swing; Bookseller; Lumiere; Monsieur D'Arque"
+    - role: "Replacement Performer"
+      name: "Daria Lynn Scatton"
+      person_id: "pbp-darialynnscatton"
+      character: "Townsperson, Enchanted Object; Swing; Enchantress; Silly Girl; Wolf"
+    - role: "Replacement Performer"
+      name: "Gina Carlette"
+      person_id: "pbp-ginacarlette"
+      character: "Townsperson, Enchanted Object; Swing; Enchantress; Silly Girl; Wolf"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-03-13"
@@ -4119,11 +5753,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -4149,7 +5781,7 @@ sources:
 
 # Beauty and the Beast
 
-*Original musical · opened 18 April 1994 at the Palace Theatre (Broadway), New York*
+*Original musical · opened 18 April 1994 at the Lunt-Fontanne Theatre, New York*
 
 ## Summary
 
@@ -4161,12 +5793,13 @@ Critics, most of whom hailed the original film as one of the finest musicals in 
 | Field | Value |
 | --- | --- |
 | Opened | 1994-04-18 |
-| Previewed from | — |
+| Previewed from | 1994-03-09 |
+| Previews | unknown |
 | Closed | 2007-07-29 |
 | Performances | 5,461 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -4181,9 +5814,11 @@ No pre-Broadway engagement recorded.
 | Beast | Terrence Mann |
 | Beast | Chuck Wagner |
 | Belle | Susan Egan |
+| Bookseller; Monsieur D'Arque; Townsperson, Enchanted Object | Gordon Stanley |
 | Chip | Brian Press |
 | Cogsworth | Heath Lamberts |
 | Enchantress | Wendy Oliver |
+| Enchantress; Townsperson, Enchanted Object | Wendy Oliver |
 | Ensemble/Other Roles | Vince Pesce |
 | Ensemble/Other Roles | Bill Nabel |
 | Ensemble/Other Roles | David Elder |
@@ -4207,31 +5842,282 @@ No pre-Broadway engagement recorded.
 | Performer | Alisa Klein |
 | Performer | Sarah Solie |
 | Prologue Narrator | David Ogden Stiers |
+| Prologue Narrator [Recorded voice only] | David Ogden Stiers |
 | Silly Girl | Linda Talcott Lee |
 | Silly Girl | Paige Price |
+| Silly Girl; Townsperson, Enchanted Object | Linda Talcott |
+| Silly Girl; Townsperson, Enchanted Object | Paige Price |
+| Silly Girl; Townsperson, Enchanted Object | Sarah Solie |
+| Townsperson, Enchanted Object | Vince Pesce |
 | Townsperson, Enchanted Object | Wysandria Woolsey |
+| Townsperson, Enchanted Object | Bill Nabel |
+| Townsperson, Enchanted Object | David Elder |
+| Townsperson, Enchanted Object | Elmore James |
 | Townsperson, Enchanted Object | Gordon Stanley |
 | Townsperson, Enchanted Object | Gregory Garrison |
 | Townsperson, Enchanted Object | Harrison Beal |
 | Townsperson, Enchanted Object | Jack Hayes |
 | Townsperson, Enchanted Object | Joan Barber |
+| Townsperson, Enchanted Object | Joan Susswein Barber |
+| Townsperson, Enchanted Object | Joanne McHugh |
 | Townsperson, Enchanted Object | Anna McNeely |
 | Townsperson, Enchanted Object | Kate Dowe |
 | Townsperson, Enchanted Object | Kim Huber |
 | Townsperson, Enchanted Object | Linda Talcott |
+| Townsperson, Enchanted Object | Merwin Foard |
+| Townsperson, Enchanted Object | Michael Demby Cain |
+| Townsperson, Enchanted Object | Barbara Marineau |
 | Townsperson, Enchanted Object | Rob Lorey |
+| Townsperson, Enchanted Object | Roxane Barlow |
 | Townsperson, Enchanted Object | Sarah Solie Shannon |
+| Townsperson, Enchanted Object | Patrick Loy |
+| Unnamed role | Skip Harris |
+| Unnamed role | Stephen R Buntrock |
+| Unnamed role | Steven Blanchard |
+| Unnamed role | Stuart Marland |
+| Unnamed role | Beth Fowler |
+| Unnamed role | William Michals |
+| Unnamed role | William Ullrich |
+| Unnamed role | Brad Aspel |
+| Unnamed role | Brian Collier |
+| Unnamed role | Brooke Tansley |
+| Unnamed role | Bryan Batt |
+| Unnamed role | Cass Morgan |
+| Unnamed role | Chris Hoch |
+| Unnamed role | Christianne Tisdale |
+| Unnamed role | Christopher Duva |
+| Unnamed role | Christopher Sieber |
+| Unnamed role | Christy Carlson Romano |
+| Unnamed role | Chuck Wagner |
+| Unnamed role | Deborah Lew |
+| Unnamed role | Aldrin Gonzalez |
+| Unnamed role | Donny Osmond |
+| Unnamed role | Elisa Van Duyne |
+| Unnamed role | Erin Stoddard |
+| Unnamed role | Alma Cuervo |
+| Unnamed role | Gibby Brand |
+| Unnamed role | Gina Ferrall |
+| Unnamed role | Glenn Rainey |
+| Unnamed role | Amanda Watkins |
+| Unnamed role | Harrison Beal |
+| Unnamed role | Andrea McArdle |
+| Unnamed role | Andrew Keenan Bolger |
+| Unnamed role | JB Adams |
+| Unnamed role | James Barbour |
+| Unnamed role | James Tabeek |
+| Unnamed role | Jamie Ross |
+| Unnamed role | Jamie Torcellini |
+| Unnamed role | Jay Brian Winnick |
+| Unnamed role | Jeanne Lehman |
+| Unnamed role | Ann Sanders |
+| Unnamed role | Jeff Brooks |
+| Unnamed role | Jeff McCarthy |
+| Unnamed role | Jeff Skowron |
+| Unnamed role | Jeffrey Schecter |
+| Unnamed role | Jennifer Cody |
+| Unnamed role | John Christopher Jones |
+| Unnamed role | John Tartaglia |
+| Unnamed role | Jonathan Freeman |
+| Unnamed role | Judith Moore |
+| Unnamed role | Kerry Butler |
+| Unnamed role | Kim Huber |
+| Unnamed role | Kurt Knudson |
+| Unnamed role | Lauren Goler |
+| Unnamed role | Lee Roy Reams |
+| Unnamed role | Leigh Anne Wencker |
+| Unnamed role | Leslie Castay |
+| Unnamed role | MacIntyre Dixon |
+| Unnamed role | Marc Kudisch |
+| Unnamed role | Marguerite Willbanks |
+| Unnamed role | Ashley Brown |
+| Unnamed role | Mary Stout |
+| Unnamed role | Megan McGinnis |
+| Unnamed role | Meredith Inglesby |
+| Unnamed role | Michelle Schumacher |
+| Unnamed role | Barbara Marineau |
+| Unnamed role | Pam Klinger |
+| Unnamed role | Patrick Page |
+| Unnamed role | Patrick Quinn |
+| Unnamed role | Patrick Ryan Sullivan |
+| Unnamed role | Peter Bartlett |
+| Unnamed role | Peter Flynn |
+| Unnamed role | Ricky Ashley |
+| Unnamed role | Rob Lorey |
+| Unnamed role | Sarah Solie |
+| Unnamed role | Sarah Uriarte Berry |
+| Unnamed role | Anneliese Van Der Pol |
+| Unnamed role | Ann Mandrella |
+| Unnamed role | David de Vries |
+| Unnamed role | Deborah Gibson |
+| Unnamed role | Elizabeth Polito |
+| Unnamed role | Grant Norman |
+| Unnamed role | Harrison Deal |
+| Unnamed role | Jacob Young |
+| Unnamed role | Jamie-Lynn Sigler |
+| Unnamed role | Jennifer Marcum |
+| Unnamed role | Jennifer Shrader |
+| Unnamed role | Jonathan Andrew Bleicher |
+| Unnamed role | Lisa A. Mayer |
+| Unnamed role | Matthew Dotzman |
+| Unnamed role | Matt Raftery |
+| Unnamed role | Meshach Taylor |
+| Unnamed role | Michael Donald |
+| Unnamed role | Michael Lang |
+| Unnamed role | Michelle Lookadoo |
+| Unnamed role | Pamela Winslow |
+| Unnamed role | Sarah E. Litzsinger |
+| Unnamed role | Sherry Anderson |
+| Unnamed role | Stacee Raber |
+| Unnamed role | Steve Lavner |
+| Unnamed role | Tia Marie Zorne |
+| Unnamed role | Tim Jerome |
+| Unnamed role | Tom Pardoe |
+| Unnamed role | Toni Braxton |
+| Unnamed role | Tracey Generalovich |
+| Young Prince; Townsperson, Enchanted Object | Harrison Beal |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Babette | Joanne McHugh | Understudy/Swing |
+| Babette | Sarah Solie | Understudy/Swing |
+| Beast | David Elder | Understudy/Swing |
+| Beast; Gaston | Chuck Wagner | Understudy/Swing |
+| Belle | Kim Huber | Understudy/Swing |
+| Belle | Paige Price | Understudy/Swing |
+| Chip | Linda Talcott | Understudy/Swing |
+| Cogsworth; Lumiere; Maurice | Bill Nabel | Understudy/Swing |
+| Cogsworth; Lumiere; Maurice | Gordon Stanley | Understudy/Swing |
+| Gaston | Merwin Foard | Understudy/Swing |
+| Lefou | Vince Pesce | Understudy/Swing |
+| Lefou | Harrison Beal | Understudy/Swing |
+| Madame de la Grande Bouche; Mrs. Potts | Barbara Marineau | Understudy/Swing |
+| Swing | Joan Susswein Barber | Understudy/Swing |
+| Swing; Doormat; Enchantress; Silly Girl | Kate Dowe | Understudy/Swing |
+| Swing; Enchantress; Silly Girl | Alisa Klein | Understudy/Swing |
+| Swing; Monsieur D'Arque | Rob Lorey | Understudy/Swing |
+| Swing; Young Prince | Dan Mojica | Understudy/Swing |
+| Swing; Young Prince | Gregory Garrison | Understudy/Swing |
+| Understudy/Swing | Connor Gallagher | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beast | Steven Blanchard | Replacement Performer |
+| Beast; Gaston | Stephen Bishop | Replacement Performer |
+| Bookseller; Lumiere | Rob Lorey | Replacement Performer |
+| Cheesegrater; Doormat; Pepper; Salt | Gregory Garrison | Replacement Performer |
+| Chip | Pierce Cravens | Replacement Performer |
+| Madame de la Grande Bouche; Mrs. Potts | Anna McNeely | Replacement Performer |
+| Swing | Wendy Oliver | Replacement Performer |
+| Swing | Mark S Hoebee | Replacement Performer |
+| Swing; Babette; Silly Girl; Enchantress | Carol Lee Meadows | Replacement Performer |
+| Swing; Cheesegrater; Doormat; Lefou; Pepper; Salt; Wolf; Young Prince | Joseph Favalora | Replacement Performer |
+| Swing; Enchantress; Silly Girl | Cheryl Swift | Replacement Performer |
+| Townsperson, Enchanted Object | Steve Konopelski | Replacement Performer |
+| Townsperson, Enchanted Object | Steven Sofia | Replacement Performer |
+| Townsperson, Enchanted Object | Teri Furr | Replacement Performer |
+| Townsperson, Enchanted Object | Christophe Caballero | Replacement Performer |
+| Townsperson, Enchanted Object | Denny Paschall | Replacement Performer |
+| Townsperson, Enchanted Object | Elisa Van Duyne | Replacement Performer |
+| Townsperson, Enchanted Object | Ellen Hoffman | Replacement Performer |
+| Townsperson, Enchanted Object | Erin Stoddard | Replacement Performer |
+| Townsperson, Enchanted Object | Alisa Klein | Replacement Performer |
+| Townsperson, Enchanted Object | Jennifer Hampton | Replacement Performer |
+| Townsperson, Enchanted Object | Jerry Godfrey | Replacement Performer |
+| Townsperson, Enchanted Object | Karl duHoffmann | Replacement Performer |
+| Townsperson, Enchanted Object | Kevin M Burrows | Replacement Performer |
+| Townsperson, Enchanted Object | Leigh Anne Wencker | Replacement Performer |
+| Townsperson, Enchanted Object | Matthew Shepard | Replacement Performer |
+| Townsperson, Enchanted Object | Michael Clowers | Replacement Performer |
+| Townsperson, Enchanted Object | Michelle Schumacher | Replacement Performer |
+| Townsperson, Enchanted Object | Angela Piccinni | Replacement Performer |
+| Townsperson, Enchanted Object | David A. Wood | Replacement Performer |
+| Townsperson, Enchanted Object | Garrett Miller | Replacement Performer |
+| Townsperson, Enchanted Object | Ken McMullen | Replacement Performer |
+| Townsperson, Enchanted Object | Lisa A. Mayer | Replacement Performer |
+| Townsperson, Enchanted Object | Rod Roberts | Replacement Performer |
+| Townsperson, Enchanted Object | Stacee Raber | Replacement Performer |
+| Townsperson, Enchanted Object | Tia Marie Zorne | Replacement Performer |
+| Townsperson, Enchanted Object | Tom Pardoe | Replacement Performer |
+| Townsperson, Enchanted Object; Babette | Amanda Watkins | Replacement Performer |
+| Townsperson, Enchanted Object; Babette | Lauren Goler | Replacement Performer |
+| Townsperson, Enchanted Object; Babette | Pam Klinger | Replacement Performer |
+| Townsperson, Enchanted Object; Babette | Sally Mae Dunn | Replacement Performer |
+| Townsperson, Enchanted Object; Babette | Sarah Solie | Replacement Performer |
+| Townsperson, Enchanted Object; Babette | Elizabeth Polito | Replacement Performer |
+| Townsperson, Enchanted Object; Babette | Jennifer Marcum | Replacement Performer |
+| Townsperson, Enchanted Object; Babette | Michelle Lookadoo | Replacement Performer |
+| Townsperson, Enchanted Object; Babette | Tracey Generalovich | Replacement Performer |
+| Townsperson, Enchanted Object; Beast; Gaston | Graham Rowat | Replacement Performer |
+| Townsperson, Enchanted Object; Beast; Gaston | Joseph Savant | Replacement Performer |
+| Townsperson, Enchanted Object; Beast; Gaston | Christopher Monteleone | Replacement Performer |
+| Townsperson, Enchanted Object; Beast; Gaston | Rob Sutton | Replacement Performer |
+| Townsperson, Enchanted Object; Beast; Gaston | Steven Ted Beckler | Replacement Performer |
+| Townsperson, Enchanted Object; Beast; Gaston; Beast; Gaston | William Michals | Replacement Performer |
+| Townsperson, Enchanted Object; Beast; Gaston; Monsieur D'Arque | Brian O'Brien | Replacement Performer |
+| Townsperson, Enchanted Object; Beast; Gaston; Monsieur D'Arque | Brek Williams | Replacement Performer |
+| Townsperson, Enchanted Object; Belle | Brynn O'Malley | Replacement Performer |
+| Townsperson, Enchanted Object; Belle | Ana Maria Andricain | Replacement Performer |
+| Townsperson, Enchanted Object; Belle | Andrea Burns | Replacement Performer |
+| Townsperson, Enchanted Object; Belle | Ann Sanders | Replacement Performer |
+| Townsperson, Enchanted Object; Belle | Rachel Ulanet | Replacement Performer |
+| Townsperson, Enchanted Object; Belle | Jennifer Hope Wills | Replacement Performer |
+| Townsperson, Enchanted Object; Belle | Jennifer Shrader | Replacement Performer |
+| Townsperson, Enchanted Object; Belle | Michelle Mallardi | Replacement Performer |
+| Townsperson, Enchanted Object; Belle | Sarah E. Litzsinger | Replacement Performer |
+| Townsperson, Enchanted Object; Cogsworth; Maurice | Skip Harris | Replacement Performer |
+| Townsperson, Enchanted Object; Cogsworth; Maurice | Glenn Rainey | Replacement Performer |
+| Townsperson, Enchanted Object; Lefou | Brian Collier | Replacement Performer |
+| Townsperson, Enchanted Object; Lefou | Connor Gallagher | Replacement Performer |
+| Townsperson, Enchanted Object; Lefou | James Tabeek | Replacement Performer |
+| Townsperson, Enchanted Object; Lefou | Matt Raftery | Replacement Performer |
+| Townsperson, Enchanted Object; Lefou | Michael Donald | Replacement Performer |
+| Townsperson, Enchanted Object; Lefou | Michael Lang | Replacement Performer |
+| Townsperson, Enchanted Object; Lumiere | Robert Fowler | Replacement Performer |
+| Townsperson, Enchanted Object; Lumiere | Billy Sprague, Jr. | Replacement Performer |
+| Townsperson, Enchanted Object; Lumiere | Bret Hanna-Shuford | Replacement Performer |
+| Townsperson, Enchanted Object; Lumiere | Christopher Deangelis | Replacement Performer |
+| Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts | Stacia Fernandez | Replacement Performer |
+| Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts | Beth McVey | Replacement Performer |
+| Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts | Ann Arvia | Replacement Performer |
+| Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts | Anne Allgood | Replacement Performer |
+| Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts | Janet MacEwen | Replacement Performer |
+| Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts | Jill Hayman | Replacement Performer |
+| Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts | Marguerite Shannon | Replacement Performer |
+| Townsperson, Enchanted Object; Madame de la Grande Bouche; Mrs. Potts | Stephanie Lynge | Replacement Performer |
+| Townsperson, Enchanted Object; Monsieur D'Arque | Bill Nabel | Replacement Performer |
+| Townsperson, Enchanted Object; Monsieur D'Arque | Kevin Berdini | Replacement Performer |
+| Townsperson, Enchanted Object; Mrs. Potts | Marguerite Willbanks | Replacement Performer |
+| Townsperson, Enchanted Object; Pepper; Salt | Cory Boyas | Replacement Performer |
+| Townsperson, Enchanted Object; Swing | John Salvatore | Replacement Performer |
+| Townsperson, Enchanted Object; Swing; Belle; Enchantress; Silly Girl; Wolf | Barbara Folts | Replacement Performer |
+| Townsperson, Enchanted Object; Swing; Bookseller; Cheesegrater; Doormat; Lefou; Pepper; Salt; Wolf; Young Prince | Keith Fortner | Replacement Performer |
+| Townsperson, Enchanted Object; Swing; Bookseller; Cheesegrater; Doormat; Lefou; Salt; Wolf; Young Prince | Karl Christian | Replacement Performer |
+| Townsperson, Enchanted Object; Swing; Bookseller; Cheesegrater; Doormat; Pepper; Wolf; Young Prince | David E. Liddell | Replacement Performer |
+| Townsperson, Enchanted Object; Swing; Bookseller; Cheesegrater; Pepper; Salt; Wolf; Young Prince | Robin Lewis | Replacement Performer |
+| Townsperson, Enchanted Object; Swing; Bookseller; Lumiere; Monsieur D'Arque | Raymond Sage | Replacement Performer |
+| Townsperson, Enchanted Object; Swing; Enchantress; Silly Girl; Wolf | Daria Lynn Scatton | Replacement Performer |
+| Townsperson, Enchanted Object; Swing; Enchantress; Silly Girl; Wolf | Gina Carlette | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Michael Starobin |
+| Assistant Conductor | Brent-Alan Huffman, Joe Passaro |
+| Associate Conductor | Kathy Sommer |
+| Conductor | Michael Kosarin |
+| Incidental Music | Michael Kosarin |
+| Music Orchestrator | Danny Troob |
+| Musical Director | Michael Kosarin |
+| Musical Supervisor | David Friedman |
+| Second Assistant Conductor | Steven Tyler |
+| Vocal Arrangements | David Friedman |
 | assistant conductor | Joe Passaro |
 | associate conductor | Kathy Sommer |
 | composer | Alan Menken |
@@ -4246,6 +6132,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Dan Mojica |
+| Choreographer | Matt West |
+| Director | Robert Jess Roth |
+| Fight Director | Rick Sordelet |
 | assistant to the director | Michael Gans |
 | choreographer | Matt West |
 | director | Robert Jess Roth |
@@ -4255,6 +6145,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Gregory Cohen, Maura Sheridan, Rob Cangemi |
+| Assistant to the Costume Designer | David C Paulin |
+| Associate Costume Design | Tracy Christensen |
+| Associate Lighting Design | Daniel L. Walker, Gregory Cohen, Ted Mather |
+| Costume Design | Ann Hould Ward |
+| Hair Design | David H Lawrence |
+| Lighting Design | Natasha Katz |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Stan Meyer |
+| Sound Design | T Richard Fitzgerald |
 | assistant lighting designer | Maura Sheridan |
 | assistant to the costume designer | David C Paulin |
 | associate lighting designer | Ted Mather |
@@ -4269,6 +6169,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Mark Rozzano |
+| Associate General Manager | Robert C Strickstein |
+| Associate Producer | Donald B. Frantz, Ken Silverman, Pam Young, Tony McLean |
+| Casting | Jay Binder |
+| Company Manager | Kim Sellon, Mark Rozzano |
+| General Manager | Alan Levey, David, Strong, Warner, Inc. |
+| Marketing Consultant | Margery Singer |
+| Press Associate | Amy Jacobs, Jim Byk, Juliana Hannett, Matt Ross |
+| Press Representative | Aperture Public Relations |
+| Producer | Disney Theatrical Productions |
+| Vice President and Producer, Walt Disney Theatrical Productions | Robert McTyre |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Mark Rozzano |
 | associate general manager | Robert C Strickstein |
@@ -4286,6 +6198,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Harker, John Brigleb |
+| Stage Manager | Jill Larmett, John M Atherlay, Kim Vernace, M A Howard, Pat Sosnow |
 | production stage manager | James Harker |
 | stage manager | Kim Vernace |
 
@@ -4293,6 +6207,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Jeffrey Carney |
+| Bass Trombone/Tuba | Paul Faulise |
+| Bassoon | Marc Goldberg |
+| Cello | Caryl Paisner, Joseph Kimura |
+| Clarinet/Flute | KeriAnn Kathryn Di Bari |
+| Contrabassoon | Charles McCracken |
+| Drums | John Redsecker |
+| Flute | Katherine Fink |
+| Flute/Clarinet | Alva Hunt, Tony Brackett |
+| French Horn | Anthony Cecere, Glen Estrin, Jeffrey Lang, Robert Carlisle |
+| Harp | Stacey Shames |
+| Keyboard | Glen Kelly, Kathy Sommer, Madelyn Rubinstein |
+| Oboe | Vicki Bodner |
+| Percussion | Joe Passaro |
+| Trumpet | James de+la+Garza, Neil Balm, Tony Kadleck |
+| Violin | Cenovia Cummins, Evan Johnson, George Wozniak, Jean "Rudy" Perrault, Kristina Musser Gitterman, Lorra Aldridge, Roy Lewis |
+| Violins | Ann Labin |
 | bass | Jeffrey Carney |
 | bass trombone/tuba | Paul Faulise |
 | bassoon | Marc Goldberg |
@@ -4312,6 +6243,34 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Supervisor | Beth Riedmann |
+| Assistant to Mr. Lawrence | Linda Rice |
+| Assistant to Ms. Hould-Ward | Fabio Toblini, Markas Henry, Tracy Christensen |
+| Associate Production Supervisor | Tom Shane Bussey |
+| Audio Design | Bill Platt |
+| Automated Lighting Programmer | Aland Henderson |
+| Book | Linda Woolverton |
+| Concert Master | Belinda Whitney, Suzanne Ornstein |
+| Dance Arrangements | Glen Kelly |
+| Dance Captain | Carol Lee Meadows, Cheryl Swift, Dan Mojica, David E. Liddell |
+| Dance Captain Supervisor | Bill Burns |
+| Fight Captain | Joseph Savant |
+| Illusions | Jim Steinmeyer, John Gaughan |
+| Lyrics | Howard Ashman, Tim Rice |
+| Music | Alan Menken |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
+| Photographer | Joan Marcus, Marc Bryan Brown |
+| President, Walt Disney Theatrical Productions | Ron Logan |
+| Principal Set Design Assistant | Brian Webb, Ted LeFevre |
+| Production Assistant | Eric Muratalla |
+| Production Coordinator | Elisa Padula |
+| Production Supervisor | Jeremiah J Harris |
+| Prosthetics | John Dods |
+| Pyrotechnic Design | Tyler Wymer |
+| Rehearsal Pianist | Brian Besterman |
+| Special Events Photographer | TL Boston |
+| Technical Supervisor | Harris Production Services |
 | assistant to mr. lawrence | Linda Rice |
 | assistant to mr. meyer | Bill Sturrock |
 | assistant to ms. hould-ward | Fabio Toblini |
@@ -4380,12 +6339,9 @@ After dinner, Belle gets a tour of the castle courtesy of Cogsworth and Lumière
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

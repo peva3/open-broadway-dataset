@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1958-02-06"
       end: "1958-02-08"
@@ -73,6 +73,10 @@ people:
       role: "director"
       name: "Philip Burton"
       person_id: "89676"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Burton"
+      person_id: "89676"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -81,14 +85,41 @@ people:
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
       person_id: "94480"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
   producers:
     - role: "producer"
+      name: "Walter N Trenerry"
+      person_id: "109223"
+    - role: "Producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+    - role: "Producer"
+      name: "Julius Fleischmann"
+      person_id: "61341"
+    - role: "Producer"
       name: "Walter N Trenerry"
       person_id: "109223"
   crew:
     - role: "stage manager"
       name: "Edmund Baylies"
       person_id: "27278"
+    - role: "Stage Manager"
+      name: "Edmund Baylies"
+      person_id: "27278"
+    - role: "Stage Manager"
+      name: "Maxwell Glanville"
+      person_id: "77526"
   orchestra: []
   replacements: []
 box_office:
@@ -144,7 +175,7 @@ sources:
 
 # Interlock
 
-*Original play · opened 06 February 1958 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 06 February 1958 at the ANTA Theatre, New York*
 
 ## Run
 
@@ -152,11 +183,12 @@ sources:
 | --- | --- |
 | Opened | 1958-02-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-02-08 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -179,6 +211,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -187,12 +223,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Burton |
 | director | Philip Burton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Mackintosh |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | "ii" Robert Mackintosh |
 | scenic designer | Howard Bay |
 
@@ -200,6 +240,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Charles Mooney |
+| Press Representative | Bernard Simon, David Powers, Harvey B Sabinson |
+| Producer | Julius Fleischmann, Richard Meyers, Walter N Trenerry |
 | press representative | Bernard Simon |
 | producer | Walter N Trenerry |
 
@@ -207,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Edmund Baylies, Maxwell Glanville |
 | stage manager | Edmund Baylies |
 
 ## Orchestra
@@ -217,6 +261,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ira Levin |
 | playwright | Edward Chodorov |
 
 ## Box Office

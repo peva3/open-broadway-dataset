@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1939-11-24"
       end: "1939-12-02"
@@ -115,12 +115,26 @@ people:
       role: "director (staging)"
       name: "Auriol Lee"
       person_id: "7767"
+    - department: "direction"
+      role: "Staging"
+      name: "Auriol Lee"
+      person_id: "7767"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Richard Skinner"
+      person_id: "93155"
+    - role: "Producer"
+      name: "T Edward Hambleton"
+      person_id: "102772"
+    - role: "Producer"
       name: "Richard Skinner"
       person_id: "93155"
   crew: []
@@ -180,7 +194,7 @@ sources:
 
 # I Know What I Like
 
-*Original play · opened 24 November 1939 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 24 November 1939 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -188,11 +202,12 @@ sources:
 | --- | --- |
 | Opened | 1939-11-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-12-02 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -221,6 +236,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,18 +248,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Auriol Lee |
 | director (staging) | Auriol Lee |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard Skinner, T Edward Hambleton |
 | producer | Richard Skinner |
 
 ## Stage Crew
@@ -255,6 +277,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Justin Sturm |
 | playwright | Justin Sturm |
 
 ## Box Office

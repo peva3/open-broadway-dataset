@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1941-10-07"
       end: "1941-10-11"
@@ -178,11 +178,18 @@ people:
       role: "director"
       name: "Gilbert Miller"
       person_id: "40491"
+    - department: "direction"
+      role: "Director"
+      name: "Gilbert Miller"
+      person_id: "40491"
     - department: "design"
       role: "production designer"
       name: "Mstislav Dobujinsky"
       person_id: "82862"
-  producers: []
+  producers:
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew: []
   orchestra: []
   replacements: []
@@ -240,7 +247,7 @@ sources:
 
 # Anne of England
 
-*Original play · opened 07 October 1941 at the St. James Theatre (Broadway), New York*
+*Original play · opened 07 October 1941 at the St. James Theatre, New York*
 
 ## Run
 
@@ -248,11 +255,12 @@ sources:
 | --- | --- |
 | Opened | 1941-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-10-11 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -290,6 +298,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -298,6 +310,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gilbert Miller |
 | director | Gilbert Miller |
 
 ## Design
@@ -308,7 +321,9 @@ No music credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gilbert Miller |
 
 ## Stage Crew
 
@@ -322,6 +337,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Play | Norman Ginsbury |
+| Production Design | Mstislav Dobujinsky |
+| Writer | Ethel Borden, Mary Cass Canfield |
 | playwright | Mary Cass Canfield |
 
 ## Box Office

@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-03-10"
   opening: "1975-03-12"
   closing: "1975-05-31"
 counts:
-  previews: null
+  previews: 2
   performances: 94
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1975-03-12"
       end: "1975-05-31"
@@ -156,7 +156,70 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Celimene"
+      performer: "Diana Rigg"
+      person_id: "23311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clitandre"
+      performer: "Riggs O'Hara"
+      person_id: "93400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Official of the Academie Française"
+      performer: "Stephen Williams"
+      person_id: "101435"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Alceste"
+      performer: "Alfred Karl"
+      person_id: "2987"
+      covers: null
+      start: null
+      end: null
+    - character: "An Official of the Academie Française; Dubois; Oronte"
+      performer: "Tom McLaughlin"
+      person_id: "105512"
+      covers: null
+      start: null
+      end: null
+    - character: "Célimène"
+      performer: "Carole Monferdini"
+      person_id: "14873"
+      covers: null
+      start: null
+      end: null
+    - character: "Basque; Philinte"
+      performer: "John Straub"
+      person_id: "58619"
+      covers: null
+      start: null
+      end: null
+    - character: "Acaste"
+      performer: "Josef Warik"
+      person_id: "59354"
+      covers: null
+      start: null
+      end: null
+    - character: "Clitandre"
+      performer: "Patrick Watkins"
+      person_id: "87271"
+      covers: null
+      start: null
+      end: null
+    - character: "Arsinoe; Eliante"
+      performer: "Claudia Wilkens"
+      person_id: "18868"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -168,6 +231,10 @@ people:
       role: "director"
       name: "John Dexter"
       person_id: "57270"
+    - department: "direction"
+      role: "Director"
+      name: "John Dexter"
+      person_id: "57270"
     - department: "design"
       role: "lighting designer"
       name: "Andy Phillips"
@@ -176,6 +243,18 @@ people:
       role: "scenic designer"
       name: "Tanya Moiseiwitsch"
       person_id: "103065"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Andy Phillips"
+      person_id: "4894"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -183,11 +262,23 @@ people:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "stage manager"
+      name: "Claudia Wilkens"
+      person_id: "18868"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
       name: "Claudia Wilkens"
       person_id: "18868"
   orchestra: []
@@ -266,11 +357,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -295,7 +383,7 @@ sources:
 
 # The Misanthrope
 
-*Revival play · opened 12 March 1975 at the St. James Theatre (Broadway), New York*
+*Revival play · opened 12 March 1975 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -308,12 +396,13 @@ Because both Tartuffe and Don Juan, two of Molière's previous plays, had alread
 | Field | Value |
 | --- | --- |
 | Opened | 1975-03-12 |
-| Previewed from | — |
+| Previewed from | 1975-03-10 |
+| Previews | 2 |
 | Closed | 1975-05-31 |
 | Performances | 94 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -328,11 +417,14 @@ No pre-Broadway engagement recorded.
 | Acaste | Nicholas Clay |
 | Alceste | Alec McCowen |
 | Alceste | Alfred Karl |
+| An Official of the Academie Française | Stephen Williams |
 | Arsinoe | Claudia Wilkens |
 | Arsinoe | Gillian Barge |
 | Basque | Daniel Thorndike |
+| Celimene | Diana Rigg |
 | Clitandre | Albert Roffrano |
 | Clitandre | Patrick Watkins |
+| Clitandre | Riggs O'Hara |
 | Dubois | Tom McLaughlin |
 | Dubois | Peter Needham |
 | Eliante | Louie Ramsay |
@@ -347,7 +439,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Acaste | Josef Warik | Understudy/Swing |
+| Alceste | Alfred Karl | Understudy/Swing |
+| An Official of the Academie Française; Dubois; Oronte | Tom McLaughlin | Understudy/Swing |
+| Arsinoe; Eliante | Claudia Wilkens | Understudy/Swing |
+| Basque; Philinte | John Straub | Understudy/Swing |
+| Clitandre | Patrick Watkins | Understudy/Swing |
+| Célimène | Carole Monferdini | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -359,12 +463,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Dexter |
 | director | John Dexter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tanya Moiseiwitsch |
+| Lighting Design | Andy Phillips |
+| Scenic Design | Tanya Moiseiwitsch |
 | lighting designer | Andy Phillips |
 | scenic designer | Tanya Moiseiwitsch |
 
@@ -372,6 +480,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Gino Giglio |
+| General Manager | Helen L Nickerson |
+| General Press Representative | Solters &amp; Roskin, Inc. |
+| Producer | David Merrick, The John F. Kennedy Center for the Performing Arts |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Gino Giglio |
 | general manager | Helen L Nickerson |
@@ -383,6 +496,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Claudia Wilkens |
 | production stage manager | Alan Hall |
 | stage manager | Claudia Wilkens |
 
@@ -394,6 +509,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Tony Harrison |
+| Lighting Supervisor | Jennifer Tipton |
+| Music Arrangements | Marc Wilkinson |
+| Photographer | Carl Samrock |
+| Production Supervisor | Lucia Victor |
+| Writer | Molière |
 | lighting supervisor | Jennifer Tipton |
 | playwright | Molière |
 | production assistant | Sandra Mandel |
@@ -431,14 +552,12 @@ Arsinoé, in trying to win his affection, shows him a love letter Célimène wro
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

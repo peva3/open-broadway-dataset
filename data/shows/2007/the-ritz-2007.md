@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-09-15"
   opening: "2007-10-11"
   closing: "2007-12-09"
 counts:
-  previews: null
+  previews: 30
   performances: 69
   intermissions: 1
 runtime_minutes: null
@@ -198,7 +198,103 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Caroline Aaron"
+      person_id: "14889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashlie Atkinson"
+      person_id: "7497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crisco Patron"
+      performer: "Ryan Idol"
+      person_id: "97536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck; Old Man Vespucci"
+      performer: "Teddy Coluca"
+      person_id: "103334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Vera; Maurine"
+      performer: "Angela Pietropinto"
+      person_id: "4982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patron"
+      performer: "John Bantay"
+      person_id: "56834"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Googie Gomez"
+      performer: "Andrea Burns"
+      person_id: "4567"
+      covers: null
+      start: null
+      end: null
+    - character: "Carmine Vespucci; Gaetano Proclo; Old Man Vespucci"
+      performer: "Kevin Carolan"
+      person_id: "63607"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Seth Rudetsky"
+      person_id: "99346"
+      covers: null
+      start: null
+      end: null
+    - character: "Claude Perkins"
+      performer: "Lucas Near Verbrugghe"
+      person_id: "69743"
+      covers: null
+      start: null
+      end: null
+    - character: "Vivian Proclo"
+      performer: "Angela Pietropinto"
+      person_id: "4982"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael Brick"
+      performer: "Jeffrey Evan Thomas"
+      person_id: "54292"
+      covers: null
+      start: null
+      end: null
+    - character: "Duff; Tiger"
+      performer: "Nick Mayo"
+      person_id: "84690"
+      covers: null
+      start: null
+      end: null
+    - character: "Abe"
+      performer: "Teddy Coluca"
+      person_id: "103334"
+      covers: null
+      start: null
+      end: null
+    - character: "Patrons; Sheldon Farenthold"
+      performer: "Mark Leydorf"
+      person_id: "74708"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -210,6 +306,10 @@ people:
       role: "arranger (googie's musical number)"
       name: "Seth Rudetsky"
       person_id: "99346"
+    - department: "music"
+      role: "Googie's Musical Number Orchestrations"
+      name: "Jesse C Vargas"
+      person_id: "55097"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -246,6 +346,58 @@ people:
       role: "artistic director"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Dave Solomon"
+      person_id: "21449"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Michael Lee Scott"
+      person_id: "78888"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -294,10 +446,77 @@ people:
       role: "assistant sound designer"
       name: "Zach Williamson"
       person_id: "112465"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Adam Rigby"
+      person_id: "pbp-adamrigby"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Donald Sanders"
+      person_id: "24366"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "David Leonard"
+      person_id: "21982"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Zach Williamson"
+      person_id: "112465"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "assistant stage manager"
       name: "Jason Hindelang"
@@ -305,8 +524,25 @@ people:
     - role: "production stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Production Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Stage Manager"
+      name: "Jason Hindelang"
+      person_id: "53129"
+    - role: "Assistant Stage Manager"
+      name: "Jason Hindelang"
+      person_id: "53129"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Adam Sietz"
+      person_id: "825"
+      character: "Carmine Vespucci; Gaetano Proclo"
+    - role: "Replacement Performer"
+      name: "Billy Magnussen"
+      person_id: "11569"
+      character: "Patron; Duff; Michael Brick; Tiger"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-09-16"
@@ -400,11 +636,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -440,7 +673,8 @@ The Ritz is a comedic farce by Terrence McNally. The 1975 Broadway production st
 | Field | Value |
 | --- | --- |
 | Opened | 2007-10-11 |
-| Previewed from | — |
+| Previewed from | 2007-09-15 |
+| Previews | 30 |
 | Closed | 2007-12-09 |
 | Performances | 69 |
 | Intermissions | 1 |
@@ -458,11 +692,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Abe | Adam Sietz |
 | Aunt Vera | Angela Pietropinto |
+| Aunt Vera; Maurine | Angela Pietropinto |
 | Carmine Vespucci | Lenny Venito |
 | Chris | Brooks Ashmanskas |
 | Chuck | Teddy Coluca |
+| Chuck; Old Man Vespucci | Teddy Coluca |
 | Claude Perkins | Patrick Kerr |
 | Crisco | Ryan Idol |
+| Crisco Patron | Ryan Idol |
 | Duff | David Turner |
 | Gaetano Proclo | Kevin Chamberlin |
 | Googie Gomez | Andrea Burns |
@@ -471,6 +708,7 @@ No pre-Broadway engagement recorded.
 | Patron | Billy Magnussen |
 | Patron | Dillon Porter |
 | Patron | Andrew R Cooksey |
+| Patron | John Bantay |
 | Patron | Josh Breckenridge |
 | Patron | Justin Clynes |
 | Patron | Mark Leydorf |
@@ -479,18 +717,38 @@ No pre-Broadway engagement recorded.
 | Sheldon Farenthold | Seth Rudetsky |
 | Snooty Patron | Jeffrey Evan Thomas |
 | Tiger | Lucas Near Verbrugghe |
+| Unnamed role | Caroline Aaron |
+| Unnamed role | Ashlie Atkinson |
 | Vivian Proclo | Ashlie Atkinson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abe | Teddy Coluca | Understudy/Swing |
+| Carmine Vespucci; Gaetano Proclo; Old Man Vespucci | Kevin Carolan | Understudy/Swing |
+| Chris | Seth Rudetsky | Understudy/Swing |
+| Claude Perkins | Lucas Near Verbrugghe | Understudy/Swing |
+| Duff; Tiger | Nick Mayo | Understudy/Swing |
+| Googie Gomez | Andrea Burns | Understudy/Swing |
+| Michael Brick | Jeffrey Evan Thomas | Understudy/Swing |
+| Patrons; Sheldon Farenthold | Mark Leydorf | Understudy/Swing |
+| Vivian Proclo | Angela Pietropinto | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carmine Vespucci; Gaetano Proclo | Adam Sietz | Replacement Performer |
+| Patron; Duff; Michael Brick; Tiger | Billy Magnussen | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Googie's Musical Number Orchestrations | Jesse C Vargas |
 | arranger (googie's musical number) | Seth Rudetsky |
 | orchestrator (googie's musical number) | Jesse C Vargas |
 
@@ -498,6 +756,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Dave Solomon |
+| Assistant to the Choreographer | Michael Lee Scott |
+| Choreographer | Christopher Gattelli |
+| Director | Joe Mantello |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | artistic director | Todd Haimes |
 | assistant director | Dave Solomon |
 | choreographer | Christopher Gattelli |
@@ -512,6 +783,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Cathy Parrott |
+| Assistant Lighting Design | David Leonard |
+| Assistant Scenic Design | Jeffrey Hinchee, Lauren Alvarez |
+| Assistant Sound Design | Zach Williamson |
+| Assistant to the Costume Designer | Donald Sanders |
+| Associate Costume Design | Thomas M Beall |
+| Associate Scenic Design | Frank McCullough |
+| Associate Sound Design | Adam Rigby |
+| Costume Design | William Ivey Long |
+| Hair Design | Paul Huntley |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Tony Meola |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Cathy Parrott |
 | assistant lighting designer | David Leonard |
 | assistant scenic designer | Jeffrey Hinchee |
@@ -529,6 +814,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Inc. Spotco |
 | company manager | Denise Cooper |
 | press representative | Boneau  Bryan Brown |
@@ -539,6 +830,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jason Hindelang |
+| Production Stage Manager | Tripp Phillips |
+| Stage Manager | Jason Hindelang |
 | assistant stage manager | Jason Hindelang |
 | production stage manager | Tripp Phillips |
 
@@ -550,6 +844,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Seth Rudetsky |
+| Events Photography | Anita Shevett, Steve Shevett |
+| Googie's Musical Number Arrangements | Seth Rudetsky |
+| Playwright | Terrence McNally |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Peter Sarafin |
+| Rehearsal Pianist | Steve Marzullo |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | Scott Pask |
 | moving light programmer | Richard Tyndall |
 | playwright | Terrence McNally |
 | production photographer | Joan Marcus |
@@ -587,14 +890,10 @@ The farce is set in a gay bathhouse in Manhattan, where unsuspecting businessman
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

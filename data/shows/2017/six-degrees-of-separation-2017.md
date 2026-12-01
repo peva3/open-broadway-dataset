@@ -13,8 +13,8 @@ dates:
   opening: "2017-04-25"
   closing: "2017-06-18"
 counts:
-  previews: null
-  performances: 0
+  previews: 21
+  performances: 63
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -156,7 +156,69 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Doorman"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ouisa; Kitty"
+      performer: "Felicity LaFortune"
+      person_id: "33592"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul"
+      performer: "Donovan Mitchell"
+      person_id: "pbp-donovanmitchell"
+      covers: null
+      start: null
+      end: null
+    - character: "Hustler; Ben; Rick; Woody"
+      performer: "Mickey Theis"
+      person_id: "pbp-mickeytheis"
+      covers: null
+      start: null
+      end: null
+    - character: "Tess; Elizabeth"
+      performer: "Morgan Everitt"
+      person_id: "pbp-morganeveritt"
+      covers: null
+      start: null
+      end: null
+    - character: "Doug; Trent"
+      performer: "Ned Riseley"
+      person_id: "84062"
+      covers: null
+      start: null
+      end: null
+    - character: "Geoffrey; Dr. Fine; Policeman"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      covers: null
+      start: null
+      end: null
+    - character: "Flan; Larkin; Policeman"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Detective; Doorman; Dr. Fine"
+      performer: "Jim Bracchitta"
+      person_id: "55445"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -168,6 +230,18 @@ people:
       role: "director"
       name: "Trip Cullman"
       person_id: "106178"
+    - department: "direction"
+      role: "Director"
+      name: "Trip Cullman"
+      person_id: "106178"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Zi Alikhan"
+      person_id: "pbp-zialikhan"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "associate scenic designer"
       name: "A Ram Kim"
@@ -204,6 +278,66 @@ people:
       role: "associate projection designer"
       name: "Olivia Sebesky"
       person_id: "86025"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Design"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Projection Design"
+      name: "Lucy Mackinnon"
+      person_id: "70034"
+    - department: "design"
+      role: "Sound Design"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michelle Ridley"
+      person_id: "79447"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sylvania Hardesty"
+      person_id: "pbp-sylvaniahardesty"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Olivia Sebesky"
+      person_id: "86025"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Stephen Dee"
+      person_id: "pbp-stephendee"
+    - department: "design"
+      role: "Assistant Wig Designer"
+      name: "Ashley Rae Callahan"
+      person_id: "pbp-ashleyraecallahan"
   producers:
     - role: "producer (executive producer, lincoln center theater)"
       name: "Bernard Gersten"
@@ -214,7 +348,55 @@ people:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
-  crew: []
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Louise L. Gund"
+      person_id: "pbp-louiselgund"
+    - role: "Producer"
+      name: "Tim Levy"
+      person_id: "104963"
+    - role: "Producer"
+      name: "John Breglio"
+      person_id: "pbp-johnbreglio"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Franki De La Vega"
+      person_id: "36123"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "John Gore"
+      person_id: "pbp-johngore"
+    - role: "Producer"
+      name: "Gregory Holt"
+      person_id: "pbp-gregoryholt"
+    - role: "Producer"
+      name: "Benjamin Lowy &amp; Adrian Salpeter"
+      person_id: "pbp-benjaminlowyampadriansalpeter"
+    - role: "Producer"
+      name: "LaRuffa Hysell Group"
+      person_id: "pbp-laruffahysellgroup"
+    - role: "Associate Producer"
+      name: "Kevin Emrick"
+      person_id: "63635"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Stage Manager"
+      name: "Morgan R Holbrook"
+      person_id: "81807"
   orchestra: []
   replacements: []
 box_office:
@@ -330,12 +512,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -373,8 +552,9 @@ Six Degrees of Separation is a play written by American playwright John Guare th
 | --- | --- |
 | Opened | 2017-04-25 |
 | Previewed from | 2017-04-05 |
+| Previews | 21 |
 | Closed | 2017-06-18 |
-| Performances | unknown |
+| Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
@@ -390,6 +570,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ben | Ned Riseley |
 | Detective | Paul O'Brien |
+| Detective | Paul O’Brien |
+| Doorman | Tony Carlin |
 | Doug | Cody Kostro |
 | Dr. Fine | Ned Eisenberg |
 | Elizabeth | Sarah Mezzanotte |
@@ -411,7 +593,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Detective; Doorman; Dr. Fine | Jim Bracchitta | Understudy/Swing |
+| Doug; Trent | Ned Riseley | Understudy/Swing |
+| Flan; Larkin; Policeman | Tony Carlin | Understudy/Swing |
+| Geoffrey; Dr. Fine; Policeman | Paul O’Brien | Understudy/Swing |
+| Hustler; Ben; Rick; Woody | Mickey Theis | Understudy/Swing |
+| Ouisa; Kitty | Felicity LaFortune | Understudy/Swing |
+| Paul | Donovan Mitchell | Understudy/Swing |
+| Tess; Elizabeth | Morgan Everitt | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -421,6 +616,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Zi Alikhan |
+| Director | Trip Cullman |
+| Fight Director | Thomas Schall |
 | director | Trip Cullman |
 | producer (director, lincoln center theater) | Gregory Mosher |
 
@@ -428,6 +626,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sylvania Hardesty |
+| Assistant Scenic Designer | Rachel Nemec |
+| Assistant Sound Designer | Stephen Dee |
+| Assistant Wig Designer | Ashley Rae Callahan |
+| Associate Costume Designer | Michelle Ridley |
+| Associate Lighting Designer | Ken Elliott |
+| Associate Projection Designer | Olivia Sebesky |
+| Associate Scenic Designer | A Ram Kim |
+| Associate Sound Designer | Charles Coes |
+| Costume Design | Clint Ramos |
+| Lighting Design | Ben Stanton |
+| Projection Design | Lucy Mackinnon |
+| Scenic Design | Mark Wendland |
+| Sound Design | Darron L West |
+| Wig Designer | Charles G LaPointe |
 | associate costume designer | Michelle Ridley |
 | associate lighting designer | Ken Elliott |
 | associate projection designer | Olivia Sebesky |
@@ -442,6 +655,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Kevin Emrick |
+| Casting | Daniel Swee |
+| Company Manager | Edward J Nelson |
+| General Manager | David Turner |
+| General Press Representative | Aperture Public Relations, Chris Boneau, Kelly Guiod, Susanne Tighe |
+| Producer | Benjamin Lowy &amp; Adrian Salpeter, Franki De La Vega, Gregory Holt, Jane Bergère, John Breglio, John Gore, Jon B Platt, LaRuffa Hysell Group, Louise L. Gund, Scott M. Delman, Stuart Thompson, Tim Levy, TulchinBartner Productions |
 | associate producer | Kevin Emrick |
 | company manager | Edward Nelson |
 | general manager | Thompson Turner Productions |
@@ -450,7 +670,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Jill Cordle |
+| Stage Manager | Morgan R Holbrook |
 
 ## Orchestra
 
@@ -460,6 +683,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Thompson Turner Productions, Toni Marie Davis |
+| Playwright | John Guare |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | costumes | Clint Ramos |
 | playwright | John Guare |
 | set desginer | Mark Wendland |
@@ -506,13 +733,9 @@ I read somewhere that everybody on this planet is separated by only six other pe
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-10"
-  closing: null
+  closing: "1930-03-31"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1930-03-10"
-      end: null
+      end: "1930-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sikes"
+      performer: "George W Barbier"
+      person_id: "39533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Don Beddoe"
+      person_id: "pbp-donbeddoe"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,8 +220,18 @@ people:
       role: "director"
       name: "William Keighley"
       person_id: "110978"
+    - department: "direction"
+      role: "Director"
+      name: "William Keighley"
+      person_id: "110978"
   producers:
     - role: "producer"
+      name: "W P Tanner"
+      person_id: "108566"
+    - role: "Producer"
+      name: "William Keighley"
+      person_id: "110978"
+    - role: "Producer"
       name: "W P Tanner"
       person_id: "108566"
   crew: []
@@ -246,7 +270,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -276,12 +299,13 @@ sources:
 | --- | --- |
 | Opened | 1930-03-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-31 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -299,6 +323,7 @@ No pre-Broadway engagement recorded.
 | Dugan | Ben Probst |
 | Fred | Jules Cern |
 | George | Donald Beddoe |
+| George | Don Beddoe |
 | Happy | Millard F Mitchell |
 | Harry Delano | James Cagney |
 | Jack | William Whitehead |
@@ -314,6 +339,7 @@ No pre-Broadway engagement recorded.
 | Nolan | Martin Malloy |
 | Rose | Lucile Gillespie |
 | Sikes | George Barbier |
+| Sikes | George W Barbier |
 | Vivian | Annie Laurie Jaques |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -321,6 +347,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -330,6 +360,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Keighley |
 | director | William Keighley |
 
 ## Design
@@ -340,6 +371,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | W P Tanner, William Keighley |
 | producer | W P Tanner |
 
 ## Stage Crew
@@ -354,6 +386,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Marie Baumer |
 | playwright | Marie Baumer |
 
 ## Box Office
@@ -374,7 +407,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

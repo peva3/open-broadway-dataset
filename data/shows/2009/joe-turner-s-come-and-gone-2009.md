@@ -13,8 +13,8 @@ dates:
   opening: "2009-04-16"
   closing: "2009-06-14"
 counts:
-  previews: null
-  performances: 0
+  previews: 31
+  performances: 69
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -156,7 +156,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Bynum Walker; Seth Holly"
+      performer: "Michael Rogers"
+      person_id: "79119"
+      covers: null
+      start: null
+      end: null
+    - character: "Bertha Holly"
+      performer: "Brenda Thomas Denmark"
+      person_id: "12728"
+      covers: null
+      start: null
+      end: null
+    - character: "Rutherford Selig"
+      performer: "Christopher McHale"
+      person_id: "18118"
+      covers: null
+      start: null
+      end: null
+    - character: "Herald Loomis; Jeremy Furlow"
+      performer: "Nyambi Nyambi"
+      person_id: "85581"
+      covers: null
+      start: null
+      end: null
+    - character: "Zonia Loomis"
+      performer: "Olivia Ford"
+      person_id: "86018"
+      covers: null
+      start: null
+      end: null
+    - character: "Martha Pentecost; Mattie Campbell; Molly Cunningham"
+      performer: "Afton C Williamson"
+      person_id: "1259"
+      covers: null
+      start: null
+      end: null
+    - character: "Reuben Scott"
+      performer: "Elon Van+Buckley"
+      person_id: "30212"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -184,6 +226,34 @@ people:
       role: "lct director of marketing"
       name: "Linda Mason Ross"
       person_id: "67793"
+    - department: "direction"
+      role: "Director"
+      name: "Bartlett Sher"
+      person_id: "8630"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lileana Blain Cruz"
+      person_id: "67213"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Associate Director of Development"
+      name: "Rachel Norton"
+      person_id: "90861"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -224,10 +294,67 @@ people:
       role: "assistant lighting designer"
       name: "Rebecca Eichorn"
       person_id: "91862"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Sound Design"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jon Carter"
+      person_id: "59015"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Jon Carter"
+      person_id: "59015"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Thomas"
+      person_id: "pbp-davidthomas"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Nicole Moody"
+      person_id: "84789"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Rebecca Eichorn"
+      person_id: "91862"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ashley Hanson"
+      person_id: "7479"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Original Producer"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
   crew:
     - role: "production manager"
       name: "Jeff Hamlin"
@@ -241,6 +368,18 @@ people:
     - role: "associate production manager"
       name: "Paul Smithyman"
       person_id: "87999"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Stage Manager"
+      name: "Narda Alcorn"
+      person_id: "83699"
+    - role: "Assistant Stage Manager"
+      name: "Michael P Zaleski"
+      person_id: "79040"
   orchestra: []
   replacements: []
 box_office:
@@ -426,10 +565,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -469,8 +606,9 @@ Joe Turner's Come and Gone is a play by American playwright August Wilson. It is
 | --- | --- |
 | Opened | 2009-04-16 |
 | Previewed from | 2009-03-19 |
+| Previews | 31 |
 | Closed | 2009-06-14 |
-| Performances | unknown |
+| Performances | 69 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
@@ -507,7 +645,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bertha Holly | Brenda Thomas Denmark | Understudy/Swing |
+| Bynum Walker; Seth Holly | Michael Rogers | Understudy/Swing |
+| Herald Loomis; Jeremy Furlow | Nyambi Nyambi | Understudy/Swing |
+| Martha Pentecost; Mattie Campbell; Molly Cunningham | Afton C Williamson | Understudy/Swing |
+| Reuben Scott | Elon Van+Buckley | Understudy/Swing |
+| Rutherford Selig | Christopher McHale | Understudy/Swing |
+| Zonia Loomis | Olivia Ford | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -519,6 +669,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Lileana Blain Cruz |
+| Director | Bartlett Sher |
+| LCT Artistic Director | Andre Bishop |
+| LCT Associate Director of Development | Rachel Norton |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Linda Mason Ross |
 | assistant director | Lileana Blain Cruz |
 | director | Bartlett Sher |
 | lct director of casting | Daniel Swee |
@@ -529,6 +686,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | David Newell, Nicole Moody |
+| Assistant Lighting Design | Rebecca Eichorn |
+| Assistant Sound Design | Ashley Hanson |
+| Associate Lighting Design | Jen Schriever |
+| Associate Sound Design | David Thomas |
+| Costume Design | Catherine Zuber |
+| Hair Design | Jon Carter |
+| Lighting Design | Brian MacDevitt |
+| Make-up Design | Jon Carter |
+| Sound Design | Leon Rothenberg, Scott Lehrer |
 | assistant costume designer | David Newell |
 | assistant lighting designer | Rebecca Eichorn |
 | assistant sound designer | "iii" David Thomas |
@@ -544,6 +711,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Matthew Markoff |
+| LCT Associate General Manager | Jessica Niebanck |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Barbara Carroll |
+| Original Producer | Yale Repertory Theatre |
+| Producer | Lincoln Center Theater |
 | advertising | Inc. Serino Coyne |
 | associate general manager | Jessica Niebanck |
 | company manager | Matthew Markoff |
@@ -556,6 +732,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael P Zaleski |
+| LCT Associate Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Narda Alcorn |
 | assistant stage manager | Michael P Zaleski |
 | associate production manager | Paul Smithyman |
 | production manager | Jeff Hamlin |
@@ -569,6 +749,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | William Berloni Theatrical Animals, Inc. |
+| Associate Set Design | Mikiko Suzuki MacAdams |
+| House Property Person | Laura Koch |
+| LCT Dramaturg | Anne Cattaneo |
+| LCT General Management Assistant | Meghan Lantzy |
+| Movement | Dianne McIntyre |
+| Music | Taj Mahal |
+| Photographer | T Charles Erickson |
+| Playwright | August Wilson |
+| Set Design | Michael Yeargan |
+| Technical Supervisor | Patrick Merryman, William Nagle |
+| Vocal Coach | Deborah Hecht |
 | playwright | August Wilson |
 | production photographer | T Charles Erickson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -615,13 +807,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

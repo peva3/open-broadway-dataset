@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-03-12"
   opening: "1964-03-25"
   closing: "1964-03-25"
 counts:
-  previews: null
+  previews: 12
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -114,7 +114,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Birgasse"
+      performer: "Mike Flanagan"
+      person_id: "79593"
+      covers: null
+      start: null
+      end: null
+    - character: "Louisette"
+      performer: "Nancy Haywood"
+      person_id: "83497"
+      covers: null
+      start: null
+      end: null
+    - character: "Marolles; Mayor"
+      performer: "Jon Richards"
+      person_id: "59059"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,8 +140,16 @@ people:
       role: "composer (incidental music)"
       name: "Paul Reif"
       person_id: "87935"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Reif"
+      person_id: "87935"
     - department: "direction"
       role: "director"
+      name: "Sam Wanamaker"
+      person_id: "98223"
+    - department: "direction"
+      role: "Director"
       name: "Sam Wanamaker"
       person_id: "98223"
     - department: "design"
@@ -134,6 +160,18 @@ people:
       role: "costume designer"
       name: "Fred Voelpel"
       person_id: "36679"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
   producers:
     - role: "producer"
       name: "Jeff Britton"
@@ -141,11 +179,20 @@ people:
     - role: "producer (in association with)"
       name: "Nan Lawrence"
       person_id: "83364"
+    - role: "Producer"
+      name: "Jeff Britton"
+      person_id: "54147"
   crew:
     - role: "production stage manager"
       name: "Joseph Brownstone"
       person_id: "59445"
     - role: "stage manager"
+      name: "Mike Flanagan"
+      person_id: "79593"
+    - role: "Production Stage Manager"
+      name: "Joseph Brownstone"
+      person_id: "59445"
+    - role: "Stage Manager"
       name: "Mike Flanagan"
       person_id: "79593"
   orchestra: []
@@ -179,12 +226,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -210,7 +254,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1964-03-25 |
-| Previewed from | — |
+| Previewed from | 1964-03-12 |
+| Previews | 12 |
 | Closed | 1964-03-25 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -243,24 +288,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Birgasse | Mike Flanagan | Understudy/Swing |
+| Louisette | Nancy Haywood | Understudy/Swing |
+| Marolles; Mayor | Jon Richards | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Reif |
 | composer (incidental music) | Paul Reif |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Wanamaker |
 | director | Sam Wanamaker |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Fred Voelpel |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Fred Voelpel |
 | lighting designer | David Hays |
 
@@ -268,6 +326,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Jerry Gold, Lee Solters |
+| Producer | Jeff Britton |
 | press representative | Lee Solters |
 | producer | Jeff Britton |
 | producer (in association with) | Nan Lawrence |
@@ -276,6 +336,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joseph Brownstone |
+| Stage Manager | Mike Flanagan |
 | production stage manager | Joseph Brownstone |
 | stage manager | Mike Flanagan |
 
@@ -287,6 +349,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | George White |
+| Produced in Association with | MJ Boyer, Nan Lawrence |
+| Writer | Yves Jamiaque |
 | playwright | Yves Jamiaque |
 
 ## Box Office
@@ -307,8 +372,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -316,7 +379,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -224,6 +224,7 @@ Lock Up Your Daughters (1969 film), a British historical comedy film
 | --- | --- |
 | Opened | 1960-04-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-05-07 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -257,6 +258,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

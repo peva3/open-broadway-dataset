@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-01-03"
-  closing: null
+  closing: "1938-04-02"
 counts:
   previews: null
   performances: 108
@@ -22,7 +22,7 @@ venues:
     - name: "Windsor Theatre"
       city: "New York"
       start: "1938-01-03"
-      end: null
+      end: "1938-04-02"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Druggist"
+      performer: "John Adair"
+      person_id: "56736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick"
+      performer: "Guido Alexander"
+      person_id: "42147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; Professor Mamie; Reporters"
+      performer: "Marc Blitzstein"
+      person_id: "71981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Foreman"
+      performer: "Howard Da Silva"
+      person_id: "47388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mister"
+      performer: "Peggy Coudray"
+      person_id: "88521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gent; Gus Polock"
+      performer: "George Fairchild"
+      person_id: "38702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop"
+      performer: "Robert Farnsworth"
+      person_id: "pbp-robertfarnsworth"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yasha"
+      performer: "Edward Fuller"
+      person_id: "27897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Junior Mister"
+      performer: "Maynard Holmes"
+      person_id: "77861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Scoot; Reverend Salvation"
+      performer: "Charles Niemeyer"
+      person_id: "16788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "President Prexy"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Trixie"
+      performer: "George Smithfield"
+      person_id: "39415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Editor Daily"
+      performer: "Bert Weston"
+      person_id: "9933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Harry W Carter"
+      person_id: "44483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Josephine Heathman"
+      person_id: "60198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lucile Schly"
+      person_id: "pbp-lucileschly"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,7 +374,17 @@ people:
       role: "director (staging)"
       name: "Marc Blitzstein"
       person_id: "71981"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Orson Welles"
+      person_id: "86176"
+  producers:
+    - role: "Producer"
+      name: "Sam H Grisman"
+      person_id: "98097"
+    - role: "Producer"
+      name: "The Mercury Theatre"
+      person_id: "103840"
   crew:
     - role: "assistant stage manager"
       name: "David Clarke"
@@ -270,7 +392,20 @@ people:
     - role: "stage manager"
       name: "Ted Thomas"
       person_id: "103293"
-  orchestra: []
+    - role: "Production Manager"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - role: "Stage Manager"
+      name: "Ted Thomas"
+      person_id: "103293"
+    - role: "Assistant Stage Manager"
+      name: "David Clarke"
+      person_id: "21619"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Marc Blitzstein"
+      person_id: "71981"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -304,10 +439,8 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -343,12 +476,13 @@ The original cast consisted of John Adair, Guido Alexander, Marc Blitzstein, Peg
 | --- | --- |
 | Opened | 1938-01-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-04-02 |
 | Performances | 108 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Windsor Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -362,18 +496,30 @@ No pre-Broadway engagement recorded.
 | Chorus | Billy Bodkins |
 | Chorus | E Sidney |
 | Chorus | Alma Dixon |
+| Chorus | Harry W Carter |
 | Chorus | Helen Carter |
 | Chorus | Abner Dorsey |
+| Chorus | Josephine Heathman |
 | Chorus | Larry Lauria |
 | Chorus | Lillia Hallums |
 | Chorus | Lucille Schly |
 | Chorus | Ralph Ramson |
 | Chorus | Robert Clark |
+| Chorus | Lucile Schly |
+| Clerk; Professor Mamie; Reporters | Marc Blitzstein |
+| Cop | Robert Farnsworth |
 | Dauber | Jules Schmidt |
+| Dick | Guido Alexander |
 | Doctor Specialist | Frank Marvel |
+| Druggist | John Adair |
+| Editor Daily | Bert Weston |
 | Ella Hammer | Blanche Collins |
+| Gent; Gus Polock | George Fairchild |
+| Junior Mister | Maynard Holmes |
+| Larry Foreman | Howard Da Silva |
 | Moll | Olive Stanton |
 | Mr. Mister | Will Geer |
+| Mrs. Mister | Peggy Coudray |
 | Performer | Edward Fuller |
 | Performer | George Fairchild |
 | Performer | George Smithfield |
@@ -386,16 +532,24 @@ No pre-Broadway engagement recorded.
 | Performer | Peggy Coudray |
 | Performer | Robert Fransworth |
 | Performer | Bert Weston |
+| President Prexy | LeRoi Operti |
+| Professor Scoot; Reverend Salvation | Charles Niemeyer |
+| Professor Trixie | George Smithfield |
 | Reverend Salvation | Charles Niemeyer |
 | Sadie Polock | Marian Rudley |
 | Sister Mister | Dulce Fox |
 | Steve | Howard Bird |
+| Yasha | Edward Fuller |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -405,6 +559,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Orson Welles |
 | director (staging) | Marc Blitzstein |
 
 ## Design
@@ -413,23 +568,31 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Sam H Grisman, The Mercury Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Clarke |
+| Production Manager | Jean Rosenthal |
+| Stage Manager | Ted Thomas |
 | assistant stage manager | David Clarke |
 | stage manager | Ted Thomas |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano | Marc Blitzstein |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Marc Blitzstein |
 | bookwriter | Marc Blitzstein |
 
 ## Box Office
@@ -457,10 +620,8 @@ Later that evening, Mr. Mister arrives and bails out the committee members. He o
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

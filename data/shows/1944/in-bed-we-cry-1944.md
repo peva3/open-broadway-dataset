@@ -150,6 +150,10 @@ people:
       role: "director (staging)"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Staging"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -158,7 +162,14 @@ people:
       role: "scenic designer"
       name: "Joseph B Platt"
       person_id: "59400"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph B Platt"
+      person_id: "59400"
+  producers:
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
   crew: []
   orchestra: []
   replacements: []
@@ -224,6 +235,7 @@ sources:
 | --- | --- |
 | Opened | 1944-11-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-12-23 |
 | Performances | 47 |
 | Intermissions | 0 |
@@ -262,6 +274,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -270,18 +286,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John C Wilson |
 | director (staging) | John C Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Joseph B Platt |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Joseph B Platt |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | John C Wilson |
 
 ## Stage Crew
 
@@ -295,6 +315,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Ilka Chase |
+| Writer | Ilka Chase |
 | playwright | Ilka Chase |
 
 ## Box Office

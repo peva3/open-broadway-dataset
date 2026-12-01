@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-05-08"
   opening: "1968-05-11"
   closing: "1968-05-11"
 counts:
-  previews: null
+  previews: 4
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -65,12 +65,79 @@ people:
       start: null
       end: null
       note: null
+    - character: "Phil Gorshin"
+      performer: "Lee Bergere"
+      person_id: "65564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrea Clithero"
+      performer: "Alexandra Berlin"
+      person_id: "2735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myra Bagley"
+      performer: "Hildy Brooks"
+      person_id: "47056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karen Kinsey"
+      performer: "Phoebe Dorin"
+      person_id: "pbp-phoebedorin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry Ramsey"
+      performer: "Ray Fulmer"
+      person_id: "pbp-rayfulmer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Bagley"
+      performer: "Pat Harrington"
+      person_id: "86803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck Kinsey"
+      performer: "Marvin Lichterman"
+      person_id: "75478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew McIntire"
+      performer: "John McGiver"
+      person_id: "58117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sanford Rutchik"
+      performer: "Shimen Ruskin"
+      person_id: "99862"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "David Alexander"
+      person_id: "21487"
+    - department: "direction"
+      role: "Director"
       name: "David Alexander"
       person_id: "21487"
     - department: "design"
@@ -85,8 +152,23 @@ people:
       role: "scenic designer"
       name: "Larry Reehling"
       person_id: "64779"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Larry Reehling"
+      person_id: "64779"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
+      name: "Anamark Productions"
+      person_id: "4480"
+    - role: "Producer"
       name: "Anamark Productions"
       person_id: "4480"
   crew:
@@ -94,6 +176,12 @@ people:
       name: "Don Doherty"
       person_id: "23946"
     - role: "stage manager"
+      name: "Joe Calvan"
+      person_id: "56263"
+    - role: "Production Stage Manager"
+      name: "Don Doherty"
+      person_id: "23946"
+    - role: "Stage Manager"
       name: "Joe Calvan"
       person_id: "56263"
   orchestra: []
@@ -130,7 +218,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -168,7 +255,8 @@ Had all the time-proven materials of the sex-comedy genre, and I think that if t
 | Field | Value |
 | --- | --- |
 | Opened | 1968-05-11 |
-| Previewed from | — |
+| Previewed from | 1968-05-08 |
+| Previews | 4 |
 | Closed | 1968-05-11 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -184,17 +272,30 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Andrea Clithero | Alexandra Berlin |
+| Andrew McIntire | John McGiver |
+| Chuck Kinsey | Marvin Lichterman |
+| Jerry Ramsey | Ray Fulmer |
+| Karen Kinsey | Phoebe Dorin |
+| Myra Bagley | Hildy Brooks |
 | Performer | Alexandra Berlin |
 | Performer | Hildy Brooks |
 | Performer | John McGiver |
 | Performer | Marvin Lichterman |
 | Performer | Pat Harrington |
+| Phil Gorshin | Lee Bergere |
+| Sanford Rutchik | Shimen Ruskin |
+| Walter Bagley | Pat Harrington |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -204,12 +305,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Alexander |
 | director | David Alexander |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | John Harvey |
+| Scenic Design | Larry Reehling |
 | costume designer | Ann Roth |
 | lighting designer | John Harvey |
 | scenic designer | Larry Reehling |
@@ -218,12 +323,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Bernard Simon, Gary Stevens |
+| Producer | Anamark Productions |
 | producer | Anamark Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Don Doherty |
+| Stage Manager | Joe Calvan |
 | production stage manager | Don Doherty |
 | stage manager | Joe Calvan |
 
@@ -235,6 +344,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Alsberg, Robert Fisher |
 | playwright | Robert Fisher |
 
 ## Box Office
@@ -255,7 +365,6 @@ A young lawyer buys a Rolls Royce for his pushy wife. In the back is a young fem
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

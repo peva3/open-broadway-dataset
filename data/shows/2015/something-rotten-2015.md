@@ -14,12 +14,12 @@ dates:
   closing: "2017-01-08"
 counts:
   previews: null
-  performances: 0
+  performances: 742
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "2015-04-22"
       end: "2017-01-08"
@@ -233,7 +233,239 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Rob McClure"
+      person_id: "93611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Josh Grisetti"
+      person_id: "60304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shakespeare"
+      performer: "Christian Borle"
+      person_id: "17807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Pascal"
+      person_id: "811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric Sciotto"
+      person_id: "31248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Will Chase"
+      person_id: "109934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leslie Rodriguez Kritzer"
+      person_id: "pbp-leslierodriguezkritzer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Catherine Brunell"
+      person_id: "15319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Beach"
+      person_id: "21527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Clapham; Master of the Justice"
+      performer: "Peter Bartlett"
+      person_id: "89015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edward Hibbert"
+      person_id: "27970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minstrel; Snug; Chef Trio; Ensemble"
+      performer: "Michael James Scott"
+      person_id: "78809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andre Ward"
+      person_id: "4559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis Flute; Eyepatch Man; Chef Trio; Ensemble"
+      performer: "David Hibbard"
+      person_id: "21844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Quince; Ensemble"
+      performer: "Stacey Todd Holt"
+      person_id: "100750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robin; Ensemble"
+      performer: "Aaron Kaburick"
+      person_id: "485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Snout; Chef Trio; Ensemble"
+      performer: "Austin Lesch"
+      person_id: "7787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Backup Boy; Ensemble"
+      performer: "Aleksandr Ivan Pevec"
+      person_id: "pbp-aleksandrivanpevec"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Backup Boy; Ensemble"
+      performer: "Eric Sciotto"
+      person_id: "31248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yorick; Shakespeare's Valet; Ensemble"
+      performer: "Brian Shepard"
+      person_id: "12951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Backup Boy; Ensemble"
+      performer: "Ryan VanDenBoom"
+      person_id: "97568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Backup Boy; Ensemble"
+      performer: "Bud Weber"
+      person_id: "13391"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Elizabeth Earley"
+      person_id: "29552"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Eric Giancola"
+      person_id: "31155"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Courtney Iventosch"
+      person_id: "19906"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Nick Bottom"
+      performer: "Matt Wall"
+      person_id: "76639"
+      covers: null
+      start: null
+      end: null
+    - character: "Brother Jeremiah; Lord Clapham; Master of the Justice; Shylock"
+      performer: "Aaron Kaburick"
+      person_id: "485"
+      covers: null
+      start: null
+      end: null
+    - character: "Brother Jeremiah; Nick Bottom"
+      performer: "Stacey Todd Holt"
+      person_id: "100750"
+      covers: null
+      start: null
+      end: null
+    - character: "Portia; Bea"
+      performer: "Jenny Hill"
+      person_id: "54656"
+      covers: null
+      start: null
+      end: null
+    - character: "Portia"
+      performer: "Chelsea Morgan Stock"
+      person_id: "17461"
+      covers: null
+      start: null
+      end: null
+    - character: "Shakespeare; Nigel Bottom"
+      performer: "Eric Sciotto"
+      person_id: "31248"
+      covers: null
+      start: null
+      end: null
+    - character: "Shakespeare"
+      performer: "Ryan VanDenBoom"
+      person_id: "97568"
+      covers: null
+      start: null
+      end: null
+    - character: "Nigel Bottom"
+      performer: "Austin Lesch"
+      person_id: "7787"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Clapham; Master of the Justice; Shylock; Nostradamus"
+      performer: "David Hibbard"
+      person_id: "21844"
+      covers: null
+      start: null
+      end: null
+    - character: "Bea"
+      performer: "Marisha Wallace"
+      person_id: "74270"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -249,6 +481,34 @@ people:
       role: "music director and vocal arranger"
       name: "Phil Reno"
       person_id: "89615"
+    - department: "music"
+      role: "Conductor"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mat Eisenstein"
+      person_id: "76504"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Antony Geralis"
+      person_id: "6390"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "direction"
       role: "producer (managing director, the 5th avenue theatre)"
       name: "Bernadine Griffin"
@@ -265,6 +525,22 @@ people:
       role: "producer (executive producer and artistic director, the 5th avenue theatre)"
       name: "David Armstrong"
       person_id: "21501"
+    - department: "direction"
+      role: "Director"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Steve Bebout"
+      person_id: "pbp-stevebebout"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "John MacInnis"
+      person_id: "58035"
     - department: "design"
       role: "costume designer"
       name: "Gregg Barnes"
@@ -285,6 +561,78 @@ people:
       role: "scenic designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Design"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Milagros Medina Cerdeira"
+      person_id: "79680"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Lindsay McWilliams"
+      person_id: "pbp-lindsaymcwilliams"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Bujak"
+      person_id: "4169"
   producers:
     - role: "producer (developed in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -307,9 +655,230 @@ people:
     - role: "producer (president emeritus, jujamcyn theaters)"
       name: "Rocco Landesman"
       person_id: "95226"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Broadway Global Ventures"
+      person_id: "13040"
+    - role: "Producer"
+      name: "CMC"
+      person_id: "pbp-cmc"
+    - role: "Producer"
+      name: "Mastro/Goodman"
+      person_id: "pbp-mastrogoodman"
+    - role: "Producer"
+      name: "Jerry &amp; Ronald Frankel"
+      person_id: "pbp-jerryampronaldfrankel"
+    - role: "Producer"
+      name: "Morris Berchard"
+      person_id: "pbp-morrisberchard"
+    - role: "Producer"
+      name: "Kyodo Tokyo, Inc"
+      person_id: "pbp-kyodotokyoinc"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "LAMS Productions, Inc."
+      person_id: "pbp-lamsproductionsinc"
+    - role: "Producer"
+      name: "DeSimone/Winkler"
+      person_id: "pbp-desimonewinkler"
+    - role: "Producer"
+      name: "Timothy Laczynski"
+      person_id: "pbp-timothylaczynski"
+    - role: "Producer"
+      name: "Dan Markley"
+      person_id: "pbp-danmarkley"
+    - role: "Producer"
+      name: "Harris Karma Productions"
+      person_id: "pbp-harriskarmaproductions"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Robert Greenblatt"
+      person_id: "94173"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "Lucas McMahon"
+      person_id: "69742"
+  crew:
+    - role: "Props Supervisor"
+      name: "Peter Sarafin"
+      person_id: "pbp-petersarafin"
+    - role: "Production Stage Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "Stage Manager"
+      name: "Mary Kathryn Flynt"
+      person_id: "75948"
+    - role: "Assistant Stage Manager"
+      name: "Patrick Wetzel"
+      person_id: "87275"
+    - role: "Assistant Stage Manager"
+      name: "Peyton Taylor Becker"
+      person_id: "pbp-peytontaylorbecker"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Mat Eisenstein"
+      person_id: "76504"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Antony Geralis"
+      person_id: "6390"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Greg Thymius"
+      person_id: "41918"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Steve Lyon"
+      person_id: "pbp-stevelyon"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Frank Santagata"
+      person_id: "35932"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kyle Hoyt"
+      person_id: "pbp-kylehoyt"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Craig Johnson"
+      person_id: "19972"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Jeremy Miloszewicz"
+      person_id: "pbp-jeremymiloszewicz"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Mike Davis"
+      person_id: "79583"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Sean Ritenauer"
+      person_id: "99170"
+      chair: null
+    - instrument: "Drums"
+      performer: "Perry Cavari"
+      person_id: "88932"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Larry Saltzman"
+      person_id: "64790"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Nate Brown"
+      person_id: "83884"
+      chair: null
+    - instrument: "Violin (Concertmaster)"
+      performer: "Rick Dolan"
+      person_id: "93315"
+      chair: null
+    - instrument: "Violin"
+      performer: "Erin Benim"
+      person_id: "pbp-erinbenim"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Orlando Wells"
+      person_id: "86155"
+      chair: null
+    - instrument: "Cello"
+      performer: "Kate Spingarn"
+      person_id: "pbp-katespingarn"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Kuennen"
+      person_id: "78867"
+      chair: null
+    - instrument: "Drums"
+      performer: "Ray Marchica"
+      person_id: "91574"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Yuko Naito-Gotay"
+      person_id: "pbp-yukonaitogotay"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rachel Handman Robison"
+      person_id: "pbp-rachelhandmanrobison"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Brian Ogilvie"
+      person_id: "12926"
+      character: "Chef Trio; Ensemble; Tom Snout; Nigel Bottom"
+    - role: "Replacement Performer"
+      name: "Tracee Beazer"
+      person_id: "106041"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Catherine Brunell"
+      person_id: "15319"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Leah Hofmann"
+      person_id: "pbp-leahhofmann"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Tari Kelly"
+      person_id: "103097"
+      character: "Ensemble; Bea"
+    - role: "Replacement Performer"
+      name: "Hayley Podschun"
+      person_id: "44689"
+      character: "Ensemble; Portia"
+    - role: "Replacement Performer"
+      name: "Kevin Worley"
+      person_id: "63730"
+      character: "Ensemble; Will Power Backup Boy"
+    - role: "Replacement Performer"
+      name: "Max Clayton"
+      person_id: "77310"
+      character: "Ensemble; Will Power Backup Boy"
+    - role: "Replacement Performer"
+      name: "David Hibbard"
+      person_id: "21844"
+      character: "Nick Bottom"
+    - role: "Replacement Performer"
+      name: "Eric Giancola"
+      person_id: "31155"
+      character: "Nigel Bottom"
+    - role: "Replacement Performer"
+      name: "Andre Ward"
+      person_id: "4559"
+      character: "Nostradamus"
+    - role: "Replacement Performer"
+      name: "Stacey Todd Holt"
+      person_id: "100750"
+      character: "Peter Quince"
+    - role: "Replacement Performer"
+      name: "Beth Johnson Nicely"
+      person_id: "10311"
+      character: "Portia"
+    - role: "Replacement Performer"
+      name: "Aleksandr Ivan Pevec"
+      person_id: "pbp-aleksandrivanpevec"
+      character: "Shakespeare"
+    - role: "Replacement Performer"
+      name: "Callie Carter"
+      person_id: "14009"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Matt Allen"
+      person_id: "76544"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Brendon Stimson"
+      person_id: "12746"
+      character: "Will Power Backup Boy; Ensemble; Peter Quince"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-03-29"
@@ -953,12 +1522,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -984,7 +1550,7 @@ sources:
 
 # Something Rotten!
 
-*Original musical · opened 22 April 2015 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 22 April 2015 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -997,11 +1563,12 @@ Something Rotten! opened on Broadway at the St. James Theatre on April 22, 2015,
 | --- | --- |
 | Opened | 2015-04-22 |
 | Previewed from | 2015-03-23 |
+| Previews | unknown |
 | Closed | 2017-01-08 |
-| Performances | unknown |
+| Performances | 742 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1012,6 +1579,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Backup Boy; Ensemble | Bud Weber |
+| Backup Boy; Ensemble | Eric Sciotto |
+| Backup Boy; Ensemble | Ryan VanDenBoom |
+| Backup Boy; Ensemble | Aleksandr Ivan Pevec |
 | Bea | Heidi Blickenstaff |
 | Brother Jeremiah | Brooks Ashmanskas |
 | Ensemble | Stacey Todd Holt |
@@ -1031,27 +1602,87 @@ No pre-Broadway engagement recorded.
 | Ensemble | Marisha Wallace |
 | Ensemble | Austin Lesch |
 | Ensemble | Ryan VanDenBoom |
+| Francis Flute; Eyepatch Man; Chef Trio; Ensemble | David Hibbard |
 | Lord Clapham | Peter Bartlett |
+| Lord Clapham; Master of the Justice | Peter Bartlett |
 | Minstrel | Michael James Scott |
+| Minstrel; Snug; Chef Trio; Ensemble | Michael James Scott |
 | Nick Bottom | Brian d'Arcy James |
 | Nigel Bottom | John Cariani |
 | Nostradamus | Brad Oscar |
 | Performer | Elizabeth Earley |
 | Performer | Matt Wall |
+| Peter Quince; Ensemble | Stacey Todd Holt |
 | Portia | Kate Reinders |
+| Robin; Ensemble | Aaron Kaburick |
+| Shakespeare | Christian Borle |
 | Shylock | Gerry Vichi |
 | The Bard | Christian Borle |
+| Tom Snout; Chef Trio; Ensemble | Austin Lesch |
+| Unnamed role | Will Chase |
+| Unnamed role | Catherine Brunell |
+| Unnamed role | David Beach |
+| Unnamed role | Edward Hibbert |
+| Unnamed role | Eric Sciotto |
+| Unnamed role | Andre Ward |
+| Unnamed role | Josh Grisetti |
+| Unnamed role | Adam Pascal |
+| Unnamed role | Rob McClure |
+| Unnamed role | Leslie Rodriguez Kritzer |
+| Yorick; Shakespeare's Valet; Ensemble | Brian Shepard |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bea | Marisha Wallace | Understudy/Swing |
+| Brother Jeremiah; Lord Clapham; Master of the Justice; Shylock | Aaron Kaburick | Understudy/Swing |
+| Brother Jeremiah; Nick Bottom | Stacey Todd Holt | Understudy/Swing |
+| Lord Clapham; Master of the Justice; Shylock; Nostradamus | David Hibbard | Understudy/Swing |
+| Nigel Bottom | Austin Lesch | Understudy/Swing |
+| Portia | Chelsea Morgan Stock | Understudy/Swing |
+| Portia; Bea | Jenny Hill | Understudy/Swing |
+| Shakespeare | Ryan VanDenBoom | Understudy/Swing |
+| Shakespeare; Nigel Bottom | Eric Sciotto | Understudy/Swing |
+| Swing | Courtney Iventosch | Understudy/Swing |
+| Swing | Elizabeth Earley | Understudy/Swing |
+| Swing | Eric Giancola | Understudy/Swing |
+| Swing; Nick Bottom | Matt Wall | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chef Trio; Ensemble; Tom Snout; Nigel Bottom | Brian Ogilvie | Replacement Performer |
+| Ensemble | Tracee Beazer | Replacement Performer |
+| Ensemble | Catherine Brunell | Replacement Performer |
+| Ensemble | Leah Hofmann | Replacement Performer |
+| Ensemble; Bea | Tari Kelly | Replacement Performer |
+| Ensemble; Portia | Hayley Podschun | Replacement Performer |
+| Ensemble; Will Power Backup Boy | Kevin Worley | Replacement Performer |
+| Ensemble; Will Power Backup Boy | Max Clayton | Replacement Performer |
+| Nick Bottom | David Hibbard | Replacement Performer |
+| Nigel Bottom | Eric Giancola | Replacement Performer |
+| Nostradamus | Andre Ward | Replacement Performer |
+| Peter Quince | Stacey Todd Holt | Replacement Performer |
+| Portia | Beth Johnson Nicely | Replacement Performer |
+| Shakespeare | Aleksandr Ivan Pevec | Replacement Performer |
+| Swing | Callie Carter | Replacement Performer |
+| Swing | Matt Allen | Replacement Performer |
+| Will Power Backup Boy; Ensemble; Peter Quince | Brendon Stimson | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Bruce Coughlin, Phil Reno |
+| Assistant Conductor | Antony Geralis |
+| Associate Conductor | Mat Eisenstein |
+| Conductor | Phil Reno |
+| Orchestrations | Larry Hochman |
+| Vocal Arrangements | Phil Reno |
 | music arranger | Glen Kelly |
 | music director and vocal arranger | Phil Reno |
 | orchestrations | Larry Hochman |
@@ -1060,6 +1691,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | John MacInnis |
+| Associate Director | Steve Bebout |
+| Choreographer | Casey Nicholaw |
+| Director | Casey Nicholaw |
 | director and choreographer | Casey Nicholaw |
 | producer (executive producer and artistic director, the 5th avenue theatre) | David Armstrong |
 | producer (managing director, the 5th avenue theatre) | Bernadine Griffin |
@@ -1069,6 +1704,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amanda Bujak |
+| Assistant Lighting Designer | Timothy Reed |
+| Assistant Scenic Designer | Frank McCullough, Jeffrey Hinchee, Jerome Martin, Lauren Alvarez |
+| Associate Costume Designer | Lindsay McWilliams, Tricia Barsamian |
+| Associate Lighting Designer | Aaron Spivey, Travis McHale |
+| Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Designer | Justin Stasiw |
+| Costume Design | Gregg Barnes |
+| Hair Design | Josh Marquette |
+| Lighting Design | Jeff Croiter |
+| Makeup Design | Milagros Medina Cerdeira |
+| Scenic Design | Scott Pask |
+| Sound Design | Peter Hylenski |
 | costume designer | Gregg Barnes |
 | lighting design | Jeff Croiter |
 | scenic designer | Scott Pask |
@@ -1079,6 +1727,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Reeve Pierson |
+| Associate Company Manager | Reeve Pierson |
+| Associate General Manager | Nathan Gehan |
+| Associate Producer | Lucas McMahon |
+| Casting | Bethany Knox, Telsey + Company |
+| Company Manager | Doug Gaeta, J Anthony Magner |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Joe Perrotta, Michelle Farabaugh |
+| Producer | Barbara Freitag, Broadway Global Ventures, CMC, Dan Markley, DeSimone/Winkler, Harris Karma Productions, JAM Theatricals, Jerry &amp; Ronald Frankel, Jujamcyn Theaters, Kevin McCollum, Kyodo Tokyo, Inc, LAMS Productions, Inc., Mastro/Goodman, Morris Berchard, Robert Greenblatt, Timothy Laczynski, Wendy Federman |
 | associate producer | Lucas McMahon |
 | casting | Bethany Knox |
 | general manager | Bespoke Theatricals |
@@ -1091,16 +1749,48 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Patrick Wetzel, Peyton Taylor Becker |
+| Production Stage Manager | Charles Underhill |
+| Props Supervisor | Peter Sarafin |
+| Stage Manager | Mary Kathryn Flynt |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Michael Kuennen |
+| Cello | Kate Spingarn |
+| Drums | Perry Cavari, Ray Marchica |
+| French Horn | Kyle Hoyt |
+| Guitars | Larry Saltzman, Nate Brown |
+| Keyboards | Antony Geralis, Mat Eisenstein |
+| Percussion | Sean Ritenauer |
+| Reeds | Frank Santagata, Greg Thymius, Steve Lyon |
+| Trombone/Bass Trombone | Mike Davis |
+| Trumpet/Flugelhorn | Craig Johnson, Jeremy Miloszewicz |
+| Violin | Erin Benim, Rachel Handman Robison |
+| Violin (Concertmaster) | Rick Dolan |
+| Violin/Viola | Orlando Wells, Yuko Naito-Gotay |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Matt Wall |
+| Book | John O'Farrell, Karey Kirkpatrick |
+| Conceived by | Karey Kirkpatrick, Wayne Kirkpatrick |
+| Dance Captain | Eric Giancola |
+| Developed in association with | The 5th Avenue Theatre |
+| General Management | Bespoke Theatricals |
+| Lyrics | Karey Kirkpatrick, Wayne Kirkpatrick |
+| Music | Karey Kirkpatrick, Wayne Kirkpatrick |
+| Music Coordinator | John Miller |
+| Music Copying | Emily Grishman, Emily Grishman Music Preparation, Katharine Edmonds |
+| Music Direction | Phil Reno |
+| Musical Arrangements | Glen Kelly |
+| Technical Supervisor | Juniper Street Productions |
 | book | John O'Farrell |
 | book, music, and lyrics | Karey Kirkpatrick |
 | music and lyrics | Wayne Kirkpatrick |
@@ -1159,13 +1849,9 @@ The troupe is rehearsing Omelette: The Musical ("It's Eggs!"). Shylock is their 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

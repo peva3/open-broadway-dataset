@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-04-27"
-  closing: null
+  closing: "1936-06-01"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "New Amsterdam Theatre"
       city: "New York"
       start: "1936-04-27"
-      end: null
+      end: "1936-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -415,10 +415,126 @@ people:
       start: null
       end: null
       note: null
+    - character: "Brisaille; Cadet of Gascoyne"
+      performer: "Milo Boulton"
+      person_id: "80032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cuigy; Cadet of Gascoyne"
+      performer: "Richard Edward Bowler"
+      person_id: "92687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellerose; Cadet of Gascoyne"
+      performer: "Marcel Dill"
+      person_id: "72076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D'Artagnan; Cadet of Gascoyne"
+      performer: "Bernard Fabrizi"
+      person_id: "9592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lignière"
+      performer: "William Sauter"
+      person_id: "111455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jodelet; Poet"
+      performer: "John Van Zanten"
+      person_id: "58726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soubrette; Intellectual/Precieuses"
+      performer: "Laura Barrett"
+      person_id: "64852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Man"
+      performer: "Murray Darcy"
+      person_id: "83030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Citizen; Cadet of Gascoyne"
+      performer: "William Grier"
+      person_id: "110711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guardsman; Cadet of Gascoyne"
+      performer: "Edward Everett Hale"
+      person_id: "27853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Comedienne; Intellectual/Precieuses"
+      performer: "Albon Lewis"
+      person_id: "2344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Page"
+      performer: "Edwin Ross Jr."
+      person_id: "28573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man; Poet"
+      performer: "Franklin Salisbury"
+      person_id: "36197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Pickpocket; Poet"
+      performer: "Harvey Sayers"
+      person_id: "44593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Busybody; Poet"
+      performer: "Mortimer H Weldon"
+      person_id: "81911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Comedienne; Intellectual/Precieuses"
+      performer: "Laura Eliza Windsor"
+      person_id: "64898"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "design"
+      role: "Scenic Design"
+      name: "Claude Bragdon"
+      person_id: "18754"
   producers: []
   crew:
     - role: "stage manager"
@@ -427,87 +543,31 @@ people:
     - role: "assistant stage manager"
       name: "Robert C Schnitzer"
       person_id: "93837"
+    - role: "Stage Manager"
+      name: "Edwin Cushman"
+      person_id: "28462"
+    - role: "Assistant Stage Manager"
+      name: "Robert C Schnitzer"
+      person_id: "93837"
+    - role: "Assistant Stage Manager"
+      name: "Harvey Sayers"
+      person_id: "44593"
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2007-10-14"
-  last_week: "2008-01-06"
-  weeks: 13
-  total_gross: 8098290
-  total_attendance: 93392
-  total_performances: 56
-  average_ticket: 86.71
-  average_capacity_pct: 90.2
-  best_week: "2007-12-16"
-  best_week_gross: 945061
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2007-10-14"
-      gross: 344031
-      attendance: 3731
-      capacity_pct: 92.33
-      performances: 0
-    - week: "2007-10-21"
-      gross: 667608
-      attendance: 9108
-      capacity_pct: 84.52
-      performances: 0
-    - week: "2007-10-28"
-      gross: 664607
-      attendance: 8737
-      capacity_pct: 81.08
-      performances: 0
-    - week: "2007-11-04"
-      gross: 663399
-      attendance: 9528
-      capacity_pct: 88.42
-      performances: 6
-    - week: "2007-11-11"
-      gross: 518554
-      attendance: 5672
-      capacity_pct: 84.22
-      performances: 5
-    - week: "2007-11-18"
-      gross: 0
-      attendance: 0
-      capacity_pct: 0.0
-      performances: 0
-    - week: "2007-11-25"
-      gross: 0
-      attendance: 0
-      capacity_pct: 0.0
-      performances: 0
-    - week: "2007-12-02"
-      gross: 629223
-      attendance: 6528
-      capacity_pct: 96.93
-      performances: 5
-    - week: "2007-12-09"
-      gross: 906119
-      attendance: 9855
-      capacity_pct: 91.45
-      performances: 8
-    - week: "2007-12-16"
-      gross: 945061
-      attendance: 10242
-      capacity_pct: 95.04
-      performances: 8
-    - week: "2007-12-23"
-      gross: 944747
-      attendance: 10160
-      capacity_pct: 94.28
-      performances: 8
-    - week: "2007-12-30"
-      gross: 909415
-      attendance: 9439
-      capacity_pct: 87.59
-      performances: 8
-    - week: "2008-01-06"
-      gross: 905526
-      attendance: 10392
-      capacity_pct: 96.44
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Cyrano de Bergerac (play)"
   url: "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29"
@@ -524,11 +584,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -545,9 +606,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Cyrano de Bergerac
@@ -566,12 +624,13 @@ The play has been translated and performed many times, and it is responsible for
 | --- | --- |
 | Opened | 1936-04-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-06-01 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | New Amsterdam Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -581,26 +640,38 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Busybody; Poet | Mortimer H Weldon |
 | A Capuchin | George Thorp |
 | A Cavalier | Herbert Vigran |
 | A Citizen | William Grier |
+| A Citizen; Cadet of Gascoyne | William Grier |
 | A Comedienne | Albon Lewis |
+| A Comedienne; Intellectual/Precieuses | Albon Lewis |
 | A Flower Girl | Clare Mason |
 | A Guardsman | Edward Everett Hale |
+| A Guardsman; Cadet of Gascoyne | Edward Everett Hale |
 | A Man | Franklin Salisbury |
+| A Man; Poet | Franklin Salisbury |
 | A Marquis | Arthur Gilmour |
 | A Musketeer | Boris Ulmar |
 | A Nun | Eliza Connolly |
 | A Page | Edwin Ross |
+| A Page | Edwin Ross Jr. |
 | A Page | Michel Wardell |
 | A Pickpocket | Harvey Sayers |
+| A Pickpocket; Poet | Harvey Sayers |
 | A Porter | James Malaidy |
 | A Soubrette | Laura Barrett |
+| A Soubrette; Intellectual/Precieuses | Laura Barrett |
 | A Spanish Officer | Howard Galt |
 | An Orange Girl | Sela Krebs |
+| Another Comedienne; Intellectual/Precieuses | Laura Eliza Windsor |
 | Another Man | Murray D'Arcy |
+| Another Man | Murray Darcy |
 | Another Marquis | Paul Tripp |
+| Bellerose; Cadet of Gascoyne | Marcel Dill |
 | Bertrandou | Walter Plinge |
+| Brisaille; Cadet of Gascoyne | Milo Boulton |
 | Cadet of Gascoyne | Truman Quevli |
 | Cadet of Gascoyne | Marcel Dill |
 | Cadet of Gascoyne | Milo Boulton |
@@ -609,7 +680,9 @@ No pre-Broadway engagement recorded.
 | Christian De Neuvillette | Wilton Graff |
 | Citizen's Son | Peter Johnston |
 | Cuigy | Richard Edward Bowler |
+| Cuigy; Cadet of Gascoyne | Richard Edward Bowler |
 | Cyrano de Bergerac | Walter Hampden |
+| D'Artagnan; Cadet of Gascoyne | Bernard Fabrizi |
 | Ensemble | Franklin Webb |
 | Ensemble | Geoffrey Lind |
 | Ensemble | Herbert Treitel |
@@ -622,9 +695,11 @@ No pre-Broadway engagement recorded.
 | Intellectual/Precieuses | Laura Eliza Windsor |
 | Intellectual/Precieuses | Mildred Starkweather |
 | Jodelet | John Van Zanten |
+| Jodelet; Poet | John Van Zanten |
 | Le Bret | Ernest Rowan |
 | Le Comte de Guiche | Robert Hudson |
 | Le Vicomte de Valvert | Robert C Schnitzer |
+| Lignière | William Sauter |
 | Lise | Constance Pelissier |
 | Montfleury | Gerald O'Neill |
 | Mother Marguerite | Joanna Dorman |
@@ -643,6 +718,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -653,18 +732,23 @@ No direction and choreography credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Claude Bragdon |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Richard Highley |
 | business manager | Richard Highley |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Harvey Sayers, Robert C Schnitzer |
+| Stage Manager | Edwin Cushman |
 | assistant stage manager | Robert C Schnitzer |
 | stage manager | Edwin Cushman |
 
@@ -676,24 +760,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| English Version in Verse | Brian Hooker |
+| Writer | Edmond Rostand |
 | playwright | Edmond Rostand |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 13 |
-| First report | 2007-10-14 |
-| Last report | 2008-01-06 |
-| Total gross | $8,098,290 |
-| Paid attendance | 93,392 |
-| Reported performances | 56 |
-| Average ticket | $86.71 |
-| Average capacity | 90.2% |
-| Best week | 2007-12-16 · $945,061 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -709,18 +782,17 @@ Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

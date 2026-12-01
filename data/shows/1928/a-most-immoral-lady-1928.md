@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-26"
-  closing: null
+  closing: "1929-04-13"
 counts:
   previews: null
   performances: 160
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1928-11-26"
-      end: null
+      end: "1929-04-13"
       note: null
   pre_broadway:
     flagged: false
@@ -128,23 +128,68 @@ people:
       start: null
       end: null
       note: null
+    - character: "Laura Sargent"
+      performer: "Alice Brady"
+      person_id: "3166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ted Badger"
+      person_id: "pbp-tedbadger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pedro"
+      performer: "Erik Rhodes"
+      person_id: "31349"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Townsend Martin"
+      person_id: "106037"
+    - department: "direction"
+      role: "Director"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
     - department: "design"
       role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
   crew:
     - role: "stage manager"
       name: "Harry Barfoot"
       person_id: "43745"
     - role: "assistant stage manager"
+      name: "Kirk Ames"
+      person_id: "63920"
+    - role: "Stage Manager"
+      name: "Harry Barfoot"
+      person_id: "43745"
+    - role: "Assistant Stage Manager"
       name: "Kirk Ames"
       person_id: "63920"
   orchestra: []
@@ -181,7 +226,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,7 +250,7 @@ sources:
 
 # A Most Immoral Lady
 
-*Original play · opened 26 November 1928 at the Cort Theatre (Broadway), New York*
+*Original play · opened 26 November 1928 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -218,12 +262,13 @@ A Most Immoral Lady is a 1929 American sound (All-Talking) drama film directed b
 | --- | --- |
 | Opened | 1928-11-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-04-13 |
 | Performances | 160 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -240,12 +285,15 @@ No pre-Broadway engagement recorded.
 | Joan Porter | Blythe Daly |
 | John Williams | Robert Strange |
 | Laura Sargent | Alice Brady |
+| Laura Sargent | Alice Brady |
 | Maitre d'Hotel | Lawrence Adams |
 | Nancy | Helen Brooks |
 | Natalie Davis | Pauline Denton |
 | Ned | Kirk Ames |
+| Pedro | Erik Rhodes |
 | Pedro | Ernest R Sharpe |
 | Tony Williams | Guido Nadzo |
+| Unnamed role | Ted Badger |
 | Violinist | Michael Hoffman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -254,24 +302,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Dwight Deere Wiman, Townsend Martin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Dayton Stoddart |
+| General Manager | Forrest C Haring |
+| Press Representative | John Peter Toohey |
+| Producer | Dwight Deere Wiman, William A Brady |
 | company manager | Dayton Stoddart |
 | general manager | Forrest Haring |
 | press representative | John Peter Toohey |
@@ -281,6 +340,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kirk Ames |
+| Stage Manager | Harry Barfoot |
 | assistant stage manager | Kirk Ames |
 | stage manager | Harry Barfoot |
 
@@ -292,6 +353,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Townsend Martin |
 | playwright | Townsend Martin |
 
 ## Box Office
@@ -317,7 +379,6 @@ Laura soon learns that Tony has seen through Joan's façade and is planning to d
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

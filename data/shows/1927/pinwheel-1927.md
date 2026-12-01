@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-02-07"
-  closing: null
+  closing: "1927-02-28"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Neighborhood Playhouse"
       city: "New York"
       start: "1927-02-07"
-      end: null
+      end: "1927-02-28"
       note: null
   pre_broadway:
     flagged: false
@@ -107,12 +107,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Bookkeeper"
+      performer: "Albert J Carroll"
+      person_id: "2123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Voice; Worker"
+      performer: "Theodore Hecht"
+      person_id: "104145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sugar Daddy"
+      performer: "Otto Hulett"
+      person_id: "86355"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Alice Lewisohn"
+      person_id: "3354"
+    - department: "direction"
+      role: "Director"
       name: "Alice Lewisohn"
       person_id: "3354"
   producers: []
@@ -152,7 +177,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -182,12 +206,13 @@ sources:
 | --- | --- |
 | Opened | 1927-02-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-02-28 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Neighborhood Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -201,8 +226,11 @@ No pre-Broadway engagement recorded.
 | 2nd Mrs. | Mary George |
 | Manager | George Bratt |
 | Radio Voice | Theodore Hecht |
+| Radio Voice; Worker | Theodore Hecht |
+| Sugar Daddy | Otto Hulett |
 | Sugar Daddy | Otto Hulicius |
 | The Bookkeeper | Albert Carroll |
+| The Bookkeeper | Albert J Carroll |
 | The Fast Woman | Lily Lubell |
 | The Fast Woman's Companion | George Heller |
 | The Guy | Marc Loebell |
@@ -215,6 +243,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,6 +255,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alice Lewisohn |
 | director | Alice Lewisohn |
 
 ## Design
@@ -245,6 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Francis Edwards Faragoh |
 | playwright | Francis Edwards Faragoh |
 
 ## Box Office
@@ -265,7 +299,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

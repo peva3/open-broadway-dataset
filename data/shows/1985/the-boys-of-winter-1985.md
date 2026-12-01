@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-11-05"
   opening: "1985-12-01"
   closing: "1985-12-08"
 counts:
-  previews: null
+  previews: 31
   performances: 9
   intermissions: 0
 runtime_minutes: null
@@ -142,7 +142,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Ho"
+      performer: "Alvin Lum"
+      person_id: "4103"
+      covers: null
+      start: null
+      end: null
+    - character: "Flem; Prick"
+      performer: "Rob Morrow"
+      person_id: "93616"
+      covers: null
+      start: null
+      end: null
+    - character: "Doc; L. B."
+      performer: "Wendell Pierce"
+      person_id: "109677"
+      covers: null
+      start: null
+      end: null
+    - character: "Bonney; Sarge"
+      performer: "Nestor Serrano"
+      person_id: "84431"
+      covers: null
+      start: null
+      end: null
+    - character: "Monsoon"
+      performer: "Grant Show"
+      person_id: "41825"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -152,6 +182,10 @@ people:
       person_id: "7920"
     - department: "direction"
       role: "director"
+      name: "Michael Lindsay Hogg"
+      person_id: "78903"
+    - department: "direction"
+      role: "Director"
       name: "Michael Lindsay Hogg"
       person_id: "78903"
     - department: "design"
@@ -170,6 +204,22 @@ people:
       role: "lighting designer"
       name: "Pat Collins"
       person_id: "86779"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
   producers:
     - role: "producer"
       name: "Bernie Sofronski"
@@ -177,11 +227,26 @@ people:
     - role: "producer (in association with)"
       name: "Elle Shushan"
       person_id: "29893"
+    - role: "Producer"
+      name: "Ivan Bloch"
+      person_id: "pbp-ivanbloch"
+    - role: "Producer"
+      name: "Alan Levin"
+      person_id: "pbp-alanlevin"
+    - role: "Producer"
+      name: "Bernie Sofronski"
+      person_id: "9797"
   crew:
     - role: "production stage manager"
       name: "Herb Vogler"
       person_id: "46505"
     - role: "stage manager"
+      name: "Jay B Jacobson"
+      person_id: "53237"
+    - role: "Production Stage Manager"
+      name: "Herb Vogler"
+      person_id: "46505"
+    - role: "Stage Manager"
       name: "Jay B Jacobson"
       person_id: "53237"
   orchestra: []
@@ -240,11 +305,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -272,7 +334,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1985-12-01 |
-| Previewed from | — |
+| Previewed from | 1985-11-05 |
+| Previews | 31 |
 | Closed | 1985-12-08 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -309,7 +372,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bonney; Sarge | Nestor Serrano | Understudy/Swing |
+| Doc; L. B. | Wendell Pierce | Understudy/Swing |
+| Flem; Prick | Rob Morrow | Understudy/Swing |
+| Ho | Alvin Lum | Understudy/Swing |
+| Monsoon | Grant Show | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -319,6 +392,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Lindsay Hogg |
 | director | Michael Lindsay Hogg |
 | fight director | B H Barry |
 
@@ -326,6 +400,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Lighting Design | Pat Collins |
+| Scenic Design | David Mitchell |
+| Sound Design | Jan Nebozenko |
 | lighting designer | Pat Collins |
 | scenic designer | David Mitchell |
 | sound designer | Jan Nebozenko |
@@ -335,6 +413,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Howard Feuer, Marsha Kleinman |
+| General Manager | Kingwill &amp; Goossen, Inc. |
+| General Press Representative | The Jacksina Company, Inc. |
+| Producer | Alan Levin, Bernie Sofronski, Ivan Bloch |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Marsha Kleinman |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -346,6 +429,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Herb Vogler |
+| Stage Manager | Jay B Jacobson |
 | production stage manager | Herb Vogler |
 | stage manager | Jay B Jacobson |
 
@@ -357,6 +442,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Movement | Lynne Taylor Corbett |
+| Fight Captain | Wendell Pierce |
+| Fight Direction | BH Barry |
+| Photographer | Martha Swope, Nelson Bakerman, Stephan Lupino |
+| Produced in association with | Elle Shushan |
+| Pyrotechnics | Bill McDonough, Neil Schatz |
+| Special Effects | Carrie F Robbins |
+| Writer | John Pielmeier |
 | associate to mr. bloch | Mary Fisher |
 | associate to the production | Deborah D Mathews |
 | fight captain | Wendell Pierce |
@@ -395,15 +488,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

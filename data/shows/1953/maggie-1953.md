@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1953-02-18"
+      end: "1953-02-21"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "National Theatre"
-        city: "Washington"
-        start: "1953-02-18"
-        end: "1953-02-21"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -282,7 +282,76 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Singer"
+      performer: "John Ford"
+      person_id: "90518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter; Professor Dubois; Singer"
+      performer: "Henry Hamilton"
+      person_id: "46168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter; Singer; Williams"
+      performer: "Gene Hollmann"
+      person_id: "37961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Wylie in ballet"
+      performer: "Alicia Krug"
+      person_id: "3531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "James McCracken"
+      person_id: "51887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter; Singer"
+      performer: "Oran Osburn"
+      person_id: "86105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Shand in ballet"
+      performer: "Marc Platt"
+      person_id: "72040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert St Clair"
+      person_id: "94833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor; Singer"
+      performer: "Paul Ukena"
+      person_id: "88055"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Maggie Wylie"
+      performer: "Anita Ellis"
+      person_id: "5106"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -290,13 +359,54 @@ people:
       role: "composer"
       name: "William Roy"
       person_id: "111422"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice Levine"
+      person_id: "77183"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director"
       name: "Michael Gordon"
       person_id: "78712"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - department: "direction"
+      role: "Uncredited Director"
+      name: "John Fearnley"
+      person_id: "57436"
+    - department: "direction"
+      role: "Choreographer"
+      name: "June Graham"
+      person_id: "61429"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers:
+    - role: "Producer"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "Producer"
+      name: "Franklin Gilbert"
+      person_id: "pbp-franklingilbert"
   crew:
     - role: "stage manager"
+      name: "James Hammerstein"
+      person_id: "51616"
+    - role: "Stage Manager"
       name: "James Hammerstein"
       person_id: "51616"
   orchestra: []
@@ -330,21 +440,16 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -357,7 +462,7 @@ sources:
 
 # Maggie
 
-*Original musical · opened 18 February 1953 at the National Theatre, Washington*
+*Original musical · opened 18 February 1953 at the National Theatre, New York*
 
 ## Run
 
@@ -365,20 +470,17 @@ sources:
 | --- | --- |
 | Opened | 1953-02-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-02-21 |
 | Performances | 5 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | National Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| National Theatre | Washington | 1953-02-18 | 1953-02-21 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -386,6 +488,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | --- | --- |
 | Alick Wylie | Bramwell Fletcher |
 | Conductor | Paul Ukena |
+| Conductor; Singer | Paul Ukena |
 | Dancer | Sura Gesben |
 | Dancer | Bob St Clair |
 | Dancer | Alan Howard |
@@ -396,26 +499,34 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Keith Willis |
 | Dancer | Nata Lee |
 | Dancer | Patty Karkalits |
+| Dancer | Robert St Clair |
 | Dancer | Adele Aron |
 | Dancer | Ruby Ann Saber |
 | David Wylie | Frank Maxwell |
 | James Wylie | James Broderick |
 | John Shand | Keith Andes |
+| John Shand in ballet | Marc Platt |
 | John Shand in ballet | "ii" Marc Platt |
 | Madame Marstonne | Odette Myrtil |
 | Maggie Wylie | Betty Paul |
 | Maggie Wylie | Anita Ellis |
 | Maggie Wylie [in ballet] | Alicia Krug |
+| Maggie Wylie in ballet | Alicia Krug |
 | Mrs. MacLaughlin | Jenny Lou Law |
 | Porter | Henry Hamilton |
+| Porter; Professor Dubois; Singer | Henry Hamilton |
+| Porter; Singer | Oran Osburn |
+| Porter; Singer; Williams | Gene Hollmann |
 | Singer | Gene Hollmann |
 | Singer | Gloria Van Dorpe |
 | Singer | James E McCracken |
+| Singer | James McCracken |
 | Singer | Jan Scott |
 | Singer | Joanne Spiller |
 | Singer | John Ford |
 | Singer | Marion Lauer |
 | Singer | Oran Osburn |
+| Singer | John Ford |
 | Singer | Robert Busch |
 | Sybil Tenterdon | Celia Lipton |
 | Sybil Tenterdon in ballet | Kathryn Lee |
@@ -425,32 +536,50 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Maggie Wylie | Anita Ellis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Don Walker |
+| Musical Director | Maurice Levine |
 | composer | William Roy |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | June Graham |
+| Staging | Michael Gordon |
+| Uncredited Director | John Fearnley |
 | director | Michael Gordon |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Franklin Gilbert, John Fearnley |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James Hammerstein |
 | stage manager | James Hammerstein |
 
 ## Orchestra
@@ -461,6 +590,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Hugh Thomas |
+| Dance Arrangements | Dean Fuller |
+| Lyrics | William Roy |
+| Music | William Roy |
+| Production Associate | Harry Zevin |
 | production associate | Harry Zevin |
 | settings/costumes | Raoul Pène+Du+Bois |
 | source material (based on play) | James Matthew Barrie |
@@ -484,17 +618,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

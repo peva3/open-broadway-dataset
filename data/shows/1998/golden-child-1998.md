@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-03-23"
   opening: "1998-04-02"
   closing: "1998-05-31"
 counts:
-  previews: null
+  previews: 11
   performances: 69
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,82 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Andrew Kwong; Eng Tieng-Bin"
+      performer: "Randall Duk Kim"
+      person_id: "91289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Kwong; Eng Eling"
+      performer: "Ming Na Wen"
+      person_id: "80254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eng Ahn; Ma"
+      performer: "Julyana Soelistyo"
+      person_id: "61370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost; Servant"
+      performer: "Julienne Hanzelka Kim"
+      person_id: "61265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost; Servant"
+      performer: "Lisa Li"
+      person_id: "68016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost; Servant"
+      performer: "James Saito"
+      person_id: "52123"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Reverend Anthony Baines"
+      performer: "Jonathan Bustle"
+      person_id: "59108"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Kwong; Eng Ahn; Eng Eling; Ma"
+      performer: "Julienne Hanzelka Kim"
+      person_id: "61265"
+      covers: null
+      start: null
+      end: null
+    - character: "Eng Luan; Eng Siu-Yong"
+      performer: "Lisa Li"
+      person_id: "68016"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew Kwong; Eng Tieng-Bin"
+      performer: "James Saito"
+      person_id: "52123"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Lucia Hwong"
+      person_id: "69760"
+    - department: "music"
+      role: "Incidental Music"
       name: "Lucia Hwong"
       person_id: "69760"
     - department: "direction"
@@ -116,6 +186,30 @@ people:
       role: "assistant director"
       name: "Tim Vasen"
       person_id: "105006"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Tim Vasen"
+      person_id: "105006"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J Steven White"
+      person_id: "49773"
+    - department: "direction"
+      role: "South Coast Repertory Casting Director"
+      name: "Joanne DeNaut"
+      person_id: "pbp-joannedenaut"
+    - department: "direction"
+      role: "South Coast Repertory Artistic Director"
+      name: "Martin Benson"
+      person_id: "pbp-martinbenson"
+    - department: "direction"
+      role: "South Coast Repertory Producing Artistic Director"
+      name: "David Emmes"
+      person_id: "pbp-davidemmes"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -136,6 +230,46 @@ people:
       role: "scenic designer"
       name: "Tony Straiges"
       person_id: "105972"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Judy Chin"
+      person_id: "60770"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Judy Chin"
+      person_id: "60770"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Michael Creason"
+      person_id: "78555"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Karen Lim"
+      person_id: "pbp-karenlim"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Stephanie Kim"
+      person_id: "pbp-stephaniekim"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ted Sullivan"
+      person_id: "103288"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -146,11 +280,38 @@ people:
     - role: "producer"
       name: "Talia Shire"
       person_id: "102958"
+    - role: "Producer"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
+    - role: "Producer"
+      name: "Dori Berinstein"
+      person_id: "pbp-doriberinstein"
+    - role: "Producer"
+      name: "John Kao"
+      person_id: "pbp-johnkao"
+    - role: "Producer"
+      name: "Talia Shire"
+      person_id: "102958"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Original Producer"
+      name: "The Joseph Papp Public Theater / New York Shakespeare Festival"
+      person_id: "pbp-thejosephpapppublictheaternewyorkshakespearefestival"
+    - role: "Associate Producer"
+      name: "Singapore Repertory Theatre"
+      person_id: "pbp-singaporerepertorytheatre"
   crew:
     - role: "production stage manager"
       name: "Allison Sommers"
       person_id: "3884"
     - role: "stage manager"
+      name: "Brendan Smith"
+      person_id: "12744"
+    - role: "Production Stage Manager"
+      name: "Allison Sommers"
+      person_id: "3884"
+    - role: "Stage Manager"
       name: "Brendan Smith"
       person_id: "12744"
   orchestra: []
@@ -278,11 +439,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -320,7 +478,8 @@ Golden Child is a play by American playwright David Henry Hwang. Produced off-Br
 | Field | Value |
 | --- | --- |
 | Opened | 1998-04-02 |
-| Previewed from | — |
+| Previewed from | 1998-03-23 |
+| Previews | 11 |
 | Closed | 1998-05-31 |
 | Performances | 69 |
 | Intermissions | 0 |
@@ -336,6 +495,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Andrew Kwong; Eng Tieng-Bin | Randall Duk Kim |
+| Elizabeth Kwong; Eng Eling | Ming Na Wen |
+| Eng Ahn; Ma | Julyana Soelistyo |
 | Eng Eling | Ming Na Wen |
 | Eng Luan | Kim Miyori |
 | Eng Siu-Yong | Tsai Chin |
@@ -343,6 +505,9 @@ No pre-Broadway engagement recorded.
 | Ghost | James Saito |
 | Ghost | Julienne Hanzelka Kim |
 | Ghost | Lisa Li |
+| Ghost; Servant | James Saito |
+| Ghost; Servant | Julienne Hanzelka Kim |
+| Ghost; Servant | Lisa Li |
 | Ma | Julyana Soelistyo |
 | Reverend Anthony Baines | John Horton |
 | Reverend Anthony Baines | Jonathan Bustle |
@@ -351,18 +516,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew Kwong; Eng Tieng-Bin | James Saito | Understudy/Swing |
+| Elizabeth Kwong; Eng Ahn; Eng Eling; Ma | Julienne Hanzelka Kim | Understudy/Swing |
+| Eng Luan; Eng Siu-Yong | Lisa Li | Understudy/Swing |
+| Reverend Anthony Baines | Jonathan Bustle | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lucia Hwong |
 | composer (incidental music) | Lucia Hwong |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Tim Vasen |
+| Director | James Lapine |
+| Fight Director | J Steven White |
+| South Coast Repertory Artistic Director | Martin Benson |
+| South Coast Repertory Casting Director | Joanne DeNaut |
+| South Coast Repertory Producing Artistic Director | David Emmes |
 | assistant director | Tim Vasen |
 | director | James Lapine |
 
@@ -370,6 +551,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Karen Lim, Stephanie Kim |
+| Assistant Lighting Design | Ted Sullivan |
+| Associate Sound Design | Michael Creason |
+| Costume Design | Martin Pakledinaz |
+| Hair and Wig Design | Judy Chin |
+| Lighting Design | David Lander |
+| Make-Up Design | Judy Chin |
+| Scenic Design | Tony Straiges |
+| Sound Design | Dan Moses Schreier |
 | costume designer | Martin Pakledinaz |
 | lighting designer | "iii" David Lander |
 | make-up designer | Judy Chin |
@@ -380,6 +570,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Singapore Repertory Theatre |
+| Casting | Jay Binder |
+| Company Manager | Heather Hamilton, Mitchell Weiss |
+| General Manager | Kathryn Frawley |
+| Marketing | The Nancy Richards Group |
+| NYSF Casting | Heidi Griffiths, Jordan Thaler |
+| Original Producer | The Joseph Papp Public Theater / New York Shakespeare Festival |
+| Press Representative | Don Summa, Jim Byk, Richard Kornberg &amp; Associates, Rick Miramontez |
+| Producer | Benjamin Mordecai, Dori Berinstein, John Kao, Talia Shire, The John F. Kennedy Center for the Performing Arts |
 | advertising | Inc. Serino Coyne |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Jay Binder |
@@ -395,6 +595,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Allison Sommers |
+| Stage Manager | Brendan Smith |
 | production stage manager | Allison Sommers |
 | stage manager | Brendan Smith |
 
@@ -406,6 +608,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Peter Cabuay |
+| Fight Captain | Julyana Soelistyo |
+| Movement Consultant | Jamie H. J. Guan |
+| Produced in Association with | American Conservatory Theatre, South Coast Repertory, The Joseph Papp Public Theater / New York Shakespeare Festival |
+| Technical Supervisor | Unitech II, Corp |
+| Voice and Speech | Deborah Hecht |
+| Writer | David Henry Hwang |
 | playwright | David Henry Hwang |
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -452,13 +661,9 @@ Back in the present, Andrew is afraid he'll fail as a father and husband like Ti
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

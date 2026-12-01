@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-04-03"
   opening: "1979-04-05"
   closing: "1979-04-22"
 counts:
-  previews: null
+  previews: 7
   performances: 20
   intermissions: 0
 runtime_minutes: null
@@ -65,12 +65,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Grace"
+      performer: "Barbara Lester"
+      person_id: "8291"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank; Teddy"
+      performer: "William Myers"
+      person_id: "111219"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Director"
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
@@ -89,8 +105,29 @@ people:
       role: "lighting designer"
       name: "Marilyn Rennagel"
       person_id: "73870"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
   producers:
     - role: "producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Associate Producer"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Associate Producer"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Producer"
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
@@ -100,6 +137,12 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
   orchestra: []
   replacements: []
 box_office:
@@ -131,11 +174,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -170,7 +210,8 @@ The play was voted as one of the 100 most significant plays of the 20th century 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-04-05 |
-| Previewed from | — |
+| Previewed from | 1979-04-03 |
+| Previews | 7 |
 | Closed | 1979-04-22 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -196,7 +237,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frank; Teddy | William Myers | Understudy/Swing |
+| Grace | Barbara Lester | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -206,12 +254,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Marilyn Rennagel |
+| Scenic Design | John Lee Beatty |
 | costume designer | Jane Greenwood |
 | lighting designer | Marilyn Rennagel |
 | poster designer | Gilbert Lesser |
@@ -221,6 +273,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Ben Rosenberg, Warren Crane |
+| Company Manager | Martin Cohen |
+| General Manager | Ben Rosenberg |
+| General Press Representative | Milly Schoenbaum, Solters &amp; Roskin, Inc. |
+| Press Representative | David LeShay, Rima Corben |
+| Producer | Morton Gottlieb |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Martin Cohen |
 | general manager | Ben Rosenberg |
@@ -232,6 +291,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | John Handy |
 | production stage manager | Warren Crane |
 | stage manager | John Handy |
 
@@ -243,6 +304,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Poster Design | Gilbert Lesser |
+| Writer | Brian Friel |
 | playwright | Brian Friel |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -266,15 +330,13 @@ The monologues tell the story of Hardy, including an incident in a Welsh village
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

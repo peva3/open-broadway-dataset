@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-10-07"
   opening: "1977-10-13"
   closing: "1977-10-22"
 counts:
-  previews: null
+  previews: 7
   performances: 12
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1977-10-13"
       end: "1977-10-22"
@@ -79,12 +79,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Photographer"
+      performer: "Richard Humphrey"
+      person_id: "92837"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie Caroline David; Siri von-Essen-Strindberg"
+      performer: "Katherine McGrath"
+      person_id: "62337"
+      covers: null
+      start: null
+      end: null
+    - character: "August Strindberg; Viggo Schiwe"
+      performer: "Bill Moor"
+      person_id: "11217"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Kahn"
+      person_id: "78828"
+    - department: "direction"
+      role: "Director"
       name: "Michael Kahn"
       person_id: "78828"
     - department: "design"
@@ -107,6 +129,26 @@ people:
       role: "hair and wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lawrence S King"
+      person_id: "65379"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up"
+      name: "Il Makiage"
+      person_id: "pbp-ilmakiage"
   producers:
     - role: "producer"
       name: "Irwin Meyer"
@@ -117,6 +159,21 @@ people:
     - role: "producer (in association with)"
       name: "William Donnell"
       person_id: "110508"
+    - role: "Producer"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Producer"
+      name: "Irwin Meyer"
+      person_id: "48836"
+    - role: "Producer"
+      name: "Stephen R. Friedman"
+      person_id: "pbp-stephenrfriedman"
+    - role: "Associate Producer"
+      name: "Sally Sears"
+      person_id: "97982"
+    - role: "Associate Producer"
+      name: "Marilyn Strauss"
+      person_id: "73883"
   crew:
     - role: "stage manager"
       name: "Richard Humphrey"
@@ -124,6 +181,12 @@ people:
     - role: "production stage manager"
       name: "Suzanne Egan"
       person_id: "102331"
+    - role: "Production Stage Manager"
+      name: "Suzanne Egan"
+      person_id: "102331"
+    - role: "Stage Manager"
+      name: "Richard Humphrey"
+      person_id: "92837"
   orchestra: []
   replacements: []
 box_office:
@@ -155,12 +218,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -179,19 +239,20 @@ sources:
 
 # The Night of the Tribades
 
-*Original play · opened 13 October 1977 at the Hayes Theatre, New York*
+*Original play · opened 13 October 1977 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1977-10-13 |
-| Previewed from | — |
+| Previewed from | 1977-10-07 |
+| Previews | 7 |
 | Closed | 1977-10-22 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -214,7 +275,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| August Strindberg; Viggo Schiwe | Bill Moor | Understudy/Swing |
+| Marie Caroline David; Siri von-Essen-Strindberg | Katherine McGrath | Understudy/Swing |
+| Photographer | Richard Humphrey | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -224,12 +293,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Kahn |
 | director | Michael Kahn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | John McLain |
+| Make-Up | Il Makiage |
+| Scenic Design | Lawrence S King |
 | costume designer | Jane Greenwood |
 | hair and wig designer | Paul Huntley |
 | lighting designer | John McLain |
@@ -240,6 +315,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Marilyn Strauss, Sally Sears |
+| Company Manager | David Lawlor |
+| General Manager | David Lawlor, Helen L Nickerson |
+| General Press Representative | Shirley Herz |
+| Press | Louise Weiner Ment |
+| Producer | Burry Fredrik, Irwin Meyer, Stephen R. Friedman |
 | associate producer | Marilyn Strauss |
 | company manager | David Lawlor |
 | general manager | Helen L Nickerson |
@@ -252,6 +333,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Suzanne Egan |
+| Stage Manager | Richard Humphrey |
 | production stage manager | Suzanne Egan |
 | stage manager | Richard Humphrey |
 
@@ -263,6 +346,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Initial US Production Presented | McCarter Theatre |
+| Photographer | Clifford Moore |
+| Poster Design | Dennis Luczak |
+| Produced in Association with | William Donnell |
+| Production Supervisor | Frank C Prince |
+| Translator | Ross Shideler |
+| Vocal Coach | Tim Monich |
+| Writer | Per Olov Enquist |
 | playwright | Per Olov Enquist |
 | production photographer | Clifford Moore |
 | production supervisor | Frank C Prince |
@@ -287,8 +378,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -296,7 +385,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

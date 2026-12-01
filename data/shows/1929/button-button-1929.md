@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-23"
-  closing: null
+  closing: "1929-10-31"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1929-10-23"
-      end: null
+      end: "1929-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -108,10 +108,27 @@ people:
       role: "director"
       name: "H C Potter"
       person_id: "42541"
+    - department: "direction"
+      role: "Director"
+      name: "Maurice Clark"
+      person_id: "77119"
+    - department: "direction"
+      role: "Director"
+      name: "H C Potter"
+      person_id: "42541"
   producers:
     - role: "producer"
       name: "Herman Shumlin"
       person_id: "46845"
+    - role: "Associated Producer"
+      name: "H C Potter"
+      person_id: "42541"
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - role: "Associated Producer"
+      name: "George Haight"
+      person_id: "38855"
   crew: []
   orchestra: []
   replacements: []
@@ -148,7 +165,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +194,13 @@ sources:
 | --- | --- |
 | Opened | 1929-10-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-10-31 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +227,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +239,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | H C Potter, Maurice Clark |
 | director | H C Potter |
 
 ## Design
@@ -228,6 +250,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | George Haight, H C Potter |
+| Producer | Herman Shumlin |
 | producer | Herman Shumlin |
 
 ## Stage Crew
@@ -242,6 +266,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maurice Clark |
 | playwright | Maurice Clark |
 
 ## Box Office
@@ -262,7 +287,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

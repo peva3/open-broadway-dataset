@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-10-30"
   opening: "2006-11-29"
   closing: "2007-07-01"
 counts:
@@ -170,7 +170,154 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Percussion; Robert"
+      performer: "Raul Esparza"
+      person_id: "91447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanne; Orchestra Bells, Percussion"
+      performer: "Barbara Walsh"
+      person_id: "8411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry; Trumpet, Trombone"
+      performer: "Keith Buterbaugh"
+      person_id: "62964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter; Piano/Keyboards, Double Bass"
+      performer: "Matt Castle"
+      person_id: "76559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul; Trumpet, Drums"
+      performer: "Robert Cunningham"
+      person_id: "93941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keyboard, Violin, Alto Sax; Marta"
+      performer: "Angel Desai"
+      person_id: "4927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flute, Alto Sax; Kathy"
+      performer: "Kelly Jeanne Grant"
+      person_id: "63089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flute, Alto Sax, Piccolo; Sarah"
+      performer: "Kristin Huffman"
+      person_id: "64155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piano/Keyboards, Orchestra Bells; Susan"
+      performer: "Amy Justman"
+      person_id: "4384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy; French Horn, Trumpet, Flute"
+      performer: "Heather Laws"
+      person_id: "44869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Pfitsch"
+      person_id: "52718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny; Violin, Guitar, Double Bass"
+      performer: "Leenya Rideout"
+      person_id: "65778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cello, Alto Sax, Tenor Sax; David"
+      performer: "Fred Rose"
+      person_id: "36619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarinet, Drums; Larry"
+      performer: "Bruce Sabath"
+      person_id: "13242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "April; Oboe, Tuba, Alto Sax"
+      performer: "Elizabeth Stanley"
+      person_id: "29758"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Robert"
+      performer: "Fred Rose"
+      person_id: "36619"
+      covers: null
+      start: null
+      end: null
+    - character: "Flute, Alto Sax, Tenor Sax, Orchestra Bells, Percussion; Joanne; Sarah"
+      performer: "Renee Bang Allen"
+      person_id: "92174"
+      covers: null
+      start: null
+      end: null
+    - character: "Cello, Drums, Double Bass, Guitar; David; Paul"
+      performer: "Brandon J Ellis"
+      person_id: "12655"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry; Larry; Paul; Trumpet, Trombone, Clarinet, Drums, Alto Sax, Tenor Sax"
+      performer: "David Michael Garry"
+      person_id: "22063"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter; Piano/Keyboards, Double Bass"
+      performer: "Jason Ostrowski"
+      person_id: "53168"
+      covers: null
+      start: null
+      end: null
+    - character: "Amy; Flute, Violin; Jenny; Susan"
+      performer: "Jessica Tyler Wright"
+      person_id: "pbp-jessicatylerwright"
+      covers: null
+      start: null
+      end: null
+    - character: "Alto Sax, Flute, Oboe, Tuba, Trumpet; April; Kathy; Marta"
+      performer: "Katrina Yaukey"
+      person_id: "62791"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -186,6 +333,18 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Resident Music Supervisor"
+      name: "Lynne Shankel"
+      person_id: "70517"
     - department: "direction"
       role: "associate director"
       name: "Adam John Hunter"
@@ -194,6 +353,18 @@ people:
       role: "choreographer (musical staging)"
       name: "John Doyle"
       person_id: "57301"
+    - department: "direction"
+      role: "Director"
+      name: "John Doyle"
+      person_id: "57301"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "John Doyle"
+      person_id: "57301"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Adam John Hunter"
+      person_id: "794"
     - department: "design"
       role: "sound designer"
       name: "Andrew Keister"
@@ -242,10 +413,85 @@ people:
       role: "lighting designer"
       name: "Thomas C Hase"
       person_id: "104378"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas C Hase"
+      person_id: "104378"
+    - department: "design"
+      role: "Sound Design"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Mary Hamrick"
+      person_id: "75835"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sidney Shannon"
+      person_id: "100167"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Bradley Clements"
+      person_id: "12609"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Michael Bogden"
+      person_id: "78478"
   producers:
     - role: "producer"
       name: "Thomas Viertel"
       person_id: "104792"
+    - role: "Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "Howard Panter"
+      person_id: "47502"
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Darren Bagert"
+      person_id: "pbp-darrenbagert"
+    - role: "Original Producer"
+      name: "Cincinnati Playhouse in the Park"
+      person_id: "pbp-cincinnatiplayhouseinthepark"
   crew:
     - role: "assistant stage manager"
       name: "Claudia Lynch"
@@ -259,8 +505,31 @@ people:
     - role: "stage manager"
       name: "Newton Cole"
       person_id: "84499"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Gary Mickelson"
+      person_id: "37743"
+    - role: "Stage Manager"
+      name: "Newton Cole"
+      person_id: "84499"
+    - role: "Assistant Stage Manager"
+      name: "Claudia Lynch"
+      person_id: "18849"
+    - role: "Production Manager"
+      name: "Hillary Blanken"
+      person_id: "47063"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jane Pfitsch"
+      person_id: "52718"
+      character: "Amy; Jenny; Susan"
+    - role: "Replacement Performer"
+      name: "Bradley Dean"
+      person_id: "12611"
+      character: "Robert"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-11-05"
@@ -504,11 +773,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -546,7 +813,8 @@ Company is a musical with music and lyrics by Stephen Sondheim and book by Georg
 | Field | Value |
 | --- | --- |
 | Opened | 2006-11-29 |
-| Previewed from | — |
+| Previewed from | 2006-10-30 |
+| Previews | unknown |
 | Closed | 2007-07-01 |
 | Performances | 246 |
 | Intermissions | 1 |
@@ -564,35 +832,68 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Amy | Heather Laws |
 | Amy | Jessica Wright |
+| Amy; French Horn, Trumpet, Flute | Heather Laws |
 | April | Elizabeth Stanley |
 | April | Katrina Yaukey |
+| April; Oboe, Tuba, Alto Sax | Elizabeth Stanley |
+| Cello, Alto Sax, Tenor Sax; David | Fred Rose |
+| Clarinet, Drums; Larry | Bruce Sabath |
 | David | Fred Rose |
+| Flute, Alto Sax, Piccolo; Sarah | Kristin Huffman |
+| Flute, Alto Sax; Kathy | Kelly Jeanne Grant |
 | Harry | David Michael Garry |
 | Harry | Keith Buterbaugh |
+| Harry; Trumpet, Trombone | Keith Buterbaugh |
 | Jenny | Leenya Rideout |
+| Jenny; Violin, Guitar, Double Bass | Leenya Rideout |
 | Joanne | Barbara Walsh |
 | Joanne | Renee Bang Allen |
+| Joanne; Orchestra Bells, Percussion | Barbara Walsh |
 | Kathy | Kelly Jeanne Grant |
+| Keyboard, Violin, Alto Sax; Marta | Angel Desai |
 | Larry | Bruce Sabath |
 | Marta | Angel Desai |
 | Paul | Brandon J Ellis |
 | Paul | Robert Cunningham |
+| Paul; Trumpet, Drums | Robert Cunningham |
+| Percussion; Robert | Raul Esparza |
 | Peter | Jason Ostrowski |
 | Peter | Matt Castle |
+| Peter; Piano/Keyboards, Double Bass | Matt Castle |
+| Piano/Keyboards, Orchestra Bells; Susan | Amy Justman |
 | Robert | Raul Esparza |
 | Sarah | Kristin Huffman |
 | Susan | Amy Justman |
+| Unnamed role | Jane Pfitsch |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alto Sax, Flute, Oboe, Tuba, Trumpet; April; Kathy; Marta | Katrina Yaukey | Understudy/Swing |
+| Amy; Flute, Violin; Jenny; Susan | Jessica Tyler Wright | Understudy/Swing |
+| Cello, Drums, Double Bass, Guitar; David; Paul | Brandon J Ellis | Understudy/Swing |
+| Flute, Alto Sax, Tenor Sax, Orchestra Bells, Percussion; Joanne; Sarah | Renee Bang Allen | Understudy/Swing |
+| Harry; Larry; Paul; Trumpet, Trombone, Clarinet, Drums, Alto Sax, Tenor Sax | David Michael Garry | Understudy/Swing |
+| Peter; Piano/Keyboards, Double Bass | Jason Ostrowski | Understudy/Swing |
+| Robert | Fred Rose | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amy; Jenny; Susan | Jane Pfitsch | Replacement Performer |
+| Robert | Bradley Dean | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Mary Mitchell Campbell |
+| Orchestrations | Mary Mitchell Campbell |
+| Resident Music Supervisor | Lynne Shankel |
 | composer | Stephen Sondheim |
 | musical supervisor | Mary Mitchell Campbell |
 | resident music supervisor | Lynne Shankel |
@@ -601,6 +902,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Adam John Hunter |
+| Director | John Doyle |
+| Musical Staging | John Doyle |
 | associate director | Adam John Hunter |
 | choreographer (musical staging) | John Doyle |
 
@@ -608,6 +912,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Bradley Clements |
+| Assistant Scenic Designer | Josh Zangen |
+| Assistant Sound Designer | Michael Bogden |
+| Associate Costume Designer | Sidney Shannon |
+| Associate Lighting Designer | Paul Miller |
+| Associate Scenic Designer | Mary Hamrick |
+| Costume Design | Ann Hould Ward |
+| Hair and Wig Design | David H Lawrence |
+| Lighting Design | Thomas C Hase |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | David Gallo |
+| Sound Design | Andrew Keister |
 | assistant lighting designer | Bradley Clements |
 | assistant scenic designer | Josh Zangen |
 | assistant sound designer | Michael Bogden |
@@ -625,6 +941,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Jason Pelusio |
+| Casting | Telsey + Company |
+| Company Manager | Sammy Ledbetter |
+| General Manager | Jo Porter, Richard Frankel Productions |
+| General Press Representative | Barlow Hartman |
+| Original Producer | Cincinnati Playhouse in the Park |
+| Press Representative | John Barlow, Leslie Papa, Michael Hartman |
+| Producer | ATG Entertainment, Darren Bagert, Howard Panter, Marc Routh, Richard Frankel, Steven Baruch, Tom Viertel, TulchinBartner Productions |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Jason Pelusio |
 | casting | Inc. Bernard Telsey Casting |
@@ -637,6 +962,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Claudia Lynch |
+| Production Manager | Hillary Blanken, Juniper Street Productions |
+| Production Stage Manager | Gary Mickelson |
+| Stage Manager | Newton Cole |
 | assistant stage manager | Claudia Lynch |
 | production manager | Juniper Street Productions |
 | production stage manager | Gary Mickelson |
@@ -650,6 +979,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George Furth |
+| Dance Captain | Newton Cole |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Copying | Kaye Houston Music |
+| Production Photographer | Paul Kolnik |
+| Synthesizer Programming | Randy Cohen |
 | bookwriter | George Furth |
 | production photographer | Paul Kolnik |
 | synthesizer programmer | Randy Cohen |
@@ -694,13 +1030,10 @@ In the early 1990s, Furth and Sondheim revised the libretto, cutting and alterin
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

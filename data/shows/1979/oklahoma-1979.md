@@ -10,24 +10,24 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-12-06"
   opening: "1979-12-13"
   closing: "1980-08-24"
 counts:
-  previews: null
+  previews: 9
   performances: 293
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Palace Theatre"
+      city: "New York"
+      start: "1979-12-13"
+      end: "1980-08-24"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Kennedy Center [Opera House]"
-        city: "Washington"
-        start: "1979-12-13"
-        end: "1980-08-24"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -297,7 +297,286 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Joel Higgins"
+      person_id: "56584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Bigelow"
+      person_id: "102033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Catherine Cox"
+      person_id: "15349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Carnes; Singing Ensemble"
+      performer: "Philip Rash"
+      person_id: "89822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Brummel"
+      person_id: "21567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurey's Friend; Singing Ensemble"
+      performer: "Sydney Anderson"
+      person_id: "102509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; Dancing Ensemble"
+      performer: "Brian Bullard"
+      person_id: "12810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; Dancing Ensemble"
+      performer: "Phillip Candler"
+      person_id: "89902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Slim"
+      performer: "Stephen Crain"
+      person_id: "101232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Dream Child"
+      performer: "Judy Epstein"
+      person_id: "60777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Dream Curley"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Laurey's Friend"
+      performer: "Tonda Hannum"
+      person_id: "105782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Dream Laurey"
+      performer: "Louise Hickey"
+      person_id: "69479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cord Elam; Singing Ensemble"
+      performer: "Nick Jolley"
+      person_id: "84674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Laurey's Friend"
+      performer: "Kristina Koebel"
+      person_id: "64174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Laurey's Friend"
+      performer: "Leslie Morris"
+      person_id: "66736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; Singing Ensemble"
+      performer: "Joel T Myers"
+      person_id: "56622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; Dancing Ensemble"
+      performer: "Michael Page"
+      person_id: "79043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ike Skidmore; Singing Ensemble"
+      performer: "Robert Ray"
+      person_id: "94708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; One of Jud's Postcards"
+      performer: "Patti Ross"
+      person_id: "87365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; Dancing Ensemble"
+      performer: "Kevin Ryan"
+      person_id: "63710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Dream Jud"
+      performer: "Anthony Santiago"
+      person_id: "6258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; One of Jud's Postcards"
+      performer: "Ilene Strickler"
+      person_id: "48135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; Dancing Ensemble"
+      performer: "Robert Sullivan"
+      person_id: "94859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertie Cummings; Laurey's Friend; Singing Ensemble"
+      performer: "Martha Traverse"
+      person_id: "75174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; One of Jud's Postcards"
+      performer: "Susan Whelan"
+      person_id: "102221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "M Lynne Wieneke"
+      person_id: "70732"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ali Hakim"
+      performer: "Robertson Carricart"
+      person_id: "95109"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Will Parker"
+      performer: "Eric Aaron"
+      person_id: "31097"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Brian Bullard"
+      person_id: "12810"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Dream Jud"
+      performer: "Phillip Candler"
+      person_id: "89902"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Joel T Myers"
+      person_id: "56622"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Michael Page"
+      person_id: "79043"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kevin Ryan"
+      person_id: "63710"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Dream Curley"
+      performer: "Robert Sullivan"
+      person_id: "94859"
+      covers: null
+      start: null
+      end: null
+    - character: "Ado Annie Carnes"
+      performer: "Sydney Anderson"
+      person_id: "102509"
+      covers: null
+      start: null
+      end: null
+    - character: "Curly"
+      performer: "Stephen Crain"
+      person_id: "101232"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Eller"
+      performer: "Lorraine Foreman"
+      person_id: "68726"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew Carnes"
+      performer: "Nick Jolley"
+      person_id: "84674"
+      covers: null
+      start: null
+      end: null
+    - character: "Jud Fry"
+      performer: "John Kildahl"
+      person_id: "57884"
+      covers: null
+      start: null
+      end: null
+    - character: "Dream Laurey"
+      performer: "Leslie Morris"
+      person_id: "66736"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurey"
+      performer: "M Lynne Wieneke"
+      person_id: "70732"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -315,6 +594,14 @@ people:
       person_id: "93093"
     - department: "music"
       role: "assistant conductor"
+      name: "Robert Stanley"
+      person_id: "94835"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Assistant Conductor"
       name: "Robert Stanley"
       person_id: "94835"
     - department: "direction"
@@ -337,6 +624,18 @@ people:
       role: "director"
       name: "William Hammerstein"
       person_id: "110796"
+    - department: "direction"
+      role: "Director"
+      name: "William Hammerstein"
+      person_id: "110796"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "Miss De Mille's choreography recreated"
+      name: "Gemze de Lappe"
+      person_id: "37882"
     - department: "design"
       role: "hair designer"
       name: "Alan D'Angerio"
@@ -353,11 +652,41 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael J Hotopp"
+      person_id: "78792"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul dePass"
+      person_id: "pbp-pauldepass"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Hargate"
+      person_id: "11143"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Hair Design"
+      name: "Alan D'Angerio"
+      person_id: "1795"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Barbara Kelly"
+      person_id: "8274"
   producers:
     - role: "producer (in association with)"
       name: "Donald C Carter"
       person_id: "24191"
     - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
+    - role: "Producer"
       name: "James M Nederlander"
       person_id: "51839"
   crew:
@@ -370,8 +699,33 @@ people:
     - role: "assistant stage manager"
       name: "Philip Rash"
       person_id: "89822"
+    - role: "Production Stage Manager"
+      name: "Bob D Bernard"
+      person_id: "11969"
+    - role: "Stage Manager"
+      name: "Elise Warner"
+      person_id: "29447"
+    - role: "Assistant Stage Manager"
+      name: "Philip Rash"
+      person_id: "89822"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Martha Traverse"
+      person_id: "75174"
+      character: "Ado Annie Carnes; Gertie Cummings"
+    - role: "Replacement Performer"
+      name: "Robertson Carricart"
+      person_id: "95109"
+      character: "Cord Elam"
+    - role: "Replacement Performer"
+      name: "Paul Cavin"
+      person_id: "pbp-paulcavin"
+      character: "Dancing Ensemble; Dream Jud"
+    - role: "Replacement Performer"
+      name: "Catherine Campbell"
+      person_id: "15331"
+      character: "Laurey's Friend; Singing Ensemble"
 box_office:
   source: null
   first_week: null
@@ -431,18 +785,12 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -463,7 +811,7 @@ sources:
 
 # Oklahoma!
 
-*Revival musical · opened 13 December 1979 at the Kennedy Center [Opera House], Washington*
+*Revival musical · opened 13 December 1979 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -476,21 +824,18 @@ This musical, building on the innovations of the earlier Show Boat, epitomized t
 | Field | Value |
 | --- | --- |
 | Opened | 1979-12-13 |
-| Previewed from | — |
+| Previewed from | 1979-12-06 |
+| Previews | 9 |
 | Closed | 1980-08-24 |
 | Performances | 293 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Kennedy Center [Opera House] | Washington | 1979-12-13 | 1980-08-24 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -499,8 +844,16 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ado Annie Carnes | Christine Ebersole |
 | Ali Hakim | Bruce Adler |
 | Ali Hakim | Robertson Carricart |
+| Andrew Carnes; Singing Ensemble | Philip Rash |
 | Aunt Eller | Mary Wickes |
 | Cord Elam | Judy Epstein |
+| Cord Elam; Singing Ensemble | Nick Jolley |
+| Cowboy; Dancing Ensemble | Brian Bullard |
+| Cowboy; Dancing Ensemble | Kevin Ryan |
+| Cowboy; Dancing Ensemble | Michael Page |
+| Cowboy; Dancing Ensemble | Phillip Candler |
+| Cowboy; Dancing Ensemble | Robert Sullivan |
+| Cowboy; Singing Ensemble | Joel T Myers |
 | Curly | Laurence Guittard |
 | Curly (in the Ballet) | "ii" David Evans |
 | Dancer | Susan Whelan |
@@ -514,12 +867,25 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancing Ensemble | Eric Aaron |
 | Dancing Ensemble | Kristina Koebel |
 | Dancing Ensemble | Patti Ross |
+| Dancing Ensemble; Dream Child | Judy Epstein |
+| Dancing Ensemble; Dream Curley | David Evans |
+| Dancing Ensemble; Dream Jud | Anthony Santiago |
+| Dancing Ensemble; Dream Laurey | Louise Hickey |
+| Dancing Ensemble; Laurey's Friend | Tonda Hannum |
+| Dancing Ensemble; Laurey's Friend | Kristina Koebel |
+| Dancing Ensemble; Laurey's Friend | Leslie Morris |
+| Dancing Ensemble; One of Jud's Postcards | Susan Whelan |
+| Dancing Ensemble; One of Jud's Postcards | Ilene Strickler |
+| Dancing Ensemble; One of Jud's Postcards | Patti Ross |
+| Gertie Cummings; Laurey's Friend; Singing Ensemble | Martha Traverse |
+| Ike Skidmore; Singing Ensemble | Robert Ray |
 | Jud (in the Ballet) | Anthony Santiago |
 | Jud Fry | Martin Vidnovic |
 | Laurey | Christine Andreas |
 | Laurey's Friend | Tonda Hannum |
 | Laurey's Friend | Leslie Morris |
 | Laurey's Friend | Martha Traverse |
+| Laurey's Friend; Singing Ensemble | Sydney Anderson |
 | Singer | Stephen Crain |
 | Singer | Joel T Myers |
 | Singer | M Lynne Wieneke |
@@ -529,22 +895,55 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singing Ensemble | Jessica Molaskey |
 | Singing Ensemble | John Kildahl |
 | Singing Ensemble | Lorraine Foreman |
+| Singing Ensemble | M Lynne Wieneke |
 | Singing Ensemble | Nick Jolley |
 | Singing Ensemble | Philip Rash |
+| Singing Ensemble; Slim | Stephen Crain |
 | Swing Dancer | Gina Martin |
 | Swing Dancer | Jerry Ziaja |
+| Unnamed role | Susan Bigelow |
+| Unnamed role | Catherine Cox |
+| Unnamed role | David Brummel |
+| Unnamed role | Joel Higgins |
 | Will Parker | Harry Groener |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ado Annie Carnes | Sydney Anderson | Understudy/Swing |
+| Ali Hakim | Robertson Carricart | Understudy/Swing |
+| Andrew Carnes | Nick Jolley | Understudy/Swing |
+| Aunt Eller | Lorraine Foreman | Understudy/Swing |
+| Curly | Stephen Crain | Understudy/Swing |
+| Dream Laurey | Leslie Morris | Understudy/Swing |
+| Jud Fry | John Kildahl | Understudy/Swing |
+| Laurey | M Lynne Wieneke | Understudy/Swing |
+| Swing | Brian Bullard | Understudy/Swing |
+| Swing | Joel T Myers | Understudy/Swing |
+| Swing | Kevin Ryan | Understudy/Swing |
+| Swing | Michael Page | Understudy/Swing |
+| Swing; Dream Curley | Robert Sullivan | Understudy/Swing |
+| Swing; Dream Jud | Phillip Candler | Understudy/Swing |
+| Swing; Will Parker | Eric Aaron | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ado Annie Carnes; Gertie Cummings | Martha Traverse | Replacement Performer |
+| Cord Elam | Robertson Carricart | Replacement Performer |
+| Dancing Ensemble; Dream Jud | Paul Cavin | Replacement Performer |
+| Laurey's Friend; Singing Ensemble | Catherine Campbell | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Robert Stanley |
+| Musical Director | Jay Blackton |
 | assistant conductor | Robert Stanley |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
@@ -554,6 +953,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Director | William Hammerstein |
+| Miss De Mille's choreography recreated | Gemze de Lappe |
 | choreographer | Agnes De Mille |
 | choreographer (recreation) | Gemze De+Lappe |
 | choreographer (rope choreography) | Montie Montana |
@@ -564,6 +966,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Hargate |
+| Hair Design | Alan D'Angerio |
+| Lighting Design | Thomas R Skelton |
+| Make-Up Design | Barbara Kelly |
+| Scenic Design | Michael J Hotopp, Paul dePass |
 | costume designer | Bill Hargate |
 | hair designer | Alan D'Angerio |
 | lighting designer | Thomas Skelton |
@@ -573,6 +980,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate General Manager | Charlotte W Wilcox |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | James Awe |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Fred Nathan |
+| Producer | James M Nederlander, Zev Buffman |
 | advertising | Ash  LeDonne |
 | associate general manager | Charlotte W Wilcox |
 | casting | Barry Moss |
@@ -586,6 +1000,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Philip Rash |
+| Production Stage Manager | Bob D Bernard |
+| Stage Manager | Elise Warner |
 | assistant stage manager | Philip Rash |
 | production stage manager | Bob D Bernard |
 | stage manager | Elise Warner |
@@ -598,6 +1015,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Green Grow The Lilacs" by | Lynn Riggs |
+| Book | Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Orchestra Personnel Supervisor | Earl Shendell |
+| Photographer | Jason Respini, Martha Swope |
+| Produced In Association With | Donald C Carter |
+| Rehearsal Pianist | Mark Goodman, Scott Oakley |
+| Rope Sequences | Montie Montana |
+| Tap Sequences | Miriam Nelson |
 | production photographer | Martha Swope |
 | rehearsal pianist | Scott Oakley |
 | source material (based on play) | Lynn Riggs |
@@ -633,16 +1060,12 @@ At the social, during a square dance ("The Farmer and the Cowman"), the rivalry 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

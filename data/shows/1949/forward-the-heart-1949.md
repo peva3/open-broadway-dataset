@@ -66,14 +66,29 @@ people:
       role: "director (staging)"
       name: "Peter Fry"
       person_id: "89161"
+    - department: "direction"
+      role: "Staging"
+      name: "Peter Frye"
+      person_id: "pbp-peterfrye"
     - department: "design"
       role: "lighting designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Lighting Design"
       name: "Perry Watkins"
       person_id: "88952"
   producers:
     - role: "producer"
       name: "Inc. Theatre Enterprises"
       person_id: "103981"
+    - role: "Producer"
+      name: "Leon J. Bronesky"
+      person_id: "pbp-leonjbronesky"
   crew: []
   orchestra: []
   replacements: []
@@ -139,6 +154,7 @@ sources:
 | --- | --- |
 | Opened | 1949-01-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-02-12 |
 | Performances | 19 |
 | Intermissions | 0 |
@@ -165,6 +181,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -173,18 +193,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Peter Frye |
 | director (staging) | Peter Fry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Perry Watkins |
+| Scenic Design | Perry Watkins |
 | lighting designer | Perry Watkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Leon J. Bronesky |
 | producer | Inc. Theatre Enterprises |
 
 ## Stage Crew
@@ -199,6 +223,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bernard Reives |
 | playwright | Bernard Reives |
 
 ## Box Office

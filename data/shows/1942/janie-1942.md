@@ -177,6 +177,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Hugh Thomas"
+      person_id: "47742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gertrude Beach"
+      person_id: "40169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Barton"
+      person_id: "8127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tina"
+      performer: "Artie Belle McGinty"
+      person_id: "7417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Thompson"
+      person_id: "pbp-billthompson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alfred Alderdice"
+      person_id: "2858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lionel Wilson"
+      person_id: "67941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donald Murphy"
+      person_id: "24338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Grant Mills"
+      person_id: "41815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Loomis; Joe Jerome"
+      performer: "D Nick Raymond"
+      person_id: "20361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Foley"
+      person_id: "87606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Everett"
+      person_id: "78643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Melba Rae"
+      person_id: "78063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Baxter"
+      person_id: "35209"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,12 +283,27 @@ people:
       role: "musical director"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "direction"
+      role: "Director"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
+    - role: "Producer"
       name: "Brock Pemberton"
       person_id: "13045"
   crew:
@@ -200,8 +313,22 @@ people:
     - role: "stage manager"
       name: "Paul Foley"
       person_id: "87606"
+    - role: "Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
+    - role: "Assistant Stage Manager"
+      name: "J Franklin Jones"
+      person_id: "49432"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ann Hermann"
+      person_id: "5295"
+      character: "Elsbeth Colburn"
+    - role: "Replacement Performer"
+      name: "Phyllis De Bus"
+      person_id: "90030"
+      character: "Elsbeth Colburn"
 box_office:
   source: null
   first_week: null
@@ -263,6 +390,7 @@ sources:
 | --- | --- |
 | Opened | 1942-09-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-01-16 |
 | Performances | 642 |
 | Intermissions | 0 |
@@ -283,6 +411,7 @@ No pre-Broadway engagement recorded.
 | Bernadine Dodd | Betty Breckenridge |
 | Carl Loomis | D Nick Raymond |
 | Carl Loomis | J Franklin Jones |
+| Carl Loomis; Joe Jerome | D Nick Raymond |
 | Charles Colburn | Maurice Manson |
 | Dick Lawrence | Herbert Evers |
 | Elsbeth Colburn | Clare Foley |
@@ -297,8 +426,21 @@ No pre-Broadway engagement recorded.
 | Rodney | John Marriott |
 | Scooper Nolan | Frank Amy |
 | Thelma Lawrence | Linda Watkins |
+| Tina | Artie Belle McGinty |
 | Tina | Artiebell McGinty |
 | Uncle Poodgie | W O McWatters |
+| Unnamed role | Donald Murphy |
+| Unnamed role | Alfred Alderdice |
+| Unnamed role | Frank Baxter |
+| Unnamed role | Gertrude Beach |
+| Unnamed role | Grant Mills |
+| Unnamed role | Hugh Thomas |
+| Unnamed role | Lionel Wilson |
+| Unnamed role | Melba Rae |
+| Unnamed role | Michael Everett |
+| Unnamed role | Barbara Barton |
+| Unnamed role | Paul Foley |
+| Unnamed role | Bill Thompson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -306,26 +448,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elsbeth Colburn | Ann Hermann | Replacement Performer |
+| Elsbeth Colburn | Phyllis De Bus | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Alexander Haas |
 | musical director | Alexander Haas |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Antoinette Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clarence Taylor |
+| General Manager | Thomas Kilpatrick |
+| Press Representative | Bill Doll, Lewis Harmon |
+| Producer | Brock Pemberton |
 | company manager | Clarence Taylor |
 | general manager | Thomas Kilpatrick |
 | press representative | Lewis Harmon |
@@ -335,6 +492,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | J Franklin Jones |
+| Stage Manager | Paul Foley |
 | assistant stage manager | J Franklin Jones |
 | stage manager | Paul Foley |
 
@@ -346,6 +505,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics for the Song "Janie" | Josephine Bentham |
+| Music for the Song "Janie" | D Nick Raymond |
+| Writer | Herschel Williams, Josephine Bentham |
 | playwright | Herschel Williams |
 | theatre owner / operator | Gilbert Miller |
 

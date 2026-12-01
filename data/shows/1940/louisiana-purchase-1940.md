@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1940-05-28"
       end: "1941-06-14"
@@ -464,6 +464,139 @@ people:
       start: null
       end: null
       note: null
+    - character: "Abner"
+      performer: "Nicodemus"
+      person_id: "pbp-nicodemus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louisiana Belle; Secretary"
+      performer: "Georgia Carroll"
+      person_id: "39698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Althea Elder"
+      person_id: "4046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Buccaneer; Sam Liebowitz"
+      performer: "John Eliot"
+      person_id: "57380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Grace Gillern"
+      person_id: "41519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Dorothy Hall"
+      person_id: "25125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Harold Haskins"
+      person_id: "43305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "George Hunter"
+      person_id: "38918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Dorothy Jeffers"
+      person_id: "25171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Nancy Knott"
+      person_id: "83517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "James Leland"
+      person_id: "51801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Martins"
+      performer: "Hugh Martin"
+      person_id: "47705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Virginia Morris"
+      person_id: "107975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Buccaneer"
+      performer: "James Phillips"
+      person_id: "52028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Nicolai Popov"
+      person_id: "84756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Richard Reed"
+      person_id: "93077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Martins"
+      performer: "Phyllis Rogers"
+      person_id: "90103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Aleen Stewart"
+      person_id: "2410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Helen Vincent"
+      person_id: "45670"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -472,6 +605,18 @@ people:
       role: "composer"
       name: "Irving Berlin"
       person_id: "48723"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Emmett Dolan"
+      person_id: "94059"
+    - department: "music"
+      role: "Orchestrator"
+      name: "N. Lang Van Cleve"
+      person_id: "pbp-nlangvancleve"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "N. Lang Van Cleve"
+      person_id: "pbp-nlangvancleve"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Carl Randall"
@@ -484,14 +629,37 @@ people:
       role: "choreographer (ballet choreography)"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Carl Randall"
+      person_id: "14360"
+    - department: "direction"
+      role: "General Stage Director"
+      name: "Sam Ledner"
+      person_id: "98134"
     - department: "design"
       role: "costume designer"
       name: "\"ii\" Tom Lee"
       person_id: "105481"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Lee"
+      person_id: "105480"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tom Lee"
+      person_id: "105480"
   producers:
     - role: "producer"
       name: "B G DeSylva"
       person_id: "7917"
+    - role: "Producer"
+      name: "Buddy DeSylva"
+      person_id: "13416"
   crew:
     - role: "assistant stage manager"
       name: "Ned Coupland"
@@ -499,8 +667,18 @@ people:
     - role: "stage manager"
       name: "Paul Porter"
       person_id: "87919"
+    - role: "Stage Manager"
+      name: "Paul Porter"
+      person_id: "87919"
+    - role: "Assistant Stage Manager"
+      name: "Ned Coupland"
+      person_id: "84036"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Marion Rosamond"
+      person_id: "74187"
+      character: "Secretary"
 box_office:
   source: null
   first_week: null
@@ -558,7 +736,7 @@ sources:
 
 # Louisiana Purchase
 
-*Original musical · opened 28 May 1940 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 28 May 1940 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -571,11 +749,12 @@ The show opened at the Shubert Brothers' Imperial Theatre, New York City on May 
 | --- | --- |
 | Opened | 1940-05-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-06-14 |
 | Performances | 444 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -587,8 +766,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Buccaneer | Don Cortez |
+| A Buccaneer | James Phillips |
 | A Buccaneer | John Panter |
+| A Buccaneer; Sam Liebowitz | John Eliot |
 | Abner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Abner | Nicodemus |
 | Alphonse | Charles La+Torre |
 | Beatrice | Carol Bruce |
 | Buccaneer | James Phillips |
@@ -598,12 +780,17 @@ No pre-Broadway engagement recorded.
 | Dancing Boy | Clark Eggleston |
 | Dancing Boy | Douglas Dean |
 | Dancing Boy | Dwight Godwin |
+| Dancing Boy | George Hunter |
+| Dancing Boy | Harold Haskins |
 | Dancing Boy | Harvey Mack |
 | Dancing Boy | Henry Lahee |
 | Dancing Boy | Hubert Bland |
 | Dancing Boy | Jack McClendon |
+| Dancing Boy | James Leland |
 | Dancing Boy | Kenneth Whelan |
 | Dancing Boy | Ned Coupland |
+| Dancing Boy | Nicolai Popov |
+| Dancing Boy | Richard Reed |
 | Dancing Ensemble | Virginia Morris |
 | Dancing Ensemble | Aleen Stewart |
 | Dancing Ensemble | Dorothy Hall |
@@ -618,14 +805,22 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Nicolai Popov |
 | Dancing Ensemble | Richard Reed |
 | Dancing Girl | Betty Luster |
+| Dancing Girl | Virginia Morris |
 | Dancing Girl | Zynaid Spencer |
+| Dancing Girl | Aleen Stewart |
 | Dancing Girl | Doris York |
 | Dancing Girl | Dorothy Barrett |
+| Dancing Girl | Dorothy Hall |
+| Dancing Girl | Dorothy Jeffers |
+| Dancing Girl | Althea Elder |
+| Dancing Girl | Grace Gillern |
+| Dancing Girl | Helen Vincent |
 | Dancing Girl | Anitra Upton |
 | Dancing Girl | Jean Scott |
 | Dancing Girl | Leona Olsen |
 | Dancing Girl | Mary Ganley |
 | Dancing Girl | Mary Hartwig |
+| Dancing Girl | Nancy Knott |
 | Dancing Girl | Petra Gray |
 | Dancing Girl | Rosemary Sankey |
 | Davis D. Davis, Jr. | Ray Mayer |
@@ -638,6 +833,7 @@ No pre-Broadway engagement recorded.
 | Louisiana Belle | Judith Ford |
 | Louisiana Belle | Marion Rosamond |
 | Louisiana Belle | Patricia Lee |
+| Louisiana Belle; Secretary | Georgia Carroll |
 | Madame Bordelaise | Irene Bordoni |
 | Marina van Linden | Vera Zorina |
 | One of The Martins | Hugh Martin |
@@ -646,7 +842,9 @@ No pre-Broadway engagement recorded.
 | Premier Danseur | Charles Laskey |
 | Secretary | Georgia Carroll |
 | Senator Oliver P. Loganberry | Victor Moore |
+| The Martins | Hugh Martin |
 | The Martins | Jo Jean Rogers |
+| The Martins | Phyllis Rogers |
 | The Martins | Ralph Blane |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -655,16 +853,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Secretary | Marion Rosamond | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | N. Lang Van Cleve |
+| Musical Director | Robert Emmett Dolan |
+| Orchestrator | N. Lang Van Cleve |
 | composer | Irving Berlin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| General Stage Director | Sam Ledner |
+| Musical Staging | Carl Randall |
+| Staging | Edgar MacGregor |
 | choreographer (ballet choreography) | George Balanchine |
 | choreographer (musical staging) | Carl Randall |
 | director | Edgar MacGregor |
@@ -673,12 +883,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tom Lee |
+| Scenic Design | Tom Lee |
 | costume designer | "ii" Tom Lee |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Charles Harris |
+| General Press Representative | Nat N Dorfman |
+| Producer | Buddy DeSylva |
 | company manager | Charles Harris |
 | general press representative | Nat Dorfman |
 | producer | B G DeSylva |
@@ -687,6 +902,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ned Coupland |
+| Stage Manager | Paul Porter |
 | assistant stage manager | Ned Coupland |
 | stage manager | Paul Porter |
 
@@ -698,6 +915,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballets | George Balanchine |
+| Based on a Story | Buddy DeSylva |
+| Book | Morrie Ryskind |
+| Dances | Carl Randall |
+| Lyrics | Irving Berlin |
+| Music | Irving Berlin |
+| Technical Advisor for Production | Albert A Ostrander |
 | assistant to tom lee | Anna Hill Johnstone |
 | source material (based on story) | B G DeSylva |
 | theatre owner / operator | Imperial Theatre Corporation |

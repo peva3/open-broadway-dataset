@@ -13,8 +13,8 @@ dates:
   opening: "2013-11-17"
   closing: "2016-01-17"
 counts:
-  previews: null
-  performances: 0
+  previews: 30
+  performances: 905
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -503,8 +503,9 @@ sources:
 | --- | --- |
 | Opened | 2013-11-17 |
 | Previewed from | — |
+| Previews | 30 |
 | Closed | 2016-01-17 |
-| Performances | unknown |
+| Performances | 905 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Walter Kerr Theatre, New York |
@@ -538,6 +539,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

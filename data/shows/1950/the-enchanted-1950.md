@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1950-01-18"
       end: "1950-02-25"
@@ -175,12 +175,24 @@ people:
       role: "composer (incidental music)"
       name: "Francis Poulenc"
       person_id: "35064"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Francis Poulenc"
+      person_id: "35064"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "direction"
       role: "choreographer"
+      name: "Jean Erdman"
+      person_id: "53538"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Choreographer"
       name: "Jean Erdman"
       person_id: "53538"
     - department: "design"
@@ -191,8 +203,17 @@ people:
     - role: "producer"
       name: "David Lowe"
       person_id: "22009"
+    - role: "Producer"
+      name: "David Lowe"
+      person_id: "22009"
+    - role: "Producer"
+      name: "Richard Davidson"
+      person_id: "pbp-richarddavidson"
   crew:
     - role: "stage manager"
+      name: "Alfred Boylen"
+      person_id: "2879"
+    - role: "Stage Manager"
       name: "Alfred Boylen"
       person_id: "2879"
   orchestra: []
@@ -254,7 +275,7 @@ sources:
 
 # The Enchanted
 
-*Original play · opened 18 January 1950 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 18 January 1950 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -266,11 +287,12 @@ The Enchanted  is a 1950 English adaptation by Maurice Valency of the play  Inte
 | --- | --- |
 | Opened | 1950-01-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-02-25 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -307,10 +329,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Francis Poulenc |
 | composer (incidental music) | Francis Poulenc |
 | musical supervisor | Albert Hague |
 
@@ -318,6 +345,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jean Erdman |
+| Staging | George S Kaufman |
 | choreographer | Jean Erdman |
 | director (staging) | George S Kaufman |
 
@@ -331,6 +360,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
+| Producer | David Lowe, Richard Davidson |
 | press representative | Harvey B Sabinson |
 | producer | David Lowe |
 
@@ -338,6 +369,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Alfred Boylen |
 | stage manager | Alfred Boylen |
 
 ## Orchestra
@@ -348,6 +380,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Maurice Valency |
+| Musical Supervision | Albert Hague |
+| Production Design | Robert Edmond Jones |
+| Writer | Jean Giraudoux |
 | playwright | Jean Giraudoux |
 | production associate | Sue Davidson |
 

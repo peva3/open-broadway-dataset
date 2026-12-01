@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-04-23"
-  closing: null
+  closing: "1931-05-01"
 counts:
   previews: null
   performances: 44
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1931-04-23"
-      end: null
+      end: "1931-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ruth Leamer"
+      performer: "Alice Brady"
+      person_id: "3166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Garrett"
+      performer: "Caroline Newcomb"
+      person_id: "14939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Latterby"
+      performer: "Joseph F Sweeney"
+      person_id: "59585"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,8 +150,15 @@ people:
       role: "director (staging)"
       name: "Harold Winston"
       person_id: "43483"
+    - department: "direction"
+      role: "Staging"
+      name: "Harold Winston"
+      person_id: "43483"
   producers:
     - role: "producer"
+      name: "James W Elliott"
+      person_id: "52256"
+    - role: "Producer"
       name: "James W Elliott"
       person_id: "52256"
   crew: []
@@ -169,7 +197,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -199,12 +226,13 @@ sources:
 | --- | --- |
 | Opened | 1931-04-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-05-01 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -223,9 +251,12 @@ No pre-Broadway engagement recorded.
 | Larry Leamer | Ben Smith |
 | Lee Burton | Percy Moore |
 | Luke Jackson | Al Rauh |
+| Mrs. Garrett | Caroline Newcomb |
 | Mrs. Garrett | Caroline Newcombe |
 | Pink Jones | Bert Swor |
+| Rev. Latterby | Joseph F Sweeney |
 | Rev. Latterby | Joseph Sweeney |
+| Ruth Leamer | Alice Brady |
 | Ruth Leamer | Alice Brady |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -233,6 +264,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -242,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harold Winston |
 | director (staging) | Harold Winston |
 
 ## Design
@@ -252,6 +288,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James W Elliott |
 | producer | James W Elliott |
 
 ## Stage Crew
@@ -266,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | DuBose Heyward |
 | playwright | DuBose Heyward |
 
 ## Box Office
@@ -286,7 +324,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

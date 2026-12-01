@@ -114,6 +114,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "E.B.; Mr. Downing; Mr. Warner"
+      performer: "Clay Clement"
+      person_id: "18894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert Warner"
+      performer: "Ted Newton"
+      person_id: "103257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florrie; Laura"
+      performer: "Thelma Schnee"
+      person_id: "104063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weber"
+      performer: "Robert F Simon"
+      person_id: "94080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Vannon; William McCready"
+      performer: "Ben Smith"
+      person_id: "9302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bingham; Lester Ballantine"
+      performer: "James Todd"
+      person_id: "52224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fraulein; Shoplifter"
+      performer: "Merle Maddern"
+      person_id: "78269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortune Teller; Janitor"
+      performer: "Harold Stone"
+      person_id: "43444"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,11 +178,22 @@ people:
       role: "director"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers:
+    - role: "Producer"
+      name: "Lee Strasberg"
+      person_id: "65741"
   crew: []
   orchestra: []
   replacements: []
@@ -192,6 +259,7 @@ sources:
 | --- | --- |
 | Opened | 1943-03-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-03-26 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -207,16 +275,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Albert Warner | Ted Newton |
 | Albert Warner | Theodore Newton |
 | Betty | Erin O'Brien Moore |
 | Bingham | James Todd |
+| Bingham; Lester Ballantine | James Todd |
+| E.B.; Mr. Downing; Mr. Warner | Clay Clement |
 | Evelyn | Peggy Allardice |
+| Florrie; Laura | Thelma Schnee |
+| Fortune Teller; Janitor | Harold Stone |
 | Fraulein | Merle Maddern |
+| Fraulein; Shoplifter | Merle Maddern |
 | Janitor | Harold J Stone |
 | Laura | Thelma Schnee |
 | Manny | Lewis Charles |
 | Mr. Downing | Clay Clement |
+| Paul Vannon; William McCready | Ben Smith |
 | The Lecturer | Elissa Landi |
+| Weber | Robert F Simon |
 | Weber | Robert Simon |
 | William McCready | Ben Smith |
 
@@ -226,6 +302,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,17 +314,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Strasberg |
 | director | Lee Strasberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Lee Strasberg |
 
 ## Stage Crew
 
@@ -258,6 +342,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Schnee |
 | playwright | Charles Schnee |
 
 ## Box Office

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-11-07"
   opening: "1996-11-19"
   closing: "1996-12-08"
 counts:
-  previews: null
+  previews: 11
   performances: 22
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1996-11-19"
       end: "1996-12-08"
@@ -45,6 +45,14 @@ people:
       role: "director"
       name: "Beth Milles"
       person_id: "10325"
+    - department: "direction"
+      role: "Director"
+      name: "Beth Milles"
+      person_id: "10325"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Deborah Heimann"
+      person_id: "pbp-deborahheimann"
     - department: "design"
       role: "costume designer"
       name: "Connie Martin"
@@ -61,6 +69,26 @@ people:
       role: "lighting designer"
       name: "Russell H Champa"
       person_id: "96954"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael McGarty"
+      person_id: "78965"
+    - department: "design"
+      role: "Costume Design"
+      name: "Connie Martin"
+      person_id: "19462"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Russell H Champa"
+      person_id: "96954"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Rob Cangemi"
+      person_id: "pbp-robcangemi"
   producers:
     - role: "producer (co-producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -68,10 +96,43 @@ people:
     - role: "producer"
       name: "Lifetime Television"
       person_id: "67181"
+    - role: "Producer"
+      name: "James B Freydberg"
+      person_id: "51173"
+    - role: "Producer"
+      name: "Jon Steingart"
+      person_id: "pbp-jonsteingart"
+    - role: "Producer"
+      name: "Gavin Polone"
+      person_id: "pbp-gavinpolone"
+    - role: "Producer"
+      name: "Georgia Frontiere"
+      person_id: "39718"
+    - role: "Producer"
+      name: "F. O. J. Productions"
+      person_id: "pbp-fojproductions"
+    - role: "Producer"
+      name: "Caralyn Fuld"
+      person_id: "pbp-caralynfuld"
+    - role: "Producer"
+      name: "Lifetime Television"
+      person_id: "67181"
+    - role: "Co-Producer"
+      name: "Pachyderm Entertainment"
+      person_id: "pbp-pachydermentertainment"
+    - role: "Co-Producer"
+      name: "On The Fly Entertainment"
+      person_id: "pbp-ontheflyentertainment"
   crew:
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Assistant Stage Manager"
+      name: "Doug MacArthur"
+      person_id: "25597"
   orchestra: []
   replacements: []
 box_office:
@@ -131,7 +192,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -153,19 +213,20 @@ sources:
 
 # Julia Sweeney's God Said "Ha!"
 
-*Original production · opened 19 November 1996 at the Lyceum Theatre (Broadway), New York*
+*Original production · opened 19 November 1996 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1996-11-19 |
-| Previewed from | — |
+| Previewed from | 1996-11-07 |
+| Previews | 11 |
 | Closed | 1996-12-08 |
 | Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -184,6 +245,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -192,12 +257,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Deborah Heimann |
+| Director | Beth Milles |
 | director | Beth Milles |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Rob Cangemi |
+| Costume Design | Connie Martin |
+| Lighting Design | Russell H Champa |
+| Scenic Design | Michael McGarty |
+| Sound Design | John Shivers |
 | costume designer | Connie Martin |
 | lighting designer | Russell H Champa |
 | scenic designer | Michael McGarty |
@@ -207,6 +279,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Co-Producer | On The Fly Entertainment, Pachyderm Entertainment |
+| General Manager | Fremont Associates, Steven Chaikelson |
+| General Press Representative | Aperture Public Relations |
+| Producer | Caralyn Fuld, F. O. J. Productions, Gavin Polone, Georgia Frontiere, James B Freydberg, Jon Steingart, Lifetime Television |
 | advertising | Inc. Serino Coyne |
 | general manager | Inc. Fremont Associates |
 | marketing | Michelle Leslie |
@@ -218,6 +295,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Doug MacArthur |
+| Production Stage Manager | Franklin Keysar |
 | production stage manager | Franklin Keysar |
 
 ## Orchestra
@@ -228,6 +307,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Claudia Kunin, Joan Marcus, Peter Tangen |
+| Producing Associate | Michelle Leslie, Ralph Sevush, Esq. |
+| Production Supervisor | Theatrical Services, Inc. |
+| Vocal Coach | Ralph Zito |
+| Writer | Julia Sweeney |
 | playwright | Julia Sweeney |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -262,7 +346,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

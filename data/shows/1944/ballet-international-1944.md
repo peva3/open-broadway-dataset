@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "International"
       person_id: "8092"
+    - role: "Producer"
+      name: "Ballet International"
+      person_id: "pbp-balletinternational"
   crew: []
   orchestra: []
   replacements: []
@@ -105,6 +108,7 @@ sources:
 | --- | --- |
 | Opened | 1944-10-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-12-23 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -124,6 +128,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,6 +148,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ballet International |
 | producer | International |
 
 ## Stage Crew

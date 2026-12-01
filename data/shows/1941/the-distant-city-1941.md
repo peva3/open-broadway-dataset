@@ -121,12 +121,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sergeant McKiernan"
+      performer: "Leonard Doyle"
+      person_id: "66363"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Edward Byron"
+      person_id: "27740"
+    - department: "direction"
+      role: "Director"
       name: "Edward Byron"
       person_id: "27740"
     - department: "design"
@@ -137,8 +148,19 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Producer"
       name: "John Tuerk"
       person_id: "58702"
   crew: []
@@ -206,6 +228,7 @@ sources:
 | --- | --- |
 | Opened | 1941-09-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-09-23 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -233,6 +256,7 @@ No pre-Broadway engagement recorded.
 | Policeman | Gilbert Morgan |
 | Reverend Jonas West | Lee Baker |
 | Sergeant McKiernan | Len Doyle |
+| Sergeant McKiernan | Leonard Doyle |
 | Warden | Burke Clarke |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -240,6 +264,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -249,12 +277,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Byron |
 | director | Edward Byron |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Scenic Design | Samuel Leve |
 | costume designer | Helene Pons |
 | scenic designer | Samuel Leve |
 
@@ -262,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Tuerk |
 | producer | John Tuerk |
 
 ## Stage Crew
@@ -276,6 +308,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edwin B Self |
 | playwright | Edwin B Self |
 
 ## Box Office

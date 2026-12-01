@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-09-26"
-  closing: null
+  closing: "1934-07-28"
 counts:
   previews: null
   performances: 351
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1933-09-26"
-      end: null
+      end: "1934-07-28"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Crawford"
+      performer: "Alan Baxter"
+      person_id: "90485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Wren; Mr. Smith"
+      performer: "Sanford Meisner"
+      person_id: "98576"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,12 +241,29 @@ people:
       role: "director"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
   producers:
     - role: "producer"
+      name: "James R Ullman"
+      person_id: "52056"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
+    - role: "Producer"
+      name: "Sidney Harmon"
+      person_id: "100106"
+    - role: "Producer"
       name: "James R Ullman"
       person_id: "52056"
   crew:
@@ -242,8 +273,56 @@ people:
     - role: "assistant stage manager"
       name: "Gerrit Kraber"
       person_id: "40092"
+    - role: "Assistant Production Manager"
+      name: "Arnold L. Schauer, Jr."
+      person_id: "pbp-arnoldlschauerjr"
+    - role: "Stage Manager"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - role: "Assistant Stage Manager"
+      name: "Gerrit Kraber"
+      person_id: "40092"
+    - role: "Assistant Stage Manager"
+      name: "Robert Harper"
+      person_id: "94213"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Florence Cooper"
+      person_id: "33985"
+      character: "Dorothy Smith"
+    - role: "Replacement Performer"
+      name: "Herbert Ratner"
+      person_id: "46696"
+      character: "Dr. Michaelson"
+    - role: "Replacement Performer"
+      name: "Elia Kazan"
+      person_id: "29305"
+      character: "Dr. Vitale"
+    - role: "Replacement Performer"
+      name: "Roman Bohnen"
+      person_id: "95579"
+      character: "Dr. Wren; Mr. Smith"
+    - role: "Replacement Performer"
+      name: "Georgette Spelvin"
+      person_id: "39683"
+      character: "First Nurse"
+    - role: "Replacement Performer"
+      name: "Robert Harper"
+      person_id: "94213"
+      character: "James Mooney"
+    - role: "Replacement Performer"
+      name: "Gerrit Kraber"
+      person_id: "40092"
+      character: "Mr. Spencer"
+    - role: "Replacement Performer"
+      name: "Hildur Lanmark"
+      person_id: "47054"
+      character: "Mrs. Smith"
+    - role: "Replacement Performer"
+      name: "Paula Miller"
+      person_id: "88162"
+      character: "Second Nurse"
 box_office:
   source: null
   first_week: null
@@ -276,7 +355,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -318,12 +396,13 @@ It was included in Burns Mantle's The Best Plays of 1933–1934.
 | --- | --- |
 | Opened | 1933-09-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-07-28 |
 | Performances | 351 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -337,6 +416,7 @@ No pre-Broadway engagement recorded.
 | Dorothy Smith | Mab Maynard |
 | Dr. Bradley | Walter Coy |
 | Dr. Crawford | Alan Baxter |
+| Dr. Crawford | Alan Baxter |
 | Dr. Cunningham | Russell Collins |
 | Dr. Ferguson | Alexander Kirkland |
 | Dr. Gordon | Luther Adler |
@@ -347,6 +427,7 @@ No pre-Broadway engagement recorded.
 | Dr. Otis | Robert Lewis |
 | Dr. Vitale | Herbert Ratner |
 | Dr. Wren | Sanford Meisner |
+| Dr. Wren; Mr. Smith | Sanford Meisner |
 | First Nurse | Paula Miller |
 | James Mooney | Gerrit Kraber |
 | Laura Hudson | Margaret Barker |
@@ -367,6 +448,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dorothy Smith | Florence Cooper | Replacement Performer |
+| Dr. Michaelson | Herbert Ratner | Replacement Performer |
+| Dr. Vitale | Elia Kazan | Replacement Performer |
+| Dr. Wren; Mr. Smith | Roman Bohnen | Replacement Performer |
+| First Nurse | Georgette Spelvin | Replacement Performer |
+| James Mooney | Robert Harper | Replacement Performer |
+| Mr. Spencer | Gerrit Kraber | Replacement Performer |
+| Mrs. Smith | Hildur Lanmark | Replacement Performer |
+| Second Nurse | Paula Miller | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -375,18 +470,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Strasberg |
 | director | Lee Strasberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Philip Adler |
+| Press Representative | Emmanuel Eisenberg |
+| Producer | James R Ullman, Sidney Harmon, The Group Theatre Company |
 | company manager | Philip Adler |
 | press representative | Emmanuel Eisenberg |
 | producer | James R Ullman |
@@ -395,6 +495,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Manager | Arnold L. Schauer, Jr. |
+| Assistant Stage Manager | Gerrit Kraber, Robert Harper |
+| Stage Manager | Elia Kazan |
 | assistant stage manager | Gerrit Kraber |
 | stage manager | Elia Kazan |
 
@@ -426,7 +529,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

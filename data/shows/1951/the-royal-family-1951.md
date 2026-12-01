@@ -149,12 +149,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gilbert Marshall"
+      performer: "Ted Newton"
+      person_id: "103257"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Richard Whorf"
+      person_id: "93261"
+    - department: "direction"
+      role: "Staging"
       name: "Richard Whorf"
       person_id: "93261"
     - department: "design"
@@ -165,6 +176,14 @@ people:
       role: "costume designer"
       name: "Emeline Roche"
       person_id: "30546"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -172,10 +191,19 @@ people:
     - role: "executive producer"
       name: "George Schaefer"
       person_id: "39374"
+    - role: "Executive Producer"
+      name: "George Schaefer"
+      person_id: "39374"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "stage manager"
       name: "William Johnson"
       person_id: "110959"
+    - role: "Stage Manager"
+      name: "William Johnson"
+      person_id: "110960"
   orchestra: []
   replacements: []
 box_office:
@@ -246,6 +274,7 @@ The Royal Family is a play written by George S. Kaufman and Edna Ferber. Its pre
 | --- | --- |
 | Opened | 1951-01-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-01-21 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -265,6 +294,7 @@ No pre-Broadway engagement recorded.
 | Chauffeur | Tom Hughes Sand |
 | Della | Evelyn Ellis |
 | Fanny Cavendish | Ethel Griffies |
+| Gilbert Marshall | Ted Newton |
 | Gilbert Marshall | Theodore Newton |
 | Gunga | Chris Gampel |
 | Gwen Cavendish | Peggy Ann Garner |
@@ -285,6 +315,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -293,12 +327,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Richard Whorf |
 | director (staging) | Richard Whorf |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Scenic Design | Ben Edwards |
 | costume designer | Emeline Roche |
 | scenic designer | Ben Edwards |
 
@@ -306,6 +343,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Executive Producer | George Schaefer |
+| Producer | New York City Theatre Company |
 | executive producer | George Schaefer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -313,6 +352,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | William Johnson |
 | stage manager | William Johnson |
 
 ## Orchestra
@@ -323,6 +363,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edna Ferber, George S Kaufman |
 | playwright | George S Kaufman |
 
 ## Box Office

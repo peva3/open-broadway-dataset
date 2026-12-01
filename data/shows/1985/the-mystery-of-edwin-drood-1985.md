@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-11-12"
   opening: "1985-12-02"
   closing: "1987-05-16"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1985-12-02"
       end: "1987-05-16"
@@ -213,7 +213,327 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Edwin Drood / Miss Alice Nutting"
+      performer: "Betty Buckley"
+      person_id: "10514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donna Murphy"
+      person_id: "24471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paige O'Hara"
+      person_id: "86569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Princess Puffer / Miss Angela Prysock"
+      performer: "Cleo Laine"
+      person_id: "18994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karen Morrow"
+      person_id: "61817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Loretta Swit"
+      person_id: "pbp-lorettaswit"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor Thomas Sapsea / Mr. William Cartwright, Your Chairman"
+      performer: "George Rose"
+      person_id: "39328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karen Culliver"
+      person_id: "61769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Durdles / Mr. Nick Cricker"
+      performer: "Jerome Dempsey"
+      person_id: "54795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Azito"
+      person_id: "105837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy / Master Nick Cricker; Statue / Master Nick Cricker"
+      performer: "Stephen Glavin"
+      person_id: "101277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brad Miskell"
+      person_id: "12577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bazzard / Mr. Phillip Bax; Servant / Mr. Philip Bax"
+      performer: "Joe Grifasi"
+      person_id: "56336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Cromwell"
+      person_id: "21646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reverend Mr. Crisparkle / Mr. Cedric Moncrieffe"
+      performer: "George N Martin"
+      person_id: "39171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helena Landless / Miss Janet Conover"
+      performer: "Jana Schneider"
+      person_id: "52446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alison Fraser"
+      person_id: "3592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Cloisterham; Succubae / Miss Sarah Cook"
+      performer: "Karen Giombetti"
+      person_id: "61783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steve Clemente"
+      person_id: "101498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Cray"
+      person_id: "pbp-richardcray"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Camille de Ganon"
+      person_id: "14099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lorraine Goodman"
+      person_id: "68729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tina Paul"
+      person_id: "105142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joe Pichette"
+      person_id: "56468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Radford"
+      person_id: "94698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Robin Roth"
+      person_id: "pbp-maryrobinroth"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christina Saffran"
+      person_id: "17876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Catherine Ulissey"
+      person_id: "15472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Cloisterham; Servant / Miss Violet Balfour"
+      performer: "Susan Goodman"
+      person_id: "102096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Cloisterham; Horace / Mr. Brian Pankhurst"
+      performer: "Charles Goff"
+      person_id: "16358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Cloisterham; Shade of Jasper / Mr. Harry Sayle"
+      performer: "Nicholas Gunn"
+      person_id: "84572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice / Miss Isabel Yearsley; Citizen of Cloisterham; Succubae / Miss Isabel Yearsley"
+      performer: "Judy Kuhn"
+      person_id: "60797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Cloisterham; Client of the Princess Puffer / Mr. Alan Eliot; Julian / Mr. Alan Eliot"
+      performer: "Herndon Lackey"
+      person_id: "46885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Cloisterham; Servant / Miss Gwendolen Pynn; Succubae / Miss Gwendolen Pynn"
+      performer: "Francine Landes"
+      person_id: "34946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Cloisterham; Client of the Princess Puffer / Mr. Christopher Lyon"
+      performer: "Rob Marshall"
+      person_id: "93609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Cloisterham; Harold / Mr. James Throttle"
+      performer: "Peter McRobbie"
+      person_id: "89334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Cloisterham; Shade of Drood / Mr. Montague Pruitt"
+      performer: "Brad Miskell"
+      person_id: "12577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice / Miss Florence Gill; Citizen of Cloisterham; Succubae / Miss Florence Gill"
+      performer: "Donna Murphy"
+      person_id: "24471"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bazzard / Mr. Phillip Bax; Durdles / Mr. Nick Cricker"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Laurent Giroux"
+      person_id: "65152"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Beatrice / Miss Florence Gill"
+      performer: "Michele Pigliavento"
+      person_id: "79391"
+      covers: null
+      start: null
+      end: null
+    - character: "Edwin Drood / Miss Alice Nutting; Rosa Bud / Miss Deirdre Peregrine"
+      performer: "Judy Kuhn"
+      person_id: "60797"
+      covers: null
+      start: null
+      end: null
+    - character: "John Jasper / Mr. Clive Paget; Neville Landless / Mr. Victor Grinstead"
+      performer: "Herndon Lackey"
+      person_id: "46885"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor Thomas Sapsea / Mr. William Cartwright, Your Chairman; The Reverend Mr. Crisparkle / Mr. Cedric Moncrieffe"
+      performer: "Peter McRobbie"
+      person_id: "89334"
+      covers: null
+      start: null
+      end: null
+    - character: "Deputy / Master Nick Cricker"
+      performer: "Brad Miskell"
+      person_id: "12577"
+      covers: null
+      start: null
+      end: null
+    - character: "Helena Landless / Miss Janet Conover; The Princess Puffer / Miss Angela Prysock"
+      performer: "Donna Murphy"
+      person_id: "24471"
+      covers: null
+      start: null
+      end: null
+    - character: "Helena Landless / Miss Janet Conover"
+      performer: "Karen Giombetti"
+      person_id: "61783"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -229,6 +549,26 @@ people:
       role: "orchestrator"
       name: "Rupert Holmes"
       person_id: "96883"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Edward Strauss"
+      person_id: "28320"
+    - department: "music"
+      role: "Orchestrations Assistant"
+      name: "Deborah Grunfeld"
+      person_id: "22683"
+    - department: "music"
+      role: "Musical Director"
+      name: "Edward Strauss"
+      person_id: "28320"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Rupert Holmes"
+      person_id: "96883"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
@@ -241,6 +581,26 @@ people:
       role: "director"
       name: "Wilford Leach"
       person_id: "109861"
+    - department: "direction"
+      role: "Director"
+      name: "Wilford Leach"
+      person_id: "109861"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "NYSF Technical Director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "direction"
+      role: "NYSF Casting Director"
+      name: "James Mulkin"
+      person_id: "pbp-jamesmulkin"
+    - department: "direction"
+      role: "NYSF Casting Director"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - department: "design"
       role: "projection designer"
       name: "James Cochrane"
@@ -257,6 +617,38 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Shaw"
+      person_id: "12147"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lindsay W Davis"
+      person_id: "67865"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Magic Lantern Projections"
+      name: "James Cochrane"
+      person_id: "51341"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Mary Anne Aston"
+      person_id: "pbp-maryanneaston"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Robert W Rosentel"
+      person_id: "94948"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -267,6 +659,15 @@ people:
     - role: "producer"
       name: "Joseph Papp"
       person_id: "59906"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Original Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Associate Producer"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -280,8 +681,179 @@ people:
     - role: "stage manager"
       name: "Robin Herskowitz"
       person_id: "95137"
-  orchestra: []
-  replacements: []
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Robin Herskowitz"
+      person_id: "95137"
+    - role: "Assistant Stage Manager"
+      name: "Michele Pigliavento"
+      person_id: "79391"
+    - role: "Assistant Stage Manager"
+      name: "Laurent Giroux"
+      person_id: "65152"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Edward Strauss"
+      person_id: "28320"
+      chair: null
+    - instrument: "Bass"
+      performer: "Melanie L. Punter"
+      person_id: "pbp-melanielpunter"
+      chair: null
+    - instrument: "Cello"
+      performer: "Jeanne LeBlanc"
+      person_id: "54000"
+      chair: null
+    - instrument: "Cello"
+      performer: "Peter Prosser"
+      person_id: "89385"
+      chair: null
+    - instrument: "Cello"
+      performer: "Laura Blustein"
+      person_id: "pbp-laurablustein"
+      chair: null
+    - instrument: "Drums"
+      performer: "Glenn Rhian"
+      person_id: "40990"
+      chair: null
+    - instrument: "Horns"
+      performer: "Russell Rizner"
+      person_id: "96994"
+      chair: null
+    - instrument: "Horns"
+      performer: "R. Allen Spanjer"
+      person_id: "pbp-rallenspanjer"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Donald Rebic"
+      person_id: "24357"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "James Kowal"
+      person_id: "51763"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Skip Reed"
+      person_id: "pbp-skipreed"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Weiss"
+      person_id: "22413"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Seymour Red Press"
+      person_id: "99389"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Lester Cantor"
+      person_id: "pbp-lestercantor"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Santo Russo"
+      person_id: "98592"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Earl McIntyre"
+      person_id: "26416"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wilmer Wise"
+      person_id: "111866"
+      chair: null
+    - instrument: "Violin"
+      performer: "Alvin E Rogers"
+      person_id: "4094"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sandra Billingslea"
+      person_id: "pbp-sandrabillingslea"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ron Oakland"
+      person_id: "95665"
+      chair: null
+    - instrument: "Violin"
+      performer: "Gayle Dixon"
+      person_id: "pbp-gayledixon"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katsuko Esaki"
+      person_id: "pbp-katsukoesaki"
+      chair: null
+    - instrument: "Violin"
+      performer: "Marshall Coid"
+      person_id: "74977"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nicholas Gunn"
+      person_id: "84572"
+      character: "Bazzard / Mr. Phillip Bax"
+    - role: "Replacement Performer"
+      name: "Joe Pichette"
+      person_id: "56468"
+      character: "Bazzard / Mr. Phillip Bax; Durdles / Mr. Nick Cricker; Horace / Mr. Brian Pankhurst"
+    - role: "Replacement Performer"
+      name: "Steve Clemente"
+      person_id: "101498"
+      character: "Deputy / Master Nick Cricker"
+    - role: "Replacement Performer"
+      name: "Robert Radford"
+      person_id: "94698"
+      character: "Deputy / Master Nick Cricker"
+    - role: "Replacement Performer"
+      name: "Paige O'Hara"
+      person_id: "86569"
+      character: "Edwin Drood / Miss Alice Nutting; Rosa Bud / Miss Deirdre Peregrine; The Princess Puffer / Miss Angela Prysock"
+    - role: "Replacement Performer"
+      name: "Christina Saffran"
+      person_id: "17876"
+      character: "Edwin Drood / Miss Alice Nutting; Servant / Miss Gwendolen Pynn"
+    - role: "Replacement Performer"
+      name: "Mary Robin Roth"
+      person_id: "pbp-maryrobinroth"
+      character: "Helena Landless / Miss Janet Conover; The Princess Puffer / Miss Angela Prysock"
+    - role: "Replacement Performer"
+      name: "Richard Cray"
+      person_id: "pbp-richardcray"
+      character: "John Jasper / Mr. Clive Paget; Neville Landless / Mr. Victor Grinstead"
+    - role: "Replacement Performer"
+      name: "David Cromwell"
+      person_id: "21646"
+      character: "Mayor Thomas Sapsea / Mr. William Cartwright, Your Chairman"
+    - role: "Replacement Performer"
+      name: "Charles Goff"
+      person_id: "16358"
+      character: "Mayor Thomas Sapsea / Mr. William Cartwright, Your Chairman; The Reverend Mr. Crisparkle / Mr. Cedric Moncrieffe"
+    - role: "Replacement Performer"
+      name: "Laurent Giroux"
+      person_id: "65152"
+      character: "Neville Landless / Mr. Victor Grinstead"
+    - role: "Replacement Performer"
+      name: "Suzan Postel"
+      person_id: "pbp-suzanpostel"
+      character: "Swing; Alice / Miss Isabel Yearsley; Beatrice / Miss Florence Gill; Rosa Bud / Miss Deirdre Peregrine"
+    - role: "Replacement Performer"
+      name: "Lorraine Goodman"
+      person_id: "68729"
+      character: "Swing; Edwin Drood / Miss Alice Nutting; Rosa Bud / Miss Deirdre Peregrine"
+    - role: "Replacement Performer"
+      name: "Rick Negron"
+      person_id: "pbp-ricknegron"
+      character: "Swing; Shade of Drood / Mr. Montague Pruitt; Shade of Jasper / Mr. Harry Sayle"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-11-17"
@@ -870,12 +1442,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -901,7 +1470,7 @@ sources:
 
 # The Mystery of Edwin Drood
 
-*Original musical · opened 02 December 1985 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 02 December 1985 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -913,12 +1482,13 @@ The musical debuted at the New York Shakespeare Festival in August 1985 before t
 | Field | Value |
 | --- | --- |
 | Opened | 1985-12-02 |
-| Previewed from | — |
+| Previewed from | 1985-11-12 |
+| Previews | unknown |
 | Closed | 1987-05-16 |
 | Performances | 608 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -929,22 +1499,39 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alice / Miss Isabel Yearsley; Citizen of Cloisterham; Succubae / Miss Isabel Yearsley | Judy Kuhn |
 | Alice/Isabel Yearsley | Judy Kuhn |
+| Bazzard / Mr. Phillip Bax; Servant / Mr. Philip Bax | Joe Grifasi |
 | Bazzard/Philip Bax | Joe Grifasi |
 | Beatrice / Miss Florence Gill | Donna Murphy |
+| Beatrice / Miss Florence Gill; Citizen of Cloisterham; Succubae / Miss Florence Gill | Donna Murphy |
 | Citizen of Cloisterham | Susan Goodman |
 | Citizen of Cloisterham | Herndon Lackey |
 | Citizen of Cloisterham | Karen Giombetti |
 | Citizen of Cloisterham | Rob Marshall |
+| Citizen of Cloisterham; Client of the Princess Puffer / Mr. Alan Eliot; Julian / Mr. Alan Eliot | Herndon Lackey |
+| Citizen of Cloisterham; Client of the Princess Puffer / Mr. Christopher Lyon | Rob Marshall |
+| Citizen of Cloisterham; Harold / Mr. James Throttle | Peter McRobbie |
+| Citizen of Cloisterham; Horace / Mr. Brian Pankhurst | Charles Goff |
+| Citizen of Cloisterham; Servant / Miss Gwendolen Pynn; Succubae / Miss Gwendolen Pynn | Francine Landes |
+| Citizen of Cloisterham; Servant / Miss Violet Balfour | Susan Goodman |
+| Citizen of Cloisterham; Shade of Drood / Mr. Montague Pruitt | Brad Miskell |
+| Citizen of Cloisterham; Shade of Jasper / Mr. Harry Sayle | Nicholas Gunn |
+| Citizen of Cloisterham; Succubae / Miss Sarah Cook | Karen Giombetti |
+| Deputy / Master Nick Cricker; Statue / Master Nick Cricker | Stephen Glavin |
 | Deputy, Statue/Master Nick Cricker | Stephen Glavin |
 | Dick Datchery | George Spelvin |
+| Durdles / Mr. Nick Cricker | Jerome Dempsey |
 | Durdles / Mr. Nick Cricker | Ronn Carroll |
 | Durdles/Nick Cricker | Jerome Dempsey |
+| Edwin Drood / Miss Alice Nutting | Betty Buckley |
 | Edwin Drood/Alice Nutting | Betty Buckley |
 | Harold / Mr. James Throttle | Peter McRobbie |
+| Helena Landless / Miss Janet Conover | Jana Schneider |
 | Helena Landless/Janet Conover | Jana Schneider |
 | Horace / Mr. Brian Pankhurst | Charles Goff |
 | John Jasper / Mr. Clive Paget | Howard McGillin |
+| Mayor Thomas Sapsea / Mr. William Cartwright, Your Chairman | George Rose |
 | Mayor Thomas Sapsea/Your Chairman, Mr. William Cartwright | George Rose |
 | Neville Landless / Mr. Victor Grinstead | John Herrera |
 | Performer | Laurent Giroux |
@@ -955,17 +1542,71 @@ No pre-Broadway engagement recorded.
 | Servant / Miss Gwendolen Pynn | Francine Landes |
 | Shade of Drood/Montague Pruitt | Brad Miskell |
 | Shade of Jasper / Mr. Harry Sayle | Nicholas Gunn |
+| The Princess Puffer / Miss Angela Prysock | Cleo Laine |
+| The Reverend Mr. Crisparkle / Mr. Cedric Moncrieffe | George N Martin |
+| Unnamed role | Steve Clemente |
+| Unnamed role | Tina Paul |
+| Unnamed role | Tony Azito |
+| Unnamed role | Brad Miskell |
+| Unnamed role | Camille de Ganon |
+| Unnamed role | Catherine Ulissey |
+| Unnamed role | Christina Saffran |
+| Unnamed role | David Cromwell |
+| Unnamed role | Donna Murphy |
+| Unnamed role | Alison Fraser |
+| Unnamed role | Joe Pichette |
+| Unnamed role | Karen Culliver |
+| Unnamed role | Karen Morrow |
+| Unnamed role | Lorraine Goodman |
+| Unnamed role | Paige O'Hara |
+| Unnamed role | Robert Radford |
+| Unnamed role | Loretta Swit |
+| Unnamed role | Mary Robin Roth |
+| Unnamed role | Richard Cray |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bazzard / Mr. Phillip Bax; Durdles / Mr. Nick Cricker | Ronn Carroll | Understudy/Swing |
+| Deputy / Master Nick Cricker | Brad Miskell | Understudy/Swing |
+| Edwin Drood / Miss Alice Nutting; Rosa Bud / Miss Deirdre Peregrine | Judy Kuhn | Understudy/Swing |
+| Helena Landless / Miss Janet Conover | Karen Giombetti | Understudy/Swing |
+| Helena Landless / Miss Janet Conover; The Princess Puffer / Miss Angela Prysock | Donna Murphy | Understudy/Swing |
+| John Jasper / Mr. Clive Paget; Neville Landless / Mr. Victor Grinstead | Herndon Lackey | Understudy/Swing |
+| Mayor Thomas Sapsea / Mr. William Cartwright, Your Chairman; The Reverend Mr. Crisparkle / Mr. Cedric Moncrieffe | Peter McRobbie | Understudy/Swing |
+| Swing | Laurent Giroux | Understudy/Swing |
+| Swing; Beatrice / Miss Florence Gill | Michele Pigliavento | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bazzard / Mr. Phillip Bax | Nicholas Gunn | Replacement Performer |
+| Bazzard / Mr. Phillip Bax; Durdles / Mr. Nick Cricker; Horace / Mr. Brian Pankhurst | Joe Pichette | Replacement Performer |
+| Deputy / Master Nick Cricker | Steve Clemente | Replacement Performer |
+| Deputy / Master Nick Cricker | Robert Radford | Replacement Performer |
+| Edwin Drood / Miss Alice Nutting; Rosa Bud / Miss Deirdre Peregrine; The Princess Puffer / Miss Angela Prysock | Paige O'Hara | Replacement Performer |
+| Edwin Drood / Miss Alice Nutting; Servant / Miss Gwendolen Pynn | Christina Saffran | Replacement Performer |
+| Helena Landless / Miss Janet Conover; The Princess Puffer / Miss Angela Prysock | Mary Robin Roth | Replacement Performer |
+| John Jasper / Mr. Clive Paget; Neville Landless / Mr. Victor Grinstead | Richard Cray | Replacement Performer |
+| Mayor Thomas Sapsea / Mr. William Cartwright, Your Chairman | David Cromwell | Replacement Performer |
+| Mayor Thomas Sapsea / Mr. William Cartwright, Your Chairman; The Reverend Mr. Crisparkle / Mr. Cedric Moncrieffe | Charles Goff | Replacement Performer |
+| Neville Landless / Mr. Victor Grinstead | Laurent Giroux | Replacement Performer |
+| Swing; Alice / Miss Isabel Yearsley; Beatrice / Miss Florence Gill; Rosa Bud / Miss Deirdre Peregrine | Suzan Postel | Replacement Performer |
+| Swing; Edwin Drood / Miss Alice Nutting; Rosa Bud / Miss Deirdre Peregrine | Lorraine Goodman | Replacement Performer |
+| Swing; Shade of Drood / Mr. Montague Pruitt; Shade of Jasper / Mr. Harry Sayle | Rick Negron | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Edward Strauss |
+| Musical Director | Edward Strauss, Michael Starobin |
+| Orchestrations | Rupert Holmes |
+| Orchestrations Assistant | Deborah Grunfeld |
 | lyricist | Rupert Holmes |
 | musical director | Edward Strauss |
 | orchestrator | Rupert Holmes |
@@ -974,6 +1615,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Graciela Daniele |
+| Director | Wilford Leach |
+| NYSF Casting Director | James Mulkin, Nancy Piccione |
+| NYSF Technical Director | Mervyn Haines Jr. |
 | choreographer | Graciela Daniele |
 | director | Wilford Leach |
 | nysf technical director | Mervyn Haines Jr. |
@@ -982,6 +1627,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Mary Anne Aston |
+| Assistant Lighting Designer | Robert W Rosentel |
+| Costume Design | Lindsay W Davis |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Paul Gallo |
+| Magic Lantern Projections | James Cochrane |
+| Scenic Design | Bob Shaw |
+| Sound Design | Thomas Morse |
 | costume designer | Lindsay W Davis |
 | hair and wig designer | Paul Huntley |
 | projection designer | James Cochrane |
@@ -991,6 +1644,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Susan Sampliner |
+| Associate Producer | Jason Steven Cohen |
+| Company Manager | Bob MacDonald, David Conte |
+| General Manager | Laurel Ann Wilson |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Press Representative | Merle Debuskey |
+| Original Producer | New York Shakespeare Festival |
+| Press Representative | Richard Kornberg |
+| Producer | Joseph Papp |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Susan Sampliner |
 | associate producer | Jason Steven Cohen |
@@ -1006,6 +1669,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Laurent Giroux, Michele Pigliavento |
+| NYSF Production Manager | Andrew Mihok |
+| Production Stage Manager | James Harker |
+| Stage Manager | Robin Herskowitz |
 | assistant stage manager | Michele Pigliavento |
 | nysf production manager | Andrew Mihok |
 | production stage manager | James Harker |
@@ -1013,12 +1680,38 @@ No understudies, standbys or swings recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Melanie L. Punter |
+| Cello | Jeanne LeBlanc, Laura Blustein, Peter Prosser |
+| Drums | Glenn Rhian |
+| Horns | R. Allen Spanjer, Russell Rizner |
+| Keyboards | Donald Rebic, Edward Strauss, James Kowal |
+| Percussion | Skip Reed |
+| Reeds | David Weiss, Lester Cantor, Rick Heckman, Seymour Red Press |
+| Trombone | Earl McIntyre, Santo Russo |
+| Trumpet | Phil Granger, Wilmer Wise |
+| Violin | Alvin E Rogers, Gayle Dixon, Katsuko Esaki, Marshall Coid, Ron Oakland, Sandra Billingslea |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Davis | Laura Drawbaugh, Mary L. Hayes |
+| Assistant to Mr. Gallo | Martha Contente |
+| Assistant to Mr. Morse | Tony Meola |
+| Assistant to Mr. Shaw | Matthew Bliss |
+| Assistant to Ms. Daniele | Rob Marshall |
+| Book | Rupert Holmes |
+| Dance Captain | Rob Marshall |
+| Dialect Coach | Cindia Huppeler |
+| Lyrics | Rupert Holmes |
+| Music | Rupert Holmes |
+| Music Copying | Music Preparation International |
+| Orchestra Contractor | Seymour Red Press |
+| Photographer | Martha Swope |
+| Suggested by the unfinished novel <i>The Mystery of Edwin Drood</i> | Charles Dickens |
+| Vocal Coach | Marjorie Rivingston |
 | dance captain | Rob Marshall |
 | dialect coach | Cindia Huppeler |
 | music contractor | "Red" Seymour Press |
@@ -1074,13 +1767,9 @@ The following synopsis represents one particular version of the plot, though lic
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

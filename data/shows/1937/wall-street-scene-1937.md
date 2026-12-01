@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-10-18"
-  closing: null
+  closing: "1937-10-31"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "Comedy Theatre"
       city: "New York"
       start: "1937-10-18"
-      end: null
+      end: "1937-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -143,12 +143,23 @@ people:
       role: "director (staging)"
       name: "Wallace House"
       person_id: "108832"
+    - department: "direction"
+      role: "Staging"
+      name: "Wallace House"
+      person_id: "108832"
     - department: "design"
       role: "scenic designer"
       name: "Edward Fitzgerald"
       person_id: "27882"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Fitzgerald"
+      person_id: "27882"
   producers:
     - role: "producer"
+      name: "Mary MacArthur Noble"
+      person_id: "76032"
+    - role: "Producer"
       name: "Mary MacArthur Noble"
       person_id: "76032"
   crew: []
@@ -187,7 +198,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -217,12 +227,13 @@ sources:
 | --- | --- |
 | Opened | 1937-10-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-10-31 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Comedy Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -254,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,18 +277,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Wallace House |
 | director (staging) | Wallace House |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Edward Fitzgerald |
 | scenic designer | Edward Fitzgerald |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Mary MacArthur Noble |
 | producer | Mary MacArthur Noble |
 
 ## Stage Crew
@@ -288,6 +306,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Lawrence |
 | playwright | John Lawrence |
 
 ## Box Office
@@ -308,7 +327,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

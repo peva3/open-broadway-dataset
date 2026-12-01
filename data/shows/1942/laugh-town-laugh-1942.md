@@ -226,6 +226,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Smith &amp; Dale"
+      person_id: "pbp-smithampdale"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carmen Amaya Gypsy Flamenco Troupe"
+      person_id: "pbp-carmenamayagypsyflamencotroupe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Donohue &amp; Uno"
+      person_id: "pbp-donohueampuno"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -234,7 +255,14 @@ people:
       role: "director (staging)"
       name: "Ed Wynn"
       person_id: "26649"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Ed Wynn"
+      person_id: "26649"
+  producers:
+    - role: "Producer"
+      name: "Ed Wynn"
+      person_id: "26649"
   crew: []
   orchestra: []
   replacements: []
@@ -300,6 +328,7 @@ sources:
 | --- | --- |
 | Opened | 1942-06-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-07-25 |
 | Performances | 65 |
 | Intermissions | 1 |
@@ -335,6 +364,9 @@ No pre-Broadway engagement recorded.
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Red Donahue |
 | Performer | Señor Wences |
+| Performer | Carmen Amaya Gypsy Flamenco Troupe |
+| Performer | Donohue &amp; Uno |
+| Performer | Smith &amp; Dale |
 | Volga Singer | Stephen Slepushkui |
 | Volga Singer | Veacheslov Mamonuff |
 | Volga Singer | Boris Belostozky |
@@ -350,6 +382,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -358,6 +394,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ed Wynn |
 | director (staging) | Ed Wynn |
 
 ## Design
@@ -366,7 +403,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Ed Wynn |
 
 ## Stage Crew
 
@@ -380,6 +419,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Ed Wynn |
 | bookwriter | Ed Wynn |
 
 ## Box Office

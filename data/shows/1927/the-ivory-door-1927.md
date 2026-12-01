@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-18"
-  closing: null
+  closing: "1928-07-01"
 counts:
   previews: null
   performances: 310
@@ -22,7 +22,7 @@ venues:
     - name: "Charles Hopkins Theatre"
       city: "New York"
       start: "1927-10-18"
-      end: null
+      end: "1928-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Carlo; Count Rollo"
+      performer: "Trevor Bland"
+      person_id: "106134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Hilary; King Perivale; The King"
+      performer: "Henry Hull"
+      person_id: "46191"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,7 +164,14 @@ people:
       role: "director"
       name: "Charles Hopkins"
       person_id: "16485"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Charles Hopkins"
+      person_id: "82668"
+  producers:
+    - role: "Producer"
+      name: "Charles Hopkins"
+      person_id: "82668"
   crew: []
   orchestra: []
   replacements: []
@@ -186,7 +207,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -224,12 +244,13 @@ The Ivory Door is a three-act play by A. A. Milne. It is set in a fictional cast
 | --- | --- |
 | Opened | 1927-10-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-07-01 |
 | Performances | 310 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Charles Hopkins Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -244,7 +265,9 @@ No pre-Broadway engagement recorded.
 | Brand | A P Kaye |
 | Bruno | Edward Rigby |
 | Carlo | Trevor Bland |
+| Carlo; Count Rollo | Trevor Bland |
 | Jessica | Margaret Gaillard |
+| King Hilary; King Perivale; The King | Henry Hull |
 | King Perivale | Henry Hull |
 | Old Beppo | Donald Meek |
 | Prince Perivale | David Vivian |
@@ -262,6 +285,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -270,6 +297,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Hopkins |
 | director | Charles Hopkins |
 
 ## Design
@@ -278,7 +306,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Charles Hopkins |
 
 ## Stage Crew
 
@@ -292,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | A A Milne |
 | playwright | A A Milne |
 
 ## Box Office
@@ -321,7 +352,6 @@ Some productions include an epilogue, in which an old man wearing a king's crown
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

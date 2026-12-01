@@ -15,7 +15,7 @@ dates:
   closing: "2012-07-08"
 counts:
   previews: null
-  performances: 0
+  performances: 521
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -255,7 +255,255 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Tari Kelly"
+      person_id: "103097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephanie J Block"
+      person_id: "101142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Creighton"
+      person_id: "93932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Horton"
+      person_id: "57750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelly Bishop"
+      person_id: "63072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julie Halston"
+      person_id: "61182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Colin Donnell"
+      person_id: "19310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill English"
+      person_id: "11118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Petkoff"
+      person_id: "94659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erin Mackey"
+      person_id: "31382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joyce Chittick"
+      person_id: "60497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ed Dixon"
+      person_id: "26549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeffrey Schecter"
+      person_id: "54345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Photographer; Crew; Passenger"
+      performer: "Clyde Alves"
+      person_id: "19197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crew; Passenger; Quartet"
+      performer: "Ward Billeisen"
+      person_id: "109428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "Nikki Renee Daniels"
+      person_id: "84849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chastity"
+      performer: "Kim Faure"
+      person_id: "63792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crew; Fred; Passenger; Quartet"
+      performer: "Josh Franklin"
+      person_id: "60301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crew; Quartet"
+      performer: "Daniel J Edwards"
+      person_id: "20951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "Tari Kelly"
+      person_id: "103097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "FBI Agent; Passenger"
+      performer: "Kevin Munhall"
+      person_id: "63684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crew; Passenger"
+      performer: "Adam Perry"
+      person_id: "814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crew; Henry T. Dobson; Passenger; Quartet"
+      performer: "William Ryall"
+      person_id: "111426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crew; Passenger; Reporter"
+      performer: "Anthony Wayne"
+      person_id: "6280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "Kristen Beth Williams"
+      person_id: "64129"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Margot de+la+Barre"
+      person_id: "72900"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Justin Greer"
+      person_id: "61569"
+      covers: null
+      start: null
+      end: null
+    - character: "Reno Sweeney"
+      performer: "Tari Kelly"
+      person_id: "103097"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Crocker; Lord Evelyn Oakleigh"
+      performer: "Josh Franklin"
+      person_id: "60301"
+      covers: null
+      start: null
+      end: null
+    - character: "Moonface Martin"
+      performer: "Robert Creighton"
+      person_id: "93932"
+      covers: null
+      start: null
+      end: null
+    - character: "Hope Harcourt"
+      performer: "Nikki Renee Daniels"
+      person_id: "84849"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Evangeline Harcourt"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain; Elisha Whitney"
+      performer: "William Ryall"
+      person_id: "111426"
+      covers: null
+      start: null
+      end: null
+    - character: "Purser"
+      performer: "Clyde Alves"
+      person_id: "19197"
+      covers: null
+      start: null
+      end: null
+    - character: "Erma"
+      performer: "Joyce Chittick"
+      person_id: "60497"
+      covers: null
+      start: null
+      end: null
+    - character: "John; Luke"
+      performer: "Daniel J Edwards"
+      person_id: "20951"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -281,6 +529,34 @@ people:
       person_id: "78695"
     - department: "music"
       role: "vocal music arranger"
+      name: "Rob Fisher"
+      person_id: "93597"
+    - department: "music"
+      role: "Musical Director"
+      name: "James Lowe"
+      person_id: "51825"
+    - department: "music"
+      role: "Conductor"
+      name: "James Lowe"
+      person_id: "51825"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Gursky"
+      person_id: "21803"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Bill Elliott"
+      person_id: "11116"
+    - department: "music"
+      role: "Original Orchestrations"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Rob Fisher"
+      person_id: "93597"
+    - department: "music"
+      role: "Vocal Arrangements"
       name: "Rob Fisher"
       person_id: "93597"
     - department: "direction"
@@ -311,6 +587,66 @@ people:
       role: "associate choreographer"
       name: "Vince Pesce"
       person_id: "107385"
+    - department: "direction"
+      role: "Director"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Vince Pesce"
+      person_id: "107385"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "David Eggers"
+      person_id: "21695"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "Thomas Mygatt"
+      person_id: "pbp-thomasmygatt"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Greg Backstrom"
+      person_id: "41875"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -355,6 +691,54 @@ people:
       role: "associate costume designer"
       name: "Sara Jean Tosetti"
       person_id: "98633"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sara Jean Tosetti"
+      person_id: "98633"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Wig and Hair Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "John Emmett O'Brien"
+      person_id: "57391"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -362,6 +746,12 @@ people:
     - role: "executive producer"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Executive Producer"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Jon Krause"
@@ -369,6 +759,15 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Stage Manager"
+      name: "Jon Krause"
+      person_id: "59039"
+    - role: "Assistant Stage Manager"
+      name: "Rachel Bauder"
+      person_id: "pbp-rachelbauder"
   orchestra:
     - instrument: "percussion"
       performer: "Bill Hayes"
@@ -402,7 +801,171 @@ people:
       performer: "Wayne Goodman"
       person_id: "109599"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "David Gursky"
+      person_id: "21803"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jeffrey Carney"
+      person_id: "54281"
+      chair: null
+    - instrument: "Drums"
+      performer: "John Redsecker"
+      person_id: "58415"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Eric B Davis"
+      person_id: "31106"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ronald Jannelli"
+      person_id: "95771"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Young"
+      person_id: "22448"
+      chair: null
+    - instrument: "Reeds"
+      performer: "James Ercole"
+      person_id: "pbp-jamesercole"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ralph Olsen"
+      person_id: "91147"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Robert Fournier"
+      person_id: "pbp-robertfournier"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Wayne Goodman"
+      person_id: "109599"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Ken Rampton"
+      person_id: "pbp-kenrampton"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Earl Gardner"
+      person_id: "26380"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Andrew Schwartz"
+      person_id: "4794"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Giuseppe Fusco"
+      person_id: "pbp-giuseppefusco"
+      chair: null
+    - instrument: "Reeds"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mark Patterson"
+      person_id: "74757"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Brittany Marcin"
+      person_id: "13027"
+      character: "Chastity"
+    - role: "Replacement Performer"
+      name: "Kearran Giovanni"
+      person_id: "62930"
+      character: "Chastity"
+    - role: "Replacement Performer"
+      name: "Brandon Bieber"
+      person_id: "12645"
+      character: "Crew; A Photographer; Passenger; Luke; Purser"
+    - role: "Replacement Performer"
+      name: "Gary Lindemann"
+      person_id: "pbp-garylindemann"
+      character: "Crew; Henry T. Dobson; Passenger; Quartet; Captain; Elisha Whitney; Moonface Martin"
+    - role: "Replacement Performer"
+      name: "Brandon Rubendall"
+      person_id: "12670"
+      character: "Crew; Passenger"
+    - role: "Replacement Performer"
+      name: "Lawrence Alexander"
+      person_id: "65243"
+      character: "Crew; Reporter; Passenger"
+    - role: "Replacement Performer"
+      name: "Shina Ann Morris"
+      person_id: "99866"
+      character: "Erma"
+    - role: "Replacement Performer"
+      name: "Tari Kelly"
+      person_id: "103097"
+      character: "Erma; Mrs. Evangeline Harcourt"
+    - role: "Replacement Performer"
+      name: "Derek Hanson"
+      person_id: "23119"
+      character: "Fred; Crew; Passenger; Quartet; Billy Crocker; Lord Evelyn Oakleigh"
+    - role: "Replacement Performer"
+      name: "Andrew Cao"
+      person_id: "4668"
+      character: "John"
+    - role: "Replacement Performer"
+      name: "Clyde Alves"
+      person_id: "19197"
+      character: "Luke"
+    - role: "Replacement Performer"
+      name: "Leslie Becker"
+      person_id: "66654"
+      character: "Old Lady in a Wheelchair; Passenger; Mrs. Evangeline Harcourt"
+    - role: "Replacement Performer"
+      name: "Mary Michael Patterson"
+      person_id: "pbp-marymichaelpatterson"
+      character: "Passenger; Hope Harcourt"
+    - role: "Replacement Performer"
+      name: "Janine DiVita"
+      person_id: "53020"
+      character: "Passenger; Reno Sweeney"
+    - role: "Replacement Performer"
+      name: "Kiira Schmidt"
+      person_id: "63764"
+      character: "Passenger; Reno Sweeney"
+    - role: "Replacement Performer"
+      name: "Justin Greer"
+      person_id: "61569"
+      character: "Purser"
+    - role: "Replacement Performer"
+      name: "Kristen Beth Williams"
+      person_id: "64129"
+      character: "Reno Sweeney"
+    - role: "Replacement Performer"
+      name: "Mark Ledbetter"
+      person_id: "74704"
+      character: "Swing; Billy Crocker; Captain; Lord Evelyn Oakleigh; Moonface Martin"
+    - role: "Replacement Performer"
+      name: "Vanessa Sonon"
+      person_id: "pbp-vanessasonon"
+      character: "Swing; Erma"
+    - role: "Replacement Performer"
+      name: "Michelle Lookadoo"
+      person_id: "pbp-michellelookadoo"
+      character: "Swing; Hope Harcourt"
+    - role: "Replacement Performer"
+      name: "Kaitlin Mesh"
+      person_id: "61701"
+      character: "Virtue"
+    - role: "Replacement Performer"
+      name: "Hayley Podschun"
+      person_id: "44689"
+      character: "Virtue; Swing; Erma"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-03-13"
@@ -911,10 +1474,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -953,8 +1515,9 @@ Since its November 21, 1934 debut at the Alvin Theatre (now known as the Neil Si
 | --- | --- |
 | Opened | 2011-04-07 |
 | Previewed from | 2011-03-10 |
+| Previews | unknown |
 | Closed | 2012-07-08 |
-| Performances | unknown |
+| Performances | 521 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Stephen Sondheim Theatre, New York |
@@ -968,16 +1531,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Photographer; Crew; Passenger | Clyde Alves |
 | Billy Crocker | Colin Donnell |
 | Captain | Walter Charles |
 | Charity | Jennifer Savelli |
+| Chastity | Kim Faure |
 | Chastity | Kimberly FaurÃ© |
 | Crew | Brandon Rubendall |
 | Crew | Josh Franklin |
 | Crew | Adam Perry |
+| Crew; Fred; Passenger; Quartet | Josh Franklin |
+| Crew; Henry T. Dobson; Passenger; Quartet | William Ryall |
+| Crew; Passenger | Adam Perry |
+| Crew; Passenger; Quartet | Ward Billeisen |
+| Crew; Passenger; Reporter | Anthony Wayne |
+| Crew; Quartet | Daniel J Edwards |
 | Elisha Whitney | John McMartin |
 | Erma | Jessica Stone |
 | FBI Agent | Kevin Munhall |
+| FBI Agent; Passenger | Kevin Munhall |
 | Henry T. Dobson | William Ryall |
 | Hope Harcourt | Laura Osnes |
 | John | Raymond J Lee |
@@ -985,6 +1557,10 @@ No pre-Broadway engagement recorded.
 | Luke | Andrew Cao |
 | Moonface Martin | Joel Grey |
 | Mrs. Evangeline Harcourt | Jessica Walter |
+| Passenger | Tari Kelly |
+| Passenger | Kristen Beth Williams |
+| Passenger | Linda Mugleston |
+| Passenger | Nikki Renee Daniels |
 | Performer | Justin Greer |
 | Performer | Margot de+la+Barre |
 | Performer | Mark Ledbetter |
@@ -999,18 +1575,77 @@ No pre-Broadway engagement recorded.
 | Ship's Passenger | Kristen Beth Williams |
 | Ship's Passenger | Linda Mugleston |
 | Ship's Passenger | Nikki Renee Daniels |
+| Unnamed role | Stephanie J Block |
+| Unnamed role | Tari Kelly |
+| Unnamed role | Bill English |
+| Unnamed role | Colin Donnell |
+| Unnamed role | Ed Dixon |
+| Unnamed role | Erin Mackey |
+| Unnamed role | Jeffrey Schecter |
+| Unnamed role | John Horton |
+| Unnamed role | Joyce Chittick |
+| Unnamed role | Julie Halston |
+| Unnamed role | Kelly Bishop |
+| Unnamed role | Robert Creighton |
+| Unnamed role | Robert Petkoff |
 | Virtue | Joyce Chittick |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy Crocker; Lord Evelyn Oakleigh | Josh Franklin | Understudy/Swing |
+| Captain; Elisha Whitney | William Ryall | Understudy/Swing |
+| Erma | Joyce Chittick | Understudy/Swing |
+| Hope Harcourt | Nikki Renee Daniels | Understudy/Swing |
+| John; Luke | Daniel J Edwards | Understudy/Swing |
+| Moonface Martin | Robert Creighton | Understudy/Swing |
+| Mrs. Evangeline Harcourt | Linda Mugleston | Understudy/Swing |
+| Purser | Clyde Alves | Understudy/Swing |
+| Reno Sweeney | Tari Kelly | Understudy/Swing |
+| Swing | Justin Greer | Understudy/Swing |
+| Swing | Margot de+la+Barre | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chastity | Brittany Marcin | Replacement Performer |
+| Chastity | Kearran Giovanni | Replacement Performer |
+| Crew; A Photographer; Passenger; Luke; Purser | Brandon Bieber | Replacement Performer |
+| Crew; Henry T. Dobson; Passenger; Quartet; Captain; Elisha Whitney; Moonface Martin | Gary Lindemann | Replacement Performer |
+| Crew; Passenger | Brandon Rubendall | Replacement Performer |
+| Crew; Reporter; Passenger | Lawrence Alexander | Replacement Performer |
+| Erma | Shina Ann Morris | Replacement Performer |
+| Erma; Mrs. Evangeline Harcourt | Tari Kelly | Replacement Performer |
+| Fred; Crew; Passenger; Quartet; Billy Crocker; Lord Evelyn Oakleigh | Derek Hanson | Replacement Performer |
+| John | Andrew Cao | Replacement Performer |
+| Luke | Clyde Alves | Replacement Performer |
+| Old Lady in a Wheelchair; Passenger; Mrs. Evangeline Harcourt | Leslie Becker | Replacement Performer |
+| Passenger; Hope Harcourt | Mary Michael Patterson | Replacement Performer |
+| Passenger; Reno Sweeney | Janine DiVita | Replacement Performer |
+| Passenger; Reno Sweeney | Kiira Schmidt | Replacement Performer |
+| Purser | Justin Greer | Replacement Performer |
+| Reno Sweeney | Kristen Beth Williams | Replacement Performer |
+| Swing; Billy Crocker; Captain; Lord Evelyn Oakleigh; Moonface Martin | Mark Ledbetter | Replacement Performer |
+| Swing; Erma | Vanessa Sonon | Replacement Performer |
+| Swing; Hope Harcourt | Michelle Lookadoo | Replacement Performer |
+| Virtue | Kaitlin Mesh | Replacement Performer |
+| Virtue; Swing; Erma | Hayley Podschun | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Bill Elliott |
+| Associate Conductor | David Gursky |
+| Conductor | James Lowe |
+| Musical Director | James Lowe |
+| Musical Supervisor | Rob Fisher |
+| Original Orchestrations | Michael Gibson |
+| Vocal Arrangements | Rob Fisher |
 | composer | Cole Porter |
 | dance music arranger | David Chase |
 | musical director | James Lowe |
@@ -1022,6 +1657,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | David Eggers |
+| Associate Choreographer | Vince Pesce |
+| Associate Director | Marc Bruni |
+| Choreographer | Kathleen Marshall |
+| Director | Kathleen Marshall |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Associate Managing Director | Greg Backstrom |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen, Thomas Mygatt |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant choreographer | David Eggers |
 | associate choreographer | Vince Pesce |
 | associate director | Marc Bruni |
@@ -1034,6 +1683,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Gina Scherr |
+| Assistant Set Designer | Erica Hemminger |
+| Assistant Sound Designer | John Emmett O'Brien |
+| Associate Costume Designer | Sara Jean Tosetti |
+| Associate Lighting Designer | Paul Toben |
+| Associate Wig and Hair Designer | Giovanna Calabretta |
+| Costume Design | Martin Pakledinaz |
+| Hair & Wig Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Derek McLane |
+| Sound Design | Brian Ronan |
 | assistant scenic designer | Erica Hemminger |
 | assistant sound designer | John Emmett O'Brien |
 | associate costume designer | Sara Jean Tosetti |
@@ -1050,6 +1711,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Dave Solomon |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Doug Gaeta, Karl Baudendistel |
+| Executive Producer | Sydney Beers |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amanda De Souza, Amy Kass, Jessica Johnson, Matt Polk, Seena Hodges |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Inc. Spotco |
 | assistant company manager | David Solomon |
 | casting | Stephen Kopel |
@@ -1063,6 +1734,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Rachel Bauder |
+| Production Stage Manager | Peter Hanson |
+| Stage Manager | Jon Krause |
 | production stage manager | Peter Hanson |
 | stage manager | Jon Krause |
 
@@ -1070,6 +1744,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Jeffrey Carney |
+| Drums | John Redsecker |
+| Guitar | Andrew Schwartz, Eric B Davis |
+| Percussion | Bill Hayes |
+| Piano | David Gursky |
+| Reeds | David Young, Giuseppe Fusco, James Ercole, John Winder, Ralph Olsen, Ronald Jannelli |
+| Trombone | Larry Farrell, Mark Patterson, Robert Fournier, Wayne Goodman |
+| Trumpet | Earl Gardner, Ken Rampton, Stu Satalof |
 | bass | Jeffrey Carney |
 | drums | John Redsecker |
 | guitar | Eric Davis |
@@ -1083,6 +1765,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Justin Greer |
+| Co-author of the Original Book | Howard Lindsay, Russel Crouse |
+| Dance Arrangements | David Chase |
+| Dance Captain | Jennifer Savelli |
+| Flying | Flying by Foy |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Seymour Red Press |
+| New Book | John Weidman, Timothy Crouse |
+| Original Book | Guy Bolton, P G Wodehouse |
+| Photographer | Joan Marcus |
+| Properties Coordinator | Kathy FabianPropstar |
+| Roundabout Technical Supervisor | Steve Beers |
+| Synthesizer Programmer | Bruce Samuels |
 | assistant dance captain | Justin Greer |
 | bookwriter | P G Wodehouse |
 | bookwriter (revised book (1987)) | John Weidman |
@@ -1141,11 +1838,9 @@ Five versions of the libretto of Anything Goes exist: the original 1934 libretto
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

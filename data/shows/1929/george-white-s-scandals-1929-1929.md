@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Apollo Theatre"
+      city: "New York"
+      start: "1929-09-23"
+      end: "1930-02-08"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Apollo Theatre"
-        city: "London"
-        start: "1929-09-23"
-        end: "1930-02-08"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -578,6 +578,14 @@ people:
       role: "musical director"
       name: "William Daly"
       person_id: "110464"
+    - department: "music"
+      role: "Musical Director"
+      name: "William Daly"
+      person_id: "110464"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Maurice DePackh"
+      person_id: "77127"
     - department: "direction"
       role: "choreographer"
       name: "Florence Wilson"
@@ -590,11 +598,54 @@ people:
       role: "art director"
       name: "Gustave Weidhaus"
       person_id: "42286"
+    - department: "direction"
+      role: "Staging"
+      name: "George White"
+      person_id: "39604"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Florence Wilson"
+      person_id: "34315"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Merriel Abbott"
+      person_id: "78284"
+    - department: "direction"
+      role: "Art Director"
+      name: "Gustave Weidhaus"
+      person_id: "42286"
     - department: "design"
       role: "costume designer"
       name: "Max Weldy"
       person_id: "77436"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Max Weldy"
+      person_id: "77436"
+    - department: "design"
+      role: "Costume Design"
+      name: "Schneider Anderson Company"
+      person_id: "98909"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cora MacGeachy"
+      person_id: "19689"
+    - department: "design"
+      role: "Costume Design"
+      name: "Orry Kelly"
+      person_id: "86174"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+  producers:
+    - role: "Producer"
+      name: "George White"
+      person_id: "39604"
   crew: []
   orchestra: []
   replacements: []
@@ -627,12 +678,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -641,7 +690,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -659,7 +707,7 @@ sources:
 
 # George White's Scandals [1929]
 
-*Original revue · opened 23 September 1929 at the Apollo Theatre, London*
+*Original revue · opened 23 September 1929 at the Apollo Theatre, New York*
 
 ## Summary
 
@@ -672,20 +720,17 @@ Several dozen of George Gershwin's songs first appeared in the 1920–24 edition
 | --- | --- |
 | Opened | 1929-09-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-02-08 |
 | Performances | 161 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Apollo Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Apollo Theatre | London | 1929-09-23 | 1930-02-08 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -774,10 +819,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | William Daly |
+| Orchestrations | Maurice DePackh |
 | composer | George White |
 | musical director | William Daly |
 | orchestrator | Maurice DePackh |
@@ -786,6 +837,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Art Director | Gustave Weidhaus |
+| Choreographer | Florence Wilson, Merriel Abbott |
+| Staging | George White |
 | art director | Gustave Weidhaus |
 | choreographer | Florence Wilson |
 | director (staging) | George White |
@@ -794,11 +848,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks Costume Company, Charles LeMaire, Cora MacGeachy, Max Weldy, Orry Kelly, Schneider Anderson Company |
 | costume designer | Max Weldy |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George White |
 
 ## Stage Crew
 
@@ -810,7 +867,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | George White, William K Wells |
+| Featured Songs | Ray Henderson |
+| Featured Songs with Lyrics | Lew Brown |
+| Lyrics | Cliff Friend, George White, Irving Caesar |
+| Music | Cliff Friend, George White |
 
 ## Box Office
 
@@ -831,7 +894,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -840,9 +902,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

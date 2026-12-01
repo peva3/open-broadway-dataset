@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-10-17"
-  closing: null
+  closing: "1936-10-31"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1936-10-17"
-      end: null
+      end: "1936-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Stanley"
+      performer: "William F Walker"
+      person_id: "110591"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,12 +178,23 @@ people:
       role: "director (staging)"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Staging"
+      name: "Melville Burke"
+      person_id: "78147"
     - department: "design"
       role: "scenic designer"
       name: "Nat Karson"
       person_id: "83728"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nat Karson"
+      person_id: "83728"
   producers:
     - role: "producer"
+      name: "Sam Byrd"
+      person_id: "98048"
+    - role: "Producer"
       name: "Sam Byrd"
       person_id: "98048"
   crew: []
@@ -215,7 +233,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -245,12 +262,13 @@ sources:
 | --- | --- |
 | Opened | 1936-10-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-10-31 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -278,6 +296,7 @@ No pre-Broadway engagement recorded.
 | Paul Grimm | Sam Byrd |
 | Richard Arlington | George Baxter |
 | Rufus Nile | Harold Gould |
+| Stanley | William F Walker |
 | Stanley | William Walker |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -285,6 +304,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -294,18 +317,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Nat Karson |
 | scenic designer | Nat Karson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam Byrd |
 | producer | Sam Byrd |
 
 ## Stage Crew
@@ -320,6 +346,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Samson Raphaelson |
 | playwright | Samson Raphaelson |
 
 ## Box Office
@@ -340,7 +367,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

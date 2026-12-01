@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1960-04-27"
       end: "1960-12-10"
@@ -318,7 +318,162 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Riff"
+      performer: "Tom Hasson"
+      person_id: "pbp-tomhasson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carmine Terra"
+      person_id: "14654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lenny Dale"
+      person_id: "pbp-lennydale"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anybodys"
+      performer: "Patricia Birch"
+      person_id: "86926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marc Scott"
+      person_id: "72056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indio"
+      performer: "Bob Avian"
+      person_id: "11920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiger"
+      performer: "Richard Corrigan"
+      person_id: "pbp-richardcorrigan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gee-Tar"
+      performer: "Glenn Gibson"
+      person_id: "pbp-glenngibson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie"
+      performer: "Barbara Monte Britton"
+      person_id: "8330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estella"
+      performer: "Danii Prior"
+      person_id: "21133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moose"
+      performer: "Marc Scott"
+      person_id: "72056"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tony"
+      performer: "Robert Kole"
+      person_id: "94356"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita; Rosalia"
+      performer: "Genii Prior"
+      person_id: "38151"
+      covers: null
+      start: null
+      end: null
+    - character: "Riff"
+      performer: "Glenn Gibson"
+      person_id: "pbp-glenngibson"
+      covers: null
+      start: null
+      end: null
+    - character: "A-Rab"
+      performer: "Barry Burns"
+      person_id: "8514"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby John"
+      performer: "Sterling Clark"
+      person_id: "101448"
+      covers: null
+      start: null
+      end: null
+    - character: "Action"
+      performer: "Vince Baggetta"
+      person_id: "107375"
+      covers: null
+      start: null
+      end: null
+    - character: "Anybodys"
+      performer: "Sandy Leeds"
+      person_id: "98549"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo"
+      performer: "Ben Vargas"
+      person_id: "9325"
+      covers: null
+      start: null
+      end: null
+    - character: "Chino"
+      performer: "Marc Scott"
+      person_id: "72056"
+      covers: null
+      start: null
+      end: null
+    - character: "Doc; Schrank"
+      performer: "Ross Hertz"
+      person_id: "96397"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladhand; Krupke"
+      performer: "Larry Pool"
+      person_id: "64773"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Deal"
+      performer: "Eddie Miller"
+      person_id: "26786"
+      covers: null
+      start: null
+      end: null
+    - character: "Anybodys; Maria"
+      performer: "Judy Aldene"
+      person_id: "60759"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -338,6 +493,22 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph Lewis"
+      person_id: "59769"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Irwin Kostal"
+      person_id: "48834"
     - department: "direction"
       role: "assistant to the director"
       name: "Gerald Freedman"
@@ -358,6 +529,30 @@ people:
       role: "assistant to the choreographer"
       name: "Wallace Seibert"
       person_id: "108849"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Co-Choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Assistant Dance Director"
+      name: "Howard Jeffrey"
+      person_id: "47444"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Wallace Seibert"
+      person_id: "108849"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -374,6 +569,18 @@ people:
       role: "sound designer"
       name: "Inc. Sound Associates"
       person_id: "100647"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Harold S Prince"
@@ -381,6 +588,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "assistant stage manager"
       name: "Arthur Rubin"
@@ -391,8 +604,56 @@ people:
     - role: "stage manager"
       name: "Ross Hertz"
       person_id: "96397"
+    - role: "Production Stage Manager"
+      name: "Joe Calvan"
+      person_id: "56263"
+    - role: "Stage Manager"
+      name: "Ross Hertz"
+      person_id: "96397"
+    - role: "Stage Manager"
+      name: "Larry Pool"
+      person_id: "64773"
+    - role: "Assistant Stage Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Eddie Gasper"
+      person_id: "26738"
+      character: "Action"
+    - role: "Replacement Performer"
+      name: "Genii Prior"
+      person_id: "38151"
+      character: "Anita"
+    - role: "Replacement Performer"
+      name: "Carmine Terra"
+      person_id: "14654"
+      character: "Bernardo"
+    - role: "Replacement Performer"
+      name: "Vince Baggetta"
+      person_id: "107375"
+      character: "Chino"
+    - role: "Replacement Performer"
+      name: "Douglas Clarke"
+      person_id: "25648"
+      character: "Gee-Tar; Riff"
+    - role: "Replacement Performer"
+      name: "Arthur Rubin"
+      person_id: "7274"
+      character: "Gladhand; Krupke"
+    - role: "Replacement Performer"
+      name: "Jan Canada"
+      person_id: "52381"
+      character: "Maria"
+    - role: "Replacement Performer"
+      name: "Keith Stewart"
+      person_id: "63025"
+      character: "Pepe"
+    - role: "Replacement Performer"
+      name: "Donald Corby"
+      person_id: "24210"
+      character: "Tony"
 box_office:
   source: null
   first_week: null
@@ -422,11 +683,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -449,7 +708,7 @@ sources:
 
 # West Side Story
 
-*Original musical · opened 27 April 1960 at the Winter Garden Theatre (Broadway), New York*
+*Original musical · opened 27 April 1960 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -463,11 +722,12 @@ The original 1957 Broadway production, directed and choreographed by Robbins, ma
 | --- | --- |
 | Opened | 1960-04-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-12-10 |
 | Performances | 249 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -483,6 +743,7 @@ No pre-Broadway engagement recorded.
 | Anita | Allyn Ann McLerie |
 | Anxious | Danii Prior |
 | Anybodys | Pat Birch |
+| Anybodys | Patricia Birch |
 | Baby John | Barry Burns |
 | Bernardo | George Marcy |
 | Big Deal | Martin Charnin |
@@ -493,10 +754,13 @@ No pre-Broadway engagement recorded.
 | Consuela | Genii Prior |
 | Diesel | Donald Corby |
 | Doc | Albert M Ottenheimer |
+| Estella | Danii Prior |
 | Francisca | Anna Marie Moylan |
 | Gee-Tar | Doug Clarke |
+| Gee-Tar | Glenn Gibson |
 | Gladhand | Ross Hertz |
 | Graziella | Sandy Leeds |
+| Indio | Bob Avian |
 | Indio | Robert Avian |
 | Krupke | Arthur Rubin |
 | Krupke | Roger Franklin |
@@ -505,31 +769,68 @@ No pre-Broadway engagement recorded.
 | Maria | Carol Lawrence |
 | Maria | Jan Canada |
 | Minnie | Barbara Monte |
+| Minnie | Barbara Monte Britton |
 | Moose | Carmine Terra |
+| Moose | Marc Scott |
 | Mouth Piece | Eddie Miller |
 | Nibbles | Ed Dutton |
 | Pauline | Judy Aldene |
 | Pepe | Ben Vargas |
 | Riff | Thomas Hasson |
+| Riff | Tom Hasson |
 | Rosalia | Gloria Lambert |
 | Schrank | Ted Gunther |
 | Snowboy | Eddie Gasper |
 | Teresita | Hope Clarke |
 | Tiger | Dick Corrigan |
+| Tiger | Richard Corrigan |
 | Tony | Larry Kert |
 | Toro | Kent Thomas |
+| Unnamed role | Carmine Terra |
+| Unnamed role | Marc Scott |
+| Unnamed role | Lenny Dale |
 | Velma | Audrey Hays |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A-Rab | Barry Burns | Understudy/Swing |
+| Action | Vince Baggetta | Understudy/Swing |
+| Anita; Rosalia | Genii Prior | Understudy/Swing |
+| Anybodys | Sandy Leeds | Understudy/Swing |
+| Anybodys; Maria | Judy Aldene | Understudy/Swing |
+| Baby John | Sterling Clark | Understudy/Swing |
+| Bernardo | Ben Vargas | Understudy/Swing |
+| Big Deal | Eddie Miller | Understudy/Swing |
+| Chino | Marc Scott | Understudy/Swing |
+| Doc; Schrank | Ross Hertz | Understudy/Swing |
+| Gladhand; Krupke | Larry Pool | Understudy/Swing |
+| Riff | Glenn Gibson | Understudy/Swing |
+| Tony | Robert Kole | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Action | Eddie Gasper | Replacement Performer |
+| Anita | Genii Prior | Replacement Performer |
+| Bernardo | Carmine Terra | Replacement Performer |
+| Chino | Vince Baggetta | Replacement Performer |
+| Gee-Tar; Riff | Douglas Clarke | Replacement Performer |
+| Gladhand; Krupke | Arthur Rubin | Replacement Performer |
+| Maria | Jan Canada | Replacement Performer |
+| Pepe | Keith Stewart | Replacement Performer |
+| Tony | Donald Corby | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Irwin Kostal, Leonard Bernstein, Sid Ramin |
+| Musical Director | Joseph Lewis |
 | composer | Leonard Bernstein |
 | lyricist | Stephen Sondheim |
 | musical director | Joseph Lewis |
@@ -539,6 +840,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Director | Howard Jeffrey |
+| Assistant to the Choreographer | Wallace Seibert |
+| Assistant to the Director | Gerald Freedman |
+| Choreographer | Jerome Robbins |
+| Co-Choreographer | Peter Gennaro |
+| Director | Jerome Robbins |
 | assistant dance director | Howard Jeffrey |
 | assistant to the choreographer | Wallace Seibert |
 | assistant to the director | Gerald Freedman |
@@ -549,6 +856,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Irene Sharaff |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -558,6 +868,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Judith Abbott |
+| Company Manager | Emmett R Callahan |
+| General Manager | Carl Fisher |
+| Press Representative | Lewis Harmon, Mary Bryant, Sol Jacobson |
+| Producer | Harold Prince, Robert E Griffith |
 | advertising | Ingram Ash |
 | casting | Judith Abbott |
 | company manager | Emmett R Callahan |
@@ -570,6 +886,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Arthur Rubin |
+| Production Stage Manager | Joe Calvan |
+| Stage Manager | Larry Pool, Ross Hertz |
 | assistant stage manager | Arthur Rubin |
 | production stage manager | Joe Calvan |
 | stage manager | Ross Hertz |
@@ -582,6 +901,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Oliver Smith | Robert O'Hearn |
+| Book | Arthur Laurents |
+| From a concept | Jerome Robbins |
+| Lyrics | Stephen Sondheim |
+| Music | Leonard Bernstein |
+| Produced by Arrangement with | Roger L Stevens |
+| Production Associate | Sylvia Drulie |
 | assistant to oliver smith | Robert O'Hearn |
 | bookwriter | Arthur Laurents |
 | source material (based on concept) | Jerome Robbins |
@@ -612,14 +938,13 @@ The next day, Maria is in a very happy mood at the bridal shop, as she anticipat
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

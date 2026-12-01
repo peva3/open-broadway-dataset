@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-10-09"
   opening: "1980-10-16"
   closing: "1981-02-08"
 counts:
-  previews: null
+  previews: 8
   performances: 133
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1980-10-16"
       end: "1981-02-08"
@@ -331,7 +331,111 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sandy Dean; Singer"
+      performer: "Michael Cone"
+      person_id: "78545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Ashton; Singer"
+      performer: "Betsy Craig"
+      person_id: "10383"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mr. Lundie"
+      performer: "Jack Dabdoub"
+      person_id: "50175"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Beaton"
+      performer: "Eric Nesbitt"
+      person_id: "31215"
+      covers: null
+      start: null
+      end: null
+    - character: "Fiona MacLaren"
+      performer: "Linda Wonneberger"
+      person_id: "67839"
+      covers: null
+      start: null
+      end: null
+    - character: "Maggie Anderson"
+      performer: "Amy Danis"
+      person_id: "4353"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Beaton"
+      performer: "Tom Fowler"
+      person_id: "105395"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank"
+      performer: "Larry French"
+      person_id: "64697"
+      covers: null
+      start: null
+      end: null
+    - character: "Angus McGuffie; Sandy Dean"
+      performer: "Michael Hayward Jones"
+      person_id: "78758"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeff Douglas"
+      performer: "Mark Herrier"
+      person_id: "74663"
+      covers: null
+      start: null
+      end: null
+    - character: "Fiona MacLaren; Jane Ashton"
+      performer: "Linda Hohenfeld"
+      person_id: "67763"
+      covers: null
+      start: null
+      end: null
+    - character: "Archie Beaton"
+      performer: "Kenneth Kantor"
+      person_id: "63371"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Dalrymple"
+      performer: "Joseph Kolinski"
+      person_id: "59737"
+      covers: null
+      start: null
+      end: null
+    - character: "Meg Brockie"
+      performer: "Diane Pennington"
+      person_id: "23404"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean MacLaren"
+      performer: "Holly Reeve"
+      person_id: "47158"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew MacLaren; Mr. Lundie"
+      performer: "Casper Roos"
+      person_id: "15258"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Albright"
+      performer: "Mark Zimmerman"
+      person_id: "74853"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -355,6 +459,30 @@ people:
       role: "vocal music arranger"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Musical Director"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Thomas Helm"
+      person_id: "104529"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Mack Schlefer"
+      person_id: "71197"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Wally Harper"
+      person_id: "108876"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Agnes De Mille"
@@ -367,6 +495,22 @@ people:
       role: "director"
       name: "Vivian Matalon"
       person_id: "108185"
+    - department: "direction"
+      role: "Director"
+      name: "Vivian Matalon"
+      person_id: "108185"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "Miss De Mille's Choreography Re-created by"
+      name: "James Jamieson"
+      person_id: "51710"
     - department: "design"
       role: "hair designer"
       name: "Paul Huntley"
@@ -383,6 +527,30 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael J Hotopp"
+      person_id: "78792"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul dePass"
+      person_id: "pbp-pauldepass"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "The Shubert Organization"
@@ -390,6 +558,18 @@ people:
     - role: "producer (original producer)"
       name: "Wolf Trap"
       person_id: "112074"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Original Producer"
+      name: "Wolf Trap"
+      person_id: "112074"
+    - role: "Executive Producer Representing Wolf Trap"
+      name: "Craig Hankenson"
+      person_id: "pbp-craighankenson"
   crew:
     - role: "assistant stage manager"
       name: "David Rosenberg"
@@ -400,6 +580,15 @@ people:
     - role: "production stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "Production Stage Manager"
+      name: "Joe Lorden"
+      person_id: "56387"
+    - role: "Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "Assistant Stage Manager"
+      name: "David Rosenberg"
+      person_id: "22213"
   orchestra: []
   replacements: []
 box_office:
@@ -476,11 +665,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -505,7 +691,7 @@ sources:
 
 # Brigadoon
 
-*Revival musical · opened 16 October 1980 at the Majestic Theatre (Broadway), New York*
+*Revival musical · opened 16 October 1980 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -517,12 +703,13 @@ The original production opened at the Ziegfeld Theatre on Broadway in 1947 and r
 | Field | Value |
 | --- | --- |
 | Opened | 1980-10-16 |
-| Previewed from | — |
+| Previewed from | 1980-10-09 |
+| Previews | 8 |
 | Closed | 1981-02-08 |
 | Performances | 133 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -558,11 +745,13 @@ No pre-Broadway engagement recorded.
 | Fiona MacLaren | Meg Bussert |
 | Frank | Mark Herrier |
 | Harry Beaton | John Curry |
+| Jane Ashton; Singer | Betsy Craig |
 | Jean MacLaren | Mollie Smith |
 | Jeff Douglas | Mark Zimmerman |
 | Maggie Anderson | Marina Eglevsky |
 | Meg Brockie | Elaine Hausman |
 | Mr. Lundie | Frank Hamilton |
+| Sandy Dean; Singer | Michael Cone |
 | Singer | Betsy Craig |
 | Singer | Cheryl Russell |
 | Singer | Diane Pennington |
@@ -581,12 +770,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew MacLaren; Mr. Lundie | Casper Roos | Understudy/Swing |
+| Angus McGuffie; Sandy Dean | Michael Hayward Jones | Understudy/Swing |
+| Archie Beaton | Kenneth Kantor | Understudy/Swing |
+| Charlie Dalrymple | Joseph Kolinski | Understudy/Swing |
+| Fiona MacLaren | Linda Wonneberger | Understudy/Swing |
+| Fiona MacLaren; Jane Ashton | Linda Hohenfeld | Understudy/Swing |
+| Frank | Larry French | Understudy/Swing |
+| Harry Beaton | Tom Fowler | Understudy/Swing |
+| Harry Beaton | Eric Nesbitt | Understudy/Swing |
+| Jean MacLaren | Holly Reeve | Understudy/Swing |
+| Jeff Douglas | Mark Herrier | Understudy/Swing |
+| Maggie Anderson | Amy Danis | Understudy/Swing |
+| Meg Brockie | Diane Pennington | Understudy/Swing |
+| Mr. Lundie | Jack Dabdoub | Understudy/Swing |
+| Tommy Albright | Mark Zimmerman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Thomas Helm |
+| Music Orchestrations | Mack Schlefer, William David Brohn |
+| Musical Director | Wally Harper |
+| Musical Supervisor | Earl Shendell |
+| Vocal Arrangements | Wally Harper |
 | assistant conductor | Thomas Helm |
 | composer | Frederick Loewe |
 | musical supervisor | Earl Shendell |
@@ -597,6 +811,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Director | Vivian Matalon |
+| Miss De Mille's Choreography Re-created by | James Jamieson |
+| Musical Staging | Agnes de+Mille |
 | choreographer (musical staging) | Agnes De Mille |
 | choreographer (recreation) | James Jamieson |
 | director | Vivian Matalon |
@@ -605,6 +823,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stanley Simmons |
+| Hair Design | Paul Huntley |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Michael J Hotopp, Paul dePass |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Stanley Simmons |
 | hair designer | Paul Huntley |
 | lighting designer | Thomas Skelton |
@@ -614,6 +837,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate General Manager | Charlotte W Wilcox |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Hans Hortig |
+| Executive Producer Representing Wolf Trap | Craig Hankenson |
+| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
+| General Press Representative | Fred Nathan |
+| Original Producer | Wolf Trap |
+| Press Representative | Louise Weiner Ment |
+| Producer | The Shubert Organization, Zev Buffman |
 | advertising | Ash  LeDonne |
 | associate general manager | Charlotte W Wilcox |
 | casting | Barry Moss |
@@ -628,6 +861,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Rosenberg |
+| Production Stage Manager | Joe Lorden |
+| Stage Manager | Jack Gianino |
 | assistant stage manager | David Rosenberg |
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
@@ -640,6 +876,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Alan Jay Lerner |
+| Dance Captain | John Giffin |
+| Dialect Coach | Elizabeth Smith |
+| Lyrics | Alan Jay Lerner |
+| Music | Frederick Loewe |
+| Photographer | Martha Swope |
 | assistant to miss de mille | "ii" David Evans |
 | bookwriter | Alan Jay Lerner |
 | dance captain | John Giffin |
@@ -677,14 +919,12 @@ The group leaves to go to the wedding, which opens with the clans coming in from
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

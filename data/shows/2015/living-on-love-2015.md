@@ -13,8 +13,8 @@ dates:
   opening: "2015-04-20"
   closing: "2015-05-03"
 counts:
-  previews: null
-  performances: 0
+  previews: 21
+  performances: 16
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -100,7 +100,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Puccini"
+      performer: "Trixie"
+      person_id: "pbp-trixie"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Robert Samson"
+      performer: "Matt Bailey"
+      person_id: "76548"
+      covers: null
+      start: null
+      end: null
+    - character: "Bruce; Eric; Vito De Angelis"
+      performer: "Bob Stillman"
+      person_id: "12160"
+      covers: null
+      start: null
+      end: null
+    - character: "Raquel De Angelis"
+      performer: "Donna English"
+      person_id: "24444"
+      covers: null
+      start: null
+      end: null
+    - character: "Iris Peabody"
+      performer: "Allison Layman"
+      person_id: "3871"
+      covers: null
+      start: null
+      end: null
+    - character: "Puccini"
+      performer: "Rocco"
+      person_id: "pbp-rocco"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +149,14 @@ people:
       role: "director"
       name: "Kathleen Marshall"
       person_id: "62518"
+    - department: "direction"
+      role: "Director"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David Eggers"
+      person_id: "21695"
     - department: "design"
       role: "scenic design"
       name: "Derek McLane"
@@ -128,6 +173,46 @@ people:
       role: "sound design"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Wig & Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Jason Sherwood"
+      person_id: "53189"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Benjamin Furiga"
+      person_id: "9397"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
   producers:
     - role: "producer"
       name: "John Yonover"
@@ -138,7 +223,43 @@ people:
     - role: "producer (in association with)"
       name: "Williamstown Theatre Festival"
       person_id: "111746"
-  crew: []
+    - role: "Producer"
+      name: "Scott Landis"
+      person_id: "99011"
+    - role: "Producer"
+      name: "Philip Morgaman"
+      person_id: "89800"
+    - role: "Producer"
+      name: "Ryan Chang"
+      person_id: "pbp-ryanchang"
+    - role: "Producer"
+      name: "Just+For+Laughs+Theatricals"
+      person_id: "61553"
+    - role: "Producer"
+      name: "Glass Half Full Productions"
+      person_id: "pbp-glasshalffullproductions"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Judith M. Box"
+      person_id: "pbp-judithmbox"
+    - role: "Producer"
+      name: "No Soucy Productions"
+      person_id: "pbp-nosoucyproductions"
+    - role: "Producer"
+      name: "Alix Ritchie/John Yonover"
+      person_id: "pbp-alixritchiejohnyonover"
+    - role: "Producer"
+      name: "The Williamstown Theatre Festival"
+      person_id: "pbp-thewilliamstowntheatrefestival"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Assistant Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
   orchestra: []
   replacements: []
 box_office:
@@ -195,12 +316,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -228,8 +346,9 @@ sources:
 | --- | --- |
 | Opened | 2015-04-20 |
 | Previewed from | 2015-04-01 |
+| Previews | 21 |
 | Closed | 2015-05-03 |
-| Performances | unknown |
+| Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
@@ -248,6 +367,7 @@ No pre-Broadway engagement recorded.
 | Eric | Scott Robertson |
 | Iris Peabody | Allison Layman |
 | Iris Peabody | Anna Chlumsky |
+| Puccini | Trixie |
 | Raquel De Angelis | Donna English |
 | Raquel De Angelis | Renee Fleming |
 | Robert Samson | Jerry O'Connell |
@@ -258,7 +378,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bruce; Eric; Vito De Angelis | Bob Stillman | Understudy/Swing |
+| Iris Peabody | Allison Layman | Understudy/Swing |
+| Puccini | Rocco | Understudy/Swing |
+| Raquel De Angelis | Donna English | Understudy/Swing |
+| Robert Samson | Matt Bailey | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -268,6 +398,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | David Eggers |
+| Director | Kathleen Marshall |
 | director | Kathleen Marshall |
 | producer (artistic director emeritus, williamstown theatre festival) | Jenny Gersten |
 
@@ -275,6 +407,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Grace Laubacher |
+| Associate Costume Designer | Heather Lockard |
+| Associate Lighting Designer | John Viesta |
+| Associate Set Designer | Jason Sherwood |
+| Associate Sound Designer | Benjamin Furiga |
+| Costume Design | Michael Krass |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | Derek McLane |
+| Sound Design | Scott Lehrer |
+| Wig & Hair Design | Tom Watson |
 | costume design | Michael Krass |
 | lighting design | Peter Kaczorowski |
 | scenic design | Derek McLane |
@@ -284,13 +426,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Casting | Calleri Casting, James Calleri |
+| Company Manager | Lizbeth Cone |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Amy Kass, Chris Boneau, Heath Schwartz |
+| Producer | Alix Ritchie/John Yonover, Glass Half Full Productions, Judith M. Box, Just+For+Laughs+Theatricals, No Soucy Productions, Philip Morgaman, Ryan Chang, Scott Landis, Stephanie P McClelland, The Williamstown Theatre Festival |
 | producer | John Yonover |
 | producer (in association with) | Williamstown Theatre Festival |
 | producer (producer, williamstown theatre festival) | Stephen M Kaus |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Stephen R Gruse |
+| Production Stage Manager | Beverly Jenkins |
 
 ## Orchestra
 
@@ -300,6 +451,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | Bill Berloni |
+| Based on the Play <i>Peccadillo</i> by | Garson Kanin |
+| General Management | Amy Jacobs, Bespoke Theatricals, Devin Keudell, Maggie Brohn, Nina Lannan |
+| Music Consultant | Rob Fisher |
+| Playwright | Joe DiPietro |
+| Prop Supervisor | Kathy FabianPropstar |
+| Technical Supervisor | Aurora Productions |
 | based on peccadillo by | Garson Kanin |
 | general management | Mandy Greenfield |
 | music consultant | Rob Fisher |
@@ -336,15 +494,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

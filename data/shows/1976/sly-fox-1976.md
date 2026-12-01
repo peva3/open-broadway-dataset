@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-12-07"
   opening: "1976-12-14"
   closing: "1978-02-19"
 counts:
-  previews: null
+  previews: 10
   performances: 495
   intermissions: 0
 runtime_minutes: null
@@ -149,12 +149,107 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Foxwell J. Sly; The Judge"
+      performer: "George C Scott"
+      person_id: "38473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vincent Gardenia"
+      person_id: "107424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Preston"
+      person_id: "94680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Gallery"
+      person_id: "51543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawyer Craven"
+      performer: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beth Austin"
+      person_id: "10277"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jethro Crouch"
+      performer: "Howland Chamberlin"
+      person_id: "47583"
+      covers: null
+      start: null
+      end: null
+    - character: "Foxwell J. Sly; The Judge"
+      performer: "John Ramsey"
+      person_id: "58399"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Fancy; Mrs. Truckle"
+      performer: "Sandra Seacat"
+      person_id: "98511"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Policeman; 2nd Policeman; Court Clerk"
+      performer: "Joel Simon"
+      person_id: "56618"
+      covers: null
+      start: null
+      end: null
+    - character: "Abner Truckle; The Chief of Police"
+      performer: "Willy Switkes"
+      person_id: "111834"
+      covers: null
+      start: null
+      end: null
+    - character: "Lawyer Craven; Simon Able"
+      performer: "Jeffrey Tambor"
+      person_id: "54361"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Crouch"
+      performer: "Robb Webb"
+      person_id: "93639"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Penn"
       person_id: "7233"
     - department: "design"
@@ -173,10 +268,35 @@ people:
       role: "make-up designer"
       name: "Vincent Callaghan"
       person_id: "107396"
+    - department: "design"
+      role: "Costume Design"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Vincent Callaghan"
+      person_id: "107396"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Bill Kellard"
+      person_id: "11175"
   producers:
     - role: "producer"
       name: "Martin Starger"
       person_id: "75371"
+    - role: "Producer"
+      name: "Lew Grade"
+      person_id: "pbp-lewgrade"
+    - role: "Producer"
+      name: "Martin Starger"
+      person_id: "75371"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "production stage manager"
       name: "Henry Velez"
@@ -187,8 +307,29 @@ people:
     - role: "stage manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "Production Stage Manager"
+      name: "Henry Velez"
+      person_id: "46426"
+    - role: "Stage Manager"
+      name: "Steven Shaw"
+      person_id: "101708"
+    - role: "Assistant Stage Manager"
+      name: "Joel Simon"
+      person_id: "56618"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Brooks Morton"
+      person_id: "13096"
+      character: "1st Policeman; Captain Crouch; Lawyer Craven"
+    - role: "Replacement Performer"
+      name: "Joel Simon"
+      person_id: "56618"
+      character: "Sly's Servant"
+    - role: "Replacement Performer"
+      name: "Darryl Croxton"
+      person_id: "21341"
+      character: "Sly's Servant; Simon Able"
 box_office:
   source: null
   first_week: null
@@ -233,11 +374,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -276,7 +414,8 @@ It premiered on Broadway December 14, 1976 at the Broadhurst Theatre. Directed b
 | Field | Value |
 | --- | --- |
 | Opened | 1976-12-14 |
-| Previewed from | — |
+| Previewed from | 1976-12-07 |
+| Previews | 10 |
 | Closed | 1978-02-19 |
 | Performances | 495 |
 | Intermissions | 0 |
@@ -300,8 +439,10 @@ No pre-Broadway engagement recorded.
 | Court Clerk | Howland Chamberlin |
 | Crouch's Servant | Guy King |
 | Foxwell J. Sly | George C Scott |
+| Foxwell J. Sly; The Judge | George C Scott |
 | Jethro Crouch | Jack Gilford |
 | Lawyer Craven | "i" John Heffernan |
+| Lawyer Craven | John Heffernan |
 | Miss Fancy | Gretchen Wyler |
 | Mrs. Truckle | Trish Van DeVere |
 | Simon Able | Hector Elizondo |
@@ -309,12 +450,33 @@ No pre-Broadway engagement recorded.
 | Sly's Servant | Jeffrey Tambor |
 | Sly's Servant | Sandra Seacat |
 | The Chief of Police | James Gallery |
+| Unnamed role | Beth Austin |
+| Unnamed role | Vincent Gardenia |
+| Unnamed role | George Spelvin |
+| Unnamed role | James Gallery |
+| Unnamed role | Robert Preston |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Policeman; 2nd Policeman; Court Clerk | Joel Simon | Understudy/Swing |
+| Abner Truckle; The Chief of Police | Willy Switkes | Understudy/Swing |
+| Captain Crouch | Robb Webb | Understudy/Swing |
+| Foxwell J. Sly; The Judge | John Ramsey | Understudy/Swing |
+| Jethro Crouch | Howland Chamberlin | Understudy/Swing |
+| Lawyer Craven; Simon Able | Jeffrey Tambor | Understudy/Swing |
+| Miss Fancy; Mrs. Truckle | Sandra Seacat | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Policeman; Captain Crouch; Lawyer Craven | Brooks Morton | Replacement Performer |
+| Sly's Servant | Joel Simon | Replacement Performer |
+| Sly's Servant; Simon Able | Darryl Croxton | Replacement Performer |
 
 ## Music
 
@@ -324,12 +486,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Penn |
 | director | Arthur Penn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Bill Kellard |
+| Costume Design | Albert Wolsky |
+| Lighting Design | George Jenkins |
+| Make-Up Design | Vincent Callaghan |
 | assistant costume designer | Bill Kellard |
 | costume designer | Albert Wolsky |
 | make-up designer | Vincent Callaghan |
@@ -339,6 +506,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Cathy Perry, Mike Mones, The Blaine Thompson Agency |
+| Casting Consultant | Shirley Rich |
+| Company Manager | Manny Kladitis |
+| General Manager | Eugene V Wolsk |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Susan L Schulman |
+| Producer | Lew Grade, Martin Starger, The Shubert Organization |
 | advertising | Cathy Perry |
 | casting consultant | Shirley Rich |
 | company manager | Manny Kladitis |
@@ -351,6 +525,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joel Simon |
+| Production Stage Manager | Henry Velez |
+| Stage Manager | Steven Shaw |
 | assistant stage manager | Joel Simon |
 | production stage manager | Henry Velez |
 | stage manager | Steven Shaw |
@@ -363,6 +540,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Volpone" | Ben Jonson |
+| Production Design | George Jenkins |
+| Technical Advisor | Mitch Miller |
+| Writer | Larry Gelbart |
 | playwright | Larry Gelbart |
 | source material (based on play) | Ben Jonson |
 | technical advisor | Mitch Miller |
@@ -391,15 +572,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

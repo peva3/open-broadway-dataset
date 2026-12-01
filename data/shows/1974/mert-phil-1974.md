@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-10-14"
   opening: "1974-10-30"
   closing: "1974-12-08"
 counts:
-  previews: null
+  previews: 14
   performances: 41
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1974-10-30"
       end: "1974-12-08"
@@ -107,12 +107,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "George; Phil"
+      performer: "George Dzundza"
+      person_id: "38639"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucille; Mert"
+      performer: "Marcia Haufrecht"
+      person_id: "72154"
+      covers: null
+      start: null
+      end: null
+    - character: "Beauty Lady; Lavoris; Mother"
+      performer: "Lucy Lee Flippen"
+      person_id: "70030"
+      covers: null
+      start: null
+      end: null
+    - character: "Beauty Lady; Lavoris"
+      performer: "E Katherine Kerr"
+      person_id: "26144"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Papp"
       person_id: "59906"
     - department: "design"
@@ -131,11 +159,40 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Wig Design"
+      name: "Dorman Allison"
+      person_id: "24782"
+    - department: "design"
+      role: "Special Make-Up"
+      name: "Carl Fullerton"
+      person_id: "pbp-carlfullerton"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
@@ -148,6 +205,15 @@ people:
     - role: "production manager"
       name: "Ron Abbott"
       person_id: "95595"
+    - role: "Production Manager"
+      name: "Ron Abbott"
+      person_id: "95595"
+    - role: "Stage Manager"
+      name: "D W Koehler"
+      person_id: "20376"
+    - role: "Stage Manager"
+      name: "Michael Chambers"
+      person_id: "78531"
   orchestra: []
   replacements: []
 box_office:
@@ -179,12 +245,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -203,19 +266,20 @@ sources:
 
 # Mert & Phil
 
-*Original play · opened 30 October 1974 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 30 October 1974 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1974-10-30 |
-| Previewed from | — |
+| Previewed from | 1974-10-14 |
+| Previews | 14 |
 | Closed | 1974-12-08 |
 | Performances | 41 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -242,7 +306,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beauty Lady; Lavoris | E Katherine Kerr | Understudy/Swing |
+| Beauty Lady; Lavoris; Mother | Lucy Lee Flippen | Understudy/Swing |
+| George; Phil | George Dzundza | Understudy/Swing |
+| Lucille; Mert | Marcia Haufrecht | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -252,12 +325,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Papp |
 | director | Joseph Papp |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Santo Loquasto |
+| Special Make-Up | Carl Fullerton |
+| Wig Design | Dorman Allison |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | scenic designer | Santo Loquasto |
@@ -267,6 +346,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bernard Gersten |
+| General Manager | Robert Kamlot |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Faith Geer |
+| Producer | Joseph Papp, New York Shakespeare Festival |
 | associate producer | Bernard Gersten |
 | company manager | Patricia Carney |
 | general manager | Robert Kamlot |
@@ -278,6 +362,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Ron Abbott |
+| Stage Manager | D W Koehler, Michael Chambers |
 | production manager | Ron Abbott |
 | production stage manager | D W Koehler |
 | stage manager | Michael Chambers |
@@ -290,6 +376,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Loquasto | Edward Pisoni |
+| Assistant to Mrs. Aldredge | Hilary Rosenfeld |
+| Manager | Patricia Carney |
+| Music Consultant | Herbert Harris |
+| Writer | Anne Burr |
 | assistant to mr. allison | Kathy Jones |
 | assistant to mr. loquasto | Edward Pisoni |
 | assistant to mrs. aldredge | Hilary Rosenfeld |
@@ -314,8 +405,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -323,7 +412,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

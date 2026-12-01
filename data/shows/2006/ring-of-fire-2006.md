@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-02-08"
   opening: "2006-03-12"
   closing: "2006-04-30"
 counts:
-  previews: null
+  previews: 38
   performances: 57
   intermissions: 1
 runtime_minutes: null
@@ -198,7 +198,135 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Banjo, Dobro, Evoharp, Guitar, Harmonica, Mandolin"
+      performer: "David M Lutken"
+      person_id: "22016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keyboards, Mandolin"
+      performer: "Randy Redd"
+      person_id: "91389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Electric Guitar, Mandolin"
+      performer: "Eric Anthony"
+      person_id: "pbp-ericanthony"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fiddle, Mandolin"
+      performer: "Laurie Canaan"
+      person_id: "65176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bass"
+      performer: "Dan Immel"
+      person_id: "20667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drums"
+      performer: "Ronald R Krasinski"
+      person_id: "95795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Accordion, Keyboards"
+      performer: "Jeff Lisenby"
+      person_id: "54197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guitar, Cornet"
+      performer: "Brent Moyer"
+      person_id: "12760"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jeb; Jarrod"
+      performer: "Rod Weber"
+      person_id: "95273"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeb; Jason; David"
+      performer: "Jim Price"
+      person_id: "55538"
+      covers: null
+      start: null
+      end: null
+    - character: "Jason; David"
+      performer: "Scott Wakefield"
+      person_id: "99077"
+      covers: null
+      start: null
+      end: null
+    - character: "Jarrod"
+      performer: "Mark Luna"
+      person_id: "74714"
+      covers: null
+      start: null
+      end: null
+    - character: "Beth; Lari"
+      performer: "Sherrie Austin"
+      person_id: "99808"
+      covers: null
+      start: null
+      end: null
+    - character: "Cass"
+      performer: "Melanie Vaughan"
+      person_id: "78051"
+      covers: null
+      start: null
+      end: null
+    - character: "Cass; Lari"
+      performer: "Gail Bliss"
+      person_id: "37506"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeff; Randy"
+      performer: "August Eriksmoen"
+      person_id: "7666"
+      covers: null
+      start: null
+      end: null
+    - character: "Randy; Dan"
+      performer: "Eric Anthony"
+      person_id: "pbp-ericanthony"
+      covers: null
+      start: null
+      end: null
+    - character: "Randy; Eric; Brent"
+      performer: "Miles Aubrey"
+      person_id: "79929"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurie"
+      performer: "DeAnn Whalen"
+      person_id: "22524"
+      covers: null
+      start: null
+      end: null
+    - character: "Ron"
+      performer: "Steve Bartosik"
+      person_id: "101478"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -210,6 +338,18 @@ people:
       role: "conductor"
       name: "Jeff Lisenby"
       person_id: "54197"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jeff Lisenby"
+      person_id: "54197"
+    - department: "music"
+      role: "Conductor"
+      name: "Jeff Lisenby"
+      person_id: "54197"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "August Eriksmoen"
+      person_id: "7666"
     - department: "direction"
       role: "choreographer"
       name: "Lisa Shriver"
@@ -222,6 +362,18 @@ people:
       role: "director"
       name: "Richard Maltby Jr."
       person_id: "92949"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "Associate/Resident Choreographer"
+      name: "Michelle Weber"
+      person_id: "79454"
     - department: "design"
       role: "assistant scenic designer"
       name: "Arnulfo Maldonado"
@@ -274,6 +426,70 @@ people:
       role: "associate scenic designer"
       name: "Timothy R Mackabee"
       person_id: "105092"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Sound Design"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Projection Design"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Kevin Brainerd"
+      person_id: "63598"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Domonic Sack"
+      person_id: "23896"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Arnulfo Maldonado"
+      person_id: "6763"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Angela Harner"
+      person_id: "pbp-angelaharner"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Jennifer Kievit"
+      person_id: "54553"
+    - department: "design"
+      role: "Assistant to the Projection Designer"
+      name: "Chris Kateff"
+      person_id: "pbp-chriskateff"
   producers:
     - role: "producer"
       name: "GFOUR Productions"
@@ -281,6 +497,33 @@ people:
     - role: "associate producer"
       name: "Tamlyn Freund Yerkes"
       person_id: "103014"
+    - role: "Producer"
+      name: "William Meade"
+      person_id: "111167"
+    - role: "Producer"
+      name: "CTM Productions"
+      person_id: "pbp-ctmproductions"
+    - role: "Producer"
+      name: "Bob Cuillo"
+      person_id: "pbp-bobcuillo"
+    - role: "Producer"
+      name: "GFOUR Productions"
+      person_id: "37418"
+    - role: "Producer"
+      name: "James B Freydberg"
+      person_id: "51173"
+    - role: "Executive Producer"
+      name: "James B Freydberg"
+      person_id: "51173"
+    - role: "Associate Producer"
+      name: "IDT Entertainment"
+      person_id: "pbp-idtentertainment"
+    - role: "Associate Producer"
+      name: "Tamlyn Freund"
+      person_id: "103013"
+    - role: "Associate Producer"
+      name: "David Maltby"
+      person_id: "pbp-davidmaltby"
   crew:
     - role: "stage manager"
       name: "Beverly Jenkins"
@@ -289,6 +532,15 @@ people:
       name: "Mark Dobrow"
       person_id: "74617"
     - role: "assistant stage manager"
+      name: "Nancy Elizabeth Vest"
+      person_id: "83471"
+    - role: "Production Stage Manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
+    - role: "Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Assistant Stage Manager"
       name: "Nancy Elizabeth Vest"
       person_id: "83471"
   orchestra: []
@@ -381,11 +633,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -422,7 +671,8 @@ Ring of Fire is a jukebox musical based on the music of Johnny Cash.
 | Field | Value |
 | --- | --- |
 | Opened | 2006-03-12 |
-| Previewed from | — |
+| Previewed from | 2006-02-08 |
+| Previews | 38 |
 | Closed | 2006-04-30 |
 | Performances | 57 |
 | Intermissions | 1 |
@@ -438,6 +688,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Accordion, Keyboards | Jeff Lisenby |
+| Banjo, Dobro, Evoharp, Guitar, Harmonica, Mandolin | David M Lutken |
+| Bass | Dan Immel |
+| Drums | Ronald R Krasinski |
+| Electric Guitar, Mandolin | Eric Anthony |
+| Fiddle, Mandolin | Laurie Canaan |
+| Guitar, Cornet | Brent Moyer |
+| Keyboards, Mandolin | Randy Redd |
 | Performer | Steve Bartosik |
 | Performer | Beth Malone |
 | Performer | Brent Moyer |
@@ -467,12 +725,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beth; Lari | Sherrie Austin | Understudy/Swing |
+| Cass | Melanie Vaughan | Understudy/Swing |
+| Cass; Lari | Gail Bliss | Understudy/Swing |
+| Jarrod | Mark Luna | Understudy/Swing |
+| Jason; David | Scott Wakefield | Understudy/Swing |
+| Jeb; Jarrod | Rod Weber | Understudy/Swing |
+| Jeb; Jason; David | Jim Price | Understudy/Swing |
+| Jeff; Randy | August Eriksmoen | Understudy/Swing |
+| Laurie | DeAnn Whalen | Understudy/Swing |
+| Randy; Dan | Eric Anthony | Understudy/Swing |
+| Randy; Eric; Brent | Miles Aubrey | Understudy/Swing |
+| Ron | Steve Bartosik | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Director | August Eriksmoen |
+| Conductor | Jeff Lisenby |
+| Musical Director | Jeff Lisenby |
 | associate musical director | August Eriksmoen |
 | conductor | Jeff Lisenby |
 
@@ -480,6 +758,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate/Resident Choreographer | Michelle Weber |
+| Choreographer | Lisa Shriver |
+| Director | Richard Maltby Jr. |
 | associate choreographer | Michelle Weber |
 | choreographer | Lisa Shriver |
 | director | Richard Maltby Jr. |
@@ -488,6 +769,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Stephen Boulmetis |
+| Assistant Projection Designer | Jennifer Kievit |
+| Assistant Scenic Designer | Arnulfo Maldonado |
+| Assistant Sound Designer | Janet Smith |
+| Assistant to the Costume Designer | Angela Harner, Matthew Pachtman |
+| Assistant to the Projection Designer | Chris Kateff |
+| Associate Costume Designer | Kevin Brainerd |
+| Associate Lighting Designer | John Demous |
+| Associate Scenic Designer | Timothy R Mackabee |
+| Associate Sound Designer | Domonic Sack |
+| Costume Design | David C Woolard |
+| Lighting Design | Ken Billington |
+| Projection Design | Michael Clark |
+| Sound Design | Carl Casella, Peter Fitzgerald |
 | assistant lighting designer | Stephen Boulmetis |
 | assistant projection designer | Jennifer Kievit |
 | assistant scenic designer | Arnulfo Maldonado |
@@ -506,6 +801,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Adam J Miller |
+| Associate General Manager | Jamie Tyrol |
+| Associate Producer | David Maltby, IDT Entertainment, Tamlyn Freund |
+| Casting | Dave Clemmons |
+| Company Manager | Susan Bell |
+| Executive Producer | James B Freydberg |
+| Marketing | HHC Marketing |
+| Press Representative | Aperture Public Relations, Chris Boneau, Jessica Johnson, Matt Polk, Shanna Marcus |
+| Producer | Bob Cuillo, CTM Productions, GFOUR Productions, James B Freydberg, William Meade |
+| Web Design and Online Marketing Strategy | Situation Interactive |
 | advertising | Inc. Spotco |
 | associate casting | Sarah Schatz |
 | associate company manager | Adam Miller |
@@ -521,6 +827,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Nancy Elizabeth Vest |
+| Production Stage Manager | Mark Dobrow |
+| Stage Manager | Beverly Jenkins |
 | assistant stage manager | Nancy Elizabeth Vest |
 | production stage manager | Mark Dobrow |
 | stage manager | Beverly Jenkins |
@@ -533,6 +842,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements & Music Continuity | Dale M. Herr, Jeff Lisenby |
+| Associate Technical Supervisor | Matt Maraffi |
+| Conceiver | William Meade |
+| Creator | Richard Maltby Jr. |
+| First Presented at | The Studio Arena Theatre |
+| General Management | Brannon Wiles, Snug Harbor Productions, Steven Chaikelson |
+| Music & Lyrics | Johnny Cash |
+| Photographer | Joan Marcus |
+| Producing Associate | Doug MacArthur |
+| Rehearsal Pianist | Jo Lynn Burks |
+| Scenic Production Design | Neil Patel |
+| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | associate technical supervisor | Matt Maraffi |
 | conceiver | William Meade |
 | moving light programmer | David Arch |
@@ -573,15 +894,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

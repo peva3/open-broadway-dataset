@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-04-13"
   opening: "1977-04-18"
   closing: "1978-03-19"
 counts:
-  previews: null
+  previews: 6
   performances: 384
   intermissions: 1
 runtime_minutes: null
@@ -86,7 +86,101 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jack Blackton"
+      person_id: "50088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Georgia Brown"
+      person_id: "39692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Dussault"
+      person_id: "83467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hermione Gingold"
+      person_id: "46876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Kert"
+      person_id: "64733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bonnie Schon"
+      person_id: "12446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Swarbrick"
+      person_id: "14832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Burr Tillstrom"
+      person_id: "pbp-burrtillstrom"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Julia McKenzie"
+      person_id: "pbp-juliamckenzie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alternate"
+      performer: "Fernanda Maschwitz"
+      person_id: "33702"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby"
+      performer: "Jack Blackton"
+      person_id: "50088"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Fernanda Maschwitz"
+      person_id: "33702"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Bonnie Schon"
+      person_id: "12446"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Carol Swarbrick"
+      person_id: "14832"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -110,6 +204,14 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ray Cook"
+      person_id: "91491"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Paul Gemignani"
+      person_id: "87628"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bob Howe"
@@ -118,6 +220,14 @@ people:
       role: "director"
       name: "Ned Sherrin"
       person_id: "84066"
+    - department: "direction"
+      role: "Director"
+      name: "Ned Sherrin"
+      person_id: "84066"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Bob Howe"
+      person_id: "12034"
     - department: "design"
       role: "costume designer"
       name: "Florence Klotz"
@@ -138,6 +248,26 @@ people:
       role: "hair designer"
       name: "Vidal Sassoon Salons"
       person_id: "107343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Docherty"
+      person_id: "89111"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Design"
+      name: "Vidal Sassoon"
+      person_id: "pbp-vidalsassoon"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -151,6 +281,9 @@ people:
     - role: "producer (in association with)"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "assistant stage manager"
       name: "Artie Masella"
@@ -158,6 +291,12 @@ people:
     - role: "stage manager"
       name: "John Grigas"
       person_id: "57594"
+    - role: "Stage Manager"
+      name: "John Grigas"
+      person_id: "57594"
+    - role: "Assistant Stage Manager"
+      name: "Arthur Masella"
+      person_id: "7174"
   orchestra: []
   replacements: []
 box_office:
@@ -264,11 +403,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -304,7 +440,8 @@ Side by Side by Sondheim is a musical revue featuring the songs of composer Step
 | Field | Value |
 | --- | --- |
 | Opened | 1977-04-18 |
-| Previewed from | — |
+| Previewed from | 1977-04-13 |
+| Previews | 6 |
 | Closed | 1978-03-19 |
 | Performances | 384 |
 | Intermissions | 1 |
@@ -320,6 +457,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alternate | Fernanda Maschwitz |
 | Performer | Bonnie Schon |
 | Performer | Carol Swarbrick |
 | Performer | David Kernan |
@@ -328,17 +466,37 @@ No pre-Broadway engagement recorded.
 | Performer | Julie N McKenzie |
 | Performer | Millicent Martin |
 | Performer | Ned Sherrin |
+| Performer | Julia McKenzie |
+| Unnamed role | Bonnie Schon |
+| Unnamed role | Carol Swarbrick |
+| Unnamed role | Georgia Brown |
+| Unnamed role | Hermione Gingold |
+| Unnamed role | Jack Blackton |
+| Unnamed role | Larry Kert |
+| Unnamed role | Nancy Dussault |
+| Unnamed role | Burr Tillstrom |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Bonnie Schon | Understudy/Swing |
+| Standby | Carol Swarbrick | Understudy/Swing |
+| Standby | Fernanda Maschwitz | Understudy/Swing |
+| Standby | Jack Blackton | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ray Cook |
+| Musical Supervisor | Paul Gemignani |
 | composer (additional music) | Jule Styne |
 | composer (additional) | Jule Styne |
 | lyricist | Stephen Sondheim |
@@ -349,6 +507,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ned Sherrin |
+| Musical Staging | Bob Howe |
 | choreographer (musical staging) | Bob Howe |
 | director | Ned Sherrin |
 
@@ -356,6 +516,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Hair Design | Vidal Sassoon |
+| Lighting Design | Ken Billington |
+| Scenic Design | Peter Docherty |
+| Sound Design | Jack Mann |
 | costume designer | Florence Klotz |
 | hair designer | Vidal Sassoon Salons |
 | lighting designer | Ken Billington |
@@ -366,6 +531,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Joanna Merlin |
+| General Manager | Howard Haines |
+| Press Representative | Mary Bryant |
+| Producer | Harold Prince |
 | advertising | Ash  LeDonne |
 | casting | Joanna Merlin |
 | general manager | Howard Haines |
@@ -378,6 +548,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Arthur Masella |
+| Stage Manager | John Grigas |
 | assistant stage manager | Artie Masella |
 | stage manager | John Grigas |
 
@@ -389,6 +561,21 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Jule Styne |
+| Additional music | Leonard Bernstein, Mary Rodgers, Richard Rodgers |
+| Arrangement of "Conversation Piece" | Caryl Brahms |
+| Arrangements of "Conversation Piece" | Stuart Pedlar |
+| Assistant to Mr. Billington | Jeremy Johnson |
+| Continuity | Ned Sherrin |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Pianist | Albin Konopka, Danny Troob |
+| Presented In London | H.M. Tennent, Ltd. |
+| Presented In London In Association | Mermaid Theatre Trust |
+| Presented in London | Cameron Mackintosh |
+| Produced by Arrangement with | InComes Company, Ltd. |
+| Produced in Association with | Ruth Mitchell |
+| Scenery Supervision | Jay Moore |
 | assistant to mr. billington | Jeremy Johnson |
 | conceiver | Ned Sherrin |
 | pianist | Daniel Troob |
@@ -422,14 +609,12 @@ The musical is in the form of a revue, with various sections tied together by be
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

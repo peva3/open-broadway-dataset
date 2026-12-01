@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2012-04-03"
   opening: "2012-04-26"
   closing: "2012-05-13"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "2012-04-26"
       end: "2012-05-13"
@@ -254,7 +254,294 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Marla McGowan"
+      performer: "Jessica Phillips"
+      person_id: "55196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Nightingale"
+      performer: "Kendra Kassebaum"
+      person_id: "63262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida Mae Sturdevant"
+      performer: "Kecia Lewis"
+      person_id: "62932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isaiah Sturdevant"
+      performer: "Leslie Odom Jr."
+      person_id: "66740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ornella Sturdevant"
+      performer: "Krystal Joy Brown"
+      person_id: "64197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Talon Ackerman"
+      person_id: "102968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel of Mercy"
+      performer: "Hettie Barnhill"
+      person_id: "46919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel of Mercy"
+      performer: "Ta’Rea Campbell"
+      person_id: "103149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susie Raylove; Townsperson"
+      performer: "Michelle Duffy"
+      person_id: "79419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel of Mercy"
+      performer: "Lynorris Evans"
+      person_id: "70525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amanda Wayne; Townsperson"
+      performer: "Dierdre Friel"
+      person_id: "23568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel of Mercy; Townsperson"
+      performer: "Bob Gaynor"
+      person_id: "11999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel of Mercy"
+      performer: "Lucia Giannetta"
+      person_id: "69757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel of Mercy"
+      performer: "Angela Grovey"
+      person_id: "4956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Louis Hobson"
+      person_id: "69123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel of Mercy"
+      performer: "Tiffany Evariste"
+      person_id: "pbp-tiffanyevariste"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel of Mercy"
+      performer: "Grasan Kingsberry"
+      person_id: "41843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fletch, the Camera Guy; Angel of Mercy"
+      performer: "Fletcher McTaggart"
+      person_id: "pbp-fletchermctaggart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Offstage Vocalist"
+      performer: "Maurice Murphy"
+      person_id: "77203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Offstage Vocalist"
+      performer: "Terita Redd"
+      person_id: "103479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel of Mercy"
+      performer: "Eliseo Roman"
+      person_id: "29450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Zak; Angel of Mercy"
+      performer: "Bryce Ryness"
+      person_id: "13336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Ann Sanders"
+      person_id: "5409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Amon; Angel of Mercy"
+      performer: "CE Smith"
+      person_id: "13900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Danny Stiles"
+      person_id: "21209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Carl; Angel of Mercy"
+      performer: "Dennis Stowe"
+      person_id: "23085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel of Mercy; Townsperson"
+      performer: "Betsy Struxness"
+      person_id: "10404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma Schlarp; Townsperson"
+      performer: "Roberta Wall"
+      person_id: "95085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel of Mercy"
+      performer: "Virginia Ann Woodruff"
+      person_id: "107782"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Manoly Farrell"
+      person_id: "71892"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Isaiah"
+      performer: "Maurice Murphy"
+      person_id: "77203"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ian Paget"
+      person_id: "47950"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ornella"
+      performer: "Terita Redd"
+      person_id: "103479"
+      covers: null
+      start: null
+      end: null
+    - character: "Jonas Nightingale"
+      performer: "Louis Hobson"
+      person_id: "69123"
+      covers: null
+      start: null
+      end: null
+    - character: "Jonas Nightingale"
+      performer: "Bryce Ryness"
+      person_id: "13336"
+      covers: null
+      start: null
+      end: null
+    - character: "Ida Mae"
+      performer: "Angela Grovey"
+      person_id: "4956"
+      covers: null
+      start: null
+      end: null
+    - character: "Ida Mae"
+      performer: "Virginia Ann Woodruff"
+      person_id: "107782"
+      covers: null
+      start: null
+      end: null
+    - character: "Ornella"
+      performer: "Ta’Rea Campbell"
+      person_id: "103149"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam; Marla McGowan"
+      performer: "Michelle Duffy"
+      person_id: "79419"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam"
+      performer: "Betsy Struxness"
+      person_id: "10404"
+      covers: null
+      start: null
+      end: null
+    - character: "Isaiah"
+      performer: "Grasan Kingsberry"
+      person_id: "41843"
+      covers: null
+      start: null
+      end: null
+    - character: "Marla McGowan"
+      performer: "Ann Sanders"
+      person_id: "5409"
+      covers: null
+      start: null
+      end: null
+    - character: "Jake"
+      performer: "Kyle Brenn"
+      person_id: "64252"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -262,6 +549,42 @@ people:
       role: "composer"
       name: "Alan Menken"
       person_id: "1880"
+    - department: "music"
+      role: "Music Director"
+      name: "Brent-Alan Huffman"
+      person_id: "pbp-brentalanhuffman"
+    - department: "music"
+      role: "Conductor"
+      name: "Brent-Alan Huffman"
+      person_id: "pbp-brentalanhuffman"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Jason Michael Webb"
+      person_id: "53163"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jason Michael Webb"
+      person_id: "53163"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jeff Marder"
+      person_id: "54201"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Vocal & Incidental Music Arrangements"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Zane Mark"
+      person_id: "112516"
     - department: "direction"
       role: "director"
       name: "Christopher Ashley"
@@ -270,6 +593,90 @@ people:
       role: "choreographer"
       name: "Sergio Trujillo"
       person_id: "99320"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Ashley"
+      person_id: "18005"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sergio Trujillo"
+      person_id: "99320"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Beatrice Terry"
+      person_id: "8899"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Edgar Godineaux"
+      person_id: "26904"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Dionne Figgins"
+      person_id: "23634"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Wigs & Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Associate Wig Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Associate Wig Designer"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Brenda Abbandandolo"
+      person_id: "pbp-brendaabbandandolo"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Heather Graff"
+      person_id: "44858"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
   producers:
     - role: "associate producer"
       name: "Rebecca Falcon"
@@ -280,8 +687,145 @@ people:
     - role: "producer"
       name: "Tom Viertel"
       person_id: "105659"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Michael Manheim"
+      person_id: "pbp-michaelmanheim"
+    - role: "Producer"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "Producer"
+      name: "Douglas L. Meyer"
+      person_id: "pbp-douglaslmeyer"
+    - role: "Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "Annette Niemtzow"
+      person_id: "pbp-annetteniemtzow"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Steven and Shanna Silva"
+      person_id: "pbp-stevenandshannasilva"
+    - role: "Producer"
+      name: "Endgame Entertainment"
+      person_id: "pbp-endgameentertainment"
+    - role: "Producer"
+      name: "Patricia Monaco"
+      person_id: "pbp-patriciamonaco"
+    - role: "Producer"
+      name: "Debi Coleman"
+      person_id: "pbp-debicoleman"
+    - role: "Producer"
+      name: "Dancap Productions, Inc."
+      person_id: "pbp-dancapproductionsinc"
+    - role: "Producer"
+      name: "Steve Kaplan"
+      person_id: "pbp-stevekaplan"
+    - role: "Producer"
+      name: "Relativity Media, LLC"
+      person_id: "pbp-relativitymediallc"
+    - role: "Producer"
+      name: "Rich/Caudwell"
+      person_id: "pbp-richcaudwell"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Associate Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Associate Producer"
+      name: "Rebecca Falcon"
+      person_id: "91863"
+  crew:
+    - role: "Stage Manager"
+      name: "Joseph Sheridan"
+      person_id: "pbp-josephsheridan"
+    - role: "Assistant Stage Manager"
+      name: "Marisha Ploski"
+      person_id: "74269"
+  orchestra:
+    - instrument: "Piano/Synthesizer"
+      performer: "Jason Michael Webb"
+      person_id: "53163"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Rick Dolan"
+      person_id: "93315"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Hewitt Roth"
+      person_id: "98734"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Perry Cavari"
+      person_id: "88932"
+      chair: null
+    - instrument: "Electric Bass"
+      performer: "Lynn Keller"
+      person_id: "pbp-lynnkeller"
+      chair: null
+    - instrument: "Guitar"
+      performer: "David Spinozza"
+      person_id: "22305"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Timothy Sessions"
+      person_id: "105100"
+      chair: null
+    - instrument: "Trumpet/Flugel"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "Trumpet/Flugel"
+      performer: "Jeremy Miloszewicz"
+      person_id: "pbp-jeremymiloszewicz"
+      chair: null
+    - instrument: "Trumpet/Flugel"
+      performer: "Gregory Gisbert"
+      person_id: "41971"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Violin"
+      performer: "Shinwon Kim"
+      person_id: "pbp-shinwonkim"
+      chair: null
+    - instrument: "Violin"
+      performer: "Una Tone"
+      person_id: "pbp-unatone"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Greg Thymius"
+      person_id: "41918"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dave Noland"
+      person_id: "21433"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -356,13 +900,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -388,7 +928,7 @@ sources:
 
 # Leap of Faith
 
-*Original musical · opened 26 April 2012 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 26 April 2012 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -400,12 +940,13 @@ The musical premiered in September 2010 in Los Angeles for a limited run through
 | Field | Value |
 | --- | --- |
 | Opened | 2012-04-26 |
-| Previewed from | — |
+| Previewed from | 2012-04-03 |
+| Previews | unknown |
 | Closed | 2012-05-13 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -416,12 +957,36 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Amanda Wayne; Townsperson | Dierdre Friel |
+| Angel of Mercy | Ta’Rea Campbell |
+| Angel of Mercy | Virginia Ann Woodruff |
+| Angel of Mercy | Eliseo Roman |
+| Angel of Mercy | Grasan Kingsberry |
+| Angel of Mercy | Hettie Barnhill |
+| Angel of Mercy | Angela Grovey |
+| Angel of Mercy | Lucia Giannetta |
+| Angel of Mercy | Lynorris Evans |
+| Angel of Mercy | Tiffany Evariste |
+| Angel of Mercy; Townsperson | Betsy Struxness |
+| Angel of Mercy; Townsperson | Bob Gaynor |
+| Brother Amon; Angel of Mercy | CE Smith |
+| Brother Carl; Angel of Mercy | Dennis Stowe |
+| Brother Zak; Angel of Mercy | Bryce Ryness |
+| Emma Schlarp; Townsperson | Roberta Wall |
+| Fletch, the Camera Guy; Angel of Mercy | Fletcher McTaggart |
 | Ida Mae Robinson | Kecia Lewis |
+| Ida Mae Sturdevant | Kecia Lewis |
 | Isaiah Robinson | Leslie Odom Jr. |
+| Isaiah Sturdevant | Leslie Odom Jr. |
+| Jake | Talon Ackerman |
 | Jake Humes | Talon Ackerman |
 | Jonas Nightingale | Raul Esparza |
 | Marla | Jessica Phillips |
+| Marla McGowan | Jessica Phillips |
+| Offstage Vocalist | Terita Redd |
+| Offstage Vocalist | Maurice Murphy |
 | Ornella | Krystal Joy Brown |
+| Ornella Sturdevant | Krystal Joy Brown |
 | Performer | Ta’Rea Campbell |
 | Performer | Terita Redd |
 | Performer | Betsy Struxness |
@@ -448,50 +1013,147 @@ No pre-Broadway engagement recorded.
 | Performer | Michelle Duffy |
 | Performer | Roberta Wall |
 | Sam | Kendra Kassebaum |
+| Sam Nightingale | Kendra Kassebaum |
+| Susie Raylove; Townsperson | Michelle Duffy |
+| Townsperson | Danny Stiles |
+| Townsperson | Ann Sanders |
+| Townsperson | Louis Hobson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ida Mae | Virginia Ann Woodruff | Understudy/Swing |
+| Ida Mae | Angela Grovey | Understudy/Swing |
+| Isaiah | Grasan Kingsberry | Understudy/Swing |
+| Jake | Kyle Brenn | Understudy/Swing |
+| Jonas Nightingale | Bryce Ryness | Understudy/Swing |
+| Jonas Nightingale | Louis Hobson | Understudy/Swing |
+| Marla McGowan | Ann Sanders | Understudy/Swing |
+| Ornella | Ta’Rea Campbell | Understudy/Swing |
+| Sam | Betsy Struxness | Understudy/Swing |
+| Sam; Marla McGowan | Michelle Duffy | Understudy/Swing |
+| Swing | Ian Paget | Understudy/Swing |
+| Swing | Manoly Farrell | Understudy/Swing |
+| Swing; Isaiah | Maurice Murphy | Understudy/Swing |
+| Swing; Ornella | Terita Redd | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Jeff Marder |
+| Associate Conductor | Jason Michael Webb |
+| Associate Music Director | Jason Michael Webb |
+| Conductor | Brent-Alan Huffman |
+| Dance Music Arrangements | Zane Mark |
+| Music Director | Brent-Alan Huffman |
+| Orchestrations | Joseph Joubert, Michael Starobin |
+| Vocal & Incidental Music Arrangements | Michael Kosarin |
 | composer | Alan Menken |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Dionne Figgins |
+| Associate Choreographer | Edgar Godineaux |
+| Associate Director | Beatrice Terry |
+| Choreographer | Sergio Trujillo |
+| Director | Christopher Ashley |
 | choreographer | Sergio Trujillo |
 | director | Christopher Ashley |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Brenda Abbandandolo |
+| Assistant Lighting Designer | Heather Graff, Karen Spahn |
+| Assistant Scenic Designer | Atkin Pace |
+| Associate Costume Designer | Martha Bromelmeier |
+| Associate Lighting Designer | Jeanne Koenig |
+| Associate Scenic Designer | David Peterson |
+| Associate Sound Designer | David Patridge |
+| Associate Wig Designer | Edward J Wilson, Giovanna Calabretta |
+| Costume Design | William Ivey Long |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Robin Wagner |
+| Sound Design | John Shivers |
+| Wigs & Hair Design | Paul Huntley |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Sammy Ledbetter |
+| Associate General Manager | Joshua A. Saletnik |
+| Associate Producer | Broadway+Across+America, Rebecca Falcon |
+| Casting | Telsey + Company |
+| Company Manager | Kathy Lowe |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Jackie Green, Kelly Guiod |
+| Producer | Annette Niemtzow, Center Theatre Group, Dancap Productions, Inc., Daryl Roth, Debi Coleman, Douglas L. Meyer, Endgame Entertainment, James D Stern, Marc Routh, Michael Manheim, Patricia Monaco, Relativity Media, LLC, Rich/Caudwell, Richard Frankel, Robert G Bartner, Steve Kaplan, Steven Baruch, Steven and Shanna Silva, Tom Viertel |
 | associate producer | Rebecca Falcon |
 | producer | Tom Viertel |
 | producer ((in association with)) | Richard J. Stern And Pamela Cooper |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Marisha Ploski |
+| Stage Manager | Joseph Sheridan |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Cello | Sarah Hewitt Roth |
+| Concertmaster | Rick Dolan |
+| Drums/Percussion | Perry Cavari |
+| Electric Bass | Lynn Keller |
+| Guitar | David Spinozza |
+| Piano/Synthesizer | Jason Michael Webb |
+| Trombone/Bass Trombone | Timothy Sessions |
+| Trumpet/Flugel | Gregory Gisbert, Jeremy Miloszewicz, Matthew Peterson |
+| Viola | Richard Brice |
+| Violin | Shinwon Kim, Una Tone |
+| Woodwinds | Charles Pillow, Dave Noland, Greg Thymius, Roger Rosenberg |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Manoly Farrell |
+| Assistant to William Ivey Long | Brian K. Mear, Donald Sanders, Jennifer Raskopf |
+| Based on the motion picture produced by | Paramount Pictures Corporation |
+| Based on the motion picture written by | Janus Cercone |
+| Book | Janus Cercone, Warren Leight |
+| Dance Captain | Ian Paget |
+| Digital Outreach & Website | Serino Coyne |
+| General Management | Frankel Green Theatrical Management |
+| Hammond B3/Synthesizer | Jeff Marder |
+| Illusions Design | Peter Samelson |
+| Lyrics | Glenn Slater |
+| Music | Alan Menken |
+| Music Coordinator | John Miller |
+| Music Copying | Anixter Rice Music Services |
+| Music Supervision | Michael Kosarin |
+| Produced in Association with | Christina Papagjika, Diana Buckhantz, Independent Presenters Network, Jujamcyn Theaters, Leading Investment Co., Ltd., Melissa Pinsly/Celine Rosenthal, Michael Palitz, Pamela Cooper, Richard J. Stern, Semlitz/Glaser Productions, Vera Guerin, Victor Syrmis |
+| Production Photography | Joan Marcus |
+| Production Supervisor | Steven Zweigbaum |
+| Synthesizer Programmer | Jeff Marder |
+| Technical Supervisor | Hudson Theatrical Associates, Sam Ellis |
+| Video Coordinator | Shawn Sagady |
 | bookwriter | Glenn Slater |
 | co-librettist | Janus Cercone |
 
@@ -533,14 +1195,9 @@ A con artist, the "Reverend" Jonas Nightingale, travels with his ministry, but h
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

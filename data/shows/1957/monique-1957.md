@@ -93,10 +93,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dr. Monique Rigaud; Lucienne Ravinel"
+      performer: "Julie Bovasso"
+      person_id: "61144"
+      covers: null
+      start: null
+      end: null
+    - character: "Henriette; Lisette"
+      performer: "Marcia Morris"
+      person_id: "72179"
+      covers: null
+      start: null
+      end: null
+    - character: "Andre; Gouttez"
+      performer: "William Myers"
+      person_id: "111219"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Shepard Traube"
+      person_id: "99749"
     - department: "design"
       role: "costume designer"
       name: "Helene Pons"
@@ -109,6 +131,18 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Shepard Traube"
@@ -116,11 +150,20 @@ people:
     - role: "producer (in association with)"
       name: "Stephen W Sharmat"
       person_id: "101428"
+    - role: "Producer"
+      name: "Shepard Traube"
+      person_id: "99749"
   crew:
     - role: "production stage manager"
       name: "Bill Ross"
       person_id: "11259"
     - role: "stage manager"
+      name: "Perry Bruskin"
+      person_id: "88929"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
       name: "Perry Bruskin"
       person_id: "88929"
   orchestra: []
@@ -154,11 +197,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -194,6 +235,7 @@ Monique is a drama in two acts and six scenes by Dorothy and Michael Blankfort t
 | --- | --- |
 | Opened | 1957-10-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-12-14 |
 | Performances | 63 |
 | Intermissions | 0 |
@@ -223,7 +265,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andre; Gouttez | William Myers | Understudy/Swing |
+| Dr. Monique Rigaud; Lucienne Ravinel | Julie Bovasso | Understudy/Swing |
+| Henriette; Lisette | Marcia Morris | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -231,12 +281,17 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Shepard Traube |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Tharon Musser |
+| Scenic Design | John Robert Lloyd |
 | costume designer | Helene Pons |
 | lighting designer | Tharon Musser |
 | scenic designer | John Robert Lloyd |
@@ -245,6 +300,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | John H. Del Bondio |
+| Press Representative | George Ross, Madelin Blitzstein |
+| Producer | Shepard Traube |
 | press representative | George Ross |
 | producer | Shepard Traube |
 | producer (in association with) | Stephen W Sharmat |
@@ -253,6 +311,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Perry Bruskin |
 | production stage manager | Bill Ross |
 | stage manager | Perry Bruskin |
 
@@ -264,6 +324,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a novel by | Pierre Boileau, Thomas Narcejac |
+| Produced In Association With | Stephen W Sharmat |
+| Writer | Dorothy Blankfort, Michael Blankfort |
 | playwright | Michael Blankfort |
 
 ## Box Office
@@ -285,7 +348,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -293,7 +355,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

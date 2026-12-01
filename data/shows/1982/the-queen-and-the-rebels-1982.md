@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-09-14"
   opening: "1982-09-30"
   closing: "1982-11-07"
 counts:
-  previews: null
+  previews: 19
   performances: 45
   intermissions: 0
 runtime_minutes: null
@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Traveller"
+      performer: "Jeff Gardner"
+      person_id: "54175"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -154,6 +161,22 @@ people:
       role: "director"
       name: "Waris Hussein"
       person_id: "109454"
+    - department: "direction"
+      role: "Director"
+      name: "Waris Hussein"
+      person_id: "109454"
+    - department: "direction"
+      role: "Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "scenic designer"
       name: "David Jenkins"
@@ -166,6 +189,18 @@ people:
       role: "lighting designer"
       name: "John McLain"
       person_id: "58126"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -173,12 +208,25 @@ people:
     - role: "producer (by special arrangement with)"
       name: "Lita Starr"
       person_id: "68095"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Buzz Cohen"
       person_id: "13614"
+    - role: "Production Stage Manager"
+      name: "Ken Marsolais"
+      person_id: "63194"
+    - role: "Stage Manager"
+      name: "Buzz Cohen"
+      person_id: "13614"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Peter Yellen"
+      person_id: "pbp-peteryellen"
+      character: "The Boy"
 box_office:
   source: null
   first_week: null
@@ -212,7 +260,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -239,7 +286,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-09-30 |
-| Previewed from | — |
+| Previewed from | 1982-09-14 |
+| Previews | 19 |
 | Closed | 1982-11-07 |
 | Performances | 45 |
 | Intermissions | 0 |
@@ -270,6 +318,7 @@ No pre-Broadway engagement recorded.
 | Traveller | Etain O'Malley |
 | Traveller | Fiddle Viracola |
 | Traveller | Jack R Marks |
+| Traveller | Jeff Gardner |
 | Traveller | Jeffrey Holt Gardner |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -277,6 +326,12 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Boy | Peter Yellen | Replacement Performer |
 
 ## Music
 
@@ -286,6 +341,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Waris Hussein |
+| Managing Director | Paul Libin |
+| Public Relations Director | Merle Debuskey |
 | circle in the square pr director | Merle Debuskey |
 | director | Waris Hussein |
 
@@ -293,6 +352,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | John McLain |
+| Scenic Design | David Jenkins |
 | costume designer | Jane Greenwood |
 | lighting designer | John McLain |
 | scenic designer | David Jenkins |
@@ -301,6 +363,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
 | circle in the square advertising | Ash  LeDonne |
 | circle in the square casting | Lynn Kressel |
 | circle in the square company manager | William Conn |
@@ -312,6 +379,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ken Marsolais |
+| Stage Manager | Buzz Cohen |
 | stage manager | Buzz Cohen |
 
 ## Orchestra
@@ -322,6 +391,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Theatre Consultant | Jules Fisher Associates |
+| Developed and Presented at | PepsiCo SUMMERFARE '82 |
+| Produced by Special Arrangement with | Ken Marsolais, Lita Starr |
+| Translator | Henry Reed |
+| Writer | Ugo Betti |
 | circle in the square theatre consultant | Jules Fisher Associates |
 | playwright | Ugo Betti |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -344,7 +418,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1929-10-31"
       end: "1930-02-15"
@@ -604,12 +604,149 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Lady Buttonshire"
+      performer: "Marian Alden"
+      person_id: "73178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baroness Von Pogenhardt; Ensemble"
+      performer: "Julia Barker"
+      person_id: "60904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Princess Fleur De Lys"
+      performer: "Virginia Bethel"
+      person_id: "107798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Agout"
+      performer: "Sarah Brown"
+      person_id: "pbp-sarahbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Richard Lowen"
+      performer: "Robert Burk"
+      person_id: "93821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Perrier; Ensemble"
+      performer: "Anna May Denehy"
+      person_id: "5636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Madame De Esplanade"
+      performer: "Mabel Ellis"
+      person_id: "70983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hal Ford"
+      person_id: "42884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Third Flunkey"
+      performer: "Truman Gaige"
+      person_id: "106273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess De Montparnasse; Ensemble"
+      performer: "Marion Gillon"
+      person_id: "74064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baroness Metelier; Ensemble"
+      performer: "Georgia Gwynne"
+      person_id: "39721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Footman at Grunewald's"
+      performer: "Robert Irving"
+      person_id: "94283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Grunewald"
+      performer: "Cary Grant"
+      person_id: "pbp-carygrant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Flunkey"
+      performer: "Robert E Smith"
+      person_id: "94034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fourth Flunkey"
+      performer: "Charles Townshend"
+      person_id: "17060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Malakoff; Ensemble"
+      performer: "Peggy Udell"
+      person_id: "88710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marquise De Montmarte"
+      performer: "Gretchen Wilson"
+      person_id: "42088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Madame De Chaumont"
+      performer: "Rosalind Wishon"
+      person_id: "95992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Flunkey"
+      performer: "Ray Wright"
+      person_id: "91653"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Robert A Goetz"
+      person_id: "93666"
+    - department: "music"
+      role: "Musical Director"
       name: "Robert A Goetz"
       person_id: "93666"
     - department: "direction"
@@ -620,6 +757,14 @@ people:
       role: "director"
       name: "José Ruben"
       person_id: "60423"
+    - department: "direction"
+      role: "Director"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Chester Hale"
+      person_id: "17544"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -628,10 +773,25 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Orry Kelly"
+      person_id: "86174"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -689,7 +849,7 @@ sources:
 
 # A Wonderful Night
 
-*Original production · opened 31 October 1929 at the Majestic Theatre (Broadway), New York*
+*Original production · opened 31 October 1929 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -697,11 +857,12 @@ sources:
 | --- | --- |
 | Opened | 1929-10-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-02-15 |
 | Performances | 125 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -715,11 +876,16 @@ No pre-Broadway engagement recorded.
 | A Keeper | Arthur Wood |
 | Alfred | M Varrelle |
 | Baroness Metelier | Georgia Gwynne |
+| Baroness Metelier; Ensemble | Georgia Gwynne |
+| Baroness Von Pogenhardt; Ensemble | Julia Barker |
 | Blatz | Solly Ward |
 | Bochmeister | Hal Forde |
+| Countess Malakoff; Ensemble | Peggy Udell |
 | Countess Perrier | Anna May Denehy |
+| Countess Perrier; Ensemble | Anna May Denehy |
 | Countess Vichy | Thalie Hamilton |
 | Doctor Von Lubke | Joseph Lertora |
+| Duchess De Montparnasse; Ensemble | Marion Gillon |
 | Ensemble | Val Sholar |
 | Ensemble | Betty Stratton |
 | Ensemble | William Jay Spencer |
@@ -778,6 +944,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Roland Guerard |
 | Ensemble | Rosalind Wishon |
 | Ensemble | Sally Ritz |
+| Ensemble; First Flunkey | Robert E Smith |
+| Ensemble; Footman at Grunewald's | Robert Irving |
+| Ensemble; Fourth Flunkey | Charles Townshend |
+| Ensemble; Lady Buttonshire | Marian Alden |
+| Ensemble; Madame De Chaumont | Rosalind Wishon |
+| Ensemble; Madame De Esplanade | Mabel Ellis |
+| Ensemble; Marquise De Montmarte | Gretchen Wilson |
+| Ensemble; Princess Fleur De Lys | Virginia Bethel |
+| Ensemble; Richard Lowen | Robert Burk |
+| Ensemble; Second Flunkey | Ray Wright |
+| Ensemble; Third Flunkey | Truman Gaige |
 | Footman at Grunewald's | Robert Irving |
 | Frau Hickenlooper | Sallie Stembler |
 | Frieda | Dorothy Kane |
@@ -788,8 +965,11 @@ No pre-Broadway engagement recorded.
 | Madame De Esplanade | Mabel Ellis |
 | Mathilda Grunewald | Gladys Baxter |
 | Max Grunewald | Archie Leach |
+| Max Grunewald | Cary Grant |
 | Messenger | George Smith |
 | Mme. Agout | "i" Sarah Brown |
+| Mme. Agout | Sarah Brown |
+| Performer | Hal Ford |
 | Prince Koslofsky | Allan Rogers |
 | Princess Fleur De Lys | Virginia Bethel |
 | Second Flunkey | Ray Wright |
@@ -801,16 +981,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Robert A Goetz |
 | musical director | Robert A Goetz |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Chester Hale |
+| Director | José Ruben |
 | choreographer | Chester Hale |
 | director | José Ruben |
 
@@ -818,6 +1005,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps, Orry Kelly |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -825,6 +1014,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -839,6 +1029,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Die Fledermaus" | Johann Strauss Jr. |
+| Book | Fanny Todd Mitchell |
+| From the story of "Le Reveillon" | Henri Meilhac |
+| From the story of "Le Reveillon" by | Ludovic Halévy |
+| Music | Johann Strauss Jr. |
 | bookwriter | Fanny Todd Mitchell |
 
 ## Box Office

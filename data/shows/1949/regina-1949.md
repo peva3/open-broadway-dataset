@@ -296,6 +296,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Addie"
+      performer: "Lillyan Brown"
+      person_id: "67634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle"
+      performer: "Clarice Crawford"
+      person_id: "18681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Hubbard"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -304,6 +325,18 @@ people:
       role: "conductor"
       name: "Maurice Abravanel"
       person_id: "77094"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice Abravanel"
+      person_id: "77094"
+    - department: "music"
+      role: "Conductor"
+      name: "Maurice Abravanel"
+      person_id: "77094"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Marc Blitzstein"
+      person_id: "71981"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Lewis"
@@ -312,16 +345,66 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94419"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Lewis"
+      person_id: "94419"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anna Sokolow"
+      person_id: "5696"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Horace Armistead"
+      person_id: "47264"
+    - department: "design"
+      role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer (in association with)"
       name: "Clinton Wilder"
       person_id: "19179"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   crew:
     - role: "stage manager"
       name: "Jules Racine"
       person_id: "60884"
+    - role: "Stage Manager"
+      name: "Jules Racine"
+      person_id: "60884"
   orchestra:
     - instrument: "violinist"
+      performer: "Alfred Bruning"
+      person_id: "2884"
+      chair: null
+    - instrument: "Angel Band, Banjo"
+      performer: "Bernard Addison"
+      person_id: "pbp-bernardaddison"
+      chair: null
+    - instrument: "Angel Band, Clarinet"
+      performer: "Buster Bailey"
+      person_id: "pbp-busterbailey"
+      chair: null
+    - instrument: "Angel Band, Drums"
+      performer: "Rudy Nichols"
+      person_id: "pbp-rudynichols"
+      chair: null
+    - instrument: "Angel Band, Trombone"
+      performer: "Benny Morton"
+      person_id: "pbp-bennymorton"
+      chair: null
+    - instrument: "Angel Band, Trumpet"
+      performer: "William Dillard"
+      person_id: "110499"
+      chair: null
+    - instrument: "Violinist"
       performer: "Alfred Bruning"
       person_id: "2884"
       chair: null
@@ -371,7 +454,7 @@ awards:
     result: "won"
     recipient: "Aline Bernstein"
     recipient_type: "person"
-    person_id: null
+    person_id: "3554"
     productions:
       - "Regina"
     production_ids:
@@ -418,6 +501,7 @@ sources:
 | --- | --- |
 | Opened | 1949-10-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-12-16 |
 | Performances | 56 |
 | Intermissions | 1 |
@@ -433,8 +517,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Addie | Lillyan Brown |
 | Addie | Lillyn Brown |
 | Alexandra Giddens | Priscilla Gillette |
+| Belle | Clarice Crawford |
 | Belle | Clarise Crawford |
 | Ben Hubbard | George Lipton |
 | Birdie Hubbard | Brenda Lewis |
@@ -459,6 +545,7 @@ No pre-Broadway engagement recorded.
 | Manders | Lee Sweetland |
 | Marshall | Donald Clarke |
 | Oscar Hubbard | "ii" David Thomas |
+| Oscar Hubbard | David Thomas |
 | Regina Giddens | Jane Pickens |
 | Townsperson | Derek MacDermot |
 | Townsperson | Earl McDonald |
@@ -478,45 +565,72 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Maurice Abravanel |
+| Musical Director | Maurice Abravanel |
+| Orchestrations | Marc Blitzstein |
 | conductor | Maurice Abravanel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Anna Sokolow |
+| Staging | Robert Lewis |
 | director | Robert Lewis |
 | director (staging) | Robert Lewis |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Aline Bernstein |
+| Lighting Design | Charles Elson |
+| Scenic Design | Horace Armistead |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Assistant | Merle Debuskey |
+| Producer | Cheryl Crawford |
 | producer (in association with) | Clinton Wilder |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Jules Racine |
 | stage manager | Jules Racine |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Angel Band, Banjo | Bernard Addison |
+| Angel Band, Clarinet | Buster Bailey |
+| Angel Band, Drums | Rudy Nichols |
+| Angel Band, Trombone | Benny Morton |
+| Angel Band, Trumpet | William Dillard |
+| Violinist | Alfred Bruning |
 | violinist | Alfred Bruning |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Libretto | Marc Blitzstein |
+| Libretto Based On "The Little Foxes" | Lillian Hellman |
+| Music | Marc Blitzstein |
+| Pianist | Marion Carley |
+| Produced In Association with | Clinton Wilder |
 | librettist | Marc Blitzstein |
 | pianist | Marion Carley |
 | source material (based on play) | Lillian Hellman |

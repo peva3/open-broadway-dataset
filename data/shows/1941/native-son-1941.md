@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1941-03-24"
       end: "1941-06-28"
@@ -205,6 +205,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Buckley, D.A."
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "James Flash Riley"
+      person_id: "51517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Reporter"
+      performer: "John Berry"
+      person_id: "pbp-johnberry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "William H Malone"
+      person_id: "110758"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,14 +241,31 @@ people:
       role: "director"
       name: "Orson Welles"
       person_id: "86176"
+    - department: "direction"
+      role: "Director"
+      name: "Orson Welles"
+      person_id: "86176"
     - department: "design"
       role: "scenic designer"
+      name: "James Morcom"
+      person_id: "51935"
+    - department: "design"
+      role: "Scenic Design"
       name: "James Morcom"
       person_id: "51935"
   producers:
     - role: "associate producer"
       name: "Bern Bernard"
       person_id: "9551"
+    - role: "Producer"
+      name: "Orson Welles"
+      person_id: "86176"
+    - role: "Producer"
+      name: "John Houseman"
+      person_id: "57753"
+    - role: "Associate Producer"
+      name: "Ben Bernard"
+      person_id: "9141"
   crew: []
   orchestra: []
   replacements: []
@@ -281,7 +326,7 @@ sources:
 
 # Native Son
 
-*Original play · opened 24 March 1941 at the St. James Theatre (Broadway), New York*
+*Original play · opened 24 March 1941 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -294,11 +339,12 @@ This is the last time Welles and Houseman, co-founders of the Mercury Theatre, e
 | --- | --- |
 | Opened | 1941-03-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-06-28 |
 | Performances | 114 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -315,8 +361,10 @@ No pre-Broadway engagement recorded.
 | A Newspaper Man | George Zorn |
 | A Newspaper Man | Paul Stewart |
 | A Reporter | "i" John Berry |
+| A Reporter | John Berry |
 | Bigger Thomas | Canada Lee |
 | Britten | Everett Sloane |
+| Buckley, D.A. | Philip Bourneuf |
 | Buckley, D.A. | Philip Bourneuf |
 | Buddy Thomas | Lloyd Warren |
 | Clara | Rena Mitchell |
@@ -325,7 +373,9 @@ No pre-Broadway engagement recorded.
 | Gus Mitchell | Wardell Saunders |
 | Hannah Thomas | Evelyn Ellis |
 | Jack | J Flashe Riley |
+| Jack | James Flash Riley |
 | Jan Erlone | Joseph Pevney |
+| Judge | William H Malone |
 | Judge | William Malone |
 | Mary Dalton | Anne Burr |
 | Miss Emmett | Eileen Burns |
@@ -341,6 +391,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -349,18 +403,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Orson Welles |
 | director | Orson Welles |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | James Morcom |
 | scenic designer | James Morcom |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Ben Bernard |
+| Producer | John Houseman, Orson Welles |
 | associate producer | Bern Bernard |
 
 ## Stage Crew
@@ -375,6 +433,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Richard Wright |
+| Writer | Paul Green, Richard Wright |
 | playwright | Richard Wright |
 
 ## Box Office

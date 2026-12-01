@@ -13,13 +13,13 @@ dates:
   opening: "2014-11-16"
   closing: "2015-02-08"
 counts:
-  previews: null
-  performances: 0
+  previews: 18
+  performances: 97
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2014-11-16"
       end: "2015-02-08"
@@ -51,14 +51,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Man"
+      performer: "Hugh Jackman"
+      person_id: "47684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Other Woman"
+      performer: "Laura Donnelly"
+      person_id: "64890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Woman"
+      performer: "Cush Jumbo"
+      person_id: "20152"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Woman"
+      performer: "Kerry Warren"
+      person_id: "pbp-kerrywarren"
+      covers: null
+      start: null
+      end: null
+    - character: "The Other Woman"
+      performer: "Jessica Love"
+      person_id: "55181"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Warbeck"
+      person_id: "101431"
     - department: "direction"
       role: "director"
       name: "Ian Rickson"
       person_id: "47954"
+    - department: "direction"
+      role: "Director"
+      name: "Ian Rickson"
+      person_id: "47954"
+    - department: "direction"
+      role: "(1924-2012) Artistic Director, Circle in the Square Theatre and Theatre School"
+      name: "Theodore Mann"
+      person_id: "104166"
     - department: "design"
       role: "lighting design"
       name: "Charles Balfour"
@@ -67,6 +112,38 @@ people:
       role: "sound design"
       name: "Ian Dickinson"
       person_id: "47908"
+    - department: "design"
+      role: "Designer"
+      name: "Ultz"
+      person_id: "106404"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Balfour"
+      person_id: "15941"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ian Dickinson"
+      person_id: "47908"
+    - department: "design"
+      role: "Sound Design"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Kristin Dempsey"
+      person_id: "pbp-kristindempsey"
   producers:
     - role: "associate producer"
       name: "JFL Theatricals"
@@ -74,9 +151,55 @@ people:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
-  crew: []
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Colin Callender"
+      person_id: "pbp-colincallender"
+    - role: "Producer"
+      name: "Scott Landis"
+      person_id: "99011"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Originating Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
+    - role: "Producer"
+      name: "Circle in the Square Theatre School"
+      person_id: "pbp-circleinthesquaretheatreschool"
+    - role: "Associate Producer"
+      name: "Just+For+Laughs+Theatricals"
+      person_id: "61553"
+    - role: "Associate Producer"
+      name: "1001 Nights Productions"
+      person_id: "pbp-1001nightsproductions"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "UK Production Manager"
+      name: "Tariq Rifaat"
+      person_id: "103100"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Amanda Leigh Cobb"
+      person_id: "4187"
+      character: "The Woman"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-11-02"
@@ -181,12 +304,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -206,7 +326,7 @@ sources:
 
 # The River
 
-*Original play · opened 16 November 2014 at the Circle in the Square (Broadway), New York*
+*Original play · opened 16 November 2014 at the Circle in the Square Theatre, New York*
 
 ## Run
 
@@ -214,11 +334,12 @@ sources:
 | --- | --- |
 | Opened | 2014-11-16 |
 | Previewed from | 2014-10-31 |
+| Previews | 18 |
 | Closed | 2015-02-08 |
-| Performances | unknown |
+| Performances | 97 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -232,27 +353,50 @@ No pre-Broadway engagement recorded.
 | Performer | Cush Jumbo |
 | Performer | Hugh Jackman |
 | Performer | Laura Donnelly |
+| The Man | Hugh Jackman |
+| The Other Woman | Laura Donnelly |
+| The Woman | Cush Jumbo |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Other Woman | Jessica Love | Understudy/Swing |
+| The Woman | Kerry Warren | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Woman | Amanda Leigh Cobb | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Stephen Warbeck |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| (1924-2012) Artistic Director, Circle in the Square Theatre and Theatre School | Theodore Mann |
+| Director | Ian Rickson |
 | director | Ian Rickson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Kristin Dempsey |
+| Associate Lighting Designer | Karen Spahn |
+| Associate Scenic Designer | Michael Carnahan |
+| Associate Sound Designer | Christopher Cronin |
+| Designer | Ultz |
+| Lighting Design | Charles Balfour |
+| Sound Design | Autograph, Ian Dickinson |
 | lighting design | Charles Balfour |
 | sound design | Ian Dickinson |
 
@@ -260,13 +404,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | 1001 Nights Productions, Just+For+Laughs+Theatricals |
+| Casting | Amy Ball, Jim Carnahan |
+| Company Manager | Heidi Neven |
+| General Manager, Circle in the Square | Susan Frankel |
+| General Press Representative | Aperture Public Relations |
+| Originating Producer | The Royal Court Theatre |
+| Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
+| Producer | Circle in the Square Theatre School, Colin Callender, Roger Berlind, Scott Landis, Scott Rudin, Sonia Friedman Productions, Stuart Thompson, TulchinBartner Productions |
 | associate producer | JFL Theatricals |
 | casting | Jim Carnahan |
 | producer | Stuart Thompson |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Michael J Passaro |
+| Stage Manager | Pat Sosnow |
+| UK Production Manager | Tariq Rifaat |
 
 ## Orchestra
 
@@ -276,6 +433,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Jess Platt |
+| Playwright | Jez Butterworth |
+| President of Circle in the Square Theatre and Theatre School | Paul Libin |
+| Production Management | Aurora Productions |
+| U.K. General Management | Sonia Friedman Productions |
+| U.S. General Management | Bespoke Theatricals |
+| UK Scenic Associate | Mark Simmonds |
 | bookwriter | Peter Link |
 | design | Ultz |
 | music | Stephen Warbeck |
@@ -312,15 +476,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

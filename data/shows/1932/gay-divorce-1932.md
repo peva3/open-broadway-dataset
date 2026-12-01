@@ -205,6 +205,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Teddy"
+      performer: "G. P. Huntley, Jr."
+      person_id: "pbp-gphuntleyjr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -221,6 +228,18 @@ people:
       role: "orchestrator"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gene Salzer"
+      person_id: "38032"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -229,12 +248,38 @@ people:
       role: "director"
       name: "Howard Lindsay"
       person_id: "47471"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Barbara Newberry"
+      person_id: "8340"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carl Randall"
+      person_id: "14360"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design Supervision"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "Tom Weatherly"
+      person_id: "105669"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew:
@@ -244,6 +289,12 @@ people:
     - role: "stage manager"
       name: "Edward Mendelsohn"
       person_id: "28137"
+    - role: "Stage Manager"
+      name: "Edward Mendelsohn"
+      person_id: "28137"
+    - role: "Assistant Stage Manager"
+      name: "Andy Anderson"
+      person_id: "4854"
   orchestra: []
   replacements: []
 box_office:
@@ -315,6 +366,7 @@ RKO Radio Pictures released a film production of the musical  in 1934, starring 
 | --- | --- |
 | Opened | 1932-11-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-07-01 |
 | Performances | 248 |
 | Intermissions | 1 |
@@ -352,6 +404,7 @@ No pre-Broadway engagement recorded.
 | Robert | Taylor Gordon |
 | Sonia | Sonia B Fitch |
 | Teddy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Teddy | G. P. Huntley, Jr. |
 | Tonetti | Erik Rhodes |
 | Vivian | Helen Allen |
 | Waiter | Eric Blore |
@@ -362,10 +415,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gene Salzer |
+| Orchestration | Hans Spialek, Robert Russell Bennett |
 | composer | Cole Porter |
 | musical director | Gene Salzer |
 | orchestrator | Hans Spialek |
@@ -374,6 +433,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Barbara Newberry, Carl Randall |
+| Director | Howard Lindsay |
 | choreographer | Carl Randall |
 | director | Howard Lindsay |
 
@@ -381,12 +442,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design Supervision | Raymond Sovey |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John H. Del Bondio |
+| General Manager | Forrest C Haring |
+| Press Representative | Elise Chisholm |
+| Producer | Dwight Deere Wiman, Tom Weatherly |
 | company manager | JH Del Bondio |
 | general manager | Forrest C Haring |
 | press representative | Elise Chisholm |
@@ -396,6 +463,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andy Anderson |
+| Stage Manager | Edward Mendelsohn |
 | assistant stage manager | Andy Anderson |
 | stage manager | Edward Mendelsohn |
 
@@ -407,6 +476,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Kenneth Webb, Samuel Hoffenstein |
+| Book | Dwight Taylor |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Source Material (unproduced play) | J Hartley Manners |
 | bookwriter | Dwight Taylor |
 | costumes (supervision) | Raymond Sovey |
 | music arrangements | Kenneth Webb |

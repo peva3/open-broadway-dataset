@@ -7,11 +7,11 @@ aliases: []
 show_type: "special"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-10-30"
-  closing: null
+  closing: "1939-01-09"
 counts:
   previews: null
   performances: 0
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1938-10-30"
-      end: null
+      end: "1939-01-09"
       note: null
   pre_broadway:
     flagged: false
@@ -43,6 +43,15 @@ people:
   creative: []
   producers:
     - role: "producer"
+      name: "Clay Shaw"
+      person_id: "18912"
+    - role: "Producer"
+      name: "Martin Jones"
+      person_id: "75287"
+    - role: "Producer"
+      name: "Judson O'Donnell"
+      person_id: "60754"
+    - role: "Producer"
       name: "Clay Shaw"
       person_id: "18912"
   crew: []
@@ -81,7 +90,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -111,12 +119,13 @@ sources:
 | --- | --- |
 | Opened | 1938-10-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-01-09 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -134,6 +143,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -150,6 +163,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Clay Shaw, Judson O'Donnell, Martin Jones |
 | producer | Clay Shaw |
 
 ## Stage Crew
@@ -182,7 +196,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

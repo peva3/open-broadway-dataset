@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-02-25"
   opening: "1964-02-27"
   closing: "1965-06-12"
 counts:
@@ -19,8 +19,8 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "2/25/1964 - 6/12/1965 54th Street Theatr"
-      city: null
+    - name: "54th Street Theatre"
+      city: "New York"
       start: "1964-02-27"
       end: "1965-06-12"
       note: null
@@ -310,7 +310,147 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Al Manheim"
+      performer: "Robert Alda"
+      person_id: "93680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bernice Massi"
+      person_id: "9755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Anka"
+      person_id: "pbp-paulanka"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paula Stewart"
+      person_id: "88183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Osborn; Singing Ensemble"
+      performer: "John Dorrin"
+      person_id: "57294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Judy Hastings"
+      person_id: "60790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Maralyn Thoma"
+      person_id: "71969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Singing Ensemble"
+      performer: "Ralph Vucci"
+      person_id: "91213"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Al Manheim"
+      performer: "Mace Barrett"
+      person_id: "71176"
+      covers: null
+      start: null
+      end: null
+    - character: "Sammy Glick"
+      performer: "Richard France"
+      person_id: "92728"
+      covers: null
+      start: null
+      end: null
+    - character: "Kit Sargent"
+      performer: "Judy Hastings"
+      person_id: "60790"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Lynn Gremmler"
+      person_id: "70439"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Doug Spingler"
+      person_id: "25611"
+      covers: null
+      start: null
+      end: null
+    - character: "Rita Rio"
+      performer: "Barbara Andrews"
+      person_id: "8111"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurette Harrington"
+      performer: "Natalie Costa"
+      person_id: "83798"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucky Dugan"
+      performer: "Warren Galjour"
+      person_id: "109505"
+      covers: null
+      start: null
+      end: null
+    - character: "Tracy Clark"
+      performer: "Grant Lashley"
+      person_id: "41813"
+      covers: null
+      start: null
+      end: null
+    - character: "O'Brien"
+      performer: "Edward McNally"
+      person_id: "28129"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheik Orsini"
+      performer: "Dom Salinaro"
+      person_id: "23856"
+      covers: null
+      start: null
+      end: null
+    - character: "H.L Harrington; Sidney Fineman"
+      performer: "Ralph Stantley"
+      person_id: "91190"
+      covers: null
+      start: null
+      end: null
+    - character: "Seymour Glick"
+      performer: "Richard Terry"
+      person_id: "93192"
+      covers: null
+      start: null
+      end: null
+    - character: "Julian Blumberg"
+      performer: "Richard Via"
+      person_id: "93220"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -334,10 +474,58 @@ people:
       role: "vocal music arranger"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Alfonso Cavaliere"
+      person_id: "2838"
+    - department: "music"
+      role: "Conductor"
+      name: "Joe Guercio"
+      person_id: "pbp-joeguercio"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "assistant to the director"
       name: "Evelyn Greene"
       person_id: "32893"
+    - department: "direction"
+      role: "Director"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Matt Mattox"
+      person_id: "76606"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. Beresford Productions"
@@ -345,6 +533,12 @@ people:
     - role: "producer"
       name: "Joseph Cates"
       person_id: "59481"
+    - role: "Producer"
+      name: "Joseph Cates"
+      person_id: "59481"
+    - role: "Producer"
+      name: "Cates Brothers"
+      person_id: "15297"
   crew:
     - role: "production manager"
       name: "George Thorn"
@@ -355,8 +549,61 @@ people:
     - role: "stage manager"
       name: "Robert Maxwell"
       person_id: "94507"
+    - role: "Production Manager"
+      name: "George Thorn"
+      person_id: "39476"
+    - role: "Stage Manager"
+      name: "Robert Maxwell"
+      person_id: "94507"
+    - role: "Assistant Stage Manager"
+      name: "Richard Via"
+      person_id: "93220"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "George Blackwell"
+      person_id: "38387"
+      character: "Bartender; Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Dom Salinaro"
+      person_id: "23856"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Frank Pietri"
+      person_id: "35858"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Lynn Gremmler"
+      person_id: "70439"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Dede Thomas"
+      person_id: "pbp-dedethomas"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Stuart Unger"
+      person_id: "pbp-stuartunger"
+      character: "Julian Blumberg"
+    - role: "Replacement Performer"
+      name: "Warren Galjour"
+      person_id: "109505"
+      character: "Osborn; Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Diaan Ainslee"
+      person_id: "23231"
+      character: "Rita Rio"
+    - role: "Replacement Performer"
+      name: "Kenny Adams"
+      person_id: "63488"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Grant Lashley"
+      person_id: "41813"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Barbara Andrews"
+      person_id: "8111"
+      character: "Swing"
 box_office:
   source: null
   first_week: null
@@ -416,11 +663,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -445,7 +690,7 @@ sources:
 
 # What Makes Sammy Run?
 
-*Original musical · opened 27 February 1964 at the 2/25/1964 - 6/12/1965 54th Street Theatr*
+*Original musical · opened 27 February 1964 at the 54th Street Theatre, New York*
 
 ## Summary
 
@@ -457,12 +702,13 @@ The musical premiered on Broadway in 1964 at the 54th Street Theater.
 | Field | Value |
 | --- | --- |
 | Opened | 1964-02-27 |
-| Previewed from | — |
+| Previewed from | 1964-02-25 |
+| Previews | unknown |
 | Closed | 1965-06-12 |
 | Performances | 540 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | 2/25/1964 - 6/12/1965 54th Street Theatr |
+| Broadway theatre | 54th Street Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -474,12 +720,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Al Manhaim | Robert Alda |
+| Al Manheim | Robert Alda |
 | Bartender | Maralyn Thoma |
+| Bartender; Singing Ensemble | Ralph Vucci |
 | Dancing Ensemble | Buck Heller |
 | Dancing Ensemble | Diaan Ainslee |
 | Dancing Ensemble | Jack Kresy |
 | Dancing Ensemble | Jean L Blanchard |
 | Dancing Ensemble | Lavinia Hamilton |
+| Dancing Ensemble | Maralyn Thoma |
 | Dancing Ensemble | Marco Gomez |
 | Dancing Ensemble | Barbara Gine |
 | Dancing Ensemble | Nancy Carnegie |
@@ -493,6 +742,7 @@ No pre-Broadway engagement recorded.
 | Lucky Dugan | Warren Galjour |
 | Lucky Dugan | Edward McNally |
 | O'Brien | Ralph Stantley |
+| Osborn; Singing Ensemble | John Dorrin |
 | Performer | Doug Spingler |
 | Performer | Lynn Gremmler |
 | Rita Rio | Graciela Daniele |
@@ -506,6 +756,7 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Jamie Simmons |
 | Singing Ensemble | John Dorrin |
 | Singing Ensemble | Judith Hastings |
+| Singing Ensemble | Judy Hastings |
 | Singing Ensemble | Lillian Bozinoff |
 | Singing Ensemble | Natalie Costa |
 | Singing Ensemble | Ralph Vucci |
@@ -513,17 +764,56 @@ No pre-Broadway engagement recorded.
 | Technical Advisor | Bob Maxwell |
 | Tracy Clark | Grant Lashley |
 | Tracy Clark | Richard France |
+| Unnamed role | Paula Stewart |
+| Unnamed role | Bernice Massi |
+| Unnamed role | Paul Anka |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al Manheim | Mace Barrett | Understudy/Swing |
+| H.L Harrington; Sidney Fineman | Ralph Stantley | Understudy/Swing |
+| Julian Blumberg | Richard Via | Understudy/Swing |
+| Kit Sargent | Judy Hastings | Understudy/Swing |
+| Laurette Harrington | Natalie Costa | Understudy/Swing |
+| Lucky Dugan | Warren Galjour | Understudy/Swing |
+| O'Brien | Edward McNally | Understudy/Swing |
+| Rita Rio | Barbara Andrews | Understudy/Swing |
+| Sammy Glick | Richard France | Understudy/Swing |
+| Seymour Glick | Richard Terry | Understudy/Swing |
+| Sheik Orsini | Dom Salinaro | Understudy/Swing |
+| Swing | Doug Spingler | Understudy/Swing |
+| Swing | Lynn Gremmler | Understudy/Swing |
+| Tracy Clark | Grant Lashley | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bartender; Singing Ensemble | George Blackwell | Replacement Performer |
+| Dancing Ensemble | Dom Salinaro | Replacement Performer |
+| Dancing Ensemble | Frank Pietri | Replacement Performer |
+| Dancing Ensemble | Lynn Gremmler | Replacement Performer |
+| Dancing Ensemble | Dede Thomas | Replacement Performer |
+| Julian Blumberg | Stuart Unger | Replacement Performer |
+| Osborn; Singing Ensemble | Warren Galjour | Replacement Performer |
+| Rita Rio | Diaan Ainslee | Replacement Performer |
+| Singing Ensemble | Kenny Adams | Replacement Performer |
+| Swing | Grant Lashley | Replacement Performer |
+| Swing | Barbara Andrews | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Alfonso Cavaliere |
+| Conductor | Joe Guercio |
+| Music Orchestrations | Don Walker |
+| Musical Director | Lehman Engel |
+| Vocal Arrangements | Lehman Engel |
 | assistant conductor | Alfonso Cavaliere |
 | composer | Ervin Drake |
 | dance music arranger | Arnold Goland |
@@ -534,16 +824,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Abe Burrows |
+| Musical Staging | Matt Mattox |
 | assistant to the director | Evelyn Greene |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Helen Pond, Herbert Senn |
+| Scenic Design | Helen Pond, Herbert Senn |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Leonard A Mulhern |
+| Press Representative | Gertrude Kirschner, Violet Welles |
+| Producer | Cates Brothers, Joseph Cates |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Leonard Mulhern |
 | press representative | Violet Welles |
@@ -554,6 +854,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Via |
+| Production Manager | George Thorn |
+| Stage Manager | Robert Maxwell |
 | assistant stage manager | Richard Via |
 | production manager | George Thorn |
 | stage manager | Robert Maxwell |
@@ -566,6 +869,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Budd Schulberg |
+| Book | Budd Schulberg, Stuart Schulberg |
+| Dance Arrangements | Arnold Goland |
+| Lyrics | Ervin Drake |
+| Music | Ervin Drake |
+| Music Contractor | Morris Stonzek |
+| Produced in Association with | Beresford Productions, Ltd. |
+| Production Supervisor | Robert Weiner |
+| Supervising Copyist | Mathilde Pincus |
 | assistant to mr. senn and miss pond | David Reppa |
 | music contractor | Morris Stonzek |
 | production supervisor | Robert Weiner |
@@ -604,14 +916,13 @@ When Sammy discovers Laurette in bed with a young French movie star, his wife co
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

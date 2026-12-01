@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-01-07"
   opening: "1963-01-08"
   closing: "1963-01-12"
 counts:
-  previews: null
+  previews: 1
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -72,6 +72,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Eleanor"
+      performer: "Marion Brash"
+      person_id: "pbp-marionbrash"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Ruth Brian"
+      person_id: "pbp-ruthbrian"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Man"
+      performer: "John Fostini"
+      person_id: "pbp-johnfostini"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorenzo Bandini"
+      performer: "Michael Lewis"
+      person_id: "78898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Andrea Minadoli"
+      performer: "Sam Locante"
+      person_id: "98147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contessa Catherine Minadoli"
+      performer: "Joan Miller"
+      person_id: "55986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giovanni"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anesthetist"
+      performer: "R Derek Swire"
+      person_id: "90648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Philip Burton"
+      performer: "Torin Thatcher"
+      person_id: "106014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlo Minadoli"
+      performer: "Alfred Toigo"
+      person_id: "3067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Frederic Tozere"
+      person_id: "36840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucretia Davenport"
+      performer: "Angela Wood"
+      person_id: "4996"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,12 +164,31 @@ people:
       role: "director (staging)"
       name: "Peter Cotes"
       person_id: "89081"
+    - department: "direction"
+      role: "Staging"
+      name: "Peter Cotes"
+      person_id: "89081"
     - department: "design"
       role: "lighting designer"
       name: "Leo Kerz"
       person_id: "66098"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Design"
+      name: "Audré"
+      person_id: "pbp-audre"
   producers:
     - role: "producer"
+      name: "Pygmalion Productions"
+      person_id: "90555"
+    - role: "Producer"
       name: "Pygmalion Productions"
       person_id: "90555"
   crew:
@@ -93,6 +196,12 @@ people:
       name: "Joseph Olney"
       person_id: "59894"
     - role: "stage manager"
+      name: "R Derek Swire"
+      person_id: "90648"
+    - role: "Production Stage Manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "Stage Manager"
       name: "R Derek Swire"
       person_id: "90648"
   orchestra: []
@@ -130,7 +239,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -157,7 +265,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1963-01-08 |
-| Previewed from | — |
+| Previewed from | 1963-01-07 |
+| Previews | 1 |
 | Closed | 1963-01-12 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -173,18 +282,34 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Anesthetist | R Derek Swire |
+| Carlo Minadoli | Alfred Toigo |
+| Contessa Catherine Minadoli | Joan Miller |
+| Count Andrea Minadoli | Sam Locante |
+| Dr. Philip Burton | Torin Thatcher |
+| Eleanor | Marion Brash |
+| Giovanni | Guy Spaull |
+| Judge | Frederic Tozere |
+| Lorenzo Bandini | Michael Lewis |
+| Lucretia Davenport | Angela Wood |
+| Nurse | Ruth Brian |
 | Performer | Torin Thatcher |
 | Performer | Alfred Toigo |
 | Performer | Guy Spaull |
 | Performer | Angela Wood |
 | Performer | Joan Miller |
 | Performer | R Derek Swire |
+| The Man | John Fostini |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -194,24 +319,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Peter Cotes |
 | director (staging) | Peter Cotes |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Audré |
+| Lighting Design | Leo Kerz |
+| Scenic Design | Leo Kerz |
 | lighting designer | Leo Kerz |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Chester Fox, David Lipsky |
+| Producer | Pygmalion Productions |
 | producer | Pygmalion Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joseph Olney |
+| Stage Manager | R Derek Swire |
 | production stage manager | Joseph Olney |
 | stage manager | R Derek Swire |
 
@@ -223,6 +356,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a short story from <i>Doctor Pygmalion</i> | Maxwell Maltz |
+| Lighting Supervisor | Joan Larkey |
+| Writer | Maxwell Maltz |
 | playwright | Maxwell Maltz |
 
 ## Box Office
@@ -243,7 +379,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1945-11-20"
       end: "1945-12-08"
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sgt. Joseph Mooney"
+      performer: "Burt Lancaster"
+      person_id: "pbp-burtlancaster"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,12 +129,23 @@ people:
       role: "director (staging)"
       name: "Anthony Brown"
       person_id: "6135"
+    - department: "direction"
+      role: "Staging"
+      name: "Anthony Brown"
+      person_id: "6135"
     - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
   producers:
     - role: "producer"
+      name: "Irving L Jacobs"
+      person_id: "48771"
+    - role: "Producer"
       name: "Irving L Jacobs"
       person_id: "48771"
   crew: []
@@ -187,7 +205,7 @@ sources:
 
 # A Sound of Hunting
 
-*Original play · opened 20 November 1945 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 20 November 1945 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -195,11 +213,12 @@ sources:
 | --- | --- |
 | Opened | 1945-11-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-12-08 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -220,6 +239,7 @@ No pre-Broadway engagement recorded.
 | Pfc. Saul Shapiro | George Tyne |
 | Pvt. Dino Collucci | Sam Levene |
 | Sgt. Joseph Mooney | Burton Lancaster |
+| Sgt. Joseph Mooney | Burt Lancaster |
 | Sgt. Thomas Carter | Carl Frank |
 | T/5 Frank Daggert | William Beal |
 
@@ -229,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,18 +261,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anthony Brown |
 | director (staging) | Anthony Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Irving L Jacobs |
 | producer | Irving L Jacobs |
 
 ## Stage Crew
@@ -263,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Brown |
 | playwright | Harry Brown |
 
 ## Box Office

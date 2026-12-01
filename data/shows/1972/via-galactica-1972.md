@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-11-06"
   opening: "1972-11-28"
   closing: "1972-12-02"
 counts:
@@ -241,7 +241,129 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Roustabout"
+      performer: "Alexander"
+      person_id: "80480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blue Person; Cook"
+      performer: "Mark Baker"
+      person_id: "74570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blue Person; Gypsy"
+      performer: "Jacqueline Britt"
+      person_id: "50930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blue Person; Geologist"
+      performer: "Melanie Chartoff"
+      person_id: "pbp-melaniechartoff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man; Student"
+      performer: "Chuck Cissel"
+      person_id: "18206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blue Person; Mechanic"
+      performer: "Richard De Russo"
+      person_id: "92649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blue Person; Teacher"
+      performer: "Sylvia DiGiorgio"
+      person_id: "102637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Entertainer; Spokesman"
+      performer: "James Dybas"
+      person_id: "51437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "April"
+      performer: "Edloe"
+      person_id: "pbp-edloe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blue Person; Diane; Writer"
+      performer: "Livia Genise"
+      person_id: "68121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Politician; Blue Person"
+      performer: "Marion Killinger"
+      person_id: "74106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blue Person; Child"
+      performer: "Toni Lund"
+      person_id: "105803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blue Person; Janitor"
+      performer: "Bob Spencer"
+      person_id: "12155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blue Person; Nurse"
+      performer: "Bonnie Walker"
+      person_id: "12453"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gabriel Finn"
+      performer: "Richard De Russo"
+      person_id: "92649"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Isaacs"
+      performer: "James Dybas"
+      person_id: "51437"
+      covers: null
+      start: null
+      end: null
+    - character: "Omaha"
+      performer: "Veronica Redd"
+      person_id: "107041"
+      covers: null
+      start: null
+      end: null
+    - character: "Hels"
+      performer: "Stan Shaw"
+      person_id: "100810"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -265,6 +387,26 @@ people:
       role: "musical director"
       name: "Thomas Pierson"
       person_id: "104705"
+    - department: "music"
+      role: "Musical Director"
+      name: "Thomas Pierson"
+      person_id: "104705"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Bhen Lanzaroni"
+      person_id: "10985"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Horace Ott"
+      person_id: "47298"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Danny Hurd"
+      person_id: "pbp-dannyhurd"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Joyce Brown"
+      person_id: "60489"
     - department: "direction"
       role: "choreographer"
       name: "George Faison"
@@ -273,6 +415,18 @@ people:
       role: "director"
       name: "Peter Hall"
       person_id: "89204"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Hall"
+      person_id: "89204"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Geoffrey Cauley"
+      person_id: "pbp-geoffreycauley"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Patrick Libby"
+      person_id: "pbp-patricklibby"
     - department: "design"
       role: "sound designer"
       name: "Jack Shearing"
@@ -285,11 +439,36 @@ people:
       role: "lighting designer"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
   producers:
     - role: "producer"
       name: "Barnard S Straus"
       person_id: "8452"
     - role: "producer (in association with)"
+      name: "Nat Shapiro"
+      person_id: "83752"
+    - role: "Producer"
+      name: "George W George"
+      person_id: "39546"
+    - role: "Producer"
+      name: "Barnard S Straus"
+      person_id: "8452"
+    - role: "Associated Producer"
       name: "Nat Shapiro"
       person_id: "83752"
   crew:
@@ -299,6 +478,12 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
   orchestra: []
   replacements: []
 box_office:
@@ -330,11 +515,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -372,7 +555,8 @@ One of the first Broadway shows …
 | Field | Value |
 | --- | --- |
 | Opened | 1972-11-28 |
-| Previewed from | — |
+| Previewed from | 1972-11-06 |
+| Previews | unknown |
 | Closed | 1972-12-02 |
 | Performances | 7 |
 | Intermissions | 1 |
@@ -388,11 +572,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| April | Edloe |
 | Blue Person | Sylvia DiGiorgio |
 | Blue Person | Toni Lund |
 | Blue Person | Bonnie Walker |
 | Blue Person | Jacqueline Britt |
 | Blue Person | Marion Killinger |
+| Blue Person; Child | Toni Lund |
+| Blue Person; Cook | Mark Baker |
+| Blue Person; Diane; Writer | Livia Genise |
+| Blue Person; Geologist | Melanie Chartoff |
+| Blue Person; Gypsy | Jacqueline Britt |
+| Blue Person; Janitor | Bob Spencer |
+| Blue Person; Mechanic | Richard De Russo |
+| Blue Person; Nurse | Bonnie Walker |
+| Blue Person; Teacher | Sylvia DiGiorgio |
 | Boy | Ralph Carter |
 | Carpenter | Richard Ryder |
 | Cook | Mark Baker |
@@ -400,6 +594,7 @@ No pre-Broadway engagement recorded.
 | Diane | Livia Genise |
 | Doctor | Stan Shaw |
 | Dr. Isaacs | Keene Curtis |
+| Entertainer; Spokesman | James Dybas |
 | Gabriel Finn | Raul Julia |
 | Gambler | Leon Spelman |
 | Grandmother | J H Washington |
@@ -412,8 +607,11 @@ No pre-Broadway engagement recorded.
 | Mute's Friend | Robert Blankshine |
 | Nicklas | Peter Nissen |
 | Old Man | Chuck Cissel |
+| Old Man; Student | Chuck Cissel |
 | Omaha | Virginia Vestoff |
+| Politician; Blue Person | Marion Killinger |
 | Provo | Bill Starr |
+| Roustabout | Alexander |
 | Spokesman | James Dybas |
 | Storyteller | Irene Cara |
 | Swing Dancer | Jorge Diaz |
@@ -423,12 +621,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Isaacs | James Dybas | Understudy/Swing |
+| Gabriel Finn | Richard De Russo | Understudy/Swing |
+| Hels | Stan Shaw | Understudy/Swing |
+| Omaha | Veronica Redd | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Danny Hurd, Horace Ott |
+| Musical Director | Thomas Pierson |
+| Orchestrator | Bhen Lanzaroni |
+| Vocal Arrangements | Joyce Brown |
 | composer | Galt MacDermot |
 | lyricist | Christopher Gore |
 | musical director | Thomas Pierson |
@@ -439,6 +650,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Patrick Libby |
+| Associate Director | Geoffrey Cauley |
+| Director | Peter Hall |
 | choreographer | George Faison |
 | director | Peter Hall |
 
@@ -446,6 +660,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Bury |
+| Lighting Design | Lloyd Burlingame |
+| Scenic Design | John Bury |
+| Sound Design | Jack Shearing |
 | costume designer | John Bury |
 | lighting designer | Lloyd Burlingame |
 | sound designer | Jack Shearing |
@@ -454,6 +672,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Nat Shapiro |
+| Press Representative | Sandra Manley, Solters / Sabinson / Roskin Inc. |
+| Producer | Barnard S Straus, George W George |
 | press representative | Sandra Manley |
 | producer | Barnard S Straus |
 | producer (in association with) | Nat Shapiro |
@@ -462,6 +683,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Marnel Sumner |
 | production stage manager | William Dodds |
 | stage manager | Marnel Sumner |
 
@@ -473,6 +696,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Christopher Gore |
+| Conception | Peter Hall |
+| Ensemble movement | George Faison |
+| Lyrics | Christopher Gore |
+| Music | Galt MacDermot |
+| Production Associate | Arthur Gorton |
+| Writer | Judith Ross |
 | bookwriter | Judith Ross |
 | production associate | Arthur Gorton |
 
@@ -494,8 +724,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -503,7 +732,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

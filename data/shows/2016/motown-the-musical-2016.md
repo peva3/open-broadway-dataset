@@ -14,7 +14,7 @@ dates:
   closing: "2016-07-31"
 counts:
   previews: null
-  performances: 0
+  performances: 24
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -261,7 +261,79 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing; Diana Ross"
+      performer: "Anissa Felix"
+      person_id: "5073"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Talya Groves"
+      person_id: "102969"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rod Harrelson"
+      person_id: "95256"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jamie LaVerdiere"
+      person_id: "52352"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Smokey Robinson"
+      performer: "Nicholas Ryan"
+      person_id: "84611"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Galen J. Williams"
+      person_id: "pbp-galenjwilliams"
+      covers: null
+      start: null
+      end: null
+    - character: "Berry Gordy"
+      performer: "Nik Alexander"
+      person_id: "84830"
+      covers: null
+      start: null
+      end: null
+    - character: "Berry Gordy"
+      performer: "Julius Thomas III"
+      person_id: "61364"
+      covers: null
+      start: null
+      end: null
+    - character: "Berry Gordy; Marvin Gaye"
+      performer: "Nik Walker"
+      person_id: "84833"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana Ross"
+      performer: "Trisha Jeffrey"
+      person_id: "106193"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana Ross"
+      performer: "Loren Lott"
+      person_id: "68542"
+      covers: null
+      start: null
+      end: null
+    - character: "Smokey Robinson"
+      performer: "Joey Stone"
+      person_id: "56673"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -285,6 +357,22 @@ people:
       role: "dance arranger"
       name: "Zane Mark"
       person_id: "112516"
+    - department: "music"
+      role: "Conductor"
+      name: "Darryl Archibald"
+      person_id: "pbp-darrylarchibald"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "John Samorian"
+      person_id: "58498"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Ethan Popp"
+      person_id: "31920"
+    - department: "music"
+      role: "Associate Music Supervisor"
+      name: "Darren Ledbetter"
+      person_id: "21327"
     - department: "direction"
       role: "director"
       name: "Charles Randolph Wright"
@@ -293,6 +381,14 @@ people:
       role: "choreographer"
       name: "Patricia Wilcox"
       person_id: "87128"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Schele Williams"
+      person_id: "98907"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Brian H Brooks"
+      person_id: "12862"
     - department: "design"
       role: "projection designer"
       name: "Daniel Brodie"
@@ -313,6 +409,54 @@ people:
       role: "sound designer"
       name: "Peter Hylenski"
       person_id: "89234"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Makeup Design"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Sophia Lidz"
+      person_id: "98805"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Olivia Sebesky"
+      person_id: "86025"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jesse Stevens"
+      person_id: "pbp-jessestevens"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
   producers:
     - role: "producer"
       name: "Doug Morris"
@@ -320,9 +464,80 @@ people:
     - role: "executive producer"
       name: "Nansci Neiman Legette"
       person_id: "83653"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Executive Producer"
+      name: "Nina Lannan"
+      person_id: "84947"
+    - role: "Executive Producer"
+      name: "Nansci Neiman Legette"
+      person_id: "83653"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Anna R. Kaltenbach"
+      person_id: "pbp-annarkaltenbach"
+    - role: "Stage Manager"
+      name: "Tiffany N. Robinson"
+      person_id: "pbp-tiffanynrobinson"
+    - role: "Assistant Stage Manager"
+      name: "Matt Schreiber"
+      person_id: "76626"
+  orchestra:
+    - instrument: "Keyboard 1"
+      performer: "Darryl Archibald"
+      person_id: "pbp-darrylarchibald"
+      chair: null
+    - instrument: "Keyboard II"
+      performer: "John Samorian"
+      person_id: "58498"
+      chair: null
+    - instrument: "Trumpet 1"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jason Jackson"
+      person_id: "53139"
+      chair: null
+    - instrument: "Percussion 1"
+      performer: "Roger Squitero"
+      person_id: "95465"
+      chair: null
+    - instrument: "Percussion 2"
+      performer: "Dave Mancuso"
+      person_id: "21422"
+      chair: null
+    - instrument: "Drums"
+      performer: "Trevor Holder"
+      person_id: "pbp-trevorholder"
+      chair: null
+    - instrument: "Guitar 1"
+      performer: "David Matos"
+      person_id: "pbp-davidmatos"
+      chair: null
+    - instrument: "Guitar 2"
+      performer: "Carl Burnett"
+      person_id: "pbp-carlburnett"
+      chair: null
+    - instrument: "Bass"
+      performer: "Enzo Penizzotto"
+      person_id: "pbp-enzopenizzotto"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sean Carney"
+      person_id: "99117"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Tim Crook"
+      person_id: "pbp-timcrook"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Darius Crenshaw"
+      person_id: "21276"
+      character: "Swing; Marvin Gaye"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-07-17"
@@ -367,12 +582,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -400,8 +612,9 @@ sources:
 | --- | --- |
 | Opened | 2016-07-21 |
 | Previewed from | 2016-07-12 |
+| Previews | unknown |
 | Closed | 2016-07-31 |
-| Performances | unknown |
+| Performances | 24 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Nederlander Theatre, New York |
@@ -453,12 +666,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Berry Gordy | Julius Thomas III | Understudy/Swing |
+| Berry Gordy | Nik Alexander | Understudy/Swing |
+| Berry Gordy; Marvin Gaye | Nik Walker | Understudy/Swing |
+| Diana Ross | Trisha Jeffrey | Understudy/Swing |
+| Diana Ross | Loren Lott | Understudy/Swing |
+| Smokey Robinson | Joey Stone | Understudy/Swing |
+| Swing | Talya Groves | Understudy/Swing |
+| Swing | Jamie LaVerdiere | Understudy/Swing |
+| Swing | Rod Harrelson | Understudy/Swing |
+| Swing | Galen J. Williams | Understudy/Swing |
+| Swing; Diana Ross | Anissa Felix | Understudy/Swing |
+| Swing; Smokey Robinson | Nicholas Ryan | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing; Marvin Gaye | Darius Crenshaw | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | John Samorian |
+| Associate Music Supervisor | Darren Ledbetter |
+| Conductor | Darryl Archibald |
+| Music Supervisor | Ethan Popp |
 | arrangements and orchestrations | Ethan Popp |
 | co-orchestrator and arrangements | Bryan Crook |
 | dance arranger | Zane Mark |
@@ -469,6 +705,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Brian H Brooks |
+| Associate Director | Schele Williams |
 | choreographer | Patricia Wilcox |
 | director | Charles Randolph Wright |
 
@@ -476,6 +714,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Rachel Attridge |
+| Assistant Lighting Designer | Ken Elliott |
+| Assistant Scenic Designer | Amanda Stephens |
+| Associate Costume Designer | Cathy Parrott, Sarah Sophia Lidz |
+| Associate Lighting Designer | Aaron Spivey |
+| Associate Projection Designer | Olivia Sebesky |
+| Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Designer | Jesse Stevens, Justin Stasiw |
+| Hair and Wig Design | Charles G LaPointe |
+| Makeup Design | J Jared Janas |
 | costume designer | ESosa |
 | lighting designer | Natasha Katz |
 | projection designer | Daniel Brodie |
@@ -486,22 +734,125 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | SpotCo |
+| Associate Company Manager | Jim Harrison |
+| Casting | Bethany Knox, Telsey + Company |
+| Company Manager | Miguel Ortiz |
+| Executive Producer | Nansci Neiman Legette, Nina Lannan |
+| General Press Representative | Aperture Public Relations |
+| Marketing Outreach | Walk Tall Girl Productions |
+| Press Representative | Adrian Bryan Brown, Joe Perrotta, Michelle Farabaugh |
 | executive producer | Nansci Neiman Legette |
 | general manager | Bespoke Theatricals |
 | producer | Doug Morris |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Matt Schreiber |
+| Production Stage Manager | Anna R. Kaltenbach |
+| Stage Manager | Tiffany N. Robinson |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Keyboard Programmer | Tim Crook |
+| Bass | Enzo Penizzotto |
+| Drums | Trevor Holder |
+| Guitar 1 | David Matos |
+| Guitar 2 | Carl Burnett |
+| Keyboard 1 | Darryl Archibald |
+| Keyboard II | John Samorian |
+| Percussion 1 | Roger Squitero |
+| Percussion 2 | Dave Mancuso |
+| Trombone | Jason Jackson |
+| Trumpet 1 | John Chudoba |
+| Trumpet 2 | Scott Wendholt |
+| Violin | Sean Carney |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Allstar | Elijah Ahmad Lewis |
+| Anna Gordy | Chadae |
+| Barney Ales | Jamison Scott |
+| Based upon the book <i>To Be Loved: The Music, The Magic, The Memories of Motown</i> by | Berry Gordy |
+| Berry Gordy | Chester Gregory |
+| Billie Jean Brown | Olivia Puckett |
+| Brian Holland | Rashad Naylor |
+| Cindy Birdsong | Martina Sykes |
+| Claudette Robinson | Olivia Puckett |
+| Commodore | Joey Stone, Julius Thomas III, Marq Moss, Nik Alexander, Ramone Owens |
+| Contour | Jarvis B. Manning Jr., Lynorris Evans, Marq Moss, Rashad Naylor, Robert Hartwell |
+| Creative Consultant | Christie Burton |
+| Dance Captain | Rod Harrelson |
+| David Ruffin | Julius Thomas III |
+| Dennis Edwards | Nik Alexander |
+| Diana Ross | Allison Semmes |
+| Dudley Buell | Doug Storm |
+| Ed Sullivan | Doug Storm |
+| Eddie Holland | Jarvis B. Manning Jr. |
+| Edna Anderson | Chante Carmel |
+| Esther Gordy | Loren Lott |
+| Florence Ballard | Krisha Marcano |
+| Four Top | Joey Stone, Nik Walker, Rashad Naylor |
+| Frontier Announcer | Jarvis B. Manning Jr. |
+| Fuller Gordy | Lynorris Evans |
+| General Management | Bespoke Theatricals |
+| Gladys Horton | Loren Lott |
+| Gwen Gordy | Martina Sykes |
+| Harold Noveck | Erick Buckley |
+| Hitsville Employee | Jarvis B. Manning Jr., Olivia Puckett |
+| Jackie Wilson | Jarvis B. Manning Jr. |
+| Jackie Wilson Manager | Erick Buckley |
+| Jackson 5 | Lynorris Evans, Rashad Naylor, Robert Hartwell |
+| Jermaine Jackson | Julius Thomas III |
+| Jr. Walker | Elijah Ahmad Lewis, Marq Moss |
+| Lamont Dozier | Julius Thomas III |
+| Landlady | Olivia Puckett |
+| Levi Stubbs | Elijah Ahmad Lewis |
+| Lula Hardaway | Loren Lott |
+| Martha Reeves | Chante Carmel |
+| Martin Luther King Jr. | Nik Walker |
+| Marvelette | Chadae, Chante Carmel, Olivia Puckett |
+| Marvin Gaye | Jarran Muse |
+| Mary Wells | Martina Sykes |
+| Mary Wilson | Trisha Jeffrey |
+| Melvin Franklin | Ramone Owens |
+| Mickey Stevenson | Nik Alexander |
+| Miller London | Nik Walker |
+| Miracle | Elijah Ahmad Lewis, Nik Alexander, Ramone Owens |
+| Mother Gordy | Trisha Jeffrey |
+| Music Coordinator | Michael Keller |
+| Music by Arrangement with | SonyATV+Music+Publishing |
+| Norman Whitfield | Joey Stone |
+| Pirate DJ | Jamison Scott |
+| Pop Gordy | Nik Walker |
+| Production Management | David Benken, Rose Palombo |
+| Production Photographer | Joan Marcus |
+| Reed 1 | Michael Migliore |
+| Reed 2 | Robert Magnuson |
+| Reed 3 | Alden Banta |
+| Rick James | Rashad Naylor |
+| Robert Gordy | Robert Hartwell |
+| Roger Campbell | Jamison Scott |
+| Script Consultant | David Goldsmith, Dick Scanlan |
+| Shelly Berger | Doug Storm |
+| Smokey Robinson | Jesse Nager |
+| Stevie Wonder | Elijah Ahmad Lewis |
+| Studio Head | Erick Buckley |
+| Suzanne de Passe | Krisha Marcano |
+| Technical Supervisor | David Benken |
+| Teena Marie | Olivia Puckett |
+| Temptation | Lynorris Evans, Marq Moss, Robert Hartwell |
+| Tom Clay | Jamison Scott |
+| Vandella | Loren Lott, Martina Sykes |
+| Young Berry Gordy | JJ Batteast, Leon Outlaw Jr. |
+| Young Michael Jackson | JJ Batteast, Leon Outlaw Jr. |
+| Young Stevie Wonder | JJ Batteast, Leon Outlaw Jr. |
 | bookwriter | Berry Gordy |
 | music licensing | SonyATV+Music+Publishing |
 | script consultant | Dick Scanlan |
@@ -537,15 +888,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

@@ -359,12 +359,221 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hominy Smith"
+      performer: "Kenny Delmar"
+      person_id: "63496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dallas Smith"
+      performer: "Mary Hatcher"
+      person_id: "75847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Engineer; Parker Stuart Eliot"
+      performer: "Alden Aldrich"
+      person_id: "2355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duane Fawcett; Texas Ranger"
+      performer: "William Ambler"
+      person_id: "110178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Raker; Sherm"
+      performer: "Cameron Andrews"
+      person_id: "14035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Baxter Trumbull; Radio Announcer; Texas Ranger"
+      performer: "Charles Bang"
+      person_id: "15944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Prow"
+      performer: "Bob D Bernard"
+      person_id: "11969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; One of Three Prospectors"
+      performer: "Carl Conway"
+      person_id: "14246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amos Hall; Cowboy"
+      performer: "Dante Di Paolo"
+      person_id: "21221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Football Player; One of Three Prospectors; Stan"
+      performer: "Edmund Hall"
+      person_id: "27311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Trend\" Secretary; Delia Pratt"
+      performer: "Ronnie Hartmann"
+      person_id: "95861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; Red"
+      performer: "Merrill Hilton"
+      person_id: "78285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Trend\" Secretary; Drum Majorette"
+      performer: "Jaqueline James"
+      person_id: "53053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oil Worker; One of Three Little Maids; Rebecca Bass"
+      performer: "Carol Lee"
+      person_id: "14761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Branch Pedley; Cowboy; Guard"
+      performer: "Ray Long"
+      person_id: "91571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calico Munson; One of Three Little Maids"
+      performer: "Dorothy Love"
+      person_id: "25243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor; One of Three Prospectors"
+      performer: "Elliot Martin"
+      person_id: "30057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herb; Texas Ranger"
+      performer: "Ralph Patterson"
+      person_id: "91149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Texas Ranger; Voice of \"Trend\"; William Dean Benson, Jr."
+      performer: "Edward Platt"
+      person_id: "28211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Three Coyotes"
+      performer: "The Texas Rhythm Boys"
+      person_id: "pbp-thetexasrhythmboys"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Trend\" Secretary; Cheer Leader; Jo Ann Woods; One of Three Little Maids"
+      performer: "Elyse Weber"
+      person_id: "30520"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Frothingham Fry; Joe Raker"
+      performer: "Alden Aldrich"
+      person_id: "2355"
+      covers: null
+      start: null
+      end: null
+    - character: "Hominy Smith"
+      performer: "Cameron Andrews"
+      person_id: "14035"
+      covers: null
+      start: null
+      end: null
+    - character: "Melissa Tatum"
+      performer: "Jo Gibson"
+      person_id: "55757"
+      covers: null
+      start: null
+      end: null
+    - character: "Easy Jones"
+      performer: "Edmund Hall"
+      person_id: "27311"
+      covers: null
+      start: null
+      end: null
+    - character: "Dogie Smith"
+      performer: "Susan Harris"
+      person_id: "102104"
+      covers: null
+      start: null
+      end: null
+    - character: "Dallas Smith"
+      performer: "Jaqueline James"
+      person_id: "53053"
+      covers: null
+      start: null
+      end: null
+    - character: "Harvey Small"
+      performer: "Edward Platt"
+      person_id: "28211"
+      covers: null
+      start: null
+      end: null
+    - character: "Dallas Smith"
+      performer: "Elyse Weber"
+      person_id: "30520"
+      covers: null
+      start: null
+      end: null
+    - character: "Brewster Ames II"
+      performer: "Ned Wertimer"
+      person_id: "84071"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "music"
+      role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "direction"
@@ -379,6 +588,18 @@ people:
       role: "orchestra director"
       name: "Will Irwin"
       person_id: "109984"
+    - department: "direction"
+      role: "Orchestra Director"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "direction"
+      role: "Staging"
+      name: "Paul Crabtree"
+      person_id: "87529"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Al White Jr."
+      person_id: "1709"
     - department: "design"
       role: "costume designer"
       name: "Eleanore Goldsmith"
@@ -387,10 +608,28 @@ people:
       role: "lighting designer"
       name: "Theodore Cooper"
       person_id: "104127"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Theodore Cooper"
+      person_id: "104127"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Theodore Cooper"
+      person_id: "104127"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eleanore Goldsmith"
+      person_id: "29222"
   producers:
     - role: "producer"
       name: "Studio Productions"
       person_id: "101890"
+    - role: "Producer"
+      name: "Studio Productions"
+      person_id: "101890"
+    - role: "Producer"
+      name: "Anthony Brady Farrell Productions"
+      person_id: "pbp-anthonybradyfarrellproductions"
   crew:
     - role: "production manager"
       name: "Herbert Brodkin"
@@ -401,8 +640,36 @@ people:
     - role: "assistant stage manager"
       name: "Ned Wertimer"
       person_id: "84071"
+    - role: "Production Manager"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - role: "Production Stage Manager"
+      name: "John Larson"
+      person_id: "57950"
+    - role: "Assistant Stage Manager"
+      name: "Alden Aldrich"
+      person_id: "2355"
+    - role: "Assistant Stage Manager"
+      name: "Ned Wertimer"
+      person_id: "84071"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Evans"
+      person_id: "94070"
+      character: "Amos Hall; Oil Worker"
+    - role: "Replacement Performer"
+      name: "Dante Di Paolo"
+      person_id: "21221"
+      character: "Branch Pedley; Guard"
+    - role: "Replacement Performer"
+      name: "James Elsegood"
+      person_id: "51479"
+      character: "Cowboy; Neighbor"
+    - role: "Replacement Performer"
+      name: "Carl Conway"
+      person_id: "14246"
+      character: "Football Player"
 box_office:
   source: null
   first_week: null
@@ -432,12 +699,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -464,6 +729,7 @@ sources:
 | --- | --- |
 | Opened | 1949-11-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-09-09 |
 | Performances | 293 |
 | Intermissions | 1 |
@@ -484,32 +750,51 @@ No pre-Broadway engagement recorded.
 | "Trend" Secretary | Marion Lauer |
 | "Trend" Secretary | BJ Keating |
 | "Trend" Secretary | Ronnie Hartmann |
+| "Trend" Secretary; Cheer Leader; Jo Ann Woods; One of Three Little Maids | Elyse Weber |
+| "Trend" Secretary; Delia Pratt | Ronnie Hartmann |
+| "Trend" Secretary; Drum Majorette | Jaqueline James |
 | Amos Hall | Dante Di Paolo |
+| Amos Hall; Cowboy | Dante Di Paolo |
 | Belle Cooper | Yvonne Tibor |
 | Branch Pedley | Ray Long |
+| Branch Pedley; Cowboy; Guard | Ray Long |
 | Brewster Ames II | Fredd Wayne |
 | Bunkhouse | Eddy Smith |
+| Calico Munson; One of Three Little Maids | Dorothy Love |
+| Cowboy; Red | Merrill Hilton |
+| Dallas Smith | Mary Hatcher |
 | Dogie Smith | Susan Harris |
 | Dogie Smith | Betty Lou Keim |
 | Duane Fawcett | William Ambler |
+| Duane Fawcett; Texas Ranger | William Ambler |
 | Easy Jones | Danny Scholl |
 | Engineer | Alden Aldrich |
+| Engineer; Parker Stuart Eliot | Alden Aldrich |
 | Football Player | Edmund Hall |
+| Football Player; One of Three Prospectors; Stan | Edmund Hall |
 | Fred | Joel McConkey |
 | Frothingham Fry | Ned Wertimer |
 | Harry Stern | Joey Thomas |
 | Harvey Small | Loring Smith |
 | Herb | Ralph Patterson |
+| Herb; Texas Ranger | Ralph Patterson |
+| Hominy Smith | Kenny Delmar |
 | Jack Prow | Bob Bernard |
+| Jack Prow | Bob D Bernard |
 | Jo Ann Woods | Elyse Weber |
+| Joe Raker; Sherm | Cameron Andrews |
+| John Baxter Trumbull; Radio Announcer; Texas Ranger | Charles Bang |
 | Melissa Tatum | Kate Murtah |
 | Muleshoes | Bill Horan |
 | Neighbor | Jo Gibson |
 | Neighbor | Lloyd Knight |
 | Neighbor | Muriel Bullis |
 | Neighbor | Patricia Jennings |
+| Neighbor; One of Three Prospectors | Carl Conway |
+| Neighbor; One of Three Prospectors | Elliot Martin |
 | Oil Worker | Tommy Maier |
 | Oil Worker | Jack Purcell |
+| Oil Worker; One of Three Little Maids; Rebecca Bass | Carol Lee |
 | One of Three Little Maids | Dorothy Love |
 | One of Three Prospectors | Carl Conway |
 | One of Three Prospectors | Elliott Martin |
@@ -524,25 +809,51 @@ No pre-Broadway engagement recorded.
 | Sherm | Cameron Andrews |
 | Sue Crocket | Doris Schmitt |
 | Texas Ranger | Charles Bang |
+| Texas Ranger; Voice of "Trend"; William Dean Benson, Jr. | Edward Platt |
 | The Three Coyotes | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| The Three Coyotes | The Texas Rhythm Boys |
 | Voice of "Trend" | Edward Platt |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brewster Ames II | Ned Wertimer | Understudy/Swing |
+| Dallas Smith | Elyse Weber | Understudy/Swing |
+| Dallas Smith | Jaqueline James | Understudy/Swing |
+| Dogie Smith | Susan Harris | Understudy/Swing |
+| Easy Jones | Edmund Hall | Understudy/Swing |
+| Frothingham Fry; Joe Raker | Alden Aldrich | Understudy/Swing |
+| Harvey Small | Edward Platt | Understudy/Swing |
+| Hominy Smith | Cameron Andrews | Understudy/Swing |
+| Melissa Tatum | Jo Gibson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amos Hall; Oil Worker | Robert Evans | Replacement Performer |
+| Branch Pedley; Guard | Dante Di Paolo | Replacement Performer |
+| Cowboy; Neighbor | James Elsegood | Replacement Performer |
+| Football Player | Carl Conway | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Will Irwin |
+| Orchestrations | Robert Russell Bennett |
 | orchestrator | Robert Russell Bennett |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Al White Jr. |
+| Orchestra Director | Will Irwin |
+| Staging | Paul Crabtree |
 | choreographer | Al White Jr. |
 | director (staging) | Paul Crabtree |
 | orchestra director | Will Irwin |
@@ -551,6 +862,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eleanore Goldsmith |
+| Lighting Design | Theodore Cooper |
+| Scenic Design | Theodore Cooper |
 | costume designer | Eleanore Goldsmith |
 | lighting designer | Theodore Cooper |
 
@@ -558,6 +872,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Irvin Dorfman |
+| Company Manager | Hugo Schaaf |
+| General Manager | BH Segal |
+| Press Representative | Nat N Dorfman, Reginald Denenholz |
+| Producer | Anthony Brady Farrell Productions, Studio Productions |
 | assistant press representative | Irvin Dorfman |
 | company manager | Hugo Schaaf |
 | general manager | BH Segal |
@@ -568,6 +887,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alden Aldrich, Ned Wertimer |
+| Production Manager | Herbert Brodkin |
+| Production Stage Manager | John Larson |
 | assistant stage manager | Ned Wertimer |
 | production manager | Herbert Brodkin |
 | production stage manager | John Larson |
@@ -580,6 +902,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | John Whedon, Sam Moore |
+| Lyrics | Johnny Mercer |
+| Music | Robert Emmett Dolan |
+| Musical Contractor | Morris Lefkowitz |
 | orchestra manager | Morris Lefkowitz |
 | theatre owner / operator | Anthony Brady Farrell |
 
@@ -602,7 +928,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -610,7 +935,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

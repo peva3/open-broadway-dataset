@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-03-23"
-  closing: null
+  closing: "1927-05-01"
 counts:
   previews: null
   performances: 45
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1927-03-23"
-      end: null
+      end: "1927-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Equerry"
+      performer: "C. W. Van Voorhis"
+      person_id: "pbp-cwvanvoorhis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,8 +122,15 @@ people:
       role: "director (staging)"
       name: "Lawrence Marston"
       person_id: "65348"
+    - department: "direction"
+      role: "Staging"
+      name: "Lawrence Marston"
+      person_id: "65348"
   producers:
     - role: "producer"
+      name: "L Lawrence Weber"
+      person_id: "64357"
+    - role: "Producer"
       name: "L Lawrence Weber"
       person_id: "64357"
   crew: []
@@ -155,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1927-03-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-01 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +224,7 @@ No pre-Broadway engagement recorded.
 | The Crown Prince | Basil Sydney |
 | The Emperor | Henry Stephenson |
 | The Equerry | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| The Equerry | C. W. Van Voorhis |
 | Vercel | Jerome Lawler |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -217,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -226,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lawrence Marston |
 | director (staging) | Lawrence Marston |
 
 ## Design
@@ -236,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | L Lawrence Weber |
 | producer | L Lawrence Weber |
 
 ## Stage Crew
@@ -250,6 +271,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the Hungarian) | Ernest Vajda |
+| Writer | Zoe Akins |
 | playwright | Zoe Akins |
 
 ## Box Office
@@ -270,7 +293,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

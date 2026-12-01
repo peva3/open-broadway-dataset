@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-03-27"
   opening: "2005-04-28"
   closing: "2005-12-31"
 counts:
@@ -394,7 +394,211 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Kenneth Kantor"
+      person_id: "63371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chicken Farmer; Coggins; Ensemble; Inventor"
+      performer: "JB Adams"
+      person_id: "49851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeffrey Lee Broadhurst"
+      person_id: "54320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Inventor"
+      performer: "Robert Creighton"
+      person_id: "93932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Inventor"
+      performer: "Rick Faugno"
+      person_id: "93319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Toby"
+      performer: "Michael Herwitz"
+      person_id: "78760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Violet"
+      performer: "Robyn Hurder"
+      person_id: "95215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lord Scrumptious"
+      performer: "Kenneth Kantor"
+      person_id: "63371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Inventor; Phillips"
+      performer: "Dirk Lumbard"
+      person_id: "23641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Inventor"
+      performer: "William Ryall"
+      person_id: "111426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bret Hanna-Shuford"
+      person_id: "pbp-brethannashuford"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Inventor; Sid"
+      performer: "Kurt von+Schmittou"
+      person_id: "64245"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Phillip Attmore"
+      person_id: "89895"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Caractacus Potts; Grandpa Potts"
+      performer: "Rick Hilsabeck"
+      person_id: "93328"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Joanne Manning"
+      person_id: "56135"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jeff Siebert"
+      person_id: "54224"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Truly Scrumptious"
+      performer: "Julie Tolivar"
+      person_id: "61247"
+      covers: null
+      start: null
+      end: null
+    - character: "Caractacus Potts"
+      performer: "Matt Loehr"
+      person_id: "76600"
+      covers: null
+      start: null
+      end: null
+    - character: "Boris; Caractacus Potts"
+      performer: "Dirk Lumbard"
+      person_id: "23641"
+      covers: null
+      start: null
+      end: null
+    - character: "Truly Scrumptious"
+      performer: "Julie Barnes"
+      person_id: "61139"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandpa Potts; Toymaker"
+      performer: "JB Adams"
+      person_id: "49851"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron Bomburst"
+      performer: "Kenneth Kantor"
+      person_id: "63371"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron Bomburst; Boris"
+      performer: "Kurt von+Schmittou"
+      person_id: "64245"
+      covers: null
+      start: null
+      end: null
+    - character: "Baroness Bomburst"
+      performer: "Emily Fletcher"
+      person_id: "30697"
+      covers: null
+      start: null
+      end: null
+    - character: "Goran"
+      performer: "Robert Creighton"
+      person_id: "93932"
+      covers: null
+      start: null
+      end: null
+    - character: "Goran"
+      performer: "Rick Faugno"
+      person_id: "93319"
+      covers: null
+      start: null
+      end: null
+    - character: "Childcatcher; Toymaker"
+      performer: "William Ryall"
+      person_id: "111426"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeremy Potts"
+      performer: "Tolan Aman"
+      person_id: "105267"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeremy Potts"
+      performer: "Struan Erlenborn"
+      person_id: "101798"
+      covers: null
+      start: null
+      end: null
+    - character: "Jemima Potts"
+      performer: "Emma Wahl"
+      person_id: "30918"
+      covers: null
+      start: null
+      end: null
+    - character: "Jemima Potts"
+      performer: "Jaclyn Neidenthal"
+      person_id: "50859"
+      covers: null
+      start: null
+      end: null
+    - character: "Jemima Potts"
+      performer: "Janelle Viscomi"
+      person_id: "52819"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -408,6 +612,26 @@ people:
       person_id: "93720"
     - department: "music"
       role: "production musical supervisor"
+      name: "Robert Scott"
+      person_id: "94790"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Stan Tucker"
+      person_id: "100815"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stan Tucker"
+      person_id: "100815"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Chris Walker"
+      person_id: "17780"
+    - department: "music"
+      role: "Production Musical Supervisor"
       name: "Robert Scott"
       person_id: "94790"
     - department: "direction"
@@ -426,6 +650,34 @@ people:
       role: "associate choreographer"
       name: "Tara Young"
       person_id: "103093"
+    - department: "direction"
+      role: "Director"
+      name: "Adrian Noble"
+      person_id: "1170"
+    - department: "direction"
+      role: "Musical Staging & Choreography"
+      name: "Gillian Lynne"
+      person_id: "40560"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Peter von+Mayrhauser"
+      person_id: "89497"
+    - department: "direction"
+      role: "Associate Director (UK)"
+      name: "Johanne Davies"
+      person_id: "pbp-johannedavies"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Associate Choreographer (UK)"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
     - department: "design"
       role: "sound designer"
       name: "Andrew Bruce"
@@ -462,6 +714,66 @@ people:
       role: "assistant costume designer"
       name: "Rick Kelly"
       person_id: "93334"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "Andrew Bruce"
+      person_id: "4658"
+    - department: "design"
+      role: "Make-Up & Prosthetics Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Costume Designer (US)"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Associate Costume Designer (US)"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Costume Designer (UK)"
+      name: "Christine Rowland"
+      person_id: "17971"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Sound Designer (US)"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "Associate Sound Designer (UK)"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Raul Abrego"
+      person_id: "91442"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rick Kelly"
+      person_id: "93334"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kristina Kloss"
+      person_id: "64173"
   producers:
     - role: "associate producer"
       name: "Frank Gero"
@@ -472,6 +784,36 @@ people:
     - role: "producer (by special arrangement with)"
       name: "MGM On Stage"
       person_id: "70891"
+    - role: "Producer"
+      name: "Dana Broccoli"
+      person_id: "pbp-danabroccoli"
+    - role: "Producer"
+      name: "Barbara Broccoli"
+      person_id: "pbp-barbarabroccoli"
+    - role: "Producer"
+      name: "Michael G. Wilson"
+      person_id: "pbp-michaelgwilson"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Nicholas Paleologos"
+      person_id: "pbp-nicholaspaleologos"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Harvey Weinstein"
+      person_id: "44605"
+    - role: "Producer"
+      name: "East of Doheny"
+      person_id: "pbp-eastofdoheny"
+    - role: "Producer"
+      name: "Michael Rose Limited"
+      person_id: "pbp-michaelroselimited"
+    - role: "Associate Producer"
+      name: "Frank Gero"
+      person_id: "35480"
   crew:
     - role: "assistant stage manager"
       name: "Charles Underhill"
@@ -479,6 +821,33 @@ people:
     - role: "production stage manager"
       name: "Peter von+Mayrhauser"
       person_id: "89497"
+    - role: "Production Stage Manager"
+      name: "Peter von+Mayrhauser"
+      person_id: "89497"
+    - role: "Production Manager"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Production Manager"
+      name: "Jake Bell"
+      person_id: "51083"
+    - role: "Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Assistant Stage Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "Assistant Stage Manager"
+      name: "Seth Sklar Heyn"
+      person_id: "99351"
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "Assistant Stage Manager"
+      name: "Jack McLeod"
+      person_id: "pbp-jackmcleod"
   orchestra:
     - instrument: "trombone"
       performer: "Charles Gordon"
@@ -532,7 +901,107 @@ people:
       performer: "Victor Costanzi"
       person_id: "107149"
       chair: null
-  replacements: []
+    - instrument: "Keyboard II"
+      performer: "Stan Tucker"
+      person_id: "100815"
+      chair: null
+    - instrument: "Bass/Tuba"
+      performer: "Patrick Glynn"
+      person_id: "87182"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "Guitar/Banjo/Mandolin"
+      performer: "Justin Quinn"
+      person_id: "61594"
+      chair: null
+    - instrument: "Keyboard I"
+      performer: "Milton Granger"
+      person_id: "80078"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dave Roth"
+      person_id: "21444"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Salvatore Spicola"
+      person_id: "98020"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Robert DeBellis"
+      person_id: "93971"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Marc Donatelle"
+      person_id: "71996"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Joe Burgstaller"
+      person_id: "pbp-joeburgstaller"
+      chair: null
+    - instrument: "Violin"
+      performer: "Suzy Perelman"
+      person_id: "102417"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Gary Kosloski"
+      person_id: "37726"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Rick Hilsabeck"
+      person_id: "93328"
+      character: "Childcatcher"
+    - role: "Replacement Performer"
+      name: "Tim Federle"
+      person_id: "104943"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jeff Williams"
+      person_id: "54244"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Paul Canaan"
+      person_id: "87499"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gabriella Malek"
+      person_id: "pbp-gabriellamalek"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sabra Lewis"
+      person_id: "pbp-sabralewis"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Michael Mindlin"
+      person_id: "78992"
+      character: "Ensemble; Inventor"
+    - role: "Replacement Performer"
+      name: "Antonio D'Amato"
+      person_id: "6359"
+      character: "Jeremy Potts"
+    - role: "Replacement Performer"
+      name: "Timothy W Bish"
+      person_id: "105109"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-03-27"
@@ -841,11 +1310,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -882,7 +1349,8 @@ Chitty Chitty Bang Bang is a stage musical with music and lyrics written by Rich
 | Field | Value |
 | --- | --- |
 | Opened | 2005-04-28 |
-| Previewed from | — |
+| Previewed from | 2005-03-27 |
+| Previews | unknown |
 | Closed | 2005-12-31 |
 | Performances | 285 |
 | Intermissions | 1 |
@@ -902,6 +1370,7 @@ No pre-Broadway engagement recorded.
 | Baroness Bomburst | Jan Maxwell |
 | Boris | Robert Sella |
 | Caractacus Potts | Raul Esparza |
+| Chicken Farmer; Coggins; Ensemble; Inventor | JB Adams |
 | Childcatcher | Kevin Cahoon |
 | Ensemble | Struan Erlenborn |
 | Ensemble | Tolan Aman |
@@ -920,6 +1389,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jaclyn Neidenthal |
 | Ensemble | Janelle Viscomi |
 | Ensemble | Jeffrey Broadhurst |
+| Ensemble | Jeffrey Lee Broadhurst |
 | Ensemble | Julie Barnes |
 | Ensemble | Kearran Giovanni |
 | Ensemble | Antonio D'Amato |
@@ -936,6 +1406,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Creighton |
 | Ensemble | Robyn Hurder |
 | Ensemble | Rod Harrelson |
+| Ensemble | Bret Hanna-Shuford |
+| Ensemble; Inventor | William Ryall |
+| Ensemble; Inventor | Rick Faugno |
+| Ensemble; Inventor | Robert Creighton |
+| Ensemble; Inventor; Phillips | Dirk Lumbard |
+| Ensemble; Inventor; Sid | Kurt von+Schmittou |
+| Ensemble; Lord Scrumptious | Kenneth Kantor |
+| Ensemble; Toby | Michael Herwitz |
+| Ensemble; Violet | Robyn Hurder |
 | Goran | Chip Zien |
 | Grandpa Potts | Philip Bosco |
 | Inventor | Rick Faugno |
@@ -950,17 +1429,57 @@ No pre-Broadway engagement recorded.
 | Toby | Michael Herwitz |
 | Toymaker | Frank Raiter |
 | Truly Scrumptious | Erin Dilly |
+| Unnamed role | Kenneth Kantor |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baron Bomburst | Kenneth Kantor | Understudy/Swing |
+| Baron Bomburst; Boris | Kurt von+Schmittou | Understudy/Swing |
+| Baroness Bomburst | Emily Fletcher | Understudy/Swing |
+| Boris; Caractacus Potts | Dirk Lumbard | Understudy/Swing |
+| Caractacus Potts | Matt Loehr | Understudy/Swing |
+| Childcatcher; Toymaker | William Ryall | Understudy/Swing |
+| Goran | Rick Faugno | Understudy/Swing |
+| Goran | Robert Creighton | Understudy/Swing |
+| Grandpa Potts; Toymaker | JB Adams | Understudy/Swing |
+| Jemima Potts | Emma Wahl | Understudy/Swing |
+| Jemima Potts | Jaclyn Neidenthal | Understudy/Swing |
+| Jemima Potts | Janelle Viscomi | Understudy/Swing |
+| Jeremy Potts | Struan Erlenborn | Understudy/Swing |
+| Jeremy Potts | Tolan Aman | Understudy/Swing |
+| Swing | Jeff Siebert | Understudy/Swing |
+| Swing | Joanne Manning | Understudy/Swing |
+| Swing | Phillip Attmore | Understudy/Swing |
+| Swing; Caractacus Potts; Grandpa Potts | Rick Hilsabeck | Understudy/Swing |
+| Swing; Truly Scrumptious | Julie Tolivar | Understudy/Swing |
+| Truly Scrumptious | Julie Barnes | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Childcatcher | Rick Hilsabeck | Replacement Performer |
+| Ensemble | Tim Federle | Replacement Performer |
+| Ensemble | Jeff Williams | Replacement Performer |
+| Ensemble | Paul Canaan | Replacement Performer |
+| Ensemble | Gabriella Malek | Replacement Performer |
+| Ensemble | Sabra Lewis | Replacement Performer |
+| Ensemble; Inventor | Michael Mindlin | Replacement Performer |
+| Jeremy Potts | Antonio D'Amato | Replacement Performer |
+| Swing | Timothy W Bish | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Stan Tucker |
+| Musical Director | Kristen Allen Blodgette, Stan Tucker |
+| Orchestrations | Chris Walker |
+| Production Musical Supervisor | Robert Scott |
 | lyricist | Robert B Sherman |
 | orchestrator | Chris Walker |
 | production musical supervisor | Robert Scott |
@@ -969,6 +1488,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Tara Young |
+| Associate Choreographer (UK) | Frank Thompson |
+| Associate Director | Peter von+Mayrhauser |
+| Associate Director (UK) | Johanne Davies |
+| Director | Adrian Noble |
+| Fight Director | BH Barry |
+| Musical Staging & Choreography | Gillian Lynne |
 | assistant to fight director | Dan Renkin |
 | associate choreographer | Tara Young |
 | director | Adrian Noble |
@@ -978,6 +1504,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Rick Kelly |
+| Assistant Lighting Designer | Kristina Kloss |
+| Assistant Scenic Designer | Raul Abrego |
+| Associate Costume Designer (UK) | Christine Rowland |
+| Associate Costume Designer (US) | Mitchell Bloom, Patrick Chevillot |
+| Associate Lighting Designer | Daniel L. Walker |
+| Associate Scenic Designer | Paul Weimer |
+| Associate Sound Designer (UK) | Simon Baker |
+| Associate Sound Designer (US) | Mark Menard |
+| Costume Design | Anthony Ward |
+| Lighting Design | Mark Henderson |
+| Make-Up & Prosthetics Design | Angelina Avallone |
+| Scenic Design | Anthony Ward |
+| Sound Design | Andrew Bruce |
 | assistant costume designer | Rick Kelly |
 | assistant lighting designer | Kristina Kloss |
 | assistant scenic designer | Raul Abrego |
@@ -992,6 +1532,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising (UK) | Dewynters, Limited |
+| Advertising (US) | Serino Coyne |
+| Associate Company Manager | Adam J Miller |
+| Associate Producer | Frank Gero |
+| Casting | Jim Carnahan |
+| Company Manager | Thomas Schlenk |
+| General Manager | Alan Wasser Associates |
+| General Press Representative | Barlow Hartman |
+| Press Representative | Carol R Fineman, John Barlow, Leslie Papa, Michael Hartman |
+| Producer | Barbara Broccoli, Dana Broccoli, East of Doheny, Frederick Zollo, Harvey Weinstein, Jeffrey A. Sine, Michael G. Wilson, Michael Rose Limited, Nicholas Paleologos |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Adam Miller |
 | associate producer | Frank Gero |
@@ -1005,6 +1555,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles Underhill, Jack McLeod, Seth Sklar Heyn |
+| Production Manager | David Benken, Jake Bell |
+| Production Stage Manager | Michael J Passaro, Peter von+Mayrhauser |
+| Stage Manager | Charles Underhill, Michael J Passaro |
 | assistant stage manager | Charles Underhill |
 | production stage manager | Peter von+Mayrhauser |
 
@@ -1012,6 +1566,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass/Tuba | Patrick Glynn |
+| Cello | Mairi Dorman Phaneuf |
+| French Horn | Jeffrey Nelson |
+| Guitar/Banjo/Mandolin | Justin Quinn |
+| Keyboard I | Milton Granger |
+| Keyboard II | Stan Tucker |
+| Percussion | Dave Roth |
+| Reeds | Robert DeBellis, Salvatore Spicola, Steven Kenyon |
+| Trombone | Charles Gordon, Marc Donatelle |
+| Trumpet | Joe Burgstaller, Stu Satalof |
+| Violin | Suzy Perelman |
+| Violin/Viola | Gary Kosloski |
 | bass/tuba | Patrick Glynn |
 | cello | Mairi Dorman Phaneuf |
 | french horn | Jeff Nelsen |
@@ -1030,6 +1596,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Ivan Menchell |
+| Animal Trainer | Bill Berloni |
+| Assistant Dance Captain | Jeff Siebert |
+| Based on the Motion Picture by | MGM/United Artists Home Entertainment Group, Inc. |
+| Book | Jeremy Sams |
+| Concert Master | Victor Costanzi |
+| Dance Arrangements | Chris Walker |
+| Dance Captain | Joanne Manning |
+| Dialect Coach | Deborah Hecht |
+| Drum Set | Edward Fast |
+| Fight Captain | Jeff Siebert |
+| For MGM On Stage | Darcie Denkert, Dean Stolber |
+| Lyrics | Richard M Sherman, Robert B Sherman |
+| Music | Richard M Sherman, Robert B Sherman |
+| Music Coordinator | Sam Lutfiyya |
+| Music Copying | Emily Grishman Music Preparation |
+| Original Author | Ian Fleming |
+| Produced by Special Arrangement with | MGM On Stage |
+| Production Photographer | Joan Marcus |
 | additional material | Ivan Menchell |
 | animal trainer | William Berloni |
 | assistant dance and fight captain | Jeff Siebert |
@@ -1089,12 +1674,9 @@ During the picnic, the children confess their love to Truly ("Truly Scrumptious"
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

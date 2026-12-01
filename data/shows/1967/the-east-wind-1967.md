@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-02-04"
   opening: "1967-02-09"
   closing: "1967-04-01"
 counts:
-  previews: null
+  previews: 4
   performances: 60
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1967-02-09"
       end: "1967-04-01"
@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Robert Symonds"
+      person_id: "94863"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -152,6 +159,10 @@ people:
       person_id: "57708"
     - department: "direction"
       role: "director"
+      name: "Robert Symonds"
+      person_id: "94863"
+    - department: "direction"
+      role: "Director"
       name: "Robert Symonds"
       person_id: "94863"
     - department: "design"
@@ -166,10 +177,25 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James F Göhl"
+      person_id: "51491"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew: []
   orchestra: []
   replacements: []
@@ -206,7 +232,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -227,19 +252,20 @@ sources:
 
 # The East Wind
 
-*Original play · opened 09 February 1967 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 09 February 1967 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1967-02-09 |
-| Previewed from | — |
+| Previewed from | 1967-02-04 |
+| Previews | 4 |
 | Closed | 1967-04-01 |
 | Performances | 60 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -266,12 +292,17 @@ No pre-Broadway engagement recorded.
 | Performer | Roberta Callahan |
 | Performer | Ronald Weyand |
 | Performer | Shirley Jac Wagner |
+| Unnamed role | Robert Symonds |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -283,12 +314,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Symonds |
 | director | Robert Symonds |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Hart Stearns |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | James F Göhl |
 | costume designer | James Hart Stearns |
 | lighting designer | Martin Aronstein |
 | scenic designer | James F Göhl |
@@ -297,6 +332,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -311,6 +347,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | John Herbert McDowell |
+| Writer | Leo Lehman |
 | playwright | Leo Lehman |
 
 ## Box Office
@@ -331,7 +369,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-12-20"
   opening: "1994-12-22"
   closing: "1995-01-08"
 counts:
-  previews: null
+  previews: 3
   performances: 18
   intermissions: 0
 runtime_minutes: null
@@ -45,8 +45,16 @@ people:
       role: "director (staging)"
       name: "Patrick Stewart"
       person_id: "100354"
+    - department: "direction"
+      role: "Staging"
+      name: "Patrick Stewart"
+      person_id: "100354"
     - department: "design"
       role: "lighting designer"
+      name: "Fred Allen"
+      person_id: "36285"
+    - department: "design"
+      role: "Lighting Design"
       name: "Fred Allen"
       person_id: "36285"
   producers:
@@ -56,6 +64,15 @@ people:
     - role: "producer"
       name: "Terri+and+Timothy Childs"
       person_id: "103509"
+    - role: "Producer"
+      name: "Terri B. Childs"
+      person_id: "pbp-terribchilds"
+    - role: "Producer"
+      name: "Timothy Childs"
+      person_id: "105040"
+    - role: "Executive Producer"
+      name: "Kate Elliott"
+      person_id: "62027"
   crew: []
   orchestra: []
   replacements: []
@@ -106,7 +123,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -136,7 +152,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1994-12-22 |
-| Previewed from | — |
+| Previewed from | 1994-12-20 |
+| Previews | 3 |
 | Closed | 1995-01-08 |
 | Performances | 18 |
 | Intermissions | 0 |
@@ -160,6 +177,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -168,18 +189,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Patrick Stewart |
 | director (staging) | Patrick Stewart |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Fred Allen |
 | lighting designer | Fred Allen |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Mitzi C Harder |
+| Executive Producer | Kate Elliott |
+| General Manager | Childs Management Corporation |
+| General Press Representative | Aperture Public Relations |
+| Producer | Terri B. Childs, Timothy Childs |
 | advertising | Inc. Serino Coyne |
 | company manager | Mitzi Harder |
 | executive producer | Kate Elliott |
@@ -199,6 +228,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Patrick Stewart |
+| Writer | Charles Dickens |
 | playwright | Charles Dickens |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -233,7 +264,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

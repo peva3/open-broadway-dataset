@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-03-28"
   opening: "2002-04-21"
   closing: "2002-07-28"
 counts:
-  previews: null
+  previews: 27
   performances: 112
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2002-04-21"
       end: "2002-07-28"
@@ -128,7 +128,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Bob Dishy"
+      person_id: "11974"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Aaronetta Gibbs; Ida Bolton"
+      performer: "Barbara Caruso"
+      person_id: "8168"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl Bolton; David Crampton; Theodore Swanson"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
+    - character: "Cora Swanson; Esther Crampton"
+      performer: "Rita Gardner"
+      person_id: "93476"
+      covers: null
+      start: null
+      end: null
+    - character: "Myrtle Brown"
+      performer: "Linda Marie Larson"
+      person_id: "67788"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl Bolton; Homer Bolton"
+      performer: "David Manis"
+      person_id: "22029"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -148,6 +185,34 @@ people:
       role: "lct director of marketing & special projects"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jeremy Lewit"
+      person_id: "54742"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing & Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Associate Director of Development"
+      name: "Rachel Norton"
+      person_id: "90861"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -188,10 +253,72 @@ people:
       role: "sound designer"
       name: "Scott Myers"
       person_id: "99030"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Myers"
+      person_id: "99030"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert Jay Braun"
+      person_id: "94306"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Junghyun Georgia Lee"
+      person_id: "61530"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Charles Pennebaker"
+      person_id: "16828"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Dave Myers"
+      person_id: "21431"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "assistant stage manager"
       name: "Denise Yaney"
@@ -202,6 +329,18 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Assistant Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Assistant Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
   replacements: []
 box_office:
@@ -457,11 +596,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -489,7 +625,7 @@ sources:
 
 # Morning's at Seven
 
-*Revival production · opened 21 April 2002 at the Lyceum Theatre (Broadway), New York*
+*Revival production · opened 21 April 2002 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -503,12 +639,13 @@ After 27 previews, the second Broadway revival, directed by Daniel Sullivan, ope
 | Field | Value |
 | --- | --- |
 | Opened | 2002-04-21 |
-| Previewed from | — |
+| Previewed from | 2002-03-28 |
+| Previews | 27 |
 | Closed | 2002-07-28 |
 | Performances | 112 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -533,12 +670,23 @@ No pre-Broadway engagement recorded.
 | Myrtle Brown | Linda Marie Larson |
 | Theodore Swanson | William Biff McGuire |
 | Theodore Swanson | Jack Davidson |
+| Unnamed role | Bob Dishy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aaronetta Gibbs; Ida Bolton | Barbara Caruso | Understudy/Swing |
+| Carl Bolton; David Crampton; Theodore Swanson | Jack Davidson | Understudy/Swing |
+| Carl Bolton; Homer Bolton | David Manis | Understudy/Swing |
+| Cora Swanson; Esther Crampton | Rita Gardner | Understudy/Swing |
+| Myrtle Brown | Linda Marie Larson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -548,6 +696,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jeremy Lewit |
+| Director | Daniel Sullivan |
+| LCT Artistic Director | Andre Bishop |
+| LCT Associate Director of Development | Rachel Norton |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing & Special Projects | Thomas Cott |
 | assistant director | Jeremy Lewit |
 | director | Daniel Sullivan |
 | lct director of development | Hattie K Jutagir |
@@ -557,6 +712,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Junghyun Georgia Lee, MaryAnn D Smith |
+| Assistant Lighting Design | Charles Pennebaker |
+| Assistant Scenic Design | Eric Renschler, Robert Jay Braun, Shelley Barclay, Ted LeFevre |
+| Assistant Sound Design | Dave Myers |
+| Associate Lighting Design | Jane Cox |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Scott Myers |
+| Wig Design | Paul Huntley |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | Charles Pennebaker |
 | assistant scenic designer | Eric Renschler |
@@ -572,6 +737,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Company Manager | LA Glassburn |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | company manager | LA Glassburn |
 | lct casting | Daniel Swee |
 | lct general manager | Adam Siegel |
@@ -582,6 +753,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Denise Yaney |
+| LCT Assistant Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Roy Harris |
 | assistant stage manager | Denise Yaney |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Roy Harris |
@@ -594,6 +769,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Anne Cattaneo |
+| Photographer | Joan Marcus |
+| Technical Supervision | Patrick Merryman, Walter Murphy |
+| Writer | Paul Osborn |
 | playwright | Paul Osborn |
 | production photographer | Joan Marcus |
 | technical supervisor | Walter Murphy |
@@ -644,14 +823,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

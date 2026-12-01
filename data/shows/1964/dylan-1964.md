@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-01-16"
   opening: "1964-01-18"
   closing: "1964-09-12"
 counts:
-  previews: null
+  previews: 3
   performances: 273
   intermissions: 0
 runtime_minutes: null
@@ -156,7 +156,97 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Reporter, party guest, student, servant; Thelma Wonderland"
+      performer: "Louisa Cabot"
+      person_id: "69316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Reporter, party guest, student, servant"
+      performer: "Grant Code"
+      person_id: "41805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Anne Porter; Reporter, party guest, student, servant"
+      performer: "Carol Gustafson"
+      person_id: "14730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bartender; Reporter, party guest, student, servant"
+      performer: "Paul Larson"
+      person_id: "87774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deck Officer; Reporter, party guest, student, servant"
+      performer: "Jonathan Moore"
+      person_id: "59171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy; Reporter, party guest, student, servant"
+      performer: "Janet Sarno"
+      person_id: "52940"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dylan Thomas"
+      performer: "Dana Elcar"
+      person_id: "20786"
+      covers: null
+      start: null
+      end: null
+    - character: "Annabelle Graham-Pike"
+      performer: "Louisa Cabot"
+      person_id: "69316"
+      covers: null
+      start: null
+      end: null
+    - character: "Angus Marius; Jay Henry Antone"
+      performer: "Grant Code"
+      person_id: "41805"
+      covers: null
+      start: null
+      end: null
+    - character: "Caitlin Thomas"
+      performer: "Carol Gustafson"
+      person_id: "14730"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert Mattock"
+      performer: "Paul Larson"
+      person_id: "87774"
+      covers: null
+      start: null
+      end: null
+    - character: "John Malcolm Brinnin"
+      performer: "Jonathan Moore"
+      person_id: "59171"
+      covers: null
+      start: null
+      end: null
+    - character: "Meg Stuart"
+      performer: "Janet Sarno"
+      person_id: "52940"
+      covers: null
+      start: null
+      end: null
+    - character: "Elena Antone; Thelma Wonderland"
+      performer: "Susan Willis"
+      person_id: "102224"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -164,8 +254,16 @@ people:
       role: "composer (incidental music)"
       name: "Laurence Rosenthal"
       person_id: "65140"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
     - department: "direction"
       role: "director"
+      name: "Peter Glenville"
+      person_id: "89174"
+    - department: "direction"
+      role: "Director"
       name: "Peter Glenville"
       person_id: "89174"
     - department: "design"
@@ -180,6 +278,22 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jack Brown"
+      person_id: "50103"
+    - department: "design"
+      role: "Associate Designer"
+      name: "Jack Brown"
+      person_id: "50103"
   producers:
     - role: "producer"
       name: "Frank Granat"
@@ -187,6 +301,12 @@ people:
     - role: "assistant to the producer"
       name: "Gloria Banta"
       person_id: "41021"
+    - role: "Producer"
+      name: "George W George"
+      person_id: "39546"
+    - role: "Producer"
+      name: "Frank Granat"
+      person_id: "35501"
   crew:
     - role: "stage manager"
       name: "Roger Johnson Jr."
@@ -194,6 +314,12 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Roger Johnson Jr."
+      person_id: "95402"
   orchestra: []
   replacements: []
 box_office:
@@ -285,11 +411,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -326,7 +449,8 @@ Dylan is a 1964 play by Sidney Michaels.
 | Field | Value |
 | --- | --- |
 | Opened | 1964-01-18 |
-| Previewed from | — |
+| Previewed from | 1964-01-16 |
+| Previews | 3 |
 | Closed | 1964-09-12 |
 | Performances | 273 |
 | Intermissions | 0 |
@@ -342,47 +466,72 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Bartender; Reporter, party guest, student, servant | Paul Larson |
 | Angus Marius | Martin Garner |
 | Annabelle Graham-Pike | Jenny O'Hara |
 | Caitlin Thomas | Kate Reid |
+| Deck Officer; Reporter, party guest, student, servant | Jonathan Moore |
 | Doctor | Grant Code |
+| Doctor; Reporter, party guest, student, servant | Grant Code |
 | Dylan Thomas | Dana Elcar |
 | Dylan Thomas | Alec Guinness |
 | Elena Antone | Margaret Braidwood |
 | Jay Henry Antone | Ernest Graves |
 | John Malcolm Brinnin | James Ray |
 | Katherine Anne Porter | Carol Gustafson |
+| Katherine Anne Porter; Reporter, party guest, student, servant | Carol Gustafson |
 | Meg Stuart | Barbara Berjer |
 | Nancy | Janet Sarno |
+| Nancy; Reporter, party guest, student, servant | Janet Sarno |
 | Reporter, party guest, student, servant | Susan Willis |
 | Reporter, party guest, student, servant | Jonathan Moore |
 | Reporter, party guest, student, servant | Anthony Cannon |
 | Reporter, party guest, student, servant | Louisa Cabot |
 | Reporter, party guest, student, servant | Paul Larson |
+| Reporter, party guest, student, servant; Thelma Wonderland | Louisa Cabot |
 | Robert Mattock | Gordon B Clarke |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angus Marius; Jay Henry Antone | Grant Code | Understudy/Swing |
+| Annabelle Graham-Pike | Louisa Cabot | Understudy/Swing |
+| Caitlin Thomas | Carol Gustafson | Understudy/Swing |
+| Dylan Thomas | Dana Elcar | Understudy/Swing |
+| Elena Antone; Thelma Wonderland | Susan Willis | Understudy/Swing |
+| John Malcolm Brinnin | Jonathan Moore | Understudy/Swing |
+| Meg Stuart | Janet Sarno | Understudy/Swing |
+| Robert Mattock | Paul Larson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Laurence Rosenthal |
 | composer (incidental music) | Laurence Rosenthal |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Glenville |
 | director | Peter Glenville |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Designer | Jack Brown |
+| Costume Design | Ruth Morley |
+| Lighting Design | Jack Brown |
+| Scenic Design | Oliver Smith |
 | costume designer | Ruth Morley |
 | lighting designer | Jack Brown |
 | scenic designer | Oliver Smith |
@@ -391,6 +540,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting Consultant | Alan Shayne, Michael Shurtleff |
+| Company Manager | Abe Cohen |
+| General Manager | Carl Fisher |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Mel Kopp |
+| Producer | Frank Granat, George W George |
 | advertising | Ingram Ash |
 | assistant to the producer | Gloria Banta |
 | casting consultant | Michael Shurtleff |
@@ -404,6 +560,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Roger Johnson Jr. |
 | production stage manager | William Dodds |
 | stage manager | Roger Johnson Jr. |
 
@@ -415,6 +573,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Wallace Litwin |
+| Source Material from <i>Dylan Thomas in America</i> | John Malcolm Brinnin |
+| Source Material from <i>Leftover Life to Kill</i> | Caitlin Thomas |
+| Writer | Sidney Michaels |
 | playwright | Sidney Michaels |
 | production photographer | Wallace Litwin |
 | theatre owner / operator | The Shubert Organization |
@@ -446,15 +608,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-02-18"
-  closing: null
+  closing: "1936-02-29"
 counts:
   previews: null
   performances: 2
@@ -22,7 +22,7 @@ venues:
     - name: "46th Street Theatre"
       city: "New York"
       start: "1936-02-18"
-      end: null
+      end: "1936-02-29"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bird"
+      performer: "Elisha Cook"
+      person_id: "29451"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,16 +213,31 @@ people:
       role: "choral director"
       name: "Chauncey Northern"
       person_id: "17441"
+    - department: "music"
+      role: "Musical Director"
+      name: "Chauncey Northern"
+      person_id: "17441"
     - department: "direction"
       role: "director (staging)"
+      name: "Melville Burke"
+      person_id: "78147"
+    - department: "direction"
+      role: "Staging"
       name: "Melville Burke"
       person_id: "78147"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
+      name: "Eugene Walter"
+      person_id: "32468"
+    - role: "Producer"
       name: "Eugene Walter"
       person_id: "32468"
   crew: []
@@ -254,7 +276,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -284,12 +305,13 @@ sources:
 | --- | --- |
 | Opened | 1936-02-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-02-29 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -302,6 +324,7 @@ No pre-Broadway engagement recorded.
 | "Doc" McCord | George R Taylor |
 | Bailiff | Frederick Maynard |
 | Beulah Shannon | Iris Whitney |
+| Bird | Elisha Cook |
 | Bird | Elisha Cook Jr. |
 | Biscuit | J Louis Johnson |
 | Bos Prouty | Edgar Nelson |
@@ -330,28 +353,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Chauncey Northern |
 | choral director | Chauncey Northern |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Eugene Walter |
 | producer | Eugene Walter |
 
 ## Stage Crew
@@ -366,6 +397,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dudley Nichols, Stuart Anthony |
 | playwright | Dudley Nichols |
 
 ## Box Office
@@ -386,7 +418,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -129,13 +129,27 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew:
     - role: "stage manager"
+      name: "John Gordon Gage"
+      person_id: "57575"
+    - role: "Stage Manager"
       name: "John Gordon Gage"
       person_id: "57575"
   orchestra: []
@@ -201,6 +215,7 @@ sources:
 | --- | --- |
 | Opened | 1939-12-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-12-30 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -236,6 +251,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -244,18 +263,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Gilman Haskell |
+| General Manager | Stanley Gilkey |
+| Press Representative | Richard Maney |
+| Producer | Guthrie McClintic |
 | company manager | Gilman Haskell |
 | general manager | Stanley Gilkey |
 | press representative | Richard Maney |
@@ -264,6 +289,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | John Gordon Gage |
 | stage manager | John Gordon Gage |
 
 ## Orchestra
@@ -274,6 +300,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gustav Eckstein |
 | playwright | Gustav Eckstein |
 
 ## Box Office

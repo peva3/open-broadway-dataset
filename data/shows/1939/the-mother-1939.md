@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-04-25"
-  closing: null
+  closing: "1939-04-27"
 counts:
   previews: null
   performances: 4
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1939-04-25"
-      end: null
+      end: "1939-04-27"
       note: null
   pre_broadway:
     flagged: false
@@ -108,8 +108,16 @@ people:
       role: "director"
       name: "Miles Malleson"
       person_id: "79938"
+    - department: "direction"
+      role: "Director"
+      name: "Miles Malleson"
+      person_id: "79938"
     - department: "design"
       role: "scenic designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lester Polakov"
       person_id: "66863"
   producers:
@@ -117,6 +125,9 @@ people:
       name: "Kathleen Robinson"
       person_id: "62549"
     - role: "producer"
+      name: "Victor Payne Jennings"
+      person_id: "107218"
+    - role: "Producer"
       name: "Victor Payne Jennings"
       person_id: "107218"
   crew: []
@@ -154,7 +165,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -181,7 +191,7 @@ sources:
 
 # The Mother
 
-*Unknown · opened 25 April 1939 at the Lyceum Theatre (Broadway), New York*
+*Unknown · opened 25 April 1939 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -205,12 +215,13 @@ The Mother (How I Met Your Mother), a fictional television character
 | --- | --- |
 | Opened | 1939-04-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-04-27 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -237,6 +248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -245,18 +260,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Miles Malleson |
 | director | Miles Malleson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lester Polakov |
 | scenic designer | Lester Polakov |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Victor Payne Jennings |
 | producer | Victor Payne Jennings |
 | producer (in association with) | Kathleen Robinson |
 
@@ -272,6 +290,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| English Version | Miles Malleson, Paul Selver |
+| Produced in Association with | Kathleen Robinson |
+| Writer | Karel Capek |
 | playwright | Karel Capek |
 
 ## Box Office
@@ -292,7 +313,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

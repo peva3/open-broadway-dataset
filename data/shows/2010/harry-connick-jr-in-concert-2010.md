@@ -37,6 +37,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Piano/Vocals"
+      performer: "Harry Connick Jr."
+      person_id: "43851"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -45,6 +52,14 @@ people:
       role: "music arranger"
       name: "Harry Connick Jr."
       person_id: "43851"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Harry Connick Jr."
+      person_id: "43851"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ted Wells"
+      person_id: "pbp-tedwells"
   producers:
     - role: "producer"
       name: "James L Nederlander"
@@ -56,6 +71,12 @@ people:
     - role: "production manager"
       name: "Ted Jonas"
       person_id: "103227"
+    - role: "Production Manager"
+      name: "Ted Jonas"
+      person_id: "103227"
+    - role: "Stage Manager"
+      name: "Adam Parks"
+      person_id: "810"
   orchestra:
     - instrument: "cello"
       performer: "Anja Wood"
@@ -104,6 +125,90 @@ people:
     - instrument: "concertmaster"
       performer: "Sylvia D'Avanzo"
       person_id: "102628"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "1st Violin"
+      performer: "Kristina Musser Gitterman"
+      person_id: "pbp-kristinamussergitterman"
+      chair: null
+    - instrument: "1st Violin"
+      performer: "Louise Owen"
+      person_id: "69572"
+      chair: null
+    - instrument: "1st Violin"
+      performer: "Antoine Silverman"
+      person_id: "6293"
+      chair: null
+    - instrument: "2nd Violin"
+      performer: "Jonathan Dinklage"
+      person_id: "59119"
+      chair: null
+    - instrument: "2nd Violin"
+      performer: "Philip Payton"
+      person_id: "pbp-philippayton"
+      chair: null
+    - instrument: "2nd Violin"
+      performer: "Hiroko Taguchi"
+      person_id: "47090"
+      chair: null
+    - instrument: "2nd Violin"
+      performer: "Ming Yeh"
+      person_id: "80253"
+      chair: null
+    - instrument: "Alto Saxophone"
+      performer: "Geoff Burke"
+      person_id: "38167"
+      chair: null
+    - instrument: "Bass"
+      performer: "Neal Caine"
+      person_id: "84005"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Joe Barati"
+      person_id: "56222"
+      chair: null
+    - instrument: "Cello"
+      performer: "Amy Ralske"
+      person_id: "4419"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anja Wood"
+      person_id: "5173"
+      chair: null
+    - instrument: "Drums"
+      performer: "Arthur Latin"
+      person_id: "7132"
+      chair: null
+    - instrument: "Tenor Saxophone"
+      performer: "Jerry Weldon"
+      person_id: "55045"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dion Tucker"
+      person_id: "23629"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Lucien Barbarin"
+      person_id: "pbp-lucienbarbarin"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kevin Bryan"
+      person_id: "63602"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Mark Braud"
+      person_id: "74592"
+      chair: null
+    - instrument: "Viola"
+      performer: "Todd Low"
+      person_id: "pbp-toddlow"
+      chair: null
+    - instrument: "Viola"
+      performer: "Orlando Wells"
+      person_id: "86155"
       chair: null
   replacements: []
 box_office:
@@ -166,6 +271,7 @@ sources:
 | --- | --- |
 | Opened | 2010-07-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2010-07-31 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -182,6 +288,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Harry Connick Jr. |
+| Piano/Vocals | Harry Connick Jr. |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -189,10 +296,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Harry Connick Jr. |
 | music arranger | Harry Connick Jr. |
 
 ## Direction and Choreography
@@ -201,12 +313,19 @@ No direction and choreography credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Designer | Ted Wells |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Jeromy Smith, Michael Sag |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | The Hartman Group |
+| Press Representative | Matt Ross, Michael Hartman, Wayne Wolfe |
 | advertising | Inc. Spotco |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -217,6 +336,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Ted Jonas |
+| Stage Manager | Adam Parks |
 | production manager | Ted Jonas |
 | stage manager | Adam Parks |
 
@@ -224,8 +345,20 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Violin | Antoine Silverman, Kristina Musser Gitterman, Louise Owen |
 | 1st violin | Antoine Silverman |
+| 2nd Violin | Hiroko Taguchi, Jonathan Dinklage, Ming Yeh, Philip Payton |
 | 2nd violin | Ming Yeh |
+| Alto Saxophone | Geoff Burke |
+| Bass | Neal Caine |
+| Bass Trombone | Joe Barati |
+| Cello | Amy Ralske, Anja Wood |
+| Concertmaster | Sylvia D'Avanzo |
+| Drums | Arthur Latin |
+| Tenor Saxophone | Jerry Weldon |
+| Trombone | Dion Tucker, Lucien Barbarin |
+| Trumpet | Kevin Bryan, Mark Braud |
+| Viola | Orlando Wells, Todd Low |
 | alto saxophone | Geoff Burke |
 | bass | Neal Caine |
 | bass trombone | Joe Barati |
@@ -241,6 +374,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Harry Connick Jr. |
+| Presenter | Broadway+Across+America, James L Nederlander |
+| Publicist | PMK-BNC |
+| Technical Supervision | Juniper Street Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

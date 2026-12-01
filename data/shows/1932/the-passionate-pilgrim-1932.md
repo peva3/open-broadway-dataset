@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-19"
-  closing: null
+  closing: "1932-10-22"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1932-10-19"
-      end: null
+      end: "1932-10-22"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "William Shakespeare"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Richardson; Earl of Pembroke"
+      performer: "Donald Wilson"
+      person_id: "24406"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,7 +171,14 @@ people:
       role: "director (staging)"
       name: "Howard Inches"
       person_id: "47439"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Howard Inches"
+      person_id: "47439"
+  producers:
+    - role: "Producer"
+      name: "Howard Inches"
+      person_id: "47439"
   crew: []
   orchestra: []
   replacements: []
@@ -193,7 +214,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -232,12 +252,13 @@ The Passionate Pilgrim (1598 or 1599) is an anthology of 21 poems collected and 
 | --- | --- |
 | Opened | 1932-10-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-10-22 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -255,6 +276,7 @@ No pre-Broadway engagement recorded.
 | Florian | Percival Vivian |
 | Hemings | John Bryan |
 | John Richardson | Donald Wilson |
+| John Richardson; Earl of Pembroke | Donald Wilson |
 | Lady Bridget Manners | Beverly Roberts |
 | Mistress Elizabeth Vernon | Ara Gerald |
 | Nicholas Tooley | Wilbur Cox |
@@ -263,6 +285,7 @@ No pre-Broadway engagement recorded.
 | Robert Armin | Charles W Homer |
 | Sir Thomas Lucy | Thomas F Tracey |
 | Taverner | Alan Wallace |
+| William Shakespeare | Albert Dekker |
 | William Shakespeare | Albert Van Dekker |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -270,6 +293,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -279,6 +306,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Howard Inches |
 | director (staging) | Howard Inches |
 
 ## Design
@@ -287,7 +315,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Howard Inches |
 
 ## Stage Crew
 
@@ -301,6 +331,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Margaret Crosby Munn |
 | playwright | Margaret Crosby Munn |
 
 ## Box Office
@@ -321,7 +352,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

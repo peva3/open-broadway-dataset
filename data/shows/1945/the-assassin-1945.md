@@ -212,12 +212,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Captain; Guard"
+      performer: "Alan Dreeben"
+      person_id: "1803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Roucheau"
+      performer: "Richard Keith"
+      person_id: "92869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andre Vauquin"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Martin Gabel"
+      person_id: "75255"
     - department: "design"
       role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
       name: "Boris Aronson"
       person_id: "12475"
   producers:
@@ -225,6 +254,12 @@ people:
       name: "Alfred Bloomingdale"
       person_id: "2876"
     - role: "producer"
+      name: "Carly Wharton"
+      person_id: "14584"
+    - role: "Producer"
+      name: "Martin Gabel"
+      person_id: "75255"
+    - role: "Producer"
       name: "Carly Wharton"
       person_id: "14584"
   crew: []
@@ -301,6 +336,7 @@ The play premiered at the Pavilion Theatre, Bournemouth before transferring to t
 | --- | --- |
 | Opened | 1945-10-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-10-27 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -317,9 +353,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Captain | Alan Dreeben |
+| A Captain; Guard | Alan Dreeben |
 | A Lieutenant | Bill Weyse |
 | A Woman | Florence Robinson |
 | Admiral Marcel Vespery | Roger De+Koven |
+| Andre Vauquin | Karl Malden |
 | Andre Vauquin | Karl Malden |
 | Charles Gannerac | Ralph Stantley |
 | Christine Theodore | Frances Chaney |
@@ -328,6 +366,7 @@ No pre-Broadway engagement recorded.
 | General Kley | Robert Ober |
 | General Mousset | Clay Clement |
 | General Roucheau | Richard K Keith |
+| General Roucheau | Richard Keith |
 | Gustav Boubard | Alfred White |
 | Haynes | Harrison Dowd |
 | Helene Mariotte | Lesley Woods |
@@ -349,24 +388,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Martin Gabel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Carly Wharton, Martin Gabel |
 | producer | Carly Wharton |
 | producer (in association with) | Alfred Bloomingdale |
 
@@ -382,6 +429,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association with | Alfred Bloomingdale |
+| Writer | Irwin Shaw |
 | playwright | Irwin Shaw |
 
 ## Box Office

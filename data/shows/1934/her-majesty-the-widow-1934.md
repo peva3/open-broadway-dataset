@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-06-18"
-  closing: null
+  closing: "1934-07-01"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1934-06-18"
-      end: null
+      end: "1934-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sarah"
+      performer: "Grace Hampton"
+      person_id: "41545"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,14 +101,25 @@ people:
       role: "director (staging)"
       name: "Pauline Frederick"
       person_id: "88250"
+    - department: "direction"
+      role: "Staging"
+      name: "Pauline Frederick"
+      person_id: "88250"
     - department: "design"
       role: "scenic designer"
       name: "Karl Amend"
       person_id: "61876"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
   producers:
     - role: "producer"
       name: "Company"
       person_id: "46475"
+    - role: "Producer"
+      name: "Her Majesty Company"
+      person_id: "pbp-hermajestycompany"
   crew: []
   orchestra: []
   replacements: []
@@ -138,7 +156,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -168,12 +185,13 @@ sources:
 | --- | --- |
 | Opened | 1934-06-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-07-01 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -189,6 +207,7 @@ No pre-Broadway engagement recorded.
 | Judge Coolidge | Alexander Campbell |
 | Peter Stuyvesant | Charles Mitchell Harris |
 | Robert Seymour | Thomas Beck |
+| Sarah | Grace Hampton |
 | Sarah | Grayce Hampton |
 | Veronica Day | Isabel Withers |
 
@@ -198,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -206,18 +229,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Pauline Frederick |
 | director (staging) | Pauline Frederick |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Karl O Amend |
 | scenic designer | Karl Amend |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Her Majesty Company |
 | producer | Company |
 
 ## Stage Crew
@@ -230,7 +256,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | John C Brownell |
 
 ## Box Office
 
@@ -250,7 +278,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

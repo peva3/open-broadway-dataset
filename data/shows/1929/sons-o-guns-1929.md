@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1929-11-26"
       end: "1930-08-09"
@@ -786,12 +786,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "A German Prisoner; Oswald"
+      performer: "Alfred Bardelang"
+      person_id: "2865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Billy Cortez"
+      person_id: "11486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A German Prisoner; Parker"
+      performer: "Robert Dohn"
+      person_id: "93988"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Max Steiner"
+      person_id: "77421"
+    - department: "music"
+      role: "Musical Director"
       name: "Max Steiner"
       person_id: "77421"
     - department: "direction"
@@ -802,6 +827,14 @@ people:
       role: "director (staging)"
       name: "Bobby Connelly"
       person_id: "12261"
+    - department: "direction"
+      role: "Staging"
+      name: "Bobby Connelly"
+      person_id: "12261"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -810,10 +843,21 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
       name: "Connolly  Swanstrom"
       person_id: "19482"
+    - role: "Producer"
+      name: "Connolly &amp; Swanstrom"
+      person_id: "pbp-connollyampswanstrom"
   crew: []
   orchestra: []
   replacements: []
@@ -874,7 +918,7 @@ sources:
 
 # Sons O' Guns
 
-*Original musical · opened 26 November 1929 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 26 November 1929 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -886,11 +930,12 @@ Sons O' Guns is a musical in two acts with music by J. Fred Coots; lyrics co-aut
 | --- | --- |
 | Opened | 1929-11-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-08-09 |
 | Performances | 295 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -905,6 +950,8 @@ No pre-Broadway engagement recorded.
 | A British Tommy | Joseph Spree |
 | A German Prisoner | Alfred Bardelang |
 | A German Prisoner | Robert Dohn |
+| A German Prisoner; Oswald | Alfred Bardelang |
+| A German Prisoner; Parker | Robert Dohn |
 | Arthur Travers | Milton Watson |
 | Bernice Pearce | Mary Horan |
 | Billswater | Eddie Hodge |
@@ -926,6 +973,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Wilma Kaye |
 | Ensemble | Bill Mack |
 | Ensemble | Billie Cortez |
+| Ensemble | Billy Cortez |
 | Ensemble | Adrienne Lampel |
 | Ensemble | Byron Earle |
 | Ensemble | Carl Rose |
@@ -1016,16 +1064,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Max Steiner |
 | musical director | Max Steiner |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Albertina Rasch |
+| Staging | Bobby Connelly |
 | choreographer | Albertina Rasch |
 | director (staging) | Bobby Connelly |
 
@@ -1033,6 +1088,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Joseph Urban |
 | costume designer | Charles LeMaire |
 | scenic designer | Joseph Urban |
 
@@ -1040,6 +1097,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Connolly &amp; Swanstrom |
 | producer | Connolly  Swanstrom |
 
 ## Stage Crew
@@ -1054,6 +1112,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Frederick A. Thompson, Jack Donahue |
+| Lyrics | Arthur Swanstrom, Benny Davis |
+| Military Direction | Harry Holbrook |
+| Music | J Fred Coots |
 | bookwriter | Fred Thompson |
 
 ## Box Office

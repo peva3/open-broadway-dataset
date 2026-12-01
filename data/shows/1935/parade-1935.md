@@ -457,6 +457,377 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"On Parade\" Performer; Finale Performer"
+      performer: "Edgar Allen"
+      person_id: "pbp-edgarallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Chorus Girl; Parade Girl"
+      performer: "Wanda Allen"
+      person_id: "109388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Letter to the President\" Performer; \"You Ain't So Hot\" Performer"
+      performer: "Avis Andrews"
+      person_id: "7838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Send for the Militia\" Performer; Maw; Miss Howard; Mother; Mrs. Brown in \"The Last Jackass\"; Mrs. Brown in \"The Plague\"; Mrs. John Smith; The Lecturer from \"Flight from the Soviet\""
+      performer: "Eve Arden"
+      person_id: "32752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dowager; Aunt; Modern Dance Group"
+      performer: "Ethel Axel"
+      person_id: "31932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Collegian; Aunt; Modern Dance Group"
+      performer: "Ida Bildner"
+      person_id: "47989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissioner O'Brien; Father; First Man; Mr. Brown; Mr. Butterspread; Mr. Fisher; Mr. John Smith; Paw; The Dean; The Soldier"
+      performer: "Charles D Brown"
+      person_id: "16136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bomb Thrower; Gentleman; The Banker"
+      performer: "Andre Charise"
+      person_id: "4524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Chorus Girl; Parade Girl"
+      performer: "Stella Claussen"
+      person_id: "101050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Chorus Girl; Parade Girl"
+      performer: "Miriam Curtis"
+      person_id: "80387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I'm an International Orphan\" Performer; \"Selling Sex\" Performer; A Girl"
+      performer: "Evelyn Dall"
+      person_id: "32846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Chorus Girl; Parade Girl"
+      performer: "Mary Katherine Dougherty"
+      person_id: "75947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Decadence\" Dancer; Specialty Dancer"
+      performer: "Dorothy Fox"
+      person_id: "25086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Politician; Gentleman"
+      performer: "Robert Gray"
+      person_id: "94172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Debutante; Parade Girl"
+      performer: "Beverly Hosier"
+      person_id: "10936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parade Octet; Uncle"
+      performer: "William Houston"
+      person_id: "110876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother in \"Marry the Family\"; Egbert; Johnny; Ronald; The Boy Scout; The Communist Newsy; The Hot Dog Customer"
+      performer: "Leon Janney"
+      person_id: "66224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Life Could Be So Beautiful\" Dancer; Leader of the Bomb Throwers; Leader of the Revolt"
+      performer: "Esther Junger"
+      person_id: "31855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Chorus Girl; Parade Girl"
+      performer: "Grace Kaye"
+      person_id: "41580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Life Could Be So Beautiful\" Performer; Comrade No. 3; Dr. Broadley; Manfred; The Reporter"
+      performer: "David Lawrence"
+      person_id: "21966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby Brown; Mary; Miss Mason; Sister in \"The Happy Family\""
+      performer: "Lois Leng"
+      person_id: "68351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Politician; Gentleman"
+      performer: "Joe Lennon"
+      person_id: "56382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man; Big Brother; Comrade No. 2; The Hot Dog Vendor; The Hot Dog Vendor; The Minister; The Official"
+      performer: "J Elliott Leonard"
+      person_id: "49396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Lewis; Ethelbert; The Desk Officer"
+      performer: "David Lesan"
+      person_id: "21985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bomb Thrower; Grandpa; The Cheerleader"
+      performer: "Yisrol Libman"
+      person_id: "112274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Politician; Gentleman; Mr. Capitalist"
+      performer: "Roger Logan"
+      person_id: "95415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman; The Policeman; The Professor"
+      performer: "Robert Long"
+      person_id: "pbp-robertlong"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I'm Telling You, Louie!\" Performer; The Secretary"
+      performer: "Vera Marche"
+      person_id: "106892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Marry the Family\" Performer; The Nurse"
+      performer: "Vera Marshe"
+      person_id: "106894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Girl Communists; Workers"
+      performer: "Modern Dance Group"
+      person_id: "81451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Capitalist; Parade Girl; The Widow"
+      performer: "Evelyn Monte"
+      person_id: "32958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Debutante; Parade Girl"
+      performer: "Lillian Moore"
+      person_id: "67482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Papa; Parade Octet"
+      performer: "Melton Moore"
+      person_id: "78136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dance Group; The Street Walker"
+      performer: "Lulu Morris"
+      person_id: "70213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parade Girl; The Salvation Army Girl"
+      performer: "Doris Newcomb"
+      person_id: "24728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Collegian; Modern Dance Group"
+      performer: "Doris Ostroff"
+      person_id: "24732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fear in My Heart\" Performer; \"I'm Telling You, Louie!\" Performer; \"Marry the Family\" Performer; Announcer for \"Home of the Brave\"; Comrade No. 1; Dr. Jenkins; The Radio Announcer"
+      performer: "Earl Oxford"
+      person_id: "26421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dowager; Grandma; Modern Dance Group"
+      performer: "Susanne Remos"
+      person_id: "102252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policemen in \"Hot Dog\"; Policemen in \"The Police Station\"; The Pickets"
+      performer: "Parade Quartet"
+      person_id: "86721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer for \"Flight from the Soviet\"; Dr. Carrthers; Farmer Brown; Leading Politician; The Chestnut Vendor; The Cleric; The Inspector; The Sergeant; The Visitor"
+      performer: "Ralph Riggs"
+      person_id: "91162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Chorus Girl; Parade Girl; Sister in \"Marry the Family\"; The Communist Baby"
+      performer: "Polly Rose"
+      person_id: "90310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Politician; Gentleman"
+      performer: "Jack Ross"
+      person_id: "50618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dowager; Aunt; Modern Dance Group"
+      performer: "Ruth Ross"
+      person_id: "97388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Collegian; Mama; Modern Dance Group"
+      performer: "Stella Sanders"
+      person_id: "101090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"My Feet Are Firmly Planted on the Ground\" Perform; Joe; Lester M. Puffle; Second Man; The Freshman; The Statesman; The Wayfarer"
+      performer: "Jimmy Savo"
+      person_id: "55699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Collegian; Modern Dance Group"
+      performer: "Ethel Selwyn"
+      person_id: "32188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Junior Capitalist; Willie"
+      performer: "Ezra Stone"
+      person_id: "99419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parade Girl; The Ballerina"
+      performer: "Eunice Thawl"
+      person_id: "32558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Laborer; Gentleman; Uncle"
+      performer: "Jerome Thor"
+      person_id: "54856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fear in My Heart\" Performer; \"Life Could Be So Beautiful\" Performer; Miss Jessup; The Communist Leader"
+      performer: "Jean Travers"
+      person_id: "53780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parade Octet; Uncle"
+      performer: "Norman Van Emburgh"
+      person_id: "85514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Decadence\" Dancer; A Laborer; Specialty Dancer"
+      performer: "Charles Walters"
+      person_id: "17119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Debutante; Parade Girl"
+      performer: "Marguerite White"
+      person_id: "73028"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -465,6 +836,18 @@ people:
       role: "orchestrator"
       name: "Conrad Salinger"
       person_id: "19510"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Conrad Salinger"
+      person_id: "19510"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "David Raksin"
+      person_id: "22177"
     - department: "design"
       role: "scenic designer"
       name: "Lee Simonson"
@@ -473,10 +856,33 @@ people:
       role: "costume designer"
       name: "Thomas Dennis Williams"
       person_id: "104428"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Design"
+      name: "Constance Ripley"
+      person_id: "pbp-constanceripley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Costume Design"
+      name: "Billi Livingston"
+      person_id: "11334"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -550,6 +956,7 @@ The musical premiered on Broadway in December 1998 and won Tony Awards for Best 
 | --- | --- |
 | Opened | 1935-05-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-06-22 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -566,56 +973,109 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Decadence" Dancer | Charles Walters |
+| "Decadence" Dancer; A Laborer; Specialty Dancer | Charles Walters |
+| "Decadence" Dancer; Specialty Dancer | Dorothy Fox |
 | "Fear in My Heart" Performer | Jean Travers |
+| "Fear in My Heart" Performer; "I'm Telling You, Louie!" Performer; "Marry the Family" Performer; Announcer for "Home of the Brave"; Comrade No. 1; Dr. Jenkins; The Radio Announcer | Earl Oxford |
+| "Fear in My Heart" Performer; "Life Could Be So Beautiful" Performer; Miss Jessup; The Communist Leader | Jean Travers |
+| "I'm an International Orphan" Performer; "Selling Sex" Performer; A Girl | Evelyn Dall |
 | "I'm Telling You, Louie!" Performer | Vera Marche |
+| "I'm Telling You, Louie!" Performer; The Secretary | Vera Marche |
 | "Letter to the President" Performer | Avis Andrews |
+| "Letter to the President" Performer; "You Ain't So Hot" Performer | Avis Andrews |
+| "Life Could Be So Beautiful" Dancer; Leader of the Bomb Throwers; Leader of the Revolt | Esther Junger |
 | "Life Could Be So Beautiful" Performer | David Lawrence |
+| "Life Could Be So Beautiful" Performer; Comrade No. 3; Dr. Broadley; Manfred; The Reporter | David Lawrence |
 | "Marry the Family" Performer | Earl Oxford |
+| "Marry the Family" Performer; The Nurse | Vera Marshe |
+| "My Feet Are Firmly Planted on the Ground" Perform; Joe; Lester M. Puffle; Second Man; The Freshman; The Statesman; The Wayfarer | Jimmy Savo |
 | "On Parade" Performer | "i" Edgar Allen |
+| "On Parade" Performer; Finale Performer | Edgar Allen |
 | "Selling Sex" Performer | Evelyn Dall |
+| "Send for the Militia" Performer; Maw; Miss Howard; Mother; Mrs. Brown in "The Last Jackass"; Mrs. Brown in "The Plague"; Mrs. John Smith; The Lecturer from "Flight from the Soviet" | Eve Arden |
 | A Bomb Thrower | Yisrol Libman |
+| A Bomb Thrower; Gentleman; The Banker | Andre Charise |
+| A Bomb Thrower; Grandpa; The Cheerleader | Yisrol Libman |
 | A Chorus Girl | Wanda Allen |
 | A Chorus Girl | Grace Kaye |
 | A Chorus Girl | Miriam Curtis |
+| A Chorus Girl; Parade Girl | Stella Claussen |
+| A Chorus Girl; Parade Girl | Wanda Allen |
+| A Chorus Girl; Parade Girl | Grace Kaye |
+| A Chorus Girl; Parade Girl | Mary Katherine Dougherty |
+| A Chorus Girl; Parade Girl | Miriam Curtis |
+| A Chorus Girl; Parade Girl; Sister in "Marry the Family"; The Communist Baby | Polly Rose |
 | A Collegian | Doris Ostroff |
 | A Collegian | Ethel Selwyn |
 | A Collegian | Ida Bildner |
+| A Collegian; Aunt; Modern Dance Group | Ida Bildner |
+| A Collegian; Mama; Modern Dance Group | Stella Sanders |
+| A Collegian; Modern Dance Group | Doris Ostroff |
+| A Collegian; Modern Dance Group | Ethel Selwyn |
 | A Debutante | Lillian Moore |
+| A Debutante; Parade Girl | Beverly Hosier |
+| A Debutante; Parade Girl | Lillian Moore |
+| A Debutante; Parade Girl | Marguerite White |
 | A Dowager | Ethel Axel |
 | A Dowager | Ruth Ross |
+| A Dowager; Aunt; Modern Dance Group | Ethel Axel |
+| A Dowager; Aunt; Modern Dance Group | Ruth Ross |
+| A Dowager; Grandma; Modern Dance Group | Susanne Remos |
 | A Laborer | Harry Smith |
+| A Laborer; Gentleman; Uncle | Jerome Thor |
 | A Man | J Elliott Leonard |
+| A Man; Big Brother; Comrade No. 2; The Hot Dog Vendor; The Hot Dog Vendor; The Minister; The Official | J Elliott Leonard |
 | A Politician | Jack Ross |
+| A Politician; Gentleman | Jack Ross |
+| A Politician; Gentleman | Joe Lennon |
+| A Politician; Gentleman | Robert Gray |
+| A Politician; Gentleman; Mr. Capitalist | Roger Logan |
 | Announcer for "Flight from the Soviet" | Ralph Riggs |
+| Announcer for "Flight from the Soviet"; Dr. Carrthers; Farmer Brown; Leading Politician; The Chestnut Vendor; The Cleric; The Inspector; The Sergeant; The Visitor | Ralph Riggs |
+| Baby Brown; Mary; Miss Mason; Sister in "The Happy Family" | Lois Leng |
+| Brother in "Marry the Family"; Egbert; Johnny; Ronald; The Boy Scout; The Communist Newsy; The Hot Dog Customer | Leon Janney |
+| Commissioner O'Brien; Father; First Man; Mr. Brown; Mr. Butterspread; Mr. Fisher; Mr. John Smith; Paw; The Dean; The Soldier | Charles D Brown |
+| Dr. Lewis; Ethelbert; The Desk Officer | David Lesan |
 | Gentleman | Andre Charise |
 | Gentleman | Joe Lennon |
 | Gentleman | Robert Gray |
 | Gentleman | "i" Robert Long |
+| Gentleman; The Policeman; The Professor | Robert Long |
 | Grandma | Susanne Remos |
 | Joe | Jimmy Savo |
+| Junior Capitalist; Willie | Ezra Stone |
 | Leader of the Bomb Throwers | Esther Junger |
 | Mary | Lois Leng |
 | Modern Dance Group | Stella Sanders |
+| Modern Dance Group; The Street Walker | Lulu Morris |
 | Mother | Eve Arden |
 | Mr. Capitalist | Roger Logan |
 | Mrs. Capitalist | Evelyn Monte |
+| Mrs. Capitalist; Parade Girl; The Widow | Evelyn Monte |
 | Papa | Melton Moore |
+| Papa; Parade Octet | Melton Moore |
 | Parade Girl | Stella Claussen |
 | Parade Girl | Beverly Hosier |
 | Parade Girl | Doris Newcomb |
 | Parade Girl | Eunice Thawl |
 | Parade Girl | Marguerite White |
 | Parade Girl | Mary Katherine Dougherty |
+| Parade Girl; The Ballerina | Eunice Thawl |
+| Parade Girl; The Salvation Army Girl | Doris Newcomb |
 | Parade Octet | William Houston |
 | Parade Octet | Bradley Louis Roberts |
 | Parade Octet | Ernest Taylor |
 | Parade Octet | Geoffrey Errett |
 | Parade Octet | John Weidler |
 | Parade Octet | Norman Lind |
+| Parade Octet; Uncle | William Houston |
+| Parade Octet; Uncle | Norman Van Emburgh |
+| Policemen in "Hot Dog"; Policemen in "The Police Station"; The Pickets | Parade Quartet |
 | Ronald | Leon Janney |
 | Sister in "Marry the Family" | Polly Rose |
 | Specialty Dancer | Dorothy Fox |
 | The Desk Officer | David Lesan |
+| The Girl Communists; Workers | Modern Dance Group |
 | The Jackass | George Ali |
 | The Nurse | Vera Marshe |
 | The Overseer | Irwin Shurack |
@@ -633,10 +1093,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | David Raksin, Robert Russell Bennett |
+| Orchestrator | Conrad Salinger |
 | orchestrator | Conrad Salinger |
 
 ## Direction and Choreography
@@ -647,6 +1113,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Billi Livingston, Constance Ripley, Irene Sharaff, Lee Simonson |
+| Scenic Design | Lee Simonson |
 | costume designer | Thomas Dennis Williams |
 | scenic designer | Lee Simonson |
 
@@ -654,6 +1122,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -668,6 +1137,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Sketches | Alan Baxter, Harold Johnsrud, Kyle Crichton, Michael Blankfort, Turner Bullock |
+| Dialogue staged | Philip Loeb |
+| Featured Songs | Marc Blitzstein, Will Irwin |
+| Featured Songs with Lyrics | Emmanuel Eisenberg, Marc Blitzstein, Michael Blankfort |
+| Lyrics | George Sklar, Kyle Crichton, Paul Peters |
+| Musical and dance numbers supervised and staged by | Robert Alton |
+| Sketches | David Lesan, Frank Gabrielson, George Sklar, Paul Peters |
 | bookwriter | George Sklar |
 
 ## Box Office

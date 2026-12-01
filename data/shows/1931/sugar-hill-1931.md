@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Forrest Theatre"
+      city: "New York"
+      start: "1931-12-25"
+      end: "1932-01-02"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Forrest Theatre"
-        city: "Philadelphia"
-        start: "1931-12-25"
-        end: "1932-01-02"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -408,6 +408,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Office Brown"
+      performer: "Andrew Copeland"
+      person_id: "4677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Jenkins"
+      performer: "FE Miller"
+      person_id: "33323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Pagasusth-Mule"
+      person_id: "pbp-pagasusthmule"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -420,7 +441,18 @@ people:
       role: "director"
       name: "Jimmy Johnson"
       person_id: "55667"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Theodore Kahn"
+      person_id: "104153"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mahieu"
+      person_id: "pbp-mahieu"
+  producers:
+    - role: "Producer"
+      name: "Moving Day Company, Inc."
+      person_id: "pbp-movingdaycompanyinc"
   crew: []
   orchestra: []
   replacements: []
@@ -453,13 +485,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -468,7 +498,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -481,7 +510,7 @@ sources:
 
 # Sugar Hill
 
-*Original musical · opened 25 December 1931 at the Forrest Theatre, Philadelphia*
+*Original musical · opened 25 December 1931 at the Forrest Theatre, New York*
 
 ## Run
 
@@ -489,20 +518,17 @@ sources:
 | --- | --- |
 | Opened | 1931-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-01-02 |
 | Performances | 11 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Forrest Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Forrest Theatre | Philadelphia | 1931-12-25 | 1932-01-02 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -522,6 +548,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Boy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Boy | Pedro Turner |
 | Boy | Richard Shopsire |
+| Boy | Pagasusth-Mule |
 | Cleo | Edna Moten |
 | Cleo's Mother | Ina Duncan |
 | Girl | Thelma Green |
@@ -553,11 +580,13 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Matilda Small | Margente Lee |
 | Matilda Small | Margerite Lee |
 | Mitzie | Kay Mason |
+| Office Brown | Andrew Copeland |
 | Officer Brown | Andrew Copeland |
 | Parson Johnson | J Lewis Johnson |
 | Parson Johnson | J Louis Johnson |
 | Sam Peck | Aubrey Lyles |
 | Sister Huff | Carrie Huff |
+| Steve Jenkins | FE Miller |
 | Steve Jenkins | Flourney Miller |
 | Steve Jenkins | Flournoy Miller |
 | Tress | Tressa Mitchell |
@@ -568,6 +597,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -583,11 +616,16 @@ No understudies, standbys or swings recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Mahieu |
+| Scenic Design | Theodore Kahn |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Moving Day Company, Inc. |
 
 ## Stage Crew
 
@@ -599,7 +637,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Charles Tazewell |
+| Lyrics | Jo Trent |
+| Music | James P Johnson |
 
 ## Box Office
 
@@ -620,7 +662,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -629,9 +670,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

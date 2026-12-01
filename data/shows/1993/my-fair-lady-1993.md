@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-11-26"
   opening: "1993-12-09"
   closing: "1994-05-01"
 counts:
-  previews: null
+  previews: 16
   performances: 165
   intermissions: 1
 runtime_minutes: null
@@ -262,7 +262,240 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Michael Moriarty"
+      person_id: "79002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paxton Whitehead"
+      person_id: "88339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Servant"
+      performer: "Edwardyne Cowan"
+      person_id: "28413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Schmitz"
+      person_id: "pbp-peterschmitz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Laurie Crochet"
+      person_id: "65178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Higgins' Maid"
+      performer: "Sue Delano"
+      person_id: "101916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rebecca Downing"
+      person_id: "91859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jamie"
+      performer: "Michael J Farina"
+      person_id: "78789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Footman"
+      performer: "Ben George"
+      person_id: "9188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles; Ensemble; Servant; The \"Loverly\" Quartet"
+      performer: "Michael Gerhart"
+      person_id: "78692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady Boxington"
+      performer: "Marnee Hollis"
+      person_id: "74907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Servant"
+      performer: "Marilyn Kay Huelsman"
+      person_id: "73850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Queen of Transylvania"
+      performer: "Patti Karr"
+      person_id: "87352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tom Kosis"
+      person_id: "105474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The \"Loverly\" Quartet"
+      performer: "Jamie MacKenzie"
+      person_id: "52355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Eynsford-Hill"
+      performer: "Lisa Merrill McCord"
+      person_id: "68031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Flower Girl; Servant"
+      performer: "Corinne Melançon"
+      person_id: "pbp-corinnemelancon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hoxton Man; The \"Loverly\" Quartet"
+      performer: "Bruce Moore"
+      person_id: "13222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Policeman"
+      performer: "Ron Schwinn"
+      person_id: "95685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Servant"
+      performer: "Meg Tolin"
+      person_id: "77949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Bystander; Ensemble; George"
+      performer: "Bill Ullman"
+      person_id: "11309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Ensemble; Lord Boxington; The \"Loverly\" Quartet"
+      performer: "Jeffrey Wilkins"
+      person_id: "54369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bystander; Ensemble; Harry; Zoltan Karpathy"
+      performer: "James Young"
+      person_id: "52320"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Newton Cole"
+      person_id: "84499"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Wendy Oliver"
+      person_id: "109703"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "John Scott"
+      person_id: "58522"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Doolittle"
+      performer: "Edwardyne Cowan"
+      person_id: "28413"
+      covers: null
+      start: null
+      end: null
+    - character: "Freddy Eynsford-Hill"
+      performer: "Michael Gerhart"
+      person_id: "78692"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Higgins"
+      performer: "Patti Karr"
+      person_id: "87352"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Pearce"
+      performer: "Lisa Merrill McCord"
+      person_id: "68031"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Doolittle"
+      performer: "Meg Tolin"
+      person_id: "77949"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Pickering"
+      performer: "Bill Ullman"
+      person_id: "11309"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Higgins"
+      performer: "Paxton Whitehead"
+      person_id: "88339"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Pickering"
+      performer: "Jeffrey Wilkins"
+      person_id: "54369"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred P. Doolittle"
+      performer: "James Young"
+      person_id: "52320"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -290,6 +523,22 @@ people:
       role: "assistant choreographer"
       name: "Newton Cole"
       person_id: "84499"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Davies"
+      person_id: "47389"
+    - department: "direction"
+      role: "Original Production Director"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Newton Cole"
+      person_id: "84499"
     - department: "design"
       role: "lighting designer"
       name: "Natasha Katz"
@@ -310,6 +559,30 @@ people:
       role: "scenic designer"
       name: "Ralph Koltai"
       person_id: "91100"
+    - department: "design"
+      role: "Scenic Design Based on Original Designs"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Wig Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "associate producer"
       name: "Alecia Parker"
@@ -320,6 +593,15 @@ people:
     - role: "producer (in association with)"
       name: "Martin Rabbett"
       person_id: "75339"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
   crew:
     - role: "assistant stage manager"
       name: "James Bernardi"
@@ -330,8 +612,28 @@ people:
     - role: "stage manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "Production Stage Manager"
+      name: "Maureen F Gibson"
+      person_id: "77067"
+    - role: "Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Assistant Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Peter Schmitz"
+      person_id: "pbp-peterschmitz"
+      character: "Alfred P. Doolittle"
+    - role: "Replacement Performer"
+      name: "Leslie Bell"
+      person_id: "66655"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-11-28"
@@ -475,11 +777,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -516,7 +815,8 @@ The musical's 1956 Broadway production was a notable critical and popular succes
 | Field | Value |
 | --- | --- |
 | Opened | 1993-12-09 |
-| Previewed from | — |
+| Previewed from | 1993-11-26 |
+| Previews | 16 |
 | Closed | 1994-05-01 |
 | Performances | 165 |
 | Intermissions | 1 |
@@ -534,23 +834,43 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alfred P. Doolittle | Julian Holloway |
 | Another Bystander | Bill Ullman |
+| Another Bystander; Ensemble; George | Bill Ullman |
+| Butler; Ensemble; Lord Boxington; The "Loverly" Quartet | Jeffrey Wilkins |
+| Bystander; Ensemble; Harry; Zoltan Karpathy | James Young |
+| Charles; Ensemble; Servant; The "Loverly" Quartet | Michael Gerhart |
 | Colonel Pickering | Paxton Whitehead |
 | Eliza Doolittle | Melissa Errico |
 | Ensemble | Sue Delano |
+| Ensemble | Tom Kosis |
 | Ensemble | Bruce Moore |
 | Ensemble | Corinne MelanÃ§on |
 | Ensemble | Alexander deJong |
 | Ensemble | Edwardyne Cowan |
 | Ensemble | John Vincent Leggio |
+| Ensemble | Laurie Crochet |
 | Ensemble | Lisa Merrill McCord |
 | Ensemble | Michael Gerhart |
 | Ensemble | Patti Karr |
+| Ensemble | Rebecca Downing |
 | Ensemble/Other Roles | Tom Kosis |
 | Ensemble/Other Roles | Alexander de+Jong |
 | Ensemble/Other Roles | Jamie MacKenzie |
 | Ensemble/Other Roles | Laurie Crochet |
 | Ensemble/Other Roles | Marnee Hollis |
 | Ensemble/Other Roles | Rebecca Downing |
+| Ensemble; Flower Girl; Servant | Corinne Melançon |
+| Ensemble; Footman | Ben George |
+| Ensemble; Hoxton Man; The "Loverly" Quartet | Bruce Moore |
+| Ensemble; Jamie | Michael J Farina |
+| Ensemble; Lady Boxington | Marnee Hollis |
+| Ensemble; Mrs. Eynsford-Hill | Lisa Merrill McCord |
+| Ensemble; Mrs. Higgins' Maid | Sue Delano |
+| Ensemble; Policeman | Ron Schwinn |
+| Ensemble; Queen of Transylvania | Patti Karr |
+| Ensemble; Servant | Edwardyne Cowan |
+| Ensemble; Servant | Marilyn Kay Huelsman |
+| Ensemble; Servant | Meg Tolin |
+| Ensemble; The "Loverly" Quartet | Jamie MacKenzie |
 | Footman | Ben George |
 | Freddy Eynsford-Hill | Robert Sella |
 | Henry Higgins | Richard Chamberlain |
@@ -564,13 +884,36 @@ No pre-Broadway engagement recorded.
 | Policeman | Ron Schwinn |
 | Servant | Marilyn Kay Huelsman |
 | Servant | Meg Tolin |
+| Unnamed role | Michael Moriarty |
+| Unnamed role | Paxton Whitehead |
+| Unnamed role | Peter Schmitz |
 | Zoltan Karpathy | James Young |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfred P. Doolittle | James Young | Understudy/Swing |
+| Colonel Pickering | Bill Ullman | Understudy/Swing |
+| Colonel Pickering | Jeffrey Wilkins | Understudy/Swing |
+| Eliza Doolittle | Edwardyne Cowan | Understudy/Swing |
+| Eliza Doolittle | Meg Tolin | Understudy/Swing |
+| Freddy Eynsford-Hill | Michael Gerhart | Understudy/Swing |
+| Henry Higgins | Paxton Whitehead | Understudy/Swing |
+| Mrs. Higgins | Patti Karr | Understudy/Swing |
+| Mrs. Pearce | Lisa Merrill McCord | Understudy/Swing |
+| Swing | Wendy Oliver | Understudy/Swing |
+| Swing | John Scott | Understudy/Swing |
+| Swing | Newton Cole | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfred P. Doolittle | Peter Schmitz | Replacement Performer |
+| Swing | Leslie Bell | Replacement Performer |
 
 ## Music
 
@@ -584,6 +927,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Newton Cole |
+| Choreographer | Donald Saddler |
+| Director | Howard Davies |
+| Original Production Director | Moss Hart |
 | assistant choreographer | Newton Cole |
 | choreographer | Donald Saddler |
 | director | Howard Davies |
@@ -592,6 +939,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | Natasha Katz |
+| Scenic Design Based on Original Designs | Ralph Koltai |
+| Sound Design | Peter Fitzgerald |
+| Wig Design | Patrik D Moreton |
 | costume designer | Patricia Zipprodt |
 | hair and wig designer | Patrik D Moreton |
 | lighting designer | Natasha Katz |
@@ -602,6 +955,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Hilary Kieserman |
+| Associate Producer | Alecia Parker |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Frank Lott |
+| General Manager | Charlotte W Wilcox |
+| Press Representative | Richard Kornberg &amp; Associates |
+| Producer | Barry &amp; Fran Weissler, Jujamcyn Theaters |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Hilary Kieserman |
 | associate producer | Alecia Parker |
@@ -616,6 +977,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Bernardi |
+| Production Stage Manager | Maureen F Gibson |
+| Stage Manager | David Hyslop, Peter Wolf |
 | assistant stage manager | James Bernardi |
 | production stage manager | Maureen F Gibson |
 | stage manager | Peter Wolf |
@@ -628,6 +992,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play <i>Pygmalion</i> by | George Bernard Shaw |
+| Book | Alan Jay Lerner |
+| Dance Captain | Newton Cole |
+| Dialect Coach | Elizabeth Smith |
+| Lyrics | Alan Jay Lerner |
+| Music | Frederick Loewe |
+| Musical Coordinator | John Monaco |
+| Musical and Vocal Direction | Jack Lee |
+| Produced in Association with | Martin Rabbett, PACE Theatrical Group, Inc., Tokyo Broadcasting System Intl., Inc. |
+| Production Supervisor | Craig Jacobs |
+| Sound Effects | Dan Tramon |
+| Technical Supervisor | Arthur P Siccardi |
 | assistant to mr. davies | Eleanor Reissa |
 | dialect coach | Elizabeth Smith |
 | musical coordinator | John Monaco |
@@ -676,14 +1052,10 @@ Higgins despondently visits his mother's house, where he finds Eliza. Eliza decl
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

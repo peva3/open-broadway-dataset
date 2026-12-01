@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ben Bernie"
+      performer: "Mme. Poo"
+      person_id: "pbp-mmepoo"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,12 +157,26 @@ people:
       role: "director (staging)"
       name: "John Cameron"
       person_id: "57064"
+    - department: "direction"
+      role: "Staging"
+      name: "John Cameron"
+      person_id: "57064"
     - department: "design"
       role: "scenic designer"
       name: "A W Street"
       person_id: "374"
+    - department: "design"
+      role: "Scenic Design"
+      name: "A W Street"
+      person_id: "374"
   producers:
     - role: "producer"
+      name: "Edward Davidow"
+      person_id: "27803"
+    - role: "Producer"
+      name: "John Cameron"
+      person_id: "57064"
+    - role: "Producer"
       name: "Edward Davidow"
       person_id: "27803"
   crew: []
@@ -223,6 +244,7 @@ sources:
 | --- | --- |
 | Opened | 1935-11-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-11-20 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -239,6 +261,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ben Bernie | Poo |
+| Ben Bernie | Mme. Poo |
 | Bruce Taylor | Stanley Smith |
 | Emil Bierkraut | Joseph Striker |
 | Gene Wilson | George Sherwood |
@@ -261,6 +284,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -269,18 +296,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Cameron |
 | director (staging) | John Cameron |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | A W Street |
 | scenic designer | A W Street |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward Davidow, John Cameron |
 | producer | Edward Davidow |
 
 ## Stage Crew
@@ -295,6 +325,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph Mitchell, Kerry Shaw |
 | playwright | Kerry Shaw |
 
 ## Box Office

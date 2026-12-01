@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1972-10-16"
-  closing: null
+  closing: "1972-10-21"
 counts:
   previews: null
   performances: 5
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1972-10-16"
-      end: null
+      end: "1972-10-21"
       note: null
   pre_broadway:
     flagged: false
@@ -38,6 +38,10 @@ people:
       role: "director"
       name: "Jack Regas"
       person_id: "50595"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Regas"
+      person_id: "50595"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -45,6 +49,12 @@ people:
     - role: "producer"
       name: "Irving Sudrow"
       person_id: "48811"
+    - role: "Producer"
+      name: "Irving Sudrow"
+      person_id: "48811"
+    - role: "Original Producer"
+      name: "New Zealand Maori Co., Ltd"
+      person_id: "pbp-newzealandmaoricoltd"
   crew: []
   orchestra: []
   replacements: []
@@ -82,7 +92,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -105,7 +114,7 @@ sources:
 
 # Pacific Paradise
 
-*Original musical · opened 16 October 1972 at the Palace Theatre (Broadway), New York*
+*Original musical · opened 16 October 1972 at the Palace Theatre, New York*
 
 ## Run
 
@@ -113,12 +122,13 @@ sources:
 | --- | --- |
 | Opened | 1972-10-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1972-10-21 |
 | Performances | 5 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Palace Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -132,6 +142,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,6 +154,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Regas |
 | director | Jack Regas |
 
 ## Design
@@ -150,6 +165,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | New Zealand Maori Co., Ltd |
+| Press Representative | Karl N Bernstein |
+| Producer | Irving Sudrow |
 | press representative | Karl Bernstein |
 | producer | Irving Sudrow |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -164,7 +182,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on music by | Maori folklore |
 
 ## Box Office
 
@@ -184,7 +204,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

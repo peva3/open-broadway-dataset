@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-05-29"
   opening: "1980-06-05"
   closing: "1980-06-22"
 counts:
-  previews: null
+  previews: 8
   performances: 21
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New York City Center"
+    - name: "City Center"
       city: "New York"
       start: "1980-06-05"
       end: "1980-06-22"
@@ -303,7 +303,103 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Harold Hill"
+      performer: "Jay Stuart"
+      person_id: "53355"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Alis Elaine Anderson"
+      person_id: "3571"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Conductor; Constable Locke; Marcellus Washburn"
+      performer: "JJ Jepson"
+      person_id: "49931"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor Shinn"
+      performer: "Ralph Braun"
+      person_id: "91013"
+      covers: null
+      start: null
+      end: null
+    - character: "Traveling Salesman"
+      performer: "Larry Cahn"
+      person_id: "64661"
+      covers: null
+      start: null
+      end: null
+    - character: "Eulalie Mackecknie Shinn; Mrs. Paroo"
+      performer: "Mary Gaebler"
+      person_id: "75792"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver Hix"
+      performer: "Tom Garrett"
+      person_id: "105399"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Cowell; Ewart Dunlop"
+      performer: "Dennis Holland"
+      person_id: "23040"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Djilas"
+      performer: "Tony Jaeger"
+      person_id: "105907"
+      covers: null
+      start: null
+      end: null
+    - character: "Ethel Toffelmier; Maud Dunlop; Mrs. Squires"
+      performer: "Wendy Kimball"
+      person_id: "109698"
+      covers: null
+      start: null
+      end: null
+    - character: "Zaneeta Shinn"
+      performer: "Àra Marx"
+      person_id: "112673"
+      covers: null
+      start: null
+      end: null
+    - character: "Marian Paroo"
+      performer: "Darleigh Miller"
+      person_id: "21287"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacey Squires"
+      performer: "Randy Morgan"
+      person_id: "91384"
+      covers: null
+      start: null
+      end: null
+    - character: "Alma Hix"
+      performer: "Mary Roche"
+      person_id: "76219"
+      covers: null
+      start: null
+      end: null
+    - character: "Olin Britt"
+      performer: "Michael J Rockne"
+      person_id: "78799"
+      covers: null
+      start: null
+      end: null
+    - character: "Amaryllis; Winthrop Paroo"
+      performer: "Coley Sohn"
+      person_id: "19292"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -323,8 +419,32 @@ people:
       role: "musical director"
       name: "Milton Rosenstock"
       person_id: "80129"
+    - department: "music"
+      role: "Conductor"
+      name: "Peter Wandel"
+      person_id: "89465"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
     - department: "direction"
       role: "choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Music and Vocal Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Choreographer"
       name: "Michael Kidd"
       person_id: "78848"
     - department: "design"
@@ -351,8 +471,49 @@ people:
       role: "projection producer"
       name: "Wendall Harrington"
       person_id: "109665"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marcia Madeira"
+      person_id: "72173"
+    - department: "design"
+      role: "Projections Supervisor"
+      name: "Marcia Madeira"
+      person_id: "72173"
+    - department: "design"
+      role: "Sound Design"
+      name: "Barry Rimler"
+      person_id: "8588"
+    - department: "design"
+      role: "Projection Producer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Projection Photographer"
+      name: "Peter Johansky"
+      person_id: "89251"
+    - department: "design"
+      role: "Hair Design"
+      name: "Dale Brownell"
+      person_id: "20509"
   producers:
     - role: "producer"
+      name: "Fred Walker"
+      person_id: "36696"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Raymond Lussa"
+      person_id: "pbp-raymondlussa"
+    - role: "Producer"
       name: "Fred Walker"
       person_id: "36696"
   crew:
@@ -362,7 +523,17 @@ people:
     - role: "stage manager"
       name: "John M Galo"
       person_id: "58017"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Conwell S. Worthington II"
+      person_id: "19659"
+    - role: "Stage Manager"
+      name: "John M Galo"
+      person_id: "58017"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Ted Sommer"
+      person_id: "103284"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -393,12 +564,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -420,7 +587,7 @@ sources:
 
 # The Music Man
 
-*Revival musical · opened 05 June 1980 at the New York City Center, New York*
+*Revival musical · opened 05 June 1980 at the City Center, New York*
 
 ## Summary
 
@@ -432,12 +599,13 @@ In 1957, the show became a hit on Broadway, winning five Tony Awards, including 
 | Field | Value |
 | --- | --- |
 | Opened | 1980-06-05 |
-| Previewed from | — |
+| Previewed from | 1980-05-29 |
+| Previews | 8 |
 | Closed | 1980-06-22 |
 | Performances | 21 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | New York City Center, New York |
+| Broadway theatre | City Center, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -492,12 +660,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alma Hix | Mary Roche | Understudy/Swing |
+| Amaryllis; Winthrop Paroo | Coley Sohn | Understudy/Swing |
+| Charlie Cowell; Ewart Dunlop | Dennis Holland | Understudy/Swing |
+| Ethel Toffelmier; Maud Dunlop; Mrs. Squires | Wendy Kimball | Understudy/Swing |
+| Eulalie Mackecknie Shinn; Mrs. Paroo | Mary Gaebler | Understudy/Swing |
+| Harold Hill | Jay Stuart | Understudy/Swing |
+| Jacey Squires | Randy Morgan | Understudy/Swing |
+| Marian Paroo | Darleigh Miller | Understudy/Swing |
+| Mayor Shinn | Ralph Braun | Understudy/Swing |
+| Olin Britt | Michael J Rockne | Understudy/Swing |
+| Oliver Hix | Tom Garrett | Understudy/Swing |
+| Swing | Alis Elaine Anderson | Understudy/Swing |
+| Swing; Conductor; Constable Locke; Marcellus Washburn | JJ Jepson | Understudy/Swing |
+| Tommy Djilas | Tony Jaeger | Understudy/Swing |
+| Traveling Salesman | Larry Cahn | Understudy/Swing |
+| Zaneeta Shinn | Àra Marx | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Peter Wandel |
+| Music Orchestrations | Don Walker |
+| Musical Supervisor | Earl Shendell |
 | composer | Meredith Willson |
 | musical director | Milton Rosenstock |
 | musical supervisor | Earl Shendell |
@@ -507,12 +699,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Kidd |
+| Director | Michael Kidd |
+| Music and Vocal Director | Milton Rosenstock |
 | choreographer | Michael Kidd |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stanley Simmons |
+| Hair Design | Dale Brownell |
+| Lighting Design | Marcia Madeira |
+| Projection Photographer | Peter Johansky |
+| Projection Producer | Wendall K Harrington |
+| Projections Supervisor | Marcia Madeira |
+| Scenic Design | Peter Wolf |
+| Sound Design | Barry Rimler |
 | costume designer | Stanley Simmons |
 | hair designer | Dale Brownell |
 | lighting designer | Marcia Madeira |
@@ -524,6 +727,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | David Hedges |
+| General Manager | Jack Schlissel, James Walsh |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
+| Producer | Fred Walker, James M Nederlander, Raymond Lussa |
 | company manager | David Hedges |
 | general manager | James Walsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -533,17 +740,48 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Conwell S. Worthington II |
+| Stage Manager | John M Galo |
 | production stage manager | Conwell S. Worthington II |
 | stage manager | John M Galo |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Ted Sommer |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Alma Hix | Marcia Brushingham |
+| Amaryllis | Lara Jill Miller |
+| Book | Meredith Willson |
+| Charlie Cowell | Jay Stuart |
+| Constable Locke | Dennis Holland |
+| Dance Captain | Dennis Batutis |
+| Ethel Toffelmier | P J Nelson |
+| Eulalie Mackecknie Shinn | Jen Jones |
+| Ewart Dunlop | Larry Cahn |
+| Harold Hill | Dick Van+Dyke |
+| Jacey Squires | Lee Winston |
+| Lyrics | Meredith Willson |
+| Marcellus Washburn | Richard Warren Pugh |
+| Marian Paroo | Meg Bussert |
+| Maud Dunlop | Mary Gaebler |
+| Mayor Shinn | Iggie Wolfington |
+| Mrs. Paroo | Carol Arthur |
+| Mrs. Squires | Mary Roche |
+| Music | Meredith Willson |
+| Olin Britt | Ralph Braun |
+| Oliver Hix | Randy Morgan |
+| Resident of River City | Andy Hostettler, Carol Ann Basch, Coley Sohn, Darleigh Miller, David Beckett, Dennis Batutis, Dennis Holland, Gail Pennington, Liza Gennaro, Mark Esposito, Michael J Rockne, Peter Wandel, Rosemary Rado, Tom Garrett, Tony Jaeger, Victoria Ally, Wendy Kimball, Àra Marx |
+| Tommy Djilas | Calvin McRae |
+| Traveling Salesman | Andy Hostettler, Dennis Batutis, Dennis Holland, Larry Cahn, Lee Winston, Michael J Rockne, Ralph Braun, Randy Morgan, Tom Garrett |
+| Winthrop Paroo | Christian Slater |
+| Written in Collaboration with | Franklin Lacey |
+| Zaneeta Shinn | Christina Saffran |
 | assistant to mr. kidd | Bonnie Evans |
 | dance captain | Dennis Batutis |
 | production assistant | Jay Binder |
@@ -569,15 +807,12 @@ The next day, Harold walks into the library to woo Marian in earnest ("Marian th
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

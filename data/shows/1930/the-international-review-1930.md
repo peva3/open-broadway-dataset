@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1930-02-25"
       end: "1930-05-17"
@@ -156,6 +156,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Argentinita"
+      person_id: "pbp-argentinita"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bernioff"
+      person_id: "pbp-bernioff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bernice &amp; Emily"
+      person_id: "pbp-berniceampemily"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jans &amp; Whalen"
+      person_id: "pbp-jansampwhalen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Moss &amp; Fontana"
+      person_id: "pbp-mossampfontana"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Radaelli"
+      person_id: "pbp-radaelli"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -172,7 +214,26 @@ people:
       role: "choreographer"
       name: "Harry Crosley"
       person_id: "43872"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Lew Leslie"
+      person_id: "66955"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Busby Berkeley"
+      person_id: "13591"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Harry Crosley"
+      person_id: "43872"
+  producers:
+    - role: "Producer"
+      name: "Lew Leslie"
+      person_id: "66955"
   crew: []
   orchestra: []
   replacements: []
@@ -230,7 +291,7 @@ sources:
 
 # The International Review
 
-*Original musical · opened 25 February 1930 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 25 February 1930 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -238,11 +299,12 @@ sources:
 | --- | --- |
 | Opened | 1930-02-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-17 |
 | Performances | 95 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -271,12 +333,22 @@ No pre-Broadway engagement recorded.
 | Performer | Robert Hobbs |
 | Performer | Rosemary Deering |
 | Performer | Bernice  Emily |
+| Performer | Argentinita |
+| Performer | Bernice &amp; Emily |
+| Performer | Bernioff |
+| Performer | Jans &amp; Whalen |
+| Performer | Moss &amp; Fontana |
+| Performer | Radaelli |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -288,6 +360,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Busby Berkeley, Harry Crosley |
+| Director | Edward Clarke Lilley, Lew Leslie |
 | choreographer | Harry Crosley |
 | director | EC Lilley |
 
@@ -297,7 +371,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Lew Leslie |
 
 ## Stage Crew
 
@@ -311,6 +387,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Lew Leslie, Nat N Dorfman |
+| Lyrics | Dorothy Fields, Jimmy McHugh |
+| Music | Dorothy Fields, Jimmy McHugh |
 | bookwriter | Lew Leslie |
 
 ## Box Office

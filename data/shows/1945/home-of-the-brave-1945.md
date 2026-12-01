@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mingo"
+      performer: "Alan Baxter"
+      person_id: "90485"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,8 +87,20 @@ people:
       role: "director"
       name: "Michael Gordon"
       person_id: "78712"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Gordon"
+      person_id: "78712"
     - department: "design"
       role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -91,6 +110,9 @@ people:
     - role: "producer (in association with)"
       name: "William R Katzell"
       person_id: "111355"
+    - role: "Producer"
+      name: "Lee Sabinson"
+      person_id: "65720"
   crew: []
   orchestra: []
   replacements: []
@@ -164,6 +186,7 @@ Home of the Brave is a 1945 play by Arthur Laurents. A film adaptation was made 
 | --- | --- |
 | Opened | 1945-12-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-02-23 |
 | Performances | 69 |
 | Intermissions | 0 |
@@ -184,6 +207,7 @@ No pre-Broadway engagement recorded.
 | Finch | Henry Barnard |
 | Major Dennid Robinson, Jr. | Kendall Clark |
 | Mingo | Alan Baxter |
+| Mingo | Alan Baxter |
 | T. J. | Russell Hardie |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -191,6 +215,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -200,18 +228,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Gordon |
 | director | Michael Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Sabinson |
 | producer | Lee Sabinson |
 | producer (in association with) | William R Katzell |
 
@@ -227,6 +259,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association With | William R Katzell |
+| Production Staff | Richard McMurray |
+| Writer | Arthur Laurents |
 | playwright | Arthur Laurents |
 
 ## Box Office

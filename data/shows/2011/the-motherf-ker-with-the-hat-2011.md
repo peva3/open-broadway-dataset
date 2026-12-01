@@ -65,7 +65,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Veronica; Victoria"
+      performer: "Rosal Colon"
+      person_id: "95934"
+      covers: null
+      start: null
+      end: null
+    - character: "Ralph D."
+      performer: "Ron Cephas Jones"
+      person_id: "95605"
+      covers: null
+      start: null
+      end: null
+    - character: "Cousin Julio; Jackie"
+      performer: "Alfredo Narciso"
+      person_id: "3094"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -73,10 +91,54 @@ people:
       role: "composer (original music)"
       name: "Terence Blanchard"
       person_id: "103416"
+    - department: "music"
+      role: "Composer"
+      name: "Terence Blanchard"
+      person_id: "103416"
     - department: "direction"
       role: "director"
       name: "Anna D Shapiro"
       person_id: "5528"
+    - department: "direction"
+      role: "Artistic Director, LAByrinth Theater Company"
+      name: "Stephen Adly Guirgis"
+      person_id: "101187"
+    - department: "direction"
+      role: "Director"
+      name: "Anna D Shapiro"
+      person_id: "5528"
+    - department: "direction"
+      role: "Artistic Director, LAByrinth Theater Company"
+      name: "Mimi O'Donnell"
+      person_id: "80187"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Cat Miller"
+      person_id: "pbp-catmiller"
+    - department: "direction"
+      role: "Fight Choreographer"
+      name: "Paul Calderon"
+      person_id: "87495"
+    - department: "direction"
+      role: "Assistant Fight Choreographer"
+      name: "Steve Arboleda"
+      person_id: "pbp-stevearboleda"
+    - department: "direction"
+      role: "Artistic Director, Public Theater"
+      name: "Oskar Eustis"
+      person_id: "86284"
+    - department: "direction"
+      role: "Executive Director, Public Theater"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - department: "direction"
+      role: "Artistic Director, LAByrinth Theater Company"
+      name: "Yul Vazquez"
+      person_id: "112344"
+    - department: "direction"
+      role: "Managing Director, LAByrinth Theater Company"
+      name: "Danny Feldman"
+      person_id: "pbp-dannyfeldman"
     - department: "design"
       role: "lighting designer"
       name: "Donald Holder"
@@ -89,11 +151,86 @@ people:
       role: "scenic designer"
       name: "Todd Rosenthal"
       person_id: "105249"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mimi O'Donnell"
+      person_id: "80187"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Valerie Marcus Ramshur"
+      person_id: "106616"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Thomas"
+      person_id: "pbp-davidthomas"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michael Jones"
+      person_id: "78820"
   producers:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
-  crew: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "The Public Theater"
+      person_id: "103884"
+    - role: "Producer"
+      name: "LAByrinth Theater Company"
+      person_id: "pbp-labyrinththeatercompany"
+    - role: "Producer"
+      name: "Fabula Media Partners"
+      person_id: "pbp-fabulamediapartners"
+    - role: "Producer"
+      name: "Jean Doumanian"
+      person_id: "pbp-jeandoumanian"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "Stage Manager"
+      name: "Antonia Gianino"
+      person_id: "pbp-antoniagianino"
   orchestra: []
   replacements: []
 box_office:
@@ -305,12 +442,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -340,6 +475,7 @@ sources:
 | --- | --- |
 | Opened | 2011-04-11 |
 | Previewed from | 2011-03-15 |
+| Previews | unknown |
 | Closed | 2011-07-17 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -365,24 +501,50 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cousin Julio; Jackie | Alfredo Narciso | Understudy/Swing |
+| Ralph D. | Ron Cephas Jones | Understudy/Swing |
+| Veronica; Victoria | Rosal Colon | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Terence Blanchard |
 | composer (original music) | Terence Blanchard |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, LAByrinth Theater Company | Mimi O'Donnell, Stephen Adly Guirgis, Yul Vazquez |
+| Artistic Director, Public Theater | Oskar Eustis |
+| Assistant Director | Cat Miller |
+| Assistant Fight Choreographer | Steve Arboleda |
+| Director | Anna D Shapiro |
+| Executive Director, Public Theater | Joey Parnes |
+| Fight Choreographer | Paul Calderon |
+| Managing Director, LAByrinth Theater Company | Danny Feldman |
 | director | Anna D Shapiro |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Michael Jones |
+| Associate Costume Designer | Valerie Marcus Ramshur |
+| Associate Lighting Designer | Caroline Chao |
+| Associate Sound Designer | David Thomas |
+| Costume Design | Mimi O'Donnell |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Cookie Jordan |
+| Scenic Design | Todd Rosenthal |
+| Sound Design | ACME Sound Partners |
 | costume designer | Mimi O'Donnell |
 | lighting designer | Donald Holder |
 | scenic designer | Todd Rosenthal |
@@ -391,11 +553,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Kathy Lowe |
+| Digital & Interactive Marketing | AKA |
+| General Manager | Marshall B Purdy |
+| Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Kelly Guiod |
+| Producer | Carl Moellenberg, Fabula Media Partners, Jamie deRoy, Jean Doumanian, Jon B Platt, LAByrinth Theater Company, Ruth Hendel, Scott Rudin, Stuart Thompson, The Public Theater, TulchinBartner Productions |
 | producer | Stuart Thompson |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Charles Means |
+| Stage Manager | Antonia Gianino |
 
 ## Orchestra
 
@@ -405,6 +577,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Stuart Thompson Productions |
+| Photographer | Joan Marcus |
+| Playwright | Stephen Adly Guirgis |
+| Production Management | Aurora Productions |
 | playwright | Stephen Adly Guirgis |
 
 ## Box Office
@@ -449,14 +625,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

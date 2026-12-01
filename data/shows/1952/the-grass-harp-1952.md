@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Choir Mistress"
+      performer: "Jane Smith"
+      person_id: "pbp-janesmith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -161,6 +168,14 @@ people:
       role: "composer (incidental music)"
       name: "Virgil Thomson"
       person_id: "107771"
+    - department: "music"
+      role: "Conductor"
+      name: "Claude Monteux"
+      person_id: "18799"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Virgil Thomson"
+      person_id: "107771"
     - department: "direction"
       role: "assistant to the director"
       name: "Andrew Lyndon"
@@ -169,8 +184,20 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "costume designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Design"
       name: "Cecil Beaton"
       person_id: "15567"
   producers:
@@ -183,11 +210,20 @@ people:
     - role: "producer"
       name: "Subber"
       person_id: "97825"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
   crew:
     - role: "production stage manager"
       name: "BD Kranz"
       person_id: "7987"
     - role: "assistant stage manager"
+      name: "Jules Racine"
+      person_id: "60884"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "Assistant Stage Manager"
       name: "Jules Racine"
       person_id: "60884"
   orchestra: []
@@ -261,6 +297,7 @@ The Grass Harp is a play written by Truman Capote based on his novel of the same
 | --- | --- |
 | Opened | 1952-03-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-04-26 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -288,6 +325,7 @@ No pre-Broadway engagement recorded.
 | Sam | Larry Robinson |
 | The Baker's Wife | Gertrude Flynn |
 | The Barber | Sterling Holloway |
+| The Choir Mistress | Jane Smith |
 | The Postmaster | Jay Barney |
 | The Reverend | Ralph Hertz |
 | The Reverend's Wife | Susan Steell |
@@ -300,10 +338,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Claude Monteux |
+| Incidental Music | Virgil Thomson |
 | composer (incidental music) | Virgil Thomson |
 | conductor | Claude Monteux |
 
@@ -311,6 +355,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Lewis |
 | assistant to the director | Andrew Lyndon |
 | director | Robert Lewis |
 
@@ -318,12 +363,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Cecil Beaton |
+| Scenic Design | Cecil Beaton |
 | costume designer | Cecil Beaton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Warren P. Munsell, Jr. |
+| Press Associate | Madelin Blitzstein |
+| Press Representative | Dorothy Ross, George Ross |
+| Producer | Arnold Saint Subber |
 | assistant to the producer | Ellen Newald |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Madelin Blitzstein |
@@ -335,6 +386,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jules Racine |
+| Production Stage Manager | Ben Kranz |
 | assistant stage manager | Jules Racine |
 | production stage manager | BD Kranz |
 
@@ -346,6 +399,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Cecil Beaton | Edith Lutyens |
+| From the Novel | Truman Capote |
+| Produced in Association with | Rita Allen |
+| Production Crew | Ellen Newald |
+| Writer | Truman Capote |
 | assistant to cecil beaton | Stephen Tichacek |
 | playwright | Truman Capote |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

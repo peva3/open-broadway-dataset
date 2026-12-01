@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1948-04-15"
       end: "1948-04-17"
@@ -94,14 +94,25 @@ people:
       role: "director"
       name: "James S Elliott"
       person_id: "52115"
+    - department: "direction"
+      role: "Director"
+      name: "James S Elliott"
+      person_id: "52115"
     - department: "design"
       role: "scenic designer"
+      name: "William De Forest"
+      person_id: "110480"
+    - department: "design"
+      role: "Scenic Design"
       name: "William De Forest"
       person_id: "110480"
   producers:
     - role: "producer (in association with)"
       name: "Carl Schreuer"
       person_id: "14381"
+    - role: "Producer"
+      name: "James S Elliott"
+      person_id: "52115"
   crew: []
   orchestra: []
   replacements: []
@@ -159,7 +170,7 @@ sources:
 
 # The Rats of Norway
 
-*Original play · opened 15 April 1948 at the Booth Theatre (Broadway), New York*
+*Original play · opened 15 April 1948 at the Booth Theatre, New York*
 
 ## Run
 
@@ -167,11 +178,12 @@ sources:
 | --- | --- |
 | Opened | 1948-04-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-04-17 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -197,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -205,18 +221,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James S Elliott |
 | director | James S Elliott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | William De Forest |
 | scenic designer | William De Forest |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | James S Elliott |
 | producer (in association with) | Carl Schreuer |
 
 ## Stage Crew
@@ -231,6 +250,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Carl Schreuer |
+| Writer | Keith Winter |
 | playwright | Keith Winter |
 
 ## Box Office

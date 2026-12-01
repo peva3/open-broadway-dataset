@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-02-17"
   opening: "2001-03-15"
   closing: "2001-05-13"
 counts:
-  previews: null
+  previews: 30
   performances: 69
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Grace Torrence; Miss Hodge"
+      performer: "Patricia Hodges"
+      person_id: "87010"
+      covers: null
+      start: null
+      end: null
+    - character: "Gilda; Helen Carver; Matthew Birbeck"
+      performer: "Tina Benko"
+      person_id: "105120"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Carver; Otto"
+      performer: "Saxon Palmer"
+      person_id: "98896"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -135,6 +153,54 @@ people:
       role: "assistant director"
       name: "William Sanders"
       person_id: "111448"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "William Sanders"
+      person_id: "111448"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Casting Director"
+      name: "Amy Christopher"
+      person_id: "4348"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Suzanne M. Turner"
+      person_id: "pbp-suzannemturner"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "assistant lighting designer"
       name: "Ben Kato"
@@ -163,15 +229,64 @@ people:
       role: "assistant sound designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bruce Pask"
+      person_id: "13230"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Vermeulen"
+      person_id: "52245"
+    - department: "design"
+      role: "Sound Design"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jimmy Paul"
+      person_id: "55690"
+    - department: "design"
+      role: "Ms. Ehle's Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Bobby Pearce"
+      person_id: "12318"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Adam Stockhausen"
+      person_id: "pbp-adamstockhausen"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ben Kato"
+      person_id: "9229"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Andrea J Testani"
       person_id: "4585"
     - role: "stage manager"
+      name: "Bradley McCormick"
+      person_id: "12618"
+    - role: "Production Stage Manager"
+      name: "Andrea J Testani"
+      person_id: "4585"
+    - role: "Stage Manager"
       name: "Bradley McCormick"
       person_id: "12618"
   orchestra: []
@@ -269,11 +384,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -310,7 +422,8 @@ Design for Living was a success on Broadway in 1933, but it has been revived les
 | Field | Value |
 | --- | --- |
 | Opened | 2001-03-15 |
-| Previewed from | — |
+| Previewed from | 2001-02-17 |
+| Previews | 30 |
 | Closed | 2001-05-13 |
 | Performances | 69 |
 | Intermissions | 0 |
@@ -342,7 +455,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gilda; Helen Carver; Matthew Birbeck | Tina Benko | Understudy/Swing |
+| Grace Torrence; Miss Hodge | Patricia Hodges | Understudy/Swing |
+| Henry Carver; Otto | Saxon Palmer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -354,6 +475,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | William Sanders |
+| Director | Joe Mantello |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Casting Director | Amy Christopher |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Suzanne M. Turner |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | assistant director | William Sanders |
 | director | Joe Mantello |
 | roundabout associate artistic director | Scott Ellis |
@@ -364,6 +497,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ben Kato |
+| Assistant Set Designer | Adam Stockhausen |
+| Assistant Sound Designer | Tony Smolenski IV |
+| Associate Costume Designer | Bobby Pearce |
+| Costume Design | Bruce Pask |
+| Hair Design | Jimmy Paul |
+| Lighting Design | James Vermeulen |
+| Ms. Ehle's Wig Design | Paul Huntley |
+| Scenic Design | Robert Brill |
+| Sound Design | Douglas J Cuomo |
 | assistant lighting designer | Ben Kato |
 | assistant sound designer | Tony Smolenski IV |
 | associate costume designer | Bobby Pearce |
@@ -376,6 +519,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Jean Haring |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Kel Christofferson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
 | press representative | Boneau  Bryan Brown |
@@ -386,6 +535,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Andrea J Testani |
+| Stage Manager | Bradley McCormick |
 | production stage manager | Andrea J Testani |
 | stage manager | Bradley McCormick |
 
@@ -397,6 +548,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | Douglas J Cuomo |
+| Production Coordinator | Kelly A Saxon |
+| Production Photography | Joan Marcus |
+| Technical Supervisor | Steve Beers |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 | technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -449,14 +605,10 @@ Ernest returns the next morning to find Otto and Leo in his apartment, wearing h
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-02-10"
   opening: "1988-02-28"
   closing: "1988-06-26"
 counts:
-  previews: null
+  previews: 21
   performances: 137
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1988-02-28"
       end: "1988-06-26"
@@ -58,12 +58,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "John Honeyman"
+      performer: "Eric Booth"
+      person_id: "31118"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrey Botvinnik"
+      performer: "Frederick Neumann"
+      person_id: "37003"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Michael S Roth"
+      person_id: "79140"
+    - department: "music"
+      role: "Incidental Music"
       name: "Michael S Roth"
       person_id: "79140"
     - department: "direction"
@@ -74,6 +90,14 @@ people:
       role: "director"
       name: "Des McAnuff"
       person_id: "23162"
+    - department: "direction"
+      role: "Director"
+      name: "Des McAnuff"
+      person_id: "23162"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Beverly Smith Dawson"
+      person_id: "10964"
     - department: "design"
       role: "scenic designer"
       name: "Bill Clarke"
@@ -94,11 +118,37 @@ people:
       role: "sound designer"
       name: "Tom Clark"
       person_id: "105334"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bill Clarke"
+      person_id: "11078"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ellen V McCartney"
+      person_id: "30020"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Riddell"
+      person_id: "93084"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Lucille Lortel"
       person_id: "69913"
     - role: "producer (in association with)"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
+    - role: "Producer"
+      name: "Lucille Lortel"
+      person_id: "69913"
+    - role: "Original Producer"
       name: "Yale Repertory Theatre"
       person_id: "112215"
   crew:
@@ -108,6 +158,12 @@ people:
     - role: "production stage manager"
       name: "Maureen F Gibson"
       person_id: "77067"
+    - role: "Production Stage Manager"
+      name: "Maureen F Gibson"
+      person_id: "77067"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
   orchestra: []
   replacements: []
 box_office:
@@ -263,11 +319,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -294,7 +347,7 @@ sources:
 
 # A Walk in the Woods
 
-*Original play · opened 28 February 1988 at the Booth Theatre (Broadway), New York*
+*Original play · opened 28 February 1988 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -305,12 +358,13 @@ A Walk in the Woods is a 1988 play by Lee Blessing. The play depicts the develop
 | Field | Value |
 | --- | --- |
 | Opened | 1988-02-28 |
-| Previewed from | — |
+| Previewed from | 1988-02-10 |
+| Previews | 21 |
 | Closed | 1988-06-26 |
 | Performances | 137 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -330,18 +384,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrey Botvinnik | Frederick Neumann | Understudy/Swing |
+| John Honeyman | Eric Booth | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Michael S Roth |
 | composer (incidental music) | Michael S Roth |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Beverly Smith Dawson |
+| Director | Des McAnuff |
 | assistant director | Beverly Smith Dawson |
 | director | Des McAnuff |
 
@@ -349,6 +413,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Ellen V McCartney |
+| Lighting Design | Richard Riddell |
+| Scenic Design | Bill Clarke |
+| Sound Design | Tom Clark |
 | assistant lighting designer | Susan A White |
 | costume designer | Ellen V McCartney |
 | lighting designer | Richard Riddell |
@@ -359,6 +428,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | Leonard Soloway |
+| General Press Representative | Jeffrey Richards |
+| Original Producer | Yale Repertory Theatre |
+| Producer | Lucille Lortel |
+| West Coast Casting | Richard Pagano, Sharon Bialy |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Meg Simon |
 | general manager | Leonard Soloway |
@@ -370,6 +446,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Maureen F Gibson |
+| Stage Manager | Jim Woolley |
 | production stage manager | Maureen F Gibson |
 | stage manager | Jim Woolley |
 
@@ -381,6 +459,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Walter Bilderback |
+| First presented as a staged reading during the 1986 National Playwrights Conference | The Eugene O'Neill Memorial Theatre Center |
+| Photographer | Peter Cunningham |
+| Produced in Association with | Yale Repertory Theatre |
+| Produced in association with | American Playhouse Theatre Productions |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Lee Blessing |
 | dialect consultant | Tim Monich |
 | dramaturg | Walter Bilderback |
 | playwright | Lee Blessing |
@@ -427,13 +512,9 @@ Note: the play is suggested by a real-life incident, which occurred in 1982. "Ne
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

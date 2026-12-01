@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "54th Street Theatre"
+      city: "New York"
+      start: "1959-10-07"
+      end: "1959-10-10"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Colonial Theatre"
-        city: "Boston"
-        start: "1959-10-07"
-        end: "1959-10-10"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -331,7 +331,209 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Townswoman of Back-A-Heap"
+      performer: "Diana Baron"
+      person_id: "23245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman of Back-A-Heap"
+      performer: "Lillian Bozinoff"
+      person_id: "67292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobbie Jo Hartman; Townswoman of Back-A-Heap"
+      performer: "Alice Clift"
+      person_id: "3202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman of Back-A-Heap"
+      performer: "Dori Davis"
+      person_id: "24593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman of Back-A-Heap"
+      performer: "Laurie Franks"
+      person_id: "65184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Reporter; Townsman of Back-A-Heap"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman of Back-A-Heap"
+      performer: "Rita Golden"
+      person_id: "93479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman of Back-A-Heap"
+      performer: "Marian Haraldson"
+      person_id: "73208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman of Back-A-Heap"
+      performer: "George Jack"
+      person_id: "38934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman of Back-A-Heap"
+      performer: "Daniel Joel"
+      person_id: "20960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman of Back-A-Heap"
+      performer: "Judy Keirn"
+      person_id: "60796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claney; Townsman of Back-A-Heap"
+      performer: "Charles May"
+      person_id: "16710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Craig Richards"
+      performer: "William Biff McGuire"
+      person_id: "110256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman of Back-A-Heap"
+      performer: "Patricia Mount"
+      person_id: "87065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman of Back-A-Heap"
+      performer: "Robbi Palmer"
+      person_id: "93642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mult; Townsman of Back-A-Heap"
+      performer: "Roy Wilson"
+      person_id: "96652"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Molly Bixby"
+      performer: "Diana Baron"
+      person_id: "23245"
+      covers: null
+      start: null
+      end: null
+    - character: "Tim Joe Jamieson"
+      performer: "George Blackwell"
+      person_id: "38387"
+      covers: null
+      start: null
+      end: null
+    - character: "Mult"
+      performer: "John Buwen"
+      person_id: "57005"
+      covers: null
+      start: null
+      end: null
+    - character: "Janice Dawson"
+      performer: "Alice Clift"
+      person_id: "3202"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobbie Jo Hartman"
+      performer: "Colleen Corkrey"
+      person_id: "19349"
+      covers: null
+      start: null
+      end: null
+    - character: "Clint Yoder"
+      performer: "Bob Daley"
+      person_id: "11970"
+      covers: null
+      start: null
+      end: null
+    - character: "Janice Dawson; Molly Bixby"
+      performer: "Laurie Franks"
+      person_id: "65184"
+      covers: null
+      start: null
+      end: null
+    - character: "Glenn Richards; Reverend Hornblow"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      covers: null
+      start: null
+      end: null
+    - character: "Craig Richards; Sib Richards"
+      performer: "James Gannon"
+      person_id: "51547"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Hawkins"
+      performer: "Rita Golden"
+      person_id: "93479"
+      covers: null
+      start: null
+      end: null
+    - character: "Doc Spooner"
+      performer: "Michael Kermoyan"
+      person_id: "78847"
+      covers: null
+      start: null
+      end: null
+    - character: "Pert Hawkins"
+      performer: "Bruce MacKay"
+      person_id: "13213"
+      covers: null
+      start: null
+      end: null
+    - character: "Bub Richards"
+      performer: "Charles May"
+      person_id: "16710"
+      covers: null
+      start: null
+      end: null
+    - character: "Claney; Judge Ed Bixby; Lint Richards"
+      performer: "Nixon Miller"
+      person_id: "85045"
+      covers: null
+      start: null
+      end: null
+    - character: "Craig Richards"
+      performer: "Stuart Rose"
+      person_id: "101866"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -359,18 +561,61 @@ people:
       role: "vocal music arranger"
       name: "Samuel Krachmalnick"
       person_id: "98367"
+    - department: "music"
+      role: "Musical Director"
+      name: "Samuel Krachmalnick"
+      person_id: "98367"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry M Haldane"
+      person_id: "44200"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Nicholas Carras"
+      person_id: "84543"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Samuel Krachmalnick"
+      person_id: "98367"
     - department: "direction"
       role: "choreographer"
       name: "Lee Scott"
       person_id: "65725"
+    - department: "direction"
+      role: "Director"
+      name: "Alan A. Buckhantz"
+      person_id: "pbp-alanabuckhantz"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lee Scott"
+      person_id: "65725"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Ernest Sarracino"
+      person_id: "31575"
     - department: "design"
       role: "scenic designer"
       name: "Curt Nations"
       person_id: "20116"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Curt Nations"
+      person_id: "20116"
+    - department: "design"
+      role: "Costume Design"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Mitchell May"
       person_id: "81204"
+    - role: "Producer"
+      name: "B &amp; M Productions"
+      person_id: "pbp-bampmproductions"
   crew:
     - role: "stage manager"
       name: "Jim Cavanaugh"
@@ -378,6 +623,15 @@ people:
     - role: "production stage manager"
       name: "Lawrence Kasha"
       person_id: "65327"
+    - role: "Production Stage Manager"
+      name: "Lawrence Kasha"
+      person_id: "65327"
+    - role: "Stage Manager"
+      name: "Jim Cavanaugh"
+      person_id: "55458"
+    - role: "Stage Manager"
+      name: "Donald L. Jackson"
+      person_id: "pbp-donaldljackson"
   orchestra: []
   replacements: []
 box_office:
@@ -424,19 +678,14 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -457,7 +706,7 @@ sources:
 
 # Happy Town
 
-*Production · opened 07 October 1959 at the Colonial Theatre, Boston*
+*Production · opened 07 October 1959 at the 54th Street Theatre, New York*
 
 ## Summary
 
@@ -474,30 +723,31 @@ Happy Town (game), a 2019 video game
 | --- | --- |
 | Opened | 1959-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-10-10 |
 | Performances | 5 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | 54th Street Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Colonial Theatre | Boston | 1959-10-07 | 1959-10-10 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| A Reporter; Townsman of Back-A-Heap | Rico Froehlich |
 | Bobbie Jo Hartman | Alice Clift |
+| Bobbie Jo Hartman; Townswoman of Back-A-Heap | Alice Clift |
 | Bub Richards | Bruce MacKay |
 | Claney | Charles May |
+| Claney; Townsman of Back-A-Heap | Charles May |
 | Clint Yoder | Tom Williams |
 | Craig Richards | Biff McGuire |
+| Craig Richards | William Biff McGuire |
 | Doc Spooner | Will Wright |
 | Glenn Richards | Michael Kermoyan |
 | Janice Dawson | Cindy Robbins |
@@ -507,13 +757,16 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Luke Granger | Chester Watson |
 | Molly Bixby | Lee Venora |
 | Mrs. Hawkins | Lizabeth Pritchett |
+| Mult; Townsman of Back-A-Heap | Roy Wilson |
 | Pert Hawkins | Ralph Dunn |
 | Reverend Hornblow | Edwin Steffe |
 | Sib Richards | George Ives |
 | Townsman of Back-A-Heap | Stuart Rose |
 | Townsman of Back-A-Heap | Tom Pocoroba |
 | Townsman of Back-A-Heap | Bob Daley |
+| Townsman of Back-A-Heap | Daniel Joel |
 | Townsman of Back-A-Heap | Danny Joel |
+| Townsman of Back-A-Heap | George Jack |
 | Townsman of Back-A-Heap | Howard Parker |
 | Townsman of Back-A-Heap | James Gannon |
 | Townsman of Back-A-Heap | James McAnany |
@@ -533,20 +786,53 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Townsperson | Robbi Palmer |
 | Townswoman of Back-A-Heap | Colleen Corkrey |
 | Townswoman of Back-A-Heap | Connie Greco |
+| Townswoman of Back-A-Heap | Diana Baron |
+| Townswoman of Back-A-Heap | Dori Davis |
 | Townswoman of Back-A-Heap | Isabelle Farrell |
+| Townswoman of Back-A-Heap | Judy Keirn |
+| Townswoman of Back-A-Heap | Laurie Franks |
+| Townswoman of Back-A-Heap | Lillian Bozinoff |
+| Townswoman of Back-A-Heap | Marian Haraldson |
 | Townswoman of Back-A-Heap | Marilyn Harris |
 | Townswoman of Back-A-Heap | Maxine Kent |
+| Townswoman of Back-A-Heap | Patricia Mount |
+| Townswoman of Back-A-Heap | Rita Golden |
+| Townswoman of Back-A-Heap | Robbi Palmer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobbie Jo Hartman | Colleen Corkrey | Understudy/Swing |
+| Bub Richards | Charles May | Understudy/Swing |
+| Claney; Judge Ed Bixby; Lint Richards | Nixon Miller | Understudy/Swing |
+| Clint Yoder | Bob Daley | Understudy/Swing |
+| Craig Richards | Stuart Rose | Understudy/Swing |
+| Craig Richards; Sib Richards | James Gannon | Understudy/Swing |
+| Doc Spooner | Michael Kermoyan | Understudy/Swing |
+| Glenn Richards; Reverend Hornblow | Rico Froehlich | Understudy/Swing |
+| Janice Dawson | Alice Clift | Understudy/Swing |
+| Janice Dawson; Molly Bixby | Laurie Franks | Understudy/Swing |
+| Molly Bixby | Diana Baron | Understudy/Swing |
+| Mrs. Hawkins | Rita Golden | Understudy/Swing |
+| Mult | John Buwen | Understudy/Swing |
+| Pert Hawkins | Bruce MacKay | Understudy/Swing |
+| Tim Joe Jamieson | George Blackwell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Harry M Haldane |
+| Musical Director | Samuel Krachmalnick |
+| Orchestrator | Nicholas Carras |
+| Vocal Arrangements | Samuel Krachmalnick |
 | composer | Gordon Duffy |
 | composer (additional music) | Paul Nassau |
 | composer/lyricist (additional) | Paul Nassau |
@@ -558,18 +844,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Ernest Sarracino |
+| Choreographer | Lee Scott |
+| Director | Alan A. Buckhantz |
 | choreographer | Lee Scott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | J Michael Travis |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Curt Nations |
 | scenic designer | Curt Nations |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | John Yorke |
+| Press Representative | Shirley Herz |
+| Producer | B &amp; M Productions |
 | press representative | Shirley Herz |
 | producer | Mitchell May |
 
@@ -577,6 +872,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lawrence Kasha |
+| Stage Manager | Donald L. Jackson, Jim Cavanaugh |
 | production stage manager | Lawrence Kasha |
 | stage manager | Jim Cavanaugh |
 
@@ -588,6 +885,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics | Paul Nassau |
+| Additional music | Paul Nassau |
+| Book Adaptation | Max Hampton |
+| Music | Gordon Duffy |
 | adaptation | Max Hampton |
 | costumes | J Michael Travis |
 
@@ -616,16 +917,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

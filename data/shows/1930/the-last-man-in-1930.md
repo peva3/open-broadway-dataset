@@ -101,11 +101,18 @@ people:
       role: "director"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "direction"
+      role: "Director"
+      name: "Rev. Robert M. Gibson"
+      person_id: "pbp-revrobertmgibson"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
       name: "Walter Hartwig"
       person_id: "109098"
   crew: []
@@ -173,6 +180,7 @@ sources:
 | --- | --- |
 | Opened | 1930-05-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-07 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -204,6 +212,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -212,6 +224,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rev. Robert M. Gibson |
 | director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
@@ -222,6 +235,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -237,6 +251,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | The Manhattan Little Theatre Club, Inc. |
+| Writer | W B Maxwell |
 | playwright | W B Maxwell |
 
 ## Box Office

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2025-04-01"
   opening: "2025-04-27"
   closing: "2025-06-29"
 counts:
@@ -29,15 +29,515 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Ana Garcia"
+      performer: "Tatianna Córdoba"
+      person_id: "pbp-tatiannacordoba"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen Garcia"
+      performer: "Justina Machado"
+      person_id: "61609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estela"
+      performer: "Florencia Cuenca"
+      person_id: "pbp-florenciacuenca"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raúl"
+      performer: "Mauricio Mendoza"
+      person_id: "pbp-mauriciomendoza"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Mason Reeves"
+      person_id: "pbp-masonreeves"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prima Flaca"
+      performer: "Shelby Acosta"
+      person_id: "pbp-shelbyacosta"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pancha"
+      performer: "Carla Jimenez"
+      person_id: "pbp-carlajimenez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Itzel"
+      performer: "Aline Mayagoitia"
+      person_id: "pbp-alinemayagoitia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalí"
+      performer: "Jennifer Sanchez"
+      person_id: "54600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prima Fulvia"
+      performer: "Sandra Valls"
+      person_id: "pbp-sandravalls"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ariana Burks"
+      person_id: "pbp-arianaburks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Quincy Hampton"
+      person_id: "pbp-quincyhampton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Newspaper Editor; Ed Wilson; Immigration Officer"
+      performer: "Zeus Mendoza"
+      person_id: "pbp-zeusmendoza"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Wright; Soledad Velasco"
+      performer: "Claudia Mulet"
+      person_id: "pbp-claudiamulet"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christopher M. Ramirez"
+      person_id: "pbp-christophermramirez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Monica Tulia Ramirez"
+      person_id: "pbp-monicatuliaramirez"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Carmen; Pancha; Prima Fulvia"
+      performer: "Shadia Fairuz"
+      person_id: "pbp-shadiafairuz"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ana; Itzel; Prima Flaca"
+      performer: "Elisa Galindez"
+      person_id: "pbp-elisagalindez"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Henry"
+      performer: "Omar Madden"
+      person_id: "pbp-omarmadden"
+      covers: null
+      start: null
+      end: null
+    - character: "Ana; Itzel; Prima Flaca"
+      performer: "Ariana Burks"
+      person_id: "pbp-arianaburks"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry"
+      performer: "Quincy Hampton"
+      person_id: "pbp-quincyhampton"
+      covers: null
+      start: null
+      end: null
+    - character: "Raúl"
+      performer: "Zeus Mendoza"
+      person_id: "pbp-zeusmendoza"
+      covers: null
+      start: null
+      end: null
+    - character: "Estela; Rosalí"
+      performer: "Claudia Mulet"
+      person_id: "pbp-claudiamulet"
+      covers: null
+      start: null
+      end: null
+    - character: "Raúl"
+      performer: "Christopher M. Ramirez"
+      person_id: "pbp-christophermramirez"
+      covers: null
+      start: null
+      end: null
+    - character: "Prima Fulvia"
+      performer: "Monica Tulia Ramirez"
+      person_id: "pbp-monicatuliaramirez"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
-  replacements: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Roberto Sinha"
+      person_id: "pbp-robertosinha"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Alexandra Crosby"
+      person_id: "pbp-alexandracrosby"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Joy Huerta"
+      person_id: "pbp-joyhuerta"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Benjamin Velez"
+      person_id: "pbp-benjaminvelez"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Nadia DiGiallonardo"
+      person_id: "83295"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Nadia DiGiallonardo"
+      person_id: "83295"
+    - department: "music"
+      role: "Music Director"
+      name: "Roberto Sinha"
+      person_id: "pbp-robertosinha"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Rich Mercurio"
+      person_id: "92442"
+    - department: "direction"
+      role: "Director & Choreographer"
+      name: "Sergio Trujillo"
+      person_id: "99320"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Victor Vazquez"
+      person_id: "pbp-victorvazquez"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Duncan Stewart"
+      person_id: "25939"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Emilia Lirman"
+      person_id: "pbp-emilialirman"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Liz Ramos"
+      person_id: "68141"
+    - department: "direction"
+      role: "Artistic Director, American Repertory Theater"
+      name: "Diane Paulus"
+      person_id: "23403"
+    - department: "direction"
+      role: "Executive Director, American Repertory Theater"
+      name: "Kelvin Dinkins Jr."
+      person_id: "pbp-kelvindinkinsjr"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Arnulfo Maldonado"
+      person_id: "6763"
+    - department: "design"
+      role: "Costume Design"
+      name: "Wilberth Gonzalez"
+      person_id: "pbp-wilberthgonzalez"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paloma Young"
+      person_id: "86588"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Hair, Wig, & Makeup Design"
+      name: "Krystal Balleza"
+      person_id: "pbp-krystalballeza"
+    - department: "design"
+      role: "Hair, Wig & Makeup Design"
+      name: "Will Vicari"
+      person_id: "pbp-willvicari"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Corey Umlauf"
+      person_id: "pbp-coreyumlauf"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Brian Bernhard"
+      person_id: "pbp-brianbernhard"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Joseph R. Burt"
+      person_id: "pbp-josephrburt"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jessica Alexandra Cancino"
+      person_id: "pbp-jessicaalexandracancino"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Samuel Vawter"
+      person_id: "pbp-samuelvawter"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Elivia Bovenzi Blitz"
+      person_id: "pbp-eliviabovenziblitz"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Constable"
+      person_id: "pbp-sarahconstable"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Natali Arco"
+      person_id: "pbp-nataliarco"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Heekyung Kim"
+      person_id: "pbp-heekyungkim"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Brian Rau"
+      person_id: "pbp-brianrau"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Kevin Sweetser"
+      person_id: "pbp-kevinsweetser"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Pelle Melio"
+      person_id: "pbp-pellemelio"
+    - department: "design"
+      role: "Assistant Hair & Wig Designer"
+      name: "Rebekah Toone"
+      person_id: "pbp-rebekahtoone"
+  producers:
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Jack Noseworthy"
+      person_id: "50538"
+    - role: "Co-Producer"
+      name: "Stan Ponte"
+      person_id: "pbp-stanponte"
+    - role: "Co-Producer"
+      name: "Las Mujeres Garza"
+      person_id: "pbp-lasmujeresgarza"
+    - role: "Co-Producer"
+      name: "HGH Productions"
+      person_id: "pbp-hghproductions"
+    - role: "Co-Producer"
+      name: "Weller/Harney"
+      person_id: "pbp-wellerharney"
+    - role: "Co-Producer"
+      name: "Erin &amp; Ramesh Narasimhan"
+      person_id: "pbp-erinamprameshnarasimhan"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "HarbourView"
+      person_id: "pbp-harbourview"
+    - role: "Co-Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Co-Producer"
+      name: "Stacie and Steven Weisbrot"
+      person_id: "pbp-stacieandstevenweisbrot"
+    - role: "Co-Producer"
+      name: "Michael Valdes"
+      person_id: "pbp-michaelvaldes"
+    - role: "Co-Producer"
+      name: "Michael P. Kruke"
+      person_id: "pbp-michaelpkruke"
+    - role: "Co-Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Co-Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Co-Producer"
+      name: "Armstrong-Manocherian"
+      person_id: "pbp-armstrongmanocherian"
+    - role: "Co-Producer"
+      name: "Danielle Del"
+      person_id: "pbp-danielledel"
+    - role: "Co-Producer"
+      name: "Emerald Drive"
+      person_id: "pbp-emeralddrive"
+    - role: "Co-Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Co-Producer"
+      name: "Just+For+Laughs+Theatricals"
+      person_id: "61553"
+    - role: "Co-Producer"
+      name: "Gerry &amp; Jared King"
+      person_id: "pbp-gerryampjaredking"
+    - role: "Co-Producer"
+      name: "Scott &amp; Debbie Klein"
+      person_id: "pbp-scottampdebbieklein"
+    - role: "Co-Producer"
+      name: "Ira &amp; Yael Kleinman"
+      person_id: "pbp-iraampyaelkleinman"
+    - role: "Co-Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Co-Producer"
+      name: "Bob &amp; Alison Murchison"
+      person_id: "pbp-bobampalisonmurchison"
+    - role: "Co-Producer"
+      name: "Kari Nettles"
+      person_id: "pbp-karinettles"
+    - role: "Co-Producer"
+      name: "Próspero Teatro/La Gran Audiencia"
+      person_id: "pbp-prosperoteatrolagranaudiencia"
+    - role: "Co-Producer"
+      name: "Philip &amp; James DeCarlo-Schnepper"
+      person_id: "pbp-philipampjamesdecarloschnepper"
+    - role: "Co-Producer"
+      name: "Wes &amp; Elizabeth Riley"
+      person_id: "pbp-wesampelizabethriley"
+    - role: "Co-Producer"
+      name: "Lilli &amp; Jonathan Roth"
+      person_id: "pbp-lilliampjonathanroth"
+    - role: "Co-Producer"
+      name: "Catherine &amp; Michael T. Sheehan"
+      person_id: "pbp-catherineampmichaeltsheehan"
+    - role: "Co-Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Co-Producer"
+      name: "Spoke Media/Carlos Arana"
+      person_id: "pbp-spokemediacarlosarana"
+    - role: "Co-Producer"
+      name: "Gina Vernaci"
+      person_id: "pbp-ginavernaci"
+    - role: "Co-Producer"
+      name: "Amy Wen/Denoff"
+      person_id: "pbp-amywendenoff"
+    - role: "Co-Producer"
+      name: "Jaime Camil"
+      person_id: "pbp-jaimecamil"
+    - role: "Co-Producer"
+      name: "Alicia Menendez"
+      person_id: "pbp-aliciamenendez"
+    - role: "Co-Producer"
+      name: "Angélica Vale"
+      person_id: "pbp-angelicavale"
+    - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Executive Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "Associate Producer"
+      name: "Brett England"
+      person_id: "12776"
+    - role: "Co-Producer"
+      name: "Henry R. Muñoz III"
+      person_id: "pbp-henryrmunoziii"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Stage Manager"
+      name: "Kelly A Martindale"
+      person_id: "63068"
+    - role: "Assistant Stage Manager"
+      name: "Alfredo Macias"
+      person_id: "pbp-alfredomacias"
+    - role: "Production Props"
+      name: "Buist Bickley"
+      person_id: "13458"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Roberto Sinha"
+      person_id: "pbp-robertosinha"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Alexandra Crosby"
+      person_id: "pbp-alexandracrosby"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kali Rodriguez-Peña"
+      person_id: "pbp-kalirodriguezpena"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dave LeBlanc"
+      person_id: "pbp-daveleblanc"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Anthony Almonte"
+      person_id: "pbp-anthonyalmonte"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Matt Sangiovanni"
+      person_id: "pbp-mattsangiovanni"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Oscar Bautista"
+      person_id: "pbp-oscarbautista"
+      chair: null
+    - instrument: "Bass"
+      performer: "Crissy Martinez"
+      person_id: "pbp-crissymartinez"
+      chair: null
+    - instrument: "Cello"
+      performer: "Yair Evnine"
+      person_id: "pbp-yairevnine"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Manuel Marquez"
+      person_id: "pbp-manuelmarquez"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Monica Tulia Ramirez"
+      person_id: "pbp-monicatuliaramirez"
+      character: "Mrs. Wright"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-04-06"
@@ -148,7 +648,7 @@ awards:
     result: "nominated"
     recipient: "Justina Machado"
     recipient_type: "person"
-    person_id: null
+    person_id: "61609"
     productions:
       - "Real Women Have Curves: The Musical"
     production_ids:
@@ -162,17 +662,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -201,7 +694,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2025-04-27 |
-| Previewed from | — |
+| Previewed from | 2025-04-01 |
+| Previews | unknown |
 | Closed | 2025-06-29 |
 | Performances | 73 |
 | Intermissions | unknown |
@@ -215,39 +709,151 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Ana Garcia | Tatianna Córdoba |
+| Carmen Garcia | Justina Machado |
+| Ensemble | Ariana Burks |
+| Ensemble | Christopher M. Ramirez |
+| Ensemble | Monica Tulia Ramirez |
+| Ensemble | Quincy Hampton |
+| Ensemble; Mrs. Wright; Soledad Velasco | Claudia Mulet |
+| Ensemble; Newspaper Editor; Ed Wilson; Immigration Officer | Zeus Mendoza |
+| Estela | Florencia Cuenca |
+| Henry | Mason Reeves |
+| Itzel | Aline Mayagoitia |
+| Pancha | Carla Jimenez |
+| Prima Flaca | Shelby Acosta |
+| Prima Fulvia | Sandra Valls |
+| Raúl | Mauricio Mendoza |
+| Rosalí | Jennifer Sanchez |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ana; Itzel; Prima Flaca | Ariana Burks | Understudy/Swing |
+| Estela; Rosalí | Claudia Mulet | Understudy/Swing |
+| Henry | Quincy Hampton | Understudy/Swing |
+| Prima Fulvia | Monica Tulia Ramirez | Understudy/Swing |
+| Raúl | Christopher M. Ramirez | Understudy/Swing |
+| Raúl | Zeus Mendoza | Understudy/Swing |
+| Swing; Ana; Itzel; Prima Flaca | Elisa Galindez | Understudy/Swing |
+| Swing; Carmen; Pancha; Prima Fulvia | Shadia Fairuz | Understudy/Swing |
+| Swing; Henry | Omar Madden | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mrs. Wright | Monica Tulia Ramirez | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Conductor | Alexandra Crosby |
+| Conductor | Roberto Sinha |
+| Music Director | Roberto Sinha |
+| Music Supervisor | Nadia DiGiallonardo |
+| Orchestrations | Benjamin Velez, Joy Huerta, Nadia DiGiallonardo, Rich Mercurio |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Artistic Director, American Repertory Theater | Diane Paulus |
+| Associate Choreographer | Liz Ramos |
+| Casting Director | Duncan Stewart, Victor Vazquez |
+| Director & Choreographer | Sergio Trujillo |
+| Executive Director, American Repertory Theater | Kelvin Dinkins Jr. |
+| Resident Director | Emilia Lirman |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Sarah Constable |
+| Assistant Hair & Wig Designer | Rebekah Toone |
+| Assistant Lighting Designer | Natali Arco |
+| Assistant Scenic Designer | Brian Bernhard, Jessica Alexandra Cancino, Joseph R. Burt, Samuel Vawter |
+| Associate Costume Designer | Elivia Bovenzi Blitz |
+| Associate Hair & Wig Designer | Pelle Melio |
+| Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Projection Designer | Heekyung Kim |
+| Associate Scenic Designer | Corey Umlauf |
+| Associate Sound Designer | Brian Rau, Kevin Sweetser |
+| Costume Design | Paloma Young, Wilberth Gonzalez |
+| Hair, Wig & Makeup Design | Will Vicari |
+| Hair, Wig, & Makeup Design | Krystal Balleza |
+| Lighting Design | Natasha Katz |
+| Scenic Design | Arnulfo Maldonado |
+| Sound Design | John Shivers |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Jessica Sandler |
+| Associate Producer | Brett England |
+| Casting | ARC, X Casting |
+| Co-Producer | Alicia Menendez, Amy Wen/Denoff, Angélica Vale, Armstrong-Manocherian, Bob &amp; Alison Murchison, Catherine &amp; Michael T. Sheehan, Danielle Del, Emerald Drive, Erin &amp; Ramesh Narasimhan, Gerry &amp; Jared King, Gina Vernaci, HGH Productions, HarbourView, Henry R. Muñoz III, Independent Presenters Network, Ira &amp; Yael Kleinman, Ira Pittelman, Jaime Camil, Jayne Baron Sherman, Jeffrey A. Sine, John Gore Organization, Just+For+Laughs+Theatricals, Kari Nettles, Las Mujeres Garza, Lilli &amp; Jonathan Roth, Michael P. Kruke, Michael Valdes, Nederlander Presentations Inc, Peter May, Philip &amp; James DeCarlo-Schnepper, Próspero Teatro/La Gran Audiencia, Scott &amp; Debbie Klein, Spoke Media/Carlos Arana, Stacie and Steven Weisbrot, Stan Ponte, The Shubert Organization, Weller/Harney, Wes &amp; Elizabeth Riley |
+| Company Manager | Dave Harris |
+| Executive Producer | Alecia Parker |
+| General Manager | BJ Holt |
+| General Press Representative | Rubenstein |
+| Hispanic Market Publicity | Creative Link |
+| Press Representative | Amy Jacobs, Blanca Lassalle, Lara Gallardo, Marta Gryb, Nicole Suder |
+| Producer | Barry &amp; Fran Weissler, Jack Noseworthy |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Alfredo Macias |
+| Production Props | Buist Bickley |
+| Production Stage Manager | Tripp Phillips |
+| Stage Manager | Kelly A Martindale |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Crissy Martinez |
+| Cello | Yair Evnine |
+| Drums | Dave LeBlanc |
+| Guitar | Matt Sangiovanni, Oscar Bautista |
+| Keyboard | Alexandra Crosby, Roberto Sinha |
+| Keyboard Programmer | Randy Cohen, Randy Cohen Keyboards |
+| Percussion | Anthony Almonte, Manuel Marquez |
+| Trumpet | Kali Rodriguez-Peña |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Arrangements | Benjamin Velez, Joy Huerta, Nadia DiGiallonardo |
+| Associate Music Coordinator | Anja Wood |
+| Based on the HBO Screenplay by | George LaVoo |
+| Based on the Play and HBO Screenplay by | Josefina López |
+| Book | Lisa Loomer, Nell Benjamin |
+| Creative Consultant | Mark Kaufman |
+| Dance Arrangements | Benjamin Velez, Jaime Lozano, Joy Huerta, Nadia DiGiallonardo, Rich Mercurio |
+| Dance Captain | Elisa Galindez |
+| Dialect Coach | Elisa Gonzales |
+| Intimacy Coordinator | Lauren Kiele DeLeon |
+| Music & Lyrics | Benjamin Velez, Joy Huerta |
+| Music Coordinator | Michael Aarons, M² Music |
+| Music Copying | Utsav Bhargava |
+| Originating Theatre | American Repertory Theater |
+| Produced by Special Arrangement with | Warner Brothers Theatre Ventures |
+| Producing Partner | Peggy Koenig |
+| Production Management | Hannah Wilson, Hillary Blanken, Juniper Street Productions |
+| Production Photography | Julieta Cervantes |
+| Video Design | Hana S. Kim |
 
 ## Box Office
 
@@ -287,18 +893,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

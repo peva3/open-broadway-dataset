@@ -101,12 +101,23 @@ people:
       role: "director"
       name: "Charles K Freeman"
       person_id: "16543"
+    - department: "direction"
+      role: "Director"
+      name: "Charles K Freeman"
+      person_id: "16543"
     - department: "design"
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
+      name: "William Cahn"
+      person_id: "110344"
+    - role: "Producer"
       name: "William Cahn"
       person_id: "110344"
   crew: []
@@ -174,6 +185,7 @@ sources:
 | --- | --- |
 | Opened | 1946-03-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-05-04 |
 | Performances | 52 |
 | Intermissions | 0 |
@@ -205,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,18 +229,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles K Freeman |
 | director | Charles K Freeman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | William Cahn |
 | producer | William Cahn |
 
 ## Stage Crew
@@ -239,6 +258,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | A B Sheffrin |
 | playwright | A B Sheffrin |
 
 ## Box Office

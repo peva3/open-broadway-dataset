@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1950-10-12"
       end: "1952-05-03"
@@ -401,7 +401,315 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Senator Gallagher"
+      performer: "Ralph W Chambers"
+      person_id: "91214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congressman Wilkins"
+      performer: "Pat Harrington Sr."
+      person_id: "86804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Rae Abruzzo"
+      person_id: "90907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary to Mrs. Adams; Singer"
+      performer: "Jeanne Bal"
+      person_id: "53930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal Dancer"
+      performer: "Muriel Bentley"
+      person_id: "82896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grand Duke Otto; Supreme Court Justice"
+      performer: "Owen Coll"
+      person_id: "86396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Chamberlain; Henry Gibson"
+      performer: "William David"
+      person_id: "110474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Potato Bug\""
+      performer: "Ollie Engebretson"
+      person_id: "86035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Shellie Farrell"
+      person_id: "99726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lydia Fredericks"
+      person_id: "70294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Nathaniel Frey"
+      person_id: "83963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Estelle Gardner"
+      person_id: "31763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Singer"
+      performer: "William Hail"
+      person_id: "110786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Patricia Hammerlee"
+      person_id: "87001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Fred Hearn"
+      person_id: "36440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Barbara Heath"
+      person_id: "8249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Principal Dancer"
+      performer: "Norma Kaiser"
+      person_id: "85306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Allan Knolls"
+      person_id: "3686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ken Leroy"
+      person_id: "63185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Virginia Le Roy"
+      person_id: "107932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ralph Linn"
+      person_id: "91110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Albert Linville"
+      person_id: "2147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Maid; Singer"
+      performer: "Lily Paget"
+      person_id: "67665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Principal Dancer"
+      performer: "Arthur Partington"
+      person_id: "7227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Noella Peloquin"
+      person_id: "85122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk"
+      performer: "Stowe Phelps"
+      person_id: "101789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal Dancer"
+      performer: "Tommy Rall"
+      person_id: "105762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Thomas Reider"
+      person_id: "104725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jack Sheehan"
+      person_id: "50651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Raymond Stephens"
+      person_id: "91805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert Tucker"
+      person_id: "94909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Helene Whitney"
+      person_id: "45840"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Sally Adams"
+      performer: "Elaine Stritch"
+      person_id: "28929"
+      covers: null
+      start: null
+      end: null
+    - character: "A Maid; Grand Duchess Sophie"
+      performer: "Rae Abruzzo"
+      person_id: "90907"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Maria"
+      performer: "Jeanne Bal"
+      person_id: "53930"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Sally Adams"
+      performer: "Lydia Fredericks"
+      person_id: "70294"
+      covers: null
+      start: null
+      end: null
+    - character: "Congressman Wilkins; Hugo Tantinnin"
+      performer: "Nathaniel Frey"
+      person_id: "83963"
+      covers: null
+      start: null
+      end: null
+    - character: "Senator Gallagher"
+      performer: "William Hail"
+      person_id: "110786"
+      covers: null
+      start: null
+      end: null
+    - character: "Senator Brockbank"
+      performer: "Fred Hearn"
+      person_id: "36440"
+      covers: null
+      start: null
+      end: null
+    - character: "Grand Duke Otto; The Secretary of State"
+      performer: "Albert Linville"
+      person_id: "2147"
+      covers: null
+      start: null
+      end: null
+    - character: "Secretary to Mrs. Adams"
+      performer: "Ruth McVayne"
+      person_id: "97317"
+      covers: null
+      start: null
+      end: null
+    - character: "Court Chamberlain; Henry Gibson"
+      performer: "Robert Penn"
+      person_id: "94656"
+      covers: null
+      start: null
+      end: null
+    - character: "Kenneth Gibson"
+      performer: "Stowe Phelps"
+      person_id: "101789"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosmo Constantine"
+      performer: "Thomas Reider"
+      person_id: "104725"
+      covers: null
+      start: null
+      end: null
+    - character: "Sebastian Sebastian"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      covers: null
+      start: null
+      end: null
+    - character: "Pemberton Maxwell"
+      performer: "Raymond Stephens"
+      person_id: "91805"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -425,6 +733,22 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Joe Glover"
       person_id: "56331"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Donald Saddler"
@@ -437,8 +761,31 @@ people:
       role: "choreographer"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Asst. to the Choreographer"
+      name: "June Graham"
+      person_id: "61429"
+    - department: "direction"
+      role: "Asst. to the Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+    - role: "Producer"
       name: "Leland Hayward"
       person_id: "65886"
   crew:
@@ -454,8 +801,75 @@ people:
     - role: "production stage manager"
       name: "Robert Griffith"
       person_id: "94178"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Stage Manager"
+      name: "Don Hershey"
+      person_id: "23990"
+    - role: "Assistant Stage Manager"
+      name: "Fred Hearn"
+      person_id: "36440"
+    - role: "Assistant Stage Manager"
+      name: "Stowe Phelps"
+      person_id: "101789"
+    - role: "Assistant Stage Manager"
+      name: "Harold Prince"
+      person_id: "43400"
+  orchestra:
+    - instrument: "Piano Arrangements"
+      performer: "Helmy Kresa"
+      person_id: "45865"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stanley Simmonds"
+      person_id: "100955"
+      character: "Congressman Wilkins; Grand Duke Otto"
+    - role: "Replacement Performer"
+      name: "Crandall Diehl"
+      person_id: "20013"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Dody Goodman"
+      person_id: "23706"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Edward Pfeiffer"
+      person_id: "28206"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Eric Kristen"
+      person_id: "31184"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Gene Myers"
+      person_id: "37998"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Nancy Andrews"
+      person_id: "83413"
+      character: "Mrs. Sally Adams"
+    - role: "Replacement Performer"
+      name: "Lydia Fredericks"
+      person_id: "70294"
+      character: "Secretary to Mrs. Adams"
+    - role: "Replacement Performer"
+      name: "Jane Carlyle"
+      person_id: "52503"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Joy Carroll"
+      person_id: "60437"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Will Scholz"
+      person_id: "110045"
+      character: "Singer; Hugo Tantinnin; Sebastian Sebastian"
+    - role: "Replacement Performer"
+      name: "Robert Patterson"
+      person_id: "94647"
+      character: "Singer; Supreme Court Justice; The Secretary of State"
 box_office:
   source: null
   first_week: null
@@ -530,12 +944,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -559,7 +970,7 @@ sources:
 
 # Call Me Madam
 
-*Original musical · opened 12 October 1950 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 12 October 1950 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -572,11 +983,12 @@ The musical is a satire on politics and foreign policy that spoofs postwar Ameri
 | --- | --- |
 | Opened | 1950-10-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-05-03 |
 | Performances | 644 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -587,15 +999,32 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Potato Bug" | Ollie Engebretson |
 | "Potato Bug" | Richard Fjellman |
 | A Maid | Lily Paget |
+| A Maid; Singer | Lily Paget |
+| Butler; Singer | William Hail |
+| Clerk | Stowe Phelps |
 | Congressman Wilkins | Pat Harrington |
+| Congressman Wilkins | Pat Harrington Sr. |
 | Cosmo Constantine | Paul Lukas |
+| Court Chamberlain; Henry Gibson | William David |
+| Dancer | Virginia Le Roy |
 | Dancer | William Weslow |
 | Dancer | Bobby Tucker |
 | Dancer | Douglas Moppert |
+| Dancer | Fred Hearn |
+| Dancer | Allan Knolls |
+| Dancer | Ken Leroy |
 | Dancer | Kirsten Valbor |
+| Dancer | Barbara Heath |
 | Dancer | Nina Frenkin |
+| Dancer | Patricia Hammerlee |
+| Dancer | Ralph Linn |
+| Dancer | Robert Tucker |
+| Dancer | Shellie Farrell |
+| Dancer; Principal Dancer | Arthur Partington |
+| Dancer; Principal Dancer | Norma Kaiser |
 | Ensemble/Other Roles | Stowe Phelps |
 | Ensemble/Other Roles | Tom Reider |
 | Ensemble/Other Roles | Tommy Rall |
@@ -620,22 +1049,37 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Ralph Linn |
 | Ensemble/Other Roles | Shellie Farrell |
 | Grand Duchess Sophie | Lilia Skala |
+| Grand Duke Otto; Supreme Court Justice | Owen Coll |
 | Hugo Tantinnin | E A Krumschmidt |
 | Kenneth Gibson | Russell Nype |
 | Mrs. Sally Adams | Elaine Stritch |
 | Mrs. Sally Adams | Ethel Merman |
 | Pemberton Maxwell | Alan Hewitt |
 | Princess Maria | Galina Talva |
+| Principal Dancer | Tommy Rall |
 | Principal Dancer | Arthur Partington |
+| Principal Dancer | Muriel Bentley |
 | Principal Dancer | Norma Kaiser |
 | Sebastian Sebastian | Henry Lascoe |
+| Secretary to Mrs. Adams; Singer | Jeanne Bal |
 | Senator Brockbank | Jay Velie |
 | Senator Gallagher | Ralph Chambers |
+| Senator Gallagher | Ralph W Chambers |
 | Singer | Stanley Simmonds |
+| Singer | Thomas Reider |
 | Singer | Trudy DeLuz |
+| Singer | Albert Linville |
+| Singer | Estelle Gardner |
+| Singer | Helene Whitney |
+| Singer | Jack Sheehan |
 | Singer | John Sheehan |
 | Singer | Aristide Bartis |
+| Singer | Lydia Fredericks |
+| Singer | Nathaniel Frey |
+| Singer | Noella Peloquin |
+| Singer | Rae Abruzzo |
 | Singer | Ray Stephens |
+| Singer | Raymond Stephens |
 | Singer | Robert Penn |
 | Singer | Ruth McVayne |
 | Supreme Court Justice | Owen Coll |
@@ -645,12 +1089,48 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Maid; Grand Duchess Sophie | Rae Abruzzo | Understudy/Swing |
+| Congressman Wilkins; Hugo Tantinnin | Nathaniel Frey | Understudy/Swing |
+| Cosmo Constantine | Thomas Reider | Understudy/Swing |
+| Court Chamberlain; Henry Gibson | Robert Penn | Understudy/Swing |
+| Grand Duke Otto; The Secretary of State | Albert Linville | Understudy/Swing |
+| Kenneth Gibson | Stowe Phelps | Understudy/Swing |
+| Mrs. Sally Adams | Elaine Stritch | Understudy/Swing |
+| Mrs. Sally Adams | Lydia Fredericks | Understudy/Swing |
+| Pemberton Maxwell | Raymond Stephens | Understudy/Swing |
+| Princess Maria | Jeanne Bal | Understudy/Swing |
+| Sebastian Sebastian | Stanley Simmonds | Understudy/Swing |
+| Secretary to Mrs. Adams | Ruth McVayne | Understudy/Swing |
+| Senator Brockbank | Fred Hearn | Understudy/Swing |
+| Senator Gallagher | William Hail | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Congressman Wilkins; Grand Duke Otto | Stanley Simmonds | Replacement Performer |
+| Dancer | Crandall Diehl | Replacement Performer |
+| Dancer | Dody Goodman | Replacement Performer |
+| Dancer | Edward Pfeiffer | Replacement Performer |
+| Dancer | Eric Kristen | Replacement Performer |
+| Dancer | Gene Myers | Replacement Performer |
+| Mrs. Sally Adams | Nancy Andrews | Replacement Performer |
+| Secretary to Mrs. Adams | Lydia Fredericks | Replacement Performer |
+| Singer | Jane Carlyle | Replacement Performer |
+| Singer | Joy Carroll | Replacement Performer |
+| Singer; Hugo Tantinnin; Sebastian Sebastian | Will Scholz | Replacement Performer |
+| Singer; Supreme Court Justice; The Secretary of State | Robert Patterson | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Joe Glover |
+| Music Orchestrator | Don Walker |
+| Musical Director | Jay Blackton |
+| Vocal Arrangements | Jay Blackton |
 | dance music arranger | Genevieve Pitot |
 | lyricist | Irving Berlin |
 | musical director | Jay Blackton |
@@ -661,18 +1141,28 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Asst. to the Choreographer | Donald Saddler, June Graham |
+| Director | George Abbott |
 | assistant to the choreographer | Donald Saddler |
 | choreographer | Jerome Robbins |
 | director | George Abbott |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Carl Fisher |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein, Bob Ullman, Leo Freedman |
+| Producer | Leland Hayward |
 | advertising | Fred Golden |
 | company manager | Carl Fisher |
 | general manager | Herman Bernstein |
@@ -683,6 +1173,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Fred Hearn, Harold Prince, Stowe Phelps |
+| Production Stage Manager | Robert E Griffith |
+| Stage Manager | Don Hershey |
 | assistant stage manager | Harold Prince |
 | master carpenter | Pete Feller |
 | production stage manager | Robert Griffith |
@@ -690,12 +1183,22 @@ No design credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano Arrangements | Helmy Kresa |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Du Bois | Mason Arvold, Waldo Angelo, Willa Kim |
+| Book | Howard Lindsay, Russel Crouse |
+| Dance Arrangements | Genevieve Pitot, Jesse Meeker |
+| Dances and Musical Numbers Stage | Jerome Robbins |
+| Lyrics | Irving Berlin |
+| Miss Merman's dresses | Mainbocher |
+| Music | Irving Berlin |
+| Music Contractor | Sol Gusikoff |
 | assistant to mr. du bois | Willa Kim |
 | bookwriter | Howard Lindsay |
 | music contractor | Sol Gusikoff |
@@ -729,13 +1232,11 @@ Cosmo learns of Sally's plans for him and resigns his position, opening the way 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

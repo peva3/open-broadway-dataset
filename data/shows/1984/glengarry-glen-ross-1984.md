@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-03-16"
   opening: "1984-03-25"
   closing: "1985-02-17"
 counts:
-  previews: null
+  previews: 11
   performances: 378
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Howard Witt"
+      person_id: "47571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vincent Gardenia"
+      person_id: "107424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "J J Johnston"
+      person_id: "49538"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Baylen; Dave Moss; Richard Roma"
+      performer: "Alfred Karl"
+      person_id: "2987"
+      covers: null
+      start: null
+      end: null
+    - character: "Dave Moss"
+      performer: "Chuck Stransky"
+      person_id: "18232"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "direction"
+      role: "Director"
       name: "Gregory Mosher"
       person_id: "41996"
     - department: "design"
@@ -113,10 +150,42 @@ people:
       role: "costume designer"
       name: "Nan Cibula"
       person_id: "83350"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Merritt"
+      person_id: "78980"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nan Cibula Jenkins"
+      person_id: "83351"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Evelyn Sakash"
+      person_id: "33000"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Martha Contente"
+      person_id: "pbp-marthacontente"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "41224"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Arnold Bernhard"
+      person_id: "pbp-arnoldbernhard"
+    - role: "Producer"
+      name: "The Goodman Theatre"
+      person_id: "pbp-thegoodmantheatre"
   crew:
     - role: "stage manager"
       name: "Daniel Miller Morris"
@@ -124,6 +193,12 @@ people:
     - role: "production stage manager"
       name: "Joseph Drummond"
       person_id: "59553"
+    - role: "Production Stage Manager"
+      name: "Joseph Drummond"
+      person_id: "59553"
+    - role: "Stage Manager"
+      name: "Daniel Miller Morris"
+      person_id: "21010"
   orchestra: []
   replacements: []
 box_office:
@@ -215,11 +290,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -257,7 +329,8 @@ Glengarry Glen Ross debuted on Broadway on March 25, 1984, at the John Golden Th
 | Field | Value |
 | --- | --- |
 | Opened | 1984-03-25 |
-| Previewed from | — |
+| Previewed from | 1984-03-16 |
+| Previews | 11 |
 | Closed | 1985-02-17 |
 | Performances | 378 |
 | Intermissions | 0 |
@@ -282,12 +355,22 @@ No pre-Broadway engagement recorded.
 | Richard Roma | Alfred Karl |
 | Richard Roma | Joe Mantegna |
 | Shelly Levene | Robert Prosky |
+| Unnamed role | Vincent Gardenia |
+| Unnamed role | Howard Witt |
+| Unnamed role | J J Johnston |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baylen; Dave Moss; Richard Roma | Alfred Karl | Understudy/Swing |
+| Dave Moss | Chuck Stransky | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -297,12 +380,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gregory Mosher |
 | director | Gregory Mosher |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Lighting Designer | Martha Contente |
+| Assistant to the Set Designer | Evelyn Sakash |
+| Costume Design | Nan Cibula Jenkins |
+| Lighting Design | Kevin Rigdon |
+| Scenic Design | Michael Merritt |
 | costume designer | Nan Cibula |
 | lighting designer | Kevin Rigdon |
 | scenic designer | Michael Merritt |
@@ -311,6 +400,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, The Golden Group |
+| Casting Consultant | Marjorie Martin |
+| Company Manager | Mitzi C Harder |
+| General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
+| Press Representative | Ben Morse, C George Willard, Eileen McMahon, Jeffrey Richards Associates, Richard Dahl, Robert Ganshaw |
+| Producer | Arnold Bernhard, Elliot Martin, The Goodman Theatre, The Shubert Organization |
 | advertising | Ash  LeDonne |
 | casting consultant | Marjorie Martin |
 | company manager | Mitzi C Harder |
@@ -322,6 +417,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joseph Drummond |
+| Stage Manager | Daniel Miller Morris |
 | production stage manager | Joseph Drummond |
 | stage manager | Daniel Miller Morris |
 
@@ -333,6 +430,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Martin | M. Kilburg Reedy |
+| Associate to Mr. Harris | Nancy Simmons |
+| Photographer | Brigitte Lacombe |
+| Technical Supervisor | Jeremiah J Harris |
+| Writer | David Mamet |
 | associate to mr. harris | Nancy Simmons |
 | playwright | David Mamet |
 | poster design | Raymond Saunders |
@@ -376,14 +478,12 @@ Roma, unaware of Levene's fate, reveals his true intentions behind the partnersh
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

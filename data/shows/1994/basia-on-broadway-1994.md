@@ -14,7 +14,7 @@ dates:
   closing: "1994-11-27"
 counts:
   previews: null
-  performances: 0
+  performances: 11
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -29,13 +29,26 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Performer"
+      performer: "Basia"
+      person_id: "pbp-basia"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Delsener/Slater Enterprises"
+      person_id: "pbp-delsenerslaterenterprises"
+    - role: "Producer"
       name: "James L Nederlander"
       person_id: "51770"
   crew: []
@@ -70,12 +83,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -113,8 +124,9 @@ Basia on Broadway is a live album by Polish-born singer Basia, released in Octob
 | --- | --- |
 | Opened | 1994-11-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1994-11-27 |
-| Performances | unknown |
+| Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Neil Simon Theatre, New York |
@@ -126,11 +138,19 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Performer | Basia |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -148,6 +168,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Delsener/Slater Enterprises, James L Nederlander |
 | producer | James L Nederlander |
 
 ## Stage Crew
@@ -183,7 +204,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -193,7 +213,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

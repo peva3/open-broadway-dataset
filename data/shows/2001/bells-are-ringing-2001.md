@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-03-13"
   opening: "2001-04-12"
   closing: "2001-06-10"
 counts:
-  previews: null
+  previews: 36
   performances: 68
   intermissions: 1
 runtime_minutes: null
@@ -205,7 +205,211 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jeffrey Moss"
+      performer: "Marc Kudisch"
+      person_id: "72019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Kitchell"
+      performer: "Martin Moran"
+      person_id: "75325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Barnes"
+      performer: "Bob Ari"
+      person_id: "11918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl; Ensemble"
+      performer: "Julio Agustin"
+      person_id: "61312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Madame Grimaldi"
+      performer: "Joanne Baum"
+      person_id: "56112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Larry Hastings; Man from Corvello Mob"
+      performer: "David Brummel"
+      person_id: "21567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Ensemble; Olga; Telephone Girl"
+      performer: "Caitlin Carter"
+      person_id: "13971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ludwig Smiley; Paul Arnold"
+      performer: "Lawrence Clayton"
+      person_id: "65270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Ensemble; Paddy"
+      performer: "Sydney James Harcourt"
+      person_id: "102546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridgette; Dancer; Ensemble; Mrs. Mallet; Mrs. Simms; Telephone Girl"
+      performer: "Joan Hess"
+      person_id: "55928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Ensemble; Telephone Girl"
+      performer: "Emily Hsu"
+      person_id: "30721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Ensemble; Joey; TV Announcer"
+      performer: "Shane Kirkpatrick"
+      person_id: "99474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Ensemble; Louie; Man from Corvello Mob"
+      performer: "Greg Reuter"
+      person_id: "41902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Ensemble; Other Man"
+      performer: "Josh Rhodes"
+      person_id: "60323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Telephone Girl"
+      performer: "Alice Rietveld"
+      person_id: "3443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blake Barton; Ensemble"
+      performer: "Darren Ritchie"
+      person_id: "21333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gwynne"
+      performer: "Angela Robinson"
+      person_id: "4986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Maid"
+      performer: "Linda Romoff"
+      person_id: "67816"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Blake Barton; Carl; Larry Hastings; Ludwig Smiley & Paul Arnold"
+      performer: "James Hadley"
+      person_id: "51606"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Gwynne; Olga"
+      performer: "Stacey Harris"
+      person_id: "100741"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Blake Barton; Carl; Larry Hastings; Ludwig Smiley & Paul Arnold"
+      performer: "Marc Oka"
+      person_id: "72035"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Gwynne; Olga"
+      performer: "Kelly Sullivan"
+      person_id: "63110"
+      covers: null
+      start: null
+      end: null
+    - character: "Sue"
+      performer: "Joanne Baum"
+      person_id: "56112"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandor"
+      performer: "David Brummel"
+      person_id: "21567"
+      covers: null
+      start: null
+      end: null
+    - character: "Inspector Barnes; Larry Hastings; Sandor"
+      performer: "Lawrence Clayton"
+      person_id: "65270"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl"
+      performer: "Sydney James Harcourt"
+      person_id: "102546"
+      covers: null
+      start: null
+      end: null
+    - character: "Ella Peterson; Sue"
+      performer: "Joan Hess"
+      person_id: "55928"
+      covers: null
+      start: null
+      end: null
+    - character: "Blake Barton; Francis"
+      performer: "Shane Kirkpatrick"
+      person_id: "99474"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Kitchell"
+      performer: "Greg Reuter"
+      person_id: "41902"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeff Moss"
+      performer: "Josh Rhodes"
+      person_id: "60323"
+      covers: null
+      start: null
+      end: null
+    - character: "Ella Peterson"
+      performer: "Linda Romoff"
+      person_id: "67816"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -221,6 +425,34 @@ people:
       role: "composer"
       name: "Jule Styne"
       person_id: "60836"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Evans"
+      person_id: "21713"
+    - department: "music"
+      role: "Conductor"
+      name: "David Evans"
+      person_id: "21713"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Joseph Baker"
+      person_id: "59403"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Evans"
+      person_id: "21713"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "David Evans"
+      person_id: "21713"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Mark Hummel"
+      person_id: "74669"
     - department: "direction"
       role: "assistant director"
       name: "Coy Middlebrook"
@@ -239,6 +471,26 @@ people:
       person_id: "105133"
     - department: "direction"
       role: "director of marketing"
+      name: "Tracey Mendelsohn"
+      person_id: "106049"
+    - department: "direction"
+      role: "Director"
+      name: "Tina Landau"
+      person_id: "105133"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Patti D'Beck"
+      person_id: "87343"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Coy Middlebrook"
+      person_id: "19919"
+    - department: "direction"
+      role: "Director of Marketing"
       name: "Tracey Mendelsohn"
       person_id: "106049"
     - department: "design"
@@ -281,6 +533,62 @@ people:
       role: "assistant costume designer"
       name: "Tracy Christensen"
       person_id: "106065"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Associate Lighting Moving Light Designer"
+      name: "Warren Flynn"
+      person_id: "109503"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Wanda Gregory"
+      person_id: "pbp-wandagregory"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Kevin Brainerd"
+      person_id: "63598"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Lara Dubin"
+      person_id: "64611"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
   producers:
     - role: "associate producer"
       name: "Alan S Kopit"
@@ -291,6 +599,33 @@ people:
     - role: "producer"
       name: "James L Simon"
       person_id: "51772"
+    - role: "Producer"
+      name: "Mitchell Maxwell"
+      person_id: "pbp-mitchellmaxwell"
+    - role: "Producer"
+      name: "Mark Balsam"
+      person_id: "pbp-markbalsam"
+    - role: "Producer"
+      name: "Victoria Maxwell"
+      person_id: "pbp-victoriamaxwell"
+    - role: "Producer"
+      name: "Robert Barandes"
+      person_id: "pbp-robertbarandes"
+    - role: "Producer"
+      name: "Mark Goldberg"
+      person_id: "pbp-markgoldberg"
+    - role: "Producer"
+      name: "Anthony R. Russo"
+      person_id: "pbp-anthonyrrusso"
+    - role: "Producer"
+      name: "James L Simon"
+      person_id: "51772"
+    - role: "Associate Producer"
+      name: "Alan S Kopit"
+      person_id: "1922"
+    - role: "Associate Producer"
+      name: "Richard Berger"
+      person_id: "pbp-richardberger"
   crew:
     - role: "production stage manager"
       name: "Erica Schwartz"
@@ -299,6 +634,15 @@ people:
       name: "James Latus"
       person_id: "51788"
     - role: "assistant stage manager"
+      name: "Richard Rauscher"
+      person_id: "93074"
+    - role: "Production Stage Manager"
+      name: "Erica Schwartz"
+      person_id: "31308"
+    - role: "Stage Manager"
+      name: "James Latus"
+      person_id: "51788"
+    - role: "Assistant Stage Manager"
       name: "Richard Rauscher"
       person_id: "93074"
   orchestra:
@@ -341,6 +685,66 @@ people:
     - instrument: "woodwind"
       performer: "Steven Kenyon"
       person_id: "101668"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Joseph Baker"
+      person_id: "59403"
+      chair: null
+    - instrument: "Bass"
+      performer: "Louis Bruno"
+      person_id: "69008"
+      chair: null
+    - instrument: "Cello"
+      performer: "Scott Ballantyne"
+      person_id: "98930"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Peter Gordon"
+      person_id: "89180"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Rich Rosenzweig"
+      person_id: "92445"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Clint Sharman"
+      person_id: "19147"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bruce Staelens"
+      person_id: "13249"
+      chair: null
+    - instrument: "Viola"
+      performer: "Jill Jaffe"
+      person_id: "55387"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Lawrence"
+      person_id: "94397"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maura Giannini"
+      person_id: "pbp-mauragiannini"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Ronald Jannelli"
+      person_id: "95771"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Dan Block"
+      person_id: "pbp-danblock"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Kenneth Dybisz"
+      person_id: "pbp-kennethdybisz"
       chair: null
   replacements: []
 box_office:
@@ -466,11 +870,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -508,7 +909,8 @@ Judy Holliday reprised her Broadway starring role in the 1960 film of the same n
 | Field | Value |
 | --- | --- |
 | Opened | 2001-04-12 |
-| Previewed from | — |
+| Previewed from | 2001-03-13 |
+| Previews | 36 |
 | Closed | 2001-06-10 |
 | Performances | 68 |
 | Intermissions | 1 |
@@ -524,10 +926,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Blake Barton; Ensemble | Darren Ritchie |
+| Bridgette; Dancer; Ensemble; Mrs. Mallet; Mrs. Simms; Telephone Girl | Joan Hess |
 | Carl | Julio Agustin |
+| Carl; Ensemble | Julio Agustin |
 | Dancer | Emily Hsu |
 | Dancer | Greg Reuter |
+| Dancer; Ensemble; Joey; TV Announcer | Shane Kirkpatrick |
+| Dancer; Ensemble; Louie; Man from Corvello Mob | Greg Reuter |
+| Dancer; Ensemble; Olga; Telephone Girl | Caitlin Carter |
+| Dancer; Ensemble; Other Man | Josh Rhodes |
+| Dancer; Ensemble; Paddy | Sydney James Harcourt |
+| Dancer; Ensemble; Telephone Girl | Emily Hsu |
 | Dr. Joe Kitchell, DDS | Martin Moran |
+| Dr. Kitchell | Martin Moran |
 | Ella Peterson | Faith Prince |
 | Ensemble | Caitlin Carter |
 | Ensemble | Darren Ritchie |
@@ -537,8 +949,16 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Joanne Baum |
 | Ensemble/Other Roles | Linda Romoff |
 | Ensemble/Other Roles | Shane Kirkpatrick |
+| Ensemble; Gwynne | Angela Robinson |
+| Ensemble; Larry Hastings; Man from Corvello Mob | David Brummel |
+| Ensemble; Ludwig Smiley; Paul Arnold | Lawrence Clayton |
+| Ensemble; Madame Grimaldi | Joanne Baum |
+| Ensemble; Maid | Linda Romoff |
+| Ensemble; Telephone Girl | Alice Rietveld |
 | Francis | Jeffrey Bean |
+| Inspector Barnes | Bob Ari |
 | Jeff Moss | Marc Kudisch |
+| Jeffrey Moss | Marc Kudisch |
 | Larry Hastings | David Brummel |
 | Ludwig Smiley | Lawrence Clayton |
 | Other Man | Josh Rhodes |
@@ -554,12 +974,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blake Barton; Francis | Shane Kirkpatrick | Understudy/Swing |
+| Carl | Sydney James Harcourt | Understudy/Swing |
+| Dr. Kitchell | Greg Reuter | Understudy/Swing |
+| Ella Peterson | Linda Romoff | Understudy/Swing |
+| Ella Peterson; Sue | Joan Hess | Understudy/Swing |
+| Inspector Barnes; Larry Hastings; Sandor | Lawrence Clayton | Understudy/Swing |
+| Jeff Moss | Josh Rhodes | Understudy/Swing |
+| Sandor | David Brummel | Understudy/Swing |
+| Sue | Joanne Baum | Understudy/Swing |
+| Swing; Blake Barton; Carl; Larry Hastings; Ludwig Smiley & Paul Arnold | James Hadley | Understudy/Swing |
+| Swing; Blake Barton; Carl; Larry Hastings; Ludwig Smiley & Paul Arnold | Marc Oka | Understudy/Swing |
+| Swing; Gwynne; Olga | Stacey Harris | Understudy/Swing |
+| Swing; Gwynne; Olga | Kelly Sullivan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Joseph Baker |
+| Conductor | David Evans |
+| Incidental Music | David Evans, Mark Hummel |
+| Music Orchestrations | Don Sebesky |
+| Musical Director | David Evans |
+| Vocal Arrangements | David Evans |
 | composer | Jule Styne |
 | lyricist | Adolph Green |
 | orchestrator | Don Sebesky |
@@ -568,6 +1012,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Coy Middlebrook |
+| Associate Choreographer | Patti D'Beck |
+| Choreographer | Jeff Calhoun |
+| Director | Tina Landau |
+| Director of Marketing | Tracey Mendelsohn |
 | assistant director | Coy Middlebrook |
 | associate choreographer | Patti D'Beck |
 | choreographer | Jeff Calhoun |
@@ -578,6 +1027,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Kevin Brainerd, Tracy Christensen |
+| Assistant Lighting Designer | Hilary Manners, Karen Spahn, Lara Dubin |
+| Associate Hair Designer | Wanda Gregory |
+| Associate Lighting Designer | Jeanne Koenig |
+| Associate Lighting Moving Light Designer | Warren Flynn |
+| Associate Scenic Designer | Paul Weimer |
+| Costume Design | David C Woolard |
+| Hair Design | David H Lawrence |
+| Lighting Design | Donald Holder |
+| Scenic Design | Riccardo Hernandez |
+| Sound Design | ACME Sound Partners |
 | assistant costume designer | Tracy Christensen |
 | assistant lighting designer | Karen Spahn |
 | associate lighting designer | Jeanne Koenig |
@@ -593,6 +1053,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Company Manager | Joseph Matthew Thompson |
+| Associate Producer | Alan S Kopit, Richard Berger |
+| Casting | Stephanie Klapper |
+| Company Manager | Bruce Kagel |
+| General Manager | Ellen Rusconi, Robert V Straus, Robert V. Straus Productions, Inc. |
+| General Press Representative | Barlow Hartman |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Ash Curtis, Jeremy Shaffer, John Barlow, Michael Hartman |
+| Producer | Anthony R. Russo, James L Simon, Mark Balsam, Mark Goldberg, Mitchell Maxwell, Robert Barandes, Victoria Maxwell |
 | assistant company manager | James Matthew Thompson |
 | associate producer | Alan S Kopit |
 | casting | Stephanie Klapper |
@@ -606,6 +1076,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Rauscher |
+| Production Stage Manager | Erica Schwartz |
+| Stage Manager | James Latus |
 | assistant stage manager | Richard Rauscher |
 | production stage manager | Erica Schwartz |
 | stage manager | James Latus |
@@ -614,6 +1087,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Louis Bruno |
+| Cello | Scott Ballantyne |
+| French Horn | Peter Gordon |
+| Keyboards | Joseph Baker |
+| Percussion | Rich Rosenzweig |
+| Trombone | Clint Sharman |
+| Trumpet | Bruce Staelens, Stu Satalof |
+| Viola | Jill Jaffe |
+| Violin | Maura Giannini, Robert Lawrence |
+| Woodwind | Dan Block, Kenneth Dybisz, Ronald Jannelli, Steven Kenyon |
 | bass | Louis Bruno |
 | cello | Scott Ballantyne |
 | french horn | Peter Gordon |
@@ -629,6 +1112,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Adolph Green, Betty Comden |
+| Dance Arrangements | Mark Hummel |
+| Dance Captain | James Hadley |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Jule Styne |
+| Music Copyist | Larry H. Abel |
+| Musical Coordinator | Seymour Red Press |
+| Original Dance Arrangements for "Just in Time" | John Morris |
+| Photographer | Carol Rosegg |
+| Produced in Association with | Allen M Shore, Fred H. Krones, Momentum Productions, Inc. |
+| Promotions | Leanne Schanzer Promotions |
+| Rehearsal Pianist | Ian Herman |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Larry Morley |
+| Video Design | batwin + robin productions |
 | assistant to mr. woolard | Melissa Schlachtmeyer |
 | dance captain | James Hadley |
 | musical coordinator | "Red" Seymour Press |
@@ -682,12 +1180,8 @@ Carl, a music nerd, thwarts Sandor's operation when he receives an order for "Be
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -13,8 +13,8 @@ dates:
   opening: "2009-04-29"
   closing: "2009-06-28"
 counts:
-  previews: null
-  performances: 0
+  previews: 24
+  performances: 71
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -121,7 +121,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Flogdell; Frank Galloway"
+      performer: "Ross Bickell"
+      person_id: "96384"
+      covers: null
+      start: null
+      end: null
+    - character: "Chuck"
+      performer: "Curt Bouril"
+      person_id: "20102"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Darling"
+      performer: "Cynthia Darlow"
+      person_id: "20195"
+      covers: null
+      start: null
+      end: null
+    - character: "Butch; Steven Gaye"
+      performer: "Jack Koenig"
+      person_id: "50390"
+      covers: null
+      start: null
+      end: null
+    - character: "Genevieve Lang; Linda Brown"
+      performer: "Karen Walsh"
+      person_id: "61852"
+      covers: null
+      start: null
+      end: null
+    - character: "Dickie Reynolds"
+      performer: "John Wernke"
+      person_id: "58815"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,6 +193,42 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Rachel Slaven"
+      person_id: "90877"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Associate Artistic Director"
+      name: "Mandy Greenfield"
+      person_id: "71853"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -201,11 +273,73 @@ people:
       role: "associate sound designer"
       name: "brandon wolcott"
       person_id: "112665"
+    - department: "design"
+      role: "Sound Design"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Jennifer Moeller"
+      person_id: "54570"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "brandon wolcott"
+      person_id: "112665"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Anya Klepikov"
+      person_id: "pbp-anyaklepikov"
   producers:
     - role: "producer (by special arrangement)"
       name: "Daryl Roth"
       person_id: "21367"
     - role: "producer"
+      name: "Debbie Bisno"
+      person_id: "22628"
+    - role: "Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
       name: "Debbie Bisno"
       person_id: "22628"
   crew:
@@ -218,6 +352,21 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "Production Manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "Associate Production Manager"
+      name: "Philip Naudé"
+      person_id: "89805"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
+    - role: "Assistant Production Manager"
+      name: "Kelsey Martinez"
+      person_id: "pbp-kelseymartinez"
   orchestra: []
   replacements: []
 box_office:
@@ -308,10 +457,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -353,8 +500,9 @@ Accent on Youth (TV series), an Australian music variety television series
 | --- | --- |
 | Opened | 2009-04-29 |
 | Previewed from | 2009-04-07 |
+| Previews | 24 |
 | Closed | 2009-06-28 |
-| Performances | unknown |
+| Performances | 71 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -386,7 +534,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Butch; Steven Gaye | Jack Koenig | Understudy/Swing |
+| Chuck | Curt Bouril | Understudy/Swing |
+| Dickie Reynolds | John Wernke | Understudy/Swing |
+| Flogdell; Frank Galloway | Ross Bickell | Understudy/Swing |
+| Genevieve Lang; Linda Brown | Karen Walsh | Understudy/Swing |
+| Miss Darling | Cynthia Darlow | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -396,6 +555,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Lynne Meadow |
+| Assistant Director | Rachel Slaven |
+| Associate Artistic Director | Mandy Greenfield |
+| Director | Daniel Sullivan |
+| Director of Artistic Development | Jerry Patch |
+| Director of Development | Jill Turner Lloyd |
+| Director of Marketing | Debra Waxman Pilla |
+| Fight Director | Thomas Schall |
+| MTC Director of Casting | Nancy Piccione |
 | assistant director | Rachel Slaven |
 | director | Daniel Sullivan |
 | fight director | Thomas Schall |
@@ -409,6 +577,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Anya Klepikov |
+| Assistant Scenic Designer | Yoshinori Tanokura |
+| Associate Costume Designer | Jennifer Moeller |
+| Associate Lighting Designer | Peter Hoerburger |
+| Associate Sound Designer | brandon wolcott |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Brian MacDevitt |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Obadiah Eaves |
 | assistant costume designer | Anya Klepicov |
 | assistant scenic designer | Yoshinori Tanokura |
 | associate costume designer | Jennifer Moeller |
@@ -425,6 +604,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Lindsey Sag |
+| Company Manager | Seth Shepsle |
+| Executive Producer | Barry Grove |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver |
+| Producer | Daryl Roth, Debbie Bisno, Manhattan+Theatre+Club, Ostar Productions, Rebecca Gold |
 | advertising | Inc. Spotco |
 | company manager | Seth Shepsle |
 | mtc general manager | Florie Seery |
@@ -436,6 +623,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Manager | Kelsey Martinez |
+| Associate Production Manager | Philip Naudé |
+| Production Manager | Kurt Gardner |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Denise Yaney |
 | production manager | Kurt Gardner |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
@@ -448,6 +640,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | Obadiah Eaves |
+| Playwright | Samson Raphaelson |
+| Production Photographer | Joan Marcus |
 | playwright | Samson Raphaelson |
 | production photographer | Joan Marcus |
 
@@ -482,14 +677,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

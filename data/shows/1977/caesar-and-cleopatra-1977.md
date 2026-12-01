@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-02-07"
   opening: "1977-02-24"
   closing: "1977-03-05"
 counts:
-  previews: null
+  previews: 20
   performances: 12
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1977-02-24"
       end: "1977-03-05"
@@ -247,7 +247,95 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Achillas"
+      performer: "Michael Dantuono"
+      person_id: "78582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charmain"
+      performer: "Linda Giannini"
+      person_id: "pbp-lindagiannini"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest; Slave"
+      performer: "Cain Richards"
+      person_id: "13964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician; Nubian Slave"
+      performer: "Charles Turner"
+      person_id: "17067"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Apollodorus; Lucius Septimus"
+      performer: "Eric Booth"
+      person_id: "31118"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleopatra"
+      performer: "Linda Giannini"
+      person_id: "pbp-lindagiannini"
+      covers: null
+      start: null
+      end: null
+    - character: "Achillas; Rufio"
+      performer: "Edwin Owens"
+      person_id: "28559"
+      covers: null
+      start: null
+      end: null
+    - character: "Nubian Slave"
+      performer: "Cain Richards"
+      person_id: "13964"
+      covers: null
+      start: null
+      end: null
+    - character: "Pothinus; Theodotus"
+      performer: "Paul Rosson"
+      person_id: "87953"
+      covers: null
+      start: null
+      end: null
+    - character: "Charmian; Ftatateeta; Iris"
+      performer: "Pawnee Sills"
+      person_id: "88337"
+      covers: null
+      start: null
+      end: null
+    - character: "Britannus"
+      performer: "Ian Stuart"
+      person_id: "47959"
+      covers: null
+      start: null
+      end: null
+    - character: "Roman Sentinel"
+      performer: "Charles Turner"
+      person_id: "17067"
+      covers: null
+      start: null
+      end: null
+    - character: "Julius Caesar"
+      performer: "James Valentine"
+      person_id: "52240"
+      covers: null
+      start: null
+      end: null
+    - character: "Ptolemy"
+      performer: "Christopher Weddle"
+      person_id: "18172"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -255,10 +343,22 @@ people:
       role: "composer (incidental music)"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Conrad Susa"
+      person_id: "19513"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
       person_id: "30110"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Adolph Sambogna"
+      person_id: "1135"
     - department: "design"
       role: "make-up designer"
       name: "Esther Teller"
@@ -279,6 +379,26 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Esther Teller"
+      person_id: "31897"
   producers:
     - role: "producer"
       name: "Gladys Rackmil"
@@ -286,6 +406,15 @@ people:
     - role: "producer (in association with)"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Gladys Nederlander"
+      person_id: "40848"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "stage manager"
       name: "Ian Stuart"
@@ -296,6 +425,21 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Michael Schaefer"
+      person_id: "pbp-michaelschaefer"
+    - role: "Stage Manager"
+      name: "Ian Stuart"
+      person_id: "47959"
+    - role: "Assistant Stage Manager"
+      name: "Joseph Scalzo"
+      person_id: "59997"
+    - role: "Assistant Stage Manager"
+      name: "Richard Delahanty"
+      person_id: "pbp-richarddelahanty"
   orchestra: []
   replacements: []
 box_office:
@@ -327,11 +471,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -354,7 +495,7 @@ sources:
 
 # Caesar and Cleopatra
 
-*Revival play · opened 24 February 1977 at the Palace Theatre (Broadway), New York*
+*Revival play · opened 24 February 1977 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -366,12 +507,13 @@ The play was first performed in a single staged reading at Newcastle upon Tyne i
 | Field | Value |
 | --- | --- |
 | Opened | 1977-02-24 |
-| Previewed from | — |
+| Previewed from | 1977-02-07 |
+| Previews | 20 |
 | Closed | 1977-03-05 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -382,9 +524,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Achillas | Michael Dantuono |
 | Achillas | Mike Dantuono |
 | Apollodorus | Thom Christopher |
 | Britannus | James Valentine |
+| Charmain | Linda Giannini |
 | Charmian | Linda Martin |
 | Cleopatra | Elizabeth Ashley |
 | Court Lady | Pawnee Sills |
@@ -393,10 +537,12 @@ No pre-Broadway engagement recorded.
 | Julius Caesar | Rex Harrison |
 | Lucius Septimus | John Bergstrom |
 | Major Domo | Paul Rosson |
+| Musician; Nubian Slave | Charles Turner |
 | Nubian Slave | Charles Turner |
 | Pothinus | Patrick Hines |
 | Priest | Cain Richards |
 | Priest | Ian Stuart |
+| Priest; Slave | Cain Richards |
 | Ptolemy | Christopher Weddle |
 | Ptolemy | Roger Campo |
 | Roman Sentinel | Edwin Owens |
@@ -418,24 +564,47 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Achillas; Rufio | Edwin Owens | Understudy/Swing |
+| Apollodorus; Lucius Septimus | Eric Booth | Understudy/Swing |
+| Britannus | Ian Stuart | Understudy/Swing |
+| Charmian; Ftatateeta; Iris | Pawnee Sills | Understudy/Swing |
+| Cleopatra | Linda Giannini | Understudy/Swing |
+| Julius Caesar | James Valentine | Understudy/Swing |
+| Nubian Slave | Cain Richards | Understudy/Swing |
+| Pothinus; Theodotus | Paul Rosson | Understudy/Swing |
+| Ptolemy | Christopher Weddle | Understudy/Swing |
+| Roman Sentinel | Charles Turner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Conrad Susa |
 | composer (incidental music) | Conrad Susa |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Ellis Rabb |
+| Movement Director | Adolph Sambogna |
 | director | Ellis Rabb |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Thomas R Skelton |
+| Make-Up Design | Esther Teller |
+| Scenic Design | Ming Cho Lee |
 | costume designer | Jane Greenwood |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Thomas Skelton |
@@ -446,6 +615,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
+| Casting | Marjorie Martin |
+| Company Manager | James Mennen |
+| General Manager | Leonard A Mulhern, Maurice Schaded |
+| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
+| Producer | Elliot Martin, Gladys Nederlander, The John F. Kennedy Center for the Performing Arts |
 | advertising | Hy Jacobs |
 | casting | Marjorie Martin |
 | company manager | James Mennen |
@@ -458,6 +633,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joseph Scalzo, Richard Delahanty |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Ian Stuart, Michael Schaefer |
 | assistant stage manager | Joseph Scalzo |
 | production stage manager | William Dodds |
 | stage manager | Ian Stuart |
@@ -470,6 +648,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | James M Nederlander |
+| Speech Consultant | Edith Skinner |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 | speech consultant | Edith Skinner |
 | theatre owner / operator | The Messrs Nederlander |
@@ -501,15 +682,13 @@ Amid great pomp and ceremony, Caesar prepares to leave for Rome. His forces have
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

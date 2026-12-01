@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-04"
-  closing: null
+  closing: "1927-11-21"
 counts:
   previews: null
   performances: 19
@@ -22,7 +22,7 @@ venues:
     - name: "Daly's 63rd Street Theatre"
       city: "New York"
       start: "1927-11-04"
-      end: null
+      end: "1927-11-21"
       note: null
   pre_broadway:
     flagged: false
@@ -240,6 +240,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "George Smith; Henry Arthur"
+      performer: "Harold Leonard"
+      person_id: "43348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Lee"
+      performer: "Master Thomas Morris"
+      person_id: "pbp-masterthomasmorris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Miles"
+      performer: "David Newell"
+      person_id: "22100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Adams; Ray Dempster"
+      performer: "Harry W Williams"
+      person_id: "44487"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,8 +276,15 @@ people:
       role: "director (staging)"
       name: "Edward Elsner"
       person_id: "27846"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Elsner"
+      person_id: "27846"
   producers:
     - role: "producer"
+      name: "Anton Scibilia"
+      person_id: "6331"
+    - role: "Producer"
       name: "Anton Scibilia"
       person_id: "6331"
   crew: []
@@ -288,7 +323,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -318,12 +352,13 @@ sources:
 | --- | --- |
 | Opened | 1927-11-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-11-21 |
 | Performances | 19 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Daly's 63rd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -337,13 +372,17 @@ No pre-Broadway engagement recorded.
 | Annie Lawrence | Billy LeSuer |
 | Aunt Elizabeth | Emily Francis |
 | Bert Astor | Arthur Borani |
+| Bob Miles | David Newell |
 | Bob Miles | "ii" David Newell |
 | Chauffeur | Pete Stegreto |
+| Dick Adams; Ray Dempster | Harry W Williams |
 | Evelyn ("Babe") Carson | Mae West |
 | George Smith | Harold Leonard |
+| George Smith; Henry Arthur | Harold Leonard |
 | Gladys Blake | Louise Kirtland |
 | Gloria Carson | Ruth Hunter |
 | Henry Lee | Thomas Morris |
+| Henry Lee | Master Thomas Morris |
 | Jack Stratford | Raymond Jarno |
 | Jazzbo Williams | Mike Jackson |
 | Jeannette | Georgia Clarke |
@@ -370,6 +409,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -378,6 +421,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Elsner |
 | director (staging) | Edward Elsner |
 
 ## Design
@@ -388,6 +432,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Anton Scibilia |
 | producer | Anton Scibilia |
 
 ## Stage Crew
@@ -402,6 +447,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Anton Scibilia |
 | playwright | Anton Scibilia |
 
 ## Box Office
@@ -422,7 +468,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

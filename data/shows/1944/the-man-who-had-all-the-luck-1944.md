@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Harry Bucks"
+      performer: "James Macdonald"
+      person_id: "51852"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,12 +122,23 @@ people:
       role: "director (staging)"
       name: "Joseph Fields"
       person_id: "59590"
+    - department: "direction"
+      role: "Staging"
+      name: "Joseph A Fields"
+      person_id: "59363"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Herbert H Harris"
+      person_id: "46618"
+    - role: "Producer"
       name: "Herbert H Harris"
       person_id: "46618"
   crew: []
@@ -197,6 +215,7 @@ The Man Who Had All the Luck failed on Broadway, lasting only four performances.
 | --- | --- |
 | Opened | 1944-11-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-11-25 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -219,6 +238,7 @@ No pre-Broadway engagement recorded.
 | David Beeves | Karl Swenson |
 | Gustav Eberson | Herbert Berghof |
 | Harry Bucks | "ii" James Macdonald |
+| Harry Bucks | James Macdonald |
 | Hester Falk | Eugenia Rawls |
 | J.B. Feller | Forrest Orr |
 | Patterson Beeves | Jack Sheehan |
@@ -230,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,18 +262,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Joseph A Fields |
 | director (staging) | Joseph Fields |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Producer | Herbert H Harris |
 | advertising | Fred Golden |
 | producer | Herbert H Harris |
 
@@ -263,7 +291,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Arthur Miller |
 
 ## Box Office
 

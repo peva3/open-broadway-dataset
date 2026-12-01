@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-03-27"
   opening: "1982-04-08"
   closing: "1982-04-11"
 counts:
-  previews: null
+  previews: 14
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Joe"
+      performer: "Ellis E Williams"
+      person_id: "30097"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Liz"
+      performer: "Catherine Byers"
+      person_id: "15323"
+      covers: null
+      start: null
+      end: null
+    - character: "Naomi"
+      performer: "Ilvi Dulack"
+      person_id: "48166"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe; Sam; Trooper"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      covers: null
+      start: null
+      end: null
+    - character: "Allan; Balthazar"
+      performer: "John Seitz"
+      person_id: "58530"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "Director"
       name: "John Tillinger"
       person_id: "58682"
     - department: "design"
@@ -134,8 +169,23 @@ people:
       role: "lighting designer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer"
+      name: "FDM Productions"
+      person_id: "33352"
+    - role: "Producer"
       name: "FDM Productions"
       person_id: "33352"
   crew:
@@ -143,6 +193,12 @@ people:
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "assistant stage manager"
+      name: "Robin Kevrick"
+      person_id: "95146"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Assistant Stage Manager"
       name: "Robin Kevrick"
       person_id: "95146"
   orchestra: []
@@ -176,12 +232,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -207,7 +260,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-04-08 |
-| Previewed from | — |
+| Previewed from | 1982-03-27 |
+| Previews | 14 |
 | Closed | 1982-04-11 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -226,6 +280,7 @@ No pre-Broadway engagement recorded.
 | Allan | John McMartin |
 | Balthazar | John Seitz |
 | Balthazar | Anthony Zerbe |
+| Joe | Ellis E Williams |
 | Joe | Ellis Williams |
 | Liz | Catherine Byers |
 | Liz | Joanna Merlin |
@@ -240,7 +295,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Allan; Balthazar | John Seitz | Understudy/Swing |
+| Joe; Sam; Trooper | Munson Hicks | Understudy/Swing |
+| Liz | Catherine Byers | Understudy/Swing |
+| Naomi | Ilvi Dulack | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -250,12 +314,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Tillinger |
 | director | John Tillinger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Marjorie Kellogg |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Richard Nelson |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -264,6 +332,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| General Manager | Dorothy Olim |
+| General Press Representative | Hunt / Pucci Associates |
+| Producer | FDM Productions |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -274,6 +347,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robin Kevrick |
+| Production Stage Manager | Franklin Keysar |
 | assistant stage manager | Robin Kevrick |
 | production stage manager | Franklin Keysar |
 
@@ -285,6 +360,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Graphic Artist | Gilbert Lesser |
+| Photographer | Gerry Goodstein |
+| World Premiere Presented October 21, 1980 at | The Long Wharf Theatre |
+| Writer | Tom Dulack |
 | playwright | Tom Dulack |
 | production photographer | Gerry Goodstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -307,8 +386,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -316,7 +393,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

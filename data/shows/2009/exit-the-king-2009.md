@@ -13,8 +13,8 @@ dates:
   opening: "2009-03-26"
   closing: "2009-06-14"
 counts:
-  previews: null
-  performances: 0
+  previews: 21
+  performances: 93
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -93,7 +93,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Doctor"
+      performer: "William Sadler"
+      person_id: "111442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Guard"
+      performer: "Brian Hutchison"
+      person_id: "12876"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "King Berenger; The Doctor"
+      performer: "Michael Hammond"
+      person_id: "78746"
+      covers: null
+      start: null
+      end: null
+    - character: "King Berenger; The Guard"
+      performer: "David Manis"
+      person_id: "22029"
+      covers: null
+      start: null
+      end: null
+    - character: "Juliette; Queen Marguerite; Queen Marie"
+      performer: "Erika Rolfsrud"
+      person_id: "31361"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,8 +133,16 @@ people:
       role: "composer (incidental music)"
       name: "John Rodgers"
       person_id: "58450"
+    - department: "music"
+      role: "Composer"
+      name: "John Rodgers"
+      person_id: "58450"
     - department: "direction"
       role: "director"
+      name: "Neil Armfield"
+      person_id: "84097"
+    - department: "direction"
+      role: "Director"
       name: "Neil Armfield"
       person_id: "84097"
     - department: "design"
@@ -129,6 +169,42 @@ people:
       role: "sound designer"
       name: "Russell Goldsmith"
       person_id: "96949"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Dale Ferguson"
+      person_id: "20516"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dale Ferguson"
+      person_id: "20516"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Damien Cooper"
+      person_id: "20583"
+    - department: "design"
+      role: "Sound Design"
+      name: "Russell Goldsmith"
+      person_id: "96949"
+    - department: "design"
+      role: "Wig Design Consultant"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Barry Doss"
+      person_id: "8525"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
   producers:
     - role: "producer"
       name: "Carole Winter"
@@ -136,6 +212,51 @@ people:
     - role: "producer/commissioner (original)"
       name: "Malthouse Melbourne"
       person_id: "71813"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "Howard Panter"
+      person_id: "47502"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "John Frost"
+      person_id: "pbp-johnfrost"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Producer"
+      name: "Norton Herrick"
+      person_id: "85547"
+    - role: "Producer"
+      name: "Michael Edwards"
+      person_id: "78626"
+    - role: "Producer"
+      name: "Carole Winter"
+      person_id: "14882"
+    - role: "Producer"
+      name: "Daniel Sparrow"
+      person_id: "pbp-danielsparrow"
+    - role: "Producer"
+      name: "Mike Walsh"
+      person_id: "pbp-mikewalsh"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Ronnie Planalp"
+      person_id: "pbp-ronnieplanalp"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -146,10 +267,27 @@ people:
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Evan Ensign"
+      person_id: "32703"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
   orchestra:
     - instrument: "trumpeter"
       performer: "Scott Harrell"
       person_id: "98988"
+      chair: null
+    - instrument: "Trumpeter"
+      performer: "Scott Harrell"
+      person_id: "98988"
+      chair: null
+    - instrument: "Trumpeter"
+      performer: "Shane Endsley"
+      person_id: "pbp-shaneendsley"
       chair: null
   replacements: []
 box_office:
@@ -316,10 +454,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -349,8 +485,9 @@ sources:
 | --- | --- |
 | Opened | 2009-03-26 |
 | Previewed from | 2009-03-07 |
+| Previews | 21 |
 | Closed | 2009-06-14 |
-| Performances | unknown |
+| Performances | 93 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
@@ -373,29 +510,50 @@ No pre-Broadway engagement recorded.
 | Queen Marguerite | Susan Sarandon |
 | Queen Marie | Erika Rolfsrud |
 | Queen Marie | Lauren Ambrose |
+| The Doctor | William Sadler |
+| The Guard | Brian Hutchison |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Juliette; Queen Marguerite; Queen Marie | Erika Rolfsrud | Understudy/Swing |
+| King Berenger; The Doctor | Michael Hammond | Understudy/Swing |
+| King Berenger; The Guard | David Manis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | John Rodgers |
 | composer (incidental music) | John Rodgers |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Neil Armfield |
 | director | Neil Armfield |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Barry Doss |
+| Associate Lighting Design | Daniel L. Walker |
+| Associate Scenic Design | Ted LeFevre |
+| Associate Sound Design | Joanna Lynne Staub |
+| Costume Design | Dale Ferguson |
+| Lighting Design | Damien Cooper |
+| Scenic Design | Dale Ferguson |
+| Sound Design | Russell Goldsmith |
+| Wig Design Consultant | Paul Huntley |
 | associate costume designer | Barry Doss |
 | associate scenic designer | Edmund A. Lefevre Jr. |
 | associate sound designer | Joanna Lynne Staub |
@@ -407,6 +565,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Ronnie Planalp |
+| Casting | Daniel Swee |
+| Company Manager | Adam J Miller |
+| General Manager | Dana Sherman, Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Christine Olver, Susanne Tighe |
+| Producer | Carole Winter, Daniel Sparrow, Howard Panter, John Frost, Jon B Platt, Michael Edwards, Mike Walsh, Norton Herrick, Robert Fox, Scott Rudin, Stuart Thompson, The Shubert Organization, TulchinBartner Productions, Weinstein Live Entertainment |
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
 | company manager | Adam Miller |
@@ -419,6 +585,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Evan Ensign |
+| Stage Manager | Jim Woolley |
 | production manager | Aurora Productions |
 | production stage manager | Evan Ensign |
 | stage manager | Jim Woolley |
@@ -427,12 +596,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Trumpeter | Scott Harrell, Shane Endsley |
 | trumpeter | Scott Harrell |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Adaptor | Geoffrey Rush, Neil Armfield |
+| Originating Theatre | Company B, Malthouse Melbourne |
+| Playwright | Eugene Ionesco |
+| Production Photographer | Joan Marcus |
 | adaptation | Geoffrey Rush |
 | playwright | Eugene Ionesco |
 | production photographer | Joan Marcus |
@@ -477,12 +651,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

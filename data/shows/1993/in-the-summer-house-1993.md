@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-07-08"
   opening: "1993-08-01"
   closing: "1993-08-22"
 counts:
-  previews: null
+  previews: 28
   performances: 25
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1993-08-01"
       end: "1993-08-22"
@@ -156,7 +156,57 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Alta Gracia"
+      performer: "Carmen De La Paz"
+      person_id: "pbp-carmendelapaz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur; Photographer"
+      performer: "James Puig"
+      person_id: "52040"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Alta Gracia; Esperanza; Inez; Molly; Quintina"
+      performer: "Lisa Benavides"
+      person_id: "67958"
+      covers: null
+      start: null
+      end: null
+    - character: "Arturo; Frederica"
+      performer: "Carmen De La Paz"
+      person_id: "pbp-carmendelapaz"
+      covers: null
+      start: null
+      end: null
+    - character: "Vivian Constable"
+      performer: "Katie Finneran"
+      person_id: "62755"
+      covers: null
+      start: null
+      end: null
+    - character: "Chauffeur; Figure Bearer; Lionel; Photographer"
+      performer: "John Freeman"
+      person_id: "57491"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Solares"
+      performer: "James Puig"
+      person_id: "52040"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Lopez"
+      performer: "Carmen Rosario"
+      person_id: "14641"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -166,6 +216,10 @@ people:
       person_id: "87470"
     - department: "music"
       role: "composer (incidental music)"
+      name: "Philip Glass"
+      person_id: "89724"
+    - department: "music"
+      role: "Incidental Music"
       name: "Philip Glass"
       person_id: "89724"
     - department: "direction"
@@ -184,6 +238,26 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "JoAnne Akalaitis"
+      person_id: "55800"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -208,7 +282,33 @@ people:
       role: "sound designer"
       name: "John Gromada"
       person_id: "57599"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Tsypin"
+      person_id: "39505"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair Design"
+      name: "Angela Gari"
+      person_id: "4952"
+  producers:
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -220,6 +320,18 @@ people:
       name: "Mireya Hepner"
       person_id: "80367"
     - role: "assistant stage manager"
+      name: "Robert Castro"
+      person_id: "93865"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Mireya Hepner"
+      person_id: "80367"
+    - role: "Stage Manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
+    - role: "Assistant Stage Manager"
       name: "Robert Castro"
       person_id: "93865"
   orchestra: []
@@ -288,11 +400,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -313,19 +422,20 @@ sources:
 
 # In the Summer House
 
-*Revival play · opened 01 August 1993 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 01 August 1993 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1993-08-01 |
-| Previewed from | — |
+| Previewed from | 1993-07-08 |
+| Previews | 28 |
 | Closed | 1993-08-22 |
 | Performances | 25 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -338,8 +448,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alta Gracia | Lisa Benavides |
 | Alta Gracia | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Alta Gracia | Carmen De La Paz |
 | Arturo | Arturo Vera |
 | Chauffeur | James Puig |
+| Chauffeur; Photographer | James Puig |
 | Esperanza | Mary Magdalena Hernandez |
 | Figure Bearer | Robert Castro |
 | Frederica | Karina Arroyave |
@@ -359,12 +471,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alta Gracia; Esperanza; Inez; Molly; Quintina | Lisa Benavides | Understudy/Swing |
+| Arturo; Frederica | Carmen De La Paz | Understudy/Swing |
+| Chauffeur; Figure Bearer; Lionel; Photographer | John Freeman | Understudy/Swing |
+| Mr. Solares | James Puig | Understudy/Swing |
+| Mrs. Lopez | Carmen Rosario | Understudy/Swing |
+| Vivian Constable | Katie Finneran | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Philip Glass |
 | composer | Paul Bowles |
 | composer (incidental music) | Philip Glass |
 
@@ -372,6 +496,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | JoAnne Akalaitis |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | director | JoAnne Akalaitis |
 | lct casting director | Daniel Swee |
 | lct director of development | Hattie K Jutagir |
@@ -381,6 +510,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Hould Ward |
+| Hair Design | Angela Gari |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | George Tsypin |
+| Sound Design | John Gromada |
 | costume designer | Ann Hould Ward |
 | hair designer | Angela Gari |
 | lighting designer | Jennifer Tipton |
@@ -392,6 +526,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Edward J Nelson |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Edward J Nelson |
 | lct general manager | Steven C Callahan |
@@ -401,6 +541,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Castro |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Mireya Hepner |
+| Stage Manager | Mark Dobrow |
 | assistant stage manager | Robert Castro |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Mireya Hepner |
@@ -414,6 +558,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Dramaturg | Anne Cattaneo |
+| Writer | Jane Bowles |
 | lct dramaturg | Anne Cattaneo |
 | playwright | Jane Bowles |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -449,15 +595,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

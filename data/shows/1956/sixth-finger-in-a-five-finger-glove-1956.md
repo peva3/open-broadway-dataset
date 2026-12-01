@@ -147,18 +147,42 @@ people:
       role: "director"
       name: "John Holden"
       person_id: "57738"
+    - department: "direction"
+      role: "Director"
+      name: "John Holden"
+      person_id: "57738"
     - department: "design"
       role: "scenic designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
     - role: "producer"
       name: "Thelma Finger"
       person_id: "104025"
+    - role: "Producer"
+      name: "Gertrude Caplin"
+      person_id: "pbp-gertrudecaplin"
+    - role: "Producer"
+      name: "Thelma Finger"
+      person_id: "104025"
   crew:
     - role: "stage manager"
       name: "Richard Platt"
       person_id: "93045"
+    - role: "Stage Manager"
+      name: "Richard Platt"
+      person_id: "93045"
+    - role: "Stage Manager"
+      name: "James Hagerman"
+      person_id: "51609"
   orchestra: []
   replacements: []
 box_office:
@@ -222,6 +246,7 @@ sources:
 | --- | --- |
 | Opened | 1956-10-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-10-09 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -259,6 +284,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -269,18 +298,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Holden |
 | director | John Holden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Roy Jones |
+| Press Representative | Lewis Harmon, Milton Kramer, Samuel J Friedman |
+| Producer | Gertrude Caplin, Thelma Finger |
 | press representative | Lewis Harmon |
 | producer | Thelma Finger |
 
@@ -288,6 +323,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James Hagerman, Richard Platt |
 | stage manager | Richard Platt |
 
 ## Orchestra
@@ -298,6 +334,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | Charles Strouse |
+| Women's Clothes | Paul Parnes, Susan Thomas |
+| Writer | Scott Michel |
 | playwright | Scott Michel |
 
 ## Box Office

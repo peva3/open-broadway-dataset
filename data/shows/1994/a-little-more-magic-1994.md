@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-03-15"
   opening: "1994-03-17"
   closing: "1994-04-10"
 counts:
-  previews: null
+  previews: 3
   performances: 19
   intermissions: 0
 runtime_minutes: null
@@ -191,7 +191,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Diane Lynn Dupuy, C.M."
+      person_id: "pbp-dianelynndupuycm"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Sue Ellis"
+      person_id: "101920"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Helen Lee"
+      person_id: "45360"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Jim Stoneburgh"
+      person_id: "55569"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Ginny Young"
+      person_id: "40638"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -199,6 +230,10 @@ people:
       role: "director"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "direction"
+      role: "Director"
+      name: "Diane Lynn Dupuy, C.M."
+      person_id: "pbp-dianelynndupuycm"
     - department: "design"
       role: "associate lighting designer"
       name: "John McKernon"
@@ -211,12 +246,30 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John McKernon"
+      person_id: "58124"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Famous People Players"
+      person_id: "pbp-famouspeopleplayers"
   crew:
     - role: "stage manager"
+      name: "Phil Chart"
+      person_id: "89555"
+    - role: "Stage Manager"
       name: "Phil Chart"
       person_id: "89555"
   orchestra: []
@@ -265,11 +318,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -297,7 +347,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1994-03-17 |
-| Previewed from | — |
+| Previewed from | 1994-03-15 |
+| Previews | 3 |
 | Closed | 1994-04-10 |
 | Performances | 19 |
 | Intermissions | 0 |
@@ -336,12 +387,22 @@ No pre-Broadway engagement recorded.
 | Performer | Benny D'Onofrio |
 | Performer | Ronnie Brown |
 | Performer | Sandra Ciccone |
+| Performer | Diane Lynn Dupuy, C.M. |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Sue Ellis | Understudy/Swing |
+| Understudy | Ginny Young | Understudy/Swing |
+| Understudy | Helen Lee | Understudy/Swing |
+| Understudy | Jim Stoneburgh | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -351,12 +412,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Diane Lynn Dupuy, C.M. |
 | director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | John McKernon |
+| Lighting Design | Ken Billington |
+| Sound Design | Tony Meola |
 | associate lighting designer | John McKernon |
 | lighting designer | Ken Billington |
 | sound designer | Tony Meola |
@@ -365,6 +430,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Peter Bogyo |
+| General Manager | Gindi Theatrical Management |
+| General Press Representative | Shirley+Herz+Associates |
+| Producer | Famous People Players |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Peter Bogyo |
 | general manager | Gindi Theatrical Management |
@@ -375,6 +445,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Phil Chart |
 | stage manager | Phil Chart |
 
 ## Orchestra
@@ -385,6 +456,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Diane Lynn Dupuy, C.M. |
+| Guest Celebrity-narrated Performances Written | Ralph Meyers |
+| Production Supervisor | Ellis Island Entertainment |
+| Visual Art Effects | Mary C. Thornton |
 | playwright | Ralph Meyers |
 | production supervisor | Ellis Island Entertainment |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -420,15 +495,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

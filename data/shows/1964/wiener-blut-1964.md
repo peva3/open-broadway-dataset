@@ -303,7 +303,106 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Singing Ensemble; The English Ambassador; Watchman"
+      performer: "Wolfgang Hackenberg"
+      person_id: "112080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Soloist; Policeman"
+      performer: "Andreij Halasz"
+      person_id: "4631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grenadier; Singing Ensemble; The French Ambassador"
+      performer: "Erich Herg"
+      person_id: "31320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lori; Singing Ensemble"
+      performer: "Silvia Holzmayer"
+      person_id: "100245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coachman; Proprietor of Hietzing Casino; Singing Ensemble; The Russian Ambassador"
+      performer: "Werner Karman"
+      person_id: "109727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy Waiter; Ensemble"
+      performer: "Eveline Kohlhammer"
+      person_id: "32794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; The Prussian Ambassador"
+      performer: "Gerhard Kurz"
+      person_id: "40056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna; Lisi; Singing Ensemble"
+      performer: "Friedericke Mann"
+      person_id: "37175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; The Italian Ambassador"
+      performer: "Martino Stamos"
+      person_id: "75404"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Josef"
+      performer: "Wolfgang Hackenberg"
+      person_id: "112080"
+      covers: null
+      start: null
+      end: null
+    - character: "Franziska Cagliari"
+      performer: "Silvia Holzmayer"
+      person_id: "100245"
+      covers: null
+      start: null
+      end: null
+    - character: "Kagler"
+      performer: "Werner Karman"
+      person_id: "109727"
+      covers: null
+      start: null
+      end: null
+    - character: "Countess Zedlau"
+      performer: "Elfriede Knapp"
+      person_id: "29293"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Balduin Zedlau"
+      performer: "Gerhard Kurz"
+      person_id: "40056"
+      covers: null
+      start: null
+      end: null
+    - character: "Pepi Pleininger"
+      performer: "Friedericke Mann"
+      person_id: "37175"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -323,20 +422,55 @@ people:
       role: "musical director"
       name: "Oswald Unterhauser"
       person_id: "86303"
+    - department: "music"
+      role: "Musical Director"
+      name: "Oswald Unterhauser"
+      person_id: "86303"
     - department: "direction"
       role: "choreographer"
+      name: "Fred Meister"
+      person_id: "36553"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Neissner"
+      person_id: "pbp-tonyneissner"
+    - department: "direction"
+      role: "Choreographer"
       name: "Fred Meister"
       person_id: "36553"
     - department: "design"
       role: "costume designer"
       name: "Hill Rheis Gromes"
       person_id: "47060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ferry Windberger"
+      person_id: "33735"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hill Rheis Gromes"
+      person_id: "47060"
   producers:
     - role: "producer"
       name: "Harald A Hoeller"
       person_id: "43150"
+    - role: "Producer"
+      name: "Harald A Hoeller"
+      person_id: "43150"
+    - role: "Producer"
+      name: "Felix G Gerstman"
+      person_id: "33614"
+    - role: "Producer"
+      name: "James A. Doolittle"
+      person_id: "pbp-jamesadoolittle"
+    - role: "Producer"
+      name: "Greek Theatre Association"
+      person_id: "pbp-greektheatreassociation"
   crew:
     - role: "production stage manager"
+      name: "Pat Chandler"
+      person_id: "86773"
+    - role: "Production Stage Manager"
       name: "Pat Chandler"
       person_id: "86773"
   orchestra: []
@@ -370,12 +504,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -402,6 +534,7 @@ sources:
 | --- | --- |
 | Opened | 1964-09-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-10-03 |
 | Performances | 27 |
 | Intermissions | 1 |
@@ -418,7 +551,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anna | Friedericke Menu |
+| Anna; Lisi; Singing Ensemble | Friedericke Mann |
 | Boy Waiter | Eveline Kohlhammer |
+| Boy Waiter; Ensemble | Eveline Kohlhammer |
+| Coachman; Proprietor of Hietzing Casino; Singing Ensemble; The Russian Ambassador | Werner Karman |
 | Count Balduin Zedlau | Erwin von Gross |
 | Count Bitowski | Emmerich Godin |
 | Countess Bitowski | Else Petry |
@@ -428,6 +564,7 @@ No pre-Broadway engagement recorded.
 | Dancing Soloist | Iwa Slatewa |
 | Dancing Soloist | Kurt Schenker |
 | Dancing Soloist | Kurt Scheoker |
+| Dancing Soloist; Policeman | Andreij Halasz |
 | Ensemble | Edda Kreen |
 | Ensemble | Hulda Fuchs |
 | Ensemble | Ingrid Nedbal |
@@ -437,9 +574,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nora Zechner |
 | Franziska Cagliari | Clementine Mayer |
 | French Ambassador | Erich Herg |
+| Grenadier; Singing Ensemble; The French Ambassador | Erich Herg |
 | Josef | Helmut Wallner |
 | Kagler | Hugo Lindinger |
 | Lori | Silvia Holzmayer |
+| Lori; Singing Ensemble | Silvia Holzmayer |
 | Mistress of Ceremonies | Gita Rena |
 | Pepi Pleininger | Dagmar Koller |
 | Prince Ypsheim-Gindelbach | Wilhelm Popp |
@@ -453,6 +592,9 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Achilles Talos |
 | Singing Ensemble | Maria Holoubeck |
 | Singing Ensemble | Martino Stamos |
+| Singing Ensemble; The English Ambassador; Watchman | Wolfgang Hackenberg |
+| Singing Ensemble; The Italian Ambassador | Martino Stamos |
+| Singing Ensemble; The Prussian Ambassador | Gerhard Kurz |
 | The Prussian Ambassador | Gerhard Kurz |
 | The Russian Ambassador | Werner Karman |
 | Watchman | Wolfgang Heckenberg |
@@ -461,12 +603,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Count Balduin Zedlau | Gerhard Kurz | Understudy/Swing |
+| Countess Zedlau | Elfriede Knapp | Understudy/Swing |
+| Franziska Cagliari | Silvia Holzmayer | Understudy/Swing |
+| Josef | Wolfgang Hackenberg | Understudy/Swing |
+| Kagler | Werner Karman | Understudy/Swing |
+| Pepi Pleininger | Friedericke Mann | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Oswald Unterhauser |
 | composer | "ii" Johann Strauss |
 | lyricist | Glen MacDonough |
 | music arranger | Hans Hagen |
@@ -476,18 +630,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Fred Meister |
+| Director | Tony Neissner |
 | choreographer | Fred Meister |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hill Rheis Gromes |
+| Scenic Design | Ferry Windberger |
 | costume designer | Hill Rheis Gromes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Jeannie Gibson Merrick, Maurice Turet, Max Eisen, Robert E Feinberg |
+| Producer | Felix G Gerstman, Greek Theatre Association, Harald A Hoeller, James A. Doolittle |
 | press representative | Maurice Turet |
 | producer | Harald A Hoeller |
 
@@ -495,6 +655,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Pat Chandler |
 | production stage manager | Pat Chandler |
 
 ## Orchestra
@@ -505,6 +666,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Tony Neissner |
+| Lyrics | Leo Stein, Victor Leon |
+| Music | Johann Strauss Jr. |
+| Music Arrangements | Hans Hagen |
+| Writer | Leo Stein, Victor Leon |
 | book (adaptation) | Tony Niessner |
 | costumes | Hilt Rheis Gromes |
 | libretto | Leo Stein |
@@ -530,7 +696,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -538,7 +703,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

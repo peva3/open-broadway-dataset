@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1941-01-20"
       end: "1941-02-08"
@@ -94,6 +94,10 @@ people:
       role: "director"
       name: "Martin Gabel"
       person_id: "75255"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Gabel"
+      person_id: "75255"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -102,8 +106,22 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
   producers:
     - role: "producer"
+      name: "Carly Wharton"
+      person_id: "14584"
+    - role: "Producer"
+      name: "Martin Gabel"
+      person_id: "75255"
+    - role: "Producer"
       name: "Carly Wharton"
       person_id: "14584"
   crew: []
@@ -166,7 +184,7 @@ sources:
 
 # The Cream in the Well
 
-*Original play · opened 20 January 1941 at the Booth Theatre (Broadway), New York*
+*Original play · opened 20 January 1941 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -178,11 +196,12 @@ The Cream in the Well is a full-length tragedy play written by Lynn Riggs. Compl
 | --- | --- |
 | Opened | 1941-01-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-02-08 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -208,6 +227,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -216,12 +239,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Gabel |
 | director | Martin Gabel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Scenic Design | Jo Mielziner |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Jo Mielziner |
 
@@ -229,6 +255,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Carly Wharton, Martin Gabel |
 | producer | Carly Wharton |
 
 ## Stage Crew
@@ -243,6 +270,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lynn Riggs |
 | playwright | Lynn Riggs |
 
 ## Box Office

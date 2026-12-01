@@ -457,6 +457,335 @@ people:
       start: null
       end: null
       note: null
+    - character: "His Most Royal Majesty, The King of France; Louis Blore"
+      performer: "Bert Lahr"
+      person_id: "9880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May Daly; Mme. La Comtesse du Barry"
+      performer: "Ethel Merman"
+      person_id: "32134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betty Allen"
+      person_id: "10454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gypsy Rose Lee"
+      person_id: "42489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anne Graham"
+      person_id: "5828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. La Marquise du Pont L'Eveque; Molly Wincor"
+      performer: "Betty Allen"
+      person_id: "10454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Kelly; Docteur Michel"
+      performer: "Walter Armin"
+      person_id: "108917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley; His Royal Highness, The Dauphin of France"
+      performer: "Benny Baker"
+      person_id: "9492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Gray; Mme. La Vicomtesse de Roquefort"
+      performer: "Marguerite Benton"
+      person_id: "72917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jones; Le Duc de Choiseul"
+      performer: "Hugh Cameron"
+      person_id: "47644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Le Princesse Gruyere; Ruth Frederick"
+      performer: "Janis Carter"
+      person_id: "53027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florian; Zamore"
+      performer: "Harold Cromer"
+      person_id: "43243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Baronne de Brie; Peggy Brown"
+      performer: "Jacqueline Franc"
+      person_id: "50952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Barton; Mme. La Marquisse Alisande de Vernay"
+      performer: "Betty Grable"
+      person_id: "10615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruth Bond"
+      person_id: "97063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex Barton"
+      performer: "Ronald Graham"
+      person_id: "95760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. La Comtesse de Camembert; Sigana Sigan"
+      performer: "Anne Graham"
+      person_id: "5828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. La Duchesse de Villardel; Vi Hennessey"
+      performer: "Jean Moorehead"
+      person_id: "53675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Sproule"
+      person_id: "52761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Todd; Mme. La Duchesse de Grammont; Mme. La Duchesse du Coeur Flottant"
+      performer: "Geraldine Spreckels"
+      person_id: "40012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Barton; Mme. La Duchesse de Grammont"
+      performer: "Kay Sutton"
+      person_id: "62888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Geraldine Spreckels"
+      person_id: "40012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Gloria Arden"
+      person_id: "41020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Gene Ashley"
+      person_id: "37894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Helen Bennett"
+      person_id: "45003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Virginia Cheneval"
+      person_id: "107830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Stella Clauson"
+      person_id: "101049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Joel Friend"
+      person_id: "56578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Ronda Gale"
+      person_id: "95834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Russell Georgiev"
+      person_id: "96945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An International"
+      performer: "Douglas Hawkins"
+      person_id: "25684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Adele Jergens"
+      person_id: "1004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Frances Krell"
+      person_id: "34708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Don Liberto"
+      person_id: "24022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An International; Gateman"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Barbara Pond"
+      person_id: "8356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy; Manuel Gomez"
+      performer: "Tito Renaldo"
+      person_id: "105170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An International; Pierre"
+      performer: "Roy Ross"
+      person_id: "96621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Announcer"
+      performer: "David Shelly"
+      person_id: "22277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An International; Rene"
+      performer: "Jack Stanton"
+      person_id: "50678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Liberto"
+      person_id: "24022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Lewis Turner"
+      person_id: "67068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Marie Vannemen"
+      person_id: "73738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Arlyne Varden"
+      person_id: "6627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain of King's Guard; Harry Norton"
+      performer: "Charles Walters"
+      person_id: "17119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Stanton"
+      person_id: "50678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Nina Wayler"
+      person_id: "84992"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -473,6 +802,10 @@ people:
       role: "music arranger (additional arrangements)"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Hugh Martin"
+      person_id: "47705"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar McGregor"
@@ -485,6 +818,18 @@ people:
       role: "choreographer"
       name: "\"i\" Robert Alton"
       person_id: "93689"
+    - department: "direction"
+      role: "Orchestra Director"
+      name: "Gene Salzer"
+      person_id: "38032"
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
     - department: "design"
       role: "lighting designer"
       name: "Albert A Ostrander"
@@ -493,10 +838,25 @@ people:
       role: "scenic designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert A Ostrander"
+      person_id: "1992"
   producers:
     - role: "producer"
       name: "BG DeSylva"
       person_id: "7993"
+    - role: "Producer"
+      name: "Buddy DeSylva"
+      person_id: "13416"
   crew:
     - role: "stage manager"
       name: "Dan Brennan"
@@ -507,8 +867,37 @@ people:
     - role: "assistant stage manager"
       name: "William Torpey"
       person_id: "111612"
+    - role: "General Stage Manager"
+      name: "Sam Ledner"
+      person_id: "98134"
+    - role: "Stage Manager"
+      name: "Dan Brennan"
+      person_id: "20602"
+    - role: "Assistant Stage Manager"
+      name: "William Torpey"
+      person_id: "111612"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Herring"
+      person_id: "94241"
+      character: "An International"
+    - role: "Replacement Performer"
+      name: "David Shelly"
+      person_id: "22277"
+      character: "Captain of King's Guard"
+    - role: "Replacement Performer"
+      name: "Bill Broder"
+      person_id: "pbp-billbroder"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Billy Taft"
+      person_id: "pbp-billytaft"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Rose Tyrrell"
+      person_id: "96239"
+      character: "Dancing Girl"
 box_office:
   source: null
   first_week: null
@@ -577,6 +966,7 @@ Du Barry Was a Lady is a Broadway musical, with music and lyrics by Cole Porter,
 | --- | --- |
 | Opened | 1939-12-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-12-12 |
 | Performances | 408 |
 | Intermissions | 1 |
@@ -592,31 +982,59 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alex Barton | Ronald Graham |
 | Alice Barton | Betty Grable |
+| Alice Barton; Mme. La Marquisse Alisande de Vernay | Betty Grable |
+| An International | Douglas Hawkins |
 | An International | Jack Stanton |
 | An International | Peter Holliday |
+| An International; Gateman | Carl Nicholas |
+| An International; Pierre | Roy Ross |
+| An International; Rene | Jack Stanton |
+| Ann Barton; Mme. La Duchesse de Grammont | Kay Sutton |
 | Ann Todd | Geraldine Spreckels |
+| Ann Todd; Mme. La Duchesse de Grammont; Mme. La Duchesse du Coeur Flottant | Geraldine Spreckels |
 | Bill Kelly | Walter Armin |
+| Bill Kelly; Docteur Michel | Walter Armin |
+| Captain of King's Guard; Harry Norton | Charles Walters |
 | Charley/His Royal Highness, The Dauphin of France | Benny Baker |
+| Charley; His Royal Highness, The Dauphin of France | Benny Baker |
 | Cosette | Audrey Palmer |
 | Dancing Boy | Stanley Grill |
 | Dancing Boy | Tito Renaldo |
 | Dancing Boy | William Vaux |
 | Dancing Boy | Boris Butleroff |
+| Dancing Boy | Don Liberto |
+| Dancing Boy | Gene Ashley |
+| Dancing Boy | Joel Friend |
+| Dancing Boy | Lewis Turner |
 | Dancing Boy | Mel Kacher |
 | Dancing Boy | Paul Thorne |
+| Dancing Boy | Russell Georgiev |
+| Dancing Boy; Manuel Gomez | Tito Renaldo |
+| Dancing Girl | Adele Jergens |
+| Dancing Girl | Stella Clauson |
 | Dancing Girl | Tilda Getze |
+| Dancing Girl | Virginia Cheneval |
 | Dancing Girl | Beverly Hosier |
 | Dancing Girl | Dorothea Jackson |
 | Dancing Girl | Edith Turgell |
 | Dancing Girl | Evelyn Bonefine |
+| Dancing Girl | Frances Krell |
+| Dancing Girl | Gloria Arden |
 | Dancing Girl | Gloria Martin |
+| Dancing Girl | Helen Bennett |
 | Dancing Girl | Jane Sproule |
 | Dancing Girl | Jane Sprowl |
+| Dancing Girl | Arlyne Varden |
+| Dancing Girl | Marie Vannemen |
 | Dancing Girl | Marion Harvey |
 | Dancing Girl | Mary Daniels |
 | Dancing Girl | Nancy Knott |
+| Dancing Girl | Barbara Pond |
+| Dancing Girl | Nina Wayler |
 | Dancing Girl | Patricia Knight |
+| Dancing Girl | Ronda Gale |
 | Dancing Girl | Ruth Bond |
 | Ensemble/Other Roles | Adele Jergens |
 | Ensemble/Other Roles | Stella Clauson |
@@ -644,15 +1062,34 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Ronda Gale |
 | Ensemble/Other Roles | Roy Ross |
 | Ensemble/Other Roles | Russell Georgiev |
+| Florian; Zamore | Harold Cromer |
 | Harry Norton | Charles Walters |
 | Henri | Johnny Barnes |
 | His Most Royal Majesty, The King of France | Bert Lahr |
+| His Most Royal Majesty, The King of France; Louis Blore | Bert Lahr |
+| Jones; Le Duc de Choiseul | Hugh Cameron |
 | La Baronne de Brie | Jacqueline Franc |
+| La Baronne de Brie; Peggy Brown | Jacqueline Franc |
 | Mary Gray | Marguerite Benton |
+| Mary Gray; Mme. La Vicomtesse de Roquefort | Marguerite Benton |
 | May Daly | Ethel Merman |
+| May Daly; Mme. La Comtesse du Barry | Ethel Merman |
+| Mme. La Comtesse de Camembert; Sigana Sigan | Anne Graham |
 | Mme. La Duchesse de Villardel | Jean Moorehead |
+| Mme. La Duchesse de Villardel; Vi Hennessey | Jean Moorehead |
 | Mme. La Marquise du Pont L'Eveque | Betty Allen |
+| Mme. La Marquise du Pont L'Eveque; Molly Wincor | Betty Allen |
 | Mme. Le Princesse Gruyere | Janice Carter |
+| Mme. Le Princesse Gruyere; Ruth Frederick | Janis Carter |
+| Radio Announcer | David Shelly |
+| Unnamed role | Betty Allen |
+| Unnamed role | Don Liberto |
+| Unnamed role | Geraldine Spreckels |
+| Unnamed role | Gypsy Rose Lee |
+| Unnamed role | Jack Stanton |
+| Unnamed role | Jane Sproule |
+| Unnamed role | Anne Graham |
+| Unnamed role | Ruth Bond |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -660,10 +1097,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| An International | Robert Herring | Replacement Performer |
+| Captain of King's Guard | David Shelly | Replacement Performer |
+| Dancing Boy | Bill Broder | Replacement Performer |
+| Dancing Boy | Billy Taft | Replacement Performer |
+| Dancing Girl | Rose Tyrrell | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements | Hugh Martin |
 | lyricist | Cole Porter |
 | music arranger (additional arrangements) | Ted Royal |
 | orchestrator | Hans Spialek |
@@ -672,6 +1120,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
+| Orchestra Director | Gene Salzer |
+| Staging | Edgar MacGregor |
 | choreographer | "i" Robert Alton |
 | director (staging) | Edgar McGregor |
 | orchestra director | Gene Salzer |
@@ -680,6 +1131,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | Albert A Ostrander |
+| Scenic Design | Raoul Pène+Du+Bois |
 | lighting designer | Albert A Ostrander |
 | scenic designer | Raoul Pène+Du+Bois |
 
@@ -687,6 +1141,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John Leffler |
+| General Press Representative | Nat N Dorfman |
+| Producer | Buddy DeSylva |
 | company manager | John Leffler |
 | general press representative | Nat N Dorfman |
 | producer | BG DeSylva |
@@ -695,6 +1152,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Torpey |
+| General Stage Manager | Sam Ledner |
+| Stage Manager | Dan Brennan |
 | assistant stage manager | William Torpey |
 | general stage manager | Sam Ledner |
 | stage manager | Dan Brennan |
@@ -707,6 +1167,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Robert Russell Bennett, Ted Royal |
+| Book | Buddy DeSylva, Herbert Fields |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Music Contractor | Sol Gusikoff |
+| Orchestra Arrangements | Hans Spialek |
 | assistant to hugh martin | Ralph Blanc |
 | assistant to robert alton | Charles Millang |
 | bookwriter | Herbert Fields |

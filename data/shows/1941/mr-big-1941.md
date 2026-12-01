@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1941-09-30"
       end: "1941-10-04"
@@ -289,6 +289,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mack"
+      performer: "James Macdonald"
+      person_id: "51852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly Higee"
+      performer: "Ruth McDevitt"
+      person_id: "97314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanwood"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carter"
+      performer: "George Petrie"
+      person_id: "90503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Tilley"
+      performer: "Sid Stone"
+      person_id: "100046"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -297,11 +332,22 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "Producer"
+      name: "George S Kaufman"
+      person_id: "39348"
   crew: []
   orchestra: []
   replacements: []
@@ -359,7 +405,7 @@ sources:
 
 # Mr. Big
 
-*Original play · opened 30 September 1941 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 30 September 1941 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -367,11 +413,12 @@ sources:
 | --- | --- |
 | Opened | 1941-09-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-10-04 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -386,6 +433,7 @@ No pre-Broadway engagement recorded.
 | Bill | Ray Mayer |
 | Broadway Sarah | Mitzi Hajos |
 | Carter | George Petrie |
+| Carter | George Petrie |
 | Charles G. Wakeshaw | Florenz Ames |
 | Check Room Boy | James Elliott |
 | Dr. Willoughby | Richard Barbee |
@@ -394,11 +442,14 @@ No pre-Broadway engagement recorded.
 | Henry Stacey | George Baxter |
 | Jack Lamperson | John Parrish |
 | Joan Starling | Ann Evers |
+| Johnny Tilley | Sid Stone |
 | Johnny Tilley | Sidney Stone |
 | Kennedy | David Crowell |
 | Leo Orton | Judson Laire |
 | Mack | "ii" James Macdonald |
+| Mack | James Macdonald |
 | Man From Brooklyn | Harry M Cooke |
+| Molly Higee | Ruth McDevitt |
 | Molly Higee | Ruth Thane McDevitt |
 | Mr. Jessup | Jack Leslie |
 | Mrs. Jessup | Eleanor Phelps |
@@ -417,6 +468,7 @@ No pre-Broadway engagement recorded.
 | Policeman | Rodney Stewart |
 | Rodney | Oscar Polk |
 | Stanwood | Le Roi Operti |
+| Stanwood | LeRoi Operti |
 | The Little Man | E J Ballantine |
 | The Man From Boston | Harold Grau |
 
@@ -426,6 +478,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -434,17 +490,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George S Kaufman |
 
 ## Stage Crew
 
@@ -458,6 +518,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Sheekman, Margaret Shane |
 | playwright | Arthur Sheekman |
 
 ## Box Office

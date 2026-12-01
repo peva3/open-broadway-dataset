@@ -10,7 +10,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-10-25"
   opening: "1999-11-18"
   closing: "2001-12-30"
 counts:
@@ -241,7 +241,295 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Carolee Carmello"
+      person_id: "14884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Burke Moses"
+      person_id: "13499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mamie Duncan Gibbs"
+      person_id: "71826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eugene Fleming"
+      person_id: "32350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph; Ensemble"
+      performer: "Eric Michael Gillett"
+      person_id: "31208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Janine LaManna"
+      person_id: "53021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin McCready"
+      person_id: "63679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Elder"
+      person_id: "21698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Herb Foster"
+      person_id: "46490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pops; Ensemble"
+      performer: "Robert Ousley"
+      person_id: "94627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cab Driver; Nathaniel; Ensemble"
+      performer: "Jerome Vivona"
+      person_id: "54859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Arnold"
+      person_id: "78423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lee Wilkof"
+      person_id: "65767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Man"
+      performer: "Michael Mulheren"
+      person_id: "79006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Coucill"
+      person_id: "pbp-christophercoucill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Walter Charles"
+      person_id: "108975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gremio (First Suitor); Ensemble"
+      performer: "Kevin McCready"
+      person_id: "63679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brad Anderson"
+      person_id: "12556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hortensio (Second Suitor); Ensemble"
+      performer: "Darren Lee"
+      person_id: "21328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeffrey Lee Broadhurst"
+      person_id: "54320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John MacInnis"
+      person_id: "58035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Gruber"
+      person_id: "78736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregory; Ensemble"
+      performer: "Vince Pesce"
+      person_id: "107385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip; Ensemble"
+      performer: "Blake Hammond"
+      person_id: "11714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Max Perlman"
+      person_id: "77381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Haberdasher; Ensemble"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fred Graham / Petruchio; Harrison Howell; Petruchio"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Paula Leggett Chase"
+      person_id: "88150"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Gremio (First Suitor); Hortensio (Second Suitor); Paul"
+      performer: "T+Oliver Reid"
+      person_id: "102823"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred Graham / Petruchio; Harrison Howell; Second Man"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      covers: null
+      start: null
+      end: null
+    - character: "Lilli Vanessi / Katharine"
+      performer: "Patty Goble"
+      person_id: "87390"
+      covers: null
+      start: null
+      end: null
+    - character: "Lois Lane / Bianca"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      covers: null
+      start: null
+      end: null
+    - character: "Lois Lane / Bianca"
+      performer: "Nancy Lemenager"
+      person_id: "83527"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Calhoun / Lucentio"
+      performer: "Kevin McCready"
+      person_id: "63679"
+      covers: null
+      start: null
+      end: null
+    - character: "Hattie"
+      performer: "Cynthia Sophiea"
+      person_id: "20235"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Trevor / Baptista"
+      performer: "Robert Ousley"
+      person_id: "94627"
+      covers: null
+      start: null
+      end: null
+    - character: "First Man; Second Man"
+      performer: "Blake Hammond"
+      person_id: "11714"
+      covers: null
+      start: null
+      end: null
+    - character: "Hortensio (Second Suitor)"
+      performer: "Vince Pesce"
+      person_id: "107385"
+      covers: null
+      start: null
+      end: null
+    - character: "Gremio (First Suitor)"
+      performer: "Jerome Vivona"
+      person_id: "54859"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -265,6 +553,26 @@ people:
       role: "conductor"
       name: "Paul Gemignani"
       person_id: "87628"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mark Mitchell"
+      person_id: "74734"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Sebesky"
+      person_id: "24103"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -281,6 +589,22 @@ people:
       role: "associate choreographer"
       name: "Rob Ashford"
       person_id: "93578"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Michael Wilhoite"
+      person_id: "79293"
     - department: "design"
       role: "special effects designer"
       name: "Chic Silber"
@@ -321,6 +645,54 @@ people:
       role: "assistant lighting designer"
       name: "Traci Klainer"
       person_id: "106052"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Marion Williams"
+      person_id: "74245"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Eden Miller"
+      person_id: "26862"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Kristian Kraai"
+      person_id: "pbp-kristiankraai"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Traci Klainer"
+      person_id: "106052"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michael Jones"
+      person_id: "78820"
   producers:
     - role: "associate producer"
       name: "Edwin W Schloss"
@@ -328,6 +700,18 @@ people:
     - role: "producer"
       name: "Roger Horchow"
       person_id: "95395"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Roger Horchow"
+      person_id: "95395"
+    - role: "Associate Producer"
+      name: "Richard Godwin"
+      person_id: "pbp-richardgodwin"
+    - role: "Associate Producer"
+      name: "Edwin W Schloss"
+      person_id: "28604"
   crew:
     - role: "production manager"
       name: "Arthur Siccardi"
@@ -338,6 +722,18 @@ people:
     - role: "stage manager"
       name: "Àra Marx"
       person_id: "112673"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Stage Manager"
+      name: "Àra Marx"
+      person_id: "112673"
+    - role: "Assistant Stage Manager"
+      name: "Elaine Bayless"
+      person_id: "pbp-elainebayless"
+    - role: "Assistant Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
   orchestra:
     - instrument: "trombone"
       performer: "Bruce Eidem"
@@ -391,7 +787,163 @@ people:
       performer: "Xin Zhao"
       person_id: "112194"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Mark Mitchell"
+      person_id: "74734"
+      chair: null
+    - instrument: "Violin"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Cello"
+      performer: "Igor Seedrov"
+      person_id: "48108"
+      chair: null
+    - instrument: "Drums/Percussion/Rehearsal Drummer"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Ronald Sell"
+      person_id: "95810"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Eidem"
+      person_id: "13161"
+      chair: null
+    - instrument: "Trumpet #1"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Trumpet #2"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "Viola/Violin"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Violin"
+      performer: "Xin Zhao"
+      person_id: "112194"
+      chair: null
+    - instrument: "Woodwind #1"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Woodwind #2"
+      performer: "Eric Weidman"
+      person_id: "31282"
+      chair: null
+    - instrument: "Woodwind #3"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Woodwind #4"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Vince Pesce"
+      person_id: "107385"
+      character: "Dancer; Paul"
+    - role: "Replacement Performer"
+      name: "Bill Brassea"
+      person_id: "11054"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Laura Schutter"
+      person_id: "65005"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lisa Gajda"
+      person_id: "67984"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ashley Hull"
+      person_id: "7480"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Max Perlman"
+      person_id: "77381"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Michael Gruber"
+      person_id: "78736"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Nadine Isenegger"
+      person_id: "83306"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jeffrey Lee Broadhurst"
+      person_id: "54320"
+      character: "Ensemble; Bill Calhoun / Lucentio"
+    - role: "Replacement Performer"
+      name: "Michael Arnold"
+      person_id: "78423"
+      character: "Ensemble; First Man; Gremio (First Suitor)"
+    - role: "Replacement Performer"
+      name: "Kevin Ligon"
+      person_id: "63663"
+      character: "Ensemble; First Man; Harry Trevor / Baptista; Second Man"
+    - role: "Replacement Performer"
+      name: "Lee A Wilkins"
+      person_id: "65545"
+      character: "Ensemble; Gremio (First Suitor)"
+    - role: "Replacement Performer"
+      name: "Joan Hess"
+      person_id: "55928"
+      character: "Ensemble; Hattie"
+    - role: "Replacement Performer"
+      name: "Corinne Melançon"
+      person_id: "pbp-corinnemelancon"
+      character: "Ensemble; Hattie"
+    - role: "Replacement Performer"
+      name: "Lorin Latarro"
+      person_id: "68668"
+      character: "Ensemble; Lois Lane / Bianca"
+    - role: "Replacement Performer"
+      name: "Jerome Vivona"
+      person_id: "54859"
+      character: "First Man"
+    - role: "Replacement Performer"
+      name: "Linda Mugleston"
+      person_id: "67801"
+      character: "Hattie; Lilli Vanessi / Katharine"
+    - role: "Replacement Performer"
+      name: "Carol Lee Meadows"
+      person_id: "14763"
+      character: "Lois Lane / Bianca"
+    - role: "Replacement Performer"
+      name: "Harrison Howell"
+      person_id: "pbp-harrisonhowell"
+      character: "Second Man"
+    - role: "Replacement Performer"
+      name: "Derric Harris"
+      person_id: "23151"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "John MacInnis"
+      person_id: "58035"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Lisa A. Mayer"
+      person_id: "pbp-lisaamayer"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Marisa Rozek"
+      person_id: "pbp-marisarozek"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Tripp Hanson"
+      person_id: "106181"
+      character: "Swing; Gremio (First Suitor)"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-10-31"
@@ -1170,11 +1722,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1212,7 +1762,8 @@ Kiss Me, Kate was Porter's response to Rodgers and Hammerstein's Oklahoma! and o
 | Field | Value |
 | --- | --- |
 | Opened | 1999-11-18 |
-| Previewed from | — |
+| Previewed from | 1999-10-25 |
+| Previews | unknown |
 | Closed | 2001-12-30 |
 | Performances | 881 |
 | Intermissions | 1 |
@@ -1231,6 +1782,7 @@ No pre-Broadway engagement recorded.
 | 2d Man | Michael Mulheren |
 | Bill Calhoun / Lucentio | Michael Berresse |
 | Cab Driver | Jerome Vivona |
+| Cab Driver; Nathaniel; Ensemble | Jerome Vivona |
 | Ensemble | Blake Hammond |
 | Ensemble | Carol Lee Meadows |
 | Ensemble | Cynthia Sophiea |
@@ -1246,29 +1798,106 @@ No pre-Broadway engagement recorded.
 | Fred Graham / Petruchio | Brian Stokes Mitchell |
 | Fred Graham / Petruchio | Merwin Foard |
 | Gregory | Vince Pesce |
+| Gregory; Ensemble | Vince Pesce |
 | Gremio (First Suitor) | Kevin Neil McCready |
+| Gremio (First Suitor); Ensemble | Kevin McCready |
+| Haberdasher; Ensemble | Michael X Martin |
 | Harrison Howell | Ron Holgate |
 | Harry Trevor / Baptista | John Horton |
 | Hattie | Adriane Lenox |
+| Hortensio (Second Suitor); Ensemble | Darren Lee |
 | Lilli Vanessi / Katharine | Marin Mazzie |
 | Lois Lane / Bianca | Amy Spanger |
 | Paul | Stanley Wayne Mathis |
 | Performer | T+Oliver Reid |
 | Performer | Christopher L Morgan |
 | Performer | Paula Leggett Chase |
+| Philip; Ensemble | Blake Hammond |
+| Pops; Ensemble | Robert Ousley |
+| Ralph; Ensemble | Eric Michael Gillett |
+| Second Man | Michael Mulheren |
 | Stage Doorman | Robert Ousley |
 | Stage Manager | Eric Michael Gillett |
+| Unnamed role | Walter Charles |
+| Unnamed role | Brad Anderson |
+| Unnamed role | Burke Moses |
+| Unnamed role | Carolee Carmello |
+| Unnamed role | David Elder |
+| Unnamed role | Eugene Fleming |
+| Unnamed role | Herb Foster |
+| Unnamed role | Janine LaManna |
+| Unnamed role | Jeffrey Lee Broadhurst |
+| Unnamed role | JoAnn M Hunter |
+| Unnamed role | John MacInnis |
+| Unnamed role | Kevin Ligon |
+| Unnamed role | Kevin McCready |
+| Unnamed role | Lee Wilkof |
+| Unnamed role | Mamie Duncan Gibbs |
+| Unnamed role | Max Perlman |
+| Unnamed role | Merwin Foard |
+| Unnamed role | Michael Arnold |
+| Unnamed role | Michael Gruber |
+| Unnamed role | Michael McCormick |
+| Unnamed role | Christopher Coucill |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bill Calhoun / Lucentio | Kevin McCready | Understudy/Swing |
+| First Man; Second Man | Blake Hammond | Understudy/Swing |
+| Fred Graham / Petruchio; Harrison Howell; Petruchio | Merwin Foard | Understudy/Swing |
+| Fred Graham / Petruchio; Harrison Howell; Second Man | Michael X Martin | Understudy/Swing |
+| Gremio (First Suitor) | Jerome Vivona | Understudy/Swing |
+| Harry Trevor / Baptista | Robert Ousley | Understudy/Swing |
+| Hattie | Cynthia Sophiea | Understudy/Swing |
+| Hortensio (Second Suitor) | Vince Pesce | Understudy/Swing |
+| Lilli Vanessi / Katharine | Patty Goble | Understudy/Swing |
+| Lois Lane / Bianca | JoAnn M Hunter | Understudy/Swing |
+| Lois Lane / Bianca | Nancy Lemenager | Understudy/Swing |
+| Swing | Paula Leggett Chase | Understudy/Swing |
+| Swing; Gremio (First Suitor); Hortensio (Second Suitor); Paul | T+Oliver Reid | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer; Paul | Vince Pesce | Replacement Performer |
+| Ensemble | Bill Brassea | Replacement Performer |
+| Ensemble | Laura Schutter | Replacement Performer |
+| Ensemble | Lisa Gajda | Replacement Performer |
+| Ensemble | Ashley Hull | Replacement Performer |
+| Ensemble | Max Perlman | Replacement Performer |
+| Ensemble | Michael Gruber | Replacement Performer |
+| Ensemble | Nadine Isenegger | Replacement Performer |
+| Ensemble; Bill Calhoun / Lucentio | Jeffrey Lee Broadhurst | Replacement Performer |
+| Ensemble; First Man; Gremio (First Suitor) | Michael Arnold | Replacement Performer |
+| Ensemble; First Man; Harry Trevor / Baptista; Second Man | Kevin Ligon | Replacement Performer |
+| Ensemble; Gremio (First Suitor) | Lee A Wilkins | Replacement Performer |
+| Ensemble; Hattie | Joan Hess | Replacement Performer |
+| Ensemble; Hattie | Corinne Melançon | Replacement Performer |
+| Ensemble; Lois Lane / Bianca | Lorin Latarro | Replacement Performer |
+| First Man | Jerome Vivona | Replacement Performer |
+| Hattie; Lilli Vanessi / Katharine | Linda Mugleston | Replacement Performer |
+| Lois Lane / Bianca | Carol Lee Meadows | Replacement Performer |
+| Second Man | Harrison Howell | Replacement Performer |
+| Swing | Derric Harris | Replacement Performer |
+| Swing | John MacInnis | Replacement Performer |
+| Swing | Lisa A. Mayer | Replacement Performer |
+| Swing | Marisa Rozek | Replacement Performer |
+| Swing; Gremio (First Suitor) | Tripp Hanson | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Annbritt duChateau |
+| Associate Conductor | Mark Mitchell |
+| Conductor | Paul Gemignani |
+| Musical Director | Paul Gemignani |
+| Orchestrations | Don Sebesky |
 | associate conductor | Mark Mitchell |
 | composer | Cole Porter |
 | conductor | Paul Gemignani |
@@ -1279,6 +1908,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Michael Wilhoite |
+| Associate Choreographer | Rob Ashford |
+| Choreographer | Kathleen Marshall |
+| Director | Michael Blakemore |
 | associate choreographer | Rob Ashford |
 | choreographer | Kathleen Marshall |
 | director | Michael Blakemore |
@@ -1288,6 +1921,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Eden Miller, Kristian Kraai |
+| Assistant Lighting Design | Traci Klainer |
+| Assistant Lighting Designer | Michael Jones |
+| Associate Costume Designer | Marion Williams |
+| Associate Scenic Designer | David Peterson |
+| Associate Sound Designer | Kai Harada |
+| Costume Design | Martin Pakledinaz |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | Robin Wagner |
+| Sound Design | Tony Meola |
 | assistant costume designer | Eden Miller |
 | assistant lighting designer | Traci Klainer |
 | associate costume designer | Marion Williams |
@@ -1303,6 +1947,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Elie Landau |
+| Associate Producer | Edwin W Schloss, Richard Godwin |
+| Casting | Johnson Liff Associates |
+| Company Manager | Bruce Klinger, Ron Gubin |
+| General Manager | 101 Productions, Ltd., Jeffrey M Wilson, Wendy Orshan |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Associate | Amy Jacobs, Juliana Hannett |
+| Press Representative | Amy Jacobs, Chris Boneau, Matt Polk |
+| Producer | Roger Berlind, Roger Horchow |
 | associate company manager | Elie Landau |
 | associate producer | Edwin W Schloss |
 | casting | Johnson Liff Associates |
@@ -1317,6 +1972,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Elaine Bayless, Pat Sosnow |
+| Production Manager | Arthur P Siccardi |
+| Stage Manager | Àra Marx |
 | assistant stage manager | Pat Sosnow |
 | production manager | Arthur Siccardi |
 | stage manager | Àra Marx |
@@ -1325,6 +1983,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | John Beal |
+| Cello | Igor Seedrov |
+| Drums/Percussion/Rehearsal Drummer | Paul Pizzuti |
+| French Horn | Ronald Sell |
+| Keyboard | Mark Mitchell |
+| Trombone | Bruce Eidem |
+| Trumpet #1 | Dominic Derasse |
+| Trumpet #2 | Larry Lunetta |
+| Viola/Violin | Richard Brice |
+| Violin | Suzanne Ornstein, Xin Zhao |
+| Woodwind #1 | Dennis Anderson |
+| Woodwind #2 | Eric Weidman |
+| Woodwind #3 | Charles Pillow |
+| Woodwind #4 | Don McGeen |
 | bass | John Beal |
 | cello | Igor Seedrov |
 | drums/percussion | Paul Pizzuti |
@@ -1343,6 +2015,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Pakledinaz | Juliet Ouyoung |
+| Book | Bella Spewack, Sam Spewack |
+| Concertmistress | Suzanne Ornstein |
+| Dance Arrangements | David Chase |
+| Dance Captain | Carol Lee Meadows |
+| Fight Direction | BH Barry |
+| Flying Effects | ZFX, Inc. |
+| From "The Taming of the Shrew" | William Shakespeare |
+| Lyrics | Cole Porter |
+| Moving Light Programmer | Josh Weitzman |
+| Music | Cole Porter |
+| Music Contractor | Ronald Sell |
+| Music Copying | Miller Music Services, Peter Miller |
+| Production Sound | Jordan Pankin |
+| Production Supervisor | Steven Zweigbaum |
+| Special Effects | Chic Silber |
+| Special Effects Associate | Bill McComb |
+| Synthesizer Programmer | Bruce Samuels |
+| Uncredited contributions | John Guare |
 | additional material | John Guare |
 | assistant to mr. pakledinaz | Juliet Ouyoung |
 | bookwriter | Sam Spewack |
@@ -1407,12 +2098,9 @@ During the show's intermission, the cast and crew relax in the alley behind the 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

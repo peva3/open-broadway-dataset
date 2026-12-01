@@ -13,8 +13,8 @@ dates:
   opening: "2013-03-14"
   closing: "2013-08-25"
 counts:
-  previews: null
-  performances: 0
+  previews: 11
+  performances: 189
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -72,7 +72,81 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Masha"
+      performer: "Sigourney Weaver"
+      person_id: "100233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julie White"
+      person_id: "61253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vanya"
+      performer: "David Hyde Pierce"
+      person_id: "21872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonia"
+      performer: "Kristine Nielsen"
+      person_id: "64183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spike"
+      performer: "Billy Magnussen"
+      person_id: "11569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Creed Garnick"
+      person_id: "pbp-creedgarnick"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassandra"
+      performer: "Shalita Grant"
+      person_id: "99464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nina"
+      performer: "Genevieve Angelson"
+      person_id: "38082"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sonia; Masha"
+      performer: "Linda Marie Larson"
+      person_id: "67788"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassandra"
+      performer: "Heather Alicia Simms"
+      person_id: "44844"
+      covers: null
+      start: null
+      end: null
+    - character: "Spike"
+      performer: "Creed Garnick"
+      person_id: "pbp-creedgarnick"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -100,6 +174,18 @@ people:
       role: "producer (managing director, mccarter theatre center)"
       name: "Timothy J Shields"
       person_id: "105070"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Martin"
+      person_id: "84592"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Bryan Hunt"
+      person_id: "pbp-bryanhunt"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
     - department: "design"
       role: "scenic designer"
       name: "David Korins"
@@ -112,6 +198,46 @@ people:
       role: "lighting designer"
       name: "Justin Townsend"
       person_id: "61605"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Chris Thielking"
+      person_id: "pbp-christhielking"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Ren LaDassor"
+      person_id: "pbp-renladassor"
   producers:
     - role: "producer (executive producer, lincoln center theater)"
       name: "Bernard Gersten"
@@ -122,9 +248,109 @@ people:
     - role: "producer"
       name: "Richard Winkler"
       person_id: "93268"
-  crew: []
+    - role: "Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Producer"
+      name: "Larry Hirschhorn"
+      person_id: "pbp-larryhirschhorn"
+    - role: "Producer"
+      name: "Joan Raffe &amp; Jhett Tolentino"
+      person_id: "pbp-joanraffeampjhetttolentino"
+    - role: "Producer"
+      name: "Martin Platt"
+      person_id: "pbp-martinplatt"
+    - role: "Producer"
+      name: "David Elliott"
+      person_id: "21703"
+    - role: "Producer"
+      name: "Patricia Flicker Addiss"
+      person_id: "pbp-patriciaflickeraddiss"
+    - role: "Producer"
+      name: "Catherine Adler"
+      person_id: "pbp-catherineadler"
+    - role: "Producer"
+      name: "John O'Boyle"
+      person_id: "pbp-johnoboyle"
+    - role: "Producer"
+      name: "Joshua Goodman"
+      person_id: "pbp-joshuagoodman"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Producer"
+      name: "Cricket Hooper Jiranek"
+      person_id: "pbp-crickethooperjiranek"
+    - role: "Producer"
+      name: "Michael Palitz"
+      person_id: "pbp-michaelpalitz"
+    - role: "Producer"
+      name: "Mark S. Golub &amp; David S. Golub"
+      person_id: "pbp-marksgolubampdavidsgolub"
+    - role: "Producer"
+      name: "Radio Mouse Entertainment"
+      person_id: "pbp-radiomouseentertainment"
+    - role: "Producer"
+      name: "ShadowCatcher Entertainment"
+      person_id: "pbp-shadowcatcherentertainment"
+    - role: "Producer"
+      name: "Mary Cossette"
+      person_id: "pbp-marycossette"
+    - role: "Producer"
+      name: "Barbara Manocherian"
+      person_id: "pbp-barbaramanocherian"
+    - role: "Producer"
+      name: "Megan Savage"
+      person_id: "pbp-megansavage"
+    - role: "Producer"
+      name: "Meredith Lynsey Schade"
+      person_id: "pbp-meredithlynseyschade"
+    - role: "Producer"
+      name: "Hugh Hysell"
+      person_id: "pbp-hughhysell"
+    - role: "Producer"
+      name: "Richard Jordan"
+      person_id: "92859"
+    - role: "Producer"
+      name: "Cheryl Wiesenfeld"
+      person_id: "17520"
+    - role: "Producer"
+      name: "Simon Says Entertainment"
+      person_id: "pbp-simonsaysentertainment"
+    - role: "Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Producer"
+      name: "John Johnson"
+      person_id: "57844"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
+    - role: "Stage Manager"
+      name: "M A Howard"
+      person_id: "70549"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Amelia McClain"
+      person_id: "4268"
+      character: "Nina"
+    - role: "Replacement Performer"
+      name: "Liesel Allen Yeager"
+      person_id: "pbp-lieselallenyeager"
+      character: "Nina"
+    - role: "Replacement Performer"
+      name: "Walter Belenky"
+      person_id: "pbp-walterbelenky"
+      character: "Spike"
+    - role: "Replacement Performer"
+      name: "Keith Reddin"
+      person_id: "63015"
+      character: "Vanya"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-03-10"
@@ -368,12 +594,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -412,8 +635,9 @@ The play premiered at McCarter Theatre in Princeton, New Jersey in 2012, followe
 | --- | --- |
 | Opened | 2013-03-14 |
 | Previewed from | 2013-03-05 |
+| Previews | 11 |
 | Closed | 2013-08-25 |
-| Performances | unknown |
+| Performances | 189 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -427,18 +651,39 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cassandra | Shalita Grant |
+| Masha | Sigourney Weaver |
+| Nina | Genevieve Angelson |
 | Performer | Sigourney Weaver |
 | Performer | Billy Magnussen |
 | Performer | David Hyde Pierce |
 | Performer | Genevieve Angelson |
 | Performer | Kristine Nielsen |
 | Performer | Shalita Grant |
+| Sonia | Kristine Nielsen |
+| Spike | Billy Magnussen |
+| Unnamed role | Julie White |
+| Unnamed role | Creed Garnick |
+| Vanya | David Hyde Pierce |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cassandra | Heather Alicia Simms | Understudy/Swing |
+| Sonia; Masha | Linda Marie Larson | Understudy/Swing |
+| Spike | Creed Garnick | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Nina | Amelia McClain | Replacement Performer |
+| Nina | Liesel Allen Yeager | Replacement Performer |
+| Spike | Walter Belenky | Replacement Performer |
+| Vanya | Keith Reddin | Replacement Performer |
 
 ## Music
 
@@ -450,6 +695,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Bryan Hunt |
+| Casting Director | Daniel Swee |
+| Director | Nicholas Martin |
 | director | Nicholas Martin |
 | producer (artistic director, lincoln center theater) | Andre Bishop |
 | producer (artistic director, mccarter theatre center) | Emily Mann |
@@ -460,6 +708,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Ren LaDassor |
+| Associate Lighting Designer | Chris Thielking |
+| Associate Set Designer | Rod Lemmond |
+| Associate Sound Designer | Charles Coes, Josh Liebert |
+| Costume Design | Emily Rebholz |
+| Lighting Design | Justin Townsend |
+| Original Music and Sound Design | Mark Bennett |
+| Scenic Design | David Korins |
+| Wig Designer | Leah J Loukas |
 | costume designer | Emily Rebholz |
 | lighting designer | Justin Townsend |
 | scenic designer | David Korins |
@@ -468,13 +725,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Company Manager | Kit Ingui |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Andy Snyder, Marie Pace, Rick Miramontez |
+| Producer | Barbara Manocherian, Catherine Adler, Cheryl Wiesenfeld, Cricket Hooper Jiranek, David Elliott, Hugh Hysell, Jamie deRoy, Joan Raffe &amp; Jhett Tolentino, Joey Parnes, John Johnson, John O'Boyle, Joshua Goodman, Larry Hirschhorn, Mark S. Golub &amp; David S. Golub, Martin Platt, Mary Cossette, Megan Savage, Meredith Lynsey Schade, Michael Palitz, Patricia Flicker Addiss, Radio Mouse Entertainment, Richard Jordan, Richard Winkler, ShadowCatcher Entertainment, Simon Says Entertainment, Sue Wagner |
 | producer | Richard Winkler |
 | producer (executive producer, lincoln center theater) | Bernard Gersten |
 | producer (in association with) | McCarter Theatre Center |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Denise Yaney |
+| Stage Manager | M A Howard |
 
 ## Orchestra
 
@@ -484,6 +749,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Joey Parnes |
+| Originally Commissioned and Produced by | McCarter Theatre |
+| Playwright | Christopher Durang |
+| Produced in Association with | Lincoln Center Theater, McCarter Theatre |
+| Produced in New York City in 2012 by | Lincoln Center Theater |
+| Production Photographer | Carol Rosegg |
 | playwright | Christopher Durang |
 
 ## Box Office
@@ -532,13 +803,9 @@ Masha realizes that the person Spike is texting is her personal assistant, with 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

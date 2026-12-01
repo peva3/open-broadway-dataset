@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-05-15"
-  closing: null
+  closing: "1934-06-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1934-05-15"
-      end: null
+      end: "1934-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -122,12 +122,23 @@ people:
       role: "director"
       name: "Leo Bulgakov"
       person_id: "66044"
+    - department: "direction"
+      role: "Director"
+      name: "Leo Bulgakov"
+      person_id: "66044"
     - department: "design"
       role: "scenic designer"
       name: "Clement M Williams"
       person_id: "18968"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clement M Williams"
+      person_id: "18968"
   producers:
     - role: "producer"
+      name: "Hal Skelly"
+      person_id: "42938"
+    - role: "Producer"
       name: "Hal Skelly"
       person_id: "42938"
   crew:
@@ -137,6 +148,12 @@ people:
     - role: "stage manager"
       name: "Walter W Shuttleworth"
       person_id: "109349"
+    - role: "Stage Manager"
+      name: "Walter W Shuttleworth"
+      person_id: "109349"
+    - role: "Assistant Stage Manager"
+      name: "John Bennethum"
+      person_id: "56888"
   orchestra: []
   replacements: []
 box_office:
@@ -172,7 +189,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -201,12 +217,13 @@ sources:
 | --- | --- |
 | Opened | 1934-05-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-06-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -235,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -243,18 +264,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leo Bulgakov |
 | director | Leo Bulgakov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Clement M Williams |
 | scenic designer | Clement M Williams |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Charles Bochert |
+| General Manager | Alfred H Spink |
+| Producer | Hal Skelly |
 | business manager | Charles Bochert |
 | general manager | Alfred H Spink |
 | producer | Hal Skelly |
@@ -263,6 +289,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Bennethum |
+| Stage Manager | Walter W Shuttleworth |
 | assistant stage manager | John Bennethum |
 | stage manager | Walter W Shuttleworth |
 
@@ -274,6 +302,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Richard F Flournoy |
 | playwright | Richard F Flournoy |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
@@ -295,7 +324,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

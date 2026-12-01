@@ -45,8 +45,16 @@ people:
       role: "conductor"
       name: "Marc Shaiman"
       person_id: "72057"
+    - department: "music"
+      role: "Musical Director"
+      name: "Benjamin Jonah Wolfe"
+      person_id: "9415"
     - department: "direction"
       role: "director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Director"
       name: "Joe Layton"
       person_id: "56380"
     - department: "design"
@@ -55,6 +63,14 @@ people:
       person_id: "57430"
     - department: "design"
       role: "lighting designer"
+      name: "Marilyn Lowey"
+      person_id: "73853"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Lighting Design"
       name: "Marilyn Lowey"
       person_id: "73853"
   producers:
@@ -70,8 +86,29 @@ people:
     - role: "producer (exec. vp at radio city)"
       name: "Scott Sanders"
       person_id: "99053"
+    - role: "Executive Producer"
+      name: "Ann Marie Wilkins"
+      person_id: "5350"
+    - role: "Producer"
+      name: "Radio City Music Hall Productions"
+      person_id: "pbp-radiocitymusichallproductions"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Edward J. Micone, Jr."
+      person_id: "pbp-edwardjmiconejr"
+    - role: "Producer"
+      name: "Scott Sanders"
+      person_id: "99053"
   crew:
     - role: "stage manager"
+      name: "Tracey Freeman"
+      person_id: "106046"
+    - role: "Wardrobe"
+      name: "Alexander Julian"
+      person_id: "pbp-alexanderjulian"
+    - role: "Stage Manager"
       name: "Tracey Freeman"
       person_id: "106046"
   orchestra:
@@ -98,6 +135,66 @@ people:
     - instrument: "drums"
       performer: "Shannon Powell"
       person_id: "99496"
+      chair: null
+    - instrument: "Bass"
+      performer: "Benjamin Jonah Wolfe"
+      person_id: "9415"
+      chair: null
+    - instrument: "Alto Saxophone"
+      performer: "Brad Leali"
+      person_id: "pbp-bradleali"
+      chair: null
+    - instrument: "Alto Saxophone"
+      performer: "William Campbell"
+      person_id: "110354"
+      chair: null
+    - instrument: "Baritone Saxophone"
+      performer: "Dave Schumacher"
+      person_id: "pbp-daveschumacher"
+      chair: null
+    - instrument: "Drums"
+      performer: "Shannon Powell"
+      person_id: "99496"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Russell Malone"
+      person_id: "96975"
+      chair: null
+    - instrument: "Tenor Saxophone"
+      performer: "Jerry Weldon"
+      person_id: "55045"
+      chair: null
+    - instrument: "Tenor Saxophone"
+      performer: "Ned Goold"
+      person_id: "pbp-nedgoold"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mark Mullins"
+      person_id: "74742"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Lucien Barbarin"
+      person_id: "pbp-lucienbarbarin"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Craig Klein"
+      person_id: "pbp-craigklein"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Roger Ingram"
+      person_id: "pbp-rogeringram"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dan Miller"
+      person_id: "20706"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Leroy Jones"
+      person_id: "66589"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jeremy Davenport"
+      person_id: "pbp-jeremydavenport"
       chair: null
   replacements: []
 box_office:
@@ -160,6 +257,7 @@ sources:
 | --- | --- |
 | Opened | 1990-11-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1990-12-08 |
 | Performances | 13 |
 | Intermissions | 1 |
@@ -183,22 +281,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Benjamin Jonah Wolfe |
 | conductor | Marc Shaiman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Layton |
 | director | Joe Layton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Marilyn Lowey |
+| Scenic Design | John Falabella |
 | lighting designer | Marilyn Lowey |
 | scenic designer | John Falabella |
 
@@ -206,6 +312,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Executive Producer | Ann Marie Wilkins |
+| General Manager | Ann Marie Wilkins |
+| General Press Representative | Radio City Music Hall Productions |
+| Producer | Edward J. Micone, Jr., James L Nederlander, Radio City Music Hall Productions, Scott Sanders |
 | advertising | Inc. Serino Coyne |
 | executive producer | Ann Marie Wilkins |
 | producer | James L Nederlander |
@@ -216,12 +327,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Tracey Freeman |
+| Wardrobe | Alexander Julian |
 | stage manager | Tracey Freeman |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Alto Saxophone | Brad Leali, William Campbell |
+| Baritone Saxophone | Dave Schumacher |
+| Bass | Benjamin Jonah Wolfe |
+| Drums | Shannon Powell |
+| Guitar | Russell Malone |
+| Tenor Saxophone | Jerry Weldon, Ned Goold |
+| Trombone | Craig Klein, Lucien Barbarin, Mark Mullins |
+| Trumpet | Dan Miller, Jeremy Davenport, Leroy Jones, Roger Ingram |
 | bass | Benjamin Jonah Wolfe |
 | drums | Shannon Powell |
 | guitar | Russell Malone |
@@ -233,6 +354,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Conducted | Marc Shaiman |
+| Tour Manager | Jack Hylen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

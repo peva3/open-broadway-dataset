@@ -119,6 +119,7 @@ In staging this production, producers of the first Little Show chose a cast of u
 | --- | --- |
 | Opened | 1930-09-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 63 |
 | Intermissions | 1 |
@@ -137,6 +138,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

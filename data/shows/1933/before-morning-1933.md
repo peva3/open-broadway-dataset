@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-02-09"
-  closing: null
+  closing: "1933-03-01"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1933-02-09"
-      end: null
+      end: "1933-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -115,12 +115,26 @@ people:
       role: "director (staging)"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "direction"
+      role: "Staging"
+      name: "William B Friedlander"
+      person_id: "110202"
     - department: "design"
       role: "scenic designer"
       name: "Karl Amend"
       person_id: "61876"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
   producers:
     - role: "producer"
+      name: "John G Norman"
+      person_id: "57506"
+    - role: "Producer"
+      name: "Albert Bannister"
+      person_id: "2009"
+    - role: "Producer"
       name: "John G Norman"
       person_id: "57506"
   crew: []
@@ -158,7 +172,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -198,12 +211,13 @@ Arthur Hoerl, from the 1933 Broadway play of the same name by Edward and Edna Ri
 | --- | --- |
 | Opened | 1933-02-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-03-01 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -231,6 +245,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,18 +257,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William B Friedlander |
 | director (staging) | William B Friedlander |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Karl O Amend |
 | scenic designer | Karl Amend |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert Bannister, John G Norman |
 | producer | John G Norman |
 
 ## Stage Crew
@@ -265,6 +286,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edna G Riley, Edward P. Riley |
 | playwright | Edna G Riley |
 
 ## Box Office
@@ -285,7 +307,6 @@ Actress Elsie Manning is engaged to Horace Baker, but has also been in a romanti
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

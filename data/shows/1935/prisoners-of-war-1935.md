@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-01-28"
-  closing: null
+  closing: "1935-02-01"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1935-01-28"
-      end: null
+      end: "1935-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Croz"
+      performer: "Alfred A Hesse"
+      person_id: "2855"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,11 +115,22 @@ people:
       role: "director (staging)"
       name: "Frank Merlin"
       person_id: "35770"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Merlin"
+      person_id: "35770"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+  producers:
+    - role: "Producer"
+      name: "Frank Merlin"
+      person_id: "35770"
   crew: []
   orchestra: []
   replacements: []
@@ -149,7 +167,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -179,12 +196,13 @@ sources:
 | --- | --- |
 | Opened | 1935-01-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-02-01 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -196,6 +214,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Captain Conrad | Barton Hepburn |
 | Captain Rickman | Charles McClelland |
+| Dr. Croz | Alfred A Hesse |
 | Dr. Croz | Alfred Hesse |
 | Jellerton | John Parrish |
 | Lieutenant Adelby | Francis Compton |
@@ -211,6 +230,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -219,17 +242,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Merlin |
 | director (staging) | Frank Merlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Frank Merlin |
 
 ## Stage Crew
 
@@ -243,6 +270,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | J R Ackerly |
 | playwright | J R Ackerly |
 
 ## Box Office
@@ -263,7 +291,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

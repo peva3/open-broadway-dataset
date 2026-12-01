@@ -261,6 +261,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Racy Green"
+      performer: "Gerald De La Fontaine"
+      person_id: "pbp-geralddelafontaine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective"
+      performer: "James Williams"
+      person_id: "pbp-jameswilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -269,10 +283,21 @@ people:
       role: "director (staging)"
       name: "J A Smith"
       person_id: "49234"
+    - department: "direction"
+      role: "Director"
+      name: "J Augustus Smith"
+      person_id: "49264"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Negro Theatre Unit of the Federal Theatre Project of the WPA"
+      person_id: "pbp-negrotheatreunitofthefederaltheatreprojectofthewpa"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Negro Theatre Unit of the Federal Theatre Project of the WPA"
+      person_id: "pbp-negrotheatreunitofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -338,6 +363,7 @@ sources:
 | --- | --- |
 | Opened | 1937-06-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-07-31 |
 | Performances | 55 |
 | Intermissions | 0 |
@@ -367,6 +393,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Ollie Simmons |
 | Defense Attorney | George Nixon |
 | Detective | Edward Fleischer |
+| Detective | James Williams |
 | Dreamy Dale | Robert Veritch |
 | First Bodyguard | Sidney Easton |
 | First Guard | Steve Horn |
@@ -382,6 +409,7 @@ No pre-Broadway engagement recorded.
 | Phil Lawrence | Maurice Ellis |
 | Prosecuting Attorney | Bertram Miller |
 | Racy Green | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Racy Green | Gerald De La Fontaine |
 | Rev. Stowe | J Louis Johnson |
 | Second Bodyguard | Walter Duke |
 | Second Guard | Patrick McCullough |
@@ -393,6 +421,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -401,16 +433,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | J Augustus Smith |
 | director (staging) | J A Smith |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Negro Theatre Unit of the Federal Theatre Project of the WPA |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Negro Theatre Unit of the Federal Theatre Project of the WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -425,6 +461,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George MacEntee |
 | playwright | George MacEntee |
 
 ## Box Office

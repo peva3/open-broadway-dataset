@@ -170,6 +170,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "John; Old Villager"
+      performer: "Harron Gordon"
+      person_id: "43699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Ken Leroy"
+      person_id: "63185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgius"
+      performer: "Royal Dana Tracey"
+      person_id: "pbp-royaldanatracey"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,6 +199,14 @@ people:
       role: "composer"
       name: "Joseph Wood"
       person_id: "60116"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph Wood"
+      person_id: "60116"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Bein"
+      person_id: "2017"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
@@ -186,7 +215,21 @@ people:
       role: "costume designer"
       name: "Grace Houston"
       person_id: "41564"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
+  producers:
+    - role: "Producer"
+      name: "Albert Bein"
+      person_id: "2017"
+    - role: "Producer"
+      name: "Frederick Fox"
+      person_id: "36919"
   crew: []
   orchestra: []
   replacements: []
@@ -252,6 +295,7 @@ sources:
 | --- | --- |
 | Opened | 1943-09-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-09-25 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -272,7 +316,9 @@ No pre-Broadway engagement recorded.
 | Colonel Reinicke | Hunter Gardner |
 | General von Obermann | Ed Begley |
 | Georgius | Dana Tracy |
+| Georgius | Royal Dana Tracey |
 | Helen | Naya Grecia |
+| John; Old Villager | Harron Gordon |
 | Kyra Maria | Beatrice De Neergaard |
 | Lambros | Karl Weber |
 | Lieutenant Werner | Stefan Schnabel |
@@ -283,6 +329,7 @@ No pre-Broadway engagement recorded.
 | Schoolteacher | Charles Kuhn |
 | Sentry | George Dice |
 | Sergeant Hauptmann | Richard Basehart |
+| Steve | Ken Leroy |
 | Steve | Kenneth Le Roy |
 | Thanos | John Buckwalter |
 | Village Elder | Lester Alden |
@@ -294,26 +341,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Joseph Wood |
 | composer | Joseph Wood |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Albert Bein |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Grace Houston |
+| Scenic Design | Frederick Fox |
 | costume designer | Grace Houston |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Albert Bein, Frederick Fox |
 
 ## Stage Crew
 
@@ -327,6 +385,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Albert Bein, Charles Paver |
+| Writer | Albert Bein, Mary Bein |
 | playwright | Albert Bein |
 
 ## Box Office

@@ -86,12 +86,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Gerald Lyman"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kent Smith"
+      person_id: "63525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Baxley"
+      person_id: "8128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dick York"
+      person_id: "23545"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -102,15 +134,39 @@ people:
       role: "costume designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "assistant stage manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Assistant Stage Manager"
       name: "Howard Fischer"
       person_id: "47406"
   orchestra: []
@@ -256,6 +312,7 @@ Bus Stop was adapted as a 1956 film of the same name, directed by Joshua Logan a
 | --- | --- |
 | Opened | 1955-03-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-04-21 |
 | Performances | 478 |
 | Intermissions | 0 |
@@ -275,8 +332,12 @@ No pre-Broadway engagement recorded.
 | Carl | Patrick McVey |
 | Cherie | Kim Stanley |
 | Dr. Gerald Lyman | Anthony Ross |
+| Dr. Gerald Lyman | Anthony Ross |
 | Elma Duckworth | Phyllis Love |
 | Grace Hoylard | Elaine Stritch |
+| Unnamed role | Dick York |
+| Unnamed role | Kent Smith |
+| Unnamed role | Barbara Baxley |
 | Virgil Blessing | Crahan Denton |
 | Will Masters | Lou Polan |
 
@@ -286,6 +347,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -294,12 +359,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Morrison |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Boris Aronson |
 | costume designer | Paul Morrison |
 | scenic designer | Boris Aronson |
 
@@ -307,6 +376,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Casting | Terry Fay |
+| Company Manager | Oscar E Olesen |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Barry Hyams |
+| Press Assistant | Lila Glaser King |
+| Press Representative | Barry Hyams, Robert Hector |
+| Producer | Robert Whitehead, Roger L Stevens |
 | advertising | Fred Golden |
 | casting | Terry Fay |
 | company manager | Oscar Olesen |
@@ -318,6 +395,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Howard Fischer |
+| Production Stage Manager | Frederic de Wilde |
 | assistant stage manager | Howard Fischer |
 | production stage manager | Frederic de Wilde |
 
@@ -329,6 +408,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
+| Writer | William Inge |
 | assistant to mr. aronson | Lisa Jalowetz |
 | playwright | William Inge |
 | theatre owner / operator | J J Shubert |

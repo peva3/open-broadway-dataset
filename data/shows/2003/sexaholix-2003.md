@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2003-11-11"
       end: "2003-12-07"
@@ -37,12 +37,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "John Leguizamo"
+      person_id: "57967"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Peter Askin"
+      person_id: "89004"
+    - department: "direction"
+      role: "Director"
       name: "Peter Askin"
       person_id: "89004"
     - department: "design"
@@ -53,12 +64,29 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer"
       name: "Tate Entertainment Group"
       person_id: "103110"
+    - role: "Producer"
+      name: "Tate Entertainment Group"
+      person_id: "103110"
   crew:
     - role: "production stage manager"
+      name: "Arabella Powell"
+      person_id: "6431"
+    - role: "Production Stage Manager"
+      name: "Arabella Powell"
+      person_id: "6431"
+    - role: "Stage Manager"
       name: "Arabella Powell"
       person_id: "6431"
   orchestra: []
@@ -137,7 +165,7 @@ sources:
 
 # Sexaholix
 
-*Original play · opened 11 November 2003 at the Broadway Theatre (Broadway), New York*
+*Original play · opened 11 November 2003 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -145,11 +173,12 @@ sources:
 | --- | --- |
 | Opened | 2003-11-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2003-12-07 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -160,6 +189,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Performer | John Leguizamo |
 | Performers | John Leguizamo |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -167,6 +197,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -176,12 +210,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Askin |
 | director | Peter Askin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Kevin Adams |
+| Sound Design | T Richard Fitzgerald |
 | lighting designer | Kevin Adams |
 | sound designer | T Richard Fitzgerald |
 
@@ -189,6 +226,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jim Weiner, Lawrence Weiner And Associates |
+| Company Manager | Jill Bowman |
+| General Manager | Paul Morer |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | The Karpel Group |
+| Press Representative | Jim Randolph |
+| Producer | Tate Entertainment Group |
 | advertising | Jim Weiner |
 | marketing | The Karpel Group |
 | producer | Tate Entertainment Group |
@@ -197,6 +241,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arabella Powell |
+| Stage Manager | Arabella Powell |
 | production stage manager | Arabella Powell |
 
 ## Orchestra
@@ -207,6 +253,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Rob Tannenbaum, Stephen Chbosky |
+| Costume Consultant | Santiago |
+| Music Consultant | Tony Touch |
+| Writer | John Leguizamo |
 | additional material | Rob Tattenbaum |
 | playwright | John Leguizamo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

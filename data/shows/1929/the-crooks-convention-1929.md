@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-18"
-  closing: null
+  closing: "1929-09-30"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1929-09-18"
-      end: null
+      end: "1929-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -191,6 +191,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "The \"Yellow Kid\""
+      performer: "Thomas Blake"
+      person_id: "104360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Jones"
+      performer: "Helen Dumas"
+      person_id: "45149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill; Sam Raynor"
+      performer: "John O Hewitt"
+      person_id: "58266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballot Box Sam; Sergeant McConnell"
+      performer: "Frank Horton"
+      person_id: "35578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve; Steve"
+      performer: "Pat Kane"
+      person_id: "86813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James J. Timmons"
+      performer: "Joseph F Sweeney"
+      person_id: "59585"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,8 +241,15 @@ people:
       role: "director"
       name: "Leo Donnelly"
       person_id: "66061"
+    - department: "direction"
+      role: "Director"
+      name: "Leo Donnelly"
+      person_id: "66061"
   producers:
     - role: "producer"
+      name: "Irving Lande"
+      person_id: "48775"
+    - role: "Producer"
       name: "Irving Lande"
       person_id: "48775"
   crew: []
@@ -239,7 +288,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -269,12 +317,13 @@ sources:
 | --- | --- |
 | Opened | 1929-09-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-09-30 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -287,14 +336,18 @@ No pre-Broadway engagement recorded.
 | "Big Jennie" | Eleanor Hicks |
 | "Revival" Hunt | Stuart Fox |
 | Abigail Hart | Louise Perine |
+| Alice Jones | Helen Dumas |
 | Alice Jones | Helene Dumas |
 | Badger Kate | Kay Mallory |
 | Ballot Box Sam | Frank Horton |
+| Ballot Box Sam; Sergeant McConnell | Frank Horton |
+| Bill; Sam Raynor | John O Hewitt |
 | Captain Jennings | Clifton Self |
 | Edward J. Harrington | Joseph Sweeney |
 | Jack Manners | John Burkell |
 | Jake Sternberg | Milton C Herman |
 | James J. Timmons | William Thompson |
+| James J. Timmons | Joseph F Sweeney |
 | Judge Console | OT Burke |
 | Lifting Nell | Natalie Frees |
 | Mazarin | J Carrol Naish |
@@ -305,6 +358,8 @@ No pre-Broadway engagement recorded.
 | Senator Stevens, "Big Bill" | Joseph Burton |
 | Smith | Charles Slattery |
 | Steve | Pat Kane |
+| Steve; Steve | Pat Kane |
+| The "Yellow Kid" | Thomas Blake |
 | The "Yellow Kid" | Tom Blake |
 | Tim Doonan | James T Ford |
 
@@ -314,6 +369,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -322,6 +381,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leo Donnelly |
 | director | Leo Donnelly |
 
 ## Design
@@ -332,6 +392,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Irving Lande |
 | producer | Irving Lande |
 
 ## Stage Crew
@@ -346,6 +407,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Somers Roche |
 | playwright | Arthur Somers Roche |
 
 ## Box Office
@@ -366,7 +428,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

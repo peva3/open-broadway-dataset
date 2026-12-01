@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-09-24"
-  closing: null
+  closing: "1928-12-01"
 counts:
   previews: null
   performances: 80
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1928-09-24"
-      end: null
+      end: "1928-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -226,6 +226,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Priv. Chickopopolis"
+      performer: "T. F. Benson"
+      person_id: "pbp-tfbenson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Sergeant Michael Gilhooley"
+      performer: "Clyde Franklin"
+      person_id: "19209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid Swanson"
+      performer: "Gene Raymond"
+      person_id: "38023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brinkerhoff"
+      performer: "Capt. Herman Lehmann"
+      person_id: "pbp-capthermanlehmann"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Von Stoch"
+      performer: "Col. Edmund Loewe"
+      person_id: "pbp-coledmundloewe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Ringling"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Von Bergen"
+      performer: "Major S. Albon Rumann"
+      person_id: "pbp-majorsalbonrumann"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An M.P."
+      performer: "Charles Peters"
+      person_id: "82669"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -234,7 +290,17 @@ people:
       role: "director (staging)"
       name: "Albert Lewis"
       person_id: "2146"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Albert Lewis"
+      person_id: "2146"
+  producers:
+    - role: "Producer"
+      name: "Albert Lewis"
+      person_id: "2146"
+    - role: "Producer"
+      name: "Sam H Harris"
+      person_id: "98098"
   crew: []
   orchestra: []
   replacements: []
@@ -271,7 +337,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -301,12 +366,13 @@ sources:
 | --- | --- |
 | Opened | 1928-09-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-01 |
 | Performances | 80 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -317,39 +383,51 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | An M.P. | Charles Peters |
+| An M.P. | Charles Peters |
 | Bob Elkins | Edward Leiter |
 | Brinkerhoff | Herman Lehmann |
+| Brinkerhoff | Capt. Herman Lehmann |
 | Captain Conroy | Charles Wilson |
 | Civilian Officer | Frank Spelvin |
 | Corporal Ringling | "ii" Paul O'Brien |
+| Corporal Ringling | Paul O’Brien |
 | Dr. Hayman | Ted Athey |
 | Eddie Rosen | George Jessel |
 | Emily Rosen | Shirley Booth |
 | First German Guard | Harry Von Zynda |
+| First Sergeant Michael Gilhooley | Clyde Franklin |
 | First Sergeant Michael Gilhooley | Clyde Franklyn |
 | German Operator | Lieut Paul Schultz |
 | German Sargeant | Lieut Hans Golle |
 | Herman Wagner | Paul Ker |
 | Major Von Stoch | Edmund Loewe |
+| Major Von Stoch | Col. Edmund Loewe |
 | Mr. King of the Y.M.C.A. | Edwin Jerome |
 | Mrs. James Perkins | Patricia Kenny |
 | Mrs. Rosen | Clara Langsner |
 | Priv. Chickopopolis | HC Warren |
 | Priv. Chickopopolis | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Priv. Chickopopolis | T. F. Benson |
 | Priv. Harris Winters | Joseph Latham |
 | Priv. Higgenbotham | Peter K Hawley |
 | Priv. James Perkins | William Gargan |
 | Sally Moss | Lola Lane |
 | Second German Guard | Carl Worms |
+| Sid Swanson | Gene Raymond |
 | Sid Swanson | Raymond Guion |
 | Social Worker | Eda Heinemann |
 | Third German Guard | Harry Bass |
+| Von Bergen | Major S. Albon Rumann |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -359,6 +437,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Albert Lewis |
 | director (staging) | Albert Lewis |
 
 ## Design
@@ -367,7 +446,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Albert Lewis, Sam H Harris |
 
 ## Stage Crew
 
@@ -381,6 +462,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bella Spewack, George Jessel, Sam Spewack |
 | playwright | Bella Spewack |
 
 ## Box Office
@@ -401,7 +483,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

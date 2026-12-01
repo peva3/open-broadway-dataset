@@ -205,6 +205,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Senator; Second Cypriot Soldier"
+      performer: "Ronald Bishop"
+      person_id: "95728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Venice; Gratiano"
+      performer: "Louis Lytton"
+      person_id: "69178"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,14 +227,29 @@ people:
       role: "director (staging)"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Staging"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "scenic designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Lighting Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -294,6 +323,7 @@ Othello has been one of Shakespeare's most popular plays, both among playgoers a
 | --- | --- |
 | Opened | 1945-05-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-06-10 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -313,6 +343,7 @@ No pre-Broadway engagement recorded.
 | Brabantio | Francis Compton |
 | Cassio | Ralph Clanton |
 | Desdemona | Uta Hagen |
+| Duke of Venice; Gratiano | Louis Lytton |
 | Emilia | Edith King |
 | Ensemble | Virginia Mattis |
 | Ensemble | William Sandy |
@@ -323,6 +354,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Leser |
 | Ensemble | Robinson Stone |
 | First Cypriot Soldier | Jay Brassfield |
+| First Senator; Second Cypriot Soldier | Ronald Bishop |
 | Gratiano | Louis Lytton |
 | Iago | José Ferrer |
 | Lodovico | Philip Huston |
@@ -341,6 +373,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -349,18 +385,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Robert Edmond Jones |
+| Scenic Design | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -375,6 +415,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Margaret Webster |
+| Music | Tom Bennett |
+| Playwright | William Shakespeare |
+| Produced In Association with | John Haggott |
 | playwright | William Shakespeare |
 
 ## Box Office

@@ -268,6 +268,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Baron Franz Schober"
+      performer: "Roy Cropper"
+      person_id: "96504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Domeyer; Waiter"
+      performer: "Walter Johnson"
+      person_id: "109141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kranz"
+      performer: "Douglas Leavitt"
+      person_id: "25703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greta"
+      performer: "Jacqueline Susann"
+      person_id: "50988"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -280,10 +308,26 @@ people:
       role: "musical director"
       name: "Pierre De Reeder"
       person_id: "90161"
+    - department: "music"
+      role: "Composer"
+      name: "Franz Schubert"
+      person_id: "36254"
+    - department: "music"
+      role: "Musical Director"
+      name: "Pierre Dereeder"
+      person_id: "90164"
     - department: "direction"
       role: "director"
       name: "J J Shubert"
       person_id: "49550"
+    - department: "direction"
+      role: "Director"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - department: "direction"
+      role: "Choreography"
+      name: "Carthay"
+      person_id: "pbp-carthay"
     - department: "design"
       role: "costume designer"
       name: "Inc. Stage Costumes"
@@ -292,8 +336,19 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stage Costumes, Inc."
+      person_id: "pbp-stagecostumesinc"
   producers:
     - role: "producer"
+      name: "The Shuberts"
+      person_id: "103909"
+    - role: "Producer"
       name: "The Shuberts"
       person_id: "103909"
   crew: []
@@ -373,6 +428,7 @@ Blossom Time (1940 film), a Swedish drama film
 | --- | --- |
 | Opened | 1943-09-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-10-09 |
 | Performances | 47 |
 | Intermissions | 1 |
@@ -388,6 +444,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Baron Franz Schober | Roy Cropper |
 | Bella Bruna | Helene Arthur |
 | Binder | John O'Neill |
 | Chorus | Vira Stowe |
@@ -405,11 +462,14 @@ No pre-Broadway engagement recorded.
 | Dancer | Aura Vainio |
 | Dancer | Monna Montes |
 | Domeyer | Walter Johnson |
+| Domeyer; Waiter | Walter Johnson |
 | Erkmann | George Beach |
 | Flower Girl | Helen Thompson |
 | Franz Schubert | Alexander Gray |
 | Fritzi | Adelaide Bishop |
+| Greta | Jacqueline Susann |
 | Kitzi | Loraine Manners |
+| Kranz | Douglas Leavitt |
 | Kuepelweiser | Nord Cornell |
 | Mitzi | Barbara Scully |
 | Mrs. Coberg | Pamela Dow |
@@ -429,10 +489,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Franz Schubert |
+| Musical Director | Pierre Dereeder |
 | bookwriter/lyricist | "i" Dorothy Donnelly |
 | musical director | Pierre De Reeder |
 
@@ -440,12 +506,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Carthay |
+| Director | JJ Shubert |
 | director | J J Shubert |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stage Costumes, Inc. |
+| Scenic Design | Watson Barratt |
 | costume designer | Inc. Stage Costumes |
 | scenic designer | Watson Barratt |
 
@@ -453,6 +523,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Shuberts |
 | producer | The Shuberts |
 
 ## Stage Crew
@@ -467,6 +538,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dorothy Donnelly |
+| Lyrics | Dorothy Donnelly |
+| Music | Sigmund Romberg |
+| Music Selection and Arrangement | Heinrich Berte |
+| Source Material | Dr. A. M. Willner, Heinz Reichert, Rainer Bartsch |
 | bookwriter | Dorothy Donnelly |
 | source material (based on arrangements) | Heinrich Berte |
 | source material (based on music) | Franz Schubert |

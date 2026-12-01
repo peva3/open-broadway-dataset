@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-10-16"
   opening: "2001-10-28"
   closing: "2001-12-30"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2001-10-28"
       end: "2001-12-30"
@@ -142,7 +142,57 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ana Maria Andricain"
+      person_id: "4467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeline Bassett"
+      performer: "Rebecca Watson"
+      person_id: "91909"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Honoria Glossop; Madeline Bassett; Stiffy Byng"
+      performer: "Cristin Mortenson"
+      person_id: "20052"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bertie Wooster; Bingo Little; Gussie Fink-Nottle"
+      performer: "Jamison Stern"
+      person_id: "52376"
+      covers: null
+      start: null
+      end: null
+    - character: "Bertie Wooster; Bingo Little; Gussie Fink-Nottle"
+      performer: "Tom Ford"
+      person_id: "105394"
+      covers: null
+      start: null
+      end: null
+    - character: "Honoria Glossop; Madeline Bassett; Stiffy Byng"
+      performer: "Molly Renfroe"
+      person_id: "81563"
+      covers: null
+      start: null
+      end: null
+    - character: "Cyrus Budge III (Junior); Harold \"Stinker\" Pinker; Jeeves; Sir Watkyn Bassett"
+      performer: "David Edwards"
+      person_id: "21694"
+      covers: null
+      start: null
+      end: null
+    - character: "Cyrus Budge III (Junior); Harold \"Stinker\" Pinker; Jeeves; Sir Watkyn Bassett"
+      performer: "Court Whisman"
+      person_id: "19888"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -162,6 +212,22 @@ people:
       role: "musical supervisor"
       name: "Michael O'Flaherty"
       person_id: "79021"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael O'Flaherty"
+      person_id: "79021"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "F Wade Russo"
+      person_id: "33301"
+    - department: "music"
+      role: "Orchestrations"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Michael O'Flaherty"
+      person_id: "79021"
     - department: "direction"
       role: "director"
       name: "Alan Ayckbourn"
@@ -172,6 +238,14 @@ people:
       person_id: "44887"
     - department: "direction"
       role: "choreographer"
+      name: "Sheila Carter"
+      person_id: "99619"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
+    - department: "direction"
+      role: "Choreographer"
       name: "Sheila Carter"
       person_id: "99619"
     - department: "design"
@@ -194,10 +268,37 @@ people:
       role: "scenic designer"
       name: "Roger Glossop"
       person_id: "95386"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Roger Glossop"
+      person_id: "95386"
+    - department: "design"
+      role: "Costume Design"
+      name: "Louise Belson"
+      person_id: "69358"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mick Hughes"
+      person_id: "79470"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard Ryan"
+      person_id: "93106"
+    - department: "design"
+      role: "Hair Design"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Kurt Fischer"
+      person_id: "64212"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Goodspeed Opera House"
+      person_id: "pbp-thegoodspeedoperahouse"
   crew:
     - role: "production stage manager"
       name: "Daniel S Rosokoff"
@@ -208,6 +309,15 @@ people:
     - role: "stage manager"
       name: "Nancy Elizabeth Vest"
       person_id: "83471"
+    - role: "Production Stage Manager"
+      name: "Daniel S Rosokoff"
+      person_id: "21055"
+    - role: "Stage Manager"
+      name: "Nancy Elizabeth Vest"
+      person_id: "83471"
+    - role: "Assistant Stage Manager"
+      name: "Jamison Stern"
+      person_id: "52376"
   orchestra:
     - instrument: "drums/percussion"
       performer: "Brad Flickinger"
@@ -224,6 +334,30 @@ people:
     - instrument: "guitar"
       performer: "Jack Cavari"
       person_id: "50133"
+      chair: null
+    - instrument: "Piano"
+      performer: "Michael O'Flaherty"
+      person_id: "79021"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "F Wade Russo"
+      person_id: "33301"
+      chair: null
+    - instrument: "Bass"
+      performer: "Brian Cassier"
+      person_id: "12813"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Brad Flickinger"
+      person_id: "12564"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jack Cavari"
+      person_id: "50133"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Edward Salkin"
+      person_id: "28268"
       chair: null
   replacements: []
 box_office:
@@ -309,11 +443,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -338,7 +470,7 @@ sources:
 
 # By Jeeves
 
-*Original musical · opened 28 October 2001 at the Hayes Theatre, New York*
+*Original musical · opened 28 October 2001 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -350,12 +482,13 @@ Premiering on April 22, 1975, at Her Majesty's Theatre in London, the show flopp
 | Field | Value |
 | --- | --- |
 | Opened | 2001-10-28 |
-| Previewed from | — |
+| Previewed from | 2001-10-16 |
+| Previews | unknown |
 | Closed | 2001-12-30 |
 | Performances | 73 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -375,6 +508,7 @@ No pre-Broadway engagement recorded.
 | Honoria Glossop | Donna Lynne Champlin |
 | Jeeves | Martin Jarvis |
 | Madeline Bassett | Becky Watson |
+| Madeline Bassett | Rebecca Watson |
 | Other Personage | Tom Ford |
 | Other Personage | Court Whisman |
 | Other Personage | Molly Renfroe |
@@ -382,17 +516,33 @@ No pre-Broadway engagement recorded.
 | Performer | Jamison Stern |
 | Sir Watkyn Bassett | Sam Tsoutsouvas |
 | Stiffy Byng | Emily Loesser |
+| Unnamed role | Ana Maria Andricain |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bertie Wooster; Bingo Little; Gussie Fink-Nottle | Tom Ford | Understudy/Swing |
+| Cyrus Budge III (Junior); Harold "Stinker" Pinker; Jeeves; Sir Watkyn Bassett | Court Whisman | Understudy/Swing |
+| Cyrus Budge III (Junior); Harold "Stinker" Pinker; Jeeves; Sir Watkyn Bassett | David Edwards | Understudy/Swing |
+| Honoria Glossop; Madeline Bassett; Stiffy Byng | Molly Renfroe | Understudy/Swing |
+| Swing; Bertie Wooster; Bingo Little; Gussie Fink-Nottle | Jamison Stern | Understudy/Swing |
+| Swing; Honoria Glossop; Madeline Bassett; Stiffy Byng | Cristin Mortenson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | F Wade Russo |
+| Musical Director | Michael O'Flaherty |
+| Musical Supervisor | Michael O'Flaherty |
+| Orchestrations | David Cullen |
 | associate conductor | F Wade Russo |
 | composer | Andrew Lloyd+Webber |
 | music arranger | Andrew Lloyd+Webber |
@@ -402,6 +552,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Sheila Carter |
+| Director | Alan Ayckbourn |
 | assistant to the director | Heather Stoney |
 | choreographer | Sheila Carter |
 | director | Alan Ayckbourn |
@@ -410,6 +562,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Kurt Fischer |
+| Costume Design | Louise Belson |
+| Hair Design | Bobby H Grayson |
+| Lighting Design | Mick Hughes |
+| Scenic Design | Roger Glossop |
+| Sound Design | Richard Ryan |
 | costume designer | Louise Belson |
 | hair designer | Bobby H Grayson |
 | lighting designer | Mick Hughes |
@@ -420,6 +578,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Sarah Hughes, Warren Pincus |
+| Company Manager | Bruce Kagel |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Barlow Hartman |
+| Marketing | The Walton Group |
+| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
+| Producer | The Goodspeed Opera House |
 | advertising | Inc. Serino Coyne |
 | casting | Warren Pincus |
 | company manager | Bruce Kagel |
@@ -432,6 +598,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jamison Stern |
+| Production Stage Manager | Daniel S Rosokoff |
+| Stage Manager | Nancy Elizabeth Vest |
 | assistant stage manager | Jamison Stern |
 | production stage manager | Daniel S Rosokoff |
 | stage manager | Nancy Elizabeth Vest |
@@ -440,6 +609,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Brian Cassier |
+| Drums/Percussion | Brad Flickinger |
+| Guitar | Jack Cavari |
+| Keyboard | F Wade Russo |
+| Piano | Michael O'Flaherty |
+| Reeds | Edward Salkin |
 | bass | Brian Cassier |
 | drums/percussion | Brad Flickinger |
 | guitar | Jack Cavari |
@@ -449,6 +624,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the "Jeeves" Stories | P G Wodehouse |
+| Book | Alan Ayckbourn |
+| Conducted | Michael O'Flaherty |
+| Dance Captain | Ian Knauer |
+| First Performance in May 1996 | The Stephen Joseph Theatre |
+| Lyrics | Alan Ayckbourn |
+| Music | Andrew Lloyd+Webber |
+| Music Arrangements | Andrew Lloyd+Webber, David Cullen |
+| Musical Coordinator | John Miller |
+| Photographer | Suellen Fitzsimmons |
+| Previously Produced | Geffen Playhouse, The Goodspeed Opera House, The John F. Kennedy Center for the Performing Arts |
+| Produced Original London Production | The Really Useful White Company, Inc. |
+| Production Originated | The Pittsburgh Public Theatre |
+| Production Supervisor | O'Donovan &amp; Bradford |
+| Technical Supervisor | O'Donovan &amp; Bradford |
 | bookwriter | Alan Ayckbourn |
 | dance captain | Ian Knauer |
 | musical coordinator | John Miller |
@@ -488,14 +678,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

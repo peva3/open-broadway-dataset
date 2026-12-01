@@ -192,7 +192,71 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Soldier; Tormentor"
+      performer: "George Bernhard"
+      person_id: "38379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier; Tormentor"
+      performer: "D Bradley Jones"
+      person_id: "20305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle; First Priest"
+      performer: "Doug Lucas"
+      person_id: "25595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle; Second Priest"
+      performer: "Richard Tolin"
+      person_id: "93201"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ensemble"
+      performer: "Alan Blair"
+      person_id: "1767"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Kelly Carrol"
+      person_id: "63076"
+      covers: null
+      start: null
+      end: null
+    - character: "Caiaphas"
+      performer: "Doug Lucas"
+      person_id: "25595"
+      covers: null
+      start: null
+      end: null
+    - character: "Judas Iscariot; Pontius Pilate"
+      performer: "Steve Schochet"
+      person_id: "101589"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Magdalene"
+      performer: "Freida Ann Williams"
+      person_id: "37142"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesus of Nazareth"
+      performer: "Randy Wilson"
+      person_id: "91394"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -208,6 +272,10 @@ people:
       role: "lyricist"
       name: "Tim Rice"
       person_id: "104990"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Rebic"
+      person_id: "24357"
     - department: "direction"
       role: "choreographer"
       name: "Kelly Carrol"
@@ -216,12 +284,31 @@ people:
       role: "director"
       name: "William Daniel Grey"
       person_id: "110468"
+    - department: "direction"
+      role: "Director"
+      name: "William Daniel Grey"
+      person_id: "110468"
+    - department: "direction"
+      role: "Original Broadway Director"
+      name: "Tom O'Horgan"
+      person_id: "105542"
+    - department: "direction"
+      role: "Choreography and Movement"
+      name: "Kelly Carrol"
+      person_id: "63076"
     - department: "design"
       role: "sound designer"
       name: "John Cevetello"
       person_id: "57105"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Cevetello"
+      person_id: "57105"
   producers:
     - role: "producer"
+      name: "Hal Zeiger"
+      person_id: "42949"
+    - role: "Producer"
       name: "Hal Zeiger"
       person_id: "42949"
   crew:
@@ -234,6 +321,15 @@ people:
     - role: "stage manager"
       name: "Rick Ralston"
       person_id: "93351"
+    - role: "Production Stage Manager"
+      name: "Chuck Linker"
+      person_id: "18220"
+    - role: "Stage Manager"
+      name: "Rick Ralston"
+      person_id: "93351"
+    - role: "Assistant Stage Manager"
+      name: "Alan Blair"
+      person_id: "1767"
   orchestra: []
   replacements: []
 box_office:
@@ -265,11 +361,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -305,6 +399,7 @@ Initially unable to get backing for a stage production, the composers released t
 | --- | --- |
 | Opened | 1977-11-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1978-02-12 |
 | Performances | 96 |
 | Intermissions | 1 |
@@ -325,6 +420,8 @@ No pre-Broadway engagement recorded.
 | Apostle | Doug Lucas |
 | Apostle | Ken Samuels |
 | Apostle | Lennie Del Duca |
+| Apostle; First Priest | Doug Lucas |
+| Apostle; Second Priest | Richard Tolin |
 | Caiaphas | Christopher Cable |
 | Ensemble | Alan Blair |
 | Ensemble | Kelly Carrol |
@@ -339,6 +436,8 @@ No pre-Broadway engagement recorded.
 | Simon Zealotes | Bobby London |
 | Soldier | D Bradley Jones |
 | Soldier/Tormenter | George Bernhard |
+| Soldier; Tormentor | D Bradley Jones |
+| Soldier; Tormentor | George Bernhard |
 | Soul Girl | Claudette Washington |
 | Soul Girl | Freida Ann Williams |
 | Soul Girl | Linda Griffin |
@@ -348,12 +447,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Caiaphas | Doug Lucas | Understudy/Swing |
+| Ensemble | Alan Blair | Understudy/Swing |
+| Ensemble | Kelly Carrol | Understudy/Swing |
+| Jesus of Nazareth | Randy Wilson | Understudy/Swing |
+| Judas Iscariot; Pontius Pilate | Steve Schochet | Understudy/Swing |
+| Mary Magdalene | Freida Ann Williams | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Donald Rebic |
 | composer | Andrew Lloyd+Webber |
 | lyricist | Tim Rice |
 | musical director | Don Rebic |
@@ -362,6 +473,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography and Movement | Kelly Carrol |
+| Director | William Daniel Grey |
+| Original Broadway Director | Tom O'Horgan |
 | choreographer | Kelly Carrol |
 | director | William Daniel Grey |
 
@@ -369,12 +483,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Sound Design | John Cevetello |
 | sound designer | John Cevetello |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Artists Associates |
+| Company Manager | Manuel L Levine |
+| Producer | Hal Zeiger |
 | advertising | Artists Associates |
 | company manager | Manuel L Levine |
 | producer | Hal Zeiger |
@@ -383,6 +501,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alan Blair |
+| Production Stage Manager | Chuck Linker |
+| Stage Manager | Rick Ralston |
 | assistant stage manager | Alan Blair |
 | production stage manager | Chuck Linker |
 | stage manager | Rick Ralston |
@@ -395,6 +516,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Tim Rice |
+| Music | Andrew Lloyd+Webber |
+| Originally Produced On Broadway | MCA, Inc. |
+| Originally Produced On Broadway In Association | David Land |
+| Originally produced on Broadway | Robert Stigwood |
 | bookwriter | Tom O'Horgan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | wardobe supervisor | Joan Lucas |
@@ -426,14 +552,13 @@ The remaining apostles fall asleep as Jesus retreats to the Garden of Gethsemane
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-28"
-  closing: null
+  closing: "1929-11-01"
 counts:
   previews: null
   performances: 13
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyric Theatre (Broadway)"
+    - name: "Lyric Theatre"
       city: "New York"
       start: "1929-10-28"
-      end: null
+      end: "1929-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chandra"
+      performer: "WW Sinigh"
+      person_id: "108745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native; Native"
+      performer: "C White"
+      person_id: "13869"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,7 +157,14 @@ people:
       role: "director"
       name: "Charles K Gordon"
       person_id: "16546"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Charles K Gordon"
+      person_id: "16546"
+  producers:
+    - role: "Producer"
+      name: "Charles K Gordon"
+      person_id: "16546"
   crew: []
   orchestra: []
   replacements: []
@@ -180,7 +201,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -202,7 +222,7 @@ sources:
 
 # The Ghost Parade
 
-*Original play · opened 28 October 1929 at the Lyric Theatre (Broadway), New York*
+*Original play · opened 28 October 1929 at the Lyric Theatre, New York*
 
 ## Run
 
@@ -210,12 +230,13 @@ sources:
 | --- | --- |
 | Opened | 1929-10-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-01 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyric Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyric Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -227,6 +248,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Captain Bruce Grey | Evan Thomas |
 | Chandra | W Wana Singh |
+| Chandra | WW Sinigh |
 | District Commissioner John Kent | Stuart Casey |
 | Helen Ainslee | Joan Blaine |
 | Joan Beggs | Ann Johnson |
@@ -239,6 +261,7 @@ No pre-Broadway engagement recorded.
 | Native | KP Howwa |
 | Native | L Boucari |
 | Native | Lou Kintum |
+| Native; Native | C White |
 | Suma Singhi | Clarence Derwent |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -246,6 +269,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -255,6 +282,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles K Gordon |
 | director | Charles K Gordon |
 
 ## Design
@@ -263,7 +291,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Charles K Gordon |
 
 ## Stage Crew
 
@@ -277,6 +307,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hadley Waters |
 | playwright | Hadley Waters |
 
 ## Box Office
@@ -297,7 +328,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

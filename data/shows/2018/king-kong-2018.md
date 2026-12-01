@@ -13,13 +13,13 @@ dates:
   opening: "2018-11-08"
   closing: "2019-08-18"
 counts:
-  previews: null
-  performances: 0
+  previews: 29
+  performances: 322
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2018-11-08"
       end: "2019-08-18"
@@ -303,7 +303,230 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "King's Company; Ensemble"
+      performer: "Mike Baerga"
+      person_id: "79565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King's Company; Ensemble"
+      performer: "Rhaamell Burke-Missouri"
+      person_id: "pbp-rhaamellburkemissouri"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cobra Angel; Ensemble"
+      performer: "Leroy Church"
+      person_id: "66587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cobra Angel; Ensemble"
+      performer: "Peter Chursin"
+      person_id: "89067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King's Company; Ensemble"
+      performer: "Jovan Dansberry"
+      person_id: "60426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Englehorn; Cobra Angel; Ensemble"
+      performer: "Rory Donovan"
+      person_id: "95893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fake Carl; King's Company; Ensemble"
+      performer: "Casey Garvin"
+      person_id: "15236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Kong; Voodoo Operator; Ensemble"
+      performer: "Jon Hoche"
+      person_id: "59033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King's Company; Ensemble"
+      performer: "Gabriel Hyman"
+      person_id: "37439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barman; Cobra Angel; Ensemble"
+      performer: "Harley Jay"
+      person_id: "43185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King's Company; Ensemble"
+      performer: "Marty Lawson"
+      person_id: "75419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voodoo Operator; Ensemble"
+      performer: "Danny Miller"
+      person_id: "21195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cobra Angel; Ensemble"
+      performer: "Jennifer Noble"
+      person_id: "54578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King's Company; Ensemble"
+      performer: "Roberto Olvera"
+      person_id: "95102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jaquez"
+      person_id: "pbp-jaquez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King's Company; Ensemble"
+      performer: "Khadija Tariyan"
+      person_id: "63739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voodoo Operator; Ensemble"
+      performer: "Jacob Williams"
+      person_id: "50907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King's Company; Ensemble"
+      performer: "Lauren Yalango Grant"
+      person_id: "65107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King's Company; Ensemble"
+      performer: "David Yijae"
+      person_id: "22445"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Fake Carl"
+      performer: "Ashley Andrews"
+      person_id: "7465"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Christopher Hampton Grant"
+      person_id: "pbp-christopherhamptongrant"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jonathan Christopher MacMillan"
+      person_id: "59112"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kristen Faith Oei"
+      person_id: "64133"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jena VanElslander"
+      person_id: "54400"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Scott Weber"
+      person_id: "99081"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Warren Yang"
+      person_id: "109560"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "James Retter Duncan"
+      person_id: "52086"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann Darrow"
+      performer: "Kayla Davion"
+      person_id: "62915"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann Darrow"
+      performer: "Jennifer Noble"
+      person_id: "54578"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl Denham; Lumpy"
+      performer: "Rory Donovan"
+      person_id: "95893"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl Denham; Captain Englehorn"
+      performer: "Harley Jay"
+      person_id: "43185"
+      covers: null
+      start: null
+      end: null
+    - character: "Lumpy; Barman"
+      performer: "James T Lane"
+      person_id: "52200"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Englehorn"
+      performer: "Jaquez"
+      person_id: "pbp-jaquez"
+      covers: null
+      start: null
+      end: null
+    - character: "Barman; Fake Carl"
+      performer: "Marty Lawson"
+      person_id: "75419"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -315,6 +538,38 @@ people:
       role: "composer"
       name: "Marius de Vries"
       person_id: "74295"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Gacetta"
+      person_id: "78682"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Andy Grobengieser"
+      person_id: "4870"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Isaac Hayward"
+      person_id: "pbp-isaachayward"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Eddie Perfect"
+      person_id: "26797"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "David Caddick"
+      person_id: "21587"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Michael Gacetta"
+      person_id: "78682"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Christopher Jahnke"
+      person_id: "18099"
+    - department: "music"
+      role: "Associate Musical Arranger"
+      name: "Eldad Guetta"
+      person_id: "pbp-eldadguetta"
     - department: "direction"
       role: "director & choreographer"
       name: "Drew McOnie"
@@ -323,6 +578,46 @@ people:
       role: "aerial and king kong movement director"
       name: "Gavin Robins"
       person_id: "37816"
+    - department: "direction"
+      role: "Directed and Choreographed by"
+      name: "Drew McOnie"
+      person_id: "25826"
+    - department: "direction"
+      role: "Kong/Aerial Movement Director"
+      name: "Gavin Robins"
+      person_id: "37816"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Tara Rubin"
+      person_id: "103088"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Johanna McKeon"
+      person_id: "56696"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Machel Ross"
+      person_id: "pbp-machelross"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Ellenore Scott"
+      person_id: "pbp-ellenorescott"
+    - department: "direction"
+      role: "Associate Aerial & Puppetry Movement Director"
+      name: "Leigh Anne Vizer"
+      person_id: "65817"
+    - department: "direction"
+      role: "Puppetry Director of Original Melbourne Production"
+      name: "Peter Wilson"
+      person_id: "89482"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
+    - department: "direction"
+      role: "Resident Choreographer"
+      name: "Ashley Andrews"
+      person_id: "7465"
     - department: "design"
       role: "set designer"
       name: "Peter England"
@@ -343,6 +638,90 @@ people:
       role: "creature designer"
       name: "Sonny Tilders"
       person_id: "100573"
+    - department: "design"
+      role: "Scenic & Projection Designer"
+      name: "Peter England"
+      person_id: "89130"
+    - department: "design"
+      role: "Creature Designer"
+      name: "Sonny Tilders"
+      person_id: "100573"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Roger Kirk"
+      person_id: "95406"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Video & Projection Imaging Content"
+      name: "Artists in Motion"
+      person_id: "pbp-artistsinmotion"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Mary Hamrick"
+      person_id: "75835"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Dana Radmacher"
+      person_id: "pbp-danaradmacher"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Adrienne Wasserman"
+      person_id: "pbp-adriennewasserman"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Victoria Brennan"
+      person_id: "pbp-victoriabrennan"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Ruey Horng Sun"
+      person_id: "pbp-rueyhorngsun"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Daniel Miele"
+      person_id: "pbp-danielmiele"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
   producers:
     - role: "producer"
       name: "Audrey Wilf"
@@ -365,7 +744,136 @@ people:
     - role: "producer (president emeritus, jujamcyn theaters)"
       name: "Rocco Landesman"
       person_id: "95226"
-  crew: []
+    - role: "Producer"
+      name: "Carmen Pavlovic"
+      person_id: "pbp-carmenpavlovic"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Gerry Ryan"
+      person_id: "pbp-gerryryan"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "Edward Walson"
+      person_id: "28366"
+    - role: "Producer"
+      name: "Benjamin Lowy"
+      person_id: "pbp-benjaminlowy"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Harmonia Holdings"
+      person_id: "pbp-harmoniaholdings"
+    - role: "Producer"
+      name: "Peter Ivany"
+      person_id: "pbp-peterivany"
+    - role: "Producer"
+      name: "Bruce Robert Harris and Jack W. Batman"
+      person_id: "pbp-brucerobertharrisandjackwbatman"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Liebowitz/Grossman/Shields Productions"
+      person_id: "pbp-liebowitzgrossmanshieldsproductions"
+    - role: "Producer"
+      name: "Iris Smith"
+      person_id: "48637"
+    - role: "Producer"
+      name: "Triptyk Studios"
+      person_id: "106183"
+    - role: "Producer"
+      name: "Robert Appel"
+      person_id: "pbp-robertappel"
+    - role: "Producer"
+      name: "Lynne &amp; Marvin Garelick"
+      person_id: "pbp-lynneampmarvingarelick"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "The Nederlander Organization"
+      person_id: "103852"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Audrey Wilf"
+      person_id: "7658"
+    - role: "Producer"
+      name: "Aleri Entertainment"
+      person_id: "pbp-alerientertainment"
+    - role: "Producer"
+      name: "Sanford Robertson"
+      person_id: "98578"
+    - role: "Producer"
+      name: "Darren P. Deverna"
+      person_id: "pbp-darrenpdeverna"
+    - role: "Producer"
+      name: "Jennifer Fischer"
+      person_id: "pbp-jenniferfischer"
+    - role: "Producer"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "Producer"
+      name: "Fantaci/Carusi/Lachowicz"
+      person_id: "pbp-fantacicarusilachowicz"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "42nd.Club"
+      person_id: "pbp-42ndclub"
+    - role: "Producer"
+      name: "Hello Entertainment"
+      person_id: "pbp-helloentertainment"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "Global Creatures"
+      person_id: "pbp-globalcreatures"
+    - role: "Executive Producer"
+      name: "Barbara Darwall"
+      person_id: "8195"
+  crew:
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Kathleen E Purvis"
+      person_id: "62470"
+    - role: "Stage Manager"
+      name: "Andrew Neal"
+      person_id: "4769"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Leiner"
+      person_id: "76726"
+    - role: "2nd Assistant Stage Manager"
+      name: "Alice M. Pollitt"
+      person_id: "pbp-alicempollitt"
+    - role: "Production Props"
+      name: "Mike Pilipski"
+      person_id: "pbp-mikepilipski"
+    - role: "Production Props"
+      name: "Eric Reynolds"
+      person_id: "pbp-ericreynolds"
+    - role: "Production Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "Stage Manager"
+      name: "Matthew Leiner"
+      person_id: "76726"
+    - role: "Assistant Stage Manager"
+      name: "Alice M. Pollitt"
+      person_id: "pbp-alicempollitt"
+    - role: "2nd Assistant Stage Manager"
+      name: "Jason DePinto"
+      person_id: "53115"
   orchestra:
     - instrument: "producer (president, the nederlander organization)"
       performer: "James L Nederlander"
@@ -379,7 +887,135 @@ people:
       performer: "Robert E Wankel"
       person_id: "94036"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Michael Gacetta"
+      person_id: "78682"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Andy Grobengieser"
+      person_id: "4870"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Isaac Hayward"
+      person_id: "pbp-isaachayward"
+      chair: null
+    - instrument: "Woodwind 1"
+      performer: "Ben Kono"
+      person_id: "9234"
+      chair: null
+    - instrument: "Woodwind 2"
+      performer: "Aaron Heick"
+      person_id: "479"
+      chair: null
+    - instrument: "Woodwind 3"
+      performer: "Alden Banta"
+      person_id: "2356"
+      chair: null
+    - instrument: "Woodwind 3"
+      performer: "Rick Walburn"
+      person_id: "pbp-rickwalburn"
+      chair: null
+    - instrument: "Trumpet/Flugel 1"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Trumpet/Flugel 2"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
+    - instrument: "Tenor Trombone/Trigger Trombone"
+      performer: "Nathan Mayland"
+      person_id: "pbp-nathanmayland"
+      chair: null
+    - instrument: "B. Trombone/Tuba"
+      performer: "Jennifer Wharton"
+      person_id: "54628"
+      chair: null
+    - instrument: "French Horn 1"
+      performer: "Steven Sherts"
+      person_id: "pbp-stevensherts"
+      chair: null
+    - instrument: "French Horn 2"
+      performer: "Sarah Boxmeyer"
+      person_id: "pbp-sarahboxmeyer"
+      chair: null
+    - instrument: "Drums"
+      performer: "Warren Odze"
+      person_id: "109541"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dave Roth"
+      person_id: "21444"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Sean Driscoll"
+      person_id: "pbp-seandriscoll"
+      chair: null
+    - instrument: "Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Orlando Wells"
+      person_id: "86155"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Tallie Brunfelt"
+      person_id: "pbp-talliebrunfelt"
+      chair: null
+    - instrument: "Cello"
+      performer: "Katherine Cherbas"
+      person_id: "pbp-katherinecherbas"
+      chair: null
+    - instrument: "Keyboard and Synthesizer Programmer"
+      performer: "Midiomatic LLC"
+      person_id: "pbp-midiomaticllc"
+      chair: null
+    - instrument: "Keyboard and Synthesizer Programmer"
+      performer: "Dana Haynes"
+      person_id: "pbp-danahaynes"
+      chair: null
+    - instrument: "Keyboard and Synthesizer Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Mike Bono"
+      person_id: "pbp-mikebono"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Carla Fabiani"
+      person_id: "pbp-carlafabiani"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ashley Andrews"
+      person_id: "7465"
+      character: "Barman"
+    - role: "Replacement Performer"
+      name: "Nick Rashad Burroughs"
+      person_id: "84702"
+      character: "Cobra Angel; Ensemble; Barman; Lumpy"
+    - role: "Replacement Performer"
+      name: "Lissa deGuzman"
+      person_id: "pbp-lissadeguzman"
+      character: "Ensemble; Ann Darrow"
+    - role: "Replacement Performer"
+      name: "Clay Rice-Thomson"
+      person_id: "pbp-clayricethomson"
+      character: "Ensemble; King's Company; Swing"
+    - role: "Replacement Performer"
+      name: "Leigh Anne Vizer"
+      person_id: "65817"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Elyse Niederee"
+      person_id: "pbp-elyseniederee"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Dustin Layton"
+      person_id: "25954"
+      character: "Swing; Barman; Fake Carl"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-10-07"
@@ -683,11 +1319,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -713,7 +1346,7 @@ sources:
 
 # King Kong
 
-*Original musical · opened 08 November 2018 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 08 November 2018 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -725,11 +1358,12 @@ King Kong is a musical with music by Marius de Vries, lyrics by Michael Mitnick 
 | --- | --- |
 | Opened | 2018-11-08 |
 | Previewed from | 2018-10-05 |
+| Previews | 29 |
 | Closed | 2019-08-18 |
-| Performances | unknown |
+| Performances | 322 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -741,7 +1375,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ann Darrow | Christiani Pitts |
+| Barman; Cobra Angel; Ensemble | Harley Jay |
+| Captain Englehorn; Cobra Angel; Ensemble | Rory Donovan |
 | Carl Denham | Eric William Morris |
+| Cobra Angel; Ensemble | Jennifer Noble |
+| Cobra Angel; Ensemble | Leroy Church |
+| Cobra Angel; Ensemble | Peter Chursin |
 | Ensemble | Brittany Marcell Monachino |
 | Ensemble | Chloe Campbell |
 | Ensemble | Danny Miller |
@@ -760,11 +1399,22 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rhaamel Burke Missouri |
 | Ensemble | Roberto Olvera |
 | Ensemble | Rory Donovan |
+| Ensemble | Jaquez |
+| Fake Carl; King's Company; Ensemble | Casey Garvin |
 | King's Company | Casey Garvin |
 | King's Company | David Yijae |
 | King's Company | Gabriel Hyman |
 | King's Company | Lauren Yalango Grant |
 | King's Company | Mike Baerga |
+| King's Company; Ensemble | David Yijae |
+| King's Company; Ensemble | Gabriel Hyman |
+| King's Company; Ensemble | Jovan Dansberry |
+| King's Company; Ensemble | Khadija Tariyan |
+| King's Company; Ensemble | Lauren Yalango Grant |
+| King's Company; Ensemble | Marty Lawson |
+| King's Company; Ensemble | Mike Baerga |
+| King's Company; Ensemble | Roberto Olvera |
+| King's Company; Ensemble | Rhaamell Burke-Missouri |
 | Kong's Voice | Jon Hoche |
 | Lumpy | Erik Lochtefeld |
 | Performer | Warren Yang |
@@ -779,17 +1429,55 @@ No pre-Broadway engagement recorded.
 | Performer | Leigh Anne Vizer |
 | Performer | Ashley Andrews |
 | Performer | Scott Weber |
+| Voice of Kong; Voodoo Operator; Ensemble | Jon Hoche |
+| Voodoo Operator; Ensemble | Danny Miller |
+| Voodoo Operator; Ensemble | Jacob Williams |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ann Darrow | Jennifer Noble | Understudy/Swing |
+| Ann Darrow | Kayla Davion | Understudy/Swing |
+| Barman; Fake Carl | Marty Lawson | Understudy/Swing |
+| Captain Englehorn | Jaquez | Understudy/Swing |
+| Carl Denham; Captain Englehorn | Harley Jay | Understudy/Swing |
+| Carl Denham; Lumpy | Rory Donovan | Understudy/Swing |
+| Lumpy; Barman | James T Lane | Understudy/Swing |
+| Swing | Warren Yang | Understudy/Swing |
+| Swing | James Retter Duncan | Understudy/Swing |
+| Swing | Jena VanElslander | Understudy/Swing |
+| Swing | Jonathan Christopher MacMillan | Understudy/Swing |
+| Swing | Kristen Faith Oei | Understudy/Swing |
+| Swing | Scott Weber | Understudy/Swing |
+| Swing | Christopher Hampton Grant | Understudy/Swing |
+| Swing; Fake Carl | Ashley Andrews | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barman | Ashley Andrews | Replacement Performer |
+| Cobra Angel; Ensemble; Barman; Lumpy | Nick Rashad Burroughs | Replacement Performer |
+| Ensemble; Ann Darrow | Lissa deGuzman | Replacement Performer |
+| Ensemble; King's Company; Swing | Clay Rice-Thomson | Replacement Performer |
+| Swing | Leigh Anne Vizer | Replacement Performer |
+| Swing | Elyse Niederee | Replacement Performer |
+| Swing; Barman; Fake Carl | Dustin Layton | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Isaac Hayward |
+| Associate Conductor | Andy Grobengieser |
+| Associate Musical Arranger | Eldad Guetta |
+| Conductor | Michael Gacetta |
+| Music Supervisor | David Caddick |
+| Orchestrations | Christopher Jahnke |
+| Vocal Arrangements | Eddie Perfect, Michael Gacetta |
 | composer | Marius de Vries |
 | musical supervisor | David Caddick |
 
@@ -797,6 +1485,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Machel Ross |
+| Associate Aerial & Puppetry Movement Director | Leigh Anne Vizer |
+| Associate Choreographer | Ellenore Scott |
+| Associate Director | Johanna McKeon |
+| Casting Director | Tara Rubin |
+| Directed and Choreographed by | Drew McOnie |
+| Kong/Aerial Movement Director | Gavin Robins |
+| Puppetry Director of Original Melbourne Production | Peter Wilson |
+| Resident Choreographer | Ashley Andrews |
+| Technical Director | Fred Gallo Jr. |
 | aerial and king kong movement director | Gavin Robins |
 | director & choreographer | Drew McOnie |
 
@@ -804,6 +1502,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Adrienne Wasserman, Michael Zecker |
+| Assistant Lighting Designer | Carolyn Wong, Jon Goldman, Kirk Fitzgerald |
+| Associate Costume Designer | Dana Radmacher, Nancy Palmatier |
+| Associate Hair Designer | Tommy Kurzman |
+| Associate Lighting Designer | Joel Shier, Victoria Brennan |
+| Associate Projection Designer | Ruey Horng Sun |
+| Associate Scenic Designer | Christine Peters, Mary Hamrick |
+| Associate Sound Designer | Daniel Miele |
+| Costume Designer | Roger Kirk |
+| Creature Designer | Sonny Tilders |
+| Hair Designer | Tom Watson |
+| Lighting Designer | Peter Mumford |
+| Scenic & Projection Designer | Peter England |
+| Sound Designer | Peter Hylenski |
+| Video & Projection Imaging Content | Artists in Motion |
 | costume designer | Roger Kirk |
 | creature designer | Sonny Tilders |
 | lighting designer | Peter Mumford |
@@ -814,6 +1527,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Allison Dufford, Carrie Jablansky |
+| Company Manager | Cathy Kwon |
+| Executive Producer | Barbara Darwall |
+| General Manager | Foresight Theatrical, Mark Shacket |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Melissa Cohen, Susanne Tighe |
+| Producer | 42nd.Club, Aleri Entertainment, Audrey Wilf, Benjamin Lowy, Bob Boyett, Bruce Robert Harris and Jack W. Batman, Carmen Pavlovic, Darren P. Deverna, Edward Walson, Fantaci/Carusi/Lachowicz, Gerry Ryan, Global Creatures, Harmonia Holdings, Hello Entertainment, Independent Presenters Network, Iris Smith, Jennifer Fischer, Jeremiah J Harris, John Gore Organization, Jujamcyn Theaters, Len Blavatnik, Liebowitz/Grossman/Shields Productions, Lynne &amp; Marvin Garelick, Peter Ivany, Peter May, Robert Appel, Roy Furman, Sanford Robertson, The Nederlander Organization, The Shubert Organization, Triptyk Studios |
 | executive producer | Barbara Darwall |
 | general manager | Foresight Theatrical |
 | music producer | Marius de Vries |
@@ -825,12 +1546,38 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| 2nd Assistant Stage Manager | Alice M. Pollitt, Jason DePinto |
+| Assistant Stage Manager | Alice M. Pollitt, Matthew Leiner |
+| Production Manager | Juniper Street Productions |
+| Production Props | Eric Reynolds, Mike Pilipski |
+| Production Stage Manager | Bonnie L Becker, Kathleen E Purvis |
+| Stage Manager | Andrew Neal, Matthew Leiner |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| B. Trombone/Tuba | Jennifer Wharton |
+| Bass | Peter Donovan |
+| Cello | Katherine Cherbas |
+| Drums | Warren Odze |
+| French Horn 1 | Steven Sherts |
+| French Horn 2 | Sarah Boxmeyer |
+| Guitar | Mike Bono, Sean Driscoll |
+| Keyboard | Michael Gacetta |
+| Keyboard 1 | Isaac Hayward |
+| Keyboard 2 | Andy Grobengieser |
+| Keyboard and Synthesizer Programmer | Dana Haynes, Midiomatic LLC, Taylor Williams |
+| Percussion | Dave Roth |
+| Tenor Trombone/Trigger Trombone | Nathan Mayland |
+| Trumpet/Flugel 1 | John Chudoba |
+| Trumpet/Flugel 2 | Scott Wendholt |
+| Violin/Viola | Carla Fabiani, Orlando Wells, Tallie Brunfelt |
+| Woodwind 1 | Ben Kono |
+| Woodwind 2 | Aaron Heick |
+| Woodwind 3 | Alden Banta, Rick Walburn |
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the nederlander organization) | James L Nederlander |
 | producer (president, the shubert organization) | Robert E Wankel |
@@ -839,6 +1586,25 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Michael Gacetta |
+| Assistant Dance Captain | Eliza Ohman |
+| Australian Scenic Associate | Nicholas Dare |
+| Dance Captain | Ashley Andrews |
+| Electronic Music Design | Isaac Hayward, Midiomatic LLC |
+| Kong Captain | Jacob Williams |
+| Kong Onstage Company Captain | Lauren Yalango Grant |
+| Kong Voodoo Captain | Jacob Williams |
+| Music Coordinator | David Lai |
+| Music Direction | Michael Gacetta |
+| Music Preparation | Anixter Rice Music Services |
+| Performance Coach | Gigi Buffington |
+| Production Photographer | Joan Marcus, Matthew Murphy |
+| Score Composed and Produced by | Marius de Vries |
+| Script Consultant | Sydné Mahone |
+| Songs by | Eddie Perfect |
+| Technical Supervisor | Richard Martin |
+| Vocal Consultant | Liz Caplan |
+| Written by | Jack Thorne |
 | bookwriter | Jack Thorne |
 | songwriter | Eddie Perfect |
 
@@ -887,12 +1653,8 @@ Ann Darrow, a girl from the countryside, comes to New York City to seek out her 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

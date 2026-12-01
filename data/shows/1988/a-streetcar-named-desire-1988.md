@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-02-20"
   opening: "1988-03-10"
   closing: "1988-05-22"
 counts:
-  previews: null
+  previews: 21
   performances: 84
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1988-03-10"
       end: "1988-05-22"
@@ -149,12 +149,95 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Harold Mitchell \"Mitch\""
+      performer: "Frank Converse"
+      person_id: "35322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Geer"
+      person_id: "63639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eunice Hubbell"
+      performer: "Becky Ann Baker"
+      person_id: "8971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Kathleen Marsh"
+      person_id: "pbp-kathleenmarsh"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flower Vendor"
+      performer: "Myra Lucretia Taylor"
+      person_id: "83135"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Stanley Kowalski"
+      performer: "Kim Coates"
+      person_id: "63784"
+      covers: null
+      start: null
+      end: null
+    - character: "Eunice Hubbell; Stella Kowalski"
+      performer: "Jean Hackett"
+      person_id: "53574"
+      covers: null
+      start: null
+      end: null
+    - character: "Blanche Du Bois"
+      performer: "April Shawhan"
+      person_id: "6422"
+      covers: null
+      start: null
+      end: null
+    - character: "Pablo Gonzales; Young Collector"
+      performer: "Jonathan Mann"
+      person_id: "59166"
+      covers: null
+      start: null
+      end: null
+    - character: "Flower Vendor; Nurse"
+      performer: "Louise Stubbs"
+      person_id: "69633"
+      covers: null
+      start: null
+      end: null
+    - character: "Negro Woman"
+      performer: "Myra Lucretia Taylor"
+      person_id: "83135"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "conductor"
+      name: "Michael O'Flaherty"
+      person_id: "79021"
+    - department: "music"
+      role: "Incidental Music Conducted"
+      name: "Michael O'Flaherty"
+      person_id: "79021"
+    - department: "music"
+      role: "Incidental Musis orchestrated"
+      name: "Michael O'Flaherty"
+      person_id: "79021"
+    - department: "music"
+      role: "Incidental Music"
       name: "Michael O'Flaherty"
       person_id: "79021"
     - department: "direction"
@@ -165,6 +248,14 @@ people:
       role: "director"
       name: "Nikos Psacharopoulos"
       person_id: "84881"
+    - department: "direction"
+      role: "Director"
+      name: "Nikos Psacharopoulos"
+      person_id: "84881"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
     - department: "design"
       role: "lighting designer"
       name: "Curt Ostermann"
@@ -181,10 +272,29 @@ people:
       role: "scenic designer"
       name: "John Conklin"
       person_id: "57153"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Curt Ostermann"
+      person_id: "20118"
+    - department: "design"
+      role: "Hair Design"
+      name: "Cynthia Demand"
+      person_id: "20196"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Michael F Ritchie"
@@ -192,6 +302,12 @@ people:
     - role: "stage manager"
       name: "William Hare"
       person_id: "110807"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
   orchestra: []
   replacements: []
 box_office:
@@ -337,11 +453,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -368,7 +481,7 @@ sources:
 
 # A Streetcar Named Desire
 
-*Revival play · opened 10 March 1988 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 10 March 1988 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -380,12 +493,13 @@ A Streetcar Named Desire is one of Williams' most influential plays. It still ra
 | Field | Value |
 | --- | --- |
 | Opened | 1988-03-10 |
-| Previewed from | — |
+| Previewed from | 1988-02-20 |
+| Previews | 21 |
 | Closed | 1988-05-22 |
 | Performances | 84 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -399,11 +513,15 @@ No pre-Broadway engagement recorded.
 | Blanche Du Bois | Blythe Danner |
 | Blanche Du Bois | April Shawhan |
 | Doctor | Ken Costigan |
+| Eunice Hubbell | Becky Ann Baker |
 | Eunice Hubbell | Becky Gelke |
+| Flower Vendor | Myra Lucretia Taylor |
 | Flower Vendor | Myra Taylor |
 | Harold Mitchell | Frank Converse |
+| Harold Mitchell "Mitch" | Frank Converse |
 | Negro Woman | Louise Stubbs |
 | Nurse | "i" Kathleen Marsh |
+| Nurse | Kathleen Marsh |
 | Pablo Gonzales | Mateo Gomez |
 | Sax Player | Seldon Powell |
 | Stanley Kowalski | Aidan Quinn |
@@ -411,6 +529,7 @@ No pre-Broadway engagement recorded.
 | Stella Kowalski | Frances McDormand |
 | Stella Kowalski | Jean Hackett |
 | Steve Hubbell | Gary Cookson |
+| Unnamed role | Kevin Geer |
 | Young Collector | Jonathan Mann |
 | Young Collector | Linc Richards |
 
@@ -418,18 +537,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blanche Du Bois | April Shawhan | Understudy/Swing |
+| Eunice Hubbell; Stella Kowalski | Jean Hackett | Understudy/Swing |
+| Flower Vendor; Nurse | Louise Stubbs | Understudy/Swing |
+| Negro Woman | Myra Lucretia Taylor | Understudy/Swing |
+| Pablo Gonzales; Young Collector | Jonathan Mann | Understudy/Swing |
+| Stanley Kowalski | Kim Coates | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Michael O'Flaherty |
+| Incidental Music Conducted | Michael O'Flaherty |
+| Incidental Musis orchestrated | Michael O'Flaherty |
 | conductor | Michael O'Flaherty |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Nikos Psacharopoulos |
 | director | Nikos Psacharopoulos |
 | fight director | BH Barry |
 
@@ -437,6 +572,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jess Goldstein |
+| Hair Design | Cynthia Demand |
+| Lighting Design | Curt Ostermann |
+| Scenic Design | John Conklin |
 | costume designer | Jess Goldstein |
 | hair designer | Cynthia Demand |
 | lighting designer | Curt Ostermann |
@@ -446,6 +585,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Hughes / Moss Casting |
+| Circle in the Square Company Manager | Susan Elrod |
+| Circle in the Square Press Representative | William Schelble |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
+| Producer | Circle in the Square |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square company manager | Susan Elrod |
 | circle in the square press representative | William Schelble |
@@ -456,6 +600,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Wm. Hare |
 | production stage manager | Michael F Ritchie |
 | stage manager | William Hare |
 
@@ -467,6 +613,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Linc Richards |
+| Fight Direction | BH Barry |
+| Writer | Tennessee Williams |
 | fight captain | Linc Richards |
 | playwright | Tennessee Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -518,13 +667,9 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

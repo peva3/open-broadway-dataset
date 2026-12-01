@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-03-25"
   opening: "1985-04-16"
   closing: "1985-06-22"
 counts:
@@ -226,7 +226,122 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Obba Babatundé"
+      person_id: "85641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knockabout; Stooge; Tough"
+      performer: "Leonard Crofoot"
+      person_id: "66361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knockabout; Tough"
+      performer: "Steve Owsley"
+      person_id: "101565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mechanical Man"
+      performer: "Jackie Patterson"
+      person_id: "50827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knockabout; Tough"
+      performer: "Malcolm Perry"
+      person_id: "71784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knockabout; Tough"
+      performer: "Ray Roderick"
+      person_id: "91607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knockabout; Tough"
+      performer: "Kelly Walters"
+      person_id: "63112"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Louis"
+      performer: "David Reitman"
+      person_id: "22194"
+      covers: null
+      start: null
+      end: null
+    - character: "Mechanical Man"
+      performer: "Dwight Baxter"
+      person_id: "25968"
+      covers: null
+      start: null
+      end: null
+    - character: "Maybelle"
+      performer: "Ruth Brisbane"
+      person_id: "97072"
+      covers: null
+      start: null
+      end: null
+    - character: "Satin"
+      performer: "Candy Brown"
+      person_id: "14141"
+      covers: null
+      start: null
+      end: null
+    - character: "Romaine"
+      performer: "Dana Lorge"
+      person_id: "20798"
+      covers: null
+      start: null
+      end: null
+    - character: "Doyle; Mike"
+      performer: "Brian McKay"
+      person_id: "12912"
+      covers: null
+      start: null
+      end: null
+    - character: "Leroy"
+      performer: "Jackie Patterson"
+      person_id: "50827"
+      covers: null
+      start: null
+      end: null
+    - character: "Grover"
+      performer: "Raymond Rickman"
+      person_id: "91788"
+      covers: null
+      start: null
+      end: null
+    - character: "Fleta; Kitty; Linette; Ruby; Vernelle"
+      performer: "Gayle Samuels"
+      person_id: "37851"
+      covers: null
+      start: null
+      end: null
+    - character: "Gus; Harry; Solly"
+      performer: "Oscar Stokes"
+      person_id: "86273"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Faye"
+      performer: "Carol Woods"
+      person_id: "14844"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -250,6 +365,30 @@ people:
       role: "assistant conductor"
       name: "Tom Fay"
       person_id: "105383"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Tom Fay"
+      person_id: "105383"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Dance music for \"New Man\" arranged"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -262,6 +401,18 @@ people:
       role: "choreographer"
       name: "Lester Wilson"
       person_id: "66879"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lester Wilson"
+      person_id: "66879"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Larry Vickers"
+      person_id: "64817"
     - department: "design"
       role: "scenic designer"
       name: "Clarke Dunham"
@@ -282,6 +433,30 @@ people:
       role: "make-up designer"
       name: "Richard Allen"
       person_id: "92466"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Richard Allen"
+      person_id: "92466"
   producers:
     - role: "producer"
       name: "Martin Richards"
@@ -292,6 +467,33 @@ people:
     - role: "producer (in association with)"
       name: "Susan Madden Samson"
       person_id: "102139"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
+    - role: "Producer"
+      name: "Kenneth D. Greenblatt"
+      person_id: "pbp-kennethdgreenblatt"
+    - role: "Producer"
+      name: "John J Pomerantz"
+      person_id: "57816"
+    - role: "Producer"
+      name: "Mary Lea Johnson"
+      person_id: "pbp-maryleajohnson"
+    - role: "Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Michael Frazier"
+      person_id: "78674"
+    - role: "Executive Producer"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Executive Producer"
+      name: "Sam Crothers"
+      person_id: "98065"
   crew:
     - role: "production stage manager"
       name: "Beverley Randolph"
@@ -300,6 +502,15 @@ people:
       name: "Richard Evans"
       person_id: "92697"
     - role: "assistant stage manager"
+      name: "William Kirk"
+      person_id: "111003"
+    - role: "Production Stage Manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "Stage Manager"
+      name: "Richard Evans"
+      person_id: "92697"
+    - role: "Assistant Stage Manager"
       name: "William Kirk"
       person_id: "111003"
   orchestra: []
@@ -438,11 +649,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -481,7 +690,8 @@ In a Broadway season described by theater historian Ken Mandelbaum as "dismal" f
 | Field | Value |
 | --- | --- |
 | Opened | 1985-04-16 |
-| Previewed from | — |
+| Previewed from | 1985-03-25 |
+| Previews | unknown |
 | Closed | 1985-06-22 |
 | Performances | 71 |
 | Intermissions | 1 |
@@ -509,12 +719,18 @@ No pre-Broadway engagement recorded.
 | Knockabout/Tough | Leonard John Crofoot |
 | Knockabout/Tough | Malcolm Perry |
 | Knockabout/Tough | Ray Roderick |
+| Knockabout; Stooge; Tough | Leonard Crofoot |
+| Knockabout; Tough | Steve Owsley |
+| Knockabout; Tough | Kelly Walters |
+| Knockabout; Tough | Malcolm Perry |
+| Knockabout; Tough | Ray Roderick |
 | Leroy | Ben Vereen |
 | Linette | Wynonna Smith |
 | Louis | Brian McKay |
 | Maybelle | Carol Woods |
 | Mechanical Man | Dwight Baxter |
 | Mechanical Man | Jackie Jay Patterson |
+| Mechanical Man | Jackie Patterson |
 | Mike | Oscar Stokes |
 | Mrs. Faye | Ruth Brisbane |
 | Performer | David Reitman |
@@ -524,18 +740,40 @@ No pre-Broadway engagement recorded.
 | Satin | Leilani Jones |
 | Solly | Joey Faye |
 | Tough | Kelly Walters |
+| Unnamed role | Obba Babatundé |
 | Vernelle | Marion Ramsey |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Doyle; Mike | Brian McKay | Understudy/Swing |
+| Fleta; Kitty; Linette; Ruby; Vernelle | Gayle Samuels | Understudy/Swing |
+| Grover | Raymond Rickman | Understudy/Swing |
+| Gus; Harry; Solly | Oscar Stokes | Understudy/Swing |
+| Leroy | Jackie Patterson | Understudy/Swing |
+| Maybelle | Ruth Brisbane | Understudy/Swing |
+| Mechanical Man | Dwight Baxter | Understudy/Swing |
+| Mrs. Faye | Carol Woods | Understudy/Swing |
+| Romaine | Dana Lorge | Understudy/Swing |
+| Satin | Candy Brown | Understudy/Swing |
+| Swing; Louis | David Reitman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Harold Wheeler, Jim Tyler |
+| Assistant Conductor | Tom Fay |
+| Dance music for "New Man" arranged | Gordon Lowry Harrell |
+| Music Orchestrations | Bill Byers |
+| Musical Director | Paul Gemignani |
 | assistant conductor | Tom Fay |
 | composer | Larry Grossman |
 | lyricist | Ellen Fitzhugh |
@@ -546,6 +784,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Larry Vickers |
+| Choreographer | Lester Wilson |
+| Director | Harold Prince |
 | assistant choreographer | Larry Vickers |
 | choreographer | Lester Wilson |
 | director | Harold Prince |
@@ -554,6 +795,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Hair Design | Richard Allen |
+| Lighting Design | Ken Billington |
+| Make-Up Design | Richard Allen |
+| Scenic Design | Clarke Dunham |
+| Sound Design | Otts Munderloh |
 | costume designer | Florence Klotz |
 | lighting designer | Ken Billington |
 | make-up designer | Richard Allen |
@@ -564,6 +811,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher |
+| Company Manager | Sally Campbell Morse |
+| Executive Producer | Ruth Mitchell, Sam Crothers |
+| General Manager | Ralph Roseman, Theatre Now, Inc. |
+| Press Representative | Mary Bryant |
+| Producer | Harold Prince, James M Nederlander, John J Pomerantz, Kenneth D. Greenblatt, Martin Richards, Mary Lea Johnson, Michael Frazier |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Sally Campbell |
 | executive producer | Ruth Mitchell |
@@ -576,6 +829,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Kirk |
+| Production Stage Manager | Beverley Randolph |
+| Stage Manager | Richard Evans |
 | assistant stage manager | William Kirk |
 | production stage manager | Beverley Randolph |
 | stage manager | Richard Evans |
@@ -588,6 +844,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Fay Kanin |
+| Dance Arrangements | Tom Fay |
+| Dance Captain | Dwight Baxter |
+| From an idea | Alan Handley, Bob Wynn |
+| Lyrics | Ellen Fitzhugh |
+| Music | Larry Grossman |
+| Photographer | Martha Swope |
+| Produced in Association with | Jonathan Farkas, Susan Madden Samson |
 | bookwriter | Fay Kanin |
 | dance arrangements (additional) | Gordon Lowry Harrell |
 | dance captain | Dwight Baxter |
@@ -636,14 +900,13 @@ Gus and Doyle, having managed to squeak through their first performance, exit in
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

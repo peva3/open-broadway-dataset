@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-09-27"
-  closing: null
+  closing: "1933-10-14"
 counts:
   previews: null
   performances: 22
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1933-09-27"
-      end: null
+      end: "1933-10-14"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Amsey Tucker"
+      performer: "Arthur Aylesworth"
+      person_id: "6830"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,12 +136,26 @@ people:
       role: "director (staging)"
       name: "Leo Bulgakov"
       person_id: "66044"
+    - department: "direction"
+      role: "Staging"
+      name: "Leo Bulgakov"
+      person_id: "66044"
     - department: "design"
       role: "scenic designer"
       name: "S Syrjala"
       person_id: "97679"
+    - department: "design"
+      role: "Scenic Design"
+      name: "S Syrjala"
+      person_id: "97679"
   producers:
     - role: "producer"
+      name: "Leslie J Spiller"
+      person_id: "66705"
+    - role: "Producer"
+      name: "Leo Peters"
+      person_id: "pbp-leopeters"
+    - role: "Producer"
       name: "Leslie J Spiller"
       person_id: "66705"
   crew: []
@@ -173,7 +194,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -203,12 +223,13 @@ sources:
 | --- | --- |
 | Opened | 1933-09-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-10-14 |
 | Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -222,6 +243,7 @@ No pre-Broadway engagement recorded.
 | Alan Wylie | Charles Coleman |
 | Amos Todd | William Lynn |
 | Amourette Tucker | Francesca Bruning |
+| Amsey Tucker | Arthur Aylesworth |
 | Amsey Tucker | Arthur Aylsworth |
 | Drusilla Thorpe | Mildred Natwick |
 | Enoch Chappell | Frederick Kaufman |
@@ -238,6 +260,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,18 +272,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leo Bulgakov |
 | director (staging) | Leo Bulgakov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | S Syrjala |
 | scenic designer | S Syrjala |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Leo Peters, Leslie J Spiller |
 | producer | Leslie J Spiller |
 
 ## Stage Crew
@@ -272,6 +301,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clare Kummer |
 | playwright | Clare Kummer |
 
 ## Box Office
@@ -292,7 +322,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

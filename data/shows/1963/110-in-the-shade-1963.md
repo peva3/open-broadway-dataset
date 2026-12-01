@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-10-23"
   opening: "1963-10-24"
   closing: "1964-08-09"
 counts:
@@ -297,7 +297,138 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Joan Fagan"
+      person_id: "55900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snookie"
+      performer: "Lesley Ann Warren"
+      person_id: "66619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Barbara Ramsay"
+      person_id: "pbp-barbararamsay"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jensen; Townsperson"
+      performer: "Diane Deering"
+      person_id: "23363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gil Demby; Townsperson"
+      performer: "Jerry Dodge"
+      person_id: "54917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olive Barrow; Townsperson"
+      performer: "Leslie Franzos"
+      person_id: "66685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson; Wally Skacks, III"
+      performer: "Loren Hightower"
+      person_id: "68541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Paula Lloyd"
+      person_id: "88153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bo Dollivan; Townsperson"
+      performer: "Vernon Lusby"
+      person_id: "107011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson; Wally Skacks"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maurine Toops; Townsperson"
+      performer: "Evelyn Taylor"
+      person_id: "33016"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lizzie Curry"
+      performer: "Joan Fagan"
+      person_id: "55900"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Starbuck"
+      performer: "Seth Riggs"
+      person_id: "99345"
+      covers: null
+      start: null
+      end: null
+    - character: "Noah Curry"
+      performer: "Don Crabtree"
+      person_id: "23931"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Curry"
+      performer: "Jerry Dodge"
+      person_id: "54917"
+      covers: null
+      start: null
+      end: null
+    - character: "Toby"
+      performer: "Vernon Lusby"
+      person_id: "107011"
+      covers: null
+      start: null
+      end: null
+    - character: "Toby"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      covers: null
+      start: null
+      end: null
+    - character: "File"
+      performer: "Stan Page"
+      person_id: "100800"
+      covers: null
+      start: null
+      end: null
+    - character: "H. C. Curry"
+      performer: "Robert Shepard"
+      person_id: "94810"
+      covers: null
+      start: null
+      end: null
+    - character: "Snookie"
+      performer: "Florence Willson"
+      person_id: "34313"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -329,6 +460,26 @@ people:
       role: "dance music arranger"
       name: "William Goldenberg"
       person_id: "110690"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Frederick Vogelgesang"
+      person_id: "37079"
+    - department: "music"
+      role: "Composer"
+      name: "Harvey Schmidt"
+      person_id: "44594"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Robert DeCormier"
+      person_id: "93973"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -345,6 +496,14 @@ people:
       role: "assistant to the choreographer"
       name: "Mavis Ray"
       person_id: "77282"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -353,8 +512,27 @@ people:
       role: "hair designer"
       name: "Michel Kazan"
       person_id: "79349"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michel Kazan"
+      person_id: "79349"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -367,8 +545,27 @@ people:
     - role: "assistant stage manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Assistant Stage Manager"
+      name: "May Muth"
+      person_id: "77741"
+    - role: "Stage Manager"
+      name: "May Muth"
+      person_id: "77741"
+    - role: "Assistant Stage Manager"
+      name: "Seth Riggs"
+      person_id: "99345"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Dori Davis"
+      person_id: "24593"
+      character: "Hannah"
 box_office:
   source: null
   first_week: null
@@ -458,11 +655,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -499,7 +694,8 @@ Based on Nash's 1954 play The Rainmaker, it focuses on Lizzie Curry, a spinster 
 | Field | Value |
 | --- | --- |
 | Opened | 1963-10-24 |
-| Previewed from | — |
+| Previewed from | 1963-10-23 |
+| Previews | unknown |
 | Closed | 1964-08-09 |
 | Performances | 330 |
 | Intermissions | 1 |
@@ -518,19 +714,25 @@ No pre-Broadway engagement recorded.
 | Belinda | Renee Dudley |
 | Bill Starbuck | Robert Horton |
 | Bo Dollivan | Vernon Lusby |
+| Bo Dollivan; Townsperson | Vernon Lusby |
 | File | Stephen Douglass |
 | Geshy Toops | Don Crabtree |
 | Gil Demby | Jerry Dodge |
+| Gil Demby; Townsperson | Jerry Dodge |
 | H. C. Curry | Will Geer |
 | Jimmy Curry | Scooter Teague |
 | Lizzie Curry | Inga Swenson |
 | Lizzie Curry | Joan Fagan |
 | Maurine Toops | Evelyn Taylor |
+| Maurine Toops; Townsperson | Evelyn Taylor |
 | Mr. Curtis | Robert Shepard |
 | Mrs. Jensen | Diane Deering |
+| Mrs. Jensen; Townsperson | Diane Deering |
 | Noah Curry | Steve Roland |
 | Olive Barrow | Leslie Franzos |
+| Olive Barrow; Townsperson | Leslie Franzos |
 | Phil Mackey | Seth Riggs |
+| Snookie | Lesley Ann Warren |
 | Snookie | Lesley Warren |
 | Toby | George Church |
 | Tommy | Christopher Votos |
@@ -551,19 +753,45 @@ No pre-Broadway engagement recorded.
 | Townsperson | Lynne Broadbent |
 | Townsperson | Arthur Whitfield |
 | Townsperson | Barbara Bossert |
+| Townsperson | Paula Lloyd |
 | Townsperson | Ben Gillespie |
+| Townsperson | Barbara Ramsay |
+| Townsperson; Wally Skacks | Carl Nicholas |
+| Townsperson; Wally Skacks, III | Loren Hightower |
+| Unnamed role | Joan Fagan |
 | Wally Skacks III | Loren Hightower |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bill Starbuck | Seth Riggs | Understudy/Swing |
+| File | Stan Page | Understudy/Swing |
+| H. C. Curry | Robert Shepard | Understudy/Swing |
+| Jimmy Curry | Jerry Dodge | Understudy/Swing |
+| Lizzie Curry | Joan Fagan | Understudy/Swing |
+| Noah Curry | Don Crabtree | Understudy/Swing |
+| Snookie | Florence Willson | Understudy/Swing |
+| Toby | Vernon Lusby | Understudy/Swing |
+| Toby | Carl Nicholas | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hannah | Dori Davis | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Frederick Vogelgesang |
+| Composer | Harvey Schmidt |
+| Musical Director | Donald Pippin |
+| Orchestrator | Hershy Kay |
+| Vocal Arrangements | Robert DeCormier |
 | assistant musical director | Frederick Vogelgesang |
 | composer | Harvey Schmidt |
 | dance music arranger | William Goldenberg |
@@ -576,6 +804,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Director | Joseph Anthony |
 | assistant to the choreographer | Mavis Ray |
 | assistant to the director | Ann McIntosh |
 | choreographer | Agnes De Mille |
@@ -585,6 +815,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Hair Design | Michel Kazan |
+| Lighting Design | John Harvey |
+| Scenic Design | Oliver Smith |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | Michel Kazan |
 
@@ -592,6 +826,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Company Manager | Ethel Davis |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | company manager | Ethel Davis |
 | general manager | Jack Schlissel |
@@ -603,6 +843,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | May Muth, Seth Riggs |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Charles Blackwell, May Muth |
 | assistant stage manager | May Muth |
 | production stage manager | Bill Ross |
 | stage manager | Charles Blackwell |
@@ -615,6 +858,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play "The Rainmaker" | N Richard Nash |
+| Book | N Richard Nash |
+| Dance Arrangements | Billy Goldenberg |
+| Dance Captain | Vernon Lusby |
+| Lyrics | Tom Jones |
+| Music Contractor | Morris Stonzek |
+| Music Copyist | Bob Haring Jr. |
+| Produced With the Cooperation | Rainbow Ventures, Inc. |
+| Production Crew | Sylvia Schwartz |
+| Staff Associate | Carol Capelletti, Warren Lyons |
 | assistant to mr. kay | Bill Stegmeyer |
 | assistant to mr. schlissel | David Payne |
 | assistant to mr. smith | Robin Wagner |
@@ -659,14 +912,13 @@ As twilight approaches, lovers still haunt the picnic grounds. Starbuck is there
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

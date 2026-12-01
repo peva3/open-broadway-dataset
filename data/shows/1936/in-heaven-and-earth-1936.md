@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-03-26"
-  closing: null
+  closing: "1936-04-01"
 counts:
   previews: null
   performances: 38
@@ -22,7 +22,7 @@ venues:
     - name: "Experimental Theatre"
       city: "New York"
       start: "1936-03-26"
-      end: null
+      end: "1936-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -115,14 +115,32 @@ people:
       role: "director (staging)"
       name: "J J White"
       person_id: "49553"
+    - department: "direction"
+      role: "Staging"
+      name: "J J White"
+      person_id: "49553"
     - department: "design"
       role: "scenic designer"
+      name: "Rollo Wayne"
+      person_id: "95554"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Scenic Design"
       name: "Rollo Wayne"
       person_id: "95554"
   producers:
     - role: "producer"
       name: "Otto Metzger"
       person_id: "86367"
+    - role: "Producer"
+      name: "Otto Metzger"
+      person_id: "86367"
+    - role: "Producer"
+      name: "Managers Try Out Theatre of the Federal Theatre Project of the WPA"
+      person_id: "pbp-managerstryouttheatreofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -159,7 +177,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -189,12 +206,13 @@ sources:
 | --- | --- |
 | Opened | 1936-03-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-04-01 |
 | Performances | 38 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Experimental Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -222,6 +240,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -230,18 +252,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | J J White |
 | director (staging) | J J White |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cleon Throckmorton, Rollo Wayne |
 | scenic designer | Rollo Wayne |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Managers Try Out Theatre of the Federal Theatre Project of the WPA, Otto Metzger |
 | producer | Otto Metzger |
 
 ## Stage Crew
@@ -256,6 +281,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Goodman, Washington Pezet |
 | playwright | Washington Pezet |
 
 ## Box Office
@@ -276,7 +302,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

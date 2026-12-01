@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1974-11-25"
       end: "1974-11-30"
@@ -43,6 +43,9 @@ people:
   creative: []
   producers:
     - role: "producer"
+      name: "The Nederlander Organization"
+      person_id: "103852"
+    - role: "Producer"
       name: "The Nederlander Organization"
       person_id: "103852"
   crew: []
@@ -102,7 +105,7 @@ sources:
 
 # Eddie Arnold
 
-*Original production · opened 25 November 1974 at the Palace Theatre (Broadway), New York*
+*Original production · opened 25 November 1974 at the Palace Theatre, New York*
 
 ## Run
 
@@ -110,11 +113,12 @@ sources:
 | --- | --- |
 | Opened | 1974-11-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1974-11-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -133,6 +137,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,6 +157,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Nederlander Organization |
 | producer | The Nederlander Organization |
 
 ## Stage Crew

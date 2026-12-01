@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-04-14"
   opening: "1993-04-25"
   closing: "1995-04-30"
 counts:
-  previews: null
+  previews: 13
   performances: 840
   intermissions: 1
 runtime_minutes: null
@@ -142,7 +142,175 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Petula Clark"
+      person_id: "pbp-petulaclark"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Helen Reddy"
+      person_id: "pbp-helenreddy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Regina O'Malley"
+      person_id: "92001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carole King"
+      person_id: "pbp-caroleking"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Philip Lehl"
+      person_id: "89770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Cassidy"
+      person_id: "21607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ric Ryder"
+      person_id: "92405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shaun Cassidy"
+      person_id: "pbp-shauncassidy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Domenick Allen"
+      person_id: "pbp-domenickallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Cox"
+      person_id: "92626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adrian Zmed"
+      person_id: "pbp-adrianzmed"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shauna Hicks"
+      person_id: "99579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mr. Lyons"
+      performer: "Ivar Brogger"
+      person_id: "49145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sammy"
+      performer: "James Clow"
+      person_id: "51338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Policeman; Teacher"
+      performer: "Robin Haynes"
+      person_id: "95135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donna Marie; Ensemble; Miss Jones"
+      performer: "Regina O'Malley"
+      person_id: "92001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Perkins"
+      performer: "Sam Samuelson"
+      person_id: "98190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda; Ensemble"
+      performer: "Anne Torsiglieri"
+      person_id: "5934"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Donna Marie"
+      performer: "Kerry Butler"
+      person_id: "63562"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Lyons"
+      performer: "Robin Haynes"
+      person_id: "95135"
+      covers: null
+      start: null
+      end: null
+    - character: "Mickey"
+      performer: "Philip Lehl"
+      person_id: "89770"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Johnstone; Mrs. Lyons"
+      performer: "Regina O'Malley"
+      person_id: "92001"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie"
+      performer: "Sam Samuelson"
+      person_id: "98190"
+      covers: null
+      start: null
+      end: null
+    - character: "Narrator; Sammy"
+      performer: "John Schiappa"
+      person_id: "58513"
+      covers: null
+      start: null
+      end: null
+    - character: "Linda"
+      performer: "Anne Torsiglieri"
+      person_id: "5934"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -154,8 +322,28 @@ people:
       role: "musical director"
       name: "Rick Fox"
       person_id: "93321"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rick Fox"
+      person_id: "93321"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Mark Berman"
+      person_id: "74582"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph Baker"
+      person_id: "59403"
     - department: "direction"
       role: "director"
+      name: "Bob Tomson"
+      person_id: "12167"
+    - department: "direction"
+      role: "Director"
+      name: "Bill Kenwright"
+      person_id: "11177"
+    - department: "direction"
+      role: "Director"
       name: "Bob Tomson"
       person_id: "12167"
     - department: "design"
@@ -174,11 +362,45 @@ people:
       role: "sound designer"
       name: "Paul Astbury"
       person_id: "87435"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andy Walmsley"
+      person_id: "4915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Andy Walmsley"
+      person_id: "4915"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Joe Atkins"
+      person_id: "56219"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Astbury"
+      person_id: "87435"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Leigh Rand"
+      person_id: "65811"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Elizabeth Hope Clancy"
+      person_id: "29609"
   producers:
     - role: "producer"
       name: "Bill Kenwright"
       person_id: "11177"
     - role: "associate producer"
+      name: "Jon Miller"
+      person_id: "59050"
+    - role: "Producer"
+      name: "Bill Kenwright"
+      person_id: "11177"
+    - role: "Associate Producer"
       name: "Jon Miller"
       person_id: "59050"
   crew:
@@ -191,6 +413,21 @@ people:
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "Production Stage Manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "Stage Manager"
+      name: "John Lucas"
+      person_id: "58006"
+    - role: "Assistant Stage Manager"
+      name: "Douglas Weston"
+      person_id: "25764"
+    - role: "Stage Manager"
+      name: "John C McNamara"
+      person_id: "57037"
+    - role: "Assistant Stage Manager"
+      name: "Karyn Quackenbush"
+      person_id: "61964"
   orchestra:
     - instrument: "percussion"
       performer: "Barry Centanni"
@@ -220,7 +457,91 @@ people:
       performer: "Robert Kirshoff"
       person_id: "94353"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Mark Berman"
+      person_id: "74582"
+      chair: null
+    - instrument: "Acoustic and Electric Bass"
+      performer: "Robert Renino"
+      person_id: "94725"
+      chair: null
+    - instrument: "Acoustic and Electric Guitar"
+      performer: "Robert Kirshoff"
+      person_id: "94353"
+      chair: null
+    - instrument: "Drums"
+      performer: "Raymond Grappone"
+      person_id: "91709"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Barry Centanni"
+      person_id: "8517"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Michael Migliore"
+      person_id: "pbp-michaelmigliore"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Billy Kerr"
+      person_id: "pbp-billykerr"
+      chair: null
+    - instrument: "Trumpet and Flugelhorn"
+      performer: "Neil Balm"
+      person_id: "84100"
+      chair: null
+    - instrument: "Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Karyn Quackenbush"
+      person_id: "61964"
+      character: "Brenda; Ensemble; Linda; Mrs. Lyons"
+    - role: "Replacement Performer"
+      name: "Susan Tilson"
+      person_id: "102208"
+      character: "Brenda; Swing; Mrs. Johnstone; Mrs. Lyons"
+    - role: "Replacement Performer"
+      name: "John Soroka"
+      person_id: "58577"
+      character: "Catalogue Man; Ensemble; Perkins; Eddie"
+    - role: "Replacement Performer"
+      name: "Robin Haynes"
+      person_id: "95135"
+      character: "Cowboy; Finance Man; Teddy Boy; Sammy"
+    - role: "Replacement Performer"
+      name: "Jodi Jinks"
+      person_id: "pbp-jodijinks"
+      character: "Donna Marie; Ensemble; Girl Friend; Miss Jones; Woman in the Window; Linda"
+    - role: "Replacement Performer"
+      name: "Kerry Butler"
+      person_id: "63562"
+      character: "Donna Marie; Miss Jones"
+    - role: "Replacement Performer"
+      name: "Brian d'Arcy James"
+      person_id: "12974"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Nick Cokas"
+      person_id: "84654"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Timothy Gulan"
+      person_id: "105060"
+      character: "Ensemble; Mickey"
+    - role: "Replacement Performer"
+      name: "Gregory Watt"
+      person_id: "pbp-gregorywatt"
+      character: "Ensemble; Narrator; Sammy"
+    - role: "Replacement Performer"
+      name: "John Schiappa"
+      person_id: "58513"
+      character: "Sammy"
+    - role: "Replacement Performer"
+      name: "Matthew Bennett"
+      person_id: "76661"
+      character: "Swing; Eddie; Mickey"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-12-12"
@@ -609,11 +930,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -651,7 +969,8 @@ Originally developed as a  high school play in Liverpool, Blood Brothers debuted
 | Field | Value |
 | --- | --- |
 | Opened | 1993-04-25 |
-| Previewed from | — |
+| Previewed from | 1993-04-14 |
+| Previews | 13 |
 | Closed | 1995-04-30 |
 | Performances | 840 |
 | Intermissions | 1 |
@@ -668,6 +987,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Brenda | Anne Torsiglieri |
+| Brenda; Ensemble | Anne Torsiglieri |
+| Donna Marie; Ensemble; Miss Jones | Regina O'Malley |
 | Eddie | Mark Michael Hutchinson |
 | Ensemble | Douglas Weston |
 | Ensemble | Ivar Brogger |
@@ -675,6 +996,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kerry Butler |
 | Ensemble | Philip Lehl |
 | Ensemble | Regina O'Malley |
+| Ensemble; Mr. Lyons | Ivar Brogger |
+| Ensemble; Perkins | Sam Samuelson |
+| Ensemble; Policeman; Teacher | Robin Haynes |
+| Ensemble; Sammy | James Clow |
 | Linda | Jan Graveson |
 | Mickey | Con O'Neill |
 | Mrs. Johnstone | Stephanie Lawrence |
@@ -683,17 +1008,56 @@ No pre-Broadway engagement recorded.
 | Perkins | Sam Samuelson |
 | Sammy | James Clow |
 | Teacher | Robin Haynes |
+| Unnamed role | David Cassidy |
+| Unnamed role | Philip Lehl |
+| Unnamed role | Regina O'Malley |
+| Unnamed role | Ric Ryder |
+| Unnamed role | Richard Cox |
+| Unnamed role | Shauna Hicks |
+| Unnamed role | Adrian Zmed |
+| Unnamed role | Carole King |
+| Unnamed role | Domenick Allen |
+| Unnamed role | Helen Reddy |
+| Unnamed role | Petula Clark |
+| Unnamed role | Shaun Cassidy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Donna Marie | Kerry Butler | Understudy/Swing |
+| Eddie | Sam Samuelson | Understudy/Swing |
+| Linda | Anne Torsiglieri | Understudy/Swing |
+| Mickey | Philip Lehl | Understudy/Swing |
+| Mr. Lyons | Robin Haynes | Understudy/Swing |
+| Mrs. Johnstone; Mrs. Lyons | Regina O'Malley | Understudy/Swing |
+| Narrator; Sammy | John Schiappa | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brenda; Ensemble; Linda; Mrs. Lyons | Karyn Quackenbush | Replacement Performer |
+| Brenda; Swing; Mrs. Johnstone; Mrs. Lyons | Susan Tilson | Replacement Performer |
+| Catalogue Man; Ensemble; Perkins; Eddie | John Soroka | Replacement Performer |
+| Cowboy; Finance Man; Teddy Boy; Sammy | Robin Haynes | Replacement Performer |
+| Donna Marie; Ensemble; Girl Friend; Miss Jones; Woman in the Window; Linda | Jodi Jinks | Replacement Performer |
+| Donna Marie; Miss Jones | Kerry Butler | Replacement Performer |
+| Ensemble | Brian d'Arcy James | Replacement Performer |
+| Ensemble | Nick Cokas | Replacement Performer |
+| Ensemble; Mickey | Timothy Gulan | Replacement Performer |
+| Ensemble; Narrator; Sammy | Gregory Watt | Replacement Performer |
+| Sammy | John Schiappa | Replacement Performer |
+| Swing; Eddie; Mickey | Matthew Bennett | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Mark Berman |
+| Musical Director | Joseph Baker, Rick Fox |
 | music arranger | Del Newman |
 | musical director | Rick Fox |
 
@@ -701,12 +1065,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bill Kenwright, Bob Tomson |
 | director | Bob Tomson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Elizabeth Hope Clancy |
+| Assistant Scenic Design | Leigh Rand |
+| Costume Design | Andy Walmsley |
+| Hair Stylist | Robert Charles Vallance |
+| Lighting Design | Joe Atkins |
+| Scenic Design | Andy Walmsley |
+| Sound Design | Paul Astbury |
 | assistant costume designer | Elizabeth Hope Clancy |
 | assistant scenic designer | Leigh Rand |
 | lighting designer | Joe Atkins |
@@ -716,6 +1088,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Nick Kaledin |
+| Associate Producer | Jon Miller |
+| Casting | Pat McCorkle |
+| Company Manager | Bruce Klinger, Richard Berg |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Assistant | Lotte Stavisky |
+| Press Associate | Dennis Crowley, James LL Morrison |
+| Producer | Bill Kenwright |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Nick Kaledin |
 | associate producer | Jon Miller |
@@ -731,6 +1113,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Douglas Weston, Karyn Quackenbush |
+| Production Stage Manager | Mary Porter Hall |
+| Stage Manager | John C McNamara, John Lucas |
 | assistant stage manager | Douglas Weston |
 | production stage manager | Mary Porter Hall |
 | stage manager | John McNamara |
@@ -739,6 +1124,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Acoustic and Electric Bass | Robert Renino |
+| Acoustic and Electric Guitar | Robert Kirshoff |
+| Bass | Raymond Kilday |
+| Drums | Raymond Grappone |
+| Keyboards | Mark Berman |
+| Percussion | Barry Centanni |
+| Reeds | Billy Kerr, Michael Migliore |
+| Trumpet and Flugelhorn | Neil Balm |
 | acoustic and electric bass | Bob Renino |
 | acoustic and electric guitar | Robert Kirshoff |
 | drums | Raymond Grappone |
@@ -751,6 +1144,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Thompson | Eric Muratalla |
+| Book | Willy Russell |
+| Lyrics | Willy Russell |
+| Music | Willy Russell |
+| Music Arrangements | Del Newman |
+| Musical Coordinator | Mort Silver |
+| Photographer | Joan Marcus |
+| Production Musical Direction | Rod Edwards |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan, Neil A Mazzella |
 | assistant to mr. thompson | Eric Muratalla |
 | bookwriter | Willy Russell |
 | musical coordinator | Mort Silver |
@@ -811,12 +1213,8 @@ Act Two rejoins the twins when they are 14 years old, some time in the early-to-
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Don Basilio; Dr. Bartolo"
+      performer: "Carlos Alexander"
+      person_id: "14492"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -165,12 +172,30 @@ people:
       role: "director"
       name: "Robert H Gordon"
       person_id: "94187"
+    - department: "direction"
+      role: "Director"
+      name: "Robert H Gordon"
+      person_id: "94187"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Mead"
+      person_id: "39125"
     - department: "design"
       role: "scenic designer"
       name: "Richard Rychtarik"
       person_id: "93107"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Rychtarik"
+      person_id: "93107"
   producers:
     - role: "producer"
+      name: "Henri Leiser"
+      person_id: "45910"
+    - role: "Producer"
+      name: "Saul C. Colin"
+      person_id: "pbp-saulccolin"
+    - role: "Producer"
       name: "Henri Leiser"
       person_id: "45910"
   crew: []
@@ -238,6 +263,7 @@ sources:
 | --- | --- |
 | Opened | 1942-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-11-22 |
 | Performances | 6 |
 | Intermissions | 1 |
@@ -257,6 +283,7 @@ No pre-Broadway engagement recorded.
 | Almaviva | Robert Marshall |
 | Bertha | Ardelle Warner |
 | Don Basilio | Harold Kravitt |
+| Don Basilio; Dr. Bartolo | Carlos Alexander |
 | Dr. Bartolo | Carlos Alexander |
 | Dr. Bartolo | Richard Wentworth |
 | Figaro | Igor Gorin |
@@ -277,6 +304,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -287,6 +318,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Mead |
+| Director | Robert H Gordon |
 | choreographer | George Mead |
 | director | Robert H Gordon |
 
@@ -294,12 +327,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Richard Rychtarik |
 | scenic designer | Richard Rychtarik |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Henri Leiser, Saul C. Colin |
 | producer | Henri Leiser |
 
 ## Stage Crew
@@ -314,6 +349,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Barber of Seville" | Pierre Augustin Beaumarchais |
+| Book | Louis Garden, Robert Pierpont Forshaw |
+| Book Adaptation | Laszlo Halasz |
+| Lyrics | Ira Wallach, Marshall Barer, William Engvick |
+| Music | Alec Wilder, Dean Fuller, Gioacchino Rossini, Ralph Strain, Samuel Mathovsky |
 | bookwriter | Louis Garden |
 | sketches | Ira Wallach |
 

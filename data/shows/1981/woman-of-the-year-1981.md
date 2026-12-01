@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-03-19"
   opening: "1981-03-29"
   closing: "1983-03-13"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Palace Theatre"
+      city: "New York"
+      start: "1981-03-29"
+      end: "1983-03-13"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Colonial Theatre"
-        city: "Boston"
-        start: "1981-03-29"
-        end: "1983-03-13"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -254,7 +254,138 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Debbie Reynolds"
+      person_id: "22640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Raquel Welch"
+      person_id: "pbp-raquelwelch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jamie Ross"
+      person_id: "52360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil Witaker"
+      performer: "Tom Avera"
+      person_id: "105283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chairperson; Cleaning Woman; Ensemble"
+      performer: "Helon Blount"
+      person_id: "45867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sergio Cal"
+      person_id: "99315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Glendon Larson"
+      person_id: "92761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cleaning Woman; Ensemble"
+      performer: "Marian Haraldson"
+      person_id: "73208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paige Massman"
+      person_id: "86568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Floor Manager"
+      performer: "Michael O'Gorman"
+      person_id: "79022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Daniel Quinn"
+      person_id: "21044"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sam Craig"
+      performer: "Jamie Ross"
+      person_id: "52360"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Karen Giombetti"
+      person_id: "61783"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ed Nolfi"
+      person_id: "26607"
+      covers: null
+      start: null
+      end: null
+    - character: "Abbott Canfield; Maury; Pinky Peters"
+      performer: "Michael Davis"
+      person_id: "78590"
+      covers: null
+      start: null
+      end: null
+    - character: "Chip Salisbury"
+      performer: "Richard Glendon Larson"
+      person_id: "92761"
+      covers: null
+      start: null
+      end: null
+    - character: "Helga"
+      performer: "Marian Haraldson"
+      person_id: "73208"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellis McMaster; Larry Donovan; Phil Witaker"
+      performer: "Ralston+ Hill+"
+      person_id: "91236"
+      covers: null
+      start: null
+      end: null
+    - character: "Jan Donovan"
+      performer: "Paige Massman"
+      person_id: "86568"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexi Petrikov"
+      performer: "Robert Warners"
+      person_id: "94964"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -278,12 +409,32 @@ people:
       role: "dance music arranger"
       name: "Ronald Melrose"
       person_id: "95783"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Ed Nolfi"
       person_id: "26607"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Tony Charmoli"
+      person_id: "105861"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Moore"
+      person_id: "94564"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Tony Charmoli"
       person_id: "105861"
     - department: "design"
@@ -310,6 +461,30 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jerry Masarone"
+      person_id: "pbp-jerrymasarone"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Margaret Sunshine"
+      person_id: "72676"
   producers:
     - role: "producer"
       name: "Carole J Shorenstein"
@@ -317,6 +492,27 @@ people:
     - role: "assistant to the producer"
       name: "Donald Martocchio"
       person_id: "24320"
+    - role: "Producer"
+      name: "Lawrence Kasha"
+      person_id: "65327"
+    - role: "Producer"
+      name: "David Landay"
+      person_id: "pbp-davidlanday"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc."
+      person_id: "pbp-warnertheatreproductionsinc"
+    - role: "Producer"
+      name: "Claire Nichtern"
+      person_id: "18399"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
   crew:
     - role: "production stage manager"
       name: "David Taylor"
@@ -324,8 +520,108 @@ people:
     - role: "stage manager"
       name: "Robert LoBianco"
       person_id: "94434"
+    - role: "Production Stage Manager"
+      name: "David Taylor"
+      person_id: "22335"
+    - role: "Stage Manager"
+      name: "Robert LoBianco"
+      person_id: "94434"
+    - role: "Stage Manager"
+      name: "TL Boston"
+      person_id: "102893"
+    - role: "Production Stage Manager"
+      name: "Robert V Straus"
+      person_id: "94920"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Hillner"
+      person_id: "57727"
+      character: "Abbott Canfield"
+    - role: "Replacement Performer"
+      name: "Daniel Quinn"
+      person_id: "21044"
+      character: "Alexi Petrikov"
+    - role: "Replacement Performer"
+      name: "George de la Peña"
+      person_id: "pbp-georgedelapena"
+      character: "Alexi Petrikov"
+    - role: "Replacement Performer"
+      name: "Victor Barbee"
+      person_id: "pbp-victorbarbee"
+      character: "Alexi Petrikov"
+    - role: "Replacement Performer"
+      name: "John Hammil"
+      person_id: "57647"
+      character: "Chip Salisbury"
+    - role: "Replacement Performer"
+      name: "Thomas Anthony"
+      person_id: "104340"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bubba Rambo"
+      person_id: "13350"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "James Fatta"
+      person_id: "51505"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kevin McCready"
+      person_id: "63679"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Michele Pigliavento"
+      person_id: "79391"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Nina Hennessey"
+      person_id: "84938"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Elyssa Paternoster"
+      person_id: "pbp-elyssapaternoster"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Joanna Noble"
+      person_id: "pbp-joannanoble"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mark Bove"
+      person_id: "74589"
+      character: "Ensemble; Alexi Petrikov"
+    - role: "Replacement Performer"
+      name: "Michael Davis"
+      person_id: "78590"
+      character: "Gerald"
+    - role: "Replacement Performer"
+      name: "Carol Arthur"
+      person_id: "14668"
+      character: "Jan Donovan"
+    - role: "Replacement Performer"
+      name: "Barbara Gilbert"
+      person_id: "8229"
+      character: "Jan Donovan"
+    - role: "Replacement Performer"
+      name: "Timothy Jecko"
+      person_id: "pbp-timothyjecko"
+      character: "Larry Donovan; Sam Craig"
+    - role: "Replacement Performer"
+      name: "Mace Barrett"
+      person_id: "71176"
+      character: "Phil Witaker"
+    - role: "Replacement Performer"
+      name: "Gene Montoya"
+      person_id: "37995"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Debra Roshe"
+      person_id: "pbp-debraroshe"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Louise Troy"
+      person_id: "69644"
+      character: "Tess Harding"
 box_office:
   source: null
   first_week: null
@@ -401,7 +697,7 @@ awards:
     result: "nominated"
     recipient: "Robert Moore"
     recipient_type: "person"
-    person_id: null
+    person_id: "94564"
     productions:
       - "Woman of the Year"
     production_ids:
@@ -445,18 +741,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -477,7 +768,7 @@ sources:
 
 # Woman of the Year
 
-*Original musical · opened 29 March 1981 at the Colonial Theatre, Boston*
+*Original musical · opened 29 March 1981 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -489,21 +780,18 @@ Based on the Ring Lardner Jr.-Michael Kanin written, Katharine Hepburn and Spenc
 | Field | Value |
 | --- | --- |
 | Opened | 1981-03-29 |
-| Previewed from | — |
+| Previewed from | 1981-03-19 |
+| Previews | unknown |
 | Closed | 1983-03-13 |
 | Performances | 770 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Colonial Theatre | Boston | 1981-03-29 | 1983-03-13 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -512,15 +800,18 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Abbott Canfield | Lawrence Raiken |
 | Abbott Canfield | Michael Davis |
 | Alexi Petrikov | Eivind Harum |
+| Chairperson; Cleaning Woman; Ensemble | Helon Blount |
 | Chip Salisbury | Daren Kelly |
 | Chorus | Daniel Quinn |
 | Chorus | Michael O'Gorman |
 | Chorus | Paige Massman |
 | Chorus | Richard Glendon Larson |
 | Chorus | Sergio Cal |
+| Cleaning Woman; Ensemble | Marian Haraldson |
 | Ellis McMaster | Rex D Hays |
 | Ellis McMaster | Rex Hays |
 | Ensemble | Susan Powers |
+| Ensemble | Daniel Quinn |
 | Ensemble | DeWight Baxter |
 | Ensemble | Donna Drake |
 | Ensemble | Gene Montoya |
@@ -528,7 +819,11 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Joan Bell |
 | Ensemble | Marian Haraldson |
 | Ensemble | Michael Kubala |
+| Ensemble | Paige Massman |
+| Ensemble | Richard Glendon Larson |
 | Ensemble | Robert Warners |
+| Ensemble | Sergio Cal |
+| Ensemble; Floor Manager | Michael O'Gorman |
 | Gerald | Roderick Cook |
 | Helga | Grace Keagy |
 | Jan Donovan | Marilyn Cooper |
@@ -537,21 +832,65 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Ed Nolfi |
 | Performer | Karen Giombetti |
 | Phil Whitaker | Tom Avera |
+| Phil Witaker | Tom Avera |
 | Phil Witaker | Ralston+ Hill+ |
 | Pinky Peters | Gerry Vichi |
 | Sam Craig | Harry Guardino |
 | Tess Harding | Lauren Bacall |
+| Unnamed role | Debbie Reynolds |
+| Unnamed role | Jamie Ross |
+| Unnamed role | Raquel Welch |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abbott Canfield; Maury; Pinky Peters | Michael Davis | Understudy/Swing |
+| Alexi Petrikov | Robert Warners | Understudy/Swing |
+| Chip Salisbury | Richard Glendon Larson | Understudy/Swing |
+| Ellis McMaster; Larry Donovan; Phil Witaker | Ralston+ Hill+ | Understudy/Swing |
+| Helga | Marian Haraldson | Understudy/Swing |
+| Jan Donovan | Paige Massman | Understudy/Swing |
+| Sam Craig | Jamie Ross | Understudy/Swing |
+| Swing | Ed Nolfi | Understudy/Swing |
+| Swing | Karen Giombetti | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abbott Canfield | John Hillner | Replacement Performer |
+| Alexi Petrikov | Daniel Quinn | Replacement Performer |
+| Alexi Petrikov | George de la Peña | Replacement Performer |
+| Alexi Petrikov | Victor Barbee | Replacement Performer |
+| Chip Salisbury | John Hammil | Replacement Performer |
+| Ensemble | Thomas Anthony | Replacement Performer |
+| Ensemble | Bubba Rambo | Replacement Performer |
+| Ensemble | James Fatta | Replacement Performer |
+| Ensemble | Kevin McCready | Replacement Performer |
+| Ensemble | Michele Pigliavento | Replacement Performer |
+| Ensemble | Nina Hennessey | Replacement Performer |
+| Ensemble | Elyssa Paternoster | Replacement Performer |
+| Ensemble | Joanna Noble | Replacement Performer |
+| Ensemble; Alexi Petrikov | Mark Bove | Replacement Performer |
+| Gerald | Michael Davis | Replacement Performer |
+| Jan Donovan | Carol Arthur | Replacement Performer |
+| Jan Donovan | Barbara Gilbert | Replacement Performer |
+| Larry Donovan; Sam Craig | Timothy Jecko | Replacement Performer |
+| Phil Witaker | Mace Barrett | Replacement Performer |
+| Swing | Gene Montoya | Replacement Performer |
+| Swing | Debra Roshe | Replacement Performer |
+| Tess Harding | Louise Troy | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Michael Gibson |
+| Musical Director | Donald Pippin |
+| Vocal Arrangements | Donald Pippin |
 | composer | John Kander |
 | dance music arranger | Ronald Melrose |
 | lyricist | Fred Ebb |
@@ -562,6 +901,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Moore |
+| Musical Staging | Tony Charmoli |
 | assistant to the choreographer | Ed Nolfi |
 | choreographer (musical staging) | Tony Charmoli |
 
@@ -569,6 +910,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Jerry Masarone |
+| Lighting Design | Marilyn Rennagel |
+| Make-Up Design | Margaret Sunshine |
+| Scenic Design | Tony Walton |
+| Sound Design | Abe Jacob |
 | costume designer | Theoni V Aldredge |
 | hair designer | Masarone |
 | lighting designer | Marilyn Rennagel |
@@ -580,6 +927,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Hughes / Moss Casting |
+| Company Manager | G Warren McClane |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Merle Debuskey Associates |
+| Press Representative | Diane Judge, Leo Stern |
+| Producer | Carole Shorenstein Hays, Claire Nichtern, David Landay, James M Nederlander, Lawrence Kasha, Stewart F Lane, Warner Theatre Productions, Inc. |
 | advertising | Ash  LeDonne |
 | assistant to the producer | Donald Martocchio |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -593,6 +947,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Taylor, Robert V Straus |
+| Stage Manager | Robert LoBianco, TL Boston |
 | production stage manager | David Taylor |
 | stage manager | Robert LoBianco |
 
@@ -604,6 +960,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Katz" Characters Designed by | Tony Walton |
+| Animations | Michael Sporn |
+| Based on the MGM film | Michael Kanin, Ring Lardner Jr. |
+| Book | Peter Stone |
+| Dance Arrangements | Ron Melrose |
+| Dialect Coach | Bertha Winogradoff |
+| Lyrics | Fred Ebb |
+| Music | John Kander |
+| Music Contractor | John Monaco |
+| Music Published | Tommy Valando |
+| Photographer | Martha Swope |
+| Promotional Consultant | Sheila Tronn Cooper |
 | animation | Michael Sporn |
 | bookwriter | Peter Stone |
 | music contractor | John Monaco |
@@ -642,16 +1010,13 @@ Several weeks later, Tess is conflicted about her role as a powerful newswoman v
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

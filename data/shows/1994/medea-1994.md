@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-03-29"
   opening: "1994-04-07"
   closing: "1994-06-26"
 counts:
-  previews: null
+  previews: 9
   performances: 83
   intermissions: 0
 runtime_minutes: null
@@ -142,7 +142,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Child"
+      performer: "Blake C Eastman"
+      person_id: "11710"
+      covers: null
+      start: null
+      end: null
+    - character: "Aegeus; Creon; Tutor"
+      performer: "Mark Hammer"
+      person_id: "74649"
+      covers: null
+      start: null
+      end: null
+    - character: "Nurse; Woman of Corinth"
+      performer: "Tanny McDonald"
+      person_id: "103053"
+      covers: null
+      start: null
+      end: null
+    - character: "Jason; Messenger"
+      performer: "John Woodson"
+      person_id: "58859"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -150,10 +174,22 @@ people:
       role: "composer (incidental music)"
       name: "Jonathan Dove"
       person_id: "59122"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Jonathan Dove"
+      person_id: "59122"
     - department: "direction"
       role: "director"
       name: "Jonathan Kent"
       person_id: "59155"
+    - department: "direction"
+      role: "Director"
+      name: "Jonathan Kent"
+      person_id: "59155"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Caroline Pope"
+      person_id: "pbp-carolinepope"
     - department: "design"
       role: "sound designer"
       name: "John A Leonard"
@@ -174,6 +210,26 @@ people:
       role: "lighting designer"
       name: "Wayne Dowdeswell"
       person_id: "109595"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Brown"
+      person_id: "87481"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Wayne Dowdeswell"
+      person_id: "109595"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Leonard"
+      person_id: "57972"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Rui Rita"
+      person_id: "96857"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -184,11 +240,23 @@ people:
     - role: "producer (in association with)"
       name: "The Liverpool Playhouse"
       person_id: "103822"
+    - role: "Producer"
+      name: "Bill Kenwright"
+      person_id: "11177"
+    - role: "Original Producer"
+      name: "The Almeida Theatre"
+      person_id: "pbp-thealmeidatheatre"
   crew:
     - role: "production stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
     - role: "assistant stage manager"
+      name: "Terrence J Witter"
+      person_id: "103490"
+    - role: "Production Stage Manager"
+      name: "Dianne Trulock"
+      person_id: "23429"
+    - role: "Assistant Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
   orchestra: []
@@ -331,11 +399,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -375,7 +440,8 @@ Medea, along with three other plays, earned Euripides third prize in the City Di
 | Field | Value |
 | --- | --- |
 | Opened | 1994-04-07 |
-| Previewed from | — |
+| Previewed from | 1994-03-29 |
+| Previews | 9 |
 | Closed | 1994-06-26 |
 | Performances | 83 |
 | Intermissions | 0 |
@@ -412,24 +478,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aegeus; Creon; Tutor | Mark Hammer | Understudy/Swing |
+| Child | Blake C Eastman | Understudy/Swing |
+| Jason; Messenger | John Woodson | Understudy/Swing |
+| Nurse; Woman of Corinth | Tanny McDonald | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Jonathan Dove |
 | composer (incidental music) | Jonathan Dove |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jonathan Kent |
+| Movement Director | Caroline Pope |
 | director | Jonathan Kent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Rui Rita |
+| Costume Design | Paul Brown |
+| Lighting Design | Wayne Dowdeswell |
+| Scenic Design | Peter J Davison |
+| Sound Design | John Leonard |
 | associate lighting designer | Rui Rita |
 | costume designer | Paul Brown |
 | lighting designer | Wayne Dowdeswell |
@@ -440,6 +523,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Original Producer | The Almeida Theatre |
+| Producer | Bill Kenwright |
 | advertising | Inc. Serino Coyne |
 | general manager | Stuart Thompson Productions |
 | general press representative | Philip+Rinaldi+Publicity |
@@ -451,6 +539,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Terrence J Witter |
+| Production Stage Manager | Dianne Trulock |
 | assistant stage manager | Terrence J Witter |
 | production stage manager | Dianne Trulock |
 
@@ -462,6 +552,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Associate | Matthew Scott |
+| New Translation | Alistair Elliot |
+| Produced in Association with | The Liverpool Playhouse |
+| Technical Supervisor | Gene O'Donovan |
+| UK Assistant Set Design | Giles Cadle |
+| Writer | Euripides |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -511,13 +607,9 @@ In the next scene a messenger recounts Glauce and Creon's deaths. When the child
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-01-17"
-  closing: null
+  closing: "1935-01-19"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1935-01-17"
-      end: null
+      end: "1935-01-19"
       note: null
   pre_broadway:
     flagged: false
@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pat Vining"
+      performer: "Lilian Bond"
+      person_id: "67232"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,14 +87,28 @@ people:
       role: "director (staging)"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Staging"
+      name: "Bretaigne Windust"
+      person_id: "12773"
     - department: "design"
       role: "scenic designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
   producers:
     - role: "producer"
       name: "Malcolm L Pearson"
       person_id: "71769"
+    - role: "Producer"
+      name: "Malcolm L Pearson"
+      person_id: "71769"
+    - role: "Producer"
+      name: "Donald E. Baruch"
+      person_id: "pbp-donaldebaruch"
   crew: []
   orchestra: []
   replacements: []
@@ -124,7 +145,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -154,12 +174,13 @@ sources:
 | --- | --- |
 | Opened | 1935-01-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-01-19 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -172,6 +193,7 @@ No pre-Broadway engagement recorded.
 | Clyde Middleton | Donald MacDonald |
 | Henry James Atherton | Eric Wollencott |
 | Mildred East | Cynthia Rogers |
+| Pat Vining | Lilian Bond |
 | Pat Vining | Lillian Bond |
 | Scarlatti | Robert Middlemass |
 | Sturge Peabody | Frank Wilcox |
@@ -182,6 +204,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -190,18 +216,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Donald E. Baruch, Malcolm L Pearson |
 | producer | Malcolm L Pearson |
 
 ## Stage Crew
@@ -216,6 +245,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Percival Wilde |
 | playwright | Percival Wilde |
 
 ## Box Office
@@ -236,7 +266,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

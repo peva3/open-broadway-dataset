@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-02-18"
   opening: "1983-03-07"
   closing: "1983-04-17"
 counts:
-  previews: null
+  previews: 19
   performances: 48
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Alan Downie; George \"Spanky\" Farrell; Hector McKenzie; Jack Hogg; Phil McCann"
+      performer: "Ron Fassler"
+      person_id: "95622"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucille Bentley; Sadie"
+      performer: "Barrie Moss"
+      person_id: "8497"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert Allan Ackerman"
+      person_id: "93684"
+    - department: "direction"
+      role: "Director"
       name: "Robert Allan Ackerman"
       person_id: "93684"
     - department: "design"
@@ -128,11 +144,40 @@ people:
       role: "hair designer"
       name: "Thomas Bracconeri"
       person_id: "104368"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ray Recht"
+      person_id: "91603"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Wojewodski"
+      person_id: "95009"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Hair Design"
+      name: "Thomas Bracconeri"
+      person_id: "104368"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles LoPresto"
+      person_id: "16654"
   producers:
     - role: "producer (in association with)"
       name: "Jay D Kramer"
       person_id: "53261"
     - role: "producer"
+      name: "Roberta Weissman"
+      person_id: "95086"
+    - role: "Producer"
+      name: "Paramount Theatre Productions"
+      person_id: "86723"
+    - role: "Producer"
+      name: "Laura Shapiro Kramer"
+      person_id: "pbp-laurashapirokramer"
+    - role: "Producer"
       name: "Roberta Weissman"
       person_id: "95086"
   crew:
@@ -142,6 +187,12 @@ people:
     - role: "production stage manager"
       name: "Thomas Kelly"
       person_id: "104583"
+    - role: "Production Stage Manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Stage Manager"
+      name: "Barrie Moss"
+      person_id: "8497"
   orchestra: []
   replacements: []
 box_office:
@@ -173,12 +224,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -204,7 +252,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1983-03-07 |
-| Previewed from | — |
+| Previewed from | 1983-02-18 |
+| Previews | 19 |
 | Closed | 1983-04-17 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -235,7 +284,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan Downie; George "Spanky" Farrell; Hector McKenzie; Jack Hogg; Phil McCann | Ron Fassler | Understudy/Swing |
+| Lucille Bentley; Sadie | Barrie Moss | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -245,12 +301,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Allan Ackerman |
 | director | Robert Allan Ackerman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Wojewodski |
+| Hair Design | Thomas Bracconeri |
+| Lighting Design | Arden Fingerhut |
+| Scenic Design | Ray Recht |
+| Wig Design | Charles LoPresto |
 | costume designer | Robert Wojewodski |
 | hair designer | Thomas Bracconeri |
 | lighting designer | Arden Fingerhut |
@@ -261,6 +323,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Ellen Chenoweth, Lois Planco |
+| Company Manager | Malcolm Allen |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | Jacksina and Freedman |
+| Producer | Laura Shapiro Kramer, Paramount Theatre Productions, Roberta Weissman |
 | casting | Lois Planco |
 | company manager | Malcolm Allen |
 | general manager | Paul B Berkowsky |
@@ -272,6 +339,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Thomas A Kelly |
+| Stage Manager | Barrie Moss |
 | production stage manager | Thomas Kelly |
 | stage manager | Barrie Moss |
 
@@ -283,6 +352,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| After Designs | John Byrne |
+| Language Consultant | Kristin Linklater |
+| Produced in Association with | Jay D Kramer |
+| Sound Creation | Bill Dreisbach |
+| Writer | John Byrne |
 | playwright | John Byrne |
 
 ## Box Office
@@ -303,8 +377,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -312,7 +384,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

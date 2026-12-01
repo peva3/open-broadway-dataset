@@ -205,12 +205,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Flynn"
+      performer: "Morton DaCosta"
+      person_id: "81930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Prof. Theodore W. Herrmann"
+      performer: "Curt Goetz"
+      person_id: "20108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Atlanta"
+      performer: "Julie Harris"
+      person_id: "61183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belinda"
+      performer: "Marjorie Peterson"
+      person_id: "pbp-marjoriepeterson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Matilda Herrmann"
+      performer: "Valerie Van Martens"
+      person_id: "106632"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Robert Henderson"
+      person_id: "94239"
+    - department: "direction"
+      role: "Staging"
       name: "Robert Henderson"
       person_id: "94239"
     - department: "design"
@@ -221,8 +260,19 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
   producers:
     - role: "producer"
+      name: "Goval Corp"
+      person_id: "41383"
+    - role: "Producer"
       name: "Goval Corp"
       person_id: "41383"
   crew:
@@ -230,6 +280,12 @@ people:
       name: "John Lynds"
       person_id: "58012"
     - role: "assistant stage manager"
+      name: "Otto Simetti"
+      person_id: "86379"
+    - role: "Stage Manager"
+      name: "John Lynds"
+      person_id: "58012"
+    - role: "Assistant Stage Manager"
       name: "Otto Simetti"
       person_id: "86379"
   orchestra: []
@@ -295,6 +351,7 @@ sources:
 | --- | --- |
 | Opened | 1945-03-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-04-21 |
 | Performances | 47 |
 | Intermissions | 0 |
@@ -311,6 +368,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Belinda | Julianne Boyd |
+| Belinda | Marjorie Peterson |
 | Chiquita | Hope Miller |
 | Dan | Victor Vraz |
 | Dolores | Elsa Johnson |
@@ -325,8 +383,12 @@ No pre-Broadway engagement recorded.
 | Matilda Herrmann | Valerie Van Martens |
 | Mayor Doubleday | G Swayne Gordon |
 | Mr. Flynn | Morton Da Costa |
+| Mr. Flynn | Morton DaCosta |
 | Otto | William Kinney |
 | Performer | Julie Harris |
+| Performer; Atlanta | Julie Harris |
+| Performer; Matilda Herrmann | Valerie Van Martens |
+| Performer; Prof. Theodore W. Herrmann | Curt Goetz |
 | Peter | David Greene |
 | Prof. Theodore W. Herrmann | Curt Goetz |
 | Rev. Endicott | Whitford Kane |
@@ -342,6 +404,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -350,12 +416,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Henderson |
 | director (staging) | Robert Henderson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Scenic Design | Samuel Leve |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Samuel Leve |
 
@@ -363,6 +432,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Norman Stein |
+| Press Representative | Harry Davies, Joe Phillips |
+| Producer | Goval Corp |
 | general manager | Norman Stein |
 | press representative | Joe Phillips |
 | producer | Goval Corp |
@@ -371,6 +443,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Otto Simetti |
+| Stage Manager | John Lynds |
 | assistant stage manager | Otto Simetti |
 | stage manager | John Lynds |
 
@@ -382,6 +456,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | A. Dorian Otvos, Curt Goetz |
 | playwright | Curt Goetz |
 
 ## Box Office

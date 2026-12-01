@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "John Gurney"
+      person_id: "57608"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,6 +108,12 @@ people:
     - role: "producer"
       name: "Fortune Gallo"
       person_id: "34460"
+    - role: "Producer"
+      name: "Fortune Gallo"
+      person_id: "34460"
+    - role: "Original Producer"
+      name: "San Carlo Opera Co."
+      person_id: "pbp-sancarlooperaco"
   crew: []
   orchestra: []
   replacements: []
@@ -174,6 +187,7 @@ The work, Verdi's sixteenth in the genre, is widely considered to be the first o
 | --- | --- |
 | Opened | 1946-05-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-05-05 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -196,6 +210,7 @@ No pre-Broadway engagement recorded.
 | Performer | Emily Kalter |
 | Performer | Ernice Lawrence |
 | Performer | Joan Bishop |
+| Performer | John Gurney |
 | Performer | Loraine Calcagno |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -203,6 +218,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -222,6 +241,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | San Carlo Opera Co. |
+| Producer | Fortune Gallo |
 | producer | Fortune Gallo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -237,6 +258,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Francesco Maria Piave |
+| Music | Giuseppe Verdi |
 | librettist | Francesco Maria Piave |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-07"
-  closing: null
+  closing: "1929-03-23"
 counts:
   previews: null
   performances: 69
@@ -22,7 +22,7 @@ venues:
     - name: "Coburn Theatre"
       city: "New York"
       start: "1928-11-07"
-      end: null
+      end: "1929-03-23"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chorus"
+      performer: "Charles Coburn"
+      person_id: "82667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chee Moo (Kind Mother)"
+      performer: "Ivah Wills Coburn"
+      person_id: "49089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kom Loi; Wu Sin Yin (Great Sound Language); Yin Suey Gong (Purveyor of Hearts)"
+      performer: "Walter Edwin"
+      person_id: "109034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "See Quoe Fah (Four Season Flower); Tso (Fancy Beauty)"
+      performer: "Dorothy Guthern"
+      person_id: "25120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee Sin; Loy Gong"
+      performer: "N. St. Clair Hales"
+      person_id: "pbp-nstclairhales"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Git Hok Gar; Tai Fah Min (Great Painted Face)"
+      performer: "Frank Peters"
+      person_id: "35852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid; Mow Dan Fah (Peony)"
+      performer: "Marie J Simpson"
+      person_id: "73529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ling Wong (Spirit); Tai Fah Min (Great Painted Face)"
+      performer: "Henry Stillman"
+      person_id: "46399"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,10 +248,20 @@ people:
       role: "director (staging)"
       name: "Benrimo"
       person_id: "9508"
+    - department: "direction"
+      role: "Staging"
+      name: "J. Harry Benrimo"
+      person_id: "pbp-jharrybenrimo"
   producers:
     - role: "producer"
       name: "Charles Coburn"
       person_id: "16095"
+    - role: "Producer"
+      name: "Charles Coburn"
+      person_id: "82667"
+    - role: "Producer"
+      name: "Ivah Wills Coburn"
+      person_id: "49089"
   crew: []
   orchestra: []
   replacements: []
@@ -232,7 +298,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -262,12 +327,13 @@ sources:
 | --- | --- |
 | Opened | 1928-11-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-23 |
 | Performances | 69 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Coburn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -281,18 +347,26 @@ No pre-Broadway engagement recorded.
 | Assistant Property Man | David Shesgreen |
 | Assistant Property Man | Henry Senber |
 | Assistant Property Man | Shepperd Strudwick |
+| Chee Moo (Kind Mother) | Ivah Wills Coburn |
 | Chee Moo (Kind Mother) | Charles Coburn |
+| Chorus | Charles Coburn |
 | Chorus | Charles Coburn |
 | Chow Wan (Autumn Cloud) | Marjorie Dille |
 | Due Jung Fah (Fuchsia Flower) | Virginia Gordon |
 | Git Hok Gar | Frank Peters |
+| Git Hok Gar; Tai Fah Min (Great Painted Face) | Frank Peters |
 | Kom Loi | Walter Edwin |
+| Kom Loi; Wu Sin Yin (Great Sound Language); Yin Suey Gong (Purveyor of Hearts) | Walter Edwin |
+| Lee Sin; Loy Gong | N. St. Clair Hales |
+| Ling Wong (Spirit); Tai Fah Min (Great Painted Face) | Henry Stillman |
 | Loy Gong | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Maid; Mow Dan Fah (Peony) | Marie J Simpson |
 | Mow Dan Fah (Peony) | Marie J Simpson |
 | Moy Fah Loy (Plum Blossom) | Mary Hutchinson |
 | Property Man | Arthur Shaw |
 | See Noi | Helen Tilden |
 | See Quoe Fah (Four Season Flower) | Dorothy Guthern |
+| See Quoe Fah (Four Season Flower); Tso (Fancy Beauty) | Dorothy Guthern |
 | Suey Sin Fah (Lily Flower) | Ethel Morrison |
 | Tai Fah Min (Great Painted Face) | Henry Stillman |
 | The Widow Ching | Eugenie Webb |
@@ -306,6 +380,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -314,6 +392,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | J. Harry Benrimo |
 | director (staging) | Benrimo |
 
 ## Design
@@ -324,6 +403,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Coburn, Ivah Wills Coburn |
 | producer | Charles Coburn |
 
 ## Stage Crew
@@ -338,6 +418,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George C Hazelton, J. Harry Benrimo |
 | playwright | George C Hazelton |
 
 ## Box Office
@@ -358,7 +439,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

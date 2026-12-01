@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-12-12"
   opening: "1967-12-14"
   closing: "1968-06-08"
 counts:
-  previews: null
+  previews: 2
   performances: 202
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1967-12-14"
       end: "1968-06-08"
@@ -156,7 +156,68 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Committee Member; Hopwood"
+      performer: "Ian Martin"
+      person_id: "47939"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mare; Mrs. Springer"
+      performer: "Joen Arliss"
+      person_id: "56638"
+      covers: null
+      start: null
+      end: null
+    - character: "Pycraft"
+      performer: "Joseph Boland"
+      person_id: "59432"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Punck"
+      performer: "Oceana Briggs"
+      person_id: "85643"
+      covers: null
+      start: null
+      end: null
+    - character: "Geneva"
+      performer: "Jan DeVries"
+      person_id: "52386"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Beausigneur"
+      performer: "Carol Ann Lewis"
+      person_id: "14666"
+      covers: null
+      start: null
+      end: null
+    - character: "Gowan McGland"
+      performer: "Charles Maggiore"
+      person_id: "16682"
+      covers: null
+      start: null
+      end: null
+    - character: "George"
+      performer: "Ian Martin"
+      person_id: "47939"
+      covers: null
+      start: null
+      end: null
+    - character: "Spofford"
+      performer: "Wallace Rooney"
+      person_id: "108848"
+      covers: null
+      start: null
+      end: null
+    - character: "Tad"
+      performer: "Robert Tananis"
+      person_id: "94876"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -168,6 +229,10 @@ people:
       role: "assistant to the director"
       name: "Jerry Douglas"
       person_id: "54919"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
@@ -180,6 +245,18 @@ people:
       role: "costume designer"
       name: "Winn Morton"
       person_id: "111991"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Winn Morton"
+      person_id: "111991"
   producers:
     - role: "producer (in association with)"
       name: "James Riley"
@@ -187,6 +264,9 @@ people:
     - role: "producer"
       name: "Zev Bufman"
       person_id: "112585"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
   crew:
     - role: "production stage manager"
       name: "Edward Julien"
@@ -197,8 +277,24 @@ people:
     - role: "stage manager"
       name: "Lola Shumlin"
       person_id: "68439"
+    - role: "Production Stage Manager"
+      name: "Edward Julien"
+      person_id: "28029"
+    - role: "Stage Manager"
+      name: "Lola Shumlin"
+      person_id: "68439"
+    - role: "Assistant Stage Manager"
+      name: "Jan DeVries"
+      person_id: "52386"
+    - role: "Production Stage Manager"
+      name: "Daniel Broun"
+      person_id: "20871"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Dan Mason"
+      person_id: "20696"
+      character: "Tad"
 box_office:
   source: null
   first_week: null
@@ -243,11 +339,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -272,7 +365,7 @@ sources:
 
 # Spofford
 
-*Original play · opened 14 December 1967 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 14 December 1967 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -285,12 +378,13 @@ Goldman added the production "is a perfect example of what makes Broadway such a
 | Field | Value |
 | --- | --- |
 | Opened | 1967-12-14 |
-| Previewed from | — |
+| Previewed from | 1967-12-12 |
+| Previews | 2 |
 | Closed | 1968-06-08 |
 | Performances | 202 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -302,6 +396,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Committee Member | Charles Maggiore |
+| Committee Member; Hopwood | Ian Martin |
 | First Customer | Carol Ann Lewis |
 | Geneva | Penelope Windust |
 | George | Alan North |
@@ -324,7 +419,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Geneva | Jan DeVries | Understudy/Swing |
+| George | Ian Martin | Understudy/Swing |
+| Gowan McGland | Charles Maggiore | Understudy/Swing |
+| Mare; Mrs. Springer | Joen Arliss | Understudy/Swing |
+| Mrs. Beausigneur | Carol Ann Lewis | Understudy/Swing |
+| Mrs. Punck | Oceana Briggs | Understudy/Swing |
+| Pycraft | Joseph Boland | Understudy/Swing |
+| Spofford | Wallace Rooney | Understudy/Swing |
+| Tad | Robert Tananis | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Tad | Dan Mason | Replacement Performer |
 
 ## Music
 
@@ -334,6 +445,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | assistant to the director | Jerry Douglas |
 | director | Herman Shumlin |
 
@@ -341,6 +453,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Winn Morton |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | associate designer | Klaus Holm |
 | costume designer | Winn Morton |
 | lighting designer | Donald Oenslager |
@@ -349,6 +464,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Company Manager | Irving Cone |
+| General Manager | Diana Shumlin |
+| General Press Representative | Bill Doll &amp; Company, Inc. |
+| Press Representative | Midori Lederer, Ted Goldsmith, Virginia Holden |
+| Producer | Zev Buffman |
 | advertising | Fred Golden |
 | company manager | Irving Cone |
 | general manager | Diana Shumlin |
@@ -361,6 +482,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jan DeVries |
+| Production Stage Manager | Daniel Broun, Edward Julien |
+| Stage Manager | Lola Shumlin |
 | assistant stage manager | Jan DeVries |
 | production stage manager | Edward Julien |
 | stage manager | Lola Shumlin |
@@ -373,6 +497,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| ANTA Theatre Manager | Sherman Gross |
+| Based on the novel "Reuben, Reuben" by | Peter DeVries |
+| Produced in association with | James Riley |
+| Writer | Herman Shumlin |
 | playwright | Herman Shumlin |
 
 ## Box Office
@@ -399,14 +527,12 @@ A Connecticut chicken farmer decides to find out about the rich.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -122,6 +122,10 @@ people:
       role: "director"
       name: "Vincent J Donehue"
       person_id: "107437"
+    - department: "direction"
+      role: "Director"
+      name: "Vincent J Donehue"
+      person_id: "107437"
     - department: "design"
       role: "scenic designer"
       name: "Otis Riggs"
@@ -134,8 +138,26 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Otis Riggs"
+      person_id: "86319"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
+      name: "Fred Coe"
+      person_id: "36352"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
       name: "Fred Coe"
       person_id: "36352"
   crew:
@@ -145,6 +167,12 @@ people:
     - role: "production stage manager"
       name: "Henry Weinstein"
       person_id: "46446"
+    - role: "Production Stage Manager"
+      name: "Henry Weinstein"
+      person_id: "46446"
+    - role: "Stage Manager"
+      name: "David Clive"
+      person_id: "21622"
   orchestra: []
   replacements: []
 box_office:
@@ -235,6 +263,7 @@ The play was adapted into a film of the same name, released in 1985.
 | --- | --- |
 | Opened | 1953-11-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-12-05 |
 | Performances | 39 |
 | Intermissions | 0 |
@@ -269,6 +298,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -277,12 +310,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Vincent J Donehue |
 | director | Vincent J Donehue |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Otis Riggs |
 | costume designer | Rose Bogdanoff |
 | lighting designer | Peggy Clark |
 | scenic designer | Otis Riggs |
@@ -291,6 +328,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Skinner |
+| General Manager | Peter Davis |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Irvin Dorfman |
+| Producer | Fred Coe, The Theatre Guild |
 | company manager | Richard Skinner |
 | general manager | Peter Davis |
 | general press representative | Nat Dorfman |
@@ -301,6 +343,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Henry Weinstein |
+| Stage Manager | David Clive |
 | production stage manager | Henry Weinstein |
 | stage manager | David Clive |
 
@@ -312,6 +356,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Horton Foote |
 | playwright | Horton Foote |
 | theatre owner / operator | Gilbert Miller |
 

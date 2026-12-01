@@ -101,12 +101,19 @@ people:
       role: "director"
       name: "Rodney Hale"
       person_id: "95311"
+    - department: "direction"
+      role: "Director"
+      name: "Rodney Hale"
+      person_id: "95311"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
   producers:
     - role: "producer"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Producer"
       name: "Lucia Victor"
       person_id: "69772"
   crew: []
@@ -174,6 +181,7 @@ sources:
 | --- | --- |
 | Opened | 1943-06-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-06-20 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -205,6 +213,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,6 +225,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rodney Hale |
 | director | Rodney Hale |
 
 ## Design
@@ -225,6 +238,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lucia Victor |
 | producer | Lucia Victor |
 
 ## Stage Crew
@@ -239,6 +253,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Clork, Lynn Root |
 | playwright | Lynn Root |
 
 ## Box Office

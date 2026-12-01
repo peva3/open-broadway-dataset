@@ -359,6 +359,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bill Briggins; Keeper"
+      performer: "Charles Henderson"
+      person_id: "16465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sanford Alden; Warden"
+      performer: "Cecil Owen"
+      person_id: "15609"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -371,6 +385,22 @@ people:
       role: "musical director"
       name: "Milton Schwarzwald"
       person_id: "80135"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Schwarzwald"
+      person_id: "80135"
+    - department: "music"
+      role: "Lyricist"
+      name: "Neville Fleeson"
+      person_id: "84471"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hilding Anderson"
+      person_id: "47050"
+    - department: "music"
+      role: "Orchestration"
+      name: "Maurice DePackh"
+      person_id: "77127"
     - department: "direction"
       role: "choreographer"
       name: "Earl Lindsay"
@@ -379,6 +409,14 @@ people:
       role: "director"
       name: "Edgar McGregor"
       person_id: "26932"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Choreography"
+      name: "Earl Lindsey"
+      person_id: "26406"
     - department: "design"
       role: "scenic designer"
       name: "Karl O Amend"
@@ -387,8 +425,19 @@ people:
       role: "costume designer"
       name: "Robert Stevenson"
       person_id: "94848"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Stevenson"
+      person_id: "94848"
   producers:
     - role: "producer"
+      name: "L Lawrence Weber"
+      person_id: "64357"
+    - role: "Producer"
       name: "L Lawrence Weber"
       person_id: "64357"
   crew: []
@@ -456,6 +505,7 @@ sources:
 | --- | --- |
 | Opened | 1927-01-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-04-30 |
 | Performances | 125 |
 | Intermissions | 1 |
@@ -475,6 +525,7 @@ No pre-Broadway engagement recorded.
 | "Mugsie" | Bernard Cavanaugh |
 | Alice | Sue Saunders |
 | Babs | Blanche Krebs |
+| Bill Briggins; Keeper | Charles Henderson |
 | Bonnie Quinlin | Dorothy Burgess |
 | Charles Phillips | Georgie Hale |
 | Dottie | Dorothy Van Alst |
@@ -514,6 +565,7 @@ No pre-Broadway engagement recorded.
 | Noah Z. Shrivell | Louis Simon |
 | Richard Van Buren | John Byam |
 | Ruby | Ruby Keeler |
+| Sanford Alden; Warden | Cecil Owen |
 | Simpson | John Clemson |
 | Ted Williams | Rudolph Cameron |
 | Virginia Shrivell | Lottice Howell |
@@ -525,10 +577,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Neville Fleeson |
+| Musical Director | Milton Schwarzwald |
+| Orchestration | Hilding Anderson, Maurice DePackh |
 | musical director | Milton Schwarzwald |
 | orchestrator | Maurice DePackh |
 
@@ -536,6 +595,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Earl Lindsey |
+| Director | Edgar MacGregor |
 | choreographer | Earl Lindsay |
 | director | Edgar McGregor |
 
@@ -543,6 +604,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Stevenson |
+| Scenic Design | Karl O Amend |
 | costume designer | Robert Stevenson |
 | scenic designer | Karl O Amend |
 
@@ -550,6 +613,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | L Lawrence Weber |
 | producer | L Lawrence Weber |
 
 ## Stage Crew
@@ -564,6 +628,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Bide Dudley, Louis M Simon |
+| Music | Albert Von Tilzer |
+| Pianist | Alan Moran, Walter Feldkamp |
 | bookwriter | Louis Simon |
 | pianist | Alan Moran |
 

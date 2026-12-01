@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-11-19"
   opening: "1973-11-27"
   closing: "1974-05-25"
 counts:
-  previews: null
+  previews: 8
   performances: 208
   intermissions: 0
 runtime_minutes: null
@@ -73,10 +73,18 @@ people:
       role: "composer (incidental music)"
       name: "Peter Link"
       person_id: "89299"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Peter Link"
+      person_id: "89299"
     - department: "direction"
       role: "director"
       name: "A J Antoon"
       person_id: "229"
+    - department: "direction"
+      role: "Director"
+      name: "AJ Antoon"
+      person_id: "409"
     - department: "design"
       role: "assistant scenic designer"
       name: "John Kasarda"
@@ -93,8 +101,30 @@ people:
       role: "costume designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sander Hacker"
+      person_id: "98445"
   producers:
     - role: "producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
       name: "Eugene V Wolsk"
       person_id: "32461"
   crew:
@@ -104,8 +134,24 @@ people:
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Production Stage Manager"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Stage Manager"
+      name: "George Rondo"
+      person_id: "39327"
+    - role: "Production Stage Manager"
+      name: "Philip Cusack"
+      person_id: "89695"
+    - role: "Stage Manager"
+      name: "Lani Sundsten"
+      person_id: "64597"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kathryn Walker"
+      person_id: "62694"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -198,7 +244,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -236,7 +281,8 @@ The Good Doctor is a comedy with music written by Neil Simon. It is a series of 
 | Field | Value |
 | --- | --- |
 | Opened | 1973-11-27 |
-| Previewed from | — |
+| Previewed from | 1973-11-19 |
+| Previews | 8 |
 | Closed | 1974-05-25 |
 | Performances | 208 |
 | Intermissions | 0 |
@@ -264,22 +310,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Kathryn Walker | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Peter Link |
 | composer (incidental music) | Peter Link |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | AJ Antoon |
 | director | A J Antoon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tony Walton |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Tony Walton |
+| Sound Design | Sander Hacker |
 | assistant scenic designer | John Kasarda |
 | costume designer | Tony Walton |
 | lighting designer | Tharon Musser |
@@ -289,6 +347,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Leo Stern, Merle Debuskey |
+| Producer | Emanuel Azenberg, Eugene V Wolsk |
 | press representative | Leo Stern |
 | producer | Eugene V Wolsk |
 
@@ -296,6 +356,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Philip Cusack, Tom Porter |
+| Stage Manager | George Rondo, Lani Sundsten |
 | production stage manager | Tom Porter |
 | stage manager | Lani Sundsten |
 
@@ -307,6 +369,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted and suggested from stories by | Anton Chekhov |
+| Additional lyrics | Neil Simon |
+| Writer | Neil Simon |
 | playwright | Neil Simon |
 
 ## Box Office
@@ -336,7 +401,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

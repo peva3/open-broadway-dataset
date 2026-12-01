@@ -143,6 +143,10 @@ people:
       role: "director (staging)"
       name: "George Schaefer"
       person_id: "39374"
+    - department: "direction"
+      role: "Staging"
+      name: "George Schaefer"
+      person_id: "39374"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -155,8 +159,30 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
+      name: "Joseph Neebe"
+      person_id: "59881"
+    - role: "Producer"
+      name: "Charles Adams"
+      person_id: "15880"
+    - role: "Producer"
       name: "Joseph Neebe"
       person_id: "59881"
   crew:
@@ -166,6 +192,12 @@ people:
     - role: "stage manager"
       name: "Richard Grayson"
       person_id: "92775"
+    - role: "Stage Manager"
+      name: "Richard Grayson"
+      person_id: "92775"
+    - role: "Assistant Stage Manager"
+      name: "Douglas Gordon"
+      person_id: "25676"
   orchestra: []
   replacements: []
 box_office:
@@ -256,6 +288,7 @@ The play was completed in December 1928 and first performed in Warsaw (in Polish
 | --- | --- |
 | Opened | 1956-10-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-02-02 |
 | Performances | 124 |
 | Intermissions | 0 |
@@ -293,6 +326,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -301,12 +338,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Schaefer |
 | director (staging) | George Schaefer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Hair Design | Ronald Demann |
+| Lighting Design | Robert O'Hearn |
+| Scenic Design | Robert O'Hearn |
 | costume designer | Noel Taylor |
 | hair designer | Ronald De Mann |
 | lighting designer | Robert O'Hearn |
@@ -315,6 +357,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Samuel H Schwartz |
+| Press Representative | Abner D Klipstein, Leo Freedman |
+| Producer | Charles Adams, Joseph Neebe |
 | general manager | Samuel H Schwartz |
 | press representative | Abner D Klipstein |
 | producer | Joseph Neebe |
@@ -323,6 +368,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Douglas Gordon |
+| Stage Manager | Richard Grayson |
 | assistant stage manager | Douglas Gordon |
 | stage manager | Richard Grayson |
 
@@ -334,6 +381,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 | theatre owner / operator | Select Operating Corporation |
 

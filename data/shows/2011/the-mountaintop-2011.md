@@ -13,8 +13,8 @@ dates:
   opening: "2011-10-13"
   closing: "2012-01-22"
 counts:
-  previews: null
-  performances: 0
+  previews: 24
+  performances: 117
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dr. Martin Luther King, Jr."
+      performer: "Billy Eugene Jones"
+      person_id: "11507"
+      covers: null
+      start: null
+      end: null
+    - character: "Camae"
+      performer: "Rosalyn Coleman"
+      person_id: "95998"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -74,6 +86,14 @@ people:
       role: "director"
       name: "Kenny Leon"
       person_id: "63500"
+    - department: "direction"
+      role: "Director"
+      name: "Kenny Leon"
+      person_id: "63500"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kamilah Forbes"
+      person_id: "61729"
     - department: "design"
       role: "prosthetic designer"
       name: "Adam Bailey"
@@ -122,6 +142,54 @@ people:
       role: "assistant lighting designer"
       name: "Peter Hoerburger"
       person_id: "89225"
+    - department: "design"
+      role: "Projection Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Constanza Romero"
+      person_id: "19637"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Prosthetic Makeup Design"
+      name: "Adam Bailey"
+      person_id: "754"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Associate Projection Design/Animation"
+      name: "Steve Channon"
+      person_id: "101496"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Angela Kahler"
+      person_id: "pbp-angelakahler"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
   producers:
     - role: "associate producer"
       name: "Patrick Daly"
@@ -132,6 +200,63 @@ people:
     - role: "producer"
       name: "Ted Snowdon"
       person_id: "103282"
+    - role: "Producer"
+      name: "Jean Doumanian"
+      person_id: "pbp-jeandoumanian"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer, ATG"
+      name: "Tali Pelman"
+      person_id: "102955"
+    - role: "Producer"
+      name: "Raise the Roof 7"
+      person_id: "pbp-raisetheroof7"
+    - role: "Producer"
+      name: "Ted Snowdon"
+      person_id: "103282"
+    - role: "Producer"
+      name: "Alhadeff Productions"
+      person_id: "pbp-alhadeffproductions"
+    - role: "Producer"
+      name: "Lauren Doll"
+      person_id: "65066"
+    - role: "Producer"
+      name: "B Square + 4 Productions"
+      person_id: "pbp-bsquare4productions"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Jacki Barlia Florin"
+      person_id: "50779"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Ronnie Planalp"
+      person_id: "pbp-ronnieplanalp"
+    - role: "Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Producer"
+      name: "Deborah Barrera"
+      person_id: "pbp-deborahbarrera"
+    - role: "Producer"
+      name: "Marla Rubin"
+      person_id: "74868"
+    - role: "Producer"
+      name: "Blumenthal Performing Arts"
+      person_id: "pbp-blumenthalperformingarts"
+    - role: "Associate Producer"
+      name: "Patrick Daly"
+      person_id: "87166"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -140,6 +265,12 @@ people:
       name: "Jimmie Lee Smith"
       person_id: "55618"
     - role: "stage manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Production Stage Manager"
+      name: "Jimmie Lee Smith"
+      person_id: "55618"
+    - role: "Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
   orchestra: []
@@ -262,10 +393,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -302,8 +431,9 @@ The Mountaintop is a play by American playwright Katori Hall. It is a fictional 
 | --- | --- |
 | Opened | 2011-10-13 |
 | Previewed from | 2011-09-22 |
+| Previews | 24 |
 | Closed | 2012-01-22 |
-| Performances | unknown |
+| Performances | 117 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bernard B. Jacobs Theatre, New York |
@@ -326,7 +456,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Camae | Rosalyn Coleman | Understudy/Swing |
+| Dr. Martin Luther King, Jr. | Billy Eugene Jones | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -338,6 +475,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kamilah Forbes |
+| Director | Kenny Leon |
 | assistant director | Kamilah Forbes |
 | director | Kenny Leon |
 
@@ -345,6 +484,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Angela Kahler |
+| Assistant Lighting Designer | Peter Hoerburger |
+| Associate Lighting Designer | Jen Schriever |
+| Associate Projection Design/Animation | Steve Channon |
+| Associate Scenic Designer | Evan Adamson |
+| Associate Sound Designer | David Bullard |
+| Costume Design | Constanza Romero |
+| Hair & Wig Design | Charles G LaPointe |
+| Lighting Design | Brian MacDevitt |
+| Projection Design | David Gallo |
+| Prosthetic Makeup Design | Adam Bailey |
+| Sound Design | Dan Moses Schreier |
 | assistant costume designer | Angela M Kahler |
 | assistant lighting designer | Peter Hoerburger |
 | associate lighting designer | Jennifer Schriever |
@@ -362,6 +513,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Patrick Daly |
+| Casting | Jim Carnahan |
+| Company Manager | Brig Berney, Bruce Kagel |
+| General Manager | RichardsCliman Inc |
+| Marketing | SpotCo |
+| Press Representative | Andy Snyder, DKC/O&amp;M, Molly Barnett, Philip Carrubba, Rick Miramontez, Sam Corbett |
+| Producer | ATG Entertainment, Alhadeff Productions, B Square + 4 Productions, Blumenthal Performing Arts, Broadway+Across+America, Carl Moellenberg, Deborah Barrera, Jacki Barlia Florin, Jean Doumanian, Lauren Doll, Marla Rubin, Max Cooper, Raise the Roof 7, Ronnie Planalp, Sonia Friedman Productions, Ted Snowdon, Wendy Federman |
+| Producer, ATG | Tali Pelman |
 | associate producer | Patrick Daly |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Brig Berney |
@@ -376,6 +536,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jimmie Lee Smith |
+| Stage Manager | Kenneth J McGee |
 | production manager | Aurora Productions |
 | production stage manager | Jimmie Lee Smith |
 | stage manager | Kenneth J McGee |
@@ -388,6 +550,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| Original Music | Branford Marsalis |
+| Photographer | Joan Marcus |
+| Playwright | Katori Hall |
+| Produced in Association with | Scott M. Delman |
+| Production Management | Aurora Productions |
+| Set Design | David Gallo |
+| Special Effects | Jeremy Chernick |
 | animation | Steve Channon |
 | dialect coach | Kate Wilson |
 | playwright | Katori Hall |
@@ -428,13 +598,10 @@ The Mountaintop is full of symbols that a multitude of readers skip over thinkin
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

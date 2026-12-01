@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "John Worthing, J.P."
+      performer: "John Gielgud"
+      person_id: "100351"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -112,8 +119,16 @@ people:
       role: "director"
       name: "John Gielgud"
       person_id: "57551"
+    - department: "direction"
+      role: "Director"
+      name: "John Gielgud"
+      person_id: "100351"
     - department: "design"
       role: "lighting designer"
+      name: "William Conway"
+      person_id: "110418"
+    - department: "design"
+      role: "Lighting Design"
       name: "William Conway"
       person_id: "110418"
   producers:
@@ -123,7 +138,22 @@ people:
     - role: "producer"
       name: "John C Wilson"
       person_id: "57054"
-  crew: []
+    - role: "Original Producer"
+      name: "John Gielgud"
+      person_id: "100351"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
+  crew:
+    - role: "General Stage Manager for John C. Wilson"
+      name: "Ward Bishop"
+      person_id: "109429"
+    - role: "Stage Manager for John Gielgud Productions"
+      name: "Donald Bain"
+      person_id: "24170"
   orchestra: []
   replacements: []
 box_office:
@@ -161,7 +191,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -197,6 +226,7 @@ The successful opening night marked the climax of Wilde's career but was followe
 | --- | --- |
 | Opened | 1947-03-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-05-10 |
 | Performances | 81 |
 | Intermissions | 0 |
@@ -217,6 +247,7 @@ No pre-Broadway engagement recorded.
 | Footman | Donald Bain |
 | Honorable Gwendolyn Fairfax | Pamela Brown |
 | John Worthing, J.P. | John Gielgud |
+| John Worthing, J.P. | John Gielgud |
 | Lady Bracknell | Margaret Rutherford |
 | Lane | Richard Wordsworth |
 | Merriman | Stringer Davis |
@@ -229,6 +260,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -239,24 +274,36 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Gielgud |
 | director | John Gielgud |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | William Conway |
 | lighting designer | William Conway |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager for John Gielgud Productions | Chandos Sweet |
+| General Manager for John C. Wilson | C Edwin Knill |
+| General Manager for John Gielgud Productions | Peter Davis |
+| General Press Representative for John C. Wilson and John Gielgud Productions | Willard Keefe |
+| Original Producer | John Gielgud |
+| Press Representative for John Gielgud Productions | David Tebet |
+| Producer | John C Wilson, The Theatre Guild |
 | producer | John C Wilson |
 | producer (in association with) | Ltd. H.m. Tennent |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Stage Manager for John C. Wilson | Ward Bishop |
+| Stage Manager for John Gielgud Productions | Donald Bain |
 
 ## Orchestra
 
@@ -266,6 +313,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Decor | Motley |
+| Musical Arrangements | Leslie Bridgewater |
+| Produced in Association with | H.M. Tennent, Ltd. |
+| Writer | Oscar Wilde |
 | playwright | Oscar Wilde |
 | theatre operator | Magoro Operating Corporation |
 
@@ -290,7 +341,6 @@ The play is set in "The Present" (1895 at the time of the premiere).
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

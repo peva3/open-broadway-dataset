@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1958-12-22"
       end: "1959-02-07"
@@ -310,7 +310,151 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Billie Mae Littlehorse"
+      performer: "Asia"
+      person_id: "pbp-asia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marlene Standing Rattle; Reservation Resident"
+      performer: "Ann Barry"
+      person_id: "5195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Stranger; Reservation Resident"
+      performer: "Edward Becker"
+      person_id: "27690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reservation Resident; Second Stranger"
+      performer: "Socrates Birsky"
+      person_id: "100446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew Bearchaser; Medicine Man; Reservation Resident"
+      performer: "Tony Gardell"
+      person_id: "105890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reservation Resident"
+      performer: "HF Green"
+      person_id: "42789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reservation Resident; Teenager"
+      performer: "Robert Karl"
+      person_id: "94329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Proprietor; Reservation Resident"
+      performer: "Robert Lenn"
+      person_id: "94407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Justice of the Peace; Reservation Resident"
+      performer: "Earl Lippy"
+      person_id: "26407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reservation Resident; Walt Stephenpierre"
+      performer: "Thomas Raskin"
+      person_id: "104723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bix Winter Owl; Juke Box Voice"
+      performer: "Bobby Shields"
+      person_id: "12335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reservation Resident; State Trooper"
+      performer: "Steve Wiland"
+      person_id: "101608"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mary Champlain"
+      performer: "Mari Arnell"
+      person_id: "73040"
+      covers: null
+      start: null
+      end: null
+    - character: "Billie Mae Littlehorse"
+      performer: "Sandra Devlin"
+      person_id: "98476"
+      covers: null
+      start: null
+      end: null
+    - character: "Baptiste Three Bird; Louis Champlain"
+      performer: "HF Green"
+      person_id: "42789"
+      covers: null
+      start: null
+      end: null
+    - character: "Bix Winter Owl; Dub Winter Owl"
+      performer: "Robert Karl"
+      person_id: "94329"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Champlain"
+      performer: "Michael Kermoyan"
+      person_id: "78847"
+      covers: null
+      start: null
+      end: null
+    - character: "Clyde Walschmidt; Gran'pere"
+      performer: "Earl Lippy"
+      person_id: "26407"
+      covers: null
+      start: null
+      end: null
+    - character: "Glenda Swenson; Mrs. Kellenbach"
+      performer: "Estelle Parsons"
+      person_id: "31796"
+      covers: null
+      start: null
+      end: null
+    - character: "Jiggs Rock Medicine"
+      performer: "Thomas Raskin"
+      person_id: "104723"
+      covers: null
+      start: null
+      end: null
+    - character: "George Potter"
+      performer: "Jackie Warner"
+      person_id: "50838"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Champlain"
+      performer: "Barbara Webb"
+      person_id: "8416"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -322,6 +466,22 @@ people:
       role: "musical director"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "direction"
+      role: "Music and Vocal Director"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "direction"
+      role: "Director"
+      name: "Cy Feuer"
+      person_id: "20160"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Onna White"
+      person_id: "86080"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -334,7 +494,29 @@ people:
       role: "assistant scenic designer"
       name: "Ming Cho Lee"
       person_id: "80250"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Make-up Supervisor"
+      name: "Robert O'Bradovich"
+      person_id: "94606"
+  producers:
+    - role: "Producer"
+      name: "Cy Feuer"
+      person_id: "20160"
+    - role: "Producer"
+      name: "Ernest H Martin"
+      person_id: "31506"
   crew:
     - role: "stage manager"
       name: "Lawrence Kasha"
@@ -345,6 +527,18 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Lawrence Kasha"
+      person_id: "65327"
+    - role: "Assistant Stage Manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "Assistant Stage Manager"
+      name: "Paul Michael"
+      person_id: "87844"
   orchestra: []
   replacements: []
 box_office:
@@ -392,7 +586,7 @@ awards:
     result: "nominated"
     recipient: "Onna White"
     recipient_type: "person"
-    person_id: null
+    person_id: "86080"
     productions:
       - "Whoop-Up"
     production_ids:
@@ -406,11 +600,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -436,7 +628,7 @@ sources:
 
 # Whoop-Up
 
-*Original musical · opened 22 December 1958 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 22 December 1958 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -450,11 +642,12 @@ An original cast recording was made by MGM Records but the show's short run curt
 | --- | --- |
 | Opened | 1958-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-02-07 |
 | Performances | 56 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -467,17 +660,24 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Annie Champlain | Sylvia Syms |
 | Baptiste Three Bird | Paul Michael |
+| Billie Mae Littlehorse | Asia |
+| Bix Winter Owl; Juke Box Voice | Bobby Shields |
 | Clyde Walschmidt | Wallace Rooney |
 | Dub Winter Owl | Jackie Warner |
+| First Stranger; Reservation Resident | Edward Becker |
 | George Potter | Danny Meehan |
 | Glenda Swenson | Susan Johnson |
 | Gran'pere | PJ Kelly |
+| Hotel Proprietor; Reservation Resident | Robert Lenn |
 | Jiggs Rock Medicine | Michael Kermoyan |
 | Joe Champlain | Ralph Young |
 | Juke Box Voice | Bobby Shields |
+| Justice of the Peace; Reservation Resident | Earl Lippy |
 | Karl Kellenbach | Paul Ford |
 | Louis Champlain | Romo Vincent |
+| Marlene Standing Rattle; Reservation Resident | Ann Barry |
 | Mary Champlain | Julienne Marie |
+| Matthew Bearchaser; Medicine Man; Reservation Resident | Tony Gardell |
 | Medicine Man | Tony Gardell |
 | Mrs. Kellenbach | Vera Walton |
 | Reservation Resident | Socrates Birsky |
@@ -491,6 +691,7 @@ No pre-Broadway engagement recorded.
 | Reservation Resident | Eleanor Dian |
 | Reservation Resident | Estelle Parsons |
 | Reservation Resident | H F Green |
+| Reservation Resident | HF Green |
 | Reservation Resident | Ann Barry |
 | Reservation Resident | Jeanna Belkin |
 | Reservation Resident | Mari Arnell |
@@ -503,6 +704,10 @@ No pre-Broadway engagement recorded.
 | Reservation Resident | Robert Lenn |
 | Reservation Resident | Salvador Juarez |
 | Reservation Resident | Sandra Devlin |
+| Reservation Resident; Second Stranger | Socrates Birsky |
+| Reservation Resident; State Trooper | Steve Wiland |
+| Reservation Resident; Teenager | Robert Karl |
+| Reservation Resident; Walt Stephenpierre | Thomas Raskin |
 | Teenager | Robert Karl |
 | Walt Stephenpierre | Thomas Raskin |
 
@@ -510,23 +715,47 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie Champlain | Barbara Webb | Understudy/Swing |
+| Baptiste Three Bird; Louis Champlain | HF Green | Understudy/Swing |
+| Billie Mae Littlehorse | Sandra Devlin | Understudy/Swing |
+| Bix Winter Owl; Dub Winter Owl | Robert Karl | Understudy/Swing |
+| Clyde Walschmidt; Gran'pere | Earl Lippy | Understudy/Swing |
+| George Potter | Jackie Warner | Understudy/Swing |
+| Glenda Swenson; Mrs. Kellenbach | Estelle Parsons | Understudy/Swing |
+| Jiggs Rock Medicine | Thomas Raskin | Understudy/Swing |
+| Joe Champlain | Michael Kermoyan | Understudy/Swing |
+| Mary Champlain | Mari Arnell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestrations | Philip J Lang |
 | composer | Moose Charlap |
 | musical director | Stanley Lebowsky |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Onna White |
+| Director | Cy Feuer |
+| Music and Vocal Director | Stanley Lebowsky |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Lighting Design | Jo Mielziner |
+| Make-up Supervisor | Robert O'Bradovich |
+| Scenic Design | Jo Mielziner |
 | assistant scenic designer | Ming Cho Lee |
 | associate scenic designer | John Harvey |
 | lighting designer | Jo Mielziner |
@@ -535,6 +764,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ira Bernstein |
+| General Press Representative | Karl N Bernstein |
+| Press Assistant | Robert E Feinberg |
+| Press Representative | Ben Kornzweig |
+| Producer | Cy Feuer, Ernest H Martin |
 | general manager | Ira Bernstein |
 | general press representative | Karl Bernstein |
 | press assistant | Robert E Feinberg |
@@ -544,6 +778,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael Kasdan, Paul Michael |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Lawrence Kasha |
 | assistant stage manager | Paul Michael |
 | production stage manager | Phil Friedman |
 | stage manager | Lawrence Kasha |
@@ -556,6 +793,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Stay Away, Joe" by | Dan Cushman |
+| Book | Cy Feuer, Dan Cushman, Ernest H Martin |
+| Dance Arrangements | Peter Matz |
+| Lyrics | Norman Gimbel |
+| Music | Mark Charlap |
 | assistant to miss white | Eugene Louis |
 | source material (based on novel) | Dan Cushman |
 
@@ -585,14 +827,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

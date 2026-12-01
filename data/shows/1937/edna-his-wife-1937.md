@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-12-07"
-  closing: null
+  closing: "1938-01-02"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1937-12-07"
-      end: null
+      end: "1938-01-02"
       note: null
   pre_broadway:
     flagged: false
@@ -53,8 +53,19 @@ people:
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
+      name: "Cornelia Otis Skinner"
+      person_id: "19808"
+    - role: "Producer"
       name: "Cornelia Otis Skinner"
       person_id: "19808"
   crew: []
@@ -93,7 +104,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -123,12 +133,13 @@ sources:
 | --- | --- |
 | Opened | 1937-12-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-01-02 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -146,6 +157,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -160,6 +175,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Scenic Design | Donald Oenslager |
 | costume designer | Helene Pons |
 | scenic designer | Donald Oenslager |
 
@@ -167,6 +184,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Cornelia Otis Skinner |
 | producer | Cornelia Otis Skinner |
 
 ## Stage Crew
@@ -181,6 +199,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Book by | Margaret Ayer Barnes |
+| Music | Elliott Jacoby |
+| Writer | Cornelia Otis Skinner |
 | playwright | Cornelia Otis Skinner |
 
 ## Box Office
@@ -201,7 +222,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

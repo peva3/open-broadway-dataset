@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1943-09-08"
       end: "1943-11-20"
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Buck and Bubbles"
+      person_id: "pbp-buckandbubbles"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,6 +115,12 @@ people:
     - role: "producer"
       name: "Paul Small"
       person_id: "87995"
+    - role: "Producer"
+      name: "Paul Small"
+      person_id: "87995"
+    - role: "Producer"
+      name: "Fred F Finklehoffe"
+      person_id: "36396"
   crew: []
   orchestra: []
   replacements: []
@@ -165,7 +178,7 @@ sources:
 
 # Laugh Time
 
-*Original revue · opened 08 September 1943 at the Shubert Theatre (Broadway), New York*
+*Original revue · opened 08 September 1943 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -173,11 +186,12 @@ sources:
 | --- | --- |
 | Opened | 1943-09-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-11-20 |
 | Performances | 126 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -198,12 +212,17 @@ No pre-Broadway engagement recorded.
 | Performer | Jerri Vance |
 | Performer | Lucienne and Ashour |
 | Performer | Bert Wheeler |
+| Performer | Buck and Bubbles |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -221,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Fred F Finklehoffe, Paul Small |
 | producer | Paul Small |
 
 ## Stage Crew

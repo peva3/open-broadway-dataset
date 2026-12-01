@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-09-27"
-  closing: null
+  closing: "1930-10-01"
 counts:
   previews: null
   performances: 25
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1930-09-27"
-      end: null
+      end: "1930-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -150,8 +150,15 @@ people:
       role: "director (staging)"
       name: "Auriol Lee"
       person_id: "7767"
+    - department: "direction"
+      role: "Staging"
+      name: "Auriol Lee"
+      person_id: "7767"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -189,7 +196,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -227,12 +233,13 @@ Nine till Six is a 1932 British drama film directed by Basil Dean and starring L
 | --- | --- |
 | Opened | 1930-09-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-10-01 |
 | Performances | 25 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -265,6 +272,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -273,6 +284,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Auriol Lee |
 | director (staging) | Auriol Lee |
 
 ## Design
@@ -283,6 +295,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -297,6 +310,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Aimee Stuart, Philip Stewart |
 | playwright | Aimee Stuart |
 
 ## Box Office
@@ -317,7 +331,6 @@ Two women of different social backgrounds work together in a dressmaker's.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

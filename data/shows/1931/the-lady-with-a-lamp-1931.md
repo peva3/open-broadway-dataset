@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-19"
-  closing: null
+  closing: "1931-11-28"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1931-11-19"
-      end: null
+      end: "1931-11-28"
       note: null
   pre_broadway:
     flagged: false
@@ -275,6 +275,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Calder; First Lady"
+      performer: "Barbara Allen"
+      person_id: "8106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Jones; Court Chamberlain; Sidney Herbert"
+      performer: "Leslie Barrie"
+      person_id: "66652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Smith; Mr. MacDonald; Lord Mayor of London"
+      performer: "Langdon Bruce"
+      person_id: "64583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Christabel Deane; Mother"
+      performer: "Barbara Bruce"
+      person_id: "8156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Cumming; Pursuivant; William Nightingale"
+      performer: "Edgar Kent"
+      person_id: "26918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Pelt; A Nurse"
+      performer: "Anne Revere"
+      person_id: "5901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bamford; President of the American Red Cross"
+      performer: "Joaquin Souther"
+      person_id: "56152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tankerton; Surgeon"
+      performer: "Philip Tonge"
+      person_id: "89862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Bates; Maid"
+      performer: "Betty Upthegrove"
+      person_id: "10834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stretcher Bearer; Veteran"
+      performer: "Harry E Allen"
+      person_id: "43925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orderly; Veteran"
+      performer: "David Hughes"
+      person_id: "21867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse; Second Lady"
+      performer: "Ann Lynwood"
+      person_id: "5345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Veteran"
+      performer: "Franklyn Munnell"
+      person_id: "36227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Girl; Nurse"
+      performer: "Frances Simon"
+      person_id: "34823"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -283,8 +381,18 @@ people:
       role: "director (staging)"
       name: "Leslie Banks"
       person_id: "66648"
+    - department: "direction"
+      role: "Staging"
+      name: "Leslie Banks"
+      person_id: "66648"
   producers:
     - role: "producer"
+      name: "Joseph Verner Reed"
+      person_id: "60079"
+    - role: "Producer"
+      name: "Kenneth MacGowan"
+      person_id: "63397"
+    - role: "Producer"
       name: "Joseph Verner Reed"
       person_id: "60079"
   crew: []
@@ -322,7 +430,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -360,12 +467,13 @@ The Lady with a Lamp is a 1951 British historical drama film directed by Herbert
 | --- | --- |
 | Opened | 1931-11-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-28 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -377,7 +485,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "The Times" Representative | James Barrows |
 | Corporal Jones | Leslie Barrie |
+| Corporal Jones; Court Chamberlain; Sidney Herbert | Leslie Barrie |
+| Dr. Cumming; Pursuivant; William Nightingale | Edgar Kent |
 | Dr. Smith | Langdon Bruce |
+| Dr. Smith; Mr. MacDonald; Lord Mayor of London | Langdon Bruce |
 | Dr. Sutherland | St Clair Bayfield |
 | Elizabeth Herbert | Patricia Collinge |
 | First Lady | Barbara Allen |
@@ -385,11 +496,16 @@ No pre-Broadway engagement recorded.
 | German Diplomat | Frank Carew |
 | Henry Tremayne | Stuart Casey |
 | Lady Christabel Deane | Barbara Bruce |
+| Lady Christabel Deane; Mother | Barbara Bruce |
 | Lady Heritage | Hilda Plowright |
 | Little Girl | Frances Simon |
+| Little Girl; Nurse | Frances Simon |
 | Lord Palmerston | J W Austin |
 | Maid | Betty Upthegrove |
 | Miss Pelt | Anne Revere |
+| Miss Pelt; A Nurse | Anne Revere |
+| Mr. Bamford; President of the American Red Cross | Joaquin Souther |
+| Mrs. Calder; First Lady | Barbara Allen |
 | Mrs. Nightingale | Nellie Malcolm |
 | Mrs. Williams | Virginia Tracey |
 | Nurse | Elizabeth Farrer |
@@ -397,16 +513,22 @@ No pre-Broadway engagement recorded.
 | Nurse | Helene Willard |
 | Nurse | Ann Lynwood |
 | Nurse | Mary Kemble |
+| Nurse Bates; Maid | Betty Upthegrove |
+| Nurse; Second Lady | Ann Lynwood |
 | Orderly | David Hughes |
+| Orderly; Veteran | David Hughes |
 | President of the American Red Cross | Joaquin Souther |
 | Pressman | Harry Sothern |
 | Selina Bracebridge | Jane Saville |
 | Stretcher Bearer | Harry E Allen |
 | Stretcher Bearer | Peter Martin |
+| Stretcher Bearer; Veteran | Harry E Allen |
 | Surgeon | Philip Tonge |
+| Tankerton; Surgeon | Philip Tonge |
 | The Secretary of State for War | Arthur Metcalf |
 | Veteran | Wilbur Young |
 | Veteran | Frank Munnell |
+| Veteran | Franklyn Munnell |
 | Veteran | James Milaidy |
 | Veteran | Joseph Kennedy |
 | William Nightingale | Edgar Kent |
@@ -417,6 +539,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -425,6 +551,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leslie Banks |
 | director (staging) | Leslie Banks |
 
 ## Design
@@ -435,6 +562,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph Verner Reed, Kenneth MacGowan |
 | producer | Joseph Verner Reed |
 
 ## Stage Crew
@@ -449,6 +577,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Reginald Berkeley |
 | playwright | Reginald Berkeley |
 
 ## Box Office
@@ -469,7 +598,6 @@ Illustrating the political complexities the hard-headed nurse had to battle in o
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

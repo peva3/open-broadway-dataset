@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-04-15"
-  closing: null
+  closing: "1931-04-30"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1931-04-15"
-      end: null
+      end: "1931-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Character Actor"
+      performer: "Louis Lytton"
+      person_id: "69178"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +178,15 @@ people:
       role: "director (staging)"
       name: "William W Schorr"
       person_id: "111656"
+    - department: "direction"
+      role: "Staging"
+      name: "William Schorr"
+      person_id: "111463"
   producers:
     - role: "producer"
+      name: "Tom Van Dycke"
+      person_id: "105658"
+    - role: "Producer"
       name: "Tom Van Dycke"
       person_id: "105658"
   crew: []
@@ -210,7 +224,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -249,12 +262,13 @@ The play was given in an English translation in the West End of London in Februa
 | --- | --- |
 | Opened | 1931-04-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-04-30 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -267,6 +281,7 @@ No pre-Broadway engagement recorded.
 | Mme. Pace | Ina Rorke |
 | The Boy | Buddy Proctor |
 | The Character Actor | Louis Lytten |
+| The Character Actor | Louis Lytton |
 | The Character Woman | May Gerald |
 | The Father | Eugene Powers |
 | The Ingenue | Kate Byron |
@@ -290,6 +305,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -298,6 +317,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William Schorr |
 | director (staging) | William W Schorr |
 
 ## Design
@@ -308,6 +328,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Tom Van Dycke |
 | producer | Tom Van Dycke |
 
 ## Stage Crew
@@ -322,6 +343,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Edward Storer |
+| Writer | Luigi Pirandello |
 | playwright | Luigi Pirandello |
 
 ## Box Office
@@ -347,7 +370,6 @@ The final act of the play begins in the garden. It is revealed that there was mu
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

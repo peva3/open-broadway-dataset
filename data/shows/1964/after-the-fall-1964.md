@@ -191,6 +191,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Quentin"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chairman [Alternate]"
+      performer: "Lou Frizzell"
+      person_id: "68886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucas; Reverend Haley Barnes [Alternate]"
+      performer: "Harold Scott"
+      person_id: "43423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse; Secretary"
+      performer: "Diane Shalet"
+      person_id: "23408"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,10 +227,26 @@ people:
       role: "composer (incidental music)"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Amram"
+      person_id: "21492"
     - department: "direction"
       role: "director"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Repertory Theater of Lincoln Center Director"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Repertory Theater of Lincoln Center Director"
+      name: "Robert Whitehead"
+      person_id: "94992"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -211,10 +255,25 @@ people:
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "stage manager"
       name: "Frank Hamilton"
@@ -222,6 +281,18 @@ people:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Production Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Stage Manager"
+      name: "Frank Hamilton"
+      person_id: "35530"
   orchestra: []
   replacements: []
 box_office:
@@ -254,7 +325,7 @@ awards:
     result: "nominated"
     recipient: "Jason Robards, Jr."
     recipient_type: "person"
-    person_id: "53179"
+    person_id: null
     productions:
       - "After the Fall"
     production_ids:
@@ -325,6 +396,7 @@ After the Fall is a play by the American dramatist Arthur Miller.
 | --- | --- |
 | Opened | 1964-01-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1965-05-29 |
 | Performances | 208 |
 | Intermissions | 0 |
@@ -343,6 +415,7 @@ No pre-Broadway engagement recorded.
 | Carrie | Ruth Attaway |
 | Chairman | David Wayne |
 | Chairman | Lou Frizzell |
+| Chairman [Alternate] | Lou Frizzell |
 | Clergyman | James Greene |
 | Dan | Michael Strong |
 | Doctor | Scott Cunningham |
@@ -351,11 +424,14 @@ No pre-Broadway engagement recorded.
 | Holga | Salome Jens |
 | Lou | David J Stewart |
 | Louise | Mariclare Costello |
+| Lucas; Reverend Haley Barnes [Alternate] | Harold Scott |
 | Maggie | Barbara Loden |
 | Man in the park | Stanley Beck |
 | Mickey | Ralph Meeker |
 | Nurse | Faye Dunaway |
+| Nurse; Secretary | Diane Shalet |
 | Porter | Jack Waltzer |
+| Quentin | Jason Robards Jr. |
 | Quentin | Jason Robards Jr. |
 | Quentin's Father | Paul Mann |
 | Quentin's Mother | Virginia Kaye |
@@ -370,22 +446,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
+| Repertory Theater of Lincoln Center Director | Elia Kazan, Robert Whitehead |
 | director | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Anna Hill Johnstone |
 | lighting designer | Jo Mielziner |
 
@@ -393,6 +479,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Barry Hyams |
+| Producer | Lincoln Center Theater |
 | general press representative | Barry Hyams |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -400,6 +489,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frederic de Wilde, Robert Downing |
+| Stage Manager | Frank Hamilton, Howard Fischer |
 | production stage manager | Frederic de Wilde |
 | stage manager | Frank Hamilton |
 
@@ -411,6 +502,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Manager | James Walsh |
+| Executive Consultant | Harold Clurman |
+| Writer | Arthur Miller |
 | theatre operated (for anta) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

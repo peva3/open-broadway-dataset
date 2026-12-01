@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-11-21"
-  closing: null
+  closing: "1938-11-30"
 counts:
   previews: null
   performances: 2
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1938-11-21"
-      end: null
+      end: "1938-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Colonel von Shimmelpfenig"
+      performer: "George W Brandt"
+      person_id: "39535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Thompson"
+      performer: "Denis Gurney"
+      person_id: "22937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsieur Jervais"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,11 +199,25 @@ people:
       role: "director (staging)"
       name: "Jerome Mayer"
       person_id: "54825"
+    - department: "direction"
+      role: "Staging"
+      name: "Jerome Mayer"
+      person_id: "54825"
     - department: "design"
       role: "scenic designer"
       name: "Norris Houghton"
       person_id: "85540"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norris Houghton"
+      person_id: "85540"
+  producers:
+    - role: "Producer"
+      name: "Jerome Mayer"
+      person_id: "54825"
+    - role: "Producer"
+      name: "Leonard Field"
+      person_id: "66369"
   crew: []
   orchestra: []
   replacements: []
@@ -218,7 +253,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -245,7 +279,7 @@ sources:
 
 # Good Hunting
 
-*Unknown · opened 21 November 1938 at the Hudson Theatre (Broadway), New York*
+*Unknown · opened 21 November 1938 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -260,12 +294,13 @@ Earlier title of short story "Red Dog" by Rudyard Kipling (also frequently used 
 | --- | --- |
 | Opened | 1938-11-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-11-30 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -281,7 +316,9 @@ No pre-Broadway engagement recorded.
 | Captain Ras Mahamoud | Tracey D Rutledge |
 | Captain Stuart Stewart, the Laird of Kilbrecht | Edward Harvey |
 | Colonel von Shimmelpfenig | George Brandt |
+| Colonel von Shimmelpfenig | George W Brandt |
 | Corporal Bowker | J P Wilson |
+| Corporal Thompson | Denis Gurney |
 | Corporal Thompson | Dennis Gurney |
 | Courier | James Larmore |
 | General Liebfrau | Alfred Kappeler |
@@ -294,6 +331,7 @@ No pre-Broadway engagement recorded.
 | Major General Sir Arthur Reynolds, D.S.O. | Horace Sinclair |
 | Marie | Susi Lanner |
 | Monsieur Jervais | Le Roi Operti |
+| Monsieur Jervais | LeRoi Operti |
 | Willliam Lewis | Guy Spaull |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -301,6 +339,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -310,17 +352,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jerome Mayer |
 | director (staging) | Jerome Mayer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Norris Houghton |
 | scenic designer | Norris Houghton |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jerome Mayer, Leonard Field |
 
 ## Stage Crew
 
@@ -334,6 +380,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph Schrank, Nathanael West |
 | playwright | Nathanael West |
 
 ## Box Office
@@ -354,7 +401,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

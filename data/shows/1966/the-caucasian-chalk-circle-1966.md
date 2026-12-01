@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-03-18"
   opening: "1966-03-24"
   closing: "1966-06-18"
 counts:
-  previews: null
+  previews: 5
   performances: 100
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1966-03-24"
       end: "1966-06-18"
@@ -191,6 +191,202 @@ people:
       start: null
       end: null
       note: null
+    - character: "Aleko Bereshwili"
+      performer: "Boris Tumarin"
+      person_id: "12506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Makina Abakidse"
+      performer: "Shirley Jac Wagner"
+      person_id: "99920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Peasant"
+      performer: "Frank Bayer"
+      person_id: "35210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Peasant"
+      performer: "Edith Gresham"
+      person_id: "27078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Surab"
+      performer: "Leonardo Cimino"
+      person_id: "66476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Surab's Wife"
+      performer: "Elizabeth Huddle"
+      person_id: "29616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Tractorist; Suliko, lady in waiting"
+      performer: "Marcie Hubert"
+      person_id: "72199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kato Wachtang, agriculturist"
+      performer: "Marketa Kimbrell"
+      person_id: "74859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wounded Soldier"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant"
+      performer: "William F Haddock"
+      person_id: "110583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant"
+      performer: "Judith Lowry"
+      person_id: "60715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delegate from Capitol"
+      performer: "Ray Fry"
+      person_id: "91512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arkadi Tscheidse, storyteller"
+      performer: "Brock Peters"
+      person_id: "13046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Noble Child: Georgi Abashwili, governor"
+      performer: "Glenn Mazen"
+      person_id: "pbp-glennmazen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natella Abashwili, his wife"
+      performer: "Beatrice Manley"
+      person_id: "8837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shalva Tzereteli, adjutant"
+      performer: "John Devlin"
+      person_id: "57267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arsen Kazbeki, Fat Prince"
+      performer: "Paul Mann"
+      person_id: "87809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bizergan Kazbeki, his nephew"
+      performer: "Oliver Clark"
+      person_id: "85953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Domo"
+      performer: "Robert Haswell"
+      person_id: "94227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maro, the nurse"
+      performer: "Ruth Attaway"
+      person_id: "97046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Niko Mikadze, a doctor"
+      performer: "James Dukas"
+      person_id: "51430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mika Loladze, a doctor"
+      performer: "Earl Montgomery"
+      person_id: "26418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Asja, lady in waiting"
+      performer: "Carolyn Coates"
+      person_id: "14994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nina, lady in waiting"
+      performer: "Erica Yohn"
+      person_id: "31315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masha, lady in waiting"
+      performer: "Judith Propper"
+      person_id: "pbp-judithpropper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "David Sullivan"
+      person_id: "22328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Robert Stattel"
+      person_id: "94840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Judge"
+      performer: "Robert Symonds"
+      person_id: "94863"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -203,6 +399,10 @@ people:
       role: "director"
       name: "Jules Irving"
       person_id: "60865"
+    - department: "direction"
+      role: "Director"
+      name: "Jules Irving"
+      person_id: "60865"
     - department: "design"
       role: "scenic designer"
       name: "James Hart Stearns"
@@ -211,12 +411,30 @@ people:
       role: "lighting designer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
+      name: "James Kershaw"
+      person_id: "51750"
+    - role: "Production Stage Manager"
       name: "James Kershaw"
       person_id: "51750"
   orchestra: []
@@ -253,7 +471,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -277,7 +494,7 @@ sources:
 
 # The Caucasian Chalk Circle
 
-*Original play · opened 24 March 1966 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 24 March 1966 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -290,12 +507,13 @@ The Caucasian Chalk Circle is one of Brecht's most celebrated works and one of t
 | Field | Value |
 | --- | --- |
 | Opened | 1966-03-24 |
-| Previewed from | — |
+| Previewed from | 1966-03-18 |
+| Previews | 5 |
 | Closed | 1966-06-18 |
 | Performances | 100 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -306,6 +524,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Judge | Robert Symonds |
+| Aleko Bereshwili | Boris Tumarin |
+| Arkadi Tscheidse, storyteller | Brock Peters |
+| Arsen Kazbeki, Fat Prince | Paul Mann |
+| Asja, lady in waiting | Carolyn Coates |
+| Bizergan Kazbeki, his nephew | Oliver Clark |
+| Delegate from Capitol | Ray Fry |
+| Girl Tractorist; Suliko, lady in waiting | Marcie Hubert |
+| Kato Wachtang, agriculturist | Marketa Kimbrell |
+| Major Domo | Robert Haswell |
+| Makina Abakidse | Shirley Jac Wagner |
+| Maro, the nurse | Ruth Attaway |
+| Masha, lady in waiting | Judith Propper |
+| Mika Loladze, a doctor | Earl Montgomery |
+| Natella Abashwili, his wife | Beatrice Manley |
+| Niko Mikadze, a doctor | James Dukas |
+| Nina, lady in waiting | Erica Yohn |
+| Peasant | William F Haddock |
+| Peasant | Judith Lowry |
 | Performer | Stacy Keach |
 | Performer | Tom Rosqui |
 | Performer | Boris Tumarin |
@@ -329,12 +566,25 @@ No pre-Broadway engagement recorded.
 | Performer | Ronald Weyand |
 | Performer | Ruth Attaway |
 | Performer | Shirley Jac Wagner |
+| Servant | David Sullivan |
+| Servant | Robert Stattel |
+| Shalva Tzereteli, adjutant | John Devlin |
+| Surab | Leonardo Cimino |
+| Surab's Wife | Elizabeth Huddle |
+| The Noble Child: Georgi Abashwili, governor | Glenn Mazen |
+| Wounded Soldier | Robert Phalen |
+| Young Peasant | Edith Gresham |
+| Young Peasant | Frank Bayer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -346,12 +596,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jules Irving |
 | director | Jules Irving |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Hart Stearns |
+| Lighting Design | Richard Nelson |
+| Scenic Design | James Hart Stearns |
 | lighting designer | Richard Nelson |
 | scenic designer | James Hart Stearns |
 
@@ -359,12 +613,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Kershaw |
 | production stage manager | James Kershaw |
 
 ## Orchestra
@@ -375,6 +631,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Morton Subotnick |
+| Music | Morton Subotnick |
+| Writer | Bertolt Brecht |
 | playwright | Bertolt Brecht |
 
 ## Box Office
@@ -401,7 +660,6 @@ Grusha catches scarlet fever and lives there for quite some time. Rumours spread
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1962-10-02"
       end: "1962-11-03"
@@ -51,6 +51,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Lance Avant"
+      person_id: "64549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nicholas Couacevich"
+      person_id: "pbp-nicholascouacevich"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Brad Craig"
+      person_id: "pbp-bradcraig"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Burnell Deitch"
+      person_id: "pbp-burnelldeitch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Norman Edwards"
+      person_id: "85398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "John Frayer"
+      person_id: "pbp-johnfrayer"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -63,12 +105,32 @@ people:
       role: "lyricist"
       name: "Sammy Cahn"
       person_id: "98270"
+    - department: "music"
+      role: "Conductor"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jerry Fielding"
+      person_id: "pbp-jerryfielding"
     - department: "direction"
       role: "director"
       name: "John Fearnley"
       person_id: "57436"
     - department: "direction"
       role: "choreographer"
+      name: "Juliet Prowse"
+      person_id: "61285"
+    - department: "direction"
+      role: "Director"
+      name: "John Fearnley"
+      person_id: "57436"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tony Charmoli"
+      person_id: "105861"
+    - department: "direction"
+      role: "Choreographer"
       name: "Juliet Prowse"
       person_id: "61285"
     - department: "design"
@@ -83,6 +145,18 @@ people:
       role: "costume designer"
       name: "Ray Aghayan"
       person_id: "91460"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ray Aghayan"
+      person_id: "91460"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer (in association with)"
       name: "Bernie Rich"
@@ -90,7 +164,25 @@ people:
     - role: "producer"
       name: "Monte Proser"
       person_id: "81743"
-  crew: []
+    - role: "Producer"
+      name: "Monte Proser"
+      person_id: "81743"
+    - role: "Producer"
+      name: "Milton Blackstone"
+      person_id: "pbp-miltonblackstone"
+    - role: "Producer"
+      name: "Ramrod"
+      person_id: "pbp-ramrod"
+    - role: "Associate Producer"
+      name: "Bernie Rich"
+      person_id: "9794"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Billy Matthews"
+      person_id: "11573"
+    - role: "Stage Manager"
+      name: "James Frasher"
+      person_id: "51529"
   orchestra: []
   replacements: []
 box_office:
@@ -128,7 +220,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -151,7 +242,7 @@ sources:
 
 # Eddie Fisher at the Winter Garden
 
-*Original concert · opened 02 October 1962 at the Winter Garden Theatre (Broadway), New York*
+*Original concert · opened 02 October 1962 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -163,11 +254,12 @@ Eddie Fisher at the Winter Garden is a live album by American singer Eddie Fishe
 | --- | --- |
 | Opened | 1962-10-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-11-03 |
 | Performances | 40 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -178,6 +270,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dancer | Lance Avant |
+| Dancer | Norman Edwards |
+| Dancer | Brad Craig |
+| Dancer | Burnell Deitch |
+| Dancer | John Frayer |
+| Dancer | Nicholas Couacevich |
 | Performer | Dick Gregory |
 | Performer | Eddie Fisher |
 | Performer | Juliet Prowse |
@@ -188,10 +286,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Pembroke Davenport |
+| Orchestrator | Jerry Fielding |
 | conductor | Pembroke Davenport |
 | lyricist | Sammy Cahn |
 
@@ -199,6 +303,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Juliet Prowse, Tony Charmoli |
+| Director | John Fearnley |
 | choreographer | Juliet Prowse |
 | director | John Fearnley |
 
@@ -206,6 +312,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ray Aghayan |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | Ray Aghayan |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
@@ -214,12 +323,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bernie Rich |
+| Company Manager | Arthur Rubin |
+| General Manager | Irving Cooper |
+| General Press Representative | Bill Doll |
+| Press Representative | Robert Ganshaw |
+| Producer | Milton Blackstone, Monte Proser, Ramrod |
 | producer | Monte Proser |
 | producer (in association with) | Bernie Rich |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Billy Matthews |
+| Stage Manager | James Frasher |
 
 ## Orchestra
 
@@ -227,7 +345,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Sammy Cahn |
+| Music | James Van+Heusen |
+| Special Material | Gordon Jenkins |
 
 ## Box Office
 
@@ -250,7 +372,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

@@ -352,6 +352,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Myrtle Wyms, the Soubrette"
+      performer: "Billy Cortez"
+      person_id: "11486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Dusty\""
+      performer: "Clinton \"Dusty\" Fletcher"
+      person_id: "pbp-clintondustyfletcher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy Sheriff; Stage Doorman; The Preacher"
+      performer: "Ray Giles"
+      person_id: "91517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "'Lije Frost"
+      performer: "Monte Hawley"
+      person_id: "81737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Pedestrian"
+      performer: "Ruth Krygar"
+      person_id: "97261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna's Maid; First Pedestrian"
+      performer: "Cora Merano"
+      person_id: "19692"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -368,6 +410,10 @@ people:
       role: "lyricist"
       name: "D Frank Marcus"
       person_id: "20324"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Arthur Johnston"
+      person_id: "7101"
     - department: "direction"
       role: "choreographer"
       name: "Allie Ross"
@@ -376,6 +422,14 @@ people:
       role: "director"
       name: "Sam Rose"
       person_id: "98182"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Rose"
+      person_id: "98182"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Allie Ross"
+      person_id: "3849"
     - department: "design"
       role: "electrical effects designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -384,8 +438,23 @@ people:
       role: "scenic designer"
       name: "Theatrical Art Studios"
       person_id: "104000"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Theatrical Art Studios"
+      person_id: "104000"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beaumont Studios"
+      person_id: "8948"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lili"
+      person_id: "pbp-lili"
   producers:
     - role: "producer"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "Producer"
       name: "Irving Cooper"
       person_id: "48733"
   crew: []
@@ -453,6 +522,7 @@ sources:
 | --- | --- |
 | Opened | 1929-06-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-07-18 |
 | Performances | 27 |
 | Intermissions | 0 |
@@ -469,9 +539,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Dusty" | "Dusty" Clinton Fletcher |
+| "Dusty" | Clinton "Dusty" Fletcher |
 | "The Song Bird" | Revella Hughes |
+| 'Lije Frost | Monte Hawley |
 | Anna Frost | Isabell Washington |
 | Anna's Maid | Cora Merano |
+| Anna's Maid; First Pedestrian | Cora Merano |
+| Deputy Sheriff; Stage Doorman; The Preacher | Ray Giles |
 | Eb | Robert Ecton |
 | Ensemble | Thomas Schriner |
 | Ensemble | Timoney Gladstone |
@@ -501,12 +575,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Pearl Howell |
 | Ensemble | Adelaide Marshall |
 | Ensemble | Ruth Krygar |
+| Ensemble; Second Pedestrian | Ruth Krygar |
 | Fred | Claude Lawson |
 | J. Quentin Creech, the star | Billy Andrews |
 | Jeb | Oliver Foster |
 | Lije Frost | Monte Hawley |
 | Ludlow Bassom | George Randol |
 | Myrtle Wyms, the Soubrette | Billie Cortez |
+| Myrtle Wyms, the Soubrette | Billy Cortez |
 | Ned | Charles Lawrence |
 | Rhodendra Frost | Mercedes Gilbert |
 | Sambo | John Mason |
@@ -521,10 +597,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Vocal Arrangements | Arthur Johnston |
 | lyricist | D Frank Marcus |
 | music arranger | Carl F Williams |
 | vocal music arranger | Arthur Johnston |
@@ -533,6 +614,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Allie Ross |
+| Director | Sam Rose |
 | choreographer | Allie Ross |
 | director | Sam Rose |
 
@@ -540,6 +623,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lili |
+| Scenic Design | Beaumont Studios, Theatrical Art Studios |
 | electrical effects designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Theatrical Art Studios |
 
@@ -547,6 +632,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Irving Cooper |
 | producer | Irving Cooper |
 
 ## Stage Crew
@@ -559,7 +645,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | D Frank Marcus |
+| Conception | Jimmie Cooper |
+| Electrical Effects | Display Stage Lighting |
+| Lyrics | Bernard Maltin, D Frank Marcus |
+| Music | Bernard Maltin, D Frank Marcus |
+| Music Arrangements | Arthur Gutman, Carl F Williams, Hal Brown, Ken Macomber |
 
 ## Box Office
 

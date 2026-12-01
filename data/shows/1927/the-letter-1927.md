@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-26"
-  closing: null
+  closing: "1927-12-01"
 counts:
   previews: null
   performances: 104
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1927-09-26"
-      end: null
+      end: "1927-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Chinese Woman"
+      performer: "Lady Chong Goe"
+      person_id: "pbp-ladychonggoe"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +129,15 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   producers:
     - role: "producer"
+      name: "Messmore Kendall"
+      person_id: "78336"
+    - role: "Producer"
       name: "Messmore Kendall"
       person_id: "78336"
   crew: []
@@ -161,7 +175,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -199,12 +212,13 @@ The Letter is a 1927 play by W. Somerset Maugham, dramatised from a short story 
 | --- | --- |
 | Opened | 1927-09-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-12-01 |
 | Performances | 104 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -215,6 +229,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Chinese Woman | Chong Goe |
+| A Chinese Woman | Lady Chong Goe |
 | A Sikh Sergeant of Police | B Landon |
 | Chung Hi | Sam Kim |
 | Geoffrey Hammond | Burton McEvilly |
@@ -233,6 +248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -241,6 +260,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
@@ -251,6 +271,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messmore Kendall |
 | producer | Messmore Kendall |
 
 ## Stage Crew
@@ -265,6 +286,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | W Somerset Maugham |
 | playwright | W Somerset Maugham |
 
 ## Box Office
@@ -285,7 +307,6 @@ In the play, the action takes place in the house of a plantation owner, Robert C
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

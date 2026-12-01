@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-09-04"
-  closing: null
+  closing: "1936-05-30"
 counts:
   previews: null
   performances: 303
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Mansfield Theatre"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1935-09-04"
-      end: null
+      end: "1936-05-30"
       note: null
   pre_broadway:
     flagged: false
@@ -115,12 +115,26 @@ people:
       role: "director"
       name: "William Muir"
       person_id: "111213"
+    - department: "direction"
+      role: "Director"
+      name: "William Muir"
+      person_id: "111213"
     - department: "design"
       role: "scenic designer"
       name: "Louis Kennel"
       person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
   producers:
     - role: "producer"
+      name: "Standish O'Neill"
+      person_id: "100820"
+    - role: "Producer"
+      name: "Paul De Maria"
+      person_id: "pbp-pauldemaria"
+    - role: "Producer"
       name: "Standish O'Neill"
       person_id: "100820"
   crew: []
@@ -159,7 +173,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -181,7 +194,7 @@ sources:
 
 # Moon Over Mulberry Street
 
-*Original play · opened 04 September 1935 at the Mansfield Theatre, New York*
+*Original play · opened 04 September 1935 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -189,12 +202,13 @@ sources:
 | --- | --- |
 | Opened | 1935-09-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-05-30 |
 | Performances | 303 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -222,6 +236,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -230,18 +248,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Muir |
 | director | William Muir |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Paul De Maria, Standish O'Neill |
 | producer | Standish O'Neill |
 
 ## Stage Crew
@@ -256,6 +277,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Nicholas Cosentino |
 | playwright | Nicholas Cosentino |
 
 ## Box Office
@@ -276,7 +298,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

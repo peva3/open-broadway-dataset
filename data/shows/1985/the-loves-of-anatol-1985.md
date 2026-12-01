@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-02-20"
   opening: "1985-03-06"
   closing: "1985-04-14"
 counts:
-  previews: null
+  previews: 15
   performances: 46
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1985-03-06"
       end: "1985-04-14"
@@ -128,7 +128,93 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gabrielle; Ilona"
+      performer: "Michael Learned"
+      person_id: "78885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annette; Annie"
+      performer: "Valerie Mahaffey"
+      person_id: "106613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora; Emilie"
+      performer: "Mary Joan Negro"
+      person_id: "76362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bianca; The Lady in Black"
+      performer: "Pamela Sousa"
+      person_id: "86686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Diebl; Gentleman"
+      performer: "Kurt Johnson"
+      person_id: "64220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franz; The Young Gentleman"
+      performer: "Reed Jones"
+      person_id: "91948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flieder; Gentleman"
+      performer: "Daniel Southern"
+      person_id: "21064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman; Johann"
+      performer: "Louis Turenne"
+      person_id: "69291"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Annette; Annie"
+      performer: "Cora Leah Doyle"
+      person_id: "19709"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron Diebl; Flieder; Franz; Johann"
+      performer: "Mark Fotopoulos"
+      person_id: "74632"
+      covers: null
+      start: null
+      end: null
+    - character: "Anatol"
+      performer: "Kurt Johnson"
+      person_id: "64220"
+      covers: null
+      start: null
+      end: null
+    - character: "Bianca; Emilie; Gabrielle; Ilona"
+      performer: "Wendy Radford"
+      person_id: "109707"
+      covers: null
+      start: null
+      end: null
+    - character: "Max"
+      performer: "Louis Turenne"
+      person_id: "69291"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -148,6 +234,26 @@ people:
       role: "director"
       name: "Ellis Rabb"
       person_id: "30110"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Circle in the Square Director of Marketing"
+      name: "Ann E Conable"
+      person_id: "5256"
+    - department: "direction"
+      role: "Circle in the Square Director of Development"
+      name: "Dorothy C Haase"
+      person_id: "24915"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
     - department: "design"
       role: "scenic designer"
       name: "Lawrence Miller"
@@ -164,15 +270,40 @@ people:
       role: "costume designer"
       name: "Robert Morgan"
       person_id: "94566"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lawrence Miller"
+      person_id: "65356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Morgan"
+      person_id: "94566"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
     - role: "stage manager"
+      name: "Ted William Sowa"
+      person_id: "103310"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
       name: "Ted William Sowa"
       person_id: "103310"
   orchestra: []
@@ -206,12 +337,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -230,19 +358,20 @@ sources:
 
 # The Loves of Anatol
 
-*Original play · opened 06 March 1985 at the Circle in the Square (Broadway), New York*
+*Original play · opened 06 March 1985 at the Circle in the Square Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1985-03-06 |
-| Previewed from | — |
+| Previewed from | 1985-02-20 |
+| Previews | 15 |
 | Closed | 1985-04-14 |
 | Performances | 46 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -254,14 +383,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anatol | Stephen Collins |
+| Annette; Annie | Valerie Mahaffey |
 | Annie | Valerie Mahaffey |
 | Annie | Cora Leah Doyle |
 | Baron Diebl | Kurt Johnson |
+| Baron Diebl; Gentleman | Kurt Johnson |
+| Bianca; The Lady in Black | Pamela Sousa |
+| Cora; Emilie | Mary Joan Negro |
 | Emilie | Mary Joan Negro |
 | Flieder | Daniel Southern |
+| Flieder; Gentleman | Daniel Southern |
 | Franz | Mark Fotopoulos |
 | Franz | Reed Jones |
+| Franz; The Young Gentleman | Reed Jones |
 | Gabrielle | Wendy Radford |
+| Gabrielle; Ilona | Michael Learned |
+| Gentleman; Johann | Louis Turenne |
 | Ilona | Michael Learned |
 | Johann | Louis Turenne |
 | Max | Philip Bosco |
@@ -272,7 +409,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anatol | Kurt Johnson | Understudy/Swing |
+| Annette; Annie | Cora Leah Doyle | Understudy/Swing |
+| Baron Diebl; Flieder; Franz; Johann | Mark Fotopoulos | Understudy/Swing |
+| Bianca; Emilie; Gabrielle; Ilona | Wendy Radford | Understudy/Swing |
+| Max | Louis Turenne | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,6 +429,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Circle in the Square Director of Development | Dorothy C Haase |
+| Circle in the Square Director of Marketing | Ann E Conable |
+| Director | Ellis Rabb |
+| Musical Staging | Donald Saddler |
 | choreographer (musical staging) | Donald Saddler |
 | circle in the square director of development | Dorothy C Haase |
 | circle in the square director of marketing | Ann E Conable |
@@ -291,6 +443,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Morgan |
+| Hair Design | Paul Huntley |
+| Lighting Design | Richard Winkler |
+| Scenic Design | Lawrence Miller |
 | costume designer | Robert Morgan |
 | hair designer | Paul Huntley |
 | lighting designer | Richard Winkler |
@@ -300,6 +456,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Circle in the Square Press Representative | William Schelble |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
+| Company Manager | William Conn |
+| Producer | Circle in the Square |
 | advertising | The Golden Group |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | William Schelble |
@@ -311,6 +473,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Ted William Sowa |
 | production stage manager | Michael F Ritchie |
 | stage manager | Ted William Sowa |
 
@@ -322,6 +486,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Ellis Rabb |
+| Book Adaptor | Nicholas Martin |
+| Writer | Arthur Schnitzler |
 | playwright | Arthur Schnitzler |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -343,8 +510,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -352,7 +517,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

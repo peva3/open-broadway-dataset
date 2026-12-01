@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1959-11-28"
   opening: "1959-11-28"
   closing: "1959-12-19"
 counts:
-  previews: null
+  previews: 2
   performances: 25
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Geoffrey Beamis; Kenny"
+      performer: "Dennis Cooney"
+      person_id: "23018"
+      covers: null
+      start: null
+      end: null
+    - character: "Mme. Olga St. Valentine; Mrs. Helen Baird"
+      performer: "Anne Hegira"
+      person_id: "5833"
+      covers: null
+      start: null
+      end: null
+    - character: "Ricky Powers; Ronny Cavendish"
+      performer: "Athan Karras"
+      person_id: "7530"
+      covers: null
+      start: null
+      end: null
+    - character: "Lila Green"
+      performer: "Joan Morgan"
+      person_id: "55987"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Daniel Mann"
+      person_id: "20996"
+    - department: "direction"
+      role: "Director"
       name: "Daniel Mann"
       person_id: "20996"
     - department: "design"
@@ -127,10 +155,32 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Assistant Designer to Lucinda Ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
   producers:
     - role: "producer"
       name: "Arnold Saint Subber"
       person_id: "6740"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
   crew:
     - role: "production stage manager"
       name: "Burry Fredrik"
@@ -141,6 +191,21 @@ people:
     - role: "stage manager"
       name: "Frank Callender"
       person_id: "35274"
+    - role: "Production Manager for Saint Suber"
+      name: "Selma Tamber"
+      person_id: "99254"
+    - role: "Production Manager for Lester Osterman"
+      name: "Ruth Popiel"
+      person_id: "97362"
+    - role: "Production Stage Manager"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Stage Manager"
+      name: "Frank Callender"
+      person_id: "35274"
+    - role: "Assistant Stage Manager"
+      name: "Dennis Cooney"
+      person_id: "23018"
   orchestra: []
   replacements: []
 box_office:
@@ -187,12 +252,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -220,7 +282,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1959-11-28 |
-| Previewed from | — |
+| Previewed from | 1959-11-28 |
+| Previews | 2 |
 | Closed | 1959-12-19 |
 | Performances | 25 |
 | Intermissions | 0 |
@@ -252,7 +315,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Geoffrey Beamis; Kenny | Dennis Cooney | Understudy/Swing |
+| Lila Green | Joan Morgan | Understudy/Swing |
+| Mme. Olga St. Valentine; Mrs. Helen Baird | Anne Hegira | Understudy/Swing |
+| Ricky Powers; Ronny Cavendish | Athan Karras | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -262,12 +334,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Mann |
 | director | Daniel Mann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer to Lucinda Ballard | Florence Klotz |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Feder |
+| Scenic Design | Boris Aronson |
 | costume designer | Lucinda Ballard |
 | lighting designer | Abe Feder |
 | scenic designer | Boris Aronson |
@@ -276,6 +353,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Louis Criss |
+| General Manager | C Edwin Knill |
+| Press Representative | Bud Westman, David Powers, Harvey B Sabinson, Ted Goldsmith |
+| Producer | Arnold Saint Subber, Lester Osterman Jr. |
 | advertising | Ingram Ash |
 | casting | Louis Criss |
 | general manager | C Edwin Knill |
@@ -286,6 +368,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dennis Cooney |
+| Production Manager for Lester Osterman | Ruth Popiel |
+| Production Manager for Saint Suber | Selma Tamber |
+| Production Stage Manager | Burry Fredrik |
+| Stage Manager | Frank Callender |
 | assistant stage manager | Dennis Cooney |
 | production stage manager | Burry Fredrik |
 | stage manager | Frank Callender |
@@ -298,6 +385,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Boris Aronson | Ming Cho Lee |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
+| Music Edited | Robert Emmett Dolan |
+| Writer | William Inge |
 | assistant to boris aronson | Ming Cho Lee |
 | playwright | William Inge |
 
@@ -325,15 +416,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

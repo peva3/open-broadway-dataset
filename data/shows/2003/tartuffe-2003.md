@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-12-06"
   opening: "2003-01-09"
   closing: "2003-02-23"
 counts:
-  previews: null
+  previews: 40
   performances: 53
   intermissions: 0
 runtime_minutes: null
@@ -170,12 +170,149 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Valère"
+      performer: "Jeffrey Carlson"
+      person_id: "54280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mons. Loyal"
+      performer: "Philip Goodwin"
+      person_id: "89727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Damis"
+      performer: "TR Knight"
+      person_id: "102901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joe Delafield"
+      person_id: "pbp-joedelafield"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cléante"
+      performer: "John Bedford Lloyd"
+      person_id: "56876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant/Guard"
+      performer: "Alec Beard"
+      person_id: "2380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant/Guard"
+      performer: "John Halbach"
+      person_id: "57636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant/Guard"
+      performer: "John Hayden"
+      person_id: "57677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Melissa Miller"
+      person_id: "78107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Brandy Mitchell"
+      person_id: "12686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurent; Officer"
+      performer: "Erik Steele"
+      person_id: "31351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anthony Newfield"
+      person_id: "6221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant/Guard"
+      performer: "Robert Thompson"
+      person_id: "94894"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mme. Pernelle"
+      performer: "Patricia Kilgarriff"
+      person_id: "87027"
+      covers: null
+      start: null
+      end: null
+    - character: "Cléante; Mons. Loyal; Orgon"
+      performer: "Anthony Newfield"
+      person_id: "6221"
+      covers: null
+      start: null
+      end: null
+    - character: "Orgon; Tartuffe"
+      performer: "Philip Goodwin"
+      person_id: "89727"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorine; Elmire"
+      performer: "Virginia Louise Smith"
+      person_id: "107942"
+      covers: null
+      start: null
+      end: null
+    - character: "Damis; Valère"
+      performer: "Erik Steele"
+      person_id: "31351"
+      covers: null
+      start: null
+      end: null
+    - character: "Flipote; Mariane"
+      performer: "Melissa Miller"
+      person_id: "78107"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurent; Officer"
+      performer: "John Halbach"
+      person_id: "57636"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "music"
+      role: "Incidental Music"
       name: "Mark Bennett"
       person_id: "74580"
     - department: "direction"
@@ -198,6 +335,54 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Dowling"
+      person_id: "56302"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Douglas Mercer"
+      person_id: "25715"
+    - department: "direction"
+      role: "Fight Choreography"
+      name: "John Hayden"
+      person_id: "57677"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -230,15 +415,64 @@ people:
       role: "assistant sound designer"
       name: "Robert Etter"
       person_id: "94068"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Robert Etter"
+      person_id: "94068"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Jane Pole"
       person_id: "52720"
     - role: "stage manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
+    - role: "Production Stage Manager"
+      name: "Jane Pole"
+      person_id: "52720"
+    - role: "Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
   orchestra: []
@@ -361,11 +595,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -404,7 +635,8 @@ The play was first performed in 1664 in three acts, but the text of it has been 
 | Field | Value |
 | --- | --- |
 | Opened | 2003-01-09 |
-| Previewed from | — |
+| Previewed from | 2002-12-06 |
+| Previews | 40 |
 | Closed | 2003-02-23 |
 | Performances | 53 |
 | Intermissions | 0 |
@@ -420,7 +652,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cléante | John Bedford Lloyd |
 | Damis | T R Knight |
+| Damis | TR Knight |
 | Dorine | J Smith Cameron |
 | Elmire | Kathryn Meisle |
 | Ensemble | Brandy Mitchell |
@@ -431,32 +665,68 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Thompson |
 | Flipote | Virginia Louise Smith |
 | Laurent | Erik Steele |
+| Laurent; Officer | Erik Steele |
 | M. Loyal | Philip Goodwin |
+| Maid | Brandy Mitchell |
+| Maid | Melissa Miller |
 | Mariane | Bryce Dallas Howard |
 | Mme. Pernelle | Patricia Kilgarriff |
 | Mme. Pernelle | Rosaleen Linehan |
+| Mons. Loyal | Philip Goodwin |
 | Orgon | Brian Bedford |
+| Servant/Guard | Alec Beard |
+| Servant/Guard | John Halbach |
+| Servant/Guard | John Hayden |
+| Servant/Guard | Robert Thompson |
 | Tartuffe | Henry Goodman |
 | Unnamed role | Jeffrey Carlson |
 | Unnamed role | John Bedford Lloyd |
 | Unnamed role | Anthony Newfield |
+| Unnamed role | Anthony Newfield |
+| Unnamed role | Joe Delafield |
+| Valère | Jeffrey Carlson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cléante; Mons. Loyal; Orgon | Anthony Newfield | Understudy/Swing |
+| Damis; Valère | Erik Steele | Understudy/Swing |
+| Dorine; Elmire | Virginia Louise Smith | Understudy/Swing |
+| Flipote; Mariane | Melissa Miller | Understudy/Swing |
+| Laurent; Officer | John Halbach | Understudy/Swing |
+| Mme. Pernelle | Patricia Kilgarriff | Understudy/Swing |
+| Orgon; Tartuffe | Philip Goodwin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Mark Bennett |
 | composer (incidental music) | Mark Bennett |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Douglas Mercer |
+| Director | Joe Dowling |
+| Fight Choreography | John Hayden |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | assistant director | Douglas Mercer |
 | director | Joe Dowling |
 | roundabout associate artistic director | Scott Ellis |
@@ -467,6 +737,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Daniel Urlie |
+| Assistant Lighting Designer | Jason Lyons |
+| Assistant Set Designer | Chad Owens |
+| Assistant Sound Designer | Robert Etter |
+| Costume Design | Jane Greenwood |
+| Hair Design | Paul Huntley |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Mark Bennett |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Daniel Urlie |
 | assistant lighting designer | Jason Lyons |
 | assistant scenic designer | Chad Owens |
@@ -480,6 +760,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Jean Haring |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Amy Dinnerman, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
 | press representative | Boneau  Bryan Brown |
@@ -490,6 +776,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jane Pole |
+| Stage Manager | Kevin Bertolacci |
 | production stage manager | Jane Pole |
 | stage manager | Kevin Bertolacci |
 
@@ -501,6 +789,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Elizabeth Smith |
+| Fight Captain | Erik Steele |
+| Original Music | Mark Bennett |
+| Photographer | Joan Marcus |
+| Playwright | Molière |
+| Technical Supervisor | Steve Beers |
+| Translator | Richard Wilbur |
 | dialect coach | Elizabeth Smith |
 | fight captain | Erik Steele |
 | playwright | Molière |
@@ -552,13 +847,9 @@ The entire family is thankful that it has escaped the mortification of both Orgo
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

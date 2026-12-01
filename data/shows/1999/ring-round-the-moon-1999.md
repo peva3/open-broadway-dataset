@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-04-03"
   opening: "1999-04-28"
   closing: "1999-06-27"
 counts:
-  previews: null
+  previews: 31
   performances: 66
   intermissions: 0
 runtime_minutes: null
@@ -156,12 +156,79 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Footman; The General"
+      performer: "John Newton"
+      person_id: "58236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Irene Worth"
+      person_id: "48591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederic; Hugo"
+      performer: "Toby Stephens"
+      person_id: "105199"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joshua; Messerschmann"
+      performer: "John Newton"
+      person_id: "58236"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederic; Hugo"
+      performer: "Josh Mosby"
+      person_id: "60317"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana Messerschmann; Isabelle"
+      performer: "Melinda Page Hamilton"
+      person_id: "78081"
+      covers: null
+      start: null
+      end: null
+    - character: "Capulat; Isabelle's Mother; Lady India"
+      performer: "Nancy Opel"
+      person_id: "83558"
+      covers: null
+      start: null
+      end: null
+    - character: "Patrice Bombelles; Romainville"
+      performer: "Philip Hoffman"
+      person_id: "89746"
+      covers: null
+      start: null
+      end: null
+    - character: "Footman"
+      performer: "Lee Coleman"
+      person_id: "65588"
+      covers: null
+      start: null
+      end: null
+    - character: "Footman"
+      performer: "David Fitzgerald"
+      person_id: "21735"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical supervisor"
+      name: "Tom Fay"
+      person_id: "105383"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Tom Fay"
       person_id: "105383"
     - department: "direction"
@@ -188,6 +255,38 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Felix Ivanov"
+      person_id: "pbp-felixivanov"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing and Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "sound designer"
       name: "Aural Fixation"
@@ -208,6 +307,46 @@ people:
       role: "hair and wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Costume Design"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Gail Malatesta"
+      person_id: "pbp-gailmalatesta"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -215,6 +354,12 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "stage manager"
       name: "Frank Hartenstein"
@@ -225,7 +370,35 @@ people:
     - role: "assistant stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
-  orchestra: []
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Supervisor, Props"
+      name: "George G. Green, III"
+      person_id: "pbp-georgeggreeniii"
+    - role: "Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Assistant Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+  orchestra:
+    - instrument: "Clarinet"
+      performer: "John J Moses"
+      person_id: "57814"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Virgil Blackwell"
+      person_id: "pbp-virgilblackwell"
+      chair: null
+    - instrument: "Piano"
+      performer: "Tom Fay"
+      person_id: "105383"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kristina Musser Gitterman"
+      person_id: "pbp-kristinamussergitterman"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -350,12 +523,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -393,7 +562,8 @@ Ring Round the Moon is a 1950 adaptation by the English dramatist Christopher Fr
 | Field | Value |
 | --- | --- |
 | Opened | 1999-04-28 |
-| Previewed from | — |
+| Previewed from | 1999-04-03 |
+| Previews | 31 |
 | Closed | 1999-06-27 |
 | Performances | 66 |
 | Intermissions | 0 |
@@ -416,8 +586,10 @@ No pre-Broadway engagement recorded.
 | Footman | John Newton |
 | Footman | Lee Coleman |
 | Footman | Philip Hoffman |
+| Footman; The General | John Newton |
 | Frederic | Toby Stephens |
 | Frederic | Josh Mosby |
+| Frederic; Hugo | Toby Stephens |
 | Isabelle | Gretchen Egolf |
 | Isabelle's Mother | Joyce Van+Patten |
 | Joshua | Richard Clarke |
@@ -427,23 +599,45 @@ No pre-Broadway engagement recorded.
 | Messerschmann | Fritz Weaver |
 | Patrice Bombelles | Derek Smith |
 | Romainville | Simon Jones |
+| Unnamed role | Irene Worth |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Capulat; Isabelle's Mother; Lady India | Nancy Opel | Understudy/Swing |
+| Diana Messerschmann; Isabelle | Melinda Page Hamilton | Understudy/Swing |
+| Footman | David Fitzgerald | Understudy/Swing |
+| Footman | Lee Coleman | Understudy/Swing |
+| Frederic; Hugo | Josh Mosby | Understudy/Swing |
+| Joshua; Messerschmann | John Newton | Understudy/Swing |
+| Patrice Bombelles; Romainville | Philip Hoffman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Tom Fay |
 | musical supervisor | Tom Fay |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Rob Ashford |
+| Choreographer | Kathleen Marshall |
+| Director | Gerald Gutierrez |
+| Fight Director | Felix Ivanov |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing and Special Projects | Thomas Cott |
 | associate choreographer | Rob Ashford |
 | choreographer | Kathleen Marshall |
 | director | Gerald Gutierrez |
@@ -455,6 +649,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Jeffrey Whitsett |
+| Assistant Scenic Designer | Eric Renschler, Shelley Barclay |
+| Assistant Sound Designer | Gail Malatesta |
+| Associate Costume Designer | Wade Laboissonniere |
+| Costume Design | John David Ridge |
+| Lighting Design | Natasha Katz |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Aural Fixation |
+| Wig and Hair Design | Paul Huntley |
 | costume designer | John David Ridge |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Natasha Katz |
@@ -465,6 +668,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | James Russek |
+| Assistant Company Manager | M. Asher Richelli |
+| Assistant General Manager | Mala Yee Mosher |
+| Company Manager | Susan Sampliner |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | company manager | Susan Sampliner |
 | lct general manager | Steven C Callahan |
 | lct general press representative | Philip Rinaldi |
@@ -475,18 +686,36 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tripp Phillips |
+| LCT Production Manager | Jeff Hamlin |
+| Production Supervisor, Props | George G. Green, III |
+| Stage Manager | Frank Hartenstein |
 | assistant stage manager | Tripp Phillips |
 | lct production manager | Jeff Hamlin |
 | stage manager | Frank Hartenstein |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Clarinet | John J Moses, Virgil Blackwell |
+| Piano | Tom Fay |
+| Violin | Kristina Musser Gitterman |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Tom Fay |
+| Book Adaptation | Christopher Fry |
+| Music | Francis Poulenc |
+| Photographer | Joan Marcus, T Charles Erickson |
+| Produced in Association with | The Laura Pels International Foundation |
+| Production Supervisor, Carpentry | Walter Murphy |
+| Production Supervisor, Electrics | Patrick Merryman |
+| Set Design | John Lee Beatty |
+| Vocal Coach | Elizabeth Smith |
+| Writer | Jean Anouilh |
 | playwright | Jean Anouilh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Elizabeth Smith |
@@ -529,14 +758,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

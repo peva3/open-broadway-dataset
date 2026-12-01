@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-09-30"
-  closing: null
+  closing: "1936-10-01"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1936-09-30"
-      end: null
+      end: "1936-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chaplain"
+      performer: "John Davis"
+      person_id: "57237"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,12 +136,23 @@ people:
       role: "director (staging)"
       name: "Dickson Morgan"
       person_id: "23558"
+    - department: "direction"
+      role: "Staging"
+      name: "Dickson Morgan"
+      person_id: "23558"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer"
+      name: "Ned Jakobs"
+      person_id: "84046"
+    - role: "Producer"
       name: "Ned Jakobs"
       person_id: "84046"
   crew: []
@@ -173,7 +191,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -203,12 +220,13 @@ sources:
 | --- | --- |
 | Opened | 1936-09-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-10-01 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,6 +236,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Chaplain | John Davis |
 | Chaplain | John Davis |
 | Deputy Warden | John Vosburgh |
 | Frank Healy | Edward Blaine |
@@ -238,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,18 +269,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Dickson Morgan |
 | director (staging) | Dickson Morgan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Ned Jakobs |
 | producer | Ned Jakobs |
 
 ## Stage Crew
@@ -270,7 +296,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Alfred Golden |
 
 ## Box Office
 
@@ -290,7 +318,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

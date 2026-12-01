@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-03-09"
-  closing: null
+  closing: "1936-05-23"
 counts:
   previews: null
   performances: 89
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1936-03-09"
-      end: null
+      end: "1936-05-23"
       note: null
   pre_broadway:
     flagged: false
@@ -247,6 +247,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Inquisitor"
+      performer: "AS Byron"
+      person_id: "431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baudricourt's Steward; A Gentleman"
+      performer: "Arthur Chatterton"
+      person_id: "6909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monseigneur de la Trémouille; English Soldier"
+      performer: "Charles Dalton"
+      person_id: "16147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canon John D'Estivet; Robert de Baudricourt"
+      performer: "Joseph Holland"
+      person_id: "59675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchesse de la Trémouille"
+      performer: "Lois Jameson"
+      person_id: "68339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain la Hire; The Executioner"
+      performer: "Barry Kelley"
+      person_id: "8551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchesse de la Trémouille"
+      performer: "Ruth March"
+      person_id: "97295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertrand de Poulengey"
+      performer: "Tyrone Power"
+      person_id: "pbp-tyronepower"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Roerick"
+      person_id: "111408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frederick A. Thompson"
+      person_id: "pbp-frederickathompson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -255,12 +325,23 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+    - role: "Producer"
       name: "Katharine Cornell"
       person_id: "62156"
   crew:
@@ -270,62 +351,31 @@ people:
     - role: "assistant stage manager"
       name: "John Cornell"
       person_id: "57168"
+    - role: "Stage Manager"
+      name: "James Neilson"
+      person_id: "51964"
+    - role: "Assistant Stage Manager"
+      name: "Robert Champlain"
+      person_id: "93868"
+    - role: "Assistant Stage Manager"
+      name: "John Cornell"
+      person_id: "57168"
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1993-01-24"
-  last_week: "1993-03-14"
-  weeks: 8
-  total_gross: 765074
-  total_attendance: 33445
-  total_performances: 48
-  average_ticket: 22.88
-  average_capacity_pct: 59.4
-  best_week: "1993-02-07"
-  best_week_gross: 115663
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1993-01-24"
-      gross: 95332
-      attendance: 4456
-      capacity_pct: 62.1
-      performances: 0
-    - week: "1993-01-31"
-      gross: 83640
-      attendance: 3706
-      capacity_pct: 51.64
-      performances: 1
-    - week: "1993-02-07"
-      gross: 115663
-      attendance: 5123
-      capacity_pct: 71.39
-      performances: 8
-    - week: "1993-02-14"
-      gross: 107509
-      attendance: 4443
-      capacity_pct: 70.76
-      performances: 7
-    - week: "1993-02-21"
-      gross: 104605
-      attendance: 4459
-      capacity_pct: 62.14
-      performances: 8
-    - week: "1993-02-28"
-      gross: 72949
-      attendance: 3122
-      capacity_pct: 43.51
-      performances: 8
-    - week: "1993-03-07"
-      gross: 79931
-      attendance: 3421
-      capacity_pct: 47.67
-      performances: 8
-    - week: "1993-03-14"
-      gross: 105445
-      attendance: 4715
-      capacity_pct: 65.71
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Saint Joan (play)"
   url: "https://en.wikipedia.org/wiki/Saint_Joan_%28play%29"
@@ -342,11 +392,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -363,9 +414,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Saint Joan
@@ -385,12 +433,13 @@ The play reflects Shaw's belief that the people involved in Joan's trial acted a
 | --- | --- |
 | Opened | 1936-03-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-05-23 |
 | Performances | 89 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -402,11 +451,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Page | Robert Champlain |
 | Baudricourt's Steward | Arthur Chatterton |
+| Baudricourt's Steward; A Gentleman | Arthur Chatterton |
 | Bertrand de Poulengey | Tyrone Power Jr. |
+| Bertrand de Poulengey | Tyrone Power |
 | Brother Martin Ladvenu | John Cromwell |
+| Canon John D'Estivet; Robert de Baudricourt | Joseph Holland |
+| Captain la Hire; The Executioner | Barry Kelley |
+| Duchesse de la Trémouille | Lois Jameson |
+| Duchesse de la Trémouille | Ruth March |
 | Dunois | Kent Smith |
 | English Soldier | Charles Dalton |
 | Ensemble | William Roehrick |
+| Ensemble | William Roerick |
 | Ensemble | David Orrick |
 | Ensemble | Fred Thompson |
 | Ensemble | Hilde Albers |
@@ -416,9 +472,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kurt Steinbart |
 | Ensemble | Kurt Stenbart |
 | Ensemble | Richard Graham |
+| Ensemble | Frederick A. Thompson |
 | Gilles de Rais | David Vivian |
 | Joan | Katharine Cornell |
 | John de Stogumber | George Coulouris |
+| Monseigneur de la Trémouille; English Soldier | Charles Dalton |
 | Page to Dunois | Edward Ryan |
 | Page to Warwick | Walter Marquiss |
 | Peter Cauchon | Eduardo Ciannelli |
@@ -427,6 +485,7 @@ No pre-Broadway engagement recorded.
 | The Archbishop of Rheims | Charles Waldron |
 | The Dauphin | Maurice Evans |
 | The Executioner | Barry Kelly |
+| The Inquisitor | AS Byron |
 | The Inquisitor | Arthur Byron |
 | Thomas de Courcelles | Irving Morrow |
 | Unnamed role | Lois Jameson |
@@ -438,6 +497,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -446,18 +509,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Stanley Gilkey |
+| Producer | Katharine Cornell |
 | company manager | Stanley Gilkey |
 | producer | Katharine Cornell |
 
@@ -465,6 +532,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Cornell, Robert Champlain |
+| Stage Manager | James Neilson |
 | assistant stage manager | John Cornell |
 | stage manager | James Neilson |
 
@@ -476,25 +545,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Representative | Gertrude Macy |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 | theatre owner / operator | Martin Beck |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 8 |
-| First report | 1993-01-24 |
-| Last report | 1993-03-14 |
-| Total gross | $765,074 |
-| Paid attendance | 33,445 |
-| Reported performances | 48 |
-| Average ticket | $22.88 |
-| Average capacity | 59.4% |
-| Best week | 1993-02-07 · $115,663 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -519,18 +577,17 @@ Joan accepts …
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Saint Joan (play)](https://en.wikipedia.org/wiki/Saint_Joan_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

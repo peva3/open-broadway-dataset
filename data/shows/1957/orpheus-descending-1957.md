@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Warren Kemmerling"
+      person_id: "109520"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -175,8 +182,20 @@ people:
       role: "lyricist"
       name: "Tennessee Williams"
       person_id: "103405"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Chuck Wayne"
+      person_id: "18235"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "John Mehegan"
+      person_id: "pbp-johnmehegan"
     - department: "direction"
       role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -191,8 +210,26 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+    - role: "Producer"
       name: "Robert Whitehead"
       person_id: "94992"
   crew:
@@ -202,6 +239,15 @@ people:
     - role: "stage manager"
       name: "Norman Kean"
       person_id: "85425"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
+      name: "Norman Kean"
+      person_id: "85425"
+    - role: "Stage Manager"
+      name: "Beau Tilden"
+      person_id: "8943"
   orchestra: []
   replacements: []
 box_office:
@@ -309,6 +355,7 @@ The play is a rewrite of an earlier play by Williams called Battle of Angels, wh
 | --- | --- |
 | Opened | 1957-03-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-05-18 |
 | Performances | 68 |
 | Intermissions | 0 |
@@ -340,6 +387,7 @@ No pre-Broadway engagement recorded.
 | Sheriff Talbott | R G Armstrong |
 | Sister Temple | Mary Farrell |
 | Uncle Pleasant | John Marriott |
+| Unnamed role | Warren Kemmerling |
 | Val Xavier | Cliff Robertson |
 | Vee Talbott | Joanna Roos |
 | Woman | Janice Mars |
@@ -350,10 +398,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Chuck Wayne |
+| Incidental Music Arrangements | John Mehegan |
 | composer (incidental music) | Chuck Wayne |
 | lyricist | Tennessee Williams |
 
@@ -361,12 +415,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Feder |
+| Scenic Design | Boris Aronson |
 | costume designer | Lucinda Ballard |
 | lighting designer | A H Feder |
 | scenic designer | Boris Aronson |
@@ -375,6 +433,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Leonard Field |
+| Press Representative | Ben Kornzweig, Robert Ganshaw |
+| Producer | Robert Whitehead, The Producers Theatre |
 | press representative | Ben Kornzweig |
 | producer | Robert Whitehead |
 
@@ -382,6 +443,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Beau Tilden, Norman Kean |
 | production stage manager | James Gelb |
 | stage manager | Norman Kean |
 
@@ -393,6 +456,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Ms. Ballard | Florence Klotz |
+| Lyrics ("Heavenly Grass") | Tennessee Williams |
+| Music for "Heavenly Grass" | Paul Bowles |
+| Writer | Tennessee Williams |
 | assistant to mr. aronson | Lisa Jalowetz |
 | assistant to ms. ballard | Florence Klotz |
 

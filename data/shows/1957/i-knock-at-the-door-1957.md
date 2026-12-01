@@ -80,16 +80,40 @@ people:
       role: "director"
       name: "Stuart Vaughan"
       person_id: "101876"
+    - department: "direction"
+      role: "Director"
+      name: "Stuart Vaughan"
+      person_id: "101876"
     - department: "design"
       role: "scenic designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Lighting Design"
       name: "Lester Polakov"
       person_id: "66863"
   producers:
     - role: "producer"
       name: "Paul Shyre"
       person_id: "87987"
+    - role: "Producer"
+      name: "Paul Shyre"
+      person_id: "87987"
+    - role: "Producer"
+      name: "Lucille Lortel"
+      person_id: "69913"
+    - role: "Producer"
+      name: "Howard Gottfried"
+      person_id: "pbp-howardgottfried"
   crew:
     - role: "stage manager"
+      name: "Robert Paschall"
+      person_id: "94640"
+    - role: "Stage Manager"
       name: "Robert Paschall"
       person_id: "94640"
   orchestra: []
@@ -155,6 +179,7 @@ sources:
 | --- | --- |
 | Opened | 1957-09-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-11-10 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -183,6 +208,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -191,18 +220,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stuart Vaughan |
 | director | Stuart Vaughan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Lester Polakov |
+| Scenic Design | Lester Polakov |
 | scenic designer | Lester Polakov |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joe Roth |
+| Press Representative | Helen Hoerle, Lewis Harmon, Sol Jacobson |
+| Producer | Howard Gottfried, Lucille Lortel, Paul Shyre |
 | press representative | Sol Jacobson |
 | producer | Paul Shyre |
 
@@ -210,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Robert Paschall |
 | stage manager | Robert Paschall |
 
 ## Orchestra
@@ -220,6 +256,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Paul Shyre |
+| Flutist | Frances Blaisdell |
+| Writer | Sean O'Casey |
 | flutist | Frances Blaisdell |
 | playwright | Sean O'Casey |
 

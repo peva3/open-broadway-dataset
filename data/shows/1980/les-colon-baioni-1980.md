@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Arthur Shafman"
       person_id: "7294"
+    - role: "Producer"
+      name: "Arthur Shafman"
+      person_id: "7294"
   crew: []
   orchestra: []
   replacements: []
@@ -105,6 +108,7 @@ sources:
 | --- | --- |
 | Opened | 1980-11-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1980-11-16 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -124,6 +128,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,6 +148,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Shafman |
 | producer | Arthur Shafman |
 
 ## Stage Crew

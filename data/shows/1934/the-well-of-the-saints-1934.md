@@ -94,6 +94,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Abbey Theatre of Dublin"
+      person_id: "pbp-theabbeytheatreofdublin"
   crew: []
   orchestra: []
   replacements: []
@@ -167,6 +170,7 @@ The Well of the Saints is a three-act play written by Irish playwright J. M. Syn
 | --- | --- |
 | Opened | 1934-11-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-11-21 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -197,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,6 +221,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Abbey Theatre of Dublin |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -227,6 +236,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | Elbert A Wickes |
+| Writer | John Millington Synge |
 | playwright | John Millington Synge |
 | presenter | Elbert A Wickes |
 

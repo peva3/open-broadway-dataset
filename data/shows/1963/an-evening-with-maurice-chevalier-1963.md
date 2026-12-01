@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1963-01-28"
-  closing: null
+  closing: "1963-02-23"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Ziegfeld Theatre"
       city: "New York"
       start: "1963-01-28"
-      end: null
+      end: "1963-02-23"
       note: null
   pre_broadway:
     flagged: false
@@ -45,12 +45,27 @@ people:
       role: "technical director"
       name: "Robert Buccolo"
       person_id: "93814"
+    - department: "direction"
+      role: "Director"
+      name: "Maurice Chevalier"
+      person_id: "77118"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Robert Buccolo"
+      person_id: "93814"
     - department: "design"
       role: "lighting designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
       name: "Alexander H Cohen"
       person_id: "2633"
   crew: []
@@ -89,7 +104,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -119,12 +133,13 @@ sources:
 | --- | --- |
 | Opened | 1963-01-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1963-02-23 |
 | Performances | 29 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ziegfeld Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -142,6 +157,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -150,18 +169,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Maurice Chevalier |
+| Technical Director | Robert Buccolo |
 | technical director | Robert Buccolo |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Raoul Pène+Du+Bois |
 | lighting designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| General Press Representative | David P Rothenberg |
+| Producer | Alexander H Cohen |
 | general manager | Roy A Somlyo |
 | general press representative | David P Rothenberg |
 | producer | Alexander H Cohen |
@@ -178,6 +203,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Mr. Chevalier's Clothes | Larsen |
+| Music Contractor | Morris Stonzek |
+| Pianist | Fred Stamer |
+| Production Supervisor | Maurice Chevalier |
+| Set Decoration | Raoul Pène+Du+Bois |
 | music contractor | Morris Stonzek |
 | pianist | Fred Stamer |
 
@@ -199,7 +229,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

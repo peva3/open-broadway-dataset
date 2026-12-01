@@ -13,8 +13,8 @@ dates:
   opening: "2012-04-02"
   closing: "2012-08-19"
 counts:
-  previews: null
-  performances: 0
+  previews: 16
+  performances: 160
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -58,24 +58,173 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mickey Deans"
+      performer: "Tom Pelphrey"
+      person_id: "105557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "BBC Interviewer/Porter/ASM"
+      performer: "Jay Russell"
+      person_id: "53347"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Judy Garland"
+      performer: "Sarah Uriarte Berry"
+      person_id: "98820"
+      covers: null
+      start: null
+      end: null
+    - character: "Mickey Deans"
+      performer: "Erik Heger"
+      person_id: "pbp-erikheger"
+      covers: null
+      start: null
+      end: null
+    - character: "Anthony; BBC Interviewer/Porter/ASM"
+      performer: "Don Noble"
+      person_id: "pbp-donnoble"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Orchestrations"
+      name: "Chris Egan"
+      person_id: "pbp-chrisegan"
     - department: "direction"
       role: "director"
       name: "Terry Johnson"
       person_id: "103555"
+    - department: "direction"
+      role: "Director"
+      name: "Terry Johnson"
+      person_id: "103555"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Benjamin Shaw"
+      person_id: "9444"
     - department: "design"
       role: "sound designer"
       name: "Gareth Owen"
       person_id: "37598"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Dudley"
+      person_id: "110522"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Dudley"
+      person_id: "110522"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gareth Owen"
+      person_id: "37598"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Jon Jordan"
+      person_id: "59035"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
   producers:
     - role: "producer"
       name: "Hilary A Williams"
       person_id: "46947"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Producer"
+      name: "Lee Dean"
+      person_id: "65601"
+    - role: "Producer"
+      name: "Laurence Myers"
+      person_id: "pbp-laurencemyers"
+    - role: "Producer"
+      name: "Ellis Goodman"
+      person_id: "pbp-ellisgoodman"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "ShadowCatcher Entertainment"
+      person_id: "pbp-shadowcatcherentertainment"
+    - role: "Producer"
+      name: "Alhadeff Productions"
+      person_id: "pbp-alhadeffproductions"
+    - role: "Producer"
+      name: "National Angels Limited"
+      person_id: "pbp-nationalangelslimited"
+    - role: "Producer"
+      name: "Charles Diamond"
+      person_id: "16171"
+    - role: "Producer"
+      name: "Jenny Topper"
+      person_id: "pbp-jennytopper"
+    - role: "Producer"
+      name: "Myla Lerner"
+      person_id: "83100"
+    - role: "Producer"
+      name: "Barbara &amp; Buddy Freitag"
+      person_id: "pbp-barbaraampbuddyfreitag"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Producer"
+      name: "Candy Kosow Gold"
+      person_id: "pbp-candykosowgold"
+    - role: "Producer"
+      name: "Hilary A Williams"
+      person_id: "46947"
+    - role: "Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Producer"
+      name: "John Johnson"
+      person_id: "57844"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
+    - role: "Stage Manager"
+      name: "Rachel Zack"
+      person_id: "90888"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Louis Bruno"
+      person_id: "69008"
+      chair: null
+    - instrument: "Drums"
+      performer: "Richard Rosensweig"
+      person_id: "pbp-richardrosensweig"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Wayne Goodman"
+      person_id: "109599"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Stahl"
+      person_id: "22307"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -260,12 +409,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -303,8 +448,9 @@ End of the Rainbow is a musical drama by Peter Quilter, which focuses on Judy Ga
 | --- | --- |
 | Opened | 2012-04-02 |
 | Previewed from | 2012-03-19 |
+| Previews | 16 |
 | Closed | 2012-08-19 |
-| Performances | unknown |
+| Performances | 160 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
@@ -319,50 +465,95 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anthony | Michael Cumpsty |
+| BBC Interviewer/Porter/ASM | Jay Russell |
 | Judy Garland | Tracie Bennett |
 | Mickey | Tom Pelphrey |
+| Mickey Deans | Tom Pelphrey |
 | Performer | Jay Russell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anthony; BBC Interviewer/Porter/ASM | Don Noble | Understudy/Swing |
+| Judy Garland | Sarah Uriarte Berry | Understudy/Swing |
+| Mickey Deans | Erik Heger | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Orchestrations | Chris Egan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Benjamin Shaw |
+| Director | Terry Johnson |
 | director | Terry Johnson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Caroline Chao |
+| Associate Sound Designer | Joanna Lynne Staub |
+| Costume Design | William Dudley |
+| Hair & Wig Design | Jon Jordan |
+| Lighting Design | Christopher Akerlind |
+| Scenic Design | William Dudley |
+| Sound Design | Gareth Owen |
 | sound designer | Gareth Owen |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Kit Ingui |
+| Casting | Pat McCorkle |
+| Company Manager | Kim Sellon |
+| Press Representative | Andy Snyder, DKC/O&amp;M, Rick Miramontez |
+| Producer | Alhadeff Productions, Barbara &amp; Buddy Freitag, Candy Kosow Gold, Charles Diamond, Chase Mishkin, Ellis Goodman, Hilary A Williams, Jenny Topper, Joey Parnes, John Johnson, Laurence Myers, Lee Dean, Myla Lerner, National Angels Limited, ShadowCatcher Entertainment, Spring Sirkin, Sue Wagner |
 | producer | Hilary A Williams |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Mark Dobrow |
+| Stage Manager | Rachel Zack |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Louis Bruno |
+| Drums | Richard Rosensweig |
+| Trombone | Wayne Goodman |
+| Trumpet | David Stahl |
+| Woodwind | Edward Salkin |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| General Management | Joey Parnes |
+| Music Coordinator | Seymour Red Press |
+| Music Copyist | Emily Grishman |
+| Music Direction | Jeffrey Saver |
+| Musical Arrangements | Gareth Valentine |
+| Playwright | Peter Quilter |
+| Produced in Association with | Guthrie Theater |
+| Production Photographer | Carol Rosegg |
 | playwright | Peter Quilter |
 
 ## Box Office
@@ -404,13 +595,8 @@ Judy Garland is staying in London, along with young new fiancé Mickey Deans and
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

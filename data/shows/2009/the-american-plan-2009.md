@@ -13,8 +13,8 @@ dates:
   opening: "2009-01-22"
   closing: "2009-03-22"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 70
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -58,7 +58,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gil Harbison"
+      performer: "Austin Lysy"
+      person_id: "7788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lili Adler"
+      performer: "Lily Rabe"
+      person_id: "67666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva Adler"
+      performer: "Mercedes Ruehl"
+      person_id: "78215"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lili Adler"
+      performer: "Kate Arrington"
+      person_id: "61983"
+      covers: null
+      start: null
+      end: null
+    - character: "Olivia Shaw"
+      performer: "Harriett D Foy"
+      person_id: "43612"
+      covers: null
+      start: null
+      end: null
+    - character: "Eva Adler"
+      performer: "Patricia Hodges"
+      person_id: "87010"
+      covers: null
+      start: null
+      end: null
+    - character: "Gil Harbison; Nick Lockridge"
+      performer: "John Wernke"
+      person_id: "58815"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,6 +111,42 @@ people:
       role: "director"
       name: "David Grindley"
       person_id: "21797"
+    - department: "direction"
+      role: "Director"
+      name: "David Grindley"
+      person_id: "21797"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Rachel Slaven"
+      person_id: "90877"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Associate Artistic Director"
+      name: "Mandy Greenfield"
+      person_id: "71853"
     - department: "design"
       role: "sound designer"
       name: "Darron L West"
@@ -78,11 +159,76 @@ people:
       role: "lighting designer"
       name: "Mark McCullough"
       person_id: "74723"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark McCullough"
+      person_id: "74723"
+    - department: "design"
+      role: "Sound Design"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Matthew Hubbs"
+      person_id: "76708"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Bradley King"
+      person_id: "12615"
   producers:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
-  crew: []
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+  crew:
+    - role: "Production Manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "Production Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "Stage Manager"
+      name: "Justin Scribner"
+      person_id: "61599"
+    - role: "Associate Production Manager"
+      name: "Philip Naudé"
+      person_id: "89805"
+    - role: "Assistant Production Manager"
+      name: "Kelsey Martinez"
+      person_id: "pbp-kelseymartinez"
   orchestra: []
   replacements: []
 box_office:
@@ -173,12 +319,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -214,8 +357,9 @@ The American Plan is a play by Richard Greenberg, which ran both Off-Broadway in
 | --- | --- |
 | Opened | 2009-01-22 |
 | Previewed from | 2009-01-02 |
+| Previews | 22 |
 | Closed | 2009-03-22 |
-| Performances | unknown |
+| Performances | 70 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -230,6 +374,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Eva | Lily Rabe |
+| Eva Adler | Mercedes Ruehl |
+| Gil Harbison | Austin Lysy |
+| Lili Adler | Lily Rabe |
 | Lily Adler | Mercedes Ruehl |
 | Nick Lockridge | Kieran Campion |
 | Olivia Shaw | Brenda Pressley |
@@ -238,7 +385,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eva Adler | Patricia Hodges | Understudy/Swing |
+| Gil Harbison; Nick Lockridge | John Wernke | Understudy/Swing |
+| Lili Adler | Kate Arrington | Understudy/Swing |
+| Olivia Shaw | Harriett D Foy | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -248,12 +404,31 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Lynne Meadow |
+| Assistant Director | Rachel Slaven |
+| Director | David Grindley |
+| Fight Director | Thomas Schall |
+| MTC Associate Artistic Director | Mandy Greenfield |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Jill Turner Lloyd |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | director | David Grindley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Bradley King |
+| Assistant Scenic Designer | Christine Peters |
+| Associate Costume Designer | Patrick Bevilacqua |
+| Associate Scenic Designer | Jesse Poleshuck |
+| Associate Sound Designer | Matthew Hubbs |
+| Costume Design | Jonathan Fensom |
+| Lighting Design | Mark McCullough |
+| Scenic Design | Jonathan Fensom |
+| Sound Design | Bray Poor, Darron L West |
+| Wig Design | Tom Watson |
 | lighting designer | Mark McCullough |
 | production designer | Jonathan Fensom |
 | sound designer | Darron L West |
@@ -262,6 +437,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Lindsey Sag |
+| Company Manager | Seth Shepsle |
+| Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver |
+| Producer | Manhattan+Theatre+Club |
 | advertising | Inc. Spotco |
 | casting | Nancy Piccione |
 | company manager | Seth Shepsle |
@@ -272,7 +454,13 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Production Manager | Kelsey Martinez |
+| Associate Production Manager | Philip Naudé |
+| Production Manager | Kurt Gardner |
+| Production Stage Manager | Laurie Goldfeder |
+| Stage Manager | Justin Scribner |
 
 ## Orchestra
 
@@ -282,6 +470,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Consultant | Kate Wilson |
+| Playwright | Richard Greenberg |
+| Production Photographer | Carol Rosegg |
 | playwright | Richard Greenberg |
 
 ## Box Office
@@ -315,14 +506,10 @@ In 1960 Eva Adler, who is a widow, has a vacation home in the Catskill Mountains
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

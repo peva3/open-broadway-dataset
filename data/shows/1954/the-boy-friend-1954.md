@@ -227,7 +227,148 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "John Perri"
+      person_id: "58331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Mickey Calin"
+      person_id: "79477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lolita; Fay"
+      performer: "Stella Claire"
+      person_id: "101047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susanne"
+      performer: "Lyn Connorty"
+      person_id: "70354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Marge Ellis"
+      person_id: "72751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Brockhurst"
+      performer: "Moyna MacGill"
+      person_id: "81996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Phoebe Mackay"
+      person_id: "89978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Berkley Marsh"
+      person_id: "9545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcel; Pepe"
+      performer: "Joe Milan"
+      person_id: "56430"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Percival Browne"
+      performer: "Leonard Ceeley"
+      person_id: "66357"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy"
+      performer: "Lyn Connorty"
+      person_id: "70354"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Douglas Deane"
+      person_id: "25657"
+      covers: null
+      start: null
+      end: null
+    - character: "Hortense"
+      performer: "Marge Ellis"
+      person_id: "72751"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Dubonnet"
+      performer: "Rose Ingraham"
+      person_id: "96135"
+      covers: null
+      start: null
+      end: null
+    - character: "Pierre"
+      performer: "Vincent Lynne"
+      person_id: "107443"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Brockhurst"
+      performer: "Phoebe Mackay"
+      person_id: "89978"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy"
+      performer: "Berkley Marsh"
+      person_id: "9545"
+      covers: null
+      start: null
+      end: null
+    - character: "Dulcie; Fay; Lolita; Maisie"
+      performer: "Millicent Martin"
+      person_id: "79987"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby Van Husen"
+      performer: "Jerry Newby"
+      person_id: "54996"
+      covers: null
+      start: null
+      end: null
+    - character: "Alphonse"
+      performer: "John Perri"
+      person_id: "58331"
+      covers: null
+      start: null
+      end: null
+    - character: "Polly"
+      performer: "Deborah Remsen"
+      person_id: "22707"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcel; Pepe"
+      performer: "Buddy Schwab"
+      person_id: "13440"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -243,6 +384,22 @@ people:
       role: "orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Musical Director"
+      name: "Anton Coppola"
+      person_id: "6315"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul McGrane"
+      person_id: "87831"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Charles L Cooke"
+      person_id: "16590"
     - department: "direction"
       role: "choreographer"
       name: "John Heawood"
@@ -251,10 +408,42 @@ people:
       role: "director"
       name: "Vida Hope"
       person_id: "107337"
+    - department: "direction"
+      role: "Director"
+      name: "Vida Hope"
+      person_id: "107337"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Heawood"
+      person_id: "57687"
     - department: "design"
       role: "hair designer"
       name: "Ron De Mann"
       person_id: "95612"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Reginald Wooley"
+      person_id: "92070"
+    - department: "design"
+      role: "Costume Design"
+      name: "Reginald Wooley"
+      person_id: "92070"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Supervising Scenic Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Supervising Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Supervising Costume Designer"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
   producers:
     - role: "producer"
       name: "Feuer  Martin"
@@ -262,6 +451,15 @@ people:
     - role: "associate producer"
       name: "Monty Shaff"
       person_id: "81760"
+    - role: "Producer"
+      name: "Feuer &amp; Martin"
+      person_id: "pbp-feuerampmartin"
+    - role: "Associate Producer"
+      name: "Monty Shaff"
+      person_id: "81760"
+    - role: "Associate Producer"
+      name: "Arthur Lewis"
+      person_id: "7145"
   crew:
     - role: "production stage manager"
       name: "David Kanter"
@@ -272,8 +470,39 @@ people:
     - role: "assistant stage manager"
       name: "Marge Ellis"
       person_id: "72751"
+    - role: "Production Stage Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Stage Manager"
+      name: "Charles Pratt Jr."
+      person_id: "16849"
+    - role: "Assistant Stage Manager"
+      name: "Marge Ellis"
+      person_id: "72751"
+    - role: "Production Stage Manager"
+      name: "David Kanter"
+      person_id: "21898"
+    - role: "Stage Manager"
+      name: "Herman Magidson"
+      person_id: "46818"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mickey Calin"
+      person_id: "79477"
+      character: "Alphonse"
+    - role: "Replacement Performer"
+      name: "George Hall"
+      person_id: "38858"
+      character: "Lord Brockhurst"
+    - role: "Replacement Performer"
+      name: "Jimmy Alex"
+      person_id: "55634"
+      character: "Pierre"
+    - role: "Replacement Performer"
+      name: "Helen Clayton"
+      person_id: "45083"
+      character: "Polly"
 box_office:
   source: null
   first_week: null
@@ -303,11 +532,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -345,6 +572,7 @@ The original score and manuscripts for the script and lyrics can be found in Wil
 | --- | --- |
 | Opened | 1954-09-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-11-26 |
 | Performances | 485 |
 | Intermissions | 1 |
@@ -372,12 +600,18 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Phoebe Mackay |
 | Fay/Lolita | Stella Claire |
 | Gendarme | Douglas Deane |
+| Guest | Marge Ellis |
+| Guest | Mickey Calin |
+| Guest | Phoebe Mackay |
 | Hortense | Paulette Girard |
+| Lady Brockhurst | Moyna MacGill |
+| Lolita; Fay | Stella Claire |
 | Lord Brockhurst | Geoffrey Hibbert |
 | Madame Dubonnet | Rose Ingraham |
 | Madame Dubonnet | Ruth Altman |
 | Maisie | Ann Wakefield |
 | Marcel | Joe Milan |
+| Marcel; Pepe | Joe Milan |
 | Monica | Berkley Marsh |
 | Nancy | Millicent Martin |
 | Percival Browne | Eric Berry |
@@ -386,19 +620,48 @@ No pre-Broadway engagement recorded.
 | Pierre | Jerry Newby |
 | Polly | Deborah Remsen |
 | Polly | Julie Andrews |
+| Susanne | Lyn Connorty |
 | Tony | John Hewer |
+| Unnamed role | John Perri |
+| Unnamed role | Berkley Marsh |
 | Waiter | Lyn Robert |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alphonse | John Perri | Understudy/Swing |
+| Bobby Van Husen | Jerry Newby | Understudy/Swing |
+| Dulcie; Fay; Lolita; Maisie | Millicent Martin | Understudy/Swing |
+| Hortense | Marge Ellis | Understudy/Swing |
+| Lady Brockhurst | Phoebe Mackay | Understudy/Swing |
+| Madame Dubonnet | Rose Ingraham | Understudy/Swing |
+| Marcel; Pepe | Buddy Schwab | Understudy/Swing |
+| Nancy | Lyn Connorty | Understudy/Swing |
+| Nancy | Berkley Marsh | Understudy/Swing |
+| Percival Browne | Leonard Ceeley | Understudy/Swing |
+| Pierre | Vincent Lynne | Understudy/Swing |
+| Polly | Deborah Remsen | Understudy/Swing |
+| Tony | Douglas Deane | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alphonse | Mickey Calin | Replacement Performer |
+| Lord Brockhurst | George Hall | Replacement Performer |
+| Pierre | Jimmy Alex | Replacement Performer |
+| Polly | Helen Clayton | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Paul McGrane |
+| Musical Director | Anton Coppola |
+| Orchestrations | Charles L Cooke, Ted Royal |
 | conductor | Paul McGrane |
 | musical director | Anton Coppola |
 | orchestrator | Ted Royal |
@@ -407,6 +670,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | John Heawood |
+| Director | Vida Hope |
 | choreographer | John Heawood |
 | director | Vida Hope |
 
@@ -414,12 +679,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Reginald Wooley |
+| Hair Design | Ronald Demann |
+| Scenic Design | Reginald Wooley |
+| Supervising Costume Designer | Robert Mackintosh |
+| Supervising Lighting Designer | Feder |
+| Supervising Scenic Designer | Feder |
 | hair designer | Ron De Mann |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Arthur Lewis, Monty Shaff |
+| Casting | Ira Bernstein |
+| Company Manager | Michael Goldreyer |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson, Robert Ganshaw |
+| Producer | Feuer &amp; Martin |
 | associate producer | Monty Shaff |
 | company manager | Michael Goldreyer |
 | general press representative | Karl Bernstein |
@@ -430,6 +707,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Marge Ellis |
+| Production Stage Manager | David Kanter, Ira Bernstein |
+| Stage Manager | Charles Pratt Jr., Herman Magidson |
 | assistant stage manager | Marge Ellis |
 | production stage manager | David Kanter |
 | stage manager | Herman Magidson |
@@ -442,6 +722,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Sandy Wilson |
+| Dance Captain | Merritt Thompson |
+| Lyrics | Sandy Wilson |
+| Music | Sandy Wilson |
+| Music Contractor | Louis Topper |
 | bookwriter | Sandy Wilson |
 | costumes (supervision) | "ii" Robert Mackintosh |
 | dance captain | Merritt Thompson |
@@ -474,14 +759,13 @@ At the ball, Bobby and the three boys propose to Maisie and the three girls, but
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

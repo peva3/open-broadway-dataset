@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Don Juan"
+      performer: "Alfred A Hesse"
+      person_id: "2855"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,16 +143,31 @@ people:
       role: "composer (incidental music)"
       name: "Lillian Wood Krob"
       person_id: "67594"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lillian Wood Krob"
+      person_id: "67594"
     - department: "direction"
       role: "director (staging)"
+      name: "Robert Milton"
+      person_id: "94552"
+    - department: "direction"
+      role: "Staging"
       name: "Robert Milton"
       person_id: "94552"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
   producers:
     - role: "producer"
+      name: "Jack Small"
+      person_id: "50659"
+    - role: "Producer"
       name: "Jack Small"
       person_id: "50659"
   crew: []
@@ -213,6 +235,7 @@ sources:
 | --- | --- |
 | Opened | 1940-03-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-03-02 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -233,6 +256,7 @@ No pre-Broadway engagement recorded.
 | Baroness Maude De Rossi | Marion Mill |
 | Captain Applegate | Dennis Hoey |
 | Cornelia Lauren | Vera Allen |
+| Don Juan | Alfred A Hesse |
 | Don Juan | Alfred Hesse |
 | Jeffrey Brandt | Russell Hardie |
 | Margaret Eaves | Edith King |
@@ -249,28 +273,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lillian Wood Krob |
 | composer (incidental music) | Lillian Wood Krob |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Milton |
 | director (staging) | Robert Milton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Small |
 | producer | Jack Small |
 
 ## Stage Crew
@@ -285,6 +317,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Andrew Rosenthal |
 | playwright | Andrew Rosenthal |
 
 ## Box Office

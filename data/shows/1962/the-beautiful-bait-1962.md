@@ -29,7 +29,224 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Introductory Remarks"
+      performer: "Miss Wang Ching-Chi"
+      person_id: "pbp-misswangchingchi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prime Minister Tung Cho"
+      performer: "Chen Fu-wen"
+      person_id: "pbp-chenfuwen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "His General, Li-Pu (as warrior)"
+      performer: "Chang Fu-chien"
+      person_id: "pbp-changfuchien"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "His General, Li-Pu (as courtier); The Generals"
+      performer: "Tsao Fu-yung"
+      person_id: "pbp-tsaofuyung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Li-Pu's Groom"
+      performer: "Hsieh Fu-hsin"
+      person_id: "pbp-hsiehfuhsin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garrison Commander"
+      performer: "Lin Fu-chi"
+      person_id: "pbp-linfuchi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wang Yun, the Elder Statesman"
+      performer: "Feh Fu-yung"
+      person_id: "pbp-fehfuyung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiao Ch'an, his maid"
+      performer: "Miss Wang Fu-jung"
+      person_id: "pbp-misswangfujung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chang Wen, a minister; The Generals"
+      performer: "Cheng Fu-hsiao"
+      person_id: "pbp-chengfuhsiao"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Adjutant"
+      performer: "Feng Fu-hua"
+      person_id: "pbp-fengfuhua"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Courier"
+      performer: "Hsiao Fu-shan"
+      person_id: "pbp-hsiaofushan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Generals"
+      performer: "Ke Fu-chung"
+      person_id: "pbp-kefuchung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Generals"
+      performer: "Fan Fu-chih"
+      person_id: "pbp-fanfuchih"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Generals"
+      performer: "Liu Fu-chiang"
+      person_id: "pbp-liufuchiang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Generals"
+      performer: "Chen Fu-Ping"
+      person_id: "pbp-chenfuping"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Generals"
+      performer: "Tsao Fu-kuo"
+      person_id: "pbp-tsaofukuo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "His Orderly"
+      performer: "Mao Fu-chieh"
+      person_id: "pbp-maofuchieh"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Maid"
+      performer: "Chen Fu-chin"
+      person_id: "pbp-chenfuchin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Maid"
+      performer: "Sun Fu-ping"
+      person_id: "pbp-sunfuping"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Maid"
+      performer: "Chao Fu-fen"
+      person_id: "pbp-chaofufen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Maid"
+      performer: "Ho Fu-chen"
+      person_id: "pbp-hofuchen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier"
+      performer: "Wang Fu-ching"
+      person_id: "pbp-wangfuching"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier"
+      performer: "Wang Fu-hsiang"
+      person_id: "pbp-wangfuhsiang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier"
+      performer: "Yan Fu-chun"
+      person_id: "pbp-yanfuchun"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier"
+      performer: "Miss Fun Fu-yun"
+      person_id: "pbp-missfunfuyun"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musicians"
+      performer: "Chen Hui-pe"
+      person_id: "pbp-chenhuipe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musicians"
+      performer: "Yu Fu-hsin"
+      person_id: "pbp-yufuhsin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musicians"
+      performer: "Tsao Chun ling"
+      person_id: "106280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musicians"
+      performer: "Wu Teh-kwei"
+      person_id: "pbp-wutehkwei"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musicians"
+      performer: "Lin Hua-ming"
+      person_id: "pbp-linhuaming"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musicians"
+      performer: "Yang Fu-chun"
+      person_id: "pbp-yangfuchun"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -38,11 +255,27 @@ people:
       role: "director"
       name: "Tsao Chun ling"
       person_id: "106280"
+    - department: "direction"
+      role: "Director"
+      name: "Tsao Chun ling"
+      person_id: "106280"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+    - role: "Producer"
+      name: "China Institute of America"
+      person_id: "pbp-chinainstituteofamerica"
+    - role: "Producer"
+      name: "Wang Chen tsu"
+      person_id: "109419"
+  crew:
+    - role: "Stage Manager"
+      name: "Dan Butt"
+      person_id: "pbp-danbutt"
+    - role: "Stage Manager"
+      name: "Lin Hua-ming"
+      person_id: "pbp-linhuaming"
   orchestra: []
   replacements: []
 box_office:
@@ -74,16 +307,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -109,6 +339,7 @@ sources:
 | --- | --- |
 | Opened | 1962-11-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-11-18 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -122,11 +353,49 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| A Courier | Hsiao Fu-shan |
+| An Adjutant | Feng Fu-hua |
+| Chang Wen, a minister; The Generals | Cheng Fu-hsiao |
+| Courtier | Miss Fun Fu-yun |
+| Courtier | Wang Fu-ching |
+| Courtier | Wang Fu-hsiang |
+| Courtier | Yan Fu-chun |
+| Dancing Maid | Chao Fu-fen |
+| Dancing Maid | Chen Fu-chin |
+| Dancing Maid | Ho Fu-chen |
+| Dancing Maid | Sun Fu-ping |
+| Garrison Commander | Lin Fu-chi |
+| His General, Li-Pu (as courtier); The Generals | Tsao Fu-yung |
+| His General, Li-Pu (as warrior) | Chang Fu-chien |
+| His Orderly | Mao Fu-chieh |
+| Introductory Remarks | Miss Wang Ching-Chi |
+| Li-Pu's Groom | Hsieh Fu-hsin |
+| Musicians | Tsao Chun ling |
+| Musicians | Chen Hui-pe |
+| Musicians | Lin Hua-ming |
+| Musicians | Wu Teh-kwei |
+| Musicians | Yang Fu-chun |
+| Musicians | Yu Fu-hsin |
+| Prime Minister Tung Cho | Chen Fu-wen |
+| The Generals | Chen Fu-Ping |
+| The Generals | Fan Fu-chih |
+| The Generals | Ke Fu-chung |
+| The Generals | Liu Fu-chiang |
+| The Generals | Tsao Fu-kuo |
+| Tiao Ch'an, his maid | Miss Wang Fu-jung |
+| Wang Yun, the Elder Statesman | Feh Fu-yung |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -136,6 +405,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tsao Chun ling |
 | director | Tsao Chun ling |
 
 ## Design
@@ -146,11 +416,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John H. Wilson |
+| Press Representative | Barry Hyams, Robert Larkin |
+| Producer | China Institute of America, Wang Chen tsu |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Dan Butt, Lin Hua-ming |
 
 ## Orchestra
 
@@ -158,7 +433,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| American Production Supervisor | Thomas R Skelton |
 
 ## Box Office
 
@@ -179,17 +456,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

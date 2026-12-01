@@ -14,7 +14,7 @@ dates:
   opening: "1975-11-06"
   closing: "1975-12-28"
 counts:
-  previews: null
+  previews: 3
   performances: 42
   intermissions: 1
 runtime_minutes: null
@@ -276,7 +276,226 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble"
+      performer: "Guy Allen"
+      person_id: "42304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Don Coleman"
+      person_id: "pbp-doncoleman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Dodd"
+      person_id: "92666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Terry Gene"
+      person_id: "103540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pat Gideon"
+      person_id: "86797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Clerk; Ensemble"
+      performer: "Ray Gilbert"
+      person_id: "91516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann Givin"
+      person_id: "pbp-anngivin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Goeddertz"
+      person_id: "16357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Judge"
+      performer: "Ted Goodridge"
+      person_id: "103210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Rose"
+      performer: "Birdie M Hale"
+      person_id: "11655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ermengarde; Horse"
+      performer: "Karen Hubbard"
+      person_id: "61790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gwen Humble"
+      person_id: "42406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clark James"
+      person_id: "18716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Maxon"
+      person_id: "92968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Neal"
+      person_id: "16779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambrose Kemper; Ensemble"
+      performer: "Howard Porter"
+      person_id: "47511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ken Rogers"
+      person_id: "63226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ernestina"
+      performer: "Bessye Ruth Scott"
+      person_id: "10273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sachi Shimizu"
+      person_id: "97746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Teddy Williams"
+      person_id: "103367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rudolph"
+      performer: "Jonathan Wynne"
+      person_id: "59223"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Horse"
+      performer: "Kathy Jennings"
+      person_id: "62722"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge; Rudolph"
+      performer: "Guy Allen"
+      person_id: "42304"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernestina; Mrs. Rose"
+      performer: "Lisa Brown"
+      person_id: "67964"
+      covers: null
+      start: null
+      end: null
+    - character: "Court Clerk"
+      performer: "Don Coleman"
+      person_id: "pbp-doncoleman"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene Molloy"
+      performer: "Pat Gideon"
+      person_id: "86797"
+      covers: null
+      start: null
+      end: null
+    - character: "Horace Vandergelder"
+      performer: "Ted Goodridge"
+      person_id: "103210"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Dolly Gallagher Levi"
+      performer: "Birdie M Hale"
+      person_id: "11655"
+      covers: null
+      start: null
+      end: null
+    - character: "Minnie Fay"
+      performer: "Gwen Humble"
+      person_id: "42406"
+      covers: null
+      start: null
+      end: null
+    - character: "Ermengarde"
+      performer: "Eulaulá Jennings"
+      person_id: "32529"
+      covers: null
+      start: null
+      end: null
+    - character: "Ambrose Kemper"
+      performer: "Ken Rogers"
+      person_id: "63226"
+      covers: null
+      start: null
+      end: null
+    - character: "Barnaby Tucker"
+      performer: "Teddy Williams"
+      person_id: "103367"
+      covers: null
+      start: null
+      end: null
+    - character: "Cornelius Hackl"
+      performer: "Jonathan Wynne"
+      person_id: "59223"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -292,6 +511,10 @@ people:
       role: "lyricist"
       name: "Jerry Herman"
       person_id: "54944"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alfonso Cavaliere"
+      person_id: "2838"
     - department: "direction"
       role: "choreographer (recreation)"
       name: "Jack Craig"
@@ -300,8 +523,24 @@ people:
       role: "director"
       name: "Lucia Victor"
       person_id: "69772"
+    - department: "direction"
+      role: "Director"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - department: "direction"
+      role: "Original Direction and Choreography"
+      name: "Gower Champion"
+      person_id: "41384"
     - department: "design"
       role: "lighting designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
   producers:
@@ -311,6 +550,9 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Producer"
+      name: "Robert Cherin"
+      person_id: "93875"
   crew:
     - role: "production stage manager"
       name: "Kenneth Porter"
@@ -321,6 +563,15 @@ people:
     - role: "stage manager"
       name: "Robert Vandergriff"
       person_id: "94924"
+    - role: "Production Stage Manager"
+      name: "Kenneth Porter"
+      person_id: "63421"
+    - role: "Stage Manager"
+      name: "Robert Vandergriff"
+      person_id: "94924"
+    - role: "Assistant Stage Manager"
+      name: "Richard Maxon"
+      person_id: "92968"
   orchestra: []
   replacements: []
 box_office:
@@ -352,11 +603,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -392,6 +641,7 @@ Hello, Dolly! debuted at the Fisher Theater in Detroit on November 18, 1963, dir
 | --- | --- |
 | Opened | 1975-11-06 |
 | Previewed from | — |
+| Previews | 3 |
 | Closed | 1975-12-28 |
 | Performances | 42 |
 | Intermissions | 1 |
@@ -407,20 +657,36 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ambrose Kemper; Ensemble | Howard Porter |
 | Barnaby Tucker | Grenoldo Frazier |
 | Cornelius Hackl | Terrence Emanuel |
 | Court Clerk | Ray Gilbert |
+| Court Clerk; Ensemble | Ray Gilbert |
 | Dance Alternate | Lisa Brown |
 | Dance Alternate | Ron Crofoot |
 | Ensemble | Bessye Ruth Scott |
+| Ensemble | Teddy Williams |
+| Ensemble | Terry Gene |
+| Ensemble | Charles Goeddertz |
+| Ensemble | Charles Neal |
+| Ensemble | Clark James |
 | Ensemble | David Staller |
 | Ensemble | Eulaulá Jennings |
 | Ensemble | Francie Mendenhall |
+| Ensemble | Guy Allen |
+| Ensemble | Gwen Humble |
 | Ensemble | Howard Porter |
 | Ensemble | James Kennon Wilson |
 | Ensemble | Jimmy Rivers |
 | Ensemble | Jonathan Wynne |
+| Ensemble | Ken Rogers |
+| Ensemble | Pat Gideon |
+| Ensemble | Richard Dodd |
+| Ensemble | Richard Maxon |
+| Ensemble | Sachi Shimizu |
 | Ensemble | Sally Benoit |
+| Ensemble | Ann Givin |
+| Ensemble | Don Coleman |
 | Ensemble/Other Roles | Teddy Williams |
 | Ensemble/Other Roles | Terry Gene |
 | Ensemble/Other Roles | Charles Goeddertz |
@@ -434,6 +700,11 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Richard Dodd |
 | Ensemble/Other Roles | Richard Maxon |
 | Ensemble/Other Roles | Sachi Shimizu |
+| Ensemble; Ermengarde; Horse | Karen Hubbard |
+| Ensemble; Ernestina | Bessye Ruth Scott |
+| Ensemble; Judge | Ted Goodridge |
+| Ensemble; Mrs. Rose | Birdie M Hale |
+| Ensemble; Rudolph | Jonathan Wynne |
 | Horace Vandergelder | Billy Daniels |
 | Horace Vandergelder | "ii" Billy Daniels |
 | Horse | Karen Hubbard |
@@ -447,12 +718,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ambrose Kemper | Ken Rogers | Understudy/Swing |
+| Barnaby Tucker | Teddy Williams | Understudy/Swing |
+| Cornelius Hackl | Jonathan Wynne | Understudy/Swing |
+| Court Clerk | Don Coleman | Understudy/Swing |
+| Ermengarde | Eulaulá Jennings | Understudy/Swing |
+| Ernestina; Mrs. Rose | Lisa Brown | Understudy/Swing |
+| Horace Vandergelder | Ted Goodridge | Understudy/Swing |
+| Horse | Kathy Jennings | Understudy/Swing |
+| Irene Molloy | Pat Gideon | Understudy/Swing |
+| Judge; Rudolph | Guy Allen | Understudy/Swing |
+| Minnie Fay | Gwen Humble | Understudy/Swing |
+| Mrs. Dolly Gallagher Levi | Birdie M Hale | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Alfonso Cavaliere |
 | composer/lyricist (additional) | Charles Strouse |
 | lyricist | Jerry Herman |
 | musical director | Al Cavaliere |
@@ -461,6 +750,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lucia Victor |
+| Original Direction and Choreography | Gower Champion |
 | choreographer (recreation) | Jack Craig |
 | director | Lucia Victor |
 
@@ -468,12 +759,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | John Gleason |
+| Scenic Design | Oliver Smith |
 | lighting designer | John Gleason |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Edward H Davis, Norman E Rothstein, Theatre Now, Inc., William C. Cohen |
+| General Press Representative | Betty Lee Hunt Associates, Inc. |
+| Producer | Robert Cherin |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Norman E Rothstein |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -484,6 +781,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Maxon |
+| Production Stage Manager | Kenneth Porter |
+| Stage Manager | Robert Vandergriff |
 | assistant stage manager | Richard Maxon |
 | production stage manager | Kenneth Porter |
 | stage manager | Robert Vandergriff |
@@ -496,6 +796,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play "The Matchmaker" | Thornton Wilder |
+| Book | Michael Stewart |
+| Costume Supervisor | Robert Pusilo |
+| Dance Captain | Ron Crofoot |
+| Dances recreated | Jack Craig |
+| Lyrics | Jerry Herman |
+| Music | Jerry Herman |
+| Produced in Association with | Theatre Now, Inc. |
+| Production Supervisor | Mitch Miller |
 | bookwriter | Michael Stewart |
 | costumes supervisor | Robert Pusilo |
 | dance captain | Ron Crofoot |
@@ -521,14 +830,13 @@ Sources: Tams-Witmark Guide to Musical Theatre Masterworks Broadway
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

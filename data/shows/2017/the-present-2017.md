@@ -13,8 +13,8 @@ dates:
   opening: "2017-01-08"
   closing: "2017-03-19"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 81
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -142,7 +142,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Anna"
+      performer: "Cate Blanchett"
+      person_id: "15295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexei"
+      performer: "Martin Jacobs"
+      person_id: "75282"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mikhail"
+      performer: "Toby Schmitz"
+      person_id: "105196"
+      covers: null
+      start: null
+      end: null
+    - character: "Nikolai"
+      performer: "Eamon Farren"
+      person_id: "26335"
+      covers: null
+      start: null
+      end: null
+    - character: "Osip; Kirill; Dimitri; Sergei; Nikolai"
+      performer: "Daniel Frith"
+      person_id: "20926"
+      covers: null
+      start: null
+      end: null
+    - character: "Yegor; Alexei; Ivan"
+      performer: "C David Johnson"
+      person_id: "13713"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria; Sophia; Sasha"
+      performer: "Morgan Hallett"
+      person_id: "81795"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -150,10 +194,30 @@ people:
       role: "sound designer and composer"
       name: "Stefan Gregory"
       person_id: "101016"
+    - department: "music"
+      role: "Composer and Sound Design"
+      name: "Stefan Gregory"
+      person_id: "101016"
     - department: "direction"
       role: "director"
       name: "John Crowley"
       person_id: "57191"
+    - department: "direction"
+      role: "Director"
+      name: "John Crowley"
+      person_id: "57191"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Andrew Britt"
+      person_id: "4656"
+    - department: "direction"
+      role: "U.S. Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Artistic Director, Sydney Theatre Company"
+      name: "Kip Williams"
+      person_id: "pbp-kipwilliams"
     - department: "design"
       role: "set and costume designer"
       name: "Alice Babidge"
@@ -162,6 +226,34 @@ people:
       role: "lighting designer"
       name: "Nick Schlieper"
       person_id: "84712"
+    - department: "design"
+      role: "Scenic and Costume Design"
+      name: "Alice Babidge"
+      person_id: "3140"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Nick Schlieper"
+      person_id: "84712"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "associate producer"
       name: "Kevin Emrick"
@@ -172,7 +264,49 @@ people:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
-  crew: []
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Sydney Theatre Company"
+      person_id: "pbp-sydneytheatrecompany"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "John Gore"
+      person_id: "pbp-johngore"
+    - role: "Producer"
+      name: "Jimter Productions LLC"
+      person_id: "pbp-jimterproductionsllc"
+    - role: "Associate Producer"
+      name: "Kevin Emrick"
+      person_id: "63635"
+    - role: "Executive Producer"
+      name: "Rachael Azzopardi"
+      person_id: "pbp-rachaelazzopardi"
+    - role: "Executive Producer"
+      name: "Patrick McIntyre"
+      person_id: "87230"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "Stage Manager"
+      name: "Glynn David Turner"
+      person_id: "41180"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -282,11 +416,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -314,8 +445,9 @@ sources:
 | --- | --- |
 | Opened | 2017-01-08 |
 | Previewed from | 2016-12-17 |
+| Previews | 22 |
 | Closed | 2017-03-19 |
-| Performances | unknown |
+| Performances | 81 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
@@ -329,7 +461,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alexei | Martin Jacobs |
 | Alexi | Martin Jacobs |
+| Anna | Cate Blanchett |
 | Anna Petrovna | Cate Blanchett |
 | Dimitri | Brandon McClelland |
 | Ivan | Marshall Napier |
@@ -350,24 +484,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Maria; Sophia; Sasha | Morgan Hallett | Understudy/Swing |
+| Mikhail | Toby Schmitz | Understudy/Swing |
+| Nikolai | Eamon Farren | Understudy/Swing |
+| Osip; Kirill; Dimitri; Sergei; Nikolai | Daniel Frith | Understudy/Swing |
+| Yegor; Alexei; Ivan | C David Johnson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer and Sound Design | Stefan Gregory |
 | sound designer and composer | Stefan Gregory |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Sydney Theatre Company | Kip Williams |
+| Assistant Director | Andrew Britt |
+| Director | John Crowley |
+| U.S. Fight Director | Thomas Schall |
 | director | John Crowley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | China Lee |
+| Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Designer | Jerome Martin |
+| Associate Sound Designer | Drew Levy, Tony Smolenski IV |
+| Lighting Design | Nick Schlieper |
+| Scenic and Costume Design | Alice Babidge |
 | lighting designer | Nick Schlieper |
 | set and costume designer | Alice Babidge |
 
@@ -375,6 +530,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Kevin Emrick |
+| Australian Casting | Serena Hill |
+| Company Manager | Susan Brumley |
+| Executive Producer | Patrick McIntyre, Rachael Azzopardi |
+| General Manager | David Turner |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Kelly Guiod, Susanne Tighe |
+| Producer | Jimter Productions LLC, John Gore, Jon B Platt, Robert G Bartner, Ruth Hendel, Scott M. Delman, Stuart Thompson, Sydney Theatre Company, The Shubert Organization |
+| U.S. Casting | Daniel Swee |
 | associate producer | Kevin Emrick |
 | company manager | Susan Brumley |
 | executive producer | Patrick McIntyre |
@@ -383,7 +548,10 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Kristen Harris |
+| Stage Manager | Glynn David Turner |
 
 ## Orchestra
 
@@ -396,6 +564,14 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Daniel Frith |
+| From <i>Platonov</i>, written by | Anton Chekhov |
+| General Management | Thompson Turner Productions, Toni Marie Davis |
+| Playwright | Andrew Upton |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Stage Management Consultant | Georgia Gilbert |
+| Voice & Text Coach | Charmian Gradwell |
 | author | Andrew Upton |
 
 ## Box Office
@@ -429,14 +605,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

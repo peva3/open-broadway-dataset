@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1950-11-24"
+      end: "1953-11-28"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1950-11-24"
-        end: "1953-11-28"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -296,7 +296,182 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Norwood Smith"
+      person_id: "85557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Hight"
+      person_id: "pbp-susanhight"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marian Burke"
+      person_id: "73187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Iva Withers"
+      person_id: "49087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julie Oshins"
+      person_id: "61229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arvide Abernathy"
+      performer: "Pat Rooney"
+      person_id: "86859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Prince"
+      person_id: "50573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Brannigan"
+      performer: "Paul Reed"
+      person_id: "87933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Ahearne"
+      person_id: "105273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Al Nesor"
+      person_id: "1646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angie the Ox; Singer"
+      performer: "Tony Gardell"
+      person_id: "105890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey Biltmore; Singer"
+      performer: "Bern Hoffman"
+      person_id: "9553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priscilla; Singer"
+      performer: "Christine Matsios"
+      person_id: "17948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calvin"
+      performer: "Paul Migan"
+      person_id: "87846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Waiter"
+      performer: "Joe Milan"
+      person_id: "56430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agatha"
+      performer: "Marjorie Oldroyd"
+      person_id: "74466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Drunk"
+      performer: "Eddie Phillips"
+      person_id: "26799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Buddy Schwab"
+      person_id: "13440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mimi"
+      performer: "Beverly Tassoni"
+      person_id: "10967"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Harry the Horse"
+      performer: "Tony Gardell"
+      person_id: "105890"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Jule; Nicely-Nicely Johnson"
+      performer: "Bern Hoffman"
+      person_id: "9553"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Adelaide"
+      performer: "Beverly Lawrence"
+      person_id: "10944"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah Brown"
+      performer: "Christine Matsios"
+      person_id: "17948"
+      covers: null
+      start: null
+      end: null
+    - character: "Benny Southstreet"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Brannigan"
+      performer: "Hal Saunders"
+      person_id: "42934"
+      covers: null
+      start: null
+      end: null
+    - character: "Arvide Abernathy"
+      performer: "Earle Styres"
+      person_id: "26489"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -312,6 +487,14 @@ people:
       role: "orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Musical Director"
+      name: "Irving Actman"
+      person_id: "48714"
+    - department: "music"
+      role: "Vocal Arrangements and Direction"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -320,10 +503,34 @@ people:
       role: "choreographer"
       name: "Michael Kidd"
       person_id: "78848"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "Trew Hocker"
+      person_id: "pbp-trewhocker"
   producers:
     - role: "producer"
       name: "Feuer  Martin"
@@ -331,6 +538,12 @@ people:
     - role: "assistant to the producer"
       name: "Ira Bernstein"
       person_id: "48351"
+    - role: "Assistant to the Producer"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Producer"
+      name: "Feuer &amp; Martin"
+      person_id: "pbp-feuerampmartin"
   crew:
     - role: "production stage manager"
       name: "Henri Caubisens"
@@ -341,8 +554,177 @@ people:
     - role: "assistant stage manager"
       name: "Marge Ellis"
       person_id: "72751"
+    - role: "Production Stage Manager"
+      name: "Henri Caubisens"
+      person_id: "45897"
+    - role: "Stage Manager"
+      name: "James Wicker"
+      person_id: "52299"
+    - role: "Assistant Stage Manager"
+      name: "Marge Ellis"
+      person_id: "72751"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Maria Novotna"
+      person_id: "73127"
+      character: "Agatha; General Matilda B. Cartwright"
+    - role: "Replacement Performer"
+      name: "Suzanne Hanson"
+      person_id: "pbp-suzannehanson"
+      character: "Agatha; General Matilda B. Cartwright"
+    - role: "Replacement Performer"
+      name: "Al Lanti"
+      person_id: "1623"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Chita Rivera"
+      person_id: "17643"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Donn Driver"
+      person_id: "24423"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Alicia Krug"
+      person_id: "3531"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Gene Carrons"
+      person_id: "37910"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jan Kovac"
+      person_id: "52403"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Kenneth Urmston"
+      person_id: "63466"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Lance Avant"
+      person_id: "64549"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Louise Golden"
+      person_id: "69462"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Lynn Bernay"
+      person_id: "70408"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Marc West"
+      person_id: "72067"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Michael Scrittorale"
+      person_id: "79156"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Pat Turner"
+      person_id: "86877"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Paul Gannon"
+      person_id: "87621"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Philip Nasta"
+      person_id: "89804"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Ralph Beaumont"
+      person_id: "90999"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Ralph Linn"
+      person_id: "91110"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Ben Vargas"
+      person_id: "9325"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Scott Merrill"
+      person_id: "99025"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Harriet Talbot"
+      person_id: "pbp-harriettalbot"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jack Warren Konzal"
+      person_id: "pbp-jackwarrenkonzal"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Joan Petrone"
+      person_id: "pbp-joanpetrone"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Loretta Rossi"
+      person_id: "pbp-lorettarossi"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Ann Sparkman"
+      person_id: "pbp-annsparkman"
+      character: "Dancer; Mimi"
+    - role: "Replacement Performer"
+      name: "Gretchen Wyler"
+      person_id: "42091"
+      character: "Dancer; Miss Adelaide"
+    - role: "Replacement Performer"
+      name: "Bob Evans"
+      person_id: "11982"
+      character: "Dancer; Waiter"
+    - role: "Replacement Performer"
+      name: "Peter Gennaro"
+      person_id: "89167"
+      character: "Drunk"
+    - role: "Replacement Performer"
+      name: "Dell Markee"
+      person_id: "pbp-dellmarkee"
+      character: "Harry the Horse"
+    - role: "Replacement Performer"
+      name: "Christine Matsios"
+      person_id: "17948"
+      character: "Mission Band"
+    - role: "Replacement Performer"
+      name: "Jeanne Schlegel"
+      person_id: "54028"
+      character: "Mission Band; Singer; General Matilda B. Cartwright"
+    - role: "Replacement Performer"
+      name: "Maureen McNally"
+      person_id: "77075"
+      character: "Mission Band; Singer; Sarah Brown"
+    - role: "Replacement Performer"
+      name: "Sammy Schwartz"
+      person_id: "pbp-sammyschwartz"
+      character: "Nathan Detroit"
+    - role: "Replacement Performer"
+      name: "Toni Reynolds"
+      person_id: "pbp-tonireynolds"
+      character: "Priscilla; Singer; Sarah Brown"
+    - role: "Replacement Performer"
+      name: "Arthur Ulisse"
+      person_id: "7353"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Neil Chirico"
+      person_id: "84111"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Thomas Reider"
+      person_id: "104725"
+      character: "Singer; Sky Masterson"
+    - role: "Replacement Performer"
+      name: "Ralph Farnworth"
+      person_id: "91056"
+      character: "Singer; Sky Masterson"
+    - role: "Replacement Performer"
+      name: "Edward Chappel"
+      person_id: "27759"
+      character: "Sky Masterson"
 box_office:
   source: null
   first_week: null
@@ -462,18 +844,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -494,7 +871,7 @@ sources:
 
 # Guys and Dolls
 
-*Original musical · opened 24 November 1950 at the Erlanger Theatre, Philadelphia*
+*Original musical · opened 24 November 1950 at the 46th Street Theatre, New York*
 
 ## Summary
 
@@ -509,33 +886,35 @@ inducted into the Grammy Hall of Fame.
 | --- | --- |
 | Opened | 1950-11-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-11-28 |
 | Performances | 1,200 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1950-11-24 | 1953-11-28 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| Agatha | Marjorie Oldroyd |
 | Agatha Mission Band | Margery Oldroyd |
 | Angie the Ox | Tony Gardell |
+| Angie the Ox; Singer | Tony Gardell |
+| Arvide Abernathy | Pat Rooney |
 | Arvide Abernathy | Pat Rooney Sr. |
 | Benny Southstreet | Johnny Silver |
 | Big Jule | B S Pully |
+| Calvin | Paul Migan |
 | Calvin Mission Band | Paul Migan |
 | Dancer | Wana Allison |
 | Dancer | Bud Schwab |
+| Dancer | Buddy Schwab |
 | Dancer | Eddie Phillips |
 | Dancer | Forrest Bonshire |
 | Dancer | Geraldine Delaney |
@@ -547,15 +926,21 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Onna White |
 | Dancer | Peter Gennaro |
 | Dancer | Ruth Vernon |
+| Dancer; Drunk | Eddie Phillips |
+| Dancer; Mimi | Beverly Tassoni |
+| Dancer; Waiter | Joe Milan |
 | General Matilda B. Cartwright | Netta Packer |
 | Harry the Horse | Tom Pedi |
 | Joey Biltmore | Bern Hoffman |
+| Joey Biltmore; Singer | Bern Hoffman |
 | Lieut. Brannigan | Paul Reed |
+| Lt. Brannigan | Paul Reed |
 | Mimi | Beverly Tassoni |
 | Miss Adelaide | Vivian Blaine |
 | Nathan Detroit | Sam Levene |
 | Nicely-Nicely Johnson | Stubby Kaye |
 | Priscilla Mission Band | Christine Matsios |
+| Priscilla; Singer | Christine Matsios |
 | Rusty Charlie | Douglas Deane |
 | Sarah Brown | Isabel Bigley |
 | Singer | Beverly Lawrence |
@@ -565,18 +950,81 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singer | Earle Styres |
 | Singer | Hal Saunders |
 | Sky Masterson | Robert Alda |
+| Unnamed role | Tom Ahearne |
+| Unnamed role | Al Nesor |
+| Unnamed role | Iva Withers |
+| Unnamed role | Jack Prince |
+| Unnamed role | Julie Oshins |
+| Unnamed role | Marian Burke |
+| Unnamed role | Norwood Smith |
+| Unnamed role | Susan Hight |
 | Waiter | Joe Milan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arvide Abernathy | Earle Styres | Understudy/Swing |
+| Benny Southstreet | Carl Nicholas | Understudy/Swing |
+| Big Jule; Nicely-Nicely Johnson | Bern Hoffman | Understudy/Swing |
+| Harry the Horse | Tony Gardell | Understudy/Swing |
+| Lt. Brannigan | Hal Saunders | Understudy/Swing |
+| Miss Adelaide | Beverly Lawrence | Understudy/Swing |
+| Sarah Brown | Christine Matsios | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agatha; General Matilda B. Cartwright | Maria Novotna | Replacement Performer |
+| Agatha; General Matilda B. Cartwright | Suzanne Hanson | Replacement Performer |
+| Dancer | Al Lanti | Replacement Performer |
+| Dancer | Chita Rivera | Replacement Performer |
+| Dancer | Donn Driver | Replacement Performer |
+| Dancer | Alicia Krug | Replacement Performer |
+| Dancer | Gene Carrons | Replacement Performer |
+| Dancer | Jan Kovac | Replacement Performer |
+| Dancer | Kenneth Urmston | Replacement Performer |
+| Dancer | Lance Avant | Replacement Performer |
+| Dancer | Louise Golden | Replacement Performer |
+| Dancer | Lynn Bernay | Replacement Performer |
+| Dancer | Marc West | Replacement Performer |
+| Dancer | Michael Scrittorale | Replacement Performer |
+| Dancer | Pat Turner | Replacement Performer |
+| Dancer | Paul Gannon | Replacement Performer |
+| Dancer | Philip Nasta | Replacement Performer |
+| Dancer | Ralph Beaumont | Replacement Performer |
+| Dancer | Ralph Linn | Replacement Performer |
+| Dancer | Ben Vargas | Replacement Performer |
+| Dancer | Scott Merrill | Replacement Performer |
+| Dancer | Harriet Talbot | Replacement Performer |
+| Dancer | Jack Warren Konzal | Replacement Performer |
+| Dancer | Joan Petrone | Replacement Performer |
+| Dancer | Loretta Rossi | Replacement Performer |
+| Dancer; Mimi | Ann Sparkman | Replacement Performer |
+| Dancer; Miss Adelaide | Gretchen Wyler | Replacement Performer |
+| Dancer; Waiter | Bob Evans | Replacement Performer |
+| Drunk | Peter Gennaro | Replacement Performer |
+| Harry the Horse | Dell Markee | Replacement Performer |
+| Mission Band | Christine Matsios | Replacement Performer |
+| Mission Band; Singer; General Matilda B. Cartwright | Jeanne Schlegel | Replacement Performer |
+| Mission Band; Singer; Sarah Brown | Maureen McNally | Replacement Performer |
+| Nathan Detroit | Sammy Schwartz | Replacement Performer |
+| Priscilla; Singer; Sarah Brown | Toni Reynolds | Replacement Performer |
+| Singer | Arthur Ulisse | Replacement Performer |
+| Singer | Neil Chirico | Replacement Performer |
+| Singer; Sky Masterson | Thomas Reider | Replacement Performer |
+| Singer; Sky Masterson | Ralph Farnworth | Replacement Performer |
+| Sky Masterson | Edward Chappel | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Irving Actman |
+| Vocal Arrangements and Direction | Herbert Greene |
 | composer | Frank Loesser |
 | musical director | Herbert Greene |
 | orchestrator | Ted Royal |
@@ -585,6 +1033,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | choreographer | Michael Kidd |
 | director (staging) | George S Kaufman |
 
@@ -592,12 +1041,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer to Mr. Mielziner | John Harvey, Trew Hocker |
+| Costume Design | Alvin Colt |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Alvin Colt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Ira Bernstein |
+| Casting | Ira Bernstein |
+| General Manager | Otto Hartman |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Anne Sloper, Harvey B Sabinson |
+| Producer | Feuer &amp; Martin |
 | assistant to the producer | Ira Bernstein |
 | general manager | Otto Hartman |
 | general press representative | Karl Bernstein |
@@ -608,6 +1067,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Marge Ellis |
+| Production Stage Manager | Henri Caubisens |
+| Stage Manager | James Wicker |
 | assistant stage manager | Marge Ellis |
 | production stage manager | Henri Caubisens |
 | stage manager | James Wicker |
@@ -620,6 +1082,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a story and characters | Damon Runyon |
+| Book | Abe Burrows, Jo Swerling |
+| Dances and Musical Numbers Staged | Michael Kidd |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
+| Music Arrangements | George Bassman, Ted Royal |
+| Music Contractor | Henry Topper |
 | bookwriter | Jo Swerling |
 | music contractor | Henry Topper |
 | settings/costumes | Jo Mielziner |
@@ -663,15 +1132,12 @@ Back in the Mission, Sarah admits to Arvide and Martha that she does love Sky, b
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

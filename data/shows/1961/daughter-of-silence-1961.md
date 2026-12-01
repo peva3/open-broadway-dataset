@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-11-29"
   opening: "1961-11-30"
   closing: "1961-12-30"
 counts:
-  previews: null
+  previews: 1
   performances: 36
   intermissions: 0
 runtime_minutes: null
@@ -205,12 +205,91 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Assistant to the Prosecutor; Villager"
+      performer: "Daniel Ades"
+      person_id: "20855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge; Villager"
+      performer: "Robert J Lance"
+      person_id: "94289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant to the Defense; Villager"
+      performer: "Frank Savino"
+      person_id: "35936"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ascolini"
+      performer: "Joe De Santis"
+      person_id: "56289"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlo; Luigi"
+      performer: "Frank Savino"
+      person_id: "35936"
+      covers: null
+      start: null
+      end: null
+    - character: "Valeria"
+      performer: "Barbara Scaasi"
+      person_id: "8376"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Albertini"
+      performer: "Lynn Morris"
+      person_id: "70460"
+      covers: null
+      start: null
+      end: null
+    - character: "Fra Bonifacio"
+      performer: "Robert J Lance"
+      person_id: "94289"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor Emilio Galuzzi"
+      performer: "Allan Frank"
+      person_id: "3668"
+      covers: null
+      start: null
+      end: null
+    - character: "Sergeant Manzoni"
+      performer: "Al Viola"
+      person_id: "1699"
+      covers: null
+      start: null
+      end: null
+    - character: "Deodato"
+      performer: "Sal Lombardo"
+      person_id: "97831"
+      covers: null
+      start: null
+      end: null
+    - character: "Carrese"
+      performer: "Daniel Ades"
+      person_id: "20855"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Vincent J Donehue"
+      person_id: "107437"
+    - department: "direction"
+      role: "Director"
       name: "Vincent J Donehue"
       person_id: "107437"
     - department: "design"
@@ -221,8 +300,27 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
+      name: "Richard Halliday"
+      person_id: "92791"
+    - role: "Producer"
       name: "Richard Halliday"
       person_id: "92791"
   crew:
@@ -232,6 +330,12 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "Paul Bertelsen"
+      person_id: "87459"
   orchestra: []
   replacements: []
 box_office:
@@ -278,11 +382,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -320,7 +421,8 @@ The book was a best seller in Australia and was adapted into a play.
 | Field | Value |
 | --- | --- |
 | Opened | 1961-11-30 |
-| Previewed from | — |
+| Previewed from | 1961-11-29 |
+| Previews | 1 |
 | Closed | 1961-12-30 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -340,6 +442,8 @@ No pre-Broadway engagement recorded.
 | Antonio | Al Viola |
 | Ascolini | Emlyn Williams |
 | Assistant to the Defense | Frank Savino |
+| Assistant to the Defense; Villager | Frank Savino |
+| Assistant to the Prosecutor; Villager | Daniel Ades |
 | Carlo | Rip Torn |
 | Carrese | Jeremiah Morris |
 | Clerk of the Court | VD Hughe |
@@ -348,6 +452,7 @@ No pre-Broadway engagement recorded.
 | Francesco | Dino Terranova |
 | Giambattista Rosati | Norman Shelly |
 | Judge | Allan Frank |
+| Judge; Villager | Robert J Lance |
 | Louisa | Barbara Scaasi |
 | Luigi | Vince Baggetta |
 | Maddalena Barone | Barbara Hayes |
@@ -366,7 +471,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Albertini | Lynn Morris | Understudy/Swing |
+| Ascolini | Joe De Santis | Understudy/Swing |
+| Carlo; Luigi | Frank Savino | Understudy/Swing |
+| Carrese | Daniel Ades | Understudy/Swing |
+| Deodato | Sal Lombardo | Understudy/Swing |
+| Fra Bonifacio | Robert J Lance | Understudy/Swing |
+| Professor Emilio Galuzzi | Allan Frank | Understudy/Swing |
+| Sergeant Manzoni | Al Viola | Understudy/Swing |
+| Valeria | Barbara Scaasi | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -376,12 +495,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Vincent J Donehue |
 | director | Vincent J Donehue |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons, Oliver Smith |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
 
@@ -389,6 +512,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Washer, Frank Goodman |
+| Producer | Richard Halliday |
 | press representative | Ben Washer |
 | producer | Richard Halliday |
 
@@ -396,6 +521,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | Paul Bertelsen |
 | production stage manager | Randall Brooks |
 | stage manager | Paul Bertelsen |
 
@@ -407,6 +534,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the book by | Morris L West |
+| Writer | Morris L West |
 | playwright | Morris L West |
 
 ## Box Office
@@ -433,15 +562,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

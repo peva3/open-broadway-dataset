@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1962-03-19"
+      end: "1962-05-26"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1962-03-19"
-        end: "1962-05-26"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -352,7 +352,257 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Immigrant; Peddler; President Piedmont; Taxi"
+      performer: "Will B. Able"
+      person_id: "109920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Craven; Football Player; Immigrant; Policeman; Singing Ensemble"
+      performer: "Jed Allan"
+      person_id: "54120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Immigrant"
+      performer: "Don Atkinson"
+      person_id: "23904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Fountainhead; Gorilla"
+      performer: "Robert Bakanic"
+      person_id: "93732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigrant; Singing Ensemble"
+      performer: "Vicki Belmonte"
+      person_id: "107089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bride; Chewing Gum Girl; Immigrant; Singing Ensemble"
+      performer: "Bonnie Brody"
+      person_id: "12402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; Football Player; Immigrant; Singing Ensemble; Wyler"
+      performer: "Bill Burns"
+      person_id: "11061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; First Girl; Immigrant"
+      performer: "Trudy Carole"
+      person_id: "106250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Football Player; Immigrant; Singing Ensemble"
+      performer: "John Drew"
+      person_id: "57306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigrant; Phillips; Singing Ensemble"
+      performer: "Anthony Falco"
+      person_id: "pbp-anthonyfalco"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Immigrant; Mannikin"
+      performer: "Mary Jane Ferguson"
+      person_id: "75903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigrant; Singing Ensemble"
+      performer: "Catherine Gale"
+      person_id: "15374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Con Ed Worker; Football Player; Immigrant"
+      performer: "Joseph Gentry"
+      person_id: "59613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Football Player; Immigration Officer; Taxi"
+      performer: "Michael Gentry"
+      person_id: "78691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Immigrant"
+      performer: "Linda Rae Hager"
+      person_id: "67810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigrant; Professor White; Singing Ensemble"
+      performer: "Warren Hays"
+      person_id: "109509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Football Player; Immigrant"
+      performer: "Jerry Howard"
+      person_id: "54946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Second Boy"
+      performer: "Ed Kresley"
+      person_id: "26588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Football Player; Immigrant"
+      performer: "Bill Landrum"
+      person_id: "11182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigrant; Moose; Second Sightseeing Tour Guide"
+      performer: "George Lindsey"
+      person_id: "39040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; Dancing Ensemble; First Boy; Flight Attendant"
+      performer: "Robert Lone"
+      person_id: "94439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigrant; Singing Ensemble"
+      performer: "Selma Malinou"
+      person_id: "99240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coach Hulkington Stockworth; Drunk; Fleisser"
+      performer: "Mort Marshall"
+      person_id: "81903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Coach; Head Immigration Officer; Red Stern; Taxi"
+      performer: "Barney Martin"
+      person_id: "8468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Football Player; Immigrant"
+      performer: "Joe McWherter"
+      person_id: "56425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "House Mother; Katrinka; Park Avenue Couple; Secretary; Whistler's Mother"
+      performer: "Betty Oakes"
+      person_id: "10762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Football Player; Taxi"
+      performer: "Fred Randall"
+      person_id: "36604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigrant; Singing Ensemble; Taxi"
+      performer: "Norman Riggins"
+      person_id: "85479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Airline Stewardess; Singing Ensemble"
+      performer: "Lori Rogers"
+      person_id: "68652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baton Twirler; Dancing Ensemble; Immigrant; Second Girl"
+      performer: "Karen Sargent"
+      person_id: "61831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farquar; Football Player; Immigrant"
+      performer: "Bill Starr"
+      person_id: "11289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Park Avenue Couple; Professor Dawson; Shindler"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Homecoming Queen; Immigrant; Singing Ensemble"
+      performer: "Sharon Vaughn"
+      person_id: "99555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Snopes; Feinschveiger; Sightseeing Tour Guide"
+      performer: "Bernie West"
+      person_id: "9801"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Henderson; Professor Fodorski"
+      performer: "Will B. Able"
+      person_id: "109920"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Hawkes-Bullock"
+      performer: "Betty Oakes"
+      person_id: "10762"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -376,6 +626,18 @@ people:
       role: "composer (incidental music)"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Don Plumby"
+      person_id: "24070"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "direction"
       role: "choreographer"
       name: "Danny Daniels"
@@ -384,6 +646,14 @@ people:
       role: "director"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Danny Daniels"
+      person_id: "21155"
     - department: "design"
       role: "costume designer"
       name: "Patton Campbell"
@@ -400,6 +670,30 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Richard Casler"
+      person_id: "92584"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Richard Bianchi"
+      person_id: "92524"
   producers:
     - role: "producer"
       name: "Edward Padula"
@@ -407,6 +701,9 @@ people:
     - role: "producer (in association with)"
       name: "L Slade Brown"
       person_id: "64400"
+    - role: "Producer"
+      name: "Edward Padula"
+      person_id: "28192"
   crew:
     - role: "production manager"
       name: "Duane Camp"
@@ -414,6 +711,18 @@ people:
     - role: "assistant stage manager"
       name: "Fred Kimbrough"
       person_id: "36498"
+    - role: "Production Manager"
+      name: "Duane Camp"
+      person_id: "25859"
+    - role: "Stage Manager"
+      name: "George Wagner"
+      person_id: "39580"
+    - role: "Assistant Stage Manager"
+      name: "Fred Kimbrough"
+      person_id: "36498"
+    - role: "Assistant Stage Manager"
+      name: "Robert Bakanic"
+      person_id: "93732"
   orchestra: []
   replacements: []
 box_office:
@@ -475,18 +784,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -507,7 +811,7 @@ sources:
 
 # All American
 
-*Original musical · opened 19 March 1962 at the Erlanger Theatre, Philadelphia*
+*Original musical · opened 19 March 1962 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -520,27 +824,33 @@ The Broadway production, in 1962, starred Ray Bolger. It drew mostly unfavorable
 | --- | --- |
 | Opened | 1962-03-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-05-26 |
 | Performances | 80 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1962-03-19 | 1962-05-26 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| Airline Stewardess; Singing Ensemble | Lori Rogers |
+| Assistant Coach; Head Immigration Officer; Red Stern; Taxi | Barney Martin |
+| Baton Twirler; Dancing Ensemble; Immigrant; Second Girl | Karen Sargent |
+| Bride; Chewing Gum Girl; Immigrant; Singing Ensemble | Bonnie Brody |
 | Coach Hulkington Stockworth | Mort Marshall |
+| Coach Hulkington Stockworth; Drunk; Fleisser | Mort Marshall |
+| Con Ed Worker; Football Player; Immigrant | Joseph Gentry |
 | Cowboy | Bill Bums |
+| Cowboy; Dancing Ensemble; First Boy; Flight Attendant | Robert Lone |
+| Cowboy; Football Player; Immigrant; Singing Ensemble; Wyler | Bill Burns |
+| Craven; Football Player; Immigrant; Policeman; Singing Ensemble | Jed Allan |
 | Dancer | Trudy Carole |
 | Dancer | Bill Landrum |
 | Dancer | Linda Rae Hager |
@@ -548,18 +858,34 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancing Ensemble | Charlene Mehl |
 | Dancing Ensemble | Ed Kresley |
 | Dancing Ensemble | Kip Watson |
+| Dancing Ensemble; First Girl; Immigrant | Trudy Carole |
+| Dancing Ensemble; Football Player; Immigrant | Bill Landrum |
+| Dancing Ensemble; Fountainhead; Gorilla | Robert Bakanic |
+| Dancing Ensemble; Immigrant | Don Atkinson |
+| Dancing Ensemble; Immigrant | Linda Rae Hager |
+| Dancing Ensemble; Immigrant; Mannikin | Mary Jane Ferguson |
+| Dancing Ensemble; Second Boy | Ed Kresley |
+| Dr. Snopes; Feinschveiger; Sightseeing Tour Guide | Bernie West |
 | Edwin Bricker | Ron Husmann |
 | Elizabeth Hawkes-Bullock | Eileen Herlie |
 | Farquar | Bill Starr |
+| Farquar; Football Player; Immigrant | Bill Starr |
 | Feinschveiger | Bernie West |
 | First Boy | Robert Lone |
 | Football Player | Bill Burns |
 | Football Player | Joseph Gentry |
 | Football Player | Joseph McWherter |
+| Football Player; Immigrant | Jerry Howard |
+| Football Player; Immigrant | Joe McWherter |
+| Football Player; Immigrant; Singing Ensemble | John Drew |
+| Football Player; Immigration Officer; Taxi | Michael Gentry |
+| Football Player; Taxi | Fred Randall |
 | Fountainhead | Bob Bakanic |
 | Head Immigration Officer | Barney Martin |
 | Henderson | Fritz Weaver |
 | Homecoming Queen | Sharon Vaughn |
+| Homecoming Queen; Immigrant; Singing Ensemble | Sharon Vaughn |
+| House Mother; Katrinka; Park Avenue Couple; Secretary; Whistler's Mother | Betty Oakes |
 | Immigrant | Warren Hays |
 | Immigrant | Don Atkinson |
 | Immigrant | George Lindsey |
@@ -568,7 +894,16 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Immigrant | John Drew |
 | Immigrant | "ii" John Drew |
 | Immigrant | Karen Sargent |
+| Immigrant; Moose; Second Sightseeing Tour Guide | George Lindsey |
+| Immigrant; Peddler; President Piedmont; Taxi | Will B. Able |
+| Immigrant; Phillips; Singing Ensemble | Anthony Falco |
+| Immigrant; Professor White; Singing Ensemble | Warren Hays |
+| Immigrant; Singing Ensemble | Vicki Belmonte |
+| Immigrant; Singing Ensemble | Catherine Gale |
+| Immigrant; Singing Ensemble | Selma Malinou |
+| Immigrant; Singing Ensemble; Taxi | Norman Riggins |
 | Mannikin | Mary Jane Ferguson |
+| Park Avenue Couple; Professor Dawson; Shindler | David Thomas |
 | Peddler | Will B. Able |
 | Professor Fodorski | Ray Bolger |
 | Shindler | "ii" David Thomas |
@@ -590,12 +925,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elizabeth Hawkes-Bullock | Betty Oakes | Understudy/Swing |
+| Henderson; Professor Fodorski | Will B. Able | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Don Plumby |
+| Music Orchestrations | Robert Ginzler |
+| Musical Director | John Morris |
 | assistant conductor | Don Plumby |
 | composer | Charles Strouse |
 | composer (incidental music) | Trude Rittman |
@@ -606,6 +951,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Danny Daniels |
+| Director | Joshua Logan |
 | choreographer | Danny Daniels |
 | director | Joshua Logan |
 
@@ -613,6 +960,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Richard Bianchi |
+| Associate Scenic Design | Richard Casler |
+| Costume Design | Patton Campbell |
+| Hair Design | Ronald Demann |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant scenic designer | Richard Bianchi |
 | associate scenic designer | Richard Casler |
 | costume designer | Patton Campbell |
@@ -622,6 +975,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant Company Manager | Frank Hopkins |
+| Company Manager | David Lawlor |
+| General Manager | Michael Goldreyer |
+| General Press Representative | Bill Doll |
+| Press Assistant | Midori Tsuji |
+| Press Representative | Dick Williams, Robert Ganshaw |
+| Producer | Edward Padula |
 | advertising | Ingram Ash |
 | assistant company manager | Frank Hopkins |
 | company manager | David Lawlor |
@@ -636,6 +997,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Fred Kimbrough, Robert Bakanic |
+| Production Manager | Duane Camp |
+| Stage Manager | George Wagner |
 | assistant stage manager | Fred Kimbrough |
 | production manager | Duane Camp |
 
@@ -647,6 +1011,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel <i>Professor Fodorski</i> | Robert Lewis Taylor |
+| Book | Mel Brooks |
+| Dance Arrangements | John Morris |
+| Lyrics | Lee Adams |
+| Music | Charles Strouse |
+| Music Copyist | Bert Clayton Williams |
+| Musical Continuity | Trude Rittman |
+| Musical Contractor | Sheldon Russell |
+| Produced in Association with | L Slade Brown |
 | assistant to mr. campbell | Constance Ross |
 | assistant to mr. daniels | Anne Wallace |
 | assistant to mr. logan | Joseph Curtis |
@@ -691,15 +1064,12 @@ Ed has also lost interest in Susan, who pleads for help from the dean. Feeling i
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

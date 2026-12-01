@@ -9,7 +9,7 @@ production_type: null
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-02-28"
   opening: "1966-03-07"
   closing: "1967-04-15"
 counts:
@@ -102,10 +102,26 @@ people:
       role: "composer/lyricist (additional)"
       name: "Jeremy Taylor"
       person_id: "54760"
+    - department: "music"
+      role: "Musical Director"
+      name: "Andrew Tracey"
+      person_id: "4809"
     - department: "direction"
       role: "choreographer"
       name: "Frank Staff"
       person_id: "35975"
+    - department: "direction"
+      role: "Director"
+      name: "Leon Gluckman"
+      person_id: "66212"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Frank Staff"
+      person_id: "35975"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kendrew Lascelles"
+      person_id: "63263"
     - department: "design"
       role: "lighting designer"
       name: "Frank Rembach"
@@ -118,12 +134,54 @@ people:
       role: "scenic designer"
       name: "Leon Gluckman"
       person_id: "66212"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leon Gluckman"
+      person_id: "66212"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leon Gluckman"
+      person_id: "66212"
+    - department: "design"
+      role: "Scenic Design and Execution"
+      name: "Frank Rembach"
+      person_id: "35891"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frank Rembach"
+      person_id: "35891"
+    - department: "design"
+      role: "Costume Design"
+      name: "Heather Macdonald Rouse"
+      person_id: "44876"
   producers:
     - role: "producer"
       name: "Inc. Frank Productions"
       person_id: "35866"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Frank Productions, Inc."
+      person_id: "pbp-frankproductionsinc"
+  crew:
+    - role: "Stage Manager"
+      name: "Frank Rembach"
+      person_id: "35891"
+  orchestra:
+    - instrument: "Guitar, drums, others"
+      performer: "Andrew Tracey"
+      person_id: "4809"
+      chair: null
+    - instrument: "Guitar, drums, others"
+      performer: "Paul Tracey"
+      person_id: "88048"
+      chair: null
+    - instrument: "Guitar, drums, others"
+      performer: "Nigel Pegram"
+      person_id: "84824"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kendrew Lascelles"
+      person_id: "63263"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -157,10 +215,8 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -195,7 +251,8 @@ The revue originated in South Africa and toured Southern Rhodesia (now Zimbabwe)
 | Field | Value |
 | --- | --- |
 | Opened | 1966-03-07 |
-| Previewed from | — |
+| Previewed from | 1966-02-28 |
+| Previews | unknown |
 | Closed | 1967-04-15 |
 | Performances | 456 |
 | Intermissions | 1 |
@@ -226,10 +283,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Andrew Tracey |
 | composer/lyricist (additional) | Jeremy Taylor |
 | music arranger | Andrew Tracey |
 | musical director | Andrew Tracey |
@@ -238,12 +300,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Frank Staff, Kendrew Lascelles |
+| Director | Leon Gluckman |
 | choreographer | Frank Staff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Heather Macdonald Rouse |
+| Lighting Design | Frank Rembach, Leon Gluckman |
+| Scenic Design | Leon Gluckman |
+| Scenic Design and Execution | Frank Rembach |
 | costume designer | Heather Macdonald Rouse |
 | lighting designer | Frank Rembach |
 | scenic designer | Leon Gluckman |
@@ -252,6 +320,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| General Manager | Ira Bernstein |
+| Press Representative | Reuben Rabinovitch |
+| Producer | Frank Productions, Inc. |
 | advertising | Ingram Ash |
 | general manager | Ira Bernstein |
 | press representative | Reuben Rabinovitch |
@@ -259,16 +331,25 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Frank Rembach |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Guitar, drums, others | Andrew Tracey, Nigel Pegram, Paul Tracey |
+| Trumpet | Kendrew Lascelles |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Conception | Leon Gluckman |
+| Music Arrangements | Andrew Tracey |
+| Original songs based on traditional South African music by | Jeremy Taylor |
+| Production Supervisor | Lanier Davis |
 | costume supervisor | Patton Campbell |
 | lighting supervisor | Klaus Holm |
 | production supervisor | Lanier Davis |
@@ -291,10 +372,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

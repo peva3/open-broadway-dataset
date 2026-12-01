@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-10-26"
   opening: "2006-11-13"
   closing: "2007-02-18"
 counts:
-  previews: null
+  previews: 22
   performances: 112
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2006-11-13"
       end: "2007-02-18"
@@ -72,7 +72,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Zoe Lister-Jones"
+      person_id: "pbp-zoelisterjones"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Alex; Mitchell"
+      performer: "Brian Henderson"
+      person_id: "12871"
+      covers: null
+      start: null
+      end: null
+    - character: "Diane; Ellen"
+      performer: "Dana Slamp"
+      person_id: "20813"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -84,6 +103,22 @@ people:
       role: "assistant director"
       name: "Vijay Mathew"
       person_id: "107353"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Vijay Mathew"
+      person_id: "107353"
+    - department: "direction"
+      role: "Artistic Director, Second Stage Theatre"
+      name: "Carole Rothman"
+      person_id: "14878"
+    - department: "direction"
+      role: "Executive Director, Second Stage Theatre"
+      name: "Ellen Richard"
+      person_id: "29995"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -108,10 +143,60 @@ people:
       role: "associate scenic design"
       name: "Warren Karp"
       person_id: "109519"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeff Mahshie"
+      person_id: "54199"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Hilary Manners"
+      person_id: "46961"
   producers:
     - role: "producer"
       name: "Second Stage Theatre"
       person_id: "99202"
+    - role: "Producer"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Producer"
+      name: "Susan Dietz"
+      person_id: "pbp-susandietz"
+    - role: "Producer"
+      name: "Morris Berchard"
+      person_id: "pbp-morrisberchard"
+    - role: "Producer"
+      name: "Steve Bozeman"
+      person_id: "pbp-stevebozeman"
+    - role: "Producer"
+      name: "Ted Snowdon"
+      person_id: "103282"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Doug Nevin"
+      person_id: "25601"
+    - role: "Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Producer"
+      name: "Ina Lea Meibach"
+      person_id: "pbp-inaleameibach"
+    - role: "Producer"
+      name: "Second Stage Theater"
+      person_id: "99201"
   crew:
     - role: "assistant stage manager"
       name: "Alex Lyu Volckhausen"
@@ -122,6 +207,18 @@ people:
     - role: "production stage manager"
       name: "Linda Marvel"
       person_id: "67791"
+    - role: "Production Manager"
+      name: "Robert G. Mahon III"
+      person_id: "pbp-robertgmahoniii"
+    - role: "Production Manager"
+      name: "Jeff Wild"
+      person_id: "54243"
+    - role: "Production Stage Manager"
+      name: "Linda Marvel"
+      person_id: "67791"
+    - role: "Assistant Stage Manager"
+      name: "Alex Lyu Volckhausen"
+      person_id: "2514"
   orchestra: []
   replacements: []
 box_office:
@@ -267,11 +364,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -298,7 +392,7 @@ sources:
 
 # The Little Dog Laughed
 
-*Original play · opened 13 November 2006 at the Cort Theatre (Broadway), New York*
+*Original play · opened 13 November 2006 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -310,12 +404,13 @@ The original Off-Broadway and Broadway productions received positive reviews by 
 | Field | Value |
 | --- | --- |
 | Opened | 2006-11-13 |
-| Previewed from | — |
+| Previewed from | 2006-10-26 |
+| Previews | 22 |
 | Closed | 2007-02-18 |
 | Performances | 112 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -332,12 +427,20 @@ No pre-Broadway engagement recorded.
 | Ellen | Ari Graynor |
 | Mitchell | Tom Everett Scott |
 | Mitchell | Brian Henderson |
+| Unnamed role | Zoe Lister-Jones |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alex; Mitchell | Brian Henderson | Understudy/Swing |
+| Diane; Ellen | Dana Slamp | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -347,6 +450,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Second Stage Theatre | Carole Rothman |
+| Assistant Director | Vijay Mathew |
+| Director | Scott Ellis |
+| Executive Director, Second Stage Theatre | Ellen Richard |
 | assistant director | Vijay Mathew |
 | director | Scott Ellis |
 
@@ -354,6 +461,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Hilary Manners |
+| Associate Set Designer | Warren Karp |
+| Costume Design | Jeff Mahshie |
+| Lighting Design | Donald Holder |
+| Scenic Design | Allen Moyer |
 | associate lighting design | Hilary Manners |
 | associate scenic design | Warren Karp |
 | costume designer | Jeff Mahshie |
@@ -365,6 +477,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Mele Nagler |
+| Company Manager | Bruce Klinger |
+| General Manager | Roy Gabay |
+| Press Representative | Don Summa, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
+| Producer | Doug Nevin, Ina Lea Meibach, Jennifer Manocherian, Jerry Frankel, Morris Berchard, Roy Gabay, Second Stage Theater, Steve Bozeman, Susan Dietz, Ted Snowdon |
 | advertising | Inc. Spotco |
 | casting | Mele Nagler |
 | company manager | Bruce Klinger |
@@ -376,6 +494,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alex Lyu Volckhausen |
+| Production Manager | Jeff Wild, Robert G. Mahon III |
+| Production Stage Manager | Linda Marvel |
 | assistant stage manager | Alex Lyu Volckhausen |
 | production manager | Jeff Wild |
 | production stage manager | Linda Marvel |
@@ -388,6 +509,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | Lewis Flinn |
+| Playwright | Douglas Carter Beane |
+| Production Photographer | Carol Rosegg |
+| World Premiere Produced by | Second Stage Theater |
 | playwright | Douglas Carter Beane |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -430,13 +555,9 @@ The four characters are an actor, Mitchell; his acerbic agent Diane; a hustler n
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

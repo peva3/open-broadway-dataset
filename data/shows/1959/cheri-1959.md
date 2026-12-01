@@ -156,7 +156,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Frédérick Peloux"
+      performer: "Horst Buchholz"
+      person_id: "47317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Léa de Lonval"
+      performer: "Kim Stanley"
+      person_id: "63824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edmée"
+      performer: "Joan Gray"
+      person_id: "55914"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Butler; Patron; Prince Guido Ceste"
+      performer: "Charles Forsythe"
+      person_id: "16294"
+      covers: null
+      start: null
+      end: null
+    - character: "Léa de Lonval; Rose"
+      performer: "Maria Gambarelli"
+      person_id: "73087"
+      covers: null
+      start: null
+      end: null
+    - character: "Edmée"
+      performer: "Jill Kraft"
+      person_id: "55388"
+      covers: null
+      start: null
+      end: null
+    - character: "Baroness de Berche; Charlotte Peloux; Coco; Madame Lili; Madame Valerie Aldonza"
+      performer: "Margot Lassner"
+      person_id: "72882"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Anthime Berthellmy"
+      performer: "Byron Russell"
+      person_id: "13654"
+      covers: null
+      start: null
+      end: null
+    - character: "Frédérick Peloux"
+      performer: "Dirk Sanders"
+      person_id: "23642"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -164,6 +221,10 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "costume designer"
       name: "Miles White"
@@ -176,7 +237,33 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Coiffures and wigs designed by"
+      name: "Walter Florell"
+      person_id: "109058"
+    - department: "design"
+      role: "Coiffures and wigs designed by"
+      name: "Tony Migliaro"
+      person_id: "pbp-tonymigliaro"
+  producers:
+    - role: "Producer"
+      name: "Robert Lewis"
+      person_id: "94419"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
       name: "Charles Forsythe"
@@ -184,6 +271,15 @@ people:
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "Production Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
+      name: "Charles Forsythe"
+      person_id: "16294"
+    - role: "Stage Manager"
+      name: "Angelo Del Rossi"
+      person_id: "5021"
   orchestra: []
   replacements: []
 box_office:
@@ -215,12 +311,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -247,6 +341,7 @@ sources:
 | --- | --- |
 | Opened | 1959-10-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-11-28 |
 | Performances | 56 |
 | Intermissions | 0 |
@@ -267,7 +362,10 @@ No pre-Broadway engagement recorded.
 | Charlotte Peloux | Edith King |
 | Coco | Lili Darvas |
 | Count Anthime Berthellmy | Jerome Collamore |
+| Edmée | Joan Gray |
 | Franchette | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Frédérick Peloux | Horst Buchholz |
+| Léa de Lonval | Kim Stanley |
 | Madame Lili | Jane Moultrie |
 | Madame Valerie Aldonza | Frieda Altman |
 | Patron | John Granger |
@@ -285,7 +383,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baroness de Berche; Charlotte Peloux; Coco; Madame Lili; Madame Valerie Aldonza | Margot Lassner | Understudy/Swing |
+| Butler; Patron; Prince Guido Ceste | Charles Forsythe | Understudy/Swing |
+| Count Anthime Berthellmy | Byron Russell | Understudy/Swing |
+| Edmée | Jill Kraft | Understudy/Swing |
+| Frédérick Peloux | Dirk Sanders | Understudy/Swing |
+| Léa de Lonval; Rose | Maria Gambarelli | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -295,12 +404,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Lewis |
 | director | Robert Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Coiffures and wigs designed by | Tony Migliaro, Walter Florell |
+| Costume Design | Miles White |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | Miles White |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
@@ -309,12 +423,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Morton Gottlieb |
+| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
+| Producer | Robert Lewis, The Playwrights' Company |
 | press representative | William Fields |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Downing |
+| Stage Manager | Angelo Del Rossi, Charles Forsythe |
 | production stage manager | Robert Downing |
 | stage manager | Charles Forsythe |
 
@@ -326,6 +445,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant | Judd Mathison |
+| Assistant to Mr. Smith | Peggy Clark, William Pitkin |
+| Assistant to Mr. White | Ann Roth |
+| Based on the novels "Chéri" and "The Last of Chéri " by | Colette |
+| Writer | Anita Loos |
 | assistant to mr. lewis | Judd Mathison |
 | assistant to mr. smith | William Pitkin |
 | assistant to mr. white | Ann Roth |
@@ -351,7 +475,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -359,7 +482,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

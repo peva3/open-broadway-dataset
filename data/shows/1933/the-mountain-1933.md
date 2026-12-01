@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-09-11"
-  closing: null
+  closing: "1933-09-30"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1933-09-11"
-      end: null
+      end: "1933-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Molly McIntyre"
+      performer: "Lois Holmes"
+      person_id: "68334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wes Stevens"
+      performer: "Royal Dana Tracey"
+      person_id: "pbp-royaldanatracey"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,14 +150,29 @@ people:
       role: "director (staging)"
       name: "Fred Eric"
       person_id: "36392"
+    - department: "direction"
+      role: "Staging"
+      name: "Fred Eric"
+      person_id: "36392"
     - department: "design"
       role: "scenic designer"
+      name: "Roy LaPaugh"
+      person_id: "96566"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stanley Fort"
+      person_id: "pbp-stanleyfort"
+    - department: "design"
+      role: "Scenic Design"
       name: "Roy LaPaugh"
       person_id: "96566"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Provincetown Playhouse Guild Association"
+      person_id: "pbp-provincetownplayhouseguildassociation"
   crew: []
   orchestra: []
   replacements: []
@@ -180,7 +209,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -210,12 +238,13 @@ sources:
 | --- | --- |
 | Opened | 1933-09-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-09-30 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -231,6 +260,7 @@ No pre-Broadway engagement recorded.
 | Jim McIntyre | John Parrish |
 | Joe Wilkes | Richard Warner |
 | Lon Bracken | Ulric Collins |
+| Molly McIntyre | Lois Holmes |
 | Molly McIntyre | Lois Jesson |
 | Nick Godwin | John Burke |
 | Sally Holson | Elizabeth Malone |
@@ -238,6 +268,7 @@ No pre-Broadway engagement recorded.
 | Thad Barker | Jules Oscare |
 | Tom Holston | William Lovejoy |
 | Wes Stevens | Dana Tracey |
+| Wes Stevens | Royal Dana Tracey |
 | Zeke Holston | John Nicholson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -245,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -254,18 +289,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Fred Eric |
 | director (staging) | Fred Eric |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Roy LaPaugh, Stanley Fort |
 | scenic designer | Roy LaPaugh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Provincetown Playhouse Guild Association |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -280,6 +318,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Carty Ranck |
 | playwright | Carty Ranck |
 
 ## Box Office
@@ -300,7 +339,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

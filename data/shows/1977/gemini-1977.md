@@ -107,7 +107,87 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Frank Biancamano"
+      person_id: "35224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Randolph"
+      person_id: "pbp-billrandolph"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Coggin"
+      person_id: "8181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wayne Knight"
+      person_id: "109606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennie Ventriss"
+      person_id: "54488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "S. Edward Slinger"
+      person_id: "pbp-sedwardslinger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lisa Sloan"
+      person_id: "68056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathleen Turner"
+      person_id: "62558"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fran Geminiani"
+      performer: "Richard Boccelli"
+      person_id: "92535"
+      covers: null
+      start: null
+      end: null
+    - character: "Francis Geminiani; Herschel Weinberger; Randy Hastings"
+      performer: "Jeff Daniels"
+      person_id: "54162"
+      covers: null
+      start: null
+      end: null
+    - character: "Bunny Weinberger; Lucille Pompi"
+      performer: "Maralyn Dossey"
+      person_id: "71967"
+      covers: null
+      start: null
+      end: null
+    - character: "Judith Hastings"
+      performer: "Stephanie Musnick"
+      person_id: "101158"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,6 +195,14 @@ people:
       role: "director"
       name: "Peter Mark Schifter"
       person_id: "89317"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Mark Schifter"
+      person_id: "89317"
+    - department: "direction"
+      role: "Executive Director of The Circle Repertory Company"
+      name: "Jerry Arrow"
+      person_id: "54882"
     - department: "design"
       role: "sound designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -135,16 +223,69 @@ people:
       role: "lighting designer"
       name: "Larry Crimmins"
       person_id: "64670"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christopher Nowak"
+      person_id: "18128"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Allen Smith"
+      person_id: "31441"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Larry Crimmins"
+      person_id: "64670"
+    - department: "design"
+      role: "Sound Design"
+      name: "Leslie A. DeWeerdt, Jr"
+      person_id: "pbp-leslieadeweerdtjr"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jose Anselmi"
+      person_id: "59298"
+    - department: "design"
+      role: "Hair Design"
+      name: "Peter Brett"
+      person_id: "pbp-peterbrett"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Jay Broad"
+      person_id: "53251"
+    - role: "Producer"
+      name: "The Circle Repertory Company"
+      person_id: "pbp-thecirclerepertorycompany"
+    - role: "Producer"
+      name: "PAF Playhouse"
+      person_id: "pbp-pafplayhouse"
   crew:
     - role: "assistant stage manager"
       name: "Michael K Klingher"
       person_id: "78825"
+    - role: "Production Stage Manager"
+      name: "Fred Reinglas"
+      person_id: "36607"
+    - role: "Assistant Stage Manager"
+      name: "Michael K Klingher"
+      person_id: "78825"
+    - role: "Assistant Stage Manager"
+      name: "Jeff Daniels"
+      person_id: "54162"
+    - role: "Production Stage Manager"
+      name: "James M Arnemann"
+      person_id: "51832"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael K Klingher"
+      person_id: "78825"
+      character: "Francis Geminiani; Herschel Weinberger; Randy Hastings"
+    - role: "Replacement Performer"
+      name: "Jennie Ventriss"
+      person_id: "54488"
+      character: "Lucille Pompi"
 box_office:
   source: null
   first_week: null
@@ -174,11 +315,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -213,6 +352,7 @@ Gemini is a 1976 American play by Albert Innaurato that became the fourth longes
 | --- | --- |
 | Opened | 1977-05-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1981-09-06 |
 | Performances | 1,819 |
 | Intermissions | 0 |
@@ -239,12 +379,32 @@ No pre-Broadway engagement recorded.
 | Judith Hastings | Carol Potter |
 | Lucille Pompi | Anne DeSalvo |
 | Randy Hastings | Reed Birney |
+| Unnamed role | Wayne Knight |
+| Unnamed role | Frank Biancamano |
+| Unnamed role | Jennie Ventriss |
+| Unnamed role | Kathleen Turner |
+| Unnamed role | Lisa Sloan |
+| Unnamed role | Barbara Coggin |
+| Unnamed role | Bill Randolph |
+| Unnamed role | S. Edward Slinger |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bunny Weinberger; Lucille Pompi | Maralyn Dossey | Understudy/Swing |
+| Fran Geminiani | Richard Boccelli | Understudy/Swing |
+| Francis Geminiani; Herschel Weinberger; Randy Hastings | Jeff Daniels | Understudy/Swing |
+| Judith Hastings | Stephanie Musnick | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Francis Geminiani; Herschel Weinberger; Randy Hastings | Michael K Klingher | Replacement Performer |
+| Lucille Pompi | Jennie Ventriss | Replacement Performer |
 
 ## Music
 
@@ -254,12 +414,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Mark Schifter |
+| Executive Director of The Circle Repertory Company | Jerry Arrow |
 | director | Peter Mark Schifter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Allen Smith |
+| Hair Design | Jose Anselmi, Peter Brett |
+| Lighting Design | Larry Crimmins |
+| Scenic Design | Christopher Nowak |
+| Sound Design | Leslie A. DeWeerdt, Jr |
 | costume designer | Ernest Allen Smith |
 | hair designer | Jose Anselmi |
 | lighting designer | Larry Crimmins |
@@ -270,6 +437,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Great Scott Advertising |
+| Company Manager | Robert Lussier |
+| General Manager | Jerry Arrow |
+| Press Assistant | Francine L Trevens |
+| Press Representative | Irene Gandy, Rima Corben |
+| Producer | Jay Broad, PAF Playhouse, The Circle Repertory Company |
 | advertising | Great Scott Advertising |
 | assistant company manager | Dennis Purcell |
 | company manager | Robert Lussier |
@@ -282,6 +455,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jeff Daniels, Michael K Klingher |
+| Production Stage Manager | Fred Reinglas, James M Arnemann |
 | assistant stage manager | Michael K Klingher |
 
 ## Orchestra
@@ -292,6 +467,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Manager | Dennis Purcell |
+| Broadway Production Supervisor | Marshall W Mason |
+| First Performed in a Workshop Production at | Playwrights Horizons |
+| Photographer | Ken Howard |
+| Playwright | Albert Innaurato |
+| Production Assistant | Bonnie Sue Schloss, James M Arnemann |
+| Production Supervisor | Fred Reinglas |
 | playwright | Albert Innaurato |
 | production assistant | Bonnie Sue Schloss |
 | production photographer | Ken Howard |
@@ -316,14 +498,13 @@ Set in the backyard of a blue-collar neighborhood in South Philadelphia early in
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

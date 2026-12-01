@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-04-28"
   opening: "1978-05-09"
   closing: "1982-02-21"
 counts:
@@ -79,7 +79,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Nell Carter"
+      person_id: "84203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Andre De Shields"
+      person_id: "4528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ken Page"
+      person_id: "63210"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby"
+      performer: "Judy Gibson"
+      person_id: "60783"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Yolanda Graves"
+      person_id: "112288"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Irving Lee"
+      person_id: "48777"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby"
+      performer: "Ms. Heaven"
+      person_id: "pbp-msheaven"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -103,6 +148,30 @@ people:
       role: "composer"
       name: "\"Fats\" Thomas Waller"
       person_id: "104318"
+    - department: "music"
+      role: "Composer"
+      name: "Hoagy Carmichael"
+      person_id: "pbp-hoagycarmichael"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marty Grosz"
+      person_id: "pbp-martygrosz"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "William Elliott"
+      person_id: "110566"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jeffrey Gutcheon"
+      person_id: "54296"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Arthur Faria"
@@ -111,6 +180,14 @@ people:
       role: "director"
       name: "Richard Maltby Jr."
       person_id: "92949"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Murray Horwitz"
+      person_id: "83039"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Arthur Faria"
+      person_id: "6989"
     - department: "design"
       role: "scenic designer"
       name: "John Lee Beatty"
@@ -123,6 +200,22 @@ people:
       role: "costume designer"
       name: "Randy Barcelo"
       person_id: "91349"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -130,6 +223,24 @@ people:
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Dasha Epstein"
+      person_id: "21373"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Jane Gaynor"
+      person_id: "pbp-janegaynor"
+    - role: "Producer"
+      name: "Ron Dante"
+      person_id: "95611"
+    - role: "Original Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
   crew:
     - role: "stage manager"
       name: "D W Koehler"
@@ -137,8 +248,86 @@ people:
     - role: "production stage manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "Production Stage Manager"
+      name: "Richard Evans"
+      person_id: "92697"
+    - role: "Stage Manager"
+      name: "D W Koehler"
+      person_id: "20376"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Teresa Bowers Parker"
+      person_id: "103433"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Yvette Freeman"
+      person_id: "112373"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Adriane Lenox"
+      person_id: "1188"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Alan Weeks"
+      person_id: "1956"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Debbie Allen"
+      person_id: "22625"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Frank Owens"
+      person_id: "35826"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Ken Prymus"
+      person_id: "63217"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Lonnie McNeil"
+      person_id: "68491"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Avery Sommers"
+      person_id: "7833"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Roz Ryan"
+      person_id: "96688"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Zoe Walker"
+      person_id: "pbp-zoewalker"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "George Robert Merritt"
+      person_id: "39318"
+      character: "Performer; Standby"
+    - role: "Replacement Performer"
+      name: "Ellia English"
+      person_id: "30034"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Eric Riley"
+      person_id: "31233"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Gail Boggs"
+      person_id: "37507"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Annie Joe Edwards"
+      person_id: "6048"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Jozella Reed"
+      person_id: "60573"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Shezwae Powell"
+      person_id: "99855"
+      character: "Standby"
 box_office:
   source: null
   first_week: null
@@ -243,11 +432,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -285,7 +472,8 @@ The musical is a tribute to the music of Waller (1904–1943), who composed in a
 | Field | Value |
 | --- | --- |
 | Opened | 1978-05-09 |
-| Previewed from | — |
+| Previewed from | 1978-04-28 |
+| Previews | unknown |
 | Closed | 1982-02-21 |
 | Performances | 1,604 |
 | Intermissions | 1 |
@@ -303,9 +491,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Performer | Yolanda Graves |
 | Performer | Charlaine Woodard |
+| Performer | Andre De Shields |
 | Performer | Irving Lee |
 | Performer | Judy Gibson |
+| Performer | Ken Page |
 | Performer | Armelia McQueen |
+| Performer | Nell Carter |
 | Performer 1 | Nell Carter |
 | Performer 4 | Ken Page |
 
@@ -313,12 +504,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Yolanda Graves | Understudy/Swing |
+| Standby | Irving Lee | Understudy/Swing |
+| Standby | Judy Gibson | Understudy/Swing |
+| Standby | Ms. Heaven | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Teresa Bowers Parker | Replacement Performer |
+| Performer | Yvette Freeman | Replacement Performer |
+| Performer | Adriane Lenox | Replacement Performer |
+| Performer | Alan Weeks | Replacement Performer |
+| Performer | Debbie Allen | Replacement Performer |
+| Performer | Frank Owens | Replacement Performer |
+| Performer | Ken Prymus | Replacement Performer |
+| Performer | Lonnie McNeil | Replacement Performer |
+| Performer | Avery Sommers | Replacement Performer |
+| Performer | Roz Ryan | Replacement Performer |
+| Performer | Zoe Walker | Replacement Performer |
+| Performer; Standby | George Robert Merritt | Replacement Performer |
+| Standby | Ellia English | Replacement Performer |
+| Standby | Eric Riley | Replacement Performer |
+| Standby | Gail Boggs | Replacement Performer |
+| Standby | Annie Joe Edwards | Replacement Performer |
+| Standby | Jozella Reed | Replacement Performer |
+| Standby | Shezwae Powell | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Hoagy Carmichael |
+| Lyricist | Marty Grosz |
+| Music Orchestrations | Luther Henderson |
+| Musical Supervisor | Luther Henderson |
+| Vocal Arrangements | Jeffrey Gutcheon, William Elliott |
 | composer | "Fats" Thomas Waller |
 | composer (additional) | Roy Turk |
 | lyricist (additional) | "i" Joe Young |
@@ -329,6 +553,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Murray Horwitz |
+| Musical Staging | Arthur Faria |
 | choreographer (musical staging) | Arthur Faria |
 | director | Richard Maltby Jr. |
 
@@ -336,6 +562,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Randy Barcelo |
+| Lighting Design | Pat Collins |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Otts Munderloh |
 | costume designer | Randy Barcelo |
 | scenic designer | John Lee Beatty |
 | sound designer | Otts Munderloh |
@@ -344,6 +574,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Johnson Liff Associates |
+| Company Manager | Maurice Schaded |
+| General Manager | Jose Véga |
+| Original Producer | Manhattan+Theatre+Club |
+| Press | Bill Evans, Howard Atlee |
+| Producer | Dasha Epstein, Emanuel Azenberg, Jane Gaynor, Ron Dante, The Shubert Organization |
 | advertising | Ash  LeDonne |
 | casting | Johnson Liff Associates |
 | company manager | Maurice Schaded |
@@ -356,6 +593,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Evans |
+| Stage Manager | D W Koehler |
 | production stage manager | Richard Evans |
 | stage manager | D W Koehler |
 
@@ -367,6 +606,21 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Manager | Bruce Birkenhead |
+| Based on an idea | Murray Horwitz, Richard Maltby Jr. |
+| Conception and Direction | Richard Maltby Jr. |
+| Dance Captain | Wendy Stuart |
+| Featured Songs | Ada Benson, Billy Mayhew, Charlie Johnson, Everett Robbins, Fred E. Ahlert, Fred Fisher, Harry Link, Herman Autry, Jimmy McHugh, Lester A. Santly, Nat "King" Cole, Porter Grainger, Roy Turk |
+| Featured Songs with Additional Lyrics | Murray Horwitz |
+| Featured Songs with Lyrics | Ada Benson, Andy Razaf, Billy Mayhew, Billy Rose, Charlie Johnson, Clarence Williams, Dorothy Fields, Ed Kirkeby, Everett Robbins, Frank Loesser, Fred E. Ahlert, Fred Fisher, George Marion Jr., J C Johnson, Nat "King" Cole, Porter Grainger, Richard Maltby Jr., Roy Turk, Ted Koehler |
+| Featuring Song With Lyrics | Joe Young |
+| Featuring songs (with Waller) | Harry Brooks |
+| Music | Thomas "Fats" Waller |
+| Music Supervision and Arrangements | Luther Henderson |
+| Musical Coordinator | Earl Shendell |
+| Photographer | Martha Swope |
+| Production Supervisor | Clint Spencer |
+| Technical Coordinator | Arthur P Siccardi |
 | assistant manager | Bruce Birkenhead |
 | assistant to mr. beatty | David Potts |
 | assistant to ms. collins | Jeremy Johnson |
@@ -405,15 +659,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

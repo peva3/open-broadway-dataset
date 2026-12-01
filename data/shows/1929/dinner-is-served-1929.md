@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-08-15"
-  closing: null
+  closing: "1929-08-31"
 counts:
   previews: null
   performances: 4
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1929-08-15"
-      end: null
+      end: "1929-08-31"
       note: null
   pre_broadway:
     flagged: false
@@ -73,8 +73,15 @@ people:
       role: "director"
       name: "Alan Mowbray"
       person_id: "1889"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Mowbray"
+      person_id: "1889"
   producers:
     - role: "producer"
+      name: "Miller and Powell"
+      person_id: "79968"
+    - role: "Producer"
       name: "Miller and Powell"
       person_id: "79968"
   crew: []
@@ -113,7 +120,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -135,7 +141,7 @@ sources:
 
 # Dinner is Served
 
-*Original play · opened 15 August 1929 at the Cort Theatre (Broadway), New York*
+*Original play · opened 15 August 1929 at the Cort Theatre, New York*
 
 ## Run
 
@@ -143,12 +149,13 @@ sources:
 | --- | --- |
 | Opened | 1929-08-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-08-31 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -170,6 +177,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -178,6 +189,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Mowbray |
 | director | Alan Mowbray |
 
 ## Design
@@ -188,6 +200,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Miller and Powell |
 | producer | Miller and Powell |
 
 ## Stage Crew
@@ -202,6 +215,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alan Mowbray |
 | playwright | Alan Mowbray |
 
 ## Box Office
@@ -222,7 +236,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

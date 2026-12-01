@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-02-20"
   opening: "1974-03-03"
   closing: "1974-03-10"
 counts:
-  previews: null
+  previews: 14
   performances: 9
   intermissions: 1
 runtime_minutes: null
@@ -72,6 +72,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ann"
+      performer: "Dixie Carter"
+      person_id: "23650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kenneth"
+      performer: "Harvey Evans"
+      person_id: "44563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard"
+      performer: "Jerry Lanning"
+      person_id: "54962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "John Newton"
+      person_id: "58236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fay"
+      performer: "Mary Small"
+      person_id: "76257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David"
+      performer: "Robert Spencer"
+      person_id: "94831"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -84,10 +126,34 @@ people:
       role: "lyricist"
       name: "Lee Goldsmith"
       person_id: "65615"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Frank"
+      person_id: "21739"
+    - department: "music"
+      role: "Composer"
+      name: "Lawrence Hurwit"
+      person_id: "65318"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "David Frank"
+      person_id: "21739"
     - department: "direction"
       role: "choreographer"
       name: "Jered Barclay"
       person_id: "54699"
+    - department: "direction"
+      role: "Director"
+      name: "Jered Barclay"
+      person_id: "54699"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jered Barclay"
+      person_id: "54699"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Mary Jane Houdina"
+      person_id: "75904"
     - department: "design"
       role: "lighting designer"
       name: "Marc B Weiss"
@@ -96,10 +162,28 @@ people:
       role: "scenic designer"
       name: "Peter Haravey"
       person_id: "89210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Haravey"
+      person_id: "89210"
+    - department: "design"
+      role: "Costume Design"
+      name: "Zoe Brown"
+      person_id: "pbp-zoebrown"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
       name: "Lawrence S Sokol"
       person_id: "65380"
+    - role: "Producer"
+      name: "Balemar Prods"
+      person_id: "pbp-balemarprods"
+    - role: "Producer"
+      name: "Lawrence E. Sokol"
+      person_id: "pbp-lawrenceesokol"
   crew:
     - role: "stage manager"
       name: "Bob Burland"
@@ -107,6 +191,12 @@ people:
     - role: "production stage manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "Production Stage Manager"
+      name: "May Muth"
+      person_id: "77741"
+    - role: "Stage Manager"
+      name: "Bob Burland"
+      person_id: "11950"
   orchestra: []
   replacements: []
 box_office:
@@ -141,7 +231,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -180,7 +269,8 @@ In heavy metal and rock music, a sextet typically contains, but is not restricte
 | Field | Value |
 | --- | --- |
 | Opened | 1974-03-03 |
-| Previewed from | — |
+| Previewed from | 1974-02-20 |
+| Previews | 14 |
 | Closed | 1974-03-10 |
 | Performances | 9 |
 | Intermissions | 1 |
@@ -196,6 +286,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ann | Dixie Carter |
+| David | Robert Spencer |
+| Fay | Mary Small |
+| Kenneth | Harvey Evans |
+| Leonard | Jerry Lanning |
+| Paul | John Newton |
 | Performer | Dixie Carter |
 | Performer | Harvey Evans |
 | Performer | Jerry Lanning |
@@ -209,10 +305,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Lawrence Hurwit |
+| Music Orchestrations | David Frank |
+| Musical Director | David Frank |
 | composer | Lawrence Hurwit |
 | lyricist | Lee Goldsmith |
 
@@ -220,12 +323,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Mary Jane Houdina |
+| Choreographer | Jered Barclay |
+| Director | Jered Barclay |
 | choreographer | Jered Barclay |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Zoe Brown |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Peter Haravey |
 | lighting designer | Marc B Weiss |
 | scenic designer | Peter Haravey |
 
@@ -233,6 +342,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | James Walsh |
+| Press Representative | Milly Schoenbaum, Solters / Sabinson / Roskin Inc. |
+| Producer | Balemar Prods, Lawrence E. Sokol |
 | general manager | James Walsh |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Lawrence S Sokol |
@@ -241,6 +353,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | May Muth |
+| Stage Manager | Bob Burland |
 | production stage manager | May Muth |
 | stage manager | Bob Burland |
 
@@ -252,6 +366,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Lee Goldsmith |
+| Lyrics | Lee Goldsmith |
+| Writer | Harvey Perr |
 | bookwriter | Harvey Perr |
 
 ## Box Office
@@ -272,7 +389,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

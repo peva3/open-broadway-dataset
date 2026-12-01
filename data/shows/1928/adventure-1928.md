@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-09-25"
-  closing: null
+  closing: "1928-10-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Republic"
       city: "New York"
       start: "1928-09-25"
-      end: null
+      end: "1928-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Michael O'Shane"
+      performer: "John Litel"
+      person_id: "57988"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,10 +143,21 @@ people:
       role: "director"
       name: "J Bernard Steele"
       person_id: "49283"
+    - department: "direction"
+      role: "Director"
+      name: "J Bernard Steele"
+      person_id: "49283"
+    - department: "direction"
+      role: "Director"
+      name: "Rollo Lloyd"
+      person_id: "95552"
   producers:
     - role: "producer"
       name: "Inc. Bernard Steele"
       person_id: "9691"
+    - role: "Producer"
+      name: "Bernard Steele"
+      person_id: "9690"
   crew: []
   orchestra: []
   replacements: []
@@ -176,7 +194,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +223,13 @@ sources:
 | --- | --- |
 | Opened | 1928-09-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-10-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Republic, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -231,6 +249,7 @@ No pre-Broadway engagement recorded.
 | Jed Hampton | William Ingersoll |
 | Kitty | Ruth Hunter |
 | Michael O'Shane | John B Litel |
+| Michael O'Shane | John Litel |
 | Pedro | Rollo Lloyd |
 | Porter | Richard Bengal |
 | Second Herder | Ernie Teele |
@@ -242,6 +261,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +273,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | J Bernard Steele, Rollo Lloyd |
 | director | J Bernard Steele |
 
 ## Design
@@ -260,6 +284,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bernard Steele |
 | producer | Inc. Bernard Steele |
 
 ## Stage Crew
@@ -274,6 +299,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Willard |
 | playwright | John Willard |
 
 ## Box Office
@@ -294,7 +320,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

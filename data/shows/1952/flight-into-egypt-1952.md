@@ -149,12 +149,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hassan"
+      performer: "Fred Williams"
+      person_id: "36713"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Staging"
       name: "Elia Kazan"
       person_id: "29305"
     - department: "design"
@@ -165,12 +176,26 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
       name: "Irene Mayer Selznick"
       person_id: "48505"
+    - role: "Producer"
+      name: "Irene Mayer Selznick"
+      person_id: "48505"
   crew:
     - role: "stage manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Stage Manager"
       name: "Jose Véga"
       person_id: "59334"
   orchestra: []
@@ -236,6 +261,7 @@ sources:
 | --- | --- |
 | Opened | 1952-03-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-04-19 |
 | Performances | 46 |
 | Intermissions | 0 |
@@ -260,6 +286,7 @@ No pre-Broadway engagement recorded.
 | Ghoulos | Joseph Anthony |
 | Glubb | Zero Mostel |
 | Hassan | Fred Williams |
+| Hassan | Fred Williams |
 | Lili Engel | Gusti Huber |
 | Lipton | Fred Stewart |
 | Miss Foster | Jo Van Fleet |
@@ -275,6 +302,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -283,12 +314,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elia Kazan |
 | director (staging) | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Scenic Design | Jo Mielziner |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Jo Mielziner |
 
@@ -296,12 +330,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Irene Mayer Selznick |
 | producer | Irene Mayer Selznick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Jose Véga |
 | stage manager | Jose Véga |
 
 ## Orchestra
@@ -312,6 +348,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Tabori |
 | playwright | George Tabori |
 
 ## Box Office

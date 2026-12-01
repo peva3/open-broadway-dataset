@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1941-02-05"
       end: "1941-02-22"
@@ -275,6 +275,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "One of the Eleven Friends; Singer"
+      performer: "Eva Burton"
+      person_id: "32579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Eleven Friends; Singer"
+      performer: "Alyce Carter"
+      person_id: "4125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Seven Friends; Singer"
+      performer: "William Castle"
+      person_id: "110372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; One of the Seven Friends"
+      performer: "Lew Christensen"
+      person_id: "66926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Brown"
+      performer: "Thomas Ewell"
+      person_id: "104450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Eleven Friends; Singer"
+      performer: "Ruth Gibbs"
+      person_id: "97166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Seven Friends; Singer"
+      performer: "Roy Johnston"
+      person_id: "96557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; One of the Eleven Friends"
+      performer: "Elise Reiman"
+      person_id: "29438"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -295,14 +351,37 @@ people:
       role: "choreographer"
       name: "Lew Christensen"
       person_id: "66926"
+    - department: "direction"
+      role: "Orchestra Director"
+      name: "Daniel Mendelsohn"
+      person_id: "21008"
+    - department: "direction"
+      role: "Director"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lew Christensen"
+      person_id: "66926"
     - department: "design"
       role: "scenic designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -360,7 +439,7 @@ sources:
 
 # Liberty Jones
 
-*Original musical · opened 05 February 1941 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 05 February 1941 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -368,11 +447,12 @@ sources:
 | --- | --- |
 | Opened | 1941-02-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-02-22 |
 | Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -387,6 +467,9 @@ No pre-Broadway engagement recorded.
 | A Shirt | Louis Polan |
 | A Shirt | Richard Sanders |
 | Commander Tom Smith | John Beal |
+| Dancer; One of the Eleven Friends | Elise Reiman |
+| Dancer; One of the Seven Friends | Lew Christensen |
+| Dick Brown | Thomas Ewell |
 | Dick Brown | Tom Ewell |
 | Doctor, Committee Member, Policeman | William Mende |
 | Doctor, Committee Member, Policeman | Allan Frank |
@@ -408,12 +491,17 @@ No pre-Broadway engagement recorded.
 | One of the Eleven Friends | Honora Harwood |
 | One of the Eleven Friends | Barbara Brown |
 | One of the Eleven Friends | Bedelia Falls |
+| One of the Eleven Friends; Singer | Eva Burton |
+| One of the Eleven Friends; Singer | Alyce Carter |
+| One of the Eleven Friends; Singer | Ruth Gibbs |
 | One of the Seven Friends | Vincent Gardner |
 | One of the Seven Friends | Craig Mitchell |
 | One of the Seven Friends | Jack Parsons |
 | One of the Seven Friends | Joseph Anthony |
 | One of the Seven Friends | Lew Christensen |
 | One of the Seven Friends | Roy Johnston |
+| One of the Seven Friends; Singer | William Castle |
+| One of the Seven Friends; Singer | Roy Johnston |
 | Reporter | Crahan Denton |
 | Reporter | Don Glenn |
 | Singer | William Castle |
@@ -425,6 +513,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -435,6 +527,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Lew Christensen |
+| Director | John Houseman |
+| Orchestra Director | Daniel Mendelsohn |
 | choreographer | Lew Christensen |
 | director | John Houseman |
 | orchestra director | Daniel Mendelsohn |
@@ -443,12 +538,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Scenic Design | Raoul Pène+Du+Bois |
 | scenic designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -463,6 +561,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Philip Barry |
+| Lyrics | Paul Bowles |
+| Music | Paul Bowles |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | bookwriter | Philip Barry |
 | production supervisor | Lawrence Langner |
 

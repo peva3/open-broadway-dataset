@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1928-11-26"
       end: null
@@ -149,6 +149,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Uncle Oliver"
+      performer: "Albert G Andrews"
+      person_id: "2083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grant"
+      performer: "Benjamin Hoagland"
+      person_id: "9407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Central Control; Endicott"
+      performer: "Percy Moore"
+      person_id: "88877"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +178,15 @@ people:
       role: "director (staging)"
       name: "Austin Strong"
       person_id: "7801"
+    - department: "direction"
+      role: "Staging"
+      name: "Austin Strong"
+      person_id: "7801"
   producers:
     - role: "producer"
+      name: "Frank C Reilly"
+      person_id: "35271"
+    - role: "Producer"
       name: "Frank C Reilly"
       person_id: "35271"
   crew: []
@@ -219,7 +247,7 @@ sources:
 
 # A Play Without a Name
 
-*Original production · opened 26 November 1928 at the Booth Theatre (Broadway), New York*
+*Original production · opened 26 November 1928 at the Booth Theatre, New York*
 
 ## Run
 
@@ -227,11 +255,12 @@ sources:
 | --- | --- |
 | Opened | 1928-11-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -246,10 +275,12 @@ No pre-Broadway engagement recorded.
 | Anderson | Dwight Bridge |
 | Anne Russell | Peggy Wood |
 | Billy Neuman | Katherine Wilson |
+| Central Control; Endicott | Percy Moore |
 | Crinks | John Buckler |
 | Endicott | Percy Moore |
 | Fusi | Hiroji Yano |
 | Grant | Ben Hoagland |
+| Grant | Benjamin Hoagland |
 | Haries | Bernard Thornton |
 | Harry | Scott Welsh |
 | Hole | Herbert Dawley |
@@ -259,12 +290,17 @@ No pre-Broadway engagement recorded.
 | Theodore | Jean Del Val |
 | Tolhurst | Ernest Hunter |
 | Uncle Oliver | A G Andrews |
+| Uncle Oliver | Albert G Andrews |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -274,6 +310,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Austin Strong |
 | director (staging) | Austin Strong |
 
 ## Design
@@ -284,6 +321,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank C Reilly |
 | producer | Frank C Reilly |
 
 ## Stage Crew
@@ -298,6 +336,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Austin Strong |
 | playwright | Austin Strong |
 
 ## Box Office

@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1950-06-28"
+      end: "1951-02-24"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1950-06-28"
-        end: "1951-02-24"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -191,6 +191,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Waldo Bromley; Wilbur Winterbottom; 3rd Rube; Husband"
+      performer: "\"Hi Wilberforce\" Conley"
+      person_id: "13"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Irvington Irving; Barker; Policeman; Proprietor; Second Husband (\"Minnie\")"
+      performer: "Dick Dana"
+      person_id: "23454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Irvington Irving; Passerby; Second Wife"
+      performer: "Shannon Dean"
+      person_id: "99487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Paige; Butler; Detective; First Paperhanger"
+      performer: "\"Spike\" Hamilton"
+      person_id: "26"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beechum; First Husband; Slicker"
+      performer: "\"Peanuts\" Mann"
+      person_id: "21"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. C. C. Chedder; 1st Rube; Banker; Second Husband"
+      performer: "Red Marshall"
+      person_id: "91929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mlle. Dagmar Pepper; First Wife"
+      performer: "Lina Romay"
+      person_id: "67702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cat Girl; The Shimmy"
+      performer: "Lilly Christine"
+      person_id: "67629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Rube; Second Paperhanger"
+      performer: "Bozo Snyder"
+      person_id: "12554"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -207,6 +270,18 @@ people:
       role: "choreographer"
       name: "James Starbuck"
       person_id: "52174"
+    - department: "direction"
+      role: "Director"
+      name: "Bobby Clark"
+      person_id: "12259"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "James Starbuck"
+      person_id: "52174"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -215,8 +290,19 @@ people:
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
+      name: "Michael Todd"
+      person_id: "79229"
+    - role: "Producer"
       name: "Michael Todd"
       person_id: "79229"
   crew: []
@@ -251,12 +337,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -265,7 +349,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -283,7 +366,7 @@ sources:
 
 # Michael Todd's Peep Show
 
-*Original revue · opened 28 June 1950 at the Winter Garden Theatre, London*
+*Original revue · opened 28 June 1950 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -297,28 +380,28 @@ Critic George Jean Nathan wrote that Peep Show emphasized "sex, ferociously".
 | --- | --- |
 | Opened | 1950-06-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-02-24 |
 | Performances | 278 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1950-06-28 | 1951-02-24 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | 1st Rube | Red Marshall |
+| 2nd Rube; Second Paperhanger | Bozo Snyder |
 | 3rd Rube | "Hi Wilberforce" Conley |
 | Beechum | "Peanuts" Mann |
+| Beechum; First Husband; Slicker | "Peanuts" Mann |
+| Dr. C. C. Chedder; 1st Rube; Banker; Second Husband | Red Marshall |
 | Ensemble | Bettina Edwards |
 | Ensemble | Valarie Wallace |
 | Ensemble | Christina Frerichs |
@@ -333,11 +416,17 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | First Wife | Lina Romay |
 | Guest | Clifford Guest |
 | Joseph Paige | "Spike" Hamilton |
+| Joseph Paige; Butler; Detective; First Paperhanger | "Spike" Hamilton |
 | Lydia Fitz-Hugh | Linda Bishop |
+| Mlle. Dagmar Pepper; First Wife | Lina Romay |
+| Mr. Irvington Irving; Barker; Policeman; Proprietor; Second Husband ("Minnie") | Dick Dana |
+| Mrs. Irvington Irving; Passerby; Second Wife | Shannon Dean |
 | Passerby | Shannon Dean |
 | Second Husband ("Minnie") | Dick Dana |
 | Second Paperhanger | Bozo Snyder |
+| The Cat Girl; The Shimmy | Lilly Christine |
 | The Shimmy | Lilly Christine |
+| Waldo Bromley; Wilbur Winterbottom; 3rd Rube; Husband | "Hi Wilberforce" Conley |
 | Wife | Christine Moll |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -345,6 +434,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -356,6 +449,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | James Starbuck |
+| Director | Bobby Clark, Hassard Short |
 | choreographer | James Starbuck |
 | director | Hassard Short |
 
@@ -363,6 +458,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Scenic Design | Howard Bay |
 | costume designer | Irene Sharaff |
 | scenic designer | Howard Bay |
 
@@ -370,6 +467,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Merle Debuskey |
+| Producer | Michael Todd |
 | producer | Michael Todd |
 
 ## Stage Crew
@@ -384,6 +483,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Bobby Clark |
+| Lyrics | Prince Chakrband Bhumibol |
+| Music | Prince Chakrband Bhumibol |
 | bookwriter | Bobby Clark |
 
 ## Box Office
@@ -405,7 +507,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -414,9 +515,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

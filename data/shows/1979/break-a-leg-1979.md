@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-04-19"
   opening: "1979-04-29"
   closing: "1979-04-29"
 counts:
-  previews: null
+  previews: 12
   performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1979-04-29"
       end: "1979-04-29"
@@ -107,7 +107,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Actor; Carlo Mizzi; Coachman; Painter; Usher"
+      performer: "James Cahill"
+      person_id: "51301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor; Stagehand"
+      performer: "Timothy Lewis"
+      person_id: "105079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actress; Cleaning Woman; Mitzi Karlowe; Usher; Wardrobe Mistress"
+      performer: "Patricia O’Connell"
+      person_id: "87078"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dietrich Merkenschrift"
+      performer: "Joseph Leon"
+      person_id: "59762"
+      covers: null
+      start: null
+      end: null
+    - character: "Gertie Kessel; Actress; Cleaning Woman; Mitzi Karlowe; Usher; Wardrobe Mistress"
+      performer: "Natalie Norwick"
+      person_id: "83840"
+      covers: null
+      start: null
+      end: null
+    - character: "Actor; Carlo Mizzi; Coachman; Painter; Pepi Lubauer; Usher"
+      performer: "Fred Chalfy"
+      person_id: "36346"
+      covers: null
+      start: null
+      end: null
+    - character: "Imre Laszlo; Johann Schiml"
+      performer: "Michael Connolly"
+      person_id: "78546"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -117,6 +162,14 @@ people:
       person_id: "16781"
     - department: "direction"
       role: "assistant director"
+      name: "Timothy Helgeson"
+      person_id: "105063"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Nelson Reilly"
+      person_id: "16781"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Timothy Helgeson"
       person_id: "105063"
     - department: "design"
@@ -135,6 +188,22 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ray Iagnocco"
+      person_id: "91545"
   producers:
     - role: "producer"
       name: "Irwin Meyer"
@@ -142,6 +211,15 @@ people:
     - role: "producer (in association with)"
       name: "Jerold H Rubenstein"
       person_id: "54778"
+    - role: "Producer"
+      name: "Stephen R. Friedman"
+      person_id: "pbp-stephenrfriedman"
+    - role: "Producer"
+      name: "Irwin Meyer"
+      person_id: "48836"
+    - role: "Producer"
+      name: "Kenneth D Laub"
+      person_id: "63322"
   crew:
     - role: "stage manager"
       name: "Jim Woolley"
@@ -149,6 +227,15 @@ people:
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
+      name: "Fred Chalfy"
+      person_id: "36346"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
   orchestra: []
   replacements: []
 box_office:
@@ -180,12 +267,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -204,19 +288,20 @@ sources:
 
 # Break a Leg
 
-*Original play · opened 29 April 1979 at the Palace Theatre (Broadway), New York*
+*Original play · opened 29 April 1979 at the Palace Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-04-29 |
-| Previewed from | — |
+| Previewed from | 1979-04-19 |
+| Previews | 12 |
 | Closed | 1979-04-29 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -228,7 +313,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Actor | Timothy Lewis |
+| Actor; Carlo Mizzi; Coachman; Painter; Usher | James Cahill |
+| Actor; Stagehand | Timothy Lewis |
 | Actress | Natalie Norwick |
+| Actress; Cleaning Woman; Mitzi Karlowe; Usher; Wardrobe Mistress | Patricia O’Connell |
 | Coachman | Fred Chalfy |
 | Dietrich Merkenschrift | Jack Weston |
 | Freitag | Joseph Leon |
@@ -243,7 +331,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Actor; Carlo Mizzi; Coachman; Painter; Pepi Lubauer; Usher | Fred Chalfy | Understudy/Swing |
+| Dietrich Merkenschrift | Joseph Leon | Understudy/Swing |
+| Gertie Kessel; Actress; Cleaning Woman; Mitzi Karlowe; Usher; Wardrobe Mistress | Natalie Norwick | Understudy/Swing |
+| Imre Laszlo; Johann Schiml | Michael Connolly | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -253,6 +350,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Timothy Helgeson |
+| Director | Charles Nelson Reilly |
 | assistant director | Timothy Helgeson |
 | director | Charles Nelson Reilly |
 
@@ -260,6 +359,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Ray Iagnocco |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Peter Larkin |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ray Iagnocco |
 | lighting designer | Marc B Weiss |
@@ -269,6 +372,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Feuer &amp; Ritzer |
+| Company Manager | James Mennen |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Solters &amp; Roskin, Inc. |
+| Producer | Irwin Meyer, Kenneth D Laub, Stephen R. Friedman |
 | advertising | Ash  LeDonne |
 | casting | Feuer  Ritzer |
 | company manager | James G Mennen |
@@ -281,6 +390,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Lawrence |
+| Stage Manager | Fred Chalfy, Jim Woolley |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 
@@ -292,6 +403,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Japanese Movement Consultant | Atsumi Sakato |
+| Produced In Association With | Warner Plays, Inc. |
+| Produced in Association with | Arthur Mogull, Jerold H Rubenstein |
+| Production Associate | Claire Nichtern |
+| Technical Coordinator | Arthur P Siccardi |
+| Writer | Ira Levin |
 | playwright | Ira Levin |
 | production associate | Claire Nichtern |
 | technical coordinator | Arthur Siccardi |
@@ -315,8 +432,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -324,7 +439,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

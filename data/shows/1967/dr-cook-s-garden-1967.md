@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-09-18"
   opening: "1967-09-25"
   closing: "1967-09-30"
 counts:
-  previews: null
+  previews: 6
   performances: 8
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dr. Jim Tennyson"
+      performer: "Peter Haig"
+      person_id: "89202"
+      covers: null
+      start: null
+      end: null
+    - character: "Bea Schmidt; Dora Ludlow"
+      performer: "Jen Jones"
+      person_id: "54394"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Leonard Cook; Elias Hart"
+      performer: "Seymour Penzner"
+      person_id: "99387"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,12 +112,32 @@ people:
       role: "director"
       name: "Ira Levin"
       person_id: "48363"
+    - department: "direction"
+      role: "Director"
+      name: "Ira Levin"
+      person_id: "48363"
+    - department: "direction"
+      role: "Director"
+      name: "George C Scott"
+      person_id: "38473"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
       person_id: "21829"
     - department: "design"
       role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
   producers:
@@ -109,11 +147,26 @@ people:
     - role: "producer"
       name: "Subber"
       person_id: "97825"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Associate Producer"
+      name: "Frank Prince"
+      person_id: "35865"
+    - role: "Associate Producer"
+      name: "Manuel Seff"
+      person_id: "71931"
   crew:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
     - role: "assistant stage manager"
+      name: "Tom Leith"
+      person_id: "105484"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Assistant Stage Manager"
       name: "Tom Leith"
       person_id: "105484"
   orchestra: []
@@ -147,11 +200,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -185,7 +235,8 @@ Dr. Cook's Garden is a play by Ira Levin. It was adapted as a TV movie in 1971 s
 | Field | Value |
 | --- | --- |
 | Opened | 1967-09-25 |
-| Previewed from | — |
+| Previewed from | 1967-09-18 |
+| Previews | 6 |
 | Closed | 1967-09-30 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -214,7 +265,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bea Schmidt; Dora Ludlow | Jen Jones | Understudy/Swing |
+| Dr. Jim Tennyson | Peter Haig | Understudy/Swing |
+| Dr. Leonard Cook; Elias Hart | Seymour Penzner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -224,12 +283,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George C Scott, Ira Levin |
 | director | Ira Levin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Noel Taylor |
 | scenic designer | David Hays |
 
@@ -237,6 +300,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Associate Producer | Frank Prince, Manuel Seff |
+| Company Manager | Helen Richards |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Bob Ullman |
+| Producer | Arnold Saint Subber |
 | advertising | Ingram Ash |
 | associate producer | Manuel Seff |
 | company manager | Helen Richards |
@@ -249,6 +319,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tom Leith |
+| Production Stage Manager | Mortimer V Halpern |
 | assistant stage manager | Tom Leith |
 | production stage manager | Mortimer Halpern |
 
@@ -260,6 +332,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ira Levin |
 | assistant to mr. hays | John Gleason |
 | assistant to mr. scott | Nancy Meckler |
 | playwright | Ira Levin |
@@ -283,15 +356,13 @@ James Tennyson is a young and idealistic physician who returns to his hometown o
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

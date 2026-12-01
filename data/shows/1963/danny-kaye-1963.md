@@ -65,6 +65,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The Johnny Mann Singers"
+      person_id: "pbp-thejohnnymannsingers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Marquis Family"
+      person_id: "pbp-themarquisfamily"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,13 +87,33 @@ people:
       role: "musical director"
       name: "Johnny Mann"
       person_id: "58951"
+    - department: "music"
+      role: "Musical Director"
+      name: "Johnny Mann"
+      person_id: "58951"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Johnny Mann"
+      person_id: "58951"
     - department: "design"
       role: "lighting designer"
       name: "David Bines"
       person_id: "21548"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Bines"
+      person_id: "21548"
   producers: []
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Drums"
+      performer: "Sidney Kaye"
+      person_id: "pbp-sidneykaye"
+      chair: null
+    - instrument: "Piano"
+      performer: "Sammy Prager"
+      person_id: "98284"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -116,7 +150,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -143,6 +176,7 @@ sources:
 | --- | --- |
 | Opened | 1963-04-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-05-11 |
 | Performances | 47 |
 | Intermissions | 1 |
@@ -163,6 +197,8 @@ No pre-Broadway engagement recorded.
 | Performer | Family |
 | Performer | Danny Kaye |
 | Performer | Señor Wences |
+| Performer | The Johnny Mann Singers |
+| Performer | The Marquis Family |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -170,10 +206,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements | Johnny Mann |
+| Musical Director | Johnny Mann |
 | musical director | Johnny Mann |
 
 ## Direction and Choreography
@@ -184,12 +226,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | David Bines |
 | lighting designer | David Bines |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Herbert Bonis |
+| Press Representative | Ben Washer, Frank Goodman |
 | general manager | Herbert Bonis |
 | press representative | Ben Washer |
 
@@ -199,12 +244,18 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Sidney Kaye |
+| Piano | Sammy Prager |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Girls' Fashions | Mr. Mort |
+| Public Relations | Rogers &amp; Cowan, Inc. |
+| Ziegfeld Theatre Orchestra Personnel Manager | Morris Stonzek |
 | public relations | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -227,7 +278,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

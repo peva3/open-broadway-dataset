@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-05-05"
   opening: "1978-05-13"
   closing: "1978-12-31"
 counts:
-  previews: null
+  previews: 12
   performances: 274
   intermissions: 1
 runtime_minutes: null
@@ -254,7 +254,76 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lidia"
+      performer: "Josie de+Guzman"
+      person_id: "60408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eric"
+      performer: "Evan Miranda"
+      person_id: "32719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Timothy Britten Parker"
+      person_id: "105037"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Carey Bond"
+      person_id: "14194"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Michele Dagavarian"
+      person_id: "79376"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Jerome Dekie"
+      person_id: "54794"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Katherine Diamond"
+      person_id: "62237"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Sheila Gibbs"
+      person_id: "99628"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "C S Hayward"
+      person_id: "13834"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Michael Laylor"
+      person_id: "78883"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Timmy Michaels"
+      person_id: "105024"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -268,6 +337,18 @@ people:
       person_id: "29770"
     - department: "direction"
       role: "nysf casting director"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - department: "direction"
+      role: "Director"
+      name: "Elizabeth Swados"
+      person_id: "29770"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Elizabeth Swados"
+      person_id: "29770"
+    - department: "direction"
+      role: "NYSF Casting Director"
       name: "Rosemarie Tichler"
       person_id: "96268"
     - department: "design"
@@ -290,6 +371,30 @@ people:
       role: "lighting designer"
       name: "Jennifer Tipton"
       person_id: "54612"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Woods Mackintosh"
+      person_id: "112108"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bill Dreisbach"
+      person_id: "11107"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -300,6 +405,15 @@ people:
     - role: "producer"
       name: "Joseph Papp"
       person_id: "59906"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Original Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -308,6 +422,18 @@ people:
       name: "Gregory Meeh"
       person_id: "41991"
     - role: "stage manager"
+      name: "Patricia Morinelli"
+      person_id: "87061"
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - role: "Stage Manager"
+      name: "Peter Glazer"
+      person_id: "89171"
+    - role: "Stage Manager"
       name: "Patricia Morinelli"
       person_id: "87061"
   orchestra:
@@ -319,7 +445,31 @@ people:
       performer: "Patience Higgins"
       person_id: "86895"
       chair: null
-  replacements: []
+    - instrument: "Guitar"
+      performer: "Elizabeth Swados"
+      person_id: "29770"
+      chair: null
+    - instrument: "Piano and Toy Piano"
+      performer: "Judith Fleisher"
+      person_id: "pbp-judithfleisher"
+      chair: null
+    - instrument: "Saxophone and Flutes"
+      performer: "Patience Higgins"
+      person_id: "86895"
+      chair: null
+    - instrument: "String Bass"
+      performer: "John Schimmel"
+      person_id: "58516"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kenya Brome"
+      person_id: "pbp-kenyabrome"
+      character: "Chorus"
+    - role: "Replacement Performer"
+      name: "Timothy Britten Parker"
+      person_id: "105037"
+      character: "Understudy"
 box_office:
   source: null
   first_week: null
@@ -424,11 +574,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -464,7 +611,8 @@ Runaways is a musical which was written, composed, choreographed and directed by
 | Field | Value |
 | --- | --- |
 | Opened | 1978-05-13 |
-| Previewed from | — |
+| Previewed from | 1978-05-05 |
+| Previews | 12 |
 | Closed | 1978-12-31 |
 | Performances | 274 |
 | Intermissions | 1 |
@@ -482,6 +630,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A. J. | Carlo Imperato |
 | Chorus | Timmy Michaels |
+| Chorus | Timothy Britten Parker |
 | Chorus | Toby Parker |
 | Chorus | Jerome Dekie |
 | Chorus | John Gallogly |
@@ -491,6 +640,7 @@ No pre-Broadway engagement recorded.
 | Deidre | Karen Evans |
 | Eddie | Jon Matthews |
 | Eric | Evan H Miranda |
+| Eric | Evan Miranda |
 | EZ | Leonard Brown |
 | Hubbell | Bruce Hlibok |
 | Iggy | Jonathan Feig |
@@ -498,6 +648,7 @@ No pre-Broadway engagement recorded.
 | Jackie | Rachael Kelly |
 | Jane | Kate Schellenbach |
 | Lazar | David Schechter |
+| Lidia | Josie de+Guzman |
 | Lidia | Jossie de Guzman |
 | Luis | Ray Contreras |
 | Manny | Randy Ruiz |
@@ -517,7 +668,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Timmy Michaels | Understudy/Swing |
+| Understudy | C S Hayward | Understudy/Swing |
+| Understudy | Carey Bond | Understudy/Swing |
+| Understudy | Jerome Dekie | Understudy/Swing |
+| Understudy | Katherine Diamond | Understudy/Swing |
+| Understudy | Michael Laylor | Understudy/Swing |
+| Understudy | Michele Dagavarian | Understudy/Swing |
+| Understudy | Sheila Gibbs | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chorus | Kenya Brome | Replacement Performer |
+| Understudy | Timothy Britten Parker | Replacement Performer |
 
 ## Music
 
@@ -529,6 +696,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Elizabeth Swados |
+| Director | Elizabeth Swados |
+| NYSF Casting Director | Rosemarie Tichler |
 | director | Elizabeth Swados |
 | nysf casting director | Rosemarie Tichler |
 
@@ -536,6 +706,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hilary Rosenfeld |
+| Hair Design | J Roy Helland |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | Douglas W Schmidt, Woods Mackintosh |
+| Sound Design | Bill Dreisbach |
 | costume designer | Hilary Rosenfeld |
 | hair designer | J Roy Helland |
 | lighting designer | Jennifer Tipton |
@@ -546,6 +721,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bernard Gersten |
+| Company Manager | Bob MacDonald, Roger Alan Gindi |
+| General Press Representative | Merle Debuskey |
+| NYSF General Manager | Robert Kamlot |
+| Original Producer | New York Shakespeare Festival |
+| Press Representative | Richard Kornberg |
+| Producer | Joseph Papp |
 | associate producer | Bernard Gersten |
 | company manager | Bob MacDonald |
 | general press representative | Merle Debuskey |
@@ -558,6 +740,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| NYSF Production Manager | Andrew Mihok |
+| Production Stage Manager | Gregory Meeh |
+| Stage Manager | Patricia Morinelli, Peter Glazer |
 | nysf production manager | Andrew Mihok |
 | production stage manager | Gregory Meeh |
 | stage manager | Patricia Morinelli |
@@ -566,6 +751,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Guitar | Elizabeth Swados |
+| Piano and Toy Piano | Judith Fleisher |
+| Saxophone and Flutes | Patience Higgins |
+| String Bass | John Schimmel |
 | saxophone and flutes | Patience Higgins |
 | string bass | John Schimmel |
 
@@ -573,6 +762,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Text (Spanish Argument from "Footsteps" and "Nightmares in Spanish") | Josie de+Guzman |
+| Additional text | Vincent Stewart |
+| Additional text ("A.J.'s Dream") | Carlo Imperato |
+| Additional text ("Hubbell--You Don't Understand" and "Hubbell--Out On The Street") | Bruce Hlibok |
+| Additional text ("Jackie's Dream") | Diane Lane |
+| Additional text ("Lazar's Hero" and "Lazar's Dream") | David Schechter |
+| Additional text ("Nightmares in Spanish") | Ray Contreras |
+| Additional text ("Roby's Dream") | Venustra K Robinson |
+| Additional text (Spanish Argument from "Footsteps" and "Nightmares in Spanish") | Randy Ruiz |
+| Book | Elizabeth Swados |
+| Congas, Timbales, Bongos, Bell Sirens and Others | Leopoldo F. Fleming |
+| English-Spanish Translations | Josie de+Guzman |
+| Lyrics | Elizabeth Swados |
+| Music | Elizabeth Swados |
+| NYSF Production Supervisor | Jason Steven Cohen |
+| Photographer | Martha Swope |
+| Trap Set, Triangle, Glass and Ratchet | David Sawyer |
 | nysf production supervisor | Jason Steven Cohen |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -605,14 +811,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

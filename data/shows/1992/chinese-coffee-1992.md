@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-05-28"
   opening: "1992-06-24"
   closing: "1992-08-01"
 counts:
-  previews: null
+  previews: 14
   performances: 11
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1992-06-24"
       end: "1992-08-01"
@@ -56,6 +56,14 @@ people:
       role: "circle in the square director of development"
       name: "Craig Raia"
       person_id: "19986"
+    - department: "direction"
+      role: "Director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "direction"
+      role: "Circle in the Square Director of Development"
+      name: "Craig Raia"
+      person_id: "19986"
     - department: "design"
       role: "lighting designer"
       name: "Arden Fingerhut"
@@ -68,7 +76,22 @@ people:
       role: "costume designer"
       name: "Zack Brown"
       person_id: "112489"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+  producers:
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Joe Lorden"
@@ -76,6 +99,15 @@ people:
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "Stage Manager"
+      name: "Joe Lorden"
+      person_id: "56387"
   orchestra: []
   replacements: []
 box_office:
@@ -159,7 +191,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -185,7 +216,7 @@ sources:
 
 # Chinese Coffee
 
-*Revival play · opened 24 June 1992 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 24 June 1992 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -197,12 +228,13 @@ It premiered at the 2000 Telluride Film Festival, and was also screened at the 2
 | Field | Value |
 | --- | --- |
 | Opened | 1992-06-24 |
-| Previewed from | — |
+| Previewed from | 1992-05-28 |
+| Previews | 14 |
 | Closed | 1992-08-01 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -222,6 +254,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -230,6 +266,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Director of Development | Craig Raia |
+| Director | Arvin Brown |
 | circle in the square director of development | Craig Raia |
 | director | Arvin Brown |
 
@@ -237,6 +275,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Zack Brown |
+| Lighting Design | Arden Fingerhut |
+| Scenic Design | Zack Brown |
 | costume designer | Zack Brown |
 | lighting designer | Arden Fingerhut |
 | scenic designer | Zack Brown |
@@ -245,6 +286,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Alycia Aumuller, Judy Henderson |
+| Company Manager | Susan Elrod |
+| Press | Maria Somma |
+| Producer | Circle in the Square |
 | advertising | The Golden Group |
 | casting | Judy Henderson |
 | company manager | Susan Elrod |
@@ -253,6 +299,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Wm. Hare |
+| Stage Manager | Jack Gianino, Joe Lorden |
 | production stage manager | Hare |
 | stage manager | Joe Lorden |
 
@@ -264,6 +312,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Literary Advisor | Nancy Bosco |
+| Writer | Ira Lewis |
 | playwright | Ira Lewis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -298,7 +348,6 @@ In 1982 Greenwich Village, Harry Levine is a struggling writer barely eking out 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.

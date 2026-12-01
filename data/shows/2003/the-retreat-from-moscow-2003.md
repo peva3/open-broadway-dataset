@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-10-02"
   opening: "2003-10-23"
   closing: "2004-02-29"
 counts:
-  previews: null
+  previews: 23
   performances: 148
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2003-10-23"
       end: "2004-02-29"
@@ -72,12 +72,42 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Edward"
+      performer: "Edmond Genest"
+      person_id: "27253"
+      covers: null
+      start: null
+      end: null
+    - character: "Jamie"
+      performer: "Mark Saturno"
+      person_id: "74790"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice"
+      performer: "Sandra Shipley"
+      person_id: "98513"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "John Gromada"
+      person_id: "57599"
     - department: "direction"
       role: "assistant director"
+      name: "Jeremy Lewit"
+      person_id: "54742"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Jeremy Lewit"
       person_id: "54742"
     - department: "design"
@@ -112,6 +142,42 @@ people:
       role: "assistant costume designer"
       name: "Wade Laboissonniere"
       person_id: "108752"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Anne McMills"
+      person_id: "5871"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Sten Severson"
+      person_id: "101103"
   producers:
     - role: "associate producer"
       name: "McGhee Entertainment Inc"
@@ -119,6 +185,27 @@ people:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
+    - role: "Producer"
+      name: "Susan Quint Gallin"
+      person_id: "pbp-susanquintgallin"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Ron Kastner"
+      person_id: "95636"
+    - role: "Producer"
+      name: "True Love Productions"
+      person_id: "pbp-trueloveproductions"
+    - role: "Producer"
+      name: "Mary Lu Roffe"
+      person_id: "pbp-maryluroffe"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Associate Producer"
+      name: "McGhee Entertainment Inc"
+      person_id: "77913"
   crew:
     - role: "stage manager"
       name: "Denise Yaney"
@@ -129,6 +216,18 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "Production Manager"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
   replacements: []
 box_office:
@@ -314,11 +413,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -346,7 +442,7 @@ sources:
 
 # The Retreat From Moscow
 
-*Original play · opened 23 October 2003 at the Booth Theatre (Broadway), New York*
+*Original play · opened 23 October 2003 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -359,12 +455,13 @@ In 2019 the play was adapted by Nicholson into the feature film Hope Gap with An
 | Field | Value |
 | --- | --- |
 | Opened | 2003-10-23 |
-| Previewed from | — |
+| Previewed from | 2003-10-02 |
+| Previews | 23 |
 | Closed | 2004-02-29 |
 | Performances | 148 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -386,22 +483,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice | Sandra Shipley | Understudy/Swing |
+| Edward | Edmond Genest | Understudy/Swing |
+| Jamie | Mark Saturno | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | John Gromada |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jeremy Lewit |
+| Director | Daniel Sullivan |
 | assistant director | Jeremy Lewit |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Wade Laboissonniere |
+| Assistant Lighting Design | Anne McMills, Jason Lyons |
+| Assistant Sound Design | Christopher Cronin, Sten Severson |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | John Lee Beatty |
+| Sound Design | John Gromada |
 | assistant costume designer | Wade Laboissonniere |
 | assistant sound designer | Sten Severson |
 | assistant to the lighting designer | Rachel Eichorn |
@@ -415,6 +531,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Matthew Aibel |
+| Associate Producer | McGhee Entertainment Inc |
+| Casting | Daniel Swee |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
+| Producer | JAM Theatricals, Mary Lu Roffe, Ron Kastner, Stuart Thompson, Susan Quint Gallin, True Love Productions |
 | advertising | Inc. Spotco |
 | associate company manager | Matthew Aibel |
 | associate producer | McGhee Entertainment Inc |
@@ -427,6 +552,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions, Gene O'Donovan |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Denise Yaney |
 | production manager | Gene O'Donovan |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
@@ -439,6 +567,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Set Design | Eric Renschler |
+| Fight Consultant | Thomas Schall |
+| Photographer | Joan Marcus |
+| Playwright | William Nicholson |
+| Vocal Consultant | Elizabeth Smith |
 | assistant to stuart thompson | Caroline Prugh |
 | fight consultant | Thomas Schall |
 | playwright | William Nicholson |
@@ -485,14 +618,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

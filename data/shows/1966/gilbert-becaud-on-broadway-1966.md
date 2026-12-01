@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-10-29"
   opening: "1966-10-31"
   closing: "1966-11-19"
 counts:
-  previews: null
+  previews: 4
   performances: 19
   intermissions: 1
 runtime_minutes: null
@@ -49,16 +49,34 @@ people:
       role: "musical director"
       name: "Raymond Bernard"
       person_id: "91672"
+    - department: "music"
+      role: "Musical Director"
+      name: "Raymond Bernard"
+      person_id: "91672"
     - department: "design"
       role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
     - role: "producer"
       name: "Norman Twain"
       person_id: "85512"
+    - role: "Producer"
+      name: "Norman Twain"
+      person_id: "85512"
   crew:
     - role: "production stage manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
   orchestra:
@@ -69,6 +87,18 @@ people:
     - instrument: "electric guitar"
       performer: "Pierre DorRagon"
       person_id: "90166"
+      chair: null
+    - instrument: "Bass"
+      performer: "Herbert Tissier"
+      person_id: "46739"
+      chair: null
+    - instrument: "Electric Guitar"
+      performer: "Pierre DorRagon"
+      person_id: "90166"
+      chair: null
+    - instrument: "Spanish Guitar"
+      performer: "Harry Katz"
+      person_id: "pbp-harrykatz"
       chair: null
   replacements: []
 box_office:
@@ -104,7 +134,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -130,7 +159,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1966-10-31 |
-| Previewed from | — |
+| Previewed from | 1966-10-29 |
+| Previews | 4 |
 | Closed | 1966-11-19 |
 | Performances | 19 |
 | Intermissions | 1 |
@@ -154,10 +184,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Raymond Bernard |
 | composer | Gilbert Becaud |
 | musical director | Raymond Bernard |
 
@@ -169,12 +204,19 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Virginia Snow |
+| General Manager | Sherman Gross |
+| Press Assistant | Carl Samrock |
+| Press Representative | Max Eisen |
+| Producer | Norman Twain |
 | company manager | Virginia Snow |
 | general manager | Sherman Gross |
 | press assistant | Carl Samrock |
@@ -185,12 +227,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Gold |
 | production stage manager | Martin Gold |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Herbert Tissier |
+| Electric Guitar | Pierre DorRagon |
+| Spanish Guitar | Harry Katz |
 | bass | Herbert Tissier |
 | electric guitar | Pierre DorRagon |
 
@@ -198,6 +244,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Drummer | Pierre Lemarchand |
+| Featured Songs with Lyrics | Charles Aznavour, Gilbert Becaud, Mack David |
+| Lyrics for selections | Carl Sigman, Charles Aznavour, Gilbert Becaud, Jean Broussolle, Louis Amade, Mack David, Maurice Vidalin, Pierre Delanoe |
+| Music | Gilbert Becaud |
+| Pianist | Gilbert Sigrist |
+| Production Coordinator | Jean Silly |
 | drummer | Pierre Lemarchand |
 | pianist | Gilbert Sigrist |
 | production coordinator | Jean Silly |
@@ -220,7 +272,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

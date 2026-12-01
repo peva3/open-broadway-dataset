@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1953-05-28"
       end: "1954-04-03"
@@ -443,7 +443,212 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sadie; Dancing Ensemble"
+      performer: "Francine Bond"
+      person_id: "34941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim (Don Juan)"
+      performer: "Robert Fortier"
+      person_id: "94115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Mr. Harrison; Singing Ensemble"
+      performer: "Henry Hamilton"
+      person_id: "46168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Oxford; Singing Ensemble"
+      performer: "Gwen Harmon"
+      person_id: "42404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mildred; Dancing Ensemble"
+      performer: "Lorraine Havercroft"
+      person_id: "68734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monica; Dancing Ensemble"
+      performer: "Patty Ann Jackson"
+      person_id: "87382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael; Singing Ensemble"
+      performer: "John Michael King"
+      person_id: "58158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruby"
+      performer: "Joe Lautner"
+      person_id: "56379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph; Dancing Ensemble"
+      performer: "Ralph Linn"
+      person_id: "91110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Theatre Patron; Singing Ensemble"
+      performer: "Suzanne Lovell"
+      person_id: "102358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Miss Davenport; Singing Ensemble"
+      performer: "Deborah Remsen"
+      person_id: "22707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Theatre Patron; Singing Ensemble"
+      performer: "Barbara Lee Smith"
+      person_id: "8286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcia; Dancing Ensemble"
+      performer: "Thelma Tadlock"
+      person_id: "104070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda; Dancing Ensemble"
+      performer: "Norma Thornton"
+      person_id: "85342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "John Ford"
+      person_id: "90518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Jack Warren Konzal"
+      person_id: "pbp-jackwarrenkonzal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Edward Pfeiffer"
+      person_id: "28206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Georgia Reed"
+      person_id: "pbp-georgiareed"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Robert St Clair"
+      person_id: "94833"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jim (Don Juan)"
+      performer: "Lance Avant"
+      person_id: "64549"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty"
+      performer: "Francine Bond"
+      person_id: "34941"
+      covers: null
+      start: null
+      end: null
+    - character: "Sidney"
+      performer: "Jack Drummond"
+      person_id: "50208"
+      covers: null
+      start: null
+      end: null
+    - character: "Dario; Ruby"
+      performer: "Henry Hamilton"
+      person_id: "46168"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob"
+      performer: "Warren Kemmerling"
+      person_id: "109520"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry"
+      performer: "John Michael King"
+      person_id: "58158"
+      covers: null
+      start: null
+      end: null
+    - character: "Mac"
+      performer: "Larry Laurence"
+      person_id: "64739"
+      covers: null
+      start: null
+      end: null
+    - character: "Buzz; Herbie"
+      performer: "Ralph Linn"
+      person_id: "91110"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie (Me)"
+      performer: "Jack Rains"
+      person_id: "50583"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily (Juliet)"
+      performer: "Georgia Reed"
+      person_id: "pbp-georgiareed"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeanie"
+      performer: "Deborah Remsen"
+      person_id: "22707"
+      covers: null
+      start: null
+      end: null
+    - character: "Susie (Carmen)"
+      performer: "Thelma Tadlock"
+      person_id: "104070"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -455,15 +660,53 @@ people:
       role: "bookwriter/lyricist"
       name: "Oscar Hammerstein II"
       person_id: "86224"
+    - department: "music"
+      role: "Musical Director"
+      name: "Salvatore Dell'Isola"
+      person_id: "98017"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "\"i\" Robert Alton"
       person_id: "93689"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Dance and Musical Number Staging"
+      name: "Robert Alton"
+      person_id: "93688"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+  producers:
+    - role: "Producer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - role: "Producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
   crew:
     - role: "stage manager"
       name: "Beau Tilden"
@@ -474,8 +717,21 @@ people:
     - role: "assistant stage manager"
       name: "James Hammerstein"
       person_id: "51616"
+    - role: "General Stage Manager"
+      name: "Charles Atkin"
+      person_id: "99413"
+    - role: "Stage Manager"
+      name: "Beau Tilden"
+      person_id: "8943"
+    - role: "Assistant Stage Manager"
+      name: "James Hammerstein"
+      person_id: "51616"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Shirley Jones"
+      person_id: "99921"
+      character: "Singing Ensemble"
 box_office:
   source: null
   first_week: null
@@ -505,11 +761,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -532,7 +786,7 @@ sources:
 
 # Me And Juliet
 
-*Original musical · opened 28 May 1953 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 28 May 1953 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -545,11 +799,12 @@ Rodgers had long wanted to write a musical comedy about the cast and crew backst
 | --- | --- |
 | Opened | 1953-05-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-04-03 |
 | Performances | 358 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -560,7 +815,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Theatre Patron; Singing Ensemble | Barbara Lee Smith |
 | Another Theatre Patron | Susan Lovell |
+| Another Theatre Patron; Singing Ensemble | Suzanne Lovell |
 | Betty | Joan McCracken |
 | Bob | Mark Dawson |
 | Buzz | Buzz Miller |
@@ -573,6 +830,7 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Cheryl Parker |
 | Dancing Ensemble | Dorothy Silverherz |
 | Dancing Ensemble | Eddie Pfeiffer |
+| Dancing Ensemble | Edward Pfeiffer |
 | Dancing Ensemble | Elizabeth Logue |
 | Dancing Ensemble | Francine Bond |
 | Dancing Ensemble | Grant Delaney |
@@ -587,21 +845,33 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Patty Ann Jackson |
 | Dancing Ensemble | Penny Ann Green |
 | Dancing Ensemble | Ralph Linn |
+| Dancing Ensemble | Robert St Clair |
 | Dancing Ensemble | Rosemary Williams |
 | Dancing Ensemble | Shirley MacLaine |
+| Dancing Ensemble | Jack Warren Konzal |
 | Dario | George S Irving |
 | George | Randy Hall |
 | Herbie | Jackie Kelk |
 | Hilda | Norma Thornton |
+| Hilda; Dancing Ensemble | Norma Thornton |
 | Jeanie | Isabel Bigley |
 | Jim (Don Juan) | Bob Fortier |
+| Jim (Don Juan) | Robert Fortier |
 | Larry | Bill Hayes |
 | Lily (Juliet) | Helena Scott |
 | Mac | Ray Walston |
 | Marcia | Thelma Tadlock |
+| Marcia; Dancing Ensemble | Thelma Tadlock |
+| Michael; Singing Ensemble | John Michael King |
 | Mildred | Lorraine Havercroft |
+| Mildred; Dancing Ensemble | Lorraine Havercroft |
 | Milton | Herbert Wasserman |
+| Miss Oxford; Singing Ensemble | Gwen Harmon |
+| Monica; Dancing Ensemble | Patty Ann Jackson |
 | Performer | Joe Lautner |
+| Ralph; Dancing Ensemble | Ralph Linn |
+| Ruby | Joe Lautner |
+| Sadie; Dancing Ensemble | Francine Bond |
 | Sidney | Edwin Philips |
 | Singing Ensemble | Thelma Scott |
 | Singing Ensemble | Therese Mari |
@@ -615,21 +885,47 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Larry Laurence |
 | Singing Ensemble | Michael King |
 | Singing Ensemble | Barbara Lee Smith |
+| Singing Ensemble | John Ford |
 | Singing Ensemble | Richard Hermany |
 | Singing Ensemble | Adele Castle |
+| Singing Ensemble | Georgia Reed |
 | Stu | Joe Schulman |
 | Susie (Carmen) | Svetlana McLee |
+| Voice of Miss Davenport; Singing Ensemble | Deborah Remsen |
+| Voice of Mr. Harrison; Singing Ensemble | Henry Hamilton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Betty | Francine Bond | Understudy/Swing |
+| Bob | Warren Kemmerling | Understudy/Swing |
+| Buzz; Herbie | Ralph Linn | Understudy/Swing |
+| Charlie (Me) | Jack Rains | Understudy/Swing |
+| Dario; Ruby | Henry Hamilton | Understudy/Swing |
+| Jeanie | Deborah Remsen | Understudy/Swing |
+| Jim (Don Juan) | Lance Avant | Understudy/Swing |
+| Larry | John Michael King | Understudy/Swing |
+| Lily (Juliet) | Georgia Reed | Understudy/Swing |
+| Mac | Larry Laurence | Understudy/Swing |
+| Sidney | Jack Drummond | Understudy/Swing |
+| Susie (Carmen) | Thelma Tadlock | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Singing Ensemble | Shirley Jones | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Don Walker |
+| Musical Director | Salvatore Dell'Isola |
+| Vocal Arrangements | Don Walker |
 | bookwriter/lyricist | Oscar Hammerstein II |
 | vocal music arranger | Don Walker |
 
@@ -637,18 +933,30 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance and Musical Number Staging | Robert Alton |
+| Director | George Abbott |
 | choreographer | "i" Robert Alton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | lighting designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Assistant Casting | Barbara Wolferman |
+| Casting | John Fearnley |
+| General Manager | Morris Jacobs |
+| General Press Representative | Michel Mok |
+| Press Representative | Frank Goodman, Peggy Phillips |
+| Producer | Oscar Hammerstein II, Richard Rodgers |
 | advertising | Lawrence Weiner |
 | casting | John Fearnley |
 | company manager | Maurice Winters |
@@ -660,6 +968,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Hammerstein |
+| General Stage Manager | Charles Atkin |
+| Stage Manager | Beau Tilden |
 | assistant stage manager | James Hammerstein |
 | general stage manager | Charles Atkin |
 | stage manager | Beau Tilden |
@@ -672,6 +983,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Arrangements | Roger Adams |
+| Book | Oscar Hammerstein II |
+| Dancing Ensemble | Elizabeth Logue |
+| Lyrics | Oscar Hammerstein II |
+| Manager | Maurice Winters |
+| Music | Richard Rodgers |
+| Music Copyist | Mathilde Pincus |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Production Supervisor | Jerome Whyte |
 | assistant to mr. alton | Ernest Flatt |
 | assistant to mr. dell'isola | Robert Stanley |
 | assistant to mr. hammerstein | Mary Steele |
@@ -704,14 +1024,13 @@ The entire action of the show takes place in and close to a Broadway theatre in 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

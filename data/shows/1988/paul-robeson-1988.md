@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-09-22"
   opening: "1988-09-28"
   closing: "1988-10-09"
 counts:
-  previews: null
+  previews: 5
   performances: 11
   intermissions: 1
 runtime_minutes: null
@@ -51,6 +51,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Paul Robeson [Alternate]"
+      performer: "Herb Downer"
+      person_id: "46487"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -63,6 +70,14 @@ people:
       role: "orchestrator"
       name: "Eva C Brooks"
       person_id: "32580"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ernie Scott"
+      person_id: "31653"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Eva C Brooks"
+      person_id: "32580"
     - department: "direction"
       role: "choreographer"
       name: "Dianne McIntyre"
@@ -71,12 +86,32 @@ people:
       role: "director"
       name: "Harold Scott"
       person_id: "43423"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Scott"
+      person_id: "43423"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dianne McIntyre"
+      person_id: "23428"
     - department: "design"
       role: "costume designer"
       name: "Michael Massee"
       person_id: "78942"
     - department: "design"
       role: "lighting designer"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Massee"
+      person_id: "78942"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Massee"
+      person_id: "78942"
+    - department: "design"
+      role: "Lighting Design"
       name: "Shirley Prendergast"
       person_id: "99946"
   producers:
@@ -86,8 +121,14 @@ people:
     - role: "producer (in association with)"
       name: "South Street Theater"
       person_id: "100650"
+    - role: "Producer"
+      name: "Eric Krebs"
+      person_id: "31183"
   crew:
     - role: "stage manager"
+      name: "Doug Hosney"
+      person_id: "25586"
+    - role: "Stage Manager"
       name: "Doug Hosney"
       person_id: "25586"
   orchestra: []
@@ -138,7 +179,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
@@ -178,7 +218,8 @@ Robeson performed in Britain in the touring melodrama Voodoo in 1922, and in Emp
 | Field | Value |
 | --- | --- |
 | Opened | 1988-09-28 |
-| Previewed from | — |
+| Previewed from | 1988-09-22 |
+| Previews | 5 |
 | Closed | 1988-10-09 |
 | Performances | 11 |
 | Intermissions | 1 |
@@ -197,6 +238,7 @@ No pre-Broadway engagement recorded.
 | Lawrence Brown | Ernie Scott |
 | Paul Robeson | Herb Downer |
 | Paul Robeson | Avery Brooks |
+| Paul Robeson [Alternate] | Herb Downer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -204,10 +246,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Eva C Brooks |
+| Musical Director | Ernie Scott |
 | musical director | Ernie Scott |
 | orchestrator | Eva C Brooks |
 
@@ -215,6 +263,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dianne McIntyre |
+| Director | Harold Scott |
 | choreographer | Dianne McIntyre |
 | director | Harold Scott |
 
@@ -222,6 +272,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Massee |
+| Lighting Design | Shirley Prendergast |
+| Scenic Design | Michael Massee |
 | costume designer | Michael Massee |
 | lighting designer | Shirley Prendergast |
 
@@ -229,6 +282,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Associate General Manager | Paul Morer |
+| Company Manager | Gail Bell |
+| General Manager | Eric Krebs Theatrical Management, Inc., Whitbell Productions, Inc. |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Representative | David Roggensack |
+| Producer | Eric Krebs |
 | advertising | Inc. Attisano Levine |
 | associate general manager | Paul Morer |
 | company manager | Gail Galvani Bell |
@@ -242,6 +302,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Doug Hosney |
 | stage manager | Doug Hosney |
 
 ## Orchestra
@@ -252,6 +313,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the life of | Paul Robeson |
+| Music Arrangements | Eva C Brooks |
+| Produced in Association with | South Street Theater |
+| Production Conception | Crossroads Theatre Company |
+| This production was further nourished at | Peterborough Players |
+| Writer | Philip Hayes Dean |
 | bookwriter | Phillip Hayes Dean |
 | playwright | Philip Hayes Dean |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -287,7 +354,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.

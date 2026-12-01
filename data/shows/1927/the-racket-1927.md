@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-22"
-  closing: null
+  closing: "1928-03-01"
 counts:
   previews: null
   performances: 119
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1927-11-22"
-      end: null
+      end: "1928-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -178,6 +178,9 @@ people:
     - role: "producer"
       name: "Alexander McKaig"
       person_id: "2667"
+    - role: "Producer"
+      name: "Alexander McKaig"
+      person_id: "2667"
   crew: []
   orchestra: []
   replacements: []
@@ -213,7 +216,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -258,12 +260,13 @@ the 1951 film noir remake The Racket, starring Robert Mitchum.
 | --- | --- |
 | Opened | 1927-11-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-01 |
 | Performances | 119 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -300,6 +303,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -316,6 +323,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander McKaig |
 | producer | Alexander McKaig |
 
 ## Stage Crew
@@ -330,6 +338,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bartlett Cormack |
 | playwright | Bartlett Cormack |
 
 ## Box Office
@@ -350,7 +359,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-14"
-  closing: null
+  closing: "1927-01-29"
 counts:
   previews: null
   performances: 19
@@ -22,7 +22,7 @@ venues:
     - name: "Greenwich Village Theatre"
       city: "New York"
       start: "1927-01-14"
-      end: null
+      end: "1927-01-29"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Billy Weston"
+      performer: "Samuel E Hines"
+      person_id: "98330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie Benson"
+      performer: "Betty Lawrence"
+      person_id: "10688"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,7 +115,14 @@ people:
       role: "director"
       name: "George Bamman"
       person_id: "38336"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "George Bamman"
+      person_id: "38336"
+  producers:
+    - role: "Producer"
+      name: "George Bamman"
+      person_id: "38336"
   crew: []
   orchestra: []
   replacements: []
@@ -138,7 +159,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -168,12 +188,13 @@ sources:
 | --- | --- |
 | Opened | 1927-01-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-01-29 |
 | Performances | 19 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Greenwich Village Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -184,10 +205,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Billy Weston | Sam Hines |
+| Billy Weston | Samuel E Hines |
 | Bobbie Ellsworth | Mark Haight |
 | Daniel Scroggins | Harry Lewellyn |
 | Eliza Scroggins | Alice Fischer |
 | Elsie Benson | Betty Laurence |
+| Elsie Benson | Betty Lawrence |
 | Mary Weston | Zolya Talma |
 | Mazie Macumber | Kate Pierce Roemer |
 | Steve Benson | Myron Paulson |
@@ -199,6 +222,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -207,6 +234,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Bamman |
 | director | George Bamman |
 
 ## Design
@@ -215,7 +243,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George Bamman |
 
 ## Stage Crew
 
@@ -229,6 +259,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ben S Gross |
 | playwright | Ben S Gross |
 
 ## Box Office
@@ -249,7 +280,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

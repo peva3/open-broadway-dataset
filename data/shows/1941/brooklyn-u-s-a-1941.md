@@ -143,12 +143,26 @@ people:
       role: "director"
       name: "Lem Ward"
       person_id: "65910"
+    - department: "direction"
+      role: "Director"
+      name: "Lem Ward"
+      person_id: "65910"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
+      name: "Lionel Stander"
+      person_id: "67936"
+    - role: "Producer"
+      name: "Bern Bernard"
+      person_id: "9551"
+    - role: "Producer"
       name: "Lionel Stander"
       person_id: "67936"
   crew: []
@@ -216,6 +230,7 @@ sources:
 | --- | --- |
 | Opened | 1941-12-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-02-07 |
 | Performances | 57 |
 | Intermissions | 0 |
@@ -253,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -261,18 +280,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lem Ward |
 | director | Lem Ward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Bern Bernard, Lionel Stander |
 | producer | Lionel Stander |
 
 ## Stage Crew
@@ -287,6 +309,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Asa Bordages, John Bright |
 | playwright | John Bright |
 
 ## Box Office

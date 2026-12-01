@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-09-20"
   opening: "1976-09-25"
   closing: "1977-01-09"
 counts:
-  previews: null
+  previews: 5
   performances: 122
   intermissions: 0
 runtime_minutes: null
@@ -429,7 +429,193 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Crab Man; Ensemble"
+      performer: "Steven Alex Cole"
+      person_id: "101616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie; Ensemble"
+      performer: "Shirley Baines"
+      person_id: "99881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Strawberry Woman"
+      performer: "Phyllis Bash"
+      person_id: "90006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Frazier"
+      performer: "Raymond Bazemore"
+      person_id: "91670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Carol Brice"
+      person_id: "14677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jim"
+      performer: "Hartwell Mace"
+      person_id: "44542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily; Ensemble"
+      performer: "Myra Merritt"
+      person_id: "83136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Robbins"
+      performer: "Glover Parham"
+      person_id: "41174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Undertaker"
+      performer: "Cornel Richie"
+      person_id: "19796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crown"
+      performer: "Andrew Smith"
+      person_id: "pbp-andrewsmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mingo"
+      performer: "Bernard Thacker"
+      person_id: "9699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Peter"
+      performer: "Mervin Wallace"
+      person_id: "78313"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Crown"
+      performer: "John D Anthony"
+      person_id: "57203"
+      covers: null
+      start: null
+      end: null
+    - character: "Serena"
+      performer: "Shirley Baines"
+      person_id: "99881"
+      covers: null
+      start: null
+      end: null
+    - character: "Bess"
+      performer: "Phyllis Bash"
+      person_id: "90006"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter"
+      performer: "Kenneth Bates"
+      person_id: "63283"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily; Strawberry Woman"
+      performer: "Barbara Buck"
+      person_id: "8159"
+      covers: null
+      start: null
+      end: null
+    - character: "Detective"
+      performer: "William Gammon"
+      person_id: "110660"
+      covers: null
+      start: null
+      end: null
+    - character: "Frazier; Undertaker"
+      performer: "Earl Grandison"
+      person_id: "26387"
+      covers: null
+      start: null
+      end: null
+    - character: "Jake"
+      performer: "Kenneth Hamilton"
+      person_id: "63351"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara"
+      performer: "Alma Johnson"
+      person_id: "3938"
+      covers: null
+      start: null
+      end: null
+    - character: "Porgy"
+      performer: "Hartwell Mace"
+      person_id: "44542"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara"
+      performer: "Myra Merritt"
+      person_id: "83136"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim"
+      performer: "William Penn"
+      person_id: "111303"
+      covers: null
+      start: null
+      end: null
+    - character: "Crab Man; Nelson"
+      performer: "Dwight Ransom"
+      person_id: "25984"
+      covers: null
+      start: null
+      end: null
+    - character: "Robbins"
+      performer: "Rodrick Ross"
+      person_id: "95330"
+      covers: null
+      start: null
+      end: null
+    - character: "Sportin' Life"
+      performer: "Bernard Thacker"
+      person_id: "9699"
+      covers: null
+      start: null
+      end: null
+    - character: "Mingo"
+      performer: "Wardell Woodard"
+      person_id: "109453"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie"
+      performer: "Barbara L Young"
+      person_id: "8280"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -449,12 +635,32 @@ people:
       role: "assistant conductor"
       name: "Ross Reimueller"
       person_id: "96415"
+    - department: "music"
+      role: "Musical Director And Chorus Master"
+      name: "John L DeMain"
+      person_id: "57920"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Ross Reimueller"
+      person_id: "96415"
+    - department: "music"
+      role: "Conductor"
+      name: "Ross Reimueller"
+      person_id: "96415"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
       person_id: "50540"
     - department: "direction"
       role: "assistant director"
+      name: "Mabel Robinson"
+      person_id: "71090"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Choreographer"
       name: "Mabel Robinson"
       person_id: "71090"
     - department: "design"
@@ -469,6 +675,18 @@ people:
       role: "scenic designer"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -476,6 +694,12 @@ people:
     - role: "producer"
       name: "Sherwin M Goldman"
       person_id: "99841"
+    - role: "Producer"
+      name: "Sherwin M Goldman"
+      person_id: "99841"
+    - role: "Producer"
+      name: "The Houston Grand Opera"
+      person_id: "pbp-thehoustongrandopera"
   crew:
     - role: "production stage manager"
       name: "Helaine Head"
@@ -486,8 +710,45 @@ people:
     - role: "assistant stage manager"
       name: "William Gammon"
       person_id: "110660"
+    - role: "Production Stage Manager"
+      name: "Helaine Head"
+      person_id: "44958"
+    - role: "Stage Manager"
+      name: "Sally McCravey"
+      person_id: "97958"
+    - role: "Assistant Stage Manager"
+      name: "William Gammon"
+      person_id: "110660"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Elizabeth Graham"
+      person_id: "29584"
+      character: "Clara"
+    - role: "Replacement Performer"
+      name: "John B Ross"
+      person_id: "56815"
+      character: "Detective"
+    - role: "Replacement Performer"
+      name: "Bruce A Hubbard"
+      person_id: "13112"
+      character: "Ensemble; Jake"
+    - role: "Replacement Performer"
+      name: "Alexander B Smalls"
+      person_id: "2576"
+      character: "Jake"
+    - role: "Replacement Performer"
+      name: "Barbara Ann Webb"
+      person_id: "8115"
+      character: "Maria"
+    - role: "Replacement Performer"
+      name: "Queen Jahna"
+      person_id: "pbp-queenjahna"
+      character: "Maria"
+    - role: "Replacement Performer"
+      name: "William Gammon"
+      person_id: "110660"
+      character: "Mr. Archdale"
 box_office:
   source: null
   first_week: null
@@ -607,11 +868,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -650,7 +908,8 @@ In the years following Gershwin's death, Porgy and Bess was adapted for smaller-
 | Field | Value |
 | --- | --- |
 | Opened | 1976-09-25 |
-| Previewed from | — |
+| Previewed from | 1976-09-20 |
+| Previews | 5 |
 | Closed | 1977-01-09 |
 | Performances | 122 |
 | Intermissions | 0 |
@@ -666,14 +925,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Annie; Ensemble | Shirley Baines |
 | Bess | Clamma Dale |
 | Bess | Esther Hinds |
 | Bess | Irene Oliver |
 | Clara | Betty D Lane |
 | Coroner | John B Ross |
 | Crab Man | Steven Alex Cole |
+| Crab Man; Ensemble | Steven Alex Cole |
 | Crown | George Robert Merritt |
 | Crown | Andrew Hyde Smith |
+| Crown | Andrew Smith |
 | Detective | Hansford Rowe |
 | Ensemble | Betty Harris |
 | Ensemble | Wardell Woodard |
@@ -703,9 +965,18 @@ No pre-Broadway engagement recorded.
 | Ensemble | Roberta Long |
 | Ensemble | Rodrick Ross |
 | Ensemble | Shirley Baines |
+| Ensemble; Frazier | Raymond Bazemore |
+| Ensemble; Jim | Hartwell Mace |
+| Ensemble; Mingo | Bernard Thacker |
+| Ensemble; Peter | Mervin Wallace |
+| Ensemble; Robbins | Glover Parham |
+| Ensemble; Strawberry Woman | Phyllis Bash |
+| Ensemble; Undertaker | Cornel Richie |
 | Jake | Curtis Dickson |
 | Jasbo Brown | Ross Reimueller |
 | Jim | Hartwell Mace |
+| Lily; Ensemble | Myra Merritt |
+| Maria | Carol Brice |
 | Mingo | Bernard Thacker |
 | Mr. Archdale | Kenneth Barry |
 | Performer | Betty Lane |
@@ -728,12 +999,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie | Barbara L Young | Understudy/Swing |
+| Bess | Phyllis Bash | Understudy/Swing |
+| Clara | Alma Johnson | Understudy/Swing |
+| Clara | Myra Merritt | Understudy/Swing |
+| Crab Man; Nelson | Dwight Ransom | Understudy/Swing |
+| Crown | John D Anthony | Understudy/Swing |
+| Detective | William Gammon | Understudy/Swing |
+| Frazier; Undertaker | Earl Grandison | Understudy/Swing |
+| Jake | Kenneth Hamilton | Understudy/Swing |
+| Jim | William Penn | Understudy/Swing |
+| Lily; Strawberry Woman | Barbara Buck | Understudy/Swing |
+| Mingo | Wardell Woodard | Understudy/Swing |
+| Peter | Kenneth Bates | Understudy/Swing |
+| Porgy | Hartwell Mace | Understudy/Swing |
+| Robbins | Rodrick Ross | Understudy/Swing |
+| Serena | Shirley Baines | Understudy/Swing |
+| Sportin' Life | Bernard Thacker | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clara | Elizabeth Graham | Replacement Performer |
+| Detective | John B Ross | Replacement Performer |
+| Ensemble; Jake | Bruce A Hubbard | Replacement Performer |
+| Jake | Alexander B Smalls | Replacement Performer |
+| Maria | Barbara Ann Webb | Replacement Performer |
+| Maria | Queen Jahna | Replacement Performer |
+| Mr. Archdale | William Gammon | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Ross Reimueller |
+| Conductor | Ross Reimueller |
+| Musical Director And Chorus Master | John L DeMain |
 | assistant conductor | Ross Reimueller |
 | composer | George Gershwin |
 | lyricist (additional) | Ira Gershwin |
@@ -743,6 +1047,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Mabel Robinson |
+| Director | Jack O'Brien |
 | assistant director | Mabel Robinson |
 | director | Jack O'Brien |
 
@@ -750,6 +1056,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | Gilbert V. Hemsley Jr. |
+| Scenic Design | Robert Randolph |
 | costume designer | Nancy Potts |
 | lighting designer | Gilbert V. Hemsley Jr. |
 | scenic designer | Robert Randolph |
@@ -758,6 +1067,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Company Manager | Bill Liberman |
+| General Manager | Robert A Buckley |
+| Producer | Sherwin M Goldman, The Houston Grand Opera |
 | advertising | Lawrence Weiner And Associates |
 | company manager | Bill Liberman |
 | general manager | Robert A Buckley |
@@ -768,6 +1081,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Gammon |
+| Production Stage Manager | Helaine Head |
+| Stage Manager | Sally McCravey |
 | assistant stage manager | William Gammon |
 | production stage manager | Helaine Head |
 | stage manager | Sally McCravey |
@@ -780,6 +1096,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional scenic elements for Kittiwah Island designed | John Rothgeb |
+| Animal Trainer | Dawn Animal Agency, Inc. |
+| Founded on the play "Porgy" | Dorothy Heyward, DuBose Heyward |
+| Libretto | DuBose Heyward |
+| Lyrics | DuBose Heyward, Ira Gershwin |
+| Music | George Gershwin |
+| Music Contractor | Mel Rodnon |
+| Music Preparation | George Darden |
+| Produced by Arrangement with | Tams-Witmark Music Library, Inc. |
 | librettist | DuBose Heyward |
 | music contractor | Mel Rodnon |
 | music preparation | George Darden |
@@ -815,14 +1140,12 @@ Time: The early 1920s.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

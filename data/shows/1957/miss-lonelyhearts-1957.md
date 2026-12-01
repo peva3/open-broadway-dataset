@@ -133,12 +133,28 @@ people:
       role: "director"
       name: "Alan Schneider"
       person_id: "1926"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
       role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
       name: "Patricia Zipprodt"
       person_id: "87134"
   producers:
@@ -148,6 +164,15 @@ people:
     - role: "producer"
       name: "Lester Osterman Jr."
       person_id: "66858"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
+    - role: "Producer"
+      name: "Alfred R. Glancy, Jr."
+      person_id: "pbp-alfredrglancyjr"
+    - role: "Associated Producer"
+      name: "Diana Greene"
+      person_id: "23279"
   crew:
     - role: "production stage manager"
       name: "John Drew Devereaux"
@@ -155,6 +180,15 @@ people:
     - role: "stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+    - role: "Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Wallace Exman"
+      person_id: "pbp-wallaceexman"
   orchestra: []
   replacements: []
 box_office:
@@ -243,6 +277,7 @@ sources:
 | --- | --- |
 | Opened | 1957-10-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-10-12 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -278,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -288,12 +327,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Patricia Zipprodt |
 | scenic designer | Jo Mielziner |
 
@@ -301,6 +344,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Diana Greene |
+| Company Manager | Max Siegel |
+| General Manager | Victor Samrock |
+| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
+| Producer | Alfred R. Glancy, Jr., Lester Osterman Jr. |
 | press representative | William Fields |
 | producer | Lester Osterman Jr. |
 | producer (in association with) | Diana Greene |
@@ -309,6 +357,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Drew Devereaux |
+| Stage Manager | Wallace Exman, William Dodds |
 | production stage manager | John Drew Devereaux |
 | stage manager | William Dodds |
 
@@ -320,6 +370,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Nathanael West |
+| Café music | Jule Styne |
+| Writer | Howard Teichmann |
 | playwright | Howard Teichmann |
 
 ## Box Office

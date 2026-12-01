@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1957-02-07"
       end: "1958-01-11"
@@ -128,12 +128,60 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Martyn Green"
+      person_id: "75436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kreton [Alternate]"
+      performer: "Martyn Green"
+      person_id: "75436"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ellen Spelding; Reba Spelding"
+      performer: "Pat Fowler"
+      person_id: "86794"
+      covers: null
+      start: null
+      end: null
+    - character: "Reba Spelding"
+      performer: "Genevieve Frizzell"
+      person_id: "38101"
+      covers: null
+      start: null
+      end: null
+    - character: "Conrad Mayberry"
+      performer: "Bob Gothie"
+      person_id: "12008"
+      covers: null
+      start: null
+      end: null
+    - character: "A Friend; Aide"
+      performer: "John Hallow"
+      person_id: "57641"
+      covers: null
+      start: null
+      end: null
+    - character: "General Tom Powers; Roger Spelding"
+      performer: "Earl Montgomery"
+      person_id: "26418"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Cyril Ritchard"
+      person_id: "20275"
+    - department: "direction"
+      role: "Director"
       name: "Cyril Ritchard"
       person_id: "20275"
     - department: "design"
@@ -144,8 +192,26 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Sound Design"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
   producers:
     - role: "producer"
+      name: "Clinton Wilder"
+      person_id: "19179"
+    - role: "Producer"
+      name: "George Axelrod"
+      person_id: "38314"
+    - role: "Producer"
       name: "Clinton Wilder"
       person_id: "19179"
   crew:
@@ -153,6 +219,12 @@ people:
       name: "Pat Chandler"
       person_id: "86773"
     - role: "stage manager"
+      name: "Pat Fowler"
+      person_id: "86794"
+    - role: "Production Stage Manager"
+      name: "Pat Chandler"
+      person_id: "86773"
+    - role: "Stage Manager"
       name: "Pat Fowler"
       person_id: "86794"
   orchestra: []
@@ -217,7 +289,7 @@ awards:
     result: "nominated"
     recipient: "Oliver Smith"
     recipient_type: "person"
-    person_id: null
+    person_id: "85993"
     productions:
       - "A Clearing in the Woods"
       - "Candide"
@@ -241,12 +313,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -267,7 +337,7 @@ sources:
 
 # A Visit to a Small Planet
 
-*Original production · opened 07 February 1957 at the Booth Theatre (Broadway), New York*
+*Original production · opened 07 February 1957 at the Booth Theatre, New York*
 
 ## Run
 
@@ -275,11 +345,12 @@ sources:
 | --- | --- |
 | Opened | 1957-02-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-01-11 |
 | Performances | 388 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -299,17 +370,29 @@ No pre-Broadway engagement recorded.
 | General Tom Powers | Eddie Mayehoff |
 | Kreton | Cyril Ritchard |
 | Kreton | Martyn Green |
+| Kreton [Alternate] | Martyn Green |
 | Reba Spelding | Sibyl Bowan |
 | Reba Spelding | Genevieve Frizzell |
 | Roger Spelding | Philip Coolidge |
 | Rosemary | Grenadier Saadi |
 | Sound Man | John Hallow |
+| Unnamed role | Martyn Green |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Friend; Aide | John Hallow | Understudy/Swing |
+| Conrad Mayberry | Bob Gothie | Understudy/Swing |
+| Ellen Spelding; Reba Spelding | Pat Fowler | Understudy/Swing |
+| General Tom Powers; Roger Spelding | Earl Montgomery | Understudy/Swing |
+| Reba Spelding | Genevieve Frizzell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -319,12 +402,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cyril Ritchard |
 | director | Cyril Ritchard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Feder |
+| Scenic Design | Oliver Smith |
+| Sound Design | Masque Sound Engineering Company |
 | scenic designer | Oliver Smith |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -332,6 +419,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Michael Goldreyer |
+| General Manager | Sylvia Herscher |
+| Press Representative | Walter Alford, William Fields |
+| Producer | Clinton Wilder, George Axelrod |
 | business manager | Michael Goldreyer |
 | general manager | Sylvia Herscher |
 | press representative | William Fields |
@@ -341,6 +432,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Pat Chandler |
+| Stage Manager | Pat Fowler |
 | production stage manager | Pat Chandler |
 | stage manager | Pat Fowler |
 
@@ -352,6 +445,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Oliver Smith | Robert O'Hearn |
+| Costume Supervisor | Patricia Zipprodt |
+| The Emotional and Rather Alarming Vibrations Electronically Created | Bebe Barron, Louis Barron |
+| Writer | Gore Vidal |
 | assistant to oliver smith | Robert O'Hearn |
 | costume supervisor | Patricia Zipprodt |
 | playwright | Gore Vidal |
@@ -385,14 +482,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1949-03-02"
       end: "1949-07-16"
@@ -156,12 +156,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Simon"
+      performer: "Alonzo Bozan"
+      person_id: "4014"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Sam Spewack"
+      person_id: "98206"
+    - department: "direction"
+      role: "Staging"
       name: "Sam Spewack"
       person_id: "98206"
     - department: "design"
@@ -172,8 +183,22 @@ people:
       role: "costume designer"
       name: "Natalie Barth Walker"
       person_id: "83782"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
   producers:
     - role: "producer"
+      name: "Harrison Woodhull"
+      person_id: "43695"
+    - role: "Producer"
+      name: "Archer King"
+      person_id: "6444"
+    - role: "Producer"
       name: "Harrison Woodhull"
       person_id: "43695"
   crew: []
@@ -236,7 +261,7 @@ sources:
 
 # Two Blind Mice
 
-*Original play · opened 02 March 1949 at the Cort Theatre (Broadway), New York*
+*Original play · opened 02 March 1949 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -248,11 +273,12 @@ Two Blind Mice was a 1949 comedy play by Samuel and Bella Spewack. The play ran 
 | --- | --- |
 | Opened | 1949-03-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-07-16 |
 | Performances | 157 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -278,6 +304,7 @@ No pre-Broadway engagement recorded.
 | Senator Kruger | Frank Tweddell |
 | Sergeant | Robert Webber |
 | Simon | Alonzo Bosan |
+| Simon | Alonzo Bozan |
 | Tommy Thurston | Melvyn Douglas |
 | Visitor | Robert P Lieb |
 | Wilbur F. Threadwaite | Geoffrey Lumb |
@@ -288,6 +315,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -296,12 +327,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sam Spewack |
 | director (staging) | Sam Spewack |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Natalie Barth Walker |
+| Scenic Design | Albert R Johnson |
 | costume designer | Natalie Barth Walker |
 | scenic designer | Albert Johnson |
 
@@ -309,6 +343,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Archer King, Harrison Woodhull |
 | producer | Harrison Woodhull |
 
 ## Stage Crew
@@ -323,6 +358,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sam Spewack |
 | playwright | Sam Spewack |
 
 ## Box Office

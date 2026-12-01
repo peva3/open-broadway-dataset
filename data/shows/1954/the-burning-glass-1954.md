@@ -86,12 +86,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Montagu Winthrop"
+      performer: "Cedric Hardwicke"
+      person_id: "100346"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Luther Kennett"
+      person_id: "70254"
+    - department: "direction"
+      role: "Director"
       name: "Luther Kennett"
       person_id: "70254"
     - department: "design"
@@ -106,8 +117,26 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Davis"
+      person_id: "57237"
   producers:
     - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
   crew:
@@ -115,6 +144,12 @@ people:
       name: "Karl Nielsen"
       person_id: "61921"
     - role: "assistant stage manager"
+      name: "Rhoderick Walker"
+      person_id: "92391"
+    - role: "Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Assistant Stage Manager"
       name: "Rhoderick Walker"
       person_id: "92391"
   orchestra: []
@@ -187,6 +222,7 @@ The Burning Glass is a 1954 dramatic play by Charles Morgan.
 | --- | --- |
 | Opened | 1954-03-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-03-27 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -209,6 +245,7 @@ No pre-Broadway engagement recorded.
 | Lord Henry Strait | Ralph Clanton |
 | Mary Terriford | Maria Riva |
 | Montagu Winthrop | Cedric Hardwicke |
+| Montagu Winthrop | Cedric Hardwicke |
 | Tony Lack | Walter Matthau |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -216,6 +253,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -225,12 +266,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Luther Kennett |
 | director (staging) | Luther Kennett |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | John Davis |
+| Scenic Design | Oliver Smith |
 | costume designer | Noel Taylor |
 | lighting designer | John Davis |
 | scenic designer | Oliver Smith |
@@ -239,6 +284,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Business Manager | Sara Greenspan |
+| Business Manager | Peter Davis |
+| Company Manager | James Miller |
+| General Manager | Peter Davis |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Irvin Dorfman |
+| Producer | John C Wilson, The Theatre Guild |
 | business manager | Peter Davis |
 | company manager | James Miller |
 | general manager | Peter Davis |
@@ -249,6 +301,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Rhoderick Walker |
+| Stage Manager | Karl Nielsen |
 | assistant stage manager | Rhoderick Walker |
 | stage manager | Karl Nielsen |
 
@@ -260,6 +314,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Morgan |
 | playwright | Charles Morgan |
 | theatre owner / operator | Select Theatres Corporation |
 

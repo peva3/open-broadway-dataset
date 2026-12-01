@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-03-21"
   opening: "2000-04-09"
   closing: "2000-07-23"
 counts:
-  previews: null
+  previews: 23
   performances: 121
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Tom"
+      performer: "Terry Layman"
+      person_id: "103566"
+      covers: null
+      start: null
+      end: null
+    - character: "Bessie"
+      performer: "Jennifer Piech"
+      person_id: "54584"
+      covers: null
+      start: null
+      end: null
+    - character: "Leah; Theo"
+      performer: "Sherry Skinker"
+      person_id: "99832"
+      covers: null
+      start: null
+      end: null
+    - character: "Hospital Staff/Dream Figure"
+      performer: "Amy Ehrenberg"
+      person_id: "4358"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "David Esbjornson"
+      person_id: "21711"
+    - department: "direction"
+      role: "Director"
       name: "David Esbjornson"
       person_id: "21711"
     - department: "design"
@@ -155,6 +183,54 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "Elizabeth Hope Clancy"
+      person_id: "29609"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "David Kutos"
+      person_id: "21941"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael McDonald"
+      person_id: "78961"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jean Paul Szczepanski"
+      person_id: "53841"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jeff Carlson"
+      person_id: "pbp-jeffcarlson"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Catherine D Mardis"
+      person_id: "15353"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -162,6 +238,27 @@ people:
     - role: "producer"
       name: "Spring Sirkin"
       person_id: "100712"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Producer"
+      name: "ABC, Inc."
+      person_id: "pbp-abcinc"
+    - role: "The Public Theater Producer"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - role: "Williamstown Theatre Festival Producer"
+      name: "Michael Ritchie"
+      person_id: "79112"
   crew:
     - role: "assistant stage manager"
       name: "Amy Ehrenberg"
@@ -172,7 +269,28 @@ people:
     - role: "stage manager"
       name: "Sally Jacobs"
       person_id: "97939"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Erica Schwartz"
+      person_id: "31308"
+    - role: "Stage Manager"
+      name: "Sally Jacobs"
+      person_id: "97939"
+    - role: "Assistant Stage Manager"
+      name: "Amy Ehrenberg"
+      person_id: "4358"
+  orchestra:
+    - instrument: "Chariman, The Shubert Organization"
+      performer: "Gerald Schoenfeld"
+      person_id: "39940"
+      chair: null
+    - instrument: "President, The Shubert Organization"
+      performer: "Phillip J. Smith"
+      person_id: "pbp-phillipjsmith"
+      chair: null
+    - instrument: "Executive Vice President, The Shubert Organization"
+      performer: "Robert E Wankel"
+      person_id: "94036"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -322,12 +440,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -364,7 +478,8 @@ The Ride Down Mt. Morgan is a play by Arthur Miller.
 | Field | Value |
 | --- | --- |
 | Opened | 2000-04-09 |
-| Previewed from | — |
+| Previewed from | 2000-03-21 |
+| Previews | 23 |
 | Closed | 2000-07-23 |
 | Performances | 121 |
 | Intermissions | 0 |
@@ -396,7 +511,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bessie | Jennifer Piech | Understudy/Swing |
+| Hospital Staff/Dream Figure | Amy Ehrenberg | Understudy/Swing |
+| Leah; Theo | Sherry Skinker | Understudy/Swing |
+| Tom | Terry Layman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -406,12 +530,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Esbjornson |
 | director | David Esbjornson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Michael McDonald |
+| Assistant Lighting Designer | Jane Cox, Jean Paul Szczepanski |
+| Assistant Set Designer | David Kutos |
+| Assistant Sound Designer | Catherine D Mardis, Jeff Carlson |
+| Associate Set Designer | Jesse Poleshuck |
+| Costume Design | Elizabeth Hope Clancy |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | John Arnone |
+| Sound Design | Dan Moses Schreier |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Michael McDonald |
 | assistant lighting designer | Jane Cox |
 | assistant scenic designer | David Kutos |
@@ -427,6 +562,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Heidi Griffiths, Jordan Thaler, Pat McCorkle |
+| Company Manager | Erich Hamner |
+| General Manager | Carl Pasbjerg, Marvin A. Krauss Associates, Niko Companies, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | The Karpel Group |
+| Press Representative | Andy Shearer, John Barlow, Michael Hartman |
+| Producer | ABC, Inc., Roger Berlind, Scott Rudin, Spring Sirkin, The Shubert Organization |
+| The Public Theater Producer | George C Wolfe |
+| Williamstown Theatre Festival Producer | Michael Ritchie |
 | advertising | Inc. Serino Coyne |
 | casting | Pat McCorkle |
 | company manager | Erich Hamner |
@@ -440,18 +585,37 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Amy Ehrenberg |
+| Production Stage Manager | Erica Schwartz |
+| Stage Manager | Sally Jacobs |
 | assistant stage manager | Amy Ehrenberg |
 | production stage manager | Erica Schwartz |
 | stage manager | Sally Jacobs |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Chariman, The Shubert Organization | Gerald Schoenfeld |
+| Executive Vice President, The Shubert Organization | Robert E Wankel |
+| President, The Shubert Organization | Phillip J. Smith |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| American premiere produced by | The Williamstown Theatre Festival |
+| Dialect Coach | Deborah Hecht |
+| Fur | Ben Kahn Furs |
+| In Association with | The Joseph Papp Public Theater / New York Shakespeare Festival |
+| Moving Light Programmer | Robert Tooker |
+| Original Music | Dan Moses Schreier |
+| Photographer | Joan Marcus |
+| Pianist | Glen Pearson |
+| Playwright | Arthur Miller |
+| Production Supervisor | Fred Gallo Jr. |
+| Technical Supervisor | Fred Gallo Jr. |
+| World premiere presented at Wyndham's Theatre, London, England in 1991 | Robert Fox Ltd |
 | dialect coach | Deborah Hecht |
 | pianist | Glen Pearson |
 | playwright | Arthur Miller |
@@ -497,13 +661,8 @@ Doubts linger about the crash having been an accident, and some characters start
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

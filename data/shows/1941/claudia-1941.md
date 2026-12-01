@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1941-02-12"
       end: "1943-01-09"
@@ -86,6 +86,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Robert Shayne"
+      person_id: "94809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wilton Graff"
+      person_id: "111907"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,16 +108,30 @@ people:
       role: "director"
       name: "Rose Franken"
       person_id: "96105"
+    - department: "direction"
+      role: "Director"
+      name: "Rose Franken"
+      person_id: "96105"
     - department: "design"
       role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
     - role: "producer"
       name: "John Golden"
       person_id: "57569"
+    - role: "Producer"
+      name: "John Golden"
+      person_id: "57569"
   crew:
     - role: "stage manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Stage Manager"
       name: "Buford Armitage"
       person_id: "13456"
   orchestra: []
@@ -165,7 +193,7 @@ sources:
 
 # Claudia
 
-*Original play · opened 12 February 1941 at the Booth Theatre (Broadway), New York*
+*Original play · opened 12 February 1941 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -177,11 +205,12 @@ Claudia, a story about the titular wife's maturation, is a 1941 play by Rose Fra
 | --- | --- |
 | Opened | 1941-02-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-01-09 |
 | Performances | 722 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -200,12 +229,18 @@ No pre-Broadway engagement recorded.
 | Julia Naughton | Audrey Ridgewell |
 | Madame Daruschka | Olga Baklanova |
 | Mrs. Brown | Frances Starr |
+| Unnamed role | Wilton Graff |
+| Unnamed role | Robert Shayne |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -215,18 +250,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rose Franken |
 | director | Rose Franken |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward O'Keefe |
+| Press Representative | Bernard Simon, Howard Newman |
+| Producer | John Golden |
 | company manager | Edward O'Keefe |
 | press representative | Bernard Simon |
 | producer | John Golden |
@@ -235,6 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Buford Armitage |
 | stage manager | Buford Armitage |
 
 ## Orchestra
@@ -245,6 +286,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rose Franken |
 | playwright | Rose Franken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

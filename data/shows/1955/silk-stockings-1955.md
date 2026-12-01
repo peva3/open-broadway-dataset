@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1955-02-24"
       end: "1956-04-14"
@@ -303,7 +303,100 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lawrence Brooks"
+      person_id: "65259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Director; Guard"
+      performer: "Lee Barry"
+      person_id: "65559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Commissar; Guard; Reporter"
+      performer: "Edward Becker"
+      person_id: "27690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Fabour; Movie Director"
+      performer: "Paul Best"
+      person_id: "87460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Flower Girl"
+      performer: "Geraldine Delaney"
+      person_id: "39974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minister; Reporter"
+      performer: "Tony Gardell"
+      person_id: "105890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Commissar; Grisha"
+      performer: "Forrest Green"
+      person_id: "34438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Doorman; President of Politburo"
+      performer: "Walter Kelvin"
+      person_id: "109148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sonia"
+      performer: "Devra Kline"
+      person_id: "23212"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anna"
+      performer: "Verna Cain"
+      person_id: "106967"
+      covers: null
+      start: null
+      end: null
+    - character: "Commissar Markovitch; Ivanov"
+      performer: "Forrest Green"
+      person_id: "34438"
+      covers: null
+      start: null
+      end: null
+    - character: "Vera"
+      performer: "Devra Kline"
+      person_id: "23212"
+      covers: null
+      start: null
+      end: null
+    - character: "Saleslady; Sonia"
+      performer: "Pat McBride"
+      person_id: "86828"
+      covers: null
+      start: null
+      end: null
+    - character: "Bibinski; Peter Ilyitch Boroff"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -311,6 +404,22 @@ people:
       role: "composer/lyricist"
       name: "Cole Porter"
       person_id: "19271"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Musical Director"
+      name: "Anton Coppola"
+      person_id: "6315"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "direction"
       role: "choreographer"
       name: "Eugene Loring"
@@ -319,6 +428,14 @@ people:
       role: "director"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "Cy Feuer"
+      person_id: "20160"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Eugene Loring"
+      person_id: "32387"
     - department: "design"
       role: "assistant lighting designer"
       name: "John Harvey"
@@ -327,6 +444,22 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Ernest Martin"
@@ -334,6 +467,15 @@ people:
     - role: "associate producer"
       name: "Monty Shaff"
       person_id: "81760"
+    - role: "Producer"
+      name: "Feuer &amp; Martin"
+      person_id: "pbp-feuerampmartin"
+    - role: "Associate Producer"
+      name: "Monty Shaff"
+      person_id: "81760"
+    - role: "Associate Producer"
+      name: "Arthur Lewis"
+      person_id: "7145"
   crew:
     - role: "assistant stage manager"
       name: "Arthur Rubin"
@@ -344,8 +486,110 @@ people:
     - role: "stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Production Stage Manager"
+      name: "Henri Caubisens"
+      person_id: "45897"
+    - role: "Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Stage Manager"
+      name: "Lawrence Kasha"
+      person_id: "65327"
+    - role: "Assistant Stage Manager"
+      name: "Marvin Goodis"
+      person_id: "75465"
+    - role: "Assistant Stage Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "Production Stage Manager"
+      name: "Herman Magidson"
+      person_id: "46818"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Christina Rush"
+      person_id: "pbp-christinarush"
+      character: "Anna"
+    - role: "Replacement Performer"
+      name: "Christine Felsman"
+      person_id: "pbp-christinefelsman"
+      character: "Anna"
+    - role: "Replacement Performer"
+      name: "Win Mayo"
+      person_id: "111916"
+      character: "Bookstall Man; Choreographer; Movie Director"
+    - role: "Replacement Performer"
+      name: "Tom Osteen"
+      person_id: "105545"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Dorothy Dushock"
+      person_id: "25052"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Lynne Broadbent"
+      person_id: "70488"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Ann Sparkman"
+      person_id: "pbp-annsparkman"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jane Hennessy"
+      person_id: "pbp-janehennessy"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Greb Lober"
+      person_id: "41866"
+      character: "Dancer; Flower Girl; Ninotchka"
+    - role: "Replacement Performer"
+      name: "Charles Aschmann"
+      person_id: "15908"
+      character: "French Comrade"
+    - role: "Replacement Performer"
+      name: "Adam Petroski"
+      person_id: "815"
+      character: "French Comrade"
+    - role: "Replacement Performer"
+      name: "Marvin Goodis"
+      person_id: "75465"
+      character: "Guard; Reporter"
+    - role: "Replacement Performer"
+      name: "Lee Barry"
+      person_id: "65559"
+      character: "Hotel Doorman"
+    - role: "Replacement Performer"
+      name: "Ben Raisen"
+      person_id: "pbp-benraisen"
+      character: "Hotel Doorman; Brankov; M. Fabour"
+    - role: "Replacement Performer"
+      name: "Carol Risser"
+      person_id: "14813"
+      character: "Janice Dayton"
+    - role: "Replacement Performer"
+      name: "Dee Harless"
+      person_id: "22767"
+      character: "Janice Dayton"
+    - role: "Replacement Performer"
+      name: "David Collyer"
+      person_id: "21630"
+      character: "Minister; President of Politburo; Reporter; Commissar Markovitch; Pierre Bouchard"
+    - role: "Replacement Performer"
+      name: "Arthur Ulisse"
+      person_id: "7353"
+      character: "Pierre Bouchard"
+    - role: "Replacement Performer"
+      name: "Norman Weise"
+      person_id: "85518"
+      character: "President of Politburo"
+    - role: "Replacement Performer"
+      name: "Jan Sherwood"
+      person_id: "52431"
+      character: "Saleslady; Ninotchka"
+    - role: "Replacement Performer"
+      name: "Pat McBride"
+      person_id: "86828"
+      character: "Sonia"
 box_office:
   source: null
   first_week: null
@@ -375,11 +619,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -402,7 +644,7 @@ sources:
 
 # Silk Stockings
 
-*Original musical · opened 24 February 1955 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 24 February 1955 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -414,11 +656,12 @@ Silk Stockings is a musical with a book by George S. Kaufman, Leueen MacGrath, a
 | --- | --- |
 | Opened | 1955-02-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-04-14 |
 | Performances | 478 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -431,10 +674,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anna | Alexandra Moss |
 | Assistant Director | Lee Barry |
+| Assistant Director; Guard | Lee Barry |
 | Bibinski | David Opatoshu |
 | Bookstall Man | Louis Polacek |
 | Brankov | Leon Belasco |
 | Chief Commissar | Forrest Green |
+| Chief Commissar; Grisha | Forrest Green |
 | Choreographer | Kenneth Chertok |
 | Commissar Markovitch | George Tobias |
 | Dancer | Tommy Andrew |
@@ -450,15 +695,21 @@ No pre-Broadway engagement recorded.
 | Dancer | Barbara Bostock |
 | Dancer | Onna White |
 | Dancer | Pat McBride |
+| Dancer; Flower Girl | Geraldine Delaney |
+| Dancer; Sonia | Devra Kline |
 | First Commissar | Edward Becker |
+| First Commissar; Guard; Reporter | Edward Becker |
 | French Comrade | Win Mayo |
 | French Comrade | Arthur Ulisse |
 | Guard | Dick Humphrey |
 | Hotel Doorman | Walter Kelvin |
+| Hotel Doorman; President of Politburo | Walter Kelvin |
 | Hotel Manager | Stanley Simmonds |
 | Ivanov | Henry Lascoe |
 | Janice Dayton | Gretchen Wyler |
 | M. Fabour/Movie Director | Paul Best |
+| M. Fabour; Movie Director | Paul Best |
+| Minister; Reporter | Tony Gardell |
 | Ninotchka | Hildegarde Neff |
 | Peter Ilyitch Boroff | Philip Sterling |
 | Pierre Bouchard | Marcel Hillaire |
@@ -467,24 +718,62 @@ No pre-Broadway engagement recorded.
 | Saleslady | Ludi Claire |
 | Sonia | Devra Kline |
 | Steve Canfield | Don Ameche |
+| Unnamed role | Lawrence Brooks |
 | Vera | Julie Newmar |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna | Verna Cain | Understudy/Swing |
+| Bibinski; Peter Ilyitch Boroff | Stanley Simmonds | Understudy/Swing |
+| Commissar Markovitch; Ivanov | Forrest Green | Understudy/Swing |
+| Saleslady; Sonia | Pat McBride | Understudy/Swing |
+| Vera | Devra Kline | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna | Christina Rush | Replacement Performer |
+| Anna | Christine Felsman | Replacement Performer |
+| Bookstall Man; Choreographer; Movie Director | Win Mayo | Replacement Performer |
+| Dancer | Tom Osteen | Replacement Performer |
+| Dancer | Dorothy Dushock | Replacement Performer |
+| Dancer | Lynne Broadbent | Replacement Performer |
+| Dancer | Ann Sparkman | Replacement Performer |
+| Dancer | Jane Hennessy | Replacement Performer |
+| Dancer; Flower Girl; Ninotchka | Greb Lober | Replacement Performer |
+| French Comrade | Charles Aschmann | Replacement Performer |
+| French Comrade | Adam Petroski | Replacement Performer |
+| Guard; Reporter | Marvin Goodis | Replacement Performer |
+| Hotel Doorman | Lee Barry | Replacement Performer |
+| Hotel Doorman; Brankov; M. Fabour | Ben Raisen | Replacement Performer |
+| Janice Dayton | Carol Risser | Replacement Performer |
+| Janice Dayton | Dee Harless | Replacement Performer |
+| Minister; President of Politburo; Reporter; Commissar Markovitch; Pierre Bouchard | David Collyer | Replacement Performer |
+| Pierre Bouchard | Arthur Ulisse | Replacement Performer |
+| President of Politburo | Norman Weise | Replacement Performer |
+| Saleslady; Ninotchka | Jan Sherwood | Replacement Performer |
+| Sonia | Pat McBride | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Anton Coppola, Herbert Greene |
+| Orchestrations | Don Walker |
+| Vocal Arrangements | Herbert Greene |
 | composer/lyricist | Cole Porter |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Cy Feuer |
+| Musical Staging | Eugene Loring |
 | choreographer | Eugene Loring |
 | director | Jerome Robbins |
 
@@ -492,6 +781,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Hair Design | Ronald Demann |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant lighting designer | John Harvey |
 | hair designer | Ronald De Mann |
 
@@ -499,6 +792,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Arthur Lewis, Monty Shaff |
+| Casting | Ira Bernstein |
+| Company Manager | Joseph Harris |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson, Robert Ganshaw |
+| Producer | Feuer &amp; Martin |
 | associate producer | Monty Shaff |
 | casting | Ira Bernstein |
 | company manager | Joseph Harris |
@@ -510,6 +809,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Arthur Rubin, Marvin Goodis |
+| Production Stage Manager | Henri Caubisens, Herman Magidson |
+| Stage Manager | Lawrence Kasha, Terence J. Little |
 | assistant stage manager | Arthur Rubin |
 | production stage manager | Herman Magidson |
 | stage manager | Terence Little |
@@ -522,6 +824,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Costumes | Robert Mackintosh |
+| Assistant to Miss Ballard | Florence Klotz |
+| Book | Abe Burrows, George S Kaufman, Leueen MacGrath |
+| Dance Arrangements | Tommy Goodman |
+| Dance Supervisor | Merritt Thompson |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Music Contractor | Henry Topper |
+| Music Preparation | Mathilde Pincus |
+| Musician | Leon Merian, Maurice Kogan, Mervin Gold |
+| Suggested by "Ninotchka" by | Melchior Lengyel |
+| Uncredited show doctoring | Jerome Robbins |
 | assistant to miss ballard | Florence Klotz |
 | music contractor | Henry Topper |
 | music preparation | Mathilde Pincus |
@@ -549,14 +863,13 @@ Special envoy Nina Yaschenko (Ninotchka) is dispatched from the Soviet Union to 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

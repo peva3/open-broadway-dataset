@@ -212,6 +212,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Flora"
+      performer: "Lois Holmes"
+      person_id: "68334"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,8 +227,15 @@ people:
       role: "director (staging)"
       name: "Clarke Silvernail"
       person_id: "18740"
+    - department: "direction"
+      role: "Staging"
+      name: "Clarke Silvernail"
+      person_id: "18740"
   producers:
     - role: "producer"
+      name: "Jack Linder"
+      person_id: "50424"
+    - role: "Producer"
       name: "Jack Linder"
       person_id: "50424"
   crew: []
@@ -290,6 +304,7 @@ sources:
 | --- | --- |
 | Opened | 1928-11-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 64 |
 | Intermissions | 0 |
@@ -317,6 +332,7 @@ No pre-Broadway engagement recorded.
 | Doorman | Mang Long |
 | Dora Dean | Ruth Shepley |
 | Flora | Dorothy Brown |
+| Flora | Lois Holmes |
 | Flora | Lois Jesson |
 | Flower Girl | Soo Yong |
 | Hattie | Lillian Martin |
@@ -338,6 +354,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -346,6 +366,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clarke Silvernail |
 | director (staging) | Clarke Silvernail |
 
 ## Design
@@ -356,6 +377,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Linder |
 | producer | Jack Linder |
 
 ## Stage Crew
@@ -370,6 +392,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mark Linder |
 | playwright | Mark Linder |
 
 ## Box Office

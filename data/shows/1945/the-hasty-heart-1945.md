@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1945-01-03"
       end: "1945-06-30"
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Blossom"
+      performer: "Robert Earl Jones"
+      person_id: "94037"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,14 +101,28 @@ people:
       role: "director (staging)"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Staging"
+      name: "Bretaigne Windust"
+      person_id: "12773"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "Howard Lindsay"
       person_id: "47471"
+    - role: "Producer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - role: "Producer"
+      name: "Russel Crouse"
+      person_id: "96912"
   crew: []
   orchestra: []
   replacements: []
@@ -162,7 +183,7 @@ sources:
 
 # The Hasty Heart
 
-*Original play · opened 03 January 1945 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 03 January 1945 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -176,11 +197,12 @@ The title is taken from the proverb "sorrow is born in the hasty heart", which i
 | --- | --- |
 | Opened | 1945-01-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-06-30 |
 | Performances | 204 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -191,6 +213,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Blossom | Robert Earl Jones |
 | Colonel | Edward Cooper |
 | Digger | John Campbell |
 | Kiwi | Victor Chapin |
@@ -206,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,18 +241,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Howard Lindsay, Russel Crouse |
 | producer | Howard Lindsay |
 
 ## Stage Crew
@@ -240,6 +270,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Patrick |
 | playwright | John Patrick |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-10-30"
-  closing: null
+  closing: "1935-11-01"
 counts:
   previews: null
   performances: 5
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1935-10-30"
-      end: null
+      end: "1935-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Healey"
+      performer: "Leonard Doyle"
+      person_id: "66363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sascha Noodleman"
+      performer: "Saranoff"
+      person_id: "pbp-saranoff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kelly"
+      performer: "Walter W Shuttleworth"
+      person_id: "109349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Man"
+      performer: "Craig Williams"
+      person_id: "pbp-craigwilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,12 +290,23 @@ people:
       role: "director (staging)"
       name: "Jo Graham"
       person_id: "55758"
+    - department: "direction"
+      role: "Staging"
+      name: "Jo Graham"
+      person_id: "55758"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer"
+      name: "Lew Cantor"
+      person_id: "66924"
+    - role: "Producer"
       name: "Lew Cantor"
       person_id: "66924"
   crew: []
@@ -306,7 +345,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -328,7 +366,7 @@ sources:
 
 # Play, Genius, Play!
 
-*Original play · opened 30 October 1935 at the St. James Theatre (Broadway), New York*
+*Original play · opened 30 October 1935 at the St. James Theatre, New York*
 
 ## Run
 
@@ -336,12 +374,13 @@ sources:
 | --- | --- |
 | Opened | 1935-10-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-11-01 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -364,10 +403,12 @@ No pre-Broadway engagement recorded.
 | First Girl | Effie Afton |
 | First Man | William Morris |
 | Healey | Len Doyle |
+| Healey | Leonard Doyle |
 | Holliday | Stapleton Kent |
 | Jenny | Virginia Sale |
 | Jorje Carey | Sam Wren |
 | Kelly | W W Shuttleworth |
+| Kelly | Walter W Shuttleworth |
 | Leda Marshall | Linda Leeds |
 | Manufacturer | Maurice Freeman |
 | Monty | Gavin Muir |
@@ -378,8 +419,10 @@ No pre-Broadway engagement recorded.
 | Paul Carey | Hardie Albright |
 | Proprietor | Walter Armin |
 | Sascha Noodleman | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Sascha Noodleman | Saranoff |
 | Second Girl | Beverly Parker |
 | Second Man | "ii" Craig Williams |
+| Second Man | Craig Williams |
 | Third Girl | Mildred Schroeder |
 | Uncle Brian | William Fay |
 | Uncle Richard | John T Dwyer |
@@ -390,6 +433,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -398,18 +445,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jo Graham |
 | director (staging) | Jo Graham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lew Cantor |
 | producer | Lew Cantor |
 
 ## Stage Crew
@@ -424,6 +474,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Judith Kandel |
 | playwright | Judith Kandel |
 
 ## Box Office
@@ -444,7 +495,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

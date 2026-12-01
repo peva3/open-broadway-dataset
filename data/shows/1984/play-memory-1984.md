@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-04-20"
   opening: "1984-04-26"
   closing: "1984-04-29"
 counts:
-  previews: null
+  previews: 7
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -121,7 +121,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jean MacMillan"
+      performer: "Lizbeth MacKay"
+      person_id: "68167"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernest"
+      performer: "Glen Gardali"
+      person_id: "40919"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike Melzewski; Ross"
+      performer: "Jerry Mayer"
+      person_id: "54985"
+      covers: null
+      start: null
+      end: null
+    - character: "Duncan"
+      performer: "Edwin J McDonough"
+      person_id: "28512"
+      covers: null
+      start: null
+      end: null
+    - character: "Cam MacMillan"
+      performer: "Rex Robbins"
+      person_id: "92332"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth MacMillan"
+      performer: "Marilyn Rockafellow"
+      person_id: "73873"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy; Ken; Roy"
+      performer: "Curt Williams"
+      person_id: "20122"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -129,8 +171,16 @@ people:
       role: "composer (incidental music)"
       name: "Larry Grossman"
       person_id: "64709"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Larry Grossman"
+      person_id: "64709"
     - department: "direction"
       role: "director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Director"
       name: "Harold Prince"
       person_id: "43400"
     - department: "design"
@@ -149,6 +199,22 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair Design"
+      name: "Richard Allen"
+      person_id: "92466"
   producers:
     - role: "producer (co-producer)"
       name: "Bernard Gersten"
@@ -162,6 +228,15 @@ people:
     - role: "producer (in association with)"
       name: "Samuel Klutznick"
       person_id: "98366"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Co-Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "production stage manager"
       name: "Francis X Kuhn"
@@ -172,6 +247,15 @@ people:
     - role: "stage manager"
       name: "Marc Schlackman"
       person_id: "72054"
+    - role: "Production Stage Manager"
+      name: "Francis X Kuhn"
+      person_id: "35105"
+    - role: "Stage Manager"
+      name: "Marc Schlackman"
+      person_id: "72054"
+    - role: "Assistant Stage Manager"
+      name: "Glen Gardali"
+      person_id: "40919"
   orchestra: []
   replacements: []
 box_office:
@@ -233,12 +317,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -266,7 +347,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1984-04-26 |
-| Previewed from | — |
+| Previewed from | 1984-04-20 |
+| Previews | 7 |
 | Closed | 1984-04-29 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -300,24 +382,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy; Ken; Roy | Curt Williams | Understudy/Swing |
+| Cam MacMillan | Rex Robbins | Understudy/Swing |
+| Duncan | Edwin J McDonough | Understudy/Swing |
+| Ernest | Glen Gardali | Understudy/Swing |
+| Jean MacMillan | Lizbeth MacKay | Understudy/Swing |
+| Mike Melzewski; Ross | Jerry Mayer | Understudy/Swing |
+| Ruth MacMillan | Marilyn Rockafellow | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Larry Grossman |
 | composer (incidental music) | Larry Grossman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Prince |
 | director | Harold Prince |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Hair Design | Richard Allen |
+| Lighting Design | Ken Billington |
+| Scenic Design | Clarke Dunham |
 | costume designer | William Ivey Long |
 | hair designer | Richard Allen |
 | lighting designer | Ken Billington |
@@ -327,6 +427,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant General Manager | Nina Skriloff |
+| Casting | Joanna Merlin |
+| Co-Producer | Bernard Gersten |
+| General Manager | Howard Haines |
+| Press Representative | David Roggensack |
+| Producer | Alexander H Cohen, Hildy Parks |
 | advertising | Ash  LeDonne |
 | assistant general manager | Nina Skriloff |
 | casting | Joanna Merlin |
@@ -341,6 +448,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Glen Gardali |
+| Production Stage Manager | Francis X Kuhn |
+| Stage Manager | Marc Schlackman |
 | assistant stage manager | Glen Gardali |
 | production stage manager | Francis X Kuhn |
 | stage manager | Marc Schlackman |
@@ -353,6 +463,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Premiere was co-produced in October 1983 by | Annenberg Center, McCarter Theatre |
+| Originally Produced at | Manitoba Theatre Center |
+| Produced in Association with | Samuel Klutznick |
+| Production Supervisor | Robert L Borod |
+| Sound Consultant | Rob Gorton |
+| Technical Coordinator | Arthur P Siccardi |
+| Writer | Joanna M Glass |
 | playwright | Joanna M Glass |
 | production supervisor | Bob Borod |
 | sound consultant | Rob Gorton |
@@ -384,15 +501,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -136,6 +136,10 @@ people:
       role: "director (staging)"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "costume designer"
       name: "Aline Bernstein"
@@ -144,7 +148,21 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+    - role: "Producer"
+      name: "Martin Burton"
+      person_id: "75228"
   crew: []
   orchestra: []
   replacements: []
@@ -210,6 +228,7 @@ sources:
 | --- | --- |
 | Opened | 1943-12-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-12-25 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -246,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,18 +277,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Raymond Sovey |
 | costume designer | Aline Bernstein |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hopkins, Martin Burton |
 
 ## Stage Crew
 
@@ -279,6 +307,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Pauline Jamerson, Reginald Lawrence |
 | playwright | Reginald Lawrence |
 
 ## Box Office

@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-01-29"
-  closing: null
+  closing: "1931-03-07"
 counts:
   previews: null
   performances: 42
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1931-01-29"
-      end: null
+      end: "1931-03-07"
       note: null
   pre_broadway:
     flagged: false
@@ -206,6 +206,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nicolas"
+      performer: "George Del Drigo"
+      person_id: "38591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Von Mark"
+      performer: "William H Pringle"
+      person_id: "110769"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -222,10 +236,20 @@ people:
       role: "director (staging)"
       name: "Edward Scanlon"
       person_id: "28274"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Scanlon"
+      person_id: "28274"
   producers:
     - role: "producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -261,7 +285,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -287,7 +310,7 @@ sources:
 
 # The Student Prince
 
-*Revival musical · opened 29 January 1931 at the Majestic Theatre (Broadway), New York*
+*Revival musical · opened 29 January 1931 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -299,12 +322,13 @@ The Student Prince is an operetta in a prologue and four acts with music by Sigm
 | --- | --- |
 | Opened | 1931-01-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-03-07 |
 | Performances | 42 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -329,6 +353,7 @@ No pre-Broadway engagement recorded.
 | Kathie | Eliz Gergely |
 | Lucas | HC Howard |
 | Lutz | George Hassell |
+| Nicolas | George Del Drigo |
 | Nicolas | George Del Rigo |
 | Prince Karl Franz | Edward Nell Jr. |
 | Princess Margaret | Margaret Adams |
@@ -338,6 +363,7 @@ No pre-Broadway engagement recorded.
 | Third Lackey | Irving Green |
 | Toni | Adolph Link |
 | Von Asterberg | Charles Angle |
+| Von Mark | William H Pringle |
 | Von Mark | William Pringle |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -345,6 +371,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -357,6 +387,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Scanlon |
 | director (staging) | Edward Scanlon |
 
 ## Design
@@ -367,6 +398,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -381,6 +413,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dorothy Donnelly |
+| Lyrics | Dorothy Donnelly |
+| Music | Sigmund Romberg |
+| Source Material ("Alt Heidelberg") | Wilhelm Meyer Foerster |
 | librettist | Dorothy Donnelly |
 | source material (based on play) | Wilhelm Meyer Foerster |
 
@@ -414,7 +450,6 @@ Karl Franz arrives, meets his old friends and visits Kathie. True to her promise
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

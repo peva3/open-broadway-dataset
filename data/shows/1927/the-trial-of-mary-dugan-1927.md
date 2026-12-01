@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-19"
-  closing: null
+  closing: "1927-10-01"
 counts:
   previews: null
   performances: 437
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1927-09-19"
-      end: null
+      end: "1927-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marie Ducort"
+      performer: "Michelette Burani"
+      person_id: "79404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Plaisted"
+      performer: "Charles Edwards"
+      person_id: "pbp-charlesedwards"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,13 +234,24 @@ people:
       role: "director (staging)"
       name: "AH Van Buren"
       person_id: "407"
+    - department: "direction"
+      role: "Staging"
+      name: "AH Van Buren"
+      person_id: "407"
   producers:
     - role: "producer"
       name: "A H Woods"
       person_id: "211"
+    - role: "Producer"
+      name: "A H Woods"
+      person_id: "211"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joan Blondell"
+      person_id: "55835"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -259,7 +284,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -303,12 +327,13 @@ Ayn Rand’s Night of January 16th is reported to have been modeled on this play
 | --- | --- |
 | Opened | 1927-09-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-10-01 |
 | Performances | 437 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -330,11 +355,13 @@ No pre-Broadway engagement recorded.
 | Farne Arthur | Anna Kostant |
 | Harry Jones | Louis Jean Heydt |
 | Henry Plaisted | "ii" Charles Edwards |
+| Henry Plaisted | Charles Edwards |
 | Italian Lawyer | Jasper Mangione |
 | James Madison | Oscar Polk |
 | Jimmy | Rex Cherryman |
 | Judge Nash | John Ravold |
 | Marie Ducort | Michelette Baroni |
+| Marie Ducort | Michelette Burani |
 | Mary Dugan | Ann Harding |
 | Mary Harris | Dennie Moore |
 | Mrs. Edgar Rice | Merle Maddern |
@@ -351,6 +378,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Joan Blondell | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -359,6 +392,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | AH Van Buren |
 | director (staging) | AH Van Buren |
 
 ## Design
@@ -369,6 +403,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A H Woods |
 | producer | A H Woods |
 
 ## Stage Crew
@@ -383,6 +418,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bayard Veiller |
 | playwright | Bayard Veiller |
 
 ## Box Office
@@ -403,7 +439,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

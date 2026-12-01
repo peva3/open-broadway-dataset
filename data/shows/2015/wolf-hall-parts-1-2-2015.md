@@ -18,15 +18,15 @@ counts:
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "2015-04-09"
+      end: "2015-07-05"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "2015-04-09"
-        end: "2015-07-05"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -191,14 +191,272 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mark Smeaton"
+      performer: "JOEY BATEY"
+      person_id: "56643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Brandon"
+      performer: "Nicholas Boulton"
+      person_id: "84538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine of Aragon; Jane Boleyn"
+      performer: "Lucy Briers"
+      person_id: "70001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Mary; Jane Seymour; Lady Worcester"
+      performer: "Leah Brotherhead"
+      person_id: "65486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizzie Wykys; Mary Boleyn; Mary Shelton"
+      performer: "Olivia Darnley"
+      person_id: "86015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Howard"
+      performer: "Nicholas Day"
+      person_id: "84556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mathew Foster"
+      person_id: "pbp-mathewfoster"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregory Cromwell"
+      performer: "Daniel Fraser"
+      person_id: "20921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Boleyn; Edward Seymour"
+      performer: "Edward Harrison"
+      person_id: "27955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolsey's Servant; Servant; Barge-Master"
+      performer: "Benedict Hastings"
+      person_id: "9358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margery Seymour; Lady-in-waiting; Maid"
+      performer: "Madeleine Hyland"
+      person_id: "71257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir John Seymour; Thomas Wolsey; Archbishop Warham; Sir William Kingston"
+      performer: "Paul Jesson"
+      person_id: "87726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Eyre"
+      person_id: "89132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Ramm"
+      person_id: "58397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Macpherson"
+      person_id: "94481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christophe; Francis Weston"
+      performer: "Pierro Niel Mee"
+      person_id: "90198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephen Gardiner; Eustache Chapuys"
+      performer: "Matthew Pidgeon"
+      person_id: "76754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Norris; Thomas More"
+      performer: "John Ramm"
+      person_id: "58397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Percy; William Brereton"
+      performer: "Nicholas Shaw"
+      person_id: "84615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rafe Sadler"
+      performer: "Joshua Silver"
+      person_id: "60375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Boleyn; Thomas Cranmer; French Ambassador"
+      performer: "Giles Taylor"
+      person_id: "40545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Wyatt; Headsman"
+      performer: "Jay Taylor"
+      person_id: "53358"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Thomas Cromwell"
+      performer: "Edward Harrison"
+      person_id: "27955"
+      covers: null
+      start: null
+      end: null
+    - character: "King Henry VIII; Duke of Norfolk"
+      performer: "Nicholas Boulton"
+      person_id: "84538"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne Boleyn; Mary Boleyn; Lizzie Wykys; Mary Shelton; Jane Seymour; Princess Mary; Lady Worcester"
+      performer: "Madeleine Hyland"
+      person_id: "71257"
+      covers: null
+      start: null
+      end: null
+    - character: "Katherine of Aragon; Lady Rochford; Margery Seymour"
+      performer: "Olivia Darnley"
+      person_id: "86015"
+      covers: null
+      start: null
+      end: null
+    - character: "Cardinal Wolsey; Archbishop Warham; Wolsey's Ghost"
+      performer: "Giles Taylor"
+      person_id: "40545"
+      covers: null
+      start: null
+      end: null
+    - character: "Thomas Wyatt; Headsman"
+      performer: "JOEY BATEY"
+      person_id: "56643"
+      covers: null
+      start: null
+      end: null
+    - character: "Thomas Wyatt; Headsman; Bargemaster; Wolsey's Servant; Stephen Gardiner; Eustache Chapuys; French Ambassador"
+      performer: "Robert Macpherson"
+      person_id: "94481"
+      covers: null
+      start: null
+      end: null
+    - character: "John Seymour"
+      performer: "Nicholas Day"
+      person_id: "84556"
+      covers: null
+      start: null
+      end: null
+    - character: "Bargemaster; Wolsey's Servant; Sir William Kingston; Rafe Sadler; Gregory Cromwell; Christophe; Francis Weston; Duke of Suffolk"
+      performer: "Mathew Foster"
+      person_id: "pbp-mathewfoster"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafe Sadler; Gregory Cromwell; Christophe; Francis Weston; Duke of Suffolk; Harry Percy; William Brereton"
+      performer: "Benedict Hastings"
+      person_id: "9358"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark Smeaton; George Boleyn; Edward Seymour"
+      performer: "Daniel Fraser"
+      person_id: "20921"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Percy; William Brereton; Thomas Cranmer; Thomas Boleyn"
+      performer: "Jay Taylor"
+      person_id: "53358"
+      covers: null
+      start: null
+      end: null
+    - character: "Stephen Gardiner; Eustache Chapuys"
+      performer: "Nicholas Shaw"
+      person_id: "84615"
+      covers: null
+      start: null
+      end: null
+    - character: "Thomas More; Henry Norris"
+      performer: "Matthew Pidgeon"
+      person_id: "76754"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Warbeck"
+      person_id: "101431"
     - department: "direction"
       role: "director"
       name: "Jeremy Herrin"
       person_id: "54730"
+    - department: "direction"
+      role: "Director"
+      name: "Jeremy Herrin"
+      person_id: "54730"
+    - department: "direction"
+      role: "Movement Director"
+      name: "SiÃ¢n Williams"
+      person_id: "100366"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Joe Murphy"
+      person_id: "56441"
+    - department: "direction"
+      role: "UK Assistant Director"
+      name: "Oonagh Murphy"
+      person_id: "pbp-oonaghmurphy"
     - department: "design"
       role: "scenic and costume design"
       name: "Christopher Oram"
@@ -215,6 +473,34 @@ people:
       role: "lighting design (part 1)"
       name: "Paule Constable"
       person_id: "88198"
+    - department: "design"
+      role: "Scenic & Costume Design"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Lighting Designer, Part 1"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Lighting Designer, Part 2"
+      name: "David Plater"
+      person_id: "22144"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nick Powell"
+      person_id: "84699"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "producer"
       name: "Harvey Weinstein"
@@ -222,7 +508,91 @@ people:
     - role: "associate producer"
       name: "Steven Strauss"
       person_id: "101716"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Playful Productions"
+      person_id: "pbp-playfulproductions"
+    - role: "Producer"
+      name: "The Royal Shakespeare Company"
+      person_id: "pbp-theroyalshakespearecompany"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Ron Kastner"
+      person_id: "95636"
+    - role: "Producer"
+      name: "Kyodo Tokyo, Inc"
+      person_id: "pbp-kyodotokyoinc"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "MSG WLE, LLC"
+      person_id: "pbp-msgwlellc"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
+      name: "Just+For+Laughs+Theatricals"
+      person_id: "61553"
+    - role: "Producer"
+      name: "Kit Seidel"
+      person_id: "pbp-kitseidel"
+    - role: "Producer"
+      name: "Triple Play Broadway"
+      person_id: "pbp-tripleplaybroadway"
+    - role: "Producer"
+      name: "Gabrielle Palitz"
+      person_id: "pbp-gabriellepalitz"
+    - role: "Producer"
+      name: "Georgia Gatti"
+      person_id: "pbp-georgiagatti"
+    - role: "Producer"
+      name: "Jessica Genick"
+      person_id: "pbp-jessicagenick"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Steven Strauss"
+      person_id: "101716"
+  crew:
+    - role: "Production Props"
+      name: "Eric Stewart"
+      person_id: "pbp-ericstewart"
+    - role: "Assistant Props"
+      name: "Diana Rebholz"
+      person_id: "pbp-dianarebholz"
+    - role: "UK Production Manager"
+      name: "Patrick Molony"
+      person_id: "87236"
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Assistant Stage Manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -342,18 +712,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -369,7 +734,7 @@ sources:
 
 # Wolf Hall: Parts 1 & 2
 
-*Original play · opened 09 April 2015 at the Winter Garden Theatre, London*
+*Original play · opened 09 April 2015 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -377,27 +742,36 @@ sources:
 | --- | --- |
 | Opened | 2015-04-09 |
 | Previewed from | 2015-03-20 |
+| Previews | unknown |
 | Closed | 2015-07-05 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 2015-04-09 | 2015-07-05 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Anne Boleyn | Lydia Leonard |
+| Charles Brandon | Nicholas Boulton |
+| Christophe; Francis Weston | Pierro Niel Mee |
+| Ensemble | Robert Macpherson |
+| Ensemble | Mathew Foster |
+| George Boleyn; Edward Seymour | Edward Harrison |
+| Gregory Cromwell | Daniel Fraser |
+| Harry Percy; William Brereton | Nicholas Shaw |
+| Henry Norris; Thomas More | John Ramm |
+| Katherine of Aragon; Jane Boleyn | Lucy Briers |
 | King Henry VIII | Nathaniel Parker |
+| Lizzie Wykys; Mary Boleyn; Mary Shelton | Olivia Darnley |
+| Margery Seymour; Lady-in-waiting; Maid | Madeleine Hyland |
+| Mark Smeaton | JOEY BATEY |
 | Performer | Daniel Fraser |
 | Performer | Edward Harrison |
 | Performer | Giles Taylor |
@@ -418,28 +792,70 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Pierro Niel Mee |
 | Performer | Benedict Hastings |
 | Performer | Robert Macpherson |
+| Princess Mary; Jane Seymour; Lady Worcester | Leah Brotherhead |
+| Rafe Sadler | Joshua Silver |
+| Sir John Seymour; Thomas Wolsey; Archbishop Warham; Sir William Kingston | Paul Jesson |
+| Stephen Gardiner; Eustache Chapuys | Matthew Pidgeon |
+| Thomas Boleyn; Thomas Cranmer; French Ambassador | Giles Taylor |
 | Thomas Cromwell | Ben Miles |
+| Thomas Howard | Nicholas Day |
+| Thomas Wyatt; Headsman | Jay Taylor |
+| Unnamed role | John Ramm |
+| Unnamed role | Peter Eyre |
+| Wolsey's Servant; Servant; Barge-Master | Benedict Hastings |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne Boleyn; Mary Boleyn; Lizzie Wykys; Mary Shelton; Jane Seymour; Princess Mary; Lady Worcester | Madeleine Hyland | Understudy/Swing |
+| Bargemaster; Wolsey's Servant; Sir William Kingston; Rafe Sadler; Gregory Cromwell; Christophe; Francis Weston; Duke of Suffolk | Mathew Foster | Understudy/Swing |
+| Cardinal Wolsey; Archbishop Warham; Wolsey's Ghost | Giles Taylor | Understudy/Swing |
+| Harry Percy; William Brereton; Thomas Cranmer; Thomas Boleyn | Jay Taylor | Understudy/Swing |
+| John Seymour | Nicholas Day | Understudy/Swing |
+| Katherine of Aragon; Lady Rochford; Margery Seymour | Olivia Darnley | Understudy/Swing |
+| King Henry VIII; Duke of Norfolk | Nicholas Boulton | Understudy/Swing |
+| Mark Smeaton; George Boleyn; Edward Seymour | Daniel Fraser | Understudy/Swing |
+| Rafe Sadler; Gregory Cromwell; Christophe; Francis Weston; Duke of Suffolk; Harry Percy; William Brereton | Benedict Hastings | Understudy/Swing |
+| Stephen Gardiner; Eustache Chapuys | Nicholas Shaw | Understudy/Swing |
+| Thomas Cromwell | Edward Harrison | Understudy/Swing |
+| Thomas More; Henry Norris | Matthew Pidgeon | Understudy/Swing |
+| Thomas Wyatt; Headsman | JOEY BATEY | Understudy/Swing |
+| Thomas Wyatt; Headsman; Bargemaster; Wolsey's Servant; Stephen Gardiner; Eustache Chapuys; French Ambassador | Robert Macpherson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Stephen Warbeck |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Joe Murphy |
+| Director | Jeremy Herrin |
+| Movement Director | SiÃ¢n Williams |
+| UK Assistant Director | Oonagh Murphy |
 | director | Jeremy Herrin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Designer | Timothy R Mackabee |
+| Associate Sound Designer | Christopher Cronin |
+| Lighting Designer, Part 1 | Paule Constable |
+| Lighting Designer, Part 2 | David Plater |
+| Scenic & Costume Design | Christopher Oram |
+| Sound Design | Nick Powell |
 | lighting design (part 1) | Paule Constable |
 | lighting design (part 2) | David Plater |
 | scenic and costume design | Christopher Oram |
@@ -449,13 +865,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Associate Producer | Steven Strauss |
+| Casting | Helena Palmer |
+| Company Manager | Megan Curren |
+| General Manager | James Triner, James Triner Theatricals |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
+| Producer | Carole Shorenstein Hays, Gabrielle Palitz, Georgia Gatti, JAM Theatricals, Jane Bergère, Jeffrey Richards, Jerry Frankel, Jessica Genick, Just+For+Laughs+Theatricals, Kit Seidel, Kyodo Tokyo, Inc, MSG WLE, LLC, Playful Productions, Rebecca Gold, Ron Kastner, Scott M. Delman, The Royal Shakespeare Company, The Shubert Organization, Triple Play Broadway, TulchinBartner Productions, Will Trice |
+| Social Media/Interactive Marketing | Broadway's+Best+Shows |
 | associate producer | Steven Strauss |
 | general manager | James Triner Theatricals |
 | producer | Harvey Weinstein |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Props | Diana Rebholz |
+| Assistant Stage Manager | Julie Baldauff |
+| Production Props | Eric Stewart |
+| Production Stage Manager | Michael J Passaro |
+| Stage Manager | Pat Sosnow |
+| UK Production Manager | Patrick Molony |
 
 ## Orchestra
 
@@ -468,6 +900,12 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptor | Mike Poulton |
+| Management Assistant | Carly Baron |
+| Novelist | Hilary Mantel |
+| Production Management | Aurora Productions |
+| Production Photographer | Jonah Persson |
+| Stunt Coordinator | Christian Kelly Sordelet |
 | adaptor | Mike Poulton |
 | music design | Stephen Warbeck |
 
@@ -502,16 +940,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

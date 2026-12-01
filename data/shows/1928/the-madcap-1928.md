@@ -282,6 +282,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Footman; Chorus"
+      performer: "Clifford Smith"
+      person_id: "19115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Peggy de la Plant"
+      person_id: "pbp-peggydelaplant"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -298,6 +312,10 @@ people:
       role: "composer"
       name: "Maurice Rubens"
       person_id: "77218"
+    - department: "music"
+      role: "Musical Director"
+      name: "Bernard Smith"
+      person_id: "9688"
     - department: "direction"
       role: "director"
       name: "Duane Nelson"
@@ -306,10 +324,24 @@ people:
       role: "choreographer"
       name: "Harry Puck"
       person_id: "44320"
+    - department: "direction"
+      role: "Director"
+      name: "Duane Nelson"
+      person_id: "25868"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Harry Puck"
+      person_id: "44320"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew: []
   orchestra: []
   replacements: []
@@ -375,6 +407,7 @@ sources:
 | --- | --- |
 | Opened | 1928-01-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-04-28 |
 | Performances | 103 |
 | Intermissions | 0 |
@@ -416,9 +449,11 @@ No pre-Broadway engagement recorded.
 | Chorus | Olga Grannis |
 | Chorus | Sally Saunders |
 | Chorus | Bert Winnek |
+| Chorus | Peggy de la Plant |
 | Claire Valmont | Ethel Intropidi |
 | Cuthbert Custard | Charley Sylber |
 | Emmeline Hawley | Marcella Swanson |
+| Footman; Chorus | Clifford Smith |
 | Helene | Lillian Lane |
 | Honorable Harry Steeple | Harry Puck |
 | James | Pat Clayton |
@@ -433,10 +468,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Bernard Smith |
 | composer | Maurice Rubens |
 | lyricist | Clifford Grey |
 | musical director | Bernard Smith |
@@ -445,6 +485,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Harry Puck |
+| Director | Duane Nelson |
 | choreographer | Harry Puck |
 | director | Duane Nelson |
 
@@ -456,6 +498,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -470,6 +513,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Gertrude Purcell, Gladys Unger |
+| Lyrics | Clifford Grey |
+| Music | Maurice Rubens |
+| Source Material (from the French farce) | Jacques Thery, Regis Gignoux |
 | bookwriter | Gladys Unger |
 
 ## Box Office

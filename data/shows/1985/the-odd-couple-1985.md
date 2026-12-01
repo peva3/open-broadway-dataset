@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-06-04"
   opening: "1985-06-11"
   closing: "1986-02-23"
 counts:
-  previews: null
+  previews: 9
   performances: 295
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jenny O'Hara"
+      person_id: "54667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brenda Vaccaro"
+      person_id: "12729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Audrie Neenan"
+      person_id: "7659"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jesus Costazuela; Manolo Costazuela"
+      performer: "David Ardao"
+      person_id: "21500"
+      covers: null
+      start: null
+      end: null
+    - character: "Mickey; Renee; Sylvie"
+      performer: "Annette Miller"
+      person_id: "5990"
+      covers: null
+      start: null
+      end: null
+    - character: "Olive Madison"
+      performer: "Jenny O'Hara"
+      person_id: "54667"
+      covers: null
+      start: null
+      end: null
+    - character: "Florence Ungar; Sylvie; Vera"
+      performer: "Marilyn Pasekoff"
+      person_id: "73866"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -119,6 +164,14 @@ people:
       role: "assistant director"
       name: "Philip Cusack"
       person_id: "89695"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Philip Cusack"
+      person_id: "89695"
     - department: "design"
       role: "scenic designer"
       name: "David Mitchell"
@@ -127,15 +180,45 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Wayne M Rogers"
       person_id: "109608"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Wayne M Rogers"
+      person_id: "109608"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "stage manager"
+      name: "Steven Shaw"
+      person_id: "101708"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "Stage Manager"
       name: "Steven Shaw"
       person_id: "101708"
   orchestra: []
@@ -358,11 +441,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -399,7 +479,8 @@ The Odd Couple is a play by Neil Simon. Following its premiere on Broadway in 19
 | Field | Value |
 | --- | --- |
 | Opened | 1985-06-11 |
-| Previewed from | — |
+| Previewed from | 1985-06-04 |
+| Previews | 9 |
 | Closed | 1986-02-23 |
 | Performances | 295 |
 | Intermissions | 0 |
@@ -424,6 +505,9 @@ No pre-Broadway engagement recorded.
 | Olive Madison | Rita Moreno |
 | Renee | Kathleen Doyle |
 | Sylvie | Jenny O'Hara |
+| Unnamed role | Brenda Vaccaro |
+| Unnamed role | Jenny O'Hara |
+| Unnamed role | Audrie Neenan |
 | Vera | Marilyn Cooper |
 | Vera | Marilyn Pasekoff |
 
@@ -431,7 +515,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Florence Ungar; Sylvie; Vera | Marilyn Pasekoff | Understudy/Swing |
+| Jesus Costazuela; Manolo Costazuela | David Ardao | Understudy/Swing |
+| Mickey; Renee; Sylvie | Annette Miller | Understudy/Swing |
+| Olive Madison | Jenny O'Hara | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -441,6 +534,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Philip Cusack |
+| Director | Gene Saks |
 | assistant director | Philip Cusack |
 | director | Gene Saks |
 
@@ -448,6 +543,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Tharon Musser |
+| Scenic Design | David Mitchell |
 | lighting designer | Tharon Musser |
 | scenic designer | David Mitchell |
 
@@ -455,6 +553,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Noel Gilmore |
+| General Manager | Robert Kamlot |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | Emanuel Azenberg, The Shubert Organization, Wayne M Rogers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Brian Dunbar |
 | casting | Meg Simon |
@@ -466,6 +570,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Gold |
+| Stage Manager | Bonnie Panson, Steven Shaw |
 | production stage manager | Martin Gold |
 | stage manager | Steven Shaw |
 
@@ -477,6 +583,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Neil Simon |
 | playwright | Neil Simon |
 | production photographer | Martha Swope |
 | sound consultant | Tom Morse |
@@ -514,15 +623,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-06-01"
   opening: "1994-07-10"
   closing: "1994-08-07"
 counts:
-  previews: null
+  previews: 37
   performances: 33
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Bertha; Miss Julia Tesman"
+      performer: "April Black"
+      person_id: "6416"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Brack"
+      performer: "Robert Jason Jackson"
+      person_id: "94305"
+      covers: null
+      start: null
+      end: null
+    - character: "Hedda Tesman; Thea Elvsted"
+      performer: "Sarah Long"
+      person_id: "98761"
+      covers: null
+      start: null
+      end: null
+    - character: "George Tesman"
+      performer: "Michael Ouimet"
+      person_id: "79034"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "music"
+      role: "Incidental Music"
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "direction"
@@ -127,6 +155,26 @@ people:
       role: "director"
       name: "Sarah Pia Anderson"
       person_id: "98786"
+    - department: "direction"
+      role: "Director"
+      name: "Sarah Pia Anderson"
+      person_id: "98786"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Planning and Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "David Jenkins"
@@ -143,11 +191,33 @@ people:
       role: "costume designer"
       name: "Martin Pakledinaz"
       person_id: "75332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Design"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
   orchestra: []
   replacements: []
 box_office:
@@ -223,13 +293,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -266,7 +332,8 @@ Hedda's married name is Hedda Tesman; Gabler is her maiden name. On the subject 
 | Field | Value |
 | --- | --- |
 | Opened | 1994-07-10 |
-| Previewed from | — |
+| Previewed from | 1994-06-01 |
+| Previews | 37 |
 | Closed | 1994-08-07 |
 | Performances | 33 |
 | Intermissions | 0 |
@@ -298,18 +365,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bertha; Miss Julia Tesman | April Black | Understudy/Swing |
+| George Tesman | Michael Ouimet | Understudy/Swing |
+| Hedda Tesman; Thea Elvsted | Sarah Long | Understudy/Swing |
+| Judge Brack | Robert Jason Jackson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Dan Moses Schreier |
 | composer (incidental music) | Dan Moses Schreier |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Sarah Pia Anderson |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Planning and Development | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
 | director | Sarah Pia Anderson |
 | roundabout director of marketing | David B Steffen |
 | roundabout director of planning and development | Julia C Levy |
@@ -318,6 +400,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Martin Pakledinaz |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | David Jenkins |
+| Sound Design | Douglas J Cuomo |
 | costume designer | Martin Pakledinaz |
 | lighting designer | Marc B Weiss |
 | scenic designer | David Jenkins |
@@ -327,6 +413,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Casting | McCorkleCole Casting |
+| Company Manager | Denys Baker |
+| Press Representative | Aperture Public Relations |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. Nappi / Eliran /murphy |
 | casting | McCorkleCole Casting |
 | company manager | Denys Baker |
@@ -336,7 +428,9 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Jay Adler |
 
 ## Orchestra
 
@@ -346,6 +440,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Roundabout Artistic Associate | Gloria Muzio |
+| Technical Supervisor | Larry Morley |
+| Translator | Frank McGuinness |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 | roundabout artistic associate | Gloria Muzio |
 | technical supervisor | Larry Morley |
@@ -386,15 +484,10 @@ Almost immediately the news comes that Eilert has killed himself after the party
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

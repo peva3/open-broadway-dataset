@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-12-09"
-  closing: null
+  closing: "1936-02-01"
 counts:
   previews: null
   performances: 73
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1935-12-09"
-      end: null
+      end: "1936-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. May"
+      performer: "Robert Lewis"
+      person_id: "94419"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,14 +213,25 @@ people:
       role: "director (staging)"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Staging"
+      name: "Harold Clurman"
+      person_id: "43235"
     - department: "design"
       role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
       name: "Boris Aronson"
       person_id: "12475"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -249,7 +267,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -287,12 +304,13 @@ Paradise Lost is a drama by Clifford Odets that takes place during the Depressio
 | --- | --- |
 | Opened | 1935-12-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-02-01 |
 | Performances | 73 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -318,6 +336,7 @@ No pre-Broadway engagement recorded.
 | Lucille | Julie Laurence |
 | Milton | Paul Morrison |
 | Mr. May | Robert Lewis |
+| Mr. May | Robert Lewis |
 | Mr. Pike | Grover Burgess |
 | Newspaper Man | Jacob Sandler |
 | Newspaper Man | Bernard Kisner |
@@ -333,6 +352,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -341,18 +364,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harold Clurman |
 | director (staging) | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -367,6 +393,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clifford Odets |
 | playwright | Clifford Odets |
 
 ## Box Office
@@ -388,7 +415,6 @@ Odets said of Paradise Lost that he'd hoped that after people see it, "they're g
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-11-14"
-  closing: null
+  closing: "1932-12-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1932-11-14"
-      end: null
+      end: "1932-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Hindu Peddler; Podah Singh"
+      performer: "Frank De Silva"
+      person_id: "35368"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,12 +150,23 @@ people:
       role: "director (staging)"
       name: "Lee Elmore"
       person_id: "65608"
+    - department: "direction"
+      role: "Staging"
+      name: "Lee Elmore"
+      person_id: "65608"
     - department: "design"
       role: "scenic designer"
       name: "Edward Eddy"
       person_id: "27838"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Eddy"
+      person_id: "27838"
   producers:
     - role: "producer"
+      name: "John Henry Mears"
+      person_id: "57703"
+    - role: "Producer"
       name: "John Henry Mears"
       person_id: "57703"
   crew: []
@@ -187,7 +205,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -217,12 +234,13 @@ sources:
 | --- | --- |
 | Opened | 1932-11-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-12-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -232,6 +250,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Hindu Peddler; Podah Singh | Frank De Silva |
 | Ah Qui | HL Donsu |
 | Captain Robertson | Lionel Ince |
 | Eric Hope | Donald Woods |
@@ -254,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,18 +285,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lee Elmore |
 | director (staging) | Lee Elmore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Edward Eddy |
 | scenic designer | Edward Eddy |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John Henry Mears |
 | producer | John Henry Mears |
 
 ## Stage Crew
@@ -288,6 +314,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert Keith |
 | playwright | Robert Keith |
 
 ## Box Office
@@ -308,7 +335,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

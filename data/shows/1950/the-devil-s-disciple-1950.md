@@ -303,12 +303,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Brudenell; Lawyer Hawkins"
+      performer: "Somer Alberg"
+      person_id: "100508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "Clifford Cothren"
+      person_id: "19065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Paul Davis"
+      person_id: "87543"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Staging"
       name: "Margaret Webster"
       person_id: "72713"
     - department: "design"
@@ -323,14 +348,52 @@ people:
       role: "lighting designer"
       name: "Peter Wolf"
       person_id: "89484"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "Wig Design"
+      name: "Alfred Barris"
+      person_id: "2867"
+    - department: "design"
+      role: "Wig Design"
+      name: "David Lerch"
+      person_id: "21984"
   producers:
     - role: "producer"
       name: "Richard Myers"
       person_id: "92998"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
+      name: "Richard Myers"
+      person_id: "92998"
+    - role: "Producer"
+      name: "Julius Fleischmann"
+      person_id: "61341"
   crew:
     - role: "stage manager"
       name: "Hugh Rennie"
       person_id: "47727"
+    - role: "Stage Manager"
+      name: "Ralph Edington"
+      person_id: "91051"
+    - role: "Stage Manager"
+      name: "Hugh Rennie"
+      person_id: "47727"
+    - role: "Stage Manager"
+      name: "Billy Matthews"
+      person_id: "11573"
   orchestra: []
   replacements: []
 box_office:
@@ -401,6 +464,7 @@ The Devil's Disciple  is an 1897 play written by Irish dramatist George Bernard 
 | --- | --- |
 | Opened | 1950-02-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-05-27 |
 | Performances | 111 |
 | Intermissions | 0 |
@@ -418,6 +482,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anthony Anderson | Victor Jory |
 | Brudenell | Somer Alberg |
+| Brudenell; Lawyer Hawkins | Somer Alberg |
 | Christie | Logan Ramsey |
 | Essie | Betty Lou Holland |
 | General Burgoyne | Dennis King |
@@ -427,6 +492,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Titus Dudgeon | Janet Maria Burtis |
 | Mrs. William | Cavada Humphrey |
 | Officer | Cliff Cothren |
+| Officer | Clifford Cothren |
 | Officer | James Newell |
 | Officer | Joseph Longstreth |
 | Officer | Robert Hartung |
@@ -454,6 +520,7 @@ No pre-Broadway engagement recorded.
 | Townsperson | Olive Dunbar |
 | Townsperson | Paul Anderson |
 | Townsperson | Paul Davis |
+| Townsperson | Paul Davis |
 | William Dudgeon | Louis Lytton |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -461,6 +528,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -470,12 +541,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Lighting Design | Peter Wolf |
+| Scenic Design | Peter Wolf |
+| Wig Design | Alfred Barris, David Lerch |
 | costume designer | Emeline Roche |
 | lighting designer | Peter Wolf |
 | wig designer | David Lerch |
@@ -484,6 +560,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jack Schlissel, Richard Skinner |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Julius Fleischmann, Richard Aldrich, Richard Myers |
 | company manager | Jack Schlissel |
 | press representative | Sol Jacobson |
 | producer | Richard Myers |
@@ -492,6 +571,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Billy Matthews, Hugh Rennie, Ralph Edington |
 | stage manager | Hugh Rennie |
 
 ## Orchestra
@@ -502,6 +582,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | George Bernard Shaw |
 | production assistant | Roy Somlyo |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |

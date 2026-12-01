@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-11-03"
-  closing: null
+  closing: "1935-12-01"
 counts:
   previews: null
   performances: 63
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1935-11-03"
-      end: null
+      end: "1935-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -116,10 +116,21 @@ people:
       role: "choreographer"
       name: "Mary Read"
       person_id: "76199"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Morrison"
+      person_id: "65684"
+    - department: "direction"
+      role: "Choreography"
+      name: "Mary Read"
+      person_id: "76199"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Greenwich Musical Guild, Inc."
+      person_id: "pbp-greenwichmusicalguildinc"
   crew: []
   orchestra: []
   replacements: []
@@ -156,7 +167,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -186,12 +196,13 @@ sources:
 | --- | --- |
 | Opened | 1935-11-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-12-01 |
 | Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -228,6 +243,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Mary Read |
+| Director | Lee Morrison |
 | choreographer | Mary Read |
 | director | Lee Morrison |
 
@@ -239,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Greenwich Musical Guild, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -253,6 +271,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Barrie Oliver, Frederick Herendeen, George K. Arthur, Gwynn Langdon |
+| Music | Arthur Jones, Dave Stamper, Mary Schaeffer, Sylvan Green, Trevor Jones |
 | bookwriter | Barrie Oliver |
 
 ## Box Office
@@ -273,7 +293,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

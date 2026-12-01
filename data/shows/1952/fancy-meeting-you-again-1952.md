@@ -101,6 +101,10 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "lighting designer"
       name: "Albert R Johnson"
@@ -109,8 +113,26 @@ people:
       role: "costume designer"
       name: "Kathleen Ankers"
       person_id: "62435"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kathleen Ankers"
+      person_id: "62435"
   producers:
     - role: "producer"
+      name: "Ben Segal"
+      person_id: "9293"
+    - role: "Producer"
+      name: "Chandler Cowles"
+      person_id: "15796"
+    - role: "Producer"
       name: "Ben Segal"
       person_id: "9293"
   crew:
@@ -120,6 +142,12 @@ people:
     - role: "stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "Stage Manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "Assistant Stage Manager"
+      name: "Donald Keyes"
+      person_id: "24292"
   orchestra: []
   replacements: []
 box_office:
@@ -183,6 +211,7 @@ sources:
 | --- | --- |
 | Opened | 1952-01-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-01-19 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -214,6 +243,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -222,12 +255,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kathleen Ankers |
+| Lighting Design | Albert R Johnson |
+| Scenic Design | Albert R Johnson |
 | costume designer | Kathleen Ankers |
 | lighting designer | Albert R Johnson |
 
@@ -235,6 +272,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Irvin Dorfman |
+| General Manager | Paul Groll |
+| Press Representative | Nat N Dorfman |
+| Producer | Ben Segal, Chandler Cowles |
 | associate press representative | Irvin Dorfman |
 | general manager | Paul Groll |
 | press representative | Nat Dorfman |
@@ -244,6 +285,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donald Keyes |
+| Stage Manager | Joseph Olney |
 | assistant stage manager | Donald Keyes |
 | stage manager | Joseph Olney |
 
@@ -255,6 +298,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George S Kaufman, Leueen MacGrath |
 | playwright | Leueen MacGrath |
 | production associate | Ann Noyes |
 | theatre owner / operator | Magoro Operating Corporation |

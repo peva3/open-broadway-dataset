@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-04-10"
   opening: "1963-04-11"
   closing: "1963-04-13"
 counts:
-  previews: null
+  previews: 2
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -93,10 +93,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Charles Widgin Rochambeau; Dr. Hertz; Melvin Peabody"
+      performer: "David Doyle"
+      person_id: "21680"
+      covers: null
+      start: null
+      end: null
+    - character: "Melissa Peabody; Vera von Stobel"
+      performer: "Mara Lynn"
+      person_id: "71958"
+      covers: null
+      start: null
+      end: null
+    - character: "Sidney Balzer"
+      performer: "Gene Hackman"
+      person_id: "37957"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert Tulvis"
+      performer: "Bigelow Green"
+      person_id: "11015"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Sam Wanamaker"
+      person_id: "98223"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -105,11 +133,31 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "producer"
       name: "Sam Wanamaker"
       person_id: "98223"
     - role: "producer (in association with)"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Producer"
+      name: "Sam Wanamaker"
+      person_id: "98223"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Associate Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+    - role: "Associate Producer"
       name: "Victor Samrock"
       person_id: "107230"
   crew:
@@ -119,6 +167,12 @@ people:
     - role: "production stage manager"
       name: "Gerald O'Brien"
       person_id: "39920"
+    - role: "Production Stage Manager"
+      name: "Gerald O'Brien"
+      person_id: "39920"
+    - role: "Stage Manager"
+      name: "Bigelow Green"
+      person_id: "11015"
   orchestra: []
   replacements: []
 box_office:
@@ -150,12 +204,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -181,7 +232,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1963-04-11 |
-| Previewed from | — |
+| Previewed from | 1963-04-10 |
+| Previews | 2 |
 | Closed | 1963-04-13 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -211,7 +263,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert Tulvis | Bigelow Green | Understudy/Swing |
+| Charles Widgin Rochambeau; Dr. Hertz; Melvin Peabody | David Doyle | Understudy/Swing |
+| Melissa Peabody; Vera von Stobel | Mara Lynn | Understudy/Swing |
+| Sidney Balzer | Gene Hackman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -219,12 +280,16 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Sam Wanamaker |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Scenic Design | Oliver Smith |
 | costume designer | Ann Roth |
 | scenic designer | Oliver Smith |
 
@@ -232,6 +297,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Lyn Austin, Victor Samrock |
+| Company Manager | Ben Rosenberg |
+| Press Representative | Samuel Lurie, Shirley Herz, Stanley F. Kaminsky |
+| Producer | Roger L Stevens, Sam Wanamaker |
 | press representative | Samuel Lurie |
 | producer | Sam Wanamaker |
 | producer (in association with) | Victor Samrock |
@@ -240,6 +309,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gerald O'Brien |
+| Stage Manager | Bigelow Green |
 | production stage manager | Gerald O'Brien |
 | stage manager | Bigelow Green |
 
@@ -251,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Irwin Shaw |
 | playwright | Irwin Shaw |
 
 ## Box Office
@@ -271,8 +343,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -280,7 +350,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -101,6 +101,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "KateGeneral Stanley's Daughter"
+      performer: "Maisie Baxter"
+      person_id: "71711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "EdithGeneral Stanley's Daughter"
+      performer: "Marjorie Eyre"
+      person_id: "74376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "MabelGeneral Stanley's Daughter"
+      performer: "Kathleen Frances"
+      person_id: "62480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Stanley"
+      performer: "Martyn Green"
+      person_id: "75436"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -109,15 +137,34 @@ people:
       role: "musical director"
       name: "Isadore Godfrey"
       person_id: "49010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Isidore Godfrey"
+      person_id: "pbp-isidoregodfrey"
     - department: "direction"
       role: "director"
+      name: "James McRobbie Gordon"
+      person_id: "51911"
+    - department: "direction"
+      role: "Director"
       name: "James McRobbie Gordon"
       person_id: "51911"
     - department: "design"
       role: "scenic designer"
       name: "George Sheringham"
       person_id: "39397"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Sheringham"
+      person_id: "39397"
+    - department: "design"
+      role: "Costume Design"
+      name: "George Sheringham"
+      person_id: "39397"
+  producers:
+    - role: "Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -192,6 +239,7 @@ The Pirates of Penzance was the fifth Gilbert and …
 | --- | --- |
 | Opened | 1934-09-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-12-11 |
 | Performances | 14 |
 | Intermissions | 1 |
@@ -208,10 +256,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Edith | Marjorie Eyre |
+| EdithGeneral Stanley's Daughter | Marjorie Eyre |
 | Frederic | Derek Oldham |
 | Isabel | Elizabeth Nickell Lean |
 | Kate | Maisie Baxter |
+| KateGeneral Stanley's Daughter | Maisie Baxter |
 | Mabel | Kathleen Frances |
+| MabelGeneral Stanley's Daughter | Kathleen Frances |
+| Major General Stanley | Martyn Green |
 | Major-General Stanley | Martyn Green |
 | Ruth | Dorothy Gill |
 | Samuel | Richard Walker |
@@ -224,27 +276,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | James McRobbie Gordon |
 | director | James McRobbie Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | George Sheringham |
+| Scenic Designer | George Sheringham |
 | scenic designer | George Sheringham |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | D'Oyly Carte Opera Company |
 
 ## Stage Crew
 
@@ -258,6 +320,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 

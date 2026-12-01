@@ -13,8 +13,8 @@ dates:
   opening: "2015-11-15"
   closing: "2016-02-14"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 102
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -65,7 +65,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Paul Sheldon; Buster"
+      performer: "Erik Lochtefeld"
+      person_id: "31347"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Wilkes"
+      performer: "Jenny Bacon"
+      person_id: "54640"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -81,6 +93,22 @@ people:
       role: "director"
       name: "Will Frears"
       person_id: "109954"
+    - department: "direction"
+      role: "Director"
+      name: "Will Frears"
+      person_id: "109954"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jess Chayes"
+      person_id: "55073"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Christian Kelly Sordelet"
+      person_id: "17828"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -105,6 +133,50 @@ people:
       role: "special effects designer"
       name: "Gregory Meeh"
       person_id: "41991"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Design"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Hair, Wigs and Make-Up"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Hair, Wigs and Make-Up"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
   producers:
     - role: "associate producer"
       name: "Andrew Welch"
@@ -112,6 +184,24 @@ people:
     - role: "producer"
       name: "Raymond Wu"
       person_id: "91824"
+    - role: "Producer"
+      name: "Warner Brothers Theatre Ventures"
+      person_id: "pbp-warnerbrotherstheatreventures"
+    - role: "Producer"
+      name: "Liz Glotzer"
+      person_id: "pbp-lizglotzer"
+    - role: "Producer"
+      name: "Mark Kaufman"
+      person_id: "74684"
+    - role: "Producer"
+      name: "Martin Shafer"
+      person_id: "pbp-martinshafer"
+    - role: "Producer"
+      name: "Raymond Wu"
+      person_id: "91824"
+    - role: "Associate Producer"
+      name: "Andrew Welch"
+      person_id: "4821"
   crew:
     - role: "stage manager"
       name: "Chris De+Camillis"
@@ -119,6 +209,12 @@ people:
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
+      name: "Chris De+Camillis"
+      person_id: "17695"
   orchestra: []
   replacements: []
 box_office:
@@ -249,10 +345,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -292,8 +386,9 @@ Stephen King's 1987 novel Misery has been adapted as a play several times, notab
 | --- | --- |
 | Opened | 2015-11-15 |
 | Previewed from | 2015-10-22 |
+| Previews | 27 |
 | Closed | 2016-02-14 |
-| Performances | unknown |
+| Performances | 102 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
@@ -317,7 +412,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie Wilkes | Jenny Bacon | Understudy/Swing |
+| Paul Sheldon; Buster | Erik Lochtefeld | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -327,6 +429,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jess Chayes |
+| Director | Will Frears |
+| Fight Director | Christian Kelly Sordelet, Rick Sordelet |
 | associate director | Jess Chayes |
 | director | Will Frears |
 | fight director | Rick Sordelet |
@@ -335,6 +440,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Amanda Stephens |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Designer | Charles Coes |
+| Costume Design | Ann Roth |
+| Hair, Wigs and Make-Up | Campbell Young Associates, Luc Verschueren |
+| Lighting Design | David Weiner |
+| Scenic Design | David Korins |
+| Sound Design | Darron L West |
 | costume designer | Ann Roth |
 | hair and makeup designer | Campbell Young Associates |
 | lighting designer | David Weiner |
@@ -346,6 +461,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Nina Greene |
+| Associate Producer | Andrew Welch |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Thom Clay |
+| General Manager | Foresight Theatrical, Mark Shacket |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
+| Producer | Liz Glotzer, Mark Kaufman, Martin Shafer, Raymond Wu, Warner Brothers Theatre Ventures |
 | associate producer | Andrew Welch |
 | casting | Telsey + Company |
 | producer | Raymond Wu |
@@ -354,6 +478,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jane Grey-Jones |
+| Stage Manager | Chris De+Camillis |
 | production stage manager | Jane Grey |
 | stage manager | Chris De+Camillis |
 
@@ -365,6 +491,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Stephen King |
+| Creative Consultant | Sarah Stern |
+| Dialogue Consultant | Bethany Caputo |
+| Original Music | Michael Friedman |
+| Playwright | William Goldman |
+| Produced in association with | Castle Rock Entertainment |
+| Production Management | David Benken, Rose Palombo |
+| Production Photographer | Joan Marcus |
+| Special Effects | Gregory Meeh |
+| Special Prosthetic Effects | Alan Scott |
+| Technical Supervisor | David Benken |
+| Voice Coach | Kate Wilson |
 | creative consultant | Sarah Stern |
 | original music | Michael Friedman |
 | production management | Devid Benken |
@@ -408,13 +546,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

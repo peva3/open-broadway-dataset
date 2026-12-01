@@ -338,6 +338,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lily; Strawberry Woman"
+      performer: "Catherine Ayers"
+      person_id: "15308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serena"
+      performer: "Alma L Hubbard"
+      person_id: "3943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mingo; Chorus"
+      performer: "Jerry Laws"
+      person_id: "54963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim; Chorus"
+      performer: "William C Smith"
+      person_id: "110339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crab Man; Chorus"
+      performer: "Edward Lee Tyler"
+      person_id: "28077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie; Chorus"
+      performer: "Musa Williams"
+      person_id: "83086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "William Oneal"
+      person_id: "111270"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -354,16 +403,36 @@ people:
       role: "lyricist (additional)"
       name: "Ira Gershwin"
       person_id: "48353"
+    - department: "music"
+      role: "Musical Director"
+      name: "Eva Jessye"
+      person_id: "32612"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Ross"
       person_id: "94755"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Ross"
+      person_id: "94755"
+    - department: "direction"
+      role: "Associated Choreographer"
+      name: "John J Wildberg"
+      person_id: "57825"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Andrews"
       person_id: "46516"
     - department: "design"
       role: "costume designer"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Costume Design"
       name: "Paul Du+Pont"
       person_id: "87569"
   producers:
@@ -373,6 +442,9 @@ people:
     - role: "producer (in association with)"
       name: "John J Wildberg"
       person_id: "57825"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   crew: []
   orchestra: []
   replacements: []
@@ -448,6 +520,7 @@ In the years following Gershwin's death, Porgy and Bess was adapted for smaller-
 | --- | --- |
 | Opened | 1943-09-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-10-02 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -464,11 +537,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Annie | Musa Williams |
+| Annie; Chorus | Musa Williams |
 | Bess | Etta Moten |
 | Chorus | Thomas Tucker |
 | Chorus | Velda Shelton |
 | Chorus | Virginia Girvin |
 | Chorus | William O'Neal |
+| Chorus | William Oneal |
 | Chorus | Zelda Shelton |
 | Chorus | Charles Coleman |
 | Chorus | Coral McMahan |
@@ -492,18 +567,23 @@ No pre-Broadway engagement recorded.
 | Clara | Harriet Jackson |
 | Coroner | Don Darcy |
 | Crab Man | Edward Lee Tyler |
+| Crab Man; Chorus | Edward Lee Tyler |
 | Crown | Warren Coleman |
 | Detective | Richard Bowler |
 | Frazier | Charles Welch |
 | Jake | Edward Matthews |
 | Jim | William C Smith |
+| Jim; Chorus | William C Smith |
+| Lily; Strawberry Woman | Catherine Ayers |
 | Maria | Georgette Harvey |
+| Mingo; Chorus | Jerry Laws |
 | Nelson | Charles Colman |
 | Peter | George Randol |
 | Policeman | Kenneth Konopka |
 | Porgy | Todd Duncan |
 | Robbins | Henry Davis |
 | Serena | Alma Hubbard |
+| Serena | Alma L Hubbard |
 | Sportin' Life | Avon Long |
 | Strawberry Woman | Catherine Ayers |
 | Undertaker | Coyal McMahon |
@@ -514,10 +594,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Eva Jessye |
 | composer | George Gershwin |
 | lyricist (additional) | Ira Gershwin |
 | musical director | Eva Jessye |
@@ -526,12 +611,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Choreographer | John J Wildberg |
+| Staging | Robert Ross |
 | director (staging) | Robert Ross |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | Herbert Andrews |
 | costume designer | Paul Du+Pont |
 | scenic designer | Herbert Andrews |
 
@@ -539,6 +628,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Cheryl Crawford |
 | producer | Cheryl Crawford |
 | producer (in association with) | John J Wildberg |
 
@@ -554,6 +644,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | George Gershwin |
 | librettist | DuBose Heyward |
 
 ## Box Office

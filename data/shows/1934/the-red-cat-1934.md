@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-09-19"
-  closing: null
+  closing: "1934-09-30"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1934-09-19"
-      end: null
+      end: "1934-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Baron Fernand Cassini; Eugene Charlier"
+      performer: "Francis Lister"
+      person_id: "35045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "François"
+      performer: "Gerald Oliver Smith"
+      person_id: "39924"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,8 +164,16 @@ people:
       role: "director (staging)"
       name: "Bertram Harrison"
       person_id: "10083"
+    - department: "direction"
+      role: "Staging"
+      name: "Bertram Harrison"
+      person_id: "10083"
     - department: "design"
       role: "scenic designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
   producers:
@@ -159,6 +181,9 @@ people:
       name: "20th Century Fox"
       person_id: "82"
     - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+    - role: "Producer"
       name: "A H Woods"
       person_id: "211"
   crew: []
@@ -197,7 +222,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -227,12 +251,13 @@ sources:
 | --- | --- |
 | Opened | 1934-09-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-09-30 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -242,7 +267,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Baron Fernand Cassini; Eugene Charlier | Francis Lister |
 | Eugene Charlier | Francis Lister |
+| François | Gerald Oliver Smith |
 | Gabrielle | Marianne Davis |
 | Genevieve | Ruth Weston |
 | Henri Beneffe | Herbert Yost |
@@ -265,6 +292,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -273,18 +304,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bertram Harrison |
 | director (staging) | Bertram Harrison |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | A H Woods |
 | producer | A H Woods |
 | producer (in association with) | 20th Century Fox |
 
@@ -300,6 +334,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Jessie Hein Ernst |
+| Produced in Association with | 20th Century Fox |
+| Writer | Hans Adler, Rudolf Lothar |
 | playwright | Rudolf Lothar |
 
 ## Box Office
@@ -320,7 +357,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

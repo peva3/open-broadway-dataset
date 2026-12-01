@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Playhouse"
       city: "New York"
       start: "1952-01-16"
       end: "1952-02-23"
@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ephraim Cabot"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -175,6 +182,14 @@ people:
       role: "technical director"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Paul Morrison"
+      person_id: "87854"
     - department: "design"
       role: "costume designer"
       name: "Ben Edwards"
@@ -183,10 +198,25 @@ people:
       role: "lighting designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
     - role: "assistant stage manager"
       name: "Howard H Fischer"
@@ -194,6 +224,12 @@ people:
     - role: "stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Assistant Stage Manager"
+      name: "Howard H Fischer"
+      person_id: "47422"
   orchestra: []
   replacements: []
 box_office:
@@ -252,7 +288,7 @@ sources:
 
 # Desire Under the Elms
 
-*Revival play · opened 16 January 1952 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 16 January 1952 at the ANTA Playhouse, New York*
 
 ## Summary
 
@@ -264,11 +300,12 @@ Desire Under the Elms is a 1924 play written by Eugene O'Neill. Like Mourning Be
 | --- | --- |
 | Opened | 1952-01-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-02-23 |
 | Performances | 46 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Playhouse, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -282,6 +319,7 @@ No pre-Broadway engagement recorded.
 | Abbie Putnam | Carol Stone |
 | Another Man | John McLiam |
 | Eben Cabot | Douglas Watson |
+| Ephraim Cabot | Karl Malden |
 | Ephraim Cabot | Karl Malden |
 | Fiddler | Mark Gordon |
 | Man | Charles Aidman |
@@ -305,6 +343,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -313,6 +355,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
+| Technical Director | Paul Morrison |
 | director | Harold Clurman |
 | technical director | Paul Morrison |
 
@@ -320,6 +364,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ben Edwards |
+| Lighting Design | Mordecai Gorelik |
+| Scenic Design | Mordecai Gorelik |
 | costume designer | Ben Edwards |
 | lighting designer | Mordecai Gorelik |
 
@@ -327,6 +374,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Herbert Barrett |
+| Company Manager | Harold Kusell |
+| General Manager | Walter Fried |
+| Press Representative | Barry Hyams |
+| Producer | The American National Theatre and Academy |
 | associate press representative | Herbert Barrett |
 | company manager | Harold Kusell |
 | general manager | Walter Fried |
@@ -337,6 +389,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Howard H Fischer |
+| Stage Manager | James S Gelb |
 | assistant stage manager | Howard H Fischer |
 | stage manager | James Gelb |
 
@@ -348,6 +402,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 | production assistant | Elwyn Dearborn |
 

@@ -44,6 +44,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "George Bernard Shaw"
+      performer: "Brian Aherne"
+      person_id: "12794"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -52,8 +59,16 @@ people:
       role: "composer (incidental music)"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Sol Kaplan"
+      person_id: "100470"
     - department: "direction"
       role: "director"
+      name: "Jerome Kilty"
+      person_id: "54815"
+    - department: "direction"
+      role: "Director"
       name: "Jerome Kilty"
       person_id: "54815"
     - department: "design"
@@ -68,6 +83,18 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Guthrie McClintic"
@@ -75,8 +102,14 @@ people:
     - role: "producer (in association with)"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew:
     - role: "stage manager"
+      name: "Edmund Baylies"
+      person_id: "27278"
+    - role: "Stage Manager"
       name: "Edmund Baylies"
       person_id: "27278"
   orchestra: []
@@ -150,6 +183,7 @@ Dear Liar, full title Dear Liar: A Comedy of Letters is a play by American actor
 | --- | --- |
 | Opened | 1960-03-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-04-30 |
 | Performances | 52 |
 | Intermissions | 0 |
@@ -166,6 +200,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bernard Shaw | Brian Aherne |
+| George Bernard Shaw | Brian Aherne |
 | Mrs. Patrick Campbell | Katharine Cornell |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -174,22 +209,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Sol Kaplan |
 | composer (incidental music) | Sol Kaplan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jerome Kilty |
 | director | Jerome Kilty |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Cecil Beaton |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Donald Oenslager |
 | costume designer | Cecil Beaton |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Donald Oenslager |
@@ -198,6 +242,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press | Martin Feinstein |
+| Producer | Guthrie McClintic |
 | press representative | Martin Feinstein |
 | producer | Guthrie McClintic |
 | producer (in association with) | S Hurok |
@@ -206,6 +252,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Edmund Baylies |
 | stage manager | Edmund Baylies |
 
 ## Orchestra
@@ -216,6 +263,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted From the Letters of | George Bernard Shaw, Mrs. Patrick Campbell |
+| Writer | Jerome Kilty |
 | playwright | Jerome Kilty |
 
 ## Box Office

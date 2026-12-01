@@ -51,7 +51,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Alvin"
+      performer: "Morgan Wilson"
+      person_id: "81818"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -59,8 +65,16 @@ people:
       role: "composer (incidental music)"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Amram"
+      person_id: "21492"
     - department: "direction"
       role: "director (staging)"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Staging"
       name: "Alan Schneider"
       person_id: "1926"
     - department: "design"
@@ -75,6 +89,18 @@ people:
       role: "scenic designer"
       name: "Peter Dohanos"
       person_id: "89112"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Dohanos"
+      person_id: "89112"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anne Graham"
+      person_id: "5828"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Bob Sokoler"
@@ -82,8 +108,23 @@ people:
     - role: "associate producer"
       name: "Richard Randall"
       person_id: "93070"
+    - role: "Producer"
+      name: "Jay Garon"
+      person_id: "pbp-jaygaron"
+    - role: "Producer"
+      name: "Bob Sokoler"
+      person_id: "12153"
   crew:
     - role: "stage manager"
+      name: "Nelson Case Jr."
+      person_id: "84387"
+    - role: "Stage Manager"
+      name: "William Callan"
+      person_id: "110349"
+    - role: "Stage Manager"
+      name: "Christine Edwards"
+      person_id: "pbp-christineedwards"
+    - role: "Stage Manager"
       name: "Nelson Case Jr."
       person_id: "84387"
   orchestra: []
@@ -117,12 +158,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -149,6 +188,7 @@ sources:
 | --- | --- |
 | Opened | 1959-04-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-04-25 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -172,24 +212,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alvin | Morgan Wilson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Alan Schneider |
 | director (staging) | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anne Graham |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Peter Dohanos |
 | costume designer | Anne Graham |
 | lighting designer | Paul Morrison |
 | scenic designer | Peter Dohanos |
@@ -198,6 +249,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | George Ross |
+| General Manager | Norman Maibaum |
+| Press Representative | Madelin Blitzstein |
+| Producer | Bob Sokoler, Jay Garon |
 | associate producer | Richard Randall |
 | company manager | George Ross |
 | general manager | Norman Maibaum |
@@ -208,6 +263,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Christine Edwards, Nelson Case Jr., William Callan |
 | stage manager | Nelson Case Jr. |
 
 ## Orchestra
@@ -218,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Shimon Wincelberg |
 | playwright | Shimon Wincelberg |
 
 ## Box Office
@@ -239,7 +296,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -247,7 +303,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

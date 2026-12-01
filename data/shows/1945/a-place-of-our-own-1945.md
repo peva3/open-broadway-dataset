@@ -125,6 +125,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Elliott Nugent"
+      person_id: "30081"
     - department: "design"
       role: "costume designer"
       name: "Lucinda Ballard"
@@ -133,11 +137,22 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer (in association with)"
       name: "Elliott Nugent"
       person_id: "30081"
     - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+    - role: "Producer"
       name: "John Golden"
       person_id: "57569"
   crew: []
@@ -205,6 +220,7 @@ sources:
 | --- | --- |
 | Opened | 1945-04-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-04-07 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -240,18 +256,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Elliott Nugent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Scenic Design | Raymond Sovey |
 | costume designer | Lucinda Ballard |
 | scenic designer | Raymond Sovey |
 
@@ -259,6 +283,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Golden |
 | producer | John Golden |
 | producer (in association with) | Elliott Nugent |
 
@@ -274,6 +299,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association With | Robert Montgomery |
+| Produced in Association with | Elliott Nugent |
+| Writer | Elliott Nugent |
 | playwright | Elliott Nugent |
 
 ## Box Office

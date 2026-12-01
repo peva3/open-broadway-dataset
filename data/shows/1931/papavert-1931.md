@@ -184,6 +184,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "2nd Bookbinder"
+      performer: "David Hughes"
+      person_id: "21867"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,8 +199,15 @@ people:
       role: "director (staging)"
       name: "Charles K Gordon"
       person_id: "16546"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles K Gordon"
+      person_id: "16546"
   producers:
     - role: "producer"
+      name: "Joe Zelli"
+      person_id: "56559"
+    - role: "Producer"
       name: "Joe Zelli"
       person_id: "56559"
   crew: []
@@ -262,6 +276,7 @@ sources:
 | --- | --- |
 | Opened | 1931-12-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -279,6 +294,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Bookbinder | Bert Wittly |
 | 1st Comrade | Eileen Myers |
+| 2nd Bookbinder | David Hughes |
 | 2nd Bookbinder | David Hughes |
 | 2nd Comrade | Dorothy Miller |
 | A Convict | Milton Roberts |
@@ -306,6 +322,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -314,6 +334,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles K Gordon |
 | director (staging) | Charles K Gordon |
 
 ## Design
@@ -324,6 +345,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Joe Zelli |
 | producer | Joe Zelli |
 
 ## Stage Crew
@@ -338,6 +360,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | George Froeschel |
+| Writer | Charles K Gordon |
 | playwright | Charles K Gordon |
 
 ## Box Office

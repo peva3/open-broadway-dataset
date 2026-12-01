@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-01-25"
-  closing: null
+  closing: "1934-01-31"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1934-01-25"
-      end: null
+      end: "1934-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -296,6 +296,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Henry"
+      performer: "Joseph Allen"
+      person_id: "pbp-josephallen"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -304,12 +311,23 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
       name: "Eugene C Fitsch"
       person_id: "32325"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene C Fitsch"
+      person_id: "32325"
   producers:
     - role: "producer"
+      name: "Raymond Moore"
+      person_id: "91767"
+    - role: "Producer"
       name: "Raymond Moore"
       person_id: "91767"
   crew: []
@@ -348,7 +366,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -378,12 +395,13 @@ sources:
 | --- | --- |
 | Opened | 1934-01-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-01-31 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -422,6 +440,7 @@ No pre-Broadway engagement recorded.
 | Genevieve Trubee | Flora Campbell |
 | Hastings McElway | Ronald Drew |
 | Henry | "i" Joseph Allen |
+| Henry | Joseph Allen |
 | Jerome Mortimer | Otto Hulett |
 | May Moss | Constance McKay |
 | McElway's Secretary | Edward Fuller |
@@ -438,6 +457,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -446,18 +469,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Eugene C Fitsch |
 | scenic designer | Eugene C Fitsch |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Raymond Moore |
 | producer | Raymond Moore |
 
 ## Stage Crew
@@ -472,6 +498,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hardwick Nevin |
 | playwright | Hardwick Nevin |
 
 ## Box Office
@@ -492,7 +519,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

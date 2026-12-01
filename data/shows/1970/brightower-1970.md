@@ -13,7 +13,7 @@ dates:
   opening: "1970-01-28"
   closing: "1970-01-28"
 counts:
-  previews: null
+  previews: 7
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -100,10 +100,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Clay Benson"
+      performer: "Arlen Snyder"
+      person_id: "6560"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lori Granger; Sara Brightower"
+      performer: "Michaele Myers"
+      person_id: "79321"
+      covers: null
+      start: null
+      end: null
+    - character: "Daniel Brightower; Jess"
+      performer: "George L Smith"
+      person_id: "38992"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Canfield; Clay Benson"
+      performer: "Andy M Rasbury"
+      person_id: "4885"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Mel Weiser"
+      person_id: "78029"
     - department: "design"
       role: "lighting designer"
       name: "John Gleason"
@@ -116,10 +145,32 @@ people:
       role: "scenic designer"
       name: "Tom Munn"
       person_id: "105527"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Munn"
+      person_id: "105527"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Miss Brooks' Hairstyle"
+      name: "Kenneth"
+      person_id: "pbp-kenneth"
   producers:
     - role: "producer"
       name: "Mel Weiser"
       person_id: "78029"
+    - role: "Producer"
+      name: "Mel Weiser"
+      person_id: "78029"
+    - role: "Producer"
+      name: "Michael Byron"
+      person_id: "pbp-michaelbyron"
   crew:
     - role: "stage manager"
       name: "Andy M Rasbury"
@@ -127,6 +178,12 @@ people:
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "Production Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Stage Manager"
+      name: "Andy M Rasbury"
+      person_id: "4885"
   orchestra: []
   replacements: []
 box_office:
@@ -173,12 +230,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -207,6 +262,7 @@ sources:
 | --- | --- |
 | Opened | 1970-01-28 |
 | Previewed from | — |
+| Previews | 7 |
 | Closed | 1970-01-28 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -225,6 +281,7 @@ No pre-Broadway engagement recorded.
 | Bill Canfield | Richard Buck |
 | Clay Benson | Andy M Rasbury |
 | Clay Benson | Arlen Dean Snyder |
+| Clay Benson | Arlen Snyder |
 | Daniel Brightower | Robert Lansing |
 | Jess | Will Hussung |
 | Jess | George L Smith |
@@ -237,7 +294,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bill Canfield; Clay Benson | Andy M Rasbury | Understudy/Swing |
+| Daniel Brightower; Jess | George L Smith | Understudy/Swing |
+| Lori Granger; Sara Brightower | Michaele Myers | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -245,12 +310,18 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Mel Weiser |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | John Gleason |
+| Miss Brooks' Hairstyle | Kenneth |
+| Scenic Design | Tom Munn |
 | costume designer | Noel Taylor |
 | lighting designer | John Gleason |
 | scenic designer | Tom Munn |
@@ -259,6 +330,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | Richard Seader |
+| General Press Representative | Bill Doll &amp; Company, Inc. |
+| Press Representative | Midori Lederer |
+| Producer | Mel Weiser, Michael Byron |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Richard Seader |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -269,6 +345,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Harry Young |
+| Stage Manager | Andy M Rasbury |
 | production stage manager | Harry Young |
 | stage manager | Andy M Rasbury |
 
@@ -280,6 +358,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dore Schary |
 | playwright | Dore Schary |
 
 ## Box Office
@@ -307,14 +386,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

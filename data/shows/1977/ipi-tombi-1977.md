@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-12-28"
   opening: "1977-01-12"
   closing: "1977-02-13"
 counts:
-  previews: null
+  previews: 17
   performances: 39
   intermissions: 1
 runtime_minutes: null
@@ -205,12 +205,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Count Wellington Judge"
+      person_id: "pbp-countwellingtonjudge"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Drummer"
+      performer: "Junior Tshabalala"
+      person_id: "pbp-juniortshabalala"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "lyricist"
+      name: "Gail Lakier"
+      person_id: "37526"
+    - department: "music"
+      role: "Lyricist"
       name: "Gail Lakier"
       person_id: "37526"
     - department: "direction"
@@ -225,6 +243,18 @@ people:
       role: "choreographer"
       name: "Sheila Wartski"
       person_id: "99660"
+    - department: "direction"
+      role: "Director"
+      name: "Bertha Egnos"
+      person_id: "9984"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sheila Wartski"
+      person_id: "99660"
+    - department: "direction"
+      role: "Additional Choreography"
+      name: "Neil McKay"
+      person_id: "84149"
     - department: "design"
       role: "scenic designer"
       name: "Elizabeth Mac Leish"
@@ -237,6 +267,22 @@ people:
       role: "sound designer"
       name: "Sander Hacker"
       person_id: "98445"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Elizabeth Mac Leish"
+      person_id: "29665"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Timothy Heale"
+      person_id: "pbp-timothyheale"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Wain"
+      person_id: "58771"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sander Hacker"
+      person_id: "98445"
   producers:
     - role: "producer"
       name: "\"Pashanel\" A. Deshe"
@@ -244,6 +290,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "Academy Theatre"
       person_id: "633"
+    - role: "Producer"
+      name: "A. Deshe"
+      person_id: "pbp-adeshe"
+    - role: "Producer"
+      name: "Chaim Topol"
+      person_id: "pbp-chaimtopol"
   crew:
     - role: "assistant stage manager"
       name: "Andre Love"
@@ -251,6 +303,15 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Assistant Stage Manager"
+      name: "Barbara Dilker"
+      person_id: "8199"
+    - role: "Assistant Stage Manager"
+      name: "Andre Love"
+      person_id: "4540"
   orchestra: []
   replacements: []
 box_office:
@@ -286,7 +347,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -313,7 +373,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1977-01-12 |
-| Previewed from | — |
+| Previewed from | 1976-12-28 |
+| Previews | 17 |
 | Closed | 1977-02-13 |
 | Performances | 39 |
 | Intermissions | 1 |
@@ -330,6 +391,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Chief Drummer | Tshabalala |
+| Chief Drummer | Junior Tshabalala |
 | Drummer | Simon Nkosi |
 | Drummer | Ali Lerefolo |
 | Performer | Thembi Mtshali |
@@ -354,6 +416,7 @@ No pre-Broadway engagement recorded.
 | Performer | Philip Gama |
 | Performer | Sam Hlatshwayo |
 | Performer | Shadrack Moyo |
+| Performer | Count Wellington Judge |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -361,16 +424,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Gail Lakier |
 | lyricist | Gail Lakier |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Additional Choreography | Neil McKay |
+| Choreographer | Sheila Wartski |
+| Director | Bertha Egnos |
 | choreographer | Sheila Wartski |
 | choreographer (additional choreography) | Neil McKay |
 | director | Bertha Egnos |
@@ -379,6 +450,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | John Wain, Timothy Heale |
+| Scenic Design | Elizabeth Mac Leish |
+| Sound Design | Sander Hacker |
 | lighting designer | John Wain |
 | scenic designer | Elizabeth Mac Leish |
 | sound designer | Sander Hacker |
@@ -387,6 +461,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| General Manager | Ralph Roseman |
+| General Press Representative | Max Eisen |
+| Press | Barbara Glenn |
+| Producer | A. Deshe, Chaim Topol |
 | advertising | Mike Mones |
 | general manager | Ralph Roseman |
 | general press representative | Max Eisen |
@@ -398,6 +477,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andre Love, Barbara Dilker |
+| Production Stage Manager | Patrick Horrigan |
 | assistant stage manager | Andre Love |
 | production stage manager | Patrick Horrigan |
 
@@ -409,6 +490,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Lighting Supervision | Jeremy Johnson |
+| American Scenic Supervision | Robert D Mitchell |
+| Book | Bertha Egnos |
+| Conception | Bertha Egnos |
+| Costume Supervisor | David Toser |
+| Music | Bertha Egnos |
+| Originally Produced in March 1974 | Brooke Theatre |
+| Produced by Arrangement with | Academy Theatre, Brooke Theatre, Ray Cooney Productions, LTD |
 | bookwriter | Bertha Egnos |
 | costume supervisor | David Toser |
 | theatre operator | Theodore S Bartwink |
@@ -431,7 +520,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

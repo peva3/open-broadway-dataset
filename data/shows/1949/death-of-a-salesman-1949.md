@@ -121,12 +121,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thomas Mitchell"
+      person_id: "104661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peggy Allenby"
+      person_id: "88469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Gregory"
+      person_id: "51581"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Alex North"
+      person_id: "2530"
+    - department: "music"
+      role: "Incidental Music"
       name: "Alex North"
       person_id: "2530"
     - department: "direction"
@@ -137,6 +169,10 @@ people:
       role: "assistant to the director"
       name: "Robert Simon"
       person_id: "94818"
+    - department: "direction"
+      role: "Staging"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -145,8 +181,26 @@ people:
       role: "costume designer"
       name: "Julia Sze"
       person_id: "61037"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Julia Sze"
+      person_id: "61037"
   producers:
     - role: "producer"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Walter Fried"
       person_id: "109066"
   crew:
@@ -159,6 +213,18 @@ people:
     - role: "stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "Production Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Stage Manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+    - role: "Assistant Stage Manager"
+      name: "James Gregory"
+      person_id: "51581"
+    - role: "Assistant Stage Manager"
+      name: "Gene Lyons"
+      person_id: "37984"
   orchestra:
     - instrument: "cello"
       performer: "Abe Kessler"
@@ -176,7 +242,27 @@ people:
       performer: "William Brooks"
       person_id: "110304"
       chair: null
-  replacements: []
+    - instrument: "Cello"
+      performer: "Abe Kessler"
+      person_id: "564"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Louis Klein"
+      person_id: "69154"
+      chair: null
+    - instrument: "Flute"
+      performer: "Victor Harris"
+      person_id: "107169"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "William Brooks"
+      person_id: "110304"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ann Driscoll"
+      person_id: "5250"
+      character: "Letta"
 box_office:
   source: null
   first_week: null
@@ -344,6 +430,7 @@ Death of a Salesman is a 1949 stage play written by the American playwright Arth
 | --- | --- |
 | Opened | 1949-02-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-11-18 |
 | Performances | 742 |
 | Intermissions | 0 |
@@ -371,6 +458,10 @@ No pre-Broadway engagement recorded.
 | Stanley | Tom Pedi |
 | The Woman | Winifred Cushing |
 | Uncle Ben | Thomas Chalmers |
+| Unnamed role | Thomas Mitchell |
+| Unnamed role | Albert Dekker |
+| Unnamed role | James Gregory |
+| Unnamed role | Peggy Allenby |
 | Willy Loman | Lee J Cobb |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -379,16 +470,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Letta | Ann Driscoll | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Alex North |
 | composer (incidental music) | Alex North |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Elia Kazan |
 | assistant to the director | Robert Simon |
 | director (staging) | Elia Kazan |
 
@@ -396,6 +495,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Julia Sze |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Julia Sze |
 | lighting designer | Jo Mielziner |
 
@@ -403,6 +505,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Anne Sloper |
+| General Manager | Max Allentuck |
+| Press Representative | James D Proctor |
+| Producer | Kermit Bloomgarden, Walter Fried |
 | assistant press representative | Anne Sloper |
 | general manager | Max Allentuck |
 | press representative | James D Proctor |
@@ -412,6 +518,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gene Lyons, James Gregory |
+| Production Stage Manager | Del Hughes |
+| Stage Manager | Leonard Patrick |
 | assistant stage manager | James Gregory |
 | production stage manager | Del Hughes |
 | stage manager | Leonard Patrick |
@@ -420,6 +529,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Abe Kessler |
+| Clarinet | Louis Klein |
+| Flute | Victor Harris |
+| Trumpet | William Brooks |
 | cello | Abe Kessler |
 | clarinet | Louis Klein |
 | flute | Victor Harris |
@@ -429,6 +542,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Mielziner | John Harvey |
+| Musical Contractor | Joseph Haber |
+| Writer | Arthur Miller |
 | assistant to mr. mielziner | John Harvey |
 | music contractor | Joseph Haber |
 | playwright | Arthur Miller |

@@ -7,26 +7,26 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-01"
-  closing: null
+  closing: "1929-01-05"
 counts:
   previews: null
   performances: 112
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1928-10-01"
+      end: "1929-01-05"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1928-10-01"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -219,6 +219,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Grover Sheldon"
+      performer: "Albert Froome"
+      person_id: "2082"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -235,8 +242,20 @@ people:
       role: "music arranger"
       name: "Mike Lake"
       person_id: "79608"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles J Gebest"
+      person_id: "16518"
     - department: "direction"
       role: "director"
+      name: "Edward Royce"
+      person_id: "28261"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Forrest"
+      person_id: "98082"
+    - department: "direction"
+      role: "Director"
       name: "Edward Royce"
       person_id: "28261"
     - department: "design"
@@ -247,8 +266,23 @@ people:
       role: "scenic designer"
       name: "Joseph Wickes"
       person_id: "60102"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Wickes"
+      person_id: "60102"
+    - department: "design"
+      role: "Costume Design"
+      name: "Babette DuGuary"
+      person_id: "pbp-babetteduguary"
+    - department: "design"
+      role: "Costume Design"
+      name: "Don Frist"
+      person_id: "23966"
   producers:
     - role: "producer"
+      name: "George M Cohan"
+      person_id: "39064"
+    - role: "Producer"
       name: "George M Cohan"
       person_id: "39064"
   crew: []
@@ -283,13 +317,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -297,7 +328,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -315,7 +345,7 @@ sources:
 
 # Billie
 
-*Musical · opened 01 October 1928 at the Erlanger Theatre, Philadelphia*
+*Musical · opened 01 October 1928 at the Erlanger's Theatre, New York*
 
 ## Summary
 
@@ -327,20 +357,17 @@ Billie is a musical in two acts with music and lyrics by George M. Cohan. Cohan 
 | --- | --- |
 | Opened | 1928-10-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-05 |
 | Performances | 112 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Erlanger's Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1928-10-01 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -358,6 +385,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Bob Wallace | Robinson Newbold |
 | Charles | Charles Sabin |
 | Grover Sheldon | Albert Froom |
+| Grover Sheldon | Albert Froome |
 | Harry Thompson | David London |
 | Higgins | Richard Barry |
 | Jackson Jones | Joseph Wagstaff |
@@ -380,10 +408,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Charles J Gebest |
 | lyricist | George M Cohan |
 | music arranger | Mike Lake |
 | musical director | Charles J Gebest |
@@ -392,12 +425,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Royce, Sam Forrest |
 | director | Edward Royce |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Babette DuGuary, Don Frist |
+| Scenic Design | Joseph Wickes |
 | costume designer | Don Frist |
 | scenic designer | Joseph Wickes |
 
@@ -405,6 +441,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George M Cohan |
 | producer | George M Cohan |
 
 ## Stage Crew
@@ -417,7 +454,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | George M Cohan |
+| Lyrics | George M Cohan |
+| Music | George M Cohan |
+| Music Arrangements | Mike Lake |
+| Source Material (from the farce "Broadway Jones") | George M Cohan |
 
 ## Box Office
 
@@ -437,9 +480,7 @@ Set in New York and in Connecticut in the late 1920s, the musical is about a New
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -447,9 +488,8 @@ Set in New York and in Connecticut in the late 1920s, the musical is about a New
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

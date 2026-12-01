@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-11-02"
   opening: "1983-11-09"
   closing: "1983-11-09"
 counts:
-  previews: null
+  previews: 7
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Earl; James"
+      performer: "Richard Greene"
+      person_id: "92777"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry; Tommy"
+      performer: "Joseph McCaren"
+      person_id: "59830"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Carroll O'Connor"
+      person_id: "15177"
+    - department: "direction"
+      role: "Director"
       name: "Carroll O'Connor"
       person_id: "15177"
     - department: "design"
@@ -99,6 +115,18 @@ people:
       role: "scenic designer"
       name: "Thomas A Walsh"
       person_id: "104330"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas A Walsh"
+      person_id: "104330"
+    - department: "design"
+      role: "Costume Design"
+      name: "Merrily Murray Walsh"
+      person_id: "78295"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
   producers:
     - role: "producer"
       name: "Noel Pearson"
@@ -106,11 +134,20 @@ people:
     - role: "producer (in association with)"
       name: "Orion Television Inc"
       person_id: "86141"
+    - role: "Producer"
+      name: "Noel Pearson"
+      person_id: "85104"
   crew:
     - role: "production stage manager"
       name: "Bethe Ward"
       person_id: "10365"
     - role: "assistant stage manager"
+      name: "Hugh O'Connor"
+      person_id: "47721"
+    - role: "Production Stage Manager"
+      name: "Bethe Ward"
+      person_id: "10365"
+    - role: "Assistant Stage Manager"
       name: "Hugh O'Connor"
       person_id: "47721"
   orchestra: []
@@ -144,12 +181,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -175,7 +209,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1983-11-09 |
-| Previewed from | — |
+| Previewed from | 1983-11-02 |
+| Previews | 7 |
 | Closed | 1983-11-09 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -203,7 +238,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Earl; James | Richard Greene | Understudy/Swing |
+| Harry; Tommy | Joseph McCaren | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -213,12 +255,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Carroll O'Connor |
 | director | Carroll O'Connor |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Merrily Murray Walsh |
+| Lighting Design | Craig Miller |
+| Scenic Design | Thomas A Walsh |
 | costume designer | Merrily Murray Walsh |
 | lighting designer | Craig Miller |
 | scenic designer | Thomas A Walsh |
@@ -227,6 +273,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Steven H David |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Patricia Krawitz, Robert Larkin |
+| Producer | Noel Pearson |
 | advertising | Ash  LeDonne |
 | casting | Barry Moss |
 | company manager | Steven H David |
@@ -240,6 +293,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Hugh O'Connor |
+| Production Stage Manager | Bethe Ward |
 | assistant stage manager | Hugh O'Connor |
 | production stage manager | Bethe Ward |
 
@@ -251,6 +306,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Presented at | South Coast Repertory |
+| Photographer | Martha Swope |
+| Poster Art | Paul Davis |
+| Produced in Association with | Carnan Productions, Inc., Orion Television Inc |
+| Technical Supervisor | Jeremiah J Harris |
+| Writer | George Sibbald |
 | playwright | George Sibbald |
 | production photographer | Martha Swope |
 | technical supervisor | Jeremiah Harris |
@@ -274,8 +335,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -283,7 +342,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

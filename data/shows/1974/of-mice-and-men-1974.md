@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-12-12"
   opening: "1974-12-18"
   closing: "1975-02-08"
 counts:
-  previews: null
+  previews: 12
   performances: 62
   intermissions: 0
 runtime_minutes: null
@@ -108,14 +108,34 @@ people:
       role: "composer (incidental music)"
       name: "Mark Hardwick"
       person_id: "74651"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Mark Hardwick"
+      person_id: "74651"
     - department: "direction"
       role: "director"
+      name: "Edwin Sherin"
+      person_id: "28576"
+    - department: "direction"
+      role: "Director"
       name: "Edwin Sherin"
       person_id: "28576"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
   producers:
     - role: "producer"
       name: "Elliot Martin"
@@ -123,7 +143,13 @@ people:
     - role: "producer (in association with)"
       name: "Mortimer Levitt"
       person_id: "81915"
-  crew: []
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
   orchestra: []
   replacements: []
 box_office:
@@ -158,10 +184,8 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -194,7 +218,8 @@ Of Mice and Men is a play adapted from John Steinbeck's 1937 novel of the same n
 | Field | Value |
 | --- | --- |
 | Opened | 1974-12-18 |
-| Previewed from | — |
+| Previewed from | 1974-12-12 |
+| Previews | 12 |
 | Closed | 1975-02-08 |
 | Performances | 62 |
 | Intermissions | 0 |
@@ -227,34 +252,49 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Mark Hardwick |
 | composer (incidental music) | Mark Hardwick |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin Sherin |
 | director | Edwin Sherin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William and Jean Eckart |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | James Mennen |
+| General Manager | Leonard A Mulhern |
+| General Press Representative | Seymour Krawitz |
+| Producer | Elliot Martin |
 | producer | Elliot Martin |
 | producer (in association with) | Mortimer Levitt |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Harry Young |
 
 ## Orchestra
 
@@ -264,6 +304,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Mortimer Levitt |
+| Writer | John Steinbeck |
 | playwright | John Steinbeck |
 
 ## Box Office
@@ -284,10 +326,8 @@ George, an affable migrant farm worker, and Lennie, a towering simple-minded ple
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

@@ -77,6 +77,9 @@ people:
     - role: "producer"
       name: "Fortune Gallo"
       person_id: "34460"
+    - role: "Producer"
+      name: "Fortune Gallo"
+      person_id: "34460"
   crew: []
   orchestra: []
   replacements: []
@@ -149,6 +152,7 @@ Cavalleria rusticana (pronounced [kavalleˈriːa rustiˈkaːna]; Italian for 'Ru
 | --- | --- |
 | Opened | 1946-05-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-05-08 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -176,6 +180,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -194,6 +202,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Fortune Gallo |
 | producer | Fortune Gallo |
 
 ## Stage Crew
@@ -208,6 +217,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Giovanni Targioni Tozzetti, Guido Menasci |
+| Music | Pietro Mascagni |
 | librettist | Giovanni Targioni Tozzetti |
 
 ## Box Office

@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-11-04"
   opening: "1993-11-29"
   closing: "1994-01-02"
 counts:
-  previews: null
+  previews: 27
   performances: 40
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1993-11-29"
       end: "1994-01-02"
@@ -373,12 +373,228 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ben Mattling; Ensemble"
+      performer: "Nesbitt Blaisdell"
+      person_id: "84422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Trum Cogdal"
+      performer: "Ralph Buckley"
+      person_id: "91021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cavalry Captain; Ensemble; Feargus"
+      performer: "Kevin Chamberlin"
+      person_id: "63612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Rutledge; Ensemble"
+      performer: "Marissa Chibas"
+      person_id: "74275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bab; Kavanaugh"
+      performer: "Charles Geyer"
+      person_id: "16347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jasp; Jed"
+      performer: "John Michael Gilbert"
+      person_id: "58156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sturveson"
+      performer: "JR Horne"
+      person_id: "49982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Nancy Green"
+      performer: "Joan MacIntosh"
+      person_id: "55965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Phil"
+      performer: "Reese Madigan"
+      person_id: "91959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie Gale; Ensemble"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crimmin; Ensemble"
+      performer: "Peter Maloney"
+      person_id: "89312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrick; Ensemble"
+      performer: "John Newton"
+      person_id: "58236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gobey"
+      performer: "Bo Rucker"
+      person_id: "11912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Gale; Willie Lincoln"
+      performer: "Jeffrey Stern"
+      person_id: "54356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jack Armstrong"
+      performer: "Barton Tinapp"
+      person_id: "8646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Seth Gale"
+      performer: "Tom Wiggin"
+      person_id: "105676"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jimmy Gale; Willie Lincoln"
+      performer: "Cameron Boyd"
+      person_id: "14037"
+      covers: null
+      start: null
+      end: null
+    - character: "Barrick; Jed"
+      performer: "Ralph Buckley"
+      person_id: "91021"
+      covers: null
+      start: null
+      end: null
+    - character: "Joshua Speed; Kavanaugh; Ninian Edwards"
+      performer: "Robert Burke"
+      person_id: "93822"
+      covers: null
+      start: null
+      end: null
+    - character: "Sturveson"
+      performer: "Kevin Chamberlin"
+      person_id: "63612"
+      covers: null
+      start: null
+      end: null
+    - character: "Bab; Crimmin; Feargus; Phil"
+      performer: "Bob Freschi"
+      person_id: "11993"
+      covers: null
+      start: null
+      end: null
+    - character: "Tad Lincoln"
+      performer: "Jason Fuchs"
+      person_id: "53121"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack Armstrong; Seth Gale"
+      performer: "Charles Geyer"
+      person_id: "16347"
+      covers: null
+      start: null
+      end: null
+    - character: "William Herndon"
+      performer: "John Michael Gilbert"
+      person_id: "58156"
+      covers: null
+      start: null
+      end: null
+    - character: "Stephen A. Douglas; Trum Cogdal"
+      performer: "JR Horne"
+      person_id: "49982"
+      covers: null
+      start: null
+      end: null
+    - character: "Gobey"
+      performer: "Robert Jiménez"
+      person_id: "94311"
+      covers: null
+      start: null
+      end: null
+    - character: "Cavalry Captain; Jasp; Robert Lincoln"
+      performer: "Reese Madigan"
+      person_id: "91959"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Todd"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      covers: null
+      start: null
+      end: null
+    - character: "Abe Lincoln"
+      performer: "David Manis"
+      person_id: "22029"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Mattling; Judge Bowling Green; Mentor Graham"
+      performer: "John Newton"
+      person_id: "58236"
+      covers: null
+      start: null
+      end: null
+    - character: "Aggie Gale; Ann Rutledge"
+      performer: "Michelle O'Neill"
+      person_id: "79441"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Edwards; Nancy Green"
+      performer: "Carol Schultz"
+      person_id: "14822"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "music"
+      role: "Incidental Music"
       name: "Robert Waldman"
       person_id: "94954"
     - department: "direction"
@@ -393,6 +609,22 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -425,7 +657,45 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Guy Sherman"
+      person_id: "42374"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair Design"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Edward Jackson"
+      person_id: "28016"
+  producers:
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "assistant stage manager"
       name: "Alexis Shorter"
@@ -439,6 +709,18 @@ people:
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+    - role: "Stage Manager"
+      name: "Jane E Neufeld"
+      person_id: "52548"
+    - role: "Assistant Stage Manager"
+      name: "Alexis Shorter"
+      person_id: "2820"
   orchestra: []
   replacements: []
 box_office:
@@ -559,11 +841,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -591,7 +870,7 @@ sources:
 
 # Abe Lincoln in Illinois
 
-*Revival play · opened 29 November 1993 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 29 November 1993 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -602,12 +881,13 @@ Abe Lincoln in Illinois is a play written by the American playwright Robert E. S
 | Field | Value |
 | --- | --- |
 | Opened | 1993-11-29 |
-| Previewed from | — |
+| Previewed from | 1993-11-04 |
+| Previews | 27 |
 | Closed | 1994-01-02 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -620,10 +900,17 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Abe Lincoln | Sam Waterston |
 | Aggie Gale | Charlotte Maier |
+| Aggie Gale; Ensemble | Charlotte Maier |
 | Ann Rutledge | Marissa Chibas |
+| Ann Rutledge; Ensemble | Marissa Chibas |
+| Bab; Kavanaugh | Charles Geyer |
 | Barrick | John Newton |
+| Barrick; Ensemble | John Newton |
+| Ben Mattling; Ensemble | Nesbitt Blaisdell |
 | Cavalry Captain | Kevin Chamberlin |
+| Cavalry Captain; Ensemble; Feargus | Kevin Chamberlin |
 | Crimmin | Peter Maloney |
+| Crimmin; Ensemble | Peter Maloney |
 | Elizabeth Edwards | Ann McDonough |
 | Ensemble | Spencer Leuenberger |
 | Ensemble | Stacie Chaiken |
@@ -653,7 +940,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Burke |
 | Ensemble | Robert Jiménez |
 | Ensemble | Scott Breitbart |
+| Ensemble; Gobey | Bo Rucker |
+| Ensemble; Jack Armstrong | Barton Tinapp |
+| Ensemble; Jasp; Jed | John Michael Gilbert |
+| Ensemble; Nancy Green | Joan MacIntosh |
+| Ensemble; Phil | Reese Madigan |
+| Ensemble; Seth Gale | Tom Wiggin |
+| Ensemble; Sturveson | JR Horne |
+| Ensemble; Trum Cogdal | Ralph Buckley |
 | Jed | John Michael Gilbert |
+| Jimmy Gale; Willie Lincoln | Jeffrey Stern |
 | Joshua Speed | Robert Joy |
 | Judge Bowling Green | David Huddleston |
 | Kavanaugh | Charles Geyer |
@@ -672,18 +968,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abe Lincoln | David Manis | Understudy/Swing |
+| Aggie Gale; Ann Rutledge | Michelle O'Neill | Understudy/Swing |
+| Bab; Crimmin; Feargus; Phil | Bob Freschi | Understudy/Swing |
+| Barrick; Jed | Ralph Buckley | Understudy/Swing |
+| Ben Mattling; Judge Bowling Green; Mentor Graham | John Newton | Understudy/Swing |
+| Cavalry Captain; Jasp; Robert Lincoln | Reese Madigan | Understudy/Swing |
+| Elizabeth Edwards; Nancy Green | Carol Schultz | Understudy/Swing |
+| Gobey | Robert Jiménez | Understudy/Swing |
+| Jack Armstrong; Seth Gale | Charles Geyer | Understudy/Swing |
+| Jimmy Gale; Willie Lincoln | Cameron Boyd | Understudy/Swing |
+| Joshua Speed; Kavanaugh; Ninian Edwards | Robert Burke | Understudy/Swing |
+| Mary Todd | Charlotte Maier | Understudy/Swing |
+| Stephen A. Douglas; Trum Cogdal | JR Horne | Understudy/Swing |
+| Sturveson | Kevin Chamberlin | Understudy/Swing |
+| Tad Lincoln | Jason Fuchs | Understudy/Swing |
+| William Herndon | John Michael Gilbert | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Robert Waldman |
+| Music Orchestrations | Robert Waldman |
 | composer (incidental music) | Robert Waldman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Gerald Gutierrez |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | director | Gerald Gutierrez |
 | lct director of development | Hattie K Jutagir |
 | lct director of marketing | Thomas Cott |
@@ -692,6 +1015,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair Design | Angela Gari |
+| Lighting Design | Beverly Emmons |
+| Make-Up Design | Edward Jackson |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Aural Fixation, Guy Sherman |
+| Wig Design | Paul Huntley |
 | costume designer | Jane Greenwood |
 | hair designer | Angela Gari |
 | lighting designer | Beverly Emmons |
@@ -705,6 +1035,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Meg Simon |
+| Company Manager | Edward J Nelson |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | casting | Meg Simon |
 | company manager | Edward J Nelson |
@@ -715,6 +1052,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alexis Shorter |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Michael Brunner |
+| Stage Manager | Jane E Neufeld |
 | assistant stage manager | Alexis Shorter |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Michael Brunner |
@@ -728,6 +1069,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dances | Gemze de Lappe |
+| LCT Dramaturg | Anne Cattaneo |
+| Special Effects | Gregory Meeh |
+| Writer | Robert E Sherwood |
 | lct dramaturg | Anne Cattaneo |
 | music | George Fischoff |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -771,14 +1116,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

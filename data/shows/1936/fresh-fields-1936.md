@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-02-10"
-  closing: null
+  closing: "1936-04-01"
 counts:
   previews: null
   performances: 80
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1936-02-10"
-      end: null
+      end: "1936-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Swaine"
+      performer: "Audrey Ridgewell"
+      person_id: "7642"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +108,26 @@ people:
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "direction"
+      role: "Staging"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
     - department: "design"
       role: "scenic designer"
       name: "George S Steele"
       person_id: "39357"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George S Steele"
+      person_id: "39357"
   producers:
     - role: "producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
       name: "Richard Aldrich"
       person_id: "92464"
   crew: []
@@ -145,7 +166,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -175,12 +195,13 @@ sources:
 | --- | --- |
 | Opened | 1936-02-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-04-01 |
 | Performances | 80 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,6 +215,7 @@ No pre-Broadway engagement recorded.
 | Lady Mary Crabbe | Margaret Anglin |
 | Lady Strawholme | Lilian Talbot |
 | Ludlow | Philip Tonge |
+| Miss Swaine | Audrey Ridgewell |
 | Miss Swaine | Audrey Ridgwell |
 | Mrs. Pidgeon | Jessamine Newcombe |
 | Tim Crabbe | Derek Fairman |
@@ -206,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,18 +240,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alfred De Liagre, Jr. |
 | director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | George S Steele |
 | scenic designer | George S Steele |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alfred De Liagre, Jr., Richard Aldrich |
 | producer | Richard Aldrich |
 
 ## Stage Crew
@@ -240,6 +269,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ivor Novello |
 | playwright | Ivor Novello |
 
 ## Box Office
@@ -260,7 +290,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -171,14 +171,28 @@ people:
       role: "director"
       name: "Walter Kerr"
       person_id: "109151"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Kerr"
+      person_id: "109151"
     - department: "design"
       role: "scenic designer"
+      name: "Willis Knighton"
+      person_id: "111801"
+    - department: "design"
+      role: "Scenic Design"
       name: "Willis Knighton"
       person_id: "111801"
   producers:
     - role: "producer"
       name: "Victor Payne Jennings"
       person_id: "107218"
+    - role: "Producer"
+      name: "Victor Payne Jennings"
+      person_id: "107218"
+    - role: "Producer"
+      name: "Frank McCoy"
+      person_id: "35745"
   crew: []
   orchestra: []
   replacements: []
@@ -244,6 +258,7 @@ sources:
 | --- | --- |
 | Opened | 1946-03-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-03-27 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -285,6 +300,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -293,18 +312,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Walter Kerr |
 | director | Walter Kerr |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Willis Knighton |
 | scenic designer | Willis Knighton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank McCoy, Victor Payne Jennings |
 | producer | Victor Payne Jennings |
 
 ## Stage Crew
@@ -319,6 +341,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Franz Werfel |
+| Writer | Jean Kerr, Walter Kerr |
 | playwright | Jean Kerr |
 
 ## Box Office

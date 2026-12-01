@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-09-28"
   opening: "1970-10-12"
   closing: "1971-02-14"
 counts:
-  previews: null
+  previews: 16
   performances: 144
   intermissions: 0
 runtime_minutes: null
@@ -212,7 +212,62 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lady at the Ball; Lal"
+      performer: "Pandora Bronson Lupino"
+      person_id: "86707"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Capt. Rupert Harper"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      covers: null
+      start: null
+      end: null
+    - character: "Major Lionel Roach"
+      performer: "Ronald Drake"
+      person_id: "95746"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt.-Col. Dr. Maurice Pratt"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Marjorie Hasseltine; Mrs. Mem Strang"
+      performer: "Vanya Franck"
+      person_id: "106729"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Lt. Arthur Drake"
+      performer: "Nicholas Hammond"
+      person_id: "84573"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Bandanai"
+      performer: "Pandora Bronson Lupino"
+      person_id: "86707"
+      covers: null
+      start: null
+      end: null
+    - character: "Major Alastair Wimbourne, V. C.; Pradah Singh"
+      performer: "Edwin Owens"
+      person_id: "28559"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Lt. Edward Millington"
+      performer: "Rex Thompson"
+      person_id: "92336"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -224,6 +279,14 @@ people:
       role: "director"
       name: "Val May"
       person_id: "106532"
+    - department: "direction"
+      role: "Director"
+      name: "Val May"
+      person_id: "106532"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Ian Albery"
+      person_id: "47891"
     - department: "design"
       role: "production designer"
       name: "Finlay James"
@@ -235,6 +298,15 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Donald Albery"
+      person_id: "pbp-donaldalbery"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Associate Producer"
+      name: "Nobuko Morris"
+      person_id: "85073"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
@@ -245,8 +317,45 @@ people:
     - role: "assistant stage manager"
       name: "James Leggi"
       person_id: "51800"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Assistant Stage Manager"
+      name: "James Leggi"
+      person_id: "51800"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Noel Craig"
+      person_id: "85088"
+      character: "2nd Lt. Edward Millington"
+    - role: "Replacement Performer"
+      name: "James Leggi"
+      person_id: "51800"
+      character: "2nd Lt. Edward Winters"
+    - role: "Replacement Performer"
+      name: "James Tripp"
+      person_id: "52230"
+      character: "2nd Lt. Frank Hutton; 2nd Lt. Simon Boulton"
+    - role: "Replacement Performer"
+      name: "Thomas Cover"
+      person_id: "104410"
+      character: "2nd Lt. John Truly"
+    - role: "Replacement Performer"
+      name: "Jean Hogan"
+      person_id: "53595"
+      character: "Lal"
+    - role: "Replacement Performer"
+      name: "Robert Murch"
+      person_id: "94577"
+      character: "Lt. Richard Fothergill"
+    - role: "Replacement Performer"
+      name: "Carl Jessop"
+      person_id: "14309"
+      character: "Waiter; Lt. Frank Hart"
 box_office:
   source: null
   first_week: null
@@ -291,11 +400,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -331,7 +437,8 @@ Conduct Unbecoming is a play by Barry England. The plot concerns a scandal in a 
 | Field | Value |
 | --- | --- |
 | Opened | 1970-10-12 |
-| Previewed from | — |
+| Previewed from | 1970-09-28 |
+| Previews | 16 |
 | Closed | 1971-02-14 |
 | Performances | 144 |
 | Intermissions | 0 |
@@ -358,6 +465,7 @@ No pre-Broadway engagement recorded.
 | Colonel Strang | Michael Barrington |
 | Lady at the Ball | Vanya Franck |
 | Lady at the Ball | Jean Hogan |
+| Lady at the Ball; Lal | Pandora Bronson Lupino |
 | Lal | Pandora Bronson Lupino |
 | Lt. Frank Hart | Richard Clarke |
 | Lt. Richard Fothergill | Richard Lupino |
@@ -378,7 +486,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 2nd Lt. Arthur Drake | Nicholas Hammond | Understudy/Swing |
+| 2nd Lt. Edward Millington | Rex Thompson | Understudy/Swing |
+| Capt. Rupert Harper | Richard Clarke | Understudy/Swing |
+| Lt.-Col. Dr. Maurice Pratt | Howard Fischer | Understudy/Swing |
+| Major Alastair Wimbourne, V. C.; Pradah Singh | Edwin Owens | Understudy/Swing |
+| Major Lionel Roach | Ronald Drake | Understudy/Swing |
+| Mrs. Bandanai | Pandora Bronson Lupino | Understudy/Swing |
+| Mrs. Marjorie Hasseltine; Mrs. Mem Strang | Vanya Franck | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 2nd Lt. Edward Millington | Noel Craig | Replacement Performer |
+| 2nd Lt. Edward Winters | James Leggi | Replacement Performer |
+| 2nd Lt. Frank Hutton; 2nd Lt. Simon Boulton | James Tripp | Replacement Performer |
+| 2nd Lt. John Truly | Thomas Cover | Replacement Performer |
+| Lal | Jean Hogan | Replacement Performer |
+| Lt. Richard Fothergill | Robert Murch | Replacement Performer |
+| Waiter; Lt. Frank Hart | Carl Jessop | Replacement Performer |
 
 ## Music
 
@@ -388,6 +517,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Val May |
+| Technical Director | Ian Albery |
 | director | Val May |
 | technical director | Ian B Albery |
 
@@ -401,6 +532,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs |
+| Associate Producer | Nobuko Morris |
+| Casting | Terry Fay |
+| General Manager | Victor Samrock |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Ted Goldsmith |
+| Producer | Donald Albery, Roger L Stevens |
 | advertising | Hy Jacobs |
 | associate producer | Nobuko Morris |
 | casting | Terry Fay |
@@ -413,6 +551,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Leggi |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | Howard Fischer |
 | assistant stage manager | James Leggi |
 | production stage manager | Frederic de Wilde |
 | stage manager | Howard Fischer |
@@ -425,6 +566,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Assistant | Doris Blum |
+| Production Assistant | William E. Becker |
+| Production Crew | Jean Bankier |
+| Production Design | Finlay James |
+| Production Supervisor | Paul Morrison |
+| Writer | Barry England |
 | assistant to mr. stevens | Jean Bankier |
 | playwright | Barry England |
 | production assistant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -455,14 +602,12 @@ The widow of a heroic officer is assaulted by an unrevealed comrade in arms and 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

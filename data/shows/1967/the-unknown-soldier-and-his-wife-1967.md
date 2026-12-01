@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-06-27"
   opening: "1967-07-06"
   closing: "1967-11-12"
 counts:
-  previews: null
+  previews: 11
   performances: 148
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1967-07-06"
       end: "1967-11-12"
@@ -156,7 +156,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Zale Kessler"
+      person_id: "112506"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Wife; Woman"
+      performer: "Kathleen Dabney"
+      person_id: "62460"
+      covers: null
+      start: null
+      end: null
+    - character: "Enemy Leader"
+      performer: "BJ DeSimone"
+      person_id: "7999"
+      covers: null
+      start: null
+      end: null
+    - character: "Inventor"
+      performer: "William Dolive"
+      person_id: "110505"
+      covers: null
+      start: null
+      end: null
+    - character: "Unknown Soldier"
+      performer: "James Storm"
+      person_id: "52182"
+      covers: null
+      start: null
+      end: null
+    - character: "General"
+      performer: "Larry Swanson"
+      person_id: "64814"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -164,8 +201,20 @@ people:
       role: "composer (incidental music)"
       name: "David Shire"
       person_id: "22282"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Rogers"
+      person_id: "94746"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Shire"
+      person_id: "22282"
     - department: "direction"
       role: "director"
+      name: "John Dexter"
+      person_id: "57270"
+    - department: "direction"
+      role: "Director"
       name: "John Dexter"
       person_id: "57270"
     - department: "design"
@@ -176,11 +225,29 @@ people:
       role: "lighting designer"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
       person_id: "2633"
     - role: "associate producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Associate Producer"
       name: "Hildy Parks"
       person_id: "47057"
   crew:
@@ -190,7 +257,25 @@ people:
     - role: "stage manager"
       name: "Robert L Borod"
       person_id: "94362"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+  orchestra:
+    - instrument: "Percussion"
+      performer: "Irwin Farberman"
+      person_id: "pbp-irwinfarberman"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Bernard Berger"
+      person_id: "9568"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "William Kirby"
+      person_id: "pbp-williamkirby"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -221,12 +306,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -249,7 +330,7 @@ sources:
 
 # The Unknown Soldier and His Wife
 
-*Original play · opened 06 July 1967 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 06 July 1967 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -261,12 +342,13 @@ The play was profiled in the William Goldman book The Season: A Candid Look at B
 | Field | Value |
 | --- | --- |
 | Opened | 1967-07-06 |
-| Previewed from | — |
+| Previewed from | 1967-06-27 |
+| Previews | 11 |
 | Closed | 1967-11-12 |
 | Performances | 148 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -292,6 +374,7 @@ No pre-Broadway engagement recorded.
 | Reinforcement | BJ DeSimone |
 | Sergeant | WB Brydon |
 | Unknown Soldier | Christopher Walken |
+| Unnamed role | Zale Kessler |
 | Wife | Melissa C Murphy |
 | Woman | Kathleen Dabney |
 | Woman | M'el Dowd |
@@ -300,24 +383,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Enemy Leader | BJ DeSimone | Understudy/Swing |
+| General | Larry Swanson | Understudy/Swing |
+| Inventor | William Dolive | Understudy/Swing |
+| Unknown Soldier | James Storm | Understudy/Swing |
+| Wife; Woman | Kathleen Dabney | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Robert Rogers |
+| Incidental Music | David Shire |
 | composer (incidental music) | David Shire |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Dexter |
 | director | John Dexter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Motley |
 | lighting designer | Jules Fisher |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -325,6 +424,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Hildy Parks |
+| General Manager | Roy A Somlyo |
+| Press Representative | James D Proctor |
+| Producer | Alexander H Cohen |
 | associate producer | Hildy Parks |
 | general manager | Roy A Somlyo |
 | press representative | James D Proctor |
@@ -334,17 +437,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Janney |
+| Stage Manager | Robert L Borod |
 | production stage manager | Ben Janney |
 | stage manager | Robert L Borod |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Percussion | Irwin Farberman |
+| Reeds | Bernard Berger |
+| Trumpet | William Kirby |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Jerry Adler |
+| Writer | Peter Ustinov |
 | playwright | Peter Ustinov |
 | production assistant | Theodore S Chapin |
 | production supervisor | Jerry Adler |
@@ -367,16 +478,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

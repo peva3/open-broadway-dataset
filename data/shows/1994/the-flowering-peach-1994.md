@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-03-08"
   opening: "1994-03-20"
   closing: "1994-04-24"
 counts:
-  previews: null
+  previews: 14
   performances: 41
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1994-03-20"
       end: "1994-04-24"
@@ -128,12 +128,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Japheth"
+      performer: "Danny Burstein"
+      person_id: "21151"
+      covers: null
+      start: null
+      end: null
+    - character: "Noah"
+      performer: "Marvin Einhorn"
+      person_id: "75461"
+      covers: null
+      start: null
+      end: null
+    - character: "Ham; Shem"
+      performer: "David Green"
+      person_id: "21792"
+      covers: null
+      start: null
+      end: null
+    - character: "Esther; Leah"
+      performer: "Elaine Kussack"
+      person_id: "28895"
+      covers: null
+      start: null
+      end: null
+    - character: "Rachel"
+      performer: "Grace Sadye Phillips"
+      person_id: "41687"
+      covers: null
+      start: null
+      end: null
+    - character: "Goldie"
+      performer: "Kaili Vernoff"
+      person_id: "61695"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Keith Levenson"
+      person_id: "62997"
+    - department: "music"
+      role: "Incidental Music"
       name: "Keith Levenson"
       person_id: "62997"
     - department: "direction"
@@ -144,6 +184,14 @@ people:
       role: "director"
       name: "Martin Charnin"
       person_id: "75230"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Fred Walker"
+      person_id: "36696"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -164,6 +212,26 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ray Recht"
+      person_id: "91603"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Bobby H Grayson"
+      person_id: "12285"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -171,11 +239,29 @@ people:
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
+    - role: "Executive Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
   crew:
     - role: "production manager"
       name: "Rhys Williams"
       person_id: "92400"
     - role: "production stage manager"
+      name: "Suzanne Prueter"
+      person_id: "102372"
+    - role: "Production Manager"
+      name: "Technical Theater Services, Ltd."
+      person_id: "pbp-technicaltheaterservicesltd"
+    - role: "Production Manager"
+      name: "John H. Paull, III"
+      person_id: "pbp-johnhpaulliii"
+    - role: "Production Manager"
+      name: "Rhys Williams"
+      person_id: "92400"
+    - role: "Production Stage Manager"
       name: "Suzanne Prueter"
       person_id: "102372"
   orchestra: []
@@ -243,11 +329,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -273,7 +356,7 @@ sources:
 
 # The Flowering Peach
 
-*Revival play · opened 20 March 1994 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 20 March 1994 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -285,12 +368,13 @@ It was the last original play by Odets produced in his lifetime. The play was re
 | Field | Value |
 | --- | --- |
 | Opened | 1994-03-20 |
-| Previewed from | — |
+| Previewed from | 1994-03-08 |
+| Previews | 14 |
 | Closed | 1994-04-24 |
 | Performances | 41 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -320,18 +404,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Esther; Leah | Elaine Kussack | Understudy/Swing |
+| Goldie | Kaili Vernoff | Understudy/Swing |
+| Ham; Shem | David Green | Understudy/Swing |
+| Japheth | Danny Burstein | Understudy/Swing |
+| Noah | Marvin Einhorn | Understudy/Swing |
+| Rachel | Grace Sadye Phillips | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Keith Levenson |
 | composer (incidental music) | Keith Levenson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Charnin |
+| Managing Director | Fred Walker |
 | director | Martin Charnin |
 | managing director | Fred Walker |
 
@@ -339,6 +437,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair and Wig Design | Bobby H Grayson |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Ray Recht |
+| Sound Design | Abe Jacob |
 | costume designer | Theoni V Aldredge |
 | hair and wig designer | Bobby H Grayson |
 | lighting designer | Richard Nelson |
@@ -349,6 +452,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Elizabeth R Woodman |
+| Company Manager | Brig Berney |
+| Executive Producer | Manny Kladitis |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
+| Producer | National Actors Theatre |
 | casting | Elizabeth R Woodman |
 | company manager | Brig Berney |
 | executive producer | Manny Kladitis |
@@ -360,6 +469,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | John H. Paull, III, Rhys Williams, Technical Theater Services, Ltd. |
+| Production Stage Manager | Suzanne Prueter |
 | production manager | Rhys Williams |
 | production stage manager | Suzanne Prueter |
 
@@ -371,6 +482,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Advisor | Michael Langham |
+| Founder and Artistic Advisor | Tony Randall |
+| Writer | Clifford Odets |
 | playwright | Clifford Odets |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -405,15 +519,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

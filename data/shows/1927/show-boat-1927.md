@@ -19,15 +19,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Ziegfeld Theatre"
+      city: "New York"
+      start: "1927-12-27"
+      end: "1929-05-04"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "National Theatre"
-        city: "Washington"
-        start: "1927-12-27"
-        end: "1929-05-04"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -857,6 +857,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Old Sport; Pete"
+      performer: "Bert Chapman"
+      person_id: "9830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim"
+      performer: "Jack Daley"
+      person_id: "50176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queenie"
+      performer: "Tess Gardella"
+      person_id: "103597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vallon"
+      performer: "Thomas P Gunn"
+      person_id: "104689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Kim"
+      performer: "Eleanor Shaw"
+      person_id: "29164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kim (child); Magnolia"
+      performer: "Norma Terris"
+      person_id: "85340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Sam White"
+      person_id: "98232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Faro Dealer; Jeb"
+      performer: "Jack Wynn"
+      person_id: "50769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Lady on the Levee"
+      performer: "Laura Clairon"
+      person_id: "64876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man with guitar"
+      performer: "Ted Daniels"
+      person_id: "103192"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -893,6 +963,18 @@ people:
       role: "musical director (choral)"
       name: "William Vodery"
       person_id: "111645"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julius Rudel"
+      person_id: "61356"
+    - department: "music"
+      role: "Choral Director"
+      name: "Will Vodery"
+      person_id: "110058"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "director (staging)"
       name: "Oscar Hammerstein II"
@@ -905,6 +987,18 @@ people:
       role: "director"
       name: "[uncredited]"
       person_id: "112663"
+    - department: "direction"
+      role: "Staging"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "direction"
+      role: "Staging"
+      name: "Zeke Colvan"
+      person_id: "112538"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sammy Lee"
+      person_id: "98282"
     - department: "design"
       role: "costume designer"
       name: "John Harkrider"
@@ -913,10 +1007,21 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Boyt"
+      person_id: "56949"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
       person_id: "34331"
+    - role: "Producer"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
   crew: []
   orchestra: []
   replacements: []
@@ -949,12 +1054,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -962,7 +1065,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -980,7 +1082,7 @@ sources:
 
 # Show Boat
 
-*Musical · opened 27 December 1927 at the National Theatre, Washington*
+*Musical · opened 27 December 1927 at the Ziegfeld Theatre, New York*
 
 ## Summary
 
@@ -994,20 +1096,17 @@ The musical was first produced in 1927 by Florenz Ziegfeld. The premiere of Show
 | --- | --- |
 | Opened | 1927-12-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-05-04 |
 | Performances | 572 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Ziegfeld Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| National Theatre | Washington | 1927-12-27 | 1929-05-04 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -1031,6 +1130,8 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dolly | Dagmar Oakland |
 | Ellie | Eva Puck |
 | Ethel | Estelle Floyd |
+| Faro Dealer; Jeb | Jack Wynn |
+| Frank | Sam White |
 | Frank | Sammy White |
 | Gambler | Phil Sheridan |
 | Gaylord Ravenal | Howard Marsh |
@@ -1051,6 +1152,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Jake | Robert Faricy |
 | Jake | Robert Farley |
 | Jim | Ted Daniels |
+| Jim | Jack Daley |
 | Joe | Jules Bledsoe |
 | Jubilee Singer | Bertha Wright |
 | Jubilee Singer | William Waithe |
@@ -1084,6 +1186,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Jubilee Singer | Bertha Des Verney |
 | Julie | Helen Morgan |
 | Kim (as a child) | Eleanor Shaw |
+| Kim (child); Magnolia | Norma Terris |
 | La Belle Fatima | Dorothy Denese |
 | Lady of the Ensemble | Sophie Howard |
 | Lady of the Ensemble | Tana Kemp |
@@ -1118,19 +1221,25 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Landlady | Annie Hart |
 | Lottie | Tana Kamp |
 | Magnolia | Norma Terris |
+| Man with guitar | Ted Daniels |
 | Mother Superior | Mildred Schewenke |
 | Mother Superior | Mildred Schwenke |
 | Old Lady on Levee | Laura Clairon |
+| Old Lady on the Levee | Laura Clairon |
+| Old Sport; Pete | Bert Chapman |
 | Parthy Ann Hawks | Edna May Oliver |
 | Pete | Bert Chapman |
+| Queenie | Tess Gardella |
 | Queenie | Jemima |
 | Rubber Face | Francis X Mahoney |
 | Sister | Annette Harding |
 | Specialty | Sidell Sisters |
 | Steve | Charles Ellis |
 | Vallon | Thomas Gunn |
+| Vallon | Thomas P Gunn |
 | Windy | Alan Campbell |
 | Windy | Allan Campbell |
+| Young Kim | Eleanor Shaw |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1138,10 +1247,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Will Vodery |
+| Music Orchestrations | Robert Russell Bennett |
+| Musical Director | Julius Rudel |
 | choral director | Will Vodery |
 | composer | Jerome Kern |
 | composer/lyricist (additional) | Joseph E Howard |
@@ -1155,6 +1271,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Sammy Lee |
+| Staging | Oscar Hammerstein II, Zeke Colvan |
 | choreographer | Sammy Lee |
 | director | [uncredited] |
 | director (staging) | Oscar Hammerstein II |
@@ -1163,6 +1281,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Boyt |
+| Scenic Design | Joseph Urban |
 | costume designer | John Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -1170,6 +1290,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Florenz Ziegfeld Jr. |
 | producer | Florenz Ziegfeld Jr. |
 
 ## Stage Crew
@@ -1184,6 +1305,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Lyrics for "Bill" | P G Wodehouse |
+| Music | Jerome Kern |
+| Music and Lyrics for "After the Ball" | Charles K. Harris |
+| Music and Lyrics for "Goodbye, My Lady Love" | Joseph E Howard |
+| Source Material (based on "Show Boat") | Edna Ferber |
 | source material (based on novel) | Edna Ferber |
 
 ## Box Office
@@ -1209,7 +1337,6 @@ Ravenal returns and asks for passage on the boat. Andy hires him as the new lead
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -1217,9 +1344,8 @@ Ravenal returns and asks for passage on the boat. Andy hires him as the new lead
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

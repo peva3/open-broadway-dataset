@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-12-03"
-  closing: null
+  closing: "1939-01-07"
 counts:
   previews: null
   performances: 43
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1938-12-03"
-      end: null
+      end: "1939-01-07"
       note: null
   pre_broadway:
     flagged: false
@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "William Fiske; William Fiske"
+      performer: "Howard Miller"
+      person_id: "47488"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,14 +192,25 @@ people:
       role: "director (staging)"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "direction"
+      role: "Staging"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Design"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew: []
   orchestra: []
   replacements: []
@@ -229,7 +247,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -251,7 +268,7 @@ sources:
 
 # American Landscape
 
-*Original play · opened 03 December 1938 at the Cort Theatre (Broadway), New York*
+*Original play · opened 03 December 1938 at the Cort Theatre, New York*
 
 ## Run
 
@@ -259,12 +276,13 @@ sources:
 | --- | --- |
 | Opened | 1938-12-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-01-07 |
 | Performances | 43 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -295,12 +313,17 @@ No pre-Broadway engagement recorded.
 | Paul Kutno | Jules Bennett |
 | Reverend Jasper Washington | Emory Richardson |
 | William Fiske | Howard Miller |
+| William Fiske; William Fiske | Howard Miller |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -310,18 +333,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elmer Rice |
 | director (staging) | Elmer Rice |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Playwrights' Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -336,6 +362,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Rice |
 | playwright | Elmer Rice |
 
 ## Box Office
@@ -356,7 +383,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

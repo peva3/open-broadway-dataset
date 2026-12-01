@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-09-01"
-  closing: null
+  closing: "1931-11-01"
 counts:
   previews: null
   performances: 71
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1931-09-01"
-      end: null
+      end: "1931-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "O'Keefe"
+      performer: "Victor Kilian"
+      person_id: "107189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Trooper"
+      performer: "Thomas Patrick Dillon"
+      person_id: "104699"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +178,15 @@ people:
       role: "director (staging)"
       name: "Thomas Mitchell"
       person_id: "104661"
+    - department: "direction"
+      role: "Staging"
+      name: "Thomas Mitchell"
+      person_id: "104661"
   producers:
     - role: "producer"
+      name: "Patterson McNutt"
+      person_id: "87330"
+    - role: "Producer"
       name: "Patterson McNutt"
       person_id: "87330"
   crew: []
@@ -204,7 +225,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -234,12 +254,13 @@ sources:
 | --- | --- |
 | Opened | 1931-09-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-01 |
 | Performances | 71 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -250,6 +271,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Trooper | Richard Abbott |
+| 2nd Trooper | Thomas Patrick Dillon |
 | 2nd Trooper | Tom Dillon |
 | Alfredo | Adrian Rosely |
 | Dr. Grey | William Walcott |
@@ -263,6 +285,7 @@ No pre-Broadway engagement recorded.
 | Miss Smith | Lois Brown |
 | Miss Stearns | Charlotte Orr |
 | Miss Thornhill | Helen Moore |
+| O'Keefe | Victor Kilian |
 | O'Keefe | Victor Killian |
 | Peter Hammill | Thomas Mitchell |
 | Reporter | Barton Adams |
@@ -274,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,6 +309,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Thomas Mitchell |
 | director (staging) | Thomas Mitchell |
 
 ## Design
@@ -292,6 +320,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Patterson McNutt |
 | producer | Patterson McNutt |
 
 ## Stage Crew
@@ -306,6 +335,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Floyd Dell, Thomas Mitchell |
 | playwright | Thomas Mitchell |
 
 ## Box Office
@@ -326,7 +356,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Member of the Court"
+      performer: "James Garner"
+      person_id: "pbp-jamesgarner"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +178,15 @@ people:
       role: "director"
       name: "Charles Laughton"
       person_id: "16624"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Laughton"
+      person_id: "16624"
   producers:
     - role: "producer"
+      name: "Paul Gregory"
+      person_id: "87649"
+    - role: "Producer"
       name: "Paul Gregory"
       person_id: "87649"
   crew:
@@ -182,8 +196,35 @@ people:
     - role: "stage manager"
       name: "Len Smith Jr."
       person_id: "65934"
+    - role: "Stage Manager"
+      name: "Len Smith Jr."
+      person_id: "65934"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Raymond Bailey"
+      person_id: "91663"
+      character: "Captain Randolph Southard"
+    - role: "Replacement Performer"
+      name: "John Jones"
+      person_id: "57846"
+      character: "Dr. Bird"
+    - role: "Replacement Performer"
+      name: "Barry Sullivan"
+      person_id: "8596"
+      character: "Lt. Barney Greenwald"
+    - role: "Replacement Performer"
+      name: "James E Mishler"
+      person_id: "51452"
+      character: "Member of the Court"
+    - role: "Replacement Performer"
+      name: "John Dutra"
+      person_id: "57333"
+      character: "Member of the Court"
+    - role: "Replacement Performer"
+      name: "Scott Jordan"
+      person_id: "pbp-scottjordan"
+      character: "Member of the Court"
 box_office:
   source: null
   first_week: null
@@ -254,6 +295,7 @@ The play covers only the court-martial itself. Like jurors at a trial, the audie
 | --- | --- |
 | Opened | 1954-01-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-01-22 |
 | Performances | 415 |
 | Intermissions | 0 |
@@ -285,6 +327,7 @@ No pre-Broadway engagement recorded.
 | Member of the Court | Pat Waltz |
 | Member of the Court | Richard Farmer |
 | Member of the Court | Richard Norris |
+| Member of the Court | James Garner |
 | Orderly | Greg Roman |
 | Signalman Third Class Junius Urban | Eddie Firestone |
 | Stenographer | John Huffman |
@@ -295,6 +338,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Randolph Southard | Raymond Bailey | Replacement Performer |
+| Dr. Bird | John Jones | Replacement Performer |
+| Lt. Barney Greenwald | Barry Sullivan | Replacement Performer |
+| Member of the Court | James E Mishler | Replacement Performer |
+| Member of the Court | John Dutra | Replacement Performer |
+| Member of the Court | Scott Jordan | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -303,6 +357,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Laughton |
 | director | Charles Laughton |
 
 ## Design
@@ -313,6 +368,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Helen Hoerle, Les Thomas |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson |
+| Producer | Paul Gregory |
 | company manager | Les Thomas |
 | general press representative | Karl Bernstein |
 | press representative | Harvey B Sabinson |
@@ -322,6 +381,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Len Smith Jr. |
 | assistant stage manager | John Crawford |
 | stage manager | Len Smith Jr. |
 
@@ -333,6 +393,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel "The Caine Mutiny" | Herman Wouk |
+| Writer | Herman Wouk |
 | playwright | Herman Wouk |
 | theatre operator | Select Operating Corporation |
 | theatre owner | The Shubert Organization |

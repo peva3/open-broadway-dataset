@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "J.K. Keefe"
+      performer: "Thomas B Findlay"
+      person_id: "104344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Roderick O'Regan\""
+      performer: "Charles Rann Kennedy"
+      person_id: "16879"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +136,18 @@ people:
       role: "director (staging)"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
   producers:
     - role: "producer"
+      name: "Arthur Shields"
+      person_id: "7300"
+    - role: "Producer"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Producer"
       name: "Arthur Shields"
       person_id: "7300"
   crew: []
@@ -191,6 +215,7 @@ sources:
 | --- | --- |
 | Opened | 1939-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-01-06 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -208,10 +233,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Jerome O'Regan" | Hale Norcross |
 | "Roderick O'Regan" | Charles Kennedy |
+| "Roderick O'Regan" | Charles Rann Kennedy |
 | Agnes Keefe | Haila Stoddard |
 | Alice | Aideen O'Connor |
 | Dermot O'Regan in the Play | Arthur Shields |
 | Dermot O'Regan in the Prologue | Wallace Ford |
+| J.K. Keefe | Thomas B Findlay |
 | J.K. Keefe | Thomas Findlay |
 | Mary Griffin/Mary Fenet | Aline MacMahon |
 | Michael Fenet | Harry Young |
@@ -225,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -233,6 +264,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Edmond Jones |
 | director (staging) | Robert Edmond Jones |
 
 ## Design
@@ -243,6 +275,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Shields, Edward Choate |
 | producer | Arthur Shields |
 
 ## Stage Crew
@@ -257,6 +290,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | Robert Edmond Jones |
+| Writer | Paul Vincent Carroll |
 | playwright | Paul Vincent Carroll |
 
 ## Box Office

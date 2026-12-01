@@ -7,29 +7,43 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-11-24"
-  closing: null
+  closing: "1937-03-09"
 counts:
   previews: null
   performances: 118
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1936-11-24"
+      end: "1937-03-09"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "National Theatre"
-        city: "Washington"
-        start: "1936-11-24"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Unnamed role"
+      performer: "Joyce Carey"
+      person_id: "60492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gertrude Lawrence"
+      person_id: "40282"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -71,15 +85,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -88,7 +97,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -106,7 +114,7 @@ sources:
 
 # Tonight at 8:30
 
-*Original play · opened 24 November 1936 at the National Theatre, Washington*
+*Original play · opened 24 November 1936 at the National Theatre, New York*
 
 ## Summary
 
@@ -120,28 +128,34 @@ Tonight at 8.30 was first presented in 1935 in Manchester and then on tour in si
 | --- | --- |
 | Opened | 1936-11-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-03-09 |
 | Performances | 118 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | National Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| National Theatre | Washington | 1936-11-24 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Unnamed role | Gertrude Lawrence |
+| Unnamed role | Joyce Carey |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -191,10 +205,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -203,9 +214,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-cast`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

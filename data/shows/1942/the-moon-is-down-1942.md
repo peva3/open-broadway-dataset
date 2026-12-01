@@ -163,6 +163,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Annie"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Bentick"
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph"
+      performer: "Joseph F Sweeney"
+      person_id: "59585"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,12 +192,23 @@ people:
       role: "director"
       name: "Chester Erskin"
       person_id: "17538"
+    - department: "direction"
+      role: "Director"
+      name: "Chester Erskin"
+      person_id: "17538"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
+      name: "Oscar Serlin"
+      person_id: "86268"
+    - role: "Producer"
       name: "Oscar Serlin"
       person_id: "86268"
   crew: []
@@ -252,6 +284,7 @@ The novel's scenario echoed the occupation of Norway by Germany during World War
 | --- | --- |
 | Opened | 1942-04-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-06-06 |
 | Performances | 71 |
 | Intermissions | 0 |
@@ -268,12 +301,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alex Morden | Philip Foster |
+| Annie | Jane Seymour |
 | Captain Bentick | John D Seymour |
+| Captain Bentick | John Davenport Seymour |
 | Captain Loft | Alan Hewitt |
 | Colonel Lanser | Otto Kruger |
 | Corporal | Charles Gordon |
 | Dr. Winter | Whitford Kane |
 | George Corell | E J Ballantine |
+| Joseph | Joseph F Sweeney |
 | Joseph | Joseph Sweeney |
 | Lieutenant Prackle | Carl Gose |
 | Lieutenant Tonder | William Eythe |
@@ -293,6 +329,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -301,18 +341,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Chester Erskin |
 | director | Chester Erskin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Oscar Serlin |
 | producer | Oscar Serlin |
 
 ## Stage Crew
@@ -327,6 +370,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Steinbeck |
 | playwright | John Steinbeck |
 
 ## Box Office

@@ -79,12 +79,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lucinda Storm"
+      performer: "Jessie Royce Landis"
+      person_id: "55297"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Melville Burke"
+      person_id: "78147"
+    - department: "direction"
+      role: "Staging"
       name: "Melville Burke"
       person_id: "78147"
     - department: "design"
@@ -99,6 +110,18 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schraps"
+      person_id: "31578"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
   producers:
     - role: "associate producer"
       name: "Harry Lambert"
@@ -106,6 +129,12 @@ people:
     - role: "producer"
       name: "Sam Nasser"
       person_id: "98165"
+    - role: "Producer"
+      name: "Sam Nasser"
+      person_id: "98165"
+    - role: "Associate Producer"
+      name: "Harry Lambart"
+      person_id: "44154"
   crew: []
   orchestra: []
   replacements: []
@@ -171,6 +200,7 @@ sources:
 | --- | --- |
 | Opened | 1947-01-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-02-01 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -191,6 +221,7 @@ No pre-Broadway engagement recorded.
 | Donald Storm | Robert Wiley |
 | Dr. Duncan Brown | Wallis Clark |
 | Lucinda Storm | Jesse Royce Landis |
+| Lucinda Storm | Jessie Royce Landis |
 | Mary Howard | Ottilie Kruger |
 | Phoebe Painter | Frances Bavier |
 
@@ -200,6 +231,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -208,12 +243,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schraps |
+| Lighting Design | Leo Kerz |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schraps |
 | lighting designer | Leo Kerz |
 | scenic designer | Watson Barratt |
@@ -222,6 +261,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Harry Lambart |
+| Producer | Sam Nasser |
 | associate producer | Harry Lambert |
 | producer | Sam Nasser |
 
@@ -237,6 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hugh White |
 | playwright | Hugh White |
 
 ## Box Office

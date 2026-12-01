@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1952-04-16"
       end: "1952-04-27"
@@ -338,6 +338,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Male Saint; St. Eustace"
+      performer: "Charles Colman"
+      person_id: "16102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint; St. Vincent"
+      performer: "Rayfield du Bard"
+      person_id: "91658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint; St. Jan"
+      performer: "George Goodman"
+      person_id: "38794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commere"
+      performer: "Altonell Hines"
+      person_id: "4065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint; St. Electra"
+      performer: "Ida Johnson"
+      person_id: "48035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "George A Royston"
+      person_id: "38265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Jesse Williams"
+      person_id: "55140"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -354,6 +403,14 @@ people:
       role: "musical director (choral)"
       name: "William Jonson"
       person_id: "110964"
+    - department: "music"
+      role: "Choral Director"
+      name: "William Jonson"
+      person_id: "110964"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "William Jonson"
+      person_id: "110964"
     - department: "direction"
       role: "director (book direction)"
       name: "Maurice Grosser"
@@ -362,8 +419,24 @@ people:
       role: "choreographer"
       name: "William Dollar"
       person_id: "110506"
+    - department: "direction"
+      role: "Director"
+      name: "Maurice Grosser"
+      person_id: "77157"
+    - department: "direction"
+      role: "Choreographer"
+      name: "William Dollar"
+      person_id: "110506"
     - department: "design"
       role: "costume designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -373,6 +446,9 @@ people:
     - role: "producer (in association with)"
       name: "Ethel Linder Reiner"
       person_id: "32100"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew: []
   orchestra: []
   replacements: []
@@ -430,7 +506,7 @@ sources:
 
 # Four Saints in Three Acts
 
-*Revival opera · opened 16 April 1952 at the Broadway Theatre (Broadway), New York*
+*Revival opera · opened 16 April 1952 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -438,11 +514,12 @@ sources:
 | --- | --- |
 | Opened | 1952-04-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-04-27 |
 | Performances | 15 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -453,6 +530,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Commere | Altonell Hines |
 | Compere | Elwood Smith |
 | Corn-mere | Altonell Hines |
 | Dancer | Billie Allen |
@@ -472,18 +550,24 @@ No pre-Broadway engagement recorded.
 | Female Saint | Mary Robbs |
 | Female Saint | Olga James |
 | Female Saint | Adelaide Boatner |
+| Female Saint; St. Electra | Ida Johnson |
 | Male Saint | William Hughes |
 | Male Saint | Curtis Hawkins |
+| Male Saint | George A Royston |
 | Male Saint | George Royston |
 | Male Saint | Hugh Hurd |
 | Male Saint | Hugh L Hurd |
 | Male Saint | James Young |
+| Male Saint | Jesse Williams |
 | Male Saint | Jesse Williams |
 | Male Saint | "ii" Jesse Williams |
 | Male Saint | Kelsey Pharr |
 | Male Saint | Nat Wright |
 | Male Saint | Ned Wright |
 | Male Saint | Rayfield du Bard |
+| Male Saint; St. Eustace | Charles Colman |
+| Male Saint; St. Jan | George Goodman |
+| Male Saint; St. Vincent | Rayfield du Bard |
 | St. Cecelia | Leontyne Price |
 | St. Chavez | Dawn Spearman |
 | St. Chavez | Rawn Spearman |
@@ -504,10 +588,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | William Jonson |
+| Choral Director | William Jonson |
 | composer | Virgil Thomson |
 | musical director | Virgil Thomson |
 | musical director (choral) | William Jonson |
@@ -516,6 +606,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | William Dollar |
+| Director | Maurice Grosser |
 | choreographer | William Dollar |
 | director (book direction) | Maurice Grosser |
 
@@ -523,12 +615,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | costume designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The American National Theatre and Academy |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ethel Linder Reiner |
 
@@ -544,6 +639,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic and Musical Direction | Virgil Thomson |
+| From designs | Florine Stettheimer |
+| Libretto | Gertrude Stein |
+| Music | Virgil Thomson |
+| Produced in Association with | Ethel Reiner |
 | costumes (original designs) | Florine Stettheimer |
 | libretto | Gertrude Stein |
 

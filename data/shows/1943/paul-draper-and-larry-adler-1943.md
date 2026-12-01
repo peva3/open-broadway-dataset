@@ -50,7 +50,11 @@ people:
   creative: []
   producers: []
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Piano Accompanist"
+      performer: "Arthur Ferrente"
+      person_id: "pbp-arthurferrente"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -87,7 +91,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -114,6 +117,7 @@ sources:
 | --- | --- |
 | Opened | 1943-12-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-02-05 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -138,6 +142,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -160,7 +168,9 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano Accompanist | Arthur Ferrente |
 
 ## Other Credits
 
@@ -186,7 +196,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

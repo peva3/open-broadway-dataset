@@ -196,6 +196,10 @@ people:
       role: "musical director"
       name: "Jean Morel"
       person_id: "53677"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jean Morel"
+      person_id: "53677"
     - department: "direction"
       role: "choreographer"
       name: "Igor Schwezoff"
@@ -204,10 +208,30 @@ people:
       role: "director (staging)"
       name: "Leopold Sachse"
       person_id: "66569"
+    - department: "direction"
+      role: "Director"
+      name: "Leopold Sachse"
+      person_id: "66569"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carl Randall"
+      person_id: "14360"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Igor Schwezoff"
+      person_id: "48107"
     - department: "design"
       role: "scenic designer"
       name: "Richard Rychtarik"
       person_id: "93107"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Rychtarik"
+      person_id: "93107"
+    - department: "design"
+      role: "Scenic Design"
+      name: "HA Condell"
+      person_id: "42755"
   producers: []
   crew: []
   orchestra: []
@@ -274,6 +298,7 @@ sources:
 | --- | --- |
 | Opened | 1945-09-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-01 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -318,10 +343,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jean Morel |
 | composer | Georges Bizet |
 | musical director | Jean Morel |
 
@@ -329,6 +359,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Carl Randall, Igor Schwezoff |
+| Director | Leopold Sachse |
 | choreographer | Igor Schwezoff |
 | director (staging) | Leopold Sachse |
 
@@ -336,6 +368,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | HA Condell, Richard Rychtarik |
 | scenic designer | Richard Rychtarik |
 
 ## Producing and Management
@@ -352,7 +385,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Libretto | Henri Meilhac, Ludovic Halévy |
+| Music | Georges Bizet |
 
 ## Box Office
 

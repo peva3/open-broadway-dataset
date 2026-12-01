@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1969-01-20"
       end: "1969-04-26"
@@ -135,12 +135,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Porter; The Cock"
+      performer: "Barry Bostwick"
+      person_id: "8512"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Director"
       name: "Jack O'Brien"
       person_id: "50540"
     - department: "design"
@@ -151,12 +162,30 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
   producers:
     - role: "producer"
       name: "APA Phoenix Repertory Company"
       person_id: "450"
+    - role: "Producer"
+      name: "APA Phoenix Repertory Company"
+      person_id: "450"
   crew:
     - role: "production stage manager"
+      name: "George Darveris"
+      person_id: "38575"
+    - role: "Stage Manager"
       name: "George Darveris"
       person_id: "38575"
   orchestra: []
@@ -214,7 +243,7 @@ sources:
 
 # Cock-A-Doodle Dandy
 
-*Revival play · opened 20 January 1969 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 20 January 1969 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -222,11 +251,12 @@ sources:
 | --- | --- |
 | Opened | 1969-01-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1969-04-26 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -248,6 +278,7 @@ No pre-Broadway engagement recorded.
 | Messenger | Richard Easton |
 | Michael | Sydney Walker |
 | One-Eyed Larry | Ralph Williams |
+| Porter; The Cock | Barry Bostwick |
 | Sailor Mahan | Donald Moffat |
 | Sergeant | Keene Curtis |
 | Shanaar | Ellis Rabb |
@@ -259,6 +290,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -267,12 +302,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack O'Brien |
 | director | Jack O'Brien |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
 | costume designer | Nancy Potts |
 | scenic designer | James Tilton |
 
@@ -280,12 +319,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | APA Phoenix Repertory Company |
 | producer | APA Phoenix Repertory Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | George Darveris |
 | production stage manager | George Darveris |
 
 ## Orchestra
@@ -296,6 +337,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sean O'Casey |
 | playwright | Sean O'Casey |
 
 ## Box Office

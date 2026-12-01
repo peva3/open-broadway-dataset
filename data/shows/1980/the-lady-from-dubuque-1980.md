@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-01-25"
   opening: "1980-01-31"
   closing: "1980-02-09"
 counts:
-  previews: null
+  previews: 8
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -114,7 +114,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Oscar"
+      performer: "Keith David"
+      person_id: "62974"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth"
+      performer: "M'el Dowd"
+      person_id: "70546"
+      covers: null
+      start: null
+      end: null
+    - character: "Carol; Jo; Lucinda"
+      performer: "Carol Potter"
+      person_id: "14802"
+      covers: null
+      start: null
+      end: null
+    - character: "Edgar; Fred; Sam"
+      performer: "Paul Vincent"
+      person_id: "88065"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -126,6 +150,10 @@ people:
       role: "fight director"
       name: "Erik Frederickson"
       person_id: "31338"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
     - department: "design"
       role: "costume designer"
       name: "John Falabella"
@@ -138,6 +166,22 @@ people:
       role: "scenic designer"
       name: "Rouben Ter Arutunian"
       person_id: "96433"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Gerry Leddy"
+      person_id: "40115"
   producers:
     - role: "associate producer"
       name: "Leslie Srager"
@@ -145,6 +189,27 @@ people:
     - role: "producer"
       name: "Lester Osterman"
       person_id: "66856"
+    - role: "Producer"
+      name: "Richard Barr"
+      person_id: "92496"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Marc Howard"
+      person_id: "72009"
+    - role: "Producer"
+      name: "Spencer H Berlin"
+      person_id: "100679"
+    - role: "Producer"
+      name: "Hale Matthews"
+      person_id: "42960"
+    - role: "Associate Producer"
+      name: "Leslie Srager"
+      person_id: "66769"
   crew:
     - role: "assistant stage manager"
       name: "Dan Hild"
@@ -152,6 +217,12 @@ people:
     - role: "stage manager"
       name: "Julia Gillett"
       person_id: "60955"
+    - role: "Stage Manager"
+      name: "Julia Gillett"
+      person_id: "60955"
+    - role: "Assistant Stage Manager"
+      name: "Dan Hild"
+      person_id: "20662"
   orchestra: []
   replacements: []
 box_office:
@@ -213,11 +284,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -253,7 +321,8 @@ The Lady from Dubuque is a play by Edward Albee, which premiered on Broadway in 
 | Field | Value |
 | --- | --- |
 | Opened | 1980-01-31 |
-| Previewed from | — |
+| Previewed from | 1980-01-25 |
+| Previews | 8 |
 | Closed | 1980-02-09 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -286,7 +355,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carol; Jo; Lucinda | Carol Potter | Understudy/Swing |
+| Edgar; Fred; Sam | Paul Vincent | Understudy/Swing |
+| Elizabeth | M'el Dowd | Understudy/Swing |
+| Oscar | Keith David | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -296,6 +374,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 | fight director | Erik Frederickson |
 
@@ -303,6 +382,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Falabella |
+| Hair Stylist | Gerry Leddy |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Rouben Ter Arutunian |
 | costume designer | John Falabella |
 | lighting designer | Richard Nelson |
 | scenic designer | Rouben Ter Arutunian |
@@ -311,6 +394,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Leslie Srager |
+| Company Manager | Michael Kasdan |
+| General Manager | Soloway  Francis |
+| General Press Representative | Jan Greenberg, Shirley Herz |
+| Press Representative | Bruce Cohen, Sam Rudy |
+| Producer | Hale Matthews, Lester Osterman Jr., Marc Howard, Richard Barr, Roger Berlind, Spencer H Berlin |
 | advertising | Ash  LeDonne |
 | associate producer | Leslie Srager |
 | company manager | Michael Kasdan |
@@ -323,6 +413,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dan Hild |
+| Stage Manager | Julia Gillett |
 | assistant stage manager | Dan Hild |
 | stage manager | Julia Gillett |
 
@@ -334,6 +426,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Direction | Erik Frederickson |
+| Miss Worth's Costume | Pauline Trigère |
+| Photographer | Martha Swope |
+| Writer | Edward Albee |
 | playwright | Edward Albee |
 | production photographer | Martha Swope |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -365,14 +461,12 @@ Elizabeth's curtain lines, quoted above, typify the Pirandellian style of the pl
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

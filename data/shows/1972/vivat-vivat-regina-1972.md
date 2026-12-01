@@ -13,7 +13,7 @@ dates:
   opening: "1972-01-20"
   closing: "1972-04-29"
 counts:
-  previews: null
+  previews: 3
   performances: 116
   intermissions: 0
 runtime_minutes: null
@@ -205,12 +205,166 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cleric; Francois II; Ormiston"
+      performer: "Norman Allen"
+      person_id: "85353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Rizzio; Pope"
+      performer: "Gaetano Bongiovanni"
+      person_id: "37492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal of Lorraine; Sir Francis Walsingham"
+      performer: "John Devlin"
+      person_id: "57267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner; Tala"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine de Medici; First Court Lady"
+      performer: "Diana Kirkwood"
+      person_id: "23288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bagpiper; Jailer; One of the Courtiers, Lairds, Clerks, Servants, etc."
+      performer: "Randy Levey"
+      person_id: "91379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brewer; Jailer; One of the Courtiers, Lairds, Clerks, Servants, etc."
+      performer: "Stephen Macht"
+      person_id: "101332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop of Durham; Lord Mor"
+      performer: "Don McHenry"
+      person_id: "24041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Morton"
+      performer: "Stephen Scott"
+      person_id: "pbp-stephenscott"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Courtiers, Lairds, Clerks, Servants, etc.; Philip II"
+      performer: "Brian Sturdivant"
+      person_id: "12958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Courtiers, Lairds, Clerks, Servants, etc.; Ruthven"
+      performer: "Ian Sullivan"
+      person_id: "47960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; One of the Courtiers, Lairds, Clerks, Servants, etc.; Scots Archibishop"
+      performer: "Theodore Tenley"
+      person_id: "104204"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "de Quadra"
+      performer: "Norman Allen"
+      person_id: "85353"
+      covers: null
+      start: null
+      end: null
+    - character: "John Knox; William Cecil"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleric; David Rizzio; Francois II; Ormiston; Pope"
+      performer: "John Handy"
+      person_id: "57653"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Morton"
+      performer: "Joseph Hill"
+      person_id: "59672"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth I"
+      performer: "Diana Kirkwood"
+      person_id: "23288"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleric; Francois II; Ormiston"
+      performer: "Randy Levey"
+      person_id: "91379"
+      covers: null
+      start: null
+      end: null
+    - character: "Cardinal of Lorraine; Sir Francis Walsingham"
+      performer: "Stephen Macht"
+      person_id: "101332"
+      covers: null
+      start: null
+      end: null
+    - character: "Claud Nau"
+      performer: "Don McHenry"
+      person_id: "24041"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Queen of Scots"
+      performer: "Jane Singer"
+      person_id: "52758"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Darnley; Robert Dudley"
+      performer: "Brian Sturdivant"
+      person_id: "12958"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Bothwell"
+      performer: "Ian Sullivan"
+      person_id: "47960"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Peter Dews"
+      person_id: "89109"
+    - department: "direction"
+      role: "Director"
       name: "Peter Dews"
       person_id: "89109"
     - department: "design"
@@ -219,6 +373,14 @@ people:
       person_id: "14402"
     - department: "design"
       role: "lighting designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Lighting Design"
       name: "Lloyd Burlingame"
       person_id: "68218"
   producers:
@@ -231,6 +393,15 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
   crew:
     - role: "stage manager"
       name: "John Handy"
@@ -238,8 +409,18 @@ people:
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Cullum"
+      person_id: "57195"
+      character: "Lord Bothwell"
 box_office:
   source: null
   first_week: null
@@ -329,11 +510,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -376,6 +555,7 @@ Eileen Atkins played Elizabeth in the play's British and American debuts. Bolt's
 | --- | --- |
 | Opened | 1972-01-20 |
 | Previewed from | — |
+| Previews | 3 |
 | Closed | 1972-04-29 |
 | Performances | 116 |
 | Intermissions | 0 |
@@ -392,13 +572,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bagpiper | Randy Levey |
+| Bagpiper; Jailer; One of the Courtiers, Lairds, Clerks, Servants, etc. | Randy Levey |
+| Bishop of Durham; Lord Mor | Don McHenry |
 | Brewer | Stephen Macht |
+| Brewer; Jailer; One of the Courtiers, Lairds, Clerks, Servants, etc. | Stephen Macht |
 | Cardinal of Lorraine | John Devlin |
+| Cardinal of Lorraine; Sir Francis Walsingham | John Devlin |
 | Catherine de Medici | Diana Kirkwood |
+| Catherine de Medici; First Court Lady | Diana Kirkwood |
 | Claud Nau | Ralph Clanton |
 | Cleric | John Handy |
+| Cleric; Francois II; Ormiston | Norman Allen |
+| David Rizzio; Pope | Gaetano Bongiovanni |
 | Davison | Noel Craig |
 | de Quadra | Dillon Evans |
+| Doctor; One of the Courtiers, Lairds, Clerks, Servants, etc.; Scots Archibishop | Theodore Tenley |
 | Elizabeth I | Eileen Atkins |
 | John Knox | Alexander Scourby |
 | Lindsey | Joseph Hill |
@@ -406,12 +594,16 @@ No pre-Broadway engagement recorded.
 | Lord Darnley | Peter Coffield |
 | Lord Mor | Don McHenry |
 | Lord Morton | "i" Stephen Scott |
+| Lord Morton | Stephen Scott |
 | Mary Queen of Scots | Claire Bloom |
 | One of the Courtiers, Lairds, Clerks, Servants, etc. | Theodore Tenley |
 | One of the Courtiers, Lairds, Clerks, Servants, etc. | Brian Sturdivant |
+| One of the Courtiers, Lairds, Clerks, Servants, etc.; Philip II | Brian Sturdivant |
+| One of the Courtiers, Lairds, Clerks, Servants, etc.; Ruthven | Ian Sullivan |
 | Ormiston | Norman Allen |
 | Pope | Gaetano Bongiovanni |
 | Prisoner | Ralph Drischell |
+| Prisoner; Tala | Ralph Drischell |
 | Robert Dudley | Robert Elston |
 | Ruthven | Ian Sullivan |
 | Second Court Lady | Jane Singer |
@@ -421,7 +613,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cardinal of Lorraine; Sir Francis Walsingham | Stephen Macht | Understudy/Swing |
+| Claud Nau | Don McHenry | Understudy/Swing |
+| Cleric; David Rizzio; Francois II; Ormiston; Pope | John Handy | Understudy/Swing |
+| Cleric; Francois II; Ormiston | Randy Levey | Understudy/Swing |
+| Elizabeth I | Diana Kirkwood | Understudy/Swing |
+| John Knox; William Cecil | Ralph Drischell | Understudy/Swing |
+| Lord Bothwell | Ian Sullivan | Understudy/Swing |
+| Lord Darnley; Robert Dudley | Brian Sturdivant | Understudy/Swing |
+| Lord Morton | Joseph Hill | Understudy/Swing |
+| Mary Queen of Scots | Jane Singer | Understudy/Swing |
+| de Quadra | Norman Allen | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lord Bothwell | John Cullum | Replacement Performer |
 
 ## Music
 
@@ -431,12 +641,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Dews |
 | director | Peter Dews |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Lloyd Burlingame |
+| Scenic Design | Carl Toms |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | Carl Toms |
 
@@ -444,6 +657,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Liff |
+| Press Representative | Arthur Cantor, Ellen Levene |
+| Producer | Arthur Cantor, David Merrick |
 | associate producer | Samuel Liff |
 | press representative | Ellen Levene |
 | producer | David Merrick |
@@ -453,6 +669,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | John Handy |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
 
@@ -464,6 +682,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | H.M. Tennent, Ltd. |
+| Writer | Robert Bolt |
 | playwright | Robert Bolt |
 
 ## Box Office
@@ -494,14 +714,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

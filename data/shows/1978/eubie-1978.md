@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-09-14"
   opening: "1978-09-20"
   closing: "1979-10-07"
 counts:
-  previews: null
+  previews: 7
   performances: 439
   intermissions: 1
 runtime_minutes: null
@@ -170,7 +170,97 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Deborah Burrell"
+      person_id: "22667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Winston DeWitt Hemsley"
+      person_id: "112041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Jackson"
+      person_id: "21882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenifer Lewis"
+      person_id: "54408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gail Nelson"
+      person_id: "37530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Teresa Burrell"
+      person_id: "103435"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Deborah Burrell"
+      person_id: "22667"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Skip Cunningham"
+      person_id: "100381"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Leslie Dockery"
+      person_id: "66676"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "David Jackson"
+      person_id: "21882"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Nathan Jennings Jr."
+      person_id: "83926"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Jenifer Lewis"
+      person_id: "54408"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Carol Lynn Maillard"
+      person_id: "14775"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Bernard J Marsh"
+      person_id: "9619"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -194,6 +284,30 @@ people:
       role: "musical director"
       name: "Vicki Carter"
       person_id: "107093"
+    - department: "music"
+      role: "Musical Director"
+      name: "Vicki Carter"
+      person_id: "107093"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Frank Anderson"
+      person_id: "35176"
+    - department: "music"
+      role: "Lyricist"
+      name: "Johnny Brandon"
+      person_id: "pbp-johnnybrandon"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Neal Tate"
+      person_id: "84021"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Danny Holgate"
+      person_id: "21177"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Chapman Roberts"
+      person_id: "15817"
     - department: "direction"
       role: "choreographer"
       name: "Billy Wilson"
@@ -202,6 +316,18 @@ people:
       role: "director"
       name: "Julianne Boyd"
       person_id: "61126"
+    - department: "direction"
+      role: "Director"
+      name: "Julianne Boyd"
+      person_id: "61126"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Billy Wilson"
+      person_id: "11637"
+    - department: "direction"
+      role: "Choreography and Tap Choreography"
+      name: "Henry LeTang"
+      person_id: "46233"
     - department: "design"
       role: "costume designer"
       name: "Bernard Johnson"
@@ -218,6 +344,22 @@ people:
       role: "lighting designer"
       name: "William Mintzer"
       person_id: "111188"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bernard Johnson"
+      person_id: "9623"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Mintzer"
+      person_id: "111188"
+    - department: "design"
+      role: "Sound Design"
+      name: "Lou Gonzales"
+      person_id: "68889"
   producers:
     - role: "producer"
       name: "Ashton Springer"
@@ -228,11 +370,26 @@ people:
     - role: "associate producer"
       name: "John N. Hart Jr."
       person_id: "58220"
+    - role: "Producer"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "Associate Producer"
+      name: "John N. Hart Jr."
+      person_id: "58220"
+    - role: "Associate Producer"
+      name: "James Reese Europe"
+      person_id: "52080"
   crew:
     - role: "production stage manager"
       name: "Donald Christy"
       person_id: "24202"
     - role: "stage manager"
+      name: "Harrison Avery"
+      person_id: "43666"
+    - role: "Production Stage Manager"
+      name: "Donald Christy"
+      person_id: "24202"
+    - role: "Stage Manager"
       name: "Harrison Avery"
       person_id: "43666"
   orchestra:
@@ -263,6 +420,42 @@ people:
     - instrument: "saxophone, clarinet, flute"
       performer: "Zane Paul"
       person_id: "112517"
+      chair: null
+    - instrument: "Piano"
+      performer: "Vicki Carter"
+      person_id: "107093"
+      chair: null
+    - instrument: "Piano"
+      performer: "Frank Anderson"
+      person_id: "35176"
+      chair: null
+    - instrument: "Bass, Tuba"
+      performer: "Gregory Maker"
+      person_id: "41989"
+      chair: null
+    - instrument: "Drums"
+      performer: "Percy Brice"
+      person_id: "88837"
+      chair: null
+    - instrument: "Guitar-Harmonica, Banjo, Flute"
+      performer: "Rudy Stevenson"
+      person_id: "96827"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Ernest Royal"
+      person_id: "31573"
+      chair: null
+    - instrument: "Saxophone, Clarinet, Flute"
+      performer: "Zane Paul Zacharoff"
+      person_id: "112518"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Arthur Hamilton"
+      person_id: "7046"
+      chair: null
+    - instrument: "Trumpet, Flugel Horn"
+      performer: "EV Perry"
+      person_id: "26320"
       chair: null
   replacements: []
 box_office:
@@ -339,11 +532,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -379,7 +569,8 @@ Eubie! is a revue featuring the jazz and ragtime music of composer Eubie Blake, 
 | Field | Value |
 | --- | --- |
 | Opened | 1978-09-20 |
-| Previewed from | — |
+| Previewed from | 1978-09-14 |
+| Previews | 7 |
 | Closed | 1979-10-07 |
 | Performances | 439 |
 | Intermissions | 1 |
@@ -396,6 +587,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Skip Cunningham |
+| Performer | Teresa Burrell |
 | Performer | Terry Burrell |
 | Performer | Carol Lynn Maillard |
 | Performer | Alaina Reed |
@@ -415,17 +607,41 @@ No pre-Broadway engagement recorded.
 | Performer | Mel Johnson Jr. |
 | Performer | Nathan Jennings Jr. |
 | Performer | Bernard J Marsh |
+| Unnamed role | Winston DeWitt Hemsley |
+| Unnamed role | David Jackson |
+| Unnamed role | Deborah Burrell |
+| Unnamed role | Gail Nelson |
+| Unnamed role | Jenifer Lewis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Skip Cunningham | Understudy/Swing |
+| Understudy | Carol Lynn Maillard | Understudy/Swing |
+| Understudy | David Jackson | Understudy/Swing |
+| Understudy | Deborah Burrell | Understudy/Swing |
+| Understudy | Jenifer Lewis | Understudy/Swing |
+| Understudy | Leslie Dockery | Understudy/Swing |
+| Understudy | Nathan Jennings Jr. | Understudy/Swing |
+| Understudy | Bernard J Marsh | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Frank Anderson |
+| Choral Arrangements | Chapman Roberts |
+| Lyricist | Johnny Brandon |
+| Music Orchestrations | Neal Tate |
+| Musical Director | Vicki Carter |
+| Musical Supervisor | Danny Holgate |
 | composer | Eubie Blake |
 | lyricist | Noble Sissle |
 | music arranger | Danny Holgate |
@@ -436,6 +652,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Billy Wilson |
+| Choreography and Tap Choreography | Henry LeTang |
+| Director | Julianne Boyd |
 | choreographer | Billy Wilson |
 | director | Julianne Boyd |
 
@@ -443,6 +662,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bernard Johnson |
+| Lighting Design | William Mintzer |
+| Scenic Design | Karl Eigsti |
+| Sound Design | Lou Gonzales |
 | costume designer | Bernard Johnson |
 | lighting designer | William Mintzer |
 | scenic designer | Karl Eigsti |
@@ -452,6 +675,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | James Reese Europe, John N. Hart Jr. |
+| Press Representative | Francine L Trevens, Max Eisen |
+| Producer | Ashton Springer |
 | associate producer | John N. Hart Jr. |
 | company manager | Sheila R Phillips |
 | press representative | Max Eisen |
@@ -462,6 +688,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Donald Christy |
+| Stage Manager | Harrison Avery |
 | production stage manager | Donald Christy |
 | stage manager | Harrison Avery |
 
@@ -469,6 +697,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass, Tuba | Gregory Maker |
+| Drums | Percy Brice |
+| Guitar-Harmonica, Banjo, Flute | Rudy Stevenson |
+| Lead Trumpet | Ernest Royal |
+| Piano | Frank Anderson, Vicki Carter |
+| Saxophone, Clarinet, Flute | Zane Paul Zacharoff |
+| Trombone | Arthur Hamilton |
+| Trumpet, Flugel Horn | EV Perry |
 | bass, tuba | Gregory Maker |
 | drums | Percy Brice |
 | guitar-harmonica, banjo, flute | Rudy Stevenson |
@@ -481,6 +717,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Julianne Boyd |
+| Conducted | Vicki Carter |
+| Lyrics | Andy Razaf, FE Miller, Noble Sissle |
+| Music | Eubie Blake |
+| Music Arrangements | Danny Holgate |
+| Produced In Association With | Frank C Pierson |
+| Produced in Association With | Jay J. Cohen |
+| Production Supervisor | Ron Abbott |
 | conceiver | Julianne Boyd |
 | production supervisor | Ron Abbott |
 
@@ -510,14 +754,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

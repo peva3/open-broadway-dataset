@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1954-04-26"
       end: "1954-05-08"
@@ -36,6 +36,9 @@ people:
   creative: []
   producers:
     - role: "producer"
+      name: "Charles E Green"
+      person_id: "16223"
+    - role: "Producer"
       name: "Charles E Green"
       person_id: "16223"
   crew: []
@@ -97,7 +100,7 @@ sources:
 
 # Jose Greco
 
-*Original production · opened 26 April 1954 at the Broadway Theatre (Broadway), New York*
+*Original production · opened 26 April 1954 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -105,11 +108,12 @@ sources:
 | --- | --- |
 | Opened | 1954-04-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-05-08 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -123,6 +127,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -140,6 +148,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles E Green |
 | producer | Charles E Green |
 
 ## Stage Crew

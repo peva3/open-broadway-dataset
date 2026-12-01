@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-06-04"
-  closing: null
+  closing: "1930-10-25"
 counts:
   previews: null
   performances: 158
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1930-06-04"
-      end: null
+      end: "1930-10-25"
       note: null
   pre_broadway:
     flagged: false
@@ -240,6 +240,160 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Alice Bankert"
+      person_id: "3142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Brown"
+      person_id: "75632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Donald Burr"
+      person_id: "24188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Neal Caldwell"
+      person_id: "84006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Katherine Carrington"
+      person_id: "62221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Irene Carroll"
+      person_id: "48406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Albert J Carroll"
+      person_id: "2123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anna Marie Cotter"
+      person_id: "5630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anne Delphin"
+      person_id: "5801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Niela Goodelle"
+      person_id: "84806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Holbrook"
+      person_id: "110863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert La Branch"
+      person_id: "94372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sylvia Miller"
+      person_id: "102694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mildred Muller"
+      person_id: "79837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosalind Russell"
+      person_id: "95989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Louis M Simon"
+      person_id: "69179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edgar Stehli"
+      person_id: "26954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dot Stemme"
+      person_id: "25544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Emily Thompson"
+      person_id: "30796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Doris Vinton"
+      person_id: "24766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kathleen Whitcomb"
+      person_id: "62564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Viola Wilson"
+      person_id: "107611"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -260,6 +414,10 @@ people:
       role: "assistant choreographer"
       name: "Stella Bloch"
       person_id: "101038"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Loeb"
+      person_id: "89777"
     - department: "design"
       role: "scenic designer"
       name: "Kate Drain Lawson"
@@ -272,6 +430,9 @@ people:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -308,7 +469,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -338,12 +498,13 @@ sources:
 | --- | --- |
 | Opened | 1930-06-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-10-25 |
 | Performances | 158 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -354,33 +515,55 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Sterling Holloway |
+| Performer | Sylvia Miller |
 | Performer | Thelma Tipson |
 | Performer | Theodore Fetter |
 | Performer | Velma Vavra |
+| Performer | Viola Wilson |
+| Performer | William Holbrook |
 | Performer | William Tannen |
 | Performer | Cynthia Rodgers |
 | Performer | Albert Carroll |
+| Performer | Albert J Carroll |
+| Performer | Donald Burr |
 | Performer | Donald Stewart |
+| Performer | Doris Vinton |
+| Performer | Dot Stemme |
+| Performer | Edgar Stehli |
 | Performer | Edith Meiser |
 | Performer | Edith Sheldon |
 | Performer | Edwin Gilcher |
+| Performer | Emily Thompson |
+| Performer | Alice Bankert |
 | Performer | Eve Latour |
 | Performer | Florentine Sherman |
 | Performer | Ginger Meehan |
 | Performer | Hildegarde Halliday |
 | Performer | Imogene Coca |
+| Performer | Irene Carroll |
 | Performer | James Norris |
 | Performer | Jane Sherman |
 | Performer | Jo Meyers |
+| Performer | Anna Marie Cotter |
+| Performer | Anne Delphin |
 | Performer | Kate Drain Lawson |
+| Performer | Katherine Carrington |
+| Performer | Kathleen Whitcomb |
+| Performer | Louis M Simon |
+| Performer | Mary Brown |
 | Performer | Micky Burton |
 | Performer | Midge Sidney |
+| Performer | Mildred Muller |
 | Performer | Nan Blackstone |
+| Performer | Neal Caldwell |
+| Performer | Niela Goodelle |
 | Performer | Otto Hulett |
 | Performer | Philip Loeb |
 | Performer | Polly Rose |
 | Performer | Ray Heatherton |
+| Performer | Robert La Branch |
 | Performer | Roger Stearns |
+| Performer | Rosalind Russell |
 | Performer | Ruth Chorpenning |
 | Performer | Ruth Montague |
 
@@ -389,6 +572,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -400,6 +587,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Loeb |
 | assistant choreographer | Stella Bloch |
 | choreographer | Olin Howard |
 | director | Philip Loeb |
@@ -415,6 +603,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -449,7 +638,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

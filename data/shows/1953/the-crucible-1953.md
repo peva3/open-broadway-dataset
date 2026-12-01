@@ -177,10 +177,60 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Philip Coolidge"
+      person_id: "89693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend John Hale"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tituba"
+      performer: "Jacqueline Ghant Andre"
+      person_id: "50954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ann Putnam"
+      performer: "Jane Hoffman"
+      person_id: "52617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giles Corey"
+      performer: "Joseph F Sweeney"
+      person_id: "59585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Claudia McNeil"
+      person_id: "18851"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Lullaby Composer"
+      name: "Ann Ronell"
+      person_id: "5400"
+    - department: "music"
+      role: "Hymn Composer"
+      name: "Alex Miller"
+      person_id: "pbp-alexmiller"
     - department: "direction"
       role: "director (staging)"
       name: "Jed Harris"
@@ -189,6 +239,10 @@ people:
       role: "assistant to the director"
       name: "Shirley Berick"
       person_id: "99888"
+    - department: "direction"
+      role: "Staging"
+      name: "Jed Harris"
+      person_id: "54127"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -197,8 +251,19 @@ people:
       role: "costume designer"
       name: "Edith Lutyens"
       person_id: "27129"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edith Lutyens"
+      person_id: "27129"
   producers:
     - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
@@ -211,8 +276,52 @@ people:
     - role: "stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "Production Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Stage Manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+    - role: "Assistant Stage Manager"
+      name: "Donald Marye"
+      person_id: "24321"
+    - role: "Assistant Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Cloris Leachman"
+      person_id: "19193"
+      character: "Abigail Williams"
+    - role: "Replacement Performer"
+      name: "Judy Ratner"
+      person_id: "60810"
+      character: "Betty Parris"
+    - role: "Replacement Performer"
+      name: "Maureen Stapleton"
+      person_id: "77092"
+      character: "Elizabeth Proctor"
+    - role: "Replacement Performer"
+      name: "Leonard Patrick"
+      person_id: "66432"
+      character: "Hopkins"
+    - role: "Replacement Performer"
+      name: "Donald Marye"
+      person_id: "24321"
+      character: "Judge Hawthorne"
+    - role: "Replacement Performer"
+      name: "Madeleine Sherwood"
+      person_id: "71277"
+      character: "Mercy Lewis"
+    - role: "Replacement Performer"
+      name: "Nell Harrison"
+      person_id: "84216"
+      character: "Rebecca Nurse"
+    - role: "Replacement Performer"
+      name: "Harry Young"
+      person_id: "44530"
+      character: "Reverend Samuel Parris"
 box_office:
   source: null
   first_week: null
@@ -329,6 +438,7 @@ The play was first performed at the Martin Beck Theatre on Broadway on January 2
 | --- | --- |
 | Opened | 1953-01-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-07-11 |
 | Performances | 197 |
 | Intermissions | 0 |
@@ -351,6 +461,7 @@ No pre-Broadway engagement recorded.
 | Elizabeth Proctor | Beatrice Straight |
 | Ezekiel Cheever | Don McHenry |
 | Francis Nurse | Graham Velsey |
+| Giles Corey | Joseph F Sweeney |
 | Giles Corey | Joseph Sweeney |
 | Hopkins | Donald Marye |
 | John Proctor | Arthur Kennedy |
@@ -358,13 +469,18 @@ No pre-Broadway engagement recorded.
 | Judge Hawthorne | Philip Coolidge |
 | Mary Warren | Jenny Egan |
 | Mercy Lewis | Dorothy Jolliffe |
+| Mrs. Ann Putnam | Jane Hoffman |
+| Performer | Claudia McNeil |
 | Rebecca Nurse | Jean Adair |
 | Reverend John Hale | E G Marshall |
+| Reverend John Hale | EG Marshall |
 | Reverend Samuel Parris | Fred Stewart |
 | Sarah Good | Adele Fortin |
 | Susanna Walcott | Barbara Stanton |
 | Thomas Putnam | Raymond Bramley |
 | Tituba | Jacqueline Andre |
+| Tituba | Jacqueline Ghant Andre |
+| Unnamed role | Philip Coolidge |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -372,14 +488,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abigail Williams | Cloris Leachman | Replacement Performer |
+| Betty Parris | Judy Ratner | Replacement Performer |
+| Elizabeth Proctor | Maureen Stapleton | Replacement Performer |
+| Hopkins | Leonard Patrick | Replacement Performer |
+| Judge Hawthorne | Donald Marye | Replacement Performer |
+| Mercy Lewis | Madeleine Sherwood | Replacement Performer |
+| Rebecca Nurse | Nell Harrison | Replacement Performer |
+| Reverend Samuel Parris | Harry Young | Replacement Performer |
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Hymn Composer | Alex Miller |
+| Lullaby Composer | Ann Ronell |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Jed Harris |
 | assistant to the director | Shirley Berick |
 | director (staging) | Jed Harris |
 
@@ -387,6 +520,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edith Lutyens |
+| Scenic Design | Boris Aronson |
 | costume designer | Edith Lutyens |
 | scenic designer | Boris Aronson |
 
@@ -394,6 +529,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Jack Schlissel |
+| Casting | Jane Broder |
+| Company Manager | Sam Handelsman, Tom Powers |
+| General Manager | Louis A Lotito |
+| Press Representative | James D Proctor, Merle Debuskey |
+| Producer | Kermit Bloomgarden |
 | business manager | Jack Schlissel |
 | casting | Jane Broder |
 | company manager | SM Handelsman |
@@ -405,6 +546,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donald Marye, Harry Young |
+| Production Stage Manager | Del Hughes |
+| Stage Manager | Leonard Patrick |
 | assistant stage manager | Harry Young |
 | production stage manager | Del Hughes |
 | stage manager | Leonard Patrick |
@@ -417,6 +561,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Miller |
 | assistant to edith lutyens | Evelyn Erb |
 | assistant to mr. aronson | Lisa Jalowetz |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

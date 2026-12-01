@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-11-14"
   opening: "1986-11-24"
   closing: "1987-01-03"
 counts:
@@ -261,7 +261,216 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Patti-Lynn Bird"
+      performer: "Marianna Allen"
+      person_id: "73267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robin Gibson"
+      performer: "Anne Marie Bobby"
+      person_id: "5863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddy"
+      performer: "Andrew Cassese"
+      person_id: "4671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandra-Kay Macaffee"
+      performer: "Veanne Cox"
+      person_id: "106769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gina Minelli"
+      performer: "Donna Marie Asbury"
+      person_id: "pbp-donnamarieasbury"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge; Robin's mom; Volunteer"
+      performer: "Laura Gardner"
+      person_id: "64908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valerie Sherman"
+      performer: "Lauren Goler"
+      person_id: "65070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda Lee"
+      performer: "Valerie Lau Kee"
+      person_id: "106605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debralee Davis"
+      performer: "Andrea Leigh Smith"
+      person_id: "4589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanne Marshall; Kate Gardner"
+      performer: "Mia Malm"
+      person_id: "78378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Bob Freelander"
+      performer: "Jeff McCarthy"
+      person_id: "54203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connie-Sue Whipple"
+      performer: "Cindy Oakes"
+      person_id: "18266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy French"
+      performer: "Michael O'Gorman"
+      person_id: "79022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria Gonzales"
+      performer: "Cheryl Ann Rossi"
+      person_id: "17523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dana Simpson"
+      performer: "Renée Veneziale"
+      person_id: "92274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda DiCarlo Freelander"
+      performer: "Marsha Waterbury"
+      person_id: "74962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge; Photographer; Volunteer"
+      performer: "KC Wilson"
+      person_id: "61671"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Tommy French"
+      performer: "Michael Bologna"
+      person_id: "78480"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Robin Gibson; Sandra-Kay Macaffee"
+      performer: "Susan Dow"
+      person_id: "102070"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Linda Hess"
+      person_id: "67760"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Woody Howard"
+      person_id: "112114"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Brenda DiCarlo Freelander"
+      performer: "Joyce Nolen"
+      person_id: "60542"
+      covers: null
+      start: null
+      end: null
+    - character: "Robin Gibson"
+      performer: "Marianna Allen"
+      person_id: "73267"
+      covers: null
+      start: null
+      end: null
+    - character: "Doria Hudson; Maria Gonzales"
+      performer: "Donna Marie Asbury"
+      person_id: "pbp-donnamarieasbury"
+      covers: null
+      start: null
+      end: null
+    - character: "Shawn Christianson"
+      performer: "Lauren Goler"
+      person_id: "65070"
+      covers: null
+      start: null
+      end: null
+    - character: "Valerie Sherman"
+      performer: "Andrea Leigh Smith"
+      person_id: "4589"
+      covers: null
+      start: null
+      end: null
+    - character: "Valerie Sherman"
+      performer: "Mia Malm"
+      person_id: "78378"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandra-Kay Macaffee"
+      performer: "Cindy Oakes"
+      person_id: "18266"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria Gonzales"
+      performer: "Nikki Rene"
+      person_id: "84848"
+      covers: null
+      start: null
+      end: null
+    - character: "Doria Hudson; Shawn Christianson"
+      performer: "Deanna D Wells"
+      person_id: "22611"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Bob Freelander"
+      performer: "Jeffrey Wilkins"
+      person_id: "54369"
+      covers: null
+      start: null
+      end: null
+    - character: "Dale Wilson-Shears; Ted Farley"
+      performer: "KC Wilson"
+      person_id: "61671"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -285,6 +494,30 @@ people:
       role: "associate conductor"
       name: "Ronald Melrose"
       person_id: "95783"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Richard Hazard"
+      person_id: "pbp-richardhazard"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Torrie Zito"
+      person_id: "106016"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "direction"
       role: "director"
       name: "Howard Ashman"
@@ -297,6 +530,22 @@ people:
       role: "choreographer (musical staging)"
       name: "Mary Kyte"
       person_id: "75965"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Ashman"
+      person_id: "47350"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Mary Kyte"
+      person_id: "75965"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Albert Tavares"
+      person_id: "2260"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Liza Gennaro"
+      person_id: "68152"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -313,6 +562,26 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Angela Gari"
+      person_id: "4952"
   producers:
     - role: "associate producer"
       name: "Barbara Livitz"
@@ -320,6 +589,24 @@ people:
     - role: "producer"
       name: "Sidney L Shlenker"
       person_id: "100119"
+    - role: "Producer"
+      name: "Lawrence Gordon"
+      person_id: "pbp-lawrencegordon"
+    - role: "Producer"
+      name: "Richard M Kagan"
+      person_id: "92938"
+    - role: "Producer"
+      name: "Sidney Shlenker"
+      person_id: "100172"
+    - role: "Associate Producer"
+      name: "Barbara Livitz"
+      person_id: "8294"
+    - role: "Associate Producer"
+      name: "Ronald Balser"
+      person_id: "pbp-ronaldbalser"
+    - role: "Associate Producer"
+      name: "Barbara Balser"
+      person_id: "pbp-barbarabalser"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -330,6 +617,18 @@ people:
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
+    - role: "Assistant Stage Manager"
+      name: "Paul Mills Holmes"
+      person_id: "87848"
+    - role: "Assistant Stage Manager"
+      name: "Betsy Nicholson"
+      person_id: "10400"
   orchestra: []
   replacements: []
 box_office:
@@ -415,11 +714,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -457,7 +754,8 @@ Smile is a musical about a fictitious beauty pageant in California, with music b
 | Field | Value |
 | --- | --- |
 | Opened | 1986-11-24 |
-| Previewed from | — |
+| Previewed from | 1986-11-14 |
+| Previews | unknown |
 | Closed | 1987-01-03 |
 | Performances | 48 |
 | Intermissions | 1 |
@@ -473,23 +771,36 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Big Bob Freelander | Jeff McCarthy |
 | Big Bob Freelander (Adult) | Jeff McCarthy |
+| Brenda DiCarlo Freelander | Marsha Waterbury |
 | Brenda DiCarlo Freelander (Adult) | Marsha Waterbury |
 | Carol | Ruth Williamson |
+| Connie-Sue Whipple | Cindy Oakes |
 | Connie-Sue Whipple (Contestant: Visalia) | Cindy Oakes |
 | Cookie Wilson | Nikki Rene |
 | Dale Wilson-Shears | Richard Woods |
+| Dana Simpson | Renée Veneziale |
 | Dana Simpson (Contestant: Sausalito) | Renée Veneziale |
+| Debralee Davis | Andrea Leigh Smith |
 | Debralee Davis (Contestant: Eureka) | Andrea Leigh Smith |
 | Doria Hudson | Jodi Benson |
+| Freddy | Andrew Cassese |
 | Freddy (Kid) | Andrew Cassese |
 | Gina Minelli | Donna Marie Elio |
+| Gina Minelli | Donna Marie Asbury |
 | Heidi Anderson | Deanna D Wells |
 | Joanne Marshall | Mia Malm |
+| Joanne Marshall; Kate Gardner | Mia Malm |
+| Judge; Photographer; Volunteer | KC Wilson |
+| Judge; Robin's mom; Volunteer | Laura Gardner |
 | Kimberly Lyons | Julie Tussey |
+| Linda Lee | Valerie Lau Kee |
 | Linda Lee (Contestant: San Francisco) | Valerie Lau Kee |
 | Little Bob Freelander | Tommy Daggett |
+| Maria Gonzales | Cheryl Ann Rossi |
 | Maria Gonzales (Contestant: Salinas) | Cheryl Ann Rossi |
+| Patti-Lynn Bird | Marianna Allen |
 | Patti-Lynn Bird (Contestant: El Centro) | Mana Allen |
 | Performer | Susan Dow |
 | Performer | Woody Howard |
@@ -497,12 +808,16 @@ No pre-Broadway engagement recorded.
 | Performer | Linda Hess |
 | Performer | Michael Bologna |
 | Photographer (Adult) | KC Wilson |
+| Robin Gibson | Anne Marie Bobby |
 | Robin Gibson (Contestant: Antelope Valley) | Anne Marie Bobby |
+| Sandra-Kay Macaffee | Veanne Cox |
 | Sandra-Kay Macaffee (Contestant: Bakersfield) | Veanne Cox |
 | Shawn Christianson | Tia Riebling |
 | Ted Farley | Dick Patterson |
+| Tommy French | Michael O'Gorman |
 | Tommy French (Adult) | Michael O'Gorman |
 | Tony | Jeffrey Wilkins |
+| Valerie Sherman | Lauren Goler |
 | Valerie Sherman (Contestant: Sacramento) | Lauren Goler |
 | Volunteer | K C Wilson |
 | Volunteer | Laura Gardner |
@@ -511,12 +826,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Big Bob Freelander | Jeffrey Wilkins | Understudy/Swing |
+| Dale Wilson-Shears; Ted Farley | KC Wilson | Understudy/Swing |
+| Doria Hudson; Maria Gonzales | Donna Marie Asbury | Understudy/Swing |
+| Doria Hudson; Shawn Christianson | Deanna D Wells | Understudy/Swing |
+| Maria Gonzales | Nikki Rene | Understudy/Swing |
+| Robin Gibson | Marianna Allen | Understudy/Swing |
+| Sandra-Kay Macaffee | Cindy Oakes | Understudy/Swing |
+| Shawn Christianson | Lauren Goler | Understudy/Swing |
+| Swing | Woody Howard | Understudy/Swing |
+| Swing | Linda Hess | Understudy/Swing |
+| Swing; Brenda DiCarlo Freelander | Joyce Nolen | Understudy/Swing |
+| Swing; Robin Gibson; Sandra-Kay Macaffee | Susan Dow | Understudy/Swing |
+| Swing; Tommy French | Michael Bologna | Understudy/Swing |
+| Valerie Sherman | Andrea Leigh Smith | Understudy/Swing |
+| Valerie Sherman | Mia Malm | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Bill Byers, Richard Hazard, Sid Ramin, Torrie Zito |
+| Musical Director | Paul Gemignani |
+| Vocal Arrangements | Buster Davis |
 | associate conductor | Ronald Melrose |
 | composer | Marvin Hamlisch |
 | lyricist | Carolyn Leigh |
@@ -527,6 +865,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Liza Gennaro |
+| Assistant Director | Albert Tavares |
+| Director | Howard Ashman |
+| Musical Staging | Mary Kyte |
 | assistant choreographer | Liza Gennaro Evans |
 | choreographer (musical staging) | Mary Kyte |
 | director | Howard Ashman |
@@ -535,6 +877,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Hair Design | Angela Gari |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Douglas W Schmidt |
+| Sound Design | Otts Munderloh |
 | costume designer | William Ivey Long |
 | hair designer | Angela Gari |
 | poster designer | Jeffrey Adams |
@@ -544,6 +891,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
+| Associate Producer | Barbara Balser, Barbara Livitz, Ronald Balser |
+| Casting | Albert Tavares |
+| Company Manager | Roger Alan Gindi |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Lawrence Gordon, Richard M Kagan, Sidney Shlenker |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Barbara Livitz |
 | casting | Albert Tavares |
@@ -556,6 +910,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Betsy Nicholson, Paul Mills Holmes |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Ruth E Rinklin |
 | assistant stage manager | Betsy Nicholson |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
@@ -568,6 +925,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the screenplay | Jerry Belson |
+| Book | Howard Ashman |
+| Dance Captain | Liza Gennaro |
+| Lyrics | Howard Ashman |
+| Music | Marvin Hamlisch |
+| Orchestra | Al Hunt, Andy Drelles, Ann Yarbrough, Anthony Cecere, Brian O'Flaherty, Caryl Paisner, Clarissa Howell, Dean Plank, Dennis Elliott, Eileen Folson, Eugene Scholtens, Francis Bonny, Jack Gale, John Beal, John J Moses, Les Scott, Lorraine Wolf, Marilyn Reynolds, Michael Berkowitz, Nicholas Cerrato, Ron Melrose, Ronald Sell, Steve Marzullo, Steve Uscher |
+| Technical Supervisor | Theatrical Services, Inc. |
 | bookwriter | Jack Heifner |
 | music contractor | Mike Berkowitz |
 | settings | Douglas W Schmidt |
@@ -612,13 +976,10 @@ Synopsis follows the plot of the revised licensed version.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

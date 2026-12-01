@@ -52,6 +52,10 @@ people:
       role: "director"
       name: "John Curry"
       person_id: "57199"
+    - department: "direction"
+      role: "Director"
+      name: "John Curry"
+      person_id: "57199"
     - department: "design"
       role: "lighting designer"
       name: "Marilyn Rennagel"
@@ -64,6 +68,22 @@ people:
       role: "scenic designer"
       name: "Tony Straiges"
       person_id: "105972"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nadine Baylis"
+      person_id: "pbp-nadinebaylis"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
   producers:
     - role: "producer"
       name: "David Singer"
@@ -71,6 +91,15 @@ people:
     - role: "producer (in association with)"
       name: "Peter Wiese"
       person_id: "89479"
+    - role: "Producer"
+      name: "Charlotte Kirk"
+      person_id: "pbp-charlottekirk"
+    - role: "Producer"
+      name: "David Singer"
+      person_id: "22292"
+    - role: "Producer"
+      name: "Cubby Downe"
+      person_id: "pbp-cubbydowne"
   crew: []
   orchestra: []
   replacements: []
@@ -136,6 +165,7 @@ sources:
 | --- | --- |
 | Opened | 1978-12-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1978-12-31 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -160,6 +190,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -168,12 +202,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Curry |
 | director | John Curry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nadine Baylis, Sara Brook |
+| Lighting Design | Marilyn Rennagel |
+| Scenic Design | Tony Straiges |
 | costume designer | Sara Brook |
 | lighting designer | Marilyn Rennagel |
 | scenic designer | Tony Straiges |
@@ -182,6 +220,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charlotte Kirk, Cubby Downe, David Singer |
 | producer | David Singer |
 | producer (in association with) | Peter Wiese |
 
@@ -195,7 +234,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced In Association With | Peter C. Wiese |
 
 ## Box Office
 

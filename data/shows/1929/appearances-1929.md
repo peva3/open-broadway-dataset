@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1929-04-01"
       end: null
@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Judge Thornton; Prologue"
+      performer: "Thaddeus Gray"
+      person_id: "103636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Sanderson; Prologue"
+      performer: "James La Curto"
+      person_id: "51775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Robinson; Prologue"
+      performer: "Robert W Smiley"
+      person_id: "94949"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +185,15 @@ people:
       role: "director"
       name: "Lee Miller"
       person_id: "65676"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Miller"
+      person_id: "65676"
   producers:
     - role: "producer"
+      name: "C Mischell Picard"
+      person_id: "13801"
+    - role: "Producer"
       name: "C Mischell Picard"
       person_id: "13801"
   crew: []
@@ -226,7 +254,7 @@ sources:
 
 # Appearances
 
-*Revival play · opened 01 April 1929 at the Hudson Theatre (Broadway), New York*
+*Revival play · opened 01 April 1929 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -234,11 +262,12 @@ sources:
 | --- | --- |
 | Opened | 1929-04-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -251,6 +280,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A.A. Andrews | Harry Bond |
 | Bailiff | Willie Meehan |
+| Carl Sanderson; Prologue | James La Curto |
 | Clerk of Court | Jerome Wise |
 | Court Stenographer | Hazel Gray |
 | Ella Buford | Sally Rutter |
@@ -261,6 +291,8 @@ No pre-Broadway engagement recorded.
 | Hiram Mathews | Harry Davis |
 | Jack Wilson | Rupert La Belle |
 | Judge Robinson | Robert W Smiley |
+| Judge Robinson; Prologue | Robert W Smiley |
+| Judge Thornton; Prologue | Thaddeus Gray |
 | Louise Thornton | Martina Martin |
 | Mrs. Thompson | Donna Pasedeloup |
 | Police Officer | Delmar Nightingale |
@@ -274,6 +306,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,6 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Miller |
 | director | Lee Miller |
 
 ## Design
@@ -292,6 +329,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | C Mischell Picard |
 | producer | C Mischell Picard |
 
 ## Stage Crew
@@ -306,6 +344,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Garland Anderson |
 | playwright | Garland Anderson |
 
 ## Box Office

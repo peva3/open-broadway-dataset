@@ -198,6 +198,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Matthew Graves"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Salesman"
+      performer: "Jesse White"
+      person_id: "55135"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,11 +220,28 @@ people:
       role: "director"
       name: "Max Reinhardt"
       person_id: "77388"
+    - department: "direction"
+      role: "Director"
+      name: "Max Reinhardt"
+      person_id: "77388"
     - department: "design"
       role: "scenic designer"
       name: "Norman Bel Geddes"
       person_id: "85359"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+  producers:
+    - role: "Producer"
+      name: "Max Reinhardt"
+      person_id: "77388"
+    - role: "Producer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - role: "Producer"
+      name: "Richard Meyers"
+      person_id: "92984"
   crew: []
   orchestra: []
   replacements: []
@@ -276,6 +307,7 @@ sources:
 | --- | --- |
 | Opened | 1943-05-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-05-22 |
 | Performances | 22 |
 | Intermissions | 0 |
@@ -308,11 +340,13 @@ No pre-Broadway engagement recorded.
 | Marie | Sara Lee Harris |
 | Mark Lowry | Edward Forbes |
 | Matthew Graves | Karl Malden |
+| Matthew Graves | Karl Malden |
 | Minister | Roy Dana Tracy |
 | Miss Gillespie | Martha Greenhouse |
 | Mr. Leverhook | William Beach |
 | Rebecca Tadlock | Geraldine Fitzgerald |
 | The Mailman | Edward Nannary |
+| The Salesman | Jesse White |
 | The Salesman | "ii" Jesse White |
 | Victor Carnrick | Millard Mitchell |
 
@@ -322,6 +356,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -330,17 +368,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Max Reinhardt |
 | director | Max Reinhardt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Norman Bel Geddes |
 | scenic designer | Norman Bel Geddes |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Max Reinhardt, Norman Bel Geddes, Richard Meyers |
 
 ## Stage Crew
 
@@ -354,6 +396,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Irwin Shaw |
 | playwright | Irwin Shaw |
 
 ## Box Office

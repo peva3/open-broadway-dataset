@@ -415,6 +415,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Child"
+      performer: "Joe Benny"
+      person_id: "56231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Irene Brown"
+      person_id: "48401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Richard Brummer"
+      person_id: "92559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hailsham"
+      performer: "Sidney Grammer"
+      person_id: "100102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Agnes Heller"
+      person_id: "1319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Harriet Irwin"
+      person_id: "43557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Dean Jenks"
+      person_id: "22575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Donna Leonard"
+      person_id: "24456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Doris Markey"
+      person_id: "24718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mélanie"
+      performer: "Yvonne Printemps"
+      person_id: "112438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord St. Marys; The Earl of Harringford"
+      performer: "George Sanders"
+      person_id: "pbp-georgesanders"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Evelyn Smith"
+      person_id: "33012"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -427,12 +511,32 @@ people:
       role: "musical director"
       name: "Victor Baravalle"
       person_id: "107128"
+    - department: "music"
+      role: "Musical Director"
+      name: "Victor Baravelle"
+      person_id: "107129"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Charles Prentice"
+      person_id: "16850"
     - department: "direction"
       role: "director"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "direction"
+      role: "Director"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "design"
       role: "scenic designer"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Costume Designer"
       name: "Gladys E Calthrop"
       person_id: "40763"
   producers:
@@ -440,6 +544,15 @@ people:
       name: "Arch Selwyn"
       person_id: "6442"
     - role: "producer"
+      name: "Charles B Cochran"
+      person_id: "15924"
+    - role: "Producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
+    - role: "Producer"
+      name: "Harold B. Franklin"
+      person_id: "pbp-haroldbfranklin"
+    - role: "Producer"
       name: "Charles B Cochran"
       person_id: "15924"
   crew: []
@@ -514,6 +627,7 @@ Conversation Piece, billed as "A Romantic Comedy with Music", is a musical writt
 | --- | --- |
 | Opened | 1934-10-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-12-08 |
 | Performances | 55 |
 | Intermissions | 1 |
@@ -532,6 +646,14 @@ No pre-Broadway engagement recorded.
 | A Tiger | Leonard Goodman |
 | Butler | Claude Farrow |
 | Butler | Leonard Michel |
+| Child | Agnes Heller |
+| Child | Dean Jenks |
+| Child | Donna Leonard |
+| Child | Doris Markey |
+| Child | Evelyn Smith |
+| Child | Harriet Irwin |
+| Child | Joe Benny |
+| Child | Richard Brummer |
 | Children | Agnes Heller |
 | Children | Dean Jenks |
 | Children | Donna Leonard |
@@ -565,6 +687,7 @@ No pre-Broadway engagement recorded.
 | Lord Doyning | Anthony Brian |
 | Lord Kenyon | Penryn Bannerman |
 | Lord Mosscrock | Edwin Underhill |
+| Lord St. Marys; The Earl of Harringford | George Sanders |
 | Male Ensemble | Albert Dudley |
 | Male Ensemble | Esmond Wilding |
 | Male Ensemble | Geoffrey Brighton |
@@ -573,10 +696,13 @@ No pre-Broadway engagement recorded.
 | Miss Goslett | Phyllis Harding |
 | Miss Mention | Dorothy Drover |
 | Mr. Amos | Alex Robertson |
+| Mr. Hailsham | Sidney Grammer |
 | Mrs. Dragon | Betty Shale |
 | Mrs. Hailsham | Sidney Grammer |
 | Mrs. Hailsham | Winifred Campbell |
+| Mélanie | Yvonne Printemps |
 | Paul, Duc de Chaucigny-Varennes | Pierre Fresnay |
+| Performer | Irene Brown |
 | Rose | Maidie Andrews |
 | Sophie Otford | Sylvia Leslie |
 | The Duchess of Beneden | Winifred Davis |
@@ -591,10 +717,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Charles Prentice |
+| Musical Director | Victor Baravelle |
 | musical director | Victor Baravalle |
 | orchestrator | Charles Prentice |
 
@@ -602,18 +734,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Noel Coward |
 | director | Noel Coward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Gladys E Calthrop |
+| Scenic Designer | Gladys E Calthrop |
 | scenic designer | Gladys E Calthrop |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arch Selwyn, Charles B Cochran, Harold B. Franklin |
 | producer | Charles B Cochran |
 | producer (in association with) | Arch Selwyn |
 
@@ -629,6 +765,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Noel Coward |
+| Miss Printemps' Costumes | House of Lanvin |
+| Music | Noel Coward |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 
 ## Box Office

@@ -13,8 +13,8 @@ dates:
   opening: "2018-04-11"
   closing: "2018-05-27"
 counts:
-  previews: null
-  performances: 0
+  previews: 23
+  performances: 54
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -107,7 +107,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Sarah Norman; Lydia"
+      performer: "Tami Lee Santimyer"
+      person_id: "103006"
+      covers: null
+      start: null
+      end: null
+    - character: "James Leeds; Mr. Franklin"
+      performer: "Matthew Jaeger"
+      person_id: "76716"
+      covers: null
+      start: null
+      end: null
+    - character: "Orin Dennis"
+      performer: "James Caverly"
+      person_id: "51325"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Norman; Edna Klein"
+      performer: "Gayle Samuels"
+      person_id: "37851"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -127,6 +151,18 @@ people:
       role: "producer (artistic director/ceo, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Kenny Leon"
+      person_id: "63500"
+    - department: "direction"
+      role: "Director of Artistic Sign Language"
+      name: "Alexandria Wailes"
+      person_id: "2785"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Siena Rafter"
+      person_id: "pbp-sienarafter"
     - department: "design"
       role: "costume designer"
       name: "Dede Ayite"
@@ -139,6 +175,50 @@ people:
       role: "lighting designer"
       name: "Mike Baldassari"
       person_id: "79566"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dede Ayite"
+      person_id: "22756"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Brandon McNeel"
+      person_id: "pbp-brandonmcneel"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Christina Cocchiara"
+      person_id: "pbp-christinacocchiara"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gertjan Houben"
+      person_id: "pbp-gertjanhouben"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Janie Bullard"
+      person_id: "pbp-janiebullard"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ben Truppin-Brown"
+      person_id: "pbp-bentruppinbrown"
   producers:
     - role: "associate producer"
       name: "Sandy Block"
@@ -155,7 +235,64 @@ people:
     - role: "executive producer"
       name: "Tamar Climan"
       person_id: "102973"
-  crew: []
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Producer"
+      name: "LHC Theatrical Development"
+      person_id: "pbp-lhctheatricaldevelopment"
+    - role: "Producer"
+      name: "Haffner-Wright Theatricals"
+      person_id: "pbp-haffnerwrighttheatricals"
+    - role: "Producer"
+      name: "Yasuhiro Kawana"
+      person_id: "112247"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Rodney Rigby"
+      person_id: "95318"
+    - role: "Producer"
+      name: "Independent Presenters Network/Albert Nocciolino"
+      person_id: "pbp-independentpresentersnetworkalbertnocciolino"
+    - role: "Producer"
+      name: "Blue Frog Productions"
+      person_id: "pbp-bluefrogproductions"
+    - role: "Producer"
+      name: "Suzanne L. Niedland"
+      person_id: "pbp-suzannelniedland"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Jhett Tolentino"
+      person_id: "55355"
+    - role: "Producer"
+      name: "Steve &amp; Paula Reynolds"
+      person_id: "pbp-steveamppaulareynolds"
+    - role: "Producer"
+      name: "Nyle DiMarco"
+      person_id: "pbp-nyledimarco"
+    - role: "Executive Producer"
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "Executive Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Associate Producer"
+      name: "Sandy Block"
+      person_id: "98530"
+    - role: "Originating Producer"
+      name: "Berkshire Theatre Festival"
+      person_id: "pbp-berkshiretheatrefestival"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Cambra Overend"
+      person_id: "14031"
+    - role: "Stage Manager"
+      name: "Kamra A. Jacobs"
+      person_id: "pbp-kamraajacobs"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -289,11 +426,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -332,8 +466,9 @@ Children of a Lesser God is a play by Mark Medoff, focusing on the conflicted pr
 | --- | --- |
 | Opened | 2018-04-11 |
 | Previewed from | 2018-03-22 |
+| Previews | 23 |
 | Closed | 2018-05-27 |
-| Performances | unknown |
+| Performances | 54 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -363,7 +498,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| James Leeds; Mr. Franklin | Matthew Jaeger | Understudy/Swing |
+| Mrs. Norman; Edna Klein | Gayle Samuels | Understudy/Swing |
+| Orin Dennis | James Caverly | Understudy/Swing |
+| Sarah Norman; Lydia | Tami Lee Santimyer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -373,6 +517,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Siena Rafter |
+| Director | Kenny Leon |
+| Director of Artistic Sign Language | Alexandria Wailes |
 | director | Kenny Leon |
 | producer (artistic director/ceo, berkshire theatre group) | Kate Maguire |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
@@ -382,6 +529,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Christina Cocchiara |
+| Assistant Scenic Designer | Brandon McNeel, Grace Laubacher |
+| Assistant Sound Designer | Ben Truppin-Brown |
+| Associate Lighting Designer | Gertjan Houben |
+| Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Designer | Janie Bullard |
+| Costume Design | Dede Ayite |
+| Lighting Design | Mike Baldassari |
+| Scenic Design | Derek McLane |
+| Sound Design | Jill Bc Du Boff |
 | costume designer | Dede Ayite |
 | lighting designer | Mike Baldassari |
 | set designer | Derek McLane |
@@ -390,6 +547,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Kimberly Jack |
+| Associate Producer | Sandy Block |
+| Casting | Telsey + Company |
+| Company Manager | Bruce Klinger |
+| Executive Producer | Roundabout Theatre Company, Tamar Climan |
+| General Manager | RCI Theatricals |
+| General Press Representative | DKC/O&amp;M |
+| Originating Producer | Berkshire Theatre Festival |
+| Press Representative | Aaron Meier, Collin Yarusso, Haley DeLuca, Rick Miramontez |
+| Producer | Blue Frog Productions, Haffner-Wright Theatricals, Hal Luftig, Independent Presenters Network/Albert Nocciolino, James L Nederlander, Jhett Tolentino, LHC Theatrical Development, Nyle DiMarco, Rodney Rigby, Steve &amp; Paula Reynolds, Suzanne L. Niedland, The Shubert Organization, Yasuhiro Kawana |
 | associate producer | Sandy Block |
 | casting | Telsey + Company |
 | executive producer | Tamar Climan |
@@ -400,7 +568,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Cambra Overend |
+| Stage Manager | Kamra A. Jacobs |
 
 ## Orchestra
 
@@ -413,6 +584,11 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music Composed by | Branford Marsalis |
+| Playwright | Mark Medoff |
+| Production Management | Aurora Productions |
+| Production Photographer | Matthew Murphy |
+| Voice Coach | Kate Wilson |
 | playwright | Mark Medoff |
 
 ## Box Office
@@ -454,13 +630,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

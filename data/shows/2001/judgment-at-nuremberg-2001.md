@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-02-15"
   opening: "2001-03-26"
   closing: "2001-05-13"
 counts:
-  previews: null
+  previews: 45
   performances: 56
   intermissions: 0
 runtime_minutes: null
@@ -191,7 +191,81 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Court Interpreter 1; Waiter"
+      performer: "Peter Hermann"
+      person_id: "89219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fredrich Hoffstetter; Narrator"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ernst Janning"
+      performer: "Peter Maloney"
+      person_id: "89312"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Haywood"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Byers; Oscar Rolfe; Rudolf Peterson"
+      performer: "Peter Hermann"
+      person_id: "89219"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Parker"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      covers: null
+      start: null
+      end: null
+    - character: "Geuter; Judge Ives; Judge Norris"
+      performer: "Reno Roop"
+      person_id: "92251"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Byers; Court Interpreter 2; Waiter"
+      performer: "Ty Jones"
+      person_id: "106333"
+      covers: null
+      start: null
+      end: null
+    - character: "Court Interpreter 1; Dr. Wickert; General Merrin"
+      performer: "Peter Kybart"
+      person_id: "89282"
+      covers: null
+      start: null
+      end: null
+    - character: "Elsa Lindnow; Maria Wallner; Mrs. Habelstadt"
+      performer: "Jurian Hughes"
+      person_id: "61549"
+      covers: null
+      start: null
+      end: null
+    - character: "Hahn; Hoffstetter; Lammpe"
+      performer: "Mitchell Erickson"
+      person_id: "81190"
+      covers: null
+      start: null
+      end: null
+    - character: "Mme. Bertholt"
+      performer: "Susan Kellermann"
+      person_id: "102118"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -199,10 +273,30 @@ people:
       role: "composer (incidental music)"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "music"
+      role: "Composer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
       person_id: "58682"
+    - department: "direction"
+      role: "Director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jack Wade"
+      person_id: "pbp-jackwade"
+    - department: "direction"
+      role: "NAT Founder and Artistic Director"
+      name: "Tony Randall"
+      person_id: "105952"
+    - department: "direction"
+      role: "NAT Managing Director"
+      name: "Fred Walker"
+      person_id: "36696"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -223,6 +317,46 @@ people:
       role: "hair and wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Projection Design"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Randolph S Briggs"
+      person_id: "91337"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -233,10 +367,22 @@ people:
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
+    - role: "Executive Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
   crew:
     - role: "production stage manager"
       name: "Anita Ross"
       person_id: "5152"
+    - role: "Production Stage Manager"
+      name: "Anita Ross"
+      person_id: "5152"
+    - role: "Assistant Stage Manager"
+      name: "Christine Catti"
+      person_id: "pbp-christinecatti"
   orchestra: []
   replacements: []
 box_office:
@@ -363,11 +509,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -397,7 +540,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2001-03-26 |
-| Previewed from | — |
+| Previewed from | 2001-02-15 |
+| Previews | 45 |
 | Closed | 2001-05-13 |
 | Performances | 56 |
 | Intermissions | 0 |
@@ -415,12 +559,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Captain Byers | Peter Francis James |
 | Colonel Parker | Robert Foxworth |
+| Court Interpreter 1; Waiter | Peter Hermann |
 | Court Interpreter 2 | Jurian Hughes |
 | Dr. Wickert | Joseph Wiseman |
 | Elsa Lindnow | Susan Kellermann |
 | Emil Hahn | Peter Maloney |
 | Ernst Janning | Maximilian Schell |
 | Fredrich Hoffstetter | Mitch Erickson |
+| Fredrich Hoffstetter; Narrator | Philip LeStrange |
 | General Merrin | Jack Davidson |
 | Geuter | Peter Kybart |
 | Guard | Ty Jones |
@@ -441,24 +587,53 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Byers; Court Interpreter 2; Waiter | Ty Jones | Understudy/Swing |
+| Captain Byers; Oscar Rolfe; Rudolf Peterson | Peter Hermann | Understudy/Swing |
+| Colonel Parker | Philip LeStrange | Understudy/Swing |
+| Court Interpreter 1; Dr. Wickert; General Merrin | Peter Kybart | Understudy/Swing |
+| Elsa Lindnow; Maria Wallner; Mrs. Habelstadt | Jurian Hughes | Understudy/Swing |
+| Ernst Janning | Peter Maloney | Understudy/Swing |
+| Geuter; Judge Ives; Judge Norris | Reno Roop | Understudy/Swing |
+| Hahn; Hoffstetter; Lammpe | Mitchell Erickson | Understudy/Swing |
+| Judge Haywood | Jack Davidson | Understudy/Swing |
+| Mme. Bertholt | Susan Kellermann | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | David Van+Tieghem |
 | composer (incidental music) | David Van+Tieghem |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jack Wade |
+| Director | John Tillinger |
+| NAT Founder and Artistic Director | Tony Randall |
+| NAT Managing Director | Fred Walker |
 | director | John Tillinger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Projection Design | Michael Clark, Randolph S Briggs |
+| Associate Lighting Design | Jason Lyons |
+| Associate Sound Design | Jill Bc Du Boff |
+| Costume Design | Jess Goldstein |
+| Hair Design | Paul Huntley |
+| Lighting Design | Brian MacDevitt |
+| Projection Design | Elaine J McCarthy |
+| Sound Design | David Van+Tieghem |
+| Wig Design | Paul Huntley |
 | costume designer | Jess Goldstein |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Brian MacDevitt |
@@ -469,6 +644,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Jay Binder |
+| Company Manager | Bethanie Smith |
+| Executive Producer | Manny Kladitis |
+| General Manager | Carl Pasbjerg, Niko Companies, Ltd. |
+| General Press Representative | SpringerChicoine Public Relations |
+| Press Representative | Ann Guzzi, Gary Springer, Joe Trentacosta, Michelle Moretta, Susan Chicoine |
+| Producer | National Actors Theatre |
 | company manager | Bethanie Smith |
 | executive producer | Manny Kladitis |
 | general manager | Carl Pasbjerg |
@@ -480,6 +663,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Christine Catti |
+| Production Stage Manager | Anita Ross |
 | production stage manager | Anita Ross |
 
 ## Orchestra
@@ -490,6 +675,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Susan Kellermann |
+| In Association with | Earle I. Mack |
+| Photographer | Joan Marcus |
+| Production Supervisor | Mitchell Erickson |
+| Set Design | James Noone |
+| Technical Supervisor | Arthur P Siccardi |
+| Writer | Abby Mann |
 | playwright | Abby Mann |
 | production supervisor | Mitchell Erickson |
 | technical supervisor | Arthur Siccardi |
@@ -533,14 +725,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

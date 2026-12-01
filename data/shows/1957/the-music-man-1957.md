@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1957-12-19"
       end: "1961-04-15"
@@ -429,7 +429,91 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Harold Hill"
+      performer: "Larry Douglas"
+      person_id: "64682"
+      covers: null
+      start: null
+      end: null
+    - character: "Alma Hix; Ethel Toffelmier; Maud Dunlop"
+      performer: "Martha Flynn"
+      person_id: "75080"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver Hix"
+      performer: "Russell Goodwin"
+      person_id: "96950"
+      covers: null
+      start: null
+      end: null
+    - character: "Olin Britt"
+      performer: "Robert Howard"
+      person_id: "94267"
+      covers: null
+      start: null
+      end: null
+    - character: "Ewart Dunlop"
+      performer: "Robert Lenn"
+      person_id: "94407"
+      covers: null
+      start: null
+      end: null
+    - character: "Winthrop Paroo"
+      performer: "Bob Mariano"
+      person_id: "12080"
+      covers: null
+      start: null
+      end: null
+    - character: "Gracie Shinn"
+      performer: "Patti Mariano"
+      person_id: "87356"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Cowell"
+      performer: "Hal Norman"
+      person_id: "42921"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcellus Washburn; Mayor Shinn"
+      performer: "Paul Reed"
+      person_id: "87933"
+      covers: null
+      start: null
+      end: null
+    - character: "Eulalie Mackecknie Shinn; Mrs. Paroo"
+      performer: "Adnia Rice"
+      person_id: "1103"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacey Squires"
+      performer: "Art Rubin"
+      person_id: "pbp-artrubin"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Djilas"
+      performer: "John Sharpe"
+      person_id: "58541"
+      covers: null
+      start: null
+      end: null
+    - character: "Amaryllis"
+      performer: "Barbara Travis"
+      person_id: "8404"
+      covers: null
+      start: null
+      end: null
+    - character: "Marian Paroo"
+      performer: "Marlys Watters"
+      person_id: "74902"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -457,6 +541,38 @@ people:
       role: "composer"
       name: "Meredith Willson"
       person_id: "78243"
+    - department: "music"
+      role: "Conductor"
+      name: "Carl Nicholas"
+      person_id: "14348"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Sidney Fine"
+      person_id: "pbp-sidneyfine"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Seymour Ginzler"
+      person_id: "99373"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Walter Eiger"
+      person_id: "pbp-waltereiger"
     - department: "direction"
       role: "director (staging)"
       name: "Morton Da Costa"
@@ -473,6 +589,18 @@ people:
       role: "assistant to the choreographer"
       name: "Tom Panko"
       person_id: "105550"
+    - department: "direction"
+      role: "Staging"
+      name: "Morton DaCosta"
+      person_id: "81930"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Onna White"
+      person_id: "86080"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Robert Merriman"
+      person_id: "94536"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -481,11 +609,40 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Heather Bair"
+      person_id: "pbp-heatherbair"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Frank Productions"
       person_id: "35866"
     - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - role: "Co-Producer"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
@@ -498,8 +655,168 @@ people:
     - role: "stage manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "Production Stage Manager"
+      name: "Henri Caubisens"
+      person_id: "45897"
+    - role: "Stage Manager"
+      name: "Herman Magidson"
+      person_id: "46818"
+    - role: "Assistant Stage Manager"
+      name: "Robert Howard"
+      person_id: "94267"
+    - role: "Assistant Stage Manager"
+      name: "Vernon Lusby"
+      person_id: "107011"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Leslye Hunter"
+      person_id: "66798"
+      character: "Amaryllis"
+    - role: "Replacement Performer"
+      name: "Laurie Wright"
+      person_id: "pbp-lauriewright"
+      character: "Amaryllis"
+    - role: "Replacement Performer"
+      name: "Adnia Rice"
+      person_id: "1103"
+      character: "Eulalie Mackecknie Shinn; Ethel Toffelmier"
+    - role: "Replacement Performer"
+      name: "Frances Underhill"
+      person_id: "34852"
+      character: "Gracie Shinn; Amaryllis"
+    - role: "Replacement Performer"
+      name: "Patti Lee Hilka"
+      person_id: "pbp-pattileehilka"
+      character: "Gracie Shinn; Amaryllis"
+    - role: "Replacement Performer"
+      name: "Norwood Smith"
+      person_id: "85557"
+      character: "Harold Hill"
+    - role: "Replacement Performer"
+      name: "Carl Nicholas"
+      person_id: "14348"
+      character: "Jacey Squires"
+    - role: "Replacement Performer"
+      name: "Barbara Williams"
+      person_id: "8421"
+      character: "Marian Paroo"
+    - role: "Replacement Performer"
+      name: "James Gannon"
+      person_id: "51547"
+      character: "Olin Britt"
+    - role: "Replacement Performer"
+      name: "Eleonore Treiber"
+      person_id: "29276"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Fred Albee"
+      person_id: "36284"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Jack Leigh"
+      person_id: "50413"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Joan Coddington"
+      person_id: "55869"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Kip Watson"
+      person_id: "63902"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Larry Fuller"
+      person_id: "64698"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Lynn Wendell"
+      person_id: "70480"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Margaret Baxter"
+      person_id: "72291"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Michael Roberts"
+      person_id: "79117"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Barbara Beck"
+      person_id: "8130"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Nadine Revene"
+      person_id: "83313"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Nancy Radcliffe"
+      person_id: "83573"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Carolee Winchester"
+      person_id: "pbp-caroleewinchester"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Carolee Wynne"
+      person_id: "pbp-caroleewynne"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Marion Hunter"
+      person_id: "pbp-marionhunter"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Nancy Dale"
+      person_id: "pbp-nancydale"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Peter J. Laird"
+      person_id: "pbp-peterjlaird"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Ken Ayers"
+      person_id: "63134"
+      character: "Resident of River City; Oliver Hix"
+    - role: "Replacement Performer"
+      name: "Jack McCann"
+      person_id: "50476"
+      character: "Resident of River City; Traveling Salesman"
+    - role: "Replacement Performer"
+      name: "Richard Hermany"
+      person_id: "92814"
+      character: "Resident of River City; Traveling Salesman; Ewart Dunlop"
+    - role: "Replacement Performer"
+      name: "Bart Larsen"
+      person_id: "8619"
+      character: "Resident of River City; Winthrop Paroo"
+    - role: "Replacement Performer"
+      name: "Paul Floyd"
+      person_id: "87605"
+      character: "Resident of River City; Winthrop Paroo"
+    - role: "Replacement Performer"
+      name: "Glenn Richards"
+      person_id: "pbp-glennrichards"
+      character: "Resident of River City; Winthrop Paroo"
+    - role: "Replacement Performer"
+      name: "Ronald Tourso"
+      person_id: "pbp-ronaldtourso"
+      character: "Resident of River City; Winthrop Paroo"
+    - role: "Replacement Performer"
+      name: "Margaret Baxger"
+      person_id: "pbp-margaretbaxger"
+      character: "Townspeople of River City"
+    - role: "Replacement Performer"
+      name: "Paul O'Keefe"
+      person_id: "87883"
+      character: "Winthrop Paroo"
+    - role: "Replacement Performer"
+      name: "Lynda Lynch"
+      person_id: "70378"
+      character: "Zaneeta Shinn"
+    - role: "Replacement Performer"
+      name: "Joan Bowman"
+      person_id: "55839"
+      character: "Zaneeta Shinn; Zaneeta Shinn"
 box_office:
   source: null
   first_week: null
@@ -620,7 +937,7 @@ awards:
     result: "nominated"
     recipient: "Morton da Costa"
     recipient_type: "person"
-    person_id: "81929"
+    person_id: null
     productions:
       - "The Music Man"
     production_ids:
@@ -665,7 +982,7 @@ awards:
     result: "nominated"
     recipient: "Sammy Knapp"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-sammyknapp"
     productions:
       - "The Music Man"
     production_ids:
@@ -679,11 +996,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -708,7 +1023,7 @@ sources:
 
 # The Music Man
 
-*Original musical · opened 19 December 1957 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 19 December 1957 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -721,11 +1036,12 @@ In 1957, the show became a hit on Broadway, winning five Tony Awards, including 
 | --- | --- |
 | Opened | 1957-12-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-04-15 |
 | Performances | 1,375 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -798,12 +1114,74 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alma Hix; Ethel Toffelmier; Maud Dunlop | Martha Flynn | Understudy/Swing |
+| Amaryllis | Barbara Travis | Understudy/Swing |
+| Charlie Cowell | Hal Norman | Understudy/Swing |
+| Eulalie Mackecknie Shinn; Mrs. Paroo | Adnia Rice | Understudy/Swing |
+| Ewart Dunlop | Robert Lenn | Understudy/Swing |
+| Gracie Shinn | Patti Mariano | Understudy/Swing |
+| Harold Hill | Larry Douglas | Understudy/Swing |
+| Jacey Squires | Art Rubin | Understudy/Swing |
+| Marcellus Washburn; Mayor Shinn | Paul Reed | Understudy/Swing |
+| Marian Paroo | Marlys Watters | Understudy/Swing |
+| Olin Britt | Robert Howard | Understudy/Swing |
+| Oliver Hix | Russell Goodwin | Understudy/Swing |
+| Tommy Djilas | John Sharpe | Understudy/Swing |
+| Winthrop Paroo | Bob Mariano | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amaryllis | Leslye Hunter | Replacement Performer |
+| Amaryllis | Laurie Wright | Replacement Performer |
+| Eulalie Mackecknie Shinn; Ethel Toffelmier | Adnia Rice | Replacement Performer |
+| Gracie Shinn; Amaryllis | Frances Underhill | Replacement Performer |
+| Gracie Shinn; Amaryllis | Patti Lee Hilka | Replacement Performer |
+| Harold Hill | Norwood Smith | Replacement Performer |
+| Jacey Squires | Carl Nicholas | Replacement Performer |
+| Marian Paroo | Barbara Williams | Replacement Performer |
+| Olin Britt | James Gannon | Replacement Performer |
+| Resident of River City | Eleonore Treiber | Replacement Performer |
+| Resident of River City | Fred Albee | Replacement Performer |
+| Resident of River City | Jack Leigh | Replacement Performer |
+| Resident of River City | Joan Coddington | Replacement Performer |
+| Resident of River City | Kip Watson | Replacement Performer |
+| Resident of River City | Larry Fuller | Replacement Performer |
+| Resident of River City | Lynn Wendell | Replacement Performer |
+| Resident of River City | Margaret Baxter | Replacement Performer |
+| Resident of River City | Michael Roberts | Replacement Performer |
+| Resident of River City | Barbara Beck | Replacement Performer |
+| Resident of River City | Nadine Revene | Replacement Performer |
+| Resident of River City | Nancy Radcliffe | Replacement Performer |
+| Resident of River City | Carolee Winchester | Replacement Performer |
+| Resident of River City | Carolee Wynne | Replacement Performer |
+| Resident of River City | Marion Hunter | Replacement Performer |
+| Resident of River City | Nancy Dale | Replacement Performer |
+| Resident of River City | Peter J. Laird | Replacement Performer |
+| Resident of River City; Oliver Hix | Ken Ayers | Replacement Performer |
+| Resident of River City; Traveling Salesman | Jack McCann | Replacement Performer |
+| Resident of River City; Traveling Salesman; Ewart Dunlop | Richard Hermany | Replacement Performer |
+| Resident of River City; Winthrop Paroo | Bart Larsen | Replacement Performer |
+| Resident of River City; Winthrop Paroo | Paul Floyd | Replacement Performer |
+| Resident of River City; Winthrop Paroo | Glenn Richards | Replacement Performer |
+| Resident of River City; Winthrop Paroo | Ronald Tourso | Replacement Performer |
+| Townspeople of River City | Margaret Baxger | Replacement Performer |
+| Winthrop Paroo | Paul O'Keefe | Replacement Performer |
+| Zaneeta Shinn | Lynda Lynch | Replacement Performer |
+| Zaneeta Shinn; Zaneeta Shinn | Joan Bowman | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Irwin Kostal, Seymour Ginzler, Sidney Fine, Walter Eiger |
+| Conductor | Carl Nicholas |
+| Music Orchestrations | Don Walker |
+| Musical Director | Herbert Greene |
+| Vocal Arrangements | Herbert Greene |
 | associate conductor | Ben Steinberg |
 | composer | Meredith Willson |
 | dance music arranger | Laurence Rosenthal |
@@ -815,6 +1193,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Robert Merriman |
+| Choreographer | Onna White |
+| Staging | Morton DaCosta |
 | assistant to the choreographer | Tom Panko |
 | assistant to the director | Robert Merriman |
 | choreographer | Onna White |
@@ -824,6 +1205,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | Heather Bair |
+| Costume Design | Raoul Pène+Du+Bois |
+| Hair Design | Ronald Demann |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | hair designer | Ronald De Mann |
 | scenic designer | Howard Bay |
 
@@ -831,6 +1217,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Vaughan Bellaver |
+| Co-Producer | Herbert Greene |
+| Company Manager | Albert H Rosen, Milton Pollack |
+| General Manager | Max Allentuck |
+| General Press Representative | Abner D Klipstein, Arthur Cantor, Gertrude Kirschner, Howard Newman, Ted Goldsmith |
+| Producer | Herbert Greene, Kermit Bloomgarden |
 | casting | Vaughan Bellaver |
 | company manager | Albert H Rosen |
 | general manager | Max Allentuck |
@@ -841,6 +1233,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Howard, Vernon Lusby |
+| Production Stage Manager | Henri Caubisens |
+| Stage Manager | Herman Magidson |
 | assistant stage manager | Bob Howard |
 | production stage manager | Henri Caubisens |
 | stage manager | Herman Magidson |
@@ -853,6 +1248,40 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Alma Hix | Adnia Rice |
+| Amaryllis | Marilyn Siegel |
+| Assistant to Mr. Du Bois | Willa Kim |
+| Book | Meredith Willson |
+| Charlie Cowell | Paul Reed |
+| Constable Locke | Carl Nicholas |
+| Dance Arrangements | Laurence Rosenthal |
+| Ethel Toffelmier | Peggy Mondo |
+| Eulalie Mackecknie Shinn | Helen Raymond |
+| Ewart Dunlop | Al Shea |
+| Gracie Shinn | Barbara Travis |
+| Harold Hill | Robert Preston |
+| Jacey Squires | Vern Reed |
+| Lyrics | Meredith Willson |
+| Marcellus Washburn | Iggie Wolfington |
+| Marian Paroo | Barbara Cook |
+| Maud Dunlop | Elaine Swann |
+| Mayor Shinn | David Burns |
+| Mrs. Paroo | Pert Kelton |
+| Mrs. Squires | Martha Flynn |
+| Music | Meredith Willson |
+| Music Preparation | Mathilde Pincus |
+| Musician | Arlyne Frank, Barbara Williams, Bert Parks, Eddie Albert, Marlys Watters, Paul Ford |
+| Olin Britt | Bill Spangenberg |
+| Oliver Hix | Wayne Ward |
+| Produced in Association With | Frank Productions, Inc. |
+| Production Associate | Sylvia Drulie |
+| Resident of River City | Alice Clift, Babs Delmore, Babs Warden, Barbara Williams, Bob Mariano, Carl Nicholas, Elaine Swann, Elisabeth Buda, Gary Menteer, Gerald Teijelo, Hal Norman, Jacqueline Maria, James Gannon, Janet Hayes, Joan Bowman, John Sharpe, Lynda Lynch, Marie Santell, Marilyn Poudrier, Marlys Watters, Martha Flynn, Nancy Davis, Pamela Abbott, Peggy Mondo, Penny Ann Green, Peter Leeds, Robert Evans, Robert Howard, Robert Lenn, Ronn Cummins, Roy Wilson, Russell Goodwin, Tom Panko, Vernon Lusby, Vernon Wendorf |
+| Story | Franklin Lacey, Meredith Willson |
+| Technical Crew | Sammy Knapp |
+| Tommy Djilas | Danny Carroll |
+| Traveling Salesman | Hal Norman, James Gannon, Robert Evans, Robert Howard, Robert Lenn, Russell Goodwin, Vernon Lusby |
+| Winthrop Paroo | Eddie Hodges |
+| Zaneeta Shinn | Dusty Worrall |
 | assistant to mr. bay | Ralph Holmes |
 | assistant to mr. du bois | Willa Kim |
 | music preparation | Mathilde Pincus |
@@ -897,13 +1326,12 @@ The next day, Harold walks into the library to woo Marian in earnest ("Marian th
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

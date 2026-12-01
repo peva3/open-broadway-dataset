@@ -80,6 +80,10 @@ people:
       role: "director (staging)"
       name: "Martin Manulis"
       person_id: "75312"
+    - department: "direction"
+      role: "Staging"
+      name: "Martin Manulis"
+      person_id: "75312"
     - department: "design"
       role: "costume designer"
       name: "Mildred Sutherland"
@@ -88,12 +92,26 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mildred Sutherland"
+      person_id: "79897"
   producers:
     - role: "producer"
       name: "T Edward Hambleton"
       person_id: "102772"
+    - role: "Producer"
+      name: "T Edward Hambleton"
+      person_id: "102772"
   crew:
     - role: "production stage manager"
+      name: "Philip Barry Jr."
+      person_id: "89662"
+    - role: "Production Stage Manager"
       name: "Philip Barry Jr."
       person_id: "89662"
   orchestra: []
@@ -168,6 +186,7 @@ The play focuses on 90-year-old Mabel Tidings Bigelow, who as a young woman was 
 | --- | --- |
 | Opened | 1950-11-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-11-25 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -196,6 +215,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -204,12 +227,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Martin Manulis |
 | director (staging) | Martin Manulis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mildred Sutherland |
+| Scenic Design | Ralph Alswang |
 | costume designer | Mildred Sutherland |
 | scenic designer | Ralph Alswang |
 
@@ -217,12 +243,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | T Edward Hambleton |
 | producer | T Edward Hambleton |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Philip Barry Jr. |
 | production stage manager | Philip Barry Jr. |
 
 ## Orchestra
@@ -233,6 +261,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Victor Wolfson |
 | playwright | Victor Wolfson |
 
 ## Box Office

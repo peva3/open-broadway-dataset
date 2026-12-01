@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-05-07"
   opening: "1963-05-14"
   closing: "1963-05-18"
 counts:
-  previews: null
+  previews: 3
   performances: 4
   intermissions: 1
 runtime_minutes: null
@@ -72,6 +72,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bride; Evangelist; Gibbous Female; Mandy; Mrs. Hippo; Spouse; The Gang; Wife"
+      performer: "Kaye Ballard"
+      person_id: "62903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congregation; Daddy; Mysterious Stranger; Parrot; Policeman; The Gang; Wolf"
+      performer: "Bert Convy"
+      person_id: "9834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man; Mervyn; Old Moth; Restauranteur; Scholarly Lemming; Waiter"
+      performer: "James Costigan"
+      person_id: "51364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congregation; Dr. Clisbie; Father Moth; Gibbous Male; Groom; Hippo; Professor; Ring Leader; Stork; Tourist"
+      performer: "Richard Hayes"
+      person_id: "92805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congregation; Girl; Nymph; The Gang"
+      performer: "Nancy Haywood"
+      person_id: "83497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigarette Girl; Congregation; Frog; Mother Moth; Mrs. Parrot; Nymph; Pouncetta; Wolfess"
+      performer: "Allyn Ann McLerie"
+      person_id: "3894"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -96,6 +138,14 @@ people:
       role: "musical director"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Musical Director"
+      name: "Don Elliott"
+      person_id: "23954"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bill Byers"
+      person_id: "11063"
     - department: "direction"
       role: "choreographer"
       name: "John Butler"
@@ -104,6 +154,14 @@ people:
       role: "director"
       name: "John Lehne"
       person_id: "57968"
+    - department: "direction"
+      role: "Director"
+      name: "John Lehne"
+      person_id: "57968"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "John Butler"
+      person_id: "57004"
     - department: "design"
       role: "scenic designer"
       name: "Jean Rosenthal"
@@ -112,8 +170,23 @@ people:
       role: "costume designer"
       name: "Leo Van Witsen"
       person_id: "66148"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Costume Design"
+      name: "Leo Van Witsen"
+      person_id: "66148"
   producers:
     - role: "producer"
+      name: "Bonard Productions"
+      person_id: "12371"
+    - role: "Producer"
       name: "Bonard Productions"
       person_id: "12371"
   crew:
@@ -123,6 +196,12 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "Joseph Dooley"
+      person_id: "59549"
   orchestra: []
   replacements: []
 box_office:
@@ -158,7 +237,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -185,7 +263,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1963-05-14 |
-| Previewed from | — |
+| Previewed from | 1963-05-07 |
+| Previews | 3 |
 | Closed | 1963-05-18 |
 | Performances | 4 |
 | Intermissions | 1 |
@@ -201,6 +280,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bride; Evangelist; Gibbous Female; Mandy; Mrs. Hippo; Spouse; The Gang; Wife | Kaye Ballard |
+| Cigarette Girl; Congregation; Frog; Mother Moth; Mrs. Parrot; Nymph; Pouncetta; Wolfess | Allyn Ann McLerie |
+| Congregation; Daddy; Mysterious Stranger; Parrot; Policeman; The Gang; Wolf | Bert Convy |
+| Congregation; Dr. Clisbie; Father Moth; Gibbous Male; Groom; Hippo; Professor; Ring Leader; Stork; Tourist | Richard Hayes |
+| Congregation; Girl; Nymph; The Gang | Nancy Haywood |
+| Man; Mervyn; Old Moth; Restauranteur; Scholarly Lemming; Waiter | James Costigan |
 | Performer | Allyn Ann McLerie |
 | Performer | James Costigan |
 | Performer | Kaye Ballard |
@@ -214,10 +299,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Bill Byers |
+| Musical Director | Don Elliott |
 | bookwriter/lyricist | James Costigan |
 | composer | Don Elliott |
 | dance music arranger | Judd Woldin |
@@ -228,6 +319,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Lehne |
+| Musical Staging | John Butler |
 | choreographer | John Butler |
 | director | John Lehne |
 
@@ -235,6 +328,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Leo Van Witsen |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Jean Rosenthal |
 | costume designer | Leo Van Witsen |
 | scenic designer | Jean Rosenthal |
 
@@ -242,12 +338,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Max Allentuck |
+| General Manager | Morton Gottlieb |
+| General Press Representative | Dorothy Ross, Richard O'Brien |
+| Producer | Bonard Productions |
 | producer | Bonard Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Joseph Dooley |
 | production stage manager | Warren Crane |
 | stage manager | Joseph Dooley |
 
@@ -259,6 +361,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | James Costigan |
+| Conception | Haila Stoddard |
+| Dance Arrangements | Edwin Judd Woldin |
+| From "Fables for our Time" | James Thurber |
+| Lyrics | James Costigan |
+| Music | Don Elliott |
 | conceiver | Haila Stoddard |
 
 ## Box Office
@@ -279,7 +387,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

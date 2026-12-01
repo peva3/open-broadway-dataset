@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-05-25"
-  closing: null
+  closing: "1939-05-31"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1939-05-25"
-      end: null
+      end: "1939-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Petroni"
+      performer: "Anthony Raimond"
+      person_id: "pbp-anthonyraimond"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,14 +171,25 @@ people:
       role: "director (staging)"
       name: "Vadim Uraneff"
       person_id: "106518"
+    - department: "direction"
+      role: "Director"
+      name: "Vadim Uraneff"
+      person_id: "106518"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
     - role: "producer"
       name: "Inc. Cled"
       person_id: "18947"
+    - role: "Producer"
+      name: "Cled, Inc"
+      person_id: "pbp-cledinc"
   crew: []
   orchestra: []
   replacements: []
@@ -208,7 +226,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -238,12 +255,13 @@ sources:
 | --- | --- |
 | Opened | 1939-05-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-05-31 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -270,6 +288,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Perkins | Leila Romer |
 | Murrey | Nat Burns |
 | Officer Ryan | Tom Gorman |
+| Petroni | Anthony Raimond |
 | Worth | Joseph Holland |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -277,6 +296,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -286,18 +309,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Vadim Uraneff |
 | director (staging) | Vadim Uraneff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Cled, Inc |
 | producer | Inc. Cled |
 
 ## Stage Crew
@@ -312,6 +338,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George S George |
 | playwright | George S George |
 
 ## Box Office
@@ -332,7 +359,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-12-08"
-  closing: null
+  closing: "1937-12-11"
 counts:
   previews: null
   performances: 6
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1937-12-08"
-      end: null
+      end: "1937-12-11"
       note: null
   pre_broadway:
     flagged: false
@@ -164,6 +164,10 @@ people:
       role: "director (staging)"
       name: "Chester Erskin"
       person_id: "17538"
+    - department: "direction"
+      role: "Staging"
+      name: "Chester Erskin"
+      person_id: "17538"
     - department: "design"
       role: "costume designer"
       name: "Frances Waite"
@@ -172,7 +176,18 @@ people:
       role: "scenic designer"
       name: "Norman Bel Geddes"
       person_id: "85359"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frances Waite"
+      person_id: "34865"
+  producers:
+    - role: "Producer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
   crew: []
   orchestra: []
   replacements: []
@@ -209,7 +224,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -239,12 +253,13 @@ sources:
 | --- | --- |
 | Opened | 1937-12-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-12-11 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -279,6 +294,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -287,18 +306,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Chester Erskin |
 | director (staging) | Chester Erskin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frances Waite |
+| Scenic Design | Norman Bel Geddes |
 | costume designer | Frances Waite |
 | scenic designer | Norman Bel Geddes |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Norman Bel Geddes |
 
 ## Stage Crew
 
@@ -312,6 +336,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Irwin Shaw |
 | playwright | Irwin Shaw |
 
 ## Box Office
@@ -332,7 +357,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

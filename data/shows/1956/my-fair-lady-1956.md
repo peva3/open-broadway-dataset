@@ -388,7 +388,429 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Pamela Charles"
+      person_id: "pbp-pamelacharles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lola Fisher"
+      person_id: "68416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sally Ann Howes"
+      person_id: "97881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rosemary Rainer"
+      person_id: "pbp-rosemaryrainer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Margaret Moser"
+      person_id: "72585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Allinson"
+      person_id: "78410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bramwell Fletcher"
+      person_id: "12634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Hellmore"
+      person_id: "pbp-tomhellmore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edward Mulhare"
+      person_id: "28159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Keith"
+      person_id: "64732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Evans"
+      person_id: "78642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Melville Cooper"
+      person_id: "78150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Reginald Denny"
+      person_id: "92036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robin Craven"
+      person_id: "95127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gordon Dilworth"
+      person_id: "41266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ronald Radd"
+      person_id: "95796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Margery Maude"
+      person_id: "72782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Viola Roache"
+      person_id: "107596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Flunkey; Singing Ensemble"
+      performer: "Paul Brown"
+      person_id: "87481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Thatcher Clarke"
+      person_id: "103654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Flower Girl"
+      performer: "Cathy Conklin"
+      person_id: "15516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busker; Dancing Ensemble"
+      performer: "Imelda De Martin"
+      person_id: "48175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Crandall Diehl"
+      person_id: "20013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry; Lord Boxington; Selsey Man"
+      performer: "Gordon Dilworth"
+      person_id: "41266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Patricia Drylie"
+      person_id: "86970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman; Singing Ensemble"
+      performer: "Gordon Ewing"
+      person_id: "41275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Lola Fisher"
+      person_id: "68416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Singing Ensemble"
+      performer: "Rosemary Gaines"
+      person_id: "96278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen of Transylvania; Singing Ensemble"
+      performer: "Maribel Hammer"
+      person_id: "73298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Barbara Heath"
+      person_id: "8249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bystander; Zoltan Karpathy"
+      performer: "Christopher Hewett"
+      person_id: "18091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busker; Dancing Ensemble"
+      performer: "Carl Jeffrey"
+      person_id: "14308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Cockney; Servant; Singing Ensemble"
+      performer: "Glenn Kezer"
+      person_id: "40975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman; Singing Ensemble"
+      performer: "William Krach"
+      person_id: "111012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Vera Lee"
+      person_id: "106882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Cynthia Meryl"
+      person_id: "20221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Third Cockney"
+      performer: "James Morris"
+      person_id: "51942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur; Constable; Dancing Ensemble"
+      performer: "Barton Mumaw"
+      person_id: "8641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Singing Ensemble"
+      performer: "Colleen O'Connor"
+      person_id: "19362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Paul Olson"
+      person_id: "87885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Boxington; Mrs. Hopkins"
+      performer: "Olive Reeves Smith"
+      person_id: "85913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busker; Dancing Ensemble"
+      performer: "Joe Rocco"
+      person_id: "56492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Singing Ensemble"
+      performer: "Muriel Shaw"
+      person_id: "82992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; First Cockney; Singing Ensemble"
+      performer: "Reid Shelton"
+      person_id: "92080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Patti Spangler"
+      person_id: "87367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoxton Man; Singing Ensemble"
+      performer: "Herbert Surface"
+      person_id: "46736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Hoxton Man; Singing Ensemble"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant; Singing Ensemble"
+      performer: "Gloria Van Dorpe"
+      person_id: "41152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Mrs. Higgins' Maid"
+      performer: "Judith Williams"
+      person_id: "60746"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Eliza Doolittle"
+      performer: "Constance Brigham"
+      person_id: "19532"
+      covers: null
+      start: null
+      end: null
+    - character: "Jamie"
+      performer: "Paul Brown"
+      person_id: "87481"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred P. Doolittle"
+      performer: "Gordon Dilworth"
+      person_id: "41266"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Hopkins"
+      performer: "Maribel Hammer"
+      person_id: "73298"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Higgins"
+      performer: "Christopher Hewett"
+      person_id: "18091"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry"
+      performer: "Glenn Kezer"
+      person_id: "40975"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Pickering"
+      performer: "Rodney McLennan"
+      person_id: "95315"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Eynsford-Hill; Mrs. Pearce"
+      performer: "Olive Reeves Smith"
+      person_id: "85913"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Higgins"
+      performer: "Viola Roache"
+      person_id: "107596"
+      covers: null
+      start: null
+      end: null
+    - character: "Freddy Eynsford-Hill"
+      performer: "Reid Shelton"
+      person_id: "92080"
+      covers: null
+      start: null
+      end: null
+    - character: "Zoltan Karpathy"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      covers: null
+      start: null
+      end: null
+    - character: "Freddy Eynsford-Hill"
+      performer: "John H. Jones"
+      person_id: "pbp-johnhjones"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -420,6 +842,22 @@ people:
       role: "dance music arranger"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "Franz Allers"
+      person_id: "36242"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles Jaffe"
+      person_id: "16530"
+    - department: "music"
+      role: "Musical Director"
+      name: "Arthur Norris"
+      person_id: "7206"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Gino Smart"
+      person_id: "pbp-ginosmart"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "David Nillo"
@@ -436,6 +874,14 @@ people:
       role: "assistant to the director"
       name: "Stone Widney"
       person_id: "101784"
+    - department: "direction"
+      role: "Director"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hanya Holm"
+      person_id: "43141"
     - department: "design"
       role: "costume designer"
       name: "Cecil Beaton"
@@ -456,6 +902,22 @@ people:
       role: "assistant to the designer"
       name: "Robert O'Hearn"
       person_id: "94613"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Wig Design"
+      name: "Ira Senz"
+      person_id: "48371"
   producers:
     - role: "producer"
       name: "Herman Levin"
@@ -463,6 +925,9 @@ people:
     - role: "assistant to the producer"
       name: "RT Ingham"
       person_id: "90809"
+    - role: "Producer"
+      name: "Herman Levin"
+      person_id: "46811"
   crew:
     - role: "stage manager"
       name: "Rex Partington"
@@ -470,8 +935,287 @@ people:
     - role: "production stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Production Stage Manager"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Stage Manager"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - role: "Stage Manager"
+      name: "Bernard Hart"
+      person_id: "9612"
+    - role: "Production Stage Manager"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - role: "Stage Manager"
+      name: "Rex Partington"
+      person_id: "92330"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Rodney McLennan"
+      person_id: "95315"
+      character: "Bartender"
+    - role: "Replacement Performer"
+      name: "John H. Jones"
+      person_id: "pbp-johnhjones"
+      character: "Bartender; Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Tom Hestor"
+      person_id: "105439"
+      character: "Busker"
+    - role: "Replacement Performer"
+      name: "Thatcher Clarke"
+      person_id: "103654"
+      character: "Busker; Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Bill Atkinson"
+      person_id: "11028"
+      character: "Busker; Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Joan Darby"
+      person_id: "55879"
+      character: "Busker; Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Maxine Berke"
+      person_id: "77468"
+      character: "Busker; Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Robert Karl"
+      person_id: "94329"
+      character: "Busker; Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Bentley Roton"
+      person_id: "9512"
+      character: "Busker; Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Christian Alderson"
+      person_id: "pbp-christianalderson"
+      character: "Busker; Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Joan Diehl"
+      person_id: "pbp-joandiehl"
+      character: "Busker; Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Glenn Kezer"
+      person_id: "40975"
+      character: "Butler"
+    - role: "Replacement Performer"
+      name: "Crandall Diehl"
+      person_id: "20013"
+      character: "Bystander"
+    - role: "Replacement Performer"
+      name: "Barton Mumaw"
+      person_id: "8641"
+      character: "Bystander"
+    - role: "Replacement Performer"
+      name: "Leo Britt"
+      person_id: "66041"
+      character: "Bystander; Zoltan Karpathy; Colonel Pickering; Henry Higgins"
+    - role: "Replacement Performer"
+      name: "Robin Craven"
+      person_id: "95127"
+      character: "Bystander; Zoltan Karpathy; Henry Higgins"
+    - role: "Replacement Performer"
+      name: "Svetlana McLee"
+      person_id: "102432"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Betty Buday"
+      person_id: "10515"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "William Reilly"
+      person_id: "111376"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Charlotte Ray"
+      person_id: "17367"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Dale Moreda"
+      person_id: "20534"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "David Lober"
+      person_id: "22000"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Dorothy Scott"
+      person_id: "25385"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Glenn Olson"
+      person_id: "40985"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Iva March"
+      person_id: "49084"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Janet Gaylord"
+      person_id: "52866"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Katia Geleznova"
+      person_id: "62743"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Kiki Minor"
+      person_id: "63766"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Marc West"
+      person_id: "72067"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Barbara Siman"
+      person_id: "8387"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Robert St Clair"
+      person_id: "94833"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Christopher Edwards"
+      person_id: "pbp-christopheredwards"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Dieter Klos"
+      person_id: "pbp-dieterklos"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Gretl Bauer"
+      person_id: "pbp-gretlbauer"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Harry Woolever"
+      person_id: "pbp-harrywoolever"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Kim Hayward"
+      person_id: "pbp-kimhayward"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Ronald Rosanoff"
+      person_id: "pbp-ronaldrosanoff"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Lola Fisher"
+      person_id: "68416"
+      character: "Eliza Doolittle"
+    - role: "Replacement Performer"
+      name: "Moss Hart"
+      person_id: "81986"
+      character: "Escort of the Queen of Transylvania"
+    - role: "Replacement Performer"
+      name: "William Krach"
+      person_id: "111012"
+      character: "First Cockney"
+    - role: "Replacement Performer"
+      name: "Lindsey Bergen"
+      person_id: "67867"
+      character: "First Cockney; Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Paul Brown"
+      person_id: "87481"
+      character: "Footman"
+    - role: "Replacement Performer"
+      name: "Loren Driscoll"
+      person_id: "68537"
+      character: "Freddy Eynsford-Hill"
+    - role: "Replacement Performer"
+      name: "Larry Keith"
+      person_id: "64732"
+      character: "Jamie"
+    - role: "Replacement Performer"
+      name: "Maribel Hammer"
+      person_id: "73298"
+      character: "Lady Boxington; Mrs. Hopkins"
+    - role: "Replacement Performer"
+      name: "Regina Wallace"
+      person_id: "92012"
+      character: "Mrs. Eynsford-Hill; Mrs. Higgins"
+    - role: "Replacement Performer"
+      name: "Margaret Cuddy"
+      person_id: "72356"
+      character: "Mrs. Higgins' Maid"
+    - role: "Replacement Performer"
+      name: "Leta Bonynge"
+      person_id: "66881"
+      character: "Mrs. Pearce"
+    - role: "Replacement Performer"
+      name: "Kay Kendall"
+      person_id: "pbp-kaykendall"
+      character: "Queen of Transylvania"
+    - role: "Replacement Performer"
+      name: "Susan Fellows"
+      person_id: "pbp-susanfellows"
+      character: "Queen of Transylvania; Servant; Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Herbert Surface"
+      person_id: "46736"
+      character: "Servant"
+    - role: "Replacement Performer"
+      name: "Jean Maggio"
+      person_id: "53641"
+      character: "Servant; Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Mary Sue Berry"
+      person_id: "76280"
+      character: "Servant; Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Linda McNaughton"
+      person_id: "pbp-lindamcnaughton"
+      character: "Servant; Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Margaret Broderson"
+      person_id: "pbp-margaretbroderson"
+      character: "Servant; Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Karen Shepard"
+      person_id: "61834"
+      character: "Servant; Singing Ensemble; Eliza Doolittle"
+    - role: "Replacement Performer"
+      name: "Rosemary Rainer"
+      person_id: "pbp-rosemaryrainer"
+      character: "Servant; Singing Ensemble; Eliza Doolittle"
+    - role: "Replacement Performer"
+      name: "Diana Chase"
+      person_id: "23257"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Don Grilley"
+      person_id: "23980"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Robert Price"
+      person_id: "94681"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Ann Casey"
+      person_id: "pbp-anncasey"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Hilda Clarke"
+      person_id: "pbp-hildaclarke"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Lee Dougherty"
+      person_id: "pbp-leedougherty"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Regina Burger"
+      person_id: "pbp-reginaburger"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Helen Ahola"
+      person_id: "44964"
+      character: "Singing Ensemble; Mrs. Hopkins"
+    - role: "Replacement Performer"
+      name: "Ray Hyson"
+      person_id: "91544"
+      character: "Singing Ensemble; Third Cockney"
 box_office:
   source: null
   first_week: null
@@ -577,7 +1321,7 @@ awards:
     result: "won"
     recipient: "Franz Allers"
     recipient_type: "person"
-    person_id: null
+    person_id: "36242"
     productions:
       - "My Fair Lady"
     production_ids:
@@ -684,7 +1428,7 @@ awards:
     result: "nominated"
     recipient: "Oliver Smith"
     recipient_type: "person"
-    person_id: null
+    person_id: "85993"
     productions:
       - "A Clearing in the Woods"
       - "Candide"
@@ -708,11 +1452,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -750,6 +1492,7 @@ The musical's 1956 Broadway production was a notable critical and popular succes
 | --- | --- |
 | Opened | 1956-03-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-09-29 |
 | Performances | 2,717 |
 | Intermissions | 1 |
@@ -766,20 +1509,37 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alfred P. Doolittle | Stanley Holloway |
+| Bartender; Flunkey; Singing Ensemble | Paul Brown |
+| Bartender; Hoxton Man; Singing Ensemble | David Thomas |
 | Busker | Joe Rocco |
+| Busker; Dancing Ensemble | Carl Jeffrey |
+| Busker; Dancing Ensemble | Imelda De Martin |
+| Busker; Dancing Ensemble | Joe Rocco |
+| Butler; First Cockney; Singing Ensemble | Reid Shelton |
 | Bystander | Christopher Hewett |
+| Bystander; Zoltan Karpathy | Christopher Hewett |
+| Chauffeur; Constable; Dancing Ensemble | Barton Mumaw |
 | Colonel Pickering | Robert Coote |
+| Dancing Ensemble | Thatcher Clarke |
+| Dancing Ensemble | Vera Lee |
 | Dancing Ensemble | Carl Jeffrey |
 | Dancing Ensemble | Cathy Conklin |
+| Dancing Ensemble | Crandall Diehl |
+| Dancing Ensemble | David Evans |
 | Dancing Ensemble | Estelle Aza |
 | Dancing Ensemble | Fernando Schaffenburg |
 | Dancing Ensemble | Gene Nettles |
 | Dancing Ensemble | James White |
 | Dancing Ensemble | Katia Geleznova |
 | Dancing Ensemble | Margaret Cuddy |
+| Dancing Ensemble | Barbara Heath |
 | Dancing Ensemble | Nancy Lynch |
 | Dancing Ensemble | Pat Diamond |
 | Dancing Ensemble | Pat Drylie |
+| Dancing Ensemble | Patricia Drylie |
+| Dancing Ensemble | Paul Olson |
+| Dancing Ensemble; Flower Girl | Cathy Conklin |
+| Dancing Ensemble; Mrs. Higgins' Maid | Judith Williams |
 | Eliza Doolittle | Julie Andrews |
 | Ensemble/Other Roles | Thatcher Clarke |
 | Ensemble/Other Roles | William Krach |
@@ -798,35 +1558,154 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Reid Shelton |
 | Ensemble/Other Roles | Rod McLennan |
 | Footman | Gordon Ewing |
+| Footman; Singing Ensemble | William Krach |
+| Footman; Singing Ensemble | Gordon Ewing |
 | Fourth Cockney | Herbert Surface |
 | Freddy Eynsford-Hill | John Michael King |
 | Harry | Gordon Dilworth |
+| Harry; Lord Boxington; Selsey Man | Gordon Dilworth |
 | Henry Higgins | Rex Harrison |
 | Hoxton Man | "ii" David Thomas |
+| Hoxton Man; Singing Ensemble | Herbert Surface |
+| Lady Boxington; Mrs. Hopkins | Olive Reeves Smith |
 | Mrs. Eynsford-Hill | Viola Roache |
 | Mrs. Higgins | Cathleen Nesbitt |
 | Mrs. Higgins' Maid | Judith Williams |
 | Mrs. Hopkins | Olive Reeves Smith |
 | Mrs. Pearce | Philippa Bevans |
+| Queen of Transylvania; Singing Ensemble | Maribel Hammer |
+| Second Cockney; Servant; Singing Ensemble | Glenn Kezer |
 | Servant | Colleen O'Connor |
+| Servant; Singing Ensemble | Colleen O'Connor |
+| Servant; Singing Ensemble | Gloria Van Dorpe |
+| Servant; Singing Ensemble | Muriel Shaw |
+| Servant; Singing Ensemble | Rosemary Gaines |
+| Singing Ensemble | Cynthia Meryl |
 | Singing Ensemble | Glenn Kezer |
 | Singing Ensemble | Gloria Van Dorpe |
+| Singing Ensemble | Lola Fisher |
 | Singing Ensemble | Maribel Hammer |
 | Singing Ensemble | Melisande Congdon |
+| Singing Ensemble | Patti Spangler |
 | Singing Ensemble | Paul Brown |
 | Singing Ensemble | Rosemary Gaines |
+| Singing Ensemble; Third Cockney | James Morris |
 | Third Cockney | James Morris |
+| Unnamed role | Viola Roache |
+| Unnamed role | Bramwell Fletcher |
+| Unnamed role | Edward Mulhare |
+| Unnamed role | Gordon Dilworth |
+| Unnamed role | Larry Keith |
+| Unnamed role | Lola Fisher |
+| Unnamed role | Margaret Moser |
+| Unnamed role | Margery Maude |
+| Unnamed role | Melville Cooper |
+| Unnamed role | Michael Allinson |
+| Unnamed role | Michael Evans |
+| Unnamed role | Reginald Denny |
+| Unnamed role | Robin Craven |
+| Unnamed role | Ronald Radd |
+| Unnamed role | Sally Ann Howes |
+| Unnamed role | Pamela Charles |
+| Unnamed role | Rosemary Rainer |
+| Unnamed role | Tom Hellmore |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfred P. Doolittle | Gordon Dilworth | Understudy/Swing |
+| Colonel Pickering | Rodney McLennan | Understudy/Swing |
+| Eliza Doolittle | Constance Brigham | Understudy/Swing |
+| Freddy Eynsford-Hill | Reid Shelton | Understudy/Swing |
+| Freddy Eynsford-Hill | John H. Jones | Understudy/Swing |
+| Harry | Glenn Kezer | Understudy/Swing |
+| Henry Higgins | Christopher Hewett | Understudy/Swing |
+| Jamie | Paul Brown | Understudy/Swing |
+| Mrs. Eynsford-Hill; Mrs. Pearce | Olive Reeves Smith | Understudy/Swing |
+| Mrs. Higgins | Viola Roache | Understudy/Swing |
+| Mrs. Hopkins | Maribel Hammer | Understudy/Swing |
+| Zoltan Karpathy | David Thomas | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bartender | Rodney McLennan | Replacement Performer |
+| Bartender; Singing Ensemble | John H. Jones | Replacement Performer |
+| Busker | Tom Hestor | Replacement Performer |
+| Busker; Dancing Ensemble | Thatcher Clarke | Replacement Performer |
+| Busker; Dancing Ensemble | Bill Atkinson | Replacement Performer |
+| Busker; Dancing Ensemble | Joan Darby | Replacement Performer |
+| Busker; Dancing Ensemble | Maxine Berke | Replacement Performer |
+| Busker; Dancing Ensemble | Robert Karl | Replacement Performer |
+| Busker; Dancing Ensemble | Bentley Roton | Replacement Performer |
+| Busker; Dancing Ensemble | Christian Alderson | Replacement Performer |
+| Busker; Dancing Ensemble | Joan Diehl | Replacement Performer |
+| Butler | Glenn Kezer | Replacement Performer |
+| Bystander | Crandall Diehl | Replacement Performer |
+| Bystander | Barton Mumaw | Replacement Performer |
+| Bystander; Zoltan Karpathy; Colonel Pickering; Henry Higgins | Leo Britt | Replacement Performer |
+| Bystander; Zoltan Karpathy; Henry Higgins | Robin Craven | Replacement Performer |
+| Dancing Ensemble | Svetlana McLee | Replacement Performer |
+| Dancing Ensemble | Betty Buday | Replacement Performer |
+| Dancing Ensemble | William Reilly | Replacement Performer |
+| Dancing Ensemble | Charlotte Ray | Replacement Performer |
+| Dancing Ensemble | Dale Moreda | Replacement Performer |
+| Dancing Ensemble | David Lober | Replacement Performer |
+| Dancing Ensemble | Dorothy Scott | Replacement Performer |
+| Dancing Ensemble | Glenn Olson | Replacement Performer |
+| Dancing Ensemble | Iva March | Replacement Performer |
+| Dancing Ensemble | Janet Gaylord | Replacement Performer |
+| Dancing Ensemble | Katia Geleznova | Replacement Performer |
+| Dancing Ensemble | Kiki Minor | Replacement Performer |
+| Dancing Ensemble | Marc West | Replacement Performer |
+| Dancing Ensemble | Barbara Siman | Replacement Performer |
+| Dancing Ensemble | Robert St Clair | Replacement Performer |
+| Dancing Ensemble | Christopher Edwards | Replacement Performer |
+| Dancing Ensemble | Dieter Klos | Replacement Performer |
+| Dancing Ensemble | Gretl Bauer | Replacement Performer |
+| Dancing Ensemble | Harry Woolever | Replacement Performer |
+| Dancing Ensemble | Kim Hayward | Replacement Performer |
+| Dancing Ensemble | Ronald Rosanoff | Replacement Performer |
+| Eliza Doolittle | Lola Fisher | Replacement Performer |
+| Escort of the Queen of Transylvania | Moss Hart | Replacement Performer |
+| First Cockney | William Krach | Replacement Performer |
+| First Cockney; Singing Ensemble | Lindsey Bergen | Replacement Performer |
+| Footman | Paul Brown | Replacement Performer |
+| Freddy Eynsford-Hill | Loren Driscoll | Replacement Performer |
+| Jamie | Larry Keith | Replacement Performer |
+| Lady Boxington; Mrs. Hopkins | Maribel Hammer | Replacement Performer |
+| Mrs. Eynsford-Hill; Mrs. Higgins | Regina Wallace | Replacement Performer |
+| Mrs. Higgins' Maid | Margaret Cuddy | Replacement Performer |
+| Mrs. Pearce | Leta Bonynge | Replacement Performer |
+| Queen of Transylvania | Kay Kendall | Replacement Performer |
+| Queen of Transylvania; Servant; Singing Ensemble | Susan Fellows | Replacement Performer |
+| Servant | Herbert Surface | Replacement Performer |
+| Servant; Singing Ensemble | Jean Maggio | Replacement Performer |
+| Servant; Singing Ensemble | Mary Sue Berry | Replacement Performer |
+| Servant; Singing Ensemble | Linda McNaughton | Replacement Performer |
+| Servant; Singing Ensemble | Margaret Broderson | Replacement Performer |
+| Servant; Singing Ensemble; Eliza Doolittle | Karen Shepard | Replacement Performer |
+| Servant; Singing Ensemble; Eliza Doolittle | Rosemary Rainer | Replacement Performer |
+| Singing Ensemble | Diana Chase | Replacement Performer |
+| Singing Ensemble | Don Grilley | Replacement Performer |
+| Singing Ensemble | Robert Price | Replacement Performer |
+| Singing Ensemble | Ann Casey | Replacement Performer |
+| Singing Ensemble | Hilda Clarke | Replacement Performer |
+| Singing Ensemble | Lee Dougherty | Replacement Performer |
+| Singing Ensemble | Regina Burger | Replacement Performer |
+| Singing Ensemble; Mrs. Hopkins | Helen Ahola | Replacement Performer |
+| Singing Ensemble; Third Cockney | Ray Hyson | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements | Gino Smart |
+| Musical Director | Arthur Norris, Charles Jaffe, Franz Allers |
 | assistant conductor | Harris Danziger |
 | composer | Frederick Loewe |
 | dance music arranger | Trude Rittman |
@@ -839,6 +1718,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Hanya Holm |
+| Director | Moss Hart |
 | assistant to the choreographer | David Nillo |
 | assistant to the director | Stone Widney |
 | choreographer | Hanya Holm |
@@ -848,6 +1729,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Cecil Beaton |
+| Hair Design | Ernest Adler |
+| Lighting Design | Feder |
+| Wig Design | Ira Senz |
 | assistant to the designer | Robert O'Hearn |
 | costume designer | Cecil Beaton |
 | hair designer | Ernest Adler |
@@ -858,6 +1743,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | Al Jones |
+| General Manager | Philip Adler |
+| Press Representative | Martin Shwartz, Peggy Phillips, Richard Maney, Robert Hector |
+| Producer | Herman Levin |
 | advertising | Lawrence Weiner |
 | assistant to the producer | RT Ingham |
 | company manager | Al Jones |
@@ -870,6 +1760,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jerry Adler, Samuel Liff |
+| Stage Manager | Bernard Hart, Jerry Adler, Rex Partington |
 | production stage manager | Samuel Liff |
 | stage manager | Rex Partington |
 
@@ -881,6 +1773,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from "Pygmalion" by | George Bernard Shaw |
+| Book | Alan Jay Lerner |
+| Dance Arrangements | Trude Rittman |
+| Dance Captain | Crandall Diehl |
+| Dance Pianist | Freda Miller |
+| Lyrics | Alan Jay Lerner |
+| Music | Frederick Loewe |
+| Music Arrangements | Robert Russell Bennett |
+| Music Contractor | Sol Gusikoff |
+| Production Design | Oliver Smith |
+| Pygmalion Produced on the Screen | Gabriel Pascal |
 | assistant to mr. allers | Peter Howard |
 | assistant to mr. lerner | Jeanette Kamins |
 | dance captain | Crandall Diehl |
@@ -935,13 +1838,12 @@ Higgins despondently visits his mother's house, where he finds Eliza. Eliza decl
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

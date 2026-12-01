@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-03-28"
   opening: "2010-04-25"
   closing: "2011-01-02"
 counts:
-  previews: null
-  performances: 0
+  previews: 30
+  performances: 289
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2010-04-25"
       end: "2011-01-02"
@@ -219,7 +219,156 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Molly Shannon"
+      person_id: "pbp-mollyshannon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginger; Lum Ding Hostess; Miss Della Hoya"
+      performer: "Cameron Adams"
+      person_id: "14034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Sheldrake; Miss Kreplinski"
+      performer: "Ashley Amber"
+      person_id: "7463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara; Orchestra Voice"
+      performer: "Nikki Renee Daniels"
+      person_id: "84849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathy; Orchestra Voice"
+      performer: "Sarah Jane Everman"
+      person_id: "98742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sharon; Orchestra Voice"
+      performer: "Chelsea Packard"
+      person_id: "pbp-chelseapackard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Wong; Vivien"
+      performer: "Mayumi Miguel"
+      person_id: "77873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company Doctor; Karl Kubelik"
+      performer: "Brian O'Brien"
+      person_id: "12922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Polansky; Nurse; Sylvia Gilhooley"
+      performer: "Megan Sikora"
+      person_id: "77974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Young Executive; Night Watchman"
+      performer: "Ryan Watkinson"
+      person_id: "97572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patsy; Orchestra Voice"
+      performer: "Kristen Beth Williams"
+      person_id: "64129"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Eugene; Jesse Vanderhof; Karl Kubelik; Lum Ding Waiter; Mike Kirkeby; Mr. Dobitch; Mr. Eichelberger; Night Watchman"
+      performer: "Nathan Balser"
+      person_id: "83910"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ginger; Helen Sheldrake; Miss Della Hoya; Miss Kreplinski; Miss Olson; Miss Polansky; Miss Wong; Orchestra Voice; Sylvia Gilhooley; Vivien"
+      performer: "Wendi Bergamini"
+      person_id: "109679"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ginger; Helen Sheldrake; Miss Della Hoya; Miss Kreplinski; Miss Olson; Miss Polansky; Miss Wong; Orchestra Voice; Sylvia Gilhooley; Vivien"
+      performer: "Sarah O’Gleby"
+      person_id: "98781"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Eugene; Jesse Vanderhof; Karl Kubelik; Lum Ding Waiter; Mike Kirkeby; Mr. Dobitch; Mr. Eichelberger; Night Watchman"
+      performer: "Matt Wall"
+      person_id: "76639"
+      covers: null
+      start: null
+      end: null
+    - character: "Chuck Baxter; Mike Kirkeby; Mr. Eichelberger"
+      performer: "Matt Loehr"
+      person_id: "76600"
+      covers: null
+      start: null
+      end: null
+    - character: "Fran Kubelik"
+      performer: "Sarah Jane Everman"
+      person_id: "98742"
+      covers: null
+      start: null
+      end: null
+    - character: "Fran Kubelik; Marge MacDougall"
+      performer: "Megan Sikora"
+      person_id: "77974"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Dreyfuss; J.D. Sheldrake"
+      performer: "Ken Land"
+      person_id: "63182"
+      covers: null
+      start: null
+      end: null
+    - character: "J.D. Sheldrake; Jesse Vanderhof; Mr. Dobitch"
+      performer: "Brian O'Brien"
+      person_id: "12922"
+      covers: null
+      start: null
+      end: null
+    - character: "Marge MacDougall"
+      performer: "Kristen Beth Williams"
+      person_id: "64129"
+      covers: null
+      start: null
+      end: null
+    - character: "Karl Kubelik"
+      performer: "Ryan Watkinson"
+      person_id: "97572"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Olson; Miss Polansky"
+      performer: "Ashley Amber"
+      person_id: "7463"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -243,6 +392,30 @@ people:
       role: "conductor"
       name: "Phil Reno"
       person_id: "89615"
+    - department: "music"
+      role: "Music Director"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "music"
+      role: "Conductor"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mat Eisenstein"
+      person_id: "76504"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matthew Antonio Perri"
+      person_id: "pbp-matthewantonioperri"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Dance Music Arranger"
+      name: "David Chase"
+      person_id: "21615"
     - department: "direction"
       role: "associate director"
       name: "Christopher Bailey"
@@ -259,6 +432,34 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Chris Bailey"
+      person_id: "pbp-chrisbailey"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Chris Bailey"
+      person_id: "pbp-chrisbailey"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Stephen Sposito"
+      person_id: "101407"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -303,6 +504,62 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bruce Pask"
+      person_id: "13230"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jessica Pabst"
+      person_id: "55189"
   producers:
     - role: "executive producer"
       name: "Beth Williams"
@@ -316,6 +573,57 @@ people:
     - role: "associate producer"
       name: "Michael McCabeJoseph Smith"
       person_id: "78955"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Craig Zadan"
+      person_id: "20012"
+    - role: "Producer"
+      name: "Neil Meron"
+      person_id: "84152"
+    - role: "Producer"
+      name: "Candy Spelling"
+      person_id: "14150"
+    - role: "Producer"
+      name: "Patricia Flicker Addiss"
+      person_id: "pbp-patriciaflickeraddiss"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Bernard Abrams"
+      person_id: "pbp-bernardabrams"
+    - role: "Producer"
+      name: "Michael Speyer"
+      person_id: "79193"
+    - role: "Producer"
+      name: "Takonkiet Viravan"
+      person_id: "102949"
+    - role: "Producer"
+      name: "Norton Herrick"
+      person_id: "85547"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "TBS Services, Inc."
+      person_id: "pbp-tbsservicesinc"
+    - role: "Producer"
+      name: "Laurel Oztemel"
+      person_id: "pbp-laureloztemel"
+    - role: "Executive Producer"
+      name: "Beth Williams"
+      person_id: "10352"
+    - role: "Associate Producer"
+      name: "Michael McCabeJoseph Smith"
+      person_id: "78955"
+    - role: "Associate Producer"
+      name: "Stage Ventures"
+      person_id: "pbp-stageventures"
   crew:
     - role: "assistant stage manager"
       name: "Alex Lyu Volckhausen"
@@ -329,6 +637,18 @@ people:
     - role: "stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Assistant Stage Manager"
+      name: "Alex Lyu Volckhausen"
+      person_id: "2514"
   orchestra:
     - instrument: "percussion"
       performer: "Bill Hayes"
@@ -378,7 +698,123 @@ people:
       performer: "Perry Cavari"
       person_id: "88932"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 2"
+      performer: "Mat Eisenstein"
+      person_id: "76504"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Rick Dolan"
+      person_id: "93315"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Kuennen"
+      person_id: "78867"
+      chair: null
+    - instrument: "Cello"
+      performer: "Laura Bontrager"
+      person_id: "64859"
+      chair: null
+    - instrument: "Drums"
+      performer: "Perry Cavari"
+      person_id: "88932"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Ed Hamilton"
+      person_id: "26571"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Matthew Antonio Perri"
+      person_id: "pbp-matthewantonioperri"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jacqueline Henderson"
+      person_id: "50959"
+      chair: null
+    - instrument: "Reeds"
+      performer: "James Ercole"
+      person_id: "pbp-jamesercole"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Kenneth Dybisz"
+      person_id: "pbp-kennethdybisz"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jason Jackson"
+      person_id: "53139"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Daniel Urness"
+      person_id: "21083"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Barry Danielian"
+      person_id: "8521"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dave Trigg"
+      person_id: "21456"
+      chair: null
+    - instrument: "Viola"
+      performer: "Liuh Wen Ting"
+      person_id: "68115"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Matt Wall"
+      person_id: "76639"
+      character: "Chuck Baxter"
+    - role: "Replacement Performer"
+      name: "Ian Liberto"
+      person_id: "47932"
+      character: "Ensemble; Swing; Company Doctor; Karl Kubelik; Lum Ding Waiter; New Young Executive; Night Watchman"
+    - role: "Replacement Performer"
+      name: "Sarah O’Gleby"
+      person_id: "98781"
+      character: "Helen Sheldrake; Miss Kreplinski"
+    - role: "Replacement Performer"
+      name: "Simone De La Rue"
+      person_id: "pbp-simonedelarue"
+      character: "Helen Sheldrake; Miss Kreplinski; Swing; Ginger; Helen Sheldrake; Lum Ding Hostess; Miss Della Hoya; Miss Kreplinski; Miss Olson; Miss Polansky; Miss Wong; Nurse; Orchestra Voices; Sylvia Gilhooley; Vivien"
+    - role: "Replacement Performer"
+      name: "Marty Lawson"
+      person_id: "75419"
+      character: "Lum Ding Waiter; Mike Kirkeby; Mr. Eichelberger"
+    - role: "Replacement Performer"
+      name: "Ryan Watkinson"
+      person_id: "97572"
+      character: "Mike Kirkeby; Mr. Eichelberger"
+    - role: "Replacement Performer"
+      name: "Wendi Bergamini"
+      person_id: "109679"
+      character: "Miss Olson"
+    - role: "Replacement Performer"
+      name: "Kristen Beth Williams"
+      person_id: "64129"
+      character: "Miss Olson"
+    - role: "Replacement Performer"
+      name: "Chelsea Packard"
+      person_id: "pbp-chelseapackard"
+      character: "Orchestra Voice; Sharon"
+    - role: "Replacement Performer"
+      name: "Margot de+la+Barre"
+      person_id: "72900"
+      character: "Orchestra Voice; Sharon; Swing; Orchestra Voice"
+    - role: "Replacement Performer"
+      name: "Matthew Steffens"
+      person_id: "76779"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-03-28"
@@ -672,11 +1108,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -702,7 +1135,7 @@ sources:
 
 # Promises, Promises
 
-*Revival musical · opened 25 April 2010 at the Broadway Theatre (Broadway), New York*
+*Revival musical · opened 25 April 2010 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -714,12 +1147,13 @@ The musical premiered in 1968 on Broadway with choreography by Michael Bennett a
 | Field | Value |
 | --- | --- |
 | Opened | 2010-04-25 |
-| Previewed from | — |
+| Previewed from | 2010-03-28 |
+| Previews | 30 |
 | Closed | 2011-01-02 |
-| Performances | unknown |
+| Performances | 289 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -731,43 +1165,88 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Barbara | Nikki Renee Daniels |
+| Barbara; Orchestra Voice | Nikki Renee Daniels |
 | Chuck Baxter | Sean Hayes |
+| Company Doctor; Karl Kubelik | Brian O'Brien |
 | Dr. Dreyfuss | Dick Latessa |
 | Eddie Roth | Keith Kühl |
 | Eugene | Adam Perry |
 | Fran Kubelik | Kristin Chenoweth |
 | Ginger | Cameron Adams |
+| Ginger; Lum Ding Hostess; Miss Della Hoya | Cameron Adams |
+| Helen Sheldrake; Miss Kreplinski | Ashley Amber |
 | J.D. Sheldrake | Tony Goldwyn |
 | Jesse Vanderhof | Ken Land |
 | Karl Kubelik | Brian O'Brien |
 | Kathy | Sarah Jane Everman |
+| Kathy; Orchestra Voice | Sarah Jane Everman |
 | Lum Ding Waiter | Matt Loehr |
 | Marge MacDougall | Katie Finneran |
 | Mike Kirkeby | Peter Benson |
 | Miss Kreplinski | Ashley Amber |
 | Miss Olson | Helen Anker |
 | Miss Polanski | Megan Sikora |
+| Miss Polansky; Nurse; Sylvia Gilhooley | Megan Sikora |
+| Miss Wong; Vivien | Mayumi Miguel |
 | Mr. Dobitch | Brooks Ashmanskas |
 | Mr. Eichelberger | Sean Martin Hingston |
+| New Young Executive; Night Watchman | Ryan Watkinson |
 | Night Watchman | Ryan Watkinson |
 | Orchestra Voice | Chelsea Krombach |
 | Orchestra Voice | Kristen Beth Williams |
+| Patsy; Orchestra Voice | Kristen Beth Williams |
 | Performer | Wendi Bergamini |
 | Performer | Matt Wall |
 | Performer | Nathan Balser |
 | Performer | Sarah O'Gleby |
+| Sharon; Orchestra Voice | Chelsea Packard |
+| Unnamed role | Molly Shannon |
 | Vivien | Mayumi Miguel |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chuck Baxter; Mike Kirkeby; Mr. Eichelberger | Matt Loehr | Understudy/Swing |
+| Dr. Dreyfuss; J.D. Sheldrake | Ken Land | Understudy/Swing |
+| Fran Kubelik | Sarah Jane Everman | Understudy/Swing |
+| Fran Kubelik; Marge MacDougall | Megan Sikora | Understudy/Swing |
+| J.D. Sheldrake; Jesse Vanderhof; Mr. Dobitch | Brian O'Brien | Understudy/Swing |
+| Karl Kubelik | Ryan Watkinson | Understudy/Swing |
+| Marge MacDougall | Kristen Beth Williams | Understudy/Swing |
+| Miss Olson; Miss Polansky | Ashley Amber | Understudy/Swing |
+| Swing; Eugene; Jesse Vanderhof; Karl Kubelik; Lum Ding Waiter; Mike Kirkeby; Mr. Dobitch; Mr. Eichelberger; Night Watchman | Matt Wall | Understudy/Swing |
+| Swing; Eugene; Jesse Vanderhof; Karl Kubelik; Lum Ding Waiter; Mike Kirkeby; Mr. Dobitch; Mr. Eichelberger; Night Watchman | Nathan Balser | Understudy/Swing |
+| Swing; Ginger; Helen Sheldrake; Miss Della Hoya; Miss Kreplinski; Miss Olson; Miss Polansky; Miss Wong; Orchestra Voice; Sylvia Gilhooley; Vivien | Wendi Bergamini | Understudy/Swing |
+| Swing; Ginger; Helen Sheldrake; Miss Della Hoya; Miss Kreplinski; Miss Olson; Miss Polansky; Miss Wong; Orchestra Voice; Sylvia Gilhooley; Vivien | Sarah O’Gleby | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chuck Baxter | Matt Wall | Replacement Performer |
+| Ensemble; Swing; Company Doctor; Karl Kubelik; Lum Ding Waiter; New Young Executive; Night Watchman | Ian Liberto | Replacement Performer |
+| Helen Sheldrake; Miss Kreplinski | Sarah O’Gleby | Replacement Performer |
+| Helen Sheldrake; Miss Kreplinski; Swing; Ginger; Helen Sheldrake; Lum Ding Hostess; Miss Della Hoya; Miss Kreplinski; Miss Olson; Miss Polansky; Miss Wong; Nurse; Orchestra Voices; Sylvia Gilhooley; Vivien | Simone De La Rue | Replacement Performer |
+| Lum Ding Waiter; Mike Kirkeby; Mr. Eichelberger | Marty Lawson | Replacement Performer |
+| Mike Kirkeby; Mr. Eichelberger | Ryan Watkinson | Replacement Performer |
+| Miss Olson | Wendi Bergamini | Replacement Performer |
+| Miss Olson | Kristen Beth Williams | Replacement Performer |
+| Orchestra Voice; Sharon | Chelsea Packard | Replacement Performer |
+| Orchestra Voice; Sharon; Swing; Orchestra Voice | Margot de+la+Barre | Replacement Performer |
+| Swing | Matthew Steffens | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Mat Eisenstein, Matthew Antonio Perri |
+| Conductor | Phil Reno |
+| Dance Music Arranger | David Chase |
+| Music Director | Phil Reno |
+| Orchestrations | Jonathan Tunick |
 | composer | Burt Bacharach |
 | conductor | Phil Reno |
 | dance music arranger | David Chase |
@@ -778,6 +1257,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Stephen Sposito |
+| Associate Choreographer | Chris Bailey |
+| Associate Director | Chris Bailey |
+| Choreographer | Rob Ashford |
+| Director | Rob Ashford |
+| Fight Director | Thomas Schall |
+| Technical Director | Fred Gallo Jr. |
 | assistant director | Stephen Sposito |
 | associate director | Christopher Bailey |
 | director | Rob Ashford |
@@ -787,6 +1273,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jessica Pabst, Katie Irish |
+| Assistant Scenic Designer | Lauren Alvarez |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Carolyn Wong, Karen Spahn |
+| Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Designer | Joanna Lynne Staub |
+| Costume Design | Bruce Pask |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Ashley Ryan |
+| Scenic Design | Scott Pask |
+| Sound Design | Brian Ronan |
 | assistant costume designer | Jessica Pabst |
 | assistant scenic designer | Lauren Alvarez |
 | associate costume designer | Matthew Pachtman |
@@ -803,6 +1301,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Cathy Kwon |
+| Associate Producer | Michael McCabeJoseph Smith, Stage Ventures |
+| Casting | The TRC Company |
+| Company Manager | Laura Kirspel, Penelope Daulton |
+| Executive Producer | Beth Williams |
+| General Press Representative | The Hartman Group |
+| Marketing | Anne Rippey, Type A Marketing |
+| Press Representative | Matt Ross, Michael Hartman, Wayne Wolfe |
+| Producer | Barry &amp; Fran Weissler, Bernard Abrams, Broadway+Across+America, Candy Spelling, Craig Zadan, Laurel Oztemel, Michael Speyer, Neil Meron, Norton Herrick, Patricia Flicker Addiss, TBS Services, Inc., Takonkiet Viravan, Terry Allen Kramer, Weinstein Live Entertainment |
+| Website Design & Internet Marketing | Art Meets Commerce |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Cathy Kwon |
 | associate producer | Michael McCabeJoseph Smith |
@@ -820,6 +1329,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alex Lyu Volckhausen |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Michael J Passaro |
+| Stage Manager | Pat Sosnow |
 | assistant stage manager | Alex Lyu Volckhausen |
 | production manager | Juniper Street Productions |
 | production stage manager | Michael J Passaro |
@@ -829,6 +1342,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Michael Kuennen |
+| Cello | Laura Bontrager |
+| Concertmaster | Rick Dolan |
+| Drums | Perry Cavari |
+| Guitar | Ed Hamilton |
+| Keyboard 1 | Matthew Antonio Perri |
+| Keyboard 2 | Mat Eisenstein |
+| Percussion | Bill Hayes |
+| Reeds | Jacqueline Henderson, James Ercole, Kenneth Dybisz, Les Scott |
+| Trombone | Jason Jackson |
+| Trumpet | Barry Danielian, Daniel Urness, Dave Trigg |
+| Viola | Liuh Wen Ting |
+| Violin | Elizabeth Lim Dutton |
 | bass | Michael Kuennen |
 | cello | Laura Bontrager |
 | drums | Perry Cavari |
@@ -846,6 +1372,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Matt Wall |
+| Based on the screenplay <i>The Apartment</i> by | Billy Wilder, I.A.L. Diamond |
+| Book | Neil Simon |
+| By Arrangement with | MGM On Stage |
+| Dance Captain | Sarah O’Gleby |
+| General Management | Alan Wasser, Allan Williams, Mark Shacket |
+| Lyrics | Hal David |
+| Music | Burt Bacharach |
+| Music Coordinator | Howard Joines |
+| Music Copying | Emily Grishman Music Preparation |
+| Photographer | Joan Marcus |
+| Synthesizer Programmer | Bruce Samuels |
 | assistant dance captain | Matt Wall |
 | bookwriter | Neil Simon |
 | concert master | Rick Dolan |
@@ -904,12 +1442,8 @@ Miss Olsen soon discovers that Sheldrake's actions led to Fran almost killing he
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -135,12 +135,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Tobey"
+      performer: "Tim Everett"
+      person_id: "104940"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Willie"
+      performer: "Sidney Armus"
+      person_id: "100058"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Nightengale; Mr. Sacher; Norbert Mandel; Rappaport"
+      performer: "Clement Fowler"
+      person_id: "18962"
+      covers: null
+      start: null
+      end: null
+    - character: "Ida"
+      performer: "Pearl Pierson"
+      person_id: "88396"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron; Dan"
+      performer: "Ed Printz"
+      person_id: "26618"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Staging"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -151,12 +186,33 @@ people:
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "The Producers Theatre"
       person_id: "103880"
+    - role: "Producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
   crew:
     - role: "stage manager"
+      name: "Walter Neal"
+      person_id: "109225"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
       name: "Walter Neal"
       person_id: "109225"
   orchestra: []
@@ -205,11 +261,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -247,6 +301,7 @@ The Cold Wind And The Warm is a dramatic stage play written by American playwrig
 | --- | --- |
 | Opened | 1958-12-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-03-21 |
 | Performances | 120 |
 | Intermissions | 0 |
@@ -275,6 +330,7 @@ No pre-Broadway engagement recorded.
 | Norbert Mandel | Sanford Meisner |
 | Rappaport | Sig Arno |
 | Ren | Jada Rowland |
+| Tobey | Tim Everett |
 | Tobey | Timmy Everett |
 | Willie | Eli Wallach |
 
@@ -282,7 +338,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aaron; Dan | Ed Printz | Understudy/Swing |
+| Ida | Pearl Pierson | Understudy/Swing |
+| Jim Nightengale; Mr. Sacher; Norbert Mandel; Rappaport | Clement Fowler | Understudy/Swing |
+| Willie | Sidney Armus | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -292,12 +357,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harold Clurman |
 | director (staging) | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Feder |
+| Scenic Design | Boris Aronson |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Boris Aronson |
 
@@ -305,6 +374,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Robert Hector |
+| General Manager | Oscar E Olesen |
+| Press Representative | Barry Hyams, Bob Ullman, Lila Glaser King, Shirley Herz |
+| Producer | The Producers Theatre |
 | company manager | Robert Hector |
 | general manager | Oscar Olesen |
 | press representative | Bob Ullman |
@@ -314,6 +387,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Walter Neal |
 | stage manager | Walter Neal |
 
 ## Orchestra
@@ -324,6 +399,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Suggested by "The Worcester Account" by | SN Behrman |
+| Writer | SN Behrman |
 | playwright | SN Behrman |
 
 ## Box Office
@@ -351,14 +428,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

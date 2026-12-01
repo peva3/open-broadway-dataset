@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-11-08"
-  closing: null
+  closing: "1932-11-30"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1932-11-08"
-      end: null
+      end: "1932-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Philip Barty"
+      performer: "Stephen Ker Appleby"
+      person_id: "101311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benson"
+      performer: "Fred Leslie"
+      person_id: "36515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mateo"
+      performer: "James Macdonald"
+      person_id: "51852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Señor Leon Peroda"
+      performer: "Louis Tanno"
+      person_id: "69281"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +136,15 @@ people:
       role: "director (staging)"
       name: "Carl Hunt"
       person_id: "14301"
+    - department: "direction"
+      role: "Staging"
+      name: "Carl Hunt"
+      person_id: "14301"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -148,7 +183,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +212,13 @@ sources:
 | --- | --- |
 | Opened | 1932-11-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-11-30 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -193,6 +228,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Benson | Fred Leslie |
 | Benson | Frederic Leslie |
 | Dr. Chan-Fu | Howard Lang |
 | George Winsford | Gavin Muir |
@@ -200,7 +236,10 @@ No pre-Broadway engagement recorded.
 | Ho-Fang | Harold De Becker |
 | Jacob Herrington | Arthur Bowyer |
 | Mateo | "ii" James Macdonald |
+| Mateo | James Macdonald |
 | Philip Barty | Stephen Appleby |
+| Philip Barty | Stephen Ker Appleby |
+| Señor Leon Peroda | Louis Tanno |
 | T'mala | Jane Bramley |
 | Unnamed role | Louis Tanno |
 
@@ -210,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Carl Hunt |
 | director (staging) | Carl Hunt |
 
 ## Design
@@ -228,6 +272,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -242,6 +287,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Pickett, John G. Brandon |
 | playwright | George Pickett |
 
 ## Box Office
@@ -262,7 +308,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

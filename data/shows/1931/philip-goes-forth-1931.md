@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-01-12"
-  closing: null
+  closing: "1931-04-04"
 counts:
   previews: null
   performances: 97
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1931-01-12"
-      end: null
+      end: "1931-04-04"
       note: null
   pre_broadway:
     flagged: false
@@ -122,10 +122,17 @@ people:
       role: "director (staging)"
       name: "George Kelly"
       person_id: "38959"
+    - department: "direction"
+      role: "Staging"
+      name: "George Kelly"
+      person_id: "38959"
   producers:
     - role: "producer"
       name: "Inc. Laurence Rivers"
       person_id: "65139"
+    - role: "Producer"
+      name: "Laurence Rivers, Inc."
+      person_id: "pbp-laurenceriversinc"
   crew: []
   orchestra: []
   replacements: []
@@ -162,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1931-01-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-04-04 |
 | Performances | 97 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -226,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Kelly |
 | director (staging) | George Kelly |
 
 ## Design
@@ -244,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Laurence Rivers, Inc. |
 | producer | Inc. Laurence Rivers |
 
 ## Stage Crew
@@ -258,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Kelly |
 | playwright | George Kelly |
 
 ## Box Office
@@ -278,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

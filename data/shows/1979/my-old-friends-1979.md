@@ -128,7 +128,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Carpenter; Mr. Gettlinger"
+      performer: "Fred Morsell"
+      person_id: "36563"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "A Carpenter; Mr. Gettlinger; Slocum"
+      performer: "Peter Carew"
+      person_id: "89059"
+      covers: null
+      start: null
+      end: null
+    - character: "Heloise Michaud; Mrs. Polianoffsky"
+      performer: "Sarah Felcher"
+      person_id: "98718"
+      covers: null
+      start: null
+      end: null
+    - character: "Arias; Catlan; Peter Schermann; Sidney Fineberg"
+      performer: "Norman Goldenberg"
+      person_id: "85409"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Cooper"
+      performer: "Birdie M Hale"
+      person_id: "11655"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,6 +167,14 @@ people:
       role: "musical supervisor"
       name: "Norman Sachs"
       person_id: "85489"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Norman Sachs"
+      person_id: "85489"
+    - department: "music"
+      role: "Assistant Musical Supervisor"
+      name: "Thom Janusz"
+      person_id: "104308"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bob Tucker"
@@ -144,6 +183,14 @@ people:
       role: "director"
       name: "Philip Rose"
       person_id: "89832"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Rose"
+      person_id: "89832"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Robert Tucker"
+      person_id: "94909"
     - department: "design"
       role: "lighting designer"
       name: "Barry Arnold"
@@ -156,11 +203,26 @@ people:
       role: "scenic designer"
       name: "Leon Munier"
       person_id: "66250"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leon Munier"
+      person_id: "66250"
+    - department: "design"
+      role: "Costume Design"
+      name: "George Drew"
+      person_id: "38627"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Barry Arnold"
+      person_id: "8507"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Larry Abrams"
+      person_id: "64633"
+    - role: "Producer"
       name: "Larry Abrams"
       person_id: "64633"
   crew:
@@ -170,10 +232,28 @@ people:
     - role: "stage manager"
       name: "Brenda Gardner"
       person_id: "12715"
+    - role: "Production Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Stage Manager"
+      name: "Brenda Gardner"
+      person_id: "12715"
   orchestra:
     - instrument: "bass"
       performer: "Thom Janusz"
       person_id: "104308"
+      chair: null
+    - instrument: "Piano"
+      performer: "Larry Hochman"
+      person_id: "64720"
+      chair: null
+    - instrument: "Bass"
+      performer: "Thom Janusz"
+      person_id: "104308"
+      chair: null
+    - instrument: "Piano"
+      performer: "Norman Sachs"
+      person_id: "85489"
       chair: null
   replacements: []
 box_office:
@@ -220,11 +300,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -260,6 +338,7 @@ My Old Friends is a 1979 stage musical created by Mel Mandel and Norman Sachs.
 | --- | --- |
 | Opened | 1979-04-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1979-05-27 |
 | Performances | 53 |
 | Intermissions | 0 |
@@ -276,6 +355,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Carpenter | Fred Morsell |
+| A Carpenter; Mr. Gettlinger | Fred Morsell |
 | Arias | Norberto Kerner |
 | Catlan | Allen Swift |
 | Heloise Michaud | Sylvia Davis |
@@ -294,18 +374,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Carpenter; Mr. Gettlinger; Slocum | Peter Carew | Understudy/Swing |
+| Arias; Catlan; Peter Schermann; Sidney Fineberg | Norman Goldenberg | Understudy/Swing |
+| Heloise Michaud; Mrs. Polianoffsky | Sarah Felcher | Understudy/Swing |
+| Mrs. Cooper | Birdie M Hale | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Supervisor | Thom Janusz |
+| Musical Supervisor | Norman Sachs |
 | musical supervisor | Norman Sachs |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Rose |
+| Musical Staging | Robert Tucker |
 | choreographer (musical staging) | Bob Tucker |
 | director | Philip Rose |
 
@@ -313,6 +406,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | George Drew |
+| Lighting Design | Barry Arnold |
+| Scenic Design | Leon Munier |
 | costume designer | George Drew |
 | lighting designer | Barry Arnold |
 | scenic designer | Leon Munier |
@@ -321,6 +417,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting | Lynda Watson |
+| Company Manager | Jean Rocco |
+| General Manager | Helen Richards |
+| General Press Representative | Bruce Cohen |
+| Press Representative | Jan Greenberg, Shirley Herz |
+| Producer | Larry Abrams |
 | advertising | Jon Wilner |
 | casting | Lynda Watson |
 | company manager | Jean Rocco |
@@ -334,6 +437,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arturo E Porazzi |
+| Stage Manager | Brenda Gardner |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Brenda Gardner |
 
@@ -341,12 +446,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Thom Janusz |
+| Piano | Larry Hochman, Norman Sachs |
 | bass | Thom Janusz |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Mel Mandel, Norman Sachs |
+| Conducted | Larry Hochman |
+| Dance Captain | Brenda Gardner |
+| Lyrics | Mel Mandel, Norman Sachs |
+| Music | Mel Mandel, Norman Sachs |
+| Photographer | Carol Rosegg |
+| Poster Design | Mel Mandel, Norman Sachs |
+| Produced in Association with | Belwin Mills Publishing Corporation |
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Vaudetron Ltd |
 
@@ -375,12 +490,11 @@ At the Golden Years retirement hotel, there's a mixed bag of guests, a little ro
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

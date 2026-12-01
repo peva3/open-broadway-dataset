@@ -13,13 +13,13 @@ dates:
   opening: "2018-03-26"
   closing: "2018-05-13"
 counts:
-  previews: null
-  performances: 0
+  previews: 30
+  performances: 56
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theater"
       city: "New York"
       start: "2018-03-26"
       end: "2018-05-13"
@@ -79,7 +79,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dawn"
+      performer: "Annie Fox"
+      person_id: "6038"
+      covers: null
+      start: null
+      end: null
+    - character: "William"
+      performer: "David Pegram"
+      person_id: "22130"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeff; Bill"
+      performer: "Rowan Vickers"
+      person_id: "96441"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -95,6 +113,34 @@ people:
       role: "director"
       name: "Trip Cullman"
       person_id: "106178"
+    - department: "direction"
+      role: "Director"
+      name: "Trip Cullman"
+      person_id: "106178"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Susanna Wolk"
+      person_id: "pbp-susannawolk"
+    - department: "direction"
+      role: "Director of Finance, Second Stage Theatre"
+      name: "Samuel J. Bellinger"
+      person_id: "pbp-samueljbellinger"
+    - department: "direction"
+      role: "Director of Development, Second Stage Theatre"
+      name: "Rob Mooney"
+      person_id: "pbp-robmooney"
+    - department: "direction"
+      role: "Director of Marketing & Communications, Second Stage Theatre"
+      name: "Laura DiLorenzo"
+      person_id: "pbp-lauradilorenzo"
+    - department: "direction"
+      role: "Founder & Artistic Director, Second Stage Theatre"
+      name: "Carole Rothman"
+      person_id: "14878"
+    - department: "direction"
+      role: "Executive Director, Second Stage Theatre"
+      name: "Casey Reitz"
+      person_id: "15245"
     - department: "design"
       role: "sound designer"
       name: "Darron L West"
@@ -111,6 +157,42 @@ people:
       role: "costume designer"
       name: "Paloma Young"
       person_id: "86588"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paloma Young"
+      person_id: "86588"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Design"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tina McCartney"
+      person_id: "pbp-tinamccartney"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Justin Partier"
+      person_id: "61588"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
   producers:
     - role: "producer (artistic producer, second stage theater)"
       name: "Christopher Burney"
@@ -118,7 +200,22 @@ people:
     - role: "producer"
       name: "Second Stage Theatre"
       person_id: "99202"
-  crew: []
+    - role: "Producer"
+      name: "Second Stage Theater"
+      person_id: "99201"
+    - role: "Artistic Producer, Second Stage Theatre"
+      name: "Christopher Burney"
+      person_id: "18029"
+  crew:
+    - role: "Production Manager"
+      name: "Bethany Weinstein Stewert"
+      person_id: "pbp-bethanyweinsteinstewert"
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Stage Manager"
+      name: "Kelly Levy"
+      person_id: "pbp-kellylevy"
   orchestra: []
   replacements: []
 box_office:
@@ -249,12 +346,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -280,7 +374,7 @@ sources:
 
 # Lobby Hero
 
-*Original play · opened 26 March 2018 at the Hayes Theatre, New York*
+*Original play · opened 26 March 2018 at the Helen Hayes Theater, New York*
 
 ## Summary
 
@@ -292,11 +386,12 @@ Lobby Hero is a play by Kenneth Lonergan. It premiered off-Broadway in 2001.
 | --- | --- |
 | Opened | 2018-03-26 |
 | Previewed from | 2018-03-01 |
+| Previews | 30 |
 | Closed | 2018-05-13 |
-| Performances | unknown |
+| Performances | 56 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -319,7 +414,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dawn | Annie Fox | Understudy/Swing |
+| Jeff; Bill | Rowan Vickers | Understudy/Swing |
+| William | David Pegram | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -329,6 +432,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Susanna Wolk |
+| Director | Trip Cullman |
+| Director of Development, Second Stage Theatre | Rob Mooney |
+| Director of Finance, Second Stage Theatre | Samuel J. Bellinger |
+| Director of Marketing & Communications, Second Stage Theatre | Laura DiLorenzo |
+| Executive Director, Second Stage Theatre | Casey Reitz |
+| Founder & Artistic Director, Second Stage Theatre | Carole Rothman |
 | director | Trip Cullman |
 | producer (executive director, second stage theater) | Casey Reitz |
 | producer (founder & artistic director, second stage theater) | Carole Rothman |
@@ -337,6 +447,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Tina McCartney |
+| Associate Lighting Designer | Justin Partier |
+| Associate Scenic Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Designer | Charles Coes |
+| Costume Design | Paloma Young |
+| Lighting Design | Japhy Weideman |
+| Scenic Design | David Rockwell |
+| Sound Design | Darron L West |
 | costume designer | Paloma Young |
 | lighting designer | Japhy Weideman |
 | scenic designer | David Rockwell |
@@ -346,6 +464,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Artistic Producer, Second Stage Theatre | Christopher Burney |
+| Casting | Adam Caldwell, Karyn Casl, Telsey + Company, William Cantler |
+| Company Manager | Jonathan Whitton |
+| General Manager | Seth Shepsle |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Producer | Second Stage Theater |
 | casting | Telsey + Company |
 | general manager | Seth Shepsle |
 | producer | Second Stage Theatre |
@@ -353,7 +479,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Bethany Weinstein Stewert |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | Kelly Levy |
 
 ## Orchestra
 
@@ -361,7 +491,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Dialect Coach | Kate Wilson |
+| Playwright | Kenneth Lonergan |
+| Production Photographer | Joan Marcus |
 
 ## Box Office
 
@@ -402,13 +536,9 @@ The show follows a security guard in his late 20s, his strict supervisor, and an
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

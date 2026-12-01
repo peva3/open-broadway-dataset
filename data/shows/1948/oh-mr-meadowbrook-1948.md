@@ -80,6 +80,10 @@ people:
       role: "director (staging)"
       name: "Harry Ellerbe"
       person_id: "43934"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Ellerbe"
+      person_id: "43934"
     - department: "design"
       role: "costume designer"
       name: "Lucille Little"
@@ -88,8 +92,19 @@ people:
       role: "scenic designer"
       name: "Wolfgang Roth"
       person_id: "112085"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucille Little"
+      person_id: "69912"
   producers:
     - role: "producer"
+      name: "John Yorke"
+      person_id: "58876"
+    - role: "Producer"
       name: "John Yorke"
       person_id: "58876"
   crew: []
@@ -157,6 +172,7 @@ sources:
 | --- | --- |
 | Opened | 1948-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-01-29 |
 | Performances | 41 |
 | Intermissions | 0 |
@@ -185,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -193,12 +213,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Ellerbe |
 | director (staging) | Harry Ellerbe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucille Little |
+| Scenic Design | Wolfgang Roth |
 | costume designer | Lucille Little |
 | scenic designer | Wolfgang Roth |
 
@@ -206,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Yorke |
 | producer | John Yorke |
 
 ## Stage Crew
@@ -220,6 +244,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Pauline Jamerson, Ronald Telfer |
 | playwright | Ronald Telfer |
 
 ## Box Office

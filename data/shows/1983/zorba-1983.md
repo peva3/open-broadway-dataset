@@ -10,17 +10,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-10-05"
   opening: "1983-10-16"
   closing: "1984-09-02"
 counts:
-  previews: null
+  previews: 14
   performances: 362
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1983-10-16"
       end: "1984-09-02"
@@ -227,7 +227,172 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Vivian Blaine"
+      person_id: "108125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Athena; Crow"
+      performer: "Suzanne Costallos"
+      person_id: "102327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Konstandi; Russian Admiral; Turkish Dancer"
+      performer: "Frank DeSal"
+      person_id: "35375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crow; Marika"
+      performer: "Angelina Fiordellisi"
+      person_id: "5010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cafe Whore; Maria"
+      performer: "Karen Giombetti"
+      person_id: "61783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katapolis; Monk"
+      performer: "Peter Kevoian"
+      person_id: "89268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marinakos; Monk"
+      performer: "Peter Marinos"
+      person_id: "89315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marsalias; Monk"
+      performer: "Rob Marshall"
+      person_id: "93609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Admiral; Monk; Thanassai"
+      performer: "John Mineo"
+      person_id: "58173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crow; Despo"
+      performer: "Panchali Null"
+      person_id: "86703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Italian Admiral; Yorgo"
+      performer: "Richard Warren Pugh"
+      person_id: "93244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Woman"
+      performer: "Debbie Gravitte"
+      person_id: "22632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Admiral; Priest"
+      performer: "Paul Straney"
+      person_id: "88031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crow; Sophia"
+      performer: "Pamela Trevisani"
+      person_id: "86690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nikos"
+      performer: "Robert Westenberg"
+      person_id: "94987"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Manolakas"
+      performer: "Chip Cornelius"
+      person_id: "17630"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Hortense"
+      performer: "Suzanne Costallos"
+      person_id: "102327"
+      covers: null
+      start: null
+      end: null
+    - character: "Nikos"
+      performer: "Michael Dantuono"
+      person_id: "78582"
+      covers: null
+      start: null
+      end: null
+    - character: "The Woman"
+      performer: "Angelina Fiordellisi"
+      person_id: "5010"
+      covers: null
+      start: null
+      end: null
+    - character: "Zorba"
+      performer: "Charles Karel"
+      person_id: "16551"
+      covers: null
+      start: null
+      end: null
+    - character: "Mavrodani; Zorba"
+      performer: "James Lockhart"
+      person_id: "51822"
+      covers: null
+      start: null
+      end: null
+    - character: "Mimiko"
+      performer: "John Mineo"
+      person_id: "58173"
+      covers: null
+      start: null
+      end: null
+    - character: "The Widow"
+      performer: "Susan Terry"
+      person_id: "102207"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jim Litten"
+      person_id: "55506"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Danielle R Striker"
+      person_id: "21129"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -259,6 +424,22 @@ people:
       role: "dance music arranger"
       name: "Thomas Fay"
       person_id: "104465"
+    - department: "music"
+      role: "Musical Director"
+      name: "Randolph Mauldin"
+      person_id: "91331"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Antony Geralis"
+      person_id: "6390"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Paul Gemignani"
+      person_id: "87628"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
@@ -269,6 +450,18 @@ people:
       person_id: "78515"
     - department: "direction"
       role: "choreographer (additional choreography)"
+      name: "Theodore Pappas"
+      person_id: "104177"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Cacoyannis"
+      person_id: "78515"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Additional Choreography"
       name: "Theodore Pappas"
       person_id: "104177"
     - department: "design"
@@ -295,6 +488,34 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hal George"
+      person_id: "42888"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Steve Atha"
+      person_id: "101472"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Steve Atha"
+      person_id: "101472"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "associate producer"
       name: "Alecia Parker"
@@ -302,6 +523,15 @@ people:
     - role: "producer"
       name: "Fran Weissler"
       person_id: "34502"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Kenneth John Productions"
+      person_id: "63486"
+    - role: "Associate Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
   crew:
     - role: "assistant stage manager"
       name: "James Lockhart"
@@ -312,8 +542,29 @@ people:
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+    - role: "Assistant Stage Manager"
+      name: "James Lockhart"
+      person_id: "51822"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jeff McCarthy"
+      person_id: "54203"
+      character: "Nikos"
+    - role: "Replacement Performer"
+      name: "Steven Yuhasz"
+      person_id: "101733"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Cynthia Sophiea"
+      person_id: "20235"
+      character: "Understudy"
 box_office:
   source: null
   first_week: null
@@ -358,11 +609,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -387,7 +635,7 @@ sources:
 
 # Zorba
 
-*Revival musical · opened 16 October 1983 at the Broadway Theatre (Broadway), New York*
+*Revival musical · opened 16 October 1983 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -399,12 +647,13 @@ The musical premiered on Broadway in 1968 in a production directed by Harold Pri
 | Field | Value |
 | --- | --- |
 | Opened | 1983-10-16 |
-| Previewed from | — |
+| Previewed from | 1983-10-05 |
+| Previews | 14 |
 | Closed | 1984-09-02 |
 | Performances | 362 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -417,30 +666,45 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anagnosti | Tim Flavin |
 | Athena | Suzanne Costallos |
+| Athena; Crow | Suzanne Costallos |
 | Cafe Whore | Karen Giombetti |
+| Cafe Whore; Maria | Karen Giombetti |
 | Constable | Raphael LaManna |
+| Crow; Despo | Panchali Null |
+| Crow; Marika | Angelina Fiordellisi |
+| Crow; Sophia | Pamela Trevisani |
 | Despo | Panchali Null |
+| English Admiral; Priest | Paul Straney |
 | French Admiral | John Mineo |
+| French Admiral; Monk; Thanassai | John Mineo |
 | Italian Admiral | Richard Warren Pugh |
+| Italian Admiral; Yorgo | Richard Warren Pugh |
+| Katapolis; Monk | Peter Kevoian |
 | Katina | Susan Terry |
 | Konstandi/Russian Admiral/Turkish Dancer | Frank DeSal |
+| Konstandi; Russian Admiral; Turkish Dancer | Frank DeSal |
 | Madame Hortense | Lila Kedrova |
 | Manolakas | Michael Dantuono |
 | Marika | Angelina Fiordellisi |
 | Marinakos | Peter Marinos |
+| Marinakos; Monk | Peter Marinos |
 | Marsalias | Rob Marshall |
+| Marsalias; Monk | Rob Marshall |
 | Mavrodani | Charles Karel |
 | Mavrodani | James Lockhart |
 | Mimiko | Aurelio Padron |
 | Monk | Peter Kevoian |
 | Niko | Robert Westenberg |
+| Nikos | Robert Westenberg |
 | Pavli | Thomas David Scalise |
 | Performer | Danielle R Striker |
 | Performer | Jim Litten |
 | Priest/English Admiral | Paul Straney |
 | Sophia | Pamela Trevisani |
 | The Widow | Taro Meyer |
+| The Woman | Debbie Gravitte |
 | The Woman | Debbie Shapiro |
+| Unnamed role | Vivian Blaine |
 | Vassilakas | Chip Cornelius |
 | Zorba | Anthony Quinn |
 
@@ -448,12 +712,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Madame Hortense | Suzanne Costallos | Understudy/Swing |
+| Manolakas | Chip Cornelius | Understudy/Swing |
+| Mavrodani; Zorba | James Lockhart | Understudy/Swing |
+| Mimiko | John Mineo | Understudy/Swing |
+| Nikos | Michael Dantuono | Understudy/Swing |
+| Swing | Danielle R Striker | Understudy/Swing |
+| Swing | Jim Litten | Understudy/Swing |
+| The Widow | Susan Terry | Understudy/Swing |
+| The Woman | Angelina Fiordellisi | Understudy/Swing |
+| Zorba | Charles Karel | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Nikos | Jeff McCarthy | Replacement Performer |
+| Swing | Steven Yuhasz | Replacement Performer |
+| Understudy | Cynthia Sophiea | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Antony Geralis |
+| Music Orchestrations | Don Walker |
+| Musical Director | Randolph Mauldin |
+| Musical Supervisor | Paul Gemignani |
 | assistant conductor | Antony Geralis |
 | composer | John Kander |
 | dance music arranger | Thomas Fay |
@@ -466,6 +753,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Choreography | Theodore Pappas |
+| Choreographer | Graciela Daniele |
+| Director | Michael Cacoyannis |
 | choreographer | Graciela Daniele |
 | choreographer (additional choreography) | Theodore Pappas |
 | director | Michael Cacoyannis |
@@ -474,6 +764,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Hal George |
+| Hair Design | Steve Atha |
+| Lighting Design | Marc B Weiss |
+| Make-Up Design | Steve Atha |
+| Scenic Design | David Chapman |
+| Sound Design | T Richard Fitzgerald |
 | assistant lighting designer | Susan A White |
 | costume designer | Hal George |
 | hair designer | Steve Atha |
@@ -485,6 +782,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Company Manager | Kathryn Frawley |
+| Associate Producer | Alecia Parker |
+| Casting | Howard Feuer, Jeremy Ritzer |
+| Company Manager | Rob Wallner |
+| General Manager | National Artists Management Company |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Barry &amp; Fran Weissler, Kenneth John Productions |
 | advertising | Lawrence Weiner And Associates |
 | assistant company manager | Kathryn Frawley |
 | associate producer | Alecia Parker |
@@ -498,6 +803,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Lockhart |
+| Production Stage Manager | Peter Lawrence |
+| Stage Manager | Jim Woolley |
 | assistant stage manager | James Lockhart |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
@@ -510,6 +818,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel | Nikos Kazantzakis |
+| Book | Joseph Stein |
+| Dance Arrangements | Tom Fay |
+| Dance Captain | Jim Litten |
+| Lyrics | Fred Ebb |
+| Music | John Kander |
+| Music Contractor | John Monaco |
+| Music Preparation Supervisor | Mathilde Pincus, Victor Jaroway |
 | assistant to miss daniele | Tina Paul |
 | bookwriter | Joseph Stein |
 | dance captain | Jim Litten |
@@ -543,14 +859,12 @@ Their plans and relationships are overtaken by a series of tragedies. The commun
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

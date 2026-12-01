@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-02-09"
-  closing: null
+  closing: "1932-02-22"
 counts:
   previews: null
   performances: 17
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1932-02-09"
-      end: null
+      end: "1932-02-22"
       note: null
   pre_broadway:
     flagged: false
@@ -49,6 +49,9 @@ people:
     - role: "producer"
       name: "Charles B Dillingham"
       person_id: "15925"
+    - role: "Producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
   crew: []
   orchestra: []
   replacements: []
@@ -84,7 +87,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -125,12 +127,13 @@ After this, he toured the United States, where he met the American composers Geo
 | --- | --- |
 | Opened | 1932-02-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-22 |
 | Performances | 17 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -147,6 +150,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -166,6 +173,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Dillingham |
 | producer | Charles B Dillingham |
 
 ## Stage Crew
@@ -180,6 +188,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Pianist | Mario Braggiotti |
+| Pianists | Jacques Fray |
 | pianists | Jacques Fray |
 
 ## Box Office
@@ -200,7 +210,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

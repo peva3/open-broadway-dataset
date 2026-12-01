@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-11-18"
   opening: "1996-12-19"
   closing: "1997-06-01"
 counts:
-  previews: null
+  previews: 35
   performances: 188
   intermissions: 1
 runtime_minutes: null
@@ -227,7 +227,137 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; The Nightingale of Samarkand"
+      performer: "Ann Brown"
+      person_id: "5203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Player; Ensemble"
+      performer: "Nick Cokas"
+      person_id: "84654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince (Prologue); Ensemble"
+      performer: "David Elder"
+      person_id: "21698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Royal Ballet; Ensemble"
+      performer: "Pascale Faye"
+      person_id: "86753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen (Prologue); Ensemble"
+      performer: "David Jennings"
+      person_id: "21888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Royal Ballet; Other Player; Ensemble"
+      performer: "Arte Phillips"
+      person_id: "6805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maitre 'd; Other Player; Ensemble"
+      performer: "Stephen Reed"
+      person_id: "101385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Aixa M. Rosario Medina"
+      person_id: "pbp-aixamrosariomedina"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess #12; Ensemble"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess (Prologue); Royal Quizmaster; Ensemble"
+      performer: "Bob Walton"
+      person_id: "12175"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Pamela Gold"
+      person_id: "86635"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Thomas Titone"
+      person_id: "104774"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Winnifred"
+      performer: "Janet Metz"
+      person_id: "52918"
+      covers: null
+      start: null
+      end: null
+    - character: "The King Sextimus"
+      performer: "Tom Alan Robbins"
+      person_id: "105274"
+      covers: null
+      start: null
+      end: null
+    - character: "The Queen Aggravain"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      covers: null
+      start: null
+      end: null
+    - character: "Jester; Prince Dauntless"
+      performer: "Bob Walton"
+      person_id: "12175"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Harry"
+      performer: "David Elder"
+      person_id: "21698"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Larken"
+      performer: "Ann Brown"
+      person_id: "5203"
+      covers: null
+      start: null
+      end: null
+    - character: "Master Merton"
+      performer: "Stephen Reed"
+      person_id: "101385"
+      covers: null
+      start: null
+      end: null
+    - character: "Minstrel"
+      performer: "Jason Opsahl"
+      person_id: "53167"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -251,6 +381,30 @@ people:
       role: "dance music arranger"
       name: "Tom Fay"
       person_id: "105383"
+    - department: "music"
+      role: "Musical Director"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Conductor"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Eric Stern"
+      person_id: "31258"
     - department: "direction"
       role: "director"
       name: "Gerald Gutierrez"
@@ -263,6 +417,18 @@ people:
       role: "assistant to the director"
       name: "Philip Schneidman"
       person_id: "89844"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Liza Gennaro"
+      person_id: "68152"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Philip Shneidman"
+      person_id: "pbp-philipshneidman"
     - department: "design"
       role: "assistant lighting designer"
       name: "Alexandra Pontone"
@@ -307,10 +473,74 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Rita Kogler"
+      person_id: "93495"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "JR Conklin"
+      person_id: "49976"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Alexandra Pontone"
+      person_id: "2762"
+    - department: "design"
+      role: "Assistant to Lighting Designer"
+      name: "D M Wood"
+      person_id: "20355"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Executive Producer"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "Joop Van+Den+Ende"
+      person_id: "59240"
+    - role: "Executive Producer"
+      name: "Dodger Management Group"
+      person_id: "23691"
   crew:
     - role: "stage manager"
       name: "Brian Meister"
@@ -321,6 +551,18 @@ people:
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Stage Manager"
+      name: "Brian Meister"
+      person_id: "12913"
+    - role: "Assistant Stage Manager"
+      name: "Tracy Burns"
+      person_id: "106064"
   orchestra:
     - instrument: "cello"
       performer: "David Miller"
@@ -354,7 +596,119 @@ people:
       performer: "Todd Ellison"
       person_id: "105223"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Todd Ellison"
+      person_id: "105223"
+      chair: null
+    - instrument: "Bass"
+      performer: "Richard Sarpola"
+      person_id: "93119"
+      chair: null
+    - instrument: "Cello"
+      performer: "Daniel D Miller"
+      person_id: "20890"
+      chair: null
+    - instrument: "Cello"
+      performer: "Laura Bontrager"
+      person_id: "64859"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "John Meyers"
+      person_id: "58153"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Adam Ben David"
+      person_id: "756"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Joe Mosello"
+      person_id: "56437"
+      chair: null
+    - instrument: "Viola"
+      performer: "Liuh Wen Ting"
+      person_id: "68115"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Edward Joffe"
+      person_id: "28024"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Thomas Titone"
+      person_id: "104774"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jeff Siebert"
+      person_id: "54224"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Joyce Chittick"
+      person_id: "60497"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Valencia Yearwood"
+      person_id: "pbp-valenciayearwood"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Alex Sanchez"
+      person_id: "2543"
+      character: "Ensemble; Jester; Other Player; Senior Jester; The Royal Ballet"
+    - role: "Replacement Performer"
+      name: "Scott Jovovich"
+      person_id: "99005"
+      character: "Ensemble; Prince (Prologue)"
+    - role: "Replacement Performer"
+      name: "Rosemary Loar"
+      person_id: "96291"
+      character: "Ensemble; Swing; Master Merton; The Queen Aggravain"
+    - role: "Replacement Performer"
+      name: "Stephen Reed"
+      person_id: "101385"
+      character: "Jester"
+    - role: "Replacement Performer"
+      name: "David Jennings"
+      person_id: "21888"
+      character: "Minstrel"
+    - role: "Replacement Performer"
+      name: "Jason Opsahl"
+      person_id: "53167"
+      character: "Prince Dauntless"
+    - role: "Replacement Performer"
+      name: "James Hindman"
+      person_id: "51652"
+      character: "Princess (Prologue)"
+    - role: "Replacement Performer"
+      name: "Nick Cokas"
+      person_id: "84654"
+      character: "Sir Harry"
+    - role: "Replacement Performer"
+      name: "Thom Christopher Warren"
+      person_id: "pbp-thomchristopherwarren"
+      character: "Swing; Jester; Prince Dauntless; Sir Harry"
+    - role: "Replacement Performer"
+      name: "Tina Ou"
+      person_id: "105141"
+      character: "The Royal Ballet"
+    - role: "Replacement Performer"
+      name: "Dana Winograd"
+      person_id: "pbp-danawinograd"
+      character: "The Royal Cellist"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1996-11-24"
@@ -538,11 +892,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -580,7 +931,8 @@ Once Upon a Mattress was written as a shorter play at the Tamiment adult summer 
 | Field | Value |
 | --- | --- |
 | Opened | 1996-12-19 |
-| Previewed from | — |
+| Previewed from | 1996-11-18 |
+| Previews | 35 |
 | Closed | 1997-06-01 |
 | Performances | 188 |
 | Intermissions | 1 |
@@ -606,35 +958,82 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Pascale Faye |
 | Ensemble | Sebastian LaCause |
+| Ensemble | Aixa M. Rosario Medina |
+| Ensemble; The Nightingale of Samarkand | Ann Brown |
 | Jester | David Hibbard |
 | Lady Larken | Jane Krakowski |
 | Maitre 'd | Stephen Reed |
+| Maitre 'd; Other Player; Ensemble | Stephen Reed |
 | Master Merton | Tom Alan Robbins |
 | Minstrel | Lawrence Clayton |
 | Other Player | Arte Phillips |
 | Other Player | Nick Cokas |
+| Other Player; Ensemble | Nick Cokas |
 | Performer | Thomas Titone |
 | Performer | Pamela Gold |
 | Prince (Prologue) | David Elder |
+| Prince (Prologue); Ensemble | David Elder |
 | Prince Dauntless | David Aaron Baker |
+| Princess #12; Ensemble | Jennifer Smith |
 | Princess (Prologue) | Bob Walton |
+| Princess (Prologue); Royal Quizmaster; Ensemble | Bob Walton |
 | Princess Winnifred | Sarah Jessica Parker |
 | Queen | David Jennings |
+| Queen (Prologue); Ensemble | David Jennings |
 | Sir Harry | Lewis Cleale |
 | The King Sextimus | Heath Lamberts |
 | The Queen Aggravain | Mary Lou Rosato |
+| The Royal Ballet; Ensemble | Pascale Faye |
+| The Royal Ballet; Other Player; Ensemble | Arte Phillips |
 | The Royal Cellist | Laura Bontrager |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jester; Prince Dauntless | Bob Walton | Understudy/Swing |
+| Lady Larken | Ann Brown | Understudy/Swing |
+| Master Merton | Stephen Reed | Understudy/Swing |
+| Minstrel | Jason Opsahl | Understudy/Swing |
+| Princess Winnifred | Janet Metz | Understudy/Swing |
+| Sir Harry | David Elder | Understudy/Swing |
+| Swing | Thomas Titone | Understudy/Swing |
+| Swing | Pamela Gold | Understudy/Swing |
+| The King Sextimus | Tom Alan Robbins | Understudy/Swing |
+| The Queen Aggravain | Jennifer Smith | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Thomas Titone | Replacement Performer |
+| Ensemble | Jeff Siebert | Replacement Performer |
+| Ensemble | Joyce Chittick | Replacement Performer |
+| Ensemble | Valencia Yearwood | Replacement Performer |
+| Ensemble; Jester; Other Player; Senior Jester; The Royal Ballet | Alex Sanchez | Replacement Performer |
+| Ensemble; Prince (Prologue) | Scott Jovovich | Replacement Performer |
+| Ensemble; Swing; Master Merton; The Queen Aggravain | Rosemary Loar | Replacement Performer |
+| Jester | Stephen Reed | Replacement Performer |
+| Minstrel | David Jennings | Replacement Performer |
+| Prince Dauntless | Jason Opsahl | Replacement Performer |
+| Princess (Prologue) | James Hindman | Replacement Performer |
+| Sir Harry | Nick Cokas | Replacement Performer |
+| Swing; Jester; Prince Dauntless; Sir Harry | Thom Christopher Warren | Replacement Performer |
+| The Royal Ballet | Tina Ou | Replacement Performer |
+| The Royal Cellist | Dana Winograd | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Todd Ellison |
+| Conductor | Eric Stern |
+| Incidental Music Arrangements | Eric Stern |
+| Musical Director | Eric Stern |
+| Orchestrations | Bruce Coughlin |
+| Vocal Arrangements | Eric Stern |
 | assistant conductor | Adam Ben David |
 | composer | Mary Rodgers |
 | dance music arranger | Tom Fay |
@@ -645,6 +1044,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Philip Shneidman |
+| Choreographer | Liza Gennaro |
+| Director | Gerald Gutierrez |
 | assistant to the director | Philip Schneidman |
 | choreographer | Liza Gennaro |
 | director | Gerald Gutierrez |
@@ -653,6 +1055,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | MaryAnn D Smith |
+| Assistant Lighting Design | Alexandra Pontone |
+| Assistant Scenic Design | Eric Renschler, Shelley Barclay |
+| Assistant to Lighting Designer | D M Wood |
+| Associate Costume Design | Angelina Avallone |
+| Associate Lighting Design | Rita Kogler |
+| Associate Sound Design | JR Conklin |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Pat Collins |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Thomas Morse |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | Alexandra Pontone |
 | assistant scenic designer | Eric Renschler |
@@ -669,6 +1083,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Brian Sumby |
+| Associate General Manager | Steven H David |
+| Casting | Jay Binder |
+| Company Manager | Marcia Goldberg |
+| Executive Producer | David, Strong, Warner, Inc., Dodger Management Group |
+| General Manager | David, Strong, Warner, Inc. |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Aperture Public Relations, Susanne Tighe |
+| Producer | Joop Van+Den+Ende, The+Dodgers |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Brian Sumby |
 | associate general manager | Steven H David |
@@ -684,6 +1108,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tracy Burns |
+| Production Manager | Peter Fulbright |
+| Production Stage Manager | Steven Beckler |
+| Stage Manager | Brian Meister |
 | production manager | Peter Fulbright |
 | production stage manager | Steve Beckler |
 | stage manager | Brian Meister |
@@ -692,6 +1120,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Richard Sarpola |
+| Cello | Daniel D Miller, Laura Bontrager |
+| Drums/Percussion | John Meyers |
+| Keyboards | Adam Ben David, Todd Ellison |
+| Trombone | Keith O'Quinn |
+| Trumpet | Glenn Drewes, Joe Mosello |
+| Viola | Liuh Wen Ting |
+| Woodwinds | Edward Joffe, Rick Heckman, Roger Rosenberg |
 | bass | Richard Sarpola |
 | cello | David Miller |
 | drums/percussion | John Meyers |
@@ -705,6 +1141,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Technical Supervisor | Robert W. Schuck |
+| Assistant to Ms. Gennaro | Bill Badolato |
+| Assistant to Ms. Greenwood | Milan Shahani |
+| Based on "The Princess and the Pea" | Hans Christian Andersen |
+| Book | Dean Fuller, Jay Thompson, Marshall Barer |
+| Concert Master | Michael Roth |
+| Dance Arrangements | Tom Fay |
+| Dance Captain | Thomas Titone |
+| Lyrics | Marshall Barer |
+| Music | Mary Rodgers |
+| Music Coordinator | John Miller |
+| Music Preparation | Peter Miller |
+| Princess Pratfall Coordinator | Rick Sordelet |
+| Production Supervisor | Steven Beckler |
+| Synthesizer Programmer | Bruce Samuels |
 | assistant to ms. gennaro | Bill Badolato |
 | assistant to ms. greenwood | Milan Shahani |
 | bookwriter | Jay Thompson |
@@ -757,12 +1208,8 @@ The King, the Minstrel and the Jester catch Larken trying to run away, and they 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

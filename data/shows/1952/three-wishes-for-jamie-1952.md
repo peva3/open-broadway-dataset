@@ -422,6 +422,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nora; Singer"
+      performer: "Michele Burke"
+      person_id: "79375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Patrick; McCaffrey"
+      performer: "Wilton Clary"
+      person_id: "111905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jess Proddy"
+      performer: "Royal Dano"
+      person_id: "pbp-royaldano"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Pud Flanagan"
+      person_id: "90472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridgie Quinn; Singer"
+      performer: "Marie Gibson"
+      person_id: "73478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Jackie Scholle"
+      person_id: "pbp-jackiescholle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Martin Walker"
+      person_id: "75387"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -434,6 +483,18 @@ people:
       role: "vocal music arranger"
       name: "William Ellfeldt"
       person_id: "110564"
+    - department: "music"
+      role: "Conductor"
+      name: "Joseph Littau"
+      person_id: "59774"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "William Ellfeldt"
+      person_id: "110564"
     - department: "direction"
       role: "director (staging)"
       name: "Abe Burrows"
@@ -442,12 +503,45 @@ people:
       role: "choreographer"
       name: "Herbert Ross"
       person_id: "46704"
+    - department: "direction"
+      role: "Staging"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ted Cappy"
+      person_id: "103185"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Eugene Loring"
+      person_id: "32387"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
   producers:
     - role: "producer"
       name: "Arthur Lewis"
       person_id: "7145"
+    - role: "Producer"
+      name: "Albert Lewis"
+      person_id: "2146"
+    - role: "Producer"
+      name: "Arthur Lewis"
+      person_id: "7145"
   crew:
     - role: "stage manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
   orchestra: []
@@ -522,6 +616,7 @@ Based on O'Neal's 1949 novel The Three Wishes of Jamie McRuin, the fantasy focus
 | --- | --- |
 | Opened | 1952-03-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-06-07 |
 | Performances | 92 |
 | Intermissions | 1 |
@@ -538,7 +633,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aunt Bid | Grania O'Malley |
+| Big Patrick; McCaffrey | Wilton Clary |
+| Bridgie Quinn; Singer | Marie Gibson |
 | Child | Alfred Catal |
+| Child | Martin Walker |
+| Child | Pud Flanagan |
+| Child | Jackie Scholle |
 | Dancer | Buddy Bryan |
 | Dancer | Don Driver |
 | Dancer | Donn Driver |
@@ -560,6 +660,7 @@ No pre-Broadway engagement recorded.
 | Father Kerrigan | Ralph Morgan |
 | Jamie McRuin | John Raitt |
 | Jess Proddy | Dano |
+| Jess Proddy | Royal Dano |
 | Johnny Finley (Child) | Jack Scholle |
 | Kenneth Francis (Child) | Pud Flanagan |
 | Kevin | Billy Chapin |
@@ -567,6 +668,7 @@ No pre-Broadway engagement recorded.
 | Maeve Harrigan | Anne Jeffreys |
 | McCaffrey | Wilton Clary |
 | Nora | Michele Burke |
+| Nora; Singer | Michele Burke |
 | Owen Roe Tavish | Bert Wheeler |
 | Power O'Malley | Walter Burke |
 | Principal Dancer | Sandra Zeil |
@@ -600,10 +702,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements | William Ellfeldt |
+| Conductor | Joseph Littau |
+| Orchestrations | Robert Russell Bennett |
 | composer | Ralph Blane |
 | vocal music arranger | William Ellfeldt |
 
@@ -611,23 +720,30 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Eugene Loring, Herbert Ross, Ted Cappy |
+| Staging | Abe Burrows |
 | choreographer | Herbert Ross |
 | director (staging) | Abe Burrows |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Miles White |
+| Scenic Design | George Jenkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert Lewis, Arthur Lewis |
 | producer | Arthur Lewis |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Phil Friedman |
 | stage manager | Phil Friedman |
 
 ## Orchestra
@@ -638,6 +754,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Charles O'Neal |
+| Book | Abe Burrows, Charles O'Neal |
+| Lyrics | Ralph Blane |
+| Music | Ralph Blane |
 | theatre owner / operator | Anthony Brady Farrell |
 
 ## Box Office

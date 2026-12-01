@@ -241,12 +241,26 @@ people:
       role: "director (staging)"
       name: "Roy Hargrave"
       person_id: "96546"
+    - department: "direction"
+      role: "Staging"
+      name: "Roy Hargrave"
+      person_id: "96546"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
+      name: "Dorothy Willard"
+      person_id: "25490"
+    - role: "Producer"
+      name: "Richard Skinner"
+      person_id: "93155"
+    - role: "Producer"
       name: "Dorothy Willard"
       person_id: "25490"
   crew: []
@@ -314,6 +328,7 @@ sources:
 | --- | --- |
 | Opened | 1945-02-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-02-15 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -365,6 +380,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -373,18 +392,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Roy Hargrave |
 | director (staging) | Roy Hargrave |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dorothy Willard, Richard Skinner |
 | producer | Dorothy Willard |
 
 ## Stage Crew
@@ -399,6 +421,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Short Story | Melville Davisson Post |
+| Writer | Elizabeth McFadden |
 | playwright | Elizabeth McFadden |
 
 ## Box Office

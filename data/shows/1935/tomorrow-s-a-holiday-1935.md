@@ -282,6 +282,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Paul Siebert"
+      performer: "King Calder"
+      person_id: "pbp-kingcalder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Butler"
+      performer: "Royal C. Stout"
+      person_id: "pbp-royalcstout"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -290,15 +304,29 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Thompson"
       person_id: "112104"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
   producers:
     - role: "producer"
       name: "John Golden"
       person_id: "57569"
     - role: "producer (in association with)"
+      name: "Joseph Schildkraut"
+      person_id: "60000"
+    - role: "Producer"
+      name: "John Golden"
+      person_id: "57569"
+    - role: "Associated Producer"
       name: "Joseph Schildkraut"
       person_id: "60000"
   crew: []
@@ -367,6 +395,7 @@ sources:
 | --- | --- |
 | Opened | 1935-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -383,6 +412,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Butler | Stout |
+| A Butler | Royal C. Stout |
 | A Girl | Kathleen Moran |
 | A Nurse | Mary Power |
 | A Patient | S Miller Kent |
@@ -413,6 +443,7 @@ No pre-Broadway engagement recorded.
 | Oppen | Gage Clark |
 | Otto Eltz | Donald Foster |
 | Paul Siebert | Calder |
+| Paul Siebert | King Calder |
 | Planner | James La Curto |
 | Robert Heym | William David |
 | Scheibel | Charles Halton |
@@ -425,6 +456,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -433,18 +468,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Joseph Schildkraut |
+| Producer | John Golden |
 | producer | John Golden |
 | producer (in association with) | Joseph Schildkraut |
 
@@ -458,7 +497,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book Adaptation | Romney Brent |
+| German Source Material | Hans Adler, Leo Perutz |
 
 ## Box Office
 

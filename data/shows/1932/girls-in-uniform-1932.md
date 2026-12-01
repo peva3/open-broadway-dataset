@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-12-30"
-  closing: null
+  closing: "1933-01-07"
 counts:
   previews: null
   performances: 12
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1932-12-30"
-      end: null
+      end: "1933-01-07"
       note: null
   pre_broadway:
     flagged: false
@@ -345,6 +345,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fräulein von Atams"
+      performer: "Mathilde Baring"
+      person_id: "76526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fräulein von Nordeck"
+      performer: "Roberta Beatty"
+      person_id: "95037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fräulein von Gaerschner"
+      performer: "Edith Gresham"
+      person_id: "27078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fräulein von Bernberg"
+      performer: "Rose Hobart"
+      person_id: "96129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fräulein von Kesten"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -353,8 +388,15 @@ people:
       role: "director (staging)"
       name: "Frank Gregory"
       person_id: "35506"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Gregory"
+      person_id: "35506"
   producers:
     - role: "producer"
+      name: "Sidney Phillips"
+      person_id: "100145"
+    - role: "Producer"
       name: "Sidney Phillips"
       person_id: "100145"
   crew: []
@@ -392,7 +434,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -419,7 +460,7 @@ sources:
 
 # Girls in Uniform
 
-*Original play · opened 30 December 1932 at the Booth Theatre (Broadway), New York*
+*Original play · opened 30 December 1932 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -437,12 +478,13 @@ Mädchen in Uniform (1958 film), a German drama film
 | --- | --- |
 | Opened | 1932-12-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-01-07 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -459,6 +501,11 @@ No pre-Broadway engagement recorded.
 | Frau Alden | May Ediss |
 | Frau Lehmann | Hope Landen |
 | Freda | Ruth Gilbert |
+| Fräulein von Atams | Mathilde Baring |
+| Fräulein von Bernberg | Rose Hobart |
+| Fräulein von Gaerschner | Edith Gresham |
+| Fräulein von Kesten | Jane Seymour |
+| Fräulein von Nordeck | Roberta Beatty |
 | Greta | Jonatha Jones |
 | Ilse von Treischke | Margaret Oliver |
 | Ilse von Westhagen | Florence McGee |
@@ -504,6 +551,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -512,6 +563,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Gregory |
 | director (staging) | Frank Gregory |
 
 ## Design
@@ -522,6 +574,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sidney Phillips |
 | producer | Sidney Phillips |
 
 ## Stage Crew
@@ -536,6 +589,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Barbara Burnham |
+| Writer | Christa Winsloe |
 | playwright | Christa Winsloe |
 
 ## Box Office
@@ -556,7 +611,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

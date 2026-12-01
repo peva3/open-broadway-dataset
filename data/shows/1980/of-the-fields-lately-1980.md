@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-05-23"
   opening: "1980-05-27"
   closing: "1980-05-31"
 counts:
-  previews: null
+  previews: 4
   performances: 8
   intermissions: 0
 runtime_minutes: null
@@ -37,12 +37,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jacob Mercer"
+      performer: "William Cain"
+      person_id: "110345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Mercer"
+      performer: "Chris Cooper"
+      person_id: "17686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Mercer"
+      performer: "Mary Fogarty"
+      person_id: "75771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wiff Roach"
+      performer: "John Leighton"
+      person_id: "57969"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jamie Brown"
+      person_id: "52336"
+    - department: "direction"
+      role: "Director"
       name: "Jamie Brown"
       person_id: "52336"
     - department: "design"
@@ -57,11 +89,29 @@ people:
       role: "lighting designer"
       name: "Richard Dorfman"
       person_id: "92670"
+    - department: "design"
+      role: "Scenic Design"
+      name: "J Robin Modereger"
+      person_id: "49737"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dolores Gamba"
+      person_id: "23803"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Dorfman"
+      person_id: "92670"
   producers:
     - role: "producer"
       name: "Patricia Flynn Peale"
       person_id: "86981"
-  crew: []
+    - role: "Producer"
+      name: "Patricia Flynn Peale"
+      person_id: "86981"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Brooke Allen"
+      person_id: "13065"
   orchestra: []
   replacements: []
 box_office:
@@ -96,10 +146,8 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -137,7 +185,8 @@ A 2009 revival of the play at Soulpepper Theatre starred Jeff Lillico as Ben, Ke
 | Field | Value |
 | --- | --- |
 | Opened | 1980-05-27 |
-| Previewed from | — |
+| Previewed from | 1980-05-23 |
+| Previews | 4 |
 | Closed | 1980-05-31 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -153,13 +202,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ben Mercer | Chris Cooper |
+| Jacob Mercer | William Cain |
+| Mary Mercer | Mary Fogarty |
 | Performer | Chris Cooper |
+| Wiff Roach | John Leighton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -169,12 +226,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jamie Brown |
 | director | Jamie Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Dolores Gamba |
+| Lighting Design | Richard Dorfman |
+| Scenic Design | J Robin Modereger |
 | costume designer | Dolores Gamba |
 | lighting designer | Richard Dorfman |
 | scenic designer | J Robin Modereger |
@@ -183,11 +244,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Patricia Flynn Peale |
 | producer | Patricia Flynn Peale |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Brooke Allen |
 
 ## Orchestra
 
@@ -197,6 +262,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Design Supervision | James Tilton |
+| Writer | David French |
 | playwright | David French |
 
 ## Box Office
@@ -217,10 +284,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

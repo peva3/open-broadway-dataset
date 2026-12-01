@@ -7,22 +7,22 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-12-26"
   opening: "1966-12-27"
-  closing: null
+  closing: "1967-04-09"
 counts:
-  previews: null
+  previews: 1
   performances: 105
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1966-12-27"
-      end: null
+      end: "1967-04-09"
       note: null
   pre_broadway:
     flagged: false
@@ -64,6 +64,10 @@ people:
       role: "production designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bishop Sound and Electrical Co., Ltd."
+      person_id: "pbp-bishopsoundandelectricalcoltd"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -77,11 +81,26 @@ people:
     - role: "associate producer"
       name: "Sidney Lanier"
       person_id: "100120"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Associate Producer"
+      name: "Sidney Lanier"
+      person_id: "100120"
+    - role: "Original Producer"
+      name: "Nine O'Clock Theatre"
+      person_id: "84997"
   crew:
     - role: "production stage manager"
       name: "Jake Hamilton"
       person_id: "51093"
     - role: "stage manager"
+      name: "Paul Maloney"
+      person_id: "87807"
+    - role: "Production Stage Manager"
+      name: "Jake Hamilton"
+      person_id: "51093"
+    - role: "Stage Manager"
       name: "Paul Maloney"
       person_id: "87807"
   orchestra: []
@@ -118,8 +137,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -144,7 +161,7 @@ sources:
 
 # At the Drop of Another Hat
 
-*Original musical · opened 27 December 1966 at the Booth Theatre (Broadway), New York*
+*Original musical · opened 27 December 1966 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -157,13 +174,14 @@ The show toured widely, including tours in Australia (1964), Hong Kong and Engla
 | Field | Value |
 | --- | --- |
 | Opened | 1966-12-27 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1966-12-26 |
+| Previews | 1 |
+| Closed | 1967-04-09 |
 | Performances | 105 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -182,6 +200,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -197,6 +219,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Sound Design | Bishop Sound and Electrical Co., Ltd. |
 | production designer | Ralph Alswang |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -204,6 +227,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Associate Producer | Sidney Lanier |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | Bill Doll &amp; Company, Inc. |
+| Original Producer | Nine O'Clock Theatre |
+| Press Representative | Midori Tsuji, Ted Goldsmith, Virginia Holden |
+| Producer | Alexander H Cohen |
 | advertising | Ingram Ash |
 | assistant to the producer | Davina Crawford |
 | associate producer | Sidney Lanier |
@@ -218,6 +249,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jake Hamilton |
+| Stage Manager | Paul Maloney |
 | production stage manager | Jake Hamilton |
 | stage manager | Paul Maloney |
 
@@ -229,6 +262,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Michael Flanders |
+| Music | Donald Swann |
+| Photographer | Angus McBean |
+| Production Supervisor | Jerry Adler |
 | production assistant | Jan Monkhouse |
 | production associate | Hildy Parks |
 | production photographer | Angus McBean |
@@ -253,8 +290,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

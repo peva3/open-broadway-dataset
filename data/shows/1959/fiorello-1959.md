@@ -338,7 +338,278 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Marty May"
+      person_id: "75424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Willi Burke"
+      person_id: "110142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Harty"
+      person_id: "87005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Margery Gray"
+      person_id: "72777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Roche"
+      person_id: "76219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Heckler; Dancer; Derby"
+      performer: "Bob D Bernard"
+      person_id: "11969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Elaine Cancilla"
+      person_id: "28854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Charlene Carter"
+      person_id: "15837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Zappatella; Singer"
+      performer: "David Collyer"
+      person_id: "21630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator"
+      performer: "Frederic Downs"
+      person_id: "36796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lopez; Politician"
+      performer: "HF Green"
+      person_id: "42789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Patricia Harty"
+      person_id: "87005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Ed Peterson; Singer"
+      performer: "Del Horstmann"
+      person_id: "22820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Man; Dancer"
+      performer: "Scott Hunter"
+      person_id: "98993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Player; Singer"
+      performer: "Ron Husmann"
+      person_id: "95634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florence; Singer"
+      performer: "Deedy Irwin"
+      person_id: "22782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary; Singer"
+      performer: "Mara Landi"
+      person_id: "71956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "5th Player; Singer; Tough Man"
+      performer: "David London"
+      person_id: "22002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Nina"
+      performer: "Lynda Lynch"
+      person_id: "70378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Heckler; Dancer"
+      performer: "James Maher"
+      person_id: "51856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "6th Player; Reporter; Singer"
+      performer: "Julian Patrick"
+      person_id: "61103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Patsy Peterson"
+      person_id: "87316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Player; Commissioner"
+      performer: "Michael Quinn"
+      person_id: "pbp-michaelquinn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dellas Rennie"
+      person_id: "22875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sophie"
+      performer: "Lynn Ross"
+      person_id: "70470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Heckler; 2nd Man; Dancer; Frankie Scarpini"
+      performer: "Michael Scrittorale"
+      person_id: "79156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Player; Frantic"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dan Siretta"
+      person_id: "20749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Heckler; Judge Carter; Seedy Man"
+      performer: "Joseph Toner"
+      person_id: "60064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Nina"
+      performer: "Pat Turner"
+      person_id: "86877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Pomerantz"
+      performer: "Helen Verbit"
+      person_id: "45668"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fiorello LaGuardia"
+      performer: "Harvey Lembeck"
+      person_id: "44582"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie"
+      performer: "Eileen Rodgers"
+      person_id: "28799"
+      covers: null
+      start: null
+      end: null
+    - character: "Thea"
+      performer: "Ginny Perlowin"
+      person_id: "40636"
+      covers: null
+      start: null
+      end: null
+    - character: "Dora"
+      performer: "Patricia Harty"
+      person_id: "87005"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Marino; Morris"
+      performer: "David Collyer"
+      person_id: "21630"
+      covers: null
+      start: null
+      end: null
+    - character: "Mitzi Travers"
+      performer: "Patsy Peterson"
+      person_id: "87316"
+      covers: null
+      start: null
+      end: null
+    - character: "Neil"
+      performer: "Ron Husmann"
+      person_id: "95634"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Pomerantz"
+      performer: "Mara Landi"
+      person_id: "71956"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Player; 3rd Player; 4th Player; 5th Player; 6th Player; Floyd"
+      performer: "Jack McMinn"
+      person_id: "50491"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -366,6 +637,22 @@ people:
       role: "lyricist"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Assistant Music Director"
+      name: "Michael Forman"
+      person_id: "pbp-michaelforman"
+    - department: "music"
+      role: "Conductor"
+      name: "Milton Greene"
+      person_id: "80080"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Irwin Kostal"
+      person_id: "48834"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -378,6 +665,18 @@ people:
       role: "choreographer"
       name: "Peter Gennaro"
       person_id: "89167"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Howard Jeffrey"
+      person_id: "47444"
     - department: "design"
       role: "lighting designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -402,10 +701,44 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Wig Design"
+      name: "Alfred Barris"
+      person_id: "2867"
+    - department: "design"
+      role: "Assistant to the Designers (Scenery)"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Assistant to the Designers (Costumes)"
+      name: "Patton Campbell"
+      person_id: "87378"
   producers:
     - role: "producer"
       name: "Harold S Prince"
       person_id: "43416"
+    - role: "Producer"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "stage manager"
       name: "Bert Wood"
@@ -416,8 +749,101 @@ people:
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Production Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Stage Manager"
+      name: "Bert Wood"
+      person_id: "9941"
+    - role: "Assistant Stage Manager"
+      name: "Paul Phillips"
+      person_id: "87907"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Merritt Thompson"
+      person_id: "78300"
+      character: "1st Heckler; Dancer; Derby"
+    - role: "Replacement Performer"
+      name: "Alan Sanderson"
+      person_id: "1923"
+      character: "4th Player; Singer; Neil"
+    - role: "Replacement Performer"
+      name: "Russ Brown"
+      person_id: "96900"
+      character: "Ben Marino"
+    - role: "Replacement Performer"
+      name: "Diane McDaniel"
+      person_id: "23397"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Genii Prior"
+      person_id: "38151"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jean Eliot"
+      person_id: "53532"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Beatrice Salten"
+      person_id: "8881"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Kaarlyn Kitch"
+      person_id: "pbp-kaarlynkitch"
+      character: "Dancer; Dora"
+    - role: "Replacement Performer"
+      name: "Jeanna Belkin"
+      person_id: "53923"
+      character: "Dancer; Nina"
+    - role: "Replacement Performer"
+      name: "Pat Cooper"
+      person_id: "pbp-patcooper"
+      character: "Dancer; Sophie"
+    - role: "Replacement Performer"
+      name: "Charles Aschmann"
+      person_id: "15908"
+      character: "Ed Peterson"
+    - role: "Replacement Performer"
+      name: "Sorrell Booke"
+      person_id: "100643"
+      character: "Fiorello LaGuardia"
+    - role: "Replacement Performer"
+      name: "Mara Landi"
+      person_id: "71956"
+      character: "Florence; Mitzi Travers"
+    - role: "Replacement Performer"
+      name: "Beverly Dixon"
+      person_id: "pbp-beverlydixon"
+      character: "Florence; Singer"
+    - role: "Replacement Performer"
+      name: "Barbara Gilbert"
+      person_id: "8229"
+      character: "Mitzi Travers"
+    - role: "Replacement Performer"
+      name: "Joy Nichols"
+      person_id: "60463"
+      character: "Mitzi Travers; Marie"
+    - role: "Replacement Performer"
+      name: "Tony Gardell"
+      person_id: "105890"
+      character: "Mr. Lopez; Politician"
+    - role: "Replacement Performer"
+      name: "Raymond Bramley"
+      person_id: "91677"
+      character: "Senator"
+    - role: "Replacement Performer"
+      name: "Rufus Smith"
+      person_id: "96853"
+      character: "Senator; Floyd"
+    - role: "Replacement Performer"
+      name: "Mary Roche"
+      person_id: "76219"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Barbara Hammerstein"
+      person_id: "pbp-barbarahammerstein"
+      character: "Singer"
 box_office:
   source: null
   first_week: null
@@ -553,7 +979,7 @@ awards:
     result: "nominated"
     recipient: "William and Jean Eckart"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-williamandjeaneckart"
     productions:
       - "Fiorello!"
     production_ids:
@@ -567,11 +993,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -608,6 +1032,7 @@ Fiorello! is a musical about New York City mayor Fiorello La Guardia, a reform R
 | --- | --- |
 | Opened | 1959-11-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-10-28 |
 | Performances | 795 |
 | Intermissions | 1 |
@@ -624,19 +1049,38 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Heckler | Bob Bernard |
+| 1st Heckler; Dancer; Derby | Bob D Bernard |
+| 1st Man; Dancer | Scott Hunter |
+| 2nd Heckler; 2nd Man; Dancer; Frankie Scarpini | Michael Scrittorale |
 | 2nd Man | Michael Scrittorale |
 | 2nd Player | Jack McMinn |
+| 2nd Player; Frantic | Stanley Simmonds |
+| 3rd Heckler; Dancer | James Maher |
+| 3rd Player; Commissioner | Michael Quinn |
+| 4th Heckler; Judge Carter; Seedy Man | Joseph Toner |
+| 4th Player; Singer | Ron Husmann |
 | 5th Player | David London |
+| 5th Player; Singer; Tough Man | David London |
+| 6th Player; Reporter; Singer | Julian Patrick |
 | Announcer | Del Horstmann |
+| Announcer; Ed Peterson; Singer | Del Horstmann |
 | Ben Marino | Howard Da Silva |
 | Dancer | Bob LaCrosse |
+| Dancer | Charlene Carter |
+| Dancer | Dan Siretta |
+| Dancer | Dellas Rennie |
+| Dancer | Elaine Cancilla |
 | Dancer | Ellen Harris |
 | Dancer | Gregg Owen |
 | Dancer | Jim Maher |
 | Dancer | Lowell Purvis |
 | Dancer | Lynn Ross |
 | Dancer | Pat Turner |
+| Dancer | Patricia Harty |
 | Dancer | Scott Hunter |
+| Dancer; Nina | Lynda Lynch |
+| Dancer; Nina | Pat Turner |
+| Dancer; Sophie | Lynn Ross |
 | Dora | Pat Stanley |
 | Ensemble/Other Roles | Stanley Simmonds |
 | Ensemble/Other Roles | Charlene Carter |
@@ -653,31 +1097,83 @@ No pre-Broadway engagement recorded.
 | Fiorello LaGuardia | Tom Bosley |
 | Fiorello LaGuardia | Harvey Lembeck |
 | Florence | Deedy Irwin |
+| Florence; Singer | Deedy Irwin |
 | Floyd | Mark Dawson |
 | Marie | Patricia Wilson |
 | Mitzi Travers | Eileen Rodgers |
 | Morris | Nathaniel Frey |
+| Mr. Lopez; Politician | HF Green |
+| Mr. Zappatella; Singer | David Collyer |
+| Mrs. Pomerantz | Helen Verbit |
 | Neil | Bob Holiday |
 | Politician | H F Green |
 | Reporter | Julian Patrick |
+| Secretary; Singer | Mara Landi |
 | Seedy Man | Joseph Toner |
+| Senator | Frederic Downs |
 | Singer | Silver Saundors |
 | Singer | Ginny Perlowin |
 | Singer | Mara Landi |
 | Singer | Barbara Gilbert |
+| Singer | Patsy Peterson |
 | Singer | Ron Husmann |
 | Thea | Ellen Hanley |
+| Unnamed role | Willi Burke |
+| Unnamed role | Margery Gray |
+| Unnamed role | Marty May |
+| Unnamed role | Mary Roche |
+| Unnamed role | Patricia Harty |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 2nd Player; 3rd Player; 4th Player; 5th Player; 6th Player; Floyd | Jack McMinn | Understudy/Swing |
+| Ben Marino; Morris | David Collyer | Understudy/Swing |
+| Dora | Patricia Harty | Understudy/Swing |
+| Fiorello LaGuardia | Harvey Lembeck | Understudy/Swing |
+| Marie | Eileen Rodgers | Understudy/Swing |
+| Mitzi Travers | Patsy Peterson | Understudy/Swing |
+| Mrs. Pomerantz | Mara Landi | Understudy/Swing |
+| Neil | Ron Husmann | Understudy/Swing |
+| Thea | Ginny Perlowin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Heckler; Dancer; Derby | Merritt Thompson | Replacement Performer |
+| 4th Player; Singer; Neil | Alan Sanderson | Replacement Performer |
+| Ben Marino | Russ Brown | Replacement Performer |
+| Dancer | Diane McDaniel | Replacement Performer |
+| Dancer | Genii Prior | Replacement Performer |
+| Dancer | Jean Eliot | Replacement Performer |
+| Dancer | Beatrice Salten | Replacement Performer |
+| Dancer; Dora | Kaarlyn Kitch | Replacement Performer |
+| Dancer; Nina | Jeanna Belkin | Replacement Performer |
+| Dancer; Sophie | Pat Cooper | Replacement Performer |
+| Ed Peterson | Charles Aschmann | Replacement Performer |
+| Fiorello LaGuardia | Sorrell Booke | Replacement Performer |
+| Florence; Mitzi Travers | Mara Landi | Replacement Performer |
+| Florence; Singer | Beverly Dixon | Replacement Performer |
+| Mitzi Travers | Barbara Gilbert | Replacement Performer |
+| Mitzi Travers; Marie | Joy Nichols | Replacement Performer |
+| Mr. Lopez; Politician | Tony Gardell | Replacement Performer |
+| Senator | Raymond Bramley | Replacement Performer |
+| Senator; Floyd | Rufus Smith | Replacement Performer |
+| Singer | Mary Roche | Replacement Performer |
+| Singer | Barbara Hammerstein | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Music Director | Michael Forman |
+| Conductor | Milton Greene |
+| Musical Director | Harold Hastings |
+| Orchestrations | Irwin Kostal |
 | assistant conductor | Mike Forman |
 | composer | Jerry Bock |
 | dance music arranger | Jack Elliott |
@@ -689,6 +1185,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographer | Howard Jeffrey |
+| Choreographer | Peter Gennaro |
+| Director | George Abbott |
 | assistant to the choreographer | Howard Jeffrey |
 | choreographer | Peter Gennaro |
 | director | George Abbott |
@@ -697,6 +1196,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Designers (Costumes) | Patton Campbell |
+| Assistant to the Designers (Scenery) | Peter Harvey |
+| Costume Design | William and Jean Eckart |
+| Hair Design | Ronald Demann |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
+| Wig Design | Alfred Barris |
 | assistant to the designers (costumes) | Patton Campbell |
 | assistant to the designers (scenery) | Peter Harvey |
 | hair designer | Ronald De Mann |
@@ -708,6 +1214,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Ingram Ash |
+| Assistant Press Representative | Mary Bryant |
+| Casting | Judith Abbott |
+| General Manager | Carl Fisher |
+| Press Representative | John L Toohey, Lewis Harmon, Sol Jacobson |
+| Producer | Harold Prince, Robert E Griffith |
 | advertising | Ingram Ash |
 | assistant press representative | Mary Bryant |
 | casting | Judith Abbott |
@@ -719,6 +1231,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Paul Phillips |
+| Production Stage Manager | Ruth Mitchell |
+| Stage Manager | Bert Wood |
 | assistant stage manager | Paul J Phillips |
 | production stage manager | Ruth Mitchell |
 | stage manager | Bert Wood |
@@ -731,6 +1246,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George Abbott, Jerome Weidman |
+| Copyist Supervisor | Mathilde Pincus |
+| Dance Arrangements | Jack Elliott |
+| Lyrics | Sheldon Harnick |
+| Music | Jerry Bock |
+| Poster Design | Fay Gage |
 | bookwriter | Jerome Weidman |
 | copyist supervisor | Mathilde Pincus |
 | settings/costume/lighting | Jean Eckart |
@@ -769,13 +1290,12 @@ The story follows the life of Fiorello H. La Guardia during World War I and ten 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

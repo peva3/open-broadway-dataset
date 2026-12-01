@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-05-11"
   opening: "1976-05-18"
   closing: "1978-10-30"
 counts:
-  previews: null
+  previews: 8
   performances: 396
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Father Rivard"
+      performer: "Robert James Doran"
+      person_id: "94299"
+      covers: null
+      start: null
+      end: null
+    - character: "Erna Prindle; Louise; Mrs. Shandig"
+      performer: "Monica Guglielmina"
+      person_id: "81652"
+      covers: null
+      start: null
+      end: null
+    - character: "Amos; Monsignor Nicholson; Prosecutor; Toby Felker"
+      performer: "David Lile"
+      person_id: "21993"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Rita"
+      performer: "Marilyn Pfeiffer"
+      person_id: "73868"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Austin Pendleton"
+      person_id: "7797"
+    - department: "direction"
+      role: "Director"
       name: "Austin Pendleton"
       person_id: "7797"
     - department: "design"
@@ -134,11 +162,29 @@ people:
       role: "scenic designer"
       name: "Patricia Woodbridge"
       person_id: "87131"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Patricia Woodbridge"
+      person_id: "87131"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Berton Harris"
+      person_id: "51220"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Cheryl Thacker"
+      person_id: "17518"
   producers:
     - role: "producer (by arrangement with)"
       name: "Hartman Theatre Company"
       person_id: "44540"
     - role: "producer"
+      name: "Willard Morgan"
+      person_id: "110115"
+    - role: "Producer"
+      name: "Wayne Adams"
+      person_id: "pbp-wayneadams"
+    - role: "Producer"
       name: "Willard Morgan"
       person_id: "110115"
   crew:
@@ -148,6 +194,12 @@ people:
     - role: "production stage manager"
       name: "Peggy Peterson"
       person_id: "88659"
+    - role: "Production Stage Manager"
+      name: "Peggy Peterson"
+      person_id: "88659"
+    - role: "Assistant Stage Manager"
+      name: "David Lile"
+      person_id: "21993"
   orchestra: []
   replacements: []
 box_office:
@@ -179,11 +231,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -217,7 +266,8 @@ The Runner Stumbles is a 1979 American drama film directed and produced by Stanl
 | Field | Value |
 | --- | --- |
 | Opened | 1976-05-18 |
-| Previewed from | — |
+| Previewed from | 1976-05-11 |
+| Previews | 8 |
 | Closed | 1978-10-30 |
 | Performances | 396 |
 | Intermissions | 0 |
@@ -250,7 +300,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amos; Monsignor Nicholson; Prosecutor; Toby Felker | David Lile | Understudy/Swing |
+| Erna Prindle; Louise; Mrs. Shandig | Monica Guglielmina | Understudy/Swing |
+| Father Rivard | Robert James Doran | Understudy/Swing |
+| Sister Rita | Marilyn Pfeiffer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -260,12 +319,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Austin Pendleton |
 | director | Austin Pendleton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Berton Harris |
+| Lighting Design | Cheryl Thacker |
+| Scenic Design | Patricia Woodbridge |
 | costume designer | James Berton Harris |
 | lighting designer | Cheryl Thacker |
 | scenic designer | Patricia Woodbridge |
@@ -274,6 +337,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Krone-Olim Advertising, Inc |
+| General Manager | Dorothy Olim |
+| Press | Howard Atlee |
+| Producer | Wayne Adams, Willard Morgan |
 | advertising | Inc. Krone-Olim Advertising |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Howard Atlee |
@@ -284,6 +351,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Lile |
+| Production Stage Manager | Peggy Peterson |
 | assistant stage manager | David Lile |
 | production stage manager | Peggy Peterson |
 
@@ -295,6 +364,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Graphic Design | John Homs |
+| Photographer | Bert Andrews |
+| Produced by Arrangement with | Hartman Theatre Company |
+| World Premiere on December 30, 1975 | Hartman Theatre Company |
+| Writer | Milan Stitt |
 | playwright | Milan Stitt |
 | production photographer | Bert Andrews |
 
@@ -316,15 +390,13 @@ In 1911 at a Roman Catholic parish in the rural town of Isadore, Michigan, Siste
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

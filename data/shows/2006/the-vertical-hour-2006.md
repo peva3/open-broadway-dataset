@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-11-09"
   opening: "2006-11-30"
   closing: "2007-03-11"
 counts:
-  previews: null
+  previews: 23
   performances: 117
   intermissions: 1
 runtime_minutes: null
@@ -93,7 +93,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Nadia Blye"
+      performer: "Jennifer Roszell"
+      person_id: "54597"
+      covers: null
+      start: null
+      end: null
+    - character: "Dennis Dutton; Philip Lucas"
+      performer: "Matthew Humphreys"
+      person_id: "76710"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver Lucas"
+      performer: "Steven Crossley"
+      person_id: "101639"
+      covers: null
+      start: null
+      end: null
+    - character: "Terri Scholes"
+      performer: "Crystal Noelle"
+      person_id: "20081"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -105,6 +129,14 @@ people:
       role: "director"
       name: "Sam Mendes"
       person_id: "98157"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Mendes"
+      person_id: "98157"
+    - department: "direction"
+      role: "Associate Director"
+      name: "BT McNicholl"
+      person_id: "8013"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -133,10 +165,56 @@ people:
       role: "scenic designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
   producers:
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "Neal Street Productions"
+      person_id: "84020"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -144,6 +222,15 @@ people:
     - role: "stage manager"
       name: "Thea Bradshaw Gillies"
       person_id: "103964"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Thea Bradshaw Scott"
+      person_id: "103965"
   orchestra: []
   replacements: []
 box_office:
@@ -264,11 +351,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -304,7 +388,8 @@ The Vertical Hour is a play by David Hare. The play addresses the relationship o
 | Field | Value |
 | --- | --- |
 | Opened | 2006-11-30 |
-| Previewed from | — |
+| Previewed from | 2006-11-09 |
+| Previews | 23 |
 | Closed | 2007-03-11 |
 | Performances | 117 |
 | Intermissions | 1 |
@@ -334,7 +419,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dennis Dutton; Philip Lucas | Matthew Humphreys | Understudy/Swing |
+| Nadia Blye | Jennifer Roszell | Understudy/Swing |
+| Oliver Lucas | Steven Crossley | Understudy/Swing |
+| Terri Scholes | Crystal Noelle | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -344,6 +438,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | BT McNicholl |
+| Director | Sam Mendes |
 | associate director | BT McNicholl |
 | director | Sam Mendes |
 
@@ -351,6 +447,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Jeffrey Hinchee |
+| Associate Costume Design | Michelle Matland |
+| Associate Lighting Design | Jen Schriever |
+| Associate Scenic Design | Orit Jacoby Carroll |
+| Costume Design | Ann Roth |
+| Lighting Design | Brian MacDevitt |
+| Sound Design | Christopher Cronin |
 | assistant scenic designer | Jeffrey Hinchee |
 | associate costume designer | Michelle Matland |
 | associate lighting designer | Jennifer Schriever |
@@ -363,6 +466,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Daniel Swee |
+| Company Manager | Chris Morey |
+| General Manager | James Triner, Stuart Thompson |
+| Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
+| Producer | Debra Black, Neal Street Productions, Robert Fox, Roger Berlind, Scott Rudin, The Shubert Organization |
+| UK Casting Consultant | Anne McNulty |
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
 | casting (uk consultant) | Anne McNulty |
@@ -375,6 +485,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | James Harker |
+| Stage Manager | Thea Bradshaw Scott |
 | production manager | Aurora Productions |
 | stage manager | Thea Bradshaw Gillies |
 
@@ -386,6 +499,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management Assistant | Megan Curren |
+| Playwright | David Hare |
+| Production Photographer | Michal Daniel |
+| Production Staff | Actors' Equity Association |
+| Set Design | Scott Pask |
 | playwright | David Hare |
 | production photographer | Michal Daniel |
 | theatre owner / operator | Irving Berlin |
@@ -424,14 +542,10 @@ The play ends as Nadia is in conference with another student, Terri Scholes, cri
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

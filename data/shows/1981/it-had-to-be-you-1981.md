@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-04-28"
   opening: "1981-05-10"
   closing: "1981-06-21"
 counts:
-  previews: null
+  previews: 15
   performances: 48
   intermissions: 0
 runtime_minutes: null
@@ -59,6 +59,10 @@ people:
       role: "director"
       name: "Robert Drivas"
       person_id: "94004"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Drivas"
+      person_id: "94004"
     - department: "design"
       role: "costume designer"
       name: "Carrie F Robbins"
@@ -75,6 +79,26 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lawrence S King"
+      person_id: "65379"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "associate producer"
       name: "Iris W Keitel"
@@ -82,6 +106,18 @@ people:
     - role: "producer"
       name: "Julian Schlossberg"
       person_id: "61107"
+    - role: "Producer"
+      name: "Allen Klein"
+      person_id: "3780"
+    - role: "Producer"
+      name: "Julian Schlossberg"
+      person_id: "61107"
+    - role: "Producer"
+      name: "Isobel Robins"
+      person_id: "49051"
+    - role: "Associate Producer"
+      name: "Iris W Keitel"
+      person_id: "48639"
   crew:
     - role: "stage manager"
       name: "Barbara Schneider"
@@ -89,6 +125,12 @@ people:
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
+    - role: "Production Stage Manager"
+      name: "Larry Forde"
+      person_id: "64695"
+    - role: "Stage Manager"
+      name: "Barbara Schneider"
+      person_id: "8380"
   orchestra: []
   replacements: []
 box_office:
@@ -124,7 +166,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -151,7 +192,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1981-05-10 |
-| Previewed from | — |
+| Previewed from | 1981-04-28 |
+| Previews | 15 |
 | Closed | 1981-06-21 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -177,6 +219,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -185,12 +231,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Drivas |
 | director | Robert Drivas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Lawrence S King, Michael Yeargan |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Carrie F Robbins |
 | lighting designer | Roger Morgan |
 | scenic designer | Michael Yeargan |
@@ -200,6 +251,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Iris W Keitel |
+| Company Manager | Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
+| Producer | Allen Klein, Isobel Robins, Julian Schlossberg |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Iris W Keitel |
 | company manager | Robb Lady |
@@ -211,6 +268,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Larry Forde |
+| Stage Manager | Barbara Schneider |
 | production stage manager | Larry Forde |
 | stage manager | Barbara Schneider |
 
@@ -222,6 +281,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Theatre Production by | ABKCO Industries |
+| Photographer | Martha Swope |
+| Production Supervisor | Jeremiah J Harris |
+| Writer | Joseph Bologna, Renée Taylor |
 | playwright | Renée Taylor |
 | production photographer | Martha Swope |
 | production supervisor | Jeremiah J Harris |
@@ -245,7 +308,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-12-12"
   opening: "1966-12-14"
   closing: "1966-12-17"
 counts:
-  previews: null
+  previews: 2
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -65,12 +65,63 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Agatha Sue"
+      performer: "Lee Lawson"
+      person_id: "65650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Gordon"
+      performer: "Betty Garde"
+      person_id: "10601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "Corbett Monica"
+      person_id: "19720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheila"
+      performer: "Renée Taylor"
+      person_id: "92273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Ray Walston"
+      person_id: "91647"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Agatha Sue; Sheila"
+      performer: "Jean McClintock Hickey"
+      person_id: "pbp-jeanmcclintockhickey"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie; Jack"
+      performer: "Robert Kasparian"
+      person_id: "pbp-robertkasparian"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Director"
       name: "George Abbott"
       person_id: "38274"
     - department: "design"
@@ -81,6 +132,18 @@ people:
       role: "costume designer"
       name: "Patton Campbell"
       person_id: "87378"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patton Campbell"
+      person_id: "87378"
   producers:
     - role: "producer"
       name: "Edwin Wilson"
@@ -88,7 +151,16 @@ people:
     - role: "producer (in association with)"
       name: "Tommy Valando"
       person_id: "105773"
-  crew: []
+    - role: "Producer"
+      name: "Judith Abbott"
+      person_id: "60666"
+    - role: "Producer"
+      name: "Edwin Wilson"
+      person_id: "28607"
+  crew:
+    - role: "Stage Manager"
+      name: "Robert Kasparian"
+      person_id: "pbp-robertkasparian"
   orchestra: []
   replacements: []
 box_office:
@@ -120,14 +192,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -152,7 +220,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1966-12-14 |
-| Previewed from | — |
+| Previewed from | 1966-12-12 |
+| Previews | 2 |
 | Closed | 1966-12-17 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -168,17 +237,29 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Agatha Sue | Lee Lawson |
+| Eddie | Ray Walston |
+| Jack | Corbett Monica |
+| Mrs. Gordon | Betty Garde |
 | Performer | Betty Garde |
 | Performer | Corbett Monica |
 | Performer | Lee Lawson |
 | Performer | Ray Walston |
 | Performer | Renée Taylor |
+| Sheila | Renée Taylor |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agatha Sue; Sheila | Jean McClintock Hickey | Understudy/Swing |
+| Eddie; Jack | Robert Kasparian | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -188,12 +269,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | director | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patton Campbell |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
 | costume designer | Patton Campbell |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -201,12 +286,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Lila Glaser King, Mary Bryant |
+| Producer | Edwin Wilson, Judith Abbott |
 | producer | Edwin Wilson |
 | producer (in association with) | Tommy Valando |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Robert Kasparian |
 
 ## Orchestra
 
@@ -216,6 +305,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | John Pransky, Tommy Valando |
+| Writer | Abe Einhorn |
 | playwright | Abe Einhorn |
 
 ## Box Office
@@ -236,17 +327,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

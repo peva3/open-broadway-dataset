@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1948-12-23"
       end: "1949-01-08"
@@ -128,12 +128,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Michael Saunders"
+      performer: "Alan Baxter"
+      person_id: "90485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl"
+      performer: "Camilla DeWitt"
+      person_id: "14063"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "James Russo"
+      person_id: "52109"
+    - department: "direction"
+      role: "Staging"
       name: "James Russo"
       person_id: "52109"
     - department: "design"
@@ -144,11 +162,34 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eleanore Goldsmith"
+      person_id: "29222"
   producers:
     - role: "producer (in association with)"
       name: "Clarence M Shapiro"
       person_id: "18635"
-  crew: []
+    - role: "Producer"
+      name: "James Russo"
+      person_id: "52109"
+    - role: "Producer"
+      name: "Michael Ellis"
+      person_id: "78632"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+  crew:
+    - role: "Stage Manager"
+      name: "Richard Saunders"
+      person_id: "93121"
+    - role: "Assistant Stage Manager"
+      name: "Barnett Biro"
+      person_id: "8453"
   orchestra: []
   replacements: []
 box_office:
@@ -187,7 +228,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -205,7 +245,7 @@ sources:
 
 # Jenny Kissed Me
 
-*Original play · opened 23 December 1948 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 23 December 1948 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -213,11 +253,12 @@ sources:
 | --- | --- |
 | Opened | 1948-12-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-01-08 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -229,12 +270,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Girl | Camilla De Witt |
+| A Girl | Camilla DeWitt |
 | Another Girl | Dorothy King |
 | Father Moynihan | Leo G Carroll |
 | Harry | Jean Jordan |
 | Jenny | Pamela Rivers |
 | Jo | Winnie Mae Martin |
 | Mary Delaney | Betty Howe |
+| Michael Saunders | Alan Baxter |
 | Michael Saunders | Alan Baxter |
 | Miss Stearns | Ruth Saville |
 | Mr. Parkside | William A Lee |
@@ -249,6 +292,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -257,12 +304,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | James Russo |
 | director (staging) | James Russo |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eleanore Goldsmith |
+| Scenic Design | Ralph Alswang |
 | costume designer | Eleanore Goldsmith |
 | scenic designer | Ralph Alswang |
 
@@ -270,11 +320,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Samuel J Friedman |
+| Press Representative | Lewis Harmon |
+| Producer | Alexander H Cohen, James Russo, Michael Ellis |
 | producer (in association with) | Clarence M Shapiro |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Barnett Biro |
+| Stage Manager | Richard Saunders |
 
 ## Orchestra
 
@@ -284,6 +340,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Clarence M Shapiro |
+| Writer | Jean Kerr |
 | playwright | Jean Kerr |
 
 ## Box Office
@@ -307,7 +365,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

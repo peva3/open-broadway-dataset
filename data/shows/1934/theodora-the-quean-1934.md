@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-01-31"
-  closing: null
+  closing: "1934-02-01"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1934-01-31"
-      end: null
+      end: "1934-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -150,11 +150,22 @@ people:
       role: "director (staging)"
       name: "Jo Graham"
       person_id: "55758"
+    - department: "direction"
+      role: "Staging"
+      name: "Jo Graham"
+      person_id: "55758"
     - department: "design"
       role: "scenic designer"
       name: "Nicholas Yellenti"
       person_id: "84631"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+  producers:
+    - role: "Producer"
+      name: "Jo Graham"
+      person_id: "55758"
   crew: []
   orchestra: []
   replacements: []
@@ -191,7 +202,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -221,12 +231,13 @@ sources:
 | --- | --- |
 | Opened | 1934-01-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-02-01 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -259,6 +270,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -267,17 +282,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jo Graham |
 | director (staging) | Jo Graham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Nicholas Yellenti |
 | scenic designer | Nicholas Yellenti |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jo Graham |
 
 ## Stage Crew
 
@@ -291,6 +310,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | J Kerby Hawkes, Jo Milward |
 | playwright | Jo Milward |
 
 ## Box Office
@@ -311,7 +331,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

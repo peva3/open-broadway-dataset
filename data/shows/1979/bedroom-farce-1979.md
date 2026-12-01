@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-03-27"
   opening: "1979-03-29"
   closing: "1979-11-24"
 counts:
-  previews: null
+  previews: 3
   performances: 276
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,99 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Lynn Milgrim"
+      person_id: "70458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Coote"
+      person_id: "93910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mildred Natwick"
+      person_id: "79839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Judith Ivey"
+      person_id: "60704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Lithgow"
+      person_id: "57989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Schramm"
+      person_id: "22256"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nick"
+      performer: "Richard Bey"
+      person_id: "92523"
+      covers: null
+      start: null
+      end: null
+    - character: "Malcolm"
+      performer: "Wayne Carson"
+      person_id: "109591"
+      covers: null
+      start: null
+      end: null
+    - character: "Susannah"
+      performer: "Jane House"
+      person_id: "52622"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate"
+      performer: "Judith Ivey"
+      person_id: "60704"
+      covers: null
+      start: null
+      end: null
+    - character: "Jan"
+      performer: "Ellen Tobie"
+      person_id: "30017"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Peter Hall"
+      person_id: "89204"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
+    - department: "direction"
+      role: "Director"
       name: "Peter Hall"
       person_id: "89204"
     - department: "design"
@@ -137,6 +224,10 @@ people:
       role: "production designer"
       name: "Timothy O'Brien"
       person_id: "105087"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Radmore"
+      person_id: "89391"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -144,6 +235,18 @@ people:
     - role: "producer"
       name: "Frank Milton"
       person_id: "35778"
+    - role: "Producer"
+      name: "Whitehead-Stevens"
+      person_id: "pbp-whiteheadstevens"
+    - role: "Producer"
+      name: "George W George"
+      person_id: "39546"
+    - role: "Producer"
+      name: "Frank Milton"
+      person_id: "35778"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
@@ -151,8 +254,18 @@ people:
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
+      name: "Wayne Carson"
+      person_id: "109591"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Horton"
+      person_id: "57750"
+      character: "Nick"
 box_office:
   source: null
   first_week: null
@@ -257,11 +370,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -297,7 +407,8 @@ Bedroom Farce is a 1975 play by British playwright Alan Ayckbourn. It had a Lond
 | Field | Value |
 | --- | --- |
 | Opened | 1979-03-29 |
-| Previewed from | — |
+| Previewed from | 1979-03-27 |
+| Previews | 3 |
 | Closed | 1979-11-24 |
 | Performances | 276 |
 | Intermissions | 0 |
@@ -326,12 +437,31 @@ No pre-Broadway engagement recorded.
 | Susannah | Delia Lindsay |
 | Susannah | Jane House |
 | Trevor | Stephen Moore |
+| Unnamed role | David Schramm |
+| Unnamed role | Alma Cuervo |
+| Unnamed role | John Lithgow |
+| Unnamed role | Judith Ivey |
+| Unnamed role | Lynn Milgrim |
+| Unnamed role | Mildred Natwick |
+| Unnamed role | Robert Coote |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jan | Ellen Tobie | Understudy/Swing |
+| Kate | Judith Ivey | Understudy/Swing |
+| Malcolm | Wayne Carson | Understudy/Swing |
+| Nick | Richard Bey | Understudy/Swing |
+| Susannah | Jane House | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Nick | John Horton | Replacement Performer |
 
 ## Music
 
@@ -341,12 +471,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Ayckbourn, Peter Hall |
 | director | Peter Hall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Peter Radmore |
 | lighting designer | Peter Radmore |
 | production designer | Timothy O'Brien |
 
@@ -354,6 +486,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | Terry Fay |
+| Company Manager | Marshall Young |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Jeffrey Richards Associates |
+| Original Producer | National Theatre |
+| Press Representative | Warren Knowlton |
+| Producer | Frank Milton, George W George, Whitehead-Stevens |
 | advertising | Lawrence Weiner And Associates |
 | casting | Terry Fay |
 | company manager | Marshall Young |
@@ -366,6 +506,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | Wayne Carson |
 | production stage manager | Frederic de Wilde |
 | stage manager | Wayne Carson |
 
@@ -377,6 +519,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Anthony Crickmay, John Haynes, Richard Braaten Photography |
+| Production Design | Tazeena Firth, Timothy O'Brien |
+| Scenery and Lighting Supervisor | Marc B Weiss |
+| Writer | Alan Ayckbourn |
 | playwright | Alan Ayckbourn |
 | production photographer | Richard Braaten Photography |
 | theatre owner / operator | The Nederlander Organization |
@@ -409,14 +555,12 @@ The play takes place in three bedrooms during one night and the following mornin
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

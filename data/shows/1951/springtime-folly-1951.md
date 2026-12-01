@@ -136,14 +136,25 @@ people:
       role: "director"
       name: "Leon Michel"
       person_id: "66247"
+    - department: "direction"
+      role: "Director"
+      name: "Leon Michel"
+      person_id: "66247"
     - department: "design"
       role: "scenic designer"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
       name: "Louis Kennel"
       person_id: "69152"
   producers:
     - role: "producer"
       name: "Producers"
       person_id: "106434"
+    - role: "Producer"
+      name: "United Producers"
+      person_id: "pbp-unitedproducers"
   crew: []
   orchestra: []
   replacements: []
@@ -209,6 +220,7 @@ sources:
 | --- | --- |
 | Opened | 1951-02-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-02-27 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -245,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -253,18 +269,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leon Michel |
 | director | Leon Michel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | United Producers |
 | producer | Producers |
 
 ## Stage Crew
@@ -279,6 +298,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Leonard Altabell |
+| Writer | Joseph Schulman, Martin R. Lieberson, William H. Lieberson |
 | playwright | Joseph Schulman |
 | production supervisor | Leonard Altabell |
 

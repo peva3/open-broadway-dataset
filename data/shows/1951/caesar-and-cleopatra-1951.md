@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1951-12-19"
   opening: "1951-12-19"
   closing: "1952-04-12"
 counts:
@@ -310,6 +310,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Woman of the Palace"
+      performer: "Jessie Barclay"
+      person_id: "55224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Egyptian Guardsman; Ensemble; Porter"
+      performer: "Lyndon Brook"
+      person_id: "70386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Roman Auxiliary; Roman Soldier"
+      performer: "Noel Coleman"
+      person_id: "85085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Egyptian Guardsman; Ensemble; Official at Dinner; Porter"
+      performer: "John Dearth"
+      person_id: "57255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Roman Auxiliary; Roman Soldier"
+      performer: "Max Gardiner"
+      person_id: "77333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Woman of the Palace"
+      performer: "Renee Goddard"
+      person_id: "92193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roman Sentinel; Roman Soldier"
+      performer: "Colin Kemball"
+      person_id: "19325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harpist; Woman of the Palace"
+      performer: "Elizabeth Kentish"
+      person_id: "29641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Egyptian Guardsman; Ensemble"
+      performer: "Alec McCowen"
+      person_id: "2395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Woman of the Palace"
+      performer: "Teresa Moore"
+      person_id: "103451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Egyptian Guardsman; Ensemble; Porter; Priest"
+      performer: "Terence Owen"
+      person_id: "103425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boatman; Egyptian Guardsman; Ensemble"
+      performer: "Patrick Troughton"
+      person_id: "87264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Woman of the Palace"
+      performer: "Jill Welchman"
+      person_id: "55415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Egyptian Guardsman; Ensemble; Official at Dinner; Porter"
+      performer: "Clifford Williams"
+      person_id: "19124"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -322,6 +420,14 @@ people:
       role: "musical director"
       name: "Jacques Singer"
       person_id: "51041"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jacques Singer"
+      person_id: "51041"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Herbert Menges"
+      person_id: "46674"
     - department: "direction"
       role: "director"
       name: "Michael Benthall"
@@ -330,6 +436,18 @@ people:
       role: "director (stage director)"
       name: "Rosemary Hill"
       person_id: "96281"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Benthall"
+      person_id: "78461"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Rosemary Hill"
+      person_id: "96281"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Clement McCallin"
+      person_id: "pbp-clementmccallin"
     - department: "design"
       role: "costume designer"
       name: "Audrey Cruddas"
@@ -342,6 +460,18 @@ people:
       role: "assistant to the designer"
       name: "Roger Ramsdell"
       person_id: "95453"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Roger K Furse"
+      person_id: "95403"
+    - department: "design"
+      role: "Costume Design"
+      name: "Audrey Cruddas"
+      person_id: "7606"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Roger Ramsdell"
+      person_id: "95453"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -349,11 +479,23 @@ people:
     - role: "producer"
       name: "Gilbert Miller"
       person_id: "40491"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew:
     - role: "stage manager"
       name: "Anthony Pelly"
       person_id: "6238"
     - role: "assistant stage manager"
+      name: "Jessie Barclay"
+      person_id: "55224"
+    - role: "Stage Manager"
+      name: "Terence Owen"
+      person_id: "103425"
+    - role: "Stage Manager"
+      name: "Anthony Pelly"
+      person_id: "6238"
+    - role: "Assistant Stage Manager"
       name: "Jessie Barclay"
       person_id: "55224"
   orchestra: []
@@ -390,7 +532,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -426,7 +568,8 @@ The play was first performed in a single staged reading at Newcastle upon Tyne i
 | Field | Value |
 | --- | --- |
 | Opened | 1951-12-19 |
-| Previewed from | — |
+| Previewed from | 1951-12-19 |
+| Previews | unknown |
 | Closed | 1952-04-12 |
 | Performances | 67 |
 | Intermissions | 0 |
@@ -443,21 +586,34 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Roman Auxiliary | Noel Coleman |
+| 1st Roman Auxiliary; Roman Soldier | Noel Coleman |
 | 2nd Roman Auxiliary | Max Gardiner |
+| 2nd Roman Auxiliary; Roman Soldier | Max Gardiner |
 | Achillas | Dan Cunningham |
 | Apollodorus | Robert Helpmann |
 | Bel Affris | Robert Beaumont |
 | Belzanor | David Greene |
+| Boatman; Egyptian Guardsman; Ensemble | Patrick Troughton |
 | Britannus | Wilfred Hyde White |
 | Centurion | Anthony Pelly |
 | Charmian | Katharine Blake |
 | Cleopatra | Vivien Leigh |
 | Egyptian Guardsman | Patrick Troughton |
+| Egyptian Guardsman; Ensemble | Alec McCowen |
+| Egyptian Guardsman; Ensemble; Official at Dinner; Porter | Clifford Williams |
+| Egyptian Guardsman; Ensemble; Official at Dinner; Porter | John Dearth |
+| Egyptian Guardsman; Ensemble; Porter | Lyndon Brook |
+| Egyptian Guardsman; Ensemble; Porter; Priest | Terence Owen |
 | Ensemble | Teresa Moore |
 | Ensemble | Winnifred Hill |
 | Ensemble | Alec McCowen |
 | Ensemble | Jessie Barclay |
+| Ensemble; Woman of the Palace | Teresa Moore |
+| Ensemble; Woman of the Palace | Jessie Barclay |
+| Ensemble; Woman of the Palace | Jill Welchman |
+| Ensemble; Woman of the Palace | Renee Goddard |
 | Ftatateeta | Pat Nye |
+| Harpist; Woman of the Palace | Elizabeth Kentish |
 | Iris | Mairhi Russell |
 | Julius Caesar | Laurence Olivier |
 | Lucius Septimus | Harry Andrews |
@@ -472,6 +628,7 @@ No pre-Broadway engagement recorded.
 | Pothinus | Harold Kasket |
 | Ptolemy | Dawson France |
 | Roman Sentinel | Colin Kemball |
+| Roman Sentinel; Roman Soldier | Colin Kemball |
 | Roman Soldier | David Orr |
 | Roman Soldier | John Dunbar |
 | Roman Soldier | Oliver Hunter |
@@ -489,10 +646,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Herbert Menges |
+| Musical Director | Jacques Singer |
 | composer (incidental music) | Herbert Menges |
 | musical director | Jacques Singer |
 
@@ -500,6 +663,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Benthall |
+| Fight Director | Clement McCallin |
+| Stage Director | Rosemary Hill |
 | director | Michael Benthall |
 | director (stage director) | Rosemary Hill |
 
@@ -507,6 +673,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Designer | Roger Ramsdell |
+| Costume Design | Audrey Cruddas |
+| Scenic Design | Roger K Furse |
 | assistant to the designer | Roger Ramsdell |
 | costume designer | Audrey Cruddas |
 | scenic designer | Roger Furse |
@@ -515,6 +684,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Morton Gottlieb |
+| Press Representative | Arthur Cantor, Frank Goodman, Richard Maney |
+| Producer | Gilbert Miller |
 | company manager | Ben Boyar |
 | general manager | Morton Gottlieb |
 | press representative | Richard Maney |
@@ -525,6 +697,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jessie Barclay |
+| Stage Manager | Anthony Pelly, Terence Owen |
 | assistant stage manager | Jessie Barclay |
 | stage manager | Anthony Pelly |
 
@@ -536,6 +710,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Orchestra Manager | Jessie Barclay |
+| Produced by Arrangement With | Laurence Olivier Productions, Ltd. |
+| Swordplay | Clement McCallin |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office
@@ -565,7 +743,7 @@ Amid great pomp and ceremony, Caesar prepares to leave for Rome. His forces have
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

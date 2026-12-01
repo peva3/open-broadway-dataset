@@ -388,10 +388,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "Vittoria"
+      performer: "Anne Dawson"
+      person_id: "pbp-annedawson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph S Daltry"
+      person_id: "59984"
     - department: "direction"
       role: "director"
       name: "Charles Alan"
@@ -400,12 +411,33 @@ people:
       role: "choreographer"
       name: "Felicia Sorel"
       person_id: "33588"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Alan"
+      person_id: "15887"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Felicia Sorel"
+      person_id: "33588"
     - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
   producers:
     - role: "producer"
+      name: "Herman Levin"
+      person_id: "46811"
+    - role: "Producer"
+      name: "Lyric Opera Co."
+      person_id: "pbp-lyricoperaco"
+    - role: "Producer"
+      name: "Joseph S Daltry"
+      person_id: "59984"
+    - role: "Producer"
       name: "Herman Levin"
       person_id: "46811"
   crew: []
@@ -482,6 +514,7 @@ The Gondoliers was Gilbert and Sullivan's last great success. In this opera, Gil
 | --- | --- |
 | Opened | 1940-09-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-10-19 |
 | Performances | 7 |
 | Intermissions | 1 |
@@ -548,6 +581,7 @@ No pre-Broadway engagement recorded.
 | Tessa | Kathleen Killcoyne |
 | The Duchess of Plaza-Toro | Catherine Judah |
 | The Duke of Plaza-Toro | Frank Kierman |
+| Vittoria | Anne Dawson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -555,14 +589,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Joseph S Daltry |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Felicia Sorel |
+| Director | Charles Alan |
 | choreographer | Felicia Sorel |
 | director | Charles Alan |
 
@@ -570,12 +612,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Herman Levin, Joseph S Daltry, Lyric Opera Co. |
 | producer | Herman Levin |
 
 ## Stage Crew
@@ -590,6 +634,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 

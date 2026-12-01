@@ -219,6 +219,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Guard"
+      performer: "Bill Hogue"
+      person_id: "11159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fiori"
+      performer: "Marjorie Oldroyd"
+      person_id: "74466"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -235,6 +249,18 @@ people:
       role: "composer"
       name: "John Mundy"
       person_id: "58212"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ben Ludlow"
+      person_id: "9247"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -247,6 +273,18 @@ people:
       role: "director"
       name: "Norris Houghton"
       person_id: "85540"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred Drake"
+      person_id: "2918"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hanya Holm"
+      person_id: "43141"
+    - department: "direction"
+      role: "Swordplay Staging"
+      name: "Leslie Litomy"
+      person_id: "66720"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -255,10 +293,28 @@ people:
       role: "lighting designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Dorothy Willard"
       person_id: "25490"
+    - role: "Producer"
+      name: "Dorothy Willard"
+      person_id: "25490"
+    - role: "Producer"
+      name: "Thomas Hammond"
+      person_id: "104516"
   crew: []
   orchestra: []
   replacements: []
@@ -331,6 +387,7 @@ The Liar is a musical comedy in two acts with a book by Alfred Drake and Edward 
 | --- | --- |
 | Opened | 1950-05-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-05-27 |
 | Performances | 12 |
 | Intermissions | 1 |
@@ -354,9 +411,11 @@ No pre-Broadway engagement recorded.
 | Colombina | Paula Laurence |
 | Doctor Balanzoni | Philip Coolidge |
 | Fiori | Margery Oldroyd |
+| Fiori | Marjorie Oldroyd |
 | Florindo Pallido | Glenn Burris |
 | Guard | Walter Matthau |
 | Guard | William Hogue |
+| Guard | Bill Hogue |
 | Guard | Edward Bryce |
 | Guard | Lawrence Weber |
 | Innkeeper | Walter F Appler |
@@ -380,10 +439,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Lehman Engel |
+| Orchestrations | Ben Ludlow, Lehman Engel |
 | composer | John Mundy |
 | lyricist | Edward Eager |
 | orchestrator | Ben Ludlow |
@@ -392,6 +457,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Hanya Holm |
+| Director | Alfred Drake |
+| Swordplay Staging | Leslie Litomy |
 | choreographer | Hanya Holm |
 | director | Norris Houghton |
 | fight director | Leslie Litomy |
@@ -400,6 +468,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Donald Oenslager |
 
@@ -407,6 +478,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | David Graham |
+| Producer | Dorothy Willard, Thomas Hammond |
 | casting | David Graham |
 | producer | Dorothy Willard |
 
@@ -422,6 +495,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On "La Locandiera" | Carlo Goldoni |
+| Book | Alfred Drake, Edward Eager |
+| Lyrics | Edward Eager |
+| Music | John Mundy |
 | source material (based on book) | Carlo Goldoni |
 
 ## Box Office

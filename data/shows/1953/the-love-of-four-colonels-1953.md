@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1953-01-15"
       end: "1953-05-16"
@@ -98,14 +98,35 @@ people:
       role: "director"
       name: "Rex Harrison"
       person_id: "92321"
+    - department: "direction"
+      role: "Director"
+      name: "Rex Harrison"
+      person_id: "92321"
     - department: "design"
       role: "costume designer"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Costume Design"
       name: "Rolf Gerard"
       person_id: "95537"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "Aldrich"
+      person_id: "pbp-aldrich"
+    - role: "Producer"
+      name: "Meyers"
+      person_id: "82408"
   crew:
     - role: "assistant stage manager"
       name: "Haim Winant"
@@ -113,6 +134,12 @@ people:
     - role: "production stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "Production Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Assistant Stage Manager"
+      name: "Haim Winant"
+      person_id: "42852"
   orchestra: []
   replacements: []
 box_office:
@@ -172,7 +199,7 @@ sources:
 
 # The Love of Four Colonels
 
-*Original play · opened 15 January 1953 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 15 January 1953 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -186,11 +213,12 @@ It subsequently ran for 141 performances at the Shubert Theatre on Broadway in 1
 | --- | --- |
 | Opened | 1953-01-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-05-16 |
 | Performances | 141 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -216,6 +244,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -224,6 +256,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rex Harrison |
 | assistant to the director | Peter Capell |
 | director | Rex Harrison |
 
@@ -231,12 +264,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rolf Gerard |
+| Scenic Design | Rolf Gerard |
 | costume designer | Rolf Gerard |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Bettina Cerf |
+| Company Manager | Peter Davis |
+| General Manager | Chandos Sweet |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Aldrich, Meyers, The Theatre Guild |
 | casting | Bettina Cerf |
 | company manager | Peter Davis |
 | general manager | Chandos Sweet |
@@ -247,6 +287,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Haim Winant |
+| Production Stage Manager | Karl Nielsen |
 | assistant stage manager | Haim Winant |
 | production stage manager | Karl Nielsen |
 
@@ -258,6 +300,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Assistant | Prudence Truesdell |
+| Writer | Peter Ustinov |
 | assistant to mr. gerard | Paul C McGuire |
 | playwright | Peter Ustinov |
 | production assistant | Prudence Truesdell |

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-05-15"
-  closing: null
+  closing: "1933-06-10"
 counts:
   previews: null
   performances: 49
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1933-05-15"
-      end: null
+      end: "1933-06-10"
       note: null
   pre_broadway:
     flagged: false
@@ -126,8 +126,19 @@ people:
       role: "director (staging)"
       name: "Milano Tilden"
       person_id: "79688"
+    - department: "direction"
+      role: "Staging"
+      name: "Carl Hunt"
+      person_id: "14301"
+    - department: "direction"
+      role: "Staging"
+      name: "Milano Tilden"
+      person_id: "79688"
   producers:
     - role: "producer"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
+    - role: "Producer"
       name: "Thomas Kilpatrick"
       person_id: "104588"
   crew: []
@@ -165,7 +176,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -203,12 +213,13 @@ June Moon is a play by George S. Kaufman and Ring Lardner. Based on the Lardner 
 | --- | --- |
 | Opened | 1933-05-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-06-10 |
 | Performances | 49 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -237,6 +248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -247,6 +262,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Carl Hunt, Milano Tilden |
 | director (staging) | Milano Tilden |
 
 ## Design
@@ -257,6 +273,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Thomas Kilpatrick |
 | producer | Thomas Kilpatrick |
 
 ## Stage Crew
@@ -269,7 +286,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Ring Lardner |
+| Music | Ring Lardner |
+| Writer | George S Kaufman, Ring Lardner |
 
 ## Box Office
 
@@ -289,7 +310,6 @@ At the center of June Moon is Fred Stevens, a young aspiring lyricist who journe
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

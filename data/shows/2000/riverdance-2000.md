@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-03-03"
   opening: "2000-03-16"
   closing: "2001-08-26"
 counts:
@@ -591,7 +591,289 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Principal Dancer"
+      performer: "Pat Roddy"
+      person_id: "86857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal Dancer"
+      performer: "Eileen Martin"
+      person_id: "28772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ryan McCaffrey"
+      person_id: "pbp-ryanmccaffrey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lorna Bradley"
+      person_id: "68679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leanda Ward"
+      person_id: "65518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dearbhail Bates"
+      person_id: "22620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Martin"
+      person_id: "76605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martin Brennan"
+      person_id: "75221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Niall Mulligan"
+      person_id: "84518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrea Curley"
+      person_id: "4571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zeph Caissie"
+      person_id: "112579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David O'Hanlon"
+      person_id: "22111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Debbie O'Keeffe"
+      person_id: "22638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Irish Dance Troupe"
+      performer: "Peter Harding"
+      person_id: "pbp-peterharding"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Irish Dance Troupe"
+      performer: "Kathleen Keady"
+      person_id: "pbp-kathleenkeady"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Irish Dance Troupe"
+      performer: "Orla Keane"
+      person_id: "pbp-orlakeane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Irish Dance Troupe"
+      performer: "Alana Mallon"
+      person_id: "pbp-alanamallon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Irish Dance Troupe"
+      performer: "Ryan McCafferty"
+      person_id: "pbp-ryanmccafferty"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Irish Dance Troupe"
+      performer: "Eireann McCormack"
+      person_id: "pbp-eireannmccormack"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Irish Dance Troupe"
+      performer: "Joseph Moriarty"
+      person_id: "pbp-josephmoriarty"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Irish Dance Troupe"
+      performer: "Patrick Quinn"
+      person_id: "87248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Irish Dance Troupe"
+      performer: "Anthony Sharkey"
+      person_id: "pbp-anthonysharkey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Irish Dance Troupe"
+      performer: "Arlene Toal"
+      person_id: "pbp-arlenetoal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Irish Dance Troupe"
+      performer: "Eithne Walls"
+      person_id: "pbp-eithnewalls"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Singer - Soloist"
+      performer: "Michael Londra"
+      person_id: "78909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Singer"
+      performer: "Patrick Connolly"
+      person_id: "87162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Singer"
+      performer: "Joanna Higgins"
+      person_id: "56086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Singer"
+      performer: "Ben Stubbs"
+      person_id: "9312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flamenco Dancer"
+      performer: "Rosa Manzano Jimenez"
+      person_id: "pbp-rosamanzanojimenez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ilia Streltsov"
+      person_id: "48138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moscow Folk Ballet Company"
+      performer: "Roman Brovkine"
+      person_id: "pbp-romanbrovkine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Tapper"
+      performer: "Van \"The Man\" Porter"
+      person_id: "pbp-vanthemanporter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Channing Cook Holmes"
+      person_id: "15809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Walter \"Sundance\" Freeman"
+      person_id: "pbp-waltersundancefreeman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riverdance Tapper"
+      performer: "Parris Mann"
+      person_id: "pbp-parrismann"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Michel Bell"
+      person_id: "79332"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Riverdance Singer Swing"
+      performer: "Susan Facer"
+      person_id: "pbp-susanfacer"
+      covers: null
+      start: null
+      end: null
+    - character: "Riverdance Singer Swing"
+      performer: "Elizabeth Farnham"
+      person_id: "pbp-elizabethfarnham"
+      covers: null
+      start: null
+      end: null
+    - character: "Riverdance Singer Swing"
+      performer: "Gary Haase"
+      person_id: "37709"
+      covers: null
+      start: null
+      end: null
+    - character: "Riverdance Singer Swing"
+      performer: "Meara E. McIntyre"
+      person_id: "pbp-mearaemcintyre"
+      covers: null
+      start: null
+      end: null
+    - character: "Riverdance Singer Swing"
+      performer: "James Sasser"
+      person_id: "pbp-jamessasser"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -607,6 +889,30 @@ people:
       role: "musical director"
       name: "Cathal Synnott"
       person_id: "15300"
+    - department: "music"
+      role: "Music Director"
+      name: "David Downes"
+      person_id: "pbp-daviddownes"
+    - department: "music"
+      role: "Riverdance Orchestra Musical Director"
+      name: "Cathal Synnott"
+      person_id: "15300"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Bill Whelan"
+      person_id: "11320"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Nick Ingman"
+      person_id: "pbp-nickingman"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "David Downes"
+      person_id: "pbp-daviddownes"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Madeleine Cartwright"
+      person_id: "pbp-madeleinecartwright"
     - department: "direction"
       role: "choreographer (original)"
       name: "Andrei Kisselev"
@@ -623,6 +929,50 @@ people:
       role: "choreographer (original principal irish dance choregraphy)"
       name: "Michael Flatley"
       person_id: "78665"
+    - department: "direction"
+      role: "Director"
+      name: "John McColgan"
+      person_id: "58099"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Mavis Ascott"
+      person_id: "pbp-mavisascott"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jean Butler"
+      person_id: "pbp-jeanbutler"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Colin Dunne"
+      person_id: "pbp-colindunne"
+    - department: "direction"
+      role: "Irish Dance Director"
+      name: "Carol Leavy Joyce"
+      person_id: "14760"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "Andrei Kisselev"
+      person_id: "4627"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "Moscow Folk Ballet Company"
+      person_id: "pbp-moscowfolkballetcompany"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "Maria Pagés"
+      person_id: "73133"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "Tarik Winston"
+      person_id: "103099"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Richard O'Neal"
+      person_id: "pbp-richardoneal"
+    - department: "direction"
+      role: "Assistant to the Irish Dance Director"
+      name: "Lorcan Murphy"
+      person_id: "pbp-lorcanmurphy"
     - department: "design"
       role: "projection designer"
       name: "Chris Slingsby"
@@ -643,6 +993,42 @@ people:
       role: "lighting designer"
       name: "Rupert Murray"
       person_id: "96889"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Ballagh"
+      person_id: "93735"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joan Bergin"
+      person_id: "55828"
+    - department: "design"
+      role: "Original Costume Designer for \"Riverdance - The Show\""
+      name: "Jen Kelly"
+      person_id: "pbp-jenkelly"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rupert Murray"
+      person_id: "96889"
+    - department: "design"
+      role: "Sound Design"
+      name: "Michael O'Gorman"
+      person_id: "79022"
+    - department: "design"
+      role: "Projection Design"
+      name: "Chris Slingsby"
+      person_id: "17772"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Bettie Rogers"
+      person_id: "10435"
+    - department: "design"
+      role: "Scenic and Lighting Design Associate"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Susan Scott"
+      person_id: "102185"
   producers:
     - role: "producer"
       name: "Abhann Productions"
@@ -650,6 +1036,15 @@ people:
     - role: "executive producer"
       name: "Julian Erskine"
       person_id: "61069"
+    - role: "Executive Producer"
+      name: "Julian Erskine"
+      person_id: "61069"
+    - role: "Producer"
+      name: "Moya Doherty"
+      person_id: "pbp-moyadoherty"
+    - role: "Producer"
+      name: "Abhann Productions"
+      person_id: "584"
   crew:
     - role: "production stage manager"
       name: "Anne Layde"
@@ -663,8 +1058,76 @@ people:
     - role: "stage manager"
       name: "Tariq Rifaat"
       person_id: "103100"
-  orchestra: []
-  replacements: []
+    - role: "Production Manager"
+      name: "Paula Burke"
+      person_id: "pbp-paulaburke"
+    - role: "Production Stage Manager"
+      name: "John C McNamara"
+      person_id: "57037"
+    - role: "Stage Manager"
+      name: "Lisa Jean Lewis"
+      person_id: "pbp-lisajeanlewis"
+    - role: "Assistant Stage Manager"
+      name: "Nicholas Quaife"
+      person_id: "84604"
+    - role: "Production Manager"
+      name: "Marie Barrett"
+      person_id: "73333"
+    - role: "Production Stage Manager"
+      name: "Anne Layde"
+      person_id: "5853"
+    - role: "Stage Manager"
+      name: "Tariq Rifaat"
+      person_id: "103100"
+    - role: "Stage Manager"
+      name: "Liz Nugent"
+      person_id: "pbp-liznugent"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "David Downes"
+      person_id: "pbp-daviddownes"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Ã‰ilís Egan"
+      person_id: "pbp-ailisegan"
+      chair: null
+    - instrument: "Bass Guitar"
+      performer: "Tony Steele"
+      person_id: "pbp-tonysteele"
+      chair: null
+    - instrument: "Drums and Percussion"
+      performer: "Desi Reynolds"
+      person_id: "pbp-desireynolds"
+      chair: null
+    - instrument: "Electric and Acoustic Guitars"
+      performer: "Des Moore"
+      person_id: "pbp-desmoore"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Noel Heraty"
+      person_id: "pbp-noelheraty"
+      chair: null
+    - instrument: "Soprano and Alto Saxophones"
+      performer: "Kenneth Edge"
+      person_id: "63331"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Rosena M Hill+Jackson"
+      person_id: "96317"
+      character: "Amanzi Singer"
+    - role: "Replacement Performer"
+      name: "Troy Blackwell-Cook"
+      person_id: "pbp-troyblackwellcook"
+      character: "Riverdance Tapper"
+    - role: "Replacement Performer"
+      name: "Curt Olds"
+      person_id: "pbp-curtolds"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Martin Brennan"
+      person_id: "75221"
+      character: "Understudy"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-03-05"
@@ -1084,12 +1547,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1116,7 +1576,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2000-03-16 |
-| Previewed from | — |
+| Previewed from | 2000-03-03 |
+| Previews | unknown |
 | Closed | 2001-08-26 |
 | Performances | 605 |
 | Intermissions | 1 |
@@ -1144,6 +1605,7 @@ No pre-Broadway engagement recorded.
 | Amanzi Singers | Ntombikhona Diamini |
 | Featured Performer | Tsidii Le Loka |
 | Featured Performer | Eileen Martin |
+| Flamenco Dancer | Rosa Manzano Jimenez |
 | Moscow Folk Ballet Company | Svetlana Malinina |
 | Moscow Folk Ballet Company | Vitaly Verterich |
 | Moscow Folk Ballet Company | Yana Volkova |
@@ -1154,9 +1616,12 @@ No pre-Broadway engagement recorded.
 | Moscow Folk Ballet Company | Andrei Kisselev |
 | Moscow Folk Ballet Company | Ilia Streltsov |
 | Moscow Folk Ballet Company | Olena Krutsenko |
+| Moscow Folk Ballet Company | Roman Brovkine |
 | Performer | Brian Kennedy |
 | Performer | Maria Pagés |
 | Performer | Pat Roddy |
+| Principal Dancer | Eileen Martin |
+| Principal Dancer | Pat Roddy |
 | Riverdance Drummers | Darren Andrews |
 | Riverdance Drummers | Eamon Ellams |
 | Riverdance Drummers | Gary Grant |
@@ -1193,16 +1658,31 @@ No pre-Broadway engagement recorded.
 | Riverdance Irish Dance Troupe | Matt Martin |
 | Riverdance Irish Dance Troupe | Natalie Biggs |
 | Riverdance Irish Dance Troupe | Niall Mulligan |
+| Riverdance Irish Dance Troupe | Patrick Quinn |
 | Riverdance Irish Dance Troupe | Paula Goulding |
 | Riverdance Irish Dance Troupe | Rosemarie Schade |
 | Riverdance Irish Dance Troupe | Rosemary Schade |
 | Riverdance Irish Dance Troupe | Ryan Sheridan |
 | Riverdance Irish Dance Troupe | Shannon Doyle |
+| Riverdance Irish Dance Troupe | Alana Mallon |
+| Riverdance Irish Dance Troupe | Anthony Sharkey |
+| Riverdance Irish Dance Troupe | Arlene Toal |
+| Riverdance Irish Dance Troupe | Eireann McCormack |
+| Riverdance Irish Dance Troupe | Eithne Walls |
+| Riverdance Irish Dance Troupe | Joseph Moriarty |
+| Riverdance Irish Dance Troupe | Kathleen Keady |
+| Riverdance Irish Dance Troupe | Orla Keane |
+| Riverdance Irish Dance Troupe | Peter Harding |
+| Riverdance Irish Dance Troupe | Ryan McCafferty |
 | Riverdance Singer | Tara O'Beirne |
 | Riverdance Singer | Yvonne Woods |
 | Riverdance Singer | Brian Dunphy |
 | Riverdance Singer | Darren Holden |
+| Riverdance Singer | Joanna Higgins |
+| Riverdance Singer | Patrick Connolly |
+| Riverdance Singer | Ben Stubbs |
 | Riverdance Singer | Sherry Steele |
+| Riverdance Singer - Soloist | Michael Londra |
 | Riverdance Singer - Soloist | Sara Clancy |
 | Riverdance Singers | Joanna Higgins |
 | Riverdance Singers | Michael Londra |
@@ -1211,18 +1691,54 @@ No pre-Broadway engagement recorded.
 | Riverdance Tapper | "Sundance" Walter Freeman |
 | Riverdance Tapper | Channing Cook Holmes |
 | Riverdance Tapper | Karen Callaway Williams |
+| Riverdance Tapper | Parris Mann |
+| Riverdance Tapper | Van "The Man" Porter |
+| Soloist | Michel Bell |
+| Unnamed role | Zeph Caissie |
+| Unnamed role | Channing Cook Holmes |
+| Unnamed role | David O'Hanlon |
+| Unnamed role | Dearbhail Bates |
+| Unnamed role | Debbie O'Keeffe |
+| Unnamed role | Andrea Curley |
+| Unnamed role | Ilia Streltsov |
+| Unnamed role | Leanda Ward |
+| Unnamed role | Lorna Bradley |
+| Unnamed role | Martin Brennan |
+| Unnamed role | Matt Martin |
+| Unnamed role | Niall Mulligan |
+| Unnamed role | Ryan McCaffrey |
+| Unnamed role | Walter "Sundance" Freeman |
 | Voice | Liam Neeson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Riverdance Singer Swing | Gary Haase | Understudy/Swing |
+| Riverdance Singer Swing | Elizabeth Farnham | Understudy/Swing |
+| Riverdance Singer Swing | James Sasser | Understudy/Swing |
+| Riverdance Singer Swing | Meara E. McIntyre | Understudy/Swing |
+| Riverdance Singer Swing | Susan Facer | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amanzi Singer | Rosena M Hill+Jackson | Replacement Performer |
+| Riverdance Tapper | Troy Blackwell-Cook | Replacement Performer |
+| Swing | Curt Olds | Replacement Performer |
+| Understudy | Martin Brennan | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Director | David Downes |
+| Music Orchestrator | Bill Whelan, David Downes, Nick Ingman |
+| Musical Supervisor | Madeleine Cartwright |
+| Riverdance Orchestra Musical Director | Cathal Synnott |
 | lyricist | Bill Whelan |
 | musical director | Cathal Synnott |
 | orchestrator | Bill Whelan |
@@ -1231,6 +1747,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Richard O'Neal |
+| Assistant to the Irish Dance Director | Lorcan Murphy |
+| Choreographer | Colin Dunne, Jean Butler, Mavis Ascott |
+| Director | John McColgan |
+| Irish Dance Director | Carol Leavy Joyce |
+| Original Choreography | Andrei Kisselev, Maria Pagés, Moscow Folk Ballet Company, Tarik Winston |
 | choreographer (original choreography) | Carol Leavy Joyce |
 | choreographer (original principal irish dance choregraphy) | Michael Flatley |
 | choreographer (original) | Andrei Kisselev |
@@ -1240,6 +1762,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Susan Scott |
+| Costume Design | Joan Bergin |
+| Hair and Wig Design | Bettie Rogers |
+| Lighting Design | Rupert Murray |
+| Original Costume Designer for "Riverdance - The Show" | Jen Kelly |
+| Projection Design | Chris Slingsby |
+| Scenic Design | Robert Ballagh |
+| Scenic and Lighting Design Associate | Benjamin Pearcy |
+| Sound Design | Michael O'Gorman |
 | costume designer | Joan Bergin |
 | lighting designer | Rupert Murray |
 | projection designer | Chris Slingsby |
@@ -1250,6 +1781,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Lauren P Yates |
+| Company Manager | Jennifer R. Graves, Thom Clay |
+| Executive Producer | Julian Erskine |
+| Marketing | The Walton Group |
+| NY Casting Consultants | Johnson Liff Associates |
+| Press Representative | Merle Frimark Associates |
+| Producer | Abhann Productions, Moya Doherty |
 | company manager | Thom Clay |
 | executive producer | Julian Erskine |
 | press representative | Merle Frimark Associates |
@@ -1259,6 +1798,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Nicholas Quaife |
+| Production Manager | Marie Barrett, Paula Burke |
+| Production Stage Manager | Anne Layde, John C McNamara |
+| Stage Manager | Lisa Jean Lewis, Liz Nugent, Tariq Rifaat |
 | assistant stage manager | Nicholas Quaife |
 | production manager | Marie Barrett |
 | production stage manager | Anne Layde |
@@ -1266,12 +1809,43 @@ No understudies, standbys or swings recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Accordion | Ã‰ilís Egan |
+| Bass Guitar | Tony Steele |
+| Drums and Percussion | Desi Reynolds |
+| Electric and Acoustic Guitars | Des Moore |
+| Keyboards | David Downes |
+| Percussion | Noel Heraty |
+| Soprano and Alto Saxophones | Kenneth Edge |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain (Irish Dance Troupe) | Anthony Savage |
+| Bodhran, Bongos | Robbie Harris |
+| Choir Leader - Riverdance Singers | Joanna Higgins |
+| Consultant | WattDobie Productions |
+| Dance Captain (Irish Dance Troupe) | Andrea Curley, Paula Goulding |
+| Dance Captain (Moscow Folk Ballet Company) | Andrei Kisselev |
+| Dance Captain (Tappers) | Karen Callaway Williams |
+| Fiddle | Athena O'Lochlainn |
+| Gadulka, Kaval, Gaida and Bazouki | Nicola Parov |
+| Lyrics | Bill Whelan |
+| Music | Bill Whelan |
+| Musician | Brian Kenney, Maria Pagés, Tsidii Le Loka |
+| NY Musical Coordinator | David Lai, Kristen Allen Blodgette |
+| Original Principal Irish Dance Choregrapher | Michael Flatley |
+| Original Riverdance Eurovision Costumes | Margaret Crosse |
+| Photographer | Joan Marcus, Tony Higgins |
+| Poetry excerpts | Arthur O'Shaughnessy, William Butler Yeats |
+| Poetry excerpts / Excerpt from "Sweeney's Lament on Ailsa Craigh" by Sweeney Astray | Seamus Heaney |
+| Publicist | Gerry Lundberg |
+| Riverdance Drummer | Abe Doron, Darren Andrews, Eamon Ellams, Gary Grant, Kevin McHugh |
+| Riverdance Orchestra | Athena Tergis, Cathal Synnott, Ivan Goff |
+| Special written verse | Theo Dorgan |
+| Uilleann pipes/low whistles | John O'Brien |
 | additional material (special verse) | Theo Dorgan |
 | consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | dance captain (irish dance troupe) | Andrea Curley |
@@ -1312,15 +1886,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

@@ -113,6 +113,7 @@ sources:
 | --- | --- |
 | Opened | 1946-10-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-11-05 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -135,6 +136,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-04-08"
   opening: "1968-04-18"
   closing: "1968-04-20"
 counts:
-  previews: null
+  previews: 11
   performances: 4
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1968-04-18"
       end: "1968-04-20"
@@ -79,7 +79,180 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Big Authority"
+      performer: "Russell Baker"
+      person_id: "96922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Barbara Beckley"
+      person_id: "pbp-barbarabeckley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "John Bentley"
+      person_id: "56893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Richard Castellano"
+      person_id: "92587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Leonardo Cimino"
+      person_id: "66476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Dane Clark"
+      person_id: "20832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Louise Clay"
+      person_id: "pbp-louiseclay"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lupo"
+      performer: "William Daprato"
+      person_id: "110472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest"
+      performer: "David Ellis"
+      person_id: "pbp-davidellis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Michael Enserro"
+      person_id: "78637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Soldier"
+      performer: "Johnny Evans"
+      person_id: "58929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donna Maria"
+      performer: "Loretta Fury"
+      person_id: "pbp-lorettafury"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Roxee Graziano"
+      person_id: "pbp-roxeegraziano"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle"
+      performer: "Lloyd Harris"
+      person_id: "68234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie Picarella"
+      performer: "Eleni Kiamos"
+      person_id: "pbp-elenikiamos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josie Spero"
+      performer: "Kay Michaels"
+      person_id: "62864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Tom Pedi"
+      person_id: "105556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Authority"
+      performer: "Alan Peterson"
+      person_id: "1907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Antonia Rey"
+      person_id: "6344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Helen Ross"
+      person_id: "45564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patsy"
+      performer: "Arnold Soboloff"
+      person_id: "6744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Authority"
+      performer: "John Tormey"
+      person_id: "58687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Soldier"
+      performer: "Edmond Varrato"
+      person_id: "27266"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Big Authority; Lupo; Patsy; Paul"
+      performer: "John Bentley"
+      person_id: "56893"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike"
+      performer: "Arnold Soboloff"
+      person_id: "6744"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,8 +260,16 @@ people:
       role: "composer (incidental music)"
       name: "Peter Matz"
       person_id: "89326"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Peter Matz"
+      person_id: "89326"
     - department: "direction"
       role: "director"
+      name: "Donald Driver"
+      person_id: "24226"
+    - department: "direction"
+      role: "Director"
       name: "Donald Driver"
       person_id: "24226"
     - department: "design"
@@ -103,10 +284,34 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hal George"
+      person_id: "42888"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer"
       name: "Abe Margolies"
       person_id: "567"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Abe Margolies"
+      person_id: "567"
+    - role: "Producer"
+      name: "Edward A. Franck"
+      person_id: "pbp-edwardafranck"
+    - role: "Associate Producer"
+      name: "Philip Turk"
+      person_id: "89865"
   crew:
     - role: "stage manager"
       name: "Carol Raymont"
@@ -114,6 +319,12 @@ people:
     - role: "production stage manager"
       name: "William Krot"
       person_id: "111014"
+    - role: "Production Stage Manager"
+      name: "William Krot"
+      person_id: "111014"
+    - role: "Stage Manager"
+      name: "Carol Raymont"
+      person_id: "14807"
   orchestra: []
   replacements: []
 box_office:
@@ -145,11 +356,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -173,7 +381,7 @@ sources:
 
 # Mike Downstairs
 
-*Original play · opened 18 April 1968 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 18 April 1968 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -185,12 +393,13 @@ The play was also profiled in the William Goldman book The Season: A Candid Look
 | Field | Value |
 | --- | --- |
 | Opened | 1968-04-18 |
-| Previewed from | — |
+| Previewed from | 1968-04-08 |
+| Previews | 11 |
 | Closed | 1968-04-20 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -201,6 +410,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Authority | John Tormey |
+| 1st Soldier | Johnny Evans |
+| 2nd Authority | Alan Peterson |
+| 2nd Soldier | Edmond Varrato |
+| Big Authority | Russell Baker |
+| Citizen | Helen Ross |
+| Citizen | John Bentley |
+| Citizen | Antonia Rey |
+| Citizen | Michael Enserro |
+| Citizen | Barbara Beckley |
+| Citizen | Louise Clay |
+| Citizen | Roxee Graziano |
+| Donna Maria | Loretta Fury |
+| Joe | Leonardo Cimino |
+| Josie Spero | Kay Michaels |
+| Lupo | William Daprato |
+| Mike | Dane Clark |
+| Minnie Picarella | Eleni Kiamos |
+| Patsy | Arnold Soboloff |
+| Paul | Tom Pedi |
 | Performer | Tom Pedi |
 | Performer | William Daprato |
 | Performer | Dane Clark |
@@ -208,29 +437,44 @@ No pre-Broadway engagement recorded.
 | Performer | Leonardo Cimino |
 | Performer | Arnold Soboloff |
 | Performer | Russell Baker |
+| Priest | David Ellis |
+| Sam | Richard Castellano |
+| Uncle | Lloyd Harris |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Big Authority; Lupo; Patsy; Paul | John Bentley | Understudy/Swing |
+| Mike | Arnold Soboloff | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Peter Matz |
 | composer (incidental music) | Peter Matz |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Donald Driver |
 | director | Donald Driver |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hal George |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Edward Burbridge |
 | costume designer | Hal George |
 | lighting designer | Thomas Skelton |
 | scenic designer | Edward Burbridge |
@@ -239,12 +483,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Philip Turk |
+| General Press Representative | Betty Lee Hunt, Henry Luhrman |
+| Producer | Abe Margolies, Edward A. Franck, Zev Buffman |
 | producer | Abe Margolies |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Krot |
+| Stage Manager | Carol Raymont |
 | production stage manager | William Krot |
 | stage manager | Carol Raymont |
 
@@ -256,6 +505,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Panetta |
 | playwright | George Panetta |
 
 ## Box Office
@@ -276,8 +526,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -285,7 +533,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

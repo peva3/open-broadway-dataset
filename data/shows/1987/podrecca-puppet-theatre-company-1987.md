@@ -103,6 +103,7 @@ sources:
 | --- | --- |
 | Opened | 1987-10-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1987-10-23 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -121,6 +122,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

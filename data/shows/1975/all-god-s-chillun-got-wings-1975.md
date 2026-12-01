@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-02-28"
   opening: "1975-03-20"
   closing: "1975-05-04"
 counts:
-  previews: null
+  previews: 23
   performances: 53
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1975-03-20"
       end: "1975-05-04"
@@ -212,12 +212,66 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Singer; Wino"
+      performer: "Chuck Patterson"
+      person_id: "18226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harmonica Player; Singer"
+      performer: "Craig Wasson"
+      person_id: "20006"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ella Downey"
+      performer: "Judith Barcroft"
+      person_id: "60669"
+      covers: null
+      start: null
+      end: null
+    - character: "Hattie Harris; Mrs. Harris"
+      performer: "Verona Barnes"
+      person_id: "107026"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Ella"
+      performer: "Ginny Binder"
+      person_id: "40631"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Jim; Young Joe"
+      performer: "Derrel Edwards"
+      person_id: "23149"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Harris; Joe"
+      performer: "Chuck Patterson"
+      person_id: "18226"
+      covers: null
+      start: null
+      end: null
+    - character: "Mickey; Shorty"
+      performer: "Craig Wasson"
+      person_id: "20006"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George C Scott"
+      person_id: "38473"
+    - department: "direction"
+      role: "Director"
       name: "George C Scott"
       person_id: "38473"
     - department: "design"
@@ -232,10 +286,25 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "James Bernardi"
@@ -243,6 +312,12 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
   orchestra: []
   replacements: []
 box_office:
@@ -289,11 +364,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -318,7 +390,7 @@ sources:
 
 # All God's Chillun Got Wings
 
-*Revival play · opened 20 March 1975 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 20 March 1975 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -330,12 +402,13 @@ O'Neill wrote the play in the autumn of 1923 and revised it slightly for its 192
 | Field | Value |
 | --- | --- |
 | Opened | 1975-03-20 |
-| Previewed from | — |
+| Previewed from | 1975-02-28 |
+| Previews | 23 |
 | Closed | 1975-05-04 |
 | Performances | 53 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -354,12 +427,14 @@ No pre-Broadway engagement recorded.
 | Ella Downey | Trish Van DeVere |
 | Ella Downey | Judith Barcroft |
 | Harmonica Player | Craig Wasson |
+| Harmonica Player; Singer | Craig Wasson |
 | Hattie Harris | Vickie Thomas |
 | Jim Harris | Robert Christian |
 | Joe | Tim Pelt |
 | Mickey | Tom Sminkey |
 | Mrs. Harris | Minnie Gentry |
 | Shorty | Ken Jennings |
+| Singer; Wino | Chuck Patterson |
 | Street Person | Ted Snowdon |
 | Street Person | Verona Barnes |
 | Street Person | Alice Nagel |
@@ -377,7 +452,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ella Downey | Judith Barcroft | Understudy/Swing |
+| Hattie Harris; Mrs. Harris | Verona Barnes | Understudy/Swing |
+| Jim Harris; Joe | Chuck Patterson | Understudy/Swing |
+| Mickey; Shorty | Craig Wasson | Understudy/Swing |
+| Young Ella | Ginny Binder | Understudy/Swing |
+| Young Jim; Young Joe | Derrel Edwards | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -387,12 +473,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George C Scott |
 | director | George C Scott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Ming Cho Lee |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Thomas Skelton |
 | scenic designer | Ming Cho Lee |
@@ -401,12 +491,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Circle in the Square |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | James Bernardi |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
@@ -418,6 +511,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office
@@ -450,14 +544,12 @@ In scene two, both Jim and Ella are still in the apartment, but it is six months
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

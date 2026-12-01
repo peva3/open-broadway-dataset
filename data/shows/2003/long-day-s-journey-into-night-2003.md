@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-04-26"
   opening: "2003-05-06"
   closing: "2003-08-31"
 counts:
-  previews: null
+  previews: 10
   performances: 117
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Pamela Payton Wright"
+      person_id: "86668"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "James Tyrone"
+      performer: "Christopher Wynkoop"
+      person_id: "18180"
+      covers: null
+      start: null
+      end: null
+    - character: "James Tyrone, Jr."
+      performer: "CJ Wilson"
+      person_id: "13922"
+      covers: null
+      start: null
+      end: null
+    - character: "Edmund Tyrone"
+      performer: "Michael Dempsey"
+      person_id: "78602"
+      covers: null
+      start: null
+      end: null
+    - character: "Cathleen"
+      performer: "Morgan Hallett"
+      person_id: "81795"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -105,6 +136,14 @@ people:
       role: "director"
       name: "Robert Falls"
       person_id: "94085"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Catherine Baker Steindler"
+      person_id: "15310"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -133,6 +172,50 @@ people:
       role: "costume designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Men's Hairstyles and Wig Design"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "David Swayze"
+      person_id: "pbp-davidswayze"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Cherie Trotter"
+      person_id: "17478"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Charles Pennebaker"
+      person_id: "16828"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Erich Bechtel"
+      person_id: "31316"
   producers:
     - role: "producer"
       name: "David Richenthal"
@@ -143,11 +226,56 @@ people:
     - role: "associate producer"
       name: "Toby Simkin"
       person_id: "105198"
+    - role: "Producer"
+      name: "David Richenthal"
+      person_id: "22200"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Anthony D Marshall"
+      person_id: "6155"
+    - role: "Producer"
+      name: "Charlene Marshall"
+      person_id: "pbp-charlenemarshall"
+    - role: "Producer"
+      name: "Darren Bagert"
+      person_id: "pbp-darrenbagert"
+    - role: "Associate Producer"
+      name: "Kara Medoff"
+      person_id: "pbp-karamedoff"
+    - role: "Associate Producer"
+      name: "Lisa Vioni"
+      person_id: "68063"
+    - role: "Associate Producer"
+      name: "Gene R. Korf"
+      person_id: "pbp-generkorf"
+    - role: "Associate Producer"
+      name: "Entitled Entertainment"
+      person_id: "pbp-entitledentertainment"
+    - role: "Associate Producer"
+      name: "Ergo Entertainment"
+      person_id: "pbp-ergoentertainment"
+    - role: "Associate Producer"
+      name: "Anna Ryan Hansen"
+      person_id: "pbp-annaryanhansen"
+    - role: "Associate Producer"
+      name: "Toby Simkin"
+      person_id: "105198"
   crew:
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
     - role: "stage manager"
+      name: "Philip Cusack"
+      person_id: "89695"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
   orchestra: []
@@ -380,11 +508,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -424,7 +549,8 @@ A Moon for the Misbegotten is a sequel to the play.
 | Field | Value |
 | --- | --- |
 | Opened | 2003-05-06 |
-| Previewed from | — |
+| Previewed from | 2003-04-26 |
+| Previews | 10 |
 | Closed | 2003-08-31 |
 | Performances | 117 |
 | Intermissions | 0 |
@@ -449,12 +575,22 @@ No pre-Broadway engagement recorded.
 | James Tyrone, Jr. | C J Wilson |
 | James Tyrone, Jr. | Philip Seymour Hoffman |
 | Mary Cavan Tyrone | Vanessa Redgrave |
+| Unnamed role | Pamela Payton Wright |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cathleen | Morgan Hallett | Understudy/Swing |
+| Edmund Tyrone | Michael Dempsey | Understudy/Swing |
+| James Tyrone | Christopher Wynkoop | Understudy/Swing |
+| James Tyrone, Jr. | CJ Wilson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -464,6 +600,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Catherine Baker Steindler |
+| Director | Robert Falls |
 | assistant director | Catherine Baker Steindler |
 | director | Robert Falls |
 
@@ -471,6 +609,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Charles Pennebaker, Jason Lyons |
+| Assistant Sound Designer | Erich Bechtel |
+| Associate Costume Designer | Cherie Trotter |
+| Associate Set Designer | David Swayze |
+| Costume Design | Santo Loquasto |
+| Lighting Design | Brian MacDevitt |
+| Men's Hairstyles and Wig Design | Robert Charles Vallance |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Richard Woodbury |
+| Wig Design | Paul Huntley |
 | assistant lighting designer | Charles Pennebaker |
 | assistant sound designer | Erich Bechtel |
 | associate costume designer | Cherie Trotter |
@@ -483,6 +631,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Anna Ryan Hansen, Entitled Entertainment, Ergo Entertainment, Gene R. Korf, Kara Medoff, Lisa Vioni, Toby Simkin |
+| Casting | Bernard Telsey |
+| Company Manager | Bruce Klinger |
+| General Manager | Albert Poland |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg, Rick Miramontez, Tom D'Ambrosio |
+| Producer | Anthony D Marshall, Charlene Marshall, Darren Bagert, David Richenthal, Eric Falkenstein, Max Cooper |
 | advertising | Inc. Spotco |
 | associate producer | Toby Simkin |
 | casting | Inc. Bernard Telsey Casting |
@@ -496,6 +652,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jane Grey-Jones |
+| Stage Manager | Philip Cusack |
 | production stage manager | Jane Grey |
 | stage manager | Philip Cusack |
 
@@ -507,6 +665,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A prior production of this play was presented in March 2002 by | The Goodman Theatre |
+| Dialect Coach | Deborah Hecht |
+| Playwright | Eugene O'Neill |
+| Technical Supervisor | Neil A Mazzella |
 | dialect coach | Deborah Hecht |
 | playwright | Eugene O'Neill |
 | technical supervisor | Neil Mazzella |
@@ -563,13 +725,9 @@ Mary speaks of her frustration with their summer home, its impermanence and shab
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

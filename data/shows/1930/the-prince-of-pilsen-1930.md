@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Francois"
+      performer: "Robert E O'Connor"
+      person_id: "94031"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -165,10 +172,17 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Jolson Theatre Musical Comedy Company"
+      person_id: "pbp-jolsontheatremusicalcomedycompany"
   crew: []
   orchestra: []
   replacements: []
@@ -242,6 +256,7 @@ The Prince of Pilsen is a musical in two acts with music and lyrics by Gustav Lu
 | --- | --- |
 | Opened | 1930-01-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-01-25 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -266,6 +281,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Frances Baviello |
 | Ensemble | Leonore Brody |
 | Ensemble | Mona Moray |
+| Francois | Robert E O'Connor |
 | Francois | Robert O'Connor |
 | Jimmy | Wee Griffin |
 | Lieutenant Tom Wagner | Joseph Toner |
@@ -281,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -292,6 +312,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
@@ -302,6 +323,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jolson Theatre Musical Comedy Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -314,7 +336,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Frank S Pixley |
+| Music | Gustav Luders |
 
 ## Box Office
 

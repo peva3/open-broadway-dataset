@@ -37,7 +37,118 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Larina"
+      performer: "Yulia Abakumovskaya"
+      person_id: "pbp-yuliaabakumovskaya"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Onegin [Alternate]"
+      performer: "Andrey Breus"
+      person_id: "pbp-andreybreus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lensky [Alternate]"
+      performer: "Sergey Drobishevsky"
+      person_id: "pbp-sergeydrobishevsky"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Onegin"
+      performer: "Mikhail Dyakov"
+      person_id: "pbp-mikhaildyakov"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zaretskiy"
+      performer: "Andrey Fetisov"
+      person_id: "pbp-andreyfetisov"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lensky"
+      performer: "Marat Gareyev"
+      person_id: "pbp-maratgareyev"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tatyana"
+      performer: "Ekaterina Kichigina"
+      person_id: "pbp-ekaterinakichigina"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gremin"
+      performer: "Tigran Martirosyan"
+      person_id: "pbp-tigranmartirosyan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trike"
+      performer: "Dmitry Pyanov"
+      person_id: "pbp-dmitrypyanov"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga"
+      performer: "Rina Romishevskaya"
+      person_id: "pbp-rinaromishevskaya"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanny"
+      performer: "Emma Sarkisyan"
+      person_id: "pbp-emmasarkisyan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga [Alternate]"
+      performer: "Nadejda Serduk"
+      person_id: "pbp-nadejdaserduk"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larina [Alternate]"
+      performer: "Elena Svechnikova"
+      person_id: "pbp-elenasvechnikova"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gremin [Alternate]"
+      performer: "Andrey Telegin"
+      person_id: "pbp-andreytelegin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tatyana [Alternate]"
+      performer: "Lidiya Tokarskaya"
+      person_id: "pbp-lidiyatokarskaya"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Alternate Conductor"
+      performer: "Anatoly Gus"
+      person_id: "pbp-anatolygus"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -49,10 +160,26 @@ people:
       role: "composer"
       name: "Peter Ilyich Tchaikovsky"
       person_id: "89236"
+    - department: "music"
+      role: "Conductor"
+      name: "Evgeny Kolobov"
+      person_id: "33091"
+    - department: "music"
+      role: "Composer"
+      name: "Peter Ilyich Tchaikovsky"
+      person_id: "89236"
     - department: "direction"
       role: "director"
       name: "Sergey Artsibashev"
       person_id: "99308"
+    - department: "direction"
+      role: "Director"
+      name: "Sergey Artsibashev"
+      person_id: "99308"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Evgeny Kolobov"
+      person_id: "33091"
     - department: "design"
       role: "costume designer"
       name: "Eleanora Maklakova"
@@ -61,7 +188,27 @@ people:
       role: "scenic designer"
       name: "Sergey Barkhin"
       person_id: "99309"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sergey Barkhin"
+      person_id: "99309"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eleanora Maklakova"
+      person_id: "29212"
+  producers:
+    - role: "Producer"
+      name: "Marina Kovalyov"
+      person_id: "73904"
+    - role: "Producer"
+      name: "Rina Kovalyov"
+      person_id: "93419"
+    - role: "Producer"
+      name: "The Russian-American Arts Foundation"
+      person_id: "pbp-therussianamericanartsfoundation"
+    - role: "Producer"
+      name: "Moscow Arts Festival on Broadway under the patronage of the Mayor of Moscow, Yuri Luzhkov"
+      person_id: "pbp-moscowartsfestivalonbroadwayunderthepatronageofthemayorofmos"
   crew: []
   orchestra: []
   replacements: []
@@ -99,11 +246,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -133,6 +278,7 @@ sources:
 | --- | --- |
 | Opened | 1997-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1997-11-23 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -148,18 +294,41 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Gremin | Tigran Martirosyan |
+| Gremin [Alternate] | Andrey Telegin |
+| Larina | Yulia Abakumovskaya |
+| Larina [Alternate] | Elena Svechnikova |
+| Lensky | Marat Gareyev |
+| Lensky [Alternate] | Sergey Drobishevsky |
+| Nanny | Emma Sarkisyan |
+| Olga | Rina Romishevskaya |
+| Olga [Alternate] | Nadejda Serduk |
+| Onegin | Mikhail Dyakov |
+| Onegin [Alternate] | Andrey Breus |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Tatyana | Ekaterina Kichigina |
+| Tatyana [Alternate] | Lidiya Tokarskaya |
+| Trike | Dmitry Pyanov |
+| Zaretskiy | Andrey Fetisov |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alternate Conductor | Anatoly Gus | Alternate Conductor |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Peter Ilyich Tchaikovsky |
+| Conductor | Evgeny Kolobov |
 | composer | Peter Ilyich Tchaikovsky |
 | conductor | Evgeny Kolobov |
 
@@ -167,12 +336,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Evgeny Kolobov |
+| Director | Sergey Artsibashev |
 | director | Sergey Artsibashev |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eleanora Maklakova |
+| Scenic Design | Sergey Barkhin |
 | costume designer | Eleanora Maklakova |
 | scenic designer | Sergey Barkhin |
 
@@ -180,6 +353,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Elizabeth I McCann, Roy Gabay |
+| General Press Representative | Amy Wigler, Anna Suslovsky, Jason Scott, Keith Sherman, Keith Sherman &amp; Associates, Kevin Rehac, Peter Haas |
+| Producer | Marina Kovalyov, Moscow Arts Festival on Broadway under the patronage of the Mayor of Moscow, Yuri Luzhkov, Rina Kovalyov, The Russian-American Arts Foundation |
 | general press representative | Keith Sherman |
 
 ## Stage Crew
@@ -194,6 +370,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Verse Novel | Aleksander Pushkin |
+| Chorus Master | Nataliya Popovich, Sergey Lysenko |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -228,7 +406,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -236,7 +413,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

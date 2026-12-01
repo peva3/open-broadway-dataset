@@ -94,6 +94,10 @@ people:
       role: "composer"
       name: "Gioacchino Rossini"
       person_id: "40649"
+    - department: "direction"
+      role: "Staging"
+      name: "Mario Valle"
+      person_id: "73940"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -101,6 +105,12 @@ people:
     - role: "producer"
       name: "Fortune Gallo"
       person_id: "34460"
+    - role: "Producer"
+      name: "Fortune Gallo"
+      person_id: "34460"
+    - role: "Original Producer"
+      name: "San Carlo Opera Co."
+      person_id: "pbp-sancarlooperaco"
   crew: []
   orchestra: []
   replacements: []
@@ -166,6 +176,7 @@ sources:
 | --- | --- |
 | Opened | 1946-05-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-05-07 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -196,6 +207,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -204,7 +219,9 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Mario Valle |
 
 ## Design
 
@@ -214,6 +231,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | San Carlo Opera Co. |
+| Producer | Fortune Gallo |
 | producer | Fortune Gallo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -229,6 +248,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Le Barbier de Séville" | Pierre Augustin Beaumarchais |
+| Libretto | Cesare Sterbini |
+| Music | Gioacchino Rossini |
 | librettist | Cesare Sterbini |
 
 ## Box Office

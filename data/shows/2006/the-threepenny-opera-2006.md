@@ -14,7 +14,7 @@ dates:
   opening: "2006-04-20"
   closing: "2006-06-25"
 counts:
-  previews: null
+  previews: 32
   performances: 77
   intermissions: 1
 runtime_minutes: null
@@ -487,6 +487,7 @@ The Threepenny Opera has been performed in the United Kingdom, the United States
 | --- | --- |
 | Opened | 2006-04-20 |
 | Previewed from | — |
+| Previews | 32 |
 | Closed | 2006-06-25 |
 | Performances | 77 |
 | Intermissions | 1 |
@@ -530,6 +531,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

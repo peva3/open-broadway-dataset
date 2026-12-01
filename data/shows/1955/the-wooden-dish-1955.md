@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1955-10-06"
       end: "1955-10-15"
@@ -108,6 +108,10 @@ people:
       role: "director"
       name: "Louis Calhern"
       person_id: "69013"
+    - department: "direction"
+      role: "Director"
+      name: "Louis Calhern"
+      person_id: "69013"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -116,8 +120,23 @@ people:
       role: "costume designer"
       name: "John Boyt"
       person_id: "56949"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Boyt"
+      person_id: "56949"
   producers:
     - role: "producer"
+      name: "Armand Deutsch"
+      person_id: "6639"
+    - role: "Producer"
       name: "Armand Deutsch"
       person_id: "6639"
   crew:
@@ -125,6 +144,12 @@ people:
       name: "Edward McHugh"
       person_id: "28128"
     - role: "assistant stage manager"
+      name: "Joseph L Graham"
+      person_id: "59741"
+    - role: "Production Stage Manager"
+      name: "Edward McHugh"
+      person_id: "28128"
+    - role: "Assistant Stage Manager"
       name: "Joseph L Graham"
       person_id: "59741"
   orchestra: []
@@ -182,7 +207,7 @@ sources:
 
 # The Wooden Dish
 
-*Original play · opened 06 October 1955 at the Booth Theatre (Broadway), New York*
+*Original play · opened 06 October 1955 at the Booth Theatre, New York*
 
 ## Run
 
@@ -190,11 +215,12 @@ sources:
 | --- | --- |
 | Opened | 1955-10-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-10-15 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -222,6 +248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -230,12 +260,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Louis Calhern |
 | director | Louis Calhern |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Boyt |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | John Boyt |
 | scenic designer | Donald Oenslager |
 
@@ -243,6 +277,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph Cohne |
+| General Manager | Thomas Hammond |
+| Press Representative | Frank Goodman |
+| Producer | Armand Deutsch |
 | company manager | Joseph Cohne |
 | general manager | Thomas Hammond |
 | press representative | Frank Goodman |
@@ -252,6 +290,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joseph L Graham |
+| Production Stage Manager | Edward McHugh |
 | assistant stage manager | Joseph L Graham |
 | production stage manager | Edward McHugh |
 
@@ -263,6 +303,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musician | Max Hamlisch |
+| Writer | Edmund Morris |
 | assistant to mr. calhern | Carol Wheeler |
 | assistant to mr. oenslager | Klaus Holm |
 | musician | Max Hamlisch |

@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-03-22"
-  closing: null
+  closing: "1927-05-21"
 counts:
   previews: null
   performances: 71
@@ -22,7 +22,7 @@ venues:
     - name: "New Amsterdam Theatre"
       city: "New York"
       start: "1927-03-22"
-      end: null
+      end: "1927-05-21"
       note: null
   pre_broadway:
     flagged: false
@@ -751,6 +751,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Teddy Travers"
+      performer: "Richard \"Skeets\" Gallagher"
+      person_id: "pbp-richardskeetsgallagher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Notoya; Ensemble"
+      performer: "Katherine Hamill"
+      person_id: "62269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Strawberry"
+      performer: "Princess White Deer"
+      person_id: "pbp-princesswhitedeer"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -771,6 +792,14 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gustave Salzer"
+      person_id: "42279"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "choreographer"
       name: "David Bennett"
@@ -779,12 +808,27 @@ people:
       role: "director (staging)"
       name: "Hassard Short"
       person_id: "44615"
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dave Bennett"
+      person_id: "21388"
     - department: "design"
       role: "costume designer"
       name: "Mabel E Johnston"
       person_id: "70978"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mabel E Johnston"
+      person_id: "70978"
   producers:
     - role: "producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+    - role: "Producer"
       name: "Charles Dillingham"
       person_id: "16177"
   crew: []
@@ -823,7 +867,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -853,12 +896,13 @@ sources:
 | --- | --- |
 | Opened | 1927-03-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-21 |
 | Performances | 71 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | New Amsterdam Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -959,6 +1003,7 @@ No pre-Broadway engagement recorded.
 | Mendicant Monk | Emily Cote |
 | Mendicant Monk | Fred Wilson |
 | Mendicant Monk | Hal Clovis |
+| Notoya; Ensemble | Katherine Hamill |
 | Officer | Hugh Francis Murphy |
 | Page | Charles Eaton |
 | Second Tourist | Jeanne Fonda |
@@ -967,7 +1012,9 @@ No pre-Broadway engagement recorded.
 | Specialty | Al Lynch |
 | Specialty | Keller Sisters |
 | Strawberry | White Deer |
+| Strawberry | Princess White Deer |
 | Teddy Travers | "Skeets" Richard Gallagher |
+| Teddy Travers | Richard "Skeets" Gallagher |
 | The High Priest | Charles Gibney |
 | Third Waiter | Albert Wyart |
 | Wilton | Richard Farrell |
@@ -978,10 +1025,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gustave Salzer |
+| Orchestrations | Robert Russell Bennett |
 | composer (additional music) | Jack Norworth |
 | lyricist | Harry Ruby |
 | musical director | Gus Salzer |
@@ -991,6 +1044,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dave Bennett |
+| Staging | Hassard Short |
 | choreographer | David Bennett |
 | director (staging) | Hassard Short |
 
@@ -998,12 +1053,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mabel E Johnston |
 | costume designer | Mabel E Johnston |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Dillingham |
 | producer | Charles Dillingham |
 
 ## Stage Crew
@@ -1018,6 +1075,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Anne Caldwell, Edward Madden, Fred Fisher, Jack Norworth |
+| Additional Music | Bert Kalmar, Fred Fisher, George Gershwin, Gus Edwards, Harry Ruby, Jack Norworth, Nora Bayes |
+| Additional Scenes | Bert Kalmar, Harry Ruby |
+| Ballet Arrangement | Albertina Rasch |
+| Book | Otto Harbach |
+| Lyrics | Otto Harbach |
+| Musician | Jerome Kern, Paul Whiteman's Orchestra |
 | musician | Paul Whiteman's Orchestra |
 
 ## Box Office
@@ -1038,7 +1102,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

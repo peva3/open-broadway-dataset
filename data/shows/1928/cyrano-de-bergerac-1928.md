@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-12-25"
-  closing: null
+  closing: "1929-04-27"
 counts:
   previews: null
   performances: 0
@@ -22,7 +22,7 @@ venues:
     - name: "Hampden's Theatre"
       city: "New York"
       start: "1928-12-25"
-      end: null
+      end: "1929-04-27"
       note: null
   pre_broadway:
     flagged: false
@@ -310,6 +310,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sister Claire; A Flower Girl"
+      performer: "Evelyn Goodrich"
+      person_id: "32886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carbon de Castel Jaloux; Montfleury"
+      performer: "C Norman Hammond"
+      person_id: "13808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lise; Mother Marguerite"
+      performer: "Caroline Meade"
+      person_id: "14935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Marthe; An Orange Girl"
+      performer: "Mabel Moore"
+      person_id: "71054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Comte de Guiche"
+      performer: "Lou Polan"
+      person_id: "68924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertrandou; A Marquis"
+      performer: "Franklin Salisbury"
+      person_id: "36197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lignière"
+      performer: "William Sauter"
+      person_id: "111455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Man"
+      performer: "Murray Darcy"
+      person_id: "83030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Busybody"
+      performer: "Thomas Gomez"
+      person_id: "104488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Pickpocket"
+      performer: "Phillip C Jones"
+      person_id: "89900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nun; A Soubrette"
+      performer: "Anna Lubow"
+      person_id: "5610"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -318,89 +395,31 @@ people:
       role: "director (staging)"
       name: "Walter Hampden"
       person_id: "109095"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Walter Hampden"
+      person_id: "109095"
+  producers:
+    - role: "Producer"
+      name: "Walter Hampden"
+      person_id: "109095"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2007-10-14"
-  last_week: "2008-01-06"
-  weeks: 13
-  total_gross: 8098290
-  total_attendance: 93392
-  total_performances: 56
-  average_ticket: 86.71
-  average_capacity_pct: 90.2
-  best_week: "2007-12-16"
-  best_week_gross: 945061
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2007-10-14"
-      gross: 344031
-      attendance: 3731
-      capacity_pct: 92.33
-      performances: 0
-    - week: "2007-10-21"
-      gross: 667608
-      attendance: 9108
-      capacity_pct: 84.52
-      performances: 0
-    - week: "2007-10-28"
-      gross: 664607
-      attendance: 8737
-      capacity_pct: 81.08
-      performances: 0
-    - week: "2007-11-04"
-      gross: 663399
-      attendance: 9528
-      capacity_pct: 88.42
-      performances: 6
-    - week: "2007-11-11"
-      gross: 518554
-      attendance: 5672
-      capacity_pct: 84.22
-      performances: 5
-    - week: "2007-11-18"
-      gross: 0
-      attendance: 0
-      capacity_pct: 0.0
-      performances: 0
-    - week: "2007-11-25"
-      gross: 0
-      attendance: 0
-      capacity_pct: 0.0
-      performances: 0
-    - week: "2007-12-02"
-      gross: 629223
-      attendance: 6528
-      capacity_pct: 96.93
-      performances: 5
-    - week: "2007-12-09"
-      gross: 906119
-      attendance: 9855
-      capacity_pct: 91.45
-      performances: 8
-    - week: "2007-12-16"
-      gross: 945061
-      attendance: 10242
-      capacity_pct: 95.04
-      performances: 8
-    - week: "2007-12-23"
-      gross: 944747
-      attendance: 10160
-      capacity_pct: 94.28
-      performances: 8
-    - week: "2007-12-30"
-      gross: 909415
-      attendance: 9439
-      capacity_pct: 87.59
-      performances: 8
-    - week: "2008-01-06"
-      gross: 905526
-      attendance: 10392
-      capacity_pct: 96.44
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Cyrano de Bergerac (play)"
   url: "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29"
@@ -417,12 +436,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -439,9 +459,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Cyrano de Bergerac
@@ -460,12 +477,13 @@ The play has been translated and performed many times, and it is responsible for
 | --- | --- |
 | Opened | 1928-12-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-04-27 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Hampden's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -475,6 +493,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Busybody | Thomas Gomez |
 | A Busybody | S Thomas Gomez |
 | A Capuchin | Edwin Cushman |
 | A Cavalier | Harold Williams |
@@ -486,20 +505,25 @@ No pre-Broadway engagement recorded.
 | A Little Girl | Stella Kinsley |
 | A Man | Edward Voisin |
 | A Musketeer | Robert Norton |
+| A Nun; A Soubrette | Anna Lubow |
 | A Page | Egisto Visser |
 | A Page | Alvin Proctor |
 | A Page | Richard Jack |
 | A Pickpocket | Philip Cary Jones |
+| A Pickpocket | Phillip C Jones |
 | A Porter | Gage Bennett |
 | A Soubrette | Anna Lubowe |
 | A Spanish Officer | Howard Galt |
 | An Orange Girl | Mabel Moore |
 | Another Comedienne | Anne Mitchell |
 | Another Man | Murray D'Arcy |
+| Another Man | Murray Darcy |
 | Another Marquis | Robert C Schnitzer |
 | Bellerose | Antonio Salerno |
 | Bertrandou | Franklin Salisbury |
+| Bertrandou; A Marquis | Franklin Salisbury |
 | Brisaille | Albert G West |
+| Carbon de Castel Jaloux; Montfleury | C Norman Hammond |
 | Christian De Neuvillette | Charles Quigley |
 | Citizen's Son | Omar Le Gant |
 | Cuigy | Francis Dears |
@@ -507,13 +531,18 @@ No pre-Broadway engagement recorded.
 | D'Artagnan | Jan Lindermann |
 | Jodelet | William Thornton |
 | Le Bret | Ernest Rowan |
+| Le Comte de Guiche | Lou Polan |
 | Le Comte de Guiche | Louis Polan |
 | Le Vicomte de Valvert | Gordon Hart |
+| Lignière | William Sauter |
+| Lise; Mother Marguerite | Caroline Meade |
 | Montfleury | C Norman Hammond |
 | Mother Marguerite | Caroline Meade |
 | Ragueneau | Cecil Yapp |
 | Roxane | Ingeborg Torrup |
 | Roxane's Duenna | Anne Tonetti |
+| Sister Claire; A Flower Girl | Evelyn Goodrich |
+| Sister Marthe; An Orange Girl | Mabel Moore |
 | Unnamed role | William Sauter |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -521,6 +550,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -530,6 +563,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Walter Hampden |
 | director (staging) | Walter Hampden |
 
 ## Design
@@ -538,7 +572,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Walter Hampden |
 
 ## Stage Crew
 
@@ -552,24 +588,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Brian Hooker |
+| Writer | Edmond Rostand |
 | playwright | Edmond Rostand |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 13 |
-| First report | 2007-10-14 |
-| Last report | 2008-01-06 |
-| Total gross | $8,098,290 |
-| Paid attendance | 93,392 |
-| Reported performances | 56 |
-| Average ticket | $86.71 |
-| Average capacity | 90.2% |
-| Best week | 2007-12-16 · $945,061 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -585,19 +610,18 @@ Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

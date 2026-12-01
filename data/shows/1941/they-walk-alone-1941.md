@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1941-03-12"
       end: "1941-03-29"
@@ -91,12 +91,23 @@ people:
       role: "director"
       name: "Berthold Viertel"
       person_id: "10058"
+    - department: "direction"
+      role: "Director"
+      name: "Berthold Viertel"
+      person_id: "10058"
     - department: "design"
       role: "scenic designer"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
   producers:
     - role: "producer"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Producer"
       name: "Ben A Boyar"
       person_id: "9125"
   crew: []
@@ -160,7 +171,7 @@ sources:
 
 # They Walk Alone
 
-*Original play · opened 12 March 1941 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 12 March 1941 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -172,11 +183,12 @@ They Walk Alone is a 1938 thriller play by the British writer Max Catto. After p
 | --- | --- |
 | Opened | 1941-03-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-03-29 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -201,6 +213,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -211,18 +227,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Berthold Viertel |
 | director | Berthold Viertel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Ben A Boyar |
 | producer | Ben A Boyar |
 
 ## Stage Crew
@@ -237,6 +256,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Benjamin Britten |
+| Writer | Max Catto |
 | playwright | Max Catto |
 
 ## Box Office

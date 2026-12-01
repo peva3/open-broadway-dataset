@@ -388,10 +388,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chorus"
+      performer: "Anne Dawson"
+      person_id: "pbp-annedawson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph S Daltry"
+      person_id: "59984"
     - department: "direction"
       role: "director"
       name: "Charles Alan"
@@ -400,12 +411,30 @@ people:
       role: "choreographer"
       name: "Felicia Sorel"
       person_id: "33588"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Alan"
+      person_id: "15887"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Felicia Sorel"
+      person_id: "33588"
     - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
   producers:
     - role: "producer"
+      name: "Joseph S Daltry"
+      person_id: "59984"
+    - role: "Producer"
+      name: "Lyric Opera Co."
+      person_id: "pbp-lyricoperaco"
+    - role: "Producer"
       name: "Joseph S Daltry"
       person_id: "59984"
   crew: []
@@ -481,6 +510,7 @@ The Mikado is the most internationally successful Savoy opera and has been espec
 | --- | --- |
 | Opened | 1940-10-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-10-17 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -538,6 +568,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Reta Baum |
 | Chorus | Robert De Lany |
 | Chorus | Rupert Pole |
+| Chorus | Anne Dawson |
 | Katisha | Catherine Judah |
 | Ko-Ko | Frank Kierman |
 | Nanki-Poo | Charles Latterner |
@@ -554,14 +585,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Joseph S Daltry |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Felicia Sorel |
+| Director | Charles Alan |
 | choreographer | Felicia Sorel |
 | director | Charles Alan |
 
@@ -569,12 +608,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph S Daltry, Lyric Opera Co. |
 | producer | Joseph S Daltry |
 
 ## Stage Crew
@@ -589,6 +630,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | bookwriter | William S Gilbert |
 | librettist | W S Gilbert |
 

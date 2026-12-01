@@ -7,22 +7,22 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1977-10-03"
-  closing: null
+  closing: "1977-11-16"
 counts:
-  previews: null
+  previews: 3
   performances: 0
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1977-10-03"
-      end: null
+      end: "1977-11-16"
       note: null
   pre_broadway:
     flagged: false
@@ -44,12 +44,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Victor Borge"
+      person_id: "107135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marylyn Mulvey"
+      person_id: "76404"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "design"
       role: "scenic designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Scenic Design"
       name: "Neil Peter Jampolis"
       person_id: "84161"
   producers:
@@ -59,6 +77,21 @@ people:
     - role: "producer"
       name: "Edgewood Organization"
       person_id: "26971"
+    - role: "Producer"
+      name: "Edgewood Organization"
+      person_id: "26971"
+    - role: "Producer"
+      name: "Lewis Friedman"
+      person_id: "pbp-lewisfriedman"
+    - role: "Producer"
+      name: "John W. Ballard"
+      person_id: "pbp-johnwballard"
+    - role: "Associate Producer"
+      name: "Dean Lenz"
+      person_id: "pbp-deanlenz"
+    - role: "Associate Producer"
+      name: "Allison McLeod"
+      person_id: "3876"
   crew: []
   orchestra: []
   replacements: []
@@ -95,7 +128,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -117,7 +149,7 @@ sources:
 
 # Comedy With Music
 
-*Original production · opened 03 October 1977 at the Imperial Theatre (Broadway), New York*
+*Original production · opened 03 October 1977 at the Imperial Theatre, New York*
 
 ## Run
 
@@ -125,12 +157,13 @@ sources:
 | --- | --- |
 | Opened | 1977-10-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | 3 |
+| Closed | 1977-11-16 |
 | Performances | unknown |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Imperial Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -142,12 +175,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Performer | Victor Borge |
 | Performer | Marylyn Mulvey |
+| Unnamed role | Victor Borge |
+| Unnamed role | Marylyn Mulvey |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -161,12 +200,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Neil Peter Jampolis |
 | scenic designer | Neil Peter Jampolis |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Allison McLeod, Dean Lenz |
+| Press Representative | Gurtman &amp; Murtha Associates |
+| Producer | Edgewood Organization, John W. Ballard, Lewis Friedman |
 | associate producer | Allison McLeod |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Edgewood Organization |
@@ -201,7 +244,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

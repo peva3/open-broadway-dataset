@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-03-07"
   opening: "1995-03-19"
   closing: "1995-04-09"
 counts:
-  previews: null
+  previews: 15
   performances: 25
   intermissions: 0
 runtime_minutes: null
@@ -135,12 +135,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Bridget; Sarah"
+      performer: "Kerry O'Malley"
+      person_id: "63566"
+      covers: null
+      start: null
+      end: null
+    - character: "Manus; Owen"
+      performer: "Brian Mallon"
+      person_id: "12905"
+      covers: null
+      start: null
+      end: null
+    - character: "Hugh; Jimmy Jack"
+      performer: "Malachy McCourt"
+      person_id: "71741"
+      covers: null
+      start: null
+      end: null
+    - character: "Maire"
+      performer: "Mari Nelson"
+      person_id: "73045"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Lancey; Doalty; Lieutenant Yolland"
+      performer: "Hugh O'Gorman"
+      person_id: "47722"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Howard Davies"
+      person_id: "47389"
+    - department: "direction"
+      role: "Director"
       name: "Howard Davies"
       person_id: "47389"
     - department: "design"
@@ -175,11 +209,38 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ashley Martin Davis"
+      person_id: "7484"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joan Bergin"
+      person_id: "55828"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert Fama"
+      person_id: "94086"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mark Nayden"
+      person_id: "74747"
   producers:
     - role: "producer (in association with)"
       name: "Joseph Harris"
       person_id: "59656"
     - role: "producer"
+      name: "Noel Pearson"
+      person_id: "85104"
+    - role: "Producer"
       name: "Noel Pearson"
       person_id: "85104"
   crew:
@@ -189,6 +250,12 @@ people:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Stage Manager"
+      name: "Allison Sommers"
+      person_id: "3884"
   orchestra: []
   replacements: []
 box_office:
@@ -244,11 +311,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -284,7 +348,8 @@ Translations is a three-act play by Irish playwright Brian Friel, written in 198
 | Field | Value |
 | --- | --- |
 | Opened | 1995-03-19 |
-| Previewed from | — |
+| Previewed from | 1995-03-07 |
+| Previews | 15 |
 | Closed | 1995-04-09 |
 | Performances | 25 |
 | Intermissions | 0 |
@@ -320,7 +385,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bridget; Sarah | Kerry O'Malley | Understudy/Swing |
+| Captain Lancey; Doalty; Lieutenant Yolland | Hugh O'Gorman | Understudy/Swing |
+| Hugh; Jimmy Jack | Malachy McCourt | Understudy/Swing |
+| Maire | Mari Nelson | Understudy/Swing |
+| Manus; Owen | Brian Mallon | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -330,12 +405,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Davies |
 | director | Howard Davies |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Scenic Design | Mark Nayden |
+| Costume Design | Joan Bergin |
+| Hair Design | Robert Fama |
+| Lighting Design | Chris Parry |
+| Scenic Design | Ashley Martin Davis |
+| Sound Design | T Richard Fitzgerald |
 | associate scenic designer | Mark Nayden |
 | costume designer | Joan Bergin |
 | hair designer | Robert Fama |
@@ -349,6 +431,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Kathy Lowe |
+| General Manager | Joseph Harris |
+| Press Representative | Shirley+Herz+Associates |
+| Producer | Noel Pearson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Kathleen Lowe |
@@ -360,6 +448,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Susie Cordon |
+| Stage Manager | Allison Sommers |
 | production stage manager | Susie Cordon |
 | stage manager | Allison Sommers |
 
@@ -371,6 +461,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Brendan Gunn |
+| In Association with | Joseph Harris |
+| Production Supervisor | Fred Gallo Jr., John Wolf |
+| Special Effects | Gregory Meeh |
+| Technical Supervisor | Harris Production Services |
+| Writer | Brian Friel |
 | dialect coach | Brendan Gunn |
 | playwright | Brian Friel |
 | production supervisor | John Wolf |
@@ -408,14 +504,10 @@ The play is set in the quiet community of Baile Beag (later anglicised to Ballyb
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

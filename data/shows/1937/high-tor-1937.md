@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-01-09"
-  closing: null
+  closing: "1937-06-05"
 counts:
   previews: null
   performances: 171
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1937-01-09"
-      end: null
+      end: "1937-06-05"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Van van Dorn"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lee Baker"
+      person_id: "65554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Phyllis Welch"
+      person_id: "90119"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,11 +185,26 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "direction"
+      role: "Assistant Stage Director"
+      name: "William Casamo"
+      person_id: "110371"
     - department: "design"
       role: "production designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew:
     - role: "stage manager"
       name: "John Gordon Gage"
@@ -176,6 +212,9 @@ people:
     - role: "assistant stage manager"
       name: "William Casamo"
       person_id: "110371"
+    - role: "Stage Manager"
+      name: "John Gordon Gage"
+      person_id: "57575"
   orchestra: []
   replacements: []
 box_office:
@@ -210,7 +249,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -248,12 +286,13 @@ High Tor is a 1936 play by Maxwell Anderson. It received the New York Drama Crit
 | --- | --- |
 | Opened | 1937-01-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-06-05 |
 | Performances | 171 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -280,13 +319,20 @@ No pre-Broadway engagement recorded.
 | Second Sailor | Will Archie |
 | The Indian | Harry Irvine |
 | Third Sailor | Harold Grau |
+| Unnamed role | Lee Baker |
+| Unnamed role | Phyllis Welch |
 | Van van Dorn | Meredith |
+| Van van Dorn | Burgess Meredith |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -296,18 +342,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Director | William Casamo |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | production designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Tisdale |
+| General Manager | Stanley Gilkey |
+| Producer | Guthrie McClintic |
 | company manager | William G Tisdale |
 | general manager | Stanley Gilkey |
 
@@ -315,6 +367,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | John Gordon Gage |
 | assistant stage manager | William Casamo |
 | stage manager | John Gordon Gage |
 
@@ -326,6 +379,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maxwell Anderson |
 | playwright | Maxwell Anderson |
 | theatre owner / operator | Martin Beck |
 
@@ -347,7 +401,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

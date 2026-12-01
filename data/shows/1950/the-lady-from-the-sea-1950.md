@@ -86,12 +86,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Professor Arnholm"
+      performer: "Ted Newton"
+      person_id: "103257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballested"
+      performer: "Eli Wallach"
+      person_id: "29303"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "artistic director"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Wanamaker"
+      person_id: "98223"
+    - department: "direction"
+      role: "Artistic Director"
       name: "Howard Bay"
       person_id: "47356"
     - department: "design"
@@ -102,6 +124,14 @@ people:
       role: "costume designer"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "May Callas"
+      person_id: "77585"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer (in association with)"
       name: "Harriett Ames"
@@ -109,8 +139,23 @@ people:
     - role: "producer"
       name: "Sam Wanamaker"
       person_id: "98223"
+    - role: "Producer"
+      name: "Sam Wanamaker"
+      person_id: "98223"
+    - role: "Producer"
+      name: "Festival Theatre"
+      person_id: "pbp-festivaltheatre"
+    - role: "Producer"
+      name: "Terese Hayden"
+      person_id: "103463"
   crew:
     - role: "stage manager"
+      name: "William Sater Jr."
+      person_id: "111453"
+    - role: "Stage Manager"
+      name: "George Habib"
+      person_id: "pbp-georgehabib"
+    - role: "Stage Manager"
       name: "William Sater Jr."
       person_id: "111453"
   orchestra: []
@@ -183,6 +228,7 @@ The Lady from the Sea (Norwegian: Fruen fra havet) is a play written in 1888 by 
 | --- | --- |
 | Opened | 1950-08-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-08-19 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -199,12 +245,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ballested | William Saunders |
+| Ballested | Eli Wallach |
 | Boletta | Joan Chandler |
 | Dr. Wangel | Herbert Berghof |
 | Ellida | Luise Rainer |
 | Friman- Johnston | Jeff Morrow |
 | Hilda | Anne Jackson |
 | Lyngstrand | Steven Hill |
+| Professor Arnholm | Ted Newton |
 | Professor Arnholm | Theodore Newton |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -212,6 +260,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -221,12 +273,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Howard Bay |
+| Director | Sam Wanamaker |
 | artistic director | Howard Bay |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | May Callas |
 | costume designer | Paul Du+Pont |
 | scenic designer | May Callas |
 
@@ -234,6 +290,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Arthur M. Lighton |
+| Press Representative | William Keefe |
+| Producer | Festival Theatre, Sam Wanamaker, Terese Hayden |
 | producer | Sam Wanamaker |
 | producer (in association with) | Harriett Ames |
 
@@ -241,6 +300,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | George Habib, William Sater Jr. |
 | stage manager | William Sater Jr. |
 
 ## Orchestra
@@ -251,6 +311,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Harriett Ames |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office

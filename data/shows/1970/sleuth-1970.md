@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-11-09"
   opening: "1970-11-12"
   closing: "1973-10-13"
 counts:
-  previews: null
+  previews: 4
   performances: 1222
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Andrew Wyke"
+      performer: "Michael Allinson"
+      person_id: "78410"
+      covers: null
+      start: null
+      end: null
+    - character: "Milo Tindle"
+      performer: "Victor Arnold"
+      person_id: "107127"
+      covers: null
+      start: null
+      end: null
+    - character: "Inspector Doppler"
+      performer: "Henry Raymond"
+      person_id: "46337"
+      covers: null
+      start: null
+      end: null
+    - character: "Detective Sergeant Tarrant; Police Constable Higgs"
+      performer: "John Stephen"
+      person_id: "58607"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Clifford Williams"
+      person_id: "19124"
+    - department: "direction"
+      role: "Director"
       name: "Clifford Williams"
       person_id: "19124"
     - department: "design"
@@ -109,8 +137,25 @@ people:
       role: "lighting designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Ritman"
+      person_id: "111395"
   producers:
     - role: "producer"
+      name: "Michael White"
+      person_id: "79289"
+    - role: "Producer"
+      name: "Helen Bonfils"
+      person_id: "45023"
+    - role: "Producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Producer"
       name: "Michael White"
       person_id: "79289"
   crew:
@@ -123,8 +168,64 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "John Stephen"
+      person_id: "58607"
+    - role: "Assistant Stage Manager"
+      name: "Henry Raymond"
+      person_id: "46337"
+    - role: "Stage Manager"
+      name: "Felicity Spring"
+      person_id: "pbp-felicityspring"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Christopher Hewett"
+      person_id: "18091"
+      character: "Andrew Wyke"
+    - role: "Replacement Performer"
+      name: "George Rose"
+      person_id: "39328"
+      character: "Andrew Wyke"
+    - role: "Replacement Performer"
+      name: "Patrick MacNee"
+      person_id: "87221"
+      character: "Andrew Wyke"
+    - role: "Replacement Performer"
+      name: "Paul Rogers"
+      person_id: "87951"
+      character: "Andrew Wyke"
+    - role: "Replacement Performer"
+      name: "Robin Mayfield"
+      person_id: "pbp-robinmayfield"
+      character: "Detective Sergeant Tarrant"
+    - role: "Replacement Performer"
+      name: "Stanley Rushton"
+      person_id: "pbp-stanleyrushton"
+      character: "Inspector Doppler"
+    - role: "Replacement Performer"
+      name: "Brian Murray"
+      person_id: "12918"
+      character: "Milo Tindle"
+    - role: "Replacement Performer"
+      name: "Donal Donnelly"
+      person_id: "24155"
+      character: "Milo Tindle"
+    - role: "Replacement Performer"
+      name: "Jordan Christopher"
+      person_id: "pbp-jordanchristopher"
+      character: "Milo Tindle"
+    - role: "Replacement Performer"
+      name: "Curt Dawson"
+      person_id: "20106"
+      character: "Milo Tindle; Milo Tindle"
+    - role: "Replacement Performer"
+      name: "Liam McNulty"
+      person_id: "pbp-liammcnulty"
+      character: "Police Constable Higgs"
 box_office:
   source: null
   first_week: null
@@ -214,11 +315,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -254,7 +352,8 @@ Sleuth is a 1970 play written by Anthony Shaffer. The Broadway production receiv
 | Field | Value |
 | --- | --- |
 | Opened | 1970-11-12 |
-| Previewed from | — |
+| Previewed from | 1970-11-09 |
+| Previews | 4 |
 | Closed | 1973-10-13 |
 | Performances | 1,222 |
 | Intermissions | 0 |
@@ -284,7 +383,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew Wyke | Michael Allinson | Understudy/Swing |
+| Detective Sergeant Tarrant; Police Constable Higgs | John Stephen | Understudy/Swing |
+| Inspector Doppler | Henry Raymond | Understudy/Swing |
+| Milo Tindle | Victor Arnold | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew Wyke | Christopher Hewett | Replacement Performer |
+| Andrew Wyke | George Rose | Replacement Performer |
+| Andrew Wyke | Patrick MacNee | Replacement Performer |
+| Andrew Wyke | Paul Rogers | Replacement Performer |
+| Detective Sergeant Tarrant | Robin Mayfield | Replacement Performer |
+| Inspector Doppler | Stanley Rushton | Replacement Performer |
+| Milo Tindle | Brian Murray | Replacement Performer |
+| Milo Tindle | Donal Donnelly | Replacement Performer |
+| Milo Tindle | Jordan Christopher | Replacement Performer |
+| Milo Tindle; Milo Tindle | Curt Dawson | Replacement Performer |
+| Police Constable Higgs | Liam McNulty | Replacement Performer |
 
 ## Music
 
@@ -294,12 +414,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Williams |
 | director | Clifford Williams |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | William Ritman |
+| Scenic Design | Carl Toms |
 | lighting designer | William Ritman |
 | scenic designer | Carl Toms |
 
@@ -307,6 +430,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Matthew Serino |
+| Company Manager | Martin Cohen |
+| General Manager | Ben Rosenberg |
+| Press Representative | Dorothy Ross, Herb Striesfield |
+| Producer | Helen Bonfils, Michael White, Morton Gottlieb |
 | advertising | Matthew Serino |
 | company manager | Martin Cohen |
 | general manager | Ben Rosenberg |
@@ -317,6 +445,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Henry Raymond |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Felicity Spring, John Stephen |
 | assistant stage manager | Henry Raymond |
 | production stage manager | Warren Crane |
 | stage manager | John Stephen |
@@ -329,6 +460,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Bert Andrews |
+| Production Assistant | EJ Oshins |
+| Scenery Supervisor | William Ritman |
+| Writer | Anthony Shaffer |
 | playwright | Anthony Shaffer |
 | production assistant | EJ Oshins |
 | production photographer | Bert Andrews |
@@ -362,14 +497,12 @@ Shaffer said the play was partially inspired by one of his friends, composer Ste
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

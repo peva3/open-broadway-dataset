@@ -19,15 +19,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1954-10-20"
+      end: "1955-02-26"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1954-10-20"
-        end: "1955-02-26"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -325,7 +325,139 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Captain Hook; Mr. Darling"
+      performer: "Cyril Ritchard"
+      person_id: "20275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wendy (Grown Up)"
+      performer: "Sally Brophy"
+      person_id: "97897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jukes; Pirate"
+      performer: "William Burke"
+      person_id: "pbp-williamburke"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noodler; Pirate"
+      performer: "Frank Lindsay"
+      person_id: "35682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Kangaroo"
+      performer: "Don Lurio"
+      person_id: "24027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane; Wendy Darling"
+      performer: "Kathleen Nolan"
+      person_id: "62540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crocodile; Nana"
+      performer: "Norman Shelly"
+      person_id: "85494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Ostrich"
+      performer: "Joan Tewkesbury"
+      person_id: "56038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecco; Pirate"
+      performer: "Robert Tucker"
+      person_id: "94909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman Starkey; Pirate"
+      performer: "Robert Vanselow"
+      person_id: "94925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mullins; Pirate"
+      performer: "James White"
+      person_id: "52295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Lion"
+      performer: "Richard Wyatt"
+      person_id: "93276"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Darling"
+      performer: "Ann Connolly"
+      person_id: "5223"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane; Wendy Darling"
+      performer: "Heller Halliday"
+      person_id: "45858"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Hook; Mr. Darling"
+      performer: "John Holland"
+      person_id: "57740"
+      covers: null
+      start: null
+      end: null
+    - character: "Crocodile"
+      performer: "Ronald S Lee"
+      person_id: "95807"
+      covers: null
+      start: null
+      end: null
+    - character: "Indian"
+      performer: "George Loke"
+      person_id: "39047"
+      covers: null
+      start: null
+      end: null
+    - character: "Liza"
+      performer: "Susan Luckey"
+      person_id: "102134"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Smee"
+      performer: "Robert Piper"
+      person_id: "94670"
+      covers: null
+      start: null
+      end: null
+    - character: "Pirate"
+      performer: "Robert Tucker"
+      person_id: "94909"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -357,6 +489,22 @@ people:
       role: "composer"
       name: "Mark Charlap"
       person_id: "74601"
+    - department: "music"
+      role: "Conductor"
+      name: "Louis Adrian"
+      person_id: "68980"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Albert Sendrey"
+      person_id: "2238"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Elmer Bernstein"
+      person_id: "30145"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Trude Rittman"
+      person_id: "106238"
     - department: "direction"
       role: "director/choreographer"
       name: "Jerome Robbins"
@@ -373,6 +521,18 @@ people:
       role: "assistant to the choreographer"
       name: "Robert Tucker"
       person_id: "94909"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Richard Rodda"
+      person_id: "93092"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -385,6 +545,18 @@ people:
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer (original producer)"
       name: "Edwin Lester"
@@ -392,6 +564,12 @@ people:
     - role: "producer"
       name: "Richard Halliday"
       person_id: "92791"
+    - role: "Producer"
+      name: "Richard Halliday"
+      person_id: "92791"
+    - role: "Original Producer"
+      name: "Edwin Lester"
+      person_id: "28526"
   crew:
     - role: "assistant stage manager"
       name: "Frank Roberts"
@@ -405,8 +583,64 @@ people:
     - role: "stage manager"
       name: "Walter Neal"
       person_id: "109225"
+    - role: "Production Manager"
+      name: "Michael Jeffrey"
+      person_id: "78814"
+    - role: "Production Stage Manager"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Stage Manager"
+      name: "Walter Neal"
+      person_id: "109225"
+    - role: "Assistant Stage Manager"
+      name: "Frank Roberts"
+      person_id: "35903"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jackie Scholle"
+      person_id: "pbp-jackiescholle"
+      character: "1st Twin"
+    - role: "Replacement Performer"
+      name: "Richard Winter"
+      person_id: "93269"
+      character: "Cecco"
+    - role: "Replacement Performer"
+      name: "George Lake"
+      person_id: "38999"
+      character: "Indian"
+    - role: "Replacement Performer"
+      name: "Frank Bouley"
+      person_id: "35236"
+      character: "Jukes; Pirate"
+    - role: "Replacement Performer"
+      name: "Robert Banas"
+      person_id: "93737"
+      character: "Kangaroo"
+    - role: "Replacement Performer"
+      name: "Carle Erbele"
+      person_id: "14444"
+      character: "Kangaroo; Indian"
+    - role: "Replacement Performer"
+      name: "John Smith"
+      person_id: "58571"
+      character: "Lost Boy"
+    - role: "Replacement Performer"
+      name: "Albert Linville"
+      person_id: "2147"
+      character: "Pirate"
+    - role: "Replacement Performer"
+      name: "Lucky Kargo"
+      person_id: "69988"
+      character: "Pirate"
+    - role: "Replacement Performer"
+      name: "John Morris"
+      person_id: "58197"
+      character: "Tinkerbell"
+    - role: "Replacement Performer"
+      name: "Ann Connolly"
+      person_id: "5223"
+      character: "Wendy (Grown Up)"
 box_office:
   source: null
   first_week: null
@@ -481,18 +715,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -513,7 +742,7 @@ sources:
 
 # Peter Pan
 
-*Original musical · opened 20 October 1954 at the Winter Garden Theatre, London*
+*Original musical · opened 20 October 1954 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -527,20 +756,17 @@ In 2024, a national tour launched, directed by Lonny Price, with a new book by L
 | --- | --- |
 | Opened | 1954-10-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-02-26 |
 | Performances | 152 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1954-10-20 | 1955-02-26 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -549,9 +775,13 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | 1st Twin | Alan Sutherland |
 | 2nd Twin | Darryl Duran |
 | Captain Hook | John Holland |
+| Captain Hook; Mr. Darling | Cyril Ritchard |
 | Cecco | Robert Tucker |
+| Cecco; Pirate | Robert Tucker |
 | Crocodile | Norman Shelly |
+| Crocodile; Nana | Norman Shelly |
 | Curly | Stanley Stenner |
+| Gentleman Starkey; Pirate | Robert Vanselow |
 | Indian | Suzanne Luckey |
 | Indian | William Sumner |
 | Indian | George Loke |
@@ -560,7 +790,12 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Indian | Lisa Lang |
 | Indian | Robert Banas |
 | Indian | Robert Piper |
+| Indian; Kangaroo | Don Lurio |
+| Indian; Lion | Richard Wyatt |
+| Indian; Ostrich | Joan Tewkesbury |
+| Jane; Wendy Darling | Kathleen Nolan |
 | John Darling | Robert Harrington |
+| Jukes; Pirate | William Burke |
 | Kangaroo | Don Lurio |
 | Lion | Richard Wyatt |
 | Liza | Heller Halliday |
@@ -570,8 +805,10 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Mrs. Darling | Ann Connolly |
 | Mrs. Darling | Margalo Gillmore |
 | Mullins | James White |
+| Mullins; Pirate | James White |
 | Nibs | Paris Theodore |
 | Noodler | Frank Lindsay |
+| Noodler; Pirate | Frank Lindsay |
 | Performer | Ronnie Lee |
 | Peter Pan | Mary Martin |
 | Pirate | Chester Fisher |
@@ -586,6 +823,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Tinkerbell | Jaye Rubanoff |
 | Tootles | Ian Tucker |
 | Tootles | Ian Tucker |
+| Wendy (Grown Up) | Sally Brophy |
 | Wendy (Grown-Up) | Sally Brophy |
 | Wendy Darling | Kathy Nolan |
 
@@ -593,12 +831,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Hook; Mr. Darling | John Holland | Understudy/Swing |
+| Crocodile | Ronald S Lee | Understudy/Swing |
+| Indian | George Loke | Understudy/Swing |
+| Jane; Wendy Darling | Heller Halliday | Understudy/Swing |
+| Liza | Susan Luckey | Understudy/Swing |
+| Mr. Smee | Robert Piper | Understudy/Swing |
+| Mrs. Darling | Ann Connolly | Understudy/Swing |
+| Pirate | Robert Tucker | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Twin | Jackie Scholle | Replacement Performer |
+| Cecco | Richard Winter | Replacement Performer |
+| Indian | George Lake | Replacement Performer |
+| Jukes; Pirate | Frank Bouley | Replacement Performer |
+| Kangaroo | Robert Banas | Replacement Performer |
+| Kangaroo; Indian | Carle Erbele | Replacement Performer |
+| Lost Boy | John Smith | Replacement Performer |
+| Pirate | Albert Linville | Replacement Performer |
+| Pirate | Lucky Kargo | Replacement Performer |
+| Tinkerbell | John Morris | Replacement Performer |
+| Wendy (Grown Up) | Ann Connolly | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Louis Adrian |
+| Incidental Music | Elmer Bernstein, Trude Rittman |
+| Orchestrations | Albert Sendrey |
 | composer | Mark Charlap |
 | composer (additional music) | Jule Styne |
 | composer (additional) | Jule Styne |
@@ -611,6 +877,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jerome Robbins |
+| Director | Jerome Robbins |
+| Technical Director | Richard Rodda |
 | assistant to the choreographer | Robert Tucker |
 | assistant to the director | Mary Hunter |
 | director/choreographer | Jerome Robbins |
@@ -620,6 +889,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Peter Larkin |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Peggy Clark |
 | scenic designer | Peter Larkin |
@@ -628,6 +900,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| General Manager | Herman Bernstein |
+| Original Producer | Edwin Lester |
+| Press Representative | Michel Mok |
+| Producer | Richard Halliday |
 | advertising | Lawrence Weiner |
 | general manager | Herman Bernstein |
 | press representative | Michel Mok |
@@ -638,6 +915,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Roberts |
+| Production Manager | Michael Jeffrey |
+| Production Stage Manager | Robert Linden |
+| Stage Manager | Walter Neal |
 | assistant stage manager | Frank Roberts |
 | production manager | Michael Jeffrey |
 | production stage manager | Robert Linden |
@@ -651,6 +932,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Adolph Green, Betty Comden |
+| Additional Music | Jule Styne |
+| Based On The Play By | James M Barrie |
+| Flying Effect | Joseph Kirby |
+| Flying Supervisor | Peter Foy |
+| Lyrics | Carolyn Leigh |
+| Music | Mark Charlap |
+| Music Contractor | Sol Gusikoff |
 | assistant to motley | Terrie Youngerman |
 | bookwriter | James M Barrie |
 | flying effects | Joseph Kirby |
@@ -694,15 +983,12 @@ A few days pass with everyone having adventures. One day in the forest, after Pe
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

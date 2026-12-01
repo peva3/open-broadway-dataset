@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-04-20"
   opening: "2006-05-09"
   closing: "2006-07-16"
 counts:
-  previews: null
+  previews: 21
   performances: 80
   intermissions: 0
 runtime_minutes: null
@@ -72,7 +72,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Ian; Laurence"
+      performer: "Chris Genebach"
+      person_id: "17707"
+      covers: null
+      start: null
+      end: null
+    - character: "Neasa"
+      performer: "Fiana Toibin"
+      person_id: "33740"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -104,6 +116,46 @@ people:
       role: "director"
       name: "Robert Falls"
       person_id: "94085"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Henry Wishcamper"
+      person_id: "46464"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Casting Director"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Artistic Production"
+      name: "Michael Bush"
+      person_id: "78508"
     - department: "design"
       role: "lighting designer"
       name: "Christopher Akerlind"
@@ -140,6 +192,50 @@ people:
       role: "assistant scenic designer"
       name: "Wilson Chin"
       person_id: "111878"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kaye Voyce"
+      person_id: "62912"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Wilson Chin"
+      person_id: "111878"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michael Spadaro"
+      person_id: "pbp-michaelspadaro"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Mark Huang"
+      person_id: "74668"
+    - department: "design"
+      role: "Wigs"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Hair & Make-Up Supervisor"
+      name: "Marion M. Geist"
+      person_id: "pbp-marionmgeist"
   producers:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
@@ -147,6 +243,12 @@ people:
     - role: "producer (by special arrangement with)"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
   crew:
     - role: "production stage manager"
       name: "Barclay Stiff"
@@ -157,6 +259,15 @@ people:
     - role: "mtc production manager"
       name: "Ryan McMahon"
       person_id: "97548"
+    - role: "MTC Production Manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Stage Manager"
+      name: "Francesca Russell"
+      person_id: "34916"
   orchestra: []
   replacements: []
 box_office:
@@ -282,11 +393,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -325,7 +433,8 @@ Shining City is a play by Conor McPherson, set in Dublin, which was first perfor
 | Field | Value |
 | --- | --- |
 | Opened | 2006-05-09 |
-| Previewed from | — |
+| Previewed from | 2006-04-20 |
+| Previews | 21 |
 | Closed | 2006-07-16 |
 | Performances | 80 |
 | Intermissions | 0 |
@@ -352,7 +461,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ian; Laurence | Chris Genebach | Understudy/Swing |
+| Neasa | Fiana Toibin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -362,6 +478,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Henry Wishcamper |
+| Director | Robert Falls |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Casting Director | David Caparelliotis |
+| MTC Director of Artistic Development | Paige Evans |
+| MTC Director of Artistic Operations | Mandy Greenfield |
+| MTC Director of Artistic Production | Michael Bush |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Jill Turner Lloyd |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | assistant director | Henry Wishcamper |
 | director | Robert Falls |
 | mtc director of artistic development | Paige Evans |
@@ -374,6 +500,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sarah Laux |
+| Assistant Lighting Designer | Michael Spadaro |
+| Assistant Scenic Designer | Wilson Chin |
+| Assistant Sound Designer | Mark Huang |
+| Associate Scenic Designer | Jenny Sawyers |
+| Costume Design | Kaye Voyce |
+| Hair & Make-Up Supervisor | Marion M. Geist |
+| Lighting Design | Christopher Akerlind |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Obadiah Eaves |
+| Wigs | Tom Watson |
 | assistant costume designer | Sarah Laux |
 | assistant lighting designer | Michael J Spadaro |
 | assistant scenic designer | Wilson Chin |
@@ -388,6 +525,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Marketing Consultant | TMG - The Marketing Group |
+| Press Representative | Aaron Meier, Chris Boneau, Heath Schwartz, Jim Byk |
+| Producer | Manhattan+Theatre+Club |
 | advertising | Inc. Spotco |
 | casting | Nancy Piccione |
 | company manager | Denise Cooper |
@@ -401,6 +546,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Production Manager | Ryan McMahon |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | Francesca Russell |
 | mtc production manager | Ryan McMahon |
 | production stage manager | Barclay Stiff |
 | stage manager | Francesca Russell |
@@ -413,6 +561,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| First Presented on June 4, 2004 | The Dublin Gate Theatre, The Royal Court Theatre |
+| Playwright | Conor McPherson |
+| Produced by Special Arrangement with | Debra Black, Roger Berlind, Scott Rudin |
+| Production Photographer | Joan Marcus |
 | dialect coach | Deborah Hecht |
 | playwright | Conor McPherson |
 | production photographer | Joan Marcus |
@@ -456,14 +609,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

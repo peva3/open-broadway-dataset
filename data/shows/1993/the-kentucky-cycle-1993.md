@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-11-03"
   opening: "1993-11-14"
   closing: "1993-12-12"
 counts:
-  previews: null
+  previews: 15
   performances: 33
   intermissions: 0
 runtime_minutes: null
@@ -184,12 +184,196 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Doctor; Dragging Canoe; Gus Slocum; James Talbert Winston (1954); James Talbert Winston (1975); Joe Talbert (1792); Judge Goddard; Patrick Rowen (1861); Preacher; Union Colonel"
+      performer: "John Aylward"
+      person_id: "56797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia Anne Talbert (1861); Lallie Rowen (1890); Morning Star (1776); Mother Jones; Star (1819); Star Rowen (1792)"
+      performer: "Lillian Garrett Groag"
+      person_id: "67373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lana Toller; Sallie (1792); Sallie Biggs (1819); Sureta Biggs (1920)"
+      performer: "Gail Grate"
+      person_id: "37520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy; Mary Anne Rowen (younger) (1890); Rebecca Talbert (1792); Rose Anne Talbert (1861)"
+      performer: "Katherine Hiler"
+      person_id: "62284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Dawkins; Joshua Rowen Jackson (1920); Randall Talbert (1861); Zachariah Rowen (1819)"
+      performer: "Ronald Hippe"
+      person_id: "95767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Talbert Winston; J. T. Wells; Jeremiah; Richard Talbert (1861); Sheriff Ray Blanko"
+      performer: "Gregory Itzin"
+      person_id: "41980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ezekiel Rowen (1861); Gun Thug; Jed Rowen (1890); Joshua Rowen (1954); Joshua Rowen (1975); Michael Rowen (1775); Michael Rowen (1776); Michael Rowen (1792)"
+      performer: "Stacy Keach"
+      person_id: "100766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boatman; Cassius Biggs (1920); Franklin Biggs (1954); Franklin Biggs (1975); Jessie Biggs; Taskwan"
+      performer: "Ronald William Lawrence"
+      person_id: "95823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick Rowen (1792); Patrick Rowen (1819); Scott Rowen (1954); Silus; Tommy Nolan"
+      performer: "Scott MacDonald"
+      person_id: "99017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abe Steinman; Calvin Hayes; Ezekiel Rowen (1819); Frank; Jed Rowen (1861); Sam; Tommy Jackson (1890)"
+      performer: "Tuck Milligan"
+      person_id: "106291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy Grey; Earl Tod; Sharecropper #1; Steve; Stucky; Tommy Jackson (1920); William Clark Quantrill"
+      performer: "Randy Oglesby"
+      person_id: "91386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joleen Rowen (1861); Margaret Rowen (1954); Mary Anne Rowen (older) (1890); Mary Anne Rowen Jackson (1920)"
+      performer: "Jeanne Paulson"
+      person_id: "54019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherokee Warrior; Chuck; Ensemble; Rebel #2"
+      performer: "Stephen Lee Anderson"
+      person_id: "101322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Smalley; Deputy O'Sullivan; Ensemble; Greg; Man in the Woods; Union Soldier #1"
+      performer: "Michael Hartman"
+      person_id: "78752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherokee Warrior; Ensemble; Sharecropper #2"
+      performer: "Philip Lehl"
+      person_id: "89770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherokee Warrior; Ensemble; Gun Thug; Mackie; Mike; Rebel #1"
+      performer: "Patrick Page"
+      person_id: "87246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Banjo Player; Ensemble; Guitar Player"
+      performer: "James Ragland"
+      person_id: "52063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherokee Warrior; Ensemble; Jefferson Biggs (1954); Union Soldier #2"
+      performer: "Lee Simon Jr."
+      person_id: "65732"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Abe Steinman; Calvin Hayes; Deputy Grey; Earl Tod; Ezekiel Rowen (1819); Frank; Jed Rowen (1861); Sam; Sharecropper #1; Steve; Stucky; Tommy Jackson (1890); Tommy Jackson (1920)"
+      performer: "Stephen Lee Anderson"
+      person_id: "101322"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor; Dragging Canoe; Gus Slocum; James Talbert Winston (1954); James Talbert Winston (1975); Joe Talbert (1792); Judge Goddard; Patrick Rowen (1861); Preacher; Union Colonel"
+      performer: "Michael Hartman"
+      person_id: "78752"
+      covers: null
+      start: null
+      end: null
+    - character: "Abe Steinman; Calvin Hayes; Carl Dawkins; Ezekiel Rowen (1819); Frank; Jed Rowen (1861); Joshua Rowen Jackson (1920); Randall Talbert (1861); Sam; Tommy Jackson (1890); Zachariah Rowen (1819)"
+      performer: "Philip Lehl"
+      person_id: "89770"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew Talbert Winston; J. T. Wells; Jeremiah; Patrick Rowen (1792); Patrick Rowen (1819); Richard Talbert (1861); Scott Rowen (1954); Sheriff Ray Blanko; Silus; Tommy Nolan"
+      performer: "Patrick Page"
+      person_id: "87246"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Larry Paulson"
+      person_id: "64770"
+      covers: null
+      start: null
+      end: null
+    - character: "Joleen Rowen (1861); Julia Anne Talbert (1861); Lallie Rowen (1890); Margaret Rowen (1954); Mary Anne Rowen (older) (1890); Mary Anne Rowen Jackson (1920); Morning Star (1776); Mother Jones; Star (1819); Star Rowen (1792)"
+      performer: "Susan Pellegrino"
+      person_id: "102158"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucy; Mary Anne Rowen (younger) (1890); Rebecca Talbert (1792); Rose Anne Talbert (1861)"
+      performer: "Jennifer Rohn"
+      person_id: "54594"
+      covers: null
+      start: null
+      end: null
+    - character: "Lana Toller; Sallie (1792); Sallie Biggs (1819); Sureta Biggs (1920)"
+      performer: "Novel Sholars"
+      person_id: "85561"
+      covers: null
+      start: null
+      end: null
+    - character: "Boatman; Cassius Biggs (1920); Franklin Biggs (1954); Franklin Biggs (1975); Jessie Biggs; Taskwan"
+      performer: "Lee Simon Jr."
+      person_id: "65732"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Jerome Ragland"
+      person_id: "54834"
+    - department: "music"
+      role: "Incidental Music"
       name: "Jerome Ragland"
       person_id: "54834"
     - department: "direction"
@@ -200,6 +384,14 @@ people:
       role: "director"
       name: "Warner Shook"
       person_id: "109466"
+    - department: "direction"
+      role: "Director"
+      name: "Warner Shook"
+      person_id: "109466"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Randy Kovitz"
+      person_id: "91377"
     - department: "design"
       role: "costume designer"
       name: "Frances Kenny"
@@ -216,6 +408,22 @@ people:
       role: "lighting designer"
       name: "Peter Maradudin"
       person_id: "89313"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Olich"
+      person_id: "79033"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frances Kenny"
+      person_id: "34702"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Maradudin"
+      person_id: "89313"
+    - department: "design"
+      role: "Sound Design"
+      name: "James Ragland"
+      person_id: "52063"
   producers:
     - role: "producer (in association with)"
       name: "Benjamin Mordecai"
@@ -223,11 +431,41 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "David Richenthal"
+      person_id: "22200"
+    - role: "Producer"
+      name: "Gene R. Korf"
+      person_id: "pbp-generkorf"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Producer"
+      name: "Annette Niemtzow"
+      person_id: "pbp-annetteniemtzow"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Intiman Theatre"
+      person_id: "pbp-intimantheatre"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "production stage manager"
       name: "Joan Toggenburger"
       person_id: "56041"
     - role: "stage manager"
+      name: "Tracy Crum"
+      person_id: "106066"
+    - role: "Production Stage Manager"
+      name: "Joan Toggenburger"
+      person_id: "56041"
+    - role: "Stage Manager"
       name: "Tracy Crum"
       person_id: "106066"
   orchestra: []
@@ -320,11 +558,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -363,7 +598,8 @@ The Kentucky Cycle is a series of nine one-act plays by Robert Schenkkan that ex
 | Field | Value |
 | --- | --- |
 | Opened | 1993-11-14 |
-| Previewed from | — |
+| Previewed from | 1993-11-03 |
+| Previews | 15 |
 | Closed | 1993-12-12 |
 | Performances | 33 |
 | Intermissions | 0 |
@@ -379,21 +615,39 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abe Steinman; Calvin Hayes; Ezekiel Rowen (1819); Frank; Jed Rowen (1861); Sam; Tommy Jackson (1890) | Tuck Milligan |
+| Andrew Talbert Winston; J. T. Wells; Jeremiah; Richard Talbert (1861); Sheriff Ray Blanko | Gregory Itzin |
 | Banjo Player | James Ragland |
+| Banjo Player; Ensemble; Guitar Player | James Ragland |
+| Boatman; Cassius Biggs (1920); Franklin Biggs (1954); Franklin Biggs (1975); Jessie Biggs; Taskwan | Ronald William Lawrence |
+| Bob Smalley; Deputy O'Sullivan; Ensemble; Greg; Man in the Woods; Union Soldier #1 | Michael Hartman |
 | Calvin Hayes | Tuck Milligan |
 | Carl Dawkins | Ronald Hippe |
+| Carl Dawkins; Joshua Rowen Jackson (1920); Randall Talbert (1861); Zachariah Rowen (1819) | Ronald Hippe |
 | Cherokee Warrior | Lee Simon Jr. |
 | Cherokee Warrior | Philip Lehl |
+| Cherokee Warrior; Chuck; Ensemble; Rebel #2 | Stephen Lee Anderson |
+| Cherokee Warrior; Ensemble; Gun Thug; Mackie; Mike; Rebel #1 | Patrick Page |
+| Cherokee Warrior; Ensemble; Jefferson Biggs (1954); Union Soldier #2 | Lee Simon Jr. |
+| Cherokee Warrior; Ensemble; Sharecropper #2 | Philip Lehl |
+| Deputy Grey; Earl Tod; Sharecropper #1; Steve; Stucky; Tommy Jackson (1920); William Clark Quantrill | Randy Oglesby |
+| Doctor; Dragging Canoe; Gus Slocum; James Talbert Winston (1954); James Talbert Winston (1975); Joe Talbert (1792); Judge Goddard; Patrick Rowen (1861); Preacher; Union Colonel | John Aylward |
 | Ensemble | Susan Pellegrino |
 | Ensemble | Jennifer Rohn |
 | Ensemble | Larry Paulson |
 | Ensemble | Novel Sholars |
+| Ezekiel Rowen (1861); Gun Thug; Jed Rowen (1890); Joshua Rowen (1954); Joshua Rowen (1975); Michael Rowen (1775); Michael Rowen (1776); Michael Rowen (1792) | Stacy Keach |
 | Greg | Michael Hartman |
 | Gun Thug | Patrick Page |
 | Joe Talbert (1792) | John Aylward |
+| Joleen Rowen (1861); Margaret Rowen (1954); Mary Anne Rowen (older) (1890); Mary Anne Rowen Jackson (1920) | Jeanne Paulson |
+| Julia Anne Talbert (1861); Lallie Rowen (1890); Morning Star (1776); Mother Jones; Star (1819); Star Rowen (1792) | Lillian Garrett Groag |
 | Lallie Rowen (1890) | Lillian Garrett Groag |
+| Lana Toller; Sallie (1792); Sallie Biggs (1819); Sureta Biggs (1920) | Gail Grate |
+| Lucy; Mary Anne Rowen (younger) (1890); Rebecca Talbert (1792); Rose Anne Talbert (1861) | Katherine Hiler |
 | Margaret Rowen (1954) | Jeanne Paulson |
 | Michael Rowen (1792) | Stacy Keach |
+| Patrick Rowen (1792); Patrick Rowen (1819); Scott Rowen (1954); Silus; Tommy Nolan | Scott MacDonald |
 | Rebecca Talbert (1792) | Katherine Hiler |
 | Rebel #2 | Stephen Lee Anderson |
 | Richard Talbert (1861) | Gregory Itzin |
@@ -406,18 +660,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abe Steinman; Calvin Hayes; Carl Dawkins; Ezekiel Rowen (1819); Frank; Jed Rowen (1861); Joshua Rowen Jackson (1920); Randall Talbert (1861); Sam; Tommy Jackson (1890); Zachariah Rowen (1819) | Philip Lehl | Understudy/Swing |
+| Abe Steinman; Calvin Hayes; Deputy Grey; Earl Tod; Ezekiel Rowen (1819); Frank; Jed Rowen (1861); Sam; Sharecropper #1; Steve; Stucky; Tommy Jackson (1890); Tommy Jackson (1920) | Stephen Lee Anderson | Understudy/Swing |
+| Andrew Talbert Winston; J. T. Wells; Jeremiah; Patrick Rowen (1792); Patrick Rowen (1819); Richard Talbert (1861); Scott Rowen (1954); Sheriff Ray Blanko; Silus; Tommy Nolan | Patrick Page | Understudy/Swing |
+| Boatman; Cassius Biggs (1920); Franklin Biggs (1954); Franklin Biggs (1975); Jessie Biggs; Taskwan | Lee Simon Jr. | Understudy/Swing |
+| Doctor; Dragging Canoe; Gus Slocum; James Talbert Winston (1954); James Talbert Winston (1975); Joe Talbert (1792); Judge Goddard; Patrick Rowen (1861); Preacher; Union Colonel | Michael Hartman | Understudy/Swing |
+| Ensemble | Larry Paulson | Understudy/Swing |
+| Joleen Rowen (1861); Julia Anne Talbert (1861); Lallie Rowen (1890); Margaret Rowen (1954); Mary Anne Rowen (older) (1890); Mary Anne Rowen Jackson (1920); Morning Star (1776); Mother Jones; Star (1819); Star Rowen (1792) | Susan Pellegrino | Understudy/Swing |
+| Lana Toller; Sallie (1792); Sallie Biggs (1819); Sureta Biggs (1920) | Novel Sholars | Understudy/Swing |
+| Lucy; Mary Anne Rowen (younger) (1890); Rebecca Talbert (1792); Rose Anne Talbert (1861) | Jennifer Rohn | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Jerome Ragland |
 | composer (incidental music) | Jerome Ragland |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Warner Shook |
+| Fight Director | Randy Kovitz |
 | director | Warner Shook |
 | fight director | Randy Kovitz |
 
@@ -425,6 +696,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frances Kenny |
+| Lighting Design | Peter Maradudin |
+| Scenic Design | Michael Olich |
+| Sound Design | James Ragland |
 | costume designer | Frances Kenny |
 | lighting designer | Peter Maradudin |
 | scenic designer | Michael Olich |
@@ -434,6 +709,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Pat McCorkle |
+| Company Manager | Alexander Holt |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Annette Niemtzow, Center Theatre Group, David Richenthal, Gene R. Korf, Intiman Theatre, Jennifer Manocherian, Roger L Stevens, The John F. Kennedy Center for the Performing Arts |
 | advertising | Inc. Serino Coyne |
 | casting | Pat McCorkle |
 | company manager | Alexander Holt |
@@ -446,6 +727,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joan Toggenburger |
+| Stage Manager | Tracy Crum |
 | production stage manager | Joan Toggenburger |
 | stage manager | Tracy Crum |
 
@@ -457,6 +740,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Judi Dickerson |
+| Dramaturg | Tom Bryant |
+| In Association with | Benjamin Mordecai |
+| Production Supervisor | Bonnie Panson |
+| Technical Supervisor | Christopher C Smith |
+| Writer | Robert Schenkkan |
 | dialect coach | Judi Dickerson |
 | dramaturg | Tom Bryant |
 | playwright | Robert Schenkkan |
@@ -503,14 +792,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

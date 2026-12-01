@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1954-12-29"
       end: "1955-09-24"
@@ -121,6 +121,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "John Emery"
+      person_id: "57390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cathleen Nesbitt"
+      person_id: "15502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dolly Haas"
+      person_id: "23752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Duke"
+      person_id: "94012"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,20 +157,73 @@ people:
       role: "director"
       name: "Alan Schneider"
       person_id: "1926"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
     - department: "design"
       role: "costume designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
       name: "Ben Edwards"
       person_id: "9169"
   producers:
     - role: "producer"
       name: "Elaine Perry"
       person_id: "28916"
+    - role: "Producer"
+      name: "Elaine Perry"
+      person_id: "28916"
   crew:
     - role: "stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "Stage Manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+    - role: "Assistant Stage Manager"
+      name: "George Cotton"
+      person_id: "38545"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lili Valenty"
+      person_id: "67228"
+      character: "Baroness Livenbaum"
+    - role: "Replacement Performer"
+      name: "Frances Ingalls"
+      person_id: "pbp-francesingalls"
+      character: "Charwoman"
+    - role: "Replacement Performer"
+      name: "Carl Don"
+      person_id: "14259"
+      character: "Chernov"
+    - role: "Replacement Performer"
+      name: "George Cotton"
+      person_id: "38545"
+      character: "Counsellor Drivinitz"
+    - role: "Replacement Performer"
+      name: "John Hallow"
+      person_id: "57641"
+      character: "Dr. Sirensky"
+    - role: "Replacement Performer"
+      name: "Kurt Richards"
+      person_id: "64232"
+      character: "Petrovin"
+    - role: "Replacement Performer"
+      name: "Stanley Pitts"
+      person_id: "pbp-stanleypitts"
+      character: "Sergei"
+    - role: "Replacement Performer"
+      name: "Allen Joseph"
+      person_id: "pbp-allenjoseph"
+      character: "Sleigh Driver"
 box_office:
   source: null
   first_week: null
@@ -199,7 +280,7 @@ sources:
 
 # Anastasia
 
-*Original play · opened 29 December 1954 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 29 December 1954 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -211,11 +292,12 @@ Anastasia is a 1952 historical drama stage play written by French dramatist Marc
 | --- | --- |
 | Opened | 1954-12-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-09-24 |
 | Performances | 272 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -238,6 +320,10 @@ No pre-Broadway engagement recorded.
 | Prince Paul | Hurd Hatfield |
 | Sergei | William Callan |
 | Sleigh Driver | Stuart Germain |
+| Unnamed role | Cathleen Nesbitt |
+| Unnamed role | Dolly Haas |
+| Unnamed role | John Emery |
+| Unnamed role | Robert Duke |
 | Varya | Sefton Darr |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -245,6 +331,19 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baroness Livenbaum | Lili Valenty | Replacement Performer |
+| Charwoman | Frances Ingalls | Replacement Performer |
+| Chernov | Carl Don | Replacement Performer |
+| Counsellor Drivinitz | George Cotton | Replacement Performer |
+| Dr. Sirensky | John Hallow | Replacement Performer |
+| Petrovin | Kurt Richards | Replacement Performer |
+| Sergei | Stanley Pitts | Replacement Performer |
+| Sleigh Driver | Allen Joseph | Replacement Performer |
 
 ## Music
 
@@ -254,18 +353,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Ben Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Bob Ullman |
+| Business Manager | Edward Choate |
+| Company Manager | Albert H Rosen |
+| Costumes for "Anna" and "Dowager Empress" | Helene Pons |
+| National Press Representative | Bill Doll |
+| Press Assistant | Seymour Krawitz |
+| Producer | Elaine Perry |
 | associate press representative | Robert Ullman |
 | business manager | Edward Choate |
 | company manager | Albert H Rosen |
@@ -277,6 +386,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | George Cotton |
+| Stage Manager | John Drew Devereaux |
 | stage manager | John Drew Devereaux |
 
 ## Orchestra
@@ -287,6 +398,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| English Adaptation | Guy Bolton |
+| Speech Consultant | Dr. Simon R. Mitchneck |
+| Writer | Marcelle Maurette |
 | assistant to mr. edwards (costumes) | Ruth Morley |
 | assistant to mr. edwards (scenery) | Richard Burns |
 | playwright | Marcelle Maurette |

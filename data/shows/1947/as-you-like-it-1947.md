@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Amiens; Hymen"
+      performer: "Robert Algar"
+      person_id: "93682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick; Rowland; Sir Oliver Martext"
+      performer: "David Dodimead"
+      person_id: "21673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles; William"
+      performer: "Josef Shear"
+      person_id: "59350"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,15 +185,30 @@ people:
       role: "director (staging)"
       name: "Donald Wolfit"
       person_id: "24408"
+    - department: "direction"
+      role: "Staging"
+      name: "Donald Wolfit"
+      person_id: "24408"
     - department: "design"
       role: "scenic designer"
       name: "Ernest Stern"
       person_id: "31586"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ernst Stern"
+      person_id: "31668"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernst Stern"
+      person_id: "31668"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Hall Shelton"
+      person_id: "42980"
+    - role: "Producer"
       name: "Hall Shelton"
       person_id: "42980"
   crew: []
@@ -240,6 +276,7 @@ sources:
 | --- | --- |
 | Opened | 1947-02-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-03-08 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -256,12 +293,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adam | Eric Adeney |
+| Amiens; Hymen | Robert Algar |
 | Audrey | Marion Marshall |
 | Celia | Penelope Chandler |
 | Charles | Josef Shear |
+| Charles; William | Josef Shear |
 | Corin | Malcolm Watson |
 | Dennis | Charles Ollington |
 | Duke | Alexander Gauge |
+| Frederick; Rowland; Sir Oliver Martext | David Dodimead |
 | Hymen | Robert Algar |
 | Jacques | John Wynyard |
 | Le Beau | Geoffrey Wilkinson |
@@ -280,6 +320,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -288,18 +332,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Donald Wolfit |
 | director (staging) | Donald Wolfit |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernst Stern |
+| Scenic Design | Ernst Stern |
 | scenic designer | Ernest Stern |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Hall Shelton |
 | producer | Hall Shelton |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -315,6 +363,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Advance Players Association, Ltd. |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

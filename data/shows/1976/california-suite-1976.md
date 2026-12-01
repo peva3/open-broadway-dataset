@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-06-07"
   opening: "1976-06-10"
   closing: "1977-07-02"
 counts:
-  previews: null
+  previews: 4
   performances: 445
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,117 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Beth Hollender; Millie Michaels"
+      performer: "Barbara Barrie"
+      person_id: "8126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marge Redmond"
+      person_id: "72754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diana Nichols; Gert Franklyn; Hannah Warren"
+      performer: "Tammy Grimes"
+      person_id: "103021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rue McClanahan"
+      person_id: "96838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidney Nichols; Stu Franklyn; William Warren"
+      performer: "George Grizzard"
+      person_id: "38820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kenneth Haigh"
+      person_id: "63350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David McCallum"
+      person_id: "22047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marvin Michaels; Mort Hollender"
+      performer: "Jack Weston"
+      person_id: "50744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vincent Gardenia"
+      person_id: "107424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joseph Leon"
+      person_id: "59762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lani Sundsten"
+      person_id: "64597"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Beth Hollender; Diana Nichols; Gert Franklyn; Millie Michaels"
+      performer: "Joan Bassie"
+      person_id: "55821"
+      covers: null
+      start: null
+      end: null
+    - character: "Sidney Nichols; Stu Franklyn; William Warren"
+      performer: "John Cunningham"
+      person_id: "57197"
+      covers: null
+      start: null
+      end: null
+    - character: "Bunny"
+      performer: "Lani Sundsten"
+      person_id: "64597"
+      covers: null
+      start: null
+      end: null
+    - character: "Marvin Michaels; Mort Hollender"
+      performer: "Michael Vale"
+      person_id: "79254"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Director"
       name: "Gene Saks"
       person_id: "38031"
     - department: "design"
@@ -113,8 +218,30 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Henry Chevrier"
+      person_id: "pbp-henrychevrier"
   producers:
     - role: "producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
       name: "Robert Fryer"
       person_id: "94126"
   crew:
@@ -124,8 +251,22 @@ people:
     - role: "production stage manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "Production Stage Manager"
+      name: "Philip Cusack"
+      person_id: "89695"
+    - role: "Stage Manager"
+      name: "Lani Sundsten"
+      person_id: "64597"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Susan Tabor"
+      person_id: "102204"
+      character: "Bunny; Hannah Warren"
+    - role: "Replacement Performer"
+      name: "Joseph Leon"
+      person_id: "59762"
+      character: "Marvin Michaels; Mort Hollender"
 box_office:
   source: null
   first_week: null
@@ -155,11 +296,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -193,7 +331,8 @@ California Suite is a 1976 play by Neil Simon. Similar in structure to his earli
 | Field | Value |
 | --- | --- |
 | Opened | 1976-06-10 |
-| Previewed from | — |
+| Previewed from | 1976-06-07 |
+| Previews | 4 |
 | Closed | 1977-07-02 |
 | Performances | 445 |
 | Intermissions | 0 |
@@ -210,20 +349,43 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Beth Hollender | Barbara Barrie |
+| Beth Hollender; Millie Michaels | Barbara Barrie |
 | Bunny | Lani Sundsten |
 | Bunny | Leslie Easterbrook |
+| Diana Nichols; Gert Franklyn; Hannah Warren | Tammy Grimes |
 | Gert Franklyn | Joan Bassie |
 | Hannah Warren | Tammy Grimes |
 | Marvin Michaels | Jack Weston |
+| Marvin Michaels; Mort Hollender | Jack Weston |
 | Mort Hollender | Michael Vale |
+| Sidney Nichols; Stu Franklyn; William Warren | George Grizzard |
 | Stu Franklyn | John Cunningham |
+| Unnamed role | Vincent Gardenia |
+| Unnamed role | David McCallum |
+| Unnamed role | Joseph Leon |
+| Unnamed role | Kenneth Haigh |
+| Unnamed role | Lani Sundsten |
+| Unnamed role | Marge Redmond |
+| Unnamed role | Rue McClanahan |
 | William Warren | George Grizzard |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beth Hollender; Diana Nichols; Gert Franklyn; Millie Michaels | Joan Bassie | Understudy/Swing |
+| Bunny | Lani Sundsten | Understudy/Swing |
+| Marvin Michaels; Mort Hollender | Michael Vale | Understudy/Swing |
+| Sidney Nichols; Stu Franklyn; William Warren | John Cunningham | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bunny; Hannah Warren | Susan Tabor | Replacement Performer |
+| Marvin Michaels; Mort Hollender | Joseph Leon | Replacement Performer |
 
 ## Music
 
@@ -233,12 +395,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
 | director | Gene Saks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair Stylist | Henry Chevrier |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William Ritman |
 | costume designer | Jane Greenwood |
 | lighting designer | Tharon Musser |
 | scenic designer | William Ritman |
@@ -247,6 +414,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, Regis Albrecht, The Blaine Thompson Agency |
+| Casting | Geri Windsor |
+| Company Manager | Jose Véga |
+| Press Representative | Bill Evans |
+| Producer | Emanuel Azenberg, Robert Fryer |
 | advertising | Matthew Serino |
 | casting | Geri Windsor |
 | company manager | Jose Véga |
@@ -257,6 +429,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Philip Cusack |
+| Stage Manager | Lani Sundsten |
 | production stage manager | Philip Cusack |
 | stage manager | Lani Sundsten |
 
@@ -268,6 +442,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Steven Keull |
+| World Premiere | Center Theatre Group |
+| Writer | Neil Simon |
 | assistant to jane greenwood | David Charles |
 | assistant to tharon musser | Marilyn Rennagel |
 | playwright | Neil Simon |
@@ -295,15 +472,13 @@ The "Visitors from Chicago" are two affluent couples who are best friends. Stu F
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -14,7 +14,7 @@ dates:
   closing: "2017-11-05"
 counts:
   previews: null
-  performances: 0
+  performances: 236
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -163,7 +163,157 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Chris Hoch"
+      person_id: "17717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Society Doyenne; Mrs. Trowbridge-Phelps; Ensemble"
+      performer: "Mary Ernster"
+      person_id: "75750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Royal Copeland; William S. Paley; Mr. Levin; Ensemble"
+      performer: "David Girolmo"
+      person_id: "21771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess; Magda; Ensemble"
+      performer: "Joanna Glushak"
+      person_id: "56083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Simms; Hal March; Mr. Baruch; Ensemble"
+      performer: "Chris Hoch"
+      person_id: "17717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Beam; Tulip; Arden Girl; Ensemble"
+      performer: "Mary Claire King"
+      person_id: "75670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorian Leigh; Arden Girl; Ensemble"
+      performer: "Steffanie Leigh"
+      person_id: "101022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Revson; Sailor; Ensemble"
+      performer: "Erik Liberman"
+      person_id: "31345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grand Dame; Beauty Technician; Ensemble"
+      performer: "Barbara Marineau"
+      person_id: "8309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arden Girl; Beauty Technician; Ensemble"
+      performer: "Stephanie Jae Park"
+      person_id: "101143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heiress; Miss Smythe; Arden Girl; Ensemble"
+      performer: "Angel Reda"
+      person_id: "4929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Teale; Arden Girl; Ensemble"
+      performer: "Jennifer Rias"
+      person_id: "54590"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Elizabeth Arden"
+      performer: "Patti Cohenour"
+      person_id: "87339"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Dorian Leigh"
+      performer: "Barbara Jo Bednarczuk"
+      person_id: "8267"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Helena Rubinstein"
+      performer: "Donna Migliaccio"
+      person_id: "24466"
+      covers: null
+      start: null
+      end: null
+    - character: "Helena Rubinstein"
+      performer: "Joanna Glushak"
+      person_id: "56083"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Arden"
+      performer: "Mary Ernster"
+      person_id: "75750"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Lewis"
+      performer: "Tom Galantich"
+      person_id: "105397"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Lewis"
+      performer: "David Girolmo"
+      person_id: "21771"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Fleming; Charles Revson"
+      performer: "Chris Hoch"
+      person_id: "17717"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Fleming; Charles Revson"
+      performer: "Tally Sessions"
+      person_id: "102967"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorian Leigh"
+      performer: "Mary Claire King"
+      person_id: "75670"
+      covers: null
+      start: null
+      end: null
+    - character: "Tulip"
+      performer: "Jennifer Rias"
+      person_id: "54590"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -179,6 +329,26 @@ people:
       role: "composer"
       name: "Scott Frankel"
       person_id: "98975"
+    - department: "music"
+      role: "Conductor"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Paul Staroba"
+      person_id: "88017"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Andrew Resnick"
+      person_id: "4784"
+    - department: "music"
+      role: "Music Director"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -191,6 +361,22 @@ people:
       role: "director"
       name: "Michael Greif"
       person_id: "78731"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Greif"
+      person_id: "78731"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Johanna McKeon"
+      person_id: "56696"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Mark Myars"
+      person_id: "74743"
     - department: "design"
       role: "makeup designer"
       name: "Angelina Avallone"
@@ -215,6 +401,62 @@ people:
       role: "lighting designer"
       name: "Kenneth Posner"
       person_id: "63422"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Wilberth Gonzalez"
+      person_id: "pbp-wilberthgonzalez"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Tobin"
+      person_id: "88047"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Cody Spencer"
+      person_id: "19254"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
@@ -222,9 +464,108 @@ people:
     - role: "producers"
       name: "Theatre"
       person_id: "41224"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "David Stone"
+      person_id: "22321"
+    - role: "Producer"
+      name: "Marc Platt"
+      person_id: "72040"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "Marcia Goldberg"
+      person_id: "72150"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "The Goodman Theatre"
+      person_id: "pbp-thegoodmantheatre"
+    - role: "Associate Producer"
+      name: "Aaron Glick"
+      person_id: "pbp-aaronglick"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Stage Manager"
+      name: "Jason Hindelang"
+      person_id: "53129"
+    - role: "Assistant Stage Manager"
+      name: "Rachel Zack"
+      person_id: "90888"
+  orchestra:
+    - instrument: "Keyboard 2"
+      performer: "Paul Staroba"
+      person_id: "88017"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Andrew Resnick"
+      person_id: "4784"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "James de+la+Garza"
+      person_id: "52324"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mike Davis"
+      person_id: "79583"
+      chair: null
+    - instrument: "French Horn"
+      performer: "David Byrd Marrow"
+      person_id: "21578"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Jared Schonig"
+      person_id: "53073"
+      chair: null
+    - instrument: "Violin"
+      performer: "Yuko Naito-Gotay"
+      person_id: "pbp-yukonaitogotay"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "Bass"
+      performer: "William Sloat"
+      person_id: "111512"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Assistant Keyboard Programmer"
+      performer: "Jeremy King"
+      person_id: "pbp-jeremyking"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephanie Rothenberg"
+      person_id: "101168"
+      character: "Arden Girl; Dorian Leigh; Ensemble"
+    - role: "Replacement Performer"
+      name: "Bart Shatto"
+      person_id: "8622"
+      character: "Ensemble; Hal March; Mr. Baruch; Mr. Simms; Charles Revson"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-03-12"
@@ -483,12 +824,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -527,8 +865,9 @@ The musical focuses on the lives of and rivalry between 20th-century female entr
 | --- | --- |
 | Opened | 2017-04-06 |
 | Previewed from | 2017-03-07 |
+| Previews | unknown |
 | Closed | 2017-11-05 |
-| Performances | unknown |
+| Performances | 236 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Nederlander Theatre, New York |
@@ -544,8 +883,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Arden Girl | Steffanie Leigh |
 | Arden Girl | Jennifer Rias |
+| Arden Girl; Beauty Technician; Ensemble | Stephanie Jae Park |
 | Beauty Technician | Stephanie Jae Park |
+| Charles Revson; Sailor; Ensemble | Erik Liberman |
 | Countess | Joanna Glushak |
+| Countess; Magda; Ensemble | Joanna Glushak |
+| Dorian Leigh; Arden Girl; Ensemble | Steffanie Leigh |
 | Elizabeth Arden | Christine Ebersole |
 | Elizabeth Arden | Patti Cohenour |
 | Ensemble | David Girolmo |
@@ -553,25 +896,57 @@ No pre-Broadway engagement recorded.
 | Ensemble | Angel Reda |
 | Ensemble | Mary Ernster |
 | Ensemble | Barbara Marineau |
+| Grand Dame; Beauty Technician; Ensemble | Barbara Marineau |
 | Harry Fleming | Tally Sessions |
 | Harry Fleming | Douglas Sills |
+| Heiress; Miss Smythe; Arden Girl; Ensemble | Angel Reda |
 | Helena Rubinstein | Patti LuPone |
+| Miss Beam; Tulip; Arden Girl; Ensemble | Mary Claire King |
+| Miss Teale; Arden Girl; Ensemble | Jennifer Rias |
 | Mr. Baruch | Chris Hoch |
+| Mr. Simms; Hal March; Mr. Baruch; Ensemble | Chris Hoch |
 | Performer | Donna Migliaccio |
 | Performer | Barbara Jo Bednarczuk |
+| Senator Royal Copeland; William S. Paley; Mr. Levin; Ensemble | David Girolmo |
+| Society Doyenne; Mrs. Trowbridge-Phelps; Ensemble | Mary Ernster |
 | Tommy Lewis | John Dossett |
 | Tulip | Mary Claire King |
+| Unnamed role | Chris Hoch |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dorian Leigh | Mary Claire King | Understudy/Swing |
+| Elizabeth Arden | Mary Ernster | Understudy/Swing |
+| Elizabeth Arden | Patti Cohenour | Understudy/Swing |
+| Harry Fleming; Charles Revson | Tally Sessions | Understudy/Swing |
+| Harry Fleming; Charles Revson | Chris Hoch | Understudy/Swing |
+| Helena Rubinstein | Joanna Glushak | Understudy/Swing |
+| Swing; Dorian Leigh | Barbara Jo Bednarczuk | Understudy/Swing |
+| Swing; Helena Rubinstein | Donna Migliaccio | Understudy/Swing |
+| Tommy Lewis | Tom Galantich | Understudy/Swing |
+| Tommy Lewis | David Girolmo | Understudy/Swing |
+| Tulip | Jennifer Rias | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arden Girl; Dorian Leigh; Ensemble | Stephanie Rothenberg | Replacement Performer |
+| Ensemble; Hal March; Mr. Baruch; Mr. Simms; Charles Revson | Bart Shatto | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Andrew Resnick |
+| Associate Conductor | Paul Staroba |
+| Conductor | Lawrence Yurman |
+| Music Director | Lawrence Yurman |
+| Orchestrations | Bruce Coughlin |
 | composer | Scott Frankel |
 | music director | Lawrence Yurman |
 | orchestrator | Bruce Coughlin |
@@ -580,6 +955,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Mark Myars |
+| Associate Director | Johanna McKeon |
+| Choreographer | Christopher Gattelli |
+| Director | Michael Greif |
 | associate choreographer | Mark Myars |
 | choreographer | Christopher Gattelli |
 | director | Michael Greif |
@@ -588,6 +967,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Wilberth Gonzalez |
+| Assistant Lighting Designer | Travis McHale |
+| Assistant Scenic Designer | Amanda Stephens |
+| Associate Costume Designer | Ryan Park |
+| Associate Lighting Designer | Paul Tobin, Timothy Reed |
+| Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Designer | Cody Spencer |
+| Costume Design | Catherine Zuber |
+| Lighting Design | Kenneth Posner |
+| Makeup Design | Angelina Avallone |
+| Scenic Design | David Korins |
+| Sound Design | Brian Ronan |
+| Wig Design | David Brian Brown |
 | costume designer | Catherine Zuber |
 | lighting designer | Kenneth Posner |
 | makeup designer | Angelina Avallone |
@@ -599,21 +991,61 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | Serino Coyne |
+| Assistant Company Manager | Tyler Siems |
+| Associate Producer | Aaron Glick |
+| Casting | Telsey + Company |
+| Company Manager | Adam Jackson, Rina L Saltzman, Tracy Geltman |
+| Digital Marketing | Situation Interactive |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Producer | Barbara Whitman, David Stone, Independent Presenters Network, James L Nederlander, Marc Platt, Marcia Goldberg, Patrick Catullo, The Goodman Theatre, Universal Theatrical Group |
 | producer | Barbara Whitman |
 | producers | Theatre |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Rachel Zack |
+| Production Stage Manager | Tripp Phillips |
+| Stage Manager | Jason Hindelang |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Keyboard Programmer | Jeremy King |
+| Associate Keyboard Programmer | Taylor Williams |
+| Bass | William Sloat |
+| Cello | Deborah Assael Migliore |
+| Drums/Percussion | Jared Schonig |
+| French Horn | David Byrd Marrow |
+| Keyboard 1 | Andrew Resnick |
+| Keyboard 2 | Paul Staroba |
+| Keyboard Programmer | Randy Cohen |
+| Trombone | Mike Davis |
+| Trumpets | James de+la+Garza, Tony Kadleck |
+| Violin | Yuko Naito-Gotay |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Doug Wright |
+| Dance Captain | Barbara Jo Bednarczuk |
+| Dialect Coach | Deborah Hecht |
+| General Management | 321 Theatrical Management |
+| Inspired by "The Powder & the Glory," by | Ann Carol Grossman, Arnie Reisman |
+| Inspired by "War Paint," by | Lindy Woodhead |
+| Lyrics | Michael Korie |
+| Music | Scott Frankel |
+| Music Coordinator | Michael Aarons, Michael Keller |
+| Music Preparation | Emily Grishman Music Preparation |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
+| Reed 1 | Tom Murray |
+| Reed 2 | Ben Kono, Michael Favreau |
 | book | Doug Wright |
 | lyrics | Michael Korie |
 | music coordinator | Michael Keller |
@@ -667,13 +1099,9 @@ In the 1950s, Tommy and Harry urge their respective employers to update their ad
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

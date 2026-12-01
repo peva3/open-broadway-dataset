@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-09-07"
-  closing: null
+  closing: "1936-09-30"
 counts:
   previews: null
   performances: 20
@@ -23,7 +23,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1936-09-07"
-      end: null
+      end: "1936-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -150,6 +150,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Casilda"
+      performer: "Margery Abbott"
+      person_id: "72764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annibale"
+      performer: "Richard Dunn"
+      person_id: "92676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francesco"
+      performer: "Robert Wilson"
+      person_id: "95006"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -158,10 +179,17 @@ people:
       role: "musical director"
       name: "Isadore Godfrey"
       person_id: "49010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Isidore Godfrey"
+      person_id: "pbp-isidoregodfrey"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -197,7 +225,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -237,12 +264,13 @@ The Gondoliers was Gilbert and Sullivan's last great success. In this opera, Gil
 | --- | --- |
 | Opened | 1936-09-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-09-30 |
 | Performances | 20 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -253,10 +281,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Annibale | Frank Steward |
+| Annibale | Richard Dunn |
 | Antonio | Richard Dunn |
 | Casilda | Brenda Bennett |
+| Casilda | Margery Abbott |
 | Don Alhambra Del Bolero | Sydney Granville |
 | Fiametta | Ann Drummond Grant |
+| Francesco | Robert Wilson |
 | Francesco | Robert Wilson |
 | Gianetta | Sylvia Cecil |
 | Giorgio | Radley Flynn |
@@ -276,10 +307,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
 ## Direction and Choreography
@@ -294,6 +330,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | D'Oyly Carte Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -308,6 +345,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -333,7 +372,6 @@ In the next scene, the two gondoliers have married Tessa and Gianetta, and as th
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-03-25"
   opening: "1980-04-02"
   closing: "1980-04-06"
 counts:
-  previews: null
+  previews: 10
   performances: 6
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mrs. Harriet Washington"
+      performer: "Rosanna Carter"
+      person_id: "96019"
+      covers: null
+      start: null
+      end: null
+    - character: "Samuel Horowitz"
+      performer: "Joe De Santis"
+      person_id: "56289"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Tannenbaum; Marvin Hammond"
+      performer: "Skipp Lynch"
+      person_id: "100391"
+      covers: null
+      start: null
+      end: null
+    - character: "Mona Fields"
+      performer: "Pegge Winslow"
+      person_id: "88460"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Director"
       name: "Joshua Logan"
       person_id: "60363"
     - department: "design"
@@ -113,6 +141,18 @@ people:
       role: "costume designer"
       name: "William Schroder"
       person_id: "111466"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Steven Rubin"
+      person_id: "101702"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer (in association with)"
       name: "Alan Silverman"
@@ -123,11 +163,32 @@ people:
     - role: "associate producer"
       name: "Theodore Ravinett"
       person_id: "104182"
+    - role: "Producer"
+      name: "Joel Schenker"
+      person_id: "56611"
+    - role: "Producer"
+      name: "Jay J. Cohen"
+      person_id: "pbp-jayjcohen"
+    - role: "Producer"
+      name: "Richard Press"
+      person_id: "93056"
+    - role: "Producer"
+      name: "Chester Gore"
+      person_id: "pbp-chestergore"
+    - role: "Associate Producer"
+      name: "Theodore Ravinett"
+      person_id: "104182"
   crew:
     - role: "production stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
     - role: "stage manager"
+      name: "Skipp Lynch"
+      person_id: "100391"
+    - role: "Production Stage Manager"
+      name: "Howard Whitfield"
+      person_id: "47567"
+    - role: "Stage Manager"
       name: "Skipp Lynch"
       person_id: "100391"
   orchestra: []
@@ -161,12 +222,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -192,7 +250,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1980-04-02 |
-| Previewed from | — |
+| Previewed from | 1980-03-25 |
+| Previews | 10 |
 | Closed | 1980-04-06 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -222,7 +281,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Tannenbaum; Marvin Hammond | Skipp Lynch | Understudy/Swing |
+| Mona Fields | Pegge Winslow | Understudy/Swing |
+| Mrs. Harriet Washington | Rosanna Carter | Understudy/Swing |
+| Samuel Horowitz | Joe De Santis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -232,12 +300,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joshua Logan |
 | director | Joshua Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Schroder |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Steven Rubin |
 | costume designer | William Schroder |
 | lighting designer | Marc B Weiss |
 | scenic designer | Steven Rubin |
@@ -246,6 +318,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Associate Producer | Theodore Ravinett |
+| Company Manager | David Payne |
+| General Manager | Victor Samrock |
+| General Press Representative | Max Eisen |
+| Press Representative | Sol Jacobson |
+| Producer | Chester Gore, Jay J. Cohen, Joel Schenker, Richard Press |
 | advertising | Lawrence Weiner And Associates |
 | associate producer | Theodore Ravinett |
 | company manager | David Payne |
@@ -259,6 +338,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Howard Whitfield |
+| Stage Manager | Skipp Lynch |
 | production stage manager | Howard Whitfield |
 | stage manager | Skipp Lynch |
 
@@ -270,6 +351,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Produced in Association With | Alan Silverman, Bernard Schwartz |
+| Writer | Henry Denker |
 | playwright | Henry Denker |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -292,8 +376,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -301,7 +383,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

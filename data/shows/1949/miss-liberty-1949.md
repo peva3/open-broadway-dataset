@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1949-07-15"
       end: "1950-04-08"
@@ -338,7 +338,477 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Model; Singer"
+      performer: "Stephanie Augustine"
+      person_id: "101117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Irene Carroll"
+      person_id: "48406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Estelle Gardner"
+      person_id: "31763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Sheehan"
+      person_id: "50651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Hogue"
+      person_id: "11159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lucy Hillary"
+      person_id: "70024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donald Devor"
+      person_id: "pbp-donalddevor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marilyn Frechette"
+      person_id: "73832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joy Carroll"
+      person_id: "60437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Trudy DeLuz"
+      person_id: "106252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Norma Larkin"
+      person_id: "85309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Yolanda Renay"
+      person_id: "112294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sid Lawson"
+      person_id: "100032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Brother; Singer"
+      performer: "Lewis Bolyard"
+      person_id: "66997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Shark; Dancer"
+      performer: "Forrest Bonshire"
+      person_id: "34431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Bradley"
+      person_id: "11051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kazimir Kokic"
+      person_id: "62924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric Kristen"
+      person_id: "31184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joe Milan"
+      person_id: "56430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cov Dare"
+      person_id: "pbp-covdare"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Janice Rule"
+      person_id: "53002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kirsten Valbor"
+      person_id: "63946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sue Scott"
+      person_id: "101949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tiny Shimp"
+      person_id: "pbp-tinyshimp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Norma Kaiser"
+      person_id: "85306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Pulitzer"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lover; A Minister; Singer"
+      performer: "Ed Chappel"
+      person_id: "26542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Shark; Dancer; Strong Man"
+      performer: "Leonard Claret"
+      person_id: "66359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Brother; Singer"
+      performer: "David Collyer"
+      person_id: "21630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Dancer; Reception Delegate"
+      performer: "Virginia Conwell"
+      person_id: "107836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Model; A Socialite"
+      performer: "Marilyn Frechette"
+      person_id: "73832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Reception Delegate; The Sailor's Girl"
+      performer: "Dody Goodman"
+      person_id: "23706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Reception Delegate"
+      performer: "Fred Hearn"
+      person_id: "36440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruby; The Girl"
+      performer: "Maria Karnilova"
+      person_id: "73099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Shark; Dancer; Reception Delegate"
+      performer: "Allen Knowles"
+      person_id: "3781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Judge; Dancer; The Train"
+      performer: "Eric Kristen"
+      person_id: "31184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy #1; Newsboy"
+      performer: "Bob Kryl"
+      person_id: "12057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rusty Slocum"
+      person_id: "pbp-rustyslocum"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ronald Kane"
+      person_id: "pbp-ronaldkane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julius Capozzoli"
+      person_id: "pbp-juliuscapozzoli"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William B Calhoun"
+      person_id: "110200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy #2; Newsboy"
+      performer: "Ernest Laird"
+      person_id: "31528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Patterson"
+      person_id: "94647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard K. Fox; The Mayor"
+      performer: "Donald McClelland"
+      person_id: "24323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monique DuPont"
+      performer: "Allyn Ann McLerie"
+      person_id: "3894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Dancer; The Train"
+      performer: "Joe Milan"
+      person_id: "56430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Shark; Dancer"
+      performer: "Robert Pagent"
+      person_id: "94634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Maid; Dancer"
+      performer: "Gloria Patrice"
+      person_id: "41124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman; An Admiral; Singer"
+      performer: "Robert Patterson"
+      person_id: "94647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Gendarme; Singer"
+      performer: "Robert Penn"
+      person_id: "94656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sailor; Acrobat; Dancer; The Train"
+      performer: "Eddie Phillips"
+      person_id: "26799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Lamplighter; The Boy; The Dandy"
+      performer: "Tommy Rall"
+      person_id: "105762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lamplighter"
+      performer: "Johnny Thompson"
+      person_id: "58977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigration Officer; Police Captain; Singer; The Policeman"
+      performer: "Evans Thornton"
+      person_id: "32750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Reception Delegate"
+      performer: "Robert Tucker"
+      person_id: "94909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Actress; Singer; The Lover's Girlfriend"
+      performer: "Helene Whitney"
+      person_id: "45840"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Maisie Doll"
+      performer: "Irene Carroll"
+      person_id: "48406"
+      covers: null
+      start: null
+      end: null
+    - character: "Horace Miller"
+      performer: "Ed Chappel"
+      person_id: "26542"
+      covers: null
+      start: null
+      end: null
+    - character: "Bartholdi"
+      performer: "David Collyer"
+      person_id: "21630"
+      covers: null
+      start: null
+      end: null
+    - character: "Principal Dancer"
+      performer: "Virginia Conwell"
+      person_id: "107836"
+      covers: null
+      start: null
+      end: null
+    - character: "Monique DuPont"
+      performer: "Norma Doggett"
+      person_id: "85284"
+      covers: null
+      start: null
+      end: null
+    - character: "Principal Dancer"
+      performer: "Patricia Hammerlee"
+      person_id: "87001"
+      covers: null
+      start: null
+      end: null
+    - character: "James Gordon Bennett"
+      performer: "Donald McClelland"
+      person_id: "24323"
+      covers: null
+      start: null
+      end: null
+    - character: "French Ambassador"
+      performer: "Robert Patterson"
+      person_id: "94647"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard K. Fox; The Mayor"
+      performer: "Robert Penn"
+      person_id: "94656"
+      covers: null
+      start: null
+      end: null
+    - character: "Principal Dancer"
+      performer: "Eddie Phillips"
+      person_id: "26799"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph Pulitzer"
+      performer: "Evans Thornton"
+      person_id: "32750"
+      covers: null
+      start: null
+      end: null
+    - character: "Principal Dancer"
+      performer: "Robert Tucker"
+      person_id: "94909"
+      covers: null
+      start: null
+      end: null
+    - character: "The Countess"
+      performer: "Elizabeth Watts"
+      person_id: "29797"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -346,15 +816,56 @@ people:
       role: "composer"
       name: "Irving Berlin"
       person_id: "48723"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Harry Rogue"
       person_id: "44348"
+    - department: "direction"
+      role: "Director"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+  producers:
+    - role: "Producer"
+      name: "Robert E Sherwood"
+      person_id: "94033"
+    - role: "Producer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - role: "Producer"
+      name: "Moss Hart"
+      person_id: "81986"
   crew:
     - role: "production stage manager"
       name: "Don Hershey"
@@ -362,8 +873,21 @@ people:
     - role: "stage manager"
       name: "Francis Spencer"
       person_id: "35084"
+    - role: "Production Stage Manager"
+      name: "Don Hershey"
+      person_id: "23990"
+    - role: "Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Stage Manager"
+      name: "Francis Spencer"
+      person_id: "35084"
   orchestra:
     - instrument: "music arrangements (piano)"
+      performer: "Helmy Kresa"
+      person_id: "45865"
+      chair: null
+    - instrument: "Piano Arrangements"
       performer: "Helmy Kresa"
       person_id: "45865"
       chair: null
@@ -412,11 +936,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -440,7 +962,7 @@ sources:
 
 # Miss Liberty
 
-*Original musical · opened 15 July 1949 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 15 July 1949 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -452,11 +974,12 @@ Miss Liberty is a 1949 Broadway musical with a book by Robert E. Sherwood and mu
 | --- | --- |
 | Opened | 1949-07-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-04-08 |
 | Performances | 308 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -469,16 +992,36 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Boy | William B Calhoun |
 | A Brother | David Collyer |
+| A Brother; Singer | David Collyer |
+| A Brother; Singer | Lewis Bolyard |
 | A Gendarme | Robert Penn |
+| A Gendarme; Singer | Robert Penn |
+| A Lamplighter | Johnny Thompson |
 | A Lamplighter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| A Lover; A Minister; Singer | Ed Chappel |
 | A Maid | Gloria Patrice |
+| A Maid; Dancer | Gloria Patrice |
 | A Model | Trudy DeLuz |
+| A Model; A Socialite | Marilyn Frechette |
+| A Model; Singer | Stephanie Augustine |
+| A Policeman; An Admiral; Singer | Robert Patterson |
+| A Sailor; Acrobat; Dancer; The Train | Eddie Phillips |
 | A Shark | Leonard Claret |
+| A Shark; Dancer | Forrest Bonshire |
+| A Shark; Dancer | Robert Pagent |
+| A Shark; Dancer; Reception Delegate | Allen Knowles |
+| A Shark; Dancer; Strong Man | Leonard Claret |
 | A Socialite | Marilyn Frechette |
 | Acrobat | Virginia Conwell |
 | Acrobat | Joe Milan |
+| Acrobat; Dancer; Reception Delegate | Virginia Conwell |
+| Acrobat; Dancer; The Train | Joe Milan |
+| An Actress; Singer; The Lover's Girlfriend | Helene Whitney |
+| Another Lamplighter; The Boy; The Dandy | Tommy Rall |
 | Bartholdi | Herbert Berghof |
 | Boy #1 | Bob Kryl |
+| Boy #1; Newsboy | Bob Kryl |
+| Boy #2; Newsboy | Ernest Laird |
 | Carthwright | Sid Lawson |
 | Dancer | Dolores Goodman |
 | Dancer | Forrest Bonshire |
@@ -486,16 +1029,24 @@ No pre-Broadway engagement recorded.
 | Dancer | Allen Knowles |
 | Dancer | Norma Doggett |
 | Dancer | Patricia Hammerlee |
+| Dancer; Reception Delegate | Fred Hearn |
+| Dancer; Reception Delegate | Robert Tucker |
+| Dancer; Reception Delegate; The Sailor's Girl | Dody Goodman |
 | French Ambassador | Emile Renan |
 | Horace Miller | Eddie Albert |
+| Immigration Officer; Police Captain; Singer; The Policeman | Evans Thornton |
 | James Gordon Bennett | Charles Dingle |
+| Joseph Pulitzer | Philip Bourneuf |
 | Joseph Pulitzer | Philip Bourneuf |
 | Maisie Doll | Mary McCarty |
 | Model | Stephanie Augustine |
+| Monique DuPont | Allyn Ann McLerie |
 | Monique DuPont | Allyn McLerie |
 | Newsboy | Ernest Laird |
 | Reception Delegate | Bob Tucker |
 | Richard K. Fox | Donald McClelland |
+| Richard K. Fox; The Mayor | Donald McClelland |
+| Ruby; The Girl | Maria Karnilova |
 | Shark | Robert Pagent |
 | Singer | Ed Chappel |
 | Singer | Irene Carroll |
@@ -505,41 +1056,100 @@ No pre-Broadway engagement recorded.
 | The Countess | Ethel Griffies |
 | The Girl/Ruby | Maria Karnilova |
 | The Herald Reader | Rowan Tudor |
+| The Judge; Dancer; The Train | Eric Kristen |
 | The Lover's Girlfriend | Helene Whitney |
 | The Mother | Elizabeth Watts |
 | The Policeman | Evans Thornton |
 | The Train | Erik Kristen |
 | Train | Eddie Phillips |
 | Train | Eric Kristen |
+| Unnamed role | Sid Lawson |
+| Unnamed role | Sue Scott |
+| Unnamed role | Trudy DeLuz |
+| Unnamed role | William B Calhoun |
+| Unnamed role | Bill Bradley |
+| Unnamed role | Bill Hogue |
+| Unnamed role | Yolanda Renay |
+| Unnamed role | Eric Kristen |
+| Unnamed role | Estelle Gardner |
+| Unnamed role | Irene Carroll |
+| Unnamed role | Jack Sheehan |
+| Unnamed role | Janice Rule |
+| Unnamed role | Joe Milan |
+| Unnamed role | Joy Carroll |
+| Unnamed role | Kazimir Kokic |
+| Unnamed role | Kirsten Valbor |
+| Unnamed role | Lucy Hillary |
+| Unnamed role | Marilyn Frechette |
+| Unnamed role | Norma Kaiser |
+| Unnamed role | Norma Larkin |
+| Unnamed role | Robert Patterson |
+| Unnamed role | Cov Dare |
+| Unnamed role | Donald Devor |
+| Unnamed role | Julius Capozzoli |
+| Unnamed role | Ronald Kane |
+| Unnamed role | Rusty Slocum |
+| Unnamed role | Tiny Shimp |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bartholdi | David Collyer | Understudy/Swing |
+| French Ambassador | Robert Patterson | Understudy/Swing |
+| Horace Miller | Ed Chappel | Understudy/Swing |
+| James Gordon Bennett | Donald McClelland | Understudy/Swing |
+| Joseph Pulitzer | Evans Thornton | Understudy/Swing |
+| Maisie Doll | Irene Carroll | Understudy/Swing |
+| Monique DuPont | Norma Doggett | Understudy/Swing |
+| Principal Dancer | Virginia Conwell | Understudy/Swing |
+| Principal Dancer | Eddie Phillips | Understudy/Swing |
+| Principal Dancer | Patricia Hammerlee | Understudy/Swing |
+| Principal Dancer | Robert Tucker | Understudy/Swing |
+| Richard K. Fox; The Mayor | Robert Penn | Understudy/Swing |
+| The Countess | Elizabeth Watts | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jay Blackton |
+| Orchestrations | Don Walker |
+| Vocal Arrangements | Jay Blackton |
 | composer | Irving Berlin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jerome Robbins |
+| Director | Moss Hart |
 | assistant to the choreographer | Harry Rogue |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Oliver Smith |
+| Scenic Design | Oliver Smith |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Milton Baron |
+| General Manager | Victor Samrock |
+| Press Assistant | Arthur Cantor, Walter Alford |
+| Press Representative | William Fields |
+| Producer | Irving Berlin, Moss Hart, Robert E Sherwood |
 | company manager | Milton Baron |
 | general manager | Victor Samrock |
 | press assistant | Arthur Cantor |
@@ -549,6 +1159,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Don Hershey |
+| Stage Manager | Francis Spencer, Terence J. Little |
 | production stage manager | Don Hershey |
 | stage manager | Francis Spencer |
 
@@ -556,12 +1168,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Piano Arrangements | Helmy Kresa |
 | music arrangements (piano) | Helmy Kresa |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| "Train" Dance Arrangement | Trude Rittman |
+| Book | Robert E Sherwood |
+| Dance Arrangements | Genevieve Pitot |
+| Dance Captain | Fred Hearn |
+| Lyrics | Irving Berlin |
+| Master Propertyman | Joe Lynn |
+| Music | Irving Berlin |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Technical Supervisor | Peggy Clark |
 | dance arrangements (additional) | Trude Rittman |
 | orchestra personnel manager | Sol Gusikoff |
 | technical supervisor | Peggy Clark |
@@ -593,12 +1215,11 @@ In 1885, New York Herald publisher James Gordon Bennett assigns novice reporter 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

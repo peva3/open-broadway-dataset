@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-03-28"
   opening: "1974-04-07"
   closing: "1975-01-04"
 counts:
-  previews: null
+  previews: 12
   performances: 313
   intermissions: 0
 runtime_minutes: null
@@ -135,10 +135,71 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Joe Kaminsky"
+      performer: "Irwin Corey"
+      person_id: "90450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry; Perez"
+      performer: "Pierre Epstein"
+      person_id: "90168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Stanley"
+      performer: "George Loros"
+      person_id: "39048"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nancy; Sally Cramer"
+      performer: "Susan Browning"
+      person_id: "102044"
+      covers: null
+      start: null
+      end: null
+    - character: "Street Lady"
+      performer: "Alice Drummond"
+      person_id: "3232"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie; Johnny MacDonald; Stanley"
+      performer: "Pierre Epstein"
+      person_id: "90168"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlton Danfield 2nd"
+      performer: "Julio Herrera"
+      person_id: "61318"
+      covers: null
+      start: null
+      end: null
+    - character: "Gordon; Harry; Perez"
+      performer: "George Loros"
+      person_id: "39048"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Kaminsky"
+      performer: "Sammy Smith"
+      person_id: "98286"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Charles Grodin"
+      person_id: "16375"
     - department: "design"
       role: "costume designer"
       name: "Joseph G Aulisi"
@@ -155,8 +216,30 @@ people:
       role: "sound designer"
       name: "Sandy Hacker"
       person_id: "98546"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sander Hacker"
+      person_id: "98445"
   producers:
     - role: "producer"
+      name: "Richard Scanga"
+      person_id: "93122"
+    - role: "Producer"
+      name: "Charles Grodin"
+      person_id: "16375"
+    - role: "Producer"
       name: "Richard Scanga"
       person_id: "93122"
   crew:
@@ -166,8 +249,52 @@ people:
     - role: "stage manager"
       name: "Robert Corpora"
       person_id: "93913"
+    - role: "Production Stage Manager"
+      name: "Bud Coffey"
+      person_id: "13371"
+    - role: "Stage Manager"
+      name: "Robert Corpora"
+      person_id: "93913"
+    - role: "Production Stage Manager"
+      name: "Paul Bengston"
+      person_id: "pbp-paulbengston"
+    - role: "Stage Manager"
+      name: "Donald Christy"
+      person_id: "24202"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Pierre Epstein"
+      person_id: "90168"
+      character: "Charlie; Man Above"
+    - role: "Replacement Performer"
+      name: "George Curley"
+      person_id: "38561"
+      character: "Devlin"
+    - role: "Replacement Performer"
+      name: "Nicholas Pryor"
+      person_id: "84603"
+      character: "Gordon; Martin Cramer"
+    - role: "Replacement Performer"
+      name: "David Little"
+      person_id: "21998"
+      character: "Harry; Gordon"
+    - role: "Replacement Performer"
+      name: "Louise Lasser"
+      person_id: "69517"
+      character: "Nancy"
+    - role: "Replacement Performer"
+      name: "Bill Lazarus"
+      person_id: "11185"
+      character: "Policeman; Stanley"
+    - role: "Replacement Performer"
+      name: "Delphi Harrington"
+      person_id: "22897"
+      character: "Street Lady; Nancy"
+    - role: "Replacement Performer"
+      name: "William Hickey"
+      person_id: "110852"
+      character: "Street Man"
 box_office:
   source: null
   first_week: null
@@ -197,11 +324,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -235,7 +359,8 @@ Thieves is a play by Herb Gardner.
 | Field | Value |
 | --- | --- |
 | Opened | 1974-04-07 |
-| Previewed from | — |
+| Previewed from | 1974-03-28 |
+| Previews | 12 |
 | Closed | 1975-01-04 |
 | Performances | 313 |
 | Intermissions | 0 |
@@ -257,6 +382,8 @@ No pre-Broadway engagement recorded.
 | Devlin | Sammy Smith |
 | Flo | Alice Drummond |
 | Gordon | David Spielberg |
+| Harry; Perez | Pierre Epstein |
+| Joe Kaminsky | Irwin Corey |
 | Joe Kaminsky | Irwin Corey |
 | Johnny MacDonald | William Hickey |
 | Martin Cramer | Richard Mulligan |
@@ -264,6 +391,7 @@ No pre-Broadway engagement recorded.
 | Nancy | Ann Wedgeworth |
 | Perez | Pierre Epstein |
 | Policeman | George Loros |
+| Policeman; Stanley | George Loros |
 | Sally Cramer | Marlo Thomas |
 | Street Lady | Sudie Bond |
 
@@ -271,7 +399,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carlton Danfield 2nd | Julio Herrera | Understudy/Swing |
+| Charlie; Johnny MacDonald; Stanley | Pierre Epstein | Understudy/Swing |
+| Gordon; Harry; Perez | George Loros | Understudy/Swing |
+| Joe Kaminsky | Sammy Smith | Understudy/Swing |
+| Nancy; Sally Cramer | Susan Browning | Understudy/Swing |
+| Street Lady | Alice Drummond | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie; Man Above | Pierre Epstein | Replacement Performer |
+| Devlin | George Curley | Replacement Performer |
+| Gordon; Martin Cramer | Nicholas Pryor | Replacement Performer |
+| Harry; Gordon | David Little | Replacement Performer |
+| Nancy | Louise Lasser | Replacement Performer |
+| Policeman; Stanley | Bill Lazarus | Replacement Performer |
+| Street Lady; Nancy | Delphi Harrington | Replacement Performer |
+| Street Man | William Hickey | Replacement Performer |
 
 ## Music
 
@@ -279,12 +427,18 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Charles Grodin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Peter Larkin |
+| Sound Design | Sander Hacker |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Jules Fisher |
 | scenic designer | Peter Larkin |
@@ -294,6 +448,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| General Manager | James Walsh |
+| Press Representative | Leo Stern, Merle Debuskey, Susan L Schulman |
+| Producer | Charles Grodin, Richard Scanga |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | James Walsh |
 | press representative | Leo Stern |
@@ -303,6 +461,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bud Coffey, Paul Bengston |
+| Stage Manager | Donald Christy, Robert Corpora |
 | production stage manager | Bud Coffey |
 | stage manager | Robert Corpora |
 
@@ -314,6 +474,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Herb Gardner |
 | playwright | Herb Gardner |
 
 ## Box Office
@@ -334,15 +495,13 @@ Its focus is on Martin and Sally Cramer, whose twelve-year marriage is slowly di
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

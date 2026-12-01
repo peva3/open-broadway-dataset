@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Neighborhood Playhouse"
+    - name: "Little Theatre"
       city: "New York"
       start: "1927-05-19"
       end: "1927-09-24"
@@ -226,6 +226,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Albert J Carroll"
+      person_id: "2123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Herbert Farjeon"
+      person_id: "46591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Otto Hulett"
+      person_id: "86355"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -238,15 +259,38 @@ people:
       role: "composer"
       name: "Max Ewing"
       person_id: "77323"
+    - department: "music"
+      role: "Musical Director"
+      name: "Howard Barlow"
+      person_id: "47355"
     - department: "direction"
       role: "director (staging)"
       name: "The Neighborhood Playhouse"
       person_id: "103853"
+    - department: "direction"
+      role: "Staging"
+      name: "Agnes Morgan"
+      person_id: "1355"
+    - department: "direction"
+      role: "Staging"
+      name: "Playhouse Repertory Co"
+      person_id: "90250"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "Producer"
+      name: "Playhouse Repertory Co"
+      person_id: "90250"
   crew: []
   orchestra: []
   replacements: []
@@ -304,7 +348,7 @@ sources:
 
 # Grand Street Follies [1927]
 
-*Original musical · opened 19 May 1927 at the Neighborhood Playhouse, New York*
+*Original musical · opened 19 May 1927 at the Little Theatre, New York*
 
 ## Run
 
@@ -312,11 +356,12 @@ sources:
 | --- | --- |
 | Opened | 1927-05-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-09-24 |
 | Performances | 148 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Neighborhood Playhouse, New York |
+| Broadway theatre | Little Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -331,6 +376,7 @@ No pre-Broadway engagement recorded.
 | Performer | Blanche Talmud |
 | Performer | Agnes Morgan |
 | Performer | Albert Carroll |
+| Performer | Albert J Carroll |
 | Performer | Dorothy Sands |
 | Performer | Edla Frankau |
 | Performer | Edmond Rickett |
@@ -340,6 +386,7 @@ No pre-Broadway engagement recorded.
 | Performer | George Bratt |
 | Performer | George Heller |
 | Performer | George Hoag |
+| Performer | Herbert Farjeon |
 | Performer | J Blake Scott |
 | Performer | John D Haggart |
 | Performer | John Francis Roche |
@@ -349,6 +396,7 @@ No pre-Broadway engagement recorded.
 | Performer | Mae Noble |
 | Performer | Marc Loebell |
 | Performer | Odna Brandeis |
+| Performer | Otto Hulett |
 | Performer | Otto Hulicius |
 | Performer | Paula Trueman |
 | Performer | Polaire Weissmann |
@@ -362,10 +410,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Howard Barlow |
 | composer | Max Ewing |
 | musical director | Howard Barlow |
 
@@ -373,17 +426,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Agnes Morgan, Playhouse Repertory Co |
 | director (staging) | The Neighborhood Playhouse |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Playhouse Repertory Co |
 
 ## Stage Crew
 
@@ -397,6 +455,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Agnes Morgan |
+| Featured Song Lyrics | Albert J Carroll, Dorothy Sands, Marc Loebell |
+| Lyrics | Agnes Morgan |
+| Music | Max Ewing |
 | bookwriter | Agnes Morgan |
 
 ## Box Office

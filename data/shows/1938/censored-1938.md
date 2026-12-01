@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-02-26"
-  closing: null
+  closing: "1938-03-05"
 counts:
   previews: null
   performances: 9
@@ -22,7 +22,7 @@ venues:
     - name: "46th Street Theatre"
       city: "New York"
       start: "1938-02-26"
-      end: null
+      end: "1938-03-05"
       note: null
   pre_broadway:
     flagged: false
@@ -247,6 +247,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pike"
+      performer: "Ricardo Bengali"
+      person_id: "92414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Cameron"
+      performer: "Perce R Benton"
+      person_id: "88814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prosecutor"
+      performer: "A Ryder Keane"
+      person_id: "326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babe Verona"
+      performer: "Marjorie Peterson"
+      person_id: "pbp-marjoriepeterson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Clerk; Williams"
+      performer: "Fred Sears"
+      person_id: "36632"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -255,14 +290,25 @@ people:
       role: "director (staging)"
       name: "Max Marcin"
       person_id: "77366"
+    - department: "direction"
+      role: "Staging"
+      name: "Max Marcin"
+      person_id: "77366"
     - department: "design"
       role: "scenic designer"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+    - department: "design"
+      role: "Scenic Design"
       name: "Nicholas Yellenti"
       person_id: "84631"
   producers:
     - role: "producer"
       name: "Ltd. A.h. Woods"
       person_id: "408"
+    - role: "Producer"
+      name: "A.H. Woods, Ltd."
+      person_id: "pbp-ahwoodsltd"
   crew: []
   orchestra: []
   replacements: []
@@ -299,7 +345,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -329,12 +374,13 @@ sources:
 | --- | --- |
 | Opened | 1938-02-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-03-05 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -349,11 +395,13 @@ No pre-Broadway engagement recorded.
 | Annette | Phyllis Holden |
 | Arthur Redmond | Frank Lovejoy |
 | Babe Verona | Julianne Boyd |
+| Babe Verona | Marjorie Peterson |
 | Beula | Alyce Litwyn |
 | Block | Arthur Hughes |
 | Charlie Thorpe | Percy Kilbride |
 | Claudette | Phyllis Cornell |
 | Court Clerk | Fred Sears |
+| Court Clerk; Williams | Fred Sears |
 | Court Stenographer | Jack Neilan |
 | Defense Counsel | Hunter Galloway |
 | Evette | Catherine Lovelace |
@@ -361,13 +409,16 @@ No pre-Broadway engagement recorded.
 | Jerry | Dave Mallen |
 | Joe Verona | Don Costello |
 | Judge Cameron | Perce Benton |
+| Judge Cameron | Perce R Benton |
 | Marguerite | Phyllis Hamilton |
 | Millicent Redmond | Marian Shockley |
 | Miss Billie Folkstone | Phyllis Dobson |
 | Miss Clutterbuck | Carolyne Norton |
 | Mitzi | Gloria Pierre |
 | Orderly | Edward Whitley |
+| Pike | Ricardo Bengali |
 | Pike | Richard Bengali |
+| Prosecutor | A Ryder Keane |
 | Prosecutor | Ryder Keane |
 | Robert Stewart | Bram Nossen |
 | Samuel Blodgett | Ralph Holland |
@@ -382,6 +433,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -390,18 +445,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Max Marcin |
 | director (staging) | Max Marcin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Nicholas Yellenti |
 | scenic designer | Nicholas Yellenti |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | A.H. Woods, Ltd. |
 | producer | Ltd. A.h. Woods |
 
 ## Stage Crew
@@ -416,6 +474,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Conrad Seiler, Max Marcin |
 | playwright | Conrad Seiler |
 
 ## Box Office
@@ -436,7 +495,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

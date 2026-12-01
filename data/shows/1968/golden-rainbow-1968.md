@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-12-27"
   opening: "1968-02-04"
   closing: "1969-01-11"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Sam S. Shubert Theatre"
+      city: "New York"
+      start: "1968-02-04"
+      end: "1969-01-11"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Forrest Theatre"
-        city: "Philadelphia"
-        start: "1968-02-04"
-        end: "1969-01-11"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -296,7 +296,142 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Henry; Prospector"
+      performer: "Will Hussung"
+      person_id: "109982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lou Garrity"
+      performer: "Joe Sirola"
+      person_id: "56511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon; Nebuchandnezzar"
+      performer: "John Anania"
+      person_id: "56773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgia; Dancer"
+      performer: "Carol Conte"
+      person_id: "14696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor; Second Reporter"
+      performer: "Lanier Davis"
+      person_id: "64599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerome Stone; Dancer"
+      performer: "Gene Foote"
+      person_id: "37935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eloise; Dancer; Persian Girl"
+      performer: "Linda Jorgens"
+      person_id: "67771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Umbawa; Dancer"
+      performer: "Larry Merritt"
+      person_id: "64753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam; Dancer"
+      performer: "Frank Pietri"
+      person_id: "35858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lead Dancer; Virgin"
+      performer: "Diana Saunders"
+      person_id: "23317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cat-Girl; Dancer"
+      performer: "Kelly Bishop"
+      person_id: "63072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Hero"
+      performer: "Anthony De Vecchi"
+      person_id: "6157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Reporter; Laundryman; Stage Manager"
+      performer: "Charles Karel"
+      person_id: "16551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl; Stripper"
+      performer: "Thelma Sherr"
+      person_id: "104067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Gambler"
+      performer: "Michael Vita"
+      person_id: "79264"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Larry Davis"
+      performer: "Mace Barrett"
+      person_id: "71176"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy Harris"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Novotny"
+      performer: "Gene Foote"
+      person_id: "37935"
+      covers: null
+      start: null
+      end: null
+    - character: "Ally"
+      performer: "Dewey Golkin"
+      person_id: "23216"
+      covers: null
+      start: null
+      end: null
+    - character: "Lou Garrity"
+      performer: "Charles Karel"
+      person_id: "16551"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -320,6 +455,30 @@ people:
       role: "lyricist"
       name: "Walter Marks"
       person_id: "109190"
+    - department: "music"
+      role: "Musical Director"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Joseph Mele"
+      person_id: "59848"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Pat Williams"
+      person_id: "86887"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jack Andrews"
+      person_id: "50047"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "Vocal Arrangements and additional scoring"
+      name: "Elliot Lawrence"
+      person_id: "30056"
     - department: "direction"
       role: "director"
       name: "Arthur Storch"
@@ -340,6 +499,22 @@ people:
       role: "choreographer"
       name: "Tom Panko"
       person_id: "105550"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Storch"
+      person_id: "7327"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tom Panko"
+      person_id: "105550"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Martin Allen"
+      person_id: "75207"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ron Field"
+      person_id: "95623"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -352,6 +527,22 @@ people:
       role: "assistant to the scenic designer"
       name: "John Jay Moore"
       person_id: "57835"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Frank Spencer"
+      person_id: "35974"
   producers:
     - role: "producer"
       name: "Joseph P Harris"
@@ -359,6 +550,12 @@ people:
     - role: "assistant to the producers"
       name: "Nancy Simmons"
       person_id: "83590"
+    - role: "Producer"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Producer"
+      name: "Ira Bernstein"
+      person_id: "48351"
   crew:
     - role: "stage manager"
       name: "George Thorn"
@@ -369,8 +566,41 @@ people:
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Production Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Stage Manager"
+      name: "George Thorn"
+      person_id: "39476"
+    - role: "Assistant Stage Manager"
+      name: "Peter Stern"
+      person_id: "89438"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Allan Byrns"
+      person_id: "3653"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Joseph Nelson"
+      person_id: "59883"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Scott Hunter"
+      person_id: "98993"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Rick Gardner"
+      person_id: "pbp-rickgardner"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Penny Guerard"
+      person_id: "88782"
+      character: "Dancer; Virgin"
+    - role: "Replacement Performer"
+      name: "Bernadette Brookes"
+      person_id: "9559"
+      character: "First Herald; Honey"
 box_office:
   source: null
   first_week: null
@@ -416,7 +646,7 @@ awards:
     result: "nominated"
     recipient: "Robert Randolph"
     recipient_type: "person"
-    person_id: null
+    person_id: "94704"
     productions:
       - "Golden Rainbow"
     production_ids:
@@ -430,18 +660,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -462,7 +687,7 @@ sources:
 
 # Golden Rainbow
 
-*Original musical · opened 04 February 1968 at the Forrest Theatre, Philadelphia*
+*Original musical · opened 04 February 1968 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -475,21 +700,18 @@ Author William Goldman had a chapter about Golden Rainbow in his book The Season
 | Field | Value |
 | --- | --- |
 | Opened | 1968-02-04 |
-| Previewed from | — |
+| Previewed from | 1967-12-27 |
+| Previews | unknown |
 | Closed | 1969-01-11 |
 | Performances | 383 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Forrest Theatre | Philadelphia | 1968-02-04 | 1969-01-11 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -497,6 +719,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | --- | --- |
 | Ally | Dewey Golkin |
 | Ally | Scott Jacoby |
+| Cat-Girl; Dancer | Kelly Bishop |
 | Chancellor | Mace Barrett |
 | Dancer | Susan Donovan |
 | Dancer | Tina Faye |
@@ -511,12 +734,22 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Maralyn Miles |
 | Dancer | Michael Shawn |
 | Dancer | Michael Vita |
+| Dancer; Gambler | Michael Vita |
+| Dancer; Hero | Anthony De Vecchi |
+| Eloise; Dancer; Persian Girl | Linda Jorgens |
 | First Reporter | Charles Karel |
+| First Reporter; Laundryman; Stage Manager | Charles Karel |
+| Georgia; Dancer | Carol Conte |
+| Gordon; Nebuchandnezzar | John Anania |
+| Henry; Prospector | Will Hussung |
 | Hero | Antony De Vecci |
 | Jerome Stone | Gene Foote |
+| Jerome Stone; Dancer | Gene Foote |
 | Judy Harris | Eydie Gorme |
 | Larry Davis | Steve Lawrence |
 | Lead Dancer | Diana Saunders |
+| Lead Dancer; Virgin | Diana Saunders |
+| Lou Garrity | Joe Sirola |
 | Mr. Diamond | Sid Raymond |
 | Mr. Hausknecht | Howard Mann |
 | Mr. Korngold | Sam Kressen |
@@ -527,23 +760,49 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Prospector | Will Hussung |
 | Rosemary Garrity | Marilyn Cooper |
 | Sam | Frank Pietri |
+| Sam; Dancer | Frank Pietri |
 | Second Reporter | Lanier Davis |
 | Show Girl | Betty Jo Alvies |
 | Show Girl | Rae Samuels |
 | Show Girl | Bernadette Brookes |
+| Show Girl; Stripper | Thelma Sherr |
 | Stripper | Thelma Sherr |
 | Umbawa | Larry Merritt |
+| Umbawa; Dancer | Larry Merritt |
+| Victor; Second Reporter | Lanier Davis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ally | Dewey Golkin | Understudy/Swing |
+| Judy Harris | Marilyn Cooper | Understudy/Swing |
+| Larry Davis | Mace Barrett | Understudy/Swing |
+| Lou Garrity | Charles Karel | Understudy/Swing |
+| Mr. Novotny | Gene Foote | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Allan Byrns | Replacement Performer |
+| Dancer | Joseph Nelson | Replacement Performer |
+| Dancer | Scott Hunter | Replacement Performer |
+| Dancer | Rick Gardner | Replacement Performer |
+| Dancer; Virgin | Penny Guerard | Replacement Performer |
+| First Herald; Honey | Bernadette Brookes | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Joseph Mele |
+| Dance Music Arrangements | Marvin Hamlisch |
+| Music Orchestrations | Jack Andrews, Pat Williams |
+| Musical Director | Elliot Lawrence |
+| Vocal Arrangements and additional scoring | Elliot Lawrence |
 | assistant conductor | Joseph Mele |
 | dance music arranger | Luther Henderson |
 | lyricist | Walter Marks |
@@ -554,6 +813,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Martin Allen |
+| Choreographer | Ron Field, Tom Panko |
+| Director | Arthur Storch |
 | assistant to the choreographer | Nancy Van+Rijn |
 | assistant to the director | Iris Merlis |
 | associate choreographer | Martin Allen |
@@ -564,6 +826,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Frank Spencer |
+| Costume Design | Alvin Colt |
+| Lighting Design | Robert Randolph |
+| Scenic Design | Robert Randolph |
 | assistant costume designer | Frank Spencer |
 | assistant to the scenic designer | John Jay Moore |
 | costume designer | Alvin Colt |
@@ -572,6 +838,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Matthew Serino |
+| Business Manager | Sam Pagliaro |
+| General Press Representative | The Mike Merrick Company |
+| Press Representative | Barry Kobrin, Karl N Bernstein |
+| Producer | Ira Bernstein, Joseph Harris |
 | advertising | Matthew Serino |
 | assistant to the producers | Nancy Simmons |
 | business manager | Sam Pagliaro |
@@ -583,6 +854,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter Stern |
+| Production Stage Manager | Terence J. Little |
+| Stage Manager | George Thorn |
 | assistant stage manager | Peter Stern |
 | production stage manager | Terence Little |
 | stage manager | George Thorn |
@@ -595,6 +869,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play "A Hole in the Head" | Arnold Schulman |
+| Book | Ernest Kinoy |
+| Dance Arrangements | Luther Henderson |
+| Lyrics | Walter Marks |
+| Music | Walter Marks |
+| Supervisor Copyist | Gerald Bass |
 | bookwriter | Ernest Kinoy |
 | theatre owner / operator | The Shubert Organization |
 
@@ -623,16 +903,13 @@ The show concerns Larry Davis, a man living in Las Vegas and raising his young s
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -387,6 +387,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lignière"
+      performer: "Gordon Nelson"
+      person_id: "41329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jodelet; A Capuchin"
+      performer: "Robinson Stone"
+      person_id: "95208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christian De Neuvillette"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cut Purse; Cook"
+      performer: "Peter Buchan"
+      person_id: "89049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen's Son; Cook"
+      performer: "Sandy Campbell"
+      person_id: "98533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Porter; Another Poet"
+      performer: "Benedict MacQuarrie"
+      person_id: "9361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louise de la Parra"
+      person_id: "pbp-louisedelaparra"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -395,10 +444,26 @@ people:
       role: "composer (incidental music)"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "direction"
       role: "director (staging)"
       name: "José Ferrer"
       person_id: "60417"
+    - department: "direction"
+      role: "Staging"
+      name: "José Ferrer"
+      person_id: "60417"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jess Kimmel"
+      person_id: "55080"
+    - department: "direction"
+      role: "Technical Scenic Director"
+      name: "Paul Morrison"
+      person_id: "87854"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -407,10 +472,21 @@ people:
       role: "scenic designer"
       name: "Richard Whorf"
       person_id: "93261"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Whorf"
+      person_id: "93261"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "production stage manager"
       name: "Buford Armitage"
@@ -418,6 +494,12 @@ people:
     - role: "stage manager"
       name: "Jess Kimmel"
       person_id: "55080"
+    - role: "Stage Manager"
+      name: "Jess Kimmel"
+      person_id: "55080"
+    - role: "Production Stage Manager"
+      name: "Buford Armitage"
+      person_id: "13456"
   orchestra: []
   replacements: []
 box_office:
@@ -490,6 +572,7 @@ The play has been translated and performed many times, and it is responsible for
 | --- | --- |
 | Opened | 1953-11-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-11-22 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -509,6 +592,7 @@ No pre-Broadway engagement recorded.
 | A Cavalier | Peter Brandon |
 | A Citizen | Wallace Widdecombe |
 | A Comedienne | Jill Kraft |
+| A Cut Purse; Cook | Peter Buchan |
 | A Flower Girl | Carmen Alvarez |
 | A Guardsman | Charles Summers |
 | A Lackey | Richard Cowdery |
@@ -519,6 +603,7 @@ No pre-Broadway engagement recorded.
 | A Nun | Marijane Maricle |
 | A Poet | Vincent Donahue |
 | A Porter | Benedict MacQuarrie |
+| A Porter; Another Poet | Benedict MacQuarrie |
 | A Soubrette | Tamar Cooper |
 | An Orange Girl | Lori March |
 | Another Lackey | Tom Tryon |
@@ -533,7 +618,9 @@ No pre-Broadway engagement recorded.
 | Cadet of Gascoyne | Robert Lansing |
 | Carbon de Castel Jaloux | G Wood |
 | Christian De Neuvillette | Douglas Watson |
+| Christian De Neuvillette | Douglass Watson |
 | Citizen's Son | Sandy Campbell |
+| Citizen's Son; Cook | Sandy Campbell |
 | Comte de Guiche | Ralph Clanton |
 | Cook | Peter Buchan |
 | Cook | Philip Prindle |
@@ -545,7 +632,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Muriel Dooley |
 | Ensemble | Roberta MacDonald |
+| Ensemble | Louise de la Parra |
+| Jodelet; A Capuchin | Robinson Stone |
 | Le Bret | Philip Huston |
+| Lignière | Gordon Nelson |
 | Lise | Betty Bartley |
 | Montfleury | Leopold Badia |
 | Mother Marguerite | Viola Roache |
@@ -563,22 +653,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jess Kimmel |
+| Staging | José Ferrer |
+| Technical Scenic Director | Paul Morrison |
 | director (staging) | José Ferrer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Scenic Design | Richard Whorf |
 | costume designer | Emeline Roche |
 | scenic designer | Richard Whorf |
 
@@ -586,12 +686,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Buford Armitage |
+| Stage Manager | Jess Kimmel |
 | production stage manager | Buford Armitage |
 | stage manager | Jess Kimmel |
 
@@ -603,6 +706,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Brian Hooker |
+| In charge of the production | Jean Dalrymple |
+| Writer | Edmond Rostand |
 | playwright | Edmond Rostand |
 
 ## Box Office

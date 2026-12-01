@@ -108,18 +108,36 @@ people:
       role: "director (staging)"
       name: "Basil Langton"
       person_id: "8668"
+    - department: "direction"
+      role: "Staging"
+      name: "Basil Langton"
+      person_id: "8668"
     - department: "design"
       role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
     - role: "producer"
       name: "Dorothy Natter"
       person_id: "25301"
+    - role: "Producer"
+      name: "Dorothy Natter"
+      person_id: "25301"
   crew:
     - role: "stage manager"
       name: "\"ii\" Morgan James"
       person_id: "81798"
+    - role: "Stage Manager"
+      name: "Morgan James"
+      person_id: "81797"
   orchestra: []
   replacements: []
 box_office:
@@ -183,6 +201,7 @@ sources:
 | --- | --- |
 | Opened | 1953-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-01-02 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -215,6 +234,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,24 +246,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Basil Langton |
 | director (staging) | Basil Langton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dorothy Natter |
 | producer | Dorothy Natter |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Morgan James |
 | stage manager | "ii" Morgan James |
 
 ## Orchestra
@@ -251,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jean Lowenthal |
 | playwright | Jean Lowenthal |
 
 ## Box Office

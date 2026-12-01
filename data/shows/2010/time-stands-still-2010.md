@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-01-05"
   opening: "2010-01-28"
   closing: "2010-03-27"
 counts:
-  previews: null
-  performances: 0
+  previews: 44
+  performances: 193
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -72,7 +72,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Christina Ricci"
+      person_id: "17874"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "James Dodd; Richard Ehrlich"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Mandy Bloom; Sarah Goodwin"
+      performer: "Monica McCarthy"
+      person_id: "81663"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +131,46 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mia Rovegno"
+      person_id: "78384"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Associate Artistic Director"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "Geffen Playhouse Producing Director"
+      name: "Gilbert Cates"
+      person_id: "40460"
+    - department: "direction"
+      role: "Geffen Playhouse Artistic Director"
+      name: "Randall Arney"
+      person_id: "91285"
     - department: "design"
       role: "website designer/new media marketing"
       name: "Art Meets Commerce"
@@ -148,6 +207,46 @@ people:
       role: "costume designer"
       name: "Rita Ryack"
       person_id: "93540"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rita Ryack"
+      person_id: "93540"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Laura Linney's Make-Up Design"
+      name: "Mindy Hall"
+      person_id: "80230"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Mindy Hall"
+      person_id: "80230"
   producers:
     - role: "producer (originally commissioned & produced by)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -155,6 +254,36 @@ people:
     - role: "producer (by special arrangement with)"
       name: "Nelle NugentWendy Federman"
       person_id: "84248"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Bud Martin"
+      person_id: "13380"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Ted Snowdon"
+      person_id: "103282"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Susanne Adamski"
+      person_id: "pbp-susanneadamski"
+    - role: "Producer"
+      name: "Mari Nakachi"
+      person_id: "pbp-marinakachi"
+    - role: "Associate Producer"
+      name: "Kenneth Teaton"
+      person_id: "63456"
   crew:
     - role: "production manager"
       name: "Kurt Gardner"
@@ -165,8 +294,24 @@ people:
     - role: "stage manager"
       name: "Shanna Spinello"
       person_id: "99481"
+    - role: "MTC Production Manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "Production Stage Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
+    - role: "Stage Manager"
+      name: "Shanna Spinello"
+      person_id: "99481"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Heidi Armbruster"
+      person_id: "44924"
+      character: "Mandy Bloom; Sarah Goodwin"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-01-10"
@@ -255,11 +400,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -295,9 +437,10 @@ Time Stands Still is a play written by  Donald Margulies and directed by Daniel 
 | Field | Value |
 | --- | --- |
 | Opened | 2010-01-28 |
-| Previewed from | — |
+| Previewed from | 2010-01-05 |
+| Previews | 44 |
 | Closed | 2010-03-27 |
-| Performances | unknown |
+| Performances | 193 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -317,12 +460,22 @@ No pre-Broadway engagement recorded.
 | Richard Ehrlich | Eric Bogosian |
 | Sarah Goodwin | Laura Linney |
 | Sarah Goodwin | Monica McCarthy |
+| Unnamed role | Christina Ricci |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| James Dodd; Richard Ehrlich | Tony Carlin | Understudy/Swing |
+| Mandy Bloom; Sarah Goodwin | Monica McCarthy | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mandy Bloom; Sarah Goodwin | Heidi Armbruster | Replacement Performer |
 
 ## Music
 
@@ -334,6 +487,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Mia Rovegno |
+| Director | Daniel Sullivan |
+| Fight Director | Thomas Schall |
+| Geffen Playhouse Artistic Director | Randall Arney |
+| Geffen Playhouse Producing Director | Gilbert Cates |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Associate Artistic Director | Mandy Greenfield |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Development | Jill Turner Lloyd |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | assistant director | Mia Rovegno |
 | director | Daniel Sullivan |
 | fight director | Thomas Schall |
@@ -347,6 +510,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Richard Schurkamp |
+| Assistant Lighting Designer | Jake DeGroot |
+| Assistant Scenic Designer | Kacie Hultgren |
+| Assistant Sound Designer | Charles Coes |
+| Costume Design | Rita Ryack |
+| Laura Linney's Make-Up Design | Mindy Hall |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Mindy Hall |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Darron L West |
 | assistant costume designer | Richard Shurkamp |
 | assistant lighting designer | Jake DeGroot |
 | assistant scenic designer | Kacie Hultgren |
@@ -361,6 +534,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Kenneth Teaton |
+| Casting | Nancy Piccione |
+| Company Manager | Chris Morey, Seth Shepsle |
+| General Manager | Peter Bogyo |
+| General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Marketing | AKA |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Producer | Bud Martin, Manhattan+Theatre+Club, Mari Nakachi, Max Cooper, Nelle Nugent, Susanne Adamski, Ted Snowdon, Wendy Federman |
+| Website Design/New Media Marketing | Art Meets Commerce |
 | advertising | Inc. Spotco |
 | company manager | Seth Shepsle |
 | general manager | Florie Seery |
@@ -372,6 +558,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Production Manager | Kurt Gardner |
+| Production Stage Manager | Robert Bennett |
+| Stage Manager | Denise Yaney, Shanna Spinello |
 | production manager | Kurt Gardner |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Shanna Spinello |
@@ -384,6 +573,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Literary Manager | Annie MacRae |
+| Original Music | Peter Golub |
+| Originally Commissioned and Produced by | Geffen Playhouse |
+| Photographer | Joan Marcus |
+| Playwright | Donald Margulies |
+| Produced by Special Arrangement with | Nelle Nugent, Wendy Federman |
+| Produced in Association with | Elisabeth Morten, Jack M. Dalgleish, Joe Sirola, Sharon A. Carr |
+| Technical Supervisor | Larry Morley |
 | playwright | Donald Margulies |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -419,14 +616,10 @@ Time Stands Still is set in Brooklyn and revolves around Sarah, a photo journali
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-11-21"
   opening: "1989-12-11"
   closing: "1992-01-19"
 counts:
@@ -219,7 +219,307 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Michael Rupert"
+      person_id: "79135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joel Higgins"
+      person_id: "56584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Wopat"
+      person_id: "105682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy Fidler; Irwin S. Irving"
+      performer: "René Auberjonois"
+      person_id: "92259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Kline"
+      person_id: "92881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donna; Oolie"
+      performer: "Randy Graff"
+      person_id: "91366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Terry"
+      person_id: "102207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carolee Carmello"
+      person_id: "14884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alaura Kingsley; Carla Haywood"
+      performer: "Dee Hoty"
+      person_id: "22768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Linda Thorson"
+      person_id: "67831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alison Bevan"
+      person_id: "3582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jan Maxwell"
+      person_id: "52411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobbi; Gabby"
+      performer: "Kay McClelland"
+      person_id: "62860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donna Bullock"
+      person_id: "24432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barber; Dr. Mandril"
+      performer: "James Cahill"
+      person_id: "51301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Taylor"
+      person_id: "39470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret; Stand-In"
+      performer: "Carolee Carmello"
+      person_id: "14884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Ward Land"
+      person_id: "29794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steven Weisbart"
+      person_id: "pbp-stevenweisbart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Munoz; Pancho Vargas"
+      performer: "Shawn Elliott"
+      person_id: "99587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gene; Officer Pasco; Orderly"
+      performer: "Tom Galantich"
+      person_id: "105397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andy Umberger"
+      person_id: "4913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marcus Neville"
+      person_id: "72231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna; Hairdresser; Margie"
+      performer: "Eleanor Glockner"
+      person_id: "29054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Del Dacosta; Mahoney; Orderly"
+      performer: "James Hindman"
+      person_id: "51652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinematographer; Yamato"
+      performer: "Alvin Lum"
+      person_id: "4103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luther Kingsley; Werner Kriegler"
+      performer: "Keith Perry"
+      person_id: "63011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Six; Studio Cop"
+      performer: "Herschel Sparber"
+      person_id: "46894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissioner Gaines; Shoeshine"
+      performer: "Evan Thompson"
+      person_id: "32733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Wynkoop"
+      person_id: "18180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerald Pierce; Peter Kingsley"
+      performer: "Doug Tompos"
+      person_id: "25617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bob Walton"
+      person_id: "12175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sal Viviano"
+      person_id: "97838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonny; Studio Cop"
+      performer: "Raymond Xifo"
+      person_id: "91825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Avril Raines; Mallory Kingsley"
+      performer: "Rachel York"
+      person_id: "90887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marguerite MacIntyre"
+      person_id: "72979"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Bootsie; Margaret; Member of The Angel City 4"
+      performer: "Christine Faith"
+      person_id: "17920"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Commissioner Gaines; Del Dacosta; Gene; Mahoney; Member of The Angel City 4; Officer Pasco; Orderly"
+      performer: "Marcus Neville"
+      person_id: "72231"
+      covers: null
+      start: null
+      end: null
+    - character: "Alaura Kingsley; Bobbi; Carla Haywood; Gabby"
+      performer: "Carolee Carmello"
+      person_id: "14884"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Powers; Stone"
+      performer: "Tom Galantich"
+      person_id: "105397"
+      covers: null
+      start: null
+      end: null
+    - character: "Buddy Fidler; Irwin S. Irving; Munoz; Sonny; Stine"
+      performer: "James Hindman"
+      person_id: "51652"
+      covers: null
+      start: null
+      end: null
+    - character: "Barber"
+      performer: "Alvin Lum"
+      person_id: "4103"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna; Donna; Mallory Kingsley; Margie; Oolie"
+      performer: "Jacquey Maltby"
+      person_id: "51049"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Six; Dr. Mandril; Luther Kingsley; Werner Kriegler"
+      performer: "Evan Thompson"
+      person_id: "32733"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -239,6 +539,30 @@ people:
       role: "vocal music arranger"
       name: "Yaron Gershovsky"
       person_id: "112235"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
+      role: "Conductor"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Kathy Sommer"
+      person_id: "62735"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Yaron Gershovsky"
+      person_id: "112235"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -255,6 +579,18 @@ people:
       role: "choreographer"
       name: "Walter Painter"
       person_id: "109242"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Sandra Roveta"
+      person_id: "98509"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
     - department: "design"
       role: "costume designer"
       name: "Florence Klotz"
@@ -271,10 +607,57 @@ people:
       role: "hair designer"
       name: "Steve Atha"
       person_id: "101472"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bernard Fox"
+      person_id: "9595"
+    - department: "design"
+      role: "Hair Design"
+      name: "Steve Atha"
+      person_id: "101472"
+    - department: "design"
+      role: "Mr. Edelman's Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael Lincoln"
+      person_id: "78902"
   producers:
     - role: "producer"
       name: "Nick Vanoff"
       person_id: "84723"
+    - role: "Producer"
+      name: "Nick Vanoff"
+      person_id: "84723"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Suntory International Corporation"
+      person_id: "102013"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "stage manager"
       name: "Brian Meister"
@@ -285,6 +668,21 @@ people:
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Brian Meister"
+      person_id: "12913"
+    - role: "Assistant Stage Manager"
+      name: "Matthew T Mundinger"
+      person_id: "76783"
+    - role: "Assistant Stage Manager"
+      name: "John J Bonanni"
+      person_id: "57788"
+    - role: "Assistant Stage Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
   orchestra:
     - instrument: "guitar"
       performer: "Bob Rose"
@@ -318,7 +716,111 @@ people:
       performer: "Peter Gordon"
       person_id: "89180"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Kathy Sommer"
+      person_id: "62735"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dave Fink"
+      person_id: "pbp-davefink"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dave Ratajczak"
+      person_id: "21438"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Peter Gordon"
+      person_id: "89180"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bob Rose"
+      person_id: "12137"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Lee Musiker"
+      person_id: "65688"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Sy Berger"
+      person_id: "pbp-syberger"
+      chair: null
+    - instrument: "Trombone"
+      performer: "George Flynn"
+      person_id: "38730"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jim Pugh"
+      person_id: "55539"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Byron Stripling"
+      person_id: "13658"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Rogers"
+      person_id: "22205"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Alison Bevan"
+      person_id: "3582"
+      character: "Alaura Kingsley; Bobbi; Carla Haywood; Donna; Gabby; Oolie"
+    - role: "Replacement Performer"
+      name: "Susan Terry"
+      person_id: "102207"
+      character: "Alaura Kingsley; Bobbi; Carla Haywood; Gabby"
+    - role: "Replacement Performer"
+      name: "Marguerite MacIntyre"
+      person_id: "72979"
+      character: "Alaura Kingsley; Carla Haywood"
+    - role: "Replacement Performer"
+      name: "Jacquey Maltby"
+      person_id: "51049"
+      character: "Avril Raines; Hairdresser; Masseuse"
+    - role: "Replacement Performer"
+      name: "William Linton"
+      person_id: "111081"
+      character: "Barber; Buddy Fidler; Commissioner Gaines; Del Dacosta; Dr. Mandril; Irwin S. Irving; Luther Kingsley; Mahoney; Orderly; Sonny; Werner Kriegler"
+    - role: "Replacement Performer"
+      name: "Marcus Neville"
+      person_id: "72231"
+      character: "Barber; Cinematographer; Gerald Pierce; Jimmy Powers; Peter Kingsley; Stone; Yamato"
+    - role: "Replacement Performer"
+      name: "Christopher Wynkoop"
+      person_id: "18180"
+      character: "Big Six; Commissioner Gaines; Dr. Mandril; Luther Kingsley; Werner Kriegler"
+    - role: "Replacement Performer"
+      name: "Elizabeth Ward Land"
+      person_id: "29794"
+      character: "Bobbi; Gabby; Stand-In"
+    - role: "Replacement Performer"
+      name: "Ray DeMattis"
+      person_id: "91498"
+      character: "Del Dacosta; Gene; Mahoney; Officer Pasco; Orderly; Sonny"
+    - role: "Replacement Performer"
+      name: "Jan Maxwell"
+      person_id: "52411"
+      character: "Swing; Alaura Kingsley; Carla Haywood"
+    - role: "Replacement Performer"
+      name: "Millie Whiteside"
+      person_id: "pbp-milliewhiteside"
+      character: "Swing; Bootsie; Margaret; Member of The Angel City 4"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-11-26"
@@ -1019,7 +1521,7 @@ awards:
     result: "nominated"
     recipient: "Paul Gallo"
     recipient_type: "person"
-    person_id: null
+    person_id: "87618"
     productions:
       - "City of Angels"
     production_ids:
@@ -1077,11 +1579,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1118,7 +1618,8 @@ City of Angels is a satirical musical comedy with music by Cy Coleman, lyrics by
 | Field | Value |
 | --- | --- |
 | Opened | 1989-12-11 |
-| Previewed from | — |
+| Previewed from | 1989-11-21 |
+| Previews | unknown |
 | Closed | 1992-01-19 |
 | Performances | 879 |
 | Intermissions | 1 |
@@ -1134,31 +1635,67 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alaura Kingsley; Carla Haywood | Dee Hoty |
+| Anna; Hairdresser; Margie | Eleanor Glockner |
 | Avril Raines | Rachel York |
+| Avril Raines; Mallory Kingsley | Rachel York |
+| Barber; Dr. Mandril | James Cahill |
 | Big Six | Herschel Sparber |
+| Big Six; Studio Cop | Herschel Sparber |
+| Bobbi; Gabby | Kay McClelland |
 | Bootsie | Jacquey Maltby |
+| Buddy Fidler; Irwin S. Irving | René Auberjonois |
 | Carla Haywood | Dee Hoty |
+| Cinematographer; Yamato | Alvin Lum |
+| Commissioner Gaines; Shoeshine | Evan Thompson |
 | Del Dacosta | James Hindman |
+| Del Dacosta; Mahoney; Orderly | James Hindman |
+| Donna; Oolie | Randy Graff |
 | Dr. Mandril | James Cahill |
 | Gabby | Kay McClelland |
+| Gene; Officer Pasco; Orderly | Tom Galantich |
+| Gerald Pierce; Peter Kingsley | Doug Tompos |
 | Hairdresser | Eleanor Glockner |
 | Irwin S. Irving | René Auberjonois |
 | Jimmy Powers | Scott Waara |
+| Luther Kingsley; Werner Kriegler | Keith Perry |
 | Margaret | Carolee Carmello |
+| Margaret; Stand-In | Carolee Carmello |
 | Member of The Angel City 4 | Gary Kahn |
 | Member of The Angel City 4 | Amy Jane London |
 | Member of The Angel City 4 | Jackie Presti |
 | Member of The Angel City 4 | Peter Davis |
 | Munoz | Shawn Elliott |
+| Munoz; Pancho Vargas | Shawn Elliott |
 | Oolie | Randy Graff |
 | Orderly | Tom Galantich |
 | Performer | Chrissy Faith |
 | Performer | Marcus Neville |
 | Peter Kingsley | Doug Tompos |
 | Shoeshine | Evan Thompson |
+| Sonny; Studio Cop | Raymond Xifo |
 | Stine | Gregg Edelman |
 | Stone | James Naughton |
 | Studio Cop | Raymond Xifo |
+| Unnamed role | Susan Terry |
+| Unnamed role | Tom Wopat |
+| Unnamed role | Bob Walton |
+| Unnamed role | Carolee Carmello |
+| Unnamed role | Christopher Wynkoop |
+| Unnamed role | Donna Bullock |
+| Unnamed role | Elizabeth Ward Land |
+| Unnamed role | Alison Bevan |
+| Unnamed role | George Taylor |
+| Unnamed role | Andy Umberger |
+| Unnamed role | Jan Maxwell |
+| Unnamed role | Joel Higgins |
+| Unnamed role | Linda Thorson |
+| Unnamed role | Marcus Neville |
+| Unnamed role | Marguerite MacIntyre |
+| Unnamed role | Michael Rupert |
+| Unnamed role | Richard Kline |
+| Unnamed role | Sal Viviano |
+| Unnamed role | Steven Weisbart |
 | Werner Kriegler | Keith Perry |
 | Yamato | Alvin Lum |
 
@@ -1166,12 +1703,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alaura Kingsley; Bobbi; Carla Haywood; Gabby | Carolee Carmello | Understudy/Swing |
+| Anna; Donna; Mallory Kingsley; Margie; Oolie | Jacquey Maltby | Understudy/Swing |
+| Barber | Alvin Lum | Understudy/Swing |
+| Big Six; Dr. Mandril; Luther Kingsley; Werner Kriegler | Evan Thompson | Understudy/Swing |
+| Buddy Fidler; Irwin S. Irving; Munoz; Sonny; Stine | James Hindman | Understudy/Swing |
+| Jimmy Powers; Stone | Tom Galantich | Understudy/Swing |
+| Swing; Bootsie; Margaret; Member of The Angel City 4 | Christine Faith | Understudy/Swing |
+| Swing; Commissioner Gaines; Del Dacosta; Gene; Mahoney; Member of The Angel City 4; Officer Pasco; Orderly | Marcus Neville | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alaura Kingsley; Bobbi; Carla Haywood; Donna; Gabby; Oolie | Alison Bevan | Replacement Performer |
+| Alaura Kingsley; Bobbi; Carla Haywood; Gabby | Susan Terry | Replacement Performer |
+| Alaura Kingsley; Carla Haywood | Marguerite MacIntyre | Replacement Performer |
+| Avril Raines; Hairdresser; Masseuse | Jacquey Maltby | Replacement Performer |
+| Barber; Buddy Fidler; Commissioner Gaines; Del Dacosta; Dr. Mandril; Irwin S. Irving; Luther Kingsley; Mahoney; Orderly; Sonny; Werner Kriegler | William Linton | Replacement Performer |
+| Barber; Cinematographer; Gerald Pierce; Jimmy Powers; Peter Kingsley; Stone; Yamato | Marcus Neville | Replacement Performer |
+| Big Six; Commissioner Gaines; Dr. Mandril; Luther Kingsley; Werner Kriegler | Christopher Wynkoop | Replacement Performer |
+| Bobbi; Gabby; Stand-In | Elizabeth Ward Land | Replacement Performer |
+| Del Dacosta; Gene; Mahoney; Officer Pasco; Orderly; Sonny | Ray DeMattis | Replacement Performer |
+| Swing; Alaura Kingsley; Carla Haywood | Jan Maxwell | Replacement Performer |
+| Swing; Bootsie; Margaret; Member of The Angel City 4 | Millie Whiteside | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Kathy Sommer |
+| Conductor | Gordon Lowry Harrell |
+| Music Orchestrations | Bill Byers |
+| Musical Director | Gordon Lowry Harrell |
+| Vocal Arrangements | Cy Coleman, Yaron Gershovsky |
 | composer | Cy Coleman |
 | lyricist | David Zippel |
 | orchestrator | Billy Byers |
@@ -1181,6 +1748,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Sandra Roveta |
+| Director | Michael Blakemore |
+| Fight Director | BH Barry |
 | assistant choreographer | Sandy Roveta |
 | choreographer | Walter Painter |
 | director | Michael Blakemore |
@@ -1190,6 +1760,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Michael Lincoln |
+| Costume Design | Florence Klotz |
+| Hair Design | Steve Atha |
+| Lighting Design | Paul Gallo |
+| Mr. Edelman's Hair Design | Patrik D Moreton |
+| Scenic Design | Robin Wagner |
+| Sound Design | Bernard Fox, Peter Fitzgerald |
 | associate lighting designer | Michael Lincoln |
 | costume designer | Florence Klotz |
 | hair designer | Steve Atha |
@@ -1199,6 +1776,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Johnson Liff Associates |
+| Company Manager | Susan Gustafson |
+| General Manager | Ralph Roseman |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | Jujamcyn Theaters, Nick Vanoff, Roger Berlind, Suntory International Corporation, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
 | company manager | Susan Gustafson |
@@ -1210,6 +1793,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bruce A Hoover, John J Bonanni, Matthew T Mundinger |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Brian Meister |
 | assistant stage manager | Matthew Mundinger |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Brian Meister |
@@ -1218,6 +1804,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Drums | Dave Fink, Dave Ratajczak |
+| French Horn | Peter Gordon |
+| Guitar | Bob Rose |
+| Keyboards | Kathy Sommer, Lee Musiker |
+| Percussion | Charles Descarfino |
+| Trombone | George Flynn, Jim Pugh, Sy Berger |
+| Trumpet | Byron Stripling, David Rogers, Glenn Drewes |
+| Violin | Cenovia Cummins, Karl Kawahara |
 | drums | Dave Ratajczak |
 | french horn | Peter Gordon |
 | guitar | Bob Rose |
@@ -1231,6 +1825,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Larry Gelbart |
+| Concertmistress | Belinda Whitney |
+| Dance Captain | Jacquey Maltby |
+| Fight Captain | Herschel Sparber |
+| Lyrics | David Zippel |
+| Music | Cy Coleman |
+| Music Contractor | John Miller |
+| Musical Numbers Staged | Walter Painter |
+| Photographer | Martha Swope and Associates |
+| Reed | Bob Steen, Edward Salkin, John Campo, Ken Hitchcock, Michael Migliore |
+| Sound Effects Programming | Dan Tramon |
 | assistant to mr. fitzgerald & mr. fox | Gene Perla |
 | assistant to mr. gallo | Kim Davis |
 | assistant to mr. wagner | David Peterson |
@@ -1291,12 +1896,9 @@ The setting is Hollywood, California in the late 1940s, with two stories occurri
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

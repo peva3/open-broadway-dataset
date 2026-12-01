@@ -7,13 +7,13 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-01-15"
   opening: "1982-01-25"
-  closing: null
+  closing: "1982-02-21"
 counts:
-  previews: null
+  previews: 12
   performances: 32
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1982-01-25"
-      end: null
+      end: "1982-02-21"
       note: null
   pre_broadway:
     flagged: false
@@ -142,7 +142,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Fran Duffy; Frances Anna Duffy; Frances Anna Duffy Walsh; Frances Walsh"
+      performer: "Faye Dunaway"
+      person_id: "33548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude \"Lulu\" Fitter; Gertrude \"Lulu\" Fitter Malardino; Lulu Fitter"
+      performer: "Audrie Neenan"
+      person_id: "7659"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fran Duffy; Frances Anna Duffy; Frances Anna Duffy Walsh; Frances Walsh; Gertrude Graham Finn"
+      performer: "Joan MacIntosh"
+      person_id: "55965"
+      covers: null
+      start: null
+      end: null
+    - character: "Gertrude \"Lulu\" Fitter; Gertrude \"Lulu\" Fitter Malardino; Lulu Fitter; Minnie Crump"
+      performer: "Mary E Baird"
+      person_id: "75718"
+      covers: null
+      start: null
+      end: null
+    - character: "Herman Crump; John Joseph \"Jo Jo\" Finn"
+      performer: "Dale Helward"
+      person_id: "20520"
+      covers: null
+      start: null
+      end: null
+    - character: "Aloysius \"Wishy\" Burke; Martin Thomas Walsh"
+      performer: "Rich Rand"
+      person_id: "92444"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Stanislaus McGahey; Martin \"Lugs\" Walsh; Pasquale \"Packy\" Malardino"
+      performer: "Thomas A Stewart"
+      person_id: "104329"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -154,8 +198,20 @@ people:
       role: "composer (incidental music)"
       name: "Claibe Richardson"
       person_id: "18307"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bruce Pomahac"
+      person_id: "13234"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Claibe Richardson"
+      person_id: "18307"
     - department: "direction"
       role: "director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "direction"
+      role: "Director"
       name: "Gerald Gutierrez"
       person_id: "39886"
     - department: "design"
@@ -178,6 +234,26 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Rapkin"
+      person_id: "22182"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "David Weil"
@@ -185,11 +261,38 @@ people:
     - role: "associate producer"
       name: "Frederick C Venturelli"
       person_id: "36888"
+    - role: "Producer"
+      name: "Margot Harley"
+      person_id: "72877"
+    - role: "Producer"
+      name: "John Houseman"
+      person_id: "57753"
+    - role: "Producer"
+      name: "Everett King"
+      person_id: "pbp-everettking"
+    - role: "Producer"
+      name: "David Weil"
+      person_id: "22411"
+    - role: "Producer"
+      name: "Sidney Shlenker"
+      person_id: "100172"
+    - role: "Associate Producer"
+      name: "David Jiranek"
+      person_id: "pbp-davidjiranek"
+    - role: "Associate Producer"
+      name: "Frederick C Venturelli"
+      person_id: "36888"
   crew:
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "assistant stage manager"
+      name: "Mary E Baird"
+      person_id: "75718"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Assistant Stage Manager"
       name: "Mary E Baird"
       person_id: "75718"
   orchestra: []
@@ -223,13 +326,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -255,13 +354,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-01-25 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1982-01-15 |
+| Previews | 12 |
+| Closed | 1982-02-21 |
 | Performances | 32 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -273,8 +373,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aloysius "Wishy" Burke | Paul McCrane |
 | Fran Duffy | Faye Dunaway |
+| Fran Duffy; Frances Anna Duffy; Frances Anna Duffy Walsh; Frances Walsh | Faye Dunaway |
 | Frances Walsh | Joan MacIntosh |
 | Gertrude "Lulu" Fitter Malardino | Audrie Neenan |
+| Gertrude "Lulu" Fitter; Gertrude "Lulu" Fitter Malardino; Lulu Fitter | Audrie Neenan |
 | Gertrude Graham Finn | Beverly May |
 | Herman Crump | Kurt Knudson |
 | J. Stanislaus McGahey | Colin Stinton |
@@ -292,12 +394,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aloysius "Wishy" Burke; Martin Thomas Walsh | Rich Rand | Understudy/Swing |
+| Fran Duffy; Frances Anna Duffy; Frances Anna Duffy Walsh; Frances Walsh; Gertrude Graham Finn | Joan MacIntosh | Understudy/Swing |
+| Gertrude "Lulu" Fitter; Gertrude "Lulu" Fitter Malardino; Lulu Fitter; Minnie Crump | Mary E Baird | Understudy/Swing |
+| Herman Crump; John Joseph "Jo Jo" Finn | Dale Helward | Understudy/Swing |
+| J. Stanislaus McGahey; Martin "Lugs" Walsh; Pasquale "Packy" Malardino | Thomas A Stewart | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Claibe Richardson |
+| Music Orchestrations | Bruce Pomahac |
 | composer (incidental music) | Claibe Richardson |
 | orchestrator | Bruce Pomahac |
 
@@ -305,12 +419,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gerald Gutierrez |
 | director | Gerald Gutierrez |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | John Lee Beatty |
+| Sound Design | David Rapkin |
+| Wig Design | Paul Huntley |
 | costume designer | Nancy Potts |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -321,6 +441,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | David Jiranek, Frederick C Venturelli |
+| Casting | Johnson Liff Associates |
+| General Manager | Dorothy Olim |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | David Weil, Everett King, John Houseman, Margot Harley, Sidney Shlenker |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the company manager | George Elmer |
 | associate producer | Frederick C Venturelli |
@@ -333,6 +459,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Mary E Baird |
+| Production Stage Manager | Franklin Keysar |
 | assistant stage manager | Mary E Baird |
 | production stage manager | Franklin Keysar |
 
@@ -344,6 +472,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Terry O'Neill |
+| Speech Consultant | Robert Neff Williams |
+| Writer | William Alfred |
 | playwright | William Alfred |
 | production photographer | Terry O'Neill |
 | speech consultant | Robert Williams |
@@ -367,9 +498,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -377,7 +505,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

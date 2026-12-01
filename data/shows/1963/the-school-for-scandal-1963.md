@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-01-23"
   opening: "1963-01-24"
   closing: "1963-03-16"
 counts:
-  previews: null
+  previews: 2
   performances: 60
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1963-01-24"
       end: "1963-03-16"
@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Joseph Surface"
+      performer: "John Gielgud"
+      person_id: "100351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Careless; Sir Benjamin Backbite"
+      performer: "Peter Barkworth"
+      person_id: "89011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snake; Trip"
+      performer: "Dillon Evans"
+      person_id: "23581"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -168,16 +189,36 @@ people:
       role: "musical supervisor"
       name: "Vincent Rifici"
       person_id: "107461"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Vincent Rifici"
+      person_id: "107461"
     - department: "direction"
       role: "director"
       name: "John Gielgud"
       person_id: "57551"
+    - department: "direction"
+      role: "Director"
+      name: "John Gielgud"
+      person_id: "100351"
     - department: "design"
       role: "costume designer"
       name: "Anthony Powell"
       person_id: "6241"
     - department: "design"
       role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anthony Powell"
+      person_id: "6241"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anthony Powell"
+      person_id: "6241"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -190,11 +231,26 @@ people:
     - role: "producer (original producer)"
       name: "Tennent Productions Ltd"
       person_id: "103404"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Original Producer"
+      name: "Tennent Productions Ltd"
+      person_id: "103404"
   crew:
     - role: "production stage manager"
       name: "Anthony Chardet"
       person_id: "6144"
     - role: "assistant stage manager"
+      name: "Christina Warburg"
+      person_id: "17881"
+    - role: "Production Stage Manager"
+      name: "Anthony Chardet"
+      person_id: "6144"
+    - role: "Assistant Stage Manager"
+      name: "Stanley Lloyd"
+      person_id: "pbp-stanleylloyd"
+    - role: "Assistant Stage Manager"
       name: "Christina Warburg"
       person_id: "17881"
   orchestra: []
@@ -244,7 +300,7 @@ awards:
     result: "nominated"
     recipient: "John Gielgud"
     recipient_type: "person"
-    person_id: "57551"
+    person_id: null
     productions:
       - "The School for Scandal"
     production_ids:
@@ -276,7 +332,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -302,7 +357,7 @@ sources:
 
 # The School for Scandal
 
-*Revival play · opened 24 January 1963 at the Majestic Theatre (Broadway), New York*
+*Revival play · opened 24 January 1963 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -313,12 +368,13 @@ The School for Scandal is a comedy of manners written by the Anglo-Irish playwri
 | Field | Value |
 | --- | --- |
 | Opened | 1963-01-24 |
-| Previewed from | — |
+| Previewed from | 1963-01-23 |
+| Previews | 2 |
 | Closed | 1963-03-16 |
 | Performances | 60 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -330,9 +386,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Careless | Peter Barkworth |
+| Careless; Sir Benjamin Backbite | Peter Barkworth |
 | Charles Surface | Richard Easton |
 | Gentleman | Jonathan Newth |
 | Gentleman | Martin Friend |
+| Joseph Surface | John Gielgud |
 | Joseph Surface | John Gielgud |
 | Joseph's Servant | Michael Kent |
 | Lady Sneerwell | Meriel Forbes |
@@ -347,6 +405,7 @@ No pre-Broadway engagement recorded.
 | Sir Oliver Surface | Laurence Naismith |
 | Sir Peter Teazle | Ralph Richardson |
 | Snake | Dillon Evans |
+| Snake; Trip | Dillon Evans |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -354,10 +413,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Vincent Rifici |
 | music arranger | Leslie Bridgewater |
 | musical supervisor | Vincent Rifici |
 
@@ -365,12 +429,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Gielgud |
 | director | John Gielgud |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anthony Powell |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Anthony Powell |
 | costume designer | Anthony Powell |
 | lighting designer | Ralph Alswang |
 
@@ -378,6 +446,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Business Manager | Seymour Herscher |
+| Company Manager | Harold Kusell |
+| General Manager | Roy A Somlyo |
+| General Press Representative | David P Rothenberg |
+| Original Producer | Tennent Productions Ltd |
+| Press Assistant | Michael Alpert |
+| Producer | Alexander H Cohen |
 | advertising | Ingram Ash |
 | associate producer | Gabriel Katzka |
 | business manager | Seymour Herscher |
@@ -392,6 +468,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Christina Warburg, Stanley Lloyd |
+| Production Stage Manager | Anthony Chardet |
 | assistant stage manager | Christina Warburg |
 | production stage manager | Anthony Chardet |
 
@@ -403,6 +481,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Leslie Bridgewater |
+| Produced in Association with | Gabriel Katzka |
+| Production Associate | Andre Goulston |
+| Writer | Richard Brinsley Sheridan |
 | playwright | Richard Brinsley Sheridan |
 | production associate | Andre Goulston |
 | theatre owner / operator | The Shubert Organization |
@@ -442,7 +524,6 @@ Scene II: Sir Oliver (as Mr. Premium) arrives with Moses at Charles' house. Whil
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

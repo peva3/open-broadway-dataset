@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-01-10"
   opening: "1985-01-31"
   closing: "1985-02-03"
 counts:
@@ -149,7 +149,106 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Chester Fox; Newsboy; Newspaperman; Photographer"
+      performer: "Kenston Ames"
+      person_id: "63517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Gross; Nat Goodwin; Old Colonel"
+      performer: "Cleve Asbury"
+      person_id: "19007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archie White; Felix Barker; Sam Nichols; Uncle Albert"
+      performer: "Clent Bowers"
+      person_id: "18983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew LeCouvrier; Captain; Johnny Wild; Judge; Stetson; William Gill"
+      performer: "Mark Fotopoulos"
+      person_id: "74632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ada Lewis; Eleanor"
+      performer: "Roxie Lucas"
+      person_id: "96470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adelaide Harrigan; Lily Fay; Nurse"
+      performer: "Merilee Magnuson"
+      person_id: "78254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennie Yeamons; Newsgirl"
+      performer: "Amelia Marshall"
+      person_id: "4266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle; Elsie Fay; The Colonel's Wife"
+      performer: "Barbara Moroz"
+      person_id: "8332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred J. Dugan; Doctor; Harry Mack; Judge Hilton"
+      performer: "Christopher Wells"
+      person_id: "18173"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Archie White; Felix Barker; Martin Hanley; Sam Nichols; Uncle Albert"
+      performer: "Michael Gorman"
+      person_id: "78714"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Alison Mann"
+      person_id: "3600"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Annie Yeamons"
+      performer: "Roxie Lucas"
+      person_id: "96470"
+      covers: null
+      start: null
+      end: null
+    - character: "Gerta Granville"
+      performer: "Merilee Magnuson"
+      person_id: "78254"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Braham Harrigan"
+      performer: "Barbara Moroz"
+      person_id: "8332"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward Harrigan; Tony Hart"
+      performer: "Christopher Wells"
+      person_id: "18173"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -169,6 +268,22 @@ people:
       role: "lyricist"
       name: "Peter Walker"
       person_id: "89464"
+    - department: "music"
+      role: "Musical Director"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "John McKinney"
+      person_id: "58125"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "John McKinney"
+      person_id: "58125"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "John McKinney"
+      person_id: "58125"
     - department: "direction"
       role: "choreographer"
       name: "D J Giagni"
@@ -177,6 +292,14 @@ people:
       role: "director"
       name: "Joe Layton"
       person_id: "56380"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Choreographer"
+      name: "D J Giagni"
+      person_id: "20337"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -197,6 +320,34 @@ people:
       role: "sound designer"
       name: "Otts Munderloh"
       person_id: "86389"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jerry Masarone"
+      person_id: "pbp-jerrymasarone"
+    - department: "design"
+      role: "Mr. Hamill's hair designed"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Michelle Bruno"
+      person_id: "79413"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -204,6 +355,18 @@ people:
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Arnold Bernhard"
+      person_id: "pbp-arnoldbernhard"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Original Producer"
+      name: "The Goodspeed Opera House"
+      person_id: "pbp-thegoodspeedoperahouse"
   crew:
     - role: "stage manager"
       name: "Marc Schlackman"
@@ -212,6 +375,15 @@ people:
       name: "Mary Porter Hall"
       person_id: "76188"
     - role: "assistant stage manager"
+      name: "Rita Calabro"
+      person_id: "93450"
+    - role: "Production Stage Manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "Stage Manager"
+      name: "Marc Schlackman"
+      person_id: "72054"
+    - role: "Assistant Stage Manager"
       name: "Rita Calabro"
       person_id: "93450"
   orchestra:
@@ -246,6 +418,50 @@ people:
     - instrument: "banjo, mandolin"
       performer: "Scott Kuney"
       person_id: "99009"
+      chair: null
+    - instrument: "Conductor, Piano"
+      performer: "Peter Howard"
+      person_id: "89231"
+      chair: null
+    - instrument: "Banjo, Mandolin"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Double Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+    - instrument: "Flute, Clarinet, Alto Sax"
+      performer: "David Weiss"
+      person_id: "22413"
+      chair: null
+    - instrument: "Oboe, Flute, Clarinet"
+      performer: "Robert Steen"
+      person_id: "94841"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "Piano, Assistant Conductor"
+      performer: "Michael Skloff"
+      person_id: "79187"
+      chair: null
+    - instrument: "Violin"
+      performer: "Michael Skloff"
+      person_id: "79187"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jack Gale"
+      person_id: "50255"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Irving Berger"
+      person_id: "48722"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Lawrence"
+      person_id: "94397"
       chair: null
   replacements: []
 box_office:
@@ -292,12 +508,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -324,7 +538,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1985-01-31 |
-| Previewed from | — |
+| Previewed from | 1985-01-10 |
+| Previews | unknown |
 | Closed | 1985-02-03 |
 | Performances | 4 |
 | Intermissions | 1 |
@@ -341,12 +556,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ada Lewis | Roxie Lucas |
+| Ada Lewis; Eleanor | Roxie Lucas |
+| Adelaide Harrigan; Lily Fay; Nurse | Merilee Magnuson |
 | Alfred J. Dugan | Christopher Wells |
+| Alfred J. Dugan; Doctor; Harry Mack; Judge Hilton | Christopher Wells |
+| Andrew LeCouvrier; Captain; Johnny Wild; Judge; Stetson; William Gill | Mark Fotopoulos |
 | Annie Braham Harrigan | Tudi Roche |
+| Archie White; Felix Barker; Sam Nichols; Uncle Albert | Clent Bowers |
+| Belle; Elsie Fay; The Colonel's Wife | Barbara Moroz |
 | Billy Gross | Cleve Asbury |
+| Billy Gross; Nat Goodwin; Old Colonel | Cleve Asbury |
+| Chester Fox; Newsboy; Newspaperman; Photographer | Kenston Ames |
 | Edward Harrigan | Harry Groener |
 | Elsie Fay | Barbara Moroz |
 | Gerta Granville | Christine Ebersole |
+| Jennie Yeamons; Newsgirl | Amelia Marshall |
 | Martin Hanley | Oliver Woodall |
 | Mrs. Annie Yeamons | Armelia McQueen |
 | Newsgirl | Amelia Marshall |
@@ -362,12 +586,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie Braham Harrigan | Barbara Moroz | Understudy/Swing |
+| Edward Harrigan; Tony Hart | Christopher Wells | Understudy/Swing |
+| Gerta Granville | Merilee Magnuson | Understudy/Swing |
+| Mrs. Annie Yeamons | Roxie Lucas | Understudy/Swing |
+| Swing | Alison Mann | Understudy/Swing |
+| Swing; Archie White; Felix Barker; Martin Hanley; Sam Nichols; Uncle Albert | Michael Gorman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | John McKinney |
+| Musical Director | Peter Howard |
+| Musical Supervisor | John McKinney |
+| Vocal Arrangements | John McKinney |
 | composer | Max Showalter |
 | composer/lyricist (additional) | Edward Harrigan |
 | lyricist | Peter Walker |
@@ -377,6 +616,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | D J Giagni |
+| Director | Joe Layton |
 | choreographer | D J Giagni |
 | director | Joe Layton |
 
@@ -384,6 +625,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Hould Ward |
+| Hair Design | Jerry Masarone |
+| Lighting Design | Richard Nelson |
+| Make-Up Design | Michelle Bruno |
+| Mr. Hamill's hair designed | Patrik D Moreton |
+| Scenic Design | David Mitchell |
+| Sound Design | Otts Munderloh |
 | costume designer | Ann Hould Ward |
 | hair designer | Masarone |
 | make-up designer | Michelle Bruno |
@@ -394,6 +642,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Marjorie Martin, Warren Pincus |
+| Company Manager | Mitzi C Harder |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Original Producer | The Goodspeed Opera House |
+| Producer | Arnold Bernhard, Elliot Martin, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Warren Pincus |
 | company manager | Mitzi Harder |
@@ -406,6 +661,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Rita Calabro |
+| Production Stage Manager | Mary Porter Hall |
+| Stage Manager | Marc Schlackman |
 | assistant stage manager | Rita Calabro |
 | production stage manager | Mary Porter Hall |
 | stage manager | Marc Schlackman |
@@ -414,6 +672,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Banjo, Mandolin | Scott Kuney |
+| Conductor, Piano | Peter Howard |
+| Double Bass | Bill Ellison |
+| Flute, Clarinet, Alto Sax | David Weiss |
+| Oboe, Flute, Clarinet | Robert Steen |
+| Percussion | Bruce Doctor |
+| Piano, Assistant Conductor | Michael Skloff |
+| Trombone | Jack Gale |
+| Trumpet | Irving Berger |
+| Violin | Michael Skloff, Robert Lawrence |
 | banjo, mandolin | Scott Kuney |
 | double bass | Bill Ellison |
 | flute, clarinet, alto sax | David Weiss |
@@ -427,6 +695,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Merry Partners" | E.j. Kahn Jr. |
+| Based on material compiled | Nedda Harrigan |
+| Book | Michael Stewart |
+| Dance Arrangements | John McKinney |
+| Dance Captain | Michael Gorman |
+| Featuring songs of the period | David Braham, Edward Harrigan |
+| Lyrics | Peter Walker |
+| Music | Max Showalter |
+| Music Arrangements | John McKinney |
+| Photographer | Martha Swope and Associates |
+| Technical Supervisor | Jeremiah Harris Associates |
 | dance captain | Michael Gorman |
 | music contractor | Peter Howard |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -459,14 +738,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

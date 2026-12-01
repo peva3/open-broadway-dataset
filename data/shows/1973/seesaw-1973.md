@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-02-19"
   opening: "1973-03-18"
   closing: "1973-12-08"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Uris Theatre"
+      city: "New York"
+      start: "1973-03-18"
+      end: "1973-12-08"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Fisher Theatre"
-        city: "Detroit"
-        start: "1973-03-18"
-        end: "1973-12-08"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -303,7 +303,115 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jerry Ryan"
+      performer: "Ken Howard"
+      person_id: "63167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gittel Mosca"
+      performer: "Michele Lee"
+      person_id: "79383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie"
+      performer: "Cecelia Norfleet"
+      person_id: "15556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joshie Jo Armstead"
+      person_id: "60337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York; Ethel"
+      performer: "Cathy Brewer Moore"
+      person_id: "15514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Armando Gonzales; Citizen of New York"
+      performer: "Felix Greco"
+      person_id: "33617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York; Loida Gonzales"
+      performer: "Loida Santos"
+      person_id: "68284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York; Tess"
+      performer: "Amanda McBroom"
+      person_id: "4189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York; Nurse"
+      performer: "Judy McCauley"
+      person_id: "60803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York; Oscar"
+      performer: "Gerry O'Hara"
+      person_id: "40121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York; Dentist"
+      performer: "Tom Urich"
+      person_id: "105656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Crissy Wilzak"
+      person_id: "pbp-crissywilzak"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gittel Mosca"
+      performer: "Patti Karr"
+      person_id: "87352"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Merel Poloway"
+      person_id: "78245"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jerry Yoder"
+      person_id: "55055"
+      covers: null
+      start: null
+      end: null
+    - character: "Julio Gonzales; Sophie"
+      performer: "Judy Gibson"
+      person_id: "60783"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -327,6 +435,22 @@ people:
       role: "orchestrator"
       name: "Larry Fallon"
       person_id: "64689"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Skip Redwine"
+      person_id: "100388"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Larry Fallon"
+      person_id: "64689"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "Grover Dale"
@@ -341,6 +465,26 @@ people:
       person_id: "94653"
     - department: "direction"
       role: "associate choreographer"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Co - Choreographer"
+      name: "Grover Dale"
+      person_id: "42124"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "Associate Choreographer"
       name: "Tommy Tune"
       person_id: "105772"
     - department: "design"
@@ -363,8 +507,63 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Projection System Devised by"
+      name: "Jules Fisher Associates"
+      person_id: "60858"
+    - department: "design"
+      role: "Hairstyles"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "John Kasarda"
+      person_id: "57861"
+    - department: "design"
+      role: "Sound Design"
+      name: "Lou Gonzales"
+      person_id: "68889"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dick Maitland"
+      person_id: "pbp-dickmaitland"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bob Ring"
+      person_id: "pbp-bobring"
   producers:
     - role: "producer"
+      name: "Lorin E Price"
+      person_id: "68667"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+    - role: "Producer"
+      name: "Lawrence Kasha"
+      person_id: "65327"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "George M. Steinbrenner III"
+      person_id: "39070"
+    - role: "Producer"
       name: "Lorin E Price"
       person_id: "68667"
   crew:
@@ -377,8 +576,111 @@ people:
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
+      name: "Tony Manzi"
+      person_id: "105924"
+    - role: "Stage Manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+    - role: "Assistant Stage Manager"
+      name: "Gerry O'Hara"
+      person_id: "40121"
+    - role: "Stage Manager"
+      name: "Marc B Weiss"
+      person_id: "71979"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Baayork Lee"
+      person_id: "8018"
+      character: "Baby Ballerina"
+    - role: "Replacement Performer"
+      name: "Chuck Beard"
+      person_id: "18201"
+      character: "Citizen of New York"
+    - role: "Replacement Performer"
+      name: "Debra Lyman"
+      person_id: "22736"
+      character: "Citizen of New York"
+    - role: "Replacement Performer"
+      name: "Allan Sobek"
+      person_id: "3716"
+      character: "Citizen of New York"
+    - role: "Replacement Performer"
+      name: "Jimmy Roddy"
+      person_id: "55696"
+      character: "Citizen of New York"
+    - role: "Replacement Performer"
+      name: "Lee Hooper"
+      person_id: "65631"
+      character: "Citizen of New York"
+    - role: "Replacement Performer"
+      name: "Marcel Gamboa"
+      person_id: "72080"
+      character: "Citizen of New York"
+    - role: "Replacement Performer"
+      name: "Marilyn Hamilton"
+      person_id: "73837"
+      character: "Citizen of New York"
+    - role: "Replacement Performer"
+      name: "Michael Serrecchia"
+      person_id: "79162"
+      character: "Citizen of New York"
+    - role: "Replacement Performer"
+      name: "Barbara Monte Britton"
+      person_id: "8330"
+      character: "Citizen of New York"
+    - role: "Replacement Performer"
+      name: "Pamela Blair"
+      person_id: "86612"
+      character: "Citizen of New York"
+    - role: "Replacement Performer"
+      name: "Richard Christopher"
+      person_id: "92597"
+      character: "Citizen of New York"
+    - role: "Replacement Performer"
+      name: "Scott Stevensen"
+      person_id: "99067"
+      character: "Citizen of New York"
+    - role: "Replacement Performer"
+      name: "Keith Simmons"
+      person_id: "pbp-keithsimmons"
+      character: "Citizen of New York"
+    - role: "Replacement Performer"
+      name: "Richard Bayne"
+      person_id: "pbp-richardbayne"
+      character: "Citizen of New York"
+    - role: "Replacement Performer"
+      name: "Frank Newell"
+      person_id: "35808"
+      character: "Citizen of New York; David"
+    - role: "Replacement Performer"
+      name: "Frolic Taylor"
+      person_id: "pbp-frolictaylor"
+      character: "Citizen of New York; Nurse"
+    - role: "Replacement Performer"
+      name: "Kenneth Carr"
+      person_id: "63307"
+      character: "Citizen of New York; Oscar"
+    - role: "Replacement Performer"
+      name: "Nicolas Coster"
+      person_id: "84758"
+      character: "Jerry Ryan"
+    - role: "Replacement Performer"
+      name: "John Gavin"
+      person_id: "pbp-johngavin"
+      character: "Jerry Ryan"
+    - role: "Replacement Performer"
+      name: "John V. Lindsay"
+      person_id: "pbp-johnvlindsay"
+      character: "Jerry Ryan"
+    - role: "Replacement Performer"
+      name: "David Craig Moskin"
+      person_id: "21642"
+      character: "Julio Gonzales"
 box_office:
   source: null
   first_week: null
@@ -513,19 +815,14 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -546,7 +843,7 @@ sources:
 
 # Seesaw
 
-*Original musical · opened 18 March 1973 at the Fisher Theatre, Detroit*
+*Original musical · opened 18 March 1973 at the Uris Theatre, New York*
 
 ## Summary
 
@@ -558,26 +855,24 @@ Based on the William Gibson play Two for the Seesaw, the plot focuses on a brief
 | Field | Value |
 | --- | --- |
 | Opened | 1973-03-18 |
-| Previewed from | — |
+| Previewed from | 1973-02-19 |
+| Previews | unknown |
 | Closed | 1973-12-08 |
 | Performances | 296 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Uris Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Fisher Theatre | Detroit | 1973-03-18 | 1973-12-08 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| Armando Gonzales; Citizen of New York | Felix Greco |
 | Citizen of New York | Steve Anthony |
 | Citizen of New York | T Michael Reed |
 | Citizen of New York | Terry Deck |
@@ -605,9 +900,18 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Citizen of New York | Mitzi Hamilton |
 | Citizen of New York | Orrin Reiley |
 | Citizen of New York | Patti D'Beck |
+| Citizen of New York | Crissy Wilzak |
+| Citizen of New York; Dentist | Tom Urich |
+| Citizen of New York; Ethel | Cathy Brewer Moore |
+| Citizen of New York; Loida Gonzales | Loida Santos |
+| Citizen of New York; Nurse | Judy McCauley |
+| Citizen of New York; Oscar | Gerry O'Hara |
+| Citizen of New York; Tess | Amanda McBroom |
 | David | Tommy Tune |
 | Dentist | Tom Urich |
+| Gittel Mosca | Michele Lee |
 | Gittel Mosca | Patti Karr |
+| Jerry Ryan | Ken Howard |
 | Jerry Ryan | "i" Ken Howard |
 | Julio Gonzales | Giancarlo Esposito |
 | Loida Gonzales | Loida Iglesias |
@@ -616,18 +920,56 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Merel Poloway |
 | Performer | Michele Lee |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Sophie | Cecelia Norfleet |
 | Sparkle | LaMonté Peterson |
+| Unnamed role | Joshie Jo Armstead |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gittel Mosca | Patti Karr | Understudy/Swing |
+| Julio Gonzales; Sophie | Judy Gibson | Understudy/Swing |
+| Swing | Jerry Yoder | Understudy/Swing |
+| Swing | Merel Poloway | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baby Ballerina | Baayork Lee | Replacement Performer |
+| Citizen of New York | Chuck Beard | Replacement Performer |
+| Citizen of New York | Debra Lyman | Replacement Performer |
+| Citizen of New York | Allan Sobek | Replacement Performer |
+| Citizen of New York | Jimmy Roddy | Replacement Performer |
+| Citizen of New York | Lee Hooper | Replacement Performer |
+| Citizen of New York | Marcel Gamboa | Replacement Performer |
+| Citizen of New York | Marilyn Hamilton | Replacement Performer |
+| Citizen of New York | Michael Serrecchia | Replacement Performer |
+| Citizen of New York | Barbara Monte Britton | Replacement Performer |
+| Citizen of New York | Pamela Blair | Replacement Performer |
+| Citizen of New York | Richard Christopher | Replacement Performer |
+| Citizen of New York | Scott Stevensen | Replacement Performer |
+| Citizen of New York | Keith Simmons | Replacement Performer |
+| Citizen of New York | Richard Bayne | Replacement Performer |
+| Citizen of New York; David | Frank Newell | Replacement Performer |
+| Citizen of New York; Nurse | Frolic Taylor | Replacement Performer |
+| Citizen of New York; Oscar | Kenneth Carr | Replacement Performer |
+| Jerry Ryan | Nicolas Coster | Replacement Performer |
+| Jerry Ryan | John Gavin | Replacement Performer |
+| Jerry Ryan | John V. Lindsay | Replacement Performer |
+| Julio Gonzales | David Craig Moskin | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Skip Redwine |
+| Music Orchestrations | Larry Fallon |
+| Musical Director | Donald Pippin |
+| Vocal Arrangements | Donald Pippin |
 | composer | Cy Coleman |
 | dance music arranger | David Spangler |
 | lyricist | Dorothy Fields |
@@ -638,6 +980,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Bob Avian, Tommy Tune |
+| Choreographer | Michael Bennett |
+| Co - Choreographer | Grover Dale |
+| Director | Michael Bennett |
 | assistant to the director | Robert Peitscher |
 | associate choreographer | Tommy Tune |
 | choreographer | Michael Bennett |
@@ -647,6 +993,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | John Kasarda |
+| Costume Design | Ann Roth |
+| Hairstyles | Ernest Adler |
+| Lighting Design | Jules Fisher |
+| Projection System Devised by | Jules Fisher Associates |
+| Scenic Design | Robin Wagner |
+| Sound Design | Bob Ring, Dick Maitland, Jack Shearing, Lou Gonzales |
 | assistant scenic designer | John Kasarda |
 | costume designer | Ann Roth |
 | lighting designer | Jules Fisher |
@@ -657,6 +1010,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Company Manager | Max Allentuck |
+| General Manager | Philip Adler |
+| Press Representative | Bill Doll &amp; Company, Inc., Dick Williams, Virginia Holden |
+| Producer | George M. Steinbrenner III, James M Nederlander, Joseph Kipness, Lawrence Kasha, Lorin E Price |
 | advertising | Mike Mones |
 | company manager | Max Allentuck |
 | general manager | Phil Adler |
@@ -667,6 +1025,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gerry O'Hara |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | Marc B Weiss, Nicholas Russiyan, Tony Manzi |
 | assistant stage manager | Gerry O'Hara |
 | production stage manager | Robert L Borod |
 | stage manager | Marc B Weiss |
@@ -679,6 +1040,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play <i>Two for the Seesaw</i> by | William Gibson |
+| Book | Michael Bennett |
+| Dance Arrangement supervision | Cy Coleman |
+| Dance Arrangements | Cy Coleman, Elman Anderson, Marvin Hamlisch |
+| Dance Captain | Baayork Lee |
+| Lyrics | Dorothy Fields |
+| Media Designs and Photography | Sheppard Kerman |
+| Music | Cy Coleman |
+| Music Preparation | John Mical |
+| Musical Contractor | Felix Giglio |
+| Photographer | Bert Andrews |
+| Production Associate | Charlotte Dicker |
 | assistant to miss roth | Robert Pusilo |
 | assistant to mr. dale | Anita Morris |
 | assistant to mr. fisher | Maxine Glorsky |
@@ -721,17 +1094,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

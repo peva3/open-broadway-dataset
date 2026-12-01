@@ -521,6 +521,7 @@ The Pirates of Penzance was the fifth Gilbert and …
 | --- | --- |
 | Opened | 1981-01-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1982-11-28 |
 | Performances | 787 |
 | Intermissions | 1 |
@@ -574,6 +575,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

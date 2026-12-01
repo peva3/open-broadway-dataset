@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-10-13"
-  closing: null
+  closing: "1931-11-07"
 counts:
   previews: null
   performances: 31
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1931-10-13"
-      end: null
+      end: "1931-11-07"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gladys; Miss Moggs"
+      performer: "Lillian Bronson"
+      person_id: "67297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Plumtree; Mr. McGowan"
+      performer: "John Hoyt"
+      person_id: "57761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Fisher; Mr. A. Tellworthy"
+      performer: "Fothringham Lysons"
+      person_id: "pbp-fothringhamlysons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard"
+      performer: "Edwin Mills"
+      person_id: "76450"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +199,18 @@ people:
       role: "director (staging)"
       name: "Leslie Banks"
       person_id: "66648"
+    - department: "direction"
+      role: "Staging"
+      name: "Leslie Banks"
+      person_id: "66648"
   producers:
     - role: "producer"
+      name: "Joseph Verner Reed"
+      person_id: "60079"
+    - role: "Producer"
+      name: "Kenneth MacGowan"
+      person_id: "63397"
+    - role: "Producer"
       name: "Joseph Verner Reed"
       person_id: "60079"
   crew: []
@@ -210,7 +248,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -250,12 +287,13 @@ Its original run at St Martin's Theatre in London's West End ran for 123 perform
 | --- | --- |
 | Opened | 1931-10-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-07 |
 | Performances | 31 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -270,9 +308,12 @@ No pre-Broadway engagement recorded.
 | Carmen Bracegirdle | Paula Bauersmith |
 | Celila Hardman | Vera Allen |
 | Dr. Fisher | A. C. Fothringham Lysons |
+| Dr. Fisher; Mr. A. Tellworthy | Fothringham Lysons |
 | Dr. Plumtree | John Hoysradt |
+| Dr. Plumtree; Mr. McGowan | John Hoyt |
 | Duckitt | Charles Edsale |
 | Gladys | Lillian Bronson |
+| Gladys; Miss Moggs | Lillian Bronson |
 | Jack Crabb | Alfred Flanders |
 | Leila Perrett | Peggy Hovenden |
 | Mr. Featherstone | Harry Sothern |
@@ -281,6 +322,7 @@ No pre-Broadway engagement recorded.
 | Nigel | Leslie Banks |
 | Philip Downes | Nigel Bruce |
 | Porteous | Joaquin Souther |
+| Richard | Edwin Mills |
 | Richard | Edwin Mills |
 | Steven | Leonard Mudie |
 | Tommy | Warren Mills |
@@ -291,6 +333,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -299,6 +345,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leslie Banks |
 | director (staging) | Leslie Banks |
 
 ## Design
@@ -309,6 +356,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph Verner Reed, Kenneth MacGowan |
 | producer | Joseph Verner Reed |
 
 ## Stage Crew
@@ -323,6 +371,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ronald Jeans |
 | playwright | Ronald Jeans |
 
 ## Box Office
@@ -343,7 +392,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-05-02"
-  closing: null
+  closing: "1932-06-01"
 counts:
   previews: null
   performances: 56
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1932-05-02"
-      end: null
+      end: "1932-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -87,8 +87,15 @@ people:
       role: "director (staging)"
       name: "Clifford Brooke"
       person_id: "19059"
+    - department: "direction"
+      role: "Staging"
+      name: "Clifford Brooke"
+      person_id: "19059"
   producers:
     - role: "producer"
+      name: "Edwal Productions Company"
+      person_id: "27634"
+    - role: "Producer"
       name: "Edwal Productions Company"
       person_id: "27634"
   crew: []
@@ -126,7 +133,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -166,12 +172,13 @@ Its initial run lasted for 77 performances at the Apollo Theatre in the West End
 | --- | --- |
 | Opened | 1932-05-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-06-01 |
 | Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -195,6 +202,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -203,6 +214,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clifford Brooke |
 | director (staging) | Clifford Brooke |
 
 ## Design
@@ -213,6 +225,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edwal Productions Company |
 | producer | Edwal Productions Company |
 
 ## Stage Crew
@@ -227,6 +240,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edgar Wallace |
 | playwright | Edgar Wallace |
 
 ## Box Office
@@ -247,7 +261,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

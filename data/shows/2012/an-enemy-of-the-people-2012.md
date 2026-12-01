@@ -13,8 +13,8 @@ dates:
   opening: "2012-09-27"
   closing: "2012-11-18"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 59
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -128,7 +128,58 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Captain Horster"
+      performer: "Randall Newsome"
+      person_id: "91299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morten Kiil"
+      performer: "Michael Siberry"
+      person_id: "79178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Drunk"
+      performer: "John Robert Tillotson"
+      person_id: "58445"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Captain Horster; Hovstad; The Drunk"
+      performer: "Mike Boland"
+      person_id: "79571"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine Stockmann; Petra Stockmann"
+      performer: "Victoria Frings"
+      person_id: "107281"
+      covers: null
+      start: null
+      end: null
+    - character: "Billing; Townspeople"
+      performer: "Andrew Hovelson"
+      person_id: "4720"
+      covers: null
+      start: null
+      end: null
+    - character: "Aslaksen; Morten Kiil"
+      performer: "John Robert Tillotson"
+      person_id: "58445"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Thomas Stockmann"
+      performer: "Ray Virta"
+      person_id: "91643"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -144,6 +195,42 @@ people:
       role: "fight director"
       name: "J David Brimmer"
       person_id: "49359"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Alexander Greenfield"
+      person_id: "2630"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J David Brimmer"
+      person_id: "49359"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
     - department: "design"
       role: "lighting designer"
       name: "Ben Stanton"
@@ -160,10 +247,74 @@ people:
       role: "hair & wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Cole McCarty"
+      person_id: "pbp-colemccarty"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "MTC Artistic Line Producer"
+      name: "Lisa McNulty"
+      person_id: "68030"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "MTC Artistic Producer"
+      name: "Mandy Greenfield"
+      person_id: "71853"
   crew:
     - role: "stage manager"
       name: "Carlos Maisonet"
@@ -171,6 +322,18 @@ people:
     - role: "production stage manager"
       name: "Winnie Y Lok"
       person_id: "112024"
+    - role: "MTC Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "MTC Associate Production Manager"
+      name: "Bethany Weinstein Stewert"
+      person_id: "pbp-bethanyweinsteinstewert"
+    - role: "Production Stage Manager"
+      name: "Winnie Y Lok"
+      person_id: "112024"
+    - role: "Stage Manager"
+      name: "Carlos Maisonet"
+      person_id: "14519"
   orchestra: []
   replacements: []
 box_office:
@@ -256,10 +419,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -298,8 +459,9 @@ Set against the backdrop of a community grappling with economic and environmenta
 | --- | --- |
 | Opened | 2012-09-27 |
 | Previewed from | 2012-09-04 |
+| Previews | 26 |
 | Closed | 2012-11-18 |
-| Performances | unknown |
+| Performances | 59 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -315,13 +477,16 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aslaksen | Gerry Bamman |
 | Billing | James Waterston |
+| Captain Horster | Randall Newsome |
 | Catherine Stockmann | Kathleen McNenny |
 | Dr. Thomas Stockmann | Boyd Gaines |
 | Horster | Randall Newsome |
 | Hovstad | John Procaccino |
+| Morten Kiil | Michael Siberry |
 | Morton Kill | Michael Siberry |
 | Peter Stockmann | Richard Thomas |
 | Petra Stockmann | Maïté Alina |
+| The Drunk | John Robert Tillotson |
 | Townsperson | Victoria Frings |
 | Townsperson | Andrew Hovelson |
 | Townsperson | John Robert Tillotson |
@@ -332,7 +497,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aslaksen; Morten Kiil | John Robert Tillotson | Understudy/Swing |
+| Billing; Townspeople | Andrew Hovelson | Understudy/Swing |
+| Captain Horster; Hovstad; The Drunk | Mike Boland | Understudy/Swing |
+| Catherine Stockmann; Petra Stockmann | Victoria Frings | Understudy/Swing |
+| Dr. Thomas Stockmann | Ray Virta | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -344,6 +519,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Alexander Greenfield |
+| Director | Doug Hughes |
+| Fight Director | J David Brimmer |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | director | Doug Hughes |
 | fight director | J David Brimmer |
 
@@ -351,6 +535,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Cole McCarty, David Newell, Patrick Bevilacqua, Ryan Park |
+| Assistant Lighting Designer | Ken Elliott |
+| Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | Catherine Zuber |
+| Hair & Wig Design | Tom Watson |
+| Lighting Design | Ben Stanton |
+| Make-Up Design | Angelina Avallone |
+| Original Music & Sound Design | David Van+Tieghem |
+| Scenic Design | John Lee Beatty |
 | costume designer | Catherine Zuber |
 | hair & wig designer | Tom Watson |
 | lighting designer | Ben Stanton |
@@ -360,12 +554,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Erin Moeller |
+| General Press Representative | Aperture Public Relations |
+| MTC Artistic Line Producer | Lisa McNulty |
+| MTC Artistic Producer | Mandy Greenfield |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Producer | Manhattan+Theatre+Club |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| MTC Associate Production Manager | Bethany Weinstein Stewert |
+| MTC Production Manager | Joshua Helman |
+| Production Stage Manager | Winnie Y Lok |
+| Stage Manager | Carlos Maisonet |
 | production stage manager | Winnie Y Lok |
 | stage manager | Carlos Maisonet |
 
@@ -377,6 +585,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Rebecca Lenkiewicz |
+| Literal Translation | Charlotte Barslund |
+| Playwright | Henrik Ibsen |
+| Production Dramaturg | Mark Bly |
+| Production Photographer | Joan Marcus |
+| Production support provided by | Alfred P. Sloan Foundation |
+| This version was commissioned and first produced by | Arcola Theatre |
 | adaptor | Rebecca Lenkiewicz |
 | henrik ibsen (source material) | Group |
 | playwright (new version) | Rebecca Lenkiewicz |
@@ -412,14 +627,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

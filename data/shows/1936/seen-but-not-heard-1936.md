@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-09-17"
-  closing: null
+  closing: "1936-11-07"
 counts:
   previews: null
   performances: 60
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1936-09-17"
-      end: null
+      end: "1936-11-07"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Duke Winthrop"
+      performer: "Frankie Thomas"
+      person_id: "pbp-frankiethomas"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +150,16 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
       name: "John Root"
       person_id: "58457"
   producers:
@@ -154,6 +169,12 @@ people:
     - role: "producer (in association with)"
       name: "Inc. International Productions"
       person_id: "48313"
+    - role: "Producer"
+      name: "DA Doran"
+      person_id: "20384"
+    - role: "Associated Producer"
+      name: "International Productions, Inc."
+      person_id: "pbp-internationalproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -190,7 +211,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,12 +240,13 @@ sources:
 | --- | --- |
 | Opened | 1936-09-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-11-07 |
 | Performances | 60 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -239,6 +260,7 @@ No pre-Broadway engagement recorded.
 | Celia Winthrop | Ann Winslow |
 | Dr. Paley | Dean Raymond |
 | Duke Winthrop | Frank M. Thomas Jr. |
+| Duke Winthrop | Frankie Thomas |
 | Elizabeth Winthrop | Anne Baxter |
 | Harriett | Grace Fox |
 | Jeffreys | Ralph Theodore |
@@ -257,6 +279,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -265,18 +291,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | International Productions, Inc. |
+| Producer | DA Doran |
 | producer | DA Doran |
 | producer (in association with) | Inc. International Productions |
 
@@ -292,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Marie Baumer, Martin Berkeley |
 | playwright | Martin Berkeley |
 
 ## Box Office
@@ -312,7 +343,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

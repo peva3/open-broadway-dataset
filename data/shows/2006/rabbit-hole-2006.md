@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-01-12"
   opening: "2006-02-02"
   closing: "2006-04-09"
 counts:
-  previews: null
+  previews: 23
   performances: 77
   intermissions: 1
 runtime_minutes: null
@@ -86,7 +86,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Nat"
+      performer: "Cynthia Darlow"
+      person_id: "20195"
+      covers: null
+      start: null
+      end: null
+    - character: "Jason"
+      performer: "Troy Deutsch"
+      person_id: "106228"
+      covers: null
+      start: null
+      end: null
+    - character: "Becca; Izzy"
+      performer: "Erika Rolfsrud"
+      person_id: "31361"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -114,6 +132,46 @@ people:
       role: "mtc director of artistic development"
       name: "Paige Evans"
       person_id: "86564"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "MTC Technical Director"
+      name: "William Mohney"
+      person_id: "pbp-williammohney"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Casting Director"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Director of Artistic Production"
+      name: "Michael Bush"
+      person_id: "78508"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
     - department: "design"
       role: "lighting designer"
       name: "Christopher Akerlind"
@@ -138,10 +196,52 @@ people:
       role: "assistant costume designer"
       name: "Suzanne Chesney"
       person_id: "102317"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Suzanne Chesney"
+      person_id: "102317"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michael Spadaro"
+      person_id: "pbp-michaelspadaro"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ryan Rumery"
+      person_id: "97556"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
   crew:
     - role: "stage manager"
       name: "Bruce A Hoover"
@@ -152,6 +252,15 @@ people:
     - role: "mtc production manager"
       name: "Ryan McMahon"
       person_id: "97548"
+    - role: "MTC Production Manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
   orchestra: []
   replacements: []
 box_office:
@@ -279,7 +388,7 @@ awards:
     result: "nominated"
     recipient: "Daniel Sullivan"
     recipient_type: "person"
-    person_id: null
+    person_id: "21069"
     productions:
       - "Rabbit Hole"
     production_ids:
@@ -322,11 +431,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -366,7 +472,8 @@ The play deals with how family members survive a major loss and includes comedy 
 | Field | Value |
 | --- | --- |
 | Opened | 2006-02-02 |
-| Previewed from | — |
+| Previewed from | 2006-01-12 |
+| Previews | 23 |
 | Closed | 2006-04-09 |
 | Performances | 77 |
 | Intermissions | 1 |
@@ -395,7 +502,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Becca; Izzy | Erika Rolfsrud | Understudy/Swing |
+| Jason | Troy Deutsch | Understudy/Swing |
+| Nat | Cynthia Darlow | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -407,6 +522,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Sullivan |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Casting Director | David Caparelliotis |
+| MTC Director of Artistic Development | Paige Evans |
+| MTC Director of Artistic Operations | Mandy Greenfield |
+| MTC Director of Artistic Production | Michael Bush |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Jill Turner Lloyd |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Technical Director | William Mohney |
 | mtc director of artistic development | Paige Evans |
 | mtc director of artistic operations | Mandy Greenfield |
 | mtc director of artistic production | Michael Bush |
@@ -417,6 +542,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Suzanne Chesney |
+| Assistant Lighting Designer | Michael Spadaro |
+| Assistant Scenic Designer | Yoshinori Tanokura |
+| Assistant Sound Designer | Ryan Rumery |
+| Associate Scenic Designer | Eric Renschler |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Christopher Akerlind |
+| Original Music and Sound Design | John Gromada |
+| Scenic Design | John Lee Beatty |
 | assistant costume designer | Suzanne Chesney |
 | assistant lighting designer | Michael J Spadaro |
 | assistant sound designer | Ryan Rumery |
@@ -428,6 +562,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Seth Shepsle |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Marketing Consultant | TMG - The Marketing Group |
+| Press Representative | Aaron Meier, Chris Boneau, Heath Schwartz, Jim Byk |
+| Producer | Manhattan+Theatre+Club |
 | advertising | Inc. Spotco |
 | casting | Nancy Piccione |
 | company manager | Denise Cooper |
@@ -441,6 +584,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Production Manager | Ryan McMahon |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Bruce A Hoover |
 | mtc production manager | Ryan McMahon |
 | production stage manager | Roy Harris |
 | stage manager | Bruce A Hoover |
@@ -453,6 +599,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Originally Commissioned by | South Coast Repertory |
+| Photographer | Joan Marcus |
+| Playwright | David Lindsay Abaire |
 | dialect coach | Deborah Hecht |
 | playwright | David Lindsay Abaire |
 | production photographer | Joan Marcus |
@@ -498,14 +648,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

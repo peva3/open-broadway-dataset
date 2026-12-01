@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1973-12-03"
       end: "1973-12-23"
@@ -70,6 +70,14 @@ people:
       role: "choreographer"
       name: "Michael Bennett"
       person_id: "78460"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Andre De Shields"
+      person_id: "4528"
     - department: "design"
       role: "lighting designer"
       name: "John Tedesco"
@@ -82,6 +90,18 @@ people:
       role: "costume designer"
       name: "Robert De Mora"
       person_id: "93968"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Mason"
+      person_id: "92963"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert De Mora"
+      person_id: "93968"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Tedesco"
+      person_id: "58670"
   producers:
     - role: "producer"
       name: "Aaron Russo"
@@ -89,6 +109,9 @@ people:
     - role: "producer (in association with)"
       name: "Ron Delsener"
       person_id: "95614"
+    - role: "Producer"
+      name: "Aaron Russo"
+      person_id: "499"
   crew: []
   orchestra: []
   replacements: []
@@ -146,7 +169,7 @@ sources:
 
 # Bette Midler
 
-*Original concert · opened 03 December 1973 at the Palace Theatre (Broadway), New York*
+*Original concert · opened 03 December 1973 at the Palace Theatre, New York*
 
 ## Run
 
@@ -154,11 +177,12 @@ sources:
 | --- | --- |
 | Opened | 1973-12-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1973-12-23 |
 | Performances | 19 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -180,6 +204,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -190,12 +218,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Andre De Shields, Michael Bennett |
 | choreographer | Michael Bennett |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert De Mora |
+| Lighting Design | John Tedesco |
+| Scenic Design | Richard Mason |
 | costume designer | Robert De Mora |
 | lighting designer | John Tedesco |
 | scenic designer | Richard Mason |
@@ -204,6 +236,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Aaron Russo |
 | producer | Aaron Russo |
 | producer (in association with) | Ron Delsener |
 
@@ -217,7 +250,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced in association with | Ron Delsener |
 
 ## Box Office
 

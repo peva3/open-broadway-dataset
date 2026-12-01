@@ -310,12 +310,86 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Bailiff; The Headmaster"
+      performer: "Ronald Alexander"
+      person_id: "95721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Military Aide; The Stage Manager"
+      performer: "Carl Judd"
+      person_id: "14315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman; A Radio Announcer"
+      performer: "Kermit Kegley"
+      person_id: "63554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Three Boys; Ray"
+      performer: "Dickie Leone"
+      person_id: "23549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Admiral; The Doorman"
+      performer: "Tom Morrison"
+      person_id: "105524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Angry Man; Another Bailiff; Another Newsreel Man"
+      performer: "Allen Shaw"
+      person_id: "3815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another General; Photographer"
+      performer: "Guy Tano"
+      person_id: "42385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A General; A Judge; The Superintendent"
+      performer: "Frank M Thomas"
+      person_id: "35706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny; One of Three Boys"
+      performer: "Mack Twamley"
+      person_id: "71199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Radio Man; Butts; The Father"
+      performer: "Hugh Williamson"
+      person_id: "47752"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "direction"
+      role: "Staging"
       name: "Moss Hart"
       person_id: "81986"
     - department: "design"
@@ -330,10 +404,32 @@ people:
       role: "lighting designer"
       name: "Leo Kerz"
       person_id: "66098"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bianca Stroock"
+      person_id: "10996"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
   producers:
     - role: "producer"
       name: "Joseph M Hyman"
       person_id: "59794"
+    - role: "Producer"
+      name: "Joseph M Hyman"
+      person_id: "59794"
+    - role: "Producer"
+      name: "Bernard Hart"
+      person_id: "9612"
   crew: []
   orchestra: []
   replacements: []
@@ -399,6 +495,7 @@ sources:
 | --- | --- |
 | Opened | 1946-11-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-03-08 |
 | Performances | 114 |
 | Intermissions | 0 |
@@ -417,19 +514,27 @@ No pre-Broadway engagement recorded.
 | A Beggar | Edward Pegram |
 | A Courtroom Attendant | Raymond Van Sickle |
 | A General | Frank M Thomas |
+| A General; A Judge; The Superintendent | Frank M Thomas |
 | A Marine | Dan Frazer |
 | A Military Aide | Carl Judd |
+| A Military Aide; The Stage Manager | Carl Judd |
 | A Newsreel Man | Frederic de Wilde |
 | A Photographer | Jack Garbutt |
+| A Policeman; A Radio Announcer | Kermit Kegley |
 | A Radio Announcer | Kermit Kegley |
+| A Radio Man; Butts; The Father | Hugh Williamson |
 | A Soldier | Ira Cirker |
 | An Actress | Phyllis Tyler |
 | An Admiral | Tom Morrison |
+| An Admiral; The Doorman | Tom Morrison |
 | An Angry Man | Allen Shaw |
+| An Angry Man; Another Bailiff; Another Newsreel Man | Allen Shaw |
 | Another General | Guy Tano |
+| Another General; Photographer | Guy Tano |
 | Another Photographer | Charles S Dubin |
 | Christopher Blake | Richard Tyler |
 | Johnny | Mack Twamley |
+| Johnny; One of Three Boys | Mack Twamley |
 | Judge Adamson | Robert Harrison |
 | Miss Holly | Peggy Van Fleet |
 | Miss MacIntyre | Kay Loring |
@@ -438,6 +543,7 @@ No pre-Broadway engagement recorded.
 | Mr. Kurlick | Francis De Sales |
 | Mrs. Blake | Martha Sleeper |
 | One of Three Boys | Charles Nevil |
+| One of Three Boys; Ray | Dickie Leone |
 | Photographer | Bill Hoe |
 | Ray | Dickie Leone |
 | Spectator / Passerby | Diane Parker |
@@ -450,6 +556,7 @@ No pre-Broadway engagement recorded.
 | Spectator / Passerby | Lois Harmon |
 | Spectator / Passerby | Maylah Bradford |
 | The Bailiff | Ronald Alexander |
+| The Bailiff; The Headmaster | Ronald Alexander |
 | The Father | Hugh Williamson |
 | The Janitor | Maximilian Schultz |
 | The Mother | Susan Sanderson |
@@ -461,6 +568,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -469,12 +580,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Moss Hart |
 | director (staging) | Moss Hart |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bianca Stroock |
+| Lighting Design | Harry Horner, Leo Kerz |
+| Scenic Design | Harry Horner |
 | costume designer | Bianca Stroock |
 | lighting designer | Leo Kerz |
 | scenic designer | Harry Horner |
@@ -483,6 +598,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bernard Hart, Joseph M Hyman |
 | producer | Joseph M Hyman |
 
 ## Stage Crew
@@ -497,6 +613,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Moss Hart |
 | playwright | Moss Hart |
 
 ## Box Office

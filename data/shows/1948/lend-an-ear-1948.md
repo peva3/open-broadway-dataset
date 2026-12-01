@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1948-12-16"
+      end: "1950-01-21"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "National Theatre"
-        city: "Washington"
-        start: "1948-12-16"
-        end: "1950-01-21"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -226,10 +226,190 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Who Hit Me?\" Singer; Ginger O'Toole; Henry Jones' Mother; Miss Bridey; The Secretary Who Sings; The Tourist"
+      performer: "Yvonne Adair"
+      person_id: "112390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Mathilda; Singer; The Patient"
+      performer: "Anne Renee Anderson"
+      person_id: "5900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Molly O'Reilly\" Dancer; Dancer; Girl; The Girl in \"Friday Dancing Class\"; The Girl in \"Give Your Heart a Chance to Sing\""
+      performer: "Dorothy Babb"
+      person_id: "24845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Three Little Queens of the Silver Screen\" Singer; Girl; Henry Jones' Mother; Mrs. Playgoer; Singer; Te Countess; Wife"
+      performer: "Carol Channing"
+      person_id: "14687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bartender; Alberto; Boy; Chorus; Henry Jones' Friend"
+      performer: "Al Checco"
+      person_id: "1550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Molly O'Reilly\" Dancer; A Boy; Boy; Dancing Class Student; The Boss Who Dances"
+      performer: "Peter Conlow"
+      person_id: "89075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Friday Dancing Class\" Singer; \"Molly O'Reilly\" Singer; \"When Someone You Love Loves You\" Singer; A Boy; Chorus; Singer; The Boy"
+      performer: "Robert Dixon"
+      person_id: "93987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer in \"The Missing Road Company\"; Husband; Larry Van Patten; Mr. Playgoer; Te Count; The Doctor"
+      performer: "William Eythe"
+      person_id: "110575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Class Student"
+      performer: "Nancy Franklin"
+      person_id: "83484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"When Someone You Love Loves You\" Dancer; Chorus; Dancer; Dancing Class Student"
+      performer: "Antoinette Guhlke"
+      person_id: "6302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bartender; Alberto; Husband; Skiddy Tyres"
+      performer: "George Hall"
+      person_id: "38858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Friday Dancing Class\" Singer; \"I'm on the Lookout\" Singer; \"Molly O'Reilly\" Singer; \"When Someone You Love Loves You\" Singer; Rosalie; Singer"
+      performer: "Gloria Hamilton"
+      person_id: "41075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Boy; Chorus; Dancing Class Student; Henry Jones' Friend; Policeman; The Boss Who Dances; The Boy"
+      performer: "Robert Herget"
+      person_id: "pbp-robertherget"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Friday Dancing Class\" Singer; \"Molly O'Reilly\" Singer; Chorus; Singer"
+      performer: "Beverly Hosier"
+      person_id: "10936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Ballade\" Singer; \"Three Little Queens of the Silver Screen\" Singer; Chorus; Girl; Mathilda; Miss Bridey; The Patient"
+      performer: "Jenny Lou Law"
+      person_id: "54664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Friday Dancing Class\" Singer; \"Molly O'Reilly\" Singer; A Boy; Announcer in \"All the World's\"; Announcer in \"The Missing Road Company\"; Boy; Singer; The Boss Who Dictates; The Boy; The Travel Agent"
+      performer: "Arthur Maxwell"
+      person_id: "7178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Boss Who Dances; Boy; Chorus; Dancing Class Student"
+      performer: "Tommy Morton"
+      person_id: "105753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Boss Who Dances; Dancer; Dancing Class Student"
+      performer: "Gene Nelson"
+      person_id: "37999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Boss Who Dances; A Boy; Boy; Dancer; Henry Jones"
+      performer: "Bob Scheerer"
+      person_id: "12141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"When Someone You Love Loves You\" Dancer; \"Who Hit Me?\" Dancer; Dancing Class Student; The Boss Who Dances"
+      performer: "William Skipper"
+      person_id: "111509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Friday Dancing Class\" Singer; \"Molly O'Reilly\" Singer; Chorus; Singer"
+      performer: "Jeanine Smith"
+      person_id: "53920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Three Little Queens of the Silver Screen\" Singer; Chorus; Dancing Class Student; Girl; Singer; The Nurse"
+      performer: "Lee Stacy"
+      person_id: "65737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Friday Dancing Class\" Singer; \"Molly O'Reilly\" Singer; Policeman; Singer"
+      performer: "Larry Stewart"
+      person_id: "64808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancing Class Student; Henry Jones' Friend; Skiddy Tyres"
+      performer: "Bill Woods"
+      person_id: "11325"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "George Bauer"
+      person_id: "pbp-georgebauer"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Clare Grundman"
+      person_id: "18568"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Dorothea Freitag"
+      person_id: "24805"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Gower Champion"
@@ -238,11 +418,44 @@ people:
       role: "assistant to the choreographer"
       name: "Marge Champion"
       person_id: "72749"
+    - department: "direction"
+      role: "Director"
+      name: "Hal Gerson"
+      person_id: "42889"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Marge Champion"
+      person_id: "72749"
     - department: "design"
       role: "lighting designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+  producers:
+    - role: "Producer"
+      name: "William R Katzell"
+      person_id: "111355"
+    - role: "Producer"
+      name: "Franklin Gilbert"
+      person_id: "pbp-franklingilbert"
+    - role: "Producer"
+      name: "William Eythe"
+      person_id: "110575"
   crew:
     - role: "production stage manager"
       name: "David Kanter"
@@ -250,6 +463,21 @@ people:
     - role: "stage manager"
       name: "Raymond Thomas"
       person_id: "91809"
+    - role: "Production Stage Manager"
+      name: "David Kanter"
+      person_id: "21898"
+    - role: "Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Assistant Stage Manager"
+      name: "Raymond Thomas"
+      person_id: "91809"
+    - role: "Stage Manager"
+      name: "Raymond Thomas"
+      person_id: "91809"
+    - role: "Assistant Stage Manager"
+      name: "Hal Hackett"
+      person_id: "42896"
   orchestra: []
   replacements: []
 box_office:
@@ -296,19 +524,16 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -329,7 +554,7 @@ sources:
 
 # Lend an Ear
 
-*Original revue · opened 16 December 1948 at the National Theatre, Washington*
+*Original revue · opened 16 December 1948 at the National Theatre, New York*
 
 ## Summary
 
@@ -341,39 +566,60 @@ Lend an Ear is a musical revue with a book, music, and lyrics by Charles Gaynor 
 | --- | --- |
 | Opened | 1948-12-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-01-21 |
 | Performances | 460 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | National Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| National Theatre | Washington | 1948-12-16 | 1950-01-21 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| "Ballade" Singer; "Three Little Queens of the Silver Screen" Singer; Chorus; Girl; Mathilda; Miss Bridey; The Patient | Jenny Lou Law |
 | "Friday Dancing Class" Singer | Robert Dixon |
+| "Friday Dancing Class" Singer; "I'm on the Lookout" Singer; "Molly O'Reilly" Singer; "When Someone You Love Loves You" Singer; Rosalie; Singer | Gloria Hamilton |
+| "Friday Dancing Class" Singer; "Molly O'Reilly" Singer; "When Someone You Love Loves You" Singer; A Boy; Chorus; Singer; The Boy | Robert Dixon |
+| "Friday Dancing Class" Singer; "Molly O'Reilly" Singer; A Boy; Announcer in "All the World's"; Announcer in "The Missing Road Company"; Boy; Singer; The Boss Who Dictates; The Boy; The Travel Agent | Arthur Maxwell |
+| "Friday Dancing Class" Singer; "Molly O'Reilly" Singer; Chorus; Singer | Beverly Hosier |
+| "Friday Dancing Class" Singer; "Molly O'Reilly" Singer; Chorus; Singer | Jeanine Smith |
+| "Friday Dancing Class" Singer; "Molly O'Reilly" Singer; Policeman; Singer | Larry Stewart |
 | "Molly O'Reilly" Dancer | Dorothy Babb |
 | "Molly O'Reilly" Dancer | Peter Conlow |
+| "Molly O'Reilly" Dancer; A Boy; Boy; Dancing Class Student; The Boss Who Dances | Peter Conlow |
+| "Molly O'Reilly" Dancer; Dancer; Girl; The Girl in "Friday Dancing Class"; The Girl in "Give Your Heart a Chance to Sing" | Dorothy Babb |
 | "Molly O'Reilly" Singer | Gloria Hamilton |
+| "Three Little Queens of the Silver Screen" Singer; Chorus; Dancing Class Student; Girl; Singer; The Nurse | Lee Stacy |
+| "Three Little Queens of the Silver Screen" Singer; Girl; Henry Jones' Mother; Mrs. Playgoer; Singer; Te Countess; Wife | Carol Channing |
+| "When Someone You Love Loves You" Dancer; "Who Hit Me?" Dancer; Dancing Class Student; The Boss Who Dances | William Skipper |
+| "When Someone You Love Loves You" Dancer; Chorus; Dancer; Dancing Class Student | Antoinette Guhlke |
 | "Who Hit Me?" Dancer | William Skipper |
+| "Who Hit Me?" Singer; Ginger O'Toole; Henry Jones' Mother; Miss Bridey; The Secretary Who Sings; The Tourist | Yvonne Adair |
 | A Bartender | George Hall |
+| A Bartender; Alberto; Boy; Chorus; Henry Jones' Friend | Al Checco |
+| A Bartender; Alberto; Husband; Skiddy Tyres | George Hall |
 | A Boss Who Dances | Bob Scheerer |
+| A Boss Who Dances; A Boy; Boy; Dancer; Henry Jones | Bob Scheerer |
+| A Boss Who Dances; Boy; Chorus; Dancing Class Student | Tommy Morton |
+| A Boss Who Dances; Dancer; Dancing Class Student | Gene Nelson |
+| A Boy; Chorus; Dancing Class Student; Henry Jones' Friend; Policeman; The Boss Who Dances; The Boy | Robert Herget |
 | Announcer in "The Missing Road Company" | Arthur Maxwell |
+| Announcer in "The Missing Road Company"; Husband; Larry Van Patten; Mr. Playgoer; Te Count; The Doctor | William Eythe |
 | Announcer in "Words Without Song" | Hal Hackett |
 | Chorus | Al Checco |
 | Chorus | Lee Stacy |
+| Chorus; Dancing Class Student; Henry Jones' Friend; Skiddy Tyres | Bill Woods |
 | Dancer | Gene Nelson |
 | Dancing Class Student | Betty Low |
+| Dancing Class Student | Nancy Franklin |
 | Girl | Anne Renee Anderson |
+| Girl; Mathilda; Singer; The Patient | Anne Renee Anderson |
 | Henry Jones' Mother | Yvonne Adair |
 | Larry Van Patten | William Eythe |
 | Performer | Tommy Morton |
@@ -395,14 +641,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | George Bauer |
+| Orchestrator | Clare Grundman |
+| Vocal Arrangements | Dorothea Freitag |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographer | Marge Champion |
+| Director | Hal Gerson |
+| Musical Staging | Gower Champion |
 | assistant to the choreographer | Marge Champion |
 | choreographer (musical staging) | Gower Champion |
 
@@ -410,12 +667,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | Raoul Pène+Du+Bois |
+| Scenic Design | Raoul Pène+Du+Bois |
 | lighting designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| General Manager | Michael Goldreyer |
+| General Press Representative | Samuel J Friedman |
+| Press Representative | Harvey B Sabinson |
+| Producer | Franklin Gilbert, William Eythe, William R Katzell |
 | advertising | Fred Golden |
 | general manager | Michael Goldreyer |
 | general press representative | Samuel J Friedman |
@@ -425,6 +690,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Hal Hackett, Raymond Thomas |
+| Production Stage Manager | David Kanter |
+| Stage Manager | Peter Lawrence, Raymond Thomas |
 | production stage manager | David Kanter |
 | stage manager | Raymond Thomas |
 
@@ -436,6 +704,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | George Bauer |
+| Additional Sketches | Joseph Stein, Will Glickman |
+| Book | Charles Gaynor |
+| Duo Pianist | Dorothea Freitag, George Bauer |
+| Lyrics | Charles Gaynor |
+| Music | Charles Gaynor |
+| Orchestra Personnel Manager | Gerald Rudy |
+| Production Coordinator | Frances Deitz |
+| Sketches | Charles Gaynor |
 | bookwriter | Charles Gaynor |
 | orchestra personnel manager | Gerald Rudy |
 | production coordinator | Frances Deitz |
@@ -467,16 +744,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-04-13"
-  closing: null
+  closing: "1932-05-01"
 counts:
   previews: null
   performances: 22
@@ -22,7 +22,7 @@ venues:
     - name: "Avon Theatre"
       city: "New York"
       start: "1932-04-13"
-      end: null
+      end: "1932-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Waiter"
+      performer: "Edward La Roche"
+      person_id: "28061"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,10 +94,20 @@ people:
       role: "director"
       name: "Lester Fuller"
       person_id: "66829"
+    - department: "direction"
+      role: "Director"
+      name: "Lester Fuller"
+      person_id: "66829"
   producers:
     - role: "producer"
       name: "B Franklin Kamsler"
       person_id: "7916"
+    - role: "Producer"
+      name: "Lester Fuller"
+      person_id: "66829"
+    - role: "Producer"
+      name: "B F Kamsler"
+      person_id: "7910"
   crew: []
   orchestra: []
   replacements: []
@@ -127,7 +144,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -157,12 +173,13 @@ sources:
 | --- | --- |
 | Opened | 1932-04-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-05-01 |
 | Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Avon Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -179,12 +196,17 @@ No pre-Broadway engagement recorded.
 | Tigani | J Edward Bromberg |
 | Tito Lanni | Henry Hull |
 | Waiter | Edouard La Roche |
+| Waiter | Edward La Roche |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -194,6 +216,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lester Fuller |
 | director | Lester Fuller |
 
 ## Design
@@ -204,6 +227,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | B F Kamsler, Lester Fuller |
 | producer | B Franklin Kamsler |
 
 ## Stage Crew
@@ -218,6 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Tilton, Paul Hervey Fox |
 | playwright | George Tilton |
 
 ## Box Office
@@ -238,7 +263,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-23"
-  closing: null
+  closing: "1929-04-06"
 counts:
   previews: null
   performances: 191
@@ -22,7 +22,7 @@ venues:
     - name: "44th Street Theatre"
       city: "New York"
       start: "1928-10-23"
-      end: null
+      end: "1929-04-06"
       note: null
   pre_broadway:
     flagged: false
@@ -513,6 +513,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "John Elliott"
+      person_id: "90517"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -525,12 +532,24 @@ people:
       role: "lyricist"
       name: "Harry Ruby"
       person_id: "44357"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gustave Salzer"
+      person_id: "42279"
     - department: "direction"
       role: "director (staging)"
       name: "Oscar Eagle"
       person_id: "86217"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Russell Markert"
+      person_id: "96977"
+    - department: "direction"
+      role: "Staging"
+      name: "Oscar Eagle"
+      person_id: "86217"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Russell Markert"
       person_id: "96977"
     - department: "design"
@@ -541,8 +560,23 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eaves Costume Company"
+      person_id: "26502"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mabel E Johnston"
+      person_id: "70978"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew: []
@@ -580,7 +614,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -620,12 +653,13 @@ The lyrics and music of several songs in Animal Crackers entered the public doma
 | --- | --- |
 | Opened | 1928-10-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-04-06 |
 | Performances | 191 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | 44th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -692,6 +726,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Pat O'Keefe |
 | Ensemble | Patricia Pursley |
 | Ensemble | Preston Lewis |
+| Ensemble | John Elliott |
 | Ensemble | Serrita Lorraine |
 | Grace Carpenter | Bobbie Perkins |
 | Hives | Robert Greig |
@@ -711,10 +746,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gustave Salzer |
 | lyricist | Harry Ruby |
 | musical director | Gus Salzer |
 
@@ -722,6 +762,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Russell Markert |
+| Staging | Oscar Eagle |
 | choreographer (musical staging) | Russell Markert |
 | director (staging) | Oscar Eagle |
 
@@ -729,6 +771,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eaves Costume Company, Mabel E Johnston |
+| Scenic Design | Raymond Sovey |
 | costume designer | Mabel E Johnston |
 | scenic designer | Raymond Sovey |
 
@@ -736,6 +780,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam H Harris |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -750,6 +795,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George S Kaufman, Morrie Ryskind |
+| Lyrics | Bert Kalmar, Harry Ruby |
+| Music | Bert Kalmar, Harry Ruby |
 | bookwriter | Morrie Ryskind |
 
 ## Box Office
@@ -770,7 +818,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

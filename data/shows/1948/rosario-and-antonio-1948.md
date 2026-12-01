@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1948-05-09"
-  closing: null
+  closing: "1948-05-31"
 counts:
   previews: null
   performances: 2
@@ -22,7 +22,7 @@ venues:
     - name: "Adelphi Theatre"
       city: "New York"
       start: "1948-05-09"
-      end: null
+      end: "1948-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -73,7 +73,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -104,12 +103,13 @@ sources:
 | --- | --- |
 | Opened | 1948-05-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1948-05-31 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Adelphi Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -122,6 +122,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -169,7 +173,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

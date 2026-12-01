@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-10-13"
-  closing: null
+  closing: "1936-11-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1936-10-13"
-      end: null
+      end: "1936-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -213,8 +213,16 @@ people:
       role: "director (staging)"
       name: "Alexander Dean"
       person_id: "2606"
+    - department: "direction"
+      role: "Staging"
+      name: "Alexander Dean"
+      person_id: "2606"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -224,6 +232,15 @@ people:
     - role: "producer"
       name: "James R Ullman"
       person_id: "52056"
+    - role: "Producer"
+      name: "James R Ullman"
+      person_id: "52056"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -259,7 +276,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -301,12 +317,13 @@ The Laughing Woman (play), a 1934 British play by Gordon Daviot
 | --- | --- |
 | Opened | 1936-10-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-11-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -348,6 +365,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -356,18 +377,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alexander Dean |
 | director (staging) | Alexander Dean |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, James R Ullman, Lee Shubert |
 | producer | James R Ullman |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -381,7 +405,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Elizabeth Mackintosh |
 
 ## Box Office
 
@@ -401,7 +427,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

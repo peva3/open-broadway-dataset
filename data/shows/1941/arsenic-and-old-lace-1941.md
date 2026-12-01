@@ -128,6 +128,132 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Minnie Dupree"
+      person_id: "80286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Effie Shannon"
+      person_id: "28691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harry Gribbon"
+      person_id: "44006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Herbert Ranson"
+      person_id: "46694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elaine Harper; Elaine Harper"
+      performer: "Helen Brooks"
+      person_id: "45034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Margaret Joyce"
+      person_id: "72485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Solen Burry"
+      person_id: "100488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Collinge"
+      person_id: "86952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laura Hope Crews"
+      person_id: "64931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mortimer"
+      performer: "Allyn Morgan Joslyn"
+      person_id: "3902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric Von Stroheim"
+      person_id: "pbp-ericvonstroheim"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashley Cooper"
+      person_id: "pbp-ashleycooper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gilbert Douglas"
+      person_id: "40469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ross Chetwynd"
+      person_id: "96386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer O'Hara"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Blaine Cordner"
+      person_id: "11686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wallace Acton"
+      person_id: "108807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard S Bishop"
+      person_id: "93109"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,14 +262,32 @@ people:
       role: "director (staging)"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Staging"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "direction"
+      role: "General Stage Director"
+      name: "Walter Wagner"
+      person_id: "109352"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "Howard Lindsay"
       person_id: "47471"
+    - role: "Producer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - role: "Producer"
+      name: "Russel Crouse"
+      person_id: "96912"
   crew:
     - role: "assistant stage manager"
       name: "Gordon Peters"
@@ -151,6 +295,18 @@ people:
     - role: "stage manager"
       name: "Walter Wagner"
       person_id: "109352"
+    - role: "Stage Manager"
+      name: "Walter Wagner"
+      person_id: "109352"
+    - role: "Assistant Stage Manager"
+      name: "Margaret Joyce"
+      person_id: "72485"
+    - role: "Stage Manager"
+      name: "Jean Sincere"
+      person_id: "53752"
+    - role: "Assistant Stage Manager"
+      name: "Gordon Peters"
+      person_id: "41337"
   orchestra: []
   replacements: []
 box_office:
@@ -223,6 +379,7 @@ Of the 12 plays written by Kesselring, Arsenic and Old Lace was by far the most 
 | --- | --- |
 | Opened | 1941-01-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-06-17 |
 | Performances | 1,444 |
 | Intermissions | 0 |
@@ -241,23 +398,45 @@ No pre-Broadway engagement recorded.
 | Abby Brewster | Josephine Hull |
 | Dr. Einstein | Edgar Stehli |
 | Elaine Harper | Helen Brooks |
+| Elaine Harper; Elaine Harper | Helen Brooks |
 | Jonathan Brewster | Boris Karloff |
 | Lieutenant Rooney | Victor Sutherland |
 | Martha Brewster | Jean Adair |
+| Mortimer | Allyn Morgan Joslyn |
 | Mortimer Brewster | Allan Joslyn |
 | Mr. Gibbs | Henry Herbert |
 | Mr. Witherspoon | William Parke |
 | Officer Brophy | John Quigg |
 | Officer Klein | Bruce Gordon |
 | Officer O'Hara | Anthony Ross |
+| Officer O'Hara | Anthony Ross |
 | Teddy Brewster | John Alexander |
 | The Rev. Dr. Harper | Wyrley Birch |
+| Unnamed role | Solen Burry |
+| Unnamed role | Wallace Acton |
+| Unnamed role | Blaine Cordner |
+| Unnamed role | Effie Shannon |
+| Unnamed role | Gilbert Douglas |
+| Unnamed role | Harry Gribbon |
+| Unnamed role | Herbert Ranson |
+| Unnamed role | Laura Hope Crews |
+| Unnamed role | Margaret Joyce |
+| Unnamed role | Minnie Dupree |
+| Unnamed role | Patricia Collinge |
+| Unnamed role | Richard S Bishop |
+| Unnamed role | Ross Chetwynd |
+| Unnamed role | Ashley Cooper |
+| Unnamed role | Eric Von Stroheim |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -267,18 +446,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Director | Walter Wagner |
+| Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Carl Fisher, Herman Bernstein |
+| Press Representative | Peggy Phillips, Richard Maney, Ted Goldsmith |
+| Producer | Howard Lindsay, Russel Crouse |
 | general manager | Carl Fisher |
 | press representative | Peggy Phillips |
 | producer | Howard Lindsay |
@@ -287,6 +472,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gordon Peters, Margaret Joyce |
+| Stage Manager | Jean Sincere, Walter Wagner |
 | assistant stage manager | Gordon Peters |
 | stage manager | Walter Wagner |
 
@@ -296,7 +483,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Joseph O Kesselring |
 
 ## Box Office
 

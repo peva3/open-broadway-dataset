@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-17"
-  closing: null
+  closing: "1928-12-01"
 counts:
   previews: null
   performances: 61
@@ -22,7 +22,7 @@ venues:
     - name: "Liberty Theatre"
       city: "New York"
       start: "1928-10-17"
-      end: null
+      end: "1928-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -254,12 +254,170 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Goof; Pansy"
+      performer: "Audrey Baird"
+      person_id: "7590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivy; The Mistress of Ceremonies"
+      performer: "Betty Brenska"
+      person_id: "10502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brown; Dr. Pugh"
+      performer: "Donald Campbell"
+      person_id: "24198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eph; Harold; A Gigolo"
+      performer: "Douglas R Carter"
+      person_id: "25733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Peel; Queue"
+      performer: "James Coyle"
+      person_id: "51368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black; Mr. Wise; The Count; A Drunken Man"
+      performer: "Edward De Tisne"
+      person_id: "27809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Jones"
+      performer: "Albert Hecht"
+      person_id: "2105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iris; The Dead Woman"
+      performer: "Marion Morehouse"
+      person_id: "74153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bee; Mike"
+      performer: "Hamilton Mott"
+      person_id: "43017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Morn, \"The Professor\""
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Rich; Murphy; The End"
+      performer: "Charles Slattery"
+      person_id: "16988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Dee; Miss Shine; The Hotsy-Totsy Girl; Violet"
+      performer: "Lee Smith"
+      person_id: "65734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Chaser; Rose"
+      performer: "Helen Spring"
+      person_id: "45608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. De Lays; Mr. Smart; Pat"
+      performer: "Frank Sylvester"
+      person_id: "35999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gray; Mr. Smudge"
+      performer: "Robert Vivian"
+      person_id: "94934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Green, the Guard; Mr. Light"
+      performer: "Lyons Wickland"
+      person_id: "70532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "See; White; The Ballad-Singer"
+      performer: "Stanley Zipser"
+      person_id: "100986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Her Maid; One of the Dull Rich"
+      performer: "Edith Babson"
+      person_id: "27000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another One of the Dull Rich"
+      performer: "Miss Ecklund"
+      person_id: "pbp-missecklund"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another One of the Dull Rich"
+      performer: "Miss Griffith"
+      person_id: "pbp-missgriffith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another One of the Dull Rich"
+      performer: "Miss Knapp"
+      person_id: "pbp-missknapp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Dull Rich"
+      performer: "Mackay"
+      person_id: "pbp-mackay"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Richard Boleslavsky"
+      person_id: "92538"
+    - department: "direction"
+      role: "Director"
       name: "Richard Boleslavsky"
       person_id: "92538"
   producers: []
@@ -299,7 +457,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -329,12 +486,13 @@ sources:
 | --- | --- |
 | Opened | 1928-10-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-01 |
 | Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Liberty Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -349,30 +507,52 @@ No pre-Broadway engagement recorded.
 | Another one of the Dull Rich | Ecklund |
 | Another one of the Dull Rich | Griffith |
 | Another one of the Dull Rich | Knapp |
+| Another One of the Dull Rich | Miss Ecklund |
+| Another One of the Dull Rich | Miss Griffith |
+| Another One of the Dull Rich | Miss Knapp |
+| Bee; Mike | Hamilton Mott |
 | Black | Edward De Tisne |
+| Black; Mr. Wise; The Count; A Drunken Man | Edward De Tisne |
 | Brown | Donald Campbell |
+| Brown; Dr. Pugh | Donald Campbell |
 | Carrie Jones | Margaret Wycherly |
 | David Jones | Albert Hayes |
+| David Jones | Albert Hecht |
+| Eph; Harold; A Gigolo | Douglas R Carter |
 | Glory | Catherine Dale Owen |
 | Gray | Robert Vivian |
+| Gray; Mr. Smudge | Robert Vivian |
 | Green, the Guard | Lyons Wickland |
+| Green, the Guard; Mr. Light | Lyons Wickland |
 | Her Chauffeur | Grover Burgess |
 | Her Escort | George Parker |
 | Her Friend | Clara Everett |
+| Her Maid; One of the Dull Rich | Edith Babson |
+| Iris; The Dead Woman | Marion Morehouse |
+| Ivy; The Mistress of Ceremonies | Betty Brenska |
 | John Jones | Donald Meek |
 | Michael Morn, "The Professor" | John D Seymour |
+| Michael Morn, "The Professor" | John Davenport Seymour |
 | Mike | Hamilton Mott |
+| Miss Dee; Miss Shine; The Hotsy-Totsy Girl; Violet | Lee Smith |
+| Miss Goof; Pansy | Audrey Baird |
 | Miss Shine | Lee Smith |
 | Molly Jones | Ruth Nugent |
 | Mr. De Lays | Frank Sylvester |
+| Mr. De Lays; Mr. Smart; Pat | Frank Sylvester |
 | Mr. Moneypenny | Hale Hamilton |
 | Mr. Peel | James Coyle |
+| Mr. Peel; Queue | James Coyle |
 | Mr. Rich | Charles Slattery |
+| Mr. Rich; Murphy; The End | Charles Slattery |
+| Mrs. Chaser; Rose | Helen Spring |
 | One of the Dull Rich | Edith Babson |
 | One of the Dull Rich | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | One of the Dull Rich | Cameron |
+| One of the Dull Rich | Mackay |
 | Pansy | Audrey Baird |
 | Rose | Helen Spring |
+| See; White; The Ballad-Singer | Stanley Zipser |
 | The Ballad-Singer | Stanley Zipser |
 | The Dead Woman | Marion Morehouse |
 | The Mistress of Ceremonies | Betty Brenska |
@@ -383,6 +563,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -391,6 +575,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Boleslavsky |
 | director | Richard Boleslavsky |
 
 ## Design
@@ -413,6 +598,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Channing Pollock |
 | playwright | Channing Pollock |
 
 ## Box Office
@@ -433,7 +619,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

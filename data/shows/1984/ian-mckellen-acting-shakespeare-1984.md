@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-01-17"
   opening: "1984-01-19"
   closing: "1984-02-19"
 counts:
-  previews: null
+  previews: 3
   performances: 37
   intermissions: 0
 runtime_minutes: null
@@ -45,6 +45,10 @@ people:
       role: "lighting designer"
       name: "Charles Bugbee"
       person_id: "16019"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Bugbee"
+      person_id: "16019"
   producers:
     - role: "producer"
       name: "Bonnie Nelson Schwartz"
@@ -52,8 +56,23 @@ people:
     - role: "associate producer"
       name: "Harvey Elliott"
       person_id: "44561"
+    - role: "Associate Producer"
+      name: "Harvey Elliott"
+      person_id: "44561"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Bonnie Nelson Schwartz"
+      person_id: "12439"
+    - role: "Producer"
+      name: "Rebecca Kuehn"
+      person_id: "pbp-rebeccakuehn"
   crew:
     - role: "stage manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
   orchestra: []
@@ -106,7 +125,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -135,7 +153,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1984-01-19 |
-| Previewed from | — |
+| Previewed from | 1984-01-17 |
+| Previews | 3 |
 | Closed | 1984-02-19 |
 | Performances | 37 |
 | Intermissions | 0 |
@@ -159,6 +178,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -171,12 +194,19 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Charles Bugbee |
 | lighting designer | Charles Bugbee |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Harvey Elliott |
+| Company Manager | Harvey Elliott |
+| General Manager | Harvey Elliott |
+| General Press Representative | Arthur Cantor Associates |
+| Producer | Arthur Cantor, Bonnie Nelson Schwartz, Rebecca Kuehn |
 | advertising | Ash  LeDonne |
 | associate producer | Harvey Elliott |
 | general press representative | Arthur Cantor Associates |
@@ -186,6 +216,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Mitchell Erickson |
 | stage manager | Mitchell Erickson |
 
 ## Orchestra
@@ -196,6 +227,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Material from the plays of | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -222,7 +254,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

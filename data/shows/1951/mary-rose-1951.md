@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Playhouse"
       city: "New York"
       start: "1951-03-04"
       end: "1951-03-16"
@@ -87,6 +87,10 @@ people:
       role: "director"
       name: "John Stix"
       person_id: "58612"
+    - department: "direction"
+      role: "Director"
+      name: "John Stix"
+      person_id: "58612"
     - department: "design"
       role: "costume designer"
       name: "Aline Bernstein"
@@ -95,12 +99,29 @@ people:
       role: "scenic designer"
       name: "Jack Landau"
       person_id: "50402"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jack Landau"
+      person_id: "50402"
+    - department: "design"
+      role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
       name: "\"i\" Helen Hayes"
       person_id: "45267"
+    - role: "Producer"
+      name: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
     - role: "production stage manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Production Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
   orchestra: []
@@ -161,7 +182,7 @@ sources:
 
 # Mary Rose
 
-*Revival play · opened 04 March 1951 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 04 March 1951 at the ANTA Playhouse, New York*
 
 ## Summary
 
@@ -173,11 +194,12 @@ Mary Rose is a play by J. M. Barrie, who is best known for Peter Pan. It was fir
 | --- | --- |
 | Opened | 1951-03-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-03-16 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Playhouse, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -202,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,12 +236,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Stix |
 | director | John Stix |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Jack Landau |
 | costume designer | Aline Bernstein |
 | scenic designer | Jack Landau |
 
@@ -223,12 +252,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Helen Hayes, The American National Theatre and Academy |
 | producer | "i" Helen Hayes |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lucia Victor |
 | production stage manager | Lucia Victor |
 
 ## Orchestra
@@ -239,6 +270,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James M Barrie |
 | playwright | James M Barrie |
 
 ## Box Office

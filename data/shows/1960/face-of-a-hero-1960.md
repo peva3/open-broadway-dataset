@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1960-10-19"
   opening: "1960-10-20"
   closing: "1960-11-19"
 counts:
-  previews: null
+  previews: 2
   performances: 36
   intermissions: 0
 runtime_minutes: null
@@ -164,6 +164,10 @@ people:
       role: "director"
       name: "Alexander Mackendrick"
       person_id: "2660"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Mackendrick"
+      person_id: "2660"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -172,8 +176,23 @@ people:
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
+    - role: "Producer"
       name: "Lester Osterman Jr."
       person_id: "66858"
   crew:
@@ -181,6 +200,12 @@ people:
       name: "Harry L Young"
       person_id: "44149"
     - role: "stage manager"
+      name: "Louis Criss"
+      person_id: "69028"
+    - role: "Production Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Stage Manager"
       name: "Louis Criss"
       person_id: "69028"
   orchestra: []
@@ -218,7 +243,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -245,7 +269,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1960-10-20 |
-| Previewed from | — |
+| Previewed from | 1960-10-19 |
+| Previews | 2 |
 | Closed | 1960-11-19 |
 | Performances | 36 |
 | Intermissions | 0 |
@@ -286,6 +311,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -294,12 +323,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alexander Mackendrick |
 | director | Alexander Mackendrick |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Ann Roth |
 | scenic designer | Ben Edwards |
 
@@ -307,6 +340,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
+| Producer | Lester Osterman Jr. |
 | press representative | Harvey B Sabinson |
 | producer | Lester Osterman Jr. |
 
@@ -314,6 +349,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Harry Young |
+| Stage Manager | Louis Criss |
 | production stage manager | Harry L Young |
 | stage manager | Louis Criss |
 
@@ -325,6 +362,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Pierre Boulle |
+| Writer | Robert L Joseph |
 | playwright | Robert L Joseph |
 
 ## Box Office
@@ -345,7 +384,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

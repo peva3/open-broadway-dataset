@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-05-18"
-  closing: null
+  closing: "1931-06-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1931-05-18"
-      end: null
+      end: "1931-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -199,10 +199,20 @@ people:
       role: "director"
       name: "Mark Linder"
       person_id: "74709"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Linder"
+      person_id: "74709"
   producers:
     - role: "producer"
       name: "Jack Linder"
       person_id: "50424"
+    - role: "Producer"
+      name: "Jack Linder"
+      person_id: "50424"
+    - role: "Producer"
+      name: "Charles Linder"
+      person_id: "pbp-charleslinder"
   crew: []
   orchestra: []
   replacements: []
@@ -239,7 +249,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -269,12 +278,13 @@ sources:
 | --- | --- |
 | Opened | 1931-05-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -314,6 +324,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -322,6 +336,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mark Linder |
 | director | Mark Linder |
 
 ## Design
@@ -332,6 +347,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Linder, Jack Linder |
 | producer | Jack Linder |
 
 ## Stage Crew
@@ -346,6 +362,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mark Linder |
 | playwright | Mark Linder |
 
 ## Box Office
@@ -366,7 +383,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

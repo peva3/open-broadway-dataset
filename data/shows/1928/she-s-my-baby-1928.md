@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Globe Theatre"
+      city: "New York"
+      start: "1928-01-03"
+      end: "1928-03-03"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Globe Theatre"
-        city: "London"
-        start: "1928-01-03"
-        end: "1928-03-03"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -443,6 +443,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Topsy Humphrey"
+      person_id: "106007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Louise"
+      person_id: "76012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Catherine NaVarro"
+      person_id: "15433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ward Tallmon"
+      person_id: "109443"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -451,12 +479,35 @@ people:
       role: "choreographer"
       name: "Mary Read"
       person_id: "76199"
+    - department: "direction"
+      role: "Special Augmented Orchestra Director"
+      name: "Gene Salzer"
+      person_id: "38032"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Royce"
+      person_id: "28261"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Mary Read"
+      person_id: "76199"
     - department: "design"
       role: "costume designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+    - role: "Producer"
       name: "Charles Dillingham"
       person_id: "16177"
   crew:
@@ -464,6 +515,12 @@ people:
       name: "Dan O'Neil"
       person_id: "20718"
     - role: "assistant stage manager"
+      name: "Robert Spencer"
+      person_id: "94831"
+    - role: "Stage Manager"
+      name: "Dan O'Neil"
+      person_id: "20718"
+    - role: "Assistant Stage Manager"
       name: "Robert Spencer"
       person_id: "94831"
   orchestra: []
@@ -497,13 +554,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -511,7 +566,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -524,7 +578,7 @@ sources:
 
 # She's My Baby
 
-*Original musical · opened 03 January 1928 at the Globe Theatre, London*
+*Original musical · opened 03 January 1928 at the Globe Theatre, New York*
 
 ## Run
 
@@ -532,20 +586,17 @@ sources:
 | --- | --- |
 | Opened | 1928-01-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-03-03 |
 | Performances | 71 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Globe Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Globe Theatre | London | 1928-01-03 | 1928-03-03 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -554,13 +605,16 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Bob Martin | Jack Whiting |
 | Clyde Parker | Clifton Webb |
 | Ensemble | Teddy Denton |
+| Ensemble | Topsy Humphrey |
 | Ensemble | Topsy Humphries |
 | Ensemble | Violet Hanbury |
 | Ensemble | Vivian Wilson |
 | Ensemble | Ward Tallman |
+| Ensemble | Ward Tallmon |
 | Ensemble | William Sholar Jr. |
 | Ensemble | Blanche O'Donohoe |
 | Ensemble | Catherine Na Varro |
+| Ensemble | Catherine NaVarro |
 | Ensemble | Charlotte Otis |
 | Ensemble | Cleo Cullen |
 | Ensemble | Dorothy Wyatt |
@@ -579,6 +633,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Jill Williams |
 | Ensemble | Anna Riley |
 | Ensemble | Malcolm Duffield |
+| Ensemble | Mary Louise |
 | Ensemble | Muriel Hayman |
 | Ensemble | Norma Taylor |
 | Ensemble | Paul Banker |
@@ -617,6 +672,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -625,18 +684,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Mary Read |
+| Special Augmented Orchestra Director | Gene Salzer |
+| Staging | Edward Royce |
 | choreographer | Mary Read |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raymond Sovey |
+| Scenic Design | Raymond Sovey |
 | costume designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John H Potter |
+| Press | Marc Lachmann |
+| Producer | Charles Dillingham |
 | company manager | John H Potter |
 | press representative | Marc Lachmann |
 | producer | Charles Dillingham |
@@ -645,6 +712,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Spencer |
+| Stage Manager | Dan O'Neil |
 | assistant stage manager | Robert Spencer |
 | stage manager | Dan O'Neil |
 
@@ -654,7 +723,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Bert Kalmar, Harry Ruby |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
+| Scenery Builder | T. B. MacDonald Construction Co. |
+| Scenery Painting | Bergman Studios |
 
 ## Box Office
 
@@ -675,7 +750,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -683,9 +757,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

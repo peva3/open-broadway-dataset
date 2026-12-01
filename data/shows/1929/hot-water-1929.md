@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-01-21"
-  closing: null
+  closing: "1929-02-01"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Lucille La Verne Theatre"
       city: "New York"
       start: "1929-01-21"
-      end: null
+      end: "1929-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Schuyler Grant"
+      performer: "Harriet Keen"
+      person_id: "43563"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,7 +129,14 @@ people:
       role: "director"
       name: "Lucille La+Verne"
       person_id: "69901"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Lucille La+Verne"
+      person_id: "69901"
+  producers:
+    - role: "Producer"
+      name: "Lucille La+Verne"
+      person_id: "69901"
   crew: []
   orchestra: []
   replacements: []
@@ -159,7 +173,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -189,12 +202,13 @@ sources:
 | --- | --- |
 | Opened | 1929-01-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-02-01 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Lucille La Verne Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -213,6 +227,7 @@ No pre-Broadway engagement recorded.
 | Lee Carter | Blaine McKendrick |
 | Mrs. Binney | Augusta E Boylston |
 | Mrs. Schuyler Grant | Harriet Keehn |
+| Mrs. Schuyler Grant | Harriet Keen |
 | Paul Harding | Charles MacDonald |
 | Peter Gerard | G O Taylor |
 | Plumie Gusset | Sara Haden |
@@ -223,6 +238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -231,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lucille La+Verne |
 | director | Lucille La+Verne |
 
 ## Design
@@ -239,7 +259,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Lucille La+Verne |
 
 ## Stage Crew
 
@@ -253,6 +275,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Helena Dayton, Louise Bascom Baratt |
 | playwright | Helena Dayton |
 
 ## Box Office
@@ -273,7 +296,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-10-15"
   opening: "1974-10-16"
   closing: "1974-11-30"
 counts:
-  previews: null
+  previews: 1
   performances: 54
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1974-10-16"
       end: "1974-11-30"
@@ -45,15 +45,35 @@ people:
       role: "director"
       name: "Patrick Garland"
       person_id: "87179"
+    - department: "direction"
+      role: "Director"
+      name: "Patrick Garland"
+      person_id: "87179"
     - department: "design"
       role: "scenic designer"
+      name: "Julia Trevelyan Oman"
+      person_id: "61039"
+    - department: "design"
+      role: "Scenic Design"
       name: "Julia Trevelyan Oman"
       person_id: "61039"
   producers:
     - role: "producer"
       name: "David Lonn"
       person_id: "22004"
-  crew: []
+    - role: "Producer"
+      name: "Paul Elliott"
+      person_id: "pbp-paulelliott"
+    - role: "Producer"
+      name: "Ellen Brandt"
+      person_id: "pbp-ellenbrandt"
+    - role: "Producer"
+      name: "David Lonn"
+      person_id: "22004"
+  crew:
+    - role: "Stage Manager"
+      name: "Wally Peterson"
+      person_id: "108881"
   orchestra: []
   replacements: []
 box_office:
@@ -88,10 +108,8 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -114,7 +132,7 @@ sources:
 
 # Brief Lives
 
-*Original play · opened 16 October 1974 at the Booth Theatre (Broadway), New York*
+*Original play · opened 16 October 1974 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -127,12 +145,13 @@ The play was profiled in the William Goldman book The Season: A Candid Look at B
 | Field | Value |
 | --- | --- |
 | Opened | 1974-10-16 |
-| Previewed from | — |
+| Previewed from | 1974-10-15 |
+| Previews | 1 |
 | Closed | 1974-11-30 |
 | Performances | 54 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -151,6 +170,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -159,24 +182,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Patrick Garland |
 | director | Patrick Garland |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Julia Trevelyan Oman |
 | scenic designer | Julia Trevelyan Oman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Virginia Snow |
+| General Manager | C Edwin Knill |
+| Press Representative | Jean Dalrymple |
+| Producer | David Lonn, Ellen Brandt, Paul Elliott |
 | press representative | Jean Dalrymple |
 | producer | David Lonn |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Wally Peterson |
 
 ## Orchestra
 
@@ -186,6 +217,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted From Works | John Aubrey |
+| Scenery Supervisor | Neil Peter Jampolis |
+| Writer | Patrick Garland |
 | playwright | Patrick Garland |
 
 ## Box Office
@@ -206,10 +240,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

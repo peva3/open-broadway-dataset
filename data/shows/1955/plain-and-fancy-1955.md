@@ -415,7 +415,242 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jacob Yoder"
+      performer: "Will B. Able"
+      person_id: "109920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Duncan"
+      person_id: "54166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Diana Hunter"
+      person_id: "23284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Lawrence"
+      person_id: "14759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cathy Conklin"
+      person_id: "15516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Saint Amant"
+      person_id: "pbp-saintamant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martha Flynn"
+      person_id: "75080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Suzanne Easter"
+      person_id: "102330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie; Singer"
+      performer: "Faith Daltry"
+      person_id: "33378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man; Moses Zook; Singer"
+      performer: "John Dennis"
+      person_id: "57261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Schlader"
+      person_id: "52135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; State Trooper"
+      performer: "Ray Hyson"
+      person_id: "91544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther; Singer"
+      performer: "Sybil Lamb"
+      person_id: "102475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ronald S Lee"
+      person_id: "95807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Amishman; Dancer"
+      performer: "Robert Lindgren"
+      person_id: "94426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rebecca; Singer"
+      performer: "Betty McGuire"
+      person_id: "10728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Ike Pilersheim"
+      performer: "James S Moore"
+      person_id: "52120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greta; Sarah; Singer"
+      performer: "Renee Orin"
+      person_id: "92215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Man; Samuel Lapp; Singer"
+      performer: "Chris Robinson"
+      person_id: "pbp-chrisrobinson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary; Singer"
+      performer: "Muriel Shaw"
+      person_id: "82992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Amishman; Singer"
+      performer: "Herbert Surface"
+      person_id: "46736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abner Zook; Singer"
+      performer: "Edgar F Thompson"
+      person_id: "26896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Levi Stolzfuss"
+      performer: "William Weslow"
+      person_id: "111698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Wood"
+      person_id: "pbp-davidwood"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abner Zook; Singer"
+      performer: "Tim Worthington"
+      person_id: "105012"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ruth Winters"
+      performer: "Bea Arthur"
+      person_id: "8709"
+      covers: null
+      start: null
+      end: null
+    - character: "Samuel Lapp"
+      performer: "Crandall Diehl"
+      person_id: "20013"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma Miller; Ruth Winters"
+      performer: "Jo Hurt"
+      person_id: "55761"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Reber"
+      performer: "Ray Hyson"
+      person_id: "91544"
+      covers: null
+      start: null
+      end: null
+    - character: "Hilda Miller"
+      performer: "Sybil Lamb"
+      person_id: "102475"
+      covers: null
+      start: null
+      end: null
+    - character: "Katie Yoder"
+      performer: "Renee Orin"
+      person_id: "92215"
+      covers: null
+      start: null
+      end: null
+    - character: "Dan King"
+      performer: "Chris Robinson"
+      person_id: "pbp-chrisrobinson"
+      covers: null
+      start: null
+      end: null
+    - character: "State Trooper"
+      performer: "James Schlader"
+      person_id: "52135"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob Yoder"
+      performer: "Robert St Clair"
+      person_id: "94833"
+      covers: null
+      start: null
+      end: null
+    - character: "Ezra Reber"
+      performer: "Edgar F Thompson"
+      person_id: "26896"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -423,10 +658,48 @@ people:
       role: "musical director"
       name: "Frederick Dvonch"
       person_id: "36905"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frederick Dvonch"
+      person_id: "36905"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Crane Calder"
+      person_id: "20015"
+    - department: "direction"
+      role: "Director"
+      name: "Morton DaCosta"
+      person_id: "81930"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Helen Tamiris"
+      person_id: "45632"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "assistant to the producer"
       name: "Edward Blum"
       person_id: "27709"
+    - role: "Producer"
+      name: "Richard Kollmar"
+      person_id: "92886"
+    - role: "Producer"
+      name: "James W Gardiner"
+      person_id: "52257"
   crew:
     - role: "assistant stage manager"
       name: "Alan North"
@@ -437,8 +710,25 @@ people:
     - role: "production stage manager"
       name: "John Cornell"
       person_id: "57168"
+    - role: "Production Stage Manager"
+      name: "John Cornell"
+      person_id: "57168"
+    - role: "Stage Manager"
+      name: "Edward Strum"
+      person_id: "28321"
+    - role: "Assistant Stage Manager"
+      name: "Alan North"
+      person_id: "1900"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Alan North"
+      person_id: "1900"
+      character: "Isaac Miller"
+    - role: "Replacement Performer"
+      name: "Richard Sharretts"
+      person_id: "93140"
+      character: "Papa Yoder"
 box_office:
   source: null
   first_week: null
@@ -468,11 +758,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -508,6 +796,7 @@ Plain and Fancy is a musical comedy with a book by Joseph Stein and Will Glickma
 | --- | --- |
 | Opened | 1955-01-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-03-03 |
 | Performances | 461 |
 | Intermissions | 1 |
@@ -523,12 +812,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Man; Moses Zook; Singer | John Dennis |
 | A Young Miller | Scotty Engel |
+| Abner Zook; Singer | Tim Worthington |
+| Abner Zook; Singer | Edgar F Thompson |
 | Amishman | Robert Lindgren |
 | An Amishman | Herbert Surface |
+| An Amishman; Singer | Herbert Surface |
+| Another Amishman; Dancer | Robert Lindgren |
 | Another Man | "ii" Chris Robinson |
+| Another Man; Samuel Lapp; Singer | Chris Robinson |
 | Another Young Miller | Elaine Lynn |
 | Bessie | Faith Daltry |
+| Bessie; Singer | Faith Daltry |
 | Dan King | Richard Derr |
 | Dancer | Beryl Towbin |
 | Dancer | Tao Strong |
@@ -543,25 +839,35 @@ No pre-Broadway engagement recorded.
 | Dancer | Marcia Howard |
 | Dancer | Philip Nasta |
 | Dancer | Robert St Clair |
+| Dancer | Ronald S Lee |
 | Dancer | Ronnie Lee |
 | Dancer | Amant |
 | Dancer | Sara Aman |
+| Dancer | David Wood |
+| Dancer | Saint Amant |
+| Dancer; Ike Pilersheim | James S Moore |
+| Dancer; Levi Stolzfuss | William Weslow |
 | Emma Miller | Jo Hurt |
 | Emma Miller | Nancy Andrews |
 | Esther | Sybil Lamb |
+| Esther; Singer | Sybil Lamb |
 | Ezra Reber | Douglas Fletcher Rodgers |
 | Greta | Renee Orin |
+| Greta; Sarah; Singer | Renee Orin |
 | Hilda Miller | Barbara Cook |
 | Isaac Miller | Alan North |
 | Isaac Miller | Sammy Smith |
 | Jacob Yoder | Will Able |
+| Jacob Yoder | Will B. Able |
 | Katie Yoder | Gloria Marlowe |
 | Levi Stolzfuss | William Weslow |
+| Mary; Singer | Muriel Shaw |
 | Papa Yoder | Stefan Schnabel |
 | Papa Yoder | Richard Sharretts |
 | Peter Reber | David Daniels |
 | Rachel | Ethel May Cody |
 | Rebecca | Betty McGuire |
+| Rebecca; Singer | Betty McGuire |
 | Ruth Winters | Bea Arthur |
 | Ruth Winters | Shirl Conway |
 | Samuel Zook | Daniel Nagrin |
@@ -577,32 +883,74 @@ No pre-Broadway engagement recorded.
 | Singer | Paul Brown |
 | Singer | "i" Paul Brown |
 | Singer | Robert Kole |
+| Singer; State Trooper | Ray Hyson |
 | State Trooper | Ray Hyson |
+| Unnamed role | Suzanne Easter |
+| Unnamed role | Carol Lawrence |
+| Unnamed role | Cathy Conklin |
+| Unnamed role | Diana Hunter |
+| Unnamed role | James Schlader |
+| Unnamed role | Jeff Duncan |
+| Unnamed role | Martha Flynn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dan King | Chris Robinson | Understudy/Swing |
+| Emma Miller; Ruth Winters | Jo Hurt | Understudy/Swing |
+| Ezra Reber | Edgar F Thompson | Understudy/Swing |
+| Hilda Miller | Sybil Lamb | Understudy/Swing |
+| Jacob Yoder | Robert St Clair | Understudy/Swing |
+| Katie Yoder | Renee Orin | Understudy/Swing |
+| Peter Reber | Ray Hyson | Understudy/Swing |
+| Ruth Winters | Bea Arthur | Understudy/Swing |
+| Samuel Lapp | Crandall Diehl | Understudy/Swing |
+| State Trooper | James Schlader | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Isaac Miller | Alan North | Replacement Performer |
+| Papa Yoder | Richard Sharretts | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Frederick Dvonch |
+| Orchestrations | Philip J Lang |
+| Vocal Arrangements | Crane Calder |
 | musical director | Frederick Dvonch |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Helen Tamiris |
+| Director | Morton DaCosta |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Al Jones |
+| General Manager | Al Jones |
+| National Press Representative | Bill Doll |
+| Press Assistant | Seymour Krawitz |
+| Press Representative | Bob Ullman |
+| Producer | James W Gardiner, Richard Kollmar |
 | assistant to the producer | Edward Blum |
 | company manager | Al Jones |
 | national press representative | Bill Doll |
@@ -613,6 +961,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alan North |
+| Production Stage Manager | John Cornell |
+| Stage Manager | Edward Strum |
 | assistant stage manager | Alan North |
 | production stage manager | John Cornell |
 | stage manager | Edward Strum |
@@ -625,6 +976,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Joseph Stein, Will Glickman |
+| Lyrics | Arnold B Horwitt |
+| Music | Albert Hague |
+| Music Contractor | Meyer Davis |
+| Musician | Laurie Carroll |
+| Orchestra And Chorus Direction | Franz Allers |
+| Produced In Association With | Yvette Schumer |
 | music contractor | Meyer Davis |
 | settings/costumes | Raoul Pène+Du+Bois |
 | theatre owner / operator | Anthony Brady Farrell |
@@ -648,7 +1006,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -656,7 +1013,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

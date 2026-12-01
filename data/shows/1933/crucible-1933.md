@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-09-04"
-  closing: null
+  closing: "1933-09-30"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1933-09-04"
-      end: null
+      end: "1933-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -220,51 +220,42 @@ people:
       role: "director (staging)"
       name: "Guy Bragdon"
       person_id: "42315"
+    - department: "direction"
+      role: "Director"
+      name: "Guy Bragdon"
+      person_id: "42315"
     - department: "design"
       role: "scenic designer"
+      name: "Amend Studios"
+      person_id: "4285"
+    - department: "design"
+      role: "Scenic design"
       name: "Amend Studios"
       person_id: "4285"
   producers:
     - role: "producer"
       name: "Inc. Huban Plays"
       person_id: "47589"
+    - role: "Producer"
+      name: "Huban Plays, Inc"
+      person_id: "pbp-hubanplaysinc"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1991-12-01"
-  last_week: "1992-01-05"
-  weeks: 4
-  total_gross: 731393
-  total_attendance: 29972
-  total_performances: 24
-  average_ticket: 24.4
-  average_capacity_pct: 92.7
-  best_week: "1992-01-05"
-  best_week_gross: 191644
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1991-12-01"
-      gross: 165316
-      attendance: 7153
-      capacity_pct: 88.53
-      performances: 0
-    - week: "1991-12-22"
-      gross: 183033
-      attendance: 7874
-      capacity_pct: 97.45
-      performances: 8
-    - week: "1991-12-29"
-      gross: 191400
-      attendance: 7230
-      capacity_pct: 89.48
-      performances: 8
-    - week: "1992-01-05"
-      gross: 191644
-      attendance: 7715
-      capacity_pct: 95.48
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: null
   url: null
@@ -281,13 +272,14 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -300,9 +292,6 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Crucible
@@ -315,12 +304,13 @@ sources:
 | --- | --- |
 | Opened | 1933-09-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-09-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -363,6 +353,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -371,18 +365,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guy Bragdon |
 | director (staging) | Guy Bragdon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic design | Amend Studios |
 | scenic designer | Amend Studios |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Huban Plays, Inc |
 | producer | Inc. Huban Plays |
 
 ## Stage Crew
@@ -397,24 +394,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | D Hubert Connelly |
 | playwright | D Hubert Connelly |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 4 |
-| First report | 1991-12-01 |
-| Last report | 1992-01-05 |
-| Total gross | $731,393 |
-| Paid attendance | 29,972 |
-| Reported performances | 24 |
-| Average ticket | $24.40 |
-| Average capacity | 92.7% |
-| Best week | 1992-01-05 · $191,644 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -430,19 +415,18 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

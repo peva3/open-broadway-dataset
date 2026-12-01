@@ -394,6 +394,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Reggie Phipps"
+      performer: "Cary Grant"
+      person_id: "pbp-carygrant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of Tilly; Chorus"
+      performer: "Jackie Hurlbut"
+      person_id: "50807"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -414,12 +428,28 @@ people:
       role: "orchestrator"
       name: "Werner Janssen"
       person_id: "109726"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Jones"
+      person_id: "105459"
+    - department: "music"
+      role: "Orchestration"
+      name: "Werner Janssen"
+      person_id: "109726"
     - department: "direction"
       role: "director (staging)"
       name: "George Marion"
       person_id: "39091"
     - department: "direction"
       role: "choreographer"
+      name: "John Boyle"
+      person_id: "56947"
+    - department: "direction"
+      role: "Staging"
+      name: "George F Marion"
+      person_id: "38695"
+    - department: "direction"
+      role: "Choreographer"
       name: "John Boyle"
       person_id: "56947"
     - department: "design"
@@ -430,10 +460,32 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "George Barbier"
+      person_id: "38341"
+    - department: "design"
+      role: "Costume Design"
+      name: "Josephs"
+      person_id: "pbp-josephs"
+    - department: "design"
+      role: "Costume Design"
+      name: "Orry Kelly"
+      person_id: "86174"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -499,6 +551,7 @@ sources:
 | --- | --- |
 | Opened | 1929-01-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-03-30 |
 | Performances | 72 |
 | Intermissions | 0 |
@@ -551,6 +604,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Rosalind Rensing |
 | Chorus | Sam Wasserman |
 | Cortez and Peggy | Cortez and Peggy |
+| Friend of Tilly; Chorus | Jackie Hurlbut |
 | Gussie | Laurette Adams |
 | Head Waiter | Harry Welsh |
 | Jean | Jeanette MacDonald |
@@ -560,6 +614,7 @@ No pre-Broadway engagement recorded.
 | One of the Four Nightingales | Jessie Payne |
 | One of the Four Nightingales | Loretta Sayers |
 | Reggie Phipps | Archie Leach |
+| Reggie Phipps | Cary Grant |
 | Sigmund Squnk | Richard Lee |
 | Skippy Carr | Kendall Capps |
 | Texas | Eddie Nelson |
@@ -573,10 +628,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Tom Jones |
+| Orchestration | Werner Janssen |
 | composer | Werner Janssen |
 | lyricist | Mann Holiner |
 | musical director | "ii" Tom Jones |
@@ -586,6 +647,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | John Boyle |
+| Staging | George F Marion |
 | choreographer | John Boyle |
 | director (staging) | George Marion |
 
@@ -593,6 +656,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | George Barbier, Josephs, Orry Kelly |
+| Scenic Design | Watson Barratt |
 | costume designer | Orry Kelly |
 | scenic designer | Watson Barratt |
 
@@ -600,6 +665,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -614,6 +680,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Fanny Todd Mitchell |
+| Lyrics | J Keirn Brennan, Mann Holiner |
+| Music | Werner Janssen |
+| Source Material (from the play "Mlle. Ma Mere") | Louis Verneuil |
 | bookwriter | Fanny Todd Mitchell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

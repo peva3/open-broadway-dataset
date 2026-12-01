@@ -205,6 +205,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Groom of the King's Stable; Herald to Mowbray; Second Gardener"
+      performer: "Joseph Dooley"
+      person_id: "59549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain of a band of Welshmen; Sir Pierce of Exton"
+      performer: "Clement Fowler"
+      person_id: "18962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Green; Keeper of the Prison"
+      performer: "John Kirchnak"
+      person_id: "57890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop of Carlisle; Lord Marshal"
+      performer: "Theodore Marcuse"
+      person_id: "104167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Salisbury; Herald to Bolingbroke; Servant to Exton"
+      performer: "Porter Van Zandt"
+      person_id: "90351"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,12 +248,28 @@ people:
       role: "composer (incidental music)"
       name: "Herbert Manges"
       person_id: "46666"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Herbert Manges"
+      person_id: "46666"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Staging"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Emmett Rogers"
+      person_id: "30968"
     - department: "design"
       role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
       name: "Ben Edwards"
       person_id: "9169"
   producers:
@@ -228,8 +279,17 @@ people:
     - role: "executive producer"
       name: "George Schaefer"
       person_id: "39374"
+    - role: "Executive Producer"
+      name: "George Schaefer"
+      person_id: "39374"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "stage manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
+    - role: "Stage Manager"
       name: "Thelma Chandler"
       person_id: "104016"
   orchestra: []
@@ -295,6 +355,7 @@ sources:
 | --- | --- |
 | Opened | 1951-01-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-02-04 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -312,14 +373,19 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Abbott of Westminster | Joseph Emmett |
 | Bagot | Everett Ripley |
+| Bishop of Carlisle; Lord Marshal | Theodore Marcuse |
 | Bushy | Chester Stratton |
+| Captain of a band of Welshmen; Sir Pierce of Exton | Clement Fowler |
 | Duchess of Gloucester | Cavada Humphrey |
 | Duke of Aumerle | George Roy Hill |
 | Duke of York | Reynolds Evans |
 | Earl of Northumberland | Louis Hector |
 | Earl of Salisbury | Porter Van Zandt |
+| Earl of Salisbury; Herald to Bolingbroke; Servant to Exton | Porter Van Zandt |
 | Gardener | Hamilton Mott |
 | Green | John Kirchnak |
+| Green; Keeper of the Prison | John Kirchnak |
+| Groom of the King's Stable; Herald to Mowbray; Second Gardener | Joseph Dooley |
 | Henry Bolingbroke | Kent Smith |
 | Henry Percy | John Glennon |
 | Herald to Mowbray | Joseph Dooley |
@@ -342,28 +408,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Herbert Manges |
 | composer (incidental music) | Herbert Manges |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Emmett Rogers |
+| Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Executive Producer | George Schaefer |
+| Producer | New York City Theatre Company |
 | executive producer | George Schaefer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -371,6 +447,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Thelma Chandler |
 | stage manager | Thelma Chandler |
 
 ## Orchestra
@@ -381,6 +458,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

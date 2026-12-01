@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1944-04-20"
+      end: "1944-05-06"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Adelphi Theatre"
-        city: "London"
-        start: "1944-04-20"
-        end: "1944-05-06"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -338,6 +338,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Caswell; Emir"
+      performer: "Jack Albertson"
+      person_id: "50041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matron; Receptionist"
+      performer: "Helen Bennett"
+      person_id: "45003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roberta; Trainee"
+      performer: "Marge Ellis"
+      person_id: "72751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Youssouf; Citizen"
+      performer: "Joey Faye"
+      person_id: "56655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emir"
+      performer: "John Hoyt"
+      person_id: "57761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dulcy Robot; Trainee"
+      performer: "Margie Jackson"
+      person_id: "72826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paula; Trainee"
+      performer: "Lee Joyce"
+      person_id: "65636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris; Trainee"
+      performer: "Mary McDonnell"
+      person_id: "76085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchant; Photographer"
+      performer: "Tom Powers"
+      person_id: "105570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Remi Martell"
+      person_id: "92103"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -358,6 +428,10 @@ people:
       role: "conductor"
       name: "Ving Merlin"
       person_id: "107503"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "Jack Cole"
@@ -366,6 +440,18 @@ people:
       role: "director"
       name: "Jack Small"
       person_id: "50659"
+    - department: "direction"
+      role: "Director"
+      name: "Robert H Gordon"
+      person_id: "94187"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Small"
+      person_id: "50659"
+    - department: "direction"
+      role: "Choreography"
+      name: "Jack Cole"
+      person_id: "50150"
     - department: "design"
       role: "lighting designer"
       name: "George Jenkins"
@@ -374,8 +460,23 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
   producers:
     - role: "producer"
+      name: "Alfred Bloomingdale"
+      person_id: "2876"
+    - role: "Producer"
       name: "Alfred Bloomingdale"
       person_id: "2876"
   crew: []
@@ -410,13 +511,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -425,7 +524,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -438,7 +536,7 @@ sources:
 
 # Allah Be Praised!
 
-*Original musical · opened 20 April 1944 at the Adelphi Theatre, London*
+*Original musical · opened 20 April 1944 at the Adelphi Theatre, New York*
 
 ## Run
 
@@ -446,20 +544,17 @@ sources:
 | --- | --- |
 | Opened | 1944-04-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-05-06 |
 | Performances | 20 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Adelphi Theatre | London | 1944-04-20 | 1944-05-06 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -469,17 +564,24 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Beatrice | Beatrice Kraft |
 | Carol O'Carroll | Mary Jane Walsh |
 | Caswell | Jack Albertson |
+| Caswell; Emir | Jack Albertson |
 | Clerk | Sheila Bond |
+| Doris; Trainee | Mary McDonnell |
 | Dulcy Robot | Margie Jackson |
+| Dulcy Robot; Trainee | Margie Jackson |
 | Emir | John Hoysradt |
+| Emir | John Hoyt |
 | Evelyne | Eveleyne Kraft |
 | Girl | Eleanor Hall |
 | Girl | Louise Jarvis |
 | Marcia Mason Moore | Patricia Morison |
 | Matron | Helen Bennett |
+| Matron; Receptionist | Helen Bennett |
+| Merchant; Photographer | Tom Powers |
 | Mimi McSlump | Jayne Manners |
 | Nij O'Carroll | Pittman Corry |
 | Paula | Lee Joyce |
+| Paula; Trainee | Lee Joyce |
 | Photographer | Tom Powers |
 | Photographer | William Lundy |
 | Photographer | Forrest Bonshire |
@@ -490,7 +592,9 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Photographer | Mischa Pompianov |
 | Photographer | Ray Arnett |
 | Photographer | Remi Martel |
+| Photographer | Remi Martell |
 | Rex O'Carroll | Edward Roecker |
+| Roberta; Trainee | Marge Ellis |
 | Trainee | Susan Scott |
 | Trainee | Dorothy Bird |
 | Trainee | Alice Anthony |
@@ -508,6 +612,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Trainee | Patricia Welles |
 | Tubaga | Anita Alvarez |
 | Youssouf | Joey Faye |
+| Youssouf; Citizen | Joey Faye |
 | Zarah | Milada Mladova |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -516,10 +621,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Vocal Arrangements | Don Walker |
 | bookwriter/lyricist | George Marion Jr. |
 | composer | Don Walker |
 | conductor | Ving Merlin |
@@ -529,6 +639,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Jack Cole |
+| Director | Jack Small, Robert H Gordon |
 | choreographer | Jack Cole |
 | director | Jack Small |
 
@@ -536,6 +648,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Miles White |
 | lighting designer | George Jenkins |
 
@@ -543,6 +658,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alfred Bloomingdale |
 | producer | Alfred Bloomingdale |
 
 ## Stage Crew
@@ -555,7 +671,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | George Marion Jr. |
+| Conducted | Ving Merlin |
+| Lyrics | George Marion Jr. |
+| Music | Baldwin Bergersen, Don Walker |
 
 ## Box Office
 
@@ -576,7 +697,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -585,9 +705,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "2015-12-06"
       end: "2019-01-20"
@@ -282,7 +282,133 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing; Katie"
+      performer: "Ava Della Pietra"
+      person_id: "pbp-avadellapietra"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jeffrey Samuel Kishinevskiy"
+      person_id: "pbp-jeffreysamuelkishinevskiy"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Lulu Lloyd"
+      person_id: "70205"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Patrick O'Neill"
+      person_id: "87243"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Sofia Roma Rubino"
+      person_id: "100449"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jesse Swimm"
+      person_id: "55131"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Hayden Wall"
+      person_id: "44678"
+      covers: null
+      start: null
+      end: null
+    - character: "Dewey"
+      performer: "Michael Hartney"
+      person_id: "78753"
+      covers: null
+      start: null
+      end: null
+    - character: "Dewey"
+      performer: "Merritt David Janes"
+      person_id: "pbp-merrittdavidjanes"
+      covers: null
+      start: null
+      end: null
+    - character: "Dewey"
+      performer: "Jonathan Wagner"
+      person_id: "59213"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosalie"
+      performer: "Emily Cramer"
+      person_id: "30682"
+      covers: null
+      start: null
+      end: null
+    - character: "Patty"
+      performer: "Natalie Charle Ellis"
+      person_id: "83793"
+      covers: null
+      start: null
+      end: null
+    - character: "Patty"
+      performer: "Cassie Okenka"
+      person_id: "15276"
+      covers: null
+      start: null
+      end: null
+    - character: "Ned"
+      performer: "John Hemphill"
+      person_id: "57693"
+      covers: null
+      start: null
+      end: null
+    - character: "Ned"
+      performer: "Tally Sessions"
+      person_id: "102967"
+      covers: null
+      start: null
+      end: null
+    - character: "Summer"
+      performer: "Evie Dolan"
+      person_id: "33092"
+      covers: null
+      start: null
+      end: null
+    - character: "Summer"
+      performer: "Carly Gendell"
+      person_id: "14575"
+      covers: null
+      start: null
+      end: null
+    - character: "Freddy; Zack"
+      performer: "Jersey Sullivan"
+      person_id: "55060"
+      covers: null
+      start: null
+      end: null
+    - character: "Lawrence"
+      performer: "Ethan Khusidman"
+      person_id: "31916"
+      covers: null
+      start: null
+      end: null
+    - character: "Katie"
+      performer: "Corinne Wilson"
+      person_id: "19787"
+      covers: null
+      start: null
+      end: null
+    - character: "Tomika"
+      performer: "Shahadi Wright Joseph"
+      person_id: "99457"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -294,6 +420,26 @@ people:
       role: "music director"
       name: "Darren Ledbetter"
       person_id: "21327"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Ethan Popp"
+      person_id: "31920"
+    - department: "music"
+      role: "Conductor"
+      name: "Darren Ledbetter"
+      person_id: "21327"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Brandon Ethridge"
+      person_id: "pbp-brandonethridge"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Zachary Dietz"
+      person_id: "pbp-zacharydietz"
+    - department: "music"
+      role: "Orchestrations by"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
     - department: "direction"
       role: "associate director"
       name: "David Ruttura"
@@ -310,6 +456,22 @@ people:
       role: "associate choreographer"
       name: "Patrick O'Neill"
       person_id: "87242"
+    - department: "direction"
+      role: "Director"
+      name: "Laurence Connor"
+      person_id: "65111"
+    - department: "direction"
+      role: "Choreographer"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
+    - department: "direction"
+      role: "Resident Director"
+      name: "David Ruttura"
+      person_id: "22229"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Kristoffer Cusick"
+      person_id: "64186"
     - department: "design"
       role: "scenic and costume design"
       name: "Anna Louizos"
@@ -338,6 +500,62 @@ people:
       role: "lighting design"
       name: "Natasha Katz"
       person_id: "83878"
+    - department: "design"
+      role: "Scenic and Costume Design"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Hair Design"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jeremy W Foil"
+      person_id: "54761"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Hilary Noxon"
+      person_id: "46963"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Lisa Zinni"
+      person_id: "68067"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Adam Fisher"
+      person_id: "pbp-adamfisher"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Sarah Levine"
+      person_id: "pbp-sarahlevine"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Abby Hahn"
+      person_id: "pbp-abbyhahn"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Jenks"
+      person_id: "pbp-amandajenks"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Adam Karavatakis"
+      person_id: "pbp-adamkaravatakis"
   producers:
     - role: "executive producer"
       name: "Madeleine Lloyd Webber"
@@ -345,12 +563,326 @@ people:
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "LW Entertainment"
+      person_id: "pbp-lwentertainment"
+    - role: "Producer"
+      name: "Warner Music Group &amp; Access Industries"
+      person_id: "pbp-warnermusicgroupampaccessindustries"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "The Nederlander Organization"
+      person_id: "103852"
+    - role: "Executive Producer"
+      name: "Nina Lannan"
+      person_id: "84947"
   crew:
     - role: "production stage manager"
       name: "Bonnie L Becker"
       person_id: "12426"
-  orchestra: []
-  replacements: []
+    - role: "Production Props Supervisor"
+      name: "Peter Sarafin"
+      person_id: "pbp-petersarafin"
+    - role: "Stage Manager"
+      name: "Matthew Leiner"
+      person_id: "76726"
+    - role: "Assistant Stage Manager"
+      name: "Julie DeVore"
+      person_id: "pbp-juliedevore"
+    - role: "Assistant Stage Manager"
+      name: "Jason DePinto"
+      person_id: "53115"
+    - role: "Production Stage Manager"
+      name: "Matthew Leiner"
+      person_id: "76726"
+    - role: "Stage Manager"
+      name: "Julie DeVore"
+      person_id: "pbp-juliedevore"
+    - role: "Stage Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "Assistant Stage Manager"
+      name: "Stephen Milosevich"
+      person_id: "101349"
+    - role: "Assistant Stage Manager"
+      name: "Charlene Speyerer"
+      person_id: "15846"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Brandon Ethridge"
+      person_id: "pbp-brandonethridge"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Zachary Dietz"
+      person_id: "pbp-zacharydietz"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Gary Seligson"
+      person_id: "37764"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Jeffrey Lee Campbell"
+      person_id: "54321"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Brian Koonin"
+      person_id: "12891"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Tim Quick"
+      person_id: "pbp-timquick"
+      chair: null
+    - instrument: "Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Stuart Andrews"
+      person_id: "101804"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Micah Burgess"
+      person_id: "pbp-micahburgess"
+      chair: null
+    - instrument: "Bass"
+      performer: "Vince Fay"
+      person_id: "107379"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Hayden Wall"
+      person_id: "44678"
+      character: "Billy; Mason"
+    - role: "Replacement Performer"
+      name: "Jeffrey Samuel Kishinevskiy"
+      person_id: "pbp-jeffreysamuelkishinevskiy"
+      character: "Billy; Mason"
+    - role: "Replacement Performer"
+      name: "Andrew Kober"
+      person_id: "4740"
+      character: "Bob; Cop; Ensemble; Mr. Hamilton; Dewey"
+    - role: "Replacement Performer"
+      name: "Conner John Gilloolly"
+      person_id: "pbp-connerjohngilloolly"
+      character: "Bob; Cop; Ensemble; Mr. Hamilton; Dewey"
+    - role: "Replacement Performer"
+      name: "Justin Collette"
+      person_id: "pbp-justincollette"
+      character: "Bob; Cop; Ensemble; Mr. Hamilton; Dewey"
+    - role: "Replacement Performer"
+      name: "Michael Hartney"
+      person_id: "78753"
+      character: "Bob; Cop; Mr. Hamilton; Dewey"
+    - role: "Replacement Performer"
+      name: "Jeremy Woodard"
+      person_id: "54764"
+      character: "Bob; Cop; Mr. Hamilton; Theo"
+    - role: "Replacement Performer"
+      name: "Steven Booth"
+      person_id: "101629"
+      character: "Doug; Ensemble; Mr. Spencer; Ned; Theo"
+    - role: "Replacement Performer"
+      name: "J Michael Zygo"
+      person_id: "49641"
+      character: "Doug; Ensemble; Mr. Spencer; Theo"
+    - role: "Replacement Performer"
+      name: "Will Blum"
+      person_id: "109925"
+      character: "Ensemble; Dewey"
+    - role: "Replacement Performer"
+      name: "Matt Bittner"
+      person_id: "76552"
+      character: "Ensemble; Gabe Brown; Jeff Sanderson; Mr. Sanford; Ned"
+    - role: "Replacement Performer"
+      name: "Nehal Joshi"
+      person_id: "84087"
+      character: "Ensemble; Gabe Brown; Jeff Sanderson; Mr. Sanford; Ned"
+    - role: "Replacement Performer"
+      name: "Josh Tower"
+      person_id: "pbp-joshtower"
+      character: "Ensemble; Mr. Mooneyham; Snake"
+    - role: "Replacement Performer"
+      name: "Joel Waggoner"
+      person_id: "56629"
+      character: "Ensemble; Mr. Williams; Stanley"
+    - role: "Replacement Performer"
+      name: "Emily Borromeo"
+      person_id: "pbp-emilyborromeo"
+      character: "Ensemble; Mrs. Hathaway"
+    - role: "Replacement Performer"
+      name: "Diane Phelan"
+      person_id: "23405"
+      character: "Ensemble; Mrs. Hathaway; Patty"
+    - role: "Replacement Performer"
+      name: "Lizzie Klemperer"
+      person_id: "68187"
+      character: "Ensemble; Ms. Sheinkopf; Patty; Rosalie; Security Guard #1"
+    - role: "Replacement Performer"
+      name: "John Arthur Greene"
+      person_id: "56789"
+      character: "Ensemble; Theo"
+    - role: "Replacement Performer"
+      name: "Cory Logan"
+      person_id: "pbp-corylogan"
+      character: "Freddy; Zack"
+    - role: "Replacement Performer"
+      name: "Gabby Gutierrez"
+      person_id: "pbp-gabbygutierrez"
+      character: "Katie"
+    - role: "Replacement Performer"
+      name: "Iggy Rosado"
+      person_id: "pbp-iggyrosado"
+      character: "Lawrence"
+    - role: "Replacement Performer"
+      name: "Nirvaan Pal"
+      person_id: "pbp-nirvaanpal"
+      character: "Lawrence"
+    - role: "Replacement Performer"
+      name: "Terrance Bell, Jr."
+      person_id: "pbp-terrancebelljr"
+      character: "Lawrence"
+    - role: "Replacement Performer"
+      name: "Gavin Kim"
+      person_id: "pbp-gavinkim"
+      character: "Lawrence; Zack; Billy; Mason"
+    - role: "Replacement Performer"
+      name: "Sofia Roma Rubino"
+      person_id: "100449"
+      character: "Marcy; Shonelle; Summer"
+    - role: "Replacement Performer"
+      name: "Lulu Lloyd"
+      person_id: "70205"
+      character: "Mrs. Hathaway; Ms. Scheinkopf; Patty; Security Guard #1; Security Guard #2"
+    - role: "Replacement Performer"
+      name: "Badia Farha"
+      person_id: "8072"
+      character: "Ms. Sheinkopf"
+    - role: "Replacement Performer"
+      name: "Natalie Charle Ellis"
+      person_id: "83793"
+      character: "Ms. Sheinkopf; Security Guard #1; Rosalie"
+    - role: "Replacement Performer"
+      name: "Lori Eve Marinacci"
+      person_id: "68642"
+      character: "Rosalie"
+    - role: "Replacement Performer"
+      name: "Becky Gulsvig"
+      person_id: "8982"
+      character: "Rosalie"
+    - role: "Replacement Performer"
+      name: "Emily Cramer"
+      person_id: "30682"
+      character: "Security Guard #1"
+    - role: "Replacement Performer"
+      name: "Cassie Okenka"
+      person_id: "15276"
+      character: "Security Guard #2"
+    - role: "Replacement Performer"
+      name: "Ava Della Pietra"
+      person_id: "pbp-avadellapietra"
+      character: "Shonelle; Marcy; Summer"
+    - role: "Replacement Performer"
+      name: "Annabelle Wachtel"
+      person_id: "pbp-annabellewachtel"
+      character: "Summer"
+    - role: "Replacement Performer"
+      name: "Leo Ash Evens"
+      person_id: "66032"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jason Kisare"
+      person_id: "pbp-jasonkisare"
+      character: "Swing; Billy; Freddy; Lawrence; Mason"
+    - role: "Replacement Performer"
+      name: "Michael Cascetta"
+      person_id: "pbp-michaelcascetta"
+      character: "Swing; Billy; Freddy; Lawrence; Mason"
+    - role: "Replacement Performer"
+      name: "Mikey Sohn"
+      person_id: "pbp-mikeysohn"
+      character: "Swing; Billy; Freddy; Lawrence; Mason"
+    - role: "Replacement Performer"
+      name: "Duke Cutler"
+      person_id: "pbp-dukecutler"
+      character: "Swing; Billy; Freddy; Mason; Zack"
+    - role: "Replacement Performer"
+      name: "Paul Luke Bonenfant"
+      person_id: "pbp-paullukebonenfant"
+      character: "Swing; Billy; Lawrence; Mason; Zack"
+    - role: "Replacement Performer"
+      name: "Jersey Sullivan"
+      person_id: "55060"
+      character: "Swing; Billy; Mason; Lawrence"
+    - role: "Replacement Performer"
+      name: "Colin Lauri"
+      person_id: "pbp-colinlauri"
+      character: "Swing; Billy; Mason; Zack"
+    - role: "Replacement Performer"
+      name: "Raghav Mehrotra"
+      person_id: "pbp-raghavmehrotra"
+      character: "Swing; Freddy"
+    - role: "Replacement Performer"
+      name: "Caroline Basu"
+      person_id: "pbp-carolinebasu"
+      character: "Swing; Katie; Marcy; Shonelle; Summer"
+    - role: "Replacement Performer"
+      name: "Ellie Kim"
+      person_id: "pbp-elliekim"
+      character: "Swing; Katie; Marcy; Shonelle; Summer"
+    - role: "Replacement Performer"
+      name: "Sophia Kekllas"
+      person_id: "pbp-sophiakekllas"
+      character: "Swing; Katie; Marcy; Shonelle; Summer"
+    - role: "Replacement Performer"
+      name: "Theodora Silverman"
+      person_id: "pbp-theodorasilverman"
+      character: "Swing; Katie; Marcy; Shonelle; Summer"
+    - role: "Replacement Performer"
+      name: "Kara Heller"
+      person_id: "pbp-karaheller"
+      character: "Swing; Mrs. Hathaway; Ms. Sheinkopf; Patty; Security Guard #1; Security Guard #2"
+    - role: "Replacement Performer"
+      name: "Crystal Kellogg"
+      person_id: "pbp-crystalkellogg"
+      character: "Swing; Mrs. Hathaway; Security Guard #2"
+    - role: "Replacement Performer"
+      name: "Morgan Rose"
+      person_id: "pbp-morganrose"
+      character: "Swing; Mrs. Hathaway; Security Guard #2"
+    - role: "Replacement Performer"
+      name: "Jesse Swimm"
+      person_id: "55131"
+      character: "Theo"
+    - role: "Replacement Performer"
+      name: "Taylor Caldwell"
+      person_id: "103132"
+      character: "Tomika"
+    - role: "Replacement Performer"
+      name: "Chloé Bryan"
+      person_id: "pbp-chloebryan"
+      character: "Tomika"
+    - role: "Replacement Performer"
+      name: "Gabrielle Greene"
+      person_id: "pbp-gabriellegreene"
+      character: "Tomika"
+    - role: "Replacement Performer"
+      name: "Gianna Harris"
+      person_id: "pbp-giannaharris"
+      character: "Tomika"
+    - role: "Replacement Performer"
+      name: "Madalen Yarbrough Mills"
+      person_id: "pbp-madalenyarbroughmills"
+      character: "Tomika"
+    - role: "Replacement Performer"
+      name: "Madison Elizabeth Lagares"
+      person_id: "pbp-madisonelizabethlagares"
+      character: "Tomika"
+    - role: "Replacement Performer"
+      name: "Darrow Golub"
+      person_id: "pbp-darrowgolub"
+      character: "Zack"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-11-15"
@@ -639,11 +1171,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -669,7 +1199,7 @@ sources:
 
 # School of Rock
 
-*Original musical · opened 06 December 2015 at the Winter Garden Theatre (Broadway), New York*
+*Original musical · opened 06 December 2015 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -682,11 +1212,12 @@ The musical made its Broadway debut and world premiere on December 6, 2015, at t
 | --- | --- |
 | Opened | 2015-12-06 |
 | Previewed from | 2015-11-09 |
+| Previews | unknown |
 | Closed | 2019-01-20 |
 | Performances | unknown |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -738,12 +1269,102 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dewey | Jonathan Wagner | Understudy/Swing |
+| Dewey | Michael Hartney | Understudy/Swing |
+| Dewey | Merritt David Janes | Understudy/Swing |
+| Freddy; Zack | Jersey Sullivan | Understudy/Swing |
+| Katie | Corinne Wilson | Understudy/Swing |
+| Lawrence | Ethan Khusidman | Understudy/Swing |
+| Ned | Tally Sessions | Understudy/Swing |
+| Ned | John Hemphill | Understudy/Swing |
+| Patty | Cassie Okenka | Understudy/Swing |
+| Patty | Natalie Charle Ellis | Understudy/Swing |
+| Rosalie | Emily Cramer | Understudy/Swing |
+| Summer | Carly Gendell | Understudy/Swing |
+| Summer | Evie Dolan | Understudy/Swing |
+| Swing | Sofia Roma Rubino | Understudy/Swing |
+| Swing | Hayden Wall | Understudy/Swing |
+| Swing | Jesse Swimm | Understudy/Swing |
+| Swing | Lulu Lloyd | Understudy/Swing |
+| Swing | Patrick O'Neill | Understudy/Swing |
+| Swing | Jeffrey Samuel Kishinevskiy | Understudy/Swing |
+| Swing; Katie | Ava Della Pietra | Understudy/Swing |
+| Tomika | Shahadi Wright Joseph | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy; Mason | Hayden Wall | Replacement Performer |
+| Billy; Mason | Jeffrey Samuel Kishinevskiy | Replacement Performer |
+| Bob; Cop; Ensemble; Mr. Hamilton; Dewey | Andrew Kober | Replacement Performer |
+| Bob; Cop; Ensemble; Mr. Hamilton; Dewey | Conner John Gilloolly | Replacement Performer |
+| Bob; Cop; Ensemble; Mr. Hamilton; Dewey | Justin Collette | Replacement Performer |
+| Bob; Cop; Mr. Hamilton; Dewey | Michael Hartney | Replacement Performer |
+| Bob; Cop; Mr. Hamilton; Theo | Jeremy Woodard | Replacement Performer |
+| Doug; Ensemble; Mr. Spencer; Ned; Theo | Steven Booth | Replacement Performer |
+| Doug; Ensemble; Mr. Spencer; Theo | J Michael Zygo | Replacement Performer |
+| Ensemble; Dewey | Will Blum | Replacement Performer |
+| Ensemble; Gabe Brown; Jeff Sanderson; Mr. Sanford; Ned | Matt Bittner | Replacement Performer |
+| Ensemble; Gabe Brown; Jeff Sanderson; Mr. Sanford; Ned | Nehal Joshi | Replacement Performer |
+| Ensemble; Mr. Mooneyham; Snake | Josh Tower | Replacement Performer |
+| Ensemble; Mr. Williams; Stanley | Joel Waggoner | Replacement Performer |
+| Ensemble; Mrs. Hathaway | Emily Borromeo | Replacement Performer |
+| Ensemble; Mrs. Hathaway; Patty | Diane Phelan | Replacement Performer |
+| Ensemble; Ms. Sheinkopf; Patty; Rosalie; Security Guard #1 | Lizzie Klemperer | Replacement Performer |
+| Ensemble; Theo | John Arthur Greene | Replacement Performer |
+| Freddy; Zack | Cory Logan | Replacement Performer |
+| Katie | Gabby Gutierrez | Replacement Performer |
+| Lawrence | Iggy Rosado | Replacement Performer |
+| Lawrence | Nirvaan Pal | Replacement Performer |
+| Lawrence | Terrance Bell, Jr. | Replacement Performer |
+| Lawrence; Zack; Billy; Mason | Gavin Kim | Replacement Performer |
+| Marcy; Shonelle; Summer | Sofia Roma Rubino | Replacement Performer |
+| Mrs. Hathaway; Ms. Scheinkopf; Patty; Security Guard #1; Security Guard #2 | Lulu Lloyd | Replacement Performer |
+| Ms. Sheinkopf | Badia Farha | Replacement Performer |
+| Ms. Sheinkopf; Security Guard #1; Rosalie | Natalie Charle Ellis | Replacement Performer |
+| Rosalie | Lori Eve Marinacci | Replacement Performer |
+| Rosalie | Becky Gulsvig | Replacement Performer |
+| Security Guard #1 | Emily Cramer | Replacement Performer |
+| Security Guard #2 | Cassie Okenka | Replacement Performer |
+| Shonelle; Marcy; Summer | Ava Della Pietra | Replacement Performer |
+| Summer | Annabelle Wachtel | Replacement Performer |
+| Swing | Leo Ash Evens | Replacement Performer |
+| Swing; Billy; Freddy; Lawrence; Mason | Jason Kisare | Replacement Performer |
+| Swing; Billy; Freddy; Lawrence; Mason | Michael Cascetta | Replacement Performer |
+| Swing; Billy; Freddy; Lawrence; Mason | Mikey Sohn | Replacement Performer |
+| Swing; Billy; Freddy; Mason; Zack | Duke Cutler | Replacement Performer |
+| Swing; Billy; Lawrence; Mason; Zack | Paul Luke Bonenfant | Replacement Performer |
+| Swing; Billy; Mason; Lawrence | Jersey Sullivan | Replacement Performer |
+| Swing; Billy; Mason; Zack | Colin Lauri | Replacement Performer |
+| Swing; Freddy | Raghav Mehrotra | Replacement Performer |
+| Swing; Katie; Marcy; Shonelle; Summer | Caroline Basu | Replacement Performer |
+| Swing; Katie; Marcy; Shonelle; Summer | Ellie Kim | Replacement Performer |
+| Swing; Katie; Marcy; Shonelle; Summer | Sophia Kekllas | Replacement Performer |
+| Swing; Katie; Marcy; Shonelle; Summer | Theodora Silverman | Replacement Performer |
+| Swing; Mrs. Hathaway; Ms. Sheinkopf; Patty; Security Guard #1; Security Guard #2 | Kara Heller | Replacement Performer |
+| Swing; Mrs. Hathaway; Security Guard #2 | Crystal Kellogg | Replacement Performer |
+| Swing; Mrs. Hathaway; Security Guard #2 | Morgan Rose | Replacement Performer |
+| Theo | Jesse Swimm | Replacement Performer |
+| Tomika | Taylor Caldwell | Replacement Performer |
+| Tomika | Chloé Bryan | Replacement Performer |
+| Tomika | Gabrielle Greene | Replacement Performer |
+| Tomika | Gianna Harris | Replacement Performer |
+| Tomika | Madalen Yarbrough Mills | Replacement Performer |
+| Tomika | Madison Elizabeth Lagares | Replacement Performer |
+| Zack | Darrow Golub | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Zachary Dietz |
+| Associate Conductor | Brandon Ethridge |
+| Conductor | Darren Ledbetter |
+| Music Supervisor | Ethan Popp |
+| Orchestrations by | Andrew Lloyd+Webber |
 | music director | Darren Ledbetter |
 | orchestrations | Andrew Lloyd+Webber |
 
@@ -751,6 +1372,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | JoAnn M Hunter |
+| Director | Laurence Connor |
+| Resident Director | David Ruttura, Kristoffer Cusick |
 | associate choreographer | Patrick O'Neill |
 | associate director | David Ruttura |
 | choreographer | JoAnn M Hunter |
@@ -760,6 +1384,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Abby Hahn, Amanda Jenks |
+| Assistant Lighting Designer | Ken Elliott |
+| Assistant Scenic Designer | Adam Karavatakis |
+| Associate Costume Designer | Lisa Zinni |
+| Associate Hair Designer | Sarah Levine |
+| Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Scenic Designer | Hilary Noxon, Jeremy W Foil |
+| Associate Sound Designer | Adam Fisher |
+| Hair Design | Josh Marquette |
+| Lighting Design | Natasha Katz |
+| Scenic and Costume Design | Anna Louizos |
+| Sound Design | Mick Potter |
 | associate costume designer | Lisa Zinni |
 | associate lighting designer | Craig Stelzenmuller |
 | associate scenic designer | Hilary Noxon |
@@ -772,6 +1408,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Company Manager | Kaitlin Boland, Rosa Taylor |
+| Associate Company Manager | Lisa Jaeger, Rosa Taylor |
+| Company Manager | J Anthony Magner, Kate Egan |
+| Digital Marketing | ABM |
+| Executive Producer | Nina Lannan |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Alana Karpoff, Andy Snyder, Brendan Charles, Emily McGill, Haley DeLuca, Matthew Troillett, Molly Barnett, Rick Miramontez, Ryan Ratelle |
+| Producer | LW Entertainment, The Nederlander Organization, The Shubert Organization, Warner Music Group &amp; Access Industries |
 | casting | Tara Rubin Casting C.S.A. |
 | executive producer | Madeleine Lloyd Webber |
 | producer | The Shubert Organization |
@@ -780,16 +1424,72 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charlene Speyerer, Jason DePinto, Julie DeVore, Stephen Milosevich |
+| Production Props Supervisor | Peter Sarafin |
+| Production Stage Manager | Matthew Leiner |
+| Stage Manager | Charles Underhill, Julie DeVore, Matthew Leiner |
 | production stage manager | Bonnie L Becker |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Peter Donovan, Vince Fay |
+| Drums/Percussion | Gary Seligson |
+| Guitars | Brian Koonin, Jeffrey Lee Campbell, Micah Burgess, Tim Quick |
+| Keyboard Programmer | Stuart Andrews |
+| Keyboards | Brandon Ethridge, Zachary Dietz |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Music Copying | Alden Terry, Emily Grishman Music Preparation |
+| Additional Physical Comedy | Cal McCrystal |
+| Album Produced by | Rob Cavallo |
+| Assistant Dance Captain | Jason DePinto, Kara Heller, Lulu Lloyd |
+| Billy | Luca Padovan |
+| Bob | Merritt David Janes |
+| Book | Julian Fellowes |
+| Cop | Merritt David Janes |
+| Dance Captain | Kara Heller, Morgan Rose, Patrick O'Neill |
+| Dewey | Alex Brightman |
+| Digital | Situation Interactive |
+| Doug | Tally Sessions |
+| Ensemble | Alan H Green, Cassie Okenka, Emily Cramer, Jaygee Macapugay, Jeremy Woodard, John Hemphill, Jonathan Wagner, Merritt David Janes, Michael Hartney, Natalie Charle Ellis, Tally Sessions |
+| Freddy | Dante Melucci |
+| Gabe Brown | John Hemphill |
+| General Management | Bespoke Theatricals |
+| James | Jersey Sullivan |
+| Jeff Sanderson | John Hemphill |
+| Katie | Evie Dolan |
+| Lawrence | Jared Parker |
+| Lyrics | Glenn Slater |
+| Madison | Shahadi Wright Joseph |
+| Marcy | Carly Gendell |
+| Mason | Ethan Khusidman |
+| Mr. Hamilton | Merritt David Janes |
+| Mr. Mooneyham | Alan H Green |
+| Mr. Sanford | John Hemphill |
+| Mr. Spencer | Tally Sessions |
+| Mr. Williams | Michael Hartney |
+| Mrs. Hathaway | Jaygee Macapugay |
+| Ms. Sheinkopf | Emily Cramer |
+| Music | Andrew Lloyd+Webber |
+| Musician | Amadi Chapata, Analisa Leaming, Annabelle Wachtel, Ava Briglia, Becky Gulsvig, Chloé Bryan, Cory Logan, Darrow Golub, Demi Singleton, Diego Lucano, Eric Petersen, Gabby Gutierrez, Gabrielle Greene, Gavin Kim, Gianna Harris, Hudson Loverro, Iggy Rosado, Jenn Gambatese, Jim Kaplan, John Allyn, Jonathan Gould, Jordan Cole, Justin Collette, Katherine McLaughlin, Katie Greendorfer, Layla Capers, Levi Buksbazen, Lori Eve Marinacci, Madalen Yarbrough Mills, Madison Elizabeth Lagares, Mamie Parris, Matthew Jost, Montgomery Lamb, Nirvaan Pal, Olivia Chun, Rachel Katzke, Raghav Mehrotra, Ruth Righi, Sammy Ramirez, Sarah Walsh, Steven Booth, Terrance Bell, Jr., Walden Sullivan, Zachary Zwelling |
+| Ned | Spencer Moses |
+| Patty | Mamie Parris |
+| Production Photographer | Matthew Murphy |
+| Rosalie | Sierra Boggess |
+| Shonelle | Taylor Caldwell |
+| Snake | Alan H Green |
+| Sophie | Corinne Wilson |
+| Stanley | Michael Hartney |
+| Summer | Isabella Russo |
+| Theo | Jeremy Woodard |
+| Tomika | Bobbi MacKenzie |
+| V-Drum Programmer | Gary Seligson |
+| Zack | Brandon Niederauer |
 | book | Julian Fellowes |
 | comedy direction | Cal McCrystal |
 | lyrics | Glenn Slater |
@@ -844,12 +1544,9 @@ Billy is reading a Vogue magazine disguised as Sports Illustrated on …
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

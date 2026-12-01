@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-02-10"
-  closing: null
+  closing: "1930-03-01"
 counts:
   previews: null
   performances: 25
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1930-02-10"
-      end: null
+      end: "1930-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jean Tyler"
+      performer: "Leona Boutelle"
+      person_id: "66294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Tyler"
+      performer: "Mrs. Fiske"
+      person_id: "pbp-mrsfiske"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timmy Tyler"
+      performer: "Andrew J. Lawlor, Jr."
+      person_id: "pbp-andrewjlawlorjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter on the New York Times"
+      performer: "C. W. Van Voorhis"
+      person_id: "pbp-cwvanvoorhis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +164,18 @@ people:
       role: "director (staging)"
       name: "Harrison Grey Fiske"
       person_id: "43681"
+    - department: "direction"
+      role: "Staging"
+      name: "Harrison Grey Fiske"
+      person_id: "43681"
   producers:
     - role: "producer"
+      name: "George C Tyler"
+      person_id: "38477"
+    - role: "Producer"
+      name: "AL Erlanger"
+      person_id: "417"
+    - role: "Producer"
       name: "George C Tyler"
       person_id: "38477"
   crew: []
@@ -176,7 +214,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -198,7 +235,7 @@ sources:
 
 # It's A Grand Life
 
-*Original play · opened 10 February 1930 at the Cort Theatre (Broadway), New York*
+*Original play · opened 10 February 1930 at the Cort Theatre, New York*
 
 ## Run
 
@@ -206,12 +243,13 @@ sources:
 | --- | --- |
 | Opened | 1930-02-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-01 |
 | Performances | 25 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -226,14 +264,18 @@ No pre-Broadway engagement recorded.
 | Doc Burdette | Raymond Van Sickle |
 | Dr. Moran | William Lorenz |
 | Helen Tyler | Fiske |
+| Helen Tyler | Mrs. Fiske |
 | Jean Tyler | Leona Beutelle |
+| Jean Tyler | Leona Boutelle |
 | Joseph | Edward Powell |
 | Major Richard Dale | Robert Barrat |
 | Mercedes Dale | Germaine Giroux |
 | Nikolas Van Tyle | Gene Gowing |
 | Reporter on a Tabloid | Walter Kinsella |
 | Reporter on the New York Times | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Reporter on the New York Times | C. W. Van Voorhis |
 | Timmy Tyler | Andrew Lawlor Jr. |
+| Timmy Tyler | Andrew J. Lawlor, Jr. |
 | Validia Sierra | Virginia Venable |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -241,6 +283,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -250,6 +296,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harrison Grey Fiske |
 | director (staging) | Harrison Grey Fiske |
 
 ## Design
@@ -260,6 +307,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | AL Erlanger, George C Tyler |
 | producer | George C Tyler |
 
 ## Stage Crew
@@ -274,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alan Williams, Hatcher Hughes |
 | playwright | "ii" Alan Williams |
 
 ## Box Office
@@ -294,7 +343,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

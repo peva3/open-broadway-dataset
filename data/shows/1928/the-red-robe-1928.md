@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-12-25"
-  closing: null
+  closing: "1929-05-20"
 counts:
   previews: null
   performances: 167
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1928-12-25"
-      end: null
+      end: "1929-05-20"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jacques; The King's Chamberlain"
+      performer: "Ivan Arbuckle"
+      person_id: "49093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid in Café Zaton"
+      performer: "Sally Coakley"
+      person_id: "97905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid in Café Zaton"
+      performer: "Grace Driggs"
+      person_id: "41474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Courtier"
+      performer: "Ernest Goodheart"
+      person_id: "31501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid in Café Zaton"
+      performer: "Alice Kennedy"
+      person_id: "3334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid in Café Zaton"
+      performer: "Nell Moran"
+      person_id: "84226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanette"
+      performer: "Marjorie Peterson"
+      person_id: "pbp-marjoriepeterson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,10 +269,20 @@ people:
       role: "director (staging)"
       name: "Stanley Logan"
       person_id: "100915"
+    - department: "direction"
+      role: "Staging"
+      name: "Stanley Logan"
+      person_id: "100915"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -259,7 +318,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -286,7 +344,7 @@ sources:
 
 # The Red Robe
 
-*Original play · opened 25 December 1928 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 25 December 1928 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -298,12 +356,13 @@ The Red Robe sometimes translated as The Red Dress (French: La robe rouge) is a 
 | --- | --- |
 | Opened | 1928-12-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-05-20 |
 | Performances | 167 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -314,6 +373,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Courtier | Ernest Goodhart |
+| A Courtier | Ernest Goodheart |
 | A Lady | Peggy Dolan |
 | An Abbe | Charles Froom |
 | Captain La Rolle | Barnett Parker |
@@ -324,12 +384,18 @@ No pre-Broadway engagement recorded.
 | Henri, Count De Cocheforet | Manilla Powers |
 | Hercule | Barry Lupino |
 | His Eminence, Cardinal Richelieu | José Ruben |
+| Jacques; The King's Chamberlain | Ivan Arbuckle |
 | Lieut. Roland De Brissac | George Dobbs |
 | Lieutenant Manet | Charles Carver |
 | Louis XIII | Edward Marshall |
+| Maid in Café Zaton | Alice Kennedy |
+| Maid in Café Zaton | Grace Driggs |
+| Maid in Café Zaton | Nell Moran |
+| Maid in Café Zaton | Sally Coakley |
 | Marie | Violet Carlson |
 | Marquis De Pombal | Roy Gordon |
 | Nanette | Julianne Boyd |
+| Nanette | Marjorie Peterson |
 | Renee De Cocheforet | Helen Gilliland |
 | Sergeant Corbeau | Edward Orchard |
 | Sergeant Malpas | Fred Von Golisch |
@@ -346,6 +412,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -354,6 +424,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Stanley Logan |
 | director (staging) | Stanley Logan |
 
 ## Design
@@ -364,6 +435,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -378,6 +450,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Stanley Weyman |
 | playwright | Stanley Weyman |
 
 ## Box Office
@@ -398,7 +471,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

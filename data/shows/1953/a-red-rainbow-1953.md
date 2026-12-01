@@ -129,16 +129,30 @@ people:
       role: "director (staging)"
       name: "Myron C Fagan"
       person_id: "83154"
+    - department: "direction"
+      role: "Staging"
+      name: "Myron C Fagan"
+      person_id: "83154"
     - department: "design"
       role: "scenic designer"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
       name: "Louis Kennel"
       person_id: "69152"
   producers:
     - role: "producer"
       name: "Bruce Fagan"
       person_id: "13165"
+    - role: "Producer"
+      name: "Bruce Fagan"
+      person_id: "13165"
   crew:
     - role: "stage manager"
+      name: "Al Jones"
+      person_id: "1610"
+    - role: "Stage Manager"
       name: "Al Jones"
       person_id: "1610"
   orchestra: []
@@ -204,6 +218,7 @@ sources:
 | --- | --- |
 | Opened | 1953-09-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-09-26 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -239,6 +254,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -247,24 +266,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Myron C Fagan |
 | director (staging) | Myron C Fagan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Bruce Fagan |
 | producer | Bruce Fagan |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Al Jones |
 | stage manager | Al Jones |
 
 ## Orchestra
@@ -275,6 +298,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Myron C Fagan |
 | playwright | Myron C Fagan |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-10"
-  closing: null
+  closing: "1930-03-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Liberty Theatre"
       city: "New York"
       start: "1930-03-10"
-      end: null
+      end: "1930-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -240,6 +240,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Corbaccio's Servant; Priest"
+      performer: "John Davis"
+      person_id: "57237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Attendant; Singer"
+      performer: "Vincent Sherman"
+      person_id: "107470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leone"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,10 +269,17 @@ people:
       role: "director (staging)"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -287,7 +315,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -325,12 +352,13 @@ Volpone ([volˈpoːne], Italian for "sly fox") is a comedy play by English playw
 | --- | --- |
 | Opened | 1930-03-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Liberty Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -348,9 +376,12 @@ No pre-Broadway engagement recorded.
 | Clerk of the Court | Lucian Scott |
 | Colomba | Sylvia Field |
 | Corbaccio | Edgar Kent |
+| Corbaccio's Servant; Priest | John Davis |
 | Corvino | Henry Mestayer |
 | Court Attendant | Francis Ward |
+| Court Attendant; Singer | Vincent Sherman |
 | Judge | Sanford Meisner |
+| Leone | Albert Dekker |
 | Leone | Albert Van Dekker |
 | Maid to Colomba | Lucille Banner |
 | Mosca | Earle Larimore |
@@ -377,6 +408,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -385,6 +420,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
 ## Design
@@ -395,6 +431,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -409,6 +446,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Stefan Zweig |
+| Writer | Ben Jonson |
 | playwright | Ben Jonson |
 
 ## Box Office
@@ -433,7 +472,6 @@ Volpone insists on disguising himself and having it announced that he has died a
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

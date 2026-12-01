@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-01-29"
-  closing: null
+  closing: "1938-03-05"
 counts:
   previews: null
   performances: 41
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1938-01-29"
-      end: null
+      end: "1938-03-05"
       note: null
   pre_broadway:
     flagged: false
@@ -185,12 +185,27 @@ people:
       role: "director (staging)"
       name: "J Edward Shugrue"
       person_id: "49391"
+    - department: "direction"
+      role: "Staging"
+      name: "Erskine Caldwell"
+      person_id: "pbp-erskinecaldwell"
+    - department: "direction"
+      role: "Staging"
+      name: "J Edward Shugrue"
+      person_id: "49391"
     - department: "design"
       role: "scenic designer"
       name: "Nat Karson"
       person_id: "83728"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nat Karson"
+      person_id: "83728"
   producers:
     - role: "producer"
+      name: "Sam Byrd"
+      person_id: "98048"
+    - role: "Producer"
       name: "Sam Byrd"
       person_id: "98048"
   crew: []
@@ -229,7 +244,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -259,12 +273,13 @@ sources:
 | --- | --- |
 | Opened | 1938-01-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-03-05 |
 | Performances | 41 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -302,6 +317,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -310,18 +329,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Erskine Caldwell, J Edward Shugrue |
 | director (staging) | J Edward Shugrue |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Nat Karson |
 | scenic designer | Nat Karson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam Byrd |
 | producer | Sam Byrd |
 
 ## Stage Crew
@@ -336,6 +358,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the Novel by | Erskine Caldwell |
+| Writer | Alfred Hayes, Leon Alexander |
 | playwright | Alfred Hayes |
 
 ## Box Office
@@ -356,7 +380,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -13,8 +13,8 @@ dates:
   opening: "2017-04-19"
   closing: "2017-07-02"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 87
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -100,7 +100,63 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Regina Giddens; Birdie Hubbard"
+      performer: "Laura Linney"
+      person_id: "64959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Regina Giddens; Birdie Hubbard"
+      performer: "Cynthia Nixon"
+      person_id: "20224"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ben Hubbard; Horace Giddens"
+      performer: "David Alford"
+      person_id: "21488"
+      covers: null
+      start: null
+      end: null
+    - character: "Addie"
+      performer: "Starla Benford"
+      person_id: "100997"
+      covers: null
+      start: null
+      end: null
+    - character: "Leo Hubbard"
+      performer: "William Hochman"
+      person_id: "110858"
+      covers: null
+      start: null
+      end: null
+    - character: "Regina Giddens; Birdie Hubbard"
+      performer: "Kim Martin Cotten"
+      person_id: "63805"
+      covers: null
+      start: null
+      end: null
+    - character: "Cal"
+      performer: "Phil McGlaston"
+      person_id: "pbp-philmcglaston"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexandra Giddens"
+      performer: "Olivia Nikkanen"
+      person_id: "pbp-olivianikkanen"
+      covers: null
+      start: null
+      end: null
+    - character: "Oscar Hubbard; Mr. Marshall"
+      performer: "Tony Ward"
+      person_id: "105988"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +168,54 @@ people:
       role: "producer (artistic director, manhattan theatre club)"
       name: "Lynne Meadow"
       person_id: "70508"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director/SDCF Observer"
+      name: "Ann Noling"
+      person_id: "pbp-annnoling"
+    - department: "direction"
+      role: "Director of Production, Manhattan Theatre Club"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Director of Artistic Operations, Manhattan Theatre Club"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "Director of Marketing, Manhattan Theatre Club"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Director of Casting, Manhattan Theatre Club"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "Associate Artistic Director, Manhattan Theatre Club"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - department: "direction"
+      role: "Director of Play Development, Manhattan Theatre Club"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "Director of Development, Manhattan Theatre Club"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "Artistic Director, Manhattan Theatre Club"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Executive Director, Manhattan Theatre Club"
+      name: "Barry Grove"
+      person_id: "8536"
     - department: "design"
       role: "associate costume designer"
       name: "Daniel Urlie"
@@ -152,6 +256,50 @@ people:
       role: "make-up designer"
       name: "Tommy Kurzman"
       person_id: "105742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Sarah Johnston"
+      person_id: "98747"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Patrick LaChance"
+      person_id: "87216"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -159,8 +307,24 @@ people:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
-  crew: []
-  orchestra: []
+    - role: "Line Producer, Manhattan Theatre Club"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
+  orchestra:
+    - instrument: "Piano Instructor"
+      performer: "David Gardos"
+      person_id: "21757"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -260,12 +424,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -301,8 +461,9 @@ The Little Foxes is a 1939 play by Lillian Hellman, considered a classic of 20th
 | --- | --- |
 | Opened | 2017-04-19 |
 | Previewed from | 2017-03-29 |
+| Previews | 22 |
 | Closed | 2017-07-02 |
-| Performances | unknown |
+| Performances | 87 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -326,12 +487,26 @@ No pre-Broadway engagement recorded.
 | Leo Hubbard | Michael Benz |
 | Mr. Marshall | David Alford |
 | Oscar Hubbard | Darren Goldstein |
+| Regina Giddens; Birdie Hubbard | Cynthia Nixon |
+| Regina Giddens; Birdie Hubbard | Laura Linney |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Addie | Starla Benford | Understudy/Swing |
+| Alexandra Giddens | Olivia Nikkanen | Understudy/Swing |
+| Ben Hubbard; Horace Giddens | David Alford | Understudy/Swing |
+| Cal | Phil McGlaston | Understudy/Swing |
+| Leo Hubbard | William Hochman | Understudy/Swing |
+| Oscar Hubbard; Mr. Marshall | Tony Ward | Understudy/Swing |
+| Regina Giddens; Birdie Hubbard | Kim Martin Cotten | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -341,6 +516,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Manhattan Theatre Club | Lynne Meadow |
+| Assistant Director/SDCF Observer | Ann Noling |
+| Associate Artistic Director, Manhattan Theatre Club | Stephen M Kaus |
+| Director | Daniel Sullivan |
+| Director of Artistic Operations, Manhattan Theatre Club | Amy Gilkes Loe |
+| Director of Casting, Manhattan Theatre Club | Nancy Piccione |
+| Director of Development, Manhattan Theatre Club | Lynne Randall |
+| Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
+| Director of Play Development, Manhattan Theatre Club | Elizabeth Rothman |
+| Director of Production, Manhattan Theatre Club | Joshua Helman |
+| Executive Director, Manhattan Theatre Club | Barry Grove |
+| Fight Director | Thomas Schall |
 | director | Daniel Sullivan |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
 
@@ -348,6 +535,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Sarah Johnston |
+| Assistant Sound Designer | Patrick LaChance |
+| Associate Costume Designer | Daniel Urlie |
+| Associate Hair Designer | Tommy Kurzman |
+| Associate Scenic Designer | Orit Jacoby Carroll |
+| Costume Design | Jane Greenwood |
+| Hair & Wig Design | Tom Watson |
+| Lighting Design | Justin Townsend |
+| Make-Up Design | Tommy Kurzman |
+| Scenic Design | Scott Pask |
+| Sound Design | Fitz Patton |
 | assistant lighting designer | Sarah Johnston |
 | assistant sound designer | Patrick LaChance |
 | associate costume designer | Daniel Urlie |
@@ -363,6 +561,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Caparelliotis Casting |
+| Company Manager | Robert Carroll |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Line Producer, Manhattan Theatre Club | Nicki Hunter |
+| Press Representative | Aaron Meier, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Producer | Manhattan+Theatre+Club |
 | associate general manager | Lindsey Sag |
 | company manager | Robert Carroll |
 | general manager | Florie Seery |
@@ -371,16 +577,24 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Denise Yaney |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano Instructor | David Gardos |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Playwright | Lillian Hellman |
+| Production Photographer | Joan Marcus |
 | lighting programmer | Brad Gray |
 | playwright | Lillian Hellman |
 
@@ -417,14 +631,9 @@ Horace, after discovering this, tells Regina he is going to change his will in f
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -73,12 +73,26 @@ people:
       role: "director (staging)"
       name: "Don Appell"
       person_id: "23902"
+    - department: "direction"
+      role: "Staging"
+      name: "Don Appell"
+      person_id: "23902"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "David Shay"
+      person_id: "22273"
+    - role: "Producer"
+      name: "Richard W Krakauer"
+      person_id: "93230"
+    - role: "Producer"
       name: "David Shay"
       person_id: "22273"
   crew: []
@@ -146,6 +160,7 @@ sources:
 | --- | --- |
 | Opened | 1946-04-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-22 |
 | Performances | 63 |
 | Intermissions | 0 |
@@ -173,6 +188,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -181,18 +200,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Don Appell |
 | director (staging) | Don Appell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | David Shay, Richard W Krakauer |
 | producer | David Shay |
 
 ## Stage Crew
@@ -207,6 +229,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Don Appell |
 | playwright | Don Appell |
 
 ## Box Office

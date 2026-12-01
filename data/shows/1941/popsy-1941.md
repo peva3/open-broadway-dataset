@@ -150,12 +150,29 @@ people:
       role: "director"
       name: "Rowland G Edwards"
       person_id: "96453"
+    - department: "direction"
+      role: "Director"
+      name: "Rowland G Edwards"
+      person_id: "96453"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
   producers:
     - role: "producer"
+      name: "Hugh Skelly"
+      person_id: "47734"
+    - role: "Producer"
+      name: "Theodore Hammerstein"
+      person_id: "104142"
+    - role: "Producer"
+      name: "Denis Du-For"
+      person_id: "pbp-denisdufor"
+    - role: "Producer"
       name: "Hugh Skelly"
       person_id: "47734"
   crew: []
@@ -223,6 +240,7 @@ sources:
 | --- | --- |
 | Opened | 1941-02-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-02-12 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -261,6 +279,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -269,18 +291,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rowland G Edwards |
 | director | Rowland G Edwards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Denis Du-For, Hugh Skelly, Theodore Hammerstein |
 | producer | Hugh Skelly |
 
 ## Stage Crew
@@ -295,6 +320,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frederick Herendeen |
 | playwright | Frederick Herendeen |
 
 ## Box Office

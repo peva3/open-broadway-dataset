@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-04-18"
-  closing: null
+  closing: "1927-05-07"
 counts:
   previews: null
   performances: 24
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1927-04-18"
-      end: null
+      end: "1927-05-07"
       note: null
   pre_broadway:
     flagged: false
@@ -115,11 +115,24 @@ people:
       role: "director (staging)"
       name: "Dudley Digges"
       person_id: "25879"
+    - department: "direction"
+      role: "Staging"
+      name: "Dudley Digges"
+      person_id: "82681"
   producers:
     - role: "producer"
       name: "A L Jones"
       person_id: "254"
     - role: "producer (by arrangement with)"
+      name: "Stuart Walker"
+      person_id: "101878"
+    - role: "Producer"
+      name: "Morris Green"
+      person_id: "81858"
+    - role: "Producer"
+      name: "Al Jones"
+      person_id: "1610"
+    - role: "Arranging Producer"
       name: "Stuart Walker"
       person_id: "101878"
   crew: []
@@ -158,7 +171,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -180,7 +192,7 @@ sources:
 
 # Love Is Like That
 
-*Original play · opened 18 April 1927 at the Cort Theatre (Broadway), New York*
+*Original play · opened 18 April 1927 at the Cort Theatre, New York*
 
 ## Run
 
@@ -188,12 +200,13 @@ sources:
 | --- | --- |
 | Opened | 1927-04-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-07 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -221,6 +234,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,6 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Dudley Digges |
 | director (staging) | Dudley Digges |
 
 ## Design
@@ -239,6 +257,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arranging Producer | Stuart Walker |
+| Producer | Al Jones, Morris Green |
 | producer | A L Jones |
 | producer (by arrangement with) | Stuart Walker |
 
@@ -254,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Kenyon Nicholson, SN Behrman |
 | playwright | Kenyon Nicholson |
 
 ## Box Office
@@ -274,7 +295,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

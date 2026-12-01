@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-10-07"
   opening: "2010-10-25"
   closing: "2011-04-09"
 counts:
-  previews: null
-  performances: 0
+  previews: 20
+  performances: 180
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -72,7 +72,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hoke Coleburn"
+      performer: "James Earl Jones"
+      person_id: "51464"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Daisy Werthan"
+      performer: "Maureen Anderman"
+      person_id: "77056"
+      covers: null
+      start: null
+      end: null
+    - character: "Boolie Werthan"
+      performer: "Allen Fitzpatrick"
+      person_id: "3761"
+      covers: null
+      start: null
+      end: null
+    - character: "Hoke Coleburn"
+      performer: "Count Stovall"
+      person_id: "pbp-countstovall"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,6 +105,10 @@ people:
       role: "composer (incidental music)"
       name: "Mark Bennett"
       person_id: "74580"
+    - department: "music"
+      role: "Associate Composer"
+      name: "Matthew Henning"
+      person_id: "76705"
     - department: "direction"
       role: "director"
       name: "David Esbjornson"
@@ -88,6 +117,10 @@ people:
       role: "associate director"
       name: "Jon Emmanuel"
       person_id: "59028"
+    - department: "direction"
+      role: "Director"
+      name: "David Esbjornson"
+      person_id: "21711"
     - department: "design"
       role: "sound designer"
       name: "Christopher Cronin"
@@ -124,6 +157,50 @@ people:
       role: "assistant scenic designer"
       name: "Yoshinori Tanokura"
       person_id: "112317"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Moria Clinton"
+      person_id: "81821"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Keri Thibodeau"
+      person_id: "63548"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Tim Brown"
+      person_id: "104924"
   producers:
     - role: "producer"
       name: "Adam Zotovich"
@@ -131,11 +208,65 @@ people:
     - role: "producer (in association with)"
       name: "Michael Filerman"
       person_id: "78660"
+    - role: "Producer"
+      name: "Jed Bernstein"
+      person_id: "54121"
+    - role: "Producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Beth Kloiber"
+      person_id: "pbp-bethkloiber"
+    - role: "Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "StylesFour Productions"
+      person_id: "pbp-stylesfourproductions"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Shawn Emamjomeh"
+      person_id: "pbp-shawnemamjomeh"
+    - role: "Producer"
+      name: "Larry Hirschhorn"
+      person_id: "pbp-larryhirschhorn"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
   crew:
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
     - role: "stage manager"
+      name: "Matthew Farrell"
+      person_id: "76688"
+    - role: "Production Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
   orchestra: []
@@ -318,11 +449,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -360,9 +488,10 @@ Driving Miss Daisy is a play by American playwright Alfred Uhry, about the relat
 | Field | Value |
 | --- | --- |
 | Opened | 2010-10-25 |
-| Previewed from | — |
+| Previewed from | 2010-10-07 |
+| Previews | 20 |
 | Closed | 2011-04-09 |
-| Performances | unknown |
+| Performances | 180 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -382,23 +511,34 @@ No pre-Broadway engagement recorded.
 | Daisy Werthan | Maureen Anderman |
 | Hoke Colburn | Stovall |
 | Hoke Colburn | James Earl Jones |
+| Hoke Coleburn | James Earl Jones |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Boolie Werthan | Allen Fitzpatrick | Understudy/Swing |
+| Daisy Werthan | Maureen Anderman | Understudy/Swing |
+| Hoke Coleburn | Count Stovall | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Composer | Matthew Henning |
 | composer (incidental music) | Mark Bennett |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | David Esbjornson |
 | associate director | Jon Emmanuel |
 | director | David Esbjornson |
 
@@ -406,6 +546,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Keri Thibodeau |
+| Assistant Projection Designer | Tim Brown |
+| Assistant Scenic Designer | Yoshinori Tanokura |
+| Assistant Sound Designer | Alex Neumann |
+| Associate Costume Designer | Moria Clinton |
+| Associate Scenic Designer | Kacie Hultgren |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Peter Kaczorowski |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Christopher Cronin |
 | assistant lighting designer | Keri Thibodeau |
 | assistant scenic designer | Yoshinori Tanokura |
 | associate costume designer | Moria Clinton |
@@ -420,6 +571,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Dave Clemmons |
+| Company Manager | Bruce Klinger |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | DKC/O&amp;M |
+| Marketing Services | Above+The+Title+Entertainment |
+| Press Representative | Elizabeth Wagner, Molly Barnett, Rick Miramontez |
+| Producer | Adam Zotovich, Al Nocciolino, Beth Kloiber, Carl Moellenberg, Daryl Roth, Elizabeth I McCann, Jane Bergère, Jed Bernstein, Jon B Platt, Larry Hirschhorn, Roger Berlind, Ruth Hendel, Shawn Emamjomeh, Spring Sirkin, StylesFour Productions, Wendy Federman |
+| Website/Interactive Marketing | SpotCo |
 | advertising | Inc. Spotco |
 | casting | Dave Clemmons Casting |
 | company manager | Bruce Klinger |
@@ -434,6 +594,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Karen Armstrong |
+| Stage Manager | Matthew Farrell |
 | production stage manager | Karen Armstrong |
 | stage manager | Matthew Farrell |
 
@@ -445,6 +607,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht, Kate Wilson |
+| First Produced off-Broadway in 1987 | Playwrights Horizons |
+| Music | Mark Bennett |
+| Photographer | Carol Rosegg |
+| Playwright | Alfred Uhry |
+| Produced in Association with | Michael Filerman |
+| Technical Supervisor | Larry Morley |
 | dialect coach | Kate Wilson |
 | playwright | Alfred Uhry |
 | production photographer | Carol Rosegg |
@@ -488,13 +657,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-03-11"
-  closing: null
+  closing: "1929-03-31"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Craig Theatre"
       city: "New York"
       start: "1929-03-11"
-      end: null
+      end: "1929-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Stewart Sands"
+      performer: "Norman Pearce"
+      person_id: "85470"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +150,18 @@ people:
       role: "director (staging)"
       name: "Ralph Murphy"
       person_id: "91136"
+    - department: "direction"
+      role: "Staging"
+      name: "Ralph Murphy"
+      person_id: "91136"
   producers:
     - role: "producer"
+      name: "Martin Mooney"
+      person_id: "75324"
+    - role: "Producer"
+      name: "Thomson Burtis"
+      person_id: "pbp-thomsonburtis"
+    - role: "Producer"
       name: "Martin Mooney"
       person_id: "75324"
   crew: []
@@ -183,7 +200,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +229,13 @@ sources:
 | --- | --- |
 | Opened | 1929-03-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-31 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Craig Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -241,6 +258,7 @@ No pre-Broadway engagement recorded.
 | Peter Vorhees | Don Darcy |
 | Robert Hudson | Jack McKee |
 | Shirley Hudson | Gladys Griswold |
+| Stewart Sands | Norman Pearce |
 | Stewart Sands | Norman V Pearce |
 | William Hudson | Frank Monroe |
 
@@ -250,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +280,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ralph Murphy |
 | director (staging) | Ralph Murphy |
 
 ## Design
@@ -268,6 +291,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Martin Mooney, Thomson Burtis |
 | producer | Martin Mooney |
 
 ## Stage Crew
@@ -282,6 +306,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Martin Mooney, Thomson Burtis |
 | playwright | Martin Mooney |
 
 ## Box Office
@@ -302,7 +327,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-03-11"
   opening: "1997-04-03"
   closing: "1997-07-06"
 counts:
@@ -184,7 +184,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Standby for Margaret Whiting"
+      performer: "Denise Lor"
+      person_id: "22970"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby for Lesley Ann Warren"
+      performer: "Jane Summerhays"
+      person_id: "52771"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jeffry Denman"
+      person_id: "54374"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jody Ripplinger"
+      person_id: "56211"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Bill Szobody"
+      person_id: "11301"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Deborah Yates"
+      person_id: "22720"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -208,6 +244,46 @@ people:
       role: "composer/lyricist"
       name: "Richard A Whiting"
       person_id: "92455"
+    - department: "music"
+      role: "Musical Director"
+      name: "Bryan Louiselle"
+      person_id: "13304"
+    - department: "music"
+      role: "Conductor"
+      name: "Bryan Louiselle"
+      person_id: "13304"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Grant Sturiale"
+      person_id: "41830"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Dick Lieb"
+      person_id: "23497"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jack Cortner"
+      person_id: "pbp-jackcortner"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Torrie Zito"
+      person_id: "106016"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Assistant Musical Supervisor"
+      name: "Jan Rosenberg"
+      person_id: "52429"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Bryan Louiselle"
+      person_id: "13304"
     - department: "direction"
       role: "assistant choreographer"
       name: "Aiko Nakasone"
@@ -216,6 +292,26 @@ people:
       role: "director/choreographer"
       name: "Wayne Cilento"
       person_id: "109592"
+    - department: "direction"
+      role: "Director"
+      name: "Wayne Cilento"
+      person_id: "109592"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Wayne Cilento"
+      person_id: "109592"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Tracey Langran"
+      person_id: "106047"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Aiko Nakasone"
+      person_id: "1444"
     - department: "design"
       role: "associate scenic designer"
       name: "Andy Warfel"
@@ -248,6 +344,58 @@ people:
       role: "assistant scenic designer"
       name: "Zhanna Gurvich"
       person_id: "112587"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Projection Design"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Andy Warfel"
+      person_id: "4917"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Marcia K McDonald"
+      person_id: "72162"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Susan Ruddie"
+      person_id: "pbp-susanruddie"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Thom Heyer"
+      person_id: "104307"
   producers:
     - role: "producer"
       name: "Louise Westergaard"
@@ -255,6 +403,39 @@ people:
     - role: "associate producer"
       name: "Nancy La Vista"
       person_id: "83519"
+    - role: "Producer"
+      name: "Louise Westergaard"
+      person_id: "69657"
+    - role: "Producer"
+      name: "Mark Schwartz"
+      person_id: "74795"
+    - role: "Producer"
+      name: "Bob Cuillo"
+      person_id: "pbp-bobcuillo"
+    - role: "Producer"
+      name: "Roger Dean"
+      person_id: "pbp-rogerdean"
+    - role: "Producer"
+      name: "Obie Bailey"
+      person_id: "pbp-obiebailey"
+    - role: "Producer"
+      name: "Stephen O'Neil"
+      person_id: "pbp-stephenoneil"
+    - role: "Producer"
+      name: "Abraham Salaman"
+      person_id: "pbp-abrahamsalaman"
+    - role: "Associate Producer"
+      name: "Nicole Michele Cuillo"
+      person_id: "pbp-nicolemichelecuillo"
+    - role: "Associate Producer"
+      name: "Nancy La Vista"
+      person_id: "83519"
+    - role: "Associate Producer"
+      name: "L. Michael Post"
+      person_id: "pbp-lmichaelpost"
+    - role: "Associate Producer"
+      name: "Elisa Sterling"
+      person_id: "pbp-elisasterling"
   crew:
     - role: "production stage manager"
       name: "Diane DiVita"
@@ -262,6 +443,18 @@ people:
     - role: "stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Production Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+    - role: "Assistant Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "Assistant Stage Manager"
+      name: "Rachel Swenson"
+      person_id: "pbp-rachelswenson"
   orchestra:
     - instrument: "reeds"
       performer: "Andrew Sterman"
@@ -299,7 +492,107 @@ people:
       performer: "Tony Tedesco"
       person_id: "105979"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Grant Sturiale"
+      person_id: "41830"
+      chair: null
+    - instrument: "Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Drums"
+      performer: "Tony Tedesco"
+      person_id: "105979"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kate Dennis"
+      person_id: "pbp-katedennis"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Javier Gandara"
+      person_id: "53221"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Robbie Kirshoff"
+      person_id: "93645"
+      chair: null
+    - instrument: "Harp"
+      performer: "Nancy Brennand"
+      person_id: "83431"
+      chair: null
+    - instrument: "Member of John Pizzarelli Trio - Bass"
+      performer: "Martin Pizzarelli"
+      person_id: "pbp-martinpizzarelli"
+      chair: null
+    - instrument: "Member of John Pizzarelli Trio - Guitar, Banjo"
+      performer: "John Pizzarelli"
+      person_id: "58352"
+      chair: null
+    - instrument: "Member of John Pizzarelli Trio - Piano"
+      performer: "Ray Kennedy"
+      person_id: "pbp-raykennedy"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Ed Shea"
+      person_id: "26631"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Robert Eldridge"
+      person_id: "pbp-roberteldridge"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dan Block"
+      person_id: "pbp-danblock"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Scott Shachter"
+      person_id: "99058"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Trombone"
+      performer: "George Gesslein"
+      person_id: "38780"
+      chair: null
+    - instrument: "Trombone"
+      performer: "John Fedchock"
+      person_id: "pbp-johnfedchock"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Rock Ciccarone"
+      person_id: "pbp-rockciccarone"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jon Owens"
+      person_id: "59053"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jane Bodle"
+      person_id: "52485"
+      character: "Standby for Darcie Roberts; Standby for Jessica Molaskey"
+    - role: "Replacement Performer"
+      name: "Mary Ellen Stuart"
+      person_id: "75744"
+      character: "Standby for Lesley Ann Warren"
+    - role: "Replacement Performer"
+      name: "Sean Palmer"
+      person_id: "99164"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-03-16"
@@ -428,11 +721,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -470,7 +761,8 @@ Dream is a musical revue based on the songs of Johnny Mercer. The book is by Jac
 | Field | Value |
 | --- | --- |
 | Opened | 1997-04-03 |
-| Previewed from | — |
+| Previewed from | 1997-03-11 |
+| Previews | unknown |
 | Closed | 1997-07-06 |
 | Performances | 109 |
 | Intermissions | 1 |
@@ -513,12 +805,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby for Lesley Ann Warren | Jane Summerhays | Understudy/Swing |
+| Standby for Margaret Whiting | Denise Lor | Understudy/Swing |
+| Swing | Bill Szobody | Understudy/Swing |
+| Swing | Deborah Yates | Understudy/Swing |
+| Swing | Jeffry Denman | Understudy/Swing |
+| Swing | Jody Ripplinger | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby for Darcie Roberts; Standby for Jessica Molaskey | Jane Bodle | Replacement Performer |
+| Standby for Lesley Ann Warren | Mary Ellen Stuart | Replacement Performer |
+| Swing | Sean Palmer | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Jack Cortner, Torrie Zito |
+| Assistant Musical Supervisor | Jan Rosenberg |
+| Associate Conductor | Grant Sturiale |
+| Conductor | Bryan Louiselle |
+| Musical Director | Bryan Louiselle |
+| Musical Supervisor | Donald Pippin |
+| Orchestrations | Dick Lieb |
+| Vocal Arrangements | Bryan Louiselle, Donald Pippin |
 | associate conductor | Grant Sturiale |
 | composer/lyricist | Richard A Whiting |
 | dance music arranger | Jeanine Tesori |
@@ -529,6 +844,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Aiko Nakasone, Tracey Langran |
+| Assistant Director | Tripp Phillips |
+| Choreographer | Wayne Cilento |
+| Director | Wayne Cilento |
 | assistant choreographer | Aiko Nakasone |
 | director/choreographer | Wayne Cilento |
 
@@ -536,6 +855,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Susan Ruddie, Thom Heyer |
+| Assistant Scenic Design | Zhanna Gurvich |
+| Associate Costume Design | Marcia K McDonald |
+| Associate Lighting Design | Benjamin Pearcy |
+| Associate Scenic Design | Andy Warfel |
+| Associate Sound Design | Janet Smith |
+| Costume Design | Ann Hould Ward |
+| Hair Design | David H Lawrence |
+| Lighting Design | Ken Billington |
+| Projection Design | Howard Werner |
+| Scenic Design | David Mitchell |
+| Sound Design | Peter Fitzgerald |
 | assistant scenic designer | Zhanna Gurvich |
 | associate scenic designer | Andy Warfel |
 | costume designer | Ann Hould Ward |
@@ -549,6 +880,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Associate Producer | Elisa Sterling, L. Michael Post, Nancy La Vista, Nicole Michele Cuillo |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Joka Kops |
+| General Manager | Ralph Roseman |
+| General Press Representative | Susan L Schulman |
+| Marketing | FourFront, Inc. |
+| Producer | Abraham Salaman, Bob Cuillo, Louise Westergaard, Mark Schwartz, Obie Bailey, Roger Dean, Stephen O'Neil |
 | advertising | Inc. Serino Coyne |
 | associate producer | Nancy La Vista |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -562,6 +901,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Gianino, Rachel Swenson |
+| Production Stage Manager | Diane DiVita |
+| Stage Manager | Tripp Phillips |
 | production stage manager | Diane DiVita |
 | stage manager | Tripp Phillips |
 
@@ -569,6 +911,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Peter Donovan |
+| Drums | Tony Tedesco |
+| French Horn | Javier Gandara, Kate Dennis |
+| Guitar | Robbie Kirshoff |
+| Harp | Nancy Brennand |
+| Member of John Pizzarelli Trio - Bass | Martin Pizzarelli |
+| Member of John Pizzarelli Trio - Guitar, Banjo | John Pizzarelli |
+| Member of John Pizzarelli Trio - Piano | Ray Kennedy |
+| Percussion | Ed Shea |
+| Piano | Grant Sturiale |
+| Reeds | Andrew Sterman, Dan Block, Dennis Anderson, Robert Eldridge, Scott Shachter |
+| Trombone | George Gesslein, John Fedchock, Rock Ciccarone |
+| Trumpet | Jon Owens, Larry Lunetta, Robert Millikan |
 | bass | Peter Donovan |
 | drums | Tony Tedesco |
 | french horn | Javier Gandara |
@@ -583,6 +938,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the lyrics | Johnny Mercer |
+| Conceived and Mercer Visualization | Jack Wrangler |
+| Conception | Louise Westergaard |
+| Dance Arrangements | Jeanine Tesori |
+| Dance Captain | Jeffry Denman, Jody Ripplinger |
+| Dance Supervisor | Jerome Vivona |
+| Featured Songs | Bernard Hanighen, Billy Strayhorn, David Raksin, Duke Ellington, Harold Arlen, Harry Warren, Henry Mancini, Hoagy Carmichael, James Van+Heusen, Jerome Kern, Johnny Mercer, Matt Malneck, Richard A Whiting, Rube Bloom, Victor Schertzinger, Walter Donaldson, Ziggy Elman |
+| Furs | Ben Kahn Furs |
+| Men's Formal Wear | Brioni |
+| Mercer Song Titles Arrangements | Jeanine Tesori |
+| Music Preparation Supervisor | Larry H. Abel |
+| Musical Coordinator | Mel Rodnon |
+| Originally Staged and Developed | Tennessee Repertory Theatre |
+| Photographer | Carol Rosegg |
+| Production Coordinator | Tripp Phillips |
+| Production Supervisor | Roy Sears |
+| Rehearsal Pianist | David Gursky |
+| Special Musical Arrangements | The John Pizzarelli Trio |
+| Synthesizer Programmer | Brett Alan Sommer |
+| Technical Supervisor | Harris Production Services |
 | conceiver | Jack Wrangler |
 | musical coordinator | Mel Rodnon |
 | production supervisor | Roy Sears |
@@ -627,13 +1002,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

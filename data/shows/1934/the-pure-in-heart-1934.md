@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-03-20"
-  closing: null
+  closing: "1934-03-31"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1934-03-20"
-      end: null
+      end: "1934-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -205,12 +205,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "1st Detective; Broderick"
+      performer: "Michael Gray"
+      person_id: "78726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Detective; Iceman"
+      performer: "Owen Martin"
+      person_id: "86422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Postman; Wilkes"
+      performer: "Scott Moore"
+      person_id: "99028"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Richard Myers"
+      person_id: "92998"
+    - department: "music"
+      role: "Incidental Music"
       name: "Richard Myers"
       person_id: "92998"
     - department: "direction"
@@ -221,14 +246,32 @@ people:
       role: "director (staging)"
       name: "Edward Massey"
       person_id: "28119"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Massey"
+      person_id: "28119"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
     - department: "design"
       role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Richard Aldrich"
       person_id: "92464"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   crew: []
   orchestra: []
   replacements: []
@@ -265,7 +308,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -295,12 +337,13 @@ sources:
 | --- | --- |
 | Opened | 1934-03-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-03-31 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -311,6 +354,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Detective | Michael Gray |
+| 1st Detective; Broderick | Michael Gray |
+| 2nd Detective; Iceman | Owen Martin |
 | A Singer | Frances Langford |
 | Albertina Rasch Girl | Amalie Ideal |
 | Albertina Rasch Girl | Mary Mascher |
@@ -335,6 +380,7 @@ No pre-Broadway engagement recorded.
 | Otto Bauer | CH Davis |
 | Pa Sparks | Joseph Allenton |
 | Postman | Scott Moore |
+| Postman; Wilkes | Scott Moore |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -342,16 +388,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Richard Myers |
 | composer (incidental music) | Richard Myers |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Albertina Rasch |
+| Staging | Edward Massey |
 | choreographer | Albertina Rasch |
 | director (staging) | Edward Massey |
 
@@ -359,12 +412,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alfred De Liagre, Jr., Richard Aldrich |
 | producer | Richard Aldrich |
 
 ## Stage Crew
@@ -379,6 +434,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Howard Lawson |
 | playwright | John Howard Lawson |
 
 ## Box Office
@@ -399,7 +455,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

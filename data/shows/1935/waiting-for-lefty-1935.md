@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-03-26"
-  closing: null
+  closing: "1935-07-01"
 counts:
   previews: null
   performances: 144
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1935-03-26"
-      end: null
+      end: "1935-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fatt; Fayette; Reilly"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice"
+      performer: "Dane Clark"
+      person_id: "20832"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,14 +192,29 @@ people:
       role: "director"
       name: "Clifford Odets"
       person_id: "19101"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "direction"
+      role: "Director"
+      name: "Sanford Meisner"
+      person_id: "98576"
     - department: "design"
       role: "scenic designer"
+      name: "Alexander Chertoff"
+      person_id: "2596"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Alexander Chertoff"
       person_id: "2596"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -221,7 +250,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -260,12 +288,13 @@ The play debuted on Sunday, January 6, 1935, at the Civic Repertory Theatre on 1
 | --- | --- |
 | Opened | 1935-03-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-07-01 |
 | Performances | 144 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -283,6 +312,7 @@ No pre-Broadway engagement recorded.
 | Dr. Benjamin | Clifford Odets |
 | Edna | Ruth Nelson |
 | Fatt | Russell Collins |
+| Fatt; Fayette; Reilly | Russell Collins |
 | Florrie | Paula Miller |
 | Henchman | Abner Biberman |
 | Irv | Walter Coy |
@@ -291,6 +321,7 @@ No pre-Broadway engagement recorded.
 | Secretary | Dorothy Patten |
 | Sid | Herbert Ratner |
 | Voice | Wendell K Phillips |
+| Voice | Dane Clark |
 | Voice | Harry Stone |
 | Voice | Lee J Cobb |
 | Voice | Bernard Zanville |
@@ -302,6 +333,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -310,18 +345,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Odets, Sanford Meisner |
 | director | Clifford Odets |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Alexander Chertoff |
 | scenic designer | Alexander Chertoff |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -336,6 +374,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clifford Odets |
 | playwright | Clifford Odets |
 
 ## Box Office
@@ -362,7 +401,6 @@ A man named Agate talks to the taxi drivers, insulting their weakness and insult
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

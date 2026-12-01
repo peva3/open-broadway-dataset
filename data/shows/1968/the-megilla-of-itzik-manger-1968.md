@@ -13,7 +13,7 @@ dates:
   opening: "1968-10-09"
   closing: "1968-12-15"
 counts:
-  previews: null
+  previews: 2
   performances: 78
   intermissions: 1
 runtime_minutes: null
@@ -100,7 +100,68 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Assorted Characters; Ensemble; Fanfosso; Fastrigosso; Interlocutor"
+      performer: "Mike Burstyn"
+      person_id: "79574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ahasueras; Ensemble; Mordechai"
+      performer: "Pesach Burstein"
+      person_id: "88958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Characters of assorted sexes; Ensemble; Second Interlocutor; Vayzatha"
+      performer: "Ariel Furman"
+      person_id: "6535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Different Jews; Ensemble; Fanfosso's Daughter; Haman; Tailor"
+      performer: "Zisha Gold"
+      person_id: "112602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Innkeeper; Various Mothers; Vashti; Zeresh"
+      performer: "Lillian Lux"
+      person_id: "67458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Girl; 2nd Girl; Ensemble; Esther; Other Girls; Tailor's Apprentice"
+      performer: "Susan Walters"
+      person_id: "102216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Evelyn Kingsley"
+      person_id: "32925"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Esther; Vashti; Zeresh"
+      performer: "Evelyn Kingsley"
+      person_id: "32925"
+      covers: null
+      start: null
+      end: null
+    - character: "Ahasueras; Haman"
+      performer: "Menashe Oppenheim"
+      person_id: "78193"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -120,8 +181,20 @@ people:
       role: "director"
       name: "Shmuel Bunim"
       person_id: "99980"
+    - department: "direction"
+      role: "Director"
+      name: "Samuel Bunim"
+      person_id: "98311"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Amnon Kabatchnik"
+      person_id: "4315"
     - department: "design"
       role: "lighting designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Lighting Design"
       name: "Eldon Elder"
       person_id: "28962"
   producers:
@@ -131,6 +204,15 @@ people:
     - role: "producer"
       name: "Solomon Sagall"
       person_id: "100499"
+    - role: "Producer"
+      name: "Zvi Kolitz"
+      person_id: "pbp-zvikolitz"
+    - role: "Producer"
+      name: "Solomon Sagall"
+      person_id: "100499"
+    - role: "Producer"
+      name: "Alice Peerce"
+      person_id: "pbp-alicepeerce"
   crew: []
   orchestra: []
   replacements: []
@@ -163,12 +245,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -196,6 +276,7 @@ sources:
 | --- | --- |
 | Opened | 1968-10-09 |
 | Previewed from | — |
+| Previews | 2 |
 | Closed | 1968-12-15 |
 | Performances | 78 |
 | Intermissions | 1 |
@@ -211,14 +292,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Girl; 2nd Girl; Ensemble; Esther; Other Girls; Tailor's Apprentice | Susan Walters |
 | Ahasueras | Menashe Oppenheim |
+| Ahasueras; Ensemble; Mordechai | Pesach Burstein |
+| Assorted Characters; Ensemble; Fanfosso; Fastrigosso; Interlocutor | Mike Burstyn |
+| Characters of assorted sexes; Ensemble; Second Interlocutor; Vayzatha | Ariel Furman |
+| Different Jews; Ensemble; Fanfosso's Daughter; Haman; Tailor | Zisha Gold |
 | Ensemble | Susan Walters |
 | Ensemble | Zisha Gold |
+| Ensemble; Innkeeper; Various Mothers; Vashti; Zeresh | Lillian Lux |
 | Fastrigosso | Michael Burstein |
 | Performer | Lillizn Lux |
 | Performer | Mike Burstein |
 | Performer | Pesach Burstein |
 | Second Interlocutor | Ariel Furman |
+| Unnamed role | Evelyn Kingsley |
 | Vashti | Evelyn Kingsley |
 | Vashti | Lillian Lux |
 
@@ -226,7 +314,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ahasueras; Haman | Menashe Oppenheim | Understudy/Swing |
+| Esther; Vashti; Zeresh | Evelyn Kingsley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -239,6 +334,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Amnon Kabatchnik |
+| Director | Samuel Bunim |
 | assistant director | Amnon Kabatchnik |
 | director | Shmuel Bunim |
 
@@ -246,12 +343,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Eldon Elder |
 | lighting designer | Eldon Elder |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lawrence Rothman |
+| General Manager | Lawrence Rothman |
+| Press Representative | David Lipsky, Lisa Lipsky |
+| Producer | Alice Peerce, Solomon Sagall, Zvi Kolitz |
 | assistant to the producer | Joel Sagall |
 | general manager | Lawrence Rothman |
 | press representative | David Lipsky |
@@ -269,6 +371,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dov Seltzer, Hayim Hefer, Itzik Manger, Samuel Bunim |
+| Book Adaptor | Samuel Bunim |
+| Conducted | Max Meth |
+| English commentaries | Joe Darion |
+| Lyrics | Dov Seltzer, Hayim Hefer, Itzik Manger, Samuel Bunim |
+| Music | Dov Seltzer |
+| Music Copyist | Bob Haring Jr. |
 | music copyist | Bob Haring Jr. |
 
 ## Box Office
@@ -290,7 +399,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -299,7 +407,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

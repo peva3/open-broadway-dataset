@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-04-29"
   opening: "1990-05-01"
   closing: "1991-05-19"
 counts:
-  previews: null
+  previews: 8
   performances: 440
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1990-05-01"
       end: "1991-05-19"
@@ -149,12 +149,139 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "John Dossett"
+      person_id: "57296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steve Guttenberg"
+      person_id: "101523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashley Crow"
+      person_id: "pbp-ashleycrow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Randolph"
+      person_id: "58402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Minister"
+      performer: "Craig Bockhorn"
+      person_id: "19954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamaican Waiter; Tom"
+      performer: "L Peter Callender"
+      person_id: "64375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Verica"
+      person_id: "pbp-tomverica"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Uncle Fred"
+      performer: "Michael Warren Powell"
+      person_id: "79278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Dorothy; Leah"
+      performer: "Joyce Reehling"
+      person_id: "60552"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Peter; Taylor"
+      performer: "Brian Cousins"
+      person_id: "12823"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Dorothy; Leah; Mrs. Boyle"
+      performer: "Cynthia Darlow"
+      person_id: "20195"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter"
+      performer: "John Dossett"
+      person_id: "57296"
+      covers: null
+      start: null
+      end: null
+    - character: "Rita"
+      performer: "Kimberly Dudwitt"
+      person_id: "63845"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Dorothy; Leah; Rita"
+      performer: "Susan Gabriel"
+      person_id: "102090"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Boyle; Minister; Old Man; Uncle Fred"
+      performer: "Ron Parady"
+      person_id: "95669"
+      covers: null
+      start: null
+      end: null
+    - character: "Minister; Old Man; Uncle Fred"
+      performer: "Wyman Pendleton"
+      person_id: "112153"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Boyle"
+      performer: "Michael Warren Powell"
+      person_id: "79278"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Boyle"
+      performer: "Joyce Reehling"
+      person_id: "60552"
+      covers: null
+      start: null
+      end: null
+    - character: "Jamaican Waiter; Minister; Tom"
+      performer: "Monté Russell"
+      person_id: "81762"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Norman René"
+      person_id: "85478"
+    - department: "direction"
+      role: "Director"
       name: "Norman René"
       person_id: "85478"
     - department: "design"
@@ -185,6 +312,34 @@ people:
       role: "costume designer"
       name: "Walker Hicklin"
       person_id: "108796"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "Costume Design"
+      name: "Walker Hicklin"
+      person_id: "108796"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Debra J Kletter"
+      person_id: "22733"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Design"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "Wig Design"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -198,8 +353,29 @@ people:
     - role: "original producer"
       name: "South Coast Repertory"
       person_id: "100649"
+    - role: "Producer"
+      name: "Christopher Gould"
+      person_id: "pbp-christophergould"
+    - role: "Producer"
+      name: "Suzanne Golden"
+      person_id: "102337"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Associate Producer"
+      name: "Lawrence J Wilker"
+      person_id: "65324"
+    - role: "Original Producer"
+      name: "The Circle Repertory Company"
+      person_id: "pbp-thecirclerepertorycompany"
   crew:
     - role: "stage manager"
+      name: "M A Howard"
+      person_id: "70549"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
       name: "M A Howard"
       person_id: "70549"
   orchestra: []
@@ -542,11 +718,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -574,7 +747,7 @@ sources:
 
 # Prelude to a Kiss
 
-*Original play · opened 01 May 1990 at the Hayes Theatre, New York*
+*Original play · opened 01 May 1990 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -587,12 +760,13 @@ The play was later adapted into a 1992 film of the same title. Lucas adapted the
 | Field | Value |
 | --- | --- |
 | Opened | 1990-05-01 |
-| Previewed from | — |
+| Previewed from | 1990-04-29 |
+| Previews | 8 |
 | Closed | 1991-05-19 |
 | Performances | 440 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -606,11 +780,15 @@ No pre-Broadway engagement recorded.
 | Aunt Dorothy | Susan Gabriel |
 | Aunt Dorothy | Cynthia Darlow |
 | Aunt Dorothy | Joyce Reehling |
+| Aunt Dorothy; Leah | Joyce Reehling |
 | Dr. Boyle | Larry Bryggman |
 | Ensemble | Brian Cousins |
 | Ensemble | Kimberly Dudwitt |
 | Ensemble | Michael Warren Powell |
+| Ensemble; Minister | Craig Bockhorn |
+| Ensemble; Uncle Fred | Michael Warren Powell |
 | Jamaican Waiter | L Peter Callender |
+| Jamaican Waiter; Tom | L Peter Callender |
 | Minister | Wyman Pendleton |
 | Minister | Craig Bockhorn |
 | Minister | Ron Parady |
@@ -620,12 +798,32 @@ No pre-Broadway engagement recorded.
 | Rita | Mary Louise Parker |
 | Taylor | John Dossett |
 | Tom | Monté Russell |
+| Unnamed role | Steve Guttenberg |
+| Unnamed role | John Dossett |
+| Unnamed role | John Randolph |
+| Unnamed role | Ashley Crow |
+| Unnamed role | Tom Verica |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aunt Dorothy; Leah; Mrs. Boyle | Cynthia Darlow | Understudy/Swing |
+| Aunt Dorothy; Leah; Rita | Susan Gabriel | Understudy/Swing |
+| Dr. Boyle | Michael Warren Powell | Understudy/Swing |
+| Dr. Boyle; Minister; Old Man; Uncle Fred | Ron Parady | Understudy/Swing |
+| Jamaican Waiter; Minister; Tom | Monté Russell | Understudy/Swing |
+| Minister; Old Man; Uncle Fred | Wyman Pendleton | Understudy/Swing |
+| Mrs. Boyle | Joyce Reehling | Understudy/Swing |
+| Peter | John Dossett | Understudy/Swing |
+| Peter; Taylor | Brian Cousins | Understudy/Swing |
+| Rita | Kimberly Dudwitt | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -635,12 +833,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Norman René |
 | director | Norman René |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Walker Hicklin |
+| Hair Design | Bobby H Grayson |
+| Lighting Design | Debra J Kletter |
+| Scenic Design | Loy Arcenas |
+| Sound Design | Scott Lehrer |
+| Wig Design | Bobby H Grayson |
 | assistant lighting designer | Susan A White |
 | costume designer | Walker Hicklin |
 | hair and wig designer | Bobby H Grayson |
@@ -653,6 +859,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Associate Producer | Lawrence J Wilker |
+| Casting Consultant | LaPadura- Hart |
+| Company Manager | Douglas C Baker |
+| General Manager | David, Strong, Warner, Inc. |
+| General Press Representative | The Joshua Ellis Office |
+| Original Producer | The Circle Repertory Company |
+| Producer | Christopher Gould, Suzanne Golden, The+Dodgers |
 | advertising | LeDonne  Wilner |
 | associate producer | Lawrence J Wilker |
 | casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -668,6 +882,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Harker |
+| Stage Manager | M A Howard |
 | stage manager | M A Howard |
 
 ## Orchestra
@@ -678,6 +894,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Commissioned and Originally Produced by | South Coast Repertory |
+| Photographer | Bob Marshak, Gerry Goodstein |
+| Writer | Craig Lucas |
 | original production | The Circle Repertory |
 | playwright | Craig Lucas |
 | playwright's assistant | Ben Pesner |
@@ -722,14 +941,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

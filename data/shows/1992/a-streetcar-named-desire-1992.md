@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-03-17"
   opening: "1992-04-12"
   closing: "1992-08-09"
 counts:
-  previews: null
+  previews: 31
   performances: 137
   intermissions: 0
 runtime_minutes: null
@@ -156,12 +156,58 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Eunice Hubbell; Flower Vendor; Negro Woman"
+      performer: "Susan Aston"
+      person_id: "102025"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Collector"
+      performer: "Michael P Connor"
+      person_id: "79036"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Mitchell"
+      performer: "James Gandolfini"
+      person_id: "51546"
+      covers: null
+      start: null
+      end: null
+    - character: "Blanche Du Bois"
+      performer: "Leslie C Hendrix"
+      person_id: "66663"
+      covers: null
+      start: null
+      end: null
+    - character: "Nurse; Stella Kowalski"
+      performer: "Deborah La Coy"
+      person_id: "22693"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor"
+      performer: "Richard Thomsen"
+      person_id: "93196"
+      covers: null
+      start: null
+      end: null
+    - character: "Pablo Gonzales; Stanley Kowalski; Steve Hubbell"
+      performer: "Don Yesso"
+      person_id: "24141"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "direction"
+      role: "Director"
       name: "Gregory Mosher"
       person_id: "41996"
     - department: "design"
@@ -188,7 +234,58 @@ people:
       role: "sound designer"
       name: "Scott Lehrer"
       person_id: "99012"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mary Beth Kuhn"
+      person_id: "pbp-marybethkuhn"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Patricia Woodbridge"
+      person_id: "87131"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sarah Edwards"
+      person_id: "98713"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Donna Riley"
+      person_id: "24475"
+  producers:
+    - role: "Producer"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - role: "Producer"
+      name: "James Walsh"
+      person_id: "52272"
+    - role: "Producer"
+      name: "Capital Cities / ABC Inc."
+      person_id: "pbp-capitalcitiesabcinc"
+    - role: "Producer"
+      name: "Suntory International Corporation"
+      person_id: "102013"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "production stage manager"
       name: "Michael F Ritchie"
@@ -196,6 +293,12 @@ people:
     - role: "stage manager"
       name: "Sally J Jacobs"
       person_id: "97938"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
+      name: "Sally Jacobs"
+      person_id: "97939"
   orchestra: []
   replacements: []
 box_office:
@@ -346,11 +449,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -389,7 +489,8 @@ A Streetcar Named Desire is one of Williams' most influential plays. It still ra
 | Field | Value |
 | --- | --- |
 | Opened | 1992-04-12 |
-| Previewed from | — |
+| Previewed from | 1992-03-17 |
+| Previews | 31 |
 | Closed | 1992-08-09 |
 | Performances | 137 |
 | Intermissions | 0 |
@@ -428,7 +529,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blanche Du Bois | Leslie C Hendrix | Understudy/Swing |
+| Doctor | Richard Thomsen | Understudy/Swing |
+| Eunice Hubbell; Flower Vendor; Negro Woman | Susan Aston | Understudy/Swing |
+| Harold Mitchell | James Gandolfini | Understudy/Swing |
+| Nurse; Stella Kowalski | Deborah La Coy | Understudy/Swing |
+| Pablo Gonzales; Stanley Kowalski; Steve Hubbell | Don Yesso | Understudy/Swing |
+| Young Collector | Michael P Connor | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -438,12 +551,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gregory Mosher |
 | director | Gregory Mosher |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sarah Edwards |
+| Assistant Scenic Design | Mary Beth Kuhn, Patricia Woodbridge |
+| Assistant Sound Design | Donna Riley |
+| Associate Lighting Design | Howard Werner |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Kevin Rigdon |
+| Scenic Design | Ben Edwards |
+| Sound Design | Scott Lehrer |
 | assistant scenic designer | Patricia Woodbridge |
 | assistant sound designer | Donna Riley |
 | associate lighting designer | Howard Werner |
@@ -455,6 +577,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Ann Goulder, Billy Hopkins, Suzanne Smith |
+| Company Manager | Lisa M Poyer |
+| General Manager | James Walsh |
+| Press Representative | Bill Evans &amp; Associates, Susan L Schulman |
+| Producer | Capital Cities / ABC Inc., Gregory Mosher, James Walsh, Suntory International Corporation, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | casting | Suzanne Smith |
 | company manager | Lisa M Poyer |
@@ -464,6 +592,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Sally Jacobs |
 | production stage manager | Michael F Ritchie |
 | stage manager | Sally J Jacobs |
 
@@ -475,6 +605,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Consultant | Michael Barrett |
+| Writer | Tennessee Williams |
 | music consultant | Michael Barrett |
 | playwright | Tennessee Williams |
 
@@ -522,13 +654,9 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

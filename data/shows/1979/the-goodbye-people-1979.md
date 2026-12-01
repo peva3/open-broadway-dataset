@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-04-17"
   opening: "1979-04-30"
   closing: "1979-04-30"
 counts:
-  previews: null
+  previews: 16
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -80,6 +80,10 @@ people:
       role: "director"
       name: "Jeff Bleckner"
       person_id: "54142"
+    - department: "direction"
+      role: "Director"
+      name: "Jeff Bleckner"
+      person_id: "54142"
     - department: "design"
       role: "costume designer"
       name: "Elizabeth Palmer"
@@ -92,6 +96,18 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Elizabeth Palmer"
+      person_id: "29706"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -102,8 +118,26 @@ people:
     - role: "producer"
       name: "Maurice Rosenfield"
       person_id: "77215"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+    - role: "Producer"
+      name: "Maurice Rosenfield"
+      person_id: "77215"
+    - role: "Associate Producer"
+      name: "Charlotte Dicker"
+      person_id: "17296"
+    - role: "Associate Producer"
+      name: "Jamie Rosenfield"
+      person_id: "52359"
+    - role: "Original Producer"
+      name: "Solari Theatre Ensemble"
+      person_id: "pbp-solaritheatreensemble"
   crew:
     - role: "stage manager"
+      name: "Fritz Holt"
+      person_id: "37199"
+    - role: "Stage Manager"
       name: "Fritz Holt"
       person_id: "37199"
   orchestra: []
@@ -140,7 +174,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -175,7 +208,8 @@ The Goodbye People is a play by Herb Gardner. The play had a brief run on Broadw
 | Field | Value |
 | --- | --- |
 | Opened | 1979-04-30 |
-| Previewed from | — |
+| Previewed from | 1979-04-17 |
+| Previews | 16 |
 | Closed | 1979-04-30 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -204,6 +238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -212,12 +250,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jeff Bleckner |
 | director | Jeff Bleckner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Elizabeth Palmer |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | Santo Loquasto |
 | costume designer | Elizabeth Palmer |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Santo Loquasto |
@@ -226,6 +268,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Fred Golden |
+| Associate Producer | Charlotte Dicker, Jamie Rosenfield |
+| Company Manager | Gary Gunas |
+| General Manager | Marvin A Krauss |
+| General Press Representative | The Merlin Group, Ltd. |
+| Original Producer | Solari Theatre Ensemble |
+| Press Representative | Becky Flora |
+| Producer | Joseph Kipness, Maurice Rosenfield |
 | advertising | Ash  LeDonne |
 | associate producer | Jamie Rosenfield |
 | company manager | Gary Gunas |
@@ -239,6 +289,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Fritz Holt |
 | stage manager | Fritz Holt |
 
 ## Orchestra
@@ -249,6 +300,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Arne Lewis |
+| Production Supervisor | Fritz Holt |
+| Writer | Herb Gardner |
 | playwright | Herb Gardner |
 | production photographer | Arne Lewis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -271,7 +325,6 @@ The dramedy focuses on elderly Max Silverman, who is determined to reopen the Co
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

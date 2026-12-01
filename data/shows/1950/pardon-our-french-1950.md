@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1950-10-05"
       end: "1951-01-06"
@@ -450,6 +450,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer; An Hors D'oeuvre"
+      performer: "Fay DeWitt"
+      person_id: "33510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre; Showgirl"
+      performer: "Cynthia Cavanaugh"
+      person_id: "20189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre; Showgirl"
+      performer: "Felice Ingersoll"
+      person_id: "33576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre; Showgirl"
+      performer: "Sandra Insel"
+      person_id: "98485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre; Showgirl"
+      performer: "Jackson Jourdan"
+      person_id: "50853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre; Showgirl"
+      performer: "Diana Laye"
+      person_id: "23294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre; Showgirl"
+      performer: "Millicent Roy"
+      person_id: "79991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre; Showgirl"
+      performer: "June St Clair"
+      person_id: "61508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre; Showgirl"
+      performer: "Helen L Thompson"
+      person_id: "45341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Brahm van den Berg"
+      person_id: "pbp-brahmvandenberg"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -458,10 +528,30 @@ people:
       role: "musical director"
       name: "Harry Sukman"
       person_id: "44433"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harry Sukman"
+      person_id: "44433"
     - department: "direction"
       role: "choreographer"
       name: "Ernest Matray"
       person_id: "31543"
+    - department: "direction"
+      role: "Director"
+      name: "Ole Olsen"
+      person_id: "85708"
+    - department: "direction"
+      role: "Director"
+      name: "Chic Johnson"
+      person_id: "17590"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ernst Matray"
+      person_id: "31666"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Maria Matray"
+      person_id: "pbp-mariamatray"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
@@ -470,15 +560,46 @@ people:
       role: "costume designer"
       name: "Jack Mosser"
       person_id: "50518"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jack Mosser"
+      person_id: "50518"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jack of Hollywood"
+      person_id: "pbp-jackofhollywood"
+    - department: "design"
+      role: "Denise Darcel's gowns designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ole Olsen"
       person_id: "85708"
+    - role: "Producer"
+      name: "Ole Olsen"
+      person_id: "85708"
+    - role: "Producer"
+      name: "Chic Johnson"
+      person_id: "17590"
   crew:
     - role: "stage manager"
       name: "Dennis Murray"
       person_id: "23058"
     - role: "assistant stage manager"
+      name: "Walter Russell"
+      person_id: "109292"
+    - role: "Stage Manager"
+      name: "Dennis Murray"
+      person_id: "23058"
+    - role: "Assistant Stage Manager"
+      name: "Howard Joslin"
+      person_id: "47449"
+    - role: "Assistant Stage Manager"
       name: "Walter Russell"
       person_id: "109292"
   orchestra: []
@@ -536,7 +657,7 @@ sources:
 
 # Pardon Our French
 
-*Original revue · opened 05 October 1950 at the Broadway Theatre (Broadway), New York*
+*Original revue · opened 05 October 1950 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -544,11 +665,12 @@ sources:
 | --- | --- |
 | Opened | 1950-10-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-01-06 |
 | Performances | 100 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -569,6 +691,14 @@ No pre-Broadway engagement recorded.
 | An Hors D'oeuvre | Millicent Roy |
 | An Hors D'oeuvre | Orlando Merdene |
 | An Hors D'oeuvre | Sandra Insel |
+| An Hors D'oeuvre; Showgirl | Cynthia Cavanaugh |
+| An Hors D'oeuvre; Showgirl | Diana Laye |
+| An Hors D'oeuvre; Showgirl | Felice Ingersoll |
+| An Hors D'oeuvre; Showgirl | Helen L Thompson |
+| An Hors D'oeuvre; Showgirl | Jackson Jourdan |
+| An Hors D'oeuvre; Showgirl | June St Clair |
+| An Hors D'oeuvre; Showgirl | Millicent Roy |
+| An Hors D'oeuvre; Showgirl | Sandra Insel |
 | Dancer | Carolyn Wells |
 | Dancer | Cecile Descant |
 | Dancer | Christine Petersen |
@@ -587,6 +717,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Richard Cahill |
 | Dancer | Richard Wyatt |
 | Dancer | Sally Sorvo |
+| Dancer | Brahm van den Berg |
 | Performer | Six Mighty Atoms |
 | Performer | The Konyots |
 | Performer | Bill Shirley |
@@ -611,6 +742,7 @@ No pre-Broadway engagement recorded.
 | Performer | Phillip Terry |
 | Performer | Richard Clayton |
 | Performer | Robert Rossellat |
+| Performer; An Hors D'oeuvre | Fay DeWitt |
 | Showgirl | Jackson Jourdan |
 | Singer | Stacey Scott |
 | Singer | Walter Russell |
@@ -626,22 +758,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Harry Sukman |
 | musical director | Harry Sukman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ernst Matray, Maria Matray |
+| Director | Chic Johnson, Ole Olsen |
 | choreographer | Ernest Matray |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jack Mosser, Jack of Hollywood |
+| Denise Darcel's gowns designer | Ernest Schrapps |
+| Scenic Design | Albert R Johnson |
 | costume designer | Jack Mosser |
 | scenic designer | Albert R Johnson |
 
@@ -649,6 +791,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John J Garrity |
+| General Press Representative | Samuel J Friedman |
+| Producer | Chic Johnson, Ole Olsen |
 | company manager | John J Garrity |
 | general press representative | Samuel J Friedman |
 | press assistant | Ted Isaacs |
@@ -658,6 +803,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Howard Joslin, Walter Russell |
+| Stage Manager | Dennis Murray |
 | assistant stage manager | Walter Russell |
 | stage manager | Dennis Murray |
 
@@ -669,6 +816,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics | Olsen &amp; Johnson |
+| Additional music | Harry Sukman |
+| Book | Chic Johnson, Ole Olsen |
+| Lyrics | Edward Heyman |
+| Music | Victor Young |
+| Sketches | Olsen &amp; Johnson |
 | sketches | Ole Olsen |
 
 ## Box Office

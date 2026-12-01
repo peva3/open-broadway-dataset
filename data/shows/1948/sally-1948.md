@@ -325,6 +325,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singer; Toto"
+      performer: "Lucy Hillary"
+      person_id: "70024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Czechogovinio"
+      performer: "Willie Howard"
+      person_id: "111763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga; Singer"
+      performer: "Andrea Mann"
+      person_id: "4591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Bedlington"
+      performer: "Bibi Osterwald"
+      person_id: "11000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; The Old Waiter"
+      performer: "Holger Sorenson"
+      person_id: "47118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadina; Singer"
+      performer: "Gloria Sullivan"
+      person_id: "41143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; The Young Waiter"
+      performer: "Charles Wood"
+      person_id: "17176"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -357,12 +406,36 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Conductor"
+      name: "David Mordecai"
+      person_id: "22078"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Pembroke Davenport"
+      person_id: "88741"
     - department: "direction"
       role: "director (staging)"
       name: "Billy Gilbert"
       person_id: "11521"
     - department: "direction"
       role: "choreographer"
+      name: "Richard Barstow"
+      person_id: "92501"
+    - department: "direction"
+      role: "Staging"
+      name: "Billy Gilbert"
+      person_id: "11521"
+    - department: "direction"
+      role: "Choreography"
       name: "Richard Barstow"
       person_id: "92501"
     - department: "design"
@@ -373,10 +446,28 @@ people:
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Henry Mulle"
+      person_id: "46295"
   producers:
     - role: "producer"
       name: "Hunt Stromberg Jr."
       person_id: "47799"
+    - role: "Producer"
+      name: "Hunt Stromberg Jr."
+      person_id: "47799"
+    - role: "Producer"
+      name: "William Berney"
+      person_id: "pbp-williamberney"
   crew: []
   orchestra: []
   replacements: []
@@ -451,6 +542,7 @@ The piece was first produced in 1920 on Broadway by Florenz Ziegfeld, and ran fo
 | --- | --- |
 | Opened | 1948-05-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-06-05 |
 | Performances | 36 |
 | Intermissions | 1 |
@@ -484,9 +576,13 @@ No pre-Broadway engagement recorded.
 | Dancer | Marcia Maier |
 | Dancer | Mary Alice Bingham |
 | Dancer | Aura Vainio |
+| Duke of Czechogovinio | Willie Howard |
+| Lily Bedlington | Bibi Osterwald |
 | Mickey Sinclair | Robert Shackleton |
 | Mrs. Vischer Van Alstyn | Kathryn Cameron |
 | Nadina | Gloria Sullivan |
+| Nadina; Singer | Gloria Sullivan |
+| Olga; Singer | Andrea Mann |
 | Otis Hooper | Jack Goode |
 | Performer | Bibi Osterwald |
 | Performer | Willie Howard |
@@ -507,6 +603,9 @@ No pre-Broadway engagement recorded.
 | Singer | Audrey Guard |
 | Singer | Richard Oneto |
 | Singer | Ruth Johnston |
+| Singer; The Old Waiter | Holger Sorenson |
+| Singer; The Young Waiter | Charles Wood |
+| Singer; Toto | Lucy Hillary |
 | The Young Waiter | Charles Wood |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -515,10 +614,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Philip J Lang |
+| Conductor | David Mordecai |
+| Musical Supervisor | Pembroke Davenport |
+| Orchestrations | Robert Russell Bennett |
 | composer | Jerome Kern |
 | conductor | David Mordecai |
 | lyricist | P G Wodehouse |
@@ -531,6 +638,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Richard Barstow |
+| Staging | Billy Gilbert |
 | choreographer | Richard Barstow |
 | director (staging) | Billy Gilbert |
 
@@ -538,6 +647,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Henry Mulle |
+| Lighting Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | costume designer | Henry Mulle |
 | scenic designer | Stewart Chaney |
 
@@ -545,6 +657,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Hunt Stromberg Jr., William Berney |
 | producer | Hunt Stromberg Jr. |
 
 ## Stage Crew
@@ -559,6 +672,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Guy Bolton |
+| Lyrics | Clifford Grey, P G Wodehouse |
+| Music | Jerome Kern |
 | production associate | David Lowe |
 
 ## Box Office

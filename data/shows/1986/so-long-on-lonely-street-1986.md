@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-03-23"
   opening: "1986-04-03"
   closing: "1986-05-18"
 counts:
-  previews: null
+  previews: 8
   performances: 53
   intermissions: 0
 runtime_minutes: null
@@ -80,6 +80,10 @@ people:
       role: "composer (incidental music)"
       name: "Hal Lanier"
       person_id: "42908"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Hal Lanier"
+      person_id: "42908"
     - department: "direction"
       role: "technical director"
       name: "Jack Magnifico"
@@ -88,6 +92,14 @@ people:
       role: "director"
       name: "Kent Stephens"
       person_id: "63526"
+    - department: "direction"
+      role: "Director"
+      name: "Kent Stephens"
+      person_id: "63526"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jack Magnifico"
+      person_id: "50450"
     - department: "design"
       role: "lighting designer"
       name: "Allen Lee Hughes"
@@ -104,6 +116,18 @@ people:
       role: "scenic designer"
       name: "Mark Morton"
       person_id: "74740"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Morton"
+      person_id: "74740"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -114,8 +138,20 @@ people:
     - role: "producer"
       name: "Robert Franz"
       person_id: "94124"
+    - role: "Producer"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
+      name: "Robert Franz"
+      person_id: "94124"
   crew:
     - role: "assistant stage manager"
+      name: "Michael Hartman"
+      person_id: "78752"
+    - role: "Assistant Stage Manager"
       name: "Michael Hartman"
       person_id: "78752"
   orchestra: []
@@ -192,7 +228,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -221,7 +256,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1986-04-03 |
-| Previewed from | — |
+| Previewed from | 1986-03-23 |
+| Previews | 8 |
 | Closed | 1986-05-18 |
 | Performances | 53 |
 | Intermissions | 0 |
@@ -250,16 +286,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Hal Lanier |
 | composer (incidental music) | Hal Lanier |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Kent Stephens |
+| Technical Director | Jack Magnifico |
 | director | Kent Stephens |
 | technical director | Jack Magnifico |
 
@@ -267,6 +310,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Allen Lee Hughes |
+| Scenic Design | Mark Morton |
 | costume designer | Jane Greenwood |
 | lighting designer | Allen Lee Hughes |
 | poster designer | Bob Lyons |
@@ -276,6 +322,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, Serino, Coyne &amp; Nappi |
+| Casting | Jay Binder |
+| Company Manager | Richard Seader |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Cheryl Crawford, Paul B Berkowsky, Robert Franz |
 | advertising | Mike Mones |
 | casting | Jay Binder |
 | company manager | Richard Seader |
@@ -290,6 +342,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael Hartman |
 | assistant stage manager | Michael Hartman |
 
 ## Orchestra
@@ -300,6 +353,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Presenter | Alliance Theatre |
+| Photographer | Michael Romanos |
+| Pre-Broadway engagement presented at | The Nickerson Theatre |
+| Produced in Arrangement with | Alliance Theatre |
+| Produced in association with | J Arnold Nickerson, Maxine Makover, Stanford Makover |
+| Production Supervisor | Roger Shea |
+| Writer | Sandra Deer |
 | playwright | Sandra Deer |
 | production photographer | Michael Romanos |
 | production supervisor | Roger Shea |
@@ -337,7 +397,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

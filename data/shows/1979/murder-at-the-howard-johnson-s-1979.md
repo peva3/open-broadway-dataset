@@ -13,7 +13,7 @@ dates:
   opening: "1979-05-17"
   closing: "1979-05-20"
 counts:
-  previews: null
+  previews: 10
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -65,12 +65,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Arlene Miller"
+      performer: "Dorothy Emmerson"
+      person_id: "25063"
+      covers: null
+      start: null
+      end: null
+    - character: "Mitchell Lavell; Paul Miller"
+      performer: "Harvey Siegel"
+      person_id: "44596"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Marshall W Mason"
+      person_id: "75007"
+    - department: "direction"
+      role: "Director"
       name: "Marshall W Mason"
       person_id: "75007"
     - department: "design"
@@ -85,6 +101,18 @@ people:
       role: "costume designer"
       name: "Sara Brook"
       person_id: "98610"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "associate producer"
       name: "Fred Walker"
@@ -92,6 +120,18 @@ people:
     - role: "producer"
       name: "Lee Guber"
       person_id: "65622"
+    - role: "Producer"
+      name: "Lee Guber"
+      person_id: "65622"
+    - role: "Producer"
+      name: "Shelly Gross"
+      person_id: "99733"
+    - role: "Associate Producer"
+      name: "David S. Newman"
+      person_id: "pbp-davidsnewman"
+    - role: "Associate Producer"
+      name: "Fred Walker"
+      person_id: "36696"
   crew:
     - role: "stage manager"
       name: "Conwell Worthington II"
@@ -99,6 +139,12 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Conwell S. Worthington II"
+      person_id: "19659"
   orchestra: []
   replacements: []
 box_office:
@@ -130,11 +176,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -169,6 +213,7 @@ Murder at the Howard Johnson's is a 1979 play in two acts by American playwright
 | --- | --- |
 | Opened | 1979-05-17 |
 | Previewed from | — |
+| Previews | 10 |
 | Closed | 1979-05-20 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -194,7 +239,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arlene Miller | Dorothy Emmerson | Understudy/Swing |
+| Mitchell Lavell; Paul Miller | Harvey Siegel | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -204,12 +256,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marshall W Mason |
 | director | Marshall W Mason |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sara Brook |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Karl Eigsti |
 | costume designer | Sara Brook |
 | lighting designer | Richard Nelson |
 | scenic designer | Karl Eigsti |
@@ -218,6 +274,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | David S. Newman, Fred Walker |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| Company Manager | Stephen H Arnold |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Joshua Ellis, Rima Corben, Solters &amp; Roskin, Inc. |
+| Producer | Lee Guber, Shelly Gross |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the general manager | Charlotte W Wilcox |
 | associate producer | Fred Walker |
@@ -231,6 +294,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Conwell S. Worthington II |
 | production stage manager | Mortimer Halpern |
 | stage manager | Conwell Worthington II |
 
@@ -242,6 +307,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Consultant | Bob Dishy |
+| Technical Supervisor | Mitch Miller |
+| Writer | Ron Clark, Sam Bobrick |
 | creative consultant | Bob Dishy |
 | playwright | Ron Clark |
 | technical supervisor | Mitch Miller |
@@ -266,14 +334,13 @@ The play is a dark comedy about a love triangle between a woman and two men who 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

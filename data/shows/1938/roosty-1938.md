@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-02-14"
-  closing: null
+  closing: "1938-02-28"
 counts:
   previews: null
   performances: 8
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1938-02-14"
-      end: null
+      end: "1938-02-28"
       note: null
   pre_broadway:
     flagged: false
@@ -122,12 +122,23 @@ people:
       role: "director (staging)"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Staging"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "Nat Karson"
       person_id: "83728"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nat Karson"
+      person_id: "83728"
   producers:
     - role: "producer"
+      name: "Albert Lewis"
+      person_id: "2146"
+    - role: "Producer"
       name: "Albert Lewis"
       person_id: "2146"
   crew: []
@@ -166,7 +177,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -188,7 +198,7 @@ sources:
 
 # Roosty
 
-*Original play · opened 14 February 1938 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 14 February 1938 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -196,12 +206,13 @@ sources:
 | --- | --- |
 | Opened | 1938-02-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-02-28 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -230,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,18 +253,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Nat Karson |
 | scenic designer | Nat Karson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert Lewis |
 | producer | Albert Lewis |
 
 ## Stage Crew
@@ -264,6 +282,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Martin Berkeley |
 | playwright | Martin Berkeley |
 
 ## Box Office
@@ -284,7 +303,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

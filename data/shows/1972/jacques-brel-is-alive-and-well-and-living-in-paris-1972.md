@@ -88,16 +88,30 @@ people:
       role: "conductor"
       name: "Wolfgang Knittel"
       person_id: "112082"
+    - department: "music"
+      role: "Musical Director"
+      name: "Mort Shuman"
+      person_id: "81906"
     - department: "direction"
       role: "director"
+      name: "Moni Yakim"
+      person_id: "81641"
+    - department: "direction"
+      role: "Director"
       name: "Moni Yakim"
       person_id: "81641"
   producers:
     - role: "producer"
       name: "Bill Levine"
       person_id: "11188"
+    - role: "Producer"
+      name: "Bill Levine"
+      person_id: "11188"
   crew:
     - role: "production stage manager"
+      name: "Philip Price"
+      person_id: "89818"
+    - role: "Production Stage Manager"
       name: "Philip Price"
       person_id: "89818"
   orchestra: []
@@ -134,6 +148,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -171,6 +186,7 @@ In 2003, David Bowie included the cast recording in a list of 25 of his favorite
 | --- | --- |
 | Opened | 1972-09-15 |
 | Previewed from | 1972-09-13 |
+| Previews | unknown |
 | Closed | 1972-10-28 |
 | Performances | 51 |
 | Intermissions | 1 |
@@ -199,10 +215,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Mort Shuman |
 | composer | Jacques Brel |
 | conductor | Wolfgang Knittel |
 | musical director | Mort Shuman |
@@ -211,6 +232,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Moni Yakim |
 | director | Moni Yakim |
 
 ## Design
@@ -221,6 +243,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ivan Black |
+| Producer | Bill Levine |
 | press representative | Ivan Black |
 | producer | Bill Levine |
 
@@ -228,6 +252,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Philip Price |
 | production stage manager | Philip Price |
 
 ## Orchestra
@@ -238,6 +263,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional material | Eric Blau, Mort Shuman |
+| Based on lyrics and commentary | Jacques Brel |
+| Conception | Eric Blau, Mort Shuman |
+| Conducted | Wolfgang Knittel |
+| English lyrics | Eric Blau, Mort Shuman |
+| Music | Jacques Brel |
+| Music Arrangements | Wolfgang Knittel |
 | additional material | Mort Shuman |
 | music | Francois Rauber |
 
@@ -259,6 +291,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

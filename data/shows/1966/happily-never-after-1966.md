@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-03-03"
   opening: "1966-03-10"
   closing: "1966-03-12"
 counts:
-  previews: null
+  previews: 7
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -65,12 +65,75 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Joan Mills"
+      performer: "Barbara Barrie"
+      person_id: "8126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Mills"
+      performer: "Karen Black"
+      person_id: "61758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Kingsley"
+      performer: "Ken Kercheval"
+      person_id: "63176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Kingsley"
+      performer: "Rochelle Oliver"
+      person_id: "95235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Mills"
+      performer: "Gerald S O'Loughlin"
+      person_id: "39936"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joan Mills"
+      performer: "Nancy Franklin"
+      person_id: "83484"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Mills"
+      performer: "Robert Baines"
+      person_id: "93730"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Kingsley"
+      performer: "Don Travanty"
+      person_id: "pbp-dontravanty"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Kingsley; Sarah Mills"
+      performer: "Nancy Tribush"
+      person_id: "83604"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
     - department: "design"
@@ -85,8 +148,26 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
+      name: "Frank Granat"
+      person_id: "35501"
+    - role: "Producer"
+      name: "George W George"
+      person_id: "39546"
+    - role: "Producer"
       name: "Frank Granat"
       person_id: "35501"
   crew:
@@ -96,6 +177,12 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Robert Baines"
+      person_id: "93730"
   orchestra: []
   replacements: []
 box_office:
@@ -127,12 +214,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -158,7 +242,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1966-03-10 |
-| Previewed from | — |
+| Previewed from | 1966-03-03 |
+| Previews | 7 |
 | Closed | 1966-03-12 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -174,17 +259,31 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Harry Mills | Gerald S O'Loughlin |
+| Joan Mills | Barbara Barrie |
+| Mary Kingsley | Rochelle Oliver |
 | Performer | Gerald S O'Loughlin |
 | Performer | Karen Black |
 | Performer | Ken Kercheval |
 | Performer | Barbara Barrie |
 | Performer | Rochelle Oliver |
+| Peter Kingsley | Ken Kercheval |
+| Sarah Mills | Karen Black |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Harry Mills | Robert Baines | Understudy/Swing |
+| Joan Mills | Nancy Franklin | Understudy/Swing |
+| Mary Kingsley; Sarah Mills | Nancy Tribush | Understudy/Swing |
+| Peter Kingsley | Don Travanty | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -194,12 +293,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Peter Larkin |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Peter Larkin |
@@ -208,6 +311,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
+| Producer | Frank Granat, George W George |
 | press representative | Lee Solters |
 | producer | Frank Granat |
 
@@ -215,6 +320,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Robert Baines |
 | production stage manager | William Dodds |
 | stage manager | Robert Baines |
 
@@ -226,6 +333,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | J A Ross |
 | playwright | J A Ross |
 
 ## Box Office
@@ -246,8 +354,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -255,7 +361,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -177,6 +177,440 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Eddie Berry"
+      person_id: "26692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Trixie"
+      person_id: "pbp-trixie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals"
+      performer: "Nola Fairbanks"
+      person_id: "85133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals"
+      performer: "Fred Martell"
+      person_id: "36538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals"
+      performer: "Dick Craig"
+      person_id: "23452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals"
+      performer: "Bill Douglas"
+      person_id: "11106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Margaret Barry"
+      person_id: "72290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Josephine Belluccia"
+      person_id: "60140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Evelyn Biderman"
+      person_id: "32811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Bernice Deane"
+      person_id: "9731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Pat Harrington"
+      person_id: "86803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Lynne Immes"
+      person_id: "70502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Pat Lemaire"
+      person_id: "86818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Marjorie Mahne"
+      person_id: "74439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Doris Nelson"
+      person_id: "24727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Gerri Richardson"
+      person_id: "40086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Theresa Rothacker"
+      person_id: "104262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Jean Sturgeon"
+      person_id: "53767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Catherine Webber"
+      person_id: "15482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Fred Brennen"
+      person_id: "pbp-fredbrennen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Nicholas Dantos"
+      person_id: "84554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Kurt Fischman"
+      person_id: "64213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Louis Glessman"
+      person_id: "69095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Dan Hurley"
+      person_id: "20666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "James Kelly"
+      person_id: "51743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Ed McDonald"
+      person_id: "pbp-edmcdonald"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Ken Parker"
+      person_id: "63211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Gus Patrick"
+      person_id: "42202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "William Taft"
+      person_id: "111582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Dan Touhey"
+      person_id: "pbp-dantouhey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "W. Wellenborn"
+      person_id: "pbp-wwellenborn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Rusty Rodgers"
+      person_id: "97021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Wally Van Sickle"
+      person_id: "108886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "James Paul"
+      person_id: "52019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Peggy Bauer"
+      person_id: "88483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Dorothy Bergman"
+      person_id: "24873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Ann Bovkin"
+      person_id: "pbp-annbovkin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Helen Dutcher"
+      person_id: "45153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Gloria Haupt"
+      person_id: "41076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Joan King"
+      person_id: "55948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Ann Liff"
+      person_id: "5334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Marvette Mosic"
+      person_id: "75454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Priscilla Paulson"
+      person_id: "90436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Lela Rolontz"
+      person_id: "65878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Betty Smith"
+      person_id: "10815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Eileen Thompson"
+      person_id: "28815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Stanley Belliveau"
+      person_id: "pbp-stanleybelliveau"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Gerry Decker"
+      person_id: "40106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Ralph Evans"
+      person_id: "pbp-ralphevans"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Peter Fernandez"
+      person_id: "89141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Ray Henderson"
+      person_id: "91535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "John Kasmarsik"
+      person_id: "pbp-johnkasmarsik"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Garry Kerman"
+      person_id: "37654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "F. Meyer"
+      person_id: "pbp-fmeyer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "James Partridge"
+      person_id: "pbp-jamespartridge"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Stephen Stofka"
+      person_id: "101408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "James Toth"
+      person_id: "52227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "William Waldren"
+      person_id: "111667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "John Farris"
+      person_id: "pbp-johnfarris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Walli Hackman"
+      person_id: "108862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Kenneth Leslie"
+      person_id: "63389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skater"
+      performer: "Ragna Ray"
+      person_id: "90963"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,10 +619,34 @@ people:
       role: "lyricist"
       name: "Albert Stillman"
       person_id: "2255"
+    - department: "music"
+      role: "Musical Conductor"
+      name: "David Mendoza"
+      person_id: "22056"
     - department: "direction"
       role: "director (staging)"
       name: "Catherine Littlefield"
       person_id: "15412"
+    - department: "direction"
+      role: "Staging"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Dorothie Littlefield"
+      person_id: "24829"
+    - department: "direction"
+      role: "Production Director"
+      name: "William H Burke"
+      person_id: "110730"
+    - department: "direction"
+      role: "Executive Director"
+      name: "Arthur M Wirtz"
+      person_id: "7161"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -201,11 +659,43 @@ people:
       role: "lighting designer"
       name: "Eugene Braun"
       person_id: "32321"
+    - department: "design"
+      role: "Scenic Design and Creation"
+      name: "Bruno Maine"
+      person_id: "13280"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grace Huston"
+      person_id: "pbp-gracehuston"
+    - department: "design"
+      role: "Costume Design"
+      name: "Billy Livingston"
+      person_id: "11564"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kathryn Kuhn"
+      person_id: "62645"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eugene Braun"
+      person_id: "32321"
   producers:
     - role: "producer"
       name: "Arthur M Wirtz"
       person_id: "7161"
-  crew: []
+    - role: "Producer"
+      name: "Arthur M Wirtz"
+      person_id: "7161"
+    - role: "Producer"
+      name: "Sonja Henie"
+      person_id: "pbp-sonjahenie"
+    - role: "Producer"
+      name: "Sonart Productions Inc."
+      person_id: "pbp-sonartproductionsinc"
+  crew:
+    - role: "Stage Manager"
+      name: "Burton McEvilly"
+      person_id: "13582"
   orchestra: []
   replacements: []
 box_office:
@@ -244,7 +734,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -270,6 +759,7 @@ sources:
 | --- | --- |
 | Opened | 1949-05-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-04-15 |
 | Performances | 430 |
 | Intermissions | 0 |
@@ -295,6 +785,7 @@ No pre-Broadway engagement recorded.
 | Performer | Cissy Trenholm |
 | Performer | Dick Craig |
 | Performer | Eddie Baxter |
+| Performer | Eddie Berry |
 | Performer | Eileen Seigh |
 | Performer | Fred Martell |
 | Performer | Freddie Trenkler |
@@ -306,6 +797,67 @@ No pre-Broadway engagement recorded.
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Nola Fairbanks |
 | Performer | Paul Castle |
+| Performer | Trixie |
+| Skater | Stephen Stofka |
+| Skater | Theresa Rothacker |
+| Skater | Betty Smith |
+| Skater | Walli Hackman |
+| Skater | Wally Van Sickle |
+| Skater | William Taft |
+| Skater | William Waldren |
+| Skater | Catherine Webber |
+| Skater | Dan Hurley |
+| Skater | Doris Nelson |
+| Skater | Dorothy Bergman |
+| Skater | Eileen Thompson |
+| Skater | Evelyn Biderman |
+| Skater | Garry Kerman |
+| Skater | Gerri Richardson |
+| Skater | Gerry Decker |
+| Skater | Gloria Haupt |
+| Skater | Gus Patrick |
+| Skater | Helen Dutcher |
+| Skater | James Kelly |
+| Skater | James Paul |
+| Skater | James Toth |
+| Skater | Ann Liff |
+| Skater | Jean Sturgeon |
+| Skater | Joan King |
+| Skater | Josephine Belluccia |
+| Skater | Ken Parker |
+| Skater | Kenneth Leslie |
+| Skater | Kurt Fischman |
+| Skater | Lela Rolontz |
+| Skater | Louis Glessman |
+| Skater | Lynne Immes |
+| Skater | Margaret Barry |
+| Skater | Marjorie Mahne |
+| Skater | Marvette Mosic |
+| Skater | Nicholas Dantos |
+| Skater | Pat Harrington |
+| Skater | Pat Lemaire |
+| Skater | Peggy Bauer |
+| Skater | Peter Fernandez |
+| Skater | Priscilla Paulson |
+| Skater | Ragna Ray |
+| Skater | Ray Henderson |
+| Skater | Rusty Rodgers |
+| Skater | Bernice Deane |
+| Skater | Ann Bovkin |
+| Skater | Dan Touhey |
+| Skater | Ed McDonald |
+| Skater | F. Meyer |
+| Skater | Fred Brennen |
+| Skater | James Partridge |
+| Skater | John Farris |
+| Skater | John Kasmarsik |
+| Skater | Ralph Evans |
+| Skater | Stanley Belliveau |
+| Skater | W. Wellenborn |
+| Vocals | Bill Douglas |
+| Vocals | Dick Craig |
+| Vocals | Fred Martell |
+| Vocals | Nola Fairbanks |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -313,22 +865,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Conductor | David Mendoza |
 | lyricist | Albert Stillman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Dorothie Littlefield |
+| Choreographer | Catherine Littlefield |
+| Executive Director | Arthur M Wirtz |
+| Production Director | William H Burke |
+| Staging | Catherine Littlefield |
 | director (staging) | Catherine Littlefield |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Billy Livingston, Grace Huston, Kathryn Kuhn |
+| Lighting Design | Eugene Braun |
+| Scenic Design and Creation | Bruno Maine |
 | costume designer | Billy Livingston |
 | lighting designer | Eugene Braun |
 | scenic designer | Bruno Maine |
@@ -337,11 +902,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John Berger |
+| Press Representative | S. J. Brody |
+| Producer | Arthur M Wirtz, Sonart Productions Inc., Sonja Henie |
 | producer | Arthur M Wirtz |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Burton McEvilly |
 
 ## Orchestra
 
@@ -349,7 +919,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Alan Moran, Albert Stillman |
+| Music | Alan Moran, Albert Stillman |
+| Musical Arrangements | Paul Van Loan |
+| Skating Direction | May Judels |
 
 ## Box Office
 
@@ -372,7 +947,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

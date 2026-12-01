@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1948-12-22"
       end: "1949-01-15"
@@ -115,12 +115,36 @@ people:
       role: "director (staging)"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "direction"
+      role: "Staging"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "design"
       role: "scenic designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
+      name: "Armina Marshall"
+      person_id: "6666"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - role: "Producer"
+      name: "Theresa Helburn"
+      person_id: "104241"
+    - role: "Producer"
       name: "Armina Marshall"
       person_id: "6666"
   crew: []
@@ -184,7 +208,7 @@ sources:
 
 # Make Way for Lucia
 
-*Original play · opened 22 December 1948 at the Cort Theatre (Broadway), New York*
+*Original play · opened 22 December 1948 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -198,11 +222,12 @@ The production featured sets and costumes by Lucinda Ballard.
 | --- | --- |
 | Opened | 1948-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-01-15 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -231,6 +256,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,18 +268,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Van+Druten |
 | director (staging) | John Van+Druten |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Scenic Design | Lucinda Ballard |
 | scenic designer | Lucinda Ballard |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Armina Marshall, Lawrence Langner, The Theatre Guild, Theresa Helburn |
 | producer | Armina Marshall |
 
 ## Stage Crew
@@ -265,6 +298,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | E F Benson |
+| Writer | John Van+Druten |
 | playwright | John Van+Druten |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-06-30"
   opening: "2000-07-27"
   closing: "2000-10-08"
 counts:
-  previews: null
+  previews: 32
   performances: 85
   intermissions: 0
 runtime_minutes: null
@@ -261,7 +261,120 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Deputy; Expressman (Act II); Prisoner"
+      performer: "Michael Bakkensen"
+      person_id: "78435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Expressman (Act II); Expressman (Act III); Mr. Westcott; Police Officer; Prisoner"
+      performer: "Ian Blackman"
+      person_id: "47899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Jeff Hayenga"
+      person_id: "54182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy; Prison Guard; Radio Technician"
+      performer: "Hans Hoffman"
+      person_id: "43106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Expressman (Act III); Prisoner; Radio Technician"
+      performer: "André Steve Thompson"
+      person_id: "4852"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sheridan Whiteside"
+      performer: "Bob Ari"
+      person_id: "11918"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy"
+      performer: "Michael Bakkensen"
+      person_id: "78435"
+      covers: null
+      start: null
+      end: null
+    - character: "John; Professor Metz"
+      performer: "Ian Blackman"
+      person_id: "47899"
+      covers: null
+      start: null
+      end: null
+    - character: "Maggie Cutler"
+      performer: "Julie Boyd"
+      person_id: "61145"
+      covers: null
+      start: null
+      end: null
+    - character: "Banjo"
+      performer: "Stephen DeRosa"
+      person_id: "101242"
+      covers: null
+      start: null
+      end: null
+    - character: "Harriet Stanley; Mrs. Ernest W. Stanley"
+      performer: "Kit Flanagan"
+      person_id: "63957"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorraine Sheldon; Miss Preen"
+      performer: "Julie Halston"
+      person_id: "61182"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Stanley"
+      performer: "Jeff Hayenga"
+      person_id: "54182"
+      covers: null
+      start: null
+      end: null
+    - character: "Expressman (Act II); Expressman (Act III); Mr. Westcott; Police Officer; Prisoner"
+      performer: "Hans Hoffman"
+      person_id: "43106"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert Jefferson; Beverly Carlton; Dr. Bradley"
+      performer: "Michael McKenzie"
+      person_id: "78975"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Dexter; Mrs. McCutcheon; Sarah"
+      performer: "Kathleen McKiernan"
+      person_id: "62523"
+      covers: null
+      start: null
+      end: null
+    - character: "June Stanley"
+      performer: "Amelia Nickles"
+      person_id: "4270"
+      covers: null
+      start: null
+      end: null
+    - character: "Deputy; Expressman (Act II); Expressman (Act III); Prison Guard; Prisoner; Radio Technician; Richard Stanley"
+      performer: "Brian Schreier"
+      person_id: "12946"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -285,6 +398,46 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "lighting designer"
       name: "Paul Gallo"
@@ -305,15 +458,44 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Andrea J Testani"
       person_id: "4585"
     - role: "stage manager"
+      name: "Brendan Smith"
+      person_id: "12744"
+    - role: "Production Stage Manager"
+      name: "Andrea J Testani"
+      person_id: "4585"
+    - role: "Stage Manager"
       name: "Brendan Smith"
       person_id: "12744"
   orchestra: []
@@ -436,11 +618,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -478,7 +657,8 @@ The Man Who Came to Dinner is a comedy play by George S. Kaufman and Moss Hart. 
 | Field | Value |
 | --- | --- |
 | Opened | 2000-07-27 |
-| Previewed from | — |
+| Previewed from | 2000-06-30 |
+| Previews | 32 |
 | Closed | 2000-10-08 |
 | Performances | 85 |
 | Intermissions | 0 |
@@ -504,10 +684,15 @@ No pre-Broadway engagement recorded.
 | Choir Boy | Matthew Salvatore |
 | Choir Boy | Ryan Torino |
 | Deputy | Michael Bakkensen |
+| Deputy; Expressman (Act II); Prisoner | Michael Bakkensen |
+| Deputy; Prison Guard; Radio Technician | Hans Hoffman |
 | Dr. Bradley | William Duell |
 | Dr. Bradley | Michael McKenzie |
 | Expressman (Act II) | Ian Blackman |
+| Expressman (Act II); Expressman (Act III); Mr. Westcott; Police Officer; Prisoner | Ian Blackman |
+| Expressman (Act III); Prisoner; Radio Technician | André Steve Thompson |
 | Harriet Stanley | Ruby Holbrook |
+| John | Jeff Hayenga |
 | John | Jeffrey Hayenga |
 | June Stanley | Amelia Nickles |
 | June Stanley | Mary Catherine Garrison |
@@ -532,7 +717,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Banjo | Stephen DeRosa | Understudy/Swing |
+| Bert Jefferson; Beverly Carlton; Dr. Bradley | Michael McKenzie | Understudy/Swing |
+| Deputy; Expressman (Act II); Expressman (Act III); Prison Guard; Prisoner; Radio Technician; Richard Stanley | Brian Schreier | Understudy/Swing |
+| Expressman (Act II); Expressman (Act III); Mr. Westcott; Police Officer; Prisoner | Hans Hoffman | Understudy/Swing |
+| Harriet Stanley; Mrs. Ernest W. Stanley | Kit Flanagan | Understudy/Swing |
+| John; Professor Metz | Ian Blackman | Understudy/Swing |
+| June Stanley | Amelia Nickles | Understudy/Swing |
+| Lorraine Sheldon; Miss Preen | Julie Halston | Understudy/Swing |
+| Maggie Cutler | Julie Boyd | Understudy/Swing |
+| Mr. Stanley | Jeff Hayenga | Understudy/Swing |
+| Mrs. Dexter; Mrs. McCutcheon; Sarah | Kathleen McKiernan | Understudy/Swing |
+| Sandy | Michael Bakkensen | Understudy/Swing |
+| Sheridan Whiteside | Bob Ari | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -542,6 +745,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Marc Bruni |
+| Director | Jerry Zaks |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | assistant to the director | Marc Bruni |
 | director | Jerry Zaks |
 | roundabout associate artistic director | Scott Ellis |
@@ -552,6 +765,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Tony Walton |
+| Sound Design | Peter Fitzgerald |
 | costume designer | William Ivey Long |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Paul Gallo |
@@ -562,6 +780,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Jean Haring |
+| Press Representative | Aperture Public Relations |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
 | press representative | Boneau  Bryan Brown |
@@ -572,6 +795,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Andrea J Testani |
+| Stage Manager | Brendan Smith |
 | production stage manager | Andrea J Testani |
 | stage manager | Brendan Smith |
 
@@ -583,6 +808,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featuring "What Am I To Do" | Cole Porter |
+| Technical Supervisor | Unitech II, Corp |
+| Writer | George S Kaufman, Moss Hart |
 | playwright | George S Kaufman |
 | technical supervisor | Unitech |
 
@@ -628,13 +856,9 @@ Whiteside now stands, telling Maggie she is free to marry Bert and prepares to r
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

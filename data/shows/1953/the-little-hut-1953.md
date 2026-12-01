@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1953-10-07"
       end: "1953-10-31"
@@ -73,14 +73,28 @@ people:
       role: "director"
       name: "Peter Brook"
       person_id: "89048"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Brook"
+      person_id: "89048"
     - department: "design"
       role: "scenic designer"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Scenic Design"
       name: "Oliver Messel"
       person_id: "85981"
   producers:
     - role: "producer"
       name: "John C Wilson"
       person_id: "57054"
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
+      name: "H.M. Tennent, Ltd."
+      person_id: "pbp-hmtennentltd"
   crew:
     - role: "assistant stage manager"
       name: "Erik Kristen"
@@ -88,6 +102,12 @@ people:
     - role: "stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Stage Manager"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Assistant Stage Manager"
+      name: "Eric Kristen"
+      person_id: "31184"
   orchestra: []
   replacements: []
 box_office:
@@ -146,7 +166,7 @@ sources:
 
 # The Little Hut
 
-*Original play · opened 07 October 1953 at the Walter Kerr Theatre, New York*
+*Original play · opened 07 October 1953 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -158,11 +178,12 @@ The Little Hut is a 1957 romantic comedy film directed by Mark Robson from a scr
 | --- | --- |
 | Opened | 1953-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-10-31 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -185,6 +206,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -193,18 +218,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Brook |
 | director | Peter Brook |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Oliver Messel |
 | scenic designer | Oliver Messel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| General Manager | C Edwin Knill |
+| General Press Representative | Willard Keefe |
+| Press Representative | David Tebet |
+| Producer | H.M. Tennent, Ltd., John C Wilson |
 | advertising | Ingram Ash |
 | general manager | C Edwin Knill |
 | general press representative | Willard Keefe |
@@ -215,6 +247,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Eric Kristen |
+| Stage Manager | Samuel Liff |
 | assistant stage manager | Erik Kristen |
 | stage manager | Samuel Liff |
 
@@ -226,6 +260,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Frank Thompson |
+| Writer | Andre Roussin, Nancy Mitford |
 | costume supervisor | Frank Thompson |
 | playwright | Andre Roussin |
 

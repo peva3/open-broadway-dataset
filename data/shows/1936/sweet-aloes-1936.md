@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-03-04"
-  closing: null
+  closing: "1936-03-25"
 counts:
   previews: null
   performances: 24
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1936-03-04"
-      end: null
+      end: "1936-03-25"
       note: null
   pre_broadway:
     flagged: false
@@ -129,12 +129,23 @@ people:
       role: "director (staging)"
       name: "Tyrone Guthrie"
       person_id: "106367"
+    - department: "direction"
+      role: "Staging"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Lee Ephraim"
+      person_id: "65609"
+    - role: "Producer"
       name: "Lee Ephraim"
       person_id: "65609"
   crew: []
@@ -173,7 +184,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -195,7 +205,7 @@ sources:
 
 # Sweet Aloes
 
-*Unknown · opened 04 March 1936 at the Booth Theatre (Broadway), New York*
+*Unknown · opened 04 March 1936 at the Booth Theatre, New York*
 
 ## Run
 
@@ -203,12 +213,13 @@ sources:
 | --- | --- |
 | Opened | 1936-03-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-03-25 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -238,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,18 +261,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Tyrone Guthrie |
 | director (staging) | Tyrone Guthrie |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Ephraim |
 | producer | Lee Ephraim |
 
 ## Stage Crew
@@ -272,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jay Mallory |
 | playwright | Jay Mallory |
 
 ## Box Office
@@ -292,7 +311,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

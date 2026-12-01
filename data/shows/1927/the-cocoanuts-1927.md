@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-05-16"
-  closing: null
+  closing: "1927-05-28"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Century Theatre"
       city: "New York"
       start: "1927-05-16"
-      end: null
+      end: "1927-05-28"
       note: null
   pre_broadway:
     flagged: false
@@ -429,6 +429,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Anna Bell"
+      person_id: "pbp-annabell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lehman Byck"
+      person_id: "65786"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -449,12 +463,40 @@ people:
       role: "lyricist"
       name: "Irving Berlin"
       person_id: "48723"
+    - department: "music"
+      role: "Musical Director"
+      name: "George Hirst"
+      person_id: "38894"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Stephen Jones"
+      person_id: "101302"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Louis Katzman"
+      person_id: "69146"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Arthur Johnston"
+      person_id: "7101"
     - department: "direction"
       role: "director"
       name: "Oscar Eagle"
       person_id: "86217"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Sammy Lee"
+      person_id: "98282"
+    - department: "direction"
+      role: "Director"
+      name: "Oscar Eagle"
+      person_id: "86217"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Sammy Lee"
       person_id: "98282"
     - department: "design"
@@ -465,8 +507,19 @@ people:
       role: "scenic designer"
       name: "Thompson"
       person_id: "112104"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew: []
@@ -504,7 +557,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -542,12 +594,13 @@ The Cocoanuts is a musical with music and lyrics by Irving Berlin and a book by 
 | --- | --- |
 | Opened | 1927-05-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-28 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Century Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -588,6 +641,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Joseph Riley |
 | Ensemble | Juan Marlow |
 | Ensemble | Lebanon Hoffa |
+| Ensemble | Lehman Byck |
 | Ensemble | Lotti Lee |
 | Ensemble | Louise Thompson |
 | Ensemble | Lucille Lee |
@@ -601,6 +655,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Philip Porterfield |
 | Ensemble | Rita Carita |
 | Ensemble | Rosita Kyle |
+| Ensemble | Anna Bell |
 | Frances Williams | Frances Williams |
 | Harvey Yates | Henry Whittemore |
 | Hennessey | Basil Ruysdael |
@@ -621,10 +676,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Frank Tours, Louis Katzman, Stephen Jones |
+| Musical Director | George Hirst |
+| Vocal Arrangements | Arthur Johnston |
 | lyricist | Irving Berlin |
 | musical director | George Hirst |
 | orchestrator | Frank Tours |
@@ -634,6 +696,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Oscar Eagle |
+| Musical Staging | Sammy Lee |
 | choreographer (musical staging) | Sammy Lee |
 | director | Oscar Eagle |
 
@@ -641,6 +705,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Woodman Thompson |
 | costume designer | Charles LeMaire |
 | scenic designer | Thompson |
 
@@ -648,6 +714,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam H Harris |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -662,6 +729,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Text | Morrie Ryskind |
+| Book | George S Kaufman |
+| Lyrics | Irving Berlin |
+| Music | Irving Berlin |
+| Music Orchstrations | Maurice DePackh |
 | bookwriter | George S Kaufman |
 
 ## Box Office
@@ -697,7 +769,6 @@ Frances Williams and the guest await the auction ("Monkey Doodle-Doo").  Schlemm
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

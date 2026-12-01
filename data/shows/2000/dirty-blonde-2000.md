@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-04-14"
   opening: "2000-05-01"
   closing: "2001-03-04"
 counts:
-  previews: null
+  previews: 20
   performances: 352
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2000-05-01"
       end: "2001-03-04"
@@ -72,7 +72,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jo, Mae"
+      performer: "Claudia Shear"
+      person_id: "18861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathy Najimy"
+      person_id: "pbp-kathynajimy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Riis Farrell"
+      person_id: "105581"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jo, Mae"
+      performer: "Nora Mae Lyng"
+      person_id: "85203"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie and others"
+      performer: "Kevin Carolan"
+      person_id: "63607"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Wallace, Ed Hearn, and others"
+      performer: "Paul Amodeo"
+      person_id: "87423"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -82,6 +121,10 @@ people:
       person_id: "12160"
     - department: "music"
       role: "composer/lyricist (additional)"
+      name: "Bob Stillman"
+      person_id: "12160"
+    - department: "music"
+      role: "Musical Director"
       name: "Bob Stillman"
       person_id: "12160"
     - department: "direction"
@@ -98,6 +141,22 @@ people:
       person_id: "57088"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Rachel Bress"
+      person_id: "90831"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "John Carrafa"
+      person_id: "57088"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Gareth Hendee"
+      person_id: "37593"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Rachel Bress"
       person_id: "90831"
     - department: "design"
@@ -132,15 +191,85 @@ people:
       role: "wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Linda Ross"
+      person_id: "67818"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Brenda Dolan"
+      person_id: "12711"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Catherine D Mardis"
+      person_id: "15353"
   producers:
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "ABC, Inc."
+      person_id: "pbp-abcinc"
   crew:
     - role: "production stage manager"
       name: "Leila Knox"
       person_id: "65846"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Leila Knox"
+      person_id: "65846"
+    - role: "Assistant Stage Manager"
+      name: "Anthony Detrano"
+      person_id: "pbp-anthonydetrano"
+  orchestra:
+    - instrument: "Shubert Organization Creative Projects Director"
+      performer: "D.S. Moynihan"
+      person_id: "pbp-dsmoynihan"
+      chair: null
+    - instrument: "The Shubert Organization Chairman"
+      performer: "Gerald Schoenfeld"
+      person_id: "39940"
+      chair: null
+    - instrument: "The Shubert Organization President"
+      performer: "Phillip J. Smith"
+      person_id: "pbp-phillipjsmith"
+      chair: null
+    - instrument: "The Shubert Organization Executive Vice President"
+      performer: "Robert E Wankel"
+      person_id: "94036"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -480,12 +609,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -512,7 +637,7 @@ sources:
 
 # Dirty Blonde
 
-*Original play · opened 01 May 2000 at the Hayes Theatre, New York*
+*Original play · opened 01 May 2000 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -523,12 +648,13 @@ Dirty Blonde is a play by Claudia Shear. The play ran Off-Broadway and on Broadw
 | Field | Value |
 | --- | --- |
 | Opened | 2000-05-01 |
-| Previewed from | — |
+| Previewed from | 2000-04-14 |
+| Previews | 20 |
 | Closed | 2001-03-04 |
 | Performances | 352 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -543,19 +669,31 @@ No pre-Broadway engagement recorded.
 | Charlie and others | Kevin Chamberlin |
 | Frank Wallace | Paul Amodeo |
 | Frank Wallace, Ed Hearn, and others | Bob Stillman |
+| Jo, Mae | Claudia Shear |
 | Jo/Mae | Claudia Shear |
 | Mae | Nora Mae Lyng |
+| Unnamed role | Tom Riis Farrell |
+| Unnamed role | Kathy Najimy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie and others | Kevin Carolan | Understudy/Swing |
+| Frank Wallace, Ed Hearn, and others | Paul Amodeo | Understudy/Swing |
+| Jo, Mae | Nora Mae Lyng | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Bob Stillman |
 | composer/lyricist (additional) | Bob Stillman |
 | music arranger | Bob Stillman |
 
@@ -563,6 +701,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Rachel Bress |
+| Associate Director | Gareth Hendee |
+| Director | James Lapine |
+| Musical Staging | John Carrafa |
 | assistant choreographer | Rachel Bress |
 | associate director | Gareth Hendee |
 | choreographer (musical staging) | John Carrafa |
@@ -572,6 +714,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Linda Ross |
+| Assistant Lighting Designer | Brenda Dolan |
+| Assistant Set Designer | Antje Ellermann |
+| Assistant Sound Designer | Catherine D Mardis |
+| Costume Design | Susan Hilferty |
+| Lighting Design | David Lander |
+| Scenic Design | Douglas Stein |
+| Sound Design | Dan Moses Schreier |
+| Wig Design | Tom Watson |
 | assistant costume designer | Linda Ross |
 | assistant lighting designer | Brenda Dolan |
 | assistant scenic designer | Antje Ellermann |
@@ -585,6 +736,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Ilene Starger |
+| Advertising | SpotCo |
+| Company Manager | Bruce Klinger |
+| General Manager | Albert Poland |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | Ari David Ackerman, Nancy Richards |
+| Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg, Tom D'Ambrosio |
+| Producer | ABC, Inc., Chase Mishkin, Ostar Productions, The Shubert Organization |
 | advertising | Inc. Spotco |
 | casting (additional casting) | Ilene Starger |
 | company manager | Bruce Klinger |
@@ -596,16 +755,41 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Anthony Detrano |
+| Production Stage Manager | Leila Knox |
 | production stage manager | Leila Knox |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Shubert Organization Creative Projects Director | D.S. Moynihan |
+| The Shubert Organization Chairman | Gerald Schoenfeld |
+| The Shubert Organization Executive Vice President | Robert E Wankel |
+| The Shubert Organization President | Phillip J. Smith |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Conception | Claudia Shear, James Lapine |
+| Featured Music ["Oh My, How We Pose"] | David Braham |
+| Featured Song Lyrics ["Cuddle Up and Cling To Me"] | Stanley Murphy |
+| Featured Song Lyrics ["I Found A New Way To Go To Town," "I'm No Angel," and "I Want You, I Need You"] | Ben Ellison, Gladys Dubois |
+| Featured Song Lyrics ["I Love It"] | E Ray Goetz |
+| Featured Song Lyrics ["Oh My, How We Pose"] | Edward Harrigan |
+| Featured Song Music ["Cuddle Up and Cling To Me"] | Henry I Marshall |
+| Featured Song Music ["I Found A New Way To Go To Town," "I'm No Angel," and "I Want You, I Need You"] | Harvey Brooks |
+| Featured Song Music ["I Love It"] | Harry Von Tilzer |
+| Featured Song ["A Guy What Takes His Time"] | Ralph Rainger |
+| Featured Song ["I Wonder Where My Easy Rider's Gone"] | Shelton Brooks |
+| Featured Song ["Perfect Love"] | Garret Frerichs, Oezlem Cetin |
+| Music Arrangements | Bob Stillman |
+| Original Song ["Dirty Blonde"] | Bob Stillman |
+| Playwright | Claudia Shear |
+| Produced In Association with | New York Theatre Workshop |
+| Technical Supervisor | Gene O'Donovan |
+| Vocal Coach | Deborah Hecht |
 | bookwriter | Claudia Shear |
 | settings | Douglas Stein |
 | technical supervisor | Gene O'Donovan |
@@ -653,14 +837,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-09-29"
   opening: "1971-10-12"
   closing: "1973-06-30"
 counts:
@@ -332,7 +332,357 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Kate Dezina"
+      person_id: "62019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marta Heflin"
+      person_id: "75025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dennis Cooley"
+      person_id: "23017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Jude"
+      person_id: "87206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Herod; Leper; Merchant"
+      performer: "Paul Ainsley"
+      person_id: "87416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen Klein"
+      person_id: "pbp-stephenklein"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Mansour"
+      person_id: "pbp-georgemansour"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Seth Allen"
+      person_id: "99329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle; Leper; Merchant; Reporter"
+      performer: "Robalee Barnes"
+      person_id: "93635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judas' Tormentor; Soldier"
+      performer: "Eddie Barton"
+      person_id: "26688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle Woman; Leper; Reporter; Temple Lady"
+      performer: "Ferne Bork"
+      person_id: "33717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle Woman; Cured Leper; Temple Lady"
+      performer: "Celia Brin"
+      person_id: "15718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leper; Merchant; Simon Zealotes"
+      performer: "Dennis Buckley"
+      person_id: "23009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle Woman; Leper; Reporter; Temple Lady"
+      performer: "Kay Cole"
+      person_id: "62820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle; Cured Leper"
+      performer: "Dennis Cooley"
+      person_id: "23017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leper; Soul Girl"
+      performer: "Charlotte Crossley"
+      person_id: "17286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle Woman; Leper; Temple Lady"
+      performer: "Denise Delapenha"
+      person_id: "22957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter; Apostle; Cured Leper"
+      performer: "Pi Douglass"
+      person_id: "90131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judas' Tormentor; Soldier"
+      performer: "Tony Gardner"
+      person_id: "105891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cured Leper; Temple Lady"
+      performer: "Robin Grean"
+      person_id: "95132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leper; Merchant; Peter"
+      performer: "Michael Jason"
+      person_id: "78811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle; Cured Leper; Merchant"
+      performer: "Clifford Lipson"
+      person_id: "pbp-cliffordlipson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle; Leper; Reporter"
+      performer: "Doug Lucas"
+      person_id: "25595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cured Leper; Temple Lady"
+      performer: "Laura Michaels"
+      person_id: "64976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle Woman; Leper; Reporter; Temple Lady"
+      performer: "Anita Morris"
+      person_id: "5144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leper; Reporter"
+      performer: "Ted Neeley"
+      person_id: "103256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leper; Soul Girl"
+      performer: "Cecelia Norfleet"
+      person_id: "15556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leper; Soul Girl"
+      performer: "Janet Powell"
+      person_id: "52929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leper; Maid by the Fire"
+      performer: "Linda Rios"
+      person_id: "67814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle; Cured Leper; Merchant"
+      performer: "James Sbano"
+      person_id: "52133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle; Leper; Old Man"
+      performer: "Peter Schlosser"
+      person_id: "89422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cured Leper; Reporter; Temple Lady"
+      performer: "Bonnie Schon"
+      person_id: "12446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judas' Tormentor; Soldier"
+      performer: "Tom Stovall"
+      person_id: "105629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judas' Tormentor; Soldier"
+      performer: "Paul Sylvan"
+      person_id: "88036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leper; Reporter"
+      performer: "Margaret Warncke"
+      person_id: "72710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle; Leper; Reporter"
+      performer: "Willie Windsor"
+      person_id: "111789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle; Leper; Reporter"
+      performer: "Samuel E Wright"
+      person_id: "98331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leper; Reporter"
+      performer: "Kurt Yaghjian"
+      person_id: "64243"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Marsha Faye"
+      person_id: "74942"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Nat Morris"
+      person_id: "83739"
+      covers: null
+      start: null
+      end: null
+    - character: "Simon Zealotes"
+      performer: "Robalee Barnes"
+      person_id: "93635"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesus of Nazareth"
+      performer: "Dennis Cooley"
+      person_id: "23017"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Magdalene"
+      performer: "Denise Delapenha"
+      person_id: "22957"
+      covers: null
+      start: null
+      end: null
+    - character: "Annas"
+      performer: "Michael Jason"
+      person_id: "78811"
+      covers: null
+      start: null
+      end: null
+    - character: "Pontius Pilate"
+      performer: "Phil Jethro"
+      person_id: "89584"
+      covers: null
+      start: null
+      end: null
+    - character: "First Priest; Second Priest"
+      performer: "Clifford Lipson"
+      person_id: "pbp-cliffordlipson"
+      covers: null
+      start: null
+      end: null
+    - character: "Third Priest"
+      performer: "Doug Lucas"
+      person_id: "25595"
+      covers: null
+      start: null
+      end: null
+    - character: "King Herod"
+      performer: "Michael Meadows"
+      person_id: "78976"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesus of Nazareth"
+      performer: "Ted Neeley"
+      person_id: "103256"
+      covers: null
+      start: null
+      end: null
+    - character: "Caiaphas"
+      performer: "Peter Schlosser"
+      person_id: "89422"
+      covers: null
+      start: null
+      end: null
+    - character: "Judas Iscariot"
+      performer: "Kurt Yaghjian"
+      person_id: "64243"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter"
+      performer: "Willie Windsor"
+      person_id: "111789"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -356,12 +706,32 @@ people:
       role: "lyricist"
       name: "Tim Rice"
       person_id: "104990"
+    - department: "music"
+      role: "Musical Director"
+      name: "Marc Pressel"
+      person_id: "72043"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Seymour Miroff"
+      person_id: "99385"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
     - department: "direction"
       role: "assistant to the director"
       name: "Harvey Milk"
       person_id: "44588"
     - department: "direction"
       role: "director"
+      name: "Tom O'Horgan"
+      person_id: "105542"
+    - department: "direction"
+      role: "Director"
       name: "Tom O'Horgan"
       person_id: "105542"
     - department: "design"
@@ -384,6 +754,30 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ralph Funicello"
+      person_id: "91065"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -397,6 +791,12 @@ people:
     - role: "producer"
       name: "Robert Stigwood"
       person_id: "94850"
+    - role: "Associate Producer"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Producer"
+      name: "Robert Stigwood"
+      person_id: "94850"
   crew:
     - role: "assistant stage manager"
       name: "Robert W Pitman"
@@ -404,8 +804,164 @@ people:
     - role: "stage manager"
       name: "William Schill"
       person_id: "111460"
+    - role: "Stage Manager"
+      name: "Galen McKinley"
+      person_id: "37554"
+    - role: "Assistant Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Assistant Stage Manager"
+      name: "Robert W Pitman"
+      person_id: "94947"
+    - role: "Stage Manager"
+      name: "William Schill"
+      person_id: "111460"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "William Daniel Grey"
+      person_id: "110468"
+      character: "Annas; Jesus of Nazareth"
+    - role: "Replacement Performer"
+      name: "Martha Deering"
+      person_id: "75060"
+      character: "Apostle Woman; Cured Leper; Reporter; Temple Lady"
+    - role: "Replacement Performer"
+      name: "Christina Putnam"
+      person_id: "pbp-christinaputnam"
+      character: "Apostle Woman; Cured Leper; Reporter; Temple Lady"
+    - role: "Replacement Performer"
+      name: "Lynn Gerb"
+      person_id: "pbp-lynngerb"
+      character: "Apostle Woman; Leper; Reporter"
+    - role: "Replacement Performer"
+      name: "Lorraine Feather"
+      person_id: "pbp-lorrainefeather"
+      character: "Apostle Woman; Leper; Reporter; Temple Lady"
+    - role: "Replacement Performer"
+      name: "Shirley Sypert"
+      person_id: "pbp-shirleysypert"
+      character: "Apostle Woman; Singer; Soul Girl; Mary Magdalene"
+    - role: "Replacement Performer"
+      name: "Randy Wilson"
+      person_id: "91394"
+      character: "Apostle; Cured Leper; Merchant"
+    - role: "Replacement Performer"
+      name: "Mark Shannon"
+      person_id: "pbp-markshannon"
+      character: "Apostle; Cured Leper; Merchant; Reporter; Tormentor (Judas' Death)"
+    - role: "Replacement Performer"
+      name: "Greg Evigan"
+      person_id: "pbp-gregevigan"
+      character: "Apostle; Cured Leper; Merchant; Tormentor (Judas' Death)"
+    - role: "Replacement Performer"
+      name: "David Allen Jones"
+      person_id: "pbp-davidallenjones"
+      character: "Apostle; Cured Leper; Reporter"
+    - role: "Replacement Performer"
+      name: "Dennis Simpson"
+      person_id: "23081"
+      character: "Apostle; Leper; Merchant; Reporter"
+    - role: "Replacement Performer"
+      name: "Michael Lamont"
+      person_id: "78873"
+      character: "Apostle; Leper; Merchant; Reporter; Tormentor (Judas' Death)"
+    - role: "Replacement Performer"
+      name: "Roy Bailey"
+      person_id: "96484"
+      character: "Apostle; Leper; Reporter"
+    - role: "Replacement Performer"
+      name: "Jack Starkey"
+      person_id: "50679"
+      character: "Apostle; Singer"
+    - role: "Replacement Performer"
+      name: "Penelope Bodry"
+      person_id: "88748"
+      character: "Cured Leper; Temple Lady"
+    - role: "Replacement Performer"
+      name: "Jeffrey Hillock"
+      person_id: "54303"
+      character: "First Priest"
+    - role: "Replacement Performer"
+      name: "Alan Blair"
+      person_id: "1767"
+      character: "Judas' Tormentor; Soldier"
+    - role: "Replacement Performer"
+      name: "Edward Q. Bhartonn"
+      person_id: "pbp-edwardqbhartonn"
+      character: "Judas' Tormentor; Soldier"
+    - role: "Replacement Performer"
+      name: "Spence Henderson"
+      person_id: "pbp-spencehenderson"
+      character: "Judas' Tormentor; Soldier"
+    - role: "Replacement Performer"
+      name: "James Sbano"
+      person_id: "52133"
+      character: "Judas' Tormentor; Soldier; Judas Iscariot"
+    - role: "Replacement Performer"
+      name: "Robert Brandon"
+      person_id: "pbp-robertbrandon"
+      character: "Leper; Merchant; Peter"
+    - role: "Replacement Performer"
+      name: "Reggie Mack"
+      person_id: "pbp-reggiemack"
+      character: "Leper; Merchant; Simon Zealotes; Judas Iscariot"
+    - role: "Replacement Performer"
+      name: "Curt Ralston"
+      person_id: "pbp-curtralston"
+      character: "Leper; Merchant; Singer"
+    - role: "Replacement Performer"
+      name: "Dan Gibson"
+      person_id: "pbp-dangibson"
+      character: "Leper; Merchant; Singer"
+    - role: "Replacement Performer"
+      name: "Vicki Sue Robinson"
+      person_id: "107111"
+      character: "Leper; Reporter; Singer"
+    - role: "Replacement Performer"
+      name: "Carol Estey"
+      person_id: "14713"
+      character: "Leper; Reporter; Temple Lady"
+    - role: "Replacement Performer"
+      name: "Margaret Warncke"
+      person_id: "72710"
+      character: "Maid by the Fire"
+    - role: "Replacement Performer"
+      name: "Doug Lucas"
+      person_id: "25595"
+      character: "Old Man"
+    - role: "Replacement Performer"
+      name: "Roger Lawson"
+      person_id: "95409"
+      character: "Second Priest"
+    - role: "Replacement Performer"
+      name: "Gail Boggs"
+      person_id: "37507"
+      character: "Singer; Soul Girl"
+    - role: "Replacement Performer"
+      name: "Shezwae Powell"
+      person_id: "99855"
+      character: "Singer; Soul Girl"
+    - role: "Replacement Performer"
+      name: "Realinda Farrell"
+      person_id: "pbp-realindafarrell"
+      character: "Singer; Soul Girl"
+    - role: "Replacement Performer"
+      name: "Anthony White"
+      person_id: "6283"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Laura Michaels"
+      person_id: "64976"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "George Mansour"
+      person_id: "pbp-georgemansour"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "William Parry"
+      person_id: "111294"
+      character: "Third Priest"
 box_office:
   source: null
   first_week: null
@@ -510,11 +1066,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -551,7 +1105,8 @@ Initially unable to get backing for a stage production, the composers released t
 | Field | Value |
 | --- | --- |
 | Opened | 1971-10-12 |
-| Previewed from | — |
+| Previewed from | 1971-09-29 |
+| Previews | unknown |
 | Closed | 1973-06-30 |
 | Performances | 711 |
 | Intermissions | 1 |
@@ -574,13 +1129,34 @@ No pre-Broadway engagement recorded.
 | Apostle Woman | Celia Brin |
 | Apostle Woman | Denise Delapenha |
 | Apostle Woman | Dennis Cooley |
+| Apostle Woman; Cured Leper; Temple Lady | Celia Brin |
+| Apostle Woman; Leper; Reporter; Temple Lady | Ferne Bork |
+| Apostle Woman; Leper; Reporter; Temple Lady | Anita Morris |
+| Apostle Woman; Leper; Reporter; Temple Lady | Kay Cole |
+| Apostle Woman; Leper; Temple Lady | Denise Delapenha |
+| Apostle; Cured Leper | Dennis Cooley |
+| Apostle; Cured Leper; Merchant | James Sbano |
+| Apostle; Cured Leper; Merchant | Clifford Lipson |
+| Apostle; Leper; Merchant; Reporter | Robalee Barnes |
+| Apostle; Leper; Old Man | Peter Schlosser |
+| Apostle; Leper; Reporter | Willie Windsor |
+| Apostle; Leper; Reporter | Doug Lucas |
+| Apostle; Leper; Reporter | Samuel E Wright |
 | Caiaphas | Bob Bingham |
 | Cured Leper | James Sbano |
 | Cured Leper | Robin Grean |
+| Cured Leper; Reporter; Temple Lady | Bonnie Schon |
+| Cured Leper; Temple Lady | Laura Michaels |
+| Cured Leper; Temple Lady | Robin Grean |
 | First Priest | Alan Braunstein |
 | Jesus of Nazareth | Jeff Fenholt |
 | Judas Iscariot | Ben Vereen |
+| Judas' Tormentor; Soldier | Tom Stovall |
+| Judas' Tormentor; Soldier | Tony Gardner |
+| Judas' Tormentor; Soldier | Eddie Barton |
+| Judas' Tormentor; Soldier | Paul Sylvan |
 | King Herod | Paul Ainsley |
+| King Herod; Leper; Merchant | Paul Ainsley |
 | Leper | Ted Neeley |
 | Leper | Charlotte Crossley |
 | Leper | Dennis Buckley |
@@ -588,6 +1164,15 @@ No pre-Broadway engagement recorded.
 | Leper | Margaret Warncke |
 | Leper | Michael Jason |
 | Leper | Peter Schlosser |
+| Leper; Maid by the Fire | Linda Rios |
+| Leper; Merchant; Peter | Michael Jason |
+| Leper; Merchant; Simon Zealotes | Dennis Buckley |
+| Leper; Reporter | Ted Neeley |
+| Leper; Reporter | Kurt Yaghjian |
+| Leper; Reporter | Margaret Warncke |
+| Leper; Soul Girl | Cecelia Norfleet |
+| Leper; Soul Girl | Charlotte Crossley |
+| Leper; Soul Girl | Janet Powell |
 | Maid by the Fire | Linda Rios |
 | Mary Magdalene | Yvonne Elliman |
 | Merchant | Robalee Barnes |
@@ -602,6 +1187,7 @@ No pre-Broadway engagement recorded.
 | Reporter | Kay Cole |
 | Reporter | Kurt Yaghjian |
 | Reporter | Pi Douglas |
+| Reporter; Apostle; Cured Leper | Pi Douglass |
 | Second Priest | Michael Meadows |
 | Soldier | Tom Stovall |
 | Soldier | Tony Gardner |
@@ -610,17 +1196,83 @@ No pre-Broadway engagement recorded.
 | Soul Girl | Cecelia Norfleet |
 | Temple Lady | Laura Michaels |
 | Third Priest | Steven Bell |
+| Unnamed role | Dennis Cooley |
+| Unnamed role | Kate Dezina |
+| Unnamed role | Marta Heflin |
+| Unnamed role | Patrick Jude |
+| Unnamed role | Seth Allen |
+| Unnamed role | George Mansour |
+| Unnamed role | Stephen Klein |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annas | Michael Jason | Understudy/Swing |
+| Caiaphas | Peter Schlosser | Understudy/Swing |
+| First Priest; Second Priest | Clifford Lipson | Understudy/Swing |
+| Jesus of Nazareth | Ted Neeley | Understudy/Swing |
+| Jesus of Nazareth | Dennis Cooley | Understudy/Swing |
+| Judas Iscariot | Kurt Yaghjian | Understudy/Swing |
+| King Herod | Michael Meadows | Understudy/Swing |
+| Mary Magdalene | Denise Delapenha | Understudy/Swing |
+| Peter | Willie Windsor | Understudy/Swing |
+| Pontius Pilate | Phil Jethro | Understudy/Swing |
+| Simon Zealotes | Robalee Barnes | Understudy/Swing |
+| Swing | Marsha Faye | Understudy/Swing |
+| Swing | Nat Morris | Understudy/Swing |
+| Third Priest | Doug Lucas | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annas; Jesus of Nazareth | William Daniel Grey | Replacement Performer |
+| Apostle Woman; Cured Leper; Reporter; Temple Lady | Martha Deering | Replacement Performer |
+| Apostle Woman; Cured Leper; Reporter; Temple Lady | Christina Putnam | Replacement Performer |
+| Apostle Woman; Leper; Reporter | Lynn Gerb | Replacement Performer |
+| Apostle Woman; Leper; Reporter; Temple Lady | Lorraine Feather | Replacement Performer |
+| Apostle Woman; Singer; Soul Girl; Mary Magdalene | Shirley Sypert | Replacement Performer |
+| Apostle; Cured Leper; Merchant | Randy Wilson | Replacement Performer |
+| Apostle; Cured Leper; Merchant; Reporter; Tormentor (Judas' Death) | Mark Shannon | Replacement Performer |
+| Apostle; Cured Leper; Merchant; Tormentor (Judas' Death) | Greg Evigan | Replacement Performer |
+| Apostle; Cured Leper; Reporter | David Allen Jones | Replacement Performer |
+| Apostle; Leper; Merchant; Reporter | Dennis Simpson | Replacement Performer |
+| Apostle; Leper; Merchant; Reporter; Tormentor (Judas' Death) | Michael Lamont | Replacement Performer |
+| Apostle; Leper; Reporter | Roy Bailey | Replacement Performer |
+| Apostle; Singer | Jack Starkey | Replacement Performer |
+| Cured Leper; Temple Lady | Penelope Bodry | Replacement Performer |
+| First Priest | Jeffrey Hillock | Replacement Performer |
+| Judas' Tormentor; Soldier | Alan Blair | Replacement Performer |
+| Judas' Tormentor; Soldier | Edward Q. Bhartonn | Replacement Performer |
+| Judas' Tormentor; Soldier | Spence Henderson | Replacement Performer |
+| Judas' Tormentor; Soldier; Judas Iscariot | James Sbano | Replacement Performer |
+| Leper; Merchant; Peter | Robert Brandon | Replacement Performer |
+| Leper; Merchant; Simon Zealotes; Judas Iscariot | Reggie Mack | Replacement Performer |
+| Leper; Merchant; Singer | Curt Ralston | Replacement Performer |
+| Leper; Merchant; Singer | Dan Gibson | Replacement Performer |
+| Leper; Reporter; Singer | Vicki Sue Robinson | Replacement Performer |
+| Leper; Reporter; Temple Lady | Carol Estey | Replacement Performer |
+| Maid by the Fire | Margaret Warncke | Replacement Performer |
+| Old Man | Doug Lucas | Replacement Performer |
+| Second Priest | Roger Lawson | Replacement Performer |
+| Singer; Soul Girl | Gail Boggs | Replacement Performer |
+| Singer; Soul Girl | Shezwae Powell | Replacement Performer |
+| Singer; Soul Girl | Realinda Farrell | Replacement Performer |
+| Swing | Anthony White | Replacement Performer |
+| Swing | Laura Michaels | Replacement Performer |
+| Swing | George Mansour | Replacement Performer |
+| Third Priest | William Parry | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Seymour Miroff |
+| Music Orchestrations | Andrew Lloyd+Webber |
+| Musical Director | Gordon Lowry Harrell, Marc Pressel |
 | assistant conductor | Seymour Miroff |
 | composer | Andrew Lloyd+Webber |
 | lyricist | Tim Rice |
@@ -631,6 +1283,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tom O'Horgan |
 | assistant to the director | Harvey Milk |
 | director | Tom O'Horgan |
 
@@ -638,6 +1291,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Marjorie Kellogg, Ralph Funicello |
+| Costume Design | Randy Barcelo |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Robin Wagner |
+| Sound Design | Abe Jacob |
 | assistant scenic designer | Marjorie Kellogg |
 | costume designer | Randy Barcelo |
 | lighting designer | Jules Fisher |
@@ -648,6 +1306,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant Company Manager | Maribeth Gilbert |
+| Associate Producer | Gatchell &amp; Neufeld, Ltd. |
+| Casting | Michael Shurtleff |
+| Company Manager | John Corkill |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
+| Producer | Robert Stigwood |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Maribeth Gilbert |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -663,6 +1330,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Marino, Robert W Pitman |
+| Stage Manager | Galen McKinley, William Schill |
 | assistant stage manager | Robert W Pitman |
 | stage manager | William Schill |
 
@@ -674,6 +1343,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception for the Stage | Tom O'Horgan |
+| Dance Captain | David Allen Jones, Tom Stovall |
+| Lyrics | Tim Rice |
+| Music | Andrew Lloyd+Webber |
+| Music Contractor | Mel Rodnon |
+| Music Preparation | Al Miller, Mathilde Pincus |
+| Musician | Randall's Island |
+| Produced by arrangement with | David Land |
+| Produced in association with | MCA, Inc. |
+| Production Supervisor | Charles Gray, Galen McKinley |
 | assistant to mr. barcelo | Frank Palinski |
 | assistant to mr. fisher | Lydia Winslow |
 | assistant to mr. wagner | Paula Kauffman |
@@ -720,14 +1399,13 @@ The remaining apostles fall asleep as Jesus retreats to the Garden of Gethsemane
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

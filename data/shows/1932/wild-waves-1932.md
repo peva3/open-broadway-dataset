@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-02-19"
-  closing: null
+  closing: "1932-03-01"
 counts:
   previews: null
   performances: 25
@@ -22,7 +22,7 @@ venues:
     - name: "Times Square Theatre"
       city: "New York"
       start: "1932-02-19"
-      end: null
+      end: "1932-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -317,6 +317,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Potter; Ward Heeler"
+      performer: "Charles O'Connor"
+      person_id: "16795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "Eddie Craven"
+      person_id: "26715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Second Girl"
+      performer: "Frances Simon"
+      person_id: "34823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saxophone Player"
+      performer: "Charles P Thompson"
+      person_id: "16819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Battle Sister; First Girl"
+      performer: "Tallulah Wesley"
+      person_id: "102965"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -325,10 +360,17 @@ people:
       role: "director (staging)"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Doran, Ray and Hewes"
+      person_id: "pbp-doranrayandhewes"
   crew: []
   orchestra: []
   replacements: []
@@ -365,7 +407,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -395,12 +436,13 @@ sources:
 | --- | --- |
 | Opened | 1932-02-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-03-01 |
 | Performances | 25 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Times Square Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -413,6 +455,7 @@ No pre-Broadway engagement recorded.
 | Attendant | Roger Ramsdell |
 | Basso | Fred Malcolm |
 | Battle Sister | Irene Cattell |
+| Battle Sister; First Girl | Tallulah Wesley |
 | Bogelman | Stuart Brown |
 | Brix | Paul Porter |
 | Chauffeur | Wallace Acton |
@@ -422,6 +465,7 @@ No pre-Broadway engagement recorded.
 | Dr. Podmore | Bertram Marburgh |
 | Elderly Lady | Virginia Tracy |
 | First Girl | Tallulah Wesley |
+| Girl; Second Girl | Frances Simon |
 | Gus | Horace McMahon |
 | Harold | Richard Huey |
 | Joe | Frank Verigun |
@@ -438,11 +482,14 @@ No pre-Broadway engagement recorded.
 | Mr. Tupperman | Dan Charlier |
 | Mrs. Banfill | Helen Blair |
 | Nancy Hodson | Betty Starbuck |
+| Page | Eddie Craven |
 | Page | Edward Craven |
 | Photographer | Alvin Kerr |
 | Photographer's Assistant | Gerald Davis |
+| Potter; Ward Heeler | Charles O'Connor |
 | Prudence Prewitt | Violet Barney |
 | Roy Denny | Bruce MacFarlane |
+| Saxophone Player | Charles P Thompson |
 | Saxophone Player | Charles Thompson |
 | Scrub Woman | Jessie Graham |
 | Second Girl | Frances Simon |
@@ -458,6 +505,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -466,6 +517,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Worthington Miner |
 | director (staging) | Worthington Miner |
 
 ## Design
@@ -476,6 +528,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Doran, Ray and Hewes |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -490,6 +543,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Ford Manley |
 | playwright | William Ford Manley |
 
 ## Box Office
@@ -510,7 +564,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

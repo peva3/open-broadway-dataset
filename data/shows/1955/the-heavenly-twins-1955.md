@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1955-11-04"
       end: "1955-12-03"
@@ -86,12 +86,29 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Henri; Pierre Belcourt"
+      performer: "Jean Pierre Aumont"
+      person_id: "53842"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Henri; Pierre Belcourt"
+      performer: "George Keane"
+      person_id: "38956"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Cyril Ritchard"
+      person_id: "20275"
+    - department: "direction"
+      role: "Director"
       name: "Cyril Ritchard"
       person_id: "20275"
     - department: "design"
@@ -102,10 +119,25 @@ people:
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -157,12 +189,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -184,7 +214,7 @@ sources:
 
 # The Heavenly Twins
 
-*Original play · opened 04 November 1955 at the Booth Theatre (Broadway), New York*
+*Original play · opened 04 November 1955 at the Booth Theatre, New York*
 
 ## Run
 
@@ -192,11 +222,12 @@ sources:
 | --- | --- |
 | Opened | 1955-11-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-12-03 |
 | Performances | 35 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -208,6 +239,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Henri | Jean Pierre Aumont |
+| Henri; Pierre Belcourt | Jean Pierre Aumont |
 | Lucile Miremont | Faye Emerson |
 | Marie | Lucille Patton |
 | Nicole Belcourt | Gaby Rodgers |
@@ -220,7 +252,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Henri; Pierre Belcourt | George Keane | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -230,12 +268,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cyril Ritchard |
 | director | Cyril Ritchard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Eldon Elder |
+| Scenic Design | Eldon Elder |
 | costume designer | Helene Pons |
 | lighting designer | Eldon Elder |
 
@@ -243,6 +285,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | The Theatre Guild |
 | press representative | Irvin Dorfman |
 | producer | Guild |
 
@@ -258,6 +302,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the French comedy "Les Pavés du Ciel" by | Albert Husson |
 | assistant to mr. elder | Pat Campbell |
 | playwright | Albert Husson |
 
@@ -286,7 +331,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -294,7 +338,7 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-12-03"
   opening: "1970-12-13"
   closing: "1971-05-29"
 counts:
-  previews: null
+  previews: 12
   performances: 193
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Lou Tanner"
+      performer: "Don Billett"
+      person_id: "23911"
+      covers: null
+      start: null
+      end: null
+    - character: "Evy Meara; Toby Landau"
+      performer: "Jan Farrand"
+      person_id: "52387"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Perry"
+      performer: "Kenneth Kimmins"
+      person_id: "63374"
+      covers: null
+      start: null
+      end: null
+    - character: "Manuel"
+      performer: "Hector Troy"
+      person_id: "44910"
+      covers: null
+      start: null
+      end: null
+    - character: "Polly Meara"
+      performer: "Eda Zahl"
+      person_id: "26675"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert Moore"
+      person_id: "94564"
+    - department: "direction"
+      role: "Director"
       name: "Robert Moore"
       person_id: "94564"
     - department: "design"
@@ -127,8 +161,27 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hairstyling"
+      name: "Phyllis Sagnelli"
+      person_id: "pbp-phyllissagnelli"
   producers:
     - role: "producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Producer"
       name: "Arnold Saint Subber"
       person_id: "6740"
   crew:
@@ -138,6 +191,12 @@ people:
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Production Stage Manager"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Stage Manager"
+      name: "George Rondo"
+      person_id: "39327"
   orchestra: []
   replacements: []
 box_office:
@@ -184,11 +243,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -225,7 +281,8 @@ The Gingerbread Lady is a play by Neil Simon.  It was widely believed to have be
 | Field | Value |
 | --- | --- |
 | Opened | 1970-12-13 |
-| Previewed from | — |
+| Previewed from | 1970-12-03 |
+| Previews | 12 |
 | Closed | 1971-05-29 |
 | Performances | 193 |
 | Intermissions | 0 |
@@ -257,7 +314,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Evy Meara; Toby Landau | Jan Farrand | Understudy/Swing |
+| Jimmy Perry | Kenneth Kimmins | Understudy/Swing |
+| Lou Tanner | Don Billett | Understudy/Swing |
+| Manuel | Hector Troy | Understudy/Swing |
+| Polly Meara | Eda Zahl | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -267,12 +334,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Moore |
 | director | Robert Moore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Hairstyling | Phyllis Sagnelli |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | David Hays |
 | costume designer | Frank Thompson |
 | lighting designer | Martin Aronstein |
 | scenic designer | David Hays |
@@ -281,6 +353,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Linda Otto |
+| Company Manager | James Turner |
+| General Manager | C Edwin Knill |
+| Press Representative | Cheryl Sue Dolby |
+| Press Secretary | Edie Kean |
+| Producer | Arnold Saint Subber |
 | advertising | Ingram Ash |
 | casting | Linda Otto |
 | company manager | James Turner |
@@ -292,6 +371,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Tom Porter |
+| Stage Manager | George Rondo |
 | production stage manager | Tom Porter |
 | stage manager | George Rondo |
 
@@ -303,6 +384,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by | Footlight Productions, Inc., Nancy Enterprises, Inc. |
+| Writer | Neil Simon |
 | assistant to mr. aronstein | Lawrence Metzler |
 | assistant to mr. hays | Marsha L Eck |
 | assistant to mr. thompson | Connie Wexler |
@@ -332,15 +415,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

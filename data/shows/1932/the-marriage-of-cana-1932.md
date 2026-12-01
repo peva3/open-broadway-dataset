@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-02-02"
-  closing: null
+  closing: "1932-02-29"
 counts:
   previews: null
   performances: 2
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1932-02-02"
-      end: null
+      end: "1932-02-29"
       note: null
   pre_broadway:
     flagged: false
@@ -114,12 +114,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Willy Barnes"
+      performer: "Hayes L Pryor"
+      person_id: "44683"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Anatol Bendukov"
+      person_id: "4484"
+    - department: "direction"
+      role: "Director"
       name: "Anatol Bendukov"
       person_id: "4484"
   producers: []
@@ -159,7 +170,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -189,12 +199,13 @@ sources:
 | --- | --- |
 | Opened | 1932-02-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-29 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -215,6 +226,7 @@ No pre-Broadway engagement recorded.
 | Wedding Guest | James Peebles |
 | Wedding Guest | Beatrice Joyce |
 | Whyoming Hurtt | Wayland Rudd |
+| Willy Barnes | Hayes L Pryor |
 | Willy Barnes | Hayes Pryor |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -222,6 +234,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -231,6 +247,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Anatol Bendukov |
 | director | Anatol Bendukov |
 
 ## Design
@@ -253,6 +270,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Julian L McDonald |
 | bookwriter | Julian L McDonald |
 
 ## Box Office
@@ -273,7 +291,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

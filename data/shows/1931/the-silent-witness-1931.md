@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-03-23"
-  closing: null
+  closing: "1931-06-01"
 counts:
   previews: null
   performances: 80
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1931-03-23"
-      end: null
+      end: "1931-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -150,8 +150,15 @@ people:
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -189,7 +196,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -228,12 +234,13 @@ The Silent Witness is a 1917 American silent independent drama film directed by 
 | --- | --- |
 | Opened | 1931-03-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-01 |
 | Performances | 80 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -266,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -274,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
 ## Design
@@ -284,6 +296,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -298,6 +311,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jack Celestin, Jack De+Leon |
 | playwright | Jack De+Leon |
 
 ## Box Office
@@ -318,7 +332,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

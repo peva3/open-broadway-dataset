@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-05-08"
-  closing: null
+  closing: "1934-07-01"
 counts:
   previews: null
   performances: 63
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1934-05-08"
-      end: null
+      end: "1934-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -109,9 +109,19 @@ people:
     - role: "producer"
       name: "James R Ullman"
       person_id: "52056"
+    - role: "Producer"
+      name: "Sidney Harmon"
+      person_id: "100106"
+    - role: "Producer"
+      name: "James R Ullman"
+      person_id: "52056"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sam Levene"
+      person_id: "98139"
+      character: "Gabby Sloane"
 box_office:
   source: null
   first_week: null
@@ -145,7 +155,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -167,7 +176,7 @@ sources:
 
 # The Milky Way
 
-*Original play · opened 08 May 1934 at the Cort Theatre (Broadway), New York*
+*Original play · opened 08 May 1934 at the Cort Theatre, New York*
 
 ## Run
 
@@ -175,12 +184,13 @@ sources:
 | --- | --- |
 | Opened | 1934-05-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-07-01 |
 | Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -206,6 +216,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gabby Sloane | Sam Levene | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +242,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James R Ullman, Sidney Harmon |
 | producer | James R Ullman |
 
 ## Stage Crew
@@ -240,6 +257,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Clork, Lynn Root |
 | playwright | Lynn Root |
 
 ## Box Office
@@ -260,7 +278,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

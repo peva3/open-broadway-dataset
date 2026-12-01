@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-09-22"
   opening: "1994-10-02"
   closing: "1997-01-05"
 counts:
-  previews: null
+  previews: 12
   performances: 947
   intermissions: 1
 runtime_minutes: null
@@ -542,7 +542,394 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Hugh Panaro"
+      person_id: "47723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah Pfisterer"
+      person_id: "98785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marilyn McCoo"
+      person_id: "pbp-marilynmccoo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John McMartin"
+      person_id: "58130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Cullum"
+      person_id: "57195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carole Shelley"
+      person_id: "14880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "André Solomon Glover"
+      person_id: "4851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Doug LaBrecque"
+      person_id: "pbp-douglabrecque"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fred Love"
+      person_id: "pbp-fredlove"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clare Leach"
+      person_id: "pbp-clareleach"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beth Leavel"
+      person_id: "10312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Meg Tolin"
+      person_id: "77949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Band on The Cotton Blossom\" - Cymbals; The Show Boat Ensemble"
+      performer: "Derin Altay"
+      person_id: "23143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Children; Young Kim"
+      performer: "Larissa Auble"
+      person_id: "64622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunk; Pete; The Show Boat Ensemble"
+      performer: "David Bryant"
+      person_id: "pbp-davidbryant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dottie; The Show Boat Ensemble"
+      performer: "Karen Curlee"
+      person_id: "61770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Show Boat Ensemble; Vallon"
+      performer: "Jack Dabdoub"
+      person_id: "50175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Landlady; The Show Boat Ensemble"
+      performer: "Lorraine Foreman"
+      person_id: "68726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Band on The Cotton Blossom\" - Clarinet"
+      performer: "Paul Gallo"
+      person_id: "87618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel; The Show Boat Ensemble"
+      performer: "Danielle Lee Greaves"
+      person_id: "21126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeb; The Show Boat Ensemble"
+      performer: "David Earl Hart"
+      person_id: "21691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lottie; The Show Boat Ensemble"
+      performer: "Louise Marie Mennier"
+      person_id: "69670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Backwoodsman; Jim; The Show Boat Ensemble"
+      performer: "Mike O'Carroll"
+      person_id: "79627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Band on The Cotton Blossom\" - Bass Drum; Charlie; Radio Announcer; The Show Boat Ensemble"
+      performer: "Michael Scott"
+      person_id: "79152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Superior; Old Lady on the Levee"
+      performer: "Sheila Smith"
+      person_id: "99652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Band on The Cotton Blossom\" - Glockenspiel; Dealer; Jake; The Show Boat Ensemble"
+      performer: "Bob Walton"
+      person_id: "12175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Show Boat Ensemble"
+      performer: "Jo Ann Hawkins White"
+      person_id: "pbp-joannhawkinswhite"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Parthy Ann Hawks"
+      performer: "Sheila Smith"
+      person_id: "99652"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "André Solomon Glover"
+      person_id: "4851"
+      covers: null
+      start: null
+      end: null
+    - character: "Cap'n Andy"
+      performer: "Ralph Williams"
+      person_id: "91230"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Charlie; Dealer; Jake; Jeb"
+      performer: "Dennis Daniels"
+      person_id: "23023"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Backwoodsman; Charlie; Dealer; Drunk; Jake; Jeb; Jim; Pete; Vallon; Windy"
+      performer: "David Dannehl"
+      person_id: "21656"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Dottie; Ellie; Lottie"
+      performer: "Tari Kelly"
+      person_id: "103097"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Richie McCall"
+      person_id: "93297"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ethel"
+      performer: "Kimberley Michaels"
+      person_id: "63838"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ethel"
+      performer: "Louise St Cyr"
+      person_id: "69627"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Scott Taylor"
+      person_id: "99071"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie"
+      performer: "Derin Altay"
+      person_id: "23143"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Kim"
+      performer: "Kimberly Jean Brown"
+      person_id: "63854"
+      covers: null
+      start: null
+      end: null
+    - character: "Gaylord Ravenal"
+      performer: "Joseph Cassidy"
+      person_id: "59480"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellie"
+      performer: "Karen Curlee"
+      person_id: "61770"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie"
+      performer: "Debbie de Coudreaux"
+      person_id: "22646"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother Superior; Old Lady on the Levee; Parthy Ann Hawks"
+      performer: "Lorraine Foreman"
+      person_id: "68726"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Jose Garcia"
+      person_id: "59307"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank"
+      performer: "Ron Gibbs"
+      person_id: "95626"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank"
+      performer: "Steve Girardi"
+      person_id: "101518"
+      covers: null
+      start: null
+      end: null
+    - character: "Queenie"
+      performer: "Pamela Harley"
+      person_id: "86639"
+      covers: null
+      start: null
+      end: null
+    - character: "Drunk; Pete; Steve; Windy"
+      performer: "David Earl Hart"
+      person_id: "21691"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Richard L Hobson"
+      person_id: "92895"
+      covers: null
+      start: null
+      end: null
+    - character: "Gaylord Ravenal"
+      performer: "Doug LaBrecque"
+      person_id: "pbp-douglabrecque"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim"
+      performer: "Karen Lifshey"
+      person_id: "61805"
+      covers: null
+      start: null
+      end: null
+    - character: "Magnolia"
+      performer: "Kim Lindsay"
+      person_id: "63803"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim"
+      performer: "Kiri Lyn Muir"
+      person_id: "63915"
+      covers: null
+      start: null
+      end: null
+    - character: "Landlady; Mother Superior; Old Lady on the Levee"
+      performer: "Panchali Null"
+      person_id: "86703"
+      covers: null
+      start: null
+      end: null
+    - character: "Cap'n Andy"
+      performer: "Mike O'Carroll"
+      person_id: "79627"
+      covers: null
+      start: null
+      end: null
+    - character: "Backwoodsman; Jim; Steve; Vallon"
+      performer: "Michael Scott"
+      person_id: "79152"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank"
+      performer: "Bob Walton"
+      person_id: "12175"
+      covers: null
+      start: null
+      end: null
+    - character: "Dottie; Lottie"
+      performer: "Laurie Walton"
+      person_id: "65206"
+      covers: null
+      start: null
+      end: null
+    - character: "Queenie"
+      performer: "Jo Ann Hawkins White"
+      person_id: "pbp-joannhawkinswhite"
+      covers: null
+      start: null
+      end: null
+    - character: "Magnolia"
+      performer: "Gay Willis"
+      person_id: "37837"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -582,6 +969,38 @@ people:
       role: "orchestrator"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "music"
+      role: "Conductor"
+      name: "Jeffrey Huard"
+      person_id: "54308"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Catherine Matejka"
+      person_id: "15420"
+    - department: "music"
+      role: "Conductor"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Ethyl Will"
+      person_id: "32267"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Production Musical Supervisor"
+      name: "Jeffrey Huard"
+      person_id: "54308"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -594,6 +1013,46 @@ people:
       role: "associate choreographer"
       name: "Tara Young"
       person_id: "103093"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Livent Resident Director"
+      name: "Anne Allan"
+      person_id: "pbp-anneallan"
+    - department: "direction"
+      role: "Livent Resident Director"
+      name: "Madeline Paul"
+      person_id: "pbp-madelinepaul"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Livent Associate Resident Director"
+      name: "Niki Harris"
+      person_id: "84835"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Ron Gibbs"
+      person_id: "95626"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Peter W Lamb"
+      person_id: "89463"
+    - department: "direction"
+      role: "Associate Technical Director"
+      name: "Fred Mendelson"
+      person_id: "pbp-fredmendelson"
+    - department: "direction"
+      role: "Livent Director of Casting and Creative Development"
+      name: "Arnold J. Mungioli"
+      person_id: "pbp-arnoldjmungioli"
     - department: "design"
       role: "second assistant lighting designer"
       name: "Allen Hahn"
@@ -642,10 +1101,77 @@ people:
       role: "assistant to costume designer"
       name: "Robert Jackson"
       person_id: "94297"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Production Costumer Coordinator / Associate Costume Designer"
+      name: "Janet Grant"
+      person_id: "52870"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Sound Design"
+      name: "Martin Levan"
+      person_id: "75302"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Peter Baran"
+      person_id: "89008"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Dawn Chiang"
+      person_id: "22479"
+    - department: "design"
+      role: "Assistant Scenic Designer / Properties Coordinator"
+      name: "Randi Savoy"
+      person_id: "pbp-randisavoy"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Melanie Huston"
+      person_id: "78043"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Nancy Granfield"
+      person_id: "pbp-nancygranfield"
+    - department: "design"
+      role: "Assistant to Costume Designer"
+      name: "Robert Jackson"
+      person_id: "94297"
+    - department: "design"
+      role: "First Assistant Lighting Designer"
+      name: "Eric Cornwell"
+      person_id: "31135"
+    - department: "design"
+      role: "Second Assistant Lighting Designer"
+      name: "Allen Hahn"
+      person_id: "3770"
+    - department: "design"
+      role: "First Assistant Sound Designer"
+      name: "Christopher Jordan"
+      person_id: "18100"
+    - department: "design"
+      role: "Second Assistant Sound Designer"
+      name: "Jane Harrington"
+      person_id: "52604"
   producers:
     - role: "producer"
       name: "Inc. Livent"
       person_id: "68120"
+    - role: "Producer"
+      name: "Livent, Inc."
+      person_id: "pbp-liventinc"
   crew:
     - role: "assistant stage manager"
       name: "Andrew Fenton"
@@ -659,6 +1185,27 @@ people:
     - role: "production stage manager"
       name: "Randall Buck"
       person_id: "91287"
+    - role: "Production Manager"
+      name: "Peter W Lamb"
+      person_id: "89463"
+    - role: "Production Stage Manager"
+      name: "Randall Buck"
+      person_id: "91287"
+    - role: "Stage Manager"
+      name: "Betsy Nicholson"
+      person_id: "10400"
+    - role: "Assistant Stage Manager"
+      name: "Andrew Fenton"
+      person_id: "4696"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Production Stage Manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
   orchestra:
     - instrument: "trumpet"
       performer: "Bob Millikan"
@@ -728,7 +1275,251 @@ people:
       performer: "Yuval Waldman"
       person_id: "112358"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "David Holcenberg"
+      person_id: "21853"
+      chair: null
+    - instrument: "Violin"
+      performer: "Yuval Waldman"
+      person_id: "112358"
+      chair: null
+    - instrument: "Banjo / Guitar"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jeffrey Levine"
+      person_id: "54322"
+      chair: null
+    - instrument: "Bassoon / Tenor Sax"
+      performer: "George Morera"
+      person_id: "39149"
+      chair: null
+    - instrument: "Cello"
+      performer: "Ellen Hassman"
+      person_id: "29943"
+      chair: null
+    - instrument: "Cello"
+      performer: "David Calhoun"
+      person_id: "21593"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Paul Gallo"
+      person_id: "87618"
+      chair: null
+    - instrument: "Clarinet / Bass Clarinet / Alto Sax"
+      performer: "Dale Kleps"
+      person_id: "20527"
+      chair: null
+    - instrument: "Drums"
+      performer: "Hank Jaramillo"
+      person_id: "43049"
+      chair: null
+    - instrument: "Flute / Clarinet / Soprano Sax"
+      performer: "Vincent DellaRocca"
+      person_id: "107409"
+      chair: null
+    - instrument: "Flute / Piccolo"
+      performer: "Brian Miller"
+      person_id: "12914"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Jeffrey Scott"
+      person_id: "54347"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kate Dennis"
+      person_id: "pbp-katedennis"
+      chair: null
+    - instrument: "Harp"
+      performer: "Pattee Cohen"
+      person_id: "87328"
+      chair: null
+    - instrument: "Oboe / English Horn"
+      performer: "Marsha Heller"
+      person_id: "74945"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Richard Fitz"
+      person_id: "92719"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Dan Levine"
+      person_id: "20684"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Richard Kelley"
+      person_id: "pbp-richardkelley"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Tuba / Bass Trombone"
+      performer: "Nathan Durham"
+      person_id: "83915"
+      chair: null
+    - instrument: "Viola"
+      performer: "Katherine Sinsabaugh"
+      person_id: "62385"
+      chair: null
+    - instrument: "Viola"
+      performer: "Susan Follari"
+      person_id: "102086"
+      chair: null
+    - instrument: "Violin"
+      performer: "Nina Simon"
+      person_id: "84979"
+      chair: null
+    - instrument: "Violin"
+      performer: "Byong Kwak"
+      person_id: "pbp-byongkwak"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lesa Terry"
+      person_id: "66618"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mara Milkis"
+      person_id: "pbp-maramilkis"
+      chair: null
+    - instrument: "Violin"
+      performer: "Christopher Cardona"
+      person_id: "pbp-christophercardona"
+      chair: null
+    - instrument: "Violin"
+      performer: "Christina Sunnerstam"
+      person_id: "17880"
+      chair: null
+    - instrument: "Violin"
+      performer: "Joel Pitchon"
+      person_id: "56600"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jeanette Palmer"
+      person_id: "pbp-jeanettepalmer"
+      character: "\"Band on The Cotton Blossom\" - Cymbals"
+    - role: "Replacement Performer"
+      name: "Lorna Hampson"
+      person_id: "68685"
+      character: "Balcony Soloist"
+    - role: "Replacement Performer"
+      name: "Louise St Cyr"
+      person_id: "69627"
+      character: "Balcony Soloist"
+    - role: "Replacement Performer"
+      name: "Aldis Hodge"
+      person_id: "pbp-aldishodge"
+      character: "Children"
+    - role: "Replacement Performer"
+      name: "Ann Van Cleave"
+      person_id: "5450"
+      character: "Ellie; Lottie"
+    - role: "Replacement Performer"
+      name: "Keith Lee Grant"
+      person_id: "62996"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ralph Deaton"
+      person_id: "91041"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Cyndi Neal"
+      person_id: "pbp-cyndineal"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Daniel Nelson"
+      person_id: "pbp-danielnelson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kim Lindsay"
+      person_id: "63803"
+      character: "Fan on the Levee"
+    - role: "Replacement Performer"
+      name: "Katherine Valentine"
+      person_id: "62402"
+      character: "Fan on the Levee; Magnolia"
+    - role: "Replacement Performer"
+      name: "Fred Love"
+      person_id: "pbp-fredlove"
+      character: "Gaylord Ravenal"
+    - role: "Replacement Performer"
+      name: "Panchali Null"
+      person_id: "86703"
+      character: "Landlady"
+    - role: "Replacement Performer"
+      name: "Amy Jo Phillips"
+      person_id: "4382"
+      character: "Queenie"
+    - role: "Replacement Performer"
+      name: "Jeffery Ferguson"
+      person_id: "pbp-jefferyferguson"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Peggy Taphorn"
+      person_id: "pbp-peggytaphorn"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sherrita Duran"
+      person_id: "99810"
+      character: "Swing; Ethel"
+    - role: "Replacement Performer"
+      name: "Conny Sasfai"
+      person_id: "pbp-connysasfai"
+      character: "Swing; Fan on the Levee"
+    - role: "Replacement Performer"
+      name: "Kathi Gillmore"
+      person_id: "pbp-kathigillmore"
+      character: "Swing; Fan on the Levee"
+    - role: "Replacement Performer"
+      name: "Alex Sharp"
+      person_id: "2547"
+      character: "The Show Boat Ensemble"
+    - role: "Replacement Performer"
+      name: "JD Webster"
+      person_id: "49886"
+      character: "The Show Boat Ensemble"
+    - role: "Replacement Performer"
+      name: "Mark Santoro"
+      person_id: "74789"
+      character: "The Show Boat Ensemble"
+    - role: "Replacement Performer"
+      name: "Sheila Smith"
+      person_id: "99652"
+      character: "The Show Boat Ensemble"
+    - role: "Replacement Performer"
+      name: "Alonzo Saunders"
+      person_id: "pbp-alonzosaunders"
+      character: "The Show Boat Ensemble"
+    - role: "Replacement Performer"
+      name: "Dominic Rambaran"
+      person_id: "pbp-dominicrambaran"
+      character: "The Show Boat Ensemble"
+    - role: "Replacement Performer"
+      name: "Julia Gregory"
+      person_id: "pbp-juliagregory"
+      character: "The Show Boat Ensemble"
+    - role: "Replacement Performer"
+      name: "Kimberley Michaels"
+      person_id: "63838"
+      character: "The Show Boat Ensemble; Balcony Soloist; Julie"
+    - role: "Replacement Performer"
+      name: "Roberta Gumbel"
+      person_id: "95055"
+      character: "The Show Boat Ensemble; Julie"
+    - role: "Replacement Performer"
+      name: "Renee Bergeron"
+      person_id: "pbp-reneebergeron"
+      character: "The Show Boat Ensemble; Kim"
+    - role: "Replacement Performer"
+      name: "Darcy Pulliam"
+      person_id: "21257"
+      character: "The Show Boat Ensemble; Landlady; Mother Superior; Old Lady on the Levee; Parthy Ann Hawks"
+    - role: "Replacement Performer"
+      name: "Michelle Dawson"
+      person_id: "79417"
+      character: "The Show Boat Ensemble; Magnolia"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-09-25"
@@ -1507,11 +2298,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1550,7 +2338,8 @@ The musical was first produced in 1927 by Florenz Ziegfeld. The premiere of Show
 | Field | Value |
 | --- | --- |
 | Opened | 1994-10-02 |
-| Previewed from | — |
+| Previewed from | 1994-09-22 |
+| Previews | 12 |
 | Closed | 1997-01-05 |
 | Performances | 947 |
 | Intermissions | 1 |
@@ -1567,30 +2356,43 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Band on The Cotton Blossom" - Bass Drum | Michael Scott |
+| "Band on The Cotton Blossom" - Bass Drum; Charlie; Radio Announcer; The Show Boat Ensemble | Michael Scott |
+| "Band on The Cotton Blossom" - Clarinet | Paul Gallo |
 | "Band on The Cotton Blossom" - Clarinet | "ii" Paul Gallo |
 | "Band on The Cotton Blossom" - Cymbals | Derin Altay |
+| "Band on The Cotton Blossom" - Cymbals; The Show Boat Ensemble | Derin Altay |
 | "Band on The Cotton Blossom" - Flute | Brian Miller |
+| "Band on The Cotton Blossom" - Glockenspiel; Dealer; Jake; The Show Boat Ensemble | Bob Walton |
 | "Band on The Cotton Blossom" - Trombone | Dan Levine |
 | "Band on The Cotton Blossom" - Tuba | Nathan Durham |
+| Backwoodsman; Jim; The Show Boat Ensemble | Mike O'Carroll |
 | Cap'n Andy | John McMartin |
 | Children | Edwin Hodge |
 | Children | Imani Parks |
 | Children | Joran Corneal |
 | Children | Kimberly Jean Brown |
 | Children | Larissa Auble |
+| Children; Young Kim | Larissa Auble |
 | Dealer | Bob Walton |
+| Dottie; The Show Boat Ensemble | Karen Curlee |
+| Drunk; Pete; The Show Boat Ensemble | David Bryant |
 | Ellie | Dorothy Stanley |
 | Ethel | Danielle Greaves |
+| Ethel; The Show Boat Ensemble | Danielle Lee Greaves |
 | Frank | Joel Blum |
 | Gaylord Ravenal | Mark Jacoby |
+| Jeb; The Show Boat Ensemble | David Earl Hart |
 | Jim | Mike O'Carroll |
 | Joe | André Solomon Glover |
 | Joe | Michel Bell |
 | Julie | Lonette McKee |
 | Kim | Tammy Amerson |
+| Landlady; The Show Boat Ensemble | Lorraine Foreman |
 | Lottie | Louise Marie Mennier |
+| Lottie; The Show Boat Ensemble | Louise Marie Mennier |
 | Magnolia | Rebecca Luker |
 | Mother Superior | Sheila Smith |
+| Mother Superior; Old Lady on the Levee | Sheila Smith |
 | Parthy Ann Hawks | Elaine Stritch |
 | Performer | Tari Kelly |
 | Performer | David Dannehl |
@@ -1601,6 +2403,7 @@ No pre-Broadway engagement recorded.
 | Performer | Scott Taylor |
 | Queenie | Gretha Boston |
 | Steve | Jesse Langston |
+| Steve | Doug LaBrecque |
 | The Show Boat Ensemble | Steve Girardi |
 | The Show Boat Ensemble | Timothy Albrecht |
 | The Show Boat Ensemble | Timothy Robert Blevins |
@@ -1637,6 +2440,19 @@ No pre-Broadway engagement recorded.
 | The Show Boat Ensemble | Richard L Hobson |
 | The Show Boat Ensemble | Ron Gibbs |
 | The Show Boat Ensemble | Roosevelt André Credit |
+| The Show Boat Ensemble | Jo Ann Hawkins White |
+| The Show Boat Ensemble; Vallon | Jack Dabdoub |
+| Unnamed role | Beth Leavel |
+| Unnamed role | Carole Shelley |
+| Unnamed role | Hugh Panaro |
+| Unnamed role | André Solomon Glover |
+| Unnamed role | John Cullum |
+| Unnamed role | John McMartin |
+| Unnamed role | Meg Tolin |
+| Unnamed role | Sarah Pfisterer |
+| Unnamed role | Clare Leach |
+| Unnamed role | Fred Love |
+| Unnamed role | Marilyn McCoo |
 | Vallon | Jack Dabdoub |
 | Windy | Ralph Williams |
 
@@ -1644,12 +2460,87 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Backwoodsman; Jim; Steve; Vallon | Michael Scott | Understudy/Swing |
+| Cap'n Andy | Mike O'Carroll | Understudy/Swing |
+| Cap'n Andy | Ralph Williams | Understudy/Swing |
+| Dottie; Lottie | Laurie Walton | Understudy/Swing |
+| Drunk; Pete; Steve; Windy | David Earl Hart | Understudy/Swing |
+| Ellie | Karen Curlee | Understudy/Swing |
+| Frank | Steve Girardi | Understudy/Swing |
+| Frank | Bob Walton | Understudy/Swing |
+| Frank | Ron Gibbs | Understudy/Swing |
+| Gaylord Ravenal | Joseph Cassidy | Understudy/Swing |
+| Gaylord Ravenal | Doug LaBrecque | Understudy/Swing |
+| Joe | André Solomon Glover | Understudy/Swing |
+| Joe | Jose Garcia | Understudy/Swing |
+| Joe | Richard L Hobson | Understudy/Swing |
+| Julie | Debbie de Coudreaux | Understudy/Swing |
+| Julie | Derin Altay | Understudy/Swing |
+| Kim | Karen Lifshey | Understudy/Swing |
+| Kim | Kiri Lyn Muir | Understudy/Swing |
+| Landlady; Mother Superior; Old Lady on the Levee | Panchali Null | Understudy/Swing |
+| Magnolia | Gay Willis | Understudy/Swing |
+| Magnolia | Kim Lindsay | Understudy/Swing |
+| Mother Superior; Old Lady on the Levee; Parthy Ann Hawks | Lorraine Foreman | Understudy/Swing |
+| Parthy Ann Hawks | Sheila Smith | Understudy/Swing |
+| Queenie | Pamela Harley | Understudy/Swing |
+| Queenie | Jo Ann Hawkins White | Understudy/Swing |
+| Swing | Richie McCall | Understudy/Swing |
+| Swing | Scott Taylor | Understudy/Swing |
+| Swing; Backwoodsman; Charlie; Dealer; Drunk; Jake; Jeb; Jim; Pete; Vallon; Windy | David Dannehl | Understudy/Swing |
+| Swing; Charlie; Dealer; Jake; Jeb | Dennis Daniels | Understudy/Swing |
+| Swing; Dottie; Ellie; Lottie | Tari Kelly | Understudy/Swing |
+| Swing; Ethel | Kimberley Michaels | Understudy/Swing |
+| Swing; Ethel | Louise St Cyr | Understudy/Swing |
+| Young Kim | Kimberly Jean Brown | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Band on The Cotton Blossom" - Cymbals | Jeanette Palmer | Replacement Performer |
+| Balcony Soloist | Lorna Hampson | Replacement Performer |
+| Balcony Soloist | Louise St Cyr | Replacement Performer |
+| Children | Aldis Hodge | Replacement Performer |
+| Ellie; Lottie | Ann Van Cleave | Replacement Performer |
+| Ensemble | Keith Lee Grant | Replacement Performer |
+| Ensemble | Ralph Deaton | Replacement Performer |
+| Ensemble | Cyndi Neal | Replacement Performer |
+| Ensemble | Daniel Nelson | Replacement Performer |
+| Fan on the Levee | Kim Lindsay | Replacement Performer |
+| Fan on the Levee; Magnolia | Katherine Valentine | Replacement Performer |
+| Gaylord Ravenal | Fred Love | Replacement Performer |
+| Landlady | Panchali Null | Replacement Performer |
+| Queenie | Amy Jo Phillips | Replacement Performer |
+| Swing | Jeffery Ferguson | Replacement Performer |
+| Swing | Peggy Taphorn | Replacement Performer |
+| Swing; Ethel | Sherrita Duran | Replacement Performer |
+| Swing; Fan on the Levee | Conny Sasfai | Replacement Performer |
+| Swing; Fan on the Levee | Kathi Gillmore | Replacement Performer |
+| The Show Boat Ensemble | Alex Sharp | Replacement Performer |
+| The Show Boat Ensemble | JD Webster | Replacement Performer |
+| The Show Boat Ensemble | Mark Santoro | Replacement Performer |
+| The Show Boat Ensemble | Sheila Smith | Replacement Performer |
+| The Show Boat Ensemble | Alonzo Saunders | Replacement Performer |
+| The Show Boat Ensemble | Dominic Rambaran | Replacement Performer |
+| The Show Boat Ensemble | Julia Gregory | Replacement Performer |
+| The Show Boat Ensemble; Balcony Soloist; Julie | Kimberley Michaels | Replacement Performer |
+| The Show Boat Ensemble; Julie | Roberta Gumbel | Replacement Performer |
+| The Show Boat Ensemble; Kim | Renee Bergeron | Replacement Performer |
+| The Show Boat Ensemble; Landlady; Mother Superior; Old Lady on the Levee; Parthy Ann Hawks | Darcy Pulliam | Replacement Performer |
+| The Show Boat Ensemble; Magnolia | Michelle Dawson | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Ethyl Will |
+| Associate Conductor | Catherine Matejka, David Holcenberg |
+| Conductor | Eric Stern, Jeffrey Huard |
+| Music Orchestrator | Robert Russell Bennett, William David Brohn |
+| Production Musical Supervisor | Jeffrey Huard |
 | assistant conductor | Ethyl Will |
 | associate conductor | Catherine Matejka |
 | composer | Jerome Kern |
@@ -1664,6 +2555,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Ron Gibbs |
+| Associate Choreographer | Tara Young |
+| Associate Technical Director | Fred Mendelson |
+| Choreographer | Susan Stroman |
+| Director | Harold Prince |
+| Livent Associate Resident Director | Niki Harris |
+| Livent Director of Casting and Creative Development | Arnold J. Mungioli |
+| Livent Resident Director | Anne Allan, Madeline Paul |
+| Technical Director | Peter W Lamb |
 | associate choreographer | Tara Young |
 | choreographer | Susan Stroman |
 | director | Harold Prince |
@@ -1672,6 +2572,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Melanie Huston, Nancy Granfield |
+| Assistant Scenic Designer / Properties Coordinator | Randi Savoy |
+| Assistant to Costume Designer | Robert Jackson |
+| Associate Costume Design | Domingo A Rodriguez |
+| Associate Lighting Design | Dawn Chiang |
+| Associate Scenic Design | Peter Baran |
+| Costume Design | Florence Klotz |
+| First Assistant Lighting Designer | Eric Cornwell |
+| First Assistant Sound Designer | Christopher Jordan |
+| Lighting Design | Richard Pilbrow |
+| Production Costumer Coordinator / Associate Costume Designer | Janet Grant |
+| Scenic Design | Eugene Lee |
+| Second Assistant Lighting Designer | Allen Hahn |
+| Second Assistant Sound Designer | Jane Harrington |
+| Sound Design | Martin Levan |
 | assistant costume designer | Melanie Huston |
 | assistant to costume designer | Robert Jackson |
 | associate costume designer | Domingo Rodriguez |
@@ -1689,6 +2604,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Associate Company Manager | David Turner, Ken Davenport |
+| Associate General Manager | Judith Richardson |
+| Company Manager | Jim Brandeberry |
+| General Manager | Frank Scardino |
+| General Press Representative | Mary Bryant |
+| Livent Press Representatives (Canada) | Dennis Kucherawy, Norman Zagier |
+| Livent VP & General Manager of Production | Frank Scardino |
+| Livent VP, Casting and Creative Development | Beth Russell |
+| Marketing Consultant | Margery Singer |
+| Press Associate | Wayne Wolfe |
+| Producer | Livent, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate company manager | "ii" David Turner |
 | associate general manager | Judith Richardson |
@@ -1702,6 +2629,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andrew Fenton, Lisa Dawn Cave |
+| Production Manager | Peter W Lamb |
+| Production Stage Manager | Craig Jacobs, Randall Buck |
+| Stage Manager | Betsy Nicholson, Peter Wolf |
 | assistant stage manager | Andrew Fenton |
 | production manager | Peter W Lamb |
 | production stage manager | Randall Buck |
@@ -1711,6 +2642,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Banjo / Guitar | Scott Kuney |
+| Bass | Jeffrey Levine |
+| Bassoon / Tenor Sax | George Morera |
+| Cello | David Calhoun, Ellen Hassman |
+| Clarinet | Paul Gallo |
+| Clarinet / Bass Clarinet / Alto Sax | Dale Kleps |
+| Drums | Hank Jaramillo |
+| Flute / Clarinet / Soprano Sax | Vincent DellaRocca |
+| Flute / Piccolo | Brian Miller |
+| French Horn | Jeffrey Scott, Kate Dennis |
+| Harp | Pattee Cohen |
+| Oboe / English Horn | Marsha Heller |
+| Percussion | Richard Fitz |
+| Piano | David Holcenberg |
+| Tenor Trombone | Dan Levine |
+| Trumpet | Richard Kelley, Robert Millikan |
+| Tuba / Bass Trombone | Nathan Durham |
+| Viola | Katherine Sinsabaugh, Susan Follari |
+| Violin | Byong Kwak, Christina Sunnerstam, Christopher Cardona, Joel Pitchon, Lesa Terry, Mara Milkis, Nina Simon, Yuval Waldman |
 | banjo / guitar | Scott Kuney |
 | bass | Jeffrey Levine |
 | bassoon / tenor sax | George Morera |
@@ -1733,6 +2683,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Louise St Cyr |
+| Assistant to Mr. Prince | Ruth Mitchell |
+| Based on the novel | Edna Ferber |
+| Book | Oscar Hammerstein II |
+| Concert Master | Yuval Waldman |
+| Dance Arrangements | David Krane |
+| Dance Captain | Ron Gibbs, Scott Taylor |
+| Livent VP, Creative Affairs | Marty Bell |
+| Lyrics | Oscar Hammerstein II |
+| Lyrics for "After the Ball" | Charles K. Harris |
+| Lyrics for "Bill" | P G Wodehouse |
+| Lyrics for "The Washington Post" | John Philip Sousa |
+| Music | Jerome Kern |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Music and lyrics for "Goodbye, My Lady Love" | Joseph E Howard |
+| Musical Coordinator | John Monaco |
+| Production Consultant | Pat Thomas |
+| Special Effects | Gregory Meeh |
+| Technical Supervisor | Robert Whelan |
 | assistant dance captain | Louise St Cyr |
 | assistant to mr. prince | Ruth Mitchell |
 | dance captain | Ron Gibbs |
@@ -1793,12 +2762,8 @@ Ravenal returns and asks for passage on the boat. Andy hires him as the new lead
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

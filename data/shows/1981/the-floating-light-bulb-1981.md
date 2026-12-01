@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-04-14"
   opening: "1981-04-27"
   closing: "1981-06-21"
 counts:
-  previews: null
+  previews: 16
   performances: 62
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1981-04-27"
       end: "1981-06-21"
@@ -79,7 +79,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Enid Pollack"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -91,6 +97,18 @@ people:
       role: "director"
       name: "Ulu Grosbard"
       person_id: "106405"
+    - department: "direction"
+      role: "Director"
+      name: "Ulu Grosbard"
+      person_id: "106405"
+    - department: "direction"
+      role: "Founding Director"
+      name: "Robert Aberdeen"
+      person_id: "pbp-robertaberdeen"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jack Lines"
+      person_id: "50426"
     - department: "design"
       role: "poster designer"
       name: "Gilbert Lesser"
@@ -111,15 +129,50 @@ people:
       role: "hair designer"
       name: "Werner Sherer"
       person_id: "109731"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Werner Sherer"
+      person_id: "109731"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Richmond Crinkley"
+      person_id: "pbp-richmondcrinkley"
+    - role: "Executive Producer"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
   crew:
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "stage manager"
+      name: "Wendy Chapin"
+      person_id: "109688"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Stage Manager"
       name: "Wendy Chapin"
       person_id: "109688"
   orchestra: []
@@ -183,11 +236,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -212,7 +262,7 @@ sources:
 
 # The Floating Light Bulb
 
-*Original play · opened 27 April 1981 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 27 April 1981 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -223,12 +273,13 @@ The Floating Light Bulb is a 1981 Broadway play by Woody Allen. Semi-autobiograp
 | Field | Value |
 | --- | --- |
 | Opened | 1981-04-27 |
-| Previewed from | — |
+| Previewed from | 1981-04-14 |
+| Previews | 16 |
 | Closed | 1981-06-21 |
 | Performances | 62 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -251,7 +302,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Enid Pollack | Tresa Hughes | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -261,6 +318,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ulu Grosbard |
+| Founding Director | Robert Aberdeen |
+| Technical Director | Jack Lines |
 | director | Ulu Grosbard |
 | technical director | Jack Lines |
 
@@ -268,6 +328,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Santo Loquasto |
+| Hair Design | Werner Sherer |
+| Lighting Design | Pat Collins |
+| Scenic Design | Santo Loquasto |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Santo Loquasto |
 | hair designer | Werner Sherer |
 | lighting designer | Pat Collins |
@@ -278,6 +343,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Jean Passanante, Joey Parnes |
+| Casting | Johnson Liff Associates |
+| Company Manager | Mario De Maria |
+| Executive Producer | McCann &amp; Nugent Productions, Inc. |
+| Press Representative | Hunt / Pucci Associates |
+| Producer | Lincoln Center Theater, Richmond Crinkley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Jean Passanante |
 | casting | Johnson Liff Associates |
@@ -289,6 +361,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Franklin Keysar |
+| Stage Manager | Wendy Chapin |
 | production stage manager | Franklin Keysar |
 | stage manager | Wendy Chapin |
 
@@ -300,6 +374,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Magic Design | Robert Aberdeen |
+| Photographer | Roger Greenawalt |
+| Writer | Woody Allen |
 | playwright | Woody Allen |
 | production photographer | Roger Greenawalt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -330,14 +407,12 @@ When talent agent Jerry Wexler arrives at the house, seemingly to audition Paul,
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

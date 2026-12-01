@@ -9,24 +9,24 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-10-22"
   opening: "1962-10-27"
   closing: "1964-05-30"
 counts:
-  previews: null
+  previews: 4
   performances: 667
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1962-10-27"
+      end: "1964-05-30"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "National Theatre"
-        city: "Washington"
-        start: "1962-10-27"
-        end: "1964-05-30"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -79,7 +79,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Hugh Alexander"
+      person_id: "47634"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Brendan Burke"
+      person_id: "12733"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,8 +99,24 @@ people:
       role: "director (staging)"
       name: "Alexander H Cohen"
       person_id: "2633"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - department: "direction"
+      role: "Original London Production Director"
+      name: "Eleanor Fazan"
+      person_id: "29039"
     - department: "design"
       role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Wyckham"
+      person_id: "58866"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -98,6 +126,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "William Donaldson"
       person_id: "110507"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Original Producer"
+      name: "Nine O'Clock Theatre"
+      person_id: "84997"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -105,8 +139,21 @@ people:
     - role: "assistant stage manager"
       name: "Brendan Burke"
       person_id: "12733"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Assistant Stage Manager"
+      name: "Hugh Alexander"
+      person_id: "47634"
+    - role: "Assistant Stage Manager"
+      name: "Brendan Burke"
+      person_id: "12733"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Cessna"
+      person_id: "93867"
+      character: "Understudy"
 box_office:
   source: null
   first_week: null
@@ -151,19 +198,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -184,7 +225,7 @@ sources:
 
 # Beyond the Fringe
 
-*Original production · opened 27 October 1962 at the National Theatre, Washington*
+*Original production · opened 27 October 1962 at the John Golden Theatre, New York*
 
 ## Summary
 
@@ -195,21 +236,18 @@ Beyond the Fringe is a British comedy stage revue written and performed by Alan 
 | Field | Value |
 | --- | --- |
 | Opened | 1962-10-27 |
-| Previewed from | — |
+| Previewed from | 1962-10-22 |
+| Previews | 4 |
 | Closed | 1964-05-30 |
 | Performances | 667 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| National Theatre | Washington | 1962-10-27 | 1964-05-30 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -227,7 +265,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Brendan Burke | Understudy/Swing |
+| Understudy | Hugh Alexander | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Robert Cessna | Replacement Performer |
 
 ## Music
 
@@ -237,18 +284,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alexander H Cohen |
+| Original London Production Director | Eleanor Fazan |
 | director (staging) | Alexander H Cohen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | John Wyckham |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | G Warren McClane |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | David P Rothenberg |
+| Original Producer | Nine O'Clock Theatre |
+| Press Assistant | Michael Alpert, Robin Rudd |
+| Producer | Alexander H Cohen |
 | advertising | Ingram Ash |
 | casting | Warren McClane |
 | company manager | Seymour Herscher |
@@ -262,6 +321,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Brendan Burke, Hugh Alexander |
+| Production Stage Manager | Alan Hall |
 | assistant stage manager | Brendan Burke |
 | production stage manager | Alan Hall |
 
@@ -273,6 +334,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Alan Bennett, Dudley Moore, Jonathan Miller, Peter Cook |
+| Music Contractor | Vincent Rifici |
+| Produced by Arrangement with | Donald Albery, William Donaldson |
+| Production Associate | Andre Goulston, Gabriel Katzka |
 | bookwriter | Dudley Moore |
 | music contractor | Vincent Rifici |
 | production assistant | Virigina Snow |
@@ -304,17 +369,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

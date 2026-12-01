@@ -107,12 +107,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Anthony Harker"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Marshall Jamison"
+      person_id: "74989"
+    - department: "direction"
+      role: "Director"
       name: "Marshall Jamison"
       person_id: "74989"
     - department: "design"
@@ -123,6 +134,18 @@ people:
       role: "scenic designer"
       name: "Eldon Elder"
       person_id: "28962"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer (in association with)"
       name: "Lawrence Baker Jr."
@@ -130,11 +153,20 @@ people:
     - role: "producer"
       name: "Robert B Radnitz"
       person_id: "93719"
+    - role: "Producer"
+      name: "Robert B Radnitz"
+      person_id: "93719"
   crew:
     - role: "production stage manager"
       name: "Buford Armitage"
       person_id: "13456"
     - role: "stage manager"
+      name: "Ed Moroney"
+      person_id: "26603"
+    - role: "Production Stage Manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Stage Manager"
       name: "Ed Moroney"
       person_id: "26603"
   orchestra: []
@@ -200,6 +232,7 @@ sources:
 | --- | --- |
 | Opened | 1955-10-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-11-26 |
 | Performances | 65 |
 | Intermissions | 0 |
@@ -216,6 +249,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anthony Harker | Douglas Watson |
+| Anthony Harker | Douglass Watson |
 | Capt. Dicer | James Olson |
 | Ed Bement | Barry McGuire |
 | Josephine Perry | Lois Smith |
@@ -233,6 +267,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -241,12 +279,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marshall Jamison |
 | director | Marshall Jamison |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Feder |
+| Scenic Design | Eldon Elder |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Eldon Elder |
 
@@ -254,6 +296,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph M Grossman |
+| General Press Representative | Peggy Phillips, Richard Maney |
+| Producer | Robert B Radnitz |
 | company manager | Joseph M Grossman |
 | producer | Robert B Radnitz |
 | producer (in association with) | Lawrence Baker Jr. |
@@ -262,6 +307,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Buford Armitage |
+| Stage Manager | Ed Moroney |
 | production stage manager | Buford Armitage |
 | stage manager | Ed Moroney |
 
@@ -273,6 +320,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on Stories By | F Scott Fitzgerald |
+| Produced In Association With | Lawrence Baker Jr. |
+| Writer | Sally Benson |
 | playwright | Sally Benson |
 
 ## Box Office

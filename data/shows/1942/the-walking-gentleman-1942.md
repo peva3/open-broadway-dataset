@@ -163,6 +163,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Basil Forrest"
+      performer: "Victor Francen"
+      person_id: "107157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Electrician; Officer Blum"
+      performer: "Roderick Maybee"
+      person_id: "95287"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,12 +185,30 @@ people:
       role: "director (staging)"
       name: "Marion Gering"
       person_id: "74063"
+    - department: "direction"
+      role: "Staging"
+      name: "Marion Gering"
+      person_id: "74063"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
+      name: "Albert Lewis"
+      person_id: "2146"
+    - role: "Producer"
+      name: "Marion Gering"
+      person_id: "74063"
+    - role: "Producer"
       name: "Albert Lewis"
       person_id: "2146"
   crew: []
@@ -244,6 +276,7 @@ sources:
 | --- | --- |
 | Opened | 1942-05-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-05-12 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -259,9 +292,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Basil Forrest | Victor Francen |
 | Connie | Jane Forbes |
 | Doris | Arlene Francis |
 | Dr. Blake | Richard Gaines |
+| Electrician; Officer Blum | Roderick Maybee |
 | Elsie Ellis | Margo Railton |
 | Father Benoit | Arnold Korff |
 | Frazier | George Spaulding |
@@ -285,6 +320,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -293,18 +332,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Marion Gering |
 | director (staging) | Marion Gering |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Feder |
+| Scenic Design | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert Lewis, Marion Gering |
 | producer | Albert Lewis |
 
 ## Stage Crew
@@ -319,6 +362,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Fulton Oursler, George Perkins |
 | playwright | George Perkins |
 
 ## Box Office

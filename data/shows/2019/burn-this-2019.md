@@ -13,13 +13,13 @@ dates:
   opening: "2019-04-16"
   closing: "2019-07-14"
 counts:
-  previews: null
-  performances: 0
+  previews: 33
+  performances: 102
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "2019-04-16"
       end: "2019-07-14"
@@ -65,7 +65,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Anna"
+      performer: "Rebecca Brooksher"
+      person_id: "91854"
+      covers: null
+      start: null
+      end: null
+    - character: "Pale"
+      performer: "Jonathan Crimeni"
+      person_id: "pbp-jonathancrimeni"
+      covers: null
+      start: null
+      end: null
+    - character: "Burton; Larry"
+      performer: "Jeremy Webb"
+      person_id: "54762"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -77,6 +95,18 @@ people:
       role: "associate director"
       name: "Nick Corley"
       person_id: "84657"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Nick Corley"
+      person_id: "84657"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J Steven White"
+      person_id: "49773"
     - department: "design"
       role: "costume design"
       name: "Clint Ramos"
@@ -109,6 +139,38 @@ people:
       role: "lighting design"
       name: "Natasha Katz"
       person_id: "83878"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Kate Fry"
+      person_id: "62037"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Emma Wilk"
+      person_id: "30924"
   producers:
     - role: "producer"
       name: "Adam Zotovich"
@@ -116,7 +178,61 @@ people:
     - role: "executive producer"
       name: "Jeffrey M Wilson"
       person_id: "54328"
-  crew: []
+    - role: "Producer"
+      name: "David Binder"
+      person_id: "pbp-davidbinder"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Big Beach"
+      person_id: "pbp-bigbeach"
+    - role: "Producer"
+      name: "Sharon Karmazin"
+      person_id: "99530"
+    - role: "Producer"
+      name: "OHenryGS Productions"
+      person_id: "pbp-ohenrygsproductions"
+    - role: "Producer"
+      name: "Ken Schur"
+      person_id: "pbp-kenschur"
+    - role: "Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Producer"
+      name: "Cynthia Stroum"
+      person_id: "pbp-cynthiastroum"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Richard Willis"
+      person_id: "93266"
+    - role: "Producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Executive Producer"
+      name: "Eric Schnall"
+      person_id: "31247"
+    - role: "Executive Producer"
+      name: "Wendy Orshan"
+      person_id: "109704"
+    - role: "Executive Producer"
+      name: "Jeffrey M Wilson"
+      person_id: "54328"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+    - role: "Stage Manager"
+      name: "Howard Tilkin"
+      person_id: "pbp-howardtilkin"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -290,11 +406,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -320,7 +433,7 @@ sources:
 
 # Burn This
 
-*Revival play · opened 16 April 2019 at the Hudson Theatre (Broadway), New York*
+*Revival play · opened 16 April 2019 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -332,11 +445,12 @@ Burn This (stylized as Burn/This for the 2019 revival) is a play by Lanford Wils
 | --- | --- |
 | Opened | 2019-04-16 |
 | Previewed from | 2019-03-15 |
+| Previews | 33 |
 | Closed | 2019-07-14 |
-| Performances | unknown |
+| Performances | 102 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -357,7 +471,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna | Rebecca Brooksher | Understudy/Swing |
+| Burton; Larry | Jeremy Webb | Understudy/Swing |
+| Pale | Jonathan Crimeni | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -367,6 +489,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Nick Corley |
+| Director | Michael Mayer |
+| Fight Director | J Steven White |
 | associate director | Nick Corley |
 | director | Michael Mayer |
 
@@ -374,6 +499,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Kate Fry |
+| Associate Lighting Designer | Jon Goldman |
+| Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Designer | Emma Wilk |
+| Costume Design | Clint Ramos |
+| Lighting Design | Natasha Katz |
+| Scenic Design | Derek McLane |
+| Sound Design | David Van+Tieghem |
 | associate costume design | Kate Fry |
 | associate lighting design | Jon Goldman |
 | associate scenic design | Erica Hemminger |
@@ -387,13 +520,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Assistant Company Manager | Emily Cates |
+| Casting | Erica Jensen, James Calleri, Jim Carnahan |
+| Company Manager | Katie Pope |
+| Executive Producer | Eric Schnall, Jeffrey M Wilson, Wendy Orshan |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Matt Polk |
+| Producer | ATG Entertainment, Adam Zotovich, Barbara Whitman, Big Beach, Cynthia Stroum, David Binder, Jayne Baron Sherman, Ken Schur, OHenryGS Productions, Richard Willis, Ruth Hendel, Sharon Karmazin, The Shubert Organization |
 | executive producer | Jeffrey M Wilson |
 | general manager | Ltd. 101 Productions |
 | producer | Adam Zotovich |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Lisa Iacucci |
+| Stage Manager | Howard Tilkin |
 
 ## Orchestra
 
@@ -406,6 +551,11 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Lisa Iacucci |
+| Playwright | Lanford Wilson |
+| Production Management | Aurora Productions |
+| Production Photographer | Matthew Murphy |
 | light programmer | Tommy Hague |
 | music | Peter Kater |
 
@@ -448,12 +598,8 @@ The play begins shortly after the funeral of Robbie, a young, gay dancer who dro
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

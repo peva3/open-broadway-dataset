@@ -114,12 +114,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bernie Grant"
+      performer: "John Michael King"
+      person_id: "58158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobbie"
+      performer: "John"
+      person_id: "pbp-john"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert Perry"
+      person_id: "94657"
+    - department: "direction"
+      role: "Director"
       name: "Robert Perry"
       person_id: "94657"
     - department: "design"
@@ -130,8 +148,19 @@ people:
       role: "costume designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
+      name: "William Cahn"
+      person_id: "110344"
+    - role: "Producer"
       name: "William Cahn"
       person_id: "110344"
   crew: []
@@ -199,6 +228,7 @@ sources:
 | --- | --- |
 | Opened | 1945-09-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-09-15 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -216,8 +246,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Devil | Ernest Cossart |
 | Atamar | Rex O'Malley |
+| Bernie Grant | John Michael King |
 | Bernie Grant | Michael King |
 | Bobbie | John Kullers |
+| Bobbie | John |
 | Cecil Brock | George Baxter |
 | Dr. Aguirra | Harry Sothern |
 | Effie Thurston | Tony Eden |
@@ -233,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -241,12 +277,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Perry |
 | director | Robert Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peggy Clark |
+| Scenic Design | Howard Bay |
 | costume designer | Peggy Clark |
 | scenic designer | Howard Bay |
 
@@ -254,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | William Cahn |
 | producer | William Cahn |
 
 ## Stage Crew
@@ -268,6 +308,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene Vale |
 | playwright | Eugene Vale |
 
 ## Box Office

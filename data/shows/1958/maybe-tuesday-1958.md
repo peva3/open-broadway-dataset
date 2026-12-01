@@ -128,12 +128,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Carol Gustafson"
+      person_id: "14730"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Harry Millard"
+      person_id: "pbp-harrymillard"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Kathleen Murray"
+      person_id: "62534"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Elliot Silverstein"
+      person_id: "30064"
+    - department: "direction"
+      role: "Director"
       name: "Elliot Silverstein"
       person_id: "30064"
     - department: "design"
@@ -144,15 +166,39 @@ people:
       role: "scenic designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "producer"
       name: "Ethel Linder Reiner"
       person_id: "32100"
+    - role: "Producer"
+      name: "Ethel Reiner"
+      person_id: "32170"
+    - role: "Producer"
+      name: "Jack Lawrence"
+      person_id: "50406"
   crew:
     - role: "production stage manager"
       name: "Paul Patrick"
       person_id: "87899"
     - role: "stage manager"
+      name: "Robert Livingston"
+      person_id: "94432"
+    - role: "Production Stage Manager"
+      name: "Paul Patrick"
+      person_id: "87899"
+    - role: "Stage Manager"
       name: "Robert Livingston"
       person_id: "94432"
   orchestra: []
@@ -186,12 +232,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -218,6 +262,7 @@ sources:
 | --- | --- |
 | Opened | 1958-01-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-02-01 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -252,7 +297,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Carol Gustafson | Understudy/Swing |
+| Understudy | Kathleen Murray | Understudy/Swing |
+| Understudy | Harry Millard | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -262,12 +315,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elliot Silverstein |
 | director | Elliot Silverstein |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | costume designer | Ann Roth |
 | scenic designer | Paul Morrison |
 
@@ -275,6 +332,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Norman Maibaum |
+| General Manager | Thomas Hammond |
+| Press Representative | Ben Washer |
+| Producer | Ethel Reiner, Jack Lawrence |
 | press representative | Ben Washer |
 | producer | Ethel Linder Reiner |
 
@@ -282,6 +343,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Paul Patrick |
+| Stage Manager | Robert Livingston |
 | production stage manager | Paul Patrick |
 | stage manager | Robert Livingston |
 
@@ -293,6 +356,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lucille Kallen, Mel Tolkin |
 | playwright | Mel Tolkin |
 
 ## Box Office
@@ -314,7 +378,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -322,7 +385,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

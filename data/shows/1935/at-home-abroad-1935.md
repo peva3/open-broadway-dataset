@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1935-09-19"
+      end: "1936-03-07"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1935-09-19"
-        end: "1936-03-07"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -450,6 +450,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"O Leo\" Performer; \"Paree\" Performer; \"The Toast of Vienna\" Performer; Millicent Peabody; She; Sonia"
+      performer: "Beatrice Lillie"
+      person_id: "8829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Got a Bran' New Suit\" Performer; \"The Lady With The Tap\" Performer"
+      performer: "Eleanor Powell"
+      person_id: "29134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Got a Bran' New Suit\" Performer; \"Hottentot Potentate\" Performer; \"The Steamboad Whistle\" Performer; \"Thief in the Night\" Performer"
+      performer: "Ethel Waters"
+      person_id: "32224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"O Leo\" Performer; Otis in \"Homesick Clinic\"; Otis in \"The Gigolo Business\"; Otisovitch; The Sleeper"
+      performer: "Herb Williams"
+      person_id: "46506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man; Aide; Kameroff; Mr. Coldwater; Voice"
+      performer: "James MacColl"
+      person_id: "51846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babushka; Henrietta; The Woman; Voice; \"Death in the Afternoon\" Performer"
+      performer: "Vera Allen"
+      person_id: "106819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doubletchek; Dr. Cook; He; Rene; The Young Man; \"Trains\" Performer"
+      performer: "Reginald Gardiner"
+      person_id: "92040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Martingale; Pilnik; Subway Guard; The Musician"
+      performer: "Eddie Foy Jr."
+      person_id: "26731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; \"Death in the Afternoon\" Performer; \"Farewell, My Lovely\" Singer; \"Love is a Dancing Thing\" Singer; \"The Lady With The Tap\" Performer"
+      performer: "Woods Miller"
+      person_id: "112109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Death in the Afternoon\" Performer; \"Farewell, My Lovely\" Performer"
+      performer: "Gene Martel"
+      person_id: "37987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Death in the Afternoon\" Performer; \"Farewell, My Lovely\" Performer; \"Love is a Dancing Thing\" Performer"
+      performer: "Nina Whitney"
+      person_id: "84994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Death in the Afternoon\" Performer; \"Farewell, My Lovely\" Performer"
+      performer: "Andre Charise"
+      person_id: "4524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Death in the Afternoon\" Performer; \"Farewell, My Lovely\" Performer; \"Love is a Dancing Thing\" Performer"
+      performer: "Paul Haakon"
+      person_id: "87662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Characters"
+      performer: "Sue Hastings' Marionettes"
+      person_id: "101926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Campbell's Continentals"
+      performer: "Joseph Meyer"
+      person_id: "99436"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -466,6 +571,42 @@ people:
       role: "orchestrator"
       name: "Russell Wooding"
       person_id: "97012"
+    - department: "music"
+      role: "General Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "music"
+      role: "Conductor"
+      name: "Charles Drury"
+      person_id: "16198"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestration"
+      name: "David Raksin"
+      person_id: "22177"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestration"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestration"
+      name: "Phillip Walsh"
+      person_id: "89941"
+    - department: "music"
+      role: "Orchestration"
+      name: "Russell Wooding"
+      person_id: "97012"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Charles Henderson"
+      person_id: "16465"
     - department: "direction"
       role: "choreographer"
       name: "Gene Snyder"
@@ -474,10 +615,36 @@ people:
       role: "director (dialogue)"
       name: "Thomas Mitchell"
       person_id: "104661"
+    - department: "direction"
+      role: "Staging"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "direction"
+      role: "Dialogue Staging"
+      name: "Thomas Mitchell"
+      person_id: "104661"
+    - department: "direction"
+      role: "Choreography"
+      name: "Harry Losee"
+      person_id: "44189"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gene Snyder"
+      person_id: "38039"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Vincente Minnelli"
+      person_id: "107491"
   producers:
     - role: "producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -510,12 +677,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -523,7 +688,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -541,7 +705,7 @@ sources:
 
 # At Home Abroad
 
-*Original revue · opened 19 September 1935 at the Winter Garden Theatre, London*
+*Original revue · opened 19 September 1935 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -553,20 +717,17 @@ At Home Abroad is a revue with music by Arthur Schwartz and lyrics by Howard Die
 | --- | --- |
 | Opened | 1935-09-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1936-03-07 |
 | Performances | 198 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1935-09-19 | 1936-03-07 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -574,11 +735,23 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | --- | --- |
 | "Death in the Afternoon" Performer | Gene Martel |
 | "Death in the Afternoon" Performer | Andre Charise |
+| "Death in the Afternoon" Performer; "Farewell, My Lovely" Performer | Gene Martel |
+| "Death in the Afternoon" Performer; "Farewell, My Lovely" Performer | Andre Charise |
+| "Death in the Afternoon" Performer; "Farewell, My Lovely" Performer; "Love is a Dancing Thing" Performer | Nina Whitney |
+| "Death in the Afternoon" Performer; "Farewell, My Lovely" Performer; "Love is a Dancing Thing" Performer | Paul Haakon |
 | "Farewell, My Lovely" Singer | Woods Miller |
+| "Got a Bran' New Suit" Performer; "Hottentot Potentate" Performer; "The Steamboad Whistle" Performer; "Thief in the Night" Performer | Ethel Waters |
+| "Got a Bran' New Suit" Performer; "The Lady With The Tap" Performer | Eleanor Powell |
 | "Love is a Dancing Thing" Performer | Nina Whitney |
+| "O Leo" Performer; "Paree" Performer; "The Toast of Vienna" Performer; Millicent Peabody; She; Sonia | Beatrice Lillie |
+| "O Leo" Performer; Otis in "Homesick Clinic"; Otis in "The Gigolo Business"; Otisovitch; The Sleeper | Herb Williams |
 | "Paree" Performer | Beatrice Lillie |
 | "The Lady With The Tap" Performer | Eleanor Powell |
 | "Thief in the Night" Performer | Ethel Waters |
+| A Man; Aide; Kameroff; Mr. Coldwater; Voice | James MacColl |
+| American Characters | Sue Hastings' Marionettes |
+| Babushka; Henrietta; The Woman; Voice; "Death in the Afternoon" Performer | Vera Allen |
+| Doubletchek; Dr. Cook; He; Rene; The Young Man; "Trains" Performer | Reginald Gardiner |
 | Dr. Cook | Reginald Gardiner |
 | Featured Performer | Sue Hastings' Marionettes |
 | Featured Performer | The Eton Boys |
@@ -617,6 +790,8 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Lady of the Ensemble | Rose Lieder |
 | Lady of the Ensemble | Ruth White |
 | Lady of the Ensemble | Sally Warren |
+| Mr. Martingale; Pilnik; Subway Guard; The Musician | Eddie Foy Jr. |
+| Policeman; "Death in the Afternoon" Performer; "Farewell, My Lovely" Singer; "Love is a Dancing Thing" Singer; "The Lady With The Tap" Performer | Woods Miller |
 | Roy Campbell's Continentals | Cliff Billings |
 | Roy Campbell's Continentals | Craig Stevens |
 | Roy Campbell's Continentals | Frank Baker |
@@ -625,6 +800,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Roy Campbell's Continentals | Joseph Meyer |
 | Roy Campbell's Continentals | Arnold Lenhart |
 | Roy Campbell's Continentals | Neville Landor |
+| Roy Campbell's Continentals | Joseph Meyer |
 | The 6 Spirits of Rhythm | Theodor Bonn |
 | The 6 Spirits of Rhythm | Virgil Scoggins |
 | The 6 Spirits of Rhythm | Wilbur Daniels |
@@ -639,10 +815,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Charles Drury |
+| General Musical Director | Al Goodman |
+| Orchestration | David Raksin, Don Walker, Hans Spialek, Phillip Walsh, Robert Russell Bennett, Russell Wooding |
+| Vocal Arrangements | Charles Henderson |
 | conductor | Charles Drury |
 | musical director | "i" Al Goodman |
 | orchestrator | Russell Wooding |
@@ -651,17 +835,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Gene Snyder |
+| Choreography | Harry Losee |
+| Dialogue Staging | Thomas Mitchell |
+| Staging | Vincente Minnelli |
 | choreographer | Gene Snyder |
 | director (dialogue) | Thomas Mitchell |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Vincente Minnelli |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -676,6 +867,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Howard Dietz |
+| Lyrics | Howard Dietz |
+| Music | Arthur Schwartz |
 | settings/costumes | Vincente Minnelli |
 | sketches | Dion Titheradge |
 
@@ -698,7 +892,6 @@ The setting is a cruise around the world, featuring 25 musical numbers at variou
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -706,9 +899,8 @@ The setting is a cruise around the world, featuring 25 musical numbers at variou
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

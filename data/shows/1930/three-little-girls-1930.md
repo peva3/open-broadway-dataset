@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1930-04-14"
       end: "1930-07-19"
@@ -387,6 +387,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Mademoiselle"
+      performer: "Mary Bell"
+      person_id: "75590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hans von Kursten"
+      performer: "John Edwards"
+      person_id: "57369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte; Ensemble"
+      performer: "Thelma Goodwin"
+      person_id: "104029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Morrosini; Marie"
+      performer: "Bettina Hall"
+      person_id: "10442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beate-Marie; Mme. Beate"
+      performer: "Natalie Hall"
+      person_id: "83813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hendrick Norgard; Karl Norgard"
+      performer: "Charles Hedley"
+      person_id: "16464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant at the Opera; Ensemble; H.S.R. Prince von Hochberg"
+      performer: "Tom Houston"
+      person_id: "105446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsa; Ensemble"
+      performer: "Lillian Lane"
+      person_id: "67438"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -403,6 +459,10 @@ people:
       role: "composer"
       name: "Walter Kollo"
       person_id: "109161"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "director (staging)"
       name: "J J Shubert"
@@ -415,10 +475,21 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -476,7 +547,7 @@ sources:
 
 # Three Little Girls
 
-*Original musical · opened 14 April 1930 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 14 April 1930 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -484,11 +555,12 @@ sources:
 | --- | --- |
 | Opened | 1930-04-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-07-19 |
 | Performances | 104 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -501,11 +573,15 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Annette | Martha Lorber |
 | Attendant at the Opera | Tom Houston |
+| Attendant at the Opera; Ensemble; H.S.R. Prince von Hochberg | Tom Houston |
 | Baron von Biebitz-Biebitz | Raymond Walburn |
 | Baron von Rankenau | Edward Lester |
+| Beate-Marie; Mme. Beate | Natalie Hall |
 | Charlotte | Thelma Goodwin |
+| Charlotte; Ensemble | Thelma Goodwin |
 | Count von Rambow | John Goldsworthy |
 | Elsa | Lillian Lane |
+| Elsa; Ensemble | Lillian Lane |
 | Ensemble | Simeon Jurist |
 | Ensemble | Caven Jones |
 | Ensemble | Charles McClelland |
@@ -534,15 +610,19 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rosalind Rensing |
 | Ensemble | Ruth Adele |
 | Ensemble | Sam Bunin |
+| Ensemble; Mademoiselle | Mary Bell |
 | Escamillo | Francis Riley |
 | Franz Walden | George Dobbs |
 | Fritz von Tormann | Rollin Grimes Jr. |
+| Hans von Kursten | John Edwards |
 | Hans von Kursten | "ii" John Edwards |
+| Hendrick Norgard; Karl Norgard | Charles Hedley |
 | Karl Norgard | Charles Hedley |
 | Kunz | Stephen Mills |
 | Little Hans Norgard | Buddy Proctor |
 | Little Marie | Frances Hess |
 | Madame Morrosini | Bettina Hall |
+| Madame Morrosini; Marie | Bettina Hall |
 | Mademoiselle | Mary Bell |
 | Marie | Margaret Adams |
 | Mme. Beate | Natalie Hall |
@@ -557,10 +637,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | composer | Walter Kollo |
 | lyricist | Harry B Smith |
 | musical director | Louis Kroll |
@@ -575,6 +660,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -582,6 +669,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -596,6 +684,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Bruno Hardt Warden, Herman Feiner |
+| Book Adaptation | Gertrude Purcell, Marie Armstrong Hecht |
+| Lyrics | Harry B Smith |
+| Music | Walter Kollo |
 | bookwriter | Bruno Hardt Warden |
 
 ## Box Office

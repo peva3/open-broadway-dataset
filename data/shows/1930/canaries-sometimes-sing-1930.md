@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-20"
-  closing: null
+  closing: "1930-11-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1930-10-20"
-      end: null
+      end: "1930-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -58,12 +58,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Charles Dillingham"
+      person_id: "16177"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Athole Stewart"
+      person_id: "7540"
+    - department: "direction"
+      role: "Staging"
       name: "Athole Stewart"
       person_id: "7540"
   producers:
@@ -105,7 +116,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -144,12 +154,13 @@ Canaries Sometimes Sing is a comedy play by the British writer Frederick Lonsdal
 | --- | --- |
 | Opened | 1930-10-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-11-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -163,12 +174,17 @@ No pre-Broadway engagement recorded.
 | Elma Melton | Yvonne Arnaud |
 | Ernest Melton | Athole Stewart |
 | Geoffrey Lymes | Robert Loraine |
+| Unnamed role | Charles Dillingham |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -178,6 +194,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Athole Stewart |
 | director (staging) | Athole Stewart |
 
 ## Design
@@ -202,6 +219,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frederick Lonsdale |
 | playwright | Frederick Lonsdale |
 
 ## Box Office
@@ -222,7 +240,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

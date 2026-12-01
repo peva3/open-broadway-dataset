@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-10-21"
-  closing: null
+  closing: "1938-10-31"
 counts:
   previews: null
   performances: 11
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1938-10-21"
-      end: null
+      end: "1938-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -94,12 +94,23 @@ people:
       role: "director (staging)"
       name: "Adelyn Bushell"
       person_id: "1083"
+    - department: "direction"
+      role: "Staging"
+      name: "Adelyn Bushell"
+      person_id: "1083"
     - department: "design"
       role: "scenic designer"
       name: "James Morcom"
       person_id: "51935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Morcom"
+      person_id: "51935"
   producers:
     - role: "producer"
+      name: "James Troup"
+      person_id: "52232"
+    - role: "Producer"
       name: "James Troup"
       person_id: "52232"
   crew: []
@@ -138,7 +149,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -160,7 +170,7 @@ sources:
 
 # Case History
 
-*Unknown · opened 21 October 1938 at the Lyceum Theatre (Broadway), New York*
+*Unknown · opened 21 October 1938 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -168,12 +178,13 @@ sources:
 | --- | --- |
 | Opened | 1938-10-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-10-31 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -198,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -206,18 +221,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Adelyn Bushell |
 | director (staging) | Adelyn Bushell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | James Morcom |
 | scenic designer | James Morcom |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | James Troup |
 | producer | James Troup |
 
 ## Stage Crew
@@ -232,6 +250,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Louis S Bardoly |
 | playwright | Louis S Bardoly |
 
 ## Box Office
@@ -252,7 +271,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-19"
-  closing: null
+  closing: "1929-11-23"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1929-11-19"
-      end: null
+      end: "1929-11-23"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Leah"
+      performer: "Shirley Booth"
+      person_id: "99891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Roper"
+      performer: "Charles W Ritchie"
+      person_id: "17187"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +122,15 @@ people:
       role: "director (staging)"
       name: "Priestly Morrison"
       person_id: "90400"
+    - department: "direction"
+      role: "Staging"
+      name: "Priestly Morrison"
+      person_id: "90400"
   producers:
     - role: "producer"
+      name: "Tom Weatherly"
+      person_id: "105669"
+    - role: "Producer"
       name: "Tom Weatherly"
       person_id: "105669"
   crew: []
@@ -148,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1929-11-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-23 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -201,7 +222,9 @@ No pre-Broadway engagement recorded.
 | Gene Adams | Charles Starrett |
 | Jack | Earl McDonald |
 | Leah | Thelma Booth |
+| Leah | Shirley Booth |
 | Ted Roper | Charles Ritchie |
+| Ted Roper | Charles W Ritchie |
 | Vincent | Jack McGann |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -209,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Priestly Morrison |
 | director (staging) | Priestly Morrison |
 
 ## Design
@@ -228,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Tom Weatherly |
 | producer | Tom Weatherly |
 
 ## Stage Crew
@@ -242,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Daniel N Rubin |
 | playwright | Daniel N Rubin |
 
 ## Box Office
@@ -262,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

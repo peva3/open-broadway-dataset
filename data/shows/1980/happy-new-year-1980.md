@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-04-04"
   opening: "1980-04-27"
   closing: "1980-05-10"
 counts:
@@ -156,7 +156,87 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Harrison; Steven"
+      performer: "Richard Christopher"
+      person_id: "92597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anderson; Charles"
+      performer: "Morgan Ensminger"
+      person_id: "81790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary; Maude; Miss Madden"
+      performer: "Mary Sue Finnerty"
+      person_id: "76281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George; Thompson"
+      performer: "Tim Flavin"
+      person_id: "104945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy; Rose"
+      performer: "Lauren Goler"
+      person_id: "65070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridget; Joan"
+      performer: "Michelle Marshall"
+      person_id: "79432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie; Gloria"
+      performer: "Bobbie Nord"
+      person_id: "12222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dixon; Victor"
+      performer: "Lara Teeter"
+      person_id: "64614"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Edward Seton; The Narrator"
+      performer: "Roger Hamilton"
+      person_id: "95392"
+      covers: null
+      start: null
+      end: null
+    - character: "Julia Seton"
+      performer: "Michelle Marshall"
+      person_id: "79432"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles; Frazer; Swing"
+      performer: "Ken Mitchell"
+      person_id: "63200"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Terry Rieser"
+      person_id: "103578"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -184,6 +264,30 @@ people:
       role: "musical supervisor"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "music"
+      role: "Musical Director"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Charles H Coleman"
+      person_id: "16392"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Danny Troob"
+      person_id: "21214"
     - department: "direction"
       role: "director"
       name: "Burt Shevelove"
@@ -194,6 +298,18 @@ people:
       person_id: "24365"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Mercedes Ellington"
+      person_id: "78205"
+    - department: "direction"
+      role: "Director"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Mercedes Ellington"
       person_id: "78205"
     - department: "design"
@@ -216,6 +332,30 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pierre Balmain"
+      person_id: "90152"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Hair Designed for Misses Denniston and Far"
+      name: "Alexandre de Paris"
+      person_id: "pbp-alexandredeparis"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Gerry Leddy"
+      person_id: "40115"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "John Richardson"
+      person_id: "58433"
   producers:
     - role: "associate producer"
       name: "Dorothy Cherry"
@@ -226,6 +366,18 @@ people:
     - role: "producer (in association with)"
       name: "Marble Arch Productions"
       person_id: "71972"
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Producer"
+      name: "Allan Francis"
+      person_id: "3667"
+    - role: "Producer"
+      name: "Hale Matthews"
+      person_id: "42960"
+    - role: "Associate Producer"
+      name: "Dorothy Cherry"
+      person_id: "24940"
   crew:
     - role: "assistant stage manager"
       name: "Alan Mann"
@@ -236,7 +388,20 @@ people:
     - role: "stage manager"
       name: "Zane Weiner"
       person_id: "112519"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Nina Seely"
+      person_id: "84976"
+    - role: "Stage Manager"
+      name: "Zane Weiner"
+      person_id: "112519"
+    - role: "Assistant Stage Manager"
+      name: "Alan Mann"
+      person_id: "1874"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Ted Sommer"
+      person_id: "103284"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -282,12 +447,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -323,7 +485,8 @@ Based on Philip Barry's comic 1928 play Holiday and its subsequent 1930 film ada
 | Field | Value |
 | --- | --- |
 | Opened | 1980-04-27 |
-| Previewed from | — |
+| Previewed from | 1980-04-04 |
+| Previews | unknown |
 | Closed | 1980-05-10 |
 | Performances | 17 |
 | Intermissions | 1 |
@@ -340,17 +503,25 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anderson | Morgan Ensminger |
+| Anderson; Charles | Morgan Ensminger |
+| Annie; Gloria | Bobbie Nord |
 | Bridget | Michelle Marshall |
+| Bridget; Joan | Michelle Marshall |
+| Dixon; Victor | Lara Teeter |
 | Edward Seton | William Roerick |
 | Edward Seton, Jr. | Richard Bekins |
 | Frazer | Ken Mitchell |
 | Frazer | Roger Hamilton |
+| George; Thompson | Tim Flavin |
 | Gloria | Bobbie Nord |
 | Harrison | Richard Christopher |
+| Harrison; Steven | Richard Christopher |
 | Johnny Case | Michael Scott |
 | Julia Seton | Kimberly Farr |
 | Linda Seton | Leslie Denniston |
+| Mary; Maude; Miss Madden | Mary Sue Finnerty |
 | Miss Madden | Mary Sue Finnerty |
+| Nancy; Rose | Lauren Goler |
 | Patrick | J Thomas Smith |
 | Performer | Terry Rieser |
 | Rose | Lauren Goler |
@@ -362,12 +533,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles; Frazer; Swing | Ken Mitchell | Understudy/Swing |
+| Edward Seton; The Narrator | Roger Hamilton | Understudy/Swing |
+| Julia Seton | Michelle Marshall | Understudy/Swing |
+| Swing | Terry Rieser | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Danny Troob |
+| Associate Conductor | Charles H Coleman |
+| Music Orchestrations | Luther Henderson |
+| Musical Director | Buster Davis |
+| Musical Supervisor | Luther Henderson |
+| Vocal Arrangements | Buster Davis |
 | associate conductor | Charles H Coleman |
 | composer | Cole Porter |
 | dance music arranger | Charles Coleman |
@@ -379,6 +565,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Mercedes Ellington |
+| Choreographer | Donald Saddler |
+| Director | Burt Shevelove |
 | assistant choreographer | Mercedes Ellington |
 | choreographer | Donald Saddler |
 | director | Burt Shevelove |
@@ -387,6 +576,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pierre Balmain |
+| Hair Designed for Misses Denniston and Far | Alexandre de Paris |
+| Hair Stylist | Gerry Leddy |
+| Lighting Design | Ken Billington |
+| Make-Up Design | John Richardson |
+| Sound Design | Thomas Morse |
 | costume designer | Pierre Balmain |
 | lighting designer | Ken Billington |
 | make-up designer | John Richardson |
@@ -397,6 +592,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Dorothy Cherry |
+| Company Manager | Michael Kasdan |
+| General Manager | Soloway  Francis |
+| General Press Representative | Jan Greenberg, Shirley Herz |
+| Press Representative | Sam Rudy |
+| Producer | Allan Francis, Hale Matthews, Leonard Soloway |
 | advertising | Ash  LeDonne |
 | associate producer | Dorothy Cherry |
 | company manager | Michael Kasdan |
@@ -409,18 +611,36 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alan Mann |
+| Production Stage Manager | Nina Seely |
+| Stage Manager | Zane Weiner |
 | assistant stage manager | Alan Mann |
 | production stage manager | Nina Seely |
 | stage manager | Zane Weiner |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Ted Sommer |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on the play "Holiday" | Philip Barry |
+| Book Adaptation | Burt Shevelove |
+| Costume Supervisor | John Falabella |
+| Dance Arrangements | Charles H Coleman |
+| Dance Captain | Terry Rieser |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Photographer | Roger Greenawalt |
+| Produced in Association With | Marble Arch Productions |
+| Production Design | Michael Eagan |
+| Production Supervisor | David Taylor |
+| Songs edited | Buster Davis |
+| Speech Consultant | Robert Williams |
 | bookwriter (adaptation) | Burt Shevelove |
 | bookwriter (editor) | Buster Davis |
 | costume supervisor | John Falabella |
@@ -457,14 +677,12 @@ Successful Wall Street lawyer Johnny Case has become engaged to Julia Seton. Jul
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

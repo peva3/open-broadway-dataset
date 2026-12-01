@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-02-17"
   opening: "2007-03-08"
   closing: "2007-04-29"
 counts:
-  previews: null
+  previews: 23
   performances: 61
   intermissions: 1
 runtime_minutes: null
@@ -128,7 +128,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jamaican Waiter; Tom"
+      performer: "Francois Battiste"
+      person_id: "35138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brandon J Dirden"
+      person_id: "12654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Dorothy; Leah"
+      performer: "Marceline Hugot"
+      person_id: "72104"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jamaican Waiter; Minister; Taylor; Tom"
+      performer: "Brandon J Dirden"
+      person_id: "12654"
+      covers: null
+      start: null
+      end: null
+    - character: "Old Man; Uncle Fred"
+      performer: "MacIntyre Dixon"
+      person_id: "71171"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Dorothy; Leah; Mrs. Boyle"
+      performer: "Susan Pellegrino"
+      person_id: "102158"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter"
+      performer: "Matthew Rauch"
+      person_id: "76759"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Boyle"
+      performer: "John Rothman"
+      person_id: "58461"
+      covers: null
+      start: null
+      end: null
+    - character: "Rita"
+      performer: "Karen Walsh"
+      person_id: "61852"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -152,6 +209,50 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jonathan Solari"
+      person_id: "59202"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "assistant costume designer"
       name: "Amela Baksic"
@@ -192,8 +293,51 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Camille Assaf"
+      person_id: "pbp-camilleassaf"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amela Baksic"
+      person_id: "4243"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ryan Rumery"
+      person_id: "97556"
   producers:
     - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
@@ -203,6 +347,12 @@ people:
     - role: "production stage manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "Production Stage Manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
+    - role: "Stage Manager"
+      name: "Jonathan Donahue"
+      person_id: "59121"
   orchestra: []
   replacements: []
 box_office:
@@ -283,11 +433,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -326,7 +473,8 @@ The play was later adapted into a 1992 film of the same title. Lucas adapted the
 | Field | Value |
 | --- | --- |
 | Opened | 2007-03-08 |
-| Previewed from | — |
+| Previewed from | 2007-02-17 |
+| Previews | 23 |
 | Closed | 2007-04-29 |
 | Performances | 61 |
 | Intermissions | 1 |
@@ -343,11 +491,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aunt Dorothy | Marceline Hugot |
+| Aunt Dorothy; Leah | Marceline Hugot |
 | Dr. Boyle | James Rebhorn |
 | Ensemble | Susan E Pellegrino |
 | Ensemble | Susan Pellegrino |
 | Ensemble | Brandon Dirden |
+| Ensemble | Brandon J Dirden |
 | Ensemble | Karen Walsh |
+| Jamaican Waiter; Tom | Francois Battiste |
 | Minister | MacIntyre Dixon |
 | Mrs. Boyle | Robin Bartlett |
 | Old Man | John Mahoney |
@@ -361,7 +512,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aunt Dorothy; Leah; Mrs. Boyle | Susan Pellegrino | Understudy/Swing |
+| Dr. Boyle | John Rothman | Understudy/Swing |
+| Jamaican Waiter; Minister; Taylor; Tom | Brandon J Dirden | Understudy/Swing |
+| Old Man; Uncle Fred | MacIntyre Dixon | Understudy/Swing |
+| Peter | Matthew Rauch | Understudy/Swing |
+| Rita | Karen Walsh | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -371,6 +533,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jonathan Solari |
+| Director | Daniel Sullivan |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | Jonathan Solari |
 | roundabout associate artistic director | Scott Ellis |
 | roundabout director of artistic development / casting | Jim Carnahan |
@@ -381,6 +554,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amela Baksic, Camille Assaf |
+| Assistant Lighting Design | Caroline Chao |
+| Assistant Sound Design | Ryan Rumery |
+| Associate Scenic Design | Jenny Sawyers |
+| Costume Design | Jane Greenwood |
+| Hair Design | Tom Watson |
+| Lighting Design | Donald Holder |
+| Sound Design | John Gromada |
+| Wig Design | Tom Watson |
 | assistant costume designer | Amela Baksic |
 | assistant lighting designer | Caroline Chao |
 | assistant scenic designer | Tobin Ost |
@@ -396,6 +578,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate General Manager | Greg Backstrom |
+| Casting | Mele Nagler |
+| Company Manager | Nichole Jennino |
+| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mele Nagler |
 | company manager | Nichole Jennino |
@@ -407,6 +596,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Leslie C Lyter |
+| Stage Manager | Jonathan Donahue |
 | production stage manager | Leslie C Lyter |
 | stage manager | Jonathan Donahue |
 
@@ -418,6 +609,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Technical Supervisor | Elisa Kuhar |
+| Consulting Dramaturg | Jerry Patch |
+| Fight Consultant | J Steven White |
+| Original Music | John Gromada |
+| Playwright | Craig Lucas |
+| Production Photographer | Joan Marcus |
+| Properties Coordinator | Kathy FabianPropstar |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | Santo Loquasto |
 | playwright | Craig Lucas |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
@@ -454,15 +654,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

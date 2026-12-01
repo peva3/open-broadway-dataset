@@ -254,12 +254,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Maid; Little Miss Nobody"
+      performer: "Doris Block"
+      person_id: "24625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tracy Deen"
+      performer: "Melchor G Ferrer"
+      person_id: "78070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry McIntosh"
+      performer: "Earle C. Jones"
+      person_id: "pbp-earlecjones"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "José Ferrer"
+      person_id: "60417"
+    - department: "direction"
+      role: "Staging"
       name: "José Ferrer"
       person_id: "60417"
     - department: "design"
@@ -270,7 +295,22 @@ people:
       role: "costume designer"
       name: "Patricia Montgomery"
       person_id: "87058"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Montgomery"
+      person_id: "87058"
+  producers:
+    - role: "Producer"
+      name: "José Ferrer"
+      person_id: "60417"
   crew: []
   orchestra: []
   replacements: []
@@ -336,6 +376,7 @@ sources:
 | --- | --- |
 | Opened | 1945-11-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-01-19 |
 | Performances | 60 |
 | Intermissions | 0 |
@@ -353,6 +394,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Colored Man | Ellsworth Wright |
 | A Little Girl | Phyllis De Bus |
+| A Maid; Little Miss Nobody | Doris Block |
 | A Mill Hand | Murray Hamilton |
 | Alma Deen | Vera Allen |
 | Another Mill Hand | Robert T Daggett |
@@ -366,6 +408,7 @@ No pre-Broadway engagement recorded.
 | Ed Anderson | George B Oliver |
 | Gabe | Alonzo Bozan |
 | Harriet Harris | Eugenia Rawls |
+| Henry McIntosh | Earle C. Jones |
 | Jackie | Juan Jose Hernandez |
 | Laura Deen | Charlotte Keane |
 | Little Miss Nobody | Doris Block |
@@ -379,6 +422,7 @@ No pre-Broadway engagement recorded.
 | Ten McIntosh | Ken Renard |
 | Tom Harris | Ralph Theadore |
 | Tracy Deen | Melchor Ferrer |
+| Tracy Deen | Melchor G Ferrer |
 | Tut Deen | Frank Tweddell |
 | Young Henry McIntosh | Richard Williams |
 | Young Laura Deen | Betty Lou Keim |
@@ -390,6 +434,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -398,18 +446,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | José Ferrer |
 | director (staging) | José Ferrer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Montgomery |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Patricia Montgomery |
 | scenic designer | George Jenkins |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | José Ferrer |
 
 ## Stage Crew
 
@@ -423,6 +477,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel | Lillian Smith |
+| Production Supervisor | Arthur S Friend |
+| Writer | Lillian Smith |
 | playwright | Lillian Smith |
 | production supervisor | Arthur S Friend |
 

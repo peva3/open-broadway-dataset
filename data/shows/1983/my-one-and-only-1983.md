@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-03-31"
   opening: "1983-05-01"
   closing: "1985-03-03"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1983-05-01"
       end: "1985-03-03"
@@ -220,7 +220,189 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Don Correia"
+      person_id: "23927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Calhoun"
+      person_id: "54150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ronald Young"
+      person_id: "95829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Herbert"
+      performer: "Twiggy"
+      person_id: "pbp-twiggy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sandy Duncan"
+      person_id: "98539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephanie Eley"
+      person_id: "101133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rt. Rev. J.D. Montgomery"
+      performer: "Roscoe Lee Browne"
+      person_id: "96034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tiger Haynes"
+      person_id: "104897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Magix"
+      performer: "Charles \"Honi\" Coles"
+      person_id: "pbp-charleshonicoles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Georgia Engel"
+      person_id: "39712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Achmed; Prince Nicolai Erraclyovitch Tchatchavadze"
+      performer: "Bruce McGill"
+      person_id: "13217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Amendolia"
+      person_id: "23900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bruce McGill"
+      person_id: "13217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor; Dancing Gentleman"
+      performer: "Adrian Bailey"
+      person_id: "1153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Member of the Ritz Quartette"
+      performer: "Will Blankenship"
+      person_id: "109924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prawn; Reporter"
+      performer: "Jill Cook"
+      person_id: "55375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gentleman; New Rhythm Boy"
+      performer: "Ronald Dennis"
+      person_id: "95744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gentleman; New Rhythm Boy"
+      performer: "David Jackson"
+      person_id: "21882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Member of the Ritz Quartette; Policeman; Stage Doorman"
+      performer: "Paul David Richards"
+      person_id: "88109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gentleman; Mrs. O'Malley; New Rhythm Boy"
+      performer: "Ken Leigh Rogers"
+      person_id: "63184"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mickey"
+      performer: "Jill Cook"
+      person_id: "55375"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Magix"
+      performer: "David Jackson"
+      person_id: "21882"
+      covers: null
+      start: null
+      end: null
+    - character: "Rt. Rev. J.D. Montgomery"
+      performer: "Leon Morenzie"
+      person_id: "66249"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith Herbert"
+      performer: "Nana Visitor"
+      person_id: "83392"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Billy Buck Chandler; Prince Nicolai Erraclyovitch Tchatchavadze"
+      performer: "Ronald Young"
+      person_id: "95829"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Merilee Magnuson"
+      person_id: "78254"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Melvin Washington"
+      person_id: "78185"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -252,6 +434,10 @@ people:
       role: "dance music arranger"
       name: "Peter Larson"
       person_id: "89288"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Gibson"
+      person_id: "78695"
     - department: "direction"
       role: "associate choreographer"
       name: "Baayork Lee"
@@ -260,6 +446,30 @@ people:
       role: "director (staging)"
       name: "Thommie Walsh"
       person_id: "104833"
+    - department: "direction"
+      role: "Staging"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "direction"
+      role: "Staging"
+      name: "Thommie Walsh"
+      person_id: "104833"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Thommie Walsh"
+      person_id: "104833"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Phillip Oesterman"
+      person_id: "89924"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Baayork Lee"
+      person_id: "8018"
     - department: "design"
       role: "projection consultant"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -292,6 +502,38 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Adrianne Lobel"
+      person_id: "1193"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rita Ryack"
+      person_id: "93540"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marcia Madeira"
+      person_id: "72173"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Projection Consultant"
+      name: "Westerfield / Quitt Productions, Ltd."
+      person_id: "pbp-westerfieldquittproductionsltd"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Anthony Clavet"
+      person_id: "6147"
   producers:
     - role: "associate producer"
       name: "Jonathan Farkas"
@@ -302,6 +544,24 @@ people:
     - role: "producer"
       name: "Paramount Theatre Productions"
       person_id: "86723"
+    - role: "Producer"
+      name: "Paramount Theatre Productions"
+      person_id: "86723"
+    - role: "Producer"
+      name: "Francine LeFrak"
+      person_id: "pbp-francinelefrak"
+    - role: "Producer"
+      name: "Kenneth-Mark Productions"
+      person_id: "pbp-kennethmarkproductions"
+    - role: "Producer"
+      name: "King Street Productions"
+      person_id: "pbp-kingstreetproductions"
+    - role: "Producer"
+      name: "Lewis Allen"
+      person_id: "66985"
+    - role: "Associate Producer"
+      name: "Jonathan Farkas"
+      person_id: "59125"
   crew:
     - role: "assistant stage manager"
       name: "Betty Lynd"
@@ -312,8 +572,113 @@ people:
     - role: "stage manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "Production Stage Manager"
+      name: "Peter von+Mayrhauser"
+      person_id: "89497"
+    - role: "Stage Manager"
+      name: "Robert Kellogg"
+      person_id: "94342"
+    - role: "Assistant Stage Manager"
+      name: "Betty Lynd"
+      person_id: "10712"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Adam Petroski"
+      person_id: "815"
+      character: "A Member of the Ritz Quartette; Stage Doorman"
+    - role: "Replacement Performer"
+      name: "Kerry Casserly"
+      person_id: "63563"
+      character: "Anchovie; Mickey"
+    - role: "Replacement Performer"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+      character: "Captain Billy Buck Chandler"
+    - role: "Replacement Performer"
+      name: "Ben Bagby"
+      person_id: "pbp-benbagby"
+      character: "Dancing Gentleman"
+    - role: "Replacement Performer"
+      name: "Jan Mickens"
+      person_id: "pbp-janmickens"
+      character: "Dancing Gentleman"
+    - role: "Replacement Performer"
+      name: "Jeff Bates"
+      person_id: "pbp-jeffbates"
+      character: "Dancing Gentleman"
+    - role: "Replacement Performer"
+      name: "Shaun Baker-Jones"
+      person_id: "pbp-shaunbakerjones"
+      character: "Dancing Gentleman"
+    - role: "Replacement Performer"
+      name: "Luther Fontaine"
+      person_id: "70248"
+      character: "Dancing Gentleman; Mr. Magix"
+    - role: "Replacement Performer"
+      name: "Jill Cook"
+      person_id: "55375"
+      character: "Flounder"
+    - role: "Replacement Performer"
+      name: "Sandra Menhart"
+      person_id: "98500"
+      character: "Kipper"
+    - role: "Replacement Performer"
+      name: "Karen Tamburrelli"
+      person_id: "61842"
+      character: "Mickey"
+    - role: "Replacement Performer"
+      name: "Niki Harris"
+      person_id: "84835"
+      character: "Minnow; Edith Herbert"
+    - role: "Replacement Performer"
+      name: "Ronald Young"
+      person_id: "95829"
+      character: "Mr. Magix"
+    - role: "Replacement Performer"
+      name: "Glenn Turner"
+      person_id: "41003"
+      character: "New Rhythm Boy"
+    - role: "Replacement Performer"
+      name: "Stephanie Eley"
+      person_id: "101133"
+      character: "Prawn"
+    - role: "Replacement Performer"
+      name: "Nana Visitor"
+      person_id: "83392"
+      character: "Prawn"
+    - role: "Replacement Performer"
+      name: "Susan Hartley"
+      person_id: "102106"
+      character: "Prawn; Edith Herbert"
+    - role: "Replacement Performer"
+      name: "Walter Hook"
+      person_id: "109117"
+      character: "Prince Nicolai Erraclyovitch Tchatchavadze; Swing"
+    - role: "Replacement Performer"
+      name: "Judd Jones"
+      person_id: "60645"
+      character: "Rt. Rev. J.D. Montgomery"
+    - role: "Replacement Performer"
+      name: "Ken Leigh Rogers"
+      person_id: "63184"
+      character: "Rt. Rev. J.D. Montgomery"
+    - role: "Replacement Performer"
+      name: "Debi Monahan"
+      person_id: "22653"
+      character: "Sturgeon"
+    - role: "Replacement Performer"
+      name: "Ciscoe Bruton II"
+      person_id: "18282"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Eileen Casey"
+      person_id: "28730"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Patti D'Beck"
+      person_id: "87343"
+      character: "Swing"
 box_office:
   source: null
   first_week: null
@@ -359,7 +724,7 @@ awards:
     result: "nominated"
     recipient: "Twiggy"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-twiggy"
     productions:
       - "My One and Only"
     production_ids:
@@ -374,7 +739,7 @@ awards:
     result: "won"
     recipient: "Charles Honi Coles"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-charleshonicoles"
     productions:
       - "My One and Only"
     production_ids:
@@ -478,11 +843,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -508,7 +871,7 @@ sources:
 
 # My One and Only
 
-*Original musical · opened 01 May 1983 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 01 May 1983 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -519,12 +882,13 @@ My One and Only is a musical with a book by Peter Stone and Timothy S. Mayer and
 | Field | Value |
 | --- | --- |
 | Opened | 1983-05-01 |
-| Previewed from | — |
+| Previewed from | 1983-03-31 |
+| Previews | unknown |
 | Closed | 1985-03-03 |
 | Performances | 767 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -535,44 +899,102 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Member of the Ritz Quartette | Will Blankenship |
 | A Member of the Ritz Quartette | Carl Nicholas |
 | A Member of the Ritz Quartette | Casper Roos |
+| A Member of the Ritz Quartette; Policeman; Stage Doorman | Paul David Richards |
+| Achmed; Prince Nicolai Erraclyovitch Tchatchavadze | Bruce McGill |
 | Anchovie | Karen Tamburrelli |
 | Captain Billy Buck Chandler | Tommy Tune |
 | Captain Billy Buck Chandler | Ronald Young |
+| Conductor; Dancing Gentleman | Adrian Bailey |
 | Dancing Gentleman | Adrian Bailey |
 | Dancing Gentleman | Alde Lewis Jr. |
 | Dancing Gentleman | Bardell Conner |
 | Dancing Gentleman | Bernard Manners |
+| Dancing Gentleman; Mrs. O'Malley; New Rhythm Boy | Ken Leigh Rogers |
+| Dancing Gentleman; New Rhythm Boy | David Jackson |
+| Dancing Gentleman; New Rhythm Boy | Ronald Dennis |
 | Dancing Gentlemen | Ronald Dennis |
 | Edith Herbert | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Edith Herbert | Twiggy |
 | Flounder | Nana Visitor |
 | Kipper | Niki Harris |
 | Mickey | Denny Dillon |
 | Minnow | Stephanie Eley |
 | Mr. Magix | "Honi" Charles Coles |
+| Mr. Magix | Charles "Honi" Coles |
 | Mrs. O'Malley | Ken Leigh Rogers |
 | New Rhythm Boy | David Jackson |
 | Performer | Melvin Washington |
 | Performer | Merilee Magnuson |
 | Policeman | Paul David Richards |
+| Prawn; Reporter | Jill Cook |
 | Prince Nicolai Erraclyovitch Tchatchavadze | Bruce McGill |
 | Reporter | Jill Cook |
 | Right Rev. J.D. Montgomery | Roscoe Lee Browne |
 | Ritz Quartette | Will Blankenship |
 | Rt. Rev. J.D. Montgomery | Leon Morenzie |
+| Rt. Rev. J.D. Montgomery | Roscoe Lee Browne |
 | Sturgeon | Susan Hartley |
+| Unnamed role | Stephanie Eley |
+| Unnamed role | Tiger Haynes |
+| Unnamed role | Bruce McGill |
+| Unnamed role | Don Amendolia |
+| Unnamed role | Don Correia |
+| Unnamed role | Georgia Engel |
+| Unnamed role | Jeff Calhoun |
+| Unnamed role | Ronald Young |
+| Unnamed role | Sandy Duncan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Billy Buck Chandler; Prince Nicolai Erraclyovitch Tchatchavadze | Ronald Young | Understudy/Swing |
+| Edith Herbert | Nana Visitor | Understudy/Swing |
+| Mickey | Jill Cook | Understudy/Swing |
+| Mr. Magix | David Jackson | Understudy/Swing |
+| Rt. Rev. J.D. Montgomery | Leon Morenzie | Understudy/Swing |
+| Swing | Melvin Washington | Understudy/Swing |
+| Swing | Merilee Magnuson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Member of the Ritz Quartette; Stage Doorman | Adam Petroski | Replacement Performer |
+| Anchovie; Mickey | Kerry Casserly | Replacement Performer |
+| Captain Billy Buck Chandler | Jeff Calhoun | Replacement Performer |
+| Dancing Gentleman | Ben Bagby | Replacement Performer |
+| Dancing Gentleman | Jan Mickens | Replacement Performer |
+| Dancing Gentleman | Jeff Bates | Replacement Performer |
+| Dancing Gentleman | Shaun Baker-Jones | Replacement Performer |
+| Dancing Gentleman; Mr. Magix | Luther Fontaine | Replacement Performer |
+| Flounder | Jill Cook | Replacement Performer |
+| Kipper | Sandra Menhart | Replacement Performer |
+| Mickey | Karen Tamburrelli | Replacement Performer |
+| Minnow; Edith Herbert | Niki Harris | Replacement Performer |
+| Mr. Magix | Ronald Young | Replacement Performer |
+| New Rhythm Boy | Glenn Turner | Replacement Performer |
+| Prawn | Stephanie Eley | Replacement Performer |
+| Prawn | Nana Visitor | Replacement Performer |
+| Prawn; Edith Herbert | Susan Hartley | Replacement Performer |
+| Prince Nicolai Erraclyovitch Tchatchavadze; Swing | Walter Hook | Replacement Performer |
+| Rt. Rev. J.D. Montgomery | Judd Jones | Replacement Performer |
+| Rt. Rev. J.D. Montgomery | Ken Leigh Rogers | Replacement Performer |
+| Sturgeon | Debi Monahan | Replacement Performer |
+| Swing | Ciscoe Bruton II | Replacement Performer |
+| Swing | Eileen Casey | Replacement Performer |
+| Swing | Patti D'Beck | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Michael Gibson |
 | composer | George Gershwin |
 | conductor | Adrian Bailey |
 | dance music arranger | Peter Larson |
@@ -585,6 +1007,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Baayork Lee |
+| Associate Director | Phillip Oesterman |
+| Choreographer | Thommie Walsh, Tommy Tune |
+| Staging | Thommie Walsh, Tommy Tune |
 | associate choreographer | Baayork Lee |
 | director (staging) | Thommie Walsh |
 
@@ -592,6 +1018,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rita Ryack |
+| Lighting Design | Marcia Madeira |
+| Make-Up Design | Anthony Clavet |
+| Projection Consultant | Westerfield / Quitt Productions, Ltd. |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Adrianne Lobel |
+| Sound Design | Otts Munderloh |
+| Wig Design | Paul Huntley |
 | costume designer | Rita Ryack |
 | lighting designer | Marcia Madeira |
 | make-up designer | Anthony Clavet |
@@ -605,6 +1039,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Jonathan Farkas |
+| Casting | Hughes / Moss Casting |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Jacksina and Freedman |
+| Producer | Francine LeFrak, Kenneth-Mark Productions, King Street Productions, Lewis Allen, Paramount Theatre Productions |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Jonathan Farkas |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -617,6 +1057,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Betty Lynd |
+| Production Stage Manager | Peter von+Mayrhauser |
+| Stage Manager | Robert Kellogg |
 | assistant stage manager | Betty Lynd |
 | production stage manager | Peter Von Mayrhauser |
 | stage manager | Robert Kellogg |
@@ -629,6 +1072,27 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Patti D'Beck |
+| Book | Peter Stone, Timothy S. Mayer |
+| Dance Arrangements | Peter Larson, Wally Harper |
+| Dance Captain | Niki Harris |
+| Logo Art | Frank Verlizzo |
+| Lyrics | Ira Gershwin |
+| Movie Sequence Photographs Produced | Kenneth Leigh Hunter |
+| Music | George Gershwin |
+| Music Consultant | Michael Feinstein |
+| Music Contractor | Mel Rodnon |
+| Music Preparation | Katharine Edmonds, Mathilde Pincus |
+| Musical Concept | Wally Harper |
+| Musical and Vocal Direction | Jack Lee |
+| Photographer | Kenn Duncan |
+| Produced by Arrangement with | Tams-Witmark Music Library, Inc. |
+| Produced in Association with | Jujamcyn Theaters |
+| Special Material | Charles "Honi" Coles |
+| Technical Supervisor | Arthur P Siccardi |
+| The score includes music from <i>Funny Face</i> with book by | Frederick A. Thompson, Paul Gerard Smith |
+| The score includes music from <i>Funny Face</i> with lyrics by | Ira Gershwin |
+| The score includes music from <i>Funny Face</i> with music by | George Gershwin |
 | assistant dance captain | Patti D'Beck |
 | bookwriter | Peter Stone |
 | dance arrangements (additional) | Peter Howard |
@@ -673,15 +1137,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

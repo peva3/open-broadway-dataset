@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-27"
-  closing: null
+  closing: "1929-05-25"
 counts:
   previews: null
   performances: 207
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1928-11-27"
-      end: null
+      end: "1929-05-25"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Carlos Saramonte"
+      performer: "Edward La Roche"
+      person_id: "28061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Marston"
+      person_id: "58070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean"
+      performer: "Pierre Soupault"
+      person_id: "90188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sylvia Ware"
+      person_id: "102734"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,11 +199,25 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "design"
+      role: "Scenic Design"
+      name: "J. F. Gallagher"
+      person_id: "pbp-jfgallagher"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
       person_id: "40491"
-  crew: []
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  crew:
+    - role: "Stage Manager"
+      name: "James Vincent"
+      person_id: "52248"
   orchestra: []
   replacements: []
 box_office:
@@ -210,11 +252,9 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -249,12 +289,13 @@ The Age of Innocence is a play in five scenes by Margaret Ayer Barnes that was a
 | --- | --- |
 | Opened | 1928-11-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-05-25 |
 | Performances | 207 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -267,8 +308,10 @@ No pre-Broadway engagement recorded.
 | Alice Fordyce | Margaret Barker |
 | Anastasia | Giannina Gatti |
 | Carlos Saramonte | Edouard La Roche |
+| Carlos Saramonte | Edward La Roche |
 | Ellen Olenska | Katharine Cornell |
 | Harry Delancy | Stanley Gilkey |
+| Jean | Pierre Soupault |
 | Jessie Lefferts | Nora Stirling |
 | Julius Beaufort | Arnold Korff |
 | Lucy Duane | Jean Howard |
@@ -283,12 +326,18 @@ No pre-Broadway engagement recorded.
 | Stephen Letterblair | Albert Tavernier |
 | The Duke of St. Austrey | Peter Spencer |
 | Tom Hamilton | Henry Richard |
+| Unnamed role | Sylvia Ware |
+| Unnamed role | John Marston |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -298,21 +347,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | J. F. Gallagher |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | James Vincent |
 
 ## Orchestra
 
@@ -322,6 +377,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| All other gentleman's costumes | Brooks Costume Company |
+| Ladies' Costumes and those of Messrs. Peters, Kerff and Spencer | Helene Pons |
+| Ms. Cornell's Costumes Acts I,II and III | Barbier, Worth of Paris |
+| Production Crew | Carl Schultz |
+| Shoes | I Mitchell Miller |
+| Source Material (from the novel) | Edith Wharton |
+| Stockings | Van Raalte |
+| Writer | Margaret Ayer Barnes |
 | playwright | Margaret Ayer Barnes |
 
 ## Box Office
@@ -342,11 +405,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

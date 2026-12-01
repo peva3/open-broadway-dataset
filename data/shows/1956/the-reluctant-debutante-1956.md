@@ -94,6 +94,10 @@ people:
       role: "director"
       name: "Cyril Ritchard"
       person_id: "20275"
+    - department: "direction"
+      role: "Director"
+      name: "Cyril Ritchard"
+      person_id: "20275"
     - department: "design"
       role: "costume designer"
       name: "Kathryn B Miller"
@@ -102,6 +106,14 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kathryn B Miller"
+      person_id: "62580"
   producers:
     - role: "producer (by arrangement with)"
       name: "EP Clift"
@@ -112,6 +124,9 @@ people:
     - role: "producer (in association with)"
       name: "Inc Loew'S"
       person_id: "68277"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew:
     - role: "assistant stage manager"
       name: "Rhoderick Walker"
@@ -119,6 +134,12 @@ people:
     - role: "stage manager"
       name: "Richard Bender"
       person_id: "92513"
+    - role: "Stage Manager"
+      name: "Richard Bender"
+      person_id: "92513"
+    - role: "Assistant Stage Manager"
+      name: "Rhoderick Walker"
+      person_id: "92391"
   orchestra: []
   replacements: []
 box_office:
@@ -224,6 +245,7 @@ In 1956 the play premièred on Broadway at the Henry Miller's Theatre with a mos
 | --- | --- |
 | Opened | 1956-10-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-02-02 |
 | Performances | 134 |
 | Intermissions | 0 |
@@ -254,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,12 +288,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cyril Ritchard |
 | director | Cyril Ritchard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kathryn B Miller |
+| Scenic Design | Raymond Sovey |
 | costume designer | Kathryn B Miller |
 | scenic designer | Raymond Sovey |
 
@@ -275,6 +304,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Robert Hector |
+| General Manager | George Banyai |
+| Press Assistant | Lila Glaser King |
+| Press Representative | Lila Glaser King, Martin Shwartz, Richard Maney |
+| Producer | Gilbert Miller |
 | company manager | Robert Hector |
 | general manager | George Banyai |
 | press assistant | Lila Glaser |
@@ -287,6 +321,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Rhoderick Walker |
+| Stage Manager | Richard Bender |
 | assistant stage manager | Rhoderick Walker |
 | stage manager | Richard Bender |
 
@@ -298,6 +334,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | EP Clift |
+| Produced in association with | Loew's, Inc |
+| Writer | William Douglas Home |
 | playwright | William Douglas Home |
 | production assistant | Sallie Wilensky |
 

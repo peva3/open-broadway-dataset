@@ -107,12 +107,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Karsky"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marochek"
+      performer: "Jesse White"
+      person_id: "55135"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Jed Harris"
+      person_id: "54127"
+    - department: "direction"
+      role: "Staging"
       name: "Jed Harris"
       person_id: "54127"
     - department: "design"
@@ -123,6 +141,14 @@ people:
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer (by arrangement with)"
       name: "Gabriel Pascal"
@@ -130,11 +156,20 @@ people:
     - role: "producer"
       name: "Jean Dalrymple"
       person_id: "53503"
+    - role: "Producer"
+      name: "Jean Dalrymple"
+      person_id: "53503"
   crew:
     - role: "stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
     - role: "assistant stage manager"
+      name: "Richard Martin"
+      person_id: "92961"
+    - role: "Stage Manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Assistant Stage Manager"
       name: "Richard Martin"
       person_id: "92961"
   orchestra: []
@@ -210,6 +245,7 @@ Sartre successfully sued the producers of the adaptation, fearing--unjustly, acc
 | --- | --- |
 | Opened | 1948-12-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-03-12 |
 | Performances | 113 |
 | Intermissions | 0 |
@@ -230,8 +266,10 @@ No pre-Broadway engagement recorded.
 | Jessica | Joan Tetzel |
 | Johanna | Anna Karen |
 | Karsky | Beal |
+| Karsky | Royal Beal |
 | Kirtz | Martin Kingsley |
 | Loutec | Dick Martin |
+| Marochek | Jesse White |
 | Marochek | "ii" Jesse White |
 | Munster | Horace McMahon |
 | Reich | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -243,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -251,12 +293,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jed Harris |
 | director (staging) | Jed Harris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Scenic Design | Stewart Chaney |
 | costume designer | Emeline C Roche |
 | scenic designer | Stewart Chaney |
 
@@ -264,6 +309,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | David Powers |
+| General Manager | Harry Essex |
+| Press Representative | Marian Graham |
+| Producer | Jean Dalrymple |
 | assistant press representative | David Powers |
 | general manager | Harry Essex |
 | press representative | Marian Graham |
@@ -274,6 +323,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Martin |
+| Stage Manager | Herman Shapiro |
 | assistant stage manager | Richard Martin |
 | stage manager | Herman Shapiro |
 
@@ -285,6 +336,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Daniel Taradash |
+| Produced by Arrangement with | Gabriel Pascal |
+| Writer | Jean Paul Sartre |
 | assistant to mr. harris | Shirley Berick |
 | playwright | Jean Paul Sartre |
 | production assistant to mr. harris | Fred F Finklehoffe |

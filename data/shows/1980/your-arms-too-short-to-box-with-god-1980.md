@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-05-30"
   opening: "1980-06-02"
   closing: "1980-10-12"
 counts:
-  previews: null
+  previews: 4
   performances: 149
   intermissions: 1
 runtime_minutes: null
@@ -177,6 +177,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer; Swing Dancer"
+      performer: "Adrian Bailey"
+      person_id: "1153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "[Alternate]"
+      performer: "Julius Richard Brown"
+      person_id: "61354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "[Alternate]"
+      performer: "Cleavant Derricks"
+      person_id: "18944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jennifer Holliday"
+      person_id: "54542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Swing Dancer"
+      performer: "Linda James"
+      person_id: "67770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jai Oscar St. John"
+      person_id: "pbp-jaioscarstjohn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Faruma Williams"
+      person_id: "33484"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -205,6 +254,26 @@ people:
       role: "composer (additional music)"
       name: "Micki Grant"
       person_id: "79504"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Powell"
+      person_id: "79074"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Powell"
+      person_id: "79074"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Howard Grate"
+      person_id: "47419"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "HB Barnum"
+      person_id: "42762"
+    - department: "music"
+      role: "Dance Music"
+      name: "HB Barnum"
+      person_id: "42762"
     - department: "direction"
       role: "choreographer"
       name: "Talley Beatty"
@@ -213,6 +282,14 @@ people:
       role: "director"
       name: "Vinnette Carroll"
       person_id: "107510"
+    - department: "direction"
+      role: "Director of Entire Production"
+      name: "Vinnette Carroll"
+      person_id: "107510"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Talley Beatty"
+      person_id: "102963"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -225,6 +302,22 @@ people:
       role: "costume designer"
       name: "William Schroder"
       person_id: "111466"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -232,6 +325,12 @@ people:
     - role: "producer"
       name: "Tom Mallow"
       person_id: "105496"
+    - role: "Producer"
+      name: "Tom Mallow"
+      person_id: "105496"
+    - role: "Original Producer"
+      name: "Urban Arts Theatre"
+      person_id: "106450"
   crew:
     - role: "assistant stage manager"
       name: "Ralph Farrington"
@@ -240,6 +339,15 @@ people:
       name: "Robert Borod"
       person_id: "93788"
     - role: "stage manager"
+      name: "Robert Charles"
+      person_id: "93870"
+    - role: "Assistant Stage Manager"
+      name: "Ralph Farrington"
+      person_id: "91057"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
       name: "Robert Charles"
       person_id: "93870"
   orchestra:
@@ -266,6 +374,42 @@ people:
     - instrument: "saxaphone and flute"
       performer: "Pat Perrone"
       person_id: "86852"
+      chair: null
+    - instrument: "Piano"
+      performer: "Michael Powell"
+      person_id: "79074"
+      chair: null
+    - instrument: "Drums"
+      performer: "Howard Grate"
+      person_id: "47419"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jerry Beckles"
+      person_id: "54885"
+      chair: null
+    - instrument: "Guitar and Guitar Synthesizer"
+      performer: "Henry Grate"
+      person_id: "46155"
+      chair: null
+    - instrument: "Organ and Synthesizer"
+      performer: "Robert"
+      person_id: "68528"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Juan J Gutierrez"
+      person_id: "60589"
+      chair: null
+    - instrument: "Saxophone and Flute"
+      performer: "Pat Perrone"
+      person_id: "86852"
+      chair: null
+    - instrument: "Trumpet and Flugelhorn"
+      performer: "Jimmy Owens"
+      person_id: "55689"
+      chair: null
+    - instrument: "Trumpet and Flugelhorn"
+      performer: "David Schneck"
+      person_id: "22253"
       chair: null
   replacements: []
 box_office:
@@ -300,7 +444,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -336,7 +479,8 @@ A 1980 revival was the Broadway debut of star Jennifer Holliday, then billed as 
 | Field | Value |
 | --- | --- |
 | Opened | 1980-06-02 |
-| Previewed from | — |
+| Previewed from | 1980-05-30 |
+| Previews | 4 |
 | Closed | 1980-10-12 |
 | Performances | 149 |
 | Intermissions | 1 |
@@ -352,13 +496,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| [Alternate] | Cleavant Derricks |
+| [Alternate] | Julius Richard Brown |
 | Performer | William-Keebler Hardy Jr. |
 | Performer | Cleavant Derricks |
 | Performer | Dwayne Phelps |
 | Performer | Elijah Gill |
 | Performer | Faruma S Williams |
+| Performer | Faruma Williams |
 | Performer | Garry Q Lewis |
 | Performer | Jamil K Garland |
+| Performer | Jennifer Holliday |
 | Performer | Jennifer Yvette Holliday |
 | Performer | Julius Richard Brown |
 | Performer | Kiki Shepard |
@@ -371,6 +519,9 @@ No pre-Broadway engagement recorded.
 | Performer | Ralph Farrington |
 | Performer | Ray Stephens |
 | Performer | Sheila Ellis |
+| Performer | Jai Oscar St. John |
+| Performer; Swing Dancer | Adrian Bailey |
+| Performer; Swing Dancer | Linda James |
 | Swing Dancer | Adrian Bailey |
 | Swing Dancer | Linda James |
 
@@ -380,10 +531,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Howard Grate |
+| Conductor | Michael Powell |
+| Dance Music | HB Barnum |
+| Music Orchestrations | HB Barnum |
+| Musical Director | Michael Powell |
 | assistant conductor | Howard Grate |
 | composer (additional music) | Micki Grant |
 | composer/lyricist | Alex Bradford |
@@ -395,6 +555,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Talley Beatty |
+| Director of Entire Production | Vinnette Carroll |
 | choreographer | Talley Beatty |
 | director | Vinnette Carroll |
 
@@ -402,6 +564,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Schroder |
+| Lighting Design | Richard Winkler |
+| Scenic Design | William Schroder |
+| Sound Design | Abe Jacob |
 | costume designer | William Schroder |
 | lighting designer | Richard Winkler |
 | sound designer | Abe Jacob |
@@ -410,6 +576,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sheila R Phillips |
+| General Manager | James Janek |
+| General Press Representative | Max Eisen |
+| Original Producer | Urban Arts Theatre |
+| Press Representative | Barbara Glenn |
+| Producer | Tom Mallow |
 | company manager | Sheila R Phillips |
 | general manager | James Janek |
 | general press representative | Max Eisen |
@@ -421,6 +593,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ralph Farrington |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | Robert Charles |
 | assistant stage manager | Ralph Farrington |
 | production stage manager | Robert Borod |
 | stage manager | Robert Charles |
@@ -429,6 +604,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Jerry Beckles |
+| Drums | Howard Grate |
+| Guitar and Guitar Synthesizer | Henry Grate |
+| Organ and Synthesizer | Robert |
+| Percussion | Juan J Gutierrez |
+| Piano | Michael Powell |
+| Saxophone and Flute | Pat Perrone |
+| Trumpet and Flugelhorn | David Schneck, Jimmy Owens |
 | bass | Jerry Beckles |
 | guitar and guitar synthesizer | Henry Grate |
 | percussion | Juan J Gutierrez |
@@ -440,6 +623,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Micki Grant |
+| Additional Music | Micki Grant |
+| Artistic Production Coordinator | Ralph Farrington |
+| Conception from the Book of St. Matthew by | Vinnette Carroll |
+| Dance Captain | Ralph Farrington |
+| Lyrics | Alex Bradford |
+| Music | Alex Bradford |
+| Photographer | Jay Thompson, Martha Swope |
+| Produced in Association with | James Janek |
+| Production Supervisor | Jerry R Moore, Richard Martini |
+| Technical Consultant | Bob Hungerford |
 | bookwriter | Vinnette Carroll |
 | production photographer | Jay Thompson |
 | production supervisor | Jerry R Moore |
@@ -464,7 +658,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.

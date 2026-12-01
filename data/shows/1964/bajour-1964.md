@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1964-11-23"
       end: "1965-06-12"
@@ -352,7 +352,150 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Steve"
+      performer: "Gus Tritchonis"
+      person_id: "pbp-gustritchonis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Rosa"
+      performer: "Asya"
+      person_id: "pbp-asya"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Patrolman; Singer; Waiter"
+      performer: "Harry Danner"
+      person_id: "43888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mitya"
+      performer: "Vito Durante"
+      person_id: "108100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Renting Agent; Singer"
+      performer: "Richard Ensslen"
+      person_id: "92696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Arnold Foster; Singer"
+      performer: "Ralph Farnworth"
+      person_id: "91056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Plainclothesman; Singer"
+      performer: "Harry Goz"
+      person_id: "44000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Third Patrolman"
+      performer: "Robert Kristen"
+      person_id: "94360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Olga"
+      performer: "Carmen Morales"
+      person_id: "14636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Patrolman; Singer"
+      performer: "Paul Sorvino"
+      person_id: "88004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Frankie"
+      performer: "Terry Violino"
+      person_id: "103590"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Chairlady"
+      performer: "Mariana Doro"
+      person_id: "73258"
+      covers: null
+      start: null
+      end: null
+    - character: "Cockeye Johnny Dembo"
+      performer: "Herbert Edelman"
+      person_id: "46585"
+      covers: null
+      start: null
+      end: null
+    - character: "Vanno"
+      performer: "Peter Falzone"
+      person_id: "89136"
+      covers: null
+      start: null
+      end: null
+    - character: "The King of Newark"
+      performer: "Ralph Farnworth"
+      person_id: "91056"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Helene Kirsten"
+      performer: "Lucie Lancaster"
+      person_id: "69785"
+      covers: null
+      start: null
+      end: null
+    - character: "Marfa"
+      performer: "Evy Love"
+      person_id: "33097"
+      covers: null
+      start: null
+      end: null
+    - character: "Steve"
+      performer: "Stan Mazin"
+      person_id: "100797"
+      covers: null
+      start: null
+      end: null
+    - character: "Emily Kirsten"
+      performer: "Madeline Miller"
+      person_id: "71343"
+      covers: null
+      start: null
+      end: null
+    - character: "Anyanka"
+      performer: "Carolyn Morris"
+      person_id: "15049"
+      covers: null
+      start: null
+      end: null
+    - character: "Loopa"
+      performer: "Jeanne Repp"
+      person_id: "54024"
+      covers: null
+      start: null
+      end: null
+    - character: "Lou MacNiall"
+      performer: "Paul Sorvino"
+      person_id: "88004"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -372,6 +515,18 @@ people:
       role: "composer"
       name: "Walter Marks"
       person_id: "109190"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Mort Lindsey"
+      person_id: "81902"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "choreographer"
       name: "Peter Gennaro"
@@ -380,6 +535,14 @@ people:
       role: "assistant choreographer"
       name: "Wally Seibert"
       person_id: "108882"
+    - department: "direction"
+      role: "Director"
+      name: "Lawrence Kasha"
+      person_id: "65327"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Wallace Seibert"
+      person_id: "108849"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
@@ -388,11 +551,41 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Norman Twain"
       person_id: "85512"
     - role: "associate producer"
+      name: "Stephen Harmon"
+      person_id: "101291"
+    - role: "Producer"
+      name: "Edward Padula"
+      person_id: "28192"
+    - role: "Producer"
+      name: "Carroll Masterson"
+      person_id: "15174"
+    - role: "Producer"
+      name: "Harris Masterson"
+      person_id: "43654"
+    - role: "Producer"
+      name: "Norman Twain"
+      person_id: "85512"
+    - role: "Associate Producer"
+      name: "Dorian Granowski"
+      person_id: "24597"
+    - role: "Associate Producer"
       name: "Stephen Harmon"
       person_id: "101291"
   crew:
@@ -405,8 +598,29 @@ people:
     - role: "stage manager"
       name: "Tony Manzi"
       person_id: "105924"
+    - role: "Production Manager"
+      name: "Duane Camp"
+      person_id: "25859"
+    - role: "Stage Manager"
+      name: "Tony Manzi"
+      person_id: "105924"
+    - role: "Assistant Stage Manager"
+      name: "Ralph Farnworth"
+      person_id: "91056"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Anna Marie Moylan"
+      person_id: "5632"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Virginia Martin"
+      person_id: "107955"
+      character: "Emily Kirsten"
+    - role: "Replacement Performer"
+      name: "Pierre Epstein"
+      person_id: "90168"
+      character: "The King of Newark"
 box_office:
   source: null
   first_week: null
@@ -466,10 +680,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -494,7 +707,7 @@ sources:
 
 # Bajour
 
-*Original musical · opened 23 November 1964 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 23 November 1964 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -506,11 +719,12 @@ Bajour is a 1964 musical with a book by Ernest Kinoy and music and lyrics by Wal
 | --- | --- |
 | Opened | 1964-11-23 |
 | Previewed from | 1964-11-18 |
+| Previews | unknown |
 | Closed | 1965-06-12 |
 | Performances | 232 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -542,15 +756,24 @@ No pre-Broadway engagement recorded.
 | Dancer | Leland Palmer |
 | Dancer | Marc Maskin |
 | Dancer | Michael Bennett |
+| Dancer; Frankie | Terry Violino |
+| Dancer; Mitya | Vito Durante |
+| Dancer; Olga | Carmen Morales |
+| Dancer; Rosa | Asya |
 | Emily Kirsten | Nancy Dussault |
+| First Patrolman; Singer; Waiter | Harry Danner |
 | Frankie | Terry Violino |
 | J. Arnold Foster | Ralph Farnworth |
+| J. Arnold Foster; Singer | Ralph Farnworth |
 | Loopa | Antonia Rey |
 | Lou MacNiall | Robert Burr |
 | Marfa | Jeanne Tanzy |
 | Mitya | Vito Durante |
 | Mrs. Helene Kirsten | Mae Questel |
+| Plainclothesman; Singer | Harry Goz |
+| Renting Agent; Singer | Richard Ensslen |
 | Second Patrolman | Paul Sorvino |
+| Second Patrolman; Singer | Paul Sorvino |
 | Singer | Urylee Leonardos |
 | Singer | Dick Ensslen |
 | Singer | Eugene Morgan |
@@ -564,7 +787,9 @@ No pre-Broadway engagement recorded.
 | Singer | Madeline Miller |
 | Singer | Mariana Doro |
 | Singer | Peter Falzone |
+| Singer; Third Patrolman | Robert Kristen |
 | Steve | Gus Trikonis |
+| Steve | Gus Tritchonis |
 | The King of Newark | Herbert Edelman |
 | Vanno | Sal Lombardo |
 
@@ -572,12 +797,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anyanka | Carolyn Morris | Understudy/Swing |
+| Chairlady | Mariana Doro | Understudy/Swing |
+| Cockeye Johnny Dembo | Herbert Edelman | Understudy/Swing |
+| Emily Kirsten | Madeline Miller | Understudy/Swing |
+| Loopa | Jeanne Repp | Understudy/Swing |
+| Lou MacNiall | Paul Sorvino | Understudy/Swing |
+| Marfa | Evy Love | Understudy/Swing |
+| Mrs. Helene Kirsten | Lucie Lancaster | Understudy/Swing |
+| Steve | Stan Mazin | Understudy/Swing |
+| The King of Newark | Ralph Farnworth | Understudy/Swing |
+| Vanno | Peter Falzone | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Anna Marie Moylan | Replacement Performer |
+| Emily Kirsten | Virginia Martin | Replacement Performer |
+| The King of Newark | Pierre Epstein | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Mort Lindsey |
+| Musical Director | Lehman Engel |
+| Vocal Arrangements | Lehman Engel |
 | composer | Walter Marks |
 | dance music arranger | Richard De+Benidictis |
 | orchestrator | Mort Lindsey |
@@ -587,6 +835,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Wallace Seibert |
+| Director | Lawrence Kasha |
 | assistant choreographer | Wally Seibert |
 | choreographer | Peter Gennaro |
 
@@ -594,6 +844,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | Freddy Wittop |
 | lighting designer | Peggy Clark |
 
@@ -601,6 +854,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Associate Producer | Dorian Granowski, Stephen Harmon |
+| Company Manager | Frank Hopkins |
+| General Manager | Frank Hopkins, Sherman Gross |
+| General Press Representative | Merle Debuskey, Seymour Krawitz |
+| Press Representative | Ted Goldsmith |
+| Producer | Carroll Masterson, Edward Padula, Harris Masterson, Norman Twain |
 | advertising | Ingram Ash |
 | associate producer | Stephen Harmon |
 | general manager | Frank Hopkins |
@@ -612,6 +872,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ralph Farnworth |
+| Production Manager | Duane Camp |
+| Stage Manager | Tony Manzi |
 | assistant stage manager | Ralph Farnworth |
 | production manager | Duane Camp |
 | stage manager | Tony Manzi |
@@ -624,6 +887,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "New Yorker" stories | Joseph Mitchell |
+| Book | Ernest Kinoy |
+| Dance Arrangements | Richard De+Benidictis |
+| Lyrics | Walter Marks |
+| Music | Walter Marks |
+| Music Contractor | Morris Stonzek |
+| Musical Numbers Staged | Peter Gennaro |
 | bookwriter | Ernest Kinoy |
 | music contractor | Morris Stonzek |
 | source material (based on stories) | Joseph Mitchell |
@@ -653,13 +923,13 @@ New York University anthropology student Emily Kirsten  studies the customs of t
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

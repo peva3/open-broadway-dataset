@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Fulton Theatre"
+    - name: "Royale Theatre"
       city: "New York"
       start: "1931-05-18"
       end: "1931-07-11"
@@ -108,8 +108,19 @@ people:
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
+    - department: "direction"
+      role: "Staging"
+      name: "Lawrence Bolton"
+      person_id: "65253"
   producers:
     - role: "producer"
+      name: "Robert V Newman"
+      person_id: "94919"
+    - role: "Producer"
       name: "Robert V Newman"
       person_id: "94919"
   crew: []
@@ -169,7 +180,7 @@ sources:
 
 # Old Man Murphy
 
-*Original play · opened 18 May 1931 at the Fulton Theatre, New York*
+*Original play · opened 18 May 1931 at the Royale Theatre, New York*
 
 ## Run
 
@@ -177,11 +188,12 @@ sources:
 | --- | --- |
 | Opened | 1931-05-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-07-11 |
 | Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Fulton Theatre, New York |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -209,6 +221,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -217,6 +233,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Wagstaff Gribble, Lawrence Bolton |
 | director (staging) | Harry Wagstaff Gribble |
 
 ## Design
@@ -227,6 +244,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert V Newman |
 | producer | Robert V Newman |
 
 ## Stage Crew
@@ -241,6 +259,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Wagstaff Gribble, Patrick Kearney |
 | playwright | Patrick Kearney |
 
 ## Box Office

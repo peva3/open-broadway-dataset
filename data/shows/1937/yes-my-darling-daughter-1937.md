@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-02-09"
-  closing: null
+  closing: "1938-01-22"
 counts:
   previews: null
   performances: 405
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1937-02-09"
-      end: null
+      end: "1938-01-22"
       note: null
   pre_broadway:
     flagged: false
@@ -83,17 +83,35 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Arrangements and Orchestratrion"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "direction"
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "direction"
+      role: "Staging"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   crew:
     - role: "stage manager"
+      name: "Carter Blake"
+      person_id: "15191"
+    - role: "Stage Manager"
       name: "Carter Blake"
       person_id: "15191"
   orchestra: []
@@ -131,7 +149,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -160,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1937-02-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-01-22 |
 | Performances | 405 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -189,26 +207,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Arrangements and Orchestratrion | Alexander Haas |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Alfred De Liagre, Jr. |
 | director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Press Representative | Phyllis Perlman |
+| Producer | Alfred De Liagre, Jr. |
 | business manager | Victor Samrock |
 | press representative | Phyllis Perlman |
 
@@ -216,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Carter Blake |
 | stage manager | Carter Blake |
 
 ## Orchestra
@@ -226,6 +256,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Theatre Owner/Operator | Brady Enterprises, Inc. |
+| Writer | Mark Reed |
 | playwright | Mark Reed |
 | theatre owner / operator | Inc. Brady Enterprises |
 
@@ -247,7 +279,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

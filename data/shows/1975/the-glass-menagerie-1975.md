@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-11-28"
   opening: "1975-12-18"
   closing: "1976-02-22"
 counts:
-  previews: null
+  previews: 23
   performances: 77
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1975-12-18"
       end: "1976-02-22"
@@ -79,7 +79,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "The Mother"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      covers: null
+      start: null
+      end: null
+    - character: "The Daughter"
+      performer: "Sharon Morrison"
+      person_id: "99540"
+      covers: null
+      start: null
+      end: null
+    - character: "The Gentleman Caller; The Son"
+      performer: "Marco St John"
+      person_id: "72211"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,10 +105,26 @@ people:
       role: "composer (incidental music)"
       name: "Craig Wasson"
       person_id: "20006"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Craig Wasson"
+      person_id: "20006"
     - department: "direction"
       role: "director"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "scenic designer"
       name: "Ming Cho Lee"
@@ -103,10 +137,25 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sydney Brooks"
+      person_id: "102523"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "James Bernardi"
@@ -114,6 +163,12 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
   orchestra: []
   replacements: []
 box_office:
@@ -145,11 +200,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -172,7 +224,7 @@ sources:
 
 # The Glass Menagerie
 
-*Revival play · opened 18 December 1975 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 18 December 1975 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -184,12 +236,13 @@ The play premiered in Chicago on 26 December 1944. After a shaky start, it was c
 | Field | Value |
 | --- | --- |
 | Opened | 1975-12-18 |
-| Previewed from | — |
+| Previewed from | 1975-11-28 |
+| Previews | 23 |
 | Closed | 1976-02-22 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -212,24 +265,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Daughter | Sharon Morrison | Understudy/Swing |
+| The Gentleman Caller; The Son | Marco St John | Understudy/Swing |
+| The Mother | Nancy Marchand | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Craig Wasson |
 | composer (incidental music) | Craig Wasson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Theodore Mann |
+| Managing Director | Paul Libin |
 | director | Theodore Mann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sydney Brooks |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Ming Cho Lee |
 | costume designer | Sydney Brooks |
 | lighting designer | Thomas Skelton |
 | scenic designer | Ming Cho Lee |
@@ -238,6 +306,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Circle in the Square General Press Representative | Merle Debuskey |
+| Company Manager | William Conn |
+| Press | Susan L Schulman |
+| Producer | Circle in the Square |
 | advertising | Don Josephson |
 | circle in the square general press representative | Merle Debuskey |
 | circle in the square press representative | Susan L Schulman |
@@ -248,6 +321,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | James Bernardi |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
@@ -259,6 +334,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -285,15 +361,13 @@ The play concludes with Tom saying that he left home soon afterward and never re
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -66,6 +66,10 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "costume designer"
       name: "Aline Bernstein"
@@ -74,10 +78,32 @@ people:
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - role: "Producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - role: "Producer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
   crew:
     - role: "assistant stage manager"
       name: "Charles Summers"
@@ -85,6 +111,12 @@ people:
     - role: "stage manager"
       name: "Windsor Lewis"
       person_id: "111919"
+    - role: "Stage Manager"
+      name: "Windsor Lewis"
+      person_id: "111919"
+    - role: "Assistant Stage Manager"
+      name: "Charles Summers"
+      person_id: "17024"
   orchestra: []
   replacements: []
 box_office:
@@ -155,6 +187,7 @@ Burning Bright is a 1950 novella by John Steinbeck written as an experiment with
 | --- | --- |
 | Opened | 1950-10-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-10-28 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -181,6 +214,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -189,12 +226,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer to Mr. Mielziner | John Harvey |
+| Costume Design | Aline Bernstein |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Aline Bernstein |
 | lighting designer | Jo Mielziner |
 
@@ -202,6 +244,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | Paul Groll |
+| General Manager | Morris Jacobs |
+| General Press Representative | Michel Mok |
+| Press Representative | John L Toohey |
+| Producer | Oscar Hammerstein II, Richard Rodgers |
 | advertising | Lawrence Weiner |
 | company manager | Paul Groll |
 | general manager | Morris Jacobs |
@@ -213,6 +261,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles Summers |
+| Stage Manager | Windsor Lewis |
 | assistant stage manager | Charles Summers |
 | stage manager | Windsor Lewis |
 
@@ -224,6 +274,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Steinbeck | Elaine Anderson |
+| Writer | John Steinbeck |
 | assistant to mr. steinbeck | Elaine Anderson |
 | playwright | John Steinbeck |
 

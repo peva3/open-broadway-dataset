@@ -13,13 +13,13 @@ dates:
   opening: "2009-10-29"
   closing: "2010-01-17"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 92
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "2009-10-29"
       end: "2010-01-17"
@@ -282,7 +282,171 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "First Gospeleer; George"
+      performer: "Bernard Dotson"
+      person_id: "9582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack; White Geologist"
+      performer: "Taylor Frey"
+      person_id: "103134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John; Mr. Shears"
+      performer: "Tim Hartman"
+      person_id: "104948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank; Mr. Robust"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black Geologist; Jesse"
+      performer: "Joe Aaron Reid"
+      person_id: "56212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugene; Third Gospeleer"
+      performer: "Devin Richards"
+      person_id: "23204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy; Sam"
+      performer: "Steve Schepis"
+      person_id: "101588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preacher; Second Gospeleer; Willie"
+      performer: "James Stovall"
+      person_id: "52183"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Dottie"
+      performer: "Lauren Lim Jackson"
+      person_id: "65078"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Sunny"
+      performer: "Grasan Kingsberry"
+      person_id: "41843"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Sharon McLonergan"
+      performer: "Elisa Van Duyne"
+      person_id: "29389"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Cover; Bill Rawkins"
+      performer: "Bernard Dotson"
+      person_id: "9582"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Cover; Woody Mahoney"
+      performer: "Taylor Frey"
+      person_id: "103134"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Cover; Buzz Collins; Senator Rawkins; Sheriff"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Cover"
+      performer: "Joe Aaron Reid"
+      person_id: "56212"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Cover; Og"
+      performer: "Steve Schepis"
+      person_id: "101588"
+      covers: null
+      start: null
+      end: null
+    - character: "Finian McLonergan"
+      performer: "William Youmans"
+      person_id: "111739"
+      covers: null
+      start: null
+      end: null
+    - character: "Finian McLonergan"
+      performer: "Tim Hartman"
+      person_id: "104948"
+      covers: null
+      start: null
+      end: null
+    - character: "Sharon McLonergan"
+      performer: "Sara Jean Ford"
+      person_id: "98632"
+      covers: null
+      start: null
+      end: null
+    - character: "Buzz Collins; Og; Sheriff; Woody Mahoney"
+      performer: "Brian Sears"
+      person_id: "12948"
+      covers: null
+      start: null
+      end: null
+    - character: "Susan Mahoney"
+      performer: "Leslie Donna Flesner"
+      person_id: "66677"
+      covers: null
+      start: null
+      end: null
+    - character: "Susan Mahoney"
+      performer: "Lisa Gajda"
+      person_id: "67984"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Rawkins"
+      performer: "James Stovall"
+      person_id: "52183"
+      covers: null
+      start: null
+      end: null
+    - character: "Sunny"
+      performer: "Devin Richards"
+      person_id: "23204"
+      covers: null
+      start: null
+      end: null
+    - character: "Dottie"
+      performer: "Rashidra Scott"
+      person_id: "91437"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana; Henry"
+      performer: "Aaron Bantum"
+      person_id: "457"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -314,6 +478,46 @@ people:
       role: "dance music arranger (original)"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Gursky"
+      person_id: "21803"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Joshua Clayton"
+      person_id: "60346"
+    - department: "music"
+      role: "Original Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Original Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Larry Moore"
+      person_id: "64757"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Original Dance Music Arrangements"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "music"
+      role: "Original Vocal Arrangements"
+      name: "Lyn Murray"
+      person_id: "70363"
     - department: "direction"
       role: "assistant choreographer"
       name: "Angie Canuel"
@@ -330,6 +534,26 @@ people:
       role: "choreographer"
       name: "Warren Carlyle"
       person_id: "109480"
+    - department: "direction"
+      role: "Director"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Seth Sklar Heyn"
+      person_id: "99351"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Parker Esse"
+      person_id: "86734"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Angie Canuel"
+      person_id: "5035"
     - department: "design"
       role: "associate lighting designer"
       name: "Anthony Pearson"
@@ -382,6 +606,62 @@ people:
       role: "hair and wig designer"
       name: "Wendy Parson"
       person_id: "109706"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair, Wig & Make-Up Design"
+      name: "Wendy Parson"
+      person_id: "109706"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Neno Russell"
+      person_id: "84416"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Nicole Tobolski"
+      person_id: "pbp-nicoletobolski"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Christopher Mueller"
+      person_id: "pbp-christophermueller"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Bonnie McCoy"
+      person_id: "12435"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jonathan Spencer"
+      person_id: "59203"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ashley Hanson"
+      person_id: "7479"
+    - department: "design"
+      role: "Assistant Wig & Hair Designer"
+      name: "Jorie Mars Malan"
+      person_id: "59291"
   producers:
     - role: "producer (2009 production)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -398,6 +678,45 @@ people:
     - role: "executive producer"
       name: "Nicole Kastrinos"
       person_id: "84782"
+    - role: "Producer"
+      name: "David Richenthal"
+      person_id: "22200"
+    - role: "Producer"
+      name: "Jack Viertel"
+      person_id: "50719"
+    - role: "Producer"
+      name: "Alan D. Marks"
+      person_id: "pbp-alandmarks"
+    - role: "Producer"
+      name: "Michael Speyer"
+      person_id: "79193"
+    - role: "Producer"
+      name: "Bernard Abrams"
+      person_id: "pbp-bernardabrams"
+    - role: "Producer"
+      name: "David M. Milch"
+      person_id: "pbp-davidmmilch"
+    - role: "Producer"
+      name: "Stephen Moore"
+      person_id: "101351"
+    - role: "Producer"
+      name: "Debbie Bisno"
+      person_id: "22628"
+    - role: "Producer"
+      name: "Myla Lerner"
+      person_id: "83100"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "Andrew Hartman"
+      person_id: "pbp-andrewhartman"
+    - role: "Associate Producer"
+      name: "Gail Lawrence"
+      person_id: "37527"
+    - role: "Executive Producer"
+      name: "Nicole Kastrinos"
+      person_id: "84782"
   crew:
     - role: "stage manager"
       name: "Jason Hindelang"
@@ -408,6 +727,15 @@ people:
     - role: "production stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Production Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Stage Manager"
+      name: "Jason Hindelang"
+      person_id: "53129"
+    - role: "Assistant Stage Manager"
+      name: "Thomas J Gates"
+      person_id: "104552"
   orchestra:
     - instrument: "harp"
       performer: "Anna Reinersman"
@@ -452,6 +780,106 @@ people:
     - instrument: "viola"
       performer: "Shelley Holland Moritz"
       person_id: "99715"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "David Gursky"
+      person_id: "21803"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Joshua Clayton"
+      person_id: "60346"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "Cello"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Drums and Percussion"
+      performer: "Billy Miller"
+      person_id: "11581"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Nancy Billmann"
+      person_id: "83428"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Leise Anschuetz Ballou"
+      person_id: "pbp-leiseanschuetzballou"
+      chair: null
+    - instrument: "Harp"
+      performer: "Anna Reinersman"
+      person_id: "5679"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Wayne Goodman"
+      person_id: "109599"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Robert Suttmann"
+      person_id: "94862"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Stahl"
+      person_id: "22307"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Ken Rampton"
+      person_id: "pbp-kenrampton"
+      chair: null
+    - instrument: "Viola"
+      performer: "Shelley Holland Moritz"
+      person_id: "99715"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kristina Musser Gitterman"
+      person_id: "pbp-kristinamussergitterman"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maura Giannini"
+      person_id: "pbp-mauragiannini"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ken Adams"
+      person_id: "pbp-kenadams"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "James Ercole"
+      person_id: "pbp-jamesercole"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Assistant Keyboard Programmer"
+      performer: "Bryan Crook"
+      person_id: "13292"
       chair: null
   replacements: []
 box_office:
@@ -602,10 +1030,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -631,7 +1057,7 @@ sources:
 
 # Finian's Rainbow
 
-*Revival musical · opened 29 October 2009 at the St. James Theatre (Broadway), New York*
+*Revival musical · opened 29 October 2009 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -644,11 +1070,12 @@ An elderly Irishman, Finian McLonergan, moves to the southern United States with
 | --- | --- |
 | Opened | 2009-10-29 |
 | Previewed from | 2009-10-08 |
+| Previews | 22 |
 | Closed | 2010-01-17 |
-| Performances | unknown |
+| Performances | 92 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -662,27 +1089,35 @@ No pre-Broadway engagement recorded.
 | Arlene | Sara Jean Ford |
 | Betty | Tanya Birl |
 | Bill Rawkins | Chuck Cooper |
+| Black Geologist; Jesse | Joe Aaron Reid |
 | Buzz Collins | William Youmans |
 | Buzz Collins | Brian Sears |
 | Charlotte | Monica L Patton |
+| Deputy; Sam | Steve Schepis |
 | Diana | Paige Simunovich |
 | Dolores | Rashidra Scott |
 | Dottie | Terri White |
 | Ensemble | Mary Illes |
+| Eugene; Third Gospeleer | Devin Richards |
 | Finian McLonergan | Jim Norton |
+| First Gospeleer; George | Bernard Dotson |
 | Frank | Kevin Ligon |
+| Frank; Mr. Robust | Kevin Ligon |
 | George | Bernard Dotson |
 | Henry | Christopher Borger |
 | Henry | Aaron Bantum |
 | Howard | Tyrick Wiltez Jones |
+| Jack; White Geologist | Taylor Frey |
 | Jesse | Joe Aaron Reid |
 | John | Tim Hartman |
+| John; Mr. Shears | Tim Hartman |
 | Meg | Meggie Cansler |
 | Melinda | Leslie Donna Flesner |
 | Og | Christopher Fitzgerald |
 | Performer | Elisa Van Duyne |
 | Performer | Grasan Kingsberry |
 | Performer | Lauren Lim Jackson |
+| Preacher; Second Gospeleer; Willie | James Stovall |
 | Rose | Lisa Gajda |
 | Sam | Steve Schepis |
 | Second Gospeleer | James Stovall |
@@ -700,12 +1135,44 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bill Rawkins | James Stovall | Understudy/Swing |
+| Buzz Collins; Og; Sheriff; Woody Mahoney | Brian Sears | Understudy/Swing |
+| Diana; Henry | Aaron Bantum | Understudy/Swing |
+| Dottie | Rashidra Scott | Understudy/Swing |
+| Finian McLonergan | Tim Hartman | Understudy/Swing |
+| Finian McLonergan | William Youmans | Understudy/Swing |
+| Partial Cover | Joe Aaron Reid | Understudy/Swing |
+| Partial Cover; Bill Rawkins | Bernard Dotson | Understudy/Swing |
+| Partial Cover; Buzz Collins; Senator Rawkins; Sheriff | Kevin Ligon | Understudy/Swing |
+| Partial Cover; Og | Steve Schepis | Understudy/Swing |
+| Partial Cover; Woody Mahoney | Taylor Frey | Understudy/Swing |
+| Sharon McLonergan | Sara Jean Ford | Understudy/Swing |
+| Sunny | Devin Richards | Understudy/Swing |
+| Susan Mahoney | Leslie Donna Flesner | Understudy/Swing |
+| Susan Mahoney | Lisa Gajda | Understudy/Swing |
+| Swing; Dottie | Lauren Lim Jackson | Understudy/Swing |
+| Swing; Sharon McLonergan | Elisa Van Duyne | Understudy/Swing |
+| Swing; Sunny | Grasan Kingsberry | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Larry Moore |
+| Assistant Conductor | Joshua Clayton |
+| Associate Conductor | David Gursky |
+| Conductor | Robert Berman |
+| Music Supervisor | Robert Berman |
+| Original Dance Music Arrangements | Trude Rittman |
+| Original Orchestrations | Don Walker, Robert Russell Bennett |
+| Original Vocal Arrangements | Lyn Murray |
+| Vocal Arrangements | Robert Berman |
 | assistant conductor | Joshua Clayton |
 | associate conductor | David Gursky |
 | dance music arranger (original) | Trude Rittman |
@@ -718,6 +1185,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Angie Canuel |
+| Associate Choreographer | Parker Esse |
+| Associate Director | Seth Sklar Heyn |
+| Choreographer | Warren Carlyle |
+| Director | Warren Carlyle |
 | assistant choreographer | Angie Canuel |
 | associate choreographer | Parker Esse |
 | associate director | Seth Sklar Heyn |
@@ -727,6 +1199,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Bonnie McCoy, Christopher Mueller, Nicole Tobolski |
+| Assistant Lighting Designer | Jonathan Spencer |
+| Assistant Scenic Designer | Kacie Hultgren |
+| Assistant Sound Designer | Ashley Hanson |
+| Assistant Wig & Hair Designer | Jorie Mars Malan |
+| Associate Costume Designer | Neno Russell |
+| Associate Lighting Designer | Anthony Pearson |
+| Costume Design | Toni Leslie James |
+| Hair, Wig & Make-Up Design | Wendy Parson |
+| Lighting Design | Ken Billington |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Scott Lehrer |
 | assistant costume designer | Nicky Tobolski |
 | assistant hair and wig designer | Jorie Mars Malan |
 | assistant lighting designer | Jonathan Spencer |
@@ -745,6 +1229,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Maia Sutton |
+| Associate Producer | Andrew Hartman, Gail Lawrence |
+| Casting | Jay Binder, Nikole Vallins |
+| Company Manager | Kathy Lowe |
+| Executive Producer | Nicole Kastrinos |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Internet Marketing & Web Design | Art Meets Commerce |
+| Marketing | Type A Marketing |
+| Press Representative | Billy Zavelson, Don Summa, Richard Kornberg, Tommy Wesely |
+| Producer | Alan D. Marks, Bernard Abrams, David M. Milch, David Richenthal, Debbie Bisno, Jack Viertel, Jujamcyn Theaters, Michael Speyer, Myla Lerner, Stephen Moore |
 | advertising | Inc. Spotco |
 | associate company manager | Maia Sutton |
 | associate producer | Gail Lawrence |
@@ -762,6 +1257,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Thomas J Gates |
+| Production Stage Manager | Tripp Phillips |
+| Stage Manager | Jason Hindelang |
 | assistant stage manager | Thomas J Gates |
 | production stage manager | Tripp Phillips |
 | stage manager | Jason Hindelang |
@@ -770,6 +1268,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Keyboard Programmer | Bryan Crook |
+| Bass | John Beal |
+| Cello | Deborah Assael Migliore, Roger Shell |
+| Drums and Percussion | Billy Miller |
+| French Horn | Leise Anschuetz Ballou, Nancy Billmann |
+| Harp | Anna Reinersman |
+| Keyboard Programmer | Randy Cohen |
+| Keyboards | David Gursky, Joshua Clayton |
+| Trombone | Robert Suttmann, Wayne Goodman |
+| Trumpet | David Stahl, Ken Rampton |
+| Viola | Richard Brice, Shelley Holland Moritz |
+| Violin | Kristina Musser Gitterman, Maura Giannini, Mineko Yajima |
+| Woodwinds | Dennis Anderson, James Ercole, John Winder, Ken Adams, Steven Kenyon |
 | bass | John Beal |
 | cello | Roger Shell |
 | drums and percussion | Billy Miller |
@@ -786,6 +1297,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Grasan Kingsberry |
+| Based on the Presentation by | New York City Center Encores! |
+| Book | EY Harburg, Fred Saidy |
+| Book Adaptation | Arthur Perlman |
+| Concertmistress | Suzanne Ornstein |
+| Dance Captain | Elisa Van Duyne |
+| Dialect Coach | Deborah Hecht |
+| General Management | Frankel Green Theatrical Management |
+| Lyrics | EY Harburg |
+| Magic & Illusions Consultant | Matthew Holtzclaw |
+| Music | Burton Lane |
+| Music Coordinator | Seymour Red Press |
+| Music Preparation | Brian Allan Hobbs |
+| Original Adaptation for <i>Encores!</i> | David Ives |
+| Produced in Association with | Jamie deRoy, Jay Binder, Jon Bierman, Kevin Spirtas, Melly Garcia, Richard Driehaus, Stage Ventures |
+| Rehearsal Drummer | Rich Rosenzweig |
+| Rehearsal Pianist | Mark Mitchell |
+| Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | adaptation | "US" Charlotte Moore |
 | assistant dance captain | Grasan Kingsberry |
 | concert master | Suzanne Ornstein |
@@ -845,11 +1374,8 @@ The sharecroppers begin unpacking extravagant gifts to themselves from their new
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

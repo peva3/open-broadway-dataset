@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-03-15"
   opening: "1967-03-16"
   closing: "1967-03-25"
 counts:
-  previews: null
+  previews: 1
   performances: 12
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1967-03-16"
       end: "1967-03-25"
@@ -51,7 +51,66 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Victor"
+      performer: "Richard Castellano"
+      person_id: "92587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josie"
+      performer: "Tyne Daly"
+      person_id: "106355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zia"
+      performer: "Elena Karam"
+      person_id: "29243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelina Capuano"
+      performer: "Irene Papas"
+      person_id: "48524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Jon Voight"
+      person_id: "59072"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Angelina Capuano"
+      performer: "Erica Yohn"
+      person_id: "31315"
+      covers: null
+      start: null
+      end: null
+    - character: "Josie"
+      performer: "Elizabeth Berger"
+      person_id: "pbp-elizabethberger"
+      covers: null
+      start: null
+      end: null
+    - character: "Steve"
+      performer: "Robert Gentry"
+      person_id: "pbp-robertgentry"
+      covers: null
+      start: null
+      end: null
+    - character: "Victor"
+      performer: "Peter Gumeny"
+      person_id: "89195"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -59,8 +118,16 @@ people:
       role: "composer (incidental music)"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Amram"
+      person_id: "21492"
     - department: "direction"
       role: "director"
+      name: "Ulu Grosbard"
+      person_id: "106405"
+    - department: "direction"
+      role: "Director"
       name: "Ulu Grosbard"
       person_id: "106405"
     - department: "design"
@@ -71,6 +138,18 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
   producers:
     - role: "producer"
       name: "Edgar Lansbury"
@@ -78,8 +157,14 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Tdj Prods"
       person_id: "102911"
+    - role: "Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
   crew:
     - role: "production stage manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Production Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
   orchestra: []
@@ -113,12 +198,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -137,19 +219,20 @@ sources:
 
 # That Summer - That Fall
 
-*Original play · opened 16 March 1967 at the Hayes Theatre, New York*
+*Original play · opened 16 March 1967 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1967-03-16 |
-| Previewed from | — |
+| Previewed from | 1967-03-15 |
+| Previews | 1 |
 | Closed | 1967-03-25 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -160,32 +243,51 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Angelina Capuano | Irene Papas |
+| Josie | Tyne Daly |
 | Performer | Tyne Daly |
 | Performer | Irene Papas |
 | Performer | Jon Voight |
+| Steve | Jon Voight |
+| Victor | Richard Castellano |
+| Zia | Elena Karam |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angelina Capuano | Erica Yohn | Understudy/Swing |
+| Josie | Elizabeth Berger | Understudy/Swing |
+| Steve | Robert Gentry | Understudy/Swing |
+| Victor | Peter Gumeny | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Ulu Grosbard |
 | director | Ulu Grosbard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jo Mielziner |
 
@@ -193,6 +295,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Marvin Kohn, Samuel J Friedman |
+| Producer | Edgar Lansbury |
 | producer | Edgar Lansbury |
 | producer (in association with) | Inc. Tdj Prods |
 
@@ -200,6 +304,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Del Hughes |
 | production stage manager | Del Hughes |
 
 ## Orchestra
@@ -210,6 +315,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conducted | David Amram |
+| Produced in association with | TDJ Prods, Inc |
+| Writer | Frank D Gilroy |
 | playwright | Frank D Gilroy |
 
 ## Box Office
@@ -230,8 +338,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -239,7 +345,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -284,6 +284,7 @@ sources:
 | --- | --- |
 | Opened | 1949-02-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-02-26 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -329,6 +330,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

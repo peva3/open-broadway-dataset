@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-12-07"
-  closing: null
+  closing: "1931-12-31"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1931-12-07"
-      end: null
+      end: "1931-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Lerner"
+      performer: "Louis Le Bay"
+      person_id: "69168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fraülein"
+      performer: "Maria Ouspenskaya"
+      person_id: "73132"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,7 +171,14 @@ people:
       role: "director (staging)"
       name: "Arthur Hopkins"
       person_id: "7072"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   crew: []
   orchestra: []
   replacements: []
@@ -194,7 +215,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -224,12 +244,13 @@ sources:
 | --- | --- |
 | Opened | 1931-12-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-12-31 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -244,6 +265,7 @@ No pre-Broadway engagement recorded.
 | Aunt Hallie | Helen Strickland |
 | Brock Tobey | Douglas Gilmore |
 | Doctor Henry | E J Ballantine |
+| Fraülein | Maria Ouspenskaya |
 | James Simpson | Neil McFee |
 | Jenny | Marjorie Dalton |
 | Kathie French | Josephine Brown |
@@ -252,6 +274,7 @@ No pre-Broadway engagement recorded.
 | Luke Bodey | Herbert Duffy |
 | Maud French | Lillian Emerson |
 | Mr. Lerner | Louis La Bey |
+| Mr. Lerner | Louis Le Bay |
 | Orloff | Jose Alessandro |
 | Page French | Hope Williams |
 | Ridgley French | Cyril Scott |
@@ -263,6 +286,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -271,6 +298,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
 ## Design
@@ -279,7 +307,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hopkins |
 
 ## Stage Crew
 
@@ -293,6 +323,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gretchen Damrosch |
 | playwright | Gretchen Damrosch |
 
 ## Box Office
@@ -313,7 +344,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

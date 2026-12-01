@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-10-06"
   opening: "1975-10-07"
   closing: "1975-10-18"
 counts:
-  previews: null
+  previews: 1
   performances: 14
   intermissions: 1
 runtime_minutes: null
@@ -170,7 +170,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Goat"
+      performer: "Brooks Baldwin"
+      person_id: "13087"
+      covers: null
+      start: null
+      end: null
+    - character: "Salome"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      covers: null
+      start: null
+      end: null
+    - character: "A Raven; Airie"
+      performer: "Cynthia Dickason"
+      person_id: "20197"
+      covers: null
+      start: null
+      end: null
+    - character: "Neighbor"
+      performer: "Peter Dvorsky"
+      person_id: "89122"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosamund"
+      performer: "Sandra Halperin"
+      person_id: "98482"
+      covers: null
+      start: null
+      end: null
+    - character: "Goat's Mother"
+      performer: "Elaine Hausman"
+      person_id: "28882"
+      covers: null
+      start: null
+      end: null
+    - character: "Neighbor"
+      performer: "Anderson Matthews"
+      person_id: "4508"
+      covers: null
+      start: null
+      end: null
+    - character: "Clemment Musgrove"
+      performer: "Richard Ooms"
+      person_id: "93025"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Harp"
+      performer: "Norman Snow"
+      person_id: "85496"
+      covers: null
+      start: null
+      end: null
+    - character: "Jamie Lockhart; Mike Fink"
+      performer: "Nicolas Surovy"
+      person_id: "84763"
+      covers: null
+      start: null
+      end: null
+    - character: "Neighbor"
+      performer: "Michael Tolaydo"
+      person_id: "79234"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -194,6 +260,18 @@ people:
       role: "technical director"
       name: "Richard Elkow"
       person_id: "92689"
+    - department: "direction"
+      role: "Production Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Richard Elkow"
+      person_id: "92689"
     - department: "design"
       role: "lighting designer"
       name: "David F Segal"
@@ -210,8 +288,27 @@ people:
       role: "hair designer"
       name: "Steve Atha"
       person_id: "101472"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Hair Design"
+      name: "Steve Atha"
+      person_id: "101472"
   producers:
     - role: "producer"
+      name: "The Acting Company"
+      person_id: "103661"
+    - role: "Producer"
       name: "The Acting Company"
       person_id: "103661"
   crew:
@@ -224,6 +321,15 @@ people:
     - role: "stage manager"
       name: "Sam Clester"
       person_id: "98058"
+    - role: "Stage Manager"
+      name: "Howard Crampton Smith"
+      person_id: "47384"
+    - role: "Stage Manager"
+      name: "Sam Clester"
+      person_id: "98058"
+    - role: "Assistant Stage Manager"
+      name: "Jo Mayer"
+      person_id: "55768"
   orchestra:
     - instrument: "fiddle and mandolin"
       performer: "Alan Kaufman"
@@ -240,6 +346,22 @@ people:
     - instrument: "banjo"
       performer: "Steve Tannenbaum"
       person_id: "101601"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Steve Tannenbaum"
+      person_id: "101601"
+      chair: null
+    - instrument: "Bass"
+      performer: "David Markowitz"
+      person_id: "22037"
+      chair: null
+    - instrument: "Fiddle and Mandolin"
+      performer: "Alan Kaufman"
+      person_id: "1856"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bob Jones"
+      person_id: "12044"
       chair: null
   replacements: []
 box_office:
@@ -271,11 +393,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -308,7 +427,8 @@ The Robber Bridegroom is a musical with a book and lyrics by Alfred Uhry and mus
 | Field | Value |
 | --- | --- |
 | Opened | 1975-10-07 |
-| Previewed from | — |
+| Previewed from | 1975-10-06 |
+| Previews | 1 |
 | Closed | 1975-10-18 |
 | Performances | 14 |
 | Intermissions | 1 |
@@ -349,7 +469,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Raven; Airie | Cynthia Dickason | Understudy/Swing |
+| Clemment Musgrove | Richard Ooms | Understudy/Swing |
+| Goat | Brooks Baldwin | Understudy/Swing |
+| Goat's Mother | Elaine Hausman | Understudy/Swing |
+| Jamie Lockhart; Mike Fink | Nicolas Surovy | Understudy/Swing |
+| Little Harp | Norman Snow | Understudy/Swing |
+| Neighbor | Anderson Matthews | Understudy/Swing |
+| Neighbor | Michael Tolaydo | Understudy/Swing |
+| Neighbor | Peter Dvorsky | Understudy/Swing |
+| Rosamund | Sandra Halperin | Understudy/Swing |
+| Salome | Glynis Bell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -362,6 +498,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Donald Saddler |
+| Production Director | Gerald Freedman |
+| Technical Director | Richard Elkow |
 | choreographer | Donald Saddler |
 | director | Gerald Freedman |
 | technical director | Richard Elkow |
@@ -370,6 +509,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jeanne Button |
+| Hair Design | Steve Atha |
+| Lighting Design | David F Segal |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Jeanne Button |
 | hair designer | Steve Atha |
 | lighting designer | David F Segal |
@@ -379,6 +522,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Michael DeLuise, The Blaine Thompson Agency |
+| Company Manager | Manny Kladitis |
+| General Press Representative | Gifford / Wallace, Inc. |
+| Producer | The Acting Company |
 | advertising | Michael DeLuise |
 | company manager | Manny Kladitis |
 | general press representative | Inc. Gifford / Wallace |
@@ -388,6 +535,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jo Mayer |
+| Stage Manager | Howard Crampton Smith, Sam Clester |
 | assistant stage manager | Jo Mayer |
 | production stage manager | Howard Crampton Smith |
 | stage manager | Sam Clester |
@@ -396,6 +545,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Banjo | Steve Tannenbaum |
+| Bass | David Markowitz |
+| Fiddle and Mandolin | Alan Kaufman |
+| Guitar | Bob Jones |
 | banjo | Steve Tannenbaum |
 | bass | David Markowitz |
 | fiddle and mandolin | Alan Kaufman |
@@ -405,6 +558,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based Upon the Novella | Eudora Welty |
+| Book | Alfred Uhry |
+| Fiddle | Richard Shulberg |
+| First Performance of the Acting Company | Saratoga Performing Arts Center |
+| Lyrics | Alfred Uhry |
+| Music | Robert Waldman |
+| Music Arrangements | Robert Waldman |
+| Voice Consultant | Elizabeth Smith |
 | fiddle | Richard Shulberg |
 | music arrangements | Robert Waldman |
 | source material (based on novella) | Eudora Welty |
@@ -434,14 +595,12 @@ Jamie and Rosamund wake up together and she wishes to him that he …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

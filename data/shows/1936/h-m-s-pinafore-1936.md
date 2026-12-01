@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-04-27"
-  closing: null
+  closing: "1936-05-02"
 counts:
   previews: null
   performances: 16
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1936-04-27"
-      end: null
+      end: "1936-05-02"
       note: null
   pre_broadway:
     flagged: false
@@ -87,6 +87,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bill Bobstay"
+      performer: "Herbert Waterous"
+      person_id: "82734"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -99,8 +106,15 @@ people:
       role: "director (staging)"
       name: "Frank Moulan"
       person_id: "35793"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Moulan"
+      person_id: "35793"
   producers:
     - role: "producer"
+      name: "SM Chartock"
+      person_id: "97708"
+    - role: "Producer"
       name: "SM Chartock"
       person_id: "97708"
   crew: []
@@ -138,7 +152,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -164,7 +177,7 @@ sources:
 
 # H.M.S. Pinafore
 
-*Musical · opened 27 April 1936 at the Majestic Theatre (Broadway), New York*
+*Musical · opened 27 April 1936 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -178,12 +191,13 @@ Drawing on several of his earlier "Bab Ballad" poems, Gilbert imbued this plot w
 | --- | --- |
 | Opened | 1936-04-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-05-02 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -193,6 +207,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bill Bobstay | Herbert Waterous |
 | Bill Bobstay | Herbert Waterous |
 | Captain Corcoran | John Eaton |
 | Cousin Hebe | Dean Dickens |
@@ -208,6 +223,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -218,6 +237,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Moulan |
 | director (staging) | Frank Moulan |
 
 ## Design
@@ -228,6 +248,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | SM Chartock |
 | producer | SM Chartock |
 
 ## Stage Crew
@@ -242,6 +263,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 
 ## Box Office
@@ -270,7 +293,6 @@ Sir Joseph enters and complains that Josephine has not yet agreed to marry him. 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

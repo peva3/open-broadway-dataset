@@ -611,6 +611,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bradley"
+      performer: "Frank Chamberlin"
+      person_id: "99420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minstrel; Stage Doorman"
+      performer: "Peter Chambers"
+      person_id: "89064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandmother; Mary Lou"
+      performer: "Helen Mestelle"
+      person_id: "45454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minstrel; Randy"
+      performer: "Paul Roberts"
+      person_id: "87946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Larry Siegle"
+      person_id: "64798"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -627,12 +662,32 @@ people:
       role: "lyricist"
       name: "Stephen Foster"
       person_id: "101264"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lee Pattison"
+      person_id: "65701"
+    - department: "music"
+      role: "Conductor"
+      name: "Andre Polah"
+      person_id: "4548"
     - department: "direction"
       role: "director (staging)"
       name: "José Ruben"
       person_id: "60423"
+    - department: "direction"
+      role: "Staging"
+      name: "José Ruben"
+      person_id: "60423"
     - department: "design"
       role: "lighting designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Lighting Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
@@ -642,6 +697,9 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "American Lyric Theatre"
+      person_id: "pbp-americanlyrictheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -707,6 +765,7 @@ sources:
 | --- | --- |
 | Opened | 1939-05-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-05-27 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -724,6 +783,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Young Composer | Richard Clark |
 | Angie | Avis Andrews |
+| Bradley | Frank Chamberlin |
 | Bradley | Frank Chamberlin |
 | Brian Tolliver | Lansing Hatfield |
 | Brian Tolliver | Ralph Magelsson |
@@ -750,6 +810,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Janice Joyce |
 | Chorus | Jean Watson |
 | Chorus | Karl Holly |
+| Chorus | Larry Siegle |
 | Chorus | Lawrence Siegle |
 | Chorus | Marjorie Williamson |
 | Chorus | Ross Lockwood |
@@ -757,6 +818,7 @@ No pre-Broadway engagement recorded.
 | First Houseman | Jonathan Brice |
 | Grandfather | John Kirk |
 | Grandmother | Helen Mestelle |
+| Grandmother; Mary Lou | Helen Mestelle |
 | Hall Johnson Choir | Trevor Bannister |
 | Hall Johnson Choir | Viola Drake |
 | Hall Johnson Choir | Walter Keyes |
@@ -800,6 +862,8 @@ No pre-Broadway engagement recorded.
 | Minstrel | Lee Couch |
 | Minstrel | Peter Chambers |
 | Minstrel | Philip Whitfield |
+| Minstrel; Randy | Paul Roberts |
+| Minstrel; Stage Doorman | Peter Chambers |
 | Mrs. Bland | Merle Maddern |
 | Mrs. Stoddard | Mary Perry |
 | Randy | Paul Roberts |
@@ -812,10 +876,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Andre Polah |
+| Musical Director | Lee Pattison |
 | conductor | Andre Polah |
 | lyricist | Stephen Foster |
 | musical director | Lee Pattison |
@@ -824,18 +894,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | José Ruben |
 | director (staging) | José Ruben |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Robert Edmond Jones |
+| Scenic Design | Robert Edmond Jones |
 | lighting designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | American Lyric Theatre |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -851,6 +925,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Melodies of | Stephen Foster |
+| Chorus Under the Direction of | May Valentine |
+| Lyrics | Stephen Foster |
+| Music | Stephen Foster |
+| Produced in Association with | The League of Composers |
+| Special Arrangements | Hans Spialek |
+| Writer | Clarence Loomis, Sarah Newmeyer |
 | bookwriter | Sarah Newmeyer |
 
 ## Box Office

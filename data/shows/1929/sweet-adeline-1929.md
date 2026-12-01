@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-03"
-  closing: null
+  closing: "1930-03-22"
 counts:
   previews: null
   performances: 234
@@ -22,7 +22,7 @@ venues:
     - name: "Hammerstein's Theatre"
       city: "New York"
       start: "1929-09-03"
-      end: null
+      end: "1930-03-22"
       note: null
   pre_broadway:
     flagged: false
@@ -716,6 +716,181 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sergeant Malone; The Sultan"
+      performer: "Thomas Chadwick"
+      person_id: "104394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus"
+      performer: "Gus"
+      person_id: "pbp-gus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Max Hoffman"
+      person_id: "77349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl of the Gay Nineties; Maizie O'Rourke"
+      performer: "Helen Ault"
+      person_id: "44983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "John Campbell"
+      person_id: "57067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl of the Gay Nineties"
+      performer: "Mary Carney"
+      person_id: "pbp-marycarney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Don Cortez"
+      person_id: "23928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble; Young Blood"
+      performer: "Jackson Fairchild"
+      person_id: "50849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl of the Gay Nineties; Lena"
+      performer: "Pauline Gorin"
+      person_id: "88258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl of the Gay Nineties"
+      performer: "Grace Larue"
+      person_id: "41595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl of the Gay Nineties"
+      performer: "Gloria Lebow"
+      person_id: "41095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Andy Lieb"
+      person_id: "4882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc; Gentleman of the Ensemble"
+      performer: "George Magis"
+      person_id: "39080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Paul Moran"
+      person_id: "87850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Smith's Girl Band"
+      performer: "Laura Mutch"
+      person_id: "64981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "August; Gentleman of the Ensemble"
+      performer: "George Raymond"
+      person_id: "39297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cabby; Gentleman of the Ensemble"
+      performer: "Tom Rider"
+      person_id: "105579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Len Saxon"
+      person_id: "65932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel; Gentleman of the Ensemble"
+      performer: "Martin Sheppard"
+      person_id: "75361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabe Case; Head Carpenter"
+      performer: "William Sheppard"
+      person_id: "111493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Alexis Sokoloff"
+      person_id: "2822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Morris Tepper"
+      person_id: "81889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble; Orderly"
+      performer: "Tom Thompson"
+      person_id: "105639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Efim Vitis"
+      person_id: "28698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabe Case"
+      performer: "Ben Wells"
+      person_id: "9336"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -726,6 +901,14 @@ people:
       person_id: "86224"
     - department: "music"
       role: "orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gustave Salzer"
+      person_id: "42279"
+    - department: "music"
+      role: "Music Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "direction"
@@ -740,16 +923,46 @@ people:
       role: "director (book staging)"
       name: "Reginald Hammerstein"
       person_id: "92043"
+    - department: "direction"
+      role: "Book Staging"
+      name: "Reginald Hammerstein"
+      person_id: "92043"
+    - department: "direction"
+      role: "Dances and Ensembles Staging"
+      name: "Danny Dare"
+      person_id: "21156"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Leighton K Brill"
+      person_id: "65821"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
+      name: "Arthur Hammerstein"
+      person_id: "7048"
+    - role: "Producer"
       name: "Arthur Hammerstein"
       person_id: "7048"
   crew:
     - role: "stage manager"
       name: "Frank Wells"
       person_id: "36080"
+    - role: "Stage Manager"
+      name: "Frank Wells"
+      person_id: "36080"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ben Wells"
+      person_id: "9336"
+      character: "Colonel"
+    - role: "Replacement Performer"
+      name: "Tom Rider"
+      person_id: "105579"
+      character: "Eddie"
 box_office:
   source: null
   first_week: null
@@ -782,7 +995,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -820,12 +1032,13 @@ Sweet Adeline is a musical with music by Jerome Kern, book and lyrics by Oscar H
 | --- | --- |
 | Opened | 1929-09-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-22 |
 | Performances | 234 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Hammerstein's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -835,29 +1048,46 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Cabby; Gentleman of the Ensemble | Tom Rider |
 | Addie | Helen Morgan |
+| August; Gentleman of the Ensemble | George Raymond |
 | Colonel | Ben Wells |
+| Colonel; Gentleman of the Ensemble | Martin Sheppard |
 | Dan Ward | Robert Emmett Keane |
 | Doc | George Magis |
+| Doc; Gentleman of the Ensemble | George Magis |
 | Doctor | Jack Gray |
 | Dot | Violet Carlson |
 | Eddie | Wally Crisham |
 | Emil Schmidt | Robert Fischer |
 | Gabe Case | William Sheppard |
+| Gabe Case | Ben Wells |
+| Gabe Case; Head Carpenter | William Sheppard |
 | Gentleman of the Ensemble | Tom Rider |
 | Gentleman of the Ensemble | Billy Murray |
 | Gentleman of the Ensemble | Bob Shutta |
 | Gentleman of the Ensemble | Don Carter |
+| Gentleman of the Ensemble | Don Cortez |
+| Gentleman of the Ensemble | Alexis Sokoloff |
+| Gentleman of the Ensemble | Efim Vitis |
 | Gentleman of the Ensemble | Frank Dobert |
 | Gentleman of the Ensemble | Irving Arnold |
+| Gentleman of the Ensemble | Andy Lieb |
+| Gentleman of the Ensemble | John Campbell |
 | Gentleman of the Ensemble | Joseph Davidenko |
+| Gentleman of the Ensemble | Len Saxon |
 | Gentleman of the Ensemble | Lynn Eldridge |
 | Gentleman of the Ensemble | Martin Sheppard |
+| Gentleman of the Ensemble | Morris Tepper |
+| Gentleman of the Ensemble | Paul Moran |
 | Gentleman of the Ensemble | Robert Vernon |
+| Gentleman of the Ensemble; Orderly | Tom Thompson |
+| Gentleman of the Ensemble; Young Blood | Jackson Fairchild |
 | George | Borrah Levinson |
 | George Smith's Girl Band | Frances Flanigan |
 | George Smith's Girl Band | Gertrude Clave |
 | George Smith's Girl Band | Josephine Rice |
+| George Smith's Girl Band | Laura Mutch |
 | George Smith's Girl Band | Mabel Thilbault |
 | George Smith's Girl Band | Polly Fisher |
 | Girl of the Gay Nineties | Bertha Mae Swan |
@@ -879,7 +1109,9 @@ No pre-Broadway engagement recorded.
 | Girl of the Gay Nineties | George Raymond |
 | Girl of the Gay Nineties | Gladys Nelson |
 | Girl of the Gay Nineties | Gloria Le Bow |
+| Girl of the Gay Nineties | Gloria Lebow |
 | Girl of the Gay Nineties | Grace La Rue |
+| Girl of the Gay Nineties | Grace Larue |
 | Girl of the Gay Nineties | Harriet Britton |
 | Girl of the Gay Nineties | Helen Ault |
 | Girl of the Gay Nineties | Helen Kelly |
@@ -914,6 +1146,10 @@ No pre-Broadway engagement recorded.
 | Girl of the Gay Nineties | Robertina Robertson |
 | Girl of the Gay Nineties | Ruby Nevins |
 | Girl of the Gay Nineties | Ruth Penery |
+| Girl of the Gay Nineties | Mary Carney |
+| Girl of the Gay Nineties; Lena | Pauline Gorin |
+| Girl of the Gay Nineties; Maizie O'Rourke | Helen Ault |
+| Gus | Gus |
 | Gus, 1st violin | Gustave Salzer |
 | Hester Van Doren Day | Sally Bates |
 | James Day | Robert Chisholm |
@@ -924,9 +1160,11 @@ No pre-Broadway engagement recorded.
 | Old Sport | Harry Esmond |
 | On the Ladder | Louis Leo |
 | Orderly | Tom Thompson |
+| Performer | Max Hoffman |
 | Props | Joe Reilly |
 | Ruppert Day | Charles Butterworth |
 | Sam Herzig | Len Mence |
+| Sergeant Malone; The Sultan | Thomas Chadwick |
 | Sid Barnett | John Davenport Seymour |
 | Sid Barnett | John Seymour |
 | The Jester | George Djimos |
@@ -940,10 +1178,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Colonel | Ben Wells | Replacement Performer |
+| Eddie | Tom Rider | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Robert Russell Bennett |
+| Musical Director | Gustave Salzer |
 | bookwriter/lyricist | Oscar Hammerstein II |
 | orchestrator | Robert Russell Bennett |
 
@@ -951,24 +1198,31 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Staging | Reginald Hammerstein |
+| Dances and Ensembles Staging | Danny Dare |
+| Technical Director | Leighton K Brill |
 | choreographer | Danny Dare |
 | director (book staging) | Reginald Hammerstein |
 | technical director | Leighton K Brill |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Charles LeMaire |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Hammerstein |
 | producer | Arthur Hammerstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Frank Wells |
 | stage manager | Frank Wells |
 
 ## Orchestra
@@ -979,6 +1233,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Oscar Hammerstein II |
+| Featured Songs | Jerry Jarnagin |
+| Featured Songs with Lyrics | Irene Franklin |
+| Lyrics | Oscar Hammerstein II |
+| Music | Jerome Kern |
 | theatre owner / operator | Arthur Hammerstein |
 
 ## Box Office
@@ -999,7 +1258,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

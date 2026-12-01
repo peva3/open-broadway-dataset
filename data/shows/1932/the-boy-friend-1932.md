@@ -157,8 +157,18 @@ people:
       role: "director (staging)"
       name: "Carl Hunt"
       person_id: "14301"
+    - department: "direction"
+      role: "Staging"
+      name: "Carl Hunt"
+      person_id: "14301"
   producers:
     - role: "producer"
+      name: "George L Miller"
+      person_id: "38988"
+    - role: "Producer"
+      name: "Carl Hunt"
+      person_id: "14301"
+    - role: "Producer"
       name: "George L Miller"
       person_id: "38988"
   crew: []
@@ -227,6 +237,7 @@ sources:
 | --- | --- |
 | Opened | 1932-06-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -266,6 +277,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -274,6 +289,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Carl Hunt |
 | director (staging) | Carl Hunt |
 
 ## Design
@@ -284,6 +300,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Carl Hunt, George L Miller |
 | producer | George L Miller |
 
 ## Stage Crew
@@ -298,6 +315,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Montague |
 | playwright | John Montague |
 
 ## Box Office

@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Eugene Breckenridge"
+      performer: "Donald Gallaher"
+      person_id: "76446"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +108,15 @@ people:
       role: "director"
       name: "Maurice McRae"
       person_id: "77197"
+    - department: "direction"
+      role: "Director"
+      name: "Maurice McRae"
+      person_id: "77197"
   producers:
     - role: "producer"
+      name: "Broome Stagers"
+      person_id: "13101"
+    - role: "Producer"
       name: "Broome Stagers"
       person_id: "13101"
   crew: []
@@ -171,6 +185,7 @@ sources:
 | --- | --- |
 | Opened | 1932-06-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -191,6 +206,7 @@ No pre-Broadway engagement recorded.
 | Doctor Norris | Alf Helton |
 | Doris Urquehart | Doris Packer |
 | Eugene Breckenridge | Donald Gallaher |
+| Eugene Breckenridge | Donald Gallaher |
 | George Davis | Robert Ober |
 | Helen | Alice Campbell |
 | Mrs. Davis | Alice May Tuck |
@@ -202,6 +218,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +230,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Maurice McRae |
 | director | Maurice McRae |
 
 ## Design
@@ -220,6 +241,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Broome Stagers |
 | producer | Broome Stagers |
 
 ## Stage Crew
@@ -234,6 +256,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jerrold Robert |
 | playwright | Jerrold Robert |
 
 ## Box Office

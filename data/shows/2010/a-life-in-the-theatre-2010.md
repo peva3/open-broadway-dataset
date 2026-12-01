@@ -13,8 +13,8 @@ dates:
   opening: "2010-10-12"
   closing: "2010-11-28"
 counts:
-  previews: null
-  performances: 0
+  previews: 24
+  performances: 56
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Robert"
+      performer: "Conan McCarty"
+      person_id: "19417"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Sean McNall"
+      person_id: "99156"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -74,6 +86,18 @@ people:
       role: "director"
       name: "Neil Pepe"
       person_id: "84160"
+    - department: "direction"
+      role: "Director"
+      name: "Neil Pepe"
+      person_id: "84160"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Cat Williams"
+      person_id: "15292"
+    - department: "direction"
+      role: "Fight Choreographer"
+      name: "J David Brimmer"
+      person_id: "49359"
     - department: "design"
       role: "assistant scenic designer"
       name: "Antje Ellermann"
@@ -106,6 +130,42 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Sound Design"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Antje Ellermann"
+      person_id: "6288"
   producers:
     - role: "producer"
       name: "Jeffrey Richards"
@@ -113,6 +173,69 @@ people:
     - role: "associate producer"
       name: "Shane Marshall Brown"
       person_id: "99475"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Debbie Bisno"
+      person_id: "22628"
+    - role: "Producer"
+      name: "Eva Price"
+      person_id: "32660"
+    - role: "Producer"
+      name: "MEP"
+      person_id: "pbp-mep"
+    - role: "Producer"
+      name: "Larry Magid"
+      person_id: "pbp-larrymagid"
+    - role: "Producer"
+      name: "Kathleen K Johnson"
+      person_id: "62494"
+    - role: "Producer"
+      name: "Herbert Goldsmith"
+      person_id: "pbp-herbertgoldsmith"
+    - role: "Producer"
+      name: "Roger Kass"
+      person_id: "pbp-rogerkass"
+    - role: "Producer"
+      name: "Barry &amp; Carole Kaye"
+      person_id: "pbp-barryampcarolekaye"
+    - role: "Producer"
+      name: "Kelpie Arts"
+      person_id: "pbp-kelpiearts"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Black-Pereia"
+      person_id: "pbp-blackpereia"
+    - role: "Producer"
+      name: "Avram Freedberg/Mary Beth Dale"
+      person_id: "pbp-avramfreedbergmarybethdale"
+    - role: "Producer"
+      name: "Will Dombrowski"
+      person_id: "pbp-willdombrowski"
+    - role: "Producer"
+      name: "Kit Seidel"
+      person_id: "pbp-kitseidel"
+    - role: "Associate Producer"
+      name: "Jeremy Scott Blaustein"
+      person_id: "54752"
+    - role: "Associate Producer"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Associate Producer"
+      name: "Matthew Salloway"
+      person_id: "pbp-matthewsalloway"
+    - role: "Assistant Producer"
+      name: "Michael Crea"
+      person_id: "78554"
   crew:
     - role: "stage manager"
       name: "Jillian M Oliver"
@@ -120,6 +243,12 @@ people:
     - role: "production stage manager"
       name: "Matthew Silver"
       person_id: "76773"
+    - role: "Production Stage Manager"
+      name: "Matthew Silver"
+      person_id: "76773"
+    - role: "Stage Manager"
+      name: "Jillian M Oliver"
+      person_id: "55426"
   orchestra: []
   replacements: []
 box_office:
@@ -200,10 +329,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -242,8 +369,9 @@ It focuses on the relationship between two actors, the play's only characters. O
 | --- | --- |
 | Opened | 2010-10-12 |
 | Previewed from | 2010-09-21 |
+| Previews | 24 |
 | Closed | 2010-11-28 |
-| Performances | unknown |
+| Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Gerald Schoenfeld Theatre, New York |
@@ -266,7 +394,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| John | Sean McNall | Understudy/Swing |
+| Robert | Conan McCarty | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -276,6 +411,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Cat Williams |
+| Director | Neil Pepe |
+| Fight Choreographer | J David Brimmer |
 | assistant director | Cat Williams |
 | director | Neil Pepe |
 | fight choreographer | J David Brimmer |
@@ -284,6 +422,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Antje Ellermann |
+| Associate Costume Designer | Bobby Tilley |
+| Associate Lighting Designer | John Viesta |
+| Associate Scenic Designer | Jenny Sawyers |
+| Costume Design | Laura Bauer |
+| Hair and Wig Design | Charles G LaPointe |
+| Lighting Design | Kenneth Posner |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Obadiah Eaves |
 | assistant scenic designer | Antje Ellermann |
 | associate costume designer | Bobby Tilley |
 | associate lighting designer | John Viesta |
@@ -297,6 +444,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Producer | Michael Crea |
+| Associate Producer | Jeremy Scott Blaustein, Matthew Salloway, Shane Marshall Brown |
+| Casting | Telsey + Company |
+| Company Manager | Mary Miller |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing Agency | Situation Interactive |
+| Press Associate | Diana Rissetto, Elon Rutberg |
+| Press Representative | Alana Karpoff, Irene Gandy |
+| Producer | Avram Freedberg/Mary Beth Dale, Barry &amp; Carole Kaye, Black-Pereia, Debbie Bisno, Eva Price, Herbert Goldsmith, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Kelpie Arts, Kit Seidel, Larry Magid, MEP, Roger Kass, Terry Allen Kramer, Will Dombrowski |
 | advertising | Inc. Serino Coyne |
 | associate producer | Shane Marshall Brown |
 | casting | Telsey + Company |
@@ -311,6 +469,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Matthew Silver |
+| Stage Manager | Jillian M Oliver |
 | production stage manager | Matthew Silver |
 | stage manager | Jillian M Oliver |
 
@@ -322,6 +482,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Original Music | Obadiah Eaves |
+| Photographer | Carol Rosegg |
+| Playwright | David Mamet |
+| Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
+| World Premiere Presented in February 1977 by | The Goodman Theatre |
 | dialect coach | Deborah Hecht |
 | playwright | David Mamet |
 | production photographer | Brigitte Lacombe |
@@ -359,14 +525,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

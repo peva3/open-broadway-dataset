@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-10-11"
   opening: "1991-10-20"
   closing: "1991-10-27"
 counts:
-  previews: null
+  previews: 11
   performances: 9
   intermissions: 1
 runtime_minutes: null
@@ -121,7 +121,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Guest"
+      performer: "Macao"
+      person_id: "pbp-macao"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Milo &amp; Roger"
+      person_id: "pbp-miloamproger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Baroness Jeanette Lips von Lipstrill"
+      person_id: "pbp-baronessjeanettelipsvonlipstrill"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Guest"
+      performer: "Sadie Corré"
+      person_id: "97764"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -129,8 +156,24 @@ people:
       role: "conductor"
       name: "J Leonard Oxley"
       person_id: "49592"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Andrew Powell"
+      person_id: "pbp-andrewpowell"
+    - department: "music"
+      role: "Incidental Music orchestrated"
+      name: "Andrew Powell"
+      person_id: "pbp-andrewpowell"
     - department: "direction"
       role: "assistant director"
+      name: "Ivana De Vert"
+      person_id: "49141"
+    - department: "direction"
+      role: "Director"
+      name: "André Heller"
+      person_id: "4841"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Ivana De Vert"
       person_id: "49141"
     - department: "design"
@@ -153,6 +196,22 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "André Heller"
+      person_id: "4841"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susanne Schmoegner"
+      person_id: "102253"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pluesch"
+      person_id: "pbp-pluesch"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer (in association with)"
       name: "Jean D Weill"
@@ -163,6 +222,12 @@ people:
     - role: "executive producer"
       name: "Norman E Rothstein"
       person_id: "85396"
+    - role: "Producer"
+      name: "Mel Howard"
+      person_id: "78011"
+    - role: "Executive Producer"
+      name: "Norman E Rothstein"
+      person_id: "85396"
   crew:
     - role: "stage manager"
       name: "Jack Gianino"
@@ -170,6 +235,12 @@ people:
     - role: "production stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "Production Stage Manager"
+      name: "Joe Lorden"
+      person_id: "56387"
+    - role: "Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
   orchestra: []
   replacements: []
 box_office:
@@ -216,11 +287,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -248,7 +316,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1991-10-20 |
-| Previewed from | — |
+| Previewed from | 1991-10-11 |
+| Previews | 11 |
 | Closed | 1991-10-27 |
 | Performances | 9 |
 | Intermissions | 1 |
@@ -274,6 +343,9 @@ No pre-Broadway engagement recorded.
 | Guest | Prasanna Rao |
 | Guest | Robert Konyot |
 | Guest | Sadie Corré |
+| Guest | Baroness Jeanette Lips von Lipstrill |
+| Guest | Macao |
+| Guest | Milo &amp; Roger |
 | Igor | Billy Barty |
 | Olga | Patty Maloney |
 | The Stagehand | Gunilla Wingquist |
@@ -282,24 +354,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Guest | Sadie Corré | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music Arrangements | Andrew Powell |
+| Incidental Music orchestrated | Andrew Powell |
 | conductor | J Leonard Oxley |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Ivana De Vert |
+| Director | André Heller |
 | assistant director | Ivana De Vert |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Susanne Schmoegner |
+| Lighting Design | Pluesch |
+| Scenic Design | André Heller |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Susanne Schmoegner |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | logo designer | Monica Gilsing |
@@ -310,6 +396,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Company Manager | Julie Crosby |
+| Executive Producer | Norman E Rothstein |
+| General Manager | Norman Rothstein &amp; Associates, Inc. |
+| General Press Representative | Ellen Zeisler, Kevin P McAnarney, Susan Bloch &amp; Company |
+| Producer | Mel Howard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Julie Crosby |
@@ -323,6 +415,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joe Lorden |
+| Stage Manager | Jack Gianino |
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
 
@@ -334,6 +428,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | André Heller |
+| Conducted | J Leonard Oxley |
+| English adapation by | Mel Howard |
+| Musical Coordinator | Seymour Red Press |
+| Originally produced in Europe by | Peter Schwenkow, Stefan Seigner |
+| Originally produced in Europe in association with | Vereinigte Bühnen Wien GmbH |
+| Produced in Association with | Jean D Weill |
+| Technical Staff | Val Medina |
 | musical coordinator | "Red" Seymour Press |
 | production assistant | Don Tango |
 | production associate | Nadine Aronson |
@@ -371,15 +473,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

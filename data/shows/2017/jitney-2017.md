@@ -13,8 +13,8 @@ dates:
   opening: "2017-01-19"
   closing: "2017-03-12"
 counts:
-  previews: null
-  performances: 0
+  previews: 21
+  performances: 62
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -121,7 +121,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Booster"
+      performer: "Brandon J Dirden"
+      person_id: "12654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Turnbo"
+      performer: "Michael Potts"
+      person_id: "79073"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Becker"
+      performer: "Jerome Preston Bates"
+      person_id: "54833"
+      covers: null
+      start: null
+      end: null
+    - character: "Fielding; Shealy; Philmore"
+      performer: "Brian D Coats"
+      person_id: "12831"
+      covers: null
+      start: null
+      end: null
+    - character: "Rena"
+      performer: "Mandi Masden"
+      person_id: "71848"
+      covers: null
+      start: null
+      end: null
+    - character: "Doub; Turnbo"
+      performer: "Ray Anthony Thomas"
+      person_id: "91462"
+      covers: null
+      start: null
+      end: null
+    - character: "Youngblood; Booster"
+      performer: "Stephen Tyrone Williams"
+      person_id: "101423"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -137,6 +181,46 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Ruben Santiago Hudson"
+      person_id: "96701"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Awpye Timpo"
+      person_id: "pbp-awpyetimpo"
+    - department: "direction"
+      role: "Director of Production, Manhattan Theatre Club"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "Director of Marketing, Manhattan Theatre Club"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Artistic Director, Manhattan Theatre Club"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Executive Director, Manhattan Theatre Club"
+      name: "Barry Grove"
+      person_id: "8536"
+    - department: "direction"
+      role: "Director of Artistic Operations, Manhattan Theatre Club"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "Associate Artistic Director, Manhattan Theatre Club"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - department: "direction"
+      role: "Director of Play Development, Manhattan Theatre Club"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "Director of Development, Manhattan Theatre Club"
+      name: "Lynne Randall"
+      person_id: "70514"
     - department: "design"
       role: "associate scenic designer"
       name: "Ann Beyersdorfer"
@@ -169,6 +253,46 @@ people:
       role: "costume designer"
       name: "Toni Leslie James"
       person_id: "105802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Design"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Hair & Make-Up Design"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Ann Beyersdorfer"
+      person_id: "5198"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael Magaraci"
+      person_id: "pbp-michaelmagaraci"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Solomon Weisbard"
+      person_id: "100500"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -179,7 +303,19 @@ people:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
-  crew: []
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Line Producer, Manhattan Theatre Club"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
+  crew:
+    - role: "Production Stage Manager"
+      name: "James Latus"
+      person_id: "51788"
+    - role: "Stage Manager"
+      name: "Laura Wilson"
+      person_id: "65036"
   orchestra: []
   replacements: []
 box_office:
@@ -265,12 +401,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -306,8 +439,9 @@ Jitney is a play by American playwright August Wilson. The eighth in his "Pittsb
 | --- | --- |
 | Opened | 2017-01-19 |
 | Previewed from | 2016-12-28 |
+| Previews | 21 |
 | Closed | 2017-03-12 |
-| Performances | unknown |
+| Performances | 62 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -324,6 +458,7 @@ No pre-Broadway engagement recorded.
 | Becker | Jerome Preston Bates |
 | Becker | John Douglas Thompson |
 | Booster | Brandon Dirden |
+| Booster | Brandon J Dirden |
 | Doub | Keith Randolph Smith |
 | Fielding | Anthony Chisholm |
 | Philmore | Brian D Coats |
@@ -332,6 +467,7 @@ No pre-Broadway engagement recorded.
 | Rena | Mandi Masden |
 | Shealy | Harvy Blanks |
 | Tumbo | Michael Potts |
+| Turnbo | Michael Potts |
 | Youngblood | Stephen Tyrone Williams |
 | Youngblood | Andre Holland |
 
@@ -339,7 +475,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Becker | Jerome Preston Bates | Understudy/Swing |
+| Doub; Turnbo | Ray Anthony Thomas | Understudy/Swing |
+| Fielding; Shealy; Philmore | Brian D Coats | Understudy/Swing |
+| Rena | Mandi Masden | Understudy/Swing |
+| Youngblood; Booster | Stephen Tyrone Williams | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -349,6 +495,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Manhattan Theatre Club | Lynne Meadow |
+| Associate Artistic Director, Manhattan Theatre Club | Stephen M Kaus |
+| Associate Director | Awpye Timpo |
+| Director | Ruben Santiago Hudson |
+| Director of Artistic Operations, Manhattan Theatre Club | Amy Gilkes Loe |
+| Director of Development, Manhattan Theatre Club | Lynne Randall |
+| Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
+| Director of Play Development, Manhattan Theatre Club | Elizabeth Rothman |
+| Director of Production, Manhattan Theatre Club | Joshua Helman |
+| Executive Director, Manhattan Theatre Club | Barry Grove |
 | director | Ruben Santiago Hudson |
 | fight director | Thomas Schall |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
@@ -357,6 +513,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Michael Magaraci |
+| Assistant Lighting Designer | Tess James |
+| Associate Lighting Designer | Solomon Weisbard |
+| Associate Scenic Designer | Ann Beyersdorfer |
+| Associate Sound Designer | Charles Coes |
+| Costume Design | Toni Leslie James |
+| Hair & Make-Up Design | Robert Charles Vallance |
+| Lighting Design | Jane Cox |
+| Scenic Design | David Gallo |
+| Sound Design | Darron L West |
 | associate lighting designer | Solomon Weisbard |
 | associate scenic designer | Ann Beyersdorfer |
 | associate sound designer | Charles Coes |
@@ -370,6 +536,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Caparelliotis Casting, Nancy Piccione |
+| Company Manager | Robert Carroll |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Line Producer, Manhattan Theatre Club | Nicki Hunter |
+| Press Representative | Aaron Meier, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Producer | Manhattan+Theatre+Club |
 | associate general manager | Lindsey Sag |
 | company manager | Robert Carroll |
 | general manager | Florie Seery |
@@ -379,7 +553,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | James Latus |
+| Stage Manager | Laura Wilson |
 
 ## Orchestra
 
@@ -389,6 +566,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Direction | Thomas Schall |
+| Original Music | Bill Sims, Jr. |
+| Playwright | August Wilson |
+| Producing Fund Partner | Andrew Martin Weber |
+| Production Photographer | Joan Marcus |
+| Production in association with | Eric Falkenstein, John Legend, Kenneth Wirth, Mike Jackson, Ron Simons |
 | playwright | August Wilson |
 
 ## Box Office
@@ -426,14 +609,10 @@ Tragedy strikes unexpectedly when Becker, who has taken a second job at the stee
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

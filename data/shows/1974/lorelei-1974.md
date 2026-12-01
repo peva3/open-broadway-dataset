@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-01-17"
   opening: "1974-01-27"
   closing: "1974-11-03"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1974-01-27"
       end: "1974-11-03"
@@ -289,7 +289,201 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dessert; Lorelei Lee"
+      performer: "Carol Channing"
+      person_id: "14687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Robert Lemanteur"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ella Spofford"
+      performer: "Dody Goodman"
+      person_id: "23706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Shaw"
+      performer: "Tamara Long"
+      person_id: "102991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josephus Gage"
+      performer: "Brandon Maggart"
+      person_id: "12662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus Esmond"
+      performer: "Peter Palmer"
+      person_id: "89372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Louis Lemanteur"
+      performer: "Ian Tucker"
+      person_id: "47964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Maitre D'"
+      performer: "Willard Beckham"
+      person_id: "110079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Bartender; Ensemble; Pierre"
+      performer: "Raymond Cox"
+      person_id: "91690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Engineer; Ensemble; George"
+      performer: "Bob Daley"
+      person_id: "11970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Ensemble; Pheasant"
+      performer: "Aniko Farrell"
+      person_id: "5068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Zizi"
+      performer: "JoEla Flood"
+      person_id: "55802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Ensemble; Salade"
+      performer: "Marie Halton"
+      person_id: "73501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Ensemble; Simone Duval"
+      performer: "Sherrill Harper"
+      person_id: "99809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lobster"
+      performer: "Brenda Holmes"
+      person_id: "12718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Caviar; Ensemble"
+      performer: "Linda McClure"
+      person_id: "67794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fifi"
+      performer: "Gina Ramsel"
+      person_id: "40599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles; Ensemble; Master of Ceremonies"
+      performer: "Robert Riker"
+      person_id: "94736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Schneider"
+      person_id: "93126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Frank; Gendarme"
+      performer: "Steve Short"
+      person_id: "101593"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gus Esmond; Josephus Gage"
+      performer: "Raymond Cox"
+      person_id: "91690"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Esmond"
+      performer: "Bob Daley"
+      person_id: "11970"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Phyllis Beekman; Mrs. Ella Spofford"
+      performer: "Marian Haraldson"
+      person_id: "73208"
+      covers: null
+      start: null
+      end: null
+    - character: "Dessert; Lorelei Lee"
+      performer: "Sherrill Harper"
+      person_id: "99809"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Spofford"
+      performer: "Wayne Mattson"
+      person_id: "109610"
+      covers: null
+      start: null
+      end: null
+    - character: "Engineer; Frank; George; Louis Lemanteur"
+      performer: "Jonathan Miele"
+      person_id: "59169"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Francis Beekman"
+      performer: "David Neuman"
+      person_id: "22097"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy Shaw"
+      performer: "Gina Ramsel"
+      person_id: "40599"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert Lemanteur"
+      performer: "Robert Riker"
+      person_id: "94736"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -321,6 +515,30 @@ people:
       role: "assistant conductor"
       name: "Robert Stanley"
       person_id: "94835"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Robert Stanley"
+      person_id: "94835"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "direction"
       role: "choreographer"
       name: "Ernest O Flatt"
@@ -329,6 +547,14 @@ people:
       role: "director"
       name: "Robert Moore"
       person_id: "94564"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Moore"
+      person_id: "94564"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ernest O Flatt"
+      person_id: "31552"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -341,6 +567,30 @@ people:
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Hair styles"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Miss Channing\\'s hairstyles created"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up and additional hair styles"
+      name: "Michael Gottfried"
+      person_id: "78716"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -351,6 +601,12 @@ people:
     - role: "producer"
       name: "Lee Guber"
       person_id: "65622"
+    - role: "Producer"
+      name: "Lee Guber"
+      person_id: "65622"
+    - role: "Producer"
+      name: "Shelly Gross"
+      person_id: "99733"
   crew:
     - role: "assistant stage manager"
       name: "David Neuman"
@@ -361,8 +617,87 @@ people:
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "Stage Manager"
+      name: "George Boyd"
+      person_id: "38409"
+    - role: "Assistant Stage Manager"
+      name: "David Neuman"
+      person_id: "22097"
+    - role: "Assistant Stage Manager"
+      name: "Jamie Haskins"
+      person_id: "52346"
+    - role: "Production Stage Manager"
+      name: "Tom Porter"
+      person_id: "105566"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bonnie Hinson"
+      person_id: "12423"
+      character: "Bridesmaid; Ensemble"
+    - role: "Replacement Performer"
+      name: "Kerry McGrath"
+      person_id: "pbp-kerrymcgrath"
+      character: "Bridesmaid; Ensemble; Salade"
+    - role: "Replacement Performer"
+      name: "Roxanna White"
+      person_id: "96462"
+      character: "Bridesmaid; Lobster"
+    - role: "Replacement Performer"
+      name: "Brenda Holmes"
+      person_id: "12718"
+      character: "Caviar; Lorelei Lee"
+    - role: "Replacement Performer"
+      name: "Chester Walker"
+      person_id: "17566"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jamie Haskins"
+      person_id: "52346"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Karen Jablons"
+      person_id: "61792"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Randy Hugill"
+      person_id: "91373"
+      character: "Ensemble; Louis Lemanteur"
+    - role: "Replacement Performer"
+      name: "Paul Eichel"
+      person_id: "87581"
+      character: "Ensemble; Maitre D'; Lord Francis Beekman"
+    - role: "Replacement Performer"
+      name: "Joe Bratcher"
+      person_id: "pbp-joebratcher"
+      character: "Ensemble; Robert Lemanteur; Mr. Esmond"
+    - role: "Replacement Performer"
+      name: "Bob Daley"
+      person_id: "11970"
+      character: "George"
+    - role: "Replacement Performer"
+      name: "Gregg Harlan"
+      person_id: "41936"
+      character: "George"
+    - role: "Replacement Performer"
+      name: "Raymond Cox"
+      person_id: "91690"
+      character: "Mr. Esmond"
+    - role: "Replacement Performer"
+      name: "Bobo Lewis"
+      person_id: "12357"
+      character: "Mrs. Ella Spofford"
+    - role: "Replacement Performer"
+      name: "Wayne Mattson"
+      person_id: "109610"
+      character: "Robert Lemanteur"
+    - role: "Replacement Performer"
+      name: "Gina Ramsel"
+      person_id: "40599"
+      character: "Simone Duval"
 box_office:
   source: null
   first_week: null
@@ -407,11 +742,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -436,7 +769,7 @@ sources:
 
 # Lorelei
 
-*Original musical · opened 27 January 1974 at the Palace Theatre (Broadway), New York*
+*Original musical · opened 27 January 1974 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -448,12 +781,13 @@ The 1974 Broadway production of Lorelei, directed by Robert Moore and starring C
 | Field | Value |
 | --- | --- |
 | Opened | 1974-01-27 |
-| Previewed from | — |
+| Previewed from | 1974-01-17 |
+| Previews | unknown |
 | Closed | 1974-11-03 |
 | Performances | 320 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -464,9 +798,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Announcer; Bartender; Ensemble; Pierre | Raymond Cox |
 | Bartender | Raymond Cox |
 | Bridesmaid | Linda McClure |
+| Bridesmaid; Caviar; Ensemble | Linda McClure |
+| Bridesmaid; Ensemble; Pheasant | Aniko Farrell |
+| Bridesmaid; Ensemble; Salade | Marie Halton |
+| Bridesmaid; Ensemble; Simone Duval | Sherrill Harper |
+| Charles; Ensemble; Master of Ceremonies | Robert Riker |
 | Dessert | Carol Channing |
+| Dessert; Lorelei Lee | Carol Channing |
+| Dorothy Shaw | Tamara Long |
+| Engineer; Ensemble; George | Bob Daley |
 | Ensemble | Steve Short |
 | Ensemble | Susan Ohman |
 | Ensemble | Wayne Mattson |
@@ -478,17 +821,28 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jonathan Miele |
 | Ensemble | Linda Lee MacArthur |
 | Ensemble | Marian Haraldson |
+| Ensemble | Richard Schneider |
 | Ensemble | Rick Schneider |
 | Ensemble | Robert Riker |
 | Ensemble | Roxanna White |
+| Ensemble; Fifi | Gina Ramsel |
+| Ensemble; Frank; Gendarme | Steve Short |
+| Ensemble; Lobster | Brenda Holmes |
+| Ensemble; Louis Lemanteur | Ian Tucker |
+| Ensemble; Maitre D' | Willard Beckham |
+| Ensemble; Robert Lemanteur | Robert Fitch |
+| Ensemble; Zizi | JoEla Flood |
 | George | Bob Daley |
+| Gus Esmond | Peter Palmer |
 | Henry Spofford | Lee Roy Reams |
+| Josephus Gage | Brandon Maggart |
 | Lady Phyllis Beekman | Jean Bruno |
 | Lobster | Brenda Holmes |
 | Lord Francis Beekman | Jack Fletcher |
 | Louis Lemanteur | Ian Tucker |
 | Maitre D' | Willard Beckham |
 | Mr. Esmond | David Neuman |
+| Mrs. Ella Spofford | Dody Goodman |
 | Performer | Tamara Long |
 | Performer | Brandon Maggart |
 | Performer | Brooks Morton |
@@ -506,12 +860,47 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dessert; Lorelei Lee | Sherrill Harper | Understudy/Swing |
+| Dorothy Shaw | Gina Ramsel | Understudy/Swing |
+| Engineer; Frank; George; Louis Lemanteur | Jonathan Miele | Understudy/Swing |
+| Gus Esmond; Josephus Gage | Raymond Cox | Understudy/Swing |
+| Henry Spofford | Wayne Mattson | Understudy/Swing |
+| Lady Phyllis Beekman; Mrs. Ella Spofford | Marian Haraldson | Understudy/Swing |
+| Lord Francis Beekman | David Neuman | Understudy/Swing |
+| Mr. Esmond | Bob Daley | Understudy/Swing |
+| Robert Lemanteur | Robert Riker | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bridesmaid; Ensemble | Bonnie Hinson | Replacement Performer |
+| Bridesmaid; Ensemble; Salade | Kerry McGrath | Replacement Performer |
+| Bridesmaid; Lobster | Roxanna White | Replacement Performer |
+| Caviar; Lorelei Lee | Brenda Holmes | Replacement Performer |
+| Ensemble | Chester Walker | Replacement Performer |
+| Ensemble | Jamie Haskins | Replacement Performer |
+| Ensemble | Karen Jablons | Replacement Performer |
+| Ensemble; Louis Lemanteur | Randy Hugill | Replacement Performer |
+| Ensemble; Maitre D'; Lord Francis Beekman | Paul Eichel | Replacement Performer |
+| Ensemble; Robert Lemanteur; Mr. Esmond | Joe Bratcher | Replacement Performer |
+| George | Bob Daley | Replacement Performer |
+| George | Gregg Harlan | Replacement Performer |
+| Mr. Esmond | Raymond Cox | Replacement Performer |
+| Mrs. Ella Spofford | Bobo Lewis | Replacement Performer |
+| Robert Lemanteur | Wayne Mattson | Replacement Performer |
+| Simone Duval | Gina Ramsel | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Robert Stanley |
+| Music Orchestrations | Don Walker, Philip J Lang |
+| Musical Director | Milton Rosenstock |
+| Vocal Arrangements | Buster Davis, Hugh Martin |
 | assistant conductor | Robert Stanley |
 | composer | Jule Styne |
 | dance music arranger | Jay Thompson |
@@ -524,6 +913,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ernest O Flatt |
+| Director | Robert Moore |
 | choreographer | Ernest O Flatt |
 | director | Robert Moore |
 
@@ -531,6 +922,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Hair styles | Ernest Adler |
+| Lighting Design | John Gleason |
+| Make-up and additional hair styles | Michael Gottfried |
+| Miss Channing\'s hairstyles created | Paul Huntley |
+| Scenic Design | John Conklin |
 | costume designer | Alvin Colt |
 | lighting designer | John Gleason |
 | scenic designer | John Conklin |
@@ -539,6 +936,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jim McCormick, Tract Advertising |
+| Company Manager | David Lawlor, Milton Pollack |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Solters / Sabinson / Roskin Inc. |
+| Press Representative | Milly Schoenbaum |
+| Producer | Lee Guber, Shelly Gross |
 | advertising | Jim McCormick |
 | assistant to general managers | Nancy Simmons |
 | company manager | Milton M Pollack |
@@ -553,6 +956,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Neuman, Jamie Haskins |
+| Production Stage Manager | Ben Kranz, Tom Porter |
+| Stage Manager | George Boyd |
 | assistant stage manager | David Neuman |
 | production stage manager | Tom Porter |
 | stage manager | George Boyd |
@@ -565,6 +971,23 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Men" Dance Supervisor | Robert Tucker |
+| Assistant Property Master | Barry-Robert Molitch |
+| Assistant to Mr. Gleason | Arden Fingerhut |
+| Based on the musical "Gentlemen Prefer Blondes" | Anita Loos |
+| Based on the musical "Gentlemen Prefer Blondes" by | Joseph A Fields |
+| Dance Arrangements | Jay Thompson |
+| Dance Captain | Linda Lee MacArthur, Robert Fitch |
+| Lyrics | Leo Robin |
+| Miss Channing\'s costumes | Bob Mackie, Ray Aghayan |
+| Music | Jule Styne |
+| Music Copying Service | Thomas Brown |
+| New lyrics | Adolph Green, Betty Comden |
+| Orchestra Personnel Manager | Earl Shendell |
+| Photographer | Martha Swope |
+| Produced in association with | Charles Lowe Productions, Inc. |
+| Property Master | Irving Pasternack |
+| Writer | Gail Parent, Kenny Solms |
 | assistant to mr. colt | Ben Benson |
 | assistant to mr. gleason | Judy Binus |
 | bookwriter | Kenny Solms |
@@ -597,14 +1020,13 @@ Subtitled Gentlemen Still Prefer Blondes, it opens with the title character, a h
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

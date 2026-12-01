@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-03-13"
   opening: "1988-03-20"
   closing: "1990-01-27"
 counts:
-  previews: null
+  previews: 9
   performances: 777
   intermissions: 0
 runtime_minutes: null
@@ -135,7 +135,134 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "David Dukes"
+      person_id: "21685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Randall"
+      person_id: "105952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Rubinstein"
+      person_id: "58464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Consul Sharpless; Man #2; Marc"
+      performer: "John Getz"
+      person_id: "57546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Poe"
+      person_id: "93046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Payton Wright"
+      person_id: "86668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge; M. Toulon; Man #1"
+      performer: "George N Martin"
+      person_id: "39171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alec Mapa"
+      person_id: "2394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comrade Chin; Shu Fang; Suzuki"
+      performer: "Lori Tan Chinn"
+      person_id: "68655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Harada"
+      person_id: "5286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in Magazine; Renee; Woman at Party"
+      performer: "Lindsay Frost"
+      person_id: "67853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathryn Layng"
+      person_id: "62649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kurogo"
+      performer: "Jamie H. J. Guan"
+      person_id: "pbp-jamiehjguan"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Helga"
+      performer: "Kathleen Chalfant"
+      person_id: "62449"
+      covers: null
+      start: null
+      end: null
+    - character: "Girl in Magazine; Renee; Woman at Party"
+      performer: "Elizabeth Hess"
+      person_id: "29603"
+      covers: null
+      start: null
+      end: null
+    - character: "M. Toulon"
+      performer: "Tom Klunis"
+      person_id: "105471"
+      covers: null
+      start: null
+      end: null
+    - character: "Renee"
+      performer: "Kathryn Layng"
+      person_id: "62649"
+      covers: null
+      start: null
+      end: null
+    - character: "Comrade Chin; Shu Fang; Song Liling; Suzuki"
+      performer: "Alec Mapa"
+      person_id: "2394"
+      covers: null
+      start: null
+      end: null
+    - character: "Marc; Rene Gallimard"
+      performer: "Richard Poe"
+      person_id: "93046"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -147,8 +274,24 @@ people:
       role: "musical director"
       name: "Lucia Hwong"
       person_id: "69760"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lucia Hwong"
+      person_id: "69760"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Giacomo Puccini"
+      person_id: "40407"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lucia Hwong"
+      person_id: "69760"
     - department: "direction"
       role: "director"
+      name: "John Dexter"
+      person_id: "57270"
+    - department: "direction"
+      role: "Director"
       name: "John Dexter"
       person_id: "57270"
     - department: "design"
@@ -179,10 +322,48 @@ people:
       role: "hair designer"
       name: "Phyllis Della"
       person_id: "90032"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eiko Ishioka"
+      person_id: "28713"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eiko Ishioka"
+      person_id: "28713"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Andy Phillips"
+      person_id: "4894"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Campayno"
+      person_id: "56264"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Duke Durfee"
+      person_id: "pbp-dukedurfee"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "John Dunn"
+      person_id: "57328"
   producers:
     - role: "producer"
       name: "Stuart Ostrow"
       person_id: "101861"
+    - role: "Producer"
+      name: "Stuart Ostrow"
+      person_id: "101861"
+    - role: "Producer"
+      name: "David Geffen"
+      person_id: "21762"
   crew:
     - role: "stage manager"
       name: "Barry Kearsley"
@@ -193,6 +374,18 @@ people:
     - role: "assistant stage manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
+      name: "Barry Kearsley"
+      person_id: "8549"
+    - role: "Assistant Stage Manager"
+      name: "Glen Gardali"
+      person_id: "40919"
+    - role: "Assistant Stage Manager"
+      name: "Jon Krause"
+      person_id: "59039"
   orchestra:
     - instrument: "violin and percussion"
       performer: "Jason Hwang"
@@ -202,7 +395,31 @@ people:
       performer: "Yukio Tsuji"
       person_id: "112341"
       chair: null
-  replacements: []
+    - instrument: "Percussion, Shakuhachi and Guitar"
+      performer: "Yukio Tsuji"
+      person_id: "112341"
+      chair: null
+    - instrument: "Violin and Percussion"
+      performer: "Jason Hwang"
+      person_id: "53136"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael Hammond"
+      person_id: "78746"
+      character: "Consul Sharpless; Man #2; Marc"
+    - role: "Replacement Performer"
+      name: "Catherine Byers"
+      person_id: "15323"
+      character: "Helga"
+    - role: "Replacement Performer"
+      name: "Anita Keal"
+      person_id: "5129"
+      character: "Helga"
+    - role: "Replacement Performer"
+      name: "Francis Jue"
+      person_id: "35027"
+      character: "Song Liling"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1988-03-13"
@@ -831,11 +1048,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -872,7 +1086,8 @@ M. Butterfly is a play by David Henry Hwang. The story is inspired by the opera 
 | Field | Value |
 | --- | --- |
 | Opened | 1988-03-20 |
-| Previewed from | — |
+| Previewed from | 1988-03-13 |
+| Previews | 9 |
 | Closed | 1990-01-27 |
 | Performances | 777 |
 | Intermissions | 0 |
@@ -889,18 +1104,31 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Comrade Chin | Lori Tan Chinn |
+| Comrade Chin; Shu Fang; Suzuki | Lori Tan Chinn |
 | Consul Sharpless | John Getz |
+| Consul Sharpless; Man #2; Marc | John Getz |
+| Girl in Magazine; Renee; Woman at Party | Lindsay Frost |
 | Helga | Kathleen Chalfant |
 | Helga | Rose Gregorio |
 | Judge | George N Martin |
+| Judge; M. Toulon; Man #1 | George N Martin |
 | Kurogo | Chris Odo |
 | Kurogo | Alec Mapa |
 | Kurogo | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Kurogo | Jamie H. J. Guan |
 | M. Toulon | Tom Klunis |
 | Rene Gallimard | John Lithgow |
 | Rene Gallimard | Richard Poe |
 | Renee | Kathryn Layng |
 | Song Liling | BD Wong |
+| Unnamed role | Tony Randall |
+| Unnamed role | David Dukes |
+| Unnamed role | Alec Mapa |
+| Unnamed role | Ann Harada |
+| Unnamed role | John Rubinstein |
+| Unnamed role | Kathryn Layng |
+| Unnamed role | Pamela Payton Wright |
+| Unnamed role | Richard Poe |
 | Woman at Party | Elizabeth Hess |
 | Woman at Party | Lindsay Frost |
 
@@ -908,12 +1136,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Comrade Chin; Shu Fang; Song Liling; Suzuki | Alec Mapa | Understudy/Swing |
+| Girl in Magazine; Renee; Woman at Party | Elizabeth Hess | Understudy/Swing |
+| Helga | Kathleen Chalfant | Understudy/Swing |
+| M. Toulon | Tom Klunis | Understudy/Swing |
+| Marc; Rene Gallimard | Richard Poe | Understudy/Swing |
+| Renee | Kathryn Layng | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Consul Sharpless; Man #2; Marc | Michael Hammond | Replacement Performer |
+| Helga | Catherine Byers | Replacement Performer |
+| Helga | Anita Keal | Replacement Performer |
+| Song Liling | Francis Jue | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Giacomo Puccini, Lucia Hwong |
+| Musical Director | Lucia Hwong |
 | composer (incidental music) | Giacomo Puccini |
 | musical director | Lucia Hwong |
 
@@ -921,12 +1167,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Dexter |
 | director | John Dexter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | John Dunn |
+| Associate Scenic Design | Duke Durfee |
+| Costume Design | Eiko Ishioka |
+| Hair Design | Phyllis Della |
+| Lighting Design | Andy Phillips |
+| Make-Up Design | Joe Campayno |
+| Scenic Design | Eiko Ishioka |
+| Sound Design | Peter Fitzgerald |
 | associate costume designer | John Dunn |
 | associate scenic designer | Durfee |
 | costume designer | Eiko Ishioka |
@@ -939,6 +1194,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | Joseph Harris |
+| General Press Representative | Springer Associates PR |
+| Producer | David Geffen, Stuart Ostrow |
 | advertising | Grey Entertainment & Media |
 | casting | Meg Simon |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -949,6 +1209,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Glen Gardali, Jon Krause |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | Barry Kearsley |
 | assistant stage manager | Glen Gardali |
 | production stage manager | Bob Borod |
 | stage manager | Barry Kearsley |
@@ -957,6 +1220,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Percussion, Shakuhachi and Guitar | Yukio Tsuji |
+| Violin and Percussion | Jason Hwang |
 | percussion, shakuhachi and guitar | Yukio Tsuji |
 | violin and percussion | Jason Hwang |
 
@@ -964,6 +1229,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Live Music Arrangements | Jason Hwang, Yukio Tsuji |
+| Lute | Lucia Hwong |
+| Musical Coordinator | John Miller |
+| Photographer | Joan Marcus |
+| Technical Supervisor | Jeremiah J Harris |
+| Writer | David Henry Hwang |
 | assistant to mr. dexter | Miguel Braganza Jr. |
 | assistant to ms. ishioka | Susan O'Donnell |
 | assistant to phillips | Brian Nason |
@@ -1019,12 +1290,8 @@ In act three, Song reveals himself to the audience as a man, without makeup and 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

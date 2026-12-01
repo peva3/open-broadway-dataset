@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-21"
-  closing: null
+  closing: "1927-01-29"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "Garrick Theatre"
       city: "New York"
       start: "1927-01-21"
-      end: null
+      end: "1927-01-29"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Steele; Mr. Street"
+      performer: "Reginald Barlow"
+      person_id: "92020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk"
+      performer: "Halliam Bosworth"
+      person_id: "42991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge; Manager"
+      performer: "Frederick Bryan"
+      person_id: "36880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Landlady; Lilian"
+      performer: "Joan Storm"
+      person_id: "56029"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +192,15 @@ people:
       role: "director (staging)"
       name: "Sigourney Thayer"
       person_id: "100232"
+    - department: "direction"
+      role: "Staging"
+      name: "Sigourney Thayer"
+      person_id: "100232"
   producers:
     - role: "producer"
+      name: "Alexander McKaig"
+      person_id: "2667"
+    - role: "Producer"
       name: "Alexander McKaig"
       person_id: "2667"
   crew: []
@@ -204,7 +239,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -234,12 +268,13 @@ sources:
 | --- | --- |
 | Opened | 1927-01-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-01-29 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Garrick Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -254,12 +289,16 @@ No pre-Broadway engagement recorded.
 | Buck as a Boy | Edwin Phillips |
 | Buckland Steele | Ralph Morgan |
 | Clerk | Hallam Bosworth |
+| Clerk | Halliam Bosworth |
 | Hon. Timothy Mulvahey | John Washburn |
 | Johnny O'Shay | Elmer Cornell |
 | Judge | Frederick Bryan |
+| Judge; Manager | Frederick Bryan |
+| Landlady; Lilian | Joan Storm |
 | Lilian | Joan Storm |
 | May | Jean Bourdelle |
 | Mr. Steele | Reginald Barlow |
+| Mr. Steele; Mr. Street | Reginald Barlow |
 | Mrs. Steele | Florence Rylander |
 | Odile | Eleanor Griffith |
 | Officer | James Martin |
@@ -274,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sigourney Thayer |
 | director (staging) | Sigourney Thayer |
 
 ## Design
@@ -292,6 +336,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander McKaig |
 | producer | Alexander McKaig |
 
 ## Stage Crew
@@ -306,6 +351,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Gaston |
 | playwright | William Gaston |
 
 ## Box Office
@@ -326,7 +372,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

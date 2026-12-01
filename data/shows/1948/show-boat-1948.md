@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New York City Center"
+    - name: "City Center"
       city: "New York"
       start: "1948-09-19"
       end: "1948-09-19"
@@ -479,6 +479,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rubber Face"
+      performer: "Gordon Alexander"
+      person_id: "41234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "King Brill"
+      person_id: "pbp-kingbrill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Sport"
+      performer: "Robert Fleming"
+      person_id: "94106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dahomey Queen; Sam"
+      performer: "La Verne French"
+      person_id: "64457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cap'n Andy"
+      performer: "Billy House"
+      person_id: "11538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man with guitar"
+      performer: "Albert McCary"
+      person_id: "2165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorman at Trocadero"
+      performer: "Walter Mosby"
+      person_id: "109213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fatima"
+      performer: "Sylvia Myers"
+      person_id: "102695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeb; Pete"
+      performer: "Gerald Prosk"
+      person_id: "39931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barker; Drunk"
+      performer: "Walter Russell"
+      person_id: "109292"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -525,6 +595,12 @@ people:
       person_id: "69975"
   producers:
     - role: "producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - role: "Producer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - role: "Producer"
       name: "Richard Rodgers"
       person_id: "93093"
   crew: []
@@ -587,7 +663,7 @@ sources:
 
 # Show Boat
 
-*Revival musical · opened 19 September 1948 at the New York City Center, New York*
+*Revival musical · opened 19 September 1948 at the City Center, New York*
 
 ## Summary
 
@@ -601,11 +677,12 @@ The musical was first produced in 1927 by Florenz Ziegfeld. The premiere of Show
 | --- | --- |
 | Opened | 1948-09-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-09-19 |
 | Performances | 15 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | New York City Center, New York |
+| Broadway theatre | City Center, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -618,7 +695,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Backwoodsman | Howard Frank |
 | Barker | Walter Russell |
+| Barker; Drunk | Walter Russell |
+| Cap'n Andy | Billy House |
 | Captain Andy | Billy House |
+| Dahomey Queen; Sam | La Verne French |
 | Dancers (Boys) | George Thomas |
 | Dancers (Boys) | Isaiah Clark |
 | Dancers (Boys) | James Fields |
@@ -628,12 +708,16 @@ No pre-Broadway engagement recorded.
 | Dancers (Girls) | Evelyn Pilcher |
 | Dancers (Girls) | Alma Sutton |
 | Dolly | Elaine Hume |
+| Doorman at Trocadero | Walter Mosby |
 | Ellie | Clare Alden |
 | Ethel | Assota Marshall |
+| Fatima | Sylvia Myers |
 | Frank | Sammy White |
 | Gaylord Ravenal | Norwood Smith |
 | Jake | Brill |
+| Jake | King Brill |
 | Jeb | Gerald Prosk |
+| Jeb; Pete | Gerald Prosk |
 | Jim | Seldon Bennett |
 | Joe | William C Smith |
 | Julie | Carol Bruce |
@@ -643,10 +727,13 @@ No pre-Broadway engagement recorded.
 | Landlady | Sarah Floyd |
 | Lottie | Sara Dillon |
 | Magnolia | Pamela Caveness |
+| Man with guitar | Albert McCary |
 | Mother Superior | Lorraine Waldman |
 | Old Lady on the Levee | Ann Lloyd |
+| Old Sport | Robert Fleming |
 | Parthy Ann Hawks | Ruth Gates |
 | Queenie | Helen Dowdy |
+| Rubber Face | Gordon Alexander |
 | Sal | Gloria Smith |
 | Sally | Janet Van Derveer |
 | Sam | La Verne French |
@@ -687,6 +774,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -716,6 +807,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Oscar Hammerstein II, Richard Rodgers |
 | producer | Richard Rodgers |
 
 ## Stage Crew
@@ -730,6 +822,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Edna Ferber |
+| Book | Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Music | Jerome Kern |
 | settings | Howard Bay |
 | source material (based on novel) | Edna Ferber |
 

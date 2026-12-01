@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Valentine"
+      performer: "John Gielgud"
+      person_id: "100351"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,6 +150,10 @@ people:
       role: "director (staging)"
       name: "John Gielgud"
       person_id: "57551"
+    - department: "direction"
+      role: "Staging"
+      name: "John Gielgud"
+      person_id: "100351"
     - department: "design"
       role: "costume designer"
       name: "Jeannetta Cochrane"
@@ -155,10 +166,31 @@ people:
       role: "lighting designer"
       name: "William Conway"
       person_id: "110418"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rex Whistler"
+      person_id: "92338"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeannetta Cochrane"
+      person_id: "54058"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Conway"
+      person_id: "110418"
   producers:
     - role: "producer"
       name: "John C Wilson"
       person_id: "57054"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
+      name: "H.M. Tennent, Ltd."
+      person_id: "pbp-hmtennentltd"
   crew: []
   orchestra: []
   replacements: []
@@ -231,6 +263,7 @@ Love for Love is a Restoration comedy written by English playwright William Cong
 | --- | --- |
 | Opened | 1947-05-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-07-05 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -261,12 +294,17 @@ No pre-Broadway engagement recorded.
 | Sir Sampson Legend | Malcolm Keen |
 | Tattle | Cyril Ritchard |
 | Valentine | John Gielgud |
+| Valentine | John Gielgud |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -276,12 +314,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Gielgud |
 | director (staging) | John Gielgud |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jeannetta Cochrane |
+| Lighting Design | William Conway |
+| Scenic Design | Rex Whistler |
 | costume designer | Jeannetta Cochrane |
 | lighting designer | William Conway |
 | scenic designer | Rex Whistler |
@@ -290,6 +332,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | H.M. Tennent, Ltd., John C Wilson, The Theatre Guild |
 | producer | John C Wilson |
 
 ## Stage Crew
@@ -304,6 +347,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Congreve |
 | playwright | William Congreve |
 
 ## Box Office

@@ -143,8 +143,16 @@ people:
       role: "composer"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Musical Conductor"
+      name: "Frank Weisberg"
+      person_id: "pbp-frankweisberg"
     - department: "direction"
       role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Director"
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
@@ -155,6 +163,22 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Miss Anderson\\'s hair style"
+      name: "Eugene Orosz"
+      person_id: "pbp-eugeneorosz"
   producers:
     - role: "associate producer"
       name: "Lyn Austin"
@@ -162,11 +186,26 @@ people:
     - role: "producer"
       name: "Oliver Smith"
       person_id: "85993"
+    - role: "Producer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Associate Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
   crew:
     - role: "stage manager"
       name: "Elliot Martin"
       person_id: "30057"
     - role: "assistant stage manager"
+      name: "Paul Bertelsen"
+      person_id: "87459"
+    - role: "Stage Manager"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Assistant Stage Manager"
       name: "Paul Bertelsen"
       person_id: "87459"
   orchestra: []
@@ -232,6 +271,7 @@ sources:
 | --- | --- |
 | Opened | 1953-12-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-02-13 |
 | Performances | 55 |
 | Intermissions | 0 |
@@ -269,22 +309,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Conductor | Frank Weisberg |
 | composer | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Peggy Clark |
+| Miss Anderson\'s hair style | Eugene Orosz |
+| Scenic Design | Oliver Smith |
 | costume designer | Noel Taylor |
 | lighting designer | Peggy Clark |
 
@@ -292,6 +342,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Lyn Austin |
+| Business Manager | Victor Samrock |
+| Company Manager | Charles Strakosch, George Oshrin |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | Oliver Smith, The Playwrights' Company |
 | associate producer | Lyn Austin |
 | business manager | Victor Samrock |
 | company manager | Charles Strakosch |
@@ -302,6 +357,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Paul Bertelsen |
+| Stage Manager | Elliot Martin |
 | assistant stage manager | Paul Bertelsen |
 | stage manager | Elliot Martin |
 
@@ -313,6 +370,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Paul Bowles |
+| Writer | Jane Bowles |
 | playwright | Jane Bowles |
 | production assistant to oliver smith | Adrian Moore |
 | theatre owner / operator | The Shubert Organization |

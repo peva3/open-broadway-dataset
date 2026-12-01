@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-12-23"
   opening: "1973-01-04"
   closing: "1973-02-10"
 counts:
-  previews: null
+  previews: 13
   performances: 44
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1973-01-04"
       end: "1973-02-10"
@@ -191,12 +191,83 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sergeant Tinley"
+      performer: "David Leary"
+      person_id: "21972"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bessie Burgess; Mrs. Gogan"
+      performer: "Paddy Croft"
+      person_id: "86545"
+      covers: null
+      start: null
+      end: null
+    - character: "Bartender; Corporal Stoddart"
+      performer: "Frank Dwyer"
+      person_id: "35407"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Flynn"
+      performer: "Ray Fry"
+      person_id: "91512"
+      covers: null
+      start: null
+      end: null
+    - character: "A Woman; Rosie Redmond"
+      performer: "Murrell Gehman"
+      person_id: "83074"
+      covers: null
+      start: null
+      end: null
+    - character: "Mollser; Nora Clitheroe"
+      performer: "Caroline Kava"
+      person_id: "14923"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack Clitheroe"
+      performer: "David Leary"
+      person_id: "21972"
+      covers: null
+      start: null
+      end: null
+    - character: "Capt. Brennan"
+      performer: "Everett McGill"
+      person_id: "33071"
+      covers: null
+      start: null
+      end: null
+    - character: "The Young Covey"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      covers: null
+      start: null
+      end: null
+    - character: "Fluther Good"
+      performer: "Robert Symonds"
+      person_id: "94863"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieut. Langon; Sergeant Tinley"
+      performer: "Jimmie Ray Weeks"
+      person_id: "55624"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "John Duffy"
+      person_id: "57323"
+    - department: "music"
+      role: "Incidental Music"
       name: "John Duffy"
       person_id: "57323"
     - department: "direction"
@@ -207,6 +278,18 @@ people:
       role: "assistant to the director"
       name: "John Beary"
       person_id: "56871"
+    - department: "direction"
+      role: "Vocal Director"
+      name: "Cathy MacDonald"
+      person_id: "15523"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Lincoln Center Public Relations Director"
+      name: "Susan Bloch"
+      person_id: "102039"
     - department: "design"
       role: "costume designer"
       name: "Carrie F Robbins"
@@ -227,10 +310,37 @@ people:
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jim Sullivan"
+      person_id: "55570"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Jim Sullivan"
+      person_id: "55570"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "stage manager"
       name: "Barbara Mae Phillips"
@@ -241,6 +351,15 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "Production Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
   orchestra: []
   replacements: []
 box_office:
@@ -272,11 +391,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -299,7 +415,7 @@ sources:
 
 # The Plough and the Stars
 
-*Revival play · opened 04 January 1973 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 04 January 1973 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -311,12 +427,13 @@ It is the third play of O'Casey's well-known "Dublin Trilogy" – the other two 
 | Field | Value |
 | --- | --- |
 | Opened | 1973-01-04 |
-| Previewed from | — |
+| Previewed from | 1972-12-23 |
+| Previews | 13 |
 | Closed | 1973-02-10 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -348,6 +465,7 @@ No pre-Broadway engagement recorded.
 | Peter Flynn | Ray Fry |
 | Rosie Redmond | Lee Lawson |
 | Sergeant Tinley | David H Leary |
+| Sergeant Tinley | David Leary |
 | The Figure in The Window | Michael Clarke Laurence |
 | The Young Covey | Kevin Conway |
 
@@ -355,18 +473,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Woman; Rosie Redmond | Murrell Gehman | Understudy/Swing |
+| Bartender; Corporal Stoddart | Frank Dwyer | Understudy/Swing |
+| Bessie Burgess; Mrs. Gogan | Paddy Croft | Understudy/Swing |
+| Capt. Brennan | Everett McGill | Understudy/Swing |
+| Fluther Good | Robert Symonds | Understudy/Swing |
+| Jack Clitheroe | David Leary | Understudy/Swing |
+| Lieut. Langon; Sergeant Tinley | Jimmie Ray Weeks | Understudy/Swing |
+| Mollser; Nora Clitheroe | Caroline Kava | Understudy/Swing |
+| Peter Flynn | Ray Fry | Understudy/Swing |
+| The Young Covey | Robert Phalen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | John Duffy |
 | composer (incidental music) | John Duffy |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Sullivan |
+| Lincoln Center Public Relations Director | Susan Bloch |
+| Vocal Director | Cathy MacDonald |
 | assistant to the director | John Beary |
 | director | Daniel Sullivan |
 
@@ -374,6 +511,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Hair Design | Jim Sullivan |
+| Lighting Design | John Gleason |
+| Make-Up Design | Jim Sullivan |
+| Scenic Design | Douglas W Schmidt |
+| Sound Design | Gary Harris |
 | costume designer | Carrie F Robbins |
 | lighting designer | John Gleason |
 | make-up designer | Jim Sullivan |
@@ -384,6 +527,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
+| Casting | Frederick Brahms |
+| General Manager | Alan Mandell |
+| Producer | Lincoln Center Theater |
 | advertising | Hy Jacobs |
 | general manager | Alan Mandell |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -392,6 +539,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Bruce A Hoover |
+| Production Stage Manager | Patrick Horrigan |
+| Stage Manager | Barbara Mae Phillips |
 | production manager | Bruce Hoover |
 | production stage manager | Patrick Horrigan |
 | stage manager | Barbara Mae Phillips |
@@ -404,6 +554,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialogue Consultant | Michael Clarke Laurence |
+| Lincoln Center Public Relations Assistant | Norman J F Lombino |
+| Lincoln Center Public Relations Associates | William Schelble |
+| Music Arrangements | John Duffy |
+| Photographer | Martha Swope |
+| Production Assistant | Jane E Neufeld |
+| Production Supervisor | Frank Bayer |
+| Writer | Sean O'Casey |
 | assistant to miss robbins | David James |
 | assistant to mr. schmidt | Paul Zalon |
 | playwright | Sean O'Casey |
@@ -429,15 +587,13 @@ The first two acts take place in November 1915, looking forward to the liberatio
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

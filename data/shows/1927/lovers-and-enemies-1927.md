@@ -100,6 +100,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nicolai Ivanovich"
+      performer: "Leo Bulgakov"
+      person_id: "66044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pavel"
+      performer: "Albert J Carroll"
+      person_id: "2123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Zankowsky"
+      performer: "Otto Hulett"
+      person_id: "86355"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,10 +129,17 @@ people:
       role: "director (staging)"
       name: "Agnes Morgan"
       person_id: "1355"
+    - department: "direction"
+      role: "Staging"
+      name: "Agnes Morgan"
+      person_id: "1355"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Grand Street Follies Company"
+      person_id: "pbp-grandstreetfolliescompany"
   crew: []
   orchestra: []
   replacements: []
@@ -178,6 +206,7 @@ sources:
 | --- | --- |
 | Opened | 1927-09-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -195,10 +224,13 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Dasha | Lily Lubell |
 | Irina | Joanna Roos |
+| Lieutenant Zankowsky | Otto Hulett |
 | Lieutenant Zankowsky | Otto Hulicius |
+| Nicolai Ivanovich | Leo Bulgakov |
 | Nicolai Ivanovich | Leo N Bulgakov |
 | Olga | Eva Condon |
 | Pavel | Albert Carroll |
+| Pavel | Albert J Carroll |
 | Peter | Marc Loebell |
 | Serge Karnovich | John Francis Roche |
 | Valentina | Esther Mitchell |
@@ -210,6 +242,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +254,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Agnes Morgan |
 | director (staging) | Agnes Morgan |
 
 ## Design
@@ -228,6 +265,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Grand Street Follies Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -242,6 +280,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Madame Strindberg |
+| Writer | Artzybashell |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

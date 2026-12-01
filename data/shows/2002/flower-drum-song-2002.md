@@ -10,7 +10,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-09-23"
   opening: "2002-10-17"
   closing: "2003-03-16"
 counts:
@@ -199,7 +199,106 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Chin"
+      performer: "Alvin Y+F Ing"
+      person_id: "4113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eric YL Chan"
+      person_id: "31290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ericka Hunter Yang"
+      person_id: "pbp-erickahunteryang"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Chin; Wang"
+      performer: "Raul Aranas"
+      person_id: "91444"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Susan Ancheta"
+      person_id: "102022"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Robert Tatad"
+      person_id: "94880"
+      covers: null
+      start: null
+      end: null
+    - character: "Ta"
+      performer: "Hoon Lee"
+      person_id: "47216"
+      covers: null
+      start: null
+      end: null
+    - character: "Ta"
+      performer: "Rich Ceraulo"
+      person_id: "92434"
+      covers: null
+      start: null
+      end: null
+    - character: "Chin"
+      performer: "Eric YL Chan"
+      person_id: "31290"
+      covers: null
+      start: null
+      end: null
+    - character: "Chao"
+      performer: "Marcus Choi"
+      person_id: "72220"
+      covers: null
+      start: null
+      end: null
+    - character: "Mei-Li"
+      performer: "Ma Anne Dionisio"
+      person_id: "70905"
+      covers: null
+      start: null
+      end: null
+    - character: "Linda Low"
+      performer: "Emily Hsu"
+      person_id: "30721"
+      covers: null
+      start: null
+      end: null
+    - character: "Ta"
+      performer: "Telly Leung"
+      person_id: "103383"
+      covers: null
+      start: null
+      end: null
+    - character: "Harvard"
+      performer: "Marc Oka"
+      person_id: "72035"
+      covers: null
+      start: null
+      end: null
+    - character: "Mei-Li"
+      performer: "Yuka Takara"
+      person_id: "112337"
+      covers: null
+      start: null
+      end: null
+    - character: "Madam Liang"
+      performer: "Kim Varhola"
+      person_id: "63828"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -223,6 +322,30 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Music Director"
+      name: "David Evans"
+      person_id: "21713"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Evans"
+      person_id: "21713"
+    - department: "music"
+      role: "Conductor"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "David Chase"
+      person_id: "21615"
     - department: "direction"
       role: "associate choreographer"
       name: "Darlene Wilson"
@@ -235,6 +358,30 @@ people:
       role: "associate director"
       name: "Tom Kosis"
       person_id: "105474"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Longbottom"
+      person_id: "94441"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Longbottom"
+      person_id: "94441"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tom Kosis"
+      person_id: "105474"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Darlene Wilson"
+      person_id: "21300"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Marc Oka"
+      person_id: "72035"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Lauren Doll"
+      person_id: "65066"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -283,6 +430,70 @@ people:
       role: "associate costume designer"
       name: "Scott Traugott"
       person_id: "99074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Robert F Wolin"
+      person_id: "94082"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Philip Heckman"
+      person_id: "89741"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Mario Martines"
+      person_id: "73931"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Brad Gyorgak"
+      person_id: "12569"
+    - department: "design"
+      role: "Assistant Wig Designer"
+      name: "Richard Orton"
+      person_id: "93027"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -296,6 +507,60 @@ people:
     - role: "producer"
       name: "Marcia Roberts"
       person_id: "72183"
+    - role: "Producer"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
+    - role: "Producer"
+      name: "Michael Jenkins"
+      person_id: "pbp-michaeljenkins"
+    - role: "Producer"
+      name: "Waxman Williams Entertainment"
+      person_id: "pbp-waxmanwilliamsentertainment"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - role: "Producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+    - role: "Co-Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Co-Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Co-Producer"
+      name: "Judith Resnick"
+      person_id: "60725"
+    - role: "Co-Producer"
+      name: "Robert Dragotta"
+      person_id: "94000"
+    - role: "Co-Producer"
+      name: "Temple Gill"
+      person_id: "pbp-templegill"
+    - role: "Co-Producer"
+      name: "Marcia Roberts"
+      person_id: "72183"
+    - role: "Co-Producer"
+      name: "Dramatic Forces"
+      person_id: "pbp-dramaticforces"
+    - role: "Co-Producer"
+      name: "Kelpie Arts"
+      person_id: "pbp-kelpiearts"
+    - role: "Associate Producer"
+      name: "Dallas Summer Musicals"
+      person_id: "20560"
+    - role: "Associate Producer"
+      name: "Brian Brolly"
+      person_id: "pbp-brianbrolly"
+    - role: "Associate Producer"
+      name: "Alice Chebba Walsh"
+      person_id: "3197"
+    - role: "Associate Producer"
+      name: "Ernest De Leon Escaler"
+      person_id: "pbp-ernestdeleonescaler"
   crew:
     - role: "production stage manager"
       name: "Perry Cline"
@@ -303,6 +568,18 @@ people:
     - role: "stage manager"
       name: "Rebecca C Monroe"
       person_id: "91855"
+    - role: "Stage Manager"
+      name: "Tom Kosis"
+      person_id: "105474"
+    - role: "Production Stage Manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "First Assistant Stage Manager"
+      name: "Rebecca C Monroe"
+      person_id: "91855"
+    - role: "Sub. Stage Manager"
+      name: "Ilyse Bosch"
+      person_id: "48170"
   orchestra:
     - instrument: "guitar/pipa"
       performer: "Andrew Schwartz"
@@ -356,7 +633,91 @@ people:
       performer: "Stu Satalof"
       person_id: "101802"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "David Evans"
+      person_id: "21713"
+      chair: null
+    - instrument: "Bass"
+      performer: "Louis Bruno"
+      person_id: "69008"
+      chair: null
+    - instrument: "Cello/Erhu"
+      performer: "Clay C Ruede"
+      person_id: "18892"
+      chair: null
+    - instrument: "Drums"
+      performer: "Raymond Grappone"
+      person_id: "91709"
+      chair: null
+    - instrument: "Flutes/Bamboo Flutes/Dizi"
+      performer: "Janet Axelrod"
+      person_id: "pbp-janetaxelrod"
+      chair: null
+    - instrument: "Guitar/Pipa"
+      performer: "Andrew Schwartz"
+      person_id: "4794"
+      chair: null
+    - instrument: "Horn"
+      performer: "Russell Rizner"
+      person_id: "96994"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Howard Joines"
+      person_id: "47447"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Christian Jaudes"
+      person_id: "17826"
+      chair: null
+    - instrument: "Viola/Violin"
+      performer: "Julius Rene Wirth"
+      person_id: "61353"
+      chair: null
+    - instrument: "Violin"
+      performer: "Claire Chan"
+      person_id: "18337"
+      chair: null
+    - instrument: "Violin/Mandolin"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ronald Jannelli"
+      person_id: "95771"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Chuck Wilson"
+      person_id: "18236"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Daniel May"
+      person_id: "21001"
+      character: "Harvard"
+    - role: "Replacement Performer"
+      name: "Bobby Pestka"
+      person_id: "12320"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sally Hong"
+      person_id: "pbp-sallyhong"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Hoon Lee"
+      person_id: "47216"
+      character: "Wang"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-09-29"
@@ -555,11 +916,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -599,7 +958,8 @@ After the release of the 1961 film version, the musical was rarely produced, as 
 | Field | Value |
 | --- | --- |
 | Opened | 2002-10-17 |
-| Previewed from | — |
+| Previewed from | 2002-09-23 |
+| Previews | unknown |
 | Closed | 2003-03-16 |
 | Performances | 169 |
 | Intermissions | 1 |
@@ -617,11 +977,13 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Chao | Hoon Lee |
 | Chin | Alvin Ing |
+| Chin | Alvin Y+F Ing |
 | Ensemble | Telly Leung |
 | Ensemble | Yuka Takara |
 | Ensemble | Daniel May |
 | Ensemble | Emily Hsu |
 | Ensemble | Eric Chan |
+| Ensemble | Eric YL Chan |
 | Ensemble | Ericka Yang |
 | Ensemble | J Elaine Marcos |
 | Ensemble | Kim Varhola |
@@ -630,6 +992,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Marc Oka |
 | Ensemble | Marcus Choi |
 | Ensemble | Rich Ceraulo |
+| Ensemble | Ericka Hunter Yang |
 | Harvard | Allen Liu |
 | Linda Low | Sandra Allen |
 | Madam Liang | Jodi Long |
@@ -644,12 +1007,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chao | Marcus Choi | Understudy/Swing |
+| Chin | Eric YL Chan | Understudy/Swing |
+| Chin; Wang | Raul Aranas | Understudy/Swing |
+| Harvard | Marc Oka | Understudy/Swing |
+| Linda Low | Emily Hsu | Understudy/Swing |
+| Madam Liang | Kim Varhola | Understudy/Swing |
+| Mei-Li | Yuka Takara | Understudy/Swing |
+| Mei-Li | Ma Anne Dionisio | Understudy/Swing |
+| Swing | Susan Ancheta | Understudy/Swing |
+| Swing | Robert Tatad | Understudy/Swing |
+| Ta | Telly Leung | Understudy/Swing |
+| Ta | Hoon Lee | Understudy/Swing |
+| Ta | Rich Ceraulo | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Harvard | Daniel May | Replacement Performer |
+| Swing | Bobby Pestka | Replacement Performer |
+| Swing | Sally Hong | Replacement Performer |
+| Wang | Hoon Lee | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | David Evans |
+| Composer | Richard Rodgers |
+| Conductor | David Chase |
+| Music Director | David Evans |
+| Orchestrations | Don Sebesky |
+| Vocal Arrangements | David Chase |
 | associate conductor | David Evans |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
@@ -660,6 +1052,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Marc Oka |
+| Associate Choreographer | Darlene Wilson |
+| Associate Director | Tom Kosis |
+| Choreographer | Robert Longbottom |
+| Director | Robert Longbottom |
+| Marketing Director | Lauren Doll |
 | associate choreographer | Darlene Wilson |
 | associate director | Tom Kosis |
 | director | Robert Longbottom |
@@ -668,6 +1066,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Mario Martines, Philip Heckman, Robert J Martin |
+| Assistant Lighting Designer | Daniel L. Walker, Jeffrey Whitsett |
+| Assistant Scenic Designer | Robert F Wolin |
+| Assistant Sound Designer | Brad Gyorgak |
+| Assistant Wig Designer | Richard Orton |
+| Associate Costume Designer | Scott Traugott |
+| Associate Scenic Designer | Atkin Pace |
+| Costume Design | Gregg Barnes |
+| Hair Design | David Brian Brown |
+| Lighting Design | Natasha Katz |
+| Make-Up Design | Randy Houston Mercer |
+| Scenic Design | Robin Wagner |
+| Sound Design | ACME Sound Partners |
 | assistant costume designer | Mario Martines |
 | assistant lighting designer | Jeffrey Whitsett |
 | assistant scenic designer | Robert F Wolin |
@@ -685,6 +1096,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Rachel M Tischler |
+| Associate Producer | Alice Chebba Walsh, Brian Brolly, Dallas Summer Musicals, Ernest De Leon Escaler |
+| Casting | Amy Lieberman, The TRC Company |
+| Co-Producer | Dramatic Forces, Judith Resnick, Kelpie Arts, Marcia Roberts, Robert Dragotta, Robert G Bartner, Stephanie P McClelland, Temple Gill |
+| Company Manager | David Calhoun |
+| Development Casting | Johnson Liff Associates |
+| General Manager | Maggie Edelman, Nina Lannan Associates |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | TMG - The Marketing Group |
+| Press Representative | Adrian Bryan Brown, Jim Byk, Martine Sainvil, Susanne Tighe |
+| Producer | Benjamin Mordecai, Center Theatre Group, Charles Dillingham, Gordon Davidson, Michael Jenkins, Waxman Williams Entertainment |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Rachel M Tischler |
 | associate producer | Alice Chebba Walsh |
@@ -702,6 +1125,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| First Assistant Stage Manager | Rebecca C Monroe |
+| Production Stage Manager | Perry Cline |
+| Stage Manager | Tom Kosis |
+| Sub. Stage Manager | Ilyse Bosch |
 | production stage manager | Perry Cline |
 | stage manager | Rebecca C Monroe |
 
@@ -709,6 +1136,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Louis Bruno |
+| Cello/Erhu | Clay C Ruede |
+| Drums | Raymond Grappone |
+| Flutes/Bamboo Flutes/Dizi | Janet Axelrod |
+| Guitar/Pipa | Andrew Schwartz |
+| Horn | Russell Rizner |
+| Keyboards | David Evans |
+| Percussion | Howard Joines |
+| Trombone | Jack Schatz |
+| Trumpet | Christian Jaudes, Stu Satalof |
+| Viola/Violin | Julius Rene Wirth |
+| Violin | Claire Chan |
+| Violin/Mandolin | Mineko Yajima |
+| Woodwinds | Chuck Wilson, Rick Heckman, Ronald Jannelli |
 | bass | Lou Bruno |
 | cello/erhu | Clay C Ruede |
 | drums | Raymond Grappone |
@@ -727,6 +1168,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | C Y Lee |
+| Based on the Original Book by | Joseph A Fields, Oscar Hammerstein II |
+| Book | David Henry Hwang |
+| By Arrangement with | The Rodgers &amp; Hammerstein Organization |
+| Chinese Opera Consultant | Jamie H. J. Guan |
+| Dance Arrangements | David Chase |
+| Dance Captain | Marc Oka |
+| Lyrics | Oscar Hammerstein II |
+| Music Adaptation and Supervision | David Chase |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | Seymour Red Press |
+| Photographer | Joan Marcus |
+| Produced in Association with | Lexington Entertainment Group, Singapore Repertory Theatre |
+| Rehearsal Pianist | James Valcq |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Arthur P Siccardi, Theatrical Services, Inc. |
 | assistant dance captain | Susan Ancheta |
 | assistant to mr hwang | Cheryl Matson |
 | assistant to mr. barnes | Sky Switser |
@@ -778,13 +1235,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -13,8 +13,8 @@ dates:
   opening: "2015-07-07"
   closing: "2015-08-16"
 counts:
-  previews: null
-  performances: 0
+  previews: 7
+  performances: 41
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -44,6 +44,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Penn &amp; Teller"
+      person_id: "pbp-pennampteller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Georgie Bernasek"
+      person_id: "pbp-georgiebernasek"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -52,6 +66,26 @@ people:
       role: "director"
       name: "John Rando"
       person_id: "58401"
+    - department: "direction"
+      role: "Director"
+      name: "John Rando"
+      person_id: "58401"
+    - department: "direction"
+      role: "Director of Covert Activities"
+      name: "Nathan Santucci"
+      person_id: "pbp-nathansantucci"
+    - department: "direction"
+      role: "Assistant Director of Covert Activities"
+      name: "Ezekiel Zabrowski"
+      person_id: "pbp-ezekielzabrowski"
+    - department: "direction"
+      role: "Assistant Director of Covert Activities"
+      name: "Michael Buyer"
+      person_id: "pbp-michaelbuyer"
+    - department: "direction"
+      role: "Assistant Director of Covert Activities"
+      name: "Kurtis Gierer"
+      person_id: "pbp-kurtisgierer"
     - department: "design"
       role: "scenic designer"
       name: "Daniel Conway"
@@ -68,6 +102,26 @@ people:
       role: "sound designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Daniel Conway"
+      person_id: "20881"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jeremy W Foil"
+      person_id: "54761"
   producers:
     - role: "producer (in association with)"
       name: "Glenn S Alai"
@@ -75,7 +129,28 @@ people:
     - role: "producer"
       name: "Tom Viertel"
       person_id: "105659"
-  crew: []
+    - role: "Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "Jason Van Eman"
+      person_id: "pbp-jasonvaneman"
+    - role: "Producer"
+      name: "Ben McConley"
+      person_id: "pbp-benmcconley"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Kathleen Burton Boyette"
+      person_id: "pbp-kathleenburtonboyette"
   orchestra: []
   replacements: []
 box_office:
@@ -142,7 +217,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -170,8 +244,9 @@ sources:
 | --- | --- |
 | Opened | 2015-07-07 |
 | Previewed from | 2015-07-07 |
+| Previews | 7 |
 | Closed | 2015-08-16 |
-| Performances | unknown |
+| Performances | 41 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Marquis Theatre, New York |
@@ -187,12 +262,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Penn Jillette |
+| Performer | Penn &amp; Teller |
+| Showgirl | Georgie Bernasek |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -202,12 +283,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director of Covert Activities | Ezekiel Zabrowski, Kurtis Gierer, Michael Buyer |
+| Director | John Rando |
+| Director of Covert Activities | Nathan Santucci |
 | director | John Rando |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Jeremy W Foil |
+| Associate Lighting Designer | Ken Wills |
+| Lighting Design | Jeff Croiter |
+| Scenic Design | Daniel Conway |
+| Sound Design | Peter Fitzgerald |
 | associate lighting designer | Kenneth Wills |
 | lighting designer | Jeff Croiter |
 | scenic designer | Daniel Conway |
@@ -217,13 +306,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jaime F. Totti |
+| Company Manager | Sammy Ledbetter |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
+| Producer | Ben McConley, Jason Van Eman, Marc Routh, Richard Frankel, Steven Baruch, Tom Viertel |
 | general manager | Joe Watson |
 | producer | Tom Viertel |
 | producer (in association with) | Glenn S Alai |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Kathleen Burton Boyette |
 
 ## Orchestra
 
@@ -231,7 +328,17 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Consultant | Donald Sanders |
+| Digital Outreach & Website | ARTHOUSE |
+| General Management | FGTM, Joe Watson |
+| Magic Consultant | Johnny Thompson |
+| Music Direction | Mike Jones |
+| Pianist | Mike Jones |
+| Produced in association with | Glenn S Alai |
+| Production Coordinator | Robert P. Libbon |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Box Office
 
@@ -266,7 +373,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

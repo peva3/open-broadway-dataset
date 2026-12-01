@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-11-15"
-  closing: null
+  closing: "1932-12-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1932-11-15"
-      end: null
+      end: "1932-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -254,12 +254,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Blondie"
+      performer: "Fannie Bourke"
+      person_id: "33406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katie; Mrs. Haron"
+      performer: "Kathleen Comegys"
+      person_id: "62455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honey Rogers"
+      performer: "Elisha Cook"
+      person_id: "29451"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Theresa Helburn"
+      person_id: "104241"
     - department: "design"
       role: "scenic designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Scenic Design"
       name: "Cleon Throckmorton"
       person_id: "19001"
   producers:
@@ -269,6 +298,15 @@ people:
     - role: "producer"
       name: "Martin Beck"
       person_id: "75214"
+    - role: "Associated Producer"
+      name: "Theresa Helburn"
+      person_id: "104241"
+    - role: "Producer"
+      name: "Martin Beck"
+      person_id: "75214"
+    - role: "Associated Producer"
+      name: "Lawrence Langner"
+      person_id: "65337"
   crew: []
   orchestra: []
   replacements: []
@@ -305,7 +343,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -335,12 +372,13 @@ sources:
 | --- | --- |
 | Opened | 1932-11-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-12-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -353,14 +391,17 @@ No pre-Broadway engagement recorded.
 | Becky | Kathryn McClure |
 | Bee | Henrietta Kaye |
 | Blondie | Fan Bourke |
+| Blondie | Fannie Bourke |
 | Booboo | Harry D Southard |
 | Don Ellis | Humphrey Bogart |
 | Elizabeth Cose | Lily Cahill |
 | Eve Haron | June Walker |
 | Flaggerty | Arling Alcine |
 | Guard | Russell Thayer |
+| Honey Rogers | Elisha Cook |
 | Honey Rogers | Elisha Cook Jr. |
 | Judge Halman | Thurston Hall |
+| Katie; Mrs. Haron | Kathleen Comegys |
 | Lil | Jean MacIntyre |
 | Lottie | Florence Heller |
 | Louis | Elia Kazan |
@@ -389,24 +430,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Theresa Helburn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Lawrence Langner, Theresa Helburn |
+| Producer | Martin Beck |
 | producer | Martin Beck |
 | producer (in association with) | Lawrence Langner |
 
@@ -422,6 +472,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rose Albert Porter |
 | playwright | Rose Albert Porter |
 
 ## Box Office
@@ -442,7 +493,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

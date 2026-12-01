@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1949-01-12"
       end: "1949-01-15"
@@ -101,6 +101,10 @@ people:
       role: "director (staging)"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "direction"
+      role: "Staging"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -109,10 +113,25 @@ people:
       role: "costume designer"
       name: "Forrest Thayer"
       person_id: "34450"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Forrest Thayer"
+      person_id: "34450"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew: []
   orchestra: []
   replacements: []
@@ -170,7 +189,7 @@ sources:
 
 # The Smile of the World
 
-*Original play · opened 12 January 1949 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 12 January 1949 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -178,11 +197,12 @@ sources:
 | --- | --- |
 | Opened | 1949-01-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-01-15 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -209,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -217,12 +241,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Garson Kanin |
 | director (staging) | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Forrest Thayer |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Forrest Thayer |
 | scenic designer | Donald Oenslager |
 
@@ -230,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Playwrights' Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -244,6 +273,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Garson Kanin |
 | playwright | Garson Kanin |
 
 ## Box Office

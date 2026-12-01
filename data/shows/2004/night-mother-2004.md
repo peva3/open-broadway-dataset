@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-10-22"
   opening: "2004-11-14"
   closing: "2005-01-09"
 counts:
-  previews: null
+  previews: 26
   performances: 65
   intermissions: 0
 runtime_minutes: null
@@ -58,12 +58,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Thelma Cates"
+      performer: "Barbara Eda Young"
+      person_id: "8204"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessie Cates"
+      performer: "Julia Gibson"
+      person_id: "60953"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Director"
       name: "Michael Mayer"
       person_id: "78949"
     - department: "design"
@@ -98,10 +114,80 @@ people:
       role: "associate costume designer"
       name: "Tracy Christensen"
       person_id: "106065"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Neil Patel"
+      person_id: "84157"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "David Barber"
+      person_id: "21519"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Charles Pennebaker"
+      person_id: "16828"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "producer"
       name: "Cheryl Wiesenfeld"
       person_id: "17520"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "Producer"
+      name: "Harbor Entertainment"
+      person_id: "pbp-harborentertainment"
+    - role: "Producer"
+      name: "East of Doheny"
+      person_id: "pbp-eastofdoheny"
+    - role: "Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Producer"
+      name: "Amanda Dubois"
+      person_id: "pbp-amandadubois"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Hal Goldberg"
+      person_id: "42891"
+    - role: "Producer"
+      name: "Cheryl Wiesenfeld"
+      person_id: "17520"
+    - role: "Producer"
+      name: "Jerry Meyer"
+      person_id: "54990"
   crew:
     - role: "stage manager"
       name: "Heather Cousens"
@@ -109,6 +195,15 @@ people:
     - role: "production manager"
       name: "Kai Brothers"
       person_id: "61690"
+    - role: "Production Manager"
+      name: "Kai Brothers"
+      person_id: "61690"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Heather Cousens"
+      person_id: "44851"
   orchestra: []
   replacements: []
 box_office:
@@ -199,11 +294,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -240,7 +332,8 @@ The play is about a daughter, Jessie, and her mother, Thelma. It begins with Jes
 | Field | Value |
 | --- | --- |
 | Opened | 2004-11-14 |
-| Previewed from | — |
+| Previewed from | 2004-10-22 |
+| Previews | 26 |
 | Closed | 2005-01-09 |
 | Performances | 65 |
 | Intermissions | 0 |
@@ -265,7 +358,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jessie Cates | Julia Gibson | Understudy/Swing |
+| Thelma Cates | Barbara Eda Young | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -275,12 +375,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Mayer |
 | director | Michael Mayer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Tracy Christensen |
+| Associate Lighting Designer | Charles Pennebaker |
+| Associate Set Designer | David Barber, Timothy R Mackabee |
+| Associate Sound Designer | Tony Smolenski IV |
+| Costume Design | Michael Krass |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | Neil Patel |
+| Sound Design | Dan Moses Schreier |
+| Wig Design | Paul Huntley |
 | associate costume designer | Tracy Christensen |
 | associate lighting designer | Charles Pennebaker |
 | associate scenic designer | Timothy R Mackabee |
@@ -294,6 +404,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jim Carnahan |
+| Company Manager | Cheryl Dennis |
+| General Manager | Roy Gabay |
+| Marketing | The Araca Group |
+| Press Representative | Amy Jacobs, Aperture Public Relations, Chris Boneau, Juliana Hannett |
+| Producer | Amanda Dubois, Cheryl Wiesenfeld, East of Doheny, Fox Theatricals, Hal Goldberg, Harbor Entertainment, Jerry Meyer, Ruth Hendel, Terry Schnuck, The Araca Group |
 | advertising | Inc. Spotco |
 | company manager | Cheryl Dennis |
 | general manager | Roy Gabay |
@@ -306,6 +423,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Kai Brothers |
+| Production Stage Manager | James Harker |
+| Stage Manager | Heather Cousens |
 | production manager | Kai Brothers |
 | stage manager | Heather Cousens |
 
@@ -317,6 +437,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Photographer | Joan Marcus |
+| Playwright | Marsha Norman |
 | dialect coach | Deborah Hecht |
 | playwright | Marsha Norman |
 | production photographer | Joan Marcus |
@@ -355,14 +478,10 @@ By the end of the evening, Thelma concludes that she has never really known her 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

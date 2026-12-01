@@ -13,8 +13,8 @@ dates:
   opening: "2013-04-16"
   closing: "2013-05-05"
 counts:
-  previews: null
-  performances: 0
+  previews: 1
+  performances: 14
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -58,6 +58,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Keyboard/Vocals"
+      performer: "Felix Cavaliere"
+      person_id: "33605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals"
+      performer: "Eddie Brigati"
+      person_id: "26697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drums"
+      performer: "Dino Danelli"
+      person_id: "23609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guitar"
+      performer: "Gene Cornish"
+      person_id: "37919"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -66,10 +94,38 @@ people:
       role: "co-lyricist & co-composer"
       name: "Felix Cavaliere"
       person_id: "33605"
+    - department: "music"
+      role: "Music Director"
+      name: "Mark Prentice"
+      person_id: "pbp-markprentice"
     - department: "direction"
       role: "director"
       name: "Steve Van+Zandt"
       person_id: "101606"
+    - department: "direction"
+      role: "Director"
+      name: "Steven Van+Zandt"
+      person_id: "101725"
+    - department: "direction"
+      role: "Director"
+      name: "Marc Brickman"
+      person_id: "71985"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Billy Rapaport"
+      person_id: "pbp-billyrapaport"
+    - department: "design"
+      role: "Production Designer"
+      name: "Marc Brickman"
+      person_id: "71985"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lori Santoro"
+      person_id: "pbp-lorisantoro"
+    - department: "design"
+      role: "Costume Design"
+      name: "Darryl DeAngelo"
+      person_id: "pbp-darryldeangelo"
   producers:
     - role: "associate producer"
       name: "Michael Speyer"
@@ -77,8 +133,46 @@ people:
     - role: "producer"
       name: "Steven Van+Zandt"
       person_id: "101725"
-  crew: []
-  orchestra: []
+    - role: "Music Producer"
+      name: "Steven Van+Zandt"
+      person_id: "101725"
+    - role: "Producer"
+      name: "Steven Van+Zandt"
+      person_id: "101725"
+    - role: "Producer"
+      name: "Marc Brickman"
+      person_id: "71985"
+    - role: "Associate Producer"
+      name: "Billy Rapaport"
+      person_id: "pbp-billyrapaport"
+    - role: "Producer"
+      name: "Maureen Van Zandt"
+      person_id: "pbp-maureenvanzandt"
+    - role: "Producer"
+      name: "Larry Magid"
+      person_id: "pbp-larrymagid"
+    - role: "Producer"
+      name: "Base Entertainment"
+      person_id: "pbp-baseentertainment"
+    - role: "Associate Producer"
+      name: "Scott Prisand"
+      person_id: "pbp-scottprisand"
+    - role: "Associate Producer"
+      name: "Michael Speyer"
+      person_id: "79193"
+  crew:
+    - role: "Production Manager"
+      name: "Elisha L. Griego"
+      person_id: "pbp-elishalgriego"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Mark Prentice"
+      person_id: "pbp-markprentice"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Mark Alexander"
+      person_id: "pbp-markalexander"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -128,8 +222,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -157,8 +249,9 @@ sources:
 | --- | --- |
 | Opened | 2013-04-16 |
 | Previewed from | 2013-04-15 |
+| Previews | 1 |
 | Closed | 2013-05-05 |
-| Performances | unknown |
+| Performances | 14 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Richard Rodgers Theatre, New York |
@@ -173,9 +266,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Drummer | Dino Danelli |
+| Drums | Dino Danelli |
+| Guitar | Gene Cornish |
 | Guitarist | Gene Cornish |
+| Keyboard/Vocals | Felix Cavaliere |
 | Keyboardist & Vocalist | Felix Cavaliere |
 | Vocalist | Eddie Brigati |
+| Vocals | Eddie Brigati |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -183,42 +280,70 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Director | Mark Prentice |
 | co-lyricist & co-composer | Felix Cavaliere |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Billy Rapaport |
+| Director | Marc Brickman, Steven Van+Zandt |
 | director | Steve Van+Zandt |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Darryl DeAngelo, Lori Santoro |
+| Production Designer | Marc Brickman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Billy Rapaport, Michael Speyer, Scott Prisand |
+| Casting | Meredith Tucker |
+| Company Manager | Carol M. Oune |
+| General Press Representative | The Hartman Group |
+| Music Producer | Steven Van+Zandt |
+| Press Representative | Emily McGill, Michael Hartman, Wayne Wolfe, Whitney Holden Gore |
+| Producer | Base Entertainment, Larry Magid, Marc Brickman, Maureen Van Zandt, Steven Van+Zandt |
 | associate producer | Michael Speyer |
 | general manager | Bespoke Theatricals |
 | producer | Steven Van+Zandt |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Elisha L. Griego |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Mark Prentice |
+| Keyboard | Mark Alexander |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| General Management | Bespoke Theatricals |
+| Music and Lyrics | Eddie Brigati, Felix Cavaliere |
+| NY Technical Supervisor | Neil A Mazzella |
+| Singer | Angela Clemmons, Dennis Collins, Sharon Bryant |
+| Writer | Steven Van+Zandt |
 | author | Steven Van+Zandt |
 
 ## Box Office
@@ -253,8 +378,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

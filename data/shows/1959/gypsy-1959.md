@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1959-05-21"
       end: "1961-03-25"
@@ -373,7 +373,158 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Julienne Marie"
+      person_id: "61266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnold (and his guitar)"
+      performer: "Johnny Borden"
+      person_id: "58907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Electra"
+      performer: "Charlotte Foley"
+      person_id: "17305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thelma"
+      performer: "Merle Louise"
+      person_id: "78268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigar; Kringelein"
+      performer: "Loney Lewis"
+      person_id: "68473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Goldstone; Uncle Jocko"
+      performer: "Mort Marshall"
+      person_id: "81903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm Boy; L.A."
+      performer: "Michael Parks"
+      person_id: "79047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil; Weber"
+      performer: "Joe Silver"
+      person_id: "56509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cow; George"
+      performer: "William Sumner"
+      person_id: "111558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angie; Farm Boy"
+      performer: "Ian Tucker"
+      person_id: "47964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm Boy; Tulsa"
+      performer: "Paul Wallace"
+      person_id: "88073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm Boy; Yonkers"
+      performer: "David Winters"
+      person_id: "22428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bougeron-Cochon; Cow"
+      performer: "George Zima"
+      person_id: "39638"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Louise"
+      performer: "Leila Martin"
+      person_id: "65848"
+      covers: null
+      start: null
+      end: null
+    - character: "Rose"
+      performer: "Jane Romano"
+      person_id: "52737"
+      covers: null
+      start: null
+      end: null
+    - character: "Pop; Weber"
+      performer: "Sterling Beath"
+      person_id: "101446"
+      covers: null
+      start: null
+      end: null
+    - character: "June"
+      performer: "Imelda De Martin"
+      person_id: "48175"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby June"
+      performer: "Ivy Ellen"
+      person_id: "49174"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby Louise"
+      performer: "Jody Lane"
+      person_id: "56207"
+      covers: null
+      start: null
+      end: null
+    - character: "Tessie Tura"
+      performer: "Peg Murray"
+      person_id: "88454"
+      covers: null
+      start: null
+      end: null
+    - character: "Electra"
+      performer: "Marsha Rivers"
+      person_id: "74956"
+      covers: null
+      start: null
+      end: null
+    - character: "Cigar; Kringelein"
+      performer: "Joe Silver"
+      person_id: "56509"
+      covers: null
+      start: null
+      end: null
+    - character: "Kringelein"
+      performer: "William Sumner"
+      person_id: "111558"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -397,6 +548,22 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Additional Dance music"
+      name: "Betty Walberg"
+      person_id: "10844"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "direction"
       role: "assistant to the director"
       name: "Gerald Freedman"
@@ -409,6 +576,14 @@ people:
       role: "assistant to the choreographer"
       name: "Robert Tucker"
       person_id: "94909"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -425,6 +600,26 @@ people:
       role: "costume designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mitnick"
+      person_id: "50510"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -432,6 +627,12 @@ people:
     - role: "assistant to the producer"
       name: "Edward Fuller"
       person_id: "27897"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Leland Hayward"
+      person_id: "65886"
   crew:
     - role: "assistant stage manager"
       name: "James Bronson"
@@ -442,8 +643,99 @@ people:
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Production Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Stage Manager"
+      name: "Lo Hardin"
+      person_id: "68270"
+    - role: "Assistant Stage Manager"
+      name: "James Bronson"
+      person_id: "51256"
+    - role: "Production Stage Manager"
+      name: "Lo Hardin"
+      person_id: "68270"
+    - role: "Stage Manager"
+      name: "Edward P Dimond"
+      person_id: "28188"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael Mann"
+      person_id: "78934"
+      character: "Angie; Farm Boy"
+    - role: "Replacement Performer"
+      name: "Jan Tanzy"
+      person_id: "52434"
+      character: "Baby June"
+    - role: "Replacement Performer"
+      name: "Alice Playten"
+      person_id: "3428"
+      character: "Baby Louise"
+    - role: "Replacement Performer"
+      name: "Patty Brownell"
+      person_id: "pbp-pattybrownell"
+      character: "Balloon Girl"
+    - role: "Replacement Performer"
+      name: "Jay Roy"
+      person_id: "pbp-jayroy"
+      character: "Clarence (and his classic clarinet); Newsboy"
+    - role: "Replacement Performer"
+      name: "June Squibb"
+      person_id: "61507"
+      character: "Electra"
+    - role: "Replacement Performer"
+      name: "Harvey Evans"
+      person_id: "44563"
+      character: "Farm Boy; Tulsa"
+    - role: "Replacement Performer"
+      name: "Linda Donovan"
+      person_id: "67736"
+      character: "Gail"
+    - role: "Replacement Performer"
+      name: "Merle Louise"
+      person_id: "78268"
+      character: "June"
+    - role: "Replacement Performer"
+      name: "Julienne Marie"
+      person_id: "61266"
+      character: "Louise"
+    - role: "Replacement Performer"
+      name: "Julia Ross"
+      person_id: "61022"
+      character: "Mazeppa"
+    - role: "Replacement Performer"
+      name: "William Sumner"
+      person_id: "111558"
+      character: "Mr. Goldstone"
+    - role: "Replacement Performer"
+      name: "Billy Curtis"
+      person_id: "11493"
+      character: "Newsboy"
+    - role: "Replacement Performer"
+      name: "Mark Hunter"
+      person_id: "74670"
+      character: "Newsboy"
+    - role: "Replacement Performer"
+      name: "Jeffrey Allan"
+      person_id: "pbp-jeffreyallan"
+      character: "Newsboy"
+    - role: "Replacement Performer"
+      name: "Betty Bruce"
+      person_id: "10510"
+      character: "Tessie Tura"
+    - role: "Replacement Performer"
+      name: "Anita Gillette"
+      person_id: "5116"
+      character: "Thelma; June"
+    - role: "Replacement Performer"
+      name: "Charles White"
+      person_id: "17152"
+      character: "Uncle Jocko"
+    - role: "Replacement Performer"
+      name: "Dick Foster"
+      person_id: "pbp-dickfoster"
+      character: "Yonkers"
 box_office:
   source: null
   first_week: null
@@ -593,11 +885,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -622,7 +912,7 @@ sources:
 
 # Gypsy
 
-*Original musical · opened 21 May 1959 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 21 May 1959 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -636,11 +926,12 @@ It is frequently considered one of the crowning achievements of the mid-twentiet
 | --- | --- |
 | Opened | 1959-05-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-03-25 |
 | Performances | 702 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -653,22 +944,31 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Agnes | Marilyn Cooper |
 | Angie | Ian Tucker |
+| Angie; Farm Boy | Ian Tucker |
 | Arnold (and his guitar) | John Borden |
+| Arnold (and his guitar) | Johnny Borden |
 | Baby June | Ivy Ellen |
 | Baby June | Jacqueline Mayro |
 | Baby June | Jan Tanzy |
 | Baby Louise | Karen Moore |
 | Balloon Girl | Jody Lane |
 | Bougeron-Cochon | George Zima |
+| Bougeron-Cochon; Cow | George Zima |
+| Cigar; Kringelein | Loney Lewis |
 | Cow | Willy Sumner |
+| Cow; George | William Sumner |
 | Dolores | Marilyn D'Honau |
 | Edna Mae | Joan Petlack |
+| Electra | Charlotte Foley |
 | Electra | Chotzi Foley |
 | Farm Boy | Don Emmons |
 | Farm Boy | Marvin Arnold |
 | Farm Boy | Michael Parks |
 | Farm Boy | Paul Wallace |
 | Farm Boy | Ricky Coll |
+| Farm Boy; L.A. | Michael Parks |
+| Farm Boy; Tulsa | Paul Wallace |
+| Farm Boy; Yonkers | David Winters |
 | Gail | Imelda De Martin |
 | Herbie | Jack Klugman |
 | June | Lane Bradbury |
@@ -679,12 +979,14 @@ No pre-Broadway engagement recorded.
 | Marjorie May | Patsy Bruder |
 | Mazeppa | Faith Dane |
 | Miss Cratchitt | Peg Murray |
+| Mr. Goldstone; Uncle Jocko | Mort Marshall |
 | Newsboy | Steve Curry |
 | Newsboy | Billy Harris |
 | Newsboy | Bobby Brownell |
 | Newsboy | Gene Castle |
 | Pastey | Richard Porter |
 | Phil | Joe Silver |
+| Phil; Weber | Joe Silver |
 | Pop | Erving Harmon |
 | Rose | Ethel Merman |
 | Rose | Jane Romano |
@@ -697,7 +999,9 @@ No pre-Broadway engagement recorded.
 | Showgirl | Barbara London |
 | Tessie Tura | Maria Karnilova |
 | Thelma | Merle Letowt |
+| Thelma | Merle Louise |
 | Uncle Jocko | Mort Marshall |
+| Unnamed role | Julienne Marie |
 | Weber | Sterling Beath |
 | Yonkers | David Winters |
 
@@ -705,12 +1009,50 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baby June | Ivy Ellen | Understudy/Swing |
+| Baby Louise | Jody Lane | Understudy/Swing |
+| Cigar; Kringelein | Joe Silver | Understudy/Swing |
+| Electra | Marsha Rivers | Understudy/Swing |
+| June | Imelda De Martin | Understudy/Swing |
+| Kringelein | William Sumner | Understudy/Swing |
+| Louise | Leila Martin | Understudy/Swing |
+| Pop; Weber | Sterling Beath | Understudy/Swing |
+| Rose | Jane Romano | Understudy/Swing |
+| Tessie Tura | Peg Murray | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angie; Farm Boy | Michael Mann | Replacement Performer |
+| Baby June | Jan Tanzy | Replacement Performer |
+| Baby Louise | Alice Playten | Replacement Performer |
+| Balloon Girl | Patty Brownell | Replacement Performer |
+| Clarence (and his classic clarinet); Newsboy | Jay Roy | Replacement Performer |
+| Electra | June Squibb | Replacement Performer |
+| Farm Boy; Tulsa | Harvey Evans | Replacement Performer |
+| Gail | Linda Donovan | Replacement Performer |
+| June | Merle Louise | Replacement Performer |
+| Louise | Julienne Marie | Replacement Performer |
+| Mazeppa | Julia Ross | Replacement Performer |
+| Mr. Goldstone | William Sumner | Replacement Performer |
+| Newsboy | Billy Curtis | Replacement Performer |
+| Newsboy | Mark Hunter | Replacement Performer |
+| Newsboy | Jeffrey Allan | Replacement Performer |
+| Tessie Tura | Betty Bruce | Replacement Performer |
+| Thelma; June | Anita Gillette | Replacement Performer |
+| Uncle Jocko | Charles White | Replacement Performer |
+| Yonkers | Dick Foster | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Dance music | Betty Walberg |
+| Music Orchestrations | Robert Ginzler, Sid Ramin |
+| Musical Director | Milton Rosenstock |
 | composer | Jule Styne |
 | dance music arranger | Betty Walberg |
 | lyricist | Stephen Sondheim |
@@ -721,6 +1063,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jerome Robbins |
+| Director | Jerome Robbins |
 | assistant to the choreographer | Robert Tucker |
 | assistant to the director | Gerald Freedman |
 | director | Jerome Robbins |
@@ -729,6 +1073,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Hair Design | Ernest Adler |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
+| Sound Design | Jack Mitnick |
 | costume designer | Raoul Pène+Du+Bois |
 | hair designer | Ernest Adler |
 | scenic designer | Jo Mielziner |
@@ -738,6 +1087,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Roy A Somlyo, Vince McKnight |
+| General Manager | Jack Schlissel |
+| Press Representative | Frank Goodman, Seymour Krawitz |
+| Producer | David Merrick, Leland Hayward |
 | advertising | Fred Golden |
 | assistant to the producer | Edward Fuller |
 | company manager | Vince McKnight |
@@ -749,6 +1103,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Bronson |
+| Production Stage Manager | Lo Hardin, Ruth Mitchell |
+| Stage Manager | Edward P Dimond, Lo Hardin |
 | assistant stage manager | James Bronson |
 | production stage manager | Ruth Mitchell |
 | stage manager | Lo Hardin |
@@ -761,6 +1118,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Memoirs of | Gypsy Rose Lee |
+| Book | Arthur Laurents |
+| Dance Arrangements | Betty Walberg, John Kander |
+| Lyrics | Stephen Sondheim |
+| Music | Jule Styne |
+| Music Contractor | Morris Stonzek |
+| Rehearsal Pianist | John Kander |
 | assistant to mr. du bois | Willa Kim |
 | associate to mr. mielziner | John Harvey |
 | bookwriter | Arthur Laurents |
@@ -808,13 +1172,12 @@ On the last day of the booking, the star stripper in the burlesque show is arres
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

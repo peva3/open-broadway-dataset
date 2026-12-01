@@ -143,6 +143,10 @@ people:
       role: "director"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -151,8 +155,19 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Producer"
       name: "John Tuerk"
       person_id: "58702"
   crew: []
@@ -220,6 +235,7 @@ sources:
 | --- | --- |
 | Opened | 1940-12-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-12-07 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -257,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -265,12 +285,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Sircom |
 | director | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -278,6 +301,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Tuerk |
 | producer | John Tuerk |
 
 ## Stage Crew
@@ -292,6 +316,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | H H Harper, Marguerite Harper |
 | playwright | H H Harper |
 
 ## Box Office

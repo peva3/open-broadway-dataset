@@ -478,6 +478,160 @@ people:
       start: null
       end: null
       note: null
+    - character: "James McNeil Whistler"
+      performer: "Charles Atkin"
+      person_id: "99413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge; Major General; Singer; Sir Joseph Porter"
+      performer: "Ralph Bunker"
+      person_id: "91022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabelle; Midshipmate; Peep-Bo; Singer"
+      performer: "Martha Burnett"
+      person_id: "75051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Ensemble"
+      performer: "Robert Collins"
+      person_id: "93899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cousin Hebe; Mabel; Singer; Three Little Maids; Yum-Yum"
+      performer: "Shirley Dale"
+      person_id: "99901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith; Pitti-Sing; Singer; Three Little Maids"
+      performer: "Annamary Dickey"
+      person_id: "5765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buttercup; Ruth; Singer"
+      performer: "Mary Dyer"
+      person_id: "75717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Caldwell Bradley; Perkins"
+      performer: "Bruce Evans"
+      person_id: "13164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Herald Reporter"
+      performer: "Norman Gray"
+      person_id: "85411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Cynthia Bradley"
+      performer: "Natalie Hall"
+      person_id: "83813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Officer of the Deck"
+      performer: "Karl Holly"
+      person_id: "61895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dame Carruthers; Katisha; Singer"
+      performer: "Mary Hoppel"
+      person_id: "75876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara; Josephine; Kate; Patience; Singer"
+      performer: "Myrtis Jackson"
+      person_id: "83173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady-in-Waiting"
+      performer: "Dorothy Johnson"
+      person_id: "25174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corcoran; Samuel; Singer"
+      performer: "Earle MacVeigh"
+      person_id: "26478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Deadeye; Pish-Tush; Ponsonby; Singer"
+      performer: "Orlo Rexford"
+      person_id: "86157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Flunkey"
+      performer: "Leonard Rocky"
+      person_id: "66438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Ansel; Tribune Reporter"
+      performer: "David Showalter"
+      person_id: "22284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singer"
+      performer: "Laurence Siegel"
+      person_id: "65143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bosum; Ensemble; Singer"
+      performer: "George Vaughan"
+      person_id: "39520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Timer Reporter"
+      performer: "Gladstone Waldrip"
+      person_id: "40704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederic; Marco; Nanki-Poo; Ralph; Singer; Thomas"
+      performer: "Everett West"
+      person_id: "33081"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -490,8 +644,24 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Harold Sanford"
       person_id: "43420"
+    - department: "music"
+      role: "Musical Director"
+      name: "George Hirst"
+      person_id: "38894"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Tams-Witmark Music Library, Inc."
+      person_id: "pbp-tamswitmarkmusiclibraryinc"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Harold Sanford"
+      person_id: "43420"
     - department: "direction"
       role: "director (staging)"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "direction"
+      role: "Staging"
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "design"
@@ -502,8 +672,19 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
   producers:
     - role: "producer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - role: "Producer"
       name: "Laurence Schwab"
       person_id: "65142"
   crew: []
@@ -571,6 +752,7 @@ sources:
 | --- | --- |
 | Opened | 1938-10-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-10-29 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -587,10 +769,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arthur Seymour Sullivan | John Moore |
+| Bosum; Ensemble; Singer | George Vaughan |
+| Butler; Ensemble | Robert Collins |
 | Buttercup | Mary Dyer |
+| Buttercup; Ruth; Singer | Mary Dyer |
 | Clara | Myrtis Jackson |
+| Clara; Josephine; Kate; Patience; Singer | Myrtis Jackson |
 | Corcoran | Earle MacVeigh |
+| Corcoran; Samuel; Singer | Earle MacVeigh |
+| Cousin Hebe; Mabel; Singer; Three Little Maids; Yum-Yum | Shirley Dale |
+| Dame Carruthers; Katisha; Singer | Mary Hoppel |
 | David, Grandson of Edward VII | Edward Ryan Jr. |
+| Dick Deadeye; Pish-Tush; Ponsonby; Singer | Orlo Rexford |
+| Edith; Pitti-Sing; Singer; Three Little Maids | Annamary Dickey |
 | Ensemble | Vera Dean |
 | Ensemble | Virginia Cole |
 | Ensemble | Betty Sparks |
@@ -615,21 +806,34 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Wenton |
 | Ensemble | Sally Hadley |
 | Ensemble | Sandra Nova |
+| Ensemble; Flunkey | Leonard Rocky |
+| Ensemble; Herald Reporter | Norman Gray |
+| Ensemble; Lady-in-Waiting | Dorothy Johnson |
+| Ensemble; Officer of the Deck | Karl Holly |
+| Ensemble; Singer | Laurence Siegel |
+| Ensemble; Timer Reporter | Gladstone Waldrip |
 | Flunkey | Leonard Rocky |
+| Frederic; Marco; Nanki-Poo; Ralph; Singer; Thomas | Everett West |
 | George Bernard Shaw | Winston O'Keefe |
 | Harris | Victor Beecroft |
 | Her Majesty, Queen Victoria | Molly Pearson |
 | His Grace, The Archbishop of Canterbury | Henry Mowbray |
 | His Imperial Highness, Crown Prince Wilhelm | Rex Williams |
 | His Royal Highness, Albert Edward, Prince of Wales | Monty Woolley |
+| Isabelle; Midshipmate; Peep-Bo; Singer | Martha Burnett |
 | James Caldwell Bradley | Bruce Evans |
+| James Caldwell Bradley; Perkins | Bruce Evans |
+| James McNeil Whistler | Charles Atkin |
 | James McNeil Whistler | Charles Atkin |
 | Judge | Ralph Bunker |
+| Judge; Major General; Singer; Sir Joseph Porter | Ralph Bunker |
 | Katisha | Mary Hoppel |
+| Lord Ansel; Tribune Reporter | David Showalter |
 | Mabel | Shirley Dale |
 | Maid | Carrie Glenn |
 | Mary Lou Simmons | Eva Paul |
 | McManus | John Adair |
+| Mrs. Cynthia Bradley | Natalie Hall |
 | Mrs. Cynthia Bradley | Natalie Hall |
 | Mrs. Gilbert | Rosalind Ivan |
 | Officer of the Deck | Karl Holly |
@@ -657,10 +861,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Harold Sanford |
+| Musical Director | George Hirst |
+| Orchestrations | Tams-Witmark Music Library, Inc. |
 | musical director | George Hirst |
 | orchestrator (additional orchestrations) | Harold Sanford |
 
@@ -668,12 +879,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Oscar Hammerstein II |
 | director (staging) | Oscar Hammerstein II |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kate Drain Lawson |
+| Scenic Design | Raymond Sovey |
 | costume designer | Kate Lawson |
 | scenic designer | Raymond Sovey |
 
@@ -681,6 +895,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Laurence Schwab |
 | producer | Laurence Schwab |
 
 ## Stage Crew
@@ -695,6 +910,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Story by | Adele Gutman Nathan, Glendon Allvine |
+| Book | Glendon Allvine |
+| Gilbert and Sullivan Musical Excerpts Staged by | Avalon Collard |
 | bookwriter | Glendon Allvine |
 
 ## Box Office

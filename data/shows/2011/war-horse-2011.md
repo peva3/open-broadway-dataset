@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2011-03-15"
   opening: "2011-04-14"
   closing: "2013-01-06"
 counts:
-  previews: null
+  previews: 33
   performances: 718
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2011-04-14"
       end: "2013-01-06"
@@ -282,7 +282,533 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Joey as a foal"
+      performer: "Stephen James Anthony"
+      person_id: "101299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hunter Canning"
+      person_id: "pbp-huntercanning"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hannah Sloat"
+      person_id: "43077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Fine; Soldat Schnabel"
+      performer: "Zach Appelman"
+      person_id: "112458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Graney"
+      person_id: "9193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Narracott"
+      performer: "Alyssa Bresnahan"
+      person_id: "4156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Schweyk; Heine; Taff"
+      performer: "Sanjit De+Silva"
+      person_id: "98583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nat McIntyre"
+      person_id: "pbp-natmcintyre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tommy Schrider"
+      person_id: "pbp-tommyschrider"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen James Anthony"
+      person_id: "101299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chapman Carter; Manfred"
+      performer: "Austin Durant"
+      person_id: "7781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anthony Cochrane"
+      person_id: "6148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coco; Goose; Joey; John Greig; Topthorn"
+      performer: "Joby Earle"
+      person_id: "56158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Toby Billowitz"
+      person_id: "pbp-tobybillowitz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lute Breuer"
+      person_id: "pbp-lutebreuer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joel Reuben Ganz"
+      person_id: "56604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ariel Heller"
+      person_id: "6537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leah Hofmann"
+      person_id: "pbp-leahhofmann"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeslyn Kelly"
+      person_id: "55065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Lee"
+      person_id: "105480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Christopher MacMillan"
+      person_id: "59112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan David Martin"
+      person_id: "59115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Isaac Woofter"
+      person_id: "pbp-isaacwoofter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harlan Bengel"
+      person_id: "pbp-harlanbengel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Enrico D Wey"
+      person_id: "31055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coco; John Greig; Topthorn"
+      performer: "Joel Reuben Ganz"
+      person_id: "56604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey; Topthorn"
+      performer: "Ariel Heller"
+      person_id: "6537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hauptmann Friedrich Müller; Priest"
+      performer: "Peter Hermann"
+      person_id: "89219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Lansbury"
+      person_id: "21959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coco; Joey; John Greig; Topthorn"
+      performer: "Alex Hoeffler"
+      person_id: "2496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey; Coco"
+      performer: "Jeslyn Kelly"
+      person_id: "55065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Veterinary Officer Martin"
+      performer: "Ian Lassiter"
+      person_id: "47931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Horner"
+      person_id: "9217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ian Lassiter"
+      person_id: "47931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Braun"
+      person_id: "78489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Topthorn; Coco"
+      performer: "Tom Lee"
+      person_id: "105480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Topthorn; Goose"
+      performer: "Jonathan Christopher MacMillan"
+      person_id: "59112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey; Coco; John Greig"
+      performer: "Jonathan David Martin"
+      person_id: "59115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andy Murray"
+      person_id: "pbp-andymurray"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert Narracott"
+      performer: "Seth Numrich"
+      person_id: "99344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Durand"
+      person_id: "4692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heine; Oberst Strauss; Thomas Bone"
+      performer: "Bhavesh Patel"
+      person_id: "10983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey as a foal; Private David Taylor"
+      performer: "David Pegram"
+      person_id: "22130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Dickson"
+      person_id: "76569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessica Tyler Wright"
+      person_id: "pbp-jessicatylerwright"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kate Pfaffl"
+      person_id: "62107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant James Nicholls; Unteroffizier Klebb"
+      performer: "Stephen Plunkett"
+      person_id: "101371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sanjit De+Silva"
+      person_id: "98583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey as a foal; Matron Callaghan"
+      performer: "Leenya Rideout"
+      person_id: "65778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Katrina Yaukey"
+      person_id: "62791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Spann"
+      person_id: "pbp-jackspann"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goose; Joey; Topthorn"
+      performer: "Jude Sandy"
+      person_id: "60651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Manis"
+      person_id: "22029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coco; Joey; Topthorn"
+      performer: "Zach Villa"
+      person_id: "112464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan; Soldat Klausen"
+      performer: "Elliot Villar"
+      person_id: "30066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elliot Villar"
+      person_id: "30066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tessa Klein"
+      person_id: "pbp-tessaklein"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey; Topthorn; Coco"
+      performer: "Enrico D Wey"
+      person_id: "31055"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Albert Narracott; Billy Narracott; Private David Taylor"
+      performer: "Stephen James Anthony"
+      person_id: "101299"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Charles Stewart; Lieutenant James Nicholls; Private David Taylor"
+      performer: "Zach Appelman"
+      person_id: "112458"
+      covers: null
+      start: null
+      end: null
+    - character: "Matron Callaghan"
+      performer: "Alyssa Bresnahan"
+      person_id: "4156"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Narracott; Unteroffizier Klebb"
+      performer: "Richard Crawford"
+      person_id: "92629"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Charles Stewart; Lieutenant James Nicholls; Priest; Unteroffizier Klebb"
+      performer: "Sanjit De+Silva"
+      person_id: "98583"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert Narracott"
+      performer: "Matt Doyle"
+      person_id: "76572"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Narracott; Sergeant Thunder; Ted Narracott"
+      performer: "Austin Durant"
+      person_id: "7781"
+      covers: null
+      start: null
+      end: null
+    - character: "Allan; Chapman Carter"
+      performer: "Peter Hermann"
+      person_id: "89219"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey as a foal; Sergeant Fine"
+      performer: "Brian Lee Huynh"
+      person_id: "12894"
+      covers: null
+      start: null
+      end: null
+    - character: "Allan; Doctor Schweyk; Heine; Oberst Strauss; Soldat Klausen; Taff; Thomas Bone"
+      performer: "Ian Lassiter"
+      person_id: "47931"
+      covers: null
+      start: null
+      end: null
+    - character: "Manfred; Oberst Strauss; Sergeant Thunder"
+      performer: "Boris McGiver"
+      person_id: "12495"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor Schweyk; Sergeant Fine; Soldat Schnabel; Taff; Ted Narracott"
+      performer: "Bhavesh Patel"
+      person_id: "10983"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Narracott; Thomas Bone"
+      performer: "David Pegram"
+      person_id: "22130"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Gilbert"
+      performer: "Kate Pfaffl"
+      person_id: "62107"
+      covers: null
+      start: null
+      end: null
+    - character: "Soldat Klausen; Veterinary Officer Martin"
+      performer: "Stephen Plunkett"
+      person_id: "101371"
+      covers: null
+      start: null
+      end: null
+    - character: "Paulette; Rose Narracott; Song Man; Song Woman"
+      performer: "Leenya Rideout"
+      person_id: "65778"
+      covers: null
+      start: null
+      end: null
+    - character: "Soldat Schnabel"
+      performer: "Liam Robinson"
+      person_id: "67114"
+      covers: null
+      start: null
+      end: null
+    - character: "Emilie; Joey as a foal; Paulette"
+      performer: "Hannah Sloat"
+      person_id: "43077"
+      covers: null
+      start: null
+      end: null
+    - character: "Hauptmann Friedrich Müller; Manfred"
+      performer: "T Ryder Smith"
+      person_id: "102837"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Gilbert; Joey as a foal; Matron Callaghan; Rose Narracott"
+      performer: "Cat Walleck"
+      person_id: "15291"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -294,6 +820,10 @@ people:
       role: "composer (songs)"
       name: "John Tams"
       person_id: "58664"
+    - department: "music"
+      role: "Music Director"
+      name: "Greg Pliska"
+      person_id: "pbp-gregpliska"
     - department: "direction"
       role: "producer (artistic director, lincoln center theater)"
       name: "Andre Bishop"
@@ -306,6 +836,74 @@ people:
       role: "director"
       name: "Tom Morris"
       person_id: "105523"
+    - department: "direction"
+      role: "Director"
+      name: "Marianne Elliott"
+      person_id: "73279"
+    - department: "direction"
+      role: "Director"
+      name: "Tom Morris"
+      person_id: "105523"
+    - department: "direction"
+      role: "Director of Movement and Horse Sequences"
+      name: "Toby Sedgwick"
+      person_id: "105197"
+    - department: "direction"
+      role: "Associate Puppetry Director"
+      name: "Mervyn Millar"
+      person_id: "pbp-mervynmillar"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Drew Barr"
+      person_id: "25813"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
+    - department: "direction"
+      role: "NT Director"
+      name: "Nicholas Hytner"
+      person_id: "84579"
+    - department: "direction"
+      role: "NT Executive Director"
+      name: "Nick Starr"
+      person_id: "84719"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Drew Barr"
+      person_id: "25813"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Benjamin Endsley Klein"
+      person_id: "9388"
+    - department: "direction"
+      role: "Resident Puppetry Director"
+      name: "Matt Acheson"
+      person_id: "pbp-mattacheson"
+    - department: "direction"
+      role: "LCT Managing Director"
+      name: "Adam Siegel"
+      person_id: "824"
+    - department: "direction"
+      role: "LCT Executive Director of Development & Planning"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
     - department: "design"
       role: "puppet designer"
       name: "Adrian Kohler"
@@ -322,6 +920,46 @@ people:
       role: "costume designer"
       name: "Rae Smith"
       person_id: "90933"
+    - department: "design"
+      role: "Animation & Projection Design"
+      name: "59 Studio"
+      person_id: "pbp-59studio"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Cynthia Demand"
+      person_id: "20196"
+    - department: "design"
+      role: "US Associate Set Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "UK Associate Costume Designer"
+      name: "Johanna Coe"
+      person_id: "pbp-johannacoe"
+    - department: "design"
+      role: "US Associate Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "UK Associate Lighting Designer"
+      name: "Nick Simmons"
+      person_id: "pbp-nicksimmons"
+    - department: "design"
+      role: "US Associate Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "UK Associate Sound Designer"
+      name: "John Owens"
+      person_id: "58275"
+    - department: "design"
+      role: "US Assistant Sound Designer"
+      name: "Bridget O'Connor"
+      person_id: "12989"
   producers:
     - role: "producer (executive producer, lincoln center theater)"
       name: "Bernard Gersten"
@@ -335,9 +973,152 @@ people:
     - role: "producer (the national theatre of great britain)"
       name: "Nick Starr"
       person_id: "84719"
-  crew: []
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
+    - role: "Co-Producer"
+      name: "National Angels Limited"
+      person_id: "pbp-nationalangelslimited"
+    - role: "NT Technical Producer"
+      name: "Katrina Gilroy"
+      person_id: "pbp-katrinagilroy"
+    - role: "NT Producer"
+      name: "Chris Harper"
+      person_id: "pbp-chrisharper"
+    - role: "NT Associate Producer"
+      name: "Robin Hawkes"
+      person_id: "pbp-robinhawkes"
+    - role: "Boyett Theatricals Producer"
+      name: "Tim Levy"
+      person_id: "104963"
+  crew:
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+    - role: "Assistant Stage Manager"
+      name: "Amy Marsico"
+      person_id: "4401"
+    - role: "Production Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Assistant Stage Manager"
+      name: "Brian Bogin"
+      person_id: "12805"
+    - role: "Assistant Stage Manager"
+      name: "Christopher Munnell"
+      person_id: "pbp-christophermunnell"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Hunter Canning"
+      person_id: "pbp-huntercanning"
+      character: "Albert Narracott; Billy Narracott; Private David Taylor"
+    - role: "Replacement Performer"
+      name: "David Lansbury"
+      person_id: "21959"
+      character: "Allan; Chapman Carter"
+    - role: "Replacement Performer"
+      name: "Michael Braun"
+      person_id: "78489"
+      character: "Allan; Chapman Carter; Priest; Soldat Klausen"
+    - role: "Replacement Performer"
+      name: "Ben Horner"
+      person_id: "9217"
+      character: "Allan; Doctor Schweyk; Heine; Oberst Strauss; Soldat Klausen; Taff; Thomas Bone"
+    - role: "Replacement Performer"
+      name: "Ian Lassiter"
+      person_id: "47931"
+      character: "Allan; Soldat Klausen; Veterinary Officer Martin"
+    - role: "Replacement Performer"
+      name: "Jessica Tyler Wright"
+      person_id: "pbp-jessicatylerwright"
+      character: "Annie"
+    - role: "Replacement Performer"
+      name: "Tessa Klein"
+      person_id: "pbp-tessaklein"
+      character: "Annie Gilbert; Joey as a foal; Matron Callaghan; Rose Narracott"
+    - role: "Replacement Performer"
+      name: "Anthony Cochrane"
+      person_id: "6148"
+      character: "Arthur Narracott; Sergeant Thunder; Ted Narracott"
+    - role: "Replacement Performer"
+      name: "Tommy Schrider"
+      person_id: "pbp-tommyschrider"
+      character: "Captain Charles Stewart; Lieutenant James Nicholls; Priest; Unteroffizier Klebb"
+    - role: "Replacement Performer"
+      name: "Elliot Villar"
+      person_id: "30066"
+      character: "Chapman Carter; Hauptmann Friedrich Müller; Priest; Veterinary Officer Martin"
+    - role: "Replacement Performer"
+      name: "Nat McIntyre"
+      person_id: "pbp-natmcintyre"
+      character: "Doctor Schweyk; Sergeant Fine; Soldat Schnabel; Taff; Ted Narracott"
+    - role: "Replacement Performer"
+      name: "Kate Pfaffl"
+      person_id: "62107"
+      character: "Emilie; Annie Gilbert; Emilie"
+    - role: "Replacement Performer"
+      name: "Joby Earle"
+      person_id: "56158"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Geoffrey Allen Murphy"
+      person_id: "pbp-geoffreyallenmurphy"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Harlan Bengel"
+      person_id: "pbp-harlanbengel"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Isaac Woofter"
+      person_id: "pbp-isaacwoofter"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Matt Dickson"
+      person_id: "76569"
+      character: "Ensemble; Billy Narracott; Thomas Bone"
+    - role: "Replacement Performer"
+      name: "Ben Graney"
+      person_id: "9193"
+      character: "Ensemble; Captain Charles Stewart; Joey as a foal; Lieutenant James Nicholls; Private David Taylor"
+    - role: "Replacement Performer"
+      name: "David Manis"
+      person_id: "22029"
+      character: "Hauptmann Friedrich Müller; Manfred"
+    - role: "Replacement Performer"
+      name: "Jack Spann"
+      person_id: "pbp-jackspann"
+      character: "Heine; Oberst Strauss; Soldat Schnabel; Thomas Bone; Unteroffizier Klebb"
+    - role: "Replacement Performer"
+      name: "Andy Murray"
+      person_id: "pbp-andymurray"
+      character: "Manfred; Oberst Strauss; Sergeant Thunder"
+    - role: "Replacement Performer"
+      name: "Katrina Yaukey"
+      person_id: "62791"
+      character: "Paulette; Rose Narracott; Song Man; Song Woman"
+    - role: "Replacement Performer"
+      name: "Sanjit De+Silva"
+      person_id: "98583"
+      character: "Soldat Klausen; Soldat Schnabel; Veterinary Officer Martin"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-03-20"
@@ -916,13 +1697,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -948,7 +1725,7 @@ sources:
 
 # War Horse
 
-*Original play · opened 14 April 2011 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 14 April 2011 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -959,12 +1736,13 @@ War Horse is a play based on the book of the same name by writer Michael Morpurg
 | Field | Value |
 | --- | --- |
 | Opened | 2011-04-14 |
-| Previewed from | — |
+| Previewed from | 2011-03-15 |
+| Previews | 33 |
 | Closed | 2013-01-06 |
 | Performances | 718 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -976,28 +1754,49 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Albert | Seth Numrich |
+| Albert Narracott | Seth Numrich |
+| Allan; Soldat Klausen | Elliot Villar |
 | Annie Gilbert | Hannah Sloat |
 | Arthur Narracott | T Ryder Smith |
 | Billy Narracott | Matt Doyle |
 | Captain Charles Stewart | Brian Lee Huynh |
 | Chapman Carter | Austin Durant |
+| Chapman Carter; Manfred | Austin Durant |
 | Coco | Enrico D Wey |
+| Coco; Goose; Joey; John Greig; Topthorn | Joby Earle |
+| Coco; Joey; John Greig; Topthorn | Alex Hoeffler |
+| Coco; Joey; Topthorn | Zach Villa |
+| Coco; John Greig; Topthorn | Joel Reuben Ganz |
+| Doctor Schweyk; Heine; Taff | Sanjit De+Silva |
 | Emilie | Madeleine Rose Yen |
+| Goose; Joey; Topthorn | Jude Sandy |
+| Hauptmann Friedrich Müller; Priest | Peter Hermann |
+| Heine; Oberst Strauss; Thomas Bone | Bhavesh Patel |
 | Joey | Zach Villa |
 | Joey | Jeslyn Kelly |
 | Joey | Jonathan David Martin |
 | Joey | Ariel Heller |
 | Joey | Prentice Onayemi |
+| Joey as a foal | Stephen James Anthony |
 | Joey as a foal | Leenya Rideout |
+| Joey as a foal; Matron Callaghan | Leenya Rideout |
+| Joey as a foal; Private David Taylor | David Pegram |
+| Joey; Coco | Jeslyn Kelly |
+| Joey; Coco; John Greig | Jonathan David Martin |
+| Joey; Topthorn | Ariel Heller |
+| Joey; Topthorn; Coco | Enrico D Wey |
 | John Greig | Alex Hoeffler |
 | John Greig | Joby Earle |
 | Kavallerie Hauptmann Friedrich Müller | Peter Hermann |
+| Lieutenant James Nicholls; Unteroffizier Klebb | Stephen Plunkett |
 | Paulette | Cat Walleck |
 | Performer | Stephen James Anthony |
 | Performer | Zach Appelman |
 | Performer | David Pegram |
 | Performer | Madeline Yen |
 | Rose Narracott | Alyssa Breshnahan |
+| Rose Narracott | Alyssa Bresnahan |
+| Sergeant Fine; Soldat Schnabel | Zach Appelman |
 | Sergeant Thunder | Richard Crawford |
 | Soldat Klausen | Elliot Villar |
 | Soldat Klausen | Ian Lassiter |
@@ -1010,18 +1809,105 @@ No pre-Broadway engagement recorded.
 | Topthorn | Joel Reuben Ganz |
 | Topthorn | Jonathan Christopher MacMillan |
 | Topthorn | Jude Sandy |
+| Topthorn; Coco | Tom Lee |
+| Topthorn; Goose | Jonathan Christopher MacMillan |
+| Unnamed role | Stephen James Anthony |
+| Unnamed role | Tom Lee |
+| Unnamed role | David Lansbury |
+| Unnamed role | David Manis |
+| Unnamed role | Elliot Villar |
+| Unnamed role | Enrico D Wey |
+| Unnamed role | Hannah Sloat |
+| Unnamed role | Andrew Durand |
+| Unnamed role | Ian Lassiter |
+| Unnamed role | Jeslyn Kelly |
+| Unnamed role | Joel Reuben Ganz |
+| Unnamed role | Jonathan Christopher MacMillan |
+| Unnamed role | Jonathan David Martin |
+| Unnamed role | Anthony Cochrane |
+| Unnamed role | Kate Pfaffl |
+| Unnamed role | Katrina Yaukey |
+| Unnamed role | Ariel Heller |
+| Unnamed role | Matt Dickson |
+| Unnamed role | Michael Braun |
+| Unnamed role | Ben Graney |
+| Unnamed role | Ben Horner |
+| Unnamed role | Sanjit De+Silva |
+| Unnamed role | Andy Murray |
+| Unnamed role | Harlan Bengel |
+| Unnamed role | Hunter Canning |
+| Unnamed role | Isaac Woofter |
+| Unnamed role | Jack Spann |
+| Unnamed role | Jessica Tyler Wright |
+| Unnamed role | Leah Hofmann |
+| Unnamed role | Lute Breuer |
+| Unnamed role | Nat McIntyre |
+| Unnamed role | Tessa Klein |
+| Unnamed role | Toby Billowitz |
+| Unnamed role | Tommy Schrider |
 | Unteroffizier Klebb | Stephen Plunkett |
+| Veterinary Officer Martin | Ian Lassiter |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert Narracott | Matt Doyle | Understudy/Swing |
+| Albert Narracott; Billy Narracott; Private David Taylor | Stephen James Anthony | Understudy/Swing |
+| Allan; Chapman Carter | Peter Hermann | Understudy/Swing |
+| Allan; Doctor Schweyk; Heine; Oberst Strauss; Soldat Klausen; Taff; Thomas Bone | Ian Lassiter | Understudy/Swing |
+| Annie Gilbert | Kate Pfaffl | Understudy/Swing |
+| Annie Gilbert; Joey as a foal; Matron Callaghan; Rose Narracott | Cat Walleck | Understudy/Swing |
+| Arthur Narracott; Sergeant Thunder; Ted Narracott | Austin Durant | Understudy/Swing |
+| Arthur Narracott; Unteroffizier Klebb | Richard Crawford | Understudy/Swing |
+| Billy Narracott; Thomas Bone | David Pegram | Understudy/Swing |
+| Captain Charles Stewart; Lieutenant James Nicholls; Priest; Unteroffizier Klebb | Sanjit De+Silva | Understudy/Swing |
+| Captain Charles Stewart; Lieutenant James Nicholls; Private David Taylor | Zach Appelman | Understudy/Swing |
+| Doctor Schweyk; Sergeant Fine; Soldat Schnabel; Taff; Ted Narracott | Bhavesh Patel | Understudy/Swing |
+| Emilie; Joey as a foal; Paulette | Hannah Sloat | Understudy/Swing |
+| Hauptmann Friedrich Müller; Manfred | T Ryder Smith | Understudy/Swing |
+| Joey as a foal; Sergeant Fine | Brian Lee Huynh | Understudy/Swing |
+| Manfred; Oberst Strauss; Sergeant Thunder | Boris McGiver | Understudy/Swing |
+| Matron Callaghan | Alyssa Bresnahan | Understudy/Swing |
+| Paulette; Rose Narracott; Song Man; Song Woman | Leenya Rideout | Understudy/Swing |
+| Soldat Klausen; Veterinary Officer Martin | Stephen Plunkett | Understudy/Swing |
+| Soldat Schnabel | Liam Robinson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert Narracott; Billy Narracott; Private David Taylor | Hunter Canning | Replacement Performer |
+| Allan; Chapman Carter | David Lansbury | Replacement Performer |
+| Allan; Chapman Carter; Priest; Soldat Klausen | Michael Braun | Replacement Performer |
+| Allan; Doctor Schweyk; Heine; Oberst Strauss; Soldat Klausen; Taff; Thomas Bone | Ben Horner | Replacement Performer |
+| Allan; Soldat Klausen; Veterinary Officer Martin | Ian Lassiter | Replacement Performer |
+| Annie | Jessica Tyler Wright | Replacement Performer |
+| Annie Gilbert; Joey as a foal; Matron Callaghan; Rose Narracott | Tessa Klein | Replacement Performer |
+| Arthur Narracott; Sergeant Thunder; Ted Narracott | Anthony Cochrane | Replacement Performer |
+| Captain Charles Stewart; Lieutenant James Nicholls; Priest; Unteroffizier Klebb | Tommy Schrider | Replacement Performer |
+| Chapman Carter; Hauptmann Friedrich Müller; Priest; Veterinary Officer Martin | Elliot Villar | Replacement Performer |
+| Doctor Schweyk; Sergeant Fine; Soldat Schnabel; Taff; Ted Narracott | Nat McIntyre | Replacement Performer |
+| Emilie; Annie Gilbert; Emilie | Kate Pfaffl | Replacement Performer |
+| Ensemble | Joby Earle | Replacement Performer |
+| Ensemble | Geoffrey Allen Murphy | Replacement Performer |
+| Ensemble | Harlan Bengel | Replacement Performer |
+| Ensemble | Isaac Woofter | Replacement Performer |
+| Ensemble; Billy Narracott; Thomas Bone | Matt Dickson | Replacement Performer |
+| Ensemble; Captain Charles Stewart; Joey as a foal; Lieutenant James Nicholls; Private David Taylor | Ben Graney | Replacement Performer |
+| Hauptmann Friedrich Müller; Manfred | David Manis | Replacement Performer |
+| Heine; Oberst Strauss; Soldat Schnabel; Thomas Bone; Unteroffizier Klebb | Jack Spann | Replacement Performer |
+| Manfred; Oberst Strauss; Sergeant Thunder | Andy Murray | Replacement Performer |
+| Paulette; Rose Narracott; Song Man; Song Woman | Katrina Yaukey | Replacement Performer |
+| Soldat Klausen; Soldat Schnabel; Veterinary Officer Martin | Sanjit De+Silva | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Director | Greg Pliska |
 | composer (original music) | Adrian Sutton |
 | composer (songs) | John Tams |
 
@@ -1029,6 +1915,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Drew Barr |
+| Associate Puppetry Director | Mervyn Millar |
+| Director | Marianne Elliott, Tom Morris |
+| Director of Movement and Horse Sequences | Toby Sedgwick |
+| Fight Director | Thomas Schall |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Linda Mason Ross |
+| LCT Executive Director of Development & Planning | Hattie K Jutagir |
+| LCT Managing Director | Adam Siegel |
+| NT Director | Nicholas Hytner |
+| NT Executive Director | Nick Starr |
+| Resident Director | Benjamin Endsley Klein, Drew Barr |
+| Resident Puppetry Director | Matt Acheson |
 | choreographer (horse choreography) | Toby Sedgwick |
 | director | Tom Morris |
 | producer (artistic director, lincoln center theater) | Andre Bishop |
@@ -1037,6 +1938,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Animation & Projection Design | 59 Studio |
+| Hair and Wig Design | Paul Huntley |
+| Make-Up Design | Cynthia Demand |
+| UK Associate Costume Designer | Johanna Coe |
+| UK Associate Lighting Designer | Nick Simmons |
+| UK Associate Sound Designer | John Owens |
+| US Assistant Sound Designer | Bridget O'Connor |
+| US Associate Costume Designer | Sarah Laux |
+| US Associate Lighting Designer | Karen Spahn |
+| US Associate Set Designer | Frank McCullough |
 | costume designer | Rae Smith |
 | lighting designer | Paule Constable |
 | puppet designer | Adrian Kohler |
@@ -1046,6 +1957,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne, SpotCo |
+| Assistant Company Manager | Rachel Scheer |
+| Associate Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal |
+| Boyett Theatricals Producer | Tim Levy |
+| Co-Producer | National Angels Limited |
+| Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal, Lizbeth Cone, Matthew Markoff |
+| General Press Representative | The Hartman Group |
+| LCT Associate General Manager | Jessica Niebanck, Meghan Lantzy |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel, Jessica Niebanck |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Amanda Kaus, Barbara Carroll |
+| Marketing | SpotCo |
+| NT Associate Producer | Robin Hawkes |
+| NT Marketing | Alex Bayley |
+| NT Producer | Chris Harper |
+| NT Technical Producer | Katrina Gilroy |
+| Online Marketing | SpotCo |
+| Original Producer | National Theatre |
+| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
+| Producer | Lincoln Center Theater, National Theatre |
 | advertising | Inc. Serino Coyne |
 | casting | Daniel Swee |
 | general manager | Adam Siegel |
@@ -1056,7 +1988,13 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Amy Marsico, Brian Bogin, Christopher Munnell, Lisa Iacucci |
+| LCT Associate Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Rick Steiger |
+| Stage Manager | Rick Steiger |
 
 ## Orchestra
 
@@ -1066,6 +2004,24 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptor | Nick Stafford |
+| Artistic Associate | Samuel Adamson |
+| Author | Michael Morpurgo |
+| Costumes | Rae Smith |
+| Dialect Coach | Gillian Lane Plescia |
+| Drawings | Rae Smith |
+| Fight Captain | Elliot Villar, Ian Lassiter |
+| Lighting | Paule Constable |
+| Music | Adrian Sutton |
+| Photographer | Paul Kolnik |
+| Produced in Association with | Bob Boyett, Handspring Puppet Company, War Horse LP |
+| Puppet Direction, Design and Fabrication | Handspring Puppet Company |
+| Puppet Direction, Design and Fabrication for Handspring Puppet Company | Adrian Kohler, Basil Jones |
+| Puppetry Associate | Lake Simons, Matt Acheson |
+| Sets | Rae Smith |
+| Songmaker | John Tams |
+| Sound | Christopher Shutt |
+| Vocal Coach | Kate Wilson |
 | playwright | Nick Stafford |
 | source material (based on novel) | Michael Morpurgo |
 | videographer | Leo Warner |
@@ -1120,14 +2076,9 @@ Behind the lines, in a British encampment, Albert tells his story to a nurse jus
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-12-04"
   opening: "1979-12-20"
   closing: "1980-01-27"
 counts:
-  previews: null
+  previews: 19
   performances: 45
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1979-12-20"
       end: "1980-01-27"
@@ -261,7 +261,210 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Christmas Past; Tenant's Representative"
+      performer: "Larry Marshall"
+      person_id: "64748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christmas Future; Minister"
+      performer: "Robert Jackson"
+      person_id: "94297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christmas Present; Mary"
+      performer: "Saundra McClain"
+      person_id: "98879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tiny Tim"
+      performer: "Kevin Babb"
+      person_id: "63584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crachit Daughter; Ensemble"
+      performer: "Shirley Black Brown"
+      person_id: "99890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salvation Army Trio Member; Trio Member"
+      performer: "Deborah Lynn Bridges"
+      person_id: "22697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salvation Army Trio Member; Trio Member"
+      performer: "Deborah Burrell"
+      person_id: "22667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roslyn Burrough"
+      person_id: "96362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Christopher"
+      person_id: "8175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Young Scrooge"
+      performer: "Duane Davis"
+      person_id: "25861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Mary"
+      performer: "Loretta Devine"
+      person_id: "68583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ronald Dunham"
+      person_id: "95749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Milton B. Grayson, Jr."
+      person_id: "pbp-miltonbgraysonjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Linda James"
+      person_id: "67770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevin Jeff"
+      person_id: "63651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salvation Army Trio Member; Trio Member"
+      performer: "Jenifer Lewis"
+      person_id: "54408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Martha Crachit"
+      performer: "Carol Lynn Maillard"
+      person_id: "14775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crachit Daughter; Ensemble"
+      performer: "Allison Reneé Manson"
+      person_id: "3880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gospel Singer"
+      performer: "Esther Marrow"
+      person_id: "90565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Time"
+      performer: "Frances Morgan"
+      person_id: "34762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Young Scrooge's Assistant"
+      performer: "Vernal Polson"
+      person_id: "106979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Crachit; Deacon"
+      performer: "John Russell"
+      person_id: "58467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Reverend Byrd"
+      performer: "Ned Wright"
+      person_id: "84073"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ensemble"
+      performer: "Prudence Darby"
+      person_id: "90460"
+      covers: null
+      start: null
+      end: null
+    - character: "Christmas Future"
+      performer: "Kevin Jeff"
+      person_id: "63651"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Mary"
+      performer: "Carol Lynn Maillard"
+      person_id: "14775"
+      covers: null
+      start: null
+      end: null
+    - character: "Scrooge"
+      performer: "Larry Marshall"
+      person_id: "64748"
+      covers: null
+      start: null
+      end: null
+    - character: "Christmas Past; Ensemble"
+      performer: "Otis Sallid"
+      person_id: "86320"
+      covers: null
+      start: null
+      end: null
+    - character: "Christmas Present; Mrs. Crachit, Deacon's Wife"
+      performer: "Gloria Sauve"
+      person_id: "41132"
+      covers: null
+      start: null
+      end: null
+    - character: "Marley"
+      performer: "Ned Wright"
+      person_id: "84073"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -289,6 +492,26 @@ people:
       role: "dance music arranger"
       name: "Timothy Graphenreed"
       person_id: "105058"
+    - department: "music"
+      role: "Musical Director"
+      name: "Howard A Roberts"
+      person_id: "47344"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Lloyd Mayers"
+      person_id: "68248"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Additional Choral Arrangements"
+      name: "Howard A Roberts"
+      person_id: "47344"
     - department: "direction"
       role: "associate choreographer"
       name: "Frances Lee Morgan"
@@ -301,6 +524,18 @@ people:
       role: "director"
       name: "Philip Rose"
       person_id: "89832"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Rose"
+      person_id: "89832"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Peters"
+      person_id: "79062"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Frances Morgan"
+      person_id: "34762"
     - department: "design"
       role: "costume designer"
       name: "Ann Emonts"
@@ -317,6 +552,38 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Emonts"
+      person_id: "5261"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Hair Design"
+      name: "Breelun Daniels"
+      person_id: "12698"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Breelun Daniels"
+      person_id: "12698"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michael Robinson"
+      person_id: "79118"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Michael Robinson"
+      person_id: "79118"
   producers:
     - role: "producer"
       name: "Albert W Selden"
@@ -327,6 +594,21 @@ people:
     - role: "producer (in association with)"
       name: "Columbia Pictures"
       person_id: "19394"
+    - role: "Producer"
+      name: "Ridgely Bullock"
+      person_id: "pbp-ridgelybullock"
+    - role: "Producer"
+      name: "Albert Selden"
+      person_id: "2236"
+    - role: "Associate Producer"
+      name: "Leslie K. Bullock"
+      person_id: "pbp-lesliekbullock"
+    - role: "Associate Producer"
+      name: "Anthony Weymouth"
+      person_id: "6282"
+    - role: "Associate Producer"
+      name: "Kimako"
+      person_id: "pbp-kimako"
   crew:
     - role: "assistant stage manager"
       name: "Lisa Blackwell"
@@ -337,6 +619,15 @@ people:
     - role: "stage manager"
       name: "Nate Barnett"
       person_id: "83883"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Nate Barnett"
+      person_id: "83883"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Blackwell"
+      person_id: "67961"
   orchestra: []
   replacements: []
 box_office:
@@ -383,12 +674,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -409,19 +697,20 @@ sources:
 
 # Comin' Uptown
 
-*Original musical · opened 20 December 1979 at the Winter Garden Theatre (Broadway), New York*
+*Original musical · opened 20 December 1979 at the Winter Garden Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-12-20 |
-| Previewed from | — |
+| Previewed from | 1979-12-04 |
+| Previews | 19 |
 | Closed | 1980-01-27 |
 | Performances | 45 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -433,16 +722,35 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bob Crachit | John Russell |
+| Bob Crachit; Deacon | John Russell |
 | Christmas Future | Robert Jackson |
+| Christmas Future; Minister | Robert Jackson |
 | Christmas Past | Otis Sallid |
+| Christmas Past; Tenant's Representative | Larry Marshall |
+| Christmas Present; Mary | Saundra McClain |
 | Crachit Daughter | Allison R Manson |
+| Crachit Daughter; Ensemble | Allison Reneé Manson |
+| Crachit Daughter; Ensemble | Shirley Black Brown |
 | Ensemble | Vernal Polson |
 | Ensemble | Eric Sawyer |
 | Ensemble | Faruma Williams |
 | Ensemble | Gloria Sauve |
+| Ensemble | Kevin Jeff |
 | Ensemble | Kiki Shepard |
+| Ensemble | Linda James |
+| Ensemble | Barbara Christopher |
 | Ensemble | Prudence Darby |
 | Ensemble | Raymond Patterson |
+| Ensemble | Ronald Dunham |
+| Ensemble | Roslyn Burrough |
+| Ensemble | Milton B. Grayson, Jr. |
+| Ensemble; Gospel Singer | Esther Marrow |
+| Ensemble; Martha Crachit | Carol Lynn Maillard |
+| Ensemble; Reverend Byrd | Ned Wright |
+| Ensemble; Time | Frances Morgan |
+| Ensemble; Tiny Tim | Kevin Babb |
+| Ensemble; Young Scrooge | Duane Davis |
+| Ensemble; Young Scrooge's Assistant | Vernal Polson |
 | Gospel Singer | Esther Marrow |
 | Harlem Resident | Frances Lee Morgan |
 | Harlem Resident | Kevin Jeff |
@@ -459,23 +767,44 @@ No pre-Broadway engagement recorded.
 | Recreation Center Director (Mary)/Christmas Present | Saundra McClain |
 | Rev. Byrd | Ned Wright |
 | Salvation Army Trio Member | Deborah Lynn Bridges |
+| Salvation Army Trio Member; Trio Member | Deborah Burrell |
+| Salvation Army Trio Member; Trio Member | Deborah Lynn Bridges |
+| Salvation Army Trio Member; Trio Member | Jenifer Lewis |
 | Scrooge | Gregory Hines |
 | Tenant's Representative | Larry Marshall |
 | Tiny Tim | Kevin Babb |
 | Trio | Deborah Burrell |
 | Trio | Jenifer Lewis |
+| Young Mary | Loretta Devine |
 | Young Scrooge | Duane Davis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Christmas Future | Kevin Jeff | Understudy/Swing |
+| Christmas Past; Ensemble | Otis Sallid | Understudy/Swing |
+| Christmas Present; Mrs. Crachit, Deacon's Wife | Gloria Sauve | Understudy/Swing |
+| Ensemble | Prudence Darby | Understudy/Swing |
+| Marley | Ned Wright | Understudy/Swing |
+| Scrooge | Larry Marshall | Understudy/Swing |
+| Young Mary | Carol Lynn Maillard | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Choral Arrangements | Howard A Roberts |
+| Assistant Conductor | Lloyd Mayers |
+| Music Orchestrations | Garry Sherman |
+| Musical Director | Howard A Roberts |
+| Vocal Arrangements | Garry Sherman |
 | assistant conductor | Lloyd Mayers |
 | composer | Garry Sherman |
 | dance music arranger | Timothy Graphenreed |
@@ -487,6 +816,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Frances Morgan |
+| Choreographer | Michael Peters |
+| Director | Philip Rose |
 | associate choreographer | Frances Lee Morgan |
 | choreographer | Michael Peters |
 | director | Philip Rose |
@@ -495,6 +827,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Emonts |
+| Hair Design | Breelun Daniels, Michael Robinson |
+| Lighting Design | Gilbert V. Hemsley Jr. |
+| Make-Up Design | Breelun Daniels, Michael Robinson |
+| Scenic Design | Robin Wagner |
+| Sound Design | Jack Shearing |
 | costume designer | Ann Emonts |
 | hair designer | Michael Craig Robinson |
 | scenic designer | Robin Wagner |
@@ -504,6 +842,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Anthony Weymouth, Kimako, Leslie K. Bullock |
+| Casting | Lynda Watson |
+| Company Manager | Louise M Bayer |
+| General Manager | Jay Kingwill |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
+| Producer | Albert Selden, Ridgely Bullock |
 | advertising | Ash  LeDonne |
 | associate producer | Anthony Weymouth |
 | casting | Lynda Watson |
@@ -518,6 +864,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lisa Blackwell |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Nate Barnett |
 | assistant stage manager | Lisa Blackwell |
 | production stage manager | Mortimer Halpern |
 | stage manager | Nate Barnett |
@@ -530,6 +879,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "A Christmas Carol" | Charles Dickens |
+| Book | Peter Udell, Philip Rose |
+| Dance Arrangements | Timothy Graphenreed |
+| Featured Songs | Willie Strickland |
+| Lyrics | Peter Udell |
+| Music | Garry Sherman |
+| Produced in association with | Columbia Pictures |
 | assistant to mr. wagner | John Kasarda |
 | source material (based on book) | Charles Dickens |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -558,15 +914,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

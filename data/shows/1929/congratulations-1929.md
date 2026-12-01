@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-04-30"
-  closing: null
+  closing: "1929-06-01"
 counts:
   previews: null
   performances: 39
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1929-04-30"
-      end: null
+      end: "1929-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tony Sicardo"
+      performer: "George Anderson"
+      person_id: "pbp-georgeanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,10 +164,17 @@ people:
       role: "director (staging)"
       name: "Edward Clarke Lilley"
       person_id: "27770"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lawrence Shubert Lawrence, Sr."
+      person_id: "pbp-lawrenceshubertlawrencesr"
   crew: []
   orchestra: []
   replacements: []
@@ -197,7 +211,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -227,12 +240,13 @@ sources:
 | --- | --- |
 | Opened | 1929-04-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-06-01 |
 | Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -258,6 +272,7 @@ No pre-Broadway engagement recorded.
 | Susie Curtis | Virginia Howell |
 | Tim Murry | John T Doyle |
 | Tony Sicardo | "i" George Anderson |
+| Tony Sicardo | George Anderson |
 | Wilmer Farrell | Max Von Mitzel |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -265,6 +280,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -274,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Clarke Lilley |
 | director (staging) | Edward Clarke Lilley |
 
 ## Design
@@ -284,6 +304,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lawrence Shubert Lawrence, Sr. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -298,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Morgan Wallace |
 | playwright | Morgan Wallace |
 
 ## Box Office
@@ -318,7 +340,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-03-22"
   opening: "1971-03-29"
   closing: "1971-06-26"
 counts:
-  previews: null
+  previews: 8
   performances: 104
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,22 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Standby"
+      performer: "Monica Moran"
+      person_id: "81666"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Director"
       name: "Gene Saks"
       person_id: "38031"
     - department: "design"
@@ -99,6 +109,18 @@ people:
       role: "costume designer"
       name: "Winn Morton"
       person_id: "111991"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Winn Morton"
+      person_id: "111991"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -106,11 +128,26 @@ people:
     - role: "producer"
       name: "Michael Myerberg"
       person_id: "79007"
+    - role: "Producer"
+      name: "Michael Myerberg"
+      person_id: "79007"
+    - role: "Producer"
+      name: "Peter Bridge"
+      person_id: "89045"
+    - role: "Producer"
+      name: "Eddie Kulukundis"
+      person_id: "26769"
   crew:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
     - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -144,11 +181,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -183,7 +217,8 @@ How the Other Half Loves is a 1969 play in two acts by British playwright Alan A
 | Field | Value |
 | --- | --- |
 | Opened | 1971-03-29 |
-| Previewed from | — |
+| Previewed from | 1971-03-22 |
+| Previews | 8 |
 | Closed | 1971-06-26 |
 | Performances | 104 |
 | Intermissions | 0 |
@@ -211,7 +246,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Monica Moran | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -221,12 +262,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
 | director | Gene Saks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Winn Morton |
+| Lighting Design | Peggy Clark |
+| Scenic Design | David Mitchell |
 | costume designer | Winn Morton |
 | lighting designer | Peggy Clark |
 | scenic designer | David Mitchell |
@@ -235,6 +280,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | G Warren McClane |
+| Press Representative | Edie Kean, Harvey B Sabinson, Lee Solters, Leo Stern |
+| Producer | Eddie Kulukundis, Michael Myerberg, Peter Bridge |
 | general manager | G Warren McClane |
 | press representative | Leo Stern |
 | producer | Michael Myerberg |
@@ -244,6 +292,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Wayne Carson |
 | production stage manager | Mortimer Halpern |
 | stage manager | Wayne Carson |
 
@@ -255,6 +305,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Lawrence Shubert Lawrence, Jr. |
+| Production Executive | Tom Erhardt |
+| Writer | Alan Ayckbourn |
 | playwright | Alan Ayckbourn |
 
 ## Box Office
@@ -275,8 +328,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -284,7 +335,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

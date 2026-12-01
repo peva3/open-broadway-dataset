@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-10-04"
   opening: "1982-10-14"
   closing: "1982-10-23"
 counts:
-  previews: null
+  previews: 12
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Collard Darnell; Katty Foster; Marshael Foster"
+      performer: "Annalee Jefferies"
+      person_id: "5762"
+      covers: null
+      start: null
+      end: null
+    - character: "Pixrose Wilson"
+      performer: "Mary Anne Dorward"
+      person_id: "75557"
+      covers: null
+      start: null
+      end: null
+    - character: "Leon Darnell; Wayne Foster"
+      performer: "Gregory Grove"
+      person_id: "41974"
+      covers: null
+      start: null
+      end: null
+    - character: "Brocker Slade"
+      performer: "Bing Russell"
+      person_id: "11644"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,6 +139,10 @@ people:
       role: "assistant to the director"
       name: "John Gilliss"
       person_id: "57557"
+    - department: "direction"
+      role: "Director"
+      name: "Ulu Grosbard"
+      person_id: "106405"
     - department: "design"
       role: "sound designer"
       name: "David Rapkin"
@@ -131,6 +159,22 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Rapkin"
+      person_id: "22182"
   producers:
     - role: "associate producer"
       name: "Arla Sorkin Manson"
@@ -138,11 +182,35 @@ people:
     - role: "producer"
       name: "FDM Productions"
       person_id: "33352"
+    - role: "Producer"
+      name: "Ulu Grosbard"
+      person_id: "106405"
+    - role: "Producer"
+      name: "FDM Productions"
+      person_id: "33352"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Nan Pearlman"
+      person_id: "83374"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc."
+      person_id: "pbp-warnertheatreproductionsinc"
+    - role: "Associate Producer"
+      name: "Arla Sorkin Manson"
+      person_id: "6554"
   crew:
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "stage manager"
+      name: "Wendy Chapin"
+      person_id: "109688"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Stage Manager"
       name: "Wendy Chapin"
       person_id: "109688"
   orchestra: []
@@ -176,12 +244,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -207,7 +272,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-10-14 |
-| Previewed from | — |
+| Previewed from | 1982-10-04 |
+| Previews | 12 |
 | Closed | 1982-10-23 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -239,7 +305,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brocker Slade | Bing Russell | Understudy/Swing |
+| Collard Darnell; Katty Foster; Marshael Foster | Annalee Jefferies | Understudy/Swing |
+| Leon Darnell; Wayne Foster | Gregory Grove | Understudy/Swing |
+| Pixrose Wilson | Mary Anne Dorward | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -249,12 +324,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ulu Grosbard |
 | assistant to the director | John Gilliss |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | Santo Loquasto |
+| Sound Design | David Rapkin |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Santo Loquasto |
@@ -264,6 +344,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Arla Sorkin Manson |
+| Casting | McCorkle/Sturtevant |
+| Company Manager | Susan Bell |
+| General Manager | James Walsh |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Elliot Martin, FDM Productions, Nan Pearlman, Ulu Grosbard, Warner Theatre Productions, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Arla Sorkin Manson |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -276,6 +363,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Franklin Keysar |
+| Stage Manager | Wendy Chapin |
 | production stage manager | Franklin Keysar |
 | stage manager | Wendy Chapin |
 
@@ -287,6 +376,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| World Premiere | Hartford Stage |
+| Writer | Beth Henley |
 | playwright | Beth Henley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -308,8 +399,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -317,7 +406,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

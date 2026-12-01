@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1944-10-30"
       end: "1944-11-04"
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Molly Levenseller"
+      performer: "Viola Roache"
+      person_id: "107596"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,11 +115,26 @@ people:
       role: "director"
       name: "Robert Keith"
       person_id: "94337"
+    - department: "direction"
+      role: "Director"
+      name: "Owen Davis"
+      person_id: "86400"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Keith"
+      person_id: "94337"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
       person_id: "27913"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+  producers:
+    - role: "Producer"
+      name: "Robert Keith"
+      person_id: "94337"
   crew: []
   orchestra: []
   replacements: []
@@ -170,7 +192,7 @@ sources:
 
 # No Way Out
 
-*Original play · opened 30 October 1944 at the Cort Theatre (Broadway), New York*
+*Original play · opened 30 October 1944 at the Cort Theatre, New York*
 
 ## Run
 
@@ -178,11 +200,12 @@ sources:
 | --- | --- |
 | Opened | 1944-10-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-11-04 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -202,6 +225,7 @@ No pre-Broadway engagement recorded.
 | Dr. Walter Levenseller | Donald Foster |
 | Hesther Darrow | Jean Casto |
 | Jim Slade | Maurice Burke |
+| Molly Levenseller | Viola Roache |
 | Napoleon | John Marriott |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -209,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,17 +246,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Owen Davis, Robert Keith |
 | director | Robert Keith |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Edward Gilbert |
 | scenic designer | Edward Gilbert |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Robert Keith |
 
 ## Stage Crew
 
@@ -242,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Owen Davis |
 | playwright | Owen Davis |
 
 ## Box Office

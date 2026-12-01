@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-10-09"
-  closing: null
+  closing: "1933-10-31"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1933-10-09"
-      end: null
+      end: "1933-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sally Marsh"
+      performer: "Nancy Carroll"
+      person_id: "pbp-nancycarroll"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,14 +108,25 @@ people:
       role: "director (staging)"
       name: "Leon Gordon"
       person_id: "66214"
+    - department: "direction"
+      role: "Staging"
+      name: "Leon Gordon"
+      person_id: "66214"
     - department: "design"
       role: "scenic designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
       name: "P Dodd Ackerman"
       person_id: "86450"
   producers:
     - role: "producer (in association with)"
       name: "W Herbert Adams"
       person_id: "108476"
+    - role: "Producer"
+      name: "Leon Gordon"
+      person_id: "66214"
   crew: []
   orchestra: []
   replacements: []
@@ -145,7 +163,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -175,12 +192,13 @@ sources:
 | --- | --- |
 | Opened | 1933-10-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-10-31 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -199,12 +217,17 @@ No pre-Broadway engagement recorded.
 | Miss Wales | Miriam Battista |
 | Rockett | Jack Easton |
 | Sally Marsh | "i" Nancy Carroll |
+| Sally Marsh | Nancy Carroll |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -214,18 +237,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leon Gordon |
 | director (staging) | Leon Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Leon Gordon |
 | producer (in association with) | W Herbert Adams |
 
 ## Stage Crew
@@ -240,6 +266,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | W Herbert Adams |
+| Writer | Leon Gordon |
 | playwright | Leon Gordon |
 
 ## Box Office
@@ -260,7 +288,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

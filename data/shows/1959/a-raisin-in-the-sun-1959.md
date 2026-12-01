@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1959-03-10"
   opening: "1959-03-11"
   closing: "1960-06-25"
 counts:
-  previews: null
+  previews: 1
   performances: 530
   intermissions: 0
 runtime_minutes: null
@@ -121,7 +121,92 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ossie Davis"
+      person_id: "86291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ed Hall"
+      person_id: "pbp-edhall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moving Man"
+      performer: "Ed Hall"
+      person_id: "pbp-edhall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lincoln Kilpatrick"
+      person_id: "67709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Richardson"
+      person_id: "16898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Murchison"
+      performer: "Louis Gossett, Jr."
+      person_id: "pbp-louisgossettjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moving Man"
+      performer: "Douglas Turner Ward"
+      person_id: "25756"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Beneatha Younger; Ruth Younger"
+      performer: "Frances Foster"
+      person_id: "34630"
+      covers: null
+      start: null
+      end: null
+    - character: "George Murchison; Joseph Asagai"
+      performer: "Ed Hall"
+      person_id: "pbp-edhall"
+      covers: null
+      start: null
+      end: null
+    - character: "Lena Younger"
+      performer: "Beah Richards"
+      person_id: "8720"
+      covers: null
+      start: null
+      end: null
+    - character: "Travis Younger"
+      performer: "Charles Richardson"
+      person_id: "16898"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobo"
+      performer: "Douglas Turner Ward"
+      person_id: "25756"
+      covers: null
+      start: null
+      end: null
+    - character: "Karl Lindner"
+      performer: "Mervyn Williams"
+      person_id: "78321"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -129,10 +214,18 @@ people:
       role: "director"
       name: "Lloyd Richards"
       person_id: "68260"
+    - department: "direction"
+      role: "Director"
+      name: "Lloyd Richards"
+      person_id: "68260"
     - department: "design"
       role: "sound designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Sound Design"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
   producers:
     - role: "assistant to the producer"
       name: "Kenneth Schwartz"
@@ -140,6 +233,12 @@ people:
     - role: "producer"
       name: "Philip Rose"
       person_id: "89832"
+    - role: "Producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
+      name: "David J Cogan"
+      person_id: "21877"
   crew:
     - role: "production stage manager"
       name: "Leonard Auerbach"
@@ -147,8 +246,33 @@ people:
     - role: "stage manager"
       name: "Mervyn Williams"
       person_id: "78321"
+    - role: "Production Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Stage Manager"
+      name: "Mervyn Williams"
+      person_id: "78321"
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Billie Allen"
+      person_id: "11336"
+      character: "Beneatha Younger"
+    - role: "Replacement Performer"
+      name: "Lincoln Kilpatrick"
+      person_id: "67709"
+      character: "George Murchison; Joseph Asagai"
+    - role: "Replacement Performer"
+      name: "Tyrone Cooper"
+      person_id: "pbp-tyronecooper"
+      character: "Travis Younger"
+    - role: "Replacement Performer"
+      name: "Elwood Smith"
+      person_id: "30506"
+      character: "Walter Lee Younger"
 box_office:
   source: null
   first_week: null
@@ -238,11 +362,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -278,7 +399,8 @@ A Raisin in the Sun is a play by Lorraine Hansberry that debuted on Broadway in 
 | Field | Value |
 | --- | --- |
 | Opened | 1959-03-11 |
-| Previewed from | — |
+| Previewed from | 1959-03-10 |
+| Previews | 1 |
 | Closed | 1960-06-25 |
 | Performances | 530 |
 | Intermissions | 0 |
@@ -298,21 +420,44 @@ No pre-Broadway engagement recorded.
 | Beneatha Younger | Frances Foster |
 | Bobo | Lonne Elder III |
 | George Murchison | Louis Gossett |
+| George Murchison | Louis Gossett, Jr. |
 | Joseph Asagai | Ivan Dixon |
 | Karl Lindner | John Fiedler |
 | Karl Lindner | Mervyn Williams |
 | Lena Younger | Claudia McNeil |
 | Lena Younger | Beah Richards |
+| Moving Man | Douglas Turner Ward |
+| Moving Man | Ed Hall |
 | Ruth Younger | Ruby Dee |
 | Travis Younger | Charles Richardson |
 | Travis Younger | Glynn Turman |
+| Unnamed role | Charles Richardson |
+| Unnamed role | Lincoln Kilpatrick |
+| Unnamed role | Ossie Davis |
+| Unnamed role | Ed Hall |
 | Walter Lee Younger | Sidney Poitier |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beneatha Younger; Ruth Younger | Frances Foster | Understudy/Swing |
+| Bobo | Douglas Turner Ward | Understudy/Swing |
+| George Murchison; Joseph Asagai | Ed Hall | Understudy/Swing |
+| Karl Lindner | Mervyn Williams | Understudy/Swing |
+| Lena Younger | Beah Richards | Understudy/Swing |
+| Travis Younger | Charles Richardson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beneatha Younger | Billie Allen | Replacement Performer |
+| George Murchison; Joseph Asagai | Lincoln Kilpatrick | Replacement Performer |
+| Travis Younger | Tyrone Cooper | Replacement Performer |
+| Walter Lee Younger | Elwood Smith | Replacement Performer |
 
 ## Music
 
@@ -322,18 +467,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lloyd Richards |
 | director | Lloyd Richards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Sound Design | Masque Sound Engineering Company |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| General Manager | Walter Fried |
+| Press Representative | James D Proctor, Merle Debuskey |
+| Producer | David J Cogan, Philip Rose |
 | advertising | Fred Golden |
 | assistant to the producer | Kenneth Schwartz |
 | general manager | Walter Fried |
@@ -344,6 +495,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Leonard Auerbach, Peter Lawrence |
+| Stage Manager | Mervyn Williams |
 | production stage manager | Leonard Auerbach |
 | stage manager | Mervyn Williams |
 
@@ -355,6 +508,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costumes | Virginia Volland |
+| Designed | Ralph Alswang |
+| Lighted | Ralph Alswang |
+| Writer | Lorraine Hansberry |
 | playwright | Lorraine Hansberry |
 | theatre owner / operator | The Shubert Organization |
 
@@ -390,14 +547,12 @@ Walter is oblivious to the stark contrast between George and Joseph: his pursuit
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

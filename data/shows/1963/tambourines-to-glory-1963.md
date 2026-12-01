@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-10-30"
   opening: "1963-11-02"
   closing: "1963-11-23"
 counts:
-  previews: null
+  previews: 2
   performances: 48
   intermissions: 1
 runtime_minutes: null
@@ -226,6 +226,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Marshall; Policeman; Tambourine Temple Choir, Passerby, Cabaret Patron, etc.; Windus"
+      performer: "Rudy Challenger"
+      person_id: "96816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Glorietta; Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Helen Ferguson"
+      person_id: "45182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big-Eyed Buddy Lomax"
+      performer: "Louis Gossett, Jr."
+      person_id: "pbp-louisgossettjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Alma L Hubbard"
+      person_id: "3943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mattie Morningside; Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Rosalie King"
+      person_id: "95949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Deacon; Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Clark Morgan"
+      person_id: "18724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Deacon; A Marshall; Bartender; Prison Warden; Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Garwood Perkins"
+      person_id: "37667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Glorietta; Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Tina Sattin"
+      person_id: "105147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Deacon; Brother Bud"
+      performer: "Brother John Sellers"
+      person_id: "pbp-brotherjohnsellers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Deacon; Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Laurence Watson"
+      person_id: "65149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Clyde; Minister of Music; Youth"
+      performer: "Clyde Williams"
+      person_id: "19233"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -238,8 +315,16 @@ people:
       role: "composer"
       name: "Jobe Huntley"
       person_id: "56157"
+    - department: "music"
+      role: "Choral Director"
+      name: "Clara Ward"
+      person_id: "18548"
     - department: "direction"
       role: "director"
+      name: "Nikos Psacharopoulos"
+      person_id: "84881"
+    - department: "direction"
+      role: "Director"
       name: "Nikos Psacharopoulos"
       person_id: "84881"
     - department: "design"
@@ -250,8 +335,26 @@ people:
       role: "lighting designer"
       name: "Peter Hunt"
       person_id: "89233"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Hunt"
+      person_id: "89233"
   producers:
     - role: "producer"
+      name: "Sydney S Baron"
+      person_id: "102572"
+    - role: "Producer"
+      name: "S &amp; H Venture"
+      person_id: "pbp-samphventure"
+    - role: "Producer"
       name: "Sydney S Baron"
       person_id: "102572"
   crew:
@@ -261,6 +364,12 @@ people:
     - role: "production stage manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "Production Stage Manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+    - role: "Stage Manager"
+      name: "Otis Young"
+      person_id: "86329"
   orchestra: []
   replacements: []
 box_office:
@@ -295,7 +404,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -331,7 +439,8 @@ Tambourines to Glory is a gospel play with music by Langston Hughes and Jobe Hun
 | Field | Value |
 | --- | --- |
 | Opened | 1963-11-02 |
-| Previewed from | — |
+| Previewed from | 1963-10-30 |
+| Previews | 2 |
 | Closed | 1963-11-23 |
 | Performances | 48 |
 | Intermissions | 1 |
@@ -350,11 +459,20 @@ No pre-Broadway engagement recorded.
 | A Deacon | John Sellers |
 | A Deacon | Clark Morgan |
 | A Deacon | Laurence Watson |
+| A Deacon; A Marshall; Bartender; Prison Warden; Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Garwood Perkins |
+| A Deacon; Brother Bud | Brother John Sellers |
+| A Deacon; Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Clark Morgan |
+| A Deacon; Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Laurence Watson |
 | A Glorietta | Tina Sattin |
+| A Glorietta; Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Tina Sattin |
+| A Glorietta; Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Helen Ferguson |
 | A Marshall | Garwood Perkins |
+| A Marshall; Policeman; Tambourine Temple Choir, Passerby, Cabaret Patron, etc.; Windus | Rudy Challenger |
 | Big-Eyed Buddy Lomax | Louis Gossett |
+| Big-Eyed Buddy Lomax | Louis Gossett, Jr. |
 | Birdie Lee | Clara Ward |
 | Brother Clyde | Clyde Williams |
+| Brother Clyde; Minister of Music; Youth | Clyde Williams |
 | C.J. Moore | Robert Guillaume |
 | Chicken-Crow-for-Day | Joseph Attles |
 | Deaconess Lucy Mae Hobbs | Lynn Hamilton |
@@ -362,6 +480,7 @@ No pre-Broadway engagement recorded.
 | Gloria Dawn | Anna English |
 | Laura Wright Reed | Hilda Simms |
 | Marietta Johnson | Micki Grant |
+| Mattie Morningside; Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Rosalie King |
 | Minister of Music | Alton Williams |
 | Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Theresa Merritt |
 | Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Adele Schofield |
@@ -370,6 +489,7 @@ No pre-Broadway engagement recorded.
 | Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Claretta Freemon |
 | Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Dorothy Drake |
 | Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Alma Hubbard |
+| Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Alma L Hubbard |
 | Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Helen Ferguson |
 | Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Judd Jones |
 | Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Julie Merrell |
@@ -382,10 +502,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Clara Ward |
 | choral director | Clara Ward |
 | composer | Jobe Huntley |
 
@@ -393,12 +518,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Nikos Psacharopoulos |
 | director | Nikos Psacharopoulos |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Conklin |
+| Lighting Design | Peter Hunt |
+| Scenic Design | John Conklin |
 | costume designer | John Conklin |
 | lighting designer | Peter Hunt |
 
@@ -406,6 +535,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press | Irvin Dorfman, Ted Goldsmith |
+| Press Representative | Nat N Dorfman |
+| Producer | S &amp; H Venture, Sydney S Baron |
 | press representative | Ted Goldsmith |
 | producer | Sydney S Baron |
 
@@ -413,6 +545,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Blofson |
+| Stage Manager | Otis Young |
 | production stage manager | Richard Blofson |
 | stage manager | Otis Young |
 
@@ -424,6 +558,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation from the novel | Langston Hughes |
+| Lyrics | Langston Hughes |
+| Music | Jobe Huntley |
+| Writer | Langston Hughes |
 | playwright | Langston Hughes |
 
 ## Box Office
@@ -444,7 +582,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

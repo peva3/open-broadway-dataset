@@ -107,12 +107,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jimmy Rogers"
+      performer: "Carl J Julius"
+      person_id: "14303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gale; Savannah"
+      performer: "Beatrice White"
+      person_id: "8914"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "J J White"
+      person_id: "49553"
+    - department: "direction"
+      role: "Staging"
       name: "J J White"
       person_id: "49553"
   producers: []
@@ -182,6 +200,7 @@ sources:
 | --- | --- |
 | Opened | 1931-12-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -201,7 +220,9 @@ No pre-Broadway engagement recorded.
 | Dane Lawson | Abram Gillette |
 | Dorothy Donavan | Julie Hornaday |
 | Gale | Beatrice White |
+| Gale; Savannah | Beatrice White |
 | Henry Rogers | Jack Bennett |
+| Jimmy Rogers | Carl J Julius |
 | Jimmy Rogers | Carl Julius |
 | Mabel Rogers | Elwyn Harvey |
 | Margaret | Dorothy Lawson |
@@ -215,6 +236,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,6 +248,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | J J White |
 | director (staging) | J J White |
 
 ## Design
@@ -245,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Aurania Rouverol |
 | playwright | Aurania Rouverol |
 
 ## Box Office

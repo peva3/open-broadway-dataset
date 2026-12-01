@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-12-27"
   opening: "1975-01-29"
   closing: "1975-02-01"
 counts:
-  previews: null
+  previews: 21
   performances: 10
   intermissions: 1
 runtime_minutes: null
@@ -107,6 +107,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mercury; Miss America"
+      performer: "Brenda Bergman"
+      person_id: "12701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Can; President"
+      performer: "Dennis Doherty"
+      person_id: "23029"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -123,8 +137,16 @@ people:
       role: "musical director"
       name: "Karen Gustafson"
       person_id: "61786"
+    - department: "music"
+      role: "Musical Director"
+      name: "Karen Gustafson"
+      person_id: "61786"
     - department: "direction"
       role: "director"
+      name: "Paul Morrissey"
+      person_id: "87855"
+    - department: "direction"
+      role: "Director"
       name: "Paul Morrissey"
       person_id: "87855"
     - department: "design"
@@ -143,6 +165,22 @@ people:
       role: "costume designer"
       name: "Marsia Trender"
       person_id: "75012"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John J. Moore"
+      person_id: "pbp-johnjmoore"
+    - department: "design"
+      role: "Costume Design"
+      name: "Marsia Trender"
+      person_id: "75012"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
   producers:
     - role: "producer"
       name: "Andy Warhol"
@@ -150,8 +188,14 @@ people:
     - role: "producer (in association with)"
       name: "Richard Turley"
       person_id: "93212"
+    - role: "Producer"
+      name: "Andy Warhol"
+      person_id: "4918"
   crew:
     - role: "production stage manager"
+      name: "Michael Maurer"
+      person_id: "78948"
+    - role: "Production Stage Manager"
       name: "Michael Maurer"
       person_id: "78948"
   orchestra: []
@@ -188,7 +232,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -225,7 +268,8 @@ In 2009, a cast album was released through Varèse Sarabande.
 | Field | Value |
 | --- | --- |
 | Opened | 1975-01-29 |
-| Previewed from | — |
+| Previewed from | 1974-12-27 |
+| Previews | 21 |
 | Closed | 1975-02-01 |
 | Performances | 10 |
 | Intermissions | 1 |
@@ -245,8 +289,10 @@ No pre-Broadway engagement recorded.
 | Dr. Bomb | Harlan S Foss |
 | Ernie Hardy | Eric Lang |
 | King Can | Dennis Doherty |
+| King Can; President | Dennis Doherty |
 | Leroy | Mark Lawhead |
 | Mars | John Patrick Sundine |
+| Mercury; Miss America | Brenda Bergman |
 | Miss America | Brenda Bergman |
 | Neptune | Jennifer Elder |
 | Pluto | E Lynn Nickerson |
@@ -259,10 +305,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Karen Gustafson |
 | lyricist | John Phillips |
 | music arranger | Jim Tyler |
 | musical director | Karen Gustafson |
@@ -271,12 +322,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Morrissey |
 | director | Paul Morrissey |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Marsia Trender |
+| Lighting Design | Jules Fisher |
+| Scenic Design | John J. Moore |
+| Sound Design | Gary Harris |
 | costume designer | Marsia Trender |
 | lighting designer | Jules Fisher |
 | scenic designer | John Jay Moore |
@@ -286,6 +342,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Andy Warhol |
 | producer | Andy Warhol |
 | producer (in association with) | Richard Turley |
 
@@ -293,6 +350,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Maurer |
 | production stage manager | Michael Maurer |
 
 ## Orchestra
@@ -301,7 +359,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | John Phillips |
+| Lyrics | John Phillips |
+| Music | John Phillips |
+| Music Arrangements | Jim Tyler, Michael Gibson |
+| Produced in association with | Richard Turley |
 
 ## Box Office
 
@@ -321,7 +385,6 @@ Set on Earth, the Moon, and Canis Minor, the story revolves around the evil scie
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

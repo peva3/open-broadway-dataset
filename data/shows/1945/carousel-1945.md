@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1945-04-19"
       end: "1947-05-24"
@@ -464,6 +464,132 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Iva Withers"
+      person_id: "49087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arminy Livermore; Singer"
+      performer: "Connie Baxter"
+      person_id: "19434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Policeman; Singer"
+      performer: "Robert Byrn"
+      person_id: "93829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Seldon; Starkeeper"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise's Friend"
+      performer: "Kathleen Comegys"
+      person_id: "62455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Policeman; Dancer"
+      performer: "Larry Evers"
+      person_id: "64688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal; Singer"
+      performer: "Lester Freedman"
+      person_id: "66828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonathan Chase; Singer"
+      performer: "Richard H Gordon"
+      person_id: "92783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennie; Singer"
+      performer: "Joan Keenan"
+      person_id: "55943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; June Girl"
+      performer: "Pearl Lang"
+      person_id: "88388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ken Leroy"
+      person_id: "63185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Enoch Snow, Jr."
+      performer: "Ralph Linn"
+      person_id: "91110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Heavenly Friend"
+      performer: "Tom McDuffie"
+      person_id: "105506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penny Sinclair; Singer"
+      performer: "Marilyn Merkt"
+      person_id: "73860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Virginia Frazer"
+      performer: "Ginna Moise"
+      person_id: "40629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; Singer"
+      performer: "Blake Ritter"
+      person_id: "11715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Susan Peters"
+      performer: "Suzanne Tafel"
+      person_id: "102394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise's Friend"
+      performer: "Ralph Tucker"
+      person_id: "91210"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -492,6 +618,14 @@ people:
       role: "dance music arranger"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph Littau"
+      person_id: "59774"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -504,6 +638,14 @@ people:
       role: "director"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -512,10 +654,25 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "general stage manager"
       name: "Andy Anderson"
@@ -526,8 +683,68 @@ people:
     - role: "assistant stage manager"
       name: "Verlyn Webb"
       person_id: "106959"
+    - role: "General Stage Manager"
+      name: "Andy Anderson"
+      person_id: "4854"
+    - role: "Stage Manager"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "Assistant Stage Manager"
+      name: "Verlyn Webb"
+      person_id: "106959"
+    - role: "Assistant Stage Manager"
+      name: "Herman Magidson"
+      person_id: "46818"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Beth Nichols"
+      person_id: "10329"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "David Raher"
+      person_id: "22175"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Gisella Svetlik"
+      person_id: "40676"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Nathan Baker"
+      person_id: "83909"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Louis Freed"
+      person_id: "69078"
+      character: "Jonathan Chase"
+    - role: "Replacement Performer"
+      name: "Walter Hull"
+      person_id: "pbp-walterhull"
+      character: "Juggler"
+    - role: "Replacement Performer"
+      name: "Effie Afton"
+      person_id: "28672"
+      character: "Mrs. Mullin"
+    - role: "Replacement Performer"
+      name: "Ann Crowley"
+      person_id: "5230"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "George V Vincent"
+      person_id: "39517"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Robert Austin"
+      person_id: "93708"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Thomas LaMonaco"
+      person_id: "pbp-thomaslamonaco"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Calvin Thomas"
+      person_id: "14026"
+      character: "Starkeeper"
 box_office:
   source: null
   first_week: null
@@ -584,7 +801,7 @@ sources:
 
 # Carousel
 
-*Original musical · opened 19 April 1945 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 19 April 1945 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -597,11 +814,12 @@ Following the spectacular success of the first Rodgers and Hammerstein musical, 
 | --- | --- |
 | Opened | 1945-04-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-05-24 |
 | Performances | 890 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -614,9 +832,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Heavenly Friend | Jay Velie |
 | 1st Policeman | Robert Byrn |
+| 1st Policeman; Singer | Robert Byrn |
+| 2nd Heavenly Friend | Tom McDuffie |
+| 2nd Policeman; Dancer | Larry Evers |
+| Arminy Livermore; Singer | Connie Baxter |
 | Bessie | Mimi Strongin |
 | Billy Bigelow | John Raitt |
 | Boatswain | Peter Birch |
+| Captain; Singer | Blake Ritter |
 | Carnival Boy | Robert Pagent |
 | Carrie Pipperidge | Jean Darling |
 | Dancer | Sonia Joroff |
@@ -628,6 +851,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Fern Whitney |
 | Dancer | Frank Marasco |
 | Dancer | Andrea Downing |
+| Dancer | Ken Leroy |
 | Dancer | Kenneth LeRoy |
 | Dancer | Larry Evers |
 | Dancer | Lee Lauterbur |
@@ -637,22 +861,31 @@ No pre-Broadway engagement recorded.
 | Dancer | Marjory Svetlik |
 | Dancer | Polly Welch |
 | Dancer | Ruth Miller |
+| Dancer; Enoch Snow, Jr. | Ralph Linn |
+| Dancer; June Girl | Pearl Lang |
 | David Bascombe | Franklyn Fox |
+| Dr. Seldon; Starkeeper | Russell Collins |
 | Enoch Snow | Eric Mattson |
 | Enoch Snow, Jr. | Ralph Linn |
 | Hannah Bentley | Annabelle Lyon |
 | Heavenly Friend | Tom McDuffie |
+| Jennie; Singer | Joan Keenan |
 | Jessie | Jimsey Somers |
 | Jigger Craigin | Murvyn Vye |
+| Jonathan Chase; Singer | Richard H Gordon |
 | Juggler | Lew Foldes |
 | Julie Jordan | Jan Clayton |
 | June Girl | Pearl Lang |
 | Louise | Bambi Linn |
+| Louise's Friend | Kathleen Comegys |
+| Louise's Friend | Ralph Tucker |
 | Louise's Friends | Kathleen Comegys |
 | Louise's Friends | Ralph Tucker |
 | Mrs. Mullin | Jean Casto |
 | Nettie Fowler | Christine Johnson |
 | Penny Sinclair | Marilyn Merkt |
+| Penny Sinclair; Singer | Marilyn Merkt |
+| Principal; Singer | Lester Freedman |
 | Singer | Tom Duffey |
 | Singer | Verlyn Webb |
 | Singer | Blake Ritter |
@@ -671,8 +904,11 @@ No pre-Broadway engagement recorded.
 | Singer | Neil Chirico |
 | Singer | Beatrice Miller |
 | Singer | Richard H Gordon |
+| Singer; Susan Peters | Suzanne Tafel |
+| Singer; Virginia Frazer | Ginna Moise |
 | Starkeeper/Dr. Seldon | Russell Collins |
 | Susan Peters | Suzanne Tafel |
+| Unnamed role | Iva Withers |
 | Virginia Frazer | Ginna Moise |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -681,10 +917,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Beth Nichols | Replacement Performer |
+| Dancer | David Raher | Replacement Performer |
+| Dancer | Gisella Svetlik | Replacement Performer |
+| Dancer | Nathan Baker | Replacement Performer |
+| Jonathan Chase | Louis Freed | Replacement Performer |
+| Juggler | Walter Hull | Replacement Performer |
+| Mrs. Mullin | Effie Afton | Replacement Performer |
+| Performer | Ann Crowley | Replacement Performer |
+| Singer | George V Vincent | Replacement Performer |
+| Singer | Robert Austin | Replacement Performer |
+| Singer | Thomas LaMonaco | Replacement Performer |
+| Starkeeper | Calvin Thomas | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Don Walker |
+| Musical Director | Joseph Littau |
 | assistant to the composer | Margot Hopkins |
 | composer | Richard Rodgers |
 | dance music arranger | Trude Rittman |
@@ -696,6 +951,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Director | Rouben Mamoulian |
 | assistant to the choreographer | Robert Pagent |
 | choreographer | Agnes De Mille |
 | director | Rouben Mamoulian |
@@ -704,6 +961,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Miles White |
 | scenic designer | Jo Mielziner |
 
@@ -711,6 +971,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John H Potter |
+| General Press Representative | Alfred H Tamarin |
+| Press Representative | Dick Weaver |
+| Producer | The Theatre Guild |
 | company manager | John H Potter |
 | general press representative | Alfred H Tamarin |
 | press representative | Dick Weaver |
@@ -720,6 +984,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Herman Magidson, Verlyn Webb |
+| General Stage Manager | Andy Anderson |
+| Stage Manager | John Fearnley |
 | assistant stage manager | Verlyn Webb |
 | general stage manager | Andy Anderson |
 | stage manager | John Fearnley |
@@ -732,6 +999,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation from "Liliom" by | Benjamin F Glazer |
+| Based on the Play "Liliom" | Ferenc Molnár |
+| Book | Oscar Hammerstein II |
+| Dance Arrangements | Trude Rittman |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Production Assistant | Bea Lawrence |
 | assistant to mr. mielziner | Lisa Jalowetz |
 | assistant to mr. white | John Birchenall |
 | orchestra personnel manager | Sol Gusikoff |

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-01-12"
-  closing: null
+  closing: "1939-02-26"
 counts:
   previews: null
   performances: 61
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1939-01-12"
-      end: null
+      end: "1939-02-26"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Merriman"
+      performer: "Albert G Andrews"
+      person_id: "2083"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -105,8 +112,16 @@ people:
       role: "orchestra director"
       name: "Maurice Nitke"
       person_id: "77205"
+    - department: "direction"
+      role: "Staging"
+      name: "Estelle Winwood"
+      person_id: "31823"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -116,166 +131,38 @@ people:
     - role: "producer"
       name: "Richard Meyers"
       person_id: "92984"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
+      name: "Richard Meyers"
+      person_id: "92984"
   crew:
     - role: "stage manager"
       name: "Phyllis Perlman"
       person_id: "90091"
+    - role: "Stage Manager"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "Stage Manager"
+      name: "Fred Bolton"
+      person_id: "pbp-fredbolton"
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2010-12-19"
-  last_week: "2011-06-26"
-  weeks: 28
-  total_gross: 8012925
-  total_attendance: 122818
-  total_performances: 189
-  average_ticket: 65.24
-  average_capacity_pct: 75.6
-  best_week: "2011-02-20"
-  best_week_gross: 393099
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2010-12-19"
-      gross: 71928
-      attendance: 2069
-      capacity_pct: 69.9
-      performances: 0
-    - week: "2010-12-26"
-      gross: 162716
-      attendance: 3282
-      capacity_pct: 63.36
-      performances: 0
-    - week: "2011-01-02"
-      gross: 235694
-      attendance: 4147
-      capacity_pct: 70.05
-      performances: 0
-    - week: "2011-01-09"
-      gross: 269557
-      attendance: 5291
-      capacity_pct: 89.38
-      performances: 0
-    - week: "2011-01-16"
-      gross: 282607
-      attendance: 5604
-      capacity_pct: 94.66
-      performances: 5
-    - week: "2011-01-23"
-      gross: 356833
-      attendance: 5591
-      capacity_pct: 94.44
-      performances: 8
-    - week: "2011-01-30"
-      gross: 362909
-      attendance: 5298
-      capacity_pct: 89.49
-      performances: 8
-    - week: "2011-02-06"
-      gross: 358829
-      attendance: 5250
-      capacity_pct: 88.68
-      performances: 8
-    - week: "2011-02-13"
-      gross: 385969
-      attendance: 5734
-      capacity_pct: 96.86
-      performances: 8
-    - week: "2011-02-20"
-      gross: 393099
-      attendance: 5756
-      capacity_pct: 97.23
-      performances: 8
-    - week: "2011-02-27"
-      gross: 391045
-      attendance: 5269
-      capacity_pct: 89.0
-      performances: 8
-    - week: "2011-03-06"
-      gross: 383525
-      attendance: 5393
-      capacity_pct: 91.1
-      performances: 8
-    - week: "2011-03-13"
-      gross: 353754
-      attendance: 4885
-      capacity_pct: 82.52
-      performances: 8
-    - week: "2011-03-20"
-      gross: 351302
-      attendance: 4635
-      capacity_pct: 78.29
-      performances: 8
-    - week: "2011-03-27"
-      gross: 321398
-      attendance: 4105
-      capacity_pct: 69.34
-      performances: 8
-    - week: "2011-04-03"
-      gross: 269707
-      attendance: 3714
-      capacity_pct: 62.74
-      performances: 8
-    - week: "2011-04-10"
-      gross: 272530
-      attendance: 3882
-      capacity_pct: 65.57
-      performances: 8
-    - week: "2011-04-17"
-      gross: 263530
-      attendance: 3678
-      capacity_pct: 62.13
-      performances: 8
-    - week: "2011-04-24"
-      gross: 326477
-      attendance: 4534
-      capacity_pct: 76.59
-      performances: 8
-    - week: "2011-05-01"
-      gross: 237510
-      attendance: 3563
-      capacity_pct: 60.19
-      performances: 8
-    - week: "2011-05-08"
-      gross: 225329
-      attendance: 3464
-      capacity_pct: 58.51
-      performances: 8
-    - week: "2011-05-15"
-      gross: 249508
-      attendance: 3755
-      capacity_pct: 63.43
-      performances: 8
-    - week: "2011-05-22"
-      gross: 247836
-      attendance: 3760
-      capacity_pct: 63.51
-      performances: 8
-    - week: "2011-05-29"
-      gross: 220592
-      attendance: 3784
-      capacity_pct: 63.92
-      performances: 8
-    - week: "2011-06-05"
-      gross: 190971
-      attendance: 3314
-      capacity_pct: 55.98
-      performances: 8
-    - week: "2011-06-12"
-      gross: 236939
-      attendance: 3901
-      capacity_pct: 65.9
-      performances: 8
-    - week: "2011-06-19"
-      gross: 252512
-      attendance: 4050
-      capacity_pct: 68.41
-      performances: 8
-    - week: "2011-06-26"
-      gross: 338319
-      attendance: 5110
-      capacity_pct: 86.32
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "The Importance of Being Earnest"
   url: "https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest"
@@ -292,11 +179,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -313,9 +201,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # The Importance of Being Earnest
@@ -334,12 +219,13 @@ The successful opening night marked the climax of Wilde's career but was followe
 | --- | --- |
 | Opened | 1939-01-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-02-26 |
 | Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -356,6 +242,7 @@ No pre-Broadway engagement recorded.
 | Lady Bracknell | Estelle Winwood |
 | Lane | Guy Spaull |
 | Merriman | A G Andrews |
+| Merriman | Albert G Andrews |
 | Miss Prism | Hope Williams |
 | Reverend Canon Chasuble, D.D. | Ainsworth Arnold |
 
@@ -365,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -373,6 +264,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Estelle Winwood |
 | director (staging) | Estelle Winwood |
 | orchestra director | Maurice Nitke |
 
@@ -380,12 +272,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Pierce Power Waters |
+| Press Representative | Phyllis Perlman |
+| Producer | Richard Aldrich, Richard Meyers |
 | general manager | Pierce Power Waters |
 | producer | Richard Meyers |
 | producer (in association with) | Albert Tarbell |
@@ -394,6 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Fred Bolton, Phyllis Perlman |
 | stage manager | Phyllis Perlman |
 
 ## Orchestra
@@ -404,24 +301,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Orchestra Under the Direction of | Maurice Nitke |
+| Produced in Association with | Albert Tarbell |
+| Writer | Oscar Wilde |
 | playwright | Oscar Wilde |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 28 |
-| First report | 2010-12-19 |
-| Last report | 2011-06-26 |
-| Total gross | $8,012,925 |
-| Paid attendance | 122,818 |
-| Reported performances | 189 |
-| Average ticket | $65.24 |
-| Average capacity | 75.6% |
-| Best week | 2011-02-20 · $393,099 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -437,18 +324,17 @@ The play is set in "The Present" (1895 at the time of the premiere).
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Importance of Being Earnest](https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

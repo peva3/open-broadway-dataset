@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1951-02-15"
-  closing: null
+  closing: "1952-11-15"
 counts:
   previews: null
   performances: 4
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "Mark Hellinger Theatre"
       city: "New York"
       start: "1951-02-15"
-      end: null
+      end: "1952-11-15"
       note: null
   pre_broadway:
     flagged: false
@@ -108,6 +108,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Celia"
+      performer: "Audrey Dearden"
+      person_id: "7610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Willis"
+      performer: "Robert Eckles"
+      person_id: "94040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iolanthe"
+      performer: "Glynn Hill"
+      person_id: "41182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Mountararat"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleta"
+      performer: "Eileen Moran"
+      person_id: "28781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis"
+      performer: "Lillian Murphy"
+      person_id: "67487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leila"
+      performer: "Mary Roche"
+      person_id: "76219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Strephon"
+      performer: "Frank Rogier"
+      person_id: "35904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Tolloler"
+      performer: "Earl Williams"
+      person_id: "26456"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -116,14 +179,37 @@ people:
       role: "musical director"
       name: "Isadore Godfrey"
       person_id: "49010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Eugene Kusmiak"
+      person_id: "32375"
     - department: "direction"
       role: "director (staging)"
       name: "Eleanor Evans"
       person_id: "29032"
+    - department: "direction"
+      role: "Staging"
+      name: "SM Chartock"
+      person_id: "97708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peggy Morrison"
+      person_id: "88638"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "SM Chartock"
+      person_id: "97708"
   crew: []
   orchestra: []
   replacements: []
@@ -160,7 +246,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -182,7 +267,7 @@ sources:
 
 # Iolanthe
 
-*Revival opera · opened 15 February 1951 at the St. James Theatre (Broadway), New York*
+*Revival opera · opened 15 February 1951 at the Mark Hellinger Theatre, New York*
 
 ## Run
 
@@ -190,12 +275,13 @@ sources:
 | --- | --- |
 | Opened | 1951-02-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1952-11-15 |
 | Performances | 4 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Mark Hellinger Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -206,15 +292,24 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Celia | Enid Walsh |
+| Celia | Audrey Dearden |
 | Earl of Mountararat | Eric Thornton |
+| Earl of Mountararat | Joseph Macauley |
+| Fleta | Eileen Moran |
 | Fleta | Henrietta Steytler |
+| Iolanthe | Glynn Hill |
 | Iolanthe | Joan Gillingham |
 | Leila | Joyce Wright |
+| Leila | Mary Roche |
+| Lord Tolloler | Earl Williams |
 | Lord Tolloler | Leonard Osborn |
+| Phyllis | Lillian Murphy |
 | Phyllis | Margaret Mitchell |
 | Private Willis | Richard Watson |
+| Private Willis | Robert Eckles |
 | Queen of the Fairies | Ella Halman |
 | Strephon | Alan Styler |
+| Strephon | Frank Rogier |
 | The Lord Chancellor | Martyn Green |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -223,26 +318,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Eugene Kusmiak |
+| Musical Director | Lehman Engel |
 | musical director | Isadore Godfrey |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | SM Chartock |
 | director (staging) | Eleanor Evans |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Peggy Morrison |
+| Scenic Design | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | SM Chartock |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -257,6 +363,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -278,7 +386,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

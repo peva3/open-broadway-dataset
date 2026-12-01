@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-02-03"
-  closing: null
+  closing: "1939-03-01"
 counts:
   previews: null
   performances: 35
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1939-02-03"
-      end: null
+      end: "1939-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -394,6 +394,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jochebed's Young Son; Second Assyrian Soldier"
+      performer: "Vincent J Donehue"
+      person_id: "107437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joab"
+      performer: "Morgan James"
+      person_id: "81797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Assyrian Solider; Solom's Son-in-Law"
+      performer: "Theodore Paul"
+      person_id: "104178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shephan"
+      performer: "George Petrie"
+      person_id: "90503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Merchant; Third Assyrian Officer"
+      performer: "David Rosen"
+      person_id: "22211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ahab; Second Assyrian Officer"
+      performer: "Byron Russell"
+      person_id: "13654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baruch"
+      performer: "Alfred Ryder"
+      person_id: "90486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Guard"
+      performer: "Arthur L Sachs"
+      person_id: "7124"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -410,14 +466,29 @@ people:
       role: "choreographer"
       name: "Felicia Sorel"
       person_id: "33588"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Felicia Sorel"
+      person_id: "33588"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -454,7 +525,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -484,12 +554,13 @@ sources:
 | --- | --- |
 | Opened | 1939-02-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-03-01 |
 | Performances | 35 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -501,13 +572,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Huckster | Henry Levin |
 | A Merchant | David Rosen |
+| A Merchant; Third Assyrian Officer | David Rosen |
 | Aaron | Tom Morrison |
 | Abimelech | Robert Harrison |
 | Ahab's Father | Arthur Villars |
+| Ahab; Second Assyrian Officer | Byron Russell |
 | Assyrian Captain | Mervin Williams |
+| Baruch | Alfred Ryder |
 | Baruch | Alfred Ryder |
 | Elder's Niece | Betty Young |
 | Elder's Niece's Husband | George Lee |
+| First Assyrian Solider; Solom's Son-in-Law | Theodore Paul |
+| First Guard | Arthur L Sachs |
 | First Guard | Arthur Sachs |
 | First Sentry | John O'Connor |
 | Gad | Charles Jordan |
@@ -517,11 +593,13 @@ No pre-Broadway engagement recorded.
 | Imre | Henry Bennett |
 | Issacher | Ernest Rowan |
 | Jeremiah | Kent Smith |
+| Joab | Morgan James |
 | Joab | "ii" Morgan James |
 | Jochebed | Kathryn Grill |
 | Jochebed's Husband | Robert Malcolm |
 | Jochebed's Older Son | Paul Tripp |
 | Jochebed's Young Son | Vincent J Donehue |
+| Jochebed's Young Son; Second Assyrian Soldier | Vincent J Donehue |
 | Laban | Robert Thomsen |
 | Leah | Elizabeth Royce |
 | Merchant's Nephew | Cameron Mitchell |
@@ -537,6 +615,7 @@ No pre-Broadway engagement recorded.
 | Second Assyrian Officer | Byron Russell |
 | Second Guard | Harold Hoha |
 | Second Sentry | Byron McGrath |
+| Shephan | George Petrie |
 | Shephan | George Petrie |
 | Solom | Gordon Nelson |
 | Solom's Daughter | Katharine Bard |
@@ -558,6 +637,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -568,6 +651,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Felicia Sorel |
+| Staging | Worthington Miner |
 | choreographer | Felicia Sorel |
 | director (staging) | C Worthington Miner |
 
@@ -575,12 +660,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -595,6 +682,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Acting Version | John Gassner, Worthington Miner |
+| Music | Chemjo Vinaver |
+| Translation | Cedar Paul, Eden Paul |
+| Writer | Stefan Zweig |
 | playwright | Stefan Zweig |
 
 ## Box Office
@@ -615,7 +706,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

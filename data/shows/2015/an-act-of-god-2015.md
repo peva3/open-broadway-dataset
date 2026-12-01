@@ -13,8 +13,8 @@ dates:
   opening: "2015-05-28"
   closing: "2015-08-02"
 counts:
-  previews: null
-  performances: 0
+  previews: 24
+  performances: 76
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -51,7 +51,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Standby"
+      performer: "David Josefsberg"
+      person_id: "21896"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -59,6 +65,14 @@ people:
       role: "director"
       name: "Joe Mantello"
       person_id: "56401"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Lisa Leguillou"
+      person_id: "68013"
     - department: "design"
       role: "costume design"
       name: "David Zinn"
@@ -79,6 +93,50 @@ people:
       role: "scenic design"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Projection Design"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Projections Designer"
+      name: "Christopher Ash"
+      person_id: "18004"
+    - department: "design"
+      role: "Special Effects Designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -86,7 +144,61 @@ people:
     - role: "producer"
       name: "Daryl Roth"
       person_id: "21367"
-  crew: []
+    - role: "Executive Producer"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Producer"
+      name: "Jeffrey Finn"
+      person_id: "54293"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "Stacey Mindich"
+      person_id: "100745"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "FG Productions"
+      person_id: "pbp-fgproductions"
+    - role: "Producer"
+      name: "John Frost"
+      person_id: "pbp-johnfrost"
+    - role: "Producer"
+      name: "Corinne Hayoun"
+      person_id: "pbp-corinnehayoun"
+    - role: "Producer"
+      name: "Jamie Kaye-Phillips"
+      person_id: "pbp-jamiekayephillips"
+    - role: "Producer"
+      name: "Scott Landis"
+      person_id: "99011"
+    - role: "Producer"
+      name: "Larry Magid"
+      person_id: "pbp-larrymagid"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "Lee Micklin"
+      person_id: "65673"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -190,11 +302,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -231,8 +340,9 @@ An Act of God is a play by David Javerbaum. The stage play is adapted from Javer
 | --- | --- |
 | Opened | 2015-05-28 |
 | Previewed from | 2015-05-07 |
+| Previews | 24 |
 | Closed | 2015-08-02 |
-| Performances | unknown |
+| Performances | 76 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -254,7 +364,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | David Josefsberg | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -264,12 +380,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Lisa Leguillou |
+| Director | Joe Mantello |
 | director | Joe Mantello |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Sarah Laux |
+| Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Projections Designer | Christopher Ash |
+| Associate Scenic Designer | Frank McCullough, Jeffrey Hinchee |
+| Costume Design | David Zinn |
+| Lighting Design | Hugh Vanstone |
+| Projection Design | Peter Nigrini |
+| Scenic Design | Scott Pask |
+| Sound Design | Fitz Patton |
+| Special Effects Designer | Gregory Meeh |
 | costume design | David Zinn |
 | lighting design | Hugh Vanstone |
 | projection design | Peter Nigrini |
@@ -280,12 +408,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Caparelliotis Casting |
+| Company Manager | Roseanna Sharrow |
+| Executive Producer | 101 Productions, Ltd. |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk |
+| Producer | Arielle Tepper, Bob Boyett, Carl Moellenberg, Corinne Hayoun, Daryl Roth, David Mirvish, FG Productions, Jamie Kaye-Phillips, Jeffrey Finn, John Frost, Larry Magid, Scott Landis, Stacey Mindich, Stephanie P McClelland, The Shubert Organization |
 | executive producer | Ltd. 101 Productions |
 | producer | Daryl Roth |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Lee Micklin |
 
 ## Orchestra
 
@@ -298,6 +436,14 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Special Effects | Megan Lang |
+| General Management | 101 Productions, Ltd. |
+| Illusion Consultant | Paul Kieve |
+| Music | Adam Schlesinger |
+| Playwright | David Javerbaum |
+| Production Photographer | Jeremy Daniel Photography |
+| Production Properties Supervisor | Buist Bickley |
+| Technical Supervisor | Steve Beers |
 | writer | David Javerbaum |
 
 ## Box Office
@@ -331,14 +477,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -436,6 +436,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Elsa; Ensemble"
+      performer: "Cornelia Chason"
+      person_id: "19802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Bauer; Ensemble"
+      performer: "Charles Christie"
+      person_id: "16081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva; Ensemble; Second Girl"
+      performer: "Betty Dair"
+      person_id: "10553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edda Von Goetze; Ensemble"
+      performer: "Betty Davis"
+      person_id: "10555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Muller; Ensemble"
+      performer: "Jack Lee"
+      person_id: "50412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hans Von Arnheim; Ensemble"
+      performer: "Jack Leslie"
+      person_id: "50420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Donnheim; Ensemble"
+      performer: "Walter Nagle"
+      person_id: "109224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Goerlich; Ensemble"
+      performer: "Walter Palm"
+      person_id: "109243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Hauser; Ensemble"
+      performer: "Ralph Slear"
+      person_id: "91182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Dorch; Ensemble"
+      performer: "Roy Vitalis"
+      person_id: "96646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Von Zedlitz; Sergeant Karloff"
+      performer: "John J Walsh"
+      person_id: "57821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Schantz; Ensemble"
+      performer: "Victor Young"
+      person_id: "107268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Girl"
+      performer: "Joan Dudley"
+      person_id: "55889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sergeant"
+      performer: "Kenneth Paige"
+      person_id: "63414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elizabeth Taylor"
+      person_id: "29774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Third Girl"
+      performer: "Marie Valday"
+      person_id: "73730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cossack; Butler; Ensemble"
+      performer: "Herbert Weber"
+      person_id: "46755"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -456,6 +575,10 @@ people:
       role: "composer (additional music)"
       name: "Maurie Rubens"
       person_id: "77262"
+    - department: "music"
+      role: "Musical Director"
+      name: "George Hirst"
+      person_id: "38894"
     - department: "direction"
       role: "choreographer"
       name: "Allan K Foster"
@@ -464,6 +587,14 @@ people:
       role: "director (staging)"
       name: "J C Huffman"
       person_id: "49297"
+    - department: "direction"
+      role: "Staging"
+      name: "JC Huffman"
+      person_id: "49872"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Allan K Foster"
+      person_id: "3682"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -472,10 +603,24 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -541,6 +686,7 @@ sources:
 | --- | --- |
 | Opened | 1932-03-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-03-12 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -556,13 +702,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Cossack; Butler; Ensemble | Herbert Weber |
 | Anton Androssy | Victor Casmore |
 | Butler | Herbert Weber |
+| Captain Bauer; Ensemble | Charles Christie |
+| Captain Goerlich; Ensemble | Walter Palm |
 | Captain Von Zedlitz | John J Walsh |
+| Captain Von Zedlitz; Sergeant Karloff | John J Walsh |
 | Colonel Petroff | Leonard Ceeley |
 | Colonel Popen | Philip Lord |
 | Countess Anna Von Hatfield | Desiree Tabor |
+| Edda Von Goetze; Ensemble | Betty Davis |
 | Elias Butterman | Solly Ward |
+| Elsa; Ensemble | Cornelia Chason |
 | Ensemble | Sonia De Calva |
 | Ensemble | Betty Dair |
 | Ensemble | Betty Davis |
@@ -578,6 +730,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Earl Marvin |
 | Ensemble | Earl Mason |
 | Ensemble | Eleanora Standish |
+| Ensemble | Elizabeth Taylor |
 | Ensemble | "iii" Elizabeth Taylor |
 | Ensemble | Eva Sawyer |
 | Ensemble | Evelyn Muller |
@@ -598,16 +751,26 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Grant |
 | Ensemble | Roy Vitalis |
 | Ensemble | Sam Bunin |
+| Ensemble; First Girl | Joan Dudley |
+| Ensemble; Sergeant | Kenneth Paige |
+| Ensemble; Third Girl | Marie Valday |
+| Eva; Ensemble; Second Girl | Betty Dair |
 | First Girl | Joan Dudley |
+| Hans Von Arnheim; Ensemble | Jack Leslie |
 | Ilma Sachalow | Ethel Norris |
 | Ilsa | Kathleen Edwardes |
 | Ivan Tarnoff | Hugh Miller |
 | Lieutenant Donnheim | Walter Nagle |
+| Lieutenant Donnheim; Ensemble | Walter Nagle |
+| Lieutenant Dorch; Ensemble | Roy Vitalis |
 | Lieutenant Franz Almasy | Guy Robertson |
 | Lieutenant Hauser | Ralph Slear |
+| Lieutenant Hauser; Ensemble | Ralph Slear |
 | Lieutenant Kaufman | Walter Meek |
 | Lieutenant Muller | Jack Lee |
+| Lieutenant Muller; Ensemble | Jack Lee |
 | Lieutenant Schantz | Victor Young |
+| Lieutenant Schantz; Ensemble | Victor Young |
 | Major Orloff | Arthur Geary |
 | Mitzi | Katherine Skidmore |
 | Nicoli | Samuel Krevoff |
@@ -621,10 +784,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | George Hirst |
 | composer | Jean Gilbert |
 | composer (additional music) | Maurie Rubens |
 | lyricist | Harry B Smith |
@@ -634,6 +802,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Allan K Foster |
+| Staging | JC Huffman |
 | choreographer | Allan K Foster |
 | director (staging) | J C Huffman |
 
@@ -641,6 +811,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -648,6 +820,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -660,7 +833,15 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Lyrics | Edward Eliscu, George Hirst, George Waggoner, Guy Robertson, Harry Clarke, Mark Gordon |
+| Additional Music | Gus Arnheim, Gus Edwards, Harry Revel, Maurice Rubens, Neil Moret |
+| Book | Harry B Smith, Harry Clarke |
+| Lyrics | Harry B Smith |
+| Music | Jean Gilbert |
+| Source Material (German Operetta) | Ernst Neubach |
+| Source Material (from the Novel) | Lajos Biro |
 
 ## Box Office
 

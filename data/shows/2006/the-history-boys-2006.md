@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-04-14"
   opening: "2006-04-23"
   closing: "2006-10-01"
 counts:
-  previews: null
+  previews: 10
   performances: 185
   intermissions: 1
 runtime_minutes: null
@@ -149,7 +149,114 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "LeRoy McClain"
+      person_id: "65458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeffrey Withers"
+      person_id: "pbp-jeffreywithers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex Tonetta"
+      person_id: "pbp-alextonetta"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lintott"
+      performer: "Frances de la Tour"
+      person_id: "pbp-francesdelatour"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maggie Steed"
+      person_id: "pbp-maggiesteed"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Desmond Barrit"
+      person_id: "23179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Buell"
+      person_id: "11058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Make-Up Lady"
+      performer: "Pamela Merrick"
+      person_id: "86661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pippa Pearthree"
+      person_id: "90233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Malcolm Sinclair"
+      person_id: "pbp-malcolmsinclair"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clive Merrison"
+      person_id: "19188"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lockwood; Rudge; Timms; TV Director"
+      performer: "Joseph Attenborough"
+      person_id: "59394"
+      covers: null
+      start: null
+      end: null
+    - character: "Crowther; Posner; Scripps"
+      performer: "Tom Attwood"
+      person_id: "105281"
+      covers: null
+      start: null
+      end: null
+    - character: "Akthar; Crowther; Dakin"
+      performer: "Rudi Dharmalingam"
+      person_id: "96767"
+      covers: null
+      start: null
+      end: null
+    - character: "Headmaster; Hector"
+      performer: "Colin Haigh"
+      person_id: "19316"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Lintott"
+      performer: "Pamela Merrick"
+      person_id: "86661"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -159,6 +266,10 @@ people:
       person_id: "93154"
     - department: "music"
       role: "musical director (uk)"
+      name: "Tom Attwood"
+      person_id: "105281"
+    - department: "music"
+      role: "U.K. Musical Director"
       name: "Tom Attwood"
       person_id: "105281"
     - department: "direction"
@@ -173,6 +284,18 @@ people:
       role: "director"
       name: "Nicholas Hytner"
       person_id: "84579"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Hytner"
+      person_id: "84579"
+    - department: "direction"
+      role: "Video Director"
+      name: "Ben Taylor"
+      person_id: "9317"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Jack Murphy"
+      person_id: "50521"
     - department: "design"
       role: "scenic designer"
       name: "Bob Crowley"
@@ -189,6 +312,26 @@ people:
       role: "website designer"
       name: "Situation Marketing"
       person_id: "100363"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "Colin Pink"
+      person_id: "19334"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -196,6 +339,51 @@ people:
     - role: "producer"
       name: "JAM Theatricals"
       person_id: "50021"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Judith Resnick"
+      person_id: "60725"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Jon Avnet"
+      person_id: "pbp-jonavnet"
+    - role: "Producer"
+      name: "Ralph Guild"
+      person_id: "pbp-ralphguild"
+    - role: "Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "associate production manager (uk)"
       name: "Andy Ward"
@@ -206,8 +394,44 @@ people:
     - role: "production stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "U.K. Associate Production Manager"
+      name: "Andy Ward"
+      person_id: "4916"
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "Stage Manager"
+      name: "David M Beris"
+      person_id: "22014"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "LeRoy McClain"
+      person_id: "65458"
+      character: "Akthar; Dakin; Rudge"
+    - role: "Replacement Performer"
+      name: "Jeffrey Withers"
+      person_id: "pbp-jeffreywithers"
+      character: "Crowther; Irwin; Lockwood"
+    - role: "Replacement Performer"
+      name: "Bill Buell"
+      person_id: "11058"
+      character: "Headmaster; Hector"
+    - role: "Replacement Performer"
+      name: "Pippa Pearthree"
+      person_id: "90233"
+      character: "Mrs. Lintott"
+    - role: "Replacement Performer"
+      name: "Seth Sklar Heyn"
+      person_id: "99351"
+      character: "Other Boy; TV Director"
+    - role: "Replacement Performer"
+      name: "Alex Tonetta"
+      person_id: "pbp-alextonetta"
+      character: "Posner; Scripps; TV Director; Timms"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-04-16"
@@ -393,7 +617,7 @@ awards:
     result: "won"
     recipient: "Frances de la Tour"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-francesdelatour"
     productions:
       - "The History Boys"
     production_ids:
@@ -466,11 +690,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -509,7 +730,8 @@ The play won multiple awards, including the 2005 Laurence Olivier Award for Best
 | Field | Value |
 | --- | --- |
 | Opened | 2006-04-23 |
-| Previewed from | — |
+| Previewed from | 2006-04-14 |
+| Previews | 10 |
 | Closed | 2006-10-01 |
 | Performances | 185 |
 | Intermissions | 1 |
@@ -533,7 +755,9 @@ No pre-Broadway engagement recorded.
 | Irwin | Stephen Campbell Moore |
 | Lockwood | Andrew Knott |
 | Make-up Lady | Pamela Merrick |
+| Make-Up Lady | Pamela Merrick |
 | Mrs. Lintott | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Mrs. Lintott | Frances de la Tour |
 | Other Boy | Tom Attwood |
 | Other Boy | Joseph Attenborough |
 | Other Boy | Rudi Dharmalingam |
@@ -542,17 +766,44 @@ No pre-Broadway engagement recorded.
 | Scripps | Jamie Parker |
 | Timms | James Corden |
 | TV Director | Colin Haigh |
+| Unnamed role | Bill Buell |
+| Unnamed role | Clive Merrison |
+| Unnamed role | Desmond Barrit |
+| Unnamed role | LeRoy McClain |
+| Unnamed role | Pippa Pearthree |
+| Unnamed role | Alex Tonetta |
+| Unnamed role | Jeffrey Withers |
+| Unnamed role | Maggie Steed |
+| Unnamed role | Malcolm Sinclair |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Akthar; Crowther; Dakin | Rudi Dharmalingam | Understudy/Swing |
+| Crowther; Posner; Scripps | Tom Attwood | Understudy/Swing |
+| Headmaster; Hector | Colin Haigh | Understudy/Swing |
+| Lockwood; Rudge; Timms; TV Director | Joseph Attenborough | Understudy/Swing |
+| Mrs. Lintott | Pamela Merrick | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Akthar; Dakin; Rudge | LeRoy McClain | Replacement Performer |
+| Crowther; Irwin; Lockwood | Jeffrey Withers | Replacement Performer |
+| Headmaster; Hector | Bill Buell | Replacement Performer |
+| Mrs. Lintott | Pippa Pearthree | Replacement Performer |
+| Other Boy; TV Director | Seth Sklar Heyn | Replacement Performer |
+| Posner; Scripps; TV Director; Timms | Alex Tonetta | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| U.K. Musical Director | Tom Attwood |
 | composer (original music) | Richard Sisson |
 | musical director (uk) | Tom Attwood |
 
@@ -560,6 +811,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Nicholas Hytner |
+| Movement Director | Jack Murphy |
+| Video Director | Ben Taylor |
 | director | Nicholas Hytner |
 | movement director | Jack Murphy |
 | video director | Ben Taylor |
@@ -568,6 +822,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Daniel L. Walker |
+| Costume Design | Bob Crowley |
+| Lighting Design | Mark Henderson |
+| Scenic Design | Bob Crowley |
+| Sound Design | Colin Pink |
 | lighting designer | Mark Henderson |
 | scenic designer | Bob Crowley |
 | sound designer | Colin Pink |
@@ -577,6 +836,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Gregg Arst |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Original Producer | National Theatre |
+| Press Assistant | Matt Ross |
+| Press Representative | Adrian Bryan Brown, Jim Byk, Juliana Hannett |
+| Producer | Bob Boyett, Debra Black, Dede Harris, Eric Falkenstein, JAM Theatricals, Jon Avnet, Judith Resnick, Morton Swinsky, Ostar Productions, Ralph Guild, Roger Berlind, Roy Furman, Scott Rudin, Stephanie P McClelland |
+| U.K. Casting | Toby Whale |
+| U.S. Casting | The TRC Company |
 | advertising | Inc. Spotco |
 | casting (uk) | Toby Whale |
 | casting (us) | Tara Rubin Casting |
@@ -591,6 +860,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael J Passaro |
+| Stage Manager | Charles Underhill, David M Beris |
+| U.K. Associate Production Manager | Andy Ward |
 | associate production manager (uk) | Andy Ward |
 | production stage manager | Michael J Passaro |
 | stage manager | Charlie Underhill |
@@ -603,6 +875,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Actors appeared with the permission of | Actors' Equity Association |
+| Assistant Technical Supervisor | Rose Palombo |
+| General Management | 101 Productions, Ltd. |
+| Music | Richard Sisson |
+| Photographer | Joan Marcus |
+| Playwright | Alan Bennett |
+| Technical Supervisor | David Benken |
 | playwright | Alan Bennett |
 | production photographer | Joan Marcus |
 | technical supervisor | David Benken |
@@ -652,13 +931,9 @@ Hector, an eccentric teacher, delights in knowledge for its own sake but his amb
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

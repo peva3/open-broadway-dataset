@@ -115,7 +115,14 @@ people:
       role: "director (staging)"
       name: "Robert Milton"
       person_id: "94552"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Milton"
+      person_id: "94552"
+  producers:
+    - role: "Producer"
+      name: "Robert Milton"
+      person_id: "94552"
   crew: []
   orchestra: []
   replacements: []
@@ -182,6 +189,7 @@ sources:
 | --- | --- |
 | Opened | 1927-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -215,6 +223,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,6 +235,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Milton |
 | director (staging) | Robert Milton |
 
 ## Design
@@ -231,7 +244,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Robert Milton |
 
 ## Stage Crew
 
@@ -245,6 +260,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William J Hurlbut |
 | playwright | William J Hurlbut |
 
 ## Box Office

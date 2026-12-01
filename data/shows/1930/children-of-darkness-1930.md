@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-01-07"
-  closing: null
+  closing: "1930-03-01"
 counts:
   previews: null
   performances: 79
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1930-01-07"
-      end: null
+      end: "1930-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -108,16 +108,37 @@ people:
       role: "director"
       name: "Edwin Justus Mayer"
       person_id: "28518"
+    - department: "direction"
+      role: "Director"
+      name: "Edwin Justus Mayer"
+      person_id: "28518"
     - department: "design"
       role: "costume designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
     - role: "producer"
       name: "Joseph Verner Reed"
       person_id: "60079"
+    - role: "Producer"
+      name: "Kenneth MacGowan"
+      person_id: "63397"
+    - role: "Producer"
+      name: "Joseph Verner Reed"
+      person_id: "60079"
   crew:
     - role: "stage manager"
+      name: "Richard Menefee"
+      person_id: "92982"
+    - role: "Stage Manager"
       name: "Richard Menefee"
       person_id: "92982"
   orchestra: []
@@ -155,7 +176,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -184,12 +204,13 @@ sources:
 | --- | --- |
 | Opened | 1930-01-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-01 |
 | Performances | 79 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -216,6 +237,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -224,18 +249,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin Justus Mayer |
 | director | Edwin Justus Mayer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Edmond Jones |
+| Scenic Design | Robert Edmond Jones |
 | costume designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Nicholas Holde |
+| Press Representative | Bernard Simon |
+| Producer | Joseph Verner Reed, Kenneth MacGowan |
 | general manager | Nicholas Holde |
 | press representative | Bernard Simon |
 | producer | Joseph Verner Reed |
@@ -244,6 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Richard Menefee |
 | stage manager | Richard Menefee |
 
 ## Orchestra
@@ -254,6 +286,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edwin Justus Mayer |
 | playwright | Edwin Justus Mayer |
 
 ## Box Office
@@ -274,7 +307,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

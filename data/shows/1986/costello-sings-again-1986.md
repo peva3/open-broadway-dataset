@@ -14,12 +14,12 @@ dates:
   closing: "1986-10-25"
 counts:
   previews: null
-  performances: 0
+  performances: 5
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1986-10-21"
       end: "1986-10-25"
@@ -43,6 +43,9 @@ people:
   creative: []
   producers:
     - role: "producer"
+      name: "Ron Delsener"
+      person_id: "95614"
+    - role: "Producer"
       name: "Ron Delsener"
       person_id: "95614"
   crew: []
@@ -102,7 +105,7 @@ sources:
 
 # Costello Sings Again
 
-*Original production · opened 21 October 1986 at the Broadway Theatre (Broadway), New York*
+*Original production · opened 21 October 1986 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -110,11 +113,12 @@ sources:
 | --- | --- |
 | Opened | 1986-10-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1986-10-25 |
-| Performances | unknown |
+| Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -133,6 +137,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,6 +157,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ron Delsener |
 | producer | Ron Delsener |
 
 ## Stage Crew

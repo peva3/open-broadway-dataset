@@ -7,11 +7,11 @@ aliases: []
 show_type: "special"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1948-01-04"
-  closing: null
+  closing: "1948-01-11"
 counts:
   previews: null
   performances: 0
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1948-01-04"
-      end: null
+      end: "1948-01-11"
       note: null
   pre_broadway:
     flagged: false
@@ -36,6 +36,9 @@ people:
   creative: []
   producers:
     - role: "producer"
+      name: "Jose Limon"
+      person_id: "59310"
+    - role: "Producer"
       name: "Jose Limon"
       person_id: "59310"
   crew: []
@@ -75,7 +78,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -106,12 +108,13 @@ sources:
 | --- | --- |
 | Opened | 1948-01-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1948-01-11 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -124,6 +127,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -141,6 +148,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jose Limon |
 | producer | Jose Limon |
 
 ## Stage Crew
@@ -173,7 +181,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

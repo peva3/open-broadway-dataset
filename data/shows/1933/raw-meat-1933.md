@@ -108,14 +108,25 @@ people:
       role: "director"
       name: "William A Williams"
       person_id: "110164"
+    - department: "direction"
+      role: "Director"
+      name: "William A Williams"
+      person_id: "110164"
     - department: "design"
       role: "scenic designer"
+      name: "Hugh Mason"
+      person_id: "47706"
+    - department: "design"
+      role: "Scenic Design"
       name: "Hugh Mason"
       person_id: "47706"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Provincetown Playhouse Guild Association"
+      person_id: "pbp-provincetownplayhouseguildassociation"
   crew: []
   orchestra: []
   replacements: []
@@ -181,6 +192,7 @@ sources:
 | --- | --- |
 | Opened | 1933-03-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-03-22 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -213,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,18 +237,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William A Williams |
 | director | William A Williams |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Hugh Mason |
 | scenic designer | Hugh Mason |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Provincetown Playhouse Guild Association |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -247,6 +266,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Homer Little, Myla Jo Closser |
 | playwright | Homer Little |
 
 ## Box Office

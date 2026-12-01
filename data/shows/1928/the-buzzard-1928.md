@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-03-14"
-  closing: null
+  closing: "1928-03-31"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1928-03-14"
-      end: null
+      end: "1928-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -122,10 +122,17 @@ people:
       role: "director (staging)"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Staging"
+      name: "Melville Burke"
+      person_id: "78147"
   producers:
     - role: "producer"
       name: "Inc. Knox Winslow"
       person_id: "64084"
+    - role: "Producer"
+      name: "Knox Winslow, Inc."
+      person_id: "pbp-knoxwinslowinc"
   crew: []
   orchestra: []
   replacements: []
@@ -162,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1928-03-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-31 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -226,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
 ## Design
@@ -244,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Knox Winslow, Inc. |
 | producer | Inc. Knox Winslow |
 
 ## Stage Crew
@@ -258,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Courtenay Savage |
 | playwright | Courtenay Savage |
 
 ## Box Office
@@ -278,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

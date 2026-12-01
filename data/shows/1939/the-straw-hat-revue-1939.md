@@ -219,6 +219,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Mata &amp; Hari"
+      person_id: "pbp-mataamphari"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -235,12 +242,30 @@ people:
       role: "director (staging)"
       name: "Max Liebman"
       person_id: "77361"
+    - department: "direction"
+      role: "Staging"
+      name: "Max Liebman"
+      person_id: "77361"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Andrews"
+      person_id: "54782"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
       person_id: "27913"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
   producers:
     - role: "producer"
+      name: "Harry Kaufman"
+      person_id: "44110"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+    - role: "Producer"
       name: "Harry Kaufman"
       person_id: "44110"
   crew: []
@@ -316,6 +341,7 @@ The Straw Hat Revue is a musical comedy revue with sketches mostly by Max Liebma
 | --- | --- |
 | Opened | 1939-09-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-12-02 |
 | Performances | 75 |
 | Intermissions | 1 |
@@ -358,12 +384,17 @@ No pre-Broadway engagement recorded.
 | Performer | Richard Reed |
 | Performer | Robert Burton |
 | Performer | Ruthanna Boris |
+| Performer | Mata &amp; Hari |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -375,6 +406,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jerome Andrews |
+| Staging | Max Liebman |
 | choreographer | Jerome Andrews |
 | director (staging) | Max Liebman |
 
@@ -382,12 +415,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Edward Gilbert |
 | scenic designer | Edward Gilbert |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Kaufman, Messrs Shubert |
 | producer | Harry Kaufman |
 
 ## Stage Crew
@@ -402,6 +437,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Max Liebman, Sam Locke |
+| Lyrics | James Shelton, Sylvia Fine |
+| Music | James Shelton, Sylvia Fine |
 | bookwriter | Sam Locke |
 
 ## Box Office

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1945-02-06"
       end: "1945-07-07"
@@ -87,6 +87,10 @@ people:
       role: "director"
       name: "Elisabeth Bergner"
       person_id: "29392"
+    - department: "direction"
+      role: "Director"
+      name: "Elisabeth Bergner"
+      person_id: "29392"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
@@ -95,8 +99,19 @@ people:
       role: "costume designer"
       name: "Hattie Carnegie"
       person_id: "44626"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hattie Carnegie"
+      person_id: "44626"
   producers:
     - role: "producer"
+      name: "Paul Czinner"
+      person_id: "87531"
+    - role: "Producer"
       name: "Paul Czinner"
       person_id: "87531"
   crew: []
@@ -156,7 +171,7 @@ sources:
 
 # The Overtons
 
-*Original play · opened 06 February 1945 at the Booth Theatre (Broadway), New York*
+*Original play · opened 06 February 1945 at the Booth Theatre, New York*
 
 ## Run
 
@@ -164,11 +179,12 @@ sources:
 | --- | --- |
 | Opened | 1945-02-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-07-07 |
 | Performances | 175 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -193,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -201,12 +221,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elisabeth Bergner |
 | director | Elisabeth Bergner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hattie Carnegie |
+| Scenic Design | Edward Gilbert |
 | costume designer | Hattie Carnegie |
 | scenic designer | Edward Gilbert |
 
@@ -214,6 +237,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Paul Czinner |
 | producer | Paul Czinner |
 
 ## Stage Crew
@@ -228,6 +252,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Vincent Lawrence |
 | playwright | Vincent Lawrence |
 
 ## Box Office

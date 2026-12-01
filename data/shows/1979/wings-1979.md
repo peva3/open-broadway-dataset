@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-01-24"
   opening: "1979-01-28"
   closing: "1979-05-05"
 counts:
-  previews: null
+  previews: 6
   performances: 113
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1979-01-28"
       end: "1979-05-05"
@@ -114,12 +114,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Emily Stilson"
+      performer: "Jane Hoffman"
+      person_id: "52617"
+      covers: null
+      start: null
+      end: null
+    - character: "Amy; Mrs. Timmins; Nurse"
+      performer: "Leah Chandler"
+      person_id: "65488"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy; Doctor; Mr. Brownstein"
+      performer: "Brian Meister"
+      person_id: "12913"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Madden"
+      person_id: "58043"
+    - department: "direction"
+      role: "Director"
       name: "John Madden"
       person_id: "58043"
     - department: "design"
@@ -142,6 +164,26 @@ people:
       role: "sound designer"
       name: "Tom Voegeli"
       person_id: "105660"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tom Schraeder"
+      person_id: "105602"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Voegeli"
+      person_id: "105660"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Steve Atha"
+      person_id: "101472"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -149,6 +191,9 @@ people:
     - role: "producer (in association with)"
       name: "Claus Von Bulow"
       person_id: "18888"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "stage manager"
       name: "Brian Meister"
@@ -156,6 +201,12 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Stage Manager"
+      name: "Brian Meister"
+      person_id: "12913"
   orchestra: []
   replacements: []
 box_office:
@@ -232,11 +283,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -262,7 +310,7 @@ sources:
 
 # Wings
 
-*Original play · opened 28 January 1979 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 28 January 1979 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -274,12 +322,13 @@ In 1976, Kopit was commissioned to write an original radio play by the NPR drama
 | Field | Value |
 | --- | --- |
 | Opened | 1979-01-28 |
-| Previewed from | — |
+| Previewed from | 1979-01-24 |
+| Previews | 6 |
 | Closed | 1979-05-05 |
 | Performances | 113 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -307,7 +356,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amy; Mrs. Timmins; Nurse | Leah Chandler | Understudy/Swing |
+| Billy; Doctor; Mr. Brownstein | Brian Meister | Understudy/Swing |
+| Emily Stilson | Jane Hoffman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -317,12 +374,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Madden |
 | director | John Madden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jeanne Button |
+| Hair and Wig Design | Steve Atha |
+| Lighting Design | Tom Schraeder |
+| Scenic Design | Andrew Jackness |
+| Sound Design | Tom Voegeli |
 | costume designer | Jeanne Button |
 | hair and wig designer | Steve Atha |
 | lighting designer | Tom Schraeder |
@@ -333,6 +396,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Norman Weiner |
+| Casting | Terry Fay |
+| Company Manager | Michael Lonergan |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Jeffrey Richards Associates |
+| Press | Anne Obert Weinberg |
+| Press Representative | Bruce Lynn, Helen Stern, Ken Sherber, Warren Knowlton |
+| Producer | The John F. Kennedy Center for the Performing Arts |
 | advertising | Norman Weiner |
 | casting | Terry Fay |
 | company manager | Michael Lonergan |
@@ -346,6 +417,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Patrick Horrigan |
+| Stage Manager | Brian Meister |
 | production stage manager | Patrick Horrigan |
 | stage manager | Brian Meister |
 
@@ -357,6 +430,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally produced on the stage | Yale Repertory Theatre |
+| Produced for the Kennedy Center | Roger L Stevens |
+| Produced in Association with | Claus Von Bulow |
+| Writer | Arthur Kopit |
 | playwright | Arthur Kopit |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -386,15 +463,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

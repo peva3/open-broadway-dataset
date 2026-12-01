@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-03-31"
   opening: "2007-04-22"
   closing: "2007-08-19"
 counts:
-  previews: null
+  previews: 23
   performances: 137
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Roxanna Hope Radja"
+      person_id: "96461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roxanna Hope Radja"
+      person_id: "96461"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Richard Nixon"
+      performer: "Bob Ari"
+      person_id: "11918"
+      covers: null
+      start: null
+      end: null
+    - character: "David Frost"
+      performer: "Remy Auberjonois"
+      person_id: "92110"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob Zelnick; Swifty Lazar/Mike Wallace"
+      performer: "Dennis Cockrum"
+      person_id: "23015"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack Brennan; John Birt"
+      performer: "Antony Hagopian"
+      person_id: "6391"
+      covers: null
+      start: null
+      end: null
+    - character: "Caroline Cushing; Evonne Goolagong"
+      performer: "Roxanna Hope Radja"
+      person_id: "96461"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,10 +180,22 @@ people:
       role: "composer (incidental music)"
       name: "Adam Cork"
       person_id: "766"
+    - department: "music"
+      role: "Composer"
+      name: "Adam Cork"
+      person_id: "766"
     - department: "direction"
       role: "director"
       name: "Michael Grandage"
       person_id: "78724"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Grandage"
+      person_id: "78724"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Seth Sklar Heyn"
+      person_id: "99351"
     - department: "design"
       role: "assistant costume designer"
       name: "Brian Russman"
@@ -168,10 +224,92 @@ people:
       role: "associate costume designer"
       name: "Scott Traugott"
       person_id: "99074"
+    - department: "design"
+      role: "Sound Design"
+      name: "Adam Cork"
+      person_id: "766"
+    - department: "design"
+      role: "Costume Design"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Hair Design"
+      name: "Richard Mawbey"
+      person_id: "92966"
+    - department: "design"
+      role: "Wig Design"
+      name: "Richard Mawbey"
+      person_id: "92966"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Victoria Smerdon"
+      person_id: "107316"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Costume Design Assistant"
+      name: "Cory Ching"
+      person_id: "19853"
+    - department: "design"
+      role: "Costume Design Assistant"
+      name: "Robert J Martin"
+      person_id: "94291"
   producers:
     - role: "producer"
       name: "Matthew Byam Shaw"
       person_id: "76670"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "Matthew Byam Shaw"
+      person_id: "76670"
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "ACT Productions"
+      person_id: "445"
+    - role: "Co-Producer"
+      name: "David Binder"
+      person_id: "pbp-davidbinder"
+    - role: "Co-Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Co-Producer"
+      name: "Annette Niemtzow"
+      person_id: "pbp-annetteniemtzow"
+    - role: "Co-Producer"
+      name: "Harlene Freezer"
+      person_id: "pbp-harlenefreezer"
+    - role: "Co-Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Original Producer"
+      name: "The Donmar Warehouse"
+      person_id: "103741"
   crew:
     - role: "stage manager"
       name: "Lisa Buxbaum"
@@ -179,8 +317,30 @@ people:
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "Production Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Meghan Andrews"
+      person_id: "77981"
+      character: "Ensemble; Caroline Cushing; Evonne Goolagong"
+    - role: "Replacement Performer"
+      name: "Triney Sandoval"
+      person_id: "106173"
+      character: "Jim Reston"
+    - role: "Replacement Performer"
+      name: "Dennis Cockrum"
+      person_id: "23015"
+      character: "Manolo Sanchez"
+    - role: "Replacement Performer"
+      name: "Antony Hagopian"
+      person_id: "6391"
+      character: "Manolo Sanchez"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-04-01"
@@ -359,11 +519,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -402,7 +559,8 @@ Frost/Nixon is a 2006 British historical play by Peter Morgan. The play is based
 | Field | Value |
 | --- | --- |
 | Opened | 2007-04-22 |
-| Previewed from | — |
+| Previewed from | 2007-03-31 |
+| Previews | 23 |
 | Closed | 2007-08-19 |
 | Performances | 137 |
 | Intermissions | 0 |
@@ -424,6 +582,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Dennis Cockrum |
 | Ensemble | Antony Hagopian |
 | Ensemble | Roxanna Hope |
+| Ensemble | Roxanna Hope Radja |
 | Evonne Goolagong | Shira Gregory |
 | Jack Brennan | Corey Johnson |
 | Jim Reston | Stephen Kunken |
@@ -432,29 +591,59 @@ No pre-Broadway engagement recorded.
 | Richard Nixon | Bob Ari |
 | Richard Nixon | Frank Langella |
 | Swifty Lazar/Mike Wallace | Stephen Rowe |
+| Unnamed role | Roxanna Hope Radja |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bob Zelnick; Swifty Lazar/Mike Wallace | Dennis Cockrum | Understudy/Swing |
+| Caroline Cushing; Evonne Goolagong | Roxanna Hope Radja | Understudy/Swing |
+| David Frost | Remy Auberjonois | Understudy/Swing |
+| Jack Brennan; John Birt | Antony Hagopian | Understudy/Swing |
+| Richard Nixon | Bob Ari | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Caroline Cushing; Evonne Goolagong | Meghan Andrews | Replacement Performer |
+| Jim Reston | Triney Sandoval | Replacement Performer |
+| Manolo Sanchez | Dennis Cockrum | Replacement Performer |
+| Manolo Sanchez | Antony Hagopian | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Adam Cork |
 | composer (incidental music) | Adam Cork |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Seth Sklar Heyn |
+| Director | Michael Grandage |
 | director | Michael Grandage |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Brian Russman |
+| Associate Costume Design | Scott Traugott |
+| Associate Lighting Design | Daniel L. Walker, Victoria Smerdon |
+| Associate Sound Design | Christopher Cronin |
+| Costume Design | Christopher Oram |
+| Costume Design Assistant | Cory Ching, Robert J Martin |
+| Hair Design | Richard Mawbey |
+| Lighting Design | Neil Austin |
+| Make-up Design | Angelina Avallone |
+| Sound Design | Adam Cork |
+| Wig Design | Richard Mawbey |
 | assistant costume designer | Brian Russman |
 | associate costume designer | Scott Traugott |
 | associate sound designer | Christopher Cronin |
@@ -467,6 +656,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Daniel Swee |
+| Co-Producer | Annette Niemtzow, David Binder, Debra Black, Harlene Freezer, Weinstein Live Entertainment |
+| Company Manager | Alexandra Gushin |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Adrian Bryan Brown, Aperture Public Relations, Heath Schwartz, Steven Padla |
+| Marketing | Eric Schnall |
+| Original Producer | The Donmar Warehouse |
+| Producer | ACT Productions, Arielle Tepper, Matthew Byam Shaw, Robert Fox |
+| U.K. Casting | Anne McNulty |
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
 | casting (uk) | Anne McNulty |
@@ -480,6 +679,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Rick Steiger |
+| Stage Manager | Lisa Buxbaum |
 | production stage manager | Rick Steiger |
 | stage manager | Lisa Buxbaum |
 
@@ -491,6 +692,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Peter Morgan |
+| Production Photographer | Joan Marcus |
+| Production Staff | Actors' Equity Association |
+| Set Design | Christopher Oram |
+| U.K. Technical Supervisor | Patrick Molony |
+| U.S. Technical Supervisor | Aurora Productions |
+| UK Production Photographer | Johan Perrson |
+| Video Design | Jon Driscoll |
 | moving lights programmer | Victoria Smerdon |
 | playwright | Peter Morgan |
 | production photographer | Joan Marcus |
@@ -538,14 +747,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

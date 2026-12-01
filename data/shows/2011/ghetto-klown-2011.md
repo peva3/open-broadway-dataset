@@ -13,13 +13,13 @@ dates:
   opening: "2011-03-22"
   closing: "2011-07-10"
 counts:
-  previews: null
+  previews: 25
   performances: 95
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2011-03-22"
       end: "2011-07-10"
@@ -47,6 +47,14 @@ people:
       person_id: "33789"
     - department: "direction"
       role: "assistant director"
+      name: "Micah Frank"
+      person_id: "78393"
+    - department: "direction"
+      role: "Director"
+      name: "Fisher Stevens"
+      person_id: "33789"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Micah Frank"
       person_id: "78393"
     - department: "design"
@@ -81,6 +89,42 @@ people:
       role: "associate lighting designer"
       name: "Peter Hoerburger"
       person_id: "89225"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Happy Massee"
+      person_id: "43146"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Projection Design"
+      name: "Aaron Gonzalez"
+      person_id: "475"
+    - department: "design"
+      role: "Projection Consultant"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Megan Henninger"
+      person_id: "77960"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Eric T Sutton"
+      person_id: "31263"
+    - department: "design"
+      role: "Costume Design"
+      name: "Young-Ah Kim"
+      person_id: "pbp-youngahkim"
   producers:
     - role: "executive producer"
       name: "Arnold Engelman"
@@ -91,11 +135,38 @@ people:
     - role: "producer"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "Producer"
+      name: "WestBeth Entertainment"
+      person_id: "pbp-westbethentertainment"
+    - role: "Producer"
+      name: "Daveed D. Frazier"
+      person_id: "pbp-daveeddfrazier"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Associate Producer"
+      name: "Insurgent Media"
+      person_id: "pbp-insurgentmedia"
+    - role: "Associate Producer"
+      name: "Camron Cooke"
+      person_id: "pbp-camroncooke"
+    - role: "Associate Producer"
+      name: "Kenneth Teaton"
+      person_id: "63456"
+    - role: "Executive Producer"
+      name: "Arnold Engelman"
+      person_id: "6706"
   crew:
     - role: "production stage manager"
       name: "Arabella Powell"
       person_id: "6431"
     - role: "stage manager"
+      name: "Chelsea Antrim"
+      person_id: "17458"
+    - role: "Production Stage Manager"
+      name: "Arabella Powell"
+      person_id: "6431"
+    - role: "Stage Manager"
       name: "Chelsea Antrim"
       person_id: "17458"
   orchestra: []
@@ -253,7 +324,7 @@ sources:
 
 # Ghetto Klown
 
-*Original play · opened 22 March 2011 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 22 March 2011 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -261,11 +332,12 @@ sources:
 | --- | --- |
 | Opened | 2011-03-22 |
 | Previewed from | 2011-02-21 |
+| Previews | 25 |
 | Closed | 2011-07-10 |
 | Performances | 95 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -284,6 +356,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -292,6 +368,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Micah Frank |
+| Director | Fisher Stevens |
 | assistant director | Micah Frank |
 | director | Fisher Stevens |
 
@@ -299,6 +377,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Projection Designer | Eric T Sutton |
+| Assistant Sound Designer | Megan Henninger |
+| Associate Lighting Designer | Peter Hoerburger |
+| Costume Design | Young-Ah Kim |
+| Lighting Design | Jen Schriever |
+| Projection Consultant | Christopher Cronin |
+| Projection Design | Aaron Gonzalez |
+| Scenic Design | Happy Massee |
+| Sound Design | Peter Fitzgerald |
 | assistant projection designer | Eric T Sutton |
 | assistant sound designer | Megan Henninger |
 | associate lighting designer | Peter Hoerburger |
@@ -312,6 +399,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Neil Turton |
+| Associate Producer | Camron Cooke, Insurgent Media, Kenneth Teaton |
+| Company Manager | John E Gendron |
+| Executive Producer | Arnold Engelman |
+| General Press Representative | Aperture Public Relations |
+| Online Marketing | Bay+Bridge+Productions |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
+| Producer | Daveed D. Frazier, Nelle Nugent, WestBeth Entertainment |
+| Publicity | Blanca Lasalle |
 | advertising | Neil Turton |
 | associate producer | Kenneth Teaton |
 | company manager | John E Gendron |
@@ -325,6 +421,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arabella Powell |
+| Stage Manager | Chelsea Antrim |
 | production stage manager | Arabella Powell |
 | stage manager | Chelsea Antrim |
 
@@ -336,6 +434,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Author | John Leguizamo |
+| Developmental Production Coordinator | Rus Snelling |
+| Movement Consultant | Marlyn Ortiz |
+| Photographer | Carol Rosegg |
+| Special Promotions | Jeffrey Solis |
+| Technical Supervision | Hudson Theatrical Associates |
 | movement consultant | Marlyn Ortiz |
 | moving light programmer | Sean Beach |
 | playwright | John Leguizamo |

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-16"
-  closing: null
+  closing: "1929-11-01"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Assembly Theatre"
       city: "New York"
       start: "1929-10-16"
-      end: null
+      end: "1929-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Laura Carroll"
+      performer: "Eleanore Bedford"
+      person_id: "29217"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,10 +129,17 @@ people:
       role: "director (staging)"
       name: "Walter Greenough"
       person_id: "109084"
+    - department: "direction"
+      role: "Staging"
+      name: "Walter Greenough"
+      person_id: "109084"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York Theatre Assembly"
+      person_id: "pbp-newyorktheatreassembly"
   crew: []
   orchestra: []
   replacements: []
@@ -162,7 +176,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +205,13 @@ sources:
 | --- | --- |
 | Opened | 1929-10-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-01 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Assembly Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +224,7 @@ No pre-Broadway engagement recorded.
 | Daniel Gaylord | Hugh Miller |
 | Francine Delmar | Betty Sherwood |
 | Jeff Robertson | John Brewster |
+| Laura Carroll | Eleanore Bedford |
 | Laura Carroll | Elinor Bedford |
 | Lolly Carroll | Mary Young |
 | Louis Shane | Daniel Coxe |
@@ -226,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Walter Greenough |
 | director (staging) | Walter Greenough |
 
 ## Design
@@ -244,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York Theatre Assembly |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -258,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Fanny Heaslip Lea |
 | playwright | Fanny Heaslip Lea |
 
 ## Box Office
@@ -278,7 +300,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

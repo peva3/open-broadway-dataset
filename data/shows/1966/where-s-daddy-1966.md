@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-02-17"
   opening: "1966-03-02"
   closing: "1966-03-26"
 counts:
-  previews: null
+  previews: 14
   performances: 21
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Tom"
+      performer: "John Crowther"
+      person_id: "pbp-johncrowther"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Bigelow"
+      performer: "Dortha Duckworth"
+      person_id: "25521"
+      covers: null
+      start: null
+      end: null
+    - character: "Razz"
+      performer: "Booker T. Bradshaw Jr."
+      person_id: "pbp-bookertbradshawjr"
+      covers: null
+      start: null
+      end: null
+    - character: "Pinky"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      covers: null
+      start: null
+      end: null
+    - character: "Teena"
+      performer: "Katharine Houghton"
+      person_id: "62165"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen"
+      performer: "Abigail Rosen"
+      person_id: "pbp-abigailrosen"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -95,6 +135,18 @@ people:
       role: "costume designer"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
   producers:
     - role: "producer"
       name: "Michael Wager"
@@ -102,10 +154,19 @@ people:
     - role: "producer (by arrangement with)"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Michael Wager"
+      person_id: "79270"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
   orchestra: []
   replacements: []
 box_office:
@@ -137,12 +198,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -168,7 +226,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1966-03-02 |
-| Previewed from | — |
+| Previewed from | 1965-02-17 |
+| Previews | 14 |
 | Closed | 1966-03-26 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -196,7 +255,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Helen | Abigail Rosen | Understudy/Swing |
+| Mrs. Bigelow | Dortha Duckworth | Understudy/Swing |
+| Pinky | Howard Fischer | Understudy/Swing |
+| Razz | Booker T. Bradshaw Jr. | Understudy/Swing |
+| Teena | Katharine Houghton | Understudy/Swing |
+| Tom | John Crowther | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -206,12 +276,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Ben Edwards |
 
@@ -219,6 +293,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Samuel Lurie, Stanley F. Kaminsky |
+| Producer | Michael Wager |
 | producer | Michael Wager |
 | producer (by arrangement with) | Robert Whitehead |
 
@@ -226,6 +302,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | Howard Fischer |
 | production stage manager | Frederic de Wilde |
 
 ## Orchestra
@@ -236,6 +314,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | Robert Whitehead |
+| Writer | William Inge |
 | playwright | William Inge |
 
 ## Box Office
@@ -256,8 +336,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -265,7 +343,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

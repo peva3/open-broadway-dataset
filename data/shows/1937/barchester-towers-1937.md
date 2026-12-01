@@ -122,11 +122,22 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew: []
   orchestra: []
   replacements: []
@@ -193,6 +204,7 @@ sources:
 | --- | --- |
 | Opened | 1937-11-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -227,6 +239,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -235,17 +251,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Guthrie McClintic |
 
 ## Stage Crew
 
@@ -259,6 +279,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Novel By | Anthony Trollope |
+| Writer | Thomas Job |
 | playwright | Thomas Job |
 
 ## Box Office

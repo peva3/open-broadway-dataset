@@ -13,8 +13,8 @@ dates:
   opening: "2012-01-17"
   closing: "2012-03-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 34
+  performances: 56
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -58,7 +58,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Elsa Barlow"
+      performer: "Carla Gugino"
+      person_id: "14425"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Marius Byleveld"
+      performer: "Martin LaPlatney"
+      person_id: "75295"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Helen"
+      performer: "Gordana Rashovich"
+      person_id: "41233"
+      covers: null
+      start: null
+      end: null
+    - character: "Elsa Barlow"
+      performer: "Karen Walsh"
+      person_id: "61852"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,6 +91,54 @@ people:
       role: "director"
       name: "Gordon Edelstein"
       person_id: "41272"
+    - department: "direction"
+      role: "Director"
+      name: "Gordon Edelstein"
+      person_id: "41272"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Alexander Greenfield"
+      person_id: "2630"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "Thomas Mygatt"
+      person_id: "pbp-thomasmygatt"
     - department: "design"
       role: "sound designer"
       name: "John Gromada"
@@ -78,6 +151,46 @@ people:
       role: "costume designer"
       name: "Susan Hilferty"
       person_id: "102108"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Lauren Rockman"
+      person_id: "pbp-laurenrockman"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Marina Reti"
+      person_id: "pbp-marinareti"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Keri Thibodeau"
+      person_id: "63548"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Matthew Walsh"
+      person_id: "pbp-matthewwalsh"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -85,7 +198,19 @@ people:
     - role: "producer (by arrangement with)"
       name: "Signature Theatre Company"
       person_id: "100222"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Original Producer"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
   replacements: []
 box_office:
@@ -178,7 +303,7 @@ awards:
     result: "nominated"
     recipient: "Peter Kaczorowski"
     recipient_type: "person"
-    person_id: null
+    person_id: "89260"
     productions:
       - "The Road to Mecca"
     production_ids:
@@ -191,12 +316,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -234,8 +356,9 @@ The Road to Mecca is a play by South African playwright Athol Fugard. It was ins
 | --- | --- |
 | Opened | 2012-01-17 |
 | Previewed from | 2011-12-16 |
+| Previews | 34 |
 | Closed | 2012-03-04 |
-| Performances | unknown |
+| Performances | 56 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -250,6 +373,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Elsa | Carla Gugino |
+| Elsa Barlow | Carla Gugino |
 | Elsa Barlow | Karen Walsh |
 | Marius Byleveld | Jim Dale |
 | Miss Helen | Rosemary Harris |
@@ -258,7 +382,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elsa Barlow | Karen Walsh | Understudy/Swing |
+| Marius Byleveld | Martin LaPlatney | Understudy/Swing |
+| Miss Helen | Gordana Rashovich | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -268,12 +400,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Alexander Greenfield |
+| Director | Gordon Edelstein |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Managing Director | Greg Backstrom |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen, Thomas Mygatt |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | director | Gordon Edelstein |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Keri Thibodeau, Peter Hoerburger |
+| Assistant Scenic Designer | Mikiko Suzuki MacAdams |
+| Assistant Sound Designer | Matthew Walsh |
+| Associate Costume Designer | Marina Reti |
+| Associate Scenic Designer | Lauren Rockman |
+| Costume Design | Susan Hilferty |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Original Music and Sound Design | John Gromada |
 | costume designer | Susan Hilferty |
 | scenic designer | Michael Yeargan |
 | sound designer | John Gromada |
@@ -282,12 +434,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Original Producer | Yale Repertory Theatre |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Signature Theatre Company |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Denise Yaney |
 
 ## Orchestra
 
@@ -297,6 +462,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Barbara Rubin |
+| Playwright | Athol Fugard |
+| Produced by Special Arrangement with | Signature Theatre Company |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Peter Sarafin |
+| Set Design | Michael Yeargan |
 | playwright | Athol Fugard |
 
 ## Box Office
@@ -336,13 +508,9 @@ Miss Helen, a senior South African widow, has been working on an overgrown sculp
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-10-09"
-  closing: null
+  closing: "1931-11-01"
 counts:
   previews: null
   performances: 59
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1931-10-09"
-      end: null
+      end: "1931-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -177,6 +177,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Doctor Walton; Justice of Peace"
+      performer: "J Gordon Kelly"
+      person_id: "49450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minister"
+      performer: "Joseph Graham"
+      person_id: "59624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Judge"
+      performer: "Frank B Miller"
+      person_id: "35190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Detective; 2nd Reporter"
+      performer: "Victor Morgan"
+      person_id: "107211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bookie"
+      performer: "Phillip M Sheridan"
+      person_id: "89920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Reporter; 2nd Detective"
+      performer: "Paul Stewart"
+      person_id: "88028"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -189,8 +231,22 @@ people:
       role: "director (staging)"
       name: "Egon Brecher"
       person_id: "28710"
+    - department: "direction"
+      role: "Staging"
+      name: "Egon Brecher"
+      person_id: "28710"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
   producers:
     - role: "producer"
+      name: "William Stephens"
+      person_id: "111538"
+    - role: "Producer"
+      name: "Irving Lande"
+      person_id: "48775"
+    - role: "Producer"
       name: "William Stephens"
       person_id: "111538"
   crew: []
@@ -228,7 +284,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -266,12 +321,13 @@ Two Seconds is a 1932 American pre-Code crime drama film directed by Mervyn LeRo
 | --- | --- |
 | Opened | 1931-10-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-01 |
 | Performances | 59 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -282,20 +338,26 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Detective | Victor Morgan |
+| 1st Detective; 2nd Reporter | Victor Morgan |
 | 1st Girl | Katherine McHugh |
 | 1st Reporter | Paul Stewart |
+| 1st Reporter; 2nd Detective | Paul Stewart |
 | 2nd Girl | Ann Williams |
 | A Bookie | Phil M Sheridan |
+| A Bookie | Phillip M Sheridan |
 | A Fat Girl | Edna Howard |
+| A Judge | Frank B Miller |
 | A Judge | Frank Miller |
 | A Tough Guy | Gordon McCracken |
 | Annie | Dale Dardner |
 | Bud Clark | Preston Foster |
 | District Attorney | William Green |
+| Doctor Walton; Justice of Peace | J Gordon Kelly |
 | John Allen | Edward Pawley |
 | Justice of Peace | J Gordon Kelly |
 | Lizzie | Rhea Martin |
 | Minister | Joe Graham |
+| Minister | Joseph Graham |
 | Prison Doctor | Leonard Jerome |
 | Screw | Harold Shackman |
 | Shirley Day | Blythe Daly |
@@ -309,6 +371,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -317,6 +383,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alexander Leftwich |
+| Staging | Egon Brecher |
 | director | Alexander Leftwich |
 | director (staging) | Egon Brecher |
 
@@ -328,6 +396,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Irving Lande, William Stephens |
 | producer | William Stephens |
 
 ## Stage Crew
@@ -342,6 +411,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elliott Lester |
 | playwright | Elliott Lester |
 
 ## Box Office
@@ -367,7 +437,6 @@ Three weeks later, Bud and John are doing their high-rise riveting job, 28 stori
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

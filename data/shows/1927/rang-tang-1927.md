@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-07-12"
-  closing: null
+  closing: "1927-10-22"
 counts:
   previews: null
   performances: 119
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Royale Theatre"
       city: "New York"
       start: "1927-07-12"
-      end: null
+      end: "1927-10-22"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Mae Barnes"
+      person_id: "71505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Daniel L Haynes"
+      person_id: "20976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Aubrey Lyles"
+      person_id: "7568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "FE Miller"
+      person_id: "33323"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,14 +206,32 @@ people:
       role: "lyricist"
       name: "Jo Trent"
       person_id: "55785"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jo Trent"
+      person_id: "55785"
     - department: "direction"
       role: "director"
+      name: "Miller and Lyles"
+      person_id: "79966"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Davis"
+      person_id: "16154"
+    - department: "direction"
+      role: "Director"
       name: "Miller and Lyles"
       person_id: "79966"
   producers:
     - role: "producer"
       name: "Walker"
       person_id: "82595"
+    - role: "Producer"
+      name: "Mr. Walker"
+      person_id: "pbp-mrwalker"
+    - role: "Producer"
+      name: "Mr. Kavanaugh"
+      person_id: "pbp-mrkavanaugh"
   crew: []
   orchestra: []
   replacements: []
@@ -221,7 +267,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -247,7 +292,7 @@ sources:
 
 # Rang Tang
 
-*Original musical · opened 12 July 1927 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 12 July 1927 at the Royale Theatre, New York*
 
 ## Summary
 
@@ -259,12 +304,13 @@ Rang Tang is a musical that premiered July 12, 1927, on Broadway at the Royale T
 | --- | --- |
 | Opened | 1927-07-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-10-22 |
 | Performances | 119 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Royale Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -278,10 +324,12 @@ No pre-Broadway engagement recorded.
 | Performer | Byron Jones |
 | Performer | Crawford Jackson |
 | Performer | Daniel Haynes |
+| Performer | Daniel L Haynes |
 | Performer | A Lyles |
 | Performer | Edward Thompson |
 | Performer | Evelyn Preer |
 | Performer | F E Miller |
+| Performer | FE Miller |
 | Performer | George Battles |
 | Performer | Gilbert Holland |
 | Performer | Inez Draw |
@@ -292,7 +340,9 @@ No pre-Broadway engagement recorded.
 | Performer | Lavinia Mack |
 | Performer | Le'etta Revells |
 | Performer | Lillian Westmoreland |
+| Performer | Mae Barnes |
 | Performer | Marie Mahood |
+| Performer | Aubrey Lyles |
 | Performer | May Barnes |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -301,16 +351,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Jo Trent |
 | lyricist | Jo Trent |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Davis, Miller and Lyles |
 | director | Miller and Lyles |
 
 ## Design
@@ -321,6 +377,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Mr. Kavanaugh, Mr. Walker |
 | producer | Walker |
 
 ## Stage Crew
@@ -335,6 +392,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Kaj Gynt |
 | bookwriter | Kaj Gynt |
 
 ## Box Office
@@ -355,7 +413,6 @@ Sam Peck (Miller) and Steve Jenkins (Lyles) are two debt-ridden Jimtown barbers 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

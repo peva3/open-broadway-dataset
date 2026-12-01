@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-04-25"
   opening: "1996-05-01"
   closing: "1997-01-26"
 counts:
-  previews: null
+  previews: 7
   performances: 307
   intermissions: 0
 runtime_minutes: null
@@ -142,7 +142,118 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Nicky Henson"
+      person_id: "84738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephanie Beacham"
+      person_id: "pbp-stephaniebeacham"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Allinson"
+      person_id: "78410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Madeleine Potter"
+      person_id: "71271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kim Hunter"
+      person_id: "63800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Warwick"
+      person_id: "52277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Holly Cate"
+      person_id: "pbp-hollycate"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cheryl Gaysunas"
+      person_id: "17501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Montford; Phipps"
+      performer: "Denis Holmes"
+      person_id: "22939"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mason; Vicomte de Nanjac"
+      performer: "J Paul Boehmer"
+      person_id: "49684"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Chiltern"
+      performer: "Allison Daugherty"
+      person_id: "3862"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Montford; Phipps; Sir Robert Chiltern"
+      performer: "Edmund C Davys"
+      person_id: "27281"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Mabel Chiltern; Mrs. Marchmont"
+      performer: "Cheryl Gaysunas"
+      person_id: "17501"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Goring"
+      performer: "Dominic Hawksley"
+      person_id: "23874"
+      covers: null
+      start: null
+      end: null
+    - character: "The Earl of Caversham"
+      performer: "Denis Holmes"
+      person_id: "22939"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Cheveley"
+      performer: "Valerie Leonard"
+      person_id: "106611"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Basildon; Lady Markby"
+      performer: "Angela Thornton"
+      person_id: "4992"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -154,6 +265,14 @@ people:
       role: "director"
       name: "Peter Hall"
       person_id: "89204"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Hall"
+      person_id: "89204"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Gillian Diamond"
+      person_id: "40555"
     - department: "design"
       role: "scenic designer"
       name: "Carl Toms"
@@ -162,6 +281,22 @@ people:
       role: "lighting designer"
       name: "Joe Atkins"
       person_id: "56219"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Joe Atkins"
+      person_id: "56219"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -169,6 +304,12 @@ people:
     - role: "producer"
       name: "Bill Kenwright"
       person_id: "11177"
+    - role: "Producer"
+      name: "Bill Kenwright"
+      person_id: "11177"
+    - role: "Original Producer"
+      name: "The Peter Hall Company"
+      person_id: "pbp-thepeterhallcompany"
   crew:
     - role: "production stage manager"
       name: "David Hyslop"
@@ -176,8 +317,22 @@ people:
     - role: "stage manager"
       name: "Greg Schanuel"
       person_id: "41908"
+    - role: "Production Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "Stage Manager"
+      name: "Gregory Schanuel"
+      person_id: "42008"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Rufus Collins"
+      person_id: "96842"
+      character: "James; Mason; Vicomte de Nanjac"
+    - role: "Replacement Performer"
+      name: "Holly Cate"
+      person_id: "pbp-hollycate"
+      character: "Miss Mabel Chiltern; Mrs. Marchmont"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1996-04-28"
@@ -451,11 +606,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -493,7 +645,8 @@ An Ideal Husband is a four-act play by Oscar Wilde that revolves around blackmai
 | Field | Value |
 | --- | --- |
 | Opened | 1996-05-01 |
-| Previewed from | — |
+| Previewed from | 1996-04-25 |
+| Previews | 7 |
 | Closed | 1997-01-26 |
 | Performances | 307 |
 | Intermissions | 0 |
@@ -520,17 +673,42 @@ No pre-Broadway engagement recorded.
 | Miss Mabel Chiltern | Victoria Hasted |
 | Mr. Barford | Rufus Collins |
 | Mr. Montford | Denis Holmes |
+| Mr. Montford; Phipps | Denis Holmes |
 | Mrs. Cheveley | Anna Cateret |
 | Mrs. Marchmont | Allison Daugherty |
 | Sir Robert Chiltern | David Yelland |
 | The Earl of Caversham | Michael Denison |
+| Unnamed role | Cheryl Gaysunas |
+| Unnamed role | James Warwick |
+| Unnamed role | Kim Hunter |
+| Unnamed role | Madeleine Potter |
+| Unnamed role | Michael Allinson |
+| Unnamed role | Nicky Henson |
+| Unnamed role | Holly Cate |
+| Unnamed role | Stephanie Beacham |
 | Vicomte de Nanjac | Dominic Hawksley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lady Basildon; Lady Markby | Angela Thornton | Understudy/Swing |
+| Lady Chiltern | Allison Daugherty | Understudy/Swing |
+| Lord Goring | Dominic Hawksley | Understudy/Swing |
+| Mason; Vicomte de Nanjac | J Paul Boehmer | Understudy/Swing |
+| Miss Mabel Chiltern; Mrs. Marchmont | Cheryl Gaysunas | Understudy/Swing |
+| Mr. Montford; Phipps; Sir Robert Chiltern | Edmund C Davys | Understudy/Swing |
+| Mrs. Cheveley | Valerie Leonard | Understudy/Swing |
+| The Earl of Caversham | Denis Holmes | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| James; Mason; Vicomte de Nanjac | Rufus Collins | Replacement Performer |
+| Miss Mabel Chiltern; Mrs. Marchmont | Holly Cate | Replacement Performer |
 
 ## Music
 
@@ -540,6 +718,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Gillian Diamond |
+| Director | Peter Hall |
 | assistant director | Gillian Diamond |
 | director | Peter Hall |
 
@@ -547,6 +727,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Mike Baldassari |
+| Costume Design | Carl Toms |
+| Lighting Design | Joe Atkins |
+| Scenic Design | Carl Toms |
 | lighting designer | Joe Atkins |
 | scenic designer | Carl Toms |
 
@@ -554,6 +738,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
+| Company Manager | Lisa M Poyer |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Original Producer | The Peter Hall Company |
+| Press Representative | Eugenie Hero, Philip Rinaldi |
+| Producer | Bill Kenwright |
+| U.K. Casting | Gillian Diamond |
+| U.S. Casting | Pat McCorkle |
 | advertising | Grey Entertainment & Media |
 | company manager | Lisa M Poyer |
 | general manager | Stuart Thompson Productions |
@@ -565,6 +758,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Hyslop |
+| Stage Manager | Gregory Schanuel |
 | production stage manager | David Hyslop |
 | stage manager | Greg Schanuel |
 
@@ -576,6 +771,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer/ London | Mark Douet |
+| Photographer/ New york | Joan Marcus |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan |
+| Writer | Oscar Wilde |
 | playwright | Oscar Wilde |
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -631,13 +830,9 @@ When Mrs Cheveley and Lord Goring confront each other, she makes a proposal. Cla
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

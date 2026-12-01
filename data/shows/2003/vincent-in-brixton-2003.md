@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-02-13"
   opening: "2003-03-06"
   closing: "2003-05-04"
 counts:
-  previews: null
+  previews: 23
   performances: 69
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Anna Van Gogh; Eugenie Loyer"
+      performer: "Maggie Baisch"
+      person_id: "71615"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam Plowman; Vincent Van Gogh"
+      performer: "Louis Cancelmi"
+      person_id: "69015"
+      covers: null
+      start: null
+      end: null
+    - character: "Ursula Loyer"
+      performer: "Sandra Shipley"
+      person_id: "98513"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -110,6 +128,26 @@ people:
       role: "director"
       name: "Richard Eyre"
       person_id: "92701"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Eyre"
+      person_id: "92701"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Andrew Flatt"
+      person_id: "4698"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "associate lighting designer"
       name: "Bobby Harrell"
@@ -142,6 +180,42 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Sound Design"
+      name: "Neil Alexander"
+      person_id: "84095"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Bobby Harrell"
+      person_id: "12287"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Marc Salzberg"
+      person_id: "72053"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -149,6 +223,15 @@ people:
     - role: "producer (by arrangement with)"
       name: "Incidental Colman Tod"
       person_id: "48220"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -159,6 +242,18 @@ people:
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Assistant Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Stage Manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+    - role: "Assistant Stage Manager"
+      name: "Megan Barry"
+      person_id: "77953"
   orchestra: []
   replacements: []
 box_office:
@@ -279,11 +374,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -324,7 +416,8 @@ Vincent Van Gogh was played by Doro Surcel.
 | Field | Value |
 | --- | --- |
 | Opened | 2003-03-06 |
-| Previewed from | — |
+| Previewed from | 2003-02-13 |
+| Previews | 23 |
 | Closed | 2003-05-04 |
 | Performances | 69 |
 | Intermissions | 0 |
@@ -353,7 +446,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Van Gogh; Eugenie Loyer | Maggie Baisch | Understudy/Swing |
+| Sam Plowman; Vincent Van Gogh | Louis Cancelmi | Understudy/Swing |
+| Ursula Loyer | Sandra Shipley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -365,6 +466,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Eyre |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Andrew Flatt |
 | director | Richard Eyre |
 | lct casting director | Daniel Swee |
 | lct director of development | Hattie K Jutagir |
@@ -374,6 +480,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Projection Design | Paul Vershbow |
+| Associate Costume Design | Ilona Somogyi |
+| Associate Lighting Design | Bobby Harrell |
+| Associate Sound Design | Marc Salzberg |
+| Costume Design | Tim Hatley |
+| Lighting Design | Peter Mumford |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Tim Hatley |
+| Sound Design | Neil Alexander |
 | associate costume designer | Ilona Somogyi |
 | associate lighting designer | Bobby Harrell |
 | associate projection designer | Paul Vbrshbow |
@@ -387,6 +502,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Company Manager | LA Glassburn |
+| LCT Assistant General Manager | Melanie Weinraub |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| Original Producer | National Theatre |
+| Producer | Lincoln Center Theater |
 | company manager | LA Glassburn |
 | lct general manager | Adam Siegel |
 | press representative | Philip+Rinaldi+Publicity |
@@ -397,6 +520,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Megan Barry |
+| LCT Assistant Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Michael Brunner |
 | assistant stage manager | Megan Barry |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Michael Brunner |
@@ -409,6 +536,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| By Arrangement with | ATG Entertainment, Elliott F. Kulick, Incidental Colman Tod, Maidstone Productions, National Theatre, Norman Tulchin, Robert Fox Ltd, Ted Tulchin, The Shubert Organization |
+| Dialect Coach | Deborah Hecht |
+| LCT Dramaturg | Anne Cattaneo |
+| Music | Dominic Muldowney |
+| Photographer | Joan Marcus |
+| Playwright | Nicholas Wright |
+| Production Staff | Actors' Equity Association |
+| Technical Supervisor | Neil A Mazzella |
+| Vocal Coach | Deborah Hecht |
 | lct dramaturg | Anne Cattaneo |
 | playwright | Nicholas Wright |
 | production photographer | Joan Marcus |
@@ -453,14 +589,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

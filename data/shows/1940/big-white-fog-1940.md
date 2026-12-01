@@ -14,7 +14,7 @@ dates:
   closing: "1940-12-14"
 counts:
   previews: null
-  performances: 0
+  performances: 64
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -322,8 +322,9 @@ Completed in 1937, the play was first produced by the Negro Unit of the Chicago 
 | --- | --- |
 | Opened | 1940-10-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-12-14 |
-| Performances | unknown |
+| Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Lincoln Square Theatre, New York |
@@ -372,6 +373,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

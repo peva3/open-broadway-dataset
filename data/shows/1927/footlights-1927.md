@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyric Theatre (Broadway)"
+    - name: "Lyric Theatre"
       city: "New York"
       start: "1927-08-19"
       end: "1927-09-24"
@@ -226,6 +226,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Oscar Jennings"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maisie Buckman"
+      performer: "Anne Page"
+      person_id: "pbp-annepage"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -242,8 +256,32 @@ people:
       role: "orchestrator"
       name: "Otto Drescher"
       person_id: "86341"
+    - department: "music"
+      role: "Musical Director"
+      name: "Oscar Radin"
+      person_id: "86260"
+    - department: "music"
+      role: "Composer"
+      name: "Francis Wheeler"
+      person_id: "pbp-franciswheeler"
+    - department: "music"
+      role: "Composer"
+      name: "Rene Mercier"
+      person_id: "pbp-renemercier"
+    - department: "music"
+      role: "Composer"
+      name: "Dave Ringle"
+      person_id: "pbp-daveringle"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Otto Drescher"
+      person_id: "86341"
     - department: "direction"
       role: "director"
+      name: "Bunny Weldon"
+      person_id: "13479"
+    - department: "direction"
+      role: "Director"
       name: "Bunny Weldon"
       person_id: "13479"
     - department: "design"
@@ -254,10 +292,21 @@ people:
       role: "scenic designer"
       name: "August Vimnera Studios"
       person_id: "7677"
+    - department: "design"
+      role: "Scenic Design"
+      name: "August Vimnera Studios"
+      person_id: "7677"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mahieu"
+      person_id: "pbp-mahieu"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Tom Cat, Inc."
+      person_id: "pbp-thetomcatinc"
   crew: []
   orchestra: []
   replacements: []
@@ -315,7 +364,7 @@ sources:
 
 # Footlights
 
-*Original musical · opened 19 August 1927 at the Lyric Theatre (Broadway), New York*
+*Original musical · opened 19 August 1927 at the Lyric Theatre, New York*
 
 ## Run
 
@@ -323,11 +372,12 @@ sources:
 | --- | --- |
 | Opened | 1927-08-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-09-24 |
 | Performances | 43 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyric Theatre (Broadway), New York |
+| Broadway theatre | Lyric Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -353,10 +403,12 @@ No pre-Broadway engagement recorded.
 | Jeannie Grinkle | Lenore Laurence |
 | Lola La Verne | Frances Walker |
 | Lucia Baccigaloupi | Harriett Dixon |
+| Maisie Buckman | Anne Page |
 | Marigold Murphy | Tiah Devitt |
 | Meyer Schmidt | Harry Denny |
 | Mugsie Mulligan | Dorothy Livingston |
 | Oscar Jennings | Le Roi Operti |
+| Oscar Jennings | LeRoi Operti |
 | Patsie Cohen | Rita Krivett |
 | Rachel Murphy | Vilma Walden |
 | Roy Royal | Jack Coyle |
@@ -373,10 +425,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Dave Ringle, Francis Wheeler, Rene Mercier |
+| Musical Director | Oscar Radin |
+| Orchestrator | Otto Drescher |
 | composer | Harry Denny |
 | musical director | Oscar Radin |
 | orchestrator | Otto Drescher |
@@ -385,12 +444,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bunny Weldon |
 | director | Bunny Weldon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Mahieu |
+| Scenic Design | August Vimnera Studios |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | August Vimnera Studios |
 
@@ -398,6 +460,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Tom Cat, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -412,6 +475,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Text | Henry C White |
+| Additional numbers | Ballard MacDonald, Irving Bibo, Irving Kahal, Joe Fletcher, Sam Coslow, Ted Snyder, William B Friedlander |
+| Book | Roland Oliver |
+| Lyrics | Harry Denny |
+| Music | Harry Denny |
 | bookwriter | Roland Oliver |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-04-19"
   opening: "1973-04-25"
   closing: "1973-06-17"
 counts:
-  previews: null
+  previews: 7
   performances: 63
   intermissions: 0
 runtime_minutes: null
@@ -212,7 +212,150 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Wagstaff; Sadie"
+      performer: "Camila Ashland"
+      person_id: "14056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Girl; Girl in Distress; Helene; Pedicurist"
+      performer: "Caryll Coan"
+      person_id: "15224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fitter; Miss Watts; Second Woman"
+      performer: "Leora Dana"
+      person_id: "66575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Girl; Princess Tamara; Shirley"
+      performer: "Jeanne DeBaer"
+      person_id: "53959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debutante; Mat Girl; Second Girl"
+      performer: "Connie Forslund"
+      person_id: "19449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dowager; Olga"
+      performer: "Bobo Lewis"
+      person_id: "12357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Miss Trimmerback; Second Girl"
+      performer: "Elizabeth Perry"
+      person_id: "29716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy; Miss Curtis"
+      performer: "Polly Rowles"
+      person_id: "90311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigarette Girl; Second Hairdresser; Second Model"
+      performer: "Louise Shaffer"
+      person_id: "69620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Model; Mudmask"
+      performer: "Lynne Stuart"
+      person_id: "70518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Exercise Instructress; First Hairdresser; First Woman"
+      performer: "Claudette Sutherland"
+      person_id: "18822"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Camila Ashland"
+      person_id: "14056"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Caryll Coan"
+      person_id: "15224"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Leora Dana"
+      person_id: "66575"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Toni Darnay"
+      person_id: "105791"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Jeanne DeBaer"
+      person_id: "53959"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Doris Dowling"
+      person_id: "24659"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Connie Forslund"
+      person_id: "19449"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Susan Jayne"
+      person_id: "102113"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Elizabeth Perry"
+      person_id: "29716"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Louise Shaffer"
+      person_id: "69620"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Lynne Stuart"
+      person_id: "70518"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -220,6 +363,10 @@ people:
       role: "director"
       name: "Morton Da Costa"
       person_id: "81929"
+    - department: "direction"
+      role: "Director"
+      name: "Morton DaCosta"
+      person_id: "81930"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -232,6 +379,18 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -245,6 +404,18 @@ people:
     - role: "associate producer"
       name: "William L Livingston"
       person_id: "111025"
+    - role: "Producer"
+      name: "Jeremy Ritzer"
+      person_id: "54749"
+    - role: "Producer"
+      name: "Joel Key Rice"
+      person_id: "56590"
+    - role: "Associate Producer"
+      name: "Michael Frazier"
+      person_id: "78674"
+    - role: "Associate Producer"
+      name: "William Livingston"
+      person_id: "pbp-williamlivingston"
   crew:
     - role: "stage manager"
       name: "Nick Malekos"
@@ -252,6 +423,15 @@ people:
     - role: "production stage manager"
       name: "Victor Straus"
       person_id: "107248"
+    - role: "Production Stage Manager"
+      name: "Victor Straus"
+      person_id: "107248"
+    - role: "Stage Manager"
+      name: "Nick Malekos"
+      person_id: "84689"
+    - role: "Stage Manager"
+      name: "Suzanne Egan"
+      person_id: "102331"
   orchestra: []
   replacements: []
 box_office:
@@ -283,12 +463,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -314,7 +491,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1973-04-25 |
-| Previewed from | — |
+| Previewed from | 1973-04-19 |
+| Previews | 7 |
 | Closed | 1973-06-17 |
 | Performances | 63 |
 | Intermissions | 0 |
@@ -330,16 +508,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Fitter; Miss Watts; Second Woman | Leora Dana |
 | A Nurse | Doris Dowling |
+| Cigarette Girl; Second Hairdresser; Second Model | Louise Shaffer |
 | Countess de Lage | Jan Miner |
 | Crystal Allen | Marie Wallace |
 | Customer | Elizabeth Perry |
+| Customer; Miss Trimmerback; Second Girl | Elizabeth Perry |
+| Debutante; Mat Girl; Second Girl | Connie Forslund |
+| Dowager; Olga | Bobo Lewis |
 | Edith | Dorothy Loudon |
 | Exercise Instructress | Claudette Sutherland |
+| Exercise Instructress; First Hairdresser; First Woman | Claudette Sutherland |
 | First Girl | Jeanne DeBaer |
+| First Girl; Girl in Distress; Helene; Pedicurist | Caryll Coan |
+| First Girl; Princess Tamara; Shirley | Jeanne DeBaer |
 | First Model | Lynne Stuart |
+| First Model; Mudmask | Lynne Stuart |
 | Jane | Regina Ress |
 | Little Mary | Cynthia Lister |
+| Lucy; Miss Curtis | Polly Rowles |
 | Mary | Kim Hunter |
 | Miriam Aarons | Rhonda Fleming |
 | Miss Curtis | Polly Rowles |
@@ -347,6 +535,7 @@ No pre-Broadway engagement recorded.
 | Miss Watts | Leora Dana |
 | Mrs. Morehead | Myrna Loy |
 | Mrs. Wagstaff | Camila Ashland |
+| Mrs. Wagstaff; Sadie | Camila Ashland |
 | Nancy Blake | Mary Louise Wilson |
 | Olga | Bobo Lewis |
 | Pedicurist | Caryll Coan |
@@ -361,7 +550,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Susan Jayne | Understudy/Swing |
+| Understudy | Toni Darnay | Understudy/Swing |
+| Understudy | Camila Ashland | Understudy/Swing |
+| Understudy | Caryll Coan | Understudy/Swing |
+| Understudy | Connie Forslund | Understudy/Swing |
+| Understudy | Doris Dowling | Understudy/Swing |
+| Understudy | Elizabeth Perry | Understudy/Swing |
+| Understudy | Jeanne DeBaer | Understudy/Swing |
+| Understudy | Leora Dana | Understudy/Swing |
+| Understudy | Louise Shaffer | Understudy/Swing |
+| Understudy | Lynne Stuart | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -371,12 +576,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Morton DaCosta |
 | director | Morton Da Costa |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | John Gleason |
+| Scenic Design | Oliver Smith |
 | costume designer | Ann Roth |
 | lighting designer | John Gleason |
 | scenic designer | Oliver Smith |
@@ -385,6 +594,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Michael Frazier, William Livingston |
+| Press Representative | Shirley Herz, Stuart Fink |
+| Producer | Jeremy Ritzer, Joel Key Rice |
 | associate producer | William L Livingston |
 | press representative | Shirley Herz |
 | producer | Jeremy Ritzer |
@@ -395,6 +607,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Victor Straus |
+| Stage Manager | Nick Malekos, Suzanne Egan |
 | production stage manager | Victor Straus |
 | stage manager | Nick Malekos |
 
@@ -406,6 +620,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Ray Diffen |
+| Produced by arrangement with | Lester Osterman Productions |
+| Produced in association with | John W. Merriam, Milton Moss |
+| Writer | Clare Boothe Luce |
 | costume supervisor | Ray Diffen |
 | playwright | Clare Boothe Luce |
 
@@ -427,8 +645,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -436,7 +652,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -283,6 +283,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Major General Stanley"
+      performer: "James Conroy Ward"
+      person_id: "51353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Michael Buchan"
+      person_id: "78500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Paul Burrows"
+      person_id: "87487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Barry Clark"
+      person_id: "8518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Lorraine Dulcie Daniels"
+      person_id: "68724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Josephine Hinchley"
+      person_id: "60199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Beti Lloyd Jones"
+      person_id: "10369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Guy Matthews"
+      person_id: "42354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Roberta Morrell"
+      person_id: "95073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Suzanne O'Keeffe"
+      person_id: "102366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Andrea Phillips"
+      person_id: "4599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Patricia Rea"
+      person_id: "87096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Edwin Rolles"
+      person_id: "28571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Alan Spencer"
+      person_id: "1937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Vivian Tierney"
+      person_id: "108210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Michael Westbury"
+      person_id: "79286"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -291,10 +403,22 @@ people:
       role: "musical director"
       name: "Royston Nash"
       person_id: "96685"
+    - department: "music"
+      role: "Musical Director"
+      name: "Royston Nash"
+      person_id: "96685"
     - department: "direction"
       role: "director"
       name: "Michael Heyland"
       person_id: "78761"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Heyland"
+      person_id: "78761"
+    - department: "direction"
+      role: "Technical & Stage Director for Bridget D'Oyly Carte Ltd."
+      name: "Peter Riley"
+      person_id: "pbp-peterriley"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -305,6 +429,12 @@ people:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Original Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -379,6 +509,7 @@ The Pirates of Penzance was the fifth Gilbert and …
 | --- | --- |
 | Opened | 1976-05-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-05-23 |
 | Performances | 8 |
 | Intermissions | 1 |
@@ -409,22 +540,38 @@ No pre-Broadway engagement recorded.
 | Chorus | Patricia Rea |
 | Chorus | Paul Burrows |
 | Chorus | Roberta Morrell |
+| Chorus of Pirates, Police and General Stanley's Da | Suzanne O'Keeffe |
+| Chorus of Pirates, Police and General Stanley's Da | Beti Lloyd Jones |
 | Chorus of Pirates, Police and General Stanley's Da | Thomas Scholey |
+| Chorus of Pirates, Police and General Stanley's Da | Vivian Tierney |
 | Chorus of Pirates, Police and General Stanley's Da | William Palmerley |
 | Chorus of Pirates, Police and General Stanley's Da | William Strachan |
+| Chorus of Pirates, Police and General Stanley's Da | Alan Spencer |
+| Chorus of Pirates, Police and General Stanley's Da | Edwin Rolles |
 | Chorus of Pirates, Police and General Stanley's Da | Elsie McDougall |
 | Chorus of Pirates, Police and General Stanley's Da | Gareth Jones |
 | Chorus of Pirates, Police and General Stanley's Da | Gillian Burrows |
 | Chorus of Pirates, Police and General Stanley's Da | Glynis Prendergast |
+| Chorus of Pirates, Police and General Stanley's Da | Guy Matthews |
 | Chorus of Pirates, Police and General Stanley's Da | Helen Moulder |
+| Chorus of Pirates, Police and General Stanley's Da | Andrea Phillips |
 | Chorus of Pirates, Police and General Stanley's Da | Anne Egglestone |
+| Chorus of Pirates, Police and General Stanley's Da | Josephine Hinchley |
+| Chorus of Pirates, Police and General Stanley's Da | Lorraine Dulcie Daniels |
 | Chorus of Pirates, Police and General Stanley's Da | Malcolm Coy |
+| Chorus of Pirates, Police and General Stanley's Da | Michael Buchan |
+| Chorus of Pirates, Police and General Stanley's Da | Michael Westbury |
+| Chorus of Pirates, Police and General Stanley's Da | Barry Clark |
+| Chorus of Pirates, Police and General Stanley's Da | Patricia Rea |
+| Chorus of Pirates, Police and General Stanley's Da | Paul Burrows |
 | Chorus of Pirates, Police and General Stanley's Da | Paul Waite |
+| Chorus of Pirates, Police and General Stanley's Da | Roberta Morrell |
 | Edith | Jane Metcalfe |
 | Frederic | Meston Reid |
 | Isabel | Patricia Ann Bennett |
 | Kate | Caroline Baker |
 | Mabel | Julia Goss |
+| Major General Stanley | James Conroy Ward |
 | Major-General Stanley | James Conroy Ward |
 | Ruth | Lyndsie Holland |
 | Samuel | Jon Ellison |
@@ -437,16 +584,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Royston Nash |
 | musical director | Royston Nash |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Heyland |
+| Technical & Stage Director for Bridget D'Oyly Carte Ltd. | Peter Riley |
 | director | Michael Heyland |
 
 ## Design
@@ -457,6 +611,13 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Company Manager | Susan Gustafson |
+| Company Manager for Bridget D\'Oyly Carte Ltd. | Herbert Newby |
+| General Manager | Nelle Nugent |
+| General Press Representative | Marilynn LeVine, Michael Alpert |
+| Original Producer | D'Oyly Carte Opera Company |
+| Producer | James M Nederlander |
 | advertising | Blaine Thompson |
 | company manager | Susan Gustafson |
 | general manager | Nelle Nugent |
@@ -477,6 +638,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Composed | Sir Arthur Sullivan |
+| Orchestra Contractor | Mel Rodnon |
+| Produced by Arrangement with | D'Oyly Carte Opera Company, Dame Bridget D'Oyly Carte |
+| Production Assistant | Kim Sellon, Sandra Mandel |
+| Production Supervisor | Ben Janney |
+| Property Man | Barry-Robert Molitch |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 | orchestra contractor | Mel Rodnon |

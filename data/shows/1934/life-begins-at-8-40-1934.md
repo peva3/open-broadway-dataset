@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1934-08-27"
+      end: "1935-03-16"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1934-08-27"
-        end: "1935-03-16"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -555,6 +555,447 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"I'm Not Myself\" Singer; \"The Elks and the Masons\" Singer; \"You're a Builder-Upper\" Singer; Boccaccio; Pierre; Stowaway; The Window Dresser"
+      performer: "Ray Bolger"
+      person_id: "91473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I Couldn't Hold My Man\" Singer; Agatha; Frou-Frou; The Bride; The First Lady; The Rose; The Window Dresser's Wife; Winnie Whittlebone"
+      performer: "Luella Gear"
+      person_id: "70101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Things\" Singer; Balzac; Bill Leonard; Jacques; Paul Naughton; Richard; The Dictator; The Samaritan"
+      performer: "Bert Lahr"
+      person_id: "9880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fun to be Fooled\" Singer; \"Spring Fever\" Singer; Curley Flagg; Stowaway; Teresa Tittlebat"
+      performer: "Frances Williams"
+      person_id: "34878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Life Begins at City Hall\" Performer; Boy"
+      performer: "Eugene Ashley"
+      person_id: "32306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Life Begins at City Hall\" Performer; Boy"
+      performer: "Jack Barrett"
+      person_id: "50065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Chorus (1880)"
+      performer: "Mary Bay"
+      person_id: "75587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lover (1880); The Weidman Dancers"
+      performer: "Regina Beck"
+      person_id: "91982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Chorus (1880)"
+      performer: "Vicki Belling"
+      person_id: "107088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Chorus (1780)"
+      performer: "Helen Bennett"
+      person_id: "45003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Son; The Comedian; The Lover (1880); The Weidman Dancers"
+      performer: "George Bockman"
+      person_id: "38395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Chorus (1780)"
+      performer: "Hazel Boffinger"
+      person_id: "44712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Edward Browne"
+      person_id: "27729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl; Young Lady"
+      performer: "Sally Bynum"
+      person_id: "97898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mary Ann Carr"
+      person_id: "75531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Chorus (1880)"
+      performer: "Jean Carson"
+      person_id: "53469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Chorus (1934); The Ingenue; The Weidman Dancers"
+      performer: "Geri Chopin"
+      person_id: "40061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It Was Long Ago\" Singer; Prologue Performer; The Lady in the Box (1780)"
+      performer: "Frances Comstock"
+      person_id: "34577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Chorus (1780)"
+      performer: "Aida Conkey"
+      person_id: "1416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl; Young Lady"
+      performer: "Hope Dare"
+      person_id: "47232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Chorus (1780)"
+      performer: "Maxine Darrell"
+      person_id: "77474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lover (1934); The Weidman Dancers; The Wife"
+      performer: "Aline Davis"
+      person_id: "3559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "De Maupassant; The Announcer; The Barker; The Broker; The Intruder"
+      performer: "Brian Donlevy"
+      person_id: "12841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Hoofer; The Lover (1934); The Weidman Dancers"
+      performer: "Tom Draper"
+      person_id: "105367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Let's Take A Walk Around the Block\" Singer; \"The Elks and the Masons\" Singer; \"You're a Builder-Upper\" Singer; The Granddaughter"
+      performer: "Dixie Dunbar"
+      person_id: "23653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Helene Ecklund"
+      person_id: "45783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl; Young Lady"
+      performer: "Marjorie Ezequelle"
+      person_id: "74377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Butler; The Crooner; The Gentleman in the Box (1880); The Picket"
+      performer: "Charles Fowler"
+      person_id: "16299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Chorus (1934); The Weidman Dancers"
+      performer: "Darley Fuller"
+      person_id: "21303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Peggy Gallimore"
+      person_id: "88562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Son; Harlequin (1780); The Weidman Dancers"
+      performer: "Willem Gerrard"
+      person_id: "110140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It Was Long Ago\" Singer; Singer; Young Lady"
+      performer: "Sally Gibbs"
+      person_id: "97922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Chorus (1934); The Sister Act; The Weidman Dancers"
+      performer: "Ilse Gronau"
+      person_id: "48161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Life Begins at City Hall\" Performer; Boy"
+      performer: "Kai Hansen"
+      person_id: "61691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Chorus (1880)"
+      performer: "Pearl Harris"
+      person_id: "88377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Lydia Gooseberry; The Mother"
+      performer: "Winifred Harris"
+      person_id: "111958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It Was Long Ago\" Singer; \"What Can You Say in a Love Song\" Singer; Gwendolyn Pinchfaucet"
+      performer: "Josephine Houston"
+      person_id: "60200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lover; The Sister Act; The Weidman Dancers"
+      performer: "Mary Howard"
+      person_id: "75881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Chorus (1880)"
+      performer: "Julie Jenner"
+      person_id: "61198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fun to be Fooled\" Dancer; \"Shoein' The Mare\" Dancer; The Grandmother"
+      performer: "Esther Junger"
+      person_id: "31855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Chorus (1780)"
+      performer: "Jane Lane"
+      person_id: "52647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Grandfather; The Lover (1780); The Lover; The Weidman Dancers"
+      performer: "Michael Logan"
+      person_id: "78906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Arthur Manning"
+      person_id: "7168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It Was Long Ago\" Singer; \"Shoein' The Mare\" Singer; Prologue Performer; The Lady in the Box (1880)"
+      performer: "Adrienne Matzenauer"
+      person_id: "1236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"New Deal Ladies' Circle\" Introduction; Halibut; Il Duce; Rabelais; The Clergyman; The Father"
+      performer: "James MacColl"
+      person_id: "51846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Chorus (1934); The Weidman Dancers"
+      performer: "Ethel Medsker"
+      person_id: "32133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl; Young Lady"
+      performer: "Jane Moxon"
+      person_id: "52700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Shoein' The Mare\" Dancer"
+      performer: "Ofelia &amp; Pimento"
+      person_id: "pbp-ofeliaamppimento"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Son"
+      performer: "Emmett Oldfield"
+      person_id: "30965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Let's Take A Walk Around the Block\" Singer; \"What Can You Say in a Love Song\" Singer; Prologue Performer; The Juvenile"
+      performer: "Earl Oxford"
+      person_id: "26421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl; Young Lady"
+      performer: "Jessica Pepper"
+      person_id: "55193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl; Young Lady"
+      performer: "Gloria Pierre"
+      person_id: "41126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Chorus (1934); The Sister Act; The Weidman Dancers"
+      performer: "Betty Schlaffer"
+      person_id: "10802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Chorus (1934); The Torch Singer; The Weidman Dancers"
+      performer: "Josephine Schwarz"
+      person_id: "60262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It Was Long Ago\" Singer; Singer; Young Lady"
+      performer: "Grena Sloan"
+      person_id: "42023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It Was Long Ago\" Singer; Singer; Young Lady"
+      performer: "Anya Taranda"
+      person_id: "6404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Chorus (1780)"
+      performer: "Peggy Thomas"
+      person_id: "88705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It Was Long Ago\" Singer; Singer; Young Lady"
+      performer: "Ethel Thorsen"
+      person_id: "32212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Son"
+      performer: "Walter Wahl"
+      person_id: "109353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Chorus (1880)"
+      performer: "Mildred Webb"
+      person_id: "79921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charles Weidman"
+      person_id: "17134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Life Begins at City Hall\" Performer; Boy"
+      performer: "Eddie Wells"
+      person_id: "26831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Sound Phenomena\" Performer"
+      performer: "Robert Wildhack"
+      person_id: "94999"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -567,6 +1008,22 @@ people:
       role: "lyricist"
       name: "EY Harburg"
       person_id: "26327"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -583,12 +1040,67 @@ people:
       role: "director"
       name: "Philip Loeb"
       person_id: "89777"
+    - department: "direction"
+      role: "Staging"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Edward D Dowling"
+      person_id: "27799"
+    - department: "direction"
+      role: "The Comedy Scenes Director"
+      name: "Philip Loeb"
+      person_id: "89777"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "direction"
+      role: "The Weidman Group Dances Choreographer"
+      name: "Charles Weidman"
+      person_id: "17134"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Billi Livingston"
+      person_id: "11334"
+    - department: "design"
+      role: "Costume Design"
+      name: "Wynn"
+      person_id: "pbp-wynn"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pauline Lawrence"
+      person_id: "pbp-paulinelawrence"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+    - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
   crew:
@@ -596,6 +1108,12 @@ people:
       name: "Archie Thomson"
       person_id: "6488"
     - role: "assistant stage manager"
+      name: "Jay Conley"
+      person_id: "53259"
+    - role: "Stage Manager"
+      name: "Archie Thomson"
+      person_id: "6488"
+    - role: "Assistant Stage Manager"
       name: "Jay Conley"
       person_id: "53259"
   orchestra: []
@@ -629,12 +1147,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -642,7 +1158,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -660,7 +1175,7 @@ sources:
 
 # Life Begins at 8:40
 
-*Original revue · opened 27 August 1934 at the Winter Garden Theatre, London*
+*Original revue · opened 27 August 1934 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -674,47 +1189,88 @@ The original Broadway production opened at the Winter Garden Theatre on August 2
 | --- | --- |
 | Opened | 1934-08-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-03-16 |
 | Performances | 237 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1934-08-27 | 1935-03-16 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| "Fun to be Fooled" Dancer; "Shoein' The Mare" Dancer; The Grandmother | Esther Junger |
+| "Fun to be Fooled" Singer; "Spring Fever" Singer; Curley Flagg; Stowaway; Teresa Tittlebat | Frances Williams |
+| "I Couldn't Hold My Man" Singer; Agatha; Frou-Frou; The Bride; The First Lady; The Rose; The Window Dresser's Wife; Winnie Whittlebone | Luella Gear |
+| "I'm Not Myself" Singer; "The Elks and the Masons" Singer; "You're a Builder-Upper" Singer; Boccaccio; Pierre; Stowaway; The Window Dresser | Ray Bolger |
 | "It Was Long Ago" Singer | Anya Taranda |
+| "It Was Long Ago" Singer; "Shoein' The Mare" Singer; Prologue Performer; The Lady in the Box (1880) | Adrienne Matzenauer |
+| "It Was Long Ago" Singer; "What Can You Say in a Love Song" Singer; Gwendolyn Pinchfaucet | Josephine Houston |
+| "It Was Long Ago" Singer; Prologue Performer; The Lady in the Box (1780) | Frances Comstock |
+| "It Was Long Ago" Singer; Singer; Young Lady | Ethel Thorsen |
+| "It Was Long Ago" Singer; Singer; Young Lady | Grena Sloan |
+| "It Was Long Ago" Singer; Singer; Young Lady | Anya Taranda |
+| "It Was Long Ago" Singer; Singer; Young Lady | Sally Gibbs |
 | "Let's Take A Walk Around the Block" Singer | Dixie Dunbar |
+| "Let's Take A Walk Around the Block" Singer; "The Elks and the Masons" Singer; "You're a Builder-Upper" Singer; The Granddaughter | Dixie Dunbar |
+| "Let's Take A Walk Around the Block" Singer; "What Can You Say in a Love Song" Singer; Prologue Performer; The Juvenile | Earl Oxford |
 | "Life Begins at City Hall" Performer | Eddie Wells |
 | "Life Begins at City Hall" Performer | Grover Whalen |
+| "Life Begins at City Hall" Performer; Boy | Eddie Wells |
+| "Life Begins at City Hall" Performer; Boy | Eugene Ashley |
+| "Life Begins at City Hall" Performer; Boy | Jack Barrett |
+| "Life Begins at City Hall" Performer; Boy | Kai Hansen |
+| "New Deal Ladies' Circle" Introduction; Halibut; Il Duce; Rabelais; The Clergyman; The Father | James MacColl |
 | "Shoein' The Mare" Dancer | Ofelia  Pimento |
+| "Shoein' The Mare" Dancer | Ofelia &amp; Pimento |
+| "Sound Phenomena" Performer | Robert Wildhack |
 | "Spring Fever" Singer | Frances Williams |
+| "Things" Singer; Balzac; Bill Leonard; Jacques; Paul Naughton; Richard; The Dictator; The Samaritan | Bert Lahr |
 | "What Can You Say in a Love Song" Singer | Josephine Houston |
+| A Son | Walter Wahl |
 | A Son | Willem Gerrard |
+| A Son | Emmett Oldfield |
+| A Son; Harlequin (1780); The Weidman Dancers | Willem Gerrard |
+| A Son; The Comedian; The Lover (1880); The Weidman Dancers | George Bockman |
 | Agatha | Luella Gear |
 | Boccaccio | Ray Bolger |
 | Boy | Sid Salzer |
 | Boy | William Ehlers |
+| Boy | Edward Browne |
 | Boy | Eugene Ashley |
 | Boy | Jack Barrett |
+| Boy | Arthur Manning |
 | Dancer | Vicki Belling |
 | Dancer | Hazel Boffinger |
+| Dancer | Helene Ecklund |
 | Dancer | Julie Jenner |
+| Dancer | Mary Ann Carr |
 | Dancer | Noreen Carr |
+| Dancer | Peggy Gallimore |
 | Dancer | Sherry Stuart |
+| Dancer; The Chorus (1780) | Aida Conkey |
+| Dancer; The Chorus (1780) | Hazel Boffinger |
+| Dancer; The Chorus (1780) | Helen Bennett |
+| Dancer; The Chorus (1780) | Jane Lane |
+| Dancer; The Chorus (1780) | Maxine Darrell |
+| Dancer; The Chorus (1780) | Peggy Thomas |
+| Dancer; The Chorus (1880) | Vicki Belling |
+| Dancer; The Chorus (1880) | Jean Carson |
+| Dancer; The Chorus (1880) | Julie Jenner |
+| Dancer; The Chorus (1880) | Mary Bay |
+| Dancer; The Chorus (1880) | Mildred Webb |
+| Dancer; The Chorus (1880) | Pearl Harris |
+| De Maupassant; The Announcer; The Barker; The Broker; The Intruder | Brian Donlevy |
 | Performer | Betty Schlaffer |
 | Performer | Walter Wahl |
 | Performer | Winifred Harris |
+| Performer | Charles Weidman |
 | Performer | Charles Weidman Dancers |
 | Performer | Don Stewart |
 | Performer | Earl Oxford |
@@ -744,21 +1300,40 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Robert Wildhack |
 | Performer | Sally Gibbs |
 | Performer | Bert Lahr |
+| Performer; Lydia Gooseberry; The Mother | Winifred Harris |
 | Rabelais | James McColl |
 | Show Girl | Marjorie Ezequelle |
+| Show Girl; Young Lady | Gloria Pierre |
+| Show Girl; Young Lady | Hope Dare |
+| Show Girl; Young Lady | Jane Moxon |
+| Show Girl; Young Lady | Jessica Pepper |
+| Show Girl; Young Lady | Marjorie Ezequelle |
+| Show Girl; Young Lady | Sally Bynum |
 | The Barker | Brian Donlevy |
+| The Butler; The Crooner; The Gentleman in the Box (1880); The Picket | Charles Fowler |
 | The Chorus (1780) | Aida Conkey |
 | The Chorus (1880) | Mary Bay |
 | The Chorus (1934) | Darley Fuller |
 | The Chorus (1934) | Ilse Gronau |
+| The Chorus (1934); The Ingenue; The Weidman Dancers | Geri Chopin |
+| The Chorus (1934); The Sister Act; The Weidman Dancers | Betty Schlaffer |
+| The Chorus (1934); The Sister Act; The Weidman Dancers | Ilse Gronau |
+| The Chorus (1934); The Torch Singer; The Weidman Dancers | Josephine Schwarz |
+| The Chorus (1934); The Weidman Dancers | Darley Fuller |
+| The Chorus (1934); The Weidman Dancers | Ethel Medsker |
 | The Gentleman in the Box (1780) | Donald Stewart |
 | The Gentleman in the Box (1880) | Charles Fowler |
+| The Grandfather; The Lover (1780); The Lover; The Weidman Dancers | Michael Logan |
 | The Hoofer | Tom Draper |
+| The Hoofer; The Lover (1934); The Weidman Dancers | Tom Draper |
 | The Husband | Williem Gerard |
 | The Ingenue | Geri Chopin |
 | The Lady in the Box (1880) | Adrienne Matzenauer |
 | The Lover (1780) | Michael Logan |
 | The Lover (1880) | George Bockman |
+| The Lover (1880); The Weidman Dancers | Regina Beck |
+| The Lover (1934); The Weidman Dancers; The Wife | Aline Davis |
+| The Lover; The Sister Act; The Weidman Dancers | Mary Howard |
 | The Torch Singer | Josephine Schwarz |
 | The Weidman Dancers | Ethel Medsker |
 | The Weidman Dancers | Mary Howard |
@@ -775,10 +1350,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Don Walker, Robert Russell Bennett |
+| Music Orchestrations | Hans Spialek |
+| Musical Director | Al Goodman |
 | lyricist | EY Harburg |
 | musical director | "i" Al Goodman |
 
@@ -786,6 +1368,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
+| Stage Director | Edward D Dowling |
+| Staging | John Murray Anderson |
+| The Comedy Scenes Director | Philip Loeb |
+| The Weidman Group Dances Choreographer | Charles Weidman |
 | choreographer | Charles Weidman |
 | director | Philip Loeb |
 | director (stage director) | Edward D Dowling |
@@ -795,12 +1382,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Billi Livingston, Irene Sharaff, James Reynolds, Kiviette, Pauline Lawrence, Raoul Pène+Du+Bois, Wynn |
+| Scenic Design | Albert R Johnson |
 | costume designer | Irene Sharaff |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John Shubert |
+| Press Representative | CP Greneker |
+| Producer | Messrs Shubert |
 | company manager | John Shubert |
 | press representative | C P Greneker |
 | producer | Messrs Shubert |
@@ -809,6 +1401,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jay Conley |
+| Stage Manager | Archie Thomson |
 | assistant stage manager | Jay Conley |
 | stage manager | Archie Thomson |
 
@@ -820,6 +1414,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Entire Production Devised by | John Murray Anderson |
+| Lyrics | EY Harburg, Ira Gershwin |
+| Music | Harold Arlen |
+| Sketches | Alan Baxter, EY Harburg, Frank Gabrielson, H I Phillips, Ira Gershwin |
+| Writer | David Freedman, Henry Clapp Smith |
 | assistant to john murray anderson | George Chihles |
 | bookwriter | Henry Clapp Smith |
 | sketches | David Freeman |
@@ -844,7 +1443,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -852,9 +1450,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

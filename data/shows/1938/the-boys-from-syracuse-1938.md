@@ -450,6 +450,160 @@ people:
       start: null
       end: null
       note: null
+    - character: "Assistant Courtezan; Singer"
+      performer: "Dolores Anderson"
+      person_id: "23787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Libby Bennett"
+      person_id: "67140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ruth Brady"
+      person_id: "97069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; First Maid"
+      performer: "Florine Callahan"
+      person_id: "34352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Third Maid"
+      performer: "Alice Craig"
+      person_id: "3213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchant of Ephesus; Tailor"
+      performer: "Clifford Dunstan"
+      person_id: "19072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bee Farnum"
+      person_id: "8994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sidney Gordon"
+      person_id: "100101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ruth Gormly"
+      person_id: "97180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dan Karry"
+      person_id: "20675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Edwin Mills"
+      person_id: "76450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mask"
+      performer: "Harry Peterson"
+      person_id: "44299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joseph Scandur"
+      person_id: "59998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mask"
+      performer: "Robert Sidney"
+      person_id: "99439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mildred Solly"
+      person_id: "79885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lee Tannen"
+      person_id: "65747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Beau Tilden"
+      person_id: "8943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Margaret Walsh"
+      person_id: "72708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Armonce Wilkins"
+      person_id: "6668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Policeman; Singer"
+      performer: "James Wilkinson"
+      person_id: "52304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Second Maid"
+      performer: "Claire Wolf"
+      person_id: "18435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Herbert Wood"
+      person_id: "46760"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -466,12 +620,32 @@ people:
       role: "vocal music arranger"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harry S Levant"
+      person_id: "44364"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Hugh Martin"
+      person_id: "47705"
     - department: "direction"
       role: "director"
       name: "George Abbott"
       person_id: "38274"
     - department: "direction"
       role: "choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
     - department: "design"
@@ -482,7 +656,22 @@ people:
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+  producers:
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
   crew:
     - role: "assistant stage manager"
       name: "Edison Rice"
@@ -490,6 +679,15 @@ people:
     - role: "stage manager"
       name: "Jerome Whyte"
       person_id: "54862"
+    - role: "Stage Manager"
+      name: "Jerome Whyte"
+      person_id: "90515"
+    - role: "Assistant Stage Manager"
+      name: "Edison Rice"
+      person_id: "26983"
+    - role: "Assistant Stage Manager"
+      name: "Robert E Griffith"
+      person_id: "94023"
   orchestra: []
   replacements: []
 box_office:
@@ -561,6 +759,7 @@ The show premiered on Broadway in 1938 and Off-Broadway in 1963, with later prod
 | --- | --- |
 | Opened | 1938-11-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-06-10 |
 | Performances | 235 |
 | Intermissions | 1 |
@@ -581,9 +780,12 @@ No pre-Broadway engagement recorded.
 | Angelo | John Clarke |
 | Angelo | "i" John Clarke |
 | Another Policeman | James Wilkinson |
+| Another Policeman; Singer | James Wilkinson |
 | Antipholus of Ephesus | Ronald Graham |
 | Antipholus of Syracuse | Eddie Albert |
+| Assistant Courtezan; Singer | Dolores Anderson |
 | Courtezan | Betty Bruce |
+| Dancer | Sidney Gordon |
 | Dancer | Stella Clauson |
 | Dancer | Tom Lynch |
 | Dancer | Betty De+Elmo |
@@ -592,15 +794,28 @@ No pre-Broadway engagement recorded.
 | Dancer | Claire Harvey |
 | Dancer | Claire Wolf |
 | Dancer | Connie Leslie |
+| Dancer | Dan Karry |
 | Dancer | Davenie Watson |
 | Dancer | Edwin Mills |
 | Dancer | Jack Malis |
 | Dancer | Anna Mae Tesslo |
 | Dancer | Joseph Harris |
+| Dancer | Lee Tannen |
+| Dancer | Libby Bennett |
 | Dancer | Lita Lede |
+| Dancer | Edwin Mills |
 | Dancer | Micky Alvarez |
+| Dancer | Mildred Solly |
+| Dancer | Beau Tilden |
+| Dancer | Bee Farnum |
 | Dancer | Renee Cettel |
 | Dancer | Robert Howard |
+| Dancer | Ruth Brady |
+| Dancer | Ruth Gormly |
+| Dancer; First Maid | Florine Callahan |
+| Dancer; Mask | Harry Peterson |
+| Dancer; Second Maid | Claire Wolf |
+| Dancer; Third Maid | Alice Craig |
 | Dancing Policeman | George Church |
 | Dromio of Ephesus | Teddy Hart |
 | Dromio of Syracuse | Jimmy Savo |
@@ -624,13 +839,19 @@ No pre-Broadway engagement recorded.
 | Luciana | Marcy Wescott |
 | Mask | Harry Peterson |
 | Mask | Robert Sidney |
+| Mask | Robert Sidney |
+| Merchant of Ephesus; Tailor | Clifford Dunstan |
 | Merchant of Syracuse | Byron Shores |
 | Secretary to Courtezan | Heidi Vosseler |
 | Seeress | Florence Fair |
 | Singer | Dolores Anderson |
 | Singer | Grace Albert |
+| Singer | Herbert Wood |
 | Singer | Joseph Granville |
+| Singer | Joseph Scandur |
 | Singer | Laura Kellogg |
+| Singer | Armonce Wilkins |
+| Singer | Margaret Walsh |
 | Singer | Marguerite Benton |
 | Singing Policeman | Bob Lawrence |
 | Sorceror | Owen Martin |
@@ -643,10 +864,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Hans Spialek |
+| Musical Director | Harry S Levant |
+| Vocal Arrangements | Hugh Martin |
 | musical director | Harry S Levant |
 | orchestrator | Hans Spialek |
 | vocal music arranger | Hugh Martin |
@@ -655,6 +883,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Director | George Abbott |
 | choreographer | George Balanchine |
 | director | George Abbott |
 
@@ -662,6 +892,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Irene Sharaff |
 | lighting designer | Jo Mielziner |
 
@@ -669,6 +902,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Carl Fisher, Charles Harris |
+| Press Representative | Barclay McCarty, Ted Goldsmith |
+| Producer | George Abbott |
 | business manager | Charles Harris |
 | press representative | Barclay McCarty |
 
@@ -676,6 +912,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edison Rice, Robert E Griffith |
+| Stage Manager | Jerome Whyte |
 | assistant stage manager | Edison Rice |
 | stage manager | Jerome Whyte |
 
@@ -687,6 +925,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Mielziner | George Jenkins |
+| Based on the play "The Comedy of Errors" | William Shakespeare |
+| Book | George Abbott |
+| Conducted | Harry S Levant |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
 | assistant to mr. balanchine | Mchale |
 | assistant to mr. mielziner | George Jenkins |
 | music | Richard Rodgers |

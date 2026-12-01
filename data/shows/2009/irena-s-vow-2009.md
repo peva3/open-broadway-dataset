@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2009-03-10"
   opening: "2009-03-29"
   closing: "2009-06-28"
 counts:
-  previews: null
-  performances: 0
+  previews: 23
+  performances: 105
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -128,7 +128,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Helen; Rokita's Secretary"
+      performer: "Sandi Carroll"
+      person_id: "98450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polish Worker; The Visitor"
+      performer: "Scott Klavan"
+      person_id: "99006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor of Jerusalem; SS Officer"
+      performer: "Peter Reznikoff"
+      person_id: "89398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lazar Hallar"
+      performer: "Gene Silvers"
+      person_id: "pbp-genesilvers"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Irena Gut Opdyke"
+      performer: "Tina Benko"
+      person_id: "105120"
+      covers: null
+      start: null
+      end: null
+    - character: "Fanka Silberman; Helen; Ida Hallar; Rokita's Secretary"
+      performer: "Heather Kenzie"
+      person_id: "44867"
+      covers: null
+      start: null
+      end: null
+    - character: "Major Rugemer; Mayor of Jerusalem; SS Officer; Schultz"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      covers: null
+      start: null
+      end: null
+    - character: "Lazar Hallar; Polish Worker; Sturmbannführer Rokita; The Visitor"
+      performer: "Kevin O'Donnell"
+      person_id: "63688"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -140,6 +192,14 @@ people:
       role: "director"
       name: "Michael Parva"
       person_id: "79048"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Parva"
+      person_id: "79048"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Katherine Heberling"
+      person_id: "62279"
     - department: "design"
       role: "projection designer"
       name: "Alex Koch"
@@ -176,6 +236,42 @@ people:
       role: "sound designer"
       name: "Quentin Chiappetta"
       person_id: "90587"
+    - department: "design"
+      role: "Sound Design"
+      name: "Quentin Chiappetta"
+      person_id: "90587"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kevin Judge"
+      person_id: "63652"
+    - department: "design"
+      role: "Costume Design"
+      name: "Astrid Brucker"
+      person_id: "7518"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Castaneda"
+      person_id: "21608"
+    - department: "design"
+      role: "Projection Design"
+      name: "Alex Koch"
+      person_id: "2506"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Cory Pattak"
+      person_id: "19858"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jennifer Price Fick"
+      person_id: "54586"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Josh Liebert"
+      person_id: "60312"
   producers:
     - role: "producer"
       name: "Daryl Roth"
@@ -186,11 +282,50 @@ people:
     - role: "producer (original)"
       name: "The Road Company"
       person_id: "103897"
+    - role: "Producer"
+      name: "Power Productions/ Stan Raiff"
+      person_id: "pbp-powerproductionsstanraiff"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Peter Fine"
+      person_id: "pbp-peterfine"
+    - role: "Producer"
+      name: "The Directors Company"
+      person_id: "pbp-thedirectorscompany"
+    - role: "Producer"
+      name: "Invictus Theater"
+      person_id: "pbp-invictustheater"
+    - role: "Associate Producer"
+      name: "R Erin Craig"
+      person_id: "90655"
+    - role: "Associate Producer"
+      name: "Alexander Fraser"
+      person_id: "2620"
+    - role: "Associate Producer"
+      name: "Roz Goldberg"
+      person_id: "96687"
   crew:
     - role: "production stage manager"
       name: "\"ii\" Alan Fox"
       person_id: "1817"
     - role: "stage manager"
+      name: "Michael Joseph Ormond"
+      person_id: "78822"
+    - role: "Production Stage Manager"
+      name: "Alan Fox"
+      person_id: "pbp-alanfox"
+    - role: "Stage Manager"
       name: "Michael Joseph Ormond"
       person_id: "78822"
   orchestra: []
@@ -303,11 +438,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -344,9 +476,10 @@ Based on the book In My Hands by Irene Gut Opdyke published in 1999.
 | Field | Value |
 | --- | --- |
 | Opened | 2009-03-29 |
-| Previewed from | — |
+| Previewed from | 2009-03-10 |
+| Previews | 23 |
 | Closed | 2009-06-28 |
-| Performances | unknown |
+| Performances | 105 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Walter Kerr Theatre, New York |
@@ -363,13 +496,17 @@ No pre-Broadway engagement recorded.
 | Fanka Silberman | Tracee Chimo |
 | Fanka Silberman | Heather Kenzie |
 | Gene Silvers | Lazar Hallar |
+| Helen; Rokita's Secretary | Sandi Carroll |
 | Ida Hallar | Maja Wampuszyc |
 | Irena Gut Opdyke | Tina Benko |
 | Irena Gut Opdyke | Tovah Feldshuh |
+| Lazar Hallar | Gene Silvers |
 | Major Rugemer | Thomas Ryan |
 | Mayor of Jerusalem | Peter Reznikoff |
+| Mayor of Jerusalem; SS Officer | Peter Reznikoff |
 | Polish Worker | Kevin O'Donnell |
 | Polish Worker | Scott Klavan |
+| Polish Worker; The Visitor | Scott Klavan |
 | Rokita's Secretary | Sandi Carroll |
 | Schultz | Steven Hauck |
 | Schultz | Paul O'Brien |
@@ -379,7 +516,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Fanka Silberman; Helen; Ida Hallar; Rokita's Secretary | Heather Kenzie | Understudy/Swing |
+| Irena Gut Opdyke | Tina Benko | Understudy/Swing |
+| Lazar Hallar; Polish Worker; Sturmbannführer Rokita; The Visitor | Kevin O'Donnell | Understudy/Swing |
+| Major Rugemer; Mayor of Jerusalem; SS Officer; Schultz | Paul O’Brien | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -389,6 +535,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Katherine Heberling |
+| Director | Michael Parva |
 | assistant director | Katherine Heberling |
 | director | Michael Parva |
 
@@ -396,6 +544,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Jennifer Price Fick |
+| Assistant Sound Designer | Josh Liebert |
+| Associate Lighting Designer | Cory Pattak |
+| Costume Design | Astrid Brucker |
+| Lighting Design | David Castaneda |
+| Projection Design | Alex Koch |
+| Scenic Design | Kevin Judge |
+| Sound Design | Quentin Chiappetta |
+| Wig and Hair Design | Leah J Loukas |
 | assistant scenic designer | Jen Price |
 | assistant sound designer | Josh Liebert |
 | associate lighting designer | Cory Pattak |
@@ -410,6 +567,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Jim Carnahan |
+| Advertising | Eliran Murphy Group |
+| Associate Producer | Alexander Fraser, R Erin Craig, Roz Goldberg |
+| Company Manager | Penelope Daulton |
+| General Manager | Leonard Soloway |
+| General Press Representative | DKC/O&amp;M, Molly Barnett, Rick Miramontez |
+| Marketing | HHC Marketing |
+| Producer | Daryl Roth, Debra Black, Invictus Theater, James L Nederlander, Peter Fine, Power Productions/ Stan Raiff, Terry Allen Kramer, The Directors Company |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Roz Goldberg |
 | company manager | Penny Daulton |
@@ -422,6 +587,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Fox |
+| Stage Manager | Michael Joseph Ormond |
 | production stage manager | "ii" Alan Fox |
 | stage manager | Michael Joseph Ormond |
 
@@ -433,6 +600,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Ralph Zito |
+| Inspired by the Life of | Irena Gut Opdyke |
+| Original Music | Quentin Chiappetta |
+| Playwright | Dan Gordon |
+| Production Photographer | Carol Rosegg |
+| Production Supervisor | Theatrical Services, Inc. |
+| Technical Supervisor | Arthur P Siccardi, Patrick Sullivan |
 | playwright | "ii" Dan Gordon |
 | technical supervisor | Patrick Sullivan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -470,14 +644,10 @@ One day Gut's employer discovered that she was concealing Jews in his house. Gut
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

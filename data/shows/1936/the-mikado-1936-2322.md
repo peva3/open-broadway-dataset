@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-08-20"
-  closing: null
+  closing: "1936-09-30"
 counts:
   previews: null
   performances: 28
@@ -23,7 +23,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1936-08-20"
-      end: null
+      end: "1936-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -109,52 +109,34 @@ people:
       role: "musical director"
       name: "Isadore Godfrey"
       person_id: "49010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Isidore Godfrey"
+      person_id: "pbp-isidoregodfrey"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1987-04-05"
-  last_week: "1987-05-03"
-  weeks: 5
-  total_gross: 490302
-  total_attendance: 23368
-  total_performances: 37
-  average_ticket: 20.98
-  average_capacity_pct: 48.5
-  best_week: "1987-04-19"
-  best_week_gross: 122272
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1987-04-05"
-      gross: 106550
-      attendance: 5430
-      capacity_pct: 56.37
-      performances: 5
-    - week: "1987-04-12"
-      gross: 112846
-      attendance: 5084
-      capacity_pct: 52.78
-      performances: 8
-    - week: "1987-04-19"
-      gross: 122272
-      attendance: 5536
-      capacity_pct: 57.48
-      performances: 8
-    - week: "1987-04-26"
-      gross: 69549
-      attendance: 3356
-      capacity_pct: 34.84
-      performances: 8
-    - week: "1987-05-03"
-      gross: 79085
-      attendance: 3962
-      capacity_pct: 41.13
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "The Mikado"
   url: "https://en.wikipedia.org/wiki/The_Mikado"
@@ -171,12 +153,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -193,9 +176,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # The Mikado
@@ -213,12 +193,13 @@ The Mikado is the most internationally successful Savoy opera and has been espec
 | --- | --- |
 | Opened | 1936-08-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-09-30 |
 | Performances | 28 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -245,10 +226,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
 ## Direction and Choreography
@@ -263,6 +249,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | D'Oyly Carte Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -277,25 +264,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | bookwriter | William S Gilbert |
 | librettist | W S Gilbert |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 5 |
-| First report | 1987-04-05 |
-| Last report | 1987-05-03 |
-| Total gross | $490,302 |
-| Paid attendance | 23,368 |
-| Reported performances | 37 |
-| Average ticket | $20.98 |
-| Average capacity | 48.5% |
-| Best week | 1987-04-19 · $122,272 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -319,19 +295,18 @@ Yum-Yum's friends are preparing her for her wedding ("Braid the raven hair"). Sh
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mikado](https://en.wikipedia.org/wiki/The_Mikado) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

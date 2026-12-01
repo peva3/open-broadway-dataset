@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-11-18"
   opening: "1965-11-23"
   closing: "1966-06-18"
 counts:
-  previews: null
+  previews: 5
   performances: 239
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1965-11-23"
       end: "1966-06-18"
@@ -184,7 +184,95 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Cavada Humphrey"
+      person_id: "15536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Herb Davis"
+      person_id: "pbp-herbdavis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kathleen Widdoes"
+      person_id: "62566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Vanderhof (Grandpa)"
+      performer: "Donald Moffat"
+      person_id: "24336"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Martin Vanderhof (Grandpa)"
+      performer: "Joseph Bird"
+      person_id: "59426"
+      covers: null
+      start: null
+      end: null
+    - character: "Essie; Olga"
+      performer: "Patricia Conolly"
+      person_id: "86953"
+      covers: null
+      start: null
+      end: null
+    - character: "Donald; Wilbur C. Henderson"
+      performer: "Chuck Daniel"
+      person_id: "18212"
+      covers: null
+      start: null
+      end: null
+    - character: "G-Man"
+      performer: "Sean Gillespie"
+      person_id: "99134"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Kirby"
+      performer: "Gordon Gould"
+      person_id: "41282"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. DePinna; Paul Sycamore"
+      performer: "James Greene"
+      person_id: "51580"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Sycamore"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Kirby; Penelope Sycamore"
+      performer: "Cavada Humphrey"
+      person_id: "15536"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed Carmichael; Tony Kirby; Wilbur C. Henderson"
+      performer: "George Pentecost"
+      person_id: "39236"
+      covers: null
+      start: null
+      end: null
+    - character: "Gay Wellington; Rheba"
+      performer: "Mira Waters"
+      person_id: "80359"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -192,12 +280,32 @@ people:
       role: "director"
       name: "Ellis Rabb"
       person_id: "30110"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Phoenix Theatre Publicity Director"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - department: "design"
       role: "scenic designer"
       name: "James Tilton"
       person_id: "52223"
     - department: "design"
       role: "costume designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
       name: "Nancy Potts"
       person_id: "83569"
   producers:
@@ -207,6 +315,12 @@ people:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Phoenix Theatre"
+      person_id: "103864"
+    - role: "Original Producer"
+      name: "APA"
+      person_id: "pbp-apa"
   crew:
     - role: "stage manager"
       name: "Bruce A Hoover"
@@ -214,8 +328,29 @@ people:
     - role: "production stage manager"
       name: "Robert Moss"
       person_id: "94574"
+    - role: "Production Stage Manager"
+      name: "Robert Moss"
+      person_id: "94574"
+    - role: "Stage Manager"
+      name: "Sean Gillespie"
+      person_id: "99134"
+    - role: "Stage Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Patricia Conolly"
+      person_id: "86953"
+      character: "Alice Sycamore"
+    - role: "Replacement Performer"
+      name: "Herb Davis"
+      person_id: "pbp-herbdavis"
+      character: "Donald; Wilbur C. Henderson"
+    - role: "Replacement Performer"
+      name: "Anita Dangler"
+      person_id: "5098"
+      character: "Gay Wellington; Mrs. Kirby; Olga; Penelope Sycamore"
 box_office:
   source: null
   first_week: null
@@ -260,11 +395,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -289,7 +421,7 @@ sources:
 
 # You Can't Take It With You
 
-*Revival play · opened 23 November 1965 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 23 November 1965 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -302,12 +434,13 @@ The play is popular among theater programs of high school institutions, and has 
 | Field | Value |
 | --- | --- |
 | Opened | 1965-11-23 |
-| Previewed from | — |
+| Previewed from | 1965-11-18 |
+| Previews | 5 |
 | Closed | 1966-06-18 |
 | Performances | 239 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -329,6 +462,7 @@ No pre-Broadway engagement recorded.
 | G-Man | Sean Gillespie |
 | Gay Wellington | Patricia Conolly |
 | Martin Vanderhof | Donald Moffat |
+| Martin Vanderhof (Grandpa) | Donald Moffat |
 | Mr. DePinna | Joseph Bird |
 | Mr. Kirby | Richard Woods |
 | Mrs. Kirby | Betty Miller |
@@ -339,13 +473,35 @@ No pre-Broadway engagement recorded.
 | Rheba | Mira Waters |
 | Rheba | Paulette Waters |
 | Tony Kirby | Clayton Corzatte |
+| Unnamed role | Cavada Humphrey |
+| Unnamed role | Kathleen Widdoes |
+| Unnamed role | Herb Davis |
 | Wilbur C. Henderson | James Greene |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Sycamore | Jennifer Harmon | Understudy/Swing |
+| Donald; Wilbur C. Henderson | Chuck Daniel | Understudy/Swing |
+| Ed Carmichael; Tony Kirby; Wilbur C. Henderson | George Pentecost | Understudy/Swing |
+| Essie; Olga | Patricia Conolly | Understudy/Swing |
+| G-Man | Sean Gillespie | Understudy/Swing |
+| Gay Wellington; Rheba | Mira Waters | Understudy/Swing |
+| Martin Vanderhof (Grandpa) | Joseph Bird | Understudy/Swing |
+| Mr. DePinna; Paul Sycamore | James Greene | Understudy/Swing |
+| Mr. Kirby | Gordon Gould | Understudy/Swing |
+| Mrs. Kirby; Penelope Sycamore | Cavada Humphrey | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Sycamore | Patricia Conolly | Replacement Performer |
+| Donald; Wilbur C. Henderson | Herb Davis | Replacement Performer |
+| Gay Wellington; Mrs. Kirby; Olga; Penelope Sycamore | Anita Dangler | Replacement Performer |
 
 ## Music
 
@@ -355,12 +511,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ellis Rabb |
+| Phoenix Theatre Publicity Director | Ben Kornzweig |
 | director | Ellis Rabb |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
 | costume designer | Nancy Potts |
 | scenic designer | James Tilton |
 
@@ -368,6 +529,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant General Manager | Marilyn S Miller |
+| General Manager | Norman Kean |
+| Original Producer | APA |
+| Press Representative | Anne Woll, Reginald Denenholz |
+| Producer | The Phoenix Theatre |
 | assistant general manager | Marilyn S Miller |
 | general manager | Norman Kean |
 | press representative | Anne Woll |
@@ -378,6 +544,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Moss |
+| Stage Manager | Bruce A Hoover, Sean Gillespie |
 | production stage manager | Robert Moss |
 | stage manager | Bruce A Hoover |
 
@@ -389,6 +557,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Coach | Thomas Pazik |
+| New York Supervision | Norris Houghton |
+| Writer | George S Kaufman, Moss Hart |
 | assistant to miss potts | Ritchie Spencer |
 | assistant to mr. rabb | Jack O'Brien |
 | assistant to mr. tilton | Paula Salamone |
@@ -428,14 +599,12 @@ To break the tension, Penny suggests they play a free association game and instr
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

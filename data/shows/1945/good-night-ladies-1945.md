@@ -128,12 +128,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mike Bonner"
+      performer: "Richard \"Skeets\" Gallagher"
+      person_id: "pbp-richardskeetsgallagher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Blake"
+      performer: "Max Hoffman"
+      person_id: "77349"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "direction"
+      role: "Staging"
       name: "Edward Clarke Lilley"
       person_id: "27770"
     - department: "design"
@@ -144,8 +162,26 @@ people:
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Billy Livingston"
+      person_id: "11564"
   producers:
     - role: "producer"
+      name: "Al Rosen"
+      person_id: "1666"
+    - role: "Producer"
+      name: "Howard Lang"
+      person_id: "47461"
+    - role: "Producer"
       name: "Al Rosen"
       person_id: "1666"
   crew: []
@@ -213,6 +249,7 @@ sources:
 | --- | --- |
 | Opened | 1945-01-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-03-24 |
 | Performances | 78 |
 | Intermissions | 0 |
@@ -233,10 +270,12 @@ No pre-Broadway engagement recorded.
 | Dodie Tarleton | Randee Sanford |
 | Eve La Bouche | Lana Holmes |
 | Fireman | Wendell Ates |
+| Fred Blake | Max Hoffman |
 | Fred Blake | Max Hoffmann Jr. |
 | Kittie Bonner | Sunnie O'Dea |
 | Marie | Rosemary Bertrand |
 | Mike Bonner | "Skeets" Richard Gallagher |
+| Mike Bonner | Richard "Skeets" Gallagher |
 | Mrs. Blanche O'Brien | Ann Fortney |
 | Mrs. Theresa Tarleton | Kathryn Givney |
 | Myrtle Shea | Louise Jarvis |
@@ -249,6 +288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -257,12 +300,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Clarke Lilley |
 | director (staging) | Edward Clarke Lilley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Billy Livingston |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | costume designer | Billy Livingston |
 | scenic designer | Frederick Fox |
 
@@ -270,6 +317,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Al Rosen, Howard Lang |
 | producer | Al Rosen |
 
 ## Stage Crew
@@ -284,6 +332,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation from "Ladies' Night" | Avery Hopwood |
+| Adapted from "Ladies' Night" | Charlton Andrews |
+| Writer | Cyrus Wood |
 | playwright | Cyrus Wood |
 
 ## Box Office

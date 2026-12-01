@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-09-24"
-  closing: null
+  closing: "1931-09-05"
 counts:
   previews: null
   performances: 406
@@ -22,7 +22,7 @@ venues:
     - name: "Music Box Theatre"
       city: "New York"
       start: "1930-09-24"
-      end: null
+      end: "1931-09-05"
       note: null
   pre_broadway:
     flagged: false
@@ -289,6 +289,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Moss Hart"
+      person_id: "81986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Buchanan"
+      person_id: "52494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leading Man; Miss Leigh's Chauffer"
+      performer: "Edward Loud"
+      person_id: "28089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "Edwin Mills"
+      person_id: "76450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Granville Bates"
+      person_id: "41840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Electrician"
+      performer: "Jack Williams"
+      person_id: "90513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -297,11 +339,22 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
+  producers:
+    - role: "Producer"
+      name: "Sam H Harris"
+      person_id: "98098"
   crew:
     - role: "assistant stage manager"
       name: "Jack Williams"
@@ -309,8 +362,22 @@ people:
     - role: "stage manager"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - role: "Stage Manager"
+      name: "Robert B Sinclair"
+      person_id: "93721"
+    - role: "Assistant Stage Manager"
+      name: "Jack Williams"
+      person_id: "90513"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Irving Morrow"
+      person_id: "48787"
+      character: "First Cameraman"
+    - role: "Replacement Performer"
+      name: "Warner Bliss"
+      person_id: "pbp-warnerbliss"
+      character: "Miss Leigh's Chauffer"
 box_office:
   source: null
   first_week: null
@@ -343,7 +410,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -382,12 +448,13 @@ Hart was a 25-year-old unknown at the time. Kaufman was quite renowned, and it w
 | --- | --- |
 | Opened | 1930-09-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-09-05 |
 | Performances | 406 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -405,6 +472,7 @@ No pre-Broadway engagement recorded.
 | Coat Check Girl | Otis Schaefer |
 | Electrician | Jack Williams |
 | Electrician | John O Hewitt |
+| Electrician | Jack Williams |
 | Ernest | Marc Loebell |
 | Florabel Leigh | Eugenie Frontai |
 | George Lewis | Hugh O'Connell |
@@ -414,6 +482,7 @@ No pre-Broadway engagement recorded.
 | Jerry Hyland | Grant Mills |
 | Lawrence Vail | George S Kaufman |
 | Leading Man | Edward Loud |
+| Leading Man; Miss Leigh's Chauffer | Edward Loud |
 | May Daniels | Jean Dixon |
 | Meterstein | William McFadden |
 | Miss Chasen | Virginia Hawkins |
@@ -428,11 +497,15 @@ No pre-Broadway engagement recorded.
 | One of Three Scenario Writers | Kempton Race |
 | Page | Stanley Fitzpatrick |
 | Page | Edwin Mills |
+| Page | Edwin Mills |
 | Phyllis Fontaine | Janet Currie |
 | Porter | Oscar Polk |
 | Rudolph Kammerling | Walter Dreher |
 | Script Girl | Georgia MacKinnon |
 | Susan Walker | Sally Phipps |
+| Unnamed role | Granville Bates |
+| Unnamed role | Jane Buchanan |
+| Unnamed role | Moss Hart |
 | Weisskopf | Louis Cruger |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -440,6 +513,13 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| First Cameraman | Irving Morrow | Replacement Performer |
+| Miss Leigh's Chauffer | Warner Bliss | Replacement Performer |
 
 ## Music
 
@@ -449,18 +529,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Norton |
+| General Press Representative | John Peter Toohey |
+| Producer | Sam H Harris |
 | company manager | William G Norton |
 | general press representative | John Peter Toohey |
 
@@ -468,6 +553,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Williams |
+| Stage Manager | Robert B Sinclair |
 | assistant stage manager | Jack Williams |
 | stage manager | Robert B Sinclair |
 
@@ -479,6 +566,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George S Kaufman, Moss Hart |
 | playwright | George S Kaufman |
 | theatre owner / operator | Sam H Harris |
 
@@ -502,7 +590,6 @@ Dimwitted George becomes a director who shoots the wrong script, forgets to turn
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

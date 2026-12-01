@@ -80,6 +80,10 @@ people:
       role: "director (staging)"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Staging"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "costume designer"
       name: "Aline Bernstein"
@@ -88,12 +92,29 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
   crew:
     - role: "stage manager"
       name: "Stephan Eugene Cole"
       person_id: "101107"
     - role: "assistant stage manager"
+      name: "William Armitage"
+      person_id: "110188"
+    - role: "Stage Manager"
+      name: "Stephan Eugene Cole"
+      person_id: "101107"
+    - role: "Assistant Stage Manager"
       name: "William Armitage"
       person_id: "110188"
   orchestra: []
@@ -159,6 +180,7 @@ sources:
 | --- | --- |
 | Opened | 1947-03-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-04-12 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -187,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -195,12 +221,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John C Wilson |
 | director (staging) | John C Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Donald Oenslager |
 | costume designer | Aline Bernstein |
 | scenic designer | Donald Oenslager |
 
@@ -208,6 +237,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Charles Mulligan |
+| Company Press Representative | Richard Maney |
+| General Manager | C Edwin Knill |
+| General Press Representative | Willard Keefe |
+| Producer | John C Wilson |
 | company manager | Charles Mulligan |
 | company press representative | Richard Maney |
 | general manager | C Edwin Knill |
@@ -217,6 +251,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Armitage |
+| Stage Manager | Stephan Eugene Cole |
 | assistant stage manager | William Armitage |
 | stage manager | Stephan Eugene Cole |
 
@@ -228,6 +264,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Ronald Duncan |
+| Assistant to Mr. Oenslager | Charles Elson |
+| Writer | Jean Cocteau |
 | assistant to mr. oenslager | Charles Elson |
 | playwright | Jean Cocteau |
 | theatre owner / operator | Plymouth Theatre Corporation |

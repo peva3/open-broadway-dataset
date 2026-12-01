@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-01-09"
   opening: "1973-01-16"
   closing: "1973-01-16"
 counts:
-  previews: null
+  previews: 8
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -59,6 +59,10 @@ people:
       role: "director"
       name: "Harry Cauley"
       person_id: "43831"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Cauley"
+      person_id: "43831"
     - department: "design"
       role: "costume designer"
       name: "Carrie F Robbins"
@@ -71,8 +75,26 @@ people:
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
   producers:
     - role: "producer"
+      name: "Barclay Macrae"
+      person_id: "8438"
+    - role: "Producer"
+      name: "Michael Macrae"
+      person_id: "pbp-michaelmacrae"
+    - role: "Producer"
       name: "Barclay Macrae"
       person_id: "8438"
   crew:
@@ -80,6 +102,12 @@ people:
       name: "Ben Janney"
       person_id: "9220"
     - role: "stage manager"
+      name: "Philip Cusack"
+      person_id: "89695"
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
   orchestra: []
@@ -117,7 +145,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -144,7 +171,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1973-01-16 |
-| Previewed from | — |
+| Previewed from | 1973-01-09 |
+| Previews | 8 |
 | Closed | 1973-01-16 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -170,6 +198,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -178,12 +210,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Cauley |
 | director | Harry Cauley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Peter Larkin |
 | costume designer | Carrie F Robbins |
 | lighting designer | Neil Peter Jampolis |
 | scenic designer | Peter Larkin |
@@ -192,6 +228,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
+| Press Representative: Betty Lee Hunt Associates, Inc.; <br> Press Representative | Maria Cristina Pucci |
+| Producer | Barclay Macrae, Michael Macrae |
 | press representative | Harriett Trachtenberg |
 | producer | Barclay Macrae |
 
@@ -199,6 +238,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ben Janney |
+| Stage Manager | Philip Cusack |
 | production stage manager | Ben Janney |
 | stage manager | Philip Cusack |
 
@@ -210,6 +251,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Cauley, Leonora Thuna |
 | playwright | Leonora Thuna |
 
 ## Box Office
@@ -230,7 +272,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

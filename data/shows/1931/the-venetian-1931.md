@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-10-31"
-  closing: null
+  closing: "1931-11-07"
 counts:
   previews: null
   performances: 9
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1931-10-31"
-      end: null
+      end: "1931-11-07"
       note: null
   pre_broadway:
     flagged: false
@@ -149,12 +149,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Scipio; A Baker's Boy"
+      performer: "Patrick Glasgow"
+      person_id: "87181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonia; Julia"
+      performer: "Catherine Lacey"
+      person_id: "15403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tessa; A Lady-in-Waiting"
+      performer: "Marian Litenius"
+      person_id: "73219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Lady-in-Waiting"
+      performer: "Helena Glenn"
+      person_id: "45733"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Ellen Van Volkenburg"
+      person_id: "30021"
+    - department: "direction"
+      role: "Staging"
       name: "Ellen Van Volkenburg"
       person_id: "30021"
   producers:
@@ -164,6 +196,15 @@ people:
     - role: "producer"
       name: "Maurice Browne"
       person_id: "77109"
+    - role: "Producer"
+      name: "Maurice Browne"
+      person_id: "77109"
+    - role: "Associated Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Associated Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -199,7 +240,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -240,12 +280,13 @@ The Venetian is a 1931 historical play by Clifford Bax based on the story of Ren
 | --- | --- |
 | Opened | 1931-10-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-07 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -260,6 +301,8 @@ No pre-Broadway engagement recorded.
 | A Servitor | Charles Crompton |
 | A Servitor | Frank Woodruff |
 | Another Lady-in-Waiting | Helen Glenn |
+| Another Lady-in-Waiting | Helena Glenn |
+| Antonia; Julia | Catherine Lacey |
 | Bianca Cappello | Margaret Rawlings |
 | Cardinal Ferdinando de' Medici | Alastair Sim |
 | Celio Malespini | Gregory Robins |
@@ -270,7 +313,9 @@ No pre-Broadway engagement recorded.
 | Julia | Catherine Lacey |
 | Marietta | May Ediss |
 | Piere Buonaventuri | Howard Bailey |
+| Scipio; A Baker's Boy | Patrick Glasgow |
 | Tessa | Marian Litenius |
+| Tessa; A Lady-in-Waiting | Marian Litenius |
 | Vettora | Kemble Knight |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -278,6 +323,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -287,6 +336,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ellen Van Volkenburg |
 | director (staging) | Ellen Van Volkenburg |
 
 ## Design
@@ -297,6 +347,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | JJ Shubert, Lee Shubert |
+| Producer | Maurice Browne |
 | producer | Maurice Browne |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -312,6 +364,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clifford Bax |
 | playwright | Clifford Bax |
 
 ## Box Office
@@ -332,7 +385,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-02-15"
   opening: "1974-03-10"
   closing: "1974-05-11"
 counts:
-  previews: null
+  previews: 26
   performances: 69
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1974-03-10"
       end: "1974-05-11"
@@ -184,7 +184,155 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Applewoman; Crone; Mary Driscoll; Molly Bloom; Mrs. Bellingham; Stephen's Mother"
+      performer: "Fionnuala Flanagan"
+      person_id: "33779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coachman; Hollybush; Lynch; The Spy; Tom Kernan"
+      performer: "Douglas Anderson"
+      person_id: "25626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Afternoon Hour; Florry; Virago; Whore; Yew"
+      performer: "Margery Beddow"
+      person_id: "72765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Buzz; Dr. Madden; Harry Rumbold; Martin Cunningham; Philip Beaufoy; Pvt. Carr; The Man in The McIntosh"
+      performer: "Norman Barrs"
+      person_id: "85358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Female Infant; Gnome; Turncoat; Whore; Yew"
+      performer: "Barbara Blair"
+      person_id: "8142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Watch; Bishop of Down & Connor; Dr. Dixon; Hornblower; J. J. O'Molloy; Mayor Harrington; Professor Goodwin; Rev. Love; Simon Dedalus; Sir Frederick Falkiner"
+      performer: "Michael Clarke Laurence"
+      person_id: "78540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morning Hour; Pygmy Woman; The Blushing Bride; The Nymph; Yew"
+      performer: "Joanna deVarona"
+      person_id: "56107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cissy Caffrey; Kitty; Mrs. Mervyn Talboys; The Veiled Sybil; Yew"
+      performer: "Gale Garnett"
+      person_id: "37545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bella Cohen; Mrs. Breen; Mrs. Riordan; Mrs. Thornton; Mrs. Yelverton Barry; Pianola; Sprawled Figure; The Old Resident"
+      performer: "Beulah Garrick"
+      person_id: "10896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acolyte; Attendant to Bella-Bello; Child; Davy Stephens; Rudy; Wellington"
+      performer: "Scott Gordon"
+      person_id: "98980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Night Hour; Peggy Griffin; Yew; Zoe"
+      performer: "Carolyn Kirsch"
+      person_id: "15031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephen Dedalus"
+      performer: "Tommy Lee Jones"
+      person_id: "pbp-tommyleejones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Pavior & Flagger; Blazes Boylan; Dark Mercury; Drunken Navvy; Elijah; Orator; Pvt. Compton"
+      performer: "Danny Meehan"
+      person_id: "21193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blind Man; Crab; Hobgoblin; Professor Maginni"
+      performer: "Bert Michaels"
+      person_id: "9897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant to Bella-Bello; Balladeer; Gladstone; Idiot"
+      performer: "Danny Ruvolo"
+      person_id: "21202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Watch; Bishop of Erin; Buck Mulligan; Dr. Mulligan"
+      performer: "David Ogden Stiers"
+      person_id: "22112"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "A Pavior & Flagger; Blazes Boylan; Coachman; Dark Mercury; Drunken Navvy; Elijah; Hollybush; Lynch; Pvt. Compton; Stephen Dedalus"
+      performer: "Richard Morse"
+      person_id: "92994"
+      covers: null
+      start: null
+      end: null
+    - character: "The Nymph"
+      performer: "Joanna deVarona"
+      person_id: "56107"
+      covers: null
+      start: null
+      end: null
+    - character: "Applewoman; Crone; Mary Driscoll; Molly Bloom; Mrs. Bellingham; Stephen's Mother"
+      performer: "Gale Garnett"
+      person_id: "37545"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Breen; Mrs. Riordan; Mrs. Thornton; Mrs. Yelverton Barry; Pianola; Sprawled Figure; The Old Resident"
+      performer: "Robin Howard"
+      person_id: "95140"
+      covers: null
+      start: null
+      end: null
+    - character: "Bishop of Down & Connor; Brother Buzz; Dr. Dixon; Dr. Madden; Harry Rumbold; Hornblower; J. J. O'Molloy; Martin Cunningham; Mayor Harrington; Philip Beaufoy; Professor Goodwin; Pvt. Carr; Rev. Love; Sir Frederick Falkiner; The Man in The McIntosh"
+      performer: "Kevin O'Leary"
+      person_id: "63689"
+      covers: null
+      start: null
+      end: null
+    - character: "Acolyte; Blind Man; Child; Crab; Davy Stephens; Hobgoblin; Idiot; Professor Maginni; Rudy; Wellington"
+      performer: "Danny Ruvolo"
+      person_id: "21202"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -192,12 +340,24 @@ people:
       role: "music arranger"
       name: "Peter Link"
       person_id: "89299"
+    - department: "music"
+      role: "Musical Director"
+      name: "Peter Phillips"
+      person_id: "89381"
     - department: "direction"
       role: "director"
       name: "Meredith"
       person_id: "13490"
     - department: "direction"
       role: "assistant director"
+      name: "Tom Clancy"
+      person_id: "105333"
+    - department: "direction"
+      role: "Director"
+      name: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Tom Clancy"
       person_id: "105333"
     - department: "design"
@@ -220,6 +380,26 @@ people:
       role: "sound designer"
       name: "Sandy Hacker"
       person_id: "98546"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sander Hacker"
+      person_id: "98445"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
       name: "Bernard Delfont"
@@ -227,11 +407,23 @@ people:
     - role: "associate producer"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Bernard Delfont"
+      person_id: "9581"
   crew:
     - role: "stage manager"
       name: "Alisa Jill Adler"
       person_id: "3575"
     - role: "assistant stage manager"
+      name: "Danny Ruvolo"
+      person_id: "21202"
+    - role: "Stage Manager"
+      name: "Alisa Adler"
+      person_id: "3572"
+    - role: "Assistant Stage Manager"
       name: "Danny Ruvolo"
       person_id: "21202"
   orchestra:
@@ -256,6 +448,26 @@ people:
       person_id: "89381"
       chair: null
     - instrument: "woodwinds"
+      performer: "Wallace Kane"
+      person_id: "108835"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Peter Phillips"
+      person_id: "89381"
+      chair: null
+    - instrument: "Bass & Tuba"
+      performer: "Austin Wallace"
+      person_id: "7805"
+      chair: null
+    - instrument: "Guitar and Banjo"
+      performer: "Howard Collins"
+      person_id: "47381"
+      chair: null
+    - instrument: "Violinist"
+      performer: "Leo Kahn"
+      person_id: "66093"
+      chair: null
+    - instrument: "Woodwinds"
       performer: "Wallace Kane"
       person_id: "108835"
       chair: null
@@ -320,7 +532,7 @@ awards:
     result: "nominated"
     recipient: "Burgess Meredith"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-burgessmeredith"
     productions:
       - "Ulysses in Nighttown"
     production_ids:
@@ -379,11 +591,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -408,7 +617,7 @@ sources:
 
 # Ulysses in Nighttown
 
-*Original play · opened 10 March 1974 at the Winter Garden Theatre (Broadway), New York*
+*Original play · opened 10 March 1974 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -422,12 +631,13 @@ In 1974, the play received six nominations at the 28th Tony Awards, winning for 
 | Field | Value |
 | --- | --- |
 | Opened | 1974-03-10 |
-| Previewed from | — |
+| Previewed from | 1974-02-15 |
+| Previews | 26 |
 | Closed | 1974-05-11 |
 | Performances | 69 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -438,12 +648,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Watch; Bishop of Down & Connor; Dr. Dixon; Hornblower; J. J. O'Molloy; Mayor Harrington; Professor Goodwin; Rev. Love; Simon Dedalus; Sir Frederick Falkiner | Michael Clarke Laurence |
+| 2nd Watch; Bishop of Erin; Buck Mulligan; Dr. Mulligan | David Ogden Stiers |
 | A Pavior & Flagger | Danny Meehan |
+| A Pavior & Flagger; Blazes Boylan; Dark Mercury; Drunken Navvy; Elijah; Orator; Pvt. Compton | Danny Meehan |
+| Acolyte; Attendant to Bella-Bello; Child; Davy Stephens; Rudy; Wellington | Scott Gordon |
+| Afternoon Hour; Florry; Virago; Whore; Yew | Margery Beddow |
+| Applewoman; Crone; Mary Driscoll; Molly Bloom; Mrs. Bellingham; Stephen's Mother | Fionnuala Flanagan |
 | Attendant to Bella-Bello | Scott Gordon |
+| Attendant to Bella-Bello; Balladeer; Gladstone; Idiot | Danny Ruvolo |
+| Bella Cohen; Mrs. Breen; Mrs. Riordan; Mrs. Thornton; Mrs. Yelverton Barry; Pianola; Sprawled Figure; The Old Resident | Beulah Garrick |
 | Bella-Bello | Swen Swenson |
 | Bishop of Erin | David Ogden Stiers |
+| Blind Man; Crab; Hobgoblin; Professor Maginni | Bert Michaels |
 | Brother Buzz | Norman Barrs |
+| Brother Buzz; Dr. Madden; Harry Rumbold; Martin Cunningham; Philip Beaufoy; Pvt. Carr; The Man in The McIntosh | Norman Barrs |
 | Child | Barbara Blair |
+| Child; Female Infant; Gnome; Turncoat; Whore; Yew | Barbara Blair |
+| Cissy Caffrey; Kitty; Mrs. Mervyn Talboys; The Veiled Sybil; Yew | Gale Garnett |
+| Coachman; Hollybush; Lynch; The Spy; Tom Kernan | Douglas Anderson |
 | Crab | Bert Michaels |
 | Crone | Fionnuala Flanagan |
 | Father Farley | Kevin O'Leary |
@@ -451,13 +674,16 @@ No pre-Broadway engagement recorded.
 | Kitty | Gale Garnett |
 | Leopold Bloom | Zero Mostel |
 | Lynch | Douglas Anderson |
+| Morning Hour; Pygmy Woman; The Blushing Bride; The Nymph; Yew | Joanna deVarona |
 | Mrs. Breen | Robin Howard |
 | Mrs. Riordan | Beulah Garrick |
 | Narrator | WB Brydon |
+| Night Hour; Peggy Griffin; Yew; Zoe | Carolyn Kirsch |
 | Professor Goodwin | Michael Clarke Laurence |
 | Pygmy Woman | Joanna deVarona |
 | Stephen Dedalus | Tom Lee Jones |
 | Stephen Dedalus | Richard Morse |
+| Stephen Dedalus | Tommy Lee Jones |
 | Virago | Margery Beddow |
 | Yew | Carolyn Kirsch |
 
@@ -465,18 +691,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Pavior & Flagger; Blazes Boylan; Coachman; Dark Mercury; Drunken Navvy; Elijah; Hollybush; Lynch; Pvt. Compton; Stephen Dedalus | Richard Morse | Understudy/Swing |
+| Acolyte; Blind Man; Child; Crab; Davy Stephens; Hobgoblin; Idiot; Professor Maginni; Rudy; Wellington | Danny Ruvolo | Understudy/Swing |
+| Applewoman; Crone; Mary Driscoll; Molly Bloom; Mrs. Bellingham; Stephen's Mother | Gale Garnett | Understudy/Swing |
+| Bishop of Down & Connor; Brother Buzz; Dr. Dixon; Dr. Madden; Harry Rumbold; Hornblower; J. J. O'Molloy; Martin Cunningham; Mayor Harrington; Philip Beaufoy; Professor Goodwin; Pvt. Carr; Rev. Love; Sir Frederick Falkiner; The Man in The McIntosh | Kevin O'Leary | Understudy/Swing |
+| Mrs. Breen; Mrs. Riordan; Mrs. Thornton; Mrs. Yelverton Barry; Pianola; Sprawled Figure; The Old Resident | Robin Howard | Understudy/Swing |
+| The Nymph | Joanna deVarona | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Peter Phillips |
 | music arranger | Peter Link |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Tom Clancy |
+| Director | Burgess Meredith |
 | assistant director | Tom Clancy |
 | director | Meredith |
 
@@ -484,6 +724,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Marc B Weiss |
+| Costume Design | Pearl Somner |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Ed Wittstein |
+| Sound Design | Sander Hacker |
 | associate lighting designer | Marc B Weiss |
 | costume designer | Pearl Somner |
 | lighting designer | Jules Fisher |
@@ -494,6 +739,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jeffrey Ash |
+| Press Representative | David Powers |
+| Producer | Alexander H Cohen, Bernard Delfont |
 | advertising | Jeff Ash |
 | associate producer | Roy A Somlyo |
 | press representative | David Powers |
@@ -503,6 +751,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Danny Ruvolo |
+| Stage Manager | Alisa Adler |
 | assistant stage manager | Danny Ruvolo |
 | stage manager | Alisa Jill Adler |
 
@@ -510,6 +760,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass & Tuba | Austin Wallace |
+| Guitar and Banjo | Howard Collins |
+| Keyboards | Peter Phillips |
+| Violinist | Leo Kahn |
+| Woodwinds | Wallace Kane |
 | bass & tuba | Austin Wallace |
 | guitar and banjo | Howard Collins |
 | keyboards | Peter Phillips |
@@ -521,6 +776,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Consultant to Mr. Swenson | Bert Michaels |
+| Dance Movement | Swen Swenson |
+| Dramatized | Marjorie Barkentin |
+| From "Ulysses" | James Joyce |
+| Music Arrangements | Peter Link |
+| Musician | Irwin Cooper |
+| Production Associate | Hildy Parks |
+| Production Supervisor | Donald Christy, Jerry Adler |
+| Score | Peter Link |
 | production associate | Hildy Parks |
 | production supervisor | Donald Christy |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -554,14 +818,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

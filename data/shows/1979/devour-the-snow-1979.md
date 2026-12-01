@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-10-31"
   opening: "1979-11-07"
   closing: "1979-11-10"
 counts:
-  previews: null
+  previews: 8
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "William Eddy"
+      performer: "Jimmie Ray Weeks"
+      person_id: "55624"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bill Foster; James Reed"
+      performer: "Berkeley Harris"
+      person_id: "9541"
+      covers: null
+      start: null
+      end: null
+    - character: "Lewis Keseberg"
+      performer: "Edward Seamon"
+      person_id: "28280"
+      covers: null
+      start: null
+      end: null
+    - character: "Georgia Donner"
+      performer: "Laura Cullen"
+      person_id: "64884"
+      covers: null
+      start: null
+      end: null
+    - character: "Margaret Reed; Phillipine Keseberg"
+      performer: "Joanne Dorian"
+      person_id: "56122"
+      covers: null
+      start: null
+      end: null
+    - character: "John A. Sutter; Sheriff George McKinstry; William Eddy"
+      performer: "Patrick Farrelly"
+      person_id: "87176"
+      covers: null
+      start: null
+      end: null
+    - character: "Fallon"
+      performer: "Eddie Jones"
+      person_id: "26761"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,6 +179,14 @@ people:
       role: "director"
       name: "Terry Schreiber"
       person_id: "103584"
+    - department: "direction"
+      role: "Director"
+      name: "Terry Schreiber"
+      person_id: "103584"
+    - department: "direction"
+      role: "Hudson Guild Theatre Associate Director"
+      name: "David Kerry Heefner"
+      person_id: "21914"
     - department: "design"
       role: "costume designer"
       name: "David Murin"
@@ -152,6 +203,22 @@ people:
       role: "scenic designer"
       name: "Steven Rubin"
       person_id: "101702"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Steven Rubin"
+      person_id: "101702"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (original producer)"
       name: "American Theatre Arts"
@@ -159,11 +226,32 @@ people:
     - role: "producer"
       name: "Dasha Epstein"
       person_id: "21373"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Craig Anderson"
+      person_id: "19949"
+    - role: "Producer"
+      name: "Dasha Epstein"
+      person_id: "21373"
+    - role: "Original Producer"
+      name: "The Hudson Guild Theatre"
+      person_id: "pbp-thehudsonguildtheatre"
   crew:
     - role: "production stage manager"
       name: "Frank Marino"
       person_id: "35723"
     - role: "assistant stage manager"
+      name: "Joanne Dorian"
+      person_id: "56122"
+    - role: "Production Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Assistant Stage Manager"
       name: "Joanne Dorian"
       person_id: "56122"
   orchestra: []
@@ -197,12 +285,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -228,7 +313,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1979-11-07 |
-| Previewed from | — |
+| Previewed from | 1979-10-31 |
+| Previews | 8 |
 | Closed | 1979-11-10 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -258,12 +344,24 @@ No pre-Broadway engagement recorded.
 | Sheriff George McKinstry | Eddie Jones |
 | Sheriff George McKinstry | Patrick Farrelly |
 | William Eddy | James Ray Weeks |
+| William Eddy | Jimmie Ray Weeks |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bill Foster; James Reed | Berkeley Harris | Understudy/Swing |
+| Fallon | Eddie Jones | Understudy/Swing |
+| Georgia Donner | Laura Cullen | Understudy/Swing |
+| John A. Sutter; Sheriff George McKinstry; William Eddy | Patrick Farrelly | Understudy/Swing |
+| Lewis Keseberg | Edward Seamon | Understudy/Swing |
+| Margaret Reed; Phillipine Keseberg | Joanne Dorian | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -273,12 +371,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Terry Schreiber |
+| Hudson Guild Theatre Associate Director | David Kerry Heefner |
 | director | Terry Schreiber |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Murin |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | Steven Rubin |
 | costume designer | David Murin |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Dennis Parichy |
@@ -288,6 +392,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate General Manager | Harold Sogard |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| General Manager | Max Allentuck |
+| General Press Representative | Bill Evans, Claudia McAllister, Howard Atlee, Jim Baldassare |
+| Original Producer | The Hudson Guild Theatre |
+| Producer | Craig Anderson, Dasha Epstein, Emanuel Azenberg, The Shubert Organization |
 | advertising | Ash  LeDonne |
 | associate general manager | Harold Sogard |
 | casting | Barry Moss |
@@ -300,6 +411,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joanne Dorian |
+| Production Stage Manager | Frank Marino |
 | assistant stage manager | Joanne Dorian |
 | production stage manager | Frank Marino |
 
@@ -311,6 +424,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Consultant | Nora Dunfee |
+| Originally produced at | American Theatre Arts |
+| Photographer | Martha Swope |
+| Technical Coordinator | Arthur P Siccardi |
+| Writer | Abe Polsky |
 | dialect consultant | Nora Dunfee |
 | playwright | Abe Polsky |
 | production photographer | Martha Swope |
@@ -335,8 +453,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -344,7 +460,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

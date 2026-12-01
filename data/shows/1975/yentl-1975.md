@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-10-15"
   opening: "1975-10-23"
   closing: "1976-05-02"
 counts:
-  previews: null
+  previews: 11
   performances: 223
   intermissions: 0
 runtime_minutes: null
@@ -177,7 +177,170 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Feitl; Mordecai"
+      performer: "Hy Anzell"
+      person_id: "47826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reb Alter; Treitl"
+      performer: "Herman O Arbeit"
+      person_id: "46827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chambermaid; Necheleh; Rivka"
+      performer: "Mary Ellen Glass"
+      person_id: "75738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Avram; Raizeleh"
+      performer: "Robin Bartlett"
+      person_id: "95116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Chanina; Musician; Shmuel; Zisheh"
+      performer: "Stephen dePietri"
+      person_id: "101441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chaim; Gershon; Moishe; Musician"
+      performer: "David Eric"
+      person_id: "21710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Solomon; Lemmel; Mohel; Musician; Wedding Jester; Yussel"
+      performer: "Leland Moss"
+      person_id: "65890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nehemiah; Sheftel; The Rabbi"
+      performer: "Albert M Ottenheimer"
+      person_id: "2151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fulcha; Laibish; Messenger; Musician; Reb Todrus; The Cantor"
+      performer: "Bernie Passeltiner"
+      person_id: "9793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reb Nata; The Shamus; Zelig"
+      performer: "Reuben Schafer"
+      person_id: "92293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shimmel; Zelda-Leah"
+      performer: "Madeline Shaw"
+      person_id: "71362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Avigdor"
+      performer: "John Shea"
+      person_id: "58543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dovid; Musician; Yitzhok"
+      performer: "Michael James Stratford"
+      person_id: "78810"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mordecai; Reb Todrus"
+      performer: "Herman O Arbeit"
+      person_id: "46827"
+      covers: null
+      start: null
+      end: null
+    - character: "Frumka; Pesheh; Yachna"
+      performer: "Mary Ellen Glass"
+      person_id: "75738"
+      covers: null
+      start: null
+      end: null
+    - character: "Yentl"
+      performer: "Robin Bartlett"
+      person_id: "95116"
+      covers: null
+      start: null
+      end: null
+    - character: "Lemmel"
+      performer: "Stephen dePietri"
+      person_id: "101441"
+      covers: null
+      start: null
+      end: null
+    - character: "Fulcha; Messenger"
+      performer: "David Eric"
+      person_id: "21710"
+      covers: null
+      start: null
+      end: null
+    - character: "Chaim; Dovid; Shmuel"
+      performer: "Richard Manheim"
+      person_id: "92952"
+      covers: null
+      start: null
+      end: null
+    - character: "Reb Nata"
+      performer: "Leland Moss"
+      person_id: "65890"
+      covers: null
+      start: null
+      end: null
+    - character: "Reb Alter; The Rabbi; Wedding Jester; Zelig"
+      performer: "Bernie Passeltiner"
+      person_id: "9793"
+      covers: null
+      start: null
+      end: null
+    - character: "Feitl; Sheftel; The Cantor"
+      performer: "Reuben Schafer"
+      person_id: "92293"
+      covers: null
+      start: null
+      end: null
+    - character: "Chambermaid; Necheleh; Rivka; Zlateh"
+      performer: "Madeline Shaw"
+      person_id: "71362"
+      covers: null
+      start: null
+      end: null
+    - character: "Avigdor"
+      performer: "Michael James Stratford"
+      person_id: "78810"
+      covers: null
+      start: null
+      end: null
+    - character: "Chambermaid; Hadass; Necheleh; Raizeleh; Zelda-Leah"
+      performer: "Diane Tarleton"
+      person_id: "23411"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -185,8 +348,16 @@ people:
       role: "composer (incidental music)"
       name: "Mel Marvin"
       person_id: "78018"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Mel Marvin"
+      person_id: "78018"
     - department: "direction"
       role: "director"
+      name: "Robert Kalfin"
+      person_id: "94324"
+    - department: "direction"
+      role: "Director"
       name: "Robert Kalfin"
       person_id: "94324"
     - department: "design"
@@ -205,6 +376,22 @@ people:
       role: "lighting designer"
       name: "William Mintzer"
       person_id: "111188"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Mintzer"
+      person_id: "111188"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -212,6 +399,24 @@ people:
     - role: "producer"
       name: "Moe Septee"
       person_id: "81460"
+    - role: "Associate Producer"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
+      name: "Moe Septee"
+      person_id: "81460"
+    - role: "Producer"
+      name: "The Chelsea Theater Center"
+      person_id: "pbp-thechelseatheatercenter"
+    - role: "Producer"
+      name: "Mrs. Victor H. Potamkin"
+      person_id: "pbp-mrsvictorhpotamkin"
+    - role: "Original Producer"
+      name: "The Chelsea Theatre Center of Brooklyn"
+      person_id: "pbp-thechelseatheatrecenterofbrooklyn"
   crew:
     - role: "production stage manager"
       name: "Clint Jakeman"
@@ -219,8 +424,30 @@ people:
     - role: "stage manager"
       name: "Richard Manheim"
       person_id: "92952"
+    - role: "Stage Manager"
+      name: "Clint Jakeman"
+      person_id: "19144"
+    - role: "Stage Manager"
+      name: "Richard Manheim"
+      person_id: "92952"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Diane Tarleton"
+      person_id: "23411"
+      character: "Berel; Chambermaid; Pesheh"
+    - role: "Replacement Performer"
+      name: "Madeline Shaw"
+      person_id: "71362"
+      character: "Necheleh; Rivka"
+    - role: "Replacement Performer"
+      name: "Elaine Grollman"
+      person_id: "28877"
+      character: "Rivka"
+    - role: "Replacement Performer"
+      name: "Sonia Zomina"
+      person_id: "pbp-soniazomina"
+      character: "Zelda-Leah; Necheleh; Yachna"
 box_office:
   source: null
   first_week: null
@@ -265,11 +492,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -309,7 +533,8 @@ After her father dies, the young woman cuts her hair, dresses as a man, and sets
 | Field | Value |
 | --- | --- |
 | Opened | 1975-10-23 |
-| Previewed from | — |
+| Previewed from | 1975-10-15 |
+| Previews | 11 |
 | Closed | 1976-05-02 |
 | Performances | 223 |
 | Intermissions | 0 |
@@ -325,22 +550,35 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Avigdor | John Shea |
 | Avigdor | John V Shea |
 | Avram | Robin Bartlett |
+| Avram; Raizeleh | Robin Bartlett |
 | Chaim | David Eric |
+| Chaim; Gershon; Moishe; Musician | David Eric |
 | Chambermaid | Mary Ellen Ashley |
+| Chambermaid; Necheleh; Rivka | Mary Ellen Glass |
 | Dovid | Michael James Stratford |
+| Dovid; Musician; Yitzhok | Michael James Stratford |
+| Dr. Chanina; Musician; Shmuel; Zisheh | Stephen dePietri |
+| Dr. Solomon; Lemmel; Mohel; Musician; Wedding Jester; Yussel | Leland Moss |
+| Feitl; Mordecai | Hy Anzell |
 | Finkl | Diane Tarleton |
 | Frumka | Natalie Priest |
+| Fulcha; Laibish; Messenger; Musician; Reb Todrus; The Cantor | Bernie Passeltiner |
 | Hadass | Lynn Ann Leveridge |
 | Mordecai | Hy Anzell |
 | Musician | Stephen dePietri |
+| Nehemiah; Sheftel; The Rabbi | Albert M Ottenheimer |
 | Pesheh | Blanche Dee |
 | Reb Alter | Herman O Arbeit |
+| Reb Alter; Treitl | Herman O Arbeit |
 | Reb Nata | Reuben Schafer |
+| Reb Nata; The Shamus; Zelig | Reuben Schafer |
 | Reb Todrus | Bernie Passeltiner |
 | Sheftel | Albert M Ottenheimer |
 | Shimmel | Madeline Shaw |
+| Shimmel; Zelda-Leah | Madeline Shaw |
 | Shmuel | Richard Manheim |
 | Wedding Jester | Leland Moss |
 | Yachna | Rita Karin |
@@ -351,24 +589,52 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Avigdor | Michael James Stratford | Understudy/Swing |
+| Chaim; Dovid; Shmuel | Richard Manheim | Understudy/Swing |
+| Chambermaid; Hadass; Necheleh; Raizeleh; Zelda-Leah | Diane Tarleton | Understudy/Swing |
+| Chambermaid; Necheleh; Rivka; Zlateh | Madeline Shaw | Understudy/Swing |
+| Feitl; Sheftel; The Cantor | Reuben Schafer | Understudy/Swing |
+| Frumka; Pesheh; Yachna | Mary Ellen Glass | Understudy/Swing |
+| Fulcha; Messenger | David Eric | Understudy/Swing |
+| Lemmel | Stephen dePietri | Understudy/Swing |
+| Mordecai; Reb Todrus | Herman O Arbeit | Understudy/Swing |
+| Reb Alter; The Rabbi; Wedding Jester; Zelig | Bernie Passeltiner | Understudy/Swing |
+| Reb Nata | Leland Moss | Understudy/Swing |
+| Yentl | Robin Bartlett | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Berel; Chambermaid; Pesheh | Diane Tarleton | Replacement Performer |
+| Necheleh; Rivka | Madeline Shaw | Replacement Performer |
+| Rivka | Elaine Grollman | Replacement Performer |
+| Zelda-Leah; Necheleh; Yachna | Sonia Zomina | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Mel Marvin |
 | composer (incidental music) | Mel Marvin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Kalfin |
 | director | Robert Kalfin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Hair Designer | Patrik D Moreton |
+| Lighting Design | William Mintzer |
+| Scenic Design | Karl Eigsti |
 | costume designer | Carrie F Robbins |
 | hair designer | Patrik Moreton |
 | lighting designer | William Mintzer |
@@ -378,6 +644,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate Producer | Paul B Berkowsky |
+| Company Manager | Gino Giglio |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | Betty Lee Hunt |
+| Original Producer | The Chelsea Theatre Center of Brooklyn |
+| Producer | Cheryl Crawford, Moe Septee, Mrs. Victor H. Potamkin, The Chelsea Theater Center |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Gino Giglio |
 | general manager | Paul B Berkowsky |
@@ -389,6 +662,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Clint Jakeman, Richard Manheim |
 | production stage manager | Clint Jakeman |
 | stage manager | Richard Manheim |
 
@@ -400,6 +674,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Robert Kalfin |
+| Photographer | Laura Pettibone |
+| Writer | Isaac Bashevis Singer, Leah Napolin |
 | playwright | Isaac Bashevis Singer |
 | production photographer | Laura Pettibone |
 | theatre owner / operator | Inc. Nancy Enterprises |
@@ -428,15 +705,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

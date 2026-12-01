@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-11-29"
   opening: "1974-12-19"
   closing: "1975-02-23"
 counts:
-  previews: null
+  previews: 20
   performances: 78
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1974-12-19"
       end: "1975-02-23"
@@ -156,7 +156,75 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Reggie; Student"
+      performer: "Dennis Cooley"
+      person_id: "23017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty Verdun"
+      performer: "Carol Lugenbeal"
+      person_id: "14771"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Donna Lucia D'Alvadorez"
+      performer: "Pamela Burrell"
+      person_id: "86620"
+      covers: null
+      start: null
+      end: null
+    - character: "Student"
+      performer: "David Carroll"
+      person_id: "21604"
+      covers: null
+      start: null
+      end: null
+    - character: "Charley Wykeham"
+      performer: "Dennis Cooley"
+      person_id: "23017"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Lady"
+      performer: "Martha Deering"
+      person_id: "75060"
+      covers: null
+      start: null
+      end: null
+    - character: "Kitty Verdun"
+      performer: "Karen Jablons"
+      person_id: "61792"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack Chesney"
+      performer: "Jack Neubeck"
+      person_id: "50530"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Francis Chesney"
+      performer: "Craig Sandquist"
+      person_id: "19993"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Spettigue"
+      performer: "Leland Schwantes"
+      person_id: "65894"
+      covers: null
+      start: null
+      end: null
+    - character: "Amy Spettigue"
+      performer: "Miriam Welch"
+      person_id: "80452"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -168,6 +236,10 @@ people:
       role: "musical director"
       name: "Tom Pierson"
       person_id: "105562"
+    - department: "music"
+      role: "Music Director"
+      name: "Thomas Pierson"
+      person_id: "104705"
     - department: "direction"
       role: "choreographer"
       name: "Margo Sappington"
@@ -180,6 +252,22 @@ people:
       role: "director"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Margo Sappington"
+      person_id: "72861"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "Arthur Boccia"
@@ -192,10 +280,25 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Arthur Boccia"
+      person_id: "6865"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "James Bernardi"
@@ -203,6 +306,12 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
   orchestra:
     - instrument: "cello"
       performer: "David Everhart"
@@ -219,6 +328,30 @@ people:
     - instrument: "violin"
       performer: "Vladimir Weisman"
       person_id: "108279"
+      chair: null
+    - instrument: "Harpsicord and Piano"
+      performer: "Thomas Pierson"
+      person_id: "104705"
+      chair: null
+    - instrument: "Bass"
+      performer: "Donald Palma"
+      person_id: "24349"
+      chair: null
+    - instrument: "Cello"
+      performer: "David Everhart"
+      person_id: "21716"
+      chair: null
+    - instrument: "Viola"
+      performer: "Hugh Loughran"
+      person_id: "47698"
+      chair: null
+    - instrument: "Violin"
+      performer: "Vladimir Weisman"
+      person_id: "108279"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ann Barak"
+      person_id: "5191"
       chair: null
   replacements: []
 box_office:
@@ -325,11 +458,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -353,7 +483,7 @@ sources:
 
 # Where's Charley?
 
-*Revival musical · opened 19 December 1974 at the Circle in the Square (Broadway), New York*
+*Revival musical · opened 19 December 1974 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -364,12 +494,13 @@ Where's Charley? is a musical with music and lyrics by Frank Loesser and book by
 | Field | Value |
 | --- | --- |
 | Opened | 1974-12-19 |
-| Previewed from | — |
+| Previewed from | 1974-11-29 |
+| Previews | 20 |
 | Closed | 1975-02-23 |
 | Performances | 78 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -386,8 +517,10 @@ No pre-Broadway engagement recorded.
 | Donna Lucia D'Alvadorez | Taina Elg |
 | Jack Chesney | Jerry Lanning |
 | Kitty Verdun | Carol Jo Lugenbeal |
+| Kitty Verdun | Carol Lugenbeal |
 | Mr. Spettigue | Tom Aldredge |
 | Reggie | Dennis Cooley |
+| Reggie; Student | Dennis Cooley |
 | Sir Francis Chesney | Peter Walker |
 | Student | Craig Sandquist |
 | Student | David James Carroll |
@@ -403,12 +536,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amy Spettigue | Miriam Welch | Understudy/Swing |
+| Charley Wykeham | Dennis Cooley | Understudy/Swing |
+| Donna Lucia D'Alvadorez | Pamela Burrell | Understudy/Swing |
+| Jack Chesney | Jack Neubeck | Understudy/Swing |
+| Kitty Verdun | Karen Jablons | Understudy/Swing |
+| Mr. Spettigue | Leland Schwantes | Understudy/Swing |
+| Sir Francis Chesney | Craig Sandquist | Understudy/Swing |
+| Student | David Carroll | Understudy/Swing |
+| Young Lady | Martha Deering | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Director | Thomas Pierson |
 | lyricist | Frank Loesser |
 | musical director | Tom Pierson |
 
@@ -416,6 +564,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Choreographer | Margo Sappington |
+| Director | Theodore Mann |
+| Managing Director | Paul Libin |
 | choreographer | Margo Sappington |
 | director | Theodore Mann |
 | managing director | Paul Libin |
@@ -424,6 +576,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Arthur Boccia |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Marjorie Kellogg |
 | costume designer | Arthur Boccia |
 | lighting designer | Thomas Skelton |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -432,6 +587,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William Conn |
+| Press Representative | Susan L Schulman |
+| Producer | Circle in the Square |
 | company manager | William Conn |
 | press representative | Susan L Schulman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -440,6 +598,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James Bernardi, Randall Brooks |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
@@ -447,6 +606,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Donald Palma |
+| Cello | David Everhart |
+| Harpsicord and Piano | Thomas Pierson |
+| Viola | Hugh Loughran |
+| Violin | Ann Barak, Vladimir Weisman |
 | bass | Donald Palma |
 | cello | David Everhart |
 | viola | Hugh Loughran |
@@ -456,6 +620,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Skelton | Shirley Prendergast |
+| Book | George Abbott |
+| From the play "Charley's Aunt" | Brandon Thomas |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
+| Music Arrangements | Thomas Pierson |
+| Musical Contractor | Earl Shindell |
+| Photographer | Martha Swope |
+| Production Crew | EJ Oshins |
 | assistant to mr. skelton | Shirley Prendergast |
 | bookwriter | George Abbott |
 | music contractor | Earl Shindell |
@@ -498,13 +671,11 @@ In a garden, Charley is returning from having …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

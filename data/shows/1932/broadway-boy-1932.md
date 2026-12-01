@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Van Elten"
+      performer: "Albert Bergh"
+      person_id: "2020"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,8 +164,15 @@ people:
       role: "director"
       name: "Jacob A Weiser"
       person_id: "50862"
+    - department: "direction"
+      role: "Director"
+      name: "Jacob A Weiser"
+      person_id: "50862"
   producers:
     - role: "producer"
+      name: "Barton Slater"
+      person_id: "8643"
+    - role: "Producer"
       name: "Barton Slater"
       person_id: "8643"
   crew: []
@@ -227,6 +241,7 @@ sources:
 | --- | --- |
 | Opened | 1932-05-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -259,12 +274,17 @@ No pre-Broadway engagement recorded.
 | Mike | Don Kane |
 | Pat | Jack Irwin |
 | Van Elten | Albert Berg |
+| Van Elten | Albert Bergh |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -274,6 +294,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jacob A Weiser |
 | director | Jacob A Weiser |
 
 ## Design
@@ -284,6 +305,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Barton Slater |
 | producer | Barton Slater |
 
 ## Stage Crew
@@ -298,6 +320,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Isaac Paul, Wallace A Manheimer |
 | playwright | Isaac Paul |
 
 ## Box Office

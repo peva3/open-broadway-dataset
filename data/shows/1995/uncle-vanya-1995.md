@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-02-04"
   opening: "1995-02-23"
   closing: "1995-03-19"
 counts:
-  previews: null
+  previews: 23
   performances: 29
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1995-02-23"
       end: "1995-03-19"
@@ -114,12 +114,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Alexander Vladimirovich Serebryakov; Mikhail lvovich Astrov"
+      performer: "Richard Council"
+      person_id: "92622"
+      covers: null
+      start: null
+      end: null
+    - character: "Sofya Alexandrovna; Yelena Andreyevna"
+      performer: "Catherine Dent"
+      person_id: "15356"
+      covers: null
+      start: null
+      end: null
+    - character: "Ilya Ilyich Telegin; Ivan Petrovich Voinitsky; Worker"
+      performer: "Paul Hebron"
+      person_id: "87681"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria Vasilyevna Voinitskaya; Maryina"
+      performer: "Angela Thornton"
+      person_id: "4992"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "music"
+      role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
     - department: "direction"
@@ -130,6 +158,22 @@ people:
       role: "circle in the square director of marketing"
       name: "Stephen Adler"
       person_id: "101186"
+    - department: "direction"
+      role: "Director"
+      name: "Braham Murray"
+      person_id: "12628"
+    - department: "direction"
+      role: "Co-Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Co-Artistic Director"
+      name: "Josephine Abady"
+      person_id: "60127"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Robert Bennett"
+      person_id: "93759"
     - department: "design"
       role: "sound designer"
       name: "John Kilgore"
@@ -150,10 +194,40 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loren Sherman"
+      person_id: "68543"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mimi Maxmen"
+      person_id: "80185"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Kilgore"
+      person_id: "57885"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Hair and Make-Up"
+      name: "Michael T Costain"
+      person_id: "79222"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Consulting Producer"
+      name: "Paul Libin"
+      person_id: "87782"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Cheryl Zoldowski"
@@ -161,6 +235,12 @@ people:
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Stage Manager"
+      name: "Cheryl Zoldowski"
+      person_id: "17522"
   orchestra: []
   replacements: []
 box_office:
@@ -226,11 +306,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -255,7 +332,7 @@ sources:
 
 # Uncle Vanya
 
-*Revival play · opened 23 February 1995 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 23 February 1995 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -267,12 +344,13 @@ The play portrays the visit of an elderly professor and his glamorous, much youn
 | Field | Value |
 | --- | --- |
 | Opened | 1995-02-23 |
-| Previewed from | — |
+| Previewed from | 1995-02-04 |
+| Previews | 23 |
 | Closed | 1995-03-19 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -300,18 +378,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alexander Vladimirovich Serebryakov; Mikhail lvovich Astrov | Richard Council | Understudy/Swing |
+| Ilya Ilyich Telegin; Ivan Petrovich Voinitsky; Worker | Paul Hebron | Understudy/Swing |
+| Maria Vasilyevna Voinitskaya; Maryina | Angela Thornton | Understudy/Swing |
+| Sofya Alexandrovna; Yelena Andreyevna | Catherine Dent | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Co-Artistic Director | Josephine Abady, Theodore Mann |
+| Director | Braham Murray |
+| Managing Director | Robert Bennett |
 | circle in the square director of marketing | Stephen Adler |
 | director | Braham Murray |
 
@@ -319,6 +410,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mimi Maxmen |
+| Hair Design | Paul Huntley |
+| Hair and Make-Up | Michael T Costain |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Loren Sherman |
+| Sound Design | John Kilgore |
 | costume designer | Mimi Maxmen |
 | hair designer | Paul Huntley |
 | lighting designer | Tharon Musser |
@@ -329,6 +426,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Gordon G Forbes |
+| Consulting Producer | Paul Libin |
+| General Manager | Don Roe |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Circle in the Square |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amy Schecter |
 | circle in the square general manager | Don Roe |
@@ -340,6 +444,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Wm. Hare |
+| Stage Manager | Cheryl Zoldowski |
 | production stage manager | Hare |
 | stage manager | Cheryl Zoldowski |
 
@@ -351,6 +457,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Christopher D Buckley |
+| Translator | Jean-Claude van Itallie |
+| Vocal Coach | Andrea Haring |
+| Writer | Anton Chekhov |
 | production assistant | Lisa Luongo |
 | production supervisor | Christopher D Buckley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -396,14 +506,10 @@ Serebryakov proposes to solve the family's financial problems by selling the est
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

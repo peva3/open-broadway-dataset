@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-01-16"
   opening: "1971-01-20"
   closing: "1971-03-13"
 counts:
-  previews: null
+  previews: 2
   performances: 62
   intermissions: 0
 runtime_minutes: null
@@ -170,6 +170,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Helena"
+      performer: "Frances de la Tour"
+      person_id: "pbp-francesdelatour"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oberon; Theseus"
+      performer: "Alan Howard"
+      person_id: "1843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philostrate; Puck"
+      performer: "John Kane"
+      person_id: "57858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hippolyta; Titania"
+      performer: "Sara Kestelman"
+      person_id: "98637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Egeus; Peter Quince"
+      performer: "Philip Locke"
+      person_id: "89776"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -182,8 +217,16 @@ people:
       role: "composer"
       name: "William Penn"
       person_id: "111303"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Richard Peaslee"
+      person_id: "93038"
     - department: "direction"
       role: "director"
+      name: "Peter Brook"
+      person_id: "89048"
+    - department: "direction"
+      role: "Director"
       name: "Peter Brook"
       person_id: "89048"
     - department: "design"
@@ -194,10 +237,28 @@ people:
       role: "costume designer"
       name: "Sally Jacobs"
       person_id: "97939"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sally Jacobs"
+      person_id: "97939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sally Jacobs"
+      person_id: "97939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "David Merrick Arts Foundation"
+      person_id: "pbp-davidmerrickartsfoundation"
+    - role: "Producer"
+      name: "The Royal Shakespeare Company"
+      person_id: "pbp-theroyalshakespearecompany"
   crew:
     - role: "assistant stage manager"
       name: "John Watts"
@@ -208,6 +269,21 @@ people:
     - role: "general stage manager"
       name: "Roger Howells"
       person_id: "95397"
+    - role: "General Stage Manager"
+      name: "Roger Howells"
+      person_id: "95397"
+    - role: "Stage Manager"
+      name: "Roger Gregory"
+      person_id: "95389"
+    - role: "Stage Manager"
+      name: "Lawrence Burns"
+      person_id: "pbp-lawrenceburns"
+    - role: "Assistant Stage Manager"
+      name: "Julian Beech"
+      person_id: "pbp-julianbeech"
+    - role: "Assistant Stage Manager"
+      name: "John Watts"
+      person_id: "58798"
   orchestra: []
   replacements: []
 box_office:
@@ -272,7 +348,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -309,7 +384,8 @@ A Midsummer Night's Dream is a comedy play written by William Shakespeare betwee
 | Field | Value |
 | --- | --- |
 | Opened | 1971-01-20 |
-| Previewed from | — |
+| Previewed from | 1970-01-16 |
+| Previews | 2 |
 | Closed | 1971-03-13 |
 | Performances | 62 |
 | Intermissions | 0 |
@@ -328,18 +404,23 @@ No pre-Broadway engagement recorded.
 | Cobweb | Hugh Keays Byrne |
 | Demetrius | Ben Kingsley |
 | Egeus | Philip Locke |
+| Egeus; Peter Quince | Philip Locke |
 | Ensemble | Tony McVey |
 | Ensemble | Martin Best |
 | Ensemble | Robin Weatherall |
 | Francis Flute | Glynne Lewis |
 | Helena | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Helena | Frances de la Tour |
 | Hermia | Mary Rutherford |
+| Hippolyta; Titania | Sara Kestelman |
 | Lysander | Terence Taplin |
 | Moth | Ralph Cotterill |
 | Mustardseed | John York |
 | Nick Bottom | David Waller |
 | Oberon | Alan Howard |
+| Oberon; Theseus | Alan Howard |
 | Peaseblossom | Celia Quicke |
+| Philostrate; Puck | John Kane |
 | Puck | John Kane |
 | Robin Starveling | Phillip Manikum |
 | Snug | Barry Stanton |
@@ -352,10 +433,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Richard Peaslee |
 | composer | William Penn |
 | composer (incidental music) | Richard Peaslee |
 
@@ -363,12 +449,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Brook |
 | director | Peter Brook |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sally Jacobs |
+| Lighting Design | Lloyd Burlingame |
+| Scenic Design | Sally Jacobs |
 | costume designer | Sally Jacobs |
 | lighting designer | Lloyd Burlingame |
 
@@ -376,6 +466,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| Press Associate | Edie Kean, Harvey B Sabinson, Lee Solters, Leo Stern |
+| Producer | David Merrick Arts Foundation, The Royal Shakespeare Company |
 | company manager | Vince McKnight |
 | general manager | Jack Schlissel |
 | press associate | Leo Stern |
@@ -385,6 +479,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Watts, Julian Beech |
+| General Stage Manager | Roger Howells |
+| Stage Manager | Lawrence Burns, Roger Gregory |
 | assistant stage manager | John Watts |
 | general stage manager | Roger Howells |
 | stage manager | Roger Gregory |
@@ -397,6 +494,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Samuel Liff |
+| Writer | William Shakespeare |
 | adaptation | Caca Rosset |
 | music | Michael Philip Ward |
 | playwright | William Shakespeare |
@@ -428,7 +527,6 @@ Most of the action occurs in the woodland realm of Fairyland, under the light of
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

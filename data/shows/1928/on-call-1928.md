@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-09"
-  closing: null
+  closing: "1929-01-05"
 counts:
   previews: null
   performances: 67
@@ -22,7 +22,7 @@ venues:
     - name: "Waldorf Theatre"
       city: "New York"
       start: "1928-11-09"
-      end: null
+      end: "1929-01-05"
       note: null
   pre_broadway:
     flagged: false
@@ -79,6 +79,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mary Randall"
+      performer: "Eleanor Audley"
+      person_id: "28972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosie LaTour"
+      performer: "Ann Chase"
+      person_id: "pbp-annchase"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,8 +101,15 @@ people:
       role: "director (staging)"
       name: "Frank McCoy"
       person_id: "35745"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank McCoy"
+      person_id: "35745"
   producers:
     - role: "producer"
+      name: "Jules J Leventhal"
+      person_id: "60868"
+    - role: "Producer"
       name: "Jules J Leventhal"
       person_id: "60868"
   crew: []
@@ -127,7 +148,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -157,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1928-11-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-05 |
 | Performances | 67 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Waldorf Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -176,15 +197,21 @@ No pre-Broadway engagement recorded.
 | Jane Smith | Emily Ross |
 | John Q. Smith | Ray Collins |
 | Margie | Dorothea Chard |
+| Mary Randall | Eleanor Audley |
 | Mary Randall | Eleanor Z Audley |
 | Private Detective | Selwyn Goddard |
 | Robert Gray | Charles Dosch |
+| Rosie LaTour | Ann Chase |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -194,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank McCoy |
 | director (staging) | Frank McCoy |
 
 ## Design
@@ -204,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jules J Leventhal |
 | producer | Jules J Leventhal |
 
 ## Stage Crew
@@ -218,6 +247,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Roland Oliver |
 | playwright | Roland Oliver |
 
 ## Box Office
@@ -238,7 +268,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

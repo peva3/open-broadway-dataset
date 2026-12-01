@@ -128,6 +128,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Stephenson"
+      performer: "James Francis Robertson"
+      person_id: "51527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keeler"
+      performer: "Royal Dana Tracey"
+      person_id: "pbp-royaldanatracey"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +150,23 @@ people:
       role: "director (staging)"
       name: "Theodore J Hammerstein"
       person_id: "104151"
+    - department: "direction"
+      role: "Staging"
+      name: "Theodore Hammerstein"
+      person_id: "104142"
     - department: "design"
       role: "scenic designer"
       name: "Karl O Amend"
       person_id: "61923"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
   producers:
     - role: "producer"
+      name: "Milton R Kroopf"
+      person_id: "80122"
+    - role: "Producer"
       name: "Milton R Kroopf"
       person_id: "80122"
   crew: []
@@ -210,6 +235,7 @@ sources:
 | --- | --- |
 | Opened | 1936-02-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -232,6 +258,7 @@ No pre-Broadway engagement recorded.
 | John J. Jennings | James Bell |
 | Junior Jennings | Joe Brown Jr. |
 | Keeler | Dana Tracey |
+| Keeler | Royal Dana Tracey |
 | Kenneth Robbins | Gordon Oliver |
 | Lizette | Frances Nabors |
 | Mme. Clarice | Mildred Shay |
@@ -239,12 +266,17 @@ No pre-Broadway engagement recorded.
 | Norma | Betty Lancaster |
 | Service Man | OZ Whitehead |
 | Stephenson | J Francis Robertson |
+| Stephenson | James Francis Robertson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -254,18 +286,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Theodore Hammerstein |
 | director (staging) | Theodore J Hammerstein |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Karl O Amend |
 | scenic designer | Karl O Amend |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Milton R Kroopf |
 | producer | Milton R Kroopf |
 
 ## Stage Crew
@@ -280,6 +315,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alfred Henri White, H. T. Porter |
 | playwright | Alfred Henri White |
 
 ## Box Office

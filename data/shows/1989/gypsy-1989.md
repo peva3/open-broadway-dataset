@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-10-27"
   opening: "1989-11-16"
   closing: "1991-07-28"
 counts:
-  previews: null
+  previews: 23
   performances: 476
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1989-11-16"
       end: "1991-07-28"
@@ -268,7 +268,149 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Tyne Daly"
+      person_id: "106355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Linda Lavin"
+      person_id: "67778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jamie Ross"
+      person_id: "52360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil; Weber"
+      performer: "Mace Barrett"
+      person_id: "71176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bougeron-Cochon; Pastey"
+      performer: "Jim Bracchitta"
+      person_id: "55445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigar; Pop"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence (and his classic clarinet); Newsboy"
+      performer: "Bobby John Carter"
+      person_id: "12295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Cratchitt; Tessie Tura"
+      performer: "Barbara Erwin"
+      person_id: "8209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kringelein; Uncle Jocko"
+      performer: "Tony Hoty"
+      person_id: "105905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George; Mr. Goldstone"
+      performer: "John Remme"
+      person_id: "58426"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Herbie"
+      performer: "Mace Barrett"
+      person_id: "71176"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Michele Pigliavento"
+      person_id: "79391"
+      covers: null
+      start: null
+      end: null
+    - character: "Electra; Mazeppa; Miss Cratchitt; Tessie Tura"
+      performer: "Ginger Prince"
+      person_id: "40621"
+      covers: null
+      start: null
+      end: null
+    - character: "Rose"
+      performer: "Jana Robbins"
+      person_id: "52445"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Julie Graves"
+      person_id: "61177"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Eric H Kaufman"
+      person_id: "31159"
+      covers: null
+      start: null
+      end: null
+    - character: "George; Mr. Goldstone"
+      performer: "Jim Bracchitta"
+      person_id: "55445"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes; June"
+      performer: "Teri Furr"
+      person_id: "103469"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby June; Baby Louise"
+      performer: "Jeana Haege"
+      person_id: "53847"
+      covers: null
+      start: null
+      end: null
+    - character: "Cigar; Phil; Weber"
+      performer: "Tony Hoty"
+      person_id: "105905"
+      covers: null
+      start: null
+      end: null
+    - character: "Bougeron-Cochon; Pastey; Pop"
+      performer: "John Remme"
+      person_id: "58426"
+      covers: null
+      start: null
+      end: null
+    - character: "Tulsa"
+      performer: "Alec Timerman"
+      person_id: "2400"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -296,6 +438,22 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Michael Rafter"
+      person_id: "79089"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -308,6 +466,22 @@ people:
       role: "assistant to the director"
       name: "Richard Sabellico"
       person_id: "93114"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "direction"
+      role: "Original Production Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Original Production Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Mr. Robbins' Choreography Reproduced by"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - department: "design"
       role: "hair designer"
       name: "Alan E Schubert"
@@ -332,6 +506,42 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "Hair Design"
+      name: "Alan E Schubert"
+      person_id: "1804"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Alan E Schubert"
+      person_id: "1804"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Norbert U Kolb"
+      person_id: "85247"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -339,6 +549,15 @@ people:
     - role: "producer"
       name: "Fran Weissler"
       person_id: "34502"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Kathy Levin"
+      person_id: "pbp-kathylevin"
+    - role: "Producer"
+      name: "Barry M Brown"
+      person_id: "8562"
   crew:
     - role: "production stage manager"
       name: "Craig Jacobs"
@@ -349,6 +568,18 @@ people:
     - role: "stage manager"
       name: "Tom Capps"
       person_id: "105321"
+    - role: "Production Stage Manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "Stage Manager"
+      name: "Tom Capps"
+      person_id: "105321"
+    - role: "Assistant Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "Automation & Showdeck"
+      name: "Feller Precision"
+      person_id: "pbp-fellerprecision"
   orchestra:
     - instrument: "1st trumpet"
       performer: "Anthony Gorruso"
@@ -406,7 +637,183 @@ people:
       performer: "William Kerr"
       person_id: "110991"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Michael Rafter"
+      person_id: "79089"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Joyce Hammann"
+      person_id: "60515"
+      chair: null
+    - instrument: "Piano"
+      performer: "Joyce Hammann"
+      person_id: "60515"
+      chair: null
+    - instrument: "1st Trumpet"
+      performer: "Anthony Gorruso"
+      person_id: "6172"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "George Moran"
+      person_id: "39146"
+      chair: null
+    - instrument: "Cello"
+      performer: "Gregorio Follari"
+      person_id: "pbp-gregoriofollari"
+      chair: null
+    - instrument: "Cello"
+      performer: "Bruce Wang"
+      person_id: "13261"
+      chair: null
+    - instrument: "Drums"
+      performer: "Glenn Rhian"
+      person_id: "40990"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kate Dennis"
+      person_id: "pbp-katedennis"
+      chair: null
+    - instrument: "Harp"
+      performer: "Pattee Cohen"
+      person_id: "87328"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dennis Elliott"
+      person_id: "23034"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Morty Bullman"
+      person_id: "81959"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Mike Ponella"
+      person_id: "79630"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "Viola"
+      performer: "Susan Follari"
+      person_id: "102086"
+      chair: null
+    - instrument: "Violin"
+      performer: "Byong Kwak"
+      person_id: "pbp-byongkwak"
+      chair: null
+    - instrument: "Violin"
+      performer: "Martha Mott-Gale"
+      person_id: "pbp-marthamottgale"
+      chair: null
+    - instrument: "Violin"
+      performer: "Frank Wang"
+      person_id: "36070"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Andy Drelles"
+      person_id: "pbp-andydrelles"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "William Kerr"
+      person_id: "110991"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Peter Angelo"
+      person_id: "88999"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ken Berger"
+      person_id: "63137"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Edward Joffe"
+      person_id: "28024"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Susan Cremin"
+      person_id: "pbp-susancremin"
+      character: "Baby June"
+    - role: "Replacement Performer"
+      name: "Jeff Brooks"
+      person_id: "54148"
+      character: "Bougeron-Cochon; Pastey"
+    - role: "Replacement Performer"
+      name: "Crista Moore"
+      person_id: "20047"
+      character: "Cow"
+    - role: "Replacement Performer"
+      name: "Alec Timerman"
+      person_id: "2400"
+      character: "Cow"
+    - role: "Replacement Performer"
+      name: "Barbara Folts"
+      person_id: "8219"
+      character: "Cow"
+    - role: "Replacement Performer"
+      name: "Robin Robinson"
+      person_id: "95173"
+      character: "Cow"
+    - role: "Replacement Performer"
+      name: "Kevin Petitto"
+      person_id: "pbp-kevinpetitto"
+      character: "Cow; Flagstaff"
+    - role: "Replacement Performer"
+      name: "Victor Raider Wexler"
+      person_id: "107223"
+      character: "George; Mr. Goldstone; Bougeron-Cochon; Cigar; Pastey; Pop"
+    - role: "Replacement Performer"
+      name: "Paul Geraci"
+      person_id: "87631"
+      character: "Kansas"
+    - role: "Replacement Performer"
+      name: "Stan Rubin"
+      person_id: "100807"
+      character: "Kringelein; Uncle Jocko; Cigar; Phil; Weber"
+    - role: "Replacement Performer"
+      name: "Tony Yazbeck"
+      person_id: "105993"
+      character: "Newsboy"
+    - role: "Replacement Performer"
+      name: "Gregory Scott Carter"
+      person_id: "42009"
+      character: "Newsboy"
+    - role: "Replacement Performer"
+      name: "Lance Robinson"
+      person_id: "64563"
+      character: "Newsboy"
+    - role: "Replacement Performer"
+      name: "Thomas Fox"
+      person_id: "pbp-thomasfox"
+      character: "Newsboy"
+    - role: "Replacement Performer"
+      name: "Richard Levine"
+      person_id: "92918"
+      character: "Phil; Weber"
+    - role: "Replacement Performer"
+      name: "Cory English"
+      person_id: "19854"
+      character: "St. Paul; Swing"
+    - role: "Replacement Performer"
+      name: "Laurie Crochet"
+      person_id: "65178"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "George Smyros"
+      person_id: "pbp-georgesmyros"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Craig Waletzko"
+      person_id: "20004"
+      character: "Tulsa"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-10-29"
@@ -900,11 +1307,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -930,7 +1334,7 @@ sources:
 
 # Gypsy
 
-*Revival musical · opened 16 November 1989 at the St. James Theatre (Broadway), New York*
+*Revival musical · opened 16 November 1989 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -943,12 +1347,13 @@ It is frequently considered one of the crowning achievements of the mid-twentiet
 | Field | Value |
 | --- | --- |
 | Opened | 1989-11-16 |
-| Previewed from | — |
+| Previewed from | 1989-10-27 |
+| Previews | 23 |
 | Closed | 1991-07-28 |
 | Performances | 476 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -964,10 +1369,14 @@ No pre-Broadway engagement recorded.
 | Baby Louise | Kristen Mahon |
 | Balloon Girl | Jeana Haege |
 | Bougeron-Cochon | Jim Bracchitta |
+| Bougeron-Cochon; Pastey | Jim Bracchitta |
 | Cigar | Ronn Carroll |
+| Cigar; Pop | Ronn Carroll |
+| Clarence (and his classic clarinet); Newsboy | Bobby John Carter |
 | Electra | Anna McNeely |
 | Flagstaff | Paul Geraci |
 | George | John Remme |
+| George; Mr. Goldstone | John Remme |
 | Herbie | Jonathan Hadary |
 | Hollywood Blonde | Teri Furr |
 | Hollywood Blonde | Michele Pigliavento |
@@ -976,11 +1385,13 @@ No pre-Broadway engagement recorded.
 | Hollywood Blonde | Robin Robinson |
 | June | Tracy Venner |
 | Kansas | Ned Hannah |
+| Kringelein; Uncle Jocko | Tony Hoty |
 | L.A. | Craig Waletzko |
 | Louise | Crista Moore |
 | Maid | Ginger Prince |
 | Mazeppa | Jana Robbins |
 | Miss Cratchitt | Barbara Erwin |
+| Miss Cratchitt; Tessie Tura | Barbara Erwin |
 | Newsboy | Bobby John Carter |
 | Newsboy | Danny Cistone |
 | Newsboy | Demetri Callas |
@@ -988,22 +1399,66 @@ No pre-Broadway engagement recorded.
 | Performer | Eric H Kaufman |
 | Performer | Julie Graves |
 | Phil | Mace Barrett |
+| Phil; Weber | Mace Barrett |
 | Rose | Tyne Daly |
 | St. Paul | Alec Timerman |
 | Tulsa | Robert Lambert |
 | Uncle Jocko | Tony Hoty |
+| Unnamed role | Tyne Daly |
+| Unnamed role | Jamie Ross |
+| Unnamed role | Linda Lavin |
 | Yonkers | Bruce Moore |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes; June | Teri Furr | Understudy/Swing |
+| Baby June; Baby Louise | Jeana Haege | Understudy/Swing |
+| Bougeron-Cochon; Pastey; Pop | John Remme | Understudy/Swing |
+| Cigar; Phil; Weber | Tony Hoty | Understudy/Swing |
+| Electra; Mazeppa; Miss Cratchitt; Tessie Tura | Ginger Prince | Understudy/Swing |
+| George; Mr. Goldstone | Jim Bracchitta | Understudy/Swing |
+| Herbie | Mace Barrett | Understudy/Swing |
+| Louise | Michele Pigliavento | Understudy/Swing |
+| Rose | Jana Robbins | Understudy/Swing |
+| Swing | Eric H Kaufman | Understudy/Swing |
+| Swing | Julie Graves | Understudy/Swing |
+| Tulsa | Alec Timerman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baby June | Susan Cremin | Replacement Performer |
+| Bougeron-Cochon; Pastey | Jeff Brooks | Replacement Performer |
+| Cow | Crista Moore | Replacement Performer |
+| Cow | Alec Timerman | Replacement Performer |
+| Cow | Barbara Folts | Replacement Performer |
+| Cow | Robin Robinson | Replacement Performer |
+| Cow; Flagstaff | Kevin Petitto | Replacement Performer |
+| George; Mr. Goldstone; Bougeron-Cochon; Cigar; Pastey; Pop | Victor Raider Wexler | Replacement Performer |
+| Kansas | Paul Geraci | Replacement Performer |
+| Kringelein; Uncle Jocko; Cigar; Phil; Weber | Stan Rubin | Replacement Performer |
+| Newsboy | Tony Yazbeck | Replacement Performer |
+| Newsboy | Gregory Scott Carter | Replacement Performer |
+| Newsboy | Lance Robinson | Replacement Performer |
+| Newsboy | Thomas Fox | Replacement Performer |
+| Phil; Weber | Richard Levine | Replacement Performer |
+| St. Paul; Swing | Cory English | Replacement Performer |
+| Swing | Laurie Crochet | Replacement Performer |
+| Swing | George Smyros | Replacement Performer |
+| Tulsa | Craig Waletzko | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Michael Rafter |
+| Music Orchestrations | Robert Ginzler, Sid Ramin |
+| Musical Director | Eric Stern |
 | assistant conductor | Michael Rafter |
 | composer | Jule Styne |
 | dance music arranger | John Kander |
@@ -1015,6 +1470,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Laurents |
+| Mr. Robbins' Choreography Reproduced by | Bonnie Walker |
+| Original Production Choreographer | Jerome Robbins |
+| Original Production Director | Jerome Robbins |
 | assistant to the director | Richard Sabellico |
 | choreographer | Jerome Robbins |
 | director | Arthur Laurents |
@@ -1023,6 +1482,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Norbert U Kolb |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Alan E Schubert, Robert DiNiro |
+| Lighting Design | Natasha Katz |
+| Make-Up Design | Alan E Schubert, Robert DiNiro |
+| Scenic Design | Kenneth Foy |
+| Sound Design | Peter Fitzgerald |
 | assistant scenic designer | Norbert U Kolb |
 | costume designer | Theoni V Aldredge |
 | hair designer | Alan E Schubert |
@@ -1034,6 +1500,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Barbara Darwall, Jim Brandeberry, Nancy Nagel Gibbs |
+| General Manager | Alecia Parker |
+| General Press Representative | Shirley+Herz+Associates |
+| Producer | Barry &amp; Fran Weissler, Barry M Brown, Kathy Levin |
 | advertising | Inc. Serino Coyne |
 | casting | Amy Schecter |
 | company manager | Nancy Nagel Gibbs |
@@ -1046,6 +1518,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Bernardi |
+| Automation & Showdeck | Feller Precision |
+| Production Stage Manager | Craig Jacobs |
+| Stage Manager | Tom Capps |
 | assistant stage manager | James Bernardi |
 | production stage manager | Craig Jacobs |
 | stage manager | Tom Capps |
@@ -1054,7 +1530,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Trumpet | Anthony Gorruso |
 | 1st trumpet | Anthony Gorruso |
+| Bass | Bill Ellison |
+| Bass Trombone | George Moran |
+| Cello | Bruce Wang, Gregorio Follari |
+| Concertmaster | Joyce Hammann |
+| Drums | Glenn Rhian |
+| French Horn | Kate Dennis |
+| Harp | Pattee Cohen |
+| Percussion | Bruce Doctor |
+| Piano | Joyce Hammann, Michael Rafter |
+| Trombone | Dennis Elliott, Morty Bullman |
+| Trumpet | Mike Ponella, Phil Granger |
+| Viola | Susan Follari |
+| Violin | Byong Kwak, Frank Wang, Martha Mott-Gale |
+| Woodwinds | Andy Drelles, Edward Joffe, Ken Berger, Peter Angelo, William Kerr |
 | bass | Bill Ellison |
 | bass trombone | George Moran |
 | cello | Bruce Wang |
@@ -1073,6 +1564,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Arthur Laurents |
+| Dance Arrangements | John Kander |
+| Dance Captain | Bonnie Walker |
+| Lyrics | Stephen Sondheim |
+| Music | Jule Styne |
+| Musical Coordinator | John Monaco |
+| Produced in Association with | PACE Theatrical Group, Inc., Tokyo Broadcasting System Intl., Inc. |
+| Production Supervisor | James Pentecost |
+| Suggested by the memoirs of | Gypsy Rose Lee |
+| Technical Supervisor | Arthur P Siccardi |
 | assistant to ms. katz | Ted Mather |
 | associate to ms. aldredge | Suzy Benzinger |
 | bookwriter | Arthur Laurents |
@@ -1130,12 +1631,8 @@ On the last day of the booking, the star stripper in the burlesque show is arres
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

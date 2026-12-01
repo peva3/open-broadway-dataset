@@ -13,8 +13,8 @@ dates:
   opening: "2012-11-29"
   closing: "2013-01-06"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 44
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -58,7 +58,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jenny"
+      performer: "Judy Greer"
+      person_id: "pbp-judygreer"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jack; Phil"
+      performer: "Haynes Thigpen"
+      person_id: "pbp-haynesthigpen"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorna; Jenny"
+      performer: "Suzy Jane Hunt"
+      person_id: "pbp-suzyjanehunt"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara"
+      performer: "Darrie Lawrence"
+      person_id: "21336"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,6 +91,14 @@ people:
       role: "director"
       name: "Jack O'Brien"
       person_id: "50540"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Adrienne Campbell-Holt"
+      person_id: "pbp-adriennecampbellholt"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -82,6 +115,70 @@ people:
       role: "sound designer"
       name: "Mark Bennett"
       person_id: "74580"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Composition/Sound Design"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jennifer Price Fick"
+      person_id: "54586"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Newell"
+      person_id: "22100"
   producers:
     - role: "associate producer"
       name: "Charles Stone"
@@ -89,7 +186,52 @@ people:
     - role: "producer"
       name: "Double Gemini Productions"
       person_id: "25570"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Finn"
+      person_id: "54293"
+    - role: "Producer"
+      name: "John N. Hart Jr."
+      person_id: "58220"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Amy Nauiokas"
+      person_id: "pbp-amynauiokas"
+    - role: "Producer"
+      name: "Ergo Entertainment"
+      person_id: "pbp-ergoentertainment"
+    - role: "Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
+    - role: "Producer"
+      name: "Double Gemini Productions"
+      person_id: "25570"
+    - role: "Producer"
+      name: "3toGo Entertainment"
+      person_id: "pbp-3togoentertainment"
+    - role: "Associate Producer"
+      name: "Jamie Kaye-Phillips"
+      person_id: "pbp-jamiekayephillips"
+    - role: "Associate Producer"
+      name: "Charlie Stone"
+      person_id: "pbp-charliestone"
+  crew:
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Manager"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Production Stage Manager"
+      name: "Rolt Smith"
+      person_id: "95559"
+    - role: "Stage Manager"
+      name: "Julia P Jones"
+      person_id: "61008"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -173,11 +315,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -213,8 +352,9 @@ Dead Accounts is a Broadway play written by Theresa Rebeck. The comedy premiered
 | --- | --- |
 | Opened | 2012-11-29 |
 | Previewed from | 2012-11-05 |
+| Previews | 27 |
 | Closed | 2013-01-06 |
-| Performances | unknown |
+| Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
@@ -230,6 +370,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Barbara | Jayne Houdyshell |
 | Jack | Norbert Leo Butz |
+| Jenny | Judy Greer |
 | Lorna | Katie Holmes |
 | Phil | Josh Hamilton |
 
@@ -237,7 +378,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barbara | Darrie Lawrence | Understudy/Swing |
+| Jack; Phil | Haynes Thigpen | Understudy/Swing |
+| Lorna; Jenny | Suzy Jane Hunt | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -247,12 +396,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Adrienne Campbell-Holt |
+| Director | Jack O'Brien |
 | director | Jack O'Brien |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | David Newell, Patrick Bevilacqua, Ryan Park |
+| Assistant Scenic Designer | Jennifer Price Fick, Nick Francone, Richard Jaris, TJ Greenway |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Designer | Edward Pierce |
+| Associate Sound Designer | Christopher Cronin |
+| Composition/Sound Design | Mark Bennett |
+| Costume Design | Catherine Zuber |
+| Hair Design | Tom Watson |
+| Lighting Design | David Weiner |
+| Make-Up Design | Ashley Ryan |
+| Scenic Design | David Rockwell |
 | costume designer | Catherine Zuber |
 | lighting designer | David Weiner |
 | scenic designer | David Rockwell |
@@ -262,13 +424,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Associate Producer | Charlie Stone, Jamie Kaye-Phillips |
+| Casting | Caparelliotis Casting |
+| Company Manager | Jeff Klein |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Chris Boneau, Kelly Guiod |
+| Producer | 3toGo Entertainment, Amy Nauiokas, David Mirvish, Double Gemini Productions, Ergo Entertainment, Harriet Newman Leve, Jeffrey Finn, John N. Hart Jr., The Shubert Organization |
 | associate producer | Charles Stone |
 | general manager | Ltd. 101 Productions |
 | producer | Double Gemini Productions |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Peter Fulbright, Tech Production Services, Inc. |
+| Production Stage Manager | Rolt Smith |
+| Stage Manager | Julia P Jones |
 
 ## Orchestra
 
@@ -281,6 +454,12 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Commissioned and Originally Produced by | Cincinnati Playhouse in the Park |
+| Composition Associate | Curtis Moore |
+| Digital Outreach & Website | Serino Coyne |
+| General Management | 101 Productions, Ltd. |
+| Playwright | Theresa Rebeck |
+| Production Photographer | Joan Marcus |
 | playwright | Theresa Rebeck |
 
 ## Box Office
@@ -314,13 +493,9 @@ Dead Accounts centers on Jack's unexpected return to Cincinnati, after spending 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

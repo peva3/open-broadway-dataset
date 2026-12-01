@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-04-21"
   opening: "1987-04-30"
   closing: "1987-09-06"
 counts:
-  previews: null
+  previews: 8
   performances: 149
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Emile"
+      performer: "Lucy Aston"
+      person_id: "69997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Présidente de Tourvel"
+      performer: "Suzanne Burden"
+      person_id: "102310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cécile Volanges"
+      performer: "Beatie Edney"
+      person_id: "8726"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Cécile Volanges; La Présidente de Tourvel"
+      performer: "Lucy Aston"
+      person_id: "69997"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame de Rosemonde; Madame de Volanges; Ã‰milie"
+      performer: "Cissy Collins"
+      person_id: "18296"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cissy Collins"
+      person_id: "18296"
+      covers: null
+      start: null
+      end: null
+    - character: "Azolan; Le Chevalier Danceny"
+      performer: "Barry Heins"
+      person_id: "8540"
+      covers: null
+      start: null
+      end: null
+    - character: "La Marquise de Merteuil"
+      performer: "Kristin Milward"
+      person_id: "64164"
+      covers: null
+      start: null
+      end: null
+    - character: "Le Vicomte de Valmont"
+      performer: "Hugh Simon"
+      person_id: "47732"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Ilona Sekacz"
+      person_id: "48151"
+    - department: "music"
+      role: "Incidental Music"
       name: "Ilona Sekacz"
       person_id: "48151"
     - department: "direction"
@@ -130,6 +191,14 @@ people:
       role: "fight director"
       name: "Malcom Ranson"
       person_id: "71795"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Davies"
+      person_id: "47389"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Malcolm Ranson"
+      person_id: "pbp-malcolmranson"
     - department: "design"
       role: "costume designer"
       name: "Bob Crowley"
@@ -140,6 +209,22 @@ people:
       person_id: "17754"
     - department: "design"
       role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "Sound Design"
       name: "Otts Munderloh"
       person_id: "86389"
   producers:
@@ -155,6 +240,24 @@ people:
     - role: "associate producer"
       name: "Sylvia Brennick"
       person_id: "102613"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Stephen Graham"
+      person_id: "pbp-stephengraham"
+    - role: "Associate Producer"
+      name: "Sylvia Brennick"
+      person_id: "102613"
   crew:
     - role: "stage manager"
       name: "Paul Mills Holmes"
@@ -162,8 +265,22 @@ people:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Stage Manager"
+      name: "Paul Mills Holmes"
+      person_id: "87848"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Melody Combs"
+      person_id: "pbp-melodycombs"
+      character: "Cécile Volanges; Ã‰milie"
+    - role: "Replacement Performer"
+      name: "Stephanie Roth Haberle"
+      person_id: "101167"
+      character: "Mme. de Tourval"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-04-26"
@@ -397,11 +514,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -440,7 +554,8 @@ The play was adapted into the 1988 film Dangerous Liaisons, directed by Stephen 
 | Field | Value |
 | --- | --- |
 | Opened | 1987-04-30 |
-| Previewed from | — |
+| Previewed from | 1987-04-21 |
+| Previews | 8 |
 | Closed | 1987-09-06 |
 | Performances | 149 |
 | Intermissions | 0 |
@@ -457,8 +572,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Azolan | Hugh Simon |
+| Cécile Volanges | Beatie Edney |
+| Emile | Lucy Aston |
 | Harpsichord | Michael Dansicker |
 | La Marquise de Merteuil | Lindsay Duncan |
+| La Présidente de Tourvel | Suzanne Burden |
 | Le Chevalier Danceny | Hilton McRae |
 | Le Vicomte de Valmont | Alan Rickman |
 | Madame de Rosemonde | Jean Anderson |
@@ -473,18 +591,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Azolan; Le Chevalier Danceny | Barry Heins | Understudy/Swing |
+| Cécile Volanges; La Présidente de Tourvel | Lucy Aston | Understudy/Swing |
+| La Marquise de Merteuil | Kristin Milward | Understudy/Swing |
+| Le Vicomte de Valmont | Hugh Simon | Understudy/Swing |
+| Madame de Rosemonde; Madame de Volanges; Ã‰milie | Cissy Collins | Understudy/Swing |
+| Understudy/Swing | Cissy Collins | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cécile Volanges; Ã‰milie | Melody Combs | Replacement Performer |
+| Mme. de Tourval | Stephanie Roth Haberle | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Ilona Sekacz |
 | composer (incidental music) | Ilona Sekacz |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Davies |
+| Fight Director | Malcolm Ranson |
 | director | Howard Davies |
 | fight director | Malcom Ranson |
 
@@ -492,6 +627,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bob Crowley |
+| Lighting Design | Chris Parry |
+| Scenic Design | Bob Crowley |
+| Sound Design | Otts Munderloh |
 | costume designer | Bob Crowley |
 | lighting designer | Chris Parry |
 | sound designer | Otts Munderloh |
@@ -500,6 +639,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Sylvia Brennick |
+| Company Manager | Jane Tamlyn |
+| General Manager | Next Wave Management |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Jim Sapp, Joshua Ellis, Reva Cooper |
+| Producer | Elizabeth I McCann, James M Nederlander, Jerome Minskoff, Stephen Graham, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Sylvia Brennick |
 | casting consultant | Johnson Liff Associates |
@@ -514,6 +659,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Susie Cordon |
+| Stage Manager | Paul Mills Holmes |
 | production stage manager | Susie Cordon |
 | stage manager | Paul Mills Holmes |
 
@@ -525,6 +672,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Choderlos de+Laclos |
+| Originally produced in September 1985 | The Other Place |
+| Photographer | Steve Macmillan |
+| Produced by arrangement with | The Royal Shakespeare Company |
+| Produced in January 1986 | The Pit |
+| Produced in October 1986 | Ambassadors Theatre |
+| Produced in association with | Jonathan Farkas |
+| Vocal Coach | Clive Vinson |
+| Writer | Christopher Hampton |
 | playwright | Christopher Hampton |
 | production photographer | Steve Macmillan |
 | source material (based on novel) | Choderlos de+Laclos |
@@ -574,13 +730,9 @@ The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

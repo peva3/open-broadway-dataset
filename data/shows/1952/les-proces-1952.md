@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Le Brigadier"
+      performer: "Beauchamp"
+      person_id: "pbp-beauchamp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Préposé Aux Renseignements"
+      performer: "Jean François Calvé"
+      person_id: "53825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Laveuse"
+      performer: "Marie-Hélène Dasté Dasté"
+      person_id: "pbp-mariehelenedastedaste"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +185,16 @@ people:
       role: "director (staging)"
       name: "Jean Louis Barrault"
       person_id: "53829"
+    - department: "direction"
+      role: "Staging"
+      name: "Jean Louis Barrault"
+      person_id: "53829"
     - department: "design"
       role: "scenic designer"
+      name: "Félix Labisse"
+      person_id: "37253"
+    - department: "design"
+      role: "Scenic Design"
       name: "Félix Labisse"
       person_id: "37253"
   producers:
@@ -173,6 +202,9 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
       name: "S Hurok"
       person_id: "97617"
   crew: []
@@ -240,6 +272,7 @@ sources:
 | --- | --- |
 | Opened | 1952-11-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-12-20 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -264,10 +297,13 @@ No pre-Broadway engagement recorded.
 | L'Oncle | Pierre Bertin |
 | La Jeune Fille | Elina Labourdette |
 | La Laveuse | Marie Hélène Dasté |
+| La Laveuse | Marie-Hélène Dasté Dasté |
 | Le Bourreau | Jacques Dacqmine |
 | Le Brigadier | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Le Brigadier | Beauchamp |
 | Le Directeur-Adjoint | Gabriel Cattand |
 | Le Juge D'Instruction | Charles Mahieu |
+| Le Préposé Aux Renseignements | Jean François Calvé |
 | Leni | Madeleine Renaud |
 | Madame Grubach | Simone Matil |
 | Mademoiselle Burstner | Anne Carrère |
@@ -280,6 +316,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -288,18 +328,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jean Louis Barrault |
 | director (staging) | Jean Louis Barrault |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Félix Labisse |
 | scenic designer | Félix Labisse |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | S Hurok |
 | producer | S Hurok |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -315,6 +358,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Novel By | Franz Kafka |
+| Produced Under the Auspices Of | L'Association Francaise D'Action Artistique |
+| Produced by Arrangement with | Ministry of Foreign Affairs of the French Government |
+| Writer | Andre Gide, Jean Louis Barrault |
 | playwright | Andre Gide |
 
 ## Box Office

@@ -8,26 +8,26 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-01-27"
-  closing: null
+  closing: "1932-02-20"
 counts:
   previews: null
   performances: 29
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1932-01-27"
+      end: "1932-02-20"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1932-01-27"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -423,6 +423,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sexton; Chorus"
+      performer: "Frank Clarke"
+      person_id: "35304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King's Herald; Chorus"
+      performer: "John Eaton"
+      person_id: "57365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Scarlet"
+      performer: "Fred Patton"
+      person_id: "36587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jailer; Chorus"
+      performer: "Pat Quinton"
+      person_id: "86855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little John"
+      performer: "Allen Waterous"
+      person_id: "3830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bernard J. Lane"
+      person_id: "pbp-bernardjlane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Rosalind Shaw"
+      person_id: "95991"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -439,8 +488,16 @@ people:
       role: "lyricist"
       name: "Reginald De Koven"
       person_id: "92032"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "director (staging)"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "direction"
+      role: "Staging"
       name: "Milton Aborn"
       person_id: "80047"
     - department: "design"
@@ -451,7 +508,18 @@ people:
       role: "costume designer"
       name: "Brooks Costume Company"
       person_id: "13092"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+  producers:
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -484,14 +552,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -500,7 +565,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -513,7 +577,7 @@ sources:
 
 # Robin Hood
 
-*Revival musical · opened 27 January 1932 at the Erlanger Theatre, Philadelphia*
+*Revival musical · opened 27 January 1932 at the Erlanger's Theatre, New York*
 
 ## Run
 
@@ -521,20 +585,17 @@ sources:
 | --- | --- |
 | Opened | 1932-01-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-20 |
 | Performances | 29 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Erlanger's Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1932-01-27 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -584,18 +645,25 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Chorus | Paula Reades |
 | Chorus | Richard Scharff |
 | Chorus | Rosa Rubenstein |
+| Chorus | Rosalind Shaw |
 | Chorus | Rosalyn Shaw |
 | Chorus | Bernard Lane |
 | Chorus | Bert Melrose |
+| Chorus | Bernard J. Lane |
 | Dame Durden | Helen Bertram |
 | Friar Tuck | Frank Lalor |
 | Guy of Gisborne | John Cherry |
+| Jailer; Chorus | Pat Quinton |
+| King's Herald; Chorus | John Eaton |
+| Little John | Allen Waterous |
 | Maid Marian | Charlotte Lansing |
 | Performer | Fred Patton |
 | Performer | Allen Waterous |
 | Performer | Pat Quinton |
 | Robin Hood | Howard Marsh |
+| Sexton; Chorus | Frank Clarke |
 | Sheriff of Nottingham | William Danforth |
+| Will Scarlet | Fred Patton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -603,10 +671,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | bookwriter/lyricist | Harry B Smith |
 | lyricist | Reginald De Koven |
 | musical director | Louis Kroll |
@@ -615,18 +688,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks Costume Company |
+| Scenic Design | The Civic Light Opera Company |
 | costume designer | Brooks Costume Company |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | The Civic Light Opera Company |
 
 ## Stage Crew
 
@@ -638,7 +716,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Harry B Smith |
+| Lyrics | Harry B Smith |
+| Music | Reginald De Koven |
 
 ## Box Office
 
@@ -658,9 +740,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -669,9 +749,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -121,6 +121,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Doctor Richard Gaunt"
+      performer: "Charles Coburn"
+      person_id: "82667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge James Trumbull"
+      performer: "James Kirkwood"
+      person_id: "51756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Post"
+      person_id: "111328"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,8 +150,15 @@ people:
       role: "director (staging)"
       name: "Austin Strong"
       person_id: "7801"
+    - department: "direction"
+      role: "Staging"
+      name: "Austin Strong"
+      person_id: "7801"
   producers:
     - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+    - role: "Producer"
       name: "John Golden"
       person_id: "57569"
   crew: []
@@ -209,6 +237,7 @@ Three Wise Fools had a limited revival on Broadway …
 | --- | --- |
 | Opened | 1936-03-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -227,14 +256,17 @@ No pre-Broadway engagement recorded.
 | Benjamin Surratt | Scott Moore |
 | Clancy | Victor Colton |
 | Doctor Richard Gaunt | Charles Coburn |
+| Doctor Richard Gaunt | Charles Coburn |
 | Douglas | Sydney Booth |
 | Gordon Schuyler | William Post Jr. |
 | Gray | John McKee |
 | John Crawshay | John Blair |
+| Judge James Trumbull | James Kirkwood |
 | Judge James Trumbull | "ii" James Kirkwood |
 | Miss Fairchild | Elizabeth Love |
 | Mr. Theodore Findley | William Gillette |
 | Mrs. Saunders | Isabel Irving |
+| Performer | William Post |
 | Policeman | Robert Burton |
 | Poole | Brandon Tynan |
 
@@ -244,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -252,6 +288,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Austin Strong |
 | director (staging) | Austin Strong |
 
 ## Design
@@ -262,6 +299,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Golden |
 | producer | John Golden |
 
 ## Stage Crew
@@ -276,6 +314,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Austin Strong |
 | playwright | Austin Strong |
 
 ## Box Office

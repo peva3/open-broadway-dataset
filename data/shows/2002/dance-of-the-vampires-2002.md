@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-10-16"
   opening: "2002-12-09"
   closing: "2003-01-25"
 counts:
@@ -297,7 +297,183 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Count von Krolock; Madame von Krolock"
+      performer: "Michael Crawford"
+      person_id: "78553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert; Villager, Vampire and Creature of the Night"
+      performer: "Asa Somers"
+      person_id: "7449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Doug Storm"
+      person_id: "25613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadja; Villager, Vampire and Creature of the Night"
+      performer: "E Alyssa Claar"
+      person_id: "26033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager, Vampire and Creature of the Night"
+      performer: "Jennie Ford"
+      person_id: "54457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dream Vampire; Villager, Vampire and Creature of the Night"
+      performer: "Edgar Godineaux"
+      person_id: "26904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager, Vampire and Creature of the Night"
+      performer: "Ashley Amber"
+      person_id: "7463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager, Vampire and Creature of the Night"
+      performer: "Brendan King"
+      person_id: "12742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager, Vampire and Creature of the Night"
+      performer: "Raymond Jaramillo McLeod"
+      person_id: "91734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager, Vampire and Creature of the Night; Zsa-Zsa"
+      performer: "Erin Leigh Peck"
+      person_id: "31381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager, Vampire and Creature of the Night"
+      performer: "Andy Pellick"
+      person_id: "4893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dream Sarah; Villager, Vampire and Creature of the Night"
+      performer: "Jennifer Savelli"
+      person_id: "54601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dream Alfred; Villager, Vampire and Creature of the Night"
+      performer: "Jonathan Sharp"
+      person_id: "59196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager, Vampire and Creature of the Night"
+      performer: "Jenny Lynn Suckling"
+      person_id: "54682"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Count von Krolock; Professor Abronsius"
+      performer: "Robert Evan"
+      person_id: "94069"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kerrin Hubbard"
+      person_id: "63559"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Nathan Peck"
+      person_id: "83941"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Nadja; Sarah; Zsa-Zsa"
+      performer: "Sara Schmidt"
+      person_id: "98662"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Count von Krolock; Professor Abronsius"
+      performer: "Timothy Warmen"
+      person_id: "105114"
+      covers: null
+      start: null
+      end: null
+    - character: "Chagal"
+      performer: "David Benoit"
+      person_id: "21539"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah"
+      performer: "E Alyssa Claar"
+      person_id: "26033"
+      covers: null
+      start: null
+      end: null
+    - character: "Rebecca"
+      performer: "Robin Irwin"
+      person_id: "95143"
+      covers: null
+      start: null
+      end: null
+    - character: "Nadja; Zsa-Zsa"
+      performer: "Heather McFadden"
+      person_id: "44880"
+      covers: null
+      start: null
+      end: null
+    - character: "Chagal"
+      performer: "Raymond Jaramillo McLeod"
+      person_id: "91734"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred; Boris; Herbert"
+      performer: "Doug Storm"
+      person_id: "25613"
+      covers: null
+      start: null
+      end: null
+    - character: "Magda; Rebecca"
+      performer: "Jenny Lynn Suckling"
+      person_id: "54682"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred; Boris; Herbert"
+      performer: "Jason Wooten"
+      person_id: "53211"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -325,6 +501,30 @@ people:
       role: "orchestrator"
       name: "Steve Margoshes"
       person_id: "101546"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jim Laev"
+      person_id: "55503"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Michael Reed"
+      person_id: "79104"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Michael Reed"
+      person_id: "79104"
     - department: "direction"
       role: "assistant director"
       name: "David Kennedy"
@@ -349,6 +549,30 @@ people:
       role: "associate choreographer"
       name: "Tara Young"
       person_id: "103093"
+    - department: "direction"
+      role: "Director"
+      name: "John Rando"
+      person_id: "58401"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Carrafa"
+      person_id: "57088"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David Kennedy"
+      person_id: "21910"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jennie Ford"
+      person_id: "54457"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -413,6 +637,74 @@ people:
       role: "scenic graphics designer"
       name: "Zak Borovay"
       person_id: "112502"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard Ryan"
+      person_id: "93106"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Wanda Gregory"
+      person_id: "pbp-wandagregory"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Heesoo Kim"
+      person_id: "44923"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Cynthia Nordstrom"
+      person_id: "20225"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Janet Edwards"
+      person_id: "pbp-janetedwards"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "James Milkey"
+      person_id: "51919"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Gary M Stocker"
+      person_id: "37735"
   producers:
     - role: "associate producer"
       name: "Morton Swinsky"
@@ -420,6 +712,54 @@ people:
     - role: "producer"
       name: "USA OSTAR Theatricals"
       person_id: "106380"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "USA OSTAR Theatricals"
+      person_id: "106380"
+    - role: "Producer"
+      name: "Andrew Braunsberg"
+      person_id: "4654"
+    - role: "Producer"
+      name: "Lawrence Horowitz"
+      person_id: "pbp-lawrencehorowitz"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Michael Gardner"
+      person_id: "pbp-michaelgardner"
+    - role: "Producer"
+      name: "Lexington Road Productions"
+      person_id: "pbp-lexingtonroadproductions"
+    - role: "Producer"
+      name: "David Sonenberg"
+      person_id: "pbp-davidsonenberg"
+    - role: "Associate Producer"
+      name: "Michael Fuchs"
+      person_id: "78679"
+    - role: "Associate Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Associate Producer"
+      name: "LFG Holdings"
+      person_id: "pbp-lfgholdings"
+    - role: "Associate Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Associate Producer"
+      name: "Kathryn Conway"
+      person_id: "pbp-kathrynconway"
+    - role: "Associate Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Associate Producer"
+      name: "Norman Brownstein"
+      person_id: "pbp-normanbrownstein"
+    - role: "Associate Producer"
+      name: "William Carrick"
+      person_id: "pbp-williamcarrick"
   crew:
     - role: "assistant stage manager"
       name: "Bryan Scott Clark"
@@ -427,6 +767,18 @@ people:
     - role: "stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "Production Stage Manager"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Assistant Stage Manager"
+      name: "Jason Brouillard"
+      person_id: "53109"
+    - role: "Assistant Stage Manager"
+      name: "Bryan Scott Clark"
+      person_id: "13312"
   orchestra:
     - instrument: "keyboard 1"
       performer: "Adam Ben David"
@@ -483,6 +835,102 @@ people:
     - instrument: "violin"
       performer: "Wende Namkung"
       person_id: "109667"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jim Laev"
+      person_id: "55503"
+      chair: null
+    - instrument: "Bass"
+      performer: "David Kuhn"
+      person_id: "21939"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Morris Kainuma"
+      person_id: "81866"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eileen Folson"
+      person_id: "28750"
+      chair: null
+    - instrument: "Cello"
+      performer: "Peter Prosser"
+      person_id: "89385"
+      chair: null
+    - instrument: "Cello"
+      performer: "Daniel D Miller"
+      person_id: "20890"
+      chair: null
+    - instrument: "Drums"
+      performer: "Ray Marchica"
+      person_id: "91574"
+      chair: null
+    - instrument: "Flute/Piccolo"
+      performer: "Helen Campo"
+      person_id: "45049"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kelly Dent"
+      person_id: "pbp-kellydent"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Roger Wendt"
+      person_id: "95471"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Theo Primis"
+      person_id: "pbp-theoprimis"
+      chair: null
+    - instrument: "Guitar"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Adam Ben David"
+      person_id: "756"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "TO Sterrett"
+      person_id: "102899"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Thomas Hoyt"
+      person_id: "104540"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Tuck Lee"
+      person_id: "106290"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Rozenblatt"
+      person_id: "22223"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "Violin"
+      performer: "Dana Ianculovici"
+      person_id: "20790"
+      chair: null
+    - instrument: "Violin"
+      performer: "Victor Heifets"
+      person_id: "pbp-victorheifets"
+      chair: null
+    - instrument: "Violin"
+      performer: "Wende Namkung"
+      person_id: "109667"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maura Giannini"
+      person_id: "pbp-mauragiannini"
+      chair: null
+    - instrument: "Violin"
+      performer: "Fritz Krakowski"
+      person_id: "pbp-fritzkrakowski"
       chair: null
   replacements: []
 box_office:
@@ -588,11 +1036,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -627,7 +1073,8 @@ Dance of the Vampires is a musical adaptation of the 1967 Roman Polanski film (k
 | Field | Value |
 | --- | --- |
 | Opened | 2002-12-09 |
-| Previewed from | — |
+| Previewed from | 2002-10-16 |
+| Previews | unknown |
 | Closed | 2003-01-25 |
 | Performances | 56 |
 | Intermissions | 1 |
@@ -648,17 +1095,23 @@ No pre-Broadway engagement recorded.
 | Chagal | Ron Orbach |
 | Count von Krolock | Michael Crawford |
 | Count von Krolock | Robert Evan |
+| Count von Krolock; Madame von Krolock | Michael Crawford |
 | Dream Alfred | Jonathan Sharp |
+| Dream Alfred; Villager, Vampire and Creature of the Night | Jonathan Sharp |
+| Dream Sarah; Villager, Vampire and Creature of the Night | Jennifer Savelli |
 | Dream Vampire | Edgar Godineaux |
+| Dream Vampire; Villager, Vampire and Creature of the Night | Edgar Godineaux |
 | Ensemble/Other Roles | Brendan King |
 | Ensemble/Other Roles | Andy Pellick |
 | Ensemble/Other Roles | Jennie Ford |
 | Ensemble/Other Roles | Jenny Lynn Suckling |
 | Ensemble/Other Roles | Ashley Amber Haase |
 | Herbert | Asa Somers |
+| Herbert; Villager, Vampire and Creature of the Night | Asa Somers |
 | Madam von Krolok | Edith Shorthouse |
 | Magda | Leah Hocking |
 | Nadja | E Alyssa Claar |
+| Nadja; Villager, Vampire and Creature of the Night | E Alyssa Claar |
 | Performer | Timothy Warmen |
 | Performer | Kerrin Hubbard |
 | Performer | Nathan Peck |
@@ -666,32 +1119,64 @@ No pre-Broadway engagement recorded.
 | Professor Abronsius | René Auberjonois |
 | Rebecca | Liz McCartney |
 | Sarah | Mandy Gonzalez |
+| Unnamed role | Doug Storm |
 | Vampire and Creature of the Night | Raymond McLeod |
 | Villager, Vampire and Creature of the Night | Soara Joye Ross |
 | Villager, Vampire and Creature of the Night | Solange Sandy |
 | Villager, Vampire and Creature of the Night | Terace Jones |
+| Villager, Vampire and Creature of the Night | Brendan King |
 | Villager, Vampire and Creature of the Night | David Benoit |
 | Villager, Vampire and Creature of the Night | Derric Harris |
 | Villager, Vampire and Creature of the Night | Doug Storm |
 | Villager, Vampire and Creature of the Night | Erin Leigh Peck |
 | Villager, Vampire and Creature of the Night | Heather McFadden |
+| Villager, Vampire and Creature of the Night | Andy Pellick |
 | Villager, Vampire and Creature of the Night | Jason Wooten |
+| Villager, Vampire and Creature of the Night | Jennie Ford |
 | Villager, Vampire and Creature of the Night | Jennifer Savelli |
+| Villager, Vampire and Creature of the Night | Jenny Lynn Suckling |
 | Villager, Vampire and Creature of the Night | Jocelyn Dowling |
 | Villager, Vampire and Creature of the Night | Larry Keigwin |
 | Villager, Vampire and Creature of the Night | Lindsay Dunn |
+| Villager, Vampire and Creature of the Night | Ashley Amber |
+| Villager, Vampire and Creature of the Night | Raymond Jaramillo McLeod |
 | Villager, Vampire and Creature of the Night | Robin Irwin |
+| Villager, Vampire and Creature of the Night; Zsa-Zsa | Erin Leigh Peck |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfred; Boris; Herbert | Doug Storm | Understudy/Swing |
+| Alfred; Boris; Herbert | Jason Wooten | Understudy/Swing |
+| Chagal | David Benoit | Understudy/Swing |
+| Chagal | Raymond Jaramillo McLeod | Understudy/Swing |
+| Count von Krolock; Professor Abronsius | Robert Evan | Understudy/Swing |
+| Magda; Rebecca | Jenny Lynn Suckling | Understudy/Swing |
+| Nadja; Zsa-Zsa | Heather McFadden | Understudy/Swing |
+| Rebecca | Robin Irwin | Understudy/Swing |
+| Sarah | E Alyssa Claar | Understudy/Swing |
+| Swing | Kerrin Hubbard | Understudy/Swing |
+| Swing | Nathan Peck | Understudy/Swing |
+| Swing; Count von Krolock; Professor Abronsius | Timothy Warmen | Understudy/Swing |
+| Swing; Nadja; Sarah; Zsa-Zsa | Sara Schmidt | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jim Laev |
+| Conductor | Patrick Vaccariello |
+| Music Orchestrations | Steve Margoshes |
+| Musical Director | Patrick Vaccariello |
+| Musical Supervisor | Michael Reed |
+| Vocal Arrangements | Michael Reed |
 | associate conductor | Jim Laev |
 | composer | Jim Steinman |
 | lyricist (additional) | Don Black |
@@ -703,6 +1188,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Jennie Ford |
+| Assistant Director | David Kennedy |
+| Associate Choreographer | Tara Young |
+| Choreographer | John Carrafa |
+| Director | John Rando |
+| Fight Director | Rick Sordelet |
 | assistant choreographer | Jennie Ford |
 | assistant director | David Kennedy |
 | associate choreographer | Tara Young |
@@ -714,6 +1205,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Cynthia Nordstrom, Janet Edwards |
+| Assistant Lighting Designer | James Milkey |
+| Assistant Set Designer | Emily Beck, Heesoo Kim, Robert John Andrusko |
+| Assistant Sound Designer | Gary M Stocker |
+| Associate Costume Designer | Tracy Christensen |
+| Associate Hair Designer | Wanda Gregory |
+| Associate Lighting Designer | Ed McCarthy |
+| Associate Scenic Designer | Robert Bissinger |
+| Costume Design | Ann Hould Ward |
+| Hair Design | David H Lawrence |
+| Lighting Design | Ken Billington |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | David Gallo |
+| Sound Design | Richard Ryan |
 | assistant costume designer | Cynthia Nordstrom |
 | assistant lighting designer | James Milkey |
 | assistant scenic designer | Heesoo Kim |
@@ -735,6 +1240,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Gregg Arst |
+| Associate Producer | Arielle Tepper, Clear Channel Entertainment, Kathryn Conway, LFG Holdings, Michael Fuchs, Morton Swinsky, Norman Brownstein, William Carrick |
+| Casting | Bernard Telsey |
+| Company Manager | Elie Landau |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | HHC Marketing |
+| Press Representative | John Barlow, Michael Hartman, Rob Finn, Wayne Wolfe |
+| Producer | Andrew Braunsberg, Bob Boyett, David Sonenberg, Lawrence Horowitz, Lexington Road Productions, Michael Gardner, Roy Furman, USA OSTAR Theatricals |
 | advertising | Inc. Spotco |
 | assistant company manager | Gregg Arst |
 | associate general manager | David Auster |
@@ -750,6 +1265,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bryan Scott Clark, Jason Brouillard |
+| Production Stage Manager | Bonnie Panson |
+| Stage Manager | Michael J Passaro |
 | assistant stage manager | Bryan Scott Clark |
 | stage manager | Michael J Passaro |
 
@@ -757,6 +1275,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | David Kuhn |
+| Bass Trombone | Morris Kainuma |
+| Cello | Daniel D Miller, Eileen Folson, Peter Prosser |
+| Drums | Ray Marchica |
+| Flute/Piccolo | Helen Campo |
+| French Horn | Kelly Dent, Roger Wendt, Theo Primis |
+| Guitar | JJ McGeehan |
+| Keyboard 1 | Adam Ben David |
+| Keyboards | Jim Laev, TO Sterrett |
+| Lead Trumpet | Thomas Hoyt |
+| Oboe/English Horn | Tuck Lee |
+| Percussion | David Rozenblatt |
+| Reeds | Dennis Anderson |
+| Trumpet | Larry Lunetta |
+| Violin | Dana Ianculovici, Fritz Krakowski, Maura Giannini, Victor Heifets, Wende Namkung |
 | bass trombone | Morris Kainuma |
 | cello | Peter Prosser |
 | drums | Ray Marchica |
@@ -776,6 +1309,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dance Arrangements | Michael Dansicker |
+| Assistant Dance Captain | Nathan Peck |
+| Based on a Film | Roman Polanski |
+| Bat Animatronic | Jim Henson |
+| Book | David Ives, Jim Steinman, Michael Kunze |
+| Concert Master | Ann Labin |
+| Dance Arrangements | Michael Reed |
+| Dance Captain | Heather McFadden |
+| Dialect Coach | Claudia Hill Sparks |
+| Fight Captain | Brendan King, Timothy Warmen |
+| Flying Effects | Paul Rubin, ZFX, Inc. |
+| Illusionist | Rick Sordelet |
+| Lyrics | Jim Steinman |
+| Music | Jim Steinman |
+| Music Preparation | Chelsea Music Services, Inc. |
+| Musical Coordinator | Michael Keller |
+| Original German Book and Lyrics | Michael Kunze |
+| Original Production Presented in Association with | Andrew Braunsberg, Roman Polanski, Rudi Klausnitzer |
+| Original Production Presented in Vienna | Vereinigte Bühnen Wien GmbH |
+| Photographer | Paul Kolnik |
+| Production Supervisor | Bonnie Panson |
+| Promotions | Scott Walton |
+| Prosthetics | Louie Zakarian |
+| Rehearsal Pianist | Adam Ben David, Adrian Werum, Jim Laev, Michael Dansicker |
+| Special Effects | Harlan Silverstein |
+| Technical Supervisor | Tech Production Services, Inc. |
 | assistant dance captain | Nathan Peck |
 | assistant to michael reed | Adrian Werum |
 | book revisions | Jim Steinman |
@@ -825,13 +1384,10 @@ Note: This synopsis applies to European and Japanese productions only. The Broad
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

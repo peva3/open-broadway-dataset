@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-10-13"
-  closing: null
+  closing: "1938-10-29"
 counts:
   previews: null
   performances: 20
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1938-10-13"
-      end: null
+      end: "1938-10-29"
       note: null
   pre_broadway:
     flagged: false
@@ -80,12 +80,23 @@ people:
       role: "director"
       name: "Lewis Allen"
       person_id: "66985"
+    - department: "direction"
+      role: "Director"
+      name: "Lewis Allen"
+      person_id: "66985"
     - department: "design"
       role: "scenic designer"
       name: "Laurence Irving"
       person_id: "65128"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Laurence Irving"
+      person_id: "65128"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew: []
@@ -123,7 +134,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -162,12 +172,13 @@ The play is one of Priestley's Time Plays, and in 1947, the script was republish
 | --- | --- |
 | Opened | 1938-10-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-10-29 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -190,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -198,18 +213,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lewis Allen |
 | director | Lewis Allen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Laurence Irving |
 | scenic designer | Laurence Irving |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -224,6 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | JB Priestley |
 | playwright | JB Priestley |
 
 ## Box Office
@@ -244,7 +263,6 @@ It is set at an inn on the Yorkshire moors. Hotelier Walter Ormond and daughter 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

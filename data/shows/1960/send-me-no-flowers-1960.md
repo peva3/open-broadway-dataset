@@ -122,20 +122,48 @@ people:
       role: "composer (incidental music)"
       name: "Will Lorin"
       person_id: "110000"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Will Lorin"
+      person_id: "110000"
     - department: "direction"
       role: "director"
+      name: "James Dyas"
+      person_id: "51436"
+    - department: "direction"
+      role: "Director"
       name: "James Dyas"
       person_id: "51436"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Courtney Burr"
       person_id: "19901"
+    - role: "Producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Producer"
+      name: "Edward Specter Productions, Inc."
+      person_id: "pbp-edwardspecterproductionsinc"
   crew:
     - role: "stage manager"
+      name: "Robert Paschall"
+      person_id: "94640"
+    - role: "Stage Manager"
+      name: "Charles Durand"
+      person_id: "16204"
+    - role: "Stage Manager"
       name: "Robert Paschall"
       person_id: "94640"
   orchestra: []
@@ -209,6 +237,7 @@ The title tune was written by Hal David and Burt Bacharach.
 | --- | --- |
 | Opened | 1960-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-01-07 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -243,28 +272,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Will Lorin |
 | composer (incidental music) | Will Lorin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | James Dyas |
 | director | James Dyas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Abner D Klipstein, John L Toohey |
+| Producer | Courtney Burr, Edward Specter Productions, Inc. |
 | press representative | John L Toohey |
 | producer | Courtney Burr |
 
@@ -272,6 +311,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Charles Durand, Robert Paschall |
 | stage manager | Robert Paschall |
 
 ## Orchestra
@@ -282,6 +322,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featuring the song "Send Me No Flowers" | George Weiss, Will Lorin |
+| Writer | Carroll Moore, Norman Barasch |
 | playwright | Carroll Moore |
 
 ## Box Office

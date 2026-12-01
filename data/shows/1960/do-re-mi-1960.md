@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1960-12-26"
       end: "1962-01-13"
@@ -366,7 +366,209 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Casa Girl; An Animal Girl; Member of the Public"
+      performer: "Marilynn Allwyn"
+      person_id: "73887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Casa Girl; An Animal Girl; Member of the Public"
+      performer: "Diane Ball"
+      person_id: "23339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter; Member of the Public"
+      performer: "Frank Derbas"
+      person_id: "35383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Casa Girl; An Animal Girl; Member of the Public"
+      performer: "Sandra Devlin"
+      person_id: "98476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public; The Interviewer"
+      performer: "David Gold"
+      person_id: "pbp-davidgold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public; Senator Redfield"
+      performer: "Edward Grace"
+      person_id: "27924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Casa Girl; An Animal Girl; Member of the Public"
+      performer: "Regina Groves"
+      person_id: "91991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public; The Photographer"
+      performer: "Stuart Hodes"
+      person_id: "101836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fatso's Lawyer; Member of the Public; The Headwaiter"
+      performer: "Marc Jordan"
+      person_id: "72013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Animal Girl; Dance Team; Member of the Public"
+      performer: "Patti Karr"
+      person_id: "87352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Swinger; Gretchen; Member of the Public"
+      performer: "Betty Kent"
+      person_id: "10676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Team; Member of the Public; The Sumo Student"
+      performer: "Ray Kirchner"
+      person_id: "91555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Rogers; The Recording Engineer"
+      performer: "Albert Linville"
+      person_id: "2147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Commentator; Member of the Public; The Maitre D'"
+      performer: "Robert McClure"
+      person_id: "94517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marsha; Member of the Public"
+      performer: "Carolyn Ragaini"
+      person_id: "15058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lou; Member of the Public; The Chief Counsel"
+      performer: "Steve Roland"
+      person_id: "101579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Swinger; Member of the Public"
+      performer: "Donna Sanders"
+      person_id: "24479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Swinger; Member of the Public"
+      performer: "Suzanne Shaw"
+      person_id: "102383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Casa Girl; An Animal Girl; Member of the Public; Wheeler's Secretary"
+      performer: "Carol Stevens"
+      person_id: "14830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Casa Girl; An Animal Girl; Member of the Public; Wheeler's Secretary"
+      performer: "Dean Taliaferro"
+      person_id: "22598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brains' Lawyer; Member of the Public"
+      performer: "Pat Tolson"
+      person_id: "86875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Casa Girl; An Animal Girl; Member of the Public"
+      performer: "Nancy Van+Rijn"
+      person_id: "83608"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hubert Cram"
+      performer: "Bernie West"
+      person_id: "9801"
+      covers: null
+      start: null
+      end: null
+    - character: "James Russell Lowell, IV"
+      performer: "David Gold"
+      person_id: "pbp-davidgold"
+      covers: null
+      start: null
+      end: null
+    - character: "Wolfie"
+      performer: "Marc Jordan"
+      person_id: "72013"
+      covers: null
+      start: null
+      end: null
+    - character: "Kay Cram"
+      performer: "Patti Karr"
+      person_id: "87352"
+      covers: null
+      start: null
+      end: null
+    - character: "Fatso O'Rear"
+      performer: "Al Lewis"
+      person_id: "1631"
+      covers: null
+      start: null
+      end: null
+    - character: "Brains Berman; Moe Shtarker"
+      performer: "Jim Marley"
+      person_id: "55513"
+      covers: null
+      start: null
+      end: null
+    - character: "Skin Demopoulos"
+      performer: "Al Nesor"
+      person_id: "1646"
+      covers: null
+      start: null
+      end: null
+    - character: "Tilda Mullen"
+      performer: "Dawn Nickerson"
+      person_id: "22490"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -390,6 +592,22 @@ people:
       role: "musical director"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "John Passaretti"
+      person_id: "58307"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Vocal Arrangements and Vocal Direction"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Chad Block"
@@ -414,6 +632,26 @@ people:
       role: "associate director"
       name: "William Hammerstein"
       person_id: "110796"
+    - department: "direction"
+      role: "Director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Marc Breaux"
+      person_id: "71984"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Deedee Wood"
+      person_id: "22781"
+    - department: "direction"
+      role: "Associate Director"
+      name: "William Hammerstein"
+      person_id: "110796"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - department: "design"
       role: "lighting designer"
       name: "Al Alloy"
@@ -422,11 +660,29 @@ people:
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert Alloy"
+      person_id: "1997"
   producers:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
     - role: "associate producer"
+      name: "Jones Harris"
+      person_id: "59227"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
       name: "Jones Harris"
       person_id: "59227"
   crew:
@@ -439,8 +695,69 @@ people:
     - role: "stage manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "General Stage Manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Stage Manager"
+      name: "May Muth"
+      person_id: "77741"
+    - role: "Assistant Stage Manager"
+      name: "Robert McClure"
+      person_id: "94517"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Wendy Nickerson"
+      person_id: "109702"
+      character: "A Casa Girl; An Animal Girl; Member of the Public"
+    - role: "Replacement Performer"
+      name: "Lynne Broadbent"
+      person_id: "70488"
+      character: "A Casa Girl; An Animal Girl; Member of the Public"
+    - role: "Replacement Performer"
+      name: "Leni Anders"
+      person_id: "pbp-lenianders"
+      character: "A Casa Girl; An Animal Girl; Member of the Public; Wheeler's Secretary"
+    - role: "Replacement Performer"
+      name: "Seth Riggs"
+      person_id: "99345"
+      character: "A Commentator; John Henry Wheeler"
+    - role: "Replacement Performer"
+      name: "Bill Richards"
+      person_id: "11253"
+      character: "A Waiter; Brains' Lawyer; Member of the Public"
+    - role: "Replacement Performer"
+      name: "Shirley Nelson"
+      person_id: "99937"
+      character: "An Animal Girl; Dance Team; Member of the Public"
+    - role: "Replacement Performer"
+      name: "Wally Strauss"
+      person_id: "108884"
+      character: "Member of the Public"
+    - role: "Replacement Performer"
+      name: "Don Morgan"
+      person_id: "24048"
+      character: "Member of the Public"
+    - role: "Replacement Performer"
+      name: "Gail Johnston"
+      person_id: "37523"
+      character: "Member of the Public"
+    - role: "Replacement Performer"
+      name: "Jack Metté"
+      person_id: "50503"
+      character: "Member of the Public"
+    - role: "Replacement Performer"
+      name: "Roy Smith"
+      person_id: "96633"
+      character: "Member of the Public"
+    - role: "Replacement Performer"
+      name: "Alan Kirk"
+      person_id: "pbp-alankirk"
+      character: "Member of the Public"
+    - role: "Replacement Performer"
+      name: "Sandra Devlin"
+      person_id: "98476"
+      character: "Thelma Berman"
 box_office:
   source: null
   first_week: null
@@ -545,11 +862,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -574,7 +889,7 @@ sources:
 
 # Do Re Mi
 
-*Original musical · opened 26 December 1960 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 26 December 1960 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -586,11 +901,12 @@ Do Re Mi is a musical with music by Jule Styne, lyrics by Betty Comden and Adolp
 | --- | --- |
 | Opened | 1960-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-01-13 |
 | Performances | 400 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -603,22 +919,40 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Casa Girl | Carol Stevens |
 | A Casa Girl | Diane Ball |
+| A Casa Girl; An Animal Girl; Member of the Public | Diane Ball |
+| A Casa Girl; An Animal Girl; Member of the Public | Marilynn Allwyn |
+| A Casa Girl; An Animal Girl; Member of the Public | Nancy Van+Rijn |
+| A Casa Girl; An Animal Girl; Member of the Public | Regina Groves |
+| A Casa Girl; An Animal Girl; Member of the Public | Sandra Devlin |
+| A Casa Girl; An Animal Girl; Member of the Public; Wheeler's Secretary | Carol Stevens |
+| A Casa Girl; An Animal Girl; Member of the Public; Wheeler's Secretary | Dean Taliaferro |
 | A Commentator | Allan Stevenson |
+| A Commentator; Member of the Public; The Maitre D' | Robert McClure |
 | A Swinger | Betty Kent |
+| A Swinger; Gretchen; Member of the Public | Betty Kent |
+| A Swinger; Member of the Public | Suzanne Shaw |
+| A Swinger; Member of the Public | Donna Sanders |
+| A Waiter; Member of the Public | Frank Derbas |
 | An Animal Girl | Patti Karr |
+| An Animal Girl; Dance Team; Member of the Public | Patti Karr |
 | Animal Girl | Dean Taliaferro |
 | Brains Berman | David Burns |
 | Brains' Lawyer | Pat Tolson |
+| Brains' Lawyer; Member of the Public | Pat Tolson |
 | Casa Girl | Marilynn Allwyn |
 | Casa Girl | Sandra Devlin |
+| Dance Team; Member of the Public; The Sumo Student | Ray Kirchner |
 | Fatso O'Rear | George Mathews |
+| Fatso's Lawyer; Member of the Public; The Headwaiter | Marc Jordan |
 | Hubert Cram | Phil Silvers |
 | Hubert Cram | Bernie West |
 | James Russell Lowell, IV | Chad Block |
 | John Henry Wheeler | John Reardon |
 | Kay Cram | Nancy Walker |
 | Lou | Steve Roland |
+| Lou; Member of the Public; The Chief Counsel | Steve Roland |
 | Maitre D' | Bob McClure |
+| Marsha; Member of the Public | Carolyn Ragaini |
 | Member of the Public | Suzanne Shaw |
 | Member of the Public | Carolyn Ragaini |
 | Member of the Public | Curtis Hood |
@@ -637,9 +971,13 @@ No pre-Broadway engagement recorded.
 | Member of the Public | Nancy Van+Rijn |
 | Member of the Public | Regina Groves |
 | Member of the Public | Richard Young |
+| Member of the Public; Senator Redfield | Edward Grace |
+| Member of the Public; The Interviewer | David Gold |
+| Member of the Public; The Photographer | Stuart Hodes |
 | Moe Shtarker | Al Lewis |
 | Senator Redfield | Edward Grace |
 | Senator Rogers | Albert Linville |
+| Senator Rogers; The Recording Engineer | Albert Linville |
 | Skin Demopoulos | George Givot |
 | The Interviewer | David Goldstein |
 | The Photographer | Stuart Hodes |
@@ -654,12 +992,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brains Berman; Moe Shtarker | Jim Marley | Understudy/Swing |
+| Fatso O'Rear | Al Lewis | Understudy/Swing |
+| Hubert Cram | Bernie West | Understudy/Swing |
+| James Russell Lowell, IV | David Gold | Understudy/Swing |
+| Kay Cram | Patti Karr | Understudy/Swing |
+| Skin Demopoulos | Al Nesor | Understudy/Swing |
+| Tilda Mullen | Dawn Nickerson | Understudy/Swing |
+| Wolfie | Marc Jordan | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Casa Girl; An Animal Girl; Member of the Public | Wendy Nickerson | Replacement Performer |
+| A Casa Girl; An Animal Girl; Member of the Public | Lynne Broadbent | Replacement Performer |
+| A Casa Girl; An Animal Girl; Member of the Public; Wheeler's Secretary | Leni Anders | Replacement Performer |
+| A Commentator; John Henry Wheeler | Seth Riggs | Replacement Performer |
+| A Waiter; Brains' Lawyer; Member of the Public | Bill Richards | Replacement Performer |
+| An Animal Girl; Dance Team; Member of the Public | Shirley Nelson | Replacement Performer |
+| Member of the Public | Wally Strauss | Replacement Performer |
+| Member of the Public | Don Morgan | Replacement Performer |
+| Member of the Public | Gail Johnston | Replacement Performer |
+| Member of the Public | Jack Metté | Replacement Performer |
+| Member of the Public | Roy Smith | Replacement Performer |
+| Member of the Public | Alan Kirk | Replacement Performer |
+| Thelma Berman | Sandra Devlin | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | John Passaretti |
+| Music Orchestrations | Luther Henderson |
+| Musical Director | Lehman Engel |
+| Vocal Arrangements and Vocal Direction | Buster Davis |
 | assistant conductor | John Passaretti |
 | composer | Jule Styne |
 | lyricist | Adolph Green |
@@ -670,6 +1039,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | William Hammerstein |
+| Casting Director | Michael Shurtleff |
+| Choreographer | Deedee Wood, Marc Breaux |
+| Director | Garson Kanin |
 | assistant to the choreographer | Chad Block |
 | assistant to the director | Joan Suny |
 | associate director | William Hammerstein |
@@ -681,6 +1054,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Albert Alloy |
+| Scenic Design | Boris Aronson |
 | lighting designer | Al Alloy |
 | scenic designer | Boris Aronson |
 
@@ -688,6 +1064,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Associate Producer | Jones Harris |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| Press Representative | Bill Doll |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | associate producer | Jones Harris |
 | company manager | Vince McKnight |
@@ -700,6 +1082,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert McClure |
+| General Stage Manager | Bernard Gersten |
+| Stage Manager | May Muth |
 | assistant stage manager | Bob McClure |
 | general stage manager | Bernard Gersten |
 | stage manager | May Muth |
@@ -712,6 +1097,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Garson Kanin |
+| Coiffures | Michel Kazan |
+| Dance Arrangements | David Baker |
+| Head Copyist | Brick Fleagle |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Jule Styne |
+| Music Contractor | Morris Stonzek |
+| Production Supervisor | Neil C Hartley |
+| Theatre sound and acoustical facilities engineered | Richard H. Ranger |
 | assistant to miss sharaff | Florence Klotz |
 | assistant to mr. aronson | Ming Cho Lee |
 | assistant to mr. hartley | Robert Schear |
@@ -750,13 +1144,12 @@ Hubie Cram is "a loser endlessly scheming to win big." His long-suffering and pa
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

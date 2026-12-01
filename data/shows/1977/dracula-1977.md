@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-10-13"
   opening: "1977-10-20"
   closing: "1980-01-06"
 counts:
-  previews: null
+  previews: 5
   performances: 925
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,103 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "David Dukes"
+      person_id: "21685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Raul Julia"
+      person_id: "91450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jean LeClerc"
+      person_id: "pbp-jeanleclerc"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Walker"
+      person_id: "89464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Everett McGill"
+      person_id: "33071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard S. Levine"
+      person_id: "pbp-richardslevine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sam Tsoutsouvas"
+      person_id: "98221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Valerie Mahaffey"
+      person_id: "106613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lauren Thompson"
+      person_id: "65100"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Abraham Van Helsing; Butterworth; Dr. Seward; R. M. Renfield"
+      performer: "Louis Beachner"
+      person_id: "68994"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Dracula"
+      performer: "Baxter Harris"
+      person_id: "8697"
+      covers: null
+      start: null
+      end: null
+    - character: "Abraham Van Helsing; Dr. Seward; R. M. Renfield"
+      performer: "Charles Kindl"
+      person_id: "16567"
+      covers: null
+      start: null
+      end: null
+    - character: "Butterworth; Jonathan Harker"
+      performer: "Malcolm Stewart"
+      person_id: "71789"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Dennis Rosa"
+      person_id: "23076"
+    - department: "direction"
+      role: "Director"
       name: "Dennis Rosa"
       person_id: "23076"
     - department: "design"
@@ -131,10 +222,48 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gorey"
+      person_id: "27922"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edward Gorey"
+      person_id: "27922"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Men's Hair Styles"
+      name: "Tommy DeMaio"
+      person_id: "105720"
+    - department: "design"
+      role: "Make-Up Consultant"
+      name: "Robert O'Bradovich"
+      person_id: "94606"
   producers:
     - role: "producer"
       name: "John Wulp"
       person_id: "58865"
+    - role: "Producer"
+      name: "John Wulp"
+      person_id: "58865"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Victor Lurie"
+      person_id: "pbp-victorlurie"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Max Weitzenhoffer"
+      person_id: "77435"
   crew:
     - role: "stage manager"
       name: "Bill Dodds"
@@ -145,12 +274,49 @@ people:
     - role: "assistant stage manager"
       name: "Tandy Cronyn"
       person_id: "103034"
+    - role: "Production Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Assistant Stage Manager"
+      name: "Tandy Cronyn"
+      person_id: "103034"
   orchestra:
     - instrument: "assistant to mr. morgan"
       performer: "Robby Monk"
       person_id: "93655"
       chair: null
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephen Scott"
+      person_id: "pbp-stephenscott"
+      character: "Abraham Van Helsing"
+    - role: "Replacement Performer"
+      name: "Dalton Cathey"
+      person_id: "20565"
+      character: "Butterworth; Jonathan Harker"
+    - role: "Replacement Performer"
+      name: "Alan Coates"
+      person_id: "1784"
+      character: "Count Dracula"
+    - role: "Replacement Performer"
+      name: "Lloyd Battista"
+      person_id: "68212"
+      character: "Count Dracula"
+    - role: "Replacement Performer"
+      name: "Jack Betts"
+      person_id: "50080"
+      character: "Dr. Seward"
+    - role: "Replacement Performer"
+      name: "Betsy Beard"
+      person_id: "10377"
+      character: "Lucy Seward; Miss Wells"
+    - role: "Replacement Performer"
+      name: "Johanna Leister"
+      person_id: "56695"
+      character: "Lucy Seward; Miss Wells"
 box_office:
   source: null
   first_week: null
@@ -255,11 +421,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -297,7 +460,8 @@ The revised version of the play went on a national tour of the United States and
 | Field | Value |
 | --- | --- |
 | Opened | 1977-10-20 |
-| Previewed from | — |
+| Previewed from | 1977-10-13 |
+| Previews | 5 |
 | Closed | 1980-01-06 |
 | Performances | 925 |
 | Intermissions | 0 |
@@ -324,12 +488,38 @@ No pre-Broadway engagement recorded.
 | Lucy Seward | Ann Sachs |
 | Miss Wells | Gretchen Oehler |
 | R. M. Renfield | Richard Kavanaugh |
+| Unnamed role | Valerie Mahaffey |
+| Unnamed role | David Dukes |
+| Unnamed role | Everett McGill |
+| Unnamed role | Lauren Thompson |
+| Unnamed role | Peter Walker |
+| Unnamed role | Raul Julia |
+| Unnamed role | Sam Tsoutsouvas |
+| Unnamed role | Jean LeClerc |
+| Unnamed role | Richard S. Levine |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abraham Van Helsing; Butterworth; Dr. Seward; R. M. Renfield | Louis Beachner | Understudy/Swing |
+| Abraham Van Helsing; Dr. Seward; R. M. Renfield | Charles Kindl | Understudy/Swing |
+| Butterworth; Jonathan Harker | Malcolm Stewart | Understudy/Swing |
+| Count Dracula | Baxter Harris | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abraham Van Helsing | Stephen Scott | Replacement Performer |
+| Butterworth; Jonathan Harker | Dalton Cathey | Replacement Performer |
+| Count Dracula | Alan Coates | Replacement Performer |
+| Count Dracula | Lloyd Battista | Replacement Performer |
+| Dr. Seward | Jack Betts | Replacement Performer |
+| Lucy Seward; Miss Wells | Betsy Beard | Replacement Performer |
+| Lucy Seward; Miss Wells | Johanna Leister | Replacement Performer |
 
 ## Music
 
@@ -339,12 +529,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dennis Rosa |
 | director | Dennis Rosa |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edward Gorey |
+| Lighting Design | Roger Morgan |
+| Make-Up Consultant | Robert O'Bradovich |
+| Men's Hair Styles | Tommy DeMaio |
+| Scenic Design | Edward Gorey |
 | costume designer | Edward Gorey |
 | lighting designer | Roger Morgan |
 | make-up consultant | Robert O'Bradovich |
@@ -354,6 +550,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Casting | Terry Fay |
+| Company Manager | Susan Gustafson |
+| General Press Representative | Joshua Ellis, Milly Schoenbaum, Solters &amp; Roskin, Inc. |
+| Producer | Elizabeth I McCann, John Wulp, Jujamcyn Theaters, Max Weitzenhoffer, Nelle Nugent, Victor Lurie |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Terry Fay |
 | company manager | Susan Gustafson |
@@ -364,6 +565,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tandy Cronyn |
+| Production Stage Manager | Charles Kindl |
+| Stage Manager | William Dodds |
 | assistant stage manager | Tandy Cronyn |
 | production stage manager | Charles Kindl |
 | stage manager | Bill Dodds |
@@ -378,6 +582,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Effects | Peter Kunz |
+| Based On The World Famous Novel "Dracula" | Bram Stoker |
+| Bat Handler | Kim Herbert |
+| Costumes Supervisor | John David Ridge |
+| Dramatized | Hamilton Deane, John L Balderston |
+| Management Assistant | Veronica Claypool, Victoria Heslin |
+| Originally Conceived and Produced for the Nantucket Stage Company | John Wulp |
+| Photographer | Martha Swope |
+| Playbill Cover illustration | Edward Gorey |
+| Production Crew | Barry-Robert Molitch, Lynn Pecktal |
+| Production Supervisor | Ben Janney |
+| Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
+| Special Effects | Chic Silber |
 | adaptation | Hamilton Deane |
 | costumes supervisor | John David Ridge |
 | management assistant | Victoria Heslin |
@@ -415,14 +632,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

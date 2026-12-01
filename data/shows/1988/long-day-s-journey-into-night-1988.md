@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-06-11"
   opening: "1988-06-14"
   closing: "1988-07-23"
 counts:
-  previews: null
+  previews: 2
   performances: 28
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "James Tyrone"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "James Tyrone"
+      performer: "William Cain"
+      person_id: "110345"
+      covers: null
+      start: null
+      end: null
+    - character: "James Tyrone, Jr."
+      performer: "Jeff Hayenga"
+      person_id: "54182"
+      covers: null
+      start: null
+      end: null
+    - character: "Cathleen"
+      performer: "Louise Roberts"
+      person_id: "69599"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Director"
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
@@ -114,6 +143,30 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Alan Stieb"
+      person_id: "1939"
+    - department: "design"
+      role: "Original Sound Design"
+      name: "David Budries"
+      person_id: "21570"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (in association with)"
       name: "Elizabeth D White"
@@ -121,12 +174,35 @@ people:
     - role: "producer"
       name: "Ken Marsolais"
       person_id: "63194"
+    - role: "Producer"
+      name: "Ken Marsolais"
+      person_id: "63194"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "production stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jeff Hayenga"
+      person_id: "54182"
+      character: "Edmund Tyrone"
+    - role: "Replacement Performer"
+      name: "Patricia O’Connell"
+      person_id: "87078"
+      character: "Mary Cavan Tyrone"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1988-06-12"
@@ -190,11 +266,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -232,7 +305,8 @@ A Moon for the Misbegotten is a sequel to the play.
 | Field | Value |
 | --- | --- |
 | Opened | 1988-06-14 |
-| Previewed from | — |
+| Previewed from | 1988-06-11 |
+| Previews | 2 |
 | Closed | 1988-07-23 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -253,6 +327,7 @@ No pre-Broadway engagement recorded.
 | Edmund Tyrone | Campbell Scott |
 | James Tyrone | William Cain |
 | James Tyrone | Jason Robards |
+| James Tyrone | Jason Robards Jr. |
 | James Tyrone, Jr. | Jamey Sheridan |
 | James Tyrone, Jr. | Jeff Hayenga |
 | Mary Cavan Tyrone | Colleen Dewhurst |
@@ -261,7 +336,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cathleen | Louise Roberts | Understudy/Swing |
+| James Tyrone | William Cain | Understudy/Swing |
+| James Tyrone, Jr. | Jeff Hayenga | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edmund Tyrone | Jeff Hayenga | Replacement Performer |
+| Mary Cavan Tyrone | Patricia O’Connell | Replacement Performer |
 
 ## Music
 
@@ -271,12 +357,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Jennifer Tipton |
+| Original Sound Design | David Budries |
+| Scenic Design | Ben Edwards |
+| Sound Design | Alan Stieb |
+| Wig Design | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Ben Edwards |
@@ -287,6 +380,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | Barbara Carrellas |
+| Press Representative | Burnham Callaghan Associates, Owen Levy |
+| Producer | Alexander H Cohen, Ken Marsolais, The John F. Kennedy Center for the Performing Arts |
 | advertising | Inc. Attisano Levine |
 | casting | Meg Simon |
 | general manager | Barbara Carrellas |
@@ -298,6 +396,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Handy, Mitchell Erickson |
 | production stage manager | John Handy |
 
 ## Orchestra
@@ -308,6 +407,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Gabriella Cody |
+| Part of the first | New York International Festival of the Arts |
+| Photographer | Peter Cunningham |
+| Produced in Association with | Elizabeth D White, Irma Oestreicher, Richard Norton, Yale Repertory Theatre |
+| Technical Supervisor | Neil A Mazzella |
+| This production originally mounted by | Yale Repertory Theatre |
+| Writer | Eugene O'Neill |
 | dramaturg | Gabriella Cody |
 | playwright | Eugene O'Neill |
 | production photographer | Peter Cunningham |
@@ -353,14 +459,10 @@ Mary speaks of her frustration with their summer home, its impermanence and shab
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

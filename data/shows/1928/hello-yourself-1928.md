@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-30"
-  closing: null
+  closing: "1929-01-12"
 counts:
   previews: null
   performances: 87
@@ -22,7 +22,7 @@ venues:
     - name: "Casino Theatre"
       city: "New York"
       start: "1928-10-30"
-      end: null
+      end: "1929-01-12"
       note: null
   pre_broadway:
     flagged: false
@@ -527,6 +527,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Scotty\"; Ensemble"
+      performer: "\"Scotty\" Bates"
+      person_id: "25"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke; One of the Nimble Westleyans"
+      performer: "Walter Reddick"
+      person_id: "109272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nell; One of the Nimble Westleyans"
+      performer: "Betty Reddick"
+      person_id: "10782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Fred C. Buck, Jr."
+      person_id: "pbp-fredcbuckjr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -543,12 +571,24 @@ people:
       role: "music arranger"
       name: "Paul Mertz"
       person_id: "87843"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Martin"
+      person_id: "87816"
     - department: "direction"
       role: "director (staging)"
       name: "Clarke Silvernail"
       person_id: "18740"
     - department: "direction"
       role: "choreographer"
+      name: "Dave Gould"
+      person_id: "21406"
+    - department: "direction"
+      role: "Staging"
+      name: "Clarke Silvernail"
+      person_id: "18740"
+    - department: "direction"
+      role: "Choreographer"
       name: "Dave Gould"
       person_id: "21406"
     - department: "design"
@@ -559,8 +599,23 @@ people:
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jack L Lipshutz"
+      person_id: "50396"
   producers:
     - role: "producer"
+      name: "George Choos"
+      person_id: "38513"
+    - role: "Producer"
       name: "George Choos"
       person_id: "38513"
   crew: []
@@ -599,7 +654,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -629,12 +683,13 @@ sources:
 | --- | --- |
 | Opened | 1928-10-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-12 |
 | Performances | 87 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Casino Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -645,6 +700,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Big" Bertha | Helen Goodhue |
+| "Scotty"; Ensemble | "Scotty" Bates |
 | "Speed" Warren | Blaine Cordner |
 | "Tub" Washburn | Al Nord |
 | Bobby Short | Al Sexton |
@@ -652,6 +708,7 @@ No pre-Broadway engagement recorded.
 | Cicero | George Haggerty |
 | Dale Hartley | Ruth Sennott |
 | Duke | Walter Reddick |
+| Duke; One of the Nimble Westleyans | Walter Reddick |
 | Ensemble | Sue Hardy |
 | Ensemble | Sunny Young |
 | Ensemble | Vera Berg |
@@ -706,10 +763,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Patsy O'Day |
 | Ensemble | Paul Mertz |
 | Ensemble | Ruth Collins |
+| Ensemble | Fred C. Buck, Jr. |
 | Fred | Fred Waring |
 | Isabel Manning | Peggy Hoover |
 | Kate Stevens | Edythe Maye |
 | Mrs. McLauren | Lucy Monroe |
+| Nell; One of the Nimble Westleyans | Betty Reddick |
 | One of the Nimble Westleyans | Betty Reddick |
 | One of the Nimble Westleyans | Jimmy Ray |
 | Polly | Evelyn Nair |
@@ -722,10 +781,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Paul Martin |
 | lyricist | Leo Robin |
 | music arranger | Paul Mertz |
 | musical director | Paul Martin |
@@ -734,6 +798,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dave Gould |
+| Staging | Clarke Silvernail |
 | choreographer | Dave Gould |
 | director (staging) | Clarke Silvernail |
 
@@ -741,6 +807,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire, Jack L Lipshutz |
+| Scenic Design | P Dodd Ackerman |
 | costume designer | Jack L Lipshutz |
 | scenic designer | P Dodd Ackerman |
 
@@ -748,6 +816,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Choos |
 | producer | George Choos |
 
 ## Stage Crew
@@ -762,6 +831,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Walter De Leon |
+| Lyrics | Leo Robin |
+| Music | Richard Myers |
+| Music Arrangement | Maurice DePackh |
+| Music Arrangements | Frank W Hower, Fred C. Buck, Jr., Paul Mertz |
+| Production Supervisor | George Choos |
 | bookwriter | Walter De Leon |
 
 ## Box Office
@@ -782,7 +857,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

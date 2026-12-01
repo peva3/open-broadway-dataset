@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-03-27"
   opening: "1997-04-24"
   closing: "1997-06-28"
 counts:
@@ -282,7 +282,289 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Couple #39; Rita Racine"
+      performer: "Karen Ziemba"
+      person_id: "61855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Kelly; Couple #39"
+      performer: "Daniel McDonald"
+      person_id: "21004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #32; Shelby Stevens"
+      performer: "Debra Monk"
+      person_id: "22741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #26; Dora Foster"
+      performer: "Alison Bevan"
+      person_id: "3582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy Becker; Couple #17"
+      performer: "Joel Blum"
+      person_id: "56565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #25; Couple #4; Precious McGuire"
+      performer: "Kristin Chenoweth"
+      person_id: "64152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #32; Luke Adams"
+      performer: "John C Havens"
+      person_id: "57025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #4; Happy McGuire"
+      performer: "Jim Newman"
+      person_id: "55527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #26; Couple #29; Johnny Adel"
+      performer: "Timothy Warmen"
+      person_id: "105114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bette Becker; Couple #17"
+      performer: "Valerie Wright"
+      person_id: "106637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #14; Couple #54; Couple #55"
+      performer: "Brad Bradley"
+      person_id: "12560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #11; Couple #3; Couple #34; Mick's Pick"
+      performer: "Rosa Curry"
+      person_id: "95904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flying Dunlap; Couple #11; Couple #40; Couple #56"
+      performer: "Robert Fowler"
+      person_id: "94118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #40; Couple #41; Couple #44"
+      performer: "Ida Gilliams"
+      person_id: "48016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flying Dunlap; Couple #18; Couple #34; Couple #50"
+      performer: "Jack Hayes"
+      person_id: "50321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flying Dunlap; Couple #46"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #19; Couple #29; Couple #54; Mick's Pick"
+      performer: "Mary Illes"
+      person_id: "75895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flying Dunlap; Couple #3; Couple #41; Dr. Johnson"
+      performer: "John MacInnis"
+      person_id: "58035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #30; Couple #50"
+      performer: "Elizabeth Mills"
+      person_id: "29681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #25; Couple #46; Sonny"
+      performer: "Gregory Mitchell"
+      person_id: "41993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corky; Couple #19; Couple #51"
+      performer: "Casey Nicholaw"
+      person_id: "15244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #30; Couple #44; Preacher"
+      performer: "Adam Pelty"
+      person_id: "813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple #51; Couple #55; Mick's Pick"
+      performer: "Sarah Solie"
+      person_id: "98803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flying Dunlap; Couple #14; Couple #18; Couple #56"
+      performer: "Leigh Anne Wencker"
+      person_id: "65818"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rita Racine; Shelby Stevens"
+      performer: "Cady Huffman"
+      person_id: "13959"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Kelly; Mick Hamilton"
+      performer: "Brian Sutherland"
+      person_id: "12961"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Johnny Adel"
+      performer: "Julio Agustin"
+      person_id: "61312"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bette Becker"
+      performer: "Leslie Bell"
+      person_id: "66655"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Dora Foster"
+      performer: "Angelique Ilo"
+      person_id: "5016"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Happy McGuire"
+      performer: "Scott Taylor"
+      person_id: "99071"
+      covers: null
+      start: null
+      end: null
+    - character: "Mick Hamilton"
+      performer: "Timothy Warmen"
+      person_id: "105114"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Kelly"
+      performer: "Jim Newman"
+      person_id: "55527"
+      covers: null
+      start: null
+      end: null
+    - character: "Buddy Becker; Mr. Walker"
+      performer: "Brad Bradley"
+      person_id: "12560"
+      covers: null
+      start: null
+      end: null
+    - character: "Buddy Becker; Luke Adams"
+      performer: "Adam Pelty"
+      person_id: "813"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnny Adel"
+      performer: "Gregory Mitchell"
+      person_id: "41993"
+      covers: null
+      start: null
+      end: null
+    - character: "Luke Adams; Mr. Walker"
+      performer: "Casey Nicholaw"
+      person_id: "15244"
+      covers: null
+      start: null
+      end: null
+    - character: "Happy McGuire"
+      performer: "John MacInnis"
+      person_id: "58035"
+      covers: null
+      start: null
+      end: null
+    - character: "Rita Racine"
+      performer: "Valerie Wright"
+      person_id: "106637"
+      covers: null
+      start: null
+      end: null
+    - character: "Shelby Stevens"
+      performer: "Alison Bevan"
+      person_id: "3582"
+      covers: null
+      start: null
+      end: null
+    - character: "Precious McGuire"
+      performer: "Mary Illes"
+      person_id: "75895"
+      covers: null
+      start: null
+      end: null
+    - character: "Precious McGuire"
+      performer: "Sarah Solie"
+      person_id: "98803"
+      covers: null
+      start: null
+      end: null
+    - character: "Dora Foster"
+      performer: "Leigh Anne Wencker"
+      person_id: "65818"
+      covers: null
+      start: null
+      end: null
+    - character: "Bette Becker"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -310,6 +592,34 @@ people:
       role: "orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Conductor"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "David Loud"
+      person_id: "22008"
     - department: "direction"
       role: "associate choreographer"
       name: "Chris Peterson"
@@ -326,6 +636,22 @@ people:
       role: "choreographer"
       name: "Susan Stroman"
       person_id: "102201"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Chris Peterson"
+      person_id: "17758"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Unger"
+      person_id: "79246"
     - department: "design"
       role: "hair designer"
       name: "David Brian Brown"
@@ -362,6 +688,54 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Lynn Bowling"
+      person_id: "70412"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Amy Appleyard"
+      person_id: "4332"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Daniel Kuchar"
+      person_id: "20973"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jane Mancini"
+      person_id: "52672"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Marie Renee Foucher"
+      person_id: "73672"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -369,6 +743,12 @@ people:
     - role: "producer"
       name: "Roger Berlind"
       person_id: "95353"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Associate Producer"
+      name: "PACE Theatrical Group, Inc."
+      person_id: "pbp-pacetheatricalgroupinc"
   crew:
     - role: "production stage manager"
       name: "Beverley Randolph"
@@ -377,6 +757,15 @@ people:
       name: "Frank Lombardi"
       person_id: "35687"
     - role: "assistant stage manager"
+      name: "James Marr"
+      person_id: "51867"
+    - role: "Production Stage Manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "Stage Manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - role: "Assistant Stage Manager"
       name: "James Marr"
       person_id: "51867"
   orchestra:
@@ -428,7 +817,103 @@ people:
       performer: "William Shadel"
       person_id: "111482"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "James Moore"
+      person_id: "51931"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sasha Vselensky"
+      person_id: "98857"
+      chair: null
+    - instrument: "Bass"
+      performer: "Robert Renino"
+      person_id: "94725"
+      chair: null
+    - instrument: "Bass Trombone / Tuba"
+      performer: "Earl McIntyre"
+      person_id: "26416"
+      chair: null
+    - instrument: "Cello"
+      performer: "Jennifer Langham"
+      person_id: "54558"
+      chair: null
+    - instrument: "Drums"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Roger Wendt"
+      person_id: "95471"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Anita Miller"
+      person_id: "pbp-anitamiller"
+      chair: null
+    - instrument: "Guitar / Banjo"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Antony Geralis"
+      person_id: "6390"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Mark Sherman"
+      person_id: "74800"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Richard Kelley"
+      person_id: "pbp-richardkelley"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jeffrey Kievit"
+      person_id: "54311"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Christian Jaudes"
+      person_id: "17826"
+      chair: null
+    - instrument: "Viola / Violin"
+      performer: "Jill Jaffe"
+      person_id: "55387"
+      chair: null
+    - instrument: "Viola / Violin"
+      performer: "Susan Follari"
+      person_id: "102086"
+      chair: null
+    - instrument: "Violin"
+      performer: "Christopher Cardona"
+      person_id: "pbp-christophercardona"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "William Shadel"
+      person_id: "111482"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Andy Drelles"
+      person_id: "pbp-andydrelles"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Lawrence Feldman"
+      person_id: "65291"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Ken Berger"
+      person_id: "63137"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Brian O'Brien"
+      person_id: "12922"
+      character: "A Flying Dunlap; Couple #3; Couple #41; Dr. Johnson; Ensemble; Happy McGuire"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-03-30"
@@ -692,11 +1177,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -733,7 +1216,8 @@ Steel Pier is a musical written by the songwriting team of Kander and Ebb with a
 | Field | Value |
 | --- | --- |
 | Opened | 1997-04-24 |
-| Previewed from | — |
+| Previewed from | 1997-03-27 |
+| Previews | unknown |
 | Closed | 1997-06-28 |
 | Performances | 76 |
 | Intermissions | 1 |
@@ -750,21 +1234,45 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Flying Dunlap | JoAnn M Hunter |
+| A Flying Dunlap; Couple #11; Couple #40; Couple #56 | Robert Fowler |
+| A Flying Dunlap; Couple #14; Couple #18; Couple #56 | Leigh Anne Wencker |
+| A Flying Dunlap; Couple #18; Couple #34; Couple #50 | Jack Hayes |
+| A Flying Dunlap; Couple #3; Couple #41; Dr. Johnson | John MacInnis |
+| A Flying Dunlap; Couple #46 | JoAnn M Hunter |
 | Bette Becker | Valerie Wright |
+| Bette Becker; Couple #17 | Valerie Wright |
 | Bill Kelly | Brian Sutherland |
+| Bill Kelly; Couple #39 | Daniel McDonald |
+| Buddy Becker; Couple #17 | Joel Blum |
 | Corky | Casey Nicholaw |
+| Corky; Couple #19; Couple #51 | Casey Nicholaw |
 | Couple #11 | Robert Fowler |
+| Couple #11; Couple #3; Couple #34; Mick's Pick | Rosa Curry |
 | Couple #14 | Leigh Anne Wencker |
+| Couple #14; Couple #54; Couple #55 | Brad Bradley |
 | Couple #17 | Joel Blum |
 | Couple #18 | Jack Hayes |
+| Couple #19; Couple #29; Couple #54; Mick's Pick | Mary Illes |
+| Couple #25; Couple #46; Sonny | Gregory Mitchell |
+| Couple #25; Couple #4; Precious McGuire | Kristin Chenoweth |
+| Couple #26; Couple #29; Johnny Adel | Timothy Warmen |
+| Couple #26; Dora Foster | Alison Bevan |
 | Couple #29 | Timothy Warmen |
 | Couple #30 | Elizabeth Mills |
 | Couple #30 | Adam Pelty |
+| Couple #30; Couple #44; Preacher | Adam Pelty |
+| Couple #30; Couple #50 | Elizabeth Mills |
+| Couple #32; Luke Adams | John C Havens |
+| Couple #32; Shelby Stevens | Debra Monk |
 | Couple #34 | Rosa Curry |
 | Couple #39 | Daniel McDonald |
 | Couple #39 | Karen Ziemba |
+| Couple #39; Rita Racine | Karen Ziemba |
 | Couple #4 | Kristin Chenoweth |
 | Couple #40 | Ida Gilliams |
+| Couple #40; Couple #41; Couple #44 | Ida Gilliams |
+| Couple #4; Happy McGuire | Jim Newman |
+| Couple #51; Couple #55; Mick's Pick | Sarah Solie |
 | Couple #55 | Brad Bradley |
 | Couple #55 | Sarah Solie Shannon |
 | Couple #8 | Dana Lynn Mauro |
@@ -790,12 +1298,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bette Becker | JoAnn M Hunter | Understudy/Swing |
+| Bill Kelly | Jim Newman | Understudy/Swing |
+| Bill Kelly; Mick Hamilton | Brian Sutherland | Understudy/Swing |
+| Buddy Becker; Luke Adams | Adam Pelty | Understudy/Swing |
+| Buddy Becker; Mr. Walker | Brad Bradley | Understudy/Swing |
+| Dora Foster | Leigh Anne Wencker | Understudy/Swing |
+| Happy McGuire | John MacInnis | Understudy/Swing |
+| Johnny Adel | Gregory Mitchell | Understudy/Swing |
+| Luke Adams; Mr. Walker | Casey Nicholaw | Understudy/Swing |
+| Mick Hamilton | Timothy Warmen | Understudy/Swing |
+| Precious McGuire | Mary Illes | Understudy/Swing |
+| Precious McGuire | Sarah Solie | Understudy/Swing |
+| Rita Racine | Valerie Wright | Understudy/Swing |
+| Rita Racine; Shelby Stevens | Cady Huffman | Understudy/Swing |
+| Shelby Stevens | Alison Bevan | Understudy/Swing |
+| Swing; Bette Becker | Leslie Bell | Understudy/Swing |
+| Swing; Dora Foster | Angelique Ilo | Understudy/Swing |
+| Swing; Happy McGuire | Scott Taylor | Understudy/Swing |
+| Swing; Johnny Adel | Julio Agustin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Flying Dunlap; Couple #3; Couple #41; Dr. Johnson; Ensemble; Happy McGuire | Brian O'Brien | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | James Moore |
+| Associate Conductor | James Moore |
+| Conductor | David Loud |
+| Incidental Music Arrangements | Glen Kelly |
+| Musical Director | David Loud |
+| Orchestrations | Michael Gibson |
+| Vocal Arrangements | David Loud |
 | associate conductor | "i" James Moore |
 | composer | John Kander |
 | conductor | David Loud |
@@ -807,6 +1348,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Michael Unger |
+| Associate Choreographer | Chris Peterson |
+| Choreographer | Susan Stroman |
+| Director | Scott Ellis |
 | assistant director | Michael Unger |
 | associate choreographer | Chris Peterson |
 | choreographer | Susan Stroman |
@@ -816,6 +1361,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Martha Bromelmeier |
+| Assistant Scenic Designer | Daniel Kuchar, Jane Mancini, Larry Gruber |
+| Assistant Sound Designer | Marie Renee Foucher |
+| Associate Costume Designer | Lynn Bowling |
+| Associate Lighting Designer | Amy Appleyard |
+| Costume Design | William Ivey Long |
+| Hair Design | David Brian Brown |
+| Lighting Design | Peter Kaczorowski |
+| Projection Design | Wendall K Harrington |
+| Sound Design | Tony Meola |
 | assistant scenic designer | Jane Mancini |
 | assistant sound designer | Marie Renee Foucher |
 | associate costume designer | Martha Bromelmeier |
@@ -830,6 +1385,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | PACE Theatrical Group, Inc. |
+| Casting | Johnson Liff Associates |
+| Company Manager | Carl Pasbjerg |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | Aperture Public Relations |
+| Producer | Roger Berlind |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Craig Clare |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -843,6 +1405,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Marr |
+| Production Stage Manager | Beverley Randolph |
+| Stage Manager | Frank Lombardi |
 | assistant stage manager | James Marr |
 | production stage manager | Beverley Randolph |
 | stage manager | Frank Lombardi |
@@ -851,6 +1416,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Robert Renino |
+| Bass Trombone / Tuba | Earl McIntyre |
+| Cello | Jennifer Langham |
+| Drums | Bruce Doctor |
+| French Horn | Anita Miller, Roger Wendt |
+| Guitar / Banjo | Greg Utzig |
+| Keyboard | Antony Geralis, James Moore |
+| Percussion | Mark Sherman |
+| Tenor Trombone | Charles Gordon |
+| Trumpet | Christian Jaudes, Jeffrey Kievit, Richard Kelley |
+| Viola / Violin | Jill Jaffe, Susan Follari |
+| Violin | Christopher Cardona, Paul Woodiel, Sasha Vselensky |
+| Woodwind | Andy Drelles, Ken Berger, Lawrence Feldman, William Shadel |
 | bass | Robert Renino |
 | bass trombone / tuba | Earl McIntyre |
 | cello | Jennifer Langham |
@@ -868,6 +1446,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Angelique Ilo, Scott Taylor |
+| Book | David Thompson |
+| Conception | David Thompson, Scott Ellis, Susan Stroman |
+| Concert Master | Sasha Vselensky |
+| Dance Arrangements | Glen Kelly |
+| Dance Captain | Chris Peterson |
+| Dialect Coach | KC Ligon |
+| Lyrics | Fred Ebb |
+| Magic Consultant | Mike Makman |
+| Music | John Kander |
+| Music Copyist | Chelsea Music Services, Inc. |
+| Musical Coordinator | John Monaco |
+| Photographer | Carol Rosegg, Joan Marcus |
+| Promotions | Grey Entertainment, Inc. |
+| Setting Design | Tony Walton |
+| Special Effects Assistant | Elaine J McCarthy |
+| Synthesizer Programmer | Andrew Barrett |
 | assistant (to mr. kaczorowski) | Philip S Rosenberg |
 | assistant dance captain | Scott Taylor |
 | bookwriter | David Thompson |
@@ -935,12 +1530,9 @@ As the publicity stunt wedding approaches, Rita is drawn even closer to Bill. Du
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

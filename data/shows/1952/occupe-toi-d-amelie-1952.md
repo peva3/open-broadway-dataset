@@ -163,12 +163,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pochet"
+      performer: "Beauchamp"
+      person_id: "pbp-beauchamp"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jean Louis Barrault"
+      person_id: "53829"
+    - department: "direction"
+      role: "Director"
       name: "Jean Louis Barrault"
       person_id: "53829"
     - department: "design"
@@ -179,6 +190,14 @@ people:
       role: "costume designer"
       name: "Jean Denis Malclés"
       person_id: "53822"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Félix Labisse"
+      person_id: "37253"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jean Denis Malclés"
+      person_id: "53822"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -186,10 +205,22 @@ people:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
+      name: "Ministry of Foreign Affairs of the French Government"
+      person_id: "pbp-ministryofforeignaffairsofthefrenchgovernment"
   crew:
     - role: "production stage manager"
       name: "Carmen Capalbo"
       person_id: "14604"
+    - role: "Production Stage Manager"
+      name: "Carmen Capalbo"
+      person_id: "14604"
+    - role: "Stage Manager for Compagnie Madeleine Renaud / Jean-Louis Barrault"
+      name: "Roger Guttin"
+      person_id: "95390"
   orchestra: []
   replacements: []
 box_office:
@@ -260,6 +291,7 @@ Occupe-toi d'Amélie is a three-act farce by Georges Feydeau. It was first produ
 | --- | --- |
 | Opened | 1952-11-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-12-20 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -290,6 +322,7 @@ No pre-Broadway engagement recorded.
 | Mouilletu | Jean Louis Barrault |
 | Palmyre | Simone Matil |
 | Pochet | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Pochet | Beauchamp |
 | Valcreuse | Jean François Calvé |
 | Van Putzeboum | Charles Mahieu |
 | Virginie | Anne Geffe |
@@ -301,6 +334,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -309,12 +346,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jean Louis Barrault |
 | director | Jean Louis Barrault |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jean Denis Malclés |
+| Scenic Design | Félix Labisse |
 | costume designer | Jean Denis Malclés |
 | scenic designer | Félix Labisse |
 
@@ -322,6 +362,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward A Haas |
+| General Press Representative | Martin Feinstein |
+| Producer | Ministry of Foreign Affairs of the French Government, S Hurok |
 | company manager | Edward Haas |
 | general press representative | Martin Feinstein |
 | producer | S Hurok |
@@ -331,6 +374,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Carmen Capalbo |
+| Stage Manager for Compagnie Madeleine Renaud / Jean-Louis Barrault | Roger Guttin |
 | production stage manager | Carmen Capalbo |
 
 ## Orchestra
@@ -341,6 +386,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Administrator for Compagnie Madeleine Renaud / Jean-Louis Barrault | C. Leonard |
+| Elina Labourdette's coiffure | Jacques Fath |
+| Elina Labourdette\'s gowns | Jacques Fath |
+| Madeleine Renaud's coiffure | Caroline Reboux |
+| Madeleine Renaud's gowns | Christian Dior |
+| Produced Under the Auspices Of | L'Association Francaise D'Action Artistique |
+| Scenic Consultant | Wolfgang Roth |
+| Simone Valere's Gowns | Manguin |
+| Tour Manager | Marcel Karsenty |
+| Writer | Georges Feydeau |
 | scenic consultant | Wolfgang Roth |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1942-12-29"
-  closing: null
+  closing: "1943-01-02"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1942-12-29"
-      end: null
+      end: "1943-01-02"
       note: null
   pre_broadway:
     flagged: false
@@ -282,6 +282,160 @@ people:
       start: null
       end: null
       note: null
+    - character: "Radio Announcer; Willie Hammerstein"
+      performer: "John Briter"
+      person_id: "56969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob; Joseph Kelly"
+      performer: "Ronny Carver"
+      person_id: "95880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Jane Nulty"
+      performer: "Dorothy Dale"
+      person_id: "24979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dokes; Pisha Pasha; Yasha Kasha"
+      performer: "Maurice Dover"
+      person_id: "77133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Ura Hog"
+      performer: "Peggy Fisher"
+      person_id: "88553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Cantor"
+      performer: "Jackie Greene"
+      person_id: "50801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Little; Girl"
+      performer: "Harriet Greene"
+      person_id: "43536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Ima Hog"
+      performer: "Claire Harvey"
+      person_id: "18355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Rajah"
+      performer: "Iris Karyl"
+      person_id: "48617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Johnny Boston Beans"
+      performer: "Gordon King"
+      person_id: "41306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Chico Marx; Tony Zuccini"
+      performer: "Sal La Porta"
+      person_id: "97830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harpo Marx; Tommy Tatters"
+      performer: "George Lyons"
+      person_id: "39061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Vera Nulty"
+      performer: "Patricia Marshall"
+      person_id: "87043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Carl Dachshundt; Jack"
+      performer: "Don Marshall"
+      person_id: "24031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Zeppo Marx"
+      performer: "Eugene Martin"
+      person_id: "80682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biff Dugan; Boy; The Tough Kid"
+      performer: "Jack Matis"
+      person_id: "50471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Hazel Nulty"
+      performer: "Betty May Lee"
+      person_id: "10723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freshie Buttinsky; Girl"
+      performer: "Honey Murray"
+      person_id: "47204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Sassy Little"
+      performer: "Arlene Robinson"
+      person_id: "6582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy Fair; Girl"
+      performer: "Edith Russell"
+      person_id: "27182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy Williams; Maggie Grabenheimer; Mary"
+      performer: "Norma Shea"
+      person_id: "85335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Timberg; Patrick Levi"
+      performer: "Arnold Stang"
+      person_id: "6746"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -298,8 +452,23 @@ people:
       role: "director"
       name: "Herman Timberg"
       person_id: "46849"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Timberg"
+      person_id: "46849"
+    - department: "direction"
+      role: "Director"
+      name: "Dave Kramer"
+      person_id: "21414"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Eric Victor"
+      person_id: "31279"
   producers:
     - role: "producer"
+      name: "Dave Kramer"
+      person_id: "21414"
+    - role: "Producer"
       name: "Dave Kramer"
       person_id: "21414"
   crew: []
@@ -338,7 +507,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -368,12 +536,13 @@ sources:
 | --- | --- |
 | Opened | 1942-12-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1943-01-02 |
 | Performances | 4 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -384,12 +553,23 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ann Little | Harriet Greene |
+| Ann Little; Girl | Harriet Greene |
+| Biff Dugan; Boy; The Tough Kid | Jack Matis |
 | Bob | Ronny Carver |
+| Bob; Joseph Kelly | Ronny Carver |
 | Boy | Jack Matis |
 | Boy | Eugene Martin |
+| Boy; Carl Dachshundt; Jack | Don Marshall |
+| Boy; Chico Marx; Tony Zuccini | Sal La Porta |
+| Boy; Johnny Boston Beans | Gordon King |
+| Boy; Zeppo Marx | Eugene Martin |
 | Chico Marx | Sal La Porta |
 | Cuddles | Phyllis Baker |
+| Daisy Fair; Girl | Edith Russell |
+| Dokes; Pisha Pasha; Yasha Kasha | Maurice Dover |
 | Eddie Cantor | Jackie Green |
+| Eddie Cantor | Jackie Greene |
+| Freshie Buttinsky; Girl | Honey Murray |
 | George Jessel | Jackie Michaels |
 | Georgie Price | Buddy Simon |
 | Georgie Price | Buddy Swan |
@@ -398,20 +578,31 @@ No pre-Broadway engagement recorded.
 | Girl | Edith Russell |
 | Girl | Honey Murray |
 | Girl | Peggy Fisher |
+| Girl; Hazel Nulty | Betty May Lee |
+| Girl; Ima Hog | Claire Harvey |
+| Girl; Jane Nulty | Dorothy Dale |
+| Girl; Rajah | Iris Karyl |
+| Girl; Sassy Little | Arlene Robinson |
+| Girl; Ura Hog | Peggy Fisher |
+| Girl; Vera Nulty | Patricia Marshall |
 | Groucho Marx | Lou Dahlman |
 | Gus Edwards | Alan Lester |
 | Gus Edwards | Alan Ray |
 | Harpo Marx | George Lyons |
+| Harpo Marx; Tommy Tatters | George Lyons |
 | Hazel Nulty | Betty May Lee |
 | Herman Timberg | Fene Bayliss |
 | Herman Timberg | Arnold Stang |
+| Herman Timberg; Patrick Levi | Arnold Stang |
 | Hildegarde | Patricia Bright |
 | Jack | Don Marshall |
 | Johnny Boston Beans | Gordon King |
 | Judy Williams | Norma Shea |
+| Judy Williams; Maggie Grabenheimer; Mary | Norma Shea |
 | Lola Lane | Reni Rochelle |
 | Pisha Pasha | Maurice Dover |
 | Radio Announcer | John Briter |
+| Radio Announcer; Willie Hammerstein | John Briter |
 | Rajah | Iris Karyl |
 | Ray Bolger | Eric Victor |
 | Sassy Little | Arlene Robinson |
@@ -426,6 +617,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -436,6 +631,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Eric Victor |
+| Director | Dave Kramer, Herman Timberg |
 | choreographer | Eric Victor |
 | director | Herman Timberg |
 
@@ -447,6 +644,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dave Kramer |
 | producer | Dave Kramer |
 
 ## Stage Crew
@@ -461,6 +659,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Herman Timberg |
+| Lyrics | Herman Timberg |
+| Music | Leo Edwards |
 | bookwriter | Herman Timberg |
 
 ## Box Office
@@ -481,7 +682,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

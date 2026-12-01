@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-08-29"
-  closing: null
+  closing: "1934-12-15"
 counts:
   previews: null
   performances: 117
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1934-08-29"
-      end: null
+      end: "1934-12-15"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Second Bell Boy"
+      performer: "Pedro A Galvan"
+      person_id: "88426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Frederick Kaufman"
+      person_id: "36954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Bell Boy"
+      performer: "James C Lane"
+      person_id: "51284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Simpson"
+      performer: "Royal Dana Tracey"
+      person_id: "pbp-royaldanatracey"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,14 +199,25 @@ people:
       role: "director (staging)"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
     - role: "producer"
       name: "Inc. Abbott-Dunning"
       person_id: "531"
+    - role: "Producer"
+      name: "Abbott-Dunning Inc."
+      person_id: "pbp-abbottdunninginc"
   crew: []
   orchestra: []
   replacements: []
@@ -215,7 +254,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -237,7 +275,7 @@ sources:
 
 # Kill That Story
 
-*Original play · opened 29 August 1934 at the Booth Theatre (Broadway), New York*
+*Original play · opened 29 August 1934 at the Booth Theatre, New York*
 
 ## Run
 
@@ -245,12 +283,13 @@ sources:
 | --- | --- |
 | Opened | 1934-08-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-12-15 |
 | Performances | 117 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -265,6 +304,7 @@ No pre-Broadway engagement recorded.
 | Detective | George Carleton |
 | Duke Devlin | James Bell |
 | Emily | Joyce Arling |
+| First Bell Boy | James C Lane |
 | First Bell Boy | James Lane |
 | Frank Martin | Buford Armitage |
 | J. Goodington Cartwright | Thomas F Tracey |
@@ -275,16 +315,23 @@ No pre-Broadway engagement recorded.
 | Millicent | Eleanor Audley |
 | Mitzi Gray | Gloria Grafton |
 | Paul Simpson | Dana Tracey |
+| Paul Simpson | Royal Dana Tracey |
 | Sam Gersten | William Foran |
+| Second Bell Boy | Pedro A Galvan |
 | Second Bell Boy | Pedro Galvan |
 | Spike Taylor | Matt Briggs |
 | Waiter | Fred Kaufman |
+| Waiter | Frederick Kaufman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -294,18 +341,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Abbott-Dunning Inc. |
 | producer | Inc. Abbott-Dunning |
 
 ## Stage Crew
@@ -320,6 +370,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Madden, Philip Dunning |
 | playwright | Harry Madden |
 
 ## Box Office
@@ -340,7 +391,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

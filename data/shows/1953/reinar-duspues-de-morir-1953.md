@@ -205,6 +205,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Prince Don Pedro"
+      performer: "Alejandro Ulloa"
+      person_id: "2416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brito"
+      performer: "Miguel Garcia"
+      person_id: "79551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Alonso of Portugal"
+      performer: "Rafael Calvo"
+      person_id: "90937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dona Blanca"
+      performer: "Carmen Pradillo"
+      person_id: "14639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dona Ines de Castro"
+      performer: "Francisca Ferrandiz"
+      person_id: "35109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violante"
+      performer: "Pilar Olivar"
+      person_id: "90216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Egas Coello"
+      performer: "Pedro Gil"
+      person_id: "88435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alvar Gonzalez"
+      performer: "Enrique Cerro"
+      person_id: "31062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Constable"
+      performer: "Emilio Menendez"
+      person_id: "30658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nuno De Almeida"
+      performer: "José Poveda"
+      person_id: "60420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosario De La Torre"
+      person_id: "pbp-rosariodelatorre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Antonio Mora"
+      person_id: "pbp-antoniomora"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,16 +297,30 @@ people:
       role: "director (staging)"
       name: "Alejandro Ulloa"
       person_id: "2416"
+    - department: "direction"
+      role: "Staging"
+      name: "Alejandro Ulloa"
+      person_id: "2416"
     - department: "design"
       role: "scenic designer"
+      name: "Ramon Batlle"
+      person_id: "91241"
+    - department: "design"
+      role: "Scenic Design"
       name: "Ramon Batlle"
       person_id: "91241"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Spanish Theatre Repertory Company"
+      person_id: "pbp-spanishtheatrerepertorycompany"
   crew:
     - role: "stage manager"
+      name: "Pedro Cadiz"
+      person_id: "88429"
+    - role: "Stage Manager"
       name: "Pedro Cadiz"
       person_id: "88429"
   orchestra: []
@@ -288,6 +386,7 @@ sources:
 | --- | --- |
 | Opened | 1953-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-12-12 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -303,6 +402,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alvar Gonzalez | Enrique Cerro |
+| Brito | Miguel Garcia |
+| Dona Blanca | Carmen Pradillo |
+| Dona Ines de Castro | Francisca Ferrandiz |
+| Egas Coello | Pedro Gil |
+| King Alonso of Portugal | Rafael Calvo |
+| Nuno De Almeida | José Poveda |
 | Performer | Carmen Pradillo |
 | Performer | Alejandro Ulloa |
 | Performer | A Mendez |
@@ -328,12 +434,21 @@ No pre-Broadway engagement recorded.
 | Performer | Pedro Gil |
 | Performer | Pilar Olivar |
 | Performer | Rafael Calvo |
+| Performer | Antonio Mora |
+| Performer | Rosario De La Torre |
+| Prince Don Pedro | Alejandro Ulloa |
+| The Constable | Emilio Menendez |
+| Violante | Pilar Olivar |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -343,24 +458,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alejandro Ulloa |
 | director (staging) | Alejandro Ulloa |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ramon Batlle |
 | scenic designer | Ramon Batlle |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Spanish Theatre Repertory Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Pedro Cadiz |
 | stage manager | Pedro Cadiz |
 
 ## Orchestra
@@ -371,6 +490,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Guevara |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

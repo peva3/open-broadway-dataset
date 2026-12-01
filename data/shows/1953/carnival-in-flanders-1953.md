@@ -352,6 +352,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "3rd Officer; Dancer"
+      performer: "Jimmy Alex"
+      person_id: "55634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisa; Singer"
+      performer: "Jean Bradley"
+      person_id: "53448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mourning Woman"
+      performer: "Lorna Del Maestro"
+      person_id: "68682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mourning Woman"
+      performer: "Sandra Devlin"
+      person_id: "98476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine; Singer"
+      performer: "Undine Forrest"
+      person_id: "106426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Stokey Gray"
+      person_id: "101782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mourning Woman"
+      performer: "Julie Marlowe"
+      person_id: "61216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Officer; Dancer"
+      performer: "George Martin"
+      person_id: "39096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Officer"
+      performer: "Ray Mason"
+      person_id: "91576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orderly; Singer"
+      performer: "William Noble"
+      person_id: "111242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Citizen; Singer"
+      performer: "Wesley Swails"
+      person_id: "109760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Citizen; Singer"
+      performer: "Norman Weise"
+      person_id: "85518"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -376,6 +460,30 @@ people:
       role: "lyricist"
       name: "Johnny Burke"
       person_id: "58913"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Dance Music for \"Plundering of the Town\""
+      name: "Roger Adams"
+      person_id: "95337"
+    - department: "music"
+      role: "Dance Music for \"Carnival Ballet\""
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Dance Music for \"Spanish Dance\""
+      name: "Elie Siegmaster"
+      person_id: "29319"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Elie Siegmaster"
+      person_id: "29319"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "Helen Tamiris"
@@ -384,8 +492,20 @@ people:
       role: "director"
       name: "Preston Sturges"
       person_id: "90392"
+    - department: "direction"
+      role: "Director"
+      name: "Preston Sturges"
+      person_id: "90392"
     - department: "design"
       role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
@@ -395,6 +515,18 @@ people:
     - role: "producer (in association with)"
       name: "Van Heusen"
       person_id: "106672"
+    - role: "Producer"
+      name: "James Van+Heusen"
+      person_id: "52243"
+    - role: "Producer"
+      name: "Johnny Burke"
+      person_id: "58913"
+    - role: "Producer"
+      name: "Paula Stone"
+      person_id: "88184"
+    - role: "Producer"
+      name: "Michael Sloane"
+      person_id: "pbp-michaelsloane"
   crew:
     - role: "assistant stage manager"
       name: "Al Checco"
@@ -405,6 +537,15 @@ people:
     - role: "production stage manager"
       name: "Fred Hebert"
       person_id: "36442"
+    - role: "Production Stage Manager"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "Stage Manager"
+      name: "Dennis Murray"
+      person_id: "23058"
+    - role: "Assistant Stage Manager"
+      name: "Al Checco"
+      person_id: "1550"
   orchestra: []
   replacements: []
 box_office:
@@ -495,6 +636,7 @@ The musical is the source of the song "Here's That Rainy Day", which has become 
 | --- | --- |
 | Opened | 1953-09-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-09-12 |
 | Performances | 6 |
 | Intermissions | 1 |
@@ -510,7 +652,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Citizen; Singer | Wesley Swails |
+| 1st Officer | Ray Mason |
+| 2nd Citizen; Singer | Norman Weise |
 | 2nd Officer | George Martin |
+| 2nd Officer; Dancer | George Martin |
+| 3rd Officer; Dancer | Jimmy Alex |
 | Barber | Bobby Vail |
 | Butcher | Paul Lipson |
 | Butcher | Paul Lipson |
@@ -532,14 +679,21 @@ No pre-Broadway engagement recorded.
 | Dancer | Richard Reed |
 | Dancer | Ronnie Field |
 | Dancer | Sandra Devlin |
+| Dancer; Mourning Woman | Julie Marlowe |
+| Dancer; Mourning Woman | Lorna Del Maestro |
+| Dancer; Mourning Woman | Sandra Devlin |
 | First Officer | Ray Mason |
 | Innkeeper | Lee Goodman |
 | Jan Breughel | Kevin Scott |
 | Katherine | Undine Forrest |
+| Katherine; Singer | Undine Forrest |
 | Lisa | Jean Bradley |
+| Lisa; Singer | Jean Bradley |
 | Mayor | Roy Roberts |
 | Mourning Woman | Julie Marlowe |
+| Orderly; Singer | William Noble |
 | Singer | Stokeley Gray |
+| Singer | Stokey Gray |
 | Singer | Wesley Swails |
 | Singer | Bill Conlon |
 | Singer | William Noble |
@@ -563,10 +717,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance Music for "Carnival Ballet" | John Morris |
+| Dance Music for "Plundering of the Town" | Roger Adams |
+| Dance Music for "Spanish Dance" | Elie Siegmaster |
+| Music Orchestrations | Don Walker |
+| Musical Director | Harold Hastings |
+| Vocal Arrangements | Elie Siegmaster |
 | composer | James Van+Heusen |
 | dance music | Elie Siegmaster |
 | lyricist | Johnny Burke |
@@ -577,6 +741,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Preston Sturges |
 | choreographer | Helen Tamiris |
 | director | Preston Sturges |
 
@@ -584,12 +749,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Scenic Design | Oliver Smith |
 | costume designer | Lucinda Ballard |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Samuel H Schwartz |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein, Robert Ganshaw |
+| Producer | James Van+Heusen, Johnny Burke, Michael Sloane, Paula Stone |
 | general manager | Samuel H Schwartz |
 | press representative | Harvey B Sabinson |
 | producer | Paula Stone |
@@ -599,6 +769,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Al Checco |
+| Production Stage Manager | Fred Hebert |
+| Stage Manager | Dennis Murray |
 | assistant stage manager | Al Checco |
 | production stage manager | Fred Hebert |
 | stage manager | Dennis Murray |
@@ -611,6 +784,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Preston Sturges |
+| Carnical Ballet and Musical Numbers Staged | Helen Tamiris |
+| Head Copyist | Mathilde Pincus |
+| Lyrics | Johnny Burke |
+| Manager | Albert H Rosen |
+| Music | James Van+Heusen |
+| Orchestra Personnel Manager | Meyer Davis |
+| Source Material | Bernard Zimmer, Charles Spaak, Robert A. Stemmle |
 | assistant to miss ballard | Florence Klotz |
 | assistant to miss tamaris | George Martin |
 | bookwriter | Preston Sturges |

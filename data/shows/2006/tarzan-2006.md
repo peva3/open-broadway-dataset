@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-03-24"
   opening: "2006-05-10"
   closing: "2007-07-08"
 counts:
@@ -268,7 +268,188 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Kevin Massey"
+      person_id: "63671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Niki Scalera"
+      person_id: "84836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Evan"
+      person_id: "94069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dwayne Clark"
+      person_id: "25961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Porter"
+      performer: "Tim Jerome"
+      person_id: "pbp-timjerome"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Hollick"
+      person_id: "78773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donnie R Keshawarz"
+      person_id: "24497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dylan Riley Snyder"
+      person_id: "pbp-dylanrileysnyder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex Rutherford"
+      person_id: "2541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "J. Bradley Bowers"
+      person_id: "pbp-jbradleybowers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lena Hall"
+      person_id: "65940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marlyn Ortiz"
+      person_id: "74897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snipes; Ensemble"
+      performer: "Horace V Rogers"
+      person_id: "47304"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Kerchak; Professor Porter"
+      performer: "Darrin Baker"
+      person_id: "21337"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Veronica deSoyza"
+      person_id: "107048"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Tarzan; Mr. Clayton"
+      performer: "Joshua Kobak"
+      person_id: "60361"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Whitney Osentoski"
+      person_id: "109808"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Terk"
+      performer: "Nick Sanchez"
+      person_id: "84709"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Kala"
+      performer: "Natalie Silverlieb"
+      person_id: "83852"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "JD Aubrey Smith"
+      person_id: "49879"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rachel Stern"
+      person_id: "90879"
+      covers: null
+      start: null
+      end: null
+    - character: "Tarzan"
+      performer: "Kevin Massey"
+      person_id: "63671"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane Porter"
+      performer: "Lena Hall"
+      person_id: "65940"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane Porter"
+      performer: "Niki Scalera"
+      person_id: "84836"
+      covers: null
+      start: null
+      end: null
+    - character: "Kerchak; Mr. Clayton; Professor Porter"
+      performer: "Michael Hollick"
+      person_id: "78773"
+      covers: null
+      start: null
+      end: null
+    - character: "Kerchak"
+      performer: "Horace V Rogers"
+      person_id: "47304"
+      covers: null
+      start: null
+      end: null
+    - character: "Kala"
+      performer: "Kearran Giovanni"
+      person_id: "62930"
+      covers: null
+      start: null
+      end: null
+    - character: "Terk"
+      performer: "Dwayne Clark"
+      person_id: "25961"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -284,6 +465,26 @@ people:
       role: "lyricist"
       name: "Phil Collins"
       person_id: "89557"
+    - department: "music"
+      role: "Music Director"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - department: "music"
+      role: "Conductor"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ethan Popp"
+      person_id: "31920"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Paul Bogaev"
+      person_id: "87468"
     - department: "direction"
       role: "director"
       name: "Bob Crowley"
@@ -302,6 +503,26 @@ people:
       person_id: "78328"
     - department: "direction"
       role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Meryl Tankard"
+      person_id: "78328"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jeff Lee"
+      person_id: "54195"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Leonora Stapleton"
+      person_id: "66535"
+    - department: "direction"
+      role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
     - department: "design"
@@ -368,6 +589,70 @@ people:
       role: "associate lighting designer"
       name: "Yael Lubetzky"
       person_id: "112207"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "Scenic Design Associate"
+      name: "Rosalind Coombes"
+      person_id: "95974"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Mary Nemecek Peterson"
+      person_id: "76142"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Assistant Aerial Designer"
+      name: "Angela Phillips"
+      person_id: "4980"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jeremy Lee"
+      person_id: "54741"
   producers:
     - role: "associate producer"
       name: "Marshall B Purdy"
@@ -378,6 +663,15 @@ people:
     - role: "producer and president, disney theatrical group"
       name: "Thomas Schumacher"
       person_id: "104746"
+    - role: "Music Producer"
+      name: "Paul Bogaev"
+      person_id: "87468"
+    - role: "Producer"
+      name: "Disney Theatrical Productions"
+      person_id: "23644"
+    - role: "Associate Producer"
+      name: "Marshall B Purdy"
+      person_id: "74969"
   crew:
     - role: "assistant stage manager"
       name: "Allison A Lee"
@@ -385,6 +679,30 @@ people:
     - role: "stage manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Production Stage Manager"
+      name: "Clifford Schwartz"
+      person_id: "19112"
+    - role: "Stage Manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - role: "Assistant Stage Manager"
+      name: "Julia P Jones"
+      person_id: "61008"
+    - role: "Assistant Stage Manager"
+      name: "Tanya Gillette"
+      person_id: "pbp-tanyagillette"
+    - role: "Assistant Stage Manager"
+      name: "Robert M Armitage"
+      person_id: "94464"
+    - role: "Production Stage Manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - role: "Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Assistant Stage Manager"
+      name: "Allison A Lee"
+      person_id: "3856"
   orchestra:
     - instrument: "flutes"
       performer: "Anders Bostrom"
@@ -438,7 +756,151 @@ people:
       performer: "Theresa MacDonnell"
       person_id: "104246"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 1"
+      performer: "Jim Abbott"
+      person_id: "55429"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Ethan Popp"
+      person_id: "31920"
+      chair: null
+    - instrument: "Bass"
+      performer: "Hugh Mason"
+      person_id: "47706"
+      chair: null
+    - instrument: "Cello"
+      performer: "Jeanne LeBlanc"
+      person_id: "54000"
+      chair: null
+    - instrument: "Drums"
+      performer: "Gary Seligson"
+      person_id: "37764"
+      chair: null
+    - instrument: "Flutes"
+      performer: "Anders Bostrom"
+      person_id: "4500"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Theresa MacDonnell"
+      person_id: "104246"
+      chair: null
+    - instrument: "Guitar"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Martyn Axe"
+      person_id: "75434"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Roger Squitero"
+      person_id: "95465"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Javier Diaz"
+      person_id: "53220"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Eidem"
+      person_id: "13161"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Veronica deSoyza"
+      person_id: "107048"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gregory Haney"
+      person_id: "41975"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kepani Salgado-Ramos"
+      person_id: "pbp-kepanisalgadoramos"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lena Hall"
+      person_id: "65940"
+      character: "Ensemble; Jane Porter"
+    - role: "Replacement Performer"
+      name: "Andrea Dora"
+      person_id: "4573"
+      character: "Ensemble; Kala"
+    - role: "Replacement Performer"
+      name: "Andy Pellick"
+      person_id: "4893"
+      character: "Ensemble; Moth Specialty"
+    - role: "Replacement Performer"
+      name: "Jonathan Johnson"
+      person_id: "pbp-jonathanjohnson"
+      character: "Ensemble; Moth Specialty"
+    - role: "Replacement Performer"
+      name: "Ven Daniel"
+      person_id: "pbp-vendaniel"
+      character: "Ensemble; Moth Specialty; Swing"
+    - role: "Replacement Performer"
+      name: "Michael Hollick"
+      person_id: "78773"
+      character: "Ensemble; Mr. Clayton"
+    - role: "Replacement Performer"
+      name: "Alayna Gallo"
+      person_id: "pbp-alaynagallo"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Kevin Massey"
+      person_id: "63671"
+      character: "Ensemble; Swing; Tarzan"
+    - role: "Replacement Performer"
+      name: "Nicholas Rodriguez"
+      person_id: "pbp-nicholasrodriguez"
+      character: "Ensemble; Tarzan"
+    - role: "Replacement Performer"
+      name: "Dwayne Clark"
+      person_id: "25961"
+      character: "Ensemble; Terk"
+    - role: "Replacement Performer"
+      name: "Natalie Silverlieb"
+      person_id: "83852"
+      character: "Jane Porter"
+    - role: "Replacement Performer"
+      name: "Christopher Carl"
+      person_id: "pbp-christophercarl"
+      character: "Kerchak; Mr. Clayton; Professor Porter"
+    - role: "Replacement Performer"
+      name: "Horace V Rogers"
+      person_id: "47304"
+      character: "Lead Song of Man Vocals"
+    - role: "Replacement Performer"
+      name: "Angela Phillips"
+      person_id: "4980"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jeslyn Kelly"
+      person_id: "55065"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Marlyn Ortiz"
+      person_id: "74897"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michael James Scott"
+      person_id: "78809"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Allison Thomas Lee"
+      person_id: "pbp-allisonthomaslee"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kara Madrid"
+      person_id: "61743"
+      character: "Waterfall Ribbon Dancer"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-03-26"
@@ -822,11 +1284,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -864,7 +1324,8 @@ The original Broadway production opened in 2006, directed and designed by Bob Cr
 | Field | Value |
 | --- | --- |
 | Opened | 2006-05-10 |
-| Previewed from | — |
+| Previewed from | 2006-03-24 |
+| Previews | unknown |
 | Closed | 2007-07-08 |
 | Performances | 486 |
 | Intermissions | 1 |
@@ -890,8 +1351,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kara Madrid |
 | Ensemble | Kearran Giovanni |
 | Ensemble | Kevin Massey |
+| Ensemble | Lena Hall |
 | Ensemble | Marcus Bellamy |
 | Ensemble | Marlyn Oritz |
+| Ensemble | Marlyn Ortiz |
 | Ensemble | Michael Hollick |
 | Ensemble | Niki Scalera |
 | Ensemble | Rika Okamoto |
@@ -910,8 +1373,19 @@ No pre-Broadway engagement recorded.
 | Performer | Nick Sanchez |
 | Performer | Rachel Stern |
 | Professor Porter | Timothy Jerome |
+| Professor Porter | Tim Jerome |
+| Snipes; Ensemble | Horace V Rogers |
 | Tarzan | Josh Strickland |
 | Terk | Chester Gregory |
+| Unnamed role | Donnie R Keshawarz |
+| Unnamed role | Alex Rutherford |
+| Unnamed role | Dwayne Clark |
+| Unnamed role | Kevin Massey |
+| Unnamed role | Michael Hollick |
+| Unnamed role | Niki Scalera |
+| Unnamed role | Robert Evan |
+| Unnamed role | Dylan Riley Snyder |
+| Unnamed role | J. Bradley Bowers |
 | Young Tarzan | Daniel Manche |
 | Young Tarzan | Alex Rutherford |
 
@@ -919,12 +1393,60 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jane Porter | Lena Hall | Understudy/Swing |
+| Jane Porter | Niki Scalera | Understudy/Swing |
+| Kala | Kearran Giovanni | Understudy/Swing |
+| Kerchak | Horace V Rogers | Understudy/Swing |
+| Kerchak; Mr. Clayton; Professor Porter | Michael Hollick | Understudy/Swing |
+| Kerchak; Professor Porter | Darrin Baker | Understudy/Swing |
+| Swing | Veronica deSoyza | Understudy/Swing |
+| Swing | Whitney Osentoski | Understudy/Swing |
+| Swing | JD Aubrey Smith | Understudy/Swing |
+| Swing | Rachel Stern | Understudy/Swing |
+| Swing; Kala | Natalie Silverlieb | Understudy/Swing |
+| Swing; Tarzan; Mr. Clayton | Joshua Kobak | Understudy/Swing |
+| Swing; Terk | Nick Sanchez | Understudy/Swing |
+| Tarzan | Kevin Massey | Understudy/Swing |
+| Terk | Dwayne Clark | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Veronica deSoyza | Replacement Performer |
+| Ensemble | Gregory Haney | Replacement Performer |
+| Ensemble | Kepani Salgado-Ramos | Replacement Performer |
+| Ensemble; Jane Porter | Lena Hall | Replacement Performer |
+| Ensemble; Kala | Andrea Dora | Replacement Performer |
+| Ensemble; Moth Specialty | Andy Pellick | Replacement Performer |
+| Ensemble; Moth Specialty | Jonathan Johnson | Replacement Performer |
+| Ensemble; Moth Specialty; Swing | Ven Daniel | Replacement Performer |
+| Ensemble; Mr. Clayton | Michael Hollick | Replacement Performer |
+| Ensemble; Swing | Alayna Gallo | Replacement Performer |
+| Ensemble; Swing; Tarzan | Kevin Massey | Replacement Performer |
+| Ensemble; Tarzan | Nicholas Rodriguez | Replacement Performer |
+| Ensemble; Terk | Dwayne Clark | Replacement Performer |
+| Jane Porter | Natalie Silverlieb | Replacement Performer |
+| Kerchak; Mr. Clayton; Professor Porter | Christopher Carl | Replacement Performer |
+| Lead Song of Man Vocals | Horace V Rogers | Replacement Performer |
+| Swing | Angela Phillips | Replacement Performer |
+| Swing | Jeslyn Kelly | Replacement Performer |
+| Swing | Marlyn Ortiz | Replacement Performer |
+| Swing | Michael James Scott | Replacement Performer |
+| Swing | Allison Thomas Lee | Replacement Performer |
+| Waterfall Ribbon Dancer | Kara Madrid | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Ethan Popp |
+| Conductor | Jim Abbott |
+| Music Director | Jim Abbott |
+| Orchestrator | Doug Besterman |
+| Vocal Arrangements | Paul Bogaev |
 | conductor | Jim Abbott |
 | lyricist | Phil Collins |
 | orchestrator | Doug Besterman |
@@ -933,6 +1455,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Leonora Stapleton |
+| Associate Director | Jeff Lee |
+| Choreographer | Meryl Tankard |
+| Director | Bob Crowley |
+| Fight Director | Rick Sordelet |
 | assistant choreographer | Leonora Stapleton |
 | associate director | Jeff Lee |
 | choreographer | Meryl Tankard |
@@ -943,6 +1470,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Aerial Designer | Angela Phillips |
+| Assistant Costume Designer | Daryl A Stone |
+| Assistant Lighting Designer | Aaron Spivey |
+| Assistant Scenic Designer | Frank McCullough |
+| Assistant Sound Designer | Jeremy Lee |
+| Associate Costume Designer | Mary Nemecek Peterson |
+| Associate Lighting Designer | Yael Lubetzky |
+| Associate Scenic Designer | Brian Webb |
+| Associate Sound Designer | David Patridge |
+| Costume Design | Bob Crowley |
+| Hair Design | David Brian Brown |
+| Lighting Design | Natasha Katz |
+| Make-Up Design | Naomi Donne |
+| Scenic Design | Bob Crowley |
+| Scenic Design Associate | Rosalind Coombes |
+| Sound Design | John Shivers |
 | aerial designer | Pichón Baldinu |
 | assistant aerial designer | Angela Phillips |
 | assistant costume designer | Daryl Stone |
@@ -964,6 +1507,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Eduardo Castro |
+| Associate Producer | Marshall B Purdy |
+| Casting | Bernard Telsey |
+| Company Manager | Randy Meyer |
+| General Press Representative | Aperture Public Relations |
+| Music Producer | Paul Bogaev |
+| Press Assistant | Matt Ross |
+| Press Representative | Chris Boneau, Jim Byk, Juliana Hannett, Matt Polk |
+| Producer | Disney Theatrical Productions |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Eduardo Castro |
 | associate producer | Marshall B Purdy |
@@ -977,6 +1530,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Allison A Lee, Julia P Jones, Robert M Armitage, Tanya Gillette |
+| Production Stage Manager | Clifford Schwartz, Frank Lombardi |
+| Stage Manager | Frank Lombardi, Kenneth J McGee |
 | assistant stage manager | Allison A Lee |
 | stage manager | Kenneth J McGee |
 
@@ -984,6 +1540,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Hugh Mason |
+| Cello | Jeanne LeBlanc |
+| Drums | Gary Seligson |
+| Flutes | Anders Bostrom |
+| French Horn | Theresa MacDonnell |
+| Guitar | JJ McGeehan |
+| Keyboard 1 | Jim Abbott |
+| Keyboard 2 | Ethan Popp |
+| Keyboard 3 | Martyn Axe |
+| Percussion | Javier Diaz, Roger Squitero |
+| Reeds | Charles Pillow |
+| Trombone | Bruce Eidem |
+| Trumpet | Tony Kadleck |
 | bass | Hugh Mason |
 | cello | Jeanne LeBlanc |
 | drums | Gary Seligson |
@@ -1002,6 +1571,29 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Aerial Design | Pichón Baldinu |
+| Assistant Dance Captain | Stefan Raulston |
+| Atmospheric Effects | Chic Silber |
+| Based on the Disney film <i>Tarzan</i> Directed by | Chris Buck, Kevin Lima |
+| Based on the Disney film <i>Tarzan</i> Screenplay by | Bob Tzudiker, Noni White, Tab Murphy |
+| Based on the Novel by | Edgar Rice Burroughs |
+| Book | David Henry Hwang |
+| Dance Arrangements | Jim Abbott |
+| Dance Captain | Marlyn Ortiz |
+| Dialogue & Vocal Coach | Deborah Hecht |
+| Disney Theatrical Productions President | Thomas Schumacher |
+| Fight Captain | Stefan Raulston |
+| Lyrics | Phil Collins |
+| Music | Phil Collins |
+| Music Coordinator | Michael Keller |
+| Music Copyist | Anixter Rice Music Services |
+| Production Photography | Joan Marcus |
+| Production Supervisor | Clifford Schwartz |
+| Project Manager | Lizbeth Cone |
+| Soundscape | Lon Bender |
+| Special Creatures | Ivo Coveney |
+| Synthesizer Programmer | Andrew Barrett |
+| Technical Supervisor | Tom Shane Bussey |
 | assistant dance captain | Stefan Raulston |
 | automated lighting programmer | Aland Henderson |
 | bookwriter | David Henry Hwang |
@@ -1064,12 +1656,9 @@ Tarzan approaches Jane and Porter, announcing his intention to leave the jungle 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

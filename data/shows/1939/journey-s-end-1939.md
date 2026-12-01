@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Private Mason"
+      performer: "Victor R Beecroft"
+      person_id: "107221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Stanhope; Captain Stanhope"
+      performer: "Colin Keith Johnston"
+      person_id: "19324"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,11 +136,22 @@ people:
       role: "director (staging)"
       name: "Leonard Sillman"
       person_id: "66451"
+    - department: "direction"
+      role: "Staging"
+      name: "Leonard Sillman"
+      person_id: "66451"
     - department: "design"
       role: "scenic designer"
       name: "Lemuel Ayers"
       person_id: "65915"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+  producers:
+    - role: "Producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
   crew: []
   orchestra: []
   replacements: []
@@ -200,6 +225,7 @@ The play was first performed at the Apollo Theatre in London by the Incorporated
 | --- | --- |
 | Opened | 1939-09-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-09-30 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -221,11 +247,13 @@ No pre-Broadway engagement recorded.
 | Bert | Houseley Stevens |
 | Captain Hardy | Hugh Rennie |
 | Captain Stanhope | Colin Keith Johnston |
+| Captain Stanhope; Captain Stanhope | Colin Keith Johnston |
 | Colonel | Richard Temple |
 | German Soldier | Everett Ripley |
 | Lieut. Osborne | Reginald Mason |
 | Private Broughton | Philip Huston |
 | Private Mason | Victor Beecroft |
+| Private Mason | Victor R Beecroft |
 | Sergeant Major | Ralph Sumpter |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -233,6 +261,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -242,17 +274,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leonard Sillman |
 | director (staging) | Leonard Sillman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Leonard Sillman |
 
 ## Stage Crew
 
@@ -266,6 +302,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | R C Sherriff |
 | playwright | R C Sherriff |
 
 ## Box Office

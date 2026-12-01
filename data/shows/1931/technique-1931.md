@@ -107,6 +107,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tom Faulkner"
+      performer: "Philip Ober"
+      person_id: "89808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Taxi Durante"
+      performer: "Paul R. B. Pierson"
+      person_id: "pbp-paulrbpierson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,8 +129,19 @@ people:
       role: "director"
       name: "H Tilden Swan"
       person_id: "42737"
+    - department: "direction"
+      role: "Director"
+      name: "Parker Fennelly"
+      person_id: "86735"
+    - department: "direction"
+      role: "Director"
+      name: "H Tilden Swan"
+      person_id: "42737"
   producers:
     - role: "producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
       name: "Walter Hartwig"
       person_id: "109098"
   crew: []
@@ -184,6 +209,7 @@ sources:
 | --- | --- |
 | Opened | 1931-05-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-05-14 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -209,13 +235,19 @@ No pre-Broadway engagement recorded.
 | Nancy Faulkner | Beulah Koelsch |
 | Philip Thayer | James W Chapman |
 | Taxi Durante | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Taxi Durante | Paul R. B. Pierson |
 | Tom Faulkner | Philip N Ober |
+| Tom Faulkner | Philip Ober |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -225,6 +257,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | H Tilden Swan, Parker Fennelly |
 | director | H Tilden Swan |
 
 ## Design
@@ -235,6 +268,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 
 ## Stage Crew
@@ -249,6 +283,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eunice Burton Armstrong, Henry Stillman |
 | playwright | Henry Stillman |
 
 ## Box Office

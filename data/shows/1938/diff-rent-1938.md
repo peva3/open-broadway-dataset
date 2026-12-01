@@ -94,10 +94,28 @@ people:
       role: "costume designer"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Charles Hopkins"
       person_id: "16485"
+    - role: "Producer"
+      name: "Charles Hopkins"
+      person_id: "82668"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -172,6 +190,7 @@ A second production ran on Broadway in 1938.
 | --- | --- |
 | Opened | 1938-01-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-02-12 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -202,6 +221,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,12 +237,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ben Edwards |
+| Lighting Design | Feder |
+| Scenic Design | Ben Edwards |
 | costume designer | Ben Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Hopkins, Federal Theatre Project of The WPA |
 | producer | Charles Hopkins |
 
 ## Stage Crew
@@ -234,6 +261,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office

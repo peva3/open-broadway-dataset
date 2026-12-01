@@ -38,14 +38,25 @@ people:
       role: "composer (incidental music)"
       name: "Clair Leonard"
       person_id: "18314"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Clair Leonard"
+      person_id: "18314"
     - department: "direction"
       role: "director"
+      name: "Alfred Kreymborg"
+      person_id: "2992"
+    - department: "direction"
+      role: "Director"
       name: "Alfred Kreymborg"
       person_id: "2992"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Poetic Division of the WPA Federal Theatre Project"
+      person_id: "pbp-poeticdivisionofthewpafederaltheatreproject"
   crew: []
   orchestra: []
   replacements: []
@@ -113,6 +124,7 @@ sources:
 | --- | --- |
 | Opened | 1936-05-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1936-06-06 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -132,16 +144,22 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Clair Leonard |
 | composer (incidental music) | Clair Leonard |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred Kreymborg |
 | director | Alfred Kreymborg |
 
 ## Design
@@ -152,6 +170,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Poetic Division of the WPA Federal Theatre Project |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -166,6 +185,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | W H Auden |
 | playwright | W H Auden |
 
 ## Box Office

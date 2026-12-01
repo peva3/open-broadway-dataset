@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-04-05"
   opening: "1980-04-30"
   closing: "1982-05-16"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1980-04-30"
       end: "1982-05-16"
@@ -198,7 +198,164 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Mike Burstyn"
+      person_id: "79574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Orlando"
+      person_id: "pbp-tonyorlando"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Catherine Cox"
+      person_id: "15349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "SuEllen Estey"
+      person_id: "101894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Deborah Reagan"
+      person_id: "pbp-deborahreagan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Plate Balancer; Pre-Show Entertainer"
+      performer: "Catherine Carr"
+      person_id: "15334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Thumb"
+      performer: "Leonard Crofoot"
+      person_id: "66361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chester Lyman; Humbert Morrissey"
+      performer: "Terrence Mann"
+      person_id: "103492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pre-Show Entertainer; Wilton"
+      performer: "Bruce Robertson"
+      person_id: "13238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baton Twirler; Mrs. Sherwood Stratton"
+      performer: "Sophie Hayden"
+      person_id: "100609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pre-Show Entertainer; White-Faced Clown"
+      performer: "Andy Teirstein"
+      person_id: "4910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amos Scudder; Edgar Templeton"
+      performer: "Kelly Walters"
+      person_id: "63112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James A. Bailey; Julius Goldschmidt; Ringmaster"
+      performer: "William C Witter"
+      person_id: "110342"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Phineas Taylor Barnum"
+      performer: "Harvey Evans"
+      person_id: "44563"
+      covers: null
+      start: null
+      end: null
+    - character: "Chairy Barnum; Jenny Lind"
+      performer: "SuEllen Estey"
+      person_id: "101894"
+      covers: null
+      start: null
+      end: null
+    - character: "Chester Lyman"
+      performer: "Bruce Robertson"
+      person_id: "13238"
+      covers: null
+      start: null
+      end: null
+    - character: "Sherwood Stratton"
+      performer: "Terrence Mann"
+      person_id: "103492"
+      covers: null
+      start: null
+      end: null
+    - character: "Humbert Morrissey; Julius Goldschmidt; Ringmaster"
+      performer: "Dirk Lumbard"
+      person_id: "23641"
+      covers: null
+      start: null
+      end: null
+    - character: "Joice Heth"
+      performer: "Mary Testa"
+      person_id: "76296"
+      covers: null
+      start: null
+      end: null
+    - character: "Amos Scudder; Edgar Templeton"
+      performer: "Leonard Crofoot"
+      person_id: "66361"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Sherwood Stratton; Susan B. Anthony"
+      performer: "Barbara Nadel"
+      person_id: "8336"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Thumb"
+      performer: "Edward T Jacobs"
+      person_id: "28330"
+      covers: null
+      start: null
+      end: null
+    - character: "Wilton"
+      performer: "Kelly Walters"
+      person_id: "63112"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Bradley Steven Fields"
+      person_id: "12621"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -222,6 +379,22 @@ people:
       role: "musical director"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Musical Director"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jeremy Stone"
+      person_id: "54757"
     - department: "direction"
       role: "director"
       name: "Joe Layton"
@@ -230,6 +403,14 @@ people:
       role: "assistant to the director"
       name: "John Mineo"
       person_id: "58173"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Joe Layton"
+      person_id: "56380"
     - department: "design"
       role: "lighting designer"
       name: "Craig Miller"
@@ -250,11 +431,43 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer (in association with)"
       name: "Irvin Feld"
       person_id: "48705"
     - role: "producer"
+      name: "Lois F Rosenfield"
+      person_id: "68320"
+    - role: "Producer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - role: "Producer"
+      name: "Judy Gordon"
+      person_id: "60786"
+    - role: "Producer"
+      name: "Maurice Rosenfield"
+      person_id: "77215"
+    - role: "Producer"
       name: "Lois F Rosenfield"
       person_id: "68320"
   crew:
@@ -264,8 +477,78 @@ people:
     - role: "assistant stage manager"
       name: "Michael Mann"
       person_id: "78934"
+    - role: "Stage Manager"
+      name: "Marc Schlackman"
+      person_id: "72054"
+    - role: "Assistant Stage Manager"
+      name: "Michael Mann"
+      person_id: "78934"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Steven Michael Harris"
+      person_id: "101690"
+      character: "Amos Scudder"
+    - role: "Replacement Performer"
+      name: "Sophie Hayden"
+      person_id: "100609"
+      character: "Chairy Barnum; Jenny Lind"
+    - role: "Replacement Performer"
+      name: "R. J. Lewis"
+      person_id: "pbp-rjlewis"
+      character: "Chester Lyman; Humbert Morrissey; Pre-Show Entertainer; Sherwood Stratton"
+    - role: "Replacement Performer"
+      name: "Fred Garbo Garver"
+      person_id: "pbp-fredgarbogarver"
+      character: "Chief Bricklayer; Pre-Show Entertainer; Tom Thumb"
+    - role: "Replacement Performer"
+      name: "Navarre Matlovsky"
+      person_id: "83993"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Colleen Flynn"
+      person_id: "pbp-colleenflynn"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Fred Feldt"
+      person_id: "pbp-fredfeldt"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bruce Robertson"
+      person_id: "13238"
+      character: "Humbert Morrissey"
+    - role: "Replacement Performer"
+      name: "SuEllen Estey"
+      person_id: "101894"
+      character: "Jenny Lind"
+    - role: "Replacement Performer"
+      name: "Lillias White"
+      person_id: "67599"
+      character: "Joice Heth"
+    - role: "Replacement Performer"
+      name: "Terrence Mann"
+      person_id: "103492"
+      character: "Phineas Taylor Barnum"
+    - role: "Replacement Performer"
+      name: "Jess Richards"
+      person_id: "55086"
+      character: "Phineas Taylor Barnum"
+    - role: "Replacement Performer"
+      name: "Barbara Nadel"
+      person_id: "8336"
+      character: "Pre-Show Entertainer"
+    - role: "Replacement Performer"
+      name: "Dirk Lumbard"
+      person_id: "23641"
+      character: "Pre-Show Entertainer; Chester Lyman; James A. Bailey; Edgar Templeton"
+    - role: "Replacement Performer"
+      name: "Mary Testa"
+      person_id: "76296"
+      character: "Pre-Show Entertainer; Ensemble"
+    - role: "Replacement Performer"
+      name: "Kelly Walters"
+      person_id: "63112"
+      character: "Ringmaster; Wilton"
 box_office:
   source: null
   first_week: null
@@ -445,11 +728,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -474,7 +755,7 @@ sources:
 
 # Barnum
 
-*Original musical · opened 30 April 1980 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 30 April 1980 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -486,12 +767,13 @@ The original Broadway production ran for 854 performances and was followed by a 
 | Field | Value |
 | --- | --- |
 | Opened | 1980-04-30 |
-| Previewed from | — |
+| Previewed from | 1980-04-05 |
+| Previews | unknown |
 | Closed | 1982-05-16 |
 | Performances | 854 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -503,17 +785,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Amos Scudder | Kelly Walters |
+| Amos Scudder; Edgar Templeton | Kelly Walters |
+| Baton Twirler; Mrs. Sherwood Stratton | Sophie Hayden |
 | Chairy Barnum | SuEllen Estey |
 | Chairy Barnum | Glenn Close |
 | Chester Lyman | Terrence V Mann |
+| Chester Lyman; Humbert Morrissey | Terrence Mann |
 | Chief Bricklayer | Edward T Jacobs |
 | James A. Bailey | William C Witter |
+| James A. Bailey; Julius Goldschmidt; Ringmaster | William C Witter |
 | Jenny Lind | Marianne Tatum |
 | Joice Heth | Terri White |
 | Joice Heth | Mary Testa |
 | Lady Aerialist | Robbi Morgan |
 | Lady Juggler | Barbara Nadel |
 | Lady Plate Balancer | Catherine Carr |
+| Lady Plate Balancer; Pre-Show Entertainer | Catherine Carr |
 | Mrs. Sherwood Stratton | Sophie Schwab |
 | One Man Band | Steven Michael Harris |
 | Phineas Taylor Barnum | Harvey Evans |
@@ -522,21 +809,65 @@ No pre-Broadway engagement recorded.
 | Pianist | Peter Phillips |
 | Pre-Show Entertainer | Bradley Steven Fields |
 | Pre-Show Entertainer | Bruce Robertson |
+| Pre-Show Entertainer; White-Faced Clown | Andy Teirstein |
+| Pre-Show Entertainer; Wilton | Bruce Robertson |
 | Sherwood Stratton | Dirk Lumbard |
 | Susan B. Anthony | Karen Trott |
+| Tom Thumb | Leonard Crofoot |
 | Tom Thumb | Leonard John Crofoot |
+| Unnamed role | SuEllen Estey |
+| Unnamed role | Catherine Cox |
+| Unnamed role | Mike Burstyn |
+| Unnamed role | Deborah Reagan |
+| Unnamed role | Tony Orlando |
 | White-Faced Clown | Andy Teirstein |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amos Scudder; Edgar Templeton | Leonard Crofoot | Understudy/Swing |
+| Chairy Barnum; Jenny Lind | SuEllen Estey | Understudy/Swing |
+| Chester Lyman | Bruce Robertson | Understudy/Swing |
+| Ensemble | Bradley Steven Fields | Understudy/Swing |
+| Humbert Morrissey; Julius Goldschmidt; Ringmaster | Dirk Lumbard | Understudy/Swing |
+| Joice Heth | Mary Testa | Understudy/Swing |
+| Mrs. Sherwood Stratton; Susan B. Anthony | Barbara Nadel | Understudy/Swing |
+| Phineas Taylor Barnum | Harvey Evans | Understudy/Swing |
+| Sherwood Stratton | Terrence Mann | Understudy/Swing |
+| Tom Thumb | Edward T Jacobs | Understudy/Swing |
+| Wilton | Kelly Walters | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amos Scudder | Steven Michael Harris | Replacement Performer |
+| Chairy Barnum; Jenny Lind | Sophie Hayden | Replacement Performer |
+| Chester Lyman; Humbert Morrissey; Pre-Show Entertainer; Sherwood Stratton | R. J. Lewis | Replacement Performer |
+| Chief Bricklayer; Pre-Show Entertainer; Tom Thumb | Fred Garbo Garver | Replacement Performer |
+| Ensemble | Navarre Matlovsky | Replacement Performer |
+| Ensemble | Colleen Flynn | Replacement Performer |
+| Ensemble | Fred Feldt | Replacement Performer |
+| Humbert Morrissey | Bruce Robertson | Replacement Performer |
+| Jenny Lind | SuEllen Estey | Replacement Performer |
+| Joice Heth | Lillias White | Replacement Performer |
+| Phineas Taylor Barnum | Terrence Mann | Replacement Performer |
+| Phineas Taylor Barnum | Jess Richards | Replacement Performer |
+| Pre-Show Entertainer | Barbara Nadel | Replacement Performer |
+| Pre-Show Entertainer; Chester Lyman; James A. Bailey; Edgar Templeton | Dirk Lumbard | Replacement Performer |
+| Pre-Show Entertainer; Ensemble | Mary Testa | Replacement Performer |
+| Ringmaster; Wilton | Kelly Walters | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Hershy Kay |
+| Musical Director | Peter Howard |
+| Vocal Arrangements | Cy Coleman, Jeremy Stone |
 | composer | Cy Coleman |
 | lyricist | Michael Stewart |
 | musical director | Peter Howard |
@@ -547,6 +878,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Layton |
+| Musical Staging | Joe Layton |
 | assistant to the director | John Mineo |
 | director | Joe Layton |
 
@@ -554,6 +887,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Ted Azar |
+| Lighting Design | Craig Miller |
+| Scenic Design | David Mitchell |
+| Sound Design | Otts Munderloh |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ted Azar |
 | lighting designer | Craig Miller |
@@ -564,6 +902,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Casting | Howard Feuer, Jeremy Ritzer |
+| Company Manager | Susan Bell |
+| General Manager | James Walsh |
+| Press Representative | Barbara Carroll, David Powers |
+| Producer | Cy Coleman, Judy Gordon, Lois F Rosenfield, Maurice Rosenfield |
 | advertising | Scott Mauro |
 | casting | Jeremy Ritzer |
 | company manager | Susan Bell |
@@ -576,6 +920,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael Mann |
+| Stage Manager | Marc Schlackman |
 | assistant stage manager | Michael Mann |
 | stage manager | Marc Schlackman |
 
@@ -587,6 +933,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Propertyperson | Laura Koch |
+| Book | Mark Bramble |
+| Circus Trainer | The Big Apple Circus, The New York School for Circus Arts |
+| Dance Captain | Michael Mann |
+| Lyrics | Michael Stewart |
+| Music | Cy Coleman |
+| Music Contractor | John Miller |
+| Produced in Association With | Irvin Feld, Kenneth Feld, Michael Scharf |
+| Produced in Association with | Steven A. Greenberg |
+| Production Supervisor | Mary Porter Hall |
+| Technical Supervisor | Pete Feller |
 | bookwriter | Mark Bramble |
 | music contractor | John Miller |
 | production supervisor | Mary Porter Hall |
@@ -629,14 +986,13 @@ Of course, that was a long time ago...and Joice Heth is gone and forgotten. And 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

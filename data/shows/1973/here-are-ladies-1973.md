@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-03-21"
   opening: "1973-03-29"
   closing: "1973-05-13"
 counts:
-  previews: null
+  previews: 3
   performances: 40
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1973-03-29"
       end: "1973-05-13"
@@ -45,10 +45,29 @@ people:
       role: "director"
       name: "Sean Kenny"
       person_id: "99145"
+    - department: "direction"
+      role: "Director"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sean Kenny"
+      person_id: "99145"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew: []
   orchestra: []
   replacements: []
@@ -85,7 +104,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -106,19 +124,20 @@ sources:
 
 # Here Are Ladies
 
-*Original play · opened 29 March 1973 at the Circle in the Square (Broadway), New York*
+*Original play · opened 29 March 1973 at the Circle in the Square Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1973-03-29 |
-| Previewed from | — |
+| Previewed from | 1973-03-21 |
+| Previews | 3 |
 | Closed | 1973-05-13 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -137,6 +156,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -145,16 +168,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Sean Kenny |
+| Managing Director | Paul Libin |
 | director | Sean Kenny |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Sean Kenny |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Circle in the Square |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -187,7 +216,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

@@ -184,12 +184,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Wilson"
+      performer: "Roger Clark"
+      person_id: "pbp-rogerclark"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kruger"
+      performer: "Pat Harrington Sr."
+      person_id: "86804"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "direction"
+      role: "Staging"
       name: "Charles MacArthur"
       person_id: "16673"
     - department: "design"
@@ -200,8 +218,22 @@ people:
       role: "scenic designer"
       name: "Nat Karson"
       person_id: "83728"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Aronson"
+      person_id: "48385"
   producers:
     - role: "producer"
+      name: "Thomas Spengler"
+      person_id: "104762"
+    - role: "Producer"
+      name: "Hunt Stromberg Jr."
+      person_id: "47799"
+    - role: "Producer"
       name: "Thomas Spengler"
       person_id: "104762"
   crew: []
@@ -276,6 +308,7 @@ The Front Page is a Broadway comedy about newspaper reporters on the police beat
 | --- | --- |
 | Opened | 1946-09-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-11-09 |
 | Performances | 79 |
 | Intermissions | 0 |
@@ -300,6 +333,7 @@ No pre-Broadway engagement recorded.
 | Hildy Johnson | Lew Parker |
 | Jennie | Blanche Lytell |
 | Kruger | Pat Harrington |
+| Kruger | Pat Harrington Sr. |
 | McCue | Benny Baker |
 | Mollie Malloy | Olive Deering |
 | Mr. Pincus | Harold Grau |
@@ -312,6 +346,7 @@ No pre-Broadway engagement recorded.
 | Tony | Leonard Yorr |
 | Walter Burns | Arnold Moss |
 | Wilson | "ii" Roger Clark |
+| Wilson | Roger Clark |
 | Woodenshoes Eichorn | Curtis Karpe |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -319,6 +354,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -328,12 +367,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles MacArthur |
 | director (staging) | Charles MacArthur |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Aronson |
+| Scenic Design | Nat Karson |
 | costume designer | Irene Aronson |
 | scenic designer | Nat Karson |
 
@@ -341,6 +383,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Hunt Stromberg Jr., Thomas Spengler |
 | producer | Thomas Spengler |
 
 ## Stage Crew
@@ -355,6 +398,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ben Hecht, Charles MacArthur |
 | playwright | Charles MacArthur |
 
 ## Box Office

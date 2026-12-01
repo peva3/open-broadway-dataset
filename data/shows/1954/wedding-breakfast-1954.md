@@ -66,6 +66,10 @@ people:
       role: "director (staging)"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Staging"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "lighting designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -74,12 +78,30 @@ people:
       role: "costume designer"
       name: "Edith Lutyens"
       person_id: "27129"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edith Lutyens"
+      person_id: "27129"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
   crew:
     - role: "stage manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+    - role: "Stage Manager"
       name: "Leonard Patrick"
       person_id: "66432"
   orchestra: []
@@ -145,6 +167,7 @@ sources:
 | --- | --- |
 | Opened | 1954-11-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-02-26 |
 | Performances | 113 |
 | Intermissions | 0 |
@@ -171,6 +194,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -179,12 +206,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edith Lutyens |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
 | costume designer | Edith Lutyens |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -192,12 +223,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Kermit Bloomgarden |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Leonard Patrick |
 | stage manager | Leonard Patrick |
 
 ## Orchestra
@@ -208,6 +241,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to William and Jean Eckart | Klaus Holm |
+| Production Supervisor | Del Hughes |
+| Writer | Theodore Reeves |
 | assistant to william and jean eckart | Klaus Holm |
 | playwright | Theodore Reeves |
 | production supervisor | Del Hughes |

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1946-02-18"
       end: "1946-05-04"
@@ -121,6 +121,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Creon"
+      performer: "Cedric Hardwicke"
+      person_id: "100346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eveline Vaughan"
+      person_id: "32795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marlon Brando"
+      person_id: "74890"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -133,6 +154,10 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -141,6 +166,14 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Valentina"
+      person_id: "pbp-valentina"
   producers:
     - role: "producer (in association with)"
       name: "Gilbert Miller"
@@ -148,8 +181,14 @@ people:
     - role: "producer"
       name: "Katharine Cornell"
       person_id: "62156"
+    - role: "Producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
   crew:
     - role: "stage manager"
+      name: "James Neilson"
+      person_id: "51964"
+    - role: "Stage Manager"
       name: "James Neilson"
       person_id: "51964"
   orchestra: []
@@ -207,7 +246,7 @@ sources:
 
 # Antigone
 
-*Original play · opened 18 February 1946 at the Cort Theatre (Broadway), New York*
+*Original play · opened 18 February 1946 at the Cort Theatre, New York*
 
 ## Run
 
@@ -215,11 +254,12 @@ sources:
 | --- | --- |
 | Opened | 1946-02-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-05-04 |
 | Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -233,6 +273,7 @@ No pre-Broadway engagement recorded.
 | Antigone | Katharine Cornell |
 | Chorus | Horace Braham |
 | Creon | Cedric Hardwicke |
+| Creon | Cedric Hardwicke |
 | Eurydice | Eveline Vaughan |
 | Eurydice | Merle Maddern |
 | First Guard | George Mathews |
@@ -243,12 +284,18 @@ No pre-Broadway engagement recorded.
 | Page | Albert Biondo |
 | Second Guard | David J Stewart |
 | Third Guard | Michael Higgins |
+| Unnamed role | Eveline Vaughan |
+| Unnamed role | Marlon Brando |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -260,12 +307,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Valentina |
+| Scenic Design | Raymond Sovey |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Raymond Sovey |
 
@@ -273,6 +323,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Tisdale |
+| General Manager | Gertrude Macy |
+| Press Representative | Francis Robinson |
+| Producer | Katharine Cornell |
 | company manager | William Tisdale |
 | general manager | Gertrude Macy |
 | press representative | Francis Robinson |
@@ -283,6 +337,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James Neilson |
 | stage manager | James Neilson |
 
 ## Orchestra
@@ -293,6 +348,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Lewis Galantiere |
+| From the play by | Jean Anouilh |
+| Inspired by the play by | Sophocles |
+| Music Arrangements | Alexander Haas |
+| Produced in Association with | Gilbert Miller |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

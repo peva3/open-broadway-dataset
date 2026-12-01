@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-10-21"
   opening: "1995-10-29"
   closing: "1996-01-07"
 counts:
-  previews: null
+  previews: 10
   performances: 81
   intermissions: 1
 runtime_minutes: null
@@ -51,6 +51,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The Red Clay Ramblers"
+      person_id: "pbp-theredclayramblers"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -71,6 +78,22 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Kellard"
+      person_id: "11175"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Nancy Schertler"
+      person_id: "83587"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -81,8 +104,32 @@ people:
     - role: "producer (original producer)"
       name: "James B Freydberg"
       person_id: "51173"
+    - role: "Producer"
+      name: "Pachyderm Entertainment"
+      person_id: "pbp-pachydermentertainment"
+    - role: "Associate Producer"
+      name: "Daniel F Kearns"
+      person_id: "20913"
+    - role: "Original Producer"
+      name: "James B Freydberg"
+      person_id: "51173"
+    - role: "Original Producer"
+      name: "Kenneth Feld"
+      person_id: "pbp-kennethfeld"
+    - role: "Original Producer"
+      name: "Jeffrey Ash"
+      person_id: "pbp-jeffreyash"
+    - role: "Original Producer"
+      name: "Dori Berinstein"
+      person_id: "pbp-doriberinstein"
   crew:
     - role: "stage manager"
+      name: "Tami Toon"
+      person_id: "103009"
+    - role: "Production Stage Manager"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - role: "Stage Manager"
       name: "Tami Toon"
       person_id: "103009"
   orchestra: []
@@ -123,7 +170,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
@@ -169,7 +215,8 @@ Fool Moon, a 2008 album by Anslom Nakikus
 | Field | Value |
 | --- | --- |
 | Opened | 1995-10-29 |
-| Previewed from | — |
+| Previewed from | 1995-10-21 |
+| Previews | 10 |
 | Closed | 1996-01-07 |
 | Performances | 81 |
 | Intermissions | 1 |
@@ -188,12 +235,17 @@ No pre-Broadway engagement recorded.
 | Performer | Bill Irwin |
 | Performer | David Shiner |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | The Red Clay Ramblers |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -207,6 +259,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Kellard |
+| Lighting Design | Nancy Schertler |
+| Scenic Design | Douglas Stein |
+| Sound Design | Thomas Morse |
 | costume designer | Bill Kellard |
 | lighting designer | Nancy Schertler |
 | scenic designer | Douglas Stein |
@@ -216,6 +272,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Company Manager | Steven Chaikelson |
+| Associate Producer | Daniel F Kearns |
+| General Manager | Fremont Associates, Robert Kamlot |
+| General Press Representative | Aperture Public Relations |
+| Original Producer | Dori Berinstein, James B Freydberg, Jeffrey Ash, Kenneth Feld |
+| Producer | Pachyderm Entertainment |
 | advertising | Grey Entertainment & Media |
 | associate company manager | Steven Chaikelson |
 | associate producer | Daniel F Kearns |
@@ -228,6 +291,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Nancy Harrington |
+| Stage Manager | Tami Toon |
 | stage manager | Tami Toon |
 
 ## Orchestra
@@ -238,6 +303,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creator | Bill Irwin, David Shiner |
+| Flying Effects | Flying by Foy |
 | production associate | Nancy Harrington |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -272,7 +339,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-03-11"
-  closing: null
+  closing: "1937-03-31"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1937-03-11"
-      end: null
+      end: "1937-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -58,6 +58,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cainus"
+      performer: "Alan Davis"
+      person_id: "pbp-alandavis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -66,8 +73,16 @@ people:
       role: "composer (incidental music)"
       name: "Philip James"
       person_id: "89753"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Philip James"
+      person_id: "89753"
     - department: "direction"
       role: "director"
+      name: "Francis Hartman Markoe"
+      person_id: "35019"
+    - department: "direction"
+      role: "Director"
       name: "Francis Hartman Markoe"
       person_id: "35019"
     - department: "design"
@@ -78,8 +93,19 @@ people:
       role: "scenic designer"
       name: "Nat Karson"
       person_id: "83728"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Design"
+      name: "Herbert Callister"
+      person_id: "46547"
   producers:
     - role: "producer"
+      name: "Mary Hone"
+      person_id: "75874"
+    - role: "Producer"
       name: "Mary Hone"
       person_id: "75874"
   crew: []
@@ -118,7 +144,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -148,12 +173,13 @@ sources:
 | --- | --- |
 | Opened | 1937-03-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-03-31 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -163,6 +189,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cainus | Alan Davis |
 | Crysis | Hortense Alden |
 | Habinas | Felton Bickley |
 | Nero | Walter Klavun |
@@ -174,22 +201,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Philip James |
 | composer (incidental music) | Philip James |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Francis Hartman Markoe |
 | director | Francis Hartman Markoe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Herbert Callister |
+| Scenic Design | Nat Karson |
 | costume designer | Herbert Callister |
 | scenic designer | Nat Karson |
 
@@ -197,6 +232,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Mary Hone |
 | producer | Mary Hone |
 
 ## Stage Crew
@@ -211,6 +247,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Randolph Carter |
 | playwright | Randolph Carter |
 
 ## Box Office
@@ -231,7 +268,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

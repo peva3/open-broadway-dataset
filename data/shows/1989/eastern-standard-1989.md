@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-12-19"
   opening: "1989-01-05"
   closing: "1989-03-25"
 counts:
-  previews: null
+  previews: 20
   performances: 92
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Ellen; Phoebe Kidde"
+      performer: "Colette Kilroy"
+      person_id: "19287"
+      covers: null
+      start: null
+      end: null
+    - character: "Drew Paley; Peter Kidde; Stephen Wheeler"
+      performer: "Michael McKenzie"
+      person_id: "78975"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Engler"
+      person_id: "78636"
+    - department: "direction"
+      role: "Director"
       name: "Michael Engler"
       person_id: "78636"
     - department: "design"
@@ -114,6 +130,22 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Philipp Jung"
+      person_id: "89879"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
   producers:
     - role: "producer"
       name: "Jessica Levy"
@@ -121,11 +153,26 @@ people:
     - role: "producer (original producer)"
       name: "Seattle Repertory Theatre"
       person_id: "99181"
+    - role: "Producer"
+      name: "Jessica Levy"
+      person_id: "55180"
+    - role: "Original Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Original Producer"
+      name: "Seattle Repertory Theatre"
+      person_id: "99181"
   crew:
     - role: "production stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
     - role: "stage manager"
+      name: "Tammy Taylor"
+      person_id: "103023"
+    - role: "Production Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Stage Manager"
       name: "Tammy Taylor"
       person_id: "103023"
   orchestra: []
@@ -233,11 +280,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -275,7 +319,8 @@ Eastern Standard is a play by Richard Greenberg. Set in 1987, it focuses on yupp
 | Field | Value |
 | --- | --- |
 | Opened | 1989-01-05 |
-| Previewed from | — |
+| Previewed from | 1988-12-19 |
+| Previews | 20 |
 | Closed | 1989-03-25 |
 | Performances | 92 |
 | Intermissions | 0 |
@@ -304,7 +349,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Drew Paley; Peter Kidde; Stephen Wheeler | Michael McKenzie | Understudy/Swing |
+| Ellen; Phoebe Kidde | Colette Kilroy | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -314,12 +366,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Engler |
 | director | Michael Engler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Lighting Design | Donald Holder |
+| Scenic Design | Philipp Jung |
+| Sound Design | Jan Nebozenko |
 | costume designer | William Ivey Long |
 | lighting designer | Donald Holder |
 | logo designer | Jon Bierman |
@@ -330,6 +387,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Lyons/ Isaacson |
+| General Manager | Kingwill &amp; Goossen, Inc. |
+| General Press Representative | David Powers |
+| Original Producer | Manhattan+Theatre+Club, Seattle Repertory Theatre |
+| Press Representative | David Roggensack |
+| Producer | Jessica Levy |
 | advertising | The Golden Group |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -342,6 +406,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Pat Sosnow |
+| Stage Manager | Tammy Taylor |
 | production stage manager | Pat Sosnow |
 | stage manager | Tammy Taylor |
 
@@ -353,6 +419,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Gerry Goodstein |
+| Writer | Richard Greenberg |
 | playwright | Richard Greenberg |
 | production photographer | Gerry Goodstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -395,13 +463,9 @@ In the second act, six months have elapsed, and the sextet are spending the week
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

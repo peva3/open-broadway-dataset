@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-09-30"
   opening: "1963-10-01"
   closing: "1964-02-08"
 counts:
-  previews: null
+  previews: 1
   performances: 149
   intermissions: 0
 runtime_minutes: null
@@ -191,7 +191,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "277 Cohen (Dodger)"
+      performer: "Norman Allen"
+      person_id: "85353"
+      covers: null
+      start: null
+      end: null
+    - character: "272 Richardson (Whitey)"
+      performer: "Edward Burrell"
+      person_id: "27736"
+      covers: null
+      start: null
+      end: null
+    - character: "Corporal Hill; Sqaudron Leader"
+      performer: "Tony Caunter"
+      person_id: "105858"
+      covers: null
+      start: null
+      end: null
+    - character: "252 Wingate (Charles); 279 Washington (Smiler)"
+      performer: "Patrick Ellis"
+      person_id: "87173"
+      covers: null
+      start: null
+      end: null
+    - character: "First Airman; Fourth Airman; Night Guard; Recruit; Second Airman; Third Airman"
+      performer: "John Lane"
+      person_id: "57943"
+      covers: null
+      start: null
+      end: null
+    - character: "239 Cannibal (Archie); 276 Thompson (Pip)"
+      performer: "George Layton"
+      person_id: "39012"
+      covers: null
+      start: null
+      end: null
+    - character: "266 Smith (Dickey)"
+      performer: "James Luck"
+      person_id: "51826"
+      covers: null
+      start: null
+      end: null
+    - character: "First Corporal; Second Corporal; 247 Seaford (Wilfe); 284 McClure (Andrew)"
+      performer: "Gerald McNally"
+      person_id: "39912"
+      covers: null
+      start: null
+      end: null
+    - character: "P.T. Instructor Flt. Sgt.; Pilot Officer"
+      performer: "Christopher Timothy"
+      person_id: "18164"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -203,12 +257,28 @@ people:
       role: "director"
       name: "John Dexter"
       person_id: "57270"
+    - department: "direction"
+      role: "Director"
+      name: "John Dexter"
+      person_id: "57270"
     - department: "design"
       role: "production designer"
       name: "Jocelyn Herbert"
       person_id: "56168"
   producers:
     - role: "producer"
+      name: "Bob Swash"
+      person_id: "12164"
+    - role: "Producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Producer"
+      name: "Helen Bonfils"
+      person_id: "45023"
+    - role: "Original Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
+    - role: "Producer"
       name: "Bob Swash"
       person_id: "12164"
   crew:
@@ -218,8 +288,39 @@ people:
     - role: "stage manager"
       name: "Julian Oldfield"
       person_id: "61097"
+    - role: "Stage Manager"
+      name: "Julian Oldfield"
+      person_id: "61097"
+    - role: "Assistant Stage Manager"
+      name: "Edward Burrell"
+      person_id: "27736"
+    - role: "Assistant Stage Manager"
+      name: "Norman Allen"
+      person_id: "85353"
+    - role: "Assistant Stage Manager"
+      name: "Gerald McNally"
+      person_id: "39912"
+    - role: "Assistant Stage Manager"
+      name: "Gill Sutherland"
+      person_id: "40549"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Barry Evans"
+      person_id: "8529"
+      character: "279 Washington (Smiler)"
+    - role: "Replacement Performer"
+      name: "Patrick Ellis"
+      person_id: "87173"
+      character: "279 Washington (Smiler)"
+    - role: "Replacement Performer"
+      name: "Gill Sutherland"
+      person_id: "40549"
+      character: "Fifth Airman"
+    - role: "Replacement Performer"
+      name: "John Lane"
+      person_id: "57943"
+      character: "First Airman"
 box_office:
   source: null
   first_week: null
@@ -249,11 +350,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -287,7 +385,8 @@ Chips with Everything is a 1962 play by Arnold Wesker. The action takes place am
 | Field | Value |
 | --- | --- |
 | Opened | 1963-10-01 |
-| Previewed from | — |
+| Previewed from | 1963-09-30 |
+| Previews | 1 |
 | Closed | 1964-02-08 |
 | Performances | 149 |
 | Intermissions | 0 |
@@ -331,7 +430,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 239 Cannibal (Archie); 276 Thompson (Pip) | George Layton | Understudy/Swing |
+| 252 Wingate (Charles); 279 Washington (Smiler) | Patrick Ellis | Understudy/Swing |
+| 266 Smith (Dickey) | James Luck | Understudy/Swing |
+| 272 Richardson (Whitey) | Edward Burrell | Understudy/Swing |
+| 277 Cohen (Dodger) | Norman Allen | Understudy/Swing |
+| Corporal Hill; Sqaudron Leader | Tony Caunter | Understudy/Swing |
+| First Airman; Fourth Airman; Night Guard; Recruit; Second Airman; Third Airman | John Lane | Understudy/Swing |
+| First Corporal; Second Corporal; 247 Seaford (Wilfe); 284 McClure (Andrew) | Gerald McNally | Understudy/Swing |
+| P.T. Instructor Flt. Sgt.; Pilot Officer | Christopher Timothy | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 279 Washington (Smiler) | Barry Evans | Replacement Performer |
+| 279 Washington (Smiler) | Patrick Ellis | Replacement Performer |
+| Fifth Airman | Gill Sutherland | Replacement Performer |
+| First Airman | John Lane | Replacement Performer |
 
 ## Music
 
@@ -341,6 +459,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Dexter |
 | assistant to the director | Braham Murray |
 | director | John Dexter |
 
@@ -354,6 +473,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Richard Seader |
+| Original Producer | The Royal Court Theatre |
+| Press Assistant | Richard O'Brien |
+| Press Associate | Tom Trenkle |
+| Press Representative | Dorothy Ross |
+| Producer | Bob Swash, Helen Bonfils, Morton Gottlieb |
 | general manager | Richard Seader |
 | press assistant | Richard O'Brien |
 | press associate | Tom Trenkle |
@@ -364,6 +489,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edward Burrell, Gerald McNally, Gill Sutherland, Norman Allen |
+| Stage Manager | Julian Oldfield |
 | assistant stage manager | Gill Sutherland |
 | stage manager | Julian Oldfield |
 
@@ -375,6 +502,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Drill Instruction | R. Brittain, M.B.E. |
+| Production Design | Jocelyn Herbert |
+| Production Supervisor | Ed Wittstein |
+| Writer | Arnold Wesker |
 | playwright | Arnold Wesker |
 | production supervisor | Ed Wittstein |
 
@@ -397,15 +528,13 @@ Pip is the only privately-educated recruit in a draft of other National Service 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

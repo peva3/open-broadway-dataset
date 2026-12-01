@@ -13,8 +13,8 @@ dates:
   opening: "2017-08-10"
   closing: "2017-10-22"
 counts:
-  previews: null
-  performances: 0
+  previews: 13
+  performances: 83
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -37,7 +37,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Michael Moore"
+      person_id: "79000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Dancer; Muslim"
+      performer: "Kylie Shea Lewallen"
+      person_id: "pbp-kylieshealewallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop #1"
+      performer: "Vince Oddo"
+      person_id: "107384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop #2"
+      performer: "Nicholas Cunningham"
+      person_id: "84550"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Female Dancer; Muslim; Cop #1; Cop #2"
+      performer: "Sara Brians"
+      person_id: "98609"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -45,6 +79,18 @@ people:
       role: "director"
       name: "Michael Mayer"
       person_id: "78949"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Noah Racey"
+      person_id: "85061"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Nolan Doran"
+      person_id: "pbp-nolandoran"
     - department: "design"
       role: "projections & video designer"
       name: "Andrew Lazarow"
@@ -65,6 +111,54 @@ people:
       role: "lighting designer"
       name: "Kevin Adams"
       person_id: "63579"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeff Mahshie"
+      person_id: "54199"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Projections & Video Design"
+      name: "Andrew Lazarow"
+      person_id: "4744"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "James E. Lawlor III"
+      person_id: "pbp-jameselawloriii"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Kat Sullivan"
+      person_id: "pbp-katsullivan"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Aaron Parsekian"
+      person_id: "494"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Cody Spencer"
+      person_id: "19254"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -75,7 +169,34 @@ people:
     - role: "associate producer"
       name: "Meghan O'Hara"
       person_id: "77984"
-  crew: []
+    - role: "Executive Producer"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Producer"
+      name: "IMG Original Content"
+      person_id: "pbp-imgoriginalcontent"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Associate Producer"
+      name: "Meghan O'Hara"
+      person_id: "77984"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+    - role: "Stage Manager"
+      name: "Christopher Munnell"
+      person_id: "pbp-christophermunnell"
+    - role: "Props & Set Dressing"
+      name: "Faye Armon-Troncoso"
+      person_id: "pbp-fayearmontroncoso"
+    - role: "Production Stage Manager"
+      name: "Christopher Munnell"
+      person_id: "pbp-christophermunnell"
+    - role: "Stage Manager"
+      name: "Jeff Siebert"
+      person_id: "54224"
   orchestra: []
   replacements: []
 box_office:
@@ -107,13 +228,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -139,8 +257,9 @@ sources:
 | --- | --- |
 | Opened | 2017-08-10 |
 | Previewed from | 2017-07-28 |
+| Previews | 13 |
 | Closed | 2017-10-22 |
-| Performances | unknown |
+| Performances | 83 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
@@ -154,13 +273,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cop #1 | Vince Oddo |
+| Cop #2 | Nicholas Cunningham |
+| Female Dancer; Muslim | Kylie Shea Lewallen |
+| Performer | Michael Moore |
 | Performer | Michael Moore |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Female Dancer; Muslim; Cop #1; Cop #2 | Sara Brians | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -170,12 +299,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Nolan Doran |
+| Director | Michael Mayer |
+| Movement Director | Noah Racey |
 | director | Michael Mayer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Projection Designer | Aaron Parsekian, Kat Sullivan |
+| Associate Lighting Designer | James E. Lawlor III, Paul Toben |
+| Associate Scenic Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Designer | Cody Spencer |
+| Costume Design | Jeff Mahshie |
+| Lighting Design | Kevin Adams |
+| Projections & Video Design | Andrew Lazarow |
+| Scenic Design | David Rockwell |
+| Sound Design | Brian Ronan |
 | costume designer | Jeff Mahshie |
 | lighting designer | Kevin Adams |
 | projections & video designer | Andrew Lazarow |
@@ -186,13 +327,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Ron Gubin |
+| Associate Producer | Meghan O'Hara |
+| Company Manager | Holly Sutton |
+| Executive Producer | 101 Productions, Ltd. |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Brendan Charles, Collin Yarusso, Haley DeLuca, Rick Miramontez, Ryan Ratelle |
+| Producer | Carole Shorenstein Hays, IMG Original Content |
 | associate producer | Meghan O'Hara |
 | executive producer | Ltd. 101 Productions |
 | producer | Carole Shorenstein Hays |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Christopher Munnell, Lisa Iacucci |
+| Props & Set Dressing | Faye Armon-Troncoso |
+| Stage Manager | Christopher Munnell, Jeff Siebert |
 
 ## Orchestra
 
@@ -202,6 +355,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | 101 Productions, Ltd. |
+| Movement Assistant | Sara Brians |
+| Playwright | Michael Moore |
+| Production Management | Aurora Productions |
+| Script Consultant | Colleen Werthmann |
 | author | Michael Moore |
 
 ## Box Office
@@ -222,16 +380,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

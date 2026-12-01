@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-02-05"
-  closing: null
+  closing: "1935-02-16"
 counts:
   previews: null
   performances: 15
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1935-02-05"
-      end: null
+      end: "1935-02-16"
       note: null
   pre_broadway:
     flagged: false
@@ -94,11 +94,29 @@ people:
       role: "director (staging)"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Staging"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - department: "direction"
+      role: "Staging"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "Producer"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - role: "Producer"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
   crew: []
   orchestra: []
   replacements: []
@@ -134,7 +152,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -160,7 +177,7 @@ sources:
 
 # It's You I Want
 
-*Original play · opened 05 February 1935 at the Cort Theatre (Broadway), New York*
+*Original play · opened 05 February 1935 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -172,12 +189,13 @@ It's You I Want is a 1936 British comedy film directed by Ralph Ince and starrin
 | --- | --- |
 | Opened | 1935-02-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-02-16 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,17 +232,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Forrest C Haring, Joshua Logan |
 | director (staging) | Joshua Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Forrest C Haring, John H. Del Bondio |
 
 ## Stage Crew
 
@@ -234,6 +260,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | George Bradshaw |
+| Writer | Maurice Braddell |
 | playwright | Maurice Braddell |
 
 ## Box Office
@@ -254,7 +282,6 @@ Ladies man Victor Delaney rents his luxury apartment to fellow ne'er-do-well Ott
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

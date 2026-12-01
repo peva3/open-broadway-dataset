@@ -58,6 +58,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Donald Gresham"
+      performer: "Barry Nelson"
+      person_id: "90489"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -66,8 +73,20 @@ people:
       role: "director (staging)"
       name: "Otto Preminger"
       person_id: "86374"
+    - department: "direction"
+      role: "Staging"
+      name: "Otto Preminger"
+      person_id: "86374"
     - department: "design"
       role: "lighting designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -77,8 +96,17 @@ people:
     - role: "producer"
       name: "Richard Meyers"
       person_id: "92984"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
+      name: "Richard Meyers"
+      person_id: "92984"
   crew:
     - role: "stage manager"
+      name: "John Effrat"
+      person_id: "57372"
+    - role: "Stage Manager"
       name: "John Effrat"
       person_id: "57372"
   orchestra: []
@@ -152,6 +180,7 @@ The Moon Is Blue is a play by F. Hugh Herbert. A comedy in three acts, the play 
 | --- | --- |
 | Opened | 1951-03-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-05-30 |
 | Performances | 924 |
 | Intermissions | 0 |
@@ -169,6 +198,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | David Slater | Donald Cook |
 | Donald Gresham | Barry Nelson |
+| Donald Gresham | Barry Nelson |
 | Michael O'Neill | Ralph Dunn |
 | Patty O'Neill | Barbara Bel Geddes |
 
@@ -178,6 +208,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -186,18 +220,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Otto Preminger |
 | director (staging) | Otto Preminger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | lighting designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Chandos Sweet |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | Richard Aldrich, Richard Meyers |
 | general manager | Chandos Sweet |
 | press representative | Richard Maney |
 | producer | Richard Meyers |
@@ -207,6 +247,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | John Effrat |
 | stage manager | John Effrat |
 
 ## Orchestra
@@ -217,6 +258,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Julius Fleischmann |
+| Writer | F Hugh Herbert |
 | assistant to mr. chaney | Robert Davidson |
 | assistant to mr. preminger | Maximilian Schulz |
 | playwright | F Hugh Herbert |

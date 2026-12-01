@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-05-17"
   opening: "1962-05-19"
   closing: "1962-09-15"
 counts:
-  previews: null
+  previews: 3
   performances: 76
   intermissions: 1
 runtime_minutes: null
@@ -338,6 +338,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Baker; Dancer; Musician"
+      performer: "Nino Banome"
+      person_id: "85002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Helper"
+      performer: "Alvin Beam"
+      person_id: "4085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Gino; Soup Cook"
+      performer: "Thatcher Clarke"
+      person_id: "103654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Furniture Dealer; Professor Panfredoni"
+      performer: "Harry Davis"
+      person_id: "43893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Uriti Waiter"
+      performer: "Ed Dumont"
+      person_id: "26551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician; Professor Musa; Uriti Waiter"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baker; Dancer"
+      performer: "Larry Fuller"
+      person_id: "64698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signora Elli; Singer"
+      performer: "Penny Gaston"
+      person_id: "88779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Salad Chef"
+      performer: "Gene Gavin"
+      person_id: "37946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Singer; Uriti Waiter"
+      performer: "Barney Johnston"
+      person_id: "8466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Contessa; Singer"
+      performer: "Lainie Kazan"
+      person_id: "64515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Uriti Waiter"
+      performer: "Joe McGrath"
+      person_id: "56420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dino; Head Chef; Night Club Manager"
+      performer: "Buzz Miller"
+      person_id: "13616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Helper"
+      performer: "Alan Peterson"
+      person_id: "1907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Helper; Nino"
+      performer: "Adolph Sambogna"
+      person_id: "1135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signor Brancusi; Singer"
+      performer: "John Taliaferro"
+      person_id: "58663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brigadiere; Musician; Pizza Maker; Troubadour"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -362,6 +481,22 @@ people:
       role: "lyricist"
       name: "Ronny Graham"
       person_id: "95883"
+    - department: "music"
+      role: "Musical Director"
+      name: "Anton Coppola"
+      person_id: "6315"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Dance Music Arrangements and Orchestrations"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Anton Coppola"
+      person_id: "6315"
     - department: "direction"
       role: "assistant choreographer"
       name: "Buzz Miller"
@@ -374,6 +509,18 @@ people:
       role: "director"
       name: "Stanley Prager"
       person_id: "100933"
+    - department: "direction"
+      role: "Director"
+      name: "Stanley Prager"
+      person_id: "100933"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carol Haney"
+      person_id: "14733"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Buzz Miller"
+      person_id: "13616"
     - department: "design"
       role: "costume designer"
       name: "Ed Wittstein"
@@ -382,8 +529,23 @@ people:
       role: "scenic designer"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
   producers:
     - role: "producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
       name: "Philip Rose"
       person_id: "89832"
   crew:
@@ -393,6 +555,15 @@ people:
     - role: "production stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Production Stage Manager"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Stage Manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
+    - role: "Stage Manager"
+      name: "Mike Abel"
+      person_id: "pbp-mikeabel"
   orchestra: []
   replacements: []
 box_office:
@@ -472,7 +643,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -509,7 +679,8 @@ Bravo Giovanni is a musical with a book by A. J. Russell, lyrics by Ronny Graham
 | Field | Value |
 | --- | --- |
 | Opened | 1962-05-19 |
-| Previewed from | — |
+| Previewed from | 1962-05-17 |
+| Previews | 3 |
 | Closed | 1962-09-15 |
 | Performances | 76 |
 | Intermissions | 1 |
@@ -528,6 +699,9 @@ No pre-Broadway engagement recorded.
 | Amedeo | David Opatoshu |
 | Baker | Larry Fuller |
 | Baker | Nino Banome |
+| Baker; Dancer | Larry Fuller |
+| Baker; Dancer; Musician | Nino Banome |
+| Brigadiere; Musician; Pizza Maker; Troubadour | Gene Varrone |
 | Carlo | Al Lanti |
 | Celestina | Lu Leonard |
 | Dancer | Claude Thompson |
@@ -541,17 +715,29 @@ No pre-Broadway engagement recorded.
 | Dancer | Barbara Richman |
 | Dancer | Nikki Sowinski |
 | Dancer | Shellie Farrell |
+| Dancer; Gino; Soup Cook | Thatcher Clarke |
+| Dancer; Helper | Alan Peterson |
+| Dancer; Helper | Alvin Beam |
+| Dancer; Helper; Nino | Adolph Sambogna |
+| Dancer; Salad Chef | Gene Gavin |
+| Dino; Head Chef; Night Club Manager | Buzz Miller |
 | Furniture Dealer | Harry Davis |
+| Furniture Dealer; Professor Panfredoni | Harry Davis |
 | Gino | Thatcher Clarke |
 | Giovanni Venturi | Cesare Siepi |
 | Head Chef | Buzz Miller |
 | Helper | Adolph Sambogna |
+| La Contessa; Singer | Lainie Kazan |
 | Miranda | Michele Lee |
 | Moscolito | Arnold Soboloff |
+| Musician; Professor Musa; Uriti Waiter | Rico Froehlich |
 | Nino | Al Sambogna |
+| Policeman; Singer; Uriti Waiter | Barney Johnston |
 | Salad Chef | Gene Gavin |
 | Signor Bellardi | George S Irving |
+| Signor Brancusi; Singer | John Taliaferro |
 | Signora Elli | Penny Gaston |
+| Signora Elli; Singer | Penny Gaston |
 | Signora Pandolfi | Maria Karnilova |
 | Singer | Tom Head |
 | Singer | Betty Kent |
@@ -567,6 +753,8 @@ No pre-Broadway engagement recorded.
 | Singer | Richard Park |
 | Singer | Rita Metzger |
 | Singer | Ronald Knight |
+| Singer; Uriti Waiter | Ed Dumont |
+| Singer; Uriti Waiter | Joe McGrath |
 | Troubadour | Gene Varrone |
 | Uriti Waiter | Rico Froehlich |
 
@@ -576,10 +764,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance Music Arrangements and Orchestrations | Luther Henderson |
+| Music Orchestrations | Robert Ginzler |
+| Musical Director | Anton Coppola |
+| Vocal Arrangements | Anton Coppola |
 | bookwriter/lyricist | A J Russell |
 | composer | Milton Schafer |
 | lyricist | Ronny Graham |
@@ -590,6 +786,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Buzz Miller |
+| Choreographer | Carol Haney |
+| Director | Stanley Prager |
 | assistant choreographer | Buzz Miller |
 | choreographer | Carol Haney |
 | director | Stanley Prager |
@@ -598,6 +797,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ed Wittstein |
+| Lighting Design | Robert Randolph |
+| Scenic Design | Robert Randolph |
 | costume designer | Ed Wittstein |
 | scenic designer | Robert Randolph |
 
@@ -605,6 +807,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | James D Proctor |
+| Producer | Philip Rose |
 | press | James B Proctor |
 | press representative | James D Proctor |
 | producer | Philip Rose |
@@ -613,6 +817,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Samuel Liff |
+| Stage Manager | Gene Perlowin, Mike Abel |
 | production stage manager | Samuel Liff |
 | stage manager | Gene Perlowin |
 
@@ -624,6 +830,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on <i>The Crime of Giovanni Venturi</i> | Howard Shaw |
+| Book | A J Russell |
+| Lyrics | Ronny Graham |
+| Music | Milton Schafer |
+| Music Arrangements | Robert Ginzler |
 | source material (based on novel) | Howard Shaw |
 
 ## Box Office
@@ -652,7 +863,6 @@ Giovanni Venturi is the owner of a small, family-style trattoria in Rome. When a
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

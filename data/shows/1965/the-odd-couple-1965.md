@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-03-08"
   opening: "1965-03-10"
   closing: "1967-07-02"
 counts:
-  previews: null
+  previews: 2
   performances: 966
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Eddie Bracken"
+      person_id: "26694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pat Hingle"
+      person_id: "86807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Klugman"
+      person_id: "50388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mike Kellin"
+      person_id: "79606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alfred Sandor"
+      person_id: "3050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ralph Williams"
+      person_id: "91230"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Oscar Madison"
+      performer: "Louis Zorich"
+      person_id: "69312"
+      covers: null
+      start: null
+      end: null
+    - character: "Felix Ungar"
+      performer: "Paul Dooley"
+      person_id: "87562"
+      covers: null
+      start: null
+      end: null
+    - character: "Cecily Pigeon; Gwendolyn Pigeon"
+      performer: "Carol Gustafson"
+      person_id: "14730"
+      covers: null
+      start: null
+      end: null
+    - character: "Roy; Vinnie"
+      performer: "Bernard Pollock"
+      person_id: "9667"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,14 +174,42 @@ people:
       role: "director"
       name: "Mike Nichols"
       person_id: "79625"
+    - department: "direction"
+      role: "Director"
+      name: "Mike Nichols"
+      person_id: "79625"
     - department: "design"
       role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
     - role: "producer (original producer)"
       name: "Inc. Nancy Enterprises"
       person_id: "83475"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Original Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Original Producer"
+      name: "Nancy Enterprises, Inc."
+      person_id: "pbp-nancyenterprisesinc"
+    - role: "Original Producer"
+      name: "David J Cogan"
+      person_id: "21877"
   crew:
     - role: "stage manager"
       name: "Bernard Pollock"
@@ -123,8 +217,21 @@ people:
     - role: "production stage manager"
       name: "Harvey Medlinsky"
       person_id: "44587"
+    - role: "Production Stage Manager"
+      name: "Harvey Medlinsky"
+      person_id: "44587"
+    - role: "Stage Manager"
+      name: "Bernard Pollock"
+      person_id: "9667"
+    - role: "Stage Manager"
+      name: "Bernard Pollack"
+      person_id: "9666"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Alfred Sandor"
+      person_id: "3050"
+      character: "Oscar Madison"
 box_office:
   source: null
   first_week: null
@@ -233,11 +340,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -274,7 +378,8 @@ The Odd Couple is a play by Neil Simon. Following its premiere on Broadway in 19
 | Field | Value |
 | --- | --- |
 | Opened | 1965-03-10 |
-| Previewed from | — |
+| Previewed from | 1965-03-08 |
+| Previews | 2 |
 | Closed | 1967-07-02 |
 | Performances | 966 |
 | Intermissions | 0 |
@@ -299,13 +404,30 @@ No pre-Broadway engagement recorded.
 | Oscar Madison | Louis Zorich |
 | Roy | Sidney Armus |
 | Speed | Paul Dooley |
+| Unnamed role | Eddie Bracken |
+| Unnamed role | Alfred Sandor |
+| Unnamed role | Jack Klugman |
+| Unnamed role | Mike Kellin |
+| Unnamed role | Pat Hingle |
+| Unnamed role | Ralph Williams |
 | Vinnie | John Fiedler |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cecily Pigeon; Gwendolyn Pigeon | Carol Gustafson | Understudy/Swing |
+| Felix Ungar | Paul Dooley | Understudy/Swing |
+| Oscar Madison | Louis Zorich | Understudy/Swing |
+| Roy; Vinnie | Bernard Pollock | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Oscar Madison | Alfred Sandor | Replacement Performer |
 
 ## Music
 
@@ -315,18 +437,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Nichols |
 | director | Mike Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Jean Rosenthal |
+| Scenic Designer | Oliver Smith |
 | lighting designer | Jean Rosenthal |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | William Craver |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Original Producer | Arnold Saint Subber, David J Cogan, Nancy Enterprises, Inc. |
+| Press | Harry Nigro |
+| Producer | Arnold Saint Subber |
 | advertising | Ingram Ash |
 | company manager | William Craver |
 | general manager | C Edwin Knill |
@@ -338,6 +471,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Harvey Medlinsky |
+| Stage Manager | Bernard Pollack, Bernard Pollock |
 | production stage manager | Harvey Medlinsky |
 | stage manager | Bernard Pollock |
 
@@ -349,6 +484,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Neil Simon |
 | assistant to ann roth | Albert Wolsky |
 | assistant to oliver smith | Jack Brown |
 | playwright | Neil Simon |
@@ -383,15 +519,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

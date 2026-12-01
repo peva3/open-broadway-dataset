@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-06-19"
   opening: "1986-06-26"
   closing: "1987-01-03"
 counts:
-  previews: null
+  previews: 7
   performances: 221
   intermissions: 0
 runtime_minutes: null
@@ -149,12 +149,80 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Larry Storch"
+      person_id: "64811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marion Ross"
+      person_id: "74188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gary Sandy"
+      person_id: "37760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Frid"
+      person_id: "59133"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Abby Brewster; Martha Brewster"
+      performer: "Virginia Downing"
+      person_id: "107854"
+      covers: null
+      start: null
+      end: null
+    - character: "Officer O'Hara"
+      performer: "Andrew Gorman"
+      person_id: "4707"
+      covers: null
+      start: null
+      end: null
+    - character: "Jonathan Brewster"
+      performer: "J J Johnston"
+      person_id: "49538"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant Rooney; Mr. Gibbs; Mr. Witherspoon; The Rev. Dr. Harper"
+      performer: "John Leighton"
+      person_id: "57969"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Einstein"
+      performer: "Phillip Pruneau"
+      person_id: "89930"
+      covers: null
+      start: null
+      end: null
+    - character: "Elaine Harper"
+      performer: "Karen Trott"
+      person_id: "61847"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Brian Murray"
+      person_id: "12918"
+    - department: "direction"
+      role: "Director"
       name: "Brian Murray"
       person_id: "12918"
     - department: "design"
@@ -173,6 +241,22 @@ people:
       role: "hair designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -180,11 +264,29 @@ people:
     - role: "associate producer"
       name: "Marjorie Martin"
       person_id: "74444"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Act III Productions"
+      person_id: "pbp-actiiiproductions"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Burton C. Kaiser"
+      person_id: "pbp-burtonckaiser"
   crew:
     - role: "production stage manager"
       name: "Elliott Woodruff"
       person_id: "30093"
     - role: "stage manager"
+      name: "Wally Peterson"
+      person_id: "108881"
+    - role: "Production Stage Manager"
+      name: "Elliott Woodruff"
+      person_id: "30093"
+    - role: "Stage Manager"
       name: "Wally Peterson"
       person_id: "108881"
   orchestra: []
@@ -362,11 +464,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -404,7 +503,8 @@ Of the 12 plays written by Kesselring, Arsenic and Old Lace was by far the most 
 | Field | Value |
 | --- | --- |
 | Opened | 1986-06-26 |
-| Previewed from | — |
+| Previewed from | 1986-06-19 |
+| Previews | 7 |
 | Closed | 1987-01-03 |
 | Performances | 221 |
 | Intermissions | 0 |
@@ -437,12 +537,27 @@ No pre-Broadway engagement recorded.
 | Officer O'Hara | Kevin McClarnon |
 | Teddy Brewster | MichaelJohn McGann |
 | The Rev. Dr. Harper | Gwyllum Evans |
+| Unnamed role | Gary Sandy |
+| Unnamed role | Jonathan Frid |
+| Unnamed role | Larry Storch |
+| Unnamed role | Marion Ross |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abby Brewster; Martha Brewster | Virginia Downing | Understudy/Swing |
+| Dr. Einstein | Phillip Pruneau | Understudy/Swing |
+| Elaine Harper | Karen Trott | Understudy/Swing |
+| Jonathan Brewster | J J Johnston | Understudy/Swing |
+| Lieutenant Rooney; Mr. Gibbs; Mr. Witherspoon; The Rev. Dr. Harper | John Leighton | Understudy/Swing |
+| Officer O'Hara | Andrew Gorman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -452,12 +567,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Brian Murray |
 | director | Brian Murray |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jeanne Button |
+| Hair Design | Paul Huntley |
+| Lighting Design | Pat Collins |
+| Scenic Design | Marjorie Kellogg |
 | costume designer | Jeanne Button |
 | hair designer | Paul Huntley |
 | lighting designer | Pat Collins |
@@ -467,6 +587,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Marjorie Martin |
+| Company Manager | Mitchell Brower |
+| General Manager | Ralph Roseman |
+| General Press Representative | Jeffrey Richards |
+| Producer | Act III Productions, Burton C. Kaiser, Elliot Martin, James M Nederlander |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Marjorie Martin |
 | company manager | Mitchell Brower |
@@ -478,6 +604,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Elliott Woodruff |
+| Stage Manager | Wally Peterson |
 | production stage manager | Elliott Woodruff |
 | stage manager | Wally Peterson |
 
@@ -489,6 +617,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original N.Y. Production | Howard Lindsay, Russel Crouse |
+| Original Presenter | Great Lakes Theater Festival |
+| Photographer | Martha Swope and Associates |
+| Writer | Joseph O Kesselring |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Messrs Nederlander |
 
@@ -530,14 +662,10 @@ Jonathan plans to kill Mortimer and Teddy, though Dr. Einstein is reluctant. The
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

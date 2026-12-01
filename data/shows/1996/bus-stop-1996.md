@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-02-03"
   opening: "1996-02-22"
   closing: "1996-03-17"
 counts:
-  previews: null
+  previews: 21
   performances: 29
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1996-02-22"
       end: "1996-03-17"
@@ -93,7 +93,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Grace Hoylard"
+      performer: "Catherine Campbell"
+      person_id: "15331"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -105,6 +111,18 @@ people:
       role: "director"
       name: "Josephine Abady"
       person_id: "60127"
+    - department: "direction"
+      role: "Director"
+      name: "Josephine Abady"
+      person_id: "60127"
+    - department: "direction"
+      role: "Co-Artistic Director"
+      name: "Josephine Abady"
+      person_id: "60127"
+    - department: "direction"
+      role: "Co-Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
     - department: "design"
       role: "lighting designer"
       name: "Dennis Parichy"
@@ -125,10 +143,48 @@ people:
       role: "sound designer"
       name: "Tom Gould"
       person_id: "105413"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hugh Landwehr"
+      person_id: "47695"
+    - department: "design"
+      role: "Costume Design"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Gould"
+      person_id: "105413"
+    - department: "design"
+      role: "Hair"
+      name: "Claus Lulla"
+      person_id: "18886"
+    - department: "design"
+      role: "Make-Up"
+      name: "Claus Lulla"
+      person_id: "18886"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mal Sturchio"
+      person_id: "pbp-malsturchio"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+    - role: "Consulting Producer"
+      name: "Paul Libin"
+      person_id: "87782"
   crew:
     - role: "production stage manager"
       name: "Frank Marino"
@@ -136,6 +192,12 @@ people:
     - role: "stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "Production Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Stage Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
   orchestra: []
   replacements: []
 box_office:
@@ -201,11 +263,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -230,7 +289,7 @@ sources:
 
 # Bus Stop
 
-*Revival play · opened 22 February 1996 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 22 February 1996 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -242,12 +301,13 @@ Bus Stop was adapted as a 1956 film of the same name, directed by Joshua Logan a
 | Field | Value |
 | --- | --- |
 | Opened | 1996-02-22 |
-| Previewed from | — |
+| Previewed from | 1996-02-03 |
+| Previews | 21 |
 | Closed | 1996-03-17 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -272,7 +332,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Grace Hoylard | Catherine Campbell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,6 +348,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Artistic Director | Josephine Abady, Theodore Mann |
+| Director | Josephine Abady |
 | director | Josephine Abady |
 | fight director | B H Barry |
 
@@ -289,6 +357,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Mal Sturchio |
+| Costume Design | Linda Fisher |
+| Hair | Claus Lulla |
+| Lighting Design | Dennis Parichy |
+| Make-Up | Claus Lulla |
+| Scenic Design | Hugh Landwehr |
+| Sound Design | Tom Gould |
+| Wig Design | Paul Huntley |
 | costume designer | Linda Fisher |
 | lighting designer | Dennis Parichy |
 | scenic designer | Hugh Landwehr |
@@ -299,6 +375,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Rosalie Joseph |
+| Circle in the Square Company Manager | Don Roe, Gordon G Forbes |
+| Consulting Producer | Paul Libin |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Irene Gandy, Scott Karpf |
+| Producer | Circle in the Square |
 | advertising | Russek Advertising |
 | casting | Rosalie Joseph |
 | circle in the square company manager | Don Roe |
@@ -309,6 +392,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Marino |
+| Stage Manager | Robert Bennett |
 | production stage manager | Frank Marino |
 | stage manager | "i" Robert Bennett |
 
@@ -320,6 +405,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | KC Ligon |
+| Fight Direction | BH Barry |
+| Photographer | Carol Rosegg |
+| Production Supervisor | Frank Marino |
+| Writer | William Inge |
 | dialect coach | KC Ligon |
 | playwright | William Inge |
 
@@ -354,14 +444,10 @@ The play is set in a diner about 25 miles west of Kansas City in early March 195
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

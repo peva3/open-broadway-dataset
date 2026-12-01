@@ -436,6 +436,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Specialty Dancer"
+      performer: "Adelaide &amp; Hughes"
+      person_id: "pbp-adelaideamphughes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie; Ensemble"
+      performer: "Erma Chase"
+      person_id: "31408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis; Ensemble"
+      performer: "Cullen Clewis"
+      person_id: "20089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisette; Ensemble"
+      performer: "Ruth Matlock"
+      person_id: "97305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jules; Ensemble"
+      performer: "Gerald Moore"
+      person_id: "39916"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -452,8 +487,20 @@ people:
       role: "musical director"
       name: "Leon Rosebrook"
       person_id: "66262"
+    - department: "music"
+      role: "Musical Director"
+      name: "Leon Rosebrook"
+      person_id: "66262"
     - department: "direction"
       role: "choreographer"
+      name: "Johnny Hughes"
+      person_id: "58940"
+    - department: "direction"
+      role: "Director"
+      name: "Carl Carlton"
+      person_id: "14239"
+    - department: "direction"
+      role: "Choreographer"
       name: "Johnny Hughes"
       person_id: "58940"
     - department: "design"
@@ -464,7 +511,18 @@ people:
       role: "costume designer"
       name: "Raymond Tomlinson"
       person_id: "91812"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carl Carlton"
+      person_id: "14239"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raymond Tomlinson"
+      person_id: "91812"
+  producers:
+    - role: "Producer"
+      name: "Carl Carlton"
+      person_id: "14239"
   crew: []
   orchestra: []
   replacements: []
@@ -530,6 +588,7 @@ sources:
 | --- | --- |
 | Opened | 1927-01-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-01-15 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -594,15 +653,20 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rita Crane |
 | Ensemble | Ruth Matlock |
 | Jules | Gerald Moore |
+| Jules; Ensemble | Gerald Moore |
 | Leontine Pantard | Stella Mayhew |
+| Lisette; Ensemble | Ruth Matlock |
 | Louis | Cullen Clewis |
+| Louis; Ensemble | Cullen Clewis |
 | Mammy Dinah | Mercedes Gilbert |
+| Marie; Ensemble | Erma Chase |
 | Paul Joscelyn | Tom Burke |
 | Pere Modeste | AS Byron |
 | Professor Bonalli | James C Morton |
 | Raymond DeLaLange | Luis Alberni |
 | Renita | Vivian Hart |
 | Specialty Dancer | Adelaide  Hughes |
+| Specialty Dancer | Adelaide &amp; Hughes |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -610,10 +674,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Leon Rosebrook |
 | composer | Emil Gerstenberger |
 | lyricist | Howard Johnson |
 | musical director | Leon Rosebrook |
@@ -622,18 +691,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Johnny Hughes |
+| Director | Carl Carlton |
 | choreographer | Johnny Hughes |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raymond Tomlinson |
+| Scenic Design | Carl Carlton |
 | costume designer | Raymond Tomlinson |
 | scenic designer | Carl Carlton |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Carl Carlton |
 
 ## Stage Crew
 
@@ -647,6 +722,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Stewart St Clair |
+| Lyrics | Howard Johnson |
+| Music | Carl Carlton, Emil Gerstenberger |
 | bookwriter | Stewart St Clair |
 
 ## Box Office

@@ -303,6 +303,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "People of St. Omer"
+      performer: "Lena Romano"
+      person_id: "pbp-lenaromano"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -311,6 +318,18 @@ people:
       role: "director (staging)"
       name: "Michael Gordon"
       person_id: "78712"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Flori Waren"
+      person_id: "34338"
     - department: "design"
       role: "scenic designer"
       name: "Charles Elson"
@@ -319,8 +338,30 @@ people:
       role: "costume designer"
       name: "John Boyt"
       person_id: "56949"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Light Projections Supervisor"
+      name: "Leland Watson"
+      person_id: "65897"
   producers:
     - role: "producer"
+      name: "Gayle Stine"
+      person_id: "37852"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
       name: "Gayle Stine"
       person_id: "37852"
   crew:
@@ -330,6 +371,15 @@ people:
     - role: "production stage manager"
       name: "Seymour Milbert"
       person_id: "99384"
+    - role: "Production Stage Manager"
+      name: "Seymour Milbert"
+      person_id: "99384"
+    - role: "Stage Manager"
+      name: "Regis Caddic"
+      person_id: "92074"
+    - role: "Stage Manager"
+      name: "Kurt Cerf"
+      person_id: "64208"
   orchestra: []
   replacements: []
 box_office:
@@ -401,6 +451,7 @@ The Lovers (VI) is the sixth trump or Major Arcana card in most traditional Taro
 | --- | --- |
 | Opened | 1956-05-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-05-12 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -445,6 +496,7 @@ No pre-Broadway engagement recorded.
 | People of St. Omer | Page Johnson |
 | People of St. Omer | Patricia Allaben |
 | People of St. Omer | Peggy Richards |
+| People of St. Omer | Lena Romano |
 | Probus | Morris Carnovsky |
 | Saul | George Ebeling |
 | Sextus | Earl Montgomery |
@@ -462,6 +514,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -470,12 +526,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Flori Waren |
+| Director | Arthur Penn, Michael Gordon |
 | director (staging) | Michael Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Boyt |
+| Light Projections Supervisor | Leland Watson |
+| Lighting Design | Charles Elson |
+| Scenic Design | Charles Elson |
 | costume designer | John Boyt |
 | scenic designer | Charles Elson |
 
@@ -483,12 +545,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Morry Efron |
+| General Press Representative | Reginald Denenholz, Walter Alford, William Fields |
+| Producer | Gayle Stine, The Playwrights' Company |
 | producer | Gayle Stine |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Seymour Milbert |
+| Stage Manager | Kurt Cerf, Regis Caddic |
 | production stage manager | Seymour Milbert |
 | stage manager | Regis Caddic |
 
@@ -500,6 +567,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Researched and Supervised by | Clois Ensor |
+| Writer | Leslie Stevens |
 | playwright | "iii" Leslie Stevens |
 
 ## Box Office

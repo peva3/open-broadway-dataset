@@ -275,6 +275,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Arthur Warren"
+      performer: "Don Beddoe"
+      person_id: "pbp-donbeddoe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wallace"
+      performer: "Spencer Kimbell"
+      person_id: "100683"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -283,10 +297,17 @@ people:
       role: "director (staging)"
       name: "Clarence Derwent"
       person_id: "18605"
+    - department: "direction"
+      role: "Staging"
+      name: "Clarence Derwent"
+      person_id: "18605"
   producers:
     - role: "producer"
       name: "Inc. Walker Towne"
       person_id: "108801"
+    - role: "Producer"
+      name: "Walker Towne, Inc."
+      person_id: "pbp-walkertowneinc"
   crew: []
   orchestra: []
   replacements: []
@@ -353,6 +374,7 @@ sources:
 | --- | --- |
 | Opened | 1931-11-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 68 |
 | Intermissions | 0 |
@@ -374,6 +396,7 @@ No pre-Broadway engagement recorded.
 | Another Stagehand | Rudolph Gratz |
 | Antoinette Ranconi | Lorna Elliott |
 | Arthur Warren | Donald Beddoe |
+| Arthur Warren | Don Beddoe |
 | Corbett West | Albert Vees |
 | Craig | Fred House |
 | Doaks | Frank Verigun |
@@ -399,6 +422,7 @@ No pre-Broadway engagement recorded.
 | Stagehand | SK Binyon |
 | Stein | James Seymour |
 | Thompson | Richard Galli |
+| Wallace | Spencer Kimbell |
 | Wallace | Spenser Kimbell |
 | Weaver | JS McLaughlin |
 | Wiener | Con MacSunday |
@@ -410,6 +434,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -418,6 +446,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clarence Derwent |
 | director (staging) | Clarence Derwent |
 
 ## Design
@@ -428,6 +457,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Walker Towne, Inc. |
 | producer | Inc. Walker Towne |
 
 ## Stage Crew
@@ -442,6 +472,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | David Boehm, Murdock Pemberton |
 | playwright | Murdock Pemberton |
 
 ## Box Office

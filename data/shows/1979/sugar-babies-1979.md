@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-10-04"
   opening: "1979-10-08"
   closing: "1982-08-28"
 counts:
@@ -247,7 +247,141 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mickey"
+      performer: "Mickey Rooney"
+      person_id: "79498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Tom Boyd"
+      person_id: "105304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Peter Leeds"
+      person_id: "89294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy"
+      performer: "Jimmy Mathews"
+      person_id: "55680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scot"
+      performer: "Scot Stewart"
+      person_id: "98922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid"
+      performer: "Sid Stone"
+      person_id: "100046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bob Williams"
+      person_id: "12181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble: A Sugar Baby"
+      performer: "Christine Busini"
+      person_id: "17899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble: A Sugar Baby"
+      performer: "Chris Elia"
+      person_id: "17699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble: A Sugar Baby"
+      performer: "Barbara Hanks"
+      person_id: "8244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble: A Sugar Baby"
+      performer: "Barbara Mandra"
+      person_id: "8305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble: A Sugar Baby"
+      performer: "Robin Manus"
+      person_id: "95154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble: A Sugar Baby"
+      performer: "Linda Ravinsky"
+      person_id: "67811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble: A Sugar Baby"
+      performer: "Rose Scudder"
+      person_id: "96221"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jack; Jimmy; Mickey; Peter; Sid"
+      performer: "Tom Boyd"
+      person_id: "105304"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom"
+      performer: "Hank Brunjes"
+      person_id: "43044"
+      covers: null
+      start: null
+      end: null
+    - character: "Jillian"
+      performer: "Diane Duncan"
+      person_id: "23370"
+      covers: null
+      start: null
+      end: null
+    - character: "Scot"
+      performer: "Michael Radigan"
+      person_id: "79088"
+      covers: null
+      start: null
+      end: null
+    - character: "Jillian"
+      performer: "Michele Rogers"
+      person_id: "79395"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann"
+      performer: "Rose Scudder"
+      person_id: "96221"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -303,6 +437,34 @@ people:
       role: "vocal arrangements (additional arrangements)"
       name: "Ralph Blane"
       person_id: "91008"
+    - department: "music"
+      role: "Musical Director"
+      name: "Glen Roven"
+      person_id: "40935"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Patrick Holland"
+      person_id: "87199"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Bill Grossman"
+      person_id: "pbp-billgrossman"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Arthur Malvin"
+      person_id: "7167"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Dick Hyman"
+      person_id: "23479"
+    - department: "music"
+      role: "Additional Vocal Arrangements"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Additional Vocal Arrangements"
+      name: "Ralph Blane"
+      person_id: "91008"
     - department: "direction"
       role: "director (staging)"
       name: "Ernest Flatt"
@@ -315,6 +477,18 @@ people:
       role: "assistant choreographer"
       name: "Toni Kaye"
       person_id: "105800"
+    - department: "direction"
+      role: "Staging"
+      name: "Ernest O Flatt"
+      person_id: "31552"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ernest O Flatt"
+      person_id: "31552"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Toni Kaye"
+      person_id: "105800"
     - department: "design"
       role: "hair designer"
       name: "Joseph Dal Corso"
@@ -323,6 +497,22 @@ people:
       role: "scenic designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
+    - department: "design"
+      role: "Hair Design"
+      name: "Joseph Dal Corso"
+      person_id: "59522"
   producers:
     - role: "producer (in association with)"
       name: "Columbia Pictures"
@@ -330,6 +520,21 @@ people:
     - role: "associate producer"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "Producer"
+      name: "Harry Rigby"
+      person_id: "44342"
+    - role: "Associate Producer"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Associate Producer"
+      name: "Thomas Walton Associates"
+      person_id: "pbp-thomaswaltonassociates"
+    - role: "Associate Producer"
+      name: "Frank Montalvo"
+      person_id: "35785"
   crew:
     - role: "stage manager"
       name: "Bob Burland"
@@ -340,8 +545,83 @@ people:
     - role: "production stage manager"
       name: "Kay Vance"
       person_id: "62898"
+    - role: "Production Stage Manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Stage Manager"
+      name: "Bob Burland"
+      person_id: "11950"
+    - role: "Assistant Stage Manager"
+      name: "Jay B Jacobson"
+      person_id: "53237"
+    - role: "Assistant Stage Manager"
+      name: "David Campbell"
+      person_id: "21597"
+    - role: "Production Stage Manager"
+      name: "Kay Vance"
+      person_id: "62898"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bob Heath"
+      person_id: "12023"
+      character: "A Member of the Gaiety Quartet"
+    - role: "Replacement Performer"
+      name: "Dirk Lumbard"
+      person_id: "23641"
+      character: "A Member of the Gaiety Quartet"
+    - role: "Replacement Performer"
+      name: "Ken Mitchell"
+      person_id: "63200"
+      character: "A Member of the Gaiety Quartet"
+    - role: "Replacement Performer"
+      name: "Jane Summerhays"
+      person_id: "52771"
+      character: "Ann"
+    - role: "Replacement Performer"
+      name: "Carol Ann Basch"
+      person_id: "14663"
+      character: "Ensemble: A Sugar Baby"
+    - role: "Replacement Performer"
+      name: "Kaylyn Dillehay"
+      person_id: "62920"
+      character: "Ensemble: A Sugar Baby"
+    - role: "Replacement Performer"
+      name: "Candy Durkin"
+      person_id: "pbp-candydurkin"
+      character: "Ensemble: A Sugar Baby"
+    - role: "Replacement Performer"
+      name: "Carole Cotter"
+      person_id: "pbp-carolecotter"
+      character: "Ensemble: A Sugar Baby"
+    - role: "Replacement Performer"
+      name: "Clare Leach"
+      person_id: "pbp-clareleach"
+      character: "Ensemble: A Sugar Baby"
+    - role: "Replacement Performer"
+      name: "Kimberly Dean"
+      person_id: "pbp-kimberlydean"
+      character: "Ensemble: A Sugar Baby"
+    - role: "Replacement Performer"
+      name: "Laurie Diamond"
+      person_id: "pbp-lauriediamond"
+      character: "Ensemble: A Sugar Baby"
+    - role: "Replacement Performer"
+      name: "Melanie Montana"
+      person_id: "pbp-melaniemontana"
+      character: "Ensemble: A Sugar Baby"
+    - role: "Replacement Performer"
+      name: "Regina Newsome"
+      person_id: "pbp-reginanewsome"
+      character: "Ensemble: A Sugar Baby"
+    - role: "Replacement Performer"
+      name: "Tom Boyd"
+      person_id: "105304"
+      character: "Maxie"
+    - role: "Replacement Performer"
+      name: "Maxie Furman"
+      person_id: "pbp-maxiefurman"
+      character: "Mickey; Sid"
 box_office:
   source: null
   first_week: null
@@ -491,12 +771,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -524,7 +802,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1979-10-08 |
-| Previewed from | — |
+| Previewed from | 1979-10-04 |
+| Previews | unknown |
 | Closed | 1982-08-28 |
 | Performances | 1,208 |
 | Intermissions | 1 |
@@ -547,14 +826,21 @@ No pre-Broadway engagement recorded.
 | A Member of the Gaiety Quartet | Michael Radigan |
 | Ann | Ann Miller |
 | Ensemble: A Sugar Baby | Terpsie Toon |
+| Ensemble: A Sugar Baby | Chris Elia |
+| Ensemble: A Sugar Baby | Christine Busini |
 | Ensemble: A Sugar Baby | Debbie Gornay |
 | Ensemble: A Sugar Baby | Diane Duncan |
 | Ensemble: A Sugar Baby | Faye Fujisaki Mar |
 | Ensemble: A Sugar Baby | Jeri Kansas |
 | Ensemble: A Sugar Baby | Laura Booth |
 | Ensemble: A Sugar Baby | Laurie Sloan |
+| Ensemble: A Sugar Baby | Linda Ravinsky |
 | Ensemble: A Sugar Baby | Michele Rogers |
+| Ensemble: A Sugar Baby | Barbara Hanks |
+| Ensemble: A Sugar Baby | Barbara Mandra |
 | Ensemble: A Sugar Baby | Patti Watson |
+| Ensemble: A Sugar Baby | Robin Manus |
+| Ensemble: A Sugar Baby | Rose Scudder |
 | Featured Performer | Sid Stone |
 | Featured Performer | Tom Boyd |
 | Featured Performer | Bob Williams |
@@ -564,6 +850,12 @@ No pre-Broadway engagement recorded.
 | Featured Performer | Scot Stewart |
 | Jack | Jack Fletcher |
 | Jillian | Ann Jillian |
+| Jimmy | Jimmy Mathews |
+| Mickey | Mickey Rooney |
+| Performer | Bob Williams |
+| Peter | Peter Leeds |
+| Scot | Scot Stewart |
+| Sid | Sid Stone |
 | Sugar Baby | Chris Elia |
 | Sugar Baby | Christine Busini |
 | Sugar Baby | Linda Ravinsky |
@@ -571,17 +863,50 @@ No pre-Broadway engagement recorded.
 | Sugar Baby | Barbara Mandra |
 | Sugar Baby | Robin Manus |
 | Sugar Baby | Rose Scudder |
+| Tom | Tom Boyd |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ann | Rose Scudder | Understudy/Swing |
+| Jack; Jimmy; Mickey; Peter; Sid | Tom Boyd | Understudy/Swing |
+| Jillian | Diane Duncan | Understudy/Swing |
+| Jillian | Michele Rogers | Understudy/Swing |
+| Scot | Michael Radigan | Understudy/Swing |
+| Tom | Hank Brunjes | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Member of the Gaiety Quartet | Bob Heath | Replacement Performer |
+| A Member of the Gaiety Quartet | Dirk Lumbard | Replacement Performer |
+| A Member of the Gaiety Quartet | Ken Mitchell | Replacement Performer |
+| Ann | Jane Summerhays | Replacement Performer |
+| Ensemble: A Sugar Baby | Carol Ann Basch | Replacement Performer |
+| Ensemble: A Sugar Baby | Kaylyn Dillehay | Replacement Performer |
+| Ensemble: A Sugar Baby | Candy Durkin | Replacement Performer |
+| Ensemble: A Sugar Baby | Carole Cotter | Replacement Performer |
+| Ensemble: A Sugar Baby | Clare Leach | Replacement Performer |
+| Ensemble: A Sugar Baby | Kimberly Dean | Replacement Performer |
+| Ensemble: A Sugar Baby | Laurie Diamond | Replacement Performer |
+| Ensemble: A Sugar Baby | Melanie Montana | Replacement Performer |
+| Ensemble: A Sugar Baby | Regina Newsome | Replacement Performer |
+| Maxie | Tom Boyd | Replacement Performer |
+| Mickey; Sid | Maxie Furman | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Vocal Arrangements | Hugh Martin, Ralph Blane |
+| Associate Conductor | Bill Grossman, Patrick Holland |
+| Music Orchestrations | Dick Hyman |
+| Musical Director | Glen Roven |
+| Vocal Arrangements | Arthur Malvin |
 | associate conductor | Patrick Holland |
 | composer (additional music) | Herbert Stothart |
 | composer (additional) | Herbert Stothart |
@@ -600,6 +925,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Toni Kaye |
+| Choreographer | Ernest O Flatt |
+| Staging | Ernest O Flatt |
 | assistant choreographer | Toni Kaye |
 | director (sketches director) | Rudy Tronto |
 | director (staging) | Ernest Flatt |
@@ -608,6 +936,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Hair Design | Joseph Dal Corso |
+| Lighting Design | Gilbert V. Hemsley Jr. |
+| Scenic Design | Raoul Pène+Du+Bois |
 | hair designer | Joseph Dal Corso |
 | scenic designer | Raoul Pène+Du+Bois |
 
@@ -615,6 +947,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Frank Montalvo, Jack Schlissel, Thomas Walton Associates |
+| Casting | Elizabeth R Woodman |
+| Company Manager | Alan Wasser |
+| General Manager | Jack Schlissel, Jay Kingwill, The Kingwill Office |
+| General Manager: | Larry Goossen |
+| General Press Representative | Henry Luhrman Associates, Kevin P McAnarney |
+| Producer | Harry Rigby, Terry Allen Kramer |
 | assistant to the general managers | Susan Sampliner |
 | associate producer | Jack Schlissel |
 | casting | Elizabeth R Woodman |
@@ -626,6 +965,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Campbell, Jay B Jacobson |
+| Production Stage Manager | Kay Vance, Thomas A Kelly |
+| Stage Manager | Bob Burland |
 | assistant stage manager | Jay B Jacobson |
 | production stage manager | Kay Vance |
 | stage manager | Bob Burland |
@@ -638,6 +980,20 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Arthur Malvin, Eugene West, George Oppenheimer, Irwin Dash, Jack Frost, Jay Livingston, Ray Evans, Ted Koehler |
+| Additional Music | Arthur Malvin, George Oppenheimer, Herbert P Stothart, Jay Livingston, Ray Evans |
+| Conception | Harry Rigby, Ralph G. Allen |
+| Conducted | Larry Blank |
+| Dance Arrangements | Arnold Gross |
+| Dance Captain | Bob Heath, Hank Brunjes, Laurie Sloan |
+| Doves Trainer | Ed Krieg |
+| Entire Production Supervisor | Ernest O Flatt |
+| Lyrics | Al Dubin, Dorothy Fields |
+| Music | Jimmy McHugh |
+| Poster Art | Hilary Knight |
+| Produced In Association With | Columbia Pictures |
+| Sketches Directed | Rudy Tronto |
+| Sketches based on traditional material written by | Ralph G. Allen |
 | assistant to mr. hemsley | James Sprading |
 | conceiver | Harry Rigby |
 | dance captain | Laurie Sloan |
@@ -674,15 +1030,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

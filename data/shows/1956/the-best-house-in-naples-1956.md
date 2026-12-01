@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1956-10-26"
       end: "1956-10-27"
@@ -204,7 +204,7 @@ sources:
 
 # The Best House in Naples
 
-*Original play · opened 26 October 1956 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 26 October 1956 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -212,11 +212,12 @@ sources:
 | --- | --- |
 | Opened | 1956-10-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-10-27 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -245,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

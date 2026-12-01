@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-12-26"
   opening: "1999-01-14"
   closing: "2001-08-25"
 counts:
@@ -261,7 +261,85 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ben Vereen"
+      person_id: "9327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Reinking"
+      person_id: "5393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bebe Neuwirth"
+      person_id: "8957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephanie Pope"
+      person_id: "101163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Holly Ireland"
+      person_id: "pbp-hollyireland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Macleod"
+      person_id: "76042"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Bill Burns"
+      person_id: "11061"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Susan Lamontagne"
+      person_id: "102127"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Deborah Leamy"
+      person_id: "22694"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Sean Palmer"
+      person_id: "99164"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Josh Rhodes"
+      person_id: "60323"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "J Kathleen Watkins"
+      person_id: "49570"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -289,6 +367,30 @@ people:
       role: "composer"
       name: "Richard A Whiting"
       person_id: "92455"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick Brady"
+      person_id: "87151"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick Brady"
+      person_id: "87151"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ethyl Will"
+      person_id: "32267"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "Ann Reinking"
@@ -313,6 +415,46 @@ people:
       role: "assistant to the director"
       name: "Kurt Stamm"
       person_id: "64236"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
+    - department: "direction"
+      role: "Choreography Re-creations"
+      name: "Chet Walker"
+      person_id: "17577"
+    - department: "direction"
+      role: "Co-Director"
+      name: "Ann Reinking"
+      person_id: "5393"
+    - department: "direction"
+      role: "Co-Choreographer"
+      name: "Ann Reinking"
+      person_id: "5393"
+    - department: "direction"
+      role: "Original Choreographer"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Kurt Stamm"
+      person_id: "64236"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Debra McWaters"
+      person_id: "22739"
+    - department: "direction"
+      role: "Technical Director"
+      name: "James Milburn"
+      person_id: "51918"
+    - department: "direction"
+      role: "Associate Technical Director"
+      name: "Guy Kwan"
+      person_id: "pbp-guykwan"
+    - department: "direction"
+      role: "Livent (U.S.) Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
     - department: "design"
       role: "lighting designer"
       name: "Andrew Bridge"
@@ -341,6 +483,62 @@ people:
       role: "associate lighting designer"
       name: "Vivien Leone"
       person_id: "108228"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Andrew Bridge"
+      person_id: "4655"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Livent Assoc. Costume Designer / Production Costume Coordinator"
+      name: "Janet Grant"
+      person_id: "52870"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Hyun Joo Kim"
+      person_id: "47849"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Melanie Huston"
+      person_id: "78043"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Nancy Granfield"
+      person_id: "pbp-nancygranfield"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Eric Chenault"
+      person_id: "pbp-ericchenault"
   producers:
     - role: "executive producer"
       name: "Beth Williams"
@@ -348,6 +546,15 @@ people:
     - role: "producer"
       name: "\"U.S.\" Livent Inc."
       person_id: "68119"
+    - role: "Producer"
+      name: "Livent, Inc."
+      person_id: "pbp-liventinc"
+    - role: "Executive Producer"
+      name: "Beth Williams"
+      person_id: "10352"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
   crew:
     - role: "assistant stage manager"
       name: "Andrew Neal"
@@ -358,8 +565,241 @@ people:
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "Stage Manager"
+      name: "Lori Lundquist"
+      person_id: "68646"
+    - role: "Stage Manager"
+      name: "Mary Harwell"
+      person_id: "pbp-maryharwell"
+    - role: "Production Stage Manager"
+      name: "Marybeth Abel"
+      person_id: "76381"
+    - role: "1st Assistant Stage Manager"
+      name: "Bryan Landrine"
+      person_id: "13303"
+    - role: "Assistant Stage Manager"
+      name: "Chris Jamros"
+      person_id: "pbp-chrisjamros"
+    - role: "Assistant Stage Manager"
+      name: "Andrew Neal"
+      person_id: "4769"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Mike Hall"
+      person_id: "pbp-mikehall"
+      chair: null
+    - instrument: "Drums"
+      performer: "Perry Cavari"
+      person_id: "88932"
+      chair: null
+    - instrument: "Guitar"
+      performer: "David Spinozza"
+      person_id: "22305"
+      chair: null
+    - instrument: "Percussion"
+      performer: "James Saporito"
+      person_id: "52129"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jim Pugh"
+      person_id: "55539"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trombone/Tuba"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Craig Johnson"
+      person_id: "19972"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Walt Weiskopf"
+      person_id: "pbp-waltweiskopf"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Allen Won"
+      person_id: "3834"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Edward Joffe"
+      person_id: "28024"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dale Kleps"
+      person_id: "20527"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Bill Easley"
+      person_id: "pbp-billeasley"
+      chair: null
+    - instrument: "Featured Songs (\"Calypso\", \"From the Edge\", \"Percussion 4\")"
+      performer: "Gordon Lowry Harrell"
+      person_id: "41310"
+      chair: null
+    - instrument: "Featured Songs (\"I Love a Piano\")"
+      performer: "Irving Berlin"
+      person_id: "48723"
+      chair: null
+    - instrument: "Featured Songs with Lyrics (\"I Love a Piano\")"
+      performer: "Irving Berlin"
+      person_id: "48723"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Terace Jones"
+      person_id: "103412"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Byron Easley"
+      person_id: "13632"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Curtis Holbrook"
+      person_id: "20133"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Dylis Croman"
+      person_id: "26009"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Greg Graham"
+      person_id: "41883"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "James Kinney"
+      person_id: "51754"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Jennifer Savelli"
+      person_id: "54601"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Jill Nicklaus"
+      person_id: "55396"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Jody Reynard"
+      person_id: "56210"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Josh Rhodes"
+      person_id: "60323"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Julio Monge"
+      person_id: "61321"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Kathryn Mowat Murphy"
+      person_id: "62669"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Keith Roberts"
+      person_id: "63017"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Ken Alan"
+      person_id: "63131"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Mark Arvin"
+      person_id: "74568"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Meg Gillentine"
+      person_id: "77941"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Parker Esse"
+      person_id: "86734"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Reva Rice"
+      person_id: "92300"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Sharon Moore"
+      person_id: "99539"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Aaron Felske"
+      person_id: "pbp-aaronfelske"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Angel Creeks"
+      person_id: "pbp-angelcreeks"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Anne Hawthorne"
+      person_id: "pbp-annehawthorne"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Ashley Bachner"
+      person_id: "pbp-ashleybachner"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Edwaard Liang"
+      person_id: "pbp-edwaardliang"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Lynne Calamia"
+      person_id: "pbp-lynnecalamia"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Rick Delancy"
+      person_id: "pbp-rickdelancy"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Tracy Terstriep"
+      person_id: "106089"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Christopher Windom"
+      person_id: "18178"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Francesca Harper"
+      person_id: "34908"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "JP Christensen"
+      person_id: "49967"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Marc Oka"
+      person_id: "72035"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Mark C. Reis"
+      person_id: "pbp-markcreis"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Robin Lewis"
+      person_id: "pbp-robinlewis"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Suzanne Harrer"
+      person_id: "pbp-suzanneharrer"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1998-12-27"
@@ -1208,12 +1648,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1251,7 +1688,8 @@ Fosse is a three-act musical revue showcasing the choreography of Bob Fosse. The
 | Field | Value |
 | --- | --- |
 | Opened | 1999-01-14 |
-| Previewed from | — |
+| Previewed from | 1998-12-26 |
+| Previews | unknown |
 | Closed | 2001-08-25 |
 | Performances | 1,093 |
 | Intermissions | 1 |
@@ -1293,6 +1731,7 @@ No pre-Broadway engagement recorded.
 | Performer | Marc Calamia |
 | Performer | Mary Ann Lamb |
 | Performer | "i" Mary Macleod |
+| Performer | Mary Macleod |
 | Performer | Michael Paternostro |
 | Performer | Rachelle Rak |
 | Performer | Scott Jovovich |
@@ -1300,17 +1739,73 @@ No pre-Broadway engagement recorded.
 | Performer | Sean Palmer |
 | Performer | Sergio Trujillo |
 | Performer | Shannon Lewis |
+| Performer | Holly Ireland |
+| Unnamed role | Stephanie Pope |
+| Unnamed role | Ann Reinking |
+| Unnamed role | Bebe Neuwirth |
+| Unnamed role | Ben Vereen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Susan Lamontagne | Understudy/Swing |
+| Swing | Bill Burns | Understudy/Swing |
+| Swing | Deborah Leamy | Understudy/Swing |
+| Swing | J Kathleen Watkins | Understudy/Swing |
+| Swing | Josh Rhodes | Understudy/Swing |
+| Swing | Sean Palmer | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Terace Jones | Replacement Performer |
+| Performer | Byron Easley | Replacement Performer |
+| Performer | Curtis Holbrook | Replacement Performer |
+| Performer | Dylis Croman | Replacement Performer |
+| Performer | Greg Graham | Replacement Performer |
+| Performer | James Kinney | Replacement Performer |
+| Performer | Jennifer Savelli | Replacement Performer |
+| Performer | Jill Nicklaus | Replacement Performer |
+| Performer | Jody Reynard | Replacement Performer |
+| Performer | Josh Rhodes | Replacement Performer |
+| Performer | Julio Monge | Replacement Performer |
+| Performer | Kathryn Mowat Murphy | Replacement Performer |
+| Performer | Keith Roberts | Replacement Performer |
+| Performer | Ken Alan | Replacement Performer |
+| Performer | Mark Arvin | Replacement Performer |
+| Performer | Meg Gillentine | Replacement Performer |
+| Performer | Parker Esse | Replacement Performer |
+| Performer | Reva Rice | Replacement Performer |
+| Performer | Sharon Moore | Replacement Performer |
+| Performer | Aaron Felske | Replacement Performer |
+| Performer | Angel Creeks | Replacement Performer |
+| Performer | Anne Hawthorne | Replacement Performer |
+| Performer | Ashley Bachner | Replacement Performer |
+| Performer | Edwaard Liang | Replacement Performer |
+| Performer | Lynne Calamia | Replacement Performer |
+| Performer | Rick Delancy | Replacement Performer |
+| Swing | Tracy Terstriep | Replacement Performer |
+| Swing | Christopher Windom | Replacement Performer |
+| Swing | Francesca Harper | Replacement Performer |
+| Swing | JP Christensen | Replacement Performer |
+| Swing | Marc Oka | Replacement Performer |
+| Swing | Mark C. Reis | Replacement Performer |
+| Swing | Robin Lewis | Replacement Performer |
+| Swing | Suzanne Harrer | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Ethyl Will |
+| Conductor | Patrick Brady |
+| Musical Director | Patrick Brady |
+| Musical Supervisor | Gordon Lowry Harrell |
+| Orchestrations | Doug Besterman, Ralph Burns |
 | associate conductor | Ethyl Will |
 | composer | Richard A Whiting |
 | lyricist | Jerry Jeff Walker |
@@ -1322,6 +1817,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Debra McWaters |
+| Assistant to the Director | Kurt Stamm |
+| Associate Technical Director | Guy Kwan |
+| Choreography Re-creations | Chet Walker |
+| Co-Choreographer | Ann Reinking |
+| Co-Director | Ann Reinking |
+| Director | Richard Maltby Jr. |
+| Livent (U.S.) Artistic Director | Todd Haimes |
+| Original Choreographer | Bob Fosse |
+| Technical Director | James Milburn |
 | assistant choreographer | Debra McWaters |
 | assistant to the director | Kurt Stamm |
 | choreographer (co-choreographer) | Ann Reinking |
@@ -1333,6 +1838,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Melanie Huston, Nancy Granfield |
+| Assistant Lighting Design | Eric Chenault |
+| Assistant Scenic Design | Emily Beck, Hyun Joo Kim |
+| Associate Costume Design | Mitchell Bloom |
+| Associate Lighting Design | Vivien Leone |
+| Associate Scenic Design | Peter Eastman |
+| Associate Sound Design | Peter Hylenski |
+| Costume Design | Santo Loquasto |
+| Lighting Design | Andrew Bridge |
+| Livent Assoc. Costume Designer / Production Costume Coordinator | Janet Grant |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Jonathan Deans |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | Vivien Leone |
 | associate scenic designer | Peter Eastman |
@@ -1345,6 +1862,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Company Manager | Suzanne Prueter |
+| Assistant to General Manager | Bill Klemm |
+| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
+| Company Manager | Steve Quinn |
+| Executive Producer | Beth Williams |
+| General Manager | Frank Scardino |
+| Marketing | FourFront, Inc. |
+| Press Representative | Mary Bryant, Wayne Wolfe |
+| Producer | Clear Channel Entertainment, Livent, Inc. |
+| Vice President, Casting and Creative Development, Livent | Arnold J. Mungioli |
 | assistant to general manager | Bill Klemm |
 | casting | Amy Schecter |
 | company manager | Steve Quinn |
@@ -1358,18 +1885,85 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Assistant Stage Manager | Bryan Landrine |
 | 1st assistant stage manager | Bryan Landrine |
+| Assistant Stage Manager | Andrew Neal, Chris Jamros |
+| Production Stage Manager | Mary Porter Hall, Marybeth Abel |
+| Stage Manager | Lori Lundquist, Mary Harwell |
 | assistant stage manager | Andrew Neal |
 | production stage manager | Mary Porter Hall |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Mike Hall |
+| Drums | Perry Cavari |
+| Featured Songs ("Calypso", "From the Edge", "Percussion 4") | Gordon Lowry Harrell |
+| Featured Songs ("I Love a Piano") | Irving Berlin |
+| Featured Songs with Lyrics ("I Love a Piano") | Irving Berlin |
+| Guitar | David Spinozza |
+| Percussion | James Saporito |
+| Trombone | Jim Pugh, Keith O'Quinn |
+| Trombone/Tuba | Jeffrey Nelson |
+| Trumpet | Craig Johnson, Don Downs, Glenn Drewes, Scott Wendholt |
+| Woodwinds | Allen Won, Bill Easley, Dale Kleps, Edward Joffe, Walt Weiskopf |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Artistic Advisor | Gwen Verdon |
+| Conceiver | Ann Reinking, Chet Walker, Richard Maltby Jr. |
+| Dance Captain | Angel Creeks, Bill Burns, Brad Musgrove, Lainie Sakakura |
+| Dance Reconstructions | Brad Musgrove, Lainie Sakakura |
+| Featured Songs ("Big Noise From Winnetka") | Bob Haggart, Ray Bauduc |
+| Featured Songs ("Big Spender", "Rich Man's Frug") | Cy Coleman |
+| Featured Songs ("Christopher Columbus") | Leon Barry |
+| Featured Songs ("Cool Hand Luke") | Lalo Schifrin |
+| Featured Songs ("Crunchy Granola Suite") | Neil Diamond |
+| Featured Songs ("Dancin' Dan" ("Me and My Shadow")) | Al Jolson, Dave Dreyer |
+| Featured Songs ("Dancing in the Dark") | Arthur Schwartz |
+| Featured Songs ("From This Moment On") | Cole Porter |
+| Featured Songs ("Glory", "Manson Trio") | Stephen Schwartz |
+| Featured Songs ("Got No Room for Mr. Gloom") | Jule Styne |
+| Featured Songs ("Hooray For Hollywood") | Richard A Whiting |
+| Featured Songs ("I Gotcha") | Joe Tex |
+| Featured Songs ("I Wanna Be a Dancin' Man") | Harry Warren |
+| Featured Songs ("Life is Just a Bowl of Cherries", "Bye Bye Blackbird") | Ray Henderson |
+| Featured Songs ("Mr. Bojangles") | Jerry Jeff Walker |
+| Featured Songs ("Nowadays", "Mein Herr", "Razzle Dazzle", "Hot Honey Rag") | John Kander |
+| Featured Songs ("Sing, Sing, Sing") | Louis Prima |
+| Featured Songs ("Snake in the Grass") | Frederick Loewe |
+| Featured Songs ("Steam Heat", "Shoeless Joe From Hannibal, Mo") | Jerry Ross, Richard Adler |
+| Featured Songs ("Take Off With Us - Three Pas De Deux") | Stanley Lebowsky |
+| Featured Songs ("There'll Be Some Changes Made") | W. Benton Overstreet |
+| Featured Songs ("Walking the Cat", "Silky Thoughts") | Patrick Brady |
+| Featured Songs ("Who's Sorry Now?") | Harry Ruby |
+| Featured Songs with Lyrics ("Big Noise From Winnetka") | Bob Crosby, Gil Rodin |
+| Featured Songs with Lyrics ("Big Spender") | Dorothy Fields |
+| Featured Songs with Lyrics ("Bye Bye Blackbird") | Mort Dixon |
+| Featured Songs with Lyrics ("Christopher Columbus") | Andy Razaf |
+| Featured Songs with Lyrics ("Crunchy Granola Suite") | Neil Diamond |
+| Featured Songs with Lyrics ("Dancin' Dan" ("Me and My Shadow")) | Billy Rose |
+| Featured Songs with Lyrics ("Dancing in the Dark") | Howard Dietz |
+| Featured Songs with Lyrics ("From This Moment On") | Cole Porter |
+| Featured Songs with Lyrics ("Glory", "Manson Trio") | Stephen Schwartz |
+| Featured Songs with Lyrics ("Got No Room for Mr. Gloom") | Leo Robin |
+| Featured Songs with Lyrics ("I Gotcha") | Joe Tex |
+| Featured Songs with Lyrics ("I Wanna Be a Dancin' Man", "Hooray For Hollywood") | Johnny Mercer |
+| Featured Songs with Lyrics ("Life is Just a Bowl of Cherries") | Buddy DeSylva, Lew Brown |
+| Featured Songs with Lyrics ("Mr. Bojangles") | Jerry Jeff Walker |
+| Featured Songs with Lyrics ("Nowadays", "Mein Herr", "Razzle Dazzle") | Fred Ebb |
+| Featured Songs with Lyrics ("Sing, Sing, Sing") | Louis Prima |
+| Featured Songs with Lyrics ("Steam Heat", "Shoeless Joe From Hannibal, Mo") | Jerry Ross, Richard Adler |
+| Featured Songs with Lyrics ("Take Off With Us - Three Pas De Deux") | Frederick K. Tobias |
+| Featured Songs with Lyrics ("There'll Be Some Changes Made") | Billy Higgins |
+| Featured Songs with Lyrics ("Who's Sorry Now?") | Bert Kalmar, Ted Snyder |
+| Music Arrangements | Gordon Lowry Harrell |
+| Musical Coordinator | John Miller |
+| Production Photographer | Catherine Ashmore, Joan Marcus |
+| Synthesizer | Ethyl Will, Jon Werking, Seth Farber |
 | conceiver | Chet Walker |
 | dance captain | Lainie Sakakura |
 | musical coordinator | John Miller |
@@ -1420,14 +2014,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

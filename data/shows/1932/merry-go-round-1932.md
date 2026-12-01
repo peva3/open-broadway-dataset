@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-04-22"
-  closing: null
+  closing: "1932-06-01"
 counts:
   previews: null
   performances: 48
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1932-04-22"
-      end: null
+      end: "1932-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -240,6 +240,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mailman"
+      performer: "John Bell"
+      person_id: "pbp-johnbell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beachley; Butch"
+      performer: "Harry Bellaver"
+      person_id: "43755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May; Nurse"
+      performer: "Glorian Gray"
+      person_id: "41163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge MacMurray"
+      performer: "Frank A Howson"
+      person_id: "35156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly; Nurse"
+      performer: "Nina Melville"
+      person_id: "84953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dougherty"
+      performer: "Lawrence O'Brien"
+      person_id: "65363"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,7 +290,17 @@ people:
       role: "director (staging)"
       name: "Walter Hart"
       person_id: "109097"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Walter Hart"
+      person_id: "109097"
+  producers:
+    - role: "Producer"
+      name: "Walter Hart"
+      person_id: "109097"
+    - role: "Producer"
+      name: "Michael Blankfort"
+      person_id: "78473"
   crew: []
   orchestra: []
   replacements: []
@@ -285,7 +337,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -315,12 +366,13 @@ sources:
 | --- | --- |
 | Opened | 1932-04-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-06-01 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -333,24 +385,30 @@ No pre-Broadway engagement recorded.
 | Alice | Diane Crystal |
 | Assistant District Attorney Wade | Robert H Gordon |
 | Beachley | Harry Bellaver |
+| Beachley; Butch | Harry Bellaver |
 | District Attorney Anderson | Edward Vickery |
 | Dougherty | Lawrence C O'Brien |
+| Dougherty | Lawrence O'Brien |
 | Dr. Koenig | Thomas F Tracey |
 | Ed Martin | Elisha Cook |
 | Harry Berger | Horace Casselberry |
 | Interne | Kempton Race |
 | Jig Zelli | Harold Huber |
 | John Zelli | Mel Tyler |
+| Judge MacMurray | Frank A Howson |
 | Judge MacMurray | Frank Howson |
 | Kippy | Dorothy Howard |
 | Leonard Collins | Kermit Murdock |
 | Maguire | Robert J Mulligan |
 | Mailman | "ii" John Bell |
+| Mailman | John Bell |
 | Marge Winters | Ruth Thomas |
 | May | Glorian Gray |
+| May; Nurse | Glorian Gray |
 | Mayor Manning | Doan Borup |
 | Mike | Jack Bennett |
 | Molly | Nina Melville |
+| Molly; Nurse | Nina Melville |
 | Nurse | Dorothy Braun |
 | Pegs Martin | Viola Frayne |
 | Pete | Joseph Carewe |
@@ -367,6 +425,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -375,6 +437,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Walter Hart |
 | director (staging) | Walter Hart |
 
 ## Design
@@ -383,7 +446,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Michael Blankfort, Walter Hart |
 
 ## Stage Crew
 
@@ -397,6 +462,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Albert Maltz, George Sklar |
 | playwright | George Sklar |
 
 ## Box Office
@@ -417,7 +483,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

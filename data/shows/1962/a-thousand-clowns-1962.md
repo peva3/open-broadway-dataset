@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-04-04"
   opening: "1962-04-05"
   closing: "1963-04-13"
 counts:
-  previews: null
+  previews: 2
   performances: 428
   intermissions: 0
 runtime_minutes: null
@@ -93,10 +93,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Dane Clark"
+      person_id: "20832"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nick Burns"
+      performer: "Harry Nichols"
+      person_id: "44271"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandra Markowitz"
+      performer: "Phyllis Wynn"
+      person_id: "90124"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Fred Coe"
+      person_id: "36352"
     - department: "design"
       role: "scenic designer"
       name: "George Jenkins"
@@ -105,10 +128,28 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
   producers:
     - role: "producer"
       name: "Fred Coe"
       person_id: "36352"
+    - role: "Producer"
+      name: "Fred Coe"
+      person_id: "36352"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
   crew:
     - role: "production stage manager"
       name: "Porter Van Zandt"
@@ -116,8 +157,29 @@ people:
     - role: "stage manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Production Stage Manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Stage Manager"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Stage Manager"
+      name: "Richard Mulligan"
+      person_id: "92997"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Thomas Carlin"
+      person_id: "104386"
+      character: "Albert Amundson"
+    - role: "Replacement Performer"
+      name: "Richard Mulligan"
+      person_id: "92997"
+      character: "Murray Burns"
+    - role: "Replacement Performer"
+      name: "Jared Hershkowitz"
+      person_id: "pbp-jaredhershkowitz"
+      character: "Nick Burns"
 box_office:
   source: null
   first_week: null
@@ -192,11 +254,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -233,7 +292,8 @@ A Thousand Clowns is a comedic stage play written by American playwright Herb Ga
 | Field | Value |
 | --- | --- |
 | Opened | 1962-04-05 |
-| Previewed from | — |
+| Previewed from | 1962-04-04 |
+| Previews | 2 |
 | Closed | 1963-04-13 |
 | Performances | 428 |
 | Intermissions | 0 |
@@ -258,12 +318,24 @@ No pre-Broadway engagement recorded.
 | Nick Burns | Barry H Gordon |
 | Sandra Markowitz | Phyllis Wynn |
 | Sandra Markowitz | Sandy Dennis |
+| Unnamed role | Dane Clark |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Nick Burns | Harry Nichols | Understudy/Swing |
+| Sandra Markowitz | Phyllis Wynn | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert Amundson | Thomas Carlin | Replacement Performer |
+| Murray Burns | Richard Mulligan | Replacement Performer |
+| Nick Burns | Jared Hershkowitz | Replacement Performer |
 
 ## Music
 
@@ -271,12 +343,17 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Fred Coe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Ruth Morley |
 | scenic designer | George Jenkins |
 
@@ -284,6 +361,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ira Bernstein |
+| General Manager | Joseph Harris |
+| Press Representative | Gertrude Kirschner, Tony Geiss, Violet Welles |
+| Producer | Arthur Cantor, Fred Coe |
 | company manager | Ira Bernstein |
 | press representative | Violet Welles |
 | producer | Fred Coe |
@@ -292,6 +373,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Porter Van Zandt |
+| Stage Manager | Richard Mulligan, Tom Porter |
 | production stage manager | Porter Van Zandt |
 | stage manager | Tom Porter |
 
@@ -303,6 +386,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Herb Gardner |
 | playwright | Herb Gardner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -332,15 +416,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

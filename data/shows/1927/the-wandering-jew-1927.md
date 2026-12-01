@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-02-01"
-  closing: null
+  closing: "1927-02-12"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Cosmopolitan Theatre"
       city: "New York"
       start: "1927-02-01"
-      end: null
+      end: "1927-02-12"
       note: null
   pre_broadway:
     flagged: false
@@ -163,12 +163,86 @@ people:
       start: null
       end: null
       note: null
+    - character: "Du Guesclin; Man-at-Arms"
+      performer: "Roland Arthur"
+      person_id: "95482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrea Michelotti; Issacher"
+      performer: "Ernest Bodkin"
+      person_id: "31452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gianello Battadio; Judith"
+      performer: "Hutin Britton"
+      person_id: "47825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juan de Texeda; Raymond of Toulouse"
+      performer: "George Butler"
+      person_id: "38449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Kazar; Godfrey"
+      performer: "Philip Cunningham"
+      person_id: "89694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boemond; Gonzales Ferara; Pietro Morelli"
+      performer: "Shayle Gardner"
+      person_id: "99601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanne de Beaudricourt; Ollalla Quintana"
+      performer: "Winifred Izard"
+      person_id: "111960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mathathias; Matteo Battadio; Matteos Battadios; The Unknown Knight"
+      performer: "Matheson Lang"
+      person_id: "76513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mario; Tazzaro Zapportas"
+      performer: "Arnold Rooke"
+      person_id: "6736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Councillor"
+      performer: "William F Walker"
+      person_id: "110591"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Matheson Lang"
+      person_id: "76513"
+    - department: "direction"
+      role: "Director"
       name: "Matheson Lang"
       person_id: "76513"
   producers: []
@@ -208,7 +282,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -238,12 +311,13 @@ sources:
 | --- | --- |
 | Opened | 1927-02-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-02-12 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Cosmopolitan Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -253,18 +327,28 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Al Kazar; Godfrey | Philip Cunningham |
 | Alonzo Gastro | Alfred Dean |
 | Andrea Michelotti | Ernest Bodkin |
+| Andrea Michelotti; Issacher | Ernest Bodkin |
 | Arnoldo Zapportas | Elsie Judge |
+| Boemond; Gonzales Ferara; Pietro Morelli | Shayle Gardner |
+| Councillor | William F Walker |
 | Councillor | William Walker |
 | Councillor | George Smith |
 | Du Guesclin | Roland Arthur |
+| Du Guesclin; Man-at-Arms | Roland Arthur |
+| Gianello Battadio; Judith | Hutin Britton |
 | Godfrey | Philip Cunningham |
 | Joanne de Beaudricourt | Winifred Izard |
+| Joanne de Beaudricourt; Ollalla Quintana | Winifred Izard |
+| Juan de Texeda; Raymond of Toulouse | George Butler |
 | Judith | Hutin Britton |
 | Man-at-Arms | Walter Plinge |
 | Maria Zapportas | Helen Simon |
 | Mario | Arnold Rooke |
+| Mario; Tazzaro Zapportas | Arnold Rooke |
+| Mathathias; Matteo Battadio; Matteos Battadios; The Unknown Knight | Matheson Lang |
 | Officer of the Inquisition | Thomas Long |
 | Officer of the Inquisition | Fred Hall |
 | Phirous | Denham Lewis |
@@ -279,6 +363,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -287,6 +375,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Matheson Lang |
 | director | Matheson Lang |
 
 ## Design
@@ -309,6 +398,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | E Temple Thurston |
 | playwright | E Temple Thurston |
 
 ## Box Office
@@ -329,7 +419,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

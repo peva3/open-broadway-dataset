@@ -13,13 +13,13 @@ dates:
   opening: "2020-01-23"
   closing: "2020-03-01"
 counts:
-  previews: null
-  performances: 0
+  previews: 35
+  performances: 45
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theater"
       city: "New York"
       start: "2020-01-23"
       end: "2020-03-01"
@@ -79,7 +79,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jess"
+      performer: "Carolina Do"
+      person_id: "pbp-carolinado"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy; Carla"
+      performer: "Susan Pellegrino"
+      person_id: "102158"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben; Tommy; Brian"
+      performer: "Matthew Scott"
+      person_id: "76768"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill"
+      performer: "Peter Van Wagner"
+      person_id: "pbp-petervanwagner"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,6 +111,38 @@ people:
       role: "director"
       name: "Leigh Silverman"
       person_id: "65812"
+    - department: "direction"
+      role: "Director"
+      name: "Leigh Silverman"
+      person_id: "65812"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jenna Rossman"
+      person_id: "pbp-jennarossman"
+    - department: "direction"
+      role: "Director of Marketing & Communications, Second Stage Theater"
+      name: "Laura DiLorenzo"
+      person_id: "pbp-lauradilorenzo"
+    - department: "direction"
+      role: "Director of Finance, Second Stage Theater"
+      name: "Samuel J. Bellinger"
+      person_id: "pbp-samueljbellinger"
+    - department: "direction"
+      role: "Director of Development, Second Stage Theater"
+      name: "Anne McMillen"
+      person_id: "pbp-annemcmillen"
+    - department: "direction"
+      role: "Founder & Artistic Director, Second Stage Theater"
+      name: "Carole Rothman"
+      person_id: "14878"
+    - department: "direction"
+      role: "Associate Artistic Director, Second Stage Theater"
+      name: "Christie Evangelisto"
+      person_id: "pbp-christieevangelisto"
+    - department: "direction"
+      role: "Developed In Association With, Artistic Director of The Williamstown Theatre Festival"
+      name: "Mandy Greenfield"
+      person_id: "71853"
     - department: "design"
       role: "lighting design"
       name: "Jen Schriever"
@@ -95,8 +151,60 @@ people:
       role: "sound design"
       name: "Palmer Hefferan"
       person_id: "86579"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Costume Design"
+      name: "Linda Cho"
+      person_id: "67727"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Projection Design"
+      name: "Bryce Cutler"
+      person_id: "pbp-brycecutler"
+    - department: "design"
+      role: "Sound Design"
+      name: "Palmer Hefferan"
+      person_id: "86579"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Diggle"
+      person_id: "pbp-diggle"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amy Price"
+      person_id: "pbp-amyprice"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "David Shocket"
+      person_id: "pbp-davidshocket"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Andrew Rovner"
+      person_id: "pbp-andrewrovner"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "ien DeNio"
+      person_id: "pbp-iendenio"
+  producers:
+    - role: "Producer"
+      name: "Second Stage Theater"
+      person_id: "99201"
+  crew:
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Melanie J. Lisby"
+      person_id: "pbp-melaniejlisby"
+    - role: "Stage Manager"
+      name: "Rachel Gross"
+      person_id: "pbp-rachelgross"
   orchestra: []
   replacements: []
 box_office:
@@ -208,12 +316,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -235,7 +340,7 @@ sources:
 
 # Grand Horizons
 
-*Original play · opened 23 January 2020 at the Hayes Theatre, New York*
+*Original play · opened 23 January 2020 at the Helen Hayes Theater, New York*
 
 ## Run
 
@@ -243,11 +348,12 @@ sources:
 | --- | --- |
 | Opened | 2020-01-23 |
 | Previewed from | 2019-12-20 |
+| Previews | 35 |
 | Closed | 2020-03-01 |
-| Performances | unknown |
+| Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -270,7 +376,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben; Tommy; Brian | Matthew Scott | Understudy/Swing |
+| Bill | Peter Van Wagner | Understudy/Swing |
+| Jess | Carolina Do | Understudy/Swing |
+| Nancy; Carla | Susan Pellegrino | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -280,12 +395,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jenna Rossman |
+| Associate Artistic Director, Second Stage Theater | Christie Evangelisto |
+| Developed In Association With, Artistic Director of The Williamstown Theatre Festival | Mandy Greenfield |
+| Director | Leigh Silverman |
+| Director of Development, Second Stage Theater | Anne McMillen |
+| Director of Finance, Second Stage Theater | Samuel J. Bellinger |
+| Director of Marketing & Communications, Second Stage Theater | Laura DiLorenzo |
+| Founder & Artistic Director, Second Stage Theater | Carole Rothman |
 | director | Leigh Silverman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amy Price |
+| Assistant Lighting Designer | David Shocket |
+| Assistant Sound Designer | Andrew Rovner, ien DeNio |
+| Associate Scenic Designer | Diggle |
+| Costume Design | Linda Cho |
+| Lighting Design | Jen Schriever |
+| Projection Design | Bryce Cutler |
+| Scenic Design | Clint Ramos |
+| Sound Design | Palmer Hefferan |
 | lighting design | Jen Schriever |
 | sound design | Palmer Hefferan |
 
@@ -293,11 +425,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Associate General Manager, Second Stage Theater | Reed Wilkerson |
+| Casting | Telsey + Company |
+| Company Manager | Lee Poulin |
+| General Manager, Second Stage Theater | Sara Danielsen |
+| General Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk &amp; Co., Tom D'Ambrosio |
+| Producer | Second Stage Theater |
 | casting | Telsey + Company |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Melanie J. Lisby |
+| Stage Manager | Rachel Gross |
 
 ## Orchestra
 
@@ -307,6 +450,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Developed In Association With | The Williamstown Theatre Festival |
+| Dramaturg | Sarah Lunnie |
+| Playwright | Bess Wohl |
+| Production Photographer | Joan Marcus |
+| Production Staff | Casey Reitz |
 | playwright | Bess Wohl |
 | set design | Clint Ramos |
 
@@ -348,14 +496,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

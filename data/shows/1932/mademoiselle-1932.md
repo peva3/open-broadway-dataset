@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Madame Galvosier"
+      performer: "Alice Brady"
+      person_id: "3166"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,12 +122,27 @@ people:
       role: "director (staging)"
       name: "Jacques Deval"
       person_id: "51016"
+    - department: "direction"
+      role: "Staging"
+      name: "Jacques Deval"
+      person_id: "51016"
+    - department: "direction"
+      role: "Staging"
+      name: "Clarence Derwent"
+      person_id: "18605"
     - department: "design"
       role: "scenic designer"
       name: "Livingston Platt"
       person_id: "68124"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Livingston Platt"
+      person_id: "68124"
   producers:
     - role: "producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
       name: "William A Brady"
       person_id: "110147"
   crew: []
@@ -189,6 +211,7 @@ sources:
 | --- | --- |
 | Opened | 1932-10-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 103 |
 | Intermissions | 0 |
@@ -211,6 +234,7 @@ No pre-Broadway engagement recorded.
 | Juliette | May Marshall |
 | Lucien Galvosier | A E Matthews |
 | Madame Galvosier | Alice Brady |
+| Madame Galvosier | Alice Brady |
 | Mademoiselle | Grace George |
 | Maurice Galvoiser | Thomas Beck |
 | Therese | Garda Olesen |
@@ -222,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -230,18 +258,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clarence Derwent, Jacques Deval |
 | director (staging) | Jacques Deval |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Thomas Barrows |
+| Producer | William A Brady |
 | press representative | Thomas Barrows |
 | producer | William A Brady |
 
@@ -257,6 +289,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from a French play) | Jacques Deval |
+| Writer | Grace George |
 | playwright | Grace George |
 | theatre owner / operator | Inc. Brady Enterprises |
 

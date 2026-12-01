@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-02-11"
   opening: "1989-02-23"
   closing: "1989-03-05"
 counts:
-  previews: null
+  previews: 13
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -49,6 +49,14 @@ people:
       role: "director"
       name: "John Going"
       person_id: "57568"
+    - department: "direction"
+      role: "Director"
+      name: "John Going"
+      person_id: "57568"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -65,6 +73,22 @@ people:
       role: "costume designer"
       name: "Patrizia Von Brandenstein"
       person_id: "87286"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patrizia von+Brandenstein"
+      person_id: "87287"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -75,6 +99,12 @@ people:
     - role: "producer"
       name: "Inc. Unicorn Entertainment"
       person_id: "106427"
+    - role: "Producer"
+      name: "Unicorn Entertainment, Inc."
+      person_id: "pbp-unicornentertainmentinc"
+    - role: "Executive Producer"
+      name: "Patricia B. Snyder"
+      person_id: "pbp-patriciabsnyder"
   crew:
     - role: "assistant stage manager"
       name: "Betsy Nicholson"
@@ -82,6 +112,12 @@ people:
     - role: "production stage manager"
       name: "Michael A Bartuccio"
       person_id: "78400"
+    - role: "Production Stage Manager"
+      name: "Michael A Bartuccio"
+      person_id: "78400"
+    - role: "Assistant Stage Manager"
+      name: "Betsy Nicholson"
+      person_id: "10400"
   orchestra: []
   replacements: []
 box_office:
@@ -136,7 +172,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -165,7 +200,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1989-02-23 |
-| Previewed from | — |
+| Previewed from | 1989-02-11 |
+| Previews | 13 |
 | Closed | 1989-03-05 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -189,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -197,6 +237,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Going |
+| Technical Director | Jeremiah Harris Associates |
 | director | John Going |
 | technical director | Jeremiah Harris Associates |
 
@@ -204,6 +246,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patrizia von+Brandenstein |
+| Lighting Design | John McLain |
+| Scenic Design | Eldon Elder |
+| Sound Design | Abe Jacob |
 | costume designer | Patrizia Von Brandenstein |
 | lighting designer | John McLain |
 | scenic designer | Eldon Elder |
@@ -213,6 +259,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Alan R Markinson |
+| Executive Producer | Patricia B. Snyder |
+| General Manager | Ralph Roseman |
+| General Press Representative | The Joshua Ellis Office |
+| Press Representative | Chris Boneau |
+| Producer | Unicorn Entertainment, Inc. |
 | advertising | Inc. Serino Coyne |
 | company manager | Alan R Markinson |
 | executive producer | Patricia Di Benedetto |
@@ -225,6 +278,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Betsy Nicholson |
+| Production Stage Manager | Michael A Bartuccio |
 | assistant stage manager | Betsy Nicholson |
 | production stage manager | Michael A Bartuccio |
 
@@ -236,6 +291,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Literary Manager | James Farrell |
+| Music Arrangements | Dennis Buck |
+| Originally produced for the stage by | Empire State Institute for the Performing Arts |
+| Photographer | Martha Swope |
+| Pianist | Dennis Buck |
+| Produced in Association with | Warner / Chappell Music, Inc. |
+| Writer | Paul Shyre |
 | playwright | Paul Shyre |
 | production assistant | Doug Lange |
 | production photographer | Martha Swope |
@@ -272,7 +334,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

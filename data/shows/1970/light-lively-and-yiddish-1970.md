@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-10-20"
   opening: "1970-10-27"
   closing: "1971-01-09"
 counts:
-  previews: null
+  previews: 8
   performances: 87
   intermissions: 1
 runtime_minutes: null
@@ -184,6 +184,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dumpling Woman; Innkeeper"
+      performer: "Reizl Bozyk"
+      person_id: "92094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sosye the Peacemaker"
+      performer: "Miriam Kressyn"
+      person_id: "80411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kalmen; Rag Seller"
+      performer: "Leon Liebgold"
+      person_id: "66238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nokhem the Broker"
+      performer: "Seymour Rexite"
+      person_id: "99390"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -200,6 +228,10 @@ people:
       role: "bookwriter/lyricist"
       name: "Sylvia Younin"
       person_id: "102739"
+    - department: "music"
+      role: "Composer"
+      name: "Eli Rubinstein"
+      person_id: "29301"
     - department: "direction"
       role: "choreographer"
       name: "Felix Fibich"
@@ -208,16 +240,38 @@ people:
       role: "director"
       name: "Mina Bern"
       person_id: "80204"
+    - department: "direction"
+      role: "Director"
+      name: "Mina Bern"
+      person_id: "80204"
+    - department: "direction"
+      role: "Musical Staging and Choreography"
+      name: "Felix Fibich"
+      person_id: "33612"
     - department: "design"
       role: "costume designer"
+      name: "Sylvia Friedlander"
+      person_id: "102652"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Josef Ijaky"
+      person_id: "59344"
+    - department: "design"
+      role: "Costume Design"
       name: "Sylvia Friedlander"
       person_id: "102652"
   producers:
     - role: "producer"
       name: "Sol Dickstein"
       person_id: "100461"
+    - role: "Producer"
+      name: "Sol Dickstein"
+      person_id: "100461"
   crew:
     - role: "stage manager"
+      name: "Bernard Sauer"
+      person_id: "9683"
+    - role: "Stage Manager"
       name: "Bernard Sauer"
       person_id: "9683"
   orchestra: []
@@ -255,7 +309,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -282,7 +335,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1970-10-27 |
-| Previewed from | — |
+| Previewed from | 1970-10-20 |
+| Previews | 8 |
 | Closed | 1971-01-09 |
 | Performances | 87 |
 | Intermissions | 1 |
@@ -310,15 +364,19 @@ No pre-Broadway engagement recorded.
 | Dancer | Marcia Brooks |
 | Dancer | Robyn Kessler |
 | Dumpling Woman/Innkeeper | Reizi Bozyk |
+| Dumpling Woman; Innkeeper | Reizl Bozyk |
 | English Narrator | David Ellin |
 | Gitele | Diane Cypkin |
 | Hershele | Ben Bonn |
 | Hershele of Ostropolie | Ben Bonus |
 | Innkeeper | Reizl Bozyk |
+| Kalmen; Rag Seller | Leon Liebgold |
 | Kvas Seller | David Carey |
 | Nokhem | Seymour Rexite |
+| Nokhem the Broker | Seymour Rexite |
 | Rag Seller | Leon Liebgold |
 | Sosye | Miriam Kressyn |
+| Sosye the Peacemaker | Miriam Kressyn |
 | Zelde | Mina Bern |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -327,10 +385,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Eli Rubinstein |
 | bookwriter/lyricist | Sylvia Younin |
 | composer | Eli Rubinstein |
 | conductor | Renee Solomon |
@@ -339,6 +402,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mina Bern |
+| Musical Staging and Choreography | Felix Fibich |
 | choreographer | Felix Fibich |
 | director | Mina Bern |
 
@@ -346,12 +411,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sylvia Friedlander |
+| Scenic Design | Josef Ijaky |
 | costume designer | Sylvia Friedlander |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Lawrence Rothman |
+| Press Representative | Max Eisen, Milly Schoenbaum, Sol Dickstein |
+| Producer | Sol Dickstein |
 | general manager | Lawrence Rothman |
 | press representative | Milly Schoenbaum |
 | producer | Sol Dickstein |
@@ -360,6 +430,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Bernard Sauer |
 | stage manager | Bernard Sauer |
 
 ## Orchestra
@@ -370,6 +441,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Text by | Ch. Cheffer, Ch. N. Bialik, M Gershenson, Mina Bern |
+| Book Adaptation | Ben Bonus |
+| Conducted | Renee Solomon |
+| Lyrics | A. Shulman, Sylvia Younin, Wolf Younin |
+| Text | A. Shulman, Sylvia Younin, Wolf Younin |
 | adaptation | Ben Bonus |
 | additional material | M Gershenson |
 | settings | Josef Ijaky |
@@ -392,7 +468,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

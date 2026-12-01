@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1956-11-29"
       end: "1959-03-07"
@@ -366,7 +366,293 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Betty Garrett"
+      person_id: "10603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hal Linden"
+      person_id: "42911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Parks"
+      person_id: "64768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Pamela Abbott"
+      person_id: "86607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blake Barton"
+      performer: "Frank Aletter"
+      person_id: "35167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Doria Avila"
+      person_id: "24594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joanne Birks"
+      person_id: "56113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Olga"
+      performer: "Norma Doggett"
+      person_id: "85284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Don Emmons"
+      person_id: "23955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Actor; Charles Bessemer; Singer at Night Club"
+      performer: "Frank Green"
+      person_id: "35504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Master of Ceremonies; Telephone Man"
+      performer: "Edward J Heim"
+      person_id: "28000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Other Man"
+      performer: "Kazimir Kokic"
+      person_id: "62924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mallet; Singer"
+      performer: "Jeannine Masterson"
+      person_id: "54113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maitre D'Hotel; Singer"
+      performer: "David McDaniel"
+      person_id: "22050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Joey"
+      performer: "Tom Osteen"
+      person_id: "105545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Julian Patrick"
+      person_id: "61103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nancy Perkins"
+      person_id: "83562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michelle; Singer"
+      performer: "Michelle Reiner"
+      person_id: "79446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marsha Rivers"
+      person_id: "74956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Arnold; Singer"
+      performer: "Steve Roland"
+      person_id: "101579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Grimaldi; Singer"
+      performer: "Donna Sanders"
+      person_id: "24479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Sumner"
+      person_id: "111558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Waiter"
+      performer: "Edgar F Thompson"
+      person_id: "26896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis"
+      performer: "Jack Weston"
+      person_id: "50744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Billy Wilson"
+      person_id: "11637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwynne"
+      performer: "Patricia Wilkes"
+      person_id: "87129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Officer; Singer"
+      performer: "Gordon Woodburn"
+      person_id: "41372"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ella Peterson"
+      performer: "Phyllis Newman"
+      person_id: "90088"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Arnold"
+      performer: "Frank Green"
+      person_id: "35504"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandor"
+      performer: "George S Irving"
+      person_id: "39347"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeff Moss"
+      performer: "Hal Linden"
+      person_id: "42911"
+      covers: null
+      start: null
+      end: null
+    - character: "Olga"
+      performer: "Jeannine Masterson"
+      person_id: "54113"
+      covers: null
+      start: null
+      end: null
+    - character: "Blake Barton"
+      performer: "David McDaniel"
+      person_id: "22050"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Kitchell"
+      performer: "Frank Milton"
+      person_id: "35778"
+      covers: null
+      start: null
+      end: null
+    - character: "Ella Peterson"
+      performer: "Marge Redmond"
+      person_id: "72754"
+      covers: null
+      start: null
+      end: null
+    - character: "Sue"
+      performer: "Michelle Reiner"
+      person_id: "79446"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry Hastings; Ludwig Smiley; Man from Corvello Mob; Voice in Advertisement"
+      performer: "Steve Roland"
+      person_id: "101579"
+      covers: null
+      start: null
+      end: null
+    - character: "Francis"
+      performer: "William Sumner"
+      person_id: "111558"
+      covers: null
+      start: null
+      end: null
+    - character: "Carol; Gwynne"
+      performer: "Beryl Towbin"
+      person_id: "10129"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl"
+      performer: "Ben Vargas"
+      person_id: "9325"
+      covers: null
+      start: null
+      end: null
+    - character: "Inspector Barnes"
+      performer: "Gordon Woodburn"
+      person_id: "41372"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Kitchell"
+      performer: "Marc Leon"
+      person_id: "72025"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -394,6 +680,30 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "I Frank Nowicki"
+      person_id: "47865"
+    - department: "music"
+      role: "Incidental Music"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Vocal Arrangements and Direction"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Vocal Arrangements and Direction"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "direction"
       role: "director/choreographer"
       name: "Jerome Robbins"
@@ -402,6 +712,18 @@ people:
       role: "assistant to the director"
       name: "Robert Tucker"
       person_id: "94909"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bob Fosse"
+      person_id: "11992"
     - department: "design"
       role: "lighting designer"
       name: "Peggy Clark"
@@ -410,7 +732,22 @@ people:
       role: "costume designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers:
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "general stage manager"
       name: "Billy Matthews"
@@ -421,8 +758,166 @@ people:
     - role: "stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "General Stage Manager"
+      name: "Charles Atkin"
+      person_id: "99413"
+    - role: "Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Assistant Stage Manager"
+      name: "Fred Smith"
+      person_id: "36639"
+    - role: "General Stage Manager"
+      name: "Billy Matthews"
+      person_id: "11573"
+    - role: "Stage Manager"
+      name: "Joseph Dooley"
+      person_id: "59549"
+    - role: "Assistant Stage Manager"
+      name: "Paul Davis"
+      person_id: "87543"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Doria Avila"
+      person_id: "24594"
+      character: "Another Actor; Carl"
+    - role: "Replacement Performer"
+      name: "Frank Derbas"
+      person_id: "35383"
+      character: "Carl"
+    - role: "Replacement Performer"
+      name: "Barbara Gutierrez"
+      person_id: "pbp-barbaragutierrez"
+      character: "Carol"
+    - role: "Replacement Performer"
+      name: "Sigyn Lund"
+      person_id: "100238"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "William Miller"
+      person_id: "111186"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Adolph Sambogna"
+      person_id: "1135"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Alan Peterson"
+      person_id: "1907"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jim Smock"
+      person_id: "55560"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Louisa Cabot"
+      person_id: "69316"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Ernest Parham"
+      person_id: "pbp-ernestparham"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Harriet Spitz"
+      person_id: "pbp-harrietspitz"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Marian Hunter"
+      person_id: "pbp-marianhunter"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jain Fairfax"
+      person_id: "pbp-jainfairfax"
+      character: "Dancer; Carol; Olga"
+    - role: "Replacement Performer"
+      name: "Frances Martin"
+      person_id: "34743"
+      character: "Dancer; Gwynne"
+    - role: "Replacement Performer"
+      name: "Mitchell Nutick"
+      person_id: "81207"
+      character: "Dancer; Joey; Francis"
+    - role: "Replacement Performer"
+      name: "Philip Nasta"
+      person_id: "89804"
+      character: "Dancer; Master of Ceremonies; Telephone Man"
+    - role: "Replacement Performer"
+      name: "Louis Kosman"
+      person_id: "69155"
+      character: "Dancer; Other Man; Man from Corvello Mob"
+    - role: "Replacement Performer"
+      name: "Lynne Stuart"
+      person_id: "70518"
+      character: "Ella Peterson"
+    - role: "Replacement Performer"
+      name: "June Ericson"
+      person_id: "pbp-juneericson"
+      character: "Ella Peterson"
+    - role: "Replacement Performer"
+      name: "Ralph Roberts"
+      person_id: "91164"
+      character: "Francis"
+    - role: "Replacement Performer"
+      name: "Steve Roland"
+      person_id: "101579"
+      character: "Inspector Barnes"
+    - role: "Replacement Performer"
+      name: "Paul Lipson"
+      person_id: "87787"
+      character: "Larry Hastings; Sandor"
+    - role: "Replacement Performer"
+      name: "Paul Merrill"
+      person_id: "87842"
+      character: "Maitre D'Hotel; Singer"
+    - role: "Replacement Performer"
+      name: "Vincent Beck"
+      person_id: "107392"
+      character: "Man from Corvello Mob; Jeff Moss"
+    - role: "Replacement Performer"
+      name: "Louise Woods"
+      person_id: "69666"
+      character: "Mrs. Mallet; Singer"
+    - role: "Replacement Performer"
+      name: "Donna Sanders"
+      person_id: "24479"
+      character: "Olga"
+    - role: "Replacement Performer"
+      name: "Edmund Walenta"
+      person_id: "pbp-edmundwalenta"
+      character: "Police Officer; Singer"
+    - role: "Replacement Performer"
+      name: "Michael Davis"
+      person_id: "78590"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Ripple Lewis"
+      person_id: "93430"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Joan Elliott"
+      person_id: "pbp-joanelliott"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Mary Ellen Schimmel"
+      person_id: "pbp-maryellenschimmel"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Robert Roman"
+      person_id: "94751"
+      character: "Singer; Ludwig Smiley"
+    - role: "Replacement Performer"
+      name: "Mark Tully"
+      person_id: "74828"
+      character: "Singer; Singer at Night Club; Blake Barton"
+    - role: "Replacement Performer"
+      name: "Alice Pearce"
+      person_id: "3422"
+      character: "Sue"
+    - role: "Replacement Performer"
+      name: "Marc Leon"
+      person_id: "72025"
+      character: "Waiter"
 box_office:
   source: null
   first_week: null
@@ -512,11 +1007,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -541,7 +1034,7 @@ sources:
 
 # Bells Are Ringing
 
-*Original musical · opened 29 November 1956 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 29 November 1956 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -554,11 +1047,12 @@ Judy Holliday reprised her Broadway starring role in the 1960 film of the same n
 | --- | --- |
 | Opened | 1956-11-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-03-07 |
 | Performances | 924 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -570,18 +1064,30 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Another Actor | Frank Green |
+| Another Actor; Charles Bessemer; Singer at Night Club | Frank Green |
+| Blake Barton | Frank Aletter |
 | Carl | Peter Gennaro |
 | Carol | Ellen Ray |
 | Dancer | Beryl Towbin |
+| Dancer | William Sumner |
 | Dancer | Willy Sumner |
+| Dancer | Billy Wilson |
+| Dancer | Don Emmons |
+| Dancer | Doria Avila |
 | Dancer | Eddie Heim |
 | Dancer | Frank Derbas |
 | Dancer | Ann Wallace |
 | Dancer | Kasimir Kokich |
+| Dancer | Marsha Rivers |
 | Dancer | Barbara Newman |
+| Dancer | Nancy Perkins |
 | Dancer | Patti Karr |
 | Dancer | Phyllis Dorne |
 | Dancer | Ben Vargas |
+| Dancer; Joey | Tom Osteen |
+| Dancer; Master of Ceremonies; Telephone Man | Edward J Heim |
+| Dancer; Olga | Norma Doggett |
+| Dancer; Other Man | Kazimir Kokic |
 | Dr. Kitchell | Bernie West |
 | Ella Peterson | Judy Holliday |
 | Ella Peterson | Lynne Stuart |
@@ -601,33 +1107,110 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Nancy Perkins |
 | Ensemble/Other Roles | Pam Abbott |
 | Ensemble/Other Roles | Pat Wilkes |
+| Francis | Jack Weston |
+| Gwynne | Patricia Wilkes |
 | Inspector Barnes | Dort Clark |
 | Jeff Moss | Sydney Chaplin |
 | Jeff Moss | Hal Linden |
 | Joey | Tom O'Steen |
 | Larry Hastings | George S Irving |
 | Ludwig Smiley | Frank Milton |
+| Madame Grimaldi; Singer | Donna Sanders |
+| Maitre D'Hotel; Singer | David McDaniel |
 | Man from Corvello Mob | John Perkins |
+| Michelle; Singer | Michelle Reiner |
+| Mrs. Mallet; Singer | Jeannine Masterson |
 | Olga | Norma Doggett |
 | Paul Arnold | Steve Roland |
+| Paul Arnold; Singer | Steve Roland |
+| Police Officer; Singer | Gordon Woodburn |
 | Sandor | Eddie Lawrence |
+| Singer | Urylee Leonardos |
 | Singer | Ed Thompson |
 | Singer | Gordon Woodburn |
 | Singer | Jeannine Masterson |
+| Singer | Joanne Birks |
+| Singer | Julian Patrick |
 | Singer | Marc Leon |
+| Singer | Pamela Abbott |
 | Singer | Paul Michael |
+| Singer; Waiter | Edgar F Thompson |
 | Sue | Jean Stapleton |
+| Unnamed role | Betty Garrett |
+| Unnamed role | Hal Linden |
+| Unnamed role | Larry Parks |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blake Barton | David McDaniel | Understudy/Swing |
+| Carl | Ben Vargas | Understudy/Swing |
+| Carol; Gwynne | Beryl Towbin | Understudy/Swing |
+| Dr. Kitchell | Frank Milton | Understudy/Swing |
+| Dr. Kitchell | Marc Leon | Understudy/Swing |
+| Ella Peterson | Marge Redmond | Understudy/Swing |
+| Ella Peterson | Phyllis Newman | Understudy/Swing |
+| Francis | William Sumner | Understudy/Swing |
+| Inspector Barnes | Gordon Woodburn | Understudy/Swing |
+| Jeff Moss | Hal Linden | Understudy/Swing |
+| Larry Hastings; Ludwig Smiley; Man from Corvello Mob; Voice in Advertisement | Steve Roland | Understudy/Swing |
+| Olga | Jeannine Masterson | Understudy/Swing |
+| Paul Arnold | Frank Green | Understudy/Swing |
+| Sandor | George S Irving | Understudy/Swing |
+| Sue | Michelle Reiner | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Another Actor; Carl | Doria Avila | Replacement Performer |
+| Carl | Frank Derbas | Replacement Performer |
+| Carol | Barbara Gutierrez | Replacement Performer |
+| Dancer | Sigyn Lund | Replacement Performer |
+| Dancer | William Miller | Replacement Performer |
+| Dancer | Adolph Sambogna | Replacement Performer |
+| Dancer | Alan Peterson | Replacement Performer |
+| Dancer | Jim Smock | Replacement Performer |
+| Dancer | Louisa Cabot | Replacement Performer |
+| Dancer | Ernest Parham | Replacement Performer |
+| Dancer | Harriet Spitz | Replacement Performer |
+| Dancer | Marian Hunter | Replacement Performer |
+| Dancer; Carol; Olga | Jain Fairfax | Replacement Performer |
+| Dancer; Gwynne | Frances Martin | Replacement Performer |
+| Dancer; Joey; Francis | Mitchell Nutick | Replacement Performer |
+| Dancer; Master of Ceremonies; Telephone Man | Philip Nasta | Replacement Performer |
+| Dancer; Other Man; Man from Corvello Mob | Louis Kosman | Replacement Performer |
+| Ella Peterson | Lynne Stuart | Replacement Performer |
+| Ella Peterson | June Ericson | Replacement Performer |
+| Francis | Ralph Roberts | Replacement Performer |
+| Inspector Barnes | Steve Roland | Replacement Performer |
+| Larry Hastings; Sandor | Paul Lipson | Replacement Performer |
+| Maitre D'Hotel; Singer | Paul Merrill | Replacement Performer |
+| Man from Corvello Mob; Jeff Moss | Vincent Beck | Replacement Performer |
+| Mrs. Mallet; Singer | Louise Woods | Replacement Performer |
+| Olga | Donna Sanders | Replacement Performer |
+| Police Officer; Singer | Edmund Walenta | Replacement Performer |
+| Singer | Michael Davis | Replacement Performer |
+| Singer | Ripple Lewis | Replacement Performer |
+| Singer | Joan Elliott | Replacement Performer |
+| Singer | Mary Ellen Schimmel | Replacement Performer |
+| Singer; Ludwig Smiley | Robert Roman | Replacement Performer |
+| Singer; Singer at Night Club; Blake Barton | Mark Tully | Replacement Performer |
+| Sue | Alice Pearce | Replacement Performer |
+| Waiter | Marc Leon | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | I Frank Nowicki |
+| Incidental Music | John Morris |
+| Musical Director | Milton Rosenstock |
+| Orchestrations | Robert Russell Bennett |
+| Vocal Arrangements and Direction | Buster Davis, Herbert Greene |
 | assistant conductor | Frank Nowicki |
 | composer | Jule Styne |
 | dance/incidental music | John Morris |
@@ -639,6 +1222,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bob Fosse, Jerome Robbins |
+| Director | Jerome Robbins |
 | assistant to the director | Robert Tucker |
 | director/choreographer | Jerome Robbins |
 
@@ -646,6 +1231,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Raoul Pène+Du+Bois |
 | costume designer | Raoul Pène+Du+Bois |
 | lighting designer | Peggy Clark |
 
@@ -653,6 +1241,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Ruth Frankenstein |
+| General Manager | Peter Davis |
+| General Press Representative | Nat N Dorfman |
+| Press | Alfred H Tamarin |
+| Press Representative | Dick Weaver, John L Toohey, Max Gendel |
+| Producer | The Theatre Guild |
 | casting | Ruth Frankenstein |
 | general manager | Peter Davis |
 | general press representative | Nat Dorfman |
@@ -662,6 +1256,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Fred Smith, Paul Davis |
+| General Stage Manager | Billy Matthews, Charles Atkin |
+| Stage Manager | Joseph Dooley, Ruth Mitchell |
 | assistant stage manager | Fred Smith |
 | general stage manager | Billy Matthews |
 | stage manager | Ruth Mitchell |
@@ -674,6 +1271,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Adolph Green, Betty Comden |
+| Dance Arrangements | John Morris |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Jule Styne |
+| Music Contractor | Sol Gusikoff |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Production Supervisor | Jerome Whyte |
 | orchestra personnel manager | Sol Gusikoff |
 | production associate | Philip Langner |
 | production supervisor | Jerome Whyte |
@@ -714,13 +1318,12 @@ Carl, a music nerd, thwarts Sandor's operation when he receives an order for "Be
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

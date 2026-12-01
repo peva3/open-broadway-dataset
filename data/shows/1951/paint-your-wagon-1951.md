@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1951-11-12"
       end: "1952-07-19"
@@ -436,7 +436,188 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Burl Ives"
+      person_id: "13505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Crowley"
+      person_id: "5230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sing Yuy"
+      performer: "Tom Ai"
+      person_id: "pbp-tomai"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam; Singer"
+      performer: "Delbert Anderson"
+      person_id: "22834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Suzanne Duval"
+      performer: "Mary Burr"
+      person_id: "75637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Yvonne Sorel"
+      performer: "Gemze de Lappe"
+      person_id: "37882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raymond Janney; Reuben Sloane"
+      performer: "Gordon Dilworth"
+      person_id: "41266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Elsie"
+      performer: "Gisella Svetlik"
+      person_id: "40676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Rocky"
+      performer: "James Tarbutton"
+      person_id: "52212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Newcomb; Singer"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jasper; Singer"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe; Singer"
+      performer: "Norman Weise"
+      person_id: "85518"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Julio Valveras"
+      performer: "Gino Baldi"
+      person_id: "40639"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob Woodling"
+      performer: "Jack Dabdoub"
+      person_id: "50175"
+      covers: null
+      start: null
+      end: null
+    - character: "Jennifer Rumson"
+      performer: "Nola Fairbanks"
+      person_id: "85133"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Woodling; Sarah Woodling"
+      performer: "Lorraine Havercroft"
+      person_id: "68734"
+      covers: null
+      start: null
+      end: null
+    - character: "Pete Billings"
+      performer: "Stuart Hodes"
+      person_id: "101836"
+      covers: null
+      start: null
+      end: null
+    - character: "Carmelita; Cherry"
+      performer: "Carmelita Lanza"
+      person_id: "14599"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Rumson"
+      performer: "Bert Mathews"
+      person_id: "9889"
+      covers: null
+      start: null
+      end: null
+    - character: "Suzanne Duval"
+      performer: "Ilona Murai"
+      person_id: "48149"
+      covers: null
+      start: null
+      end: null
+    - character: "Yvonne Sorel"
+      performer: "Mavis Ray"
+      person_id: "77282"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike Mooney"
+      performer: "John Schmidt"
+      person_id: "58518"
+      covers: null
+      start: null
+      end: null
+    - character: "Rocky"
+      performer: "John Smolko"
+      person_id: "58572"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy Twist"
+      performer: "Newton Sullivan"
+      person_id: "84504"
+      covers: null
+      start: null
+      end: null
+    - character: "Raymond Janney; Reuben Sloane; Salem Trumbull"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      covers: null
+      start: null
+      end: null
+    - character: "Edgar Crocker; Jake Whippany"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Newcomb; Dutchie"
+      performer: "Norman Weise"
+      person_id: "85518"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -456,6 +637,26 @@ people:
       role: "composer"
       name: "Frederick Lowe"
       person_id: "36977"
+    - department: "music"
+      role: "Assistant Choral Director"
+      name: "John Schmidt"
+      person_id: "58518"
+    - department: "music"
+      role: "Conductor"
+      name: "Franz Allers"
+      person_id: "36242"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "David Sackson"
+      person_id: "22244"
+    - department: "music"
+      role: "Choral Director"
+      name: "Franz Allers"
+      person_id: "36242"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -464,11 +665,38 @@ people:
       role: "assistant to the choreographer"
       name: "James Mitchell"
       person_id: "51925"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Mann"
+      person_id: "20996"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "Asst. to the Choreographer"
+      name: "James Mitchell"
+      person_id: "51925"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers:
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   crew:
     - role: "assistant stage manager"
       name: "John Schmidt"
@@ -479,8 +707,22 @@ people:
     - role: "production stage manager"
       name: "Ward Bishop"
       person_id: "109429"
+    - role: "Production Stage Manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+    - role: "Stage Manager"
+      name: "Stone Widney"
+      person_id: "101784"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bert Matthews"
+      person_id: "9890"
+      character: "Dutchie"
+    - role: "Replacement Performer"
+      name: "Chun-Tao Cheng"
+      person_id: "pbp-chuntaocheng"
+      character: "Lee Zen"
 box_office:
   source: null
   first_week: null
@@ -510,11 +752,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -537,7 +777,7 @@ sources:
 
 # Paint Your Wagon
 
-*Original musical · opened 12 November 1951 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 12 November 1951 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -550,11 +790,12 @@ The musical ran on Broadway in 1951 and in the West End in 1953. In 1969, the fi
 | --- | --- |
 | Opened | 1951-11-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-07-19 |
 | Performances | 289 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -585,25 +826,35 @@ No pre-Broadway engagement recorded.
 | Dancer | Mavis Ray |
 | Dancer | Paul Olson |
 | Dancer | Robert Morrow |
+| Dancer; Elsie | Gisella Svetlik |
+| Dancer; Rocky | James Tarbutton |
+| Dancer; Suzanne Duval | Mary Burr |
+| Dancer; Yvonne Sorel | Gemze de Lappe |
+| Dr. Newcomb; Singer | David Thomas |
 | Dutchie | Jack Sheehan |
 | Edgar Crocker | Richard Aherne |
 | Elizabeth Woodling | Marijane Maricle |
 | Elsie | Gisella Svetlik |
 | Jacob Woodling | Josh Wheeler |
 | Jake Whippany | Robert Penn |
+| Jasper; Singer | Ted Thurston |
 | Jennifer Rumson | Nola Fairbanks |
 | Jennifer Rumson | Olga San Juan |
 | Joe | Norman Weise |
+| Joe; Singer | Norman Weise |
 | Julio Valveras | Tony Bavaar |
 | Lee Zen | Stephen Cheng |
 | Mike Mooney | John Randolph |
 | Pete Billings | James Mitchell |
+| Raymond Janney; Reuben Sloane | Gordon Dilworth |
 | Reuben Sloane | Gordon Dilworth |
 | Rocky | James Tarbutton |
 | Salem Trumbull | Ralph Bunker |
 | Sam | Delbert Anderson |
+| Sam; Singer | Delbert Anderson |
 | Sandy Twist | Jared Reed |
 | Sarah Woodling | Jan Sherwood |
+| Sing Yuy | Tom Ai |
 | Singer | Ted Thurston |
 | Singer | "ii" David Thomas |
 | Singer | Edgar Thompson |
@@ -620,6 +871,9 @@ No pre-Broadway engagement recorded.
 | Singer | Robert Flavelle |
 | Steve Bullnack | Rufus Smith |
 | Suzanne Duval | Mary Burr |
+| Unnamed role | Burl Ives |
+| Unnamed role | Ann Crowley |
+| Unnamed role | Eddie Dowling |
 | Walt | Bert Matthews |
 | Yvonne Sorel | Gemze De+Lappe |
 | Yvonne Sorel | Gemze de Lappe |
@@ -628,12 +882,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben Rumson | Bert Mathews | Understudy/Swing |
+| Carmelita; Cherry | Carmelita Lanza | Understudy/Swing |
+| Dr. Newcomb; Dutchie | Norman Weise | Understudy/Swing |
+| Edgar Crocker; Jake Whippany | Ted Thurston | Understudy/Swing |
+| Elizabeth Woodling; Sarah Woodling | Lorraine Havercroft | Understudy/Swing |
+| Jacob Woodling | Jack Dabdoub | Understudy/Swing |
+| Jennifer Rumson | Nola Fairbanks | Understudy/Swing |
+| Julio Valveras | Gino Baldi | Understudy/Swing |
+| Mike Mooney | John Schmidt | Understudy/Swing |
+| Pete Billings | Stuart Hodes | Understudy/Swing |
+| Raymond Janney; Reuben Sloane; Salem Trumbull | David Thomas | Understudy/Swing |
+| Rocky | John Smolko | Understudy/Swing |
+| Sandy Twist | Newton Sullivan | Understudy/Swing |
+| Suzanne Duval | Ilona Murai | Understudy/Swing |
+| Yvonne Sorel | Mavis Ray | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dutchie | Bert Matthews | Replacement Performer |
+| Lee Zen | Chun-Tao Cheng | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Choral Director | John Schmidt |
+| Assistant Conductor | David Sackson |
+| Choral Director | Franz Allers |
+| Conductor | Franz Allers |
+| Orchestrations | Ted Royal |
 | assistant conductor | David Sackson |
 | bookwriter/lyricist | Alan Jay Lerner |
 | composer | Frederick Lowe |
@@ -643,6 +925,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Asst. to the Choreographer | James Mitchell |
+| Choreographer | Agnes de+Mille |
+| Director | Daniel Mann |
 | assistant to the choreographer | James Mitchell |
 | choreographer | Agnes De Mille |
 
@@ -650,12 +935,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | John Yorke |
+| General Press Representative | Wolfe Kaufman |
+| Press Assistant | Merle Debuskey |
+| Producer | Cheryl Crawford |
 | general manager | John Yorke |
 | general press representative | Wolfe Kaufman |
 | press assistant | Merle Debuskey |
@@ -664,6 +956,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ward Bishop |
+| Stage Manager | Stone Widney |
 | assistant stage manager | John Schmidt |
 | production stage manager | Ward Bishop |
 | stage manager | Stone Widney |
@@ -676,6 +970,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Motley | Frank Spencer |
+| Book | Alan Jay Lerner |
+| Dance Arrangements | Trude Rittman |
+| Lyrics | Alan Jay Lerner |
+| Music | Frederick Loewe |
+| Orchestra Manager | Sol Gusikoff |
 | assistant to motley | Frank Spencer |
 | orchestra manager | Sol Gusikoff |
 | production associate | Bea Lawrence |
@@ -707,14 +1007,13 @@ Word comes of another strike 40 miles south of Rumson and the rest of the town p
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

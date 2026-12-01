@@ -45,7 +45,13 @@ people:
     - role: "producer"
       name: "Arthur Cantor"
       person_id: "6901"
-  crew: []
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Robert Crawley"
+      person_id: "93930"
   orchestra: []
   replacements: []
 box_office:
@@ -84,7 +90,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -110,6 +115,7 @@ sources:
 | --- | --- |
 | Opened | 1981-01-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1981-02-01 |
 | Performances | 22 |
 | Intermissions | 0 |
@@ -133,6 +139,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,6 +159,12 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Company Manager | Arthur Cantor |
+| General Manager | Harvey Elliott |
+| General Press Representative | Arthur Solomon |
+| Press Representative | Marguerite Wolfe |
+| Producer | Arthur Cantor |
 | advertising | Jon Wilner |
 | general manager | Harvey Elliott |
 | general press representative | Arthur Solomon |
@@ -157,7 +173,9 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Robert Crawley |
 
 ## Orchestra
 
@@ -167,6 +185,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on scenes from the novels and stories by | Charles Dickens |
+| Dramatization | Emlyn Williams |
+| Production Supervisor | Robert Crawley |
 | production supervisor | Robert Crawley |
 
 ## Box Office
@@ -190,7 +211,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

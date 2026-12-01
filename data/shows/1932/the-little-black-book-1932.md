@@ -143,14 +143,25 @@ people:
       role: "director (staging)"
       name: "Karl Nielsen"
       person_id: "61921"
+    - department: "direction"
+      role: "Staging"
+      name: "Karl Nielsen"
+      person_id: "61921"
     - department: "design"
       role: "scenic designer"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
       name: "Louis Kennel"
       person_id: "69152"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "American Plays and Players, Inc."
+      person_id: "pbp-americanplaysandplayersinc"
   crew: []
   orchestra: []
   replacements: []
@@ -217,6 +228,7 @@ sources:
 | --- | --- |
 | Opened | 1932-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -254,6 +266,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,18 +278,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Karl Nielsen |
 | director (staging) | Karl Nielsen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | American Plays and Players, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -288,6 +307,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harold Sherman |
 | playwright | Harold Sherman |
 
 ## Box Office

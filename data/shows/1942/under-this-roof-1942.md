@@ -125,6 +125,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Russell Lewis"
+      person_id: "96973"
     - department: "design"
       role: "costume designer"
       name: "Ernest Shrapps"
@@ -133,10 +137,24 @@ people:
       role: "scenic designer"
       name: "Perry Watkins"
       person_id: "88952"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Shrapps"
+      person_id: "31583"
   producers:
     - role: "producer"
       name: "Russell Lewis"
       person_id: "96973"
+    - role: "Producer"
+      name: "Russell Lewis"
+      person_id: "96973"
+    - role: "Producer"
+      name: "Rita Hassan"
+      person_id: "93483"
   crew: []
   orchestra: []
   replacements: []
@@ -211,6 +229,7 @@ The play was staged on Broadway at the Windsor Theatre; opening for performances
 | --- | --- |
 | Opened | 1942-02-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-03-07 |
 | Performances | 17 |
 | Intermissions | 0 |
@@ -246,18 +265,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Russell Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Shrapps |
+| Scenic Design | Perry Watkins |
 | costume designer | Ernest Shrapps |
 | scenic designer | Perry Watkins |
 
@@ -265,6 +292,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Rita Hassan, Russell Lewis |
 | producer | Russell Lewis |
 
 ## Stage Crew
@@ -279,6 +307,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Herbert B Ehrmann |
 | playwright | Herbert B Ehrmann |
 
 ## Box Office

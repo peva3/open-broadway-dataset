@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-10-23"
   opening: "1990-11-04"
   closing: "1991-05-19"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1990-11-04"
       end: "1991-05-19"
@@ -219,7 +219,195 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "DJ (WWOL); Engineer (KDAV); Ritchie Valens"
+      performer: "Philip Anthony"
+      person_id: "89653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Snowbird; Jingle Singer; Vi Petty; Woman in Woods"
+      performer: "Jo Lynn Burks"
+      person_id: "55766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apollo Singer; Jingle Singer, WWOL"
+      performer: "Sandra Caldwell"
+      person_id: "98468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "DJ (WDAS); Man at Apollo; Musician at Apollo"
+      performer: "Demo Cates"
+      person_id: "22916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Snowbird; Jingle Singer; Mary Lou Sokoloff; Shirley; Woman in Woods"
+      performer: "Caren Cole"
+      person_id: "14189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Hayrider; A Snowbird; Candy; Peggy Sue"
+      performer: "Melanie Doane"
+      person_id: "78037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Hayrider; Decca Session Musician; Man in Woods"
+      performer: "Kevin Fox"
+      person_id: "63637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Snowbird; Autograph Hunter; Bopper; Maria Elena; Woman in Woods"
+      performer: "Jill Hennessy"
+      person_id: "55384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Belmont; Jerry Allison"
+      performer: "Russ Jolly"
+      person_id: "96904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apollo Singer; Jingle Singer, WWOL"
+      performer: "Denese Matthews"
+      person_id: "22925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Autograph Hunter; Bopper; Decca Engineer; Dion; English DJ"
+      performer: "Paul McQuillan"
+      person_id: "87835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "DJ (WCLS); Decca Producer; The Big Bopper"
+      performer: "David Mucci"
+      person_id: "22084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Belmont; A Hayrider; Decca Session Musician"
+      performer: "Tom Nash"
+      person_id: "105531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician at Apollo; Performer at Apollo"
+      performer: "Jerome Smith Jr."
+      person_id: "54846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Hayrider; Decca Session Musician; Jack Daw; Murray Deutch"
+      performer: "Steve Steiner"
+      person_id: "101599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Snowbird; Jingle Singer; Maria Elena's Aunt; Woman in Woods"
+      performer: "Liliane Stilwell"
+      person_id: "67248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Hayrider; Clearlake MC; DJ (KPST); DJ at Apollo; Decca Engineer"
+      performer: "Don Stitt"
+      person_id: "24113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Autograph Hunter; Bopper; Buddy Holly; Decca Session Musician; Fourth Cricket; Man in Woods; Tommy"
+      performer: "Ken Triwush"
+      person_id: "63240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician at Apollo"
+      performer: "James H. Wiggins, Jr."
+      person_id: "pbp-jameshwigginsjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "DJ (KRWP); Norman Petty"
+      performer: "Kurt Ziskie"
+      person_id: "64244"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Candy; Maria Elena's Aunt; Peggy Sue; Vi Petty"
+      performer: "Caren Cole"
+      person_id: "14189"
+      covers: null
+      start: null
+      end: null
+    - character: "DJ (WDAS); Man at Apollo; Performer at Apollo"
+      performer: "Alvin Crawford"
+      person_id: "4091"
+      covers: null
+      start: null
+      end: null
+    - character: "Jingle Singer; Maria Elena; Mary Lou Sokoloff; Shirley"
+      performer: "Melanie Doane"
+      person_id: "78037"
+      covers: null
+      start: null
+      end: null
+    - character: "Fourth Cricket; Joe B. Mauldin"
+      performer: "Kevin Fox"
+      person_id: "63637"
+      covers: null
+      start: null
+      end: null
+    - character: "DJ (KRWP); DJ (WWOL); Engineer (KDAV); Jack Daw; Murray Deutch; Norman Petty; Ritchie Valens"
+      performer: "Paul McQuillan"
+      person_id: "87835"
+      covers: null
+      start: null
+      end: null
+    - character: "English DJ; Jerry Allison"
+      performer: "Tom Nash"
+      person_id: "105531"
+      covers: null
+      start: null
+      end: null
+    - character: "Clearlake MC; DJ (KPST); DJ (WCLS); DJ at Apollo; Decca Producer; Hipockets Duncan; The Big Bopper"
+      performer: "Steve Steiner"
+      person_id: "101599"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Louis Tucci"
+      person_id: "69289"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -231,8 +419,16 @@ people:
       role: "musical director"
       name: "Paul Jury"
       person_id: "87736"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Jury"
+      person_id: "87736"
     - department: "direction"
       role: "director"
+      name: "Rob Bettinson"
+      person_id: "93586"
+    - department: "direction"
+      role: "Director"
       name: "Rob Bettinson"
       person_id: "93586"
     - department: "design"
@@ -259,6 +455,46 @@ people:
       role: "sound designer"
       name: "Rick Price"
       person_id: "93350"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andy Walmsley"
+      person_id: "4915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Butler"
+      person_id: "11062"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carolyn Smith"
+      person_id: "15064"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Graham McLusky"
+      person_id: "41783"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rick Price"
+      person_id: "93350"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lawrence Boyette"
+      person_id: "65256"
+    - department: "design"
+      role: "Wig Design"
+      name: "Lawrence Boyette"
+      person_id: "65256"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lazaro Arencibia"
+      person_id: "65430"
+    - department: "design"
+      role: "Wig Design"
+      name: "Lazaro Arencibia"
+      person_id: "65430"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Kevin Mahoney"
+      person_id: "63667"
   producers:
     - role: "executive producer"
       name: "Brian Sewell"
@@ -269,6 +505,27 @@ people:
     - role: "producer"
       name: "Greg Smith"
       person_id: "41911"
+    - role: "Producer"
+      name: "Laurie Mansfield"
+      person_id: "pbp-lauriemansfield"
+    - role: "Producer"
+      name: "Paul Elliott"
+      person_id: "pbp-paulelliott"
+    - role: "Producer"
+      name: "International Artists"
+      person_id: "pbp-internationalartists"
+    - role: "Producer"
+      name: "Greg Smith"
+      person_id: "41911"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Associate Producer"
+      name: "Contracts International Ltd"
+      person_id: "19650"
+    - role: "Executive Producer"
+      name: "Brian Sewell"
+      person_id: "12949"
   crew:
     - role: "assistant stage manager"
       name: "David Callander"
@@ -282,6 +539,21 @@ people:
     - role: "production stage manager"
       name: "Peter B Mumford"
       person_id: "89005"
+    - role: "Production Manager"
+      name: "Patrick Molony"
+      person_id: "87236"
+    - role: "Production Stage Manager"
+      name: "Peter B Mumford"
+      person_id: "89005"
+    - role: "Stage Manager"
+      name: "Shirley Third"
+      person_id: "99959"
+    - role: "Stage Manager"
+      name: "Gary M Zabinski"
+      person_id: "37736"
+    - role: "Assistant Stage Manager"
+      name: "David Callander"
+      person_id: "21594"
   orchestra:
     - instrument: "guitars and basses provided from their reissue collection by"
       performer: "Fender Musical Instruments"
@@ -332,11 +604,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -360,7 +630,7 @@ sources:
 
 # Buddy
 
-*Original musical · opened 04 November 1990 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 04 November 1990 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -371,12 +641,13 @@ Buddy: The Buddy Holly Story is a musical in two acts written by Alan Janes, and
 | Field | Value |
 | --- | --- |
 | Opened | 1990-11-04 |
-| Previewed from | — |
+| Previewed from | 1990-10-23 |
+| Previews | unknown |
 | Closed | 1991-05-19 |
 | Performances | 225 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -388,15 +659,33 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Belmont | Russ Jolly |
+| A Belmont; A Hayrider; Decca Session Musician | Tom Nash |
+| A Belmont; Jerry Allison | Russ Jolly |
 | A Hayrider | Kevin Fox |
 | A Hayrider | Melanie Doane |
+| A Hayrider; A Snowbird; Candy; Peggy Sue | Melanie Doane |
+| A Hayrider; Clearlake MC; DJ (KPST); DJ at Apollo; Decca Engineer | Don Stitt |
+| A Hayrider; Decca Session Musician; Jack Daw; Murray Deutch | Steve Steiner |
+| A Hayrider; Decca Session Musician; Man in Woods | Kevin Fox |
+| A Snowbird; Autograph Hunter; Bopper; Maria Elena; Woman in Woods | Jill Hennessy |
+| A Snowbird; Jingle Singer; Maria Elena's Aunt; Woman in Woods | Liliane Stilwell |
+| A Snowbird; Jingle Singer; Mary Lou Sokoloff; Shirley; Woman in Woods | Caren Cole |
+| A Snowbird; Jingle Singer; Vi Petty; Woman in Woods | Jo Lynn Burks |
 | Apollo Singer | Lorene Scott |
 | Apollo Singer | Sandra Caldwell |
+| Apollo Singer; Jingle Singer, WWOL | Denese Matthews |
+| Apollo Singer; Jingle Singer, WWOL | Sandra Caldwell |
+| Autograph Hunter; Bopper; Buddy Holly; Decca Session Musician; Fourth Cricket; Man in Woods; Tommy | Ken Triwush |
+| Autograph Hunter; Bopper; Decca Engineer; Dion; English DJ | Paul McQuillan |
 | Bopper | Jill Hennessy |
 | Buddy Holly | Ken Triwush |
 | Buddy Holly | Paul Hipp |
 | Clearlake MC | Don Stitt |
 | Decca Session Musician | Tom Nash |
+| DJ (KRWP); Norman Petty | Kurt Ziskie |
+| DJ (WCLS); Decca Producer; The Big Bopper | David Mucci |
+| DJ (WDAS); Man at Apollo; Musician at Apollo | Demo Cates |
+| DJ (WWOL); Engineer (KDAV); Ritchie Valens | Philip Anthony |
 | Engineer (KDAV) | Philip Anthony |
 | English DJ | Paul McQuillan |
 | Ensemble | Louis Tucci |
@@ -409,6 +698,8 @@ No pre-Broadway engagement recorded.
 | Musician at Apollo | Demo Cates |
 | Musician at Apollo | Alvin Crawford |
 | Musician at Apollo | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Musician at Apollo | James H. Wiggins, Jr. |
+| Musician at Apollo; Performer at Apollo | Jerome Smith Jr. |
 | Norman Petty | Kurt Ziskie |
 | Performer at Apollo | Jerome Smith Jr. |
 | The Big Bopper | David Mucci |
@@ -419,12 +710,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Candy; Maria Elena's Aunt; Peggy Sue; Vi Petty | Caren Cole | Understudy/Swing |
+| Clearlake MC; DJ (KPST); DJ (WCLS); DJ at Apollo; Decca Producer; Hipockets Duncan; The Big Bopper | Steve Steiner | Understudy/Swing |
+| DJ (KRWP); DJ (WWOL); Engineer (KDAV); Jack Daw; Murray Deutch; Norman Petty; Ritchie Valens | Paul McQuillan | Understudy/Swing |
+| DJ (WDAS); Man at Apollo; Performer at Apollo | Alvin Crawford | Understudy/Swing |
+| English DJ; Jerry Allison | Tom Nash | Understudy/Swing |
+| Ensemble | Louis Tucci | Understudy/Swing |
+| Fourth Cricket; Joe B. Mauldin | Kevin Fox | Understudy/Swing |
+| Jingle Singer; Maria Elena; Mary Lou Sokoloff; Shirley | Melanie Doane | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Paul Jury |
 | lyricist | Buddy Holly |
 | musical director | Paul Jury |
 
@@ -432,12 +737,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rob Bettinson |
 | director | Rob Bettinson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Kevin Mahoney |
+| Costume Design | Bill Butler, Carolyn Smith |
+| Hair Design | Lawrence Boyette, Lazaro Arencibia |
+| Lighting Design | Graham McLusky |
+| Scenic Design | Andy Walmsley |
+| Sound Design | Rick Price |
+| Wig Design | Lawrence Boyette, Lazaro Arencibia |
 | associate lighting designer | Kevin Mahoney |
 | costume designer | Carolyn Smith |
 | hair and wig designer | Lawrence Boyette |
@@ -449,6 +762,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | David Auster |
+| Associate Producer | Contracts International Ltd |
+| Casting | Pierce Casting, Inc. |
+| Company Manager | Mark Johnson |
+| Executive Producer | Brian Sewell |
+| General Manager | Dowling Entertainment Corporation |
+| General Press Representative | Adrian Bryan Brown |
+| Producer | David Mirvish, Greg Smith, International Artists, Laurie Mansfield, Paul Elliott |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | David Auster |
 | associate producer | Contracts International Ltd |
@@ -463,6 +785,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Callander |
+| Production Manager | Patrick Molony |
+| Production Stage Manager | Peter B Mumford |
+| Stage Manager | Gary M Zabinski, Shirley Third |
 | assistant stage manager | David Callander |
 | production manager | Patrick Molony |
 | production stage manager | Peter B Mumford |
@@ -478,6 +804,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Rob Bettinson |
+| All jingles composed by | Paul Jury |
+| Based on an original idea by | Laurie Mansfield |
+| Book | Alan Janes |
+| Featured Songs | Ben Hall, Bill Tilghman, Bob Montgomery, J. Denny, Joe Maudlin, John Marascolo, Norman Petty, Robert Blackwell |
+| Lyrics | Buddy Holly |
+| Movement Coach | Trudy Moffatt |
+| Music | Buddy Holly |
+| Musical Consultant | Bruce Welch |
 | bookwriter | Alan Janes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -510,13 +845,12 @@ The story ends on February 3, 1959, after a rocking concert with the "Big Bopper
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

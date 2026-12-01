@@ -66,10 +66,34 @@ people:
       role: "musical director"
       name: "\"Budd\" James Ellison"
       person_id: "51119"
+    - department: "music"
+      role: "Musical Director"
+      name: "James \"Budd\" Ellison"
+      person_id: "pbp-jamesbuddellison"
+    - department: "direction"
+      role: "Staging"
+      name: "James \"Budd\" Ellison"
+      person_id: "pbp-jamesbuddellison"
+    - department: "direction"
+      role: "Choreographer"
+      name: "James \"Budd\" Ellison"
+      person_id: "pbp-jamesbuddellison"
+    - department: "direction"
+      role: "Staging"
+      name: "Patti LaBelle"
+      person_id: "87354"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patti LaBelle"
+      person_id: "87354"
     - department: "design"
       role: "lighting designer"
       name: "Michael C Anderson"
       person_id: "78512"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Anderson"
+      person_id: "pbp-michaelanderson"
   producers:
     - role: "executive producer"
       name: "L Armstead Edwards"
@@ -77,8 +101,20 @@ people:
     - role: "producer"
       name: "The Nederlander Organization"
       person_id: "103852"
+    - role: "Producer"
+      name: "Guber / Gross Productions"
+      person_id: "pbp-gubergrossproductions"
+    - role: "Producer"
+      name: "The Nederlander Organization"
+      person_id: "103852"
+    - role: "Executive Producer"
+      name: "L Armstead Edwards"
+      person_id: "64300"
   crew:
     - role: "production manager"
+      name: "Marc Silag"
+      person_id: "72058"
+    - role: "Production Manager"
       name: "Marc Silag"
       person_id: "72058"
   orchestra: []
@@ -144,6 +180,7 @@ sources:
 | --- | --- |
 | Opened | 1984-09-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1984-09-16 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -170,26 +207,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | James "Budd" Ellison |
 | musical director | "Budd" James Ellison |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | James "Budd" Ellison, Patti LaBelle |
+| Staging | James "Budd" Ellison, Patti LaBelle |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Michael Anderson |
 | lighting designer | Michael C Anderson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Tract Advertising |
+| Company Manager | Peter H Russell |
+| Executive Producer | L Armstead Edwards |
+| General Press Representative | Mark Goldstaub Public Relations |
+| Producer | Guber / Gross Productions, The Nederlander Organization |
 | advertising | Tract Advertising |
 | company manager | Peter H Russell |
 | executive producer | L Armstead Edwards |
@@ -200,6 +251,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Marc Silag |
 | production manager | Marc Silag |
 
 ## Orchestra
@@ -210,6 +262,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | James "Budd" Ellison, Patti LaBelle |
+| Miss La Belle's Costumes | Larry Le Gaspi |
+| Tour Manager | H.F. "Ted" Cammann |
 | music contractor | Earl Shendell |
 | public relations | Burnham Callaghan Associates |
 | theatre owner / operator | Gerard Oestreicher |

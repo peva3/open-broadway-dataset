@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-11-03"
   opening: "1987-11-12"
   closing: "1988-01-17"
 counts:
@@ -282,7 +282,133 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ted Roosevelt, Jr."
+      performer: "Robert David Cavanaugh"
+      person_id: "93962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Murphy; J. P. Morgan"
+      performer: "David Green"
+      person_id: "21792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elliot Roosevelt; Ensemble"
+      performer: "Ken Hilliard"
+      person_id: "63164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Franklin Roosevelt"
+      performer: "Alex Kramarevsky"
+      person_id: "2508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ghost"
+      performer: "Pamela McLernon"
+      person_id: "86660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriman; Samuel Gompers"
+      performer: "John Witham"
+      person_id: "58852"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Kaylyn Dillehay"
+      person_id: "62920"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; James Amos"
+      performer: "Travis Layne Wright"
+      person_id: "106104"
+      covers: null
+      start: null
+      end: null
+    - character: "Ida Tarbell"
+      performer: "Ellyn Arons"
+      person_id: "30126"
+      covers: null
+      start: null
+      end: null
+    - character: "Eleanor Roosevelt"
+      performer: "Ruth Bormann"
+      person_id: "97065"
+      covers: null
+      start: null
+      end: null
+    - character: "Admiral Murphy; Elihu Root; Harriman; Henry Cabot Lodge; J. P. Morgan; Samuel Gompers; William Howard Taft"
+      performer: "Tom Boyd"
+      person_id: "105304"
+      covers: null
+      start: null
+      end: null
+    - character: "Ted Roosevelt, Jr."
+      performer: "Seth Granger"
+      person_id: "99336"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle Hagner"
+      performer: "Kathleen Gray"
+      person_id: "62486"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith Roosevelt"
+      performer: "Mary Jay"
+      person_id: "75914"
+      covers: null
+      start: null
+      end: null
+    - character: "Archie Roosevelt; Kermit Roosevelt; Quentin Roosevelt"
+      performer: "Andrew Harrison Leeds"
+      person_id: "4716"
+      covers: null
+      start: null
+      end: null
+    - character: "Officer O'Malley; Wheeler"
+      performer: "Keith Locke"
+      person_id: "62998"
+      covers: null
+      start: null
+      end: null
+    - character: "Ethel Roosevelt"
+      performer: "Diana Stadlen"
+      person_id: "23324"
+      covers: null
+      start: null
+      end: null
+    - character: "Theodore \"Teddy\" Roosevelt"
+      performer: "Gordon Stanley"
+      person_id: "41355"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick Longworth"
+      performer: "Christopher Wells"
+      person_id: "18173"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Roosevelt"
+      performer: "Karen Ziemba"
+      person_id: "61855"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -310,6 +436,26 @@ people:
       role: "musical director"
       name: "Larry Blank"
       person_id: "64649"
+    - department: "music"
+      role: "Musical Director"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Jim May"
+      person_id: "55514"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "choreographer (additional choreography)"
       name: "D J Giagni"
@@ -322,6 +468,18 @@ people:
       role: "director"
       name: "John Driver"
       person_id: "57315"
+    - department: "direction"
+      role: "Director"
+      name: "John Driver"
+      person_id: "57315"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Additional Musical Staging"
+      name: "D J Giagni"
+      person_id: "20337"
     - department: "design"
       role: "hair designer"
       name: "Alan Schubert"
@@ -342,6 +500,38 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "Hair Design"
+      name: "Alan E Schubert"
+      person_id: "1804"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Alan E Schubert"
+      person_id: "1804"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -355,6 +545,18 @@ people:
     - role: "associate producer"
       name: "Wilmor Four"
       person_id: "111867"
+    - role: "Producer"
+      name: "Hinks Shimberg"
+      person_id: "47078"
+    - role: "Associate Producer"
+      name: "Glen Cross"
+      person_id: "pbp-glencross"
+    - role: "Associate Producer"
+      name: "Clarice Swan Fitzgerald"
+      person_id: "pbp-clariceswanfitzgerald"
+    - role: "Associate Producer"
+      name: "Wilmor Four"
+      person_id: "111867"
   crew:
     - role: "assistant stage manager"
       name: "John C McNamara"
@@ -365,8 +567,25 @@ people:
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "Stage Manager"
+      name: "Marc Schlackman"
+      person_id: "72054"
+    - role: "Assistant Stage Manager"
+      name: "John C McNamara"
+      person_id: "57037"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Andrew Harrison Leeds"
+      person_id: "4716"
+      character: "Quentin Roosevelt"
 box_office:
   source: null
   first_week: null
@@ -396,12 +615,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -437,7 +653,8 @@ Henry Cabot Lodge, Elihu Root, J. P. Morgan, Ida Tarbell, William Howard Taft, S
 | Field | Value |
 | --- | --- |
 | Opened | 1987-11-12 |
-| Previewed from | — |
+| Previewed from | 1987-11-03 |
+| Previews | unknown |
 | Closed | 1988-01-17 |
 | Performances | 77 |
 | Intermissions | 1 |
@@ -454,12 +671,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Admiral Murphy | David Green |
+| Admiral Murphy; J. P. Morgan | David Green |
 | Alice Roosevelt | Nancy Hume |
 | Archie Roosevelt | Richard H Blake |
 | Belle Hagner | Karen Ziemba |
 | Edith Roosevelt | Beth Fowler |
 | Eleanor Roosevelt | Nancy Opel |
 | Elihu Root | Gordon Stanley |
+| Elliot Roosevelt; Ensemble | Ken Hilliard |
 | Ensemble | Elizabeth Mozer |
 | Ensemble | Ellyn Arons |
 | Ensemble | Jeff Shade |
@@ -470,9 +689,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mark Lazore |
 | Ensemble | Pamela McLernon |
 | Ensemble | Ruth Bormann |
+| Ensemble; Franklin Roosevelt | Alex Kramarevsky |
+| Ensemble; Ghost | Pamela McLernon |
 | Ethel Roosevelt | Diana Stadlen |
 | Ethel Roosevelt | Sarah Reynolds |
 | Franklin Roosevelt | Alex Kramarevsky |
+| Harriman; Samuel Gompers | John Witham |
 | Henry Cabot Lodge | Raymond Thorne |
 | Ida Tarbell | Mary Jay |
 | J. P. Morgan | Tom Boyd |
@@ -486,6 +708,7 @@ No pre-Broadway engagement recorded.
 | Quentin Roosevelt | John Daman |
 | Samuel Gompers | John Witham |
 | Ted Roosevelt, Jr. | Robert D Cavanaugh |
+| Ted Roosevelt, Jr. | Robert David Cavanaugh |
 | Theodore "Teddy" Roosevelt | Len Cariou |
 | Wheeler | John Remme |
 | William Howard Taft | Michael McCarty |
@@ -494,12 +717,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Admiral Murphy; Elihu Root; Harriman; Henry Cabot Lodge; J. P. Morgan; Samuel Gompers; William Howard Taft | Tom Boyd | Understudy/Swing |
+| Alice Roosevelt | Karen Ziemba | Understudy/Swing |
+| Archie Roosevelt; Kermit Roosevelt; Quentin Roosevelt | Andrew Harrison Leeds | Understudy/Swing |
+| Belle Hagner | Kathleen Gray | Understudy/Swing |
+| Edith Roosevelt | Mary Jay | Understudy/Swing |
+| Eleanor Roosevelt | Ruth Bormann | Understudy/Swing |
+| Ethel Roosevelt | Diana Stadlen | Understudy/Swing |
+| Ida Tarbell | Ellyn Arons | Understudy/Swing |
+| Nick Longworth | Christopher Wells | Understudy/Swing |
+| Officer O'Malley; Wheeler | Keith Locke | Understudy/Swing |
+| Swing | Kaylyn Dillehay | Understudy/Swing |
+| Swing; James Amos | Travis Layne Wright | Understudy/Swing |
+| Ted Roosevelt, Jr. | Seth Granger | Understudy/Swing |
+| Theodore "Teddy" Roosevelt | Gordon Stanley | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Quentin Roosevelt | Andrew Harrison Leeds | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Jim May |
+| Music Orchestrations | Jim Tyler |
+| Musical Director | Larry Blank |
+| Musical Supervisor | Donald Pippin |
+| Vocal Arrangements | Donald Pippin |
 | assistant musical director | Jim May |
 | composer | John Philip Sousa |
 | lyricist | Hal Hackady |
@@ -511,6 +760,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Musical Staging | D J Giagni |
+| Choreographer | Donald Saddler |
+| Director | John Driver |
 | choreographer | Donald Saddler |
 | choreographer (additional choreography) | D J Giagni |
 | director | John Driver |
@@ -519,6 +771,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Alan E Schubert, Robert DiNiro |
+| Lighting Design | Tharon Musser |
+| Make-Up Design | Alan E Schubert, Robert DiNiro |
+| Scenic Design | Robin Wagner |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Theoni V Aldredge |
 | hair designer | Alan Schubert |
 | lighting designer | Tharon Musser |
@@ -529,6 +787,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Clarice Swan Fitzgerald, Glen Cross, Wilmor Four |
+| Casting | Myers  Teschner |
+| Company Manager | G Warren McClane |
+| General Manager | Sylrich Management |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Hinks Shimberg |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Wilmor Four |
 | casting | Myers  Teschner |
@@ -543,18 +808,33 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John C McNamara |
+| Production Stage Manager | Mary Porter Hall |
+| Stage Manager | Marc Schlackman |
 | assistant stage manager | John C McNamara |
 | production stage manager | Mary Porter Hall |
 | stage manager | Marc Schlackman |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Bill Ellison |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Jerome Alden |
+| Dance Arrangements | Gordon Lowry Harrell |
+| Lyrics | Hal Hackady |
+| Music | John Philip Sousa |
+| Music Adapted | Richard Kapp |
+| Music Contractor | George Berg |
+| Original Music | Richard Kapp |
+| Originally Produced at | The Tampa Bay Performing Arts Center |
+| Produced in Association with | Jon Cutler |
+| Technical Supervisor | Theatrical Services, Inc. |
 | bookwriter | Jerome Alden |
 | creative consultant | Alan Jay Lerner |
 | music (original) | Richard Kapp |
@@ -580,16 +860,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

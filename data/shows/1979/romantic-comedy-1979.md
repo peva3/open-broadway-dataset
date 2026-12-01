@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-10-30"
   opening: "1979-11-08"
   closing: "1980-10-18"
 counts:
-  previews: null
+  previews: 11
   performances: 396
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,56 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Karen Valentine"
+      person_id: "pbp-karenvalentine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keith Baxter"
+      person_id: "62962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Neva Patterson"
+      person_id: "84461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Benay Venuta"
+      person_id: "9355"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jason Carmichael; Leo Janowitz"
+      performer: "Wayne Carson"
+      person_id: "109591"
+      covers: null
+      start: null
+      end: null
+    - character: "Phoebe Craddock"
+      performer: "Ellen Tobie"
+      person_id: "30017"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Hardy"
+      person_id: "59653"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Hardy"
       person_id: "59653"
     - department: "design"
@@ -106,6 +150,22 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Dresser"
+      name: "Ray Iagnocco"
+      person_id: "91545"
   producers:
     - role: "producer"
       name: "Morton Gottlieb"
@@ -113,8 +173,23 @@ people:
     - role: "producer (in association with)"
       name: "Thornhill Productions Inc"
       person_id: "104845"
+    - role: "Associate Producer"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Associate Producer"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
   crew:
     - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -148,11 +223,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -187,7 +259,8 @@ Romantic Comedy is a play by Bernard Slade, author of Same Time, Next Year.
 | Field | Value |
 | --- | --- |
 | Opened | 1979-11-08 |
-| Previewed from | — |
+| Previewed from | 1979-10-30 |
+| Previews | 11 |
 | Closed | 1980-10-18 |
 | Performances | 396 |
 | Intermissions | 0 |
@@ -211,12 +284,23 @@ No pre-Broadway engagement recorded.
 | Leo Janowitz | Greg Mullavey |
 | Phoebe Craddock | Ellen Tobie |
 | Phoebe Craddock | Mia Farrow |
+| Unnamed role | Keith Baxter |
+| Unnamed role | Neva Patterson |
+| Unnamed role | Benay Venuta |
+| Unnamed role | Karen Valentine |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jason Carmichael; Leo Janowitz | Wayne Carson | Understudy/Swing |
+| Phoebe Craddock | Ellen Tobie | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -226,12 +310,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Hardy |
 | director | Joseph Hardy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair Dresser | Ray Iagnocco |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Jane Greenwood |
 | lighting designer | Tharon Musser |
 | scenic designer | Douglas W Schmidt |
@@ -240,6 +329,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Ben Rosenberg, Warren Crane |
+| Company Manager | Martin Cohen |
+| General Manager | Ben Rosenberg |
+| General Press Representative | Kevin Patterson, Milly Schoenbaum, Solters &amp; Roskin, Inc. |
+| Producer | Morton Gottlieb |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Martin Cohen |
 | general manager | Ben Rosenberg |
@@ -251,6 +346,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Wayne Carson |
 | stage manager | Wayne Carson |
 
 ## Orchestra
@@ -261,6 +358,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Produced in association with | Thornhill Productions Inc |
+| Writer | Bernard Slade |
 | playwright | Bernard Slade |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -283,8 +383,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -292,7 +390,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

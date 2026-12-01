@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bill Sefton"
+      performer: "James Ganon"
+      person_id: "51548"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,14 +122,28 @@ people:
       role: "director (staging)"
       name: "Clarence Derwent"
       person_id: "18605"
+    - department: "direction"
+      role: "Staging"
+      name: "Clarence Derwent"
+      person_id: "18605"
     - department: "design"
       role: "scenic designer"
+      name: "Harry Gordon Bennett"
+      person_id: "43998"
+    - department: "design"
+      role: "Scenic Design"
       name: "Harry Gordon Bennett"
       person_id: "43998"
   producers:
     - role: "producer"
       name: "\"ii\" Dan Fisher"
       person_id: "20642"
+    - role: "Producer"
+      name: "Pat Allen"
+      person_id: "pbp-patallen"
+    - role: "Producer"
+      name: "Dan Fisher"
+      person_id: "pbp-danfisher"
   crew: []
   orchestra: []
   replacements: []
@@ -201,6 +222,7 @@ Lady in Danger (TV play), a 1959 Australian television play based on the stage p
 | --- | --- |
 | Opened | 1945-03-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-04-07 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -218,6 +240,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Andrew Meade | Rodney McLennan |
 | Bill Sefton | James Gannon |
+| Bill Sefton | James Ganon |
 | Chief Inspector Burke | Clarence Derwent |
 | Constable Pogson | Hudson Faussett |
 | Detective Dennis Marsh | Ronald Alexander |
@@ -234,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,18 +269,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clarence Derwent |
 | director (staging) | Clarence Derwent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Harry Gordon Bennett |
 | scenic designer | Harry Gordon Bennett |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dan Fisher, Pat Allen |
 | producer | "ii" Dan Fisher |
 
 ## Stage Crew
@@ -268,6 +298,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alexander Kirkland, Max Afford |
 | playwright | Alexander Kirkland |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-03-06"
   opening: "1996-03-21"
   closing: "1996-05-19"
 counts:
-  previews: null
+  previews: 18
   performances: 69
   intermissions: 0
 runtime_minutes: null
@@ -170,7 +170,76 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Reverend Shannon"
+      performer: "William Petersen"
+      person_id: "111308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judith Fellowes"
+      performer: "Mary Beth Fisher"
+      person_id: "75595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Fahrenkopf"
+      performer: "Betsy Freytag"
+      person_id: "pbp-betsyfreytag"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hannah Jelkes; Frau Fahrenkopf; Judith Fellowes"
+      performer: "Karen MacDonald"
+      person_id: "61812"
+      covers: null
+      start: null
+      end: null
+    - character: "Maxine Faulk"
+      performer: "Betsy Freytag"
+      person_id: "pbp-betsyfreytag"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend Shannon"
+      performer: "Scott Jaeck"
+      person_id: "99000"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlotte Goodall; Hilda"
+      performer: "Michelle Courtney"
+      person_id: "79416"
+      covers: null
+      start: null
+      end: null
+    - character: "Herr Fahrenkopf; Jake Latta"
+      performer: "Steve Boles"
+      person_id: "101486"
+      covers: null
+      start: null
+      end: null
+    - character: "Pedro; Pancho"
+      performer: "A J Lopez"
+      person_id: "235"
+      covers: null
+      start: null
+      end: null
+    - character: "Hank; Wolfgang"
+      performer: "Charles Huston"
+      person_id: "16499"
+      covers: null
+      start: null
+      end: null
+    - character: "Nonno"
+      performer: "Richard Spore"
+      person_id: "93166"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -190,6 +259,38 @@ people:
       role: "director"
       name: "Robert Falls"
       person_id: "94085"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "Goodman Theatre Artistic Director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Christopher C Wigle"
+      person_id: "18032"
+    - department: "direction"
+      role: "Roundabout Technical Director"
+      name: "Michael Curry"
+      person_id: "78569"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development and Public Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "hair designer"
       name: "David H Lawrence"
@@ -210,15 +311,63 @@ people:
       role: "costume designer"
       name: "Susan Hilferty"
       person_id: "102108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Myung Hee Cho"
+      person_id: "83236"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Ken Mooney"
+      person_id: "pbp-kenmooney"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David Ferdinand"
+      person_id: "pbp-davidferdinand"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Brian Haynsworth"
+      person_id: "12868"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Original Producer"
+      name: "The Goodman Theatre"
+      person_id: "pbp-thegoodmantheatre"
   crew:
     - role: "production stage manager"
       name: "Janet Beroza"
       person_id: "52833"
     - role: "stage manager"
+      name: "Matthew T Mundinger"
+      person_id: "76783"
+    - role: "Production Stage Manager"
+      name: "Janet Beroza"
+      person_id: "52833"
+    - role: "Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
   orchestra: []
@@ -306,11 +455,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -347,7 +493,8 @@ The Night of the Iguana is a stage play written by American author Tennessee Wil
 | Field | Value |
 | --- | --- |
 | Opened | 1996-03-21 |
-| Previewed from | — |
+| Previewed from | 1996-03-06 |
+| Previews | 18 |
 | Closed | 1996-05-19 |
 | Performances | 69 |
 | Intermissions | 0 |
@@ -366,6 +513,7 @@ No pre-Broadway engagement recorded.
 | Charlotte Goodall | Michelle Courtney |
 | Charlotte Goodall | Paula Cale |
 | Frau Fahrenkopf | Besty Freytag |
+| Frau Fahrenkopf | Betsy Freytag |
 | Hank | Charles Huston |
 | Hank | Scott Jaeck |
 | Hannah Jelkes | Cherry Jones |
@@ -373,6 +521,7 @@ No pre-Broadway engagement recorded.
 | Hilda | Sinje Ollen |
 | Jake Latta | Steve Boles |
 | Jake Latta | Dennis Predovic |
+| Judith Fellowes | Mary Beth Fisher |
 | Maxine Faulk | Marsha Mason |
 | Miss Judith Fellowes | Karen MacDonald |
 | Miss Judith Fellowes | Mary Beth Fisher |
@@ -381,6 +530,7 @@ No pre-Broadway engagement recorded.
 | Pancho | Alfredo MacDonald |
 | Pedro | A J Lopez |
 | Pedro | Diego Lopez |
+| Reverend Shannon | William Petersen |
 | The Reverend T. Lawrence Shannon | William Petersen |
 | Wolfgang | Lawrence Woshner |
 
@@ -388,7 +538,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlotte Goodall; Hilda | Michelle Courtney | Understudy/Swing |
+| Hank; Wolfgang | Charles Huston | Understudy/Swing |
+| Hannah Jelkes; Frau Fahrenkopf; Judith Fellowes | Karen MacDonald | Understudy/Swing |
+| Herr Fahrenkopf; Jake Latta | Steve Boles | Understudy/Swing |
+| Maxine Faulk | Betsy Freytag | Understudy/Swing |
+| Nonno | Richard Spore | Understudy/Swing |
+| Pedro; Pancho | A J Lopez | Understudy/Swing |
+| Reverend Shannon | Scott Jaeck | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -398,6 +561,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Christopher C Wigle |
+| Director | Robert Falls |
+| Goodman Theatre Artistic Director | Robert Falls |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Development and Public Affairs | Julia C Levy |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Technical Director | Michael Curry |
 | director | Robert Falls |
 | roundabout director of development / public affairs | Julia C Levy |
 | roundabout director of marketing | David Steffen |
@@ -407,6 +578,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | David Ferdinand |
+| Assistant to the Costume Designer | Ken Mooney |
+| Assistant to the Lighting Designer | Brian Haynsworth |
+| Assistant to the Set Designer | Myung Hee Cho |
+| Costume Design | Susan Hilferty |
+| Hair Design | David H Lawrence |
+| Lighting Design | James F Ingalls |
+| Scenic Design | Loy Arcenas |
+| Sound Design | Richard Woodbury |
 | costume designer | Susan Hilferty |
 | hair designer | David H Lawrence |
 | lighting designer | James F Ingalls |
@@ -417,6 +597,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Assistant Business Manager | Bill Sheldon |
+| Assistant General Manager | Kelly Welch |
+| Casting | Pat McCorkle |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Original Producer | The Goodman Theatre |
+| Press Representative | Adrian Bryan Brown, Andy Shearer, Patty Onagan |
+| Producer | Roundabout Theatre Company |
+| Roundabout Business Manager | Amy McPherson |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
@@ -428,6 +619,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Janet Beroza |
+| Stage Manager | Matthew T Mundinger |
 | production stage manager | Janet Beroza |
 | stage manager | Matthew T Mundinger |
 
@@ -439,6 +632,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Tennessee Williams |
+| Production Photographer | Joan Marcus |
+| Production Supervisor | Jay Adler |
+| Roundabout Artistic Associate | Jim Carnahan |
+| Special Effects Design | Jeff Muskavan |
 | playwright | Tennessee Williams |
 | production supervisor | Jay Adler |
 | roundabout artistic associate | Jim Carnahan |
@@ -475,15 +673,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

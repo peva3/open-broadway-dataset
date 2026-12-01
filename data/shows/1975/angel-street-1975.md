@@ -9,24 +9,24 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-12-24"
   opening: "1975-12-26"
   closing: "1976-02-08"
 counts:
-  previews: null
+  previews: 4
   performances: 52
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Lyceum Theatre"
+      city: "New York"
+      start: "1975-12-26"
+      end: "1976-02-08"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Lyceum Theatre"
-        city: "London"
-        start: "1975-12-26"
-        end: "1976-02-08"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -79,12 +79,35 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Christine Ebersole"
+      person_id: "17916"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mr. Manningham"
+      performer: "Alfred Karl"
+      person_id: "2987"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth; Mrs. Manningham; Nancy"
+      performer: "Eleanor Tauber"
+      person_id: "29177"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - department: "direction"
+      role: "Staging"
       name: "Shepard Traube"
       person_id: "99749"
     - department: "design"
@@ -95,8 +118,23 @@ people:
       role: "costume designer"
       name: "Patricia Adshead"
       person_id: "86912"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Adshead"
+      person_id: "86912"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leon DiLeone"
+      person_id: "66194"
   producers:
     - role: "producer"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - role: "Producer"
       name: "Shepard Traube"
       person_id: "99749"
   crew:
@@ -104,6 +142,12 @@ people:
       name: "Audrey Koran"
       person_id: "7626"
     - role: "stage manager"
+      name: "Rick Ralston"
+      person_id: "93351"
+    - role: "Production Stage Manager"
+      name: "Audrey Koran"
+      person_id: "7626"
+    - role: "Stage Manager"
       name: "Rick Ralston"
       person_id: "93351"
   orchestra: []
@@ -137,20 +181,14 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -168,7 +206,7 @@ sources:
 
 # Angel Street
 
-*Revival play · opened 26 December 1975 at the Lyceum Theatre, London*
+*Revival play · opened 26 December 1975 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -184,21 +222,18 @@ Angel Street, London
 | Field | Value |
 | --- | --- |
 | Opened | 1975-12-26 |
-| Previewed from | — |
+| Previewed from | 1975-12-24 |
+| Previews | 4 |
 | Closed | 1976-02-08 |
 | Performances | 52 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Lyceum Theatre | London | 1975-12-26 | 1976-02-08 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -211,12 +246,20 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Nancy | Christine Andreas |
 | Nancy | Eleanor Tauber |
 | Rough | Robert E Thompson |
+| Unnamed role | Christine Ebersole |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elizabeth; Mrs. Manningham; Nancy | Eleanor Tauber | Understudy/Swing |
+| Mr. Manningham | Alfred Karl | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -226,12 +269,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Shepard Traube |
 | director (staging) | Shepard Traube |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Adshead |
+| Lighting Design | Leon DiLeone |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Patricia Adshead |
 | lighting designer | Leon DiLeone |
 
@@ -239,6 +286,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| General Manager | Max Gendel |
+| Press | Lenny Traube |
+| Producer | Shepard Traube |
 | advertising | Mike Mones |
 | general manager | Max Gendel |
 | press representative | Lenny Traube |
@@ -248,6 +299,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Audrey Koran |
+| Stage Manager | Rick Ralston |
 | production stage manager | Audrey Koran |
 | stage manager | Rick Ralston |
 
@@ -259,6 +312,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Supervisor | Douglas W Schmidt |
+| Writer | Patrick Hamilton |
 | lighting supervisor | Douglas W Schmidt |
 | playwright | Patrick Hamilton |
 
@@ -280,18 +335,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

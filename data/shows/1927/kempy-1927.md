@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-05-11"
-  closing: null
+  closing: "1927-06-18"
 counts:
   previews: null
   performances: 46
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1927-05-11"
-      end: null
+      end: "1927-06-18"
       note: null
   pre_broadway:
     flagged: false
@@ -94,8 +94,15 @@ people:
       role: "director (staging)"
       name: "J C Nugent"
       person_id: "49307"
+    - department: "direction"
+      role: "Staging"
+      name: "J C Nugent"
+      person_id: "49307"
   producers:
     - role: "producer"
+      name: "Murray Phillips"
+      person_id: "83055"
+    - role: "Producer"
       name: "Murray Phillips"
       person_id: "83055"
   crew: []
@@ -134,7 +141,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -156,7 +162,7 @@ sources:
 
 # Kempy
 
-*Revival play · opened 11 May 1927 at the Hudson Theatre (Broadway), New York*
+*Revival play · opened 11 May 1927 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -164,12 +170,13 @@ sources:
 | --- | --- |
 | Opened | 1927-05-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-06-18 |
 | Performances | 46 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +213,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | J C Nugent |
 | director (staging) | J C Nugent |
 
 ## Design
@@ -212,6 +224,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Murray Phillips |
 | producer | Murray Phillips |
 
 ## Stage Crew
@@ -226,6 +239,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elliott Nugent, J C Nugent |
 | playwright | Elliott Nugent |
 
 ## Box Office
@@ -246,7 +260,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

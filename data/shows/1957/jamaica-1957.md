@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1957-10-31"
       end: "1959-04-11"
@@ -366,7 +366,215 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lead Dancer"
+      performer: "Alvin Ailey"
+      person_id: "4081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Island Woman; Islander"
+      performer: "Ethel Ayler"
+      person_id: "31933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Island Woman; Islander"
+      performer: "Adelaide Boatner"
+      person_id: "886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Herbert Coleman"
+      person_id: "46561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hucklebuck; Islander"
+      performer: "Hugh Dilworth"
+      person_id: "47655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Norma Donaldson"
+      person_id: "85285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Patricia Dunn"
+      person_id: "86971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Frank Glass"
+      person_id: "35492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Lavinia Hamilton"
+      person_id: "65228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Nat Horne"
+      person_id: "83725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Chailendra Jones"
+      person_id: "15784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Ship's Officer; Islander"
+      performer: "Tony Martinez"
+      person_id: "105929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dock Worker; Islander"
+      performer: "Allen Richards"
+      person_id: "3807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Announcer"
+      performer: "Alan Shayne"
+      person_id: "1930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Christine Spencer"
+      person_id: "17975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Carolyn Stanford"
+      person_id: "15065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Claude Thompson"
+      person_id: "18808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander; Snodgrass"
+      performer: "Roy Thompson"
+      person_id: "96639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Ben Vargas"
+      person_id: "9325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Jacqueline Walcott"
+      person_id: "50991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lancaster"
+      performer: "James E Wall"
+      person_id: "51458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Ship's Officer; Islander"
+      performer: "Michael Wright"
+      person_id: "79302"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Savannah"
+      performer: "Ethel Ayler"
+      person_id: "31933"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Nashua"
+      performer: "Charles Blackwell"
+      person_id: "15985"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Obeah"
+      performer: "Adelaide Boatner"
+      person_id: "886"
+      covers: null
+      start: null
+      end: null
+    - character: "Koli; Radio Announcer"
+      performer: "Hugh Bryant"
+      person_id: "47640"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Obeah"
+      performer: "Virginia Capers"
+      person_id: "107822"
+      covers: null
+      start: null
+      end: null
+    - character: "Koli; The Governor"
+      performer: "Alan Shayne"
+      person_id: "1930"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Nashua"
+      performer: "Roy Thompson"
+      person_id: "96639"
+      covers: null
+      start: null
+      end: null
+    - character: "Ginger"
+      performer: "Jacqueline Walcott"
+      person_id: "50991"
+      covers: null
+      start: null
+      end: null
+    - character: "Cicero"
+      performer: "James E Wall"
+      person_id: "51458"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -382,6 +590,18 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Musical Director"
+      name: "Sherman Frank"
+      person_id: "99788"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Dance Music and Additional Vocals"
+      name: "Peter Matz"
+      person_id: "89326"
     - department: "direction"
       role: "choreographer"
       name: "Jack Cole"
@@ -390,6 +610,14 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94419"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jack Cole"
+      person_id: "50150"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -398,8 +626,27 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -412,8 +659,44 @@ people:
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Production Stage Manager"
+      name: "Neil C Hartley"
+      person_id: "84107"
+    - role: "Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Assistant Stage Manager"
+      name: "Alan Shayne"
+      person_id: "1930"
+    - role: "Assistant Stage Manager"
+      name: "James E Wall"
+      person_id: "51458"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sherman Sneed"
+      person_id: "99799"
+      character: "Hucklebuck"
+    - role: "Replacement Performer"
+      name: "Ella Thompson"
+      person_id: "29881"
+      character: "Islander"
+    - role: "Replacement Performer"
+      name: "Royce Wallace"
+      person_id: "96679"
+      character: "Islander"
+    - role: "Replacement Performer"
+      name: "Gloria Higdon"
+      person_id: "pbp-gloriahigdon"
+      character: "Islander"
+    - role: "Replacement Performer"
+      name: "Hugh Bryant"
+      person_id: "47640"
+      character: "Radio Announcer"
+    - role: "Replacement Performer"
+      name: "Alan Shayne"
+      person_id: "1930"
+      character: "The Governor"
 box_office:
   source: null
   first_week: null
@@ -538,7 +821,7 @@ awards:
     result: "nominated"
     recipient: "Oliver Smith"
     recipient_type: "person"
-    person_id: null
+    person_id: "85993"
     productions:
       - "Brigadoon"
       - "Carousel"
@@ -562,11 +845,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -591,7 +872,7 @@ sources:
 
 # Jamaica
 
-*Original musical · opened 31 October 1957 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 31 October 1957 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -604,11 +885,12 @@ Arlen's music parodies the popular form of Calypso, which was in vogue in the 19
 | --- | --- |
 | Opened | 1957-10-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-04-11 |
 | Performances | 555 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -620,7 +902,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Ship's Officer | Tony Martinez |
+| 1st Ship's Officer; Islander | Tony Martinez |
+| 2nd Ship's Officer; Islander | Michael Wright |
 | Cicero | Ossie Davis |
+| Dock Worker; Islander | Allen Richards |
 | Ensemble/Other Roles | Carolyn Stanford |
 | Ensemble/Other Roles | Chailendra Jones |
 | Ensemble/Other Roles | Christine Spencer |
@@ -640,30 +925,49 @@ No pre-Broadway engagement recorded.
 | Grandma Obeah | Virginia Capers |
 | Grandma Obeah | Adelaide Hall |
 | Hucklebuck | Sherman Sneed |
+| Hucklebuck; Islander | Hugh Dilworth |
 | Island Woman | Ethel Ayler |
+| Island Woman; Islander | Ethel Ayler |
+| Island Woman; Islander | Adelaide Boatner |
 | Islander | Billy Wilson |
+| Islander | Carolyn Stanford |
+| Islander | Chailendra Jones |
 | Islander | Charles Moore |
+| Islander | Christine Spencer |
+| Islander | Claude Thompson |
 | Islander | Albert Johnson |
 | Islander | Doris Galiber |
+| Islander | Frank Glass |
 | Islander | Allen Richards |
 | Islander | George Boreland |
 | Islander | Harold Gordon |
 | Islander | Herb Coleman |
+| Islander | Herbert Coleman |
 | Islander | Hugh Bryant |
+| Islander | Jacqueline Walcott |
 | Islander | Jayne Craddock |
 | Islander | Jim McMillan |
+| Islander | Lavinia Hamilton |
 | Islander | Audrey Mason |
 | Islander | Michael Wright |
+| Islander | Nat Horne |
 | Islander | Barbara Wright |
+| Islander | Norma Donaldson |
+| Islander | Patricia Dunn |
 | Islander | Pearl Reynolds |
 | Islander | Adelaide Boatner |
+| Islander | Ben Vargas |
 | Islander | Sally Neal |
 | Islander | Sandra Hinton |
+| Islander; Snodgrass | Roy Thompson |
 | Joe Nashua | Charles Blackwell |
 | Joe Nashua | Joe Adams |
 | Koli | Ricardo Montalban |
+| Lancaster | James E Wall |
 | Lead Dancer | Cristyne Lawson |
+| Lead Dancer | Alvin Ailey |
 | Quico | Augustine Rios |
+| Radio Announcer | Alan Shayne |
 | Savannah | Lena Horne |
 | Snodgrass | Roy Thompson |
 | The Governor | Erik Rhodes |
@@ -672,12 +976,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cicero | James E Wall | Understudy/Swing |
+| Ginger | Jacqueline Walcott | Understudy/Swing |
+| Grandma Obeah | Virginia Capers | Understudy/Swing |
+| Grandma Obeah | Adelaide Boatner | Understudy/Swing |
+| Joe Nashua | Charles Blackwell | Understudy/Swing |
+| Joe Nashua | Roy Thompson | Understudy/Swing |
+| Koli; Radio Announcer | Hugh Bryant | Understudy/Swing |
+| Koli; The Governor | Alan Shayne | Understudy/Swing |
+| Savannah | Ethel Ayler | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hucklebuck | Sherman Sneed | Replacement Performer |
+| Islander | Ella Thompson | Replacement Performer |
+| Islander | Royce Wallace | Replacement Performer |
+| Islander | Gloria Higdon | Replacement Performer |
+| Radio Announcer | Hugh Bryant | Replacement Performer |
+| The Governor | Alan Shayne | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance Music and Additional Vocals | Peter Matz |
+| Musical Director | Sherman Frank |
+| Orchestrations | Philip J Lang |
 | composer | Harold Arlen |
 | musical director | Lehmen Engel |
 | orchestrator | Philip J Lang |
@@ -686,6 +1014,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jack Cole |
+| Director | Robert Lewis |
 | choreographer | Jack Cole |
 | director | Robert Lewis |
 
@@ -693,6 +1023,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Hair Stylist | Ernest Adler |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Miles White |
 | lighting designer | Jean Rosenthal |
 
@@ -700,6 +1034,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | David Powers |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | general manager | Jack Schlissel |
 | general press representative | Harvey B Sabinson |
@@ -710,6 +1050,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alan Shayne, James E Wall |
+| Production Stage Manager | Neil C Hartley |
+| Stage Manager | Charles Blackwell |
 | assistant stage manager | James E Wall |
 | production stage manager | Neil Hartley |
 | stage manager | Charles Blackwell |
@@ -722,6 +1065,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | EY Harburg, Fred Saidy |
+| Lyrics | EY Harburg |
+| Music | Harold Arlen |
+| Musical Direction, Continuity, and Vocals | Lehman Engel |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | assistant to ernest adler | Paul Penzo |
 | assistant to jack cole | Walter Nicks |
 | assistant to miles white | Michael Travis |
@@ -762,13 +1110,12 @@ Savannah, a beautiful island girl, longs to escape to New York City to live a li
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

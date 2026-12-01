@@ -135,12 +135,22 @@ people:
       start: null
       end: null
       note: null
+    - character: "Muche"
+      performer: "Berger"
+      person_id: "pbp-berger"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "J A Gauvin"
+      person_id: "49216"
+    - role: "Producer"
       name: "J A Gauvin"
       person_id: "49216"
   crew: []
@@ -217,6 +227,7 @@ Topaze is a 1928 comedy play in four acts by the French writer Marcel Pagnol. It
 | --- | --- |
 | Opened | 1931-02-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -240,6 +251,7 @@ No pre-Broadway engagement recorded.
 | Le Maitre D'Hotel | Daniel Lorys |
 | Le Noble Vieillard | Robert Charlys |
 | Muche | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Muche | Berger |
 | Pitart-Vergniolles | Le Petit Jacques |
 | Roger de Berville | Maurice Remy |
 | Second Stenographer | Helene Petrov |
@@ -253,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -270,6 +286,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | J A Gauvin |
 | producer | J A Gauvin |
 
 ## Stage Crew
@@ -284,6 +301,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Marcel Pagnol |
 | playwright | Marcel Pagnol |
 
 ## Box Office

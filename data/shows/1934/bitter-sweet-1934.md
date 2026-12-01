@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-05-07"
-  closing: null
+  closing: "1934-05-19"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "44th Street Theatre"
       city: "New York"
       start: "1934-05-07"
-      end: null
+      end: "1934-05-19"
       note: null
   pre_broadway:
     flagged: false
@@ -408,6 +408,167 @@ people:
       start: null
       end: null
       note: null
+    - character: "Boy; Mr. Bethel"
+      performer: "Harold Abbey"
+      person_id: "43199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honor; Lord Sorrel; Singing Girl"
+      performer: "Ruth Adams"
+      person_id: "97030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freda; Gloria; Mrs. Proutie; Singing Girl"
+      performer: "Beatrice Berenson"
+      person_id: "8743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Effie; Mrs. Bethel; Singing Girl"
+      performer: "Beulah Blake"
+      person_id: "10889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lotte; Singing Girl"
+      performer: "Carol Boyer"
+      person_id: "14676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl; The Duchess of Tenterton; Victoria"
+      performer: "Martha Boyer"
+      person_id: "75045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hansi; Harriet; Lady James; Singing Girl"
+      performer: "Marion Carlisle"
+      person_id: "73988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herr Schlick; Sir Arthur Fenchurch"
+      performer: "Victor Casmore"
+      person_id: "107142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Millick"
+      performer: "Elizabeth Crandall"
+      person_id: "29530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Cedrick Ballantyne; Lord Edgar James; Lord Sorrel"
+      performer: "Brian Davis"
+      person_id: "12835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Footman"
+      performer: "Don Drew"
+      person_id: "23950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; The Butler"
+      performer: "Jack Fago"
+      person_id: "50234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertram Sellick; Boy; The Duke of Tenterton"
+      performer: "Frank Grinnell"
+      person_id: "35513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Millick; Sari Linden; The Marchioness of Shayne"
+      performer: "Evelyn Herbert"
+      person_id: "32903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Footman"
+      performer: "Earl Mason"
+      person_id: "26411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugh Devon; The Hon. Hugh Devon"
+      performer: "Henry Rabke"
+      person_id: "46336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Lord Henry Jade; Mr. Vale"
+      performer: "Jack Richards"
+      person_id: "50601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Footman"
+      performer: "Leon Sabater"
+      person_id: "66269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Lord Edgar James; Lord James"
+      performer: "Samuel Thomas"
+      person_id: "98427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Henry Jekyll"
+      performer: "Herbert Weber"
+      person_id: "46755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane; Mrs. Vale; Singing Girl"
+      performer: "Anna Werth"
+      person_id: "5729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Chamberlain"
+      performer: "Mary Wrick"
+      person_id: "76353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vernon Craft; Vincent Howard"
+      performer: "Cameron York"
+      person_id: "14055"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -416,10 +577,18 @@ people:
       role: "musical director"
       name: "Pierre Dereeder"
       person_id: "90164"
+    - department: "music"
+      role: "Musical Director"
+      name: "Pierre Dereeder"
+      person_id: "90164"
     - department: "direction"
       role: "director (staging)"
       name: "Edward J Scanlon"
       person_id: "28012"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Scanlon"
+      person_id: "28274"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -428,8 +597,19 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+    - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
   crew: []
@@ -468,7 +648,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -498,12 +677,13 @@ sources:
 | --- | --- |
 | Opened | 1934-05-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-05-19 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | 44th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -515,10 +695,19 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Accompanist | Theodore Schnyder |
 | Bertram Sellick | Frank Grinnell |
+| Bertram Sellick; Boy; The Duke of Tenterton | Frank Grinnell |
 | Boy | Earl Mason |
 | Boy | Gerald Moore |
 | Boy | John Moore |
 | Boy | Martin Shepard |
+| Boy; Cedrick Ballantyne; Lord Edgar James; Lord Sorrel | Brian Davis |
+| Boy; Footman | Don Drew |
+| Boy; Footman | Earl Mason |
+| Boy; Footman | Leon Sabater |
+| Boy; Lord Edgar James; Lord James | Samuel Thomas |
+| Boy; Lord Henry Jade; Mr. Vale | Jack Richards |
+| Boy; Mr. Bethel | Harold Abbey |
+| Boy; The Butler | Jack Fago |
 | Captain August Lutte | Leonard Ceeley |
 | Carl Linden | Allan Jones |
 | Dancing Girl | Sonya Davies |
@@ -531,22 +720,33 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Leonora Jumps |
 | Dancing Girl | Muriel Brown |
 | Dancing Girl | Pavla Pavlick |
+| Dolly Chamberlain | Mary Wrick |
+| Effie; Mrs. Bethel; Singing Girl | Beulah Blake |
 | Footman | Don Drew |
 | Footman | Leon Sabater |
 | Footman | Martin Shepherd |
+| Freda; Gloria; Mrs. Proutie; Singing Girl | Beatrice Berenson |
 | Gussie | Kay Simmons |
+| Hansi; Harriet; Lady James; Singing Girl | Marion Carlisle |
 | Harriet | Marion Carlisle |
+| Herr Schlick; Sir Arthur Fenchurch | Victor Casmore |
 | Honor | Ruth Adams |
+| Honor; Lord Sorrel; Singing Girl | Ruth Adams |
+| Hugh Devon; The Hon. Hugh Devon | Henry Rabke |
+| Jane; Mrs. Vale; Singing Girl | Anna Werth |
 | Lady Devon | Ethel Morrison |
 | Lord Edgar James | Brian Davis |
 | Lord Edgar James | Samuel Thomas |
 | Lord Henry Jade | Jack Richards |
+| Lord Henry Jekyll | Herbert Weber |
 | Lotte | Carol Boyer |
+| Lotte; Singing Girl | Carol Boyer |
 | Manon | Hannah Toback |
 | Mr. Bethel | Harold Abbey |
 | Mr. Proutie | Trueman Gaige |
 | Mrs. Bethel | Beulah Blake |
 | Mrs. Devon | Frances Marion Comstock |
+| Mrs. Millick | Elizabeth Crandall |
 | Mrs. Proutie | Beatrice Berenson |
 | Mrs. Vale | Anna Werth |
 | Performer | Victor Casmore |
@@ -554,6 +754,7 @@ No pre-Broadway engagement recorded.
 | Performer | Elizabeth Crandall |
 | Performer | Herbert Weber |
 | Performer | Mary Wrick |
+| Sarah Millick; Sari Linden; The Marchioness of Shayne | Evelyn Herbert |
 | Sari Linden | Evelyn Herbert |
 | Singing Girl | Suzanne Gaye |
 | Singing Girl | Carol Chandler |
@@ -562,10 +763,12 @@ No pre-Broadway engagement recorded.
 | Singing Girl | Florence Witt |
 | Singing Girl | Katherine Sheridan |
 | Singing Girl | Sherry Lee |
+| Singing Girl; The Duchess of Tenterton; Victoria | Martha Boyer |
 | The Butler | Jack Fago |
 | The Hon. Hugh Devon | Henry Rabke |
 | The Marquis of Shayne | Clyde Kelly |
 | The Marquis of Steere | Jay Conley |
+| Vernon Craft; Vincent Howard | Cameron York |
 | Victoria | Martha Boyer |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -574,22 +777,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Pierre Dereeder |
 | musical director | Pierre Dereeder |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Scanlon |
 | director (staging) | Edward J Scanlon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -597,6 +808,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -611,6 +823,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Noel Coward |
+| Lyrics | Noel Coward |
+| Music | Noel Coward |
 | bookwriter | Noel Coward |
 
 ## Box Office
@@ -631,7 +846,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

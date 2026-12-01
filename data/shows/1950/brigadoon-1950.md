@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1950-05-02"
-  closing: null
+  closing: "1950-05-21"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1950-05-02"
-      end: null
+      end: "1950-05-21"
       note: null
   pre_broadway:
     flagged: false
@@ -345,6 +345,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Angus McGuffie; Frank"
+      performer: "Angus Cairns"
+      person_id: "5049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Fishmonger"
+      performer: "Elizabeth Logue"
+      person_id: "29656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Dancer"
+      performer: "Glenn Olson"
+      person_id: "40985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fiona MacLaren"
+      performer: "Virginia Oswald"
+      person_id: "107986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy Dean; Singer"
+      performer: "Douglas Rideout"
+      person_id: "25738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Stuart Dalrymple"
+      performer: "James Schlader"
+      person_id: "52135"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -361,6 +403,14 @@ people:
       role: "director (staging)"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Lewis"
+      person_id: "94419"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "costume designer"
       name: "David Ffolkes"
@@ -369,12 +419,26 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
       person_id: "17495"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   crew:
     - role: "production stage manager"
+      name: "Harry Howell"
+      person_id: "44065"
+    - role: "Production Stage Manager"
       name: "Harry Howell"
       person_id: "44065"
   orchestra: []
@@ -411,7 +475,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -449,12 +512,13 @@ The original production opened at the Ziegfeld Theatre on Broadway in 1947 and r
 | --- | --- |
 | Opened | 1950-05-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1950-05-21 |
 | Performances | 24 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -465,6 +529,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andrew MacLaren | Donald McKee |
+| Angus McGuffie; Frank | Angus Cairns |
 | Archie Beaton | Thaddeus Clancy |
 | Bagpiper | James McFadden |
 | Charlie Dalrymple | Jeffrey Warren |
@@ -481,6 +546,9 @@ No pre-Broadway engagement recorded.
 | Dancer | Barbara Davenport |
 | Dancer | Barbara McClarin |
 | Dancer | Robert Scoble |
+| Dancer; Dancer | Glenn Olson |
+| Dancer; Fishmonger | Elizabeth Logue |
+| Fiona MacLaren | Virginia Oswald |
 | Fiona MacLaren | Virginia Richardson |
 | Fishmonger | Elizabeth Logue |
 | Frank | Angus Cairns |
@@ -490,6 +558,7 @@ No pre-Broadway engagement recorded.
 | Jeff Douglas | Peter Turgeon |
 | Meg Brockie | Susan Johnson |
 | Mr. Lundie | Fred Stewart |
+| Sandy Dean; Singer | Douglas Rideout |
 | Singer | Stanley Simmonds |
 | Singer | Sylvia Chaney |
 | Singer | Walter Kelvin |
@@ -506,6 +575,7 @@ No pre-Broadway engagement recorded.
 | Singer | Louis Polacek |
 | Singer | Margaret Hunter |
 | Singer | Robert Busch |
+| Singer; Stuart Dalrymple | James Schlader |
 | Sword Dancer | Wayne Sheridan |
 | Sword Dancer | James White |
 | Tommy Albright | Phil Hanna |
@@ -515,6 +585,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -526,6 +600,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Staging | Robert Lewis |
 | choreographer | Agnes De Mille |
 | director (staging) | Robert Lewis |
 
@@ -533,6 +609,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Scenic Design | Oliver Smith |
 | costume designer | David Ffolkes |
 | scenic designer | Oliver Smith |
 
@@ -540,12 +618,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Cheryl Crawford |
 | producer | Cheryl Crawford |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Harry Howell |
 | production stage manager | Harry Howell |
 
 ## Orchestra
@@ -556,6 +636,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Alan Jay Lerner |
+| Lyrics | Alan Jay Lerner |
+| Music | Frederick Loewe |
 | bookwriter | Alan Jay Lerner |
 
 ## Box Office
@@ -580,7 +663,6 @@ The group leaves to go to the wedding, which opens with the clans coming in from
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

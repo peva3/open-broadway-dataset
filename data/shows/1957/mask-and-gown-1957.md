@@ -84,6 +84,10 @@ people:
       role: "music arranger"
       name: "Dorothea Freitag"
       person_id: "24805"
+    - department: "music"
+      role: "Musical Director"
+      name: "Dorothea Freitag"
+      person_id: "24805"
     - department: "direction"
       role: "choreographer"
       name: "Jim Russell"
@@ -92,16 +96,45 @@ people:
       role: "director"
       name: "Leonard Sillman"
       person_id: "66451"
+    - department: "direction"
+      role: "Director"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jim Russell"
+      person_id: "55546"
     - department: "design"
       role: "lighting designer"
       name: "Lee Watson"
       person_id: "65761"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
+  producers:
+    - role: "Producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - role: "Producer"
+      name: "Bryant Haliday"
+      person_id: "13325"
   crew:
     - role: "production stage manager"
       name: "Peter Pell"
       person_id: "89377"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Peter Pell"
+      person_id: "89377"
+  orchestra:
+    - instrument: "Piano accompaniment"
+      performer: "Dorothea Freitag"
+      person_id: "24805"
+      chair: null
+    - instrument: "Piano accompaniment"
+      performer: "Arthur Siegel"
+      person_id: "7305"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -138,7 +171,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -164,6 +196,7 @@ sources:
 | --- | --- |
 | Opened | 1957-09-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-10-12 |
 | Performances | 39 |
 | Intermissions | 1 |
@@ -192,10 +225,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Dorothea Freitag |
 | composer | Arthur Siegel |
 | music arranger | Dorothea Freitag |
 
@@ -203,6 +241,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jim Russell |
+| Director | Leonard Sillman |
 | choreographer | Jim Russell |
 | director | Leonard Sillman |
 
@@ -210,28 +250,40 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Lee Watson |
 | lighting designer | Lee Watson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll, Lorella Val Mery, Samuel Friedman |
+| Producer | Bryant Haliday, Leonard Sillman |
 | press representative | Bill Doll |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Pell |
 | production stage manager | Peter Pell |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano accompaniment | Arthur Siegel, Dorothea Freitag |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Conception | Leonard Sillman |
+| Continuity by | Ronny Graham, Sidney Carroll |
+| Drum accompaniment | Ralph Roberts |
+| Lyrics | Arthur Siegel, Dorothea Freitag, June Carroll, Ronny Graham |
+| Music | Arthur Siegel, Dorothea Freitag, June Carroll, Ronny Graham |
+| Music Arrangements | Dorothea Freitag |
 | production associate | Jacqueline Adams |
 | sketches | Leonard Sillman |
 
@@ -255,7 +307,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

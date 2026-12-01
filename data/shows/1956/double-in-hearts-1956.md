@@ -66,6 +66,10 @@ people:
       role: "director"
       name: "John Gerstad"
       person_id: "57545"
+    - department: "direction"
+      role: "Director"
+      name: "John Gerstad"
+      person_id: "57545"
     - department: "design"
       role: "costume designer"
       name: "Natalie Barth Walker"
@@ -74,12 +78,35 @@ people:
       role: "scenic designer"
       name: "Sam Leve"
       person_id: "98138"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
   producers:
     - role: "producer"
       name: "Paul Vroom"
       person_id: "88067"
+    - role: "Producer"
+      name: "Adna Karns"
+      person_id: "pbp-adnakarns"
+    - role: "Producer"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Producer"
+      name: "Barnard S Straus"
+      person_id: "8452"
   crew:
     - role: "assistant stage manager"
+      name: "William Windom"
+      person_id: "111717"
+    - role: "Production Stage Manager"
+      name: "Adna Karns"
+      person_id: "pbp-adnakarns"
+    - role: "Assistant Stage Manager"
       name: "William Windom"
       person_id: "111717"
   orchestra: []
@@ -145,6 +172,7 @@ sources:
 | --- | --- |
 | Opened | 1956-10-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-10-20 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -171,6 +199,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -179,12 +211,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Gerstad |
 | director | John Gerstad |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Natalie Barth Walker |
+| Scenic Design | Samuel Leve |
 | costume designer | Natalie Barth Walker |
 | scenic designer | Sam Leve |
 
@@ -192,6 +227,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lee Martinec |
+| General Manager | Paul Vroom |
+| Press Representative | David Lipsky |
+| Producer | Adna Karns, Barnard S Straus, Paul Vroom |
 | press representative | David Lipsky |
 | producer | Paul Vroom |
 
@@ -199,6 +238,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Windom |
+| Production Stage Manager | Adna Karns |
 | assistant stage manager | William Windom |
 
 ## Orchestra
@@ -209,6 +250,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Paul Nathan |
 | playwright | Paul Nathan |
 
 ## Box Office

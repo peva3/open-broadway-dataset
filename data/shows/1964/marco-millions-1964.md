@@ -129,10 +129,26 @@ people:
       role: "composer (incidental music)"
       name: "Doris Schwerin"
       person_id: "24749"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Doris Schwerin"
+      person_id: "24749"
     - department: "direction"
       role: "director"
       name: "José Quintero"
       person_id: "60421"
+    - department: "direction"
+      role: "Director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Repertory Theater of Lincoln Center Director"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - department: "direction"
+      role: "Repertory Theater of Lincoln Center Director"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "costume designer"
       name: "Beni Montresor"
@@ -141,10 +157,25 @@ people:
       role: "lighting designer"
       name: "David Hays"
       person_id: "21829"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Beni Montresor"
+      person_id: "9367"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "stage manager"
       name: "Frank Hamilton"
@@ -152,6 +183,18 @@ people:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Production Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Stage Manager"
+      name: "Frank Hamilton"
+      person_id: "35530"
   orchestra: []
   replacements: []
 box_office:
@@ -255,6 +298,7 @@ Marco Millions is a play by Eugene O'Neill about Marco Polo.
 | --- | --- |
 | Opened | 1964-02-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-06-18 |
 | Performances | 49 |
 | Intermissions | 0 |
@@ -290,22 +334,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Doris Schwerin |
 | composer (incidental music) | Doris Schwerin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
+| Repertory Theater of Lincoln Center Director | Elia Kazan, Robert Whitehead |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Beni Montresor |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Beni Montresor |
 | lighting designer | David Hays |
 
@@ -313,6 +367,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | James Walsh |
+| General Press Representative | Barry Hyams |
+| Producer | Lincoln Center Theater |
 | company manager | James Walsh |
 | general press representative | Barry Hyams |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -321,6 +378,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frederic de Wilde, Robert Downing |
+| Stage Manager | Frank Hamilton, Howard Fischer |
 | production stage manager | Frederic de Wilde |
 | stage manager | Frank Hamilton |
 
@@ -332,6 +391,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Doris Schwerin, La Noue Davenport |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office

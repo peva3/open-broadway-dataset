@@ -95,64 +95,19 @@ people:
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1994-06-12"
-  last_week: "1994-08-07"
-  weeks: 9
-  total_gross: 868966
-  total_attendance: 30070
-  total_performances: 33
-  average_ticket: 28.9
-  average_capacity_pct: 86.2
-  best_week: "1994-07-10"
-  best_week_gross: 102369
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1994-06-12"
-      gross: 78266
-      attendance: 2689
-      capacity_pct: 89.81
-      performances: 0
-    - week: "1994-06-19"
-      gross: 98681
-      attendance: 3459
-      capacity_pct: 86.65
-      performances: 0
-    - week: "1994-06-26"
-      gross: 101748
-      attendance: 3542
-      capacity_pct: 88.73
-      performances: 0
-    - week: "1994-07-03"
-      gross: 98320
-      attendance: 3478
-      capacity_pct: 87.12
-      performances: 0
-    - week: "1994-07-10"
-      gross: 102369
-      attendance: 3263
-      capacity_pct: 81.74
-      performances: 1
-    - week: "1994-07-17"
-      gross: 101339
-      attendance: 3593
-      capacity_pct: 90.01
-      performances: 8
-    - week: "1994-07-24"
-      gross: 100998
-      attendance: 3516
-      capacity_pct: 88.08
-      performances: 8
-    - week: "1994-07-31"
-      gross: 92502
-      attendance: 3184
-      capacity_pct: 79.76
-      performances: 8
-    - week: "1994-08-07"
-      gross: 94743
-      attendance: 3346
-      capacity_pct: 83.82
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Hedda Gabler"
   url: "https://en.wikipedia.org/wiki/Hedda_Gabler"
@@ -169,12 +124,14 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
   - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -191,9 +148,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Hedda Gabler
@@ -212,6 +166,7 @@ Hedda's married name is Hedda Tesman; Gabler is her maiden name. On the subject 
 | --- | --- |
 | Opened | 1929-02-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 25 |
 | Intermissions | 0 |
@@ -240,6 +195,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -277,20 +236,7 @@ No orchestra credits recorded.
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 9 |
-| First report | 1994-06-12 |
-| Last report | 1994-08-07 |
-| Total gross | $868,966 |
-| Paid attendance | 30,070 |
-| Reported performances | 33 |
-| Average ticket | $28.90 |
-| Average capacity | 86.2% |
-| Best week | 1994-07-10 · $102,369 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -315,14 +261,14 @@ Almost immediately the news comes that Eilert has killed himself after the party
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hedda Gabler](https://en.wikipedia.org/wiki/Hedda_Gabler) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

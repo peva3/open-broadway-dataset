@@ -13,8 +13,8 @@ dates:
   opening: "2016-10-20"
   closing: "2017-01-29"
 counts:
-  previews: null
-  performances: 0
+  previews: 32
+  performances: 117
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -219,7 +219,76 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Woodenshoes Eichorn"
+      performer: "Micah Stock"
+      person_id: "78395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony; Policeman"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sailor"
+      performer: "Drew McVety"
+      person_id: "25827"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hildy Johnson; Diamond Louie"
+      performer: "Joe Forbrich"
+      person_id: "56319"
+      covers: null
+      start: null
+      end: null
+    - character: "Woodenshoes Eichhorn; Earl Williams; Tony; Second Policeman"
+      performer: "Richard Gallagher"
+      person_id: "92748"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheriff Hartman; McCue; The Mayor"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      covers: null
+      start: null
+      end: null
+    - character: "Kruger; Murphy; Frank; Policeman"
+      performer: "Drew McVety"
+      person_id: "25827"
+      covers: null
+      start: null
+      end: null
+    - character: "Bensinger; Mr. Pincus; Carl"
+      performer: "Jonathan Spivey"
+      person_id: "59204"
+      covers: null
+      start: null
+      end: null
+    - character: "Endicott; Schwartz; Wilson"
+      performer: "Tony Ward"
+      person_id: "105988"
+      covers: null
+      start: null
+      end: null
+    - character: "Mollie Malloy; Peggy Grant"
+      performer: "Caroline Hewitt"
+      person_id: "14918"
+      covers: null
+      start: null
+      end: null
+    - character: "Jennie; Mrs. Grant"
+      performer: "Pippa Pearthree"
+      person_id: "90233"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -227,6 +296,18 @@ people:
       role: "director"
       name: "Jack O'Brien"
       person_id: "50540"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Michael Bradshaw Flynn"
+      person_id: "pbp-michaelbradshawflynn"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -263,6 +344,50 @@ people:
       role: "sound designer"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair & Make Up Design"
+      name: "Campbell Young"
+      person_id: "14109"
+    - department: "design"
+      role: "Hair & Make Up Design"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Robert Jay Braun"
+      person_id: "94306"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Max Doolittle"
+      person_id: "pbp-maxdoolittle"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Hidenori Nakajo"
+      person_id: "46940"
   producers:
     - role: "producer"
       name: "Anita Waxman"
@@ -270,9 +395,103 @@ people:
     - role: "executive producer"
       name: "Sue Wagner"
       person_id: "101953"
-  crew: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Seth A. Goldstein"
+      person_id: "pbp-sethagoldstein"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Heni Koenigsberg"
+      person_id: "pbp-henikoenigsberg"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "True Love Productions"
+      person_id: "pbp-trueloveproductions"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Producer"
+      name: "Meredith Lynsey Schade"
+      person_id: "pbp-meredithlynseyschade"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Stage Manager"
+      name: "Jason Hindelang"
+      person_id: "53129"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jason Hindelang"
+      person_id: "53129"
+      character: "Boy Scout; Sailor"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-09-25"
@@ -426,12 +645,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -469,8 +685,9 @@ The Front Page is a Broadway comedy about newspaper reporters on the police beat
 | --- | --- |
 | Opened | 2016-10-20 |
 | Previewed from | 2016-09-20 |
+| Previews | 32 |
 | Closed | 2017-01-29 |
-| Performances | unknown |
+| Performances | 117 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
@@ -485,6 +702,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Boy Scout | Richard Gallagher |
+| A Sailor | Drew McVety |
 | Bensinger | Jefferson Mays |
 | Carl | Tony Ward |
 | Diamond Louie | Danny Mastrogiorgio |
@@ -508,15 +726,32 @@ No pre-Broadway engagement recorded.
 | Second Policeman | Jonathan Spivey |
 | Sheriff Hartman | John Goodman |
 | The Mayor | Dann Florek |
+| Tony; Policeman | Michael X Martin |
 | Walter Burns | Nathan Lane |
 | Wilson | Joey Slotnick |
 | Woodenshoes Eichhorn | Micah Stock |
+| Woodenshoes Eichorn | Micah Stock |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bensinger; Mr. Pincus; Carl | Jonathan Spivey | Understudy/Swing |
+| Endicott; Schwartz; Wilson | Tony Ward | Understudy/Swing |
+| Hildy Johnson; Diamond Louie | Joe Forbrich | Understudy/Swing |
+| Jennie; Mrs. Grant | Pippa Pearthree | Understudy/Swing |
+| Kruger; Murphy; Frank; Policeman | Drew McVety | Understudy/Swing |
+| Mollie Malloy; Peggy Grant | Caroline Hewitt | Understudy/Swing |
+| Sheriff Hartman; McCue; The Mayor | Michael X Martin | Understudy/Swing |
+| Woodenshoes Eichhorn; Earl Williams; Tony; Second Policeman | Richard Gallagher | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Boy Scout; Sailor | Jason Hindelang | Replacement Performer |
 
 ## Music
 
@@ -526,12 +761,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Michael Bradshaw Flynn |
+| Director | Jack O'Brien |
+| Fight Director | Thomas Schall |
 | director | Jack O'Brien |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Max Doolittle |
+| Assistant Scenic Designer | Robert Jay Braun |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Benjamin Travis |
+| Associate Scenic Designer | Chad Owens |
+| Associate Sound Designer | Hidenori Nakajo |
+| Costume Design | Ann Roth |
+| Hair & Make Up Design | Campbell Young, Luc Verschueren |
+| Lighting Design | Brian MacDevitt |
+| Sound Design | Scott Lehrer |
 | associate costume designer | Matthew Pachtman |
 | associate lighting designer | Benjamin Travis |
 | associate scenic designer | Chad Owens |
@@ -546,6 +794,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Tyler Siems |
+| Associate Company Manager | Kendall Booher |
+| Casting | Caparelliotis Casting |
+| Company Manager | Christopher Taggart, Kendall Booher |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Manager | Joey+Parnes+Productions |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Andy Snyder, Matthew Troillett, Rick Miramontez, Scott Braun |
+| Producer | Al Nocciolino, Anita Waxman, Daryl Roth, Eli Bush, Eric Falkenstein, Heni Koenigsberg, Jamie deRoy, Jane Bergère, Jay Alix &amp; Una Jackman, John Gore Organization, Jon B Platt, Len Blavatnik, Meredith Lynsey Schade, Peter May, Ruth Hendel, Scott M. Delman, Scott Rudin, Seth A. Goldstein, Spring Sirkin, Stephanie P McClelland, The Araca Group, True Love Productions, TulchinBartner Productions, Wendy Federman |
 | associate company manager | Kendall Booher |
 | company manager | Christopher Taggart |
 | executive producer | Sue Wagner |
@@ -554,7 +812,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Tripp Phillips |
+| Stage Manager | Jason Hindelang |
 
 ## Orchestra
 
@@ -564,6 +826,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Drew McVety |
+| Playwright | Ben Hecht, Charles MacArthur |
+| Production Photographer | Julieta Cervantes |
+| Set Design | Douglas W Schmidt |
 | playwright | Charles MacArthur |
 
 ## Box Office
@@ -604,13 +871,9 @@ The play's single set is the dingy press room of Chicago's Criminal Courts Build
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

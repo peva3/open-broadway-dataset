@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-03-22"
   opening: "2004-04-15"
   closing: "2004-04-25"
 counts:
-  previews: null
+  previews: 28
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mahmoud"
+      performer: "Waleed F Zuaiter"
+      person_id: "108790"
+      covers: null
+      start: null
+      end: null
+    - character: "Ashraf; Mahmoud"
+      performer: "Jonathan Hova"
+      person_id: "59151"
+      covers: null
+      start: null
+      end: null
+    - character: "Hans"
+      performer: "Martin Rayner"
+      person_id: "75340"
+      covers: null
+      start: null
+      end: null
+    - character: "Nora; Sonya"
+      performer: "Natacha Roi"
+      person_id: "83769"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -100,6 +124,14 @@ people:
       person_id: "37653"
     - department: "direction"
       role: "assistant director"
+      name: "Jacob Witlen"
+      person_id: "50908"
+    - department: "direction"
+      role: "Director"
+      name: "Garry Hynes"
+      person_id: "37653"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Jacob Witlen"
       person_id: "50908"
     - department: "design"
@@ -142,6 +174,50 @@ people:
       role: "associate sound designer"
       name: "Stan Severson"
       person_id: "100809"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Costume Design"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Peter R Feuchtwanger"
+      person_id: "89389"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Penny Beasley"
+      person_id: "88771"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Sten Severson"
+      person_id: "101103"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Anthony Stephen Terry"
+      person_id: "6269"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "associate producer"
       name: "Jerry Meyer"
@@ -152,11 +228,41 @@ people:
     - role: "producer"
       name: "Producers Four"
       person_id: "90446"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Producers Four"
+      person_id: "90446"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Lisa Vioni"
+      person_id: "68063"
+    - role: "Producer"
+      name: "Michael Watt"
+      person_id: "79281"
+    - role: "Associate Producer"
+      name: "Jerry Meyer"
+      person_id: "54990"
+    - role: "Associate Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
   crew:
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "stage manager"
+      name: "Deirdre McCrane"
+      person_id: "22803"
+    - role: "Production Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "Stage Manager"
       name: "Deirdre McCrane"
       person_id: "22803"
   orchestra: []
@@ -230,11 +336,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -264,7 +367,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2004-04-15 |
-| Previewed from | — |
+| Previewed from | 2004-03-22 |
+| Previews | 28 |
 | Closed | 2004-04-25 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -293,7 +397,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ashraf; Mahmoud | Jonathan Hova | Understudy/Swing |
+| Hans | Martin Rayner | Understudy/Swing |
+| Mahmoud | Waleed F Zuaiter | Understudy/Swing |
+| Nora; Sonya | Natacha Roi | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -305,6 +418,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jacob Witlen |
+| Director | Garry Hynes |
 | assistant director | Jacob Witlen |
 | director | Garry Hynes |
 
@@ -312,6 +427,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Robert J Martin |
+| Assistant Lighting Designer | Anthony Stephen Terry |
+| Assistant Sound Designer | Tony Smolenski IV |
+| Associate Costume Designer | Scott Traugott |
+| Associate Lighting Designer | Penny Beasley |
+| Associate Scenic Designer | Peter R Feuchtwanger |
+| Associate Sound Designer | Sten Severson |
+| Costume Design | Francis O'Connor |
+| Lighting Design | James F Ingalls |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | John Gromada |
 | assistant costume designer | Robert J Martin |
 | assistant lighting designer | Anthony Stephen Terry |
 | associate costume designer | Scott Traugott |
@@ -327,6 +453,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Jerry Meyer, Patrick Catullo |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Elie Landau |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | Lauren Doll |
+| Press Representative | Andy Snyder, Bill Coyle, John Barlow, Michael Hartman |
+| Producer | Debra Black, Jujamcyn Theaters, Lisa Vioni, Michael Watt, Producers Four, Robert G Bartner |
 | advertising | Inc. Serino Coyne |
 | associate producer | Jerry Meyer |
 | casting | Jack Bowdan |
@@ -342,6 +477,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Hyslop |
+| Stage Manager | Deirdre McCrane |
 | production stage manager | David Hyslop |
 | stage manager | Deirdre McCrane |
 
@@ -353,6 +490,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Fight Direction | Thomas Schall |
+| Original Music | John Gromada |
+| Original Production | The Long Wharf Theatre |
+| Originally Developed at | Cherry Lane Theatre |
+| Photographer | Joan Marcus |
+| Playwright | Eliam Kraiem |
+| Promotions | HHC Marketing |
+| Set Design | Francis O'Connor |
+| Special Effects | Gregory Meeh |
+| Special Effects Associate | Patrick Boyd |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | dialect coach | Stephen Gabis |
 | fight direction | Thomas Schall |
 | photographer | Joan Marcus |
@@ -398,14 +547,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

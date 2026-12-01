@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-03-30"
   opening: "1976-04-01"
   closing: "1976-07-11"
 counts:
-  previews: null
+  previews: 3
   performances: 117
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Honey"
+      performer: "Katherine Bruce"
+      person_id: "62215"
+      covers: null
+      start: null
+      end: null
+    - character: "George"
+      performer: "James Karen"
+      person_id: "51733"
+      covers: null
+      start: null
+      end: null
+    - character: "Martha"
+      performer: "Betty Miller"
+      person_id: "10739"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick"
+      performer: "Josef Warik"
+      person_id: "59354"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "direction"
+      role: "Director"
       name: "Edward Albee"
       person_id: "27657"
     - department: "design"
@@ -102,6 +130,18 @@ people:
       role: "lighting designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
   producers:
     - role: "producer (by arrangement with)"
       name: "Clinton Wilder"
@@ -112,11 +152,23 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. Mpl"
       person_id: "70898"
+    - role: "Producer"
+      name: "Ken Marsolais"
+      person_id: "63194"
+    - role: "Producer"
+      name: "James Scott Productions, Inc."
+      person_id: "pbp-jamesscottproductionsinc"
   crew:
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
     - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Mark Wright"
+      person_id: "74847"
+    - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -180,11 +232,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -222,7 +271,8 @@ Who's Afraid of Virginia Woolf? won both the 1963 Tony Award for Best Play and t
 | Field | Value |
 | --- | --- |
 | Opened | 1976-04-01 |
-| Previewed from | — |
+| Previewed from | 1976-03-30 |
+| Previews | 3 |
 | Closed | 1976-07-11 |
 | Performances | 117 |
 | Intermissions | 0 |
@@ -251,7 +301,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| George | James Karen | Understudy/Swing |
+| Honey | Katherine Bruce | Understudy/Swing |
+| Martha | Betty Miller | Understudy/Swing |
+| Nick | Josef Warik | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -261,12 +320,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Albee |
 | director | Edward Albee |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | William Ritman |
+| Scenic Design | William Ritman |
 | costume designer | Jane Greenwood |
 | lighting designer | William Ritman |
 
@@ -274,6 +337,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Company Manager | Albert Poland |
+| General Manager | Leonard Soloway |
+| General Press Representative | Betty Lee Hunt |
+| Producer | James Scott Productions, Inc., Ken Marsolais |
 | advertising | Don Josephson |
 | company manager | Terry Grossman |
 | general manager | Leonard Soloway |
@@ -286,6 +354,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mark Wright |
+| Stage Manager | Wayne Carson |
 | production stage manager | Mark Wright |
 | stage manager | Wayne Carson |
 
@@ -297,6 +367,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Manager | Terry Grossman |
+| Produced by Arrangement with | Clinton Wilder, Richard Barr |
+| Produced in Association with | MPL Communications, Inc. |
+| Writer | Edward Albee |
 | assistant to mr. ritman | Jeffrey Schissler |
 | assistant to ms. greenwood | David Charles |
 | playwright | Edward Albee |
@@ -334,14 +408,12 @@ In …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

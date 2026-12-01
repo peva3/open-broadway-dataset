@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-09-22"
-  closing: null
+  closing: "1931-11-07"
 counts:
   previews: null
   performances: 55
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1931-09-22"
-      end: null
+      end: "1931-11-07"
       note: null
   pre_broadway:
     flagged: false
@@ -94,8 +94,15 @@ people:
       role: "director (staging)"
       name: "A E Matthews"
       person_id: "171"
+    - department: "direction"
+      role: "Staging"
+      name: "A E Matthews"
+      person_id: "171"
   producers:
     - role: "producer"
+      name: "Messmore Kendall"
+      person_id: "78336"
+    - role: "Producer"
       name: "Messmore Kendall"
       person_id: "78336"
   crew: []
@@ -134,7 +141,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -156,7 +162,7 @@ sources:
 
 # The Breadwinner
 
-*Original play · opened 22 September 1931 at the Booth Theatre (Broadway), New York*
+*Original play · opened 22 September 1931 at the Booth Theatre, New York*
 
 ## Run
 
@@ -164,12 +170,13 @@ sources:
 | --- | --- |
 | Opened | 1931-09-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-07 |
 | Performances | 55 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +213,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | A E Matthews |
 | director (staging) | A E Matthews |
 
 ## Design
@@ -212,6 +224,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messmore Kendall |
 | producer | Messmore Kendall |
 
 ## Stage Crew
@@ -226,6 +239,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | W Somerset Maugham |
 | playwright | W Somerset Maugham |
 
 ## Box Office
@@ -246,7 +260,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-01-17"
   opening: "1967-01-26"
   closing: "1967-01-28"
 counts:
-  previews: null
+  previews: 10
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -65,12 +65,83 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Tristram Hawkins"
+      performer: "Michael Allinson"
+      person_id: "78410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milton Rademacher"
+      performer: "Sorrell Booke"
+      person_id: "100643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ingeborg"
+      performer: "Hanne Bork"
+      person_id: "pbp-hannebork"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colette"
+      performer: "Yvonne Constant"
+      person_id: "112399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanna"
+      performer: "Marion Gray"
+      person_id: "74070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Visitor"
+      performer: "Nan Martin"
+      person_id: "83367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck Clark"
+      performer: "Soupy Sales"
+      person_id: "100648"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joanna"
+      performer: "Susan Willis"
+      person_id: "102224"
+      covers: null
+      start: null
+      end: null
+    - character: "Colette; Ingeborg"
+      performer: "Marion Gray"
+      person_id: "74070"
+      covers: null
+      start: null
+      end: null
+    - character: "Milton Rademacher; Tristram Hawkins"
+      performer: "Eugene Stuckmann"
+      person_id: "32454"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joshua Shelley"
+      person_id: "60372"
+    - department: "direction"
+      role: "Director"
       name: "Joshua Shelley"
       person_id: "60372"
     - department: "design"
@@ -81,8 +152,26 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patton Campbell"
+      person_id: "87378"
   producers:
     - role: "producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Producer"
+      name: "Helen Bonfils"
+      person_id: "45023"
+    - role: "Producer"
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
@@ -92,6 +181,12 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "Eugene Stuckmann"
+      person_id: "32454"
   orchestra: []
   replacements: []
 box_office:
@@ -123,12 +218,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -154,7 +246,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1967-01-26 |
-| Previewed from | — |
+| Previewed from | 1967-01-17 |
+| Previews | 10 |
 | Closed | 1967-01-28 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -170,17 +263,32 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Visitor | Nan Martin |
+| Chuck Clark | Soupy Sales |
+| Colette | Yvonne Constant |
+| Ingeborg | Hanne Bork |
+| Joanna | Marion Gray |
+| Milton Rademacher | Sorrell Booke |
 | Performer | Sorrell Booke |
 | Performer | Soupy Sales |
 | Performer | Eugene Stuckmann |
 | Performer | Michael Allinson |
 | Performer | Nan Martin |
+| Tristram Hawkins | Michael Allinson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Colette; Ingeborg | Marion Gray | Understudy/Swing |
+| Joanna | Susan Willis | Understudy/Swing |
+| Milton Rademacher; Tristram Hawkins | Eugene Stuckmann | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -190,12 +298,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joshua Shelley |
 | director | Joshua Shelley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patton Campbell |
+| Lighting Design | William Ritman |
+| Scenic Design | William Ritman |
 | costume designer | Patton Campbell |
 | scenic designer | William Ritman |
 
@@ -203,12 +315,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Dorothy Ross, Michael Gershman, Mort Nathanson |
+| Producer | Helen Bonfils, Morton Gottlieb |
 | producer | Morton Gottlieb |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Eugene Stuckmann |
 | production stage manager | Warren Crane |
 | stage manager | Eugene Stuckmann |
 
@@ -220,6 +336,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lee Minoff, Stanley Price |
 | playwright | Stanley Price |
 
 ## Box Office
@@ -240,8 +357,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -249,7 +364,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

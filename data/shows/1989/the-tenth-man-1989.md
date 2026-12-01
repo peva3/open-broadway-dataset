@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-11-10"
   opening: "1989-12-10"
   closing: "1990-01-14"
 counts:
-  previews: null
+  previews: 35
   performances: 41
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1989-12-10"
       end: "1990-01-14"
@@ -149,7 +149,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Arthur Brooks"
+      performer: "David Berman"
+      person_id: "21543"
+      covers: null
+      start: null
+      end: null
+    - character: "Evelyn Foreman"
+      performer: "Cara Buono"
+      person_id: "14170"
+      covers: null
+      start: null
+      end: null
+    - character: "Foreman"
+      performer: "Carl Don"
+      person_id: "14259"
+      covers: null
+      start: null
+      end: null
+    - character: "Hirschman; Zitorsky"
+      performer: "Ben Kapen"
+      person_id: "9228"
+      covers: null
+      start: null
+      end: null
+    - character: "Alper; Schlissel; Sexton"
+      performer: "Stan Lachow"
+      person_id: "100796"
+      covers: null
+      start: null
+      end: null
+    - character: "Rabbi"
+      performer: "Kenny Morris"
+      person_id: "63504"
+      covers: null
+      start: null
+      end: null
+    - character: "Elder Kessler; Policeman; Younger Kessler"
+      performer: "David Pittu"
+      person_id: "22143"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -169,6 +211,22 @@ people:
       role: "director"
       name: "Ulu Grosbard"
       person_id: "106405"
+    - department: "direction"
+      role: "Director"
+      name: "Ulu Grosbard"
+      person_id: "106405"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
     - department: "design"
       role: "sound designer"
       name: "Daniel Schreier"
@@ -185,10 +243,32 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "assistant stage manager"
       name: "David Pittu"
@@ -202,6 +282,18 @@ people:
     - role: "production stage manager"
       name: "Maureen F Gibson"
       person_id: "77067"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Maureen F Gibson"
+      person_id: "77067"
+    - role: "Stage Manager"
+      name: "Fredric H Orner"
+      person_id: "37120"
+    - role: "Assistant Stage Manager"
+      name: "David Pittu"
+      person_id: "22143"
   orchestra: []
   replacements: []
 box_office:
@@ -282,11 +374,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -312,7 +401,7 @@ sources:
 
 # The Tenth Man
 
-*Revival play · opened 10 December 1989 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 10 December 1989 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -329,12 +418,13 @@ The Tenth Man (2016 film), an Argentine drama film
 | Field | Value |
 | --- | --- |
 | Opened | 1989-12-10 |
-| Previewed from | — |
+| Previewed from | 1989-11-10 |
+| Previews | 35 |
 | Closed | 1990-01-14 |
 | Performances | 41 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -367,7 +457,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alper; Schlissel; Sexton | Stan Lachow | Understudy/Swing |
+| Arthur Brooks | David Berman | Understudy/Swing |
+| Elder Kessler; Policeman; Younger Kessler | David Pittu | Understudy/Swing |
+| Evelyn Foreman | Cara Buono | Understudy/Swing |
+| Foreman | Carl Don | Understudy/Swing |
+| Hirschman; Zitorsky | Ben Kapen | Understudy/Swing |
+| Rabbi | Kenny Morris | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -377,6 +479,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ulu Grosbard |
+| LCT Artistic Director | Gregory Mosher |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | assistant to the director | Judy Goldman |
 | director | Ulu Grosbard |
 | lct director of development | Hattie K Jutagir |
@@ -386,6 +492,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Dan Moses Schreier |
 | costume designer | Jane Greenwood |
 | lighting designer | Dennis Parichy |
 | scenic designer | Santo Loquasto |
@@ -395,6 +505,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lynn Landis |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | company manager | Lynn Landis |
 | lct general press agent | Merle Debuskey |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -403,6 +518,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Pittu |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Maureen F Gibson |
+| Stage Manager | Fredric H Orner |
 | assistant stage manager | David Pittu |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Maureen F Gibson |
@@ -416,6 +535,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Consultant | Gwen Verdon |
+| Religion Advisor | Rabbi Michael Berger, Sonny Sklar |
+| Writer | Paddy Chayefsky |
 | lct dramaturg | Steven C Callahan |
 | playwright | Paddy Chayefsky |
 
@@ -450,15 +572,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-09-30"
-  closing: null
+  closing: "1931-11-01"
 counts:
   previews: null
   performances: 70
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1931-09-30"
-      end: null
+      end: "1931-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hammond; Charlie Hammond"
+      performer: "S Victor Stanley"
+      person_id: "97685"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +115,15 @@ people:
       role: "director (staging)"
       name: "H K Ayliff"
       person_id: "42634"
+    - department: "direction"
+      role: "Staging"
+      name: "H K Ayliff"
+      person_id: "42634"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew: []
@@ -147,7 +161,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -174,7 +187,7 @@ sources:
 
 # Payment Deferred
 
-*Original play · opened 30 September 1931 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 30 September 1931 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -188,12 +201,13 @@ Some lucky foreign-currency speculation with his ill-gotten gains brings William
 | --- | --- |
 | Opened | 1931-09-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-01 |
 | Performances | 70 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -208,6 +222,7 @@ No pre-Broadway engagement recorded.
 | Bert Bricketts | Malcolm Soltan |
 | Doctor Atkinson | Lionel Pape |
 | Hammond | S Victor Stanley |
+| Hammond; Charlie Hammond | S Victor Stanley |
 | Harry Gentle | Stanley Harrison |
 | Jim Medland | Paul Longuet |
 | Madame Collins | Dorice Fordred |
@@ -220,6 +235,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -228,6 +247,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | H K Ayliff |
 | director (staging) | H K Ayliff |
 
 ## Design
@@ -238,6 +258,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -250,7 +271,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Adaptation | Jeffrey Dell |
+| Source Material | C. S. Forester |
 
 ## Box Office
 
@@ -270,7 +294,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1955-09-28"
-  closing: null
+  closing: "1955-11-06"
 counts:
   previews: null
   performances: 47
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1955-09-28"
-      end: null
+      end: "1955-11-06"
       note: null
   pre_broadway:
     flagged: false
@@ -45,8 +45,14 @@ people:
     - role: "producer"
       name: "Gilbert Miller"
       person_id: "40491"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew:
     - role: "stage manager"
+      name: "Windsor Lewis"
+      person_id: "111919"
+    - role: "Stage Manager"
       name: "Windsor Lewis"
       person_id: "111919"
   orchestra: []
@@ -84,7 +90,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -105,7 +110,7 @@ sources:
 
 # Maurice Chevalier in an evening of Songs and Impressions
 
-*Original production · opened 28 September 1955 at the Lyceum Theatre (Broadway), New York*
+*Original production · opened 28 September 1955 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -113,12 +118,13 @@ sources:
 | --- | --- |
 | Opened | 1955-09-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1955-11-06 |
 | Performances | 47 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -136,6 +142,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -152,12 +162,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Robert Hector |
+| General Press Representative | Peggy Phillips, Richard Maney |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Windsor Lewis |
 | stage manager | Windsor Lewis |
 
 ## Orchestra
@@ -168,6 +182,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Lyrics | André Hornez, Ben Smith, Carmen Lombardo, Frank Adams, Leo Robin, Maurice Chevalier, Robert Lamoureux, Vittonet, William M Hough |
+| Featured Songs | Francis Lopez, Fred Freed, Harold Orlob, Henri Betti, Henri Bourtayre, Jean Constantin, John J. Loeb, Joseph E Howard, Louiguy, Maurice Chevalier, Richard A Whiting |
+| Pianist | Fred Freed |
 | pianist | Fred Freed |
 
 ## Box Office
@@ -188,7 +205,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

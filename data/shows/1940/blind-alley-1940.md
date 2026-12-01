@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Buck"
+      performer: "Jay Adler"
+      person_id: "53230"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,12 +122,26 @@ people:
       role: "director"
       name: "JB Daniels"
       person_id: "49857"
+    - department: "direction"
+      role: "Director"
+      name: "JB Daniels"
+      person_id: "49857"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Clarence Taylor"
+      person_id: "18657"
+    - role: "Producer"
+      name: "Marie Louise Elkins"
+      person_id: "73579"
+    - role: "Producer"
       name: "Clarence Taylor"
       person_id: "18657"
   crew: []
@@ -197,6 +218,7 @@ It premiered at the Pleasure Gardens Theatre in Folkestone, as had her previous 
 | --- | --- |
 | Opened | 1940-10-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-12-07 |
 | Performances | 63 |
 | Intermissions | 0 |
@@ -213,6 +235,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agnes | Dodee Wick |
+| Buck | Jay Adler |
 | Buck | "ii" Jay Adler |
 | Doris Shelby | Lila Lee |
 | Dr. William A. Shelby | James Todd |
@@ -230,6 +253,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,18 +265,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | JB Daniels |
 | director | JB Daniels |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Clarence Taylor, Marie Louise Elkins |
 | producer | Clarence Taylor |
 
 ## Stage Crew
@@ -264,6 +294,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Warwick |
 | playwright | James Warwick |
 
 ## Box Office

@@ -45,8 +45,15 @@ people:
       role: "director"
       name: "Ruth Draper"
       person_id: "97131"
+    - department: "direction"
+      role: "Director"
+      name: "Ruth Draper"
+      person_id: "97131"
   producers:
     - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
   crew: []
@@ -114,6 +121,7 @@ sources:
 | --- | --- |
 | Opened | 1947-01-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-02-23 |
 | Performances | 42 |
 | Intermissions | 0 |
@@ -137,6 +145,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -145,6 +157,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ruth Draper |
 | director | Ruth Draper |
 
 ## Design
@@ -155,6 +168,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John C Wilson |
 | producer | John C Wilson |
 
 ## Stage Crew
@@ -169,6 +183,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ruth Draper |
 | playwright | Ruth Draper |
 
 ## Box Office

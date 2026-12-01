@@ -121,6 +121,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Candido"
+      person_id: "pbp-candido"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sherry Simmons"
+      person_id: "pbp-sherrysimmons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Miranda"
+      person_id: "pbp-miranda"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -133,6 +154,14 @@ people:
       role: "director"
       name: "Sam Locke"
       person_id: "98148"
+    - department: "direction"
+      role: "Orchestra Director"
+      name: "Phil Romano"
+      person_id: "89617"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Locke"
+      person_id: "98148"
   producers:
     - role: "producer"
       name: "Arthur Klein"
@@ -140,7 +169,13 @@ people:
     - role: "producer (in association with)"
       name: "The Youth Theatre"
       person_id: "103961"
-  crew: []
+    - role: "Producer"
+      name: "Arthur Klein"
+      person_id: "7114"
+  crew:
+    - role: "Stage Manager"
+      name: "Robert Sharron"
+      person_id: "94801"
   orchestra: []
   replacements: []
 box_office:
@@ -179,7 +214,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -205,6 +239,7 @@ sources:
 | --- | --- |
 | Opened | 1946-07-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-07-13 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -233,12 +268,19 @@ No pre-Broadway engagement recorded.
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Muriel Gaines |
 | Performer | Robert Marshall |
+| Performer | Candido |
+| Performer | Miranda |
+| Performer | Sherry Simmons |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -250,6 +292,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Locke |
+| Orchestra Director | Phil Romano |
 | director | Sam Locke |
 
 ## Design
@@ -260,12 +304,17 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sam Handelsman |
+| Press Representative | Karl N Bernstein |
+| Producer | Arthur Klein |
 | producer | Arthur Klein |
 | producer (in association with) | The Youth Theatre |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Robert Sharron |
 
 ## Orchestra
 
@@ -275,6 +324,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs ("Never Kill Your Mother on Mother's Day") | Mel Tokin |
+| Presenter | The Youth Theatre |
+| Produced in Association with | Harry Schumer |
+| Production Supervisor | Arthur Klein |
+| Sketches | Sam Locke |
 | bookwriter | Sam Locke |
 
 ## Box Office
@@ -298,7 +352,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

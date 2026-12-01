@@ -9,7 +9,7 @@ production_type: null
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-09-20"
   opening: "1974-10-10"
   closing: "1974-11-23"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1974-10-10"
       end: "1974-11-23"
@@ -198,6 +198,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Neil"
+      performer: "Seán Griffin"
+      person_id: "99398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chaplain"
+      performer: "David Leary"
+      person_id: "21972"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -210,6 +224,18 @@ people:
       role: "director"
       name: "Arvin Brown"
       person_id: "7444"
+    - department: "direction"
+      role: "Director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "lighting designer"
       name: "Ronald Wallace"
@@ -222,14 +248,35 @@ people:
       role: "costume designer"
       name: "Whitney Blausen"
       person_id: "109802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Virginia Dancy Webb"
+      person_id: "107846"
+    - department: "design"
+      role: "Costume Design"
+      name: "Whitney Blausen"
+      person_id: "109802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ronald Wallace"
+      person_id: "95820"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Anne Keefe"
       person_id: "5847"
+    - role: "Production Stage Manager"
+      name: "Anne Keefe"
+      person_id: "5847"
+    - role: "Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
   orchestra: []
   replacements: []
 box_office:
@@ -309,7 +356,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -336,7 +383,7 @@ sources:
 
 # The National Health
 
-*Production · opened 10 October 1974 at the Circle in the Square (Broadway), New York*
+*Production · opened 10 October 1974 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -354,12 +401,13 @@ National Health (album), their debut album, 1978
 | Field | Value |
 | --- | --- |
 | Opened | 1974-10-10 |
-| Previewed from | — |
+| Previewed from | 1974-09-20 |
+| Previews | unknown |
 | Closed | 1974-11-23 |
 | Performances | 53 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -373,6 +421,7 @@ No pre-Broadway engagement recorded.
 | Ash | Richard Venture |
 | Barnet | Leonard Frey |
 | Chaplain | David H Leary |
+| Chaplain | David Leary |
 | Dr. Bird | Shirley Bryan |
 | Dr. Boyd | Richard McKenzie |
 | Flagg | Louis Beachner |
@@ -382,6 +431,7 @@ No pre-Broadway engagement recorded.
 | Mackie | Emery Battis |
 | Matron | Joyce Ebert |
 | Neil | Sean G Griffin |
+| Neil | Seán Griffin |
 | Nurse Lake | Olivia Cole |
 | Nurse Sweet | Suzanne Lederer |
 | Nurses and Orderlies | Carlos Carrasco |
@@ -401,6 +451,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -411,12 +465,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Arvin Brown |
+| Managing Director | Paul Libin |
 | director | Arvin Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Whitney Blausen |
+| Lighting Design | Ronald Wallace |
+| Scenic Design | Virginia Dancy Webb |
 | costume designer | Whitney Blausen |
 | lighting designer | Ronald Wallace |
 | scenic designer | Virginia Dancy Webb |
@@ -425,6 +485,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Company Manager | William Conn |
+| General Press Representative | Merle Debuskey |
+| Press | Leo Stern |
+| Producer | Circle in the Square |
 | advertising | Blaine Thompson |
 | company manager | William Conn |
 | general press representative | Merle Debuskey |
@@ -435,6 +500,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Anne Keefe |
+| Stage Manager | Randall Brooks |
 | production stage manager | Anne Keefe |
 
 ## Orchestra
@@ -445,6 +512,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Elizabeth Smith |
+| Original Music | Terrence Sherman |
+| Photographer | Martha Swope |
+| Writer | Peter Nichols |
 | dialect coach | Elizabeth Smith |
 | playwright | Peter Nichols |
 | production photographer | Martha Swope |
@@ -475,7 +546,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

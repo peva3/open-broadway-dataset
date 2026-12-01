@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1958-04-07"
       end: "1958-04-26"
@@ -49,19 +49,40 @@ people:
       role: "composer"
       name: "Richard Addinsell"
       person_id: "92459"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Addinsell"
+      person_id: "92459"
     - department: "direction"
       role: "director"
+      name: "Joyce Grenfell"
+      person_id: "60514"
+    - department: "direction"
+      role: "Director"
       name: "Joyce Grenfell"
       person_id: "60514"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Laurier Lister"
+      person_id: "65211"
   crew:
     - role: "production stage manager"
       name: "Constance Alderson"
       person_id: "19521"
-  orchestra: []
+    - role: "Stage Manager"
+      name: "Constance Alderson"
+      person_id: "19521"
+  orchestra:
+    - instrument: "Piano"
+      performer: "George Bauer"
+      person_id: "pbp-georgebauer"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -98,7 +119,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -116,7 +136,7 @@ sources:
 
 # Joyce Grenfell (Monologues and Songs)
 
-*Original production · opened 07 April 1958 at the Lyceum Theatre (Broadway), New York*
+*Original production · opened 07 April 1958 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -124,11 +144,12 @@ sources:
 | --- | --- |
 | Opened | 1958-04-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-04-26 |
 | Performances | 24 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -147,10 +168,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Addinsell |
 | composer | Richard Addinsell |
 | lyricist | Joyce Grenfell |
 
@@ -158,6 +184,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joyce Grenfell |
 | director | Joyce Grenfell |
 
 ## Design
@@ -168,6 +195,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Victor Samrock |
+| Press Representative | Henry Forwood, Mae Lyons, Walter Alford, William Fields |
+| Producer | Laurier Lister, Roger L Stevens |
 | press representative | William Fields |
 | producer | Roger L Stevens |
 
@@ -175,15 +205,22 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Constance Alderson |
 | production stage manager | Constance Alderson |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano | George Bauer |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Joyce Grenfell |
+| Miss Grenfell\'s dresses | Victor Stiebel |
+| Writer | Joyce Grenfell |
 
 ## Box Office
 
@@ -205,7 +242,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

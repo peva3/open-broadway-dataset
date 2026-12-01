@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-04-03"
   opening: "2007-04-29"
   closing: "2008-10-19"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Orpheum Theatre"
+    - name: "Palace Theatre"
       city: "New York"
       start: "2007-04-29"
       end: "2008-10-19"
@@ -247,7 +247,237 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Bailey Hanks"
+      person_id: "pbp-baileyhanks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shandi/Brooke Wyndham"
+      performer: "Nikki Snelson"
+      person_id: "84852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beth Curry"
+      person_id: "10287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michelle Kittrell"
+      person_id: "79426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicolette Hart"
+      person_id: "84802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Haven Burton"
+      person_id: "44660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kristine"
+      performer: "April Berry"
+      person_id: "6415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gabby/Stenographer"
+      performer: "Beth Curry"
+      person_id: "10287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Judge"
+      performer: "Amber Efé"
+      person_id: "4220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mom/Whitney"
+      performer: "Gaelen Gilliland"
+      person_id: "37490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Leilani"
+      performer: "Becky Gulsvig"
+      person_id: "8982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Nikos; Padamadan"
+      performer: "Manuel Herrera"
+      person_id: "71916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enid; Ensemble; Veronica"
+      performer: "Natalie Joy Johnson"
+      person_id: "83822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dewey; Ensemble; Grandmaster Chad; Kyle"
+      performer: "Andy Karl"
+      person_id: "4877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cece; Ensemble"
+      performer: "Michelle Kittrell"
+      person_id: "79426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serena"
+      performer: "Leslie Rodriguez Kritzer"
+      person_id: "pbp-leslierodriguezkritzer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dad; Ensemble; Winthrop"
+      performer: "Kevin Pariseau"
+      person_id: "63699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlos; Ensemble"
+      performer: "Matthew Risch\\"
+      person_id: "76761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaron; Ensemble; Guard"
+      performer: "Noah Weisberg"
+      person_id: "85064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chutney; Ensemble; Kate"
+      performer: "Kate Wetherhead"
+      person_id: "62139"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Lindsay Nicole Chambers"
+      person_id: "67861"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Vivienne Kensington"
+      performer: "Tracy Jai Edwards"
+      person_id: "106075"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rusty Mowery"
+      person_id: "97018"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rod Harrelson"
+      person_id: "95256"
+      covers: null
+      start: null
+      end: null
+    - character: "Elle Woods"
+      performer: "Annaleigh Ashford"
+      person_id: "5763"
+      covers: null
+      start: null
+      end: null
+    - character: "Elle Woods"
+      performer: "Becky Gulsvig"
+      person_id: "8982"
+      covers: null
+      start: null
+      end: null
+    - character: "Emmett Forrest; Professor Callahan"
+      performer: "Andy Karl"
+      person_id: "4877"
+      covers: null
+      start: null
+      end: null
+    - character: "Emmett Forrest"
+      performer: "Noah Weisberg"
+      person_id: "85064"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor Callahan"
+      performer: "Kevin Pariseau"
+      person_id: "63699"
+      covers: null
+      start: null
+      end: null
+    - character: "Paulette; Vivienne Kensington"
+      performer: "Gaelen Gilliland"
+      person_id: "37490"
+      covers: null
+      start: null
+      end: null
+    - character: "Paulette"
+      performer: "Amber Efé"
+      person_id: "4220"
+      covers: null
+      start: null
+      end: null
+    - character: "Warner Huntington III"
+      performer: "Jason Gillman"
+      person_id: "53123"
+      covers: null
+      start: null
+      end: null
+    - character: "Warner Huntington III"
+      performer: "Matthew Risch\\"
+      person_id: "76761"
+      covers: null
+      start: null
+      end: null
+    - character: "Shandi/Brooke Wyndham"
+      performer: "Beth Curry"
+      person_id: "10287"
+      covers: null
+      start: null
+      end: null
+    - character: "Shandi/Brooke Wyndham"
+      performer: "Michelle Kittrell"
+      person_id: "79426"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -271,6 +501,26 @@ people:
       role: "lyricist"
       name: "Laurence O'Keefe"
       person_id: "65135"
+    - department: "music"
+      role: "Musical Director"
+      name: "James Sampliner"
+      person_id: "52125"
+    - department: "music"
+      role: "Conductor"
+      name: "James Sampliner"
+      person_id: "52125"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jason DeBord"
+      person_id: "53114"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matt Gallagher"
+      person_id: "76580"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Christopher Jahnke"
+      person_id: "18099"
     - department: "direction"
       role: "associate choreographer"
       name: "Denis Jones"
@@ -289,6 +539,30 @@ people:
       person_id: "84677"
     - department: "direction"
       role: "fight director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Denis Jones"
+      person_id: "22941"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Nick Kenkel"
+      person_id: "84677"
+    - department: "direction"
+      role: "Fight Director"
       name: "Thomas Schall"
       person_id: "104739"
     - department: "design"
@@ -331,6 +605,78 @@ people:
       role: "associate costume designer"
       name: "Sky Switser"
       person_id: "100399"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Wig/Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Justen M Brosnan"
+      person_id: "61554"
+    - department: "design"
+      role: "Associate Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Assistant Designer"
+      name: "Todd Ivins"
+      person_id: "pbp-toddivins"
+    - department: "design"
+      role: "Assistant Designer"
+      name: "Gaetane Bertol"
+      person_id: "pbp-gaetanebertol"
+    - department: "design"
+      role: "Assistant Designer"
+      name: "Brian Drucker"
+      person_id: "pbp-briandrucker"
+    - department: "design"
+      role: "Assistant Designer"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Assistant Designer"
+      name: "Larry Brown"
+      person_id: "64655"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Assistant Designer"
+      name: "Corrine Merrill"
+      person_id: "19844"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jonathan Spencer"
+      person_id: "59203"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
   producers:
     - role: "associate producer"
       name: "Adam Zotovich"
@@ -344,6 +690,87 @@ people:
     - role: "producer (fox theatricals)"
       name: "Mike Isaacson"
       person_id: "79602"
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "Producer"
+      name: "Kristin Caskey"
+      person_id: "64151"
+    - role: "Producer"
+      name: "Mike Isaacson"
+      person_id: "79602"
+    - role: "Producer"
+      name: "Dori Berinstein"
+      person_id: "pbp-doriberinstein"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Amanda Lipitz"
+      person_id: "pbp-amandalipitz"
+    - role: "Producer"
+      name: "Broadway Asia"
+      person_id: "pbp-broadwayasia"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "FWPM Group"
+      person_id: "pbp-fwpmgroup"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Cheryl Wiesenfeld"
+      person_id: "17520"
+    - role: "Producer"
+      name: "Hal Goldberg"
+      person_id: "42891"
+    - role: "Producer"
+      name: "David Binder"
+      person_id: "pbp-davidbinder"
+    - role: "Producer"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "Producer"
+      name: "Douglas L. Meyer"
+      person_id: "pbp-douglaslmeyer"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Michael Jenkins"
+      person_id: "pbp-michaeljenkins"
+    - role: "Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Producer"
+      name: "Warren Trepp"
+      person_id: "109555"
+    - role: "Associate Producer"
+      name: "PMC Productions"
+      person_id: "pbp-pmcproductions"
+    - role: "Associate Producer"
+      name: "Yasuhiro Kawana"
+      person_id: "112247"
+    - role: "Associate Producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+    - role: "Associate Producer"
+      name: "Andrew Asnes"
+      person_id: "4639"
   crew:
     - role: "assistant stage manager (vacation substitute)"
       name: "Charlene Speyerer"
@@ -357,6 +784,27 @@ people:
     - role: "production stage manager"
       name: "Kristen Harris"
       person_id: "64135"
+    - role: "Production Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "Stage Manager"
+      name: "Kimberly Russell"
+      person_id: "63860"
+    - role: "Assistant Stage Manager"
+      name: "Scott Rowen"
+      person_id: "99050"
+    - role: "Production Stage Manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "Assistant Stage Manager"
+      name: "Charlene Speyerer"
+      person_id: "15846"
+    - role: "Assistant Stage Manager"
+      name: "Kelly Stillwell"
+      person_id: "63109"
+    - role: "Assistant Stage Manager"
+      name: "Seth Sklar Heyn"
+      person_id: "99351"
   orchestra:
     - instrument: "violin 1/concertmaster"
       performer: "Antoine Silverman"
@@ -410,7 +858,191 @@ people:
       performer: "Roger Wendt"
       person_id: "95471"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 1"
+      performer: "James Sampliner"
+      person_id: "52125"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jason DeBord"
+      person_id: "53114"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Antoine Silverman"
+      person_id: "6293"
+      chair: null
+    - instrument: "Bass"
+      performer: "Mark Vanderpoel"
+      person_id: "74830"
+      chair: null
+    - instrument: "Cello"
+      performer: "Peter Sachon"
+      person_id: "89408"
+      chair: null
+    - instrument: "Drums"
+      performer: "Greg Joseph"
+      person_id: "41888"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Roger Wendt"
+      person_id: "95471"
+      chair: null
+    - instrument: "Guitars"
+      performer: "John Putnam"
+      person_id: "58368"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Kenny Brescia"
+      person_id: "63493"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Matt Gallagher"
+      person_id: "76580"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Dave Trigg"
+      person_id: "21456"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Pablo Rieppi"
+      person_id: "86533"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Viola"
+      performer: "Jonathan Dinklage"
+      person_id: "59119"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bryce Ryness"
+      person_id: "13336"
+      character: "Aaron; Ensemble; Emmett Forrest"
+    - role: "Replacement Performer"
+      name: "Barry Anderson"
+      person_id: "pbp-barryanderson"
+      character: "Aaron; Ensemble; Emmett Forrest"
+    - role: "Replacement Performer"
+      name: "Manuel Herrera"
+      person_id: "71916"
+      character: "Beer Bash Dancer"
+    - role: "Replacement Performer"
+      name: "Nick Kenkel"
+      person_id: "84677"
+      character: "Beer Bash Dancer"
+    - role: "Replacement Performer"
+      name: "Emily Padgett"
+      person_id: "30760"
+      character: "Cece; District Attorney; Ensemble; Brooke Wyndham; Pilar; Shandi"
+    - role: "Replacement Performer"
+      name: "Stephanie Fittro"
+      person_id: "pbp-stephaniefittro"
+      character: "Chutney; Ensemble; Kate"
+    - role: "Replacement Performer"
+      name: "Gaelen Gilliland"
+      person_id: "37490"
+      character: "Courtney; Enid"
+    - role: "Replacement Performer"
+      name: "Cara Massey"
+      person_id: "pbp-caramassey"
+      character: "Courtney; Ensemble; Mom/Whitney; Enid; Paulette; Vivienne Kensington"
+    - role: "Replacement Performer"
+      name: "Ven Daniel"
+      person_id: "pbp-vendaniel"
+      character: "Dewey; Ensemble; Grandmaster Chad; Kyle"
+    - role: "Replacement Performer"
+      name: "Haven Burton"
+      person_id: "44660"
+      character: "Elle Woods"
+    - role: "Replacement Performer"
+      name: "Lindsay Nicole Chambers"
+      person_id: "67861"
+      character: "Enid"
+    - role: "Replacement Performer"
+      name: "Lucia Spina"
+      person_id: "69771"
+      character: "Enid; Veronica"
+    - role: "Replacement Performer"
+      name: "Nathan Balser"
+      person_id: "83910"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Rusty Mowery"
+      person_id: "97018"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Autumn Hurlbert"
+      person_id: "pbp-autumnhurlbert"
+      character: "Ensemble; Elle Woods"
+    - role: "Replacement Performer"
+      name: "Josh Franklin"
+      person_id: "60301"
+      character: "Ensemble; Emmett Forrest"
+    - role: "Replacement Performer"
+      name: "Michelle Kittrell"
+      person_id: "79426"
+      character: "Ensemble; Pilar; Serena; Shandi/Brooke Wyndham"
+    - role: "Replacement Performer"
+      name: "Casey Leigh Thompson"
+      person_id: "pbp-caseyleighthompson"
+      character: "Gabby/Stenographer; Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Beth Curry"
+      person_id: "10287"
+      character: "Gabby/Stenographer; Pilar; Margot; Shandi/Brooke Wyndham"
+    - role: "Replacement Performer"
+      name: "Dani Spieler"
+      person_id: "pbp-danispieler"
+      character: "Judge; Store Manager; Courtney; Mom/Whitney; Kristine; Gabby/Stenographer; Leilani; Swing"
+    - role: "Replacement Performer"
+      name: "Matthew Risch\\"
+      person_id: "76761"
+      character: "Lowell"
+    - role: "Replacement Performer"
+      name: "Kate Rockwell"
+      person_id: "62118"
+      character: "Margot; Elle Woods"
+    - role: "Replacement Performer"
+      name: "Becky Gulsvig"
+      person_id: "8982"
+      character: "Margot; Serena"
+    - role: "Replacement Performer"
+      name: "Jason Gillman"
+      person_id: "53123"
+      character: "Pforzheimer"
+    - role: "Replacement Performer"
+      name: "Asmeret Ghebremichael"
+      person_id: "7506"
+      character: "Pilar; Shandi/Brooke Wyndham"
+    - role: "Replacement Performer"
+      name: "Kevin Pariseau"
+      person_id: "63699"
+      character: "Reporter"
+    - role: "Replacement Performer"
+      name: "Tracy Jai Edwards"
+      person_id: "106075"
+      character: "Serena; Serena"
+    - role: "Replacement Performer"
+      name: "Amber Efé"
+      person_id: "4220"
+      character: "Store Manager/Judge"
+    - role: "Replacement Performer"
+      name: "Jody Reynard"
+      person_id: "56210"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Tiffany Engen"
+      person_id: "pbp-tiffanyengen"
+      character: "Swing; Margot; Pilar; Serena"
+    - role: "Replacement Performer"
+      name: "Cara Cooper"
+      person_id: "14171"
+      character: "Swing; Serena"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-04-08"
@@ -949,11 +1581,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -979,7 +1609,7 @@ sources:
 
 # Legally Blonde
 
-*Original musical · opened 29 April 2007 at the Orpheum Theatre, New York*
+*Original musical · opened 29 April 2007 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -992,12 +1622,13 @@ Legally Blonde premiered in pre-Broadway tryouts in San Francisco, California. I
 | Field | Value |
 | --- | --- |
 | Opened | 2007-04-29 |
-| Previewed from | — |
+| Previewed from | 2007-04-03 |
+| Previews | unknown |
 | Closed | 2008-10-19 |
 | Performances | 595 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Orpheum Theatre, New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1008,11 +1639,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Aaron; Ensemble; Guard | Noah Weisberg |
 | Brooke Wyndam | Nikki Snelson |
 | Carlos | Matthew Risch\ |
+| Carlos; Ensemble | Matthew Risch\ |
+| Cece; Ensemble | Michelle Kittrell |
+| Chutney; Ensemble; Kate | Kate Wetherhead |
 | DA Joyce Riley | Michelle Kittrell |
+| Dad; Ensemble; Winthrop | Kevin Pariseau |
+| Dewey; Ensemble; Grandmaster Chad; Kyle | Andy Karl |
 | Elle Woods | Laura Bell Bundy |
 | Emmett Forrest | Christian Borle |
+| Enid; Ensemble; Veronica | Natalie Joy Johnson |
 | Ensemble | Beth Curry |
 | Ensemble | Gaelen Gilliland |
 | Ensemble | Amber Efé |
@@ -1025,6 +1663,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Paul Canaan |
 | Ensemble | Becky Gulsvig |
 | Ensemble | Rod Harrelson |
+| Ensemble; Gabby/Stenographer | Beth Curry |
+| Ensemble; Judge | Amber Efé |
+| Ensemble; Kristine | April Berry |
+| Ensemble; Leilani | Becky Gulsvig |
+| Ensemble; Mom/Whitney | Gaelen Gilliland |
+| Ensemble; Nikos; Padamadan | Manuel Herrera |
 | Grandmaster Chad | Andy Karl |
 | Kristine | April Berry |
 | Margot | Annaleigh Ashford |
@@ -1036,6 +1680,13 @@ No pre-Broadway engagement recorded.
 | Pilar | DeQuina Moore |
 | Professor Callahan | Michael Rupert |
 | Serena | Leslie Kritzer |
+| Serena | Leslie Rodriguez Kritzer |
+| Shandi/Brooke Wyndham | Nikki Snelson |
+| Unnamed role | Beth Curry |
+| Unnamed role | Haven Burton |
+| Unnamed role | Michelle Kittrell |
+| Unnamed role | Nicolette Hart |
+| Unnamed role | Bailey Hanks |
 | Veronica | Natalie Joy Johnson |
 | Vivienne Kensington | Kate Shindle |
 | Warner Huntington III | Richard H Blake |
@@ -1044,12 +1695,68 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elle Woods | Annaleigh Ashford | Understudy/Swing |
+| Elle Woods | Becky Gulsvig | Understudy/Swing |
+| Emmett Forrest | Noah Weisberg | Understudy/Swing |
+| Emmett Forrest; Professor Callahan | Andy Karl | Understudy/Swing |
+| Paulette | Amber Efé | Understudy/Swing |
+| Paulette; Vivienne Kensington | Gaelen Gilliland | Understudy/Swing |
+| Professor Callahan | Kevin Pariseau | Understudy/Swing |
+| Shandi/Brooke Wyndham | Beth Curry | Understudy/Swing |
+| Shandi/Brooke Wyndham | Michelle Kittrell | Understudy/Swing |
+| Swing | Lindsay Nicole Chambers | Understudy/Swing |
+| Swing | Rod Harrelson | Understudy/Swing |
+| Swing | Rusty Mowery | Understudy/Swing |
+| Swing; Vivienne Kensington | Tracy Jai Edwards | Understudy/Swing |
+| Warner Huntington III | Jason Gillman | Understudy/Swing |
+| Warner Huntington III | Matthew Risch\ | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aaron; Ensemble; Emmett Forrest | Bryce Ryness | Replacement Performer |
+| Aaron; Ensemble; Emmett Forrest | Barry Anderson | Replacement Performer |
+| Beer Bash Dancer | Manuel Herrera | Replacement Performer |
+| Beer Bash Dancer | Nick Kenkel | Replacement Performer |
+| Cece; District Attorney; Ensemble; Brooke Wyndham; Pilar; Shandi | Emily Padgett | Replacement Performer |
+| Chutney; Ensemble; Kate | Stephanie Fittro | Replacement Performer |
+| Courtney; Enid | Gaelen Gilliland | Replacement Performer |
+| Courtney; Ensemble; Mom/Whitney; Enid; Paulette; Vivienne Kensington | Cara Massey | Replacement Performer |
+| Dewey; Ensemble; Grandmaster Chad; Kyle | Ven Daniel | Replacement Performer |
+| Elle Woods | Haven Burton | Replacement Performer |
+| Enid | Lindsay Nicole Chambers | Replacement Performer |
+| Enid; Veronica | Lucia Spina | Replacement Performer |
+| Ensemble | Nathan Balser | Replacement Performer |
+| Ensemble | Rusty Mowery | Replacement Performer |
+| Ensemble; Elle Woods | Autumn Hurlbert | Replacement Performer |
+| Ensemble; Emmett Forrest | Josh Franklin | Replacement Performer |
+| Ensemble; Pilar; Serena; Shandi/Brooke Wyndham | Michelle Kittrell | Replacement Performer |
+| Gabby/Stenographer; Ensemble; Swing | Casey Leigh Thompson | Replacement Performer |
+| Gabby/Stenographer; Pilar; Margot; Shandi/Brooke Wyndham | Beth Curry | Replacement Performer |
+| Judge; Store Manager; Courtney; Mom/Whitney; Kristine; Gabby/Stenographer; Leilani; Swing | Dani Spieler | Replacement Performer |
+| Lowell | Matthew Risch\ | Replacement Performer |
+| Margot; Elle Woods | Kate Rockwell | Replacement Performer |
+| Margot; Serena | Becky Gulsvig | Replacement Performer |
+| Pforzheimer | Jason Gillman | Replacement Performer |
+| Pilar; Shandi/Brooke Wyndham | Asmeret Ghebremichael | Replacement Performer |
+| Reporter | Kevin Pariseau | Replacement Performer |
+| Serena; Serena | Tracy Jai Edwards | Replacement Performer |
+| Store Manager/Judge | Amber Efé | Replacement Performer |
+| Swing | Jody Reynard | Replacement Performer |
+| Swing; Margot; Pilar; Serena | Tiffany Engen | Replacement Performer |
+| Swing; Serena | Cara Cooper | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jason DeBord, Matt Gallagher |
+| Conductor | James Sampliner |
+| Musical Director | James Sampliner |
+| Orchestrations | Christopher Jahnke |
 | associate conductor | Jason DeBord |
 | lyricist | Laurence O'Keefe |
 | music arranger | James Sampliner |
@@ -1060,6 +1767,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Nick Kenkel |
+| Associate Choreographer | Denis Jones |
+| Associate Director | Marc Bruni |
+| Choreographer | Jerry Mitchell |
+| Director | Jerry Mitchell |
+| Fight Director | Thomas Schall |
 | assistant choreographer | Nick Kenkel |
 | associate choreographer | Denis Jones |
 | associate director | Marc Bruni |
@@ -1070,6 +1783,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Matthew Pachtman |
+| Assistant Designer | Brian Drucker, Corrine Merrill, Gaetane Bertol, Larry Brown, Robert Bissinger, Todd Ivins |
+| Assistant Lighting Designer | Jonathan Spencer |
+| Assistant Sound Designer | Jeffrey Yoshi Lee |
+| Associate Costume Designer | Sky Switser |
+| Associate Designer | Richard Jaris |
+| Costume Design | Gregg Barnes |
+| Lighting Design | Kenneth Posner, Paul Miller |
+| Make-Up Design | Justen M Brosnan |
+| Scenic Design | David Rockwell |
+| Sound Design | ACME Sound Partners |
+| Wig/Hair Design | David Brian Brown |
 | assistant costume designer | Matthew Pachtman |
 | assistant scenic designer | Corrine Merrill |
 | associate costume designer | Sky Switser |
@@ -1085,6 +1810,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Katherine McNamee |
+| Associate Company Manager | Nathan Gehan |
+| Associate Producer | Adam Zotovich, Andrew Asnes, PMC Productions, Yasuhiro Kawana |
+| Casting | Telsey + Company |
+| Company Manager | Kimberly Kelley, Nathan Gehan |
+| General Manager | J Anthony Magner, Maggie Brohn, Nina Lannan Associates |
+| General Press Representative | Barlow Hartman, Carol R Fineman, John Barlow, Kevin Robak, Leslie Papa, Matt Shea, Michael Hartman |
+| Marketing | TMG - The Marketing Group |
+| Producer | Al Nocciolino, Amanda Lipitz, Barbara Whitman, Broadway Asia, Cheryl Wiesenfeld, David Binder, Dori Berinstein, Douglas L. Meyer, FWPM Group, Fox Theatricals, Hal Goldberg, Hal Luftig, Independent Presenters Network, James D Stern, James L Nederlander, Kristin Caskey, Michael Jenkins, Mike Isaacson, Robert G Bartner, Roy Furman, Ruth Hendel, Stewart F. Lane/Bonnie Comley, Warren Trepp |
+| Website Design/Online Marketing Strategy | Situation Interactive |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Nathan Gehan |
 | associate producer | Adam Zotovich |
@@ -1103,6 +1839,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charlene Speyerer, Kelly Stillwell, Scott Rowen, Seth Sklar Heyn |
+| Production Stage Manager | Bonnie L Becker, Kristen Harris |
+| Stage Manager | Kimberly Russell |
 | assistant stage manager | Kelly Stillwell |
 | assistant stage manager (vacation substitute) | Charlene Speyerer |
 | production stage manager | Kristen Harris |
@@ -1112,6 +1851,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Mark Vanderpoel |
+| Cello | Peter Sachon |
+| Concertmaster | Antoine Silverman |
+| Drums | Greg Joseph |
+| French Horn | Roger Wendt |
+| Guitars | John Putnam, Kenny Brescia |
+| Keyboard 1 | James Sampliner |
+| Keyboards | Jason DeBord, Matt Gallagher |
+| Lead Trumpet | Dave Trigg |
+| Percussion | Pablo Rieppi |
+| Trombone | Keith O'Quinn |
+| Trumpet | Bud Burridge |
+| Viola | Jonathan Dinklage |
 | bass | Mark Vanderpoel |
 | cello | Peter Sachon |
 | drums, percussion, synthesizer | Greg Joseph |
@@ -1130,6 +1882,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Alex Lacamoire |
+| Animal Trainer | Bill Berloni |
+| Arrangements | James Sampliner, Laurence O'Keefe |
+| Based on the MGM Motion Picture <i>Legally Blonde</i> | MGM |
+| Based on the novel "Legally Blonde" by | Amanda Brown |
+| Book | Heather Hach |
+| Copyist | Emily Grishman Music Preparation |
+| Dance Captain | Michelle Kittrell, Rusty Mowery, Tiffany Engen |
+| Dialect Coach | Stephen Gabis |
+| In Association with | Darcie Denkert, Dean Stolber, MGM On Stage |
+| Lyrics | Laurence O'Keefe, Nell Benjamin |
+| Music | Laurence O'Keefe, Nell Benjamin |
+| Music Contractor | Michael Keller |
+| Musical Coordinator | Michael Keller |
+| Production Photographer | Paul Kolnik |
+| Reed 1 | Chuck Wilson, Vincent DellaRocca |
+| Reed 2 | Dan Willis |
+| Reed 3 | Chad Smith |
+| Synthesizer Programmer | Leland Music Co |
+| Technical Supervisor | Smitty/Theatersmith, Inc. |
 | animal trainer | William Berloni |
 | associate conducter | Matt Gallagher |
 | automated lighting programmer | Timothy F Rogers |
@@ -1196,12 +1968,9 @@ Callahan, Elle, Emmett, Vivienne, Warner, and Enid watch a workout video made by
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

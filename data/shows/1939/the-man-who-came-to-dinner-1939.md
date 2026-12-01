@@ -261,6 +261,146 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Leone Wilson"
+      person_id: "66491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Claudia Morgan"
+      person_id: "18854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen Sandes"
+      person_id: "101394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Muriel Hutchison"
+      person_id: "82947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy"
+      performer: "Michael Harvey"
+      person_id: "90531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lawrence Tibbett"
+      person_id: "65393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beverly Carlton"
+      performer: "John Hoyt"
+      person_id: "57761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rex O'Malley"
+      person_id: "92329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Leslie"
+      person_id: "50420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Rawls"
+      person_id: "52070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Mrs. Priestly Morrison"
+      person_id: "pbp-mrspriestlymorrison"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edmonia Nolley"
+      person_id: "27269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert Jefferson"
+      performer: "Ted Newton"
+      person_id: "103257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barry Sullivan"
+      person_id: "8596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sara Floyd"
+      person_id: "98625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Metz"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jean Carmen"
+      person_id: "pbp-jeancarmen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Baker; Radio Technician"
+      performer: "Carl Johnson"
+      person_id: "14312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luncheon Guest; Plainclothesman"
+      performer: "William Postance"
+      person_id: "111330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy; Luncheon Guest"
+      performer: "Phil Sheridan"
+      person_id: "89627"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -269,12 +409,23 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew:
@@ -284,6 +435,12 @@ people:
     - role: "stage manager"
       name: "William McFadden"
       person_id: "111148"
+    - role: "Stage Manager"
+      name: "William McFadden"
+      person_id: "111148"
+    - role: "Assistant Stage Manager"
+      name: "Harold Woolf"
+      person_id: "43488"
   orchestra: []
   replacements: []
 box_office:
@@ -354,6 +511,7 @@ The Man Who Came to Dinner is a comedy play by George S. Kaufman and Moss Hart. 
 | --- | --- |
 | Opened | 1939-10-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-07-12 |
 | Performances | 739 |
 | Intermissions | 0 |
@@ -370,8 +528,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Banjo | David Burns |
+| Bert Jefferson | Ted Newton |
 | Bert Jefferson | Theodore Newton |
 | Beverly Carlton | John Hoysradt |
+| Beverly Carlton | John Hoyt |
 | Choir Boy | Daniel Landon |
 | Choir Boy | Daniel Leone |
 | Choir Boy | DeWitt Purdue |
@@ -379,6 +539,7 @@ No pre-Broadway engagement recorded.
 | Choir Boy | Jack Whitman |
 | Choir Boy | Robert Rea |
 | Deputy | Curtis Karpe |
+| Deputy; Luncheon Guest | Phil Sheridan |
 | Dr. Bradley | Dudley Clements |
 | Expressman | Harold Woolf |
 | Harriet Stanley | Ruth Vivian |
@@ -388,19 +549,36 @@ No pre-Broadway engagement recorded.
 | Luncheon Guest | William Postance |
 | Luncheon Guest | Charles Washington |
 | Luncheon Guest | Phil Sheridan |
+| Luncheon Guest; Plainclothesman | William Postance |
 | Maggie Cutler | Edith Atwater |
 | Miss Preen | Mary Wickes |
 | Mr. Baker | Carl Johnson |
+| Mr. Baker; Radio Technician | Carl Johnson |
 | Mr. Stanley | George Lessey |
 | Mrs. Dexter | Barbara Adams |
 | Mrs. Ernest W. Stanley | Virginia Hammond |
 | Mrs. McCutcheon | Edmonia Nolley |
 | Professor Metz | Le Roi Operti |
+| Professor Metz | LeRoi Operti |
 | Radio Technician | Rodney Stewart |
 | Richard Stanley | Gordon Merrick |
 | Sandy | Michael Harvey |
+| Sandy | Michael Harvey |
 | Sarah | Priestly Morrison |
+| Sarah | Mrs. Priestly Morrison |
 | Sheridan Whiteside | Monty Woolley |
+| Unnamed role | Stephen Sandes |
+| Unnamed role | Claudia Morgan |
+| Unnamed role | Edmonia Nolley |
+| Unnamed role | Jack Leslie |
+| Unnamed role | James Rawls |
+| Unnamed role | Lawrence Tibbett |
+| Unnamed role | Leone Wilson |
+| Unnamed role | Muriel Hutchison |
+| Unnamed role | Barry Sullivan |
+| Unnamed role | Rex O'Malley |
+| Unnamed role | Sara Floyd |
+| Unnamed role | Jean Carmen |
 | Westcott | Edward Fisher |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -408,6 +586,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -417,18 +599,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | Myra Hampton Streger |
+| Company Manager | William Norton |
+| General Manager | Morris Jacobs |
+| Press Representative | Ben Kornzweig, John Peter Toohey |
+| Producer | Sam H Harris |
 | advertising | Lawrence Weiner |
 | casting | Myra Hampton Streger |
 | company manager | William Norton |
@@ -440,6 +630,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Harold Woolf |
+| Stage Manager | William McFadden |
 | assistant stage manager | Harold Woolf |
 | stage manager | William McFadden |
 
@@ -451,6 +643,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featuring a Song | Cole Porter |
+| Writer | George S Kaufman, Moss Hart |
 | playwright | George S Kaufman |
 
 ## Box Office

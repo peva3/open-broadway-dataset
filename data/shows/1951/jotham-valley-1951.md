@@ -14,12 +14,12 @@ dates:
   closing: "1951-03-03"
 counts:
   previews: null
-  performances: 0
+  performances: 31
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "48th Street Theatre"
       city: "New York"
       start: "1951-02-06"
       end: "1951-03-03"
@@ -408,6 +408,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "'Joth' Jotham"
+      performer: "Leland Holland"
+      person_id: "pbp-lelandholland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jotham Valley's Ladies Aid; Mrs. Whipple"
+      performer: "Marion Clayton"
+      person_id: "73998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Teacher; The Waggle Kid"
+      performer: "June Day"
+      person_id: "61405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jotham Valley's Ladies Aid; Twicklehampton School Girl"
+      performer: "Leone Exton"
+      person_id: "66480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Waggle Kid; Twicklehampton School Girl"
+      performer: "Valerie Exton"
+      person_id: "106592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jotham Valley's Ladies Aid; Miss Hubbard"
+      performer: "Phyllis Konstam"
+      person_id: "90063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Waggle Kid; Twicklehampton School Girl"
+      performer: "Christine Nowell"
+      person_id: "17959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Murray Wilkins; Nielson"
+      performer: "Scoville Wishard"
+      person_id: "99103"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -428,14 +484,37 @@ people:
       role: "choreographer (musical staging)"
       name: "Will Reed"
       person_id: "110038"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Will Reed"
+      person_id: "110038"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Reynolds"
+      person_id: "47518"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "George Fraser"
+      person_id: "pbp-georgefraser"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Lena Ashwell"
+      person_id: "65937"
     - department: "design"
       role: "lighting designer"
+      name: "Louis Fleming"
+      person_id: "69073"
+    - department: "design"
+      role: "Lighting Design"
       name: "Louis Fleming"
       person_id: "69073"
   producers:
     - role: "producer (in association with)"
       name: "Lena Ashwell"
       person_id: "65937"
+    - role: "Producer"
+      name: "Howard Reynolds"
+      person_id: "47518"
   crew: []
   orchestra: []
   replacements: []
@@ -493,7 +572,7 @@ sources:
 
 # Jotham Valley
 
-*Original musical · opened 06 February 1951 at the Walter Kerr Theatre, New York*
+*Original musical · opened 06 February 1951 at the 48th Street Theatre, New York*
 
 ## Run
 
@@ -501,11 +580,12 @@ sources:
 | --- | --- |
 | Opened | 1951-02-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-03-03 |
-| Performances | unknown |
+| Performances | 31 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | 48th Street Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -516,6 +596,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 'Joth' Jotham | Leland Holland |
 | Ensemble | Vere James |
 | Ensemble | Walter Farmer |
 | Ensemble | Carol Ann Beal |
@@ -543,11 +624,15 @@ No pre-Broadway engagement recorded.
 | Jotham Valley's Ladies Aid | Nancy Curtis |
 | Jotham Valley's Ladies Aid | Rea Zimmerman |
 | Jotham Valley's Ladies Aid | Ruth Ridgway |
+| Jotham Valley's Ladies Aid; Miss Hubbard | Phyllis Konstam |
+| Jotham Valley's Ladies Aid; Mrs. Whipple | Marion Clayton |
+| Jotham Valley's Ladies Aid; Twicklehampton School Girl | Leone Exton |
 | Mart Billings | Bill Stubbs |
 | Miss Hubbard | Phyllis Konstam |
 | Moose | Dwight Boileau |
 | Mrs. Whipple | Marion Clayton |
 | Murray Wilkins | Scoville Wishard |
+| Murray Wilkins; Nielson | Scoville Wishard |
 | Sarah | Greta Stollery |
 | Seth Jotham | Dick Stollery |
 | Slugger | Frank McGee |
@@ -555,11 +640,14 @@ No pre-Broadway engagement recorded.
 | Spindle | Cecil Broadhurst |
 | Sundown | Howard Boyd |
 | The Judge | Eugene Bedford |
+| The Teacher; The Waggle Kid | June Day |
 | The Waggle Kid | Tom Kennedy |
 | The Waggle Kid | Valerie Exton |
 | The Waggle Kid | Christine Nowell |
 | The Waggle Kid | David Allen |
 | The Waggle Kid | June Day |
+| The Waggle Kid; Twicklehampton School Girl | Valerie Exton |
+| The Waggle Kid; Twicklehampton School Girl | Christine Nowell |
 | Twicklehampton School Girl | Clare Meynell |
 | Twicklehampton School Girl | Juliet Rodd |
 | Twicklehampton School Girl | Leone Exton |
@@ -577,6 +665,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -588,6 +680,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Lena Ashwell |
+| Director | Howard Reynolds |
+| Musical Staging | George Fraser, Will Reed |
 | choreographer (musical staging) | Will Reed |
 | director | Howard Reynolds |
 
@@ -595,12 +690,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Louis Fleming |
 | lighting designer | Louis Fleming |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Howard Reynolds |
 | producer (in association with) | Lena Ashwell |
 
 ## Stage Crew
@@ -615,6 +712,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Cecil Broadhurst |
+| Dance Arrangements | Christine Nowell, June Day |
+| Lyrics | Cecil Broadhurst |
+| Music | Cecil Broadhurst, Frances Hadden, Will Reed |
+| Produced in association with | Lena Ashwell |
 | bookwriter | Cecil Broadhurst |
 
 ## Box Office

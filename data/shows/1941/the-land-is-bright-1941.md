@@ -240,12 +240,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Count Waldemar Czarniko; Count Waldemar Czarniko II"
+      performer: "Arnold Moss"
+      person_id: "6727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timothy Kincaid"
+      performer: "Dick Van Patten"
+      person_id: "23535"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "design"
@@ -256,8 +274,23 @@ people:
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew:
@@ -267,6 +300,12 @@ people:
     - role: "stage manager"
       name: "William McFadden"
       person_id: "111148"
+    - role: "Stage Manager"
+      name: "William McFadden"
+      person_id: "111148"
+    - role: "Assistant Stage Manager"
+      name: "Barbara Adams"
+      person_id: "8104"
   orchestra: []
   replacements: []
 box_office:
@@ -339,6 +378,7 @@ The play, which opened as World War II raged and shortly before American entry i
 | --- | --- |
 | Opened | 1941-10-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-03 |
 | Performances | 79 |
 | Intermissions | 0 |
@@ -361,6 +401,7 @@ No pre-Broadway engagement recorded.
 | Chauffeur | Norman Stuart |
 | Clare Caron | KT Stevens |
 | Count Waldemar Czarniko II | Arnold Moss |
+| Count Waldemar Czarniko; Count Waldemar Czarniko II | Arnold Moss |
 | Dan Frawley | G Albert Smith |
 | Deborah Hawks | Ruth Findlay |
 | Dorset | Walter Beck |
@@ -382,6 +423,7 @@ No pre-Broadway engagement recorded.
 | Ollie Pritchard | Grover Burgess |
 | Tana Kincaid | Martha Sleeper |
 | Theodore Kincaid | William Roerick |
+| Timothy Kincaid | Dick Van Patten |
 | Timothy Kincaid | Dickie Van Patten |
 | Wayne Kincaid | Hugh Marlowe |
 
@@ -391,6 +433,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -399,12 +445,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Irene Sharaff |
 | lighting designer | Jo Mielziner |
 
@@ -412,6 +462,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Myra Hampton Streger |
+| General Manager | Morris Jacobs |
+| Press Representative | Ben Kornzweig, John Peter Toohey |
+| Producer | Max Gordon |
 | casting | Myra Hampton Streger |
 | general manager | Morris Jacobs |
 | press representative | John Peter Toohey |
@@ -421,6 +475,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Barbara Adams |
+| Stage Manager | William McFadden |
 | assistant stage manager | Barbara Adams |
 | stage manager | William McFadden |
 
@@ -432,6 +488,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Technical Assistant to Mr. Mielziner | George Jenkins |
+| Writer | Edna Ferber, George S Kaufman |
 | playwright | George S Kaufman |
 
 ## Box Office

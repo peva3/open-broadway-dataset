@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-12-26"
-  closing: null
+  closing: "1934-02-01"
 counts:
   previews: null
   performances: 55
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1933-12-26"
-      end: null
+      end: "1934-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -220,11 +220,22 @@ people:
       role: "director (staging)"
       name: "Jed Harris"
       person_id: "54127"
+    - department: "direction"
+      role: "Staging"
+      name: "Jed Harris"
+      person_id: "54127"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "Producer"
+      name: "Jed Harris"
+      person_id: "54127"
   crew: []
   orchestra: []
   replacements: []
@@ -260,7 +271,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -300,12 +310,13 @@ It debuted on Broadway at the Martin Beck Theatre on December 26, 1933 and was o
 | --- | --- |
 | Opened | 1933-12-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-02-01 |
 | Performances | 55 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -348,6 +359,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -356,17 +371,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jed Harris |
 | director (staging) | Jed Harris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jed Harris |
 
 ## Stage Crew
 
@@ -380,6 +399,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dorothy Massingham, Murray MacDonald |
 | playwright | Dorothy Massingham |
 
 ## Box Office
@@ -400,7 +420,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

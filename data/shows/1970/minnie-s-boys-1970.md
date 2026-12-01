@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1970-03-26"
       end: "1970-05-30"
@@ -282,7 +282,167 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Krupnik; Murdock; Ensemble"
+      performer: "Jacqueline Britt"
+      person_id: "50930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Flanagan; Ensemble; Harpist"
+      performer: "Jean Bruno"
+      person_id: "53453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cindy; Ensemble; Miss White House"
+      performer: "Marjory Edson"
+      person_id: "74532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard Marx (Chico)"
+      performer: "Irwin Pearl"
+      person_id: "48837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robwell; Ensemble"
+      performer: "Casper Roos"
+      person_id: "15258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxie; Sandow, The Great"
+      performer: "Richard B Shull"
+      person_id: "92483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julie Marx (Groucho)"
+      performer: "Lewis J Stadlen"
+      person_id: "67033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Ensemble"
+      performer: "George Bunt"
+      person_id: "38434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Miss Eiffel Tower"
+      performer: "Vicki Frederick"
+      person_id: "107097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Miss Taj Mahal"
+      performer: "Lynne Gannaway"
+      person_id: "70498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sidebark"
+      performer: "Ronn Hansen"
+      person_id: "95842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Ensemble"
+      performer: "Robert LuPone"
+      person_id: "94456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Telegraph Boy"
+      performer: "Stephen Reinhardt"
+      person_id: "101386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Theater Manager"
+      performer: "Gene Ross"
+      person_id: "38028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop; Ensemble"
+      performer: "Doug Spingler"
+      person_id: "25611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Ensemble"
+      performer: "Evelyn Taylor"
+      person_id: "33016"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. McNish"
+      performer: "Jacqueline Britt"
+      person_id: "50930"
+      covers: null
+      start: null
+      end: null
+    - character: "Al Shean; Sam (Frenchie) Marx"
+      performer: "Merwin Goldsmith"
+      person_id: "78323"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble; Hochmeister; Sidebark"
+      performer: "Ci Herzog"
+      person_id: "18244"
+      covers: null
+      start: null
+      end: null
+    - character: "Minnie Marx"
+      performer: "Thelma Lee"
+      person_id: "104041"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie Marx (Groucho); Leonard Marx (Chico)"
+      performer: "Gary Raucher"
+      person_id: "37756"
+      covers: null
+      start: null
+      end: null
+    - character: "Herbie Marx (Zeppo)"
+      performer: "Stephen Reinhardt"
+      person_id: "101386"
+      covers: null
+      start: null
+      end: null
+    - character: "E.F. Albee; Maxie; Sandow, The Great"
+      performer: "Casper Roos"
+      person_id: "15258"
+      covers: null
+      start: null
+      end: null
+    - character: "Adolph Marx (Harpo); Milton Marx (Gummo)"
+      performer: "William W Sean"
+      person_id: "111658"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -310,6 +470,30 @@ people:
       role: "assistant musical director"
       name: "Richard Leonard"
       person_id: "92915"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Berkman"
+      person_id: "56897"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Richard Leonard"
+      person_id: "92915"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "John Berkman"
+      person_id: "56897"
     - department: "direction"
       role: "assistant choreographer"
       name: "Dennis Cole"
@@ -322,6 +506,18 @@ people:
       role: "director"
       name: "Stanley Prager"
       person_id: "100933"
+    - department: "direction"
+      role: "Director"
+      name: "Stanley Prager"
+      person_id: "100933"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Marc Breaux"
+      person_id: "71984"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Dennis Cole"
+      person_id: "23016"
     - department: "design"
       role: "costume designer"
       name: "Donald Brooks"
@@ -338,6 +534,22 @@ people:
       role: "scenic designer"
       name: "Peter Wexler"
       person_id: "89474"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Design"
+      name: "Joe Tubens"
+      person_id: "56528"
   producers:
     - role: "producer"
       name: "Arthur Whitelaw"
@@ -345,6 +557,21 @@ people:
     - role: "associate producer"
       name: "Peter Grad"
       person_id: "89184"
+    - role: "Producer"
+      name: "Arthur Whitelaw"
+      person_id: "7390"
+    - role: "Producer"
+      name: "Max J. Brown"
+      person_id: "pbp-maxjbrown"
+    - role: "Producer"
+      name: "Byron Goldman"
+      person_id: "13634"
+    - role: "Associate Producer"
+      name: "Peter Grad"
+      person_id: "89184"
+    - role: "Original Producer"
+      name: "\"Bozo\""
+      person_id: "pbp-bozo"
   crew:
     - role: "assistant stage manager"
       name: "Doug Spingler"
@@ -355,6 +582,18 @@ people:
     - role: "stage manager"
       name: "John Andrews"
       person_id: "56775"
+    - role: "Production Stage Manager"
+      name: "Frank Hamilton"
+      person_id: "35530"
+    - role: "Stage Manager"
+      name: "John Andrews"
+      person_id: "56775"
+    - role: "Assistant Stage Manager"
+      name: "Ci Herzog"
+      person_id: "18244"
+    - role: "Assistant Stage Manager"
+      name: "Doug Spingler"
+      person_id: "25611"
   orchestra: []
   replacements: []
 box_office:
@@ -386,11 +625,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -414,7 +651,7 @@ sources:
 
 # Minnie's Boys
 
-*Original musical · opened 26 March 1970 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 26 March 1970 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -427,11 +664,12 @@ It provides a behind-the-scenes look at the early days of the Marx Brothers and 
 | --- | --- |
 | Opened | 1970-03-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1970-05-30 |
 | Performances | 80 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -442,9 +680,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Acrobat; Ensemble | Evelyn Taylor |
+| Acrobat; Ensemble | George Bunt |
+| Acrobat; Ensemble | Robert LuPone |
 | Adolph Marx (Harpo) | Daniel Fortus |
 | Al Shean | Mort Marshall |
+| Cindy; Ensemble; Miss White House | Marjory Edson |
 | Cop | Doug Spingler |
+| Cop; Ensemble | Doug Spingler |
 | E.F. Albee | Roland Winters |
 | Ensemble | Stephen Reinhardt |
 | Ensemble | Toodie Witmer |
@@ -462,20 +705,31 @@ No pre-Broadway engagement recorded.
 | Ensemble | Barbara Monte Britton |
 | Ensemble | Robert LuPone |
 | Ensemble | Ronn Hansen |
+| Ensemble; Miss Eiffel Tower | Vicki Frederick |
+| Ensemble; Miss Taj Mahal | Lynne Gannaway |
+| Ensemble; Sidebark | Ronn Hansen |
+| Ensemble; Telegraph Boy | Stephen Reinhardt |
+| Ensemble; Theater Manager | Gene Ross |
 | Harpist | Jean Bruno |
 | Herbie Marx (Zeppo) | Alvin Kupperman |
 | Hochmeister | Merwin Goldsmith |
 | Julie Marx | Lewis J Stadlen |
+| Julie Marx (Groucho) | Lewis J Stadlen |
 | Leonard Marx | Irwin Pearl |
+| Leonard Marx (Chico) | Irwin Pearl |
 | Maxie | Richard B Shull |
+| Maxie; Sandow, The Great | Richard B Shull |
 | Milton Marx (Gummo) | Gary Raucher |
 | Minnie Marx | Thelma Lee |
 | Minnie Marx | Shelley Winters |
 | Miss Eiffel Tower | Vicki Frederick |
 | Miss White House | Marjory Edson |
+| Mrs. Flanagan; Ensemble; Harpist | Jean Bruno |
+| Mrs. Krupnik; Murdock; Ensemble | Jacqueline Britt |
 | Mrs. McNish | Julie Kurnitz |
 | Murdock | Jacqueline Britt |
 | Robwell | Casper Roos |
+| Robwell; Ensemble | Casper Roos |
 | Sam (Frenchie) Marx | Arny Freeman |
 | Sidebark | Ci Herzog |
 
@@ -483,12 +737,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adolph Marx (Harpo); Milton Marx (Gummo) | William W Sean | Understudy/Swing |
+| Al Shean; Sam (Frenchie) Marx | Merwin Goldsmith | Understudy/Swing |
+| E.F. Albee; Maxie; Sandow, The Great | Casper Roos | Understudy/Swing |
+| Ensemble; Hochmeister; Sidebark | Ci Herzog | Understudy/Swing |
+| Herbie Marx (Zeppo) | Stephen Reinhardt | Understudy/Swing |
+| Julie Marx (Groucho); Leonard Marx (Chico) | Gary Raucher | Understudy/Swing |
+| Minnie Marx | Thelma Lee | Understudy/Swing |
+| Mrs. McNish | Jacqueline Britt | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Richard Leonard |
+| Incidental Music | Marvin Hamlisch, Peter Howard |
+| Music Orchestrations | Ralph Burns |
+| Musical Director | John Berkman |
+| Vocal Arrangements | John Berkman |
 | assistant musical director | Richard Leonard |
 | composer | Larry Grossman |
 | composer (incidental music) | Peter Howard |
@@ -500,6 +772,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Dennis Cole |
+| Director | Stanley Prager |
+| Musical Staging | Marc Breaux |
 | assistant choreographer | Dennis Cole |
 | choreographer (musical staging) | Marc Breaux |
 | director | Stanley Prager |
@@ -508,6 +783,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Hair Design | Joe Tubens |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Peter Wexler |
 | costume designer | Donald Brooks |
 | hair designer | Joe Tubens |
 | lighting designer | Jules Fisher |
@@ -517,6 +796,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Matthew Serino |
+| Associate Producer | Peter Grad |
+| Casting | Larry Goossen |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Max Eisen |
+| Original Producer | "Bozo" |
+| Press Representative | Warren Pincus |
+| Producer | Arthur Whitelaw, Byron Goldman, Max J. Brown |
 | advertising | Matthew Serino |
 | associate producer | Peter Grad |
 | casting | Larry Goossen |
@@ -529,6 +816,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ci Herzog, Doug Spingler |
+| Production Stage Manager | Frank Hamilton |
+| Stage Manager | John Andrews |
 | assistant stage manager | Doug Spingler |
 | production stage manager | Frank Hamilton |
 | stage manager | John Andrews |
@@ -541,6 +831,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the life of | The Marx Brothers |
+| Book | Arthur Marx, Robert Fisher |
+| Dance Arrangements | Marvin Hamlisch, Peter Howard |
+| Dance Captain | Dennis Cole |
+| Lyrics | Hal Hackady |
+| Music | Larry Grossman |
+| Music Arrangements | John Berkman |
+| Music Preparation | Al Miller, Mathilde Pincus |
+| Music published | Tommy Valando |
+| Musical Contractor | Joe Soldo |
 | assistant to mr. brooks | Connie Wexler |
 | assistant to mr. fisher | Marc B Weiss |
 | assistant to mr. wexler | John Scheffler |
@@ -569,7 +869,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -577,7 +876,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

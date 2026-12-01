@@ -142,12 +142,72 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Martin"
+      performer: "Stephen Gray"
+      person_id: "pbp-stephengray"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Robinson"
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Howie Dickerson"
+      performer: "Conard Fowkes"
+      person_id: "19418"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor"
+      performer: "Stephen Gray"
+      person_id: "pbp-stephengray"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara Dickerson"
+      performer: "Maggie Grindell"
+      person_id: "71629"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith Simms"
+      performer: "Abby Lewis"
+      person_id: "537"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmie Keefe"
+      performer: "Charles McDaniel"
+      person_id: "16719"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter Simms"
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Simms"
+      performer: "Barbara Wilkin"
+      person_id: "8420"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Gerstad"
+      person_id: "57545"
+    - department: "direction"
+      role: "Director"
       name: "John Gerstad"
       person_id: "57545"
     - department: "design"
@@ -158,8 +218,29 @@ people:
       role: "costume designer"
       name: "Patton Campbell"
       person_id: "87378"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patton Campbell"
+      person_id: "87378"
   producers:
     - role: "producer"
+      name: "James M Slevin"
+      person_id: "51840"
+    - role: "Producer"
+      name: "John Gerstad"
+      person_id: "57545"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
       name: "James M Slevin"
       person_id: "51840"
   crew:
@@ -169,6 +250,15 @@ people:
     - role: "assistant stage manager"
       name: "Robert Paschall"
       person_id: "94640"
+    - role: "Production Stage Manager"
+      name: "Charles Durand"
+      person_id: "16204"
+    - role: "Stage Manager"
+      name: "Robert Paschall"
+      person_id: "94640"
+    - role: "Assistant Stage Manager"
+      name: "Charles McDaniel"
+      person_id: "16719"
   orchestra: []
   replacements: []
 box_office:
@@ -200,12 +290,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -232,6 +320,7 @@ sources:
 | --- | --- |
 | Opened | 1958-09-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-09-20 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -254,9 +343,11 @@ No pre-Broadway engagement recorded.
 | Howie Dickerson | Albert Salmi |
 | Jimmie Keefe | Nicholas Pryor |
 | Joe Robinson | John D Seymour |
+| Joe Robinson | John Davenport Seymour |
 | Joseph McNish | Conard Fowkes |
 | Martha Robinson | Abby Lewis |
 | Martin | "i" Stephen Gray |
+| Martin | Stephen Gray |
 | Professor | Gene Saks |
 | Sally Simms | Patricia Bosworth |
 | Sylvia | Maggie Grindell |
@@ -268,7 +359,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barbara Dickerson | Maggie Grindell | Understudy/Swing |
+| Edith Simms | Abby Lewis | Understudy/Swing |
+| Howie Dickerson | Conard Fowkes | Understudy/Swing |
+| Jimmie Keefe | Charles McDaniel | Understudy/Swing |
+| Professor | Stephen Gray | Understudy/Swing |
+| Sally Simms | Barbara Wilkin | Understudy/Swing |
+| Walter Simms | John Davenport Seymour | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -278,12 +381,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Gerstad |
 | director | John Gerstad |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patton Campbell |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | costume designer | Patton Campbell |
 | lighting designer | Frederick Fox |
 
@@ -291,6 +398,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | Ben Rosenberg |
+| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
+| Producer | James M Slevin, John Gerstad, The Playwrights' Company |
 | business manager | Victor Samrock |
 | company manager | Ben Rosenberg |
 | press representative | Mae Lyons |
@@ -300,6 +411,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles McDaniel |
+| Production Stage Manager | Charles Durand |
+| Stage Manager | Robert Paschall |
 | assistant stage manager | Robert Paschall |
 | stage manager | Charles Durand |
 
@@ -311,6 +425,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Phoebe Ephron |
 | playwright | Phoebe Ephron |
 
 ## Box Office
@@ -332,7 +447,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -340,7 +454,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

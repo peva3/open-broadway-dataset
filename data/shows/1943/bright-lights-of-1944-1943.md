@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Forrest Theatre"
+      city: "New York"
+      start: "1943-09-16"
+      end: "1943-09-18"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Forrest Theatre"
-        city: "Philadelphia"
-        start: "1943-09-16"
-        end: "1943-09-18"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -226,6 +226,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Darlene Francys"
+      person_id: "21296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Thomas Gleason"
+      person_id: "104485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Janet Joy"
+      person_id: "52884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Lorenz"
+      person_id: "58001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carleton Male"
+      person_id: "14459"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -242,12 +277,24 @@ people:
       role: "conductor"
       name: "Max Meth"
       person_id: "77372"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Livingston"
+      person_id: "54968"
     - department: "direction"
       role: "director"
       name: "Dan Eckley"
       person_id: "20638"
     - department: "direction"
       role: "choreographer"
+      name: "Truly McGee"
+      person_id: "106269"
+    - department: "direction"
+      role: "Director"
+      name: "Dan Eckley"
+      person_id: "20638"
+    - department: "direction"
+      role: "Choreography Supervisor"
       name: "Truly McGee"
       person_id: "106269"
     - department: "design"
@@ -258,6 +305,18 @@ people:
       role: "scenic designer"
       name: "Perry Watkins"
       person_id: "88952"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Costume Design"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert Alloy"
+      person_id: "1997"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -268,6 +327,15 @@ people:
     - role: "producer (in association with)"
       name: "Martin Poll"
       person_id: "75335"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Associated Producer"
+      name: "Martin H Poll"
+      person_id: "75267"
+    - role: "Associated Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
   crew: []
   orchestra: []
   replacements: []
@@ -300,12 +368,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -314,7 +380,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -332,7 +397,7 @@ sources:
 
 # Bright Lights of 1944
 
-*Original revue · opened 16 September 1943 at the Forrest Theatre, Philadelphia*
+*Original revue · opened 16 September 1943 at the Forrest Theatre, New York*
 
 ## Summary
 
@@ -348,20 +413,17 @@ Bright Lights of 1944, which cost $72,000 to produce, brought $5,200 in receipts
 | --- | --- |
 | Opened | 1943-09-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-09-18 |
 | Performances | 4 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Forrest Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Forrest Theatre | Philadelphia | 1943-09-16 | 1943-09-18 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -370,21 +432,26 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancing Girl | Darlene Francys |
 | Dancing Girl | Janet Joy |
 | Performer | Sollen Burry |
+| Performer | Thomas Gleason |
 | Performer | Betty De+Elmo |
 | Performer | Billie Worth |
 | Performer | Buddy Clark |
+| Performer | Carleton Male |
 | Performer | Cece Eames |
 | Performer | Charles Dale |
+| Performer | Darlene Francys |
 | Performer | Dave Leonard |
 | Performer | Don Roberts |
 | Performer | Elaine Miller |
 | Performer | Frances Williams |
 | Performer | James Barton |
+| Performer | Janet Joy |
 | Performer | Jayne Manners |
 | Performer | Jere McMahon |
 | Performer | John A Lorenz |
 | Performer | John Hamill |
 | Performer | John Kirby's Orchestra |
+| Performer | John Lorenz |
 | Performer | Joseph Smith |
 | Performer | Kathryn Barton |
 | Performer | Arthur Barry |
@@ -402,10 +469,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Livingston |
 | composer | Jerry Livingston |
 | conductor | Max Meth |
 | lyricist | Mack David |
@@ -414,6 +486,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography Supervisor | Truly McGee |
+| Director | Dan Eckley |
 | choreographer | Truly McGee |
 | director | Dan Eckley |
 
@@ -421,6 +495,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Perry Watkins |
+| Lighting Design | Albert Alloy |
+| Scenic Design | Perry Watkins |
 | lighting designer | Al Alloy |
 | scenic designer | Perry Watkins |
 
@@ -428,6 +505,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Joseph Kipness, Martin H Poll |
+| Producer | Alexander H Cohen |
 | producer | Alexander H Cohen |
 | producer (in association with) | Martin H Poll, Martin Poll |
 
@@ -443,6 +522,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Charles Sherman, Norman H Anthony |
+| Collaborating Writer | Joseph Ehrens |
+| Lyrics | Mack David |
 | bookwriter | Charles Sherman |
 | bookwriter (additional dialogue) | Joseph Erens |
 | music arrangements | Hans Spiaiek |
@@ -466,7 +548,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -475,9 +556,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

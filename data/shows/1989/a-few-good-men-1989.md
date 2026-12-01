@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-11-02"
   opening: "1989-11-15"
   closing: "1991-01-26"
 counts:
-  previews: null
+  previews: 15
   performances: 497
   intermissions: 0
 runtime_minutes: null
@@ -177,7 +177,111 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Bradley Whitford"
+      person_id: "12623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Timothy Busfield"
+      person_id: "105038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Blair"
+      person_id: "86612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ron Perlman"
+      person_id: "95672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Perry King"
+      person_id: "88942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael O'Hare"
+      person_id: "79023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Countryman"
+      person_id: "78549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kurt Deutsch"
+      person_id: "pbp-kurtdeutsch"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lt. Cmdr. Joanne Galloway"
+      performer: "Annette Helde"
+      person_id: "5975"
+      covers: null
+      start: null
+      end: null
+    - character: "Capt. Isaac Whitaker; Capt. Julius Alexander Randolph; Capt. Matthew A. Markinson"
+      performer: "Stephen Bradbury"
+      person_id: "101210"
+      covers: null
+      start: null
+      end: null
+    - character: "Cmdr. Walter Stone; Lt. Jonathan James Kendrick"
+      performer: "Jeffrey Dreisbach"
+      person_id: "54289"
+      covers: null
+      start: null
+      end: null
+    - character: "Lance Cpl. Harold W. Dawson; Pfc. William T. Santiago"
+      performer: "Michael Genet"
+      person_id: "78690"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Col. Nathan Jessep; Lt. Jack Ross"
+      performer: "George Gerdes"
+      person_id: "38777"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. j.g. Daniel A. Kaffee"
+      performer: "Clark Gregg"
+      person_id: "18711"
+      covers: null
+      start: null
+      end: null
+    - character: "Cpl. Jeffrey Owen Howard; Lt. j.g. Sam Weinberg; Pfc. Louden Downey"
+      performer: "Joshua Malina"
+      person_id: "60364"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Ron Ostrow"
+      person_id: "95668"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -185,8 +289,16 @@ people:
       role: "composer (incidental music)"
       name: "John Gromada"
       person_id: "57599"
+    - department: "music"
+      role: "Incidental Music"
+      name: "John Gromada"
+      person_id: "57599"
     - department: "direction"
       role: "director"
+      name: "Don Scardino"
+      person_id: "24099"
+    - department: "direction"
+      role: "Director"
       name: "Don Scardino"
       person_id: "24099"
     - department: "design"
@@ -205,6 +317,26 @@ people:
       role: "lighting designer"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert Cybula"
+      person_id: "93948"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -212,6 +344,27 @@ people:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "David Brown"
+      person_id: "21566"
+    - role: "Producer"
+      name: "Lewis Allen"
+      person_id: "66985"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Kathy Levin"
+      person_id: "pbp-kathylevin"
+    - role: "Producer"
+      name: "Suntory International Corporation"
+      person_id: "102013"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "production stage manager"
       name: "Dianne Trulock"
@@ -219,8 +372,25 @@ people:
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Production Stage Manager"
+      name: "Dianne Trulock"
+      person_id: "23429"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mike Hodge"
+      person_id: "79600"
+      character: "Capt. Julius Alexander Randolph"
+    - role: "Replacement Performer"
+      name: "Betsy Joslyn"
+      person_id: "10395"
+      character: "Lt. Cmdr. Joanne Galloway"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-11-05"
@@ -589,11 +759,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -633,7 +800,8 @@ Sorkin adapted his work three years later into a screenplay for the 1992 feature
 | Field | Value |
 | --- | --- |
 | Opened | 1989-11-15 |
-| Previewed from | — |
+| Previewed from | 1989-11-02 |
+| Previews | 15 |
 | Closed | 1991-01-26 |
 | Performances | 497 |
 | Intermissions | 0 |
@@ -670,29 +838,60 @@ No pre-Broadway engagement recorded.
 | Pfc. Louden Downey | Michael Dolan |
 | Pfc. William T. Santiago | Arnold Molina |
 | Sentry | Ron Ostrow |
+| Unnamed role | Timothy Busfield |
+| Unnamed role | Bradley Whitford |
+| Unnamed role | Michael Countryman |
+| Unnamed role | Michael O'Hare |
+| Unnamed role | Pamela Blair |
+| Unnamed role | Perry King |
+| Unnamed role | Ron Perlman |
+| Unnamed role | Kurt Deutsch |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Capt. Isaac Whitaker; Capt. Julius Alexander Randolph; Capt. Matthew A. Markinson | Stephen Bradbury | Understudy/Swing |
+| Cmdr. Walter Stone; Lt. Jonathan James Kendrick | Jeffrey Dreisbach | Understudy/Swing |
+| Cpl. Jeffrey Owen Howard; Lt. j.g. Sam Weinberg; Pfc. Louden Downey | Joshua Malina | Understudy/Swing |
+| Ensemble | Ron Ostrow | Understudy/Swing |
+| Lance Cpl. Harold W. Dawson; Pfc. William T. Santiago | Michael Genet | Understudy/Swing |
+| Lt. Cmdr. Joanne Galloway | Annette Helde | Understudy/Swing |
+| Lt. Col. Nathan Jessep; Lt. Jack Ross | George Gerdes | Understudy/Swing |
+| Lt. j.g. Daniel A. Kaffee | Clark Gregg | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Capt. Julius Alexander Randolph | Mike Hodge | Replacement Performer |
+| Lt. Cmdr. Joanne Galloway | Betsy Joslyn | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | John Gromada |
 | composer (incidental music) | John Gromada |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Don Scardino |
 | director | Don Scardino |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David C Woolard |
+| Hair Design | Robert Cybula |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Ben Edwards |
+| Sound Design | John Gromada |
 | costume designer | David C Woolard |
 | hair designer | Robert Cybula |
 | lighting designer | Thomas R Skelton |
@@ -702,6 +901,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Pat McCorkle |
+| Company Manager | Bruce Klinger |
+| General Manager | Stuart Thompson |
+| General Press Representative | David Powers |
+| Producer | David Brown, Kathy Levin, Lewis Allen, Robert Whitehead, Roger L Stevens, Suntory International Corporation, The Shubert Organization |
 | casting | Pat McCorkle |
 | company manager | Bruce Klinger |
 | general manager | Stuart Thompson |
@@ -713,6 +917,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Dianne Trulock |
+| Stage Manager | David Hyslop, John Handy |
 | production stage manager | Dianne Trulock |
 | stage manager | John Handy |
 
@@ -724,6 +930,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| In Association with | The John F. Kennedy Center for the Performing Arts |
+| Originally Presented | Heritage Repertory Theatre of The University of Virginia, Dept. of Drama |
+| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
+| Writer | Aaron Sorkin |
 | assistant to mr. allen | Jane Roth |
 | assistant to mr. brown | Grace O'Reilly |
 | assistant to mr. edwards | B Patricia Woodbridge |
@@ -777,13 +987,9 @@ The murder and conspiracy charges against Dawson and Downey are dropped, but the
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

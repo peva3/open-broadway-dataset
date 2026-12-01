@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-03-09"
-  closing: null
+  closing: "1931-03-21"
 counts:
   previews: null
   performances: 16
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1931-03-09"
-      end: null
+      end: "1931-03-21"
       note: null
   pre_broadway:
     flagged: false
@@ -310,6 +310,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gilly Flower; Jazz"
+      performer: "Laine Blaire"
+      person_id: "64514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys Dove; Rapunsel"
+      performer: "Frieda Mierse"
+      person_id: "37168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonah"
+      performer: "Master George Offerman"
+      person_id: "pbp-mastergeorgeofferman"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -318,8 +339,15 @@ people:
       role: "director"
       name: "Seymour Hicks"
       person_id: "99377"
+    - department: "direction"
+      role: "Director"
+      name: "Seymour Hicks"
+      person_id: "99377"
   producers:
     - role: "producer"
+      name: "Ed Wynn"
+      person_id: "26649"
+    - role: "Producer"
       name: "Ed Wynn"
       person_id: "26649"
   crew: []
@@ -357,7 +385,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -384,7 +411,7 @@ sources:
 
 # Simple Simon
 
-*Revival musical · opened 09 March 1931 at the Majestic Theatre (Broadway), New York*
+*Revival musical · opened 09 March 1931 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -413,12 +440,13 @@ The musical numbers written for the show included:
 | --- | --- |
 | Opened | 1931-03-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-03-21 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -440,12 +468,15 @@ No pre-Broadway engagement recorded.
 | Fairy Goddess | Lulu Gray |
 | Fairy Goddess | Barbara Hamilton |
 | Fingy | Albert Baron |
+| Gilly Flower; Jazz | Laine Blaire |
+| Gladys Dove; Rapunsel | Frieda Mierse |
 | Goldylocks | Frances Williams |
 | Gretel | Muriel Harrison |
 | Hansel | Flora Taylor |
 | Jack Horner | David Breen |
 | Jazz | Laine Blaire |
 | Jonah | George Offerman |
+| Jonah | Master George Offerman |
 | Little Boy Blue | Ruth Simmons |
 | Olee King | William H White |
 | One of the Three Bears | Betty Blake |
@@ -475,6 +506,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -483,6 +518,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Seymour Hicks |
 | director | Seymour Hicks |
 
 ## Design
@@ -493,6 +529,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ed Wynn |
 | producer | Ed Wynn |
 
 ## Stage Crew
@@ -505,7 +542,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Ed Wynn, Guy Bolton |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
 
 ## Box Office
 
@@ -525,7 +566,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

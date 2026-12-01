@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-04-24"
   opening: "1972-04-25"
   closing: "1972-04-29"
 counts:
-  previews: null
+  previews: 9
   performances: 7
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1972-04-25"
       end: "1972-04-29"
@@ -58,12 +58,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "A Woman"
+      performer: "Kathleen Miller"
+      person_id: "62528"
+      covers: null
+      start: null
+      end: null
+    - character: "A Man"
+      performer: "Dean Santoro"
+      person_id: "22592"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Milos Forman"
+      person_id: "80037"
+    - department: "direction"
+      role: "Director"
       name: "Milos Forman"
       person_id: "80037"
     - department: "design"
@@ -78,12 +94,30 @@ people:
       role: "costume designer"
       name: "Sara Brook"
       person_id: "98610"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Arthur Cantor"
       person_id: "6901"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
   crew:
     - role: "stage manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
   orchestra: []
@@ -117,12 +151,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -141,19 +172,20 @@ sources:
 
 # The Little Black Book
 
-*Revival play · opened 25 April 1972 at the Hayes Theatre, New York*
+*Revival play · opened 25 April 1972 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1972-04-25 |
-| Previewed from | — |
+| Previewed from | 1972-04-24 |
+| Previews | 9 |
 | Closed | 1972-04-29 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -173,7 +205,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Man | Dean Santoro | Understudy/Swing |
+| A Woman | Kathleen Miller | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -183,12 +222,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milos Forman |
 | director | Milos Forman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sara Brook |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Oliver Smith |
 | costume designer | Sara Brook |
 | lighting designer | Martin Aronstein |
 | scenic designer | Oliver Smith |
@@ -197,6 +240,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arthur Cantor, Ellen Levene |
+| Producer | Arthur Cantor |
 | press representative | Ellen Levene |
 | producer | Arthur Cantor |
 
@@ -204,6 +249,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Robert L Borod |
 | stage manager | Robert L Borod |
 
 ## Orchestra
@@ -214,6 +260,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Jerome Kilty |
+| Writer | Jean Claude Carrière |
 | playwright | Jean Claude Carrière |
 
 ## Box Office
@@ -234,8 +282,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -243,7 +289,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-10-31"
   opening: "1992-12-10"
-  closing: null
+  closing: "1993-01-10"
 counts:
   previews: null
   performances: 36
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1992-12-10"
-      end: null
+      end: "1993-01-10"
       note: null
   pre_broadway:
     flagged: false
@@ -247,7 +247,134 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Tess; Ensemble"
+      performer: "Katie Finneran"
+      person_id: "62755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rookie Carroca"
+      performer: "Thomas Ikeda"
+      person_id: "104544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Morty; Ensemble"
+      performer: "David Lipman"
+      person_id: "21996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Kaiser"
+      performer: "Tom Mardirosian"
+      person_id: "105500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjy Stone"
+      performer: "Evan Pappas"
+      person_id: "32722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "K. C. Downing"
+      performer: "Lannyl Stephens"
+      person_id: "64604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Sadie; Ensemble"
+      performer: "Mary Stout"
+      person_id: "76275"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Alan Swann"
+      performer: "Michael O'Gorman"
+      person_id: "79022"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rob Ashford"
+      person_id: "93578"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Amiee Turner"
+      person_id: "4310"
+      covers: null
+      start: null
+      end: null
+    - character: "Herb Lee; Sy Benson"
+      performer: "Kevin Chamberlin"
+      person_id: "63612"
+      covers: null
+      start: null
+      end: null
+    - character: "K. C. Downing"
+      performer: "Katie Finneran"
+      person_id: "62755"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan Swann; Leo Silver"
+      performer: "James Gerth"
+      person_id: "51559"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Miller"
+      performer: "Roxie Lucas"
+      person_id: "96470"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle Steinberg Carroca"
+      performer: "Nora Mae Lyng"
+      person_id: "85203"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjy Stone; King Kaiser"
+      performer: "Michael McGrath"
+      person_id: "78970"
+      covers: null
+      start: null
+      end: null
+    - character: "Rookie Carroca"
+      performer: "Alan Muraoka"
+      person_id: "1892"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Miller; Belle Steinberg Carroca"
+      performer: "Mary Stout"
+      person_id: "76275"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjy Stone; Herb Lee"
+      performer: "Thomas Titone"
+      person_id: "104774"
+      covers: null
+      start: null
+      end: null
+    - character: "King Kaiser; Leo Silver; Sy Benson"
+      performer: "Bruce Winant"
+      person_id: "13268"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -271,6 +398,22 @@ people:
       role: "dance music arranger"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Orchestration for \"Manhattan\""
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Bow Music Orchestration"
+      name: "Michael Gibson"
+      person_id: "78695"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -303,6 +446,34 @@ people:
       role: "choreographer (musical staging)"
       name: "Thommie Walsh"
       person_id: "104833"
+    - department: "direction"
+      role: "Director"
+      name: "Ron Lagomarsino"
+      person_id: "95641"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Robin Black"
+      person_id: "95119"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Musical Theater"
+      name: "Ira Weitzman"
+      person_id: "48377"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -343,10 +514,60 @@ people:
       role: "scenic designer"
       name: "Thomas Lynch"
       person_id: "104615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Design"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Matthew Bliss"
+      person_id: "pbp-matthewbliss"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jim Feng"
+      person_id: "pbp-jimfeng"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Lauren Press"
+      person_id: "65090"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Thom Mohrman"
+      person_id: "104312"
   producers:
     - role: "producer (in association with)"
       name: "ATT: OnStage ®"
       person_id: "451"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "stage manager"
       name: "Dale Kaufman"
@@ -360,6 +581,18 @@ people:
     - role: "production stage manager"
       name: "Robin Rumpf"
       person_id: "95175"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Robin Rumpf"
+      person_id: "95175"
+    - role: "Stage Manager"
+      name: "Dale Kaufman"
+      person_id: "20525"
+    - role: "Assistant Stage Manager"
+      name: "Jane Seiler"
+      person_id: "52750"
   orchestra:
     - instrument: "violin"
       performer: "Belinda Whitney Barratt"
@@ -404,6 +637,86 @@ people:
     - instrument: "viola"
       performer: "Ruth Siegler"
       person_id: "97419"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Babich"
+      person_id: "56820"
+      chair: null
+    - instrument: "Cello"
+      performer: "Matthias Naegele"
+      person_id: "76800"
+      chair: null
+    - instrument: "Drums"
+      performer: "John Redsecker"
+      person_id: "58415"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kaitilin Mahoney"
+      person_id: "61698"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Jan Rosenberg"
+      person_id: "52429"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Joseph Thalken"
+      person_id: "60054"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Larry Spivack"
+      person_id: "64804"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Sonny Russo"
+      person_id: "100568"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Darryl Shaw"
+      person_id: "21350"
+      chair: null
+    - instrument: "Viola"
+      performer: "Ruth Siegler"
+      person_id: "97419"
+      chair: null
+    - instrument: "Violin"
+      performer: "Susan Lorentsen"
+      person_id: "pbp-susanlorentsen"
+      chair: null
+    - instrument: "Violin"
+      performer: "Janine Kam-Lal"
+      person_id: "pbp-janinekamlal"
+      chair: null
+    - instrument: "Violin"
+      performer: "Belinda Whitney"
+      person_id: "9025"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Eugene Scholtens"
+      person_id: "32440"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Alva Hunt"
+      person_id: "4071"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Ken Hitchcock"
+      person_id: "63166"
       chair: null
   replacements: []
 box_office:
@@ -534,12 +847,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -565,7 +875,7 @@ sources:
 
 # My Favorite Year
 
-*Original musical · opened 10 December 1992 at the Vivian Beaumont Theatre, New York*
+*Original musical · opened 10 December 1992 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -576,13 +886,14 @@ My Favorite Year is a musical with a book by Joseph Dougherty, music by Stephen 
 | Field | Value |
 | --- | --- |
 | Opened | 1992-12-10 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1992-10-31 |
+| Previews | unknown |
+| Closed | 1993-01-10 |
 | Performances | 36 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Vivian Beaumont Theater, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -595,7 +906,9 @@ No pre-Broadway engagement recorded.
 | Alan Swann | Tim Curry |
 | Alan Swann | Michael O'Gorman |
 | Alice Miller | Andrea Martin |
+| Aunt Sadie; Ensemble | Mary Stout |
 | Belle Steinberg Carroca | Lainie Kazan |
+| Benjy Stone | Evan Pappas |
 | Ensemble | Thomas Titone |
 | Ensemble | Bruce Winant |
 | Ensemble | Christina Youngman |
@@ -613,6 +926,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Roxie Lucas |
 | Ensemble | Russell Ricard |
 | Herb Lee | Ethan Phillips |
+| K. C. Downing | Lannyl Stephens |
+| King Kaiser | Tom Mardirosian |
 | Leo Silver | Paul Stolarsky |
 | Performer | Thomas Ikeda |
 | Performer | Tom Mardirosian |
@@ -622,18 +937,43 @@ No pre-Broadway engagement recorded.
 | Performer | Lannyl Stephens |
 | Performer | Mary Stout |
 | Performer | Robert Ashford |
+| Rookie Carroca | Thomas Ikeda |
 | Sy Benson | Josh Mostel |
+| Tess; Ensemble | Katie Finneran |
+| Uncle Morty; Ensemble | David Lipman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan Swann | Michael O'Gorman | Understudy/Swing |
+| Alan Swann; Leo Silver | James Gerth | Understudy/Swing |
+| Alice Miller | Roxie Lucas | Understudy/Swing |
+| Alice Miller; Belle Steinberg Carroca | Mary Stout | Understudy/Swing |
+| Belle Steinberg Carroca | Nora Mae Lyng | Understudy/Swing |
+| Benjy Stone; Herb Lee | Thomas Titone | Understudy/Swing |
+| Benjy Stone; King Kaiser | Michael McGrath | Understudy/Swing |
+| Herb Lee; Sy Benson | Kevin Chamberlin | Understudy/Swing |
+| K. C. Downing | Katie Finneran | Understudy/Swing |
+| King Kaiser; Leo Silver; Sy Benson | Bruce Winant | Understudy/Swing |
+| Rookie Carroca | Alan Muraoka | Understudy/Swing |
+| Swing | Amiee Turner | Understudy/Swing |
+| Swing | Rob Ashford | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Bow Music Orchestration | Michael Gibson |
+| Music Orchestrations | Michael Starobin |
+| Musical Director | Ted Sperling |
+| Orchestration for "Manhattan" | Danny Troob |
 | composer | Stephen Flaherty |
 | dance music arranger | Wally Harper |
 | lyricist | Lynn Ahrens |
@@ -644,6 +984,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Robin Black |
+| Director | Ron Lagomarsino |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
+| LCT Director of Musical Theater | Ira Weitzman |
 | associate choreographer | Robin Black |
 | choreographer (musical staging) | Thommie Walsh |
 | director | Ron Lagomarsino |
@@ -657,6 +1004,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Lauren Press |
+| Assistant Scenic Design | Jim Feng, Larry Gruber, Matthew Bliss |
+| Assistant Sound Design | Thom Mohrman |
+| Associate Lighting Design | Peggy Eisenhauer |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Angela Gari |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Thomas Lynch |
+| Sound Design | Scott Lehrer |
 | assistant costume designer | Lauren Press |
 | assistant scenic designer | Larry Gruber |
 | assistant sound designer | Thom Mohrman |
@@ -672,6 +1028,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Edward J Nelson |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Edward J Nelson |
 | lct general manager | Steven C Callahan |
@@ -682,6 +1044,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jane Seiler |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Robin Rumpf |
+| Stage Manager | Dale Kaufman |
 | assistant stage manager | Jane Seiler |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Robin Rumpf |
@@ -691,6 +1057,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | John Babich |
+| Cello | Matthias Naegele |
+| Drums | John Redsecker |
+| French Horn | Kaitilin Mahoney |
+| Keyboard | Jan Rosenberg, Joseph Thalken |
+| Percussion | Larry Spivack |
+| Trombone | Jack Schatz, Sonny Russo |
+| Trumpet | Darryl Shaw, Larry Lunetta, Phil Granger |
+| Viola | Ruth Siegler |
+| Violin | Belinda Whitney, Janine Kam-Lal, Susan Lorentsen |
+| Woodwinds | Alva Hunt, Eugene Scholtens, Ken Hitchcock, Rick Heckman |
 | bass | John Babich |
 | cello | Matthias Naegele |
 | drums | John Redsecker |
@@ -707,6 +1084,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the motion picture "My Favorite Year" | Dennis Palumbo, Norman Steinberg |
+| Book | Joseph Dougherty |
+| Conducted | Ted Sperling |
+| Dance Arrangements | Wally Harper |
+| Dance Captain | Rob Ashford |
+| Fight Captain | Michael McGrath |
+| Fight Direction | BH Barry |
+| LCT Dramaturg | Anne Cattaneo |
+| Lyrics | Lynn Ahrens |
+| Music | Stephen Flaherty |
+| Music Copying | Emily Grishman Music Preparation |
+| Produced in Association with | AT&amp;T OnStage ® |
 | bookwriter | Joseph Dougherty |
 | dance captain | Robert Ashford |
 | fight captain | Michael McGrath |
@@ -753,13 +1142,9 @@ In the 1950s, Benjy Stone (a Mel Brooks-type) is a sketch writer for a live tele
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

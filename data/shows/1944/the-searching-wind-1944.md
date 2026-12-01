@@ -128,12 +128,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Aldo Aldi"
+      person_id: "pbp-aldoaldi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moses Taney"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ponette"
+      performer: "Alfred A Hesse"
+      person_id: "2855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William F Schoeller"
+      person_id: "110590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Brand"
+      person_id: "pbp-georgebrand"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "direction"
+      role: "Staging"
       name: "Herman Shumlin"
       person_id: "46845"
     - department: "design"
@@ -144,7 +183,18 @@ people:
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew:
     - role: "production stage manager"
       name: "BD Kranz"
@@ -152,6 +202,15 @@ people:
     - role: "assistant stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "Assistant Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Assistant Stage Manager"
+      name: "Marshall Reid"
+      person_id: "74996"
   orchestra: []
   replacements: []
 box_office:
@@ -222,6 +281,7 @@ The Searching Wind is a 1946 American drama film directed by  William Dieterle a
 | --- | --- |
 | Opened | 1944-04-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-01-20 |
 | Performances | 318 |
 | Intermissions | 0 |
@@ -247,16 +307,25 @@ No pre-Broadway engagement recorded.
 | Hotel Manager | Walter Kohler |
 | James Sears | Eugene Earl |
 | Moses Taney | Dudley Digges |
+| Moses Taney | Dudley Digges |
+| Ponette | Alfred A Hesse |
 | Ponette | Alfred Hesse |
 | Samuel Hazen | Montgomery Clift |
 | Second Waiter | Joe De Santis |
 | Sophronia | Mercedes Gilbert |
+| Unnamed role | William F Schoeller |
+| Unnamed role | Aldo Aldi |
+| Unnamed role | George Brand |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -266,12 +335,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Howard Bay |
 | costume designer | Aline Bernstein |
 | scenic designer | Howard Bay |
 
@@ -279,6 +351,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Kermit Bloomgarden |
+| Press Representative | Richard Maney, Samuel J Friedman |
+| Producer | Herman Shumlin |
 | general manager | Kermit Bloomgarden |
 | press representative | Richard Maney |
 
@@ -286,6 +361,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lucia Victor, Marshall Reid |
+| Production Stage Manager | Ben Kranz |
 | assistant stage manager | Lucia Victor |
 | production stage manager | BD Kranz |
 
@@ -297,6 +374,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lillian Hellman |
 | playwright | Lillian Hellman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

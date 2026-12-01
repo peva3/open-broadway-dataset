@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-03-15"
-  closing: null
+  closing: "1927-03-31"
 counts:
   previews: null
   performances: 17
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1927-03-15"
-      end: null
+      end: "1927-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Felix Fejevary, 1st."
+      performer: "Egon Brecher"
+      person_id: "28710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Isabel"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ira Morton; Silas Morton"
+      performer: "Robert F Ross"
+      person_id: "94079"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,10 +157,17 @@ people:
       role: "director (staging)"
       name: "Eva Le Gallienne"
       person_id: "32623"
+    - department: "direction"
+      role: "Staging"
+      name: "Eva LeGallienne"
+      person_id: "32624"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -175,7 +203,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -217,12 +244,13 @@ Inheritors was first performed at Provincetown Playhouse on April 27, 1921. It w
 | --- | --- |
 | Opened | 1927-03-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-03-31 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -233,15 +261,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aunt Isabel | Eva Le Gallienne |
+| Aunt Isabel | Eva LeGallienne |
 | Doris | Ruth Wilton |
 | Emil Johnson | Wesley John |
 | Felix | Alan Birmingham |
 | Felix Fejevary, 1st | Egon Brecher |
+| Felix Fejevary, 1st. | Egon Brecher |
 | Fussie | Oahlee Hubbard |
 | Grandmother | Leona Roberts |
 | Harry | Harold Moulton |
 | Horace | John Eldridge |
 | Ira Morton | Robert F Ross |
+| Ira Morton; Silas Morton | Robert F Ross |
 | Madeline Fejevary Morton | Josephine Hutchinson |
 | Professor Holden | Sayre Crawley |
 | Senator Lewis | J Edward Bromberg |
@@ -253,6 +284,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -261,6 +296,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Eva LeGallienne |
 | director (staging) | Eva Le Gallienne |
 
 ## Design
@@ -271,6 +307,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Civic Repertory Theatre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -285,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Susan Glaspell |
 | playwright | Susan Glaspell |
 
 ## Box Office
@@ -305,7 +343,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

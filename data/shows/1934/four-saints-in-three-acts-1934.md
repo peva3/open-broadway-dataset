@@ -352,6 +352,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Male Saint"
+      performer: "Harold Desverney"
+      person_id: "43252"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -368,8 +375,24 @@ people:
       role: "composer"
       name: "Virgil Thomson"
       person_id: "107771"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alexander Smallens"
+      person_id: "2701"
+    - department: "music"
+      role: "Choral Director"
+      name: "Eva Jessye"
+      person_id: "32612"
     - department: "direction"
       role: "choreographer"
+      name: "Frederick Ashton"
+      person_id: "36856"
+    - department: "direction"
+      role: "Production Director"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Choreographer"
       name: "Frederick Ashton"
       person_id: "36856"
     - department: "design"
@@ -380,6 +403,22 @@ people:
       role: "scenic designer"
       name: "Florine Stettheimer"
       person_id: "34357"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Florine Stettheimer"
+      person_id: "34357"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florine Stettheimer"
+      person_id: "34357"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -387,12 +426,22 @@ people:
     - role: "producer"
       name: "Harry Moses"
       person_id: "44258"
+    - role: "Producer"
+      name: "Harry Moses"
+      person_id: "44258"
   crew:
     - role: "production stage manager"
       name: "Ted Thomas"
       person_id: "103293"
+    - role: "Production Stage Manager"
+      name: "Ted Thomas"
+      person_id: "103293"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Diggs"
+      person_id: "57276"
+      character: "St. Chavez"
 box_office:
   source: null
   first_week: null
@@ -454,6 +503,7 @@ sources:
 | --- | --- |
 | Opened | 1934-02-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-04-14 |
 | Performances | 48 |
 | Intermissions | 1 |
@@ -495,6 +545,7 @@ No pre-Broadway engagement recorded.
 | Male Saint | Cecil Murray |
 | Male Saint | Albert Moss |
 | Male Saint | Harold Des Verney |
+| Male Saint | Harold Desverney |
 | Male Saint | Harold Slappy |
 | Male Saint | Andrew Taylor |
 | Male Saint | Lee Jenkins |
@@ -522,10 +573,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| St. Chavez | John Diggs | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Eva Jessye |
+| Musical Director | Alexander Smallens |
 | choral director | Eva Jessye |
 | composer | Virgil Thomson |
 | musical director | Alexander Smallens |
@@ -534,12 +593,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Frederick Ashton |
+| Production Director | John Houseman |
 | choreographer | Frederick Ashton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florine Stettheimer, Kate Drain Lawson |
+| Scenic Design | Florine Stettheimer, Kate Drain Lawson |
 | lighting designer | Abe Feder |
 | scenic designer | Florine Stettheimer |
 
@@ -547,6 +610,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Moses |
 | producer | Harry Moses |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -554,6 +618,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ted Thomas |
 | production stage manager | Ted Thomas |
 
 ## Orchestra
@@ -564,6 +629,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Gertrude Stein |
+| Music | Virgil Thomson |
+| Produced in Association with | Friends and Enemies of Modern Music |
+| Scenario | Maurice Grosser |
 | libretto | Gertrude Stein |
 
 ## Box Office

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1990-10-02"
       end: "1990-10-28"
@@ -45,8 +45,16 @@ people:
       role: "musical director"
       name: "Ian Finkel"
       person_id: "47913"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ian Finkel"
+      person_id: "47913"
     - department: "direction"
       role: "director (staging)"
+      name: "Christopher Chadman"
+      person_id: "18039"
+    - department: "direction"
+      role: "Staging"
       name: "Christopher Chadman"
       person_id: "18039"
     - department: "design"
@@ -57,8 +65,19 @@ people:
       role: "lighting designer"
       name: "David Agress"
       person_id: "21480"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Agress"
+      person_id: "21480"
+    - department: "design"
+      role: "Sound Design"
+      name: "Daryl Bornstein"
+      person_id: "21359"
   producers:
     - role: "producer"
+      name: "Ron Delsener"
+      person_id: "95614"
+    - role: "Producer"
       name: "Ron Delsener"
       person_id: "95614"
   crew:
@@ -68,6 +87,12 @@ people:
     - role: "production manager"
       name: "Sam Ellis"
       person_id: "98076"
+    - role: "Production Manager"
+      name: "Sam Ellis"
+      person_id: "98076"
+    - role: "Production Stage Manager"
+      name: "Peter Glazer"
+      person_id: "89171"
   orchestra:
     - instrument: "guitar"
       performer: "Bruce Uchitel"
@@ -80,6 +105,18 @@ people:
     - instrument: "drums"
       performer: "Martin Fischer"
       person_id: "75250"
+      chair: null
+    - instrument: "Bass"
+      performer: "David Finck"
+      person_id: "21731"
+      chair: null
+    - instrument: "Drums"
+      performer: "Martin Fischer"
+      person_id: "75250"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bruce Uchitel"
+      person_id: "13255"
       chair: null
   replacements: []
 box_office:
@@ -155,7 +192,7 @@ sources:
 
 # Michael Feinstein in Concert: Piano and Voice
 
-*Original production · opened 02 October 1990 at the Booth Theatre (Broadway), New York*
+*Original production · opened 02 October 1990 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -163,11 +200,12 @@ sources:
 | --- | --- |
 | Opened | 1990-10-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1990-10-28 |
 | Performances | 30 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -186,22 +224,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ian Finkel |
 | musical director | Ian Finkel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Christopher Chadman |
 | director (staging) | Christopher Chadman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | David Agress |
+| Sound Design | Daryl Bornstein |
 | lighting designer | David Agress |
 | sound designer | Daryl Bornstein |
 
@@ -209,6 +255,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| General Manager | David, Strong, Warner, Inc. |
+| Press Representative | Aperture Public Relations |
+| Producer | Ron Delsener |
 | advertising | LeDonne  Wilner |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
@@ -218,6 +268,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Sam Ellis |
+| Production Stage Manager | Peter Glazer |
 | production manager | Sam Ellis |
 | production stage manager | Peter Glazer |
 
@@ -225,6 +277,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | David Finck |
+| Drums | Martin Fischer |
+| Guitar | Bruce Uchitel |
 | bass | David Finck |
 | drums | Martin Fischer |
 | guitar | Bruce Uchitel |
@@ -233,6 +288,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Johnny Mercer Material Arrangements | Stan Freeman |
+| Production Supervisor | Christopher Chadman |
+| Special Material | Bruce Vilanch |
+| Xylophone | Ian Finkel |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

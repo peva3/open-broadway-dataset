@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-12-27"
-  closing: null
+  closing: "1934-01-13"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1933-12-27"
-      end: null
+      end: "1934-01-13"
       note: null
   pre_broadway:
     flagged: false
@@ -43,6 +43,10 @@ people:
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Cornelia Otis Skinner"
+      person_id: "19808"
+    - department: "direction"
+      role: "Staging"
       name: "Cornelia Otis Skinner"
       person_id: "19808"
   producers: []
@@ -82,7 +86,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -112,12 +115,13 @@ sources:
 | --- | --- |
 | Opened | 1933-12-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-01-13 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -135,6 +139,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -143,6 +151,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Cornelia Otis Skinner |
 | director (staging) | Cornelia Otis Skinner |
 
 ## Design
@@ -165,6 +174,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Cornelia Otis Skinner |
 | playwright | Cornelia Otis Skinner |
 
 ## Box Office
@@ -185,7 +195,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

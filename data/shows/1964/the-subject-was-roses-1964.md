@@ -72,12 +72,62 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Chester Morris"
+      person_id: "17558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martha Scott"
+      person_id: "75159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maureen O'Sullivan"
+      person_id: "77083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Walter McGinn"
+      person_id: "109204"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Timmy Cleary"
+      performer: "Matt Clark"
+      person_id: "76561"
+      covers: null
+      start: null
+      end: null
+    - character: "Nettie Cleary"
+      performer: "Peg Murray"
+      person_id: "88454"
+      covers: null
+      start: null
+      end: null
+    - character: "John Cleary"
+      performer: "Joseph Sullivan"
+      person_id: "60047"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Ulu Grosbard"
+      person_id: "106405"
+    - department: "direction"
+      role: "Director"
       name: "Ulu Grosbard"
       person_id: "106405"
     - department: "design"
@@ -88,16 +138,48 @@ people:
       role: "lighting designer"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Foote"
+      person_id: "24240"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "Producer"
       name: "Edgar Lansbury"
       person_id: "26920"
   crew:
     - role: "stage manager"
       name: "Dustin Hoffman"
       person_id: "25953"
+    - role: "Production Stage Manager"
+      name: "Paul Leaf"
+      person_id: "87777"
+    - role: "Assistant Stage Manager"
+      name: "Matt Clark"
+      person_id: "76561"
+    - role: "Stage Manager"
+      name: "Dustin Hoffman"
+      person_id: "25953"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Marjorie Stapp"
+      person_id: "pbp-marjoriestapp"
+      character: "Nettie Cleary"
+    - role: "Replacement Performer"
+      name: "Dustin Hoffman"
+      person_id: "25953"
+      character: "Timmy Cleary"
 box_office:
   source: null
   first_week: null
@@ -202,10 +284,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -242,6 +323,7 @@ The Subject Was Roses is a Pulitzer Prize-winning 1964 play written by Frank D. 
 | --- | --- |
 | Opened | 1964-05-25 |
 | Previewed from | 1964-05-18 |
+| Previews | unknown |
 | Closed | 1966-05-21 |
 | Performances | 832 |
 | Intermissions | 0 |
@@ -263,12 +345,27 @@ No pre-Broadway engagement recorded.
 | Nettie Cleary | Peg Murray |
 | Timmy Cleary | Martin Sheen |
 | Timmy Cleary | Matt Clark |
+| Unnamed role | Walter McGinn |
+| Unnamed role | Chester Morris |
+| Unnamed role | Martha Scott |
+| Unnamed role | Maureen O'Sullivan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| John Cleary | Joseph Sullivan | Understudy/Swing |
+| Nettie Cleary | Peg Murray | Understudy/Swing |
+| Timmy Cleary | Matt Clark | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Nettie Cleary | Marjorie Stapp | Replacement Performer |
+| Timmy Cleary | Dustin Hoffman | Replacement Performer |
 
 ## Music
 
@@ -278,12 +375,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ulu Grosbard |
 | director | Ulu Grosbard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Foote |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Edgar Lansbury |
 | costume designer | Donald Foote |
 | lighting designer | Jules Fisher |
 
@@ -291,6 +392,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Joseph Beruh |
+| General Press Representative | Max Eisen |
+| Press Assistant | Carl Samrock |
+| Press Representative | Jeanne Gibson Merrick |
+| Producer | Edgar Lansbury |
 | general manager | Joseph Beruh |
 | general press representative | Max Eisen |
 | press assistant | Carl Samrock |
@@ -301,6 +407,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Matt Clark |
+| Production Stage Manager | Paul Leaf |
+| Stage Manager | Dustin Hoffman |
 | stage manager | Dustin Hoffman |
 
 ## Orchestra
@@ -311,6 +420,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank D Gilroy |
 | playwright | Frank D Gilroy |
 | theatre owner / operator | The Shubert Organization |
 
@@ -342,13 +452,13 @@ Timmy Cleary returns home from his service during World War II. While he seems t
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

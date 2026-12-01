@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Policeman"
+      performer: "Frederick De Cordova"
+      person_id: "36901"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +143,26 @@ people:
       role: "director"
       name: "Otto Preminger"
       person_id: "86374"
+    - department: "direction"
+      role: "Director"
+      name: "Otto Preminger"
+      person_id: "86374"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - role: "Producer"
+      name: "Otto Preminger"
+      person_id: "86374"
+    - role: "Producer"
       name: "Laurence Schwab"
       person_id: "65142"
   crew: []
@@ -209,6 +230,7 @@ sources:
 | --- | --- |
 | Opened | 1940-11-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-11-30 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -237,6 +259,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Burnside | Effie Afton |
 | Pedro | Frank Chew |
 | Policeman | Fred De Cordova |
+| Policeman | Frederick De Cordova |
 | Ted Farlow | William Talman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -244,6 +267,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -253,18 +280,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Otto Preminger |
 | director | Otto Preminger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Laurence Schwab, Otto Preminger |
 | producer | Laurence Schwab |
 
 ## Stage Crew
@@ -279,6 +309,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Howard J. Green, Lynn Starling |
 | playwright | Lynn Starling |
 
 ## Box Office

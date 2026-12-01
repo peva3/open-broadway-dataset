@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-02-04"
   opening: "1975-02-06"
   closing: "1975-04-26"
 counts:
-  previews: null
+  previews: 2
   performances: 92
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Elyot Chase; Victor Prynne"
+      performer: "Colin Hamilton"
+      person_id: "19317"
+      covers: null
+      start: null
+      end: null
+    - character: "Amanda Prynne"
+      performer: "Laura Stuart"
+      person_id: "65023"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Nancy Aiello"
+      person_id: "83410"
+      covers: null
+      start: null
+      end: null
+    - character: "Sybil Chase"
+      performer: "Marie Tommon"
+      person_id: "73724"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +118,10 @@ people:
       role: "director"
       name: "John Gielgud"
       person_id: "57551"
+    - department: "direction"
+      role: "Director"
+      name: "John Gielgud"
+      person_id: "100351"
     - department: "design"
       role: "scenic designer"
       name: "Anthony Powell"
@@ -106,6 +134,22 @@ people:
       role: "lighting designer"
       name: "H R Poindexter"
       person_id: "42697"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anthony Powell"
+      person_id: "6241"
+    - department: "design"
+      role: "Costume Design"
+      name: "Germinal Rangal"
+      person_id: "40077"
+    - department: "design"
+      role: "Costume Design"
+      name: "Beatrice Dawson"
+      person_id: "8770"
+    - department: "design"
+      role: "Lighting Design"
+      name: "H R Poindexter"
+      person_id: "42697"
   producers:
     - role: "producer"
       name: "Arthur Cantor"
@@ -113,11 +157,20 @@ people:
     - role: "producer (by arrangement with)"
       name: "Ltd. H.m. Tennent"
       person_id: "42811"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
   crew:
     - role: "production manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "stage manager"
+      name: "Robert Crawley"
+      person_id: "93930"
+    - role: "Production Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
       name: "Robert Crawley"
       person_id: "93930"
   orchestra: []
@@ -166,11 +219,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -207,7 +257,8 @@ After touring the British provinces, the play opened the new Phoenix Theatre in 
 | Field | Value |
 | --- | --- |
 | Opened | 1975-02-06 |
-| Previewed from | — |
+| Previewed from | 1975-02-04 |
+| Previews | 2 |
 | Closed | 1975-04-26 |
 | Performances | 92 |
 | Intermissions | 0 |
@@ -236,7 +287,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amanda Prynne | Laura Stuart | Understudy/Swing |
+| Elyot Chase; Victor Prynne | Colin Hamilton | Understudy/Swing |
+| Louise | Nancy Aiello | Understudy/Swing |
+| Sybil Chase | Marie Tommon | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -246,12 +306,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Gielgud |
 | director | John Gielgud |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Beatrice Dawson, Germinal Rangal |
+| Lighting Design | H R Poindexter |
+| Scenic Design | Anthony Powell |
 | costume designer | Germinal Rangal |
 | lighting designer | H R Poindexter |
 | scenic designer | Anthony Powell |
@@ -260,6 +324,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | C George Willard, Carl Samrock |
+| Producer | Arthur Cantor |
 | press representative | C George Willard |
 | producer | Arthur Cantor |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
@@ -268,6 +334,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Mitchell Erickson |
+| Stage Manager | Robert Crawley |
 | production manager | Mitchell Erickson |
 | stage manager | Robert Crawley |
 
@@ -279,6 +347,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | H.M. Tennent, Ltd. |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 
 ## Box Office
@@ -313,14 +383,12 @@ The next morning Amanda tries to sneak away early but is surprised to find Sibyl
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

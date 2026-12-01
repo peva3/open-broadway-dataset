@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "2005-12-12"
       end: "2005-12-12"
@@ -324,6 +324,251 @@ people:
       start: null
       end: null
       note: null
+    - character: "George Bailey"
+      performer: "Brian Stokes Mitchell"
+      person_id: "12956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Hatch"
+      performer: "Judy Kuhn"
+      person_id: "60797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence"
+      performer: "David Hyde Pierce"
+      person_id: "21872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Henry Potter"
+      performer: "Dominic Chianese"
+      person_id: "23869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet Bick"
+      performer: "Nancy Anderson"
+      person_id: "83412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph; Minister"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Billy"
+      performer: "Chuck Cooper"
+      person_id: "18209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Martini"
+      performer: "Jayne Houdyshell"
+      person_id: "53388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Martini"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Wainwright"
+      performer: "Marc Kudisch"
+      person_id: "72019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milly Bailey"
+      performer: "Phylicia Rashad"
+      person_id: "89991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress of Ceremonies"
+      performer: "Karen Ziemba"
+      person_id: "61855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charleston Contestant; Ensemble"
+      performer: "Meredith Akins"
+      person_id: "78229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy"
+      performer: "Tolan Aman"
+      person_id: "105267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lillian"
+      performer: "Leslie Anderson"
+      person_id: "66641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charleston Contestant; Ensemble"
+      performer: "Nili Bassman"
+      person_id: "84887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Walt"
+      performer: "Harry Bouvy"
+      person_id: "43782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zuzu"
+      performer: "Dylan Jenet Collins"
+      person_id: "26003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Folts"
+      person_id: "8219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charleston Contestant; Ensemble; Ruth Reynolds Bailey"
+      performer: "Jenifer Foote"
+      person_id: "54407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beth"
+      performer: "Molly Gottlieb"
+      person_id: "81536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernie"
+      performer: "Todd Alan Johnson"
+      person_id: "105212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Harriet"
+      performer: "Cecily Kate"
+      person_id: "15681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bank Teller; Charleston Contestant; Ensemble"
+      performer: "Ian Knauer"
+      person_id: "47930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Wainwright; Ensemble"
+      performer: "Kelli Maguire"
+      person_id: "63059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sarah"
+      performer: "Marcy McGuigan"
+      person_id: "72242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Stuart"
+      performer: "David McKeown"
+      person_id: "22053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert; Ensemble"
+      performer: "Matthew Shepard"
+      person_id: "76771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Accountant; Charleston Contestant; Ensemble"
+      performer: "Bret Hanna-Shuford"
+      person_id: "pbp-brethannashuford"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charleston Contestant; Ensemble"
+      performer: "Stacey Sipowicz"
+      person_id: "100749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charleston Contestant; Ensemble"
+      performer: "Todd Michel Smith"
+      person_id: "105244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective; Ensemble"
+      performer: "Danny Vaccaro"
+      person_id: "21215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mr. Hepner"
+      performer: "John Wasiniak"
+      person_id: "58793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charleston Contestant; Ensemble"
+      performer: "Christopher Windom"
+      person_id: "18178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betsy Wolfe"
+      person_id: "10406"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -348,6 +593,14 @@ people:
       role: "lyricist"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jeffrey Saver"
+      person_id: "54344"
     - department: "direction"
       role: "director"
       name: "Carl Andress"
@@ -356,6 +609,22 @@ people:
       role: "choreographer"
       name: "Denis Jones"
       person_id: "22941"
+    - department: "direction"
+      role: "Director of the film <i>It's a Wonderful Life</i>"
+      name: "Frank Capra"
+      person_id: "35280"
+    - department: "direction"
+      role: "Director"
+      name: "Carl Andress"
+      person_id: "14221"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Denis Jones"
+      person_id: "22941"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Peter Gregus"
+      person_id: "89190"
     - department: "design"
       role: "make-up designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -376,15 +645,128 @@ people:
       role: "scenic designer"
       name: "Steven Capone"
       person_id: "101636"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Steven Capone"
+      person_id: "101636"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kirk Bookman"
+      person_id: "63921"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bones Malone"
+      person_id: "12375"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Make Up For Ever"
+      person_id: "pbp-makeupforever"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Steve O'Shea"
+      person_id: "101561"
   producers:
     - role: "producer"
+      name: "Steven Yuhasz"
+      person_id: "101733"
+    - role: "Producer"
+      name: "The Entertainment Community Fund"
+      person_id: "pbp-theentertainmentcommunityfund"
+    - role: "Producer"
+      name: "Tim Pinckney"
+      person_id: "104985"
+    - role: "Producer"
       name: "Steven Yuhasz"
       person_id: "101733"
   crew:
     - role: "production stage manager"
       name: "Lisa Iacucci"
       person_id: "67999"
-  orchestra: []
+    - role: "Production Manager"
+      name: "Patrick Weaver"
+      person_id: "87273"
+    - role: "Production Stage Manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+    - role: "Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+    - role: "Stage Manager"
+      name: "Betsy Ayer"
+      person_id: "10376"
+    - role: "Stage Manager"
+      name: "Andrea Cibelli"
+      person_id: "pbp-andreacibelli"
+    - role: "Stage Manager"
+      name: "Carol A. Sullivan"
+      person_id: "pbp-carolasullivan"
+    - role: "Assistant Stage Manager"
+      name: "Kelly A Martindale"
+      person_id: "63068"
+    - role: "Assistant Stage Manager"
+      name: "Rhonda Picou"
+      person_id: "pbp-rhondapicou"
+  orchestra:
+    - instrument: "Trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "Bass"
+      performer: "Patrick Glynn"
+      person_id: "87182"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anik Oulianine"
+      person_id: "5064"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eileen Folson"
+      person_id: "28750"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Drums"
+      performer: "John Redsecker"
+      person_id: "58415"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Theresa MacDonnell"
+      person_id: "104246"
+      chair: null
+    - instrument: "Keyboard I"
+      performer: "Annbritt duChateau"
+      person_id: "5767"
+      chair: null
+    - instrument: "Keyboard II"
+      performer: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
+      chair: null
+    - instrument: "Percussion"
+      performer: "James Saporito"
+      person_id: "52129"
+      chair: null
+    - instrument: "Reed I: Piccolo, Flute, Clarinet, Soprano Sax, Alto Sax"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Reed II: Piccolo, Flute, Clarinet, Tenor Sax"
+      performer: "Dave Riekenberg"
+      person_id: "21442"
+      chair: null
+    - instrument: "Reed III: Flute, Clarinet, Bass Clarinet, Baritone Sax"
+      performer: "Allen Won"
+      person_id: "3834"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Jon Owens"
+      person_id: "59053"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -420,7 +802,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -443,7 +824,7 @@ sources:
 
 # A Wonderful Life
 
-*Original musical · opened 12 December 2005 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 12 December 2005 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -456,11 +837,12 @@ Based on the 1946 Frank Capra film It's a Wonderful Life starring James Stewart,
 | --- | --- |
 | Opened | 2005-12-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2005-12-12 |
 | Performances | 1 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -471,7 +853,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Accountant; Charleston Contestant; Ensemble | Bret Hanna-Shuford |
+| Bank Teller; Charleston Contestant; Ensemble | Ian Knauer |
+| Bert; Ensemble | Matthew Shepard |
+| Beth | Molly Gottlieb |
+| Charleston Contestant; Ensemble | Stacey Sipowicz |
+| Charleston Contestant; Ensemble | Todd Michel Smith |
+| Charleston Contestant; Ensemble | Christopher Windom |
+| Charleston Contestant; Ensemble | Meredith Akins |
+| Charleston Contestant; Ensemble | Nili Bassman |
+| Charleston Contestant; Ensemble; Ruth Reynolds Bailey | Jenifer Foote |
+| Clarence | David Hyde Pierce |
+| Detective; Ensemble | Danny Vaccaro |
+| Dorothy Wainwright; Ensemble | Kelli Maguire |
 | Ensemble | Beth Blankenship |
+| Ensemble | Betsy Wolfe |
 | Ensemble | Todd Michel Smith |
 | Ensemble | Bill Nolte |
 | Ensemble | Christopher Windom |
@@ -482,14 +878,30 @@ No pre-Broadway engagement recorded.
 | Ensemble | Leslie Anderson |
 | Ensemble | Matthew Shepard |
 | Ensemble | Meredith Akins |
+| Ensemble | Barbara Folts |
 | Ensemble | Nili Bassman |
 | Ensemble | Ryan Dietz |
+| Ensemble; Harriet | Cecily Kate |
+| Ensemble; Lillian | Leslie Anderson |
+| Ensemble; Mr. Hepner | John Wasiniak |
+| Ensemble; Sarah | Marcy McGuigan |
+| Ensemble; Stuart | David McKeown |
+| Ensemble; Walt | Harry Bouvy |
+| Ernie | Todd Alan Johnson |
+| George Bailey | Brian Stokes Mitchell |
 | Harry Bailey | Michael Berresse |
 | Joseph | Philip Bosco |
+| Joseph; Minister | Philip Bosco |
 | Mary Bailey | Judy Kuhn |
+| Mary Hatch | Judy Kuhn |
 | Millie Bailey | Phylicia Rashad |
+| Milly Bailey | Phylicia Rashad |
+| Mistress of Ceremonies | Karen Ziemba |
+| Mr. Henry Potter | Dominic Chianese |
+| Mr. Martini | George S Irving |
 | Mrs. Hatch | Marian Seldes |
 | Mrs. Martini | Jane Houdyshell |
+| Mrs. Martini | Jayne Houdyshell |
 | Performer | Stacey Sipowicz |
 | Performer | Betsy Wolfe |
 | Performer | Todd Alan Johnson |
@@ -511,8 +923,13 @@ No pre-Broadway engagement recorded.
 | Performer | Marcy McGuigan |
 | Performer | Molly Gottlieb |
 | Performer | Barbara Folts |
+| Sam Wainwright | Marc Kudisch |
 | Tom Bailey | Ronn Carroll |
+| Tommy | Tolan Aman |
+| Uncle Billy | Chuck Cooper |
 | Violet | Nancy Anderson |
+| Violet Bick | Nancy Anderson |
+| Zuzu | Dylan Jenet Collins |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -520,10 +937,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Lawrence Yurman |
+| Musical Supervisor | Jeffrey Saver |
 | composer | Joe Raposo |
 | dance music arranger | Jeffrey Saver |
 | lyricist | Sheldon Harnick |
@@ -534,6 +957,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Peter Gregus |
+| Choreographer | Denis Jones |
+| Director | Carl Andress |
+| Director of the film <i>It's a Wonderful Life</i> | Frank Capra |
 | choreographer | Denis Jones |
 | director | Carl Andress |
 
@@ -541,6 +968,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Steve O'Shea |
+| Lighting Design | Kirk Bookman |
+| Make-up Design | Make Up For Ever |
+| Scenic Design | Steven Capone |
+| Sound Design | Bones Malone |
 | lighting designer | Kirk Bookman |
 | make-up designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | poster designer | Frank Verlizzo |
@@ -551,6 +983,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group, Frank Verlizzo, Jeff Matisoff |
+| Casting | Mark Simon |
+| Event Marketing | Adam Jay |
+| Press Representative | Apollo Public Relations, Chuck Mirarchi |
+| Producer | Steven Yuhasz, The Entertainment Community Fund, Tim Pinckney |
 | advertising | Frank Verlizzo |
 | casting | Mark Simon |
 | press representative | Apollo Public Relations |
@@ -560,16 +997,40 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kelly A Martindale, Rhonda Picou |
+| Production Manager | Patrick Weaver |
+| Production Stage Manager | Lisa Iacucci |
+| Stage Manager | Andrea Cibelli, Betsy Ayer, Carol A. Sullivan, Sherry Cohen |
 | production stage manager | Lisa Iacucci |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Patrick Glynn |
+| Cello | Anik Oulianine, Eileen Folson, Mairi Dorman Phaneuf |
+| Drums | John Redsecker |
+| French Horn | Theresa MacDonnell |
+| Keyboard I | Annbritt duChateau |
+| Keyboard II | Danny Percefull |
+| Percussion | James Saporito |
+| Reed I: Piccolo, Flute, Clarinet, Soprano Sax, Alto Sax | Steven Kenyon |
+| Reed II: Piccolo, Flute, Clarinet, Tenor Sax | Dave Riekenberg |
+| Reed III: Flute, Clarinet, Bass Clarinet, Baritone Sax | Allen Won |
+| Trombone | Charles Gordon |
+| Trumpet/Flugelhorn | Don Downs, Jon Owens |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Sheldon Harnick |
+| Costume Coordinator | Meganne George |
+| Lyrics | Sheldon Harnick |
+| Music | Joe Raposo |
+| Music Coordinator | Charles Gordon |
+| Presented through Special Arrangement with | R&amp;H Theatricals |
+| Production Supervisor | Mahlon Kruse |
 | costume coordinator | Meganne George |
 | production supervisor | Mahlon Kruse |
 | source material (based on film) | Frank Capra |
@@ -594,7 +1055,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

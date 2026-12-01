@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-10-12"
   opening: "1961-10-14"
   closing: "1965-03-06"
 counts:
@@ -276,7 +276,188 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "J. Pierrepont Finch"
+      performer: "Robert Morse"
+      person_id: "94569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ron Welsh"
+      person_id: "95707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Darryl Hickman"
+      person_id: "pbp-darrylhickman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.B. Biggley"
+      performer: "Rudy Vallee"
+      person_id: "96831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff De Benning"
+      person_id: "pbp-jeffdebenning"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joy Claussen"
+      person_id: "60438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ralph Purdum"
+      person_id: "91152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lois Leary"
+      person_id: "pbp-loisleary"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michele Lee"
+      person_id: "79383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Suzanne Menke"
+      person_id: "pbp-suzannemenke"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Tackaberry"
+      performer: "David Collyer"
+      person_id: "21630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ovington; Singer"
+      performer: "Lanier Davis"
+      person_id: "64599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenkins; Singer"
+      performer: "Robert Kaliban"
+      person_id: "94325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Krumholtz; Scrubwoman; Singer"
+      performer: "Mara Landi"
+      person_id: "71956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milt Gatch; Toynbee"
+      performer: "Ray Mason"
+      person_id: "91576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Singer"
+      performer: "Bob Murdock"
+      person_id: "12101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peterson; Singer"
+      performer: "Casper Roos"
+      person_id: "15258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scrubwoman; Singer"
+      performer: "Silver Saundors"
+      person_id: "100242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Twimble; Wally Womper"
+      performer: "Sammy Smith"
+      person_id: "98286"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bert Bratt"
+      performer: "David Collyer"
+      person_id: "21630"
+      covers: null
+      start: null
+      end: null
+    - character: "Twimble"
+      performer: "Lanier Davis"
+      person_id: "64599"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosemary Pilkington"
+      performer: "Charlotte Frazier"
+      person_id: "17306"
+      covers: null
+      start: null
+      end: null
+    - character: "Bud Frump; J. Pierrepont Finch"
+      performer: "Robert Kaliban"
+      person_id: "94325"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Jones"
+      performer: "Mara Landi"
+      person_id: "71956"
+      covers: null
+      start: null
+      end: null
+    - character: "Hedy La Rue"
+      performer: "Fairfax Mason"
+      person_id: "33370"
+      covers: null
+      start: null
+      end: null
+    - character: "Wally Womper"
+      performer: "Casper Roos"
+      person_id: "15258"
+      covers: null
+      start: null
+      end: null
+    - character: "Smitty"
+      performer: "Silver Saundors"
+      person_id: "100242"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -296,6 +477,22 @@ people:
       role: "orchestrator"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "music"
+      role: "Musical Director"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Fred Manzella"
+      person_id: "36536"
+    - department: "music"
+      role: "Musical Director"
+      name: "Abba Bogin"
+      person_id: "513"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bob Fosse"
@@ -312,6 +509,18 @@ people:
       role: "46th street theatre managing director"
       name: "Lester Osterman"
       person_id: "66856"
+    - department: "direction"
+      role: "Director"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hugh Lambert"
+      person_id: "47694"
     - department: "design"
       role: "costume designer"
       name: "Robert Fletcher"
@@ -324,6 +533,22 @@ people:
       role: "hair designer"
       name: "Ronnie De Mann"
       person_id: "95855"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Ernest Martin"
@@ -331,6 +556,9 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Frank Productions"
       person_id: "35866"
+    - role: "Producer"
+      name: "Feuer &amp; Martin"
+      person_id: "pbp-feuerampmartin"
   crew:
     - role: "assistant stage manager"
       name: "Darrell Notara"
@@ -347,8 +575,156 @@ people:
     - role: "house manager"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Lawrence Kasha"
+      person_id: "65327"
+    - role: "Assistant Stage Manager"
+      name: "Lanier Davis"
+      person_id: "64599"
+    - role: "Assistant Stage Manager"
+      name: "Stuart Fleming"
+      person_id: "101826"
+    - role: "Second Assistant Stage Manager"
+      name: "Jack Leigh"
+      person_id: "50413"
+    - role: "Production Stage Manager"
+      name: "Herman Madigson"
+      person_id: "46817"
+    - role: "Stage Manager"
+      name: "Jeffrey Longe"
+      person_id: "54323"
+    - role: "Assistant Stage Manager"
+      name: "Darrell Notara"
+      person_id: "21317"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bruce MacKay"
+      person_id: "13213"
+      character: "Bert Bratt"
+    - role: "Replacement Performer"
+      name: "Walter Klavun"
+      person_id: "109157"
+      character: "Bert Bratt; J.B. Biggley"
+    - role: "Replacement Performer"
+      name: "Darrell Notara"
+      person_id: "21317"
+      character: "Bud Frump"
+    - role: "Replacement Performer"
+      name: "Todd Jackson"
+      person_id: "105233"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Don Emmons"
+      person_id: "23955"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Alice Shanahan"
+      person_id: "3460"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Gene Cooper"
+      person_id: "37918"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Iva March"
+      person_id: "49084"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Mickey Gunnersen"
+      person_id: "79484"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Pat Ferrier"
+      person_id: "86791"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Patrick Heim"
+      person_id: "87193"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Ron Stratton"
+      person_id: "95695"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Enid Hart"
+      person_id: "pbp-enidhart"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Felice Camargo"
+      person_id: "pbp-felicecamargo"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Kaarlyn Kitch"
+      person_id: "pbp-kaarlynkitch"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Len Gochman"
+      person_id: "65925"
+      character: "J. Pierrepont Finch"
+    - role: "Replacement Performer"
+      name: "Hal England"
+      person_id: "42882"
+      character: "Jenkins; J. Pierrepont Finch"
+    - role: "Replacement Performer"
+      name: "Ron Welsh"
+      person_id: "95707"
+      character: "Jenkins; Singer; J. Pierrepont Finch"
+    - role: "Replacement Performer"
+      name: "Richard Barclay"
+      person_id: "pbp-richardbarclay"
+      character: "Jenkins; Singer; J. Pierrepont Finch"
+    - role: "Replacement Performer"
+      name: "Lanier Davis"
+      person_id: "64599"
+      character: "Kittridge"
+    - role: "Replacement Performer"
+      name: "Jean Handzlik"
+      person_id: "53581"
+      character: "Miss Jones"
+    - role: "Replacement Performer"
+      name: "Leta Bonynge"
+      person_id: "66881"
+      character: "Miss Jones"
+    - role: "Replacement Performer"
+      name: "Carol Lindsey"
+      person_id: "pbp-carollindsey"
+      character: "Miss Krumholtz; Scrubwoman; Singer; Smitty"
+    - role: "Replacement Performer"
+      name: "Harris Hawkins"
+      person_id: "43650"
+      character: "Policeman; Singer"
+    - role: "Replacement Performer"
+      name: "Alice Evans"
+      person_id: "3250"
+      character: "Scrubwoman; Singer; Miss Jones"
+    - role: "Replacement Performer"
+      name: "Georgia Creighton"
+      person_id: "39701"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Randy Phillips"
+      person_id: "91387"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Renee Gorsey"
+      person_id: "pbp-reneegorsey"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Anne Nathan"
+      person_id: "pbp-annenathan"
+      character: "Singer; Rosemary Pilkington"
+    - role: "Replacement Performer"
+      name: "Nanette Workman"
+      person_id: "pbp-nanetteworkman"
+      character: "Singer; Rosemary Pilkington"
+    - role: "Replacement Performer"
+      name: "Jack Leigh"
+      person_id: "50413"
+      character: "Swing"
 box_office:
   source: null
   first_week: null
@@ -439,7 +815,7 @@ awards:
     result: "won"
     recipient: "Abe Burrows"
     recipient_type: "person"
-    person_id: null
+    person_id: "554"
     productions:
       - "How to Succeed in Business Without Really Trying"
     production_ids:
@@ -498,11 +874,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -541,7 +915,8 @@ A 1995 revival was mounted at the same theatre as the original production (now n
 | Field | Value |
 | --- | --- |
 | Opened | 1961-10-14 |
-| Previewed from | — |
+| Previewed from | 1961-10-12 |
+| Previews | unknown |
 | Closed | 1965-03-06 |
 | Performances | 1,417 |
 | Intermissions | 1 |
@@ -577,10 +952,19 @@ No pre-Broadway engagement recorded.
 | Hedy La Rue | Virginia Martin |
 | J. B. Biggley | Rudy Vallee |
 | J. Pierrepont Finch | Michael Valenti |
+| J. Pierrepont Finch | Robert Morse |
+| J.B. Biggley | Rudy Vallee |
+| Jenkins; Singer | Robert Kaliban |
 | Milt Gatch | Ray Mason |
+| Milt Gatch; Toynbee | Ray Mason |
 | Miss Jones | Ruth Kobart |
+| Miss Krumholtz; Scrubwoman; Singer | Mara Landi |
+| Ovington; Singer | Lanier Davis |
+| Peterson; Singer | Casper Roos |
+| Policeman; Singer | Bob Murdock |
 | Rosemary Pilkington | Bonnie Scott |
 | Scrubwoman | Mara Landi |
+| Scrubwoman; Singer | Silver Saundors |
 | Singer | Silver Saundors |
 | Singer | Bob Murdock |
 | Singer | Casper Roos |
@@ -589,20 +973,78 @@ No pre-Broadway engagement recorded.
 | Singer | Lanier Davis |
 | Singer | Maudeen Sullivan |
 | Singer | Robert Kaliban |
+| Singer; Tackaberry | David Collyer |
 | Smitty | Claudette Sutherland |
 | Tackaberry | David Collyer |
 | Twimble | Sammy Smith |
+| Twimble; Wally Womper | Sammy Smith |
+| Unnamed role | Joy Claussen |
+| Unnamed role | Michele Lee |
+| Unnamed role | Ralph Purdum |
+| Unnamed role | Ron Welsh |
+| Unnamed role | Darryl Hickman |
+| Unnamed role | Jeff De Benning |
+| Unnamed role | Lois Leary |
+| Unnamed role | Suzanne Menke |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bert Bratt | David Collyer | Understudy/Swing |
+| Bud Frump; J. Pierrepont Finch | Robert Kaliban | Understudy/Swing |
+| Hedy La Rue | Fairfax Mason | Understudy/Swing |
+| Miss Jones | Mara Landi | Understudy/Swing |
+| Rosemary Pilkington | Charlotte Frazier | Understudy/Swing |
+| Smitty | Silver Saundors | Understudy/Swing |
+| Twimble | Lanier Davis | Understudy/Swing |
+| Wally Womper | Casper Roos | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bert Bratt | Bruce MacKay | Replacement Performer |
+| Bert Bratt; J.B. Biggley | Walter Klavun | Replacement Performer |
+| Bud Frump | Darrell Notara | Replacement Performer |
+| Dancer | Todd Jackson | Replacement Performer |
+| Dancer | Don Emmons | Replacement Performer |
+| Dancer | Alice Shanahan | Replacement Performer |
+| Dancer | Gene Cooper | Replacement Performer |
+| Dancer | Iva March | Replacement Performer |
+| Dancer | Mickey Gunnersen | Replacement Performer |
+| Dancer | Pat Ferrier | Replacement Performer |
+| Dancer | Patrick Heim | Replacement Performer |
+| Dancer | Ron Stratton | Replacement Performer |
+| Dancer | Enid Hart | Replacement Performer |
+| Dancer | Felice Camargo | Replacement Performer |
+| Dancer | Kaarlyn Kitch | Replacement Performer |
+| J. Pierrepont Finch | Len Gochman | Replacement Performer |
+| Jenkins; J. Pierrepont Finch | Hal England | Replacement Performer |
+| Jenkins; Singer; J. Pierrepont Finch | Ron Welsh | Replacement Performer |
+| Jenkins; Singer; J. Pierrepont Finch | Richard Barclay | Replacement Performer |
+| Kittridge | Lanier Davis | Replacement Performer |
+| Miss Jones | Jean Handzlik | Replacement Performer |
+| Miss Jones | Leta Bonynge | Replacement Performer |
+| Miss Krumholtz; Scrubwoman; Singer; Smitty | Carol Lindsey | Replacement Performer |
+| Policeman; Singer | Harris Hawkins | Replacement Performer |
+| Scrubwoman; Singer; Miss Jones | Alice Evans | Replacement Performer |
+| Singer | Georgia Creighton | Replacement Performer |
+| Singer | Randy Phillips | Replacement Performer |
+| Singer | Renee Gorsey | Replacement Performer |
+| Singer; Rosemary Pilkington | Anne Nathan | Replacement Performer |
+| Singer; Rosemary Pilkington | Nanette Workman | Replacement Performer |
+| Swing | Jack Leigh | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Fred Manzella |
+| Music Orchestrations | Robert Ginzler |
+| Musical Director | Abba Bogin, Elliot Lawrence |
 | associate conductor | Fred Manzella |
 | composer | Frank Loesser |
 | musical director | Elliot Lawrence |
@@ -613,6 +1055,9 @@ No understudies, standbys or swings recorded.
 | Role | Person |
 | --- | --- |
 | 46th street theatre managing director | Lester Osterman |
+| Choreographer | Hugh Lambert |
+| Director | Abe Burrows |
+| Musical Staging | Bob Fosse |
 | assistant to the director | Evelyn Greene |
 | choreographer | Hugh Lambert |
 | choreographer (musical staging) | Bob Fosse |
@@ -621,6 +1066,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Hair Design | Ronald Demann |
+| Lighting Design | Robert Randolph |
+| Scenic Design | Robert Randolph |
 | costume designer | Robert Fletcher |
 | hair designer | Ronnie De Mann |
 | lighting designer | Robert Randolph |
@@ -630,6 +1079,10 @@ No understudies, standbys or swings recorded.
 | Role | Person |
 | --- | --- |
 | 46th street theatre general manager | Richard Horner |
+| Based on the book <i>How To Succeed in Business Without Really Trying</i> | Shepherd Mead |
+| General Manager | Marshall Young |
+| General Press Representative | Merle Debuskey, Seymour Krawitz |
+| Producer | Feuer &amp; Martin |
 | general manager | Marshall Young |
 | general press representative | Seymour Krawitz |
 | producer | Ernest Martin |
@@ -639,6 +1092,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Darrell Notara, Lanier Davis, Stuart Fleming |
+| Production Stage Manager | Herman Madigson, Phil Friedman |
+| Second Assistant Stage Manager | Jack Leigh |
+| Stage Manager | Jeffrey Longe, Lawrence Kasha |
 | assistant stage manager | Darrell Notara |
 | house manager | Leonard Soloway |
 | production stage manager | Herman Madigson |
@@ -653,6 +1110,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Scoring | Elliot Lawrence |
+| Book | Abe Burrows, Jack Weinstock, Willie Gilbert |
+| Dance Captain | Dale Moreda |
+| Head Music Copyist | Scott Fisher |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
+| Orchestra Personnel Manager | Henry Topper |
+| Produced in Association with | Frank Productions, Inc. |
+| Production Supervisor | Phil Friedman |
 | bookwriter | Jack Weinstock |
 | dance captain | Dale Moreda |
 | orchestra personnel manager | Henry Topper |
@@ -698,14 +1164,13 @@ Two days later, Rosemary has been neglected by Finch. She decides to quit, but h
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

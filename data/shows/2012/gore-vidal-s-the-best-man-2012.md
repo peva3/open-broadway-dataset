@@ -13,7 +13,7 @@ dates:
   opening: "2012-04-01"
   closing: "2012-09-09"
 counts:
-  previews: null
+  previews: 31
   performances: 209
   intermissions: 1
 runtime_minutes: null
@@ -121,7 +121,227 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Former President Arthur Hockstader"
+      performer: "James Earl Jones"
+      person_id: "51464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Ashley"
+      person_id: "29488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary William Russell"
+      performer: "John Larroquette"
+      person_id: "57949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cybill Shepherd"
+      person_id: "pbp-cybillshepherd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Angelica Page"
+      person_id: "pbp-angelicapage"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Joseph Cantwell"
+      performer: "Eric McCormack"
+      person_id: "31207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Stamos"
+      person_id: "58592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kristin Davis"
+      person_id: "pbp-kristindavis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheldon Marcus"
+      performer: "Jefferson Mays"
+      person_id: "54255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Blum"
+      person_id: "74587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Lecesne"
+      person_id: "51796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy; Photographer; Delegate; Campaign Worker"
+      performer: "Curtis Billings"
+      person_id: "20125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Pearson; Delegate; Hotel Security"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Brinkley; Mrs. Cantwell"
+      performer: "Donna Hanover"
+      person_id: "24450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Malcolm, The News Commentator"
+      performer: "Sherman Howard"
+      person_id: "99791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellperson; Cameraperson; Delegate"
+      performer: "Olja Hrustic"
+      person_id: "pbp-oljahrustic"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Artinian; Delegate"
+      performer: "Bill Kux"
+      person_id: "11180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mitch Graham; Delegate"
+      performer: "James Lecesne"
+      person_id: "51796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Clyde Carlin"
+      performer: "Dakin Matthews"
+      person_id: "20504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine"
+      performer: "Angelica Page"
+      person_id: "pbp-angelicapage"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howie Annenberg; Delegate"
+      performer: "Fred Parker"
+      person_id: "pbp-fredparker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant to Barbara Brinkley; Cleaning Woman"
+      performer: "Amy Tribbey"
+      person_id: "pbp-amytribbey"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Frank Pearson; Security; Howie Annenberg; Mitch Graham"
+      performer: "Curtis Billings"
+      person_id: "20125"
+      covers: null
+      start: null
+      end: null
+    - character: "Senator Joseph Cantwell; The News Commentator"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Russell; Mrs. Sue-Ellen Gamadge"
+      performer: "Donna Hanover"
+      person_id: "24450"
+      covers: null
+      start: null
+      end: null
+    - character: "Secretary William Russell; Dick Jensen"
+      performer: "Sherman Howard"
+      person_id: "99791"
+      covers: null
+      start: null
+      end: null
+    - character: "Assistant to Barbara Brinkley; Cleaning Woman"
+      performer: "Olja Hrustic"
+      person_id: "pbp-oljahrustic"
+      covers: null
+      start: null
+      end: null
+    - character: "Senator Clyde Carlin; Bellboy; Photographer; Campaign Worker; Bellperson; Cameraperson"
+      performer: "Bill Kux"
+      person_id: "11180"
+      covers: null
+      start: null
+      end: null
+    - character: "Dick Jensen; Sheldon Marcus; Dr. Artinian; Additional Hotel Staff; Reporter"
+      performer: "James Lecesne"
+      person_id: "51796"
+      covers: null
+      start: null
+      end: null
+    - character: "Former President Arthur Hockstader"
+      performer: "Dakin Matthews"
+      person_id: "20504"
+      covers: null
+      start: null
+      end: null
+    - character: "Mabel Cantwell; Alice Russell"
+      performer: "Angelica Page"
+      person_id: "pbp-angelicapage"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Blades; The News Commentator"
+      performer: "Fred Parker"
+      person_id: "pbp-fredparker"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara Brinkley; Mrs. Cantwell; Catherine; Additional Hotel Staff; Reporter; Mabel Cantwell"
+      performer: "Amy Tribbey"
+      person_id: "pbp-amytribbey"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -129,6 +349,14 @@ people:
       role: "director"
       name: "Michael Wilson"
       person_id: "79298"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Wilson"
+      person_id: "79298"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David Alpert"
+      person_id: "pbp-davidalpert"
     - department: "design"
       role: "associate scenic designer"
       name: "Aimee B Dombo"
@@ -149,6 +377,62 @@ people:
       role: "projection designer"
       name: "Peter Nigrini"
       person_id: "89359"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Original Music/Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Projection Design"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Hair Design"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Aimee B Dombo"
+      person_id: "1486"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "C. Andrew Bauer"
+      person_id: "pbp-candrewbauer"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Dan Scully"
+      person_id: "20743"
   producers:
     - role: "associate producer"
       name: "Stephanie Rosenberg"
@@ -156,9 +440,104 @@ people:
     - role: "producer"
       name: "Will Trice"
       person_id: "110056"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "INFINITY Stages"
+      person_id: "pbp-infinitystages"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "Barbara Manocherian"
+      person_id: "pbp-barbaramanocherian"
+    - role: "Producer"
+      name: "Michael Palitz"
+      person_id: "pbp-michaelpalitz"
+    - role: "Producer"
+      name: "The Broadway Consortium"
+      person_id: "pbp-thebroadwayconsortium"
+    - role: "Producer"
+      name: "Ken Mahoney"
+      person_id: "pbp-kenmahoney"
+    - role: "Producer"
+      name: "Kathleen K Johnson"
+      person_id: "62494"
+    - role: "Producer"
+      name: "Andy Sandberg"
+      person_id: "pbp-andysandberg"
+    - role: "Producer"
+      name: "Fifty Church Street Productions"
+      person_id: "pbp-fiftychurchstreetproductions"
+    - role: "Producer"
+      name: "Rick Costello"
+      person_id: "pbp-rickcostello"
+    - role: "Producer"
+      name: "Larry Hirschhorn"
+      person_id: "pbp-larryhirschhorn"
+    - role: "Producer"
+      name: "Bennu Productions"
+      person_id: "pbp-bennuproductions"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Paul Boskind"
+      person_id: "pbp-paulboskind"
+    - role: "Producer"
+      name: "Martian Entertainment"
+      person_id: "pbp-martianentertainment"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Mark S. Golub &amp; David S. Golub"
+      person_id: "pbp-marksgolubampdavidsgolub"
+    - role: "Producer"
+      name: "Cricket Hooper Jiranek"
+      person_id: "pbp-crickethooperjiranek"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Producer"
+      name: "Harold Thau"
+      person_id: "43450"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Associate Producer"
+      name: "Stephanie Rosenberg"
+      person_id: "101165"
+    - role: "Assistant Producer"
+      name: "Michael Crea"
+      person_id: "78554"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Matthew Farrell"
+      person_id: "76688"
+    - role: "Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Stage Manager"
+      name: "Jason Brouillard"
+      person_id: "53109"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Curtis Billings"
+      person_id: "20125"
+      character: "Don Blades; John Malcolm, The News Commentator"
+    - role: "Replacement Performer"
+      name: "Fred Parker"
+      person_id: "pbp-fredparker"
+      character: "Mitch Graham; Frank Pearson; Hotel Staff; Mitch Graham"
 box_office:
   source: null
   first_week: null
@@ -218,13 +597,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -252,6 +628,7 @@ sources:
 | --- | --- |
 | Opened | 2012-04-01 |
 | Previewed from | 2012-03-06 |
+| Previews | 31 |
 | Closed | 2012-09-09 |
 | Performances | 209 |
 | Intermissions | 1 |
@@ -268,24 +645,65 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice Russell | Candice Bergen |
+| Assistant to Barbara Brinkley; Cleaning Woman | Amy Tribbey |
+| Barbara Brinkley; Mrs. Cantwell | Donna Hanover |
+| Bellboy; Photographer; Delegate; Campaign Worker | Curtis Billings |
+| Bellperson; Cameraperson; Delegate | Olja Hrustic |
+| Catherine | Angelica Page |
 | Dick Jensen | Michael McKean |
 | Don Blades | Corey Brill |
 | Dr. Artinian | Bill Kux |
+| Dr. Artinian; Delegate | Bill Kux |
 | Ex-President Arthur Hockstader | James Earl Jones |
+| Former President Arthur Hockstader | James Earl Jones |
+| Frank Pearson; Delegate; Hotel Security | Tony Carlin |
 | Fred Parker | James Lecesne |
+| Howie Annenberg; Delegate | Fred Parker |
+| John Malcolm, The News Commentator | Sherman Howard |
 | Joseph Cantwel | Eric McCormack |
 | Mabel Cantwell | Kerry Butler |
+| Mitch Graham; Delegate | James Lecesne |
 | Mrs. Sue-Ellen Gamadge | Angela Lansbury |
 | Performer | Dakin Matthews |
 | Performer | Donna Hanover |
 | Performer | Jefferson Mays |
 | Performer | John Larroquette |
+| Secretary William Russell | John Larroquette |
+| Senator Clyde Carlin | Dakin Matthews |
+| Senator Joseph Cantwell | Eric McCormack |
+| Sheldon Marcus | Jefferson Mays |
+| Unnamed role | Elizabeth Ashley |
+| Unnamed role | James Lecesne |
+| Unnamed role | John Stamos |
+| Unnamed role | Mark Blum |
+| Unnamed role | Angelica Page |
+| Unnamed role | Cybill Shepherd |
+| Unnamed role | Kristin Davis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Russell; Mrs. Sue-Ellen Gamadge | Donna Hanover | Understudy/Swing |
+| Assistant to Barbara Brinkley; Cleaning Woman | Olja Hrustic | Understudy/Swing |
+| Barbara Brinkley; Mrs. Cantwell; Catherine; Additional Hotel Staff; Reporter; Mabel Cantwell | Amy Tribbey | Understudy/Swing |
+| Dick Jensen; Sheldon Marcus; Dr. Artinian; Additional Hotel Staff; Reporter | James Lecesne | Understudy/Swing |
+| Don Blades; The News Commentator | Fred Parker | Understudy/Swing |
+| Former President Arthur Hockstader | Dakin Matthews | Understudy/Swing |
+| Frank Pearson; Security; Howie Annenberg; Mitch Graham | Curtis Billings | Understudy/Swing |
+| Mabel Cantwell; Alice Russell | Angelica Page | Understudy/Swing |
+| Secretary William Russell; Dick Jensen | Sherman Howard | Understudy/Swing |
+| Senator Clyde Carlin; Bellboy; Photographer; Campaign Worker; Bellperson; Cameraperson | Bill Kux | Understudy/Swing |
+| Senator Joseph Cantwell; The News Commentator | Tony Carlin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Don Blades; John Malcolm, The News Commentator | Curtis Billings | Replacement Performer |
+| Mitch Graham; Frank Pearson; Hotel Staff; Mitch Graham | Fred Parker | Replacement Performer |
 
 ## Music
 
@@ -295,12 +713,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | David Alpert |
+| Director | Michael Wilson |
 | director | Michael Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Projection Designer | Dan Scully |
+| Assistant Scenic Designer | Erica Hemminger |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | John Viesta |
+| Associate Projection Designer | C. Andrew Bauer |
+| Associate Scenic Designer | Aimee B Dombo |
+| Associate Sound Designer | Alex Neumann |
+| Costume Design | Ann Roth |
+| Hair Design | Josh Marquette |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Angelina Avallone |
+| Original Music/Sound Design | John Gromada |
+| Projection Design | Peter Nigrini |
+| Scenic Design | Derek McLane |
 | associate scenic designer | Aimee B Dombo |
 | costume designer | Ann Roth |
 | lighting designer | Kenneth Posner |
@@ -311,13 +745,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Producer | Michael Crea |
+| Associate Producer | Stephanie Rosenberg |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Brig Berney |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Ryan Hallett, Thomas Raynor |
+| Producer | Andy Sandberg, Barbara Manocherian, Bennu Productions, Carl Moellenberg, Cricket Hooper Jiranek, Fifty Church Street Productions, Harold Thau, INFINITY Stages, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Ken Mahoney, Larry Hirschhorn, Mark S. Golub &amp; David S. Golub, Martian Entertainment, Michael Palitz, Patty Baker, Paul Boskind, Rick Costello, Stewart F. Lane/Bonnie Comley, The Broadway Consortium, Universal Theatrical Group, Wendy Federman, Will Trice |
+| Website Design/Online Marketing Strategy | Serino Coyne |
 | associate producer | Stephanie Rosenberg |
 | general manager richards / climan, inc. | Tamar Climan |
 | producer | Will Trice |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Matthew Farrell |
+| Stage Manager | Jason Brouillard, Kenneth J McGee |
 
 ## Orchestra
 
@@ -327,6 +773,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| General Management | RichardsCliman Inc |
+| Playwright | Gore Vidal |
+| Production Photographer | Joan Marcus |
+| Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | playwright | Gore Vidal |
 
 ## Box Office
@@ -354,15 +805,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

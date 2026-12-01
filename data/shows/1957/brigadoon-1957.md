@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1957-04-15"
+      end: "1957-05-04"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Adelphi Theatre"
-        city: "London"
-        start: "1957-04-15"
-        end: "1957-05-04"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -387,6 +387,174 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tommy Albright"
+      performer: "David Atkinson"
+      person_id: "21508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jennie Andrea"
+      person_id: "54430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Atherton"
+      person_id: "93706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert Barnett"
+      person_id: "93740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Patricia Birch"
+      person_id: "86926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Anne Boley"
+      person_id: "pbp-anneboley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Norris Brannstrom"
+      person_id: "85537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jim Brusock"
+      person_id: "55448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Arthur Dilks"
+      person_id: "6954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy Dean; Singer"
+      performer: "John Dorrin"
+      person_id: "57294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Jack Emrek"
+      person_id: "50227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Fishmonger"
+      performer: "Dorothy Etheridge"
+      person_id: "25067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Walter Georgov"
+      person_id: "109074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Julia Gerace"
+      person_id: "60952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Peter Held"
+      person_id: "89215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Rosemary Jourdan"
+      person_id: "96284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jean Maggio"
+      person_id: "53641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Maria Martell"
+      person_id: "73117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Charles McGraw"
+      person_id: "16727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ray Pointer"
+      person_id: "91596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archie Beaton"
+      performer: "Elliot Sullivan"
+      person_id: "90498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mary Thompson"
+      person_id: "76299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mona Tritsch"
+      person_id: "81629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sword Dancer"
+      performer: "Keith Willis"
+      person_id: "63036"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -403,6 +571,14 @@ people:
       role: "associate conductor"
       name: "Samuel Matlovsky"
       person_id: "98388"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julius Rudel"
+      person_id: "61356"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Samuel Matlovsky"
+      person_id: "98388"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -415,12 +591,36 @@ people:
       role: "choreographer (recreation)"
       name: "James Jamieson"
       person_id: "51710"
+    - department: "direction"
+      role: "Director"
+      name: "George Englund"
+      person_id: "pbp-georgeenglund"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "Miss De Mille's Choreography Re-Staged by"
+      name: "James Jamieson"
+      person_id: "51710"
     - department: "design"
       role: "costume designer"
       name: "Paul Du+Pont"
       person_id: "87569"
     - department: "design"
       role: "lighting designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -430,11 +630,20 @@ people:
     - role: "producer (by arrangement with)"
       name: "Lowal Corp"
       person_id: "69687"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew:
     - role: "production stage manager"
       name: "Bernard Gersten"
       person_id: "9601"
     - role: "stage manager"
+      name: "John Maxtone Graham"
+      person_id: "58082"
+    - role: "Production Stage Manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Stage Manager"
       name: "John Maxtone Graham"
       person_id: "58082"
   orchestra: []
@@ -469,7 +678,7 @@ awards:
     result: "nominated"
     recipient: "Oliver Smith"
     recipient_type: "person"
-    person_id: null
+    person_id: "85993"
     productions:
       - "Brigadoon"
       - "Carousel"
@@ -493,18 +702,15 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -525,7 +731,7 @@ sources:
 
 # Brigadoon
 
-*Revival musical · opened 15 April 1957 at the Adelphi Theatre, London*
+*Revival musical · opened 15 April 1957 at the Adelphi Theatre, New York*
 
 ## Summary
 
@@ -538,20 +744,17 @@ The original production opened at the Ziegfeld Theatre on Broadway in 1947 and r
 | --- | --- |
 | Opened | 1957-04-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-05-04 |
 | Performances | 24 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Adelphi Theatre | London | 1957-04-15 | 1957-05-04 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -560,16 +763,28 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Andrew MacLaren | Russell Gaige |
 | Angus McGuffie | Guy Gordon |
 | Archie Beaton | Elliot Sullivan |
+| Archie Beaton | Elliot Sullivan |
 | Bagpiper | Duncan MacGaskill |
 | Charlie Dalrymple | Robert Rounseville |
+| Dancer | Walter Georgov |
 | Dancer | Charles McCraw |
+| Dancer | Charles McGraw |
 | Dancer | Dorothy Etheridge |
 | Dancer | Emmanuel Winston |
 | Dancer | Evelyn Taylor |
 | Dancer | Geralyn Donald |
 | Dancer | Ann Crowell |
 | Dancer | Jeanna Belkin |
+| Dancer | Jim Brusock |
 | Dancer | Anthony Blum |
+| Dancer | Mona Tritsch |
+| Dancer | Patricia Birch |
+| Dancer | Ray Pointer |
+| Dancer | Robert Barnett |
+| Dancer | Rosemary Jourdan |
+| Dancer | Anne Boley |
+| Dancer; Fishmonger | Dorothy Etheridge |
+| Dancer; Sword Dancer | Keith Willis |
 | Ensemble/Other Roles | Walter Georgov |
 | Ensemble/Other Roles | Jack Emrek |
 | Ensemble/Other Roles | Jean Maggio |
@@ -588,6 +803,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble/Other Roles | Robert Barnett |
 | Ensemble/Other Roles | Rosemary Jourdan |
 | Fiona MacLaren | Virginia Oswald |
+| Frank | Jack Emrek |
 | Harry Beaton | Matt Mattox |
 | Jane Ashton | Sloan Simpson |
 | Jean MacLaren | Virginia Bosler |
@@ -595,19 +811,30 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Maggie Anderson | Lidija Franklin |
 | Meg Brockie | Helen Gallagher |
 | Mr. Lundie | John C Becher |
+| Sandy Dean; Singer | John Dorrin |
 | Singer | Stanley Page |
 | Singer | Vincent MacMahon |
 | Singer | William Nahr |
 | Singer | Don Becker |
 | Singer | Dori Davis |
+| Singer | Jean Maggio |
+| Singer | Jennie Andrea |
 | Singer | John Dorrin |
+| Singer | Julia Gerace |
 | Singer | June Buckner |
+| Singer | Arthur Dilks |
+| Singer | Maria Martell |
 | Singer | Marilyn Cooper |
+| Singer | Mary Thompson |
 | Singer | Austin Colyer |
+| Singer | Norris Brannstrom |
 | Singer | Patricia Hall |
+| Singer | Peter Held |
+| Singer | Robert Atherton |
 | Singer | Shelia Mathews |
 | Sword Dancer | Glenn Olson |
 | Sword Dancer | Keith Willis |
+| Tommy Albright | David Atkinson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -615,10 +842,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Samuel Matlovsky |
+| Musical Director | Julius Rudel |
 | associate conductor | Samuel Matlovsky |
 | composer | Frederick Loewe |
 | musical director | Julius Rudel |
@@ -627,6 +860,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Director | George Englund |
+| Miss De Mille's Choreography Re-Staged by | James Jamieson |
 | choreographer | Agnes De Mille |
 | choreographer (recreation) | James Jamieson |
 | director | George H Englund |
@@ -635,6 +871,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | Paul Du+Pont |
 | lighting designer | Peggy Clark |
 
@@ -642,6 +881,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Assistant | Tom Trenkle |
+| Producer | New York City Center Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Lowal Corp |
 
@@ -649,6 +890,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bernard Gersten |
+| Stage Manager | John Maxtone Graham |
 | production stage manager | Bernard Gersten |
 | stage manager | John Maxtone Graham |
 
@@ -660,6 +903,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Alan Jay Lerner |
+| Lyrics | Alan Jay Lerner |
+| Music | Frederick Loewe |
+| Produced by Arrangement with | Lowal Corp |
+| Transferred from | City Center |
 | assistant to miss dalrymple | Alan Green |
 | bookwriter | Alan Jay Lerner |
 
@@ -692,15 +940,13 @@ The group leaves to go to the wedding, which opens with the clans coming in from
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

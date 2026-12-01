@@ -13,8 +13,8 @@ dates:
   opening: "2012-04-05"
   closing: "2013-01-26"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 337
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -268,7 +268,176 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Max von Essen"
+      person_id: "77447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel Torres"
+      person_id: "21079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva"
+      performer: "Elena Roger"
+      person_id: "29255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christina DeCicco"
+      person_id: "17858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perón"
+      performer: "Michael Cerveris"
+      person_id: "78530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva [Alternate]"
+      performer: "Christina DeCicco"
+      person_id: "17858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessica Lea Patty"
+      person_id: "55177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress; Ensemble"
+      performer: "Rachel Potter"
+      person_id: "90864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rebecca Eichenberger"
+      person_id: "91861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child [Alternate]"
+      performer: "Maya Jade Frank"
+      person_id: "pbp-mayajadefrank"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bahiyah Hibah"
+      person_id: "8076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child [Alternate]"
+      performer: "Isabela Moner"
+      person_id: "48954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Aleksandr Ivan Pevec"
+      person_id: "pbp-aleksandrivanpevec"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Wendi Bergamini"
+      person_id: "109679"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jennie Ford"
+      person_id: "54457"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Michaeljon Slinger"
+      person_id: "79322"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Magaldi"
+      performer: "Matt Wall"
+      person_id: "76639"
+      covers: null
+      start: null
+      end: null
+    - character: "Eva"
+      performer: "Laurel Harris"
+      person_id: "65051"
+      covers: null
+      start: null
+      end: null
+    - character: "Eva"
+      performer: "Jessica Lea Patty"
+      person_id: "55177"
+      covers: null
+      start: null
+      end: null
+    - character: "Che"
+      performer: "Max von Essen"
+      person_id: "77447"
+      covers: null
+      start: null
+      end: null
+    - character: "Che"
+      performer: "Daniel Torres"
+      person_id: "21079"
+      covers: null
+      start: null
+      end: null
+    - character: "Perón"
+      performer: "Bradley Dean"
+      person_id: "12611"
+      covers: null
+      start: null
+      end: null
+    - character: "Perón"
+      performer: "Brad Little"
+      person_id: "12575"
+      covers: null
+      start: null
+      end: null
+    - character: "Magaldi"
+      performer: "Constantine Germanacos"
+      person_id: "19630"
+      covers: null
+      start: null
+      end: null
+    - character: "Mistress"
+      performer: "Emily Mechler"
+      person_id: "30748"
+      covers: null
+      start: null
+      end: null
+    - character: "Mistress"
+      performer: "Sydney Morton"
+      person_id: "102561"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -288,6 +457,26 @@ people:
       role: "music supervisory and director"
       name: "Kristen Blodgette"
       person_id: "64130"
+    - department: "music"
+      role: "Conductor"
+      name: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "William Waldrop"
+      person_id: "pbp-williamwaldrop"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Co-Orchestrator"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
     - department: "direction"
       role: "director"
       name: "Michael Grandage"
@@ -296,6 +485,26 @@ people:
       role: "choreographer"
       name: "Rob Ashford"
       person_id: "93578"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Grandage"
+      person_id: "78724"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Seth Sklar Heyn"
+      person_id: "99351"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Chris Bailey"
+      person_id: "pbp-chrisbailey"
+    - department: "direction"
+      role: "Director of World Premiere of <i>Evita</i> in 1978"
+      name: "Harold Prince"
+      person_id: "43400"
     - department: "design"
       role: "scenic and costume designer"
       name: "Christopher Oram"
@@ -316,6 +525,70 @@ people:
       role: "projection designer"
       name: "Zachary Spicer"
       person_id: "112485"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Costume Design"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Projection Design"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Richard Mawbey"
+      person_id: "92966"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Jason Goldsberry"
+      person_id: "pbp-jasongoldsberry"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Barry Doss"
+      person_id: "8525"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Driscoll Otto"
+      person_id: "25845"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Christina Cocchiara"
+      person_id: "pbp-christinacocchiara"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Daniel Vatsky"
+      person_id: "21086"
   producers:
     - role: "producer"
       name: "Adam Zotovich"
@@ -323,9 +596,222 @@ people:
     - role: "producer (thousand stars production)"
       name: "Tony Marion"
       person_id: "105927"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Producer"
+      name: "Scott Sanders"
+      person_id: "99053"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Yasuhiro Kawana"
+      person_id: "112247"
+    - role: "Producer"
+      name: "Allan S. Gordon"
+      person_id: "pbp-allansgordon"
+    - role: "Producer"
+      name: "Adam S. Gordon"
+      person_id: "pbp-adamsgordon"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Jay and Cindy Gutterman"
+      person_id: "pbp-jayandcindygutterman"
+    - role: "Producer"
+      name: "James Fuld Jr."
+      person_id: "51533"
+    - role: "Producer"
+      name: "Cathy Chernoff"
+      person_id: "pbp-cathychernoff"
+    - role: "Producer"
+      name: "Pittsburgh CLO"
+      person_id: "pbp-pittsburghclo"
+    - role: "Producer"
+      name: "Thousand Stars Productions"
+      person_id: "pbp-thousandstarsproductions"
+    - role: "Producer"
+      name: "The Broadway Consortium"
+      person_id: "pbp-thebroadwayconsortium"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Producer"
+      name: "Antonio Marion"
+      person_id: "pbp-antoniomarion"
+    - role: "Producer"
+      name: "Barbara Manocherian"
+      person_id: "pbp-barbaramanocherian"
+    - role: "Producer"
+      name: "Michael A. Alden"
+      person_id: "pbp-michaelaalden"
+    - role: "Producer"
+      name: "Adam Blanshay"
+      person_id: "pbp-adamblanshay"
+    - role: "Producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+    - role: "Producer"
+      name: "Robert Ahrens"
+      person_id: "93677"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Carole L. Haber"
+      person_id: "pbp-carolelhaber"
+    - role: "Producer"
+      name: "Ricardo Hornos"
+      person_id: "pbp-ricardohornos"
+    - role: "Producer"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "Producer"
+      name: "Brian Smith"
+      person_id: "12955"
+    - role: "Producer"
+      name: "Warren and Jålé Trepp"
+      person_id: "pbp-warrenandjaletrepp"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Assistant Stage Manager"
+      name: "Jim Athens"
+      person_id: "pbp-jimathens"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "William Waldrop"
+      person_id: "pbp-williamwaldrop"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jeff Cooper"
+      person_id: "54157"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Drums"
+      performer: "Bill Lanham"
+      person_id: "11183"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Shelagh Abate"
+      person_id: "pbp-shelaghabate"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Michael Aarons"
+      person_id: "78404"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Andy Einhorn"
+      person_id: "4862"
+      chair: null
+    - instrument: "Keyboards/Accordion"
+      performer: "Eddie Monteiro"
+      person_id: "pbp-eddiemonteiro"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dave Roth"
+      person_id: "21444"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Tim Albright"
+      person_id: "104920"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "James de+la+Garza"
+      person_id: "52324"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Alex Holton"
+      person_id: "2497"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Blinn"
+      person_id: "21553"
+      chair: null
+    - instrument: "Violin"
+      performer: "Victor Costanzi"
+      person_id: "107149"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin"
+      performer: "Suzy Perelman"
+      person_id: "102417"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "James Ercole"
+      person_id: "pbp-jamesercole"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Kathleen Nester"
+      person_id: "62537"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Brian Taylor"
+      person_id: "pbp-briantaylor"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ava DeMary"
+      person_id: "7820"
+      character: "Child [Alternate]"
+    - role: "Replacement Performer"
+      name: "Ava Riley Miles"
+      person_id: "7822"
+      character: "Child [Alternate]"
+    - role: "Replacement Performer"
+      name: "Mavis Simpson-Ernst"
+      person_id: "pbp-mavissimpsonernst"
+      character: "Child [Alternate]"
+    - role: "Replacement Performer"
+      name: "J Austin Eyer"
+      person_id: "49265"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Matt Loehr"
+      person_id: "76600"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gabrielle Ruiz"
+      person_id: "pbp-gabrielleruiz"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "John Cudia"
+      person_id: "pbp-johncudia"
+      character: "Ensemble; Perón"
+    - role: "Replacement Performer"
+      name: "Bradley Dean"
+      person_id: "12611"
+      character: "Magaldi"
+    - role: "Replacement Performer"
+      name: "Margot de+la+Barre"
+      person_id: "72900"
+      character: "Mistress"
+    - role: "Replacement Performer"
+      name: "Callie Carter"
+      person_id: "14009"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jason Lee Garrett"
+      person_id: "53149"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-03-18"
@@ -629,12 +1115,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -674,8 +1156,9 @@ This has been followed by a string of professional tours and worldwide productio
 | --- | --- |
 | Opened | 2012-04-05 |
 | Previewed from | 2012-03-12 |
+| Previews | 26 |
 | Closed | 2013-01-26 |
-| Performances | unknown |
+| Performances | 337 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Marquis Theatre, New York |
@@ -691,6 +1174,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Che | Ricky Martin |
 | Child | Isabela Moner |
+| Child [Alternate] | Isabela Moner |
+| Child [Alternate] | Maya Jade Frank |
 | Ensemble | Sydney Morton |
 | Ensemble | Timothy Shew |
 | Ensemble | Wendi Bergamini |
@@ -716,24 +1201,70 @@ No pre-Broadway engagement recorded.
 | Ensemble | Matt Wall |
 | Ensemble | Melanie Field |
 | Ensemble | Michaeljon Slinger |
+| Ensemble | Bahiyah Hibah |
 | Ensemble | Bahiyah Sayyed Gaines |
 | Ensemble | Nick Kenkel |
+| Ensemble | Rebecca Eichenberger |
+| Ensemble | Aleksandr Ivan Pevec |
+| Eva | Elena Roger |
+| Eva [Alternate] | Christina DeCicco |
 | Eva Peron | Elena Roger |
 | Eva Perón | Christina DeCicco |
 | Juan Peron | Michael Cerveris |
 | Magaldi | Max von Essen |
+| Mistress; Ensemble | Rachel Potter |
+| Perón | Michael Cerveris |
 | The Mistress | Rachel Potter |
+| Unnamed role | Christina DeCicco |
+| Unnamed role | Daniel Torres |
+| Unnamed role | Jessica Lea Patty |
+| Unnamed role | Max von Essen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Che | Daniel Torres | Understudy/Swing |
+| Che | Max von Essen | Understudy/Swing |
+| Eva | Jessica Lea Patty | Understudy/Swing |
+| Eva | Laurel Harris | Understudy/Swing |
+| Magaldi | Constantine Germanacos | Understudy/Swing |
+| Mistress | Sydney Morton | Understudy/Swing |
+| Mistress | Emily Mechler | Understudy/Swing |
+| Perón | Brad Little | Understudy/Swing |
+| Perón | Bradley Dean | Understudy/Swing |
+| Swing | Wendi Bergamini | Understudy/Swing |
+| Swing | Jennie Ford | Understudy/Swing |
+| Swing | Michaeljon Slinger | Understudy/Swing |
+| Swing; Magaldi | Matt Wall | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Child [Alternate] | Ava DeMary | Replacement Performer |
+| Child [Alternate] | Ava Riley Miles | Replacement Performer |
+| Child [Alternate] | Mavis Simpson-Ernst | Replacement Performer |
+| Ensemble | J Austin Eyer | Replacement Performer |
+| Ensemble | Matt Loehr | Replacement Performer |
+| Ensemble | Gabrielle Ruiz | Replacement Performer |
+| Ensemble; Perón | John Cudia | Replacement Performer |
+| Magaldi | Bradley Dean | Replacement Performer |
+| Mistress | Margot de+la+Barre | Replacement Performer |
+| Swing | Callie Carter | Replacement Performer |
+| Swing | Jason Lee Garrett | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | William Waldrop |
+| Co-Orchestrator | David Cullen |
+| Conductor | Kristen Allen Blodgette |
+| Music Supervisor | Kristen Allen Blodgette |
+| Orchestrations | Andrew Lloyd+Webber |
 | composer | Andrew Lloyd+Webber |
 | dance arranger | David Chase |
 | music supervisory and director | Kristen Blodgette |
@@ -743,6 +1274,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Chris Bailey |
+| Associate Director | Seth Sklar Heyn |
+| Choreographer | Rob Ashford |
+| Director | Michael Grandage |
+| Director of World Premiere of <i>Evita</i> in 1978 | Harold Prince |
 | choreographer | Rob Ashford |
 | director | Michael Grandage |
 
@@ -750,6 +1286,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Christina Cocchiara, Robert J Martin |
+| Assistant Lighting Designer | Kristina Kloss |
+| Assistant Projection Designer | Daniel Vatsky |
+| Associate Costume Designer | Barry Doss |
+| Associate Lighting Designer | Daniel L. Walker |
+| Associate Projection Designer | Driscoll Otto |
+| Associate Scenic Designer | Bryan Johnson |
+| Associate Sound Designer | Tony Smolenski IV |
+| Costume Design | Christopher Oram |
+| Lighting Design | Neil Austin |
+| Makeup Design | Jason Goldsberry |
+| Projection Design | Zachary Borovay |
+| Scenic Design | Christopher Oram |
+| Sound Design | Mick Potter |
+| Wig and Hair Design | Richard Mawbey |
 | lighting designer | Neil Austin |
 | projection designer | Zachary Spicer |
 | scenic and costume designer | Christopher Oram |
@@ -760,22 +1311,65 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Lee Poulin |
+| Associate Company Manager | Kate Egan |
+| Casting | Telsey + Company |
+| Company Manager | Kate Egan, Nathan Gehan |
+| General Press Representative | The Hartman Group |
+| Marketing Services | Anne Rippey, Type A Marketing |
+| Press Representative | Leslie Papa, Michael Hartman, Whitney Holden Gore |
+| Producer | Adam Blanshay, Adam S. Gordon, Adam Zotovich, Allan S. Gordon, Antonio Marion, Barbara Manocherian, Brian Smith, Carl Moellenberg, Carol R Fineman, Carole L. Haber, Cathy Chernoff, Hal Luftig, James Fuld Jr., James L Nederlander, Jay and Cindy Gutterman, Michael A. Alden, Pittsburgh CLO, Ricardo Hornos, Robert Ahrens, Roy Furman, Scott Sanders, Stephanie P McClelland, Terry Allen Kramer, The Broadway Consortium, Thousand Stars Productions, Warren and Jålé Trepp, Wendy Federman, Yasuhiro Kawana |
+| Website & Online Marketing | SpotCo |
 | general manager | Joe Christopher |
 | producer | Adam Zotovich |
 | producer (thousand stars production) | Tony Marion |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jim Athens |
+| Production Stage Manager | Michael J Passaro |
+| Stage Manager | Pat Sosnow |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Jeff Cooper |
+| Cello | Mairi Dorman Phaneuf |
+| Drums | Bill Lanham |
+| French Horn | Shelagh Abate |
+| Guitar | Michael Aarons |
+| Keyboards | Andy Einhorn, Brian Taylor, William Waldrop |
+| Keyboards/Accordion | Eddie Monteiro |
+| Percussion | Dave Roth |
+| Trombone | Tim Albright |
+| Trumpet | Alex Holton, James de+la+Garza |
+| Viola | David Blinn |
+| Violin | Katherine Livolsi-Landau, Suzy Perelman, Victor Costanzi |
+| Woodwinds | James Ercole, Kathleen Nester |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Matt Wall |
+| Book | Tim Rice |
+| Dance Arrangements | David Chase |
+| Dance Captain | Jennie Ford |
+| General Management | Bespoke Theatricals |
+| Licensor | LW Entertainment |
+| Lyrics | Tim Rice |
+| Music | Andrew Lloyd+Webber |
+| Music Coordinator | David Lai |
+| Music Copyist | Rob Meffe |
+| Originally Produced by | André Ptaszynski |
+| Originally Produced by André Ptaszynski for | LW Entertainment |
+| Production Photographer | Richard Termine |
+| Synthesizer Programmer | Stuart Andrews |
+| Technical Supervisor | Christopher C Smith |
 | bookwriter | Tim Rice |
 
 ## Box Office
@@ -826,13 +1420,8 @@ Eva appears at a church to take the sacrament in front of her adoring supporters
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

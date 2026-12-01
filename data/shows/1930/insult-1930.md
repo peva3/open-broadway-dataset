@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-09-15"
-  closing: null
+  closing: "1930-10-04"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1930-09-15"
-      end: null
+      end: "1930-10-04"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sidin; A Messenger"
+      performer: "Ali Taieb Boucari"
+      person_id: "3112"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +115,15 @@ people:
       role: "director"
       name: "DA Clarke Smith"
       person_id: "20383"
+    - department: "direction"
+      role: "Director"
+      name: "DA Clarke Smith"
+      person_id: "20383"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -148,7 +162,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +191,13 @@ sources:
 | --- | --- |
 | Opened | 1930-09-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-10-04 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -203,12 +217,17 @@ No pre-Broadway engagement recorded.
 | Major De Weert | DA Clarke Smith |
 | Sarbini | HH McCollum |
 | Sidin | Ali Taieb Boucari |
+| Sidin; A Messenger | Ali Taieb Boucari |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,6 +237,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | DA Clarke Smith |
 | director | DA Clarke Smith |
 
 ## Design
@@ -228,6 +248,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -242,6 +263,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material, From the Dutch | Jan Fabricius |
+| Writer | Harry Tighe, J. E. Harold Terry |
 | playwright | Harry Tighe |
 
 ## Box Office
@@ -262,7 +285,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

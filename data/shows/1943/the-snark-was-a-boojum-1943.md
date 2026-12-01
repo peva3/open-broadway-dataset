@@ -135,12 +135,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Vivian"
+      performer: "Phyllis Jenkins"
+      person_id: "pbp-phyllisjenkins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elwood"
+      performer: "Dick Van Patten"
+      person_id: "23535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daybreak"
+      performer: "Harold Waldridge"
+      person_id: "43466"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Alexander Kirkland"
+      person_id: "2649"
+    - department: "direction"
+      role: "Staging"
       name: "Alexander Kirkland"
       person_id: "2649"
     - department: "design"
@@ -151,11 +176,25 @@ people:
       role: "costume designer"
       name: "Michael Paul"
       person_id: "79054"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Paul"
+      person_id: "79054"
   producers:
     - role: "producer"
       name: "Alexander Yokel"
       person_id: "2729"
     - role: "producer (in association with)"
+      name: "Jay Faggen"
+      person_id: "53268"
+    - role: "Producer"
+      name: "Alexander Yokel"
+      person_id: "2729"
+    - role: "Associated Producer"
       name: "Jay Faggen"
       person_id: "53268"
   crew: []
@@ -223,6 +262,7 @@ sources:
 | --- | --- |
 | Opened | 1943-09-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-09-04 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -239,8 +279,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aunt Adeline | Ann Dere |
+| Daybreak | Harold Waldridge |
 | Daybreak | Harold Waldrige |
 | Doctor Mortice | Frank Wilcox |
+| Elwood | Dick Van Patten |
 | Elwood | Dickie Van Patten |
 | Henry | Fleming Ward |
 | Martin | Mervyn Nelson |
@@ -252,6 +294,7 @@ No pre-Broadway engagement recorded.
 | Sandy Gate | Jane Huszagh |
 | Sidney | Ben Lackland |
 | Vivian | Phyllis Adams |
+| Vivian | Phyllis Jenkins |
 | Ward McKay | Francis Compton |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -259,6 +302,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -268,12 +315,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alexander Kirkland |
 | director (staging) | Alexander Kirkland |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Paul |
+| Scenic Design | Frederick Fox |
 | costume designer | Michael Paul |
 | scenic designer | Frederick Fox |
 
@@ -281,6 +331,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Jay Faggen |
+| Producer | Alexander Yokel |
 | producer | Alexander Yokel |
 | producer (in association with) | Jay Faggen |
 
@@ -296,6 +348,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Richard Shattuck |
+| Writer | Owen Davis |
 | playwright | Owen Davis |
 
 ## Box Office

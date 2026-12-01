@@ -13,7 +13,7 @@ dates:
   opening: "2011-10-09"
   closing: "2011-11-27"
 counts:
-  previews: null
+  previews: 35
   performances: 57
   intermissions: 1
 runtime_minutes: null
@@ -100,7 +100,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Voice of Radio Announcer"
+      performer: "John Hickok"
+      person_id: "57719"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mark Herries; Sven Johnson"
+      performer: "John Hickok"
+      person_id: "57719"
+      covers: null
+      start: null
+      end: null
+    - character: "Basil Anthony; David Beeston"
+      performer: "Vayu O'Donnell"
+      person_id: "106766"
+      covers: null
+      start: null
+      end: null
+    - character: "Carol Penn; Countess Antonescu"
+      performer: "Allison Jean White"
+      person_id: "3869"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -124,6 +149,50 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Maria Aitken"
+      person_id: "73049"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "GD Kimble"
+      person_id: "37403"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "Derek McLane"
@@ -168,7 +237,50 @@ people:
       role: "associate scenic designer"
       name: "Shoko Kambara"
       person_id: "99984"
-  producers: []
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Peter Bragg"
+      person_id: "pbp-peterbragg"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Matthew Walsh"
+      person_id: "pbp-matthewwalsh"
+  producers:
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -179,6 +291,12 @@ people:
     - role: "production stage manager"
       name: "Nevin Hedley"
       person_id: "84482"
+    - role: "Production Stage Manager"
+      name: "Nevin Hedley"
+      person_id: "84482"
+    - role: "Stage Manager"
+      name: "Bryce McDonald"
+      person_id: "13334"
   orchestra: []
   replacements: []
 box_office:
@@ -284,10 +402,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -326,6 +442,7 @@ Man and Boy is a play by Terence Rattigan. It was first performed at The Queen's
 | --- | --- |
 | Opened | 2011-10-09 |
 | Previewed from | 2011-09-09 |
+| Previews | 35 |
 | Closed | 2011-11-27 |
 | Performances | 57 |
 | Intermissions | 1 |
@@ -351,12 +468,21 @@ No pre-Broadway engagement recorded.
 | Mark Herries | Zach Grenier |
 | Mark Herries | John Hickok |
 | Sven Johnson | Michael Siberry |
+| Voice of Radio Announcer | John Hickok |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Basil Anthony; David Beeston | Vayu O'Donnell | Understudy/Swing |
+| Carol Penn; Countess Antonescu | Allison Jean White | Understudy/Swing |
+| Mark Herries; Sven Johnson | John Hickok | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -366,6 +492,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | GD Kimble |
+| Director | Maria Aitken |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Associate Managing Director | Greg Backstrom |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | GD Kimble |
 | director | Maria Aitken |
 | roundabout associate artistic director | Scott Ellis |
@@ -376,6 +513,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Peter Bragg |
+| Assistant Scenic Designer | Erica Hemminger |
+| Assistant Sound Designer | Matthew Walsh |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Scenic Designer | Shoko Kambara |
+| Costume Design | Martin Pakledinaz |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Kevin Adams |
+| Make-Up Design | Joe Dulude II |
+| Sound Design | John Gromada |
 | assistant lighting designer | Pete Bragg |
 | assistant scenic designer | Erica Hemminger |
 | assistant sound designer | Mathew Walsh |
@@ -392,6 +539,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Jim Carnahan, Kate Boka |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Inc. Spotco |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Carly DiFulvio |
@@ -404,6 +560,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Nevin Hedley |
+| Stage Manager | Bryce McDonald |
 | production manager | Aurora Productions |
 | production stage manager | Nevin Hedley |
 | stage manager | Bryce McDonald |
@@ -416,6 +574,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Original Music | John Gromada |
+| Photographer | Joan Marcus |
+| Playwright | Terence Rattigan |
+| Production Management | Aurora Productions |
+| Production Prop Coordinator | Peter Sarafin |
+| Set Design | Derek McLane |
 | dialect coach | Stephen Gabis |
 | playwright | Terence Rattigan |
 | production photographer | Joan Marcus |
@@ -458,12 +623,9 @@ The play is a study of a ruthless, sociopathic businessman: his inability to lov
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

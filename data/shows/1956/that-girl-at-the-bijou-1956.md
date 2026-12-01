@@ -49,8 +49,23 @@ people:
       role: "choreographer"
       name: "Iva Kitchell"
       person_id: "49083"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Iva Kitchell"
+      person_id: "49083"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Perlowin"
+      person_id: "38015"
+    - department: "design"
+      role: "Costume Design"
+      name: "Iva Kitchell"
+      person_id: "49083"
   producers:
     - role: "producer"
+      name: "Luben Vichey"
+      person_id: "69725"
+    - role: "Producer"
       name: "Luben Vichey"
       person_id: "69725"
   crew: []
@@ -118,6 +133,7 @@ sources:
 | --- | --- |
 | Opened | 1956-11-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-11-18 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -141,6 +157,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,17 +169,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Iva Kitchell |
+| Director | Gene Perlowin |
 | choreographer | Iva Kitchell |
 | director | Gene Perlowin |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Iva Kitchell |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Gerald Goode |
+| Producer | Luben Vichey |
 | producer | Luben Vichey |
 
 ## Stage Crew
@@ -174,6 +200,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Iva Kitchell |
+| Featured songs | Harvey Brown |
+| Pianist | Harvey Brown |
 | bookwriter | Iva Kitchell |
 
 ## Box Office

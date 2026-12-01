@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-12"
-  closing: null
+  closing: "1929-12-01"
 counts:
   previews: null
   performances: 31
@@ -22,7 +22,7 @@ venues:
     - name: "Sam H. Harris Theatre"
       city: "New York"
       start: "1929-11-12"
-      end: null
+      end: "1929-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -129,10 +129,20 @@ people:
       role: "director"
       name: "Hugh Stange"
       person_id: "47738"
+    - department: "direction"
+      role: "Director"
+      name: "Hugh Stanislaus Stange"
+      person_id: "47739"
   producers:
     - role: "producer"
       name: "Harry L Cort"
       person_id: "44141"
+    - role: "Producer"
+      name: "Harry L Cort"
+      person_id: "44141"
+    - role: "Producer"
+      name: "Charles H Abramson"
+      person_id: "16383"
   crew: []
   orchestra: []
   replacements: []
@@ -169,7 +179,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -199,12 +208,13 @@ sources:
 | --- | --- |
 | Opened | 1929-11-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-12-01 |
 | Performances | 31 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Sam H. Harris Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,6 +244,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,6 +256,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hugh Stanislaus Stange |
 | director | Hugh Stange |
 
 ## Design
@@ -252,6 +267,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles H Abramson, Harry L Cort |
 | producer | Harry L Cort |
 
 ## Stage Crew
@@ -266,6 +282,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hugh Stanislaus Stange |
 | playwright | Hugh Stanislaus Stange |
 
 ## Box Office
@@ -286,7 +303,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

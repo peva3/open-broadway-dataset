@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-12-13"
-  closing: null
+  closing: "1937-12-31"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1937-12-13"
-      end: null
+      end: "1937-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -132,6 +132,9 @@ people:
     - role: "producer"
       name: "The Abbey Theatre"
       person_id: "103659"
+    - role: "Producer"
+      name: "The Abbey Theatre of Dublin"
+      person_id: "pbp-theabbeytheatreofdublin"
   crew: []
   orchestra: []
   replacements: []
@@ -167,7 +170,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -205,12 +207,13 @@ Drama at Inish is a comic play by the Irish writer Lennox Robinson which was fir
 | --- | --- |
 | Opened | 1937-12-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-12-31 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -240,6 +243,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -256,6 +263,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Abbey Theatre of Dublin |
 | producer | The Abbey Theatre |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -271,6 +279,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Messrs Shubert |
+| Writer | Lennox Robinson |
 | playwright | Lennox Robinson |
 
 ## Box Office
@@ -293,7 +303,6 @@ The series of strange occurrences climaxes in the local TD voting against the go
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

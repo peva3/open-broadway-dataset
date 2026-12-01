@@ -94,8 +94,16 @@ people:
       role: "conductor"
       name: "Herbert Grossman"
       person_id: "46616"
+    - department: "music"
+      role: "Conductor"
+      name: "Herbert Grossman"
+      person_id: "46616"
     - department: "direction"
       role: "director (staging)"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "direction"
+      role: "Staging"
       name: "Gian Carlo Menotti"
       person_id: "40410"
     - department: "design"
@@ -110,6 +118,18 @@ people:
       role: "scenic designer"
       name: "Rouben Ter Arutunian"
       person_id: "96433"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer (in association with)"
       name: "Byron Goldman"
@@ -117,10 +137,22 @@ people:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "National Broadcasting Co."
+      person_id: "pbp-nationalbroadcastingco"
   crew:
     - role: "stage manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "Production Stage Manager"
+      name: "Richard Evans"
+      person_id: "92697"
+    - role: "Stage Manager"
+      name: "Tom Brennan"
+      person_id: "105308"
   orchestra: []
   replacements: []
 box_office:
@@ -193,6 +225,7 @@ Its first performance was at the International Exposition Pavilion Theater at Ex
 | --- | --- |
 | Opened | 1958-11-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-11-08 |
 | Performances | 5 |
 | Intermissions | 1 |
@@ -223,22 +256,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Herbert Grossman |
 | conductor | Herbert Grossman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Gian Carlo Menotti |
 | director (staging) | Gian Carlo Menotti |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Charles Elson |
+| Scenic Design | Rouben Ter Arutunian |
 | costume designer | Helene Pons |
 | lighting designer | Charles Elson |
 | scenic designer | Rouben Ter Arutunian |
@@ -247,6 +289,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Arthur Klein |
+| General Manager | Jack Schlissel |
+| Press Representative | David Powers, Harvey B Sabinson |
+| Producer | David Merrick, National Broadcasting Co. |
 | company manager | Arthur Klein |
 | general manager | Jack Schlissel |
 | press representative | Harvey B Sabinson |
@@ -257,6 +303,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Evans |
+| Stage Manager | Tom Brennan |
 | stage manager | Richard Evans |
 
 ## Orchestra
@@ -267,6 +315,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Gian Carlo Menotti |
+| Lyrics | Gian Carlo Menotti |
+| Music | Gian Carlo Menotti |
+| Produced In Association With | Byron Goldman |
+| Production Coordinator | Louis B Ames |
+| Production Supervisor | Samuel Chotzinoff |
 | bookwriter | Gian Carlo Menotti |
 | production coordinator | Louis B Ames |
 

@@ -13,7 +13,7 @@ dates:
   opening: "1992-04-02"
   closing: "1992-05-10"
 counts:
-  previews: null
+  previews: 26
   performances: 45
   intermissions: 0
 runtime_minutes: null
@@ -346,6 +346,7 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | --- | --- |
 | Opened | 1992-04-02 |
 | Previewed from | — |
+| Previews | 26 |
 | Closed | 1992-05-10 |
 | Performances | 45 |
 | Intermissions | 0 |
@@ -388,6 +389,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

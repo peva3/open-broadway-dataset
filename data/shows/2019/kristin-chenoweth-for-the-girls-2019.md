@@ -14,7 +14,7 @@ dates:
   closing: "2019-11-17"
 counts:
   previews: null
-  performances: 0
+  performances: 8
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -37,6 +37,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Vocalist"
+      performer: "Crystal Monee Hall"
+      person_id: "pbp-crystalmoneehall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocalist"
+      performer: "Marissa Rosen"
+      person_id: "pbp-marissarosen"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -45,13 +59,107 @@ people:
       role: "musical director"
       name: "Mary Mitchell Campbell"
       person_id: "76121"
+    - department: "music"
+      role: "Musical Director"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Benedict Braxton-Smith"
+      person_id: "pbp-benedictbraxtonsmith"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Benedict Braxton-Smith"
+      person_id: "pbp-benedictbraxtonsmith"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Cam Moncur"
+      person_id: "pbp-cammoncur"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ben Krauss"
+      person_id: "pbp-benkrauss"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Mark Galinovsky"
+      person_id: "pbp-markgalinovsky"
+    - department: "music"
+      role: "Assistant Music Director"
+      name: "Mark Galinovsky"
+      person_id: "pbp-markgalinovsky"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Nicholas Connors"
+      person_id: "pbp-nicholasconnors"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Nicholas Connors"
+      person_id: "pbp-nicholasconnors"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Alan Broadbent"
+      person_id: "pbp-alanbroadbent"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bobby Brader"
+      person_id: "pbp-bobbybrader"
     - department: "direction"
       role: "director"
       name: "Richard Jay Alexander"
       person_id: "92855"
-  producers: []
-  crew: []
-  orchestra: []
+    - department: "direction"
+      role: "Director"
+      name: "Richard Jay Alexander"
+      person_id: "92855"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Tyler Hanes"
+      person_id: "106344"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Matt Berman"
+      person_id: "76551"
+    - department: "design"
+      role: "Sound Design"
+      name: "Matt Berman"
+      person_id: "76551"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bob Hanlon"
+      person_id: "pbp-bobhanlon"
+  producers:
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Rocky Noel"
+      person_id: "pbp-rockynoel"
+  orchestra:
+    - instrument: "Guitar/Violin"
+      performer: "Elana Arian"
+      person_id: "pbp-elanaarian"
+      chair: null
+    - instrument: "Cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+    - instrument: "Bass"
+      performer: "Brian Hamm"
+      person_id: "12865"
+      chair: null
+    - instrument: "Violin"
+      performer: "Justin Smith"
+      person_id: "61600"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dena Tauriello"
+      person_id: "pbp-denatauriello"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -89,9 +197,8 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -128,8 +235,9 @@ Kristin Chenoweth: For the Girls is the second musical revue-style concert writt
 | --- | --- |
 | Opened | 2019-11-08 |
 | Previewed from | 2019-11-08 |
+| Previews | unknown |
 | Closed | 2019-11-17 |
-| Performances | unknown |
+| Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Nederlander Theatre, New York |
@@ -144,6 +252,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Kristin Chenoweth |
+| Vocalist | Crystal Monee Hall |
+| Vocalist | Marissa Rosen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -151,37 +261,64 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Music Director | Mark Galinovsky |
+| Associate Music Director | Benedict Braxton-Smith, Nicholas Connors |
+| Musical Director | Mary Mitchell Campbell |
+| Orchestrations | Alan Broadbent, Ben Krauss, Benedict Braxton-Smith, Bobby Brader, Cam Moncur, Mark Galinovsky, Mary Mitchell Campbell, Nicholas Connors |
 | musical director | Mary Mitchell Campbell |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Jay Alexander |
+| Musical Staging | Tyler Hanes |
 | director | Richard Jay Alexander |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Design | Matt Berman |
+| Sound Design | Bob Hanlon, Matt Berman |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | SpotCo |
+| General Manager | Chris Aniello, Live Wire Theatrical, Robert Ahrens |
+| Producer | James L Nederlander |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Rocky Noel |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Brian Hamm |
+| Cello | Stephanie Cummins |
+| Drums | Dena Tauriello |
+| Guitar/Violin | Elana Arian |
+| Violin | Justin Smith |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Management | Juniper Street Productions |
 
 ## Box Office
 
@@ -214,9 +351,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

@@ -13,7 +13,7 @@ dates:
   opening: "1964-01-02"
   closing: "1964-04-04"
 counts:
-  previews: null
+  previews: 2
   performances: 108
   intermissions: 0
 runtime_minutes: null
@@ -121,7 +121,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Tarver"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Alice; Roxane"
+      performer: "Bibi Besch"
+      person_id: "10999"
+      covers: null
+      start: null
+      end: null
+    - character: "She"
+      performer: "Brook Byron"
+      person_id: "13062"
+      covers: null
+      start: null
+      end: null
+    - character: "Red Gus Risko"
+      performer: "Joseph Maher"
+      person_id: "59807"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver; Tarver"
+      performer: "Roy Scheider"
+      person_id: "96626"
+      covers: null
+      start: null
+      end: null
+    - character: "Bent; Sir Gregory"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -131,6 +168,10 @@ people:
       person_id: "5355"
     - department: "direction"
       role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
     - department: "design"
@@ -145,6 +186,14 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "assistant to the producer"
       name: "Martha Wadsworth"
@@ -155,11 +204,26 @@ people:
     - role: "associate producer"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Associate Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+    - role: "Associate Producer"
+      name: "Victor Samrock"
+      person_id: "107230"
   crew:
     - role: "production stage manager"
       name: "Bill Ross"
       person_id: "11259"
     - role: "stage manager"
+      name: "Julian Barry"
+      person_id: "61052"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
       name: "Julian Barry"
       person_id: "61052"
   orchestra: []
@@ -193,11 +257,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -233,6 +295,7 @@ It was based on a play by Enid Bagnold. This was presented on Broadway in 1965 w
 | --- | --- |
 | Opened | 1964-01-02 |
 | Previewed from | — |
+| Previews | 2 |
 | Closed | 1964-04-04 |
 | Performances | 108 |
 | Intermissions | 0 |
@@ -261,12 +324,23 @@ No pre-Broadway engagement recorded.
 | She | Margaret Leighton |
 | Sir Gregory | John Williams |
 | Tarver | Douglas Watson |
+| Tarver | Douglass Watson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice; Roxane | Bibi Besch | Understudy/Swing |
+| Bent; Sir Gregory | Guy Spaull | Understudy/Swing |
+| Oliver; Tarver | Roy Scheider | Understudy/Swing |
+| Red Gus Risko | Joseph Maher | Understudy/Swing |
+| She | Brook Byron | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -276,6 +350,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | assistant to the director | Ann McIntosh |
 | director | Joseph Anthony |
 
@@ -283,6 +358,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -291,6 +368,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Lyn Austin, Victor Samrock |
+| Casting | Terry Fay |
+| Company Manager | James Awe |
+| General Press Representative | Samuel Lurie |
+| Press Assistant | Stanley F Kamkinsky |
+| Press Representative | Judith S Davidson, Ruth Cage |
+| Producer | Roger L Stevens |
 | assistant to the producer | Martha Wadsworth |
 | associate producer | Victor Samrock |
 | casting | Terry Fay |
@@ -304,6 +388,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Julian Barry |
 | production stage manager | Bill Ross |
 | stage manager | Julian Barry |
 
@@ -315,6 +401,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant | Ann McIntosh |
+| Production Assistant to Miss Rosenthal | Anne Sullivan |
+| Writer | Enid Bagnold |
 | assistant to mr. smith | Jack Brown |
 | playwright | Enid Bagnold |
 | theatre owner / operator | The Shubert Organization |
@@ -338,14 +427,13 @@ A 70 year old actress has retired from the stage but not life.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -247,16 +247,49 @@ people:
       start: null
       end: null
       note: null
+    - character: "Stag"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maurice"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman Gray"
+      performer: "Robert F Simon"
+      person_id: "94080"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
     - department: "design"
       role: "costume designer"
+      name: "Millia Davenport"
+      person_id: "79970"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
       name: "Millia Davenport"
       person_id: "79970"
   producers:
@@ -266,6 +299,15 @@ people:
     - role: "producer"
       name: "Elia Kazan"
       person_id: "29305"
+    - role: "Producer"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - role: "Producer"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew: []
   orchestra: []
   replacements: []
@@ -339,6 +381,7 @@ From the May 1, 2007 issue of Slate Magazine, Troy Patterson notes in a review o
 | --- | --- |
 | Opened | 1946-02-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-03-09 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -369,15 +412,18 @@ No pre-Broadway engagement recorded.
 | Man With a Pail | Lou Gilbert |
 | Matt | Louis A Florence |
 | Maurice | Kevin McCarthy |
+| Maurice | Kevin Mccarthy |
 | Mildred | June March |
 | Min | June Walker |
 | Mort | Richard Waring |
+| Patrolman Gray | Robert F Simon |
 | Patrolman Gray | Robert Simon |
 | Sage McRae | Marlon Brando |
 | Second Girl | Gloria Stroock |
 | Second Man | Joseph Adams |
 | Second Woman | Rose Steiner |
 | Sissie | Leila Ernst |
+| Stag | Karl Malden |
 | Stag | Karl Malden |
 | Stew | John Sweet |
 | The Breadman | Peter Hobbs |
@@ -392,18 +438,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Millia Davenport |
+| Scenic Design | Boris Aronson |
 | costume designer | Millia Davenport |
 | scenic designer | Boris Aronson |
 
@@ -411,6 +465,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Elia Kazan, Harold Clurman, The Playwrights' Company |
 | producer | Elia Kazan |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -426,6 +481,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maxwell Anderson |
 | playwright | Maxwell Anderson |
 
 ## Box Office

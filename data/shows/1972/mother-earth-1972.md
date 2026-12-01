@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-10-13"
   opening: "1972-10-19"
   closing: "1972-10-28"
 counts:
-  previews: null
+  previews: 6
   performances: 12
   intermissions: 1
 runtime_minutes: null
@@ -166,6 +166,22 @@ people:
       role: "composer"
       name: "Toni Shearer"
       person_id: "105810"
+    - department: "music"
+      role: "Musical Director"
+      name: "Larry White"
+      person_id: "64824"
+    - department: "music"
+      role: "Composer"
+      name: "Toni Shearer"
+      person_id: "105810"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Alf Clausen"
+      person_id: "2827"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Larry White"
+      person_id: "64824"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Lynne Morris"
@@ -174,6 +190,14 @@ people:
       role: "director"
       name: "Ray Golden"
       person_id: "91521"
+    - department: "direction"
+      role: "Director"
+      name: "Ray Golden"
+      person_id: "91521"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lynne Morris"
+      person_id: "70509"
     - department: "design"
       role: "scenic designer"
       name: "Alan Kimmel"
@@ -186,6 +210,18 @@ people:
       role: "lighting designer"
       name: "Paul Sullivan"
       person_id: "88034"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alan Kimmel"
+      person_id: "1858"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary McKinley"
+      person_id: "76093"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Sullivan"
+      person_id: "88034"
   producers:
     - role: "associate producer"
       name: "Howard Butcher IV"
@@ -193,10 +229,22 @@ people:
     - role: "producer"
       name: "Roger Ailes"
       person_id: "95339"
+    - role: "Producer"
+      name: "Roger Ailes"
+      person_id: "95339"
+    - role: "Associate Producer"
+      name: "Howard Butcher IV"
+      person_id: "47372"
+    - role: "Associate Producer"
+      name: "Graeme Howard"
+      person_id: "pbp-graemehoward"
   crew:
     - role: "production stage manager"
       name: "Donald W Christy"
       person_id: "24394"
+    - role: "Production Stage Manager"
+      name: "Donald Christy"
+      person_id: "24202"
   orchestra: []
   replacements: []
 box_office:
@@ -232,7 +280,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -259,7 +306,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1972-10-19 |
-| Previewed from | — |
+| Previewed from | 1972-10-13 |
+| Previews | 6 |
 | Closed | 1972-10-28 |
 | Performances | 12 |
 | Intermissions | 1 |
@@ -298,10 +346,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Toni Shearer |
+| Musical Director | Larry White |
+| Musical Supervisor | Larry White |
+| Orchestrator | Alf Clausen |
 | composer | Toni Shearer |
 | dance music arranger | Sande Campbell |
 | lyricist | Ron Thronson |
@@ -312,6 +368,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Lynne Morris |
+| Director | Ray Golden |
 | choreographer (musical staging) | Lynne Morris |
 | director | Ray Golden |
 
@@ -319,6 +377,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary McKinley |
+| Lighting Design | Paul Sullivan |
+| Scenic Design | Alan Kimmel |
 | costume designer | Mary McKinley |
 | lighting designer | Paul Sullivan |
 | scenic designer | Alan Kimmel |
@@ -327,6 +388,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Graeme Howard, Howard Butcher IV |
+| Press Representative | Max Eisen, Milly Schoenbaum |
+| Producer | Roger Ailes |
 | associate producer | Howard Butcher IV |
 | press representative | Milly Schoenbaum |
 | producer | Roger Ailes |
@@ -335,6 +399,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Donald Christy |
 | production stage manager | Donald W Christy |
 
 ## Orchestra
@@ -345,6 +410,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Ron Thronson |
+| Consultant | Kermit Bloomgarden |
+| Dance Arrangements | Sande Campbell |
+| Lyrics | Ron Thronson |
+| Visuals | Kenneth Shearer |
 | consultant | Kermit Bloomgarden |
 
 ## Box Office
@@ -365,7 +435,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

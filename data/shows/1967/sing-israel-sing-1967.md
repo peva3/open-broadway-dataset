@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1967-05-11"
-  closing: null
+  closing: "1967-06-11"
 counts:
   previews: null
   performances: 22
@@ -22,7 +22,7 @@ venues:
     - name: "Brooks Atkinson Theatre"
       city: "New York"
       start: "1967-05-11"
-      end: null
+      end: "1967-06-11"
       note: null
   pre_broadway:
     flagged: false
@@ -44,6 +44,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dance Ensemble"
+      performer: "Hadassah Badoch"
+      person_id: "pbp-hadassahbadoch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Max Bozyk"
+      person_id: "77301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rose Bozyk"
+      person_id: "96065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Edward Effron"
+      person_id: "pbp-edwardeffron"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Daniel Franklin"
+      person_id: "pbp-danielfranklin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Shmulik Goldstein"
+      person_id: "99983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Itamar"
+      person_id: "pbp-itamar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Tony Masullo"
+      person_id: "105930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Ralph Nelson"
+      person_id: "91139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Melita Rose"
+      person_id: "pbp-melitarose"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bernard Sauer"
+      person_id: "9683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Donna Shadden"
+      person_id: "24481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Susan Walters"
+      person_id: "102216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Marsha Wolfson"
+      person_id: "pbp-marshawolfson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -52,8 +150,19 @@ people:
       role: "director"
       name: "Mina Bern"
       person_id: "80204"
+    - department: "direction"
+      role: "Director"
+      name: "Mina Bern"
+      person_id: "80204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judith"
+      person_id: "pbp-judith"
   producers:
     - role: "producer"
+      name: "Ben Bonus"
+      person_id: "9146"
+    - role: "Producer"
       name: "Ben Bonus"
       person_id: "9146"
   crew: []
@@ -92,7 +201,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -122,12 +230,13 @@ sources:
 | --- | --- |
 | Opened | 1967-05-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1967-06-11 |
 | Performances | 22 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Brooks Atkinson Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -137,14 +246,32 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dance Ensemble | Tony Masullo |
+| Dance Ensemble | Donna Shadden |
+| Dance Ensemble | Ralph Nelson |
+| Dance Ensemble | Edward Effron |
+| Dance Ensemble | Hadassah Badoch |
+| Dance Ensemble | Marsha Wolfson |
+| Dance Ensemble | Melita Rose |
+| Performer | Susan Walters |
+| Performer | Max Bozyk |
 | Performer | Mina Bern |
 | Performer | Ben Bonus |
+| Performer | Rose Bozyk |
+| Performer | Bernard Sauer |
+| Performer | Shmulik Goldstein |
+| Performer | Daniel Franklin |
+| Performer | Itamar |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -154,16 +281,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mina Bern |
 | director | Mina Bern |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Judith |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Tony Myerberg |
+| Press Representative | Carl Samrock, Max Eisen |
+| Producer | Ben Bonus |
 | producer | Ben Bonus |
 
 ## Stage Crew
@@ -176,7 +309,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on texts and music | Asaf Halevi, E. Kishon, H. Kon, Joel Chayes, M. Neu, M. Warshavsky, Moishe Broderson, Shlomo Weisfisch, Wolf Younin |
+| Conducted | Ami Gilad |
+| Libretto | Wolf Younin |
+| Music Arrangements | Ami Gilad |
+| Special material | M. Nudelman |
 
 ## Box Office
 
@@ -196,7 +335,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

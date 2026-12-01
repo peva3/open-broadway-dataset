@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-12-01"
   opening: "1998-01-29"
   closing: "1998-03-28"
 counts:
-  previews: null
+  previews: 59
   performances: 68
   intermissions: 1
 runtime_minutes: null
@@ -338,7 +338,315 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sal Agrón (age 16-20)"
+      performer: "Marc Anthony"
+      person_id: "71976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yolanda"
+      performer: "Natascia Diaz"
+      person_id: "83873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Krzesinski"
+      performer: "Luba Mason"
+      person_id: "69721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wahzinak"
+      performer: "Sara Ramirez"
+      person_id: "98657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aurea Agrón (age 17-43)"
+      performer: "Michelle Ríos"
+      person_id: "79449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Santero; Doo-Wop Group; Ensemble"
+      performer: "Ray De La Paz"
+      person_id: "pbp-raydelapaz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doo-Wop Group; Ensemble"
+      performer: "Yassmin Alers"
+      person_id: "112245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Virgil"
+      performer: "Stephen Lee Anderson"
+      person_id: "101322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doo-Wop Group; Ensemble"
+      performer: "Milton Cardona"
+      person_id: "80059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "René Ceballos"
+      person_id: "92260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie; Ensemble"
+      performer: "Élan Luz Rivera"
+      person_id: "pbp-elanluzrivera"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Luis"
+      performer: "José Joaquín García"
+      person_id: "60419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doo-Wop Group; Ensemble"
+      performer: "Myrna Lynn Gomila"
+      person_id: "83150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doo-Wop Group; Ensemble"
+      performer: "Kia Joy Goodwin"
+      person_id: "63754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Warden"
+      performer: "John Jellison"
+      person_id: "57838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Inmate; Ensemble"
+      performer: "John Lathan"
+      person_id: "57952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babu Charlie Cruz; Ensemble"
+      performer: "Lugo"
+      person_id: "pbp-lugo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doo-Wop Group; Ensemble"
+      performer: "Roger Mazzeo"
+      person_id: "95422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doo-Wop Group; Ensemble"
+      performer: "Frank Negrón"
+      person_id: "35805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Frenchy Cordero"
+      performer: "Ray Rodríguez Rosa"
+      person_id: "91608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel Soto; Ensemble"
+      performer: "Raymond Rodriguez"
+      person_id: "91789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Children's Choir; Ensemble; Salvi Agrón (age 7)"
+      performer: "Evan Jay Newman"
+      person_id: "32711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Children's Choir; Ensemble"
+      performer: "Sebastian Perez"
+      person_id: "99193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Children's Choir; Ensemble"
+      performer: "Khalid Rivera"
+      person_id: "63742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Children's Choir; Ensemble"
+      performer: "Amanda A Vacharat"
+      person_id: "4166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aurea Agrón (age 8); Children's Choir; Ensemble"
+      performer: "Tara Ann Villanueva"
+      person_id: "103076"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Aurea Agrón (age 17-43); Mrs. Krzesinski; Mrs. Young; Wahzinak; Yolanda"
+      performer: "Lada Boder"
+      person_id: "64488"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; The Warden; Virgil"
+      performer: "Osborn Focht"
+      person_id: "86192"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Angel Soto; Babu Charlie Cruz; Carlos Apache; Frenchy Cordero; Sal Agrón (age 16-20); Tony Hernandez"
+      performer: "Jason Martinez"
+      person_id: "53159"
+      covers: null
+      start: null
+      end: null
+    - character: "Lazarus; Master of Ceremonies; Salvador Agrón (age 36-42)"
+      performer: "José Joaquín García"
+      person_id: "60419"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlos Apache"
+      performer: "Raymond Rodriguez"
+      person_id: "91789"
+      covers: null
+      start: null
+      end: null
+    - character: "Sal Agrón; Tony Hernandez"
+      performer: "Lugo"
+      person_id: "pbp-lugo"
+      covers: null
+      start: null
+      end: null
+    - character: "Angel Soto; Babu Charlie Cruz; Frenchy Cordero"
+      performer: "Mark Price"
+      person_id: "74766"
+      covers: null
+      start: null
+      end: null
+    - character: "Aurea Agrón (age 17-43); Bernadette; Yolanda"
+      performer: "Yassmin Alers"
+      person_id: "112245"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Inmate; Lazarus; Reverend González"
+      performer: "Ray De La Paz"
+      person_id: "pbp-raydelapaz"
+      covers: null
+      start: null
+      end: null
+    - character: "Cookie"
+      performer: "Myrna Lynn Gomila"
+      person_id: "83150"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernadette; Cookie"
+      performer: "Kia Joy Goodwin"
+      person_id: "63754"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend González"
+      performer: "Ramón Saldaña"
+      person_id: "91274"
+      covers: null
+      start: null
+      end: null
+    - character: "Esmeralda Agrï¿½n; Mrs. Young"
+      performer: "René Ceballos"
+      person_id: "92260"
+      covers: null
+      start: null
+      end: null
+    - character: "Esmeralda Agrón"
+      performer: "Claudette Sierra"
+      person_id: "18821"
+      covers: null
+      start: null
+      end: null
+    - character: "Salvi Agrón(age 7)"
+      performer: "Sebastian Perez"
+      person_id: "99193"
+      covers: null
+      start: null
+      end: null
+    - character: "Aurea Agrón (age 8)"
+      performer: "Amanda A Vacharat"
+      person_id: "4166"
+      covers: null
+      start: null
+      end: null
+    - character: "Carmen"
+      performer: "Elise Hernández"
+      person_id: "29427"
+      covers: null
+      start: null
+      end: null
+    - character: "Carmen; Wahzinak"
+      performer: "Marisol Morales"
+      person_id: "74274"
+      covers: null
+      start: null
+      end: null
+    - character: "Lazarus"
+      performer: "Stephen Lee Anderson"
+      person_id: "101322"
+      covers: null
+      start: null
+      end: null
+    - character: "The Warden"
+      performer: "Tony Chiroldes"
+      person_id: "105862"
+      covers: null
+      start: null
+      end: null
+    - character: "Virgil"
+      performer: "Roger Mazzeo"
+      person_id: "95422"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -346,6 +654,22 @@ people:
       role: "bookwriter/lyricist"
       name: "Derek Walcott"
       person_id: "23134"
+    - department: "music"
+      role: "Musical Director"
+      name: "Oscar Hernandez"
+      person_id: "86226"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Oriente López"
+      person_id: "86130"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "direction"
       role: "assistant director"
       name: "James Latus"
@@ -356,6 +680,22 @@ people:
       person_id: "74739"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Megan Williams"
+      person_id: "77978"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Morris"
+      person_id: "74739"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Mark Morris"
+      person_id: "74739"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "James Latus"
+      person_id: "51788"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Megan Williams"
       person_id: "77978"
     - department: "design"
@@ -398,6 +738,62 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ruth Pongstaphone"
+      person_id: "97361"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gregory Cohen"
+      person_id: "41955"
+    - department: "design"
+      role: "Associate Vari*Lite Designer"
+      name: "Richard Knight"
+      person_id: "pbp-richardknight"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Sage Marie Carter"
+      person_id: "97810"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Janet Smith"
+      person_id: "52948"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -411,6 +807,24 @@ people:
     - role: "producer (co-producer)"
       name: "Stephen Eich"
       person_id: "101253"
+    - role: "Producer"
+      name: "Plenaro Productions"
+      person_id: "90257"
+    - role: "Producer"
+      name: "Dan Klores"
+      person_id: "pbp-danklores"
+    - role: "Producer"
+      name: "Brad Grey"
+      person_id: "pbp-bradgrey"
+    - role: "Producer"
+      name: "Edgar Dobie"
+      person_id: "pbp-edgardobie"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Co-Producer"
+      name: "Stephen Eich"
+      person_id: "101253"
   crew:
     - role: "production manager"
       name: "Arthur Siccardi"
@@ -421,6 +835,21 @@ people:
     - role: "production stage manager"
       name: "Malcolm Ewen"
       person_id: "71758"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Stage Manager"
+      name: "Malcolm Ewen"
+      person_id: "71758"
+    - role: "Stage Manager"
+      name: "Fredric H Orner"
+      person_id: "37120"
+    - role: "Stage Manager"
+      name: "Valerie Lau Kee"
+      person_id: "106605"
+    - role: "Assistant Stage Manager"
+      name: "Frankie Ocasio"
+      person_id: "pbp-frankieocasio"
   orchestra:
     - instrument: "acoustic and upright bass"
       performer: "Bernie Minoso"
@@ -477,6 +906,98 @@ people:
     - instrument: "guitar"
       performer: "Vincent Nguini"
       person_id: "107454"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Oscar Hernandez"
+      person_id: "86226"
+      chair: null
+    - instrument: "Keyboard / Flute / Accordian"
+      performer: "Oriente López"
+      person_id: "86130"
+      chair: null
+    - instrument: "Acoustic and Upright Bass"
+      performer: "Bernie Minoso"
+      person_id: "9791"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Jorge Marera"
+      person_id: "59285"
+      chair: null
+    - instrument: "Cello"
+      performer: "Enrique Orenga"
+      person_id: "31065"
+      chair: null
+    - instrument: "Cuatro / Guitar"
+      performer: "Edgardo Miranda"
+      person_id: "26969"
+      chair: null
+    - instrument: "Drums / Percussion"
+      performer: "Robby Ameen"
+      person_id: "93650"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Peter Gordon"
+      person_id: "89180"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Vincent Nguini"
+      person_id: "107454"
+      chair: null
+    - instrument: "Guitar / Harmonica"
+      performer: "Paul Livant"
+      person_id: "87788"
+      chair: null
+    - instrument: "Latin Percussion"
+      performer: "Richard Bastar"
+      person_id: "pbp-richardbastar"
+      chair: null
+    - instrument: "Latin Percussion"
+      performer: "Bobby Allende"
+      person_id: "pbp-bobbyallende"
+      chair: null
+    - instrument: "Mallet Percussion Player"
+      performer: "David Forestier"
+      person_id: "pbp-davidforestier"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Pedal Steel Guitar / Mandolin"
+      performer: "Gordon Titcomb"
+      person_id: "41362"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Bobby Franceschini"
+      person_id: "pbp-bobbyfranceschini"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Tim Ries"
+      person_id: "104991"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Ozzie Melendez"
+      person_id: "86438"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jose Jerez"
+      person_id: "59309"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Barry Danielian"
+      person_id: "8521"
+      chair: null
+    - instrument: "Viola"
+      performer: "John Dexter"
+      person_id: "57270"
+      chair: null
+    - instrument: "Violin"
+      performer: "Francisco Salazar"
+      person_id: "35120"
+      chair: null
+    - instrument: "Violin"
+      performer: "Héctor O. Falcón"
+      person_id: "pbp-hectorofalcon"
       chair: null
   replacements: []
 box_office:
@@ -594,7 +1115,7 @@ awards:
     result: "nominated"
     recipient: "Stanley Silverman"
     recipient_type: "person"
-    person_id: null
+    person_id: "100953"
     productions:
       - "The Capeman"
     production_ids:
@@ -637,11 +1158,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -681,7 +1199,8 @@ In 2008, Simon and the Spanish Harlem Orchestra performed The Capeman at the Bro
 | Field | Value |
 | --- | --- |
 | Opened | 1998-01-29 |
-| Previewed from | — |
+| Previewed from | 1997-12-01 |
+| Previews | 59 |
 | Closed | 1998-03-28 |
 | Performances | 68 |
 | Intermissions | 1 |
@@ -697,14 +1216,30 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Inmate; Ensemble | John Lathan |
+| Angel Soto; Ensemble | Raymond Rodriguez |
 | Aurea Agrón (age 17-43) | Michelle Marie Rios |
+| Aurea Agrón (age 17-43) | Michelle Ríos |
+| Aurea Agrón (age 8); Children's Choir; Ensemble | Tara Ann Villanueva |
+| Babu Charlie Cruz; Ensemble | Lugo |
 | Bernadette | Sophia Salguero |
 | Carlos Apache | Julio Monge |
 | Children's Choir | Tara Ann Villanueva |
 | Children's Choir | Amanda A Vacharat |
 | Children's Choir | Khalid Rivera |
+| Children's Choir; Ensemble | Amanda A Vacharat |
+| Children's Choir; Ensemble | Khalid Rivera |
+| Children's Choir; Ensemble | Sebastian Perez |
+| Children's Choir; Ensemble; Salvi Agrón (age 7) | Evan Jay Newman |
+| Cookie; Ensemble | Élan Luz Rivera |
 | Doo-Wop Group | Yassmin Alers |
 | Doo-Wop Group | Kia Joy Goodwin |
+| Doo-Wop Group; Ensemble | Yassmin Alers |
+| Doo-Wop Group; Ensemble | Frank Negrón |
+| Doo-Wop Group; Ensemble | Kia Joy Goodwin |
+| Doo-Wop Group; Ensemble | Milton Cardona |
+| Doo-Wop Group; Ensemble | Myrna Lynn Gomila |
+| Doo-Wop Group; Ensemble | Roger Mazzeo |
 | Ensemble | Stephen Lee Anderson |
 | Ensemble | Tony Chiroldes |
 | Ensemble | Claudette Sierra |
@@ -721,10 +1256,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ramón Saldaña |
 | Ensemble | Ray Rodríguez Rosa |
 | Ensemble | Raymond Rodriguez |
+| Ensemble | René Ceballos |
 | Ensemble | René M Ceballos |
 | Ensemble | Roger Mazzeo |
 | Ensemble | Sara Ramirez |
 | Ensemble | Sebastian Perez |
+| Ensemble; Frenchy Cordero | Ray Rodríguez Rosa |
+| Ensemble; Luis | José Joaquín García |
+| Ensemble; Mrs. Krzesinski | Luba Mason |
+| Ensemble; The Warden | John Jellison |
+| Ensemble; Virgil | Stephen Lee Anderson |
+| Ensemble; Wahzinak | Sara Ramirez |
 | Esmeralda Agrón | Ednita Nazario |
 | Lazarus | Nestor Sanchez |
 | Mrs. Krzesinski | Luba Mason |
@@ -733,31 +1275,68 @@ No pre-Broadway engagement recorded.
 | Performer | Lada Boder |
 | Performer | Osborn Focht |
 | Reverend González | Philip Hernández |
+| Sal Agrón (age 16-20) | Marc Anthony |
 | Sal Agrón (age 16-20) | "ii" Marc Anthony |
 | Salvador Agrón (age 36-42) | Ruben Blades |
 | Salvi Agrón (age 7) | Evan Jay Newman |
 | Santero | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Santero; Doo-Wop Group; Ensemble | Ray De La Paz |
 | Tony Hernandez | Renoly Santiago |
 | Unnamed role | Marc Anthony |
 | Unnamed role | Michelle Ríos |
 | Yolanda | Natascia A Díaz |
+| Yolanda | Natascia Diaz |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Inmate; Lazarus; Reverend González | Ray De La Paz | Understudy/Swing |
+| Angel Soto; Babu Charlie Cruz; Frenchy Cordero | Mark Price | Understudy/Swing |
+| Aurea Agrón (age 17-43); Bernadette; Yolanda | Yassmin Alers | Understudy/Swing |
+| Aurea Agrón (age 8) | Amanda A Vacharat | Understudy/Swing |
+| Bernadette; Cookie | Kia Joy Goodwin | Understudy/Swing |
+| Carlos Apache | Raymond Rodriguez | Understudy/Swing |
+| Carmen | Elise Hernández | Understudy/Swing |
+| Carmen; Wahzinak | Marisol Morales | Understudy/Swing |
+| Cookie | Myrna Lynn Gomila | Understudy/Swing |
+| Esmeralda Agrï¿½n; Mrs. Young | René Ceballos | Understudy/Swing |
+| Esmeralda Agrón | Claudette Sierra | Understudy/Swing |
+| Lazarus | Stephen Lee Anderson | Understudy/Swing |
+| Lazarus; Master of Ceremonies; Salvador Agrón (age 36-42) | José Joaquín García | Understudy/Swing |
+| Reverend González | Ramón Saldaña | Understudy/Swing |
+| Sal Agrón; Tony Hernandez | Lugo | Understudy/Swing |
+| Salvi Agrón(age 7) | Sebastian Perez | Understudy/Swing |
+| Swing; Angel Soto; Babu Charlie Cruz; Carlos Apache; Frenchy Cordero; Sal Agrón (age 16-20); Tony Hernandez | Jason Martinez | Understudy/Swing |
+| Swing; Aurea Agrón (age 17-43); Mrs. Krzesinski; Mrs. Young; Wahzinak; Yolanda | Lada Boder | Understudy/Swing |
+| Swing; The Warden; Virgil | Osborn Focht | Understudy/Swing |
+| The Warden | Tony Chiroldes | Understudy/Swing |
+| Virgil | Roger Mazzeo | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Oriente López |
+| Choral Arrangements | Stanley Silverman |
+| Musical Director | Oscar Hernandez |
+| Orchestrations | Stanley Silverman |
 | bookwriter/lyricist | Derek Walcott |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Megan Williams |
+| Assistant Director | James Latus |
+| Choreographer | Mark Morris |
+| Director | Mark Morris |
 | assistant choreographer | Megan Williams |
 | assistant director | James Latus |
 | director | Mark Morris |
@@ -766,6 +1345,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Janet Smith |
+| Associate Costume Designer | Scott Traugott |
+| Associate Lighting Designer | Gregory Cohen |
+| Associate Projection Designer | Sage Marie Carter |
+| Associate Scenic Designer | Bryan Johnson |
+| Associate Vari*Lite Designer | Richard Knight |
+| Costume Design | Bob Crowley |
+| Hair Design | Paul Huntley |
+| Lighting Design | Natasha Katz |
+| Make-Up Design | Ruth Pongstaphone |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Bob Crowley |
+| Sound Design | Peter Fitzgerald |
+| Wig Design | Paul Huntley |
 | assistant sound designer | Janet Smith |
 | associate costume designer | Scott Traugott |
 | associate lighting designer | Gregory Cohen |
@@ -781,6 +1374,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Amy Jacobs |
+| Casting | Bernard Telsey |
+| Co-Producer | Stephen Eich |
+| Company Manager | Devin Keudell |
+| General Manager | Nina Lannan Associates |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, John Barlow |
+| Producer | Brad Grey, Dan Klores, Edgar Dobie, James L Nederlander, Plenaro Productions |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Amy Beth Jacobs |
 | casting | Inc. Bernard Telsey Casting |
@@ -796,6 +1398,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frankie Ocasio |
+| Production Manager | Arthur P Siccardi |
+| Production Stage Manager | Malcolm Ewen |
+| Stage Manager | Fredric H Orner, Valerie Lau Kee |
 | production manager | Arthur Siccardi |
 | production stage manager | Malcolm Ewen |
 | stage manager | Fredric H Orner |
@@ -804,6 +1410,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Acoustic and Upright Bass | Bernie Minoso |
+| Bassoon | Jorge Marera |
+| Cello | Enrique Orenga |
+| Cuatro / Guitar | Edgardo Miranda |
+| Drums / Percussion | Robby Ameen |
+| French Horn | Peter Gordon |
+| Guitar | Vincent Nguini |
+| Guitar / Harmonica | Paul Livant |
+| Keyboard | Oscar Hernandez |
+| Keyboard / Flute / Accordian | Oriente López |
+| Latin Percussion | Bobby Allende, Richard Bastar |
+| Mallet Percussion Player | David Forestier |
+| Oboe | Charles Pillow |
+| Pedal Steel Guitar / Mandolin | Gordon Titcomb |
+| Saxophone | Bobby Franceschini, Tim Ries |
+| Trombone | Ozzie Melendez |
+| Trumpet | Barry Danielian, Jose Jerez |
+| Viola | John Dexter |
+| Violin | Francisco Salazar, Héctor O. Falcón |
 | acoustic and upright bass | Bernie Minoso |
 | bassoon | Jorge Marera |
 | cello | Enrique Orenga |
@@ -823,6 +1448,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Audio Consultant | Roy Halee |
+| Book | Derek Walcott, Paul Simon |
+| Conducted | Oscar Hernandez |
+| Dance Captain | Raymond Rodriguez |
+| Dialect Consultant | Pedro Pietri |
+| Fight Captain | Frankie Ocasio |
+| In Association with | DreamWorks, King World Productions, Inc. |
+| Lyrics | Derek Walcott, Paul Simon |
+| Music | Paul Simon |
+| Music Coordinator | Marc Silag |
+| Music Preparation | Music Preparation, Inc. |
+| Musical Arrangements | Oscar Hernandez, Paul Simon, Stanley Silverman |
+| Photographer | Chelsea Pennebaker, Joan Marcus, Peter Cunningham, Sage Marie Carter |
+| Rehearsal Pianist | Hector Martignon |
+| Synthesizer Programmer | Dan Tramon, Oriente López |
+| Tres / Cuatro | Nelson González |
 | dance captain | Raymond Rodriguez |
 | music arrangements | Paul Simon |
 | music contractor | Marc Silag |
@@ -870,13 +1511,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

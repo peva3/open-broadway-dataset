@@ -13,13 +13,13 @@ dates:
   opening: "2019-03-31"
   closing: "2019-08-24"
 counts:
-  previews: null
-  performances: 0
+  previews: 19
+  performances: 164
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theater"
       city: "New York"
       start: "2019-03-31"
       end: "2019-08-24"
@@ -65,7 +65,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Heidi"
+      performer: "Heidi Schreck"
+      person_id: "44935"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Ben Beckley"
+      person_id: "9135"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -73,6 +86,26 @@ people:
       role: "director"
       name: "Oliver Butler"
       person_id: "85951"
+    - department: "direction"
+      role: "Director"
+      name: "Oliver Butler"
+      person_id: "85951"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tatiana Pandiani"
+      person_id: "pbp-tatianapandiani"
+    - department: "direction"
+      role: "President and Artistic Director - Second Stage"
+      name: "Carole Rothman"
+      person_id: "14878"
+    - department: "direction"
+      role: "Executive Director - Second Stage"
+      name: "Casey Reitz"
+      person_id: "15245"
+    - department: "direction"
+      role: "Director of Marketing & Communications - Second Stage"
+      name: "Laura DiLorenzo"
+      person_id: "pbp-lauradilorenzo"
     - department: "design"
       role: "lighting designer"
       name: "Jen Schriever"
@@ -89,6 +122,42 @@ people:
       role: "sound designer"
       name: "Sinan Zafar"
       person_id: "100326"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rachel Hauck"
+      person_id: "90844"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sinan Refik Zafar"
+      person_id: "pbp-sinanrefikzafar"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Lawrence E. Moten III"
+      person_id: "pbp-lawrenceemoteniii"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jessie Bonaventure"
+      person_id: "pbp-jessiebonaventure"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Siena Zoë Allen"
+      person_id: "pbp-sienazoeallen"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "David Shocket"
+      person_id: "pbp-davidshocket"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Samuels"
+      person_id: "60325"
   producers:
     - role: "producer"
       name: "Jose Antonio Vargas"
@@ -96,7 +165,70 @@ people:
     - role: "associate producer"
       name: "SL Theatricals"
       person_id: "97727"
-  crew: []
+    - role: "Producer"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Producer"
+      name: "Diana DiMenna"
+      person_id: "pbp-dianadimenna"
+    - role: "Producer"
+      name: "Aaron Glick"
+      person_id: "pbp-aaronglick"
+    - role: "Producer"
+      name: "Madeleine Foster Bersin"
+      person_id: "pbp-madeleinefosterbersin"
+    - role: "Producer"
+      name: "Myla Lerner/Jon Bierman"
+      person_id: "pbp-mylalernerjonbierman"
+    - role: "Producer"
+      name: "Jenna Segal/Catherine Markowitz"
+      person_id: "pbp-jennasegalcatherinemarkowitz"
+    - role: "Producer"
+      name: "Jana Shea/Maley-Stolbun-Sussman"
+      person_id: "pbp-janasheamaleystolbunsussman"
+    - role: "Producer"
+      name: "Rebecca Gold/Jose Antonio Vargas"
+      person_id: "pbp-rebeccagoldjoseantoniovargas"
+    - role: "Producer"
+      name: "Level Forward"
+      person_id: "pbp-levelforward"
+    - role: "Producer"
+      name: "Cornice Productions"
+      person_id: "pbp-corniceproductions"
+    - role: "Producer"
+      name: "Lassen Wyse Balsam"
+      person_id: "pbp-lassenwysebalsam"
+    - role: "Producer"
+      name: "Nederlander Presentations/Kate Lear"
+      person_id: "pbp-nederlanderpresentationskatelear"
+    - role: "Producer"
+      name: "Clubbed Thumb"
+      person_id: "pbp-clubbedthumb"
+    - role: "Producer"
+      name: "True Love Productions"
+      person_id: "pbp-trueloveproductions"
+    - role: "Producer"
+      name: "New York Theatre Workshop"
+      person_id: "pbp-newyorktheatreworkshop"
+    - role: "Associate Producer"
+      name: "SL Theatricals"
+      person_id: "97727"
+    - role: "Associate Producer"
+      name: "Daniel Rakowski"
+      person_id: "21048"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Arabella Powell"
+      person_id: "6431"
+    - role: "Stage Manager"
+      name: "Terri K. Kohler"
+      person_id: "pbp-terrikkohler"
+    - role: "Production Stage Manager"
+      name: "Terri K. Kohler"
+      person_id: "pbp-terrikkohler"
+    - role: "Stage Manager"
+      name: "Noah Silva"
+      person_id: "pbp-noahsilva"
   orchestra: []
   replacements: []
 box_office:
@@ -277,12 +409,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -309,7 +438,7 @@ sources:
 
 # What the Constitution Means to Me
 
-*Original play · opened 31 March 2019 at the Hayes Theatre, New York*
+*Original play · opened 31 March 2019 at the Helen Hayes Theater, New York*
 
 ## Summary
 
@@ -321,11 +450,12 @@ What the Constitution Means to Me is a 2017 American play by Heidi Schreck. The 
 | --- | --- |
 | Opened | 2019-03-31 |
 | Previewed from | 2019-03-14 |
+| Previews | 19 |
 | Closed | 2019-08-24 |
-| Performances | unknown |
+| Performances | 164 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -336,6 +466,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Heidi | Heidi Schreck |
 | Performer | Thursday Williams |
 | Performer | Heidi Schreck |
 | Performer | Mike Iveson |
@@ -346,7 +477,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Ben Beckley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -356,12 +493,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Tatiana Pandiani |
+| Director | Oliver Butler |
+| Director of Marketing & Communications - Second Stage | Laura DiLorenzo |
+| Executive Director - Second Stage | Casey Reitz |
+| President and Artistic Director - Second Stage | Carole Rothman |
 | director | Oliver Butler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | David Shocket |
+| Assistant Scenic Designer | Jessie Bonaventure |
+| Associate Costume Designer | Siena Zoë Allen |
+| Associate Scenic Designer | Lawrence E. Moten III |
+| Associate Sound Designer | Josh Samuels |
+| Costume Design | Michael Krass |
+| Lighting Design | Jen Schriever |
+| Scenic Design | Rachel Hauck |
+| Sound Design | Sinan Refik Zafar |
 | costume designer | Michael Krass |
 | lighting designer | Jen Schriever |
 | scenic designer | Rachel Hauck |
@@ -371,12 +522,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate General Manager | Danielle Karliner Naish |
+| Associate Producer | Daniel Rakowski, SL Theatricals |
+| Casting | Taylor Williams |
+| Company Manager | Margaret Skoglund |
+| General Manager - Second Stage | Sara Danielsen |
+| General Press Representative | Print Shop PR |
+| Press Representative | Claire Wojciechowski, Liz Lombardi, Matt Ross, Nicole Capatasto, Sarah Sgro |
+| Producer | Aaron Glick, Clubbed Thumb, Cornice Productions, Diana DiMenna, Jana Shea/Maley-Stolbun-Sussman, Jenna Segal/Catherine Markowitz, Lassen Wyse Balsam, Level Forward, Madeleine Foster Bersin, Matt Ross, Myla Lerner/Jon Bierman, Nederlander Presentations/Kate Lear, New York Theatre Workshop, Rebecca Gold/Jose Antonio Vargas, True Love Productions |
 | associate producer | SL Theatricals |
 | producer | Jose Antonio Vargas |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Arabella Powell, Terri K. Kohler |
+| Stage Manager | Noah Silva, Terri K. Kohler |
 
 ## Orchestra
 
@@ -384,7 +546,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Dramaturg | Sarah Lunnie |
+| General Management | 321 Theatrical Management |
+| Playwright | Heidi Schreck |
+| Production Management | Bethany Weinstein Stewert |
+| Vocal Coach | Dawn-Elin Fraser |
 
 ## Box Office
 
@@ -424,14 +592,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

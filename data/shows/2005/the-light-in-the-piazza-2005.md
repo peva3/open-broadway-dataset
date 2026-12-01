@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-03-17"
   opening: "2005-04-18"
   closing: "2006-07-02"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2005-04-18"
       end: "2006-07-02"
@@ -156,7 +156,117 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Patti Cohenour"
+      person_id: "87339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Diane Fratantoni"
+      person_id: "23377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris Sarandon"
+      person_id: "17769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aaron Lazar"
+      person_id: "487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Hughes"
+      person_id: "54546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Katie Rose Clarke"
+      person_id: "62774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tour Guide"
+      performer: "Felicity LaFortune"
+      person_id: "33592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Priest"
+      performer: "Joseph Siravo"
+      person_id: "60022"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Priest"
+      performer: "Glenn Seven Allen"
+      person_id: "40997"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Tour Guide"
+      performer: "Catherine LaValle"
+      person_id: "15402"
+      covers: null
+      start: null
+      end: null
+    - character: "Margaret Johnson"
+      performer: "Patti Cohenour"
+      person_id: "87339"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara Johnson"
+      performer: "Jennifer Hughes"
+      person_id: "54546"
+      covers: null
+      start: null
+      end: null
+    - character: "Fabrizio Naccarelli"
+      performer: "David Burnham"
+      person_id: "21574"
+      covers: null
+      start: null
+      end: null
+    - character: "Roy Johnson; Signor Naccarelli"
+      performer: "Joseph Siravo"
+      person_id: "60022"
+      covers: null
+      start: null
+      end: null
+    - character: "Signora Naccarelli"
+      performer: "Felicity LaFortune"
+      person_id: "33592"
+      covers: null
+      start: null
+      end: null
+    - character: "Giuseppe Naccarelli"
+      performer: "David Bonanno"
+      person_id: "21557"
+      covers: null
+      start: null
+      end: null
+    - character: "Franca Naccarelli"
+      performer: "Laura Griffith"
+      person_id: "64916"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -172,6 +282,30 @@ people:
       role: "musical director"
       name: "Ted Sperling"
       person_id: "103286"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Conductor"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Dan Riddle"
+      person_id: "20735"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Adam Guettel"
+      person_id: "784"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "direction"
       role: "director"
       name: "Bartlett Sher"
@@ -192,6 +326,30 @@ people:
       role: "assistant director"
       name: "Sarna Lapine"
       person_id: "98842"
+    - department: "direction"
+      role: "Director"
+      name: "Bartlett Sher"
+      person_id: "8630"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Jonathan Butterell"
+      person_id: "59109"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sarna Lapine"
+      person_id: "98842"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -224,11 +382,60 @@ people:
       role: "assistant scenic designer"
       name: "Mikiko Suzuki"
       person_id: "79668"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Jerry Altenburg"
+      person_id: "54879"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michael Spadaro"
+      person_id: "pbp-michaelspadaro"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "lct musical theatre associate producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "LCT Musical Theater Associate Producer"
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
@@ -241,6 +448,24 @@ people:
     - role: "stage manager"
       name: "Thom Widmann"
       person_id: "104316"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Associate Production Manager"
+      name: "Chris Akins"
+      person_id: "17668"
+    - role: "Stage Manager"
+      name: "Thom Widmann"
+      person_id: "104316"
+    - role: "Assistant Stage Manager"
+      name: "Claudia Lynch"
+      person_id: "18849"
+    - role: "Production Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Melchoirre"
+      person_id: "76737"
   orchestra:
     - instrument: "mandolin"
       performer: "Andrew Schwartz"
@@ -278,7 +503,79 @@ people:
       performer: "Victoria Drake"
       person_id: "107280"
       chair: null
-  replacements: []
+    - instrument: "Piano, Celesta"
+      performer: "Dan Riddle"
+      person_id: "20735"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Christian Hebel"
+      person_id: "17822"
+      chair: null
+    - instrument: "Violin"
+      performer: "Christian Hebel"
+      person_id: "17822"
+      chair: null
+    - instrument: "Bass"
+      performer: "Brian Cassier"
+      person_id: "12813"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Gili Sharett"
+      person_id: "40546"
+      chair: null
+    - instrument: "Cello"
+      performer: "Ariane Lallemand"
+      person_id: "pbp-arianelallemand"
+      chair: null
+    - instrument: "Cello"
+      performer: "Peter Sachon"
+      person_id: "89408"
+      chair: null
+    - instrument: "Clarinet/English Horn/Oboe"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Guitar/Mandolin"
+      performer: "Andrew Schwartz"
+      person_id: "4794"
+      chair: null
+    - instrument: "Harp"
+      performer: "Victoria Drake"
+      person_id: "107280"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Billy Miller"
+      person_id: "11581"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jim Tsao"
+      person_id: "pbp-jimtsao"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lisa Matricardi"
+      person_id: "pbp-lisamatricardi"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Violin"
+      performer: "Matthew Lehmann"
+      person_id: "76725"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Peter Samuel"
+      person_id: "89412"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Adam Overett"
+      person_id: "pbp-adamoverett"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-03-20"
@@ -694,7 +991,7 @@ awards:
     result: "nominated"
     recipient: "Craig Lucas"
     recipient_type: "person"
-    person_id: null
+    person_id: "19977"
     productions:
       - "The Light in the Piazza"
     production_ids:
@@ -812,11 +1109,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -842,7 +1137,7 @@ sources:
 
 # The Light in the Piazza
 
-*Original musical · opened 18 April 2005 at the Vivian Beaumont Theatre, New York*
+*Original musical · opened 18 April 2005 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -855,12 +1150,13 @@ The score breaks from the 21st century tradition of pop music on Broadway by mov
 | Field | Value |
 | --- | --- |
 | Opened | 2005-04-18 |
-| Previewed from | — |
+| Previewed from | 2005-03-17 |
+| Previews | unknown |
 | Closed | 2006-07-02 |
 | Performances | 504 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -878,6 +1174,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Laura Griffith |
 | Ensemble | Michel Moinot |
 | Ensemble | Prudence Wright Holmes |
+| Ensemble; Priest | Joseph Siravo |
+| Ensemble; Tour Guide | Felicity LaFortune |
 | Fabrizio Naccarelli | Matthew Morrison |
 | Franca Naccarelli | Sarah Uriarte Berry |
 | Giuseppe Naccarelli | Michael Berresse |
@@ -889,17 +1187,45 @@ No pre-Broadway engagement recorded.
 | Signor Naccarelli | Mark Harelik |
 | Signora Naccarelli | Patti Cohenour |
 | Tour Guide | Felicity LaFortune |
+| Unnamed role | Chris Sarandon |
+| Unnamed role | Diane Fratantoni |
+| Unnamed role | Aaron Lazar |
+| Unnamed role | Jennifer Hughes |
+| Unnamed role | Katie Rose Clarke |
+| Unnamed role | Patti Cohenour |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clara Johnson | Jennifer Hughes | Understudy/Swing |
+| Fabrizio Naccarelli | David Burnham | Understudy/Swing |
+| Franca Naccarelli | Laura Griffith | Understudy/Swing |
+| Giuseppe Naccarelli | David Bonanno | Understudy/Swing |
+| Margaret Johnson | Patti Cohenour | Understudy/Swing |
+| Roy Johnson; Signor Naccarelli | Joseph Siravo | Understudy/Swing |
+| Signora Naccarelli | Felicity LaFortune | Understudy/Swing |
+| Swing; Priest | Glenn Seven Allen | Understudy/Swing |
+| Swing; Tour Guide | Catherine LaValle | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Peter Samuel | Replacement Performer |
+| Swing | Adam Overett | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Bruce Coughlin |
+| Associate Conductor | Dan Riddle |
+| Conductor | Ted Sperling |
+| Musical Director | Ted Sperling |
+| Orchestrations | Adam Guettel, Ted Sperling |
 | composer | Adam Guettel |
 | musical director | Ted Sperling |
 | orchestrator (additional orchestrations) | Bruce Coughlin |
@@ -908,6 +1234,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Sarna Lapine |
+| Director | Bartlett Sher |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Linda Mason Ross |
+| Musical Staging | Jonathan Butterell |
 | assistant director | Sarna Lapine |
 | choreographer (musical staging) | Jonathan Butterell |
 | director | Bartlett Sher |
@@ -918,6 +1250,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | David Newell, Michael Zecker |
+| Assistant Lighting Designer | Michael Spadaro |
+| Assistant Set Designer | Mikiko Suzuki MacAdams |
+| Assistant Sound Designer | Jeffrey Yoshi Lee |
+| Costume Design | Catherine Zuber |
+| Hair and Wig Design | Jerry Altenburg |
+| Lighting Design | Christopher Akerlind |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | ACME Sound Partners |
 | assistant costume designer | Michael Zecker |
 | assistant lighting designer | Michael J Spadaro |
 | assistant scenic designer | Mikiko Suzuki |
@@ -931,6 +1272,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jessica Perlmeter Cochrane |
+| Associate Company Manager | Josh Lowenthal |
+| Associate General Manager | Melanie Weinraub |
+| Casting | Janet Foster |
+| Company Manager | Matthew Markoff |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Musical Theater Associate Producer | Ira Weitzman |
+| LCT Press Associate | Barbara Carroll |
+| Producer | Lincoln Center Theater |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Jessica Perlmeter Cochrane |
 | associate company manager | Josh Lowenthal |
@@ -945,6 +1298,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Claudia Lynch, Matthew Melchoirre |
+| Associate Production Manager | Chris Akins |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Peter Wolf |
+| Stage Manager | Thom Widmann |
 | assistant stage manager | Matthew Melchiorre |
 | lct production manager | Jeff Hamlin |
 | stage manager | Thom Widmann |
@@ -953,6 +1311,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Brian Cassier |
+| Bassoon | Gili Sharett |
+| Cello | Ariane Lallemand, Peter Sachon |
+| Clarinet/English Horn/Oboe | Rick Heckman |
+| Concertmaster | Christian Hebel |
+| Guitar/Mandolin | Andrew Schwartz |
+| Harp | Victoria Drake |
+| Percussion | Billy Miller |
+| Piano, Celesta | Dan Riddle |
+| Violin | Christian Hebel, Jim Tsao, Katherine Livolsi-Landau, Lisa Matricardi, Matthew Lehmann, Sylvia D'Avanzo |
 | bass | Brian Cassier |
 | cello | Peter Sachon |
 | contrabassoon | Gili Sharett |
@@ -967,6 +1335,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Elizabeth Spencer |
+| Book | Craig Lucas |
+| Dance Captain | Laura Griffith |
+| Developed with the Assistance of | The Sundance Institute Theatre Laboratory |
+| Dialect Coach | Ralph Zito |
+| Lyrics | Adam Guettel |
+| Music | Adam Guettel |
+| Music Copyist | Emily Grishman Music Preparation |
+| Musical Coordinator | Seymour Red Press |
+| Photographer | Joan Marcus |
+| Produced by Arrangement with | Turner Entertainment Co |
+| Rehearsal Pianist | Adam Ben David |
+| Set Design | Michael Yeargan |
+| World Premiere Produced by | Intiman Theatre, The Goodman Theatre |
 | assistant to mr. lucas | Troy Miller |
 | bookwriter | Alfred Uhry |
 | concert master | Christian Hebel |
@@ -1035,12 +1417,9 @@ No matter what Margaret tries, her daughter refuses to give her an inch, culmina
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

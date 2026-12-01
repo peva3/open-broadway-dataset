@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1954-02-03"
       end: "1954-03-13"
@@ -62,8 +62,20 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Jerome Mayer"
+      person_id: "54825"
     - department: "design"
       role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ben Edwards"
       person_id: "9169"
   producers:
@@ -73,8 +85,17 @@ people:
     - role: "producer (in association with)"
       name: "Toby Ruby"
       person_id: "105194"
+    - role: "Producer"
+      name: "Jerome Mayer"
+      person_id: "54825"
+    - role: "Producer"
+      name: "Irl Mowery"
+      person_id: "48649"
   crew:
     - role: "stage manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
       name: "Robert Downing"
       person_id: "93998"
   orchestra: []
@@ -132,7 +153,7 @@ sources:
 
 # Lullaby
 
-*Original play · opened 03 February 1954 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 03 February 1954 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -140,11 +161,12 @@ sources:
 | --- | --- |
 | Opened | 1954-02-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-03-13 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -166,24 +188,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Jerome Mayer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Irl Mowery, Jerome Mayer |
 | producer | Irl Mowery |
 | producer (in association with) | Toby Ruby |
 
@@ -191,6 +222,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Robert Downing |
 | stage manager | Robert Downing |
 
 ## Orchestra
@@ -201,6 +233,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Toby Ruby |
+| Writer | Don Appell |
 | playwright | Don Appell |
 
 ## Box Office

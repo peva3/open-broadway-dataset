@@ -7,26 +7,26 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1945-09-27"
-  closing: null
+  closing: "1945-10-27"
 counts:
   previews: null
   performances: 36
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1945-09-27"
+      end: "1945-10-27"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Adelphi Theatre"
-        city: "London"
-        start: "1945-09-27"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -270,6 +270,14 @@ people:
       role: "lyricist"
       name: "William Archibald"
       person_id: "110185"
+    - department: "music"
+      role: "Musical Director"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
     - department: "direction"
       role: "choreographer"
       name: "Katherine Dunham"
@@ -278,6 +286,18 @@ people:
       role: "director"
       name: "Mary Hunter"
       person_id: "75890"
+    - department: "direction"
+      role: "Director"
+      name: "Mary Hunter"
+      person_id: "75890"
+    - department: "direction"
+      role: "Director"
+      name: "Katherine Dunham"
+      person_id: "62242"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Katherine Dunham"
+      person_id: "62242"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -286,8 +306,23 @@ people:
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
+      name: "George Stanton"
+      person_id: "39435"
+    - role: "Producer"
       name: "George Stanton"
       person_id: "39435"
   crew: []
@@ -322,13 +357,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -336,7 +368,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -354,7 +385,7 @@ sources:
 
 # Carib Song
 
-*Original musical · opened 27 September 1945 at the Adelphi Theatre, London*
+*Original musical · opened 27 September 1945 at the Adelphi Theatre, New York*
 
 ## Summary
 
@@ -366,20 +397,17 @@ Carib Song is a 1945 Broadway musical with book and lyrics by William Archibald 
 | --- | --- |
 | Opened | 1945-09-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1945-10-27 |
 | Performances | 36 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Adelphi Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Adelphi Theatre | London | 1945-09-27 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -424,10 +452,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Ted Royal |
+| Musical Director | Pembroke Davenport |
 | composer | Baldwin Bergersen |
 | lyricist | William Archibald |
 | musical director | Pembroke Davenport |
@@ -436,6 +470,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Katherine Dunham |
+| Director | Katherine Dunham, Mary Hunter |
 | choreographer | Katherine Dunham |
 | director | Mary Hunter |
 
@@ -443,6 +479,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 
@@ -450,6 +489,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Stanton |
 | producer | George Stanton |
 
 ## Stage Crew
@@ -462,7 +502,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | William Archibald |
+| Lyrics | William Archibald |
+| Music | Baldwin Bergersen |
 
 ## Box Office
 
@@ -483,9 +527,7 @@ During Carnival, an unfaithful woman has an affair with a village fisherman. She
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -493,9 +535,8 @@ During Carnival, an unfaithful woman has an affair with a village fisherman. She
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

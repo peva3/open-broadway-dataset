@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-04-13"
-  closing: null
+  closing: "1939-05-01"
 counts:
   previews: null
   performances: 44
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1939-04-13"
-      end: null
+      end: "1939-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Guard"
+      performer: "Charles Desheim"
+      person_id: "16170"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -189,14 +196,29 @@ people:
       role: "director (staging)"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "scenic designer"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Costume Design"
       name: "Herbert Andrews"
       person_id: "46516"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -233,7 +255,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -263,12 +284,13 @@ sources:
 | --- | --- |
 | Opened | 1939-04-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-05-01 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -286,6 +308,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mary Liles |
 | Esther Kosak | Mae Grimes |
 | Guard | Charles De Sheim |
+| Guard | Charles Desheim |
 | Guard | Peter Leeds |
 | Henry | Phil Brown |
 | Husband | John O'Malley |
@@ -306,6 +329,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -316,18 +343,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Lewis |
 | director (staging) | Robert Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Herbert Andrews |
+| Scenic Design | Herbert Andrews |
 | scenic designer | Herbert Andrews |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -342,6 +373,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Paul Bowles |
+| Writer | William Saroyan |
 | playwright | William Saroyan |
 
 ## Box Office
@@ -362,7 +395,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

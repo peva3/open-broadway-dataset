@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-05-27"
   opening: "2005-06-16"
   closing: "2005-08-21"
 counts:
-  previews: null
+  previews: 23
   performances: 77
   intermissions: 1
 runtime_minutes: null
@@ -114,7 +114,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Marie-Louise"
+      performer: "Kathryn Meisle"
+      person_id: "62662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Enid Graham"
+      person_id: "31029"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Constance Middleton"
+      performer: "Kathleen McNenny"
+      person_id: "62526"
+      covers: null
+      start: null
+      end: null
+    - character: "Martha; Marie-Louise"
+      performer: "Tara Falk"
+      person_id: "103078"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Culver; Barbara Fawcett"
+      performer: "Lucy Martin"
+      person_id: "70037"
+      covers: null
+      start: null
+      end: null
+    - character: "John Middleton, F.R.C.S.; Bernard Kersal"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Mortimer Durham; Bentley"
+      performer: "Bob Ari"
+      person_id: "11918"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -138,6 +182,46 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Brokaw"
+      person_id: "74594"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kip Fagan"
+      person_id: "63895"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -170,8 +254,51 @@ people:
       role: "associate scenic designer"
       name: "Warren Karp"
       person_id: "109519"
+    - department: "design"
+      role: "Co-Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mary Louise Geiger"
+      person_id: "76014"
+    - department: "design"
+      role: "Co-Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Dennis Ballard"
+      person_id: "22999"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Jonathan Solari"
+      person_id: "59202"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Elizabeth Gaines"
+      person_id: "29574"
   producers:
     - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
@@ -181,6 +308,12 @@ people:
     - role: "production stage manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Production Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
+    - role: "Stage Manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
   orchestra: []
   replacements: []
 box_office:
@@ -336,11 +469,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -380,7 +510,8 @@ The Constant Wife was later published for general sale in April 1927.
 | Field | Value |
 | --- | --- |
 | Opened | 2005-06-16 |
-| Previewed from | — |
+| Previewed from | 2005-05-27 |
+| Previews | 23 |
 | Closed | 2005-08-21 |
 | Performances | 77 |
 | Intermissions | 1 |
@@ -403,7 +534,9 @@ No pre-Broadway engagement recorded.
 | Constance Middleton | Kate Burton |
 | John Middleton, F.R.C.S. | Tony Carlin |
 | John Middleton, F.R.C.S. | Michael Cumpsty |
+| Marie-Louise | Kathryn Meisle |
 | Marie-Louise Durham | Kathryn Meisle |
+| Martha | Enid Graham |
 | Martha Culver | Tara Falk |
 | Martha Culver | Enid Graham |
 | Mortimer Durham | John Ellison+Conlee |
@@ -413,7 +546,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Constance Middleton | Kathleen McNenny | Understudy/Swing |
+| John Middleton, F.R.C.S.; Bernard Kersal | Tony Carlin | Understudy/Swing |
+| Martha; Marie-Louise | Tara Falk | Understudy/Swing |
+| Mortimer Durham; Bentley | Bob Ari | Understudy/Swing |
+| Mrs. Culver; Barbara Fawcett | Lucy Martin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -425,6 +568,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kip Fagan |
+| Director | Mark Brokaw |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | assistant director | Kip Fagan |
 | director | Mark Brokaw |
 | roundabout associate artistic director | Scott Ellis |
@@ -434,6 +587,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Dennis Ballard |
+| Assistant Lighting Designer | Elizabeth Gaines |
+| Assistant to the Costume Designer | Jonathan Solari |
+| Associate Costume Designer | Tracy Christensen |
+| Associate Set Designer | Warren Karp |
+| Co-Sound Design | David Van+Tieghem, Jill Bc Du Boff |
+| Costume Design | Michael Krass |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Mary Louise Geiger |
 | assistant costume designer | Dennis Ballard |
 | assistant lighting designer | Elizabeth Gaines |
 | associate costume designer | Tracy Christensen |
@@ -447,6 +609,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Jim Carnahan, Mele Nagler |
+| Company Manager | Denys Baker |
+| General Manager | Nichole Larson |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | casting | Mele Nagler |
 | company manager | Denys Baker |
 | general manager | Nichole Larson |
@@ -458,6 +628,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lisa Buxbaum |
+| Stage Manager | Leslie C Lyter |
 | production stage manager | Lisa Buxbaum |
 | stage manager | Leslie C Lyter |
 
@@ -469,6 +641,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Technical Supervisor | Elisa Kuhar |
+| Dialect Coach | Deborah Hecht |
+| Original Music | David Van+Tieghem |
+| Photographer | Joan Marcus |
+| Playwright | W Somerset Maugham |
+| Set Design | Allen Moyer |
+| Technical Supervisor | Steve Beers |
 | assistant to mr. krass | Jonathan Solari |
 | dialect coach | Deborah Hecht |
 | playwright | W Somerset Maugham |
@@ -516,13 +695,9 @@ Called one of Maugham's "most clever and captivating creations", Constance is th
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

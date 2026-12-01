@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-06-25"
   opening: "2004-07-29"
   closing: "2004-09-12"
 counts:
-  previews: null
+  previews: 40
   performances: 53
   intermissions: 0
 runtime_minutes: null
@@ -135,7 +135,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Secretary"
+      performer: "Roxanna Hope Radja"
+      person_id: "96461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man in the Park"
+      performer: "Baylen Thomas"
+      person_id: "8704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lucas"
+      performer: "Chris Bowers"
+      person_id: "17680"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Maggie"
+      performer: "Roxanna Hope Radja"
+      person_id: "96461"
+      covers: null
+      start: null
+      end: null
+    - character: "Holga; Louise; Quentin's Mother"
+      performer: "Kathleen McNenny"
+      person_id: "62526"
+      covers: null
+      start: null
+      end: null
+    - character: "Lou; Mickey; Quentin's Father"
+      performer: "Ken Marks"
+      person_id: "63192"
+      covers: null
+      start: null
+      end: null
+    - character: "Quentin"
+      performer: "Baylen Thomas"
+      person_id: "8704"
+      covers: null
+      start: null
+      end: null
+    - character: "Dan; Man in the Park"
+      performer: "Chris Bowers"
+      person_id: "17680"
+      covers: null
+      start: null
+      end: null
+    - character: "Elsie; Secretary"
+      performer: "Lisa Louttit"
+      person_id: "68020"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -159,6 +216,50 @@ people:
       role: "associate director"
       name: "Todd Lundquist"
       person_id: "105243"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Todd Lundquist"
+      person_id: "105243"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -199,14 +300,71 @@ people:
       role: "assistant costume designer"
       name: "Tracy Christensen"
       person_id: "106065"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Hoover"
+      person_id: "92827"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Projection Design"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Brian Harms"
+      person_id: "pbp-brianharms"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jessica Kaplan"
+      person_id: "55173"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Catherine D Mardis"
+      person_id: "15353"
   producers:
     - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Andrea Saraffian"
+      person_id: "4600"
   orchestra: []
   replacements: []
 box_office:
@@ -297,11 +455,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -338,7 +493,8 @@ After the Fall is a play by the American dramatist Arthur Miller.
 | Field | Value |
 | --- | --- |
 | Opened | 2004-07-29 |
-| Previewed from | — |
+| Previewed from | 2004-06-25 |
+| Previews | 40 |
 | Closed | 2004-09-12 |
 | Performances | 53 |
 | Intermissions | 0 |
@@ -356,25 +512,39 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Dan | Ken Marks |
 | Elsie | Kathleen McNenny |
+| Ensemble; Lucas | Chris Bowers |
 | Holga | Vivienne Benesch |
 | Lou | Mark Nelson |
 | Louise | Jessica Hecht |
 | Lucas | Chris Bowers |
 | Maggie | Carla Gugino |
 | Man in the park | Baylen Thomas |
+| Man in the Park | Baylen Thomas |
 | Mickey | Jonathan Walker |
 | Nurse | Lisa Louttit |
 | Quentin | Peter Krause |
 | Quentin's Father | Dan Ziskie |
 | Quentin's Mother | Candy Buckley |
 | Secretary | Roxanna Hope |
+| Secretary | Roxanna Hope Radja |
 | Student | James O'Toole |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dan; Man in the Park | Chris Bowers | Understudy/Swing |
+| Elsie; Secretary | Lisa Louttit | Understudy/Swing |
+| Holga; Louise; Quentin's Mother | Kathleen McNenny | Understudy/Swing |
+| Lou; Mickey; Quentin's Father | Ken Marks | Understudy/Swing |
+| Maggie | Roxanna Hope Radja | Understudy/Swing |
+| Quentin | Baylen Thomas | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -384,6 +554,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Todd Lundquist |
+| Director | Michael Mayer |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | associate director | Todd Lundquist |
 | director | Michael Mayer |
 | fight director | J Steven White |
@@ -394,6 +575,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Brian Harms, Jessica Kaplan |
+| Assistant Sound Designer | Catherine D Mardis |
+| Associate Costume Designer | Tracy Christensen |
+| Associate Lighting Designer | Karen Spahn |
+| Costume Design | Michael Krass |
+| Hair Design | Paul Huntley |
+| Lighting Design | Donald Holder |
+| Projection Design | Elaine J McCarthy |
+| Scenic Design | Richard Hoover |
+| Sound Design | Dan Moses Schreier |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Tracy Christensen |
 | assistant scenic designer | Jessica Kaplan |
 | assistant sound designer | David Bullard |
@@ -409,6 +601,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate General Manager | Jean Haring |
+| Casting | Mele Nagler |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jessica Johnson |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Jean Haring |
 | casting | Mele Nagler |
@@ -421,6 +621,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Harker |
+| Stage Manager | Andrea Saraffian |
 | stage manager | Andrea O Saraffian |
 
 ## Orchestra
@@ -431,6 +633,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Fight Direction | J Steven White |
+| Photographer | Joan Marcus |
+| Roundabout Technical Supervisor | Steve Beers |
+| Writer | Arthur Miller |
 | dialect coach | Deborah Hecht |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
@@ -467,15 +674,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-17"
-  closing: null
+  closing: "1930-05-17"
 counts:
   previews: null
   performances: 71
@@ -22,7 +22,7 @@ venues:
     - name: "Eltinge 42nd Street Theatre"
       city: "New York"
       start: "1930-03-17"
-      end: null
+      end: "1930-05-17"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Katia"
+      performer: "Hortense Alden"
+      person_id: "47318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rakitin"
+      performer: "Eliot Cabot"
+      person_id: "29373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ignaty Illyich Shpichelsky"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yslaev"
+      performer: "John T Doyle"
+      person_id: "58638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beliaev"
+      performer: "Alexander Kirkland"
+      person_id: "2649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shaaf"
+      performer: "Charles Kraus"
+      person_id: "16586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalia Petrovna"
+      performer: "Alla Nazimova"
+      person_id: "3641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Semyenovna Yslaeva"
+      performer: "Minna Phillips"
+      person_id: "80269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bolshintsov"
+      performer: "Henry Travers"
+      person_id: "46419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kolia"
+      performer: "Eddie Wragge"
+      person_id: "26836"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,77 +199,34 @@ people:
       role: "director (staging)"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Staging"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1995-04-09"
-  last_week: "1995-06-11"
-  weeks: 10
-  total_gross: 1407371
-  total_attendance: 38369
-  total_performances: 55
-  average_ticket: 36.68
-  average_capacity_pct: 97.4
-  best_week: "1995-06-11"
-  best_week_gross: 164039
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1995-04-09"
-      gross: 133766
-      attendance: 3916
-      capacity_pct: 98.1
-      performances: 0
-    - week: "1995-04-16"
-      gross: 134397
-      attendance: 3874
-      capacity_pct: 97.04
-      performances: 0
-    - week: "1995-04-23"
-      gross: 126258
-      attendance: 3586
-      capacity_pct: 89.83
-      performances: 0
-    - week: "1995-04-30"
-      gross: 129035
-      attendance: 3752
-      capacity_pct: 93.99
-      performances: 8
-    - week: "1995-05-07"
-      gross: 138297
-      attendance: 3957
-      capacity_pct: 99.12
-      performances: 8
-    - week: "1995-05-14"
-      gross: 133626
-      attendance: 3824
-      capacity_pct: 95.79
-      performances: 8
-    - week: "1995-05-21"
-      gross: 141259
-      attendance: 3989
-      capacity_pct: 99.92
-      performances: 8
-    - week: "1995-05-28"
-      gross: 149739
-      attendance: 3990
-      capacity_pct: 99.95
-      performances: 8
-    - week: "1995-06-04"
-      gross: 156955
-      attendance: 3992
-      capacity_pct: 100.0
-      performances: 8
-    - week: "1995-06-11"
-      gross: 164039
-      attendance: 3489
-      capacity_pct: 99.89
-      performances: 7
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "A Month in the Country (play)"
   url: "https://en.wikipedia.org/wiki/A_Month_in_the_Country_%28play%29"
@@ -216,12 +243,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -238,9 +266,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # A Month in the Country
@@ -257,12 +282,13 @@ A Month in the Country (Russian: Месяц в деревне, romanized: Mesiat
 | --- | --- |
 | Opened | 1930-03-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-05-17 |
 | Performances | 71 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Eltinge 42nd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -275,22 +301,36 @@ No pre-Broadway engagement recorded.
 | Afanasy Ivanovich Bolshintsov | Henry Travers |
 | Aleksei Nikolaevich Belyaev | Alexander Kirkland |
 | Anna Semenovna | Minna Phillips |
+| Anna Semyenovna Yslaeva | Minna Phillips |
 | Arkady Sergeich Islaev | John T Doyle |
+| Beliaev | Alexander Kirkland |
+| Bolshintsov | Henry Travers |
 | Ignaty Illich Shpigelsky | Dudley Digges |
+| Ignaty Illyich Shpichelsky | Dudley Digges |
+| Katia | Hortense Alden |
 | Katya | Hortense Alden |
+| Kolia | Eddie Wragge |
 | Kolya | Eddie Wragge |
 | Lizaveta Bogdanovna | Eda Heinemann |
 | Matvei | Louis Veda |
 | Mikhailo Aleksandrovich Rakitin | Elliott Cabot |
+| Natalia Petrovna | Alla Nazimova |
 | Natalya Petrovna | Alla Nazimova |
+| Rakitin | Eliot Cabot |
 | Schaaf | Charles Kraus |
+| Shaaf | Charles Kraus |
 | Verochka | Eunice Stoddard |
+| Yslaev | John T Doyle |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -300,6 +340,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rouben Mamoulian |
 | director (staging) | Rouben Mamoulian |
 
 ## Design
@@ -310,6 +351,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -324,24 +366,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ivan Sergeyevitch Turgenev |
 | playwright | Ivan Sergeyevitch Turgenev |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 10 |
-| First report | 1995-04-09 |
-| Last report | 1995-06-11 |
-| Total gross | $1,407,371 |
-| Paid attendance | 38,369 |
-| Reported performances | 55 |
-| Average ticket | $36.68 |
-| Average capacity | 97.4% |
-| Best week | 1995-06-11 · $164,039 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -359,19 +389,18 @@ Rakitin struggles with his love for Natalya, and she wrestles with hers for Alek
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Month in the Country (play)](https://en.wikipedia.org/wiki/A_Month_in_the_Country_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

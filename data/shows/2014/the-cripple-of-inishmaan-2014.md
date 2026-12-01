@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2014-04-12"
   opening: "2014-04-20"
   closing: "2014-07-20"
 counts:
-  previews: null
-  performances: 0
+  previews: 9
+  performances: 105
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2014-04-20"
       end: "2014-07-20"
@@ -121,12 +121,54 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Billy"
+      performer: "Daniel Radcliffe"
+      person_id: "21046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aidan Redmond"
+      person_id: "1435"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Billy; Bartley McCormick"
+      performer: "Josh Salt"
+      person_id: "60324"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate Osbourne; Eileen Osbourne; Mammy"
+      performer: "Leslie Lyles"
+      person_id: "66723"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen McCormick"
+      performer: "Helen Cespedes"
+      person_id: "45064"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnnypateenmike; Babbybobby; Doctor"
+      performer: "Aidan Redmond"
+      person_id: "1435"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer and sound design"
+      name: "Alex Baranowski"
+      person_id: "2452"
+    - department: "music"
+      role: "Composer"
       name: "Alex Baranowski"
       person_id: "2452"
     - department: "direction"
@@ -135,6 +177,14 @@ people:
       person_id: "78724"
     - department: "direction"
       role: "associate director"
+      name: "Timothy Koch"
+      person_id: "105075"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Grandage"
+      person_id: "78724"
+    - department: "direction"
+      role: "Associate Director"
       name: "Timothy Koch"
       person_id: "105075"
     - department: "design"
@@ -149,6 +199,42 @@ people:
       role: "lighting design"
       name: "Paule Constable"
       person_id: "88198"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Costume Design"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Sound Design"
+      name: "Alex Baranowski"
+      person_id: "2452"
+    - department: "design"
+      role: "Hair and Make-up Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Amanda Seymour"
+      person_id: "pbp-amandaseymour"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "associate producer"
       name: "Just+For+Laughs+Theatricals"
@@ -156,7 +242,46 @@ people:
     - role: "producer"
       name: "Zeilinger Productions"
       person_id: "112536"
-  crew: []
+    - role: "Producer"
+      name: "Michael Grandage Company"
+      person_id: "pbp-michaelgrandagecompany"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "L.T.D. Productions"
+      person_id: "pbp-ltdproductions"
+    - role: "Producer"
+      name: "Stacey Mindich"
+      person_id: "100745"
+    - role: "Producer"
+      name: "Starry Night Entertainment"
+      person_id: "pbp-starrynightentertainment"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Martin McCallum"
+      person_id: "75315"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Zeilinger Productions"
+      person_id: "112536"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Just+For+Laughs+Theatricals"
+      person_id: "61553"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -166,7 +291,11 @@ people:
       performer: "Robert E Wankel"
       person_id: "94036"
       chair: null
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephen Rowe"
+      person_id: "101391"
+      character: "Doctor"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-04-13"
@@ -360,12 +489,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -391,7 +516,7 @@ sources:
 
 # The Cripple of Inishmaan
 
-*Revival production · opened 20 April 2014 at the Cort Theatre (Broadway), New York*
+*Revival production · opened 20 April 2014 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -403,12 +528,13 @@ The play is set on the small Aran Islands community of Inishmaan (Inis Meáin) o
 | Field | Value |
 | --- | --- |
 | Opened | 2014-04-20 |
-| Previewed from | — |
+| Previewed from | 2014-04-12 |
+| Previews | 9 |
 | Closed | 2014-07-20 |
-| Performances | unknown |
+| Performances | 105 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -422,6 +548,7 @@ No pre-Broadway engagement recorded.
 | Babbybobby | Aidan Redmond |
 | Babbybobby | Padraic Delaney |
 | Bartley McCormick | Conor MacNeill |
+| Billy | Daniel Radcliffe |
 | Billy | Josh Salt |
 | Billy Claven | Daniel Radcliffe |
 | Doctor | Gary Lilburn |
@@ -432,23 +559,38 @@ No pre-Broadway engagement recorded.
 | Kate Osbourne | Ingrid Craigie |
 | Mammy | June Watson |
 | Mammy | Leslie Lyles |
+| Unnamed role | Aidan Redmond |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy; Bartley McCormick | Josh Salt | Understudy/Swing |
+| Helen McCormick | Helen Cespedes | Understudy/Swing |
+| Johnnypateenmike; Babbybobby; Doctor | Aidan Redmond | Understudy/Swing |
+| Kate Osbourne; Eileen Osbourne; Mammy | Leslie Lyles | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Doctor | Stephen Rowe | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Alex Baranowski |
 | composer and sound design | Alex Baranowski |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Timothy Koch |
+| Director | Michael Grandage |
 | associate director | Timothy Koch |
 | director | Michael Grandage |
 
@@ -456,6 +598,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Amanda Seymour |
+| Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Designer | Timothy R Mackabee |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Christopher Oram |
+| Hair and Make-up Design | Campbell Young Associates |
+| Lighting Design | Paule Constable |
+| Scenic Design | Christopher Oram |
+| Sound Design | Alex Baranowski |
 | hair and makeup design | Campbell Young Associates |
 | lighting design | Paule Constable |
 | scenic and costume design | Christopher Oram |
@@ -464,6 +615,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Just+For+Laughs+Theatricals |
+| Company Manager | Thom Clay |
+| General Press Representative | Aperture Public Relations |
+| Marketing and Interactive | Serino Coyne |
+| Press Representative | Adrian Bryan Brown, Christine Olver, Jim Byk |
+| Producer | Arielle Tepper, L.T.D. Productions, Martin McCallum, Michael Grandage Company, Scott M. Delman, Stacey Mindich, Starry Night Entertainment, Stephanie P McClelland, The Shubert Organization, Zeilinger Productions |
+| U.K. Casting | Anne McNulty |
+| U.S. Casting Consultant | Telsey + Company |
 | associate producer | Just+For+Laughs+Theatricals |
 | casting | Anne McNulty CDG |
 | general manager | Ltd. 101 Productions |
@@ -471,7 +631,10 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Peter Wolf |
+| Stage Manager | Lisa Buxbaum |
 
 ## Orchestra
 
@@ -484,6 +647,12 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Actors are appearing with the permission of | Actors' Equity Association |
+| General Management | 101 Productions, Ltd. |
+| Playwright | Martin McDonagh |
+| Production Management | Aurora Productions |
+| Production Photography | Hugo Glendinning, Johan Persson |
+| Voice and Dialect Coach | Penny Dyer |
 | playwright | Martin McDonagh |
 | voice and dialect coach | Penny Dyer |
 
@@ -533,13 +702,8 @@ Billy is being tended to by Dr. McSharry in his aunts' shop. McSharry discovers 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

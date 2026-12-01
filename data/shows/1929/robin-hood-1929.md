@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-18"
-  closing: null
+  closing: "1930-01-04"
 counts:
   previews: null
   performances: 31
@@ -23,7 +23,7 @@ venues:
     - name: "Jolson's 59th Street Theatre"
       city: "New York"
       start: "1929-11-18"
-      end: null
+      end: "1930-01-04"
       note: null
   pre_broadway:
     flagged: false
@@ -339,6 +339,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chorus"
+      performer: "Dean Dickens"
+      person_id: "22565"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -359,7 +366,18 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tams"
+      person_id: "pbp-tams"
+  producers:
+    - role: "Producer"
+      name: "Jolson Theatre Musical Comedy Company"
+      person_id: "pbp-jolsontheatremusicalcomedycompany"
   crew: []
   orchestra: []
   replacements: []
@@ -396,7 +414,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -426,12 +443,13 @@ sources:
 | --- | --- |
 | Opened | 1929-11-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-01-04 |
 | Performances | 31 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Jolson's 59th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -450,6 +468,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Bronek Wrobleski |
 | Chorus | Catherine Kent |
 | Chorus | Daniel Medwin |
+| Chorus | Dean Dickens |
 | Chorus | Dene Dickens |
 | Chorus | Donald Catlin |
 | Chorus | Dorothy Wadleigh |
@@ -492,6 +511,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -504,15 +527,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Tams |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jolson Theatre Musical Comedy Company |
 
 ## Stage Crew
 
@@ -524,7 +552,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional lyrics | Clement Scott |
+| Additional music | Louis Kroll |
+| Libretto | Harry B Smith |
+| Music | Reginald De Koven |
 
 ## Box Office
 
@@ -544,7 +577,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

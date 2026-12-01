@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-03-23"
   opening: "2000-04-16"
   closing: "2000-09-03"
 counts:
-  previews: null
+  previews: 28
   performances: 161
   intermissions: 1
 runtime_minutes: null
@@ -276,7 +276,204 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jason Pebworth"
+      person_id: "pbp-jasonpebworth"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Wooten"
+      person_id: "53211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Priest"
+      performer: "Hank Campbell"
+      person_id: "43045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashley Howard Wilkinson"
+      person_id: "pbp-ashleyhowardwilkinson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian Noonan"
+      person_id: "pbp-briannoonan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soul Girl; Disciple"
+      performer: "Merle Dandridge"
+      person_id: "78260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessica Ferraro"
+      person_id: "pbp-jessicaferraro"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle"
+      performer: "D'Monroe"
+      person_id: "pbp-dmonroe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Luther Creek"
+      person_id: "70246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soul Girl; Disciple"
+      performer: "Deidre Goodwin"
+      person_id: "22795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soul Girl; Disciple"
+      performer: "Lana Gordon"
+      person_id: "64545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle"
+      performer: "Joseph Melendez"
+      person_id: "59849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Priest"
+      performer: "Devin Richards"
+      person_id: "23204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle"
+      performer: "Alexander Selma"
+      person_id: "2699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apostle"
+      performer: "David St Louis"
+      person_id: "22306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Priest"
+      performer: "Timothy Warmen"
+      person_id: "105114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Disciple"
+      performer: "Andrew Wright"
+      person_id: "4823"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Bernard Dotson"
+      person_id: "9582"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Keenah Reid"
+      person_id: "62939"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Annas; King Herod"
+      performer: "Adam Simmons"
+      person_id: "829"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesus of Nazareth"
+      performer: "Max von Essen"
+      person_id: "77447"
+      covers: null
+      start: null
+      end: null
+    - character: "Annas; Judas Iscariot"
+      performer: "Manoel Felciano"
+      person_id: "71887"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Magdalene"
+      performer: "Merle Dandridge"
+      person_id: "78260"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Magdalene"
+      performer: "Shayna Steele"
+      person_id: "99602"
+      covers: null
+      start: null
+      end: null
+    - character: "Pontius Pilate"
+      performer: "Timothy Warmen"
+      person_id: "105114"
+      covers: null
+      start: null
+      end: null
+    - character: "King Herod"
+      performer: "Ray Walker"
+      person_id: "91646"
+      covers: null
+      start: null
+      end: null
+    - character: "Caiaphas"
+      performer: "Devin Richards"
+      person_id: "23204"
+      covers: null
+      start: null
+      end: null
+    - character: "Caiaphas"
+      performer: "David St Louis"
+      person_id: "22306"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter; Simon Zealotes"
+      performer: "Anthony Manough"
+      person_id: "6210"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter"
+      performer: "Andrew Wright"
+      person_id: "4823"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -304,6 +501,22 @@ people:
       role: "lyricist"
       name: "Tim Rice"
       person_id: "104990"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Simon Lee"
+      person_id: "100288"
     - department: "direction"
       role: "assistant choreographer"
       name: "Denny Berry"
@@ -316,6 +529,22 @@ people:
       role: "assistant director"
       name: "Kevin Moriarty"
       person_id: "63683"
+    - department: "direction"
+      role: "Director"
+      name: "Gale Edwards"
+      person_id: "37544"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anthony Van+Laast"
+      person_id: "6275"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kevin Moriarty"
+      person_id: "63683"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Denny Berry"
+      person_id: "23091"
     - department: "design"
       role: "assistant lighting designer"
       name: "Jeff Brangan"
@@ -340,6 +569,42 @@ people:
       role: "costume designer"
       name: "Roger Kirk"
       person_id: "95406"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "Costume Design"
+      name: "Roger Kirk"
+      person_id: "95406"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark McCullough"
+      person_id: "74723"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard Ryan"
+      person_id: "93106"
+    - department: "design"
+      role: "Hair"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Wigs"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "John Gibson"
+      person_id: "57550"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeff Brangan"
+      person_id: "54146"
   producers:
     - role: "producer"
       name: "Really Useful Superstar+Company"
@@ -347,6 +612,12 @@ people:
     - role: "producer (in association with)"
       name: "Terry Allen Kramer"
       person_id: "103515"
+    - role: "Producer"
+      name: "The Really Useful White Company, Inc."
+      person_id: "pbp-thereallyusefulwhitecompanyinc"
+    - role: "Producer"
+      name: "Nederlander Producing Company of America, Inc."
+      person_id: "pbp-nederlanderproducingcompanyofamericainc"
   crew:
     - role: "production stage manager"
       name: "Bonnie Panson"
@@ -355,6 +626,18 @@ people:
       name: "Ira Mont"
       person_id: "48368"
     - role: "assistant stage manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Production Manager"
+      name: "Elisa Cardone"
+      person_id: "pbp-elisacardone"
+    - role: "Production Stage Manager"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Assistant Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
   orchestra:
@@ -406,7 +689,95 @@ people:
       performer: "Theresa MacDonnell"
       person_id: "104246"
       chair: null
-  replacements: []
+    - instrument: "Bass"
+      performer: "Joe Quigley"
+      person_id: "56473"
+      chair: null
+    - instrument: "Bass Trombone / Tuba"
+      performer: "John Hahn"
+      person_id: "57635"
+      chair: null
+    - instrument: "Drums"
+      performer: "Gary Tillman"
+      person_id: "37779"
+      chair: null
+    - instrument: "Flute / Clarinet / Tenor Sax"
+      performer: "Scott Shachter"
+      person_id: "99058"
+      chair: null
+    - instrument: "Flute / Piccolo"
+      performer: "Gretchen Pusch"
+      person_id: "42081"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Theresa MacDonnell"
+      person_id: "104246"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Lawrence DiBello"
+      person_id: "65282"
+      chair: null
+    - instrument: "Guitar"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Doug Quinn"
+      person_id: "25604"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Mark Berman"
+      person_id: "74582"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "TO Sterrett"
+      person_id: "102899"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Jim Laev"
+      person_id: "55503"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Howard Joines"
+      person_id: "47447"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Robert Suttmann"
+      person_id: "94862"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "Trumpet / Flugal Horn"
+      performer: "Lorraine Cohen Moses"
+      person_id: "68720"
+      chair: null
+    - instrument: "Trumpet / Piccolo Trumpet"
+      performer: "Tino Gagliardi"
+      person_id: "105155"
+      chair: null
+    - instrument: "Trumpet / Piccolo Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ashley Howard Wilkinson"
+      person_id: "pbp-ashleyhowardwilkinson"
+      character: "Caiaphas"
+    - role: "Replacement Performer"
+      name: "Danny Rockett"
+      person_id: "pbp-dannyrockett"
+      character: "Disciple; Jesus of Nazareth; Judas Iscariot"
+    - role: "Replacement Performer"
+      name: "Sloan Just"
+      person_id: "100418"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Joe Paparella"
+      person_id: "56455"
+      character: "Swing; Jesus of Nazareth"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-03-26"
@@ -570,11 +941,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -612,7 +980,8 @@ Initially unable to get backing for a stage production, the composers released t
 | Field | Value |
 | --- | --- |
 | Opened | 2000-04-16 |
-| Previewed from | — |
+| Previewed from | 2000-03-23 |
+| Previews | 28 |
 | Closed | 2000-09-03 |
 | Performances | 161 |
 | Intermissions | 1 |
@@ -629,12 +998,16 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Annas | Ray Walker |
+| Apostle | David St Louis |
+| Apostle | Alexander Selma |
 | Apostle | Eric Millegan |
 | Apostle | Joe Wilson Jr. |
+| Apostle | Joseph Melendez |
 | Apostle | Anthony Manough |
 | Apostle | Manoel Felciano |
 | Apostle | Michael Seelbach |
 | Apostle | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Apostle | D'Monroe |
 | Apostle/Disciple | David St Louis |
 | Apostle/Disciple | Alexander Selma |
 | Apostle/Disciple | Andrew Wright |
@@ -643,6 +1016,7 @@ No pre-Broadway engagement recorded.
 | Disciple | Somer Lee Graham |
 | Disciple | Christian Borle |
 | Disciple | Daniel C Levine |
+| Disciple | Andrew Wright |
 | Disciple | J Todd Howell |
 | Disciple | Lana Gordon |
 | Disciple | Lisa Brescia |
@@ -651,6 +1025,9 @@ No pre-Broadway engagement recorded.
 | Disciple | Shayna Steele |
 | Guard | Timothy Warmen |
 | Guard | Hank Campbell |
+| Guard; Priest | Timothy Warmen |
+| Guard; Priest | Devin Richards |
+| Guard; Priest | Hank Campbell |
 | Jesus of Nazareth | Glenn Carter |
 | Judas Iscariot | Tony Vincent |
 | King Herod | Paul Kandel |
@@ -663,17 +1040,53 @@ No pre-Broadway engagement recorded.
 | Priest | Devin Richards |
 | Simon Zealotes | Michael K Lee |
 | Soul Girl | Deidre Goodwin |
+| Soul Girl; Disciple | Deidre Goodwin |
+| Soul Girl; Disciple | Lana Gordon |
+| Soul Girl; Disciple | Merle Dandridge |
+| Unnamed role | Jason Wooten |
+| Unnamed role | Luther Creek |
+| Unnamed role | Ashley Howard Wilkinson |
+| Unnamed role | Brian Noonan |
+| Unnamed role | Jason Pebworth |
+| Unnamed role | Jessica Ferraro |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annas; Judas Iscariot | Manoel Felciano | Understudy/Swing |
+| Caiaphas | David St Louis | Understudy/Swing |
+| Caiaphas | Devin Richards | Understudy/Swing |
+| Jesus of Nazareth | Max von Essen | Understudy/Swing |
+| King Herod | Ray Walker | Understudy/Swing |
+| Mary Magdalene | Merle Dandridge | Understudy/Swing |
+| Mary Magdalene | Shayna Steele | Understudy/Swing |
+| Peter | Andrew Wright | Understudy/Swing |
+| Peter; Simon Zealotes | Anthony Manough | Understudy/Swing |
+| Pontius Pilate | Timothy Warmen | Understudy/Swing |
+| Swing | Keenah Reid | Understudy/Swing |
+| Swing | Bernard Dotson | Understudy/Swing |
+| Swing; Annas; King Herod | Adam Simmons | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Caiaphas | Ashley Howard Wilkinson | Replacement Performer |
+| Disciple; Jesus of Nazareth; Judas Iscariot | Danny Rockett | Replacement Performer |
+| Swing | Sloan Just | Replacement Performer |
+| Swing; Jesus of Nazareth | Joe Paparella | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Patrick Vaccariello |
+| Musical Director | Patrick Vaccariello |
+| Musical Supervisor | Simon Lee |
+| Orchestrations | Andrew Lloyd+Webber |
 | associate conductor | Jim Laev |
 | composer | Andrew Lloyd+Webber |
 | lyricist | Tim Rice |
@@ -685,6 +1098,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Denny Berry |
+| Assistant Director | Kevin Moriarty |
+| Choreographer | Anthony Van+Laast |
+| Director | Gale Edwards |
 | assistant choreographer | Denny Berry |
 | assistant director | Kevin Moriarty |
 | director | Gale Edwards |
@@ -693,6 +1110,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Jeff Brangan |
+| Associate Costume Design | Nancy Palmatier |
+| Associate Sound Design | John Gibson |
+| Costume Design | Roger Kirk |
+| Hair | David H Lawrence |
+| Lighting Design | Mark McCullough |
+| Scenic Design | Peter J Davison |
+| Sound Design | Richard Ryan |
+| Wigs | David H Lawrence |
 | assistant lighting designer | Jeff Brangan |
 | associate scenic designer | Larry Gruber |
 | associate sound designer | John Gibson |
@@ -704,6 +1130,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant General Manager | Matthew W Krawiec |
+| Casting | Johnson Liff Associates |
+| Company Manager | Susan Sampliner |
+| General Manager | Charlotte W Wilcox, The Charlotte Wilcox Company |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Karpel Group |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Matt Polk |
+| Press Representative for Andrew Lloyd Webber and The Really Useful Group | Brown Lloyd James - Peter Brown |
+| Producer | Nederlander Producing Company of America, Inc., The Really Useful White Company, Inc. |
 | casting | Tara Rubin |
 | company manager | Susan Sampliner |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -717,6 +1153,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kenneth J McGee |
+| Production Manager | Elisa Cardone |
+| Production Stage Manager | Bonnie Panson |
+| Stage Manager | Ira Mont |
 | assistant stage manager | Kenneth J McGee |
 | production stage manager | Bonnie Panson |
 | stage manager | Ira Mont |
@@ -725,6 +1165,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Joe Quigley |
+| Bass Trombone / Tuba | John Hahn |
+| Drums | Gary Tillman |
+| Flute / Clarinet / Tenor Sax | Scott Shachter |
+| Flute / Piccolo | Gretchen Pusch |
+| French Horn | Lawrence DiBello, Theresa MacDonnell |
+| Guitar | Doug Quinn, JJ McGeehan |
+| Keyboard | Jim Laev, Mark Berman, TO Sterrett |
+| Percussion | Howard Joines |
+| Trombone | Charles Gordon, Robert Suttmann |
+| Trumpet / Flugal Horn | Lorraine Cohen Moses |
+| Trumpet / Piccolo Trumpet | Robert Millikan, Tino Gagliardi |
 | bass | Joe Quigley |
 | bass trombone / tuba | John Hahn |
 | drums | Gary Tillman |
@@ -742,6 +1194,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Supervision | Kristen Allen Blodgette |
+| Associate Set Design | Larry Gruber |
+| Dance Captain | Bernard Dotson |
+| Fight Captain | Bernard Dotson |
+| Lyrics | Tim Rice |
+| Moving Light Programmer | Stuart Porter |
+| Music | Andrew Lloyd+Webber |
+| Music Preparation | Miller Music Services |
+| Music Preparation Supervisor | Peter Miller |
+| Musical Coordinator | David Lai |
+| Photographer | Ivan Kyncl |
+| Produced In Association with | Terry Allen Kramer |
+| Production Supervisor | Arthur P Siccardi |
+| Rehearsal Pianist | Tim Stella |
+| Synthesizer Programmer | Stuart Andrews |
 | bookwriter | Tom O'Horgan |
 | dance captain | Bernard Dotson |
 | music preparation | Miller Music Services |
@@ -794,12 +1261,8 @@ The remaining apostles fall asleep as Jesus retreats to the Garden of Gethsemane
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

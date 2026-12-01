@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-06-16"
   opening: "1997-06-19"
   closing: "1998-08-02"
 counts:
-  previews: null
+  previews: 4
   performances: 332
   intermissions: 1
 runtime_minutes: null
@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Beverly Durand"
+      person_id: "10929"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,12 +171,92 @@ people:
       role: "music arranger"
       name: "Lisandro Adrover"
       person_id: "68071"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lisandro Adrover"
+      person_id: "68071"
     - department: "direction"
       role: "assistant director"
       name: "Carlos Diaz"
       person_id: "14503"
     - department: "direction"
       role: "choreographer"
+      name: "Carolina Zokalski"
+      person_id: "14888"
+    - department: "direction"
+      role: "Director"
+      name: "Luis Bravo"
+      person_id: "70121"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Carlos Diaz"
+      person_id: "14503"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Miriam Larici"
+      person_id: "80413"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Diego DiFalco"
+      person_id: "23564"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Luis Castro"
+      person_id: "70125"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Claudia Mendoza"
+      person_id: "18852"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carlos Gavito"
+      person_id: "14508"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Marcela Durán"
+      person_id: "72100"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jorge Torres"
+      person_id: "59288"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Karina Piazza"
+      person_id: "61870"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carlos Vera"
+      person_id: "14539"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Laura Marcarie"
+      person_id: "64965"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Guillermo Merlo"
+      person_id: "42155"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Cecilia Saia"
+      person_id: "15677"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gabriel Ortega"
+      person_id: "37443"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sandra Bootz"
+      person_id: "98464"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Pedro Calveyra"
+      person_id: "88431"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Nora Robles"
+      person_id: "85215"
+    - department: "direction"
+      role: "Choreographer"
       name: "Carolina Zokalski"
       person_id: "14888"
     - department: "design"
@@ -188,6 +275,26 @@ people:
       role: "sound designer"
       name: "Tom Craft"
       person_id: "105340"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Luis Bravo"
+      person_id: "70121"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miro Affonso"
+      person_id: "pbp-miroaffonso"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Craft"
+      person_id: "105340"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
   producers:
     - role: "associate producer"
       name: "Joe Watson"
@@ -195,6 +302,27 @@ people:
     - role: "producer"
       name: "Thomas Viertel"
       person_id: "104792"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Interamerica, Inc."
+      person_id: "pbp-interamericainc"
+    - role: "Associate Producer"
+      name: "Joe Watson"
+      person_id: "56537"
   crew:
     - role: "stage manager"
       name: "Jorge González"
@@ -202,6 +330,12 @@ people:
     - role: "production manager"
       name: "Mark Gilmore"
       person_id: "74637"
+    - role: "Production Manager"
+      name: "Mark Gilmore"
+      person_id: "74637"
+    - role: "Stage Manager"
+      name: "Jorge González"
+      person_id: "59284"
   orchestra:
     - instrument: "cello"
       performer: "Dino Quarleri"
@@ -226,6 +360,34 @@ people:
     - instrument: "bass"
       performer: "Silvio Acosta"
       person_id: "100251"
+      chair: null
+    - instrument: "Bass"
+      performer: "Silvio Acosta"
+      person_id: "100251"
+      chair: null
+    - instrument: "Cello"
+      performer: "Dino Carlos Quarleri"
+      person_id: "23607"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Mario Araolaza"
+      person_id: "73914"
+      chair: null
+    - instrument: "Piano"
+      performer: "Fernando Marzan"
+      person_id: "33710"
+      chair: null
+    - instrument: "Viola"
+      performer: "Oscar Hasbun"
+      person_id: "86225"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rodion Boshoer"
+      person_id: "95299"
+      chair: null
+    - instrument: "Violin"
+      performer: "Humberto Ridolfi"
+      person_id: "47792"
       chair: null
   replacements: []
 box_office:
@@ -560,7 +722,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -590,7 +751,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1997-06-19 |
-| Previewed from | — |
+| Previewed from | 1997-06-16 |
+| Previews | 4 |
 | Closed | 1998-08-02 |
 | Performances | 332 |
 | Intermissions | 1 |
@@ -624,6 +786,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Pedro Calveyra |
 | Dancer | Sandra Bootz |
 | Singer | Carlos Morel |
+| Unnamed role | Beverly Durand |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -631,16 +794,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Lisandro Adrover |
 | music arranger | Lisandro Adrover |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Carlos Diaz |
+| Choreographer | Carlos Gavito, Carlos Vera, Carolina Zokalski, Cecilia Saia, Claudia Mendoza, Diego DiFalco, Gabriel Ortega, Guillermo Merlo, Jorge Torres, Karina Piazza, Laura Marcarie, Luis Castro, Marcela Durán, Miriam Larici, Nora Robles, Pedro Calveyra, Sandra Bootz |
+| Director | Luis Bravo |
 | assistant director | Carlos Diaz |
 | choreographer | Carolina Zokalski |
 
@@ -648,6 +819,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miro Affonso |
+| Hair Design | Jean Luc Don Vito |
+| Lighting Design | Luis Bravo |
+| Make-Up Design | Jean Luc Don Vito |
+| Sound Design | Tom Craft |
 | costume designer | Argemira Affonso |
 | hair designer | Jean Luc Don Vito |
 | lighting designer | Luis Bravo |
@@ -657,6 +833,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Joe Watson |
+| Company Manager | Miguel Barreiro |
+| General Manager | Richard Frankel Productions |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Leanne Schanzer Promotions |
+| New York Company Manager | Richard Biederman |
+| Press Representative | Adrian Bryan Brown, Chris Boneau, Jackie Green, John Wimbs, Stephen Pitalo |
+| Producer | Interamerica, Inc., Jujamcyn Theaters, Marc Routh, Richard Frankel, Steven Baruch, Tom Viertel |
 | advertising | Inc. Serino Coyne |
 | associate producer | Joe Watson |
 | company manager | Miguel Barreiro |
@@ -669,6 +854,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Mark Gilmore |
+| Stage Manager | Jorge González |
 | production manager | Mark Gilmore |
 | stage manager | Jorge González |
 
@@ -676,6 +863,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Silvio Acosta |
+| Cello | Dino Carlos Quarleri |
+| Keyboard | Mario Araolaza |
+| Piano | Fernando Marzan |
+| Viola | Oscar Hasbun |
+| Violin | Humberto Ridolfi, Rodion Boshoer |
 | bass | Silvio Acosta |
 | cello | Dino Quarleri |
 | keyboards | Mario Araolaza |
@@ -687,6 +880,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bandoneón | Carlos Niesi, Hector Del Curto, Lisandro Adrover, Victor Lavallén |
+| Conception | Luis Bravo |
+| Dance Captain | Jorge Torres |
+| Music Arrangements | Lisandro Adrover |
+| New York Production Supervisor | Jim Woolley |
+| New York Technical Supervison | Tech Production Services, Inc. |
+| Photographer | Marty Sohl |
+| Promotions | Scott Walton Communications, TMG - The Marketing Group |
+| Technical Supervison | Peter Fulbright |
 | conceiver | Luis Bravo |
 | promotions | Scott Walton Communications |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -728,7 +930,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

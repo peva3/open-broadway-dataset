@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1948-12-07"
-  closing: null
+  closing: "1949-01-09"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1948-12-07"
-      end: null
+      end: "1949-01-09"
       note: null
   pre_broadway:
     flagged: false
@@ -56,6 +56,10 @@ people:
       role: "lyricist"
       name: "Gian Carlo Menotti"
       person_id: "40410"
+    - department: "music"
+      role: "Musical Director"
+      name: "Emanuel Balaban"
+      person_id: "30526"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -63,6 +67,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Edith Luytens"
       person_id: "27130"
+    - role: "Producer"
+      name: "New York City Center Drama Company"
+      person_id: "pbp-newyorkcitycenterdramacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -98,7 +105,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -142,12 +148,13 @@ The Telephone (1988 film), a comedy-drama film starring Whoopi Goldberg
 | --- | --- |
 | Opened | 1948-12-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1949-01-09 |
 | Performances | 40 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -166,10 +173,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Emanuel Balaban |
 | lyricist | Gian Carlo Menotti |
 | musical director | Emanuel Balaban |
 
@@ -185,6 +197,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Center Drama Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Edith Luytens |
 
@@ -198,7 +211,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Libretto | Gian Carlo Menotti |
+| Music | Gian Carlo Menotti |
+| Produced by Arrangement with | Chandler Cowles, Edith Luytens, Efrem Zimbalist Jr., The Ballet Society |
 
 ## Box Office
 
@@ -218,7 +235,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

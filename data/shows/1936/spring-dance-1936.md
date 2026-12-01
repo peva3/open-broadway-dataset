@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-08-25"
-  closing: null
+  closing: "1936-09-12"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1936-08-25"
-      end: null
+      end: "1936-09-12"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Doc Boyd"
+      performer: "Thomas Neal"
+      person_id: "104676"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,11 +136,22 @@ people:
       role: "director (staging)"
       name: "Jed Harris"
       person_id: "54127"
+    - department: "direction"
+      role: "Staging"
+      name: "Jed Harris"
+      person_id: "54127"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "Producer"
+      name: "Jed Harris"
+      person_id: "54127"
   crew: []
   orchestra: []
   replacements: []
@@ -170,7 +188,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -200,12 +217,13 @@ sources:
 | --- | --- |
 | Opened | 1936-08-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-09-12 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -217,6 +235,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alex Benson | Louise Platt |
 | Buck Buchanan | Brooks Bowman |
+| Doc Boyd | Thomas Neal |
 | Doc Boyd | Tom Neal |
 | Frances Fenn | Peggy O'Donnell |
 | John Hatton | Jack Warren |
@@ -235,6 +254,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -243,17 +266,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jed Harris |
 | director (staging) | Jed Harris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jed Harris |
 
 ## Stage Crew
 
@@ -267,6 +294,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Eleanor Golden, Eloise Barrangon |
+| Writer | Philip Barry |
 | playwright | Philip Barry |
 
 ## Box Office
@@ -287,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

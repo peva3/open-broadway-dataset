@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1933-07-05"
       end: "1933-07-29"
@@ -233,6 +233,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Clarisse"
+      performer: "Phyllis Cameron"
+      person_id: "90018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey Benson"
+      performer: "Max Hoffman"
+      person_id: "77349"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -257,8 +271,24 @@ people:
       role: "composer (additional music)"
       name: "Serge Walter"
       person_id: "99295"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Hoffman Sr."
+      person_id: "77350"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Charles L Cooke"
+      person_id: "16590"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Henry Redfield"
+      person_id: "46339"
     - department: "direction"
       role: "director (staging)"
+      name: "Theodore Hammerstein"
+      person_id: "104142"
+    - department: "direction"
+      role: "Staging"
       name: "Theodore Hammerstein"
       person_id: "104142"
     - department: "design"
@@ -269,8 +299,23 @@ people:
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Costume Design"
+      name: "Billi Livingston"
+      person_id: "11334"
   producers:
     - role: "producer"
+      name: "Harry Meyer"
+      person_id: "44242"
+    - role: "Producer"
       name: "Harry Meyer"
       person_id: "44242"
   crew: []
@@ -334,7 +379,7 @@ sources:
 
 # Shady Lady
 
-*Original musical · opened 05 July 1933 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 05 July 1933 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -346,11 +391,12 @@ Shady Lady is a musical in two acts with a book by Estelle Morando, music by Sam
 | --- | --- |
 | Opened | 1933-07-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-07-29 |
 | Performances | 30 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -362,6 +408,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Al Darcy | Lester Allen |
+| Clarisse | Phyllis Cameron |
 | Clarisse | Phyllys Cameron |
 | Francine | Audrey Christie |
 | Gentleman of the Ensemble | Tully Millet |
@@ -370,6 +417,7 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | Ed Murray |
 | Gentleman of the Ensemble | Emmett O'Brien |
 | Gentleman of the Ensemble | Maurice Ash |
+| Geoffrey Benson | Max Hoffman |
 | Geoffrey Benson | Max Hoffmann Jr. |
 | Lady of the Ensemble | Beth Reynolds |
 | Lady of the Ensemble | Dorothy Van Hest |
@@ -397,10 +445,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Charles L Cooke, Henry Redfield |
+| Musical Director | Max Hoffman Sr. |
 | composer | Sam H Stept |
 | composer (additional music) | Serge Walter |
 | lyricist | Bud Green |
@@ -411,12 +465,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Theodore Hammerstein |
 | director (staging) | Theodore Hammerstein |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Billi Livingston, Brooks |
+| Scenic Design | Tom Adrian Cracraft |
 | costume designer | Billi Livingston |
 | scenic designer | Tom Adrian Cracraft |
 
@@ -424,6 +481,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Meyer |
 | producer | Harry Meyer |
 
 ## Stage Crew
@@ -438,6 +496,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Serge Walter |
+| Additional Music | Serge Walter |
+| Book | Estelle Morando |
+| Dances and Ensembles | Jack Donohue |
+| Lyrics | Bud Green, Stanley Adams |
+| Music | Jesse Greer, Sam H Stept |
+| Uncredited Revisions | Irving Caesar |
 | bookwriter | Estelle Morando |
 
 ## Box Office

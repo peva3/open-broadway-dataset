@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-02-22"
   opening: "1989-03-07"
   closing: "1989-04-09"
 counts:
-  previews: null
+  previews: 15
   performances: 47
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Barbara Smith; Mary Smith"
+      performer: "Alexandra O'Karma"
+      person_id: "2760"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby Franklyn; Detective Sgt. Porterhouse; John Smith"
+      performer: "Doug Stender"
+      person_id: "25612"
+      covers: null
+      start: null
+      end: null
+    - character: "Detective Sgt. Troughton; Stanley Gardner; The Reporter"
+      performer: "Ian Stuart"
+      person_id: "47959"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Ray Cooney"
+      person_id: "91493"
+    - department: "direction"
+      role: "Director"
       name: "Ray Cooney"
       person_id: "91493"
     - department: "design"
@@ -116,6 +138,18 @@ people:
       role: "lighting designer"
       name: "Marilyn Rennagel"
       person_id: "73870"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Lynch"
+      person_id: "12898"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -123,11 +157,29 @@ people:
     - role: "producer"
       name: "Strada Entertainment Trust"
       person_id: "101790"
+    - role: "Producer"
+      name: "Donald Taffner"
+      person_id: "24386"
+    - role: "Producer"
+      name: "Paul Elliott"
+      person_id: "pbp-paulelliott"
+    - role: "Producer"
+      name: "Strada Entertainment Trust"
+      person_id: "101790"
+    - role: "Original Producer"
+      name: "The Theatre of Comedy Company"
+      person_id: "pbp-thetheatreofcomedycompany"
   crew:
     - role: "production stage manager"
       name: "Amy Pell"
       person_id: "4416"
     - role: "stage manager"
+      name: "Travis Decastro"
+      person_id: "106100"
+    - role: "Production Stage Manager"
+      name: "Amy Pell"
+      person_id: "4416"
+    - role: "Stage Manager"
       name: "Travis Decastro"
       person_id: "106100"
   orchestra: []
@@ -195,11 +247,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -241,7 +290,8 @@ Run for Your Wife (2012 film), a UK-made 2012 film, based on the theatre farce R
 | Field | Value |
 | --- | --- |
 | Opened | 1989-03-07 |
-| Previewed from | — |
+| Previewed from | 1989-02-22 |
+| Previews | 15 |
 | Closed | 1989-04-09 |
 | Performances | 47 |
 | Intermissions | 0 |
@@ -272,7 +322,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barbara Smith; Mary Smith | Alexandra O'Karma | Understudy/Swing |
+| Bobby Franklyn; Detective Sgt. Porterhouse; John Smith | Doug Stender | Understudy/Swing |
+| Detective Sgt. Troughton; Stanley Gardner; The Reporter | Ian Stuart | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,12 +340,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ray Cooney |
 | director | Ray Cooney |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | Marilyn Rennagel |
+| Sound Design | Brian Lynch |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Marilyn Rennagel |
 
@@ -295,6 +357,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Richard Berg |
+| General Manager | Leonard Soloway |
+| General Press Representative | Jeffrey Richards Associates |
+| Original Producer | The Theatre of Comedy Company |
+| Press Representative | Maria Somma |
+| Producer | Donald Taffner, Paul Elliott, Strada Entertainment Trust |
 | advertising | Inc. Serino Coyne |
 | casting | Amy Schecter |
 | company manager | Richard Berg |
@@ -307,6 +377,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Amy Pell |
+| Stage Manager | Travis Decastro |
 | production stage manager | Amy Pell |
 | stage manager | Travis Decastro |
 
@@ -318,6 +390,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Pre-Broadway Production Presented at | The Coconut Grove Playhouse |
+| Production Supervisor | Theatrical Services, Inc. |
+| Set Supervision | Michael Anania |
+| Writer | Ray Cooney |
 | playwright | Ray Cooney |
 | production supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -353,15 +429,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

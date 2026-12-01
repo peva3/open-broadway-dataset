@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-13"
-  closing: null
+  closing: "1929-10-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1929-09-13"
-      end: null
+      end: "1929-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -143,8 +143,15 @@ people:
       role: "director (staging)"
       name: "Edward Elsner"
       person_id: "27846"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Elsner"
+      person_id: "27846"
   producers:
     - role: "producer"
+      name: "Leo De Valery"
+      person_id: "66058"
+    - role: "Producer"
       name: "Leo De Valery"
       person_id: "66058"
   crew: []
@@ -183,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1929-09-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-10-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -250,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Elsner |
 | director (staging) | Edward Elsner |
 
 ## Design
@@ -268,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Leo De Valery |
 | producer | Leo De Valery |
 
 ## Stage Crew
@@ -282,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Leo De Valery |
 | playwright | Leo De Valery |
 
 ## Box Office
@@ -302,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

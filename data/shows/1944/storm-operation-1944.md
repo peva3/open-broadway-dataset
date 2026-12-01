@@ -191,12 +191,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Arab Guide; Bread Seller"
+      performer: "Maurice Doner"
+      person_id: "77131"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - department: "direction"
+      role: "Director"
       name: "Michael Gordon"
       person_id: "78712"
     - department: "design"
@@ -211,10 +222,25 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Moe Hack"
+      person_id: "81456"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew: []
   orchestra: []
   replacements: []
@@ -280,6 +306,7 @@ sources:
 | --- | --- |
 | Opened | 1944-01-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-01-29 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -299,6 +326,7 @@ No pre-Broadway engagement recorded.
 | Abe | Joseph Dorn |
 | Arab Boy | Neil Towner |
 | Arab Guide | Maurice Doner |
+| Arab Guide; Bread Seller | Maurice Doner |
 | Arab Woman | Elizabeth Inglise |
 | Arab Woman | Julie O'Brien |
 | Arab Woman | Lela Vanti |
@@ -325,6 +353,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -333,12 +365,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Gordon |
 | director | Michael Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Lighting Design | Moe Hack |
+| Scenic Design | Howard Bay |
 | costume designer | Rose Bogdanoff |
 | lighting designer | Moe Hack |
 | scenic designer | Howard Bay |
@@ -347,6 +383,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Playwrights' Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -361,6 +398,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maxwell Anderson |
 | playwright | Maxwell Anderson |
 
 ## Box Office

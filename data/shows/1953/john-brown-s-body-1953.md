@@ -191,6 +191,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Principal"
+      performer: "Judith Anderson"
+      person_id: "60668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Raymond Massey"
+      person_id: "91759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Tyrone Power"
+      person_id: "pbp-tyronepower"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Soloist"
+      performer: "Betty Benson"
+      person_id: "10482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Soloist"
+      performer: "Stephen Considine"
+      person_id: "101228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Dancer"
+      performer: "Donna McDaniel"
+      person_id: "24464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group; Dancer"
+      performer: "Alexander Serbaroli"
+      person_id: "2700"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,8 +248,16 @@ people:
       role: "composer"
       name: "Walter Schumann"
       person_id: "109305"
+    - department: "music"
+      role: "On stage Choral Director"
+      name: "Richard White"
+      person_id: "93259"
     - department: "direction"
       role: "director"
+      name: "Charles Laughton"
+      person_id: "16624"
+    - department: "direction"
+      role: "Director"
       name: "Charles Laughton"
       person_id: "16624"
   producers:
@@ -210,12 +267,38 @@ people:
     - role: "assistant to the producer"
       name: "Richard Randolph"
       person_id: "93071"
+    - role: "Producer"
+      name: "Paul Gregory"
+      person_id: "87649"
   crew:
     - role: "stage manager"
       name: "Clay Randolph"
       person_id: "18909"
+    - role: "Stage Manager"
+      name: "Clay Randolph"
+      person_id: "18909"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bob Jensen"
+      person_id: "pbp-bobjensen"
+      character: "Choral Group"
+    - role: "Replacement Performer"
+      name: "Don Burke"
+      person_id: "pbp-donburke"
+      character: "Choral Group"
+    - role: "Replacement Performer"
+      name: "Jack Vander-Laan"
+      person_id: "pbp-jackvanderlaan"
+      character: "Choral Group"
+    - role: "Replacement Performer"
+      name: "Keith Carver"
+      person_id: "62968"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Roger Miller"
+      person_id: "95426"
+      character: "Soloist"
 box_office:
   source: null
   first_week: null
@@ -277,6 +360,7 @@ sources:
 | --- | --- |
 | Opened | 1953-02-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-04-11 |
 | Performances | 65 |
 | Intermissions | 0 |
@@ -311,9 +395,16 @@ No pre-Broadway engagement recorded.
 | Choral Group | Robert Vaughn |
 | Choral Group | Roger Miller |
 | Choral Group | Roy D Berk |
+| Choral Group; Dancer | Donna McDaniel |
+| Choral Group; Dancer | Alexander Serbaroli |
+| Choral Group; Soloist | Stephen Considine |
+| Choral Group; Soloist | Betty Benson |
 | Performer | Tyrone Power Jr. |
 | Performer | Judith Anderson |
 | Performer | Raymond Massey |
+| Principal | Judith Anderson |
+| Principal | Raymond Massey |
+| Principal | Tyrone Power |
 | Soloist | Betty Benson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -322,16 +413,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Choral Group | Bob Jensen | Replacement Performer |
+| Choral Group | Don Burke | Replacement Performer |
+| Choral Group | Jack Vander-Laan | Replacement Performer |
+| Dancer | Keith Carver | Replacement Performer |
+| Soloist | Roger Miller | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| On stage Choral Director | Richard White |
 | composer | Walter Schumann |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Laughton |
 | director | Charles Laughton |
 
 ## Design
@@ -342,6 +445,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Harvey B Sabinson, Karl N Bernstein |
+| Press Representative | Robert Ganshaw |
+| Press Representative on Tour | Helen Richards |
+| Producer | Paul Gregory |
 | assistant to the producer | Richard Randolph |
 | company manager | Les Thomas |
 | general press representative | Karl Bernstein |
@@ -352,6 +459,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Clay Randolph |
 | stage manager | Clay Randolph |
 
 ## Orchestra
@@ -362,6 +470,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Charles Laughton |
+| Manager | Les Thomas |
+| Midwestern Representative | Arthur Goldsmith |
+| Music | Walter Schumann |
+| National Tour Coordinator and Eastern Representative | Julian Olney |
+| Sound Effects | Walter Schumann |
+| Western Presentation Division | Dorothy Olney |
+| Writer | Stephen Vincent Benet |
 | playwright | Stephen Vincent Benet |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |

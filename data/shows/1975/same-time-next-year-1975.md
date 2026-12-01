@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-03-10"
   opening: "1975-03-14"
   closing: "1978-09-03"
 counts:
-  previews: null
+  previews: 4
   performances: 1453
   intermissions: 0
 runtime_minutes: null
@@ -58,12 +58,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Doris"
+      performer: "Rochelle Oliver"
+      person_id: "95235"
+      covers: null
+      start: null
+      end: null
+    - character: "George"
+      performer: "Joe Ponazecki"
+      person_id: "56470"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Director"
       name: "Gene Saks"
       person_id: "38031"
     - department: "design"
@@ -82,6 +98,22 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "Steve Atha"
+      person_id: "101472"
   producers:
     - role: "associate producer"
       name: "Ben Rosenberg"
@@ -89,6 +121,18 @@ people:
     - role: "producer"
       name: "Edward L Schuman"
       person_id: "28056"
+    - role: "Producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Producer"
+      name: "Dasha Epstein"
+      person_id: "21373"
+    - role: "Producer"
+      name: "Edward L Schuman"
+      person_id: "28056"
+    - role: "Producer"
+      name: "Palladium Productions"
+      person_id: "pbp-palladiumproductions"
   crew:
     - role: "stage manager"
       name: "Kate Pollock"
@@ -96,8 +140,50 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "Kate Pollock"
+      person_id: "62110"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Betsy Palmer"
+      person_id: "10401"
+      character: "Doris"
+    - role: "Replacement Performer"
+      name: "Hope Lange"
+      person_id: "47246"
+      character: "Doris"
+    - role: "Replacement Performer"
+      name: "Joyce Van+Patten"
+      person_id: "60565"
+      character: "Doris"
+    - role: "Replacement Performer"
+      name: "Sandy Dennis"
+      person_id: "98536"
+      character: "Doris"
+    - role: "Replacement Performer"
+      name: "Loretta Swit"
+      person_id: "pbp-lorettaswit"
+      character: "Doris"
+    - role: "Replacement Performer"
+      name: "Conrad Janis"
+      person_id: "19498"
+      character: "George"
+    - role: "Replacement Performer"
+      name: "Don Murray"
+      person_id: "24052"
+      character: "George"
+    - role: "Replacement Performer"
+      name: "Monte Markham"
+      person_id: "81739"
+      character: "George"
+    - role: "Replacement Performer"
+      name: "Ted Bessell"
+      person_id: "pbp-tedbessell"
+      character: "George"
 box_office:
   source: null
   first_week: null
@@ -172,11 +258,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -212,7 +295,8 @@ Same Time, Next Year is a 1975 romantic comedy play by Bernard Slade. The plot f
 | Field | Value |
 | --- | --- |
 | Opened | 1975-03-14 |
-| Previewed from | — |
+| Previewed from | 1975-03-10 |
+| Previews | 4 |
 | Closed | 1978-09-03 |
 | Performances | 1,453 |
 | Intermissions | 0 |
@@ -237,7 +321,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Doris | Rochelle Oliver | Understudy/Swing |
+| George | Joe Ponazecki | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Doris | Betsy Palmer | Replacement Performer |
+| Doris | Hope Lange | Replacement Performer |
+| Doris | Joyce Van+Patten | Replacement Performer |
+| Doris | Sandy Dennis | Replacement Performer |
+| Doris | Loretta Swit | Replacement Performer |
+| George | Conrad Janis | Replacement Performer |
+| George | Don Murray | Replacement Performer |
+| George | Monte Markham | Replacement Performer |
+| George | Ted Bessell | Replacement Performer |
 
 ## Music
 
@@ -247,12 +348,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
 | director | Gene Saks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair Design | Steve Atha |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William Ritman |
 | costume designer | Jane Greenwood |
 | hair designer | Steve Atha |
 | lighting designer | Tharon Musser |
@@ -262,6 +368,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Company Manager | Martin Cohen |
+| General Manager | Ben Rosenberg |
+| General Press Representative | Solters &amp; Roskin, Inc. |
+| Press Representative | Milly Schoenbaum |
+| Producer | Dasha Epstein, Edward L Schuman, Morton Gottlieb, Palladium Productions |
 | advertising | Matthew Serino |
 | associate producer | Ben Rosenberg |
 | company manager | Martin Cohen |
@@ -273,6 +385,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Kate Pollock |
 | production stage manager | Warren Crane |
 | stage manager | Kate Pollock |
 
@@ -284,6 +398,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Jane Greenwood | David Charles |
+| Assistant to Tharon Musser | Richard Winkler |
+| Photographer | Martha Swope |
+| Propertyman | Barry-Robert Molitch |
+| Writer | Bernard Slade |
 | assistant to jane greenwood | David Charles |
 | assistant to tharon musser | Richard Winkler |
 | playwright | Bernard Slade |
@@ -317,14 +436,12 @@ There are six scenes over the course of the next 24 years which develop an emoti
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -402,6 +402,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dwight; TV Stage Manager"
+      performer: "John Bolton"
+      person_id: "56925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\""
+      performer: "Tomé Cousin"
+      person_id: "105780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlene; One of \"Les Style\""
+      performer: "Aisha de+Haas"
+      person_id: "1514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"The Stepp Sisters\""
+      performer: "Kena Tangi Dorsey"
+      person_id: "pbp-kenatangidorsey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\""
+      performer: "Bernard Dotson"
+      person_id: "9582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\""
+      performer: "André Garner"
+      person_id: "4840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Announcer"
+      performer: "E Lynn Harris"
+      person_id: "26161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanne; One of \"Les Style\""
+      performer: "Adriane Lenox"
+      person_id: "1188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"Les Style\""
+      performer: "Brandi Chavonne Massey"
+      person_id: "12641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leslie Odom Jr."
+      person_id: "66740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\""
+      performer: "Dennis Stowe"
+      person_id: "23085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alan Souza"
+      person_id: "1936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Morgan; The M.C."
+      performer: "Lee Summers"
+      person_id: "65744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"Little Albert and the Tru-Tones\"; One of \"The Five Tuxedoes\""
+      performer: "Richard E. Waits"
+      person_id: "pbp-richardewaits"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virginia Ann Woodruff"
+      person_id: "107782"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -422,12 +527,60 @@ people:
       role: "musical director"
       name: "Seth Rudetsky"
       person_id: "99346"
+    - department: "music"
+      role: "Musical Director"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+    - department: "music"
+      role: "Conductor"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "direction"
       role: "choreographer"
       name: "Danny Herman"
       person_id: "21174"
     - department: "direction"
       role: "associate choreographer"
+      name: "Robert Tatad"
+      person_id: "94880"
+    - department: "direction"
+      role: "Original Broadway Production Director"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Original Broadway Production Choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Director"
+      name: "Brenda Braxton"
+      person_id: "12704"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Brenda Braxton"
+      person_id: "12704"
+    - department: "direction"
+      role: "Director"
+      name: "Danny Herman"
+      person_id: "21174"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Danny Herman"
+      person_id: "21174"
+    - department: "direction"
+      role: "Original Co-Choreographer"
+      name: "Michael Peters"
+      person_id: "79062"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Devanand N Janki"
+      person_id: "23197"
+    - department: "direction"
+      role: "Associate Choreographer"
       name: "Robert Tatad"
       person_id: "94880"
     - department: "design"
@@ -442,6 +595,26 @@ people:
       role: "sound designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Make-up Consultant"
+      name: "MAC Cosmetics"
+      person_id: "70888"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Janet Smith"
+      person_id: "52948"
   producers:
     - role: "executive producer"
       name: "Catherine Cooke"
@@ -452,6 +625,33 @@ people:
     - role: "associate producer"
       name: "Tim Pinckney"
       person_id: "104985"
+    - role: "Original Broadway Producer"
+      name: "Michael Peters"
+      person_id: "79062"
+    - role: "Producer"
+      name: "The Entertainment Community Fund"
+      person_id: "pbp-theentertainmentcommunityfund"
+    - role: "Artistic Producer"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+    - role: "Associate Producer"
+      name: "Andrew Kato"
+      person_id: "4730"
+    - role: "Associate Producer"
+      name: "Tim Pinckney"
+      person_id: "104985"
+    - role: "Executive Producer"
+      name: "Catherine Cooke"
+      person_id: "15346"
+    - role: "Original Broadway Producer"
+      name: "Bob Avian"
+      person_id: "11920"
+    - role: "Original Broadway Producer"
+      name: "Geffen Records"
+      person_id: "pbp-geffenrecords"
+    - role: "Original Broadway Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "production stage manager"
       name: "Beverly Jenkins"
@@ -459,7 +659,117 @@ people:
     - role: "stage manager"
       name: "Mahlon Kruse"
       person_id: "71668"
-  orchestra: []
+    - role: "Wardrobe Supervisor"
+      name: "Nanette Golia"
+      person_id: "83638"
+    - role: "Production Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Stage Manager"
+      name: "Evan Ensign"
+      person_id: "32703"
+    - role: "Stage Manager"
+      name: "Marci Glotzer"
+      person_id: "72140"
+    - role: "Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
+    - role: "Stage Manager"
+      name: "Mahlon Kruse"
+      person_id: "71668"
+  orchestra:
+    - instrument: "Trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jorge Avila"
+      person_id: "pbp-jorgeavila"
+      chair: null
+    - instrument: "Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eileen Folson"
+      person_id: "28750"
+      chair: null
+    - instrument: "Cello"
+      performer: "Clay C Ruede"
+      person_id: "18892"
+      chair: null
+    - instrument: "Drums"
+      performer: "Kerry Meads"
+      person_id: "63564"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Kevin Kuhn"
+      person_id: "63658"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Shannon Ford"
+      person_id: "99491"
+      chair: null
+    - instrument: "Piano"
+      performer: "Steve Marzullo"
+      person_id: "101550"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Gale"
+      person_id: "21752"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Frank Greene"
+      person_id: "35505"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ella Rutkovsky"
+      person_id: "29871"
+      chair: null
+    - instrument: "Violin"
+      performer: "Belinda Whitney"
+      person_id: "9025"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Violin"
+      performer: "Blair Lawhead"
+      person_id: "pbp-blairlawhead"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rick Dolan"
+      person_id: "93315"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ashley Horne"
+      person_id: "pbp-ashleyhorne"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jimmy Cozier"
+      person_id: "55649"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jay Brandford"
+      person_id: "pbp-jaybrandford"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -495,7 +805,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -530,6 +839,7 @@ Staged with a mostly African-American cast and originally starring Jennifer Holl
 | --- | --- |
 | Opened | 2001-09-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2001-09-24 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -546,16 +856,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Announcer | E Lynn Harris |
+| Announcer; Announcer | E Lynn Harris |
 | C.C. White | Darius de Haas |
+| Charlene; One of "Les Style" | Aisha de+Haas |
 | Curtis Taylor, Jr. | Norm Lewis |
 | Dave | Paul Castree |
 | Deena Jones | Audra McDonald |
 | Dwight | John Bolton |
+| Dwight; TV Stage Manager | John Bolton |
 | Effie Melody White | Lillias White |
 | Ensemble | Steve Geary |
 | Ensemble | T+Oliver Reid |
+| Ensemble | Virginia Ann Woodruff |
 | Ensemble | Virginia Woodruf |
 | Ensemble | Christopher F Davis |
+| Ensemble | Alan Souza |
 | Ensemble | Darren Lee |
 | Ensemble | David Benoit |
 | Ensemble | Denis Jones |
@@ -565,12 +880,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | James Harkness |
 | Ensemble | Jason Opsahl |
 | Ensemble | Kate Chapman |
+| Ensemble | Leslie Odom Jr. |
 | Ensemble | Audrey Klinger |
 | Ensemble | Adam Hunter |
 | Ensemble | Philip Michael Baskerville |
 | Ensemble | Ric Ryder |
 | Ensemble | Sara Ramirez |
 | Ensemble | Shoshana Bean |
+| Ensemble; One of "Les Style" | Brandi Chavonne Massey |
 | Film Executive | Brad Oscar |
 | Film Executive | Malcolm Gets |
 | Film Executive | Patrick Wilson |
@@ -578,21 +895,29 @@ No pre-Broadway engagement recorded.
 | James Thunder Early | Billy Porter |
 | Jerry | Brian Stokes Mitchell |
 | Joanne | Adriane Lenox |
+| Joanne; One of "Les Style" | Adriane Lenox |
 | Lorrell Robinson | Heather Headley |
 | Marty | James Stovall |
 | Michelle Morris | Tamara Tunie |
 | Mr. Morgan | Lee Summers |
+| Mr. Morgan; The M.C. | Lee Summers |
 | One of "Les Style" | Brandi Chavonne Massey |
 | One of "Les Style" | Aisha de+Haas |
 | One of "Les Style" | Montego Glover |
 | One of "Little Albert and the Tru-Tones" | Dennis Stowe |
 | One of "Little Albert and the Tru-Tones" | Richard Waits |
 | One of "Little Albert and the Tru-Tones" | Bernard Dotson |
+| One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes" | Tomé Cousin |
+| One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes" | Dennis Stowe |
+| One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes" | André Garner |
+| One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes" | Bernard Dotson |
+| One of "Little Albert and the Tru-Tones"; One of "The Five Tuxedoes" | Richard E. Waits |
 | One of "The Five Tuxedoes" | Tomé Cousin |
 | One of "The Five Tuxedoes" | André Garner |
 | One of "The Stepp Sisters" | Deidre Goodwin |
 | One of "The Stepp Sisters" | Kyra DaCosta |
 | One of "The Stepp Sisters" | Rosa Curry |
+| One of "The Stepp Sisters" | Kena Tangi Dorsey |
 | One of "The Sweethearts" | Emily Skinner |
 | One of "The Sweethearts" | Alice Ripley |
 | Photographer | Orfeh + |
@@ -605,10 +930,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Seth Rudetsky |
+| Musical Director | Seth Rudetsky |
+| Orchestrations | Harold Wheeler |
 | composer | Henry Krieger |
 | musical director | Seth Rudetsky |
 | orchestrator | Harold Wheeler |
@@ -618,6 +950,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Devanand N Janki, Robert Tatad |
+| Choreographer | Brenda Braxton, Danny Herman |
+| Director | Brenda Braxton, Danny Herman |
+| Original Broadway Production Choreographer | Michael Bennett |
+| Original Broadway Production Director | Michael Bennett |
+| Original Co-Choreographer | Michael Peters |
 | associate choreographer | Robert Tatad |
 | choreographer | Danny Herman |
 
@@ -625,6 +963,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Philip S Rosenberg |
+| Associate Sound Designer | Janet Smith |
+| Lighting Design | Paul Gallo |
+| Make-up Consultant | MAC Cosmetics |
+| Sound Designer | Peter Fitzgerald |
 | lighting designer | Paul Gallo |
 | make-up designer | MAC Cosmetics |
 | sound designer | Peter Fitzgerald |
@@ -633,6 +976,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Artistic Producer | Seth Rudetsky |
+| Associate Producer | Andrew Kato, Tim Pinckney |
+| Executive Producer | Catherine Cooke |
+| Original Broadway Producer | Bob Avian, Geffen Records, Michael Peters, The Shubert Organization |
+| Press Representative | Barlow Hartman, John Barlow, Michael Hartman |
+| Producer | The Entertainment Community Fund |
 | advertising | Inc. Serino Coyne |
 | associate producer | Tim Pinckney |
 | executive producer | Catherine Cooke |
@@ -643,17 +993,40 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Beverly Jenkins |
+| Stage Manager | Evan Ensign, Mahlon Kruse, Marci Glotzer, Stephen R Gruse |
+| Wardrobe Supervisor | Nanette Golia |
 | production stage manager | Beverly Jenkins |
 | stage manager | Mahlon Kruse |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Peter Donovan |
+| Cello | Clay C Ruede, Eileen Folson |
+| Drums | Kerry Meads |
+| Guitar | Kevin Kuhn |
+| Percussion | Shannon Ford |
+| Piano | Steve Marzullo |
+| Trombone | Charles Gordon, Jack Schatz |
+| Trumpet | David Gale, Don Downs, Frank Greene |
+| Violin | Ashley Horne, Belinda Whitney, Blair Lawhead, Ella Rutkovsky, Jorge Avila, Karl Kawahara, Paul Woodiel, Rick Dolan |
+| Woodwinds | Jay Brandford, Jimmy Cozier, Rick Heckman |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Tom Eyen |
+| Concert Master | Jorge Avila |
+| Costume Coordinator | Michael Harrell |
+| Lyrics | Tom Eyen |
+| Moving Light Programmer | David Arch |
+| Music | Henry Krieger |
+| Music Coordinator | Charles Gordon |
+| Scenic Consultant | Michael Brown |
+| Technical Supervisor | Peter Fulbright |
 | bookwriter | Tom Eyen |
 | costume coordinator | Michael Harrell |
 | costume supervisor | Nanette Golia |
@@ -684,7 +1057,6 @@ Strongly determined to make his Black singers household names, Curtis transforms
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

@@ -13,13 +13,13 @@ dates:
   opening: "2016-02-25"
   closing: "2016-03-27"
 counts:
-  previews: null
-  performances: 0
+  previews: 18
+  performances: 37
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2016-02-25"
       end: "2016-03-27"
@@ -51,7 +51,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Erie Smith; Night Clerk"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -59,10 +65,22 @@ people:
       role: "composer and sound designer"
       name: "Adam Cork"
       person_id: "766"
+    - department: "music"
+      role: "Composer & Sound Design"
+      name: "Adam Cork"
+      person_id: "766"
     - department: "direction"
       role: "director"
       name: "Michael Grandage"
       person_id: "78724"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Grandage"
+      person_id: "78724"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Timothy Koch"
+      person_id: "105075"
     - department: "design"
       role: "set and costume designer"
       name: "Christopher Oram"
@@ -71,6 +89,34 @@ people:
       role: "lighting designer"
       name: "Neil Austin"
       person_id: "84098"
+    - department: "design"
+      role: "Set & Costume Design"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Associate Scenic Designer (U.K.)"
+      name: "Lee Newby"
+      person_id: "pbp-leenewby"
+    - department: "design"
+      role: "Associate Scenic Designer (U.S.)"
+      name: "Daniel Mueller"
+      person_id: "pbp-danielmueller"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Amanda Seymour"
+      person_id: "pbp-amandaseymour"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -78,7 +124,58 @@ people:
     - role: "producer"
       name: "Adam Zotovich"
       person_id: "841"
-  crew: []
+    - role: "Producer"
+      name: "Darren Bagert"
+      person_id: "pbp-darrenbagert"
+    - role: "Producer"
+      name: "Michael Grandage Company"
+      person_id: "pbp-michaelgrandagecompany"
+    - role: "Producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+    - role: "Producer"
+      name: "Joan Raffe &amp; Jhett Tolentino"
+      person_id: "pbp-joanraffeampjhetttolentino"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "Martin McCallum"
+      person_id: "75315"
+    - role: "Producer"
+      name: "Debbie Bisno"
+      person_id: "22628"
+    - role: "Producer"
+      name: "CJ ENM"
+      person_id: "pbp-cjenm"
+    - role: "Producer"
+      name: "Jeffrey Finn"
+      person_id: "54293"
+    - role: "Producer"
+      name: "Hagemann Rosenthal Associates"
+      person_id: "pbp-hagemannrosenthalassociates"
+    - role: "Producer"
+      name: "Stacey Mindich"
+      person_id: "100745"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Seaview"
+      person_id: "pbp-seaview"
+    - role: "Producer"
+      name: "Julie Boardman"
+      person_id: "pbp-julieboardman"
+    - role: "Producer"
+      name: "Falkenstein Simons LTD"
+      person_id: "pbp-falkensteinsimonsltd"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -167,11 +264,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -198,7 +292,7 @@ sources:
 
 # Hughie
 
-*Revival play · opened 25 February 2016 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 25 February 2016 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -212,11 +306,12 @@ Hughie has been produced on Broadway …
 | --- | --- |
 | Opened | 2016-02-25 |
 | Previewed from | 2016-02-08 |
+| Previews | 18 |
 | Closed | 2016-03-27 |
-| Performances | unknown |
+| Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -235,24 +330,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Erie Smith; Night Clerk | Peter Bradbury | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer & Sound Design | Adam Cork |
 | composer and sound designer | Adam Cork |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Timothy Koch |
+| Director | Michael Grandage |
 | director | Michael Grandage |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Amanda Seymour |
+| Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Designer (U.K.) | Lee Newby |
+| Associate Scenic Designer (U.S.) | Daniel Mueller |
+| Associate Sound Designer | Christopher Cronin |
+| Lighting Design | Neil Austin |
+| Set & Costume Design | Christopher Oram |
 | lighting designer | Neil Austin |
 | set and costume designer | Christopher Oram |
 
@@ -260,12 +371,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Casting | Calleri Casting |
+| Company Manager | Lizbeth Cone |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
+| Producer | Adam Zotovich, Arielle Tepper, Bob Boyett, CJ ENM, Darren Bagert, Debbie Bisno, Falkenstein Simons LTD, Hagemann Rosenthal Associates, Jeffrey Finn, Joan Raffe &amp; Jhett Tolentino, Julie Boardman, Martin McCallum, Michael Grandage Company, Seaview, Stacey Mindich |
 | executive producer | Ltd. 101 Productions |
 | producer | Adam Zotovich |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Peter Wolf |
+| Stage Manager | Lisa Buxbaum |
 
 ## Orchestra
 
@@ -278,6 +398,13 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | 101 Productions, Ltd. |
+| Movement Consultant | Taaj Jaharah |
+| Playwright | Eugene O'Neill |
+| Production Management | Aurora Productions |
+| Production Photographer | Marc Brenner |
+| Production Properties Supervisor | Buist Bickley |
+| Voice Coach for Mr. Whitaker | Kate Wilson |
 | playwright | Eugene O'Neill |
 
 ## Box Office
@@ -317,13 +444,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

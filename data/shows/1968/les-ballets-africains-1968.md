@@ -41,6 +41,15 @@ people:
     - role: "producer"
       name: "Henry Fownes"
       person_id: "46126"
+    - role: "Producer"
+      name: "Joseph Cates"
+      person_id: "59481"
+    - role: "Producer"
+      name: "Henry Fownes"
+      person_id: "46126"
+    - role: "Original Producer"
+      name: "National Ensemble of the Republic of Guinea"
+      person_id: "pbp-nationalensembleoftherepublicofguinea"
   crew: []
   orchestra: []
   replacements: []
@@ -108,6 +117,7 @@ sources:
 | --- | --- |
 | Opened | 1968-02-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1968-04-06 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -127,6 +137,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -143,6 +157,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Impressario for the American tour | Bill Levine |
+| Original Producer | National Ensemble of the Republic of Guinea |
+| Producer | Henry Fownes, Joseph Cates |
 | producer | Henry Fownes |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

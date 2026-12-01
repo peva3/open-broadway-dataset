@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-03-04"
   opening: "1978-03-19"
   closing: "1978-03-19"
 counts:
-  previews: null
+  previews: 13
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,127 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Abe Thibault (The Actor); Constantine (the Actor); Danny Steinman (the Actor); Jason Kahn (The Actor); The Witness (The Actor)"
+      performer: "Jack Warden"
+      person_id: "50729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Blue; Chairman; Harold; Mr. Stevens; Redheaded Husband"
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Faye; Jesse Thibault; New Member"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Fat Customer; Third Member; Pianist"
+      performer: "Roy Brocksmith"
+      person_id: "96494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Member; Theater Owner; Trench Coat Customer"
+      performer: "Howland Chamberlin"
+      person_id: "47583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dundeen Dickinson; Maid; Redheaded Sister"
+      performer: "Gretel Cummings"
+      person_id: "42097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butterfly; Chic Lady"
+      performer: "Diana Davila"
+      person_id: "23261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blonde Husband; Counsel; Mr. Harris"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attorney for the Witness; Colin Dickinson; Stanley; The Banker"
+      performer: "William Duell"
+      person_id: "110523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jill Kahn; Linda"
+      performer: "Caroline Kava"
+      person_id: "14923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blonde Sister; Lady Customer; Nurse; Silvia"
+      performer: "Lois Smith"
+      person_id: "68381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnold Glickman; Father; Jack; Trooper"
+      performer: "Max Wright"
+      person_id: "77444"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Attorney for the Witness; Chic Lady; Council; Producer; Third Member"
+      performer: "Howland Chamberlin"
+      person_id: "47583"
+      covers: null
+      start: null
+      end: null
+    - character: "Blonde Sister; Colin Dickinson; Josie; Lady Customer; Nurse; Operator Justine; Silvia; Trench Coat Customer"
+      performer: "Gretel Cummings"
+      person_id: "42097"
+      covers: null
+      start: null
+      end: null
+    - character: "Butterfly; Gonzalo Bolivar; Jill Kahn; Linda; Redheaded Sister"
+      performer: "Brenda Currin"
+      person_id: "12707"
+      covers: null
+      start: null
+      end: null
+    - character: "Chairman; Fat Customer; Frank Faye; Harold; Jack; Landlord; Pianist; Redheaded Husband; Stanley; Trooper"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      covers: null
+      start: null
+      end: null
+    - character: "Arnold Glickman; Dundeen Dickinson; Theater Owner"
+      performer: "William Duell"
+      person_id: "110523"
+      covers: null
+      start: null
+      end: null
+    - character: "Fourth Member; Second Member"
+      performer: "Manuel Martinez"
+      person_id: "71921"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,8 +256,16 @@ people:
       role: "composer (incidental music)"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "direction"
       role: "director"
+      name: "Richard Foreman"
+      person_id: "92727"
+    - department: "direction"
+      role: "Director"
       name: "Richard Foreman"
       person_id: "92727"
     - department: "design"
@@ -168,15 +296,55 @@ people:
       role: "sound designer"
       name: "Roger Jay"
       person_id: "95401"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Roger Jay"
+      person_id: "95401"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Nanzi Adzima"
+      person_id: "83654"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patricia McGourty"
+      person_id: "87050"
   producers:
     - role: "producer"
       name: "Stuart Ostrow"
       person_id: "101861"
+    - role: "Producer"
+      name: "Stuart Ostrow"
+      person_id: "101861"
+    - role: "Producer"
+      name: "Edgar Bronfman Jr."
+      person_id: "26882"
   crew:
     - role: "production stage manager"
       name: "D W Koehler"
       person_id: "20376"
     - role: "stage manager"
+      name: "Frank di Filia"
+      person_id: "36119"
+    - role: "Stage Manager"
+      name: "D W Koehler"
+      person_id: "20376"
+    - role: "Stage Manager"
       name: "Frank di Filia"
       person_id: "36119"
   orchestra: []
@@ -210,12 +378,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -241,7 +406,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1978-03-19 |
-| Previewed from | — |
+| Previewed from | 1978-03-04 |
+| Previews | 13 |
 | Closed | 1978-03-19 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -257,43 +423,74 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abe Thibault (The Actor); Constantine (the Actor); Danny Steinman (the Actor); Jason Kahn (The Actor); The Witness (The Actor) | Jack Warden |
 | Arnold Glickman | Max Wright |
+| Arnold Glickman; Father; Jack; Trooper | Max Wright |
+| Attorney for the Witness; Colin Dickinson; Stanley; The Banker | William Duell |
+| Bill Blue; Chairman; Harold; Mr. Stevens; Redheaded Husband | Tom Aldredge |
+| Blonde Husband; Counsel; Mr. Harris | Ralph Drischell |
 | Blonde Sister | Lois Smith |
+| Blonde Sister; Lady Customer; Nurse; Silvia | Lois Smith |
 | Butterfly | Diana Davila |
+| Butterfly; Chic Lady | Diana Davila |
 | Colin Dickinson | William Duell |
 | Constantine (the Actor) | Jack Warden |
 | Doctor | Roy Brocksmith |
+| Doctor; Fat Customer; Third Member; Pianist | Roy Brocksmith |
+| Dundeen Dickinson; Maid; Redheaded Sister | Gretel Cummings |
+| Frank Faye; Jesse Thibault; New Member | Philip Bosco |
 | Gonzalo Bolivar | Manuel Martinez |
 | Jill Kahn | Caroline Kava |
+| Jill Kahn; Linda | Caroline Kava |
 | Josie | Brenda Currin |
 | Maid | Gretel Cummings |
 | Mr. Harris | Ralph Drischell |
 | New Member | Philip Bosco |
 | Redheaded Husband | Tom Aldredge |
+| Second Member; Theater Owner; Trench Coat Customer | Howland Chamberlin |
 | Trench Coat Customer | Howland Chamberlin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arnold Glickman; Dundeen Dickinson; Theater Owner | William Duell | Understudy/Swing |
+| Attorney for the Witness; Chic Lady; Council; Producer; Third Member | Howland Chamberlin | Understudy/Swing |
+| Blonde Sister; Colin Dickinson; Josie; Lady Customer; Nurse; Operator Justine; Silvia; Trench Coat Customer | Gretel Cummings | Understudy/Swing |
+| Butterfly; Gonzalo Bolivar; Jill Kahn; Linda; Redheaded Sister | Brenda Currin | Understudy/Swing |
+| Chairman; Fat Customer; Frank Faye; Harold; Jack; Landlord; Pianist; Redheaded Husband; Stanley; Trooper | Ralph Drischell | Understudy/Swing |
+| Fourth Member; Second Member | Manuel Martinez | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Foreman |
 | director | Richard Foreman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Nanzi Adzima, Patricia McGourty |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | Pat Collins |
+| Scenic Design | Douglas W Schmidt |
+| Sound Design | Roger Jay |
 | assistant costume designer | Patricia McGourty |
 | costume designer | Patricia Zipprodt |
 | hair designer | Patrik D Moreton |
@@ -306,6 +503,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting | Scott Rudin |
+| Company Manager | Nancy Simmons |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Hunt / Pucci Associates |
+| Producer | Edgar Bronfman Jr., Stuart Ostrow |
 | advertising | Jon Wilner |
 | casting | Scott Rudin |
 | company manager | Nancy Simmons |
@@ -317,6 +520,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | D W Koehler, Frank di Filia |
 | production stage manager | D W Koehler |
 | stage manager | Frank di Filia |
 
@@ -328,6 +532,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Roger Greenawalt |
+| Poster Design | Maurice Sendak |
+| Sound Consultant | Abe Jacob |
+| Writer | Stuart Ostrow |
 | playwright | Stuart Ostrow |
 | production photographer | Roger Greenawalt |
 | sound consultant | Abe Jacob |
@@ -351,8 +559,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -360,7 +566,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

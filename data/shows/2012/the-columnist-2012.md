@@ -79,7 +79,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Susan Mary Alsop"
+      performer: "Margaret Colin"
+      person_id: "72346"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Andrei"
+      performer: "Marc Bonan"
+      person_id: "71982"
+      covers: null
+      start: null
+      end: null
+    - character: "Susan Mary Alsop"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph Alsop"
+      performer: "Anthony Newfield"
+      person_id: "6221"
+      covers: null
+      start: null
+      end: null
+    - character: "Philip"
+      performer: "Brian J Smith"
+      person_id: "12880"
+      covers: null
+      start: null
+      end: null
+    - character: "Abigail"
+      performer: "Adria Vitlar"
+      person_id: "pbp-adriavitlar"
+      covers: null
+      start: null
+      end: null
+    - character: "Stewart Alsop; Halberstam"
+      performer: "Tony Ward"
+      person_id: "105988"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,11 +130,115 @@ people:
       role: "director"
       name: "Daniel Sullivan"
       person_id: "21069"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Projection Design"
+      name: "Rocco DiSanti"
+      person_id: "95225"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Barry Berger"
+      person_id: "pbp-barryberger"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Chloe Chapin"
+      person_id: "17645"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Ido Levran"
+      person_id: "pbp-idolevran"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+    - role: "MTC Artistic Line Producer"
+      name: "Lisa McNulty"
+      person_id: "68030"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "MTC Artistic Producer"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+  crew:
+    - role: "MTC Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "MTC Associate Production Manager"
+      name: "Bethany Weinstein Stewert"
+      person_id: "pbp-bethanyweinsteinstewert"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
   replacements: []
 box_office:
@@ -207,12 +354,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -250,6 +395,7 @@ The Columnist is a play by American playwright David Auburn. It opened on Broadw
 | --- | --- |
 | Opened | 2012-04-25 |
 | Previewed from | 2012-04-04 |
+| Previews | unknown |
 | Closed | 2012-07-08 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -272,12 +418,24 @@ No pre-Broadway engagement recorded.
 | Philip | Marc Bonan |
 | Stewart Alsop | Boyd Gaines |
 | Susan Alsop | Margaret Colin |
+| Susan Mary Alsop | Margaret Colin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abigail | Adria Vitlar | Understudy/Swing |
+| Andrei | Marc Bonan | Understudy/Swing |
+| Joseph Alsop | Anthony Newfield | Understudy/Swing |
+| Philip | Brian J Smith | Understudy/Swing |
+| Stewart Alsop; Halberstam | Tony Ward | Understudy/Swing |
+| Susan Mary Alsop | Charlotte Maier | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -287,22 +445,59 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Sullivan |
+| Fight Director | Thomas Schall |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | director | Daniel Sullivan |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Chloe Chapin |
+| Assistant Lighting Designer | Nick Solyom |
+| Assistant Projection Designer | Ido Levran |
+| Assistant Set Designer | Kacie Hultgren |
+| Assistant Sound Designer | Alex Neumann |
+| Costume Design | Jess Goldstein |
+| Hair and Wig Design | Charles G LaPointe |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Barry Berger |
+| Original Music & Sound Design | John Gromada |
+| Projection Design | Rocco DiSanti |
+| Scenic Design | John Lee Beatty |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis, Melcap Casting |
+| Company Manager | Erin Moeller |
+| General Press Representative | Aperture Public Relations |
+| MTC Artistic Line Producer | Lisa McNulty |
+| MTC Artistic Producer | Mandy Greenfield |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Producer | Manhattan+Theatre+Club |
 | press representative | Boneau  Bryan Brown |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| MTC Associate Production Manager | Bethany Weinstein Stewert |
+| MTC Production Manager | Joshua Helman |
+| Production Stage Manager | Jane Grey-Jones |
+| Stage Manager | Denise Yaney |
 
 ## Orchestra
 
@@ -312,6 +507,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Charlotte Fleck |
+| MTC Producing Fund Partner | Andrew Martin Weber |
+| Playwright | David Auburn |
+| Production Photographer | Joan Marcus |
 | playwright | David Auburn |
 
 ## Box Office
@@ -351,13 +550,10 @@ Set between 1954 and 1968, American journalist Joseph Alsop finds his relevance 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

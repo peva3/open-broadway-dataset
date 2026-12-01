@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1976-03-07"
       end: "1976-03-14"
@@ -40,11 +40,22 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew: []
   orchestra: []
   replacements: []
@@ -102,7 +113,7 @@ sources:
 
 # Geraldine Fitzgerald in Songs of the Street
 
-*Original production · opened 07 March 1976 at the Circle in the Square (Broadway), New York*
+*Original production · opened 07 March 1976 at the Circle in the Square Theatre, New York*
 
 ## Run
 
@@ -110,11 +121,12 @@ sources:
 | --- | --- |
 | Opened | 1976-03-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-03-14 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -133,13 +145,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Artistic Director | Theodore Mann |
+| Managing Director | Paul Libin |
 
 ## Design
 
@@ -149,6 +168,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Circle in the Square |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

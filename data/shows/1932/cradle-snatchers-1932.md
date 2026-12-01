@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-11-16"
-  closing: null
+  closing: "1932-11-30"
 counts:
   previews: null
   performances: 6
@@ -22,7 +22,7 @@ venues:
     - name: "Liberty Theatre"
       city: "New York"
       start: "1932-11-16"
-      end: null
+      end: "1932-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Howard Drake"
+      performer: "Joseph M Holicky"
+      person_id: "59793"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +143,15 @@ people:
       role: "director (staging)"
       name: "Russell Medcraft"
       person_id: "96981"
+    - department: "direction"
+      role: "Staging"
+      name: "Russell Medcraft"
+      person_id: "96981"
   producers:
     - role: "producer"
+      name: "Max Rudnick"
+      person_id: "77400"
+    - role: "Producer"
       name: "Max Rudnick"
       person_id: "77400"
   crew: []
@@ -175,7 +189,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -214,12 +227,13 @@ The film was remade as Why Leave Home? (1929).
 | --- | --- |
 | Opened | 1932-11-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-11-30 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Liberty Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -236,6 +250,7 @@ No pre-Broadway engagement recorded.
 | George Martin | William Corbett |
 | Henry Winton | Converse Tyler |
 | Howard Drake | Joseph Holicky |
+| Howard Drake | Joseph M Holicky |
 | Jackie | Luba Malina |
 | Jose Vallejo | David Morris |
 | Kitty Ladd | Jessamine Newcombe |
@@ -250,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Russell Medcraft |
 | director (staging) | Russell Medcraft |
 
 ## Design
@@ -268,6 +288,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Rudnick |
 | producer | Max Rudnick |
 
 ## Stage Crew
@@ -282,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Norma Mitchell, Russell Medcraft |
 | playwright | Norma Mitchell |
 
 ## Box Office
@@ -302,7 +324,6 @@ Three unhappy, middle-aged housewives teach their adulterous husbands a lesson b
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -114,12 +114,100 @@ people:
       start: null
       end: null
       note: null
+    - character: "Larry Parkswitness"
+      performer: "Raymond Baker"
+      person_id: "91665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Committee Member"
+      performer: "Tom Brennan"
+      person_id: "105308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Robeson"
+      performer: "Avery Brooks"
+      person_id: "7828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam G. Woodwitness"
+      performer: "Sidney Eden"
+      person_id: "100093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elia Kazan; Marc Lawrence"
+      performer: "Tom Fuccello"
+      person_id: "105396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abe Burrows; Jerome Robbins"
+      performer: "Frank Gero"
+      person_id: "35480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Narrator"
+      performer: "Woji Gero"
+      person_id: "112070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lionel Stander"
+      performer: "Mike Kellin"
+      person_id: "79606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Dmytrykwitness; Martin Berkeleywitness"
+      performer: "Dennis Lipscomb"
+      person_id: "23049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Miller; Elliott Sullivan; Sterling Hayden"
+      performer: "James Rebhorn"
+      person_id: "52076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Investigator"
+      performer: "Jerry ver Dorn"
+      person_id: "55059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Tuttle"
+      performer: "Mel Winkler"
+      person_id: "78030"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Bettenbender"
+      person_id: "56901"
+    - department: "direction"
+      role: "Director"
       name: "John Bettenbender"
       person_id: "56901"
     - department: "design"
@@ -134,6 +222,18 @@ people:
       role: "costume designer"
       name: "Vicki Rita McLaughlin"
       person_id: "107108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph F. Miklojcik Jr."
+      person_id: "pbp-josephfmiklojcikjr"
+    - department: "design"
+      role: "Costume Design"
+      name: "Vicki Rita McLaughlin"
+      person_id: "107108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kathryn M Pinner"
+      person_id: "62653"
   producers:
     - role: "producer"
       name: "Frank Gero"
@@ -141,8 +241,20 @@ people:
     - role: "producer (original producer)"
       name: "Rutgers Theatre Company"
       person_id: "97026"
+    - role: "Producer"
+      name: "Frank Gero"
+      person_id: "35480"
+    - role: "Producer"
+      name: "Budd Block"
+      person_id: "13395"
+    - role: "Original Producer"
+      name: "Rutgers Theatre Company"
+      person_id: "97026"
   crew:
     - role: "stage manager"
+      name: "Don Peterson"
+      person_id: "24068"
+    - role: "Stage Manager"
       name: "Don Peterson"
       person_id: "24068"
   orchestra: []
@@ -208,6 +320,7 @@ sources:
 | --- | --- |
 | Opened | 1979-02-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1979-03-04 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -223,6 +336,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abe Burrows; Jerome Robbins | Frank Gero |
+| Arthur Miller; Elliott Sullivan; Sterling Hayden | James Rebhorn |
+| Committee Member | Tom Brennan |
+| Edward Dmytrykwitness; Martin Berkeleywitness | Dennis Lipscomb |
+| Elia Kazan; Marc Lawrence | Tom Fuccello |
+| Frank Tuttle | Mel Winkler |
+| Investigator | Jerry ver Dorn |
+| Larry Parkswitness | Raymond Baker |
+| Lionel Stander | Mike Kellin |
+| Narrator | Woji Gero |
+| Paul Robeson | Avery Brooks |
 | Performer | Sidney Eden |
 | Performer | Tom Brennan |
 | Performer | Tom Fuccello |
@@ -235,12 +359,17 @@ No pre-Broadway engagement recorded.
 | Performer | Avery Brooks |
 | Performer | Mike Kellin |
 | Performer | Raymond Baker |
+| Sam G. Woodwitness | Sidney Eden |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -250,12 +379,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Bettenbender |
 | director | John Bettenbender |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Vicki Rita McLaughlin |
+| Lighting Design | Kathryn M Pinner |
+| Scenic Design | Joseph F. Miklojcik Jr. |
 | costume designer | Vicki Rita McLaughlin |
 | lighting designer | Kathryn M Pinner |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -264,6 +397,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Hunt / Pucci Associates |
+| Original Producer | Rutgers Theatre Company |
+| Press Representative | Fred Hoot |
+| Producer | Budd Block, Frank Gero |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Frank Gero |
 | producer (original producer) | Rutgers Theatre Company |
@@ -272,6 +409,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Don Peterson |
 | stage manager | Don Peterson |
 
 ## Orchestra
@@ -280,7 +418,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Eric Bentley |
 
 ## Box Office
 

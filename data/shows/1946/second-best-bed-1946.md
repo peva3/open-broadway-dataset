@@ -129,12 +129,34 @@ people:
       role: "director"
       name: "N Richard Nash"
       person_id: "83265"
+    - department: "direction"
+      role: "Director"
+      name: "N Richard Nash"
+      person_id: "83265"
+    - department: "direction"
+      role: "Director"
+      name: "Ruth Chatterton"
+      person_id: "97096"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
+      name: "John Huntington"
+      person_id: "57772"
+    - role: "Producer"
+      name: "Ruth Chatterton"
+      person_id: "97096"
+    - role: "Producer"
       name: "John Huntington"
       person_id: "57772"
   crew: []
@@ -210,6 +232,7 @@ Second Best Bed is a 1938 British comedy film directed by Tom Walls and starring
 | --- | --- |
 | Opened | 1946-06-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-08 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -245,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -253,18 +280,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | N Richard Nash, Ruth Chatterton |
 | director | N Richard Nash |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John Huntington, Ruth Chatterton |
 | producer | John Huntington |
 
 ## Stage Crew
@@ -279,6 +310,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | N Richard Nash |
 | playwright | N Richard Nash |
 
 ## Box Office

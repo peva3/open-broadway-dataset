@@ -13,13 +13,13 @@ dates:
   opening: "1969-01-26"
   closing: "1969-03-01"
 counts:
-  previews: null
+  previews: 16
   performances: 41
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1969-01-26"
       end: "1969-03-01"
@@ -86,6 +86,174 @@ people:
       start: null
       end: null
       note: null
+    - character: "Alberta"
+      performer: "Georgia Allen"
+      person_id: "39687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student Leader"
+      performer: "Fran Brill"
+      person_id: "34486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cynical Campaigner"
+      performer: "Lois Broad"
+      person_id: "pbp-loisbroad"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Senator"
+      performer: "Ronald Bush"
+      person_id: "pbp-ronaldbush"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Air Force General"
+      performer: "Fred Chappell"
+      person_id: "pbp-fredchappell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor of Indiana"
+      performer: "Mitchell Edmonds"
+      person_id: "81189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Standard Bearer"
+      performer: "Karl Emery"
+      person_id: "pbp-karlemery"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Interlocutor"
+      performer: "Clarence Felder"
+      person_id: "18610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General of the Armies"
+      performer: "Gary Gage"
+      person_id: "37697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Commentator"
+      performer: "William Gammon"
+      person_id: "110660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lester Maddox"
+      performer: "Jay Garner"
+      person_id: "53274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student Delegate"
+      performer: "Elaine Harris"
+      person_id: "pbp-elaineharris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buttercup Boy"
+      performer: "Ted Harris"
+      person_id: "103215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bombardier"
+      performer: "Christopher Lloyd"
+      person_id: "18109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rock Singer"
+      performer: "Bettye Malone"
+      person_id: "10882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy from New Left"
+      performer: "Ted Martin"
+      person_id: "pbp-tedmartin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Redneck"
+      performer: "Sandy McCallum"
+      person_id: "pbp-sandymccallum"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia Maddox"
+      performer: "Muriel Moore"
+      person_id: "82971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl from New Left"
+      performer: "Arlene Nadel"
+      person_id: "pbp-arlenenadel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Political Commentator"
+      performer: "Steve Renfroe"
+      person_id: "pbp-steverenfroe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Mary Sue"
+      performer: "Judy Schoen"
+      person_id: "pbp-judyschoen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Protester"
+      performer: "Susan Shaloub"
+      person_id: "pbp-susanshaloub"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "C.I.A. Chief"
+      performer: "William Trotman"
+      person_id: "pbp-williamtrotman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rock Singer"
+      performer: "James Weston"
+      person_id: "52289"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -98,6 +266,14 @@ people:
       role: "director"
       name: "Don Tucker"
       person_id: "24126"
+    - department: "direction"
+      role: "Director"
+      name: "Don Tucker"
+      person_id: "24126"
+    - department: "direction"
+      role: "Director"
+      name: "Jay Broad"
+      person_id: "53251"
     - department: "design"
       role: "scenic designer"
       name: "David Chapman"
@@ -106,11 +282,35 @@ people:
       role: "lighting designer"
       name: "Richard Casler"
       person_id: "92584"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Casler"
+      person_id: "92584"
   producers:
     - role: "producer"
       name: "Edward Padula"
       person_id: "28192"
-  crew: []
+    - role: "Producer"
+      name: "Edward Padula"
+      person_id: "28192"
+    - role: "Associate Producer"
+      name: "William Domnitz"
+      person_id: "pbp-williamdomnitz"
+    - role: "Producer"
+      name: "Arthur Miller"
+      person_id: "7189"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Peter J. Perry"
+      person_id: "pbp-peterjperry"
   orchestra: []
   replacements: []
 box_office:
@@ -148,7 +348,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -170,7 +369,7 @@ sources:
 
 # Red, White and Maddox
 
-*Original play · opened 26 January 1969 at the Cort Theatre (Broadway), New York*
+*Original play · opened 26 January 1969 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -183,11 +382,12 @@ The play was controversial upon its debut in Atlanta and may have contributed to
 | --- | --- |
 | Opened | 1969-01-26 |
 | Previewed from | — |
+| Previews | 16 |
 | Closed | 1969-03-01 |
 | Performances | 41 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -198,6 +398,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Air Force General | Fred Chappell |
+| Alberta | Georgia Allen |
+| Bombardier | Christopher Lloyd |
+| Boy from New Left | Ted Martin |
+| Buttercup Boy | Ted Harris |
+| C.I.A. Chief | William Trotman |
+| Cynical Campaigner | Lois Broad |
+| General of the Armies | Gary Gage |
+| Girl from New Left | Arlene Nadel |
+| Governor of Indiana | Mitchell Edmonds |
+| Lester Maddox | Jay Garner |
+| Little Mary Sue | Judy Schoen |
 | Performer | Bettye Malone |
 | Performer | Christopher Lloyd |
 | Performer | Clarence Felder |
@@ -206,12 +418,28 @@ No pre-Broadway engagement recorded.
 | Performer | Georgia Allen |
 | Performer | James Weston |
 | Performer | Jay Garner |
+| Political Commentator | Steve Renfroe |
+| Protester | Susan Shaloub |
+| Radio Commentator | William Gammon |
+| Rock Singer | Bettye Malone |
+| Rock Singer | James Weston |
+| Standard Bearer | Karl Emery |
+| Student Delegate | Elaine Harris |
+| Student Leader | Fran Brill |
+| The Interlocutor | Clarence Felder |
+| The Redneck | Sandy McCallum |
+| The Senator | Ronald Bush |
+| Virginia Maddox | Muriel Moore |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -223,12 +451,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Don Tucker, Jay Broad |
 | director | Don Tucker |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Chapman |
+| Lighting Design | Richard Casler |
+| Scenic Design | David Chapman |
 | lighting designer | Richard Casler |
 | scenic designer | David Chapman |
 
@@ -236,11 +468,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | William Domnitz |
+| General Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Arthur Miller, Edward Padula |
 | producer | Edward Padula |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Peter J. Perry |
 
 ## Orchestra
 
@@ -248,7 +485,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Don Tucker, Jay Broad |
+| Lyrics | Don Tucker |
+| Music | Don Tucker |
 
 ## Box Office
 
@@ -271,7 +512,6 @@ The play is a fictional biography on Maddox, chronicling his political career. T
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

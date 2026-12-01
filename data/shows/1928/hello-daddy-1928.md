@@ -387,6 +387,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Anthony Bennett"
+      performer: "Wilfred Clarke"
+      person_id: "109864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen; Singer"
+      performer: "Elizabeth Crandall"
+      person_id: "29530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl of the Chorus"
+      performer: "Bobbie Brodsley"
+      person_id: "12209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "May Muth"
+      person_id: "77741"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -407,10 +435,38 @@ people:
       role: "conductor"
       name: "William G Moore"
       person_id: "110651"
+    - department: "music"
+      role: "Conductor"
+      name: "William G Moore"
+      person_id: "110651"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Stephen Jones"
+      person_id: "101302"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Fod Livingston"
+      person_id: "pbp-fodlivingston"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "director (book staging)"
       name: "Alexander Leftwich"
       person_id: "2653"
+    - department: "direction"
+      role: "Book Staging"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "Musical Number Staging"
+      name: "Busby Berkeley"
+      person_id: "13591"
     - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
@@ -419,12 +475,26 @@ people:
       role: "scenic designer"
       name: "Hermann Rosse"
       person_id: "46866"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hermann Rosse"
+      person_id: "46866"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
       name: "Lew M Fields"
       person_id: "66959"
+    - role: "Producer"
+      name: "Lew M Fields"
+      person_id: "66959"
   crew:
     - role: "stage manager"
+      name: "Murray Jay Queen"
+      person_id: "83041"
+    - role: "Stage Manager"
       name: "Murray Jay Queen"
       person_id: "83041"
   orchestra: []
@@ -490,6 +560,7 @@ sources:
 | --- | --- |
 | Opened | 1928-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-06-15 |
 | Performances | 198 |
 | Intermissions | 0 |
@@ -506,6 +577,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anthony Bennett | Wilfred Clark |
+| Anthony Bennett | Wilfred Clarke |
 | Betty Hauser | Betty Starbuck |
 | Boy of the Chorus | Charles Scott |
 | Boy of the Chorus | David Morton |
@@ -518,11 +590,13 @@ No pre-Broadway engagement recorded.
 | Dot | Dorothy Roy |
 | Edna | Dorothy Croyle |
 | Edward Hauser | George Hassell |
+| Ellen; Singer | Elizabeth Crandall |
 | Eloise | Ethel Allen |
 | Emma Block | Alice Fischer |
 | Gertrude | Elvira Giersdorf |
 | Girl of the Chorus | Valerie Petri |
 | Girl of the Chorus | Betty Lockwood |
+| Girl of the Chorus | Bobbie Brodsley |
 | Girl of the Chorus | Bobby Brodsley |
 | Girl of the Chorus | Doris Jay |
 | Girl of the Chorus | Emmy Lou Petri |
@@ -554,6 +628,7 @@ No pre-Broadway engagement recorded.
 | Singer | Elizabeth Crandall |
 | Singer | George C Lehrian |
 | Singer | Mae Muth |
+| Singer | May Muth |
 | Singer | Patricia Ross |
 | Singer | Shirley Buford |
 
@@ -563,10 +638,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | William G Moore |
+| Music Orchestrations | Fod Livingston, Hans Spialek, Maurice DePackh, Stephen Jones |
 | composer | Jimmy McHugh |
 | conductor | William G Moore |
 | lyricist | Dorothy Fields |
@@ -576,12 +657,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Staging | Alexander Leftwich |
+| Musical Number Staging | Busby Berkeley |
 | director (book staging) | Alexander Leftwich |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Hermann Rosse |
 | costume designer | Charles Le Maire |
 | scenic designer | Hermann Rosse |
 
@@ -589,6 +674,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Leon Spachner |
+| General Press Representative | Robert Reud |
+| Producer | Lew M Fields |
 | general manager | Leon Spachner |
 | general press representative | Robert Reud |
 | producer | Lew M Fields |
@@ -597,6 +685,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Murray Jay Queen |
 | stage manager | Murray Jay Queen |
 
 ## Orchestra
@@ -607,6 +696,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Manager | William McCarthy |
+| Book | Herbert Fields |
+| Harmony Arrangements of the Giersdorf Sisters' songs | Arthur Johnston |
+| Lyrics | Dorothy Fields |
+| Music | Jimmy McHugh |
+| Principal Dance Routine Arrangements | Buddy Bradley |
+| Production Supervisor | John Murray Anderson |
+| Source Material (from the German farce) | Frank Mandel |
 | bookwriter | Herbert Fields |
 
 ## Box Office

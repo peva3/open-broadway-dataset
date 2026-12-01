@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-04-20"
-  closing: null
+  closing: "1935-05-01"
 counts:
   previews: null
   performances: 17
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1935-04-20"
-      end: null
+      end: "1935-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -108,8 +108,15 @@ people:
       role: "director (staging)"
       name: "David Balch"
       person_id: "21517"
+    - department: "direction"
+      role: "Staging"
+      name: "David Arnold Balch"
+      person_id: "21503"
   producers:
     - role: "producer"
+      name: "A Lawton McElhone"
+      person_id: "264"
+    - role: "Producer"
       name: "A Lawton McElhone"
       person_id: "264"
   crew: []
@@ -148,7 +155,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +184,13 @@ sources:
 | --- | --- |
 | Opened | 1935-04-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-05-01 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | David Arnold Balch |
 | director (staging) | David Balch |
 
 ## Design
@@ -228,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A Lawton McElhone |
 | producer | A Lawton McElhone |
 
 ## Stage Crew
@@ -242,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | David Arnold Balch |
 | playwright | David Arnold Balch |
 
 ## Box Office
@@ -262,7 +276,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

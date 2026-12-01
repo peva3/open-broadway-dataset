@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-09-15"
   opening: "1963-09-17"
   closing: "1963-12-28"
 counts:
-  previews: null
+  previews: 2
   performances: 115
   intermissions: 0
 runtime_minutes: null
@@ -94,12 +94,28 @@ people:
       role: "director"
       name: "Cyril Ritchard"
       person_id: "20275"
+    - department: "direction"
+      role: "Director"
+      name: "Cyril Ritchard"
+      person_id: "20275"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
       person_id: "24343"
     - department: "design"
       role: "costume designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
       name: "Frank Thompson"
       person_id: "36014"
   producers:
@@ -109,12 +125,22 @@ people:
     - role: "producer (in association with)"
       name: "Orrin Christy Jr."
       person_id: "86167"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   crew:
     - role: "stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Claudette Colbert"
+      person_id: "18818"
+      character: "Hedda Rankin"
 box_office:
   source: null
   first_week: null
@@ -148,7 +174,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -175,7 +200,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1963-09-17 |
-| Previewed from | — |
+| Previewed from | 1963-09-15 |
+| Previews | 2 |
 | Closed | 1963-12-28 |
 | Performances | 115 |
 | Intermissions | 0 |
@@ -206,6 +232,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hedda Rankin | Claudette Colbert | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -214,12 +246,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cyril Ritchard |
 | director | Cyril Ritchard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Designer | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Frank Thompson |
 | lighting designer | Donald Oenslager |
 
@@ -227,6 +263,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Washer, Phillip Bloom |
+| Producer | Alfred De Liagre, Jr. |
 | press representative | Ben Washer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Orrin Christy Jr. |
@@ -235,6 +273,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Ben Janney |
 | stage manager | Ben Janney |
 
 ## Orchestra
@@ -245,6 +284,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Orrin Christy Jr. |
+| Writer | Hugh Williams, Margaret Williams |
 | playwright | Hugh Williams |
 
 ## Box Office
@@ -265,7 +306,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

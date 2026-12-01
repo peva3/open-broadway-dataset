@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Evelyn De La Tour"
+      person_id: "pbp-evelyndelatour"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -120,12 +127,39 @@ people:
       role: "choreographer"
       name: "Jack Haskell"
       person_id: "50316"
+    - department: "direction"
+      role: "Director"
+      name: "Melville Gideon"
+      person_id: "78152"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jack Haskell"
+      person_id: "50316"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Melville Gideon"
+      person_id: "78152"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Josephs"
+      person_id: "pbp-josephs"
+    - department: "design"
+      role: "Costume Design"
+      name: "Vanity Fair Costumes, Inc."
+      person_id: "pbp-vanityfaircostumesinc"
   producers:
     - role: "producer"
+      name: "Melville Gideon"
+      person_id: "78152"
+    - role: "Producer"
       name: "Melville Gideon"
       person_id: "78152"
   crew: []
@@ -193,6 +227,7 @@ sources:
 | --- | --- |
 | Opened | 1928-01-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-02-18 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -218,12 +253,17 @@ No pre-Broadway engagement recorded.
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Richard Bold |
 | Performer | Sally Starr |
+| Performer | Evelyn De La Tour |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -237,18 +277,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jack Haskell |
+| Director | Melville Gideon |
 | choreographer | Jack Haskell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Josephs, Vanity Fair Costumes, Inc. |
+| Scenic Design | Melville Gideon, Watson Barratt |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Melville Gideon |
 | producer | Melville Gideon |
 
 ## Stage Crew
@@ -261,7 +306,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Austin Melford, Clifford Grey, Greatrex Newman |
+| Conducted | Harold Stern |
+| Featured Songs | Granville English |
+| Featured Songs with Lyrics | Clifford Seyler, Edward Knoblock, Granville English |
+| Lyrics | Austin Melford, Clifford Grey, Greatrex Newman |
+| Music | Melville Gideon |
 
 ## Box Office
 

@@ -13,7 +13,7 @@ dates:
   opening: "1969-10-13"
   closing: "1970-01-03"
 counts:
-  previews: null
+  previews: 16
   performances: 96
   intermissions: 0
 runtime_minutes: null
@@ -359,7 +359,136 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jesse James; Reporter"
+      performer: "Ronny Cox"
+      person_id: "95881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master Valet; Reporter"
+      performer: "Darryl Croxton"
+      person_id: "21341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Reporter; Valet"
+      performer: "Brian Donohue"
+      person_id: "pbp-briandonohue"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; Trial Soldier"
+      performer: "Bob Hamilton"
+      person_id: "12015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grand Duke Alexis; Poncho; Uncas"
+      performer: "Raul Julia"
+      person_id: "91450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Forsyth; Ol' Time President"
+      performer: "Peter MacLean"
+      person_id: "89309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; Trial Soldier"
+      performer: "Richard Nieves"
+      person_id: "93009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant; Valet"
+      performer: "Richard Novello"
+      person_id: "93013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy the Kid; Geronimo"
+      performer: "Ed Rombola"
+      person_id: "26626"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Chief Joseph; Senator Dawes"
+      performer: "Clinton Allmon"
+      person_id: "19151"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Forsyth; Ol' Time President; Senator Logan"
+      performer: "Kevin Conway"
+      person_id: "63616"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy the Kid; Geronimo"
+      performer: "Princeton Dean"
+      person_id: "90420"
+      covers: null
+      start: null
+      end: null
+    - character: "First Lady; Teskanjavila"
+      performer: "Pamela Grey"
+      person_id: "86636"
+      covers: null
+      start: null
+      end: null
+    - character: "Grand Duke Alexis; Poncho; Spotted Tail; Uncas"
+      performer: "Dino Laudicina"
+      person_id: "23614"
+      covers: null
+      start: null
+      end: null
+    - character: "Buffalo Bill"
+      performer: "Peter MacLean"
+      person_id: "89309"
+      covers: null
+      start: null
+      end: null
+    - character: "Ned Buntline"
+      performer: "Richard McKenzie"
+      person_id: "92975"
+      covers: null
+      start: null
+      end: null
+    - character: "Reporter; Senator Morgan"
+      performer: "Richard Miller"
+      person_id: "92986"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesse James; Lieutenant"
+      performer: "Richard Nieves"
+      person_id: "93009"
+      covers: null
+      start: null
+      end: null
+    - character: "Interpreter"
+      performer: "Joseph Ragno"
+      person_id: "59945"
+      covers: null
+      start: null
+      end: null
+    - character: "John Grass; Wild Bill Hicock"
+      performer: "James J Sloyan"
+      person_id: "51705"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -383,6 +512,14 @@ people:
       role: "assistant to the director"
       name: "Tessie Hill"
       person_id: "103611"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Frankel"
+      person_id: "37940"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Julie Arenal"
+      person_id: "61135"
     - department: "design"
       role: "costume designer"
       name: "Marjorie Slaiman"
@@ -395,6 +532,18 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Marjorie Slaiman"
+      person_id: "74494"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "assistant to the producer"
       name: "Lisa Stamm"
@@ -405,6 +554,21 @@ people:
     - role: "associate producer"
       name: "Steve Sinn"
       person_id: "101596"
+    - role: "Producer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - role: "Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+    - role: "Producer"
+      name: "Joel Schenker"
+      person_id: "56611"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Associate Producer"
+      name: "Steve Sinn"
+      person_id: "101596"
   crew:
     - role: "stage manager"
       name: "Fritz Holt"
@@ -413,6 +577,15 @@ people:
       name: "Kathleen A Sullivan"
       person_id: "62431"
     - role: "assistant stage manager"
+      name: "Moose Peting"
+      person_id: "81770"
+    - role: "Production Stage Manager"
+      name: "Kathleen A Sullivan"
+      person_id: "62431"
+    - role: "Stage Manager"
+      name: "Fritz Holt"
+      person_id: "37199"
+    - role: "Assistant Stage Manager"
       name: "Moose Peting"
       person_id: "81770"
   orchestra: []
@@ -491,11 +664,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -534,6 +705,7 @@ At its core is Buffalo Bill Cody and his Buffalo Bill's Wild West Show. The play
 | --- | --- |
 | Opened | 1969-10-13 |
 | Previewed from | — |
+| Previews | 16 |
 | Closed | 1970-01-03 |
 | Performances | 96 |
 | Intermissions | 0 |
@@ -550,28 +722,37 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Annie Oakley | Pamela Grey |
+| Bartender; Reporter; Valet | Brian Donohue |
+| Billy the Kid; Geronimo | Ed Rombola |
 | Black Hawk | Kevin Conway |
 | Buffalo Bill | Stacy Keach |
 | Chief Joseph | George Mitchell |
 | Colonel Forsyth | Peter MacLean |
+| Colonel Forsyth; Ol' Time President | Peter MacLean |
 | Cowboy | Clinton Allmon |
 | Cowboy | Richard Miller |
 | Cowboy | Richard Nieves |
+| Cowboy; Trial Soldier | Bob Hamilton |
+| Cowboy; Trial Soldier | Richard Nieves |
 | Crazy Horse | Dino Laudicina |
 | First Lady | Dortha Duckworth |
 | Geronimo | Ed Rombola |
+| Grand Duke Alexis; Poncho; Uncas | Raul Julia |
 | He-Who-Hears-Thunder | Robert McLane |
 | Howling Wolf | Ted Goodridge |
 | Indian Drummer | Allan Silverman |
 | Indian Drummer | Leon Oxman |
 | Interpreter | Yusef Bulos |
 | Jesse James | Ronny Cox |
+| Jesse James; Reporter | Ronny Cox |
 | John Grass | Sam Waterston |
 | Kicking Bear | Gary Weber |
 | Kiokuk | Princeton Dean |
+| Lieutenant; Valet | Richard Novello |
 | Little Hawk | Jay Fletcher |
 | Low Dog | Philip Arsenault |
 | Master Valet | Darryl Croxton |
+| Master Valet; Reporter | Darryl Croxton |
 | Naiche | Juan Antonio |
 | Ned Buntline | Charles Durning |
 | Old Taza | Michael Ebbin |
@@ -601,7 +782,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy the Kid; Geronimo | Princeton Dean | Understudy/Swing |
+| Buffalo Bill | Peter MacLean | Understudy/Swing |
+| Chief Joseph; Senator Dawes | Clinton Allmon | Understudy/Swing |
+| Colonel Forsyth; Ol' Time President; Senator Logan | Kevin Conway | Understudy/Swing |
+| First Lady; Teskanjavila | Pamela Grey | Understudy/Swing |
+| Grand Duke Alexis; Poncho; Spotted Tail; Uncas | Dino Laudicina | Understudy/Swing |
+| Interpreter | Joseph Ragno | Understudy/Swing |
+| Jesse James; Lieutenant | Richard Nieves | Understudy/Swing |
+| John Grass; Wild Bill Hicock | James J Sloyan | Understudy/Swing |
+| Ned Buntline | Richard McKenzie | Understudy/Swing |
+| Reporter; Senator Morgan | Richard Miller | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -613,6 +810,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Julie Arenal |
+| Director | Gene Frankel |
 | assistant to the choreographer | Mary Barnett |
 | assistant to the director | Tessie Hill |
 | choreographer | Julie Arenal |
@@ -622,6 +821,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Marjorie Slaiman |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Oliver Smith |
 | costume designer | Marjorie Slaiman |
 | lighting designer | Thomas Skelton |
 | scenic designer | Oliver Smith |
@@ -630,6 +832,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Steve Sinn |
+| Casting | Terry Fay |
+| Company Manager | James Walsh |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Producer | Joel Schenker, Lyn Austin, Oliver Smith, Roger L Stevens |
 | assistant to the producer | Lisa Stamm |
 | associate producer | Steve Sinn |
 | casting | Terry Fay |
@@ -642,6 +850,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Moose Peting |
+| Production Stage Manager | Kathleen A Sullivan |
+| Stage Manager | Fritz Holt |
 | assistant stage manager | Moose Peting |
 | production stage manager | Kathleen A Sullivan |
 | stage manager | Fritz Holt |
@@ -654,6 +865,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Richard Peaslee |
+| Writer | Arthur Kopit |
 | assistant to mr. smith | Jack Brown |
 | playwright | Arthur Kopit |
 | production assistant | Binti Hoskins |
@@ -687,14 +900,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

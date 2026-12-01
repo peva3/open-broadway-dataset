@@ -568,6 +568,7 @@ The show is loosely based on the story of Memphis disc jockey Dewey Phillips, on
 | --- | --- |
 | Opened | 2009-10-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2012-08-05 |
 | Performances | 1,166 |
 | Intermissions | 1 |
@@ -617,6 +618,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

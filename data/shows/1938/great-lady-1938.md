@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1938-12-01"
       end: "1938-12-17"
@@ -457,6 +457,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "2nd Admirer; Ensemble; Office Boy"
+      performer: "Anthony Albert"
+      person_id: "6113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Office Boy"
+      performer: "Fernando Alonso"
+      person_id: "33705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poor Girl; Premier Danseuse"
+      performer: "Leda Anchutina"
+      person_id: "65536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Major Domo"
+      performer: "Walter Cassel"
+      person_id: "108973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Floorwalker; Premier Danseur"
+      performer: "André Eglevsky"
+      person_id: "4839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Admirer; Ensemble; Office Boy"
+      performer: "Basil Galahoff"
+      person_id: "8657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Stenographer"
+      performer: "Muriel Gratton"
+      person_id: "82933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premier Danseuse; Rich Boy"
+      performer: "Annabelle Lyon"
+      person_id: "5756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Stenographer"
+      performer: "Joan Mann"
+      person_id: "55969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Assistant Dressmaker; Maid"
+      performer: "Katherine Mayfield"
+      person_id: "62334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jailer; Organ Grinder"
+      performer: "William Mende"
+      person_id: "111170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Admirer; Ensemble"
+      performer: "Russel Protopoff"
+      person_id: "96918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Minister; Sub-Editor"
+      performer: "Frederick Schweppe"
+      person_id: "37045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Stenographer"
+      performer: "Charlotte Sumner"
+      person_id: "17384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Caretaker; Waiter"
+      performer: "John Young"
+      person_id: "58878"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -477,12 +582,28 @@ people:
       role: "musical director"
       name: "John Fredhoven"
       person_id: "57488"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Fredhoven"
+      person_id: "57488"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "director (staging)"
       name: "Bretaigne Windust"
       person_id: "12773"
     - department: "direction"
       role: "choreographer"
+      name: "William Dollar"
+      person_id: "110506"
+    - department: "direction"
+      role: "Staging"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "direction"
+      role: "Choreographer"
       name: "William Dollar"
       person_id: "110506"
     - department: "design"
@@ -493,6 +614,18 @@ people:
       role: "costume designer"
       name: "Scott Wilson"
       person_id: "99088"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Costume Design"
+      name: "Scott Wilson"
+      person_id: "99088"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -500,6 +633,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "Frank Crumit"
       person_id: "35338"
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
   crew: []
   orchestra: []
   replacements: []
@@ -557,7 +696,7 @@ sources:
 
 # Great Lady
 
-*Original play · opened 01 December 1938 at the Majestic Theatre (Broadway), New York*
+*Original play · opened 01 December 1938 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -565,11 +704,12 @@ sources:
 | --- | --- |
 | Opened | 1938-12-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-12-17 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -580,13 +720,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Admirer; Ensemble; Office Boy | Basil Galahoff |
 | 2nd Admirer | Anthony Albert |
+| 2nd Admirer; Ensemble; Office Boy | Anthony Albert |
 | 3rd Admirer | Russel Protopoff |
+| 3rd Admirer; Ensemble | Russel Protopoff |
+| A Caretaker; Waiter | John Young |
 | A Countess | Doris Moore |
 | A Doctor | William Fariss |
 | A Duchess | Isabel Girard |
+| A Minister; Sub-Editor | Frederick Schweppe |
 | Bill Adams | William Chambers |
 | Butler | Walter Cassel |
+| Butler; Major Domo | Walter Cassel |
 | Decazes | Gage Clarke |
 | Eliza Bowen | Norma Terris |
 | Elizabeth Clark | Jeanne Elkins |
@@ -617,9 +763,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Basil Galahoff |
 | Ensemble | Paul Godkin |
 | Ensemble | Richard Reed |
+| Ensemble; Office Boy | Fernando Alonso |
+| Ensemble; Stenographer | Charlotte Sumner |
+| Ensemble; Stenographer | Joan Mann |
+| Ensemble; Stenographer | Muriel Gratton |
+| First Assistant Dressmaker; Maid | Katherine Mayfield |
+| Floorwalker; Premier Danseur | André Eglevsky |
 | Freelove Clark | Helen Ford |
 | Housekeeper | Christine Johnson |
 | Jailer | William Mende |
+| Jailer; Organ Grinder | William Mende |
 | Jonathan | Robert Shanley |
 | Louis XVIII | Robert Greig |
 | Madame Colette | Irene Bordoni |
@@ -629,9 +782,11 @@ No pre-Broadway engagement recorded.
 | Marquise | Grace Panvini |
 | Nicky Clark | Edward Craven |
 | Pierre de Moreau | Shepperd Strudwick |
+| Poor Girl; Premier Danseuse | Leda Anchutina |
 | Premier Danseur | André Eglevsky |
 | Premier Danseuse | Annabelle Lyon |
 | Premier Danseuse | Leda Anchutina |
+| Premier Danseuse; Rich Boy | Annabelle Lyon |
 | Prologue | Joseph Macaulay |
 | Rene Lorraine | Jules Epailly |
 | Second Assistant Dressmaker | Beverly Kirk |
@@ -648,10 +803,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | John Fredhoven |
+| Orchestrations | Hans Spialek |
 | composer | Frederick Loewe |
 | lyricist | Earle Crooker |
 | musical director | John Fredhoven |
@@ -661,6 +822,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | William Dollar |
+| Staging | Bretaigne Windust |
 | choreographer | William Dollar |
 | director (staging) | Bretaigne Windust |
 
@@ -668,6 +831,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard, Scott Wilson |
+| Scenic Design | Albert R Johnson |
 | costume designer | Scott Wilson |
 | scenic designer | Albert R Johnson |
 
@@ -675,6 +840,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman, John H. Del Bondio |
 | producer | Dwight Deere Wiman |
 | producer (by arrangement with) | Frank Crumit |
 
@@ -688,7 +854,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Earle Crooker, Lowell Brentano |
+| Lyrics | Earle Crooker, Lowell Brentano |
+| Music | Frederick Loewe |
+| Produced by Arrangement with | Frank Crumit |
 
 ## Box Office
 

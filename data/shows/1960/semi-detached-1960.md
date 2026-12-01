@@ -136,6 +136,10 @@ people:
       role: "director"
       name: "Charles S Dubin"
       person_id: "16930"
+    - department: "direction"
+      role: "Director"
+      name: "Charles S Dubin"
+      person_id: "16930"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -148,8 +152,23 @@ people:
       role: "lighting designer"
       name: "Klaus Holm"
       person_id: "64071"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Klaus Holm"
+      person_id: "64071"
   producers:
     - role: "producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
       name: "Philip Rose"
       person_id: "89832"
   crew:
@@ -157,6 +176,12 @@ people:
       name: "Leonard Auerbach"
       person_id: "66337"
     - role: "stage manager"
+      name: "Norman Shelly"
+      person_id: "85494"
+    - role: "Production Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Stage Manager"
       name: "Norman Shelly"
       person_id: "85494"
   orchestra: []
@@ -230,6 +255,7 @@ The Belgrade Theatre  production transferred to London, still directed by Richar
 | --- | --- |
 | Opened | 1960-03-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-03-12 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -266,6 +292,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -274,12 +304,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles S Dubin |
 | director | Charles S Dubin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Klaus Holm |
+| Scenic Design | Boris Aronson |
 | costume designer | Helene Pons |
 | lighting designer | Klaus Holm |
 | scenic designer | Boris Aronson |
@@ -288,6 +322,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press | James D Proctor |
+| Press Representative | Merle Debuskey |
+| Producer | Philip Rose |
 | press representative | James D Proctor |
 | producer | Philip Rose |
 
@@ -295,6 +332,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Leonard Auerbach |
+| Stage Manager | Norman Shelly |
 | production stage manager | Leonard Auerbach |
 | stage manager | Norman Shelly |
 
@@ -306,6 +345,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Patricia Joudry |
 | playwright | Patricia Joudry |
 
 ## Box Office

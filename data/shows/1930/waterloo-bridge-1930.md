@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-01-06"
-  closing: null
+  closing: "1930-03-01"
 counts:
   previews: null
   performances: 64
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1930-01-06"
-      end: null
+      end: "1930-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Sergeant Major"
+      performer: "Alexander F Frank"
+      person_id: "2613"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +150,15 @@ people:
       role: "director (staging)"
       name: "Winchell Smith"
       person_id: "111918"
+    - department: "direction"
+      role: "Staging"
+      name: "Winchell Smith"
+      person_id: "111918"
   producers:
     - role: "producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+    - role: "Producer"
       name: "Charles Dillingham"
       person_id: "16177"
   crew: []
@@ -182,7 +196,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,12 +233,13 @@ Waterloo Bridge: A play in two acts is a 1930 play by Robert E. Sherwood.  It pr
 | --- | --- |
 | Opened | 1930-01-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-01 |
 | Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -241,6 +255,7 @@ No pre-Broadway engagement recorded.
 | A Military Policeman | Hannam Clark |
 | A Sailor | William Evans |
 | A Sergeant | Douglas Garden |
+| A Sergeant Major | Alexander F Frank |
 | A Sergeant Major | Alexander Frank |
 | An Australian | Allen Fagan |
 | An Officer | George G Wallen |
@@ -257,6 +272,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -265,6 +284,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Winchell Smith |
 | director (staging) | Winchell Smith |
 
 ## Design
@@ -275,6 +295,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Dillingham |
 | producer | Charles Dillingham |
 
 ## Stage Crew
@@ -287,7 +308,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Robert E Sherwood |
 
 ## Box Office
 
@@ -308,7 +331,6 @@ Kitty hints that Roy should ask Myra to marry him and tries to convince Myra to 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

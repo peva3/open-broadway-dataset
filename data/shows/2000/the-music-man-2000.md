@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-04-05"
   opening: "2000-04-27"
   closing: "2001-12-30"
 counts:
-  previews: null
+  previews: 22
   performances: 699
   intermissions: 1
 runtime_minutes: null
@@ -331,7 +331,151 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Charlie Cowell; Harold Hill; Marcellus Washburn"
+      performer: "Jim Walton"
+      person_id: "55585"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Zaneeta Shinn"
+      performer: "Jennie Ford"
+      person_id: "54457"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Alma Hix; Marian Paroo; Mrs. Squires"
+      performer: "Cynthia Leigh Heim"
+      person_id: "20214"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jason Snow"
+      person_id: "53190"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Charlie Cowell; Ewart Dunlop; Oliver Hix"
+      performer: "Jeff Williams"
+      person_id: "54244"
+      covers: null
+      start: null
+      end: null
+    - character: "Gracie Shinn"
+      performer: "Cameron Adams"
+      person_id: "14034"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcellus Washburn; Olin Britt"
+      performer: "Kevin Bogue"
+      person_id: "63595"
+      covers: null
+      start: null
+      end: null
+    - character: "Amaryllis; Gracie Shinn; Zaneeta Shinn"
+      performer: "Sara Brenner"
+      person_id: "98608"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Djilas"
+      performer: "Chase Brock"
+      person_id: "17428"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor Shinn"
+      performer: "Ralph Byers"
+      person_id: "91024"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor Shinn"
+      performer: "Jack Doyle"
+      person_id: "50206"
+      covers: null
+      start: null
+      end: null
+    - character: "Ewart Dunlop; Jacey Squires"
+      performer: "Michael Duran"
+      person_id: "78614"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacey Squires"
+      performer: "André Garner"
+      person_id: "4840"
+      covers: null
+      start: null
+      end: null
+    - character: "Alma Hix; Eulalie Mackecknie Shinn; Maud Dunlop; Mrs. Paroo"
+      performer: "Ellen Harvey"
+      person_id: "29942"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Paroo"
+      performer: "Martha Hawley"
+      person_id: "75095"
+      covers: null
+      start: null
+      end: null
+    - character: "Marian Paroo"
+      performer: "Mary Illes"
+      person_id: "75895"
+      covers: null
+      start: null
+      end: null
+    - character: "Ethel Toffelmier; Maud Dunlop; Mrs. Squires"
+      performer: "Joy Lynn Matthews"
+      person_id: "60456"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Djilas"
+      performer: "Michael McGurk"
+      person_id: "78973"
+      covers: null
+      start: null
+      end: null
+    - character: "Ethel Toffelmier"
+      performer: "Ipsita Paul"
+      person_id: "48347"
+      covers: null
+      start: null
+      end: null
+    - character: "Olin Britt; Oliver Hix"
+      performer: "Dan Sharkey"
+      person_id: "20748"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Hill"
+      performer: "John Sloman"
+      person_id: "58569"
+      covers: null
+      start: null
+      end: null
+    - character: "Amaryllis; Winthrop Paroo"
+      performer: "Lauren Ullrich"
+      person_id: "65102"
+      covers: null
+      start: null
+      end: null
+    - character: "Winthrop Paroo"
+      performer: "Travis Wall"
+      person_id: "106108"
+      covers: null
+      start: null
+      end: null
+    - character: "Eulalie Mackecknie Shinn"
+      performer: "Leslie C Hendrix"
+      person_id: "66663"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -363,6 +507,50 @@ people:
       role: "associate musical director"
       name: "Rob Berman"
       person_id: "93584"
+    - department: "music"
+      role: "Conductor"
+      name: "André Garner"
+      person_id: "4840"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Conductor"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "James Baker"
+      person_id: "51192"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Joel Fram"
+      person_id: "56577"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Chase"
+      person_id: "21615"
     - department: "direction"
       role: "associate director"
       name: "Ray Roderick"
@@ -379,6 +567,26 @@ people:
       role: "associate choreographer"
       name: "Tara Young"
       person_id: "103093"
+    - department: "direction"
+      role: "Director"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Ray Roderick"
+      person_id: "91607"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Scott Bishop"
+      person_id: "98936"
     - department: "design"
       role: "assistant scenic designer"
       name: "Curtis Wallin"
@@ -423,6 +631,54 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Laura Oppenheimer"
+      person_id: "64987"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Heather Bair"
+      person_id: "pbp-heatherbair"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Paul Miller"
+      person_id: "87847"
   producers:
     - role: "executive producer"
       name: "Dodger Management Group"
@@ -430,6 +686,39 @@ people:
     - role: "associate producer"
       name: "Jack Cullen"
       person_id: "50169"
+    - role: "Executive Producer"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Producer"
+      name: "Kardana Productions"
+      person_id: "61744"
+    - role: "Producer"
+      name: "Lorie Cowen Levy"
+      person_id: "pbp-loriecowenlevy"
+    - role: "Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Producer"
+      name: "Jeslo Productions"
+      person_id: "pbp-jesloproductions"
+    - role: "Associate Producer"
+      name: "Jack Cullen"
+      person_id: "50169"
+    - role: "Associate Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Executive Producer"
+      name: "Matt Olin"
+      person_id: "pbp-mattolin"
   crew:
     - role: "assistant stage manager"
       name: "Kari Thompson"
@@ -440,6 +729,18 @@ people:
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Rolt Smith"
+      person_id: "95559"
+    - role: "Assistant Stage Manager"
+      name: "Kari Thompson"
+      person_id: "61860"
+    - role: "Stage Manager"
+      name: "Kim Vernace"
+      person_id: "63829"
   orchestra:
     - instrument: "trumpet"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -485,7 +786,151 @@ people:
       performer: "Sarah Carter"
       person_id: "98701"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Robert Berman"
+      person_id: "pbp-robertberman"
+      chair: null
+    - instrument: "Percussion"
+      performer: "James Baker"
+      person_id: "51192"
+      chair: null
+    - instrument: "Bass"
+      performer: "Richard Sarpola"
+      person_id: "93119"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "Matthew Ingman"
+      person_id: "76713"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Carter"
+      person_id: "98701"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dave Ratajczak"
+      person_id: "21438"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Chris Komer"
+      person_id: "17728"
+      chair: null
+    - instrument: "Harp"
+      performer: "Grace Paradise"
+      person_id: "41657"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Dick Clark"
+      person_id: "23449"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Kenneth Finn"
+      person_id: "63335"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Danny Cahn"
+      person_id: "21152"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "John Dent"
+      person_id: "57263"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Tony Brackett"
+      person_id: "pbp-tonybrackett"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Chuck Wilson"
+      person_id: "18236"
+      chair: null
+    - instrument: "Piano"
+      performer: "Joel Fram"
+      person_id: "56577"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jonathan Levine"
+      person_id: "59160"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Eddie Matthews"
+      person_id: "26782"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ric Ryder"
+      person_id: "92405"
+      character: "Conductor"
+    - role: "Replacement Performer"
+      name: "Tiler Peck"
+      person_id: "pbp-tilerpeck"
+      character: "Gracie Shinn"
+    - role: "Replacement Performer"
+      name: "Dirk Lumbard"
+      person_id: "23641"
+      character: "Harold Hill"
+    - role: "Replacement Performer"
+      name: "Tina Ou"
+      person_id: "105141"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Alice Rietveld"
+      person_id: "3443"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Lindsay Dunn"
+      person_id: "67852"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Jennifer Tangjerd"
+      person_id: "pbp-jennifertangjerd"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Mitchel Federan"
+      person_id: "pbp-mitchelfederan"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Suzanne Hevner"
+      person_id: "pbp-suzannehevner"
+      character: "Resident of River City"
+    - role: "Replacement Performer"
+      name: "Carolyn Ockert Haythe"
+      person_id: "15052"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Lesley Jennings"
+      person_id: "pbp-lesleyjennings"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Tommar Wilson"
+      person_id: "105700"
+      character: "Traveling Salesman"
+    - role: "Replacement Performer"
+      name: "Mark Moreau"
+      person_id: "74737"
+      character: "Traveling Salesman"
+    - role: "Replacement Performer"
+      name: "Cameron Adams"
+      person_id: "14034"
+      character: "Zaneeta Shinn"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-04-09"
@@ -1089,11 +1534,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1131,7 +1573,8 @@ In 1957, the show became a hit on Broadway, winning five Tony Awards, including 
 | Field | Value |
 | --- | --- |
 | Opened | 2000-04-27 |
-| Previewed from | — |
+| Previewed from | 2000-04-05 |
+| Previews | 22 |
 | Closed | 2001-12-30 |
 | Performances | 699 |
 | Intermissions | 1 |
@@ -1195,12 +1638,65 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alma Hix; Eulalie Mackecknie Shinn; Maud Dunlop; Mrs. Paroo | Ellen Harvey | Understudy/Swing |
+| Amaryllis; Gracie Shinn; Zaneeta Shinn | Sara Brenner | Understudy/Swing |
+| Amaryllis; Winthrop Paroo | Lauren Ullrich | Understudy/Swing |
+| Charlie Cowell; Harold Hill; Marcellus Washburn | Jim Walton | Understudy/Swing |
+| Ethel Toffelmier | Ipsita Paul | Understudy/Swing |
+| Ethel Toffelmier; Maud Dunlop; Mrs. Squires | Joy Lynn Matthews | Understudy/Swing |
+| Eulalie Mackecknie Shinn | Leslie C Hendrix | Understudy/Swing |
+| Ewart Dunlop; Jacey Squires | Michael Duran | Understudy/Swing |
+| Gracie Shinn | Cameron Adams | Understudy/Swing |
+| Harold Hill | John Sloman | Understudy/Swing |
+| Jacey Squires | André Garner | Understudy/Swing |
+| Marcellus Washburn; Olin Britt | Kevin Bogue | Understudy/Swing |
+| Marian Paroo | Mary Illes | Understudy/Swing |
+| Mayor Shinn | Jack Doyle | Understudy/Swing |
+| Mayor Shinn | Ralph Byers | Understudy/Swing |
+| Mrs. Paroo | Martha Hawley | Understudy/Swing |
+| Olin Britt; Oliver Hix | Dan Sharkey | Understudy/Swing |
+| Swing | Jason Snow | Understudy/Swing |
+| Swing; Alma Hix; Marian Paroo; Mrs. Squires | Cynthia Leigh Heim | Understudy/Swing |
+| Swing; Charlie Cowell; Ewart Dunlop; Oliver Hix | Jeff Williams | Understudy/Swing |
+| Swing; Zaneeta Shinn | Jennie Ford | Understudy/Swing |
+| Tommy Djilas | Chase Brock | Understudy/Swing |
+| Tommy Djilas | Michael McGurk | Understudy/Swing |
+| Winthrop Paroo | Travis Wall | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Conductor | Ric Ryder | Replacement Performer |
+| Gracie Shinn | Tiler Peck | Replacement Performer |
+| Harold Hill | Dirk Lumbard | Replacement Performer |
+| Resident of River City | Tina Ou | Replacement Performer |
+| Resident of River City | Alice Rietveld | Replacement Performer |
+| Resident of River City | Lindsay Dunn | Replacement Performer |
+| Resident of River City | Jennifer Tangjerd | Replacement Performer |
+| Resident of River City | Mitchel Federan | Replacement Performer |
+| Resident of River City | Suzanne Hevner | Replacement Performer |
+| Swing | Carolyn Ockert Haythe | Replacement Performer |
+| Swing | Lesley Jennings | Replacement Performer |
+| Traveling Salesman | Tommar Wilson | Replacement Performer |
+| Traveling Salesman | Mark Moreau | Replacement Performer |
+| Zaneeta Shinn | Cameron Adams | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Larry Hochman |
+| Assistant Conductor | James Baker |
+| Associate Conductor | Joel Fram, Robert Berman |
+| Associate Music Director | Robert Berman |
+| Conductor | André Garner, David Chase |
+| Incidental Music Arrangements | David Krane |
+| Music Orchestrator | Doug Besterman |
+| Musical Director | David Chase |
+| Musical Supervisor | David Chase |
 | assistant conductor | James Baker |
 | associate musical director | Rob Berman |
 | composer | Meredith Willson |
@@ -1213,6 +1709,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Scott Bishop |
+| Associate Choreographer | Tara Young |
+| Associate Director | Ray Roderick |
+| Choreographer | Susan Stroman |
+| Director | Susan Stroman |
 | assistant to the director | Scott Bishop |
 | associate choreographer | Tara Young |
 | associate director | Ray Roderick |
@@ -1222,6 +1723,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Paul Miller, Philip S Rosenberg |
+| Assistant to the Costume Designer | Heather Bair, Laura Oppenheimer, Thomas M Beall |
+| Associate Costume Design | Martha Bromelmeier |
+| Associate Sound Design | Peter Hylenski |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | Thomas Lynch |
+| Sound Design | Jonathan Deans |
 | assistant lighting designer | Philip S Rosenberg |
 | assistant scenic designer | Curtis Wallin |
 | assistant to the costume designer | Laura Oppenheimer |
@@ -1238,6 +1748,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Allison Rabenau, Matthew Aibel, Robert Pullen |
+| Associate Producer | Chase Mishkin, Jack Cullen |
+| Casting | Jay Binder |
+| Company Manager | Kimberly Kelley |
+| Executive Producer | Dodger Management Group, Matt Olin |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Matt Polk, Susanne Tighe |
+| Producer | Anita Waxman, Dede Harris, Elizabeth Williams, Jeslo Productions, Kardana Productions, Lorie Cowen Levy, The John F. Kennedy Center for the Performing Arts |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Robert Pullen |
 | associate producer | Jack Cullen |
@@ -1251,6 +1772,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kari Thompson |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Kim Vernace, Rolt Smith |
 | assistant stage manager | Kari Thompson |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Kim Vernace |
@@ -1259,6 +1783,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Richard Sarpola |
+| Bass Trombone/Tuba | Matthew Ingman |
+| Cello | Sarah Carter |
+| Drums | Dave Ratajczak |
+| French Horn | Chris Komer |
+| Harp | Grace Paradise |
+| Percussion | James Baker |
+| Piano | Joel Fram, Robert Berman |
+| Trombones | Dick Clark, Kenneth Finn |
+| Trumpets | Danny Cahn, John Dent, Wayne duMaine |
+| Violin | Paul Woodiel |
+| Woodwinds | Andrew Sterman, Chuck Wilson, Eddie Matthews, Jonathan Levine, Mark Thrasher, Rick Heckman, Tony Brackett |
 | bass | Richard Sarpola |
 | bass trombone/tuba | Matthew Ingman |
 | cello | Sarah Carter |
@@ -1275,6 +1811,47 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Alma Hix | Leslie C Hendrix |
+| Amaryllis | Jordan Puryear |
+| Assistant Set Design | Curtis Wallin, James C. Feng, Jane Mancini, Matthew Bliss, Thomas Peter Sarr |
+| Associate Set Design | Richard Jaris |
+| Automated Lighting Programmer | Josh Weitzman |
+| Book | Franklin Lacey, Meredith Willson |
+| Charlie Cowell | Ralph Byers |
+| Constable Locke | Kevin Bogue |
+| Dance Arrangements | David Krane |
+| Dance Captain | Carolyn Ockert Haythe, Jennie Ford, Liam Burke |
+| Ethel Toffelmier | Tracy Nicole Chapman |
+| Eulalie Mackecknie Shinn | Ruth Williamson |
+| Ewart Dunlop | Jack Doyle |
+| Gracie Shinn | Ann Whitlow Brown |
+| Harold Hill | Craig Bierko |
+| Jacey Squires | Blake Hammond |
+| Lyrics | Meredith Willson |
+| Management Associate | Robert C Strickstein, Robert Pullen, Sally Campbell Morse, Staci Levine |
+| Marcellus Washburn | Max Casella |
+| Marian Paroo | Rebecca Luker |
+| Maud Dunlop | Martha Hawley |
+| Mayor Shinn | Paul Benedict |
+| Mrs. Paroo | Katherine McGrath |
+| Mrs. Squires | Ann Brown |
+| Music | Meredith Willson |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
+| Musician | Andrew Boyer, Bruce Dow, Christine Toy Johnson, Eric McCormack, Joel Blum, Kenneth Kimmins, Malika Samuel, Manuel Herrera, Nancy Johnston, Robert Sean Leonard, Ruth Gottschall, William Ullrich |
+| Olin Britt | Michael Leon Wooley |
+| Oliver Hix | John Sloman |
+| Photographer | Joan Marcus |
+| Production Supervisor | Steven Zweigbaum |
+| Rehearsal Drummer | Dave Ratajczak |
+| Rehearsal Pianist | David Krane, Robert Berman |
+| Resident of River City | André Garner, Cameron Adams, Chase Brock, Dan Sharkey, Ellen Harvey, Ipsita Paul, Joy Lynn Matthews, Kevin Bogue, Lauren Ullrich, Liam Burke, Mary Illes, Michael Duran, Michael McGurk, Pamela Remler, Robbie Nicholson, Sara Brenner, Travis Wall |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | David Bradford |
+| Tommy Djilas | Clyde Alves |
+| Traveling Salesman | Blake Hammond, Dan Sharkey, E Clayton Cornelious, John Sloman, Kevin Bogue, Liam Burke, Michael Duran, Michael McGurk |
+| Winthrop Paroo | Michael Phelan |
+| Zaneeta Shinn | Kate Levering |
 | automated lighting programmer | Josh Weitzman |
 | dance captain | Carolyn Ockert Haythe |
 | management associate | Robert C Strickstein |
@@ -1328,12 +1905,8 @@ The next day, Harold walks into the library to woo Marian in earnest ("Marian th
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

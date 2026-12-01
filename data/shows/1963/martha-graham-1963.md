@@ -29,20 +29,181 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Performer"
+      performer: "Bertram Ross"
+      person_id: "10090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Cohan"
+      person_id: "93892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Yuriko"
+      person_id: "pbp-yuriko"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Hinkson"
+      person_id: "75867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Powell"
+      person_id: "94677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Clive Thompson"
+      person_id: "pbp-clivethompson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Takako Asakawa"
+      person_id: "102942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Phyllis Gutelius"
+      person_id: "90048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Noemi Lapzeson"
+      person_id: "pbp-noemilapzeson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carol Fried"
+      person_id: "14721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Helen McGehee"
+      person_id: "45434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ethel Winter"
+      person_id: "32238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Linda Hodes"
+      person_id: "67762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David Wood"
+      person_id: "pbp-davidwood"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gene McDonald"
+      person_id: "37990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Gain"
+      person_id: "92745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peter Randazzo"
+      person_id: "pbp-peterrandazzo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Juliet Fisher"
+      person_id: "pbp-julietfisher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dudley Williams"
+      person_id: "25895"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Eugene Lister"
+      person_id: "pbp-eugenelister"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Irving"
+      person_id: "94283"
     - department: "direction"
       role: "choreographer"
       name: "Martha Graham"
       person_id: "75091"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Martha Graham"
+      person_id: "75091"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Gertrude Macy"
       person_id: "40294"
-  crew: []
+    - role: "Producer"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "Producer"
+      name: "B. de Rothschild Foundation"
+      person_id: "pbp-bderothschildfoundation"
+  crew:
+    - role: "Stage Manager"
+      name: "Anne Sullivan"
+      person_id: "pbp-annesullivan"
+    - role: "Stage Manager"
+      name: "William H Batchelder"
+      person_id: "110724"
   orchestra: []
   replacements: []
 box_office:
@@ -74,16 +235,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -109,6 +267,7 @@ sources:
 | --- | --- |
 | Opened | 1963-10-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-10-27 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -122,35 +281,72 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Performer | Bertram Ross |
+| Performer | Takako Asakawa |
+| Performer | Carol Fried |
+| Performer | Dudley Williams |
+| Performer | Ethel Winter |
+| Performer | Gene McDonald |
+| Performer | Helen McGehee |
+| Performer | Linda Hodes |
+| Performer | Mary Hinkson |
+| Performer | Phyllis Gutelius |
+| Performer | Richard Gain |
+| Performer | Robert Cohan |
+| Performer | Robert Powell |
+| Performer | Clive Thompson |
+| Performer | David Wood |
+| Performer | Juliet Fisher |
+| Performer | Noemi Lapzeson |
+| Performer | Peter Randazzo |
+| Performer | Yuriko |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Conductor | Eugene Lister |
+| Conductor | Robert Irving |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Martha Graham |
 | choreographer | Martha Graham |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Design | Jean Rosenthal |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Gertrude Macy |
+| Press Representative | Isadora Bennett |
+| Producer | B. de Rothschild Foundation, Gertrude Macy |
 | producer | Gertrude Macy |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Anne Sullivan, William H Batchelder |
 
 ## Orchestra
 
@@ -158,7 +354,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Baritone | Mario Laurenti |
+| Musical Advisor | Eugene Lister |
+| Photographer | Jack Mitchell |
+| Production Assistant | Marian Kinsella |
+| Soprano | Rosalia Maresca |
 
 ## Box Office
 
@@ -179,17 +381,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

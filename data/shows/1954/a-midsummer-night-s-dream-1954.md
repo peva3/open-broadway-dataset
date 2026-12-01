@@ -401,6 +401,146 @@ people:
       start: null
       end: null
       note: null
+    - character: "Corps de Ballet; Ensemble"
+      performer: "Ivan Baptie"
+      person_id: "49095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet; Fairy; Peaseblossom"
+      performer: "Jocelyn Britton"
+      person_id: "56164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cobweb; Corps de Ballet"
+      performer: "Tania d'Avray"
+      person_id: "103050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet; Ensemble"
+      performer: "Phyllis Harcourt"
+      person_id: "90050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet; Ensemble"
+      performer: "David Harding"
+      person_id: "21817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet; Ensemble"
+      performer: "Vivienne Hetzel"
+      person_id: "108244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet; Ensemble"
+      performer: "David Hurst"
+      person_id: "21870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet; Mustardseed"
+      performer: "Joan King"
+      person_id: "55948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet; Ensemble"
+      performer: "William Martin"
+      person_id: "111129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet; Ensemble"
+      performer: "Kenneth Melville"
+      person_id: "63406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet; Ensemble"
+      performer: "Rosemary Moore"
+      person_id: "96295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singer"
+      performer: "Gillian Neason"
+      person_id: "40561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet; Ensemble"
+      performer: "David Melville"
+      person_id: "22055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Rose"
+      person_id: "69708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet; Ensemble"
+      performer: "Jane Shore"
+      person_id: "52756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singer"
+      performer: "Suzanne Steele"
+      person_id: "102391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet; Ensemble"
+      performer: "Sven van Zyl"
+      person_id: "102426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singer"
+      performer: "Elisabeth Wade"
+      person_id: "29405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singer"
+      performer: "Anne Wilson"
+      person_id: "pbp-annewilson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet; Moth"
+      performer: "Sheila Wright"
+      person_id: "99661"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -413,6 +553,18 @@ people:
       role: "composer"
       name: "William Penn"
       person_id: "111303"
+    - department: "music"
+      role: "Conductor"
+      name: "Hugo Rignold"
+      person_id: "pbp-hugorignold"
+    - department: "music"
+      role: "Guest Conductor"
+      name: "Arthur Lief"
+      person_id: "7147"
+    - department: "music"
+      role: "Composer"
+      name: "Felix Mendelssohn"
+      person_id: "33627"
     - department: "direction"
       role: "director"
       name: "Michael Benthall"
@@ -425,8 +577,28 @@ people:
       role: "choreographer"
       name: "Robert Helpmann"
       person_id: "94237"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Benthall"
+      person_id: "78461"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Helpmann"
+      person_id: "94237"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Mick Orr"
+      person_id: "79471"
     - department: "design"
       role: "costume designer"
+      name: "Robin Ironside"
+      person_id: "95142"
+    - department: "design"
+      role: "Costume Design"
+      name: "Christopher Ironside"
+      person_id: "pbp-christopherironside"
+    - department: "design"
+      role: "Costume Design"
       name: "Robin Ironside"
       person_id: "95142"
   producers:
@@ -436,11 +608,23 @@ people:
     - role: "producer (original producer)"
       name: "Old Vic"
       person_id: "85704"
+    - role: "Original Producer"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
   crew:
     - role: "stage manager"
       name: "David Turnbull"
       person_id: "22365"
     - role: "assistant stage manager"
+      name: "Michael Bell"
+      person_id: "78458"
+    - role: "Stage Manager"
+      name: "David Turnbull"
+      person_id: "22365"
+    - role: "Production Manager for The Old Vic, London"
+      name: "J.A. Titcombe"
+      person_id: "pbp-jatitcombe"
+    - role: "Assistant Stage Manager"
       name: "Michael Bell"
       person_id: "78458"
   orchestra: []
@@ -513,6 +697,7 @@ A Midsummer Night's Dream is a comedy play written by William Shakespeare betwee
 | --- | --- |
 | Opened | 1954-09-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-10-17 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -528,6 +713,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cobweb; Corps de Ballet | Tania d'Avray |
 | Corps de Ballet | Tania d'Avray |
 | Corps de Ballet | Valerie Adams |
 | Corps de Ballet | William Martin |
@@ -548,6 +734,20 @@ No pre-Broadway engagement recorded.
 | Corps de Ballet | Nadia de Lichtenberg |
 | Corps de Ballet | Phyllis Harcourt |
 | Corps de Ballet | Sheila Wright |
+| Corps de Ballet; Ensemble | Sven van Zyl |
+| Corps de Ballet; Ensemble | Vivienne Hetzel |
+| Corps de Ballet; Ensemble | William Martin |
+| Corps de Ballet; Ensemble | David Harding |
+| Corps de Ballet; Ensemble | David Hurst |
+| Corps de Ballet; Ensemble | David Melville |
+| Corps de Ballet; Ensemble | Ivan Baptie |
+| Corps de Ballet; Ensemble | Jane Shore |
+| Corps de Ballet; Ensemble | Kenneth Melville |
+| Corps de Ballet; Ensemble | Phyllis Harcourt |
+| Corps de Ballet; Ensemble | Rosemary Moore |
+| Corps de Ballet; Fairy; Peaseblossom | Jocelyn Britton |
+| Corps de Ballet; Moth | Sheila Wright |
+| Corps de Ballet; Mustardseed | Joan King |
 | Demetrius | Patrick MacNee |
 | Egeus | John Dearth |
 | Ensemble | Suzanne Steele |
@@ -560,9 +760,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ivan Baptie |
 | Ensemble | Jeremy Geidt |
 | Ensemble | Kenneth Melville |
+| Ensemble | David Rose |
 | Ensemble | Michael Hayes |
 | Ensemble | Barbara Leigh Hunt |
 | Ensemble | Rosemary Moore |
+| Ensemble; Singer | Suzanne Steele |
+| Ensemble; Singer | Elisabeth Wade |
+| Ensemble; Singer | Gillian Neason |
+| Ensemble; Singer | Anne Wilson |
 | Fairy | Jocelyn Britton |
 | Francis Flute | Philip Locke |
 | Helena | Joan Benham |
@@ -588,10 +793,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Felix Mendelssohn |
+| Conductor | Hugo Rignold |
+| Guest Conductor | Arthur Lief |
 | composer | William Penn |
 | music arranger | Gordon Jacob |
 
@@ -599,6 +811,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Helpmann |
+| Director | Michael Benthall |
+| Stage Director | Mick Orr |
 | choreographer | Robert Helpmann |
 | director | Michael Benthall |
 | director (stage director) | Mick Orr |
@@ -607,12 +822,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Christopher Ironside, Robin Ironside |
 | costume designer | Robin Ironside |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Douglas Morris |
+| Company Manager | Edward A Haas |
+| General Press Representative | Martin Feinstein |
+| Original Producer | The Old Vic Theatre |
+| Publicity Manager for Old Vic | Patrick Ide |
 | business manager | Douglas Morris |
 | company manager | Edward Haas |
 | general press representative | Martin Feinstein |
@@ -623,6 +844,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael Bell |
+| Production Manager for The Old Vic, London | J.A. Titcombe |
+| Stage Manager | David Turnbull |
 | assistant stage manager | Michael Bell |
 | stage manager | David Turnbull |
 
@@ -634,6 +858,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Nocturne" Arrangement | Frederick Ashton |
+| Administrator | Mae Frohman, Walter Prude |
+| Advance Representative | Gertrude Bromberg |
+| Ballet Mistress | Barbara Fewster |
+| Music Arrangements | Gordon Jacob |
+| Orchestra Manager | George Koukly |
+| Playwright | William Shakespeare |
+| Presenter | S Hurok |
+| Produced By Arrangement With | Arts Council of Great Britain, Old Vic Trust, Ltd. |
 | adaptation | Caca Rosset |
 | music | Michael Philip Ward |
 | orchestra manager | George Koukly |

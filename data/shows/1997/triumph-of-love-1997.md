@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-09-27"
   opening: "1997-10-23"
   closing: "1998-01-04"
 counts:
@@ -107,7 +107,60 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Alix Korey"
+      person_id: "3629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michele Pawk"
+      person_id: "79390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hermocrates"
+      performer: "F Murray Abraham"
+      person_id: "33241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Léonide"
+      performer: "Susan Egan"
+      person_id: "102079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agis"
+      performer: "Christopher Sieber"
+      person_id: "18151"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dimas; Harlequin; Hermocrates"
+      performer: "Paul Harman"
+      person_id: "87672"
+      covers: null
+      start: null
+      end: null
+    - character: "Agis; Dimas; Harlequin"
+      performer: "Tom Plotkin"
+      person_id: "105563"
+      covers: null
+      start: null
+      end: null
+    - character: "Corine; Princess Léonide"
+      performer: "Christianne Tisdale"
+      person_id: "17846"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -131,6 +184,26 @@ people:
       role: "lyricist"
       name: "Susan Birkenhead"
       person_id: "102034"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick Brady"
+      person_id: "87151"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick Brady"
+      person_id: "87151"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Larry Spivack"
+      person_id: "64804"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "direction"
       role: "choreographer"
       name: "Doug Varone"
@@ -151,6 +224,38 @@ people:
       role: "director"
       name: "Michael Mayer"
       person_id: "78949"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Doug Varone"
+      person_id: "25618"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kevin Moriarty"
+      person_id: "63683"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Keith Hurd"
+      person_id: "62987"
+    - department: "direction"
+      role: "Center Stage Artistic Director"
+      name: "Irene Lewis"
+      person_id: "pbp-irenelewis"
+    - department: "direction"
+      role: "Center Stage Managing Director"
+      name: "Peter W. Culman"
+      person_id: "pbp-peterwculman"
+    - department: "direction"
+      role: "Yale Repertory Theatre Artistic Director"
+      name: "Stan Wojewodski, Jr."
+      person_id: "pbp-stanwojewodskijr"
+    - department: "direction"
+      role: "Yale Repertory Theatre Managing Director"
+      name: "Victoria Nolan"
+      person_id: "107308"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -191,6 +296,54 @@ people:
       role: "associate scenic designer"
       name: "Richard Jaris"
       person_id: "92854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Ruth Pongstaphone"
+      person_id: "97361"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Fabio Toblini"
+      person_id: "33355"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Emile LaFargue"
+      person_id: "30612"
   producers:
     - role: "associate producer"
       name: "Marc Routh"
@@ -199,6 +352,27 @@ people:
       name: "Margo Lion"
       person_id: "72856"
     - role: "producer (in association with)"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
+    - role: "Producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "Producer"
+      name: "Metropolitan Entertainment Group"
+      person_id: "pbp-metropolitanentertainmentgroup"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "Charles Kelman Productions, Inc."
+      person_id: "pbp-charleskelmanproductionsinc"
+    - role: "Associate Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Original Producer"
+      name: "Center Stage"
+      person_id: "pbp-centerstage"
+    - role: "Original Producer"
       name: "Yale Repertory Theatre"
       person_id: "112215"
   crew:
@@ -214,6 +388,18 @@ people:
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Stage Manager"
+      name: "Gary Mickelson"
+      person_id: "37743"
+    - role: "Assistant Stage Manager"
+      name: "Cori Gardner"
+      person_id: "19757"
   orchestra:
     - instrument: "woodwind"
       performer: "Chuck Wilson"
@@ -242,6 +428,46 @@ people:
     - instrument: "bass"
       performer: "William Sloat"
       person_id: "111512"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Patrick Brady"
+      person_id: "87151"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Larry Spivack"
+      person_id: "64804"
+      chair: null
+    - instrument: "Bass"
+      performer: "William Sloat"
+      person_id: "111512"
+      chair: null
+    - instrument: "Cello"
+      performer: "Chungsun Kim"
+      person_id: "18241"
+      chair: null
+    - instrument: "Horn"
+      performer: "Kate Dennis"
+      person_id: "pbp-katedennis"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Terry Szor"
+      person_id: "103587"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Frank Santagata"
+      person_id: "35932"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Chuck Wilson"
+      person_id: "18236"
       chair: null
   replacements: []
 box_office:
@@ -362,11 +588,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -403,7 +627,8 @@ Triumph of Love is a musical with a book by James Magruder, lyrics by Susan Birk
 | Field | Value |
 | --- | --- |
 | Opened | 1997-10-23 |
-| Previewed from | — |
+| Previewed from | 1997-09-27 |
+| Previews | unknown |
 | Closed | 1998-01-04 |
 | Performances | 85 |
 | Intermissions | 1 |
@@ -419,6 +644,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Agis | Christopher Sieber |
 | Corine | Christianne Tisdale |
 | Corine | Nancy Opel |
 | Dimas | Kevin Chamberlin |
@@ -426,21 +652,38 @@ No pre-Broadway engagement recorded.
 | Harlequin | Daniel Jenkins |
 | Harlequin | Paul Harman |
 | Harlequin | Roger Bart |
+| Hermocrates | F Murray Abraham |
 | Hesione | Betty Buckley |
 | Performer | Christopher Sieber |
 | Performer | F Murray Abraham |
+| Princess Léonide | Susan Egan |
 | Unnamed role | Susan Egan |
+| Unnamed role | Alix Korey |
+| Unnamed role | Michele Pawk |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agis; Dimas; Harlequin | Tom Plotkin | Understudy/Swing |
+| Corine; Princess Léonide | Christianne Tisdale | Understudy/Swing |
+| Dimas; Harlequin; Hermocrates | Paul Harman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Larry Spivack |
+| Conductor | Patrick Brady |
+| Musical Director | Patrick Brady |
+| Musical Supervisor | Michael Kosarin |
+| Orchestrations | Bruce Coughlin |
 | associate conductor | Larry Spivack |
 | composer | Jeffrey Stock |
 | lyricist | Susan Birkenhead |
@@ -451,6 +694,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kevin Moriarty |
+| Center Stage Artistic Director | Irene Lewis |
+| Center Stage Managing Director | Peter W. Culman |
+| Choreographer | Doug Varone |
+| Director | Michael Mayer |
+| Director of Marketing | Keith Hurd |
+| Yale Repertory Theatre Artistic Director | Stan Wojewodski, Jr. |
+| Yale Repertory Theatre Managing Director | Victoria Nolan |
 | assistant director | Kevin Moriarty |
 | assistant to the choreographer | Frances Craig |
 | choreographer | Doug Varone |
@@ -461,6 +712,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Fabio Toblini |
+| Assistant Lighting Designer | Philip S Rosenberg |
+| Assistant Sound Designer | Emile LaFargue |
+| Associate Lighting Designer | David Weiner |
+| Associate Scenic Designer | Richard Jaris |
+| Costume Design | Catherine Zuber |
+| Hair Design | Paul Huntley |
+| Lighting Design | Paul Gallo |
+| Make-up Design | Ruth Pongstaphone |
+| Scenic Design | Heidi Ettinger |
+| Sound Design | Brian Ronan |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Fabio Toblini |
 | assistant lighting designer | Philip S Rosenberg |
 | assistant sound designer | Emile LaFargue |
@@ -476,6 +739,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Charles Kelman Productions, Inc., Marc Routh |
+| Casting | Jay Binder |
+| Company Manager | David Auster |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Original Producer | Center Stage, Yale Repertory Theatre |
+| Press Representative | Amy Jacobs, Andy Shearer, Chris Boneau, Jackie Green, John Barlow |
+| Producer | Jujamcyn Theaters, Margo Lion, Metropolitan Entertainment Group |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Laura Janik Cronin |
 | associate producer | Marc Routh |
@@ -491,6 +763,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Cori Gardner |
+| Production Manager | Peter Fulbright |
+| Production Stage Manager | Arturo E Porazzi |
+| Stage Manager | Gary Mickelson |
 | assistant stage manager | Cori Gardner |
 | production manager | Peter Fulbright |
 | production stage manager | Arturo E Porazzi |
@@ -500,6 +776,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | William Sloat |
+| Cello | Chungsun Kim |
+| Horn | Kate Dennis |
+| Keyboard | Patrick Brady |
+| Percussion | Larry Spivack |
+| Trumpet | Terry Szor |
+| Viola | Richard Brice |
+| Woodwind | Chuck Wilson, Frank Santagata, Rick Heckman |
 | bass | William Sloat |
 | cello | Chungsun Kim |
 | horn | Katie Dennis |
@@ -512,6 +796,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "Have a Little Faith" composed | Michael Kosarin |
+| "Mr. Right" composed | Van Dyke Parks |
+| Based on the play by | Carlet de Chamberlain de Marivaux |
+| Book | James Magruder |
+| Concert Master | Rick Dolan |
+| Lyrics | Susan Birkenhead |
+| Music | Jeffrey Stock |
+| Music Arrangements | Michael Kosarin |
+| Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
+| Photographer | Joan Marcus |
+| Produced In Association with | Alex Hitz, PACE Theatrical Group, Inc., The RFBV Group |
+| Production Coordinator | Alexander Fraser |
+| Promotion | Keith Hurd |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Tech Production Services, Inc. |
 | bookwriter | James Magruder |
 | concert master | Rick Dolan |
 | moving light programmer | Kim Grethen |
@@ -557,12 +857,9 @@ Resembling a chamber musical more than a traditional book musical, it is based o
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

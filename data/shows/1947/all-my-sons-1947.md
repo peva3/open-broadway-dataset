@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1947-01-29"
       end: "1947-11-08"
@@ -107,12 +107,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "George Deever"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Staging"
       name: "Elia Kazan"
       person_id: "29305"
     - department: "design"
@@ -123,10 +134,31 @@ people:
       role: "costume designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer (in association with)"
       name: "Herbert H Harris"
       person_id: "46618"
+    - role: "Producer"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - role: "Producer"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - role: "Producer"
+      name: "Walter Fried"
+      person_id: "109066"
   crew:
     - role: "assistant stage manager"
       name: "James Gregory"
@@ -134,8 +166,18 @@ people:
     - role: "stage manager"
       name: "Robert F Simon"
       person_id: "94080"
+    - role: "Stage Manager"
+      name: "Robert F Simon"
+      person_id: "94080"
+    - role: "Assistant Stage Manager"
+      name: "James Gregory"
+      person_id: "51581"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "James Gregory"
+      person_id: "51581"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -224,7 +266,7 @@ sources:
 
 # All My Sons
 
-*Original play · opened 29 January 1947 at the Walter Kerr Theatre, New York*
+*Original play · opened 29 January 1947 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -236,11 +278,12 @@ All My Sons is a three-act play written in 1946 by Arthur Miller. It opened on B
 | --- | --- |
 | Opened | 1947-01-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-11-08 |
 | Performances | 328 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -258,6 +301,7 @@ No pre-Broadway engagement recorded.
 | Dr. Jim Bayliss | John McGovern |
 | Frank Lubey | Dudley Sadler |
 | George Deever | Karl Malden |
+| George Deever | Karl Malden |
 | Joe Keller | Ed Begley |
 | Kate Keller | Beth Merrill |
 | Lydia Lubey | Hope Cameron |
@@ -269,6 +313,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | James Gregory | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -277,12 +327,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elia Kazan |
 | director | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Morrison |
+| Lighting Design | Mordecai Gorelik |
+| Scenic Design | Mordecai Gorelik |
 | costume designer | Paul Morrison |
 | lighting designer | Mordecai Gorelik |
 
@@ -290,6 +344,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | James D Proctor, Lewis Harmon |
+| Producer | Elia Kazan, Harold Clurman, Walter Fried |
 | press representative | James D Proctor |
 | producer (in association with) | Herbert H Harris |
 
@@ -297,6 +353,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Gregory |
+| Stage Manager | Robert F Simon |
 | assistant stage manager | James Gregory |
 | stage manager | Robert F Simon |
 
@@ -308,6 +366,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Herbert H Harris |
+| Writer | Arthur Miller |
 | playwright | Arthur Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

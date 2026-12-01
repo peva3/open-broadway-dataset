@@ -919,6 +919,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fire-Eater"
+      performer: "Ajax"
+      person_id: "pbp-ajax"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Barry"
+      person_id: "pbp-johnbarry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scipio"
+      performer: "John William \"Bubbles\" Sublett"
+      person_id: "pbp-johnwilliambubblessublett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannibal"
+      performer: "Ford Lee \"Buck\" Washington"
+      person_id: "pbp-fordleebuckwashington"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daphne; Ensemble"
+      performer: "Helen Carroll"
+      person_id: "45057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janis Carter"
+      person_id: "53027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Phyllis"
+      performer: "Esta Elman"
+      person_id: "31723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juggler"
+      performer: "James Evans &amp; Co."
+      person_id: "pbp-jamesevansampco"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Gallaway"
+      person_id: "pbp-edwardgallaway"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Vodery's Negro Choir member"
+      performer: "Katie Hall"
+      person_id: "pbp-katiehall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Vodery's Negro Choir member"
+      performer: "James A Lillard"
+      person_id: "51132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortesque"
+      performer: "Eugene Lockhart"
+      person_id: "32386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Meyer"
+      person_id: "99436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "May Muth"
+      person_id: "77741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child of the Gentry"
+      performer: "William Redfield"
+      person_id: "111368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tatyanna"
+      person_id: "pbp-tatyanna"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major-Domo; Stage Doorman"
+      performer: "Tom Tempest"
+      person_id: "105636"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -935,6 +1054,38 @@ people:
       role: "orchestrator"
       name: "Phil Wall"
       person_id: "89636"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ardon Cornwell"
+      person_id: "pbp-ardoncornwell"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Phil Wall"
+      person_id: "89636"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Will Vodery"
+      person_id: "110058"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Maurice Baron"
+      person_id: "pbp-mauricebaron"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Don Voorhees"
+      person_id: "24131"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lee Montgomery"
+      person_id: "65681"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Ken Christie"
+      person_id: "pbp-kenchristie"
     - department: "direction"
       role: "director (book direction)"
       name: "Edward Clarke Lilley"
@@ -951,6 +1102,18 @@ people:
       role: "director (staging)"
       name: "Leon Leonidoff"
       person_id: "66236"
+    - department: "direction"
+      role: "Staging"
+      name: "Leon Leonidoff"
+      person_id: "66236"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Florence Rogge"
+      person_id: "34235"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Frank Hall"
+      person_id: "35527"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -959,15 +1122,38 @@ people:
       role: "scenic designer"
       name: "Lee Simonson"
       person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Center Theatre"
+      person_id: "pbp-thecentertheatre"
   crew:
     - role: "stage manager"
       name: "Paul Porter"
       person_id: "87919"
     - role: "assistant stage manager"
+      name: "Richard Whales"
+      person_id: "93258"
+    - role: "Stage Manager"
+      name: "Paul Porter"
+      person_id: "87919"
+    - role: "Assistant Stage Manager"
+      name: "Burton McEvilly"
+      person_id: "13582"
+    - role: "Assistant Stage Manager"
+      name: "William Torpey"
+      person_id: "111612"
+    - role: "Assistant Stage Manager"
       name: "Richard Whales"
       person_id: "93258"
   orchestra: []
@@ -1033,6 +1219,7 @@ sources:
 | --- | --- |
 | Opened | 1937-09-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-10-23 |
 | Performances | 60 |
 | Intermissions | 1 |
@@ -1051,6 +1238,7 @@ No pre-Broadway engagement recorded.
 | A Patriot | John Ravold |
 | Captain Boyd | Lansing Hatfield |
 | Captain Somerset | Gordon Richards |
+| Child of the Gentry | William Redfield |
 | Child of the Gentry | Billy Redfield |
 | Child of the Gentry | Doris Fischer |
 | Child of the Gentry | Peggy Romano |
@@ -1089,6 +1277,7 @@ No pre-Broadway engagement recorded.
 | Corps du Ballet member | Nina Sabatini |
 | Corps du Ballet member | Nora Kaye |
 | Corps du Ballet member | Polly Iuen |
+| Daphne; Ensemble | Helen Carroll |
 | Ensemble | Sylvia Stone |
 | Ensemble | Tom Scott |
 | Ensemble | Winton Sears |
@@ -1113,6 +1302,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Howard Warriner |
 | Ensemble | James Allison |
 | Ensemble | Janice Dremann |
+| Ensemble | Janis Carter |
 | Ensemble | "ii" John Barry |
 | Ensemble | John Eldon |
 | Ensemble | Joseph Meyer |
@@ -1129,6 +1319,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Marion Raber |
 | Ensemble | Martha Adamson |
 | Ensemble | Max Benson |
+| Ensemble | May Muth |
 | Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Morrie Siegel |
 | Ensemble | Nelson Ames |
@@ -1136,11 +1327,21 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ranolds Dupler |
 | Ensemble | Robert Landine |
 | Ensemble | Rosa Rubenstein |
+| Ensemble | Joseph Meyer |
+| Ensemble | Edward Gallaway |
+| Ensemble | John Barry |
+| Ensemble | Tatyanna |
+| Ensemble; Phyllis | Esta Elman |
+| Fire-Eater | Ajax |
+| Fortesque | Eugene Lockhart |
 | Fortesque | Gene Lockhart |
 | Hannibal | Ford L Buck |
+| Hannibal | Ford Lee "Buck" Washington |
 | His Excellency, Governor of the Colony | Nigel Bruce |
+| Juggler | James Evans &amp; Co. |
 | Lady Agatha | Mona Barrie |
 | Major-Domo | Tom Tempest |
+| Major-Domo; Stage Doorman | Tom Tempest |
 | Minnie Fortesque | Bertha Belmore |
 | Miranda | Avis Andrews |
 | Phyllis | Esta Elman |
@@ -1148,6 +1349,7 @@ No pre-Broadway engagement recorded.
 | Prima Ballerina of Drury Lane | Patricia Bowman |
 | Puppet Master | George Prentice |
 | Scipio | John W Bubbles |
+| Scipio | John William "Bubbles" Sublett |
 | Sir Guy Carleton | Dennis Hoey |
 | Slave Child | Bubblesette Leacock |
 | Slave Child | Charles Timpson |
@@ -1163,6 +1365,7 @@ No pre-Broadway engagement recorded.
 | Will Vodery's Negro Choir member | Gus Simons |
 | Will Vodery's Negro Choir member | Henry Davis |
 | Will Vodery's Negro Choir member | Jack Carr |
+| Will Vodery's Negro Choir member | James A Lillard |
 | Will Vodery's Negro Choir member | James Lillard |
 | Will Vodery's Negro Choir member | John Diggs |
 | Will Vodery's Negro Choir member | Laura Duncan |
@@ -1175,6 +1378,7 @@ No pre-Broadway engagement recorded.
 | Will Vodery's Negro Choir member | Ray Giles |
 | Will Vodery's Negro Choir member | Robert Raines |
 | Will Vodery's Negro Choir member | Sally Ellis |
+| Will Vodery's Negro Choir member | Katie Hall |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1182,10 +1386,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Don Voorhees |
+| Orchestrator | Ardon Cornwell, Hans Spialek, Maurice Baron, Phil Wall, Will Vodery |
+| Vocal Arrangements | Ken Christie, Lee Montgomery |
 | musical supervisor | Don Voorhees |
 | orchestrator | Phil Wall |
 | vocal music arranger | Lee Montgomery |
@@ -1194,6 +1405,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Florence Rogge |
+| Staging | Leon Leonidoff |
+| Technical Director | Frank Hall |
 | choreographer | Florence Rogge |
 | director (book direction) | Edward Clarke Lilley |
 | director (staging) | Leon Leonidoff |
@@ -1203,6 +1417,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Scenic Design | Lee Simonson |
 | costume designer | Irene Sharaff |
 | scenic designer | Lee Simonson |
 
@@ -1210,6 +1426,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Louis A Lotito |
+| Press Associate | Lorella Val Mery |
+| Press Representative | Willard Keefe |
+| Producer | The Center Theatre |
 | general manager | Louis A Lotito |
 | press associate | Lorella Val Mery |
 | press representative | Willard Keefe |
@@ -1219,6 +1439,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Burton McEvilly, Richard Whales, William Torpey |
+| Stage Manager | Paul Porter |
 | assistant stage manager | Richard Whales |
 | stage manager | Paul Porter |
 
@@ -1230,6 +1452,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Laurence Stallings, Owen Davis |
+| Book Direction | Edward Clarke Lilley |
+| Lyrics | Albert Stillman |
+| Music | Arthur Schwartz |
 | assistant to mr. leonidoff | Alfred Stern |
 | theatre owner | The Rockefellers |
 

@@ -478,6 +478,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Louise; Ensemble"
+      performer: "Louise Joyce"
+      person_id: "69502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mildred; Ensemble"
+      performer: "Mildred Newman"
+      person_id: "79840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude; Ensemble"
+      performer: "Elsa Paul"
+      person_id: "30257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Schpitzelberger; Ensemble"
+      performer: "Louis Rupp"
+      person_id: "69246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butterfly; Ensemble"
+      performer: "Ruth Flynn"
+      person_id: "97153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butterfly; Ensemble"
+      performer: "Lo Iven"
+      person_id: "68271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Lieutenant"
+      performer: "Syuleen Krasnoff"
+      person_id: "102749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Guardsman"
+      performer: "James Libby"
+      person_id: "51808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Gypsy; Ensemble"
+      performer: "Edis Phillips"
+      person_id: "26981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Third Lieutenant"
+      performer: "Eugene Racine"
+      person_id: "32424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Guardsman"
+      performer: "Rowan Tudor"
+      person_id: "96440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter; Ensemble"
+      performer: "Pat Walters"
+      person_id: "86881"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -490,12 +574,32 @@ people:
       role: "musical director"
       name: "H Maurice Jacquet"
       person_id: "42666"
+    - department: "music"
+      role: "Musical Director"
+      name: "H Maurice Jacquet"
+      person_id: "42666"
     - department: "direction"
       role: "director (staging)"
       name: "Benrimo"
       person_id: "9508"
     - department: "direction"
       role: "choreographer"
+      name: "Florence Rogge"
+      person_id: "34235"
+    - department: "direction"
+      role: "Chorus Director"
+      name: "Jacques Pintel"
+      person_id: "pbp-jacquespintel"
+    - department: "direction"
+      role: "Staging"
+      name: "J. Harry Benrimo"
+      person_id: "pbp-jharrybenrimo"
+    - department: "direction"
+      role: "Choreography"
+      name: "Leon Leonidoff"
+      person_id: "66236"
+    - department: "direction"
+      role: "Choreography"
       name: "Florence Rogge"
       person_id: "34235"
     - department: "design"
@@ -506,8 +610,23 @@ people:
       role: "scenic designer"
       name: "Gates  Morange"
       person_id: "37806"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gates &amp; Morange"
+      person_id: "pbp-gatesampmorange"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eaves Costume Company"
+      person_id: "26502"
+    - department: "design"
+      role: "Costume Design"
+      name: "Schneider &amp; Blythe"
+      person_id: "pbp-schneiderampblythe"
   producers:
     - role: "producer"
+      name: "G W McGregor"
+      person_id: "37387"
+    - role: "Producer"
       name: "G W McGregor"
       person_id: "37387"
   crew: []
@@ -586,6 +705,7 @@ The play takes place at an inn in the spring of 1849.
 | --- | --- |
 | Opened | 1930-11-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-11-12 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -602,8 +722,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Gypsy | Edis Phillips |
+| A Gypsy; Ensemble | Edis Phillips |
+| A Waiter; Ensemble | Pat Walters |
 | Ann Schlitzl | Laine Blaire |
 | Butterfly | Lo Iven |
+| Butterfly; Ensemble | Lo Iven |
+| Butterfly; Ensemble | Ruth Flynn |
 | Ensemble | Syuleen Krasnoff |
 | Ensemble | Valerie Galanine |
 | Ensemble | Vanda Talma |
@@ -651,12 +775,20 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rowan Tudor |
 | Ensemble | Ruth Flynn |
 | Ensemble | Ruth Haidt |
+| Ensemble; First Guardsman | Rowan Tudor |
+| Ensemble; Second Guardsman | James Libby |
+| Ensemble; Second Lieutenant | Syuleen Krasnoff |
+| Ensemble; Third Lieutenant | Eugene Racine |
 | Frau Schlitzl | Lina Abarbanell |
 | General Otto | Max Figman |
+| Gertrude; Ensemble | Elsa Paul |
 | Her Serene Altesse | Norma Terris |
 | His Excellency | Louis Sorin |
 | Joseph | Joseph Roeder |
+| Lieutenant Schpitzelberger; Ensemble | Louis Rupp |
+| Louise; Ensemble | Louise Joyce |
 | Mildred | Mildred Newman |
+| Mildred; Ensemble | Mildred Newman |
 | Poet | Howard Marsh |
 | Specialty Dancer | Betty Nylander |
 | Specialty Dancer | Dorothy Kamdin |
@@ -672,10 +804,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | H Maurice Jacquet |
 | composer | H Maurice Jacquet |
 | musical director | H Maurice Jacquet |
 
@@ -683,6 +820,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Florence Rogge, Leon Leonidoff |
+| Chorus Director | Jacques Pintel |
+| Staging | J. Harry Benrimo |
 | choreographer | Florence Rogge |
 | director (staging) | Benrimo |
 
@@ -690,6 +830,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eaves Costume Company, Schneider &amp; Blythe |
+| Scenic Design | Gates &amp; Morange |
 | costume designer | Eaves Costume Company |
 | scenic designer | Gates  Morange |
 
@@ -697,6 +839,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | G W McGregor |
 | producer | G W McGregor |
 
 ## Stage Crew
@@ -711,6 +854,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Preston Sturges |
+| Lyrics | Preston Sturges |
+| Music | H Maurice Jacquet |
 | bookwriter | Preston Sturges |
 
 ## Box Office

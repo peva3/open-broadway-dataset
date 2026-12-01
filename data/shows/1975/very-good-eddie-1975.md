@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-12-19"
   opening: "1975-12-21"
   closing: "1976-09-05"
 counts:
-  previews: null
+  previews: 3
   performances: 304
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1975-12-21"
       end: "1976-09-05"
@@ -170,7 +170,88 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mr. Dyer Thurst"
+      performer: "Jon Engstrom"
+      person_id: "59029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Cleveland; Steward"
+      performer: "James Harder"
+      person_id: "51618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Percy Darling"
+      performer: "Nick Wyman"
+      person_id: "84730"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Tony Juliano"
+      person_id: "105909"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Pat Trott"
+      person_id: "86876"
+      covers: null
+      start: null
+      end: null
+    - character: "M. de Rougemont; Mr. Dick Rivers"
+      performer: "Russ Beasley"
+      person_id: "96898"
+      covers: null
+      start: null
+      end: null
+    - character: "Mme. Matroppo"
+      performer: "Helon Blount"
+      person_id: "45867"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Percy Darling"
+      performer: "David Christmas"
+      person_id: "21616"
+      covers: null
+      start: null
+      end: null
+    - character: "Al Cleveland"
+      performer: "Joel Craig"
+      person_id: "56570"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Eddie Kettle"
+      performer: "Jon Engstrom"
+      person_id: "59029"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Elsie Darling"
+      performer: "Robin Herbert"
+      person_id: "95136"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Georgina Kettle"
+      performer: "Gillian Scalici"
+      person_id: "40565"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Elsie Lilly"
+      performer: "Wendy Young"
+      person_id: "109720"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -186,6 +267,14 @@ people:
       role: "lyricist"
       name: "Schuyler Green"
       person_id: "98913"
+    - department: "music"
+      role: "Musical Director"
+      name: "Russell Warner"
+      person_id: "97010"
+    - department: "music"
+      role: "Lyricist"
+      name: "Schuyler Green"
+      person_id: "98913"
     - department: "direction"
       role: "director"
       name: "Bill Gile"
@@ -194,6 +283,10 @@ people:
       role: "choreographer"
       name: "Dan Siretta"
       person_id: "20749"
+    - department: "direction"
+      role: "Director"
+      name: "Bill Gile"
+      person_id: "11133"
     - department: "design"
       role: "costume designer"
       name: "David Toser"
@@ -206,6 +299,22 @@ people:
       role: "hair designer"
       name: "Karol Coeyman"
       person_id: "61951"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Hair Design"
+      name: "Karol Coeyman"
+      person_id: "61951"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -216,6 +325,18 @@ people:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Max J. Brown"
+      person_id: "pbp-maxjbrown"
+    - role: "Producer"
+      name: "Byron Goldman"
+      person_id: "13634"
+    - role: "Original Producer"
+      name: "The Goodspeed Opera House"
+      person_id: "pbp-thegoodspeedoperahouse"
   crew:
     - role: "production stage manager"
       name: "Don Judge"
@@ -223,8 +344,21 @@ people:
     - role: "stage manager"
       name: "Pat Trott"
       person_id: "86876"
+    - role: "Production Stage Manager"
+      name: "Don Judge"
+      person_id: "24002"
+    - role: "Stage Manager"
+      name: "Mark Potter"
+      person_id: "74763"
+    - role: "Stage Manager"
+      name: "Pat Trott"
+      person_id: "86876"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jo Ann Cifala"
+      person_id: "55794"
+      character: "Miss Lily Pond"
 box_office:
   source: null
   first_week: null
@@ -299,11 +433,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -328,7 +459,7 @@ sources:
 
 # Very Good Eddie
 
-*Revival musical · opened 21 December 1975 at the Booth Theatre (Broadway), New York*
+*Revival musical · opened 21 December 1975 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -340,12 +471,13 @@ The show was the second of the series of "Princess Theatre musicals" and was a h
 | Field | Value |
 | --- | --- |
 | Opened | 1975-12-21 |
-| Previewed from | — |
+| Previewed from | 1975-12-19 |
+| Previews | 3 |
 | Closed | 1976-09-05 |
 | Performances | 304 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -357,6 +489,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Al Cleveland | James Harder |
+| Al Cleveland; Steward | James Harder |
 | M. de Rougemont | Joel Craig |
 | Miss Alwys Innit | Robin Herbert |
 | Miss Carrie Closewell | Gillian Scalici |
@@ -368,8 +501,10 @@ No pre-Broadway engagement recorded.
 | Mr. Dayr Thurst | Jon Engstrom |
 | Mr. Dick Rivers | David Christmas |
 | Mr. Dustin Stacks | Larry McMillan |
+| Mr. Dyer Thurst | Jon Engstrom |
 | Mr. Eddie Kettle | Charles Repole |
 | Mr. Percy Darling | Nicholas Wyman |
+| Mr. Percy Darling | Nick Wyman |
 | Mr. Rollo Munn | Hal Shane |
 | Mr. Tayleurs Dumme | Russ Beasley |
 | Mrs. Elsie Darling | Virginia Seidel |
@@ -381,12 +516,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al Cleveland | Joel Craig | Understudy/Swing |
+| M. de Rougemont; Mr. Dick Rivers | Russ Beasley | Understudy/Swing |
+| Miss Elsie Lilly | Wendy Young | Understudy/Swing |
+| Mme. Matroppo | Helon Blount | Understudy/Swing |
+| Mr. Eddie Kettle | Jon Engstrom | Understudy/Swing |
+| Mr. Percy Darling | David Christmas | Understudy/Swing |
+| Mrs. Elsie Darling | Robin Herbert | Understudy/Swing |
+| Mrs. Georgina Kettle | Gillian Scalici | Understudy/Swing |
+| Swing | Tony Juliano | Understudy/Swing |
+| Swing | Pat Trott | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Miss Lily Pond | Jo Ann Cifala | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Schuyler Green |
+| Musical Director | Russell Warner |
 | composer | Jerome Kern |
 | conductor | Larry Blank |
 | lyricist | Schuyler Green |
@@ -395,6 +549,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bill Gile |
 | choreographer | Dan Siretta |
 | director | Bill Gile |
 
@@ -402,6 +557,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Toser |
+| Hair Design | Karol Coeyman |
+| Lighting Design | Fred Voelpel |
+| Scenic Design | Fred Voelpel |
 | costume designer | David Toser |
 | hair designer | Karol Coeyman |
 | lighting designer | Fred Voelpel |
@@ -410,6 +569,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | G Warren McClane |
+| General Manager | Helen L Nickerson |
+| General Press Representative | Max Eisen |
+| Original Producer | The Goodspeed Opera House |
+| Press Representative | Warren Pincus |
+| Producer | Byron Goldman, David Merrick, Max J. Brown |
 | advertising | Fred Golden |
 | company manager | G Warren McClane |
 | general manager | Helen L Nickerson |
@@ -423,6 +589,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Don Judge |
+| Stage Manager | Mark Potter, Pat Trott |
 | production stage manager | Don Judge |
 | stage manager | Pat Trott |
 
@@ -434,6 +602,23 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics ("Bungalow in Quogue," "Honeymoon Inn") | P G Wodehouse |
+| Additional lyrics ("Finale") | John E Hazzard |
+| Additional lyrics ("Good Night Boat") | Frank Craven |
+| Additional lyrics ("Good Night Boat," "Left All Alone Again Blues," "Hot Dog!," "Moon of Love") | Anne Caldwell |
+| Additional lyrics ("If You're A Friend of Mine") | Harry Graham |
+| Additional lyrics ("Nothing Roses," "Finale") | Herbert Reynolds |
+| Additional lyrics ("Some Sort of Somebody") | Elsie Janis |
+| Additional lyrics ("Wedding Bells Are Calling Me," "Katy-did") | Harry B Smith |
+| Based On A Farce | Philip Bartholomae |
+| Book | Guy Bolton |
+| Conducted | Larry Blank |
+| Dances and musical numbers staged | Dan Siretta |
+| Music | Jerome Kern |
+| Music Arrangements | Russell Warner |
+| Musical Contractor | Felix Giglio |
+| Produced by Arrangement with | Tams-Witmark Music Library, Inc. |
+| Special Consultant | Alfred Simon |
 | by arrangement with_rights | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lyrics (additional) | P G Wodehouse |
 | music arrangements | Russell Warner |
@@ -466,14 +651,12 @@ Note: This is a synopsis of the original 1915 Libretto. Alterations were made an
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

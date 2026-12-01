@@ -13,13 +13,13 @@ dates:
   opening: "2018-07-23"
   closing: "2018-09-09"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 56
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theater"
       city: "New York"
       start: "2018-07-23"
       end: "2018-09-09"
@@ -72,7 +72,54 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Person in Charge 1"
+      performer: "Kate Bornstein"
+      person_id: "61995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Josh Charles"
+      person_id: "60294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person in Charge 2"
+      performer: "Ty Defoe"
+      person_id: "106332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drew"
+      performer: "Armie Hammer"
+      person_id: "6659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matt"
+      performer: "Paul Schneider"
+      person_id: "87974"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jake; Drew; Matt"
+      performer: "Cary Donaldson"
+      person_id: "15206"
+      covers: null
+      start: null
+      end: null
+    - character: "Person in Charge 1; Person in Charge 2"
+      performer: "T.L. Thompson"
+      person_id: "pbp-tlthompson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -86,6 +133,38 @@ people:
       person_id: "14878"
     - department: "direction"
       role: "producer (executive director, second stage theater)"
+      name: "Casey Reitz"
+      person_id: "15245"
+    - department: "direction"
+      role: "Director"
+      name: "Anna D Shapiro"
+      person_id: "5528"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Faye Driscoll"
+      person_id: "pbp-fayedriscoll"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Director of Marketing & Communications, Second Stage Theater"
+      name: "Laura DiLorenzo"
+      person_id: "pbp-lauradilorenzo"
+    - department: "direction"
+      role: "Director of Finance, Second Stage Theater"
+      name: "Samuel J. Bellinger"
+      person_id: "pbp-samueljbellinger"
+    - department: "direction"
+      role: "Director of Development, Second Stage Theater"
+      name: "Rob Mooney"
+      person_id: "pbp-robmooney"
+    - department: "direction"
+      role: "Founder & Artistic Director, Second Stage Theater"
+      name: "Carole Rothman"
+      person_id: "14878"
+    - department: "direction"
+      role: "Executive Director, Second Stage Theater"
       name: "Casey Reitz"
       person_id: "15245"
     - department: "design"
@@ -104,6 +183,50 @@ people:
       role: "scenic design"
       name: "Todd Rosenthal"
       person_id: "105249"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+    - department: "design"
+      role: "Costume Design"
+      name: "Suttirat Larlarb"
+      person_id: "102287"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "ML Dogg"
+      person_id: "70879"
+    - department: "design"
+      role: "Hair & Makeup Design"
+      name: "Jason Allen"
+      person_id: "53103"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Alan E Schwanke"
+      person_id: "1805"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Lizzie Donelan"
+      person_id: "pbp-lizziedonelan"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Yuki Nakase"
+      person_id: "pbp-yukinakase"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jacob Chasman-Beck"
+      person_id: "pbp-jacobchasmanbeck"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "John Kemp"
+      person_id: "pbp-johnkemp"
   producers:
     - role: "producer (artistic producer, second stage theater)"
       name: "Christopher Burney"
@@ -111,9 +234,28 @@ people:
     - role: "producer"
       name: "Second Stage Theater"
       person_id: "99201"
-  crew: []
+    - role: "Producer"
+      name: "Second Stage Theater"
+      person_id: "99201"
+    - role: "Artistic Producer, Second Stage Theater"
+      name: "Christopher Burney"
+      person_id: "18029"
+  crew:
+    - role: "Production Manager"
+      name: "Bethany Weinstein Stewert"
+      person_id: "pbp-bethanyweinsteinstewert"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
+      name: "Brian Bogin"
+      person_id: "12805"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "David Manis"
+      person_id: "22029"
+      character: "Ed"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-07-01"
@@ -197,12 +339,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -226,7 +365,7 @@ sources:
 
 # Straight White Men
 
-*Original play · opened 23 July 2018 at the Hayes Theatre, New York*
+*Original play · opened 23 July 2018 at the Helen Hayes Theater, New York*
 
 ## Summary
 
@@ -238,11 +377,12 @@ Straight White Men is a 2014 American play by Young Jean Lee. The play's 2018 pr
 | --- | --- |
 | Opened | 2018-07-23 |
 | Previewed from | 2018-06-30 |
+| Previews | 27 |
 | Closed | 2018-09-09 |
-| Performances | unknown |
+| Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -253,18 +393,32 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Drew | Armie Hammer |
 | Ed | Stephen Payne |
+| Jake | Josh Charles |
+| Matt | Paul Schneider |
 | Performer | Ty Defoe |
 | Performer | Josh Charles |
 | Performer | Kate Bornstein |
 | Performer | Armie Hammer |
 | Performer | Paul Schneider |
+| Person in Charge 1 | Kate Bornstein |
+| Person in Charge 2 | Ty Defoe |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jake; Drew; Matt | Cary Donaldson | Understudy/Swing |
+| Person in Charge 1; Person in Charge 2 | T.L. Thompson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ed | David Manis | Replacement Performer |
 
 ## Music
 
@@ -274,6 +428,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Faye Driscoll |
+| Director | Anna D Shapiro |
+| Director of Development, Second Stage Theater | Rob Mooney |
+| Director of Finance, Second Stage Theater | Samuel J. Bellinger |
+| Director of Marketing & Communications, Second Stage Theater | Laura DiLorenzo |
+| Executive Director, Second Stage Theater | Casey Reitz |
+| Fight Director | Thomas Schall |
+| Founder & Artistic Director, Second Stage Theater | Carole Rothman |
 | director | Anna D Shapiro |
 | producer (executive director, second stage theater) | Casey Reitz |
 | producer (founder & artistic director, second stage theater) | Carole Rothman |
@@ -282,6 +444,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Lizzie Donelan |
+| Assistant Lighting Designer | Jacob Chasman-Beck, Yuki Nakase |
+| Assistant Scenic Designer | Alan E Schwanke |
+| Assistant Sound Designer | John Kemp |
+| Associate Lighting Designer | Vivien Leone |
+| Costume Design | Suttirat Larlarb |
+| Hair & Makeup Design | Jason Allen |
+| Lighting Design | Donald Holder |
+| Scenic Design | Todd Rosenthal |
+| Sound Design | ML Dogg |
 | costume design | Suttirat Larlarb |
 | lighting design | Donald Holder |
 | scenic design | Todd Rosenthal |
@@ -291,13 +463,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Artistic Producer, Second Stage Theater | Christopher Burney |
+| Casting | Adam Caldwell, Karyn Casl, Telsey + Company, William Cantler |
+| Company Manager | Jonathan Whitton |
+| General Manager | Sara Danielsen |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Producer | Second Stage Theater |
 | casting | Telsey + Company |
 | producer | Second Stage Theater |
 | producer (artistic producer, second stage theater) | Christopher Burney |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Bethany Weinstein Stewert |
+| Production Stage Manager | Jane Grey-Jones |
+| Stage Manager | Brian Bogin |
 
 ## Orchestra
 
@@ -305,7 +489,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Dramaturg | Mike Farry |
+| Playwright | Young Jean Lee |
+| Production Photographer | Joan Marcus |
+| Vocal Coach | Gigi Buffington |
 
 ## Box Office
 
@@ -339,14 +528,10 @@ During the Christmas holidays, three brothers return to their family home in the
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

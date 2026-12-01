@@ -7,26 +7,26 @@ aliases: []
 show_type: null
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-01-03"
-  closing: null
+  closing: "1939-05-20"
 counts:
   previews: null
   performances: 162
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Empire Theatre"
+      city: "New York"
+      start: "1939-01-03"
+      end: "1939-05-20"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Empire Theatre"
-        city: "London"
-        start: "1939-01-03"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -303,6 +303,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gardenia"
+      performer: "Anne Brown"
+      person_id: "pbp-annebrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned"
+      performer: "Hayes L Pryor"
+      person_id: "44683"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -319,11 +333,22 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Perry Watkins"
       person_id: "88952"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Perry Watkins"
+      person_id: "88952"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew: []
   orchestra: []
   replacements: []
@@ -356,13 +381,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -371,7 +393,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -389,7 +410,7 @@ sources:
 
 # Mamba's Daughters
 
-*Production · opened 03 January 1939 at the Empire Theatre, London*
+*Production · opened 03 January 1939 at the Empire Theatre, New York*
 
 ## Summary
 
@@ -401,20 +422,17 @@ Mamba's Daughters (ISBN 1570030421) is a 1929 novel written by DuBose Heyward an
 | --- | --- |
 | Opened | 1939-01-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-05-20 |
 | Performances | 162 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Empire Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Empire Theatre | London | 1939-01-03 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -440,6 +458,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Rebecca Champion |
 | Ensemble | Robert Raines |
 | Eva | Georgia Burke |
+| Gardenia | Anne Brown |
 | Gilley Bluton | Willie Bryant |
 | Hagar | Ethel Waters |
 | Jane | Maud Russell |
@@ -448,6 +467,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Martha | Rena Mitchell |
 | Maum Vina | Ethel Purnello |
 | Mingo | Louis Sharp |
+| Ned | Hayes L Pryor |
 | Ned | Hayes Pryor |
 | Policeman | Bob Coogan |
 | Slim | Reginald Beane |
@@ -466,6 +486,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -477,17 +501,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Perry Watkins |
 | scenic designer | Perry Watkins |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Guthrie McClintic |
 
 ## Stage Crew
 
@@ -499,7 +527,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Featured Songs | Jerome Kern |
+| From the Novel by | DuBose Heyward |
+| Writer | Dorothy Heyward, DuBose Heyward |
 
 ## Box Office
 
@@ -519,9 +551,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -530,9 +560,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

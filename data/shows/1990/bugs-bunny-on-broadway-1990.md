@@ -107,6 +107,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Voice Characterizations"
+      performer: "Mel Blanc"
+      person_id: "78001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice Characterizations"
+      performer: "Arthur Q Bryan"
+      person_id: "7246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bugs Bunny"
+      person_id: "pbp-bugsbunny"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Granny"
+      person_id: "pbp-granny"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orchestra"
+      performer: "The Warner Brothers Symphony Orchestra"
+      person_id: "pbp-thewarnerbrotherssymphonyorchestra"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -123,10 +158,30 @@ people:
       role: "musical director"
       name: "George Daugherty"
       person_id: "38576"
+    - department: "music"
+      role: "Musical Director"
+      name: "George Daugherty"
+      person_id: "38576"
+    - department: "music"
+      role: "Conductor"
+      name: "George Daugherty"
+      person_id: "38576"
+    - department: "music"
+      role: "Guest Conductor"
+      name: "Bugs Bunny"
+      person_id: "pbp-bugsbunny"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Hillenbrand"
+      person_id: "21849"
     - department: "direction"
       role: "art director"
       name: "Darrel Van Citters"
       person_id: "21309"
+    - department: "direction"
+      role: "Live-Video Director"
+      name: "Phillip Lieberman"
+      person_id: "pbp-philliplieberman"
     - department: "design"
       role: "lighting designer"
       name: "Bob Jared"
@@ -139,6 +194,18 @@ people:
       role: "scenic designer"
       name: "Michael Giaimo"
       person_id: "78693"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Giaimo"
+      person_id: "78693"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Bob Jared"
+      person_id: "12040"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Larabee"
+      person_id: "57947"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -146,7 +213,22 @@ people:
     - role: "executive producer"
       name: "Steven Goldberg"
       person_id: "101652"
-  crew: []
+    - role: "Producer"
+      name: "George Daugherty"
+      person_id: "38576"
+    - role: "Producer"
+      name: "Warner Brothers Theatre Ventures"
+      person_id: "pbp-warnerbrotherstheatreventures"
+    - role: "Executive Producer"
+      name: "Steven Kent Goldberg"
+      person_id: "pbp-stevenkentgoldberg"
+    - role: "Executive Producer for the Nederlander Corporation"
+      name: "Peter H Russell"
+      person_id: "89199"
+  crew:
+    - role: "Production Stage Manager"
+      name: "John Larabee"
+      person_id: "57947"
   orchestra: []
   replacements: []
 box_office:
@@ -184,7 +266,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -220,6 +301,7 @@ The musical, and its 2010 sequel Bugs Bunny at the Symphony, combines classic Wa
 | --- | --- |
 | Opened | 1990-10-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1990-10-23 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -235,12 +317,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Orchestra | The Warner Brothers Symphony Orchestra |
 | Performer | Daffy Duck |
 | Performer | Elmer Fudd |
 | Performer | Giovanni Jones |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Baby Daffy Duck |
 | Performer | Porky Pig |
+| Performer | Bugs Bunny |
+| Performer | Granny |
+| Voice Characterizations | Arthur Q Bryan |
+| Voice Characterizations | Mel Blanc |
 | Voices | June Foray |
 | Voices | Arthur Q Bryan |
 | Voices | Mel Blanc |
@@ -253,10 +340,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | George Daugherty |
+| Guest Conductor | Bugs Bunny |
+| Musical Director | George Daugherty |
+| Musical Supervisor | David Hillenbrand |
 | composer | Carl Stalling |
 | musical director | George Daugherty |
 | musical supervisor | David Hillenbrand |
@@ -265,12 +360,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Live-Video Director | Phillip Lieberman |
 | art director | Darrel Van Citters |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Bob Jared |
+| Scenic Design | Michael Giaimo |
+| Sound Design | John Larabee |
 | lighting designer | Bob Jared |
 | scenic designer | Michael Giaimo |
 | sound designer | John Larabee |
@@ -279,6 +378,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Executive Producer | Steven Kent Goldberg |
+| Executive Producer for the Nederlander Corporation | Peter H Russell |
+| General Press Representative | Cromarty and Company, David Katz, David Lotz |
+| Producer | George Daugherty, Warner Brothers Theatre Ventures |
 | advertising | Lawrence Weiner And Associates |
 | executive producer | Steven Goldberg |
 | general press representative | David Lotz |
@@ -286,7 +390,9 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | John Larabee |
 
 ## Orchestra
 
@@ -296,6 +402,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animation Directed | Chuck Jones, Friz Freleng, Robert Clampett, Robert McKimson |
+| Art Direction | Darrel Van Citters |
+| Based upon the work of | Franz Liszt, Franz Von Suppé, Gaetano Donizetti, Gioacchino Rossini, Johann Strauss Jr., Richard Wagner |
+| Creative Advisor | Kathleen Helppie |
+| Creator | George Daugherty |
+| Music | Carl Stalling, Milt Franklyn |
+| Music Contractor | Arnold Roth |
+| Produced in Association with | Industrial FX Productions, Inc. |
+| Production Tour Manager | Wilbert Turrel |
 | music contractor | Arnold Roth |
 | production consultant | Foote Kirkpatrick |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -321,7 +436,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

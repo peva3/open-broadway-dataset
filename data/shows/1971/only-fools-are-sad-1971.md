@@ -7,13 +7,13 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-11-13"
   opening: "1971-11-22"
-  closing: null
+  closing: "1972-03-26"
 counts:
-  previews: null
+  previews: 8
   performances: 144
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Edison Theatre"
       city: "New York"
       start: "1971-11-22"
-      end: null
+      end: "1972-03-26"
       note: null
   pre_broadway:
     flagged: false
@@ -86,7 +86,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Performer"
+      performer: "Yael Yaacov"
+      person_id: "112209"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "David Zakai"
+      person_id: "22449"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -98,8 +110,16 @@ people:
       role: "music arranger"
       name: "Yohanan Zarai"
       person_id: "112281"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hanna Hakohen"
+      person_id: "43058"
     - department: "direction"
       role: "director"
+      name: "Yossi Yzraely"
+      person_id: "112319"
+    - department: "direction"
+      role: "Director"
       name: "Yossi Yzraely"
       person_id: "112319"
     - department: "design"
@@ -114,8 +134,27 @@ people:
       role: "lighting designer"
       name: "Yehiel Orgal"
       person_id: "112251"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Dani Karavan"
+      person_id: "20845"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Yehiel Orgal"
+      person_id: "112251"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Brand"
+      person_id: "pbp-robertbrand"
   producers:
     - role: "producer"
+      name: "Yaacov Agmon"
+      person_id: "112203"
+    - role: "Producer"
       name: "Yaacov Agmon"
       person_id: "112203"
   crew:
@@ -128,6 +167,15 @@ people:
     - role: "production manager"
       name: "Naomi Schilo"
       person_id: "83688"
+    - role: "Production Manager"
+      name: "Naomi Schilo"
+      person_id: "83688"
+    - role: "Production Stage Manager"
+      name: "Marko Bechar"
+      person_id: "74861"
+    - role: "Stage Manager"
+      name: "Boaz Ben Zion"
+      person_id: "11913"
   orchestra: []
   replacements: []
 box_office:
@@ -159,13 +207,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -191,13 +235,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1971-11-22 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1971-11-13 |
+| Previews | 8 |
+| Closed | 1972-03-26 |
 | Performances | 144 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Edison Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -220,12 +265,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Yael Yaacov | Understudy/Swing |
+| Performer | David Zakai | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Hanna Hakohen |
 | music arranger | Yohanan Zarai |
 | musical director | Hanna Hakohen |
 
@@ -233,12 +286,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Yossi Yzraely |
 | director | Yossi Yzraely |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helen Pond |
+| Lighting Design | Robert Brand, Yehiel Orgal |
+| Scenic Design | Dani Karavan |
 | costume designer | Helen Pond |
 | lighting designer | Yehiel Orgal |
 | scenic designer | Dani Karavan |
@@ -247,6 +304,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Lipsky |
+| Producer | Yaacov Agmon |
 | press representative | David Lipsky |
 | producer | Yaacov Agmon |
 
@@ -254,6 +313,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Naomi Schilo |
+| Production Stage Manager | Marko Bechar |
+| Stage Manager | Boaz Ben Zion |
 | production manager | Naomi Schilo |
 | production stage manager | Marko Bechar |
 | stage manager | Boaz Ben Zion |
@@ -266,6 +328,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dan Almagor |
+| Lyrics translated | Robert Friend |
+| Music Arrangements | Gil Aldema, Yohanan Zarai |
+| Produced under the patronage of the prime minister of Israel | Golda Meir |
+| Translator | Shimon Wincelberg, Valerie Arnon |
 | bookwriter | Dan Almagor |
 
 ## Box Office
@@ -286,9 +353,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -296,7 +360,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -13,7 +13,7 @@ dates:
   opening: "1979-04-16"
   closing: "1979-05-13"
 counts:
-  previews: null
+  previews: 24
   performances: 32
   intermissions: 0
 runtime_minutes: null
@@ -214,6 +214,7 @@ G. R. Point, Berry's first play, won an Obie Award for Distinguished Playwriting
 | --- | --- |
 | Opened | 1979-04-16 |
 | Previewed from | — |
+| Previews | 24 |
 | Closed | 1979-05-13 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -247,6 +248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-07-29"
   opening: "1992-08-13"
   closing: "1992-10-04"
 counts:
-  previews: null
+  previews: 17
   performances: 61
   intermissions: 0
 runtime_minutes: null
@@ -29,7 +29,42 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Unnamed role"
+      performer: "Patricia Conolly"
+      person_id: "86953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Simon Jones"
+      person_id: "100285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "J Smith Cameron"
+      person_id: "49770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Summerhays"
+      person_id: "52771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Weiss"
+      person_id: "54240"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -117,12 +152,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -152,7 +184,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1992-08-13 |
-| Previewed from | — |
+| Previewed from | 1992-07-29 |
+| Previews | 17 |
 | Closed | 1992-10-04 |
 | Performances | 61 |
 | Intermissions | 0 |
@@ -166,11 +199,23 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Unnamed role | Simon Jones |
+| Unnamed role | J Smith Cameron |
+| Unnamed role | Jane Summerhays |
+| Unnamed role | Jeff Weiss |
+| Unnamed role | Patricia Conolly |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -233,8 +278,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -243,7 +286,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 

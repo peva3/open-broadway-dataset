@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-06-17"
   opening: "1979-06-25"
   closing: "1979-06-30"
 counts:
-  previews: null
+  previews: 9
   performances: 8
   intermissions: 1
 runtime_minutes: null
@@ -269,7 +269,93 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Narrator; Vitus"
+      performer: "Joe Masiell"
+      person_id: "56411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Inter-mish-un\" Singer; Singing Ensemble"
+      performer: "Billy Newton Davis"
+      person_id: "11591"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Tony Constantine"
+      person_id: "105867"
+      covers: null
+      start: null
+      end: null
+    - character: "Snap-Flash"
+      performer: "Conni Marie Brazelton"
+      person_id: "19430"
+      covers: null
+      start: null
+      end: null
+    - character: "Pete"
+      performer: "Ronald Dunham"
+      person_id: "95749"
+      covers: null
+      start: null
+      end: null
+    - character: "Spinner"
+      performer: "Miguel Gonz"
+      person_id: "79553"
+      covers: null
+      start: null
+      end: null
+    - character: "Marc"
+      performer: "Peter Kapetan"
+      person_id: "89261"
+      covers: null
+      start: null
+      end: null
+    - character: "Vitus"
+      performer: "Patrick Kinser Lau"
+      person_id: "87213"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassette"
+      performer: "Julia Lema"
+      person_id: "60984"
+      covers: null
+      start: null
+      end: null
+    - character: "Contact"
+      performer: "Bronna Lipton"
+      person_id: "13056"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy"
+      performer: "Billy Newton Davis"
+      person_id: "11591"
+      covers: null
+      start: null
+      end: null
+    - character: "Cubby"
+      performer: "Jamie Patterson"
+      person_id: "52358"
+      covers: null
+      start: null
+      end: null
+    - character: "Minnie"
+      performer: "Dee Ranzweiler"
+      person_id: "22774"
+      covers: null
+      start: null
+      end: null
+    - character: "Lila"
+      performer: "Sue Samuels"
+      person_id: "101947"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -281,6 +367,38 @@ people:
       role: "orchestrator"
       name: "Kenny Lehman"
       person_id: "63499"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kenny Lehman"
+      person_id: "63499"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ray Chew"
+      person_id: "pbp-raychew"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "John Davis"
+      person_id: "57237"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Kenny Lehman"
+      person_id: "63499"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Kenny Lehman"
+      person_id: "63499"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Kenny Lehman"
+      person_id: "63499"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Brad Baker"
+      person_id: "pbp-bradbaker"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Mitch Kerper"
+      person_id: "pbp-mitchkerper"
     - department: "direction"
       role: "choreographer"
       name: "Jo Jo Smith"
@@ -289,6 +407,26 @@ people:
       role: "director"
       name: "Larry Forde"
       person_id: "64695"
+    - department: "direction"
+      role: "Director"
+      name: "Larry Forde"
+      person_id: "64695"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Troy Garza"
+      person_id: "pbp-troygarza"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jo Jo Smith"
+      person_id: "55763"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Joe Eula"
+      person_id: "56312"
+    - department: "direction"
+      role: "Associate Artistic Director"
+      name: "Ron Ferri"
+      person_id: "pbp-ronferri"
     - department: "design"
       role: "special effects designer"
       name: "Chris Langhart"
@@ -305,11 +443,30 @@ people:
       role: "lighting designer"
       name: "SA Cohen"
       person_id: "97690"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Hamilton"
+      person_id: "51615"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joe Eula"
+      person_id: "56312"
+    - department: "design"
+      role: "Lighting Design"
+      name: "SA Cohen"
+      person_id: "97690"
+    - department: "design"
+      role: "Sound Design"
+      name: "Lenny Will"
+      person_id: "65985"
   producers:
     - role: "producer (in association with)"
       name: "Bill Spitalsky"
       person_id: "11285"
     - role: "producer"
+      name: "Jerry Brandt"
+      person_id: "54895"
+    - role: "Producer"
       name: "Jerry Brandt"
       person_id: "54895"
   crew:
@@ -322,6 +479,21 @@ people:
     - role: "production stage manager"
       name: "Michael Turque"
       person_id: "79245"
+    - role: "Production Stage Manager"
+      name: "Michael Turque"
+      person_id: "79245"
+    - role: "Production Stage Manager"
+      name: "David Piel"
+      person_id: "22140"
+    - role: "Stage Manager"
+      name: "Arlene Grayson"
+      person_id: "6573"
+    - role: "Assistant Stage Manager"
+      name: "John Fennessy"
+      person_id: "57440"
+    - role: "Assistant Stage Manager"
+      name: "Les Magerman"
+      person_id: "66604"
   orchestra: []
   replacements: []
 box_office:
@@ -353,11 +525,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -393,7 +562,8 @@ The plot adapts the Cinderella story to a nightclub setting, as the young woman 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-06-25 |
-| Previewed from | — |
+| Previewed from | 1979-06-17 |
+| Previews | 9 |
 | Closed | 1979-06-30 |
 | Performances | 8 |
 | Intermissions | 1 |
@@ -410,6 +580,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Inter-mish-un" Singer | Billy Newton Davis |
+| "Inter-mish-un" Singer; Singing Ensemble | Billy Newton Davis |
 | Antwerp | Patti Karr |
 | Billy | Patrick Jude |
 | Cassette | Irene Cara |
@@ -436,6 +607,7 @@ No pre-Broadway engagement recorded.
 | Marc | Marc Benecke |
 | Minnie | Lisa Raggio |
 | Narrator/Vitus | Joe Masiell |
+| Narrator; Vitus | Joe Masiell |
 | Pete | Justin Ross |
 | Singing Ensemble | Gerri Griffin |
 | Singing Ensemble | Gloria Covington |
@@ -448,12 +620,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy | Billy Newton Davis | Understudy/Swing |
+| Cassette | Julia Lema | Understudy/Swing |
+| Contact | Bronna Lipton | Understudy/Swing |
+| Cubby | Jamie Patterson | Understudy/Swing |
+| Lila | Sue Samuels | Understudy/Swing |
+| Marc | Peter Kapetan | Understudy/Swing |
+| Minnie | Dee Ranzweiler | Understudy/Swing |
+| Pete | Ronald Dunham | Understudy/Swing |
+| Snap-Flash | Conni Marie Brazelton | Understudy/Swing |
+| Spinner | Miguel Gonz | Understudy/Swing |
+| Swing | Tony Constantine | Understudy/Swing |
+| Vitus | Patrick Kinser Lau | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Kenny Lehman, Mitch Kerper |
+| Music Orchestrations | John Davis, Kenny Lehman, Ray Chew |
+| Musical Director | Kenny Lehman |
+| Musical Supervisor | Kenny Lehman |
+| Orchestrator | Brad Baker |
 | lyricist | Betty Rowland |
 | orchestrator | Kenny Lehman |
 
@@ -461,6 +655,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Joe Eula |
+| Associate Artistic Director | Ron Ferri |
+| Choreographer | Jo Jo Smith, Troy Garza |
+| Director | Larry Forde |
 | choreographer | Jo Jo Smith |
 | director | Larry Forde |
 
@@ -468,6 +666,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joe Eula |
+| Lighting Design | SA Cohen |
+| Scenic Design | James Hamilton |
+| Sound Design | Lenny Will |
 | costume designer | Joe Eula |
 | lighting designer | SA Cohen |
 | sound designer | Lenny Will |
@@ -477,6 +679,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| Company Manager | Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| Press Representative | LevyWarnerDe Nave |
+| Producer | Jerry Brandt |
 | casting | Barry Moss |
 | company manager | Robb Lady |
 | general manager | Inc. Theatre Now |
@@ -488,6 +695,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Fennessy, Les Magerman |
+| Production Stage Manager | David Piel, Michael Turque |
+| Stage Manager | Arlene Grayson |
 | assistant stage manager | Les Magerman |
 | production stage manager | Michael Turque |
 | stage manager | Arlene Grayson |
@@ -500,6 +710,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | John Zodrow |
+| Dance Captain | Jack Magradey |
+| Film Sequences | Robert Rabinowitz |
+| Lyrics | Betty Rowland, Eugene Narmore, Jerry Powell, John Davis, Kenny Lehman, Nat Adderley, Jr., Ray Chew, Steve Boston, Thomas Jones, Wayne Morrison |
+| Music | Betty Rowland, Eugene Narmore, Jerry Powell, John Davis, Kenny Lehman, Nat Adderley, Jr., Ray Chew, Steve Boston, Thomas Jones, Wayne Morrison |
+| Physical Supervision | James Hamilton |
+| Special Effects | Chris Langhart, Dolphin Productions |
+| Vocal Direction | Kenny Lehman, Mitch Kerper |
 | bookwriter | John Zodrow |
 | dance captain | Jack Magradey |
 | film sequences | Robert Rabinowitz |
@@ -524,8 +742,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -533,7 +749,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

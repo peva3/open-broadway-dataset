@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-11-25"
-  closing: null
+  closing: "1934-01-13"
 counts:
   previews: null
   performances: 57
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1933-11-25"
-      end: null
+      end: "1934-01-13"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bellboy"
+      performer: "William McFadden"
+      person_id: "111148"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +143,27 @@ people:
       role: "director"
       name: "Alexander Woollcott"
       person_id: "2725"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Woollcott"
+      person_id: "2725"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew:
@@ -182,7 +204,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -223,12 +244,13 @@ A half-hour radio adaptation, starring Orson Welles, was broadcast on Suspense! 
 | --- | --- |
 | Opened | 1933-11-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-01-13 |
 | Performances | 57 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -240,6 +262,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Barry Jones | John Griggs |
 | Bellboy | William MacFadden |
+| Bellboy | William McFadden |
 | Ben Weston | William Harrigan |
 | Damon Wells | Basil Sydney |
 | Daphne Martin | Leona Maricle |
@@ -259,6 +282,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -267,18 +294,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alexander Woollcott, George S Kaufman |
 | director | Alexander Woollcott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | John Peter Toohey |
+| Producer | Sam H Harris |
 | general press representative | John Peter Toohey |
 | producer | Sam H Harris |
 
@@ -296,6 +327,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Dale's Gowns and Hats | Bruck-Weiss |
+| Miss Gillmore's and Miss Maricle's gowns | Hattie Carnegie |
+| Writer | Alexander Woollcott, George S Kaufman |
 | playwright | Alexander Woollcott |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -317,7 +351,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

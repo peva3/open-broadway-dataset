@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1976-04-19"
       end: "1976-05-01"
@@ -70,6 +70,14 @@ people:
       role: "choreographer"
       name: "Alan Johnson"
       person_id: "1852"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Charmoli"
+      person_id: "105861"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Alan Johnson"
+      person_id: "1852"
     - department: "design"
       role: "lighting designer"
       name: "Richard Winkler"
@@ -78,7 +86,14 @@ people:
       role: "costume designer"
       name: "Stanley Simmons"
       person_id: "100956"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Winkler"
+      person_id: "93268"
+  producers:
+    - role: "Producer"
+      name: "HMT Associates"
+      person_id: "pbp-hmtassociates"
   crew: []
   orchestra: []
   replacements: []
@@ -136,7 +151,7 @@ sources:
 
 # Shirley MacLaine
 
-*Original production · opened 19 April 1976 at the Palace Theatre (Broadway), New York*
+*Original production · opened 19 April 1976 at the Palace Theatre, New York*
 
 ## Run
 
@@ -144,11 +159,12 @@ sources:
 | --- | --- |
 | Opened | 1976-04-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-05-01 |
 | Performances | 14 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -170,6 +186,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -180,18 +200,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Alan Johnson |
+| Director | Tony Charmoli |
 | choreographer | Alan Johnson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Richard Winkler |
 | costume designer | Stanley Simmons |
 | lighting designer | Richard Winkler |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | HMT Associates |
 
 ## Stage Crew
 
@@ -205,6 +230,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Bob Wells |
+| Lyrics | Dorothy Fields |
+| Music | Cy Coleman |
+| Music Arrangements | Cy Coleman |
+| Writer | Fred Ebb |
 | bookwriter | Fred Ebb |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-05-21"
-  closing: null
+  closing: "1929-10-19"
 counts:
   previews: null
   performances: 175
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1929-05-21"
-      end: null
+      end: "1929-10-19"
       note: null
   pre_broadway:
     flagged: false
@@ -681,6 +681,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Count Muzzini; Ernest Fairworth"
+      performer: "Walter Armin"
+      person_id: "108917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry DeCosta; Performer"
+      performer: "John Byam"
+      person_id: "57006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moe"
+      performer: "Harry Howard"
+      person_id: "44064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bear"
+      person_id: "17607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Dancing Girl"
+      performer: "Sarah Granzow"
+      person_id: "98728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chester Hale"
+      person_id: "17544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; May Gray"
+      performer: "Jackie Paige"
+      person_id: "50825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Virginia Marvin"
+      person_id: "pbp-virginiamarvin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Show Girl"
+      performer: "Florence Powell"
+      person_id: "34209"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -701,6 +764,22 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Vincent Youmans"
       person_id: "107487"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Lyricist"
+      name: "J Keirn Brennan"
+      person_id: "49571"
+    - department: "music"
+      role: "Lyricist"
+      name: "Moe Jaffe"
+      person_id: "81458"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Vincent Youmans"
+      person_id: "107487"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -709,6 +788,22 @@ people:
       role: "director"
       name: "Lew Morton"
       person_id: "66964"
+    - department: "direction"
+      role: "Director"
+      name: "Thomas A. Hart"
+      person_id: "pbp-thomasahart"
+    - department: "direction"
+      role: "Director"
+      name: "Lew Morton"
+      person_id: "66964"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Busby Berkeley"
+      person_id: "13591"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Chester Hale"
+      person_id: "17544"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -717,10 +812,32 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Erté"
+      person_id: "pbp-erte"
+    - department: "design"
+      role: "Costume Design"
+      name: "George Barbier"
+      person_id: "38341"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -757,7 +874,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -779,7 +895,7 @@ sources:
 
 # A Night in Venice
 
-*Original revue · opened 21 May 1929 at the Shubert Theatre (Broadway), New York*
+*Original revue · opened 21 May 1929 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -787,12 +903,13 @@ sources:
 | --- | --- |
 | Opened | 1929-05-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-10-19 |
 | Performances | 175 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -844,6 +961,7 @@ No pre-Broadway engagement recorded.
 | Chester Hale Girl | La Vonne Gundry |
 | Chester Hale Girl | Lillian Bennett |
 | Chester Hale Girl | Mary Hiscox |
+| Count Muzzini; Ernest Fairworth | Walter Armin |
 | Dancing Girl | Betty Allen |
 | Dancing Girl | Dorothy Chadwick |
 | Dancing Girl | Evelyn Dehkes |
@@ -851,14 +969,17 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Jackie Paige |
 | Dancing Girl | Jeannette Waite |
 | Dancing Girl | Olive Hollingshead |
+| Dancing Girl; May Gray | Jackie Paige |
 | Ernest Fairworth | Walter Armin |
 | Freddy | Fred Sanborn |
 | Harry DeCosta | John Byam |
+| Harry DeCosta; Performer | John Byam |
 | Irene Trainer | Ann Seymour |
 | Jack Graham | Morton Havel |
 | Josephine Gray | Laura Lee |
 | Larry | Larry Fine |
 | Maria Livia | Anita Case |
+| Moe | Harry Howard |
 | Moe | Moe Howard |
 | Mussolini | David Tuli |
 | Performer | Stanley Rogers |
@@ -866,7 +987,9 @@ No pre-Broadway engagement recorded.
 | Performer | The Dodge Sisters |
 | Performer | The Johnsons |
 | Performer | Betsy Rees |
+| Performer | Chester Hale |
 | Performer | Chester Hale Girls |
+| Performer | Bear |
 | Performer | E Riadnoff |
 | Performer | Ferral and Paul |
 | Performer | Florence Powell |
@@ -879,6 +1002,8 @@ No pre-Broadway engagement recorded.
 | Performer | Peter Michon |
 | Performer | Sarah Granzow |
 | Performer | Shadurskaya and Kuderoff |
+| Performer; Dancing Girl | Sarah Granzow |
+| Performer; Show Girl | Florence Powell |
 | Shemp | Shemp Howard |
 | Show Girl | Billy Fanning |
 | Show Girl | Edna Lynn |
@@ -895,6 +1020,7 @@ No pre-Broadway engagement recorded.
 | Show Girl | Myrtle Candee |
 | Show Girl | Peggy Udell |
 | Ted | Ted Healy |
+| Unnamed role | Virginia Marvin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -902,10 +1028,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Vincent Youmans |
+| Lyricist | J Keirn Brennan, Moe Jaffe |
+| Musical Director | Max Meth |
 | composer | Maurice Rubens |
 | lyricist | Moe Jaffe |
 | musical director | Max Meth |
@@ -915,6 +1048,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Busby Berkeley, Chester Hale |
+| Director | Lew Morton, Thomas A. Hart |
 | choreographer | Chester Hale |
 | director | Lew Morton |
 
@@ -922,6 +1057,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps, Erté, George Barbier |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -929,6 +1066,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -943,6 +1081,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Song Lyrics | Oscar Hammerstein II |
+| Featured Songs | Vincent Youmans |
+| Music | Lee Davis, Maurice Rubens |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -963,7 +1104,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

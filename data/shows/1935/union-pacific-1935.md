@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-03-20"
-  closing: null
+  closing: "1935-03-31"
 counts:
   previews: null
   performances: 0
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1935-03-20"
-      end: null
+      end: "1935-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -42,6 +42,10 @@ people:
       role: "choreographer"
       name: "Léonide Massine"
       person_id: "70543"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Léonide Massine"
+      person_id: "70543"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
@@ -50,10 +54,21 @@ people:
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
       name: "Russe"
       person_id: "103676"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
   crew: []
   orchestra: []
   replacements: []
@@ -91,7 +106,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -114,7 +128,7 @@ sources:
 
 # Union Pacific
 
-*Revival musical · opened 20 March 1935 at the Majestic Theatre (Broadway), New York*
+*Revival musical · opened 20 March 1935 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -122,12 +136,13 @@ sources:
 | --- | --- |
 | Opened | 1935-03-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-31 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -141,6 +156,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -151,12 +170,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Léonide Massine |
 | choreographer | Léonide Massine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Irene Sharaff |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Irene Sharaff |
 | scenic designer | Albert R Johnson |
 
@@ -164,6 +186,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | S Hurok |
 | producer | Russe |
 
 ## Stage Crew
@@ -178,6 +201,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Nicolas Nabokoff |
+| Writer | Archibald MacLeish |
 | playwright | Archibald MacLeish |
 
 ## Box Office
@@ -198,7 +223,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

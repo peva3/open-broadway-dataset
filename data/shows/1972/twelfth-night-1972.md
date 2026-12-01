@@ -13,7 +13,7 @@ dates:
   opening: "1972-03-02"
   closing: "1972-04-08"
 counts:
-  previews: null
+  previews: 12
   performances: 44
   intermissions: 0
 runtime_minutes: null
@@ -301,6 +301,7 @@ The play expanded on the musical interludes and riotous disorder expected of the
 | --- | --- |
 | Opened | 1972-03-02 |
 | Previewed from | — |
+| Previews | 12 |
 | Closed | 1972-04-08 |
 | Performances | 44 |
 | Intermissions | 0 |
@@ -345,6 +346,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

@@ -49,6 +49,18 @@ people:
       role: "lighting designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bruce D Cameron"
+      person_id: "13148"
   producers:
     - role: "associate producer"
       name: "Jyll Rosenfeld"
@@ -56,8 +68,17 @@ people:
     - role: "producer"
       name: "Nick Vanoff"
       person_id: "84723"
+    - role: "Producer"
+      name: "Nick Vanoff"
+      person_id: "84723"
+    - role: "Associate Producer"
+      name: "Jyll Rosenfeld"
+      person_id: "61634"
   crew:
     - role: "production stage manager"
+      name: "Don Myers"
+      person_id: "24053"
+    - role: "Production Stage Manager"
       name: "Don Myers"
       person_id: "24053"
   orchestra: []
@@ -123,6 +144,7 @@ sources:
 | --- | --- |
 | Opened | 1988-05-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1988-12-31 |
 | Performances | 206 |
 | Intermissions | 0 |
@@ -146,6 +168,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -158,6 +184,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Neil Peter Jampolis |
+| Sound Design | Bruce D Cameron |
 | lighting designer | Neil Peter Jampolis |
 | sound designer | Bruce D Cameron |
 
@@ -165,6 +194,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Jyll Rosenfeld |
+| Company Manager | Tom Santopietro |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Zarem Inc. |
+| Producer | Nick Vanoff |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Jyll Rosenfeld |
 | company manager | Thomas P Santopietro |
@@ -176,6 +211,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Don Myers |
 | production stage manager | Don Myers |
 
 ## Orchestra
@@ -186,6 +222,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artwork | Al Hirschfeld |
+| Conception | Jackie Mason |
+| Technical Supervisor | Jeremiah Harris Associates |
+| Writer | Jackie Mason |
 | playwright | Jackie Mason |
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

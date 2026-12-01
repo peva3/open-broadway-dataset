@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-04-10"
   opening: "1994-04-17"
   closing: "1994-06-19"
 counts:
-  previews: null
+  previews: 7
   performances: 72
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1994-04-17"
       end: "1994-06-19"
@@ -45,10 +45,22 @@ people:
       role: "composer (incidental music)"
       name: "Wendy Blackstone"
       person_id: "109684"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Wendy Blackstone"
+      person_id: "109684"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
       person_id: "38480"
+    - department: "direction"
+      role: "Director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Gordon Davidson"
+      person_id: "41263"
     - department: "design"
       role: "projection designer"
       name: "Inc. Batwin & Robin Productions"
@@ -73,6 +85,30 @@ people:
       role: "costume designer"
       name: "Toni Leslie James"
       person_id: "105802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Projection Design"
+      name: "batwin + robin productions"
+      person_id: "pbp-batwinrobinproductions"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -83,11 +119,65 @@ people:
     - role: "producer"
       name: "Ric Wanetik"
       person_id: "92407"
+    - role: "Producer"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - role: "Producer"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
+    - role: "Producer"
+      name: "Laura Rafaty"
+      person_id: "pbp-laurarafaty"
+    - role: "Producer"
+      name: "Ric Wanetik"
+      person_id: "92407"
+    - role: "Producer"
+      name: "The Joseph Papp Public Theater"
+      person_id: "pbp-thejosephpapppublictheater"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Mark Taper Forum"
+      person_id: "pbp-marktaperforum"
+    - role: "Associate Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
+    - role: "Associate Producer"
+      name: "Jeanne Rizzo"
+      person_id: "pbp-jeannerizzo"
+    - role: "Associate Producer"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "Associate Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Associate Producer"
+      name: "Jo Lynne Worley"
+      person_id: "55796"
+    - role: "Associate Producer"
+      name: "Ronald A. Pizzuti"
+      person_id: "pbp-ronaldapizzuti"
+    - role: "Associate Producer"
+      name: "The Booking Office, Inc"
+      person_id: "pbp-thebookingofficeinc"
+    - role: "Associate Producer"
+      name: "Freddy Bienstock"
+      person_id: "pbp-freddybienstock"
   crew:
     - role: "production stage manager"
       name: "Jane E Neufeld"
       person_id: "52548"
     - role: "stage manager"
+      name: "Jane Gorey"
+      person_id: "52585"
+    - role: "Production Stage Manager"
+      name: "Jane E Neufeld"
+      person_id: "52548"
+    - role: "Stage Manager"
       name: "Jane Gorey"
       person_id: "52585"
   orchestra: []
@@ -208,7 +298,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
@@ -237,7 +326,7 @@ sources:
 
 # Twilight: Los Angeles, 1992
 
-*Original play · opened 17 April 1994 at the Cort Theatre (Broadway), New York*
+*Original play · opened 17 April 1994 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -251,12 +340,13 @@ A 2021 off-Broadway revival, produced by Signature Theatre Company at the Pershi
 | Field | Value |
 | --- | --- |
 | Opened | 1994-04-17 |
-| Previewed from | — |
+| Previewed from | 1994-04-10 |
+| Previews | 7 |
 | Closed | 1994-06-19 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -275,22 +365,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Wendy Blackstone |
 | composer (incidental music) | Wendy Blackstone |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Gordon Davidson |
+| Director | George C Wolfe |
 | director | George C Wolfe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Toni Leslie James |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Projection Design | batwin + robin productions |
+| Scenic Design | John Arnone |
+| Sound Design | John Gromada |
 | costume designer | Toni Leslie James |
 | lighting designer | Jules Fisher |
 | projection designer | Inc. Batwin & Robin Productions |
@@ -302,6 +404,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Daryl Roth, Freddy Bienstock, Harriet Newman Leve, James D Stern, Jeanne Rizzo, Jo Lynne Worley, Ronald A. Pizzuti, The Booking Office, Inc |
+| Company Manager | Susan Sampliner |
+| General Manager | Benjamin Mordecai, Caroline F Turner, Elisabeth Ford, James Triner |
+| Press Representative | Aperture Public Relations |
+| Producer | Benjamin Mordecai, Center Theatre Group, George C Wolfe, Laura Rafaty, Mark Taper Forum, New York Shakespeare Festival, Ric Wanetik, The Joseph Papp Public Theater |
 | advertising | Inc. Serino Coyne |
 | company manager | Susan Sampliner |
 | general manager | Caroline F Turner |
@@ -314,6 +422,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jane E Neufeld |
+| Stage Manager | Jane Gorey |
 | production stage manager | Jane E Neufeld |
 | stage manager | Jane Gorey |
 
@@ -325,6 +435,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Anna Deavere Smith |
+| Dramaturg | Kimberly T Flynn |
+| Production Supervisor | Neil A Mazzella |
+| Video Design | batwin + robin productions |
+| Writer | Anna Deavere Smith |
 | dramaturg | Kimberly T Flynn |
 | playwright | Anna Deavere Smith |
 | production supervisor | Neil A Mazzella |
@@ -368,7 +483,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.

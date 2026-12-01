@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1934-12-29"
       end: "1935-01-19"
@@ -574,6 +574,10 @@ people:
       role: "composer"
       name: "Rudolf Friml"
       person_id: "96776"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
     - department: "direction"
       role: "choreographer"
       name: "Alex Yakovleff"
@@ -582,6 +586,14 @@ people:
       role: "director"
       name: "George Rosener"
       person_id: "39329"
+    - department: "direction"
+      role: "Director"
+      name: "George Rosener"
+      person_id: "39329"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Alex Yakovleff"
+      person_id: "2561"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -590,13 +602,28 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "William Kent"
+      person_id: "110986"
+      character: "Senator Bellanqua"
 box_office:
   source: null
   first_week: null
@@ -655,7 +682,7 @@ sources:
 
 # Music Hath Charms
 
-*Original musical · opened 29 December 1934 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 29 December 1934 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -667,11 +694,12 @@ Music Hath Charms is a 1935 British musical comedy film directed by Thomas Bentl
 | --- | --- |
 | Opened | 1934-12-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-01-19 |
 | Performances | 25 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -765,10 +793,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Senator Bellanqua | William Kent | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Goodman |
 | composer | Rudolf Friml |
 | musical director | Al Goodman |
 
@@ -776,6 +811,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Alex Yakovleff |
+| Director | George Rosener |
 | choreographer | Alex Yakovleff |
 | director | George Rosener |
 
@@ -783,6 +820,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -790,6 +829,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -804,6 +844,50 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Footman | Truman Gaige |
+| A Villager | Robert Long |
+| Angela | Betti Davis |
+| Bishop | Robert Long |
+| Book | George Rosener, John Shubert, Rowland Leigh |
+| Bridesmaid | Constance Carpenter, Frances Wallace |
+| Charles Parker | Robert Halliday |
+| Cornelia | Vona Norin |
+| Dancer | Nina Whitney, Paul Haakon |
+| Dovey | Gracie Worth |
+| Duke of Orsano | Robert Halliday |
+| Duke of Umbria | Cyril Chadwick |
+| Emilio | George Schiller |
+| Ensemble | Alfred Russ, Barbara Williams, Betti Davis, Bobby Howell, Bradley F Lane, Charlotte Lockwood, Dorothy Denton, Edith Lane, Eleanor Ries, Elsie St Clare, Evan Ritter, Evelyn Bonefine, Frances Stutz, Frank Dirth, Fred Hoffman, Fred Small, Geraldine Botkin, Gudron Ekeland, Guy Hamilton, Harry Edwards, Helen Lane, Isabelle Kempel, Jack Cannon, Jack Lester, Jane Mackenzie, Jayne Manners, Josephine Hall, Kathleen Edwards, Kenneth Page, Lois Style, Louis Delgado, Lucille Osborne, Marial Mosher, Marie Ferguson, Mary Grace Van Noy, Miriam Curtis, Ralph Hunsecker, Renee Gordon, Ross Lockwood, Ruth Reiter, Sally Warren, Sonja Karlow, Stanley Howard, Sue Franklin, Una Val, Valerie Huff, Vida McLain, William Hubert, William Langley, Wilma Kaye, Yvonne Cyr, Zachary Caully |
+| Fillipo | Truman Gaige |
+| Giaconda | Constance Carpenter |
+| Giovanni | Harry Mestayer |
+| Isabella | Elizabeth Crandall |
+| Laspera | Sally Warren |
+| Leonora | Isabel Lane |
+| Lovey | Billy Rey |
+| Luigi | William Lilling |
+| Lyrics | George Rosener, John Shubert, Rowland Leigh |
+| Marella | Constance Carpenter |
+| Maria | Natalie Hall |
+| Maria Sovrani | Natalie Hall |
+| Music | Rudolf Friml |
+| Nella | Ruth Reiter |
+| Old Duke | Harry Mestayer |
+| Pappio | Andrew Tombes |
+| Petronella | Elizabeth Crandall |
+| Pidgy | Billy Rey |
+| Rudolfo | John Clarke |
+| Senator Bellanqua | Robert Lee Allen |
+| Senator Burranto | Paul E Burns |
+| Senator Nocio | Stanley Harrison |
+| Signora Barbara Bellanqua | Sheila Harling |
+| Signora Burranto | Marie Wilson |
+| Signora Nocio | Jane Mackenzie |
+| Spokesman | Robert Long |
+| Theophilus Roberts | Andrew Tombes |
+| Venetian Hooligan | Nina Whitney, Paul Haakon |
+| Vittorio Sovrani | John Clarke |
+| Widgy | Gracie Worth |
 | bookwriter | John Shubert |
 
 ## Box Office

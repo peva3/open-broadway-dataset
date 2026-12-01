@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2012-10-03"
   opening: "2012-11-08"
   closing: "2014-01-05"
 counts:
-  previews: null
-  performances: 0
+  previews: 38
+  performances: 487
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "2012-11-08"
       end: "2014-01-05"
@@ -254,7 +254,284 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jane Lynch"
+      person_id: "pbp-janelynch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Faith Prince"
+      person_id: "33387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daddy Warbucks"
+      performer: "Anthony Warlow"
+      person_id: "6279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ron Raines"
+      person_id: "95676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Taylor Richardson"
+      person_id: "103143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenni Barber"
+      person_id: "54427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily"
+      performer: "J Elaine Marcos"
+      person_id: "49394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kirsten Wyatt"
+      person_id: "63947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amaya Braganza"
+      person_id: "4217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gaby Bradbury"
+      person_id: "pbp-gabybradbury"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tyrah Skye Odoms"
+      person_id: "106359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brooklyn Shuck"
+      person_id: "13082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sadie Sink"
+      person_id: "97794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy"
+      performer: "Sunny"
+      person_id: "pbp-sunny"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecile; Star to Be; Ronnie Boylan"
+      performer: "Ashley Blanchet"
+      person_id: "7469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apple Seller; Mrs. Greer; Perkins"
+      performer: "Jane Blass"
+      person_id: "52482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bundles; Bert Healy; Hull; Eddie"
+      performer: "Jeremy Davis"
+      person_id: "54724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drake; Fred McCracken"
+      performer: "Joel Hatch"
+      person_id: "56583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connie Boylan; Sophie the Kettle"
+      performer: "Amanda Lea LaVergne"
+      person_id: "4186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dog Catcher; Ickes; Judge Brandeis"
+      performer: "Gavin Lodge"
+      person_id: "37812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sound Effects Man; Howe"
+      performer: "Keven Quillon"
+      person_id: "63578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annette; Bonnie Boylan"
+      performer: "Sarah Solie"
+      person_id: "98803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Ward; Jimmy Johnson; Morganthau"
+      performer: "Dennis Stowe"
+      person_id: "23085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Asst. Dog Catcher"
+      performer: "Ryan VanDenBoom"
+      person_id: "97568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stray Dog"
+      performer: "Casey"
+      person_id: "pbp-casey"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Annie; Pepper; Duffy; July; Tessie"
+      performer: "Jaidyn Young"
+      person_id: "51071"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie; Tessie; Duffy; July; Pepper"
+      performer: "Sadie Sink"
+      person_id: "97794"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Fred Inkley"
+      person_id: "36464"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Grace Farrell; Lily"
+      performer: "Desi Oakley"
+      person_id: "23164"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Rooster Hannigan"
+      performer: "David Rossetti"
+      person_id: "22216"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie"
+      performer: "Taylor Richardson"
+      person_id: "103143"
+      covers: null
+      start: null
+      end: null
+    - character: "Daddy Warbucks"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      covers: null
+      start: null
+      end: null
+    - character: "Daddy Warbucks"
+      performer: "Joel Hatch"
+      person_id: "56583"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Hannigan"
+      performer: "Jane Blass"
+      person_id: "52482"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Hannigan"
+      performer: "Liz McCartney"
+      person_id: "68135"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace Farrell"
+      performer: "Amanda Lea LaVergne"
+      person_id: "4186"
+      covers: null
+      start: null
+      end: null
+    - character: "Rooster Hannigan"
+      performer: "Jeremy Davis"
+      person_id: "54724"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily"
+      performer: "Ashley Blanchet"
+      person_id: "7469"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate"
+      performer: "Madi Rae DiPietro"
+      person_id: "71473"
+      covers: null
+      start: null
+      end: null
+    - character: "Molly"
+      performer: "Junah Jang"
+      person_id: "61372"
+      covers: null
+      start: null
+      end: null
+    - character: "Molly"
+      performer: "Tyrah Skye Odoms"
+      person_id: "106359"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy"
+      performer: "Casey"
+      person_id: "pbp-casey"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -278,6 +555,38 @@ people:
       role: "musical director"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "music"
+      role: "Music Director"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Conductor"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Joey Chancey"
+      person_id: "56649"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Todd Ellison"
+      person_id: "105223"
     - department: "direction"
       role: "choreographer"
       name: "Andy Blankenbuehler"
@@ -298,6 +607,30 @@ people:
       role: "fight director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Andy Blankenbuehler"
+      person_id: "4859"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Rachel Bress"
+      person_id: "90831"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Wes Grantom"
+      person_id: "109733"
     - department: "design"
       role: "make-up designer"
       name: "Ashley Ryan"
@@ -362,6 +695,78 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Becky Lasky"
+      person_id: "pbp-beckylasky"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Anna Lacivita"
+      person_id: "pbp-annalacivita"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Assistant Make-Up Designer"
+      name: "Elias Aguirre"
+      person_id: "29310"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -369,6 +774,42 @@ people:
     - role: "producer"
       name: "Daryl Roth"
       person_id: "21367"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "Roger Horchow"
+      person_id: "95395"
+    - role: "Producer"
+      name: "Sally Horchow"
+      person_id: "pbp-sallyhorchow"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Debbie Bisno"
+      person_id: "22628"
+    - role: "Producer"
+      name: "Stacey Mindich"
+      person_id: "100745"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Eva Price"
+      person_id: "32660"
+    - role: "Producer"
+      name: "Christina Papagjika"
+      person_id: "pbp-christinapapagjika"
   crew:
     - role: "production manager"
       name: "David Benken"
@@ -379,6 +820,30 @@ people:
     - role: "stage manager"
       name: "Rachel Wolff"
       person_id: "90886"
+    - role: "Stage Manager"
+      name: "Rachel Wolff"
+      person_id: "90886"
+    - role: "Assistant Stage Manager"
+      name: "Mary Kathryn Flynt"
+      person_id: "75948"
+    - role: "Production Stage Manager"
+      name: "Rachel Wolff"
+      person_id: "90886"
+    - role: "Stage Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "Stage Manager"
+      name: "Mary Kathryn Flynt"
+      person_id: "75948"
+    - role: "Stage Manager"
+      name: "Scott Rowen"
+      person_id: "99050"
+    - role: "Assistant Stage Manager"
+      name: "Scott Rowen"
+      person_id: "99050"
+    - role: "Assistant Stage Manager"
+      name: "Derric Nolte"
+      person_id: "23152"
   orchestra:
     - instrument: "bass"
       performer: "Dave Kuhn"
@@ -432,7 +897,131 @@ people:
       performer: "Trevor Neumann"
       person_id: "106146"
       chair: null
-  replacements: []
+    - instrument: "Piano/Keyboard"
+      performer: "Joey Chancey"
+      person_id: "56649"
+      chair: null
+    - instrument: "Bass"
+      performer: "David Kuhn"
+      person_id: "21939"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "Cello"
+      performer: "Diane Barere"
+      person_id: "23341"
+      chair: null
+    - instrument: "Drums"
+      performer: "Eric Poland"
+      person_id: "31226"
+      chair: null
+    - instrument: "Guitar/Banjo"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Keyboard 2/Accordion"
+      performer: "Maggie Torre"
+      person_id: "71657"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joe Nero"
+      person_id: "56446"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mark Patterson"
+      person_id: "74757"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Earl Gardner"
+      person_id: "26380"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sean Carney"
+      person_id: "99117"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anik Oulianine"
+      person_id: "5064"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jim Hynes"
+      person_id: "55495"
+      chair: null
+    - instrument: "Violin"
+      performer: "Justin Smith"
+      person_id: "61600"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sadie Sink"
+      person_id: "97794"
+      character: "Annie"
+    - role: "Replacement Performer"
+      name: "Gaby Bradbury"
+      person_id: "pbp-gabybradbury"
+      character: "Annie"
+    - role: "Replacement Performer"
+      name: "Skye Alyssa Friedman"
+      person_id: "pbp-skyealyssafriedman"
+      character: "Annie; Duffy; July; Pepper; Tessie"
+    - role: "Replacement Performer"
+      name: "Shina Ann Morris"
+      person_id: "99866"
+      character: "Connie Boylan; Sophie the Kettle; Star to Be"
+    - role: "Replacement Performer"
+      name: "Matt Wall"
+      person_id: "76639"
+      character: "Dog Catcher; Ickes; Judge Brandeis; Jimmy Johnson; Lt. Ward; Morganthau"
+    - role: "Replacement Performer"
+      name: "Brooklyn Shuck"
+      person_id: "13082"
+      character: "Duffy; July; Kate; Molly; Tessie; Molly"
+    - role: "Replacement Performer"
+      name: "Justin Patterson"
+      person_id: "61589"
+      character: "F.D.R.; Daddy Warbucks"
+    - role: "Replacement Performer"
+      name: "Sam Strasfeld"
+      person_id: "98211"
+      character: "Howe; Sound Effects Man"
+    - role: "Replacement Performer"
+      name: "Justin Greer"
+      person_id: "61569"
+      character: "Jimmy Johnson; Lt. Ward; Morganthau"
+    - role: "Replacement Performer"
+      name: "Mary Callanan"
+      person_id: "75645"
+      character: "Mrs. Pugh; Miss Hannigan"
+    - role: "Replacement Performer"
+      name: "Tessa Grady"
+      person_id: "pbp-tessagrady"
+      character: "Star to Be; Cecile; Ronnie Boylan; Lily"
+    - role: "Replacement Performer"
+      name: "Mikey"
+      person_id: "79659"
+      character: "Stray Dog; Sandy"
+    - role: "Replacement Performer"
+      name: "Alexandra Matteo"
+      person_id: "pbp-alexandramatteo"
+      character: "Swing; Grace Farrell; Lily"
+    - role: "Replacement Performer"
+      name: "Danette Holden"
+      person_id: "20841"
+      character: "Swing; Miss Hannigan"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-10-07"
@@ -796,11 +1385,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -826,7 +1412,7 @@ sources:
 
 # Annie
 
-*Revival musical · opened 08 November 2012 at the Palace Theatre (Broadway), New York*
+*Revival musical · opened 08 November 2012 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -837,12 +1423,13 @@ Annie is a musical with music by Charles Strouse, lyrics by Martin Charnin, and 
 | Field | Value |
 | --- | --- |
 | Opened | 2012-11-08 |
-| Previewed from | — |
+| Previewed from | 2012-10-03 |
+| Previews | 38 |
 | Closed | 2014-01-05 |
-| Performances | unknown |
+| Performances | 487 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -853,12 +1440,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Annette; Bonnie Boylan | Sarah Solie |
 | Annie | Lilla Crawford |
 | Apple Seller | Jane Blass |
+| Apple Seller; Mrs. Greer; Perkins | Jane Blass |
 | Assistant Dog Catcher | Ryan VanDenBoom |
+| Asst. Dog Catcher | Ryan VanDenBoom |
 | Bonnie Boylan | Sarah Solie |
+| Bundles; Bert Healy; Hull; Eddie | Jeremy Davis |
+| Cecile; Star to Be; Ronnie Boylan | Ashley Blanchet |
 | Connie Boylan | Amanda Lea LaVergne |
+| Connie Boylan; Sophie the Kettle | Amanda Lea LaVergne |
+| Daddy Warbucks | Anthony Warlow |
+| Dog Catcher; Ickes; Judge Brandeis | Gavin Lodge |
 | Drake | Joel Hatch |
+| Drake; Fred McCracken | Joel Hatch |
 | Duffy | Taylor Richardson |
 | Duffy | Jaidyn Young |
 | Duffy | Sadie Sink |
@@ -869,8 +1465,10 @@ No pre-Broadway engagement recorded.
 | Judge Brandeis | Gavin Lodge |
 | July | Madi Rae DiPietro |
 | Kate | Tyrah Skye Odoms |
+| Lily | J Elaine Marcos |
 | Lily St. Regis | J Elaine Marcos |
 | Lt. Ward | Dennis Stowe |
+| Lt. Ward; Jimmy Johnson; Morganthau | Dennis Stowe |
 | Miss Hannigan | Katie Finneran |
 | Molly | Emily Rosenfeld |
 | Mrs. Pugh | Liz McCartney |
@@ -882,20 +1480,78 @@ No pre-Broadway engagement recorded.
 | Ronnie Boylan | Ashley Blanchet |
 | Rooster Hannigan | Clarke Thorell |
 | Sandy | "i" Sunny |
+| Sandy | Sunny |
+| Sound Effects Man; Howe | Keven Quillon |
 | Stray Dog | "i" Casey |
 | Stray Dog | Mikey |
+| Stray Dog | Casey |
 | Tessie | Junah Jang |
+| Unnamed role | Taylor Richardson |
+| Unnamed role | Tyrah Skye Odoms |
+| Unnamed role | Brooklyn Shuck |
+| Unnamed role | Faith Prince |
+| Unnamed role | Amaya Braganza |
+| Unnamed role | Jenni Barber |
+| Unnamed role | Kirsten Wyatt |
+| Unnamed role | Ron Raines |
+| Unnamed role | Sadie Sink |
+| Unnamed role | Gaby Bradbury |
+| Unnamed role | Jane Lynch |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie | Taylor Richardson | Understudy/Swing |
+| Annie; Pepper; Duffy; July; Tessie | Jaidyn Young | Understudy/Swing |
+| Annie; Tessie; Duffy; July; Pepper | Sadie Sink | Understudy/Swing |
+| Daddy Warbucks | Joel Hatch | Understudy/Swing |
+| Daddy Warbucks | Merwin Foard | Understudy/Swing |
+| Grace Farrell | Amanda Lea LaVergne | Understudy/Swing |
+| Kate | Madi Rae DiPietro | Understudy/Swing |
+| Lily | Ashley Blanchet | Understudy/Swing |
+| Miss Hannigan | Jane Blass | Understudy/Swing |
+| Miss Hannigan | Liz McCartney | Understudy/Swing |
+| Molly | Tyrah Skye Odoms | Understudy/Swing |
+| Molly | Junah Jang | Understudy/Swing |
+| Rooster Hannigan | Jeremy Davis | Understudy/Swing |
+| Sandy | Casey | Understudy/Swing |
+| Swing | Fred Inkley | Understudy/Swing |
+| Swing; Grace Farrell; Lily | Desi Oakley | Understudy/Swing |
+| Swing; Rooster Hannigan | David Rossetti | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie | Sadie Sink | Replacement Performer |
+| Annie | Gaby Bradbury | Replacement Performer |
+| Annie; Duffy; July; Pepper; Tessie | Skye Alyssa Friedman | Replacement Performer |
+| Connie Boylan; Sophie the Kettle; Star to Be | Shina Ann Morris | Replacement Performer |
+| Dog Catcher; Ickes; Judge Brandeis; Jimmy Johnson; Lt. Ward; Morganthau | Matt Wall | Replacement Performer |
+| Duffy; July; Kate; Molly; Tessie; Molly | Brooklyn Shuck | Replacement Performer |
+| F.D.R.; Daddy Warbucks | Justin Patterson | Replacement Performer |
+| Howe; Sound Effects Man | Sam Strasfeld | Replacement Performer |
+| Jimmy Johnson; Lt. Ward; Morganthau | Justin Greer | Replacement Performer |
+| Mrs. Pugh; Miss Hannigan | Mary Callanan | Replacement Performer |
+| Star to Be; Cecile; Ronnie Boylan; Lily | Tessa Grady | Replacement Performer |
+| Stray Dog; Sandy | Mikey | Replacement Performer |
+| Swing; Grace Farrell; Lily | Alexandra Matteo | Replacement Performer |
+| Swing; Miss Hannigan | Danette Holden | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Alex Lacamoire, Doug Besterman |
+| Associate Conductor | Joey Chancey |
+| Conductor | Todd Ellison |
+| Dance Music Arrangements | Alex Lacamoire |
+| Music Director | Todd Ellison |
+| Orchestrations | Michael Starobin |
+| Vocal Arrangements | Todd Ellison |
 | composer | Charles Strouse |
 | dance music arranger | Alex Lacamoire |
 | lyricist | Martin Charnin |
@@ -906,6 +1562,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Rachel Bress |
+| Associate Director | Mark Schneider, Wes Grantom |
+| Choreographer | Andy Blankenbuehler |
+| Director | James Lapine |
+| Fight Director | Rick Sordelet |
 | associate choreographer | Rachel Bress |
 | associate director | Mark Schneider |
 | choreographer | Andy Blankenbuehler |
@@ -916,6 +1577,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Anna Lacivita, Becky Lasky |
+| Assistant Lighting Designer | Carolyn Wong |
+| Assistant Make-Up Designer | Elias Aguirre |
+| Assistant Scenic Designer | Amanda Stephens |
+| Associate Costume Designer | Tricia Barsamian |
+| Associate Lighting Designer | Michael Jones |
+| Associate Projection Designer | Daniel Brodie, Michael Clark |
+| Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Designer | Cody Spencer |
+| Costume Design | Susan Hilferty |
+| Hair Design | Tom Watson |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Ashley Ryan |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | David Korins |
+| Sound Design | Brian Ronan |
 | assistant costume designer | Rebecca Lasky |
 | assistant lighting designer | Carolyn Wong |
 | assistant make-up designer | Eli Aguirre |
@@ -937,6 +1614,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Mike McLinden |
+| Associate Company Manager | Roseanna Sharrow |
+| Casting | Patrick Goodwin, Telsey + Company |
+| Company Manager | Heidi Neven |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Marketing | bdb+marketing |
+| Press Representative | Adrian Bryan Brown, Christine Olver, Emily Meagher, Jim Byk, Michelle Farabaugh |
+| Producer | Arielle Tepper, Christina Papagjika, Daryl Roth, Debbie Bisno, Eva Price, James M Nederlander, Jane Bergère, Roger Berlind, Roger Horchow, Roy Furman, Sally Horchow, Stacey Mindich |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate company manager | Roseanna M Sharrow |
 | casting | Patrick Goodwin C.S.A. |
@@ -951,6 +1638,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Derric Nolte, Mary Kathryn Flynt, Scott Rowen |
+| Production Stage Manager | Rachel Wolff |
+| Stage Manager | Charles Underhill, Mary Kathryn Flynt, Rachel Wolff, Scott Rowen |
 | assistant stage manager | Derric Nolte |
 | production manager | David Benken |
 | stage manager | Rachel Wolff |
@@ -959,6 +1649,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | David Kuhn |
+| Bass Trombone | Jeffrey Nelson |
+| Cello | Anik Oulianine, Diane Barere |
+| Drums | Eric Poland |
+| Guitar/Banjo | Scott Kuney |
+| Keyboard 2/Accordion | Maggie Torre |
+| Keyboard Programmer | Randy Cohen |
+| Lead Trumpet | Trevor Neumann |
+| Percussion | Joe Nero |
+| Piano/Keyboard | Joey Chancey |
+| Trombone | Mark Patterson |
+| Trumpet | Earl Gardner, Jim Hynes, Scott Wendholt |
+| Violin | Justin Smith, Sean Carney |
 | bass | Dave Kuhn |
 | bass trombone | Jeff Nelson |
 | cello | Diane Barere |
@@ -977,6 +1680,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | Bill Berloni |
+| Based on the comic strip "Little Orphan Annie" by | Harold Gray |
+| Book | Thomas Meehan |
+| Dance Captain | David Rossetti |
+| Fight Captain | David Rossetti |
+| General Management | 101 Productions, Ltd. |
+| Lyrics | Martin Charnin |
+| Music | Charles Strouse |
+| Music Coordinator | Patrick Vaccariello |
+| Music Copying | Emily Grishman Music Preparation |
+| Originally Produced by | The Goodspeed Opera House |
+| Production Management | David Benken, Rose Palombo |
+| Production Photographer | Joan Marcus |
+| Production Supervisor | Peter Lawrence |
+| Reed 1 | Dave Noland, Steven Kenyon |
+| Reed 2 | David Young |
+| Reed 3 | Dave Noland, Kenneth Dybisz |
+| Reed 4 | Ronald Jannelli |
+| Sponsorship | Rose Polidoro |
+| Vocal Coach | Deborah Hecht |
 | animal trainer | William Berloni |
 | bookwriter | Thomas Meehan |
 | dance captain | David Rossetti |
@@ -1039,12 +1762,8 @@ Warbucks …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

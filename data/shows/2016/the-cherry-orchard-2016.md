@@ -13,8 +13,8 @@ dates:
   opening: "2016-10-16"
   closing: "2016-12-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 35
+  performances: 57
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -156,10 +156,84 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lyubov Ranevskaya"
+      performer: "Diane Lane"
+      person_id: "23392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simeonov-Pischik"
+      performer: "Chuck Cooper"
+      person_id: "18209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotta Ivanovna"
+      performer: "Tina Benko"
+      person_id: "105120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passerby"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Simeonov-Pischik; Gaev"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "Lyubov Ranevskaya; Charlotta Ivanovna"
+      performer: "Lise Bruneau"
+      person_id: "68073"
+      covers: null
+      start: null
+      end: null
+    - character: "Anya; Varya; Dunyasha"
+      performer: "Jacqueline Jarrold"
+      person_id: "50965"
+      covers: null
+      start: null
+      end: null
+    - character: "Lopakhin"
+      performer: "Maurice Jones"
+      person_id: "77172"
+      covers: null
+      start: null
+      end: null
+    - character: "Firs"
+      performer: "Philip Kerr"
+      person_id: "89758"
+      covers: null
+      start: null
+      end: null
+    - character: "Yepikhodov; Passerby"
+      performer: "Ian Lassiter"
+      person_id: "47931"
+      covers: null
+      start: null
+      end: null
+    - character: "Trofimov; Yasha; Station Master"
+      performer: "Carl Hendrick Louis"
+      person_id: "14297"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Bryan Hernandez-Luch"
+      person_id: "pbp-bryanhernandezluch"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -176,6 +250,38 @@ people:
       role: "producer (artistic director/ceo, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Simon Godwin"
+      person_id: "100282"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Dina Vovsi"
+      person_id: "pbp-dinavovsi"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Adams Associate Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Director of Marketing & Audience Development, Roundabout Theatre Company"
+      name: "Robert Sweibel"
+      person_id: "pbp-robertsweibel"
+    - department: "direction"
+      role: "Artistic Director/CEO, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "sound designer"
       name: "Christopher Cronin"
@@ -192,6 +298,50 @@ people:
       role: "set designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Makeup Designer"
+      name: "Robert Amodeo"
+      person_id: "93692"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Kevin Heard"
+      person_id: "pbp-kevinheard"
+    - department: "design"
+      role: "Associate Wig Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -212,7 +362,28 @@ people:
     - role: "stage manager"
       name: "Morgan R Holbrook"
       person_id: "81807"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Stage Manager"
+      name: "Morgan R Holbrook"
+      person_id: "81807"
+    - role: "Production Props"
+      name: "Christine Goldman Bagwell"
+      person_id: "17924"
+  orchestra:
+    - instrument: "Violin"
+      performer: "Bryan Hernandez-Luch"
+      person_id: "pbp-bryanhernandezluch"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Liam Burke"
+      person_id: "67104"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Chihiro Shibayama"
+      person_id: "pbp-chihiroshibayama"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -302,11 +473,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -343,8 +511,9 @@ The play revolves around an aristocratic Russian landowner who returns to her fa
 | --- | --- |
 | Opened | 2016-10-16 |
 | Previewed from | 2016-09-15 |
+| Previews | 35 |
 | Closed | 2016-12-04 |
-| Performances | unknown |
+| Performances | 57 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -360,6 +529,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anya | Tavi Gevinson |
 | Charlotta | Tina Benko |
+| Charlotta Ivanovna | Tina Benko |
 | Dunyasha | Susannah Flood |
 | Ensemble | Carl Hendrick Louis |
 | Ensemble | Ian Lassiter |
@@ -368,9 +538,12 @@ No pre-Broadway engagement recorded.
 | Firs | Joel Grey |
 | Gaev | John Glover |
 | Lopakhin | Harold Perrineau |
+| Lyubov Ranevskaya | Diane Lane |
 | Passer-by | Peter Bradbury |
+| Passerby | Peter Bradbury |
 | Pischik | Chuck Cooper |
 | Ranevskaya | Diane Lane |
+| Simeonov-Pischik | Chuck Cooper |
 | Station Master | Philip Kerr |
 | Trofimov | Kyle Beltran |
 | Varya | Celia Keenan Bolger |
@@ -381,16 +554,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anya; Varya; Dunyasha | Jacqueline Jarrold | Understudy/Swing |
+| Firs | Philip Kerr | Understudy/Swing |
+| Lopakhin | Maurice Jones | Understudy/Swing |
+| Lyubov Ranevskaya; Charlotta Ivanovna | Lise Bruneau | Understudy/Swing |
+| Simeonov-Pischik; Gaev | Peter Bradbury | Understudy/Swing |
+| Trofimov; Yasha; Station Master | Carl Hendrick Louis | Understudy/Swing |
+| Yepikhodov; Passerby | Ian Lassiter | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Conductor | Bryan Hernandez-Luch |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Artistic Director/CEO, Roundabout Theatre Company | Todd Haimes |
+| Assistant Director | Dina Vovsi |
+| Director | Simon Godwin |
+| Director of Development, Roundabout Theatre Company | Lynne Gugenheim Gregory |
+| Director of Marketing & Audience Development, Roundabout Theatre Company | Robert Sweibel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
 | director | Simon Godwin |
 | fight director | Thomas Schall |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
@@ -400,6 +595,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Lauren Alvarez |
+| Assistant Sound Designer | Kevin Heard |
+| Associate Costume Designer | Heather Lockard |
+| Associate Lighting Designer | Aaron Porter |
+| Associate Set Designer | Orit Jacoby Carroll |
+| Associate Wig Designer | Giovanna Calabretta |
+| Costume Design | Michael Krass |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Donald Holder |
+| Makeup Designer | Robert Amodeo |
+| Sound Design | Christopher Cronin |
 | costume designer | Michael Krass |
 | lighting designer | Donald Holder |
 | set designer | Scott Pask |
@@ -409,6 +615,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Jim Carnahan |
+| Company Manager | Lee Poulin |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | company manager | Lee Poulin |
 | general manager | Denise Cooper |
 | producer | Roundabout Theatre Company |
@@ -419,18 +631,37 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Props | Christine Goldman Bagwell |
+| Production Stage Manager | Jill Cordle |
+| Stage Manager | Morgan R Holbrook |
 | production props | Christine Goldman Bagwell |
 | production stage manager | Jill Cordle |
 | stage manager | Morgan R Holbrook |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Clarinet | Liam Burke |
+| Percussion | Chihiro Shibayama |
+| Violin | Bryan Hernandez-Luch |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Stephen Karam |
+| Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
+| Fight Consultant | Thomas Schall |
+| Literal Translation | Allison Horsley |
+| Magic Consultant | Paul Kieve |
+| Movement | Jonathan Goddard |
+| Music Coordinator | John Miller |
+| Original Music | Nico Muhly |
+| Playwright | Anton Chekhov |
+| Production Management | Aurora Productions |
+| Set Design | Scott Pask |
+| Vocal Coach | Kate Wilson |
 | adaptor | Stephen Karam |
 | magic consultant | Paul Kieve |
 | movement | Jonathan Goddard |
@@ -475,13 +706,9 @@ At the end of August, Ranevskaya's party is held. Musicians play while the famil
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -13,8 +13,8 @@ dates:
   opening: "2014-09-28"
   closing: "2015-02-22"
 counts:
-  previews: null
-  performances: 0
+  previews: 39
+  performances: 169
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -184,7 +184,105 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Alice"
+      performer: "Rose Byrne"
+      person_id: "96069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anna Chlumsky"
+      person_id: "5519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga"
+      performer: "Elizabeth Ashley"
+      person_id: "29488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Essie"
+      performer: "Annaleigh Ashford"
+      person_id: "5763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. DePinna"
+      performer: "Patrick Kerr"
+      person_id: "87209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Thomas"
+      person_id: "93194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed"
+      performer: "Will Brill"
+      person_id: "109928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rheba"
+      performer: "Crystal Dickinson"
+      person_id: "pbp-crystaldickinson"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Paul Sycamore; Mr. DePinna"
+      performer: "Nick Corley"
+      person_id: "84657"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice; Essie; Rheba"
+      performer: "Barrett Doss"
+      person_id: "8489"
+      covers: null
+      start: null
+      end: null
+    - character: "Donald; Boris Kolenkhov"
+      performer: "Austin Durant"
+      person_id: "7781"
+      covers: null
+      start: null
+      end: null
+    - character: "1st, 2nd and 3rd G-Men; Henderson"
+      performer: "Ned Noyes"
+      person_id: "84058"
+      covers: null
+      start: null
+      end: null
+    - character: "Penelope Sycamore; Gay Wellington; Mrs. Kirby; Olga; Rheba"
+      performer: "Pippa Pearthree"
+      person_id: "90233"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed; Tony Kirby"
+      performer: "Joe Tapper"
+      person_id: "56523"
+      covers: null
+      start: null
+      end: null
+    - character: "Martin Vanderhof; Mr. Kirby"
+      performer: "Charles Turner"
+      person_id: "17067"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -204,6 +302,30 @@ people:
       role: "producer (artistic director, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Lee Kasper"
+      person_id: "pbp-leekasper"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "lighting design"
       name: "Donald Holder"
@@ -220,6 +342,50 @@ people:
       role: "haor and wig design"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jessica Ford"
+      person_id: "55161"
   producers:
     - role: "producer"
       name: "Richard Winkler"
@@ -233,7 +399,85 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Dominion Pictures"
+      person_id: "pbp-dominionpictures"
+    - role: "Producer"
+      name: "Jay and Cindy Gutterman"
+      person_id: "pbp-jayandcindygutterman"
+    - role: "Producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
+      name: "Rob Hinderliter"
+      person_id: "pbp-robhinderliter"
+    - role: "Producer"
+      name: "Dominick LaRuffa, Jr."
+      person_id: "pbp-dominicklaruffajr"
+    - role: "Producer"
+      name: "Larry Magid"
+      person_id: "pbp-larrymagid"
+    - role: "Producer"
+      name: "Gabrielle Palitz"
+      person_id: "pbp-gabriellepalitz"
+    - role: "Producer"
+      name: "Louis G. Spisto"
+      person_id: "pbp-louisgspisto"
+    - role: "Producer"
+      name: "Jim Kierstead"
+      person_id: "pbp-jimkierstead"
+    - role: "Producer"
+      name: "SunnySpot Productions"
+      person_id: "pbp-sunnyspotproductions"
+    - role: "Producer"
+      name: "VenuWorks Theatricals"
+      person_id: "pbp-venuworkstheatricals"
+    - role: "Producer"
+      name: "Jessica Genick"
+      person_id: "pbp-jessicagenick"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Associate Producer"
+      name: "Michael Crea"
+      person_id: "78554"
+    - role: "Associate Producer"
+      name: "Steven Strauss"
+      person_id: "101716"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Jennifer Rae Moore"
+      person_id: "54587"
+    - role: "Stage Manager"
+      name: "Martha Donaldson"
+      person_id: "75062"
+    - role: "Production Stage Manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
   orchestra: []
   replacements: []
 box_office:
@@ -469,12 +713,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -514,8 +755,9 @@ The play is popular among theater programs of high school institutions, and has 
 | --- | --- |
 | Opened | 2014-09-28 |
 | Previewed from | 2014-08-26 |
+| Previews | 39 |
 | Closed | 2015-02-22 |
-| Performances | unknown |
+| Performances | 169 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
@@ -529,10 +771,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alice | Rose Byrne |
 | Alice Sycamore | Rose Byrne |
 | Boris Kolenkhov | Reg Rogers |
 | Donald | Marc Damon Johnson |
+| Ed | Will Brill |
 | Ed Carmichael | Will Brill |
+| Essie | Annaleigh Ashford |
 | Essie Carmichael | Annaleigh Ashford |
 | G-Man | Joe Tapper |
 | G-Man | Austin Durant |
@@ -541,22 +786,39 @@ No pre-Broadway engagement recorded.
 | Henderson | Karl Kenzler |
 | Martin Vanderhof | James Earl Jones |
 | Mr. De Pinna | Patrick Kerr |
+| Mr. DePinna | Patrick Kerr |
 | Mr. Kirby | Byron Jennings |
 | Mrs. Kirby | Johanna Day |
+| Olga | Elizabeth Ashley |
 | Paul Sycamore | Mark Linn Baker |
 | Penelope Sycamore | Kristine Nielsen |
 | Performer | Ned Noyes |
 | Performer | Barrett Doss |
 | Performer | Pippa Pearthree |
 | Rheba | Crystal A Dickinson |
+| Rheba | Crystal Dickinson |
 | The Grand Duchess Olga | Elizabeth Ashley |
 | Tony Kirby | Fran Kranz |
+| Unnamed role | Anna Chlumsky |
+| Unnamed role | Richard Thomas |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st, 2nd and 3rd G-Men; Henderson | Ned Noyes | Understudy/Swing |
+| Alice; Essie; Rheba | Barrett Doss | Understudy/Swing |
+| Donald; Boris Kolenkhov | Austin Durant | Understudy/Swing |
+| Ed; Tony Kirby | Joe Tapper | Understudy/Swing |
+| Martin Vanderhof; Mr. Kirby | Charles Turner | Understudy/Swing |
+| Paul Sycamore; Mr. DePinna | Nick Corley | Understudy/Swing |
+| Penelope Sycamore; Gay Wellington; Mrs. Kirby; Olga; Rheba | Pippa Pearthree | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -566,6 +828,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Lee Kasper |
+| Director | Scott Ellis |
+| Fight Director | Thomas Schall |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Managing Director | Harold Wolpert |
 | director | Scott Ellis |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -575,6 +843,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jessica Ford |
+| Assistant Scenic Designer | TJ Greenway |
+| Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Designer | Carolyn Wong |
+| Associate Scenic Designer | Richard Jaris |
+| Associate Sound Designer | Jason Strangfeld |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Donald Holder |
+| Scenic Design | David Rockwell |
+| Sound Design | Jon Weston |
 | costume design | Jane Greenwood |
 | haor and wig design | Tom Watson |
 | lighting design | Donald Holder |
@@ -584,6 +863,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Katie Titley |
+| Associate Producer | Michael Crea, Steven Strauss |
+| Casting | Jim Carnahan |
+| Company Manager | Bruce Klinger |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing | Broadway's+Best+Shows |
+| Marketing and Promotions | Jeffrey Richards Associates |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
+| Producer | Caiola Productions, Daryl Roth, Dominick LaRuffa, Jr., Dominion Pictures, Gabrielle Palitz, JAM Theatricals, Jane Bergère, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Jessica Genick, Jim Kierstead, Larry Magid, Louis G. Spisto, Rebecca Gold, Richard Winkler, Rob Hinderliter, SunnySpot Productions, Terry Schnuck, VenuWorks Theatricals, Will Trice |
+| Roundabout General Manager | Sydney Beers |
 | associate producer | Steven Strauss |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -593,7 +884,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Jennifer Rae Moore, Lori M Doyle |
+| Stage Manager | Martha Donaldson |
 
 ## Orchestra
 
@@ -603,6 +897,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | Lydia DesRoche |
+| Dance Consultant | Nathan Peck |
+| Dialect Coach | Kate Wilson |
+| Digital & Interactive | Serino Coyne |
+| Original Music | Jason Robert Brown |
+| Playwright | George S Kaufman, Moss Hart |
+| Produced by Special Arrangement with | Roundabout Theatre Company |
+| Production Photographer | Joan Marcus |
+| Rose Byrne is appearing with the support of | Actors' Equity Association |
+| Special Effects Design Consultant | Jeremy Chernick |
+| Technical Supervisor | Hudson Theatrical Associates |
 | original music | Jason Robert Brown |
 | playwright | George S Kaufman |
 | set design | David Rockwell |
@@ -658,13 +963,9 @@ To break the tension, Penny suggests they play a free association game and instr
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

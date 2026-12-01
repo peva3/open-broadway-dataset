@@ -13,8 +13,8 @@ dates:
   opening: "2014-04-23"
   closing: "2014-06-29"
 counts:
-  previews: null
-  performances: 0
+  previews: 24
+  performances: 79
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -93,7 +93,72 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Charlotte"
+      performer: "Reed Birney"
+      person_id: "91940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terry"
+      performer: "John Cullum"
+      person_id: "57195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie"
+      performer: "Tom McGowan"
+      person_id: "105508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Judge/Amy"
+      performer: "Larry Pine"
+      person_id: "64772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria"
+      performer: "Nick Westrate"
+      person_id: "84725"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jonathon/Miranda; Gloria"
+      performer: "Nick Bailey"
+      person_id: "pbp-nickbailey"
+      covers: null
+      start: null
+      end: null
+    - character: "George/Valentina; Charlotte"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "Rita; Eleanor"
+      performer: "Judith Lightfoot Clarke"
+      person_id: "pbp-judithlightfootclarke"
+      covers: null
+      start: null
+      end: null
+    - character: "Terry; The Judge/Amy"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
+    - character: "Bessie"
+      performer: "John Treacy Egan"
+      person_id: "58692"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -113,6 +178,38 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David Nathan Perlow"
+      person_id: "22094"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
     - department: "design"
       role: "hair designer"
       name: "Jason Hayes"
@@ -129,6 +226,58 @@ people:
       role: "scenic designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rita Ryack"
+      person_id: "93540"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair, Wig & Make-up Design"
+      name: "Jason Hayes"
+      person_id: "53128"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Assistant Hair, Wig & Make-up Designer"
+      name: "Davion Edwards"
+      person_id: "pbp-davionedwards"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -145,7 +294,34 @@ people:
     - role: "producer (by special arrangement with)"
       name: "The Shubert Organization"
       person_id: "103908"
-  crew: []
+    - role: "MTC Artistic Line Producer"
+      name: "Lisa McNulty"
+      person_id: "68030"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "MTC Artistic Producer"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+  crew:
+    - role: "MTC Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "MTC Associate Production Manager"
+      name: "Bethany Weinstein Stewert"
+      person_id: "pbp-bethanyweinsteinstewert"
+    - role: "MTC Assistant Production Manager"
+      name: "Steven Dalton"
+      person_id: "pbp-stevendalton"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Kathryn L McKee"
+      person_id: "62646"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -309,11 +485,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -351,8 +524,9 @@ Casa Valentina is a 2014 American play written by Harvey Fierstein which premier
 | --- | --- |
 | Opened | 2014-04-23 |
 | Previewed from | 2014-04-01 |
+| Previews | 24 |
 | Closed | 2014-06-29 |
-| Performances | unknown |
+| Performances | 79 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -367,20 +541,35 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Albert/Bessie | Tom McGowan |
+| Bessie | Tom McGowan |
+| Charlotte | Reed Birney |
 | Eleanor | Lisa Emery |
 | George/Valentina | Patrick Page |
+| Gloria | Nick Westrate |
 | Isadore/Charlotte | Reed Birney |
 | Jonathon/Miranda | Gabriel Ebert |
 | Judge/Amy | Larry Pine |
 | Michael/Gloria | Nick Westrate |
 | Rita | Mare Winningham |
 | Terrence/Terry | John Cullum |
+| Terry | John Cullum |
+| The Judge/Amy | Larry Pine |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bessie | John Treacy Egan | Understudy/Swing |
+| George/Valentina; Charlotte | Peter Bradbury | Understudy/Swing |
+| Jonathon/Miranda; Gloria | Nick Bailey | Understudy/Swing |
+| Rita; Eleanor | Judith Lightfoot Clarke | Understudy/Swing |
+| Terry; The Judge/Amy | Jack Davidson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -392,6 +581,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | David Nathan Perlow |
+| Director | Joe Mantello |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | director | Joe Mantello |
 | fight director | Thomas Schall |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
@@ -400,6 +597,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair, Wig & Make-up Designer | Davion Edwards |
+| Assistant Lighting Designer | Kirk Fitzgerald |
+| Assistant Scenic Designer | Jeffrey Hinchee, Jerome Martin, Lauren Alvarez |
+| Assistant Sound Designer | Justin Stasiw |
+| Associate Costume Designer | Richard Schurkamp |
+| Associate Scenic Designer | Orit Jacoby Carroll |
+| Costume Design | Rita Ryack |
+| Hair, Wig & Make-up Design | Jason Hayes |
+| Lighting Design | Justin Townsend |
+| Original Music & Sound Design | Fitz Patton |
+| Scenic Design | Scott Pask |
 | costume designer | Rita Ryack |
 | hair designer | Jason Hayes |
 | lighting designer | Justin Townsend |
@@ -409,6 +617,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Telsey + Company |
+| Advertising | SpotCo |
+| Casting | Caparelliotis Casting |
+| Company Manager | Erin Moeller |
+| General Press Representative | Aperture Public Relations |
+| MTC Artistic Line Producer | Lisa McNulty |
+| MTC Artistic Producer | Mandy Greenfield |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
+| Producer | Manhattan+Theatre+Club |
 | general manager | Florie Seery |
 | general press representative | Boneau  Bryan Brown |
 | producer | Manhattan+Theatre+Club |
@@ -418,7 +638,13 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| MTC Assistant Production Manager | Steven Dalton |
+| MTC Associate Production Manager | Bethany Weinstein Stewert |
+| MTC Production Manager | Joshua Helman |
+| Production Stage Manager | William Joseph Barnes |
+| Stage Manager | Kathryn L McKee |
 
 ## Orchestra
 
@@ -431,6 +657,13 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Consultant | Christopher Gattelli |
+| Fight Direction | Thomas Schall |
+| Inspired by the book <i>Casa Susanna</i> by | Michel Hurst, Robert Swope |
+| Playwright | Harvey Fierstein |
+| Produced by special arrangement with | Colin Callender, Frederick Zollo, Robert Cole, The Shubert Organization |
+| Producing Fund Partner | Andrew Martin Weber |
+| Website Design | AKA |
 | playwright | Harvey Fierstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -474,12 +707,8 @@ Casa Valentina is a small hotel in the resort area of the Catskill Mountains in 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

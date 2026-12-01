@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-11-19"
   opening: "1976-11-23"
   closing: "1976-12-12"
 counts:
-  previews: null
+  previews: 4
   performances: 24
   intermissions: 0
 runtime_minutes: null
@@ -108,8 +108,16 @@ people:
       role: "composer (incidental music)"
       name: "Charles Gross"
       person_id: "16376"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Charles Gross"
+      person_id: "16376"
     - department: "direction"
       role: "director"
+      name: "Edwin Sherin"
+      person_id: "28576"
+    - department: "direction"
+      role: "Director"
       name: "Edwin Sherin"
       person_id: "28576"
     - department: "design"
@@ -132,6 +140,30 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Design"
+      name: "Grayson Wideman"
+      person_id: "41860"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -142,11 +174,23 @@ people:
     - role: "producer (in association with)"
       name: "Max W Jacobs"
       person_id: "77429"
+    - role: "Producer"
+      name: "Gloria Hope Sher"
+      person_id: "41080"
+    - role: "Original Producer"
+      name: "The Studio Arena Theatre"
+      person_id: "pbp-thestudioarenatheatre"
   crew:
     - role: "production stage manager"
       name: "Henry Banister"
       person_id: "46002"
     - role: "assistant stage manager"
+      name: "K Anna Moore"
+      person_id: "61641"
+    - role: "Stage Manager"
+      name: "Henry Banister"
+      person_id: "46002"
+    - role: "Assistant Stage Manager"
       name: "K Anna Moore"
       person_id: "61641"
   orchestra: []
@@ -184,7 +228,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -211,7 +254,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1976-11-23 |
-| Previewed from | — |
+| Previewed from | 1976-11-19 |
+| Previews | 4 |
 | Closed | 1976-12-12 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -244,22 +288,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Charles Gross |
 | composer (incidental music) | Charles Gross |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin Sherin |
 | director | Edwin Sherin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Ted Azar |
+| Lighting Design | Marc B Weiss |
+| Make-Up Design | Ted Azar |
+| Scenic Design | William Ritman |
+| Sound Design | Grayson Wideman |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Marc B Weiss |
 | make-up designer | Ted Azar |
@@ -270,6 +326,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Norman Weiner |
+| General Manager | C Edwin Knill |
+| General Press Representative | Seymour Krawitz |
+| Original Producer | The Studio Arena Theatre |
+| Producer | Gloria Hope Sher |
 | advertising | Norman Weiner |
 | general manager | C Edwin Knill |
 | general press representative | Seymour Krawitz |
@@ -281,6 +342,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | K Anna Moore |
+| Stage Manager | Henry Banister |
 | assistant stage manager | K Anna Moore |
 | production stage manager | Henry Banister |
 
@@ -292,6 +355,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Max W Jacobs, Neal Du Brock |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -313,7 +378,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

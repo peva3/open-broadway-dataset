@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-12-26"
-  closing: null
+  closing: "1928-02-01"
 counts:
   previews: null
   performances: 48
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Mansfield Theatre"
+    - name: "Greenwich Village Theatre"
       city: "New York"
       start: "1927-12-26"
-      end: null
+      end: "1928-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Frank Robards"
+      performer: "Thomas J Carrigan"
+      person_id: "104548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Belle Green"
+      person_id: "9078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stefan Oronoff"
+      performer: "Warren McCullom"
+      person_id: "109530"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +164,15 @@ people:
       role: "director (staging)"
       name: "Edwin R Wolfe"
       person_id: "28566"
+    - department: "direction"
+      role: "Staging"
+      name: "Edwin R Wolfe"
+      person_id: "28566"
   producers:
     - role: "producer"
+      name: "George H Brennan"
+      person_id: "38832"
+    - role: "Producer"
       name: "George H Brennan"
       person_id: "38832"
   crew: []
@@ -183,7 +211,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -205,7 +232,7 @@ sources:
 
 # Mongolia
 
-*Original play · opened 26 December 1927 at the Mansfield Theatre, New York*
+*Original play · opened 26 December 1927 at the Greenwich Village Theatre, New York*
 
 ## Run
 
@@ -213,12 +240,13 @@ sources:
 | --- | --- |
 | Opened | 1927-12-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-02-01 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Greenwich Village Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -233,14 +261,17 @@ No pre-Broadway engagement recorded.
 | Colonel Domsky | Burr Caruth |
 | Dr. Oliver Shaw, D.D., M.D. | Fred House |
 | Frank Robards | Thomas Carrigan |
+| Frank Robards | Thomas J Carrigan |
 | General Alexieff Oronoff | Frederic Burt |
 | Ivan Koronsky | W J Paul |
 | Lilly Boggs | Belle Greene |
 | Major Mulay Pasha | Boyd Agin |
 | Marion Robards | Mildred Florence |
 | Mrs. Kate Haverstraw | Kate McComb |
+| Performer | Belle Green |
 | Prissy Mullins | Phyllis Harding |
 | Stefan Oronoff | Warren McCollum |
+| Stefan Oronoff | Warren McCullom |
 | The Living Buddha | Joseph Lawrence |
 | Vassili | Jerome Jordan |
 
@@ -250,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edwin R Wolfe |
 | director (staging) | Edwin R Wolfe |
 
 ## Design
@@ -268,6 +304,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George H Brennan |
 | producer | George H Brennan |
 
 ## Stage Crew
@@ -282,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Conrad Westervelt |
 | playwright | Conrad Westervelt |
 
 ## Box Office
@@ -302,7 +340,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

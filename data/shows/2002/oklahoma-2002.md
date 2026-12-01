@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-02-23"
   opening: "2002-03-21"
   closing: "2003-02-23"
 counts:
-  previews: null
+  previews: 25
   performances: 388
   intermissions: 1
 runtime_minutes: null
@@ -311,7 +311,165 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Stephen R Buntrock"
+      person_id: "101377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amy Bodnar"
+      person_id: "4340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Audrie Neenan"
+      person_id: "7659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patty Duke"
+      person_id: "87387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ado Annie Carnes"
+      performer: "Jessica Bogart"
+      person_id: "pbp-jessicabogart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Jellison"
+      person_id: "57838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen"
+      performer: "Rosena M Hill+Jackson"
+      person_id: "96317"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Dylis Croman"
+      person_id: "26009"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rommy Sandhu"
+      person_id: "95588"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jennifer West"
+      person_id: "pbp-jenniferwest"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ali Hakim"
+      performer: "Tony Yazbeck"
+      person_id: "105993"
+      covers: null
+      start: null
+      end: null
+    - character: "Curly"
+      performer: "Stephen R Buntrock"
+      person_id: "101377"
+      covers: null
+      start: null
+      end: null
+    - character: "Curly"
+      performer: "Greg Stone"
+      person_id: "41913"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurey"
+      performer: "Amy Bodnar"
+      person_id: "4340"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurey"
+      performer: "Laura Shoop"
+      person_id: "65010"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Eller"
+      performer: "Audrie Neenan"
+      person_id: "7659"
+      covers: null
+      start: null
+      end: null
+    - character: "Jud Fry"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      covers: null
+      start: null
+      end: null
+    - character: "Jud Fry"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      covers: null
+      start: null
+      end: null
+    - character: "Ado Annie Carnes"
+      performer: "Kathy Voytko"
+      person_id: "62738"
+      covers: null
+      start: null
+      end: null
+    - character: "Ado Annie Carnes"
+      performer: "Catherine Wreford"
+      person_id: "15487"
+      covers: null
+      start: null
+      end: null
+    - character: "Will Parker"
+      performer: "Matt Allen"
+      person_id: "76544"
+      covers: null
+      start: null
+      end: null
+    - character: "Will Parker"
+      performer: "Nicolas Dromard"
+      person_id: "84759"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali Hakim"
+      performer: "Michael Thomas Holmes"
+      person_id: "79227"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew Carnes; Ike Skidmore"
+      performer: "Harvey Evans"
+      person_id: "44563"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -351,6 +509,42 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Conductor"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Paul Raiman"
+      person_id: "87927"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Charles duChateau"
+      person_id: "17185"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "Original Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Caddick"
+      person_id: "21587"
+    - department: "music"
+      role: "New Dance Music Arrangements"
+      name: "David Krane"
+      person_id: "21932"
     - department: "direction"
       role: "assistant choreographer"
       name: "Lisa Shriver"
@@ -367,6 +561,30 @@ people:
       role: "associate choreographer"
       name: "Warren Carlyle"
       person_id: "109480"
+    - department: "direction"
+      role: "Director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Resident Choreographer"
+      name: "Ginger Thatcher"
+      person_id: "40623"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Malcolm Ranson"
+      person_id: "pbp-malcolmranson"
     - department: "design"
       role: "scenic designer"
       name: "Anthony Ward"
@@ -387,6 +605,42 @@ people:
       role: "sound designer"
       name: "Paul Groothius"
       person_id: "87652"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Groothius"
+      person_id: "87652"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Lighting Designer (U.S.)"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Associate Lighting Designer (U.K.)"
+      name: "Jenny Kagan"
+      person_id: "pbp-jennykagan"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rick Kelly"
+      person_id: "93334"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Greg Guarnaccia"
+      person_id: "41884"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -400,6 +654,21 @@ people:
     - role: "producer"
       name: "Theatre"
       person_id: "96665"
+    - role: "Executive Producer"
+      name: "David Caddick"
+      person_id: "21587"
+    - role: "Producer"
+      name: "Cameron Mackintosh"
+      person_id: "14047"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
+    - role: "Executive Producer"
+      name: "Nicholas Allott"
+      person_id: "pbp-nicholasallott"
+    - role: "Executive Producer"
+      name: "Matthew Dalco"
+      person_id: "76678"
   crew:
     - role: "stage manager"
       name: "Beverly Jenkins"
@@ -407,6 +676,27 @@ people:
     - role: "production stage manager"
       name: "Mahlon Kruse"
       person_id: "71668"
+    - role: "Production Manager"
+      name: "Jake Bell"
+      person_id: "51083"
+    - role: "Associate Production Manager"
+      name: "Jim Badrak"
+      person_id: "pbp-jimbadrak"
+    - role: "Production Stage Manager"
+      name: "Mahlon Kruse"
+      person_id: "71668"
+    - role: "Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
+    - role: "Production Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Stage Manager"
+      name: "Kimberly Russell"
+      person_id: "63860"
   orchestra:
     - instrument: "harp"
       performer: "Grace Paradise"
@@ -452,7 +742,167 @@ people:
       performer: "Xin Zhao"
       person_id: "112194"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Paul Raiman"
+      person_id: "87927"
+      chair: null
+    - instrument: "Cello"
+      performer: "Charles duChateau"
+      person_id: "17185"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Carter"
+      person_id: "98701"
+      chair: null
+    - instrument: "Drums"
+      performer: "Perry Cavari"
+      person_id: "88932"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Peter Schoettler"
+      person_id: "89423"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Lawrence DiBello"
+      person_id: "65282"
+      chair: null
+    - instrument: "Guitar/Banjo"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Harp"
+      performer: "Grace Paradise"
+      person_id: "41657"
+      chair: null
+    - instrument: "Percussion"
+      performer: "James Baker"
+      person_id: "51192"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Edward Joffe"
+      person_id: "28024"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Matt Dine"
+      person_id: "pbp-mattdine"
+      chair: null
+    - instrument: "Reeds"
+      performer: "John J Moses"
+      person_id: "57814"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Thomas Sefcovic"
+      person_id: "104750"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tino Gagliardi"
+      person_id: "105155"
+      chair: null
+    - instrument: "Viola"
+      performer: "Kenneth Burward Hoy"
+      person_id: "63303"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Violin"
+      performer: "Xin Zhao"
+      person_id: "112194"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jim Tsao"
+      person_id: "pbp-jimtsao"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Annbritt duChateau"
+      person_id: "5767"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Laura Shoop"
+      person_id: "65010"
+      character: "Ado Annie Carnes"
+    - role: "Replacement Performer"
+      name: "Laura Griffith"
+      person_id: "64916"
+      character: "Aggie"
+    - role: "Replacement Performer"
+      name: "Michael X Martin"
+      person_id: "79304"
+      character: "Andrew Carnes"
+    - role: "Replacement Performer"
+      name: "Ginger Thatcher"
+      person_id: "40623"
+      character: "Aunt Eller"
+    - role: "Replacement Performer"
+      name: "Tom Sardinia"
+      person_id: "pbp-tomsardinia"
+      character: "Chalmers"
+    - role: "Replacement Performer"
+      name: "Janelle Anne Robinson"
+      person_id: "52815"
+      character: "Ellen"
+    - role: "Replacement Performer"
+      name: "Stephen R Buntrock"
+      person_id: "101377"
+      character: "Ike Skidmore"
+    - role: "Replacement Performer"
+      name: "Enrique Brown"
+      person_id: "31061"
+      character: "Jess"
+    - role: "Replacement Performer"
+      name: "Aaron Lazar"
+      person_id: "487"
+      character: "Joe; Curly"
+    - role: "Replacement Performer"
+      name: "Jennifer Dunne"
+      person_id: "54516"
+      character: "Lucy; Ado Annie Carnes"
+    - role: "Replacement Performer"
+      name: "Cameron Adams"
+      person_id: "14034"
+      character: "Rosie"
+    - role: "Replacement Performer"
+      name: "Tyler Hanes"
+      person_id: "106344"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sarah Jayne Jensen"
+      person_id: "98745"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Tom Flagg"
+      person_id: "105388"
+      character: "Swing; Andrew Carnes; Ike Skidmore"
+    - role: "Replacement Performer"
+      name: "Angela Gaylor"
+      person_id: "4953"
+      character: "Sylvie"
+    - role: "Replacement Performer"
+      name: "P J Verhoest"
+      person_id: "86468"
+      character: "Travis"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-02-24"
@@ -851,11 +1301,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -894,7 +1341,8 @@ This musical, building on the innovations of the earlier Show Boat, epitomized t
 | Field | Value |
 | --- | --- |
 | Opened | 2002-03-21 |
-| Previewed from | — |
+| Previewed from | 2002-02-23 |
+| Previews | 25 |
 | Closed | 2003-02-23 |
 | Performances | 388 |
 | Intermissions | 1 |
@@ -911,6 +1359,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ado Annie Carnes | Jessica Boevers |
+| Ado Annie Carnes | Jessica Bogart |
 | Aggie | Amy Bodnar |
 | Ali Hakim | Aasif Mandvi |
 | Andrew Carnes | Harvey Evans |
@@ -923,6 +1372,7 @@ No pre-Broadway engagement recorded.
 | Curly | Patrick Wilson |
 | Desiree | Lauren Ullrich |
 | Ellen | Rosena M. Hill |
+| Ellen | Rosena M Hill+Jackson |
 | Emily | Sarah Spradlin Bonomo |
 | Fred | Greg Stone |
 | Gertie Cummings | Mia Price |
@@ -948,6 +1398,12 @@ No pre-Broadway engagement recorded.
 | Sylvie | Kathy Voytko |
 | Tom | Jermaine R Rembert |
 | Travis | Stephen Scott Scarpulla |
+| Unnamed role | Stephen R Buntrock |
+| Unnamed role | Amy Bodnar |
+| Unnamed role | John Jellison |
+| Unnamed role | Audrie Neenan |
+| Unnamed role | Merwin Foard |
+| Unnamed role | Patty Duke |
 | Vivian | Laura Shoop |
 | Will Parker | Justin Bohon |
 
@@ -955,12 +1411,59 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ado Annie Carnes | Catherine Wreford | Understudy/Swing |
+| Ado Annie Carnes | Kathy Voytko | Understudy/Swing |
+| Ali Hakim | Michael Thomas Holmes | Understudy/Swing |
+| Andrew Carnes; Ike Skidmore | Harvey Evans | Understudy/Swing |
+| Aunt Eller | Audrie Neenan | Understudy/Swing |
+| Curly | Stephen R Buntrock | Understudy/Swing |
+| Curly | Greg Stone | Understudy/Swing |
+| Jud Fry | Merwin Foard | Understudy/Swing |
+| Jud Fry | Michael X Martin | Understudy/Swing |
+| Laurey | Amy Bodnar | Understudy/Swing |
+| Laurey | Laura Shoop | Understudy/Swing |
+| Swing | Dylis Croman | Understudy/Swing |
+| Swing | Rommy Sandhu | Understudy/Swing |
+| Swing | Jennifer West | Understudy/Swing |
+| Swing; Ali Hakim | Tony Yazbeck | Understudy/Swing |
+| Will Parker | Matt Allen | Understudy/Swing |
+| Will Parker | Nicolas Dromard | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ado Annie Carnes | Laura Shoop | Replacement Performer |
+| Aggie | Laura Griffith | Replacement Performer |
+| Andrew Carnes | Michael X Martin | Replacement Performer |
+| Aunt Eller | Ginger Thatcher | Replacement Performer |
+| Chalmers | Tom Sardinia | Replacement Performer |
+| Ellen | Janelle Anne Robinson | Replacement Performer |
+| Ike Skidmore | Stephen R Buntrock | Replacement Performer |
+| Jess | Enrique Brown | Replacement Performer |
+| Joe; Curly | Aaron Lazar | Replacement Performer |
+| Lucy; Ado Annie Carnes | Jennifer Dunne | Replacement Performer |
+| Rosie | Cameron Adams | Replacement Performer |
+| Swing | Tyler Hanes | Replacement Performer |
+| Swing | Sarah Jayne Jensen | Replacement Performer |
+| Swing; Andrew Carnes; Ike Skidmore | Tom Flagg | Replacement Performer |
+| Sylvie | Angela Gaylor | Replacement Performer |
+| Travis | P J Verhoest | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | William David Brohn |
+| Assistant Conductor | Annbritt duChateau, Charles duChateau |
+| Associate Conductor | Paul Raiman |
+| Conductor | Kevin Stites |
+| Musical Director | Kevin Stites |
+| Musical Supervisor | David Caddick |
+| New Dance Music Arrangements | David Krane |
+| Original Orchestrations | Robert Russell Bennett |
 | assistant conductor | Charles duChateau |
 | associate conductor | Paul Raiman |
 | composer | Richard Rodgers |
@@ -975,6 +1478,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Lisa Shriver |
+| Associate Choreographer | Warren Carlyle |
+| Choreographer | Susan Stroman |
+| Director | Trevor Nunn |
+| Fight Director | Malcolm Ranson |
+| Resident Choreographer | Ginger Thatcher |
 | assistant choreographer | Lisa Shriver |
 | associate choreographer | Warren Carlyle |
 | choreographer | Susan Stroman |
@@ -984,6 +1493,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Rick Kelly |
+| Assistant Lighting Designer | Greg Guarnaccia |
+| Associate Lighting Designer (U.K.) | Jenny Kagan |
+| Associate Lighting Designer (U.S.) | Ted Mather |
+| Associate Scenic Designer | Nancy Thun |
+| Associate Sound Designer | Mark Menard |
+| Costume Design | Anthony Ward |
+| Lighting Design | David Hersey |
+| Sound Design | Paul Groothius |
 | associate scenic designer | Nancy Thun |
 | associate sound designer | Mark Menard |
 | lighting designer | David Hersey |
@@ -994,6 +1512,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Thomas Schlenk |
+| Casting | Johnson Liff Associates, The TRC Company |
+| Company Manager | Susan Bell |
+| Executive Producer | David Caddick, Matthew Dalco, Nicholas Allott |
+| General Manager | Alan Wasser Associates |
+| General Press Representative | The Publicity Office |
+| Original Producer | National Theatre |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
+| Producer | Cameron Mackintosh |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Thomas Schlenk |
 | casting | Tara Rubin Casting |
@@ -1009,6 +1537,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Production Manager | Jim Badrak |
+| Production Manager | Jake Bell |
+| Production Stage Manager | Beverly Jenkins, Mahlon Kruse |
+| Stage Manager | Beverly Jenkins, Kimberly Russell, Stephen R Gruse |
 | production stage manager | Mahlon Kruse |
 | stage manager | Beverly Jenkins |
 
@@ -1016,6 +1548,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Peter Donovan |
+| Cello | Charles duChateau, Sarah Carter |
+| Concertmaster | Martin Agee |
+| Drums | Perry Cavari |
+| French Horn | Lawrence DiBello, Peter Schoettler |
+| Guitar/Banjo | Greg Utzig |
+| Harp | Grace Paradise |
+| Keyboard | Paul Raiman |
+| Keyboards | Annbritt duChateau |
+| Percussion | James Baker |
+| Reeds | Edward Joffe, John J Moses, Matt Dine, Steven Kenyon, Thomas Sefcovic |
+| Trombone | Keith O'Quinn |
+| Trumpet | Don Downs, Tino Gagliardi |
+| Viola | Kenneth Burward Hoy |
+| Violin | Cenovia Cummins, Jim Tsao, Xin Zhao |
 | bass | Peter Donovan |
 | drums | Perry Cavari |
 | french horn | Peter Schoettler |
@@ -1032,6 +1579,29 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Manager | Thom Mitchell |
+| Associate Photographer | Joan Marcus |
+| Based on the play <i>Green Grow The Lilacs</i> by | Lynn Riggs |
+| Book | Oscar Hammerstein II |
+| Dance Captain | Dylis Croman, Rommy Sandhu |
+| Dances for the original Theatre Guild production by | Agnes de+Mille |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Rommy Sandhu |
+| General Management Associate | Mark Andrews |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
+| Photographer | Michael Le Poer Trench |
+| Produced by Arrangement with | The Rodgers &amp; Hammerstein Organization |
+| Production Supervisor | Fred Hanson, Mitchell Lemsky |
+| Promotions | HHC Marketing |
+| Rehearsal Drummer | Perry Cavari |
+| Rehearsal Pianist | Matthew Sklar |
+| Rope Instructor (U.K.) | Rex Roper |
+| Rope Instructor (U.S.) | Angelo Iodice |
+| Set Design | Anthony Ward |
+| Synthesizer Programmer | Music Arts Technologies |
 | concert master | Martin Agee |
 | dialect coach | Kate Wilson |
 | fight captain | Rommy Sandhu |
@@ -1092,12 +1662,8 @@ At the social, during a square dance ("The Farmer and the Cowman"), the rivalry 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

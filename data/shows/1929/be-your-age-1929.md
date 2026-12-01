@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-02-04"
-  closing: null
+  closing: "1929-03-01"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Belmont Theatre"
       city: "New York"
       start: "1929-02-04"
-      end: null
+      end: "1929-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -80,10 +80,17 @@ people:
       role: "director (staging)"
       name: "Ira Hards"
       person_id: "48355"
+    - department: "direction"
+      role: "Staging"
+      name: "Ira Hards"
+      person_id: "48355"
   producers:
     - role: "producer"
       name: "Richard Herndon"
       person_id: "92815"
+    - role: "Producer"
+      name: "Richard G Herndon"
+      person_id: "92740"
   crew: []
   orchestra: []
   replacements: []
@@ -120,7 +127,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -150,12 +156,13 @@ sources:
 | --- | --- |
 | Opened | 1929-02-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-01 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belmont Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -178,6 +185,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -186,6 +197,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ira Hards |
 | director (staging) | Ira Hards |
 
 ## Design
@@ -196,6 +208,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard G Herndon |
 | producer | Richard Herndon |
 
 ## Stage Crew
@@ -210,6 +223,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Esther Willard Bates, Thomas P Robinson |
 | playwright | Thomas P Robinson |
 
 ## Box Office
@@ -230,7 +244,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

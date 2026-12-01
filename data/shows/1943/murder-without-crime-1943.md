@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1943-08-18"
       end: "1943-09-18"
@@ -66,8 +66,21 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - role: "Producer"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
+    - role: "Producer"
+      name: "Tom Weatherly"
+      person_id: "105669"
+    - role: "Producer"
       name: "Bretaigne Windust"
       person_id: "12773"
   crew: []
@@ -130,7 +143,7 @@ sources:
 
 # Murder Without Crime
 
-*Original play · opened 18 August 1943 at the Cort Theatre (Broadway), New York*
+*Original play · opened 18 August 1943 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -142,11 +155,12 @@ Murder Without Crime is a 1950 British crime film directed by J. Lee Thompson an
 | --- | --- |
 | Opened | 1943-08-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-09-18 |
 | Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -168,6 +182,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -180,12 +198,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Bretaigne Windust, John H. Del Bondio, Tom Weatherly |
 | producer | Bretaigne Windust |
 
 ## Stage Crew
@@ -200,6 +220,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | J Lee Thompson |
 | playwright | J Lee Thompson |
 
 ## Box Office

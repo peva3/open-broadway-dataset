@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-11-01"
   opening: "1995-11-20"
   closing: "1995-12-31"
 counts:
-  previews: null
+  previews: 23
   performances: 56
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1995-11-20"
       end: "1995-12-31"
@@ -156,12 +156,65 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Head Waiter; Server"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Rev. Donald \"Streaky\" Bacon; The Rt. Rev. Gilbert Heffernan"
+      performer: "Tom Bloom"
+      person_id: "105300"
+      covers: null
+      start: null
+      end: null
+    - character: "The Rev. Harry Henderson; The Rt. Rev. Charlie Allen"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      covers: null
+      start: null
+      end: null
+    - character: "Ewan Gilmour; The Rev. Tony Ferris"
+      performer: "Robert Gomes"
+      person_id: "94159"
+      covers: null
+      start: null
+      end: null
+    - character: "Frances Parnell"
+      performer: "Alison Sheehy"
+      person_id: "3607"
+      covers: null
+      start: null
+      end: null
+    - character: "The Rev. Lionel Espy"
+      performer: "Ian Stuart"
+      person_id: "47959"
+      covers: null
+      start: null
+      end: null
+    - character: "Heather Espy"
+      performer: "Angela Thornton"
+      person_id: "4992"
+      covers: null
+      start: null
+      end: null
+    - character: "Stella Marr"
+      performer: "Terri Towns"
+      person_id: "103506"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "George Fenton"
+      person_id: "38714"
+    - department: "music"
+      role: "Incidental Music"
       name: "George Fenton"
       person_id: "38714"
     - department: "direction"
@@ -180,6 +233,26 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Eyre"
+      person_id: "92701"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Christopher C Wigle"
+      person_id: "18032"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -212,6 +285,58 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Myers"
+      person_id: "99030"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair Design"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jim Fulton"
+      person_id: "pbp-jimfulton"
+    - department: "design"
+      role: "Projections Photographer"
+      name: "Mark Douet"
+      person_id: "pbp-markdouet"
+    - department: "design"
+      role: "Projections Associate"
+      name: "Sage Marie Carter"
+      person_id: "97810"
+    - department: "design"
+      role: "Projections Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -219,6 +344,15 @@ people:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -229,8 +363,24 @@ people:
     - role: "assistant stage manager"
       name: "Thom Widmann"
       person_id: "104316"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Assistant Stage Manager"
+      name: "Thom Widmann"
+      person_id: "104316"
+    - role: "Assistant Stage Manager"
+      name: "Alexis Shorter"
+      person_id: "2820"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tom Bloom"
+      person_id: "105300"
+      character: "Tommy Adair"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-11-12"
@@ -314,11 +464,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -346,7 +493,7 @@ sources:
 
 # Racing Demon
 
-*Original play · opened 20 November 1995 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 20 November 1995 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -357,12 +504,13 @@ Racing Demon is a 1990 play by English playwright David Hare. Part of a trio of 
 | Field | Value |
 | --- | --- |
 | Opened | 1995-11-20 |
-| Previewed from | — |
+| Previewed from | 1995-11-01 |
+| Previews | 23 |
 | Closed | 1995-12-31 |
 | Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -375,6 +523,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ewan Gilmour | Denis O'Hare |
 | Frances Parnell | Kathryn Meisle |
+| Head Waiter; Server | Richard Clarke |
 | Heather Espy | Kathleen Chalfant |
 | Server | Ian Stuart |
 | Server | Richard Clarke |
@@ -396,18 +545,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ewan Gilmour; The Rev. Tony Ferris | Robert Gomes | Understudy/Swing |
+| Frances Parnell | Alison Sheehy | Understudy/Swing |
+| Heather Espy | Angela Thornton | Understudy/Swing |
+| Stella Marr | Terri Towns | Understudy/Swing |
+| The Rev. Donald "Streaky" Bacon; The Rt. Rev. Gilbert Heffernan | Tom Bloom | Understudy/Swing |
+| The Rev. Harry Henderson; The Rt. Rev. Charlie Allen | Richard Clarke | Understudy/Swing |
+| The Rev. Lionel Espy | Ian Stuart | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Tommy Adair | Tom Bloom | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | George Fenton |
 | composer (incidental music) | George Fenton |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Christopher C Wigle |
+| Director | Richard Eyre |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | assistant director | Christopher Wigle |
 | director | Richard Eyre |
 | lct director of development | Hattie K Jutagir |
@@ -417,6 +586,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Jim Fulton |
+| Associate Costume Design | Mitchell Bloom |
+| Associate Lighting Design | Mike Baldassari |
+| Associate Scenic Design | Bryan Johnson |
+| Costume Design | Bob Crowley |
+| Hair Design | Angela Gari |
+| Lighting Design | Mark Henderson |
+| Projection Design | Wendall K Harrington |
+| Projections Associate | Sage Marie Carter |
+| Projections Photographer | Mark Douet |
+| Projections Programmer | Paul Vershbow |
+| Scenic Design | Bob Crowley |
+| Sound Design | Scott Myers |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | Michael Baldassari |
 | associate scenic designer | Bryan Johnson |
@@ -430,6 +612,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant Company Manager | Maia Yee |
+| Associate General Manager | Patrick Herold |
+| Casting Assistant | Cindy Tolan |
+| Company Manager | Edward J Nelson |
+| LCT Casting | Daniel Swee |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
+| Original Producer | National Theatre |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Edward J Nelson |
 | lct casting | Daniel Swee |
@@ -442,6 +635,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alexis Shorter, Thom Widmann |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Susie Cordon |
 | assistant stage manager | Thom Widmann |
 | lct production manager | Jeff Hamlin |
 | stage manager | Susie Cordon |
@@ -454,6 +650,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Dramaturg | Anne Cattaneo |
+| Produced by Arrangement with | National Theatre |
+| Vocal / Dialect Coach | Elizabeth Smith |
+| Writer | David Hare |
 | dialect coach | Elizabeth A Smith |
 | lct dramaturg | Anne Cattaneo |
 | playwright | David Hare |
@@ -496,14 +696,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-09-18"
   opening: "2006-10-05"
   closing: "2008-08-17"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Gerald Schoenfeld Theatre"
+      city: "New York"
+      start: "2006-10-05"
+      end: "2008-08-17"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Curran Theatre"
-        city: "San Francisco"
-        start: "2006-10-05"
-        end: "2008-08-17"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -240,7 +240,268 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Will Taylor"
+      person_id: "110054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Patrick Sands"
+      person_id: "53172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Perry"
+      person_id: "814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Grant Turner"
+      person_id: "41833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mario Lopez"
+      person_id: "pbp-mariolopez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessica Lee Goldyn"
+      person_id: "55178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nadine Isenegger"
+      person_id: "83306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Melissa Lone"
+      person_id: "pbp-melissalone"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenifer Foote"
+      person_id: "54407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nick Adams"
+      person_id: "84634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Gruber"
+      person_id: "78736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tommy Berklund"
+      person_id: "pbp-tommyberklund"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Krysta Rodriguez"
+      person_id: "64196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dena DiGiacinto"
+      person_id: "pbp-denadigiacinto"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Jeffrey Schecter"
+      person_id: "54345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Yuka Takara"
+      person_id: "112337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lisa Ho"
+      person_id: "67993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "J Elaine Marcos"
+      person_id: "49394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joey Dudding"
+      person_id: "56654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bryan Knowlton"
+      person_id: "pbp-bryanknowlton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Tam"
+      person_id: "53200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Katherine Tokarz"
+      person_id: "62399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Worley"
+      person_id: "63730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lyndy Franklin"
+      person_id: "70393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Denis Lambert"
+      person_id: "22943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Todd Anderson"
+      person_id: "105214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emily Fletcher"
+      person_id: "30697"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Mark; Paul"
+      performer: "Joey Dudding"
+      person_id: "56654"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Judy; Kristine; Sheila; Val"
+      performer: "Pamela Jordan"
+      person_id: "86649"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bebe; Connie; Kristine; Maggie"
+      performer: "Lyndy Franklin"
+      person_id: "70393"
+      covers: null
+      start: null
+      end: null
+    - character: "Al; Bobby; Greg; Mike"
+      performer: "David Baum"
+      person_id: "21525"
+      covers: null
+      start: null
+      end: null
+    - character: "Al; Mark; Mike; Richie"
+      performer: "Mike Cannon"
+      person_id: "79575"
+      covers: null
+      start: null
+      end: null
+    - character: "Bebe; Connie; Diana; Maggie"
+      performer: "Michelle Aravena"
+      person_id: "79408"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby; Zach"
+      performer: "Tyler Hanes"
+      person_id: "106344"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie"
+      performer: "Jessica Lee Goldyn"
+      person_id: "55178"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie; Val"
+      performer: "Nadine Isenegger"
+      person_id: "83306"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie; Diana; Judy; Sheila"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      covers: null
+      start: null
+      end: null
+    - character: "Don; Larry; Paul; Richie"
+      performer: "E Clayton Cornelious"
+      person_id: "26059"
+      covers: null
+      start: null
+      end: null
+    - character: "Don; Greg; Larry; Zach"
+      performer: "Grant Turner"
+      person_id: "41833"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -264,6 +525,54 @@ people:
       role: "musical director"
       name: "Patrick Vaccariello"
       person_id: "87266"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jim Laev"
+      person_id: "55503"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "John O'Neill"
+      person_id: "58262"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Maggie Torre"
+      person_id: "71657"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Maggie Torre"
+      person_id: "71657"
+    - department: "music"
+      role: "Conductor"
+      name: "Jim Laev"
+      person_id: "55503"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "choreographer (recreation)"
       name: "Baayork Lee"
@@ -278,6 +587,34 @@ people:
       person_id: "78460"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Michael Gorman"
+      person_id: "78714"
+    - department: "direction"
+      role: "Original Director"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Original Choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Director"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "Original Co-Choreographer"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "Choreography Re-Staging"
+      name: "Baayork Lee"
+      person_id: "8018"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Peter Pileski"
+      person_id: "pbp-peterpileski"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Michael Gorman"
       person_id: "78714"
     - department: "design"
@@ -324,10 +661,60 @@ people:
       role: "associate lighting designer"
       name: "Yael Lubetzky"
       person_id: "112207"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Original Production Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Lighting Design Adaptation"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Suzy Benzinger"
+      person_id: "102414"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patrick Wiley"
+      person_id: "87278"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Michael Creason"
+      person_id: "78555"
   producers:
     - role: "producer"
       name: "Vienna Waits Productions"
       person_id: "107349"
+    - role: "Producer"
+      name: "Vienna Waits Productions"
+      person_id: "107349"
+    - role: "Original Producer"
+      name: "The Public Theater"
+      person_id: "103884"
   crew:
     - role: "production manager"
       name: "Arthur Siccardi"
@@ -338,6 +725,36 @@ people:
     - role: "stage manager"
       name: "Timothy Semon"
       person_id: "105099"
+    - role: "Assistant Stage Manager"
+      name: "Michael Gorman"
+      person_id: "78714"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "Production Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "Stage Manager"
+      name: "Justin Scribner"
+      person_id: "61599"
+    - role: "Stage Manager"
+      name: "Timothy R Semon"
+      person_id: "105093"
+    - role: "Assistant Stage Manager"
+      name: "Timothy R Semon"
+      person_id: "105093"
+    - role: "Assistant Stage Manager"
+      name: "Jon Krause"
+      person_id: "59039"
+    - role: "Assistant Stage Manager"
+      name: "Kathryn L McKee"
+      person_id: "62646"
   orchestra:
     - instrument: "keyboard 1"
       performer: "Ann Gerschefski"
@@ -399,7 +816,183 @@ people:
       performer: "Ted Nash"
       person_id: "103255"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 2"
+      performer: "Jim Laev"
+      person_id: "55503"
+      chair: null
+    - instrument: "Bass"
+      performer: "William Sloat"
+      person_id: "111512"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brian Brake"
+      person_id: "12807"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Greg Anthony Rassen"
+      person_id: "41873"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Maggie Torre"
+      person_id: "71657"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dan McMillan"
+      person_id: "20702"
+      chair: null
+    - instrument: "Trombone 1"
+      performer: "Michael Seltzer"
+      person_id: "79159"
+      chair: null
+    - instrument: "Trombone 2"
+      performer: "Ben Herrington"
+      person_id: "9213"
+      chair: null
+    - instrument: "Trumpet 1"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Trumpet 3"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
+    - instrument: "Woodwind 1"
+      performer: "Ted Nash"
+      person_id: "103255"
+      chair: null
+    - instrument: "Woodwind 2"
+      performer: "Lino Gomez"
+      person_id: "67887"
+      chair: null
+    - instrument: "Woodwind 3"
+      performer: "David Young"
+      person_id: "22448"
+      chair: null
+    - instrument: "Woodwind 4"
+      performer: "Jacqueline Henderson"
+      person_id: "50959"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "John O'Neill"
+      person_id: "58262"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Ann Gerschefski"
+      person_id: "5278"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
+    - instrument: "Trumpet 3"
+      performer: "Jason Aspinwall"
+      person_id: "pbp-jasonaspinwall"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kimberly Dawn Neumann"
+      person_id: "63843"
+      character: "Cassie; Sheila"
+    - role: "Replacement Performer"
+      name: "Mike Cannon"
+      person_id: "79575"
+      character: "Don"
+    - role: "Replacement Performer"
+      name: "Emily Fletcher"
+      person_id: "30697"
+      character: "Judy; Sheila; Val"
+    - role: "Replacement Performer"
+      name: "Todd Anderson"
+      person_id: "105214"
+      character: "Swing; Al; Don; Mike; Zach; Bobby; Greg"
+    - role: "Replacement Performer"
+      name: "Dena DiGiacinto"
+      person_id: "pbp-denadigiacinto"
+      character: "Swing; Bebe; Connie; Diana; Kristine"
+    - role: "Replacement Performer"
+      name: "Deanna Aguinaga"
+      person_id: "pbp-deannaaguinaga"
+      character: "Swing; Bebe; Diana; Judy; Kristine"
+    - role: "Replacement Performer"
+      name: "Joey Dudding"
+      person_id: "56654"
+      character: "Swing; Bobby; Greg; Mark; Paul"
+    - role: "Replacement Performer"
+      name: "Denis Lambert"
+      person_id: "22943"
+      character: "Swing; Bobby; Mike; Al; Don; Greg; Larry"
+    - role: "Replacement Performer"
+      name: "Jessica Lea Patty"
+      person_id: "55177"
+      character: "Swing; Cassie; Diana; Judy; Maggie; Sheila"
+    - role: "Replacement Performer"
+      name: "Lyndy Franklin"
+      person_id: "70393"
+      character: "Swing; Cassie; Judy"
+    - role: "Replacement Performer"
+      name: "Dylis Croman"
+      person_id: "26009"
+      character: "Swing; Cassie; Sheila"
+    - role: "Replacement Performer"
+      name: "Courtney Laine Mazza"
+      person_id: "19907"
+      character: "Swing; Connie; Judy; Bebe; Diana; Kristine"
+    - role: "Replacement Performer"
+      name: "Eric Sciotto"
+      person_id: "31248"
+      character: "Swing; Don; Larry; Richie; Al; Mike; Mark; Paul"
+    - role: "Replacement Performer"
+      name: "Aaron J Albano"
+      person_id: "481"
+      character: "Swing; Larry; Mark; Paul"
+    - role: "Replacement Performer"
+      name: "Eric Dysart"
+      person_id: "31146"
+      character: "Swing; Larry; Mark; Paul; Richie"
+    - role: "Replacement Performer"
+      name: "Deone Zanotto"
+      person_id: "pbp-deonezanotto"
+      character: "Swing; Maggie; Judy; Connie; Diana; Kristine"
+    - role: "Replacement Performer"
+      name: "Josh Walden"
+      person_id: "60329"
+      character: "Swing; Paul; Richie; Bobby; Don; Greg; Larry"
+    - role: "Replacement Performer"
+      name: "Kurt Domoney"
+      person_id: "pbp-kurtdomoney"
+      character: "Tom; Swing; Al; Bobby; Don; Mark; Mike"
+    - role: "Replacement Performer"
+      name: "Michelle Aravena"
+      person_id: "79408"
+      character: "Tricia; Bebe; Connie; Diana; Maggie"
+    - role: "Replacement Performer"
+      name: "Pamela Jordan"
+      person_id: "86649"
+      character: "Vicki"
+    - role: "Replacement Performer"
+      name: "Jenifer Foote"
+      person_id: "54407"
+      character: "Vicki; Judy; Maggie; Sheila; Val"
+    - role: "Replacement Performer"
+      name: "Kim Shriver"
+      person_id: "pbp-kimshriver"
+      character: "Vicki; Swing; Judy; Sheila; Val"
+    - role: "Replacement Performer"
+      name: "Michael Gruber"
+      person_id: "78736"
+      character: "Zach"
+    - role: "Replacement Performer"
+      name: "Tommy Berklund"
+      person_id: "pbp-tommyberklund"
+      character: "Zach"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-09-24"
@@ -958,16 +1551,11 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -991,7 +1579,7 @@ sources:
 
 # A Chorus Line
 
-*Revival musical · opened 05 October 2006 at the Curran Theatre, San Francisco*
+*Revival musical · opened 05 October 2006 at the Gerald Schoenfeld Theatre, New York*
 
 ## Summary
 
@@ -1005,21 +1593,18 @@ The original Broadway production ran for 6,137 performances, becoming the longes
 | Field | Value |
 | --- | --- |
 | Opened | 2006-10-05 |
-| Previewed from | — |
+| Previewed from | 2006-09-18 |
+| Previews | unknown |
 | Closed | 2008-08-17 |
 | Performances | 759 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Gerald Schoenfeld Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Curran Theatre | San Francisco | 2006-10-05 | 2008-08-17 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -1042,6 +1627,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Maggie | Mara Davi |
 | Mark | Paul McGill |
 | Mike | Jeffrey Howard Schecter |
+| Mike | Jeffrey Schecter |
 | Paul | Jason Tam |
 | Performer | Joey Dudding |
 | Performer | Lyndy Franklin |
@@ -1052,6 +1638,32 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Sheila | Dylis Croman |
 | Tom | Mike Cannon |
 | Tricia | Michelle Aravena |
+| Unnamed role | Todd Anderson |
+| Unnamed role | Will Taylor |
+| Unnamed role | Yuka Takara |
+| Unnamed role | Denis Lambert |
+| Unnamed role | Emily Fletcher |
+| Unnamed role | Grant Turner |
+| Unnamed role | J Elaine Marcos |
+| Unnamed role | Jason Patrick Sands |
+| Unnamed role | Jason Tam |
+| Unnamed role | Jenifer Foote |
+| Unnamed role | Jessica Lee Goldyn |
+| Unnamed role | Joey Dudding |
+| Unnamed role | Katherine Tokarz |
+| Unnamed role | Kevin Worley |
+| Unnamed role | Krysta Rodriguez |
+| Unnamed role | Lisa Ho |
+| Unnamed role | Lyndy Franklin |
+| Unnamed role | Michael Gruber |
+| Unnamed role | Adam Perry |
+| Unnamed role | Nadine Isenegger |
+| Unnamed role | Nick Adams |
+| Unnamed role | Bryan Knowlton |
+| Unnamed role | Dena DiGiacinto |
+| Unnamed role | Mario Lopez |
+| Unnamed role | Melissa Lone |
+| Unnamed role | Tommy Berklund |
 | Val | Jessica Lee Goldyn |
 | Vicki | Lorin Latarro |
 | Zach | Michael Berresse |
@@ -1060,12 +1672,61 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al; Bobby; Greg; Mike | David Baum | Understudy/Swing |
+| Al; Mark; Mike; Richie | Mike Cannon | Understudy/Swing |
+| Bebe; Connie; Diana; Maggie | Michelle Aravena | Understudy/Swing |
+| Bobby; Zach | Tyler Hanes | Understudy/Swing |
+| Cassie | Jessica Lee Goldyn | Understudy/Swing |
+| Cassie; Diana; Judy; Sheila | Lorin Latarro | Understudy/Swing |
+| Cassie; Val | Nadine Isenegger | Understudy/Swing |
+| Don; Greg; Larry; Zach | Grant Turner | Understudy/Swing |
+| Don; Larry; Paul; Richie | E Clayton Cornelious | Understudy/Swing |
+| Swing; Bebe; Connie; Kristine; Maggie | Lyndy Franklin | Understudy/Swing |
+| Swing; Judy; Kristine; Sheila; Val | Pamela Jordan | Understudy/Swing |
+| Swing; Mark; Paul | Joey Dudding | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cassie; Sheila | Kimberly Dawn Neumann | Replacement Performer |
+| Don | Mike Cannon | Replacement Performer |
+| Judy; Sheila; Val | Emily Fletcher | Replacement Performer |
+| Swing; Al; Don; Mike; Zach; Bobby; Greg | Todd Anderson | Replacement Performer |
+| Swing; Bebe; Connie; Diana; Kristine | Dena DiGiacinto | Replacement Performer |
+| Swing; Bebe; Diana; Judy; Kristine | Deanna Aguinaga | Replacement Performer |
+| Swing; Bobby; Greg; Mark; Paul | Joey Dudding | Replacement Performer |
+| Swing; Bobby; Mike; Al; Don; Greg; Larry | Denis Lambert | Replacement Performer |
+| Swing; Cassie; Diana; Judy; Maggie; Sheila | Jessica Lea Patty | Replacement Performer |
+| Swing; Cassie; Judy | Lyndy Franklin | Replacement Performer |
+| Swing; Cassie; Sheila | Dylis Croman | Replacement Performer |
+| Swing; Connie; Judy; Bebe; Diana; Kristine | Courtney Laine Mazza | Replacement Performer |
+| Swing; Don; Larry; Richie; Al; Mike; Mark; Paul | Eric Sciotto | Replacement Performer |
+| Swing; Larry; Mark; Paul | Aaron J Albano | Replacement Performer |
+| Swing; Larry; Mark; Paul; Richie | Eric Dysart | Replacement Performer |
+| Swing; Maggie; Judy; Connie; Diana; Kristine | Deone Zanotto | Replacement Performer |
+| Swing; Paul; Richie; Bobby; Don; Greg; Larry | Josh Walden | Replacement Performer |
+| Tom; Swing; Al; Bobby; Don; Mark; Mike | Kurt Domoney | Replacement Performer |
+| Tricia; Bebe; Connie; Diana; Maggie | Michelle Aravena | Replacement Performer |
+| Vicki | Pamela Jordan | Replacement Performer |
+| Vicki; Judy; Maggie; Sheila; Val | Jenifer Foote | Replacement Performer |
+| Vicki; Swing; Judy; Sheila; Val | Kim Shriver | Replacement Performer |
+| Zach | Michael Gruber | Replacement Performer |
+| Zach | Tommy Berklund | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | John O'Neill, Maggie Torre |
+| Associate Conductor | Jim Laev, Maggie Torre |
+| Conductor | Jim Laev, Patrick Vaccariello |
+| Musical Director | Patrick Vaccariello |
+| Musical Supervisor | Patrick Vaccariello |
+| Orchestrations | Bill Byers, Hershy Kay, Jonathan Tunick |
+| Vocal Arrangements | Donald Pippin |
 | composer | Marvin Hamlisch |
 | lyricist | Edward Kleban |
 | musical director | Patrick Vaccariello |
@@ -1076,6 +1737,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Michael Gorman |
+| Assistant Director | Peter Pileski |
+| Choreography Re-Staging | Baayork Lee |
+| Director | Bob Avian |
+| Original Choreographer | Michael Bennett |
+| Original Co-Choreographer | Bob Avian |
+| Original Director | Michael Bennett |
 | assistant choreographer | Michael Gorman |
 | choreographer (original) | Michael Bennett |
 | choreographer (recreation) | Baayork Lee |
@@ -1085,6 +1753,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Patrick Wiley |
+| Assistant Lighting Designer | Aaron Spivey |
+| Assistant Scenic Designer | David Peterson |
+| Assistant Sound Designer | Michael Creason |
+| Associate Costume Designer | Suzy Benzinger |
+| Associate Lighting Designer | Yael Lubetzky |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design Adaptation | Natasha Katz |
+| Original Production Lighting Design | Tharon Musser |
+| Scenic Design | Robin Wagner |
+| Sound Design | ACME Sound Partners |
 | assistant costume designer | Patrick Wiley |
 | assistant lighting designer | Aaron Spivey |
 | assistant scenic designer | David Peterson |
@@ -1101,6 +1780,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Michael Altbaum |
+| Associate Company Manager | Adam J Miller |
+| Associate General Manager | Aaron Lustbader |
+| Casting | Jay Binder, Megan Larche Dominick |
+| Company Manager | Adam J Miller, Susan Bell |
+| General Manager | Alan Wasser Associates |
+| General Press Representative | Barlow Hartman |
+| Marketing Manager | Apel |
+| Marketing Services | TMG - The Marketing Group |
+| Original Producer | The Public Theater |
+| Press Representative | Andy Snyder, John Barlow, Michael Hartman, Wayne Wolfe |
+| Producer | Vienna Waits Productions |
+| Website Design & Online Marketing Strategy | Situation Interactive |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Adam J Miller |
 | casting | Megan Larche |
@@ -1115,6 +1808,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jon Krause, Kathryn L McKee, Michael Gorman, Timothy R Semon |
+| Production Manager | Arthur P Siccardi |
+| Production Stage Manager | Laurie Goldfeder, William Joseph Barnes |
+| Stage Manager | Justin Scribner, Laurie Goldfeder, Timothy R Semon |
 | production manager | Arthur Siccardi |
 | production stage manager | Laurie Goldfeder |
 | stage manager | Timothy Semon |
@@ -1123,6 +1820,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | William Sloat |
+| Bass Trombone | Jack Schatz |
+| Drums | Brian Brake |
+| Keyboard 1 | Ann Gerschefski, Greg Anthony Rassen |
+| Keyboard 2 | Jim Laev, John O'Neill |
+| Keyboard 3 | Maggie Torre |
+| Percussion | Dan McMillan |
+| Trombone 1 | Michael Seltzer |
+| Trombone 2 | Ben Herrington |
+| Trumpet 1 | John Chudoba |
+| Trumpet 2 | Scott Wendholt, Trevor Neumann |
+| Trumpet 3 | Jason Aspinwall, Scott Wendholt |
+| Woodwind 1 | Ted Nash |
+| Woodwind 2 | Lino Gomez |
+| Woodwind 3 | David Young |
+| Woodwind 4 | Jacqueline Henderson |
 | acoustic & electric bass | Bill Sloat |
 | bass trombone | Jack Schatz |
 | drums | Brian Brake |
@@ -1143,6 +1856,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Grant Turner, Lyndy Franklin |
+| Book | James Kirkwood, Nicholas Dante |
+| Conception | Michael Bennett |
+| Dance Captain | Lyndy Franklin, Michael Gorman |
+| General Management Associate | Connie Yung, Jake Hirzel, Thom Mitchell |
+| Lyrics | Edward Kleban |
+| Music | Marvin Hamlisch |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Michael Keller |
+| Production Photographer | Paul Kolnik |
+| Production Staff | Actors' Equity Association |
+| Reed 3 | Rick Heckman |
+| Rehearsal Pianist | John O'Neill |
+| Synthesizer Programmer | Bruce Samuels |
 | assistant dance captain | Lyndy Franklin |
 | automated lighting programmer | Matthew Hudson |
 | bookwriter | James Kirkwood |
@@ -1196,14 +1923,9 @@ Zach calls Paul San Marco, who has been reluctant to share his past, onstage for
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Burton"
+      performer: "Harry Antrim"
+      person_id: "43722"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,12 +129,23 @@ people:
       role: "director (staging)"
       name: "Frank McCormack"
       person_id: "35744"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank McCormack"
+      person_id: "35744"
     - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
   producers:
     - role: "producer"
+      name: "Mack Hilliard"
+      person_id: "71190"
+    - role: "Producer"
       name: "Mack Hilliard"
       person_id: "71190"
   crew: []
@@ -196,6 +214,7 @@ sources:
 | --- | --- |
 | Opened | 1936-12-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -217,6 +236,7 @@ No pre-Broadway engagement recorded.
 | Dolly Martin | Joan Churchill |
 | Gus | Don Anthony |
 | Jamaica Jones | Dudley Clements |
+| Mr. Burton | Harry Antrim |
 | Mr. Burton | Henry Antrim |
 | Ned Crane | Teddy Jones |
 | Sam Budwesky | Philip Van Zandt |
@@ -230,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,18 +262,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank McCormack |
 | director (staging) | Frank McCormack |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Mack Hilliard |
 | producer | Mack Hilliard |
 
 ## Stage Crew
@@ -264,6 +291,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Don Carle Gillette |
 | playwright | Don Carle Gillette |
 
 ## Box Office

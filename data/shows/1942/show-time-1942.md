@@ -101,8 +101,15 @@ people:
       role: "musical director"
       name: "Walter Guterson"
       person_id: "109089"
+    - department: "music"
+      role: "Musical Director"
+      name: "Walter Guterson"
+      person_id: "109089"
   producers:
     - role: "producer"
+      name: "Fred F Finklehoffe"
+      person_id: "36396"
+    - role: "Producer"
       name: "Fred F Finklehoffe"
       person_id: "36396"
   crew: []
@@ -170,6 +177,7 @@ sources:
 | --- | --- |
 | Opened | 1942-09-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-04-03 |
 | Performances | 342 |
 | Intermissions | 0 |
@@ -201,10 +209,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Walter Guterson |
 | musical director | Walter Guterson |
 
 ## Direction and Choreography
@@ -219,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Fred F Finklehoffe |
 | producer | Fred F Finklehoffe |
 
 ## Stage Crew
@@ -233,6 +247,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Fred F Finklehoffe |
 | playwright | Fred F Finklehoffe |
 
 ## Box Office

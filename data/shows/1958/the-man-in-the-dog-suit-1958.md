@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1958-10-30"
       end: "1958-11-29"
@@ -108,6 +108,10 @@ people:
       role: "director (staging)"
       name: "Ralph Nelson"
       person_id: "91139"
+    - department: "direction"
+      role: "Staging"
+      name: "Ralph Nelson"
+      person_id: "91139"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -116,6 +120,18 @@ people:
       role: "lighting designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "associate producer"
       name: "Lewis Allen"
@@ -123,8 +139,20 @@ people:
     - role: "producer"
       name: "The Producers Theatre"
       person_id: "103880"
+    - role: "Producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+    - role: "Associate Producer"
+      name: "Lewis Allen"
+      person_id: "66985"
   crew:
     - role: "stage manager"
+      name: "Marjorie Winfield"
+      person_id: "74522"
+    - role: "Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
+    - role: "Stage Manager"
       name: "Marjorie Winfield"
       person_id: "74522"
   orchestra: []
@@ -182,7 +210,7 @@ sources:
 
 # The Man in the Dog Suit
 
-*Original play · opened 30 October 1958 at the Walter Kerr Theatre, New York*
+*Original play · opened 30 October 1958 at the Coronet Theatre, New York*
 
 ## Run
 
@@ -190,11 +218,12 @@ sources:
 | --- | --- |
 | Opened | 1958-10-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-11-29 |
 | Performances | 36 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -222,6 +251,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -230,12 +263,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ralph Nelson |
 | director (staging) | Ralph Nelson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Anna Hill Johnstone |
 | lighting designer | Donald Oenslager |
 
@@ -243,6 +280,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Lewis Allen |
+| Business Manager | Victor Samrock |
+| Company Manager | Robert Alex Baron |
+| Press Representative | David Powers, Harvey B Sabinson |
+| Producer | The Producers Theatre |
 | associate producer | Lewis Allen |
 | business manager | Victor Samrock |
 | company manager | Robert Alex Baron |
@@ -253,6 +295,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Marjorie Winfield, Paul Foley |
 | stage manager | Marjorie Winfield |
 
 ## Orchestra
@@ -263,6 +306,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Edwin Corle |
+| Writer | Albert Beich, William H Wright |
 | playwright | William H Wright |
 
 ## Box Office

@@ -408,7 +408,132 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Flunkie; Singer"
+      performer: "Ken Ayers"
+      person_id: "63134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beauty Contestant; Showgirl"
+      performer: "Jean Bartel"
+      person_id: "53434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chambermaid; Singer"
+      performer: "Louise Carlyle"
+      person_id: "69383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flunkie; Singer"
+      performer: "John Michael King"
+      person_id: "58158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flunkie; Singer"
+      performer: "William Krach"
+      person_id: "111012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Chief Senate Clerk"
+      performer: "Mort Marshall"
+      person_id: "81903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Siri"
+      person_id: "pbp-siri"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lawrence Weber"
+      person_id: "65399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attaché"
+      performer: "Tom Wells"
+      person_id: "105671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guide; Senator from Massachusettes; The Chief Justice"
+      performer: "Jack Whiting"
+      person_id: "50748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sightseer; Dancer"
+      performer: "Parker Wilson"
+      person_id: "86745"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Emily Benson"
+      performer: "Vicki Barrett"
+      person_id: "107086"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana Devereaux"
+      performer: "Jean Bartel"
+      person_id: "53434"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam Jenkins"
+      performer: "J Corkey Geil"
+      person_id: "49339"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Throttlebottom"
+      performer: "Mort Marshall"
+      person_id: "81903"
+      covers: null
+      start: null
+      end: null
+    - character: "Matthew Arnold Fulton"
+      performer: "Al McGranary"
+      person_id: "1636"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Turner"
+      performer: "Helen Rice"
+      person_id: "45549"
+      covers: null
+      start: null
+      end: null
+    - character: "Announcer; Chief Senate Clerk; Francis X. Gilhooley"
+      performer: "Tom Wells"
+      person_id: "105671"
+      covers: null
+      start: null
+      end: null
+    - character: "John P. Wintergreen"
+      performer: "Jack Whiting"
+      person_id: "50748"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -436,6 +561,26 @@ people:
       role: "assistant to the orchestrator"
       name: "Seymour Ginzler"
       person_id: "99373"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice Levine"
+      person_id: "77183"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Assistant Orchestrator"
+      name: "Seymour Ginzler"
+      person_id: "99373"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Craig"
+      person_id: "21641"
     - department: "direction"
       role: "director"
       name: "George S Kaufman"
@@ -448,6 +593,18 @@ people:
       role: "assistant to the choreographer"
       name: "Joan Mann"
       person_id: "55969"
+    - department: "direction"
+      role: "Vocal Director"
+      name: "David Craig"
+      person_id: "21641"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Musical Number and Ensemble Staging"
+      name: "Jack Donohue"
+      person_id: "50203"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -456,8 +613,26 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
+      name: "Ben Segal"
+      person_id: "9293"
+    - role: "Producer"
+      name: "Chandler Cowles"
+      person_id: "15796"
+    - role: "Producer"
       name: "Ben Segal"
       person_id: "9293"
   crew:
@@ -470,6 +645,12 @@ people:
     - role: "assistant stage manager"
       name: "Tom Wells"
       person_id: "105671"
+    - role: "General Stage Manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "Stage Manager"
+      name: "Jerry Adler"
+      person_id: "54877"
   orchestra: []
   replacements: []
 box_office:
@@ -501,11 +682,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -541,6 +720,7 @@ The original Broadway production, directed by Kaufman, opened in 1931 and ran fo
 | --- | --- |
 | Opened | 1952-05-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-07-05 |
 | Performances | 72 |
 | Intermissions | 1 |
@@ -557,10 +737,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Sightseer | Parker Wilson |
+| A Sightseer; Dancer | Parker Wilson |
 | Alexander Throttlebottom | Paul Hartman |
+| Announcer; Chief Senate Clerk | Mort Marshall |
 | Attache | Tom Wells |
+| Attaché | Tom Wells |
 | Beauty Contestant | Jean Bartel |
+| Beauty Contestant; Showgirl | Jean Bartel |
 | Chambermaid | Louise Carlyle |
+| Chambermaid; Singer | Louise Carlyle |
 | Chief Flunkey | Al McGranary |
 | Chief Senate Clerk | Mort Marshall |
 | Dancer | Skeet Guenther |
@@ -577,9 +762,13 @@ No pre-Broadway engagement recorded.
 | Emily Benson | Joan Mann |
 | Flunkie | William Krach |
 | Flunkie | Michael King |
+| Flunkie; Singer | William Krach |
+| Flunkie; Singer | John Michael King |
+| Flunkie; Singer | Ken Ayers |
 | Flunkies | Ken Ayers |
 | Francis X. Gilhooley | J Pat O'Malley |
 | Francis X. Gilhooley | Pat O'Malley |
+| Guide; Senator from Massachusettes; The Chief Justice | Jack Whiting |
 | John P. Wintergreen | Jack Carson |
 | Louis Lippman | Robert F Simon |
 | Mary Turner | Betty Oakes |
@@ -594,6 +783,7 @@ No pre-Broadway engagement recorded.
 | Showgirl | Gregg Evans |
 | Showgirl | Jeanne Tyler |
 | Showgirl | Arlene Anderson |
+| Showgirl | Siri |
 | Singer | Warren Galjour |
 | Singer | Claudia Campbell |
 | Singer | Gloria Van Dorpe |
@@ -606,6 +796,7 @@ No pre-Broadway engagement recorded.
 | Singer | Joe Kerrigan |
 | Singer | Keith Kaldenberg |
 | Singer | Larry Weber |
+| Singer | Lawrence Weber |
 | Singer | Norman Clayton |
 | The French Ambassador | Florenz Ames |
 | Vladimir Vidovitch | Abe Stein |
@@ -615,12 +806,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alexander Throttlebottom | Mort Marshall | Understudy/Swing |
+| Announcer; Chief Senate Clerk; Francis X. Gilhooley | Tom Wells | Understudy/Swing |
+| Diana Devereaux | Jean Bartel | Understudy/Swing |
+| Emily Benson | Vicki Barrett | Understudy/Swing |
+| John P. Wintergreen | Jack Whiting | Understudy/Swing |
+| Mary Turner | Helen Rice | Understudy/Swing |
+| Matthew Arnold Fulton | Al McGranary | Understudy/Swing |
+| Sam Jenkins | J Corkey Geil | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | John Morris |
+| Assistant Orchestrator | Seymour Ginzler |
+| Music Orchestrator | Don Walker |
+| Musical Director | Maurice Levine |
+| Musical Supervisor | David Craig |
 | assistant to the musical director | John Morris |
 | assistant to the orchestrator | Seymour Ginzler |
 | composer | George Gershwin |
@@ -632,6 +841,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
+| Musical Number and Ensemble Staging | Jack Donohue |
+| Vocal Director | David Craig |
 | assistant to the choreographer | Joan Mann |
 | choreographer | Jack Donohue |
 | director | George S Kaufman |
@@ -640,6 +852,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Albert R Johnson |
 | costume designer | Irene Sharaff |
 | lighting designer | Peggy Clark |
 
@@ -647,6 +862,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| General Manager | Paul Groll |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Ben Segal, Chandler Cowles |
 | advertising | Lawrence Weiner |
 | general manager | Paul Groll |
 | press representative | Irvin Dorfman |
@@ -656,6 +875,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Joseph Olney |
+| Stage Manager | Jerry Adler |
 | assistant stage manager | Tom Wells |
 | general stage manager | Joseph Olney |
 | stage manager | Jerry Adler |
@@ -668,6 +889,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George S Kaufman, Morrie Ryskind |
+| Dance Arrangements | David Baker |
+| Lyrics | Ira Gershwin |
+| Music | George Gershwin |
+| Music Contractor | Meyer Davis |
+| Production Associate | Charles F. Spalding, William Tiernan |
+| Production Coordinator | Ann Noyes |
 | assistant to irene sharaff | Florence Klotz |
 | bookwriter | Morrie Ryskind |
 | music contractor | Meyer Davis |
@@ -698,14 +926,13 @@ John and Mary settle down to business in the White House.  Her "desk," back-to-b
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

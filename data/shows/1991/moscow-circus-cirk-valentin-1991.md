@@ -219,6 +219,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Alexander \"Sasha\" Frish"
+      person_id: "pbp-alexandersashafrish"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -239,6 +246,26 @@ people:
       role: "artistic director"
       name: "Valentin Gneushev"
       person_id: "106552"
+    - department: "direction"
+      role: "Staging"
+      name: "Bob Bejan"
+      person_id: "11932"
+    - department: "direction"
+      role: "Director"
+      name: "Madame Liudmilla Yairova"
+      person_id: "pbp-madameliudmillayairova"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Pavel Briun"
+      person_id: "88330"
+    - department: "direction"
+      role: "Soviet Technical Director"
+      name: "Andrey Streltsov"
+      person_id: "pbp-andreystreltsov"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Valentin Gneushev"
+      person_id: "106552"
     - department: "design"
       role: "sound designer"
       name: "Alexei Volkov"
@@ -255,6 +282,34 @@ people:
       role: "scenic designer"
       name: "Stephen Bickford"
       person_id: "101202"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stephen Bickford"
+      person_id: "101202"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stephen Bickford"
+      person_id: "101202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Audrey Carter"
+      person_id: "7603"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Rogers"
+      person_id: "99048"
+    - department: "design"
+      role: "Sound Design"
+      name: "Alexei Volkov"
+      person_id: "2793"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lev Novikov"
+      person_id: "66906"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Lev Novikov"
+      person_id: "66906"
   producers:
     - role: "executive producer"
       name: "Bill Franzblau"
@@ -265,8 +320,23 @@ people:
     - role: "producer"
       name: "Steven E Leber"
       person_id: "101641"
+    - role: "Executive Producer"
+      name: "William Franzblau"
+      person_id: "110634"
+    - role: "Producer"
+      name: "Steven E Leber"
+      person_id: "101641"
+    - role: "Producer"
+      name: "Soyuzgoscirk"
+      person_id: "pbp-soyuzgoscirk"
+    - role: "Associate Producer"
+      name: "Marion Leber"
+      person_id: "74119"
   crew:
     - role: "stage manager"
+      name: "Jon Wismer"
+      person_id: "59078"
+    - role: "Stage Manager"
       name: "Jon Wismer"
       person_id: "59078"
   orchestra: []
@@ -353,6 +423,7 @@ sources:
 | --- | --- |
 | Opened | 1991-11-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1991-12-01 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -395,12 +466,17 @@ No pre-Broadway engagement recorded.
 | Performer | Sergey Rudenko |
 | Performer | Sergey Shipunov |
 | Performer | Serogia Loskutov Jr. |
+| Performer | Alexander "Sasha" Frish |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -412,6 +488,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Valentin Gneushev |
+| Choreographer | Pavel Briun |
+| Director | Madame Liudmilla Yairova |
+| Soviet Technical Director | Andrey Streltsov |
+| Staging | Bob Bejan |
 | artistic director | Valentin Gneushev |
 | choreographer | Pavel Briun |
 | director (staging) | Bob Bejan |
@@ -420,6 +501,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Audrey Carter |
+| Hair Design | Lev Novikov |
+| Lighting Design | Stephen Bickford |
+| Make-Up Design | Lev Novikov |
+| Scenic Design | Stephen Bickford |
+| Sound Design | Alexei Volkov, Scott Rogers |
 | costume designer | Audrey Carter |
 | make-up designer | Lev Novikov |
 | scenic designer | Stephen Bickford |
@@ -429,6 +516,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Marion Leber |
+| Company Manager | Brian Cooper |
+| Executive Producer | William Franzblau |
+| General Manager | Marvin A Krauss |
+| New York Press Representative | Peter Cromarty |
+| Producer | Soyuzgoscirk, Steven E Leber |
 | associate producer | Marion Leber |
 | company manager | Brian Cooper |
 | executive producer | Bill Franzblau |
@@ -439,6 +532,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Jon Wismer |
 | stage manager | Jon Wismer |
 
 ## Orchestra
@@ -449,6 +543,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Bob Bejan |
+| Music | Bobby Previte |
+| Production Supervisor | Robert Socha |
+| Vocal Coach | Paula Jean Eisenbarth |
 | bookwriter | Bob Bejan |
 | production supervisor | Robert Socha |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

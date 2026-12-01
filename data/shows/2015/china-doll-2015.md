@@ -13,8 +13,8 @@ dates:
   opening: "2015-12-04"
   closing: "2016-01-31"
 counts:
-  previews: null
-  performances: 0
+  previews: 40
+  performances: 54
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -44,7 +44,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Carson"
+      performer: "Christopher Denham"
+      person_id: "18057"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Carson"
+      performer: "Zachary Fine"
+      person_id: "pbp-zacharyfine"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -52,6 +65,18 @@ people:
       role: "director"
       name: "Pam MacKinnon"
       person_id: "86599"
+    - department: "direction"
+      role: "Director"
+      name: "Pam MacKinnon"
+      person_id: "86599"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Gabriel Vega Weissman"
+      person_id: "pbp-gabrielvegaweissman"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "scenic design"
       name: "Derek McLane"
@@ -64,6 +89,30 @@ people:
       role: "lighting design"
       name: "Russell H Champa"
       person_id: "96954"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Russell H Champa"
+      person_id: "96954"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Caleb Levengood"
+      person_id: "13994"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Justin Partier"
+      person_id: "61588"
   producers:
     - role: "associate producer"
       name: "Deborah Taylor"
@@ -71,7 +120,82 @@ people:
     - role: "producer"
       name: "Gutterman  Winkler"
       person_id: "42301"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Dominion Pictures"
+      person_id: "pbp-dominionpictures"
+    - role: "Producer"
+      name: "Gutterman &amp; Winkler"
+      person_id: "pbp-guttermanampwinkler"
+    - role: "Producer"
+      name: "Barbara Freitag &amp; Company/Catherine Schreiber &amp; Company"
+      person_id: "pbp-barbarafreitagampcompanycatherineschreiberampcompany"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
+      name: "Greenleaf Productions"
+      person_id: "pbp-greenleafproductions"
+    - role: "Producer"
+      name: "Meg Herman"
+      person_id: "pbp-megherman"
+    - role: "Producer"
+      name: "Kathleen K Johnson"
+      person_id: "62494"
+    - role: "Producer"
+      name: "Larry Magid"
+      person_id: "pbp-larrymagid"
+    - role: "Producer"
+      name: "Gabrielle Palitz"
+      person_id: "pbp-gabriellepalitz"
+    - role: "Producer"
+      name: "R&amp;D Theatricals"
+      person_id: "pbp-rampdtheatricals"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Producer"
+      name: "Jessica Genick"
+      person_id: "pbp-jessicagenick"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Associate Producer"
+      name: "James Forbes Sheehan"
+      person_id: "51522"
+    - role: "Associate Producer"
+      name: "Deborah Barrera"
+      person_id: "pbp-deborahbarrera"
+  crew:
+    - role: "Props Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
+    - role: "Production Stage Manager"
+      name: "Matthew Farrell"
+      person_id: "76688"
+    - role: "Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
   orchestra: []
   replacements: []
 box_office:
@@ -177,12 +301,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -218,8 +339,9 @@ China Doll is a two-act play by David Mamet about political corruption and bruta
 | --- | --- |
 | Opened | 2015-12-04 |
 | Previewed from | 2015-10-21 |
+| Previews | 40 |
 | Closed | 2016-01-31 |
-| Performances | unknown |
+| Performances | 54 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Gerald Schoenfeld Theatre, New York |
@@ -233,6 +355,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Carson | Christopher Denham |
 | Mickey Ross | Al Pacino |
 | Performer | Fran Kranz |
 
@@ -240,7 +363,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carson | Zachary Fine | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -250,12 +379,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Gabriel Vega Weissman |
+| Director | Pam MacKinnon |
+| Fight Director | Thomas Schall |
 | director | Pam MacKinnon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | China Lee |
+| Assistant Lighting Designer | Justin Partier |
+| Associate Scenic Designer | Caleb Levengood |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Russell H Champa |
+| Scenic Design | Derek McLane |
 | costume design | Jess Goldstein |
 | lighting design | Russell H Champa |
 | scenic design | Derek McLane |
@@ -264,6 +402,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Aaron Simms |
+| Associate Producer | Deborah Barrera, James Forbes Sheehan |
+| Casting | Bialy/Thomas &amp; Associates, Telsey + Company, William Cantler |
+| Company Manager | Bruce Klinger |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing and Promotions | Jeffrey Richards Associates |
+| Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Rachael Singer |
+| Producer | Barbara Freitag &amp; Company/Catherine Schreiber &amp; Company, Caiola Productions, Dominion Pictures, Gabrielle Palitz, Greenleaf Productions, Gutterman &amp; Winkler, JAM Theatricals, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Jessica Genick, Kathleen K Johnson, Larry Magid, Meg Herman, Patty Baker, R&amp;D Theatricals, Rebecca Gold, Ronald Frankel, Stewart F. Lane/Bonnie Comley, Will Trice |
 | associate producer | Deborah Taylor |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -271,7 +419,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Matthew Farrell |
+| Props Supervisor | Kathy FabianPropstar |
+| Stage Manager | Kenneth J McGee |
 
 ## Orchestra
 
@@ -281,6 +433,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | David Mamet |
+| Production Photographer | Jeremy Daniel |
+| Technical Supervision | Hudson Theatrical Associates |
 | author | David Mamet |
 | playwright | David Mamet |
 
@@ -317,14 +472,10 @@ By the next morning, Mickey realizes that he may have overplayed his hand in las
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

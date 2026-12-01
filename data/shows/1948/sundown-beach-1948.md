@@ -234,12 +234,30 @@ people:
       role: "director (staging)"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Staging"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
+      name: "The Actors Studio"
+      person_id: "103662"
+    - role: "Producer"
+      name: "Louis J Singer"
+      person_id: "69132"
+    - role: "Producer"
       name: "The Actors Studio"
       person_id: "103662"
   crew: []
@@ -315,6 +333,7 @@ Sundown Beach is a 1948 play in two acts by American playwright Bessie Breuer. D
 | --- | --- |
 | Opened | 1948-09-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-09-11 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -365,6 +384,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -373,18 +396,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elia Kazan |
 | director (staging) | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Ben Edwards |
 | lighting designer | Jean Rosenthal |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Louis J Singer, The Actors Studio |
 | producer | The Actors Studio |
 
 ## Stage Crew
@@ -399,6 +426,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bessie Breuer |
 | playwright | Bessie Breuer |
 
 ## Box Office

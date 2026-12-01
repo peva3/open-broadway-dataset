@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-09-01"
   opening: "1978-09-21"
   closing: "1978-11-19"
 counts:
-  previews: null
+  previews: 23
   performances: 69
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1978-09-21"
       end: "1978-11-19"
@@ -177,7 +177,195 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ã“ssip"
+      performer: "Bob Balaban"
+      person_id: "11922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief of Police's wife; Sergeant's widow"
+      performer: "Jean Barker"
+      person_id: "53426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antón Antónovich Skvozník-Dmukhanóvsky"
+      performer: "Theodore Bikel"
+      person_id: "104118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Andréyevna"
+      performer: "Helen Burns"
+      person_id: "45042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rastakóvsky's wife"
+      performer: "Lynne Charnay"
+      person_id: "70490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Svistunóv; Waiter"
+      performer: "Jon DeVries"
+      person_id: "59024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pytor Ivánovich Bóbchinsky"
+      performer: "William Duell"
+      person_id: "110523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marya Antónovna"
+      performer: "Christine Estabrook"
+      person_id: "17919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Koróbkin; Merchant; Míshka"
+      performer: "Timothy Farmer"
+      person_id: "105053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dyershimórda; Iván Lázarevich Rastakóvsky; Merchant"
+      performer: "Bob Harper"
+      person_id: "12019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pytor Ivánovich Dóbchinsky"
+      performer: "Bill McIntyre"
+      person_id: "11208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artémii Filípovich Zemlyaníka"
+      performer: "Bill Nunnery"
+      person_id: "11229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fydor Andréyevich Lyulykóv; Merchant; Priest"
+      performer: "Keith Perry"
+      person_id: "63011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christian Ivánovich Giebner; Merchant"
+      performer: "Warren Pincus"
+      person_id: "109544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Khlopov's wife; Pevrónya Petróvna Poshlyópkina"
+      performer: "Mary Lou Rosato"
+      person_id: "76007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luká Lukítch Khlopov"
+      performer: "Arnold Soboloff"
+      person_id: "6744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amós Fyódorovich Lyápkin-Tyápkin"
+      performer: "Thomas Toner"
+      person_id: "104776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchant; Stepán Illyích Ukhovyórtov"
+      performer: "Peter Van Norden"
+      person_id: "89456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iván Kusmích Shpyókin"
+      performer: "Kenneth Welsh"
+      person_id: "63475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iván Alexándrovich Khlestakóv"
+      performer: "Max Wright"
+      person_id: "77444"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anna Andréyevna"
+      performer: "Lynne Charnay"
+      person_id: "70490"
+      covers: null
+      start: null
+      end: null
+    - character: "Antón Antónovich Skvozník-Dmukhanóvsky"
+      performer: "Jon DeVries"
+      person_id: "59024"
+      covers: null
+      start: null
+      end: null
+    - character: "Christian Ivánovich Giebner; Ã“ssip"
+      performer: "Timothy Farmer"
+      person_id: "105053"
+      covers: null
+      start: null
+      end: null
+    - character: "Amós Fyódorovich Lyápkin-Tyápkin; Stepán Illyích Ukhovyórtov"
+      performer: "Bob Harper"
+      person_id: "12019"
+      covers: null
+      start: null
+      end: null
+    - character: "Iván Kusmích Shpyókin; Luká Lukítch Khlopov"
+      performer: "Keith Perry"
+      person_id: "63011"
+      covers: null
+      start: null
+      end: null
+    - character: "Pytor Ivánovich Bóbchinsky; Pytor Ivánovich Dóbchinsky"
+      performer: "Warren Pincus"
+      person_id: "109544"
+      covers: null
+      start: null
+      end: null
+    - character: "Artémii Filípovich Zemlyaníka"
+      performer: "Peter Van Norden"
+      person_id: "89456"
+      covers: null
+      start: null
+      end: null
+    - character: "Iván Alexándrovich Khlestakóv"
+      performer: "Kenneth Welsh"
+      person_id: "63475"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -187,6 +375,14 @@ people:
       person_id: "68125"
     - department: "direction"
       role: "circle in the square public relations director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Director"
+      name: "Liviu Ciulei"
+      person_id: "68125"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
       name: "Merle Debuskey"
       person_id: "78261"
     - department: "design"
@@ -205,15 +401,40 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karen Schulz"
+      person_id: "61832"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michael Wasula"
+      person_id: "79280"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
     - role: "stage manager"
+      name: "Rick Ralston"
+      person_id: "93351"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
       name: "Rick Ralston"
       person_id: "93351"
   orchestra: []
@@ -262,11 +483,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -292,7 +510,7 @@ sources:
 
 # The Inspector General
 
-*Revival play · opened 21 September 1978 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 21 September 1978 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -307,12 +525,13 @@ The Inspector General (1933 film), a Czech historical comedy film based on Gogol
 | Field | Value |
 | --- | --- |
 | Opened | 1978-09-21 |
-| Previewed from | — |
+| Previewed from | 1978-09-01 |
+| Previews | 23 |
 | Closed | 1978-11-19 |
 | Performances | 69 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -323,11 +542,30 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Amós Fyódorovich Lyápkin-Tyápkin | Thomas Toner |
+| Anna Andréyevna | Helen Burns |
+| Antón Antónovich Skvozník-Dmukhanóvsky | Theodore Bikel |
+| Artémii Filípovich Zemlyaníka | Bill Nunnery |
 | Avdotya | Renee Lippin |
+| Chief of Police's wife; Sergeant's widow | Jean Barker |
+| Christian Ivánovich Giebner; Merchant | Warren Pincus |
+| Dyershimórda; Iván Lázarevich Rastakóvsky; Merchant | Bob Harper |
+| Fydor Andréyevich Lyulykóv; Merchant; Priest | Keith Perry |
+| Iván Alexándrovich Khlestakóv | Max Wright |
+| Iván Kusmích Shpyókin | Kenneth Welsh |
+| Khlopov's wife; Pevrónya Petróvna Poshlyópkina | Mary Lou Rosato |
+| Koróbkin; Merchant; Míshka | Timothy Farmer |
+| Luká Lukítch Khlopov | Arnold Soboloff |
+| Marya Antónovna | Christine Estabrook |
 | Merchant | Warren Pincus |
 | Merchant | Bob Harper |
+| Merchant; Stepán Illyích Ukhovyórtov | Peter Van Norden |
 | Priest | Keith Perry |
+| Pytor Ivánovich Bóbchinsky | William Duell |
+| Pytor Ivánovich Dóbchinsky | Bill McIntyre |
+| Rastakóvsky's wife | Lynne Charnay |
 | Sergeant's widow | Jean Barker |
+| Svistunóv; Waiter | Jon DeVries |
 | Unnamed role | Theodore Bikel |
 | Unnamed role | Thomas Toner |
 | Unnamed role | Timothy Farmer |
@@ -344,12 +582,26 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Mary Lou Rosato |
 | Unnamed role | Max Wright |
 | Unnamed role | Peter Van Norden |
+| Ã“ssip | Bob Balaban |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amós Fyódorovich Lyápkin-Tyápkin; Stepán Illyích Ukhovyórtov | Bob Harper | Understudy/Swing |
+| Anna Andréyevna | Lynne Charnay | Understudy/Swing |
+| Antón Antónovich Skvozník-Dmukhanóvsky | Jon DeVries | Understudy/Swing |
+| Artémii Filípovich Zemlyaníka | Peter Van Norden | Understudy/Swing |
+| Christian Ivánovich Giebner; Ã“ssip | Timothy Farmer | Understudy/Swing |
+| Iván Alexándrovich Khlestakóv | Kenneth Welsh | Understudy/Swing |
+| Iván Kusmích Shpyókin; Luká Lukítch Khlopov | Keith Perry | Understudy/Swing |
+| Pytor Ivánovich Bóbchinsky; Pytor Ivánovich Dóbchinsky | Warren Pincus | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -359,6 +611,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Public Relations Director | Merle Debuskey |
+| Director | Liviu Ciulei |
 | circle in the square public relations director | Merle Debuskey |
 | director | Liviu Ciulei |
 
@@ -366,6 +620,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Hair Design | Michael Wasula |
+| Lighting Design | F Mitchell Dana |
+| Scenic Design | Karen Schulz |
 | costume designer | William Ivey Long |
 | hair designer | Michael Wasula |
 | lighting designer | F Mitchell Dana |
@@ -375,6 +633,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting Consultant | Lynn Kressel |
+| Circle in the Square Press Representative | David Roggensack |
+| Company Manager | William Conn |
+| Producer | Circle in the Square |
 | advertising | Ash  LeDonne |
 | casting consultant | Lynn Kressel |
 | circle in the square press representative | David Roggensack |
@@ -385,6 +648,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | Rick Ralston |
 | production stage manager | Randall Brooks |
 | stage manager | Rick Ralston |
 
@@ -396,6 +661,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Betsy Hulick |
+| Writer | Nikolai Vassilievitch Gogol |
 | playwright | Nikolai Vassilievitch Gogol |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -423,15 +690,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

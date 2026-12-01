@@ -119,6 +119,14 @@ people:
       role: "conductor"
       name: "Paolo Giaquinto"
       person_id: "86717"
+    - department: "music"
+      role: "Conductor"
+      name: "Emerson Buckley"
+      person_id: "pbp-emersonbuckley"
+    - department: "music"
+      role: "Conductor"
+      name: "Paolo Giaquinto"
+      person_id: "86717"
     - department: "direction"
       role: "director"
       name: "G S Eyssell"
@@ -127,11 +135,22 @@ people:
       role: "director (staging)"
       name: "Mario Valle"
       person_id: "73940"
+    - department: "direction"
+      role: "Director"
+      name: "G S Eyssell"
+      person_id: "37370"
+    - department: "direction"
+      role: "Staging"
+      name: "Mario Valle"
+      person_id: "73940"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Fortune Gallo"
+      person_id: "34460"
+    - role: "Producer"
       name: "Fortune Gallo"
       person_id: "34460"
   crew: []
@@ -208,6 +227,7 @@ For Verdi, the three years were filled with musical activity; work on this opera
 | --- | --- |
 | Opened | 1944-04-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-05-07 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -241,10 +261,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Emerson Buckley, Paolo Giaquinto |
 | composer | Giuseppe Verdi |
 | conductor | Paolo Giaquinto |
 
@@ -252,6 +277,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | G S Eyssell |
+| Staging | Mario Valle |
 | director | G S Eyssell |
 | director (staging) | Mario Valle |
 
@@ -263,6 +290,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Fortune Gallo |
 | producer | Fortune Gallo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -278,6 +306,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Salvatore Cammarano |
+| Music | Giuseppe Verdi |
+| Source Material | Antonio García Gutiérrez |
 | librettist | Salvatore Cammarano |
 
 ## Box Office

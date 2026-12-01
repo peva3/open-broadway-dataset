@@ -226,12 +226,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Reynolds"
+      performer: "Donald McClelland"
+      person_id: "24323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl"
+      performer: "Ludi Claire"
+      person_id: "70071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Stranger"
+      performer: "Carl Judd"
+      person_id: "14315"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "design"
@@ -242,12 +267,30 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alice Gibson"
+      person_id: "3279"
   producers:
     - role: "producer"
       name: "Max Gordon"
       person_id: "77337"
+    - role: "Producer"
+      name: "Max Gordon"
+      person_id: "77337"
   crew:
     - role: "general stage manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "General Stage Manager"
       name: "Joseph Olney"
       person_id: "59894"
   orchestra: []
@@ -313,6 +356,7 @@ sources:
 | --- | --- |
 | Opened | 1951-02-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-03-03 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -328,9 +372,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Girl | Ludi Claire |
 | A Girl | Ludie Claire |
 | A Maid | Vickie Marsden |
 | A Stranger | Carl C Judd |
+| A Stranger | Carl Judd |
 | A Waiter | Ralph Longley |
 | Alice | Eileen Burns |
 | Bessie Palmer | Jean Casto |
@@ -348,6 +394,7 @@ No pre-Broadway engagement recorded.
 | Miss Murney | Vera Fuller Mellish |
 | Motorcycle Officer | Joseph Hardy |
 | Mr. Reynolds | Donald C McClelland |
+| Mr. Reynolds | Donald McClelland |
 | Mrs. Carpenter | Kathleen Bolton |
 | Mrs. Reynolds | Ruth Hammond |
 | Peter Mitchell | Michael Wager |
@@ -363,6 +410,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -371,12 +422,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alice Gibson |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Alice Gibson |
 | scenic designer | Donald Oenslager |
 
@@ -384,12 +439,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Gordon |
 | producer | Max Gordon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Joseph Olney |
 | general stage manager | Joseph Olney |
 
 ## Orchestra
@@ -400,6 +457,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George S Kaufman, Heywood Hale Broun, Leueen MacGrath |
 | playwright | Leueen MacGrath |
 
 ## Box Office

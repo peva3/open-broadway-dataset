@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1956-12-01"
+      end: "1957-02-02"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Colonial Theatre"
-        city: "Boston"
-        start: "1956-12-01"
-        end: "1957-02-02"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -345,7 +345,213 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dr. Pangloss; Martin"
+      performer: "Max Adrian"
+      person_id: "77289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cunegonde; Scrub Lady"
+      performer: "Barbara Cook"
+      person_id: "8186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Sofronia; Old Lady"
+      performer: "Irra Petina"
+      person_id: "48700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man; Marquis Milton"
+      performer: "Boris Aplon"
+      person_id: "12474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alchemist; Duke of Naples; Singer; Very Old Inquisitor"
+      performer: "Charles Aschmann"
+      person_id: "15908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; King of Hesse; Very, Very Old Insquisitor"
+      performer: "Conrad Bain"
+      person_id: "19492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arab Conjurer; Croupier; Singer"
+      performer: "Robert Barry"
+      person_id: "93745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Toothly; Officer; Singer"
+      performer: "George Blackwell"
+      person_id: "38387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ferone; Lawyer"
+      performer: "William Chapman"
+      person_id: "110381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar; Junkman"
+      performer: "Robert Cosden"
+      person_id: "93916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Cutely; Singer"
+      performer: "Dori Davis"
+      person_id: "24593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jack DeLon"
+      person_id: "50187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dutch Man; Officer; Singer"
+      performer: "Tony Drake"
+      person_id: "105878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Wine-Seller"
+      performer: "Stanley Grover"
+      person_id: "100885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Soothly; Singer"
+      performer: "Fred Jones"
+      person_id: "36483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pilgrim Mother; Singer"
+      performer: "Dorothy Krebill"
+      person_id: "25210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Henry F Lawrence"
+      person_id: "46112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron; Prince Ivan; Singer"
+      performer: "Robert Mesrobian"
+      person_id: "94538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bear; Dancer"
+      performer: "Charles Morrell"
+      person_id: "16763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Woman"
+      performer: "Doris Okerson"
+      person_id: "24730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor of Buenos Aires"
+      performer: "William Edward Olvis"
+      person_id: "pbp-williamedwardolvis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar; Lady Richmond; Officer; Singer"
+      performer: "Thomas Pyle"
+      person_id: "104712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hesse's General; Prefect of Police"
+      performer: "Norman Roland"
+      person_id: "85482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar; Dutch Lady; Grocery Lady; Singer"
+      performer: "Margaret Roy"
+      person_id: "72632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Atheist; Bear Man; Pilgrim Father; Singer"
+      performer: "Robert Rue"
+      person_id: "94761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess; French Lady"
+      performer: "Maud Scheerer"
+      person_id: "76913"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Governor"
+      performer: "Tony Drake"
+      person_id: "105878"
+      covers: null
+      start: null
+      end: null
+    - character: "Candide"
+      performer: "Stanley Grover"
+      person_id: "100885"
+      covers: null
+      start: null
+      end: null
+    - character: "Old Lady"
+      performer: "Dorothy Krebill"
+      person_id: "25210"
+      covers: null
+      start: null
+      end: null
+    - character: "Cunegonde"
+      performer: "Margaret Moser"
+      person_id: "72585"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -365,6 +571,18 @@ people:
       role: "musical director"
       name: "Samuel Krachmalnick"
       person_id: "98367"
+    - department: "music"
+      role: "Musical Director"
+      name: "Samuel Krachmalnick"
+      person_id: "98367"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hershy Kay"
+      person_id: "46901"
     - department: "direction"
       role: "choreographer"
       name: "Anna Sokolow"
@@ -377,6 +595,18 @@ people:
       role: "director"
       name: "Tyrone Guthrie"
       person_id: "106367"
+    - department: "direction"
+      role: "Director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Wallace Seibert"
+      person_id: "108849"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anna Sokolow"
+      person_id: "5696"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -385,10 +615,32 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Ethel Linder Reiner"
       person_id: "32100"
+    - role: "Producer"
+      name: "Ethel Reiner"
+      person_id: "32170"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
   crew:
     - role: "stage manager"
       name: "Jack Merigold"
@@ -396,6 +648,15 @@ people:
     - role: "production stage manager"
       name: "Peter Zeisler"
       person_id: "89495"
+    - role: "Production Stage Manager"
+      name: "Peter Zeisler"
+      person_id: "89495"
+    - role: "Stage Manager"
+      name: "Jack Merigold"
+      person_id: "50499"
+    - role: "Stage Manager"
+      name: "Joseph Bernard"
+      person_id: "59422"
   orchestra: []
   replacements: []
 box_office:
@@ -494,7 +755,7 @@ awards:
     result: "nominated"
     recipient: "Oliver Smith"
     recipient_type: "person"
-    person_id: null
+    person_id: "85993"
     productions:
       - "A Clearing in the Woods"
       - "Candide"
@@ -518,18 +779,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -550,7 +806,7 @@ sources:
 
 # Candide
 
-*Original musical · opened 01 December 1956 at the Colonial Theatre, Boston*
+*Original musical · opened 01 December 1956 at the Martin Beck Theatre, New York*
 
 ## Summary
 
@@ -563,31 +819,38 @@ The operetta was first performed in 1956 with a libretto by Lillian Hellman, but
 | --- | --- |
 | Opened | 1956-12-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-02-02 |
 | Performances | 73 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Colonial Theatre | Boston | 1956-12-01 | 1957-02-02 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| Alchemist; Duke of Naples; Singer; Very Old Inquisitor | Charles Aschmann |
 | Arab Conjurer | Robert Barry |
+| Arab Conjurer; Croupier; Singer | Robert Barry |
+| Atheist; Bear Man; Pilgrim Father; Singer | Robert Rue |
 | Baron/Prince Ivan | Robert Mesrobian |
+| Baron; Prince Ivan; Singer | Robert Mesrobian |
+| Bear; Dancer | Charles Morrell |
 | Beggar | Robert Cosden |
+| Beggar; Dutch Lady; Grocery Lady; Singer | Margaret Roy |
+| Beggar; Junkman | Robert Cosden |
+| Beggar; Lady Richmond; Officer; Singer | Thomas Pyle |
 | Candide | Robert Rounseville |
 | Captain | Conrad Bain |
+| Captain; King of Hesse; Very, Very Old Insquisitor | Conrad Bain |
 | Cunegonde/Scrub Lady | Barbara Cook |
+| Cunegonde; Scrub Lady | Barbara Cook |
 | Dancer | Carmen Gutierrez |
 | Dancer | Charles Czarny |
 | Dancer | Charles Morrell |
@@ -597,32 +860,48 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Liane Plane |
 | Dancer | Marvin Gordon |
 | Dr. Pangloss/Martin | Max Adrian |
+| Dr. Pangloss; Martin | Max Adrian |
 | Duchess | Maud Scheerer |
+| Duchess; French Lady | Maud Scheerer |
 | Dutch Lady | Margaret Roy |
+| Dutch Man; Officer; Singer | Tony Drake |
 | Ferone | William Chapman |
+| Ferone; Lawyer | William Chapman |
 | Governor of Buenos Aires | William Olvis |
+| Governor of Buenos Aires | William Edward Olvis |
+| Hesse's General; Prefect of Police | Norman Roland |
 | Infant Casmira | Maria Novotna |
 | Lady Cutely | Dori Davis |
+| Lady Cutely; Singer | Dori Davis |
 | Lady Soothly | Fred Jones |
+| Lady Soothly; Singer | Fred Jones |
 | Lady Toothly | George Blackwell |
+| Lady Toothly; Officer; Singer | George Blackwell |
+| Madame Sofronia; Old Lady | Irra Petina |
+| Man; Marquis Milton | Boris Aplon |
 | Marquis Milton | Boris Aplon |
 | Maximilian | Louis Edmonds |
 | Officers | Thomas Pyle |
 | Old Lady/Madame Sofronia | Irra Petina |
 | Performer | Carmen Mathews |
 | Pilgrim Father | Robert Rue |
+| Pilgrim Mother; Singer | Dorothy Krebill |
 | Prefect of Police | Norman Roland |
 | Singer | Tony Drake |
 | Singer | Vivian Laurence |
 | Singer | Dorothy Krebill |
 | Singer | Dorothy White |
+| Singer | Henry F Lawrence |
 | Singer | Henry Lawrence |
 | Singer | Jack De Lon |
+| Singer | Jack DeLon |
 | Singer | Lois Monroe |
 | Singer | Mara Shorr |
 | Singer | Mollie Knight |
 | Singer | Naomi Farr |
 | Singer | Peggyann Alderman |
+| Singer; Wine-Seller | Stanley Grover |
+| Singer; Woman | Doris Okerson |
 | Sultan Milton | Joseph Bernard |
 | Very Old Inquisitor | Charles Aschmann |
 | Wine-Seller | Stanley Grover |
@@ -632,12 +911,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Candide | Stanley Grover | Understudy/Swing |
+| Cunegonde | Margaret Moser | Understudy/Swing |
+| Governor | Tony Drake | Understudy/Swing |
+| Old Lady | Dorothy Krebill | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Samuel Krachmalnick |
+| Orchestrations | Hershy Kay, Leonard Bernstein |
 | composer | Leonard Bernstein |
 | lyricist | Richard Wilbur |
 | musical director | Samuel Krachmalnick |
@@ -647,6 +937,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Anna Sokolow, Wallace Seibert |
+| Director | Tyrone Guthrie |
 | assistant to the director | Tom Brown |
 | choreographer | Anna Sokolow |
 | director | Tyrone Guthrie |
@@ -655,6 +947,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Hair Design | Ronald Demann |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Oliver Smith |
 | costume designer | Irene Sharaff |
 | hair designer | Ronald De Mann |
 
@@ -662,6 +958,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Josseph Moss |
+| Press Representative | Ben Washer, Howard Newman |
+| Producer | Ethel Reiner, Lester Osterman Jr. |
 | press representative | Howard Newman |
 | producer | Ethel Linder Reiner |
 
@@ -669,6 +968,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Zeisler |
+| Stage Manager | Jack Merigold, Joseph Bernard |
 | production stage manager | Peter Zeisler |
 | stage manager | Jack Merigold |
 
@@ -680,6 +981,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel "Candide" by | Voltaire |
+| Book | Lillian Hellman |
+| Lyrics | Dorothy Parker, John Latouche, Richard Wilbur |
+| Music | Leonard Bernstein |
 | bookwriter | Lillian Hellman |
 | production associate | Thomas Hammond |
 | source material (based on novel) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -722,15 +1027,12 @@ In a luxurious palazzo of Venice ("Money, Money, Money"), Cunegonde turns …
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-05-24"
-  closing: null
+  closing: "1932-07-01"
 counts:
   previews: null
   performances: 51
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1932-05-24"
-      end: null
+      end: "1932-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Zoe King"
+      performer: "Marion Evensen"
+      person_id: "74039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Thompson"
+      performer: "Thomas B Findlay"
+      person_id: "104344"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,8 +108,16 @@ people:
       role: "technical director"
       name: "Isaac Benisch"
       person_id: "48852"
+    - department: "direction"
+      role: "Director"
+      name: "Shepard Traube"
+      person_id: "99749"
     - department: "design"
       role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -105,8 +127,17 @@ people:
     - role: "producer (by arrangement with)"
       name: "Shepard Traube"
       person_id: "99749"
+    - role: "Associated Producer"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - role: "Producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
   crew:
     - role: "stage manager"
+      name: "Arthur Ebbets"
+      person_id: "6967"
+    - role: "Stage Manager"
       name: "Arthur Ebbets"
       person_id: "6967"
   orchestra: []
@@ -144,7 +175,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -173,12 +203,13 @@ sources:
 | --- | --- |
 | Opened | 1932-05-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-07-01 |
 | Performances | 51 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -189,12 +220,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Laurence Hereford | Osgood Perkins |
+| Mr. Thompson | Thomas B Findlay |
 | Mr. Thompson | Thomas Findlay |
 | Mrs. Hawkins | Florence Edney |
 | Mrs. Thompson | Josephine Hull |
 | Neil Barton | Franchot Tone |
 | Sheila Pennington | Jane Cowl |
 | Tessie | Mary Newnham Davis |
+| Zoe King | Marion Evensen |
 | Zoe King | Marion Evenson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -202,6 +235,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -211,18 +248,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Shepard Traube |
 | technical director | Isaac Benisch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Shepard Traube |
+| Company Manager | Harry Essex |
+| General Manager | Boris Kaplan |
+| Producer | Arch Selwyn |
 | company manager | Harry Essex |
 | general manager | Boris Kaplan |
 | producer | Arch Selwyn |
@@ -232,6 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Arthur Ebbets |
 | stage manager | Arthur Ebbets |
 
 ## Orchestra
@@ -242,6 +286,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Technical Staff | Isaac Benisch |
+| Writer | Merrill Rogers |
 | playwright | Merrill Rogers |
 | theatre owner / operator | The Selwyns |
 
@@ -263,7 +309,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

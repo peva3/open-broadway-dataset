@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-12-10"
   opening: "1983-02-13"
   closing: "1983-08-07"
 counts:
-  previews: null
+  previews: 69
   performances: 199
   intermissions: 1
 runtime_minutes: null
@@ -247,7 +247,174 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Old Merlin; Old Soldier"
+      performer: "George Lee Andrews"
+      person_id: "39020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acolyte; Manservant"
+      performer: "Alan Brasington"
+      person_id: "1770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Creature of the Glade; Ensemble"
+      performer: "Robin Cleaver"
+      person_id: "95125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fire"
+      performer: "Spence Ford"
+      person_id: "100667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Creature of the Glade; Ensemble"
+      performer: "Ramon Galindo"
+      person_id: "91245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady of the Court"
+      performer: "Pat Gorman"
+      person_id: "86799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Merlin's Vision; Water"
+      performer: "Debby Henning"
+      person_id: "22650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady of the Court"
+      performer: "Leslie Hicks"
+      person_id: "66699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Air; Ensemble; Lady of the Court"
+      performer: "Robyn Lee"
+      person_id: "95219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Creature of the Glade; Ensemble"
+      performer: "Todd Lester"
+      person_id: "105241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Fred C. Mann III"
+      person_id: "pbp-fredcmanniii"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Queen's Companion"
+      performer: "Gregory Mitchell"
+      person_id: "41993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earth; Ensemble; Lady of the Court"
+      performer: "Peggy Parten"
+      person_id: "88652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady of the Court"
+      performer: "Iris Revson"
+      person_id: "48633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Creature of the Glade; Ensemble"
+      performer: "Claudia Shell"
+      person_id: "18862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur; Young Merlin"
+      performer: "Christian Slater"
+      person_id: "17837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Creature of the Glade; Ensemble"
+      performer: "Robert Tanna"
+      person_id: "94878"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Acolyte; Manservant; Wizard"
+      performer: "David Asher"
+      person_id: "21505"
+      covers: null
+      start: null
+      end: null
+    - character: "Old Merlin; Old Soldier; Wizard"
+      performer: "Alan Brasington"
+      person_id: "1770"
+      covers: null
+      start: null
+      end: null
+    - character: "Ariadne"
+      performer: "Leslie Hicks"
+      person_id: "66699"
+      covers: null
+      start: null
+      end: null
+    - character: "The Queen"
+      performer: "Sandy Laufer"
+      person_id: "98548"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur; Young Merlin"
+      performer: "Ron Meier"
+      person_id: "95651"
+      covers: null
+      start: null
+      end: null
+    - character: "Merlin"
+      performer: "Andrew Hill Newman"
+      person_id: "4719"
+      covers: null
+      start: null
+      end: null
+    - character: "Philomena"
+      performer: "Claudia Shell"
+      person_id: "18862"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Fergus"
+      performer: "Robert Warners"
+      person_id: "94964"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -275,6 +442,38 @@ people:
       role: "dance music arranger"
       name: "Mark Hummel"
       person_id: "74669"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Spear"
+      person_id: "22302"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Fred Mangella"
+      person_id: "36533"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Elmer Bernstein"
+      person_id: "30145"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Larry Wilcox"
+      person_id: "64826"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "David Spear"
+      person_id: "22302"
+    - department: "direction"
+      role: "Director"
+      name: "Ivan Reitman"
+      person_id: "49127"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Christopher Chadman"
+      person_id: "18039"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Billy Wilson"
+      person_id: "11637"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -295,11 +494,54 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Magic Technical Supervisor and Designer"
+      name: "Glen Priest"
+      person_id: "40933"
+    - department: "design"
+      role: "Magic Designer and Creative Coordinator"
+      name: "Jim Steinmeyer"
+      person_id: "55566"
   producers:
     - role: "producer"
       name: "Ivan Reitman"
       person_id: "49127"
     - role: "associate producer"
+      name: "Joe Medjuck"
+      person_id: "56426"
+    - role: "Producer"
+      name: "Ivan Reitman"
+      person_id: "49127"
+    - role: "Producer"
+      name: "Columbia Pictures Stage Productions, Inc."
+      person_id: "pbp-columbiapicturesstageproductionsinc"
+    - role: "Producer"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Associate Producer"
       name: "Joe Medjuck"
       person_id: "56426"
   crew:
@@ -312,6 +554,15 @@ people:
     - role: "production stage manager"
       name: "Jeff Lee"
       person_id: "54195"
+    - role: "Production Stage Manager"
+      name: "Jeff Lee"
+      person_id: "54195"
+    - role: "Stage Manager"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "Assistant Stage Manager"
+      name: "B J Allen"
+      person_id: "7929"
   orchestra: []
   replacements: []
 box_office:
@@ -418,11 +669,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -458,7 +706,8 @@ Merlin is a musical based on a concept by popular illusionist Doug Henning and B
 | Field | Value |
 | --- | --- |
 | Opened | 1983-02-13 |
-| Previewed from | — |
+| Previewed from | 1982-12-10 |
+| Previews | 69 |
 | Closed | 1983-08-07 |
 | Performances | 199 |
 | Intermissions | 1 |
@@ -475,12 +724,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Acolyte | Alan Brasington |
+| Acolyte; Manservant | Alan Brasington |
+| Air; Ensemble; Lady of the Court | Robyn Lee |
 | Ariadne | Michelle Nicastro |
 | Arthur | Christian Slater |
 | Arthur | Ron Meier |
+| Arthur; Young Merlin | Christian Slater |
 | Creature of the Glade | Todd Lester |
 | Creature of the Glade | Robert Tanna |
 | Creature of the Glade | Robin Cleaver |
+| Creature of the Glade; Ensemble | Todd Lester |
+| Creature of the Glade; Ensemble | Claudia Shell |
+| Creature of the Glade; Ensemble | Ramon Galindo |
+| Creature of the Glade; Ensemble | Robert Tanna |
+| Creature of the Glade; Ensemble | Robin Cleaver |
+| Earth; Ensemble; Lady of the Court | Peggy Parten |
 | Ensemble | Spence Ford |
 | Ensemble | Claudia Shell |
 | Ensemble | David Asher |
@@ -495,10 +753,18 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Warners |
 | Ensemble | Robyn Lee |
 | Ensemble | Sandy Laufer |
+| Ensemble | Fred C. Mann III |
+| Ensemble; Fire | Spence Ford |
+| Ensemble; Lady of the Court | Iris Revson |
+| Ensemble; Lady of the Court | Leslie Hicks |
+| Ensemble; Lady of the Court | Pat Gorman |
+| Ensemble; Merlin's Vision; Water | Debby Henning |
+| Ensemble; The Queen's Companion | Gregory Mitchell |
 | Lady of the Court | Pat Gorman |
 | Lady of the Court | Peggy Parten |
 | Merlin | Doug Henning |
 | Merlin's Vision | Debby Henning |
+| Old Merlin; Old Soldier | George Lee Andrews |
 | Old Soldier | George Lee Andrews |
 | Philomena | Rebecca Wright |
 | Prince Fergus | Nathan Lane |
@@ -510,12 +776,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Acolyte; Manservant; Wizard | David Asher | Understudy/Swing |
+| Ariadne | Leslie Hicks | Understudy/Swing |
+| Arthur; Young Merlin | Ron Meier | Understudy/Swing |
+| Merlin | Andrew Hill Newman | Understudy/Swing |
+| Old Merlin; Old Soldier; Wizard | Alan Brasington | Understudy/Swing |
+| Philomena | Claudia Shell | Understudy/Swing |
+| Prince Fergus | Robert Warners | Understudy/Swing |
+| The Queen | Sandy Laufer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Fred Mangella |
+| Incidental Music | Elmer Bernstein |
+| Musical Director | David Spear |
+| Orchestrator | Larry Wilcox |
+| Vocal Arrangements | David Spear |
 | assistant conductor | Fred Mangella |
 | composer | Elmer Bernstein |
 | dance music arranger | Mark Hummel |
@@ -525,12 +809,22 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Billy Wilson, Christopher Chadman |
+| Director | Ivan Reitman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Ted Azar |
+| Lighting Design | Tharon Musser |
+| Magic Designer and Creative Coordinator | Jim Steinmeyer |
+| Magic Technical Supervisor and Designer | Glen Priest |
+| Scenic Design | Robin Wagner |
+| Sound Design | Abe Jacob |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ted Azar |
 | lighting designer | Tharon Musser |
@@ -541,6 +835,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Diener / Hauser / Bates &amp; Co., Inc. |
+| Associate Producer | Joe Medjuck |
+| Casting | Pulvino &amp; Howard, Ltd. |
+| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
+| General Press Representative | The Merlin Group, Ltd. |
+| Marketing | The Merlin Group, Ltd. |
+| Producer | Columbia Pictures Stage Productions, Inc., Ivan Reitman, James M Nederlander, Marvin A Krauss |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Joe Medjuck |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -552,6 +853,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | B J Allen |
+| Production Stage Manager | Jeff Lee |
+| Stage Manager | Bonnie Panson |
 | assistant stage manager | B J Allen |
 | production stage manager | Jeff Lee |
 | stage manager | Bonnie Panson |
@@ -564,6 +868,22 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Illusion Development and Construction | Wellington Enterprises |
+| Animals | Judy Glassey, Rick Glassey |
+| Book | Richard Levinson, William Link |
+| Conception | Barbara De Angelis, Doug Henning |
+| Dance Arrangements | Mark Hummel |
+| Illusion Development and Construction | John Gaughan |
+| Illusion Engineer | Steve Kirsner, William Kennedy |
+| Lyrics | Don Black |
+| Magic Consultant | Charles Reynolds |
+| Magic Illusions Created | Doug Henning |
+| Music | Elmer Bernstein |
+| Musical Coordinator | John Monaco |
+| Photographer | Peter Cunningham |
+| Production Supervisor | Jeff Hamlin |
+| Pyrotechnics | Steve Kirsner |
+| Technical Coordinator | Arthur P Siccardi |
 | conceiver | Doug Henning |
 | musical coordinator | John Monaco |
 | production photographer | Peter Cunningham |
@@ -599,14 +919,12 @@ The story focuses on the legendary wizard Merlin, not as an elderly man as he is
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

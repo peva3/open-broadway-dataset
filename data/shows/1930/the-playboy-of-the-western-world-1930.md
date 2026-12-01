@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-01-02"
-  closing: null
+  closing: "1930-01-25"
 counts:
   previews: null
   performances: 27
@@ -22,7 +22,7 @@ venues:
     - name: "Irish Theatre"
       city: "New York"
       start: "1930-01-02"
-      end: null
+      end: "1930-01-25"
       note: null
   pre_broadway:
     flagged: false
@@ -142,12 +142,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sara Tansey"
+      performer: "Ann Mitchel"
+      person_id: "pbp-annmitchel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael James Flaherty"
+      performer: "Royal Dana Tracey"
+      person_id: "pbp-royaldanatracey"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Miceal Breathnach"
+      person_id: "78396"
+    - department: "direction"
+      role: "Director"
       name: "Miceal Breathnach"
       person_id: "78396"
   producers: []
@@ -186,7 +204,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -225,12 +242,13 @@ The play is known for its use of the poetic, evocative language of Hiberno-Engli
 | --- | --- |
 | Opened | 1930-01-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-01-25 |
 | Performances | 27 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Irish Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -246,9 +264,11 @@ No pre-Broadway engagement recorded.
 | Jimmy Farrell | JS McLaughlin |
 | Margaret Flaherty | Betty Murray |
 | Michael James Flaherty | Dana Tracey |
+| Michael James Flaherty | Royal Dana Tracey |
 | Nelly | Cele McLaughlin |
 | Old Mahon | Jess Sidney |
 | Philly Cullen | Francis Kennelly |
+| Sara Tansey | Ann Mitchel |
 | Shawn Keogh | George Mitchem |
 | Susan Brady | Alice Erhardt |
 | Townsperson | Walter Murphy |
@@ -263,6 +283,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -271,6 +295,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Miceal Breathnach |
 | director (staging) | Miceal Breathnach |
 
 ## Design
@@ -293,6 +318,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Millington Synge |
 | playwright | John Millington Synge |
 
 ## Box Office
@@ -314,7 +340,6 @@ Eventually Christy's father, Mahon, who had actually only been  wounded, tracks 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

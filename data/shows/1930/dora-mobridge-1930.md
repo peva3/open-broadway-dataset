@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-04-19"
-  closing: null
+  closing: "1930-04-30"
 counts:
   previews: null
   performances: 9
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1930-04-19"
-      end: null
+      end: "1930-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Halliam Bosworth"
+      person_id: "42991"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,10 +129,17 @@ people:
       role: "director"
       name: "J Kent Thurber"
       person_id: "49574"
+    - department: "direction"
+      role: "Director"
+      name: "J Kent Thurber"
+      person_id: "49574"
   producers:
     - role: "producer"
       name: "Louis I Isquith"
       person_id: "69129"
+    - role: "Producer"
+      name: "Louis Isquith"
+      person_id: "pbp-louisisquith"
   crew: []
   orchestra: []
   replacements: []
@@ -162,7 +176,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +205,13 @@ sources:
 | --- | --- |
 | Opened | 1930-04-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-04-30 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,6 +232,7 @@ No pre-Broadway engagement recorded.
 | Mr. Thomas | Hamilton Christy |
 | Mr. Wallace | Thomas M Reynolds |
 | Mrs. Hartley | Isabelle Winlocke |
+| Performer | Halliam Bosworth |
 | Will Mobridge | Hallam Bosworth |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -225,6 +240,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -234,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | J Kent Thurber |
 | director | J Kent Thurber |
 
 ## Design
@@ -244,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Louis Isquith |
 | producer | Louis I Isquith |
 
 ## Stage Crew
@@ -258,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Adeline Leitzbach |
 | playwright | Adeline Leitzbach |
 
 ## Box Office
@@ -278,7 +300,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-12-07"
   opening: "1972-12-12"
   closing: "1973-02-04"
 counts:
-  previews: null
+  previews: 5
   performances: 63
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1972-12-12"
       end: "1973-02-04"
@@ -163,12 +163,58 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Robert Lincoln"
+      performer: "Dennis Cooney"
+      person_id: "23018"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Lincoln"
+      performer: "Leora Dana"
+      person_id: "66575"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Edwards"
+      performer: "Lois De Banzie"
+      person_id: "68311"
+      covers: null
+      start: null
+      end: null
+    - character: "Lizzie Keckley"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      covers: null
+      start: null
+      end: null
+    - character: "Lewis Baker; Tad Lincoln"
+      performer: "George Connolly"
+      person_id: "38537"
+      covers: null
+      start: null
+      end: null
+    - character: "Ninnian Edwards; Senator Austin"
+      performer: "Macon McCalman"
+      person_id: "71213"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Harlan"
+      performer: "Madelon Thomas"
+      person_id: "71381"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George Schaefer"
+      person_id: "39374"
+    - department: "direction"
+      role: "Director"
       name: "George Schaefer"
       person_id: "39374"
     - department: "design"
@@ -179,6 +225,18 @@ people:
       role: "lighting designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "associate producer"
       name: "Michael Kasdan"
@@ -186,6 +244,15 @@ people:
     - role: "producer"
       name: "1973"
       person_id: "103975"
+    - role: "Producer"
+      name: "Theater 1973"
+      person_id: "pbp-theater1973"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Associate Producer"
+      name: "Michael Kasdan"
+      person_id: "78834"
   crew:
     - role: "stage manager"
       name: "Charles Kindl"
@@ -193,6 +260,12 @@ people:
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "Production Stage Manager"
+      name: "Mark Wright"
+      person_id: "74847"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
   orchestra: []
   replacements: []
 box_office:
@@ -254,11 +327,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -284,7 +354,7 @@ sources:
 
 # The Last of Mrs. Lincoln
 
-*Original play · opened 12 December 1972 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 12 December 1972 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -297,12 +367,13 @@ Harris and Wilkinson reprised their roles in the 1976 television film adaptation
 | Field | Value |
 | --- | --- |
 | Opened | 1972-12-12 |
-| Previewed from | — |
+| Previewed from | 1972-12-07 |
+| Previews | 5 |
 | Closed | 1973-02-04 |
 | Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -337,7 +408,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elizabeth Edwards | Lois De Banzie | Understudy/Swing |
+| Lewis Baker; Tad Lincoln | George Connolly | Understudy/Swing |
+| Lizzie Keckley | Urylee Leonardos | Understudy/Swing |
+| Mary Harlan | Madelon Thomas | Understudy/Swing |
+| Mary Lincoln | Leora Dana | Understudy/Swing |
+| Ninnian Edwards; Senator Austin | Macon McCalman | Understudy/Swing |
+| Robert Lincoln | Dennis Cooney | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -347,12 +430,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Schaefer |
 | director | George Schaefer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | William Ritman |
+| Scenic Design | William Ritman |
 | costume designer | Noel Taylor |
 | lighting designer | William Ritman |
 
@@ -360,6 +447,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Michael Kasdan |
+| Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
+| Producer | The American National Theatre and Academy, Theater 1973 |
 | associate producer | Michael Kasdan |
 | press representative | Harriett Trachtenberg |
 | producer | 1973 |
@@ -368,6 +458,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mark Wright |
+| Stage Manager | Charles Kindl |
 | production stage manager | Mark Wright |
 | stage manager | Charles Kindl |
 
@@ -379,6 +471,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Prideaux |
 | playwright | James Prideaux |
 
 ## Box Office
@@ -406,15 +499,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

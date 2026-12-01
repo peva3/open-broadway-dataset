@@ -13,7 +13,7 @@ dates:
   opening: "1977-03-17"
   closing: "1977-05-22"
 counts:
-  previews: null
+  previews: 23
   performances: 77
   intermissions: 0
 runtime_minutes: null
@@ -342,6 +342,7 @@ Shakespeare's use of poetic dramatic structure (including effects such as switch
 | --- | --- |
 | Opened | 1977-03-17 |
 | Previewed from | — |
+| Previews | 23 |
 | Closed | 1977-05-22 |
 | Performances | 77 |
 | Intermissions | 0 |
@@ -390,6 +391,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

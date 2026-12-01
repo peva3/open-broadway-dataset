@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-03-10"
   opening: "1966-03-18"
   closing: "1966-03-26"
 counts:
-  previews: null
+  previews: 5
   performances: 3
   intermissions: 1
 runtime_minutes: null
@@ -255,7 +255,143 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Professor George Ritter"
+      performer: "Theodore Bikel"
+      person_id: "104118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Don Crabtree"
+      person_id: "23931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dean Stewart; Maurice"
+      performer: "Charles Durning"
+      person_id: "16205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solange"
+      performer: "Lilo"
+      person_id: "pbp-lilo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise; Ensemble"
+      performer: "Marlena Lustik"
+      person_id: "74873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sailor"
+      performer: "Dom Angelo"
+      person_id: "23850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kay Cole"
+      person_id: "62820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joanna Rush"
+      person_id: "pbp-joannarush"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Hal Norman"
+      person_id: "42921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Scott Salmon"
+      person_id: "99052"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Professor George Ritter"
+      performer: "Peter Johl"
+      person_id: "89252"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny"
+      performer: "Dom Angelo"
+      person_id: "23850"
+      covers: null
+      start: null
+      end: null
+    - character: "Havana"
+      performer: "Madge Cameron"
+      person_id: "71403"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry"
+      performer: "Joel Conrad"
+      person_id: "56568"
+      covers: null
+      start: null
+      end: null
+    - character: "Artie"
+      performer: "Charles Durning"
+      person_id: "16205"
+      covers: null
+      start: null
+      end: null
+    - character: "John Harmon"
+      performer: "Tommy Karaty"
+      person_id: "105737"
+      covers: null
+      start: null
+      end: null
+    - character: "Solange"
+      performer: "Simon McQueen"
+      person_id: "100291"
+      covers: null
+      start: null
+      end: null
+    - character: "Maurice; Paul"
+      performer: "Hal Norman"
+      person_id: "42921"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill; Monty; Sourball"
+      performer: "Martin Ross"
+      person_id: "75347"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Owen, Jr."
+      performer: "Scott Salmon"
+      person_id: "99052"
+      covers: null
+      start: null
+      end: null
+    - character: "Duchess"
+      performer: "Fran Stevens"
+      person_id: "34500"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -275,12 +411,32 @@ people:
       role: "musical director"
       name: "Sherman Frank"
       person_id: "99788"
+    - department: "music"
+      role: "Musical Director"
+      name: "Sherman Frank"
+      person_id: "99788"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Larry Wilcox"
+      person_id: "64826"
     - department: "direction"
       role: "director"
       name: "José Quintero"
       person_id: "60421"
     - department: "direction"
       role: "choreographer"
+      name: "Valerie Bettis"
+      person_id: "106579"
+    - department: "direction"
+      role: "Director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Music numbers and dances staging"
+      name: "Marvin Gordon"
+      person_id: "75466"
+    - department: "direction"
+      role: "Choreographer"
       name: "Valerie Bettis"
       person_id: "106579"
     - department: "design"
@@ -295,6 +451,22 @@ people:
       role: "scenic designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Costume Design"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Design"
+      name: "V C Fuqua"
+      person_id: "106487"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -302,11 +474,23 @@ people:
     - role: "associate producer"
       name: "Monty Shaff"
       person_id: "81760"
+    - role: "Producer"
+      name: "Guy de la Passardiere"
+      person_id: "pbp-guydelapassardiere"
+    - role: "Associate Producer"
+      name: "Monty Shaff"
+      person_id: "81760"
   crew:
     - role: "production stage manager"
       name: "Henri Caubisens"
       person_id: "45897"
     - role: "stage manager"
+      name: "Herman Magidson"
+      person_id: "46818"
+    - role: "Production Stage Manager"
+      name: "Henri Caubisens"
+      person_id: "45897"
+    - role: "Stage Manager"
       name: "Herman Magidson"
       person_id: "46818"
   orchestra: []
@@ -340,12 +524,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -371,7 +552,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1966-03-18 |
-| Previewed from | — |
+| Previewed from | 1966-03-10 |
+| Previews | 5 |
 | Closed | 1966-03-26 |
 | Performances | 3 |
 | Intermissions | 1 |
@@ -391,6 +573,7 @@ No pre-Broadway engagement recorded.
 | Artie | Coley Worth |
 | Bill | Ben Bryant |
 | Danny | Richard Tone |
+| Dean Stewart; Maurice | Charles Durning |
 | Duchess | Fran Stevens |
 | Duchess | Madge Cameron |
 | Ellis | Ellis Larkins |
@@ -399,37 +582,64 @@ No pre-Broadway engagement recorded.
 | Ensemble | Altovise Gore |
 | Ensemble | Iva March |
 | Ensemble | Joel Conrad |
+| Ensemble | Kay Cole |
 | Ensemble | Marlena Lustik |
 | Ensemble | Martin Ross |
 | Ensemble | Mervin Crook |
 | Ensemble | Barbara Saatan |
 | Ensemble | Peter Hamparian |
 | Ensemble | Rita O'Connor |
+| Ensemble | Scott Salmon |
 | Ensemble | Scotty Salmon |
+| Ensemble | Joanna Rush |
+| Ensemble; Sailor | Dom Angelo |
 | Harry | Tommy Karaty |
 | Havana | Travis Hudson |
 | John Harmon | Gary Krawford |
+| Louise; Ensemble | Marlena Lustik |
 | Maurice | Charles Durning |
 | Monty | Al Nesor |
+| Paul | Don Crabtree |
 | Performer | Theodore Bikel |
 | Performer | Don Crabtree |
 | Performer | Hal Norman |
 | Performer | Jo Anna Lehmann |
 | Performer | Kay Cole |
+| Policeman | Hal Norman |
+| Professor George Ritter | Theodore Bikel |
 | Professor George Ritter | Peter Johl |
 | Sailor | Dom Angelo |
+| Solange | Lilo |
 | Sourball | Robert H Rovin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Owen, Jr. | Scott Salmon | Understudy/Swing |
+| Artie | Charles Durning | Understudy/Swing |
+| Bill; Monty; Sourball | Martin Ross | Understudy/Swing |
+| Danny | Dom Angelo | Understudy/Swing |
+| Duchess | Fran Stevens | Understudy/Swing |
+| Harry | Joel Conrad | Understudy/Swing |
+| Havana | Madge Cameron | Understudy/Swing |
+| John Harmon | Tommy Karaty | Understudy/Swing |
+| Maurice; Paul | Hal Norman | Understudy/Swing |
+| Professor George Ritter | Peter Johl | Understudy/Swing |
+| Solange | Simon McQueen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Larry Wilcox |
+| Musical Director | Sherman Frank |
 | composer | Ellington |
 | lyricist | Fred Tobias |
 | musical director | Sherman Frank |
@@ -439,6 +649,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Valerie Bettis |
+| Director | José Quintero |
+| Music numbers and dances staging | Marvin Gordon |
 | choreographer | Valerie Bettis |
 | director | José Quintero |
 
@@ -446,6 +659,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Albert Wolsky, Patricia Zipprodt |
+| Lighting Design | V C Fuqua |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Patricia Zipprodt |
 | lighting designer | V C Fuqua |
 | scenic designer | Will Steven Armstrong |
@@ -454,6 +670,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Monty Shaff |
+| Press Representative | Bill Doll, Dick Spittel, Midori Tsuji, Robert Ganshaw |
+| Producer | Guy de la Passardiere |
 | associate producer | Monty Shaff |
 | press representative | Midori Tsuji |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -462,6 +681,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Henri Caubisens |
+| Stage Manager | Herman Magidson |
 | production stage manager | Henri Caubisens |
 | stage manager | Herman Magidson |
 
@@ -473,6 +694,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Jerome Weidman |
+| Lyrics | Frederick K. Tobias, Marshall Barer |
+| Music | Duke Ellington |
 | bookwriter | Jerome Weidman |
 | production consultant | Charles Conaway |
 
@@ -494,8 +718,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -503,7 +725,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -13,13 +13,13 @@ dates:
   opening: "1970-05-06"
   closing: "1970-05-09"
 counts:
-  previews: null
+  previews: 1
   performances: 5
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1970-05-06"
       end: "1970-05-09"
@@ -51,6 +51,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gayef"
+      performer: "Marshall Borden"
+      person_id: "74973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Feerce"
+      performer: "Richard Curnock"
+      person_id: "92635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Post Office Official; Tramp"
+      performer: "Pat Freni"
+      person_id: "pbp-patfreni"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Varya"
+      performer: "Bonnie Hurren"
+      person_id: "pbp-bonniehurren"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyoubof Ranyevskaya"
+      performer: "Jenny Laird"
+      person_id: "54659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotta"
+      performer: "Janet McIntire"
+      person_id: "pbp-janetmcintire"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simeonof-Pischic"
+      performer: "William Needles"
+      person_id: "111228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "David Richmond"
+      person_id: "pbp-davidrichmond"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dunyasha"
+      performer: "Rhonda Rose"
+      person_id: "pbp-rhondarose"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trofimof"
+      performer: "Jeremy Rowe"
+      person_id: "pbp-jeremyrowe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anya"
+      performer: "Andrea Stonorov"
+      person_id: "4602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Station Master"
+      performer: "James Sutorius"
+      person_id: "52191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yasha"
+      performer: "Michael Tolaydo"
+      person_id: "79234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lopahin"
+      performer: "Toby Tompkins"
+      person_id: "105201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yepihodof"
+      performer: "KC Wilson"
+      person_id: "61671"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -59,6 +164,14 @@ people:
       role: "director"
       name: "John Fernald"
       person_id: "57443"
+    - department: "direction"
+      role: "Director"
+      name: "John Fernald"
+      person_id: "57443"
+    - department: "direction"
+      role: "ANTA Executive Director"
+      name: "Jean Dalrymple"
+      person_id: "53503"
     - department: "design"
       role: "lighting designer"
       name: "Pat Simmons"
@@ -71,6 +184,18 @@ people:
       role: "costume designer"
       name: "Ross B Young"
       person_id: "96381"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard David"
+      person_id: "92642"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ross B Young"
+      person_id: "96381"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Simmons"
+      person_id: "86866"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -78,7 +203,25 @@ people:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "ANTA Executive Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Original Producer"
+      name: "Meadow Brook Theater"
+      person_id: "pbp-meadowbrooktheater"
+  crew:
+    - role: "Stage Manager"
+      name: "Leon Leake"
+      person_id: "pbp-leonleake"
+    - role: "Stage Manager"
+      name: "Bruce L. Blakemore"
+      person_id: "pbp-brucelblakemore"
+    - role: "Stage Manager"
+      name: "John Page Blakemore"
+      person_id: "pbp-johnpageblakemore"
   orchestra: []
   replacements: []
 box_office:
@@ -116,7 +259,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -138,7 +280,7 @@ sources:
 
 # The Cherry Orchard
 
-*Revival play · opened 06 May 1970 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 06 May 1970 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -151,11 +293,12 @@ The play revolves around an aristocratic Russian landowner who returns to her fa
 | --- | --- |
 | Opened | 1970-05-06 |
 | Previewed from | — |
+| Previews | 1 |
 | Closed | 1970-05-09 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -166,15 +309,34 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Anya | Andrea Stonorov |
+| Charlotta | Janet McIntire |
+| Dunyasha | Rhonda Rose |
+| Feerce | Richard Curnock |
+| Gayef | Marshall Borden |
 | Gayev, Leonid Andreyevich | Marshall Borden |
+| Guest | David Richmond |
+| Lopahin | Toby Tompkins |
 | Lopakhin, Ermolai Alekseevich | Toby Tompkins |
+| Lyoubof Ranyevskaya | Jenny Laird |
+| Post Office Official; Tramp | Pat Freni |
 | Ranevskaya, Lyubov Andreevna | Jenny Laird |
+| Simeonof-Pischic | William Needles |
+| Station Master | James Sutorius |
+| Trofimof | Jeremy Rowe |
+| Varya | Bonnie Hurren |
+| Yasha | Michael Tolaydo |
+| Yepihodof | KC Wilson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -184,12 +346,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| ANTA Executive Director | Jean Dalrymple |
+| Director | John Fernald |
 | director | John Fernald |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ross B Young |
+| Lighting Design | Pat Simmons |
+| Scenic Design | Richard David |
 | costume designer | Ross B Young |
 | lighting designer | Pat Simmons |
 | scenic designer | Richard David |
@@ -198,12 +365,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| ANTA Executive Producer | Alfred De Liagre, Jr. |
+| General Press Representative | David Roggensack, Howard Atlee |
+| Original Producer | Meadow Brook Theater |
+| Producer | The American National Theatre and Academy |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Bruce L. Blakemore, John Page Blakemore, Leon Leake |
 
 ## Orchestra
 
@@ -211,7 +384,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Anton Chekhov |
 
 ## Box Office
 
@@ -240,7 +415,6 @@ At the end of August, Ranevskaya's party is held. Musicians play while the famil
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

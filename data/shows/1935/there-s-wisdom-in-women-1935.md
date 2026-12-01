@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-10-30"
-  closing: null
+  closing: "1935-12-07"
 counts:
   previews: null
   performances: 46
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1935-10-30"
-      end: null
+      end: "1935-12-07"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Carl Ploettzer"
+      performer: "Alfred A Hesse"
+      person_id: "2855"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,12 +115,23 @@ people:
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "DA Doran"
+      person_id: "20384"
+    - role: "Producer"
       name: "DA Doran"
       person_id: "20384"
   crew: []
@@ -151,7 +169,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,7 +195,7 @@ sources:
 
 # There's Wisdom in Women
 
-*Original play · opened 30 October 1935 at the Cort Theatre (Broadway), New York*
+*Original play · opened 30 October 1935 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -191,12 +208,13 @@ In his review for The New York Times, Brooks Atkinson said the play was "old hat
 | --- | --- |
 | Opened | 1935-10-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-12-07 |
 | Performances | 46 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -206,6 +224,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Carl Ploettzer | Alfred A Hesse |
 | Carl Ploettzer | Alfredo Hessé |
 | Cecilia Wandover | Betty Lawford |
 | Ella | Jane Bancroft |
@@ -223,6 +242,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -231,18 +254,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | DA Doran |
 | producer | DA Doran |
 
 ## Stage Crew
@@ -257,6 +283,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph O Kesselring |
 | playwright | Joseph O Kesselring |
 
 ## Box Office
@@ -277,7 +304,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

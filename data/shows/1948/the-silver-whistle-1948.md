@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Hoadley"
+      performer: "Frances E Brandt"
+      person_id: "34607"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -154,6 +161,18 @@ people:
       role: "director"
       name: "Paul Crabtree"
       person_id: "87529"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Crabtree"
+      person_id: "87529"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Joseph Heidt"
+      person_id: "90523"
+    - department: "direction"
+      role: "Assistant Publicity Director"
+      name: "Peggy Phillips"
+      person_id: "88661"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -162,10 +181,25 @@ people:
       role: "scenic designer"
       name: "Herbert Brodkin"
       person_id: "46539"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "assistant stage manager"
       name: "Chase Soltez"
@@ -173,6 +207,12 @@ people:
     - role: "stage manager"
       name: "Philip S Barry"
       person_id: "89836"
+    - role: "Stage Manager"
+      name: "Philip S Barry"
+      person_id: "89836"
+    - role: "Assistant Stage Manager"
+      name: "Chase Soltez"
+      person_id: "17435"
   orchestra: []
   replacements: []
 box_office:
@@ -243,6 +283,7 @@ The Silver Whistle is a play by Robert E. McEnroe. It ran for 219 performances o
 | --- | --- |
 | Opened | 1948-11-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-05-28 |
 | Performances | 219 |
 | Intermissions | 0 |
@@ -263,6 +304,7 @@ No pre-Broadway engagement recorded.
 | Emmett | George Mathews |
 | Father Shay | Charles Hart |
 | Miss Hoadley | Frances Brandt |
+| Miss Hoadley | Frances E Brandt |
 | Miss Tripp | Eleanor Wilson |
 | Mr. Beach | Edward Platt |
 | Mr. Beebe | William Lynn |
@@ -281,6 +323,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -289,6 +335,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Publicity Director | Peggy Phillips |
+| Director | Paul Crabtree |
+| Publicity Director | Joseph Heidt |
 | director | Paul Crabtree |
 | publicity director | Joseph Heidt |
 
@@ -296,6 +345,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Lighting Design | Herbert Brodkin |
+| Scenic Design | Herbert Brodkin |
 | costume designer | Ernest Schrapps |
 | scenic designer | Herbert Brodkin |
 
@@ -303,6 +355,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Skinner |
+| Producer | The Theatre Guild |
 | company manager | Richard Skinner |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -310,6 +364,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Chase Soltez |
+| Stage Manager | Philip S Barry |
 | assistant stage manager | Chase Soltez |
 | stage manager | Philip S Barry |
 
@@ -321,6 +377,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
+| Writer | Robert E McEnroe |
 | playwright | Robert E McEnroe |
 | production supervisor | Lawrence Langner |
 

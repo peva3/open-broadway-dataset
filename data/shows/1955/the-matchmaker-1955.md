@@ -142,7 +142,54 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Patricia Cutts"
+      person_id: "86960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Diana Rivers"
+      person_id: "23312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius Hackl"
+      performer: "Arthur Hill"
+      person_id: "7063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Scanlon"
+      performer: "Phil Leeds"
+      person_id: "89594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ermengarde"
+      performer: "Prunella Scales"
+      person_id: "pbp-prunellascales"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Horace Vandergelder"
+      performer: "C K Alexander"
+      person_id: "13772"
+      covers: null
+      start: null
+      end: null
+    - character: "Stage Manager"
+      performer: "Ben Janney"
+      person_id: "9220"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -150,11 +197,29 @@ people:
       role: "director"
       name: "Tyrone Guthrie"
       person_id: "106367"
+    - department: "direction"
+      role: "Director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
     - department: "design"
       role: "scenic designer"
       name: "Tanya Moiseiwitsch"
       person_id: "103065"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
+  producers:
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Rex Partington"
@@ -162,8 +227,34 @@ people:
     - role: "production stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Production Stage Manager"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Stage Manager"
+      name: "Rex Partington"
+      person_id: "92330"
+    - role: "Production Stage Manager"
+      name: "Rex Partington"
+      person_id: "92330"
+    - role: "Stage Manager"
+      name: "Howard Stone"
+      person_id: "47546"
+    - role: "Stage Manager"
+      name: "Earl Simmons"
+      person_id: "26440"
+    - role: "Stage Manager"
+      name: "Edward Diamond"
+      person_id: "pbp-edwarddiamond"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mari Lynn"
+      person_id: "73043"
+      character: "Ermengarde"
+    - role: "Replacement Performer"
+      name: "Timothy Findley"
+      person_id: "pbp-timothyfindley"
+      character: "Rudolf"
 box_office:
   source: null
   first_week: null
@@ -242,11 +333,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -284,6 +373,7 @@ The Matchmaker is a 1954 Broadway play by Thornton Wilder, a rewritten version o
 | --- | --- |
 | Opened | 1955-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-02-02 |
 | Performances | 486 |
 | Intermissions | 0 |
@@ -304,10 +394,13 @@ No pre-Broadway engagement recorded.
 | August | John Milligan |
 | Barnaby Tucker | Robert Morse |
 | Cornelius Hackl | Arthur Hill |
+| Cornelius Hackl | Arthur Hill |
+| Ermengarde | Prunella Scales |
 | Gertrude | Charity Grace |
 | Horace Vandergelder | C K Alexander |
 | Horace Vandergelder | Loring Smith |
 | Irene Molloy | Eileen Herlie |
+| Joe Scanlon | Phil Leeds |
 | Joe Scanlon | Philip Leeds |
 | Malachi Stack | Patrick McAlinney |
 | Minnie Fay | Rosamund Greenwood |
@@ -315,12 +408,24 @@ No pre-Broadway engagement recorded.
 | Miss Van Huysen's Cook | Christine Thomas |
 | Mrs. Dolly Gallagher Levi | Ruth Gordon |
 | Rudolf | William Lanteau |
+| Unnamed role | Diana Rivers |
+| Unnamed role | Patricia Cutts |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Horace Vandergelder | C K Alexander | Understudy/Swing |
+| Stage Manager | Ben Janney | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ermengarde | Mari Lynn | Replacement Performer |
+| Rudolf | Timothy Findley | Replacement Performer |
 
 ## Music
 
@@ -330,18 +435,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tyrone Guthrie |
 | director | Tyrone Guthrie |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tanya Moiseiwitsch |
+| Scenic Design | Tanya Moiseiwitsch |
 | scenic designer | Tanya Moiseiwitsch |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Assistant Company Manager | Roy A Somlyo |
+| Company Manager | Harold Kusell, Tom Powers |
+| General Manager | Jack Schlissel |
+| General Press Representative | Dick Weaver |
+| Press Representative | Harvey B Sabinson, Max Eisen |
+| Producer | David Merrick, The Theatre Guild |
 | advertising | Fred Golden |
 | assistant company manager | Roy A Somlyo |
 | company manager | Tom Powers |
@@ -353,6 +468,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Rex Partington, Samuel Liff |
+| Stage Manager | Earl Simmons, Edward Diamond, Howard Stone, Rex Partington |
 | production stage manager | Samuel Liff |
 | stage manager | Rex Partington |
 
@@ -364,6 +481,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Einen Jux Will Sich Machen" by | Johann Nestroy |
+| Nestroy's play based on "A Day Well Spent" by | John Oxenford |
+| Production Supervisor | David Merrick |
+| Writer | Thornton Wilder |
 | playwright | Thornton Wilder |
 | production supervisor | David Merrick |
 | theatre owner / operator | Magoro Operating Corporation |
@@ -395,14 +516,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

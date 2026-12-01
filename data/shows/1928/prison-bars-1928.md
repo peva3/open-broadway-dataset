@@ -65,6 +65,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sir Gaston"
+      performer: "O. J. Gude, Jr."
+      person_id: "pbp-ojgudejr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,6 +80,12 @@ people:
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
+    - role: "Producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
+      name: "The Manhattan Little Theatre Club, Inc."
+      person_id: "pbp-themanhattanlittletheatreclubinc"
   crew: []
   orchestra: []
   replacements: []
@@ -138,6 +151,7 @@ sources:
 | --- | --- |
 | Opened | 1928-05-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-05-09 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -157,6 +171,7 @@ No pre-Broadway engagement recorded.
 | Performer | Nat Nazarro Jr. |
 | Richard Coeur de Lion | Horace Canning |
 | Sir Gaston | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Sir Gaston | O. J. Gude, Jr. |
 | Sir Harold | Carl Bixby |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -164,6 +179,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -181,6 +200,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Manhattan Little Theatre Club, Inc., Walter Hartwig |
 | producer | Walter Hartwig |
 
 ## Stage Crew
@@ -195,6 +215,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Carl Bixby |
 | playwright | Carl Bixby |
 
 ## Box Office

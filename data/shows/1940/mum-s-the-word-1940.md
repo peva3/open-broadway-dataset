@@ -52,7 +52,30 @@ people:
       role: "lyricist"
       name: "Hiram Sherman"
       person_id: "47087"
-  producers: []
+    - department: "music"
+      role: "Incidental Music"
+      name: "Ludwig van+Beethoven"
+      person_id: "70097"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Frédéric Chopin"
+      person_id: "37233"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Modest Mussorgsky"
+      person_id: "pbp-modestmussorgsky"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Christoph Willibald Gluck"
+      person_id: "pbp-christophwillibaldgluck"
+    - department: "direction"
+      role: "Director"
+      name: "Al Webster"
+      person_id: "1705"
+  producers:
+    - role: "Producer"
+      name: "Jimmy Savo"
+      person_id: "55699"
   crew: []
   orchestra: []
   replacements: []
@@ -118,6 +141,7 @@ sources:
 | --- | --- |
 | Opened | 1940-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-12-14 |
 | Performances | 12 |
 | Intermissions | 1 |
@@ -142,15 +166,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Christoph Willibald Gluck, Frédéric Chopin, Ludwig van+Beethoven, Modest Mussorgsky |
 | lyricist | Hiram Sherman |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Al Webster |
 
 ## Design
 
@@ -158,7 +189,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jimmy Savo |
 
 ## Stage Crew
 
@@ -170,7 +203,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music "Tampered With" | Jimmy Savo |
+| Verbal Annotations | Hiram Sherman |
 
 ## Box Office
 

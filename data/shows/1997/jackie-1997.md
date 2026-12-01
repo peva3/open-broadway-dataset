@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-10-11"
   opening: "1997-11-10"
   closing: "1998-03-01"
 counts:
-  previews: null
+  previews: 34
   performances: 128
   intermissions: 0
 runtime_minutes: null
@@ -114,7 +114,100 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Chorus; American, French citizens, Greeks, appliances and furniture; Biff Hutchinson III; Bjorn; Bobby Kennedy; Hugh Auchincloss"
+      performer: "Bill Camp"
+      person_id: "11069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American, French citizens, Greeks, appliances and furniture; Ron Galella; Secret Service; The Rat Pack"
+      performer: "Sam Catlin"
+      person_id: "98052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American, French citizens, Greeks, appliances and furniture; Aristotle Onassis; Calvin; Charles Bartlett; Charles Collingwood, CBS News; Joe Kennedy; Mur Doch; Teddy Kennedy; Truman Capote; Ward Johnson"
+      performer: "Thomas Derrah"
+      person_id: "104429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American, French citizens, Greeks, appliances and furniture; Christina Onassis; Lee Bouvier; Pat Kennedy; Susan"
+      performer: "Gretchen Egolf"
+      person_id: "42067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American, French citizens, Greeks, appliances and furniture; Betty Fretz; Eunice Kennedy; Howard K. Smith; Inga; Janet Bouvier; Sotheby's Auctioneer; Zapruder's Secretary"
+      performer: "Lisa Emery"
+      person_id: "67980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American, French citizens, Greeks, appliances and furniture; Secret Service"
+      performer: "Linda Marie Larson"
+      person_id: "67788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American, French citizens, Greeks, appliances and furniture; Marilyn Monroe; Martha Bartlett; Rose Kennedy; Sander Vanocer"
+      performer: "Kristine Nielsen"
+      person_id: "64183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American, French citizens, Greeks, appliances and furniture; John Fitzgerald Kennedy; Ron Galella"
+      performer: "Victor Slezak"
+      person_id: "107241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Chorus; Abraham Zapruder; American, French citizens, Greeks, appliances and furniture; Black Jack Bouvier; Frank Sinatra; Jean Kennedy; John Husted; Monty; Oleg Cassini; Richard Nixon"
+      performer: "Derek Smith"
+      person_id: "23130"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "A Chorus; Abraham Zapruder; Biff Hutchinson III; Bjorn; Black Jack Bouvier; Bobby Kennedy; Calvin; Charles Bartlett; Charles Collingwood, CBS News; Frank Sinatra; Jean Kennedy; Joe Kennedy; John Husted; Monty; Mur Doch; Oleg Cassini; Richard Nixon; Teddy Kennedy; Truman Capote; Ward Johnson"
+      performer: "Sam Catlin"
+      person_id: "98052"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacqueline Kennedy"
+      performer: "Gretchen Egolf"
+      person_id: "42067"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Fretz; Christina Onassis; Eunice Kennedy; Howard K. Smith; Inga; Janet Bouvier; Lee Bouvier; Marilyn Monroe; Martha Bartlett; Pat Kennedy; Rose Kennedy; Sander Vanocer; Sotheby's Auctioneer; Susan; Zapruder's Secretary"
+      performer: "Linda Marie Larson"
+      person_id: "67788"
+      covers: null
+      start: null
+      end: null
+    - character: "A Chorus; Aristotle Onassis; Biff Hutchinson III; Bjorn; Bobby Kennedy; Calvin; Charles Bartlett; Charles Collingwood, CBS News; Hugh Auchincloss; Joe Kennedy; John Fitzgerald Kennedy; Mur Doch; Ron Galella; Secret Service; Teddy Kennedy; The Rat Pack; Truman Capote; Ward Johnson"
+      performer: "Kent Adams"
+      person_id: "63518"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Fretz; Christina Onassis; Eunice Kennedy; Howard K. Smith; Inga; Janet Bouvier; Lee Bouvier; Marilyn Monroe; Martha Bartlett; Pat Kennedy; Rose Kennedy; Sander Vanocer; Secret Service; Sotheby's Auctioneer; Susan; Zapruder's Secretary"
+      performer: "Maggie Moore"
+      person_id: "71648"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -132,6 +225,18 @@ people:
       person_id: "70519"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Stacey Pepper"
+      person_id: "100746"
+    - department: "direction"
+      role: "Director"
+      name: "Gip Hoppe"
+      person_id: "40670"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Lynne Taylor Corbett"
+      person_id: "70519"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Stacey Pepper"
       person_id: "100746"
     - department: "design"
@@ -178,6 +283,46 @@ people:
       role: "costume designer"
       name: "Susan Santoian"
       person_id: "102181"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Santoian"
+      person_id: "102181"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "J Hagenbuckle"
+      person_id: "49492"
+    - department: "design"
+      role: "Hair Design"
+      name: "Don Swanson"
+      person_id: "24117"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Lauren Helpern"
+      person_id: "65073"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Daniel Kuchar"
+      person_id: "20973"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Caudle"
+      person_id: "pbp-davidcaudle"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Sheafe Walker"
+      person_id: "99604"
   producers:
     - role: "producer"
       name: "Mark Schwartz"
@@ -185,6 +330,24 @@ people:
     - role: "associate producer"
       name: "Moin Kirmani"
       person_id: "81472"
+    - role: "Producer"
+      name: "Bob Cuillo"
+      person_id: "pbp-bobcuillo"
+    - role: "Producer"
+      name: "Roger Dean"
+      person_id: "pbp-rogerdean"
+    - role: "Producer"
+      name: "Jackie International, Inc"
+      person_id: "pbp-jackieinternationalinc"
+    - role: "Producer"
+      name: "Mark Schwartz"
+      person_id: "74795"
+    - role: "Associate Producer"
+      name: "Moin Kirmani"
+      person_id: "81472"
+    - role: "Original Producer"
+      name: "The Cambridge Theatre Company, Ltd."
+      person_id: "pbp-thecambridgetheatrecompanyltd"
   crew:
     - role: "production stage manager"
       name: "James Harker"
@@ -195,8 +358,21 @@ people:
     - role: "stage manager"
       name: "Lindsey Ferguson"
       person_id: "67869"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Lindsey Ferguson"
+      person_id: "67869"
+    - role: "Assistant Stage Manager"
+      name: "Kent Adams"
+      person_id: "63518"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sam Catlin"
+      person_id: "98052"
+      character: "Hugh Auchincloss"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-10-12"
@@ -331,11 +507,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -363,7 +536,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1997-11-10 |
-| Previewed from | — |
+| Previewed from | 1997-10-11 |
+| Previews | 34 |
 | Closed | 1998-03-01 |
 | Performances | 128 |
 | Intermissions | 0 |
@@ -380,6 +554,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Chorus | Bill Camp |
+| A Chorus; Abraham Zapruder; American, French citizens, Greeks, appliances and furniture; Black Jack Bouvier; Frank Sinatra; Jean Kennedy; John Husted; Monty; Oleg Cassini; Richard Nixon | Derek Smith |
+| A Chorus; American, French citizens, Greeks, appliances and furniture; Biff Hutchinson III; Bjorn; Bobby Kennedy; Hugh Auchincloss | Bill Camp |
+| American, French citizens, Greeks, appliances and furniture; Aristotle Onassis; Calvin; Charles Bartlett; Charles Collingwood, CBS News; Joe Kennedy; Mur Doch; Teddy Kennedy; Truman Capote; Ward Johnson | Thomas Derrah |
+| American, French citizens, Greeks, appliances and furniture; Betty Fretz; Eunice Kennedy; Howard K. Smith; Inga; Janet Bouvier; Sotheby's Auctioneer; Zapruder's Secretary | Lisa Emery |
+| American, French citizens, Greeks, appliances and furniture; Christina Onassis; Lee Bouvier; Pat Kennedy; Susan | Gretchen Egolf |
+| American, French citizens, Greeks, appliances and furniture; John Fitzgerald Kennedy; Ron Galella | Victor Slezak |
+| American, French citizens, Greeks, appliances and furniture; Marilyn Monroe; Martha Bartlett; Rose Kennedy; Sander Vanocer | Kristine Nielsen |
+| American, French citizens, Greeks, appliances and furniture; Ron Galella; Secret Service; The Rat Pack | Sam Catlin |
+| American, French citizens, Greeks, appliances and furniture; Secret Service | Linda Marie Larson |
 | Christina Onassis | Maggie Moore |
 | Jacqueline Kennedy | Margaret Colin |
 | Joe Kennedy | Thomas Derrah |
@@ -396,7 +579,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Chorus; Abraham Zapruder; Biff Hutchinson III; Bjorn; Black Jack Bouvier; Bobby Kennedy; Calvin; Charles Bartlett; Charles Collingwood, CBS News; Frank Sinatra; Jean Kennedy; Joe Kennedy; John Husted; Monty; Mur Doch; Oleg Cassini; Richard Nixon; Teddy Kennedy; Truman Capote; Ward Johnson | Sam Catlin | Understudy/Swing |
+| A Chorus; Aristotle Onassis; Biff Hutchinson III; Bjorn; Bobby Kennedy; Calvin; Charles Bartlett; Charles Collingwood, CBS News; Hugh Auchincloss; Joe Kennedy; John Fitzgerald Kennedy; Mur Doch; Ron Galella; Secret Service; Teddy Kennedy; The Rat Pack; Truman Capote; Ward Johnson | Kent Adams | Understudy/Swing |
+| Betty Fretz; Christina Onassis; Eunice Kennedy; Howard K. Smith; Inga; Janet Bouvier; Lee Bouvier; Marilyn Monroe; Martha Bartlett; Pat Kennedy; Rose Kennedy; Sander Vanocer; Secret Service; Sotheby's Auctioneer; Susan; Zapruder's Secretary | Maggie Moore | Understudy/Swing |
+| Betty Fretz; Christina Onassis; Eunice Kennedy; Howard K. Smith; Inga; Janet Bouvier; Lee Bouvier; Marilyn Monroe; Martha Bartlett; Pat Kennedy; Rose Kennedy; Sander Vanocer; Sotheby's Auctioneer; Susan; Zapruder's Secretary | Linda Marie Larson | Understudy/Swing |
+| Jacqueline Kennedy | Gretchen Egolf | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hugh Auchincloss | Sam Catlin | Replacement Performer |
 
 ## Music
 
@@ -406,6 +601,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Stacey Pepper |
+| Director | Gip Hoppe |
+| Musical Staging | Lynne Taylor Corbett |
 | assistant choreographer | Stacey Pepper |
 | assistant to the director | Daisy Walker |
 | choreographer (musical staging) | Lynne Taylor Corbett |
@@ -415,6 +613,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Daniel Kuchar, David Caudle, Robert Bissinger |
+| Assistant Sound Design | Sheafe Walker |
+| Associate Lighting Design | Jeff Croiter |
+| Associate Scenic Design | Lauren Helpern |
+| Costume Design | Susan Santoian |
+| Hair Design | Don Swanson |
+| Lighting Design | Peter Kaczorowski |
+| Sound Design | J Hagenbuckle |
 | assistant costume designer | Linda Ross |
 | assistant scenic designer | Dan Kuchar |
 | assistant sound designer | Sheafe Walker |
@@ -431,6 +637,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Associate Producer | Moin Kirmani |
+| Casting | Bernard Telsey |
+| Company Manager | Bob Reilly |
+| General Manager | Brent Peek |
+| General Press Representative | The Pete Sanders Group |
+| Marketing | The Nancy Richards Group |
+| Original Producer | The Cambridge Theatre Company, Ltd. |
+| Press Representative | Clint Bond Jr., Pete Sanders |
+| Producer | Bob Cuillo, Jackie International, Inc, Mark Schwartz, Roger Dean |
 | advertising | Russek Advertising |
 | associate producer | Moin Kirmani |
 | casting | Inc. Bernard Telsey Casting |
@@ -444,6 +660,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kent Adams |
+| Production Stage Manager | James Harker |
+| Stage Manager | Lindsey Ferguson |
 | assistant stage manager | Kent Adams |
 | production stage manager | James Harker |
 | stage manager | Lindsey Ferguson |
@@ -456,6 +675,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Management Associate | John Forbes |
+| Photographer | Carol Rosegg |
+| Playwright | Gip Hoppe |
+| Production Consultant | Christopher Ashley |
+| Production Supervisor | Aurora Productions |
+| Promotions | The Nancy Richards Group |
+| Puppet Design | The Big Nazo Studio |
+| Set Design | David Gallo |
 | playwright | Gip Hoppe |
 | production consultant | Christopher Ashley |
 | production supervisor | Gene O'Donovan |
@@ -492,15 +719,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

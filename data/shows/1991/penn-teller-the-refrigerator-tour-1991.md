@@ -7,13 +7,13 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-03-26"
   opening: "1991-04-03"
-  closing: null
+  closing: "1991-06-30"
 counts:
-  previews: null
+  previews: 9
   performances: 103
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Eugene O'Neill Theatre"
       city: "New York"
       start: "1991-04-03"
-      end: null
+      end: "1991-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -44,6 +44,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Penn"
+      person_id: "pbp-penn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Raymond Joseph Teller"
+      person_id: "pbp-raymondjosephteller"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -60,6 +74,22 @@ people:
       role: "scenic designer"
       name: "John Lee Beatty"
       person_id: "57964"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Sound Design"
+      name: "Craig Van Tassel"
+      person_id: "20003"
   producers:
     - role: "associate producer"
       name: "Marc Routh"
@@ -67,11 +97,29 @@ people:
     - role: "producer"
       name: "Thomas Viertel"
       person_id: "104792"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Associate Producer"
+      name: "Marc Routh"
+      person_id: "72048"
   crew:
     - role: "production stage manager"
       name: "Cathy B Blaser"
       person_id: "15512"
     - role: "stage manager"
+      name: "Marilyn Helinek"
+      person_id: "73842"
+    - role: "Production Stage Manager"
+      name: "Cathy B Blaser"
+      person_id: "15512"
+    - role: "Stage Manager"
       name: "Marilyn Helinek"
       person_id: "73842"
   orchestra: []
@@ -178,8 +226,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -208,13 +254,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1991-04-03 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1991-03-26 |
+| Previews | 9 |
+| Closed | 1991-06-30 |
 | Performances | 103 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Eugene O'Neill Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -226,12 +273,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Performer | Carol Perkins |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Penn |
+| Performer | Raymond Joseph Teller |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -245,6 +298,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Craig Van Tassel, T Richard Fitzgerald |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
 | sound designer | Craig Van Tassel |
@@ -253,6 +309,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Marc Routh |
+| Company Manager | Kim Sellon |
+| General Manager | Richard Frankel Productions |
+| General Press Representative | Chris Boneau and Associates, Jackie Green |
+| Producer | Richard Frankel, Steven Baruch, Tom Viertel |
 | advertising | Inc. Serino Coyne |
 | associate producer | Marc Routh |
 | company manager | Kim Sellon |
@@ -264,6 +326,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Cathy B Blaser |
+| Stage Manager | Marilyn Helinek |
 | production stage manager | Cathy B Blaser |
 | stage manager | Marilyn Helinek |
 
@@ -275,6 +339,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs | Gary Stockdale, Penn, Raymond Joseph Teller, Yma Sumac |
+| Special and Magic Effects | Robert P. Libbon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -308,8 +374,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

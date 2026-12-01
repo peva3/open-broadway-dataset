@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-11-18"
   opening: "1983-12-07"
   closing: "1984-02-05"
 counts:
-  previews: null
+  previews: 21
   performances: 65
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1983-12-07"
       end: "1984-02-05"
@@ -105,6 +105,26 @@ people:
       role: "circle in the square public relations director"
       name: "Merle Debuskey"
       person_id: "78261"
+    - department: "direction"
+      role: "Director"
+      name: "Anthony Page"
+      person_id: "6228"
+    - department: "direction"
+      role: "Fight Staging"
+      name: "BH Barry"
+      person_id: "7994"
+    - department: "direction"
+      role: "Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -121,6 +141,22 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -128,11 +164,20 @@ people:
     - role: "producer (by arrangement with)"
       name: "Duncan C Weldon"
       person_id: "25925"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
     - role: "stage manager"
+      name: "Ted William Sowa"
+      person_id: "103310"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
       name: "Ted William Sowa"
       person_id: "103310"
   orchestra: []
@@ -259,7 +304,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -285,7 +329,7 @@ sources:
 
 # Heartbreak House
 
-*Revival play · opened 07 December 1983 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 07 December 1983 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -297,12 +341,13 @@ The play reflects Shaw's disillusion with post-war Britain. It contrasts culture
 | Field | Value |
 | --- | --- |
 | Opened | 1983-12-07 |
-| Previewed from | — |
+| Previewed from | 1983-11-18 |
+| Previews | 21 |
 | Closed | 1984-02-05 |
 | Performances | 65 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -329,6 +374,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -337,6 +386,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Anthony Page |
+| Fight Staging | BH Barry |
+| Managing Director | Paul Libin |
+| Public Relations Director | Merle Debuskey |
 | circle in the square public relations director | Merle Debuskey |
 | director | Anthony Page |
 
@@ -344,6 +398,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Marjorie Kellogg |
+| Wig Design | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Paul Gallo |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -353,6 +411,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Pulvino &amp; Howard, Ltd. |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | David Roggensack |
 | company manager | William Conn |
@@ -363,6 +425,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Ted William Sowa |
 | production stage manager | Michael F Ritchie |
 | stage manager | Ted William Sowa |
 
@@ -372,7 +436,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced by Arrangement with | Duncan C Weldon, Lionel Becker, Paul Gregg, Triumph Apollo Productions Limited |
+| Writer | George Bernard Shaw |
 
 ## Box Office
 
@@ -407,7 +474,6 @@ A servant enters with news that an air-raid is about to happen. The lights are s
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

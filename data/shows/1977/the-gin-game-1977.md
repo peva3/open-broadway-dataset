@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-09-27"
   opening: "1977-10-06"
   closing: "1978-12-31"
 counts:
-  previews: null
+  previews: 11
   performances: 517
   intermissions: 0
 runtime_minutes: null
@@ -44,12 +44,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maureen Stapleton"
+      person_id: "77092"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Director"
       name: "Mike Nichols"
       person_id: "79625"
     - department: "design"
@@ -64,12 +82,42 @@ people:
       role: "lighting designer"
       name: "Ronald Wallace"
       person_id: "95820"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ronald Wallace"
+      person_id: "95820"
   producers:
     - role: "producer (co-producer)"
       name: "Icarus Productions"
       person_id: "47976"
+    - role: "Producer"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Hume Cronyn"
+      person_id: "47793"
+    - role: "Co-Producer"
+      name: "Icarus Productions"
+      person_id: "47976"
+    - role: "Co-Producer"
+      name: "Cronyn Company"
+      person_id: "pbp-cronyncompany"
   crew:
     - role: "assistant stage manager"
+      name: "William Chance"
+      person_id: "110379"
+    - role: "Assistant Stage Manager"
       name: "William Chance"
       person_id: "110379"
   orchestra: []
@@ -166,7 +214,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -203,7 +250,8 @@ The Gin Game is a two-person, two-act play by Donald L. Coburn that premiered at
 | Field | Value |
 | --- | --- |
 | Opened | 1977-10-06 |
-| Previewed from | — |
+| Previewed from | 1977-09-27 |
+| Previews | 11 |
 | Closed | 1978-12-31 |
 | Performances | 517 |
 | Intermissions | 0 |
@@ -220,6 +268,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Fonsia Dorsey | Jessica Tandy |
+| Unnamed role | EG Marshall |
+| Unnamed role | Maureen Stapleton |
 | Weller Martin | Hume Cronyn |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -227,6 +277,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -236,12 +290,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Nichols |
 | director | Mike Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Walker |
+| Lighting Design | Ronald Wallace |
+| Scenic Design | David Mitchell |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | David Mitchell |
@@ -250,6 +308,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Co-Producer | Cronyn Company, Icarus Productions |
+| Company Manager | James Mennen |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| Press Representative | David Powers |
+| Producer | Hume Cronyn, Mike Nichols, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | James Mennen |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -260,6 +324,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Chance |
 | assistant stage manager | William Chance |
 
 ## Orchestra
@@ -270,6 +335,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Presented | The Long Wharf Theatre |
+| Photographer | Zoë Dominic |
+| Playbill cover art | Paul Davis |
+| Production Supervisor | Nina Seely |
+| Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
+| Writer | DL Coburn |
 | playwright | DL Coburn |
 | production photographer | Zoë Dominic |
 | production supervisor | Nina Seely |
@@ -303,7 +374,6 @@ While playing their games of gin, they engage in lengthy conversations about the
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

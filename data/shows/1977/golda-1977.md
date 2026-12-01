@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-11-02"
   opening: "1977-11-14"
   closing: "1978-02-15"
 counts:
-  previews: null
+  previews: 16
   performances: 93
   intermissions: 0
 runtime_minutes: null
@@ -219,12 +219,225 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Adolescent Grandson; Arab; Body Guard; Cabinet Member; D. P.; T.V. Crew"
+      performer: "Eric Booth"
+      person_id: "31118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D. P.; Grandson"
+      performer: "Michael Brown"
+      person_id: "78494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adolescent Grandson; Arab; Army Messenger; D. P.; T.V. Crew"
+      performer: "Phillip Cates"
+      person_id: "89903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D. P.; Mother; Sarile"
+      performer: "Frances Chaney"
+      person_id: "34569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D. P.; Galili"
+      performer: "Harry Davis"
+      person_id: "43893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gideon; Modke"
+      performer: "Josh Freund"
+      person_id: "60302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adolescent Grandchild; American Girl; Arab Woman; D. P.; Sister"
+      performer: "Alice Golembo"
+      person_id: "3283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Arab\" Escort; Bar-Lev; D. P."
+      performer: "Ernest Graves"
+      person_id: "31504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben-Gurion; D. P.; King Abdullah; Religious Minister"
+      performer: "Sam Gray"
+      person_id: "98091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D. P.; Dayan"
+      performer: "Ben Hammer"
+      person_id: "9201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D. P.; Morris"
+      performer: "Gerald Hiken"
+      person_id: "39893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D. P.; Israeli Citizen"
+      performer: "David C Jones"
+      person_id: "21581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American; Cabinet Member; D. P.; Father; Lior"
+      performer: "Richard Kuss"
+      person_id: "92893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D. P.; Elazar"
+      performer: "Nicholas La Padula"
+      person_id: "84588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D. P.; Israeli Citizen"
+      performer: "Robert Levine"
+      person_id: "94416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Golda as Child; Ruthie; Sarile as Child"
+      performer: "Justine Litchman"
+      person_id: "61620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cabinet Member; D. P.; Dinitz"
+      performer: "Zack Matalon"
+      person_id: "112491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D. P.; Lou"
+      performer: "Vivian Nathan"
+      person_id: "108192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arab Woman; Clara as Young Girl; D. P."
+      performer: "Corinne Neuchateau"
+      person_id: "19778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Menachem as a Boy; Nahum"
+      performer: "Glenn Scarpelli"
+      person_id: "40995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bearded Man; British Commandant; Cabinet Member; T.V. Interviewer"
+      performer: "Sam Schacht"
+      person_id: "98192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara; D. P."
+      performer: "Rebecca Schull"
+      person_id: "91896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allon; D. P.; Menachem"
+      performer: "James Tolkan"
+      person_id: "52226"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Golda Meir"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      covers: null
+      start: null
+      end: null
+    - character: "Gideon; Menachem as a Boy; Modke; Nahum"
+      performer: "Michael Brown"
+      person_id: "78494"
+      covers: null
+      start: null
+      end: null
+    - character: "Allon; Bar-Lev; Ben-Gurion; Dinitz; Elazar; Lior"
+      performer: "Gene Gross"
+      person_id: "37956"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Arab\" Escort; Cabinet Member; King Abdullah"
+      performer: "David C Jones"
+      person_id: "21581"
+      covers: null
+      start: null
+      end: null
+    - character: "American; Bearded Man; Cabinet Member; Menachem; Morris"
+      performer: "Robert Levine"
+      person_id: "94416"
+      covers: null
+      start: null
+      end: null
+    - character: "Adolescent Grandchild; American Girl"
+      performer: "Corinne Neuchateau"
+      person_id: "19778"
+      covers: null
+      start: null
+      end: null
+    - character: "Lou; Mother; Sarile"
+      performer: "Rebecca Schull"
+      person_id: "91896"
+      covers: null
+      start: null
+      end: null
+    - character: "Golda as Child; Ruthie; Sarile as Child"
+      performer: "Judy Unger"
+      person_id: "60821"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Penn"
       person_id: "7233"
     - department: "design"
@@ -243,10 +456,41 @@ people:
       role: "costume designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Projection Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Hair Design"
+      name: "Marlies Termine Vallant"
+      person_id: "74883"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Bob Laden"
+      person_id: "12061"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "assistant stage manager"
       name: "Peter Dowling"
@@ -254,6 +498,12 @@ people:
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Stage Manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Assistant Stage Manager"
+      name: "Peter Dowling"
+      person_id: "89118"
   orchestra: []
   replacements: []
 box_office:
@@ -300,12 +550,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -333,7 +580,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1977-11-14 |
-| Previewed from | — |
+| Previewed from | 1977-11-02 |
+| Previews | 16 |
 | Closed | 1978-02-15 |
 | Performances | 93 |
 | Intermissions | 0 |
@@ -349,13 +597,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Arab" Escort; Bar-Lev; D. P. | Ernest Graves |
+| Adolescent Grandchild; American Girl; Arab Woman; D. P.; Sister | Alice Golembo |
 | Adolescent Grandson | Phillip Cates |
+| Adolescent Grandson; Arab; Army Messenger; D. P.; T.V. Crew | Phillip Cates |
+| Adolescent Grandson; Arab; Body Guard; Cabinet Member; D. P.; T.V. Crew | Eric Booth |
 | Allon | James Tolkan |
+| Allon; D. P.; Menachem | James Tolkan |
+| American; Cabinet Member; D. P.; Father; Lior | Richard Kuss |
 | Arab | Eric Booth |
+| Arab Woman; Clara as Young Girl; D. P. | Corinne Neuchateau |
 | Bar-Lev | Ernest Graves |
+| Bearded Man; British Commandant; Cabinet Member; T.V. Interviewer | Sam Schacht |
 | Ben-Gurion | Sam Gray |
+| Ben-Gurion; D. P.; King Abdullah; Religious Minister | Sam Gray |
+| Cabinet Member; D. P.; Dinitz | Zack Matalon |
 | Clara | Rebecca Schull |
 | Clara as Young Girl | Corinne Neuchateau |
+| Clara; D. P. | Rebecca Schull |
 | D. P. | Zack Matalon |
 | D. P. | David C Jones |
 | D. P. | Alice Golembo |
@@ -365,14 +624,26 @@ No pre-Broadway engagement recorded.
 | D. P. | Nicholas La Padula |
 | D. P. | Ben Hammer |
 | D. P. | Robert Levine |
+| D. P.; Dayan | Ben Hammer |
+| D. P.; Elazar | Nicholas La Padula |
+| D. P.; Galili | Harry Davis |
+| D. P.; Grandson | Michael Brown |
+| D. P.; Israeli Citizen | David C Jones |
+| D. P.; Israeli Citizen | Robert Levine |
+| D. P.; Lou | Vivian Nathan |
+| D. P.; Morris | Gerald Hiken |
+| D. P.; Mother; Sarile | Frances Chaney |
 | Elazar | Gene Gross |
 | Gideon | Josh Freund |
+| Gideon; Modke | Josh Freund |
 | Golda as Child | Justine Litchman |
+| Golda as Child; Ruthie; Sarile as Child | Justine Litchman |
 | Golda Meir | Tresa Hughes |
 | Golda Meir | Anne Bancroft |
 | Grandson | Michael Brown |
 | Lior | Richard Kuss |
 | Lou | Vivian Nathan |
+| Menachem as a Boy; Nahum | Glenn Scarpelli |
 | Morris | Gerald Hiken |
 | Nahum | Glenn Scarpelli |
 | T.V. Interviewer | Sam Schacht |
@@ -381,7 +652,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Arab" Escort; Cabinet Member; King Abdullah | David C Jones | Understudy/Swing |
+| Adolescent Grandchild; American Girl | Corinne Neuchateau | Understudy/Swing |
+| Allon; Bar-Lev; Ben-Gurion; Dinitz; Elazar; Lior | Gene Gross | Understudy/Swing |
+| American; Bearded Man; Cabinet Member; Menachem; Morris | Robert Levine | Understudy/Swing |
+| Gideon; Menachem as a Boy; Modke; Nahum | Michael Brown | Understudy/Swing |
+| Golda Meir | Tresa Hughes | Understudy/Swing |
+| Golda as Child; Ruthie; Sarile as Child | Judy Unger | Understudy/Swing |
+| Lou; Mother; Sarile | Rebecca Schull | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -391,12 +675,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Penn |
 | director | Arthur Penn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Santo Loquasto |
+| Hair Design | J Roy Helland, Marlies Termine Vallant |
+| Lighting Design | Jules Fisher |
+| Make-Up Design | Bob Laden |
+| Projection Design | Jules Fisher |
+| Scenic Design | Santo Loquasto |
 | costume designer | Santo Loquasto |
 | hair designer | Marlies Termine Vallant |
 | lighting designer | Jules Fisher |
@@ -406,6 +697,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Terry Fay |
+| General Manager | Victor Samrock |
+| Press Representative | Joe Wolhandler |
+| Producer | The Theatre Guild |
 | advertising | Lawrence Weiner And Associates |
 | casting | Terry Fay |
 | general manager | Victor Samrock |
@@ -416,6 +712,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter Dowling |
+| Stage Manager | Wayne Carson |
 | assistant stage manager | Peter Dowling |
 | stage manager | Wayne Carson |
 
@@ -427,6 +725,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Visuals | Lucie D Grosvenor |
+| Writer | William Gibson |
 | playwright | William Gibson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -454,15 +754,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

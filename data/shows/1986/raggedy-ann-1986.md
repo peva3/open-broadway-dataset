@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-10-03"
   opening: "1986-10-16"
   closing: "1986-10-19"
 counts:
@@ -199,7 +199,114 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Wolf"
+      performer: "Gordon Joseph Weiss"
+      person_id: "41302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gregory Butler"
+      person_id: "41952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anny De Gange"
+      person_id: "6104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michaela Hughes"
+      person_id: "79318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Andrea Wright"
+      person_id: "4606"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Helena Andreyko"
+      person_id: "45718"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Panda; Raggedy Andy"
+      performer: "Kenneth Boys"
+      person_id: "63292"
+      covers: null
+      start: null
+      end: null
+    - character: "Wolf"
+      performer: "Joe Barrett"
+      person_id: "56224"
+      covers: null
+      start: null
+      end: null
+    - character: "Bat"
+      performer: "Melinda Buckley"
+      person_id: "78074"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcella"
+      performer: "Sara Carbone"
+      person_id: "98612"
+      covers: null
+      start: null
+      end: null
+    - character: "Mommy"
+      performer: "Anny De Gange"
+      person_id: "6104"
+      covers: null
+      start: null
+      end: null
+    - character: "Poppa"
+      performer: "Dick Decareau"
+      person_id: "23456"
+      covers: null
+      start: null
+      end: null
+    - character: "Raggedy Ann"
+      performer: "Susann Fletcher"
+      person_id: "102229"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor"
+      performer: "Steve Owsley"
+      person_id: "101565"
+      covers: null
+      start: null
+      end: null
+    - character: "Camel with the Wrinkled Knees"
+      performer: "Richard Ryder"
+      person_id: "93108"
+      covers: null
+      start: null
+      end: null
+    - character: "General D."
+      performer: "Gordon Joseph Weiss"
+      person_id: "41302"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby Doll"
+      performer: "Andrea Wright"
+      person_id: "4606"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -223,6 +330,30 @@ people:
       role: "orchestrator"
       name: "Stan Applebaum"
       person_id: "100781"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ross Allen"
+      person_id: "pbp-rossallen"
+    - department: "music"
+      role: "Conductor"
+      name: "Ross Allen"
+      person_id: "pbp-rossallen"
+    - department: "music"
+      role: "Musical Director"
+      name: "Roy M Rogosin"
+      person_id: "96574"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Stanley Applebaum"
+      person_id: "pbp-stanleyapplebaum"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Louis St Louis"
+      person_id: "69275"
     - department: "direction"
       role: "assistant choreographer"
       name: "Helena Andreyko"
@@ -235,6 +366,22 @@ people:
       role: "director"
       name: "Patricia Birch"
       person_id: "86926"
+    - department: "direction"
+      role: "Director"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Helena Andreyko"
+      person_id: "45718"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -267,8 +414,52 @@ people:
       role: "poster designer"
       name: "Winslow Pinney Pels"
       person_id: "112039"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gerry Hariton"
+      person_id: "40111"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Vicki Baral"
+      person_id: "pbp-vickibaral"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Design"
+      name: "Hiram Ortiz"
+      person_id: "47086"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Hiram Ortiz"
+      person_id: "47086"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
+      name: "Donald K Donald"
+      person_id: "24288"
+    - role: "Producer"
+      name: "Jon Silverman Associates, Ltd."
+      person_id: "pbp-jonsilvermanassociatesltd"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Empire State Institute for the Performing Arts"
+      person_id: "pbp-empirestateinstitutefortheperformingarts"
+    - role: "Producer"
       name: "Donald K Donald"
       person_id: "24288"
   crew:
@@ -278,7 +469,20 @@ people:
     - role: "production stage manager"
       name: "Peggy Peterson"
       person_id: "88659"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Peggy Peterson"
+      person_id: "88659"
+    - role: "Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Stage Manager"
+      name: "Amy Pell"
+      person_id: "4416"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Lawrence Yurman"
+      person_id: "65415"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -323,12 +527,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -363,7 +564,8 @@ Raggedy Ann: The Musical Adventure (also known as Rag Dolly: The Raggedy Ann Mus
 | Field | Value |
 | --- | --- |
 | Opened | 1986-10-16 |
-| Previewed from | — |
+| Previewed from | 1986-10-03 |
+| Previews | unknown |
 | Closed | 1986-10-19 |
 | Performances | 5 |
 | Intermissions | 1 |
@@ -391,7 +593,11 @@ No pre-Broadway engagement recorded.
 | Doctor | Richard Ryder |
 | Ensemble | Steve Owsley |
 | Ensemble | Susann Fletcher |
+| Ensemble | Gregory Butler |
+| Ensemble | Andrea Wright |
+| Ensemble | Anny De Gange |
 | Ensemble | Melinda Buckley |
+| Ensemble | Michaela Hughes |
 | General D. | Leo Burmester |
 | Marcella | Lisa Rieffel |
 | Marcella | Sara Carbone |
@@ -402,18 +608,41 @@ No pre-Broadway engagement recorded.
 | Poppa | Bob Morrisey |
 | Raggedy Andy | Scott Schafer |
 | Raggedy Ann | Ivy Austin |
+| Wolf | Gordon Joseph Weiss |
 | Wolf | Gordon Weiss |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baby Doll | Andrea Wright | Understudy/Swing |
+| Bat | Melinda Buckley | Understudy/Swing |
+| Camel with the Wrinkled Knees | Richard Ryder | Understudy/Swing |
+| Doctor | Steve Owsley | Understudy/Swing |
+| General D. | Gordon Joseph Weiss | Understudy/Swing |
+| Marcella | Sara Carbone | Understudy/Swing |
+| Mommy | Anny De Gange | Understudy/Swing |
+| Poppa | Dick Decareau | Understudy/Swing |
+| Raggedy Ann | Susann Fletcher | Understudy/Swing |
+| Swing | Helena Andreyko | Understudy/Swing |
+| Swing; Panda; Raggedy Andy | Kenneth Boys | Understudy/Swing |
+| Wolf | Joe Barrett | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Lawrence Yurman |
+| Conductor | Ross Allen |
+| Music Orchestrations | Stanley Applebaum |
+| Musical Director | Ross Allen, Roy M Rogosin |
+| Musical Supervisor | Louis St Louis |
 | assistant conductor | Lawrence Yurman |
 | composer | Joe Raposo |
 | musical director | Roy Rogosin |
@@ -424,6 +653,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Helena Andreyko |
+| Choreographer | Patricia Birch |
+| Director | Patricia Birch |
+| Technical Director | Jeremiah Harris Associates |
 | assistant choreographer | Helena Andreyko |
 | director | Patricia Birch |
 | technical director | Jeremiah Harris Associates |
@@ -432,6 +665,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Carrie F Robbins |
+| Hair Design | Hiram Ortiz |
+| Lighting Design | Marc B Weiss |
+| Make-Up Design | Hiram Ortiz |
+| Scenic Design | Gerry Hariton, Vicki Baral |
+| Sound Design | Abe Jacob |
 | assistant lighting designer | Susan A White |
 | costume designer | Carrie Robbins |
 | lighting designer | Marc B Weiss |
@@ -445,6 +685,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Albert Tavares, Johnson Liff Associates |
+| Company Manager | Marion Finkler |
+| General Manager | Ralph Roseman |
+| General Press Representative | Shirley Herz |
+| Producer | Donald K Donald, Empire State Institute for the Performing Arts, Jon Silverman Associates, Ltd., The John F. Kennedy Center for the Performing Arts |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Albert Tavares |
 | company manager | Marion Finkler |
@@ -457,17 +703,30 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peggy Peterson |
+| Stage Manager | Amy Pell, Franklin Keysar |
 | production stage manager | Peggy Peterson |
 | stage manager | Amy Pell |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano | Lawrence Yurman |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | William Gibson |
+| Dance Arrangements | Louis St Louis |
+| Dance Captain | Steve Owsley |
+| Lyrics | Joe Raposo |
+| Music | Joe Raposo |
+| Originally produced for the stage | Empire State Institute for the Performing Arts |
+| Produced in association with | CBS |
+| Rehearsal Pianist | Lawrence Yurman |
+| Special Effects | Joseph Lynch |
 | dance captain | Steve Owsley |
 | theatre owner / operator | The Messrs Nederlander |
 
@@ -502,14 +761,10 @@ The story, in the Broadway production, was as follows:
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

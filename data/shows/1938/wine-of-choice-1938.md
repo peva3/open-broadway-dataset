@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-02-21"
-  closing: null
+  closing: "1938-03-30"
 counts:
   previews: null
   performances: 43
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1938-02-21"
-      end: null
+      end: "1938-03-30"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Collins; Assistant Stage Manager"
+      performer: "John Maroney"
+      person_id: "58065"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,14 +108,25 @@ people:
       role: "director"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "scenic designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Charles Holden"
@@ -116,6 +134,9 @@ people:
     - role: "assistant stage manager"
       name: "John Maroney"
       person_id: "58065"
+    - role: "Stage Manager"
+      name: "Charles Holden"
+      person_id: "16477"
   orchestra: []
   replacements: []
 box_office:
@@ -151,7 +172,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -180,12 +200,13 @@ sources:
 | --- | --- |
 | Opened | 1938-02-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-03-30 |
 | Performances | 43 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -198,6 +219,7 @@ No pre-Broadway engagement recorded.
 | Binkie Niebuhr | Alexander Woollcott |
 | Charles Dow Hanlon | Herbert Yost |
 | Collins | John Maroney |
+| Collins; Assistant Stage Manager | John Maroney |
 | Dow Christophsen | Theodore Newton |
 | Laddy Sears | Donald Cook |
 | Leo Traub | Paul Stewart |
@@ -211,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -219,24 +245,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | director | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Charles Holden |
 | assistant stage manager | John Maroney |
 | stage manager | Charles Holden |
 
@@ -248,6 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | SN Behrman |
 | playwright | SN Behrman |
 
 ## Box Office
@@ -268,7 +299,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

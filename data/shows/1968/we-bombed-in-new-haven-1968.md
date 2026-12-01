@@ -13,7 +13,7 @@ dates:
   opening: "1968-10-16"
   closing: "1968-12-29"
 counts:
-  previews: null
+  previews: 10
   performances: 85
   intermissions: 0
 runtime_minutes: null
@@ -170,12 +170,77 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Captain Starkey"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ruth"
+      performer: "Alexandra Berlin"
+      person_id: "2735"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Starkey"
+      performer: "John Harkins"
+      person_id: "57659"
+      covers: null
+      start: null
+      end: null
+    - character: "Corporal Sinclair; Pfc. Joe Carson"
+      performer: "Frank Andre"
+      person_id: "35177"
+      covers: null
+      start: null
+      end: null
+    - character: "Sergeant Henderson"
+      performer: "Victor Arnold"
+      person_id: "107127"
+      covers: null
+      start: null
+      end: null
+    - character: "Corporal Bailey"
+      performer: "Robert Christian"
+      person_id: "93879"
+      covers: null
+      start: null
+      end: null
+    - character: "The Major"
+      performer: "Elek Hartman"
+      person_id: "29235"
+      covers: null
+      start: null
+      end: null
+    - character: "Golfer; Hunter"
+      performer: "Garry Mitchell"
+      person_id: "37656"
+      covers: null
+      start: null
+      end: null
+    - character: "Private Fisher; Starkey's Son"
+      performer: "David Piel"
+      person_id: "22140"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Fisher"
+      performer: "Lewis Rosen"
+      person_id: "67054"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Hirsch"
+      person_id: "57730"
+    - department: "direction"
+      role: "Director"
       name: "John Hirsch"
       person_id: "57730"
     - department: "design"
@@ -190,8 +255,32 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - role: "Producer"
+      name: "Helen Bonfils"
+      person_id: "45023"
+    - role: "Producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "Producer"
+      name: "Harold Leventhal"
+      person_id: "43349"
+    - role: "Producer"
       name: "Joseph Stein"
       person_id: "60043"
   crew:
@@ -204,8 +293,21 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "Lewis Rosen"
+      person_id: "67054"
+    - role: "Assistant Stage Manager"
+      name: "David Piel"
+      person_id: "22140"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Guy Grasso"
+      person_id: "pbp-guygrasso"
+      character: "Corporal Sinclair; Pfc. Joe Carson"
 box_office:
   source: null
   first_week: null
@@ -235,11 +337,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -279,6 +379,7 @@ This "phantasmagoric world in which actors might not know …
 | --- | --- |
 | Opened | 1968-10-16 |
 | Previewed from | — |
+| Previews | 10 |
 | Closed | 1968-12-29 |
 | Performances | 85 |
 | Intermissions | 0 |
@@ -296,6 +397,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bob | Robert Christian |
 | Captain Starkey | Jason Robards |
+| Captain Starkey | Jason Robards Jr. |
 | Captain Starkey | John Harkins |
 | Corporal Bailey | Anthony Holland |
 | Corporal Sinclair | Don Billett |
@@ -319,7 +421,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Starkey | John Harkins | Understudy/Swing |
+| Corporal Bailey | Robert Christian | Understudy/Swing |
+| Corporal Sinclair; Pfc. Joe Carson | Frank Andre | Understudy/Swing |
+| Golfer; Hunter | Garry Mitchell | Understudy/Swing |
+| Private Fisher; Starkey's Son | David Piel | Understudy/Swing |
+| Ruth | Alexandra Berlin | Understudy/Swing |
+| Sergeant Henderson | Victor Arnold | Understudy/Swing |
+| The Major | Elek Hartman | Understudy/Swing |
+| Young Fisher | Lewis Rosen | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Corporal Sinclair; Pfc. Joe Carson | Guy Grasso | Replacement Performer |
 
 ## Music
 
@@ -329,12 +447,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Hirsch |
 | director | John Hirsch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | John Gleason |
+| Scenic Design | William Ritman |
 | costume designer | Noel Taylor |
 | lighting designer | John Gleason |
 | scenic designer | William Ritman |
@@ -343,6 +465,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Ben Rosenberg |
+| General Manager | Richard Seader |
+| General Press Representative | Dorothy Ross |
+| Producer | Harold Leventhal, Helen Bonfils, Joseph Stein, Morton Gottlieb |
 | advertising | Ingram Ash |
 | company manager | Ben Rosenberg |
 | general manager | Richard Seader |
@@ -354,6 +481,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Piel |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Lewis Rosen |
 | assistant stage manager | David Piel |
 | production stage manager | Warren Crane |
 | stage manager | Lewis Rosen |
@@ -366,6 +496,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics for the song "Bomb, Bomb, Bombing Along" | Joseph Heller |
+| Music for the song "Bomb, Bomb, Bombing Along" | Burton Lane |
+| Photographer | Bert Andrews |
+| Writer | Joseph Heller |
 | assistant to mr. stein | Sadie Stein |
 | playwright | Joseph Heller |
 | production photographer | Bert Andrews |
@@ -390,7 +524,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -398,7 +531,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

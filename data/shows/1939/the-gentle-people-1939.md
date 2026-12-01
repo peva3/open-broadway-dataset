@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-01-05"
-  closing: null
+  closing: "1939-05-06"
 counts:
   previews: null
   performances: 141
@@ -22,7 +22,7 @@ venues:
     - name: "Belasco Theatre"
       city: "New York"
       start: "1939-01-05"
-      end: null
+      end: "1939-05-06"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Magruder"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polack"
+      performer: "Martin Ritt"
+      person_id: "89529"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,14 +143,25 @@ people:
       role: "director"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
     - department: "design"
       role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
       name: "Boris Aronson"
       person_id: "12475"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
   crew:
     - role: "production manager"
       name: "Michael Gordon"
@@ -145,6 +170,15 @@ people:
       name: "WE Watts"
       person_id: "108670"
     - role: "assistant stage manager"
+      name: "Wil Washcoe"
+      person_id: "109821"
+    - role: "Production Manager"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - role: "Stage Manager"
+      name: "WE Watts"
+      person_id: "108670"
+    - role: "Assistant Stage Manager"
       name: "Wil Washcoe"
       person_id: "109821"
   orchestra: []
@@ -182,7 +216,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -211,12 +244,13 @@ sources:
 | --- | --- |
 | Opened | 1939-01-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-05-06 |
 | Performances | 141 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -236,7 +270,9 @@ No pre-Broadway engagement recorded.
 | Judge | Grover Burgess |
 | Lammanawitz | Lee J Cobb |
 | Magruder | Karl Malden |
+| Magruder | Karl Malden |
 | Philip Anagnos | Roman Bohnen |
+| Polack | Martin Ritt |
 | Polack | Martin Ritt |
 | Stella Goodman | Sylvia Sidney |
 
@@ -246,6 +282,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,18 +294,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Mort Nathanson |
+| Company Manager | Walter Fried |
+| General Manager | Kermit Bloomgarden |
+| Press Representative | Emmanuel Eisenberg |
+| Producer | The Group Theatre Company |
 | associate press representative | Mort Nathanson |
 | company manager | Walter Fried |
 | general manager | Kermit Bloomgarden |
@@ -276,6 +323,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Wil Washcoe |
+| Production Manager | Michael Gordon |
+| Stage Manager | WE Watts |
 | assistant stage manager | Wil Washcoe |
 | production manager | Michael Gordon |
 | stage manager | WE Watts |
@@ -288,6 +338,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Irwin Shaw |
 | playwright | Irwin Shaw |
 
 ## Box Office
@@ -308,7 +359,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

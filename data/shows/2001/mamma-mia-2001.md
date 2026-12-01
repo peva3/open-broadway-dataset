@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-10-05"
   opening: "2001-10-18"
   closing: "2015-09-13"
 counts:
   previews: null
-  performances: 0
+  performances: 5758
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Broadhurst Theatre"
       city: "New York"
       start: "2001-10-18"
       end: "2015-09-13"
@@ -261,7 +261,855 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Judy McLane"
+      person_id: "60804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lisa Brescia"
+      person_id: "67962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carolee Carmello"
+      person_id: "14884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beth Leavel"
+      person_id: "10312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Corinne Melançon"
+      person_id: "pbp-corinnemelancon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leah Hocking"
+      person_id: "65494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dee Hoty"
+      person_id: "22768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lauren Mufson"
+      person_id: "pbp-laurenmufson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michele Pawk"
+      person_id: "79390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Victor Wallace"
+      person_id: "pbp-victorwallace"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Campbell"
+      person_id: "1779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aaron Lazar"
+      person_id: "487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Hemphill"
+      person_id: "57693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sean Allan Krill"
+      person_id: "99112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David McDonald"
+      person_id: "22051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Shyer"
+      person_id: "pbp-christophershyer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Carl"
+      person_id: "pbp-christophercarl"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Kelly Gaudreault"
+      person_id: "pbp-peterkellygaudreault"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Dossett"
+      person_id: "57296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel McDonald"
+      person_id: "21004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Hillner"
+      person_id: "57727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elena Ricardo"
+      person_id: "pbp-elenaricardo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laurie Veldheer"
+      person_id: "65205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christy Altomare"
+      person_id: "18184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Liana Hunt"
+      person_id: "pbp-lianahunt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alyse Alan Louis"
+      person_id: "4145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brandi Burkhardt"
+      person_id: "12640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenny Fellner"
+      person_id: "54649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sara Kramer"
+      person_id: "pbp-sarakramer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carrie Manolakos"
+      person_id: "15125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carey Anderson"
+      person_id: "pbp-careyanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Allison Case"
+      person_id: "3861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jon Jorgenson"
+      person_id: "pbp-jonjorgenson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordan Bondurant"
+      person_id: "pbp-jordanbondurant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zak Resnick"
+      person_id: "pbp-zakresnick"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordan Dean"
+      person_id: "59250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric William Morris"
+      person_id: "31287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris Peluso"
+      person_id: "17756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Corey Greenan"
+      person_id: "19746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aaron Staton"
+      person_id: "pbp-aaronstaton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andy Kelso"
+      person_id: "4879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Callanan"
+      person_id: "75645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lauren Cohn"
+      person_id: "pbp-laurencohn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Perry"
+      person_id: "54582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gina Ferrall"
+      person_id: "40584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Allison Briner-Dardenne"
+      person_id: "pbp-allisonbrinerdardenne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lori Haley Fox"
+      person_id: "pbp-lorihaleyfox"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Liz McCartney"
+      person_id: "68135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harriett D Foy"
+      person_id: "43612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Olga Merediz"
+      person_id: "85775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alison Ewing"
+      person_id: "pbp-alisonewing"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Felicia Finley"
+      person_id: "33581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stacia Fernandez"
+      person_id: "100755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joan Hess"
+      person_id: "55928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeanine Morick"
+      person_id: "53919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Summer Rognlie"
+      person_id: "pbp-summerrognlie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tamara Bernier"
+      person_id: "pbp-tamarabernier"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Clements"
+      person_id: "pbp-tonyclements"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Pemberton"
+      person_id: "79057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel Cooney"
+      person_id: "pbp-danielcooney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pearce Bunting"
+      person_id: "pbp-pearcebunting"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Boll"
+      person_id: "87149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark L Montgomery"
+      person_id: "74692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bryan Scott Johnson"
+      person_id: "pbp-bryanscottjohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam LeFevre"
+      person_id: "803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul DeBoy"
+      person_id: "87547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Graham Rowat"
+      person_id: "41786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Beach"
+      person_id: "21527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Andrew Macdonald"
+      person_id: "21496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Livingston"
+      person_id: "9246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Mastro"
+      person_id: "78943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clarke Thorell"
+      person_id: "18741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Binsley"
+      person_id: "pbp-richardbinsley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Winther"
+      person_id: "79301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thomasina E. Gross"
+      person_id: "pbp-thomasinaegross"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Halle Morse"
+      person_id: "pbp-hallemorse"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Samantha Eggers"
+      person_id: "pbp-samanthaeggers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leah Zepel"
+      person_id: "pbp-leahzepel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Monica Kapoor"
+      person_id: "pbp-monicakapoor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keisha T. Fraser"
+      person_id: "pbp-keishatfraser"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Traci Victoria"
+      person_id: "pbp-tracivictoria"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Catherine Ricafort"
+      person_id: "15446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Natalie Gallo"
+      person_id: "pbp-nataliegallo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amina Robinson"
+      person_id: "pbp-aminarobinson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rebecca Kasper"
+      person_id: "pbp-rebeccakasper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Veronica J. Kuehn"
+      person_id: "pbp-veronicajkuehn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Olivia Oguma"
+      person_id: "pbp-oliviaoguma"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Neil Starkenberg"
+      person_id: "pbp-neilstarkenberg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Hudson Myers"
+      person_id: "pbp-christopherhudsonmyers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Dancewicz"
+      person_id: "pbp-markdancewicz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Mindlin"
+      person_id: "78992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Gettinger"
+      person_id: "pbp-bengettinger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacob Pinion"
+      person_id: "pbp-jacobpinion"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris Prinzo"
+      person_id: "17760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Weston"
+      person_id: "53207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Taurean Everett"
+      person_id: "103128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Ortiz"
+      person_id: "pbp-patrickortiz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul HeeSang Miller"
+      person_id: "87683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Albert Guerzon"
+      person_id: "2094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Raymond J Lee"
+      person_id: "91731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matthew Farver"
+      person_id: "pbp-matthewfarver"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Chappelle"
+      person_id: "4673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael James Scott"
+      person_id: "78809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Father Alexandrios"
+      performer: "Bill Carmichael"
+      person_id: "11074"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Barrett Foa"
+      person_id: "8490"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Pepper"
+      performer: "Jon Erik Goldberg"
+      person_id: "59079"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Hollie Howard"
+      person_id: "47129"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Janet Rothermel"
+      person_id: "52939"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophie Sheridan"
+      performer: "Meghann Dreyfuss"
+      person_id: "77985"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophie Sheridan"
+      performer: "Somer Lee Graham"
+      person_id: "100509"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali"
+      performer: "Kim E J Balmilero"
+      person_id: "63831"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali"
+      performer: "Kristin McDonald"
+      person_id: "64161"
+      covers: null
+      start: null
+      end: null
+    - character: "Lisa"
+      performer: "Meredith Akins"
+      person_id: "78229"
+      covers: null
+      start: null
+      end: null
+    - character: "Lisa"
+      performer: "Yuka Takara"
+      person_id: "112337"
+      covers: null
+      start: null
+      end: null
+    - character: "Donna Sheridan; Rosie; Tanya"
+      performer: "Marsha Waterbury"
+      person_id: "74962"
+      covers: null
+      start: null
+      end: null
+    - character: "Tanya"
+      performer: "Leslie Alexander"
+      person_id: "66639"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosie"
+      performer: "Robin Baxter"
+      person_id: "95118"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky"
+      performer: "Adam Monley"
+      person_id: "808"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie; Sky"
+      performer: "Peter Matthew Smith"
+      person_id: "89325"
+      covers: null
+      start: null
+      end: null
+    - character: "Pepper"
+      performer: "Stephan Alexander"
+      person_id: "101104"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie"
+      performer: "Chris Prinzo"
+      person_id: "17760"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Austin; Harry Bright; Sam Carmichael"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Bright"
+      performer: "Bill Carmichael"
+      person_id: "11074"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Austin; Sam Carmichael"
+      performer: "Brent Black"
+      person_id: "12753"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -281,6 +1129,54 @@ people:
       role: "musical supervisor"
       name: "Martin Koch"
       person_id: "75291"
+    - department: "music"
+      role: "Music Director"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Conductor"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Rob Preuss"
+      person_id: "93618"
+    - department: "music"
+      role: "Music Director"
+      name: "Wendy Bobbitt Cavett"
+      person_id: "109685"
+    - department: "music"
+      role: "Conductor"
+      name: "Wendy Bobbitt Cavett"
+      person_id: "109685"
+    - department: "music"
+      role: "Music Director"
+      name: "Rob Preuss"
+      person_id: "93618"
+    - department: "music"
+      role: "Conductor"
+      name: "Rob Preuss"
+      person_id: "93618"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Steve Marzullo"
+      person_id: "101550"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Björn Ulvaeus"
+      person_id: "pbp-bjornulvaeus"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Benny Andersson"
+      person_id: "pbp-bennyandersson"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Martin Koch"
+      person_id: "75291"
+    - department: "music"
+      role: "Associate Music Supervisor"
+      name: "David Holcenberg"
+      person_id: "21853"
     - department: "direction"
       role: "choreographer"
       name: "Anthony Van+Laast"
@@ -301,6 +1197,34 @@ people:
       role: "associate director"
       name: "Robert McQueen"
       person_id: "94527"
+    - department: "direction"
+      role: "Director"
+      name: "Phyllida Lloyd"
+      person_id: "89994"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anthony Van+Laast"
+      person_id: "6275"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Robert McQueen"
+      person_id: "94527"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Nichola Treherne"
+      person_id: "84528"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Martha Banta"
+      person_id: "75041"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Thomas Caruso"
+      person_id: "104391"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Janet Rothermel"
+      person_id: "52939"
     - department: "design"
       role: "sound designer"
       name: "Andrew Bruce"
@@ -341,6 +1265,82 @@ people:
       role: "associate costume design"
       name: "Scott Traugott"
       person_id: "99074"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Harrison"
+      person_id: "47427"
+    - department: "design"
+      role: "Sound Design"
+      name: "Andrew Bruce"
+      person_id: "4658"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bobby Aitken"
+      person_id: "12236"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Designer (US)"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Scenic Designer (UK)"
+      name: "Jonathan Allen"
+      person_id: "pbp-jonathanallen"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Lucy Gaiger"
+      person_id: "pbp-lucygaiger"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "David Holmes"
+      person_id: "21855"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Andrew Voller"
+      person_id: "4816"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Brian Beasley"
+      person_id: "12801"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Angela Kahler"
+      person_id: "pbp-angelakahler"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jeffrey Lowney"
+      person_id: "pbp-jeffreylowney"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Brian Buchanan"
+      person_id: "pbp-brianbuchanan"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Robert J Martin"
+      person_id: "94291"
   producers:
     - role: "executive producer (littlestar ltd.)"
       name: "Andrew Treagus"
@@ -348,6 +1348,21 @@ people:
     - role: "producer (in association with)"
       name: "Universal Music Group"
       person_id: "106437"
+    - role: "Producer"
+      name: "Björn Ulvaeus"
+      person_id: "pbp-bjornulvaeus"
+    - role: "Producer"
+      name: "Judy Craymer"
+      person_id: "pbp-judycraymer"
+    - role: "Producer"
+      name: "Richard East"
+      person_id: "pbp-richardeast"
+    - role: "Producer"
+      name: "Littlestar Ltd."
+      person_id: "pbp-littlestarltd"
+    - role: "Executive Producer for Littlestar Ltd."
+      name: "Andrew Treagus"
+      person_id: "4811"
   crew:
     - role: "production stage manager"
       name: "Andrew Fenton"
@@ -361,6 +1376,30 @@ people:
     - role: "stage manager"
       name: "Dean R Greer"
       person_id: "22589"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+    - role: "Stage Manager"
+      name: "Dean R Greer"
+      person_id: "22589"
+    - role: "Production Stage Manager"
+      name: "Andrew Fenton"
+      person_id: "4696"
+    - role: "Production Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+    - role: "Stage Manager"
+      name: "Michael Pule"
+      person_id: "79082"
+    - role: "Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
+    - role: "Assistant Stage Manager"
+      name: "Charlene Speyerer"
+      person_id: "15846"
   orchestra:
     - instrument: "percussion"
       performer: "David Nyberg"
@@ -394,7 +1433,499 @@ people:
       performer: "Steve Marzullo"
       person_id: "101550"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 1"
+      performer: "David Holcenberg"
+      person_id: "21853"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Rob Preuss"
+      person_id: "93618"
+      chair: null
+    - instrument: "Bass"
+      performer: "Paul Adamy"
+      person_id: "87412"
+      chair: null
+    - instrument: "Drums"
+      performer: "Gary Tillman"
+      person_id: "37779"
+      chair: null
+    - instrument: "Guitar 1"
+      performer: "Doug Quinn"
+      person_id: "25604"
+      chair: null
+    - instrument: "Guitar 2"
+      performer: "Jeffrey Lee Campbell"
+      person_id: "54321"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Steve Marzullo"
+      person_id: "101550"
+      chair: null
+    - instrument: "Keyboard 4"
+      performer: "Myles Chase"
+      person_id: "83101"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Nyberg"
+      person_id: "22109"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Wendy Bobbitt Cavett"
+      person_id: "109685"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Rob Preuss"
+      person_id: "93618"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Steve Marzullo"
+      person_id: "101550"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Christopher Clark"
+      person_id: "pbp-christopherclark"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Sue Anschutz"
+      person_id: "101905"
+      chair: null
+    - instrument: "Drums"
+      performer: "Ray Marchica"
+      person_id: "91574"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Whitney Osentoski"
+      person_id: "109808"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jesse Nager"
+      person_id: "55123"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ryan Michael Shaw"
+      person_id: "97574"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Allyson Carr"
+      person_id: "pbp-allysoncarr"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Amber Kryzs"
+      person_id: "pbp-amberkryzs"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Angela Ara Brown"
+      person_id: "pbp-angelaarabrown"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mackenzie Thomas"
+      person_id: "pbp-mackenziethomas"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Marcus Shane"
+      person_id: "pbp-marcusshane"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Natasha Tabandera"
+      person_id: "pbp-natashatabandera"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Patrick Sarb"
+      person_id: "pbp-patricksarb"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Troy Woodcroft"
+      person_id: "pbp-troywoodcroft"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Catherine Ricafort"
+      person_id: "15446"
+      character: "Ensemble; Ali"
+    - role: "Replacement Performer"
+      name: "Allison Strong"
+      person_id: "3886"
+      character: "Ensemble; Ali"
+    - role: "Replacement Performer"
+      name: "Ashley Park"
+      person_id: "7486"
+      character: "Ensemble; Ali"
+    - role: "Replacement Performer"
+      name: "Monette McKay"
+      person_id: "81637"
+      character: "Ensemble; Ali"
+    - role: "Replacement Performer"
+      name: "Amina Robinson"
+      person_id: "pbp-aminarobinson"
+      character: "Ensemble; Ali"
+    - role: "Replacement Performer"
+      name: "Antoinette Comer"
+      person_id: "pbp-antoinettecomer"
+      character: "Ensemble; Ali"
+    - role: "Replacement Performer"
+      name: "Elena Ricardo"
+      person_id: "pbp-elenaricardo"
+      character: "Ensemble; Ali"
+    - role: "Replacement Performer"
+      name: "Joi Danielle Price"
+      person_id: "pbp-joidanielleprice"
+      character: "Ensemble; Ali"
+    - role: "Replacement Performer"
+      name: "Moeisha McGill"
+      person_id: "pbp-moeishamcgill"
+      character: "Ensemble; Ali"
+    - role: "Replacement Performer"
+      name: "Santina Umbach"
+      person_id: "pbp-santinaumbach"
+      character: "Ensemble; Ali"
+    - role: "Replacement Performer"
+      name: "Courtney Reed"
+      person_id: "19914"
+      character: "Ensemble; Ali; Lisa"
+    - role: "Replacement Performer"
+      name: "Sharone Sayegh"
+      person_id: "99563"
+      character: "Ensemble; Ali; Lisa"
+    - role: "Replacement Performer"
+      name: "Alison Luff"
+      person_id: "3599"
+      character: "Ensemble; Ali; Sophie Sheridan"
+    - role: "Replacement Performer"
+      name: "Natalie Bradshaw"
+      person_id: "83788"
+      character: "Ensemble; Ali; Sophie Sheridan"
+    - role: "Replacement Performer"
+      name: "Elizabeth Share"
+      person_id: "pbp-elizabethshare"
+      character: "Ensemble; Ali; Sophie Sheridan"
+    - role: "Replacement Performer"
+      name: "Natalie Gallo"
+      person_id: "pbp-nataliegallo"
+      character: "Ensemble; Ali; Sophie Sheridan"
+    - role: "Replacement Performer"
+      name: "Ben McHugh"
+      person_id: "pbp-benmchugh"
+      character: "Ensemble; Bill Austin; Father Alexandrios; Harry Bright; Sam Carmichael"
+    - role: "Replacement Performer"
+      name: "Kurt Andrew Hansen"
+      person_id: "pbp-kurtandrewhansen"
+      character: "Ensemble; Bill Austin; Father Alexandrios; Harry Bright; Sam Carmichael"
+    - role: "Replacement Performer"
+      name: "Christopher Carl"
+      person_id: "pbp-christophercarl"
+      character: "Ensemble; Bill Austin; Father Alexandrios; Sam Carmichael; Harry Bright"
+    - role: "Replacement Performer"
+      name: "Brent Black"
+      person_id: "12753"
+      character: "Ensemble; Bill Austin; Sam Carmichael; Father Alexandrios"
+    - role: "Replacement Performer"
+      name: "Michelle Dawson"
+      person_id: "79417"
+      character: "Ensemble; Donna Sheridan; Rosie"
+    - role: "Replacement Performer"
+      name: "Stacia Fernandez"
+      person_id: "100755"
+      character: "Ensemble; Donna Sheridan; Rosie; Tanya"
+    - role: "Replacement Performer"
+      name: "Carol Linnea Johnson"
+      person_id: "pbp-carollinneajohnson"
+      character: "Ensemble; Donna Sheridan; Rosie; Tanya"
+    - role: "Replacement Performer"
+      name: "Heidi Godt"
+      person_id: "pbp-heidigodt"
+      character: "Ensemble; Donna Sheridan; Rosie; Tanya"
+    - role: "Replacement Performer"
+      name: "Jen Burleigh-Bentz"
+      person_id: "pbp-jenburleighbentz"
+      character: "Ensemble; Donna Sheridan; Rosie; Tanya"
+    - role: "Replacement Performer"
+      name: "Lori Haley Fox"
+      person_id: "pbp-lorihaleyfox"
+      character: "Ensemble; Donna Sheridan; Rosie; Tanya"
+    - role: "Replacement Performer"
+      name: "Lori Hammel"
+      person_id: "pbp-lorihammel"
+      character: "Ensemble; Donna Sheridan; Rosie; Tanya"
+    - role: "Replacement Performer"
+      name: "Meghan Colleen Moroney"
+      person_id: "pbp-meghancolleenmoroney"
+      character: "Ensemble; Donna Sheridan; Rosie; Tanya"
+    - role: "Replacement Performer"
+      name: "Jeanine Morick"
+      person_id: "53919"
+      character: "Ensemble; Donna Sheridan; Tanya"
+    - role: "Replacement Performer"
+      name: "Corinne Melançon"
+      person_id: "pbp-corinnemelancon"
+      character: "Ensemble; Donna Sheridan; Tanya; Rosie"
+    - role: "Replacement Performer"
+      name: "Jennifer Hemphill"
+      person_id: "pbp-jenniferhemphill"
+      character: "Ensemble; Donna Sheridan; Tanya; Rosie"
+    - role: "Replacement Performer"
+      name: "Albert Guerzon"
+      person_id: "2094"
+      character: "Ensemble; Eddie"
+    - role: "Replacement Performer"
+      name: "Paul HeeSang Miller"
+      person_id: "87683"
+      character: "Ensemble; Eddie"
+    - role: "Replacement Performer"
+      name: "Frankie Grande"
+      person_id: "pbp-frankiegrande"
+      character: "Ensemble; Eddie"
+    - role: "Replacement Performer"
+      name: "Patrick Ortiz"
+      person_id: "pbp-patrickortiz"
+      character: "Ensemble; Eddie"
+    - role: "Replacement Performer"
+      name: "Carlos L Encinias"
+      person_id: "14513"
+      character: "Ensemble; Eddie; Father Alexandrios"
+    - role: "Replacement Performer"
+      name: "Shakiem Evans"
+      person_id: "pbp-shakiemevans"
+      character: "Ensemble; Eddie; Father Alexandrios"
+    - role: "Replacement Performer"
+      name: "Bryan Scott Johnson"
+      person_id: "pbp-bryanscottjohnson"
+      character: "Ensemble; Father Alexandrios; Bill Austin; Harry Bright"
+    - role: "Replacement Performer"
+      name: "Robert J. Townsend"
+      person_id: "pbp-robertjtownsend"
+      character: "Ensemble; Father Alexandrios; Harry Bright"
+    - role: "Replacement Performer"
+      name: "Ian Knauer"
+      person_id: "47930"
+      character: "Ensemble; Father Alexandrios; Harry Bright; Sam Carmichael"
+    - role: "Replacement Performer"
+      name: "Victor Wallace"
+      person_id: "pbp-victorwallace"
+      character: "Ensemble; Father Alexandrios; Harry Bright; Sam Carmichael"
+    - role: "Replacement Performer"
+      name: "Timothy Booth"
+      person_id: "pbp-timothybooth"
+      character: "Ensemble; Father Alexandrios; Swing; Bill Austin; Father Alexandrios; Harry Bright; Sam Carmichael"
+    - role: "Replacement Performer"
+      name: "Tom Galantich"
+      person_id: "105397"
+      character: "Ensemble; Harry Bright; Sam Carmichael; Bill Austin; Father Alexandrios"
+    - role: "Replacement Performer"
+      name: "Sydni Beaudoin"
+      person_id: "pbp-sydnibeaudoin"
+      character: "Ensemble; Lisa"
+    - role: "Replacement Performer"
+      name: "Felicity Claire"
+      person_id: "pbp-felicityclaire"
+      character: "Ensemble; Lisa; Sophie Sheridan"
+    - role: "Replacement Performer"
+      name: "Darryl Semira"
+      person_id: "21349"
+      character: "Ensemble; Pepper"
+    - role: "Replacement Performer"
+      name: "Ian Paget"
+      person_id: "47950"
+      character: "Ensemble; Pepper"
+    - role: "Replacement Performer"
+      name: "Isaac Calpito"
+      person_id: "48853"
+      character: "Ensemble; Pepper"
+    - role: "Replacement Performer"
+      name: "Mark Dancewicz"
+      person_id: "pbp-markdancewicz"
+      character: "Ensemble; Pepper; Eddie"
+    - role: "Replacement Performer"
+      name: "Sandy Rosenberg"
+      person_id: "98557"
+      character: "Ensemble; Rosie"
+    - role: "Replacement Performer"
+      name: "Laurie Wells"
+      person_id: "pbp-lauriewells"
+      character: "Ensemble; Rosie; Donna Sheridan; Tanya"
+    - role: "Replacement Performer"
+      name: "Steve Morgan"
+      person_id: "101559"
+      character: "Ensemble; Sky"
+    - role: "Replacement Performer"
+      name: "David Ayers"
+      person_id: "21511"
+      character: "Ensemble; Sky"
+    - role: "Replacement Performer"
+      name: "Blake Whyte"
+      person_id: "pbp-blakewhyte"
+      character: "Ensemble; Sky"
+    - role: "Replacement Performer"
+      name: "Jacob Pinion"
+      person_id: "pbp-jacobpinion"
+      character: "Ensemble; Sky"
+    - role: "Replacement Performer"
+      name: "Megan Osterhaus"
+      person_id: "77969"
+      character: "Ensemble; Sophie Sheridan"
+    - role: "Replacement Performer"
+      name: "Chelsea Williams"
+      person_id: "pbp-chelseawilliams"
+      character: "Ensemble; Sophie Sheridan"
+    - role: "Replacement Performer"
+      name: "Samantha Eggers"
+      person_id: "pbp-samanthaeggers"
+      character: "Ensemble; Sophie Sheridan"
+    - role: "Replacement Performer"
+      name: "Collette Simmons"
+      person_id: "19370"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Erica Mansfield"
+      person_id: "31305"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Meredith Akins"
+      person_id: "78229"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Adam Michael Hart"
+      person_id: "pbp-adammichaelhart"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Deanna Aguinaga"
+      person_id: "pbp-deannaaguinaga"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Kelly Fletcher"
+      person_id: "pbp-kellyfletcher"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Rachel Frankenthal"
+      person_id: "pbp-rachelfrankenthal"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Robin Levine"
+      person_id: "pbp-robinlevine"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Traci Victoria"
+      person_id: "pbp-tracivictoria"
+      character: "Ensemble; Swing; Ali"
+    - role: "Replacement Performer"
+      name: "Leah Zepel"
+      person_id: "pbp-leahzepel"
+      character: "Ensemble; Swing; Ali; Lisa"
+    - role: "Replacement Performer"
+      name: "Monica Kapoor"
+      person_id: "pbp-monicakapoor"
+      character: "Ensemble; Swing; Ali; Lisa"
+    - role: "Replacement Performer"
+      name: "Annie Edgerton"
+      person_id: "pbp-annieedgerton"
+      character: "Ensemble; Swing; Donna Sheridan; Rosie; Tanya"
+    - role: "Replacement Performer"
+      name: "Eric Giancola"
+      person_id: "31155"
+      character: "Ensemble; Swing; Eddie"
+    - role: "Replacement Performer"
+      name: "Britt Shubow"
+      person_id: "pbp-brittshubow"
+      character: "Ensemble; Swing; Lisa; Sophie Sheridan"
+    - role: "Replacement Performer"
+      name: "Gerard Salvador"
+      person_id: "pbp-gerardsalvador"
+      character: "Ensemble; Swing; Pepper"
+    - role: "Replacement Performer"
+      name: "Jennifer Swiderski"
+      person_id: "pbp-jenniferswiderski"
+      character: "Ensemble; Swing; Rosie; Donna Sheridan; Tanya"
+    - role: "Replacement Performer"
+      name: "Tony Carlin"
+      person_id: "105855"
+      character: "Father Alexandrios"
+    - role: "Replacement Performer"
+      name: "Jason Watson"
+      person_id: "pbp-jasonwatson"
+      character: "Father Alexandrios; Ensemble; Bill Austin; Father Alexandrios; Harry Bright"
+    - role: "Replacement Performer"
+      name: "John Hemphill"
+      person_id: "57693"
+      character: "Father Alexandrios; Ensemble; Bill Austin; Father Alexandrios; Harry Bright; Sam Carmichael"
+    - role: "Replacement Performer"
+      name: "Tony Clements"
+      person_id: "pbp-tonyclements"
+      character: "Father Alexandrios; Ensemble; Harry Bright; Bill Austin; Father Alexandrios; Sam Carmichael"
+    - role: "Replacement Performer"
+      name: "Corey Greenan"
+      person_id: "19746"
+      character: "Father Alexandrios; Ensemble; Swing; Eddie; Sky; Father Alexandrios"
+    - role: "Replacement Performer"
+      name: "Chris Prinzo"
+      person_id: "17760"
+      character: "Pepper"
+    - role: "Replacement Performer"
+      name: "Michael Benjamin Washington"
+      person_id: "78459"
+      character: "Sky"
+    - role: "Replacement Performer"
+      name: "Neil Starkenberg"
+      person_id: "pbp-neilstarkenberg"
+      character: "Sky"
+    - role: "Replacement Performer"
+      name: "Veronica J. Kuehn"
+      person_id: "pbp-veronicajkuehn"
+      character: "Sophie Sheridan"
+    - role: "Replacement Performer"
+      name: "Tera Lee Pollin"
+      person_id: "103411"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Tyler Maynard"
+      person_id: "106348"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Rachel Bress"
+      person_id: "90831"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "AJ Fisher"
+      person_id: "pbp-ajfisher"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Joanna Chozen"
+      person_id: "pbp-joannachozen"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Lauren Sambataro"
+      person_id: "pbp-laurensambataro"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Matthew Farver"
+      person_id: "pbp-matthewfarver"
+      character: "Swing; Eddie; Father Alexandrios; Sky"
+    - role: "Replacement Performer"
+      name: "Jon Erik Goldberg"
+      person_id: "59079"
+      character: "Swing; Eddie; Pepper"
+    - role: "Replacement Performer"
+      name: "Christopher Hudson Myers"
+      person_id: "pbp-christopherhudsonmyers"
+      character: "Swing; Eddie; Pepper"
+    - role: "Replacement Performer"
+      name: "Ryan Sander"
+      person_id: "pbp-ryansander"
+      character: "Swing; Eddie; Sky"
+    - role: "Replacement Performer"
+      name: "Tony Gonzalez"
+      person_id: "pbp-tonygonzalez"
+      character: "Swing; Father Alexandrios; Eddie; Sky"
+    - role: "Replacement Performer"
+      name: "Lanene Charters"
+      person_id: "64577"
+      character: "Swing; Lisa"
+    - role: "Replacement Performer"
+      name: "Tyler McKenzie"
+      person_id: "pbp-tylermckenzie"
+      character: "Swing; Pepper"
+    - role: "Replacement Performer"
+      name: "Jerad Bortz"
+      person_id: "54684"
+      character: "Swing; Sky"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2001-10-07"
@@ -4133,11 +5664,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -4163,7 +5692,7 @@ sources:
 
 # Mamma Mia!
 
-*Original musical · opened 18 October 2001 at the Winter Garden Theatre (Broadway), New York*
+*Original musical · opened 18 October 2001 at the Broadhurst Theatre, New York*
 
 ## Summary
 
@@ -4176,12 +5705,13 @@ As of 2024, the show has productions in London's West End, where it is the fifth
 | Field | Value |
 | --- | --- |
 | Opened | 2001-10-18 |
-| Previewed from | — |
+| Previewed from | 2001-10-05 |
+| Previews | unknown |
 | Closed | 2015-09-13 |
-| Performances | unknown |
+| Performances | 5,758 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -4211,6 +5741,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Adam Monley |
 | Ensemble | Peter Matthew Smith |
 | Ensemble | Robin Baxter |
+| Ensemble; Father Alexandrios | Bill Carmichael |
 | Father Alexandrios | Bill Carmichael |
 | Harry Bright | Dean Nolen |
 | Lisa | Tonya Doran |
@@ -4225,17 +5756,260 @@ No pre-Broadway engagement recorded.
 | Sky | Joe Machota |
 | Sophie Sheridan | Tina Maddigan |
 | Tanya | Karen Mason |
+| Unnamed role | Stacia Fernandez |
+| Unnamed role | Beth Leavel |
+| Unnamed role | Taurean Everett |
+| Unnamed role | Brandi Burkhardt |
+| Unnamed role | Carolee Carmello |
+| Unnamed role | Carrie Manolakos |
+| Unnamed role | Catherine Ricafort |
+| Unnamed role | Chris Peluso |
+| Unnamed role | Chris Prinzo |
+| Unnamed role | Alan Campbell |
+| Unnamed role | Christy Altomare |
+| Unnamed role | Clarke Thorell |
+| Unnamed role | Corey Greenan |
+| Unnamed role | Albert Guerzon |
+| Unnamed role | Daniel McDonald |
+| Unnamed role | David Andrew Macdonald |
+| Unnamed role | David Beach |
+| Unnamed role | David McDonald |
+| Unnamed role | Dee Hoty |
+| Unnamed role | Eric William Morris |
+| Unnamed role | Felicia Finley |
+| Unnamed role | Allison Case |
+| Unnamed role | Gina Ferrall |
+| Unnamed role | Alyse Alan Louis |
+| Unnamed role | Graham Rowat |
+| Unnamed role | Harriett D Foy |
+| Unnamed role | Andrew Chappelle |
+| Unnamed role | Aaron Lazar |
+| Unnamed role | Andy Kelso |
+| Unnamed role | Jason Weston |
+| Unnamed role | Jeanine Morick |
+| Unnamed role | Jennifer Perry |
+| Unnamed role | Jenny Fellner |
+| Unnamed role | Joan Hess |
+| Unnamed role | John Dossett |
+| Unnamed role | John Hemphill |
+| Unnamed role | John Hillner |
+| Unnamed role | Jordan Dean |
+| Unnamed role | Judy McLane |
+| Unnamed role | Laurie Veldheer |
+| Unnamed role | Leah Hocking |
+| Unnamed role | Lisa Brescia |
+| Unnamed role | Liz McCartney |
+| Unnamed role | Mark L Montgomery |
+| Unnamed role | Mary Callanan |
+| Unnamed role | Michael James Scott |
+| Unnamed role | Michael Mastro |
+| Unnamed role | Michael Mindlin |
+| Unnamed role | Michael Pemberton |
+| Unnamed role | Michael Winther |
+| Unnamed role | Michele Pawk |
+| Unnamed role | Adam LeFevre |
+| Unnamed role | Olga Merediz |
+| Unnamed role | Patrick Boll |
+| Unnamed role | Paul DeBoy |
+| Unnamed role | Paul HeeSang Miller |
+| Unnamed role | Raymond J Lee |
+| Unnamed role | Ben Livingston |
+| Unnamed role | Sean Allan Krill |
+| Unnamed role | Aaron Staton |
+| Unnamed role | Alison Ewing |
+| Unnamed role | Allison Briner-Dardenne |
+| Unnamed role | Amina Robinson |
+| Unnamed role | Ben Gettinger |
+| Unnamed role | Bryan Scott Johnson |
+| Unnamed role | Carey Anderson |
+| Unnamed role | Christopher Carl |
+| Unnamed role | Christopher Hudson Myers |
+| Unnamed role | Christopher Shyer |
+| Unnamed role | Corinne Melançon |
+| Unnamed role | Daniel Cooney |
+| Unnamed role | Elena Ricardo |
+| Unnamed role | Halle Morse |
+| Unnamed role | Jacob Pinion |
+| Unnamed role | Jon Jorgenson |
+| Unnamed role | Jordan Bondurant |
+| Unnamed role | Keisha T. Fraser |
+| Unnamed role | Lauren Cohn |
+| Unnamed role | Lauren Mufson |
+| Unnamed role | Leah Zepel |
+| Unnamed role | Liana Hunt |
+| Unnamed role | Lori Haley Fox |
+| Unnamed role | Mark Dancewicz |
+| Unnamed role | Matthew Farver |
+| Unnamed role | Monica Kapoor |
+| Unnamed role | Natalie Gallo |
+| Unnamed role | Neil Starkenberg |
+| Unnamed role | Olivia Oguma |
+| Unnamed role | Patrick Ortiz |
+| Unnamed role | Pearce Bunting |
+| Unnamed role | Peter Kelly Gaudreault |
+| Unnamed role | Rebecca Kasper |
+| Unnamed role | Richard Binsley |
+| Unnamed role | Samantha Eggers |
+| Unnamed role | Sara Kramer |
+| Unnamed role | Summer Rognlie |
+| Unnamed role | Tamara Bernier |
+| Unnamed role | Thomasina E. Gross |
+| Unnamed role | Tony Clements |
+| Unnamed role | Traci Victoria |
+| Unnamed role | Veronica J. Kuehn |
+| Unnamed role | Victor Wallace |
+| Unnamed role | Zak Resnick |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ali | Kim E J Balmilero | Understudy/Swing |
+| Ali | Kristin McDonald | Understudy/Swing |
+| Bill Austin; Harry Bright; Sam Carmichael | Tony Carlin | Understudy/Swing |
+| Bill Austin; Sam Carmichael | Brent Black | Understudy/Swing |
+| Donna Sheridan; Rosie; Tanya | Marsha Waterbury | Understudy/Swing |
+| Eddie | Chris Prinzo | Understudy/Swing |
+| Eddie; Sky | Peter Matthew Smith | Understudy/Swing |
+| Harry Bright | Bill Carmichael | Understudy/Swing |
+| Lisa | Yuka Takara | Understudy/Swing |
+| Lisa | Meredith Akins | Understudy/Swing |
+| Pepper | Stephan Alexander | Understudy/Swing |
+| Rosie | Robin Baxter | Understudy/Swing |
+| Sky | Adam Monley | Understudy/Swing |
+| Sophie Sheridan | Somer Lee Graham | Understudy/Swing |
+| Sophie Sheridan | Meghann Dreyfuss | Understudy/Swing |
+| Swing | Hollie Howard | Understudy/Swing |
+| Swing | Janet Rothermel | Understudy/Swing |
+| Swing | Barrett Foa | Understudy/Swing |
+| Swing; Pepper | Jon Erik Goldberg | Understudy/Swing |
+| Tanya | Leslie Alexander | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Whitney Osentoski | Replacement Performer |
+| Ensemble | Jesse Nager | Replacement Performer |
+| Ensemble | Ryan Michael Shaw | Replacement Performer |
+| Ensemble | Allyson Carr | Replacement Performer |
+| Ensemble | Amber Kryzs | Replacement Performer |
+| Ensemble | Angela Ara Brown | Replacement Performer |
+| Ensemble | Mackenzie Thomas | Replacement Performer |
+| Ensemble | Marcus Shane | Replacement Performer |
+| Ensemble | Natasha Tabandera | Replacement Performer |
+| Ensemble | Patrick Sarb | Replacement Performer |
+| Ensemble | Troy Woodcroft | Replacement Performer |
+| Ensemble; Ali | Catherine Ricafort | Replacement Performer |
+| Ensemble; Ali | Allison Strong | Replacement Performer |
+| Ensemble; Ali | Ashley Park | Replacement Performer |
+| Ensemble; Ali | Monette McKay | Replacement Performer |
+| Ensemble; Ali | Amina Robinson | Replacement Performer |
+| Ensemble; Ali | Antoinette Comer | Replacement Performer |
+| Ensemble; Ali | Elena Ricardo | Replacement Performer |
+| Ensemble; Ali | Joi Danielle Price | Replacement Performer |
+| Ensemble; Ali | Moeisha McGill | Replacement Performer |
+| Ensemble; Ali | Santina Umbach | Replacement Performer |
+| Ensemble; Ali; Lisa | Courtney Reed | Replacement Performer |
+| Ensemble; Ali; Lisa | Sharone Sayegh | Replacement Performer |
+| Ensemble; Ali; Sophie Sheridan | Alison Luff | Replacement Performer |
+| Ensemble; Ali; Sophie Sheridan | Natalie Bradshaw | Replacement Performer |
+| Ensemble; Ali; Sophie Sheridan | Elizabeth Share | Replacement Performer |
+| Ensemble; Ali; Sophie Sheridan | Natalie Gallo | Replacement Performer |
+| Ensemble; Bill Austin; Father Alexandrios; Harry Bright; Sam Carmichael | Ben McHugh | Replacement Performer |
+| Ensemble; Bill Austin; Father Alexandrios; Harry Bright; Sam Carmichael | Kurt Andrew Hansen | Replacement Performer |
+| Ensemble; Bill Austin; Father Alexandrios; Sam Carmichael; Harry Bright | Christopher Carl | Replacement Performer |
+| Ensemble; Bill Austin; Sam Carmichael; Father Alexandrios | Brent Black | Replacement Performer |
+| Ensemble; Donna Sheridan; Rosie | Michelle Dawson | Replacement Performer |
+| Ensemble; Donna Sheridan; Rosie; Tanya | Stacia Fernandez | Replacement Performer |
+| Ensemble; Donna Sheridan; Rosie; Tanya | Carol Linnea Johnson | Replacement Performer |
+| Ensemble; Donna Sheridan; Rosie; Tanya | Heidi Godt | Replacement Performer |
+| Ensemble; Donna Sheridan; Rosie; Tanya | Jen Burleigh-Bentz | Replacement Performer |
+| Ensemble; Donna Sheridan; Rosie; Tanya | Lori Haley Fox | Replacement Performer |
+| Ensemble; Donna Sheridan; Rosie; Tanya | Lori Hammel | Replacement Performer |
+| Ensemble; Donna Sheridan; Rosie; Tanya | Meghan Colleen Moroney | Replacement Performer |
+| Ensemble; Donna Sheridan; Tanya | Jeanine Morick | Replacement Performer |
+| Ensemble; Donna Sheridan; Tanya; Rosie | Corinne Melançon | Replacement Performer |
+| Ensemble; Donna Sheridan; Tanya; Rosie | Jennifer Hemphill | Replacement Performer |
+| Ensemble; Eddie | Albert Guerzon | Replacement Performer |
+| Ensemble; Eddie | Paul HeeSang Miller | Replacement Performer |
+| Ensemble; Eddie | Frankie Grande | Replacement Performer |
+| Ensemble; Eddie | Patrick Ortiz | Replacement Performer |
+| Ensemble; Eddie; Father Alexandrios | Carlos L Encinias | Replacement Performer |
+| Ensemble; Eddie; Father Alexandrios | Shakiem Evans | Replacement Performer |
+| Ensemble; Father Alexandrios; Bill Austin; Harry Bright | Bryan Scott Johnson | Replacement Performer |
+| Ensemble; Father Alexandrios; Harry Bright | Robert J. Townsend | Replacement Performer |
+| Ensemble; Father Alexandrios; Harry Bright; Sam Carmichael | Ian Knauer | Replacement Performer |
+| Ensemble; Father Alexandrios; Harry Bright; Sam Carmichael | Victor Wallace | Replacement Performer |
+| Ensemble; Father Alexandrios; Swing; Bill Austin; Father Alexandrios; Harry Bright; Sam Carmichael | Timothy Booth | Replacement Performer |
+| Ensemble; Harry Bright; Sam Carmichael; Bill Austin; Father Alexandrios | Tom Galantich | Replacement Performer |
+| Ensemble; Lisa | Sydni Beaudoin | Replacement Performer |
+| Ensemble; Lisa; Sophie Sheridan | Felicity Claire | Replacement Performer |
+| Ensemble; Pepper | Darryl Semira | Replacement Performer |
+| Ensemble; Pepper | Ian Paget | Replacement Performer |
+| Ensemble; Pepper | Isaac Calpito | Replacement Performer |
+| Ensemble; Pepper; Eddie | Mark Dancewicz | Replacement Performer |
+| Ensemble; Rosie | Sandy Rosenberg | Replacement Performer |
+| Ensemble; Rosie; Donna Sheridan; Tanya | Laurie Wells | Replacement Performer |
+| Ensemble; Sky | Steve Morgan | Replacement Performer |
+| Ensemble; Sky | David Ayers | Replacement Performer |
+| Ensemble; Sky | Blake Whyte | Replacement Performer |
+| Ensemble; Sky | Jacob Pinion | Replacement Performer |
+| Ensemble; Sophie Sheridan | Megan Osterhaus | Replacement Performer |
+| Ensemble; Sophie Sheridan | Chelsea Williams | Replacement Performer |
+| Ensemble; Sophie Sheridan | Samantha Eggers | Replacement Performer |
+| Ensemble; Swing | Collette Simmons | Replacement Performer |
+| Ensemble; Swing | Erica Mansfield | Replacement Performer |
+| Ensemble; Swing | Meredith Akins | Replacement Performer |
+| Ensemble; Swing | Adam Michael Hart | Replacement Performer |
+| Ensemble; Swing | Deanna Aguinaga | Replacement Performer |
+| Ensemble; Swing | Kelly Fletcher | Replacement Performer |
+| Ensemble; Swing | Rachel Frankenthal | Replacement Performer |
+| Ensemble; Swing | Robin Levine | Replacement Performer |
+| Ensemble; Swing; Ali | Traci Victoria | Replacement Performer |
+| Ensemble; Swing; Ali; Lisa | Leah Zepel | Replacement Performer |
+| Ensemble; Swing; Ali; Lisa | Monica Kapoor | Replacement Performer |
+| Ensemble; Swing; Donna Sheridan; Rosie; Tanya | Annie Edgerton | Replacement Performer |
+| Ensemble; Swing; Eddie | Eric Giancola | Replacement Performer |
+| Ensemble; Swing; Lisa; Sophie Sheridan | Britt Shubow | Replacement Performer |
+| Ensemble; Swing; Pepper | Gerard Salvador | Replacement Performer |
+| Ensemble; Swing; Rosie; Donna Sheridan; Tanya | Jennifer Swiderski | Replacement Performer |
+| Father Alexandrios | Tony Carlin | Replacement Performer |
+| Father Alexandrios; Ensemble; Bill Austin; Father Alexandrios; Harry Bright | Jason Watson | Replacement Performer |
+| Father Alexandrios; Ensemble; Bill Austin; Father Alexandrios; Harry Bright; Sam Carmichael | John Hemphill | Replacement Performer |
+| Father Alexandrios; Ensemble; Harry Bright; Bill Austin; Father Alexandrios; Sam Carmichael | Tony Clements | Replacement Performer |
+| Father Alexandrios; Ensemble; Swing; Eddie; Sky; Father Alexandrios | Corey Greenan | Replacement Performer |
+| Pepper | Chris Prinzo | Replacement Performer |
+| Sky | Michael Benjamin Washington | Replacement Performer |
+| Sky | Neil Starkenberg | Replacement Performer |
+| Sophie Sheridan | Veronica J. Kuehn | Replacement Performer |
+| Swing | Tera Lee Pollin | Replacement Performer |
+| Swing | Tyler Maynard | Replacement Performer |
+| Swing | Rachel Bress | Replacement Performer |
+| Swing | AJ Fisher | Replacement Performer |
+| Swing | Joanna Chozen | Replacement Performer |
+| Swing | Lauren Sambataro | Replacement Performer |
+| Swing; Eddie; Father Alexandrios; Sky | Matthew Farver | Replacement Performer |
+| Swing; Eddie; Pepper | Jon Erik Goldberg | Replacement Performer |
+| Swing; Eddie; Pepper | Christopher Hudson Myers | Replacement Performer |
+| Swing; Eddie; Sky | Ryan Sander | Replacement Performer |
+| Swing; Father Alexandrios; Eddie; Sky | Tony Gonzalez | Replacement Performer |
+| Swing; Lisa | Lanene Charters | Replacement Performer |
+| Swing; Pepper | Tyler McKenzie | Replacement Performer |
+| Swing; Sky | Jerad Bortz | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Music Director | Rob Preuss, Steve Marzullo |
+| Associate Music Supervisor | David Holcenberg |
+| Conductor | David Holcenberg, Rob Preuss, Wendy Bobbitt Cavett |
+| Music Director | David Holcenberg, Rob Preuss, Wendy Bobbitt Cavett |
+| Musical Supervisor | Martin Koch |
+| Orchestrations | Benny Andersson, Björn Ulvaeus |
 | conductor | David Holcenberg |
 | lyricist | BjÃ¶rn Ulvaeus |
 | musical supervisor | Martin Koch |
@@ -4245,6 +6019,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Janet Rothermel, Nichola Treherne |
+| Associate Director | Martha Banta, Robert McQueen |
+| Choreographer | Anthony Van+Laast |
+| Director | Phyllida Lloyd |
+| Resident Director | Thomas Caruso |
 | associate choreographer | Nichola Treherne |
 | associate director | Robert McQueen |
 | choreographer | Anthony Van+Laast |
@@ -4255,6 +6034,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Angela Kahler, Brian Russman, Robert J Martin |
+| Assistant Lighting Designer | Jeffrey Lowney |
+| Associate Costume Designer | Lucy Gaiger, Scott Traugott |
+| Associate Hair Designer | Josh Marquette |
+| Associate Lighting Designer | Andrew Voller, David Holmes, Ed McCarthy |
+| Associate Scenic Designer (UK) | Jonathan Allen |
+| Associate Scenic Designer (US) | Nancy Thun |
+| Associate Sound Designer | Brian Beasley, Brian Buchanan, David Patridge |
+| Lighting Design | Howard Harrison |
+| Sound Design | Andrew Bruce, Bobby Aitken |
+| Wig Design | Paul Huntley |
 | associate costume design | Scott Traugott |
 | associate lighting design | David Holmes |
 | associate lighting designer | Andy Voller |
@@ -4270,6 +6060,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Lisa Jaeger, Liza Garcia, Margaret Skoglund |
+| Associate Company Manager | Danielle Saks, Ryan Conway |
+| Casting | The TRC Company |
+| Casting Consultant | David Grindrod |
+| Company Manager | Devin Keudell, J Anthony Magner, Rina L Saltzman |
+| Executive Producer for Littlestar Ltd. | Andrew Treagus |
+| General Manager | Amy Jacobs, Bespoke Theatricals, Devin Keudell, Nina Lannan Associates |
+| Interactive Marketing | Situation Interactive |
+| Marketing | Serino Coyne |
+| Marketing - U.S. | Allied Live, TMG - The Marketing Group |
+| Marketing Direction (Worldwide) | McCabes |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Jennie Mamary, Joe Perrotta, Karalee Dawn, Kelly Guiod, Steven Padla |
+| Producer | Björn Ulvaeus, Judy Craymer, Littlestar Ltd., Richard East |
 | advertising | Inc. Serino Coyne |
 | casting | Tara Rubin Casting |
 | casting consultant | David Grindrod |
@@ -4283,6 +6087,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charlene Speyerer |
+| Production Manager | Arthur P Siccardi |
+| Production Stage Manager | Andrew Fenton, Sherry Cohen |
+| Stage Manager | Dean R Greer, Lisa Buxbaum, Michael Pule, Sherry Cohen |
 | assistant stage manager | Charlene Speyerer |
 | production manager | Arthur P Siccardi |
 | production stage manager | Andrew Fenton |
@@ -4292,6 +6100,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Paul Adamy |
+| Drums | Gary Tillman, Ray Marchica |
+| Guitar 1 | Doug Quinn |
+| Guitar 2 | Jeffrey Lee Campbell |
+| Keyboard 1 | David Holcenberg, Rob Preuss, Wendy Bobbitt Cavett |
+| Keyboard 2 | Rob Preuss, Steve Marzullo |
+| Keyboard 3 | Christopher Clark, Steve Marzullo, Sue Anschutz |
+| Keyboard 4 | Myles Chase |
+| Percussion | David Nyberg |
 | bass | Paul Adamy |
 | drums | Gary Tillman |
 | guitar 1 | Doug Quinn |
@@ -4305,6 +6122,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Martin Koch |
+| Arrangements | Martin Koch |
+| Assistant Dance Captain | Ryan Sander, Tony Gonzalez |
+| Book | Catherine Johnson |
+| Creative Consultant | McCabes |
+| Dance Captain | Christopher Hudson Myers, Janet Rothermel, Lauren Sambataro, Ryan Sander, Tera Lee Pollin, Tony Gonzalez |
+| Dialect Coach | Deborah Hecht |
+| Music & Lyrics | Benny Andersson, Björn Ulvaeus |
+| Music Coordinator | Michael Keller |
+| Musical Transcription | Anders Neglin |
+| Originally Produced in London on April 6, 1999 | Littlestar Ltd. |
+| Photographer | Joan Marcus |
+| Produced in Association with | Universal Music Group |
+| Production Design | Mark Thompson |
+| Production Supervisor | Tom Capps |
+| Rehearsal Pianist | Brad Garside, Paul Loesel, Sue Anschutz |
+| Some songs written with | Stig Anderson |
+| Synthesizer Programmer | Nick Gilpin |
 | additional material | Martin Koch |
 | additional material (additional songs) | Stig Anderson |
 | bookwriter | Catherine Johnson |
@@ -4358,12 +6193,9 @@ Before the curtain rises, the orchestra starts playing the overture, which is a 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

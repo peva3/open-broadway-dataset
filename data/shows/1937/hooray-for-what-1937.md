@@ -7,26 +7,26 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-12-01"
-  closing: null
+  closing: "1938-05-21"
 counts:
   previews: null
   performances: 200
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1937-12-01"
+      end: "1938-05-21"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1937-12-01"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -520,6 +520,132 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancing Ensemble; Department Head"
+      performer: "Anthony Albert"
+      person_id: "6113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Producer"
+      performer: "Messrs Shubert"
+      person_id: "78339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Tough"
+      performer: "Al Baron"
+      person_id: "1535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Spy; Singing Ensemble"
+      performer: "Ralph Blane"
+      person_id: "91008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herr Zingaroff; The Mayor"
+      performer: "Leo Chalzel"
+      person_id: "66048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annabel Lewis"
+      performer: "June Clyde"
+      person_id: "61397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Sir Basil Entwhistle; First Tough"
+      performer: "Franklyn Fox"
+      person_id: "36218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Act"
+      performer: "Al Gordon's Dogs"
+      person_id: "1588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marshall Dinkelspiel; The Voice of Conscience"
+      performer: "Arthur Kay"
+      person_id: "7105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Department Head"
+      performer: "Mickey Moore"
+      person_id: "79495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marechal DuVal"
+      performer: "Marcel Rousseau"
+      person_id: "72090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Department Head"
+      performer: "Sid Salzer"
+      person_id: "100041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel; Generalissimo Di Gregorio"
+      performer: "Charles Senna"
+      person_id: "16972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjamin Benedict; Benjy"
+      performer: "Robert Shafer"
+      person_id: "94797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephanie Stephanovich"
+      performer: "Vivian Vance"
+      person_id: "108214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Breezy Cunningham"
+      performer: "Jack Whiting"
+      person_id: "50748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manager; Singing Ensemble"
+      performer: "William Castle"
+      person_id: "110372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuckles"
+      performer: "Ed Wynn"
+      person_id: "26649"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -548,6 +674,26 @@ people:
       role: "musical director"
       name: "Robert Emmett Dolan"
       person_id: "94059"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Emmett Dolan"
+      person_id: "94059"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joseph Glover"
+      person_id: "pbp-josephglover"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Conrad Salinger"
+      person_id: "19510"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Paul Sterrett"
+      person_id: "88025"
     - department: "direction"
       role: "director (book staging)"
       name: "Howard Lindsay"
@@ -556,6 +702,14 @@ people:
       role: "choreographer"
       name: "\"i\" Robert Alton"
       person_id: "93689"
+    - department: "direction"
+      role: "Staging and Supervision"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "direction"
+      role: "Dances Director"
+      name: "Robert Alton"
+      person_id: "93688"
     - department: "design"
       role: "special effects designer"
       name: "Langdon McCormack"
@@ -564,6 +718,14 @@ people:
       role: "scenic designer"
       name: "Vincente Minnelli"
       person_id: "107491"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "producer"
       name: "Messrs Shubert"
@@ -600,13 +762,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -614,7 +773,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -632,7 +790,7 @@ sources:
 
 # Hooray For What!
 
-*Original musical · opened 01 December 1937 at the Winter Garden Theatre, London*
+*Original musical · opened 01 December 1937 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -644,26 +802,29 @@ Hooray for What! is an anti-war musical with music by Harold Arlen, lyrics by  E
 | --- | --- |
 | Opened | 1937-12-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-05-21 |
 | Performances | 200 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Winter Garden Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1937-12-01 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | A Spy | Ralph Blane |
+| A Spy; Singing Ensemble | Ralph Blane |
+| Admiral Sir Basil Entwhistle; First Tough | Franklyn Fox |
+| Annabel Lewis | June Clyde |
+| Benjamin Benedict; Benjy | Robert Shafer |
+| Breezy Cunningham | Jack Whiting |
+| Chuckles | Ed Wynn |
 | Comrade Popikoff | Don Popikoff |
 | Dancing Ensemble | Sid Salzer |
 | Dancing Ensemble | Virginia Smith |
@@ -691,11 +852,19 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancing Ensemble | Phillip Gordon |
 | Dancing Ensemble | Rita Horgan |
 | Dancing Ensemble | Ruth Shaw |
+| Dancing Ensemble; Department Head | Sid Salzer |
+| Dancing Ensemble; Department Head | Anthony Albert |
+| Dancing Ensemble; Department Head | Mickey Moore |
 | Daniel | Charles Senna |
+| Daniel; Generalissimo Di Gregorio | Charles Senna |
 | Department Head | Mickey Moore |
 | First Tough | Franklyn Fox |
 | Gracie | Gracie Reilly |
+| Herr Zingaroff; The Mayor | Leo Chalzel |
 | Little Girl | Carol Louise Wanderman |
+| Manager; Singing Ensemble | William Castle |
+| Marechal DuVal | Marcel Rousseau |
+| Marshall Dinkelspiel; The Voice of Conscience | Arthur Kay |
 | Mr. Harriman | Will Ferry |
 | Performer | Vivian Vance |
 | Performer | Al Baron |
@@ -711,6 +880,8 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Robert Shafer |
 | Principal Dancer | Paul Haakon |
 | Principal Dancer | Ruthanna Boris |
+| Producer | Messrs Shubert |
+| Second Tough | Al Baron |
 | Singing Ensemble | Virginia Vonne |
 | Singing Ensemble | Beverly Hosier |
 | Singing Ensemble | Bidda Blakely |
@@ -732,7 +903,9 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Specialty Act | Sue Hastings' Marionettes |
 | Specialty Act | The Briants |
 | Specialty Act | The Five Reillys |
+| Specialty Act | Al Gordon's Dogs |
 | Specialty Act | Leon Polinsky |
+| Stephanie Stephanovich | Vivian Vance |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -740,10 +913,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Paul Sterrett |
+| Music Orchestrations | Don Walker |
+| Musical Director | Robert Emmett Dolan |
+| Orchestrator | Conrad Salinger, Joseph Glover |
 | composer | Harold Arlen |
 | composer (additional) | Michael Rice |
 | music arranger | Kay Thompson |
@@ -755,6 +936,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dances Director | Robert Alton |
+| Staging and Supervision | Vincente Minnelli |
 | choreographer | "i" Robert Alton |
 | director (book staging) | Howard Lindsay |
 
@@ -762,6 +945,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Scenic Design | Vincente Minnelli |
 | scenic designer | Vincente Minnelli |
 | special effects designer | Langdon McCormack |
 
@@ -783,6 +968,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Howard Lindsay, Russel Crouse |
+| Book staged | Howard Lindsay |
+| Conception | EY Harburg |
+| Lyrics | EY Harburg |
+| Music | Harold Arlen |
+| Music Arrangements | Hugh Martin, Kay Thompson |
+| Singing Ensemble Coach | Kay Thompson |
+| Special Effects | Ferry Corwey, George Hanlon, Harry LaMore, Langdon McCormack |
 | bookwriter | Howard Lindsay |
 
 ## Box Office
@@ -803,9 +996,7 @@ In Sprinkle, Indiana, Chuckles, a chemist, accidentally discovers a poisonous ga
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -813,9 +1004,8 @@ In Sprinkle, Indiana, Chuckles, a chemist, accidentally discovers a poisonous ga
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

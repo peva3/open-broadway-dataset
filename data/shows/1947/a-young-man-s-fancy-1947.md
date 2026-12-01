@@ -143,6 +143,10 @@ people:
       role: "director"
       name: "Robert E Perry"
       person_id: "94032"
+    - department: "direction"
+      role: "Director"
+      name: "Robert E Perry"
+      person_id: "94032"
     - department: "design"
       role: "costume designer"
       name: "Lou Eisele"
@@ -151,8 +155,23 @@ people:
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lou Eisele"
+      person_id: "68881"
   producers:
     - role: "producer"
+      name: "Henry Adrian"
+      person_id: "45981"
+    - role: "Producer"
       name: "Henry Adrian"
       person_id: "45981"
   crew:
@@ -162,8 +181,23 @@ people:
     - role: "production manager"
       name: "William MacFadden"
       person_id: "111110"
+    - role: "Stage Manager"
+      name: "Richard Baldwin"
+      person_id: "92489"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ronnie Smith"
+      person_id: "pbp-ronniesmith"
+      character: "Boy Camper"
+    - role: "Replacement Performer"
+      name: "Anne Britten"
+      person_id: "pbp-annebritten"
+      character: "Dorothy Bennett"
+    - role: "Replacement Performer"
+      name: "Donald Hastings"
+      person_id: "24266"
+      character: "Grilly"
 box_office:
   source: null
   first_week: null
@@ -225,6 +259,7 @@ sources:
 | --- | --- |
 | Opened | 1947-04-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-02-14 |
 | Performances | 335 |
 | Intermissions | 0 |
@@ -262,6 +297,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Boy Camper | Ronnie Smith | Replacement Performer |
+| Dorothy Bennett | Anne Britten | Replacement Performer |
+| Grilly | Donald Hastings | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -270,12 +313,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert E Perry |
 | director | Robert E Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lou Eisele |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Lou Eisele |
 | lighting designer | Ralph Alswang |
 
@@ -283,6 +330,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Michael O'Shea |
+| Company Manager | Roy Jones |
+| General Manager | Emanuel Epstein |
+| Press Representative | Bernard Simon, Frank Goodman |
+| Producer | Henry Adrian |
 | assistant press representative | Michael O'Shea |
 | company manager | Roy Jones |
 | general manager | Emanuel Epstein |
@@ -293,6 +345,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Richard Baldwin |
 | production manager | William MacFadden |
 | stage manager | Richard Baldwin |
 
@@ -304,6 +357,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alfred Golden, Harry Thurschell |
 | playwright | Harry Thurschell |
 
 ## Box Office

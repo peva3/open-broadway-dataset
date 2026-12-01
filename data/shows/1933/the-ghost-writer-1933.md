@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-06-19"
-  closing: null
+  closing: "1933-07-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1933-06-19"
-      end: null
+      end: "1933-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -150,6 +150,10 @@ people:
       role: "director (staging)"
       name: "Jo Graham"
       person_id: "55758"
+    - department: "direction"
+      role: "Staging"
+      name: "Jo Graham"
+      person_id: "55758"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
@@ -158,6 +162,12 @@ people:
     - role: "producer"
       name: "F Richard Hopkins"
       person_id: "33257"
+    - role: "Producer"
+      name: "F Richard Hopkins"
+      person_id: "33257"
+    - role: "Producer"
+      name: "Walter Heyer"
+      person_id: "pbp-walterheyer"
   crew: []
   orchestra: []
   replacements: []
@@ -194,7 +204,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -224,12 +233,13 @@ sources:
 | --- | --- |
 | Opened | 1933-06-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-07-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -262,6 +272,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -270,6 +284,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jo Graham |
 | director (staging) | Jo Graham |
 
 ## Design
@@ -282,6 +297,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | F Richard Hopkins, Walter Heyer |
 | producer | F Richard Hopkins |
 
 ## Stage Crew
@@ -296,6 +312,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Martin Mooney |
 | playwright | Martin Mooney |
 
 ## Box Office
@@ -316,7 +333,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

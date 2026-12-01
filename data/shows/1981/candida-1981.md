@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-09-18"
   opening: "1981-10-15"
   closing: "1982-01-03"
 counts:
-  previews: null
+  previews: 23
   performances: 91
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1981-10-15"
       end: "1982-01-03"
@@ -100,7 +100,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Candida"
+      performer: "Mary Jay"
+      person_id: "75914"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Burgess; The Reverend James Mavor Morell"
+      performer: "C. B. Anderson"
+      person_id: "pbp-cbanderson"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Marchbanks; The Reverend Alexander Mill"
+      performer: "Courtney Burr"
+      person_id: "19901"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria; Miss Proserpine Garnett"
+      performer: "Allison Mackie"
+      person_id: "3874"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +136,22 @@ people:
       role: "director"
       name: "Michael Cristofer"
       person_id: "78558"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Cristofer"
+      person_id: "78558"
+    - department: "direction"
+      role: "Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "scenic designer"
       name: "Kenneth Foy"
@@ -124,6 +164,18 @@ people:
       role: "costume designer"
       name: "Richard Hornung"
       person_id: "92829"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Costume Design"
+      name: "Richard Hornung"
+      person_id: "92829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -131,6 +183,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Kenyon Festival Theater"
       person_id: "63537"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Allison Mackie"
@@ -138,8 +193,18 @@ people:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
+      name: "Allison Mackie"
+      person_id: "3874"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ann Willis"
+      person_id: "pbp-annwillis"
+      character: "Miss Proserpine Garnett"
 box_office:
   source: null
   first_week: null
@@ -169,11 +234,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -196,7 +258,7 @@ sources:
 
 # Candida
 
-*Revival play · opened 15 October 1981 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 15 October 1981 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -208,12 +270,13 @@ Shaw attempted but failed to have a London production of the play put on in the 
 | Field | Value |
 | --- | --- |
 | Opened | 1981-10-15 |
-| Previewed from | — |
+| Previewed from | 1981-09-18 |
+| Previews | 23 |
 | Closed | 1982-01-03 |
 | Performances | 91 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -239,7 +302,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Candida | Mary Jay | Understudy/Swing |
+| Eugene Marchbanks; The Reverend Alexander Mill | Courtney Burr | Understudy/Swing |
+| Maria; Miss Proserpine Garnett | Allison Mackie | Understudy/Swing |
+| Mr. Burgess; The Reverend James Mavor Morell | C. B. Anderson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Miss Proserpine Garnett | Ann Willis | Replacement Performer |
 
 ## Music
 
@@ -249,6 +323,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Michael Cristofer |
+| Managing Director | Paul Libin |
+| Public Relations Director | Merle Debuskey |
 | circle in the square public relations director | Merle Debuskey |
 | director | Michael Cristofer |
 
@@ -256,6 +334,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Richard Hornung |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Kenneth Foy |
 | costume designer | Richard Hornung |
 | lighting designer | Paul Gallo |
 | scenic designer | Kenneth Foy |
@@ -264,6 +345,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
 | company manager | William Conn |
 | press representative | David Roggensack |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -273,6 +357,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Allison Mackie |
 | production stage manager | Michael F Ritchie |
 | stage manager | Allison Mackie |
 
@@ -284,6 +370,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Kenyon Festival Theater |
+| Speech and Vocal Consultant | Richard Ericson |
+| Writer | George Bernard Shaw |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -305,15 +394,13 @@ Marchbanks is in love with Candida and believes she deserves something more than
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

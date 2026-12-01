@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-04-14"
   opening: "1994-05-10"
   closing: "1994-05-22"
 counts:
@@ -282,7 +282,223 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "B. S. Bullehit; Schmidt; The President of the United States"
+      performer: "David Doty"
+      person_id: "21676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Las Vegas Legend; Showroom Patron; Wall Street Wolf"
+      performer: "Gerry Burkhardt"
+      person_id: "40102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Las Vegas Legend; Showroom Patron; Working Girl"
+      performer: "Laurel Lynn Collins"
+      person_id: "65054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comedian; The President's Hairdresser"
+      performer: "Jim David"
+      person_id: "55469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Las Vegas Legend; Showroom Patron; Working Girl"
+      performer: "Sally Mae Dunn"
+      person_id: "97955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lotta Lovingood; Street Whore; Working Girl"
+      performer: "Pamela Everett"
+      person_id: "86631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showroom Patron; Wall Street Wolf"
+      performer: "Tom Flagg"
+      person_id: "105388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Street Whore; Working Girl"
+      performer: "Ganine Giorgione"
+      person_id: "37571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Client of the Whorehouse; Showroom Patron; Wall Street Wolf"
+      performer: "Joe Hart"
+      person_id: "56340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Street Whore; Working Girl"
+      performer: "Amy Heggins"
+      person_id: "4373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Las Vegas Legend; Showroom Patron; Wall Street Wolf"
+      performer: "Don Johanson"
+      person_id: "23998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showroom Headliner; Wall Street Wolf"
+      performer: "Troy Britton Johnson"
+      person_id: "106226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showroom Patron; Wall Street Wolf"
+      performer: "Mark Manley"
+      person_id: "74719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Las Vegas Legend; Showroom Patron; Working Girl"
+      performer: "Mary Frances McCatty"
+      person_id: "75784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showroom Patron; Wall Street Wolf"
+      performer: "Casey Nicholaw"
+      person_id: "15244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showroom Patron; Working Girl"
+      performer: "Louise Ruck"
+      person_id: "69606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph J. Bostick; Wall Street Wolf"
+      performer: "Danny Rutigliano"
+      person_id: "21201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Las Vegas Legend; Showroom Patron; Wall Street Wolf"
+      performer: "William Ryall"
+      person_id: "111426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showroom Patron; Working Girl"
+      performer: "Lainie Sakakura"
+      person_id: "64516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showroom Patron; Wall Street Wolf"
+      performer: "Shaver Tillitt"
+      person_id: "99581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showroom Patron; Working Girl"
+      performer: "Jillana Urbina"
+      person_id: "55420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showroom Patron; Wall Street Wolf"
+      performer: "Richard Vida"
+      person_id: "93221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Las Vegas Legend; Showroom Patron; Working Girl"
+      performer: "Theara J Ward"
+      person_id: "103973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Street Whore; Working Girl"
+      performer: "Christina Youngman"
+      person_id: "17884"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sam Dallas"
+      performer: "J Mark McVey"
+      person_id: "49626"
+      covers: null
+      start: null
+      end: null
+    - character: "Mona Stangley"
+      performer: "Lauren Mitchell"
+      person_id: "65083"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Vincent D'Elia"
+      person_id: "pbp-vincentdelia"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Niki Harris"
+      person_id: "84835"
+      covers: null
+      start: null
+      end: null
+    - character: "Comedian"
+      performer: "Gerry Burkhardt"
+      person_id: "40102"
+      covers: null
+      start: null
+      end: null
+    - character: "Terri Clark"
+      performer: "Laurel Lynn Collins"
+      person_id: "65054"
+      covers: null
+      start: null
+      end: null
+    - character: "I. R. S. Director; Senator A. Harry Hardast"
+      performer: "Joe Hart"
+      person_id: "56340"
+      covers: null
+      start: null
+      end: null
+    - character: "Schmidt"
+      performer: "Danny Rutigliano"
+      person_id: "21201"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -302,6 +518,26 @@ people:
       role: "dance/vocal arrangements"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Musical Director"
+      name: "Karl Jurman"
+      person_id: "61898"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
+      role: "Vocal arrangements"
+      name: "Wally Harper"
+      person_id: "108876"
     - department: "direction"
       role: "associate choreographer"
       name: "Niki Harris"
@@ -318,6 +554,30 @@ people:
       role: "director"
       name: "Tommy Tune"
       person_id: "105772"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Masterson"
+      person_id: "89323"
+    - department: "direction"
+      role: "Director"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Phillip Oesterman"
+      person_id: "89924"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Niki Harris"
+      person_id: "84835"
     - department: "design"
       role: "video designer"
       name: "Inc. Batwin & Robin Productions"
@@ -342,6 +602,34 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "Wig Design"
+      name: "Bobby H Grayson"
+      person_id: "12285"
   producers:
     - role: "assistant to the producer"
       name: "Carl D White"
@@ -349,6 +637,12 @@ people:
     - role: "producer"
       name: "Stevie Phillips"
       person_id: "101738"
+    - role: "Producer"
+      name: "Stevie Phillips"
+      person_id: "101738"
+    - role: "Producer"
+      name: "MCA/ Universal"
+      person_id: "pbp-mcauniversal"
   crew:
     - role: "production stage manager"
       name: "Arturo E Porazzi"
@@ -357,6 +651,15 @@ people:
       name: "Bonnie L Becker"
       person_id: "12426"
     - role: "assistant stage manager"
+      name: "Kimberly Russell"
+      person_id: "63860"
+    - role: "Production Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "Assistant Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
   orchestra:
@@ -399,6 +702,102 @@ people:
     - instrument: "trombone"
       performer: "Sonny Russo"
       person_id: "100568"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Karl Jurman"
+      person_id: "61898"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Burr"
+      person_id: "56999"
+      chair: null
+    - instrument: "Cello"
+      performer: "Bruce Wang"
+      person_id: "13261"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steve Bargonetti"
+      person_id: "101475"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jay Berliner"
+      person_id: "53241"
+      chair: null
+    - instrument: "Harp"
+      performer: "Lise Nadeau"
+      person_id: "68076"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Donald Rebic"
+      person_id: "24357"
+      chair: null
+    - instrument: "Percussion"
+      performer: "James Saporito"
+      person_id: "52129"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Ronald Zito"
+      person_id: "95830"
+      chair: null
+    - instrument: "Trombone"
+      performer: "John Fedchok"
+      person_id: "pbp-johnfedchok"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Sonny Russo"
+      person_id: "100568"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Vincent Fanuele"
+      person_id: "107419"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Rogers"
+      person_id: "22205"
+      chair: null
+    - instrument: "Violin"
+      performer: "Andrew Stein"
+      person_id: "4802"
+      chair: null
+    - instrument: "Violin"
+      performer: "Melanie Baker"
+      person_id: "pbp-melaniebaker"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mary Rowell"
+      person_id: "76233"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Wally Kane"
+      person_id: "pbp-wallykane"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Vincent DellaRocca"
+      person_id: "107409"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Raymond Beckenstein"
+      person_id: "pbp-raymondbeckenstein"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Dale Kleps"
+      person_id: "20527"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Edward Zuhlke"
+      person_id: "28408"
       chair: null
   replacements: []
 box_office:
@@ -445,11 +844,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -484,7 +881,8 @@ The Best Little Whorehouse Goes Public is a 1994 musical with a book by Larry L.
 | Field | Value |
 | --- | --- |
 | Opened | 1994-05-10 |
-| Previewed from | — |
+| Previewed from | 1994-04-14 |
+| Previews | unknown |
 | Closed | 1994-05-22 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -500,11 +898,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Client of the Whorehouse; Showroom Patron; Wall Street Wolf | Joe Hart |
 | B. S. Bullehit | David Doty |
+| B. S. Bullehit; Schmidt; The President of the United States | David Doty |
 | Comedian | Jim David |
+| Comedian; The President's Hairdresser | Jim David |
 | I. R. S. Director | Kevin Cooney |
 | Las Vegas Legend | Theara J Ward |
 | Las Vegas Legend | Gerry Burkhardt |
+| Las Vegas Legend; Showroom Patron; Wall Street Wolf | William Ryall |
+| Las Vegas Legend; Showroom Patron; Wall Street Wolf | Don Johanson |
+| Las Vegas Legend; Showroom Patron; Wall Street Wolf | Gerry Burkhardt |
+| Las Vegas Legend; Showroom Patron; Working Girl | Theara J Ward |
+| Las Vegas Legend; Showroom Patron; Working Girl | Laurel Lynn Collins |
+| Las Vegas Legend; Showroom Patron; Working Girl | Mary Frances McCatty |
+| Las Vegas Legend; Showroom Patron; Working Girl | Sally Mae Dunn |
+| Lotta Lovingood; Street Whore; Working Girl | Pamela Everett |
 | Mona Stangley | Dee Hoty |
 | Mona Stangley | Lauren Mitchell |
 | Performer | Vincent A Delia |
@@ -513,18 +922,31 @@ No pre-Broadway engagement recorded.
 | Pit Vocalist | Nancy LaMott |
 | Pit Vocalist | Ryan Perry |
 | Ralph J. Bostick | Danny Rutigliano |
+| Ralph J. Bostick; Wall Street Wolf | Danny Rutigliano |
 | Sam Dallas | J Mark McVey |
 | Sam Dallas | Scott Holmes |
 | Senator A. Harry Hardast | Ronn Carroll |
+| Showroom Headliner; Wall Street Wolf | Troy Britton Johnson |
 | Showroom Patron | Tom Flagg |
 | Showroom Patron | Casey Nicholaw |
 | Showroom Patron | Don Johanson |
 | Showroom Patron | Laurel Lynn Collins |
 | Showroom Patron | Louise Ruck |
 | Showroom Patron | Mark Manley |
+| Showroom Patron; Wall Street Wolf | Tom Flagg |
+| Showroom Patron; Wall Street Wolf | Casey Nicholaw |
+| Showroom Patron; Wall Street Wolf | Mark Manley |
+| Showroom Patron; Wall Street Wolf | Richard Vida |
+| Showroom Patron; Wall Street Wolf | Shaver Tillitt |
+| Showroom Patron; Working Girl | Jillana Urbina |
+| Showroom Patron; Working Girl | Lainie Sakakura |
+| Showroom Patron; Working Girl | Louise Ruck |
 | Street Whore | Christina Youngman |
 | Street Whore | Amy N Heggins |
 | Street Whore | Pamela Everett |
+| Street Whore; Working Girl | Christina Youngman |
+| Street Whore; Working Girl | Ganine Giorgione |
+| Street Whore; Working Girl | Amy Heggins |
 | Terri Clark | Gina Torres |
 | Wall Street Wolf | Troy Britton Johnson |
 | Wall Street Wolf | William Ryall |
@@ -541,12 +963,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Comedian | Gerry Burkhardt | Understudy/Swing |
+| I. R. S. Director; Senator A. Harry Hardast | Joe Hart | Understudy/Swing |
+| Mona Stangley | Lauren Mitchell | Understudy/Swing |
+| Sam Dallas | J Mark McVey | Understudy/Swing |
+| Schmidt | Danny Rutigliano | Understudy/Swing |
+| Swing | Niki Harris | Understudy/Swing |
+| Swing | Vincent D'Elia | Understudy/Swing |
+| Terri Clark | Laurel Lynn Collins | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Robert Billig |
+| Music Orchestrations | Peter Matz |
+| Musical Director | Karl Jurman |
+| Musical Supervisor | Wally Harper |
+| Vocal arrangements | Wally Harper |
 | conductor | Robert Billig |
 | dance/vocal arrangements | Wally Harper |
 | lyricist | Carol Hall |
@@ -556,6 +996,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Niki Harris |
+| Associate Director | Phillip Oesterman |
+| Choreographer | Jeff Calhoun, Tommy Tune |
+| Director | Peter Masterson, Tommy Tune |
 | assistant to the choreographer | Steven Minning |
 | associate choreographer | Niki Harris |
 | associate director | Phillip Oesterman |
@@ -565,6 +1009,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bob Mackie |
+| Hair | Bobby H Grayson |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Scenic Design | John Arnone |
+| Sound Design | Tony Meola |
+| Wig Design | Bobby H Grayson |
 | costume designer | Bob Mackie |
 | hair and wig designer | Bobby H Grayson |
 | lighting designer | Jules Fisher |
@@ -576,6 +1026,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Lauren Singer |
+| General Manager | David, Strong, Warner, Inc. |
+| Press Representative | Jeffrey Richards |
+| Producer | MCA/ Universal, Stevie Phillips |
 | advertising | Grey Entertainment & Media |
 | assistant to the producer | Carl D White |
 | casting | Amy Schecter |
@@ -588,6 +1044,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kimberly Russell |
+| Production Stage Manager | Arturo E Porazzi |
+| Stage Manager | Bonnie L Becker |
 | assistant stage manager | Kimberly Russell |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Bonnie L Becker |
@@ -596,6 +1055,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | John Burr |
+| Cello | Bruce Wang |
+| Guitar | Jay Berliner, Steve Bargonetti |
+| Harp | Lise Nadeau |
+| Keyboard | Donald Rebic, Karl Jurman |
+| Percussion | James Saporito, Ronald Zito |
+| Trombone | John Fedchok, Sonny Russo, Vincent Fanuele |
+| Trumpet | David Rogers, Larry Lunetta, Robert Millikan |
+| Violin | Andrew Stein, Mary Rowell, Melanie Baker, Paul Woodiel |
+| Woodwind | Dale Kleps, Edward Zuhlke, Raymond Beckenstein, Vincent DellaRocca, Wally Kane |
 | bass | John Burr |
 | cello | Bruce Wang |
 | guitar | Jay Berliner |
@@ -611,6 +1080,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Larry L King, Peter Masterson |
+| Dance Captain | Niki Harris |
+| Dance arrangements | Wally Harper |
+| Lyrics | Carol Hall |
+| Music | Carol Hall |
+| Music Preparation | Peter Miller |
+| Musical Coordinator | Seymour Red Press |
+| Production Supervisor | Gene O'Donovan |
+| Synthesizer Programmer | Keith Levenson |
+| Video Design | batwin + robin productions |
+| Vocal Coach | Karl Jurman |
 | assistant to mr. arnone | Dan Kuchar |
 | assistant to mr. fisher | Jeffrey Whitsett |
 | assistant to mr. mackie | Scott Traugott |
@@ -646,13 +1126,12 @@ The Vegas locale allows for an ongoing parade of barely dressed showgirls in gli
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

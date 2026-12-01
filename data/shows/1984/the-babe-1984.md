@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-05-08"
   opening: "1984-05-17"
   closing: "1984-05-20"
 counts:
-  previews: null
+  previews: 8
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -45,6 +45,10 @@ people:
       role: "director"
       name: "Noam Pitlik"
       person_id: "85065"
+    - department: "direction"
+      role: "Director"
+      name: "Noam Pitlik"
+      person_id: "85065"
     - department: "design"
       role: "lighting designer"
       name: "F Mitchell Dana"
@@ -65,15 +69,47 @@ people:
       role: "assistant lighting designer"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ray Recht"
+      person_id: "91603"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Design"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Steve Laporte"
+      person_id: "101538"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Ltd. Corniche Productions"
       person_id: "19837"
+    - role: "Producer"
+      name: "Corniche Productions, Ltd."
+      person_id: "pbp-cornicheproductionsltd"
+    - role: "Producer"
+      name: "Peter F. Buffa"
+      person_id: "pbp-peterfbuffa"
   crew:
     - role: "production stage manager"
       name: "Doug Laidlaw"
       person_id: "25591"
     - role: "stage manager"
+      name: "John O'Neill"
+      person_id: "58262"
+    - role: "Production Stage Manager"
+      name: "Doug Laidlaw"
+      person_id: "25591"
+    - role: "Stage Manager"
       name: "John O'Neill"
       person_id: "58262"
   orchestra: []
@@ -110,7 +146,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -145,7 +180,8 @@ The Babe is a 1992 American biographical sports drama film about the life of fam
 | Field | Value |
 | --- | --- |
 | Opened | 1984-05-17 |
-| Previewed from | — |
+| Previewed from | 1984-05-08 |
+| Previews | 8 |
 | Closed | 1984-05-20 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -169,6 +205,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -177,12 +217,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Noam Pitlik |
 | director | Noam Pitlik |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Judy Dearing |
+| Lighting Design | F Mitchell Dana |
+| Make-Up Design | Steve Laporte |
+| Scenic Design | Ray Recht |
 | assistant lighting designer | Susan A White |
 | costume designer | Judy Dearing |
 | lighting designer | F Mitchell Dana |
@@ -193,6 +239,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Casting | Joe D'Agosta |
+| Company Manager | Jerry Livengood |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | Max Eisen |
+| Producer | Corniche Productions, Ltd., Peter F. Buffa |
 | advertising | Scott Mauro |
 | casting | Joe D'Agosta |
 | company manager | Jerry Livengood |
@@ -204,6 +256,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Doug Laidlaw |
+| Stage Manager | John O'Neill |
 | production stage manager | Doug Laidlaw |
 | stage manager | John O'Neill |
 
@@ -215,6 +269,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Writer | Ann Acosta, Bob Acosta |
 | playwright | Ann Acosta |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ruetoo Management |
@@ -242,7 +298,6 @@ The film ends with Ruth broken, trudging alone through the entrance tunnel. He i
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

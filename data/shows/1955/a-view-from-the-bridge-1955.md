@@ -18,19 +18,195 @@ counts:
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Coronet Theatre"
+      city: "New York"
+      start: "1955-09-29"
+      end: "1956-02-04"
+      note: null
   pre_broadway:
     flagged: false
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Louis"
+      performer: "David Clarke"
+      person_id: "21619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Tom Pedi"
+      person_id: "105556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfieri"
+      performer: "J Carrol Naish"
+      person_id: "49321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Van Heflin"
+      person_id: "106670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine"
+      performer: "Gloria Marlowe"
+      person_id: "41103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice"
+      performer: "Eileen Heckart"
+      person_id: "28759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peggy Meredith"
+      person_id: "88631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marco"
+      performer: "Jack Warden"
+      person_id: "50729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Antony Vorno"
+      person_id: "6397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodolpho"
+      performer: "Richard Davalos"
+      person_id: "pbp-richarddavalos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Immigration Officer"
+      performer: "Curt Conway"
+      person_id: "20105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Lewin"
+      person_id: "78897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Immigration Officer"
+      performer: "Ralph Bell"
+      person_id: "91000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lipari"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Sheehan"
+      person_id: "50651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lipari"
+      performer: "Ann Driscoll"
+      person_id: "5250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Two \"Submarines\""
+      performer: "Leo Penn"
+      person_id: "66127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Two \"Submarines\""
+      performer: "Milton Carney"
+      person_id: "80060"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Martin Ritt"
+      person_id: "89529"
+    - department: "direction"
+      role: "Coronet Theatre Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leland Watson"
+      person_id: "65897"
+  producers:
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+  crew:
+    - role: "Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Stage Manager"
+      name: "Milton Carney"
+      person_id: "80060"
+    - role: "Stage Manager"
+      name: "Robert Carrington"
+      person_id: "93857"
   orchestra: []
   replacements: []
 box_office:
@@ -102,16 +278,12 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "theatre-unknown"
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No verified New York theatre recorded."
-  - "No cast credits recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -135,7 +307,7 @@ sources:
 
 # A View from the Bridge
 
-*Original play · opened 29 September 1955 at the venue unknown*
+*Original play · opened 29 September 1955 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -148,11 +320,12 @@ The play is set in 1950s America, in an Italian-American neighborhood near the B
 | --- | --- |
 | Opened | 1955-09-29 |
 | Previewed from | 1955-09-29 |
+| Previews | unknown |
 | Closed | 1956-02-04 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | unknown |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -161,11 +334,37 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Alfieri | J Carrol Naish |
+| Beatrice | Eileen Heckart |
+| Catherine | Gloria Marlowe |
+| Eddie | Van Heflin |
+| First Immigration Officer | Curt Conway |
+| Louis | David Clarke |
+| Marco | Jack Warden |
+| Mike | Tom Pedi |
+| Mr. Lipari | Russell Collins |
+| Mrs. Lipari | Ann Driscoll |
+| Rodolpho | Richard Davalos |
+| Second Immigration Officer | Ralph Bell |
+| Tony | Antony Vorno |
+| Two "Submarines" | Leo Penn |
+| Two "Submarines" | Milton Carney |
+| Unnamed role | Jack Sheehan |
+| Unnamed role | Michael Lewin |
+| Unnamed role | Peggy Meredith |
+| Unnamed role | Russell Collins |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -173,19 +372,32 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Coronet Theatre Managing Director | Louis A Lotito |
+| Director | Martin Ritt |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Leland Watson |
+| Scenic Design | Boris Aronson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Max Allentuck |
+| Press Representative | James D Proctor, Merle Debuskey |
+| Producer | Kermit Bloomgarden, Robert Whitehead, Roger L Stevens |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Harry Young, Milton Carney, Robert Carrington |
 
 ## Orchestra
 
@@ -195,6 +407,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Song ("Paper Doll") | Johnny Black |
+| Writer | Arthur Miller |
 | playwright | Arthur Miller |
 
 ## Box Office
@@ -222,16 +436,14 @@ The action is narrated by Alfieri, who was raised in 1900s Italy but is now work
 
 ## Data Gaps
 
-- No verified New York theatre recorded.
-- No cast credits recorded.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `theatre-unknown`, `no-cast`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

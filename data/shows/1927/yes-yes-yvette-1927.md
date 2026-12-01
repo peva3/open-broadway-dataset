@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-03"
-  closing: null
+  closing: "1927-11-05"
 counts:
   previews: null
   performances: 40
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Harris Theatre"
+    - name: "Sam H. Harris Theatre"
       city: "New York"
       start: "1927-10-03"
-      end: null
+      end: "1927-11-05"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Van Dusen"
+      performer: "Joseph W Herbert"
+      person_id: "60082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel Terry"
+      performer: "Helen Lynd"
+      person_id: "45389"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -123,12 +137,24 @@ people:
       role: "composer"
       name: "Philip Charig"
       person_id: "89687"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ben M Jerome"
+      person_id: "9250"
     - department: "direction"
       role: "director (staging)"
       name: "H H Frazee"
       person_id: "42604"
     - department: "direction"
       role: "choreographer"
+      name: "Sammy Lee"
+      person_id: "98282"
+    - department: "direction"
+      role: "Staging"
+      name: "H H Frazee"
+      person_id: "42604"
+    - department: "direction"
+      role: "Choreographer"
       name: "Sammy Lee"
       person_id: "98282"
     - department: "design"
@@ -139,7 +165,18 @@ people:
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Costume Design"
+      name: "Milgrims"
+      person_id: "pbp-milgrims"
+  producers:
+    - role: "Producer"
+      name: "H H Frazee"
+      person_id: "42604"
   crew: []
   orchestra: []
   replacements: []
@@ -175,7 +212,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -201,7 +237,7 @@ sources:
 
 # Yes, Yes, Yvette
 
-*Musical · opened 03 October 1927 at the Harris Theatre, New York*
+*Musical · opened 03 October 1927 at the Sam H. Harris Theatre, New York*
 
 ## Summary
 
@@ -213,12 +249,13 @@ Yes, Yes, Yvette is a musical in three acts with lyrics by Irving Caesar and mus
 | --- | --- |
 | Opened | 1927-10-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-11-05 |
 | Performances | 40 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Harris Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Sam H. Harris Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -232,8 +269,10 @@ No pre-Broadway engagement recorded.
 | Dick Donnelly | Roland Woodruff |
 | Ethel Clark | Brenda Bond |
 | J. P. Clark | Frederick B Manatt |
+| Mabel Terry | Helen Lynd |
 | Mabel Terry | Helene Lynd |
 | Mr. Van Dusen | Joseph Herbert |
+| Mr. Van Dusen | Joseph W Herbert |
 | Mrs. Ralston | Virginia Howell |
 | Robert Bennett | Jack Whiting |
 | S. M. Ralston | Charles Winninger |
@@ -246,10 +285,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ben M Jerome |
 | composer | Philip Charig |
 | lyricist | Irving Caesar |
 | musical director | Ben Jerome |
@@ -258,6 +302,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Sammy Lee |
+| Staging | H H Frazee |
 | choreographer | Sammy Lee |
 | director (staging) | H H Frazee |
 
@@ -265,12 +311,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Milgrims |
+| Scenic Design | P Dodd Ackerman |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | H H Frazee |
 
 ## Stage Crew
 
@@ -282,7 +332,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | James Montgomery, William Carey Duncan |
+| Featured Songs | Frank Crumit |
+| Lyrics | Irving Caesar |
+| Music | Ben M Jerome, Philip Charig |
+| Source Material (from a story) | Frederic S. Isham |
 
 ## Box Office
 
@@ -302,7 +358,6 @@ Yes, Yes, Yvette takes place on Presidents' Day in Palm Beach, Florida.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

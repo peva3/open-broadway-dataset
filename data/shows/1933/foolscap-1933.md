@@ -205,6 +205,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Martina"
+      performer: "Diana Bori"
+      person_id: "23250"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,14 +220,28 @@ people:
       role: "director (staging)"
       name: "Geoffrey Kerr"
       person_id: "38205"
+    - department: "direction"
+      role: "Staging"
+      name: "Geoffrey Kerr"
+      person_id: "38205"
     - department: "design"
       role: "scenic designer"
+      name: "David S Gaither"
+      person_id: "22235"
+    - department: "design"
+      role: "Scenic Design"
       name: "David S Gaither"
       person_id: "22235"
   producers:
     - role: "producer"
       name: "Frank A Buchanan"
       person_id: "35155"
+    - role: "Producer"
+      name: "Frank A Buchanan"
+      person_id: "35155"
+    - role: "Producer"
+      name: "John R. Sheppard, Jr."
+      person_id: "pbp-johnrsheppardjr"
   crew: []
   orchestra: []
   replacements: []
@@ -287,6 +308,7 @@ sources:
 | --- | --- |
 | Opened | 1933-01-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -314,6 +336,7 @@ No pre-Broadway engagement recorded.
 | Luigi Pirandello | Eduardo Ciannelli |
 | Lunatic | Richard Whorf |
 | Marc Antony | Robert Wallsten |
+| Martina | Diana Bori |
 | Martina | Diane Bori |
 | Menelaus | Gorris Nels |
 | Nurse | Cynthia Latham |
@@ -334,6 +357,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -342,18 +369,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Geoffrey Kerr |
 | director (staging) | Geoffrey Kerr |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | David S Gaither |
 | scenic designer | David S Gaither |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank A Buchanan, John R. Sheppard, Jr. |
 | producer | Frank A Buchanan |
 
 ## Stage Crew
@@ -368,6 +398,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eduardo Ciannelli, Gennaro Mario Curci |
 | playwright | Gennaro Mario Curci |
 
 ## Box Office

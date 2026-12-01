@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-03-15"
-  closing: null
+  closing: "1934-07-21"
 counts:
   previews: null
   performances: 149
@@ -23,7 +23,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1934-03-15"
-      end: null
+      end: "1934-07-21"
       note: null
   pre_broadway:
     flagged: false
@@ -162,11 +162,30 @@ people:
       role: "lyricist"
       name: "Viola Brothers Shore"
       person_id: "107532"
+    - department: "music"
+      role: "Composer"
+      name: "Donald Honrath"
+      person_id: "pbp-donaldhonrath"
+    - department: "music"
+      role: "Composer"
+      name: "Martha Caples"
+      person_id: "pbp-marthacaples"
     - department: "direction"
       role: "director (staging)"
       name: "Elsie Janis"
       person_id: "30367"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Elsie Janis"
+      person_id: "30367"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sergei Soudeikine"
+      person_id: "99304"
+  producers:
+    - role: "Producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
   crew: []
   orchestra: []
   replacements: []
@@ -203,7 +222,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -233,12 +251,13 @@ sources:
 | --- | --- |
 | Opened | 1934-03-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-07-21 |
 | Performances | 149 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -272,10 +291,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Donald Honrath, Martha Caples |
 | composer | James Shelton |
 | lyricist | Viola Brothers Shore |
 
@@ -283,15 +307,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elsie Janis |
 | director (staging) | Elsie Janis |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Sergei Soudeikine |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Charles Dillingham |
 
 ## Stage Crew
 
@@ -305,6 +334,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Leonard Sillman |
+| Lyrics | June Carroll, Nancy Hamilton, Viola Brothers Shore |
+| Music | James Shelton, Morgan Lewis, Warburton Guilbert |
 | bookwriter | Leonard Sillman |
 | lyrics | June Sillman |
 | music | James Shelton |
@@ -328,7 +360,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

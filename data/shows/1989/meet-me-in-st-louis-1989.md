@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-10-19"
   opening: "1989-11-02"
   closing: "1990-06-10"
 counts:
-  previews: null
+  previews: 17
   performances: 252
   intermissions: 1
 runtime_minutes: null
@@ -331,7 +331,176 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jess Richards"
+      person_id: "55086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Smith"
+      performer: "Charlotte Moore"
+      person_id: "pbp-charlottemoore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lucille Ballard"
+      performer: "Karen Culliver"
+      person_id: "61769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Gunderman"
+      person_id: "21802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Eve Finley"
+      performer: "Shauna Hicks"
+      person_id: "99579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Randy Travis"
+      performer: "Brian Jay"
+      person_id: "12882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Esther Smith"
+      performer: "Rachel Bay Jones"
+      person_id: "90827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clinton A. Badger; Ensemble"
+      performer: "Craig A Meyer"
+      person_id: "19948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christopher M. Russo"
+      person_id: "pbp-christophermrusso"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ida Boothby"
+      performer: "Naomi Naughton"
+      person_id: "83678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Motorman"
+      performer: "Jim Semmelman"
+      person_id: "55554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Bond; Ensemble"
+      performer: "Gordon Stanley"
+      person_id: "41355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Douglas Moore; Ensemble"
+      performer: "Gregg Whitney"
+      person_id: "41941"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Agnes Smith; Tootie Smith"
+      performer: "Victoria Lynn Burton"
+      person_id: "107295"
+      covers: null
+      start: null
+      end: null
+    - character: "Lon Smith"
+      performer: "David Gunderman"
+      person_id: "21802"
+      covers: null
+      start: null
+      end: null
+    - character: "Esther Smith"
+      performer: "Shauna Hicks"
+      person_id: "99579"
+      covers: null
+      start: null
+      end: null
+    - character: "Randy Travis"
+      performer: "Frank Maio"
+      person_id: "35714"
+      covers: null
+      start: null
+      end: null
+    - character: "John Truitt; Motorman"
+      performer: "Christopher M. Russo"
+      person_id: "pbp-christophermrusso"
+      covers: null
+      start: null
+      end: null
+    - character: "Katie"
+      performer: "Georga L Osborne"
+      person_id: "38245"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucille Ballard; Rose Smith"
+      performer: "Rachelle Ottley"
+      person_id: "90893"
+      covers: null
+      start: null
+      end: null
+    - character: "Ida Boothby"
+      performer: "Christina Pawl"
+      person_id: "17870"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Bond"
+      performer: "Jim Semmelman"
+      person_id: "55554"
+      covers: null
+      start: null
+      end: null
+    - character: "Douglas Moore"
+      performer: "Ken Shepski"
+      person_id: "63230"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandpa Prophater; Mr. Alonzo Smith"
+      performer: "Gordon Stanley"
+      person_id: "41355"
+      covers: null
+      start: null
+      end: null
+    - character: "Warren Sheffield"
+      performer: "Sean Frank Sullivan"
+      person_id: "99130"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Smith"
+      performer: "Cynthia Thole"
+      person_id: "20236"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -367,6 +536,34 @@ people:
       role: "assistant conductor"
       name: "Stephen Bates"
       person_id: "101196"
+    - department: "music"
+      role: "Musical Director"
+      name: "Bruce Pomahac"
+      person_id: "13234"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Stephen Bates"
+      person_id: "101196"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Frederick Willard"
+      person_id: "37098"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Bruce Pomahac"
+      person_id: "13234"
     - department: "direction"
       role: "associate choreographer"
       name: "Herman Jay Muller"
@@ -387,6 +584,30 @@ people:
       role: "choreographer (ice choreography)"
       name: "Michael Tokar"
       person_id: "79232"
+    - department: "direction"
+      role: "Director"
+      name: "Louis Burke"
+      person_id: "69009"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joan Brickhill"
+      person_id: "55841"
+    - department: "direction"
+      role: "Ice Choreographer"
+      name: "Michael Tokar"
+      person_id: "79232"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Herman Jay Muller"
+      person_id: "46859"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lonnie Chase"
+      person_id: "68485"
+    - department: "direction"
+      role: "Film Sequences Director"
+      name: "Ashley Lazarus"
+      person_id: "7482"
     - department: "design"
       role: "sound designer"
       name: "Alan Stieb"
@@ -419,6 +640,54 @@ people:
       role: "assistant costume designer"
       name: "Robert Charles Vallance"
       person_id: "95034"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Keith Anderson"
+      person_id: "62958"
+    - department: "design"
+      role: "Costume Design"
+      name: "Keith Anderson"
+      person_id: "62958"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Alan Stieb"
+      person_id: "1939"
+    - department: "design"
+      role: "Sound Design"
+      name: "James Brousseau"
+      person_id: "pbp-jamesbrousseau"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jean Block"
+      person_id: "53445"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Jean Block"
+      person_id: "53445"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Norbert U Kolb"
+      person_id: "85247"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Irene Bunis"
+      person_id: "pbp-irenebunis"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Howard Werner"
+      person_id: "47564"
   producers:
     - role: "producer"
       name: "Christopher Seabrooke"
@@ -426,6 +695,24 @@ people:
     - role: "associate producer"
       name: "P K Sloman"
       person_id: "86474"
+    - role: "Producer"
+      name: "Brickhill-Burke Productions"
+      person_id: "pbp-brickhillburkeproductions"
+    - role: "Producer"
+      name: "Christopher Seabrooke"
+      person_id: "18147"
+    - role: "Producer"
+      name: "EPI Products"
+      person_id: "pbp-epiproducts"
+    - role: "Associate Producer"
+      name: "Loren Krok"
+      person_id: "pbp-lorenkrok"
+    - role: "Associate Producer"
+      name: "P K Sloman"
+      person_id: "86474"
+    - role: "Associate Producer"
+      name: "L. Everett Chase"
+      person_id: "pbp-leverettchase"
   crew:
     - role: "stage manager"
       name: "Jay Adler"
@@ -436,6 +723,18 @@ people:
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "Production Stage Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
+    - role: "Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Assistant Stage Manager"
+      name: "Robin Rumpf"
+      person_id: "95175"
+    - role: "Assistant Stage Manager"
+      name: "Jim Semmelman"
+      person_id: "55554"
   orchestra:
     - instrument: "guitar/banjo"
       performer: "Andrew Schwartz"
@@ -473,7 +772,135 @@ people:
       performer: "Susan Jolles"
       person_id: "102115"
       chair: null
-  replacements: []
+    - instrument: "Woodwinds"
+      performer: "Seymour Red Press"
+      person_id: "99389"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ronald Raffin"
+      person_id: "95797"
+      chair: null
+    - instrument: "Cello"
+      performer: "Garfield Moore"
+      person_id: "37605"
+      chair: null
+    - instrument: "Cello"
+      performer: "Jeffrey Szabo"
+      person_id: "54360"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Russell Rizner"
+      person_id: "96994"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Albert Richmond"
+      person_id: "pbp-albertrichmond"
+      chair: null
+    - instrument: "Guitar/Banjo"
+      performer: "Andrew Schwartz"
+      person_id: "4794"
+      chair: null
+    - instrument: "Harp"
+      performer: "Susan Jolles"
+      person_id: "102115"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Eric Kivnick"
+      person_id: "31182"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Santo Russo"
+      person_id: "98592"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Earl McIntyre"
+      person_id: "26416"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kamau Adilifu"
+      person_id: "pbp-kamauadilifu"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Laurie Frink"
+      person_id: "65185"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sandra Billingslea"
+      person_id: "pbp-sandrabillingslea"
+      chair: null
+    - instrument: "Violin"
+      performer: "Andrew Stein"
+      person_id: "4802"
+      chair: null
+    - instrument: "Violin"
+      performer: "Melanie Baker"
+      person_id: "pbp-melaniebaker"
+      chair: null
+    - instrument: "Violin"
+      performer: "Marilyn Reynolds"
+      person_id: "73871"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Raymond Beckstein"
+      person_id: "pbp-raymondbeckstein"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Steven Boschi"
+      person_id: "pbp-stevenboschi"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jess Richards"
+      person_id: "55086"
+      character: "Dr. Bond"
+    - role: "Replacement Performer"
+      name: "Roxane Barlow"
+      person_id: "96457"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Christopher C. Harrison"
+      person_id: "pbp-christophercharrison"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "T. Michael Dalton"
+      person_id: "pbp-tmichaeldalton"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Robert Weber"
+      person_id: "pbp-robertweber"
+      character: "Ensemble; Lon Smith"
+    - role: "Replacement Performer"
+      name: "Rebecca Baxter"
+      person_id: "pbp-rebeccabaxter"
+      character: "Ensemble; Lucille Ballard"
+    - role: "Replacement Performer"
+      name: "Priscilla Quinby"
+      person_id: "pbp-priscillaquinby"
+      character: "Ensemble; Mrs. Smith"
+    - role: "Replacement Performer"
+      name: "Kevin Blair"
+      person_id: "pbp-kevinblair"
+      character: "Ensemble; Warren Sheffield"
+    - role: "Replacement Performer"
+      name: "Christopher Scott"
+      person_id: "pbp-christopherscott"
+      character: "Lon Smith"
+    - role: "Replacement Performer"
+      name: "Pamela Winslow"
+      person_id: "pbp-pamelawinslow"
+      character: "Lucille Ballard"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-10-22"
@@ -732,11 +1159,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -774,7 +1198,8 @@ The later musical varied from the earlier film with additional songs and some ad
 | Field | Value |
 | --- | --- |
 | Opened | 1989-11-02 |
-| Previewed from | — |
+| Previewed from | 1989-10-19 |
+| Previews | 17 |
 | Closed | 1990-06-10 |
 | Performances | 252 |
 | Intermissions | 1 |
@@ -792,8 +1217,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Agnes Smith | Rachael Graham |
 | Clinton A. Badger | Craig A Meyer |
+| Clinton A. Badger; Ensemble | Craig A Meyer |
 | Douglas Moore | Gregg Whitney |
+| Douglas Moore; Ensemble | Gregg Whitney |
 | Dr. Bond | Gordon Stanley |
+| Dr. Bond; Ensemble | Gordon Stanley |
 | Ensemble | Victoria Lynn Burton |
 | Ensemble | Brian Jay |
 | Ensemble | Carol Lee Meadows |
@@ -802,6 +1230,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Christopher Russo |
 | Ensemble | Cynthia Thole |
 | Ensemble | Dan Buelow |
+| Ensemble | David Gunderman |
 | Ensemble | Deanna Dys |
 | Ensemble | Frank Maio |
 | Ensemble | Georga L Osborne |
@@ -822,6 +1251,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ron Morgan |
 | Ensemble | Sean Frank Sullivan |
 | Ensemble | Shauna Hicks |
+| Ensemble | Christopher M. Russo |
+| Ensemble; Esther Smith | Rachel Bay Jones |
+| Ensemble; Eve Finley | Shauna Hicks |
+| Ensemble; Ida Boothby | Naomi Naughton |
+| Ensemble; Lucille Ballard | Karen Culliver |
+| Ensemble; Motorman | Jim Semmelman |
+| Ensemble; Randy Travis | Brian Jay |
 | Esther Smith | Donna Kane |
 | Grandpa Prophater | Milo O'Shea |
 | John Truitt | Jason Workman |
@@ -830,20 +1266,57 @@ No pre-Broadway engagement recorded.
 | Motorman | Jim Semmelman |
 | Mr. Alonzo Smith | George Hearn |
 | Mrs. Smith | "US" Charlotte Moore |
+| Mrs. Smith | Charlotte Moore |
 | Rose Smith | Juliet Lambert |
 | Tootie Smith | Courtney Peldon |
+| Unnamed role | Jess Richards |
 | Warren Sheffield | Peter Reardon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes Smith; Tootie Smith | Victoria Lynn Burton | Understudy/Swing |
+| Douglas Moore | Ken Shepski | Understudy/Swing |
+| Dr. Bond | Jim Semmelman | Understudy/Swing |
+| Esther Smith | Shauna Hicks | Understudy/Swing |
+| Grandpa Prophater; Mr. Alonzo Smith | Gordon Stanley | Understudy/Swing |
+| Ida Boothby | Christina Pawl | Understudy/Swing |
+| John Truitt; Motorman | Christopher M. Russo | Understudy/Swing |
+| Katie | Georga L Osborne | Understudy/Swing |
+| Lon Smith | David Gunderman | Understudy/Swing |
+| Lucille Ballard; Rose Smith | Rachelle Ottley | Understudy/Swing |
+| Mrs. Smith | Cynthia Thole | Understudy/Swing |
+| Randy Travis | Frank Maio | Understudy/Swing |
+| Warren Sheffield | Sean Frank Sullivan | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Bond | Jess Richards | Replacement Performer |
+| Ensemble | Roxane Barlow | Replacement Performer |
+| Ensemble | Christopher C. Harrison | Replacement Performer |
+| Ensemble | T. Michael Dalton | Replacement Performer |
+| Ensemble; Lon Smith | Robert Weber | Replacement Performer |
+| Ensemble; Lucille Ballard | Rebecca Baxter | Replacement Performer |
+| Ensemble; Mrs. Smith | Priscilla Quinby | Replacement Performer |
+| Ensemble; Warren Sheffield | Kevin Blair | Replacement Performer |
+| Lon Smith | Christopher Scott | Replacement Performer |
+| Lucille Ballard | Pamela Winslow | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Frederick Willard |
+| Assistant Conductor | Stephen Bates |
+| Music Orchestrations | Michael Gibson |
+| Musical Director | Bruce Pomahac |
+| Musical Supervisor | Milton Rosenstock |
+| Vocal Arrangements | Bruce Pomahac, Hugh Martin |
 | assistant conductor | Stephen Bates |
 | composer/lyricist (additional) | Kerry Mills |
 | dance music arranger | James Raitt |
@@ -857,6 +1330,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Lonnie Chase |
+| Associate Choreographer | Herman Jay Muller |
+| Choreographer | Joan Brickhill |
+| Director | Louis Burke |
+| Film Sequences Director | Ashley Lazarus |
+| Ice Choreographer | Michael Tokar |
 | assistant director | Lonnie Chase |
 | associate choreographer | Herman Jay Muller |
 | choreographer | Joan Brickhill |
@@ -867,6 +1346,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Robert Charles Vallance |
+| Assistant Lighting Design | Howard Werner |
+| Assistant Scenic Design | Irene Bunis, Norbert U Kolb |
+| Associate Lighting Design | Jason Kantrowitz |
+| Costume Design | Keith Anderson |
+| Hair Design | Jean Block |
+| Lighting Design | Ken Billington |
+| Make-Up Design | Jean Block |
+| Scenic Design | Keith Anderson |
+| Sound Design | Alan Stieb, James Brousseau |
 | assistant costume designer | Robert Charles Vallance |
 | assistant lighting designer | Howard Werner |
 | assistant scenic designer | Norbert U Kolb |
@@ -880,6 +1369,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | L. Everett Chase, Loren Krok, P K Sloman |
+| Casting | Jay Binder |
+| General Manager | Weiler / Miller / Carrellas |
+| General Press Representative | The Joshua Ellis Office |
+| Producer | Brickhill-Burke Productions, Christopher Seabrooke, EPI Products |
 | advertising | Inc. Serino Coyne |
 | associate producer | P K Sloman |
 | casting | Jay Binder |
@@ -891,6 +1386,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jim Semmelman, Robin Rumpf |
+| Production Stage Manager | Robert Bennett |
+| Stage Manager | Jay Adler |
 | assistant stage manager | Jim Semmelman |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Jay Adler |
@@ -899,6 +1397,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Ronald Raffin |
+| Cello | Garfield Moore, Jeffrey Szabo |
+| French Horn | Albert Richmond, Russell Rizner |
+| Guitar/Banjo | Andrew Schwartz |
+| Harp | Susan Jolles |
+| Percussion | Eric Kivnick |
+| Trombone | Earl McIntyre, Santo Russo |
+| Trumpet | Bud Burridge, Kamau Adilifu, Laurie Frink |
+| Violin | Andrew Stein, Katherine Livolsi-Landau, Marilyn Reynolds, Melanie Baker, Sandra Billingslea |
+| Woodwinds | Dennis Anderson, Raymond Beckstein, Seymour Red Press, Steven Boschi |
 | bass | Ronald Raffin |
 | cello | Jeffrey Szabo |
 | french horn | Russell Rizner |
@@ -913,6 +1421,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Animation | Michael Sporn |
+| Based on "The Kensington Stories" | Sally Benson |
+| Based on the motion picture "Meet Me in St. Louis" | MGM |
+| Book | Hugh Wheeler |
+| Dance Arrangements | James Raitt |
+| Dance Captain | Carol Schuberg, K Craig Innes |
+| Drummer | John Redsecker |
+| Featured Songs | Kerry Mills, Robert Cole |
+| Lyrics | Hugh Martin, Ralph Blane |
+| Music | Hugh Martin, Ralph Blane |
+| Musical Coordinator | Seymour Red Press |
+| New Lyrics | Hugh Martin, Ralph Blane |
+| Photographer | Martha Swope |
+| Technical Supervisor | Theatrical Services, Inc. |
 | book revisions | Hugh Wheeler |
 | bookwriter | Hugh Wheeler |
 | dance captain | Carol Schuberg |
@@ -968,12 +1490,8 @@ Act II opens on Halloween, where Tootie and Agnes are getting ready to go trick 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

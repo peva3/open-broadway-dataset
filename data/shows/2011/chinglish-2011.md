@@ -13,7 +13,7 @@ dates:
   opening: "2011-10-27"
   closing: "2012-01-29"
 counts:
-  previews: null
+  previews: 19
   performances: 128
   intermissions: 1
 runtime_minutes: null
@@ -100,7 +100,45 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Miss Qian/Prosecutor Li"
+      performer: "Angela Lin"
+      person_id: "4964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bing/Judge Xu Geming"
+      performer: "Johnny Wu"
+      person_id: "58983"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Daniel Cavanaugh"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Xi Yan"
+      performer: "Angela Lin"
+      person_id: "4964"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Qian/Prosecutor Li; Miss Zhao"
+      performer: "Vivian Chiu"
+      person_id: "108131"
+      covers: null
+      start: null
+      end: null
+    - character: "Bing/Judge Xu Geming; Minister Cai Guoliang; Peter Timms"
+      performer: "Brian Nishii"
+      person_id: "12920"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +150,26 @@ people:
       role: "director"
       name: "Leigh Silverman"
       person_id: "65812"
+    - department: "direction"
+      role: "Director"
+      name: "Leigh Silverman"
+      person_id: "65812"
+    - department: "direction"
+      role: "Assistant Director/Script Coordinator"
+      name: "Johnson Henshaw"
+      person_id: "58988"
+    - department: "direction"
+      role: "Artistic Director, Public Theater"
+      name: "Oskar Eustis"
+      person_id: "86284"
+    - department: "direction"
+      role: "Artistic Director, Goodman Theatre"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "Executive Director, Goodman Theatre"
+      name: "Roche E. Schulfer"
+      person_id: "pbp-rocheeschulfer"
     - department: "design"
       role: "costume designer"
       name: "Anita Yavich"
@@ -156,6 +214,54 @@ people:
       role: "associate costume designer"
       name: "Sarah Smith"
       person_id: "98801"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anita Yavich"
+      person_id: "5165"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Projection Design"
+      name: "Jeff Sugg"
+      person_id: "54232"
+    - department: "design"
+      role: "Projection Design"
+      name: "Shawn Duan"
+      person_id: "pbp-shawnduan"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ariel Benjamin"
+      person_id: "6533"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Projection Consultant"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Smith"
+      person_id: "98801"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -169,6 +275,84 @@ people:
     - role: "associate producer"
       name: "Jeremy Scott Blaustein"
       person_id: "54752"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Jay and Cindy Gutterman"
+      person_id: "pbp-jayandcindygutterman"
+    - role: "Producer"
+      name: "Cathy Chernoff"
+      person_id: "pbp-cathychernoff"
+    - role: "Producer"
+      name: "Heni Koenigsberg"
+      person_id: "pbp-henikoenigsberg"
+    - role: "Producer"
+      name: "Lily Fan"
+      person_id: "pbp-lilyfan"
+    - role: "Producer"
+      name: "Matthew &amp; Joseph Deitch"
+      person_id: "pbp-matthewampjosephdeitch"
+    - role: "Producer"
+      name: "Dasha Epstein"
+      person_id: "21373"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "Marc Frankel"
+      person_id: "pbp-marcfrankel"
+    - role: "Producer"
+      name: "Barry &amp; Carole Kaye"
+      person_id: "pbp-barryampcarolekaye"
+    - role: "Producer"
+      name: "Mary Lu Roffe"
+      person_id: "pbp-maryluroffe"
+    - role: "Producer"
+      name: "The Broadway Consortium"
+      person_id: "pbp-thebroadwayconsortium"
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "Michael Filerman"
+      person_id: "78660"
+    - role: "Producer"
+      name: "Chris Bensinger"
+      person_id: "pbp-chrisbensinger"
+    - role: "Producer"
+      name: "Herbert Goldsmith"
+      person_id: "pbp-herbertgoldsmith"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Olympus Theatricals"
+      person_id: "86056"
+    - role: "Producer"
+      name: "Playful Productions"
+      person_id: "pbp-playfulproductions"
+    - role: "Producer"
+      name: "David &amp; Barbara Stoller"
+      person_id: "pbp-davidampbarbarastoller"
+    - role: "Producer"
+      name: "Roy Gottlieb"
+      person_id: "pbp-roygottlieb"
+    - role: "Producer"
+      name: "Mary Casey"
+      person_id: "pbp-marycasey"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Associate Producer"
+      name: "Jeremy Scott Blaustein"
+      person_id: "54752"
+    - role: "Assistant Producer"
+      name: "Michael Crea"
+      person_id: "78554"
   crew:
     - role: "stage manager"
       name: "Jillian M Oliver"
@@ -176,6 +360,12 @@ people:
     - role: "production stage manager"
       name: "Stephen M Kaus"
       person_id: "101330"
+    - role: "Production Stage Manager"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "Stage Manager"
+      name: "Jillian M Oliver"
+      person_id: "55426"
   orchestra: []
   replacements: []
 box_office:
@@ -286,10 +476,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -326,6 +514,7 @@ Chinglish is a play by Tony Award winner David Henry Hwang. It is a comedy about
 | --- | --- |
 | Opened | 2011-10-27 |
 | Previewed from | 2011-10-11 |
+| Previews | 19 |
 | Closed | 2012-01-29 |
 | Performances | 128 |
 | Intermissions | 1 |
@@ -342,11 +531,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bing | Johnny Wu |
+| Bing/Judge Xu Geming | Johnny Wu |
 | Daniel Cavanaugh | Tony Carlin |
 | Daniel Cavanaugh | Gary Wilmes |
 | Minister Cai Guoliang | Brian Nishii |
 | Minister Cai Guoliang | Larry Lei Zhang |
 | Miss Qian | Angela Lin |
+| Miss Qian/Prosecutor Li | Angela Lin |
 | Miss Zhao | Christine Lin |
 | Peter Timms | Stephen Pucci |
 | Prosecutor Li | Vivian Chiu |
@@ -356,7 +547,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bing/Judge Xu Geming; Minister Cai Guoliang; Peter Timms | Brian Nishii | Understudy/Swing |
+| Daniel Cavanaugh | Tony Carlin | Understudy/Swing |
+| Miss Qian/Prosecutor Li; Miss Zhao | Vivian Chiu | Understudy/Swing |
+| Xi Yan | Angela Lin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -366,6 +566,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Goodman Theatre | Robert Falls |
+| Artistic Director, Public Theater | Oskar Eustis |
+| Assistant Director/Script Coordinator | Johnson Henshaw |
+| Director | Leigh Silverman |
+| Executive Director, Goodman Theatre | Roche E. Schulfer |
 | assistant director | Johnson Henshaw |
 | director | Leigh Silverman |
 
@@ -373,6 +578,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Nancy Palmatier, Sarah Smith |
+| Associate Lighting Designer | Ariel Benjamin |
+| Associate Set Designer | Rod Lemmond |
+| Associate Sound Designer | Charles Coes |
+| Costume Design | Anita Yavich |
+| Lighting Design | Brian MacDevitt |
+| Projection Consultant | Daniel Brodie |
+| Projection Design | Jeff Sugg, Shawn Duan |
+| Scenic Design | David Korins |
+| Sound Design | Darron L West |
 | assistant costume designer | Nancy Palmetier |
 | associate costume designer | Sarah Smith |
 | associate lighting designer | Ariel Benjamin |
@@ -389,6 +604,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Producer | Michael Crea |
+| Associate Producer | Jeremy Scott Blaustein |
+| Casting | Adam Belcuore, Heidi Griffiths, Jordan Thaler, Telsey + Company |
+| Company Manager | Elizabeth M Talmadge |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Alana Karpoff, Irene Gandy, Ryan Hallett |
+| Producer | Barry &amp; Carole Kaye, Cathy Chernoff, Chris Bensinger, Dasha Epstein, David &amp; Barbara Stoller, Heni Koenigsberg, Herbert Goldsmith, Hunter Arnold, JAM Theatricals, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Ken Davenport, Lily Fan, Marc Frankel, Mary Casey, Mary Lu Roffe, Matthew &amp; Joseph Deitch, Michael Filerman, Olympus Theatricals, Playful Productions, Ronald Frankel, Roy Gottlieb, The Broadway Consortium |
 | associate producer | Jeremy Scott Blaustein |
 | casting | Jordan Thaler |
 | company manager | Elizabeth M Talmage |
@@ -405,6 +629,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Stephen M Kaus |
+| Stage Manager | Jillian M Oliver |
 | production stage manager | Stephen M Kaus |
 | stage manager | Jillian M Oliver |
 
@@ -416,6 +642,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Cultural Advisor | Joanna C. Lee, Ken Smith |
+| Developed in Association with | The Public Theater |
+| Dialect Coach | Kate Wilson |
+| Dramaturg | Oskar Eustis |
+| First Developed in New York City at | Lark Play Development Center |
+| First Presented in Chicago on June 18, 2011 by | The Goodman Theatre |
+| Mandarin Chinese Translations | Candace Chong |
+| Photographer | Michael McCabe |
+| Playwright | David Henry Hwang |
+| Produced in Association with | The Goodman Theatre |
+| Stephen Pucci is appearing with the permission of | Actors' Equity Association |
+| Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | cultural advisor | Ken Smith |
 | dialect coach | Kate Wilson |
 | playwright | David Henry Hwang |
@@ -459,13 +697,10 @@ The U.S. and China are at a critical moment in history—each nation is deeply i
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

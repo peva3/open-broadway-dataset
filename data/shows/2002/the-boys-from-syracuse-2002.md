@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-07-25"
   opening: "2002-08-18"
   closing: "2002-10-20"
 counts:
-  previews: null
+  previews: 29
   performances: 73
   intermissions: 1
 runtime_minutes: null
@@ -219,7 +219,102 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Angelo"
+      performer: "Jeffrey Lee Broadhurst"
+      person_id: "54320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtesan"
+      performer: "Teri Hansen"
+      person_id: "103473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sergeant"
+      performer: "Fred Inkley"
+      person_id: "36464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtesan"
+      performer: "Elizabeth Mills"
+      person_id: "29681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Lotito"
+      person_id: "74713"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Aegon; Antipholus of Ephesus; Antipholus of Syracuse; Duke of Ephesus"
+      performer: "Tom Galantich"
+      person_id: "105397"
+      covers: null
+      start: null
+      end: null
+    - character: "Luce"
+      performer: "Sara Gettelfinger"
+      person_id: "98626"
+      covers: null
+      start: null
+      end: null
+    - character: "Madam"
+      performer: "Deidre Goodwin"
+      person_id: "22795"
+      covers: null
+      start: null
+      end: null
+    - character: "Luciana"
+      performer: "Milena Govich"
+      person_id: "79927"
+      covers: null
+      start: null
+      end: null
+    - character: "Adriana; Luciana"
+      performer: "Teri Hansen"
+      person_id: "103473"
+      covers: null
+      start: null
+      end: null
+    - character: "Angelo; Merchant of Ephesus; Sorceror; Tailor; Tailor's Apprentice"
+      performer: "Tripp Hanson"
+      person_id: "106181"
+      covers: null
+      start: null
+      end: null
+    - character: "Antipholus of Ephesus"
+      performer: "Fred Inkley"
+      person_id: "36464"
+      covers: null
+      start: null
+      end: null
+    - character: "Dromio of Ephesus; Dromio of Syracuse"
+      performer: "Scott Robertson"
+      person_id: "99047"
+      covers: null
+      start: null
+      end: null
+    - character: "A Sergeant"
+      performer: "Joseph Siravo"
+      person_id: "60022"
+      covers: null
+      start: null
+      end: null
+    - character: "Courtesan"
+      performer: "Allyson Turner"
+      person_id: "3908"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -239,6 +334,26 @@ people:
       role: "associate conductor"
       name: "Ethyl Will"
       person_id: "32267"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Conductor"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ethyl Will"
+      person_id: "32267"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "David Loud"
+      person_id: "22008"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -263,6 +378,62 @@ people:
       role: "assistant director"
       name: "Tim Lee"
       person_id: "104962"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Tim Lee"
+      person_id: "104962"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "James Augustine"
+      person_id: "pbp-jamesaugustine"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -283,8 +454,59 @@ people:
       role: "scenic designer"
       name: "Thomas Lynch"
       person_id: "104615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Charles Corcoran"
+      person_id: "16117"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Molly Hughes"
+      person_id: "pbp-mollyhughes"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Kate Carroll"
+      person_id: "62006"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "T J McEvoy"
+      person_id: "102803"
   producers:
     - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
@@ -294,6 +516,12 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Stage Manager"
+      name: "James Mountcastle"
+      person_id: "51947"
   orchestra:
     - instrument: "bass"
       performer: "Brian Cassier"
@@ -322,6 +550,62 @@ people:
     - instrument: "french horn"
       performer: "RJ Kelly"
       person_id: "90791"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Ethyl Will"
+      person_id: "32267"
+      chair: null
+    - instrument: "Bass"
+      performer: "Brian Cassier"
+      person_id: "12813"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "French Horn"
+      performer: "RJ Kelly"
+      person_id: "90791"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jonathan Levine"
+      person_id: "59160"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jon Owens"
+      person_id: "59053"
+      chair: null
+    - instrument: "Violin"
+      performer: "Liuh Wen Ting"
+      person_id: "68115"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ella Rutkovsky"
+      person_id: "29871"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
       chair: null
   replacements: []
 box_office:
@@ -417,11 +701,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -457,7 +738,8 @@ The show premiered on Broadway in 1938 and Off-Broadway in 1963, with later prod
 | Field | Value |
 | --- | --- |
 | Opened | 2002-08-18 |
-| Previewed from | — |
+| Previewed from | 2002-07-25 |
+| Previews | 29 |
 | Closed | 2002-10-20 |
 | Performances | 73 |
 | Intermissions | 1 |
@@ -473,13 +755,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Sergeant | Fred Inkley |
 | Adriana | Lauren Mitchell |
 | Aegon | Walter Charles |
 | Angelo | Jeffrey Broadhurst |
+| Angelo | Jeffrey Lee Broadhurst |
 | Antipholus of Ephesus | Tom Hewitt |
 | Antipholus of Syracuse | Tom Galantich |
 | Antipholus of Syracuse | Jonathan Dokuchitz |
+| Courtesan | Teri Hansen |
 | Courtesan | Deidre Goodwin |
+| Courtesan | Elizabeth Mills |
 | Courtesan | Allyson Turner |
 | Courtesan | Milena Govich |
 | Courtesan | Sara Gettelfinger |
@@ -500,17 +786,38 @@ No pre-Broadway engagement recorded.
 | Sorceror | George Hall |
 | Tailor | Joseph Siravo |
 | Tailor's Apprentice | Kirk McDonald |
+| Unnamed role | Mark Lotito |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Sergeant | Joseph Siravo | Understudy/Swing |
+| Adriana; Luciana | Teri Hansen | Understudy/Swing |
+| Aegon; Antipholus of Ephesus; Antipholus of Syracuse; Duke of Ephesus | Tom Galantich | Understudy/Swing |
+| Angelo; Merchant of Ephesus; Sorceror; Tailor; Tailor's Apprentice | Tripp Hanson | Understudy/Swing |
+| Antipholus of Ephesus | Fred Inkley | Understudy/Swing |
+| Courtesan | Allyson Turner | Understudy/Swing |
+| Dromio of Ephesus; Dromio of Syracuse | Scott Robertson | Understudy/Swing |
+| Luce | Sara Gettelfinger | Understudy/Swing |
+| Luciana | Milena Govich | Understudy/Swing |
+| Madam | Deidre Goodwin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Ethyl Will |
+| Conductor | David Loud |
+| Musical Director | David Loud |
+| Orchestrations | Don Sebesky |
+| Vocal Arrangements | David Loud |
 | associate conductor | Ethyl Will |
 | dance music arranger | David Krane |
 | orchestrator | Don Sebesky |
@@ -520,6 +827,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | James Augustine |
+| Assistant Director | Tim Lee |
+| Choreographer | Rob Ashford |
+| Director | Scott Ellis |
+| Fight Director | Rick Sordelet |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | assistant director | Tim Lee |
 | choreographer | Rob Ashford |
 | fight director | Rick Sordelet |
@@ -531,6 +852,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Kate Carroll |
+| Assistant Lighting Designer | Hilary Manners |
+| Assistant Set Designer | Charles Corcoran, Molly Hughes, Thomas Peter Sarr |
+| Assistant Sound Designer | T J McEvoy |
+| Associate Lighting Designer | Karen Spahn |
+| Costume Design | Martin Pakledinaz |
+| Hair Design | David Brian Brown |
+| Lighting Design | Donald Holder |
+| Scenic Design | Thomas Lynch |
+| Sound Design | Brian Ronan |
 | costume designer | Martin Pakledinaz |
 | hair designer | David Brian Brown |
 | lighting designer | Donald Holder |
@@ -541,6 +872,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jean Haring |
+| Press Representative | Aperture Public Relations |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | company manager | Jean Haring |
 | press representative | Boneau  Bryan Brown |
 | producer | Roundabout Theatre Company |
@@ -550,6 +885,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Hanson |
+| Stage Manager | James Mountcastle |
 | production stage manager | Peter Hanson |
 | stage manager | James Mountcastle |
 
@@ -557,6 +894,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Brian Cassier |
+| Drums/Percussion | Bruce Doctor |
+| French Horn | RJ Kelly |
+| Keyboard | Ethyl Will |
+| Reeds | Andrew Sterman, Edward Salkin, Jonathan Levine, Mark Thrasher |
+| Trombone | Charles Gordon |
+| Trumpet | Jon Owens, Matthew Peterson |
+| Violin | Ella Rutkovsky, Liuh Wen Ting, Paul Woodiel |
 | bass | Brian Cassier |
 | drums/percussion | Bruce Doctor |
 | french horn | RJ Kelly |
@@ -569,6 +914,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on <i>The Comedy of Errors</i> by | William Shakespeare |
+| Based on the Original Book by | George Abbott |
+| Dance Arrangements | David Krane |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
+| New Book | Nicky Silver |
+| Photographer | Joan Marcus |
+| Technical Supervisor | Steve Beers |
 | book revisions | Nicky Silver |
 | music | Richard Rodgers |
 | musical coordinator | John Miller |
@@ -607,13 +962,9 @@ Identical twins Antipholus of Ephesus and Antipholus of Syracuse were separated 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

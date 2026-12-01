@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1946-03-20"
       end: "1946-04-27"
@@ -261,6 +261,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Count Mancini"
+      performer: "John Abbott"
+      person_id: "56733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Papa Briquet"
+      performer: "Wolfe Barzell"
+      person_id: "112077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Jackson"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Consuela"
+      performer: "Susan Douglas"
+      person_id: "102069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juggler; Waiter"
+      performer: "Frank De Silva"
+      person_id: "35368"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -269,15 +304,39 @@ people:
       role: "director"
       name: "Tyrone Guthrie"
       person_id: "106367"
+    - department: "direction"
+      role: "Director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
-  crew: []
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+  crew:
+    - role: "Stage Manager"
+      name: "Pvt. Juss Addiss"
+      person_id: "pbp-pvtjussaddiss"
+    - role: "Assistant Stage Manager"
+      name: "Stephen Alexander"
+      person_id: "pbp-stephenalexander"
+    - role: "Assistant Stage Manager"
+      name: "June Webster"
+      person_id: "61518"
   orchestra: []
   replacements: []
 box_office:
@@ -315,7 +374,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -337,7 +395,7 @@ sources:
 
 # He Who Gets Slapped
 
-*Revival play · opened 20 March 1946 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 20 March 1946 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -350,11 +408,12 @@ The play is representative of Andreyev's "panpsyche theatre" in which the plot f
 | --- | --- |
 | Opened | 1946-03-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-04-27 |
 | Performances | 46 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -376,7 +435,9 @@ No pre-Broadway engagement recorded.
 | Clown | Douglas Hudelson |
 | Clown | Joseph Singer |
 | Clown | Michael Wyler |
+| Consuela | Susan Douglas |
 | Consuelo | Susan Douglas |
+| Count Mancini | John Abbott |
 | Dancer | Sydna Scott |
 | Dancer | Cynthia Carlin |
 | Dancer | Elsbeth Fuller |
@@ -386,8 +447,11 @@ No pre-Broadway engagement recorded.
 | Funny | Dennis King |
 | Housekeeper | Edith M Shayne |
 | Jackson | Russell Collins |
+| Jim Jackson | Russell Collins |
 | Juggler | Robin Taylor |
+| Juggler; Waiter | Frank De Silva |
 | Mancini | John Abbott |
+| Papa Briquet | Wolfe Barzell |
 | Polly | John M O'Connor |
 | Ringmaster | Arthur Foran |
 | Strong Man | Paul Alberts |
@@ -405,6 +469,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -413,23 +481,31 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tyrone Guthrie |
 | director | Tyrone Guthrie |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John Yorke |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | June Webster, Stephen Alexander |
+| Stage Manager | Pvt. Juss Addiss |
 
 ## Orchestra
 
@@ -439,6 +515,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
+| Translation | Judith Guthrie |
+| Writer | Leonid Andreyev |
 | playwright | Leonid Andreyev |
 | production supervisor | Lawrence Langner |
 
@@ -463,7 +542,6 @@ The action takes place within a circus in a large city in France. In the opening
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

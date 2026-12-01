@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-04-03"
-  closing: null
+  closing: "1934-05-01"
 counts:
   previews: null
   performances: 63
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1934-04-03"
-      end: null
+      end: "1934-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Branwell Brontë"
+      performer: "Glenn Anders"
+      person_id: "40949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Brontë"
+      performer: "Edith Barrett"
+      person_id: "27003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Patrick Bronte"
+      performer: "Thomas B Findlay"
+      person_id: "104344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily Brontë"
+      performer: "Helen Gahagan"
+      person_id: "45198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Brontë"
+      performer: "Frances Starr"
+      person_id: "34830"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,12 +129,26 @@ people:
       role: "director (staging)"
       name: "Melvyn Douglas"
       person_id: "78186"
+    - department: "direction"
+      role: "Staging"
+      name: "Melvyn Douglas"
+      person_id: "78186"
     - department: "design"
       role: "scenic designer"
       name: "Louis Kennel"
       person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
   producers:
     - role: "producer"
+      name: "John Tuerk"
+      person_id: "58702"
+    - role: "Producer"
+      name: "George Bushar"
+      person_id: "38447"
+    - role: "Producer"
       name: "John Tuerk"
       person_id: "58702"
   crew: []
@@ -138,7 +187,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -168,12 +216,13 @@ sources:
 | --- | --- |
 | Opened | 1934-04-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-05-01 |
 | Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -183,8 +232,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Anne Brontë | Edith Barrett |
+| Branwell Brontë | Glenn Anders |
+| Charlotte Brontë | Frances Starr |
 | Christopher | Arling Alcine |
+| Emily Brontë | Helen Gahagan |
 | Martha | Grace Francis |
+| Rev. Patrick Bronte | Thomas B Findlay |
 | Tabby | Beverly Sitgreaves |
 | Unnamed role | Thomas Findlay |
 | Unnamed role | Edith Barrett |
@@ -198,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -206,18 +264,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Melvyn Douglas |
 | director (staging) | Melvyn Douglas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George Bushar, John Tuerk |
 | producer | John Tuerk |
 
 ## Stage Crew
@@ -232,6 +293,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dan Totheroh |
 | playwright | Dan Totheroh |
 
 ## Box Office
@@ -252,7 +314,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

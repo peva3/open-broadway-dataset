@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1955-11-09"
   opening: "1955-11-09"
   closing: "1956-10-13"
 counts:
-  previews: null
+  previews: 1
   performances: 398
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1955-11-09"
       end: "1956-10-13"
@@ -93,6 +93,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Steve McQueen"
+      person_id: "pbp-stevemcqueen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vivian Blaine"
+      person_id: "108125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harry Guardino"
+      person_id: "44010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck"
+      performer: "Harry Guardino"
+      person_id: "44010"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +129,19 @@ people:
       role: "director"
       name: "Frank Corsaro"
       person_id: "35331"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Corsaro"
+      person_id: "35331"
     - department: "design"
       role: "production designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
   producers:
     - role: "producer"
+      name: "Jay Julien"
+      person_id: "53297"
+    - role: "Producer"
       name: "Jay Julien"
       person_id: "53297"
   crew:
@@ -119,8 +154,25 @@ people:
     - role: "assistant stage manager"
       name: "Steve Gravers"
       person_id: "101521"
+    - role: "Production Stage Manager"
+      name: "Len Bedsow"
+      person_id: "65918"
+    - role: "Stage Manager"
+      name: "Edward Julien"
+      person_id: "28029"
+    - role: "Assistant Stage Manager"
+      name: "Steve Gravers"
+      person_id: "101521"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Steve Gravers"
+      person_id: "101521"
+      character: "Chuck"
+    - role: "Replacement Performer"
+      name: "Roxanne"
+      person_id: "pbp-roxanne"
+      character: "Putski"
 box_office:
   source: null
   first_week: null
@@ -183,7 +235,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -209,7 +260,7 @@ sources:
 
 # A Hatful of Rain
 
-*Original play · opened 09 November 1955 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 09 November 1955 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -221,12 +272,13 @@ On release, the film received positive reviews from critics. At the 18th Venice 
 | Field | Value |
 | --- | --- |
 | Opened | 1955-11-09 |
-| Previewed from | — |
+| Previewed from | 1955-11-09 |
+| Previews | 1 |
 | Closed | 1956-10-13 |
 | Performances | 398 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -240,18 +292,29 @@ No pre-Broadway engagement recorded.
 | Apples | Paul E Richards |
 | Celia Pope | Shelley Winters |
 | Chuch | Harry Guardino |
+| Chuck | Harry Guardino |
 | John Pope Sr. | Frank Silvera |
 | Johnny Pope | Ben Gazzara |
 | Man | Steve Gravers |
 | Mother | Henry Silva |
 | Polo Pope | Anthony Franciosa |
 | Putski | Christine White |
+| Unnamed role | Vivian Blaine |
+| Unnamed role | Harry Guardino |
+| Unnamed role | Steve McQueen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chuck | Steve Gravers | Replacement Performer |
+| Putski | Roxanne | Replacement Performer |
 
 ## Music
 
@@ -261,6 +324,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Corsaro |
 | director | Frank Corsaro |
 
 ## Design
@@ -273,6 +337,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Irving Cooper |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | David Powers, Harvey B Sabinson |
+| Producer | Jay Julien |
 | general manager | Irving Cooper |
 | general press representative | Karl Bernstein |
 | press representative | Harvey B Sabinson |
@@ -282,6 +350,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Steve Gravers |
+| Production Stage Manager | Len Bedsow |
+| Stage Manager | Edward Julien |
 | assistant stage manager | Steve Gravers |
 | production stage manager | Len Bedsow |
 | stage manager | Edward Julien |
@@ -294,6 +365,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | Mordecai Gorelik |
+| Writer | Michael V Gazzo |
 | playwright | Michael V Gazzo |
 | theatre owner / operator | The Shubert Organization |
 
@@ -327,7 +400,6 @@ The fix temporarily cures Johnny's withdrawal, and he tries to reconcile with Ce
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

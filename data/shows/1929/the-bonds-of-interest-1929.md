@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-14"
-  closing: null
+  closing: "1929-11-04"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Hampden's Theatre"
       city: "New York"
       start: "1929-10-14"
-      end: null
+      end: "1929-11-04"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Constable"
+      performer: "Murray Darcy"
+      person_id: "83030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lou Polan"
+      person_id: "68924"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +185,15 @@ people:
       role: "director (staging)"
       name: "Claude Bragdon"
       person_id: "18754"
+    - department: "direction"
+      role: "Staging"
+      name: "Claude Bragdon"
+      person_id: "18754"
   producers:
     - role: "producer"
+      name: "Walter Hampden"
+      person_id: "109095"
+    - role: "Producer"
       name: "Walter Hampden"
       person_id: "109095"
   crew: []
@@ -211,7 +232,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -241,12 +261,13 @@ sources:
 | --- | --- |
 | Opened | 1929-10-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-04 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Hampden's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -260,11 +281,13 @@ No pre-Broadway engagement recorded.
 | Crispin | Walter Hampden |
 | Dona Sirena | Mabel Moore |
 | First Constable | Murray D'Arcy |
+| First Constable | Murray Darcy |
 | First Inn Servant | Stephen Irving |
 | Harlequin | Tom Gomez |
 | Laura | Jeanne Clark |
 | Leander | Charles Quigley |
 | Pantaloon | Etienne Girardot |
+| Performer | Lou Polan |
 | Polichinelle | Ernest Rowan |
 | Risela | Evelyn Goodrich |
 | Second Constable | Howard Galt |
@@ -282,6 +305,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -290,6 +317,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Claude Bragdon |
 | director (staging) | Claude Bragdon |
 
 ## Design
@@ -300,6 +328,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hampden |
 | producer | Walter Hampden |
 
 ## Stage Crew
@@ -314,6 +343,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | John Garrett Underhill |
+| Writer | Jacinto Benavente |
 | playwright | Jacinto Benavente |
 
 ## Box Office
@@ -334,7 +365,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

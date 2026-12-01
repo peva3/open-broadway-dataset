@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1957-10-01"
       end: "1958-09-20"
@@ -65,12 +65,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Alfred Karl"
+      person_id: "2987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dino Narizzano"
+      person_id: "23616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Devon"
+      person_id: "86966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donald Madden"
+      person_id: "24315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Oliver"
+      person_id: "102155"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Tony Richardson"
+      person_id: "105953"
+    - department: "direction"
+      role: "Director"
       name: "Tony Richardson"
       person_id: "105953"
     - department: "design"
@@ -85,12 +124,26 @@ people:
       role: "lighting designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
   crew:
     - role: "stage manager"
+      name: "Howard Stone"
+      person_id: "47546"
+    - role: "Stage Manager"
       name: "Howard Stone"
       person_id: "47546"
   orchestra: []
@@ -140,7 +193,7 @@ awards:
     result: "nominated"
     recipient: "Motley"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-motley"
     productions:
       - "Look Back in Anger"
       - "Look Homeward, Angel"
@@ -206,7 +259,7 @@ sources:
 
 # Look Back in Anger
 
-*Original play · opened 01 October 1957 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 01 October 1957 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -220,11 +273,12 @@ The play was received favourably in the theatre community, becoming an enormous 
 | --- | --- |
 | Opened | 1957-10-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-09-20 |
 | Performances | 407 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -240,12 +294,21 @@ No pre-Broadway engagement recorded.
 | Colonel Redfern | Jack Livesey |
 | Helena Charles | Vivienne Drummond |
 | Jimmy Porter | Kenneth Haigh |
+| Unnamed role | Susan Oliver |
+| Unnamed role | Dino Narizzano |
+| Unnamed role | Donald Madden |
+| Unnamed role | Alfred Karl |
+| Unnamed role | Patricia Devon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -255,12 +318,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tony Richardson |
 | director | Tony Richardson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Alan Tagg |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Howard Bay |
 | scenic designer | Alan Tagg |
@@ -269,6 +335,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| General Manager | Jack Schlissel |
+| Press Representative | Harvey B Sabinson, Lewis Harmon, Sol Jacobson |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | press representative | Harvey B Sabinson |
 | producer | David Merrick |
@@ -277,6 +347,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Howard Stone |
 | stage manager | Howard Stone |
 
 ## Orchestra
@@ -287,6 +358,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music for songs by | Tom Eastwood |
+| Setting, Lighting and Costumes Supervisor | Howard Bay |
+| Writer | John Osborne |
 | playwright | John Osborne |
 
 ## Box Office

@@ -13,13 +13,13 @@ dates:
   opening: "2010-03-03"
   closing: "2010-04-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 21
+  performances: 28
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2010-03-03"
       end: "2010-04-04"
@@ -149,7 +149,57 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "James"
+      performer: "Tobias Segal"
+      person_id: "105183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anagnos; Doctor"
+      performer: "Daniel Oreskes"
+      person_id: "21029"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Martha; Percy"
+      performer: "Aru Banks"
+      person_id: "7440"
+      covers: null
+      start: null
+      end: null
+    - character: "Anagnos; Captain Keller; Doctor"
+      performer: "Bill Christ"
+      person_id: "11077"
+      covers: null
+      start: null
+      end: null
+    - character: "Viney"
+      performer: "Sandra Daley"
+      person_id: "98472"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Sullivan; Kate Keller"
+      performer: "Katrina Lenk"
+      person_id: "62785"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmie"
+      performer: "Anthony Scarpone Lambert"
+      person_id: "6261"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen Keller"
+      performer: "Kyra Ynez Siegel"
+      person_id: "64293"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -161,6 +211,18 @@ people:
       role: "director"
       name: "Kate Whoriskey"
       person_id: "62140"
+    - department: "direction"
+      role: "Director"
+      name: "Kate Whoriskey"
+      person_id: "62140"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Andrew Russell"
+      person_id: "4789"
+    - department: "direction"
+      role: "Artistic Director, Circle in the Square Theatre School"
+      name: "Theodore Mann"
+      person_id: "104166"
     - department: "design"
       role: "hair designer"
       name: "Charles LaPointe"
@@ -209,6 +271,58 @@ people:
       role: "assistant sound designer"
       name: "Valerie Spradling"
       person_id: "106627"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Valerie Spradling"
+      person_id: "106627"
   producers:
     - role: "producer (in association with)"
       name: "Connie Bartlow Kristan"
@@ -222,6 +336,60 @@ people:
     - role: "associate producer"
       name: "Inc. Rosalind Productions"
       person_id: "95986"
+    - role: "Producer"
+      name: "David Richenthal"
+      person_id: "22200"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+    - role: "Producer"
+      name: "Barbara &amp; Buddy Freitag"
+      person_id: "pbp-barbaraampbuddyfreitag"
+    - role: "Producer"
+      name: "Dan Frishwasser"
+      person_id: "pbp-danfrishwasser"
+    - role: "Producer"
+      name: "Joe &amp; Kathy Grano"
+      person_id: "pbp-joeampkathygrano"
+    - role: "Producer"
+      name: "Mallory Factor"
+      person_id: "pbp-malloryfactor"
+    - role: "Producer"
+      name: "Cheryl Lachowicz"
+      person_id: "pbp-cheryllachowicz"
+    - role: "Producer"
+      name: "Martha Falkenberg"
+      person_id: "pbp-marthafalkenberg"
+    - role: "Producer"
+      name: "Bruce J. Carusi"
+      person_id: "pbp-brucejcarusi"
+    - role: "Producer"
+      name: "Susan Carusi"
+      person_id: "pbp-susancarusi"
+    - role: "Producer"
+      name: "David &amp; Sheila Lehrer"
+      person_id: "pbp-davidampsheilalehrer"
+    - role: "Producer"
+      name: "Lynn Shaw"
+      person_id: "pbp-lynnshaw"
+    - role: "Executive Producer"
+      name: "Red Awning"
+      person_id: "91923"
+    - role: "Associate Producer"
+      name: "Rosalind Productions, Inc."
+      person_id: "pbp-rosalindproductionsinc"
+    - role: "Associate Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Associate Producer"
+      name: "Anna Czekaj"
+      person_id: "pbp-annaczekaj"
+    - role: "Associate Producer"
+      name: "Goode Productions"
+      person_id: "pbp-goodeproductions"
   crew:
     - role: "stage manager"
       name: "Amber Wedin"
@@ -232,6 +400,12 @@ people:
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Stage Manager"
+      name: "Amber White"
+      person_id: "pbp-amberwhite"
   orchestra: []
   replacements: []
 box_office:
@@ -302,10 +476,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -330,7 +502,7 @@ sources:
 
 # The Miracle Worker
 
-*Revival play · opened 03 March 2010 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 03 March 2010 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -343,11 +515,12 @@ The play's title was inspired by a Mark Twain quote: "Helen is a miracle, and Mi
 | --- | --- |
 | Opened | 2010-03-03 |
 | Previewed from | 2010-02-12 |
+| Previews | 21 |
 | Closed | 2010-04-04 |
-| Performances | unknown |
+| Performances | 28 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -359,6 +532,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anagnos | Daniel Oreskes |
+| Anagnos; Doctor | Daniel Oreskes |
 | Annie Sullivan | Alison Pill |
 | Annie Sullivan | Katrina Lenk |
 | Aunt Ev | Elizabeth Franz |
@@ -366,6 +540,7 @@ No pre-Broadway engagement recorded.
 | Captain Keller | Matthew Modine |
 | Helen Keller | Abigail Breslin |
 | Helen Keller | Kyra Ynez Siegel |
+| James | Tobias Segal |
 | James Keller | Tobias Segal |
 | Jimmie | Anthony Scarpone Lambert |
 | Jimmie | Lance Chantiles Wertz |
@@ -380,7 +555,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anagnos; Captain Keller; Doctor | Bill Christ | Understudy/Swing |
+| Annie Sullivan; Kate Keller | Katrina Lenk | Understudy/Swing |
+| Helen Keller | Kyra Ynez Siegel | Understudy/Swing |
+| Jimmie | Anthony Scarpone Lambert | Understudy/Swing |
+| Martha; Percy | Aru Banks | Understudy/Swing |
+| Viney | Sandra Daley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -390,6 +576,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Circle in the Square Theatre School | Theodore Mann |
+| Assistant Director | Andrew Russell |
+| Director | Kate Whoriskey |
 | assistant director | Andrew Russell |
 | director | Kate Whoriskey |
 
@@ -397,6 +586,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Erica Hemminger |
+| Assistant Sound Designer | Valerie Spradling |
+| Associate Costume Designer | Daryl A Stone |
+| Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Designer | Shoko Kambara |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Paul Tazewell |
+| Hair Design | Charles G LaPointe |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Cookie Jordan |
+| Original Music & Sound Design | Michael Bodeen, Rob Milburn |
+| Scenic Design | Derek McLane |
 | assistant scenic designer | Erica Hemminger |
 | assistant sound designer | Valerie Spradling |
 | associate costume designer | Daryl Stone |
@@ -414,6 +615,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Anna Czekaj, Goode Productions, Patty Baker, Rosalind Productions, Inc. |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Penelope Daulton |
+| Executive Producer | Red Awning |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Type A Marketing |
+| Press Representative | Adrian Bryan Brown, Chris Boneau, Joe Perrotta, Kelly Guiod |
+| Producer | Barbara &amp; Buddy Freitag, Bruce J. Carusi, Cheryl Lachowicz, Dan Frishwasser, David &amp; Sheila Lehrer, David Richenthal, Eric Falkenstein, Joe &amp; Kathy Grano, Lynn Shaw, Mallory Factor, Martha Falkenberg, Randall L Wreghitt, Susan Carusi |
+| Website Design & Internet Marketing | Art Meets Commerce |
 | advertising | Inc. Spotco |
 | associate producer | Inc. Rosalind Productions |
 | casting | Jack Bowdan |
@@ -430,6 +641,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | J Philip Bassett |
+| Stage Manager | Amber White |
 | production manager | Juniper Street Productions |
 | production stage manager | J Philip Bassett |
 | stage manager | Amber Wedin |
@@ -442,6 +655,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Fight Captain | Michael Izquierdo |
+| Fight Consultant | Ron Piretti |
+| General Management | Aaron Lustbader, Alan Wasser, Allan Williams |
+| Photographer | Joan Marcus |
+| Physical Coaching & Movement | Lee Sher |
+| Playwright | William Gibson |
+| President, Circle in the Square Theatre School | Paul Libin |
+| Produced in Association with | Connie Bartlow Kristan, Jamie deRoy, Remmel T. Dickinson |
+| Production Management | Juniper Street Productions, Kevin Broomell |
+| Production Staff | Circle in the Square Theatre School |
+| Sign Language Consultant | Anne Tomasetti |
 | dialect coach | Deborah Hecht |
 | fight consultant | Ron Piretti |
 | physical trainer | Lee Sher |
@@ -481,13 +706,10 @@ In Tuscumbia, Alabama, an illness renders infant Helen Keller blind, deaf, and c
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-02-09"
   opening: "1980-02-27"
   closing: "1980-03-01"
 counts:
-  previews: null
+  previews: 20
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -52,6 +52,10 @@ people:
       role: "director"
       name: "Herbert Berghof"
       person_id: "46528"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert Berghof"
+      person_id: "46528"
     - department: "design"
       role: "scenic designer"
       name: "Lester Polakov"
@@ -64,6 +68,22 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Miss Hagen's hair design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
@@ -71,11 +91,23 @@ people:
     - role: "producer (in association with)"
       name: "Marlene Mancini"
       person_id: "74878"
+    - role: "Producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Producer"
+      name: "Marc Howard"
+      person_id: "72009"
   crew:
     - role: "production stage manager"
       name: "Mitch Erickson"
       person_id: "81165"
     - role: "stage manager"
+      name: "Timothy Farmer"
+      person_id: "105053"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
       name: "Timothy Farmer"
       person_id: "105053"
   orchestra: []
@@ -113,7 +145,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -140,7 +171,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1980-02-27 |
-| Previewed from | — |
+| Previewed from | 1980-02-09 |
+| Previews | 20 |
 | Closed | 1980-03-01 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -165,6 +197,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -173,12 +209,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Berghof |
 | director | Herbert Berghof |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | Pat Collins |
+| Miss Hagen's hair design | Patrik D Moreton |
+| Scenic Design | Lester Polakov |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Pat Collins |
 | scenic designer | Lester Polakov |
@@ -187,6 +228,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant Company Manager | Barbara Laney |
+| General Manager | GRQ Productions, Ltd., Manny Kladitis |
+| General Press Representative | Merle Debuskey |
+| Press Representative | William Schelble |
+| Producer | Eugene V Wolsk, Marc Howard |
 | advertising | Ash  LeDonne |
 | assistant company manager | Barbara Laney |
 | general manager | Ltd. Grq Productions |
@@ -199,6 +246,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | Timothy Farmer |
 | production stage manager | Mitch Erickson |
 | stage manager | Timothy Farmer |
 
@@ -210,6 +259,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Uta Hagen |
+| Adapted | Herbert Berghof |
+| Photographer | Martha Swope |
+| Produced in Association with | Marlene Mancini |
+| Silhouettes | Jane Eakin |
+| Translator | Herbert Berghof, Uta Hagen |
+| Writer | Peter Hacks |
 | playwright | Peter Hacks |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -232,7 +288,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

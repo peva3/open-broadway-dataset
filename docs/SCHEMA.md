@@ -69,12 +69,17 @@ people:
   producers:     [{role, name, person_id}]
   crew:          [{role, name, person_id}]
   orchestra:     [{instrument, performer, person_id, chair}]
-  replacements:  []   # reserved for dated cast changes
+  replacements:  [{role, name, person_id, character}]   # later cast replacements
 ```
 
 `person_id` is the seed identifier. `billing`, `start`, `end`, `covers`,
-`chair` and the replacement/swing/standby arrays exist so later sources can add
-billing order and change dates without changing the schema.
+`chair` and the swing/standby arrays exist so later sources can add billing
+order and change dates without changing the schema. `replacements` holds the
+performers Playbill files under "Other Cast Replacements", separate from its
+main cast list. Playbill does not date most changes and its main list already
+spans a long run's role history, so the split follows the source rather than a
+verified opening-night roster. Exact replacement dates are not published, so
+`start`/`end` are not part of this array yet.
 
 ## `box_office`
 

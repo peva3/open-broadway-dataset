@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-11-25"
   opening: "1997-12-14"
   closing: "1998-08-30"
 counts:
-  previews: null
+  previews: 35
   performances: 239
   intermissions: 0
 runtime_minutes: null
@@ -261,10 +261,154 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Tony Danza"
+      person_id: "105871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Caren Browning"
+      person_id: "14188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert LuPone"
+      person_id: "94456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chelsea Altman"
+      person_id: "17457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Barry Gray"
+      person_id: "pbp-davidbarrygray"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeffrey Donovan"
+      person_id: "pbp-jeffreydonovan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Rini"
+      person_id: "89402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gregory Esposito"
+      person_id: "41964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Dondero"
+      performer: "Caren Browning"
+      person_id: "14188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Lipari"
+      performer: "Elaine Formicola"
+      person_id: "28869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Submarine"
+      performer: "Crispin Freeman"
+      person_id: "20041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mr. Lipari"
+      performer: "Jerry Marino Jr."
+      person_id: "54980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Submarine"
+      performer: "Jason Raftopoulos"
+      person_id: "53175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Faith Whitehill"
+      person_id: "pbp-faithwhitehill"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Eddie"
+      performer: "John Speredakos"
+      person_id: "58585"
+      covers: null
+      start: null
+      end: null
+    - character: "Beatrice"
+      performer: "Caren Browning"
+      person_id: "14188"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfieri"
+      performer: "Mark Zeisler"
+      person_id: "74849"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine"
+      performer: "Tricia Paoluccio"
+      person_id: "106166"
+      covers: null
+      start: null
+      end: null
+    - character: "Rodolpho"
+      performer: "Crispin Freeman"
+      person_id: "20041"
+      covers: null
+      start: null
+      end: null
+    - character: "First Immigration Officer; Marco; Second Immigration Officer"
+      performer: "Paul Krisikos"
+      person_id: "87764"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis; Mike"
+      performer: "Gregory Esposito"
+      person_id: "41964"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "Mark Bennett"
+      person_id: "74580"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David Steffen"
@@ -289,6 +433,46 @@ people:
       role: "technical director"
       name: "Peter Barbieri"
       person_id: "89010"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Roundabout Resident Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Hayley Finn"
+      person_id: "44688"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J Steven White"
+      person_id: "49773"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Peter Barbieri"
+      person_id: "89010"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development and Public Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "David Gallo"
@@ -305,10 +489,59 @@ people:
       role: "costume designer"
       name: "Michael Krass"
       person_id: "78863"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Hair"
+      name: "Jim Gaylord"
+      person_id: "pbp-jimgaylord"
+    - department: "design"
+      role: "Hair"
+      name: "Andrew Gouldh"
+      person_id: "pbp-andrewgouldh"
+    - department: "design"
+      role: "Miss Janney's Wig"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Nathaniel Kramer"
+      person_id: "pbp-nathanielkramer"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Associate Producer"
+      name: "Adam Epstein"
+      person_id: "pbp-adamepstein"
   crew:
     - role: "production stage manager"
       name: "Nancy Harrington"
@@ -316,8 +549,56 @@ people:
     - role: "stage manager"
       name: "Shawn Senavinin"
       person_id: "99595"
+    - role: "Production Manager"
+      name: "Glenn Merwede"
+      person_id: "40983"
+    - role: "Production Stage Manager"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - role: "Stage Manager"
+      name: "Shawn Senavinin"
+      person_id: "99595"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Virginia Louise Smith"
+      person_id: "107942"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dominic Comperatore"
+      person_id: "pbp-dominiccomperatore"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jim L'Ecuyer"
+      person_id: "pbp-jimlecuyer"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Susan Pellegrino"
+      person_id: "102158"
+      character: "Ensemble; Beatrice"
+    - role: "Replacement Performer"
+      name: "Kristin DiSpaltro"
+      person_id: "pbp-kristindispaltro"
+      character: "Ensemble; Catherine"
+    - role: "Replacement Performer"
+      name: "Zach Shaffer"
+      person_id: "112463"
+      character: "Ensemble; Rodolpho"
+    - role: "Replacement Performer"
+      name: "Armand Schultz"
+      person_id: "6648"
+      character: "First Immigration Officer; Eddie"
+    - role: "Replacement Performer"
+      name: "Glenn Zarr"
+      person_id: "41008"
+      character: "Louis; Mike"
+    - role: "Replacement Performer"
+      name: "Christian Lincoln"
+      person_id: "17830"
+      character: "Marco"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-11-30"
@@ -581,11 +862,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -624,7 +902,8 @@ The play is set in 1950s America, in an Italian-American neighborhood near the B
 | Field | Value |
 | --- | --- |
 | Opened | 1997-12-14 |
-| Previewed from | — |
+| Previewed from | 1997-11-25 |
+| Previews | 35 |
 | Closed | 1998-08-30 |
 | Performances | 239 |
 | Intermissions | 0 |
@@ -667,27 +946,75 @@ No pre-Broadway engagement recorded.
 | Ensemble | Maria Silverman |
 | Ensemble | Nick Gisonde |
 | Ensemble | Paul Krisikos |
+| Ensemble | Faith Whitehill |
+| Ensemble; Mr. Lipari | Jerry Marino Jr. |
+| Ensemble; Mrs. Lipari | Elaine Formicola |
+| Ensemble; Submarine | Jason Raftopoulos |
 | First Immigration Officer | John Speredakos |
 | Louis | Daniel Serafini Sauli |
 | Marco | Adam Trese |
 | Mike | Mark Zeisler |
+| Mrs. Dondero | Caren Browning |
 | Rodolpho | Gabriel Olds |
 | Second Immigration Officer | Christian Lincoln |
+| Submarine | Crispin Freeman |
+| Unnamed role | Tony Danza |
+| Unnamed role | Caren Browning |
+| Unnamed role | Chelsea Altman |
+| Unnamed role | Gregory Esposito |
+| Unnamed role | Peter Rini |
+| Unnamed role | Robert LuPone |
+| Unnamed role | David Barry Gray |
+| Unnamed role | Jeffrey Donovan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfieri | Mark Zeisler | Understudy/Swing |
+| Beatrice | Caren Browning | Understudy/Swing |
+| Catherine | Tricia Paoluccio | Understudy/Swing |
+| Eddie | John Speredakos | Understudy/Swing |
+| First Immigration Officer; Marco; Second Immigration Officer | Paul Krisikos | Understudy/Swing |
+| Louis; Mike | Gregory Esposito | Understudy/Swing |
+| Rodolpho | Crispin Freeman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Virginia Louise Smith | Replacement Performer |
+| Ensemble | Dominic Comperatore | Replacement Performer |
+| Ensemble | Jim L'Ecuyer | Replacement Performer |
+| Ensemble; Beatrice | Susan Pellegrino | Replacement Performer |
+| Ensemble; Catherine | Kristin DiSpaltro | Replacement Performer |
+| Ensemble; Rodolpho | Zach Shaffer | Replacement Performer |
+| First Immigration Officer; Eddie | Armand Schultz | Replacement Performer |
+| Louis; Mike | Glenn Zarr | Replacement Performer |
+| Marco | Christian Lincoln | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Mark Bennett |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Hayley Finn |
+| Director | Michael Mayer |
+| Fight Director | J Steven White |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development and Public Affairs | Julia C Levy |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Resident Director | Scott Ellis |
+| Technical Director | Peter Barbieri |
 | director | Michael Mayer |
 | fight director | J Steven White |
 | roundabout director of casting and artistic associate | Jim Carnahan |
@@ -699,6 +1026,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Krass |
+| Hair | Andrew Gouldh, Jim Gaylord |
+| Lighting Design | Kenneth Posner |
+| Miss Janney's Wig | Paul Huntley |
+| Scenic Design | David Gallo |
+| Sound Design | Mark Bennett |
 | costume designer | Michael Krass |
 | lighting designer | Kenneth Posner |
 | scenic designer | David Gallo |
@@ -708,6 +1041,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd., Serino Coyne |
+| Assistant General Manager | Jason P McLaughlin |
+| Associate Producer | Adam Epstein |
+| Casting | Julie Tucker |
+| Company Manager | Denys Baker |
+| General Manager | Roy Gabay |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Erin Dunn |
+| Producer | Elizabeth I McCann, James M Nederlander, Nathaniel Kramer, Roger Berlind, Roundabout Theatre Company, Roy Gabay |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Inc. Serino Coyne |
 | casting | Julie Tucker |
 | company manager | Denys Baker |
@@ -719,6 +1062,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Glenn Merwede |
+| Production Stage Manager | James Harker, Nancy Harrington |
+| Stage Manager | Shawn Senavinin |
 | production stage manager | Nancy Harrington |
 | stage manager | Shawn Senavinin |
 
@@ -730,6 +1076,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Sarah Felder |
+| Management Assistant | Cheryl Dennis |
+| Photographer | Joan Marcus |
+| Playwright | Arthur Miller |
+| Produced in Association with | Old Ivy Productions |
+| Roundabout Artistic Associate | Jim Carnahan |
 | dialect coach | Sarah Felder |
 | management assistant | Cheryl Dennis |
 | playwright | Arthur Miller |
@@ -776,13 +1128,9 @@ The action is narrated by Alfieri, who was raised in 1900s Italy but is now work
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

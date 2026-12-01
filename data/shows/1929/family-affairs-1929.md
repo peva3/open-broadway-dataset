@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-12-10"
-  closing: null
+  closing: "1929-12-31"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1929-12-10"
-      end: null
+      end: "1929-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Audrey Ainsworth"
+      performer: "Audrey Ridgewell"
+      person_id: "7642"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +108,18 @@ people:
       role: "director (staging)"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   producers:
     - role: "producer"
+      name: "L Lawrence Weber"
+      person_id: "64357"
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+    - role: "Producer"
       name: "L Lawrence Weber"
       person_id: "64357"
   crew: []
@@ -141,7 +158,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,12 +187,13 @@ sources:
 | --- | --- |
 | Opened | 1929-12-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-12-31 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -186,6 +203,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Audrey Ainsworth | Audrey Ridgewell |
 | Audrey Ainsworth | Audrey Ridgwell |
 | Charles Wheaton | Frank Elliott |
 | Estelle Wheaton | Billie Burke |
@@ -202,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +232,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
 ## Design
@@ -220,6 +243,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Hopkins, L Lawrence Weber |
 | producer | L Lawrence Weber |
 
 ## Stage Crew
@@ -234,6 +258,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Earle Crooker, Lowell Brentano |
 | playwright | Earle Crooker |
 
 ## Box Office
@@ -254,7 +279,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

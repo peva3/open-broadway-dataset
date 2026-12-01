@@ -106,15 +106,34 @@ people:
       role: "bookwriter/lyricist"
       name: "William S Gilbert"
       person_id: "111432"
+    - department: "music"
+      role: "Musical Director"
+      name: "Isidore Godfrey"
+      person_id: "pbp-isidoregodfrey"
     - department: "direction"
       role: "director"
+      name: "James McRobbie Gordon"
+      person_id: "51911"
+    - department: "direction"
+      role: "Director"
       name: "James McRobbie Gordon"
       person_id: "51911"
     - department: "design"
       role: "scenic designer"
       name: "Charles Ricketts"
       person_id: "16900"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Ricketts"
+      person_id: "16900"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles Ricketts"
+      person_id: "16900"
+  producers:
+    - role: "Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -189,6 +208,7 @@ Drawing on several of his earlier "Bab Ballad" poems, Gilbert imbued this plot w
 | --- | --- |
 | Opened | 1934-09-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-11-29 |
 | Performances | 15 |
 | Intermissions | 1 |
@@ -220,10 +240,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Isidore Godfrey |
 | bookwriter/lyricist | William S Gilbert |
 | musical director | Isadore Godfrey |
 
@@ -231,17 +256,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James McRobbie Gordon |
 | director | James McRobbie Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles Ricketts |
+| Scenic Design | Charles Ricketts |
 | scenic designer | Charles Ricketts |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | D'Oyly Carte Opera Company |
 
 ## Stage Crew
 
@@ -255,6 +285,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 
 ## Box Office

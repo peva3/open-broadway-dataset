@@ -14,7 +14,7 @@ dates:
   closing: "2015-10-25"
 counts:
   previews: null
-  performances: 0
+  performances: 116
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -247,7 +247,185 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Pakuteh (Thomas)"
+      performer: "Chuck Cooper"
+      person_id: "18209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Gray"
+      performer: "Chris Hoch"
+      person_id: "17717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Tyler; Ensemble"
+      performer: "Mike Evariste"
+      person_id: "79589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie; Ensemble"
+      performer: "Savannah Frazier"
+      person_id: "98882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billingsley; Monsieur Clow; Ensemble"
+      performer: "Christopher Gurr"
+      person_id: "18086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Whitley; Ensemble"
+      performer: "Allen Kendall"
+      person_id: "3779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Einhorn; Prince Frederick; Ensemble"
+      performer: "Michael Dean Morgan"
+      person_id: "78599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Quigley; Ensemble"
+      performer: "Vince Oddo"
+      person_id: "107384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Briggs; Ensemble"
+      performer: "Gavriel Savit"
+      person_id: "37820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tennah; Ensemble"
+      performer: "Toni Elizabeth White"
+      person_id: "105793"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; John Newton"
+      performer: "Bret Hanna-Shuford"
+      person_id: "pbp-brethannashuford"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Tennah"
+      performer: "Hollie E Wright"
+      person_id: "47128"
+      covers: null
+      start: null
+      end: null
+    - character: "Pakuteh (Thomas)"
+      performer: "Charles E Wallace"
+      person_id: "16238"
+      covers: null
+      start: null
+      end: null
+    - character: "John Newton"
+      performer: "Vince Oddo"
+      person_id: "107384"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Newton; Mr. Whitley; Prince Frederick"
+      performer: "Christopher Gurr"
+      person_id: "18086"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert Haweis"
+      performer: "Evan Alexander Smith"
+      person_id: "32694"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Catlett"
+      performer: "Savannah Frazier"
+      person_id: "98882"
+      covers: null
+      start: null
+      end: null
+    - character: "Nanna"
+      performer: "Rheaume Crenshaw"
+      person_id: "92362"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Catlett"
+      performer: "Leslie Becker"
+      person_id: "66654"
+      covers: null
+      start: null
+      end: null
+    - character: "Major Gray; Billingsley; Monsieur Clow"
+      performer: "Michael Dean Morgan"
+      person_id: "78599"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Tyler"
+      performer: "Uyoata Udi"
+      person_id: "106480"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Quigley"
+      performer: "Mike Evariste"
+      person_id: "79589"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Quigley"
+      performer: "Sean Ewing"
+      person_id: "99127"
+      covers: null
+      start: null
+      end: null
+    - character: "Yema"
+      performer: "Toni Elizabeth White"
+      person_id: "105793"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Peyai"
+      performer: "Oneika Phillips"
+      person_id: "86078"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophie"
+      performer: "Sara Brophy"
+      person_id: "98611"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Einhorn"
+      performer: "Clifton Samuels"
+      person_id: "19134"
+      covers: null
+      start: null
+      end: null
+    - character: "Briggs"
+      performer: "Dan Sharkey"
+      person_id: "20748"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -257,6 +435,34 @@ people:
       person_id: "59488"
     - department: "music"
       role: "orchestrations"
+      name: "Kenny Seymour"
+      person_id: "63510"
+    - department: "music"
+      role: "Music Director"
+      name: "Joseph Church"
+      person_id: "59488"
+    - department: "music"
+      role: "Conductor"
+      name: "Joseph Church"
+      person_id: "59488"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Julie McBride"
+      person_id: "61218"
+    - department: "music"
+      role: "Conductor"
+      name: "Aaron Jodoin"
+      person_id: "pbp-aaronjodoin"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Brian Hertz"
+      person_id: "pbp-brianhertz"
+    - department: "music"
+      role: "Arrangements and Incidental Music"
+      name: "Joseph Church"
+      person_id: "59488"
+    - department: "music"
+      role: "Orchestrations"
       name: "Kenny Seymour"
       person_id: "63510"
     - department: "direction"
@@ -275,6 +481,34 @@ people:
       role: "associate choreographer"
       name: "Shanna VanDerwerker"
       person_id: "99482"
+    - department: "direction"
+      role: "Director"
+      name: "Gabriel Barre"
+      person_id: "37425"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Kim Weild"
+      person_id: "63830"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Shanna VanDerwerker"
+      person_id: "99482"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Oneika Phillips"
+      person_id: "86078"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "Brad Willcuts"
+      person_id: "pbp-bradwillcuts"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Pat McCorkle"
+      person_id: "86830"
     - department: "design"
       role: "scenic design"
       name: "Edward Pierce"
@@ -299,17 +533,189 @@ people:
       role: "costume design"
       name: "Toni Leslie James"
       person_id: "105802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Nicole Tobolski"
+      person_id: "pbp-nicoletobolski"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Stephen Davan"
+      person_id: "101239"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jennifer Price Fick"
+      person_id: "54586"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Kenann Quander"
+      person_id: "pbp-kenannquander"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Joshua Quinn"
+      person_id: "pbp-joshuaquinn"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michael A. Megliola"
+      person_id: "pbp-michaelamegliola"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Daniel Lundberg"
+      person_id: "pbp-daniellundberg"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Matthew B. Armentrout"
+      person_id: "pbp-matthewbarmentrout"
   producers:
     - role: "producer"
       name: "Alexander Rankin"
       person_id: "2686"
-  crew: []
+    - role: "Producer"
+      name: "Carolyn Rossi Copeland"
+      person_id: "pbp-carolynrossicopeland"
+    - role: "Producer"
+      name: "Alexander Rankin"
+      person_id: "2686"
+    - role: "Producer"
+      name: "AG Funding LLC"
+      person_id: "pbp-agfundingllc"
+    - role: "Original Producer"
+      name: "The Goodspeed Opera House"
+      person_id: "pbp-thegoodspeedoperahouse"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
+    - role: "Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Assistant Stage Manager"
+      name: "Michael Rico Cohen"
+      person_id: "pbp-michaelricocohen"
+    - role: "Assistant Stage Manager"
+      name: "Don Myers"
+      person_id: "24053"
   orchestra:
     - instrument: "keyboard programmer"
       performer: "Randy Cohen"
       person_id: "91355"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Joseph Church"
+      person_id: "59488"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Julie McBride"
+      person_id: "61218"
+      chair: null
+    - instrument: "Flutes"
+      performer: "Anders Bostrom"
+      person_id: "4500"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Aaron Heick"
+      person_id: "479"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Shelagh Abate"
+      person_id: "pbp-shelaghabate"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Tim Albright"
+      person_id: "104920"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Grant Braddock"
+      person_id: "pbp-grantbraddock"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Dan Pardo"
+      person_id: "pbp-danpardo"
+      chair: null
+    - instrument: "Violin/Concertmaster"
+      performer: "Tomoko Akaboshi"
+      person_id: "pbp-tomokoakaboshi"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Susan Aquila"
+      person_id: "pbp-susanaquila"
+      chair: null
+    - instrument: "Cello"
+      performer: "Amy Ralske"
+      person_id: "4419"
+      chair: null
+    - instrument: "Bass"
+      performer: "William Sloat"
+      person_id: "111512"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Percussion Arrangements"
+      performer: "Grant Braddock"
+      person_id: "pbp-grantbraddock"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bret Hanna-Shuford"
+      person_id: "pbp-brethannashuford"
+      character: "Billingsley; Briggs; Monsieur Clow; Mr. Einhorn; Mr. Quigley; Mr. Whitley; Prince Frederick"
+    - role: "Replacement Performer"
+      name: "Michael Brian Dunn"
+      person_id: "78491"
+      character: "Swing; Prince Frederick"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-06-28"
@@ -428,11 +834,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -469,8 +873,9 @@ The musical had a 2012 production by Goodspeed Musicals in Connecticut and a pre
 | --- | --- |
 | Opened | 2015-07-16 |
 | Previewed from | 2015-06-25 |
+| Previews | unknown |
 | Closed | 2015-10-25 |
-| Performances | unknown |
+| Performances | 116 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Nederlander Theatre, New York |
@@ -484,6 +889,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Billingsley; Monsieur Clow; Ensemble | Christopher Gurr |
+| Briggs; Ensemble | Gavriel Savit |
 | Captain Newton | Tom Hewitt |
 | Ensemble | Toni Elizabeth White |
 | Ensemble | Uyoata Udi |
@@ -506,13 +913,21 @@ No pre-Broadway engagement recorded.
 | Ensemble | Sean Ewing |
 | John Newton | Josh Young |
 | Major Archibald Gray | Chris Hoch |
+| Major Gray | Chris Hoch |
 | Mary Catlett | Erin Mackey |
+| Mr. Einhorn; Prince Frederick; Ensemble | Michael Dean Morgan |
+| Mr. Quigley; Ensemble | Vince Oddo |
+| Mr. Tyler; Ensemble | Mike Evariste |
+| Mr. Whitley; Ensemble | Allen Kendall |
 | Mrs. Catlett | Elizabeth Ward Land |
 | Nanna | Laiona Michelle |
+| Pakuteh (Thomas) | Chuck Cooper |
 | Performer | Bret Shuford |
 | Performer | Hollie E Wright |
 | Princess Peyai | Harriett D Foy |
 | Robert Haweis | Stanley Bahorek |
+| Sophie; Ensemble | Savannah Frazier |
+| Tennah; Ensemble | Toni Elizabeth White |
 | Thomas | Chuck Cooper |
 | Yema | Rachael Ferrera |
 
@@ -520,12 +935,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Briggs | Dan Sharkey | Understudy/Swing |
+| Captain Newton; Mr. Whitley; Prince Frederick | Christopher Gurr | Understudy/Swing |
+| John Newton | Vince Oddo | Understudy/Swing |
+| Major Gray; Billingsley; Monsieur Clow | Michael Dean Morgan | Understudy/Swing |
+| Mary Catlett | Savannah Frazier | Understudy/Swing |
+| Mr. Einhorn | Clifton Samuels | Understudy/Swing |
+| Mr. Quigley | Mike Evariste | Understudy/Swing |
+| Mr. Quigley | Sean Ewing | Understudy/Swing |
+| Mr. Tyler | Uyoata Udi | Understudy/Swing |
+| Mrs. Catlett | Leslie Becker | Understudy/Swing |
+| Nanna | Rheaume Crenshaw | Understudy/Swing |
+| Pakuteh (Thomas) | Charles E Wallace | Understudy/Swing |
+| Princess Peyai | Oneika Phillips | Understudy/Swing |
+| Robert Haweis | Evan Alexander Smith | Understudy/Swing |
+| Sophie | Sara Brophy | Understudy/Swing |
+| Swing; John Newton | Bret Hanna-Shuford | Understudy/Swing |
+| Swing; Tennah | Hollie E Wright | Understudy/Swing |
+| Yema | Toni Elizabeth White | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billingsley; Briggs; Monsieur Clow; Mr. Einhorn; Mr. Quigley; Mr. Whitley; Prince Frederick | Bret Hanna-Shuford | Replacement Performer |
+| Swing; Prince Frederick | Michael Brian Dunn | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Arrangements and Incidental Music | Joseph Church |
+| Associate Conductor | Brian Hertz, Julie McBride |
+| Conductor | Aaron Jodoin, Joseph Church |
+| Music Director | Joseph Church |
+| Orchestrations | Kenny Seymour |
 | music director, arranger | Joseph Church |
 | orchestrations | Kenny Seymour |
 
@@ -533,6 +979,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Oneika Phillips |
+| Assistant Fight Director | Brad Willcuts |
+| Associate Choreographer | Shanna VanDerwerker |
+| Associate Director | Kim Weild |
+| Casting Director | Pat McCorkle |
+| Choreographer | Christopher Gattelli |
+| Director | Gabriel Barre |
 | associate choreographer | Shanna VanDerwerker |
 | associate director | Kim Weild |
 | choreographer | Christopher Gattelli |
@@ -542,6 +995,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Joshua Quinn, Kenann Quander |
+| Assistant Hair Designer | Matthew B. Armentrout |
+| Assistant Lighting Designer | Michael A. Megliola |
+| Assistant Scenic Designer | Jennifer Price Fick, Stephen Davan |
+| Assistant Sound Designer | Daniel Lundberg, Jason Strangfeld |
+| Associate Costume Designer | Nicole Tobolski |
+| Associate Lighting Designer | Michael Jones |
+| Associate Scenic Designer | Nick Francone |
+| Associate Sound Designer | Josh Millican |
+| Costume Design | Toni Leslie James |
+| Hair Design | Robert Charles Vallance |
+| Lighting Design | Ken Billington, Paul Miller |
+| Scenic Design | Edward Pierce, Eugene Lee |
+| Sound Design | Jon Weston |
 | associate lighting design | Michael P Jones |
 | costume design | Toni Leslie James |
 | hair design | Robert Charles Vallance |
@@ -553,24 +1020,70 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Chris Aniello, Robert E. Schneider |
+| General Manager | Marshall B Purdy |
+| General Press Representative | Aperture Public Relations |
+| Marketing & Social Media | The Pekoe Group |
+| Original Producer | The Goodspeed Opera House |
+| Press Representative | Aaron Meier, Amy Kass, Chris Boneau |
+| Producer | AG Funding LLC, Alexander Rankin, Carolyn Rossi Copeland |
 | casting | McCorkle Casting Ltd |
 | general manager | Marshall B Purdy |
 | producer | Alexander Rankin |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Don Myers, Michael Rico Cohen |
+| Production Stage Manager | Paul J Smith |
+| Stage Manager | Beverly Jenkins |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | William Sloat |
+| Cello | Amy Ralske |
+| Flutes | Anders Bostrom |
+| French Horn | Shelagh Abate |
+| Keyboard | Dan Pardo, Joseph Church, Julie McBride |
+| Keyboard Programmer | Randy Cohen, Taylor Williams |
+| Percussion | Grant Braddock |
+| Percussion Arrangements | Grant Braddock |
+| Reeds | Aaron Heick |
+| Trombone | Tim Albright |
+| Trumpet | Tony Kadleck |
+| Violin/Concertmaster | Tomoko Akaboshi |
+| Violin/Viola | Susan Aquila |
 | keyboard programmer | Randy Cohen |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Alana K. Smith, Joseph Ohrt, Karen Burgman, Sarah Gulish |
+| Assistant Dance Captain | Bret Hanna-Shuford |
+| Associate Music Coordinator | Michael Aarons |
+| Book | Arthur Giron, Christopher Smith |
+| Community Engagement | Marcia Pendelton, WTG Productions |
+| Dance Captain | Oneika Phillips |
+| Dialect Coach | Gillian Lane Plescia |
+| Fight Captain | Vince Oddo |
+| Fight and Military Movement | David S Leong |
+| Flying Supervisor | Tim Mackay |
+| Lyrics | Christopher Smith |
+| Mende Translations | Elizabeth Fadika, Zainab Jah |
+| Music | Christopher Smith |
+| Music Coordinator | Michael Keller |
+| Music Preparation | Christopher Deschene, Colleen Dietz, Ed Cionek, Leland Bond, Peter Foley, Roy Williams, Steven M Alper, Tony Finno |
+| Production Management | Aurora Productions |
+| Production Photography | Joan Marcus |
+| Sherbo Translations | Elizabeth Fadika |
+| Special Effects Design | Jeremy Chernick |
+| Videographer | Beatrice Copeland |
+| West African Music Consultant | Robert Levin |
 | book | Arthur Giron |
 | book, music, lyrics | Christopher Smith |
 | dialect coach | Gillian Lane Plescia |
@@ -615,13 +1128,10 @@ John assumes the role of Captain and finds Mary's letter inside his father's coa
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

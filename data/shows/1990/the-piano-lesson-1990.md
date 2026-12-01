@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-04-10"
   opening: "1990-04-16"
   closing: "1991-01-27"
 counts:
-  previews: null
+  previews: 8
   performances: 328
   intermissions: 0
 runtime_minutes: null
@@ -114,7 +114,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Wining Boy"
+      performer: "Danny Robinson Clark"
+      person_id: "21198"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy Willie; Lymon"
+      performer: "Samuel L Jackson"
+      person_id: "98369"
+      covers: null
+      start: null
+      end: null
+    - character: "Maretha"
+      performer: "Khanya Mkhize"
+      person_id: "63746"
+      covers: null
+      start: null
+      end: null
+    - character: "Berniece; Grace"
+      performer: "Kim Staunton"
+      person_id: "63825"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,8 +146,20 @@ people:
       role: "composer (incidental music)"
       name: "Dwight D Andrews"
       person_id: "25972"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Dwight D Andrews"
+      person_id: "25972"
+    - department: "music"
+      role: "Incidental Music Director"
+      name: "Dwight D Andrews"
+      person_id: "25972"
     - department: "direction"
       role: "director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "direction"
+      role: "Director"
       name: "Lloyd Richards"
       person_id: "68260"
     - department: "design"
@@ -142,6 +178,22 @@ people:
       role: "sound designer"
       name: "Tom Clark"
       person_id: "105334"
+    - department: "design"
+      role: "Scenic Design"
+      name: "E. David Cosier, Jr."
+      person_id: "pbp-edavidcosierjr"
+    - department: "design"
+      role: "Costume Design"
+      name: "Constanza Romero"
+      person_id: "19637"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Clark"
+      person_id: "105334"
   producers:
     - role: "executive producer"
       name: "Benjamin Mordecai"
@@ -155,6 +207,27 @@ people:
     - role: "producer"
       name: "Yale Repertory Theatre"
       person_id: "112215"
+    - role: "Producer"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - role: "Producer"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "Stephen J Albert"
+      person_id: "101297"
+    - role: "Executive Producer"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
   crew:
     - role: "production stage manager"
       name: "Karen L Carpenter"
@@ -162,8 +235,18 @@ people:
     - role: "stage manager"
       name: "Russell W Johnson"
       person_id: "97009"
+    - role: "Production Stage Manager"
+      name: "Karen L Carpenter"
+      person_id: "61800"
+    - role: "Stage Manager"
+      name: "Russell W Johnson"
+      person_id: "97009"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Henry Redwood"
+      person_id: "pbp-johnhenryredwood"
+      character: "Avery; Doaker"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1990-04-15"
@@ -477,11 +560,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -521,7 +601,8 @@ Set in 1936 Pittsburgh during the aftermath of the Great Depression, The Piano L
 | Field | Value |
 | --- | --- |
 | Opened | 1990-04-16 |
-| Previewed from | — |
+| Previewed from | 1990-04-10 |
+| Previews | 8 |
 | Closed | 1991-01-27 |
 | Performances | 328 |
 | Intermissions | 0 |
@@ -554,24 +635,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Berniece; Grace | Kim Staunton | Understudy/Swing |
+| Boy Willie; Lymon | Samuel L Jackson | Understudy/Swing |
+| Maretha | Khanya Mkhize | Understudy/Swing |
+| Wining Boy | Danny Robinson Clark | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Avery; Doaker | John Henry Redwood | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Dwight D Andrews |
+| Incidental Music Director | Dwight D Andrews |
 | composer (incidental music) | Dwight D Andrews |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Lloyd Richards |
 | director | Lloyd Richards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Constanza Romero |
+| Lighting Design | Christopher Akerlind |
+| Scenic Design | E. David Cosier, Jr. |
+| Sound Design | Tom Clark |
 | costume designer | Constanza Romero |
 | lighting designer | Christopher Akerlind |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -581,6 +680,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Stephen J Albert |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | Sally Campbell Morse |
+| Executive Producer | Benjamin Mordecai |
+| General Manager | Laurel Ann Wilson |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing Consultant | Delphine Lester |
+| Producer | Center Theatre Group, Gordon Davidson, Jujamcyn Theaters, Lloyd Richards, Yale Repertory Theatre |
 | advertising | Inc. Serino Coyne |
 | associate producer | Stephen J Albert |
 | casting | Meg Simon |
@@ -596,6 +704,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Karen L Carpenter |
+| Stage Manager | Russell W Johnson |
 | production stage manager | Karen L Carpenter |
 | stage manager | Russell W Johnson |
 
@@ -607,6 +717,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Mounted in 1987 | Huntington Theatre Company, Yale Repertory Theatre |
+| Produced in Association with | Huntington Theatre Company, Manhattan+Theatre+Club, The Eugene O'Neill Memorial Theatre Center, The Goodman Theatre, The Old Globe Theatre |
+| Production Supervisor | Neil A Mazzella |
+| Writer | August Wilson |
 | playwright | August Wilson |
 | production supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -657,13 +771,9 @@ Scenes 3–5: Boy Willie enters the Charles house with Grace and begins to fool 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

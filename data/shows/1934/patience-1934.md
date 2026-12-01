@@ -115,6 +115,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lady Saphir"
+      performer: "Maisie Baxter"
+      person_id: "71711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Angela"
+      performer: "Marjorie Eyre"
+      person_id: "74376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Ella"
+      performer: "Kathleen Frances"
+      person_id: "62480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Jane"
+      performer: "Dorothy Gill"
+      person_id: "25102"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -123,11 +151,22 @@ people:
       role: "musical director"
       name: "Isadore Godfrey"
       person_id: "49010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Isidore Godfrey"
+      person_id: "pbp-isidoregodfrey"
     - department: "direction"
       role: "director"
       name: "James McRobbie Gordon"
       person_id: "51911"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "James McRobbie Gordon"
+      person_id: "51911"
+  producers:
+    - role: "Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -193,6 +232,7 @@ sources:
 | --- | --- |
 | Opened | 1934-10-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-12-04 |
 | Performances | 10 |
 | Intermissions | 1 |
@@ -210,6 +250,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Archibald Grosvenor | Leslie Rands |
 | Colonel Calverley | Darrell Fancourt |
+| Lady Angela | Marjorie Eyre |
+| Lady Ella | Kathleen Frances |
+| Lady Jane | Dorothy Gill |
+| Lady Saphir | Maisie Baxter |
 | Lieut. The Duke of Dunstable | John Dean |
 | Major Murgatroyd | Frank Steward |
 | Mr. Bunthorne's Solicitor | W F Hodgkins |
@@ -227,16 +271,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | James McRobbie Gordon |
 | director | James McRobbie Gordon |
 
 ## Design
@@ -245,7 +295,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | D'Oyly Carte Opera Company |
 
 ## Stage Crew
 
@@ -259,6 +311,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 

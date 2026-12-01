@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-12-26"
   opening: "1988-01-08"
   closing: "1988-05-31"
 counts:
-  previews: null
+  previews: 16
   performances: 164
   intermissions: 0
 runtime_minutes: null
@@ -72,7 +72,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Susan; Susan Too"
+      performer: "Karen Grassle"
+      person_id: "61785"
+      covers: null
+      start: null
+      end: null
+    - character: "Jake; Jake Too"
+      performer: "Steven Flynn"
+      person_id: "101645"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,6 +92,14 @@ people:
       role: "director"
       name: "John Tillinger"
       person_id: "58682"
+    - department: "direction"
+      role: "Director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Nikos Psacharopoulos"
+      person_id: "84881"
     - department: "design"
       role: "costume designer"
       name: "Jess Goldstein"
@@ -92,6 +112,18 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
   producers:
     - role: "producer"
       name: "Arthur Whitelaw"
@@ -102,11 +134,32 @@ people:
     - role: "producer (by arrangement with)"
       name: "Williamstown Theatre Festival"
       person_id: "111746"
+    - role: "Producer"
+      name: "Arthur Whitelaw"
+      person_id: "7390"
+    - role: "Producer"
+      name: "Dick Button"
+      person_id: "pbp-dickbutton"
+    - role: "Producer"
+      name: "Byron Goldman"
+      person_id: "13634"
+    - role: "Associate Producer"
+      name: "Norma Langworthy"
+      person_id: "pbp-normalangworthy"
+    - role: "Associate Producer"
+      name: "David Langworthy"
+      person_id: "21958"
   crew:
     - role: "production stage manager"
       name: "Ed Aldridge"
       person_id: "26521"
     - role: "stage manager"
+      name: "Noel Stern"
+      person_id: "85108"
+    - role: "Production Stage Manager"
+      name: "Edwin Aldridge"
+      person_id: "28422"
+    - role: "Stage Manager"
       name: "Noel Stern"
       person_id: "85108"
   orchestra: []
@@ -140,11 +193,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -179,7 +229,8 @@ Sweet Sue is a play by A. R. Gurney. It premiered at the Williamstown Theatre Fe
 | Field | Value |
 | --- | --- |
 | Opened | 1988-01-08 |
-| Previewed from | — |
+| Previewed from | 1986-12-26 |
+| Previews | 16 |
 | Closed | 1988-05-31 |
 | Performances | 164 |
 | Intermissions | 0 |
@@ -206,7 +257,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jake; Jake Too | Steven Flynn | Understudy/Swing |
+| Susan; Susan Too | Karen Grassle | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -216,12 +274,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Nikos Psacharopoulos |
+| Director | John Tillinger |
 | director | John Tillinger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Ken Billington |
+| Scenic Design | Santo Loquasto |
 | costume designer | Jess Goldstein |
 | lighting designer | Ken Billington |
 | scenic designer | Santo Loquasto |
@@ -230,6 +293,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Associate Producer | David Langworthy, Norma Langworthy |
+| Casting | Donna Isaacson, John Lyons |
+| Company Manager | Marion Finkler |
+| General Manager | Kingwill &amp; Goossen, Inc. |
+| General Press Representative | David Powers |
+| Producer | Arthur Whitelaw, Byron Goldman, Dick Button |
 | advertising | The Golden Group |
 | associate producer | David Langworthy |
 | casting | John Lyons |
@@ -243,6 +313,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Edwin Aldridge |
+| Stage Manager | Noel Stern |
 | production stage manager | Ed Aldridge |
 | stage manager | Noel Stern |
 
@@ -254,6 +326,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Photography | FPG International, New York |
+| Produced by arrangement with | The Williamstown Theatre Festival |
+| Writer | AR Gurney |
 | assistant to mr. billington | John McKernon |
 | theatre owner / operator | Irving Berlin |
 
@@ -275,8 +350,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -284,7 +357,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

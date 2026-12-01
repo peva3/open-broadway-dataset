@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1969-09-29"
       end: "1969-10-25"
@@ -58,12 +58,65 @@ people:
       start: null
       end: null
       note: null
+    - character: "Monk"
+      performer: "Martin Berman"
+      person_id: "pbp-martinberman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal"
+      performer: "Harry Frazier"
+      person_id: "43974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler"
+      performer: "Philip Kerr"
+      person_id: "89758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Alice"
+      performer: "DeAnn Mears"
+      person_id: "22523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawyer"
+      performer: "Ray Reinhardt"
+      person_id: "91604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian"
+      performer: "Paul Shenar"
+      person_id: "87980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monk"
+      performer: "Robert Simpson"
+      person_id: "94819"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "William Ball"
+      person_id: "110220"
+    - department: "direction"
+      role: "Director"
       name: "William Ball"
       person_id: "110220"
     - department: "design"
@@ -74,11 +127,31 @@ people:
       role: "scenic designer"
       name: "Stuart Wurtzel"
       person_id: "101883"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
   producers:
     - role: "producer"
       name: "Jean Dalrymple"
       person_id: "53503"
-  crew: []
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
+      name: "Jean Dalrymple"
+      person_id: "53503"
+  crew:
+    - role: "Stage Manager"
+      name: "Mark Rodgers"
+      person_id: "pbp-markrodgers"
   orchestra: []
   replacements: []
 box_office:
@@ -116,7 +189,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -138,7 +210,7 @@ sources:
 
 # Tiny Alice
 
-*Revival play · opened 29 September 1969 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 29 September 1969 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -150,11 +222,12 @@ Tiny Alice is a three-act play written by Edward Albee that premiered on Broadwa
 | --- | --- |
 | Opened | 1969-09-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1969-10-25 |
 | Performances | 10 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -165,6 +238,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Butler | Philip Kerr |
+| Cardinal | Harry Frazier |
+| Julian | Paul Shenar |
+| Lawyer | Ray Reinhardt |
+| Miss Alice | DeAnn Mears |
+| Monk | Robert Simpson |
+| Monk | Martin Berman |
 | Performer | Harry Frazier |
 | Performer | Paul Shenar |
 | Performer | Philip Kerr |
@@ -176,6 +256,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -184,12 +268,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Ball |
 | director | William Ball |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | John McLain |
+| Scenic Design | Stuart Wurtzel |
 | lighting designer | John McLain |
 | scenic designer | Stuart Wurtzel |
 
@@ -197,11 +284,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Roggensack, Dennis Powers, Howard Atlee, Stanley F. Kaminsky |
+| Producer | Alfred De Liagre, Jr., Jean Dalrymple, The American National Theatre and Academy |
 | producer | Jean Dalrymple |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Mark Rodgers |
 
 ## Orchestra
 
@@ -211,6 +302,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Mask Design | Bruce Harrow |
+| Men's costumes | Walter Watson |
+| Women's costumes | Ann Roth |
+| Writer | Edward Albee |
 | playwright | Edward Albee |
 
 ## Box Office
@@ -235,7 +330,6 @@ Miss Alice, her lawyer, and her butler are "representatives of the unseen Tiny A
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

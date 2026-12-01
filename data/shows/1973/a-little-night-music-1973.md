@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-02-15"
   opening: "1973-02-25"
   closing: "1974-08-03"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Sam S. Shubert Theatre"
+      city: "New York"
+      start: "1973-02-25"
+      end: "1974-08-03"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Colonial Theatre"
-        city: "Boston"
-        start: "1973-02-25"
-        end: "1974-08-03"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -156,7 +156,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Madame Armfeldt"
+      performer: "Despo"
+      person_id: "pbp-despo"
+      covers: null
+      start: null
+      end: null
+    - character: "Countess Charlotte Malcolm; Petra"
+      performer: "Beth Fowler"
+      person_id: "10295"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Carl-Magnus Malcolm; Fredrik Egerman"
+      performer: "Len Gochman"
+      person_id: "65925"
+      covers: null
+      start: null
+      end: null
+    - character: "Desiree Armfeldt"
+      performer: "Barbara Lang"
+      person_id: "8283"
+      covers: null
+      start: null
+      end: null
+    - character: "Frid; Henrik Egerman"
+      performer: "Will Sharpe Marshall"
+      person_id: "110046"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne Egerman; Fredrika Armfeldt"
+      performer: "Sherry Mathis"
+      person_id: "99827"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -172,6 +208,18 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "assistant to the director"
       name: "Annette Brafman Meyers"
@@ -182,6 +230,14 @@ people:
       person_id: "43400"
     - department: "direction"
       role: "choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreographer"
       name: "Patricia Birch"
       person_id: "86926"
     - department: "design"
@@ -200,10 +256,29 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "Charles La France"
+      person_id: "16605"
   producers:
     - role: "producer (in association with)"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "second assistant stage manager"
       name: "David Wolf"
@@ -211,6 +286,15 @@ people:
     - role: "production stage manager"
       name: "George Martin"
       person_id: "39096"
+    - role: "Production Stage Manager"
+      name: "George Martin"
+      person_id: "39096"
+    - role: "First Assistant Stage Manager"
+      name: "John Grigas"
+      person_id: "57594"
+    - role: "Second Assistant Stage Manager"
+      name: "David Wolf"
+      person_id: "22431"
   orchestra: []
   replacements: []
 box_office:
@@ -422,18 +506,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -454,7 +533,7 @@ sources:
 
 # A Little Night Music
 
-*Original musical · opened 25 February 1973 at the Colonial Theatre, Boston*
+*Original musical · opened 25 February 1973 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -466,21 +545,18 @@ Since its original 1973 Broadway production, the musical has enjoyed professiona
 | Field | Value |
 | --- | --- |
 | Opened | 1973-02-25 |
-| Previewed from | — |
+| Previewed from | 1973-02-15 |
+| Previews | unknown |
 | Closed | 1974-08-03 |
 | Performances | 601 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Colonial Theatre | Boston | 1973-02-25 | 1974-08-03 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -509,12 +585,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne Egerman; Fredrika Armfeldt | Sherry Mathis | Understudy/Swing |
+| Count Carl-Magnus Malcolm; Fredrik Egerman | Len Gochman | Understudy/Swing |
+| Countess Charlotte Malcolm; Petra | Beth Fowler | Understudy/Swing |
+| Desiree Armfeldt | Barbara Lang | Understudy/Swing |
+| Frid; Henrik Egerman | Will Sharpe Marshall | Understudy/Swing |
+| Madame Armfeldt | Despo | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Jonathan Tunick |
+| Musical Director | Harold Hastings, Paul Gemignani |
 | lyricist | Stephen Sondheim |
 | musical director | Harold Hastings |
 | orchestrator | Jonathan Tunick |
@@ -523,6 +612,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Patricia Birch |
+| Director | Harold Prince |
 | assistant to the director | Annette Brafman Meyers |
 | choreographer | Patricia Birch |
 | director | Harold Prince |
@@ -531,6 +622,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Hair Design | Charles La France |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Boris Aronson |
 | costume designer | Florence Klotz |
 | hair designer | Charles La France |
 | lighting designer | Tharon Musser |
@@ -540,6 +635,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Jeffrey Ash |
+| Casting | Joanna Merlin |
+| Company Manager | Ralph Roseman |
+| General Manager | Howard Haines |
+| Press Assistant | Bill Evans |
+| Press Representative | Mary Bryant |
+| Producer | Harold Prince |
 | advertising | Jeff Ash |
 | casting | Joanna Merlin |
 | company manager | Ralph Roseman |
@@ -552,6 +654,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| First Assistant Stage Manager | John Grigas |
+| Production Stage Manager | George Martin |
+| Second Assistant Stage Manager | David Wolf |
 | production stage manager | George Martin |
 | second assistant stage manager | David Wolf |
 
@@ -563,6 +668,34 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Anne Egerman | Victoria Mallory |
+| Bertrand | Will Sharpe Marshall |
+| Book | Hugh Wheeler |
+| Count Carl-Magnus Malcolm | Laurence Guittard |
+| Countess Charlotte Malcolm | Patricia Elliott |
+| Desiree Armfeldt | Glynis Johns |
+| Fredrik Egerman | Len Cariou |
+| Fredrika Armfeldt | Judy Kahan |
+| Frid | George Lee Andrews |
+| Henrik Egerman | Mark Lambert |
+| Lyrics | Stephen Sondheim |
+| Madame Armfeldt | Hermione Gingold |
+| Malla | Despo |
+| Mr. Erlanson | Gene Varrone |
+| Mr. Lindquist | Benjamin Rayson |
+| Mrs. Anderssen | Barbara Lang |
+| Mrs. Nordstrom | Teri Ralston |
+| Mrs. Segstrom | Beth Fowler |
+| Music | Stephen Sondheim |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
+| Musician | Dick Sabol, Joy Franz, Sheila K Adams, Sherry Mathis, William Daniels |
+| Osa | Sherry Mathis |
+| Petra | D Jamin Bartlett |
+| Produced in association with | Ruth Mitchell |
+| Production Assistant | Harold Apter |
+| Production Supervisor | Ruth Mitchell |
+| Sound | Jack Mann |
+| Suggested by the film "Smiles of a Summer Night" | Ingmar Bergman |
 | assistant to miss klotz | David Toser |
 | assistant to miss musser | R S Winkler |
 | assistant to mr. aronson | John Jay Moore |
@@ -613,16 +746,13 @@ Madame Armfeldt offers advice to young Fredrika. The elderly woman reflects poig
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

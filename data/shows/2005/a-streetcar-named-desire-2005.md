@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-03-26"
   opening: "2005-04-26"
   closing: "2005-07-03"
 counts:
-  previews: null
+  previews: 33
   performances: 73
   intermissions: 1
 runtime_minutes: null
@@ -149,7 +149,86 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Blanche DuBois"
+      performer: "Natasha Richardson"
+      person_id: "83880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Doctor; Street Person"
+      performer: "John Carter"
+      person_id: "57094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Negro Woman"
+      performer: "Wanda Houston"
+      person_id: "109396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pablo Gonzales; Street Person"
+      performer: "Frank Pando"
+      person_id: "35835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nurse"
+      performer: "Barbara Sims"
+      person_id: "8388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Collector; Street Person"
+      performer: "Will Toale"
+      person_id: "110055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Mexican Woman; Street Person"
+      performer: "Teresa Yenque"
+      person_id: "103459"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Blanche DuBois; Stella Kowalski"
+      performer: "Angela Pierce"
+      person_id: "4981"
+      covers: null
+      start: null
+      end: null
+    - character: "Stanley Kowalski; Harold Mitchell"
+      performer: "Charles Borland"
+      person_id: "15992"
+      covers: null
+      start: null
+      end: null
+    - character: "Steve Hubbell; A Doctor"
+      performer: "Robert Emmet Lunney"
+      person_id: "94057"
+      covers: null
+      start: null
+      end: null
+    - character: "Eunice Hubbell; A Negro Woman; A Mexican Woman; A Nurse"
+      performer: "Starla Benford"
+      person_id: "100997"
+      covers: null
+      start: null
+      end: null
+    - character: "Pablo Gonzales; A Young Collector"
+      performer: "Alfredo Narciso"
+      person_id: "3094"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -169,6 +248,54 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Hall"
+      person_id: "27949"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Barbara Rubin"
+      person_id: "8372"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "lighting designer"
       name: "Donald Holder"
@@ -201,12 +328,65 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Ms. Richardson's Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Dustin O'Neill"
+      person_id: "25955"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ryan Rumery"
+      person_id: "97556"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
+      name: "Philip Cusack"
+      person_id: "89695"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
   orchestra: []
@@ -359,11 +539,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -402,7 +579,8 @@ A Streetcar Named Desire is one of Williams' most influential plays. It still ra
 | Field | Value |
 | --- | --- |
 | Opened | 2005-04-26 |
-| Previewed from | — |
+| Previewed from | 2005-03-26 |
+| Previews | 33 |
 | Closed | 2005-07-03 |
 | Performances | 73 |
 | Intermissions | 1 |
@@ -418,7 +596,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Doctor; Street Person | John Carter |
+| A Mexican Woman; Street Person | Teresa Yenque |
+| A Negro Woman | Wanda Houston |
+| A Nurse | Barbara Sims |
+| A Young Collector; Street Person | Will Toale |
 | Blanche Du Bois | Natasha Richardson |
+| Blanche DuBois | Natasha Richardson |
 | Eunice Hubbell | Kristine Nielsen |
 | Harold Mitchell | Charles Borland |
 | Harold Mitchell | Chris Bauer |
@@ -426,6 +610,7 @@ No pre-Broadway engagement recorded.
 | Negro Woman | Wanda Houston |
 | Nurse | Barbara Sims |
 | Pablo Gonzales | Frank Pando |
+| Pablo Gonzales; Street Person | Frank Pando |
 | Stanley Kowalski | John C Reilly |
 | Stella Kowalski | Amy Ryan |
 | Stella Kowalski | Angela Pierce |
@@ -440,7 +625,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blanche DuBois; Stella Kowalski | Angela Pierce | Understudy/Swing |
+| Eunice Hubbell; A Negro Woman; A Mexican Woman; A Nurse | Starla Benford | Understudy/Swing |
+| Pablo Gonzales; A Young Collector | Alfredo Narciso | Understudy/Swing |
+| Stanley Kowalski; Harold Mitchell | Charles Borland | Understudy/Swing |
+| Steve Hubbell; A Doctor | Robert Emmet Lunney | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -450,6 +645,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Barbara Rubin |
+| Director | Edward Hall |
+| Fight Director | Rick Sordelet |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | associate director | Barbara Rubin |
 | fight director | Rick Sordelet |
 | roundabout associate artistic director | Scott Ellis |
@@ -459,6 +666,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Dustin O'Neill, Jenny Sawyers |
+| Assistant Sound Designer | Christopher Cronin, Ryan Rumery |
+| Associate Costume Designer | Rachel Attridge |
+| Associate Lighting Designer | Hilary Manners |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Donald Holder |
+| Ms. Richardson's Hair Design | J Roy Helland |
+| Sound Design | John Gromada |
 | assistant scenic designer | Jenny Sawyers |
 | assistant sound designer | Ryan Rumery |
 | associate costume designer | Rachel Attridge |
@@ -472,6 +688,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Company Manager | Nancy Mulliner |
+| Associate General Manager/Company Manager | Nichole Larson |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jessica Johnson, Joe Perrotta, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | company manager | Nichole Larson |
 | press representative | Boneau  Bryan Brown |
 | producer | Roundabout Theatre Company |
@@ -481,6 +703,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jane Grey-Jones |
+| Stage Manager | Philip Cusack |
 | stage manager | Philip Cusack |
 
 ## Orchestra
@@ -491,6 +715,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Technical Supervisor | Elisa Kuhar |
+| Dialect Coach | Deborah Hecht |
+| Original Music | John Gromada |
+| Playwright | Tennessee Williams |
+| Presented by Arrangement with | The University of the South, Sewanee, Tennessee |
+| Production Photographer | Joan Marcus |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | Robert Brill |
+| Set Design Assistant | Erica Hemminger, Michael Byrnes |
 | dialect coach | Deborah Hecht |
 | playwright | Tennessee Williams |
 | presented by arrangement with | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -544,13 +777,9 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-09-26"
-  closing: null
+  closing: "1933-10-01"
 counts:
   previews: null
   performances: 10
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1933-09-26"
-      end: null
+      end: "1933-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Professor Koerner"
+      performer: "Charles Coburn"
+      person_id: "82667"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,11 +115,26 @@ people:
       role: "director (staging)"
       name: "J J Vincent"
       person_id: "49552"
+    - department: "direction"
+      role: "Staging"
+      name: "J J Vincent"
+      person_id: "49552"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Coburn"
+      person_id: "82667"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+  producers:
+    - role: "Producer"
+      name: "J J Vincent"
+      person_id: "49552"
   crew: []
   orchestra: []
   replacements: []
@@ -148,7 +170,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -191,12 +212,13 @@ The company was founded by Dennis Hedlund who currently serves as its chairman. 
 | --- | --- |
 | Opened | 1933-09-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-10-01 |
 | Performances | 10 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -214,6 +236,7 @@ No pre-Broadway engagement recorded.
 | Olga | Charlotte Reynolds |
 | Professor Brunner | Bennett Southard |
 | Professor Koerner | Charles Coburn |
+| Professor Koerner | Charles Coburn |
 | Schmid | Hans Hansen |
 | Von Zuder | Lester Alden |
 
@@ -223,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -231,17 +258,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Coburn, J J Vincent |
 | director (staging) | J J Vincent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | J J Vincent |
 
 ## Stage Crew
 
@@ -255,6 +286,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Adolf Philipp |
 | playwright | Adolf Philipp |
 
 ## Box Office
@@ -275,7 +307,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

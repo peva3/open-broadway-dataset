@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-05-07"
   opening: "1996-05-30"
   closing: "1996-06-23"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1996-05-30"
       end: "1996-06-23"
@@ -128,7 +128,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cléante"
+      performer: "Richard Bekins"
+      person_id: "92511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valère"
+      performer: "T Scott Cunningham"
+      person_id: "102840"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dorine; Elmire"
+      performer: "Susie Duff"
+      person_id: "102265"
+      covers: null
+      start: null
+      end: null
+    - character: "Mariane"
+      performer: "Jeanne Hime"
+      person_id: "53985"
+      covers: null
+      start: null
+      end: null
+    - character: "Orgon; Visitor"
+      performer: "Tom Ligon"
+      person_id: "105489"
+      covers: null
+      start: null
+      end: null
+    - character: "Mme. Pernelle; Ms. De Salle"
+      performer: "Angela Pietropinto"
+      person_id: "4982"
+      covers: null
+      start: null
+      end: null
+    - character: "Damis; Valère"
+      performer: "Peter Rini"
+      person_id: "89402"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,6 +180,18 @@ people:
       role: "director"
       name: "David Saint"
       person_id: "22246"
+    - department: "direction"
+      role: "Director"
+      name: "David Saint"
+      person_id: "22246"
+    - department: "direction"
+      role: "Circle in the Square Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Circle in the Square Artistic Director"
+      name: "Josephine Abady"
+      person_id: "60127"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -160,12 +216,56 @@ people:
       role: "sound designer"
       name: "John Kilgore"
       person_id: "57885"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Kilgore"
+      person_id: "57885"
+    - department: "design"
+      role: "Hair Design"
+      name: "Claus Lulla"
+      person_id: "18886"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Claus Lulla"
+      person_id: "18886"
+    - department: "design"
+      role: "Ms. Conolly's Wig Designed"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Christopher Reay"
+      person_id: "pbp-christopherreay"
+  producers:
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+    - role: "Circle in the Square Consulting Producer"
+      name: "Paul Libin"
+      person_id: "87782"
   crew:
     - role: "production stage manager"
       name: "Frank Marino"
       person_id: "35723"
     - role: "stage manager"
+      name: "Robert Bennet"
+      person_id: "93758"
+    - role: "Production Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Stage Manager"
       name: "Robert Bennet"
       person_id: "93758"
   orchestra: []
@@ -199,12 +299,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -223,19 +321,20 @@ sources:
 
 # Tartuffe: Born Again
 
-*Revival play · opened 30 May 1996 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 30 May 1996 at the Circle in the Square Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1996-05-30 |
-| Previewed from | — |
+| Previewed from | 1996-05-07 |
+| Previews | unknown |
 | Closed | 1996-06-23 |
 | Performances | 29 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -246,6 +345,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cléante | Richard Bekins |
 | Damis | Kevin Dewey |
 | Dorine | Alison Fraser |
 | Elmire | Haviland Morris |
@@ -259,13 +359,24 @@ No pre-Broadway engagement recorded.
 | Tartuffe | John Glover |
 | Unnamed role | T Scott Cunningham |
 | Unnamed role | Richard Bekins |
+| Valère | T Scott Cunningham |
 | Visitor | Peter Rini |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Damis; Valère | Peter Rini | Understudy/Swing |
+| Dorine; Elmire | Susie Duff | Understudy/Swing |
+| Mariane | Jeanne Hime | Understudy/Swing |
+| Mme. Pernelle; Ms. De Salle | Angela Pietropinto | Understudy/Swing |
+| Orgon; Visitor | Tom Ligon | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -275,12 +386,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Artistic Director | Josephine Abady, Theodore Mann |
+| Director | David Saint |
 | director | David Saint |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Christopher Reay |
+| Costume Design | Jess Goldstein |
+| Hair Design | Claus Lulla |
+| Lighting Design | Jeff Davis |
+| Make-Up Design | Claus Lulla |
+| Ms. Conolly's Wig Designed | Paul Huntley |
+| Scenic Design | Allen Moyer |
+| Sound Design | John Kilgore |
 | costume designer | Jess Goldstein |
 | lighting designer | "ii" Jeff Davis |
 | make-up designer | Claus Lulla |
@@ -292,6 +413,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Rosalie Joseph |
+| Circle in the Square Company Manager | Don Roe |
+| Circle in the Square Consulting Producer | Paul Libin |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Irene Gandy, Roger Bean |
+| Producer | Circle in the Square |
 | advertising | Russek Advertising |
 | casting | Rosalie Joseph |
 | company manager | Don Roe |
@@ -301,6 +429,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Marino |
+| Stage Manager | Robert Bennet |
 | production stage manager | Frank Marino |
 | stage manager | Robert Bennet |
 
@@ -312,6 +442,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Freyda Thomas |
+| Dialect Coach | KC Ligon |
+| Photographer | Gerry Goodstein |
+| Production Supervisor | Frank Marino |
+| Video Design | Ben Rubin |
+| Writer | Molière |
 | dialect coach | KC Ligon |
 | playwright | Molière |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -334,8 +470,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -343,7 +478,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

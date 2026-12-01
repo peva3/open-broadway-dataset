@@ -14,13 +14,13 @@ dates:
   opening: "2014-03-23"
   closing: "2016-09-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 1024
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "2014-03-23"
       end: "2016-09-04"
@@ -304,7 +304,451 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "John Owen-Jones"
+      person_id: "pbp-johnowenjones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alfie Boe"
+      person_id: "pbp-alfieboe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hayden Tee"
+      person_id: "pbp-haydentee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Earl Carpenter"
+      person_id: "pbp-earlcarpenter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Monley"
+      person_id: "808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alison Luff"
+      person_id: "3599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Montego Glover"
+      person_id: "81746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erika Henningsen"
+      person_id: "31356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Éponine"
+      performer: "Nikki M James"
+      person_id: "84847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brennyn Lark"
+      person_id: "pbp-brennynlark"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brittney Johnson"
+      person_id: "13033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erin Elizabeth Clemons"
+      person_id: "pbp-erinelizabethclemons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris McCarrell"
+      person_id: "17735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Rosell"
+      person_id: "pbp-mattrosell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex Finke"
+      person_id: "2483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thénardier"
+      performer: "Cliff Saunders"
+      person_id: "19046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Rossmer"
+      person_id: "22217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gavin Lee"
+      person_id: "37811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Thénardier"
+      performer: "Keala Settle"
+      person_id: "62928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel Izen"
+      person_id: "pbp-rachelizen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christianne Tisdale"
+      person_id: "17846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Uhre"
+      person_id: "pbp-markuhre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wallace Smith"
+      person_id: "108853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Forbach"
+      person_id: "53120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Julie Benko"
+      person_id: "61141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Erin Elizabeth Clemons"
+      person_id: "pbp-erinelizabethclemons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gavroche; Petit Gervais"
+      performer: "Joshua Colley"
+      person_id: "60347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt McMahan"
+      person_id: "pbp-mattmcmahan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable; Factory Foreman; Courfeyrac"
+      performer: "Nathaniel Hackmann"
+      person_id: "83966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mia Sinclair Jenness"
+      person_id: "78385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper; Babet"
+      performer: "Andrew Kober"
+      person_id: "4740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gavroche; Petit Gervais"
+      performer: "Gaten Matarazzo"
+      person_id: "37805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fauchelevent; Joly; Laborer"
+      performer: "Chris McCarrell"
+      person_id: "17735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmer; Claquesous"
+      performer: "Dennis Moench"
+      person_id: "23056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop of Digne; Combeferre"
+      performer: "Adam Monley"
+      person_id: "808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Cosette; Young Éponine"
+      performer: "Angeli Negron"
+      person_id: "5000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Melissa O’Neil"
+      person_id: "78111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bamatabois; Grantaire; Major Domo"
+      performer: "John Rapson"
+      person_id: "58406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lesgles"
+      performer: "Terance Cedric Reddick"
+      person_id: "pbp-terancecedricreddick"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable; Montparnasse"
+      performer: "Arbender J Robinson"
+      person_id: "6434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Cosette; Young Éponine"
+      performer: "Mckayla Twiggs"
+      person_id: "77926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Champmathieu; Brujon; Loud Hailer"
+      performer: "Aaron Walpole"
+      person_id: "509"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Cathryn Basile"
+      person_id: "15504"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "John Brink"
+      person_id: "56968"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bamatabois; Grantaire"
+      performer: "Ben Gunderson"
+      person_id: "9197"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bamatabois"
+      performer: "Weston Wells Olson"
+      person_id: "109776"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Factory Girl"
+      performer: "Rachel Rincione"
+      person_id: "90868"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean; Javert"
+      performer: "Nathaniel Hackmann"
+      person_id: "83966"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Aaron Walpole"
+      person_id: "509"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert; Grantaire"
+      performer: "Adam Monley"
+      person_id: "808"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette"
+      performer: "Julie Benko"
+      person_id: "61141"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette"
+      performer: "Heidi Giberson"
+      person_id: "44927"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette"
+      performer: "Melissa Mitchell"
+      person_id: "78108"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Betsy Morgan"
+      person_id: "10399"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine; Éponine"
+      performer: "Melissa O’Neil"
+      person_id: "78111"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier; Grantaire"
+      performer: "Dennis Moench"
+      person_id: "23056"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier; Bishop of Digne"
+      performer: "John Rapson"
+      person_id: "58406"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Emily Cramer"
+      person_id: "30682"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Christianne Tisdale"
+      person_id: "17846"
+      covers: null
+      start: null
+      end: null
+    - character: "Éponine"
+      performer: "Erin Elizabeth Clemons"
+      person_id: "pbp-erinelizabethclemons"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Chris McCarrell"
+      person_id: "17735"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Arbender J Robinson"
+      person_id: "6434"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "Jason Forbach"
+      person_id: "53120"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "Max Quinlan"
+      person_id: "77384"
+      covers: null
+      start: null
+      end: null
+    - character: "Bishop of Digne; Factory Foreman"
+      performer: "Terance Cedric Reddick"
+      person_id: "pbp-terancecedricreddick"
+      covers: null
+      start: null
+      end: null
+    - character: "Factory Foreman; Bamatabois"
+      performer: "Andrew Kober"
+      person_id: "4740"
+      covers: null
+      start: null
+      end: null
+    - character: "Factory Girl"
+      performer: "Natalie Charle Ellis"
+      person_id: "83793"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -328,6 +772,66 @@ people:
       role: "additional orchestrations"
       name: "Stephen Metcalfe"
       person_id: "101347"
+    - department: "music"
+      role: "Musical Director"
+      name: "James Lowe"
+      person_id: "51825"
+    - department: "music"
+      role: "Conductor"
+      name: "James Lowe"
+      person_id: "51825"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mark Mitchell"
+      person_id: "74734"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
+    - department: "music"
+      role: "Conductor"
+      name: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
+    - department: "music"
+      role: "Conductor"
+      name: "Mark Mitchell"
+      person_id: "74734"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Eric Ebbenga"
+      person_id: "pbp-ericebbenga"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Brian Hertz"
+      person_id: "pbp-brianhertz"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Will Curry"
+      person_id: "pbp-willcurry"
+    - department: "music"
+      role: "Original Orchestrations"
+      name: "John Cameron"
+      person_id: "57064"
+    - department: "music"
+      role: "New Orchestrations"
+      name: "Christopher Jahnke"
+      person_id: "18099"
+    - department: "music"
+      role: "New Orchestrations"
+      name: "Stephen Metcalfe"
+      person_id: "101347"
+    - department: "music"
+      role: "New Orchestrations"
+      name: "Stephen Brooker"
+      person_id: "101213"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Stephen Brooker"
+      person_id: "101213"
     - department: "direction"
       role: "musical staging"
       name: "Geoffrey Garratt"
@@ -336,6 +840,34 @@ people:
       role: "director"
       name: "James Powell"
       person_id: "52031"
+    - department: "direction"
+      role: "Director"
+      name: "Laurence Connor"
+      person_id: "65111"
+    - department: "direction"
+      role: "Director"
+      name: "James Powell"
+      person_id: "52031"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Michael Ashcroft"
+      person_id: "pbp-michaelashcroft"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Geoffrey Garratt"
+      person_id: "38195"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Anthony Lyn"
+      person_id: "6203"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Joe Bostick"
+      person_id: "56244"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Max Quinlan"
+      person_id: "77384"
     - department: "design"
       role: "costume designer"
       name: "Andreane Neofitou"
@@ -364,6 +896,62 @@ people:
       role: "scenic designer (set inspired by his paintings)"
       name: "Victor Hugo"
       person_id: "107179"
+    - department: "design"
+      role: "Costume Design"
+      name: "Andreane Neofitou"
+      person_id: "4607"
+    - department: "design"
+      role: "Costume Design"
+      name: "Christine Rowland"
+      person_id: "17971"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Projections Realization"
+      name: "59 Studio"
+      person_id: "pbp-59studio"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Helen Toth"
+      person_id: "pbp-helentoth"
+    - department: "design"
+      role: "UK Associate Costume Designer"
+      name: "Roxanne Armstrong"
+      person_id: "pbp-roxannearmstrong"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Adam Fisher"
+      person_id: "pbp-adamfisher"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Susan Corrado"
+      person_id: "pbp-susancorrado"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Travis Chinick"
+      person_id: "pbp-travischinick"
   producers:
     - role: "producer"
       name: "Cameron Mackintosh"
@@ -371,9 +959,345 @@ people:
     - role: "executive producer"
       name: "Seth Sklar Heyn"
       person_id: "99351"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Cameron Mackintosh"
+      person_id: "14047"
+    - role: "Executive Producer"
+      name: "Nicholas Allott"
+      person_id: "pbp-nicholasallott"
+    - role: "Executive Producer"
+      name: "Seth Sklar Heyn"
+      person_id: "99351"
+  crew:
+    - role: "Production Manager"
+      name: "Kevin Broomell"
+      person_id: "pbp-kevinbroomell"
+    - role: "Associate Production Manager"
+      name: "Ana Rose Greene"
+      person_id: "pbp-anarosegreene"
+    - role: "Production Stage Manager"
+      name: "Trinity Wheeler"
+      person_id: "pbp-trinitywheeler"
+    - role: "Stage Manager"
+      name: "Mary Kathryn Flynt"
+      person_id: "75948"
+    - role: "Assistant Stage Manager"
+      name: "Davin De Santis"
+      person_id: "pbp-davindesantis"
+    - role: "Production Stage Manager"
+      name: "Davin De Santis"
+      person_id: "pbp-davindesantis"
+    - role: "Stage Manager"
+      name: "Davin De Santis"
+      person_id: "pbp-davindesantis"
+    - role: "Stage Manager"
+      name: "Michelle Heller"
+      person_id: "pbp-michelleheller"
+    - role: "Assistant Stage Manager"
+      name: "Michelle Heller"
+      person_id: "pbp-michelleheller"
+    - role: "Assistant Stage Manager"
+      name: "Libby Unsworth"
+      person_id: "pbp-libbyunsworth"
+    - role: "Assistant Stage Manager"
+      name: "Trey Johnson"
+      person_id: "106156"
+    - role: "Assistant Stage Manager"
+      name: "Anne McPherson"
+      person_id: "pbp-annemcpherson"
+    - role: "Assistant Stage Manager"
+      name: "Jason J Carroll"
+      person_id: "53138"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Mark Mitchell"
+      person_id: "74734"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Chris Komer"
+      person_id: "17728"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Creswell"
+      person_id: "21644"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jeffrey Carney"
+      person_id: "54281"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "Cello"
+      performer: "Laura Bontrager"
+      person_id: "64859"
+      chair: null
+    - instrument: "Cello"
+      performer: "Summer Boggess"
+      person_id: "101984"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Patrick Pridemore"
+      person_id: "87247"
+      chair: null
+    - instrument: "Percussion/Drums"
+      performer: "Wilson Torres"
+      person_id: "111900"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Keith Bonner"
+      person_id: "pbp-keithbonner"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Lynne Cohen"
+      person_id: "70493"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Pavel Vinnitsky"
+      person_id: "pbp-pavelvinnitsky"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Daniel Urness"
+      person_id: "21083"
+      chair: null
+    - instrument: "Viola"
+      performer: "Will Curry"
+      person_id: "pbp-willcurry"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Stuart Andrews"
+      person_id: "101804"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Eric Ebbenga"
+      person_id: "pbp-ericebbenga"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Brian Hertz"
+      person_id: "pbp-brianhertz"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maria Kistner Conti"
+      person_id: "pbp-mariakistnerconti"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Blinn"
+      person_id: "21553"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Lawrence DiBello"
+      person_id: "65282"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Eric Reed"
+      person_id: "pbp-ericreed"
+      chair: null
+    - instrument: "Viola"
+      performer: "Carla Fabiani"
+      person_id: "pbp-carlafabiani"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rieko Kawabata"
+      person_id: "pbp-riekokawabata"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Richard Barth"
+      person_id: "pbp-richardbarth"
+      character: "Babet; Innkeeper; Combeferre; Ensemble; Jean Prouvaire; Fauchelevent; Joly; Laborer; Swing; Factory Foreman; Grantaire"
+    - role: "Replacement Performer"
+      name: "Joseph Spieldenner"
+      person_id: "pbp-josephspieldenner"
+      character: "Bamatabois; Grantaire; Major Domo; Bishop of Digne; Javert; Thénardier"
+    - role: "Replacement Performer"
+      name: "Andrew Love"
+      person_id: "pbp-andrewlove"
+      character: "Bishop of Digne; Combeferre; Swing; Bishop of Digne; Javert"
+    - role: "Replacement Performer"
+      name: "John Rapson"
+      person_id: "58406"
+      character: "Bishop of Digne; Javert"
+    - role: "Replacement Performer"
+      name: "John Michael Finley"
+      person_id: "pbp-johnmichaelfinley"
+      character: "Brujon; Champmathieu; Loud Hailer; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Eric Van Tielen"
+      person_id: "31278"
+      character: "Claquesous; Farmer"
+    - role: "Replacement Performer"
+      name: "Tyler Murree"
+      person_id: "pbp-tylermurree"
+      character: "Claquesous; Farmer; Bamatabois; Grantaire; Thénardier"
+    - role: "Replacement Performer"
+      name: "Joshua Morgan"
+      person_id: "60365"
+      character: "Claquesous; Farmer; Joly; Bamatabois; Grantaire; Thénardier"
+    - role: "Replacement Performer"
+      name: "Ben Gunderson"
+      person_id: "9197"
+      character: "Claquesous; Fauchelevent; Laborer"
+    - role: "Replacement Performer"
+      name: "Bruce Landry"
+      person_id: "pbp-brucelandry"
+      character: "Claquesous; Fauchelevent; Laborer"
+    - role: "Replacement Performer"
+      name: "Julian R. Decker"
+      person_id: "pbp-julianrdecker"
+      character: "Claquesous; Fauchelevent; Laborer; Joly"
+    - role: "Replacement Performer"
+      name: "Kyle Jean-Baptiste"
+      person_id: "pbp-kylejeanbaptiste"
+      character: "Constable; Courfeyrac; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Will Ray"
+      person_id: "pbp-willray"
+      character: "Constable; Courfeyrac; Jean Valjean"
+    - role: "Replacement Performer"
+      name: "Weston Wells Olson"
+      person_id: "109776"
+      character: "Enjolras; Factory Foreman"
+    - role: "Replacement Performer"
+      name: "Christianne Tisdale"
+      person_id: "17846"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Desi Oakley"
+      person_id: "23164"
+      character: "Ensemble; Fantine"
+    - role: "Replacement Performer"
+      name: "Brittney Johnson"
+      person_id: "13033"
+      character: "Ensemble; Fantine; Éponine"
+    - role: "Replacement Performer"
+      name: "Hannah Shankman"
+      person_id: "43076"
+      character: "Ensemble; Fantine; Éponine"
+    - role: "Replacement Performer"
+      name: "Brooklyn Shuck"
+      person_id: "13082"
+      character: "Ensemble; Little Cosette; Little Eponine"
+    - role: "Replacement Performer"
+      name: "Danielle Gordon"
+      person_id: "pbp-daniellegordon"
+      character: "Ensemble; Little Cosette; Young Éponine"
+    - role: "Replacement Performer"
+      name: "Eleanor Koski"
+      person_id: "pbp-eleanorkoski"
+      character: "Ensemble; Little Cosette; Young Éponine"
+    - role: "Replacement Performer"
+      name: "Ashley Dawn Mortensen"
+      person_id: "pbp-ashleydawnmortensen"
+      character: "Ensemble; Old Woman; Innkeeper's Wife; Swing"
+    - role: "Replacement Performer"
+      name: "Natalie Charle Ellis"
+      person_id: "83793"
+      character: "Ensemble; Wigmaker"
+    - role: "Replacement Performer"
+      name: "Emily Harvey"
+      person_id: "pbp-emilyharvey"
+      character: "Ensemble; Wigmaker"
+    - role: "Replacement Performer"
+      name: "Lucia Giannetta"
+      person_id: "69757"
+      character: "Ensemble; Wigmaker; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Siri Howard"
+      person_id: "100357"
+      character: "Ensemble; Wigmaker; Swing; Factory Girl; Fantine; Cosette"
+    - role: "Replacement Performer"
+      name: "Briana Carlson Goodman"
+      person_id: "12976"
+      character: "Ensemble; Éponine"
+    - role: "Replacement Performer"
+      name: "EJ Zimmerman"
+      person_id: "pbp-ejzimmerman"
+      character: "Ensemble; Éponine"
+    - role: "Replacement Performer"
+      name: "Jason Forbach"
+      person_id: "53120"
+      character: "Factory Foreman"
+    - role: "Replacement Performer"
+      name: "Andrew Kober"
+      person_id: "4740"
+      character: "Factory Foreman; Bishop of Digne"
+    - role: "Replacement Performer"
+      name: "Megan Osterhaus"
+      person_id: "77969"
+      character: "Factory Girl; Fantine"
+    - role: "Replacement Performer"
+      name: "Melissa Mitchell"
+      person_id: "78108"
+      character: "Fantine"
+    - role: "Replacement Performer"
+      name: "Alan Shaw"
+      person_id: "pbp-alanshaw"
+      character: "Fauchelevent; Joly; Laborer; Swing; Bamatabois"
+    - role: "Replacement Performer"
+      name: "Athan Sporek"
+      person_id: "7531"
+      character: "Gavroche; Petit Gervais"
+    - role: "Replacement Performer"
+      name: "Marcus D'Angelo"
+      person_id: "pbp-marcusdangelo"
+      character: "Gavroche; Petit Gervais"
+    - role: "Replacement Performer"
+      name: "Sam Chuck"
+      person_id: "pbp-samchuck"
+      character: "Gavroche; Petit Gervais"
+    - role: "Replacement Performer"
+      name: "Sean Reda"
+      person_id: "pbp-seanreda"
+      character: "Gavroche; Petit Gervais"
+    - role: "Replacement Performer"
+      name: "Rachel Rincione"
+      person_id: "90868"
+      character: "Innkeeper's Wife"
+    - role: "Replacement Performer"
+      name: "Matt Rosell"
+      person_id: "pbp-mattrosell"
+      character: "Jean Prouvaire; Marius"
+    - role: "Replacement Performer"
+      name: "Matt McMahan"
+      person_id: "pbp-mattmcmahan"
+      character: "Lesgles; Babet; Innkeeper; Swing"
+    - role: "Replacement Performer"
+      name: "Mia Sinclair Jenness"
+      person_id: "78385"
+      character: "Little Cosette; Young Éponine"
+    - role: "Replacement Performer"
+      name: "Fabi Aguirre"
+      person_id: "pbp-fabiaguirre"
+      character: "Little Cosette; Young Éponine"
+    - role: "Replacement Performer"
+      name: "Lilyana Cornell"
+      person_id: "pbp-lilyanacornell"
+      character: "Little Cosette; Young Éponine; Ensemble; Little Cosette; Young Éponine"
+    - role: "Replacement Performer"
+      name: "Beth Kirkpatrick"
+      person_id: "pbp-bethkirkpatrick"
+      character: "Old Woman; Ensemble; Innkeeper's Wife; Madame Thénardier"
+    - role: "Replacement Performer"
+      name: "Julie Benko"
+      person_id: "61141"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Max Quinlan"
+      person_id: "77384"
+      character: "Swing; Grantaire"
+    - role: "Replacement Performer"
+      name: "Cathryn Basile"
+      person_id: "15504"
+      character: "Wigmaker; Cosette; Factory Girl; Éponine"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-03-02"
@@ -1107,12 +2031,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1138,7 +2058,7 @@ sources:
 
 # Les Miserables
 
-*Revival musical · opened 23 March 2014 at the Imperial Theatre (Broadway), New York*
+*Revival musical · opened 23 March 2014 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -1151,11 +2071,12 @@ The musical was conceived in the late 1970s by French librettist Alain Boublil, 
 | --- | --- |
 | Opened | 2014-03-23 |
 | Previewed from | 2014-03-01 |
+| Previews | 22 |
 | Closed | 2016-09-04 |
-| Performances | unknown |
+| Performances | 1,024 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1166,35 +2087,53 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bamatabois; Grantaire; Major Domo | John Rapson |
+| Bishop of Digne; Combeferre | Adam Monley |
 | Champmathieu | Aaron Walpole |
+| Champmathieu; Brujon; Loud Hailer | Aaron Walpole |
+| Constable; Factory Foreman; Courfeyrac | Nathaniel Hackmann |
+| Constable; Montparnasse | Arbender J Robinson |
 | Cosette | Alex Finke |
 | Cosette | Samantha Hill |
 | Courfeyrac | Nathaniel Hackmann |
 | Enjolras | Kyle Scatliffe |
 | Ensemble | Erin Clemons |
 | Ensemble | Heidi Giberson |
+| Ensemble | Julie Benko |
 | Ensemble | Melissa Mitchell |
 | Ensemble | Melissa O'Neil |
+| Ensemble | Melissa O’Neil |
+| Ensemble | Mia Sinclair Jenness |
+| Ensemble | Erin Elizabeth Clemons |
 | Eponine | Nikki M James |
 | Factory Girl | Betsy Morgan |
 | Fantine | Caissie Levy |
 | Fantine | Montego Glover |
 | Farmer | Dennis Moench |
+| Farmer; Claquesous | Dennis Moench |
 | Fauchelevent | Chris McCarrell |
+| Fauchelevent; Joly; Laborer | Chris McCarrell |
 | Feuilly | Jason Forbach |
 | Gavroche | Gaten Matarazzo |
 | Gavroche | Joshua Colley |
+| Gavroche; Petit Gervais | Gaten Matarazzo |
+| Gavroche; Petit Gervais | Joshua Colley |
 | Grantaire | John Rapson |
 | Innkeeper | Andrew Kober |
 | Innkeeper's Wife | Christianne Tisdale |
+| Innkeeper; Babet | Andrew Kober |
 | Javert | Will Swenson |
 | Jean Prouvaire | Max Quinlan |
 | Jean Valjean | Ramin Karimloo |
 | Lesgles | Terance Reddick |
+| Lesgles | Terance Cedric Reddick |
 | Little Cosette | Angeli Negron |
 | Little Cosette | Mckayla Twiggs |
 | Little Cosette | Mia Sinclair Jenness |
+| Little Cosette; Young Éponine | Angeli Negron |
+| Little Cosette; Young Éponine | Mckayla Twiggs |
 | Madame ThÃ©nardier | Keala Settle |
+| Madame Thénardier | Keala Settle |
 | Marius | Andy Mientus |
 | Montparnasse | Arbender J Robinson |
 | Old Woman | Emily Cramer |
@@ -1204,18 +2143,127 @@ No pre-Broadway engagement recorded.
 | Performer | Rachel Rincione |
 | Performer | Ben Gunderson |
 | ThÃ©nardier | Cliff Saunders |
+| Thénardier | Cliff Saunders |
+| Unnamed role | Wallace Smith |
+| Unnamed role | Brittney Johnson |
+| Unnamed role | Chris McCarrell |
+| Unnamed role | Christianne Tisdale |
+| Unnamed role | David Rossmer |
+| Unnamed role | Alex Finke |
+| Unnamed role | Erika Henningsen |
+| Unnamed role | Alison Luff |
+| Unnamed role | Gavin Lee |
+| Unnamed role | Jason Forbach |
+| Unnamed role | Adam Monley |
+| Unnamed role | Montego Glover |
+| Unnamed role | Alfie Boe |
+| Unnamed role | Brennyn Lark |
+| Unnamed role | Earl Carpenter |
+| Unnamed role | Erin Elizabeth Clemons |
+| Unnamed role | Hayden Tee |
+| Unnamed role | John Owen-Jones |
+| Unnamed role | Mark Uhre |
+| Unnamed role | Matt McMahan |
+| Unnamed role | Matt Rosell |
+| Unnamed role | Rachel Izen |
 | Wigmaker | Natalie Charle Ellis |
+| Éponine | Nikki M James |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bishop of Digne; Factory Foreman | Terance Cedric Reddick | Understudy/Swing |
+| Cosette | Heidi Giberson | Understudy/Swing |
+| Cosette | Julie Benko | Understudy/Swing |
+| Cosette | Melissa Mitchell | Understudy/Swing |
+| Enjolras | Jason Forbach | Understudy/Swing |
+| Enjolras | Max Quinlan | Understudy/Swing |
+| Factory Foreman; Bamatabois | Andrew Kober | Understudy/Swing |
+| Factory Girl | Natalie Charle Ellis | Understudy/Swing |
+| Fantine | Betsy Morgan | Understudy/Swing |
+| Fantine; Éponine | Melissa O’Neil | Understudy/Swing |
+| Javert; Grantaire | Adam Monley | Understudy/Swing |
+| Jean Valjean | Aaron Walpole | Understudy/Swing |
+| Jean Valjean; Javert | Nathaniel Hackmann | Understudy/Swing |
+| Madame Thénardier | Christianne Tisdale | Understudy/Swing |
+| Madame Thénardier | Emily Cramer | Understudy/Swing |
+| Marius | Chris McCarrell | Understudy/Swing |
+| Marius | Arbender J Robinson | Understudy/Swing |
+| Swing | Cathryn Basile | Understudy/Swing |
+| Swing | John Brink | Understudy/Swing |
+| Swing; Bamatabois | Weston Wells Olson | Understudy/Swing |
+| Swing; Bamatabois; Grantaire | Ben Gunderson | Understudy/Swing |
+| Swing; Factory Girl | Rachel Rincione | Understudy/Swing |
+| Thénardier; Bishop of Digne | John Rapson | Understudy/Swing |
+| Thénardier; Grantaire | Dennis Moench | Understudy/Swing |
+| Éponine | Erin Elizabeth Clemons | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Babet; Innkeeper; Combeferre; Ensemble; Jean Prouvaire; Fauchelevent; Joly; Laborer; Swing; Factory Foreman; Grantaire | Richard Barth | Replacement Performer |
+| Bamatabois; Grantaire; Major Domo; Bishop of Digne; Javert; Thénardier | Joseph Spieldenner | Replacement Performer |
+| Bishop of Digne; Combeferre; Swing; Bishop of Digne; Javert | Andrew Love | Replacement Performer |
+| Bishop of Digne; Javert | John Rapson | Replacement Performer |
+| Brujon; Champmathieu; Loud Hailer; Jean Valjean | John Michael Finley | Replacement Performer |
+| Claquesous; Farmer | Eric Van Tielen | Replacement Performer |
+| Claquesous; Farmer; Bamatabois; Grantaire; Thénardier | Tyler Murree | Replacement Performer |
+| Claquesous; Farmer; Joly; Bamatabois; Grantaire; Thénardier | Joshua Morgan | Replacement Performer |
+| Claquesous; Fauchelevent; Laborer | Ben Gunderson | Replacement Performer |
+| Claquesous; Fauchelevent; Laborer | Bruce Landry | Replacement Performer |
+| Claquesous; Fauchelevent; Laborer; Joly | Julian R. Decker | Replacement Performer |
+| Constable; Courfeyrac; Jean Valjean | Kyle Jean-Baptiste | Replacement Performer |
+| Constable; Courfeyrac; Jean Valjean | Will Ray | Replacement Performer |
+| Enjolras; Factory Foreman | Weston Wells Olson | Replacement Performer |
+| Ensemble | Christianne Tisdale | Replacement Performer |
+| Ensemble; Fantine | Desi Oakley | Replacement Performer |
+| Ensemble; Fantine; Éponine | Brittney Johnson | Replacement Performer |
+| Ensemble; Fantine; Éponine | Hannah Shankman | Replacement Performer |
+| Ensemble; Little Cosette; Little Eponine | Brooklyn Shuck | Replacement Performer |
+| Ensemble; Little Cosette; Young Éponine | Danielle Gordon | Replacement Performer |
+| Ensemble; Little Cosette; Young Éponine | Eleanor Koski | Replacement Performer |
+| Ensemble; Old Woman; Innkeeper's Wife; Swing | Ashley Dawn Mortensen | Replacement Performer |
+| Ensemble; Wigmaker | Natalie Charle Ellis | Replacement Performer |
+| Ensemble; Wigmaker | Emily Harvey | Replacement Performer |
+| Ensemble; Wigmaker; Madame Thénardier | Lucia Giannetta | Replacement Performer |
+| Ensemble; Wigmaker; Swing; Factory Girl; Fantine; Cosette | Siri Howard | Replacement Performer |
+| Ensemble; Éponine | Briana Carlson Goodman | Replacement Performer |
+| Ensemble; Éponine | EJ Zimmerman | Replacement Performer |
+| Factory Foreman | Jason Forbach | Replacement Performer |
+| Factory Foreman; Bishop of Digne | Andrew Kober | Replacement Performer |
+| Factory Girl; Fantine | Megan Osterhaus | Replacement Performer |
+| Fantine | Melissa Mitchell | Replacement Performer |
+| Fauchelevent; Joly; Laborer; Swing; Bamatabois | Alan Shaw | Replacement Performer |
+| Gavroche; Petit Gervais | Athan Sporek | Replacement Performer |
+| Gavroche; Petit Gervais | Marcus D'Angelo | Replacement Performer |
+| Gavroche; Petit Gervais | Sam Chuck | Replacement Performer |
+| Gavroche; Petit Gervais | Sean Reda | Replacement Performer |
+| Innkeeper's Wife | Rachel Rincione | Replacement Performer |
+| Jean Prouvaire; Marius | Matt Rosell | Replacement Performer |
+| Lesgles; Babet; Innkeeper; Swing | Matt McMahan | Replacement Performer |
+| Little Cosette; Young Éponine | Mia Sinclair Jenness | Replacement Performer |
+| Little Cosette; Young Éponine | Fabi Aguirre | Replacement Performer |
+| Little Cosette; Young Éponine; Ensemble; Little Cosette; Young Éponine | Lilyana Cornell | Replacement Performer |
+| Old Woman; Ensemble; Innkeeper's Wife; Madame Thénardier | Beth Kirkpatrick | Replacement Performer |
+| Swing | Julie Benko | Replacement Performer |
+| Swing; Grantaire | Max Quinlan | Replacement Performer |
+| Wigmaker; Cosette; Factory Girl; Éponine | Cathryn Basile | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Brian Hertz, Danny Percefull, Will Curry |
+| Associate Conductor | Danny Percefull, Eric Ebbenga, Mark Mitchell |
+| Conductor | Danny Percefull, James Lowe, Mark Mitchell |
+| Musical Director | James Lowe |
+| Musical Supervisor | Stephen Brooker |
+| New Orchestrations | Christopher Jahnke, Stephen Brooker, Stephen Metcalfe |
+| Original Orchestrations | John Cameron |
 | additional orchestrations | Stephen Metcalfe |
 | composer | Claude Michel Schonberg |
 | lyricist | Herbert Kretzmer |
@@ -1226,6 +2274,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Anthony Lyn |
+| Director | James Powell, Laurence Connor |
+| Fight Director | Joe Bostick |
+| Musical Staging | Geoffrey Garratt, Michael Ashcroft |
+| Resident Director | Max Quinlan |
 | director | James Powell |
 | musical staging | Geoffrey Garratt |
 
@@ -1233,6 +2286,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Travis Chinick |
+| Associate Costume Designer | Helen Toth |
+| Associate Hair & Wig Designer | Susan Corrado |
+| Associate Lighting Designer | Karen Spahn |
+| Associate Scenic Designer | Christine Peters |
+| Associate Sound Designer | Adam Fisher |
+| Costume Design | Andreane Neofitou, Christine Rowland |
+| Hair & Wig Design | Campbell Young Associates, Luc Verschueren |
+| Lighting Design | Paule Constable |
+| Projections Realization | 59 Studio |
+| Sound Design | Mick Potter |
+| UK Associate Costume Designer | Roxanne Armstrong |
 | costume designer | Andreane Neofitou |
 | costume designer (additional costumes) | Christine Rowland |
 | lighting designer | Paule Constable |
@@ -1245,22 +2310,65 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA, Serino Coyne |
+| Associate Company Manager | Laura Eichholz |
+| Casting | Eric Woodall, The TRC Company |
+| Company Manager | Dave Ehle |
+| Executive Producer | Nicholas Allott, Seth Sklar Heyn |
+| General Manager | Aaron Lustbader, Foresight Theatrical |
+| General Press Representative | The Publicity Office |
+| Marketing | AKA, Type A Marketing |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
+| Producer | Cameron Mackintosh |
+| Website & Interactive Marketing | Serino Coyne |
 | executive producer | Seth Sklar Heyn |
 | general manager | Foresight Theatrical |
 | producer | Cameron Mackintosh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Anne McPherson, Davin De Santis, Jason J Carroll, Libby Unsworth, Michelle Heller, Trey Johnson |
+| Associate Production Manager | Ana Rose Greene |
+| Production Manager | Kevin Broomell |
+| Production Stage Manager | Davin De Santis, Trinity Wheeler |
+| Stage Manager | Davin De Santis, Mary Kathryn Flynt, Michelle Heller |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Jeffrey Carney |
+| Bass Trombone/Tuba | Jeffrey Nelson |
+| Cello | Laura Bontrager, Summer Boggess |
+| French Horn | Chris Komer, Eric Reed, Lawrence DiBello, Patrick Pridemore |
+| Keyboard Programmer | Stuart Andrews |
+| Keyboards | Brian Hertz, Danny Percefull, Eric Ebbenga, Mark Mitchell |
+| Percussion/Drums | Wilson Torres |
+| Reeds | Keith Bonner, Lynne Cohen, Pavel Vinnitsky |
+| Trumpet/Flugelhorn | Daniel Urness |
+| Viola | Carla Fabiani, David Blinn, David Creswell, Will Curry |
+| Violin | Karl Kawahara, Maria Kistner Conti, Rieko Kawabata |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Adaptation | John Caird, Trevor Nunn |
+| Additional Material | James Fenton |
+| Based on the novel by | Victor Hugo |
+| Book | Alain Boublil, Claude Michel Schönberg |
+| Concert Master | Belinda Whitney, Maria Kistner Conti |
+| Dance Captain | Alan Shaw, Ben Gunderson, Max Quinlan, Rachel Rincione, Weston Wells Olson |
+| Fight Captain | Alan Shaw, Ben Gunderson, Davin De Santis, Max Quinlan |
+| Lyrics | Herbert Kretzmer |
+| Music | Claude Michel Schönberg |
+| Musical Coordinator | John Miller |
+| Original French Text | Alain Boublil, Jean Marc Natel |
+| Production Photographer | Matthew Murphy, Michael Le Poer Trench |
+| Set & Image Design | Matt Kinley |
+| Set & Image Design inspired by the paintings of | Victor Hugo |
 | adaptor | Trevor Nunn |
 | additional material | James Fenton |
 | book and original lyrics | Alain Boublil |
@@ -1317,13 +2425,8 @@ Valjean arrives disguised as a soldier, hoping to protect Marius ("Night of Angu
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

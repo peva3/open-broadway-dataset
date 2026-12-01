@@ -18,7 +18,12 @@ counts:
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "54th Street Theatre"
+      city: "New York"
+      start: "1959-02-26"
+      end: "1959-03-07"
+      note: null
   pre_broadway:
     flagged: false
     engagements: []
@@ -102,7 +107,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Rory Murphy; Sean Murphy"
+      performer: "John Allen"
+      person_id: "56762"
+      covers: null
+      start: null
+      end: null
+    - character: "Carrie Donovan"
+      performer: "Nancy Fields"
+      person_id: "83479"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate Murphy"
+      performer: "Pauline Flanagan"
+      person_id: "88248"
+      covers: null
+      start: null
+      end: null
+    - character: "Shelagh O'Connor"
+      performer: "Nancy Lester"
+      person_id: "83528"
+      covers: null
+      start: null
+      end: null
+    - character: "Patrick Molloy"
+      performer: "Carroll O'Connor"
+      person_id: "15177"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -110,12 +145,28 @@ people:
       role: "director"
       name: "Meredith"
       person_id: "13490"
+    - department: "direction"
+      role: "Director"
+      name: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
     - department: "design"
       role: "costume designer"
+      name: "Betty Coe Armstrong"
+      person_id: "10540"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
       name: "Betty Coe Armstrong"
       person_id: "10540"
   producers:
@@ -125,6 +176,18 @@ people:
     - role: "associate producer"
       name: "Irl Mowery"
       person_id: "48649"
+    - role: "Producer"
+      name: "Carroll Masterson"
+      person_id: "15174"
+    - role: "Producer"
+      name: "Harris Masterson"
+      person_id: "43654"
+    - role: "Producer"
+      name: "Charles R Wood"
+      person_id: "16872"
+    - role: "Associate Producer"
+      name: "Irl Mowery"
+      person_id: "48649"
   crew:
     - role: "assistant stage manager"
       name: "Carroll O'Connor"
@@ -132,6 +195,15 @@ people:
     - role: "stage manager"
       name: "Edward Padula"
       person_id: "28192"
+    - role: "Production Stage Manager"
+      name: "Edward Padula"
+      person_id: "28192"
+    - role: "Assistant Stage Manager"
+      name: "John Allen"
+      person_id: "56762"
+    - role: "Assistant Stage Manager"
+      name: "Carroll O'Connor"
+      person_id: "15177"
   orchestra: []
   replacements: []
 box_office:
@@ -178,14 +250,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "theatre-unknown"
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -206,7 +274,7 @@ sources:
 
 # God and Kate Murphy
 
-*Original play · opened 26 February 1959 at the venue unknown*
+*Original play · opened 26 February 1959 at the 54th Street Theatre, New York*
 
 ## Run
 
@@ -214,11 +282,12 @@ sources:
 | --- | --- |
 | Opened | 1959-02-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-03-07 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | unknown |
+| Broadway theatre | 54th Street Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -245,7 +314,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carrie Donovan | Nancy Fields | Understudy/Swing |
+| Kate Murphy | Pauline Flanagan | Understudy/Swing |
+| Patrick Molloy | Carroll O'Connor | Understudy/Swing |
+| Rory Murphy; Sean Murphy | John Allen | Understudy/Swing |
+| Shelagh O'Connor | Nancy Lester | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -255,12 +334,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Burgess Meredith |
 | director | Meredith |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Betty Coe Armstrong |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Betty Coe Armstrong |
 | scenic designer | Ben Edwards |
 
@@ -268,6 +351,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Irl Mowery |
+| Company Manager | Carl Abraham |
+| General Manager | Al Goldin |
+| Press Representative | Anne Sloper, Irvin Dorfman, Jane Randall, Nat N Dorfman |
+| Producer | Carroll Masterson, Charles R Wood, Harris Masterson |
 | associate producer | Irl Mowery |
 | company manager | Carl Abraham |
 | general manager | Al Goldin |
@@ -278,6 +366,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Carroll O'Connor, John Allen |
+| Production Stage Manager | Edward Padula |
 | assistant stage manager | Carroll O'Connor |
 | stage manager | Edward Padula |
 
@@ -289,6 +379,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Kieran Tunne |
 | playwright | Kieran Tunne |
 
 ## Box Office
@@ -316,15 +407,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `theatre-unknown`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-12-26"
   opening: "1973-12-29"
   closing: "1974-11-17"
 counts:
-  previews: null
+  previews: 4
   performances: 313
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,54 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "James Tyrone, Jr."
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Clancy"
+      person_id: "105333"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Josie Hogan"
+      performer: "Jacqueline Brookes"
+      person_id: "50931"
+      covers: null
+      start: null
+      end: null
+    - character: "James Tyrone, Jr."
+      performer: "James Karen"
+      person_id: "51733"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike Hogan; T. Stedman Harder"
+      performer: "Ken Marsolais"
+      person_id: "63194"
+      covers: null
+      start: null
+      end: null
+    - character: "Phil Hogan"
+      performer: "John O'Leary"
+      person_id: "58258"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Director"
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
@@ -102,15 +144,39 @@ people:
       role: "costume designer"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
   producers:
     - role: "producer"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Lester Osterman Productions"
+      person_id: "66857"
   crew:
     - role: "production stage manager"
       name: "Jane E Neufeld"
       person_id: "52548"
     - role: "assistant stage manager"
+      name: "Ken Marsolais"
+      person_id: "63194"
+    - role: "Production Stage Manager"
+      name: "Jane E Neufeld"
+      person_id: "52548"
+    - role: "Assistant Stage Manager"
       name: "Ken Marsolais"
       person_id: "63194"
   orchestra: []
@@ -219,11 +285,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -259,7 +322,8 @@ A Moon for the Misbegotten is a play in four acts by Eugene O'Neill. The play is
 | Field | Value |
 | --- | --- |
 | Opened | 1973-12-29 |
-| Previewed from | — |
+| Previewed from | 1973-12-26 |
+| Previews | 4 |
 | Closed | 1974-11-17 |
 | Performances | 313 |
 | Intermissions | 0 |
@@ -277,18 +341,29 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | James Tyrone, Jr. | James Karen |
 | James Tyrone, Jr. | Jason Robards |
+| James Tyrone, Jr. | Jason Robards Jr. |
 | Josie Hogan | Colleen Dewhurst |
 | Josie Hogan | Jacqueline Brookes |
 | Mike Hogan | Edwin J McDonough |
 | Phil Hogan | Ed Flanders |
 | T. Stedman Harder | John O'Leary |
 | T. Stedman Harder | Ken Marsolais |
+| Unnamed role | Tom Clancy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| James Tyrone, Jr. | James Karen | Understudy/Swing |
+| Josie Hogan | Jacqueline Brookes | Understudy/Swing |
+| Mike Hogan; T. Stedman Harder | Ken Marsolais | Understudy/Swing |
+| Phil Hogan | John O'Leary | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -298,12 +373,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Ben Edwards |
 
@@ -311,6 +390,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Patricia Krawitz |
+| General Manager | Leonard Soloway |
+| General Press Representative | Seymour Krawitz |
+| Producer | Elliot Martin, Lester Osterman Productions |
 | associate press representative | Patricia McLean Krawitz |
 | general manager | Leonard Soloway |
 | general press representative | Seymour Krawitz |
@@ -320,6 +403,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ken Marsolais |
+| Production Stage Manager | Jane E Neufeld |
 | assistant stage manager | Ken Marsolais |
 | production stage manager | Jane E Neufeld |
 
@@ -331,6 +416,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Assistant | Jessica Barrios |
+| Writer | Eugene O'Neill |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -364,14 +451,12 @@ The four-act play ends with James Tyrone leaving for New York to handle his moth
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

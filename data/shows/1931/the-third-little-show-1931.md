@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-06-01"
-  closing: null
+  closing: "1931-09-26"
 counts:
   previews: null
   performances: 136
@@ -22,7 +22,7 @@ venues:
     - name: "Music Box Theatre"
       city: "New York"
       start: "1931-06-01"
-      end: null
+      end: "1931-09-26"
       note: null
   pre_broadway:
     flagged: false
@@ -303,6 +303,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Big Shot; Gendarme; Mr.Barclay; The Director"
+      performer: "Edward Arnold"
+      person_id: "27666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcement; Miss Harvey; Mother; Rango; \"Falling in Love\"; \"You Forgot Your Gloves\"; \"You Might As Well Pretend\""
+      performer: "Constance Carpenter"
+      person_id: "19535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorine-the-Chorine; Les Autres; Maid; Secretary; \"Say the Word\""
+      performer: "Dorothy Fitzgibbon"
+      person_id: "25074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fango; Ida May Tong; La Patronne; Lady Kitty; Toastess-the-Hostess"
+      performer: "Sandra Gale"
+      person_id: "98478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Les Autres; Lord Melton; Maxie-the-Taxi; Morton"
+      performer: "William M Griffith"
+      person_id: "111104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Hammond; Miss Tassell; The Late Comer; \"Cinema Lorelei\"; \"Mad Dogs and Englishmen\"; \"Sevilla\""
+      performer: "Beatrice Lillie"
+      person_id: "8829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Hunter; Boy"
+      performer: "Bob Long"
+      person_id: "12071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ratcheck-the-Hatcheck; She; \"I've Lost My Heart\""
+      performer: "Gertrude McDonald"
+      person_id: "40309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gigolo; Norman-the-Doorman; The Rt. Hon. Harry Bellairs; \"Falling in Love\"; \"Say the Word\"; \"You Forgot Your Gloves\"; \"You Might As Well Pretend\""
+      performer: "Jerry Norris"
+      person_id: "54998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chango; Frankie; Grimes; Traitor-the-Waiter; \"When Yuba Plays the Tuba\""
+      performer: "Walter O'Keefe"
+      person_id: "109234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catchelor-the Bachelor; He; Un Apache; \"I've Lost My Heart\""
+      performer: "Carl Randall"
+      person_id: "14360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mango; Monkey Specialty"
+      performer: "Jack Riano"
+      person_id: "50599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bango; Lord Philbert; Mr. Maudsley; Mr. Mercer; \"Going, Gooing, Gone!\"; Child"
+      performer: "Ernest Truex"
+      person_id: "31597"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -311,11 +402,21 @@ people:
       role: "director (staging)"
       name: "Alexander Leftwich"
       person_id: "2653"
+    - department: "direction"
+      role: "Staging"
+      name: "Alexander Leftwich"
+      person_id: "2653"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
     - role: "producer (in association with)"
+      name: "Tom Weatherly"
+      person_id: "105669"
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Associated Producer"
       name: "Tom Weatherly"
       person_id: "105669"
   crew: []
@@ -354,7 +455,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -384,12 +484,13 @@ sources:
 | --- | --- |
 | Opened | 1931-06-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-09-26 |
 | Performances | 136 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -400,6 +501,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Say the Wrod" | Jerry Norris |
+| Announcement; Miss Harvey; Mother; Rango; "Falling in Love"; "You Forgot Your Gloves"; "You Might As Well Pretend" | Constance Carpenter |
+| Bango; Lord Philbert; Mr. Maudsley; Mr. Mercer; "Going, Gooing, Gone!"; Child | Ernest Truex |
+| Big Shot; Gendarme; Mr.Barclay; The Director | Edward Arnold |
 | Boy | Dick Kirby |
 | Boy | Frank Edmunds |
 | Boy | George Weedon |
@@ -408,7 +512,12 @@ No pre-Broadway engagement recorded.
 | Boy | Mickey Ray |
 | Boy | Milton Brodus |
 | Boy | Beau Tilden |
+| Catchelor-the Bachelor; He; Un Apache; "I've Lost My Heart" | Carl Randall |
+| Chango; Frankie; Grimes; Traitor-the-Waiter; "When Yuba Plays the Tuba" | Walter O'Keefe |
+| Dorine-the-Chorine; Les Autres; Maid; Secretary; "Say the Word" | Dorothy Fitzgibbon |
 | Fango | Sandra Gale |
+| Fango; Ida May Tong; La Patronne; Lady Kitty; Toastess-the-Hostess | Sandra Gale |
+| Gigolo; Norman-the-Doorman; The Rt. Hon. Harry Bellairs; "Falling in Love"; "Say the Word"; "You Forgot Your Gloves"; "You Might As Well Pretend" | Jerry Norris |
 | Girl | Betty Lee |
 | Girl | Doris Maye |
 | Girl | Dorothy Waller |
@@ -430,20 +539,29 @@ No pre-Broadway engagement recorded.
 | Grimes | Walter O'Keefe |
 | He | Carl Randall |
 | Les Autres | Dorothy Fitzgibbon |
+| Les Autres; Lord Melton; Maxie-the-Taxi; Morton | William M Griffith |
+| Mango; Monkey Specialty | Jack Riano |
 | Maxie-the-Taxi | William M Griffith |
+| Miss Hammond; Miss Tassell; The Late Comer; "Cinema Lorelei"; "Mad Dogs and Englishmen"; "Sevilla" | Beatrice Lillie |
 | Miss Harvey | Constance Carpenter |
 | Mr.Mercer | Ernest Truex |
 | Performer | Edward Arnold |
 | Performer | Jack Riano |
 | Performer | Beatrice Lillie |
+| Ratcheck-the-Hatcheck; She; "I've Lost My Heart" | Gertrude McDonald |
 | She | Gertrude McDonald |
 | The Hunter | Bob Long |
+| The Hunter; Boy | Bob Long |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -453,6 +571,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alexander Leftwich |
 | director (staging) | Alexander Leftwich |
 
 ## Design
@@ -463,6 +582,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Tom Weatherly |
+| Producer | Dwight Deere Wiman |
 | producer | Dwight Deere Wiman |
 | producer (in association with) | Tom Weatherly |
 
@@ -478,6 +599,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dwight Deere Wiman |
 | bookwriter | Dwight Deere Wiman |
 
 ## Box Office
@@ -498,7 +620,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

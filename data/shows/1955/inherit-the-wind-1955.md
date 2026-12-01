@@ -366,6 +366,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Ed Begley"
+      person_id: "26531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Muni"
+      person_id: "87860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Simon Oakland"
+      person_id: "100295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Melvyn Douglas"
+      person_id: "78186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Hewitt"
+      person_id: "1839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emmet Bradley"
+      person_id: "30941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corkin; Sillers"
+      performer: "Fred Herrick"
+      person_id: "36447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dunlap; Platt"
+      performer: "Fred Miller"
+      person_id: "36557"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -378,6 +434,18 @@ people:
       role: "assistant director"
       name: "Terese Hayden"
       person_id: "103463"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Terese Hayden"
+      person_id: "103463"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "scenic designer"
       name: "Peter Larkin"
@@ -386,6 +454,18 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Herman Shumlin"
@@ -393,6 +473,9 @@ people:
     - role: "producer (in association with)"
       name: "Margo Jones"
       person_id: "72855"
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew:
     - role: "stage manager"
       name: "Henry Velez"
@@ -403,8 +486,219 @@ people:
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "Production Stage Manager"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Stage Manager"
+      name: "David Clive"
+      person_id: "21622"
+    - role: "Production Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "General Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Stage Manager"
+      name: "Henry Velez"
+      person_id: "46426"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Archie Smith"
+      person_id: "6486"
+      character: "Bertram Cates"
+    - role: "Replacement Performer"
+      name: "Michael Del Medico"
+      person_id: "78600"
+      character: "Corkin"
+    - role: "Replacement Performer"
+      name: "Michael Constantine"
+      person_id: "78548"
+      character: "Corkin; Sillers"
+    - role: "Replacement Performer"
+      name: "Henry Velez"
+      person_id: "46426"
+      character: "Elijah; Ensemble"
+    - role: "Replacement Performer"
+      name: "Taylor Graves"
+      person_id: "103137"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Charles Bell"
+      person_id: "15965"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dan Lincoln"
+      person_id: "20686"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Drummond Erskine"
+      person_id: "25852"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Elizabeth Perry"
+      person_id: "29716"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Eulalie Noble"
+      person_id: "32526"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Frank Ford"
+      person_id: "35457"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Frank MacDonald"
+      person_id: "35710"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "James Greene"
+      person_id: "51580"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Patricia Bosworth"
+      person_id: "86929"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Carol O'Keith"
+      person_id: "pbp-carolokeith"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "David Dunham"
+      person_id: "pbp-daviddunham"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "D.G. Buckles"
+      person_id: "pbp-dgbuckles"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dorothy Stanska"
+      person_id: "pbp-dorothystanska"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Frieda Dorn"
+      person_id: "pbp-friedadorn"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ivan Bonar"
+      person_id: "pbp-ivanbonar"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Julie McCarthy"
+      person_id: "pbp-juliemccarthy"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Marjorie Howard"
+      person_id: "pbp-marjoriehoward"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Paul Kielar"
+      person_id: "pbp-paulkielar"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Paul Roland"
+      person_id: "pbp-paulroland"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Purdy Calvin"
+      person_id: "pbp-purdycalvin"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Raf Michaels"
+      person_id: "pbp-rafmichaels"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Richard Jury"
+      person_id: "pbp-richardjury"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Norman Beim"
+      person_id: "pbp-normanbeim"
+      character: "Ensemble; Harry Y. Esterbrook"
+    - role: "Replacement Performer"
+      name: "Jacqueline Scott"
+      person_id: "50984"
+      character: "Ensemble; Rachel Brown"
+    - role: "Replacement Performer"
+      name: "Edmund Williams"
+      person_id: "27359"
+      character: "Harry Y. Esterbrook"
+    - role: "Replacement Performer"
+      name: "Henry Barnard"
+      person_id: "46003"
+      character: "Harry Y. Esterbrook"
+    - role: "Replacement Performer"
+      name: "Frank Dudley"
+      person_id: "35402"
+      character: "Hot Dog Man"
+    - role: "Replacement Performer"
+      name: "Jared Reed"
+      person_id: "53070"
+      character: "Hot Dog Man"
+    - role: "Replacement Performer"
+      name: "Leon B Stevens"
+      person_id: "66168"
+      character: "Hot Dog Man"
+    - role: "Replacement Performer"
+      name: "Ronald Brumlik"
+      person_id: "pbp-ronaldbrumlik"
+      character: "Howard"
+    - role: "Replacement Performer"
+      name: "Tom Flatley Reynolds"
+      person_id: "105389"
+      character: "Mayor"
+    - role: "Replacement Performer"
+      name: "Barbara Woods"
+      person_id: "pbp-barbarawoods"
+      character: "Melinda"
+    - role: "Replacement Performer"
+      name: "Frederic Downs"
+      person_id: "36796"
+      character: "Mr. Goodfellow"
+    - role: "Replacement Performer"
+      name: "Evelyn Mando"
+      person_id: "32943"
+      character: "Mrs. Blair; Mrs. Loomis"
+    - role: "Replacement Performer"
+      name: "Florence Williams"
+      person_id: "34311"
+      character: "Mrs. Brady"
+    - role: "Replacement Performer"
+      name: "Shirley O'Hara"
+      person_id: "99939"
+      character: "Mrs. Loomis"
+    - role: "Replacement Performer"
+      name: "Prudy Glover"
+      person_id: "pbp-prudyglover"
+      character: "Mrs. Loomis"
+    - role: "Replacement Performer"
+      name: "Frances Helm"
+      person_id: "34663"
+      character: "Rachel Brown"
+    - role: "Replacement Performer"
+      name: "Frank Hamilton"
+      person_id: "35530"
+      character: "Reuter's Man"
+    - role: "Replacement Performer"
+      name: "Leo Lucker"
+      person_id: "66107"
+      character: "Rev. Jeremiah Brown"
+    - role: "Replacement Performer"
+      name: "Clifford Carpenter"
+      person_id: "19064"
+      character: "Sillers; Tom Davenport"
+    - role: "Replacement Performer"
+      name: "Lewis Scholle"
+      person_id: "67058"
+      character: "Timmy"
+    - role: "Replacement Performer"
+      name: "Barry Desfor"
+      person_id: "pbp-barrydesfor"
+      character: "Timmy"
+    - role: "Replacement Performer"
+      name: "Bob Dennis"
+      person_id: "pbp-bobdennis"
+      character: "Timmy"
 box_office:
   source: null
   first_week: null
@@ -538,6 +832,7 @@ Inherit the Wind is an American play by Jerome Lawrence and Robert Edwin Lee, wh
 | --- | --- |
 | Opened | 1955-04-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-06-22 |
 | Performances | 806 |
 | Intermissions | 0 |
@@ -556,10 +851,13 @@ No pre-Broadway engagement recorded.
 | Bertram Cates | Karl Light |
 | Bollinger | Donald Elson |
 | Corkin | Fred Herrick |
+| Corkin; Sillers | Fred Herrick |
 | Dunlap | Fred Miller |
+| Dunlap; Platt | Fred Miller |
 | E. K. Hornbeck | Tony Randall |
 | Elijah | Charles Brin |
 | Ensemble | Carroll Saint |
+| Ensemble | Emmet Bradley |
 | Ensemble | Emmett Bradley |
 | Ensemble | Evelyn Mando |
 | Ensemble | Gian Pace |
@@ -601,12 +899,71 @@ No pre-Broadway engagement recorded.
 | Rev. Jeremiah Brown | Staats Cotsworth |
 | Timmy | Jack Banning |
 | Tom Davenport | William Darrid |
+| Unnamed role | Simon Oakland |
+| Unnamed role | Alan Hewitt |
+| Unnamed role | Ed Begley |
+| Unnamed role | Melvyn Douglas |
+| Unnamed role | Paul Muni |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bertram Cates | Archie Smith | Replacement Performer |
+| Corkin | Michael Del Medico | Replacement Performer |
+| Corkin; Sillers | Michael Constantine | Replacement Performer |
+| Elijah; Ensemble | Henry Velez | Replacement Performer |
+| Ensemble | Taylor Graves | Replacement Performer |
+| Ensemble | Charles Bell | Replacement Performer |
+| Ensemble | Dan Lincoln | Replacement Performer |
+| Ensemble | Drummond Erskine | Replacement Performer |
+| Ensemble | Elizabeth Perry | Replacement Performer |
+| Ensemble | Eulalie Noble | Replacement Performer |
+| Ensemble | Frank Ford | Replacement Performer |
+| Ensemble | Frank MacDonald | Replacement Performer |
+| Ensemble | James Greene | Replacement Performer |
+| Ensemble | Patricia Bosworth | Replacement Performer |
+| Ensemble | Carol O'Keith | Replacement Performer |
+| Ensemble | David Dunham | Replacement Performer |
+| Ensemble | D.G. Buckles | Replacement Performer |
+| Ensemble | Dorothy Stanska | Replacement Performer |
+| Ensemble | Frieda Dorn | Replacement Performer |
+| Ensemble | Ivan Bonar | Replacement Performer |
+| Ensemble | Julie McCarthy | Replacement Performer |
+| Ensemble | Marjorie Howard | Replacement Performer |
+| Ensemble | Paul Kielar | Replacement Performer |
+| Ensemble | Paul Roland | Replacement Performer |
+| Ensemble | Purdy Calvin | Replacement Performer |
+| Ensemble | Raf Michaels | Replacement Performer |
+| Ensemble | Richard Jury | Replacement Performer |
+| Ensemble; Harry Y. Esterbrook | Norman Beim | Replacement Performer |
+| Ensemble; Rachel Brown | Jacqueline Scott | Replacement Performer |
+| Harry Y. Esterbrook | Edmund Williams | Replacement Performer |
+| Harry Y. Esterbrook | Henry Barnard | Replacement Performer |
+| Hot Dog Man | Frank Dudley | Replacement Performer |
+| Hot Dog Man | Jared Reed | Replacement Performer |
+| Hot Dog Man | Leon B Stevens | Replacement Performer |
+| Howard | Ronald Brumlik | Replacement Performer |
+| Mayor | Tom Flatley Reynolds | Replacement Performer |
+| Melinda | Barbara Woods | Replacement Performer |
+| Mr. Goodfellow | Frederic Downs | Replacement Performer |
+| Mrs. Blair; Mrs. Loomis | Evelyn Mando | Replacement Performer |
+| Mrs. Brady | Florence Williams | Replacement Performer |
+| Mrs. Loomis | Shirley O'Hara | Replacement Performer |
+| Mrs. Loomis | Prudy Glover | Replacement Performer |
+| Rachel Brown | Frances Helm | Replacement Performer |
+| Reuter's Man | Frank Hamilton | Replacement Performer |
+| Rev. Jeremiah Brown | Leo Lucker | Replacement Performer |
+| Sillers; Tom Davenport | Clifford Carpenter | Replacement Performer |
+| Timmy | Lewis Scholle | Replacement Performer |
+| Timmy | Barry Desfor | Replacement Performer |
+| Timmy | Bob Dennis | Replacement Performer |
 
 ## Music
 
@@ -616,6 +973,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Terese Hayden |
+| Director | Herman Shumlin |
+| Publicity Director | Merle Debuskey |
 | assistant director | Terese Hayden |
 | publicity director | Merle Debuskey |
 
@@ -623,6 +983,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Feder |
+| Scenic Design | Peter Larkin |
 | costume designer | Ruth Morley |
 | scenic designer | Peter Larkin |
 
@@ -630,6 +993,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Thomas Kilpatrick |
+| General Press Representative | Leo Freedman |
+| Producer | Herman Shumlin |
 | general manager | Barney Klawans |
 | general press representative | Leo Freedman |
 | producer | Herman Shumlin |
@@ -639,6 +1005,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Lucia Victor |
+| Production Stage Manager | Burry Fredrik, Lucia Victor |
+| Stage Manager | David Clive, Henry Velez |
 | assistant stage manager | Kathleen A Sullivan |
 | production stage manager | Lucia Victor |
 | stage manager | Henry Velez |
@@ -651,6 +1020,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Ted Croner |
+| Produced in Association with | Margo Jones |
+| Writer | Jerome Lawrence, Robert E Lee |
 | assistant to miss morley | Jean Vaughn |
 | assistant to mr. larkin | Blanche Wise |
 | playwright | Robert E Lee |

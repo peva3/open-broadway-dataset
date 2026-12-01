@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-06-06"
-  closing: null
+  closing: "1932-06-13"
 counts:
   previews: null
   performances: 8
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "B.S. Moss's Broadway Theatre"
       city: "New York"
       start: "1932-06-06"
-      end: null
+      end: "1932-06-13"
       note: null
   pre_broadway:
     flagged: false
@@ -233,6 +233,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ajax"
+      performer: "Charles Coburn"
+      person_id: "82667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Menelaus"
+      performer: "PJ Kelly"
+      person_id: "86510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priam"
+      performer: "Sayre Crawley"
+      person_id: "98901"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,8 +262,15 @@ people:
       role: "director (staging)"
       name: "Henry Herbert"
       person_id: "46180"
+    - department: "direction"
+      role: "Staging"
+      name: "Henry Herbert"
+      person_id: "46180"
   producers:
     - role: "producer"
+      name: "The Players Club"
+      person_id: "103867"
+    - role: "Producer"
       name: "The Players Club"
       person_id: "103867"
   crew: []
@@ -280,7 +308,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -306,7 +333,7 @@ sources:
 
 # Troilus and Cressida
 
-*Original play · opened 06 June 1932 at the Broadway Theatre (Broadway), New York*
+*Original play · opened 06 June 1932 at the B.S. Moss's Broadway Theatre, New York*
 
 ## Summary
 
@@ -320,12 +347,13 @@ The tone alternates between bawdy comedy and tragic gloom. Readers and theatre-g
 | --- | --- |
 | Opened | 1932-06-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-06-13 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | B.S. Moss's Broadway Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -338,6 +366,7 @@ No pre-Broadway engagement recorded.
 | Achilles | Reynolds Evans |
 | Aeneas | Leo G Carroll |
 | Agamemnon | Eliot Cabot |
+| Ajax | Charles Coburn |
 | Ajax | Charles Coburn |
 | Alexander | Burford Hampden |
 | Andromache | Ivah Wills Coburn |
@@ -352,11 +381,13 @@ No pre-Broadway engagement recorded.
 | Helenus | Philip Leigh |
 | Margarelon | John Kramer |
 | Menelaus | P J Kelly |
+| Menelaus | PJ Kelly |
 | Nestor | Robert Le Seuer |
 | Pandarus | Eugene Powers |
 | Paris | Charles Brokaw |
 | Patroclus | George Gaul |
 | Priam | F Sayre Crawley |
+| Priam | Sayre Crawley |
 | Prologue | Augustin Duncan |
 | Queen Hecuba | Margherita Sargent |
 | Servant to Diomedes | Edwin T Emery |
@@ -371,6 +402,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -379,6 +414,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Henry Herbert |
 | director (staging) | Henry Herbert |
 
 ## Design
@@ -389,6 +425,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Players Club |
 | producer | The Players Club |
 
 ## Stage Crew
@@ -403,6 +440,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Henry Herbert |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
@@ -431,7 +470,6 @@ In the Greek camp, the great general and king Agamemnon is conversing with his l
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

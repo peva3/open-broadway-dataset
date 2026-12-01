@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-03-14"
   opening: "2003-04-03"
   closing: "2003-06-01"
 counts:
-  previews: null
+  previews: 24
   performances: 69
   intermissions: 0
 runtime_minutes: null
@@ -114,7 +114,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Sheila"
+      performer: "Tina Benko"
+      person_id: "105120"
+      covers: null
+      start: null
+      end: null
+    - character: "Bri"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Freddie"
+      performer: "Rufus Collins"
+      person_id: "96842"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Erica Getto"
+      person_id: "31298"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace"
+      performer: "Lucy Martin"
+      person_id: "70037"
+      covers: null
+      start: null
+      end: null
+    - character: "Pam"
+      performer: "Virginia Louise Smith"
+      person_id: "107942"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -134,6 +170,50 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Laurence Boswell"
+      person_id: "pbp-laurenceboswell"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "JV Mercanti"
+      person_id: "50004"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "lighting designer"
       name: "Adam Silverman"
@@ -166,6 +246,46 @@ people:
       role: "associate costume designer"
       name: "Tracy Christensen"
       person_id: "106065"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Es Devlin"
+      person_id: "31696"
+    - department: "design"
+      role: "Costume Design"
+      name: "Es Devlin"
+      person_id: "31696"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Adam Silverman"
+      person_id: "828"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fergus O'Hare"
+      person_id: "33675"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Brian Haynsworth"
+      person_id: "12868"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -173,11 +293,26 @@ people:
     - role: "producer (in association with)"
       name: "Sonia Friedman Productions"
       person_id: "100523"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer of West End Production in 2001-2002"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
   crew:
     - role: "assistant stage manager"
       name: "Leslie C Lyter"
       person_id: "66664"
     - role: "stage manager"
+      name: "Richard Costabile"
+      person_id: "92620"
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Assistant Stage Manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
+    - role: "Stage Manager"
       name: "Richard Costabile"
       person_id: "92620"
   orchestra: []
@@ -302,7 +437,7 @@ awards:
     result: "nominated"
     recipient: "Laurence Boswell"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-laurenceboswell"
     productions:
       - "A Day in the Death of Joe Egg"
     production_ids:
@@ -330,11 +465,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -372,7 +504,8 @@ A Day in the Death of Joe Egg is a 1967 play by the English playwright Peter Nic
 | Field | Value |
 | --- | --- |
 | Opened | 2003-04-03 |
-| Previewed from | — |
+| Previewed from | 2003-03-14 |
+| Previews | 24 |
 | Closed | 2003-06-01 |
 | Performances | 69 |
 | Intermissions | 0 |
@@ -405,7 +538,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bri | Tony Carlin | Understudy/Swing |
+| Freddie | Rufus Collins | Understudy/Swing |
+| Grace | Lucy Martin | Understudy/Swing |
+| Joe | Erica Getto | Understudy/Swing |
+| Pam | Virginia Louise Smith | Understudy/Swing |
+| Sheila | Tina Benko | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -415,6 +559,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | JV Mercanti |
+| Director | Laurence Boswell |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | assistant director | JV Mercanti |
 | director | Lawrence Boswell |
 | roundabout associate artistic director | Scott Ellis |
@@ -424,6 +579,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Brian Haynsworth |
+| Associate Costume Designer | Tracy Christensen |
+| Associate Set Designer | Chad Owens |
+| Costume Design | Es Devlin |
+| Hair Design | Paul Huntley |
+| Lighting Design | Adam Silverman |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Es Devlin |
+| Sound Design | Fergus O'Hare |
+| Wig Design | Paul Huntley |
 | assistant lighting designer | Brian Haynsworth |
 | associate costume designer | Tracy Christensen |
 | associate scenic designer | Chad W Owens |
@@ -437,6 +602,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Jean Haring |
+| General Manager | Don Scott Cooper, Greg Backstrom |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Dennis Crowley, Kara Greenberg, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Producer of West End Production in 2001-2002 | Sonia Friedman Productions |
+| Roundabout General Manager | Sydney Beers |
 | company manager | Jean Haring |
 | general manager | Don Scott Cooper |
 | press representative | Boneau  Bryan Brown |
@@ -448,6 +621,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Leslie C Lyter |
+| Production Stage Manager | Peter Hanson |
+| Stage Manager | Richard Costabile |
 | assistant stage manager | Leslie C Lyter |
 | stage manager | Richard Costabile |
 
@@ -459,6 +635,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Photographer | Joan Marcus |
+| Playwright | Peter Nichols |
+| Produced West End Production in 2001-2002 | Adam Kenwright |
+| Produced in Association with | Sonia Friedman Productions |
+| Roundabout Technical Supervisor | Steve Beers |
 | dialect coach | Stephen Gabis |
 | playwright | Peter Nichols |
 | production photographer | Anita Shevett |
@@ -505,13 +687,9 @@ The play centres on a British couple, Bri and Sheila, who are struggling to save
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

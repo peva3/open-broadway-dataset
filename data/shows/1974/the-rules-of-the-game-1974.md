@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-12-05"
   opening: "1974-12-12"
   closing: "1974-12-21"
 counts:
-  previews: null
+  previews: 8
   performances: 12
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1974-12-12"
       end: "1974-12-21"
@@ -135,7 +135,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Silia Gala"
+      performer: "Glenn Close"
+      person_id: "40958"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Spiga; Filippo"
+      performer: "Clarence Felder"
+      person_id: "18610"
+      covers: null
+      start: null
+      end: null
+    - character: "Guido Venanzi"
+      performer: "Peter Friedman"
+      person_id: "89159"
+      covers: null
+      start: null
+      end: null
+    - character: "Leone Gala"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      covers: null
+      start: null
+      end: null
+    - character: "Barelli"
+      performer: "Nicholas Hormann"
+      person_id: "84577"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara"
+      performer: "Marybeth Hurt"
+      person_id: "76384"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -143,6 +179,26 @@ people:
       role: "director"
       name: "Stephen Porter"
       person_id: "101373"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Managing Director"
+      name: "T Edward Hambleton"
+      person_id: "102772"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Michael Montel"
+      person_id: "78997"
     - department: "design"
       role: "scenic designer"
       name: "Douglas Higgins"
@@ -155,10 +211,29 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas Higgins"
+      person_id: "25689"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hairstyles designed"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New Phoenix Repertory Co."
+      person_id: "pbp-newphoenixrepertoryco"
   crew:
     - role: "stage manager"
       name: "Elisabeth Seley"
@@ -166,6 +241,15 @@ people:
     - role: "production stage manager"
       name: "Robert Beard"
       person_id: "93751"
+    - role: "Production Stage Manager"
+      name: "Robert Beard"
+      person_id: "93751"
+    - role: "Stage Manager"
+      name: "Jonathan Penzner"
+      person_id: "59176"
+    - role: "Stage Manager"
+      name: "Elisabeth Seley"
+      person_id: "29400"
   orchestra: []
   replacements: []
 box_office:
@@ -197,11 +281,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -224,7 +305,7 @@ sources:
 
 # The Rules of the Game
 
-*Revival play · opened 12 December 1974 at the Hayes Theatre, New York*
+*Revival play · opened 12 December 1974 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -236,12 +317,13 @@ The characters in Pirandello's better-known work Six Characters in Search of an 
 | Field | Value |
 | --- | --- |
 | Opened | 1974-12-12 |
-| Previewed from | — |
+| Previewed from | 1974-12-05 |
+| Previews | 8 |
 | Closed | 1974-12-21 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -272,7 +354,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barelli | Nicholas Hormann | Understudy/Swing |
+| Clara | Marybeth Hurt | Understudy/Swing |
+| Dr. Spiga; Filippo | Clarence Felder | Understudy/Swing |
+| Guido Venanzi | Peter Friedman | Understudy/Swing |
+| Leone Gala | Munson Hicks | Understudy/Swing |
+| Silia Gala | Glenn Close | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,12 +375,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Harold Prince, Stephen Porter |
+| Director | Stephen Porter |
+| Managing Director | Michael Montel, T Edward Hambleton |
 | director | Stephen Porter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Hairstyles designed | Lyn Quiyou |
+| Lighting Design | Ken Billington |
+| Scenic Design | Douglas Higgins |
 | costume designer | Nancy Potts |
 | lighting designer | Ken Billington |
 | scenic designer | Douglas Higgins |
@@ -296,6 +396,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Bill Evans |
+| Casting | Donna Sontheimer |
+| General Manager | Marilyn S Miller |
+| Press | Mary Bryant |
+| Producer | New Phoenix Repertory Co. |
 | assistant press representative | Bill Evans |
 | casting | Donna Sontheimer |
 | general manager | Marilyn S Miller |
@@ -306,6 +411,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Beard |
+| Stage Manager | Elisabeth Seley, Jonathan Penzner |
 | production stage manager | Robert Beard |
 | stage manager | Elisabeth Seley |
 
@@ -317,6 +424,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Luigi Pirandello, William Murray |
 | assistant to miss potts | Patricia Schwartz |
 | assistant to mr. billington | Judith Binus |
 | playwright | Luigi Pirandello |
@@ -339,15 +447,13 @@ Leone is estranged from his wife Silia who is having an affair with a man called
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

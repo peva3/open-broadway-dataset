@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-03-02"
   opening: "1965-03-09"
   closing: "1965-06-05"
 counts:
-  previews: null
+  previews: 8
   performances: 103
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Patrick McVey"
+      person_id: "87231"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Jeremiah Morris"
+      person_id: "54706"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Rosemary Tory"
+      person_id: "pbp-rosemarytory"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Jo Tract"
+      person_id: "55784"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Vincent J Donehue"
+      person_id: "107437"
+    - department: "direction"
+      role: "Director"
       name: "Vincent J Donehue"
       person_id: "107437"
     - department: "design"
@@ -95,12 +123,36 @@ people:
       role: "costume designer"
       name: "Peter Joseph"
       person_id: "89258"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peter Joseph"
+      person_id: "89258"
   producers:
     - role: "producer"
       name: "Lee Guber"
       person_id: "65622"
+    - role: "Producer"
+      name: "Lee Guber"
+      person_id: "65622"
+    - role: "Producer"
+      name: "Shelly Gross"
+      person_id: "99733"
+    - role: "Producer"
+      name: "Frank Ford"
+      person_id: "35457"
   crew:
     - role: "production stage manager"
+      name: "Charles Maryan"
+      person_id: "16701"
+    - role: "Production Stage Manager"
       name: "Charles Maryan"
       person_id: "16701"
   orchestra: []
@@ -134,11 +186,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -174,7 +223,8 @@ The film opened on December 25, 2002, to major critical and commercial success, 
 | Field | Value |
 | --- | --- |
 | Opened | 1965-03-09 |
-| Previewed from | — |
+| Previewed from | 1965-03-02 |
+| Previews | 8 |
 | Closed | 1965-06-05 |
 | Performances | 103 |
 | Intermissions | 0 |
@@ -202,7 +252,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Jeremiah Morris | Understudy/Swing |
+| Understudy | Jo Tract | Understudy/Swing |
+| Understudy | Patrick McVey | Understudy/Swing |
+| Understudy | Rosemary Tory | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -212,12 +271,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Vincent J Donehue |
 | director | Vincent J Donehue |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Peter Joseph |
+| Lighting Designer | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Peter Joseph |
 | scenic designer | George Jenkins |
 
@@ -225,6 +288,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard Osorio |
+| General Manager | Marvin A Krauss |
+| Press Representative | Saul Richman |
+| Producer | Frank Ford, Lee Guber, Shelly Gross |
 | press representative | Saul Richman |
 | producer | Lee Guber |
 
@@ -232,6 +299,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles Maryan |
 | production stage manager | Charles Maryan |
 
 ## Orchestra
@@ -242,6 +310,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From a French Play By | Robert Thomas |
+| Writer | Jack Weinstock, Willie Gilbert |
 | playwright | Jack Weinstock |
 
 ## Box Office
@@ -272,15 +342,13 @@ The closing titles state that (as of 1991) Frank has now been married for 26 yea
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

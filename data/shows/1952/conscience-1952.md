@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1952-05-15"
       end: "1952-05-17"
@@ -45,8 +45,20 @@ people:
       role: "director (staging)"
       name: "Maurice Schwartz"
       person_id: "77224"
+    - department: "direction"
+      role: "Staging"
+      name: "Maurice Schwartz"
+      person_id: "77224"
     - department: "design"
       role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -56,8 +68,14 @@ people:
     - role: "producer (by arrangement with)"
       name: "Jack Small"
       person_id: "50659"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew:
     - role: "stage manager"
+      name: "Edward Scanlon"
+      person_id: "28274"
+    - role: "Stage Manager"
       name: "Edward Scanlon"
       person_id: "28274"
   orchestra: []
@@ -119,7 +137,7 @@ sources:
 
 # Conscience
 
-*Original play · opened 15 May 1952 at the Booth Theatre (Broadway), New York*
+*Original play · opened 15 May 1952 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -131,11 +149,12 @@ Conscience; or, The Bridal Night is an 1821 tragedy by the Irish writer James Ha
 | --- | --- |
 | Opened | 1952-05-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-05-17 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -154,6 +173,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -162,18 +185,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Maurice Schwartz |
 | director (staging) | Maurice Schwartz |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Jack Small |
 
@@ -181,6 +208,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Edward Scanlon |
 | stage manager | Edward Scanlon |
 
 ## Orchestra
@@ -191,6 +219,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | A.M. Klein |
+| Produced by arrangement with | Jack Small, Joseph Kipness |
+| Translator | Claude Vincent |
+| Writer | Pedro Bloch |
 | playwright | Pedro Bloch |
 
 ## Box Office

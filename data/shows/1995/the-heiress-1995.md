@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-02-09"
   opening: "1995-03-09"
   closing: "1995-12-31"
 counts:
-  previews: null
+  previews: 33
   performances: 340
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1995-03-09"
       end: "1995-12-31"
@@ -121,12 +121,74 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Remak Ramsay"
+      person_id: "92101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donald Moffat"
+      person_id: "24336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Cumpsty"
+      person_id: "78564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Thompson"
+      person_id: "93195"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Maria; Marian Almond"
+      performer: "Jenn Thompson"
+      person_id: "54415"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Austin Sloper"
+      performer: "William Cain"
+      person_id: "110345"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Almond; Lavinia Penniman; Mrs. Montgomery"
+      performer: "Amelia White"
+      person_id: "pbp-ameliawhite"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine Sloper"
+      performer: "Michelle O'Neill"
+      person_id: "79441"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Townsend; Morris Townsend"
+      performer: "Richard Thompson"
+      person_id: "93195"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "music"
+      role: "Incidental Music Arrangements"
       name: "Robert Waldman"
       person_id: "94954"
     - department: "direction"
@@ -145,6 +207,26 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Philip Shneidman"
+      person_id: "pbp-philipshneidman"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -165,10 +247,60 @@ people:
       role: "scenic designer"
       name: "John Lee Beatty"
       person_id: "57964"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair Design"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Aaron Kung"
+      person_id: "pbp-aaronkung"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Damond Gallagher"
+      person_id: "pbp-damondgallagher"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Katy Orrick"
+      person_id: "62796"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "stage manager"
       name: "Christopher Wigle"
@@ -179,8 +311,24 @@ people:
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Assistant to the Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Production Stage Manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+    - role: "Stage Manager"
+      name: "Christopher C Wigle"
+      person_id: "18032"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Don Reilly"
+      person_id: "24081"
+      character: "Arthur Townsend; Morris Townsend"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-02-26"
@@ -424,11 +572,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -455,7 +600,7 @@ sources:
 
 # The Heiress
 
-*Revival play · opened 09 March 1995 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 09 March 1995 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -467,12 +612,13 @@ The Heiress premiered in Los Angeles on October 6, 1949, and was theatrically re
 | Field | Value |
 | --- | --- |
 | Opened | 1995-03-09 |
-| Previewed from | — |
+| Previewed from | 1995-02-09 |
+| Previews | 33 |
 | Closed | 1995-12-31 |
 | Performances | 340 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -496,23 +642,45 @@ No pre-Broadway engagement recorded.
 | Marian Almond | Michelle O'Neill |
 | Morris Townsend | Jon Tenney |
 | Mrs. Montgomery | Lizbeth MacKay |
+| Unnamed role | Donald Moffat |
+| Unnamed role | Michael Cumpsty |
+| Unnamed role | Remak Ramsay |
+| Unnamed role | Richard Thompson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Townsend; Morris Townsend | Richard Thompson | Understudy/Swing |
+| Catherine Sloper | Michelle O'Neill | Understudy/Swing |
+| Dr. Austin Sloper | William Cain | Understudy/Swing |
+| Elizabeth Almond; Lavinia Penniman; Mrs. Montgomery | Amelia White | Understudy/Swing |
+| Maria; Marian Almond | Jenn Thompson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Townsend; Morris Townsend | Don Reilly | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music Arrangements | Robert Waldman |
 | composer (incidental music) | Robert Waldman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Philip Shneidman |
+| Director | Gerald Gutierrez |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | assistant to the director | Phil Schneidman |
 | director | Gerald Gutierrez |
 | lct director of development | Hattie K Jutagir |
@@ -522,6 +690,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Aaron Kung, Ilona Somogyi |
+| Assistant Lighting Designer | Damond Gallagher, Katy Orrick |
+| Assistant Set Designer | Eric Renschler, Shelley Barclay |
+| Costume Design | Jane Greenwood |
+| Hair Design | Angela Gari |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Aural Fixation |
 | costume designer | Jane Greenwood |
 | hair designer | Angela Gari |
 | lighting designer | Beverly Emmons |
@@ -532,6 +708,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Florie Seery |
+| LCT Assistant Company Manager | Mala Yee Mosher |
+| LCT Associate General Manager | Patrick Herold |
+| LCT Casting | Daniel Swee |
+| LCT Company Manager | Edward J Nelson |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Florie Seery |
 | lct casting | Daniel Swee |
@@ -543,6 +729,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Michael Brunner |
+| Stage Manager | Christopher C Wigle |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Michael Brunner |
 | stage manager | Christopher Wigle |
@@ -555,6 +745,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Dramaturg | Anne Cattaneo |
+| Original Music | Robert Waldman |
+| Photographer | T Charles Erickson |
+| Writer | Augustus Goetz, Ruth Goetz |
 | lct dramaturg | Anne Cattaneo |
 | playwright | Ruth Goetz |
 | production assistant | Bob E Gasper |
@@ -611,13 +805,9 @@ Years later, wealthy, independent, and single, Catherine still lives in the Wash
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

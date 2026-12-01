@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-03-14"
   opening: "1977-03-15"
   closing: "1977-03-26"
 counts:
-  previews: null
+  previews: 1
   performances: 11
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1977-03-15"
       end: "1977-03-26"
@@ -48,6 +48,15 @@ people:
     - role: "assistant to the producer"
       name: "Leslie Butler"
       person_id: "66662"
+    - role: "Assistant to the Producer"
+      name: "Leslie Butler"
+      person_id: "66662"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Dasha Epstein"
+      person_id: "21373"
   crew: []
   orchestra: []
   replacements: []
@@ -83,7 +92,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -109,7 +117,7 @@ sources:
 
 # Mark Twain Tonight!
 
-*Original play · opened 15 March 1977 at the Imperial Theatre (Broadway), New York*
+*Original play · opened 15 March 1977 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -120,12 +128,13 @@ Mark Twain Tonight! is a one-man play devised by Hal Holbrook, in which he depic
 | Field | Value |
 | --- | --- |
 | Opened | 1977-03-15 |
-| Previewed from | — |
+| Previewed from | 1977-03-14 |
+| Previews | 1 |
 | Closed | 1977-03-26 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -144,6 +153,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -160,6 +173,13 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant to the Producer | Leslie Butler |
+| Company Manager | Earl Shendell |
+| Press Assistant | Kevin Ottem |
+| Press Associate | Susan Bell |
+| Press Representative | Bill Evans |
+| Producer | Dasha Epstein, Emanuel Azenberg |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Leslie Butler |
 | company manager | Earl Shendell |
@@ -180,6 +200,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the Writings of | Mark Twain |
+| Manager | Jose Véga |
+| Production Assistant | Karen Wood, Mary Jo Slater |
+| Production Associate | Cathy B Blaser |
+| Production Supervisor | Bennett Thomson |
 | production assistant | Karen Wood |
 | production associate | Cathy Blaser |
 | production supervisor | Bennett Thomson |
@@ -204,7 +229,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

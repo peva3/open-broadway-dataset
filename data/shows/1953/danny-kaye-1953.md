@@ -14,12 +14,12 @@ dates:
   closing: "1953-04-26"
 counts:
   previews: null
-  performances: 0
+  performances: 128
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1953-01-18"
       end: "1953-04-26"
@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Marquis and Family"
+      person_id: "pbp-marquisandfamily"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,8 +87,20 @@ people:
       role: "conductor"
       name: "Jo Lombardi"
       person_id: "55765"
+    - department: "music"
+      role: "Conductor"
+      name: "Jo Lombardi"
+      person_id: "55765"
     - department: "direction"
       role: "director (staging)"
+      name: "David Bines"
+      person_id: "21548"
+    - department: "direction"
+      role: "Staging"
+      name: "David Bines"
+      person_id: "21548"
+    - department: "design"
+      role: "Lighting Design"
       name: "David Bines"
       person_id: "21548"
   producers: []
@@ -121,6 +140,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -141,7 +161,7 @@ sources:
 
 # Danny Kaye
 
-*Original production · opened 18 January 1953 at the Palace Theatre (Broadway), New York*
+*Original production · opened 18 January 1953 at the Palace Theatre, New York*
 
 ## Run
 
@@ -149,11 +169,12 @@ sources:
 | --- | --- |
 | Opened | 1953-01-18 |
 | Previewed from | 1953-01-18 |
+| Previews | unknown |
 | Closed | 1953-04-26 |
-| Performances | unknown |
+| Performances | 128 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -170,6 +191,7 @@ No pre-Broadway engagement recorded.
 | Performer | Darvas and Julia |
 | Performer | Fran Warren |
 | Performer | Peiro Brothers |
+| Performer | Marquis and Family |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -177,21 +199,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Jo Lombardi |
 | conductor | Jo Lombardi |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | David Bines |
 | director (staging) | David Bines |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Design | David Bines |
 
 ## Producing and Management
 
@@ -209,6 +239,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Pianist | Sammy Prager |
 | pianist | Sammy Prager |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -230,6 +261,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

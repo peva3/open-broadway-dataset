@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-01-22"
-  closing: null
+  closing: "1935-02-01"
 counts:
   previews: null
   performances: 15
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1935-01-22"
-      end: null
+      end: "1935-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pat"
+      performer: "Don Beddoe"
+      person_id: "pbp-donbeddoe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Basil Oxley"
+      performer: "Charles Croker King"
+      person_id: "16127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grasso"
+      performer: "Joseph Monneret De Villard"
+      person_id: "pbp-josephmonneretdevillard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schwartz"
+      performer: "Frederick Kaufman"
+      person_id: "36954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McTavish"
+      performer: "Allen Lee"
+      person_id: "pbp-allenlee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ilona; Ilona"
+      performer: "Clara Mahr"
+      person_id: "18513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Federal Official"
+      performer: "Walter W Shuttleworth"
+      person_id: "109349"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,14 +269,25 @@ people:
       role: "director (staging)"
       name: "AH Van Buren"
       person_id: "407"
+    - department: "direction"
+      role: "Staging"
+      name: "AH Van Buren"
+      person_id: "407"
     - department: "design"
       role: "scenic designer"
       name: "Karl Amend"
       person_id: "61876"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl O Amend"
+      person_id: "61923"
   producers:
     - role: "producer"
       name: "Inc. Birinski"
       person_id: "11663"
+    - role: "Producer"
+      name: "Birinski, Inc."
+      person_id: "pbp-birinskiinc"
   crew: []
   orchestra: []
   replacements: []
@@ -264,7 +324,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -286,7 +345,7 @@ sources:
 
 # Nowhere Bound
 
-*Original play · opened 22 January 1935 at the Imperial Theatre (Broadway), New York*
+*Original play · opened 22 January 1935 at the Imperial Theatre, New York*
 
 ## Run
 
@@ -294,12 +353,13 @@ sources:
 | --- | --- |
 | Opened | 1935-01-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-02-01 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Imperial Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -315,22 +375,29 @@ No pre-Broadway engagement recorded.
 | Al Pomo | Edward Raquello |
 | Another Turk | Franklin Heller |
 | Basil Oxley | CH Croker King |
+| Basil Oxley | Charles Croker King |
 | Chester | Sherling Oliver |
 | Dobbs | John Alexander |
 | Federal Official | W W Shuttleworth |
+| Federal Official | Walter W Shuttleworth |
 | Grasso | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Grasso | Joseph Monneret De Villard |
 | Guzik | Alexander Danaroff |
 | Ilona | Clara Mahr |
+| Ilona; Ilona | Clara Mahr |
 | Ipolita Romanescu | Miriam Goldina |
 | Jack Thurson | Matt Briggs |
 | Lajos | Nicholas Bela |
 | Maureen | Patricia Deering |
 | Maxa | Marshall Hale |
+| McTavish | Allen Lee |
 | Mr. Blum | Naum Zemach |
 | Mrs. Blum | Helene Rapport |
 | Pat | Donald Beddoe |
+| Pat | Don Beddoe |
 | Police Sergeant | G Swayne Gordon |
 | Schwartz | Fred Kaufman |
+| Schwartz | Frederick Kaufman |
 | State Senator Dalton | Oswald Yorke |
 | Tomski | Pierre De Ramey |
 | Von Prellwitz | Frederick Giermann |
@@ -342,6 +409,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -350,18 +421,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | AH Van Buren |
 | director (staging) | AH Van Buren |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Karl O Amend |
 | scenic designer | Karl Amend |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Birinski, Inc. |
 | producer | Inc. Birinski |
 
 ## Stage Crew
@@ -376,6 +450,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Leo Birinski |
 | playwright | Leo Birinski |
 
 ## Box Office
@@ -396,7 +471,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

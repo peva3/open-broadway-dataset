@@ -115,16 +115,33 @@ people:
       role: "director (staging)"
       name: "Anthony Hawtrey"
       person_id: "6176"
+    - department: "direction"
+      role: "Director"
+      name: "Anthony Hawtrey"
+      person_id: "6176"
     - department: "design"
       role: "scenic designer"
+      name: "Mary Purvis"
+      person_id: "76193"
+    - department: "design"
+      role: "Scenic Design"
       name: "Mary Purvis"
       person_id: "76193"
   producers:
     - role: "producer"
       name: "Joseph Kipness"
       person_id: "59728"
+    - role: "Producer"
+      name: "Jack Hylton"
+      person_id: "50350"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
   crew:
     - role: "stage manager"
+      name: "Prudence Williams"
+      person_id: "90466"
+    - role: "Stage Manager"
       name: "Prudence Williams"
       person_id: "90466"
   orchestra: []
@@ -197,6 +214,7 @@ Women of Twilight is a 1951 play by Sylvia Rayman that became a 1952 film direct
 | --- | --- |
 | Opened | 1952-03-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-03-08 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -230,6 +248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,24 +260,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Anthony Hawtrey |
 | director (staging) | Anthony Hawtrey |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Mary Purvis |
 | scenic designer | Mary Purvis |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Hylton, Joseph Kipness |
 | producer | Joseph Kipness |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Prudence Williams |
 | stage manager | Prudence Williams |
 
 ## Orchestra
@@ -266,6 +292,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sylvia Rayman |
 | playwright | Sylvia Rayman |
 
 ## Box Office

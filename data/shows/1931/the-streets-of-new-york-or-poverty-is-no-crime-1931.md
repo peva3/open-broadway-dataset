@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-10-06"
-  closing: null
+  closing: "1931-12-01"
 counts:
   previews: null
   performances: 87
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1931-10-06"
-      end: null
+      end: "1931-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Duke of Calcavella"
+      performer: "Anton Bundsmann"
+      person_id: "6314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniels; Ensemble"
+      performer: "Jock Munro"
+      person_id: "56179"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,10 +206,17 @@ people:
       role: "director (staging)"
       name: "Knowles Entrikin"
       person_id: "64079"
+    - department: "direction"
+      role: "Staging"
+      name: "Knowles Entrikin"
+      person_id: "64079"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York Repertory Company"
+      person_id: "pbp-newyorkrepertorycompany"
   crew: []
   orchestra: []
   replacements: []
@@ -232,7 +253,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -262,12 +282,13 @@ sources:
 | --- | --- |
 | Opened | 1931-10-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-12-01 |
 | Performances | 87 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -282,6 +303,7 @@ No pre-Broadway engagement recorded.
 | Captain Fairweather | A P Kaye |
 | Dan Puffy | Mervin Williams |
 | Daniels | Jock Munro |
+| Daniels; Ensemble | Jock Munro |
 | Edwards | Robert Turney |
 | Ensemble | Cecilia Lenihan |
 | Ensemble | Alvin Barrett |
@@ -299,12 +321,17 @@ No pre-Broadway engagement recorded.
 | Paul Fairweather | Sam Wren |
 | Puffy | Frank Conlan |
 | The Duke of Calcavella | Anton Bundsman |
+| The Duke of Calcavella | Anton Bundsmann |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -314,6 +341,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Knowles Entrikin |
 | director (staging) | Knowles Entrikin |
 
 ## Design
@@ -324,6 +352,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York Repertory Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -338,6 +367,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dion Boucicault |
 | playwright | Dion Boucicault |
 
 ## Box Office
@@ -358,7 +388,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

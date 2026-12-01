@@ -45,8 +45,15 @@ people:
     - role: "producer"
       name: "Jessica R Jenen"
       person_id: "55198"
+    - role: "Producer"
+      name: "Classic Stage Company"
+      person_id: "18746"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Piano"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -83,7 +90,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -110,6 +116,7 @@ sources:
 | --- | --- |
 | Opened | 2008-05-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2008-05-19 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -133,6 +140,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,6 +160,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Classic Stage Company |
 | producer | Jessica R Jenen |
 
 ## Stage Crew
@@ -157,7 +169,9 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano | Paul Ford |
 
 ## Other Credits
 
@@ -185,7 +199,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-09-15"
   opening: "1965-09-22"
   closing: "1965-11-06"
 counts:
-  previews: null
+  previews: 7
   performances: 52
   intermissions: 0
 runtime_minutes: null
@@ -51,12 +51,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Evalyn"
+      performer: "Arlene Francis"
+      person_id: "6570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie"
+      performer: "Robert Forster"
+      person_id: "94113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Ralph Meeker"
+      person_id: "91123"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Frankie; Sam"
+      performer: "Jim Oyster"
+      person_id: "55533"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
     - department: "design"
@@ -67,14 +98,35 @@ people:
       role: "scenic designer"
       name: "David Hays"
       person_id: "21829"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "producer"
+      name: "Martin Gabel"
+      person_id: "75255"
+    - role: "Producer"
       name: "Martin Gabel"
       person_id: "75255"
   crew:
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "Production Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
+    - role: "Stage Manager"
+      name: "Jim Oyster"
+      person_id: "55533"
   orchestra: []
   replacements: []
 box_office:
@@ -106,12 +158,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -137,7 +186,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1965-09-22 |
-| Previewed from | — |
+| Previewed from | 1965-09-15 |
+| Previews | 7 |
 | Closed | 1965-11-06 |
 | Performances | 52 |
 | Intermissions | 0 |
@@ -153,15 +203,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Evalyn | Arlene Francis |
+| Frankie | Robert Forster |
 | Performer | Arlene Francis |
 | Performer | Ralph Meeker |
 | Performer | Robert Forster |
+| Sam | Ralph Meeker |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frankie; Sam | Jim Oyster | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -171,12 +230,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Ann Roth |
 | scenic designer | David Hays |
 
@@ -184,12 +247,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Victor Samrock |
+| Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters |
+| Producer | Martin Gabel |
 | producer | Martin Gabel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Paul Foley |
+| Stage Manager | Jim Oyster |
 | production stage manager | Paul A Foley |
 
 ## Orchestra
@@ -200,6 +268,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Hanley |
 | playwright | William Hanley |
 
 ## Box Office
@@ -220,8 +289,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -229,7 +296,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

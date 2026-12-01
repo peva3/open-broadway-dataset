@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-09-11"
-  closing: null
+  closing: "1928-10-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1928-09-11"
-      end: null
+      end: "1928-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -171,7 +171,14 @@ people:
       role: "director (staging)"
       name: "Myron C Fagan"
       person_id: "83154"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Myron C Fagan"
+      person_id: "83154"
+  producers:
+    - role: "Producer"
+      name: "Myron C Fagan"
+      person_id: "83154"
   crew: []
   orchestra: []
   replacements: []
@@ -208,7 +215,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -238,12 +244,13 @@ sources:
 | --- | --- |
 | Opened | 1928-09-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-10-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -279,6 +286,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -287,6 +298,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Myron C Fagan |
 | director (staging) | Myron C Fagan |
 
 ## Design
@@ -295,7 +307,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Myron C Fagan |
 
 ## Stage Crew
 
@@ -309,6 +323,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Myron C Fagan |
 | playwright | Myron C Fagan |
 
 ## Box Office
@@ -329,7 +344,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

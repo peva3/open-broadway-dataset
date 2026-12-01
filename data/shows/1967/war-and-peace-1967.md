@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1967-03-21"
       end: "1967-06-17"
@@ -149,6 +149,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Napoleon; Pierre [Alternate]"
+      performer: "Keene Curtis"
+      person_id: "62943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karatayev; Kutusov"
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Christina Pickles"
+      person_id: "17872"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -165,6 +186,18 @@ people:
       role: "choreographer"
       name: "Rhoda Levine"
       person_id: "92384"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rhoda Levine"
+      person_id: "92384"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
     - department: "design"
       role: "lighting designer"
       name: "Gilbert V. Hemsley Jr."
@@ -177,8 +210,23 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer"
+      name: "APA Phoenix Repertory Company"
+      person_id: "450"
+    - role: "Producer"
       name: "APA Phoenix Repertory Company"
       person_id: "450"
   crew: []
@@ -238,7 +286,7 @@ sources:
 
 # War and Peace
 
-*Original play · opened 21 March 1967 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 21 March 1967 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -246,11 +294,12 @@ sources:
 | --- | --- |
 | Opened | 1967-03-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1967-06-17 |
 | Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -267,11 +316,14 @@ No pre-Broadway engagement recorded.
 | Bolkonski | Sydney Walker |
 | Countess Rostova | Dee Victor |
 | Dolokhov | Alan Fudge |
+| Karatayev; Kutusov | James Greene |
 | Kuragin | Marco St John |
 | Kusmich | Gordon Gould |
 | Kutusov | James Greene |
 | Lisa | Olivia Cole |
+| Maria | Christina Pickles |
 | Maria | Christine Pickles |
+| Napoleon; Pierre [Alternate] | Keene Curtis |
 | Narrator | Clayton Corzatte |
 | Natasha | Rosemary Harris |
 | Pierre | Stefan Gierasch |
@@ -285,6 +337,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -293,6 +349,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jack O'Brien |
+| Choreographer | Rhoda Levine |
+| Director | Ellis Rabb |
 | assistant director | Jack O'Brien |
 | choreographer | Rhoda Levine |
 | director | Ellis Rabb |
@@ -301,6 +360,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | Gilbert V. Hemsley Jr. |
+| Scenic Design | James Tilton |
 | costume designer | Nancy Potts |
 | lighting designer | Gilbert V. Hemsley Jr. |
 | scenic designer | James Tilton |
@@ -309,6 +371,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | APA Phoenix Repertory Company |
 | producer | APA Phoenix Repertory Company |
 
 ## Stage Crew
@@ -323,6 +386,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Robert David MacDonald |
+| Writer | Alfred Neumann, Erwin Piscator, Guntram Prufer |
 | playwright | Guntram Prufer |
 
 ## Box Office

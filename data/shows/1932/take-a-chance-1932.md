@@ -19,15 +19,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Apollo Theatre"
+      city: "New York"
+      start: "1932-11-26"
+      end: "1933-07-01"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Apollo Theatre"
-        city: "London"
-        start: "1932-11-26"
-        end: "1933-07-01"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -465,6 +465,146 @@ people:
       start: null
       end: null
       note: null
+    - character: "Boss; Mr. Krankel; Actor"
+      performer: "Lee Beggs"
+      person_id: "65562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Krankel; Thelma Green"
+      performer: "Josephine Dunn"
+      person_id: "60176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Runner"
+      performer: "John Fleming"
+      person_id: "57460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connolly; First Mate; Actor"
+      performer: "John Grant"
+      person_id: "57582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke Stanley; General Duquesne"
+      performer: "Jack Haley"
+      person_id: "50298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid; Dancer"
+      performer: "Julie Jenner"
+      person_id: "61198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boone's Wife; Toni Ray"
+      performer: "June Knight"
+      person_id: "61449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Consuelo Raleigh; Indian Girl"
+      performer: "Mitzi Mayfair"
+      person_id: "81237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lora; The Queen; Wanda Brill"
+      performer: "Ethel Merman"
+      person_id: "32134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeeves; Preacher; Actor"
+      performer: "Oscar Ragland"
+      person_id: "86261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louie Webb; Trapper"
+      performer: "Sid Silvers"
+      person_id: "100044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel Boone; Kenneth Raleigh; Ronald"
+      performer: "Jack Whiting"
+      person_id: "50748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Admirals"
+      performer: "Jack Armstrong"
+      person_id: "50051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor"
+      performer: "Andrew Carr"
+      person_id: "4669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ritz Quartet"
+      performer: "Edward Delridge"
+      person_id: "27814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor"
+      performer: "Al H Downing"
+      person_id: "1594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ritz Quartet"
+      performer: "Neil Evans"
+      person_id: "84119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actress"
+      performer: "Louise Seidel"
+      person_id: "69617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ritz Quartet"
+      performer: "William Stamm"
+      person_id: "111528"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -485,6 +625,26 @@ people:
       role: "composer/lyricist (additional)"
       name: "Vincent Youmans"
       person_id: "107487"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestration"
+      name: "William Daly"
+      person_id: "110464"
+    - department: "music"
+      role: "Orchestration"
+      name: "Stephen Jones"
+      person_id: "101302"
+    - department: "music"
+      role: "Orchestration"
+      name: "Edward Powell"
+      person_id: "28218"
+    - department: "music"
+      role: "Vocal Arrangements for Miss Merman's songs"
+      name: "Roger Edens"
+      person_id: "95378"
     - department: "direction"
       role: "choreographer"
       name: "Bobby Connolly"
@@ -493,11 +653,25 @@ people:
       role: "director (book direction)"
       name: "Edgar MacGregor"
       person_id: "26928"
+    - department: "direction"
+      role: "Musical Number Staging"
+      name: "Bobby Connolly"
+      person_id: "12262"
     - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
       person_id: "16630"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+  producers:
+    - role: "Producer"
+      name: "Buddy DeSylva"
+      person_id: "13416"
+    - role: "Producer"
+      name: "Laurence Schwab"
+      person_id: "65142"
   crew:
     - role: "assistant stage manager"
       name: "Jack Fleming"
@@ -505,8 +679,30 @@ people:
     - role: "stage manager"
       name: "O J Vanasse"
       person_id: "85608"
+    - role: "Stage Manager"
+      name: "O J Vanasse"
+      person_id: "85608"
+    - role: "Assistant Stage Manager"
+      name: "Jack Fleming"
+      person_id: "50242"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Evangeline Raleigh"
+      person_id: "32743"
+      character: "Actress"
+    - role: "Replacement Performer"
+      name: "Harry Peterson"
+      person_id: "44299"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Edward Shane"
+      person_id: "pbp-edwardshane"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Louise Seidel"
+      person_id: "69617"
+      character: "Maid"
 box_office:
   source: null
   first_week: null
@@ -536,19 +732,16 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -566,7 +759,7 @@ sources:
 
 # Take a Chance
 
-*Original musical · opened 26 November 1932 at the Apollo Theatre, London*
+*Original musical · opened 26 November 1932 at the Apollo Theatre, New York*
 
 ## Summary
 
@@ -578,33 +771,37 @@ Take a Chance (1932) is a musical with lyrics by B. G. De Sylva and music by Nac
 | --- | --- |
 | Opened | 1932-11-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-07-01 |
 | Performances | 243 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Apollo Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Apollo Theatre | London | 1932-11-26 | 1933-07-01 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Actor | Al Downing |
+| Actor | Al H Downing |
+| Actor | Andrew Carr |
 | Actress | Louise Carr |
+| Actress | Louise Seidel |
 | Actress | Sara Jane |
 | Andrew Raleigh | Douglas Wood |
 | Andrew Raleigh | "i" Douglas Wood |
+| Boone's Wife; Toni Ray | June Knight |
+| Boss; Mr. Krankel; Actor | Lee Beggs |
 | Butler | George Pauncefort |
 | Connolly (Blackmail) | John Grant |
+| Connolly; First Mate; Actor | John Grant |
 | Consuelo Raleigh | Mitzi Mayfair |
+| Consuelo Raleigh; Indian Girl | Mitzi Mayfair |
 | Dancer | Blanche Poston |
 | Dancer | Clark Leston |
 | Dancer | Dorothy Kal |
@@ -636,10 +833,16 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Mildred Webb |
 | Dancer | Paula King |
 | Dancer | Adelaide Raleigh |
+| Daniel Boone; Kenneth Raleigh; Ronald | Jack Whiting |
 | Duke Stanley | Jack Haley |
+| Duke Stanley; General Duquesne | Jack Haley |
 | Jeeves | Oscar Ragland |
+| Jeeves; Preacher; Actor | Oscar Ragland |
 | Kenneth Raleigh | Jack Whiting |
+| Lora; The Queen; Wanda Brill | Ethel Merman |
+| Louie Webb; Trapper | Sid Silvers |
 | Maid | Julie Jenner |
+| Maid; Dancer | Julie Jenner |
 | Member of The Admirals | Jack Armstrong |
 | Member of the Ritz Quartet | William Stamm |
 | Member of the Ritz Quartet | Edward Delridge |
@@ -647,17 +850,24 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Mike Caruso | Robert Gleckler |
 | Mike Caruso | Beal |
 | Mrs. Krankel (Blackmail) | Josephine Dunn |
+| Mrs. Krankel; Thelma Green | Josephine Dunn |
 | Performer (Humpty Dumpty) | Evangeline Raleigh |
 | Performer (Humpty Dumpty) | Andrew Carr |
 | Performer (Humpty Dumpty) | Lee Beggs |
 | Performer (Humpty Dumpty) | Louise Seidel |
+| Ritz Quartet | William Stamm |
 | Ritz Quartet | Chet Bree |
+| Ritz Quartet | Edward Delridge |
+| Ritz Quartet | Neil Evans |
+| Runner | John Fleming |
 | Runner (Eadie) | John Fleming |
 | The Admirals | Tommy Ladd |
 | The Admirals | Budd Kehlner |
+| The Admirals | Jack Armstrong |
 | The Admirals | Paul Pegue |
 | Toni Ray | June Knight |
 | Trapper | Sid Silvers |
+| Unnamed role | Royal Beal |
 | Wanda Brill | Ethel Merman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -666,10 +876,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Actress | Evangeline Raleigh | Replacement Performer |
+| Dancer | Harry Peterson | Replacement Performer |
+| Dancer | Edward Shane | Replacement Performer |
+| Maid | Louise Seidel | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestration | Edward Powell, Robert Russell Bennett, Stephen Jones, William Daly |
+| Vocal Arrangements for Miss Merman's songs | Roger Edens |
 | composer/lyricist (additional) | Vincent Youmans |
 | conductor | Max Meth |
 | lyricist | BG DeSylva |
@@ -679,6 +900,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Number Staging | Bobby Connolly |
 | choreographer | Bobby Connolly |
 | director (book direction) | Edgar MacGregor |
 
@@ -686,12 +908,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cleon Throckmorton |
 | costume designer | Charles Le Maire |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Charles L Hertzman |
+| Press Representative | Richard Maney |
+| Producer | Buddy DeSylva, Laurence Schwab |
 | general manager | Charles L Hertzman |
 | press representative | Richard Maney |
 
@@ -699,6 +925,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Fleming |
+| Stage Manager | O J Vanasse |
 | assistant stage manager | Jack Fleming |
 | stage manager | O J Vanasse |
 
@@ -710,6 +938,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dialogue | Sid Silvers |
+| Additional Songs | Vincent Youmans |
+| Book | Buddy DeSylva, Laurence Schwab |
+| Book Direction | Edgar MacGregor |
+| Conducted | Max Meth |
+| Frocks | Charles LeMaire, Kiviette |
+| Lyrics | Buddy DeSylva |
+| Music | Nacio Herb Brown, Richard A Whiting |
 | bookwriter | Sid Silvers |
 
 ## Box Office
@@ -731,16 +967,14 @@ Two small-time gamblers, Duke Stanley and Louie Webb, leave their carnival circu
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-02-05"
   opening: "1980-02-10"
   closing: "1980-03-09"
 counts:
-  previews: null
+  previews: 7
   performances: 32
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1980-02-10"
       end: "1980-03-09"
@@ -149,7 +149,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Domenico Soriano"
+      performer: "Lou Bedford"
+      person_id: "68868"
+      covers: null
+      start: null
+      end: null
+    - character: "Filumena Marturano"
+      performer: "Bernice Massi"
+      person_id: "9755"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana; Lucia"
+      performer: "Dorie DonVito"
+      person_id: "24606"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosalia Solimene"
+      performer: "Nina Dova"
+      person_id: "84918"
+      covers: null
+      start: null
+      end: null
+    - character: "Michele; Riccardo"
+      performer: "Bill Karnovsky"
+      person_id: "11174"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfredo Amoroso; Pasquale Nocella"
+      performer: "Gabor Morea"
+      person_id: "37422"
+      covers: null
+      start: null
+      end: null
+    - character: "First Waiter; Second Waiter; Umberto"
+      performer: "Robert Rigamonti"
+      person_id: "94735"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -161,6 +203,14 @@ people:
       role: "director"
       name: "Laurence Olivier"
       person_id: "65137"
+    - department: "direction"
+      role: "Director"
+      name: "Laurence Olivier"
+      person_id: "65137"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Larry Forde"
+      person_id: "64695"
     - department: "design"
       role: "hair designer"
       name: "Bobby Abbott"
@@ -173,6 +223,22 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raimonda Gaetani"
+      person_id: "90969"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raimonda Gaetani"
+      person_id: "90969"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Hair Design"
+      name: "Bobby Abbott"
+      person_id: "12235"
   producers:
     - role: "producer"
       name: "Danny O'Donovan"
@@ -180,6 +246,15 @@ people:
     - role: "producer (in association with)"
       name: "Mecca Productions"
       person_id: "77932"
+    - role: "Producer"
+      name: "Danny O'Donovan"
+      person_id: "21196"
+    - role: "Producer"
+      name: "Helen Montagu"
+      person_id: "45466"
+    - role: "Original Producer"
+      name: "Franco Zeffirelli"
+      person_id: "35136"
   crew:
     - role: "assistant stage manager"
       name: "Dorie DonVito"
@@ -190,6 +265,15 @@ people:
     - role: "stage manager"
       name: "Robert Rigamonti"
       person_id: "94735"
+    - role: "Production Stage Manager"
+      name: "Larry Forde"
+      person_id: "64695"
+    - role: "Stage Manager"
+      name: "Robert Rigamonti"
+      person_id: "94735"
+    - role: "Assistant Stage Manager"
+      name: "Dorie DonVito"
+      person_id: "24606"
   orchestra: []
   replacements: []
 box_office:
@@ -221,11 +305,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -248,7 +329,7 @@ sources:
 
 # Filumena
 
-*Revival play · opened 10 February 1980 at the St. James Theatre (Broadway), New York*
+*Revival play · opened 10 February 1980 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -259,12 +340,13 @@ Filumena Marturano (Neapolitan: [filuˈmɛːnə martuˈrɑːnə], Italian: [filu
 | Field | Value |
 | --- | --- |
 | Opened | 1980-02-10 |
-| Previewed from | — |
+| Previewed from | 1980-02-05 |
+| Previews | 7 |
 | Closed | 1980-03-09 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -297,7 +379,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfredo Amoroso; Pasquale Nocella | Gabor Morea | Understudy/Swing |
+| Diana; Lucia | Dorie DonVito | Understudy/Swing |
+| Domenico Soriano | Lou Bedford | Understudy/Swing |
+| Filumena Marturano | Bernice Massi | Understudy/Swing |
+| First Waiter; Second Waiter; Umberto | Robert Rigamonti | Understudy/Swing |
+| Michele; Riccardo | Bill Karnovsky | Understudy/Swing |
+| Rosalia Solimene | Nina Dova | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -309,12 +403,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Larry Forde |
+| Director | Laurence Olivier |
 | director | Laurence Olivier |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raimonda Gaetani |
+| Hair Design | Bobby Abbott |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Raimonda Gaetani |
 | hair designer | Bobby Abbott |
 | lighting designer | Thomas Skelton |
 | scenic designer | Raimonda Gaetani |
@@ -323,6 +423,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate General Manager | Charlotte W Wilcox |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Terence Erkkila |
+| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
+| General Press Representative | Seymour Krawitz |
+| Original Producer | Franco Zeffirelli |
+| Press Assistant | Scott H. Mauro |
+| Press Representative | Patricia Krawitz |
+| Producer | Danny O'Donovan, Helen Montagu |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Charlotte W Wilcox |
 | casting | Barry Moss |
@@ -338,6 +448,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dorie DonVito |
+| Production Stage Manager | Larry Forde |
+| Stage Manager | Robert Rigamonti |
 | assistant stage manager | Dorie DonVito |
 | production stage manager | Larry Forde |
 | stage manager | Robert Rigamonti |
@@ -350,6 +463,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| English Version | Keith Waterhouse, Willis Hall |
+| Photographer | Martha Swope |
+| Produced in Association with | Mecca Productions |
+| Speech Consultant | Edith Skinner |
+| Writer | Eduardo De Filippo |
 | playwright | Eduardo De Filippo |
 | production photographer | Martha Swope |
 | speech consultant | Edith Skinner |
@@ -375,15 +493,13 @@ In the play, Filumena memorably tells Domenico that "children are children, and 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

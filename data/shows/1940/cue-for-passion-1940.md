@@ -247,6 +247,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Reporter"
+      performer: "Melchor G Ferrer"
+      person_id: "78070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Waiter"
+      performer: "Leonard Keith"
+      person_id: "66400"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -255,17 +269,35 @@ people:
       role: "director"
       name: "Otto Preminger"
       person_id: "86374"
+    - department: "direction"
+      role: "Director"
+      name: "Otto Preminger"
+      person_id: "86374"
     - department: "design"
       role: "scenic designer"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Scenic Design"
       name: "Herbert Andrews"
       person_id: "46516"
   producers:
     - role: "producer"
       name: "Richard Meyers"
       person_id: "92984"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
+      name: "Richard Meyers"
+      person_id: "92984"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Scott Moore"
+      person_id: "99028"
+      character: "Detective"
 box_office:
   source: null
   first_week: null
@@ -328,6 +360,7 @@ sources:
 | --- | --- |
 | Opened | 1940-12-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-12-28 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -368,10 +401,12 @@ No pre-Broadway engagement recorded.
 | Paul Albert Keppler | Oscar Karlweis |
 | Photographer | Leonard Keith |
 | Photographer | Philip Faversham |
+| Photographer; Waiter | Leonard Keith |
 | Reporter | Ellen Love |
 | Reporter | Fred Sears |
 | Reporter | John Neilan |
 | Reporter | Melchor Ferrer |
+| Reporter | Melchor G Ferrer |
 | Vivienne Ames | Doris Nolan |
 | Waiter | Peter Gregg |
 
@@ -381,6 +416,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Detective | Scott Moore | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -389,18 +430,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Otto Preminger |
 | director | Otto Preminger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Herbert Andrews |
 | scenic designer | Herbert Andrews |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard Aldrich, Richard Meyers |
 | producer | Richard Meyers |
 
 ## Stage Crew
@@ -415,6 +459,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Chodorov, HS Kraft |
 | playwright | Edward Chodorov |
 
 ## Box Office

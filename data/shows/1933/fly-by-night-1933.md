@@ -107,6 +107,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bunny"
+      performer: "France Bendtsen"
+      person_id: "34516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Man"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,8 +129,15 @@ people:
       role: "director (staging)"
       name: "Murray Phillips"
       person_id: "83055"
+    - department: "direction"
+      role: "Staging"
+      name: "Murray Phillips"
+      person_id: "83055"
   producers:
     - role: "producer"
+      name: "Charles E Sullivan"
+      person_id: "16236"
+    - role: "Producer"
       name: "Charles E Sullivan"
       person_id: "16236"
   crew: []
@@ -185,6 +206,7 @@ sources:
 | --- | --- |
 | Opened | 1933-06-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -203,12 +225,14 @@ No pre-Broadway engagement recorded.
 | Billie | David Morris |
 | Bob | Alan Bunce |
 | Bunny | France Bendsten |
+| Bunny | France Bendtsen |
 | First Man | Al Berg |
 | Harry | Frank Shannon |
 | Hortense | Arlien Marshall |
 | Irene | Florence Arlington |
 | Jim | Paul Guilfoyle |
 | Ruth | Ruth Nugent |
+| Second Man | Anthony Ross |
 | Second Man | Anthony Ross |
 | Toby | Edgar Nelson |
 
@@ -218,6 +242,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +254,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Murray Phillips |
 | director (staging) | Murray Phillips |
 
 ## Design
@@ -236,6 +265,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles E Sullivan |
 | producer | Charles E Sullivan |
 
 ## Stage Crew
@@ -250,6 +280,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Richard F Flournoy |
 | playwright | Richard F Flournoy |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-09-12"
-  closing: null
+  closing: "1934-12-01"
 counts:
   previews: null
   performances: 93
@@ -22,7 +22,7 @@ venues:
     - name: "Belasco Theatre"
       city: "New York"
       start: "1934-09-12"
-      end: null
+      end: "1934-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -303,6 +303,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "George Khitov"
+      performer: "Walter Greaza"
+      person_id: "109081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Orthodox Priest"
+      performer: "A Ryder Keane"
+      person_id: "326"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -311,11 +325,22 @@ people:
       role: "director (staging)"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "direction"
+      role: "Staging"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "Producer"
+      name: "Elmer Rice"
+      person_id: "30168"
   crew: []
   orchestra: []
   replacements: []
@@ -352,7 +377,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -382,12 +406,13 @@ sources:
 | --- | --- |
 | Opened | 1934-09-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-12-01 |
 | Performances | 93 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -397,6 +422,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| An Orthodox Priest | A Ryder Keane |
 | An Orthodox Priest | Ryder Keane |
 | Colonel Jon Sturdza | William H Barwald |
 | Conrad Noli | Vincent Sherman |
@@ -414,6 +440,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peggy Burt |
 | Ensemble | Robert Rice |
 | General Michael Rakovski | Romaine Callender |
+| George Khitov | Walter Greaza |
 | George Khitov | Walter N Greaza |
 | Gherea | W J Hackett |
 | Giulia Crevellli | Fania Marinoff |
@@ -443,6 +470,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -451,17 +482,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elmer Rice |
 | director (staging) | Elmer Rice |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Elmer Rice |
 
 ## Stage Crew
 
@@ -475,6 +510,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Rice |
 | playwright | Elmer Rice |
 
 ## Box Office
@@ -495,7 +531,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

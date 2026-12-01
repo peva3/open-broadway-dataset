@@ -667,6 +667,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Stout Angel; First Cleaner; Voice in Shanty"
+      performer: "Josephine Byrd"
+      person_id: "60154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel/Townsperson; Third Woman"
+      performer: "Geneva Bythewood"
+      person_id: "38067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Gertrude De Verney"
+      person_id: "40211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Mammy Angel; Second Woman"
+      performer: "Anna Mae Fritz"
+      person_id: "5620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adam; Hezdrel"
+      performer: "Daniel L Haynes"
+      person_id: "20976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bass/Choir"
+      performer: "Tom Lee"
+      person_id: "105480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isaac; Mr. Deshee"
+      performer: "Charles H Moore"
+      person_id: "16410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Officer; Ham; Joshua"
+      performer: "Stanleigh Morrell"
+      person_id: "100830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaron; Choir Leader; Tenor/Choir"
+      performer: "McKinley Reeves"
+      person_id: "77922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Scout; Gambler; Prophet"
+      performer: "Ivan Sharp"
+      person_id: "49132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abraham; Archangel"
+      performer: "Jesse A Shipp"
+      person_id: "55095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ham; High Priest"
+      performer: "J Homer Tutt"
+      person_id: "49514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cain; The General"
+      performer: "Lou Vernon"
+      person_id: "68943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel/Townsperson; Cain's Girl; Fourth Woman"
+      performer: "Benveneta Washington"
+      person_id: "9518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Admiral"
+      performer: "Charles Winter Wood"
+      person_id: "17170"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -675,6 +780,14 @@ people:
       role: "musical director"
       name: "Hall Johnson"
       person_id: "42977"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hall Johnson"
+      person_id: "42977"
+    - department: "music"
+      role: "Assistant Choral Director"
+      name: "Evelyn Burwell"
+      person_id: "pbp-evelynburwell"
     - department: "direction"
       role: "technical director"
       name: "Edward Gardiner"
@@ -683,6 +796,14 @@ people:
       role: "director (staging)"
       name: "Marc Connelly"
       person_id: "71990"
+    - department: "direction"
+      role: "Staging"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Edward Gardiner"
+      person_id: "27907"
     - department: "design"
       role: "production designer"
       name: "Robert Edmond Jones"
@@ -691,6 +812,9 @@ people:
     - role: "producer"
       name: "Inc. Laurence Rivers"
       person_id: "65139"
+    - role: "Producer"
+      name: "Laurence Rivers, Inc."
+      person_id: "pbp-laurenceriversinc"
   crew:
     - role: "stage manager"
       name: "Claude E Archer"
@@ -698,8 +822,35 @@ people:
     - role: "general stage manager"
       name: "JA Curtis"
       person_id: "49847"
+    - role: "Stage Manager"
+      name: "Claude E Archer"
+      person_id: "18770"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Dinks Thomas"
+      person_id: "23602"
+      character: "A Slender Angel"
+    - role: "Replacement Performer"
+      name: "Ruth Carl"
+      person_id: "97087"
+      character: "Angel/Townsperson"
+    - role: "Replacement Performer"
+      name: "Geraldine Gooding"
+      person_id: "39983"
+      character: "Eve"
+    - role: "Replacement Performer"
+      name: "Sam Davis"
+      person_id: "98068"
+      character: "Gabriel"
+    - role: "Replacement Performer"
+      name: "Mabel Ridley"
+      person_id: "71088"
+      character: "King's Favorite"
+    - role: "Replacement Performer"
+      name: "Colington Hayes"
+      person_id: "19343"
+      character: "Master of Ceremonies"
 box_office:
   source: null
   first_week: null
@@ -761,6 +912,7 @@ sources:
 | --- | --- |
 | Opened | 1930-02-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-08-29 |
 | Performances | 640 |
 | Intermissions | 1 |
@@ -779,6 +931,10 @@ No pre-Broadway engagement recorded.
 | A Candidate Magician | Reginald Fenderson |
 | A Cook | Frances Smith |
 | A Slender Angel | Edna Thrower |
+| A Stout Angel; First Cleaner; Voice in Shanty | Josephine Byrd |
+| Aaron; Choir Leader; Tenor/Choir | McKinley Reeves |
+| Abraham; Archangel | Jesse A Shipp |
+| Adam; Hezdrel | Daniel L Haynes |
 | Alto/Choir | Viola Mickens |
 | Alto/Choir | Willie Mays |
 | Alto/Choir | Charlotte Junius |
@@ -788,7 +944,10 @@ No pre-Broadway engagement recorded.
 | Angel/Townsperson | Elsie Byrd |
 | Angel/Townsperson | Geneva Bythewood |
 | Angel/Townsperson | Amy Escamilla |
+| Angel/Townsperson; Cain's Girl; Fourth Woman | Benveneta Washington |
+| Angel/Townsperson; Third Woman | Geneva Bythewood |
 | Another Officer | Stanleigh Morrell |
+| Another Officer; Ham; Joshua | Stanleigh Morrell |
 | Archangel | Jesse A Shipp |
 | Babylonian Band | Tommy Russell |
 | Babylonian Band | Carl Shorter |
@@ -799,6 +958,7 @@ No pre-Broadway engagement recorded.
 | Baritone/Choir | Gerome Addison |
 | Baritone/Choir | Oliver Foster |
 | Baritone/Choir | Benjamin John Ragsdale |
+| Bass/Choir | Tom Lee |
 | Bass/Choir | "ii" Tom Lee |
 | Bass/Choir | Walter Meadows |
 | Bass/Choir | Cecil McNair |
@@ -806,11 +966,13 @@ No pre-Broadway engagement recorded.
 | Boy Gambler | Louis Kelsey |
 | Cain | Lou Vernon |
 | Cain the Sixth | James Fuller |
+| Cain; The General | Lou Vernon |
 | Child | Verdon Perdue |
 | Child | Viola Lewis |
 | Child | Wilbur Cohen Jr. |
 | Child | Willmay Davis |
 | Child | Fredia Longshaw |
+| Child | Gertrude De Verney |
 | Child | Margerette Thrower |
 | Child | Margery Bumgardner |
 | Child | Philistine Bumgardner |
@@ -819,16 +981,20 @@ No pre-Broadway engagement recorded.
 | Eve | Inez Richardson Wilson |
 | First Boy | Jazzlips Richardson Jr. |
 | First Cleaner | Josephine Byrd |
+| First Mammy Angel; Second Woman | Anna Mae Fritz |
 | First Scout | Ivan Sharp |
+| First Scout; Gambler; Prophet | Ivan Sharp |
 | First Woman | Dinks Thomas |
 | Flatfoot | Freddie Archibald |
 | Fourth Woman | Benveneta Washington |
 | Gabriel | Wesley Hill |
 | Gambler | Colington Hayes |
 | Ham | Homer Tutt |
+| Ham; High Priest | J Homer Tutt |
 | Head Magician | Arthur Porter |
 | Hezdrel | Daniel L Haynes |
 | Isaac | Charles H Moore |
+| Isaac; Mr. Deshee | Charles H Moore |
 | Jacob | Edgar Burks |
 | King of Babylon | Jay Mondaaye |
 | King's Favorite | Constance Van Dyke |
@@ -862,6 +1028,7 @@ No pre-Broadway engagement recorded.
 | Tenor/Choir | Joe Loomis |
 | Tenor/Choir | John Warner |
 | Tenor/Choir | Arthur Foster |
+| The Admiral | Charles Winter Wood |
 | The Admiral | Charles Wood |
 | The Lord | Richard B Harrison |
 | Third Boy | Reginald Bythewood |
@@ -874,16 +1041,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Slender Angel | Dinks Thomas | Replacement Performer |
+| Angel/Townsperson | Ruth Carl | Replacement Performer |
+| Eve | Geraldine Gooding | Replacement Performer |
+| Gabriel | Sam Davis | Replacement Performer |
+| King's Favorite | Mabel Ridley | Replacement Performer |
+| Master of Ceremonies | Colington Hayes | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Choral Director | Evelyn Burwell |
+| Musical Director | Hall Johnson |
 | musical director | Hall Johnson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Marc Connelly |
+| Technical Director | Edward Gardiner |
 | director (staging) | Marc Connelly |
 | technical director | Edward Gardiner |
 
@@ -897,6 +1079,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | CG Stewart |
+| General Press Representative | Joseph Robie |
+| Press Representative | Ethel Gordon |
+| Producer | Laurence Rivers, Inc. |
 | general manager | CG Stewart |
 | general press representative | Joseph Robie |
 | press representative | Ethel Gordon |
@@ -906,6 +1092,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Claude E Archer |
 | general stage manager | JA Curtis |
 | stage manager | Claude E Archer |
 
@@ -917,6 +1104,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | Robert Edmond Jones |
+| Suggested by Southern Sketches "Ol' Man Adam an' His Chillun" | Roark Bradford |
+| Writer | Marc Connelly |
 | bookwriter | Marc Connelly |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

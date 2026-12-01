@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-02-07"
   opening: "1977-02-10"
   closing: "1977-04-30"
 counts:
-  previews: null
+  previews: 4
   performances: 92
   intermissions: 1
 runtime_minutes: null
@@ -64,16 +64,33 @@ people:
       role: "technical director"
       name: "Mitch Miller"
       person_id: "81172"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Mitch Miller"
+      person_id: "81172"
     - department: "design"
       role: "lighting designer"
+      name: "Andrea Wilson"
+      person_id: "4605"
+    - department: "design"
+      role: "Lighting Design"
       name: "Andrea Wilson"
       person_id: "4605"
   producers:
     - role: "producer"
       name: "Leonard Friedman"
       person_id: "66375"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Leonard Friedman"
+      person_id: "66375"
   crew:
     - role: "production stage manager"
+      name: "Larry Bussard"
+      person_id: "64660"
+    - role: "Stage Manager"
       name: "Larry Bussard"
       person_id: "64660"
   orchestra: []
@@ -111,7 +128,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -138,7 +154,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1977-02-10 |
-| Previewed from | — |
+| Previewed from | 1977-02-07 |
+| Previews | 4 |
 | Closed | 1977-04-30 |
 | Performances | 92 |
 | Intermissions | 1 |
@@ -163,6 +180,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -175,18 +196,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Technical Director | Mitch Miller |
 | technical director | Mitch Miller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Andrea Wilson |
 | lighting designer | Andrea Wilson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jon Wilner, The Blaine Thompson Agency |
+| Company Manager | Mark Bramble |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| Press Representative | C George Willard |
+| Producer | Arthur Cantor, Leonard Friedman |
 | advertising | Jon Wilner |
 | company manager | Mark Bramble |
 | general manager | Jack Schlissel |
@@ -197,6 +225,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Larry Bussard |
 | production stage manager | Larry Bussard |
 
 ## Orchestra
@@ -207,6 +236,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Comden's Gowns Executed | John Fitzpatrick |
+| Miss Comden's gowns | Donald Brooks |
+| Photographer | Martha Swope |
+| Pianist | Julian Stein, Paul Trueblood |
 | costumes (gowns) | John Fitzpatrick |
 | production photographer | Martha Swope |
 
@@ -228,7 +261,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

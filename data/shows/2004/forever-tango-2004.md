@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-07-20"
   opening: "2004-07-24"
   closing: "2004-11-28"
 counts:
-  previews: null
+  previews: 6
   performances: 114
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "2004-07-24"
       end: "2004-11-28"
@@ -238,6 +238,74 @@ people:
       role: "orchestra director"
       name: "Victor Lavallén"
       person_id: "107197"
+    - department: "direction"
+      role: "Orchestra Director"
+      name: "Victor Lavallén"
+      person_id: "107197"
+    - department: "direction"
+      role: "Director"
+      name: "Luis Bravo"
+      person_id: "70121"
+    - department: "direction"
+      role: "Choreography"
+      name: "Marcelo Bernadaz"
+      person_id: "72136"
+    - department: "direction"
+      role: "Choreography"
+      name: "Sandra Bootz"
+      person_id: "98464"
+    - department: "direction"
+      role: "Choreography"
+      name: "Melina Brufman"
+      person_id: "78072"
+    - department: "direction"
+      role: "Choreography"
+      name: "Marcela Durán"
+      person_id: "72100"
+    - department: "direction"
+      role: "Choreography"
+      name: "Francisco Forquera"
+      person_id: "35117"
+    - department: "direction"
+      role: "Choreography"
+      name: "Verónica Gardella"
+      person_id: "107054"
+    - department: "direction"
+      role: "Choreography"
+      name: "Claudio Gonazalez"
+      person_id: "18875"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Alejandra Gutty"
+      person_id: "2413"
+    - department: "direction"
+      role: "Choreography"
+      name: "Natalia Hills"
+      person_id: "83772"
+    - department: "direction"
+      role: "Choreography"
+      name: "Laura Marcarie"
+      person_id: "64965"
+    - department: "direction"
+      role: "Choreography"
+      name: "Gabriel Ortega"
+      person_id: "37443"
+    - department: "direction"
+      role: "Choreography"
+      name: "Juan Paulo Horvath"
+      person_id: "60594"
+    - department: "direction"
+      role: "Choreography"
+      name: "Guillermina Quiroga"
+      person_id: "42152"
+    - department: "direction"
+      role: "Choreography"
+      name: "Jorge Torres"
+      person_id: "59288"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carlos Vera"
+      person_id: "14539"
     - department: "design"
       role: "costume designer"
       name: "Argemira Affonso"
@@ -254,15 +322,47 @@ people:
       role: "sound designer"
       name: "Mike Miller"
       person_id: "79619"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Luis Bravo"
+      person_id: "70121"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miro Affonso"
+      person_id: "pbp-miroaffonso"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mike Miller"
+      person_id: "79619"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
   producers:
     - role: "producer"
       name: "Jack Utsick Presents"
       person_id: "50715"
+    - role: "Producer"
+      name: "Jack Utsick Presents"
+      person_id: "50715"
+    - role: "Producer"
+      name: "BACI Worldwide, LLC"
+      person_id: "pbp-baciworldwidellc"
   crew:
     - role: "production manager"
       name: "Carlos Diaz"
       person_id: "14503"
     - role: "stage manager"
+      name: "Jorge González"
+      person_id: "59284"
+    - role: "Production Manager"
+      name: "Carlos Diaz"
+      person_id: "14503"
+    - role: "Stage Manager"
       name: "Jorge González"
       person_id: "59284"
   orchestra:
@@ -289,6 +389,34 @@ people:
     - instrument: "violin"
       performer: "Rodion Boshoer"
       person_id: "95299"
+      chair: null
+    - instrument: "Bass"
+      performer: "Pablo Motta"
+      person_id: "86532"
+      chair: null
+    - instrument: "Cello"
+      performer: "Patricio Villarejo"
+      person_id: "87136"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Gustavo Casenave"
+      person_id: "42291"
+      chair: null
+    - instrument: "Piano"
+      performer: "Jorge Vernieri"
+      person_id: "59290"
+      chair: null
+    - instrument: "Viola"
+      performer: "Alexander Sechkin"
+      person_id: "2698"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rodion Boshoer"
+      person_id: "95299"
+      chair: null
+    - instrument: "Violin"
+      performer: "Abraham Becker"
+      person_id: "pbp-abrahambecker"
       chair: null
   replacements: []
 box_office:
@@ -398,7 +526,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -419,19 +546,20 @@ sources:
 
 # Forever Tango
 
-*Revival revue · opened 24 July 2004 at the Shubert Theatre (Broadway), New York*
+*Revival revue · opened 24 July 2004 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2004-07-24 |
-| Previewed from | — |
+| Previewed from | 2004-07-20 |
+| Previews | 6 |
 | Closed | 2004-11-28 |
 | Performances | 114 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -477,6 +605,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -485,6 +617,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Alejandra Gutty, Carlos Vera |
+| Choreography | Claudio Gonazalez, Francisco Forquera, Gabriel Ortega, Guillermina Quiroga, Jorge Torres, Juan Paulo Horvath, Laura Marcarie, Marcela Durán, Marcelo Bernadaz, Melina Brufman, Natalia Hills, Sandra Bootz, Verónica Gardella |
+| Director | Luis Bravo |
+| Orchestra Director | Victor Lavallén |
 | choreographer | Carolina Zokalski |
 | orchestra director | Victor Lavallén |
 
@@ -492,6 +628,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miro Affonso |
+| Hair Design | Jean Luc Don Vito |
+| Lighting Design | Luis Bravo |
+| Make-Up Design | Jean Luc Don Vito |
+| Sound Design | Mike Miller |
 | costume designer | Argemira Affonso |
 | hair designer | Jean Luc Don Vito |
 | lighting designer | Luis Bravo |
@@ -501,6 +642,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Oscar Leguizamón |
+| General Manager | Mary Evelyn Card |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | Renee Miller Mutchnik |
+| Press Representative | Carrie Friedman, Don Summa, Rick Miramontez, Tom D'Ambrosio |
+| Producer | BACI Worldwide, LLC, Jack Utsick Presents |
 | company manager | Oscar Leguizamón |
 | general manager | Mary Evelyn Card |
 | marketing | Renee Miller Mutchnik |
@@ -511,6 +658,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Carlos Diaz |
+| Stage Manager | Jorge González |
 | production manager | Carlos Diaz |
 | stage manager | Jorge González |
 
@@ -518,6 +667,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Pablo Motta |
+| Cello | Patricio Villarejo |
+| Keyboard | Gustavo Casenave |
+| Piano | Jorge Vernieri |
+| Viola | Alexander Sechkin |
+| Violin | Abraham Becker, Rodion Boshoer |
 | bass | Pablo Motta |
 | cello | Patricio Villarejo |
 | keyboards | Gustavo Casenave |
@@ -529,6 +684,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bandoneon | Carlos Niesi, Jorge Trivisonno, Santos Maggi, Victor Lavallén |
+| Creator | Luis Bravo |
+| Dance Captain | Jorge Torres |
+| Presenter | Gregory Young, Nick Litrenta |
 | conceiver | Luis Bravo |
 | dance captain | Jorge Torres |
 | music arrangements | Lisandro Adrover |
@@ -565,7 +724,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

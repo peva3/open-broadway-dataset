@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-05-14"
   opening: "1974-05-18"
   closing: "1974-08-31"
 counts:
-  previews: null
+  previews: 6
   performances: 121
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1974-05-18"
       end: "1974-08-31"
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nurse"
+      performer: "Ian Taylor"
+      person_id: "pbp-iantaylor"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +143,16 @@ people:
       role: "composer (incidental music)"
       name: "Jim Dale"
       person_id: "55467"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Jim Dale"
+      person_id: "55467"
     - department: "direction"
       role: "director"
+      name: "Frank Dunlop"
+      person_id: "35405"
+    - department: "direction"
+      role: "Director"
       name: "Frank Dunlop"
       person_id: "35405"
     - department: "design"
@@ -148,6 +163,18 @@ people:
       role: "lighting designer"
       name: "David Watson"
       person_id: "22406"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Watson"
+      person_id: "22406"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -155,6 +182,9 @@ people:
     - role: "producer (original producer)"
       name: "Young Vic"
       person_id: "112326"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Gordon Monsen"
@@ -162,8 +192,84 @@ people:
     - role: "production stage manager"
       name: "Lawrence Spiegel"
       person_id: "65387"
+    - role: "Production Stage Manager"
+      name: "Lawrence Spiegel"
+      person_id: "65387"
+    - role: "Stage Manager"
+      name: "Gordon Monsen"
+      person_id: "41324"
+    - role: "Stage Manager"
+      name: "Norman Abrams"
+      person_id: "85352"
+    - role: "Assistant Stage Manager"
+      name: "George Connolly"
+      person_id: "38537"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Hugh Hastings"
+      person_id: "47674"
+      character: "Argante; Geronte"
+    - role: "Replacement Performer"
+      name: "George Connolly"
+      person_id: "38537"
+      character: "Carlo; Headwaiter; Sylvestro"
+    - role: "Replacement Performer"
+      name: "John Horn"
+      person_id: "57748"
+      character: "Carlo; Scapino"
+    - role: "Replacement Performer"
+      name: "J Frank Lucas"
+      person_id: "49430"
+      character: "Geronte"
+    - role: "Replacement Performer"
+      name: "Melanie Chartoff"
+      person_id: "pbp-melaniechartoff"
+      character: "Giacinta"
+    - role: "Replacement Performer"
+      name: "Connie Forslund"
+      person_id: "19449"
+      character: "Giacinta; Waitress; Zerbinetta"
+    - role: "Replacement Performer"
+      name: "Jenny Austen"
+      person_id: "54638"
+      character: "Giacinta; Zerbinetta"
+    - role: "Replacement Performer"
+      name: "Barry Michlin"
+      person_id: "8573"
+      character: "Headwaiter"
+    - role: "Replacement Performer"
+      name: "Phil Killian"
+      person_id: "89587"
+      character: "Headwaiter; Leandro; Ottavio"
+    - role: "Replacement Performer"
+      name: "Alan Coates"
+      person_id: "1784"
+      character: "Leandro; Ottavio"
+    - role: "Replacement Performer"
+      name: "Glenn Walken"
+      person_id: "41005"
+      character: "Leandro; Ottavio"
+    - role: "Replacement Performer"
+      name: "Michael Sklar"
+      person_id: "pbp-michaelsklar"
+      character: "Nurse"
+    - role: "Replacement Performer"
+      name: "Barry Evans"
+      person_id: "8529"
+      character: "Ottavio"
+    - role: "Replacement Performer"
+      name: "Norman Abrams"
+      person_id: "85352"
+      character: "Waiter; Waiter"
+    - role: "Replacement Performer"
+      name: "Holly Villaire"
+      person_id: "47162"
+      character: "Waitress; Giacinta; Zerbinetta"
+    - role: "Replacement Performer"
+      name: "Yuye Fernandes"
+      person_id: "112359"
+      character: "Zerbinetta"
 box_office:
   source: null
   first_week: null
@@ -196,7 +302,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -221,7 +326,7 @@ sources:
 
 # Scapino
 
-*Original play · opened 18 May 1974 at the Circle in the Square (Broadway), New York*
+*Original play · opened 18 May 1974 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -234,12 +339,13 @@ In 1974 Frank Dunlop was nominated for the Drama Desk Award for Outstanding Dire
 | Field | Value |
 | --- | --- |
 | Opened | 1974-05-18 |
-| Previewed from | — |
+| Previewed from | 1974-05-14 |
+| Previews | 6 |
 | Closed | 1974-08-31 |
 | Performances | 121 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -257,6 +363,7 @@ No pre-Broadway engagement recorded.
 | Headwaiter | Hugh Hastings |
 | Leandro | Jeremy James Taylor |
 | Nurse | Lotti Taylor |
+| Nurse | Ian Taylor |
 | Ottavio | Christopher Hastings |
 | Scapino | Jim Dale |
 | Sylvestro | Gavin Reed |
@@ -271,22 +378,48 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Argante; Geronte | Hugh Hastings | Replacement Performer |
+| Carlo; Headwaiter; Sylvestro | George Connolly | Replacement Performer |
+| Carlo; Scapino | John Horn | Replacement Performer |
+| Geronte | J Frank Lucas | Replacement Performer |
+| Giacinta | Melanie Chartoff | Replacement Performer |
+| Giacinta; Waitress; Zerbinetta | Connie Forslund | Replacement Performer |
+| Giacinta; Zerbinetta | Jenny Austen | Replacement Performer |
+| Headwaiter | Barry Michlin | Replacement Performer |
+| Headwaiter; Leandro; Ottavio | Phil Killian | Replacement Performer |
+| Leandro; Ottavio | Alan Coates | Replacement Performer |
+| Leandro; Ottavio | Glenn Walken | Replacement Performer |
+| Nurse | Michael Sklar | Replacement Performer |
+| Ottavio | Barry Evans | Replacement Performer |
+| Waiter; Waiter | Norman Abrams | Replacement Performer |
+| Waitress; Giacinta; Zerbinetta | Holly Villaire | Replacement Performer |
+| Zerbinetta | Yuye Fernandes | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Jim Dale |
 | composer (incidental music) | Jim Dale |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Dunlop |
 | director | Frank Dunlop |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carl Toms |
+| Lighting Design | David Watson |
+| Scenic Design | Carl Toms |
 | costume designer | Carl Toms |
 | lighting designer | David Watson |
 
@@ -294,6 +427,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Circle in the Square General Press Representative | Merle Debuskey |
+| Company Manager | William Conn |
+| Press Representative | Susan L Schulman |
+| Producer | Circle in the Square |
 | advertising | Don Josephson |
 | circle in the square general press representative | Merle Debuskey |
 | company manager | William Conn |
@@ -305,6 +443,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | George Connolly |
+| Production Stage Manager | Lawrence Spiegel |
+| Stage Manager | Gordon Monsen, Norman Abrams |
 | production stage manager | Lawrence Spiegel |
 | stage manager | Gordon Monsen |
 
@@ -316,6 +457,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the 1671 Commedia dell'Arte play <i>Les Fourberies de Scapin</i> by | Molière |
+| Book Adaptor | Frank Dunlop, Jim Dale |
+| Photographer | Martha Swope |
 | playwright | Molière |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -338,7 +482,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

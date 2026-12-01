@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-04-23"
-  closing: null
+  closing: "1928-04-30"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1928-04-23"
-      end: null
+      end: "1928-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Farrand Truxton"
+      performer: "Jesse W. Le Roy"
+      person_id: "pbp-jessewleroy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ames"
+      performer: "Thomas McElhany"
+      person_id: "104638"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,10 +136,17 @@ people:
       role: "director (staging)"
       name: "Frank McCormack"
       person_id: "35744"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank McCormack"
+      person_id: "35744"
   producers:
     - role: "producer"
       name: "Inc. Hilmas Productions"
       person_id: "47073"
+    - role: "Producer"
+      name: "Hilmas Productions, Inc."
+      person_id: "pbp-hilmasproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -162,7 +183,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +212,13 @@ sources:
 | --- | --- |
 | Opened | 1928-04-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -207,6 +228,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ames | Thomas McElhany |
 | Ames | Tom McElhany |
 | Anne Thorne | Ruth Thomas |
 | Betty Kidder | Grace Valentine |
@@ -214,6 +236,7 @@ No pre-Broadway engagement recorded.
 | Denby Kidder | Neil Pratt |
 | Detective Carrol | John Ferguson |
 | Farrand Truxton | Jesse Le Roy |
+| Farrand Truxton | Jesse W. Le Roy |
 | Maggie | Lida Kane |
 | Policeman | Jack Klendon |
 | Teddy Horton | Raymond Van Sickle |
@@ -226,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank McCormack |
 | director (staging) | Frank McCormack |
 
 ## Design
@@ -244,6 +272,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Hilmas Productions, Inc. |
 | producer | Inc. Hilmas Productions |
 
 ## Stage Crew
@@ -256,7 +285,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Source Material (from a story) | Frederic S. Isham |
+| Writer | Stephen Gardner Champlin |
 
 ## Box Office
 
@@ -276,7 +308,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

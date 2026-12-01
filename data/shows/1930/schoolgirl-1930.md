@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-11-20"
-  closing: null
+  closing: "1930-12-01"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1930-11-20"
-      end: null
+      end: "1930-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rena Fairchild"
+      performer: "Lois Holmes"
+      person_id: "68334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelia"
+      performer: "Elizabeth Taylor"
+      person_id: "29774"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,8 +164,15 @@ people:
       role: "director"
       name: "A W Pezet"
       person_id: "371"
+    - department: "direction"
+      role: "Director"
+      name: "A W Pezet"
+      person_id: "371"
   producers:
     - role: "producer"
+      name: "Henry B Forbes"
+      person_id: "45995"
+    - role: "Producer"
       name: "Henry B Forbes"
       person_id: "45995"
   crew: []
@@ -190,7 +211,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,12 +240,13 @@ sources:
 | --- | --- |
 | Opened | 1930-11-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-12-01 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -238,6 +259,7 @@ No pre-Broadway engagement recorded.
 | Belinda | Margie Woods |
 | Boggsy | Walter Rivers |
 | Celia Morgan | Hilda Haywood Howe |
+| Cornelia | Elizabeth Taylor |
 | Cornelia | "iii" Elizabeth Taylor |
 | Dave Montague | Michael Barr |
 | George Bradshaw | Charles Waldron |
@@ -250,6 +272,7 @@ No pre-Broadway engagement recorded.
 | Naomi Bradshaw | Joanna Roos |
 | Nicky | Levin Houston |
 | Paula | Ernestine Hornady |
+| Rena Fairchild | Lois Holmes |
 | Rena Fairchild | Lois Jesson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -257,6 +280,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -266,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | A W Pezet |
 | director | A W Pezet |
 
 ## Design
@@ -276,6 +304,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Henry B Forbes |
 | producer | Henry B Forbes |
 
 ## Stage Crew
@@ -290,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | A W Pezet, Carman Barnes |
 | playwright | A W Pezet |
 
 ## Box Office
@@ -310,7 +340,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -29,13 +29,23 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Performer"
+      performer: "Yanni"
+      person_id: "112229"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
       name: "James L Nederlander"
       person_id: "51770"
   crew: []
@@ -70,12 +80,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -115,6 +123,7 @@ At least sixteen of Yanni's albums have peaked at No. 1 in Billboard's "Top New 
 | --- | --- |
 | Opened | 1993-06-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1993-06-13 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -128,11 +137,19 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Performer | Yanni |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -150,6 +167,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James L Nederlander |
 | producer | James L Nederlander |
 
 ## Stage Crew
@@ -185,7 +203,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -195,7 +212,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

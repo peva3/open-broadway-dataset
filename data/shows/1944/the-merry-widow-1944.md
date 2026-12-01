@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1944-10-07"
-  closing: null
+  closing: "1944-11-04"
 counts:
   previews: null
   performances: 32
@@ -23,7 +23,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1944-10-07"
-      end: null
+      end: "1944-11-04"
       note: null
   pre_broadway:
     flagged: false
@@ -381,6 +381,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gaston; The King"
+      performer: "John Harrold"
+      person_id: "57665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet; Margot"
+      performer: "Alice Borbus"
+      person_id: "3161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet; Frou-Frou"
+      performer: "Mary Broussard"
+      person_id: "75631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Guest"
+      performer: "Connie Clark"
+      person_id: "19436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Do-Do"
+      performer: "Barbara Heath"
+      person_id: "8249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet; Lo-Lo"
+      performer: "Annette Norman"
+      person_id: "5997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Guest"
+      performer: "Ward Richard"
+      person_id: "109440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet; Jou-Jou"
+      performer: "Teddi Sanders"
+      person_id: "103320"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -397,12 +453,24 @@ people:
       role: "conductor"
       name: "Fritz Zweig"
       person_id: "37222"
+    - department: "music"
+      role: "Conductor"
+      name: "Fritz Zweig"
+      person_id: "37222"
     - department: "direction"
       role: "director"
       name: "Felix Brentano"
       person_id: "33602"
     - department: "direction"
       role: "choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Director"
+      name: "Felix Brentano"
+      person_id: "33602"
+    - department: "direction"
+      role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
     - department: "design"
@@ -413,12 +481,30 @@ people:
       role: "costume designer"
       name: "Walter Florell"
       person_id: "109058"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Walter Florell"
+      person_id: "109058"
   producers:
     - role: "producer"
       name: "Yolanda Mero Irian"
       person_id: "112290"
+    - role: "Producer"
+      name: "Yolanda Mero Irian"
+      person_id: "112290"
+    - role: "Producer"
+      name: "The New Opera Company"
+      person_id: "pbp-thenewoperacompany"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Original Viennese Libretto based on \"L'Attache d'Ambassade\""
+      performer: "Henri Meilhac"
+      person_id: "45914"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -452,10 +538,8 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -491,12 +575,13 @@ The operetta has enjoyed extraordinary international success since its 1905 prem
 | --- | --- |
 | Opened | 1944-10-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1944-11-04 |
 | Performances | 32 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -516,10 +601,15 @@ No pre-Broadway engagement recorded.
 | Ballet | Jeffrey Longe |
 | Ballet | Barbara Gaye |
 | Ballet | Rita Charise |
+| Ballet; Frou-Frou | Mary Broussard |
+| Ballet; Jou-Jou | Teddi Sanders |
+| Ballet; Lo-Lo | Annette Norman |
+| Ballet; Margot | Alice Borbus |
 | Cascada | Dennis Dengate |
 | Clo-Clo | Lisette Verea |
 | Dancer | Jack Gansert |
 | Dancer | Nina Popova |
+| Dancer; Do-Do | Barbara Heath |
 | Do-Do | Babs Heath |
 | Ensemble | Stanton Barrett |
 | Ensemble | Colin Harvey |
@@ -540,7 +630,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mary Rankin |
 | Ensemble | Maxine Schraeder |
 | Ensemble | Beatrice Gordon |
+| Ensemble; Guest | Ward Richard |
+| Ensemble; Guest | Connie Clark |
 | Frou-Frou | Mary Broussard |
+| Gaston; The King | John Harrold |
 | General Bardini | Gordon Dilworth |
 | Guest | Ward Richard |
 | Jolodon | Nils Landin |
@@ -563,10 +656,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Fritz Zweig |
 | composer | Franz Lehár |
 | conductor | Fritz Zweig |
 | lyricist | Adrian Ross |
@@ -575,6 +673,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Director | Felix Brentano |
 | choreographer | George Balanchine |
 | director | Felix Brentano |
 
@@ -582,6 +682,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Walter Florell |
+| Scenic Design | Howard Bay |
 | costume designer | Walter Florell |
 | scenic designer | Howard Bay |
 
@@ -589,6 +691,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The New Opera Company, Yolanda Mero Irian |
 | producer | Yolanda Mero Irian |
 
 ## Stage Crew
@@ -597,12 +700,19 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Original Viennese Libretto based on "L'Attache d'Ambassade" | Henri Meilhac |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Ben Roberts, Sidney Sheldon |
+| Lyrics | Adrian Ross |
+| Music | Franz Lehár, Robert Stoltz |
+| Original Viennese Libretto to "Die Lustige Witwe" | Leo Stein, Victor Leon |
+| Special Lyrics | Edward Gilbert |
 | bookwriter | Leo Stein |
 
 ## Box Office
@@ -623,10 +733,8 @@ The operetta originally had no overture. Lehár wrote one for the 400th performa
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.

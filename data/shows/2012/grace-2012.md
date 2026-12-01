@@ -13,13 +13,13 @@ dates:
   opening: "2012-10-04"
   closing: "2013-01-06"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 108
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2012-10-04"
       end: "2013-01-06"
@@ -58,7 +58,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Steve"
+      performer: "Paul Rudd"
+      person_id: "87956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Michael Shannon"
+      person_id: "79165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara"
+      performer: "Kate Arrington"
+      person_id: "61983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl"
+      performer: "Ed Asner"
+      person_id: "26523"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Steve; Sam"
+      performer: "Danny McCarthy"
+      person_id: "21192"
+      covers: null
+      start: null
+      end: null
+    - character: "Sara"
+      performer: "Jessica Love"
+      person_id: "55181"
+      covers: null
+      start: null
+      end: null
+    - character: "Karl"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -68,6 +114,18 @@ people:
       person_id: "23221"
     - department: "direction"
       role: "fight director"
+      name: "J David Brimmer"
+      person_id: "49359"
+    - department: "direction"
+      role: "Director"
+      name: "Dexter Bullard"
+      person_id: "23221"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jessi D. Hill"
+      person_id: "pbp-jessidhill"
+    - department: "direction"
+      role: "Fight Director"
       name: "J David Brimmer"
       person_id: "49359"
     - department: "design"
@@ -90,6 +148,46 @@ people:
       role: "costume designer"
       name: "Tif Bullard"
       person_id: "104883"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tif Bullard"
+      person_id: "104883"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Design"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Nan Zabriskie"
+      person_id: "83385"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Rob Ross"
+      person_id: "93623"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Caite Hevner"
+      person_id: "13967"
   producers:
     - role: "producer (in association with)"
       name: "Christian Chadd Taylor"
@@ -100,7 +198,46 @@ people:
     - role: "associate producer"
       name: "Roberta Pereira"
       person_id: "95076"
-  crew: []
+    - role: "Producer"
+      name: "Debbie Bisno"
+      person_id: "22628"
+    - role: "Producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "Producer"
+      name: "Paula Wagner"
+      person_id: "88193"
+    - role: "Producer"
+      name: "Jed Bernstein"
+      person_id: "54121"
+    - role: "Producer"
+      name: "Jessica Genick"
+      person_id: "pbp-jessicagenick"
+    - role: "Producer"
+      name: "Karen Pritzker"
+      person_id: "pbp-karenpritzker"
+    - role: "Producer"
+      name: "Christian Chadd Taylor"
+      person_id: "17811"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Associate Producer"
+      name: "Dr. Judith Page"
+      person_id: "pbp-drjudithpage"
+    - role: "Associate Producer"
+      name: "Roberta Pereira"
+      person_id: "95076"
+    - role: "Associate Producer"
+      name: "Megan Larche Dominick"
+      person_id: "pbp-meganlarchedominick"
+  crew:
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Bethany Russell"
+      person_id: "10363"
   orchestra: []
   replacements: []
 box_office:
@@ -216,12 +353,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -245,7 +379,7 @@ sources:
 
 # Grace
 
-*Original play · opened 04 October 2012 at the Cort Theatre (Broadway), New York*
+*Original play · opened 04 October 2012 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -257,11 +391,12 @@ Grace is a 21st-century play written by Mick Gordon and A. C. Grayling.
 | --- | --- |
 | Opened | 2012-10-04 |
 | Previewed from | 2012-09-13 |
+| Previews | 22 |
 | Closed | 2013-01-06 |
-| Performances | unknown |
+| Performances | 108 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -272,16 +407,28 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Karl | Ed Asner |
 | Neighbour | Michael Shannon |
 | Performer | Ed Asner |
 | Performer | Kate Arrington |
 | Performer | Paul Rudd |
+| Sam | Michael Shannon |
+| Sara | Kate Arrington |
+| Steve | Paul Rudd |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Karl | Jack Davidson | Understudy/Swing |
+| Sara | Jessica Love | Understudy/Swing |
+| Steve; Sam | Danny McCarthy | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -291,6 +438,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jessi D. Hill |
+| Director | Dexter Bullard |
+| Fight Director | J David Brimmer |
 | director | Dexter Bullard |
 | fight director | J David Brimmer |
 
@@ -298,6 +448,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Caite Hevner |
+| Associate Costume Designer | David Kaley |
+| Associate Lighting Designer | Rob Ross |
+| Associate Set Designer | Alexis Distler |
+| Associate Sound Designer | Charles Coes |
+| Costume Design | Tif Bullard |
+| Lighting Design | David Weiner |
+| Make-up Design | Nan Zabriskie |
+| Scenic Design | Beowulf Boritt |
+| Sound Design | Darron L West |
 | costume designer | Tif Bullard |
 | lighting designer | David Weiner |
 | makeup designer | Nan Zabriskie |
@@ -308,6 +468,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Dr. Judith Page, Megan Larche Dominick, Roberta Pereira |
+| Casting | Caparelliotis Casting |
+| Company Manager | Bobby Driggers |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | Above+The+Title+Entertainment |
+| Press Representative | Molly Barnett, Rick Miramontez, Sarah Babin, Scott Braun |
+| Producer | Christian Chadd Taylor, Debbie Bisno, Fox Theatricals, Jed Bernstein, Jessica Genick, Karen Pritzker, Paula Wagner, Peter May |
+| Website Design & Online Marketing | SpotCo |
 | associate producer | Roberta Pereira |
 | casting | Caparelliotis Casting |
 | general manager | Ltd. 101 Productions |
@@ -316,7 +485,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | James Harker |
+| Stage Manager | Bethany Russell |
 
 ## Orchestra
 
@@ -326,6 +498,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | 101 Productions, Ltd. |
+| Playwright | Craig Wright |
+| Produced in Association with | Alex DiClaudio, Amanda Dubois, Bruce Bendell, Dr. Ron Noy, Miles Marek, Scott Prisand, Stella La Rue, William Berlind |
+| Production Photographer | Joan Marcus |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | playwright | Craig Wright |
 
 ## Box Office
@@ -363,14 +540,10 @@ After the funeral, Grace begins to have visions of Tom through her helmet. She b
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-09-26"
-  closing: null
+  closing: "1930-10-04"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1930-09-26"
-      end: null
+      end: "1930-10-04"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Neb"
+      performer: "Frank Frayne"
+      person_id: "35459"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,13 +115,27 @@ people:
       role: "director (staging)"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "production designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   crew:
     - role: "stage manager"
+      name: "David Clarke"
+      person_id: "21619"
+    - role: "Stage Manager"
       name: "David Clarke"
       person_id: "21619"
   orchestra: []
@@ -151,7 +172,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -199,12 +219,13 @@ The Roadside, an EP by Billy Idol
 | --- | --- |
 | Opened | 1930-09-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-10-04 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -219,6 +240,7 @@ No pre-Broadway engagement recorded.
 | Hannie Rader | Ruthelma Stevens |
 | Judge Snodgrass | Harry Hermsen |
 | Mrs. Foster | Anne Tonetti |
+| Neb | Frank Frayne |
 | Neb | Frank I Frayne |
 | Pap Rader | Frederick Burton |
 | Red Ike | Gilbert Squarey |
@@ -231,6 +253,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,22 +265,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Robert Edmond Jones |
 | production designer | Robert Edmond Jones |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hopkins |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | David Clarke |
 | stage manager | David Clarke |
 
 ## Orchestra
@@ -265,6 +296,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lynn Riggs |
 | playwright | Lynn Riggs |
 
 ## Box Office
@@ -285,7 +317,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

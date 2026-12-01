@@ -324,6 +324,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ballet Ensemble; Michel"
+      performer: "Val Buttignol"
+      person_id: "106524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annette; Singing Ensemble"
+      performer: "Angela Carabella"
+      person_id: "4943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pierre; Singing Ensemble"
+      performer: "Gil Cass"
+      person_id: "40435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoskins; Singing Ensemble"
+      performer: "Berton Davis"
+      person_id: "10072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Germaine; Singing Ensemble"
+      performer: "Patti Hall"
+      person_id: "87347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet; Singing Ensemble"
+      performer: "Frances Keyes"
+      person_id: "34703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquet; Singing Ensemble"
+      performer: "Robert Kimberly"
+      person_id: "94350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corrine; Singing Ensemble"
+      performer: "Ann Lay"
+      person_id: "5326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Mason; Singing Ensemble"
+      performer: "Patrick Meany"
+      person_id: "87232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah; Singing Ensemble"
+      performer: "Tina Prescott"
+      person_id: "105143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunk; Singing Ensemble"
+      performer: "George Roberts"
+      person_id: "39319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Yvonne"
+      performer: "Ann Viola"
+      person_id: "5451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christophe; Judge Morgan"
+      performer: "Bert Wilcox"
+      person_id: "9936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geneveive; Singing Ensemble"
+      performer: "Isabella Wilson"
+      person_id: "48963"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -340,12 +438,32 @@ people:
       role: "musical director"
       name: "Hilding Anderson"
       person_id: "47050"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hilding Anderson"
+      person_id: "47050"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar MacGregor"
       person_id: "26928"
     - department: "direction"
       role: "choreographer"
+      name: "Felicia Sorel"
+      person_id: "33588"
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Choreographer"
       name: "Felicia Sorel"
       person_id: "33588"
     - department: "design"
@@ -360,8 +478,23 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
   producers:
     - role: "producer"
+      name: "Hall Shelton"
+      person_id: "42980"
+    - role: "Producer"
       name: "Hall Shelton"
       person_id: "42980"
   crew: []
@@ -429,6 +562,7 @@ sources:
 | --- | --- |
 | Opened | 1947-06-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-06-04 |
 | Performances | 4 |
 | Intermissions | 1 |
@@ -445,6 +579,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alphonse | Charles Judels |
+| Annette; Singing Ensemble | Angela Carabella |
 | Ballet Ensemble | Terry Miele |
 | Ballet Ensemble | Tony Matthews |
 | Ballet Ensemble | Daniel Buberniak |
@@ -459,22 +594,34 @@ No pre-Broadway engagement recorded.
 | Ballet Ensemble | Raoul Celeda |
 | Ballet Ensemble | Robert DeVoye |
 | Ballet Ensemble | Ruth Ostrander |
+| Ballet Ensemble; Michel | Val Buttignol |
 | Celeste | Bertha Powell |
 | Charley | Howard Blaine |
+| Christophe; Judge Morgan | Bert Wilcox |
+| Corrine; Singing Ensemble | Ann Lay |
 | Drunk | George Roberts |
+| Drunk; Singing Ensemble | George Roberts |
 | El Gato | Ray Jacquemot |
 | Geneveive | Isabella Wilson |
+| Geneveive; Singing Ensemble | Isabella Wilson |
+| Germaine; Singing Ensemble | Patti Hall |
 | Golondrina | Victoria Cordova |
+| Hoskins; Singing Ensemble | Berton Davis |
 | Hugo | Lee Kerry |
 | Janet | Frances Keyes |
+| Janet; Singing Ensemble | Frances Keyes |
 | Joe | Lou Wills Jr. |
 | Judge Morgan | Bert Wilcox |
+| Lieutenant Mason; Singing Ensemble | Patrick Meany |
 | Madame Corday | Monica Moore |
 | Marie-Louise | Edith Fellows |
 | Marquet | Robert Kimberly |
+| Marquet; Singing Ensemble | Robert Kimberly |
 | Merluche | George Baxter |
 | Michel | Val Buttignol |
 | Pierre | Gil Cass |
+| Pierre; Singing Ensemble | Gil Cass |
+| Sarah; Singing Ensemble | Tina Prescott |
 | Singing Ensemble | Berton Davis |
 | Singing Ensemble | Tina Prescott |
 | Singing Ensemble | Gerald Griffin Jr. |
@@ -484,6 +631,7 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Michael Landau |
 | Singing Ensemble | Patrick Meany |
 | Singing Ensemble | Patti Hall |
+| Singing Ensemble; Yvonne | Ann Viola |
 | Suzanne | Patti Kingsley |
 | Yvonne | Ann Viola |
 
@@ -493,10 +641,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Hilding Anderson |
+| Orchestrations | Hans Spialek, Robert Russell Bennett |
 | lyricist | Alma M Sanders |
 | musical director | Hilding Anderson |
 | orchestrator | Hans Spialek |
@@ -505,6 +659,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Felicia Sorel |
+| Staging | Edgar MacGregor |
 | choreographer | Felicia Sorel |
 | director (staging) | Edgar MacGregor |
 
@@ -512,6 +668,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | Leo Kerz |
+| Scenic Design | Watson Barratt |
 | costume designer | Frank Thompson |
 | lighting designer | Leo Kerz |
 | scenic designer | Watson Barratt |
@@ -520,6 +679,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Hall Shelton |
 | producer | Hall Shelton |
 
 ## Stage Crew
@@ -534,6 +694,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Creoles" | Kenneth Perkins, Samuel Shipman |
+| Book | Eugene Berton, Isaac Green Jr. |
+| Lyrics | Alma M Sanders, Monte Carlo |
+| Music | Alma M Sanders, Hilding Anderson, Monte Carlo |
 | bookwriter | Isaac Green Jr. |
 
 ## Box Office

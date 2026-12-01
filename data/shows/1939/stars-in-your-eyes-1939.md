@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1939-02-09"
       end: "1939-05-27"
@@ -408,6 +408,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Electrician; Gentleman of the Ballet"
+      performer: "Anthony Albert"
+      person_id: "6113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Italian Consul; Gentleman of the Ballet"
+      performer: "Fernando Alonso"
+      person_id: "33705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leading Man; Photographer"
+      performer: "Walter Cassel"
+      person_id: "108973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Soundman; German Consul; Watchman"
+      performer: "Ambrose Costello"
+      person_id: "4234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jockey; Gentleman of the Ballet"
+      performer: "Basil Galahoff"
+      person_id: "8657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Consul; Gentleman of the Ballet"
+      performer: "Dwight Godwin"
+      person_id: "25979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wardrobe Woman; Lady of the Ballet"
+      performer: "Johanne Hoven"
+      person_id: "56704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carpenter; English Consul"
+      performer: "David Morris"
+      person_id: "22079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russian Consul; Gentleman of the Ballet"
+      performer: "Russel Protopoff"
+      person_id: "96918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Second Assistant Director"
+      performer: "Davis Cunningham"
+      person_id: "22461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Girl; Lady of the Ballet"
+      performer: "Gail Grant"
+      person_id: "37519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet; Second Girl"
+      performer: "Thekla Horn"
+      person_id: "104006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Third Assistant Director"
+      performer: "Edward Kane"
+      person_id: "28032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Lady of the Ballet"
+      performer: "Nora Kaye"
+      person_id: "85195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Girl; Lady of the Ballet"
+      performer: "Frances Rands"
+      person_id: "34791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Assistant Director; Photographer"
+      performer: "Robert Shanley"
+      person_id: "94798"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -416,6 +528,22 @@ people:
       role: "orchestrator"
       name: "Donald J Walker"
       person_id: "24283"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Al Goodman"
+      person_id: "1586"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -424,6 +552,14 @@ people:
       role: "director (staging)"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Staging"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carl Randall"
+      person_id: "14360"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -436,8 +572,19 @@ people:
       role: "assistant to dwight deere wiman"
       name: "Lina Abarbanell"
       person_id: "67695"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Hambleton"
+      person_id: "57643"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew:
@@ -447,6 +594,18 @@ people:
     - role: "associate stage manager"
       name: "Dave Weinstein"
       person_id: "21458"
+    - role: "Stage Manager"
+      name: "Andy Anderson"
+      person_id: "4854"
+    - role: "Associate Stage Manager"
+      name: "Robert Bentzen"
+      person_id: "93763"
+    - role: "Associate Stage Manager"
+      name: "Dave Weinstein"
+      person_id: "21458"
+    - role: "Associate Stage Manager"
+      name: "Ambrose Costello"
+      person_id: "4234"
   orchestra: []
   replacements: []
 box_office:
@@ -505,7 +664,7 @@ sources:
 
 # Stars in Your Eyes
 
-*Original musical · opened 09 February 1939 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 09 February 1939 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -517,11 +676,12 @@ Stars in Your Eyes is a 1956 British musical film directed by Maurice Elvey and 
 | --- | --- |
 | Opened | 1939-02-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-05-27 |
 | Performances | 127 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -533,19 +693,27 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Assistant Director | Ted Gary |
+| Assistant Soundman; German Consul; Watchman | Ambrose Costello |
 | Babe | Dawn Roland |
 | Bess | Mildred Natwick |
 | Bill | Jimmy Durante |
 | Cameraman | Walter Wagner |
 | Cameraman | Sandy Dietz |
 | Carpenter | David Morris |
+| Carpenter; English Consul | David Morris |
 | Dancing Girl | Nora Kaye |
+| Dancing Girl; Lady of the Ballet | Nora Kaye |
 | Darrow | Robert Ross |
 | Dawson | Richard Barbee |
+| Electrician; Gentleman of the Ballet | Anthony Albert |
 | Fifth Assistant Director | Dan Dailey |
 | Fifth Girl | Phyllis Roque |
+| First Girl; Lady of the Ballet | Gail Grant |
 | Fourth Assistant Director | Robert Shanley |
+| Fourth Assistant Director; Photographer | Robert Shanley |
+| Fourth Girl; Lady of the Ballet | Frances Rands |
 | French Consul | Dwight Godwin |
+| French Consul; Gentleman of the Ballet | Dwight Godwin |
 | Gentleman of the Ballet | George Kiddon |
 | Gentleman of the Ballet | Jerome Robbins |
 | Gentleman of the Ballet | Anthony Albert |
@@ -556,7 +724,9 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ballet | Savva Andreieff |
 | German Consul | Ambrose Costello |
 | Italian Consul | Fernando Alonso |
+| Italian Consul; Gentleman of the Ballet | Fernando Alonso |
 | Jeanette Adair | Ethel Merman |
+| Jockey; Gentleman of the Ballet | Basil Galahoff |
 | John Blake | Richard Carlson |
 | Lady of the Ballet | Thekla Horn |
 | Lady of the Ballet | Frances Rands |
@@ -573,11 +743,16 @@ No pre-Broadway engagement recorded.
 | Lady of the Ballet | Audrey Reynolds |
 | Lady of the Ballet | Olga Suarez |
 | Lady of the Ballet | Peggy Conrad |
+| Lady of the Ballet; Second Girl | Thekla Horn |
+| Leading Man; Photographer | Walter Cassel |
 | Maid | Kathryn Mayfield |
 | Photographer | Walter Cassel |
 | Photographer | Davis Cunningham |
 | Photographer | Edward Kane |
+| Photographer; Second Assistant Director | Davis Cunningham |
+| Photographer; Third Assistant Director | Edward Kane |
 | Russian Consul | Russel Protopoff |
+| Russian Consul; Gentleman of the Ballet | Russel Protopoff |
 | Script Girl | Gloria Clare |
 | Sixth Assistant Director | Roger Stearns |
 | Sixth Girl | Natasha Dana |
@@ -585,6 +760,7 @@ No pre-Broadway engagement recorded.
 | Tata | Tamara Toumanova |
 | Third Girl | Nancy Wiman |
 | Voice Coach | Mary Wickes |
+| Wardrobe Woman; Lady of the Ballet | Johanne Hoven |
 | Wilder | Clinton Sundberg |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -593,16 +769,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Goodman |
+| Orchestrations | Al Goodman, Don Walker, Hans Spialek |
 | orchestrator | Donald J Walker |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Carl Randall |
+| Staging | Joshua Logan |
 | choreographer | Carl Randall |
 | director (staging) | Joshua Logan |
 
@@ -610,6 +794,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Hambleton |
+| Scenic Design | Jo Mielziner |
 | assistant to dwight deere wiman | Lina Abarbanell |
 | costume designer | John Hambleton |
 | scenic designer | Jo Mielziner |
@@ -618,6 +804,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Howard Newman |
+| Business Manager | John H. Del Bondio |
+| General Manager | Forrest C Haring |
+| Press Representative | Elise Chisholm |
+| Producer | Dwight Deere Wiman |
 | assistant press representative | Howard Newman |
 | business manager | JH Del Bondio |
 | general manager | Forrest C Haring |
@@ -628,6 +819,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Stage Manager | Ambrose Costello, Dave Weinstein, Robert Bentzen |
+| Stage Manager | Andy Anderson |
 | associate stage manager | Dave Weinstein |
 | stage manager | Andy Anderson |
 
@@ -639,6 +832,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Jo Mielziner | George Jenkins |
+| Assistant to John Hambleton | Rose Bogdanoff |
+| Book | JP McEvoy |
+| Lyrics | Dorothy Fields |
+| Music | Arthur Schwartz |
 | assistant to carl randall | Edward Brinkman |
 | assistant to jo mielziner | George Jenkins |
 | assistant to john hambleton | Rose Bogdanoff |

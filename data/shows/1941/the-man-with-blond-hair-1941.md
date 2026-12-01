@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "John"
+      performer: "Alfred Ryder"
+      person_id: "90486"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,12 +129,23 @@ people:
       role: "director"
       name: "Norman Krasna"
       person_id: "85428"
+    - department: "direction"
+      role: "Director"
+      name: "Norman Krasna"
+      person_id: "85428"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
+      name: "Frank Ross"
+      person_id: "35908"
+    - role: "Producer"
       name: "Frank Ross"
       person_id: "35908"
   crew: []
@@ -202,6 +220,7 @@ The Man With Blond Hair is a play by Norman Krasna based on a true story. Althou
 | --- | --- |
 | Opened | 1941-11-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-11-08 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -222,6 +241,7 @@ No pre-Broadway engagement recorded.
 | Harry | Coby Ruskin |
 | Harvey | Owen Martin |
 | John | Alfred Ryder |
+| John | Alfred Ryder |
 | Matt | Robert Williams |
 | McCarthy | Francis De Sales |
 | Messenger Boy | George Wallach |
@@ -236,6 +256,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -244,18 +268,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Norman Krasna |
 | director | Norman Krasna |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank Ross |
 | producer | Frank Ross |
 
 ## Stage Crew
@@ -270,6 +297,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Norman Krasna |
 | playwright | Norman Krasna |
 
 ## Box Office

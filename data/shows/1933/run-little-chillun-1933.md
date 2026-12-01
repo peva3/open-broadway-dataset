@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyric Theatre (Broadway)"
+    - name: "Lyric Theatre"
       city: "New York"
       start: "1933-03-01"
       end: "1933-06-17"
@@ -744,6 +744,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Rev. Jones"
+      performer: "Harry Bolden"
+      person_id: "pbp-harrybolden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother George W. Jenkins; Pilgrim Choir"
+      performer: "Edward Broadnax"
+      person_id: "27726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessiola Hicks; Pilgrim Choir"
+      performer: "Marietta Canty"
+      person_id: "73787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle; Pilgrim Choir"
+      performer: "Bessie Guy"
+      person_id: "10210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Mahalie Ockletree; Pilgrim Choir"
+      performer: "Rosalie King"
+      person_id: "95949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sue Scott"
+      performer: "Lulu B King"
+      person_id: "70187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Jo-Ba; Pilgrim Choir"
+      performer: "Milton Martin"
+      person_id: "80108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Jeremiah Johnson; Pilgrim Choir"
+      performer: "John Milton Lacey"
+      person_id: "58172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeems Jackson; Pilgrim Choir"
+      performer: "Jimmie Waters"
+      person_id: "55630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pilgrim Choir"
+      performer: "George Clarke"
+      person_id: "76454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Organist; Tansadi Tongole"
+      performer: "Esther Hall"
+      person_id: "31849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Children; Tansadi Tongole"
+      performer: "Nell Taylor"
+      person_id: "84234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Novititate"
+      performer: "HJ Williams"
+      person_id: "42808"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -756,10 +847,26 @@ people:
       role: "choral director"
       name: "Hall Johnson"
       person_id: "42977"
+    - department: "music"
+      role: "Choral Director"
+      name: "Hall Johnson"
+      person_id: "42977"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Hall Johnson"
+      person_id: "42977"
     - department: "direction"
       role: "director"
       name: "Frank Merlin"
       person_id: "35770"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Merlin"
+      person_id: "35770"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Doris Humphrey"
+      person_id: "24694"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
@@ -768,8 +875,19 @@ people:
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
+      name: "Robert Rockmore"
+      person_id: "94745"
+    - role: "Producer"
       name: "Robert Rockmore"
       person_id: "94745"
   crew: []
@@ -832,7 +950,7 @@ sources:
 
 # Run, Little Chillun
 
-*Original play · opened 01 March 1933 at the Lyric Theatre (Broadway), New York*
+*Original play · opened 01 March 1933 at the Lyric Theatre, New York*
 
 ## Summary
 
@@ -844,11 +962,12 @@ Run, Little Chillun or Run Little Chillun is a folk opera written by Hall Johnso
 | --- | --- |
 | Opened | 1933-03-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-06-17 |
 | Performances | 126 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyric Theatre (Broadway), New York |
+| Broadway theatre | Lyric Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -860,19 +979,26 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Belle | Bessie Guy |
+| Belle; Pilgrim Choir | Bessie Guy |
+| Bessiola Hicks; Pilgrim Choir | Marietta Canty |
 | Brother Bartholomew Little | Ray Yeates |
 | Brother Esau Redd | Walter Price |
+| Brother George W. Jenkins; Pilgrim Choir | Edward Broadnax |
 | Brother Goliath Simpson | Gus Simons |
+| Brother Jeremiah Johnson; Pilgrim Choir | John Milton Lacey |
 | Brother Jo-Ba | Milton Martin |
+| Brother Jo-Ba; Pilgrim Choir | Milton Martin |
 | Brother Lu-Te | James Thomas Boxwill |
 | Brother Moses | Jack Carr |
 | Children | Edna Commodore |
 | Children | Henri Wood |
 | Children | Nell Taylor |
 | Children | Bennie Tattnall |
+| Children; Tansadi Tongole | Nell Taylor |
 | Elder Tongola | Harold Sneed |
 | Ella | Edna Thomas |
 | Jeems Jackson | Jimmie Waters |
+| Jeems Jackson; Pilgrim Choir | Jimmie Waters |
 | Jim | Alston Burleigh |
 | Mag | Cecil Scott |
 | Mame | Mabel Diggs |
@@ -885,7 +1011,9 @@ No pre-Broadway engagement recorded.
 | Novitiate | Jack Meredith |
 | Novitiate | Annie Jennings |
 | Novitiate | Mayme Davis |
+| Novititate | HJ Williams |
 | Organist | Esther Hall |
+| Organist; Tansadi Tongole | Esther Hall |
 | Pilgrim | Eneida Hamlett |
 | Pilgrim | Alma Reynolds |
 | Pilgrim | Assotta Marshall |
@@ -911,6 +1039,7 @@ No pre-Broadway engagement recorded.
 | Pilgrim Choir | Lucille Dickson |
 | Pilgrim Choir | Arthur Walker |
 | Pilgrim Choir | Marietta Canty |
+| Pilgrim Choir | George Clarke |
 | Pilgrim Choir | Milton Lacey |
 | Pilgrim Choir | Perrin Knight |
 | Pilgrim Choir | Service Bell |
@@ -927,9 +1056,11 @@ No pre-Broadway engagement recorded.
 | Sister Judy Ann Hicks | Pauline Rivers |
 | Sister Lulu Jane Hunt | Lulu Hunt |
 | Sister Mahalie Ockletree | Rosalie King |
+| Sister Mahalie Ockletree; Pilgrim Choir | Rosalie King |
 | Sister Mata | Ethel Purnello |
 | Sister Mattie Fullilove | Mattie Shaw |
 | Sister Susie May Hunt | Carolyn Hughes |
+| Sue Scott | Lulu B King |
 | Sue Scott | Lulu King |
 | Sulamai | Fredi Washington |
 | Tansadi Tongole | A Adderly |
@@ -959,6 +1090,7 @@ No pre-Broadway engagement recorded.
 | Tansadi Tongole | R Branch |
 | Tansadi Tongole | R Brathwaite |
 | The Rev. Jones | G. I. Harry Bolden |
+| The Rev. Jones | Harry Bolden |
 | The Rev. Sister Luella Strong | Olive Ball |
 | The Reverend Ebeneezer Allen | Andrew Taylor |
 
@@ -968,10 +1100,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Hall Johnson |
+| Incidental Music | Hall Johnson |
 | choral director | Hall Johnson |
 | composer | Hall Johnson |
 
@@ -979,12 +1117,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Doris Humphrey |
+| Director | Frank Merlin |
 | director | Frank Merlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Scenic Design | Cleon Throckmorton |
 | costume designer | Helene Pons |
 | scenic designer | Cleon Throckmorton |
 
@@ -992,6 +1134,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert Rockmore |
 | producer | Robert Rockmore |
 
 ## Stage Crew
@@ -1004,7 +1147,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Hall Johnson |
 
 ## Box Office
 

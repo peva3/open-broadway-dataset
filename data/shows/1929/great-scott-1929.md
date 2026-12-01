@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-02"
-  closing: null
+  closing: "1929-09-30"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1929-09-02"
-      end: null
+      end: "1929-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -87,8 +87,15 @@ people:
       role: "director (staging)"
       name: "Albert Bannister"
       person_id: "2009"
+    - department: "direction"
+      role: "Staging"
+      name: "Albert Bannister"
+      person_id: "2009"
   producers:
     - role: "producer"
+      name: "Louis A Safian"
+      person_id: "68978"
+    - role: "Producer"
       name: "Louis A Safian"
       person_id: "68978"
   crew: []
@@ -127,7 +134,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -157,12 +163,13 @@ sources:
 | --- | --- |
 | Opened | 1929-09-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-09-30 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -186,6 +193,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -194,6 +205,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Albert Bannister |
 | director (staging) | Albert Bannister |
 
 ## Design
@@ -204,6 +216,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Louis A Safian |
 | producer | Louis A Safian |
 
 ## Stage Crew
@@ -216,7 +229,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Howard Koch |
 
 ## Box Office
 
@@ -236,7 +251,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

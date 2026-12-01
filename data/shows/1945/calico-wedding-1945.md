@@ -143,12 +143,26 @@ people:
       role: "director"
       name: "Sheridan Gibney"
       person_id: "99767"
+    - department: "direction"
+      role: "Director"
+      name: "Sheridan Gibney"
+      person_id: "99767"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+    - role: "Producer"
+      name: "Lester Meyer"
+      person_id: "66850"
+    - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
   crew: []
@@ -216,6 +230,7 @@ sources:
 | --- | --- |
 | Opened | 1945-03-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-03-10 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -253,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -261,18 +280,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sheridan Gibney |
 | director | Sheridan Gibney |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lester Meyer, Richard Meyers |
 | producer | Richard Meyers |
 
 ## Stage Crew
@@ -287,6 +309,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sheridan Gibney |
 | playwright | Sheridan Gibney |
 
 ## Box Office

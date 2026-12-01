@@ -38,6 +38,10 @@ people:
       role: "director"
       name: "M Verdi"
       person_id: "70846"
+    - department: "direction"
+      role: "Director"
+      name: "M Verdi"
+      person_id: "70846"
   producers: []
   crew: []
   orchestra: []
@@ -106,6 +110,7 @@ sources:
 | --- | --- |
 | Opened | 1937-03-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-04-10 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -125,6 +130,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -133,6 +142,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | M Verdi |
 | director | M Verdi |
 
 ## Design
@@ -155,6 +165,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Howard Payne |
 | playwright | John Howard Payne |
 
 ## Box Office

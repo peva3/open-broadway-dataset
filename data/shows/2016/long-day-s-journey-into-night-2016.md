@@ -13,8 +13,8 @@ dates:
   opening: "2016-04-27"
   closing: "2016-06-26"
 counts:
-  previews: null
-  performances: 0
+  previews: 23
+  performances: 61
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -65,7 +65,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mary Cavan Tyrone"
+      performer: "Jessica Lange"
+      person_id: "55176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Tyrone, Jr."
+      performer: "Michael Shannon"
+      person_id: "79165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edmund Tyrone"
+      performer: "John Gallagher Jr."
+      person_id: "57515"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "James Tyrone"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "Cathleen"
+      performer: "Sarah Killough"
+      person_id: "98750"
+      covers: null
+      start: null
+      end: null
+    - character: "James Tyrone, Jr.; Edmund Tyrone"
+      performer: "Alex Mickiewicz"
+      person_id: "2523"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Cavan Tyrone"
+      performer: "Lee Roy Rogers"
+      person_id: "pbp-leeroyrogers"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -89,6 +134,50 @@ people:
       role: "producer (artistic director, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Jonathan Kent"
+      person_id: "59155"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Gabriel Vega Weissman"
+      person_id: "pbp-gabrielvegaweissman"
+    - department: "direction"
+      role: "Associate Managing Director"
+      name: "Steve Dow"
+      person_id: "101508"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J David Brimmer"
+      person_id: "49359"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Adams Associate Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Director of Marketing & Audience Development, Roundabout Theatre Company"
+      name: "Robert Sweibel"
+      person_id: "pbp-robertsweibel"
+    - department: "direction"
+      role: "Artistic Director, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Managing Director, Roundabout Theatre Company"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "sound designer"
       name: "Clive Goodwin"
@@ -109,6 +198,50 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Clive Goodwin"
+      person_id: "19186"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Emma Wilk"
+      person_id: "30924"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
   producers:
     - role: "producer"
       name: "Ryan Murphy"
@@ -116,7 +249,16 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
+      name: "Stephen Milosevich"
+      person_id: "101349"
   orchestra: []
   replacements: []
 box_office:
@@ -317,12 +459,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -362,8 +501,9 @@ A Moon for the Misbegotten is a sequel to the play.
 | --- | --- |
 | Opened | 2016-04-27 |
 | Previewed from | 2016-03-31 |
+| Previews | 23 |
 | Closed | 2016-06-26 |
-| Performances | unknown |
+| Performances | 61 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -379,15 +519,27 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Cathleen | Colby Minifie |
 | Edmond Tyrone | John Gallagher Jr. |
+| Edmund Tyrone | John Gallagher Jr. |
 | James Tyrone | Gabriel Byrne |
 | James Tyrone Jr. | Michael Shannon |
+| James Tyrone, Jr. | Michael Shannon |
+| Mary Cavan Tyrone | Jessica Lange |
 | Mary Tyrone | Jessica Lange |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cathleen | Sarah Killough | Understudy/Swing |
+| James Tyrone | Peter Bradbury | Understudy/Swing |
+| James Tyrone, Jr.; Edmund Tyrone | Alex Mickiewicz | Understudy/Swing |
+| Mary Cavan Tyrone | Lee Roy Rogers | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -397,6 +549,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Artistic Director, Roundabout Theatre Company | Todd Haimes |
+| Associate Director | Gabriel Vega Weissman |
+| Associate Managing Director | Steve Dow |
+| Director | Jonathan Kent |
+| Director of Development, Roundabout Theatre Company | Lynne Gugenheim Gregory |
+| Director of Marketing & Audience Development, Roundabout Theatre Company | Robert Sweibel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Fight Director | J David Brimmer |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
+| Managing Director, Roundabout Theatre Company | Harold Wolpert |
 | director | Jonathan Kent |
 | fight director | J David Brimmer |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
@@ -407,6 +570,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Evan Adamson, Frank McCullough |
+| Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Designer | Aaron Spivey |
+| Associate Sound Designer | Emma Wilk |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Natasha Katz |
+| Makeup Design | Tommy Kurzman |
+| Scenic Design | Tom Pye |
+| Sound Design | Clive Goodwin |
 | costume designer | Jane Greenwood |
 | hair and wig designer | Tom Watson |
 | lighting designer | Natasha Katz |
@@ -417,12 +590,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Lee Poulin |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
 | producer | Ryan Murphy |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Peter Lawrence |
+| Stage Manager | Stephen Milosevich |
 
 ## Orchestra
 
@@ -432,6 +617,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Playwright | Eugene O'Neill |
+| Produced in association with | Ryan Murphy |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Faye Armon-Troncoso |
 | dialect coach | Stephen Gabis |
 | playwright | Eugene O'Neill |
 
@@ -486,13 +677,9 @@ Mary speaks of her frustration with their summer home, its impermanence and shab
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

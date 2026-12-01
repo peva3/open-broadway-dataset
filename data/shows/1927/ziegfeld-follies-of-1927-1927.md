@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-08-16"
-  closing: null
+  closing: "1928-01-07"
 counts:
   previews: null
   performances: 167
@@ -22,7 +22,7 @@ venues:
     - name: "New Amsterdam Theatre"
       city: "New York"
       start: "1927-08-16"
-      end: null
+      end: "1928-01-07"
       note: null
   pre_broadway:
     flagged: false
@@ -877,6 +877,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Pirko Alquist"
+      person_id: "90237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeanne Audree"
+      person_id: "53929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fairchild &amp; Rainger"
+      person_id: "pbp-fairchildamprainger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Amy Frank"
+      person_id: "pbp-amyfrank"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mixi"
+      person_id: "pbp-mixi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Albertina Rasche Girls"
+      person_id: "pbp-albertinaraschegirls"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Catherine Ringquist"
+      person_id: "15451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Virginia Roberts"
+      person_id: "108007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy E Ryan"
+      person_id: "25053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Performer"
+      performer: "Wanda Stevenson"
+      person_id: "109412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gladys Young"
+      person_id: "40898"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -889,10 +973,50 @@ people:
       role: "orchestrator"
       name: "Roy Webb"
       person_id: "96648"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ferde Grofe"
+      person_id: "pbp-ferdegrofe"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Arthur Gutman"
+      person_id: "7037"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Louis Katzman"
+      person_id: "69146"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Paul Lannin"
+      person_id: "87772"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Roy Webb"
+      person_id: "96648"
     - department: "direction"
       role: "director"
       name: "Sammy Lee"
       person_id: "98282"
+    - department: "direction"
+      role: "Director"
+      name: "Sammy Lee"
+      person_id: "98282"
+    - department: "direction"
+      role: "Director"
+      name: "Zeke Colvan"
+      person_id: "112538"
+    - department: "direction"
+      role: "Director"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
     - department: "design"
       role: "costume designer"
       name: "John W Harkrider"
@@ -901,10 +1025,24 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Harkrider"
+      person_id: "57660"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
       person_id: "34331"
+    - role: "Producer"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
+    - role: "Producer"
+      name: "AL Erlanger"
+      person_id: "417"
   crew: []
   orchestra: []
   replacements: []
@@ -941,7 +1079,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -971,12 +1108,13 @@ sources:
 | --- | --- |
 | Opened | 1927-08-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-01-07 |
 | Performances | 167 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | New Amsterdam Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -1008,6 +1146,7 @@ No pre-Broadway engagement recorded.
 | Performer | Bunny Schum |
 | Performer | Agnes O'Laughlin |
 | Performer | Catherine Moylan |
+| Performer | Catherine Ringquist |
 | Performer | Al Siegel |
 | Performer | Claire Luce |
 | Performer | Claudia Dell |
@@ -1018,6 +1157,7 @@ No pre-Broadway engagement recorded.
 | Performer | Dorothy Bauman |
 | Performer | Dorothy Burr |
 | Performer | Dorothy Donahue |
+| Performer | Dorothy E Ryan |
 | Performer | Dorothy Ryan |
 | Performer | Eddie Cantor |
 | Performer | Edith Hayward |
@@ -1053,6 +1193,7 @@ No pre-Broadway engagement recorded.
 | Performer | Anita Rice |
 | Performer | Jean Ackerman |
 | Performer | Jean Audree |
+| Performer | Jeanne Audree |
 | Performer | Jessie Payne |
 | Performer | Anna Dumar |
 | Performer | Kae Carroll |
@@ -1101,12 +1242,21 @@ No pre-Broadway engagement recorded.
 | Performer | Peggy O'Neil |
 | Performer | Phil Ryley |
 | Performer | Pirkko Ahlquist |
+| Performer | Pirko Alquist |
 | Performer | Polly Luce |
 | Performer | Ripples Covert |
 | Performer | Rita Glynde |
 | Performer | Rose Gale |
 | Performer | Ross Hines |
 | Performer | Ruth Etting |
+| Performer | Albertina Rasche Girls |
+| Performer | Amy Frank |
+| Performer | Fairchild &amp; Rainger |
+| Performer | Helen Hayes |
+| Performer | Mixi |
+| Performer; Performer | Virginia Roberts |
+| Performer; Performer | Wanda Stevenson |
+| Unnamed role | Gladys Young |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1114,10 +1264,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Ferde Grofe |
+| Music Orchestrator | Arthur Gutman, Frank Tours, Louis Katzman, Paul Lannin, Roy Webb |
+| Musical Director | Frank Tours |
 | lyricist | Irving Berlin |
 | orchestrator | Roy Webb |
 
@@ -1125,12 +1282,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Florenz Ziegfeld Jr., Sammy Lee, Zeke Colvan |
 | director | Sammy Lee |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | John Harkrider |
+| Scenic Designer | Joseph Urban |
 | costume designer | John W Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -1138,6 +1298,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | AL Erlanger, Florenz Ziegfeld Jr. |
 | producer | Florenz Ziegfeld Jr. |
 
 ## Stage Crew
@@ -1150,7 +1311,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Eddie Cantor, Harold Atteridge |
+| Featuring Songs | Bill Munro |
+| Lyrics | Irving Berlin |
+| Music | Irving Berlin |
 
 ## Box Office
 
@@ -1170,7 +1336,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

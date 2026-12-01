@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-12-08"
-  closing: null
+  closing: "1931-12-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1931-12-08"
-      end: null
+      end: "1931-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -107,12 +107,22 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sam"
+      performer: "Hayes L Pryor"
+      person_id: "44683"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "Jerome H Wallace"
+      person_id: "54801"
+    - role: "Producer"
       name: "Jerome H Wallace"
       person_id: "54801"
   crew: []
@@ -151,7 +161,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -181,12 +190,13 @@ sources:
 | --- | --- |
 | Opened | 1931-12-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-12-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -204,6 +214,7 @@ No pre-Broadway engagement recorded.
 | Manny | Alice Ramsey |
 | Nicodemus | AB Comatheire |
 | Old Joe | Lloyd Russell |
+| Sam | Hayes L Pryor |
 | Sam | Hayes Pryor |
 | Susie | Anis Davis |
 | Wilbur | Irving Hopkins |
@@ -213,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -230,6 +245,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jerome H Wallace |
 | producer | Jerome H Wallace |
 
 ## Stage Crew
@@ -244,6 +260,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Bryant |
 | playwright | George Bryant |
 
 ## Box Office
@@ -264,7 +281,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-10-03"
   opening: "1984-10-10"
   closing: "1984-10-21"
 counts:
-  previews: null
+  previews: 5
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -45,6 +45,10 @@ people:
       role: "director"
       name: "Patrick Garland"
       person_id: "87179"
+    - department: "direction"
+      role: "Director"
+      name: "Patrick Garland"
+      person_id: "87179"
     - department: "design"
       role: "lighting designer"
       name: "Neil Peter Jampolis"
@@ -53,11 +57,22 @@ people:
       role: "scenic designer"
       name: "Pamela Howard"
       person_id: "86643"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Pamela Howard"
+      person_id: "86643"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Producer"
       name: "Roy A Somlyo"
       person_id: "96474"
   crew:
@@ -67,6 +82,12 @@ people:
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
+    - role: "Production Stage Manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Stage Manager"
+      name: "Keith Waggoner"
+      person_id: "63032"
   orchestra: []
   replacements: []
 box_office:
@@ -102,7 +123,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -129,7 +149,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1984-10-10 |
-| Previewed from | — |
+| Previewed from | 1984-10-03 |
+| Previews | 5 |
 | Closed | 1984-10-21 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -153,6 +174,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -161,12 +186,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Patrick Garland |
 | director | Patrick Garland |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Pamela Howard |
 | lighting designer | Neil Peter Jampolis |
 | scenic designer | Pamela Howard |
 
@@ -174,6 +202,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Jodi Moss |
+| Press Representative | Michael Alpert Public Relations |
+| Producer | Roy A Somlyo |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jodi Moss |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -184,6 +216,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Thomas A Kelly |
+| Stage Manager | Keith Waggoner |
 | production stage manager | Thomas A Kelly |
 | stage manager | Keith Waggoner |
 
@@ -195,6 +229,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | Astramead Ltd., Freeshooter Productions Ltd. |
+| Technical Coordinator | Arthur P Siccardi |
+| Technical Supervisor | Joseph Monaco |
+| Writer | Brian Clark |
 | playwright | Brian Clark |
 | technical coordinator | Arthur Siccardi |
 | technical supervisor | Joseph Monaco |
@@ -218,7 +256,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

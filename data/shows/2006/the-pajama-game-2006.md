@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-01-19"
   opening: "2006-02-23"
   closing: "2006-06-17"
 counts:
-  previews: null
+  previews: 41
   performances: 129
   intermissions: 1
 runtime_minutes: null
@@ -191,7 +191,95 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ganzenlicker/Pop"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hasler"
+      performer: "Richard Poe"
+      person_id: "93046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyrus"
+      performer: "Michael Halling"
+      person_id: "78745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph"
+      performer: "Jeffrey Schecter"
+      person_id: "54345"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Michael O'Donnell"
+      person_id: "79020"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Amber Stone"
+      person_id: "4227"
+      covers: null
+      start: null
+      end: null
+    - character: "Babe Williams"
+      performer: "Bridget Berger"
+      person_id: "12983"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Hasler; Ganzenlicker/Pop"
+      performer: "Stephen Berger"
+      person_id: "101200"
+      covers: null
+      start: null
+      end: null
+    - character: "Mabel"
+      performer: "Kate Chapman"
+      person_id: "62007"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladys"
+      performer: "Jennifer Cody"
+      person_id: "54509"
+      covers: null
+      start: null
+      end: null
+    - character: "Sid Sorokin"
+      performer: "Michael Halling"
+      person_id: "78745"
+      covers: null
+      start: null
+      end: null
+    - character: "Hines"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      covers: null
+      start: null
+      end: null
+    - character: "Prez"
+      performer: "Jeffrey Schecter"
+      person_id: "54345"
+      covers: null
+      start: null
+      end: null
+    - character: "Mae"
+      performer: "Debra Walton"
+      person_id: "22748"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -211,6 +299,34 @@ people:
       role: "musical director"
       name: "Rob Berman"
       person_id: "93584"
+    - department: "music"
+      role: "Music Director"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Chris Fenwick"
+      person_id: "17703"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Dick Lieb"
+      person_id: "23497"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Vocal & Dance Arranger"
+      name: "David Chase"
+      person_id: "21615"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -235,6 +351,58 @@ people:
       role: "associate choreographer"
       name: "Vince Pesce"
       person_id: "107385"
+    - department: "direction"
+      role: "Director"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Vince Pesce"
+      person_id: "107385"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -275,6 +443,46 @@ people:
       role: "associate scenic designer"
       name: "Shoko Kambara"
       person_id: "99984"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Martin Lopez"
+      person_id: "pbp-martinlopez"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Michael Creason"
+      person_id: "78555"
   producers:
     - role: "producer"
       name: "James Fuld Jr."
@@ -282,11 +490,32 @@ people:
     - role: "producer (by special arrangement with)"
       name: "Jeffrey Richards"
       person_id: "54338"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "James Fuld Jr."
+      person_id: "51533"
+    - role: "Producer"
+      name: "Scott Landis"
+      person_id: "99011"
   crew:
     - role: "production stage manager"
       name: "David John O'Brien"
       person_id: "21889"
     - role: "assistant stage manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
+    - role: "Production Stage Manager"
+      name: "David O'Brien"
+      person_id: "22110"
+    - role: "Assistant Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
+    - role: "Assistant Stage Manager"
       name: "Leslie C Lyter"
       person_id: "66664"
   orchestra:
@@ -326,7 +555,59 @@ people:
       performer: "Paul Pizutti"
       person_id: "87913"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Chris Fenwick"
+      person_id: "17703"
+      chair: null
+    - instrument: "Bass"
+      performer: "Neal Caine"
+      person_id: "84005"
+      chair: null
+    - instrument: "Cello"
+      performer: "Beth Sturdevant"
+      person_id: "10347"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "Guitar"
+      performer: "James Hershman"
+      person_id: "pbp-jameshershman"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Reeds"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Joe Barati"
+      person_id: "56222"
+      chair: null
+    - instrument: "Trombone"
+      performer: "John Allred"
+      person_id: "56766"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Roger Ingram"
+      person_id: "pbp-rogeringram"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Christian Jaudes"
+      person_id: "17826"
+      chair: null
+    - instrument: "Violin"
+      performer: "Marilyn Reynolds"
+      person_id: "73871"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Carolyn Ockert Haythe"
+      person_id: "15052"
+      character: "Virginia"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-01-22"
@@ -600,11 +881,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -644,7 +922,8 @@ The original West End production opened at the London Coliseum on October 13, 19
 | Field | Value |
 | --- | --- |
 | Opened | 2006-02-23 |
-| Previewed from | — |
+| Previewed from | 2006-01-19 |
+| Previews | 41 |
 | Closed | 2006-06-17 |
 | Performances | 129 |
 | Intermissions | 1 |
@@ -665,6 +944,8 @@ No pre-Broadway engagement recorded.
 | Carmen | Bianca Marroquin |
 | Charlie | Stephen Berger |
 | Cyrus | Michael Evan Halling |
+| Cyrus | Michael Halling |
+| Ganzenlicker/Pop | Michael McCormick |
 | Gladys | Megan Lawrence |
 | Hasler | Richard Poe |
 | Hines | Michael McKean |
@@ -674,12 +955,14 @@ No pre-Broadway engagement recorded.
 | Mabel | Roz Ryan |
 | Mae | Joyce Chittick |
 | Martha | Kate Chapman |
+| Mr. Hasler | Richard Poe |
 | Performer | Amber Stone |
 | Performer | Michael O'Donnell |
 | Poopsie | Jennifer Cody |
 | Pop | Michael McCormick |
 | Prez | Peter Benson |
 | Ralph | Jeffrey Howard Schecter |
+| Ralph | Jeffrey Schecter |
 | Shirley | Debra Walton |
 | Sid Sorokin | Harry Connick Jr. |
 | Virginia | Bridget Berger |
@@ -688,12 +971,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Babe Williams | Bridget Berger | Understudy/Swing |
+| Gladys | Jennifer Cody | Understudy/Swing |
+| Hines | Michael McCormick | Understudy/Swing |
+| Mabel | Kate Chapman | Understudy/Swing |
+| Mae | Debra Walton | Understudy/Swing |
+| Mr. Hasler; Ganzenlicker/Pop | Stephen Berger | Understudy/Swing |
+| Prez | Jeffrey Schecter | Understudy/Swing |
+| Sid Sorokin | Michael Halling | Understudy/Swing |
+| Swing | Amber Stone | Understudy/Swing |
+| Swing | Michael O'Donnell | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Virginia | Carolyn Ockert Haythe | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Chris Fenwick |
+| Conductor | Robert Berman |
+| Music Director | Robert Berman |
+| Musical Supervisor | David Chase |
+| Orchestrations | Danny Troob, Dick Lieb |
+| Vocal & Dance Arranger | David Chase |
 | lyricist | Jerry Ross |
 | musical director | Rob Berman |
 | musical supervisor | David Chase |
@@ -703,6 +1009,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Vince Pesce |
+| Associate Director | Marc Bruni |
+| Choreographer | Kathleen Marshall |
+| Director | Kathleen Marshall |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | associate choreographer | Vince Pesce |
 | associate director | Marc Bruni |
 | director | Kathleen Marshall |
@@ -714,6 +1033,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Martin Lopez |
+| Assistant Lighting Designer | Jen Schriever |
+| Assistant Sound Designer | Michael Creason |
+| Associate Lighting Designer | Karen Spahn |
+| Associate Set Designer | Shoko Kambara |
+| Costume Design | Martin Pakledinaz |
+| Hair & Wig Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Brian Ronan |
 | assistant costume designer | Martin T Lopez |
 | assistant lighting designer | Jennifer Schriever |
 | assistant sound designer | Mike Creason |
@@ -729,6 +1058,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk, Shanna Marcus |
+| Producer | James Fuld Jr., Jeffrey Richards, Roundabout Theatre Company, Scott Landis |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Denys Baker |
 | press representative | Boneau  Bryan Brown |
@@ -740,6 +1075,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Leslie C Lyter, Stephen R Gruse |
+| Production Stage Manager | David O'Brien |
 | assistant stage manager | Leslie C Lyter |
 | production stage manager | David John O'Brien |
 
@@ -747,6 +1084,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Neal Caine |
+| Cello | Beth Sturdevant |
+| Drums/Percussion | Paul Pizzuti |
+| Guitar | James Hershman |
+| Piano | Chris Fenwick |
+| Reeds | John Winder, Steven Kenyon |
+| Trombone | Joe Barati, John Allred |
+| Trumpet | Christian Jaudes, Roger Ingram |
+| Violin | Marilyn Reynolds |
 | bass | Neil Caine |
 | cello | Beth Sturdevant |
 | drums | Paul Pizutti |
@@ -761,6 +1107,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Technical Supervisor | Elisa Kuhar |
+| Based on the Novel <i>7-1/2 Cents</i> by | Richard Bissell |
+| Book | George Abbott, Richard Bissell |
+| Book Adaptor | Peter Ackerman |
+| Dance Captain | David Eggers |
+| Lyrics | Jerry Ross, Richard Adler |
+| Music | Jerry Ross, Richard Adler |
+| Music Coordinator | Seymour Red Press |
+| Music Copyist | Anixter Rice Music Services |
+| Photographer | Joan Marcus |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | Derek McLane |
+| Synthesizer Programmer | Andrew Barrett |
 | book revisions | Peter Ackerman |
 | dance captain | David Eggers |
 | musical coordinator | "Red" Seymour Press |
@@ -819,12 +1178,8 @@ Back at the factory, the girls reassure Hines, who is personally offended by the
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1943-12-02"
       end: "1945-02-10"
@@ -807,7 +807,377 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Card Player; Sally; Ensemble"
+      performer: "Sibol Cain"
+      person_id: "100014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter; Dancer"
+      performer: "Edward Christopher"
+      person_id: "27766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foreman; Soldier; Ensemble"
+      performer: "Robert Clarke"
+      person_id: "93885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Randall Steplight"
+      person_id: "91306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Referee; Dancer"
+      performer: "Tony Fleming Jr."
+      person_id: "105886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier; Ensemble"
+      performer: "Elijah Hodges"
+      person_id: "29327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boxer; Dancer"
+      performer: "Sheldon B Hoskins"
+      person_id: "99676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Bullett Head; Ensemble"
+      performer: "Melvin Howard"
+      person_id: "78172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tough Kid; Child"
+      performer: "William Jones"
+      person_id: "110963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Card Player; Ensemble"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Higgins; Ensemble"
+      performer: "Fredye Marshall"
+      person_id: "37131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Ensemble"
+      performer: "Alford Pierre"
+      person_id: "2849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Morrell; Joe"
+      performer: "Napoleon Reed"
+      person_id: "83695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Dancer"
+      performer: "James Flash Riley"
+      person_id: "51517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "T-Bone; Ensemble"
+      performer: "Edward Roche"
+      person_id: "28254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boxer; Dancer"
+      performer: "Randolph Sawyer"
+      person_id: "91338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Dancer"
+      performer: "Royce Wallace"
+      person_id: "96679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Card Player; Ensemble"
+      performer: "Ethel White"
+      person_id: "32233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier; Ensemble"
+      performer: "George Willis"
+      person_id: "39615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Albert Bailey"
+      person_id: "2008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Valerie Black"
+      person_id: "106580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Al Bledger"
+      person_id: "1543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carmine Brown"
+      person_id: "14652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miriam Burton"
+      person_id: "80376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clarice Crawford"
+      person_id: "18681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Ensemble"
+      performer: "Ruth Crumpton"
+      person_id: "97111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard DeVaultier"
+      person_id: "92653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hubert Dilworth"
+      person_id: "47601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edwina Divers"
+      person_id: "28613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anne Dixon"
+      person_id: "5804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Dosher"
+      person_id: "38621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marguerite Duncan"
+      person_id: "72943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Audrey Graham"
+      person_id: "7614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "J Prioreau Gray"
+      person_id: "49698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Joe Green"
+      person_id: "56335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Oliver Hamilton"
+      person_id: "85972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "James Holman"
+      person_id: "51658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Gilbert Irvis"
+      person_id: "40481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Rhoda Johnson"
+      person_id: "92382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clarence Jones"
+      person_id: "18627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maithe Marshall"
+      person_id: "71717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Vera McNichols"
+      person_id: "106900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vivienne Mussenden"
+      person_id: "108247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Betty Nichols"
+      person_id: "10751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bill O'Neil"
+      person_id: "11233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Chauncey Reynolds"
+      person_id: "17444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "James Scott"
+      person_id: "pbp-jamesscott"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Robert Smith"
+      person_id: "94826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Randall Steplight"
+      person_id: "91306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Andrew Taylor"
+      person_id: "4806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harold Taylor"
+      person_id: "43447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Woodland"
+      person_id: "95012"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Corporal Morrell"
+      performer: "Robert Clarke"
+      person_id: "93885"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -827,6 +1197,14 @@ people:
       role: "musical director (choral)"
       name: "\"iii\" Robert Shaw"
       person_id: "94805"
+    - department: "music"
+      role: "Conductor"
+      name: "Joseph Littau"
+      person_id: "59774"
+    - department: "music"
+      role: "Choral Director"
+      name: "Robert Shaw"
+      person_id: "94803"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Bettye Jenkins"
@@ -843,16 +1221,56 @@ people:
       role: "director (staging)"
       name: "Hassard Short"
       person_id: "44615"
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreography"
+      name: "Eugene Loring"
+      person_id: "32387"
+    - department: "direction"
+      role: "Director of Publicity"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Bettye Jenkins"
+      person_id: "10880"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+  producers:
+    - role: "Producer"
+      name: "Billy Rose"
+      person_id: "pbp-billyrose"
   crew:
     - role: "production stage manager"
       name: "BD Kranz"
       person_id: "7987"
     - role: "assistant stage manager"
+      name: "Wilson Williams"
+      person_id: "111901"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "Assistant Stage Manager"
+      name: "David Morton"
+      person_id: "22081"
+    - role: "Assistant Stage Manager"
       name: "Wilson Williams"
       person_id: "111901"
   orchestra: []
@@ -886,11 +1304,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -913,7 +1329,7 @@ sources:
 
 # Carmen Jones
 
-*Original musical · opened 02 December 1943 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 02 December 1943 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -929,11 +1345,12 @@ In 2018, it was revived off-Broadway at the Classic Stage …
 | --- | --- |
 | Opened | 1943-12-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-02-10 |
 | Performances | 503 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -944,28 +1361,46 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bartender; Bullett Head; Ensemble | Melvin Howard |
+| Boy; Dancer | James Flash Riley |
 | Card Player | Urylee Leonardos |
+| Card Player; Ensemble | Urylee Leonardos |
+| Card Player; Ensemble | Ethel White |
+| Card Player; Sally; Ensemble | Sibol Cain |
 | Carmen | Muriel Rahn |
 | Carmen | Muriel Smith |
 | Child | William Jones |
 | Child | Carlos Van Puten |
 | Child | Carlos Van Putten |
+| Child | Albert Bailey |
 | Child | David Lee |
 | Child | Delano Vanterpool |
 | Child | E Drayton |
+| Child | Gilbert Irvis |
+| Child | James Holman |
 | Child | "i" James Scott |
+| Child | Joe Green |
 | Child | John Richards |
 | Child | L Drayton |
 | Child | LeRoy Westfall |
 | Child | Arthur Rames |
 | Child | Melvin Duncan |
+| Child | Oliver Hamilton |
 | Child | Raymond Brooks |
 | Child | Richard Granady |
 | Child | Robert Bailey |
+| Child | Robert Smith |
+| Child | James Scott |
 | Cindy Lou | Carlota Franzell |
 | Cindy Lou | Elton J Warren |
 | Corporal Morrell | Robert Clarke |
+| Corporal Morrell; Joe | Napoleon Reed |
+| Dancer | Valerie Black |
+| Dancer | Vera McNichols |
+| Dancer | Betty Nichols |
+| Dancer | Bill O'Neil |
 | Dancer | Carmencita Romero |
+| Dancer | Al Bledger |
 | Dancer | Daniel Lloyd |
 | Dancer | Dorothy McNichols |
 | Dancer | Dorothy Williams |
@@ -975,35 +1410,58 @@ No pre-Broadway engagement recorded.
 | Dancer | Frank Green |
 | Dancer | Frank Neal |
 | Dancer | J Flashe Riley |
+| Dancer | J Prioreau Gray |
 | Dancer | Joseph A Noble |
 | Dancer | Mabel Hart |
+| Dancer | Audrey Graham |
 | Dancer | Posie Flowers |
 | Dancer | Randolph Scott |
+| Dancer | Rhoda Johnson |
 | Dancer | Richard James |
 | Dancing Boxer | Randolph Sawyer |
 | Dancing Boxer | Sheldon B Hoskins |
+| Dancing Boxer; Dancer | Randolph Sawyer |
+| Dancing Boxer; Dancer | Sheldon B Hoskins |
+| Dancing Girl; Ensemble | Ruth Crumpton |
 | Dink | Dick Montgomery |
 | Drummer | Cosy Cole |
 | Ensemble | Bertha Powell |
 | Ensemble | Theresa Merritt |
 | Ensemble | Viola Anderson |
+| Ensemble | Vivienne Mussenden |
 | Ensemble | William Archer |
 | Ensemble | William Davis |
 | Ensemble | Willie May Bourne |
+| Ensemble | Carmine Brown |
+| Ensemble | Chauncey Reynolds |
+| Ensemble | Clarence Jones |
+| Ensemble | Clarice Crawford |
 | Ensemble | Alford Pierre |
+| Ensemble | Edwina Divers |
 | Ensemble | Elsie Kennedy |
 | Ensemble | Ethel White |
 | Ensemble | Fred Randall |
 | Ensemble | Fredye Marshall |
+| Ensemble | George Dosher |
+| Ensemble | Harold Taylor |
 | Ensemble | Howard Carter |
+| Ensemble | Hubert Dilworth |
+| Ensemble | Andrew Taylor |
 | Ensemble | Inez Matthews |
+| Ensemble | Anne Dixon |
 | Ensemble | Lee Allen |
+| Ensemble | Maithe Marshall |
+| Ensemble | Marguerite Duncan |
 | Ensemble | Mary Graham |
 | Ensemble | Audrey Vanterpool |
 | Ensemble | Mattie Washington |
 | Ensemble | Awilda Frasier |
 | Ensemble | Mildred Saffold |
+| Ensemble | Miriam Burton |
 | Ensemble | Oliver Busch |
+| Ensemble | Randall Steplight |
+| Ensemble | Richard DeVaultier |
+| Ensemble | Robert Woodland |
 | Ensemble/Other Roles | Sibol Cain |
 | Ensemble/Other Roles | Theresa Merritte |
 | Ensemble/Other Roles | Tony Fleming Jr. |
@@ -1044,28 +1502,47 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Robert Woodland |
 | Ensemble/Other Roles | Royce Wallace |
 | Ensemble/Other Roles | Ruth Crumpton |
+| Foreman; Soldier; Ensemble | Robert Clarke |
 | Frankie | Jessica Russell |
+| Girl; Dancer | Royce Wallace |
 | Husky Miller | Glenn Bryant |
 | Joe | Luther Saxon |
 | Joe | Napoleon Reed |
+| Miss Higgins; Ensemble | Fredye Marshall |
 | Mr. Higgins | P Jay Sidney |
 | Myrt | June Hawkins |
+| Photographer; Ensemble | Alford Pierre |
 | Poncho | William Dillard |
+| Referee; Dancer | Tony Fleming Jr. |
 | Rum | Edward Lee Tyler |
 | Sergeant Brown | Jack Carr |
 | Soldier | William Woolfolk |
 | Soldier | Elijah Hodges |
+| Soldier; Ensemble | Elijah Hodges |
+| Soldier; Ensemble | George Willis |
+| T-Bone; Ensemble | Edward Roche |
+| Tough Kid; Child | William Jones |
+| Unnamed role | Randall Steplight |
+| Waiter; Dancer | Edward Christopher |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Corporal Morrell | Robert Clarke | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Robert Shaw |
+| Conductor | Joseph Littau |
 | lyricist | Oscar Hammerstein II |
 | musical director | Joseph Littau |
 | musical director (choral) | "iii" Robert Shaw |
@@ -1075,6 +1552,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographer | Bettye Jenkins |
+| Choreography | Eugene Loring |
+| Director of Publicity | Wolfe Kaufman |
+| Staging | Hassard Short |
 | assistant to the choreographer | Bettye Jenkins |
 | choreographer | Eugene Loring |
 | director | Charles Friedman |
@@ -1084,12 +1565,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | Hassard Short |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | John Hammond Jr. |
+| General Manager | Robert Milford |
+| Producer | Billy Rose |
 | casting | John Hammond Jr. |
 | general manager | Robert Milford |
 
@@ -1097,6 +1584,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Morton, Wilson Williams |
+| Production Stage Manager | Ben Kranz |
 | assistant stage manager | Wilson Williams |
 | production stage manager | BD Kranz |
 
@@ -1108,6 +1597,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Henri Meilhac, Ludovic Halévy |
+| Book | Oscar Hammerstein II |
+| Costume Supervisor | Mary Grant |
+| Drummer | Cosy Cole |
+| Libretto | Charles Friedman |
+| Lyrics | Oscar Hammerstein II |
+| Music | Georges Bizet |
+| New Orchestral Arrangements | Robert Russell Bennett |
+| Principals' Vocal Coach | Elizabeth Westmoreland |
+| Source Material | Prosper Merimee |
 | assistant to howard bay | Carl Kent |
 | costume supervisor | Mary Grant |
 | source material (based on novel) | Prosper Merimee |
@@ -1141,14 +1640,13 @@ Cindy Lou comes to look for Joe, but he is still in love with Carmen and spurns 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

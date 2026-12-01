@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-01-22"
   opening: "1997-02-13"
   closing: "1997-04-06"
 counts:
-  previews: null
+  previews: 26
   performances: 61
   intermissions: 0
 runtime_minutes: null
@@ -177,7 +177,103 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amy Ryan"
+      person_id: "4427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Nelson"
+      person_id: "74748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodez"
+      performer: "Justin Theroux"
+      person_id: "61604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Gennady Gutkin"
+      person_id: "pbp-gennadygutkin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Gab Hegedus"
+      person_id: "37420"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Olga; Masha"
+      performer: "Diane Fratantoni"
+      person_id: "23377"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrei Prozorov; Kulygin"
+      performer: "Matthew Lawler"
+      person_id: "76724"
+      covers: null
+      start: null
+      end: null
+    - character: "Natalya Ivanovna; Irina"
+      performer: "Keira Naughton"
+      person_id: "62953"
+      covers: null
+      start: null
+      end: null
+    - character: "Vershinin"
+      performer: "Robert Bogue"
+      person_id: "93783"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron Tuzenbach; Solyony"
+      performer: "Justin Theroux"
+      person_id: "61604"
+      covers: null
+      start: null
+      end: null
+    - character: "Chebutykin; Ferapont"
+      performer: "Mitchell McGuire"
+      person_id: "81205"
+      covers: null
+      start: null
+      end: null
+    - character: "Anfisa"
+      performer: "Jane Cronin"
+      person_id: "52525"
+      covers: null
+      start: null
+      end: null
+    - character: "Fedotik; Rodez"
+      performer: "Saxon Palmer"
+      person_id: "98896"
+      covers: null
+      start: null
+      end: null
+    - character: "Servants"
+      performer: "Jeroen Kuiper"
+      person_id: "54775"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -201,6 +297,42 @@ people:
       role: "director"
       name: "Scott Elliott"
       person_id: "98959"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Elliott"
+      person_id: "98959"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Marie Masters"
+      person_id: "73598"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Michael Curry"
+      person_id: "78569"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development and Public Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Hartford Stage Company Artistic Director"
+      name: "Mark Lamos"
+      person_id: "74697"
     - department: "design"
       role: "scenic designer"
       name: "Derek McLane"
@@ -221,10 +353,37 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Raymond Schilke"
+      person_id: "pbp-raymondschilke"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Wallace G. Lane, Jr."
+      person_id: "pbp-wallaceglanejr"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Alex Lyu Volckhausen"
@@ -232,6 +391,12 @@ people:
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
+    - role: "Production Stage Manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
+    - role: "Stage Manager"
+      name: "Alex Lyu Volckhausen"
+      person_id: "2514"
   orchestra: []
   replacements: []
 box_office:
@@ -318,11 +483,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -350,7 +512,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1997-02-13 |
-| Previewed from | — |
+| Previewed from | 1997-01-22 |
+| Previews | 26 |
 | Closed | 1997-04-06 |
 | Performances | 61 |
 | Intermissions | 0 |
@@ -378,21 +541,41 @@ No pre-Broadway engagement recorded.
 | Kulygin | David Marshall Grant |
 | Maid | Keira Naughton |
 | Masha | Jeanne Tripplehorn |
+| Musician | Gab Hegedus |
+| Musician | Gennady Gutkin |
 | Natalya Ivanovna | Calista Flockhart |
 | Olga | Diane Fratantoni |
 | Olga | Amy Irving |
 | Rode | Justin Theroux |
+| Rodez | Justin Theroux |
 | Servant | Jeroen Kuiper |
 | Soldier | Matthew Lawler |
 | Soldier | Saxon Palmer |
 | Solyony | Billy Crudup |
+| Unnamed role | Tom Aldredge |
+| Unnamed role | Amy Ryan |
+| Unnamed role | Mark Nelson |
 | Vershinin | David Strathairn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrei Prozorov; Kulygin | Matthew Lawler | Understudy/Swing |
+| Anfisa | Jane Cronin | Understudy/Swing |
+| Baron Tuzenbach; Solyony | Justin Theroux | Understudy/Swing |
+| Chebutykin; Ferapont | Mitchell McGuire | Understudy/Swing |
+| Fedotik; Rodez | Saxon Palmer | Understudy/Swing |
+| Natalya Ivanovna; Irina | Keira Naughton | Understudy/Swing |
+| Olga; Masha | Diane Fratantoni | Understudy/Swing |
+| Servants | Jeroen Kuiper | Understudy/Swing |
+| Vershinin | Robert Bogue | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -402,6 +585,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Marie Masters |
+| Director | Scott Elliott |
+| Hartford Stage Company Artistic Director | Mark Lamos |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development and Public Affairs | Julia C Levy |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Founding Director | Gene Feist |
+| Technical Director | Michael Curry |
 | director | Scott Elliott |
 | director of marketing | David Steffen |
 | roundabout artistic associate and director of casting | Jim Carnahan |
@@ -412,6 +604,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Wallace G. Lane, Jr. |
+| Costume Design | Theoni V Aldredge |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | Derek McLane |
+| Sound Design | Raymond Schilke |
 | costume designer | Theoni V Aldredge |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Peter Kaczorowski |
@@ -422,6 +620,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Company Manager | Denys Baker |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Erin Dunn, Paula Mallino |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Denys Baker |
 | general manager | Ellen Richard |
@@ -432,6 +635,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lori M Doyle |
+| Stage Manager | Alex Lyu Volckhausen |
 | production stage manager | Lori M Doyle |
 | stage manager | Alex Lyu Volckhausen |
 
@@ -443,6 +648,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Kaczorowski | Amy Appleyard |
+| Assistant to Mr. McLane | Antje Ellermann |
+| Playwright | Anton Chekhov |
+| Production Photographer | Joan Marcus |
+| Roundabout Artistic Associate | Jim Carnahan |
+| Translation Commissioned by | Hartford Stage |
+| Translator | Lanford Wilson |
 | musician | Gab Hegedus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -477,15 +689,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

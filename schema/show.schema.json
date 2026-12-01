@@ -229,7 +229,10 @@
           }
         },
         "replacements": {
-          "type": "array"
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/replacement"
+          }
         }
       }
     },
@@ -765,6 +768,33 @@
           "const": "tonyawards"
         },
         "url": {
+          "type": "string"
+        }
+      }
+    },
+    "replacement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "name",
+        "person_id",
+        "character"
+      ],
+      "properties": {
+        "role": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "person_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "character": {
           "type": "string"
         }
       }

@@ -7,35 +7,71 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1969-05-02"
-  closing: null
+  closing: "1969-05-11"
 counts:
   previews: null
-  performances: 0
+  performances: 13
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1969-05-02"
-      end: null
+      end: "1969-05-11"
       note: null
   pre_broadway:
     flagged: false
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Performer"
+      performer: "Jimmy Roselli"
+      person_id: "pbp-jimmyroselli"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pat Cooper"
+      person_id: "pbp-patcooper"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
+  creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Billy Dennison"
+      person_id: "11502"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Robert Tourkow"
+      person_id: "pbp-roberttourkow"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Kiernan"
+      person_id: "94349"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Kiernan"
+      person_id: "94349"
+  producers:
+    - role: "Producer"
+      name: "Ron Delsener"
+      person_id: "95614"
+  crew:
+    - role: "Mr. Roselli's Wardrobe"
+      name: "Al Certo"
+      person_id: "pbp-alcerto"
   orchestra: []
   replacements: []
 box_office:
@@ -67,18 +103,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -96,7 +127,7 @@ sources:
 
 # The Jimmy Roselli Show
 
-*Original production · opened 02 May 1969 at the Palace Theatre (Broadway), New York*
+*Original production · opened 02 May 1969 at the Palace Theatre, New York*
 
 ## Run
 
@@ -104,12 +135,13 @@ sources:
 | --- | --- |
 | Opened | 1969-05-02 |
 | Previewed from | — |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 1969-05-11 |
+| Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Palace Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -117,31 +149,53 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Performer | Jimmy Roselli |
+| Performer | Pat Cooper |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Billy Dennison |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Technical Director | Robert Tourkow |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Design | Robert Kiernan |
+| Sound Design | Robert Kiernan |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Elizabeth I McCann |
+| Press Representative | David Lipsky, Lisa Lipsky |
+| Producer | Ron Delsener |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Mr. Roselli's Wardrobe | Al Certo |
 
 ## Orchestra
 
@@ -149,7 +203,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Technical Supervision | Creative Theatrical Services |
 
 ## Box Office
 
@@ -169,19 +225,16 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

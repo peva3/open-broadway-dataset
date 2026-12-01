@@ -325,7 +325,62 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Muscle"
+      performer: "William Linton"
+      person_id: "111081"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rafe"
+      performer: "Richard Armbruster"
+      person_id: "92478"
+      covers: null
+      start: null
+      end: null
+    - character: "Blanding; Koppisch"
+      performer: "Bruce Blaine"
+      person_id: "13128"
+      covers: null
+      start: null
+      end: null
+    - character: "Ethel"
+      performer: "Colleen Corkrey"
+      person_id: "19349"
+      covers: null
+      start: null
+      end: null
+    - character: "Junior; Pistol"
+      performer: "Jack Drummond"
+      person_id: "50208"
+      covers: null
+      start: null
+      end: null
+    - character: "Jason"
+      performer: "Dell Hanley"
+      person_id: "22846"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara"
+      performer: "Cris Kane"
+      person_id: "pbp-criskane"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy; Phil"
+      performer: "Sally Lee"
+      person_id: "97950"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Plonsky; Ollie"
+      performer: "Lucinda Stevens"
+      person_id: "69977"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -337,6 +392,18 @@ people:
       role: "orchestrator"
       name: "Peter Matz"
       person_id: "89326"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hal Hidey"
+      person_id: "pbp-halhidey"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hal Hidey"
+      person_id: "pbp-halhidey"
     - department: "direction"
       role: "director"
       name: "Billy Matthews"
@@ -345,14 +412,56 @@ people:
       role: "choreographer"
       name: "Peter Hamilton"
       person_id: "89205"
+    - department: "direction"
+      role: "Director"
+      name: "David Doyle"
+      person_id: "21680"
+    - department: "direction"
+      role: "Staging"
+      name: "Billy Matthews"
+      person_id: "11573"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Hamilton"
+      person_id: "89205"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carter Morningstar"
+      person_id: "15198"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carter Morningstar"
+      person_id: "15198"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Carter Morningstar"
+      person_id: "15198"
   producers:
     - role: "producer"
       name: "Carroll Masterson"
       person_id: "15174"
+    - role: "Producer"
+      name: "Eddie Bracken"
+      person_id: "26694"
+    - role: "Producer"
+      name: "Carroll Masterson"
+      person_id: "15174"
+    - role: "Producer"
+      name: "Harris Masterson"
+      person_id: "43654"
   crew:
     - role: "stage manager"
       name: "Bob Paschall"
       person_id: "12112"
+    - role: "Stage Manager"
+      name: "Bob Paschall"
+      person_id: "12112"
+    - role: "Stage Manager"
+      name: "Joseph Dooley"
+      person_id: "59549"
+    - role: "Stage Manager"
+      name: "Bruce Blaine"
+      person_id: "13128"
   orchestra: []
   replacements: []
 box_office:
@@ -384,12 +493,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -416,6 +523,7 @@ sources:
 | --- | --- |
 | Opened | 1960-02-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-02-13 |
 | Performances | 5 |
 | Intermissions | 1 |
@@ -458,6 +566,7 @@ No pre-Broadway engagement recorded.
 | Model | Beti Seay |
 | Modern Dance Leader | Sally Lee |
 | Mrs. Plonsky | Jean Bruno |
+| Muscle | William Linton |
 | Muscle | Bill Linton |
 | Ollie | Estelle Parsons |
 | Painter | Tom Hestor |
@@ -478,12 +587,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blanding; Koppisch | Bruce Blaine | Understudy/Swing |
+| Clara | Cris Kane | Understudy/Swing |
+| Ethel | Colleen Corkrey | Understudy/Swing |
+| Jason | Dell Hanley | Understudy/Swing |
+| Judy; Phil | Sally Lee | Understudy/Swing |
+| Junior; Pistol | Jack Drummond | Understudy/Swing |
+| Mrs. Plonsky; Ollie | Lucinda Stevens | Understudy/Swing |
+| Rafe | Richard Armbruster | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Hal Hidey |
+| Orchestrations | Hal Hidey, Peter Matz |
 | composer | Leon Pober |
 | orchestrator | Peter Matz |
 
@@ -491,17 +615,28 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Peter Hamilton |
+| Director | David Doyle |
+| Staging | Billy Matthews |
 | choreographer | Peter Hamilton |
 | director | Billy Matthews |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Carter Morningstar |
+| Lighting Design | Carter Morningstar |
+| Scenic Design | Carter Morningstar |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jack Potter |
+| General Manager | Al Goldin |
+| Press Representative | Harry Davies, Irvin Dorfman |
+| Producer | Carroll Masterson, Eddie Bracken, Harris Masterson |
 | press representative | Irvin Dorfman |
 | producer | Carroll Masterson |
 
@@ -509,6 +644,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Bob Paschall, Bruce Blaine, Joseph Dooley |
 | stage manager | Bob Paschall |
 
 ## Orchestra
@@ -519,6 +655,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Bud Freeman |
+| From a story by | Bud Freeman, Marvin Seiger |
+| Lyrics | Bud Freeman |
+| Music | Leon Pober |
 | bookwriter | Bud Freeman |
 | settings/costumes/lighting (concept) | Carter Morningstar |
 | source material (based on story) | Marvin Seiger |
@@ -542,7 +682,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -550,7 +689,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

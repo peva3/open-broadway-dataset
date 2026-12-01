@@ -14,12 +14,12 @@ dates:
   closing: "2018-01-14"
 counts:
   previews: null
-  performances: 0
+  performances: 547
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2017-03-23"
       end: "2018-01-14"
@@ -345,7 +345,307 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Kim [at certain performances]"
+      performer: "Lianah Sta Ana"
+      person_id: "67122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorcas Leung"
+      person_id: "pbp-dorcasleung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Girl"
+      performer: "Emily Bautista"
+      person_id: "30666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Commissar; Moulin Club Owner"
+      performer: "Billy Bustamante"
+      person_id: "11474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barman; Vietnamese Army Soldier"
+      performer: "Julian DeGuzman"
+      person_id: "61063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Colby Dezelick"
+      person_id: "19265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Taurean Everett"
+      person_id: "103128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Girl"
+      performer: "Paige Faure"
+      person_id: "86565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Graham Scott Fleming"
+      person_id: "41787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Casey Garvin"
+      person_id: "15236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Nkrumah Gatling"
+      person_id: "85048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Dan Horn"
+      person_id: "20664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Girl; Patpong Street Worker"
+      performer: "Ericka Hunter Yang"
+      person_id: "pbp-erickahunteryang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vietnamese Army Soldier"
+      performer: "Adam Kaokept"
+      person_id: "797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Girl"
+      performer: "Lina Lee"
+      person_id: "67700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barman; Vietnamese Army Soldier"
+      performer: "Paul HeeSang Miller"
+      person_id: "87683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barman; Vietnamese Army Soldier"
+      performer: "Robert Pendilla"
+      person_id: "94655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dominique; Patpong Street Worker"
+      performer: "Catherine Ricafort"
+      person_id: "15446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine; Dragon Acrobat"
+      performer: "Casey Lee Ross"
+      person_id: "15240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dragon Acrobat; Vietnamese Army Soldier; Patpong Street Worker"
+      performer: "Jason Sermonia"
+      person_id: "53187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine; Shultz"
+      performer: "Antoine L Smith"
+      person_id: "6292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Sam Strasfeld"
+      person_id: "98211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifi; Patpong Street Worker"
+      performer: "Tiffany Toh"
+      person_id: "104894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi; Moulin Rouge Club Dancer"
+      performer: "Kimberly Ann Truong"
+      person_id: "63868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vietnamese Army Soldier"
+      performer: "Kei Tsuruharatani"
+      person_id: "62947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barman; Vietnamese Army Soldier"
+      performer: "Christopher Vo"
+      person_id: "18168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Travis Ward Osborne"
+      person_id: "106110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvonne; Patpong Street Worker"
+      performer: "Anna Lee Wright"
+      person_id: "5742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine; Dragon Acrobat; Vietnamese Army Soldier"
+      performer: "Warren Yang"
+      person_id: "109560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvette; Moulin Rouge Club Dancer"
+      performer: "Minami Yusui"
+      person_id: "80221"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Carol Angeli"
+      person_id: "14662"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Mike Baerga"
+      person_id: "79565"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Viveca Chow"
+      person_id: "108110"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Julius Sermonia"
+      person_id: "61360"
+      covers: null
+      start: null
+      end: null
+    - character: "The Engineer"
+      performer: "Billy Bustamante"
+      person_id: "11474"
+      covers: null
+      start: null
+      end: null
+    - character: "The Engineer; Thuy"
+      performer: "Adam Kaokept"
+      person_id: "797"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim"
+      performer: "Emily Bautista"
+      person_id: "30666"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Colby Dezelick"
+      person_id: "19265"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Graham Scott Fleming"
+      person_id: "41787"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Nkrumah Gatling"
+      person_id: "85048"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Antoine L Smith"
+      person_id: "6292"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen"
+      performer: "Paige Faure"
+      person_id: "86565"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen; Gigi"
+      performer: "Ericka Hunter Yang"
+      person_id: "pbp-erickahunteryang"
+      covers: null
+      start: null
+      end: null
+    - character: "Thuy"
+      performer: "Julian DeGuzman"
+      person_id: "61063"
+      covers: null
+      start: null
+      end: null
+    - character: "Gigi"
+      performer: "Kimberly Ann Truong"
+      person_id: "63868"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -369,6 +669,22 @@ people:
       role: "orchestrator"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "music"
+      role: "Conductor"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Will Curry"
+      person_id: "pbp-willcurry"
+    - department: "music"
+      role: "Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
     - department: "direction"
       role: "musical staging"
       name: "Bob Avian"
@@ -381,6 +697,38 @@ people:
       role: "director"
       name: "Laurence Connor"
       person_id: "65111"
+    - department: "direction"
+      role: "Director"
+      name: "Laurence Connor"
+      person_id: "65111"
+    - department: "direction"
+      role: "Musical Staging and Choreography"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "Additional Choreography"
+      name: "Geoffrey Garratt"
+      person_id: "38195"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Seth Sklar Heyn"
+      person_id: "99351"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jesse Robb"
+      person_id: "pbp-jesserobb"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Benjamin Osborne"
+      person_id: "pbp-benjaminosborne"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Joe Bostick"
+      person_id: "56244"
     - department: "design"
       role: "costume designer"
       name: "Andreane Neofitou"
@@ -405,13 +753,199 @@ people:
       role: "production designer"
       name: "Totie Driver"
       person_id: "106028"
+    - department: "design"
+      role: "Costume Design"
+      name: "Andreane Neofitou"
+      person_id: "4607"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Bruno Poet"
+      person_id: "13281"
+    - department: "design"
+      role: "Projections"
+      name: "Luke Halls"
+      person_id: "70164"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Tyler M. Perry"
+      person_id: "pbp-tylermperry"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Adam Fisher"
+      person_id: "pbp-adamfisher"
   producers:
     - role: "producer"
       name: "Cameron Mackintosh"
       person_id: "14047"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Executive Producer"
+      name: "Seth Sklar Heyn"
+      person_id: "99351"
+    - role: "Producer"
+      name: "Cameron Mackintosh"
+      person_id: "14047"
+    - role: "Executive Producer"
+      name: "Nicholas Allott"
+      person_id: "pbp-nicholasallott"
+    - role: "Executive Producer"
+      name: "Thomas Schönberg"
+      person_id: "pbp-thomasschonberg"
+  crew:
+    - role: "Production Manager"
+      name: "Kevin Broomell"
+      person_id: "pbp-kevinbroomell"
+    - role: "Assistant Production Manager"
+      name: "Andrea Torres"
+      person_id: "pbp-andreatorres"
+    - role: "Production Stage Manager"
+      name: "Davin De Santis"
+      person_id: "pbp-davindesantis"
+    - role: "Stage Manager"
+      name: "Michelle Heller"
+      person_id: "pbp-michelleheller"
+    - role: "Assistant Stage Manager"
+      name: "Raynelle Wright"
+      person_id: "pbp-raynellewright"
+    - role: "Assistant Stage Manager"
+      name: "Cate Agis"
+      person_id: "pbp-cateagis"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
+      chair: null
+    - instrument: "Viola"
+      performer: "Will Curry"
+      person_id: "pbp-willcurry"
+      chair: null
+    - instrument: "Flute/Piccolo/Asian Flutes"
+      performer: "Andrew Rehrig"
+      person_id: "pbp-andrewrehrig"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Alexandra Knoll"
+      person_id: "2754"
+      chair: null
+    - instrument: "Bb Clarinet/Alto Sax/Flute"
+      performer: "Jonathan Levine"
+      person_id: "59160"
+      chair: null
+    - instrument: "Trumpet/Flugel"
+      performer: "Daniel Urness"
+      person_id: "21083"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Patrick Pridemore"
+      person_id: "87247"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Chris Komer"
+      person_id: "17728"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Chihiro Shibayama"
+      person_id: "pbp-chihiroshibayama"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Ray Marchica"
+      person_id: "91574"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Chris Kong"
+      person_id: "pbp-chriskong"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Una Tone"
+      person_id: "pbp-unatone"
+      chair: null
+    - instrument: "Violin"
+      performer: "Orlando Wells"
+      person_id: "86155"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rieko Kawabata"
+      person_id: "pbp-riekokawabata"
+      chair: null
+    - instrument: "Violin"
+      performer: "Bryan Hernandez-Luch"
+      person_id: "pbp-bryanhernandezluch"
+      chair: null
+    - instrument: "Cello"
+      performer: "Laura Bontrager"
+      person_id: "64859"
+      chair: null
+    - instrument: "Bass"
+      performer: "Dave Romano"
+      person_id: "pbp-daveromano"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Rheagan Osteen"
+      person_id: "pbp-rheaganosteen"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rachel Handman Robison"
+      person_id: "pbp-rachelhandmanrobison"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jessica Wu"
+      person_id: "55217"
+      character: "Bar Girl; Patpong Street Worker"
+    - role: "Replacement Performer"
+      name: "Jonelle Margallo"
+      person_id: "pbp-jonellemargallo"
+      character: "Dominique; Patpong Street Worker"
+    - role: "Replacement Performer"
+      name: "Kimberly Ann Truong"
+      person_id: "63868"
+      character: "Ellen"
+    - role: "Replacement Performer"
+      name: "Brett Thiele"
+      person_id: "12785"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Alexander Aguilar"
+      person_id: "2572"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Suri Chen"
+      person_id: "102019"
+      character: "Tam"
+    - role: "Replacement Performer"
+      name: "Daniel Shin"
+      person_id: "pbp-danielshin"
+      character: "Tam"
+    - role: "Replacement Performer"
+      name: "Edelle Rapada"
+      person_id: "pbp-edellerapada"
+      character: "Tam"
+    - role: "Replacement Performer"
+      name: "Elie Rapada"
+      person_id: "pbp-elierapada"
+      character: "Tam"
+    - role: "Replacement Performer"
+      name: "Paul HeeSang Miller"
+      person_id: "87683"
+      character: "Thuy"
+    - role: "Replacement Performer"
+      name: "Marcus Choi"
+      person_id: "72220"
+      character: "Vietnamese Army Soldier; The Engineer"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-03-05"
@@ -700,12 +1234,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -731,7 +1262,7 @@ sources:
 
 # Miss Saigon
 
-*Revival musical · opened 23 March 2017 at the Broadway Theatre (Broadway), New York*
+*Revival musical · opened 23 March 2017 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -745,11 +1276,12 @@ The musical was Schönberg and Boublil's second major success, following Les Mis
 | --- | --- |
 | Opened | 2017-03-23 |
 | Previewed from | 2017-03-01 |
+| Previews | unknown |
 | Closed | 2018-01-14 |
-| Performances | unknown |
+| Performances | 547 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -760,7 +1292,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Assistant Commissar; Moulin Club Owner | Billy Bustamante |
+| Bar Girl | Emily Bautista |
+| Bar Girl | Lina Lee |
+| Bar Girl | Paige Faure |
+| Bar Girl; Patpong Street Worker | Ericka Hunter Yang |
+| Barman; Vietnamese Army Soldier | Christopher Vo |
+| Barman; Vietnamese Army Soldier | Julian DeGuzman |
+| Barman; Vietnamese Army Soldier | Paul HeeSang Miller |
+| Barman; Vietnamese Army Soldier | Robert Pendilla |
 | Chris | Alistair Brammer |
+| Dominique; Patpong Street Worker | Catherine Ricafort |
+| Dragon Acrobat; Vietnamese Army Soldier; Patpong Street Worker | Jason Sermonia |
 | Ellen | Katie Rose Clarke |
 | Ensemble | Taurean Everett |
 | Ensemble | Tiffany Toh |
@@ -789,10 +1332,24 @@ No pre-Broadway engagement recorded.
 | Ensemble | Paul HeeSang Miller |
 | Ensemble | Robert Pendilla |
 | Ensemble | Sam Strasfeld |
+| Fifi; Patpong Street Worker | Tiffany Toh |
 | Gigi | Rachelle Ann Go |
 | John | Nicholas Christopher |
 | Kim | Eva Noblezada |
 | Kim | Lianah Sta Ana |
+| Kim [at certain performances] | Lianah Sta Ana |
+| Marine | Taurean Everett |
+| Marine | Travis Ward Osborne |
+| Marine | Casey Garvin |
+| Marine | Colby Dezelick |
+| Marine | Dan Horn |
+| Marine | Graham Scott Fleming |
+| Marine | Nkrumah Gatling |
+| Marine | Sam Strasfeld |
+| Marine; Dragon Acrobat | Casey Lee Ross |
+| Marine; Dragon Acrobat; Vietnamese Army Soldier | Warren Yang |
+| Marine; Shultz | Antoine L Smith |
+| Mimi; Moulin Rouge Club Dancer | Kimberly Ann Truong |
 | Moulin Club Owner | Billy Bustamante |
 | Performer | Viveca Chow |
 | Performer | Carol Angeli |
@@ -805,17 +1362,58 @@ No pre-Broadway engagement recorded.
 | Tam | Samuel Li Weintraub |
 | The Engineer | Jon+Jon Briones |
 | Thuy | Devin Ilaw |
+| Unnamed role | Dorcas Leung |
+| Vietnamese Army Soldier | Kei Tsuruharatani |
+| Vietnamese Army Soldier | Adam Kaokept |
+| Yvette; Moulin Rouge Club Dancer | Minami Yusui |
+| Yvonne; Patpong Street Worker | Anna Lee Wright |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chris | Colby Dezelick | Understudy/Swing |
+| Chris | Graham Scott Fleming | Understudy/Swing |
+| Ellen | Paige Faure | Understudy/Swing |
+| Ellen; Gigi | Ericka Hunter Yang | Understudy/Swing |
+| Gigi | Kimberly Ann Truong | Understudy/Swing |
+| John | Antoine L Smith | Understudy/Swing |
+| John | Nkrumah Gatling | Understudy/Swing |
+| Kim | Emily Bautista | Understudy/Swing |
+| Swing | Viveca Chow | Understudy/Swing |
+| Swing | Carol Angeli | Understudy/Swing |
+| Swing | Julius Sermonia | Understudy/Swing |
+| Swing | Mike Baerga | Understudy/Swing |
+| The Engineer | Billy Bustamante | Understudy/Swing |
+| The Engineer; Thuy | Adam Kaokept | Understudy/Swing |
+| Thuy | Julian DeGuzman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bar Girl; Patpong Street Worker | Jessica Wu | Replacement Performer |
+| Dominique; Patpong Street Worker | Jonelle Margallo | Replacement Performer |
+| Ellen | Kimberly Ann Truong | Replacement Performer |
+| Swing | Brett Thiele | Replacement Performer |
+| Swing | Alexander Aguilar | Replacement Performer |
+| Tam | Suri Chen | Replacement Performer |
+| Tam | Daniel Shin | Replacement Performer |
+| Tam | Edelle Rapada | Replacement Performer |
+| Tam | Elie Rapada | Replacement Performer |
+| Thuy | Paul HeeSang Miller | Replacement Performer |
+| Vietnamese Army Soldier; The Engineer | Marcus Choi | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Will Curry |
+| Associate Conductor | Danny Percefull |
+| Conductor | James Moore |
+| Orchestrations | William David Brohn |
 | composer | Claude Michel Schönberg |
 | lyricist | Richard Maltby Jr. |
 | music director | James Moore |
@@ -826,6 +1424,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Choreography | Geoffrey Garratt |
+| Associate Choreographer | Benjamin Osborne, Jesse Robb |
+| Associate Director | Seth Sklar Heyn |
+| Director | Laurence Connor |
+| Fight Director | Joe Bostick |
+| Musical Staging and Choreography | Bob Avian |
+| Resident Director | Mark Schneider |
 | additional choreography | Geoffrey Garratt |
 | director | Laurence Connor |
 | musical staging | Bob Avian |
@@ -834,6 +1439,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Tyler M. Perry |
+| Associate Lighting Designer | John Viesta |
+| Associate Scenic Designer | Christine Peters |
+| Associate Sound Designer | Adam Fisher |
+| Costume Design | Andreane Neofitou |
+| Lighting Design | Bruno Poet |
+| Projections | Luke Halls |
+| Sound Design | Mick Potter |
 | costume designer | Andreane Neofitou |
 | lighting designer | Bruno Poet |
 | production designer | Totie Driver |
@@ -845,21 +1458,71 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Ben Finn |
+| Associate General Manager | Matt Eastaugh |
+| Casting | Merri Sugarman, The TRC Company |
+| Company Manager | Cathy Kwon |
+| Digital Marketing | Situation Interactive |
+| Executive Producer | Nicholas Allott, Seth Sklar Heyn, Thomas Schönberg |
+| General Press Representative | The Publicity Office |
+| Press Representative | Marc Thibodeau, Michael S Borowski |
+| Producer | Cameron Mackintosh |
 | casting | Merri Sugarman |
 | producer | Cameron Mackintosh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Production Manager | Andrea Torres |
+| Assistant Stage Manager | Cate Agis, Raynelle Wright |
+| Production Manager | Kevin Broomell |
+| Production Stage Manager | Davin De Santis |
+| Stage Manager | Michelle Heller |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Dave Romano |
+| Bb Clarinet/Alto Sax/Flute | Jonathan Levine |
+| Cello | Laura Bontrager |
+| Concertmaster | Una Tone |
+| Drums/Percussion | Ray Marchica |
+| Flute/Piccolo/Asian Flutes | Andrew Rehrig |
+| French Horn | Chris Komer, Patrick Pridemore, Rheagan Osteen |
+| Keyboard | Chris Kong, Danny Percefull |
+| Oboe/English Horn | Alexandra Knoll |
+| Percussion | Chihiro Shibayama |
+| Trombone/Bass Trombone | Jeffrey Nelson |
+| Trumpet/Flugel | Daniel Urness |
+| Viola | Will Curry |
+| Violin | Bryan Hernandez-Luch, Orlando Wells, Rachel Handman Robison, Rieko Kawabata |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Adapted from the Original French text by | Alain Boublil |
+| Additional Lyrics | Michael Mahler |
+| Assistant Dance Captain | Ericka Hunter Yang, Julius Sermonia |
+| Associate Synthesizer Programmer | David Weiser |
+| Dance Captain | Carol Angeli, Charlie Williams |
+| Design Concept | Adrian Vaux |
+| Fight Captain | Julius Sermonia |
+| General Management | Aaron Lustbader, Foresight Theatrical |
+| Lyrics | Alain Boublil, Richard Maltby Jr. |
+| Music | Claude Michel Schönberg |
+| Music Coordinator | John Miller |
+| Musical Direction | James Moore |
+| Musical Supervision | Stephen Brooker |
+| Production Design | Matt Kinley, Totie Driver |
+| Production Photographer | Matthew Murphy, Michael Le Poer Trench |
+| Social Media | Marathon Digital |
+| Synthesizer Programmer | Stuart Andrews |
+| Vietnamese Language Consultant | Christopher Vo |
+| Vocal Consultant | Liz Caplan |
 | additional lyrics | Michael Mahler |
 | additional material | Richard Maltby Jr. |
 | book | Claude Michel SchÃ¶nberg |
@@ -908,13 +1571,9 @@ The Engineer takes Thuy to where Kim has been hiding. Kim refuses Thuy's renewed
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -185,8 +185,24 @@ people:
       role: "director"
       name: "Coby Ruskin"
       person_id: "19244"
+    - department: "direction"
+      role: "Director"
+      name: "Coby Ruskin"
+      person_id: "19244"
     - department: "design"
       role: "lighting designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -196,6 +212,12 @@ people:
     - role: "producer (in association with)"
       name: "Sylvia Friedlander"
       person_id: "102652"
+    - role: "Producer"
+      name: "Maximilian Becker"
+      person_id: "pbp-maximilianbecker"
+    - role: "Producer"
+      name: "Lee K Holland"
+      person_id: "65637"
   crew: []
   orchestra: []
   replacements: []
@@ -261,6 +283,7 @@ sources:
 | --- | --- |
 | Opened | 1947-03-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-04-19 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -304,6 +327,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -312,18 +339,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Coby Ruskin |
 | director | Coby Ruskin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Lighting Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | lighting designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee K Holland, Maximilian Becker |
 | producer | Lee K Holland |
 | producer (in association with) | Sylvia Friedlander |
 
@@ -339,6 +371,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Sylvia Friedlander |
+| Writer | Jacques Deval |
 | playwright | Jacques Deval |
 
 ## Box Office

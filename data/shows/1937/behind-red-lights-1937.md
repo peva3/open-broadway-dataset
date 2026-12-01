@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-01-13"
-  closing: null
+  closing: "1937-11-01"
 counts:
   previews: null
   performances: 177
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1937-01-13"
-      end: null
+      end: "1937-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -303,6 +303,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nick"
+      performer: "Harry Antrim"
+      person_id: "43722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "F. Reid Singleton"
+      performer: "Murray Bennett"
+      person_id: "83021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "John L Kearney"
+      person_id: "57925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Donovan"
+      performer: "George Volk"
+      person_id: "pbp-georgevolk"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "College Boy"
+      performer: "Stephen Wilson"
+      person_id: "pbp-stephenwilson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -311,12 +346,23 @@ people:
       role: "director (staging)"
       name: "AH Van Buren"
       person_id: "407"
+    - department: "direction"
+      role: "Staging"
+      name: "AH Van Buren"
+      person_id: "407"
     - department: "design"
       role: "scenic designer"
       name: "Nicholas Yellenti"
       person_id: "84631"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
   producers:
     - role: "producer"
+      name: "Jack Curtis"
+      person_id: "50172"
+    - role: "Producer"
       name: "Jack Curtis"
       person_id: "50172"
   crew: []
@@ -355,7 +401,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -385,12 +430,13 @@ sources:
 | --- | --- |
 | Opened | 1937-01-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-11-01 |
 | Performances | 177 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -404,6 +450,7 @@ No pre-Broadway engagement recorded.
 | Billie | Jane Moxon |
 | College Boy | Alan Dinehart |
 | College Boy | David Pelham |
+| College Boy | Stephen Wilson |
 | Connie | Jerrie Maxwell |
 | Dan O'Connor | Edward Andrews |
 | Delight | Georgette Harvey |
@@ -411,6 +458,7 @@ No pre-Broadway engagement recorded.
 | Eddie | Don Ostrander |
 | Emma Good | Mary Morris |
 | F. Reid Singleton | Murray Bennet |
+| F. Reid Singleton | Murray Bennett |
 | Fay | Barbara Fulton |
 | Frank Moran | Arthur Hughes |
 | George | Edgar Mason |
@@ -419,6 +467,7 @@ No pre-Broadway engagement recorded.
 | Jean | Eileen Wenzel |
 | Jerry Wilkins | George Lewis |
 | Jim Donovan | George Norbert Volk |
+| Jim Donovan | George Volk |
 | Joe Burke | Bruce MacFarlane |
 | Kitty | Mitzi Haynes |
 | Laura Taylor | Marjorie Lytell |
@@ -428,10 +477,12 @@ No pre-Broadway engagement recorded.
 | Mrs. Taylor | Katherine Grey |
 | Myrtle | Marion Crosson |
 | Ned Stone | George Baxter |
+| Nick | Harry Antrim |
 | Nick | Henry Antrim |
 | Norma King | Dorothy Hall |
 | Peggy | Thelma Shaw |
 | Policeman | John Kearney |
+| Policeman | John L Kearney |
 | Policeman | Randolph Preston |
 | Ruby | Blanche Gladstone |
 | Samuel J. Armstrong | Hardie Albright |
@@ -446,6 +497,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -454,18 +509,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | AH Van Buren |
 | director (staging) | AH Van Buren |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Nicholas Yellenti |
 | scenic designer | Nicholas Yellenti |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Curtis |
 | producer | Jack Curtis |
 
 ## Stage Crew
@@ -480,6 +538,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material ("For Men Only") | Beth Brown |
+| Writer | Beth Brown, Samuel Shipman |
 | playwright | Samuel Shipman |
 
 ## Box Office
@@ -500,7 +560,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

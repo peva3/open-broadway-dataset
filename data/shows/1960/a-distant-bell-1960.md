@@ -136,6 +136,10 @@ people:
       role: "director"
       name: "Norman Twain"
       person_id: "85512"
+    - department: "direction"
+      role: "Director"
+      name: "Norman Twain"
+      person_id: "85512"
     - department: "design"
       role: "assistant costume designer"
       name: "Bill Hargate"
@@ -160,7 +164,34 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Richard Mason"
+      person_id: "92963"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Bill Hargate"
+      person_id: "11143"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+  producers:
+    - role: "Producer"
+      name: "Norman Twain"
+      person_id: "85512"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
@@ -169,6 +200,15 @@ people:
       name: "Howard Fischer"
       person_id: "47406"
     - role: "assistant stage manager"
+      name: "Michael Gleason"
+      person_id: "78701"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Assistant Stage Manager"
       name: "Michael Gleason"
       person_id: "78701"
   orchestra: []
@@ -234,6 +274,7 @@ sources:
 | --- | --- |
 | Opened | 1960-01-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-01-16 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -270,6 +311,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,12 +323,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Norman Twain |
 | director | Norman Twain |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Bill Hargate |
+| Assistant Scenic Design | Richard Mason |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Ernest Adler |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Mordecai Gorelik |
 | assistant costume designer | Bill Hargate |
 | assistant to the designer | Richard Mason |
 | costume designer | Theoni V Aldredge |
@@ -295,6 +347,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Roy A Somlyo |
+| General Manager | Roy A Somlyo |
+| Press Representative | Ben Kornzweig, Karl N Bernstein |
+| Producer | Norman Twain |
 | advertising | Ingram Ash |
 | associate press representative | Robert Ganshaw |
 | company manager | Roy A Somlyo |
@@ -304,6 +361,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael Gleason |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | Howard Fischer |
 | assistant stage manager | Michael Gleason |
 | production stage manager | Frederic de Wilde |
 | stage manager | Howard Fischer |
@@ -316,6 +376,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Norman Twain |
+| Writer | Katherine Morrill |
 | playwright | Katherine Morrill |
 
 ## Box Office

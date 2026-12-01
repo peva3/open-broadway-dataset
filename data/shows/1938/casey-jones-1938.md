@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-02-19"
-  closing: null
+  closing: "1938-03-01"
 counts:
   previews: null
   performances: 25
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1938-02-19"
-      end: null
+      end: "1938-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "John Collins"
+      performer: "Charles Dingle"
+      person_id: "16179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brakeman"
+      performer: "Charles P Thompson"
+      person_id: "16819"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,14 +136,25 @@ people:
       role: "director (staging)"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Staging"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "scenic designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Scenic Design"
       name: "Mordecai Gorelik"
       person_id: "81777"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -166,7 +191,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -196,12 +220,13 @@ sources:
 | --- | --- |
 | Opened | 1938-02-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-03-01 |
 | Performances | 25 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -211,11 +236,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Brakeman | Charles P Thompson |
 | Brakeman | Charles Thompson |
 | Casey Jones | Charles Bickford |
 | Elgy | Curt Conway |
 | Gassiman | Clancy Cooper |
 | Jed Sherman | Van Heflin |
+| John Collins | Charles Dingle |
 | John Collins | Charles J Dingle |
 | Jones | Robert Strauss |
 | Mac | Joseph Sawyer |
@@ -230,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,18 +269,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elia Kazan |
 | director (staging) | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -264,6 +298,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert Ardrey |
 | playwright | Robert Ardrey |
 
 ## Box Office
@@ -284,7 +319,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

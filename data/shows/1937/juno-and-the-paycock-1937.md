@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-12-06"
-  closing: null
+  closing: "1937-12-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1937-12-06"
-      end: null
+      end: "1937-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Charles Bentham"
+      performer: "Michael J Dolan"
+      person_id: "78788"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -132,38 +139,26 @@ people:
     - role: "producer"
       name: "The Abbey Theatre"
       person_id: "103659"
+    - role: "Producer"
+      name: "The Abbey Theatre of Dublin"
+      person_id: "pbp-theabbeytheatreofdublin"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1988-06-19"
-  last_week: "1988-07-03"
-  weeks: 3
-  total_gross: 312358
-  total_attendance: 11723
-  total_performances: 12
-  average_ticket: 26.64
-  average_capacity_pct: 78.2
-  best_week: "1988-07-03"
-  best_week_gross: 158892
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1988-06-19"
-      gross: 47393
-      attendance: 2027
-      capacity_pct: 50.36
-      performances: 0
-    - week: "1988-06-26"
-      gross: 106073
-      attendance: 4126
-      capacity_pct: 85.42
-      performances: 5
-    - week: "1988-07-03"
-      gross: 158892
-      attendance: 5570
-      capacity_pct: 98.85
-      performances: 7
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Juno and the Paycock"
   url: "https://en.wikipedia.org/wiki/Juno_and_the_Paycock"
@@ -180,12 +175,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -202,9 +198,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Juno and the Paycock
@@ -222,12 +215,13 @@ It is the second of his "Dublin Trilogy" – the other two plays being The Shado
 | --- | --- |
 | Opened | 1937-12-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-12-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -240,6 +234,7 @@ No pre-Broadway engagement recorded.
 | An Irregular Mobilizer | Austin Meldon |
 | Captain Jack Boyle | PJ Carolan |
 | Charles Bentham | Joseph Linnane |
+| Charles Bentham | Michael J Dolan |
 | Coal-Block Vendor | Udolphus Wright |
 | Jerry Devine | Denis O'Dea |
 | Johnny Boyle | Arthur Shields |
@@ -257,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -273,6 +272,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Abbey Theatre of Dublin |
 | producer | The Abbey Theatre |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -286,24 +286,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced in Association with | Messrs Shubert |
+| Writer | Sean O'Casey |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 3 |
-| First report | 1988-06-19 |
-| Last report | 1988-07-03 |
-| Total gross | $312,358 |
-| Paid attendance | 11,723 |
-| Reported performances | 12 |
-| Average ticket | $26.64 |
-| Average capacity | 78.2% |
-| Best week | 1988-07-03 · $158,892 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -323,19 +313,18 @@ Two months later, Bentham abruptly ceases all contact with the family and abando
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Juno and the Paycock](https://en.wikipedia.org/wiki/Juno_and_the_Paycock) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

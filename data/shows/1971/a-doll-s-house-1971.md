@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-01-04"
   opening: "1971-01-13"
   closing: "1971-06-26"
 counts:
-  previews: null
+  previews: 15
   performances: 111
   intermissions: 0
 runtime_minutes: null
@@ -87,8 +87,24 @@ people:
       role: "director"
       name: "Patrick Garland"
       person_id: "87179"
+    - department: "direction"
+      role: "Director"
+      name: "Patrick Garland"
+      person_id: "87179"
     - department: "design"
       role: "scenic designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Design"
       name: "John Bury"
       person_id: "57003"
   producers:
@@ -98,6 +114,12 @@ people:
     - role: "producer"
       name: "Hillard Elkins"
       person_id: "47061"
+    - role: "Producer"
+      name: "Hillard Elkins"
+      person_id: "47061"
+    - role: "Associate Producer"
+      name: "George Platt"
+      person_id: "39251"
   crew: []
   orchestra: []
   replacements: []
@@ -133,7 +155,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -172,7 +193,8 @@ The title of the play is most commonly translated as A Doll's House, though some
 | Field | Value |
 | --- | --- |
 | Opened | 1971-01-13 |
-| Previewed from | — |
+| Previewed from | 1971-01-04 |
+| Previews | 15 |
 | Closed | 1971-06-26 |
 | Performances | 111 |
 | Intermissions | 0 |
@@ -202,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,18 +236,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Patrick Garland |
 | director | Patrick Garland |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Bury |
+| Lighting Design | John Bury |
+| Scenic Design | John Bury |
 | scenic designer | John Bury |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | George Platt |
+| Press | Shirley Herz |
+| Press Representative | Samuel J Friedman |
+| Producer | Hillard Elkins |
 | associate producer | George Platt |
 | press representative | Shirley Herz |
 | producer | Hillard Elkins |
@@ -238,6 +272,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Christopher Hampton |
+| Production Supervisor | Michael Thoma |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 | production supervisor | Michael Thoma |
 
@@ -264,7 +301,6 @@ Dr. Rank then arrives. Nora teases him and builds up to ask him for a favour, bu
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

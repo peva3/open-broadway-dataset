@@ -618,6 +618,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Dr. A. Douglas Nelles"
+      person_id: "pbp-dradouglasnelles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Girl"
+      performer: "Karen Lane"
+      person_id: "61803"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -634,6 +648,14 @@ people:
       role: "choreographer"
       name: "Catherine Littlefield"
       person_id: "15412"
+    - department: "direction"
+      role: "Director"
+      name: "William H Burke"
+      person_id: "110730"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Catherine Littlefield"
+      person_id: "15412"
     - department: "design"
       role: "scenic designer"
       name: "Bruno Maine"
@@ -646,8 +668,29 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bruno Maine"
+      person_id: "13280"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eugene Braun"
+      person_id: "32321"
   producers:
     - role: "producer"
+      name: "Arthur M Wirtz"
+      person_id: "7161"
+    - role: "Producer"
+      name: "William H Burke"
+      person_id: "110730"
+    - role: "Producer"
+      name: "Sonja Henie"
+      person_id: "pbp-sonjahenie"
+    - role: "Producer"
       name: "Arthur M Wirtz"
       person_id: "7161"
   crew: []
@@ -715,6 +758,7 @@ sources:
 | --- | --- |
 | Opened | 1942-07-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-04-16 |
 | Performances | 827 |
 | Intermissions | 1 |
@@ -814,12 +858,18 @@ No pre-Broadway engagement recorded.
 | Performer | Peggy Whight |
 | Performer | Rudy Richards |
 | Performer | Rudy Van Dyke |
+| Performer | Dr. A. Douglas Nelles |
+| Performer; Girl | Karen Lane |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -832,12 +882,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Catherine Littlefield |
+| Director | William H Burke |
 | choreographer | Catherine Littlefield |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Eugene Braun |
+| Scenic Design | Bruno Maine |
 | costume designer | Lucinda Ballard |
 | lighting designer | Eugene Braun |
 | scenic designer | Bruno Maine |
@@ -846,6 +901,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur M Wirtz, Sonja Henie, William H Burke |
 | producer | Arthur M Wirtz |
 
 ## Stage Crew

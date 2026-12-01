@@ -15,12 +15,12 @@ dates:
   closing: null
 counts:
   previews: null
-  performances: 0
+  performances: 11457
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New Amsterdam Theatre"
+    - name: "Minskoff Theatre"
       city: "New York"
       start: "1997-11-13"
       end: null
@@ -360,7 +360,1603 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Gavin Lee"
+      person_id: "37811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Hollick"
+      person_id: "78773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen Carlile"
+      person_id: "pbp-stephencarlile"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick R. Brown"
+      person_id: "pbp-patrickrbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gareth Saxe"
+      person_id: "37599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Derek Smith"
+      person_id: "23130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dan Donohue"
+      person_id: "pbp-dandonohue"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Page"
+      person_id: "87246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martin Kildare"
+      person_id: "75289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Hewitt"
+      person_id: "105440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "L. Steven Taylor"
+      person_id: "pbp-lsteventaylor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Alexander Henry"
+      person_id: "pbp-michaelalexanderhenry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alton Fitzgerald White"
+      person_id: "4057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nathaniel Stampley"
+      person_id: "83977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "C.C. Brown"
+      person_id: "pbp-ccbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cameron Pow"
+      person_id: "pbp-cameronpow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Blakely Slaybaugh"
+      person_id: "11720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nick LaMedica"
+      person_id: "pbp-nicklamedica"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thom Christopher Warren"
+      person_id: "pbp-thomchristopherwarren"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Esteban Oliver"
+      person_id: "pbp-estebanoliver"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeffrey Kuhn"
+      person_id: "54314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Binder"
+      person_id: "54141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Freeman"
+      person_id: "pbp-tonyfreeman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Dorfman"
+      person_id: "93993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Bowers"
+      person_id: "11048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ntsepa Pitjeng-Molebatsi"
+      person_id: "pbp-ntsepapitjengmolebatsi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gugwana Dlamini"
+      person_id: "pbp-gugwanadlamini"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nteliseng Nkhela"
+      person_id: "pbp-ntelisengnkhela"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Buyi Zama"
+      person_id: "pbp-buyizama"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Selloane A. Nkhela"
+      person_id: "pbp-selloaneankhela"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tshidi Manye"
+      person_id: "pbp-tshidimanye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sheila Gibbs"
+      person_id: "99628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fred Berman"
+      person_id: "pbp-fredberman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Damian Baldet"
+      person_id: "20573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Creighton"
+      person_id: "93932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Rutigliano"
+      person_id: "21201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John E Brady"
+      person_id: "57339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Jeffrey"
+      person_id: "pbp-benjeffrey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Alan Robbins"
+      person_id: "105274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Lipitz"
+      person_id: "pbp-benlipitz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Blake Hammond"
+      person_id: "11714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jim Ferris"
+      person_id: "pbp-jimferris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bob Amaral"
+      person_id: "11917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bob Bouchard"
+      person_id: "pbp-bobbouchard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mduduzi Madela"
+      person_id: "pbp-mduduzimadela"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vincent Jamal Hooper"
+      person_id: "pbp-vincentjamalhooper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brandon A. McCall"
+      person_id: "pbp-brandonamccall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bradley Gibson"
+      person_id: "12613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jelani Remy"
+      person_id: "54382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aaron Nelson"
+      person_id: "pbp-aaronnelson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andile Gumbi"
+      person_id: "pbp-andilegumbi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Jacobs"
+      person_id: "790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clifton Oliver"
+      person_id: "pbp-cliftonoliver"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dashaun Young"
+      person_id: "pbp-dashaunyoung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Josh Tower"
+      person_id: "pbp-joshtower"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wallace Smith"
+      person_id: "108853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Jackson"
+      person_id: "18098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pearl Khwezi"
+      person_id: "pbp-pearlkhwezi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thembelihle Cele"
+      person_id: "pbp-thembelihlecele"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adrienne Walker"
+      person_id: "1241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chantel Riley"
+      person_id: "pbp-chantelriley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Syndee Winters"
+      person_id: "pbp-syndeewinters"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ta’Rea Campbell"
+      person_id: "103149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chaunteé Schuler"
+      person_id: "17447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Renee Elise Goldsberry"
+      person_id: "92189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Randle"
+      person_id: "pbp-maryrandle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bashirrah Creswell"
+      person_id: "pbp-bashirrahcreswell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kissy Simmons"
+      person_id: "pbp-kissysimmons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Brown-Orleans"
+      person_id: "pbp-jamesbrownorleans"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rodrick Covington"
+      person_id: "95328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Curtiss I' Cook"
+      person_id: "pbp-curtissicook"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Benjamin Sterling Cannon"
+      person_id: "pbp-benjaminsterlingcannon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keith Robert Bennett"
+      person_id: "63016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leonard Joseph"
+      person_id: "66399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bonita J. Hamilton"
+      person_id: "pbp-bonitajhamilton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marlaina Powell"
+      person_id: "pbp-marlainapowell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lana Gordon"
+      person_id: "64545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacquelyn Hodges"
+      person_id: "pbp-jacquelynhodges"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robb Sapp"
+      person_id: "pbp-robbsapp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Roseberry"
+      person_id: "pbp-benroseberry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Enrique Segura"
+      person_id: "pbp-enriquesegura"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sam Linda"
+      person_id: "pbp-samlinda"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joshua Landay"
+      person_id: "pbp-joshualanday"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Skowron"
+      person_id: "54226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Gurner"
+      person_id: "pbp-jeffgurner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Timothy Gulan"
+      person_id: "105060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Caleb Beltran"
+      person_id: "pbp-calebbeltran"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Firo Oliva"
+      person_id: "pbp-firooliva"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julius-Raymond Weems IV"
+      person_id: "pbp-juliusraymondweemsiv"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Albert Rhodes Jr."
+      person_id: "pbp-albertrhodesjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacob Pham"
+      person_id: "pbp-jacobpham"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ezekiel Kekuna"
+      person_id: "pbp-ezekielkekuna"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Davis Matthews"
+      person_id: "pbp-davismatthews"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dylin Rodrigo"
+      person_id: "pbp-dylinrodrigo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kenneth E. Johnson Jr."
+      person_id: "pbp-kennethejohnsonjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jayden Theophile"
+      person_id: "53373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donovan Louis Bazemore"
+      person_id: "pbp-donovanlouisbazemore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Corey J."
+      person_id: "pbp-coreyj"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vince Ermita"
+      person_id: "pbp-vinceermita"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bryan Holden Chan"
+      person_id: "pbp-bryanholdenchan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Haven Alexander"
+      person_id: "pbp-havenalexander"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jesús Del Orden"
+      person_id: "pbp-jesusdelorden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chinua Baraka Payne"
+      person_id: "pbp-chinuabarakapayne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kenneth Aikens"
+      person_id: "pbp-kennethaikens"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joziah Jean-Feliz"
+      person_id: "pbp-joziahjeanfeliz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ramon Reed"
+      person_id: "pbp-ramonreed"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joshua Dubose"
+      person_id: "pbp-joshuadubose"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zach Thomas"
+      person_id: "pbp-zachthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordan Toure"
+      person_id: "pbp-jordantoure"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cayen Martin"
+      person_id: "pbp-cayenmartin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tré Jones"
+      person_id: "pbp-trejones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jahi Diallo Winston"
+      person_id: "pbp-jahidiallowinston"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julian Silva"
+      person_id: "pbp-juliansilva"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Isaiah D. Negron"
+      person_id: "pbp-isaiahdnegron"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nathaniel Logan McIntyre"
+      person_id: "pbp-nathanielloganmcintyre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cole Bullock"
+      person_id: "19269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Caleb McLaughlin"
+      person_id: "pbp-calebmclaughlin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jaden Jordan"
+      person_id: "pbp-jadenjordan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Derek Johnson"
+      person_id: "pbp-derekjohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Judah Bellamy"
+      person_id: "60640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Niles Fitch"
+      person_id: "pbp-nilesfitch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aubrey Omari Joseph"
+      person_id: "pbp-aubreyomarijoseph"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alphonso Romero Jones II"
+      person_id: "pbp-alphonsoromerojonesii"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joshua J. Jackson"
+      person_id: "pbp-joshuajjackson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marquis Kofi Rodriguez"
+      person_id: "pbp-marquiskofirodriguez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clifford Lee Dickson"
+      person_id: "pbp-cliffordleedickson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeremy Gumbs"
+      person_id: "54729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julian Ivey"
+      person_id: "pbp-julianivey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jarrell J. Singleton"
+      person_id: "pbp-jarrelljsingleton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christian A. Phenix Warner"
+      person_id: "pbp-christianaphenixwarner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Justin Martin"
+      person_id: "pbp-justinmartin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruben L. Delvalle, Jr."
+      person_id: "pbp-rubenldelvallejr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Guy V. Barfield II"
+      person_id: "pbp-guyvbarfieldii"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shavar McIntosh"
+      person_id: "pbp-shavarmcintosh"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jerome Stephens, Jr."
+      person_id: "pbp-jeromestephensjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeremy Chu"
+      person_id: "pbp-jeremychu"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rajonie Hammond"
+      person_id: "pbp-rajoniehammond"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David \"Dakota\" Sanchez"
+      person_id: "pbp-daviddakotasanchez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kai Braithwaite"
+      person_id: "pbp-kaibraithwaite"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mykel Bath"
+      person_id: "pbp-mykelbath"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Fetter"
+      person_id: "pbp-dannyfetter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Caleb Archer"
+      person_id: "pbp-calebarcher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aaron D Conley"
+      person_id: "466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alexander Mitchell"
+      person_id: "2673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alexio K. Barboza"
+      person_id: "pbp-alexiokbarboza"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Camilla Lockhart"
+      person_id: "pbp-camillalockhart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emma Origenes"
+      person_id: "pbp-emmaorigenes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrea Guzman"
+      person_id: "pbp-andreaguzman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "McKenzie Sherie Lewis"
+      person_id: "pbp-mckenziesherielewis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Juliana Martinez"
+      person_id: "pbp-julianamartinez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leela Chopra"
+      person_id: "pbp-leelachopra"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Austin Elle Fisher"
+      person_id: "pbp-austinellefisher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Annika Reese Franklin"
+      person_id: "pbp-annikareesefranklin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nia Thompson"
+      person_id: "pbp-niathompson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aniya Simone"
+      person_id: "pbp-aniyasimone"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ava Hailey Harris"
+      person_id: "pbp-avahaileyharris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jillian Paige Platero"
+      person_id: "pbp-jillianpaigeplatero"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Evie Winter Lee"
+      person_id: "pbp-eviewinterlee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mariama Diop"
+      person_id: "pbp-mariamadiop"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sydney Elise Russell"
+      person_id: "pbp-sydneyeliserussell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alayna Martus"
+      person_id: "pbp-alaynamartus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Layla Capers"
+      person_id: "pbp-laylacapers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aliya \"Jo\" Ramey"
+      person_id: "pbp-aliyajoramey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Suri Marrero"
+      person_id: "pbp-surimarrero"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mikee Castillo"
+      person_id: "pbp-mikeecastillo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Demi Singleton"
+      person_id: "pbp-demisingleton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rika Nishikawa"
+      person_id: "pbp-rikanishikawa"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nala Hamilton"
+      person_id: "pbp-nalahamilton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aliyah Mastin"
+      person_id: "pbp-aliyahmastin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mehret Marsh"
+      person_id: "77988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kyliegh Curran"
+      person_id: "pbp-kylieghcurran"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "K'Lynn Jackman"
+      person_id: "pbp-klynnjackman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Grace Capeless"
+      person_id: "pbp-gracecapeless"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shahadi Wright Joseph"
+      person_id: "99457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kaci Walfall"
+      person_id: "pbp-kaciwalfall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Teshi Thomas"
+      person_id: "pbp-teshithomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bobbi Bordley"
+      person_id: "pbp-bobbibordley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alonie Dowden"
+      person_id: "pbp-aloniedowden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nia Ashleigh"
+      person_id: "pbp-niaashleigh"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Imani Dia Smith"
+      person_id: "pbp-imanidiasmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Khail Toi Bryant"
+      person_id: "pbp-khailtoibryant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shaylin Becton"
+      person_id: "pbp-shaylinbecton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eden Duncan Smith"
+      person_id: "26858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jade Milan"
+      person_id: "pbp-jademilan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shannon Tavarez"
+      person_id: "pbp-shannontavarez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shereen Pimentel"
+      person_id: "99759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cypress Eden Smith"
+      person_id: "pbp-cypressedensmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chantylla Johnson"
+      person_id: "15815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "India Scandrick"
+      person_id: "pbp-indiascandrick"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashley Renée Jordan"
+      person_id: "pbp-ashleyreneejordan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex de Castro"
+      person_id: "pbp-alexdecastro"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashley Perry"
+      person_id: "pbp-ashleyperry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Imani Parks"
+      person_id: "48174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tristin Mays"
+      person_id: "pbp-tristinmays"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tra 'Lynn Husbands"
+      person_id: "pbp-tralynnhusbands"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Halle Vargas Sullivan"
+      person_id: "pbp-hallevargassullivan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordan Puryear"
+      person_id: "59263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tiana Coles"
+      person_id: "pbp-tianacoles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Natalie Guerrero"
+      person_id: "pbp-natalieguerrero"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nia Imani Hunter"
+      person_id: "pbp-niaimanihunter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Netousha N. Harris"
+      person_id: "pbp-netoushanharris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kailani M. Coba"
+      person_id: "pbp-kailanimcoba"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zipporah G Gatling"
+      person_id: "112601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "NicKayla Tucker"
+      person_id: "pbp-nickaylatucker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer"
+      performer: "Eugene Barry Hill"
+      person_id: "32310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarabi; Ensemble Singer"
+      performer: "Gina Breedlove"
+      person_id: "40576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer"
+      performer: "Tim Hunter"
+      person_id: "104957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer"
+      performer: "Ron Kunene"
+      person_id: "95639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer"
+      performer: "Lebo M"
+      person_id: "pbp-lebom"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer"
+      performer: "Karine Plantadit"
+      person_id: "61873"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Lindiwe Dlamini"
+      person_id: "67845"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Nala"
+      performer: "Sonya Leslie"
+      person_id: "100583"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Peter Anthony Moore"
+      person_id: "pbp-peteranthonymoore"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Nhlanhla Ngema"
+      person_id: "84513"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rachel Tecora Tucker"
+      person_id: "90880"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ed"
+      performer: "Frank Wright II"
+      person_id: "36108"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki"
+      performer: "Sheila Gibbs"
+      person_id: "99628"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafiki; Nala"
+      performer: "Lindiwe Hlengwa"
+      person_id: "67846"
+      covers: null
+      start: null
+      end: null
+    - character: "Mufasa"
+      performer: "Eugene Barry Hill"
+      person_id: "32310"
+      covers: null
+      start: null
+      end: null
+    - character: "Mufasa; Banzai; Pumbaa"
+      performer: "Philip Dorian McAdoo"
+      person_id: "89705"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarabi"
+      performer: "Camille M Brown"
+      person_id: "14088"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarabi; Shenzi"
+      performer: "Vanessa A Jones"
+      person_id: "106706"
+      covers: null
+      start: null
+      end: null
+    - character: "Zazu; Timon"
+      performer: "Kevin Cahoon"
+      person_id: "63605"
+      covers: null
+      start: null
+      end: null
+    - character: "Zazu; Timon; Pumbaa"
+      performer: "Danny Rutigliano"
+      person_id: "21201"
+      covers: null
+      start: null
+      end: null
+    - character: "Scar"
+      performer: "Kevin Bailey"
+      person_id: "63588"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Simba"
+      performer: "Kai Braithwaite"
+      person_id: "pbp-kaibraithwaite"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Nala"
+      performer: "Jennifer Josephs"
+      person_id: "54551"
+      covers: null
+      start: null
+      end: null
+    - character: "Shenzi"
+      performer: "Lana Gordon"
+      person_id: "64545"
+      covers: null
+      start: null
+      end: null
+    - character: "Banzai"
+      performer: "Levensky Smith"
+      person_id: "66911"
+      covers: null
+      start: null
+      end: null
+    - character: "Simba"
+      performer: "Tim Hunter"
+      person_id: "104957"
+      covers: null
+      start: null
+      end: null
+    - character: "Simba"
+      performer: "Christopher Jackson"
+      person_id: "18098"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -388,6 +1984,98 @@ people:
       role: "lyricist (rafiki's chants)"
       name: "Tsidii Le Loka"
       person_id: "106282"
+    - department: "music"
+      role: "Music Director"
+      name: "Joseph Church"
+      person_id: "59488"
+    - department: "music"
+      role: "Conductor"
+      name: "Joseph Church"
+      person_id: "59488"
+    - department: "music"
+      role: "Choral Director"
+      name: "Lebo M"
+      person_id: "pbp-lebom"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Karl Jurman"
+      person_id: "61898"
+    - department: "music"
+      role: "Music Director"
+      name: "Cherie Rosen"
+      person_id: "17477"
+    - department: "music"
+      role: "Conductor"
+      name: "Cherie Rosen"
+      person_id: "17477"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Cherie Rosen"
+      person_id: "17477"
+    - department: "music"
+      role: "Music Director"
+      name: "Alvin Hough Jr."
+      person_id: "4097"
+    - department: "music"
+      role: "Conductor"
+      name: "Alvin Hough Jr."
+      person_id: "4097"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Alvin Hough Jr."
+      person_id: "4097"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Tommy Igoe"
+      person_id: "105734"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Rolando Morales-Matos"
+      person_id: "pbp-rolandomoralesmatos"
+    - department: "music"
+      role: "Associate Music Supervisor"
+      name: "David Kreppel"
+      person_id: "21933"
+    - department: "music"
+      role: "Associate Music Supervisor"
+      name: "Kathleen E Purvis"
+      person_id: "62470"
+    - department: "music"
+      role: "Conductor"
+      name: "Karl Jurman"
+      person_id: "61898"
+    - department: "music"
+      role: "Music Director"
+      name: "Karl Jurman"
+      person_id: "61898"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lebo M"
+      person_id: "pbp-lebom"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Elhai"
+      person_id: "94049"
+    - department: "music"
+      role: "Orchestrator"
+      name: "David Metzger"
+      person_id: "22060"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Bruce Fowler"
+      person_id: "pbp-brucefowler"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Clement Ishmael"
+      person_id: "pbp-clementishmael"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "David Kreppel"
+      person_id: "21933"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Sean Mayes"
+      person_id: "pbp-seanmayes"
     - department: "direction"
       role: "resident director"
       name: "Brian Hill"
@@ -400,6 +2088,90 @@ people:
       role: "choreographer"
       name: "Garth Fagan"
       person_id: "37662"
+    - department: "direction"
+      role: "Director"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Garth Fagan"
+      person_id: "37662"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Dan Fields"
+      person_id: "20641"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Norwood J. Pennewell"
+      person_id: "pbp-norwoodjpennewell"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Natalie Rogers"
+      person_id: "pbp-natalierogers"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Technical Director"
+      name: "David Benken"
+      person_id: "21536"
+    - department: "direction"
+      role: "Supervising Resident Director"
+      name: "Anthony Lyn"
+      person_id: "6203"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Anthony Lyn"
+      person_id: "6203"
+    - department: "direction"
+      role: "Associate Director"
+      name: "John Stefaniuk"
+      person_id: "pbp-johnstefaniuk"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Deborah Shrimpton"
+      person_id: "pbp-deborahshrimpton"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Adrian Sarple"
+      person_id: "1175"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Darren Katz"
+      person_id: "21326"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Brian Hill"
+      person_id: "12873"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Jen Bender"
+      person_id: "54391"
+    - department: "direction"
+      role: "Adapted Choreography"
+      name: "Aubrey Lynch II"
+      person_id: "7569"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Aubrey Lynch II"
+      person_id: "7569"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Marey Griffith"
+      person_id: "pbp-mareygriffith"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Michael Carey"
+      person_id: "pbp-michaelcarey"
+    - department: "direction"
+      role: "Director, DEI"
+      name: "Elena Chang"
+      person_id: "pbp-elenachang"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Terry Berliner"
+      person_id: "103518"
     - department: "design"
       role: "scenic design assistant"
       name: "Atkin Pace"
@@ -444,6 +2216,154 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Costume Design"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Hudson"
+      person_id: "92832"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Projection Design"
+      name: "Geoff Puckett"
+      person_id: "38175"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michael Ward"
+      person_id: "79275"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Michael Ward"
+      person_id: "79275"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Mary Nemecek Peterson"
+      person_id: "76142"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Associate Hair & Makeup Designer"
+      name: "Carole Hancock"
+      person_id: "14866"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Tracy Dorman"
+      person_id: "pbp-tracydorman"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Martin Vreeland"
+      person_id: "75385"
+    - department: "design"
+      role: "Lighting Design Assistant"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Sound Design"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Projection Art"
+      name: "Caterina Bertolotto"
+      person_id: "pbp-caterinabertolotto"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Justin Arienti"
+      person_id: "pbp-justinarienti"
+    - department: "design"
+      role: "Associate Mask & Puppet Designer"
+      name: "Louis Troisi"
+      person_id: "pbp-louistroisi"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Jack Galloway"
+      person_id: "pbp-jackgalloway"
+    - department: "design"
+      role: "Associate Mask & Puppet Designer"
+      name: "Sophie Jones"
+      person_id: "pbp-sophiejones"
+    - department: "design"
+      role: "Associate Costume Designer (US)"
+      name: "Stacey Stephens"
+      person_id: "pbp-staceystephens"
+    - department: "design"
+      role: "Associate Hair & Makeup Designer"
+      name: "Ashley Roller"
+      person_id: "pbp-ashleyroller"
+    - department: "design"
+      role: "Associate Hair & Makeup Designer"
+      name: "Rowena Hume"
+      person_id: "pbp-rowenahume"
+    - department: "design"
+      role: "Assistant Hair & Makeup Designer"
+      name: "Rowena Hume"
+      person_id: "pbp-rowenahume"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Michael Fagin"
+      person_id: "78648"
+    - department: "design"
+      role: "Assistant Hair & Makeup Design"
+      name: "Laura Garcia"
+      person_id: "pbp-lauragarcia"
+    - department: "design"
+      role: "Assistant Hair & Makeup Designer"
+      name: "Cheryl V. Thomas"
+      person_id: "pbp-cherylvthomas"
+    - department: "design"
+      role: "Assistant Hair & Makeup Design"
+      name: "Emilien Hogge"
+      person_id: "pbp-emilienhogge"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Hugh Sweeney"
+      person_id: "pbp-hughsweeney"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Kevin Kennedy"
+      person_id: "pbp-kevinkennedy"
+    - department: "design"
+      role: "Associate Hair & Makeup Designer"
+      name: "Ute Mai"
+      person_id: "pbp-utemai"
+    - department: "design"
+      role: "Assistant Hair & Makeup Designer"
+      name: "Ute Mai"
+      person_id: "pbp-utemai"
+    - department: "design"
+      role: "Associate Mask & Puppet Designer"
+      name: "Mike Grimm"
+      person_id: "pbp-mikegrimm"
   producers:
     - role: "executive music producer"
       name: "Chris Montan"
@@ -460,6 +2380,39 @@ people:
     - role: "associate music producer"
       name: "Robert Elhai"
       person_id: "94049"
+    - role: "Associate Music Producer"
+      name: "Robert Elhai"
+      person_id: "94049"
+    - role: "Executive Music Producer"
+      name: "Chris Montan"
+      person_id: "17744"
+    - role: "Producer"
+      name: "Disney Theatrical Productions"
+      person_id: "23644"
+    - role: "Associate Producer"
+      name: "Donald B. Frantz"
+      person_id: "pbp-donaldbfrantz"
+    - role: "Associate Producer"
+      name: "Michele Steckler"
+      person_id: "pbp-michelesteckler"
+    - role: "Associate Producer"
+      name: "Aubrey Lynch II"
+      person_id: "7569"
+    - role: "Co-Producer"
+      name: "Anne Quart"
+      person_id: "5897"
+    - role: "Associate Producer"
+      name: "Anne Quart"
+      person_id: "5897"
+    - role: "Associate Producer"
+      name: "Todd Lacy"
+      person_id: "105238"
+    - role: "Associate Producer"
+      name: "Ken Denison"
+      person_id: "pbp-kendenison"
+    - role: "Associate Producer"
+      name: "Pam Young"
+      person_id: "86605"
   crew:
     - role: "production stage manager"
       name: "Ron Vodicka"
@@ -470,6 +2423,105 @@ people:
     - role: "assistant stage manager"
       name: "Tom Reynolds"
       person_id: "105576"
+    - role: "Production Stage Manager"
+      name: "Jeff Lee"
+      person_id: "54195"
+    - role: "Stage Manager"
+      name: "Mahlon Kruse"
+      person_id: "71668"
+    - role: "Stage Manager"
+      name: "Elizabeth Burgess"
+      person_id: "29511"
+    - role: "Stage Manager"
+      name: "Steve \"Doc\" Zorthian"
+      person_id: "pbp-stevedoczorthian"
+    - role: "Production Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Production Stage Manager"
+      name: "Ron Vodicka"
+      person_id: "95704"
+    - role: "Stage Manager"
+      name: "Ron Vodicka"
+      person_id: "95704"
+    - role: "Production Stage Manager"
+      name: "Elizabeth Burgess"
+      person_id: "29511"
+    - role: "Production Stage Manager"
+      name: "Antonia Gianino"
+      person_id: "pbp-antoniagianino"
+    - role: "Stage Manager"
+      name: "Antonia Gianino"
+      person_id: "pbp-antoniagianino"
+    - role: "Production Stage Manager"
+      name: "Theresa Bailey"
+      person_id: "104230"
+    - role: "Production Stage Manager"
+      name: "Kathleen E Purvis"
+      person_id: "62470"
+    - role: "Stage Manager"
+      name: "Arabella Powell"
+      person_id: "6431"
+    - role: "Assistant Stage Manager"
+      name: "Arabella Powell"
+      person_id: "6431"
+    - role: "Stage Manager"
+      name: "Tom Reynolds"
+      person_id: "105576"
+    - role: "Assistant Stage Manager"
+      name: "Tom Reynolds"
+      person_id: "105576"
+    - role: "Stage Manager"
+      name: "Carmen Abrazado"
+      person_id: "pbp-carmenabrazado"
+    - role: "Stage Manager"
+      name: "Narda Alcorn"
+      person_id: "83699"
+    - role: "Stage Manager"
+      name: "Jimmie Lee Smith"
+      person_id: "55618"
+    - role: "Production Stage Manager"
+      name: "Jimmie Lee Smith"
+      person_id: "55618"
+    - role: "Stage Manager"
+      name: "Victoria Epstein"
+      person_id: "pbp-victoriaepstein"
+    - role: "Assistant Stage Manager"
+      name: "Victoria Epstein"
+      person_id: "pbp-victoriaepstein"
+    - role: "Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Assistant Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Assistant Stage Manager"
+      name: "Theron Alexander"
+      person_id: "pbp-theronalexander"
+    - role: "Assistant Stage Manager"
+      name: "Lucy Kennedy"
+      person_id: "pbp-lucykennedy"
+    - role: "Assistant Stage Manager"
+      name: "Ellen M. Lavaia"
+      person_id: "pbp-ellenmlavaia"
+    - role: "Assistant Stage Manager"
+      name: "Ellen Mezzera"
+      person_id: "pbp-ellenmezzera"
+    - role: "Assistant Stage Manager"
+      name: "Amy McCraney"
+      person_id: "pbp-amymccraney"
+    - role: "Assistant Stage Manager"
+      name: "Kristin Newhouse"
+      person_id: "pbp-kristinnewhouse"
+    - role: "Assistant Stage Manager"
+      name: "Gail Luna"
+      person_id: "pbp-gailluna"
+    - role: "Production Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+    - role: "Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
   orchestra:
     - instrument: "flute/clarinet/bass clarinet"
       performer: "Bob Keller"
@@ -531,7 +2583,1215 @@ people:
       performer: "Valerie Dee Narango"
       person_id: "106586"
       chair: null
-  replacements: []
+    - instrument: "Keyboard Synthesizer"
+      performer: "Karl Jurman"
+      person_id: "61898"
+      chair: null
+    - instrument: "Mallets/Percussion"
+      performer: "Valerie Dee Naranjo"
+      person_id: "pbp-valeriedeenaranjo"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Rock Ciccarone"
+      person_id: "pbp-rockciccarone"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "George Flynn"
+      person_id: "38730"
+      chair: null
+    - instrument: "Cello"
+      performer: "Bruce Wang"
+      person_id: "13261"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eliana Mendoza"
+      person_id: "pbp-elianamendoza"
+      chair: null
+    - instrument: "Drums"
+      performer: "Tommy Igoe"
+      person_id: "105734"
+      chair: null
+    - instrument: "Flute/Clarinet/Bass Clarinet"
+      performer: "Bob Keller"
+      person_id: "12049"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Daniel Grabois"
+      person_id: "pbp-danielgrabois"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kaitilin Mahoney"
+      person_id: "61698"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Jeff Scott"
+      person_id: "54222"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kate Dennis"
+      person_id: "pbp-katedennis"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Kevin Kuhn"
+      person_id: "63658"
+      chair: null
+    - instrument: "Keyboard Synthesizer"
+      performer: "Ted Baker"
+      person_id: "103173"
+      chair: null
+    - instrument: "Mallets/Percussion"
+      performer: "Tom Brett"
+      person_id: "pbp-tombrett"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Rolando Morales-Matos"
+      person_id: "pbp-rolandomoralesmatos"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Junior \"Gabu\" Wedderburn"
+      person_id: "pbp-juniorgabuwedderburn"
+      chair: null
+    - instrument: "Upright & Electric Basses"
+      performer: "Luico Hopper"
+      person_id: "70104"
+      chair: null
+    - instrument: "Violin"
+      performer: "Avril Brown"
+      person_id: "pbp-avrilbrown"
+      chair: null
+    - instrument: "Violin"
+      performer: "Francisca Mendoza"
+      person_id: "35111"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Ralph Farris"
+      person_id: "91058"
+      chair: null
+    - instrument: "Wood Flute Soloist/Flute/Piccolo"
+      performer: "David Weiss"
+      person_id: "22413"
+      chair: null
+    - instrument: "Keyboard Synthesizer"
+      performer: "Cherie Rosen"
+      person_id: "17477"
+      chair: null
+    - instrument: "Keyboard Synthesizers"
+      performer: "Alvin Hough Jr."
+      person_id: "4097"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Francisca Mendoza"
+      person_id: "35111"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Sean Carney"
+      person_id: "99117"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "Morris Kainuma"
+      person_id: "81866"
+      chair: null
+    - instrument: "Cello"
+      performer: "Diane Barere"
+      person_id: "23341"
+      chair: null
+    - instrument: "Drums"
+      performer: "Carter McLean"
+      person_id: "pbp-cartermclean"
+      chair: null
+    - instrument: "Flute/Clarinet/Bass Clarinet"
+      performer: "Robert DeBellis"
+      person_id: "93971"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Greg Smith"
+      person_id: "41911"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Alexandra Cook"
+      person_id: "pbp-alexandracook"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Patrick Milando"
+      person_id: "87235"
+      chair: null
+    - instrument: "Guitar"
+      performer: "John Benthal"
+      person_id: "56892"
+      chair: null
+    - instrument: "Keyboard Synthesizer"
+      performer: "Cynthia Kortman Westphal"
+      person_id: "pbp-cynthiakortmanwestphal"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Upright & Electric Basses"
+      performer: "Tom Barney"
+      person_id: "pbp-tombarney"
+      chair: null
+    - instrument: "Violin"
+      performer: "Krystof Witek"
+      person_id: "64200"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Junah Chung"
+      person_id: "pbp-junahchung"
+      chair: null
+    - instrument: "Additional Percussion Arrangements"
+      performer: "Valerie Dee Naranjo"
+      person_id: "pbp-valeriedeenaranjo"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nhalnhla Ndvolu"
+      person_id: "pbp-nhalnhlandvolu"
+      character: "\"Circle of Life\" Vocals; \"One by One\" Dance; Ensemble; Lioness Chant Vocals; Simba Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Ron Kunene"
+      person_id: "95639"
+      character: "\"One by One\" Dance; Ensemble Singer; Lioness/Hyena Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Kyle Wrentz"
+      person_id: "pbp-kylewrentz"
+      character: "\"One by One\" Dance; Ensemble Singer; Swing; Scar; Ed"
+    - role: "Replacement Performer"
+      name: "Ian Yuri Gardner"
+      person_id: "pbp-ianyurigardner"
+      character: "\"One by One\" Dance; Lioness Chant Vocals; \"Circle of LIfe\" Vocals; Ensemble Singer; Giraffe Shadow Puppets; Pumbaa Pole Puppet; Scar Shadow Puppets; Swing; Banzai; Ed"
+    - role: "Replacement Performer"
+      name: "Derrick Davis"
+      person_id: "pbp-derrickdavis"
+      character: "\"One by One\" Dance; Scar Shadow Puppets; Ensemble Singer; Mufasa; Scar"
+    - role: "Replacement Performer"
+      name: "Thembelihle Cele"
+      person_id: "pbp-thembelihlecele"
+      character: "\"One by One\" Singer; Ensemble Singer; Lioness/Hyena Shadow Puppets; Nala; Rafiki"
+    - role: "Replacement Performer"
+      name: "Pearl Khwezi"
+      person_id: "pbp-pearlkhwezi"
+      character: "\"One by One\" Vocal; Ensemble Singer; Lioness/Hyena Shadow Puppets; Nala; Rafiki"
+    - role: "Replacement Performer"
+      name: "Keswa"
+      person_id: "pbp-keswa"
+      character: "\"One by One\" Vocals; Ensemble Singer; Lioness/Hyena Shadow Puppet"
+    - role: "Replacement Performer"
+      name: "Nokubonga Khuzwayo"
+      person_id: "pbp-nokubongakhuzwayo"
+      character: "\"One by One\" Vocals; Ensemble Singer; Lioness/Hyena Shadow Puppets; Nala"
+    - role: "Replacement Performer"
+      name: "Sindisiwe Nxumalo"
+      person_id: "pbp-sindisiwenxumalo"
+      character: "\"One by One\" Vocals; Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki; Nala; Sarabi"
+    - role: "Replacement Performer"
+      name: "Rema Webb"
+      person_id: "92100"
+      character: "\"One by One\" Vocals; Sarabi; Ensemble Singer; Lioness/Hyena Shadow Puppets; Nala; Rafiki; Sarabi; Shenzi"
+    - role: "Replacement Performer"
+      name: "Jeremiah Tatum"
+      person_id: "pbp-jeremiahtatum"
+      character: "Acrobatic Trickster; Ensemble Dancer; Simba Shadow Puppets; Swing"
+    - role: "Replacement Performer"
+      name: "Kellen Stancil"
+      person_id: "63044"
+      character: "Acrobatic Trickster; Gazelle; Ensemble Dancer; Giraffe Shadow Puppets; Scar Shadow Puppets; Simba Shadow Puppets; Swing"
+    - role: "Replacement Performer"
+      name: "Donna Michelle Vaughn"
+      person_id: "pbp-donnamichellevaughn"
+      character: "Ant Hill Lady; Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Hanifa Jackson-Adderly"
+      person_id: "pbp-hanifajacksonadderly"
+      character: "Ant Hill Lady; Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Nicole Smith"
+      person_id: "pbp-nicolesmith"
+      character: "Ant Hill Lady; Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Kristina Michelle Bethel"
+      person_id: "pbp-kristinamichellebethel"
+      character: "Ant Hill Lady; Ensemble Dancer; Floor Dancer"
+    - role: "Replacement Performer"
+      name: "Michelle Camaya Julian"
+      person_id: "pbp-michellecamayajulian"
+      character: "Butterflies; Ensemble Dancer; Gazelle Wheel; Ensemble; Ensemble Singer; Flying Dancer; Guinea Fowl"
+    - role: "Replacement Performer"
+      name: "Daniel Gaymon"
+      person_id: "20928"
+      character: "Buzzard Pole; Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Collin Heyward"
+      person_id: "pbp-collinheyward"
+      character: "Buzzard Pole; Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Marquise Hitchcock"
+      person_id: "pbp-marquisehitchcock"
+      character: "Buzzard Pole; Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Izell O. Blunt"
+      person_id: "pbp-izelloblunt"
+      character: "Buzzard Pole; Giraffe Shadow Puppets; Scar Shadow Puppets; Ensemble Dancer; Simba Shadow Puppets; Gazelle; Swing"
+    - role: "Replacement Performer"
+      name: "Zach Law Ingram"
+      person_id: "pbp-zachlawingram"
+      character: "Buzzard Pole; Simba Shadow Puppets; Ensemble Dancer; Guinea Fowl; Scar Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Amber Nicole Mayberry"
+      person_id: "pbp-ambernicolemayberry"
+      character: "Cheetah; Ensemble Dancer; Nala Pole Puppet"
+    - role: "Replacement Performer"
+      name: "Isio-Maya Nuwere"
+      person_id: "pbp-isiomayanuwere"
+      character: "Cheetah; Ensemble Dancer; Nala Pole Puppet"
+    - role: "Replacement Performer"
+      name: "Charlaine Katsuyoshi"
+      person_id: "pbp-charlainekatsuyoshi"
+      character: "Cheetah; Ensemble Dancer; Nala Pole Puppet; Flying Dancer"
+    - role: "Replacement Performer"
+      name: "Lisa Lewis"
+      person_id: "pbp-lisalewis"
+      character: "Cheetah; Ensemble Dancer; Nala Pole Puppet; Flying Dancer"
+    - role: "Replacement Performer"
+      name: "Alia Kaché"
+      person_id: "pbp-aliakache"
+      character: "Cheetah; Ensemble Dancer; Nala Pole Puppet; Swing"
+    - role: "Replacement Performer"
+      name: "Torya"
+      person_id: "pbp-torya"
+      character: "Cheetah; Ensemble Dancer; Nala Pole Puppet; Swing; Sarabi"
+    - role: "Replacement Performer"
+      name: "Theresa Nguyen"
+      person_id: "pbp-theresanguyen"
+      character: "Cheetah; Nala Pole Puppet; Butterflies; Ensemble Dancer; Flying Dancer; Gazelle Wheel"
+    - role: "Replacement Performer"
+      name: "Shacura Wade"
+      person_id: "pbp-shacurawade"
+      character: "Cheetah; Nala Pole Puppet; Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Aisha Mitchell"
+      person_id: "pbp-aishamitchell"
+      character: "Cheetah; Nala Pole Puppet; Ensemble Dancer; Fireflies"
+    - role: "Replacement Performer"
+      name: "Nhlanhla Ndlovu"
+      person_id: "pbp-nhlanhlandlovu"
+      character: "Circle of Life Vocals; Ensemble Singer; Lioness Chant Vocal; One by One Dance; Simba Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Tim Hunter"
+      person_id: "104957"
+      character: "Ed"
+    - role: "Replacement Performer"
+      name: "Robbie Swift"
+      person_id: "pbp-robbieswift"
+      character: "Ed; Pumbaa; Timon; Zazu"
+    - role: "Replacement Performer"
+      name: "Bobby Daye"
+      person_id: "12268"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Charles Holt"
+      person_id: "16481"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "E Clayton Cornelious"
+      person_id: "26059"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "LaMae Caparas"
+      person_id: "64470"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Nikki Long"
+      person_id: "84846"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Keena Smith"
+      person_id: "pbp-keenasmith"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Marque Lynch, Jr."
+      person_id: "pbp-marquelynchjr"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Terron Brooks"
+      person_id: "pbp-terronbrooks"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Don Bellamy"
+      person_id: "23909"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "LaTrisa A Coleman"
+      person_id: "64475"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Laquet Sharnell Pringle"
+      person_id: "64609"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Ramón Flowers"
+      person_id: "91272"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Rosie Lani Fiedelman"
+      person_id: "96333"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Camille Workman"
+      person_id: "pbp-camilleworkman"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Felipe Abrigo"
+      person_id: "pbp-felipeabrigo"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Geoff Myers"
+      person_id: "pbp-geoffmyers"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Gregory A. King"
+      person_id: "pbp-gregoryaking"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Ian Vincent McGinnis"
+      person_id: "pbp-ianvincentmcginnis"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "India Bolds Browne"
+      person_id: "pbp-indiaboldsbrowne"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "James Vessell"
+      person_id: "pbp-jamesvessell"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Jamie J. Thompson"
+      person_id: "pbp-jamiejthompson"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Nkosi Kress"
+      person_id: "pbp-nkosikress"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Rhea Roderick"
+      person_id: "pbp-rhearoderick"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Shonte Walker"
+      person_id: "pbp-shontewalker"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Valencia Yearwood"
+      person_id: "pbp-valenciayearwood"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Ray Mercer"
+      person_id: "pbp-raymercer"
+      character: "Ensemble Dancer; Acrobatic Trickster; Simba Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Jordan Samuels"
+      person_id: "59265"
+      character: "Ensemble Dancer; Acrobatic Trickster; Swing"
+    - role: "Replacement Performer"
+      name: "Tatiana Nuñez"
+      person_id: "pbp-tatiananunez"
+      character: "Ensemble Dancer; Ant Hill Lady"
+    - role: "Replacement Performer"
+      name: "Zaki A'Jani Marshall"
+      person_id: "pbp-zakiajanimarshall"
+      character: "Ensemble Dancer; Buzzard Pole"
+    - role: "Replacement Performer"
+      name: "Joseph Rivera"
+      person_id: "pbp-josephrivera"
+      character: "Ensemble Dancer; Buzzard Pole; Ensemble Dancer; Swing"
+    - role: "Replacement Performer"
+      name: "Malcolm Miles Young"
+      person_id: "pbp-malcolmmilesyoung"
+      character: "Ensemble Dancer; Buzzard Pole; Swing"
+    - role: "Replacement Performer"
+      name: "Natalie Ridley"
+      person_id: "pbp-natalieridley"
+      character: "Ensemble Dancer; Cheetah; Flying Dancer; Nala Pole Puppet"
+    - role: "Replacement Performer"
+      name: "Daphne Marcelle Lee"
+      person_id: "pbp-daphnemarcellelee"
+      character: "Ensemble Dancer; Cheetah; Nala Pole Puppet; Fireflies; Sarabi"
+    - role: "Replacement Performer"
+      name: "Nicole Adell Johnson"
+      person_id: "pbp-nicoleadelljohnson"
+      character: "Ensemble Dancer; Ensemble Singer; Nala; Shenzi"
+    - role: "Replacement Performer"
+      name: "Dawn Noel Pignuola"
+      person_id: "pbp-dawnnoelpignuola"
+      character: "Ensemble Dancer; Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Mucuy Bolles"
+      person_id: "82865"
+      character: "Ensemble Dancer; Fireflies"
+    - role: "Replacement Performer"
+      name: "Jamaris Mitchell"
+      person_id: "pbp-jamarismitchell"
+      character: "Ensemble Dancer; Fireflies"
+    - role: "Replacement Performer"
+      name: "Lindsey Jolyn Jackson"
+      person_id: "pbp-lindseyjolynjackson"
+      character: "Ensemble Dancer; Fireflies"
+    - role: "Replacement Performer"
+      name: "Sharron Lynn"
+      person_id: "pbp-sharronlynn"
+      character: "Ensemble Dancer; Fireflies; Cheetah; Nala Pole Puppet; Swing"
+    - role: "Replacement Performer"
+      name: "Ryan Brooke Taylor"
+      person_id: "pbp-ryanbrooketaylor"
+      character: "Ensemble Dancer; Floor Dancer; Guinea Fowl; Scar Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Angelo Rivera"
+      person_id: "pbp-angelorivera"
+      character: "Ensemble Dancer; Flying Dancer; Stilt Giraffe Cross; Ensemble"
+    - role: "Replacement Performer"
+      name: "Dylan Santos"
+      person_id: "pbp-dylansantos"
+      character: "Ensemble Dancer; Gazelle"
+    - role: "Replacement Performer"
+      name: "JaVonte' Marquez"
+      person_id: "pbp-javontemarquez"
+      character: "Ensemble Dancer; Gazelle"
+    - role: "Replacement Performer"
+      name: "Kevin D. Petite"
+      person_id: "pbp-kevindpetite"
+      character: "Ensemble Dancer; Gazelle"
+    - role: "Replacement Performer"
+      name: "Adrianne Chu"
+      person_id: "pbp-adriannechu"
+      character: "Ensemble Dancer; Gazelle Wheel"
+    - role: "Replacement Performer"
+      name: "Pia Hamilton"
+      person_id: "pbp-piahamilton"
+      character: "Ensemble Dancer; Gazelle Wheel"
+    - role: "Replacement Performer"
+      name: "Shawn Alynda Fisher"
+      person_id: "pbp-shawnalyndafisher"
+      character: "Ensemble Dancer; Gazelle Wheel"
+    - role: "Replacement Performer"
+      name: "Charity deLoera"
+      person_id: "pbp-charitydeloera"
+      character: "Ensemble Dancer; Gazelle Wheel; Butterflies; Flying Dancer"
+    - role: "Replacement Performer"
+      name: "Iman Ayana"
+      person_id: "pbp-imanayana"
+      character: "Ensemble Dancer; Gazelle Wheel; Cheetah; Nala Pole Puppet"
+    - role: "Replacement Performer"
+      name: "Brandon O'Neal"
+      person_id: "pbp-brandononeal"
+      character: "Ensemble Dancer; Gazelle; Giraffe Shadow Puppets; Scar Shadow Puppets; Flying Dancer"
+    - role: "Replacement Performer"
+      name: "LaMar Baylor"
+      person_id: "pbp-lamarbaylor"
+      character: "Ensemble Dancer; Gazelle; Simba Shadow Puppets; Swing"
+    - role: "Replacement Performer"
+      name: "Kevin Ricardo Tate"
+      person_id: "pbp-kevinricardotate"
+      character: "Ensemble Dancer; Gazelle; Swing"
+    - role: "Replacement Performer"
+      name: "Gabriel Croom"
+      person_id: "pbp-gabrielcroom"
+      character: "Ensemble Dancer; Guinea Fowl; Gazelle; Acrobatic Trickster; Simba Shadow Puppets; Stilt Giraffe Cross; Flying Dancer; Pumbaa Pole Puppet; Swing; Ed"
+    - role: "Replacement Performer"
+      name: "Marcus Williams"
+      person_id: "pbp-marcuswilliams"
+      character: "Ensemble Dancer; Guinea Fowl; Pumbaa Pole Puppet"
+    - role: "Replacement Performer"
+      name: "Jason Lewis"
+      person_id: "pbp-jasonlewis"
+      character: "Ensemble Dancer; Guinea Fowl; Pumbaa Pole Puppet; Buzzard Pole; Ensemble Dancer; Simba Shadow Puppets; Stilt Giraffe Cross; Swing"
+    - role: "Replacement Performer"
+      name: "Lawrence Alexander"
+      person_id: "65243"
+      character: "Ensemble Dancer; Guinea Fowl; Pumbaa Pole Puppet; Scar Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Sant'gria Bello"
+      person_id: "pbp-santgriabello"
+      character: "Ensemble Dancer; Guinea Fowl; Scar Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Kylin Brady"
+      person_id: "pbp-kylinbrady"
+      character: "Ensemble Dancer; Nala"
+    - role: "Replacement Performer"
+      name: "Alicia Fisher"
+      person_id: "pbp-aliciafisher"
+      character: "Ensemble Dancer; Shenzi"
+    - role: "Replacement Performer"
+      name: "Antonia Raye"
+      person_id: "pbp-antoniaraye"
+      character: "Ensemble Dancer; Shenzi"
+    - role: "Replacement Performer"
+      name: "Eric L Christian"
+      person_id: "31185"
+      character: "Ensemble Dancer; Simba"
+    - role: "Replacement Performer"
+      name: "Brian C. Binion"
+      person_id: "pbp-briancbinion"
+      character: "Ensemble Dancer; Simba Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Vincent Cuny"
+      person_id: "pbp-vincentcuny"
+      character: "Ensemble Dancer; Simba Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Phillip W. Turner"
+      person_id: "pbp-phillipwturner"
+      character: "Ensemble Dancer; Simba Shadow Puppets; Flying Dancer; Gazelle; Giraffe Shadow Puppets; Scar Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Steven Evan Washington"
+      person_id: "101644"
+      character: "Ensemble Dancer; Simba Shadow Puppets; Scar Shadow Puppets; Swing"
+    - role: "Replacement Performer"
+      name: "Dennis Lue"
+      person_id: "pbp-dennislue"
+      character: "Ensemble Dancer; Simba Shadow Puppets; Swing"
+    - role: "Replacement Performer"
+      name: "Amir Baldwin"
+      person_id: "pbp-amirbaldwin"
+      character: "Ensemble Dancer; Stilt Giraffe Cross"
+    - role: "Replacement Performer"
+      name: "Elishah Bowman"
+      person_id: "pbp-elishahbowman"
+      character: "Ensemble Dancer; Stilt Giraffe Cross"
+    - role: "Replacement Performer"
+      name: "Jaysin McCollum"
+      person_id: "pbp-jaysinmccollum"
+      character: "Ensemble Dancer; Stilt Giraffe Cross; Buzzard Pole; Acrobatic Trickster; Gazelle; Giraffe Shadow Puppets; Scar Shadow Puppets; Ed"
+    - role: "Replacement Performer"
+      name: "Daniel Harder"
+      person_id: "pbp-danielharder"
+      character: "Ensemble Dancer; Stilt Giraffe Cross; Ed"
+    - role: "Replacement Performer"
+      name: "Bravita Threatt"
+      person_id: "pbp-bravitathreatt"
+      character: "Ensemble Dancer; Swing"
+    - role: "Replacement Performer"
+      name: "Paige Fraser-Hoffman"
+      person_id: "pbp-paigefraserhoffman"
+      character: "Ensemble Dancer; Swing"
+    - role: "Replacement Performer"
+      name: "Youngsil Kent"
+      person_id: "pbp-youngsilkent"
+      character: "Ensemble Dancer; Swing"
+    - role: "Replacement Performer"
+      name: "Jennifer Harrison Newman"
+      person_id: "pbp-jenniferharrisonnewman"
+      character: "Ensemble Dancer; Swing; Nala; Shenzi"
+    - role: "Replacement Performer"
+      name: "Carmen Ruby Floyd"
+      person_id: "14643"
+      character: "Ensemble Singer"
+    - role: "Replacement Performer"
+      name: "Cinda RamSeur"
+      person_id: "pbp-cindaramseur"
+      character: "Ensemble Singer"
+    - role: "Replacement Performer"
+      name: "Jason Veasey"
+      person_id: "pbp-jasonveasey"
+      character: "Ensemble Singer"
+    - role: "Replacement Performer"
+      name: "Leslie Elliard"
+      person_id: "pbp-leslieelliard"
+      character: "Ensemble Singer"
+    - role: "Replacement Performer"
+      name: "Zulu-Lava"
+      person_id: "pbp-zululava"
+      character: "Ensemble Singer"
+    - role: "Replacement Performer"
+      name: "S'thembiso Gumbi"
+      person_id: "pbp-sthembisogumbi"
+      character: "Ensemble Singer; \"Circle of Life\" Vocals; Giraffe Shadow Puppets; Scar Shadow Puppets; Banzai"
+    - role: "Replacement Performer"
+      name: "S'bu Ngema"
+      person_id: "pbp-sbungema"
+      character: "Ensemble Singer; \"Circle of Life\" Vocals; Lioness Chant Vocals; Simba Shadow Puppets; \"One by One\" Dance"
+    - role: "Replacement Performer"
+      name: "Kyle Robert Carter"
+      person_id: "pbp-kylerobertcarter"
+      character: "Ensemble Singer; \"Circle of Life\" Vocals; Simba Shadow Puppets; Lioness/Hyena Shadow Puppets; Lioness Chant Vocal; \"One by One\" Dance"
+    - role: "Replacement Performer"
+      name: "Mduduzi Madela"
+      person_id: "pbp-mduduzimadela"
+      character: "Ensemble Singer; \"One by One\" Dance; \"Circle of Life\" Vocals; Pumbaa Pole Puppet; Giraffe Shadow Puppets; Scar Shadow Puppets; Banzai; Simba"
+    - role: "Replacement Performer"
+      name: "Amanda Kunene"
+      person_id: "pbp-amandakunene"
+      character: "Ensemble Singer; \"One by One\" Vocals; Lioness/Hyena Shadow Puppets; Rafiki; Nala"
+    - role: "Replacement Performer"
+      name: "Lindiwe Dlamini"
+      person_id: "67845"
+      character: "Ensemble Singer; \"One by One\" Vocals; Lioness/Hyena Shadow Puppets; Shenzi"
+    - role: "Replacement Performer"
+      name: "Vusi Sondiyazi"
+      person_id: "pbp-vusisondiyazi"
+      character: "Ensemble Singer; \"One by One\" Vocals; Lioness/Hyena Shadow Puppets; Simba Shadow Puppets; \"One by One\" Dance; Lioness Chant Vocals; \"Circle of Life\" Vocals; Pumbaa Pole Puppet; Giraffe Shadow Puppets; Scar Shadow Puppets; Swing; Banzai; Mufasa"
+    - role: "Replacement Performer"
+      name: "Adrian Bailey"
+      person_id: "1153"
+      character: "Ensemble Singer; Banzai; Mufasa"
+    - role: "Replacement Performer"
+      name: "Leonard Wooldridge"
+      person_id: "pbp-leonardwooldridge"
+      character: "Ensemble Singer; Ed"
+    - role: "Replacement Performer"
+      name: "Kaylin Seckel"
+      person_id: "pbp-kaylinseckel"
+      character: "Ensemble Singer; Ensemble Dancer; Lioness/Hyena Shadow Puppets; Sarabi; Shenzi; Nala"
+    - role: "Replacement Performer"
+      name: "Angelica Edwards"
+      person_id: "pbp-angelicaedwards"
+      character: "Ensemble Singer; Floor Dancer; Swing; Rafiki; Sarabi; Shenzi; Nala"
+    - role: "Replacement Performer"
+      name: "Nathan Andrew Riley"
+      person_id: "pbp-nathanandrewriley"
+      character: "Ensemble Singer; Giraffe Shadow Puppet; Scar Shadow Puppet; \"One by One\" Dance"
+    - role: "Replacement Performer"
+      name: "Michael Alexander Henry"
+      person_id: "pbp-michaelalexanderhenry"
+      character: "Ensemble Singer; Giraffe Shadow Puppets; Ensemble; Scar Shadow Puppets; Mufasa; Scar"
+    - role: "Replacement Performer"
+      name: "Christopher Freeman"
+      person_id: "18072"
+      character: "Ensemble Singer; Giraffe Shadow Puppets; Mouse Shadow Puppet; Pumbaa Pole Puppet; Scar Shadow Puppets; Ensemble Dancer; Simba Shadow Puppets; Buzzard Pole; Floor Dancer; Guinea Fowl; Swing; Banzai"
+    - role: "Replacement Performer"
+      name: "Kenny Redell Williams"
+      person_id: "pbp-kennyredellwilliams"
+      character: "Ensemble Singer; Giraffe Shadow Puppets; Pumbaa Pole Puppet; Scar Shadow Puppets; \"Circle of Life\" Vocals; \"One by One\" Dance; Lioness Chant Vocals; Mouse Shadow Puppet; Banzai"
+    - role: "Replacement Performer"
+      name: "Christine Horn"
+      person_id: "17928"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Allison Blackwell"
+      person_id: "3859"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Moya Angela"
+      person_id: "81992"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Phindile Nyandeni"
+      person_id: "pbp-phindilenyandeni"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Andrea Frierson"
+      person_id: "4577"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; \"One by One\" Vocal; Rafiki"
+    - role: "Replacement Performer"
+      name: "Selloane A. Nkhela"
+      person_id: "pbp-selloaneankhela"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; \"One by One\" Vocals; Nala; Rafiki"
+    - role: "Replacement Performer"
+      name: "Mpume Sikakane"
+      person_id: "pbp-mpumesikakane"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; \"One by One\" Vocals; Rafiki"
+    - role: "Replacement Performer"
+      name: "Zurin Villanueva"
+      person_id: "112649"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Nala; Sarabi; Shenzi"
+    - role: "Replacement Performer"
+      name: "Kimberly Marable"
+      person_id: "63858"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Nala; Sarabi; Shenzi"
+    - role: "Replacement Performer"
+      name: "Phylicia Pearl Mpasi"
+      person_id: "pbp-phyliciapearlmpasi"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; One by One Vocal; Swing; Sarabi; Shenzi; Nala"
+    - role: "Replacement Performer"
+      name: "Brenda Mhlongo"
+      person_id: "pbp-brendamhlongo"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki"
+    - role: "Replacement Performer"
+      name: "Mukelisiwe Goba"
+      person_id: "pbp-mukelisiwegoba"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki"
+    - role: "Replacement Performer"
+      name: "Phindi Wilson"
+      person_id: "pbp-phindiwilson"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki"
+    - role: "Replacement Performer"
+      name: "Thandazile A. Soni"
+      person_id: "pbp-thandazileasoni"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki"
+    - role: "Replacement Performer"
+      name: "Thulisile Thusi"
+      person_id: "pbp-thulisilethusi"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki"
+    - role: "Replacement Performer"
+      name: "Yael Pineda-Hall"
+      person_id: "pbp-yaelpinedahall"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki"
+    - role: "Replacement Performer"
+      name: "Sheryl McCallum"
+      person_id: "pbp-sherylmccallum"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki; Sarabi"
+    - role: "Replacement Performer"
+      name: "Zinhle Dube"
+      person_id: "pbp-zinhledube"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki; Sarabi"
+    - role: "Replacement Performer"
+      name: "Meena T. Jahi"
+      person_id: "pbp-meenatjahi"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Sarabi; Sarabi"
+    - role: "Replacement Performer"
+      name: "Andrea Jones"
+      person_id: "pbp-andreajones"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Sarabi; Shenzi; Rafiki"
+    - role: "Replacement Performer"
+      name: "Trista Dollison"
+      person_id: "106195"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Shenzi"
+    - role: "Replacement Performer"
+      name: "Marlaina Powell"
+      person_id: "pbp-marlainapowell"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Shenzi"
+    - role: "Replacement Performer"
+      name: "Kalilah Black"
+      person_id: "pbp-kalilahblack"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Swing; Nala; Sarabi; Shenzi"
+    - role: "Replacement Performer"
+      name: "Lisa Nicole Wilkerson"
+      person_id: "68036"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Swing; Nala; Shenzi"
+    - role: "Replacement Performer"
+      name: "T Shyvonne Stewart"
+      person_id: "102841"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Swing; Sarabi; Shenzi"
+    - role: "Replacement Performer"
+      name: "Jacqueline Tate"
+      person_id: "pbp-jacquelinetate"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Swing; Sarabi; Shenzi; Nala"
+    - role: "Replacement Performer"
+      name: "TyNia René Brandon"
+      person_id: "pbp-tyniarenebrandon"
+      character: "Ensemble Singer; Lioness/Hyena Shadow Puppets; Swing; Sarabi; Shenzi; Nala"
+    - role: "Replacement Performer"
+      name: "Sihle Ngema"
+      person_id: "pbp-sihlengema"
+      character: "Ensemble Singer; Mouse Shadow Puppet; \"Circle of Life\" Vocals; Giraffe Shadow Puppets; Lioness Chant Vocals; Scar Shadow Puppets; Simba Shadow Puppets; \"One by One\" Vocals; Lioness/Hyena Shadow Puppets; \"One by One\" Dance; Swing; Simba; Banzai"
+    - role: "Replacement Performer"
+      name: "Jeremy Noel"
+      person_id: "pbp-jeremynoel"
+      character: "Ensemble Singer; Mouse Shadow Puppet; Simba Shadow Puppet; Simba"
+    - role: "Replacement Performer"
+      name: "Kyle Lamar Mitchell"
+      person_id: "pbp-kylelamarmitchell"
+      character: "Ensemble Singer; Mouse Shadow Puppet; Simba Shadow Puppet; Swing; Simba"
+    - role: "Replacement Performer"
+      name: "Gilbert Domally"
+      person_id: "pbp-gilbertdomally"
+      character: "Ensemble Singer; Mouse Shadow Puppet; Simba Shadow Puppets; Simba"
+    - role: "Replacement Performer"
+      name: "Michael Stiggers, Jr."
+      person_id: "pbp-michaelstiggersjr"
+      character: "Ensemble Singer; Mouse Shadow Puppet; Simba Shadow Puppets; Simba"
+    - role: "Replacement Performer"
+      name: "Antwaun Holley"
+      person_id: "pbp-antwaunholley"
+      character: "Ensemble Singer; Mouse Shadow Puppet; Simba Shadow Puppets; Swing; Simba"
+    - role: "Replacement Performer"
+      name: "Alvin Crawford"
+      person_id: "4091"
+      character: "Ensemble Singer; Mufasa"
+    - role: "Replacement Performer"
+      name: "Nicholas Ward"
+      person_id: "84626"
+      character: "Ensemble Singer; Mufasa"
+    - role: "Replacement Performer"
+      name: "Ezekiel Andrew"
+      person_id: "pbp-ezekielandrew"
+      character: "Ensemble Singer; Mufasa"
+    - role: "Replacement Performer"
+      name: "Russel Joel Brown"
+      person_id: "pbp-russeljoelbrown"
+      character: "Ensemble Singer; Mufasa"
+    - role: "Replacement Performer"
+      name: "Evan Dexter Parke"
+      person_id: "pbp-evandexterparke"
+      character: "Ensemble Singer; Mufasa; Scar"
+    - role: "Replacement Performer"
+      name: "Albertina Nkhela"
+      person_id: "pbp-albertinankhela"
+      character: "Ensemble Singer; Rafiki"
+    - role: "Replacement Performer"
+      name: "Ashley Jenkins"
+      person_id: "pbp-ashleyjenkins"
+      character: "Ensemble Singer; Sarabi"
+    - role: "Replacement Performer"
+      name: "Deidre Lang"
+      person_id: "pbp-deidrelang"
+      character: "Ensemble Singer; Sarabi"
+    - role: "Replacement Performer"
+      name: "Leanne Antonio"
+      person_id: "pbp-leanneantonio"
+      character: "Ensemble Singer; Sarabi; Lioness/Hyena Shadow Puppets; Sarabi; Nala"
+    - role: "Replacement Performer"
+      name: "Housso Sémon"
+      person_id: "pbp-houssosemon"
+      character: "Ensemble Singer; Sarabi; Nala"
+    - role: "Replacement Performer"
+      name: "Sidney Nicole Wilson"
+      person_id: "pbp-sidneynicolewilson"
+      character: "Ensemble Singer; Sarabi; Nala"
+    - role: "Replacement Performer"
+      name: "Tryphena Wade"
+      person_id: "pbp-tryphenawade"
+      character: "Ensemble Singer; Sarabi; Shenzi"
+    - role: "Replacement Performer"
+      name: "Nhlanhla Ngobeni"
+      person_id: "pbp-nhlanhlangobeni"
+      character: "Ensemble Singer; Scar Shadow Puppets; Lioness/Hyena Shadow Puppets; \"One by One\" Dance; Mufasa"
+    - role: "Replacement Performer"
+      name: "L. Steven Taylor"
+      person_id: "pbp-lsteventaylor"
+      character: "Ensemble Singer; Scar; Mufasa; Scar"
+    - role: "Replacement Performer"
+      name: "Bongi Duma"
+      person_id: "pbp-bongiduma"
+      character: "Ensemble Singer; Simba Shadow Puppets; Lioness Chant Vocals; \"Circle of Life\" Vocals; \"One by One\" Vocals; \"One by One\" Dance; Lioness/Hyena Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Arbender J Robinson"
+      person_id: "6434"
+      character: "Ensemble Singer; Swing; Simba"
+    - role: "Replacement Performer"
+      name: "Brian M. Love"
+      person_id: "pbp-brianmlove"
+      character: "Ensemble Singer; Swing; Simba"
+    - role: "Replacement Performer"
+      name: "Jean Michelle Grier"
+      person_id: "pbp-jeanmichellegrier"
+      character: "Ensemble; Ensemble Singer; Sarabi; Sarabi"
+    - role: "Replacement Performer"
+      name: "Robyn Payne"
+      person_id: "pbp-robynpayne"
+      character: "Ensemble; Sarabi"
+    - role: "Replacement Performer"
+      name: "Brandon Louis Matthieus"
+      person_id: "pbp-brandonlouismatthieus"
+      character: "Ensemble; Simba"
+    - role: "Replacement Performer"
+      name: "Michelle Dorant"
+      person_id: "pbp-michelledorant"
+      character: "Ensemble; Swing; Shenzi"
+    - role: "Replacement Performer"
+      name: "Rod Harrelson"
+      person_id: "95256"
+      character: "Ensemble; Swing; Simba"
+    - role: "Replacement Performer"
+      name: "Camille M Brown"
+      person_id: "14088"
+      character: "Fireflies; Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Willia-Noel Montague"
+      person_id: "pbp-willianoelmontague"
+      character: "Fireflies; Gazelle Wheel; Cheetah; Nala Pole Puppet; Ant Hill Lady; Ensemble Dancer; Floor Dancer; Swing"
+    - role: "Replacement Performer"
+      name: "Michelle Brugal"
+      person_id: "pbp-michellebrugal"
+      character: "Floor Dancer; Ant Hill Lady; Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "André Jackson"
+      person_id: "pbp-andrejackson"
+      character: "Giraffe Shadow Puppets; Pumbaa Pole Puppet; Scar Shadow Puppets; \"Circle of Life\" Vocals; \"One by One\" Dance; Ensemble Singer; Lioness Chant Vocals; \"One by One\" Vocals; Swing; Ed"
+    - role: "Replacement Performer"
+      name: "Cornelius Jones Jr."
+      person_id: "19820"
+      character: "Giraffe Shadow Puppets; Pumbaa Pole Puppet; Scar Shadow Puppets; Ensemble Singer; Swing; Simba; Banzai; Ed"
+    - role: "Replacement Performer"
+      name: "Derrick Spear"
+      person_id: "pbp-derrickspear"
+      character: "Guinea Fowl; Pumbaa Pole Puppet; Acrobatic Trickster; Stilt Giraffe Cross; Gazelle; Buzzard Pole; Ensemble Dancer; Simba Shadow Puppets; Swing; Ed"
+    - role: "Replacement Performer"
+      name: "Sandy Alvarez"
+      person_id: "pbp-sandyalvarez"
+      character: "Guinea Fowl; Pumbaa Pole Puppet; Stilt Giraffe Cross; Ensemble Dancer; Gazelle; Giraffe Shadow Puppets; Swing"
+    - role: "Replacement Performer"
+      name: "Mykal Ashlee"
+      person_id: "pbp-mykalashlee"
+      character: "Guinea Fowl; Scar Shadow Puppets; Ensemble Dancer; Swing"
+    - role: "Replacement Performer"
+      name: "Farah Lopez"
+      person_id: "pbp-farahlopez"
+      character: "Lioness/Hyena Shadow Puppets; Ensemble Singer; Sarabi"
+    - role: "Replacement Performer"
+      name: "Ntomb'khona Dlamini"
+      person_id: "85565"
+      character: "Lioness/Hyena Shadow Puppets; Swing; Rafiki"
+    - role: "Replacement Performer"
+      name: "Frank Wright II"
+      person_id: "36108"
+      character: "Mufasa"
+    - role: "Replacement Performer"
+      name: "Mel Johnson Jr."
+      person_id: "78013"
+      character: "Mufasa"
+    - role: "Replacement Performer"
+      name: "C.C. Brown"
+      person_id: "pbp-ccbrown"
+      character: "Mufasa; Scar"
+    - role: "Replacement Performer"
+      name: "Lana Gordon"
+      person_id: "64545"
+      character: "Nala"
+    - role: "Replacement Performer"
+      name: "Bashirrah Creswell"
+      person_id: "pbp-bashirrahcreswell"
+      character: "Nala"
+    - role: "Replacement Performer"
+      name: "Nteliseng Nkhela"
+      person_id: "pbp-ntelisengnkhela"
+      character: "One by One Vocal; Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki"
+    - role: "Replacement Performer"
+      name: "Devin L. Roberts"
+      person_id: "pbp-devinlroberts"
+      character: "Pumbaa Pole Puppet; Ensemble Dancer; Guinea Fowl; Buzzard Pole; Ensemble Dancer; Simba Shadow Puppets; Swing"
+    - role: "Replacement Performer"
+      name: "Jack Koenig"
+      person_id: "50390"
+      character: "Pumbaa; Scar"
+    - role: "Replacement Performer"
+      name: "Mark Deklin"
+      person_id: "74612"
+      character: "Pumbaa; Scar"
+    - role: "Replacement Performer"
+      name: "Rod Thomas"
+      person_id: "95272"
+      character: "Pumbaa; Scar"
+    - role: "Replacement Performer"
+      name: "Jonathan Weir"
+      person_id: "pbp-jonathanweir"
+      character: "Pumbaa; Scar"
+    - role: "Replacement Performer"
+      name: "John E Brady"
+      person_id: "57339"
+      character: "Pumbaa; Timon; Zazu"
+    - role: "Replacement Performer"
+      name: "Rick Wasserman"
+      person_id: "pbp-rickwasserman"
+      character: "Pumbaa; Timon; Zazu"
+    - role: "Replacement Performer"
+      name: "Marva Hicks"
+      person_id: "75442"
+      character: "Rafiki"
+    - role: "Replacement Performer"
+      name: "Bonita J. Hamilton"
+      person_id: "pbp-bonitajhamilton"
+      character: "Rafiki"
+    - role: "Replacement Performer"
+      name: "Nayo K. Wallace"
+      person_id: "pbp-nayokwallace"
+      character: "Sarabi"
+    - role: "Replacement Performer"
+      name: "Sophia Stephens"
+      person_id: "pbp-sophiastephens"
+      character: "Sarabi; \"One by One\" Vocals; Ensemble Singer; Lioness/Hyena Shadow Puppets; Swing; Rafiki; Sarabi; Nala; Shenzi"
+    - role: "Replacement Performer"
+      name: "LaShonda Reese"
+      person_id: "pbp-lashondareese"
+      character: "Sarabi; Ensemble Singer; Lioness/Hyena Shadow Puppets"
+    - role: "Replacement Performer"
+      name: "Chondra Profit-Ardrey"
+      person_id: "pbp-chondraprofitardrey"
+      character: "Sarabi; Ensemble Singer; Lioness/Hyena Shadow Puppets; Swing; Nala; Sarabi"
+    - role: "Replacement Performer"
+      name: "Jeff Binder"
+      person_id: "54141"
+      character: "Scar"
+    - role: "Replacement Performer"
+      name: "Martin Kildare"
+      person_id: "75289"
+      character: "Scar"
+    - role: "Replacement Performer"
+      name: "Jamal Lee Harris"
+      person_id: "pbp-jamalleeharris"
+      character: "Scar Shadow Puppets; \"One by One\" Dance; Ensemble Singer; Mufasa; Scar"
+    - role: "Replacement Performer"
+      name: "Kyle R. Banks"
+      person_id: "pbp-kylerbanks"
+      character: "Scar Shadow Puppets; \"One by One\" Dance; Lioness/Hyena Shadow Puppets; Ensemble Singer; Ensemble Dancer; Swing"
+    - role: "Replacement Performer"
+      name: "Michael Hollick"
+      person_id: "78773"
+      character: "Scar; Pumbaa; Zazu"
+    - role: "Replacement Performer"
+      name: "Tony Freeman"
+      person_id: "pbp-tonyfreeman"
+      character: "Scar; Timon; Pumbaa; Zazu; Pumbaa; Scar"
+    - role: "Replacement Performer"
+      name: "Drew Hirshfield"
+      person_id: "pbp-drewhirshfield"
+      character: "Scar; Zazu; Pumbaa; Timon"
+    - role: "Replacement Performer"
+      name: "Joel Karie"
+      person_id: "pbp-joelkarie"
+      character: "Simba Shadow Puppets; Ensemble Singer; Mouse Shadow Puppet; Giraffe Shadow Puppets; Pumbaa Pole Puppet; Scar Shadow Puppets; Banzai; Ed; Simba"
+    - role: "Replacement Performer"
+      name: "Duane Lee Holland"
+      person_id: "25863"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "James A. Pierce III"
+      person_id: "51136"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Leonora Stapleton"
+      person_id: "66535"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Abdul Latif"
+      person_id: "pbp-abdullatif"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Christine Hollingsworth"
+      person_id: "pbp-christinehollingsworth"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Dameka Hayes"
+      person_id: "pbp-damekahayes"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Deidrea Halley"
+      person_id: "pbp-deidreahalley"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Gary Lewis"
+      person_id: "pbp-garylewis"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Keisha Laren Clarke Gray"
+      person_id: "pbp-keishalarenclarkegray"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Michael Morris Jr."
+      person_id: "pbp-michaelmorrisjr"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Natalie Turner"
+      person_id: "pbp-natalieturner"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Samantha Barriento"
+      person_id: "pbp-samanthabarriento"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sinclair Mitchell"
+      person_id: "pbp-sinclairmitchell"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Sophina Brown"
+      person_id: "pbp-sophinabrown"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Tony James"
+      person_id: "pbp-tonyjames"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Anthony Manough"
+      person_id: "6210"
+      character: "Swing; Banzai"
+    - role: "Replacement Performer"
+      name: "Cameron Amandus Jones"
+      person_id: "pbp-cameronamandusjones"
+      character: "Swing; Banzai"
+    - role: "Replacement Performer"
+      name: "Garland Days"
+      person_id: "pbp-garlanddays"
+      character: "Swing; Banzai"
+    - role: "Replacement Performer"
+      name: "Andrew Arrington"
+      person_id: "4638"
+      character: "Swing; Banzai; Ed"
+    - role: "Replacement Performer"
+      name: "Kenny Ingram"
+      person_id: "pbp-kennyingram"
+      character: "Swing; Banzai; Ed"
+    - role: "Replacement Performer"
+      name: "Leroy Church"
+      person_id: "66587"
+      character: "Swing; Ed"
+    - role: "Replacement Performer"
+      name: "Christopher L. McKenzie Jr."
+      person_id: "pbp-christopherlmckenziejr"
+      character: "Swing; Ed"
+    - role: "Replacement Performer"
+      name: "Alan Wiggins"
+      person_id: "1959"
+      character: "Swing; Ed; Simba"
+    - role: "Replacement Performer"
+      name: "Dennis Johnston"
+      person_id: "pbp-dennisjohnston"
+      character: "Swing; Ed; Simba"
+    - role: "Replacement Performer"
+      name: "Matthew Morgan"
+      person_id: "pbp-matthewmorgan"
+      character: "Swing; Ed; Simba"
+    - role: "Replacement Performer"
+      name: "Erika LaVonn"
+      person_id: "pbp-erikalavonn"
+      character: "Swing; Nala"
+    - role: "Replacement Performer"
+      name: "C. Ross Edwards"
+      person_id: "pbp-crossedwards"
+      character: "Swing; Shenzi"
+    - role: "Replacement Performer"
+      name: "David Holbert"
+      person_id: "pbp-davidholbert"
+      character: "Swing; Simba"
+    - role: "Replacement Performer"
+      name: "Sean Bradford"
+      person_id: "pbp-seanbradford"
+      character: "Swing; Simba"
+    - role: "Replacement Performer"
+      name: "Stephen Scott Wormley"
+      person_id: "pbp-stephenscottwormley"
+      character: "Swing; Simba"
+    - role: "Replacement Performer"
+      name: "Jarred Bedgood"
+      person_id: "pbp-jarredbedgood"
+      character: "Swing; Simba; Banzai"
+    - role: "Replacement Performer"
+      name: "Thom Christopher Warren"
+      person_id: "pbp-thomchristopherwarren"
+      character: "Timon; Pumbaa; Scar; Zazu; Timon; Pumbaa; Scar; Zazu"
+    - role: "Replacement Performer"
+      name: "Jeff Skowron"
+      person_id: "54226"
+      character: "Timon; Zazu"
+    - role: "Replacement Performer"
+      name: "Ben Roseberry"
+      person_id: "pbp-benroseberry"
+      character: "Timon; Zazu"
+    - role: "Replacement Performer"
+      name: "Enrique Segura"
+      person_id: "pbp-enriquesegura"
+      character: "Timon; Zazu"
+    - role: "Replacement Performer"
+      name: "Jeff Gurner"
+      person_id: "pbp-jeffgurner"
+      character: "Timon; Zazu"
+    - role: "Replacement Performer"
+      name: "Joshua Landay"
+      person_id: "pbp-joshualanday"
+      character: "Timon; Zazu"
+    - role: "Replacement Performer"
+      name: "Alberto Cruz Jr."
+      person_id: "2337"
+      character: "Young Simba"
+    - role: "Replacement Performer"
+      name: "Robb Sapp"
+      person_id: "pbp-robbsapp"
+      character: "Zazu; Timon"
+    - role: "Replacement Performer"
+      name: "Sam Linda"
+      person_id: "pbp-samlinda"
+      character: "Zazu; Timon"
+    - role: "Replacement Performer"
+      name: "Jim Ferris"
+      person_id: "pbp-jimferris"
+      character: "Zazu; Timon; Pumbaa; Pumbaa; Timon; Zazu"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-10-19"
@@ -7910,11 +11170,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -7940,7 +11199,7 @@ sources:
 
 # The Lion King
 
-*Original musical · opened 13 November 1997 at the New Amsterdam Theatre, New York*
+*Original musical · opened 13 November 1997 at the Minskoff Theatre, New York*
 
 ## Summary
 
@@ -7953,11 +11212,12 @@ The musical debuted on July 8, 1997, in Minneapolis, Minnesota at the Orpheum Th
 | --- | --- |
 | Opened | 1997-11-13 |
 | Previewed from | 1997-10-15 |
+| Previews | unknown |
 | Closed | open-ended |
-| Performances | unknown |
+| Performances | 11,457 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | New Amsterdam Theatre, New York |
+| Broadway theatre | Minskoff Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -7971,11 +11231,13 @@ No pre-Broadway engagement recorded.
 | Banzai | Stanley Wayne Mathis |
 | Ed | Kevin Cahoon |
 | Ensemble | Ron Kunene |
+| Ensemble Dancer | Tim Hunter |
 | Ensemble Dancer | Timothy Hunter |
 | Ensemble Dancer | Camille M Brown |
 | Ensemble Dancer | Christine Yasunaga |
 | Ensemble Dancer | Endalyn Taylor Shellman |
 | Ensemble Dancer | Iresol Cardona |
+| Ensemble Dancer | Karine Plantadit |
 | Ensemble Dancer | Karine Plantadit Bageot |
 | Ensemble Dancer | Lana Gordon |
 | Ensemble Dancer | Levensky Smith |
@@ -7985,13 +11247,16 @@ No pre-Broadway engagement recorded.
 | Ensemble Dancer | Michael Joy |
 | Ensemble Singer | Vanessa A Jones |
 | Ensemble Singer | Christopher Jackson |
+| Ensemble Singer | Eugene Barry Hill |
 | Ensemble Singer | Faca Kulu |
 | Ensemble Singer | Lindiwe Hlengwa |
 | Ensemble Singer | Nandi Morake |
 | Ensemble Singer | Ntomb'khona Dlamini |
 | Ensemble Singer | Philip Dorian McAdoo |
+| Ensemble Singer | Ron Kunene |
 | Ensemble Singer | Sam McKelton |
 | Ensemble Singer | Sheila Gibbs |
+| Ensemble Singer | Lebo M |
 | Mufasa | Samuel E Wright |
 | Nala | Sonya Leslie |
 | Nala | Heather Headley |
@@ -8005,10 +11270,215 @@ No pre-Broadway engagement recorded.
 | Rafiki | "ii" Tim Hunter |
 | Rafiki | Tsidii Le Loka |
 | Sarabi | Gina Breedlove |
+| Sarabi; Ensemble Singer | Gina Breedlove |
 | Scar | John Vickery |
 | Shenzi | Tracy Nicole Chapman |
 | Simba | Jason Raize |
 | Timon | Max Casella |
+| Unnamed role | Ta’Rea Campbell |
+| Unnamed role | Timothy Gulan |
+| Unnamed role | Tom Alan Robbins |
+| Unnamed role | Tom Hewitt |
+| Unnamed role | Wallace Smith |
+| Unnamed role | Bill Bowers |
+| Unnamed role | Zipporah G Gatling |
+| Unnamed role | Blake Hammond |
+| Unnamed role | Blakely Slaybaugh |
+| Unnamed role | Bob Amaral |
+| Unnamed role | Adrienne Walker |
+| Unnamed role | Bradley Gibson |
+| Unnamed role | Chantylla Johnson |
+| Unnamed role | Chaunteé Schuler |
+| Unnamed role | Christopher Jackson |
+| Unnamed role | Cole Bullock |
+| Unnamed role | Damian Baldet |
+| Unnamed role | Danny Rutigliano |
+| Unnamed role | Derek Smith |
+| Unnamed role | Alexander Mitchell |
+| Unnamed role | Eden Duncan Smith |
+| Unnamed role | Gareth Saxe |
+| Unnamed role | Gavin Lee |
+| Unnamed role | Alton Fitzgerald White |
+| Unnamed role | Aaron D Conley |
+| Unnamed role | Imani Parks |
+| Unnamed role | Jayden Theophile |
+| Unnamed role | Jeff Binder |
+| Unnamed role | Jeff Skowron |
+| Unnamed role | Jeffrey Kuhn |
+| Unnamed role | Jelani Remy |
+| Unnamed role | Jeremy Gumbs |
+| Unnamed role | John E Brady |
+| Unnamed role | Jordan Puryear |
+| Unnamed role | Judah Bellamy |
+| Unnamed role | Keith Robert Bennett |
+| Unnamed role | Lana Gordon |
+| Unnamed role | Leonard Joseph |
+| Unnamed role | Martin Kildare |
+| Unnamed role | Mehret Marsh |
+| Unnamed role | Michael Hollick |
+| Unnamed role | Adam Jacobs |
+| Unnamed role | Nathaniel Stampley |
+| Unnamed role | Patrick Page |
+| Unnamed role | Renee Elise Goldsberry |
+| Unnamed role | Robert Creighton |
+| Unnamed role | Robert Dorfman |
+| Unnamed role | Rodrick Covington |
+| Unnamed role | Shahadi Wright Joseph |
+| Unnamed role | Sheila Gibbs |
+| Unnamed role | Shereen Pimentel |
+| Unnamed role | Aaron Nelson |
+| Unnamed role | Alayna Martus |
+| Unnamed role | Albert Rhodes Jr. |
+| Unnamed role | Alex de Castro |
+| Unnamed role | Alexio K. Barboza |
+| Unnamed role | Aliyah Mastin |
+| Unnamed role | Aliya "Jo" Ramey |
+| Unnamed role | Alonie Dowden |
+| Unnamed role | Alphonso Romero Jones II |
+| Unnamed role | Andile Gumbi |
+| Unnamed role | Andrea Guzman |
+| Unnamed role | Aniya Simone |
+| Unnamed role | Annika Reese Franklin |
+| Unnamed role | Ashley Perry |
+| Unnamed role | Ashley Renée Jordan |
+| Unnamed role | Aubrey Omari Joseph |
+| Unnamed role | Austin Elle Fisher |
+| Unnamed role | Ava Hailey Harris |
+| Unnamed role | Bashirrah Creswell |
+| Unnamed role | Benjamin Sterling Cannon |
+| Unnamed role | Ben Jeffrey |
+| Unnamed role | Ben Lipitz |
+| Unnamed role | Ben Roseberry |
+| Unnamed role | Bobbi Bordley |
+| Unnamed role | Bob Bouchard |
+| Unnamed role | Bonita J. Hamilton |
+| Unnamed role | Brandon A. McCall |
+| Unnamed role | Bryan Holden Chan |
+| Unnamed role | Buyi Zama |
+| Unnamed role | Caleb Archer |
+| Unnamed role | Caleb Beltran |
+| Unnamed role | Caleb McLaughlin |
+| Unnamed role | Cameron Pow |
+| Unnamed role | Camilla Lockhart |
+| Unnamed role | Cayen Martin |
+| Unnamed role | C.C. Brown |
+| Unnamed role | Chantel Riley |
+| Unnamed role | Chinua Baraka Payne |
+| Unnamed role | Christian A. Phenix Warner |
+| Unnamed role | Clifford Lee Dickson |
+| Unnamed role | Clifton Oliver |
+| Unnamed role | Corey J. |
+| Unnamed role | Curtiss I' Cook |
+| Unnamed role | Cypress Eden Smith |
+| Unnamed role | Dan Donohue |
+| Unnamed role | Danny Fetter |
+| Unnamed role | Dashaun Young |
+| Unnamed role | David "Dakota" Sanchez |
+| Unnamed role | Davis Matthews |
+| Unnamed role | Demi Singleton |
+| Unnamed role | Derek Johnson |
+| Unnamed role | Donovan Louis Bazemore |
+| Unnamed role | Dylin Rodrigo |
+| Unnamed role | Emma Origenes |
+| Unnamed role | Enrique Segura |
+| Unnamed role | Esteban Oliver |
+| Unnamed role | Evie Winter Lee |
+| Unnamed role | Ezekiel Kekuna |
+| Unnamed role | Firo Oliva |
+| Unnamed role | Fred Berman |
+| Unnamed role | Grace Capeless |
+| Unnamed role | Gugwana Dlamini |
+| Unnamed role | Guy V. Barfield II |
+| Unnamed role | Halle Vargas Sullivan |
+| Unnamed role | Haven Alexander |
+| Unnamed role | Imani Dia Smith |
+| Unnamed role | India Scandrick |
+| Unnamed role | Isaiah D. Negron |
+| Unnamed role | Jacob Pham |
+| Unnamed role | Jacquelyn Hodges |
+| Unnamed role | Jade Milan |
+| Unnamed role | Jaden Jordan |
+| Unnamed role | Jahi Diallo Winston |
+| Unnamed role | James Brown-Orleans |
+| Unnamed role | Jarrell J. Singleton |
+| Unnamed role | Jeff Gurner |
+| Unnamed role | Jeremy Chu |
+| Unnamed role | Jerome Stephens, Jr. |
+| Unnamed role | Jesús Del Orden |
+| Unnamed role | Jillian Paige Platero |
+| Unnamed role | Jim Ferris |
+| Unnamed role | Jordan Toure |
+| Unnamed role | Josh Tower |
+| Unnamed role | Joshua Dubose |
+| Unnamed role | Joshua J. Jackson |
+| Unnamed role | Joshua Landay |
+| Unnamed role | Joziah Jean-Feliz |
+| Unnamed role | Juliana Martinez |
+| Unnamed role | Julian Ivey |
+| Unnamed role | Julian Silva |
+| Unnamed role | Julius-Raymond Weems IV |
+| Unnamed role | Justin Martin |
+| Unnamed role | Kaci Walfall |
+| Unnamed role | Kai Braithwaite |
+| Unnamed role | Kailani M. Coba |
+| Unnamed role | Kenneth Aikens |
+| Unnamed role | Kenneth E. Johnson Jr. |
+| Unnamed role | Khail Toi Bryant |
+| Unnamed role | Kissy Simmons |
+| Unnamed role | K'Lynn Jackman |
+| Unnamed role | Kyliegh Curran |
+| Unnamed role | Layla Capers |
+| Unnamed role | Leela Chopra |
+| Unnamed role | L. Steven Taylor |
+| Unnamed role | Mariama Diop |
+| Unnamed role | Marlaina Powell |
+| Unnamed role | Marquis Kofi Rodriguez |
+| Unnamed role | Mary Randle |
+| Unnamed role | McKenzie Sherie Lewis |
+| Unnamed role | Mduduzi Madela |
+| Unnamed role | Michael Alexander Henry |
+| Unnamed role | Mikee Castillo |
+| Unnamed role | Mykel Bath |
+| Unnamed role | Nala Hamilton |
+| Unnamed role | Natalie Guerrero |
+| Unnamed role | Nathaniel Logan McIntyre |
+| Unnamed role | Netousha N. Harris |
+| Unnamed role | Nia Ashleigh |
+| Unnamed role | Nia Imani Hunter |
+| Unnamed role | Nia Thompson |
+| Unnamed role | NicKayla Tucker |
+| Unnamed role | Nick LaMedica |
+| Unnamed role | Niles Fitch |
+| Unnamed role | Nteliseng Nkhela |
+| Unnamed role | Ntsepa Pitjeng-Molebatsi |
+| Unnamed role | Patrick R. Brown |
+| Unnamed role | Pearl Khwezi |
+| Unnamed role | Rajonie Hammond |
+| Unnamed role | Ramon Reed |
+| Unnamed role | Rika Nishikawa |
+| Unnamed role | Robb Sapp |
+| Unnamed role | Ruben L. Delvalle, Jr. |
+| Unnamed role | Sam Linda |
+| Unnamed role | Selloane A. Nkhela |
+| Unnamed role | Shannon Tavarez |
+| Unnamed role | Shavar McIntosh |
+| Unnamed role | Shaylin Becton |
+| Unnamed role | Stephen Carlile |
+| Unnamed role | Suri Marrero |
+| Unnamed role | Sydney Elise Russell |
+| Unnamed role | Syndee Winters |
+| Unnamed role | Teshi Thomas |
+| Unnamed role | Thembelihle Cele |
+| Unnamed role | Thom Christopher Warren |
+| Unnamed role | Tiana Coles |
+| Unnamed role | Tony Freeman |
+| Unnamed role | Tra 'Lynn Husbands |
+| Unnamed role | Tré Jones |
+| Unnamed role | Tristin Mays |
+| Unnamed role | Tshidi Manye |
+| Unnamed role | Vince Ermita |
+| Unnamed role | Vincent Jamal Hooper |
+| Unnamed role | Zach Thomas |
 | Young Nala | Jennifer Josephs |
 | Young Nala | Kajuana Shuford |
 | Young Simba | Alberto Cruz Jr. |
@@ -8020,12 +11490,310 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Banzai | Levensky Smith | Understudy/Swing |
+| Mufasa | Eugene Barry Hill | Understudy/Swing |
+| Mufasa; Banzai; Pumbaa | Philip Dorian McAdoo | Understudy/Swing |
+| Rafiki | Sheila Gibbs | Understudy/Swing |
+| Rafiki; Nala | Lindiwe Hlengwa | Understudy/Swing |
+| Sarabi | Camille M Brown | Understudy/Swing |
+| Sarabi; Shenzi | Vanessa A Jones | Understudy/Swing |
+| Scar | Kevin Bailey | Understudy/Swing |
+| Shenzi | Lana Gordon | Understudy/Swing |
+| Simba | Tim Hunter | Understudy/Swing |
+| Simba | Christopher Jackson | Understudy/Swing |
+| Swing | Lindiwe Dlamini | Understudy/Swing |
+| Swing | Nhlanhla Ngema | Understudy/Swing |
+| Swing | Rachel Tecora Tucker | Understudy/Swing |
+| Swing | Peter Anthony Moore | Understudy/Swing |
+| Swing; Ed | Frank Wright II | Understudy/Swing |
+| Swing; Nala | Sonya Leslie | Understudy/Swing |
+| Young Nala | Jennifer Josephs | Understudy/Swing |
+| Young Simba | Kai Braithwaite | Understudy/Swing |
+| Zazu; Timon | Kevin Cahoon | Understudy/Swing |
+| Zazu; Timon; Pumbaa | Danny Rutigliano | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Circle of Life" Vocals; "One by One" Dance; Ensemble; Lioness Chant Vocals; Simba Shadow Puppets | Nhalnhla Ndvolu | Replacement Performer |
+| "One by One" Dance; Ensemble Singer; Lioness/Hyena Shadow Puppets | Ron Kunene | Replacement Performer |
+| "One by One" Dance; Ensemble Singer; Swing; Scar; Ed | Kyle Wrentz | Replacement Performer |
+| "One by One" Dance; Lioness Chant Vocals; "Circle of LIfe" Vocals; Ensemble Singer; Giraffe Shadow Puppets; Pumbaa Pole Puppet; Scar Shadow Puppets; Swing; Banzai; Ed | Ian Yuri Gardner | Replacement Performer |
+| "One by One" Dance; Scar Shadow Puppets; Ensemble Singer; Mufasa; Scar | Derrick Davis | Replacement Performer |
+| "One by One" Singer; Ensemble Singer; Lioness/Hyena Shadow Puppets; Nala; Rafiki | Thembelihle Cele | Replacement Performer |
+| "One by One" Vocal; Ensemble Singer; Lioness/Hyena Shadow Puppets; Nala; Rafiki | Pearl Khwezi | Replacement Performer |
+| "One by One" Vocals; Ensemble Singer; Lioness/Hyena Shadow Puppet | Keswa | Replacement Performer |
+| "One by One" Vocals; Ensemble Singer; Lioness/Hyena Shadow Puppets; Nala | Nokubonga Khuzwayo | Replacement Performer |
+| "One by One" Vocals; Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki; Nala; Sarabi | Sindisiwe Nxumalo | Replacement Performer |
+| "One by One" Vocals; Sarabi; Ensemble Singer; Lioness/Hyena Shadow Puppets; Nala; Rafiki; Sarabi; Shenzi | Rema Webb | Replacement Performer |
+| Acrobatic Trickster; Ensemble Dancer; Simba Shadow Puppets; Swing | Jeremiah Tatum | Replacement Performer |
+| Acrobatic Trickster; Gazelle; Ensemble Dancer; Giraffe Shadow Puppets; Scar Shadow Puppets; Simba Shadow Puppets; Swing | Kellen Stancil | Replacement Performer |
+| Ant Hill Lady; Ensemble Dancer | Donna Michelle Vaughn | Replacement Performer |
+| Ant Hill Lady; Ensemble Dancer | Hanifa Jackson-Adderly | Replacement Performer |
+| Ant Hill Lady; Ensemble Dancer | Nicole Smith | Replacement Performer |
+| Ant Hill Lady; Ensemble Dancer; Floor Dancer | Kristina Michelle Bethel | Replacement Performer |
+| Butterflies; Ensemble Dancer; Gazelle Wheel; Ensemble; Ensemble Singer; Flying Dancer; Guinea Fowl | Michelle Camaya Julian | Replacement Performer |
+| Buzzard Pole; Ensemble Dancer | Daniel Gaymon | Replacement Performer |
+| Buzzard Pole; Ensemble Dancer | Collin Heyward | Replacement Performer |
+| Buzzard Pole; Ensemble Dancer | Marquise Hitchcock | Replacement Performer |
+| Buzzard Pole; Giraffe Shadow Puppets; Scar Shadow Puppets; Ensemble Dancer; Simba Shadow Puppets; Gazelle; Swing | Izell O. Blunt | Replacement Performer |
+| Buzzard Pole; Simba Shadow Puppets; Ensemble Dancer; Guinea Fowl; Scar Shadow Puppets | Zach Law Ingram | Replacement Performer |
+| Cheetah; Ensemble Dancer; Nala Pole Puppet | Amber Nicole Mayberry | Replacement Performer |
+| Cheetah; Ensemble Dancer; Nala Pole Puppet | Isio-Maya Nuwere | Replacement Performer |
+| Cheetah; Ensemble Dancer; Nala Pole Puppet; Flying Dancer | Charlaine Katsuyoshi | Replacement Performer |
+| Cheetah; Ensemble Dancer; Nala Pole Puppet; Flying Dancer | Lisa Lewis | Replacement Performer |
+| Cheetah; Ensemble Dancer; Nala Pole Puppet; Swing | Alia Kaché | Replacement Performer |
+| Cheetah; Ensemble Dancer; Nala Pole Puppet; Swing; Sarabi | Torya | Replacement Performer |
+| Cheetah; Nala Pole Puppet; Butterflies; Ensemble Dancer; Flying Dancer; Gazelle Wheel | Theresa Nguyen | Replacement Performer |
+| Cheetah; Nala Pole Puppet; Ensemble Dancer | Shacura Wade | Replacement Performer |
+| Cheetah; Nala Pole Puppet; Ensemble Dancer; Fireflies | Aisha Mitchell | Replacement Performer |
+| Circle of Life Vocals; Ensemble Singer; Lioness Chant Vocal; One by One Dance; Simba Shadow Puppets | Nhlanhla Ndlovu | Replacement Performer |
+| Ed | Tim Hunter | Replacement Performer |
+| Ed; Pumbaa; Timon; Zazu | Robbie Swift | Replacement Performer |
+| Ensemble | Bobby Daye | Replacement Performer |
+| Ensemble | Charles Holt | Replacement Performer |
+| Ensemble | E Clayton Cornelious | Replacement Performer |
+| Ensemble | LaMae Caparas | Replacement Performer |
+| Ensemble | Nikki Long | Replacement Performer |
+| Ensemble | Keena Smith | Replacement Performer |
+| Ensemble | Marque Lynch, Jr. | Replacement Performer |
+| Ensemble | Terron Brooks | Replacement Performer |
+| Ensemble Dancer | Don Bellamy | Replacement Performer |
+| Ensemble Dancer | LaTrisa A Coleman | Replacement Performer |
+| Ensemble Dancer | Laquet Sharnell Pringle | Replacement Performer |
+| Ensemble Dancer | Ramón Flowers | Replacement Performer |
+| Ensemble Dancer | Rosie Lani Fiedelman | Replacement Performer |
+| Ensemble Dancer | Camille Workman | Replacement Performer |
+| Ensemble Dancer | Felipe Abrigo | Replacement Performer |
+| Ensemble Dancer | Geoff Myers | Replacement Performer |
+| Ensemble Dancer | Gregory A. King | Replacement Performer |
+| Ensemble Dancer | Ian Vincent McGinnis | Replacement Performer |
+| Ensemble Dancer | India Bolds Browne | Replacement Performer |
+| Ensemble Dancer | James Vessell | Replacement Performer |
+| Ensemble Dancer | Jamie J. Thompson | Replacement Performer |
+| Ensemble Dancer | Nkosi Kress | Replacement Performer |
+| Ensemble Dancer | Rhea Roderick | Replacement Performer |
+| Ensemble Dancer | Shonte Walker | Replacement Performer |
+| Ensemble Dancer | Valencia Yearwood | Replacement Performer |
+| Ensemble Dancer; Acrobatic Trickster; Simba Shadow Puppets | Ray Mercer | Replacement Performer |
+| Ensemble Dancer; Acrobatic Trickster; Swing | Jordan Samuels | Replacement Performer |
+| Ensemble Dancer; Ant Hill Lady | Tatiana Nuñez | Replacement Performer |
+| Ensemble Dancer; Buzzard Pole | Zaki A'Jani Marshall | Replacement Performer |
+| Ensemble Dancer; Buzzard Pole; Ensemble Dancer; Swing | Joseph Rivera | Replacement Performer |
+| Ensemble Dancer; Buzzard Pole; Swing | Malcolm Miles Young | Replacement Performer |
+| Ensemble Dancer; Cheetah; Flying Dancer; Nala Pole Puppet | Natalie Ridley | Replacement Performer |
+| Ensemble Dancer; Cheetah; Nala Pole Puppet; Fireflies; Sarabi | Daphne Marcelle Lee | Replacement Performer |
+| Ensemble Dancer; Ensemble Singer; Nala; Shenzi | Nicole Adell Johnson | Replacement Performer |
+| Ensemble Dancer; Ensemble; Swing | Dawn Noel Pignuola | Replacement Performer |
+| Ensemble Dancer; Fireflies | Mucuy Bolles | Replacement Performer |
+| Ensemble Dancer; Fireflies | Jamaris Mitchell | Replacement Performer |
+| Ensemble Dancer; Fireflies | Lindsey Jolyn Jackson | Replacement Performer |
+| Ensemble Dancer; Fireflies; Cheetah; Nala Pole Puppet; Swing | Sharron Lynn | Replacement Performer |
+| Ensemble Dancer; Floor Dancer; Guinea Fowl; Scar Shadow Puppets | Ryan Brooke Taylor | Replacement Performer |
+| Ensemble Dancer; Flying Dancer; Stilt Giraffe Cross; Ensemble | Angelo Rivera | Replacement Performer |
+| Ensemble Dancer; Gazelle | Dylan Santos | Replacement Performer |
+| Ensemble Dancer; Gazelle | JaVonte' Marquez | Replacement Performer |
+| Ensemble Dancer; Gazelle | Kevin D. Petite | Replacement Performer |
+| Ensemble Dancer; Gazelle Wheel | Adrianne Chu | Replacement Performer |
+| Ensemble Dancer; Gazelle Wheel | Pia Hamilton | Replacement Performer |
+| Ensemble Dancer; Gazelle Wheel | Shawn Alynda Fisher | Replacement Performer |
+| Ensemble Dancer; Gazelle Wheel; Butterflies; Flying Dancer | Charity deLoera | Replacement Performer |
+| Ensemble Dancer; Gazelle Wheel; Cheetah; Nala Pole Puppet | Iman Ayana | Replacement Performer |
+| Ensemble Dancer; Gazelle; Giraffe Shadow Puppets; Scar Shadow Puppets; Flying Dancer | Brandon O'Neal | Replacement Performer |
+| Ensemble Dancer; Gazelle; Simba Shadow Puppets; Swing | LaMar Baylor | Replacement Performer |
+| Ensemble Dancer; Gazelle; Swing | Kevin Ricardo Tate | Replacement Performer |
+| Ensemble Dancer; Guinea Fowl; Gazelle; Acrobatic Trickster; Simba Shadow Puppets; Stilt Giraffe Cross; Flying Dancer; Pumbaa Pole Puppet; Swing; Ed | Gabriel Croom | Replacement Performer |
+| Ensemble Dancer; Guinea Fowl; Pumbaa Pole Puppet | Marcus Williams | Replacement Performer |
+| Ensemble Dancer; Guinea Fowl; Pumbaa Pole Puppet; Buzzard Pole; Ensemble Dancer; Simba Shadow Puppets; Stilt Giraffe Cross; Swing | Jason Lewis | Replacement Performer |
+| Ensemble Dancer; Guinea Fowl; Pumbaa Pole Puppet; Scar Shadow Puppets | Lawrence Alexander | Replacement Performer |
+| Ensemble Dancer; Guinea Fowl; Scar Shadow Puppets | Sant'gria Bello | Replacement Performer |
+| Ensemble Dancer; Nala | Kylin Brady | Replacement Performer |
+| Ensemble Dancer; Shenzi | Alicia Fisher | Replacement Performer |
+| Ensemble Dancer; Shenzi | Antonia Raye | Replacement Performer |
+| Ensemble Dancer; Simba | Eric L Christian | Replacement Performer |
+| Ensemble Dancer; Simba Shadow Puppets | Brian C. Binion | Replacement Performer |
+| Ensemble Dancer; Simba Shadow Puppets | Vincent Cuny | Replacement Performer |
+| Ensemble Dancer; Simba Shadow Puppets; Flying Dancer; Gazelle; Giraffe Shadow Puppets; Scar Shadow Puppets | Phillip W. Turner | Replacement Performer |
+| Ensemble Dancer; Simba Shadow Puppets; Scar Shadow Puppets; Swing | Steven Evan Washington | Replacement Performer |
+| Ensemble Dancer; Simba Shadow Puppets; Swing | Dennis Lue | Replacement Performer |
+| Ensemble Dancer; Stilt Giraffe Cross | Amir Baldwin | Replacement Performer |
+| Ensemble Dancer; Stilt Giraffe Cross | Elishah Bowman | Replacement Performer |
+| Ensemble Dancer; Stilt Giraffe Cross; Buzzard Pole; Acrobatic Trickster; Gazelle; Giraffe Shadow Puppets; Scar Shadow Puppets; Ed | Jaysin McCollum | Replacement Performer |
+| Ensemble Dancer; Stilt Giraffe Cross; Ed | Daniel Harder | Replacement Performer |
+| Ensemble Dancer; Swing | Bravita Threatt | Replacement Performer |
+| Ensemble Dancer; Swing | Paige Fraser-Hoffman | Replacement Performer |
+| Ensemble Dancer; Swing | Youngsil Kent | Replacement Performer |
+| Ensemble Dancer; Swing; Nala; Shenzi | Jennifer Harrison Newman | Replacement Performer |
+| Ensemble Singer | Carmen Ruby Floyd | Replacement Performer |
+| Ensemble Singer | Cinda RamSeur | Replacement Performer |
+| Ensemble Singer | Jason Veasey | Replacement Performer |
+| Ensemble Singer | Leslie Elliard | Replacement Performer |
+| Ensemble Singer | Zulu-Lava | Replacement Performer |
+| Ensemble Singer; "Circle of Life" Vocals; Giraffe Shadow Puppets; Scar Shadow Puppets; Banzai | S'thembiso Gumbi | Replacement Performer |
+| Ensemble Singer; "Circle of Life" Vocals; Lioness Chant Vocals; Simba Shadow Puppets; "One by One" Dance | S'bu Ngema | Replacement Performer |
+| Ensemble Singer; "Circle of Life" Vocals; Simba Shadow Puppets; Lioness/Hyena Shadow Puppets; Lioness Chant Vocal; "One by One" Dance | Kyle Robert Carter | Replacement Performer |
+| Ensemble Singer; "One by One" Dance; "Circle of Life" Vocals; Pumbaa Pole Puppet; Giraffe Shadow Puppets; Scar Shadow Puppets; Banzai; Simba | Mduduzi Madela | Replacement Performer |
+| Ensemble Singer; "One by One" Vocals; Lioness/Hyena Shadow Puppets; Rafiki; Nala | Amanda Kunene | Replacement Performer |
+| Ensemble Singer; "One by One" Vocals; Lioness/Hyena Shadow Puppets; Shenzi | Lindiwe Dlamini | Replacement Performer |
+| Ensemble Singer; "One by One" Vocals; Lioness/Hyena Shadow Puppets; Simba Shadow Puppets; "One by One" Dance; Lioness Chant Vocals; "Circle of Life" Vocals; Pumbaa Pole Puppet; Giraffe Shadow Puppets; Scar Shadow Puppets; Swing; Banzai; Mufasa | Vusi Sondiyazi | Replacement Performer |
+| Ensemble Singer; Banzai; Mufasa | Adrian Bailey | Replacement Performer |
+| Ensemble Singer; Ed | Leonard Wooldridge | Replacement Performer |
+| Ensemble Singer; Ensemble Dancer; Lioness/Hyena Shadow Puppets; Sarabi; Shenzi; Nala | Kaylin Seckel | Replacement Performer |
+| Ensemble Singer; Floor Dancer; Swing; Rafiki; Sarabi; Shenzi; Nala | Angelica Edwards | Replacement Performer |
+| Ensemble Singer; Giraffe Shadow Puppet; Scar Shadow Puppet; "One by One" Dance | Nathan Andrew Riley | Replacement Performer |
+| Ensemble Singer; Giraffe Shadow Puppets; Ensemble; Scar Shadow Puppets; Mufasa; Scar | Michael Alexander Henry | Replacement Performer |
+| Ensemble Singer; Giraffe Shadow Puppets; Mouse Shadow Puppet; Pumbaa Pole Puppet; Scar Shadow Puppets; Ensemble Dancer; Simba Shadow Puppets; Buzzard Pole; Floor Dancer; Guinea Fowl; Swing; Banzai | Christopher Freeman | Replacement Performer |
+| Ensemble Singer; Giraffe Shadow Puppets; Pumbaa Pole Puppet; Scar Shadow Puppets; "Circle of Life" Vocals; "One by One" Dance; Lioness Chant Vocals; Mouse Shadow Puppet; Banzai | Kenny Redell Williams | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets | Christine Horn | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets | Allison Blackwell | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets | Moya Angela | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets | Phindile Nyandeni | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; "One by One" Vocal; Rafiki | Andrea Frierson | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; "One by One" Vocals; Nala; Rafiki | Selloane A. Nkhela | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; "One by One" Vocals; Rafiki | Mpume Sikakane | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Nala; Sarabi; Shenzi | Zurin Villanueva | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Nala; Sarabi; Shenzi | Kimberly Marable | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; One by One Vocal; Swing; Sarabi; Shenzi; Nala | Phylicia Pearl Mpasi | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki | Brenda Mhlongo | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki | Mukelisiwe Goba | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki | Phindi Wilson | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki | Thandazile A. Soni | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki | Thulisile Thusi | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki | Yael Pineda-Hall | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki; Sarabi | Sheryl McCallum | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki; Sarabi | Zinhle Dube | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Sarabi; Sarabi | Meena T. Jahi | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Sarabi; Shenzi; Rafiki | Andrea Jones | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Shenzi | Trista Dollison | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Shenzi | Marlaina Powell | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Swing; Nala; Sarabi; Shenzi | Kalilah Black | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Swing; Nala; Shenzi | Lisa Nicole Wilkerson | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Swing; Sarabi; Shenzi | T Shyvonne Stewart | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Swing; Sarabi; Shenzi; Nala | Jacqueline Tate | Replacement Performer |
+| Ensemble Singer; Lioness/Hyena Shadow Puppets; Swing; Sarabi; Shenzi; Nala | TyNia René Brandon | Replacement Performer |
+| Ensemble Singer; Mouse Shadow Puppet; "Circle of Life" Vocals; Giraffe Shadow Puppets; Lioness Chant Vocals; Scar Shadow Puppets; Simba Shadow Puppets; "One by One" Vocals; Lioness/Hyena Shadow Puppets; "One by One" Dance; Swing; Simba; Banzai | Sihle Ngema | Replacement Performer |
+| Ensemble Singer; Mouse Shadow Puppet; Simba Shadow Puppet; Simba | Jeremy Noel | Replacement Performer |
+| Ensemble Singer; Mouse Shadow Puppet; Simba Shadow Puppet; Swing; Simba | Kyle Lamar Mitchell | Replacement Performer |
+| Ensemble Singer; Mouse Shadow Puppet; Simba Shadow Puppets; Simba | Gilbert Domally | Replacement Performer |
+| Ensemble Singer; Mouse Shadow Puppet; Simba Shadow Puppets; Simba | Michael Stiggers, Jr. | Replacement Performer |
+| Ensemble Singer; Mouse Shadow Puppet; Simba Shadow Puppets; Swing; Simba | Antwaun Holley | Replacement Performer |
+| Ensemble Singer; Mufasa | Alvin Crawford | Replacement Performer |
+| Ensemble Singer; Mufasa | Nicholas Ward | Replacement Performer |
+| Ensemble Singer; Mufasa | Ezekiel Andrew | Replacement Performer |
+| Ensemble Singer; Mufasa | Russel Joel Brown | Replacement Performer |
+| Ensemble Singer; Mufasa; Scar | Evan Dexter Parke | Replacement Performer |
+| Ensemble Singer; Rafiki | Albertina Nkhela | Replacement Performer |
+| Ensemble Singer; Sarabi | Ashley Jenkins | Replacement Performer |
+| Ensemble Singer; Sarabi | Deidre Lang | Replacement Performer |
+| Ensemble Singer; Sarabi; Lioness/Hyena Shadow Puppets; Sarabi; Nala | Leanne Antonio | Replacement Performer |
+| Ensemble Singer; Sarabi; Nala | Housso Sémon | Replacement Performer |
+| Ensemble Singer; Sarabi; Nala | Sidney Nicole Wilson | Replacement Performer |
+| Ensemble Singer; Sarabi; Shenzi | Tryphena Wade | Replacement Performer |
+| Ensemble Singer; Scar Shadow Puppets; Lioness/Hyena Shadow Puppets; "One by One" Dance; Mufasa | Nhlanhla Ngobeni | Replacement Performer |
+| Ensemble Singer; Scar; Mufasa; Scar | L. Steven Taylor | Replacement Performer |
+| Ensemble Singer; Simba Shadow Puppets; Lioness Chant Vocals; "Circle of Life" Vocals; "One by One" Vocals; "One by One" Dance; Lioness/Hyena Shadow Puppets | Bongi Duma | Replacement Performer |
+| Ensemble Singer; Swing; Simba | Arbender J Robinson | Replacement Performer |
+| Ensemble Singer; Swing; Simba | Brian M. Love | Replacement Performer |
+| Ensemble; Ensemble Singer; Sarabi; Sarabi | Jean Michelle Grier | Replacement Performer |
+| Ensemble; Sarabi | Robyn Payne | Replacement Performer |
+| Ensemble; Simba | Brandon Louis Matthieus | Replacement Performer |
+| Ensemble; Swing; Shenzi | Michelle Dorant | Replacement Performer |
+| Ensemble; Swing; Simba | Rod Harrelson | Replacement Performer |
+| Fireflies; Ensemble Dancer | Camille M Brown | Replacement Performer |
+| Fireflies; Gazelle Wheel; Cheetah; Nala Pole Puppet; Ant Hill Lady; Ensemble Dancer; Floor Dancer; Swing | Willia-Noel Montague | Replacement Performer |
+| Floor Dancer; Ant Hill Lady; Ensemble Dancer | Michelle Brugal | Replacement Performer |
+| Giraffe Shadow Puppets; Pumbaa Pole Puppet; Scar Shadow Puppets; "Circle of Life" Vocals; "One by One" Dance; Ensemble Singer; Lioness Chant Vocals; "One by One" Vocals; Swing; Ed | André Jackson | Replacement Performer |
+| Giraffe Shadow Puppets; Pumbaa Pole Puppet; Scar Shadow Puppets; Ensemble Singer; Swing; Simba; Banzai; Ed | Cornelius Jones Jr. | Replacement Performer |
+| Guinea Fowl; Pumbaa Pole Puppet; Acrobatic Trickster; Stilt Giraffe Cross; Gazelle; Buzzard Pole; Ensemble Dancer; Simba Shadow Puppets; Swing; Ed | Derrick Spear | Replacement Performer |
+| Guinea Fowl; Pumbaa Pole Puppet; Stilt Giraffe Cross; Ensemble Dancer; Gazelle; Giraffe Shadow Puppets; Swing | Sandy Alvarez | Replacement Performer |
+| Guinea Fowl; Scar Shadow Puppets; Ensemble Dancer; Swing | Mykal Ashlee | Replacement Performer |
+| Lioness/Hyena Shadow Puppets; Ensemble Singer; Sarabi | Farah Lopez | Replacement Performer |
+| Lioness/Hyena Shadow Puppets; Swing; Rafiki | Ntomb'khona Dlamini | Replacement Performer |
+| Mufasa | Frank Wright II | Replacement Performer |
+| Mufasa | Mel Johnson Jr. | Replacement Performer |
+| Mufasa; Scar | C.C. Brown | Replacement Performer |
+| Nala | Lana Gordon | Replacement Performer |
+| Nala | Bashirrah Creswell | Replacement Performer |
+| One by One Vocal; Ensemble Singer; Lioness/Hyena Shadow Puppets; Rafiki | Nteliseng Nkhela | Replacement Performer |
+| Pumbaa Pole Puppet; Ensemble Dancer; Guinea Fowl; Buzzard Pole; Ensemble Dancer; Simba Shadow Puppets; Swing | Devin L. Roberts | Replacement Performer |
+| Pumbaa; Scar | Jack Koenig | Replacement Performer |
+| Pumbaa; Scar | Mark Deklin | Replacement Performer |
+| Pumbaa; Scar | Rod Thomas | Replacement Performer |
+| Pumbaa; Scar | Jonathan Weir | Replacement Performer |
+| Pumbaa; Timon; Zazu | John E Brady | Replacement Performer |
+| Pumbaa; Timon; Zazu | Rick Wasserman | Replacement Performer |
+| Rafiki | Marva Hicks | Replacement Performer |
+| Rafiki | Bonita J. Hamilton | Replacement Performer |
+| Sarabi | Nayo K. Wallace | Replacement Performer |
+| Sarabi; "One by One" Vocals; Ensemble Singer; Lioness/Hyena Shadow Puppets; Swing; Rafiki; Sarabi; Nala; Shenzi | Sophia Stephens | Replacement Performer |
+| Sarabi; Ensemble Singer; Lioness/Hyena Shadow Puppets | LaShonda Reese | Replacement Performer |
+| Sarabi; Ensemble Singer; Lioness/Hyena Shadow Puppets; Swing; Nala; Sarabi | Chondra Profit-Ardrey | Replacement Performer |
+| Scar | Jeff Binder | Replacement Performer |
+| Scar | Martin Kildare | Replacement Performer |
+| Scar Shadow Puppets; "One by One" Dance; Ensemble Singer; Mufasa; Scar | Jamal Lee Harris | Replacement Performer |
+| Scar Shadow Puppets; "One by One" Dance; Lioness/Hyena Shadow Puppets; Ensemble Singer; Ensemble Dancer; Swing | Kyle R. Banks | Replacement Performer |
+| Scar; Pumbaa; Zazu | Michael Hollick | Replacement Performer |
+| Scar; Timon; Pumbaa; Zazu; Pumbaa; Scar | Tony Freeman | Replacement Performer |
+| Scar; Zazu; Pumbaa; Timon | Drew Hirshfield | Replacement Performer |
+| Simba Shadow Puppets; Ensemble Singer; Mouse Shadow Puppet; Giraffe Shadow Puppets; Pumbaa Pole Puppet; Scar Shadow Puppets; Banzai; Ed; Simba | Joel Karie | Replacement Performer |
+| Swing | Duane Lee Holland | Replacement Performer |
+| Swing | James A. Pierce III | Replacement Performer |
+| Swing | Leonora Stapleton | Replacement Performer |
+| Swing | Abdul Latif | Replacement Performer |
+| Swing | Christine Hollingsworth | Replacement Performer |
+| Swing | Dameka Hayes | Replacement Performer |
+| Swing | Deidrea Halley | Replacement Performer |
+| Swing | Gary Lewis | Replacement Performer |
+| Swing | Keisha Laren Clarke Gray | Replacement Performer |
+| Swing | Michael Morris Jr. | Replacement Performer |
+| Swing | Natalie Turner | Replacement Performer |
+| Swing | Samantha Barriento | Replacement Performer |
+| Swing | Sinclair Mitchell | Replacement Performer |
+| Swing | Sophina Brown | Replacement Performer |
+| Swing | Tony James | Replacement Performer |
+| Swing; Banzai | Anthony Manough | Replacement Performer |
+| Swing; Banzai | Cameron Amandus Jones | Replacement Performer |
+| Swing; Banzai | Garland Days | Replacement Performer |
+| Swing; Banzai; Ed | Andrew Arrington | Replacement Performer |
+| Swing; Banzai; Ed | Kenny Ingram | Replacement Performer |
+| Swing; Ed | Leroy Church | Replacement Performer |
+| Swing; Ed | Christopher L. McKenzie Jr. | Replacement Performer |
+| Swing; Ed; Simba | Alan Wiggins | Replacement Performer |
+| Swing; Ed; Simba | Dennis Johnston | Replacement Performer |
+| Swing; Ed; Simba | Matthew Morgan | Replacement Performer |
+| Swing; Nala | Erika LaVonn | Replacement Performer |
+| Swing; Shenzi | C. Ross Edwards | Replacement Performer |
+| Swing; Simba | David Holbert | Replacement Performer |
+| Swing; Simba | Sean Bradford | Replacement Performer |
+| Swing; Simba | Stephen Scott Wormley | Replacement Performer |
+| Swing; Simba; Banzai | Jarred Bedgood | Replacement Performer |
+| Timon; Pumbaa; Scar; Zazu; Timon; Pumbaa; Scar; Zazu | Thom Christopher Warren | Replacement Performer |
+| Timon; Zazu | Jeff Skowron | Replacement Performer |
+| Timon; Zazu | Ben Roseberry | Replacement Performer |
+| Timon; Zazu | Enrique Segura | Replacement Performer |
+| Timon; Zazu | Jeff Gurner | Replacement Performer |
+| Timon; Zazu | Joshua Landay | Replacement Performer |
+| Young Simba | Alberto Cruz Jr. | Replacement Performer |
+| Zazu; Timon | Robb Sapp | Replacement Performer |
+| Zazu; Timon | Sam Linda | Replacement Performer |
+| Zazu; Timon; Pumbaa; Pumbaa; Timon; Zazu | Jim Ferris | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Rolando Morales-Matos, Tommy Igoe |
+| Associate Conductor | Alvin Hough Jr., Cherie Rosen, Karl Jurman |
+| Associate Music Supervisor | David Kreppel, Kathleen E Purvis |
+| Choral Director | Lebo M |
+| Conductor | Alvin Hough Jr., Cherie Rosen, Joseph Church, Karl Jurman |
+| Music Director | Alvin Hough Jr., Cherie Rosen, Joseph Church, Karl Jurman |
+| Music Supervisor | Clement Ishmael, David Kreppel, Sean Mayes |
+| Orchestrator | Bruce Fowler, David Metzger, Robert Elhai |
+| Vocal Arrangements | Lebo M |
 | composer | Elton John |
 | composer (additional music) | Hans Zimmer |
 | conductor | Karl Jurman |
@@ -8037,6 +11805,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted Choreography | Aubrey Lynch II |
+| Assistant Choreographer | Natalie Rogers, Norwood J. Pennewell |
+| Assistant Director | Dan Fields |
+| Associate Choreographer | Aubrey Lynch II, Marey Griffith |
+| Associate Director | Adrian Sarple, Anthony Lyn, John Stefaniuk |
+| Choreographer | Garth Fagan |
+| Director | Julie Taymor |
+| Director, DEI | Elena Chang |
+| Fight Director | Rick Sordelet |
+| Resident Director | Brian Hill, Darren Katz, Deborah Shrimpton, Jen Bender, Terry Berliner |
+| Supervising Resident Director | Anthony Lyn |
+| Technical Director | David Benken, Michael Carey |
 | choreographer | Garth Fagan |
 | resident director | Brian Hill |
 | technical director | David Benken |
@@ -8045,6 +11825,28 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Tracy Dorman |
+| Assistant Hair & Makeup Design | Emilien Hogge, Laura Garcia |
+| Assistant Hair & Makeup Designer | Cheryl V. Thomas, Rowena Hume, Ute Mai |
+| Assistant Lighting Designer | Martin Vreeland |
+| Assistant Scenic Designer | Justin Arienti, Michael Fagin |
+| Assistant Sound Designer | Hugh Sweeney, Kai Harada, Kevin Kennedy |
+| Associate Costume Designer | Jack Galloway, Mary Nemecek Peterson |
+| Associate Costume Designer (US) | Stacey Stephens |
+| Associate Hair & Makeup Designer | Ashley Roller, Carole Hancock, Rowena Hume, Ute Mai |
+| Associate Lighting Designer | Carolyn Wong, Jeanne Koenig |
+| Associate Mask & Puppet Designer | Louis Troisi, Mike Grimm, Sophie Jones |
+| Associate Scenic Designer | Jonathan Fensom, Peter Eastman |
+| Associate Sound Designer | John Shivers |
+| Costume Design | Julie Taymor |
+| Hair Design | Michael Ward |
+| Lighting Design | Donald Holder |
+| Lighting Design Assistant | Karen Spahn |
+| Make-Up Design | Michael Ward |
+| Projection Art | Caterina Bertolotto |
+| Projection Design | Geoff Puckett |
+| Scenic Design | Richard Hudson |
+| Sound Design | Steve Canyon Kennedy, Tony Meola |
 | assistant lighting designer | Martin Vreeland |
 | assistant sound designer | Kai Harada |
 | associate scenic designer | Peter Eastman |
@@ -8061,6 +11863,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne, Situation Interactive |
+| Assistant Company Manager | Andrew Hollenbeck, Christopher A. Recker, Fred Hemminger, Heather Losey, Johanna Pfaelzer, Jon Farber, Kendra Moore, Laura Eichholz, Michael Height, Vincent Pendarvis II |
+| Associate Company Manager | Andrew Hollenbeck, Annie Schroeder, Christopher A. Recker, Fred Hemminger, Grace Murray, Heather Losey |
+| Associate General Manager | Alex Reyes, Caitlyn Thomson, Carly DiFulvio Allen, Kerry McGrath, Margie McGlone, Michael Height |
+| Associate Music Producer | Robert Elhai |
+| Associate Producer | Anne Quart, Aubrey Lynch II, Donald B. Frantz, Ken Denison, Michele Steckler, Pam Young, Todd Lacy |
+| Casting | ARC, Jay Binder, Mark Brandon |
+| Co-Producer | Anne Quart |
+| Company Manager | Christopher A. Recker, Dave Ehle, Kathryn Frawley, Kendra Moore, Marshall Jones, Sammy Ledbetter, Steven Chaikelson, Thomas Schlenk |
+| Executive Music Producer | Chris Montan |
+| General Manager | Alan Levey, Anne Quart, Michael Bolgar, Thomas Schlenk |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | 87AM, Situation Interactive |
+| Press Associate | Christine Olver |
+| Press Representative | Adriana Douzos, Chris Boneau, Colleen Hughes, Jackie Green, Patty Onagan |
+| Producer | Disney Theatrical Productions |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Michael Height |
 | associate music producer | Robert Elhai |
@@ -8078,6 +11896,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Amy McCraney, Arabella Powell, Ellen M. Lavaia, Ellen Mezzera, Gail Luna, Kenneth J McGee, Kristin Newhouse, Lucy Kennedy, Theron Alexander, Tom Reynolds, Victoria Epstein |
+| Production Stage Manager | Antonia Gianino, Elizabeth Burgess, Jeff Lee, Jimmie Lee Smith, Kathleen E Purvis, Lisa Dawn Cave, Ron Vodicka, Sherry Cohen, Theresa Bailey |
+| Stage Manager | Antonia Gianino, Arabella Powell, Beverly Jenkins, Carmen Abrazado, Elizabeth Burgess, Jimmie Lee Smith, Mahlon Kruse, Narda Alcorn, Ron Vodicka, Sherry Cohen, Steve "Doc" Zorthian, Tom Reynolds, Victoria Epstein |
 | assistant stage manager | Tom Reynolds |
 | production stage manager | Ron Vodicka |
 | stage manager | "Doc" Steve Zorthian |
@@ -8086,6 +11907,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Percussion Arrangements | Valerie Dee Naranjo |
+| Bass Trombone/Tuba | George Flynn, Morris Kainuma |
+| Cello | Bruce Wang, Diane Barere, Eliana Mendoza |
+| Concertmaster | Francisca Mendoza, Sean Carney |
+| Drums | Carter McLean, Tommy Igoe |
+| Flute/Clarinet/Bass Clarinet | Bob Keller, Robert DeBellis |
+| French Horn | Alexandra Cook, Daniel Grabois, Greg Smith, Jeff Scott, Kaitilin Mahoney, Kate Dennis, Patrick Milando |
+| Guitar | John Benthal, Kevin Kuhn |
+| Keyboard Synthesizer | Cherie Rosen, Cynthia Kortman Westphal, Karl Jurman, Ted Baker |
+| Keyboard Synthesizers | Alvin Hough Jr. |
+| Mallets/Percussion | Tom Brett, Valerie Dee Naranjo |
+| Percussion | Junior "Gabu" Wedderburn, Rolando Morales-Matos |
+| Trombone | Keith O'Quinn, Rock Ciccarone |
+| Upright & Electric Basses | Luico Hopper, Tom Barney |
+| Violin | Avril Brown, Francisca Mendoza, Krystof Witek |
+| Violin/Viola | Junah Chung, Ralph Farris |
+| Wood Flute Soloist/Flute/Piccolo | David Weiss |
 | bass trombone/tuba | George Flynn |
 | cello | Bruce Wang |
 | drums | Tommy Igoe |
@@ -8106,6 +11944,43 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the Screenplay by | Irene Mecchi, Jonathan Roberts, Linda Woolverton |
+| Additional Music & Lyrics | Hans Zimmer, Jay Rifkin, Julie Taymor, Lebo M, Mark Mancina |
+| Additional Score | Mark Mancina |
+| Additional Vocal Score | Lebo M |
+| Assistant Dance Captain | Jacqueline Tate, Leonora Stapleton, Natalie Turner, Rachel Tecora Tucker, Torya |
+| Associate Production Supervisor | Charles Underhill |
+| Associate Publicist | Emily McGill, Juliana Hannett, Michael Strassheim, Ryan Hallett |
+| Book | Irene Mecchi, Roger Allers |
+| Conceiver | Julie Taymor |
+| Concertmistress | Claudia Hafer Tondi |
+| Dance Captain | Alia Kaché, Aubrey Lynch II, Bravita Threatt, Christopher L. McKenzie Jr., Derrick Spear, Garland Days, Jennifer Harrison Newman, Keisha Laren Clarke Gray, Kellen Stancil, Natalie Turner, Paige Fraser-Hoffman, Sandy Alvarez, Torya, Willia-Noel Montague |
+| Dance Supervisor | Celise Hicks |
+| Equity, Diversity and Inclusion Advisor | Philip Dorian McAdoo |
+| Fight Captain | Ray Mercer, Ryan Brooke Taylor, Steven Evan Washington |
+| Flying | Flying by Foy |
+| Lighting Supervisor | Jeanne Koenig |
+| Lyrics | Tim Rice |
+| Marimba | Dave Mancuso |
+| Mask & Puppet Design | Julie Taymor, Michael Curry |
+| Music | Elton John |
+| Music Coordinator | Michael Keller |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Music Produced for the Stage by | Mark Mancina |
+| Orchestral Synthesizer Programmer | Christopher Ward |
+| Produced for Disney Theatrical Productions | Peter Schneider, Thomas Schumacher |
+| Production Photography | Dean Van Meer, Joan Marcus, Marc Bryan Brown, Matthew Murphy |
+| Production Supervisor | Charles Underhill, Holly R. Coombs, Jason Trubitt, Lisa Dawn Cave, Steve "Doc" Zorthian |
+| Project Manager | Nina Essman, Todd Lacy |
+| Publicist | Michael Strassheim |
+| Rafiki's Chants | Tsidii Le Loka |
+| Resident Dance Supervisor | Ruthlyn Salomons |
+| Senior Production Supervisor | Kathleen E Purvis |
+| Senior Publicist | Dennis Crowley |
+| South African Dialect Coach | Mduduzi Madela, Ron Kunene |
+| Stunt Consultant | Peter Moore |
+| Synthesizer | Allen Farnham, Colin Welford, Paul J. Ascenzo |
+| Synthesizer Programmer | Ted Baker |
 | assistant dance captain | Leonora Stapleton |
 | concert master | Claudia Hafer Tondi |
 | dance captain | Kellen Stancil |
@@ -8174,11 +12049,9 @@ The chorus, dressed in colorful clothes with ornate bird puppets and kites, begi
 ## Data Gaps
 
 - No closing date recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

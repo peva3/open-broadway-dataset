@@ -122,8 +122,15 @@ people:
       role: "director (staging)"
       name: "Frederick Lonsdale"
       person_id: "36976"
+    - department: "direction"
+      role: "Staging"
+      name: "Frederick Lonsdale"
+      person_id: "36976"
   producers:
     - role: "producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+    - role: "Producer"
       name: "Charles Dillingham"
       person_id: "16177"
   crew: []
@@ -201,6 +208,7 @@ In 1930 it was adapted into the American film The Lady of Scandal directed by Si
 | --- | --- |
 | Opened | 1928-09-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 144 |
 | Intermissions | 0 |
@@ -235,6 +243,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -243,6 +255,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frederick Lonsdale |
 | director (staging) | Frederick Lonsdale |
 
 ## Design
@@ -253,6 +266,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Dillingham |
 | producer | Charles Dillingham |
 
 ## Stage Crew
@@ -267,6 +281,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frederick Lonsdale |
 | playwright | Frederick Lonsdale |
 
 ## Box Office

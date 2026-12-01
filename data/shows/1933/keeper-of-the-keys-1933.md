@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-10-18"
-  closing: null
+  closing: "1933-11-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1933-10-18"
-      end: null
+      end: "1933-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -122,11 +122,22 @@ people:
       role: "director (staging)"
       name: "Sigourney Thayer"
       person_id: "100232"
+    - department: "direction"
+      role: "Staging"
+      name: "Sigourney Thayer"
+      person_id: "100232"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "Producer"
+      name: "Sigourney Thayer"
+      person_id: "100232"
   crew: []
   orchestra: []
   replacements: []
@@ -162,7 +173,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -200,12 +210,13 @@ Keeper of the Keys (1932) is the sixth and last mystery in the Charlie Chan seri
 | --- | --- |
 | Opened | 1933-10-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-11-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,6 +245,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,17 +257,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sigourney Thayer |
 | director (staging) | Sigourney Thayer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Sigourney Thayer |
 
 ## Stage Crew
 
@@ -266,6 +285,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From a Novel by | Earl Derr Biggers |
+| Writer | Valentine Davies |
 | playwright | Valentine Davies |
 
 ## Box Office
@@ -286,7 +307,6 @@ The setting of the novel is rural California, where Chan has been invited as a h
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

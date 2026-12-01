@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-11-06"
   opening: "1974-11-12"
   closing: "1976-01-04"
 counts:
-  previews: null
+  previews: 7
   performances: 471
   intermissions: 0
 runtime_minutes: null
@@ -191,6 +191,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Clive Revill"
+      person_id: "19190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Sues"
+      person_id: "1942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sherlock Holmes"
+      performer: "John Wood"
+      person_id: "82765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Horgan"
+      person_id: "87200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Neville"
+      person_id: "58233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Stephens"
+      person_id: "94844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christina Pickles"
+      person_id: "17872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Geoff Garland"
+      person_id: "38168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Tanner"
+      person_id: "105978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dennis Cooney"
+      person_id: "23018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Hawkins"
+      person_id: "pbp-michaelhawkins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Stattel"
+      person_id: "94840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ron Randell"
+      person_id: "95677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Lupino"
+      person_id: "92933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Newsboy"
+      performer: "Robert Cook"
+      person_id: "93907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Lightfoot\" McTague; Ensemble"
+      performer: "Joe Marcell"
+      person_id: "56403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thérèse"
+      performer: "Pamela Miles"
+      person_id: "86662"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -201,6 +320,10 @@ people:
       person_id: "78878"
     - department: "direction"
       role: "director"
+      name: "Frank Dunlop"
+      person_id: "35405"
+    - department: "direction"
+      role: "Director"
       name: "Frank Dunlop"
       person_id: "35405"
     - department: "design"
@@ -215,6 +338,22 @@ people:
       role: "sound designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -225,6 +364,27 @@ people:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Adela Holzer"
+      person_id: "875"
+    - role: "Producer"
+      name: "Eddie Kulukundis"
+      person_id: "26769"
+    - role: "Producer"
+      name: "Victor Lurie"
+      person_id: "pbp-victorlurie"
+    - role: "Original Producer"
+      name: "The Royal Shakespeare Company"
+      person_id: "pbp-theroyalshakespearecompany"
   crew:
     - role: "stage manager"
       name: "Barbara Mae Phillips"
@@ -235,6 +395,27 @@ people:
     - role: "assistant stage manager"
       name: "Townsend"
       person_id: "95241"
+    - role: "Production Stage Manager"
+      name: "George Rondo"
+      person_id: "39327"
+    - role: "Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "Production Stage Manager"
+      name: "Frank Bayer"
+      person_id: "35210"
+    - role: "Assistant Stage Manager"
+      name: "Jeffrey Hillock"
+      person_id: "54303"
+    - role: "Assistant Stage Manager"
+      name: "Joe Muzikar"
+      person_id: "pbp-joemuzikar"
+    - role: "Assistant Stage Manager"
+      name: "Rock Townsend"
+      person_id: "pbp-rocktownsend"
   orchestra:
     - instrument: "violin"
       performer: "Christopher Tarle"
@@ -248,7 +429,115 @@ people:
       performer: "Irving Joseph"
       person_id: "48764"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Irving Joseph"
+      person_id: "48764"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dick Perry"
+      person_id: "23511"
+      chair: null
+    - instrument: "Violin"
+      performer: "Christopher Tarle"
+      person_id: "18161"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Richard Council"
+      person_id: "92622"
+      character: "\"Lightfoot\" McTague; Ensemble; Jim Craigin"
+    - role: "Replacement Performer"
+      name: "Kim Herbert"
+      person_id: "pbp-kimherbert"
+      character: "\"Lightfoot\" McTague; Ensemble; Jim Craigin; John Forman"
+    - role: "Replacement Performer"
+      name: "Jonathan Freeman"
+      person_id: "59132"
+      character: "\"Lightfoot\" McTague; Jim Craigin"
+    - role: "Replacement Performer"
+      name: "Robert Phalen"
+      person_id: "94663"
+      character: "Alfred Bassick; James Larrabee"
+    - role: "Replacement Performer"
+      name: "Robert Stattel"
+      person_id: "94840"
+      character: "Alfred Bassick; John Forman"
+    - role: "Replacement Performer"
+      name: "Lynne Lipton"
+      person_id: "70504"
+      character: "Alice Faulkner"
+    - role: "Replacement Performer"
+      name: "Diana Kirkwood"
+      person_id: "23288"
+      character: "Alice Faulkner; Thérèse; Alice Faulkner; Madge Larrabee"
+    - role: "Replacement Performer"
+      name: "Tobias Haller"
+      person_id: "105182"
+      character: "Billy"
+    - role: "Replacement Performer"
+      name: "Fred Stuthman"
+      person_id: "36655"
+      character: "Count Von Stahlburg; Professor Moriarty"
+    - role: "Replacement Performer"
+      name: "Michael Hartman"
+      person_id: "78752"
+      character: "Ensemble; \"Lightfoot\" McTague"
+    - role: "Replacement Performer"
+      name: "Joe Muzikar"
+      person_id: "pbp-joemuzikar"
+      character: "Ensemble; \"Lightfoot\" McTague; Alfred Bassick; Ensemble"
+    - role: "Replacement Performer"
+      name: "Robert Perault"
+      person_id: "pbp-robertperault"
+      character: "Ensemble; Count Von Stahlburg; Thomas Leary"
+    - role: "Replacement Performer"
+      name: "Michael Hawkins"
+      person_id: "pbp-michaelhawkins"
+      character: "Ensemble; Doctor Watson"
+    - role: "Replacement Performer"
+      name: "Rock Townsend"
+      person_id: "pbp-rocktownsend"
+      character: "Ensemble; Newsboy; \"Lightfoot\" McTague; Billy"
+    - role: "Replacement Performer"
+      name: "Jeffrey Hillock"
+      person_id: "54303"
+      character: "Ensemble; Newsboy; Billy"
+    - role: "Replacement Performer"
+      name: "Susan Merril-Taylor"
+      person_id: "pbp-susanmerriltaylor"
+      character: "Ensemble; Thérèse"
+    - role: "Replacement Performer"
+      name: "Tom Tarpey"
+      person_id: "105633"
+      character: "Jim Craigin; Sir Edward Leighton"
+    - role: "Replacement Performer"
+      name: "Richard Woods"
+      person_id: "93271"
+      character: "Jim Craigin; Sir Edward Leighton"
+    - role: "Replacement Performer"
+      name: "Michael Mellinger"
+      person_id: "pbp-michaelmellinger"
+      character: "John"
+    - role: "Replacement Performer"
+      name: "Matthew Tobin"
+      person_id: "76785"
+      character: "John; Parsons; Sidney Prince"
+    - role: "Replacement Performer"
+      name: "Patrick Horgan"
+      person_id: "87200"
+      character: "Sir Edward Leighton; Sherlock Holmes"
+    - role: "Replacement Performer"
+      name: "Rex Robbins"
+      person_id: "92332"
+      character: "Sir Edward Leighton; Sherlock Holmes"
+    - role: "Replacement Performer"
+      name: "Arthur Burghardt"
+      person_id: "pbp-arthurburghardt"
+      character: "Thomas Leary"
+    - role: "Replacement Performer"
+      name: "Elizabeth Swain"
+      person_id: "29771"
+      character: "Thérèse; Alice Faulkner"
 box_office:
   source: null
   first_week: null
@@ -279,7 +568,7 @@ awards:
     result: "nominated"
     recipient: "John Wood"
     recipient_type: "person"
-    person_id: "58856"
+    person_id: null
     productions:
       - "Sherlock Holmes"
     production_ids:
@@ -341,7 +630,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -378,7 +666,8 @@ Sherlock Holmes is a four-act play by William Gillette and Sir Arthur Conan Doyl
 | Field | Value |
 | --- | --- |
 | Opened | 1974-11-12 |
-| Previewed from | — |
+| Previewed from | 1974-11-06 |
+| Previews | 7 |
 | Closed | 1976-01-04 |
 | Performances | 471 |
 | Intermissions | 0 |
@@ -395,6 +684,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Lightfoot" McTague | Joe Marcell |
+| "Lightfoot" McTague; Ensemble | Joe Marcell |
 | Alfred Bassick | Martin Milman |
 | Alice Faulkner | Mel Martin |
 | Billy | Sean Clark |
@@ -405,6 +695,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Joseph Charles |
 | Ensemble | Michael Walker |
 | Ensemble | Robert Cook |
+| Ensemble; Newsboy | Robert Cook |
 | James Larrabee | Nicholas Selby |
 | Jim Craigin | Morgan Sheppard |
 | John | George Spelvin |
@@ -413,16 +704,60 @@ No pre-Broadway engagement recorded.
 | Parsons | Arthur Blake |
 | Professor Moriarty | Philip Locke |
 | Sherlock Holmes | John Wood |
+| Sherlock Holmes | John Wood |
 | Sidney Prince | Trevor Peacock |
 | Sir Edward Leighton | John Keston |
 | Thomas Leary | Keith Taylor |
+| Thérèse | Pamela Miles |
+| Unnamed role | Tony Tanner |
+| Unnamed role | Christina Pickles |
+| Unnamed role | Clive Revill |
+| Unnamed role | Alan Sues |
+| Unnamed role | Dennis Cooney |
+| Unnamed role | Geoff Garland |
+| Unnamed role | John Neville |
 | Unnamed role | Pamela Miles |
+| Unnamed role | Patrick Horgan |
+| Unnamed role | Richard Lupino |
+| Unnamed role | Robert Stattel |
+| Unnamed role | Robert Stephens |
+| Unnamed role | Ron Randell |
+| Unnamed role | Michael Hawkins |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Lightfoot" McTague; Ensemble; Jim Craigin | Richard Council | Replacement Performer |
+| "Lightfoot" McTague; Ensemble; Jim Craigin; John Forman | Kim Herbert | Replacement Performer |
+| "Lightfoot" McTague; Jim Craigin | Jonathan Freeman | Replacement Performer |
+| Alfred Bassick; James Larrabee | Robert Phalen | Replacement Performer |
+| Alfred Bassick; John Forman | Robert Stattel | Replacement Performer |
+| Alice Faulkner | Lynne Lipton | Replacement Performer |
+| Alice Faulkner; Thérèse; Alice Faulkner; Madge Larrabee | Diana Kirkwood | Replacement Performer |
+| Billy | Tobias Haller | Replacement Performer |
+| Count Von Stahlburg; Professor Moriarty | Fred Stuthman | Replacement Performer |
+| Ensemble; "Lightfoot" McTague | Michael Hartman | Replacement Performer |
+| Ensemble; "Lightfoot" McTague; Alfred Bassick; Ensemble | Joe Muzikar | Replacement Performer |
+| Ensemble; Count Von Stahlburg; Thomas Leary | Robert Perault | Replacement Performer |
+| Ensemble; Doctor Watson | Michael Hawkins | Replacement Performer |
+| Ensemble; Newsboy; "Lightfoot" McTague; Billy | Rock Townsend | Replacement Performer |
+| Ensemble; Newsboy; Billy | Jeffrey Hillock | Replacement Performer |
+| Ensemble; Thérèse | Susan Merril-Taylor | Replacement Performer |
+| Jim Craigin; Sir Edward Leighton | Tom Tarpey | Replacement Performer |
+| Jim Craigin; Sir Edward Leighton | Richard Woods | Replacement Performer |
+| John | Michael Mellinger | Replacement Performer |
+| John; Parsons; Sidney Prince | Matthew Tobin | Replacement Performer |
+| Sir Edward Leighton; Sherlock Holmes | Patrick Horgan | Replacement Performer |
+| Sir Edward Leighton; Sherlock Holmes | Rex Robbins | Replacement Performer |
+| Thomas Leary | Arthur Burghardt | Replacement Performer |
+| Thérèse; Alice Faulkner | Elizabeth Swain | Replacement Performer |
 
 ## Music
 
@@ -434,12 +769,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Dunlop |
 | director | Frank Dunlop |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carl Toms |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Carl Toms |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Carl Toms |
 | lighting designer | Neil Peter Jampolis |
 | sound designer | Peter Fitzgerald |
@@ -448,6 +788,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones |
+| Casting | John Handy |
+| Company Manager | James Turner, Susan Gustafson |
+| General Manager | Nelle Nugent |
+| General Press Representative | Michael Alpert Public Relations |
+| Original Producer | The Royal Shakespeare Company |
+| Press | Anne Obert Weinberg |
+| Press Assistant | Warren Knowlton |
+| Press Representative | Ellen Levene, Joshua Ellis, Marilynn LeVine |
+| Producer | Adela Holzer, Eddie Kulukundis, James M Nederlander, The John F. Kennedy Center for the Performing Arts, The Shubert Organization, Victor Lurie |
 | advertising | Blaine Thompson |
 | casting | John Handy |
 | company manager | Susan Gustafson |
@@ -463,6 +813,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jeffrey Hillock, Joe Muzikar, Rock Townsend |
+| Production Stage Manager | Frank Bayer, George Rondo |
+| Stage Manager | Barbara Mae Phillips, John Handy |
 | assistant stage manager | Townsend |
 | production stage manager | George Rondo |
 | stage manager | Barbara Mae Phillips |
@@ -471,6 +824,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Piano | Irving Joseph |
+| Trumpet | Dick Perry |
+| Violin | Christopher Tarle |
 | piano | Irving Joseph |
 | trumpet | Dick Perry |
 | violin | Christopher Tarle |
@@ -479,6 +835,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Michael Lankester |
+| Produced by arrangement with the Governors of the The Royal Shakespeare Theatre | The Royal Shakespeare Company |
+| Scenery and Costumes Supervised | Mason Arvold |
+| Writer | Arthur Conan Doyle, William Gillette |
 | playwright | William Gillette |
 | theatre owner / operator | The Shubert Organization |
 
@@ -509,7 +869,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.

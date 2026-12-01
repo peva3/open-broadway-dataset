@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Henry Miller's Theatre"
+    - name: "Brooks Atkinson Theatre"
       city: "New York"
       start: "1964-03-31"
       end: "1964-04-19"
@@ -65,25 +65,63 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The Larl Becham Trio"
+      person_id: "pbp-thelarlbechamtrio"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Gershon Kingsley"
+      person_id: "40131"
     - department: "direction"
       role: "director (staging)"
+      name: "Felix G Gerstman"
+      person_id: "33614"
+    - department: "direction"
+      role: "Staging"
       name: "Felix G Gerstman"
       person_id: "33614"
     - department: "design"
       role: "lighting designer"
       name: "Michael Price"
       person_id: "79079"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Price"
+      person_id: "79079"
   producers:
     - role: "producer"
       name: "Sherman S Krellberg"
       person_id: "99798"
-  crew: []
+    - role: "Producer"
+      name: "Sherman S Krellberg"
+      person_id: "99798"
+  crew:
+    - role: "Josephine Baker's Wardrobe"
+      name: "Christian Dior"
+      person_id: "pbp-christiandior"
+    - role: "Josephine Baker's Wardrobe"
+      name: "Pierre Balmain"
+      person_id: "90152"
+    - role: "Josephine Baker's Wardrobe"
+      name: "Balenciaga"
+      person_id: "pbp-balenciaga"
+    - role: "Josephine Baker's Wardrobe"
+      name: "House of Lanvin"
+      person_id: "pbp-houseoflanvin"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Carmen DeLavallade"
+      person_id: "14613"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -120,7 +158,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -138,7 +175,7 @@ sources:
 
 # Josephine Baker
 
-*Original production · opened 31 March 1964 at the Henry Miller's Theatre, New York*
+*Original production · opened 31 March 1964 at the Brooks Atkinson Theatre, New York*
 
 ## Run
 
@@ -146,11 +183,12 @@ sources:
 | --- | --- |
 | Opened | 1964-03-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-04-19 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Henry Miller's Theatre, New York |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -166,6 +204,7 @@ No pre-Broadway engagement recorded.
 | Performer | Josephine Baker |
 | Performer | Aviv Dancers |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | The Larl Becham Trio |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -173,31 +212,44 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Carmen DeLavallade | Replacement Performer |
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Gershon Kingsley |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Felix G Gerstman |
 | director (staging) | Felix G Gerstman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Michael Price |
 | lighting designer | Michael Price |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sherman S Krellberg |
 | producer | Sherman S Krellberg |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Josephine Baker's Wardrobe | Balenciaga, Christian Dior, House of Lanvin, Pierre Balmain |
 
 ## Orchestra
 
@@ -205,7 +257,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Creative Consultant | Felix G Gerstman |
 
 ## Box Office
 
@@ -228,7 +282,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-04-12"
-  closing: null
+  closing: "1934-04-30"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1934-04-12"
-      end: null
+      end: "1934-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -80,14 +80,25 @@ people:
       role: "director (staging)"
       name: "Arthur J Beckhard"
       person_id: "7085"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Beckhard"
+      person_id: "pbp-arthurbeckhard"
     - department: "design"
       role: "scenic designer"
+      name: "William H Mensching"
+      person_id: "110761"
+    - department: "design"
+      role: "Scenic Design"
       name: "William H Mensching"
       person_id: "110761"
   producers:
     - role: "producer"
       name: "Inc. Langdon Productions"
       person_id: "64588"
+    - role: "Producer"
+      name: "Langdon Productions, Inc"
+      person_id: "pbp-langdonproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -124,7 +135,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -154,12 +164,13 @@ sources:
 | --- | --- |
 | Opened | 1934-04-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-04-30 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -182,6 +193,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -190,18 +205,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Beckhard |
 | director (staging) | Arthur J Beckhard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | William H Mensching |
 | scenic designer | William H Mensching |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Langdon Productions, Inc |
 | producer | Inc. Langdon Productions |
 
 ## Stage Crew
@@ -216,6 +234,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frederick Jackson |
 | playwright | Frederick Jackson |
 
 ## Box Office
@@ -236,7 +255,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

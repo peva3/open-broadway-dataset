@@ -172,10 +172,30 @@ people:
       role: "orchestrator"
       name: "Jimmie Haskell"
       person_id: "55615"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald York"
+      person_id: "24412"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jimmie Haskell"
+      person_id: "55615"
     - department: "direction"
       role: "director"
       name: "Joe Layton"
       person_id: "56380"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Andre De Shields"
+      person_id: "4528"
     - department: "design"
       role: "lighting designer"
       name: "Beverly Emmons"
@@ -192,6 +212,26 @@ people:
       role: "costume designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Stan Miller"
+      person_id: "100799"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "John Kasarda"
+      person_id: "57861"
   producers:
     - role: "producer"
       name: "Aaron Russo"
@@ -199,6 +239,9 @@ people:
     - role: "producer (in association with)"
       name: "Ron Delsener"
       person_id: "95614"
+    - role: "Producer"
+      name: "Aaron Russo"
+      person_id: "499"
   crew: []
   orchestra: []
   replacements: []
@@ -264,6 +307,7 @@ sources:
 | --- | --- |
 | Opened | 1975-04-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1975-06-22 |
 | Performances | 80 |
 | Intermissions | 1 |
@@ -304,10 +348,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Jimmie Haskell |
+| Musical Director | Donald York |
 | lyricist (additional) | Bette Midler |
 | musical director | Donald York |
 | orchestrator | Jimmie Haskell |
@@ -316,12 +366,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Andre De Shields |
+| Choreographer | Joe Layton |
+| Director | Joe Layton |
 | director | Joe Layton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | John Kasarda |
+| Costume Design | Tony Walton |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | Tony Walton |
+| Sound Design | Stan Miller |
 | assistant scenic designer | John Kasarda |
 | costume designer | Tony Walton |
 | lighting designer | Beverly Emmons |
@@ -331,6 +389,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Howard Atlee |
+| Producer | Aaron Russo |
 | press representative | Howard Atlee |
 | producer | Aaron Russo |
 | producer (in association with) | Ron Delsener |
@@ -347,6 +407,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Bette Midler |
+| Additional lyrics | Jerry Blatt |
+| Book | Bill Hennessy, Bruce Vilanch, Jerry Blatt |
+| Featured Songs | Al Dubin, Al Hoffman, Alex Harvey, Alfred Newman, Andy Razaf, Barry Manilow, Ben Homer, Benny Goodman, Bernie Taupin, Bert Kaempfert, Bobby Freeman, Bud Green, Buzzy Linhart, Carl Fischer, Carl Smith, Charles Singleton, Don Raye, Doris Tauber, Eddie Snyder, Ellie Greenwich, Elton John, Frank Loesser, Frankie Laine, Gary Jackson, Harry Warren, Hughie Prince, Jeff Barry, Jerome Kern, Jerry Livingston, Joe Garland, John Gary Williams, John Prine, Johnny Mercer, Larry Collins, Larry Morey, Les Brown, Lionel Hampton, Mack David, Mark Klingman, Noel Coward, Oscar Hammerstein II, Phil Spector, Phoebe Snow, Raynard Miner, Richard Rodgers, Sid Ramin, Susan Taylor, Tom Waits |
+| Featurings songs | Larry Churchill |
+| Produced in association with | Ron Delsener |
+| Production Coordinator | Fritz Holt |
 | bookwriter | Bruce Vilanch |
 | production coordinator | Fritz Holt |
 

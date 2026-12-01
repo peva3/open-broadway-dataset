@@ -212,6 +212,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer; Jane"
+      performer: "Clara Cordery"
+      person_id: "18470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Trivett"
+      performer: "John Eaton"
+      person_id: "57365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Paula"
+      performer: "Ruth Rowen"
+      person_id: "97391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barber; Dancer"
+      performer: "Glen Tetley"
+      person_id: "40937"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -224,12 +252,28 @@ people:
       role: "director"
       name: "Joseph Losey"
       person_id: "59780"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Losey"
+      person_id: "59780"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anna Sokolow"
+      person_id: "5696"
     - department: "design"
       role: "scenic designer"
       name: "Robert Davison"
       person_id: "93965"
     - department: "design"
       role: "costume designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Davison"
+      person_id: "93965"
+    - department: "design"
+      role: "Costume Design"
       name: "Rose Bogdanoff"
       person_id: "96060"
   producers:
@@ -239,6 +283,12 @@ people:
     - role: "producer"
       name: "T Edward Hambleton"
       person_id: "102772"
+    - role: "Producer"
+      name: "T Edward Hambleton"
+      person_id: "102772"
+    - role: "Original Producer"
+      name: "The Experimental Theatre, Inc."
+      person_id: "pbp-theexperimentaltheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -316,6 +366,7 @@ Billboard praised the music, dancing, acting, and direction, and particularly th
 | --- | --- |
 | Opened | 1947-03-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-04-07 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -334,11 +385,15 @@ No pre-Broadway engagement recorded.
 | Anna | Ann D'Autremont |
 | Avery | Howard Wendell |
 | Barber | Glen Tetley |
+| Barber; Dancer | Glen Tetley |
 | Dancer | Solvet Wiberg |
 | Dancer | John Eaton |
 | Dancer | Margaret McCallion |
 | Dancer | Richard Astor |
 | Dancer | Ruth Rowen |
+| Dancer; Jane | Clara Cordery |
+| Dancer; Paula | Ruth Rowen |
+| Dancer; Trivett | John Eaton |
 | Eddie | Gayne Sullivan |
 | Emily Trellis | Kay Loring |
 | Hamp | Paul Bain |
@@ -364,6 +419,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -372,6 +431,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Anna Sokolow |
+| Director | Joseph Losey |
 | choreographer | Anna Sokolow |
 | director | Joseph Losey |
 
@@ -379,6 +440,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Scenic Design | Robert Davison |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Robert Davison |
 
@@ -386,6 +449,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | The Experimental Theatre, Inc. |
+| Producer | T Edward Hambleton |
 | producer | T Edward Hambleton |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -401,6 +466,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Production Under the Sponsorship of | The American National Theatre and Academy |
+| Writer | Arnold Sundgaard |
 | playwright | Arnold Sundgaard |
 
 ## Box Office

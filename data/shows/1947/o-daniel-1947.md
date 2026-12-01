@@ -128,6 +128,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ethel; Italian Girl"
+      performer: "Isabel Bishop"
+      person_id: "48875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Politician"
+      performer: "Rudy Bond"
+      person_id: "96815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Technician 4th Grade"
+      performer: "Norman Budd"
+      person_id: "85366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.P. Collins; Politician"
+      performer: "Keene Crockett"
+      person_id: "62942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Politician; Potty; Workman"
+      performer: "Billy M Greene"
+      person_id: "11567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellhop; Corporal; Pvt. Sumian"
+      performer: "James Holden"
+      person_id: "51656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Basil; Politician"
+      performer: "Robert P Lieb"
+      person_id: "94631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company Clerk; Reporter"
+      performer: "William Munroe"
+      person_id: "111215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vignati"
+      performer: "Royal Raymond"
+      person_id: "pbp-royalraymond"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +199,20 @@ people:
       role: "director"
       name: "Paul Crabtree"
       person_id: "87529"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Crabtree"
+      person_id: "87529"
     - department: "design"
       role: "scenic designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Lighting Design"
       name: "Herbert Brodkin"
       person_id: "46539"
   producers:
@@ -147,6 +222,12 @@ people:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Original Producer"
+      name: "The Experimental Theatre, Inc."
+      person_id: "pbp-theexperimentaltheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -212,6 +293,7 @@ sources:
 | --- | --- |
 | Opened | 1947-02-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-03-02 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -228,25 +310,38 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alex | Anne Burr |
+| Bartender; Politician | Rudy Bond |
 | Bellhop | James Holden |
+| Bellhop; Corporal; Pvt. Sumian | James Holden |
 | Cleaning Woman | Georgia Simmons |
+| Colonel Basil; Politician | Robert P Lieb |
 | Company Clerk | William Munroe |
+| Company Clerk; Reporter | William Munroe |
 | Dan | Walter Coy |
+| Ethel; Italian Girl | Isabel Bishop |
 | Italian Girl | Isabel Bishop |
 | J.P. Collins | Keene Crockett |
+| J.P. Collins; Politician | Keene Crockett |
 | Lee | Jack Manning |
 | Photographer | Philip McEneny |
+| Photographer; Technician 4th Grade | Norman Budd |
 | Politician | Robert P Lieb |
 | Politician | Rudy Bond |
+| Politician; Potty; Workman | Billy M Greene |
 | Potty | Billy M Greene |
 | Technician 4th Grade | Norman Budd |
 | Vignati | Raymond |
+| Vignati | Royal Raymond |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -256,18 +351,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Crabtree |
 | director | Paul Crabtree |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Herbert Brodkin |
+| Scenic Design | Herbert Brodkin |
 | scenic designer | Herbert Brodkin |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Original Producer | The Experimental Theatre, Inc. |
+| Producer | The Theatre Guild |
 | producer | Guild |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -283,6 +383,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Production Under the Sponsorship of | The American National Theatre and Academy |
+| Writer | Glendon Swarthout, John Savacool |
 | playwright | Glendon Swarthout |
 
 ## Box Office

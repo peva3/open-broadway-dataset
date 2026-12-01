@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-04-25"
   opening: "1990-05-02"
   closing: "1990-06-17"
 counts:
-  previews: null
+  previews: 6
   performances: 55
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1990-05-02"
       end: "1990-06-17"
@@ -142,7 +142,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Orson Baldwin"
+      performer: "Robert Hock"
+      person_id: "94252"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty McNeil; Frankie Lewis"
+      performer: "Rebecca Nelson"
+      person_id: "91885"
+      covers: null
+      start: null
+      end: null
+    - character: "An American; Joe Taylor; Philip Brown"
+      performer: "Stephen Rowe"
+      person_id: "101391"
+      covers: null
+      start: null
+      end: null
+    - character: "Donna Silliman; Joanne Smith; Katie Taylor"
+      performer: "Carol Schneider"
+      person_id: "14820"
+      covers: null
+      start: null
+      end: null
+    - character: "Harriet Baldwin"
+      performer: "Jennie Ventriss"
+      person_id: "54488"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -154,6 +184,14 @@ people:
       role: "musical director"
       name: "Joshua Rosenblum"
       person_id: "60370"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Jeremy Sams"
+      person_id: "54751"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -170,6 +208,26 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Roger Michell"
+      person_id: "95425"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sydney Sidner"
+      person_id: "102577"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
     - department: "design"
       role: "costume designer"
       name: "Alexandra Byrne"
@@ -178,6 +236,22 @@ people:
       role: "lighting designer"
       name: "Rick Fisher"
       person_id: "93320"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alexandra Byrne"
+      person_id: "2740"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alexandra Byrne"
+      person_id: "2740"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rick Fisher"
+      person_id: "93320"
+    - department: "design"
+      role: "Rear Projections"
+      name: "Gregory Meeh"
+      person_id: "41991"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -185,6 +259,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -195,8 +275,25 @@ people:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
+      name: "Mark Baltazar"
+      person_id: "74571"
   orchestra:
     - instrument: "bass"
+      performer: "Michael Goetz"
+      person_id: "78704"
+      chair: null
+    - instrument: "Piano"
+      performer: "Joshua Rosenblum"
+      person_id: "60370"
+      chair: null
+    - instrument: "Bass"
       performer: "Michael Goetz"
       person_id: "78704"
       chair: null
@@ -285,11 +382,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -311,19 +405,20 @@ sources:
 
 # Some Americans Abroad
 
-*Original play · opened 02 May 1990 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 02 May 1990 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1990-05-02 |
-| Previewed from | — |
+| Previewed from | 1990-04-25 |
+| Previews | 6 |
 | Closed | 1990-06-17 |
 | Performances | 55 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -355,12 +450,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| An American; Joe Taylor; Philip Brown | Stephen Rowe | Understudy/Swing |
+| Betty McNeil; Frankie Lewis | Rebecca Nelson | Understudy/Swing |
+| Donna Silliman; Joanne Smith; Katie Taylor | Carol Schneider | Understudy/Swing |
+| Harriet Baldwin | Jennie Ventriss | Understudy/Swing |
+| Orson Baldwin | Robert Hock | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Jeremy Sams |
+| Musical Director | Joshua Rosenblum |
 | composer (incidental music) | Jeremy Sams |
 | musical director | Joshua Rosenblum |
 
@@ -368,6 +475,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Sydney Sidner |
+| Director | Roger Michell |
+| LCT Artistic Director | Gregory Mosher |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | assistant director | Sydney Sidner |
 | director | Roger Michell |
 | lct director of development | Hattie K Jutagir |
@@ -377,6 +489,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alexandra Byrne |
+| Lighting Design | Rick Fisher |
+| Rear Projections | Gregory Meeh |
+| Scenic Design | Alexandra Byrne |
 | costume designer | Alexandra Byrne |
 | lighting designer | Rick Fisher |
 
@@ -384,6 +500,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lynn Landis |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | company manager | Lynn Landis |
 | lct general manager | Steven C Callahan |
 | lct general press agent | Merle Debuskey |
@@ -394,6 +515,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Mark Baltazar |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Michael F Ritchie |
 | stage manager | Mark Baltazar |
@@ -402,12 +526,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Michael Goetz |
+| Piano | Joshua Rosenblum |
 | bass | Michael Goetz |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Commissioned and First Presented at the Pit in the Barbican Centre | The Royal Shakespeare Company |
+| LCT Dramaturg | Anne Cattaneo |
+| Produced by Arrangement with | The Royal Shakespeare Company |
+| Singer | Michelle Johnson |
+| Sound Consultant | Bill Dreisbach |
+| Writer | Richard Nelson |
 | lct dramaturg | Anne Cattaneo |
 | playwright | Richard Nelson |
 | sound consultant | Bill Dreisbach |
@@ -450,13 +582,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

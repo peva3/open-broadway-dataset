@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-11-24"
-  closing: null
+  closing: "1939-04-04"
 counts:
   previews: null
   performances: 131
@@ -22,7 +22,7 @@ venues:
     - name: "Belasco Theatre"
       city: "New York"
       start: "1938-11-24"
-      end: null
+      end: "1939-04-04"
       note: null
   pre_broadway:
     flagged: false
@@ -94,19 +94,36 @@ people:
       role: "director"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
     - department: "design"
       role: "scenic designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Scenic Design"
       name: "Mordecai Gorelik"
       person_id: "81777"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
   crew:
     - role: "production manager"
       name: "Michael Gordon"
       person_id: "78712"
     - role: "stage manager"
+      name: "William Watts"
+      person_id: "111685"
+    - role: "Production Manager"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - role: "Stage Manager"
       name: "William Watts"
       person_id: "111685"
   orchestra: []
@@ -143,7 +160,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -180,12 +196,13 @@ Rocket to the Moon is a 1938 play by the American playwright Clifford Odets. Ori
 | --- | --- |
 | Opened | 1938-11-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-04-04 |
 | Performances | 131 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +227,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,18 +239,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Kermit Bloomgarden |
+| Press Representative | Emmanuel Eisenberg |
+| Producer | The Group Theatre Company |
 | general manager | Kermit Bloomgarden |
 | press representative | Emmanuel Eisenberg |
 | producer | Theatre |
@@ -238,6 +264,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Michael Gordon |
+| Stage Manager | William Watts |
 | production manager | Michael Gordon |
 | stage manager | William Watts |
 
@@ -249,6 +277,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clifford Odets |
 | playwright | Clifford Odets |
 
 ## Box Office
@@ -269,7 +298,6 @@ In 1938 New York City, a dentist finds his business and marriage failing as he e
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

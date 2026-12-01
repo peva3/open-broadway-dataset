@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-04-12"
-  closing: null
+  closing: "1927-05-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Grove Theatre"
       city: "New York"
       start: "1927-04-12"
-      end: null
+      end: "1927-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -94,10 +94,17 @@ people:
       role: "director (staging)"
       name: "Charles Friedman"
       person_id: "16313"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Friedman"
+      person_id: "16313"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Lenox Hill Players"
+      person_id: "pbp-thelenoxhillplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -134,7 +141,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -164,12 +170,13 @@ sources:
 | --- | --- |
 | Opened | 1927-04-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Grove Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +213,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Friedman |
 | director (staging) | Charles Friedman |
 
 ## Design
@@ -212,6 +224,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Lenox Hill Players |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -226,6 +239,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Githa Sowerby |
 | playwright | Githa Sowerby |
 
 ## Box Office
@@ -246,7 +260,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

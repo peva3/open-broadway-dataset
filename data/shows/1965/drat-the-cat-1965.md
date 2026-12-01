@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-09-30"
   opening: "1965-10-10"
   closing: "1965-10-23"
 counts:
@@ -269,6 +269,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Roger \"Bulldog\" Purefoy; Judge; Patrolman"
+      performer: "David Gold"
+      person_id: "pbp-davidgold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Patrolman; Prosecutor"
+      performer: "Leo Bloom"
+      person_id: "66039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minister; Patrolman"
+      performer: "Al Lanti"
+      person_id: "1623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman; Van Guilder's Butler"
+      performer: "Harry Naughton"
+      person_id: "44266"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -289,10 +317,42 @@ people:
       role: "composer"
       name: "Milton Schafer"
       person_id: "80134"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert Grossman"
+      person_id: "46616"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Clare Grundman"
+      person_id: "18568"
+    - department: "music"
+      role: "Dance music"
+      name: "Genevieve Pitot"
+      person_id: "38123"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Herbert Grossman"
+      person_id: "46616"
     - department: "direction"
       role: "director/choreographer"
       name: "Joe Layton"
       person_id: "56380"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Choreographic associate"
+      name: "James Moore"
+      person_id: "51931"
     - department: "design"
       role: "lighting designer"
       name: "David Hays"
@@ -305,8 +365,30 @@ people:
       role: "hair designer"
       name: "Joe Tubens"
       person_id: "56528"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Hair Design"
+      name: "Joe Tubens"
+      person_id: "56528"
   producers:
     - role: "producer"
+      name: "Norman Rosemont"
+      person_id: "85485"
+    - role: "Producer"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - role: "Producer"
       name: "Norman Rosemont"
       person_id: "85485"
   crew:
@@ -319,6 +401,15 @@ people:
     - role: "stage manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Production Stage Manager"
+      name: "George Thorn"
+      person_id: "39476"
+    - role: "Stage Manager"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Assistant Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
   orchestra: []
   replacements: []
 box_office:
@@ -368,7 +459,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -405,7 +496,8 @@ Drat! The Cat! is a 1965 musical comedy that follows a gilded age police officer
 | Field | Value |
 | --- | --- |
 | Opened | 1965-10-10 |
-| Previewed from | — |
+| Previewed from | 1965-09-30 |
+| Previews | unknown |
 | Closed | 1965-10-23 |
 | Performances | 8 |
 | Intermissions | 1 |
@@ -423,6 +515,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alice Van Guilder | Lesley Ann Warren |
 | Bob Purefoy | Elliott Gould |
+| Doctor; Patrolman; Prosecutor | Leo Bloom |
 | Emma | Sandy Ellen |
 | Ensemble | Beth Howland |
 | Ensemble | Carmen Morales |
@@ -442,6 +535,7 @@ No pre-Broadway engagement recorded.
 | Mayor | Alfred Spindleman |
 | Mayor's Wife | Marian Haraldson |
 | Minister | Al Lanti |
+| Minister; Patrolman | Al Lanti |
 | Patrolman | William Lutz |
 | Patrolman | Bill Starr |
 | Patrolman | Dan Siretta |
@@ -453,7 +547,9 @@ No pre-Broadway engagement recorded.
 | Patrolman | Barney Johnston |
 | Patrolman | Ralph Farnworth |
 | Patrolman | Ron Paré |
+| Patrolman; Van Guilder's Butler | Harry Naughton |
 | Pincer | Charles Durning |
+| Roger "Bulldog" Purefoy; Judge; Patrolman | David Gold |
 | Van Guilder's Butler | Harry Naughton |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -462,10 +558,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance music | Genevieve Pitot |
+| Music Orchestrations | Clare Grundman, Hershy Kay |
+| Musical Director | Herbert Grossman |
+| Vocal Arrangements | Herbert Grossman |
 | composer | Milton Schafer |
 | dance music | Genevieve Pitot |
 | musical director | Herbert Grossman |
@@ -475,12 +579,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Joe Layton |
+| Choreographic associate | James Moore |
+| Director | Joe Layton |
 | director/choreographer | Joe Layton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Fred Voelpel |
+| Hair Design | Joe Tubens |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Fred Voelpel |
 | hair designer | Joe Tubens |
 | lighting designer | David Hays |
@@ -489,6 +600,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Barry Kobrin, Mike Merrick, Ruth Cage |
+| Producer | Jerry Adler, Norman Rosemont |
 | press representative | Mike Merrick |
 | producer | Norman Rosemont |
 
@@ -496,6 +609,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert L Borod |
+| Production Stage Manager | George Thorn |
+| Stage Manager | Tom Porter |
 | assistant stage manager | Robert Borod |
 | production stage manager | George Thorn |
 | stage manager | Tom Porter |
@@ -508,6 +624,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Ira Levin |
+| Lyrics | Ira Levin |
+| Music | Milton Schafer |
 | bookwriter | Ira Levin |
 
 ## Box Office
@@ -534,7 +653,7 @@ The spoof of late-Victorian melodrama has at its core Alice Van Guilder, who wan
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

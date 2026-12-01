@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-09-14"
   opening: "1980-10-02"
   closing: "1980-11-23"
 counts:
-  previews: null
+  previews: 20
   performances: 61
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1980-10-02"
       end: "1980-11-23"
@@ -163,12 +163,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dionysus"
+      performer: "Christopher Rich"
+      person_id: "pbp-christopherrich"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Agave"
+      performer: "Karen Ludwig"
+      person_id: "61808"
+      covers: null
+      start: null
+      end: null
+    - character: "Pentheus"
+      performer: "Peter Efthymiou"
+      person_id: "89125"
+      covers: null
+      start: null
+      end: null
+    - character: "Cadmus; Herdsman; Tiresias"
+      performer: "Alfred Karl"
+      person_id: "2987"
+      covers: null
+      start: null
+      end: null
+    - character: "Dionysus; Guard; Messenger"
+      performer: "Gary Tacon"
+      person_id: "37776"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Theodore Antoniou"
+      person_id: "104111"
+    - department: "music"
+      role: "Incidental Music"
       name: "Theodore Antoniou"
       person_id: "104111"
     - department: "direction"
@@ -179,6 +214,22 @@ people:
       role: "director"
       name: "Michael Cacoyannis"
       person_id: "78515"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Cacoyannis"
+      person_id: "78515"
+    - department: "direction"
+      role: "Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "John Conklin"
@@ -187,12 +238,30 @@ people:
       role: "lighting designer"
       name: "Pat Collins"
       person_id: "86779"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
   orchestra: []
@@ -226,11 +295,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -253,7 +319,7 @@ sources:
 
 # The Bacchae
 
-*Original play · opened 02 October 1980 at the Circle in the Square (Broadway), New York*
+*Original play · opened 02 October 1980 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -266,12 +332,13 @@ Eventually, Dionysus drives Pentheus insane, luring him to the mountains. The pl
 | Field | Value |
 | --- | --- |
 | Opened | 1980-10-02 |
-| Previewed from | — |
+| Previewed from | 1980-09-14 |
+| Previews | 20 |
 | Closed | 1980-11-23 |
 | Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -294,6 +361,7 @@ No pre-Broadway engagement recorded.
 | Chorus of Bacchae | Michele Denise Woods |
 | Chorus of Bacchae | Sheila Dabney |
 | Dionysus | Christopher Richard |
+| Dionysus | Christopher Rich |
 | Guard | Alfred Karl |
 | Guard | Gary Tacon |
 | Guard | Peter Efthymiou |
@@ -306,18 +374,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agave | Karen Ludwig | Understudy/Swing |
+| Cadmus; Herdsman; Tiresias | Alfred Karl | Understudy/Swing |
+| Dionysus; Guard; Messenger | Gary Tacon | Understudy/Swing |
+| Pentheus | Peter Efthymiou | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Theodore Antoniou |
 | composer (incidental music) | Theodore Antoniou |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Michael Cacoyannis |
+| Managing Director | Paul Libin |
+| Public Relations Director | Merle Debuskey |
 | circle in the square public relations director | Merle Debuskey |
 | director | Michael Cacoyannis |
 
@@ -325,6 +407,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Conklin |
+| Lighting Design | Pat Collins |
+| Scenic Design | John Conklin |
 | costume designer | John Conklin |
 | lighting designer | Pat Collins |
 
@@ -332,6 +417,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
 | casting | Lynn Kressel |
 | circle in the square press representative | David Roggensack |
 | company manager | William Conn |
@@ -341,6 +430,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
 | production stage manager | Randall Brooks |
 
 ## Orchestra
@@ -351,6 +441,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Michael Cacoyannis |
+| Writer | Euripides |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -380,15 +472,13 @@ After the messenger has relayed this news, Agave arrives, carrying her son's blo
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

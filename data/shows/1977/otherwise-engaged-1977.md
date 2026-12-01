@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-01-31"
   opening: "1977-02-02"
   closing: "1977-10-30"
 counts:
-  previews: null
+  previews: 2
   performances: 309
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Dick Cavett"
+      person_id: "23448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steven Sutherland"
+      person_id: "101719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beth"
+      performer: "Caroline Lagerfelt"
+      person_id: "14927"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jeff; Stephen"
+      performer: "Michael Connolly"
+      person_id: "78546"
+      covers: null
+      start: null
+      end: null
+    - character: "Davina"
+      performer: "Laura Copland"
+      person_id: "64880"
+      covers: null
+      start: null
+      end: null
+    - character: "Dave"
+      performer: "Jeff Rubin"
+      person_id: "54220"
+      covers: null
+      start: null
+      end: null
+    - character: "Simon; Wood"
+      performer: "Steven Sutherland"
+      person_id: "101719"
+      covers: null
+      start: null
+      end: null
+    - character: "Beth"
+      performer: "Catherine Wolf"
+      person_id: "15486"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "direction"
+      role: "Director"
       name: "Harold Pinter"
       person_id: "43398"
     - department: "design"
@@ -130,15 +185,45 @@ people:
       role: "costume designer"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eileen Diss"
+      person_id: "28741"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Set Supervision and Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
   producers:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Frank Milton"
+      person_id: "35778"
+    - role: "Producer"
+      name: "Michael Codron"
+      person_id: "78543"
+    - role: "Original Producer in London"
+      name: "Michael Codron"
+      person_id: "78543"
   crew:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
     - role: "assistant stage manager"
+      name: "Jeff Rubin"
+      person_id: "54220"
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Assistant Stage Manager"
       name: "Jeff Rubin"
       person_id: "54220"
   orchestra: []
@@ -202,11 +287,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -242,7 +324,8 @@ Otherwise Engaged is a bleakly comic play by English playwright Simon Gray. The 
 | Field | Value |
 | --- | --- |
 | Opened | 1977-02-02 |
-| Previewed from | — |
+| Previewed from | 1977-01-31 |
+| Previews | 2 |
 | Closed | 1977-10-30 |
 | Performances | 309 |
 | Intermissions | 0 |
@@ -258,6 +341,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Beth | Caroline Lagerfelt |
 | Beth | Carolyn Lagerfelt |
 | Beth | Catherine Wolf |
 | Dave | Jeff Rubin |
@@ -269,13 +353,25 @@ No pre-Broadway engagement recorded.
 | Simon | Steven Sutherland |
 | Simon | Tom Courtenay |
 | Stephen | John Horton |
+| Unnamed role | Steven Sutherland |
+| Unnamed role | Dick Cavett |
 | Wood | Michael Lombard |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beth | Catherine Wolf | Understudy/Swing |
+| Dave | Jeff Rubin | Understudy/Swing |
+| Davina | Laura Copland | Understudy/Swing |
+| Jeff; Stephen | Michael Connolly | Understudy/Swing |
+| Simon; Wood | Steven Sutherland | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -285,12 +381,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Pinter |
 | director | Harold Pinter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Scenic Design | Eileen Diss |
+| Set Supervision and Lighting Design | Neil Peter Jampolis |
 | costume designer | Jane Greenwood |
 | scenic designer | Eileen Diss |
 
@@ -298,6 +398,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Company Manager | James Mennen, Susan Gustafson |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| Original Producer in London | Michael Codron |
+| Press Associate | Warren Knowlton |
+| Press Representative | Marilynn LeVine, Michael Alpert |
+| Producer | Frank Milton, James M Nederlander, Michael Codron |
 | advertising | Mike Mones |
 | company manager | Susan Gustafson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -309,6 +416,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jeff Rubin |
+| Production Stage Manager | Ben Janney |
 | assistant stage manager | Jeff Rubin |
 | production stage manager | Ben Janney |
 
@@ -320,6 +429,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Management Assistant | Veronica Claypool |
+| Writer | Simon Gray |
 | assistant to miss greenwood | David Charles |
 | assistant to mr. jampolis | Carole Lee Carroll |
 | management assistant | Veronica Claypool |
@@ -354,14 +465,12 @@ Initially, Hench seems witty, warm and charming. For much of the play, he appear
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

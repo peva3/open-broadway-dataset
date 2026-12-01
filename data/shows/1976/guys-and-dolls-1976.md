@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-07-11"
   opening: "1976-07-21"
   closing: "1977-02-13"
 counts:
-  previews: null
+  previews: 12
   performances: 239
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1976-07-21"
       end: "1977-02-13"
@@ -240,7 +240,171 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sarah Brown"
+      performer: "Ernestine Jackson"
+      person_id: "31617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Brannigan"
+      performer: "Clark Morgan"
+      person_id: "18724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arvide Abernathy"
+      performer: "Emett \"Babe\" Wallace"
+      person_id: "pbp-emettbabewallace"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guy; Joey Biltmore; Waiter"
+      performer: "Derrick Bell"
+      person_id: "23154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guy"
+      performer: "Toney Brealond"
+      person_id: "105783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angie the Ox; Guy"
+      performer: "Jymie Charles"
+      person_id: "61635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calvin; Guy"
+      performer: "Bardell Conner"
+      person_id: "8443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doll; Mimi"
+      performer: "Prudence Darby"
+      person_id: "90460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doll"
+      performer: "Jacquelyn DuBois"
+      person_id: "50996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doll"
+      performer: "Helen Gelzer"
+      person_id: "45207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guy"
+      performer: "Nathan Jennings Jr."
+      person_id: "83926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doll"
+      performer: "Julia Lema"
+      person_id: "60984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guy; Rusty Charlie"
+      performer: "Sterling McQueen"
+      person_id: "101456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunk; Guy; Hot Box MC"
+      performer: "Andy Torres"
+      person_id: "4911"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Drunk"
+      performer: "Derrick Bell"
+      person_id: "23154"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Jule"
+      performer: "Toney Brealond"
+      person_id: "105783"
+      covers: null
+      start: null
+      end: null
+    - character: "Nathan Detroit; Nicely-Nicely Johnson"
+      performer: "Jymie Charles"
+      person_id: "61635"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah Brown"
+      performer: "Irene Datcher"
+      person_id: "48424"
+      covers: null
+      start: null
+      end: null
+    - character: "General Matilda B. Cartwright; Miss Adelaide"
+      performer: "Helen Gelzer"
+      person_id: "45207"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky Masterson"
+      performer: "Nathan Jennings Jr."
+      person_id: "83926"
+      covers: null
+      start: null
+      end: null
+    - character: "Agatha; Mimi"
+      performer: "Julia Lema"
+      person_id: "60984"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry the Horse; Rusty Charlie"
+      performer: "Bill Mackey"
+      person_id: "11197"
+      covers: null
+      start: null
+      end: null
+    - character: "Arvide Abernathy"
+      performer: "John Russell"
+      person_id: "58467"
+      covers: null
+      start: null
+      end: null
+    - character: "Benny Southstreet"
+      performer: "Andy Torres"
+      person_id: "4911"
+      covers: null
+      start: null
+      end: null
+    - character: "Rusty Charlie"
+      performer: "Eddie Wright Jr."
+      person_id: "26837"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -260,8 +424,36 @@ people:
       role: "assistant conductor"
       name: "Lea Richardson"
       person_id: "65477"
+    - department: "music"
+      role: "Musical Director"
+      name: "Howard A Roberts"
+      person_id: "47344"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Lea Richardson"
+      person_id: "65477"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Danny Holgate"
+      person_id: "21177"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Horace Ott"
+      person_id: "47298"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Howard A Roberts"
+      person_id: "47344"
     - department: "direction"
       role: "director"
+      name: "Billy Wilson"
+      person_id: "11637"
+    - department: "direction"
+      role: "Director"
+      name: "Billy Wilson"
+      person_id: "11637"
+    - department: "direction"
+      role: "Choreographer"
       name: "Billy Wilson"
       person_id: "11637"
     - department: "design"
@@ -280,6 +472,26 @@ people:
       role: "scenic designer"
       name: "Tom H John"
       person_id: "105423"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom H John"
+      person_id: "105423"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bernard Johnson"
+      person_id: "9623"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sander Hacker"
+      person_id: "98445"
+    - department: "design"
+      role: "Hair Design"
+      name: "Irvin Dett"
+      person_id: "48703"
   producers:
     - role: "associate producer"
       name: "Carmen F Zollo"
@@ -293,6 +505,15 @@ people:
     - role: "producer (in association with)"
       name: "Victor Potamkin"
       person_id: "107219"
+    - role: "Producer"
+      name: "Moe Septee"
+      person_id: "81460"
+    - role: "Associate Producer"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "Associate Producer"
+      name: "Carmen F Zollo"
+      person_id: "14615"
   crew:
     - role: "assistant stage manager"
       name: "Bonnie Sue Schloss"
@@ -303,6 +524,15 @@ people:
     - role: "production stage manager"
       name: "R Derek Swire"
       person_id: "90648"
+    - role: "Production Stage Manager"
+      name: "R Derek Swire"
+      person_id: "90648"
+    - role: "Stage Manager"
+      name: "Clinton Jackson"
+      person_id: "19164"
+    - role: "Assistant Stage Manager"
+      name: "Bonnie Sue Schloss"
+      person_id: "12450"
   orchestra: []
   replacements: []
 box_office:
@@ -379,11 +609,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -408,7 +635,7 @@ sources:
 
 # Guys and Dolls
 
-*Revival musical · opened 21 July 1976 at the Broadway Theatre (Broadway), New York*
+*Revival musical · opened 21 July 1976 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -422,12 +649,13 @@ inducted into the Grammy Hall of Fame.
 | Field | Value |
 | --- | --- |
 | Opened | 1976-07-21 |
-| Previewed from | — |
+| Previewed from | 1976-07-11 |
+| Previews | 12 |
 | Closed | 1977-02-13 |
 | Performances | 239 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -440,23 +668,37 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Agatha | Irene Datcher |
 | Angie the Ox | Jymie Charles |
+| Angie the Ox; Guy | Jymie Charles |
 | Arvide Abernathy | "Babe" Emett Wallace |
+| Arvide Abernathy | Emett "Babe" Wallace |
 | Benny Southstreet | Christophe Pierre |
 | Big Jule | Walter White |
+| Calvin; Guy | Bardell Conner |
+| Doll | Helen Gelzer |
 | Doll | Jacqueline Smith Lee |
+| Doll | Jacquelyn DuBois |
 | Doll | Anna Maria Fowlkes |
+| Doll | Julia Lema |
 | Doll | Prudence Darby |
+| Doll; Mimi | Prudence Darby |
+| Drunk; Guy; Hot Box MC | Andy Torres |
 | General Matilda B. Cartwright | Edye Byrde |
 | Guy | Sterling McQueen |
+| Guy | Toney Brealond |
 | Guy | Bill Mackey |
 | Guy | Eddie Wright Jr. |
+| Guy | Nathan Jennings Jr. |
+| Guy; Joey Biltmore; Waiter | Derrick Bell |
+| Guy; Rusty Charlie | Sterling McQueen |
 | Harry the Horse | John Russell |
 | Hot Box MC | Andy Torres |
 | Lieut. Brannigan | Clark Morgan |
+| Lt. Brannigan | Clark Morgan |
 | Martha | Marion Moore |
 | Miss Adelaide | Norma Donaldson |
 | Nathan Detroit | Robert Guillaume |
 | Nicely-Nicely Johnson | Ken Page |
+| Sarah Brown | Ernestine Jackson |
 | Sister Sarah Brown | Ernestine Jackson |
 | Sky Masterson | James Randolph |
 | Swing Dancer | Freda T Vanterpool |
@@ -473,12 +715,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agatha; Mimi | Julia Lema | Understudy/Swing |
+| Arvide Abernathy | John Russell | Understudy/Swing |
+| Benny Southstreet | Andy Torres | Understudy/Swing |
+| Big Jule | Toney Brealond | Understudy/Swing |
+| Drunk | Derrick Bell | Understudy/Swing |
+| General Matilda B. Cartwright; Miss Adelaide | Helen Gelzer | Understudy/Swing |
+| Harry the Horse; Rusty Charlie | Bill Mackey | Understudy/Swing |
+| Nathan Detroit; Nicely-Nicely Johnson | Jymie Charles | Understudy/Swing |
+| Rusty Charlie | Eddie Wright Jr. | Understudy/Swing |
+| Sarah Brown | Irene Datcher | Understudy/Swing |
+| Sky Masterson | Nathan Jennings Jr. | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Lea Richardson |
+| Choral Arrangements | Howard A Roberts |
+| Music Orchestrations | Danny Holgate, Horace Ott |
+| Musical Director | Howard A Roberts |
 | assistant conductor | Lea Richardson |
 | composer | Frank Loesser |
 | conductor | Howard Roberts |
@@ -488,12 +750,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Billy Wilson |
+| Director | Billy Wilson |
 | director | Billy Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bernard Johnson |
+| Hair Design | Irvin Dett |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Tom H John |
+| Sound Design | Sander Hacker |
 | hair designer | Irvin Dett |
 | lighting designer | Thomas Skelton |
 | scenic designer | Tom H John |
@@ -503,6 +772,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, Stuart Roeder, The Blaine Thompson Agency |
+| Associate Producer | Ashton Springer, Carmen F Zollo |
+| Casting | Mikki Powell |
+| Company Manager | Donald Tirabassi |
+| General Manager | Laurel Ann Wilson |
+| General Press Representative | Max Eisen |
+| Press Assistant | Judy Jacksina |
+| Press Representative | Barbara Glenn |
+| Producer | Moe Septee |
 | advertising | Matthew Serino |
 | associate producer | Carmen F Zollo |
 | casting | Mikki Powell |
@@ -518,6 +796,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bonnie Sue Schloss |
+| Production Stage Manager | R Derek Swire |
+| Stage Manager | Clinton Jackson |
 | assistant stage manager | Bonnie Sue Schloss |
 | production stage manager | R Derek Swire |
 | stage manager | Clinton Jackson |
@@ -530,6 +811,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Story and Characters | Damon Runyon |
+| Book | Abe Burrows, Jo Swerling |
+| Conducted | Howard A Roberts |
+| Dance Captain | Andy Torres |
+| Entire Production Under the Supervision | Abe Burrows |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
+| Music Arrangements | Danny Holgate, Horace Ott |
+| Produced In Association with | Beresford Productions, Ltd., Frank Enterprises, Victor Potamkin |
+| Promotion Consultant | Norman Kean |
 | assistant to mr. wilson | Charles Augins |
 | bookwriter | Jo Swerling |
 | dance captain | Andy Torres |
@@ -569,14 +860,12 @@ Back in the Mission, Sarah admits to Arvide and Martha that she does love Sky, b
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

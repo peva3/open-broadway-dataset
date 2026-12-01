@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-08-14"
-  closing: null
+  closing: "1933-08-19"
 counts:
   previews: null
   performances: 8
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1933-08-14"
-      end: null
+      end: "1933-08-19"
       note: null
   pre_broadway:
     flagged: false
@@ -311,6 +311,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; First Citizen"
+      performer: "Harrison Fuller"
+      person_id: "43679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Yeoman"
+      performer: "Frederick Grieve"
+      person_id: "36927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charlotte LaRose"
+      person_id: "17334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kate"
+      performer: "Frances Moore"
+      person_id: "34760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Headsman"
+      performer: "Norman Van Emburgh"
+      person_id: "85514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Meryll"
+      performer: "Herbert Waterous"
+      person_id: "82734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; First Yeoman"
+      performer: "Hobson Young"
+      person_id: "47107"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -323,6 +372,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -359,7 +411,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -381,7 +432,7 @@ sources:
 
 # The Yeomen of the Guard
 
-*Revival musical · opened 14 August 1933 at the Majestic Theatre (Broadway), New York*
+*Revival musical · opened 14 August 1933 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -389,12 +440,13 @@ sources:
 | --- | --- |
 | Opened | 1933-08-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-08-19 |
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -412,6 +464,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Vera Muller |
 | Ensemble | Celia Schiffrin |
 | Ensemble | Charlotte La Rose |
+| Ensemble | Charlotte LaRose |
 | Ensemble | Donald Walters |
 | Ensemble | Eleanor Manning |
 | Ensemble | Frances Baviello |
@@ -434,6 +487,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Basil Prock |
 | Ensemble | Rudolph Glaisek |
 | Ensemble | Bert Melrose |
+| Ensemble; First Citizen | Harrison Fuller |
+| Ensemble; First Yeoman | Hobson Young |
+| Ensemble; Kate | Frances Moore |
+| Ensemble; Second Yeoman | Frederick Grieve |
+| Ensemble; The Headsman | Norman Van Emburgh |
 | First Citizen | Harrison Fuller |
 | First Yeoman | Hobson Young |
 | Jack Point | Frank Moulan |
@@ -441,6 +499,7 @@ No pre-Broadway engagement recorded.
 | Leonard Meryll | Allen Waterous |
 | Phoebe Meryll | Laura Ferguson |
 | Second Yeoman | Frederick Grieve |
+| Sergeant Meryll | Herbert Waterous |
 | Sergeant Meryll | Herbert Waterous |
 | Sir Richard Cholmondeley | Frederick Persson |
 | Wilfred Shadbolt | William Danforth |
@@ -450,6 +509,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -469,6 +532,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Civic Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -483,6 +547,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -504,7 +571,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

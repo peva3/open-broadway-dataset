@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-09-17"
   opening: "1976-09-23"
   closing: "1976-10-29"
 counts:
-  previews: null
+  previews: 2
   performances: 20
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Clarence Sickenger; Floyd Kinkaid; Major Leroy W. Ketchum"
+      performer: "Donald Buka"
+      person_id: "24186"
+      covers: null
+      start: null
+      end: null
+    - character: "Claudine Hampton; Maureen Kinkaid"
+      performer: "Patricia Fay"
+      person_id: "86976"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike Tremaine"
+      performer: "Baxter Harris"
+      person_id: "8697"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel J. C. Kinkaid"
+      performer: "William LeMassena"
+      person_id: "111054"
+      covers: null
+      start: null
+      end: null
+    - character: "Cadet Whopper Turnbull"
+      performer: "Stephen Nasuta"
+      person_id: "101355"
+      covers: null
+      start: null
+      end: null
+    - character: "Martha Ann Sickenger"
+      performer: "Beverly Shatto"
+      person_id: "10961"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -138,6 +174,14 @@ people:
       person_id: "1926"
     - department: "direction"
       role: "assistant director"
+      name: "Joan Thorne"
+      person_id: "56039"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Joan Thorne"
       person_id: "56039"
     - department: "design"
@@ -152,6 +196,22 @@ people:
       role: "hair designer"
       name: "Steve Atha"
       person_id: "101472"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Hair Design"
+      name: "Steve Atha"
+      person_id: "101472"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -162,6 +222,15 @@ people:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Original Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "stage manager"
       name: "Stephen Nasuta"
@@ -169,6 +238,15 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "Stage Manager"
+      name: "Stephen Nasuta"
+      person_id: "101355"
   orchestra: []
   replacements: []
 box_office:
@@ -200,12 +278,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -231,7 +306,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1976-09-23 |
-| Previewed from | — |
+| Previewed from | 1976-09-17 |
+| Previews | 2 |
 | Closed | 1976-10-29 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -266,7 +342,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cadet Whopper Turnbull | Stephen Nasuta | Understudy/Swing |
+| Clarence Sickenger; Floyd Kinkaid; Major Leroy W. Ketchum | Donald Buka | Understudy/Swing |
+| Claudine Hampton; Maureen Kinkaid | Patricia Fay | Understudy/Swing |
+| Colonel J. C. Kinkaid | William LeMassena | Understudy/Swing |
+| Martha Ann Sickenger | Beverly Shatto | Understudy/Swing |
+| Mike Tremaine | Baxter Harris | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -276,6 +363,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Joan Thorne |
+| Director | Alan Schneider |
 | assistant director | Joan Thorne |
 | director | Alan Schneider |
 
@@ -283,6 +372,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Hair Design | Steve Atha |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | hair designer | Steve Atha |
 | lighting designer | Ben Edwards |
@@ -291,6 +384,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Norman Weiner |
+| Company Manager | James Walsh |
+| General Manager | Oscar E Olesen |
+| General Press Representative | Seymour Krawitz |
+| Original Producer | The John F. Kennedy Center for the Performing Arts |
+| Press Representative | Louise Weiner Ment, Patricia Krawitz, William Schelble |
+| Producer | Robert Whitehead, Roger L Stevens |
 | advertising | Norman Weiner |
 | assistant to the producer | Doris Blum |
 | company manager | James Walsh |
@@ -304,6 +404,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Charles Kindl, Stephen Nasuta |
 | production stage manager | William Dodds |
 | stage manager | Stephen Nasuta |
 
@@ -315,6 +417,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Speech Consultant | Robert Williams |
+| Writer | Preston Jones |
 | assistant to mr. stevens | Jean Bankier |
 | playwright | Preston Jones |
 | speech consultant | Robert Williams |
@@ -337,8 +441,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -346,7 +448,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

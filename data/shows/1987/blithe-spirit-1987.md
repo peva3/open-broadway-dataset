@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-03-10"
   opening: "1987-03-31"
   closing: "1987-06-28"
 counts:
-  previews: null
+  previews: 24
   performances: 104
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Conolly"
+      person_id: "86953"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Charles; Doctor Bradman"
+      performer: "Lewis Arlt"
+      person_id: "66989"
+      covers: null
+      start: null
+      end: null
+    - character: "Elvira; Ruth"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith; Mrs. Bradman"
+      performer: "Le Clanché du Rand"
+      person_id: "pbp-leclanchedurand"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -110,6 +142,10 @@ people:
       person_id: "75467"
     - department: "direction"
       role: "director"
+      name: "Brian Murray"
+      person_id: "12918"
+    - department: "direction"
+      role: "Director"
       name: "Brian Murray"
       person_id: "12918"
     - department: "design"
@@ -132,6 +168,30 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Finlay James"
+      person_id: "33768"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Douglas Urbanski"
@@ -139,10 +199,25 @@ people:
     - role: "producer (in association with)"
       name: "Duncan C Weldon"
       person_id: "25925"
+    - role: "Producer"
+      name: "Karl Allison"
+      person_id: "pbp-karlallison"
+    - role: "Producer"
+      name: "Douglas Urbanski"
+      person_id: "25757"
+    - role: "Producer"
+      name: "Sandra Moss"
+      person_id: "98502"
   crew:
     - role: "production stage manager"
       name: "Murray Gitlin"
       person_id: "83035"
+    - role: "Production Stage Manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+    - role: "Production Stage Manager"
+      name: "TL Boston"
+      person_id: "102893"
   orchestra: []
   replacements: []
 box_office:
@@ -189,11 +264,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -230,7 +302,8 @@ The play was first seen in the West End in 1941 and ran for 1,997 performances, 
 | Field | Value |
 | --- | --- |
 | Opened | 1987-03-31 |
-| Previewed from | — |
+| Previewed from | 1987-03-10 |
+| Previews | 24 |
 | Closed | 1987-06-28 |
 | Performances | 104 |
 | Intermissions | 0 |
@@ -256,12 +329,22 @@ No pre-Broadway engagement recorded.
 | Madame Arcati | Geraldine Page |
 | Mrs. Bradman | Patricia Conolly |
 | Ruth | Judith Ivey |
+| Unnamed role | Jennifer Harmon |
+| Unnamed role | Patricia Conolly |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles; Doctor Bradman | Lewis Arlt | Understudy/Swing |
+| Edith; Mrs. Bradman | Le Clanché du Rand | Understudy/Swing |
+| Elvira; Ruth | Jennifer Harmon | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -273,12 +356,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Brian Murray |
 | director | Brian Murray |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Paul Huntley |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Finlay James |
+| Sound Design | Jan Nebozenko |
+| Wig Design | Paul Huntley |
 | costume designer | Theoni V Aldredge |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Richard Nelson |
@@ -289,6 +379,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Hughes / Moss Casting |
+| General Manager | Kingwill &amp; Goossen, Inc. |
+| Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |
+| Producer | Douglas Urbanski, Karl Allison, Sandra Moss |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -300,6 +395,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Murray Gitlin, TL Boston |
 | production stage manager | Murray Gitlin |
 
 ## Orchestra
@@ -310,6 +406,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Marvin Hamlisch |
+| Photographer | Martha Swope |
+| Produced in association with | Duncan C Weldon, Jerome Minskoff |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -340,14 +440,12 @@ Ruth's ghost immediately comes back for revenge on Elvira, and though Charles ca
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

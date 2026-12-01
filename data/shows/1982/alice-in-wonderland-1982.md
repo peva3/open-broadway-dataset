@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-12-08"
   opening: "1982-12-23"
   closing: "1983-01-09"
 counts:
-  previews: null
+  previews: 18
   performances: 21
   intermissions: 1
 runtime_minutes: null
@@ -233,7 +233,249 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Eaglet; Two of Hearts"
+      performer: "Rebecca Armen"
+      person_id: "91852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Five of Spades; Tweedledum"
+      performer: "Robert Ott Boyle"
+      person_id: "94625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Front of Horse; March Hare"
+      performer: "Josh Clark"
+      person_id: "60295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "White Knight; White Rabbit"
+      performer: "Curt Dawson"
+      person_id: "20106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caterpillar; Sheep; Ten of Hearts"
+      performer: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gryphon; Old Frog"
+      performer: "Edward Hibbert"
+      person_id: "27970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eight of Hearts; Singer"
+      performer: "Nancy Killmer"
+      person_id: "83515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "White Queen"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dormouse; Duck; Train Guard"
+      performer: "Nicholas Martin"
+      person_id: "84592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seven of Spades; Voice of Leg of Mutton"
+      performer: "Steve Massa"
+      person_id: "101551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Four of Hearts; Small White Rabbit"
+      performer: "Mary Stuart Masterson"
+      person_id: "76279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lory; Seven of Hearts"
+      performer: "John Miglietta"
+      person_id: "58162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Back of Horse; Seven of Clubs"
+      performer: "Cliff Rakerd"
+      person_id: "19044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mouse; Three of Hearts; Tweedledee"
+      performer: "John Remme"
+      person_id: "58426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Five of Hearts; Frog Footman; Goat"
+      performer: "Claude Albert Saucier"
+      person_id: "18813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ace of Hearts; Fish Footman; Man in White Paper; Voice of Cheshire Cat"
+      performer: "Geddeth Smith"
+      person_id: "37868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cook; Nine of Hearts"
+      performer: "Richard Sterne"
+      person_id: "93169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dodo; Mock Turtle"
+      performer: "James Valentine"
+      person_id: "52240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "White Queen [Alternate]"
+      performer: "Joan White"
+      person_id: "56062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King of Hearts; Voice of Humpty Dumpty"
+      performer: "Richard Woods"
+      person_id: "93271"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Red Queen"
+      performer: "Rebecca Armen"
+      person_id: "91852"
+      covers: null
+      start: null
+      end: null
+    - character: "Mad Hatter"
+      performer: "Robert Ott Boyle"
+      person_id: "94625"
+      covers: null
+      start: null
+      end: null
+    - character: "Mouse; Three of Hearts; Tweedledee"
+      performer: "MacIntyre Dixon"
+      person_id: "71171"
+      covers: null
+      start: null
+      end: null
+    - character: "Back of Horse; Five of Spades; Seven of Clubs; Tweedledum; Two of Spades"
+      performer: "Skip Harris"
+      person_id: "100382"
+      covers: null
+      start: null
+      end: null
+    - character: "Cook; Eaglet; Nine of Hearts; Two of Hearts"
+      performer: "Nancy Killmer"
+      person_id: "83515"
+      covers: null
+      start: null
+      end: null
+    - character: "King of Hearts; Voice of Humpty Dumpty"
+      performer: "Nicholas Martin"
+      person_id: "84592"
+      covers: null
+      start: null
+      end: null
+    - character: "Dormouse; Duck; Train Guard"
+      performer: "Steve Massa"
+      person_id: "101551"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice"
+      performer: "Mary Stuart Masterson"
+      person_id: "76279"
+      covers: null
+      start: null
+      end: null
+    - character: "Five of Hearts; Frog Footman; Goat; Knave of Hearts"
+      performer: "John Miglietta"
+      person_id: "58162"
+      covers: null
+      start: null
+      end: null
+    - character: "Four of Hearts; Small White Rabbit"
+      performer: "Marti Morris"
+      person_id: "75195"
+      covers: null
+      start: null
+      end: null
+    - character: "Ace of Hearts; Fish Footman; Front of Horse; Man in White Paper; March Hare; Queen of Hearts; Voice of Cheshire Cat"
+      performer: "Cliff Rakerd"
+      person_id: "19044"
+      covers: null
+      start: null
+      end: null
+    - character: "Voice of Leg of Mutton"
+      performer: "John Remme"
+      person_id: "58426"
+      covers: null
+      start: null
+      end: null
+    - character: "Duchess"
+      performer: "Claude Albert Saucier"
+      person_id: "18813"
+      covers: null
+      start: null
+      end: null
+    - character: "Five of Spades; Tweedledum"
+      performer: "John Seidman"
+      person_id: "58529"
+      covers: null
+      start: null
+      end: null
+    - character: "Caterpillar; Sheep; Ten of Hearts"
+      performer: "Geddeth Smith"
+      person_id: "37868"
+      covers: null
+      start: null
+      end: null
+    - character: "Dodo; King of Hearts; Lory; Mock Turtle; Seven of Hearts; Voice of Humpty Dumpty"
+      performer: "Richard Sterne"
+      person_id: "93169"
+      covers: null
+      start: null
+      end: null
+    - character: "White Queen"
+      performer: "Joan White"
+      person_id: "56062"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -257,6 +499,22 @@ people:
       role: "composer (incidental music)"
       name: "Richard Addinsell"
       person_id: "92459"
+    - department: "music"
+      role: "Conductor"
+      name: "Les Scott"
+      person_id: "66611"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "James Stenborg"
+      person_id: "52177"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Richard Addinsell"
+      person_id: "92459"
     - department: "direction"
       role: "director"
       name: "Eva Le Gallienne"
@@ -269,6 +527,18 @@ people:
       role: "assistant to the director"
       name: "Peter Arnott"
       person_id: "89001"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
+    - department: "direction"
+      role: "Co-Director"
+      name: "John Strasberg"
+      person_id: "58617"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Bambi Linn"
+      person_id: "8095"
     - department: "design"
       role: "logo designer"
       name: "Bob Gill"
@@ -301,6 +571,26 @@ people:
       role: "puppet designer"
       name: "The Puppet People"
       person_id: "103887"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Fred Patton"
+      person_id: "36587"
   producers:
     - role: "producer"
       name: "Anthony D Marshall"
@@ -308,6 +598,12 @@ people:
     - role: "producer (in association with)"
       name: "WNET 13"
       person_id: "108747"
+    - role: "Producer"
+      name: "Sabra Jones"
+      person_id: "pbp-sabrajones"
+    - role: "Producer"
+      name: "Anthony D Marshall"
+      person_id: "6155"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -316,6 +612,15 @@ people:
       name: "Ruth E Rinklin"
       person_id: "97133"
     - role: "assistant stage manager"
+      name: "Skip Harris"
+      person_id: "100382"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
+    - role: "Assistant Stage Manager"
       name: "Skip Harris"
       person_id: "100382"
   orchestra: []
@@ -364,12 +669,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -397,7 +699,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1982-12-23 |
-| Previewed from | — |
+| Previewed from | 1982-12-08 |
+| Previews | 18 |
 | Closed | 1983-01-09 |
 | Performances | 21 |
 | Intermissions | 1 |
@@ -414,45 +717,91 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ace of Hearts | Geddeth Smith |
+| Ace of Hearts; Fish Footman; Man in White Paper; Voice of Cheshire Cat | Geddeth Smith |
 | Alice | Kate Burton |
+| Back of Horse; Seven of Clubs | Cliff Rakerd |
+| Caterpillar; Sheep; Ten of Hearts | John Heffernan |
 | Cook | Richard Sterne |
+| Cook; Nine of Hearts | Richard Sterne |
+| Dodo; Mock Turtle | James Valentine |
+| Dormouse; Duck; Train Guard | Nicholas Martin |
 | Duchess | Edward Zang |
 | Duck | Nicholas Martin |
 | Eaglet | Rebecca Armen |
+| Eaglet; Two of Hearts | Rebecca Armen |
+| Eight of Hearts; Singer | Nancy Killmer |
+| Five of Hearts; Frog Footman; Goat | Claude Albert Saucier |
 | Five of Spades | Robert Ott Boyle |
+| Five of Spades; Tweedledum | Robert Ott Boyle |
 | Four of Hearts | Mary Stuart Masterson |
+| Four of Hearts; Small White Rabbit | Mary Stuart Masterson |
+| Front of Horse; March Hare | Josh Clark |
 | Goat | Claude Albert Saucier |
+| Gryphon; Old Frog | Edward Hibbert |
 | King of Hearts | Richard Woods |
+| King of Hearts; Voice of Humpty Dumpty | Richard Woods |
 | Knave of Hearts | John Seidman |
 | Lory | John Miglietta |
+| Lory; Seven of Hearts | John Miglietta |
 | Mad Hatter | MacIntyre Dixon |
 | March Hare | Josh Clark |
 | Mock Turtle | James Valentine |
+| Mouse; Three of Hearts; Tweedledee | John Remme |
 | Old Frog | Edward Hibbert |
 | Queen of Hearts | Brian Reddy |
 | Red Queen | Mary Louise Wilson |
 | Seven of Clubs | Cliff Rakerd |
 | Seven of Spades | Steve Massa |
+| Seven of Spades; Voice of Leg of Mutton | Steve Massa |
 | Sheep | "i" John Heffernan |
 | Singer | Nancy Killmer |
 | Six of Hearts | Marti Morris |
 | Three of Clubs | Skip Harris |
 | Tweedledee | John Remme |
 | Two of Spades | Geoff Garland |
+| White Knight; White Rabbit | Curt Dawson |
 | White Queen | Eva Le Gallienne |
+| White Queen | Eva LeGallienne |
 | White Queen | Joan White |
+| White Queen [Alternate] | Joan White |
 | White Rabbit | Curt Dawson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ace of Hearts; Fish Footman; Front of Horse; Man in White Paper; March Hare; Queen of Hearts; Voice of Cheshire Cat | Cliff Rakerd | Understudy/Swing |
+| Alice | Mary Stuart Masterson | Understudy/Swing |
+| Back of Horse; Five of Spades; Seven of Clubs; Tweedledum; Two of Spades | Skip Harris | Understudy/Swing |
+| Caterpillar; Sheep; Ten of Hearts | Geddeth Smith | Understudy/Swing |
+| Cook; Eaglet; Nine of Hearts; Two of Hearts | Nancy Killmer | Understudy/Swing |
+| Dodo; King of Hearts; Lory; Mock Turtle; Seven of Hearts; Voice of Humpty Dumpty | Richard Sterne | Understudy/Swing |
+| Dormouse; Duck; Train Guard | Steve Massa | Understudy/Swing |
+| Duchess | Claude Albert Saucier | Understudy/Swing |
+| Five of Hearts; Frog Footman; Goat; Knave of Hearts | John Miglietta | Understudy/Swing |
+| Five of Spades; Tweedledum | John Seidman | Understudy/Swing |
+| Four of Hearts; Small White Rabbit | Marti Morris | Understudy/Swing |
+| King of Hearts; Voice of Humpty Dumpty | Nicholas Martin | Understudy/Swing |
+| Mad Hatter | Robert Ott Boyle | Understudy/Swing |
+| Mouse; Three of Hearts; Tweedledee | MacIntyre Dixon | Understudy/Swing |
+| Red Queen | Rebecca Armen | Understudy/Swing |
+| Voice of Leg of Mutton | John Remme | Understudy/Swing |
+| White Queen | Joan White | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | James Stenborg |
+| Conductor | Les Scott |
+| Incidental Music | Richard Addinsell |
+| Musical Supervisor | Jonathan Tunick |
 | assistant conductor | James Stenborg |
 | composer (incidental music) | Richard Addinsell |
 | composer/lyricist | Richard Addinsell |
@@ -463,6 +812,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Director | John Strasberg |
+| Director | Eva LeGallienne |
+| Movement Director | Bambi Linn |
 | assistant to the director | Peter Arnott |
 | director | Eva Le Gallienne |
 | director (co-director) | John Strasberg |
@@ -471,6 +823,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | Jennifer Tipton |
+| Make-Up Design | Fred Patton |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Jack Mann |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Jennifer Tipton |
 | logo designer | Bob Gill |
@@ -484,6 +841,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Steven Suskin |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Marketing Assistant | James C. Ezzes |
+| Producer | Anthony D Marshall, Sabra Jones |
+| Special Casting Consultant | Shirley Rich |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Steven Suskin |
@@ -496,6 +861,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Skip Harris |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Ruth E Rinklin |
 | assistant stage manager | Skip Harris |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
@@ -508,6 +876,19 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation for the stage | Eva LeGallienne |
+| Adapted for the stage | Florida Friebus |
+| Animals | William Berloni Theatrical Animals, Inc. |
+| Conception | Eva LeGallienne |
+| From the novel <i>Alice in Wonderland</i> | Lewis Carroll |
+| Music Adaptation | Jonathan Tunick |
+| Music Contractor | Seymour Red Press |
+| Original <i>Alice in Wonderland</i> Illustrations | John Tenniel |
+| Photographer | Martha Swope and Associates |
+| Produced in Association with | WNET 13 |
+| Production Coordinator | Mary T Nealon |
+| Puppet Design | The Puppet People |
+| Special Effects | Chic Silber |
 | bookwriter | Lewis Carroll |
 | music contractor | "Red" Seymour Press |
 | playwright | Eva Le Gallienne |
@@ -539,15 +920,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

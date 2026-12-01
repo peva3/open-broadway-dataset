@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-02-16"
   opening: "2010-03-11"
   closing: "2010-07-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 132
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2010-03-11"
       end: "2010-07-04"
@@ -93,7 +93,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Adam; Butch"
+      performer: "David Adkins"
+      person_id: "21478"
+      covers: null
+      start: null
+      end: null
+    - character: "Brandon; Luke"
+      performer: "Clayton Apgar"
+      person_id: "18922"
+      covers: null
+      start: null
+      end: null
+    - character: "Arlene; Holly"
+      performer: "Kristie Dale Sanders"
+      person_id: "64149"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -113,6 +131,18 @@ people:
       role: "director"
       name: "Sheryl Kaller"
       person_id: "99846"
+    - department: "direction"
+      role: "Director"
+      name: "Sheryl Kaller"
+      person_id: "99846"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Joe Langworth"
+      person_id: "56375"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Drew Leary"
+      person_id: "25824"
     - department: "design"
       role: "assistant sound designer"
       name: "Alex Neumann"
@@ -145,6 +175,42 @@ people:
       role: "scenic designer"
       name: "Wilson Chin"
       person_id: "111878"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Wilson Chin"
+      person_id: "111878"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Grant WS Yeager"
+      person_id: "41834"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
   producers:
     - role: "producer (in association with)"
       name: "Naked Angels"
@@ -155,6 +221,54 @@ people:
     - role: "executive producer"
       name: "Susan Mindell"
       person_id: "102149"
+    - role: "Producer"
+      name: "Elton John"
+      person_id: "30468"
+    - role: "Producer"
+      name: "David Furnish"
+      person_id: "pbp-davidfurnish"
+    - role: "Producer"
+      name: "Barbara Manocherian"
+      person_id: "pbp-barbaramanocherian"
+    - role: "Producer"
+      name: "Richard Willis"
+      person_id: "93266"
+    - role: "Producer"
+      name: "Tom Smedes"
+      person_id: "105618"
+    - role: "Producer"
+      name: "Carole L. Haber"
+      person_id: "pbp-carolelhaber"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Anthony Barrile"
+      person_id: "6125"
+    - role: "Producer"
+      name: "Michael Palitz"
+      person_id: "pbp-michaelpalitz"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "James Spry"
+      person_id: "52171"
+    - role: "Producer"
+      name: "Catherine Schreiber"
+      person_id: "15458"
+    - role: "Producer"
+      name: "Probo Productions"
+      person_id: "pbp-proboproductions"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Executive Producer"
+      name: "Susan Mindell"
+      person_id: "102149"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -163,6 +277,12 @@ people:
       name: "Charles Means"
       person_id: "16737"
     - role: "stage manager"
+      name: "Elizabeth Moloney"
+      person_id: "29683"
+    - role: "Production Stage Manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "Stage Manager"
       name: "Elizabeth Moloney"
       person_id: "29683"
   orchestra: []
@@ -325,11 +445,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -356,7 +473,7 @@ sources:
 
 # Next Fall
 
-*Original play · opened 11 March 2010 at the Hayes Theatre, New York*
+*Original play · opened 11 March 2010 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -367,12 +484,13 @@ Next Fall is a play written by Geoffrey Nauffts. The play is about two gay men i
 | Field | Value |
 | --- | --- |
 | Opened | 2010-03-11 |
-| Previewed from | — |
+| Previewed from | 2010-02-16 |
+| Previews | 26 |
 | Closed | 2010-07-04 |
-| Performances | unknown |
+| Performances | 132 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -397,7 +515,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adam; Butch | David Adkins | Understudy/Swing |
+| Arlene; Holly | Kristie Dale Sanders | Understudy/Swing |
+| Brandon; Luke | Clayton Apgar | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -409,6 +535,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Joe Langworth |
+| Director | Sheryl Kaller |
+| Fight Director | Drew Leary |
 | associate director | Joe Langworth |
 | director | Sheryl Kaller |
 | fight director | Drew Leary |
@@ -417,6 +546,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Alex Neumann |
+| Associate Costume Designer | China Lee |
+| Associate Lighting Designer | Grant WS Yeager |
+| Associate Scenic Designer | Mikiko Suzuki MacAdams |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Jeff Croiter |
+| Original Music and Sound Design | John Gromada |
+| Scenic Design | Wilson Chin |
 | assistant sound designer | Alex Neumann |
 | associate costume designer | China Lee |
 | associate lighting designer | Grant WS Yeager |
@@ -430,6 +568,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Howie Cherpakov |
+| Company Manager | Bobby Driggers |
+| Executive Producer | Susan Mindell |
+| Marketing, Promotional & Digital Services | Allied Live |
+| Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Michael Strassheim |
+| Producer | Anthony Barrile, Barbara Manocherian, Bob Boyett, Carole L. Haber, Catherine Schreiber, Chase Mishkin, David Furnish, Elton John, James Spry, Michael Palitz, Ostar Productions, Probo Productions, Richard Willis, Roy Furman, Tom Smedes |
 | advertising | Inc. Spotco |
 | casting | Howie Cherpakov C.S.A. |
 | company manager | Bobby Driggers |
@@ -444,6 +589,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles Means |
+| Stage Manager | Elizabeth Moloney |
 | production manager | Aurora Productions |
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |
@@ -456,6 +603,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | David Turner, Stuart Thompson Productions |
+| Photographer | Carol Rosegg |
+| Playwright | Geoffrey Nauffts |
+| Produced in Association with | Naked Angels |
+| Production Management | Aurora Productions |
 | playwright | Geoffrey Nauffts |
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Donald Tick |
@@ -498,13 +650,9 @@ Luke believes in God. Adam believes in everything else. "Next Fall" portrays the
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

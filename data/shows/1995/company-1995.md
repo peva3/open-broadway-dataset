@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-08-30"
   opening: "1995-10-05"
   closing: "1995-12-03"
 counts:
-  previews: null
+  previews: 43
   performances: 60
   intermissions: 1
 runtime_minutes: null
@@ -163,7 +163,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Paul; Peter; Robert"
+      performer: "James Clow"
+      person_id: "51338"
+      covers: null
+      start: null
+      end: null
+    - character: "April; Jenny; Marta; Susan"
+      performer: "Colleen Fitzpatrick"
+      person_id: "19355"
+      covers: null
+      start: null
+      end: null
+    - character: "Amy; April; Kathy"
+      performer: "Nancy Hess"
+      person_id: "83500"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul; Peter"
+      performer: "Bob Kirsh"
+      person_id: "12053"
+      covers: null
+      start: null
+      end: null
+    - character: "David; Harry; Larry"
+      performer: "Andy Umberger"
+      person_id: "4913"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -187,6 +217,34 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "David Evans"
+      person_id: "21713"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Evans"
+      person_id: "21713"
+    - department: "music"
+      role: "Conductor"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Original Tick Tock Dance Music Arrangements"
+      name: "David Shire"
+      person_id: "22282"
+    - department: "music"
+      role: "Original Dance Music Arrangements"
+      name: "Wally Harper"
+      person_id: "108876"
     - department: "direction"
       role: "fight director"
       name: "David Leong"
@@ -211,6 +269,34 @@ people:
       role: "director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Sarah Miles"
+      person_id: "98774"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development and Public Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "projection associate"
       name: "Elaine McCarthy"
@@ -239,15 +325,67 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Daniel Kuchar"
+      person_id: "20973"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Amy Appleyard"
+      person_id: "4332"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jason P Krueger"
+      person_id: "53169"
+    - department: "design"
+      role: "Projection Associate"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Original Producer on Broadway"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
     - role: "stage manager"
+      name: "Matthew T Mundinger"
+      person_id: "76783"
+    - role: "Production Stage Manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
+    - role: "Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
   orchestra:
@@ -274,6 +412,42 @@ people:
     - instrument: "trumpet"
       performer: "Stu Satalof"
       person_id: "101802"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "David Evans"
+      person_id: "21713"
+      chair: null
+    - instrument: "Piano"
+      performer: "James Moore"
+      person_id: "51931"
+      chair: null
+    - instrument: "Bass"
+      performer: "Robert Renino"
+      person_id: "94725"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Bonvissuto"
+      person_id: "13132"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Les Scott"
+      person_id: "66611"
       chair: null
   replacements: []
 box_office:
@@ -404,11 +578,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -445,7 +616,8 @@ Company is a musical with music and lyrics by Stephen Sondheim and book by Georg
 | Field | Value |
 | --- | --- |
 | Opened | 1995-10-05 |
-| Previewed from | — |
+| Previewed from | 1995-08-30 |
+| Previews | 43 |
 | Closed | 1995-12-03 |
 | Performances | 60 |
 | Intermissions | 1 |
@@ -485,12 +657,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amy; April; Kathy | Nancy Hess | Understudy/Swing |
+| April; Jenny; Marta; Susan | Colleen Fitzpatrick | Understudy/Swing |
+| David; Harry; Larry | Andy Umberger | Understudy/Swing |
+| Paul; Peter | Bob Kirsh | Understudy/Swing |
+| Paul; Peter; Robert | James Clow | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | David Evans |
+| Associate Conductor | David Evans |
+| Conductor | James Moore |
+| Musical Director | David Loud |
+| Orchestrations | Jonathan Tunick |
+| Original Dance Music Arrangements | Wally Harper |
+| Original Tick Tock Dance Music Arrangements | David Shire |
 | associate conductor | David Evans |
 | composer | Stephen Sondheim |
 | dance music arranger | David Shire |
@@ -501,6 +690,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Sarah Miles |
+| Director | Scott Ellis |
+| Musical Staging | Rob Marshall |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Development and Public Affairs | Julia C Levy |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Founding Director | Gene Feist |
 | assistant choreographer | Sarah Miles |
 | choreographer (musical staging) | Rob Marshall |
 | director | Scott Ellis |
@@ -512,6 +708,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Amy Appleyard |
+| Assistant Set Designer | Daniel Kuchar |
+| Assistant Sound Designer | Jason P Krueger |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Projection Associate | Elaine J McCarthy |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Tony Walton |
+| Sound Design | Tony Meola |
 | costume designer | William Ivey Long |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Peter Kaczorowski |
@@ -524,6 +730,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Casting | Pat McCorkle |
+| Company Manager | Denys Baker |
+| General Press Representative | Aperture Public Relations |
+| Original Producer on Broadway | Harold Prince |
+| Press Representative | Adrian Bryan Brown, Andy Shearer, Susanne Tighe |
+| Producer | Roundabout Theatre Company |
+| Roundabout Assistant General Manager | Kelly Welch |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
@@ -535,6 +750,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lori M Doyle |
+| Stage Manager | Matthew T Mundinger |
 | production stage manager | Lori M Doyle |
 | stage manager | Matthew T Mundinger |
 
@@ -542,6 +759,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Robert Renino |
+| Keyboard | David Evans |
+| Percussion | Bruce Doctor |
+| Piano | James Moore |
+| Trombone | Bruce Bonvissuto |
+| Trumpet | Stu Satalof |
+| Woodwind | Dennis Anderson, John Winder, Les Scott |
 | bass | Robert Renino |
 | percussion | Bruce Doctor |
 | piano | "i" James Moore |
@@ -553,6 +777,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George Furth |
+| Dance Captain | Nancy Hess |
+| Fight Direction | David S Leong |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Copyist | Peggy Serra |
+| Musical Coordinator | Seymour Red Press |
+| Photographer | Carol Rosegg |
+| Roundabout Artistic Associate | Jim Carnahan |
+| Roundabout Production Supervisor | Jay Adler |
+| Special Effects | Sebasco Inc. |
 | bookwriter | George Furth |
 | dance captain | Nancy Hess |
 | musical coordinator | "Red" Seymour Press |
@@ -598,12 +833,8 @@ In the early 1990s, Furth and Sondheim revised the libretto, cutting and alterin
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

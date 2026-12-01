@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Griffin"
+      performer: "Alan Davis"
+      person_id: "pbp-alandavis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +115,15 @@ people:
       role: "director (staging)"
       name: "Lionel Atwill"
       person_id: "67895"
+    - department: "direction"
+      role: "Staging"
+      name: "Lionel Atwill"
+      person_id: "67895"
   producers:
     - role: "producer"
+      name: "James Cooper"
+      person_id: "51358"
+    - role: "Producer"
       name: "James Cooper"
       person_id: "51358"
   crew: []
@@ -186,6 +200,7 @@ Seven is a documentary play, first performed in 2008, written by seven women pla
 | --- | --- |
 | Opened | 1929-12-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 35 |
 | Intermissions | 0 |
@@ -205,6 +220,7 @@ No pre-Broadway engagement recorded.
 | Carroll | Del Cleveland |
 | Charlerois | Armand Cortes |
 | Colonel Bayne | George Lessey |
+| Griffin | Alan Davis |
 | Heloise | Beverly Sitgreaves |
 | Huston | Tom Douglas |
 | Jake | Millard F Mitchell |
@@ -218,6 +234,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lionel Atwill |
 | director (staging) | Lionel Atwill |
 
 ## Design
@@ -236,6 +257,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James Cooper |
 | producer | James Cooper |
 
 ## Stage Crew
@@ -250,6 +272,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank J Collins |
 | playwright | Frank J Collins |
 
 ## Box Office

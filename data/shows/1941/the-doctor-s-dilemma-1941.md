@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1941-03-11"
       end: "1941-06-21"
@@ -129,6 +129,10 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -137,8 +141,19 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+    - role: "Producer"
       name: "Katharine Cornell"
       person_id: "62156"
   crew:
@@ -148,6 +163,12 @@ people:
     - role: "stage manager"
       name: "James Neilson"
       person_id: "51964"
+    - role: "Stage Manager"
+      name: "James Neilson"
+      person_id: "51964"
+    - role: "Assistant Stage Manager"
+      name: "David Orrick"
+      person_id: "22116"
   orchestra: []
   replacements: []
 box_office:
@@ -206,7 +227,7 @@ sources:
 
 # The Doctor's Dilemma
 
-*Revival play · opened 11 March 1941 at the Shubert Theatre (Broadway), New York*
+*Revival play · opened 11 March 1941 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -219,11 +240,12 @@ In the play, a medical doctor has developed a new cure for tuberculosis. Due to 
 | --- | --- |
 | Opened | 1941-03-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-06-21 |
 | Performances | 121 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -254,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,12 +288,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -275,6 +304,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Alan Attwater |
+| General Manager | Gertrude Macy |
+| Press Representative | Francis Robinson |
+| Producer | Katharine Cornell |
 | company manager | Alan Attwater |
 | general manager | Gertrude Macy |
 | press representative | Francis Robinson |
@@ -284,6 +317,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Orrick |
+| Stage Manager | James Neilson |
 | assistant stage manager | David Orrick |
 | stage manager | James Neilson |
 
@@ -295,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

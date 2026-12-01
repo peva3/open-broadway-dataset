@@ -13,8 +13,8 @@ dates:
   opening: "2014-01-23"
   closing: "2014-03-16"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 61
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -58,7 +58,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Anthony Reilly"
+      performer: "Brian F O'Byrne"
+      person_id: "12850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosemary Muldoon"
+      performer: "Debra Messing"
+      person_id: "22740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Reilly"
+      performer: "Peter Maloney"
+      person_id: "89312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aoife Muldoon"
+      performer: "Dearbhla Molloy"
+      person_id: "22621"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tony Reilly"
+      performer: "Ron Crawford"
+      person_id: "95609"
+      covers: null
+      start: null
+      end: null
+    - character: "Aoife Muldoon"
+      performer: "Kit Flanagan"
+      person_id: "63957"
+      covers: null
+      start: null
+      end: null
+    - character: "Anthony Reilly"
+      performer: "Kevin Kelly"
+      person_id: "pbp-kevinkelly"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -68,6 +114,38 @@ people:
       person_id: "25587"
     - department: "direction"
       role: "producer (artistic director, manhattan theatre club)"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Alexander Greenfield"
+      person_id: "2630"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Artistic Director"
       name: "Lynne Meadow"
       person_id: "70508"
     - department: "design"
@@ -86,6 +164,46 @@ people:
       role: "lighting designer"
       name: "Mark McCullough"
       person_id: "74723"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark McCullough"
+      person_id: "74723"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Shawn McCulloch"
+      person_id: "pbp-shawnmcculloch"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -96,7 +214,28 @@ people:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
-  crew: []
+    - role: "MTC Artistic Line Producer"
+      name: "Lisa McNulty"
+      person_id: "68030"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "MTC Artistic Producer"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+  crew:
+    - role: "MTC Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Production Stage Manager"
+      name: "Winnie Y Lok"
+      person_id: "112024"
+    - role: "Stage Manager"
+      name: "Carlos Maisonet"
+      person_id: "14519"
   orchestra: []
   replacements: []
 box_office:
@@ -197,12 +336,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -241,8 +377,9 @@ Outside Mullingar is a play by John Patrick Shanley, which ran on Broadway in 20
 | --- | --- |
 | Opened | 2014-01-23 |
 | Previewed from | 2014-01-03 |
+| Previews | 22 |
 | Closed | 2014-03-16 |
-| Performances | unknown |
+| Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -257,15 +394,27 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anthony | Brian F O'Byrne |
+| Anthony Reilly | Brian F O'Byrne |
 | Aoife | Dearbhla Molloy |
+| Aoife Muldoon | Dearbhla Molloy |
 | Rosemary | Debra Messing |
+| Rosemary Muldoon | Debra Messing |
 | Tony | John Aylward |
+| Tony Reilly | Peter Maloney |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anthony Reilly | Kevin Kelly | Understudy/Swing |
+| Aoife Muldoon | Kit Flanagan | Understudy/Swing |
+| Tony Reilly | Ron Crawford | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -275,6 +424,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Alexander Greenfield |
+| Director | Doug Hughes |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | director | Doug Hughes |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
 
@@ -282,6 +439,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Justin Stasiw |
+| Associate Costume Designer | Patrick Bevilacqua, Shawn McCulloch |
+| Associate Lighting Designer | Ken Wills |
+| Associate Scenic Designer | Kacie Hultgren |
+| Costume Design | Catherine Zuber |
+| Hair & Wig Design | Tom Watson |
+| Lighting Design | Mark McCullough |
+| Original Music & Sound Design | Fitz Patton |
+| Scenic Design | John Lee Beatty |
 | costume designer | Catherine Zuber |
 | lighting designer | Mark McCullough |
 | scenic designer | John Lee Beatty |
@@ -291,6 +457,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Erin Moeller |
+| General Press Representative | Aperture Public Relations |
+| MTC Artistic Line Producer | Lisa McNulty |
+| MTC Artistic Producer | Mandy Greenfield |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
+| Producer | Manhattan+Theatre+Club |
 | mtc general manager | Florie Seery |
 | press representative | Boneau  Bryan Brown |
 | producer | Manhattan+Theatre+Club |
@@ -299,7 +475,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| MTC Production Manager | Joshua Helman |
+| Production Stage Manager | Winnie Y Lok |
+| Stage Manager | Carlos Maisonet |
 
 ## Orchestra
 
@@ -309,6 +489,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Playwright | John Patrick Shanley |
+| Production Photographer | Joan Marcus |
 | dialect coach | Stephen Gabis |
 | playwright | John Patrick Shanley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -350,14 +533,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -45,12 +45,30 @@ people:
       role: "musical director"
       name: "Ralph Sharon"
       person_id: "91176"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ralph Sharon"
+      person_id: "91176"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
       name: "City Entertainment"
       person_id: "90900"
+    - role: "Producer"
+      name: "Radio City Music Hall Productions"
+      person_id: "pbp-radiocitymusichallproductions"
   crew:
     - role: "production manager"
+      name: "Vance Anderson"
+      person_id: "106693"
+    - role: "Production Manager"
       name: "Vance Anderson"
       person_id: "106693"
   orchestra: []
@@ -116,6 +134,7 @@ sources:
 | --- | --- |
 | Opened | 1993-10-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1993-10-23 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -139,10 +158,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ralph Sharon |
 | musical director | Ralph Sharon |
 
 ## Direction and Choreography
@@ -151,12 +175,18 @@ No direction and choreography credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Marc B Weiss |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | RPM Music Productions, Inc. |
+| Press Representative | Roskin Friedman Associates |
+| Producer | Radio City Music Hall Productions |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Roskin Friedman Associates |
 | producer | City Entertainment |
@@ -165,6 +195,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Vance Anderson |
 | production manager | Vance Anderson |
 
 ## Orchestra
@@ -175,6 +206,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Coordinator | Trish Bleier |
 | production coordinator | Trish Bleier |
 
 ## Box Office

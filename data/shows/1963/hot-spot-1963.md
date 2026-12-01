@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-04-15"
   opening: "1963-04-19"
   closing: "1963-05-25"
 counts:
-  previews: null
+  previews: 5
   performances: 43
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1963-04-19"
       end: "1963-05-25"
@@ -338,7 +338,129 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Shim"
+      performer: "Joseph Bova"
+      person_id: "59436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iram"
+      performer: "Carmen DeLavallade"
+      person_id: "14613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sue Ann"
+      performer: "Mary Louise Wilson"
+      person_id: "76021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Sue Berry"
+      person_id: "76280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Diane Coup&eacute;"
+      person_id: "pbp-dianecoupeacute"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Sumner Tubb"
+      performer: "Virginia Craig"
+      person_id: "107839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anderson; Duke"
+      performer: "James Cresson"
+      person_id: "51372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minister of State"
+      performer: "Jack Dabdoub"
+      person_id: "50175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Diana Eden"
+      person_id: "pbp-dianaeden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Nadir of D'hum"
+      performer: "Arny Freeman"
+      person_id: "6764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harley; Sumber Tubb, Jr."
+      performer: "George Furth"
+      person_id: "38761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pulski; Rami"
+      performer: "Buzz Miller"
+      person_id: "13616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allison Kent"
+      performer: "Sheila Smith"
+      person_id: "99652"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gabrel Snapper"
+      performer: "Charles Braswell"
+      person_id: "16004"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Hopwinder"
+      performer: "Marilyn Child"
+      person_id: "73817"
+      covers: null
+      start: null
+      end: null
+    - character: "Shim"
+      performer: "James Moore"
+      person_id: "51931"
+      covers: null
+      start: null
+      end: null
+    - character: "Grobanykov; Pulski; Rami"
+      performer: "Bill Richards"
+      person_id: "11253"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -362,12 +484,53 @@ people:
       role: "dance/vocal arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Dance Music and Vocal Arrangements"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "music"
+      role: "Dance Music and Vocal Arrangements"
+      name: "John Morris"
+      person_id: "58197"
     - department: "design"
       role: "costume designer"
       name: "Rouben Ter Arutunian"
       person_id: "96433"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
+      name: "John Herman"
+      person_id: "57709"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Lawrence Carr"
+      person_id: "65265"
+    - role: "Producer"
       name: "John Herman"
       person_id: "57709"
   crew:
@@ -377,6 +540,21 @@ people:
     - role: "production stage manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "Production Stage Manager"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Stage Manager"
+      name: "James Cresson"
+      person_id: "51372"
+    - role: "Stage Manager"
+      name: "Paul Davis"
+      person_id: "87543"
+    - role: "Stage Manager"
+      name: "Jonathan Anderson"
+      person_id: "59090"
+    - role: "Stage Manager"
+      name: "David Bean"
+      person_id: "21529"
   orchestra: []
   replacements: []
 box_office:
@@ -408,11 +586,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -435,7 +610,7 @@ sources:
 
 # Hot Spot
 
-*Original musical · opened 19 April 1963 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 19 April 1963 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -446,12 +621,13 @@ Hot Spot is a musical with the book by Jack Weinstock and Willie Gilbert, lyrics
 | Field | Value |
 | --- | --- |
 | Opened | 1963-04-19 |
-| Previewed from | — |
+| Previewed from | 1963-04-15 |
+| Previews | 5 |
 | Closed | 1963-05-25 |
 | Performances | 43 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -462,6 +638,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Allison Kent | Sheila Smith |
+| Anderson; Duke | James Cresson |
 | Deva | Jack Eddleman |
 | Duke | James Cresson |
 | Ensemble | Virginia Oswald |
@@ -471,6 +649,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Diane Coupé |
 | Ensemble | Diane Ede |
 | Ensemble | Doria Avila |
+| Ensemble | Frank Bouley |
 | Ensemble | Gildo DiNunzio |
 | Ensemble | Alvin Beam |
 | Ensemble | Gloria Mills |
@@ -483,15 +662,22 @@ No pre-Broadway engagement recorded.
 | Ensemble | Marnell Bruce |
 | Ensemble | Marty Allen |
 | Ensemble | Audre Johnston |
+| Ensemble | Mary Sue Berry |
 | Ensemble | Rhett Dennis |
 | Ensemble | Sandra Devlin |
+| Ensemble | Diana Eden |
+| Ensemble | Diane Coup&eacute; |
+| Ensemble; Mrs. Sumner Tubb | Virginia Craig |
 | Gabrel Snapper | Joseph Campanella |
 | George Higgins | Conrad Bain |
 | Grobanykov | Gerald Teijelo |
+| Harley; Sumber Tubb, Jr. | George Furth |
 | Henderson | Charles Braswell |
 | Howard Mason | Bob McClure |
 | Iram | Carmen De Lavallade |
+| Iram | Carmen DeLavallade |
 | Minister of State | Howard Kahl |
+| Minister of State | Jack Dabdoub |
 | Mrs. Sumner Tubb | Virginia Craig |
 | Performer | Frank Bouley |
 | Performer | Jack Dabdoub |
@@ -501,22 +687,38 @@ No pre-Broadway engagement recorded.
 | Performer | Mary Sue Berry |
 | Performer | Sheila Smith |
 | Pulski | Buzz Miller |
+| Pulski; Rami | Buzz Miller |
 | Sally Hopwinder | Judy Holliday |
 | Sally Hopwinder | Marilyn Child |
+| Shim | Joseph Bova |
+| Sue Ann | Mary Louise Wilson |
 | Sumber Tubb, Jr. | George Furth |
 | Sumner Tubb, Sr. | Howard Freeman |
+| The Nadir of D'hum | Arny Freeman |
 | Vernon Breen | James Moore |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gabrel Snapper | Charles Braswell | Understudy/Swing |
+| Grobanykov; Pulski; Rami | Bill Richards | Understudy/Swing |
+| Sally Hopwinder | Marilyn Child | Understudy/Swing |
+| Shim | James Moore | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance Music and Vocal Arrangements | John Morris, Trude Rittman |
+| Music Orchestrations | Luther Henderson, Ralph Burns |
+| Musical Director | Milton Rosenstock |
 | composer | Mary Rodgers |
 | dance/vocal arrangements | Trude Rittman |
 | lyricist | Martin Charnin |
@@ -531,12 +733,19 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rouben Ter Arutunian |
+| Lighting Design | John Harvey |
+| Scenic Design | Rouben Ter Arutunian |
 | costume designer | Rouben Ter Arutunian |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sam Pagliaro |
+| General Manager | Joseph Harris |
+| Press Representative | Betty Lee Hunt |
+| Producer | John Herman, Lawrence Carr, Robert Fryer |
 | press representative | Betty Lee Hunt |
 | producer | John Herman |
 
@@ -544,6 +753,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Linden |
+| Stage Manager | David Bean, James Cresson, Jonathan Anderson, Paul Davis |
 | production stage manager | Robert Linden |
 | stage manager | Paul Davis |
 
@@ -555,6 +766,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Jack Weinstock, Willie Gilbert |
+| Lyrics | Martin Charnin |
+| Music | Mary Rodgers |
+| Music Arrangements | Luther Henderson, Ralph Burns |
 | bookwriter | Jack Weinstock |
 
 ## Box Office
@@ -575,15 +790,13 @@ Peace Corps volunteer, hygiene teacher "Sally Hopwinder", is stationed in a fict
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

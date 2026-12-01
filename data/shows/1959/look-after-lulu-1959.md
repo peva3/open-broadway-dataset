@@ -213,6 +213,10 @@ people:
       role: "director (staging)"
       name: "Cyril Ritchard"
       person_id: "20275"
+    - department: "direction"
+      role: "Staging"
+      name: "Cyril Ritchard"
+      person_id: "20275"
     - department: "design"
       role: "costume designer"
       name: "Cecil Beaton"
@@ -225,8 +229,36 @@ people:
       role: "lighting designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
+      name: "Charles Russell"
+      person_id: "16923"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
+      name: "Lance Hamilton"
+      person_id: "pbp-lancehamilton"
+    - role: "Producer"
       name: "Charles Russell"
       person_id: "16923"
   crew:
@@ -234,6 +266,12 @@ people:
       name: "Keene Curtis"
       person_id: "62943"
     - role: "stage manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "Keene Curtis"
+      person_id: "62943"
+    - role: "Stage Manager"
       name: "William Dodds"
       person_id: "110504"
   orchestra: []
@@ -307,6 +345,7 @@ The play premiered in 1959 on Broadway and then played in London later the same 
 | --- | --- |
 | Opened | 1959-03-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-04-04 |
 | Performances | 39 |
 | Intermissions | 0 |
@@ -354,6 +393,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -362,12 +405,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Cyril Ritchard |
 | director (staging) | Cyril Ritchard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Cecil Beaton |
+| Hair Design | Ernest Adler |
+| Lighting Design | Raymond Sovey |
+| Scenic Design | Cecil Beaton |
 | costume designer | Cecil Beaton |
 | hair designer | Ernest Adler |
 | lighting designer | Raymond Sovey |
@@ -376,6 +424,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | Morton Gottlieb |
+| Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
+| Producer | Charles Russell, Gilbert Miller, Lance Hamilton, The Playwrights' Company |
 | business manager | Victor Samrock |
 | press representative | Mae Lyons |
 | producer | Charles Russell |
@@ -384,6 +436,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Keene Curtis |
+| Stage Manager | William Dodds |
 | production stage manager | Keene Curtis |
 | stage manager | William Dodds |
 
@@ -395,6 +449,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on Occupe-toi d'Amelie | Georges Feydeau |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 
 ## Box Office

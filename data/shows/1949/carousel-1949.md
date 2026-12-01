@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1949-02-22"
       end: "1949-03-05"
@@ -191,6 +191,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "1st Policeman; Principal"
+      performer: "Kenneth Knapp"
+      person_id: "63376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boatswain; Carnival Boy"
+      performer: "Kenneth MacKenzie"
+      person_id: "63399"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -211,6 +225,10 @@ people:
       role: "director"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -219,7 +237,22 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+  producers:
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -280,7 +313,7 @@ sources:
 
 # Carousel
 
-*Revival musical · opened 22 February 1949 at the Majestic Theatre (Broadway), New York*
+*Revival musical · opened 22 February 1949 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -293,11 +326,12 @@ Following the spectacular success of the first Rodgers and Hammerstein musical, 
 | --- | --- |
 | Opened | 1949-02-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-03-05 |
 | Performances | 32 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -309,9 +343,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Policeman | Kenneth Knapp |
+| 1st Policeman; Principal | Kenneth Knapp |
 | 2nd Policeman | Richmond Page |
 | Arminy Livermore | Bobra Suiter |
 | Billy Bigelow | Stephen Douglass |
+| Boatswain; Carnival Boy | Kenneth MacKenzie |
 | Captain | Warren Harr |
 | Carnival Boy | Kenneth MacKenzie |
 | Carrie Pipperidge | Margot Moser |
@@ -338,6 +374,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -349,6 +389,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
 | choreographer | Agnes De Mille |
 | director | Rouben Mamoulian |
 
@@ -356,12 +397,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Miles White |
 | lighting designer | Jo Mielziner |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | The Theatre Guild |
 
 ## Stage Crew
 
@@ -375,6 +421,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Liliom" | Ferenc Molnár |
+| Book | Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
 | source material (based on play) | Ferenc Molnár |
 | source material (translation) | Benjamin F Glazer |
 

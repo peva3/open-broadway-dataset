@@ -156,12 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mayor Ambrose Tibbett"
+      performer: "Will Lee"
+      person_id: "109996"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Benno Schneider"
+      person_id: "9491"
+    - department: "direction"
+      role: "Director"
+      name: "Benno Schneider"
+      person_id: "9491"
+    - department: "direction"
+      role: "Staging"
       name: "Benno Schneider"
       person_id: "9491"
     - department: "design"
@@ -172,8 +187,23 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Morton Haack"
+      person_id: "81935"
   producers:
     - role: "producer"
+      name: "Philip A Waxman"
+      person_id: "89646"
+    - role: "Producer"
       name: "Philip A Waxman"
       person_id: "89646"
   crew: []
@@ -249,6 +279,7 @@ Philip A. Waxman produced the play, which was staged by Benno Schneider, with se
 | --- | --- |
 | Opened | 1948-01-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-07-31 |
 | Performances | 229 |
 | Intermissions | 0 |
@@ -273,6 +304,7 @@ No pre-Broadway engagement recorded.
 | Lillian Hampton | Mary Kay Jones |
 | Ling | Tom Chung Yun |
 | Matthew Cromwell | John Archer |
+| Mayor Ambrose Tibbett | Will Lee |
 | Mayor Ambrose Tibbett | William Lee |
 | Mrs. Gimble | Frieda Altman |
 | Mrs. Tillie Sparker | Doris Rich |
@@ -289,6 +321,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -297,12 +333,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Benno Schneider |
+| Staging | Benno Schneider |
 | director (staging) | Benno Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Morton Haack |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Morton Haack |
 | scenic designer | Ralph Alswang |
 
@@ -310,6 +351,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Philip A Waxman |
 | producer | Philip A Waxman |
 
 ## Stage Crew
@@ -324,6 +366,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Colin Clements, Florence Ryerson |
 | playwright | Florence Ryerson |
 
 ## Box Office

@@ -204,6 +204,7 @@ Chu Chem is a musical with a book by Ted Allen, lyrics by Jim Haines and Jack Wo
 | --- | --- |
 | Opened | 1966-11-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1966-11-19 |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -236,6 +237,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

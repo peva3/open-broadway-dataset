@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1963-09-29"
       end: "1964-01-04"
@@ -87,12 +87,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Reader; Singer"
+      performer: "Robert Doyle"
+      person_id: "93999"
+      covers: null
+      start: null
+      end: null
+    - character: "Reader; Singer"
+      performer: "Barbara Gilbert"
+      person_id: "8229"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Charles Aidman"
+      person_id: "15885"
+    - department: "direction"
+      role: "Director"
       name: "Charles Aidman"
       person_id: "15885"
     - department: "design"
@@ -103,6 +119,14 @@ people:
       role: "hair designer"
       name: "Michel Kazan"
       person_id: "79349"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michel Kazan"
+      person_id: "79349"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -110,11 +134,23 @@ people:
     - role: "producer"
       name: "Joseph Cates"
       person_id: "59481"
+    - role: "Producer"
+      name: "Joseph Cates"
+      person_id: "59481"
+    - role: "Producer"
+      name: "The Theatre Group, University Extension, UCLA"
+      person_id: "pbp-thetheatregroupuniversityextensionucla"
   crew:
     - role: "stage manager"
       name: "Robert Darnell"
       person_id: "93960"
     - role: "assistant stage manager"
+      name: "Robert Doyle"
+      person_id: "93999"
+    - role: "Stage Manager"
+      name: "Robert Darnell"
+      person_id: "93960"
+    - role: "Assistant Stage Manager"
       name: "Robert Doyle"
       person_id: "93999"
   orchestra: []
@@ -148,12 +184,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -172,7 +206,7 @@ sources:
 
 # Spoon River Anthology
 
-*Original musical · opened 29 September 1963 at the Booth Theatre (Broadway), New York*
+*Original musical · opened 29 September 1963 at the Booth Theatre, New York*
 
 ## Run
 
@@ -180,11 +214,12 @@ sources:
 | --- | --- |
 | Opened | 1963-09-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-01-04 |
 | Performances | 111 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -208,7 +243,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Reader; Singer | Barbara Gilbert | Understudy/Swing |
+| Reader; Singer | Robert Doyle | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,12 +260,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Aidman |
 | director | Charles Aidman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Hair Design | Michel Kazan |
+| Lighting Design | Jules Fisher |
 | hair designer | Michel Kazan |
 | lighting designer | Jules Fisher |
 
@@ -231,6 +276,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sam Pagliaro |
+| General Manager | Marshall Young |
+| Press Representative | Gertrude Kirschner, Violet Welles |
+| Producer | Joseph Cates, The Theatre Group, University Extension, UCLA |
 | company manager | Sam Pagliaro |
 | general manager | Marshall Young |
 | press representative | Violet Welles |
@@ -241,6 +290,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Doyle |
+| Stage Manager | Robert Darnell |
 | assistant stage manager | Robert Doyle |
 | stage manager | Robert Darnell |
 
@@ -252,6 +303,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Charles Aidman |
+| Dramatic Reading of the Verse | Edgar Lee Masters |
+| Lyrics | Charles Aidman |
+| Music | Naomi Caryl Hirshhorn |
+| Presented | Cates Brothers |
+| Production Supervisor | Robert Weiner |
 | music | Naomi Caryl Hirshhorn |
 | playwright | Edgar Lee Masters |
 | presenter | Cates Brothers |
@@ -276,7 +333,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -284,7 +340,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

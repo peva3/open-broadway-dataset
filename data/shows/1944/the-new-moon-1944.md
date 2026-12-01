@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1944-05-17"
-  closing: null
+  closing: "1944-06-24"
 counts:
   previews: null
   performances: 44
@@ -22,7 +22,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1944-05-17"
-      end: null
+      end: "1944-06-24"
       note: null
   pre_broadway:
     flagged: false
@@ -387,6 +387,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Clotilde Lombaste; Emile"
+      performer: "Hall Carnegie"
+      person_id: "42974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dancer; Ensemble"
+      performer: "Zoya Leporsky"
+      person_id: "112641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fouchette; Ensemble"
+      performer: "Carl Nelson"
+      person_id: "14347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gervais; Ensemble"
+      performer: "John Scott"
+      person_id: "58522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorkeeper of Tavern; Ensemble"
+      performer: "William Sutherland"
+      person_id: "111560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brunet; Ensemble"
+      performer: "Vaughn Trinnier"
+      person_id: "106764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proprietor of the Tavern; Ensemble"
+      performer: "Ludlow White"
+      person_id: "70074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patty Ann Jackson"
+      person_id: "87382"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -403,12 +459,27 @@ people:
       role: "director (staging)"
       name: "José Ruben"
       person_id: "60423"
+    - department: "direction"
+      role: "Staging"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Charles Weidman"
+      person_id: "17134"
     - department: "design"
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
   producers:
     - role: "producer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - role: "Producer"
       name: "Sigmund Romberg"
       person_id: "100216"
   crew: []
@@ -446,7 +517,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -485,12 +555,13 @@ It premiered in Philadelphia in 1927 and played on Broadway in 1928. It spawned 
 | --- | --- |
 | Opened | 1944-05-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1944-06-24 |
 | Performances | 44 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -501,15 +572,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Dancer | Zoya Leporsky |
+| A Dancer; Ensemble | Zoya Leporsky |
 | A Sailor | George Bruno |
 | A Spaniard | Peter Hamilton |
 | Admiral De Jean | Dick Todd |
 | Alexander | Johnny Morgan |
 | Besac | Hamilton Benz |
 | Brunet | Vaughn Trinnier |
+| Brunet; Ensemble | Vaughn Trinnier |
 | Captain Paul Duval | George Mitchell |
 | Clotilde Lombaste | Dorothy Ramsey |
 | Clotilde Lombaste | Hall Carnegie |
+| Clotilde Lombaste; Emile | Hall Carnegie |
+| Doorkeeper of Tavern; Ensemble | William Sutherland |
 | Ensemble | Betty Leighton |
 | Ensemble | Villetta Russell |
 | Ensemble | Virginia Barnes |
@@ -539,9 +614,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Martha King |
 | Ensemble | Molly Consley |
 | Ensemble | Patricia Leith |
+| Ensemble | Patty Ann Jackson |
 | Ensemble | Ralph Sessano |
 | Ensemble | Roberta Casell |
+| Fouchette; Ensemble | Carl Nelson |
 | Gervais | John Scott |
+| Gervais; Ensemble | John Scott |
 | Jacques | Frederick Poller |
 | Julie | Elizabeth Houston |
 | Latouche | Ralph Sassano |
@@ -549,6 +627,7 @@ No pre-Broadway engagement recorded.
 | Monsieur Beaunoir | Laurence Hayes |
 | Phillippe | John Hamill |
 | Proprietor of the Tavern | Ludlow White |
+| Proprietor of the Tavern; Ensemble | Ludlow White |
 | Robert | Earl Wrightson |
 | Vicomte Ribaud | Harold Gordon |
 
@@ -557,6 +636,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -568,6 +651,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Charles Weidman |
+| Staging | José Ruben |
 | choreographer | Charles Weidman |
 | director (staging) | José Ruben |
 
@@ -575,12 +660,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Oliver Smith |
 | scenic designer | Oliver Smith |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sigmund Romberg |
 | producer | Sigmund Romberg |
 
 ## Stage Crew
@@ -595,6 +682,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Frank Mandel, Laurence Schwab, Oscar Hammerstein II |
+| Music | Sigmund Romberg |
 | bookwriter | Laurence Schwab |
 
 ## Box Office
@@ -616,7 +705,6 @@ The republic flourishes under Robert's guidance, but Marianne, her pride hurt, a
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

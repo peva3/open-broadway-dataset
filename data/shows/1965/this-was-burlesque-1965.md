@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1965-03-16"
       end: "1965-06-06"
@@ -163,6 +163,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "One of the Burley Cuties"
+      performer: "Mary Alagia"
+      person_id: "75508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Burley Cuties"
+      performer: "Geraldine Barron"
+      person_id: "39959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Burley Cuties"
+      performer: "Maria Bradley"
+      person_id: "73059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Burley Cuties"
+      performer: "Linda Donovan"
+      person_id: "67736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Burley Cuties"
+      performer: "Betsy Haug"
+      person_id: "10389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Burley Cuties"
+      performer: "Nicole Jaffee"
+      person_id: "pbp-nicolejaffee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Steve Mills"
+      person_id: "101558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Burley Cuties"
+      performer: "Rita O'Connor"
+      person_id: "93517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Burley Cuties"
+      performer: "Barbara Rhodes"
+      person_id: "8363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Burley Cuties"
+      performer: "Jerry Beth Shotwell"
+      person_id: "54887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Burley Cuties"
+      performer: "Sharon Taylor"
+      person_id: "99553"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -175,16 +252,34 @@ people:
       role: "director"
       name: "Ann Corio"
       person_id: "5227"
+    - department: "direction"
+      role: "Director"
+      name: "Ann Corio"
+      person_id: "5227"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Paul Morokoff"
+      person_id: "87853"
     - department: "design"
       role: "costume designer"
+      name: "Rex Huntington"
+      person_id: "92324"
+    - department: "design"
+      role: "Costume Designer"
       name: "Rex Huntington"
       person_id: "92324"
   producers:
     - role: "producer"
       name: "Michael P Iannucci"
       person_id: "79037"
+    - role: "Producer"
+      name: "Michael P Iannucci"
+      person_id: "79037"
   crew:
     - role: "stage manager"
+      name: "Paul Morokoff"
+      person_id: "87853"
+    - role: "Stage Manager"
       name: "Paul Morokoff"
       person_id: "87853"
   orchestra: []
@@ -242,7 +337,7 @@ sources:
 
 # This was Burlesque
 
-*Original revue · opened 16 March 1965 at the Hudson Theatre (Broadway), New York*
+*Original revue · opened 16 March 1965 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -250,11 +345,12 @@ sources:
 | --- | --- |
 | Opened | 1965-03-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1965-06-06 |
 | Performances | 124 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -275,6 +371,17 @@ No pre-Broadway engagement recorded.
 | Burley Cutie | Nicole Jailer |
 | Burley Cutie | Rita O'Connor |
 | Burley Cutie | Sharon Taylor |
+| One of the Burley Cuties | Betsy Haug |
+| One of the Burley Cuties | Geraldine Barron |
+| One of the Burley Cuties | Jerry Beth Shotwell |
+| One of the Burley Cuties | Linda Donovan |
+| One of the Burley Cuties | Maria Bradley |
+| One of the Burley Cuties | Mary Alagia |
+| One of the Burley Cuties | Barbara Rhodes |
+| One of the Burley Cuties | Rita O'Connor |
+| One of the Burley Cuties | Sharon Taylor |
+| One of the Burley Cuties | Nicole Jaffee |
+| Performer | Steve Mills |
 | Performer | Tina Kay |
 | Performer | Dexter Maitland |
 | Performer | Dick Bernie |
@@ -291,6 +398,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -301,18 +412,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Paul Morokoff |
+| Director | Ann Corio |
 | director | Ann Corio |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Rex Huntington |
 | costume designer | Rex Huntington |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lenny Traube |
+| Producer | Michael P Iannucci |
 | press representative | Lenny Traube |
 | producer | Michael P Iannucci |
 
@@ -320,6 +436,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Paul Morokoff |
 | stage manager | Paul Morokoff |
 
 ## Orchestra
@@ -330,6 +447,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Ann Corio |
+| Lyrics | Bill Grundy, Sonny Lester |
+| Music | Bill Grundy, Sonny Lester |
 | conceiver | Joe Dimona |
 | source material (based on material) | Ann Corio |
 

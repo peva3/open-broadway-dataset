@@ -240,12 +240,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Saint"
+      performer: "Herbert Coleman"
+      person_id: "46561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Policeman; Old Man"
+      performer: "Jim Oyster"
+      person_id: "55533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Policeman"
+      performer: "Duke Williams"
+      person_id: "pbp-dukewilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert Rossen"
+      person_id: "94757"
+    - department: "direction"
+      role: "Director"
       name: "Robert Rossen"
       person_id: "94757"
     - department: "design"
@@ -256,8 +281,23 @@ people:
       role: "lighting designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
+    - role: "Producer"
       name: "Lester Osterman Jr."
       person_id: "66858"
   crew:
@@ -265,6 +305,12 @@ people:
       name: "Charles Durand"
       person_id: "16204"
     - role: "stage manager"
+      name: "Louis Criss"
+      person_id: "69028"
+    - role: "Production Stage Manager"
+      name: "Charles Durand"
+      person_id: "16204"
+    - role: "Stage Manager"
       name: "Louis Criss"
       person_id: "69028"
   orchestra: []
@@ -330,6 +376,7 @@ sources:
 | --- | --- |
 | Opened | 1960-02-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-02-23 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -354,6 +401,7 @@ No pre-Broadway engagement recorded.
 | Duke Custis | Billy Dee Williams |
 | Father Christmas | Wardell Saunders |
 | First Policeman | Jim Oyster |
+| First Policeman; Old Man | Jim Oyster |
 | Foxy | Clebert Ford |
 | Girl | Cicely Tyson |
 | Gramma Custis | Eulabelle Moore |
@@ -372,8 +420,10 @@ No pre-Broadway engagement recorded.
 | Rod | Martin Golar |
 | Royal Baron | Roscoe Lee Browne |
 | Saint | Herb Coleman |
+| Saint | Herbert Coleman |
 | Savage | Don Blakely |
 | Second Policeman | Williams |
+| Second Policeman | Duke Williams |
 | Woman at the Beach | Ethel Ayler |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -381,6 +431,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -390,12 +444,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Rossen |
 | director | Robert Rossen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Ann Roth |
 | lighting designer | Howard Bay |
 
@@ -403,6 +461,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Roy A Somlyo |
+| Press Representative | Harvey B Sabinson |
+| Producer | Lester Osterman Jr. |
 | company manager | Roy A Somlyo |
 | press representative | Harvey B Sabinson |
 | producer | Lester Osterman Jr. |
@@ -411,6 +472,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles Durand |
+| Stage Manager | Louis Criss |
 | production stage manager | Charles Durand |
 | stage manager | Louis Criss |
 
@@ -422,6 +485,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Warren Miller |
+| Writer | Robert Rossen, Warren Miller |
 | playwright | Robert Rossen |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-12-10"
-  closing: null
+  closing: "1935-01-26"
 counts:
   previews: null
   performances: 58
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1934-12-10"
-      end: null
+      end: "1935-01-26"
       note: null
   pre_broadway:
     flagged: false
@@ -317,6 +317,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fielding"
+      performer: "Stephen Ker Appleby"
+      person_id: "101311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rover"
+      performer: "Bingo"
+      person_id: "pbp-bingo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major André"
+      performer: "Charles Drummond"
+      person_id: "16197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Washington\"; General Conway"
+      performer: "Charles Francis"
+      person_id: "16301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Andre"
+      performer: "John Hoyt"
+      person_id: "57761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alcock"
+      performer: "Victor Kilian"
+      person_id: "107189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Aide; Second Soldier"
+      performer: "Philip Robinson"
+      person_id: "89828"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -325,14 +374,33 @@ people:
       role: "director (staging)"
       name: "John Houseman"
       person_id: "57753"
+    - department: "direction"
+      role: "Staging"
+      name: "Herbert Biberman"
+      person_id: "46530"
+    - department: "direction"
+      role: "Staging"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Minuet Staging"
+      name: "Martha Graham"
+      person_id: "75091"
     - department: "design"
       role: "scenic designer"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
+    - department: "design"
+      role: "Scenic Design"
       name: "Kate Drain Lawson"
       person_id: "62023"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -368,7 +436,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -407,12 +474,13 @@ The play was produced by the Theatre Guild and staged by Herbert Biberman and Jo
 | --- | --- |
 | Opened | 1934-12-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-01-26 |
 | Performances | 58 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -422,12 +490,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "The Washington"; General Conway | Charles Francis |
 | A Captain | Philip Foster |
 | A Civilian | George Spaulding |
+| Alcock | Victor Kilian |
 | Alcock | Victor Killian |
+| An Aide; Second Soldier | Philip Robinson |
 | Andrew | Thaddeus Clancy |
 | Auntie | Florence Gerald |
 | Fielding | Stephen Appleby |
+| Fielding | Stephen Ker Appleby |
 | First Soldier | Alan Bandler |
 | General Conway | Charles Francis |
 | General George Washington | Philip Merivale |
@@ -441,6 +513,8 @@ No pre-Broadway engagement recorded.
 | Lady | Katherine Standing |
 | Lieut. Col. Lucifer Tench | Stanley Ridges |
 | Lieutenant Cutting | George Coulouris |
+| Major Andre | John Hoyt |
+| Major André | Charles Drummond |
 | Marquis de Lafayette | Edward Trevor |
 | Marty | Alexander Mirsky |
 | Mary Philipse | Margalo Gillmore |
@@ -455,6 +529,7 @@ No pre-Broadway engagement recorded.
 | Nick | Robert Thomsen |
 | Oscar | Hans Hansen |
 | Rafe | John Sennott |
+| Rover | Bingo |
 | Second Soldier | Philip Robinson |
 | Sir William Howe | Reginald Mason |
 | Spad | Alan Bunce |
@@ -470,6 +545,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -478,18 +557,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Minuet Staging | Martha Graham |
+| Staging | Herbert Biberman, John Houseman |
 | director (staging) | John Houseman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Kate Drain Lawson |
 | scenic designer | Kate Drain Lawson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -504,6 +587,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maxwell Anderson |
 | playwright | Maxwell Anderson |
 
 ## Box Office
@@ -527,7 +611,6 @@ Washington meets with Howe in a barn on Hay Island in the Delaware River. Howe w
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

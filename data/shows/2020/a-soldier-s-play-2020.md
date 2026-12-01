@@ -7,14 +7,14 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "2019-12-27"
   opening: "2020-01-21"
-  closing: null
+  closing: "2020-03-11"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 58
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "American Airlines Theatre"
       city: "New York"
       start: "2020-01-21"
-      end: null
+      end: "2020-03-11"
       note: null
   pre_broadway:
     flagged: false
@@ -149,7 +149,56 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Private C. J. Memphis"
+      performer: "J Alphonse Nicholson"
+      person_id: "49247"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Private James Wilkie; Private C. J. Memphis"
+      performer: "Michael Andreaus"
+      person_id: "78418"
+      covers: null
+      start: null
+      end: null
+    - character: "Private Louis Henson; Captain Richard Davenport"
+      performer: "Franklin Bongjio"
+      person_id: "36158"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant Byrd; Captain Wilcox"
+      performer: "Matthew Goodrich"
+      person_id: "76696"
+      covers: null
+      start: null
+      end: null
+    - character: "Corporal Bernard Cobb; Corporal Ellis; Private Tony Smalls"
+      performer: "Lorenzo Jackson"
+      person_id: "68568"
+      covers: null
+      start: null
+      end: null
+    - character: "Private First Class Melvin Peterson"
+      performer: "Warner Miller"
+      person_id: "109462"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Charles Taylor"
+      performer: "Lee Aaron Rosen"
+      person_id: "65546"
+      covers: null
+      start: null
+      end: null
+    - character: "Sergeant Vernon C. Waters"
+      performer: "Howard W Overshown"
+      person_id: "47558"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,6 +206,46 @@ people:
       role: "director"
       name: "Kenny Leon"
       person_id: "63500"
+    - department: "direction"
+      role: "Director"
+      name: "Kenny Leon"
+      person_id: "63500"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Cristina Angeles"
+      person_id: "pbp-cristinaangeles"
+    - department: "direction"
+      role: "Fight Choreographer"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Director of Marketing, Roundabout Theatre Company"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Adams Deputy Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Associate Artistic Director, Roundabout Theatre Company"
+      name: "Jill Rafson"
+      person_id: "pbp-jillrafson"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Christopher Nave"
+      person_id: "pbp-christophernave"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Artistic Director/CEO, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "lighting design"
       name: "Alan Lee Hughes"
@@ -169,8 +258,57 @@ people:
       role: "costume design"
       name: "Dede Ayite"
       person_id: "22756"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dede Ayite"
+      person_id: "22756"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Liam Mitchell"
+      person_id: "pbp-liammitchell"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jeremy Smith"
+      person_id: "pbp-jeremysmith"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Heather Stanley"
+      person_id: "pbp-heatherstanley"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joshua Benghiat"
+      person_id: "pbp-joshuabenghiat"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Tye Hunt Fitzgerald"
+      person_id: "pbp-tyehuntfitzgerald"
+  producers:
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "lark hackshaw"
+      person_id: "pbp-larkhackshaw"
+    - role: "Assistant Stage Manager"
+      name: "Benjamin E.C. Pfister"
+      person_id: "pbp-benjaminecpfister"
   orchestra: []
   replacements: []
 box_office:
@@ -333,7 +471,7 @@ awards:
     result: "nominated"
     recipient: "Allen Lee Hughes"
     recipient_type: "person"
-    person_id: null
+    person_id: "3786"
     productions:
       - "A Soldier's Play"
     production_ids:
@@ -361,13 +499,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -407,12 +541,13 @@ The drama won the 1982 Pulitzer Prize for Drama, among other accolades. It was t
 | --- | --- |
 | Opened | 2020-01-21 |
 | Previewed from | 2019-12-27 |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | 26 |
+| Closed | 2020-03-11 |
+| Performances | 58 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -430,6 +565,7 @@ No pre-Broadway engagement recorded.
 | Corporal Ellis | Warner Miller |
 | Lieutenant Byrd | Matthew Goodrich |
 | Lieutenant Byrd | Nate Mann |
+| Private C. J. Memphis | J Alphonse Nicholson |
 | Private C.J. Memphis | J Alphonse Nicholson |
 | Private First Class Melvin Peterson | Nnamdi Asomugha |
 | Private James Wilkie | Billy Eugene Jones |
@@ -444,7 +580,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Charles Taylor | Lee Aaron Rosen | Understudy/Swing |
+| Corporal Bernard Cobb; Corporal Ellis; Private Tony Smalls | Lorenzo Jackson | Understudy/Swing |
+| Lieutenant Byrd; Captain Wilcox | Matthew Goodrich | Understudy/Swing |
+| Private First Class Melvin Peterson | Warner Miller | Understudy/Swing |
+| Private James Wilkie; Private C. J. Memphis | Michael Andreaus | Understudy/Swing |
+| Private Louis Henson; Captain Richard Davenport | Franklin Bongjio | Understudy/Swing |
+| Sergeant Vernon C. Waters | Howard W Overshown | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -454,23 +602,55 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Deputy Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Artistic Director/CEO, Roundabout Theatre Company | Todd Haimes |
+| Assistant Director | Cristina Angeles |
+| Associate Artistic Director, Roundabout Theatre Company | Jill Rafson |
+| Director | Kenny Leon |
+| Director of Development, Roundabout Theatre Company | Christopher Nave |
+| Director of Marketing, Roundabout Theatre Company | Elizabeth Kandel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Fight Choreographer | Thomas Schall |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
 | director | Kenny Leon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Heather Stanley |
+| Assistant Set Designer | Jeremy Smith, Liam Mitchell |
+| Associate Lighting Designer | Joshua Benghiat |
+| Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Designer | Tye Hunt Fitzgerald |
+| Costume Design | Dede Ayite |
+| Lighting Design | Allen Lee Hughes |
+| Scenic Design | Derek McLane |
+| Sound Design | Dan Moses Schreier |
 | costume design | Dede Ayite |
 | lighting design | Alan Lee Hughes |
 | sound design | Dan Moses Schreier |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | SpotCo |
+| Casting | Jim Carnahan |
+| Company Manager | Kathryn McCumber |
+| Digital Marketing | Situation Interactive |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Benjamin E.C. Pfister |
+| Production Stage Manager | lark hackshaw |
 
 ## Orchestra
 
@@ -480,6 +660,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Howard W Overshown |
+| Playwright | Charles Fuller |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Matthew Frew |
 | set design | Derek McLane |
 
 ## Box Office
@@ -525,15 +712,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

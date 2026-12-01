@@ -121,10 +121,168 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "James Stewart"
+      person_id: "52180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Dunn"
+      person_id: "51433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bert Wheeler"
+      person_id: "9934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joe E Brown"
+      person_id: "56307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Buchanan"
+      person_id: "50107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ethel Britton"
+      person_id: "31952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Russell Gold"
+      person_id: "pbp-russellgold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marion Lorne"
+      person_id: "74127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frances Lawrence"
+      person_id: "34714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruth McDevitt"
+      person_id: "97314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lawrence Hayes"
+      person_id: "65311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wyrley Birch"
+      person_id: "112177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Allan Tower"
+      person_id: "3721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Philip Carlyle"
+      person_id: "pbp-philipcarlyle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thomas Hume"
+      person_id: "104543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thomas Coley"
+      person_id: "104399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anita Webb"
+      person_id: "pbp-anitawebb"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Helen Randall"
+      person_id: "45535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Kelly R.N."
+      performer: "Janet Tyler"
+      person_id: "52957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Dallas"
+      person_id: "pbp-marydallas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duane Wilson"
+      performer: "Jesse White"
+      person_id: "55135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert P Lieb"
+      person_id: "94631"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
@@ -133,11 +291,29 @@ people:
     - role: "producer"
       name: "Brock Pemberton"
       person_id: "13045"
+    - role: "Producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
   crew:
     - role: "stage manager"
       name: "Bradford Hatton"
       person_id: "12599"
     - role: "assistant stage manager"
+      name: "Helen Randall"
+      person_id: "45535"
+    - role: "Stage Manager"
+      name: "Bradford Hatton"
+      person_id: "12599"
+    - role: "Assistant Stage Manager"
+      name: "Robert Gist"
+      person_id: "94156"
+    - role: "Stage Manager"
+      name: "Ruth Storm"
+      person_id: "97431"
+    - role: "Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
+    - role: "Assistant Stage Manager"
       name: "Helen Randall"
       person_id: "45535"
   orchestra: []
@@ -210,6 +386,7 @@ Harvey is a 1944 play by the American playwright Mary Chase, who received the Pu
 | --- | --- |
 | Opened | 1944-11-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-01-15 |
 | Performances | 1,775 |
 | Intermissions | 0 |
@@ -226,6 +403,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Betty Chumley | Dora Clement |
+| Duane Wilson | Jesse White |
 | Duane Wilson | "ii" Jesse White |
 | E. J. Lofgren | Robert Gist |
 | Elwood P. Dowd | Frank Fay |
@@ -235,7 +413,28 @@ No pre-Broadway engagement recorded.
 | Mr. Peeples | Lawrence Hayes |
 | Mrs. Ethel Chauvenet | Frederica Going |
 | Myrtle Mae Simmons | Jane Van Duser |
+| Ruth Kelly R.N. | Janet Tyler |
 | Ruth Kelly, R.N. | Janet Tyler |
+| Unnamed role | Thomas Coley |
+| Unnamed role | Thomas Hume |
+| Unnamed role | Wyrley Birch |
+| Unnamed role | Ethel Britton |
+| Unnamed role | Frances Lawrence |
+| Unnamed role | Allan Tower |
+| Unnamed role | Helen Randall |
+| Unnamed role | Jack Buchanan |
+| Unnamed role | James Dunn |
+| Unnamed role | James Stewart |
+| Unnamed role | Joe E Brown |
+| Unnamed role | Lawrence Hayes |
+| Unnamed role | Marion Lorne |
+| Unnamed role | Robert P Lieb |
+| Unnamed role | Ruth McDevitt |
+| Unnamed role | Bert Wheeler |
+| Unnamed role | Anita Webb |
+| Unnamed role | Mary Dallas |
+| Unnamed role | Philip Carlyle |
+| Unnamed role | Russell Gold |
 | Veta Louise Simmons | Josephine Hull |
 | William R. Chumley, M.D. | Fred Irving Lewis |
 
@@ -245,13 +444,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Antoinette Perry |
 
 ## Design
 
@@ -263,6 +468,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Earl S Peed |
+| Company Manager | Clarence Taylor |
+| General Manager | Thomas Kilpatrick |
+| Press Representative | Thomas Kilpatrick |
+| Producer | Brock Pemberton |
 | associate press representative | Earl S Peed |
 | company manager | Clarence Taylor |
 | press representative | Thomas Kilpatrick |
@@ -272,6 +482,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Helen Randall, Robert Gist |
+| Stage Manager | Bradford Hatton, Paul Foley, Ruth Storm |
 | assistant stage manager | Helen Randall |
 | stage manager | Bradford Hatton |
 
@@ -283,6 +495,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Margaret Pemberton |
+| Music | Maurice Nitke Ensemble |
+| Playwright | Mary Chase |
+| Settings | John Root |
 | costume supervisor | Margaret Pemberton |
 | playwright | Mary Chase |
 | theatre owner / operator | William A Brady |

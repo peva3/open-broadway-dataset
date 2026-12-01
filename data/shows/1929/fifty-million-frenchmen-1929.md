@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Lyric Theatre"
+      city: "New York"
+      start: "1929-11-27"
+      end: "1930-07-05"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Lyric Theatre"
-        city: "London"
-        start: "1929-11-27"
-        end: "1930-07-05"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -723,6 +723,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Violet Hildegarde"
+      performer: "Helen Broderick"
+      person_id: "45032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcelle Fouchard"
+      performer: "Dorothy Day"
+      person_id: "24997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Zelli; Le Sahib Roussin"
+      performer: "Jean Del Val"
+      person_id: "53516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Rosen"
+      performer: "Annette Hoffman"
+      person_id: "5977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia"
+      performer: "Fifi Laimbeer"
+      person_id: "33753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys Carroll"
+      performer: "Bernice Mershon"
+      person_id: "9757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. De Vere"
+      performer: "Gertrude Mudge"
+      person_id: "40324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Cummins"
+      performer: "Jack Thompson"
+      person_id: "50703"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -735,6 +791,10 @@ people:
       role: "musical director"
       name: "Gene Salzer"
       person_id: "38032"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gene Salzer"
+      person_id: "38032"
     - department: "direction"
       role: "director"
       name: "Edgar M Woolley"
@@ -743,6 +803,14 @@ people:
       role: "choreographer"
       name: "Larry Ceballos"
       person_id: "64663"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Larry Ceballos"
+      person_id: "64663"
+    - department: "direction"
+      role: "Director"
+      name: "Monty Woolley"
+      person_id: "81761"
     - department: "design"
       role: "costume designer"
       name: "James Reynolds"
@@ -751,8 +819,23 @@ people:
       role: "scenic designer"
       name: "Norman Bel Geddes"
       person_id: "85359"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Reynolds"
+      person_id: "52087"
   producers:
     - role: "producer"
+      name: "E Ray Goetz"
+      person_id: "26210"
+    - role: "Producer"
       name: "E Ray Goetz"
       person_id: "26210"
   crew: []
@@ -787,12 +870,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -800,7 +881,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -818,7 +898,7 @@ sources:
 
 # Fifty Million Frenchmen
 
-*Original musical · opened 27 November 1929 at the Lyric Theatre, London*
+*Original musical · opened 27 November 1929 at the Lyric Theatre, New York*
 
 ## Summary
 
@@ -830,20 +910,17 @@ Fifty Million Frenchmen is a musical comedy with a book by Herbert Fields and mu
 | --- | --- |
 | Opened | 1929-11-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-07-05 |
 | Performances | 254 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Lyric Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Lyric Theatre | London | 1929-11-27 | 1930-07-05 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -927,15 +1004,21 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Chorus | Regis Geary |
 | Chorus | Sam Suchman |
 | Emmitt Carroll | Thurston Hall |
+| Gladys Carroll | Bernice Mershon |
+| Joe Zelli; Le Sahib Roussin | Jean Del Val |
 | Joyce Wheeler | Betty Compton |
 | Junior | Larry Jason |
 | Le Sahib Roussin | Jean Del Val |
 | Looloo Carroll | Genevieve Tobin |
 | Louis | Ignacio Martinetti |
 | Maitre d'Hotel at the Chateau Madrid | Oscar Magis |
+| Marcelle Fouchard | Dorothy Day |
 | May De Vere | Evelyn Hoey |
+| Michael Cummins | Jack Thompson |
 | Monsieur Pernasse | Mario Villani |
 | Mr. Ira Rosen | Robert Leonard |
+| Mrs. De Vere | Gertrude Mudge |
+| Mrs. Rosen | Annette Hoffman |
 | Oscar | Lou Duthers |
 | Performer | Dorothy Day |
 | Performer | Fifi Laimbeer |
@@ -947,7 +1030,9 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | "i" Robert Leonard |
 | Performer | Bernice Mershon |
 | Peter Forbes | William Gaxton |
+| Sylvia | Fifi Laimbeer |
 | The Grand Duke Ivan Ivanovitch of Russia | Manart Kippen |
+| Violet Hildegarde | Helen Broderick |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -955,10 +1040,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gene Salzer |
 | composer | Cole Porter |
 | musical director | Gene Salzer |
 
@@ -966,6 +1056,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Larry Ceballos |
+| Director | Monty Woolley |
 | choreographer | Larry Ceballos |
 | director | Edgar M Woolley |
 
@@ -973,6 +1065,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks Costume Company, James Reynolds |
+| Scenic Design | Norman Bel Geddes |
 | costume designer | James Reynolds |
 | scenic designer | Norman Bel Geddes |
 
@@ -980,6 +1074,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | E Ray Goetz |
 | producer | E Ray Goetz |
 
 ## Stage Crew
@@ -994,6 +1089,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Herbert Fields |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Production Supervisor | E Ray Goetz |
 | bookwriter | Herbert Fields |
 
 ## Box Office
@@ -1018,7 +1117,6 @@ On July 4, Peter is a dance-host at the Chateau Madrid. As all arrive, Billy and
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -1026,9 +1124,8 @@ On July 4, Peter is a dance-host at the Chateau Madrid. As all arrive, Billy and
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

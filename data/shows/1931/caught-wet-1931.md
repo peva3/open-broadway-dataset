@@ -115,12 +115,22 @@ people:
       role: "director (staging)"
       name: "Rachel Crothers"
       person_id: "90835"
+    - department: "direction"
+      role: "Staging"
+      name: "Rachel Crothers"
+      person_id: "90835"
   producers:
     - role: "producer"
       name: "John Golden"
       person_id: "57569"
+    - role: "Producer"
+      name: "John Golden"
+      person_id: "57569"
   crew:
     - role: "stage manager"
+      name: "Robert Burton"
+      person_id: "93826"
+    - role: "Stage Manager"
       name: "Robert Burton"
       person_id: "93826"
   orchestra: []
@@ -187,6 +197,7 @@ sources:
 | --- | --- |
 | Opened | 1931-11-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -220,6 +231,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -228,6 +243,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rachel Crothers |
 | director (staging) | Rachel Crothers |
 
 ## Design
@@ -238,6 +254,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Richard E French |
+| Press Representative | Jean Dalrymple |
+| Producer | John Golden |
 | general manager | Richard E French |
 | press representative | Jean Dalrymple |
 | producer | John Golden |
@@ -246,6 +265,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Robert Burton |
 | stage manager | Robert Burton |
 
 ## Orchestra
@@ -256,6 +276,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rachel Crothers |
 | playwright | Rachel Crothers |
 
 ## Box Office

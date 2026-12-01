@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-31"
-  closing: null
+  closing: "1933-04-29"
 counts:
   previews: null
   performances: 224
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1932-10-31"
-      end: null
+      end: "1933-04-29"
       note: null
   pre_broadway:
     flagged: false
@@ -101,11 +101,22 @@ people:
       role: "director (staging)"
       name: "Gilbert Miller"
       person_id: "40491"
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew: []
   orchestra: []
   replacements: []
@@ -141,7 +152,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -181,12 +191,13 @@ Williams's version opened at the St James's Theatre, London on May …
 | --- | --- |
 | Opened | 1932-10-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-04-29 |
 | Performances | 224 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -212,6 +223,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -220,17 +235,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gilbert Miller |
 
 ## Stage Crew
 
@@ -242,7 +261,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book Adaptation | Sidney Howard |
+| Source Material (from the French) | René Fauchois |
 
 ## Box Office
 
@@ -262,7 +284,6 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

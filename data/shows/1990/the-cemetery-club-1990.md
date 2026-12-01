@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-05-05"
   opening: "1990-05-15"
   closing: "1990-07-01"
 counts:
-  previews: null
+  previews: 10
   performances: 56
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Doris; Ida"
+      performer: "Judith Granite"
+      person_id: "60697"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucille; Mildred"
+      performer: "Lucille Patton"
+      person_id: "69937"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam"
+      performer: "Roger Serbagi"
+      person_id: "95460"
+      covers: null
+      start: null
+      end: null
+    - character: "Doris; Ida"
+      performer: "Catherine Wolf"
+      person_id: "15486"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,8 +118,16 @@ people:
       role: "composer (incidental music)"
       name: "Robert Dennis"
       person_id: "93980"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Robert Dennis"
+      person_id: "93980"
     - department: "direction"
       role: "director"
+      name: "Pamela Berlin"
+      person_id: "86611"
+    - department: "direction"
+      role: "Director"
       name: "Pamela Berlin"
       person_id: "86611"
     - department: "design"
@@ -114,6 +146,22 @@ people:
       role: "sound designer"
       name: "Scott T Anderson"
       person_id: "99069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lindsay W Davis"
+      person_id: "67865"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott T Anderson"
+      person_id: "99069"
   producers:
     - role: "executive producer"
       name: "Philip Rose"
@@ -121,11 +169,38 @@ people:
     - role: "producer (original producer)"
       name: "Yale Repertory Theatre"
       person_id: "112215"
+    - role: "Producer"
+      name: "Howard Hurst"
+      person_id: "pbp-howardhurst"
+    - role: "Executive Producer"
+      name: "Howard Hurst"
+      person_id: "pbp-howardhurst"
+    - role: "Producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Executive Producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
+      name: "David Brown"
+      person_id: "21566"
+    - role: "Producer"
+      name: "Sophie Hurst"
+      person_id: "pbp-sophiehurst"
+    - role: "Original Producer"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
   crew:
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
     - role: "stage manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "Production Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
   orchestra: []
@@ -179,11 +254,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -211,7 +283,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1990-05-15 |
-| Previewed from | — |
+| Previewed from | 1990-05-05 |
+| Previews | 10 |
 | Closed | 1990-07-01 |
 | Performances | 56 |
 | Intermissions | 0 |
@@ -240,24 +313,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Doris; Ida | Catherine Wolf | Understudy/Swing |
+| Doris; Ida | Judith Granite | Understudy/Swing |
+| Lucille; Mildred | Lucille Patton | Understudy/Swing |
+| Sam | Roger Serbagi | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Robert Dennis |
 | composer (incidental music) | Robert Dennis |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Pamela Berlin |
 | director | Pamela Berlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lindsay W Davis |
+| Lighting Design | Natasha Katz |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Scott T Anderson |
 | costume designer | Lindsay W Davis |
 | lighting designer | Natasha Katz |
 | scenic designer | John Lee Beatty |
@@ -267,6 +355,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Robb Lady |
+| Executive Producer | Howard Hurst, Philip Rose |
+| General Manager | Charlotte W Wilcox |
+| Original Producer | Yale Repertory Theatre |
+| Press Representative | The Joshua Ellis Office |
+| Producer | David Brown, Howard Hurst, Philip Rose, Sophie Hurst |
 | advertising | Inc. Serino Coyne |
 | company manager | Robb Lady |
 | executive producer | Philip Rose |
@@ -278,6 +373,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Barbara Mae Phillips |
+| Stage Manager | Charles Kindl |
 | production stage manager | Barbara Mae Phillips |
 | stage manager | Charles Kindl |
 
@@ -289,6 +386,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Joan Marcus |
+| Production Supervisor | Mortimer V Halpern |
+| Subsequently Produced | Cleveland Play House |
+| Technical Supervisor | Jeremiah Harris Associates |
+| Writer | Ivan Menchell |
 | playwright | Ivan Menchell |
 | production photographer | Joan Marcus |
 | production supervisor | Mortimer Halpern |
@@ -326,15 +428,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

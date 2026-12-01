@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-12-03"
   opening: "1966-12-08"
   closing: "1967-01-28"
 counts:
-  previews: null
+  previews: 4
   performances: 60
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1966-12-08"
       end: "1967-01-28"
@@ -142,12 +142,22 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Elizabeth Huddle"
+      person_id: "29616"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Hirsch"
+      person_id: "57730"
+    - department: "direction"
+      role: "Director"
       name: "John Hirsch"
       person_id: "57730"
     - department: "design"
@@ -158,10 +168,25 @@ people:
       role: "costume designer"
       name: "James Hart Stearns"
       person_id: "51626"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Hart Stearns"
+      person_id: "51626"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew: []
   orchestra: []
   replacements: []
@@ -194,11 +219,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -222,7 +244,7 @@ sources:
 
 # Yerma
 
-*Original play · opened 08 December 1966 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 08 December 1966 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -233,12 +255,13 @@ Yerma [ˈɟʝeɾma] is a play by the Spanish dramatist Federico García Lorca. I
 | Field | Value |
 | --- | --- |
 | Opened | 1966-12-08 |
-| Previewed from | — |
+| Previewed from | 1966-12-03 |
+| Previews | 4 |
 | Closed | 1967-01-28 |
 | Performances | 60 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -270,7 +293,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Elizabeth Huddle | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -280,12 +309,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Hirsch |
 | director | John Hirsch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Hart Stearns |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | James Hart Stearns |
 | scenic designer | David Hays |
 
@@ -293,6 +326,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -307,6 +341,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | W. S. Merwin |
+| Writer | Federico Garcia Lorca |
 | playwright | Frederico Garcia Lorca |
 
 ## Box Office
@@ -346,8 +382,6 @@ The scene begins near a hermitage high in the mountains, a place to which many b
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -355,7 +389,7 @@ The scene begins near a hermitage high in the mountains, a place to which many b
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

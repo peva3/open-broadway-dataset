@@ -122,6 +122,7 @@ The musical's 1956 Broadway production was a notable critical and popular succes
 | --- | --- |
 | Opened | 1964-05-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-06-28 |
 | Performances | 47 |
 | Intermissions | 1 |
@@ -140,6 +141,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

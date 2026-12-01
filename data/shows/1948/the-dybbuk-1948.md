@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1948-05-01"
       end: "1948-06-03"
@@ -59,8 +59,16 @@ people:
       role: "director"
       name: "Eugene Vakhtangov"
       person_id: "32462"
+    - department: "direction"
+      role: "Director"
+      name: "Eugene Vakhtangov"
+      person_id: "32462"
     - department: "design"
       role: "scenic designer"
+      name: "N Altman"
+      person_id: "83240"
+    - department: "design"
+      role: "Scenic Design"
       name: "N Altman"
       person_id: "83240"
   producers:
@@ -70,6 +78,12 @@ people:
     - role: "producer"
       name: "Incorporated"
       person_id: "103985"
+    - role: "Producer"
+      name: "Theatre Incorporated"
+      person_id: "pbp-theatreincorporated"
+    - role: "Producer"
+      name: "American Fund for Palestinian Institutions"
+      person_id: "pbp-americanfundforpalestinianinstitutions"
   crew: []
   orchestra: []
   replacements: []
@@ -130,7 +144,7 @@ sources:
 
 # The Dybbuk
 
-*Revival play · opened 01 May 1948 at the Broadway Theatre (Broadway), New York*
+*Revival play · opened 01 May 1948 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -143,11 +157,12 @@ The play, which depicts the possession of a young woman by the malicious spirit 
 | --- | --- |
 | Opened | 1948-05-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-06-03 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -168,6 +183,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -176,18 +195,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eugene Vakhtangov |
 | director | Eugene Vakhtangov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | N Altman |
 | scenic designer | N Altman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | American Fund for Palestinian Institutions, Theatre Incorporated |
 | producer | Incorporated |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -203,6 +225,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | H. N. Bialik |
+| Writer | S Ansky |
 | playwright | S Ansky |
 
 ## Box Office

@@ -101,6 +101,10 @@ people:
       role: "director"
       name: "Allan Davis"
       person_id: "3662"
+    - department: "direction"
+      role: "Director"
+      name: "Allan Davis"
+      person_id: "3662"
     - department: "design"
       role: "lighting designer"
       name: "Ben Edwards"
@@ -109,8 +113,23 @@ people:
       role: "costume designer"
       name: "Gene Coffin"
       person_id: "37914"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gene Coffin"
+      person_id: "37914"
   producers:
     - role: "producer"
+      name: "Eddie Rich"
+      person_id: "26809"
+    - role: "Producer"
       name: "Eddie Rich"
       person_id: "26809"
   crew:
@@ -118,6 +137,12 @@ people:
       name: "Joseph Olney"
       person_id: "59894"
     - role: "assistant stage manager"
+      name: "Roger Hamilton"
+      person_id: "95392"
+    - role: "Production Stage Manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "Assistant Stage Manager"
       name: "Roger Hamilton"
       person_id: "95392"
   orchestra: []
@@ -215,6 +240,7 @@ In 1965 the play was staged by the Edinburgh Gateway Company, directed by Victor
 | --- | --- |
 | Opened | 1956-02-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-02-25 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -246,6 +272,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,12 +284,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Allan Davis |
 | director | Allan Davis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Gene Coffin |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Gene Coffin |
 | lighting designer | Ben Edwards |
 
@@ -267,12 +301,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| General Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Eddie Rich |
 | producer | Eddie Rich |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Roger Hamilton |
+| Production Stage Manager | Joseph Olney |
 | assistant stage manager | Roger Hamilton |
 | production stage manager | Joseph Olney |
 
@@ -284,6 +323,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association with | Clifford Hayman |
+| Writer | Emlyn Williams |
 | playwright | Emlyn Williams |
 
 ## Box Office

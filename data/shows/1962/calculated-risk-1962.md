@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-10-29"
   opening: "1962-10-31"
   closing: "1963-05-11"
 counts:
-  previews: null
+  previews: 2
   performances: 221
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Franklin Cover"
+      person_id: "36160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James McQueen"
+      performer: "Alexander Clark Jr."
+      person_id: "2598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Hamilton"
+      person_id: "35530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alexander Clark Jr."
+      person_id: "2598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kenneth Harvey"
+      person_id: "63355"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert Montgomery"
+      person_id: "94562"
+    - department: "direction"
+      role: "Director"
       name: "Robert Montgomery"
       person_id: "94562"
     - department: "design"
@@ -148,6 +187,18 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary McKinley"
+      person_id: "76093"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "associate producer"
       name: "Lyn Austin"
@@ -158,6 +209,15 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Joseph Hayes"
+      person_id: "59661"
+    - role: "Producer"
+      name: "Howard Erskine"
+      person_id: "47400"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "stage manager"
       name: "Martin Ashe"
@@ -165,6 +225,12 @@ people:
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "Production Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
+    - role: "Stage Manager"
+      name: "Martin Ashe"
+      person_id: "75211"
   orchestra: []
   replacements: []
 box_office:
@@ -200,7 +266,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -227,7 +292,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1962-10-31 |
-| Previewed from | — |
+| Previewed from | 1962-10-29 |
+| Previews | 2 |
 | Closed | 1963-05-11 |
 | Performances | 221 |
 | Intermissions | 0 |
@@ -248,6 +314,7 @@ No pre-Broadway engagement recorded.
 | Harrison Bellows | John Beal |
 | Helen Bellows Armstone | Patricia Medina |
 | James McQueen | Alexander Clark |
+| James McQueen | Alexander Clark Jr. |
 | Jonathan Travis | Russell Collins |
 | Julian Armstone | Joseph Cotten |
 | Malcolm Turnbull | Roland Winters |
@@ -255,6 +322,10 @@ No pre-Broadway engagement recorded.
 | Quentin Armstone | Ben Hayes |
 | Rita Southard Armstone | Lois Markle |
 | Roger Parkhurst | Gene Blakely |
+| Unnamed role | Alexander Clark Jr. |
+| Unnamed role | Frank Hamilton |
+| Unnamed role | Franklin Cover |
+| Unnamed role | Kenneth Harvey |
 | Walter Dodds | John McQuade |
 | William Medlow | Gerald S O'Loughlin |
 
@@ -264,6 +335,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -272,12 +347,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Montgomery |
 | director | Robert Montgomery |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary McKinley |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Robert Randolph |
 | costume designer | Mary McKinley |
 | lighting designer | Tharon Musser |
 | scenic designer | Robert Randolph |
@@ -286,6 +365,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Press Representative | Lila Glaser King |
+| Casting | Terry Fay |
+| Company Manager | Edward H Davis |
+| General Manager | Clayre Ribner |
+| Press Representative | Harvey B Sabinson |
+| Producer | Howard Erskine, Joseph Hayes, Roger L Stevens |
 | advertising | Fred Golden |
 | associate press representative | Lila Glaser |
 | associate producer | Lyn Austin |
@@ -300,6 +386,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Paul Foley |
+| Stage Manager | Martin Ashe |
 | production stage manager | Paul A Foley |
 | stage manager | Martin Ashe |
 
@@ -311,6 +399,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a play by | Campbell Singer, George Ross |
+| Produced by Arrangement with | Peter Bridge |
+| Produced in Association with | Lyn Austin |
+| Writer | Joseph Hayes |
 | playwright | Joseph Hayes |
 | theatre owner / operator | The Shubert Organization |
 
@@ -332,7 +424,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Music Box Theatre"
+    - name: "City Center"
       city: "New York"
       start: "1952-05-15"
       end: "1953-01-31"
@@ -142,12 +142,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Michael Barnes; Newspaper Reporter; Tommy Turner; Wally Myers"
+      performer: "Gene Blakely"
+      person_id: "37902"
+      covers: null
+      start: null
+      end: null
+    - character: "Dean Frederick Damon; Ed Keller; Joe Ferguson"
+      performer: "Joseph Hardy"
+      person_id: "59653"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen Turner; Patricia Stanley"
+      performer: "Helen Harrelson"
+      person_id: "45260"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - department: "direction"
+      role: "Director"
       name: "Michael Gordon"
       person_id: "78712"
     - department: "design"
@@ -158,8 +180,19 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Melvin Bourne"
+      person_id: "78164"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+    - role: "Producer"
       name: "John Golden"
       person_id: "57569"
   crew:
@@ -172,8 +205,29 @@ people:
     - role: "stage manager"
       name: "Tom Hughes Sand"
       person_id: "105450"
+    - role: "Production Stage Manager"
+      name: "Billy Matthews"
+      person_id: "11573"
+    - role: "Stage Manager"
+      name: "Tom Hughes Sand"
+      person_id: "105450"
+    - role: "Assistant Stage Manager"
+      name: "Peter Harris"
+      person_id: "89211"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Gene Blakely"
+      person_id: "37902"
+      character: "\"Nutsy\" Miller"
+    - role: "Replacement Performer"
+      name: "Dorothy Blackburn"
+      person_id: "24882"
+      character: "Mrs. Blanche Damon"
+    - role: "Replacement Performer"
+      name: "Regina Wallace"
+      person_id: "92012"
+      character: "Myrtle Keller"
 box_office:
   source: null
   first_week: null
@@ -203,11 +257,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -230,7 +282,7 @@ sources:
 
 # The Male Animal
 
-*Revival play · opened 15 May 1952 at the Music Box Theatre, New York*
+*Revival play · opened 15 May 1952 at the City Center, New York*
 
 ## Summary
 
@@ -243,11 +295,12 @@ The film was based on a hit 1940 Broadway play of the same name written by James
 | --- | --- |
 | Opened | 1952-05-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-01-31 |
 | Performances | 317 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Music Box Theatre, New York |
+| Broadway theatre | City Center, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -279,7 +332,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dean Frederick Damon; Ed Keller; Joe Ferguson | Joseph Hardy | Understudy/Swing |
+| Ellen Turner; Patricia Stanley | Helen Harrelson | Understudy/Swing |
+| Michael Barnes; Newspaper Reporter; Tommy Turner; Wally Myers | Gene Blakely | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Nutsy" Miller | Gene Blakely | Replacement Performer |
+| Mrs. Blanche Damon | Dorothy Blackburn | Replacement Performer |
+| Myrtle Keller | Regina Wallace | Replacement Performer |
 
 ## Music
 
@@ -289,12 +354,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Gordon |
 | director | Michael Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Scenic Design | Melvin Bourne |
 | costume designer | Noel Taylor |
 | scenic designer | Melvin Bourne |
 
@@ -302,6 +370,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Richard E French |
+| Press Representative | Sol Jacobson |
+| Producer | John Golden |
 | company manager | Richard E French |
 | press representative | Sol Jacobson |
 | producer | John Golden |
@@ -310,6 +381,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter Harris |
+| Production Stage Manager | Billy Matthews |
+| Stage Manager | Tom Hughes Sand |
 | assistant stage manager | Peter Harris |
 | production stage manager | Billy Matthews |
 | stage manager | Tom Hughes Sand |
@@ -322,6 +396,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Supervisor | George Schaefer |
+| Writer | Elliott Nugent, James Thurber |
 | playwright | James Thurber |
 | theatre owner / operator | Lee Shubert |
 
@@ -345,14 +421,13 @@ The school's conservative trustees, led by Ed Keller, threaten to fire Tommy if 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

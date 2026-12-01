@@ -13,8 +13,8 @@ dates:
   opening: "2013-04-17"
   closing: "2013-07-28"
 counts:
-  previews: null
-  performances: 0
+  previews: 28
+  performances: 119
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -93,7 +93,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Remy Auberjonois"
+      person_id: "92110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shelley"
+      performer: "Lauren Blumenfeld"
+      person_id: "65061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timmy"
+      performer: "Alex Dreier"
+      person_id: "2475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scotty/Tim"
+      performer: "Jake Silbermann"
+      person_id: "51104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben"
+      performer: "Jonathan Walker"
+      person_id: "59214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Hector"
+      performer: "Gabriel Sloyer"
+      person_id: "37448"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ben; Mort"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Timmy"
+      performer: "Stephen McGahan"
+      person_id: "pbp-stephenmcgahan"
+      covers: null
+      start: null
+      end: null
+    - character: "Scotty/Tim; Jeff"
+      performer: "Jed Orlemann"
+      person_id: "54130"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie; Faye; Shelley"
+      performer: "Lori Wilner"
+      person_id: "68659"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,6 +167,34 @@ people:
       role: "director"
       name: "Lynne Meadow"
       person_id: "70508"
+    - department: "direction"
+      role: "Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kimberly Faith Hickman"
+      person_id: "pbp-kimberlyfaithhickman"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -121,6 +215,46 @@ people:
       role: "hair & wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jessica Paz"
+      person_id: "55191"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Nick Flinn"
+      person_id: "pbp-nickflinn"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -134,11 +268,32 @@ people:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
+    - role: "MTC Artistic Line Producer"
+      name: "Lisa McNulty"
+      person_id: "68030"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "MTC Artistic Producer"
+      name: "Mandy Greenfield"
+      person_id: "71853"
   crew:
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
     - role: "stage manager"
+      name: "Kelly Beaulieu"
+      person_id: "63071"
+    - role: "MTC Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Stage Manager"
       name: "Kelly Beaulieu"
       person_id: "63071"
   orchestra: []
@@ -311,10 +466,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -353,8 +506,9 @@ The Assembled Parties is a play written by Richard Greenberg. It relates the sto
 | --- | --- |
 | Opened | 2013-04-17 |
 | Previewed from | 2013-03-21 |
+| Previews | 28 |
 | Closed | 2013-07-28 |
-| Performances | unknown |
+| Performances | 119 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -368,6 +522,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ben | Jonathan Walker |
 | Ben | Sam Robards |
 | Faye | Judith Light |
 | Jeff | Jeremy Shamos |
@@ -377,12 +532,26 @@ No pre-Broadway engagement recorded.
 | Performer | Gabriel Sloyer |
 | Performer | Jake Silbermann |
 | Performer | Lauren Blumenfeld |
+| Scotty/Tim | Jake Silbermann |
+| Shelley | Lauren Blumenfeld |
+| Timmy | Alex Dreier |
+| Unnamed role | Remy Auberjonois |
+| Voice of Hector | Gabriel Sloyer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben; Mort | Tony Carlin | Understudy/Swing |
+| Julie; Faye; Shelley | Lori Wilner | Understudy/Swing |
+| Scotty/Tim; Jeff | Jed Orlemann | Understudy/Swing |
+| Timmy | Stephen McGahan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -392,12 +561,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kimberly Faith Hickman |
+| Director | Lynne Meadow |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | director | Lynne Meadow |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Nick Flinn |
+| Associate Costume Designer | Daniel Urlie |
+| Associate Scenic Designer | Jisun Kim |
+| Associate Sound Designer | Jessica Paz |
+| Costume Design | Jane Greenwood |
+| Hair & Wig Design | Tom Watson |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Designer | Angelina Avallone |
+| Original Music & Sound Design | Obadiah Eaves |
+| Scenic Design | Santo Loquasto |
 | costume designer | Jane Greenwood |
 | hair & wig designer | Tom Watson |
 | lighting designer | Peter Kaczorowski |
@@ -408,6 +594,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Erin Moeller |
+| General Press Representative | Aperture Public Relations |
+| MTC Artistic Line Producer | Lisa McNulty |
+| MTC Artistic Producer | Mandy Greenfield |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Producer | Manhattan+Theatre+Club |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 | producer (mtc artistic line producer) | Lisa McNulty |
@@ -417,6 +613,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Production Manager | Joshua Helman |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | Kelly Beaulieu |
 | production stage manager | Barclay Stiff |
 | stage manager | Kelly Beaulieu |
 
@@ -428,6 +627,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Richard Greenberg |
+| Production Photographer | Joan Marcus |
 | playwright | Richard Greenberg |
 
 ## Box Office
@@ -470,12 +671,9 @@ In 1980, the Bascov family gets together to celebrate Christmas. They are Jewish
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

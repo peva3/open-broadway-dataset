@@ -142,12 +142,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Second Bellhop; Waiter"
+      performer: "Jon Richards"
+      person_id: "59059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Visitor; Evans"
+      performer: "Martin Tarby"
+      person_id: "75376"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Harry Ellerbe"
+      person_id: "43934"
+    - department: "direction"
+      role: "Staging"
       name: "Harry Ellerbe"
       person_id: "43934"
     - department: "design"
@@ -158,8 +176,29 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Guy Kent"
+      person_id: "42343"
   producers:
     - role: "producer"
+      name: "Blair Walliser"
+      person_id: "11702"
+    - role: "Producer"
+      name: "Eugene Paul"
+      person_id: "pbp-eugenepaul"
+    - role: "Producer"
+      name: "William I. Kaufman"
+      person_id: "pbp-williamikaufman"
+    - role: "Producer"
       name: "Blair Walliser"
       person_id: "11702"
   crew: []
@@ -227,6 +266,7 @@ sources:
 | --- | --- |
 | Opened | 1953-04-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-04-25 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -243,6 +283,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Visitor | Martin Tarby |
+| A Visitor; Evans | Martin Tarby |
 | Bellhop | Lee Krieger |
 | Bubbles LeTroy | Roslyn Valero |
 | Ed Glennon | Heywood Hale Broun |
@@ -256,6 +297,7 @@ No pre-Broadway engagement recorded.
 | Priscilla | Joel Wesley |
 | Reporter | John O'Hare |
 | Second Bellhop | Jon Richards |
+| Second Bellhop; Waiter | Jon Richards |
 | Sonny Bannerman | Bruce Gordon |
 | Two-Gun Anderson | Arthur Tell |
 
@@ -265,6 +307,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -273,12 +319,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Ellerbe |
 | director (staging) | Harry Ellerbe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Guy Kent |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Guy Kent |
 | scenic designer | Ralph Alswang |
 
@@ -286,6 +336,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Blair Walliser, Eugene Paul, William I. Kaufman |
 | producer | Blair Walliser |
 
 ## Stage Crew
@@ -300,6 +351,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John G Fuller |
 | playwright | John G Fuller |
 
 ## Box Office

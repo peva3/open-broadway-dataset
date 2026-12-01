@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-04-21"
   opening: "1983-04-28"
   closing: "1983-04-28"
 counts:
-  previews: null
+  previews: 7
   performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1983-04-28"
       end: "1983-04-28"
@@ -72,7 +72,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Ben Hammerstein; Walter Bellmon"
+      performer: "Thomas Carlin"
+      person_id: "104386"
+      covers: null
+      start: null
+      end: null
+    - character: "Lenny Keller"
+      performer: "Jon Polito"
+      person_id: "59057"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,10 +92,22 @@ people:
       role: "composer (incidental music)"
       name: "Michael Dansicker"
       person_id: "78581"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Michael Dansicker"
+      person_id: "78581"
     - department: "direction"
       role: "director"
       name: "Jack Hofsiss"
       person_id: "50335"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Hofsiss"
+      person_id: "50335"
+    - department: "direction"
+      role: "Director of Finance & Marketing"
+      name: "James C. Ezzes"
+      person_id: "pbp-jamescezzes"
     - department: "design"
       role: "lighting designer"
       name: "Beverly Emmons"
@@ -104,6 +128,22 @@ people:
       role: "sound designer"
       name: "Louis Shapiro"
       person_id: "69262"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Julie Weiss"
+      person_id: "61252"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Louis Shapiro"
+      person_id: "69262"
   producers:
     - role: "producer"
       name: "John Roach"
@@ -111,6 +151,33 @@ people:
     - role: "associate producer"
       name: "Marc E Platt"
       person_id: "71998"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Ray Larsen"
+      person_id: "pbp-raylarsen"
+    - role: "Producer"
+      name: "William J. Meloche"
+      person_id: "pbp-williamjmeloche"
+    - role: "Producer"
+      name: "Patrick S. Brigham"
+      person_id: "pbp-patricksbrigham"
+    - role: "Producer"
+      name: "John Roach"
+      person_id: "58439"
+    - role: "Associate Producer"
+      name: "Marc Platt"
+      person_id: "72040"
+    - role: "Associate Producer"
+      name: "Sander Jacobs"
+      person_id: "pbp-sanderjacobs"
+    - role: "Associate Producer"
+      name: "Tommy DeMaio"
+      person_id: "105720"
   crew:
     - role: "stage manager"
       name: "Mark Schorr"
@@ -118,6 +185,12 @@ people:
     - role: "production stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Production Stage Manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
+    - role: "Stage Manager"
+      name: "Mark Schorr"
+      person_id: "74794"
   orchestra: []
   replacements: []
 box_office:
@@ -149,12 +222,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -173,19 +243,20 @@ sources:
 
 # Total Abandon
 
-*Original play · opened 28 April 1983 at the Booth Theatre (Broadway), New York*
+*Original play · opened 28 April 1983 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1983-04-28 |
-| Previewed from | — |
+| Previewed from | 1983-04-21 |
+| Previews | 7 |
 | Closed | 1983-04-28 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -207,24 +278,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben Hammerstein; Walter Bellmon | Thomas Carlin | Understudy/Swing |
+| Lenny Keller | Jon Polito | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Michael Dansicker |
 | composer (incidental music) | Michael Dansicker |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Hofsiss |
+| Director of Finance & Marketing | James C. Ezzes |
 | director | Jack Hofsiss |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Julie Weiss |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | David Jenkins |
+| Sound Design | Louis Shapiro |
 | costume designer | Julie Weiss |
 | lighting designer | Beverly Emmons |
 | poster designer | Frank Verlizzo |
@@ -235,6 +320,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Marc Platt, Sander Jacobs, Tommy DeMaio |
+| Casting | Johnson Liff Associates |
+| Company Manager | Susan Gustafson |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Producer | Elizabeth I McCann, John Roach, Nelle Nugent, Patrick S. Brigham, Ray Larsen, William J. Meloche |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Marc E Platt |
 | casting | Johnson Liff Associates |
@@ -247,6 +339,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ruth E Rinklin |
+| Stage Manager | Mark Schorr |
 | production stage manager | Ruth E Rinklin |
 | stage manager | Mark Schorr |
 
@@ -258,6 +352,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Perry Street Theatre production, developed with members of this production team, was funded by | Disney Theatrical Productions |
+| Photographer | Martha Swope |
+| Poster Design | Frank Verlizzo |
+| Production Coordinator | Mary T Nealon |
+| Speech Consultant | Tim Monich |
+| Writer | Larry Atlas |
 | playwright | Larry Atlas |
 | production coordinator | Mary T Nealon |
 | production photographer | Martha Swope |
@@ -282,8 +382,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -291,7 +389,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

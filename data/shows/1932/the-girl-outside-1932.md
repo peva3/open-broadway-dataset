@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-24"
-  closing: null
+  closing: "1932-10-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1932-10-24"
-      end: null
+      end: "1932-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -73,12 +73,23 @@ people:
       role: "director (staging)"
       name: "Priestly Morrison"
       person_id: "90400"
+    - department: "direction"
+      role: "Staging"
+      name: "Priestly Morrison"
+      person_id: "90400"
     - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
   producers:
     - role: "producer"
+      name: "Alfred E Aarons"
+      person_id: "2924"
+    - role: "Producer"
       name: "Alfred E Aarons"
       person_id: "2924"
   crew: []
@@ -117,7 +128,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -147,12 +157,13 @@ sources:
 | --- | --- |
 | Opened | 1932-10-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-10-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -174,6 +185,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -182,18 +197,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Priestly Morrison |
 | director (staging) | Priestly Morrison |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alfred E Aarons |
 | producer | Alfred E Aarons |
 
 ## Stage Crew
@@ -208,6 +226,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John King Hodges, Samuel Merwin |
 | playwright | Samuel Merwin |
 
 ## Box Office
@@ -228,7 +247,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1974-10-06"
       end: "1974-11-30"
@@ -324,7 +324,157 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Grip"
+      performer: "John Almberg"
+      person_id: "56767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty; Phyllis Foster"
+      performer: "Cheryl Armstrong"
+      person_id: "17490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddie; Grip"
+      performer: "Roger Bigelow"
+      person_id: "95354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grip"
+      performer: "George Blackwell"
+      person_id: "38387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grip"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grip"
+      performer: "Gerard Brentte"
+      person_id: "40026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grip"
+      performer: "Lonnie Burr"
+      person_id: "68483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grip"
+      performer: "Chet D'Elia"
+      person_id: "17570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grip"
+      performer: "Igors Gavon"
+      person_id: "48113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grip"
+      performer: "Jonathan Miele"
+      person_id: "59169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grip"
+      performer: "Don Percassi"
+      person_id: "24063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grip; Serge"
+      performer: "Frank Root"
+      person_id: "35907"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "William Desmond Taylor"
+      performer: "Roger Bigelow"
+      person_id: "95354"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie"
+      performer: "George Blackwell"
+      person_id: "38387"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Kleinman"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Muldoon"
+      performer: "Lonnie Burr"
+      person_id: "68483"
+      covers: null
+      start: null
+      end: null
+    - character: "Mack Sennett"
+      performer: "Igors Gavon"
+      person_id: "48113"
+      covers: null
+      start: null
+      end: null
+    - character: "Lottie Ames"
+      performer: "Patricia Michaels"
+      person_id: "87055"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Fox"
+      performer: "Jonathan Miele"
+      person_id: "59169"
+      covers: null
+      start: null
+      end: null
+    - character: "Wally"
+      performer: "Don Percassi"
+      person_id: "24063"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Wyman"
+      performer: "Frank Root"
+      person_id: "35907"
+      covers: null
+      start: null
+      end: null
+    - character: "Ella"
+      performer: "L J Rose"
+      person_id: "64352"
+      covers: null
+      start: null
+      end: null
+    - character: "Mabel Normand"
+      performer: "Marie Santell"
+      person_id: "73687"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -348,6 +498,26 @@ people:
       role: "associate conductor"
       name: "Skip Redwine"
       person_id: "100388"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Skip Redwine"
+      person_id: "100388"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Incidental and Dance music"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "associate choreographer"
       name: "Buddy Schwab"
@@ -356,6 +526,18 @@ people:
       role: "director/choreographer"
       name: "Gower Champion"
       person_id: "41384"
+    - department: "direction"
+      role: "Director"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Buddy Schwab"
+      person_id: "13440"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -372,6 +554,22 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -380,6 +578,12 @@ people:
       name: "Edwin H Morris"
       person_id: "28495"
     - role: "associate producer"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
       name: "Jack Schlissel"
       person_id: "50635"
   crew:
@@ -392,6 +596,15 @@ people:
     - role: "stage manager"
       name: "Tony Manzi"
       person_id: "105924"
+    - role: "Production Stage Manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
+    - role: "Stage Manager"
+      name: "Tony Manzi"
+      person_id: "105924"
+    - role: "Assistant Stage Manager"
+      name: "Pat Trott"
+      person_id: "86876"
   orchestra: []
   replacements: []
 box_office:
@@ -423,12 +636,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -447,7 +658,7 @@ sources:
 
 # Mack & Mabel
 
-*Original musical · opened 06 October 1974 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 06 October 1974 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -455,11 +666,12 @@ sources:
 | --- | --- |
 | Opened | 1974-10-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1974-11-30 |
 | Performances | 66 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -487,11 +699,23 @@ No pre-Broadway engagement recorded.
 | Bathing Beauty | Prudence Darby |
 | Bathing Beauty | Rita Rudner |
 | Bathing Beauty | Sandahl Bergman |
+| Bathing Beauty; Phyllis Foster | Cheryl Armstrong |
 | Charlie Muldoon | Christopher Murney |
 | Eddie | Stanley Simmonds |
 | Ella | Nancy C Evers |
 | Frank Wyman | Jerry Dodge |
+| Freddie; Grip | Roger Bigelow |
+| Grip | Chet D'Elia |
+| Grip | Don Percassi |
+| Grip | Frank Bouley |
 | Grip | Frank Root |
+| Grip | George Blackwell |
+| Grip | Gerard Brentte |
+| Grip | Igors Gavon |
+| Grip | John Almberg |
+| Grip | Jonathan Miele |
+| Grip | Lonnie Burr |
+| Grip; Serge | Frank Root |
 | Grips | Chet D'Elia |
 | Grips | Don Percassi |
 | Grips | Frank Bouley |
@@ -517,12 +741,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie Muldoon | Lonnie Burr | Understudy/Swing |
+| Eddie | George Blackwell | Understudy/Swing |
+| Ella | L J Rose | Understudy/Swing |
+| Frank Wyman | Frank Root | Understudy/Swing |
+| Lottie Ames | Patricia Michaels | Understudy/Swing |
+| Mabel Normand | Marie Santell | Understudy/Swing |
+| Mack Sennett | Igors Gavon | Understudy/Swing |
+| Mr. Fox | Jonathan Miele | Understudy/Swing |
+| Mr. Kleinman | Frank Bouley | Understudy/Swing |
+| Wally | Don Percassi | Understudy/Swing |
+| William Desmond Taylor | Roger Bigelow | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Skip Redwine |
+| Incidental and Dance music | John Morris |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Donald Pippin |
+| Vocal Arrangements | Donald Pippin |
 | associate conductor | Skip Redwine |
 | composer | Jerry Herman |
 | dance/incidental music | John Morris |
@@ -533,6 +778,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Buddy Schwab |
+| Choreographer | Gower Champion |
+| Director | Gower Champion |
 | associate choreographer | Buddy Schwab |
 | director/choreographer | Gower Champion |
 
@@ -540,6 +788,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Stylist | Ted Azar |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Robin Wagner |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Tharon Musser |
 | scenic designer | Robin Wagner |
@@ -549,6 +801,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Associate Producer | Jack Schlissel |
+| Casting | Howard Feuer, Lucia Victor |
+| Press Representative | Bud Westman, Joshua Ellis |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | associate producer | Jack Schlissel |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -560,6 +817,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Pat Trott |
+| Production Stage Manager | Marnel Sumner |
+| Stage Manager | Tony Manzi |
 | assistant stage manager | Pat Trott |
 | production stage manager | Marnel Sumner |
 | stage manager | Tony Manzi |
@@ -572,6 +832,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Audio Consultant | Abe Jacob |
+| Based On An Idea | Leonard Spielglass |
+| Book | Michael Stewart |
+| Dance Captain | Sandra Brewer |
+| FIlm Coordinator | Andy Stein |
+| Lyrics | Jerry Herman |
+| Music | Jerry Herman |
+| Produced in Association with | Edwin H Morris |
+| Production Supervisor | Lucia Victor |
 | assistant to miss musser | Richard Winkler |
 | assistant to miss zipprodt | Ben Benson |
 | assistant to mr. champion | Pat Cummings |
@@ -600,7 +869,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -608,7 +876,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

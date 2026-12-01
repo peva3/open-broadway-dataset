@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1951-01-29"
       end: "1951-03-10"
@@ -289,7 +289,96 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Amy Spettigue"
+      performer: "Allyn Ann McLerie"
+      person_id: "3894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jack Warren Konzal"
+      person_id: "pbp-jackwarrenkonzal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Wilkinson"
+      performer: "James C Lane"
+      person_id: "51284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reggie; Singer"
+      performer: "Ralph Lowe"
+      person_id: "91113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia; Singer"
+      performer: "Irene Weston"
+      person_id: "48583"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sir Francis Chesney"
+      performer: "John Fortna"
+      person_id: "57473"
+      covers: null
+      start: null
+      end: null
+    - character: "Charley Wykeham"
+      performer: "Jack Warren Konzal"
+      person_id: "pbp-jackwarrenkonzal"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack Chesney"
+      performer: "Ralph Lowe"
+      person_id: "91113"
+      covers: null
+      start: null
+      end: null
+    - character: "Photographer; Reggie"
+      performer: "Reggie Powers"
+      person_id: "91974"
+      covers: null
+      start: null
+      end: null
+    - character: "Donna Lucia D'Alvadorez"
+      performer: "Ann Richards"
+      person_id: "5394"
+      covers: null
+      start: null
+      end: null
+    - character: "Wilkinson"
+      performer: "Ernest Taylor"
+      person_id: "31589"
+      covers: null
+      start: null
+      end: null
+    - character: "Kitty Verdun"
+      performer: "Lita Terris"
+      person_id: "68096"
+      covers: null
+      start: null
+      end: null
+    - character: "Amy Spettigue"
+      performer: "Irene Weston"
+      person_id: "48583"
+      covers: null
+      start: null
+      end: null
+    - character: "Brassett"
+      performer: "Paul Wolff"
+      person_id: "88099"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -309,6 +398,22 @@ people:
       role: "vocal music arranger"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "music"
+      role: "Musical Director"
+      name: "Edward Scott"
+      person_id: "28279"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -325,8 +430,24 @@ people:
       role: "assistant to the director"
       name: "Robert Griffith"
       person_id: "94178"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
     - department: "design"
       role: "scenic designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Design"
       name: "David Ffolkes"
       person_id: "21728"
   producers:
@@ -339,6 +460,9 @@ people:
     - role: "assistant to the producer"
       name: "Ira Bernstein"
       person_id: "48351"
+    - role: "Producer"
+      name: "Feuer Martin &amp; Rickard"
+      person_id: "pbp-feuermartinamprickard"
   crew:
     - role: "production stage manager"
       name: "Dan Sattler"
@@ -347,6 +471,15 @@ people:
       name: "Howard Lenters"
       person_id: "47467"
     - role: "assistant stage manager"
+      name: "John Martin"
+      person_id: "58071"
+    - role: "Production Stage Manager"
+      name: "Dan W Sattler"
+      person_id: "20764"
+    - role: "Stage Manager"
+      name: "Howard Lenters"
+      person_id: "47467"
+    - role: "Assistant Stage Manager"
       name: "John Martin"
       person_id: "58071"
   orchestra: []
@@ -380,11 +513,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -407,7 +538,7 @@ sources:
 
 # Where's Charley?
 
-*Original musical · opened 29 January 1951 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 29 January 1951 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -419,11 +550,12 @@ Where's Charley? is a musical with music and lyrics by Frank Loesser and book by
 | --- | --- |
 | Opened | 1951-01-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-03-10 |
 | Performances | 48 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -434,6 +566,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Amy Spettigue | Allyn Ann McLerie |
 | Amy Spettigue | Allyn McLerie |
 | Brassett | John Lynds |
 | Charley Wykeham | Ray Bolger |
@@ -449,12 +582,16 @@ No pre-Broadway engagement recorded.
 | Dancer | Nancy Pearson |
 | Dancer | Ray Johnson |
 | Dancer | Reggie Powers |
+| Dancer | Jack Warren Konzal |
 | Donna Lucia D'Alvadorez | Rose Ingraham |
 | Jack Chesney | Robert Shackleton |
 | Kitty Verdun | Betty Oakes |
 | Mr. Spettigue | Horace Cooper |
 | Patricia | Irene Weston |
+| Patricia; Singer | Irene Weston |
+| Photographer; Wilkinson | James C Lane |
 | Reggie | Ralph Lowe |
+| Reggie; Singer | Ralph Lowe |
 | Singer | Dorothy Juden |
 | Singer | Ernest Taylor |
 | Singer | Forrest Carter |
@@ -476,12 +613,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amy Spettigue | Irene Weston | Understudy/Swing |
+| Brassett | Paul Wolff | Understudy/Swing |
+| Charley Wykeham | Jack Warren Konzal | Understudy/Swing |
+| Donna Lucia D'Alvadorez | Ann Richards | Understudy/Swing |
+| Jack Chesney | Ralph Lowe | Understudy/Swing |
+| Kitty Verdun | Lita Terris | Understudy/Swing |
+| Photographer; Reggie | Reggie Powers | Understudy/Swing |
+| Sir Francis Chesney | John Fortna | Understudy/Swing |
+| Wilkinson | Ernest Taylor | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Hans Spialek, Ted Royal |
+| Musical Director | Edward Scott |
+| Vocal Arrangements | Herbert Greene |
 | lyricist | Frank Loesser |
 | musical director | Edward Scott |
 | orchestrator | Hans Spialek |
@@ -491,6 +645,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Director | George Abbott |
 | assistant to the choreographer | Marge Ellis |
 | assistant to the director | Robert Griffith |
 | choreographer | George Balanchine |
@@ -500,12 +656,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Scenic Design | David Ffolkes |
 | scenic designer | David Ffolkes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Otto Hartman |
+| Press Representative | Harvey B Sabinson, Karl N Bernstein |
+| Producer | Feuer Martin &amp; Rickard |
 | assistant to the producer | Ira Bernstein |
 | general manager | Otto Hartman |
 | press representative | Harvey B Sabinson |
@@ -516,6 +677,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Martin |
+| Production Stage Manager | Dan W Sattler |
+| Stage Manager | Howard Lenters |
 | assistant stage manager | John Martin |
 | production stage manager | Dan Sattler |
 | stage manager | Howard Lenters |
@@ -528,6 +692,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play "Charley's Aunt" | Brandon Thomas |
+| Book | George Abbott |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
 | assistant to david ffolkes | Frank Thompson |
 | bookwriter | George Abbott |
 | source material (based on play) | Brandon Thomas |
@@ -558,14 +726,13 @@ In a garden, Charley is returning from having …
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

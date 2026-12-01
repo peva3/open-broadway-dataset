@@ -13,8 +13,8 @@ dates:
   opening: "2011-03-06"
   closing: "2011-05-29"
 counts:
-  previews: null
-  performances: 0
+  previews: 28
+  performances: 97
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -93,7 +93,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "James Daley; Tom Daley"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "George Sikowski; Phil Romano"
+      performer: "Don Harvey"
+      person_id: "23987"
+      covers: null
+      start: null
+      end: null
+    - character: "Coach"
+      performer: "Stephen Rowe"
+      person_id: "101391"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -109,6 +127,18 @@ people:
       role: "fight director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Cindy Tolan"
+      person_id: "18270"
     - department: "design"
       role: "associate sound designer"
       name: "Drew Levy"
@@ -145,10 +175,79 @@ people:
       role: "assistant sound designer"
       name: "Will Pickens"
       person_id: "110030"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Wilson Chin"
+      person_id: "111878"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Keri Thibodeau"
+      person_id: "63548"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Will Pickens"
+      person_id: "110030"
   producers:
     - role: "producer"
       name: "Frederick Zollo"
       person_id: "37103"
+    - role: "Producer"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Shelter Island Enterprises"
+      person_id: "pbp-shelterislandenterprises"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "James P. MacGilvray"
+      person_id: "pbp-jamespmacgilvray"
+    - role: "Producer"
+      name: "Orin Wolf"
+      person_id: "86137"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Producer"
+      name: "Second Chance Productions"
+      person_id: "pbp-secondchanceproductions"
+    - role: "Producer"
+      name: "Brannon Wiles"
+      person_id: "12689"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Lucky VIII"
+      person_id: "69989"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -159,6 +258,15 @@ people:
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
+      name: "Cambra Overend"
+      person_id: "14031"
   orchestra: []
   replacements: []
 box_office:
@@ -269,10 +377,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -310,8 +416,9 @@ That Championship Season is a 1972 play by Jason Miller. It was the recipient of
 | --- | --- |
 | Opened | 2011-03-06 |
 | Previewed from | 2011-02-09 |
+| Previews | 28 |
 | Closed | 2011-05-29 |
-| Performances | unknown |
+| Performances | 97 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bernard B. Jacobs Theatre, New York |
@@ -339,7 +446,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Coach | Stephen Rowe | Understudy/Swing |
+| George Sikowski; Phil Romano | Don Harvey | Understudy/Swing |
+| James Daley; Tom Daley | Peter Bradbury | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -351,6 +466,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Cindy Tolan |
+| Director | Gregory Mosher |
+| Fight Director | Rick Sordelet |
 | director | Gregory Mosher |
 | fight director | Rick Sordelet |
 
@@ -358,6 +476,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Keri Thibodeau |
+| Assistant Scenic Designer | Mikiko Suzuki MacAdams, Wilson Chin |
+| Assistant Sound Designer | Will Pickens |
+| Associate Costume Designer | Wade Laboissonniere |
+| Associate Sound Designer | Drew Levy |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Peter Kaczorowski |
+| Sound Design | Scott Lehrer |
 | assistant lighting designer | Keri L Thibodeau |
 | assistant scenic designer | Mikiko Suzuki MacAdams |
 | assistant sound designer | Will Pickens |
@@ -372,6 +498,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Lisa M Poyer |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Amy Kass, Chris Boneau, Matt Polk |
+| Producer | Brannon Wiles, Frederick Zollo, James P. MacGilvray, Lucky VIII, Orin Wolf, Robert Cole, Scott M. Delman, Second Chance Productions, Shelter Island Enterprises, The Shubert Organization, Weinstein Live Entertainment |
 | advertising | Inc. Spotco |
 | casting | Cindy Tolan |
 | general manager | Lisa M Poyer |
@@ -383,6 +515,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Jane Grey-Jones |
+| Stage Manager | Cambra Overend |
 | production manager | Aurora Productions |
 | production stage manager | Jane Grey |
 | stage manager | Cambra Overend |
@@ -395,6 +530,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Lisa M Poyer, Robert Cole Productions, Inc. |
+| Original Music | Michael Barrett |
+| Photographer | Joan Marcus |
+| Playwright | Jason Miller |
+| Set Design | Michael Yeargan |
 | playwright | Jason Miller |
 | production photographer | Joan Marcus |
 
@@ -429,14 +569,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

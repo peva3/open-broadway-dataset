@@ -101,6 +101,10 @@ people:
       role: "director"
       name: "Jacob Mestel"
       person_id: "50888"
+    - department: "direction"
+      role: "Director"
+      name: "Jacob Mestel"
+      person_id: "50888"
     - department: "design"
       role: "lighting designer"
       name: "Moe Hack"
@@ -109,10 +113,21 @@ people:
       role: "scenic designer"
       name: "Wood McLane"
       person_id: "112098"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Wood McLane"
+      person_id: "112098"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Moe Hack"
+      person_id: "81456"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -186,6 +201,7 @@ Awake and Sing! is a drama play written by American playwright Clifford Odets. T
 | --- | --- |
 | Opened | 1938-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-04-09 |
 | Performances | 95 |
 | Intermissions | 0 |
@@ -217,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -225,12 +245,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jacob Mestel |
 | director | Jacob Mestel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Moe Hack |
+| Scenic Design | Wood McLane |
 | lighting designer | Moe Hack |
 | scenic designer | Wood McLane |
 
@@ -238,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Theatre Project of The WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -250,7 +274,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Adaptation | Chaver Paver |
+| Writer | Clifford Odets |
 
 ## Box Office
 

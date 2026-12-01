@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-04-11"
   opening: "1988-04-28"
   closing: "1988-06-25"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1988-04-28"
       end: "1988-06-25"
@@ -247,7 +247,114 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gregor Vassey; Ensemble"
+      performer: "Neal Benari"
+      person_id: "84002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nickolai; Ensemble"
+      performer: "Kurt Johns"
+      person_id: "64219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold; Ensemble"
+      performer: "Eric Johnson"
+      person_id: "31176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Svetlana"
+      performer: "Marcia Mitzman"
+      person_id: "pbp-marciamitzman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe; Ensemble"
+      performer: "Richard Muenz"
+      person_id: "92996"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Karen Babcock"
+      person_id: "61757"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Craig Wells"
+      person_id: "20007"
+      covers: null
+      start: null
+      end: null
+    - character: "Florence; Svetlana"
+      performer: "Ann Crumb"
+      person_id: "5231"
+      covers: null
+      start: null
+      end: null
+    - character: "Molokov"
+      performer: "David Cryer"
+      person_id: "21649"
+      covers: null
+      start: null
+      end: null
+    - character: "Anatoly"
+      performer: "Paul Harman"
+      person_id: "87672"
+      covers: null
+      start: null
+      end: null
+    - character: "Freddie"
+      performer: "Kurt Johns"
+      person_id: "64219"
+      covers: null
+      start: null
+      end: null
+    - character: "Florence"
+      performer: "Judy McLane"
+      person_id: "60804"
+      covers: null
+      start: null
+      end: null
+    - character: "Anatoly"
+      performer: "Richard Muenz"
+      person_id: "92996"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter"
+      performer: "Kip Niven"
+      person_id: "63901"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Florence"
+      performer: "Chrystal Pennington"
+      person_id: "18196"
+      covers: null
+      start: null
+      end: null
+    - character: "Arbiter"
+      performer: "Alex Santoriello"
+      person_id: "2544"
+      covers: null
+      start: null
+      end: null
+    - character: "Svetlana"
+      performer: "Wysandria Woolsey"
+      person_id: "112178"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -267,6 +374,18 @@ people:
       role: "lyricist"
       name: "Tim Rice"
       person_id: "104990"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Bogaev"
+      person_id: "87468"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Anders Eljas"
+      person_id: "4502"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Paul Bogaev"
+      person_id: "87468"
     - department: "direction"
       role: "choreographer"
       name: "Lynne Taylor Corbett"
@@ -275,6 +394,14 @@ people:
       role: "director"
       name: "Trevor Nunn"
       person_id: "106147"
+    - department: "direction"
+      role: "Director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "direction"
+      role: "Dance Staging"
+      name: "Lynne Taylor Corbett"
+      person_id: "70519"
     - department: "design"
       role: "sound designer"
       name: "Andrew Bruce"
@@ -315,6 +442,50 @@ people:
       role: "associate sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Design"
+      name: "Andrew Bruce"
+      person_id: "4658"
+    - department: "design"
+      role: "Hair Design"
+      name: "Schubert &amp; DiNiro"
+      person_id: "pbp-schubertampdiniro"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Schubert &amp; DiNiro"
+      person_id: "pbp-schubertampdiniro"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Frank Krenz"
+      person_id: "35646"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ron Kadri"
+      person_id: "pbp-ronkadri"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Charles E McCarry"
+      person_id: "16231"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Mark Menard"
+      person_id: "74729"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -322,6 +493,18 @@ people:
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Executive Producer"
+      name: "Gatchell &amp; Neufeld, Ltd."
+      person_id: "pbp-gatchellampneufeldltd"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "3 Knights Ltd."
+      person_id: "pbp-3knightsltd"
+    - role: "Producer"
+      name: "Robert Fox Ltd"
+      person_id: "94120"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -329,6 +512,18 @@ people:
     - role: "stage manager"
       name: "Zane Weiner"
       person_id: "112519"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Jake Bell"
+      person_id: "51083"
+    - role: "Stage Manager"
+      name: "Zane Weiner"
+      person_id: "112519"
+    - role: "Stage Manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
   orchestra:
     - instrument: "clarinet, bass clarinet, flute"
       performer: "Charles Millard"
@@ -389,6 +584,98 @@ people:
     - instrument: "drums"
       performer: "Tom Oldakowski"
       person_id: "105544"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Richard Blanc"
+      person_id: "92531"
+      chair: null
+    - instrument: "Bassoon, Clarinet, Baritone Sax"
+      performer: "Peter Simmons"
+      person_id: "89431"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mark Shuman"
+      person_id: "74803"
+      chair: null
+    - instrument: "Cello"
+      performer: "Roberta Cooper"
+      person_id: "pbp-robertacooper"
+      chair: null
+    - instrument: "Clarinet, Bass Clarinet, Flute"
+      performer: "Charles Millard"
+      person_id: "16752"
+      chair: null
+    - instrument: "Drums"
+      performer: "Tom Oldakowski"
+      person_id: "105544"
+      chair: null
+    - instrument: "Flute, Piccolo, Clarinet"
+      performer: "David Weiss"
+      person_id: "22413"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Russell Rizner"
+      person_id: "96994"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Kevin Kuhn"
+      person_id: "63658"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Steve Margoshes"
+      person_id: "101546"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "John Mahoney"
+      person_id: "58050"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Robert Gustafson"
+      person_id: "pbp-robertgustafson"
+      chair: null
+    - instrument: "Oboe, English Horn, Clarinet, Flute"
+      performer: "Edward Zuhlke"
+      person_id: "28408"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Nicholas Cerrato"
+      person_id: "84544"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Clint Sharman"
+      person_id: "19147"
+      chair: null
+    - instrument: "Trumpet, Flugelhorn"
+      performer: "David Rogers"
+      person_id: "22205"
+      chair: null
+    - instrument: "Trumpet, Flugelhorn"
+      performer: "Richard Hammett"
+      person_id: "pbp-richardhammett"
+      chair: null
+    - instrument: "Trumpet, Flugelhorn, Piccolo Trumpet"
+      performer: "James Hynes"
+      person_id: "51678"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sandra Billingslea"
+      person_id: "pbp-sandrabillingslea"
+      chair: null
+    - instrument: "Violin"
+      performer: "Stanley Hunte"
+      person_id: "pbp-stanleyhunte"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jue Yao"
+      person_id: "60827"
       chair: null
   replacements: []
 box_office:
@@ -504,11 +791,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -534,7 +819,7 @@ sources:
 
 # Chess
 
-*Original musical · opened 28 April 1988 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 28 April 1988 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -547,12 +832,13 @@ As with other productions such as Jesus Christ Superstar and Evita—both of whi
 | Field | Value |
 | --- | --- |
 | Opened | 1988-04-28 |
-| Previewed from | — |
+| Previewed from | 1988-04-11 |
+| Previews | unknown |
 | Closed | 1988-06-25 |
 | Performances | 68 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -585,12 +871,17 @@ No pre-Broadway engagement recorded.
 | Florence | Judy Kuhn |
 | Freddie | Philip Casnoff |
 | Gregor Vassey | Neal Ben Ari |
+| Gregor Vassey; Ensemble | Neal Benari |
 | Harold | Eric Johnson |
+| Harold; Ensemble | Eric Johnson |
 | Joe | Richard Muenz |
+| Joe; Ensemble | Richard Muenz |
 | Molokov | Harry Goz |
+| Nickolai; Ensemble | Kurt Johns |
 | Performer | Craig Wells |
 | Performer | Karen Babcock |
 | Svetlana | Marcia Mitzman+Gaven |
+| Svetlana | Marcia Mitzman |
 | Walter | Dennis Parlato |
 | Young Florence | Chrystal Pennington |
 | Young Florence | Gina Gallagher |
@@ -599,12 +890,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anatoly | Paul Harman | Understudy/Swing |
+| Anatoly | Richard Muenz | Understudy/Swing |
+| Arbiter | Alex Santoriello | Understudy/Swing |
+| Florence | Judy McLane | Understudy/Swing |
+| Florence; Svetlana | Ann Crumb | Understudy/Swing |
+| Freddie | Kurt Johns | Understudy/Swing |
+| Molokov | David Cryer | Understudy/Swing |
+| Svetlana | Wysandria Woolsey | Understudy/Swing |
+| Swing | Craig Wells | Understudy/Swing |
+| Swing | Karen Babcock | Understudy/Swing |
+| Walter | Kip Niven | Understudy/Swing |
+| Young Florence | Chrystal Pennington | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Anders Eljas |
+| Musical Director | Paul Bogaev |
+| Musical Supervisor | Paul Bogaev |
 | composer | BjÃ¶rn Ulvaeus |
 | lyricist | Tim Rice |
 | musical director | Paul Bogaev |
@@ -614,6 +925,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Staging | Lynne Taylor Corbett |
+| Director | Trevor Nunn |
 | choreographer | Lynne Taylor Corbett |
 | director | Trevor Nunn |
 
@@ -621,6 +934,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Charles E McCarry, Ron Kadri |
+| Assistant Sound Design | Mark Menard |
+| Associate Costume Design | Frank Krenz |
+| Associate Sound Design | Tony Meola |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Schubert &amp; DiNiro |
+| Lighting Design | David Hersey |
+| Make-Up Design | Schubert &amp; DiNiro |
+| Scenic Design | Robin Wagner |
+| Sound Design | Andrew Bruce |
 | assistant scenic designer | Charles E McCarry |
 | assistant sound designer | Mark Menard |
 | associate costume designer | Frank Krenz |
@@ -636,6 +959,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Executive Producer | Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Bill Evans |
+| Producer | 3 Knights Ltd., Robert Fox Ltd, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Tom Domenici |
 | casting | Johnson Liff  Zerman |
@@ -647,6 +976,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Jake Bell, Ruth E Rinklin, Zane Weiner |
 | production stage manager | Alan Hall |
 | stage manager | Zane Weiner |
 
@@ -654,6 +985,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass Trombone | Richard Blanc |
+| Bassoon, Clarinet, Baritone Sax | Peter Simmons |
+| Cello | Mark Shuman, Roberta Cooper |
+| Clarinet, Bass Clarinet, Flute | Charles Millard |
+| Drums | Tom Oldakowski |
+| Flute, Piccolo, Clarinet | David Weiss |
+| French Horn | Russell Rizner |
+| Guitar | Kevin Kuhn |
+| Keyboards | John Mahoney, Robert Gustafson, Steve Margoshes |
+| Oboe, English Horn, Clarinet, Flute | Edward Zuhlke |
+| Percussion | Nicholas Cerrato |
+| Trombone | Clint Sharman |
+| Trumpet, Flugelhorn | David Rogers, Richard Hammett |
+| Trumpet, Flugelhorn, Piccolo Trumpet | James Hynes |
+| Violin | Dale Stuckenbruck, Jue Yao, Katherine Livolsi-Landau, Sandra Billingslea, Stanley Hunte |
 | bass trombone | Richard Blanc |
 | bassoon, clarinet, baritone sax | Peter Simmons |
 | cello | Mark Shuman |
@@ -674,6 +1020,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on an idea by | Tim Rice |
+| Book | Richard Nelson |
+| Concert Master | Sanford Allen |
+| Dance Captain | Karen Babcock |
+| Dialect Coach | Cindia Huppeler |
+| Lyrics | Tim Rice |
+| Music | Benny Andersson, Björn Ulvaeus |
+| Music Arrangements | Anders Eljas |
+| Photographer | Martha Swope and Associates |
+| Technical Supervisor | Theatrical Services, Inc. |
 | book revisions | Richard Nelson |
 | bookwriter | Richard Nelson |
 | concert master | Sanford Allen |
@@ -721,12 +1077,9 @@ The musical's American incarnation has noticeably different settings, lyrics, so
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

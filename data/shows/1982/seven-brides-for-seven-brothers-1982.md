@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-06-25"
   opening: "1982-07-08"
   closing: "1982-07-11"
 counts:
-  previews: null
+  previews: 15
   performances: 5
   intermissions: 1
 runtime_minutes: null
@@ -262,7 +262,215 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Adam"
+      performer: "David Carroll"
+      person_id: "21604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bixby; Townsperson"
+      performer: "Jeanne Bates"
+      person_id: "53932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bixby; Townsperson"
+      performer: "Fred Curt"
+      person_id: "36366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Perkins; Townsperson"
+      performer: "Gino Gaudio"
+      person_id: "40643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeb; Lumberman; Townsperson"
+      performer: "Russell Garrett"
+      person_id: "96943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luke; Lumberman; Townsperson"
+      performer: "James Horvath"
+      person_id: "51664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorcas' sister; Townsperson"
+      performer: "Marylou Hume"
+      person_id: "76401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lumberman; Townsperson; Zeke"
+      performer: "Kevin McCready"
+      person_id: "63679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lumberman; Matt; Townsperson"
+      performer: "Gary Moss"
+      person_id: "37748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsboy; Townsperson"
+      performer: "David Pavlovsky"
+      person_id: "22128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preacher; Townsperson"
+      performer: "Jack Ritschel"
+      person_id: "50606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Townsperson"
+      performer: "Conley Schnaterbeck"
+      person_id: "19428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Perkins; Townsperson"
+      performer: "Marykatherine Somers"
+      person_id: "76392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl; Lumberman; Townsperson"
+      performer: "Don Steffy"
+      person_id: "24110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joel; Lumberman; Townsperson"
+      performer: "Clark Sterling"
+      person_id: "18731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Laurel van der Linde"
+      person_id: "pbp-laurelvanderlinde"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Jeb; Joel"
+      performer: "Sam Singhaus"
+      person_id: "98201"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Liza; Martha"
+      performer: "Stephanie Stromer"
+      person_id: "101175"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Perkins"
+      performer: "Jeanne Bates"
+      person_id: "53932"
+      covers: null
+      start: null
+      end: null
+    - character: "Milly"
+      performer: "Cheryl Crandall"
+      person_id: "17494"
+      covers: null
+      start: null
+      end: null
+    - character: "Adam; Preacher"
+      performer: "Gino Gaudio"
+      person_id: "40643"
+      covers: null
+      start: null
+      end: null
+    - character: "Gideon"
+      performer: "Russell Garrett"
+      person_id: "96943"
+      covers: null
+      start: null
+      end: null
+    - character: "Caleb"
+      performer: "James Horvath"
+      person_id: "51664"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice; Sarah"
+      performer: "Marylou Hume"
+      person_id: "76401"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank"
+      performer: "Kevin McCready"
+      person_id: "63679"
+      covers: null
+      start: null
+      end: null
+    - character: "Daniel"
+      performer: "Gary Moss"
+      person_id: "37748"
+      covers: null
+      start: null
+      end: null
+    - character: "Luke; Zeke"
+      performer: "David Pavlovsky"
+      person_id: "22128"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Bixby; Mr. Perkins"
+      performer: "Jack Ritschel"
+      person_id: "50606"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl; Matt"
+      performer: "Conley Schnaterbeck"
+      person_id: "19428"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorcas; Mrs. Bixby; Ruth"
+      performer: "Marykatherine Somers"
+      person_id: "76392"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin"
+      performer: "Don Steffy"
+      person_id: "24110"
+      covers: null
+      start: null
+      end: null
+    - character: "Ephraim"
+      performer: "Clark Sterling"
+      person_id: "18731"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -294,8 +502,24 @@ people:
       role: "dance music arranger"
       name: "Robert Webb"
       person_id: "94973"
+    - department: "music"
+      role: "Musical Director"
+      name: "Richard Parrinello"
+      person_id: "93034"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Irwin Kostal"
+      person_id: "48834"
     - department: "direction"
       role: "choreographer"
+      name: "Jerry Jackson"
+      person_id: "54948"
+    - department: "direction"
+      role: "Director"
+      name: "Lawrence Kasha"
+      person_id: "65327"
+    - department: "direction"
+      role: "Choreography and Musical Staging"
       name: "Jerry Jackson"
       person_id: "54948"
     - department: "design"
@@ -314,6 +538,26 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Design"
+      name: "Juan Rodriguez"
+      person_id: "60597"
   producers:
     - role: "associate producer"
       name: "Bernard Hodes"
@@ -321,6 +565,15 @@ people:
     - role: "producer"
       name: "Inc. Kaslan Productions"
       person_id: "61973"
+    - role: "Producer"
+      name: "Kaslan Productions, Inc."
+      person_id: "pbp-kaslanproductionsinc"
+    - role: "Associate Producer"
+      name: "Martin Gould"
+      person_id: "pbp-martingould"
+    - role: "Associate Producer"
+      name: "Bernard Hodes"
+      person_id: "9617"
   crew:
     - role: "assistant stage manager"
       name: "Jack Ritschel"
@@ -331,6 +584,15 @@ people:
     - role: "stage manager"
       name: "Polly Wood"
       person_id: "90325"
+    - role: "Production Stage Manager"
+      name: "Larry Dean"
+      person_id: "pbp-larrydean"
+    - role: "Stage Manager"
+      name: "Polly Wood"
+      person_id: "90325"
+    - role: "Assistant Stage Manager"
+      name: "Jack Ritschel"
+      person_id: "50606"
   orchestra: []
   replacements: []
 box_office:
@@ -377,11 +639,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -418,7 +677,8 @@ The show's 1978–79 premiere tour was canceled without reaching Broadway: after
 | Field | Value |
 | --- | --- |
 | Opened | 1982-07-08 |
-| Previewed from | — |
+| Previewed from | 1982-06-25 |
+| Previews | 15 |
 | Closed | 1982-07-11 |
 | Performances | 5 |
 | Intermissions | 1 |
@@ -434,29 +694,45 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Adam | David Carroll |
 | Adam | David James Carroll |
 | Alice | Nancy Fox |
 | Benjamin | D Scot Davidge |
 | Caleb | Lara Teeter |
+| Carl; Lumberman; Townsperson | Don Steffy |
 | Daniel | Jeff Calhoun |
 | Dorcas | Manette LaChance |
 | Dorcas' sister | Marylou Hume |
+| Dorcas' sister; Townsperson | Marylou Hume |
 | Ephraim | Jeffrey Reynolds |
 | Frank | Michael Ragan |
 | Gideon | Craig Peralta |
 | Indian | Conley Schnaterbeck |
+| Indian; Townsperson | Conley Schnaterbeck |
+| Jeb; Lumberman; Townsperson | Russell Garrett |
+| Joel; Lumberman; Townsperson | Clark Sterling |
 | Liza | Jan Mussetter |
+| Luke; Lumberman; Townsperson | James Horvath |
 | Lumberman | Clark Sterling |
 | Lumberman | Don Steffy |
 | Lumberman | Russell Giesenschlag |
+| Lumberman; Matt; Townsperson | Gary Moss |
+| Lumberman; Townsperson; Zeke | Kevin McCready |
 | Martha | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Martha | Laurel van der Linde |
 | Milly | Debby Boone |
+| Mr. Bixby; Townsperson | Fred Curt |
+| Mr. Perkins; Townsperson | Gino Gaudio |
+| Mrs. Bixby; Townsperson | Jeanne Bates |
 | Mrs. Perkins | Marykatherine Somers |
+| Mrs. Perkins; Townsperson | Marykatherine Somers |
 | Performer | Veronica Page |
 | Performer | Mark McKerracher |
 | Preacher | Jack Ritschel |
+| Preacher; Townsperson | Jack Ritschel |
 | Ruth | Sha Newman |
 | Sarah | Linda Hoxit |
+| Townsboy; Townsperson | David Pavlovsky |
 | Townsperson | Stephanie Stromer |
 | Townsperson | Cheryl Crandall |
 | Townsperson | David Pavlovsky |
@@ -472,12 +748,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adam; Preacher | Gino Gaudio | Understudy/Swing |
+| Alice; Sarah | Marylou Hume | Understudy/Swing |
+| Benjamin | Don Steffy | Understudy/Swing |
+| Caleb | James Horvath | Understudy/Swing |
+| Carl; Matt | Conley Schnaterbeck | Understudy/Swing |
+| Daniel | Gary Moss | Understudy/Swing |
+| Dorcas; Mrs. Bixby; Ruth | Marykatherine Somers | Understudy/Swing |
+| Ephraim | Clark Sterling | Understudy/Swing |
+| Frank | Kevin McCready | Understudy/Swing |
+| Gideon | Russell Garrett | Understudy/Swing |
+| Luke; Zeke | David Pavlovsky | Understudy/Swing |
+| Milly | Cheryl Crandall | Understudy/Swing |
+| Mr. Bixby; Mr. Perkins | Jack Ritschel | Understudy/Swing |
+| Mrs. Perkins | Jeanne Bates | Understudy/Swing |
+| Swing; Jeb; Joel | Sam Singhaus | Understudy/Swing |
+| Swing; Liza; Martha | Stephanie Stromer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Richard Parrinello |
+| Orchestrator | Irwin Kostal |
 | composer | Gene de Paul |
 | composer/lyricist (additional) | Al Kasha, Joel Hirschhorn |
 | dance music arranger | Robert Webb |
@@ -489,12 +788,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography and Musical Staging | Jerry Jackson |
+| Director | Lawrence Kasha |
 | choreographer | Jerry Jackson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Hair Design | Juan Rodriguez |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Robert Randolph |
+| Sound Design | Abe Jacob |
 | costume designer | Robert Fletcher |
 | hair designer | Juan Rodriguez |
 | lighting designer | Thomas Skelton |
@@ -504,6 +810,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Bernard Hodes, Martin Gould |
+| General Manager | Marvin A. Krauss Associates |
+| General Press Representative | David Powers |
+| Producer | Kaslan Productions, Inc. |
 | advertising | Ash  LeDonne |
 | associate producer | Bernard Hodes |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -514,6 +825,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Ritschel |
+| Production Stage Manager | Larry Dean |
+| Stage Manager | Polly Wood |
 | assistant stage manager | Jack Ritschel |
 | production stage manager | Larry Dean Harris |
 | stage manager | Polly Wood |
@@ -526,6 +840,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Al Kasha, Joel Hirschhorn |
+| Based on "The Sobbin' Women" | Stephen Vincent Benet |
+| Based on the film | MGM |
+| Book | David Landay, Lawrence Kasha |
+| Dance Arrangements | Robert Webb |
+| Dance Captain | Fred Curt |
+| Lyrics | Johnny Mercer |
+| Music | Gene de Paul |
+| Music Contractor | Earl Shendell |
+| New Songs | Al Kasha, Joel Hirschhorn |
 | dance captain | Fred Curt |
 | music contractor | Earl Shendell |
 | source material (based on story) | Stephen Vincent Benet |
@@ -559,14 +883,12 @@ The brothers kidnap the girls and then cause an avalanche to fall and block the 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

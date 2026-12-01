@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-04-12"
-  closing: null
+  closing: "1933-04-29"
 counts:
   previews: null
   performances: 21
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1933-04-12"
-      end: null
+      end: "1933-04-29"
       note: null
   pre_broadway:
     flagged: false
@@ -122,12 +122,23 @@ people:
       role: "director (staging)"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "scenic designer"
       name: "Livingston Platt"
       person_id: "68124"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Livingston Platt"
+      person_id: "68124"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew: []
@@ -165,7 +176,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -191,7 +201,7 @@ sources:
 
 # For Services Rendered
 
-*Original play · opened 12 April 1933 at the Booth Theatre (Broadway), New York*
+*Original play · opened 12 April 1933 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -203,12 +213,13 @@ For Services Rendered is a play by Somerset Maugham. First performed in London i
 | --- | --- |
 | Opened | 1933-04-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-04-29 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -237,6 +248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -245,18 +260,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam H Harris |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -271,6 +289,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | W Somerset Maugham |
 | playwright | W Somerset Maugham |
 
 ## Box Office
@@ -297,7 +316,6 @@ Leonard, who is oblivious to the true states of any of the members of his family
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1942-07-09"
       end: "1942-07-12"
@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tad"
+      performer: "Robert Lee"
+      person_id: "94401"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,10 +192,17 @@ people:
       role: "director"
       name: "Robert Ross"
       person_id: "94755"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Ross"
+      person_id: "94755"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Experimental Theatre, Inc."
+      person_id: "pbp-theexperimentaltheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -246,7 +260,7 @@ sources:
 
 # Yours, A. Lincoln
 
-*Original play · opened 09 July 1942 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 09 July 1942 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -254,11 +268,12 @@ sources:
 | --- | --- |
 | Opened | 1942-07-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-07-12 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -287,6 +302,7 @@ No pre-Broadway engagement recorded.
 | Sherman | Bill Johnson |
 | Stanton | Sherman MacGregor |
 | Tad | Robert E Lee |
+| Tad | Robert Lee |
 | Third Senator | Robert Toms |
 | Workman | Don Valentine |
 | Young Roundhill | Del Hughes |
@@ -297,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -305,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Ross |
 | director | Robert Ross |
 
 ## Design
@@ -315,6 +336,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Experimental Theatre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -329,6 +351,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Otto Eisenschiml |
+| Writer | Paul Horgan |
 | playwright | Paul Horgan |
 
 ## Box Office

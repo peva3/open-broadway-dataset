@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1952-05-28"
-  closing: null
+  closing: "1952-06-08"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1952-05-28"
-      end: null
+      end: "1952-06-08"
       note: null
   pre_broadway:
     flagged: false
@@ -219,12 +219,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lal Rham"
+      performer: "Richard Warner"
+      person_id: "93242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Girl"
+      performer: "Jean Jordan"
+      person_id: "53604"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "David Alexander"
+      person_id: "21487"
+    - department: "direction"
+      role: "Staging"
       name: "David Alexander"
       person_id: "21487"
     - department: "design"
@@ -235,12 +253,26 @@ people:
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "stage manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Stage Manager"
       name: "Leonard Auerbach"
       person_id: "66337"
   orchestra: []
@@ -277,7 +309,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -315,12 +346,13 @@ It was first produced by Sam H. Harris, staged by George S. Kaufman, with sets b
 | --- | --- |
 | Opened | 1952-05-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1952-06-08 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -345,6 +377,7 @@ No pre-Broadway engagement recorded.
 | Herbert Sedgwick | Richard Sterling |
 | Irene Hibbard | Edna Best |
 | Jason Fleming | Richard Hamilton |
+| Lal Rham | Richard Warner |
 | Lucy Chase Wayne | Helen Gahagan |
 | Mrs. Creevey | Ruth McDevitt |
 | Mrs. Davenport | Bette Ford |
@@ -357,12 +390,17 @@ No pre-Broadway engagement recorded.
 | Stephen Wayne | Guy Spaull |
 | The Baroness | Ulla Kazanova |
 | Tom Hartwick | Addison Richards |
+| Young Girl | Jean Jordan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -372,12 +410,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | David Alexander |
 | director (staging) | David Alexander |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Scenic Design | Peter Larkin |
 | costume designer | Noel Taylor |
 | scenic designer | Peter Larkin |
 
@@ -385,12 +426,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Leonard Auerbach |
 | stage manager | Leonard Auerbach |
 
 ## Orchestra
@@ -401,6 +444,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George S Kaufman, Katharine Dayton |
 | playwright | George S Kaufman |
 
 ## Box Office
@@ -422,7 +466,6 @@ To thwart Irene, Lucy creates a rumor that Carter is highly thought of for his p
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

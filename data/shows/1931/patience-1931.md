@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-06-15"
-  closing: null
+  closing: "1931-06-29"
 counts:
   previews: null
   performances: 16
@@ -23,7 +23,7 @@ venues:
     - name: "Erlanger's Theatre"
       city: "New York"
       start: "1931-06-15"
-      end: null
+      end: "1931-06-29"
       note: null
   pre_broadway:
     flagged: false
@@ -374,6 +374,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Archibald Grosvenor"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Rapturous Maidens and Dragoons"
+      performer: "Bernard J. Lane"
+      person_id: "pbp-bernardjlane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Rapturous Maidens and Dragoons"
+      performer: "Mary Jo Matthews"
+      person_id: "75925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Rapturous Maidens and Dragoons"
+      performer: "Rosalind Shaw"
+      person_id: "95991"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -382,10 +410,17 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -422,7 +457,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -452,12 +486,13 @@ sources:
 | --- | --- |
 | Opened | 1931-06-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-29 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Erlanger's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -468,6 +503,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Archibald Grosvenor | Joseph Macaulay |
+| Archibald Grosvenor | Joseph Macauley |
 | Chorus of Rapturous Maidens and Dragoons | Adele Story |
 | Chorus of Rapturous Maidens and Dragoons | Charles Froom |
 | Chorus of Rapturous Maidens and Dragoons | Charles Maduro |
@@ -497,6 +533,7 @@ No pre-Broadway engagement recorded.
 | Chorus of Rapturous Maidens and Dragoons | Margaret Bickel |
 | Chorus of Rapturous Maidens and Dragoons | Marie Pittman |
 | Chorus of Rapturous Maidens and Dragoons | Martin Lilienfield |
+| Chorus of Rapturous Maidens and Dragoons | Mary Jo Matthews |
 | Chorus of Rapturous Maidens and Dragoons | Mary Joe Matthews |
 | Chorus of Rapturous Maidens and Dragoons | Marynia Apel |
 | Chorus of Rapturous Maidens and Dragoons | Olga Schumacher |
@@ -504,9 +541,11 @@ No pre-Broadway engagement recorded.
 | Chorus of Rapturous Maidens and Dragoons | Belle Flower |
 | Chorus of Rapturous Maidens and Dragoons | Ramon Recalde |
 | Chorus of Rapturous Maidens and Dragoons | Rosa Rubenstein |
+| Chorus of Rapturous Maidens and Dragoons | Rosalind Shaw |
 | Chorus of Rapturous Maidens and Dragoons | Rosalyn Shaw |
 | Chorus of Rapturous Maidens and Dragoons | Bernard Lane |
 | Chorus of Rapturous Maidens and Dragoons | Bert Melrose |
+| Chorus of Rapturous Maidens and Dragoons | Bernard J. Lane |
 | Colonel Calverley | William Danforth |
 | Lady Angela | Dean Dickens |
 | Lady Ella | Sarah Bair |
@@ -523,6 +562,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -531,6 +574,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
@@ -541,6 +585,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Civic Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -555,6 +600,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -576,7 +623,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

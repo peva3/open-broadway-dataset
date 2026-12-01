@@ -19,15 +19,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1955-11-10"
+      end: "1955-12-31"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1955-11-10"
-        end: "1955-12-31"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -402,7 +402,118 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Muscle Man; Samson"
+      performer: "Steve Reeves"
+      person_id: "101575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tyrolean Couples"
+      performer: "Ronald Cecill"
+      person_id: "95733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tyrolean Couples"
+      performer: "Cathryn Damon"
+      person_id: "15506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Ticket Girl"
+      performer: "Phyllis Dorne"
+      person_id: "90035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Cameraman; Singer"
+      performer: "Dick Eskeli"
+      person_id: "23464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fire Commisioner; Singer"
+      performer: "Roger Franklin"
+      person_id: "95380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tyrolean Couples"
+      performer: "Hugh Lambert"
+      person_id: "47694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "High Priest; Snake Charmer"
+      performer: "David Neuman"
+      person_id: "22097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tyrolean Couples"
+      performer: "Helen Silver"
+      person_id: "45599"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Charlie"
+      performer: "Chad Block"
+      person_id: "15763"
+      covers: null
+      start: null
+      end: null
+    - character: "Bessie Bisco"
+      performer: "Phyllis Dorne"
+      person_id: "90035"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Garvey"
+      performer: "Roger Franklin"
+      person_id: "95380"
+      covers: null
+      start: null
+      end: null
+    - character: "Dick Hicks"
+      performer: "Stokely Gray"
+      person_id: "pbp-stokelygray"
+      covers: null
+      start: null
+      end: null
+    - character: "Barney Ostertag; Myron H. Hubbard; Stark Clayton"
+      performer: "Jack Harrold"
+      person_id: "50310"
+      covers: null
+      start: null
+      end: null
+    - character: "Flora Weems"
+      performer: "Jacqueline James"
+      person_id: "50964"
+      covers: null
+      start: null
+      end: null
+    - character: "Elsie Chelsea"
+      performer: "Bernice Massi"
+      person_id: "9755"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Hester"
+      performer: "Kelley Stephens"
+      person_id: "63051"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -410,12 +521,56 @@ people:
       role: "lyricist"
       name: "John La Touche"
       person_id: "57937"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Orchestrations"
+      name: "James Mundy"
+      person_id: "pbp-jamesmundy"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Jack Pfeiffer"
+      person_id: "50558"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Milton Rosenstock"
+      person_id: "80129"
     - department: "direction"
       role: "choreographer"
       name: "\"i\" Robert Alton"
       person_id: "93689"
+    - department: "direction"
+      role: "Director"
+      name: "David Alexander"
+      person_id: "21487"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "associate producer"
+      name: "Manuel D Herbert"
+      person_id: "71907"
+    - role: "Producer"
+      name: "Oscar S Lerman"
+      person_id: "86264"
+    - role: "Producer"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "Producer"
+      name: "Alexander Carson"
+      person_id: "pbp-alexandercarson"
+    - role: "Associate Producer"
       name: "Manuel D Herbert"
       person_id: "71907"
   crew:
@@ -425,8 +580,21 @@ people:
     - role: "production manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Production Manager"
+      name: "Neil C Hartley"
+      person_id: "84107"
+    - role: "Stage Manager"
+      name: "Charles Millang"
+      person_id: "16751"
+    - role: "Stage Manager"
+      name: "Clarke Gordon"
+      person_id: "18737"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Danny Scholl"
+      person_id: "21203"
+      character: "Dick Hicks"
 box_office:
   source: null
   first_week: null
@@ -472,7 +640,7 @@ awards:
     result: "nominated"
     recipient: "Robert Alton"
     recipient_type: "person"
-    person_id: null
+    person_id: "93688"
     productions:
       - "The Vamp"
     production_ids:
@@ -487,7 +655,7 @@ awards:
     result: "nominated"
     recipient: "Milton Rosenstock"
     recipient_type: "person"
-    person_id: null
+    person_id: "80129"
     productions:
       - "The Vamp"
     production_ids:
@@ -501,19 +669,14 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -534,7 +697,7 @@ sources:
 
 # The Vamp
 
-*Original musical · opened 10 November 1955 at the Winter Garden Theatre, London*
+*Original musical · opened 10 November 1955 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -547,20 +710,17 @@ The show is set in the 1920s and tells the story of Flora Weems, a farm girl tur
 | --- | --- |
 | Opened | 1955-11-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-12-31 |
 | Performances | 60 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1955-11-10 | 1955-12-31 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -590,16 +750,25 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Robert Daley |
 | Dancer | Robert Norris |
 | Dancer | Rudy Del Campo |
+| Dancer; Ticket Girl | Phyllis Dorne |
+| Dancer; Tyrolean Couples | Cathryn Damon |
+| Dancer; Tyrolean Couples | Helen Silver |
+| Dancer; Tyrolean Couples | Hugh Lambert |
+| Dancer; Tyrolean Couples | Ronald Cecill |
 | Dick Hicks | Stokeley Gray |
 | Dick Hicks | Robert Rippy |
 | Dick Hicks (replaced before opening) | Danny Scholl |
 | Elsie Chelsea | Patricia Hammerlee |
+| Fire Commisioner; Singer | Roger Franklin |
 | Flora Weems | Carol Channing |
 | Flora Weems | Jacqueline James |
 | High Priest | David Neuman |
+| High Priest; Snake Charmer | David Neuman |
 | Muscle Man | Steve Reeves |
+| Muscle Man; Samson | Steve Reeves |
 | Myron H. Hubbard | Jack Waldron |
 | Oliver J. Oxheart | David Atkinson |
+| Second Cameraman; Singer | Dick Eskeli |
 | Singer | Stokey Gray |
 | Singer | Vincent McMahon |
 | Singer | William Krach |
@@ -624,28 +793,55 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aunt Hester | Kelley Stephens | Understudy/Swing |
+| Barney Ostertag; Myron H. Hubbard; Stark Clayton | Jack Harrold | Understudy/Swing |
+| Bessie Bisco | Phyllis Dorne | Understudy/Swing |
+| Charlie | Chad Block | Understudy/Swing |
+| Dick Hicks | Stokely Gray | Understudy/Swing |
+| Elsie Chelsea | Bernice Massi | Understudy/Swing |
+| Flora Weems | Jacqueline James | Understudy/Swing |
+| Uncle Garvey | Roger Franklin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dick Hicks | Danny Scholl | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Jack Pfeiffer |
+| Musical Director | Milton Rosenstock |
+| Orchestrations | James Mundy |
+| Vocal Arrangements | Milton Rosenstock |
 | lyricist | John La Touche |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
+| Director | David Alexander |
 | choreographer | "i" Robert Alton |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Manuel D Herbert |
+| Press Representative | Frank Goodman |
+| Producer | Alexander Carson, Martin Cohen, Oscar S Lerman |
 | associate producer | Manuel D Herbert |
 | company manager | Emmett Callahan |
 | press representative | Frank Goodman |
@@ -654,6 +850,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Neil C Hartley |
+| Stage Manager | Charles Millang, Clarke Gordon |
 | production manager | Neil Hartley |
 | stage manager | Charles Millang |
 
@@ -665,6 +863,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On A Story By | John Latouche |
+| Book | John Latouche, Sam Locke |
+| Lyrics | John Latouche |
+| Music | James Mundy |
+| Production Supervisor | Robert Alton |
 | settings/costumes | Raoul Pène+Du+Bois |
 
 ## Box Office
@@ -694,16 +897,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

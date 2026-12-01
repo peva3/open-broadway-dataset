@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-09-28"
-  closing: null
+  closing: "1932-01-02"
 counts:
   previews: null
   performances: 91
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1931-09-28"
-      end: null
+      end: "1932-01-02"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Duffy"
+      performer: "J Edward Bromberg"
+      person_id: "49387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jodie; Serenader"
+      performer: "William Challee"
+      person_id: "110375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie; Serenader"
+      performer: "Walter Coy"
+      person_id: "108994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isaac; Serenader"
+      performer: "Friendly Ford"
+      person_id: "37185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tyler; Serenader"
+      performer: "Gerrit Kraber"
+      person_id: "40092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alf; Serenader"
+      performer: "Robert Lewis"
+      person_id: "94419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reuben; Serenader"
+      performer: "Clifford Odetts"
+      person_id: "19102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alec; Serenader"
+      performer: "Clement Wilenchick"
+      person_id: "18975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ransom; Serenader"
+      performer: "Philip Robinson"
+      person_id: "89828"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,10 +290,24 @@ people:
       role: "director (staging)"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Staging"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - department: "direction"
+      role: "Staging"
+      name: "Lee Strasberg"
+      person_id: "65741"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
+    - role: "Associated Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -266,7 +343,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -309,12 +385,13 @@ Lionel Barrymore and Robert Young.
 | --- | --- |
 | Opened | 1931-09-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-01-02 |
 | Performances | 91 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -325,19 +402,27 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alec | Clement Wilenchick |
+| Alec; Serenader | Clement Wilenchick |
+| Alf; Serenader | Robert Lewis |
 | Big Sis | Fanny De Knight |
 | Big Sue | Rose McClendon |
 | Charlie | Walter Coy |
+| Charlie; Serenader | Walter Coy |
+| Duffy | J Edward Bromberg |
 | Duffy | JE Bromberg |
 | Essie | Ruth Nelson |
 | Evelyn Connelly | Eunice Stoddard |
 | Geraldine Connelly | Stella Adler |
 | Henry | Herbert Ratner |
+| Isaac; Serenader | Friendly Ford |
 | Jesse Tate | Art Smith |
 | Jodie | William Challee |
+| Jodie; Serenader | William Challee |
 | Mrs. Connelly | Mary Morris |
 | Patsy Tate | Margaret Barker |
+| Ransom; Serenader | Philip Robinson |
 | Reuben | Clifford Odetts |
+| Reuben; Serenader | Clifford Odetts |
 | Robert Connelly | Morris Carnovsky |
 | Serenader | Sylvia Feningston |
 | Serenader | Virginia Farmer |
@@ -349,6 +434,7 @@ No pre-Broadway engagement recorded.
 | Serenader | Phoebe Brand |
 | Serenader | Robert Lewis |
 | Tyler | Gerrit Kraber |
+| Tyler; Serenader | Gerrit Kraber |
 | Virginia Buchanan | Dorothy Patten |
 | Will Connelly | Franchot Tone |
 
@@ -358,6 +444,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -366,6 +456,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Cheryl Crawford, Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
 ## Design
@@ -376,6 +467,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | The Theatre Guild |
+| Producer | The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -390,6 +483,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Paul Green |
 | playwright | Paul Green |
 
 ## Box Office
@@ -410,7 +504,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

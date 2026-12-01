@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Playhouse"
       city: "New York"
       start: "1950-12-24"
       end: "1951-06-30"
@@ -184,12 +184,65 @@ people:
       start: null
       end: null
       note: null
+    - character: "Second Beard (Judas)"
+      performer: "Leon Askin"
+      person_id: "66166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flannagan"
+      performer: "John Glendinning"
+      person_id: "82761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clifford Cothren"
+      person_id: "19065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Beard (Cristus)"
+      performer: "Werner Klemperer"
+      person_id: "109728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donald Stevens"
+      person_id: "24378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Glendinning"
+      person_id: "82761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pullman Conductor; Red Cap"
+      performer: "Edward Platt"
+      person_id: "28211"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "José Ferrer"
+      person_id: "60417"
+    - department: "direction"
+      role: "Director"
       name: "José Ferrer"
       person_id: "60417"
     - department: "design"
@@ -204,6 +257,22 @@ people:
       role: "scenic designer"
       name: "Wolfgang Roth"
       person_id: "112085"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Sound Design"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
   producers:
     - role: "associate producer"
       name: "Richard Condon"
@@ -211,6 +280,15 @@ people:
     - role: "assistant to the producer"
       name: "Robinson Stone"
       person_id: "95208"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Associate Producer"
+      name: "Richard Condon"
+      person_id: "92610"
+    - role: "Producer"
+      name: "José Ferrer"
+      person_id: "60417"
   crew:
     - role: "production manager"
       name: "Buford Armitage"
@@ -218,8 +296,29 @@ people:
     - role: "stage manager"
       name: "Thomas J King"
       person_id: "104557"
+    - role: "Stage Manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Production Manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Stage Manager"
+      name: "Thomas J King"
+      person_id: "104557"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Chase Soltez"
+      person_id: "17435"
+      character: "Pullman Conductor; Red Cap; Second Detective"
+    - role: "Replacement Performer"
+      name: "Leo Lucker"
+      person_id: "66107"
+      character: "Red Cap; Second Detective"
+    - role: "Replacement Performer"
+      name: "Ellsworth Wright"
+      person_id: "30119"
+      character: "Waiter"
 box_office:
   source: null
   first_week: null
@@ -276,7 +375,7 @@ sources:
 
 # Twentieth Century
 
-*Revival play · opened 24 December 1950 at the ANTA Washington Square Theatre, New York*
+*Revival play · opened 24 December 1950 at the ANTA Playhouse, New York*
 
 ## Summary
 
@@ -288,11 +387,12 @@ Twentieth Century is a 1932 play by Ben Hecht and Charles MacArthur based on the
 | --- | --- |
 | Opened | 1950-12-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-06-30 |
 | Performances | 233 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Playhouse, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -307,7 +407,9 @@ No pre-Broadway engagement recorded.
 | Conductor | Burton Mallory |
 | Dr. Johnson | Paula Bauersmith |
 | First Beard | Werner Klemperer |
+| First Beard (Cristus) | Werner Klemperer |
 | First Detective | Paul Lilly |
+| Flannagan | John Glendinning |
 | Flannagan | John Glendinning |
 | George Smith | Robert Carroll |
 | Grover Lockwood | Ralph Bunker |
@@ -318,12 +420,17 @@ No pre-Broadway engagement recorded.
 | Oscar Jaffe | José Ferrer |
 | Owen O'Malley | Robert Strauss |
 | Porter | P Jay Sidney |
+| Pullman Conductor; Red Cap | Edward Platt |
 | Red Cap | Vincent Donahue |
 | Red Cap | Edward Platt |
 | Sadie | Eva Leonard Boyne |
 | Second Beard | Leon Askin |
+| Second Beard (Judas) | Leon Askin |
 | Second Detective | Charles Salez |
 | Train Secretary | Robinson Stone |
+| Unnamed role | Clifford Cothren |
+| Unnamed role | Donald Stevens |
+| Unnamed role | John Glendinning |
 | Waiter | Van Prince |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -331,6 +438,14 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Pullman Conductor; Red Cap; Second Detective | Chase Soltez | Replacement Performer |
+| Red Cap; Second Detective | Leo Lucker | Replacement Performer |
+| Waiter | Ellsworth Wright | Replacement Performer |
 
 ## Music
 
@@ -340,12 +455,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Ferrer |
 | director | José Ferrer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Wolfgang Roth |
+| Scenic Design | Wolfgang Roth |
+| Sound Design | Masque Sound Engineering Company |
 | costume designer | Noel Taylor |
 | scenic designer | Wolfgang Roth |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -354,6 +474,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Richard Condon |
+| General Manager | Milton Baron |
+| General Press Representative | David Lipsky |
+| Press Representative | Peggy Phillips |
+| Producer | José Ferrer, The American National Theatre and Academy |
 | assistant press representative | Joseph G Lustig |
 | assistant to the producer | Robinson Stone |
 | associate producer | Richard Condon |
@@ -365,6 +490,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Buford Armitage |
+| Stage Manager | Buford Armitage, Thomas J King |
 | production manager | Buford Armitage |
 | stage manager | Thomas J King |
 
@@ -376,6 +503,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a play | Charles Bruce Millholland |
+| Lily Garland's costumes conceived | Gloria Swanson |
+| Writer | Ben Hecht, Charles MacArthur |
 | playwright | Charles MacArthur |
 | source material (based on play) | Charles B Milholland |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

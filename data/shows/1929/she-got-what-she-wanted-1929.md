@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-03-04"
-  closing: null
+  closing: "1929-06-01"
 counts:
   previews: null
   performances: 120
@@ -22,7 +22,7 @@ venues:
     - name: "Wallack's Theatre"
       city: "New York"
       start: "1929-03-04"
-      end: null
+      end: "1929-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -73,8 +73,18 @@ people:
       role: "director (staging)"
       name: "Edward Elsner"
       person_id: "27846"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Elsner"
+      person_id: "27846"
   producers:
     - role: "producer"
+      name: "George E Wintz"
+      person_id: "38658"
+    - role: "Producer"
+      name: "Edward Elsner"
+      person_id: "27846"
+    - role: "Producer"
       name: "George E Wintz"
       person_id: "38658"
   crew: []
@@ -112,7 +122,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -151,12 +160,13 @@ She Got What She Wanted is a 1930 American pre-Code early talking film comedy-dr
 | --- | --- |
 | Opened | 1929-03-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-06-01 |
 | Performances | 120 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Wallack's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -178,6 +188,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -186,6 +200,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Elsner |
 | director (staging) | Edward Elsner |
 
 ## Design
@@ -196,6 +211,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward Elsner, George E Wintz |
 | producer | George E Wintz |
 
 ## Stage Crew
@@ -210,6 +226,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Rosener |
 | playwright | George Rosener |
 
 ## Box Office
@@ -230,7 +247,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

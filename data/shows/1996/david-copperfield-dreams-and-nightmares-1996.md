@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-11-26"
   opening: "1996-12-05"
   closing: "1996-12-29"
 counts:
-  previews: null
+  previews: 21
   performances: 55
   intermissions: 0
 runtime_minutes: null
@@ -37,10 +37,35 @@ people:
       start: null
       end: null
       note: null
+    - character: "Featured Player"
+      performer: "Holly Raye"
+      person_id: "pbp-hollyraye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Player"
+      performer: "Wesley Fine"
+      person_id: "pbp-wesleyfine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Player"
+      performer: "K. L. Steers"
+      person_id: "pbp-klsteers"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Visual Artistic Director"
+      name: "Eiko Ishioka"
+      person_id: "28713"
     - department: "design"
       role: "associate lighting designer"
       name: "John R Lasiter"
@@ -53,10 +78,28 @@ people:
       role: "associate costume designer"
       name: "Richard Schurkamp"
       person_id: "93127"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Keith Gonzales"
+      person_id: "62978"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John R Lasiter"
+      person_id: "58381"
   producers:
     - role: "producer"
       name: "Magicworks Entertainment"
       person_id: "71663"
+    - role: "Producer"
+      name: "Magicworks Entertainment"
+      person_id: "71663"
+    - role: "Producer"
+      name: "PACE Theatrical Group, Inc."
+      person_id: "pbp-pacetheatricalgroupinc"
   crew: []
   orchestra: []
   replacements: []
@@ -117,7 +160,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -147,7 +189,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1996-12-05 |
-| Previewed from | — |
+| Previewed from | 1996-11-26 |
+| Previews | 21 |
 | Closed | 1996-12-29 |
 | Performances | 55 |
 | Intermissions | 0 |
@@ -163,6 +206,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Featured Player | Holly Raye |
+| Featured Player | K. L. Steers |
+| Featured Player | Wesley Fine |
 | Performer | David Copperfield |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -171,18 +217,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Visual Artistic Director | Eiko Ishioka |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Richard Schurkamp |
+| Associate Lighting Design | John R Lasiter |
+| Associate Scenic Design | Keith Gonzales |
 | associate costume designer | Richard Schurkamp |
 | associate lighting designer | John R Lasiter |
 | associate scenic designer | Keith Gonzales |
@@ -191,6 +246,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
+| General Manager | 101 Productions, Ltd. |
+| Press Representative | Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates, Rick Miramontez |
+| Producer | Magicworks Entertainment, PACE Theatrical Group, Inc. |
 | advertising | Grey Entertainment & Media |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Don Summa |
@@ -208,6 +267,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptor | David Ives |
+| Additional Lighting | Robert Wierzel |
+| Creative Advisor | Francis Ford Coppola |
+| Magic Consultant | Chris Kenner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -241,7 +304,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

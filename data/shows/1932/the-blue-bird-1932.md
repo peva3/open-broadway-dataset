@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-04-21"
-  closing: null
+  closing: "1932-05-01"
 counts:
   previews: null
   performances: 20
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1932-04-21"
-      end: null
+      end: "1932-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -38,8 +38,15 @@ people:
       role: "director"
       name: "Yascha Yushny"
       person_id: "112237"
+    - department: "direction"
+      role: "Director"
+      name: "Yascha Yushny"
+      person_id: "112237"
   producers:
     - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
       name: "S Hurok"
       person_id: "97617"
   crew: []
@@ -79,7 +86,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -102,7 +108,7 @@ sources:
 
 # The Blue Bird
 
-*Original musical · opened 21 April 1932 at the Cort Theatre (Broadway), New York*
+*Original musical · opened 21 April 1932 at the Cort Theatre, New York*
 
 ## Run
 
@@ -110,12 +116,13 @@ sources:
 | --- | --- |
 | Opened | 1932-04-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-05-01 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -129,6 +136,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -137,6 +148,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Yascha Yushny |
 | director | Yascha Yushny |
 
 ## Design
@@ -147,6 +159,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | S Hurok |
 | producer | S Hurok |
 
 ## Stage Crew
@@ -161,6 +174,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Yascha Yushny |
 | bookwriter | Yascha Yushny |
 
 ## Box Office
@@ -181,7 +195,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

@@ -101,12 +101,32 @@ people:
       role: "director (staging)"
       name: "Hugh Hastings"
       person_id: "47674"
+    - department: "direction"
+      role: "Staging"
+      name: "Hugh Hastings"
+      person_id: "47674"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Bowden"
+      person_id: "15994"
     - department: "design"
       role: "lighting designer"
       name: "Melvin Bourne"
       person_id: "78164"
     - department: "design"
       role: "costume designer"
+      name: "Mildred Trebor"
+      person_id: "79910"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Melvin Bourne"
+      person_id: "78164"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Melvin Bourne"
+      person_id: "78164"
+    - department: "design"
+      role: "Costume Design"
       name: "Mildred Trebor"
       person_id: "79910"
   producers:
@@ -116,6 +136,15 @@ people:
     - role: "producer"
       name: "Philip Langner"
       person_id: "89766"
+    - role: "Producer"
+      name: "Charles Bowden"
+      person_id: "15994"
+    - role: "Producer"
+      name: "Philip Langner"
+      person_id: "89766"
+    - role: "Producer In Association"
+      name: "Peter Cookson"
+      person_id: "89077"
   crew: []
   orchestra: []
   replacements: []
@@ -190,6 +219,7 @@ It was first staged for a single performance at the Comedy Theatre in London's W
 | --- | --- |
 | Opened | 1952-09-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-09-20 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -221,6 +251,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,12 +263,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Bowden, Hugh Hastings |
 | director (staging) | Hugh Hastings |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mildred Trebor |
+| Lighting Design | Melvin Bourne |
+| Scenic Design | Melvin Bourne |
 | costume designer | Mildred Trebor |
 | lighting designer | Melvin Bourne |
 
@@ -242,6 +280,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Bowden, Philip Langner |
+| Producer In Association | Peter Cookson |
 | producer | Philip Langner |
 | producer (in association with) | Peter Cookson |
 
@@ -257,6 +297,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hugh Hastings |
 | playwright | Hugh Hastings |
 
 ## Box Office

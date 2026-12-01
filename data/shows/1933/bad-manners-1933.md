@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-01-30"
-  closing: null
+  closing: "1933-02-01"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1933-01-30"
-      end: null
+      end: "1933-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -82,7 +82,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Staging"
+      name: "William A Brady"
+      person_id: "110147"
+    - department: "direction"
+      role: "Staging"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -90,6 +98,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "Dwight Deere Wiman"
       person_id: "25974"
+    - role: "Associated Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "William A. Brady, Ltd."
+      person_id: "pbp-williamabradyltd"
   crew: []
   orchestra: []
   replacements: []
@@ -126,7 +140,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -156,12 +169,13 @@ sources:
 | --- | --- |
 | Opened | 1933-01-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-02-01 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -185,13 +199,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Dwight Deere Wiman, William A Brady |
 
 ## Design
 
@@ -201,6 +221,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Dwight Deere Wiman |
+| Producer | William A. Brady, Ltd. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Dwight Deere Wiman |
 
@@ -216,6 +238,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dana Burnet, William B Jutte |
 | playwright | William B Jutte |
 
 ## Box Office
@@ -236,7 +259,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

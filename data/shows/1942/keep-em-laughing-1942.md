@@ -275,6 +275,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Hildegard"
+      person_id: "pbp-hildegard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Stuart Morgan Dancers"
+      person_id: "pbp-thestuartmorgandancers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Pinto"
+      person_id: "pbp-pinto"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Phil Romano's Orchestra"
+      person_id: "89618"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -283,8 +311,16 @@ people:
       role: "director (staging)"
       name: "Clifford Fischer"
       person_id: "19077"
+    - department: "direction"
+      role: "Staging"
+      name: "Clifford Fischer"
+      person_id: "19077"
     - department: "design"
       role: "scenic designer"
+      name: "Frank W Stevens"
+      person_id: "36063"
+    - department: "design"
+      role: "Scenic Design"
       name: "Frank W Stevens"
       person_id: "36063"
   producers:
@@ -294,8 +330,14 @@ people:
     - role: "producer"
       name: "Clifford C Fischer"
       person_id: "19062"
+    - role: "Producer"
+      name: "Clifford C Fischer"
+      person_id: "19062"
   crew:
     - role: "stage manager"
+      name: "Joe Hess"
+      person_id: "56343"
+    - role: "Stage Manager"
       name: "Joe Hess"
       person_id: "56343"
   orchestra: []
@@ -361,6 +403,7 @@ sources:
 | --- | --- |
 | Opened | 1942-04-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-05-28 |
 | Performances | 77 |
 | Intermissions | 0 |
@@ -393,6 +436,7 @@ No pre-Broadway engagement recorded.
 | Al White Beauty | Paddy Barker |
 | Al White Beauty | Rita Berry |
 | Al White Beauty | Ruth Josephs |
+| Al White Beauty | Pinto |
 | Performer | The Bricklayers |
 | Performer | Victor Moore |
 | Performer | William Gaxton |
@@ -411,12 +455,19 @@ No pre-Broadway engagement recorded.
 | Performer | Peggy French |
 | Performer | Phil Romano's Orchestra |
 | Performer | Shirley Paige |
+| Performer | Hildegard |
+| Performer | The Stuart Morgan Dancers |
+| Unnamed role | Phil Romano's Orchestra |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -426,18 +477,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clifford Fischer |
 | director (staging) | Clifford Fischer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frank W Stevens |
 | scenic designer | Frank W Stevens |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Clifford C Fischer |
 | producer | Clifford C Fischer |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -445,6 +499,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Joe Hess |
 | stage manager | Joe Hess |
 
 ## Orchestra
@@ -455,6 +510,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | JJ Shubert, Lee Shubert |
 | playwright | Clifford C Fischer |
 
 ## Box Office

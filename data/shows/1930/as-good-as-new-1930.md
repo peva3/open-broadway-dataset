@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-11-03"
-  closing: null
+  closing: "1930-11-29"
 counts:
   previews: null
   performances: 56
@@ -22,7 +22,7 @@ venues:
     - name: "Times Square Theatre"
       city: "New York"
       start: "1930-11-03"
-      end: null
+      end: "1930-11-29"
       note: null
   pre_broadway:
     flagged: false
@@ -143,8 +143,15 @@ people:
       role: "director (staging)"
       name: "Stanley Logan"
       person_id: "100915"
+    - department: "direction"
+      role: "Staging"
+      name: "Stanley Logan"
+      person_id: "100915"
   producers:
     - role: "producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+    - role: "Producer"
       name: "Charles Dillingham"
       person_id: "16177"
   crew: []
@@ -183,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1930-11-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-11-29 |
 | Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Times Square Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -250,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Stanley Logan |
 | director (staging) | Stanley Logan |
 
 ## Design
@@ -268,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Dillingham |
 | producer | Charles Dillingham |
 
 ## Stage Crew
@@ -282,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Thompson Buchanan |
 | playwright | Thompson Buchanan |
 
 ## Box Office
@@ -302,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

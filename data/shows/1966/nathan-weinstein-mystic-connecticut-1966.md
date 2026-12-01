@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-02-04"
   opening: "1966-02-25"
   closing: "1966-02-26"
 counts:
-  previews: null
+  previews: 4
   performances: 3
   intermissions: 0
 runtime_minutes: null
@@ -65,7 +65,134 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Harry Wang"
+      performer: "Robert Barend"
+      person_id: "pbp-robertbarend"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deborah Wang"
+      performer: "Doris Belack"
+      person_id: "24618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnold Rose"
+      performer: "Anthony Holland"
+      person_id: "6180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Kim Bong Choy"
+      performer: "Saeed Jaffrey"
+      person_id: "97805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel Weinstein"
+      performer: "Zohra Lampert"
+      person_id: "112624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathan Weinstein"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Lance Augenblick"
+      performer: "Gerry Matthews"
+      person_id: "40116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lem Fowler"
+      performer: "John Wardwell"
+      person_id: "58786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Snow"
+      performer: "Estelle Winwood"
+      person_id: "31823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man Patient"
+      performer: "Michael Beckett"
+      person_id: "pbp-michaelbeckett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Visitor"
+      performer: "Sylvia Davis"
+      person_id: "102632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hospital Attendant"
+      performer: "David Miller"
+      person_id: "22066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldfish Girl"
+      performer: "Alixandria Walsh"
+      person_id: "pbp-alixandriawalsh"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Snow"
+      performer: "Sylvia Davis"
+      person_id: "102632"
+      covers: null
+      start: null
+      end: null
+    - character: "Nathan Weinstein"
+      performer: "Robert Barend"
+      person_id: "pbp-robertbarend"
+      covers: null
+      start: null
+      end: null
+    - character: "Arnold Rose; Dr. Lance Augenblick"
+      performer: "Michael Beckett"
+      person_id: "pbp-michaelbeckett"
+      covers: null
+      start: null
+      end: null
+    - character: "Chief Kim Bong Choy; Lem Fowler"
+      performer: "David Miller"
+      person_id: "22066"
+      covers: null
+      start: null
+      end: null
+    - character: "Deborah Wang; Rachel Weinstein"
+      performer: "Anna Shaler"
+      person_id: "5693"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Wang"
+      performer: "Norman Shelly"
+      person_id: "85494"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -73,8 +200,16 @@ people:
       role: "composer (incidental music)"
       name: "Joseph Garvey"
       person_id: "59611"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Joseph Garvey"
+      person_id: "59611"
     - department: "direction"
       role: "director"
+      name: "Peter Kass"
+      person_id: "89262"
+    - department: "direction"
+      role: "Director"
       name: "Peter Kass"
       person_id: "89262"
     - department: "design"
@@ -85,14 +220,41 @@ people:
       role: "costume designer"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
   producers:
     - role: "producer"
       name: "Philip Rose"
       person_id: "89832"
+    - role: "Producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
+      name: "Jeanne Otto"
+      person_id: "pbp-jeanneotto"
+    - role: "Producer"
+      name: "Herschel Bernardi"
+      person_id: "46890"
   crew:
     - role: "production stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
+    - role: "Production Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Stage Manager"
+      name: "Norman Shelly"
+      person_id: "85494"
   orchestra: []
   replacements: []
 box_office:
@@ -124,12 +286,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -155,7 +314,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1966-02-25 |
-| Previewed from | — |
+| Previewed from | 1966-02-04 |
+| Previews | 4 |
 | Closed | 1966-02-26 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -171,34 +331,63 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Arnold Rose | Anthony Holland |
+| Chief Kim Bong Choy | Saeed Jaffrey |
+| Deborah Wang | Doris Belack |
+| Dr. Lance Augenblick | Gerry Matthews |
+| Goldfish Girl | Alixandria Walsh |
+| Harry Wang | Robert Barend |
+| Hospital Attendant | David Miller |
+| Lady Visitor | Sylvia Davis |
+| Lem Fowler | John Wardwell |
+| Man Patient | Michael Beckett |
+| Mrs. Snow | Estelle Winwood |
+| Nathan Weinstein | Sam Levene |
 | Performer | Zohra Lampert |
 | Performer | Doris Belack |
 | Performer | Estelle Winwood |
 | Performer | Anthony Holland |
 | Performer | Sam Levene |
+| Rachel Weinstein | Zohra Lampert |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arnold Rose; Dr. Lance Augenblick | Michael Beckett | Understudy/Swing |
+| Chief Kim Bong Choy; Lem Fowler | David Miller | Understudy/Swing |
+| Deborah Wang; Rachel Weinstein | Anna Shaler | Understudy/Swing |
+| Harry Wang | Norman Shelly | Understudy/Swing |
+| Mrs. Snow | Sylvia Davis | Understudy/Swing |
+| Nathan Weinstein | Robert Barend | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Joseph Garvey |
 | composer (incidental music) | Joseph Garvey |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Kass |
 | director | Peter Kass |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | scenic designer | Ben Edwards |
 
@@ -206,12 +395,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lawrence Belling, Mae S. Hong, Merle Debuskey, Violet Welles |
+| Producer | Herschel Bernardi, Jeanne Otto, Philip Rose |
 | producer | Philip Rose |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Leonard Auerbach |
+| Stage Manager | Norman Shelly |
 | production stage manager | Leonard Auerbach |
 
 ## Orchestra
@@ -222,6 +415,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Joseph Garvey |
+| Writer | David Rayfiel |
 | playwright | David Rayfiel |
 
 ## Box Office
@@ -242,8 +437,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -251,7 +444,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

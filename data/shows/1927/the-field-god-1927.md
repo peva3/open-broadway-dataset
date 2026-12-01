@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-04-21"
-  closing: null
+  closing: "1927-05-28"
 counts:
   previews: null
   performances: 45
@@ -22,7 +22,7 @@ venues:
     - name: "Greenwich Village Theatre"
       city: "New York"
       start: "1927-04-21"
-      end: null
+      end: "1927-05-28"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Neil Sykes"
+      performer: "Ben Smith"
+      person_id: "9302"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,7 +129,14 @@ people:
       role: "director"
       name: "Edwin R Wolfe"
       person_id: "28566"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Edwin R Wolfe"
+      person_id: "28566"
+  producers:
+    - role: "Producer"
+      name: "Edwin R Wolfe"
+      person_id: "28566"
   crew: []
   orchestra: []
   replacements: []
@@ -159,7 +173,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -189,12 +202,13 @@ sources:
 | --- | --- |
 | Opened | 1927-04-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-28 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Greenwich Village Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -213,6 +227,7 @@ No pre-Broadway engagement recorded.
 | Mag | Clara Thropp |
 | Mrs. Jernigan | Lillian Ardell |
 | Mrs. Jones | Marion Frederic |
+| Neil Sykes | Ben Smith |
 | Neill Sykes | Ben Smith |
 | Rhoda Campbell | Ruth Mason |
 | Sion Alford | Claudine Mintz |
@@ -223,6 +238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -231,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin R Wolfe |
 | director | Edwin R Wolfe |
 
 ## Design
@@ -239,7 +259,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Edwin R Wolfe |
 
 ## Stage Crew
 
@@ -253,6 +275,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Paul Green |
 | playwright | Paul Green |
 
 ## Box Office
@@ -273,7 +296,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

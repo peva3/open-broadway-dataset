@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1980-10-30"
-  closing: null
+  closing: "1980-11-01"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1980-10-30"
-      end: null
+      end: "1980-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -49,6 +49,10 @@ people:
       role: "director"
       name: "Roy Rogosin"
       person_id: "96620"
+    - department: "direction"
+      role: "Director"
+      name: "Roy M Rogosin"
+      person_id: "96574"
     - department: "design"
       role: "scenic designer"
       name: "John Shipley"
@@ -57,12 +61,30 @@ people:
       role: "costume designer"
       name: "Mary Wills"
       person_id: "76342"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Shipley"
+      person_id: "58552"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Chris Flower"
+      person_id: "pbp-chrisflower"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Wills"
+      person_id: "76342"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Arthur Shafman International, Ltd."
+      person_id: "pbp-arthurshafmaninternationalltd"
   crew:
     - role: "stage manager"
+      name: "Ernie Guderjahn"
+      person_id: "31643"
+    - role: "Stage Manager"
       name: "Ernie Guderjahn"
       person_id: "31643"
   orchestra: []
@@ -100,7 +122,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -129,12 +150,13 @@ sources:
 | --- | --- |
 | Opened | 1980-10-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1980-11-01 |
 | Performances | 5 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -152,6 +174,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -162,12 +188,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Roy M Rogosin |
 | director | Roy Rogosin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Wills |
+| Scenic Design | Chris Flower, John Shipley |
 | costume designer | Mary Wills |
 | scenic designer | John Shipley |
 
@@ -175,6 +204,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Morse, C George Willard, Helen Stern, Jeffrey Richards Associates, Robert Ganshaw, Ted Killmer |
+| Producer | Arthur Shafman International, Ltd. |
 | press representative | C George Willard |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -182,6 +213,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Ernie Guderjahn |
 | stage manager | Ernie Guderjahn |
 
 ## Orchestra
@@ -192,6 +224,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Bruce Belland |
+| Writer | Bruce Belland, Michael McGiveney, Roy M Rogosin |
 | playwright | Roy M Rogosin |
 
 ## Box Office
@@ -212,7 +246,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

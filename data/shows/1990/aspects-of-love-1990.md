@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-03-19"
   opening: "1990-04-08"
   closing: "1991-03-02"
 counts:
@@ -205,7 +205,212 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Marcus Lovett"
+      person_id: "72228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Walter Charles"
+      person_id: "108975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barrie Ingham"
+      person_id: "8496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Cullum"
+      person_id: "57195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah Brightman"
+      person_id: "98693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elinore O'Connell"
+      person_id: "29370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex's Date; Assistant Stage Manager; Rose's Friend"
+      performer: "Jane Todd Baird"
+      person_id: "52779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "R F Daley"
+      person_id: "90656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth; Rose's Friend; War Veteran's Wife; Woman on Date"
+      performer: "Suzanne Briar"
+      person_id: "102307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor; Alex's Friend; Clown; Jerome; Rose's Friend"
+      performer: "Philip Clayton"
+      person_id: "89689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor; Assistant Registrar; Clown; Doctor; Rose's Friend; War Veteran"
+      performer: "John Dewar"
+      person_id: "57268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex's Friend; Hugo Le Muenier; Stage Manager"
+      performer: "Don Goodspeed"
+      person_id: "23975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Barker; Actor; Gondolier; Knife Thrower; Rose's Friend"
+      performer: "Kurt Johns"
+      person_id: "64219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Barker; Hotelier; Man on Date; Registrar; Rose's Friend"
+      performer: "Eric Johnson"
+      person_id: "31176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor; Clown; Local Man; Rose's Friend"
+      performer: "Marcus Lovett"
+      person_id: "72228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clown; Local Man; Rose's Friend; The Young Peasant; Waiter"
+      performer: "Gregory Mitchell"
+      person_id: "41993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actress; Girlfriend; Nun; Rose's Friend"
+      performer: "Elinore O'Connell"
+      person_id: "29370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actress; Girlfriend; Hotel Cashier; Rose's Friend"
+      performer: "Lisa Vroman"
+      person_id: "68064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actress; Knife Thrower's Assistant; Local Woman; Pharmacist; Rose's Friend"
+      performer: "Wysandria Woolsey"
+      person_id: "112178"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Wiley Kidd"
+      person_id: "109859"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Brad Oscar"
+      person_id: "12580"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Anne Runolfsson"
+      person_id: "5906"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny Dillingham, age 14"
+      performer: "Jane Todd Baird"
+      person_id: "52779"
+      covers: null
+      start: null
+      end: null
+    - character: "George Dillingham"
+      performer: "Walter Charles"
+      person_id: "108975"
+      covers: null
+      start: null
+      end: null
+    - character: "Alex Dillingham"
+      performer: "Don Goodspeed"
+      person_id: "23975"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcel Richard"
+      performer: "Eric Johnson"
+      person_id: "31176"
+      covers: null
+      start: null
+      end: null
+    - character: "Hugo Le Muenier"
+      performer: "Marcus Lovett"
+      person_id: "72228"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny Dillingham, age 12"
+      performer: "Brooke Sunny Moriber"
+      person_id: "13076"
+      covers: null
+      start: null
+      end: null
+    - character: "Rose Vibert"
+      performer: "Elinore O'Connell"
+      person_id: "29370"
+      covers: null
+      start: null
+      end: null
+    - character: "Giulietta Trapani"
+      performer: "Lisa Vroman"
+      person_id: "68064"
+      covers: null
+      start: null
+      end: null
+    - character: "Giulietta Trapani; Rose Vibert"
+      performer: "Wysandria Woolsey"
+      person_id: "112178"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -221,6 +426,22 @@ people:
       role: "musical director"
       name: "Paul Bogaev"
       person_id: "87468"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Bogaev"
+      person_id: "87468"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "David Cullen"
+      person_id: "21650"
     - department: "direction"
       role: "assistant director"
       name: "Andrew MacBean"
@@ -237,6 +458,22 @@ people:
       role: "director"
       name: "Trevor Nunn"
       person_id: "106147"
+    - department: "direction"
+      role: "Director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gillian Lynne"
+      person_id: "40560"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Andrew MacBean"
+      person_id: "4754"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Richard Stafford"
+      person_id: "93167"
     - department: "design"
       role: "lighting designer"
       name: "Andrew Bridge"
@@ -273,10 +510,57 @@ people:
       role: "assistant costume designer"
       name: "Teresa Snider Stein"
       person_id: "103454"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Maria Björnson"
+      person_id: "pbp-mariabjornson"
+    - department: "design"
+      role: "Costume Design"
+      name: "Maria Björnson"
+      person_id: "pbp-mariabjornson"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Andrew Bridge"
+      person_id: "4655"
+    - department: "design"
+      role: "Sound Design"
+      name: "Martin Levan"
+      person_id: "75302"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "R Michael Miller"
+      person_id: "90719"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "James M. Bay"
+      person_id: "pbp-jamesmbay"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Graham Carmichael"
+      person_id: "41768"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Teresa Snider Stein"
+      person_id: "103454"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kim Davis"
+      person_id: "63790"
   producers:
     - role: "producer"
       name: "Ltd. Really Useful Theatre Company"
       person_id: "91843"
+    - role: "Producer"
+      name: "LW Entertainment"
+      person_id: "pbp-lwentertainment"
   crew:
     - role: "stage manager"
       name: "Michael J Passaro"
@@ -287,6 +571,24 @@ people:
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Stage Manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "Stage Manager"
+      name: "Elisabeth Farwell"
+      person_id: "pbp-elisabethfarwell"
+    - role: "Stage Manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "Assistant Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Assistant Stage Manager"
+      name: "Maximo Torres"
+      person_id: "77462"
   orchestra:
     - instrument: "oboe/english horn"
       performer: "Blair Tindall"
@@ -340,7 +642,63 @@ people:
       performer: "Sanford Allen"
       person_id: "98568"
       chair: null
-  replacements: []
+    - instrument: "Concertmaster"
+      performer: "Sanford Allen"
+      person_id: "98568"
+      chair: null
+    - instrument: "Bass"
+      performer: "Deb Spohnheimer"
+      person_id: "22623"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mark Shuman"
+      person_id: "74803"
+      chair: null
+    - instrument: "Clarinet/Bass Clarinet"
+      performer: "Jon Manasse"
+      person_id: "59046"
+      chair: null
+    - instrument: "Flute/Piccolo/Alto Flute"
+      performer: "Diva Goodfriend Koven"
+      person_id: "23645"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Russell Rizner"
+      person_id: "96994"
+      chair: null
+    - instrument: "Harp"
+      performer: "Grace Paradise"
+      person_id: "41657"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Blair Tindall"
+      person_id: "11699"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Louis Oddo"
+      person_id: "69214"
+      chair: null
+    - instrument: "Piano/Celeste"
+      performer: "Paul Sportelli"
+      person_id: "88012"
+      chair: null
+    - instrument: "Saxophone/Clarinet/Flute"
+      performer: "Lawrence Feldman"
+      person_id: "65291"
+      chair: null
+    - instrument: "Viola"
+      performer: "Jenny Hansen"
+      person_id: "54654"
+      chair: null
+    - instrument: "Violin"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "R F Daley"
+      person_id: "90656"
+      character: "Marcel Richard"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1990-03-25"
@@ -709,11 +1067,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -754,7 +1110,8 @@ As with many of his shows, Lloyd …
 | Field | Value |
 | --- | --- |
 | Opened | 1990-04-08 |
-| Previewed from | — |
+| Previewed from | 1990-03-19 |
+| Previews | unknown |
 | Closed | 1991-03-02 |
 | Performances | 377 |
 | Intermissions | 1 |
@@ -771,9 +1128,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Barker | Eric Johnson |
+| 1st Barker; Hotelier; Man on Date; Registrar; Rose's Friend | Eric Johnson |
+| 2nd Barker; Actor; Gondolier; Knife Thrower; Rose's Friend | Kurt Johns |
+| Actor; Alex's Friend; Clown; Jerome; Rose's Friend | Philip Clayton |
+| Actor; Assistant Registrar; Clown; Doctor; Rose's Friend; War Veteran | John Dewar |
+| Actor; Clown; Local Man; Rose's Friend | Marcus Lovett |
+| Actress; Girlfriend; Hotel Cashier; Rose's Friend | Lisa Vroman |
+| Actress; Girlfriend; Nun; Rose's Friend | Elinore O'Connell |
+| Actress; Knife Thrower's Assistant; Local Woman; Pharmacist; Rose's Friend | Wysandria Woolsey |
 | Alex Dillingham | Michael Ball |
+| Alex's Date; Assistant Stage Manager; Rose's Friend | Jane Todd Baird |
+| Alex's Friend; Hugo Le Muenier; Stage Manager | Don Goodspeed |
 | Assistant Registrar | John Dewar |
 | Clown | Philip Clayton |
+| Clown; Local Man; Rose's Friend; The Young Peasant; Waiter | Gregory Mitchell |
+| Elizabeth; Rose's Friend; War Veteran's Wife; Woman on Date | Suzanne Briar |
 | George Dillingham | Kevin Colson |
 | Girlfriend | Lisa Vroman |
 | Giulietta Trapani | Kathleen Rowe McAllen |
@@ -794,18 +1163,47 @@ No pre-Broadway engagement recorded.
 | Rose's Friend | Wysandria Woolsey |
 | Rose's Friend | Elinore O'Connell |
 | Rose's Friend | Marcus Lovett |
+| Unnamed role | Walter Charles |
+| Unnamed role | Elinore O'Connell |
+| Unnamed role | John Cullum |
+| Unnamed role | Marcus Lovett |
+| Unnamed role | Barrie Ingham |
+| Unnamed role | R F Daley |
+| Unnamed role | Sarah Brightman |
 | Waiter | Gregory Mitchell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alex Dillingham | Don Goodspeed | Understudy/Swing |
+| George Dillingham | Walter Charles | Understudy/Swing |
+| Giulietta Trapani | Lisa Vroman | Understudy/Swing |
+| Giulietta Trapani; Rose Vibert | Wysandria Woolsey | Understudy/Swing |
+| Hugo Le Muenier | Marcus Lovett | Understudy/Swing |
+| Jenny Dillingham, age 12 | Brooke Sunny Moriber | Understudy/Swing |
+| Jenny Dillingham, age 14 | Jane Todd Baird | Understudy/Swing |
+| Marcel Richard | Eric Johnson | Understudy/Swing |
+| Rose Vibert | Elinore O'Connell | Understudy/Swing |
+| Swing | Wiley Kidd | Understudy/Swing |
+| Swing | Brad Oscar | Understudy/Swing |
+| Swing | Anne Runolfsson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Marcel Richard | R F Daley | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Nicholas Archer |
+| Music Orchestrations | Andrew Lloyd+Webber, David Cullen |
+| Musical Director | Paul Bogaev |
 | lyricist | Charles Hart |
 | musical director | Paul Bogaev |
 | orchestrator | Andrew Lloyd+Webber |
@@ -814,6 +1212,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Richard Stafford |
+| Assistant Director | Andrew MacBean |
+| Choreographer | Gillian Lynne |
+| Director | Trevor Nunn |
 | assistant choreographer | Richard Stafford |
 | assistant director | Andrew MacBean |
 | choreographer | Gillian Lynne |
@@ -823,6 +1225,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Teresa Snider Stein |
+| Assistant Lighting Design | Kim Davis |
+| Associate Costume Design | Richard Schurkamp |
+| Associate Lighting Design | Ted Mather |
+| Associate Scenic Design | R Michael Miller |
+| Associate Sound Design | Graham Carmichael, James M. Bay |
+| Costume Design | Maria Björnson |
+| Lighting Design | Andrew Bridge |
+| Scenic Design | Maria Björnson |
+| Sound Design | Martin Levan |
 | assistant costume designer | Teresa Snider Stein |
 | assistant lighting designer | Kim Davis |
 | associate costume designer | Richard Schurkamp |
@@ -837,6 +1249,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Johnson Liff Associates |
+| Company Manager | Mary Miller |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | LW Entertainment |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
 | company manager | Mary Miller |
@@ -848,6 +1266,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Maximo Torres, Peter Wolf |
+| Production Manager | Peter Fulbright |
+| Production Stage Manager | Perry Cline |
+| Stage Manager | Elisabeth Farwell, Michael J Passaro |
 | production manager | Peter Fulbright |
 | production stage manager | Perry Cline |
 | stage manager | Michael J Passaro |
@@ -856,6 +1278,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Deb Spohnheimer |
+| Cello | Mark Shuman |
+| Clarinet/Bass Clarinet | Jon Manasse |
+| Concertmaster | Sanford Allen |
+| Flute/Piccolo/Alto Flute | Diva Goodfriend Koven |
+| French Horn | Russell Rizner |
+| Harp | Grace Paradise |
+| Oboe/English Horn | Blair Tindall |
+| Percussion | Louis Oddo |
+| Piano/Celeste | Paul Sportelli |
+| Saxophone/Clarinet/Flute | Lawrence Feldman |
+| Viola | Jenny Hansen |
+| Violin | Dale Stuckenbruck |
 | bass | Deb Spohnheimer |
 | cello | Mark Shuman |
 | clarinet/bass clarinet | Jon Manasse |
@@ -874,6 +1309,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Design | Michael Smith |
+| Based on the novel | David Garnett |
+| Book Adaptation | Andrew Lloyd+Webber |
+| Dance Captain | Gregory Mitchell |
+| Lyrics | Charles Hart, Don Black |
+| Music | Andrew Lloyd+Webber |
+| Music Contractor | Mel Rodnon Music Management, Inc. |
+| Synthesizers | Nicholas Archer |
+| Technical Coordinator | Alexander Fraser |
 | bookwriter (adaptation) | Andrew Lloyd+Webber |
 | dance captain | Gregory Mitchell |
 | music contractor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -933,12 +1377,9 @@ Two years later, Alex suggests that Jenny needs a Paris education, which upsets 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

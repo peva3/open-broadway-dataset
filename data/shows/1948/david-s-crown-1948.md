@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1948-05-08"
       end: "1948-05-13"
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "King David"
+      performer: "Aharon Meskin"
+      person_id: "1407"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,12 +150,24 @@ people:
       role: "musical director"
       name: "Fordhaus Ben Zissi"
       person_id: "34422"
+    - department: "music"
+      role: "Musical Director"
+      name: "Fordhaus Ben Zissi"
+      person_id: "34422"
     - department: "direction"
       role: "director"
       name: "Alexei D Dicky"
       person_id: "2789"
+    - department: "direction"
+      role: "Director"
+      name: "Alexei D Dicky"
+      person_id: "2789"
     - department: "design"
       role: "scenic designer"
+      name: "M Schmidt"
+      person_id: "70809"
+    - department: "design"
+      role: "Scenic Design"
       name: "M Schmidt"
       person_id: "70809"
   producers:
@@ -158,7 +177,19 @@ people:
     - role: "producer"
       name: "Incorporated"
       person_id: "103985"
-  crew: []
+    - role: "Producer"
+      name: "Theatre Incorporated"
+      person_id: "pbp-theatreincorporated"
+    - role: "Producer"
+      name: "American Fund for Palestinian Institutions"
+      person_id: "pbp-americanfundforpalestinianinstitutions"
+    - role: "Original Producer"
+      name: "Habimah"
+      person_id: "pbp-habimah"
+  crew:
+    - role: "Production Manager"
+      name: "Robert Woods"
+      person_id: "95014"
   orchestra: []
   replacements: []
 box_office:
@@ -197,7 +228,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -215,7 +245,7 @@ sources:
 
 # David's Crown
 
-*Original play · opened 08 May 1948 at the Broadway Theatre (Broadway), New York*
+*Original play · opened 08 May 1948 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -223,11 +253,12 @@ sources:
 | --- | --- |
 | Opened | 1948-05-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-05-13 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -249,6 +280,7 @@ No pre-Broadway engagement recorded.
 | Ethiopian Sorceress | Shoshanna Duer |
 | Hushai | Shlomo Bruk |
 | Joab | Joshua Bertonov |
+| King David | Aharon Meskin |
 | King David | Aaron Meskin |
 | Simei | Zvi Ben Haim |
 | Solomon | Raphael Klatzkin |
@@ -260,28 +292,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Fordhaus Ben Zissi |
 | musical director | Fordhaus Ben Zissi |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Alexei D Dicky |
 | director | Alexei D Dicky |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | M Schmidt |
 | scenic designer | M Schmidt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Alan Schneider |
+| Company Manager | Chandos Sweet |
+| Jewish Press | William Mercur |
+| Original Producer | Habimah |
+| Press Representative | Gerald Goode, William Fields |
+| Producer | American Fund for Palestinian Institutions, Theatre Incorporated |
 | company manager | Chandos Sweet |
 | press representative | Gerald Goode |
 | producer | Incorporated |
@@ -289,7 +334,9 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Robert Woods |
 
 ## Orchestra
 
@@ -299,6 +346,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Production Supervisor | Martin Ritt |
+| American Technical Supervisor | Samuel Leve |
+| Music | Shlomo Rosovsky |
+| Music Contractor | Maurice Nitke |
+| Technical Supervisor | Jehudah Rubinstein |
+| Translation | I. Lamdan |
+| Writer | Pedro Calderón de la Barca |
 | music contractor | Maurice Nitke |
 | technical supervisor | Jehudah Rubinstein |
 
@@ -323,7 +377,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

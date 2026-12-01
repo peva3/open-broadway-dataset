@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pete Manning"
+      performer: "Charles Rann Kennedy"
+      person_id: "16879"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,7 +143,14 @@ people:
       role: "director"
       name: "Crosby Gaige"
       person_id: "20060"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Crosby Gaige"
+      person_id: "20060"
+  producers:
+    - role: "Producer"
+      name: "Crosby Gaige"
+      person_id: "20060"
   crew: []
   orchestra: []
   replacements: []
@@ -203,6 +217,7 @@ sources:
 | --- | --- |
 | Opened | 1927-11-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 84 |
 | Intermissions | 0 |
@@ -229,6 +244,7 @@ No pre-Broadway engagement recorded.
 | Mary Manning | Judith Lowry |
 | Nita | Velma Forrest |
 | Pete Manning | Charles Kennedy |
+| Pete Manning | Charles Rann Kennedy |
 | Soft Malone | Edgar Nelson |
 | Tommy Glennon | Thomas Mitchell |
 | Toots | Edna White |
@@ -239,6 +255,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -247,6 +267,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Crosby Gaige |
 | director | Crosby Gaige |
 
 ## Design
@@ -255,7 +276,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Crosby Gaige |
 
 ## Stage Crew
 
@@ -269,6 +292,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elaine Sterne Carrington, Elliott Nugent, J C Nugent, John Wray |
 | playwright | John Wray |
 
 ## Box Office

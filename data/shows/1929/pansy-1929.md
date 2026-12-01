@@ -247,6 +247,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Merritt"
+      performer: "Elizabeth Taylor"
+      person_id: "29774"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -259,12 +266,27 @@ people:
       role: "director (staging)"
       name: "Frank Rye"
       person_id: "35922"
+    - department: "direction"
+      role: "Staging"
+      name: "Nat Cash"
+      person_id: "83711"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Rye"
+      person_id: "35922"
     - department: "design"
       role: "scenic designer"
       name: "Theatrical Art Studios"
       person_id: "104000"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Theatrical Art Studios"
+      person_id: "104000"
   producers:
     - role: "producer"
+      name: "Maceo Pinkard"
+      person_id: "71180"
+    - role: "Producer"
       name: "Maceo Pinkard"
       person_id: "71180"
   crew: []
@@ -332,6 +354,7 @@ sources:
 | --- | --- |
 | Opened | 1929-05-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-05-16 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -368,6 +391,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Beatrice Summerville |
 | Ensemble | Rosita Williams |
 | James | Al Frisco |
+| Miss Merritt | Elizabeth Taylor |
 | Miss Merritt | "iii" Elizabeth Taylor |
 | Miss Wright | Ida Anderson |
 | Mrs. Green | Amon Davis |
@@ -385,6 +409,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -395,18 +423,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Rye, Nat Cash |
 | director (staging) | Frank Rye |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Theatrical Art Studios |
 | scenic designer | Theatrical Art Studios |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Maceo Pinkard |
 | producer | Maceo Pinkard |
 
 ## Stage Crew
@@ -421,6 +452,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Alex Belledna |
+| Lyrics | Maceo Pinkard |
+| Music | Maceo Pinkard |
+| Orchestra | George Francis and His Society Entertainers |
 | bookwriter | Alex Belledna |
 
 ## Box Office

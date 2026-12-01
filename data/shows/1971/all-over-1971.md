@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-03-15"
   opening: "1971-03-28"
   closing: "1971-05-01"
 counts:
-  previews: null
+  previews: 14
   performances: 40
   intermissions: 0
 runtime_minutes: null
@@ -121,7 +121,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Best Friend"
+      performer: "George Voskovec"
+      person_id: "39529"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Nurse; The Wife"
+      performer: "Carolyn Coates"
+      person_id: "14994"
+      covers: null
+      start: null
+      end: null
+    - character: "The Son"
+      performer: "John Gerstad"
+      person_id: "57545"
+      covers: null
+      start: null
+      end: null
+    - character: "The Best Friend; The Doctor"
+      performer: "Wyman Pendleton"
+      person_id: "112153"
+      covers: null
+      start: null
+      end: null
+    - character: "The Daughter; The Mistress"
+      performer: "Frances Sternhagen"
+      person_id: "34832"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -129,6 +160,10 @@ people:
       role: "director"
       name: "John Gielgud"
       person_id: "57551"
+    - department: "direction"
+      role: "Director"
+      name: "John Gielgud"
+      person_id: "100351"
     - department: "design"
       role: "lighting designer"
       name: "Richard Nelson"
@@ -137,6 +172,18 @@ people:
       role: "scenic designer"
       name: "Rouben Ter Arutunian"
       person_id: "96433"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -144,11 +191,20 @@ people:
     - role: "assistant to the producer"
       name: "Jack Custer"
       person_id: "50173"
+    - role: "Producer"
+      name: "Theater 1971"
+      person_id: "pbp-theater1971"
   crew:
     - role: "production stage manager"
       name: "Bruce A Hoover"
       person_id: "13111"
     - role: "stage manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "Production Stage Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
   orchestra: []
@@ -197,11 +253,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -237,7 +290,8 @@ All Over is a two-act play written in 1970 by Edward Albee. He had originally de
 | Field | Value |
 | --- | --- |
 | Opened | 1971-03-28 |
-| Previewed from | — |
+| Previewed from | 1971-03-15 |
+| Previews | 14 |
 | Closed | 1971-05-01 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -257,6 +311,7 @@ No pre-Broadway engagement recorded.
 | Newspaperman | Allen Williams |
 | Newspaperman | John Gerstad |
 | Te Best Friend | George Voskovec |
+| The Best Friend | George Voskovec |
 | The Daughter | Madeleine Sherwood |
 | The Doctor | Wyman Pendleton |
 | The Doctor | Neil Fitzgerald |
@@ -271,7 +326,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Best Friend; The Doctor | Wyman Pendleton | Understudy/Swing |
+| The Daughter; The Mistress | Frances Sternhagen | Understudy/Swing |
+| The Nurse; The Wife | Carolyn Coates | Understudy/Swing |
+| The Son | John Gerstad | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -281,12 +345,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Gielgud |
 | director | John Gielgud |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rouben Ter Arutunian |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Rouben Ter Arutunian |
 | lighting designer | Richard Nelson |
 | scenic designer | Rouben Ter Arutunian |
 
@@ -294,6 +362,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Oscar Abraham |
+| General Manager | Michael Kasdan |
+| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
+| Producer | Theater 1971 |
 | assistant to the producer | Jack Custer |
 | company manager | Oscar Abraham |
 | general manager | Michael Kasdan |
@@ -304,6 +376,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bruce A Hoover |
+| Stage Manager | Charles Kindl |
 | production stage manager | Bruce A Hoover |
 | stage manager | Charles Kindl |
 
@@ -315,6 +389,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Albee |
 | production assistant | Drew Kalter |
 
 ## Box Office
@@ -341,14 +416,12 @@ A wife and mistress are waiting for the death of the man they both love. Their g
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

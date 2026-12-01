@@ -13,8 +13,8 @@ dates:
   opening: "2018-10-21"
   closing: "2019-07-07"
 counts:
-  previews: null
-  performances: 0
+  previews: 20
+  performances: 296
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -247,7 +247,296 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Graham Winton"
+      person_id: "41791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian d'Arcy James"
+      person_id: "12974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Holley Fain"
+      person_id: "47125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shuler Hensley"
+      person_id: "100002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sean Delaney"
+      person_id: "pbp-seandelaney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Maggie Far Away"
+      performer: "Fionnula Flanagan"
+      person_id: "33780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack DiFalco"
+      person_id: "50193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ralph Brown"
+      person_id: "91017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fred Applegate"
+      person_id: "36288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julia Nightingale"
+      person_id: "pbp-julianightingale"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bella May Mordus"
+      person_id: "9042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Terence Keeley"
+      person_id: "pbp-terencekeeley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oisin Carney; Oisin Carney"
+      performer: "Rob Malone"
+      person_id: "93607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ethan Dubin"
+      person_id: "pbp-ethandubin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Declan Corcoran"
+      performer: "Michael Quinton McArthur"
+      person_id: "pbp-michaelquintonmcarthur"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann McDonough"
+      person_id: "5353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emily Bergl"
+      person_id: "30669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Catherine McCormack"
+      person_id: "pbp-catherinemccormack"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nunu (Nuala) Carney"
+      performer: "Brooklyn Shuck"
+      person_id: "13082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Joseph (JJ) Carney"
+      performer: "Niall Wright"
+      person_id: "84521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Collin Kelly Sordelet"
+      person_id: "19375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Carney"
+      performer: "Sean Frank Coffey"
+      person_id: "pbp-seanfrankcoffey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Annie Scarfuto"
+      person_id: "pbp-anniescarfuto"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ryder Koehle"
+      person_id: "pbp-ryderkoehle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "August Rhyner"
+      person_id: "pbp-augustrhyner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel Robert Craniey"
+      person_id: "pbp-danielrobertcraniey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Stewart"
+      person_id: "pbp-jackstewart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jackson Arevalo"
+      person_id: "pbp-jacksonarevalo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Carney"
+      performer: "Cooper Gomes"
+      person_id: "pbp-coopergomes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Carney"
+      performer: "Rafael West Vallés"
+      person_id: "pbp-rafaelwestvalles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Carney"
+      performer: "Theo Ward Dunsmore"
+      person_id: "pbp-theowarddunsmore"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Quinn Carney"
+      performer: "Dean Ashton"
+      person_id: "22555"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Maggie Far Away; Aunt Patricia Carney"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      covers: null
+      start: null
+      end: null
+    - character: "Quinn Carney; Muldoon; Lawrence Malone"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "James Joseph (JJ) Carney; Michael Carney; Oisin Carney"
+      performer: "Trevor Harrison Braun"
+      person_id: "pbp-trevorharrisonbraun"
+      covers: null
+      start: null
+      end: null
+    - character: "Caitlin Carney; Mary Carney"
+      performer: "Gina Costigan"
+      person_id: "40580"
+      covers: null
+      start: null
+      end: null
+    - character: "Nunu (Nuala) Carney"
+      performer: "Carly Gold"
+      person_id: "14576"
+      covers: null
+      start: null
+      end: null
+    - character: "Shena Carney"
+      performer: "Hawley Gould"
+      person_id: "pbp-hawleygould"
+      covers: null
+      start: null
+      end: null
+    - character: "Declan Corcoran"
+      performer: "Will Coombs"
+      person_id: "109939"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Patrick Carney; Father Horrigan; Tom Kettle"
+      performer: "Colin McPhillamy"
+      person_id: "19332"
+      covers: null
+      start: null
+      end: null
+    - character: "Honor Carney; Mercy Carney"
+      performer: "Bella May Mordus"
+      person_id: "9042"
+      covers: null
+      start: null
+      end: null
+    - character: "Oisin Carney; Diarmaid Corcoran; Shane Corcoran"
+      performer: "Griffin Osborne"
+      person_id: "42118"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Magennis"
+      performer: "Glenn Speers"
+      person_id: "41000"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -255,10 +544,50 @@ people:
       role: "sound designer & composer"
       name: "Nick Powell"
       person_id: "84699"
+    - department: "music"
+      role: "Sound Designer & Composer"
+      name: "Nick Powell"
+      person_id: "84699"
     - department: "direction"
       role: "director"
       name: "Sam Mendes"
       person_id: "98157"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Mendes"
+      person_id: "98157"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Scarlett Mackmin"
+      person_id: "98904"
+    - department: "direction"
+      role: "UK Casting DIrector"
+      name: "Amy Ball"
+      person_id: "4335"
+    - department: "direction"
+      role: "US Casting Director"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "US Casting Director"
+      name: "Jillian Cimini"
+      person_id: "55422"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tim Hoare"
+      person_id: "pbp-timhoare"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Benjamin Endsley Klein"
+      person_id: "9388"
+    - department: "direction"
+      role: "UK Fight Director"
+      name: "Terry King"
+      person_id: "103559"
+    - department: "direction"
+      role: "US Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "hair, wig, and make-up designer"
       name: "Campbell Young Associates"
@@ -271,13 +600,161 @@ people:
       role: "scenic & costume designer"
       name: "Rob Howell"
       person_id: "93602"
+    - department: "design"
+      role: "Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Hair, Wigs, & Make-Up"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "U.K. Associate Designer"
+      name: "Ben Davies"
+      person_id: "pbp-bendavies"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Adrienne Clare Wasserman"
+      person_id: "pbp-adrienneclarewasserman"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Rachel E. Cleary"
+      person_id: "pbp-rachelecleary"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Avgoustos Psillas"
+      person_id: "pbp-avgoustospsillas"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Joshua Reid"
+      person_id: "60369"
   producers:
     - role: "producer"
       name: "Richard Winkler"
       person_id: "93268"
-  crew: []
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Neal Street Productions"
+      person_id: "84020"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "Gavin Kalin Productions"
+      person_id: "pbp-gavinkalinproductions"
+    - role: "Producer"
+      name: "Roy Furman/Benjamin Lowy"
+      person_id: "pbp-royfurmanbenjaminlowy"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Ron Kastner"
+      person_id: "95636"
+    - role: "Producer"
+      name: "Starry Night Entertainment"
+      person_id: "pbp-starrynightentertainment"
+    - role: "Producer"
+      name: "Kallish Weinstein Creative"
+      person_id: "pbp-kallishweinsteincreative"
+    - role: "Producer"
+      name: "Scott Landis"
+      person_id: "99011"
+    - role: "Producer"
+      name: "Steve Traxler"
+      person_id: "101604"
+    - role: "Producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Producer"
+      name: "Rona Delves Broughton/Bill Damaschke"
+      person_id: "pbp-ronadelvesbroughtonbilldamaschke"
+    - role: "Producer"
+      name: "1001 Nights Productions"
+      person_id: "pbp-1001nightsproductions"
+    - role: "Producer"
+      name: "Burnt Umber Productions"
+      person_id: "13526"
+    - role: "Producer"
+      name: "Rupert Gavin"
+      person_id: "96874"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Jamie deRoy/Catherine Adler"
+      person_id: "pbp-jamiederoycatherineadler"
+    - role: "Producer"
+      name: "Sam Levy/Lauren Stevens"
+      person_id: "pbp-samlevylaurenstevens"
+    - role: "Producer"
+      name: "Ramin Sabi/Christopher Ketner"
+      person_id: "pbp-raminsabichristopherketner"
+    - role: "Associate Producer"
+      name: "Thomas Swayne"
+      person_id: "pbp-thomasswayne"
+  crew:
+    - role: "U.K. Production Manager"
+      name: "Matt Towell"
+      person_id: "pbp-matttowell"
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Stage Manager"
+      name: "Morgan R Holbrook"
+      person_id: "81807"
+    - role: "Assistant Stage Manager"
+      name: "Shelley Miles"
+      person_id: "pbp-shelleymiles"
+    - role: "UK Props Supervisor"
+      name: "Lisa Buckley"
+      person_id: "pbp-lisabuckley"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Julian Gamble"
+      person_id: "61074"
+      character: "Father Horrigan; Frank Magennis; Lawrence Malone; Tom Kettle; Uncle Patrick Carney"
+    - role: "Replacement Performer"
+      name: "Ava Briglia"
+      person_id: "pbp-avabriglia"
+      character: "Honor Carney; Mercy Carney; Nunu (Nuala) Carney"
+    - role: "Replacement Performer"
+      name: "Griffin Osborne"
+      person_id: "42118"
+      character: "Lawrence Malone"
+    - role: "Replacement Performer"
+      name: "Graham Winton"
+      person_id: "41791"
+      character: "Quinn Carney"
+    - role: "Replacement Performer"
+      name: "Glenn Speers"
+      person_id: "41000"
+      character: "Tom Kettle"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-10-07"
@@ -641,12 +1118,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -684,8 +1158,9 @@ The Ferryman is a 2017 play by Jez Butterworth. Set during the Troubles, it tell
 | --- | --- |
 | Opened | 2018-10-21 |
 | Previewed from | 2018-10-02 |
+| Previews | 20 |
 | Closed | 2019-07-07 |
-| Performances | unknown |
+| Performances | 296 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Bernard B. Jacobs Theatre, New York |
@@ -699,13 +1174,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Aunt Maggie Far Away | Fionnula Flanagan |
 | Aunt Maggie Faraway | Fionnula Flanagan |
 | Aunt Patricia Carney | Dearbhla Molloy |
 | Aunt Patricia Carney | Glynis Bell |
+| Bobby Carney | Cooper Gomes |
+| Bobby Carney | Rafael West Vallés |
+| Bobby Carney | Sean Frank Coffey |
+| Bobby Carney | Theo Ward Dunsmore |
 | Caitlin Carney | Gina Costigan |
 | Caitlin Carney | Laura Donnelly |
 | Declan Corcoran | Will Coombs |
 | Declan Corcoran | Michael McArthur |
+| Declan Corcoran | Michael Quinton McArthur |
 | Diarmaid Corcoran | Conor MacNeill |
 | Diarmaid Corcoran | Griffin Osborne |
 | Father Horrigan | Charles Dale |
@@ -713,6 +1194,7 @@ No pre-Broadway engagement recorded.
 | Honor Carney | Matilda Lawler |
 | Honor Carney | Bella May Mordus |
 | James Joseph "JJ" Carney | Niall Wright |
+| James Joseph (JJ) Carney | Niall Wright |
 | Lawrence Malone | Glenn Speers |
 | Lawrence Malone | Peter Bradbury |
 | Mary Carney | Genevieve O'Reilly |
@@ -721,8 +1203,10 @@ No pre-Broadway engagement recorded.
 | Michael Carney | Fra Fee |
 | Muldoon | Stuart Graham |
 | Nunu "Nuala" Carney | Carly Gold |
+| Nunu (Nuala) Carney | Brooklyn Shuck |
 | Nunu Carney | Brooklyn Shuck |
 | Oisin Carney | Rob Malone |
+| Oisin Carney; Oisin Carney | Rob Malone |
 | Quinn Carney | Paddy Considine |
 | Shane Corcoran | Tom Glynn Carney |
 | Shena Carney | Carla Langley |
@@ -730,29 +1214,92 @@ No pre-Broadway engagement recorded.
 | Tom Kettle | Justin Edwards |
 | Uncle Patrick Carney | Colin McPhillamy |
 | Uncle Patrick Carney | Mark Lambert |
+| Unnamed role | Shuler Hensley |
+| Unnamed role | Brian d'Arcy James |
+| Unnamed role | Collin Kelly Sordelet |
+| Unnamed role | Emily Bergl |
+| Unnamed role | Fred Applegate |
+| Unnamed role | Graham Winton |
+| Unnamed role | Holley Fain |
+| Unnamed role | Jack DiFalco |
+| Unnamed role | Ann McDonough |
+| Unnamed role | Bella May Mordus |
+| Unnamed role | Ralph Brown |
+| Unnamed role | Annie Scarfuto |
+| Unnamed role | August Rhyner |
+| Unnamed role | Catherine McCormack |
+| Unnamed role | Daniel Robert Craniey |
+| Unnamed role | Ethan Dubin |
+| Unnamed role | Jackson Arevalo |
+| Unnamed role | Jack Stewart |
+| Unnamed role | Julia Nightingale |
+| Unnamed role | Ryder Koehle |
+| Unnamed role | Sean Delaney |
+| Unnamed role | Terence Keeley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aunt Maggie Far Away; Aunt Patricia Carney | Glynis Bell | Understudy/Swing |
+| Caitlin Carney; Mary Carney | Gina Costigan | Understudy/Swing |
+| Declan Corcoran | Will Coombs | Understudy/Swing |
+| Frank Magennis | Glenn Speers | Understudy/Swing |
+| Honor Carney; Mercy Carney | Bella May Mordus | Understudy/Swing |
+| James Joseph (JJ) Carney; Michael Carney; Oisin Carney | Trevor Harrison Braun | Understudy/Swing |
+| Nunu (Nuala) Carney | Carly Gold | Understudy/Swing |
+| Oisin Carney; Diarmaid Corcoran; Shane Corcoran | Griffin Osborne | Understudy/Swing |
+| Quinn Carney | Dean Ashton | Understudy/Swing |
+| Quinn Carney; Muldoon; Lawrence Malone | Peter Bradbury | Understudy/Swing |
+| Shena Carney | Hawley Gould | Understudy/Swing |
+| Uncle Patrick Carney; Father Horrigan; Tom Kettle | Colin McPhillamy | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Father Horrigan; Frank Magennis; Lawrence Malone; Tom Kettle; Uncle Patrick Carney | Julian Gamble | Replacement Performer |
+| Honor Carney; Mercy Carney; Nunu (Nuala) Carney | Ava Briglia | Replacement Performer |
+| Lawrence Malone | Griffin Osborne | Replacement Performer |
+| Quinn Carney | Graham Winton | Replacement Performer |
+| Tom Kettle | Glenn Speers | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Sound Designer & Composer | Nick Powell |
 | sound designer & composer | Nick Powell |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Tim Hoare |
+| Choreographer | Scarlett Mackmin |
+| Director | Sam Mendes |
+| Resident Director | Benjamin Endsley Klein |
+| UK Casting DIrector | Amy Ball |
+| UK Fight Director | Terry King |
+| US Casting Director | Jillian Cimini, Jim Carnahan |
+| US Fight Director | Thomas Schall |
 | director | Sam Mendes |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Joshua Reid |
+| Associate Costume Designer | Adrienne Clare Wasserman, Nancy Palmatier |
+| Associate Lighting Designer | Rachel E. Cleary |
+| Associate Scenic Designer | Michael Carnahan |
+| Associate Sound Designer | Autograph, Avgoustos Psillas |
+| Designer | Rob Howell |
+| Hair, Wigs, & Make-Up | Campbell Young Associates |
+| Lighting Designer | Peter Mumford |
+| U.K. Associate Designer | Ben Davies |
 | hair, wig, and make-up designer | Campbell Young Associates |
 | lighting designer | Peter Mumford |
 | scenic & costume designer | Rob Howell |
@@ -761,6 +1308,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Katie Titley, Shira Wolf |
+| Associate Producer | Thomas Swayne |
+| Company Manager | Deirdre Murphy |
+| General Press Representative | Aperture Public Relations |
+| Infant Casting | Andrew Femenella |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
+| Producer | 1001 Nights Productions, Burnt Umber Productions, Gavin Kalin Productions, Jamie deRoy/Catherine Adler, Kallish Weinstein Creative, Neal Street Productions, Ramin Sabi/Christopher Ketner, Richard Winkler, Ron Kastner, Rona Delves Broughton/Bill Damaschke, Ronald Frankel, Roy Furman/Benjamin Lowy, Rupert Gavin, Sam Levy/Lauren Stevens, Scott Landis, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Starry Night Entertainment, Stephanie P McClelland, Steve Traxler, TulchinBartner Productions |
 | general manager | Bespoke Theatricals |
 | producer | Richard Winkler |
 | uk casting | Amy Ball |
@@ -768,7 +1323,13 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Shelley Miles |
+| Production Stage Manager | Jill Cordle |
+| Stage Manager | Morgan R Holbrook |
+| U.K. Production Manager | Matt Towell |
+| UK Props Supervisor | Lisa Buckley |
 
 ## Orchestra
 
@@ -778,6 +1339,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | Bill Berloni |
+| Dance Captain | Fra Fee, Julia Nightingale |
+| Fight Captain | Jill Cordle |
+| Playwright | Jez Butterworth |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| U.K. Vocal Coach | Barbara Houseman |
+| UK Costume Associate | Lucy Gaiger |
+| UK Dialect Coach | Majella Hurley |
+| UK General Management | Ben Canning, Sonia Friedman Productions |
+| US Dialect Coach | Deborah Hecht |
+| US General Management | Bespoke Theatricals |
 | playwright | Jez Butterworth |
 
 ## Box Office
@@ -825,13 +1398,9 @@ The play is set in a farmhouse in County Armagh, Northern Ireland in 1981. It is
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

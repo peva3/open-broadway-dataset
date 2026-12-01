@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-12-27"
-  closing: null
+  closing: "1928-07-01"
 counts:
   previews: null
   performances: 234
@@ -22,7 +22,7 @@ venues:
     - name: "Music Box Theatre"
       city: "New York"
       start: "1927-12-27"
-      end: null
+      end: "1928-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jim Hutton"
+      performer: "Donald Cook"
+      person_id: "24209"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,7 +115,14 @@ people:
       role: "director (staging)"
       name: "Arthur Hopkins"
       person_id: "7072"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   crew: []
   orchestra: []
   replacements: []
@@ -144,7 +158,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -183,12 +196,13 @@ Paris Bound is a 1929 American pre-Code romantic drama film directed by Edward H
 | --- | --- |
 | Opened | 1927-12-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-07-01 |
 | Performances | 234 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -201,6 +215,7 @@ No pre-Broadway engagement recorded.
 | Fanny Shippan | Hope Williams |
 | Helen White | Martha Mayo |
 | James Hutton | Gilbert Emery |
+| Jim Hutton | Donald Cook |
 | Jim Hutton | Donn Cook |
 | Julie | Marie Bruce |
 | Mary Hutton | Madge Kennedy |
@@ -215,6 +230,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,6 +242,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
 ## Design
@@ -231,7 +251,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hopkins |
 
 ## Stage Crew
 
@@ -245,6 +267,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Philip Barry |
 | playwright | Philip Barry |
 
 ## Box Office
@@ -265,7 +288,6 @@ Jim Hutton and Mary Archer are liberal-minded lovers content to remain faithful 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

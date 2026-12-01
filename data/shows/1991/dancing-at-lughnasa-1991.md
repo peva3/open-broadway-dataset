@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-10-11"
   opening: "1991-10-24"
   closing: "1992-10-25"
 counts:
-  previews: null
+  previews: 15
   performances: 421
   intermissions: 0
 runtime_minutes: null
@@ -121,7 +121,86 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jan Maxwell"
+      person_id: "52411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Van+Dyck"
+      person_id: "54616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Wesley Shipp"
+      person_id: "58816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Hodges"
+      person_id: "87010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ken Marks"
+      person_id: "63192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacqueline Knapp"
+      person_id: "pbp-jacquelineknapp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Miriam Healy Louie"
+      person_id: "80405"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Maggie; Rose"
+      performer: "Selena Carey Jones"
+      person_id: "99223"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack"
+      performer: "Liam Gannon"
+      person_id: "67107"
+      covers: null
+      start: null
+      end: null
+    - character: "Gerry; Michael"
+      performer: "Ken Marks"
+      person_id: "63192"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes; Chris"
+      performer: "Bernadette Quigley"
+      person_id: "9561"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -131,6 +210,14 @@ people:
       person_id: "87224"
     - department: "direction"
       role: "choreographer"
+      name: "Terry John Bates"
+      person_id: "103554"
+    - department: "direction"
+      role: "Director"
+      name: "Patrick Mason"
+      person_id: "87224"
+    - department: "direction"
+      role: "Choreographer"
       name: "Terry John Bates"
       person_id: "103554"
     - department: "design"
@@ -145,6 +232,30 @@ people:
       role: "lighting designer"
       name: "Trevor Dawson"
       person_id: "106136"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joe Vanek"
+      person_id: "56530"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joe Vanek"
+      person_id: "56530"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Trevor Dawson"
+      person_id: "106136"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Duke Durfee"
+      person_id: "pbp-dukedurfee"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -155,6 +266,12 @@ people:
     - role: "producer"
       name: "Noel Pearson"
       person_id: "85104"
+    - role: "Producer"
+      name: "Noel Pearson"
+      person_id: "85104"
+    - role: "Original Producer"
+      name: "The Abbey Theatre of Dublin"
+      person_id: "pbp-theabbeytheatreofdublin"
   crew:
     - role: "stage manager"
       name: "Hillary Blanken"
@@ -162,8 +279,18 @@ people:
     - role: "production stage manager"
       name: "Sally J Jacobs"
       person_id: "97938"
+    - role: "Production Stage Manager"
+      name: "Sally Jacobs"
+      person_id: "97939"
+    - role: "Stage Manager"
+      name: "Hillary Blanken"
+      person_id: "47063"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Caryn West"
+      person_id: "15226"
+      character: "Maggie"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1991-10-13"
@@ -587,11 +714,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -629,7 +753,8 @@ Dancing at Lughnasa  is a 1990 play by dramatist Brian Friel set in County Doneg
 | Field | Value |
 | --- | --- |
 | Opened | 1991-10-24 |
-| Previewed from | — |
+| Previewed from | 1991-10-11 |
+| Previews | 15 |
 | Closed | 1992-10-25 |
 | Performances | 421 |
 | Intermissions | 0 |
@@ -658,12 +783,31 @@ No pre-Broadway engagement recorded.
 | Michael | Gerard McSorley |
 | Rose | Bríd Ní Neachtain |
 | Rose | Selena Carey Jones |
+| Unnamed role | Jan Maxwell |
+| Unnamed role | Jennifer Van+Dyck |
+| Unnamed role | John Wesley Shipp |
+| Unnamed role | Ken Marks |
+| Unnamed role | Miriam Healy Louie |
+| Unnamed role | Patricia Hodges |
+| Unnamed role | Jacqueline Knapp |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes; Chris | Bernadette Quigley | Understudy/Swing |
+| Gerry; Michael | Ken Marks | Understudy/Swing |
+| Jack | Liam Gannon | Understudy/Swing |
+| Kate | Alma Cuervo | Understudy/Swing |
+| Maggie; Rose | Selena Carey Jones | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Maggie | Caryn West | Replacement Performer |
 
 ## Music
 
@@ -673,6 +817,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Terry John Bates |
+| Director | Patrick Mason |
 | choreographer | Terry John Bates |
 | director | Patrick Mason |
 
@@ -680,6 +826,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Mike Baldassari |
+| Associate Set Designer | Duke Durfee |
+| Costume Design | Joe Vanek |
+| Lighting Design | Trevor Dawson |
+| Scenic Design | Joe Vanek |
+| Sound Design | T Richard Fitzgerald |
 | lighting designer | Trevor Dawson |
 | scenic designer | Joe Vanek |
 | sound designer | T Richard Fitzgerald |
@@ -688,6 +840,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Company Manager | Nancy Simmons |
+| General Manager | Joseph Harris |
+| General Press Representative | Shirley Herz |
+| Original Producer | The Abbey Theatre of Dublin |
+| Producer | Noel Pearson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Nancy Simmons |
 | general manager | Joseph Harris |
@@ -700,6 +858,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Sally Jacobs |
+| Stage Manager | Hillary Blanken |
 | production stage manager | Sally J Jacobs |
 | stage manager | Hillary Blanken |
 
@@ -711,6 +871,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Bill Kenwright, Joseph Harris |
+| Production Photographer | Tom Lawlor |
+| Production Supervisor | Jeremiah J Harris |
+| Technical Supervisor | Harris Production Services |
+| Writer | Brian Friel |
 | playwright | Brian Friel |
 | production supervisor | Jeremiah J Harris |
 | technical supervisor | Harris Production Services |
@@ -768,13 +933,9 @@ There is a sense that the close home life the women have known since childhood i
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

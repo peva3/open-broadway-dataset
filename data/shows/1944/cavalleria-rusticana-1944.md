@@ -91,8 +91,16 @@ people:
       role: "composer"
       name: "Pietro Mascagni"
       person_id: "90205"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jean Morel"
+      person_id: "53677"
     - department: "direction"
       role: "director (staging)"
+      name: "William Wymetal"
+      person_id: "111734"
+    - department: "direction"
+      role: "Director"
       name: "William Wymetal"
       person_id: "111734"
   producers: []
@@ -168,6 +176,7 @@ Cavalleria rusticana (pronounced [kavalleˈriːa rustiˈkaːna]; Italian for 'Ru
 | --- | --- |
 | Opened | 1944-11-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-11-25 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -197,10 +206,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jean Morel |
 | composer | Pietro Mascagni |
 | musical director | Jean Morel |
 
@@ -208,6 +222,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Wymetal |
 | director (staging) | William Wymetal |
 
 ## Design
@@ -230,6 +245,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Pietro Mascagni |
+| Writer | Giovanni Targioni Tozzetti, Guido Menasci |
 | librettist | Giovanni Targioni Tozzetti |
 
 ## Box Office

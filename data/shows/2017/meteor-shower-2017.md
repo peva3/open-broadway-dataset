@@ -13,13 +13,13 @@ dates:
   opening: "2017-11-29"
   closing: "2018-01-21"
 counts:
-  previews: null
-  performances: 0
+  previews: 31
+  performances: 61
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2017-11-29"
       end: "2018-01-21"
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Corky; Laura"
+      performer: "Kate Reinders"
+      person_id: "62115"
+      covers: null
+      start: null
+      end: null
+    - character: "Norm; Gerald"
+      performer: "Graham Rowat"
+      person_id: "41786"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -82,6 +94,14 @@ people:
       role: "producer (managing director, old globe theatre)"
       name: "Michael G Murphy"
       person_id: "78681"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Stephen Edlund"
+      person_id: "pbp-stephenedlund"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -98,6 +118,62 @@ people:
       role: "lighting designer"
       name: "Natasha Katz"
       person_id: "83878"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Sara Pisheh"
+      person_id: "pbp-sarapisheh"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Shannon Slaton"
+      person_id: "99500"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "John Sully"
+      person_id: "pbp-johnsully"
+    - department: "design"
+      role: "Hair Design for Ms. Schumer"
+      name: "Kim Gueldner"
+      person_id: "pbp-kimgueldner"
+    - department: "design"
+      role: "Hair Design for Ms. Benanti"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Hair Design for Ms. Benanti"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Makeup Design for Ms. Schumer"
+      name: "Andréa Tiller"
+      person_id: "pbp-andreatiller"
   producers:
     - role: "associate producer"
       name: "Jillian Robbins"
@@ -108,7 +184,82 @@ people:
     - role: "producer"
       name: "Sue Wagner"
       person_id: "101953"
-  crew: []
+    - role: "Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "FG Productions"
+      person_id: "pbp-fgproductions"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Sally Horchow"
+      person_id: "pbp-sallyhorchow"
+    - role: "Producer"
+      name: "Sharon Karmazin"
+      person_id: "99530"
+    - role: "Producer"
+      name: "Barbara Manocherian"
+      person_id: "pbp-barbaramanocherian"
+    - role: "Producer"
+      name: "JABS Theatricals"
+      person_id: "pbp-jabstheatricals"
+    - role: "Producer"
+      name: "Ergo Entertainment"
+      person_id: "pbp-ergoentertainment"
+    - role: "Producer"
+      name: "Seth A. Goldstein"
+      person_id: "pbp-sethagoldstein"
+    - role: "Producer"
+      name: "Elm City Productions"
+      person_id: "pbp-elmcityproductions"
+    - role: "Producer"
+      name: "Diana DiMenna"
+      person_id: "pbp-dianadimenna"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Producer"
+      name: "Cricket Hooper Jiranek"
+      person_id: "pbp-crickethooperjiranek"
+    - role: "Producer"
+      name: "Catherine Adler &amp; Marc David Levine"
+      person_id: "pbp-catherineadlerampmarcdavidlevine"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+  crew:
+    - role: "Production Stage Manager"
+      name: "J. Jason Daunter"
+      person_id: "pbp-jjasondaunter"
+    - role: "Stage Manager"
+      name: "Matthew Matulewicz"
+      person_id: "pbp-matthewmatulewicz"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -222,11 +373,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -252,7 +400,7 @@ sources:
 
 # Meteor Shower
 
-*Original play · opened 29 November 2017 at the Booth Theatre (Broadway), New York*
+*Original play · opened 29 November 2017 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -264,11 +412,12 @@ Meteor Shower is a 2016 play written by Steve Martin. The play, a comedy, is set
 | --- | --- |
 | Opened | 2017-11-29 |
 | Previewed from | 2017-11-01 |
+| Previews | 31 |
 | Closed | 2018-01-21 |
-| Performances | unknown |
+| Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -288,7 +437,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Corky; Laura | Kate Reinders | Understudy/Swing |
+| Norm; Gerald | Graham Rowat | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -298,6 +454,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Stephen Edlund |
+| Director | Jerry Zaks |
 | director | Jerry Zaks |
 | producer (artistic director, long wharf theatre) | Gordon Edelstein |
 | producer (artistic director, old globe theatre) | Barry Edelstein |
@@ -308,6 +466,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Sara Pisheh |
+| Assistant Sound Designer | John Sully |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Timothy Reed |
+| Associate Scenic Designer | Alexis Distler |
+| Associate Sound Designer | Shannon Slaton |
+| Costume Design | Ann Roth |
+| Hair Design for Ms. Benanti | Campbell Young Associates, Luc Verschueren |
+| Hair Design for Ms. Schumer | Kim Gueldner |
+| Lighting Design | Natasha Katz |
+| Makeup Design for Ms. Schumer | Andréa Tiller |
+| Scenic Design | Beowulf Boritt |
+| Sound Design | Fitz Patton |
 | costume designer | Ann Roth |
 | lighting designer | Natasha Katz |
 | scenic designer | Beowulf Borritt |
@@ -317,6 +488,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Celina Lam |
+| Associate Producer | Jillian Robbins |
+| Casting | Caparelliotis Casting |
+| Company Manager | Jessica Fried |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Marie Bshara, Matthew Troillett, Rick Miramontez |
+| Producer | Barbara Manocherian, Catherine Adler &amp; Marc David Levine, Cricket Hooper Jiranek, Diana DiMenna, Eli Bush, Elm City Productions, Ergo Entertainment, FG Productions, JABS Theatricals, James L Nederlander, Jamie deRoy, Jay Alix &amp; Una Jackman, Jennifer Manocherian, Joey Parnes, John Gore Organization, John Johnson, Sally Horchow, Scott Rudin, Seth A. Goldstein, Sharon Karmazin, Sue Wagner, The Shubert Organization |
 | associate producer | Jillian Robbins |
 | casting | David Caparelliotis |
 | general manager | Joey+Parnes+Productions |
@@ -325,7 +504,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | J. Jason Daunter |
+| Stage Manager | Matthew Matulewicz |
 
 ## Orchestra
 
@@ -338,6 +520,9 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Joey+Parnes+Productions |
+| Playwright | Steve Martin |
+| Technical Supervisor | Larry Morley |
 | playwright | Steve Martin |
 
 ## Box Office
@@ -377,12 +562,8 @@ In 1993, a meteor shower occurs in Ojai, California. Corky and her husband Norm 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

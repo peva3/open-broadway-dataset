@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-10-26"
-  closing: null
+  closing: "1934-11-17"
 counts:
   previews: null
   performances: 27
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1934-10-26"
-      end: null
+      end: "1934-11-17"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Zabriskie"
+      performer: "Clement Wilenchick"
+      person_id: "18975"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,17 +143,35 @@ people:
       role: "director (staging)"
       name: "Sidney Salkowitz"
       person_id: "100162"
+    - department: "direction"
+      role: "Staging"
+      name: "Sidney Salkowitz"
+      person_id: "100162"
     - department: "design"
       role: "scenic designer"
+      name: "Philip Gelb"
+      person_id: "89721"
+    - department: "design"
+      role: "Scenic Design"
       name: "Philip Gelb"
       person_id: "89721"
   producers:
     - role: "producer"
       name: "Laura D Wilck"
       person_id: "64885"
+    - role: "Producer"
+      name: "Phil Baker"
+      person_id: "89548"
+    - role: "Producer"
+      name: "Laura D Wilck"
+      person_id: "64885"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sam Levene"
+      person_id: "98139"
+      character: "Louie"
 box_office:
   source: null
   first_week: null
@@ -180,7 +205,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -210,12 +234,13 @@ sources:
 | --- | --- |
 | Opened | 1934-10-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-11-17 |
 | Performances | 27 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -239,12 +264,19 @@ No pre-Broadway engagement recorded.
 | Slater Jones | Bruce MacFarlane |
 | Weinstein | Robert Leonard |
 | Zabriskie | Clem Wilenchick |
+| Zabriskie | Clement Wilenchick |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Louie | Sam Levene | Replacement Performer |
 
 ## Music
 
@@ -254,18 +286,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sidney Salkowitz |
 | director (staging) | Sidney Salkowitz |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Philip Gelb |
 | scenic designer | Philip Gelb |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Laura D Wilck, Phil Baker |
 | producer | Laura D Wilck |
 
 ## Stage Crew
@@ -280,6 +315,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Samuel Ornitz, Vera Caspary |
 | playwright | Samuel Ornitz |
 
 ## Box Office
@@ -300,7 +336,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

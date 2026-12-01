@@ -157,14 +157,28 @@ people:
       role: "director"
       name: "Paul Tripp"
       person_id: "88051"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Tripp"
+      person_id: "88051"
     - department: "design"
       role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
     - role: "producer"
       name: "Eunice Healey"
       person_id: "32544"
+    - role: "Producer"
+      name: "Eunice Healey"
+      person_id: "32544"
+    - role: "Producer"
+      name: "Harald Bromley"
+      person_id: "43151"
   crew:
     - role: "assistant stage manager"
       name: "Oakley Bailey"
@@ -172,6 +186,12 @@ people:
     - role: "stage manager"
       name: "Thelma Chandler"
       person_id: "104016"
+    - role: "Stage Manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
+    - role: "Assistant Stage Manager"
+      name: "Oakley Bailey"
+      person_id: "85638"
   orchestra: []
   replacements: []
 box_office:
@@ -235,6 +255,7 @@ sources:
 | --- | --- |
 | Opened | 1948-05-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-05-29 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -274,6 +295,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,18 +307,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Tripp |
 | director | Paul Tripp |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Press Representative | Dick Williams, Michael O'Shea |
+| General Manager | Al Rosen |
+| General Press Representative | Bill Doll |
+| Producer | Eunice Healey, Harald Bromley |
 | company press representative | Dick Williams |
 | general manager | Al Rosen |
 | general press representative | Bill Doll |
@@ -303,6 +334,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Oakley Bailey |
+| Stage Manager | Thelma Chandler |
 | assistant stage manager | Oakley Bailey |
 | stage manager | Thelma Chandler |
 
@@ -314,6 +347,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Goodman |
 | playwright | Arthur Goodman |
 
 ## Box Office

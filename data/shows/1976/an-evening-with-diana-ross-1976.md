@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1976-06-14"
       end: "1976-07-03"
@@ -79,6 +79,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Mime"
+      performer: "Hayward Coleman"
+      person_id: "44694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer (\"The Jones Girls\")"
+      performer: "Valerie Denise Jones"
+      person_id: "106587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer (\"The Jones Girls\")"
+      performer: "Shirley Yuvonne Jones"
+      person_id: "99973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer (\"The Jones Girls\")"
+      performer: "Brenda Elaine Jones"
+      person_id: "12712"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,20 +115,38 @@ people:
       role: "musical director"
       name: "Gil Askey"
       person_id: "40433"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gil Askey"
+      person_id: "40433"
     - department: "direction"
       role: "director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Director"
       name: "Joe Layton"
       person_id: "56380"
     - department: "design"
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Danny O'Donovan"
       person_id: "21196"
+    - role: "Producer"
+      name: "Danny O'Donovan"
+      person_id: "21196"
   crew:
     - role: "stage manager"
+      name: "Michael Coyte"
+      person_id: "78550"
+    - role: "Stage Manager"
       name: "Michael Coyte"
       person_id: "78550"
   orchestra: []
@@ -162,7 +208,7 @@ sources:
 
 # An Evening With Diana Ross
 
-*Original concert · opened 14 June 1976 at the Palace Theatre (Broadway), New York*
+*Original concert · opened 14 June 1976 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -177,11 +223,12 @@ An Evening with Diana Ross was certified Silver in the UK for sales in …
 | --- | --- |
 | Opened | 1976-06-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-07-03 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -194,8 +241,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Mime | Stewart Fischer |
 | A Mime | Don MacLeod |
+| A Mime | Hayward Coleman |
 | Mime | Hayward Coleman |
 | Performer | Diana Ross |
+| Performer ("The Jones Girls") | Valerie Denise Jones |
+| Performer ("The Jones Girls") | Brenda Elaine Jones |
+| Performer ("The Jones Girls") | Shirley Yuvonne Jones |
 | The Jones Girls | Valerie Denise Jones |
 | The Jones Girls | Brenda Elaine Jones |
 | The Jones Girls | Shirley Yuvonne Jones |
@@ -206,28 +257,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gil Askey |
 | musical director | Gil Askey |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Layton |
 | director | Joe Layton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | John Gleason |
 | lighting designer | John Gleason |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Company Manager | David Wyler |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Solters &amp; Roskin, Inc. |
+| Personal Press Representative for Miss Ross | Lee Solters, Sheldon Roskin |
+| Producer | Danny O'Donovan |
 | advertising | Matthew Serino |
 | company manager | David Wyler |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -239,6 +303,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Michael Coyte |
 | stage manager | Michael Coyte |
 
 ## Orchestra
@@ -249,6 +314,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional material | Bruce Vilanch |
+| Presented | Danny O'Donovan, Sagittarius Entertainment |
+| Sound Consultant | Trevor Jordan |
+| Special material | Bill Dyer, Billy Goldenberg |
 | additional material | Bruce Vilanch |
 | bookwriter | Billy Goldenberg |
 | sound consultant | Trevor Jordan |

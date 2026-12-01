@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-10-20"
   opening: "1961-10-31"
   closing: "1961-10-31"
 counts:
-  previews: null
+  previews: 1
   performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1961-10-31"
       end: "1961-10-31"
@@ -72,6 +72,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Stavro"
+      performer: "Lou Antonio"
+      person_id: "68867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Costa"
+      performer: "John Balzac"
+      person_id: "pbp-johnbalzac"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Martine Bartlett"
+      person_id: "75398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicky"
+      performer: "Ted Beniades"
+      person_id: "103176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Boy"
+      performer: "Alan Howard"
+      person_id: "1843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penny"
+      performer: "Leslye Hunter"
+      person_id: "66798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie"
+      performer: "Eleni Kiamos"
+      person_id: "pbp-elenikiamos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ana Zachariadis"
+      performer: "Katina Paxinou"
+      person_id: "62779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida"
+      performer: "Madeleine Sherwood"
+      person_id: "71277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex"
+      performer: "Morgan Sterne"
+      person_id: "81812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Athanasios"
+      performer: "Boris Tumarin"
+      person_id: "12506"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -82,6 +159,10 @@ people:
       person_id: "56823"
     - department: "direction"
       role: "director"
+      name: "Milton Katselas"
+      person_id: "80091"
+    - department: "direction"
+      role: "Director"
       name: "Milton Katselas"
       person_id: "80091"
     - department: "design"
@@ -96,14 +177,38 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
+      name: "Irving Squires"
+      person_id: "48807"
+    - role: "Producer"
+      name: "Ben Frye"
+      person_id: "9183"
+    - role: "Producer"
       name: "Irving Squires"
       person_id: "48807"
   crew:
     - role: "production stage manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "Production Stage Manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+    - role: "Stage Manager"
+      name: "William Woodman"
+      person_id: "111725"
   orchestra: []
   replacements: []
 box_office:
@@ -139,7 +244,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -159,19 +263,20 @@ sources:
 
 # The Garden of Sweets
 
-*Original play · opened 31 October 1961 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 31 October 1961 at the ANTA Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1961-10-31 |
-| Previewed from | — |
+| Previewed from | 1961-10-20 |
+| Previews | 1 |
 | Closed | 1961-10-31 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -182,18 +287,33 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Boy | Alan Howard |
+| Alex | Morgan Sterne |
+| Ana Zachariadis | Katina Paxinou |
+| Costa | John Balzac |
+| Father Athanasios | Boris Tumarin |
+| Helen | Martine Bartlett |
+| Ida | Madeleine Sherwood |
+| Nicky | Ted Beniades |
+| Penny | Leslye Hunter |
 | Performer | Ted Beniades |
 | Performer | Boris Tumarin |
 | Performer | Alan Howard |
 | Performer | Katina Paxinou |
 | Performer | Lou Antonio |
 | Performer | Madeleine Sherwood |
+| Sophie | Eleni Kiamos |
+| Stavro | Lou Antonio |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -205,12 +325,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Katselas |
 | director | Milton Katselas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Boris Aronson |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Tharon Musser |
 | scenic designer | Boris Aronson |
@@ -219,6 +343,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
+| Producer | Ben Frye, Irving Squires |
 | press representative | Harvey B Sabinson |
 | producer | Irving Squires |
 
@@ -226,6 +352,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Blofson |
+| Stage Manager | William Woodman |
 | production stage manager | Richard Blofson |
 
 ## Orchestra
@@ -236,6 +364,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | John Balamos |
+| Production Coordinator | Pat Fowler |
+| Writer | Waldemar Hansen |
 | playwright | Waldemar Hansen |
 | production coordinator | Pat Fowler |
 
@@ -257,7 +388,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

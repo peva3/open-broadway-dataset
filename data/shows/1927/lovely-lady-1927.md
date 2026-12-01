@@ -534,6 +534,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Decoy; Chorus"
+      performer: "Franklin J Dix"
+      person_id: "36176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcelle; Toe Dancer"
+      performer: "Mary Dunckley"
+      person_id: "75714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter; Chorus"
+      performer: "Dick Kennedy"
+      person_id: "23485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Decoy; Chorus"
+      performer: "Maryan Lynn"
+      person_id: "76374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page; Chorus"
+      performer: "Mae Russel"
+      person_id: "71574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gendarme; Chorus"
+      performer: "Anthony Sterling"
+      person_id: "6270"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -546,6 +588,10 @@ people:
       role: "musical director"
       name: "Harold A Levey"
       person_id: "43197"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold A Levey"
+      person_id: "43197"
     - department: "direction"
       role: "choreographer"
       name: "Chester Hale"
@@ -554,6 +600,18 @@ people:
       role: "director (staging)"
       name: "J C Huffman"
       person_id: "49297"
+    - department: "direction"
+      role: "Director"
+      name: "JC Huffman"
+      person_id: "49872"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dave Bennett"
+      person_id: "21388"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Chester Hale"
+      person_id: "17544"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -562,13 +620,39 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew: []
   orchestra:
     - instrument: "piano"
+      performer: "Eddie Ward"
+      person_id: "26829"
+      chair: null
+    - instrument: "Piano"
+      performer: "Gene LePique"
+      person_id: "pbp-genelepique"
+      chair: null
+    - instrument: "Piano"
       performer: "Eddie Ward"
       person_id: "26829"
       chair: null
@@ -634,6 +718,7 @@ sources:
 | --- | --- |
 | Opened | 1927-12-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-05-19 |
 | Performances | 164 |
 | Intermissions | 0 |
@@ -650,6 +735,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Decoy | Franklin J Dix |
+| A Decoy; Chorus | Franklin J Dix |
+| A Decoy; Chorus | Maryan Lynn |
 | Aline Beaumont | Doris Patston |
 | Celeste | Ruth Gordon |
 | Chorus | Steward Steppler |
@@ -709,16 +796,20 @@ No pre-Broadway engagement recorded.
 | Desiree | Louise Barrett |
 | Folly Watteau | Edna Leedom |
 | Francois | Jules Epailly |
+| Gendarme; Chorus | Anthony Sterling |
 | Jacques | Adrian Rosely |
 | Lisette | Hazel Harris |
 | Lord Islington | Frank Greene |
 | Louis Farrell | Jack Sheehan |
+| Marcelle; Toe Dancer | Mary Dunckley |
 | Max | Wesley Pierce |
 | Monsieur Watteau | William Holden |
 | Page | Mae Russel |
+| Page; Chorus | Mae Russel |
 | Parthenia | Eloise Bennett |
 | Paul De Morlaix | Guy Robertson |
 | Toe Dancer | Mary Dunckley |
+| Waiter; Chorus | Dick Kennedy |
 | Yvette | Margaret Liste |
 | Yvonne | Dorothy Jarrett |
 
@@ -728,10 +819,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Harold A Levey |
 | composer | Dave Stamper |
 | musical director | Harold A Levey |
 
@@ -739,6 +835,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Chester Hale, Dave Bennett |
+| Director | JC Huffman |
 | choreographer | Chester Hale |
 | director (staging) | J C Huffman |
 
@@ -746,6 +844,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire, Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -753,6 +853,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -763,12 +864,18 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Piano | Eddie Ward, Gene LePique |
 | piano | Eddie Ward |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Cyrus Wood, Gladys Unger |
+| Featured Songs with Lyrics | Eddie Ward, Harry A. Steinberg |
+| Lyrics | Cyrus Wood |
+| Music | Dave Stamper, Harold A Levey |
+| Source Material (from a play) | Andre Birabeau |
 | bookwriter | Cyrus Wood |
 
 ## Box Office

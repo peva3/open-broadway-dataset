@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-02-12"
-  closing: null
+  closing: "1936-02-29"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1936-02-12"
-      end: null
+      end: "1936-02-29"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Detective Sergeant Whaler"
+      performer: "King Calder"
+      person_id: "pbp-kingcalder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Garner"
+      performer: "Keenan Wynn"
+      person_id: "pbp-keenanwynn"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +115,23 @@ people:
       role: "director (staging)"
       name: "Miriam Doyle"
       person_id: "80389"
+    - department: "direction"
+      role: "Staging"
+      name: "Miriam Doyle"
+      person_id: "80389"
     - department: "design"
       role: "scenic designer"
       name: "Louis Kennel"
       person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
   producers:
     - role: "producer"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
+    - role: "Producer"
       name: "Thomas Kilpatrick"
       person_id: "104588"
   crew: []
@@ -145,7 +170,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -175,12 +199,13 @@ sources:
 | --- | --- |
 | Opened | 1936-02-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-02-29 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -192,7 +217,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Carl Koloich | Stanley Smith |
 | Detective Garner | "i" Keenan Wynn |
+| Detective Garner | Keenan Wynn |
 | Detective Sergeant Whaler | Calder |
+| Detective Sergeant Whaler | King Calder |
 | Dr. Emma Koloich | Lucille La+Verne |
 | Jennie Mason | Michael Stone |
 | Katherine | Joanna Roos |
@@ -206,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,18 +245,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Miriam Doyle |
 | director (staging) | Miriam Doyle |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Thomas Kilpatrick |
 | producer | Thomas Kilpatrick |
 
 ## Stage Crew
@@ -240,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Samuel John Park |
 | playwright | Samuel John Park |
 
 ## Box Office
@@ -260,7 +295,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-02-28"
-  closing: null
+  closing: "1938-03-05"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1938-02-28"
-      end: null
+      end: "1938-03-05"
       note: null
   pre_broadway:
     flagged: false
@@ -185,12 +185,24 @@ people:
       role: "director (staging)"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
       role: "costume designer"
+      name: "John Hambleton"
+      person_id: "57643"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
       name: "John Hambleton"
       person_id: "57643"
   producers:
@@ -200,6 +212,9 @@ people:
     - role: "producer (in association with)"
       name: "Sam H Harris"
       person_id: "98098"
+    - role: "Producer"
+      name: "Max Gordon"
+      person_id: "77337"
   crew: []
   orchestra: []
   replacements: []
@@ -236,7 +251,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -266,12 +280,13 @@ sources:
 | --- | --- |
 | Opened | 1938-02-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-03-05 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -309,6 +324,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -317,12 +336,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Hambleton |
+| Scenic Design | Jo Mielziner |
 | costume designer | John Hambleton |
 | scenic designer | Jo Mielziner |
 
@@ -330,6 +352,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Gordon |
 | producer | Max Gordon |
 | producer (in association with) | Sam H Harris |
 
@@ -345,6 +368,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Sam H Harris |
+| Writer | Katharine Dayton |
 | playwright | Katharine Dayton |
 
 ## Box Office
@@ -365,7 +390,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

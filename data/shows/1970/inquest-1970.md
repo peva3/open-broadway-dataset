@@ -13,7 +13,7 @@ dates:
   opening: "1970-04-23"
   closing: "1970-05-16"
 counts:
-  previews: null
+  previews: 8
   performances: 28
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,164 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Irving Saypol"
+      performer: "Mason Adams"
+      person_id: "76425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Greenglass"
+      performer: "Hildy Brooks"
+      person_id: "47056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Cohn"
+      performer: "Mike Bursten"
+      person_id: "pbp-mikebursten"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Sidorovich; Man in the Street"
+      performer: "Sylvia Gassell"
+      person_id: "102654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julius Rosenberg"
+      performer: "George Grizzard"
+      person_id: "38820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Greenglass"
+      performer: "Jack Hollander"
+      person_id: "50337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel Rosenberg"
+      performer: "Anne Jackson"
+      person_id: "5840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Gold"
+      performer: "Phil Leeds"
+      person_id: "89594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Kaufman"
+      performer: "Michael Lipton"
+      person_id: "78904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tessie Greenglass"
+      performer: "Sylvie Straus"
+      person_id: "pbp-sylviestraus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emanuel Bloch"
+      performer: "James Whitmore"
+      person_id: "52296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; FBI Agent; Man in the Street"
+      performer: "Edwin Bordo"
+      person_id: "28438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "FBI Agent; Man in the Street; Reporter"
+      performer: "David Clarke"
+      person_id: "21619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "FBI Agent; Man in the Street; Reporter"
+      performer: "Allen Garfield"
+      person_id: "pbp-allengarfield"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man in the Street; Reporter"
+      performer: "Charles Kindl"
+      person_id: "16567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff; Doctor; FBI Agent; Man in the Street"
+      performer: "Abe Vigoda"
+      person_id: "576"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Judge Kaufman; Julius Rosenberg"
+      performer: "Edwin Bordo"
+      person_id: "28438"
+      covers: null
+      start: null
+      end: null
+    - character: "Emanuel Bloch"
+      performer: "David Clarke"
+      person_id: "21619"
+      covers: null
+      start: null
+      end: null
+    - character: "David Greenglass; Harry Gold"
+      performer: "Allen Garfield"
+      person_id: "pbp-allengarfield"
+      covers: null
+      start: null
+      end: null
+    - character: "Ethel Rosenberg; Ruth Greenglass; Tessie Greenglass"
+      performer: "Sylvia Gassell"
+      person_id: "102654"
+      covers: null
+      start: null
+      end: null
+    - character: "Roy Cohn"
+      performer: "Charles Kindl"
+      person_id: "16567"
+      covers: null
+      start: null
+      end: null
+    - character: "Irving Saypol"
+      performer: "Abe Vigoda"
+      person_id: "576"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Director"
       name: "Alan Schneider"
       person_id: "1926"
     - department: "design"
@@ -120,11 +272,43 @@ people:
       role: "costume designer"
       name: "Sara Brook"
       person_id: "98610"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Projection Design"
+      name: "Ken Isaacs"
+      person_id: "pbp-kenisaacs"
   producers:
     - role: "producer"
       name: "Lee Guber"
       person_id: "65622"
-  crew: []
+    - role: "Producer"
+      name: "Lee Guber"
+      person_id: "65622"
+    - role: "Producer"
+      name: "Shelly Gross"
+      person_id: "99733"
+    - role: "Associate Producer"
+      name: "Bernard King"
+      person_id: "pbp-bernardking"
+  crew:
+    - role: "Stage Manager"
+      name: "Bill Callan"
+      person_id: "pbp-billcallan"
   orchestra: []
   replacements: []
 box_office:
@@ -156,13 +340,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -198,6 +379,7 @@ A young widow is suspected of murdering her husband by the coroner. To prove her
 | --- | --- |
 | Opened | 1970-04-23 |
 | Previewed from | — |
+| Previews | 8 |
 | Closed | 1970-05-16 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -213,6 +395,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ann Sidorovich; Man in the Street | Sylvia Gassell |
+| Bailiff; Doctor; FBI Agent; Man in the Street | Abe Vigoda |
+| Clerk; FBI Agent; Man in the Street | Edwin Bordo |
+| David Greenglass | Jack Hollander |
+| Emanuel Bloch | James Whitmore |
+| Ethel Rosenberg | Anne Jackson |
+| FBI Agent; Man in the Street; Reporter | David Clarke |
+| FBI Agent; Man in the Street; Reporter | Allen Garfield |
+| Harry Gold | Phil Leeds |
+| Irving Saypol | Mason Adams |
+| Judge Kaufman | Michael Lipton |
+| Julius Rosenberg | George Grizzard |
+| Man in the Street; Reporter | Charles Kindl |
 | Performer | Charles Kindl |
 | Performer | David Clarke |
 | Performer | Edwin Bordo |
@@ -223,12 +418,26 @@ No pre-Broadway engagement recorded.
 | Performer | Abe Vigoda |
 | Performer | Anne Jackson |
 | Performer | Phil Leeds |
+| Roy Cohn | Mike Bursten |
+| Ruth Greenglass | Hildy Brooks |
+| Tessie Greenglass | Sylvie Straus |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| David Greenglass; Harry Gold | Allen Garfield | Understudy/Swing |
+| Emanuel Bloch | David Clarke | Understudy/Swing |
+| Ethel Rosenberg; Ruth Greenglass; Tessie Greenglass | Sylvia Gassell | Understudy/Swing |
+| Irving Saypol | Abe Vigoda | Understudy/Swing |
+| Judge Kaufman; Julius Rosenberg | Edwin Bordo | Understudy/Swing |
+| Roy Cohn | Charles Kindl | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -238,12 +447,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sara Brook |
+| Lighting Design | Jules Fisher |
+| Projection Design | Ken Isaacs |
+| Scenic Design | Karl Eigsti |
+| Sound Design | Gary Harris |
 | costume designer | Sara Brook |
 | lighting designer | Jules Fisher |
 | scenic designer | Karl Eigsti |
@@ -252,11 +467,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bernard King |
+| General Press Representative | Mike Merrick, Nancy Love |
+| Producer | Lee Guber, Shelly Gross |
 | producer | Lee Guber |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Bill Callan |
 
 ## Orchestra
 
@@ -266,6 +486,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From work by | Miriam Schneir, Walter Schneir |
+| Writer | Donald Freed |
 | playwright | Donald Freed |
 
 ## Box Office
@@ -287,16 +509,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

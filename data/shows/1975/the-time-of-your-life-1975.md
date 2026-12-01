@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-10-27"
   opening: "1975-10-28"
   closing: "1975-11-01"
 counts:
-  previews: null
+  previews: 1
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -184,7 +184,100 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Killer's sidekick; Lorene"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunkard; Sailor"
+      performer: "Anderson Matthews"
+      person_id: "4508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunkard; Willie"
+      performer: "Michael Tolaydo"
+      person_id: "79234"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Killer; Society Lady"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick"
+      performer: "Roy K Stevens"
+      person_id: "96559"
+      covers: null
+      start: null
+      end: null
+    - character: "Elsie"
+      performer: "Cynthia Dickason"
+      person_id: "20197"
+      covers: null
+      start: null
+      end: null
+    - character: "McCarthy"
+      performer: "Peter Dvorsky"
+      person_id: "89122"
+      covers: null
+      start: null
+      end: null
+    - character: "Kitty Duval"
+      performer: "Sandra Halperin"
+      person_id: "98482"
+      covers: null
+      start: null
+      end: null
+    - character: "Kit Carson"
+      performer: "J W Harper"
+      person_id: "49804"
+      covers: null
+      start: null
+      end: null
+    - character: "Society Gentleman; Tom; Wesley"
+      performer: "Kevin Kline"
+      person_id: "63655"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry; Krupp"
+      performer: "Anderson Matthews"
+      person_id: "4508"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary L."
+      performer: "Mary Joan Negro"
+      person_id: "76362"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "David Schramm"
+      person_id: "22256"
+      covers: null
+      start: null
+      end: null
+    - character: "Arab; Dudley"
+      performer: "Michael Tolaydo"
+      person_id: "79234"
+      covers: null
+      start: null
+      end: null
+    - character: "Blick"
+      performer: "Sam Tsoutsouvas"
+      person_id: "98221"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -196,6 +289,26 @@ people:
       role: "technical director"
       name: "Richard Elkow"
       person_id: "92689"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Richard Elkow"
+      person_id: "92689"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Producing Director"
+      name: "Margot Harley"
+      person_id: "72877"
+    - department: "direction"
+      role: "Executive Director"
+      name: "Porter Van Zandt"
+      person_id: "90351"
     - department: "design"
       role: "lighting designer"
       name: "David F Segal"
@@ -212,10 +325,29 @@ people:
       role: "hair designer"
       name: "S A Moore"
       person_id: "97580"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Hair Design"
+      name: "S A Moore"
+      person_id: "97580"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Acting Company"
+      person_id: "103661"
   crew:
     - role: "production stage manager"
       name: "Howard Crampton Smith"
@@ -226,6 +358,15 @@ people:
     - role: "stage manager"
       name: "Sam Clester"
       person_id: "98058"
+    - role: "Production Stage Manager"
+      name: "Howard Crampton Smith"
+      person_id: "47384"
+    - role: "Stage Manager"
+      name: "Sam Clester"
+      person_id: "98058"
+    - role: "Assistant Stage Manager"
+      name: "Jo Mayer"
+      person_id: "55768"
   orchestra: []
   replacements: []
 box_office:
@@ -257,11 +398,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -295,7 +433,8 @@ The Time of Your Life is a 1939 five-act play by American playwright William Sar
 | Field | Value |
 | --- | --- |
 | Opened | 1975-10-28 |
-| Previewed from | — |
+| Previewed from | 1975-10-27 |
+| Previews | 1 |
 | Closed | 1975-11-01 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -315,12 +454,15 @@ No pre-Broadway engagement recorded.
 | Blick | J W Harper |
 | Drunkard | Anderson Matthews |
 | Drunkard | Michael Tolaydo |
+| Drunkard; Sailor | Anderson Matthews |
+| Drunkard; Willie | Michael Tolaydo |
 | Dudley | Robert Bacigalupi |
 | Elsie | Sandra Halperin |
 | Harry | Brooks Baldwin |
 | Joe | Nicolas Surovy |
 | Killer | Cynthia Dickason |
 | Killer's sidekick | Glynis Bell |
+| Killer's sidekick; Lorene | Glynis Bell |
 | Kit Carson | David Schramm |
 | Kitty Duval | Patti LuPone |
 | Krupp | Roy K Stevens |
@@ -338,7 +480,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arab; Dudley | Michael Tolaydo | Understudy/Swing |
+| Blick | Sam Tsoutsouvas | Understudy/Swing |
+| Elsie | Cynthia Dickason | Understudy/Swing |
+| Harry; Krupp | Anderson Matthews | Understudy/Swing |
+| Joe | David Schramm | Understudy/Swing |
+| Killer; Society Lady | Glynis Bell | Understudy/Swing |
+| Kit Carson | J W Harper | Understudy/Swing |
+| Kitty Duval | Sandra Halperin | Understudy/Swing |
+| Mary L. | Mary Joan Negro | Understudy/Swing |
+| McCarthy | Peter Dvorsky | Understudy/Swing |
+| Nick | Roy K Stevens | Understudy/Swing |
+| Society Gentleman; Tom; Wesley | Kevin Kline | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -348,6 +507,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | John Houseman |
+| Director | Jack O'Brien |
+| Executive Director | Porter Van Zandt |
+| Producing Director | Margot Harley |
+| Technical Director | Richard Elkow |
 | director | Jack O'Brien |
 | technical director | Richard Elkow |
 
@@ -355,6 +519,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Hair Design | S A Moore |
+| Lighting Design | David F Segal |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Nancy Potts |
 | hair designer | S A Moore |
 | lighting designer | David F Segal |
@@ -364,6 +532,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Michael DeLuise, The Blaine Thompson Agency |
+| Company Manager | Manny Kladitis |
+| General Press Representative | Gifford / Wallace, Inc. |
+| Producer | The Acting Company |
 | advertising | Michael DeLuise |
 | company manager | Manny Kladitis |
 | general press representative | Inc. Gifford / Wallace |
@@ -373,6 +545,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jo Mayer |
+| Production Stage Manager | Howard Crampton Smith |
+| Stage Manager | Sam Clester |
 | assistant stage manager | Jo Mayer |
 | production stage manager | Howard Crampton Smith |
 | stage manager | Sam Clester |
@@ -385,6 +560,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Voice Consultant | Elizabeth Smith |
+| Writer | William Saroyan |
 | playwright | William Saroyan |
 | theatre owner / operator | Rebekah Harkness |
 
@@ -407,15 +584,13 @@ Nick's saloon is based on the café operated by Izzy Gomez in San Francisco, whi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

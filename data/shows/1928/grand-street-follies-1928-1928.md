@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-05-28"
-  closing: null
+  closing: "1928-10-01"
 counts:
   previews: null
   performances: 144
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1928-05-28"
-      end: null
+      end: "1928-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Albert J Carroll"
+      person_id: "2123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Milton LeRoy"
+      person_id: "80101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael McCormack"
+      person_id: "pbp-michaelmccormack"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -231,10 +252,17 @@ people:
       role: "director (staging)"
       name: "Agnes Morgan"
       person_id: "1355"
+    - department: "direction"
+      role: "Staging"
+      name: "Agnes Morgan"
+      person_id: "1355"
   producers:
     - role: "producer"
       name: "Inc. Actors-Managers"
       person_id: "644"
+    - role: "Producer"
+      name: "Actors-Managers, Inc."
+      person_id: "pbp-actorsmanagersinc"
   crew: []
   orchestra: []
   replacements: []
@@ -271,7 +299,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -293,7 +320,7 @@ sources:
 
 # Grand Street Follies [1928]
 
-*Original musical · opened 28 May 1928 at the Booth Theatre (Broadway), New York*
+*Original musical · opened 28 May 1928 at the Booth Theatre, New York*
 
 ## Run
 
@@ -301,12 +328,13 @@ sources:
 | --- | --- |
 | Opened | 1928-05-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-10-01 |
 | Performances | 144 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -319,6 +347,7 @@ No pre-Broadway engagement recorded.
 | Performer | Vera Allen |
 | Performer | Blake Scott |
 | Performer | Albert Carroll |
+| Performer | Albert J Carroll |
 | Performer | Dorothy Sands |
 | Performer | Edla Frankau |
 | Performer | Frances Cowles |
@@ -339,16 +368,22 @@ No pre-Broadway engagement recorded.
 | Performer | Mary Williams |
 | Performer | "ii" Michael Mccormick |
 | Performer | Milton Le Roy |
+| Performer | Milton LeRoy |
 | Performer | Otto Hulett |
 | Performer | Paula Trueman |
 | Performer | Richard Ford |
 | Performer | Ruth McConkie |
+| Performer | Michael McCormack |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -360,6 +395,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Agnes Morgan |
 | director (staging) | Agnes Morgan |
 
 ## Design
@@ -370,6 +406,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Actors-Managers, Inc. |
 | producer | Inc. Actors-Managers |
 
 ## Stage Crew
@@ -384,6 +421,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Agnes Morgan |
+| Lyrics | Agnes Morgan |
+| Music | Lily Hyland, Max Ewing, Serge Walter |
 | bookwriter | Agnes Morgan |
 
 ## Box Office
@@ -404,7 +444,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

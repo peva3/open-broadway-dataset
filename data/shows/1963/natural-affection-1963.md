@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-01-30"
   opening: "1963-01-31"
   closing: "1963-03-02"
 counts:
-  previews: null
+  previews: 2
   performances: 36
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1963-01-31"
       end: "1963-03-02"
@@ -93,7 +93,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Bernie Slovenk; Vince Brinkman"
+      performer: "Robert Baines"
+      person_id: "93730"
+      covers: null
+      start: null
+      end: null
+    - character: "Sue Barker"
+      performer: "Bonnie Bartlett"
+      person_id: "12390"
+      covers: null
+      start: null
+      end: null
+    - character: "Claire Brinkman"
+      performer: "Cynthia Harris"
+      person_id: "20204"
+      covers: null
+      start: null
+      end: null
+    - character: "Donnie Barker"
+      performer: "John Horn"
+      person_id: "57748"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,8 +125,16 @@ people:
       role: "composer (incidental music)"
       name: "John Lewis"
       person_id: "57984"
+    - department: "music"
+      role: "Incidental Music"
+      name: "John Lewis"
+      person_id: "57984"
     - department: "direction"
       role: "director (staging)"
+      name: "Tony Richardson"
+      person_id: "105953"
+    - department: "direction"
+      role: "Staging"
       name: "Tony Richardson"
       person_id: "105953"
     - department: "design"
@@ -113,6 +145,18 @@ people:
       role: "lighting designer"
       name: "Jack Brown"
       person_id: "50103"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jack Brown"
+      person_id: "50103"
   producers:
     - role: "producer (in association with)"
       name: "Manuel Seff"
@@ -120,10 +164,19 @@ people:
     - role: "producer"
       name: "Oliver Smith"
       person_id: "85993"
+    - role: "Producer"
+      name: "Oliver Smith"
+      person_id: "85993"
   crew:
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "Production Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
   orchestra: []
   replacements: []
 box_office:
@@ -155,12 +208,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -179,19 +229,20 @@ sources:
 
 # Natural Affection
 
-*Original play · opened 31 January 1963 at the Booth Theatre (Broadway), New York*
+*Original play · opened 31 January 1963 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1963-01-31 |
-| Previewed from | — |
+| Previewed from | 1963-01-30 |
+| Previews | 2 |
 | Closed | 1963-03-02 |
 | Performances | 36 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -216,24 +267,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernie Slovenk; Vince Brinkman | Robert Baines | Understudy/Swing |
+| Claire Brinkman | Cynthia Harris | Understudy/Swing |
+| Donnie Barker | John Horn | Understudy/Swing |
+| Sue Barker | Bonnie Bartlett | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | John Lewis |
 | composer (incidental music) | John Lewis |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Tony Richardson |
 | director (staging) | Tony Richardson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Jack Brown |
+| Scenic Design | Oliver Smith |
 | costume designer | Ann Roth |
 | lighting designer | Jack Brown |
 
@@ -241,6 +306,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Samuel Lurie |
+| Producer | Oliver Smith |
 | producer | Oliver Smith |
 | producer (in association with) | Manuel Seff |
 
@@ -248,6 +315,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Downing |
+| Stage Manager | Mitchell Erickson |
 | production stage manager | Robert Downing |
 
 ## Orchestra
@@ -258,6 +327,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Manuel Seff |
+| Writer | William Inge |
 | playwright | William Inge |
 
 ## Box Office
@@ -278,8 +349,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -287,7 +356,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -7,26 +7,26 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-09-21"
-  closing: null
+  closing: "1931-10-03"
 counts:
   previews: null
   performances: 16
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1931-09-21"
+      end: "1931-10-03"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1931-09-21"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Col. Kasimer Popoff"
+      performer: "Hal Ford"
+      person_id: "42884"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -102,18 +109,33 @@ people:
       role: "bookwriter/lyricist"
       name: "Stanislaus Stange"
       person_id: "100827"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "art director"
       name: "Charles Baatz"
       person_id: "15936"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
   producers:
     - role: "producer"
       name: "Milton Aborn"
       person_id: "80047"
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -146,13 +168,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -160,7 +179,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -178,7 +196,7 @@ sources:
 
 # The Chocolate Soldier
 
-*Revival musical · opened 21 September 1931 at the Erlanger Theatre, Philadelphia*
+*Revival musical · opened 21 September 1931 at the Erlanger's Theatre, New York*
 
 ## Summary
 
@@ -191,20 +209,17 @@ English-language versions were successful on Broadway and in London, beginning i
 | --- | --- |
 | Opened | 1931-09-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-10-03 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Erlanger's Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1931-09-21 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -212,6 +227,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | --- | --- |
 | Aurelia Popoff | Ann Carey |
 | Captain Massakroff | Detmar Poppen |
+| Col. Kasimer Popoff | Hal Ford |
 | Col. Kasimer Popoff | Hal Forde |
 | Lieutenant Bumerli | Charles Purcell |
 | Major Alexius Spiridoff | Roy Cropper |
@@ -225,10 +241,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | bookwriter/lyricist | Stanislaus Stange |
 | composer | Carl Weber |
 | musical director | Louis Kroll |
@@ -237,18 +258,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | art director | Charles Baatz |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Civic Light Opera Company |
 | producer | Milton Aborn |
 
 ## Stage Crew
@@ -263,6 +287,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Book | Hugh Stanislaus Stange |
+| American Lyrics | Hugh Stanislaus Stange |
+| Art Direction | Charles Baatz |
+| Music | Oscar Strauss |
+| Original German Book and Lyrics | Leopold Jacobson, Rudolph Bernauer |
+| Source Material ("Arms and the Man") | George Bernard Shaw |
 | bookwriter | Leopold Jacobson |
 | source material (based on play) | George Bernard Shaw |
 
@@ -291,9 +321,7 @@ The Colonel is wearing his favourite coat – there is some slapstick as the lad
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -301,9 +329,8 @@ The Colonel is wearing his favourite coat – there is some slapstick as the lad
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

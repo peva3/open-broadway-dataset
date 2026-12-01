@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1948-02-11"
       end: "1948-02-14"
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Hamilton"
+      performer: "Nellie Malcolm"
+      person_id: "84313"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +108,27 @@ people:
       role: "director (staging)"
       name: "Don Appell"
       person_id: "23902"
+    - department: "direction"
+      role: "Staging"
+      name: "Don Appell"
+      person_id: "23902"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
+      name: "Harold Barnard"
+      person_id: "43209"
+    - role: "Producer"
       name: "Harold Barnard"
       person_id: "43209"
   crew: []
@@ -166,7 +188,7 @@ sources:
 
 # Doctor Social
 
-*Original play · opened 11 February 1948 at the Booth Theatre (Broadway), New York*
+*Original play · opened 11 February 1948 at the Booth Theatre, New York*
 
 ## Run
 
@@ -174,11 +196,12 @@ sources:
 | --- | --- |
 | Opened | 1948-02-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-02-14 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -195,6 +218,7 @@ No pre-Broadway engagement recorded.
 | Dr. Norman Farrar | Dean Jagger |
 | Dr. Tom Morrisey | Ronald Alexander |
 | Lee Manning | Haila Stoddard |
+| Mrs. Hamilton | Nellie Malcolm |
 | Mrs. Hamilton | Nelly Malcolm |
 | Paul Harris | Drake Thorton |
 | Yvonne Tompkins | Mae Questel |
@@ -205,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,18 +241,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Don Appell |
 | director (staging) | Don Appell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harold Barnard |
 | producer | Harold Barnard |
 
 ## Stage Crew
@@ -239,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph L Estry |
 | playwright | Joseph L Estry |
 
 ## Box Office

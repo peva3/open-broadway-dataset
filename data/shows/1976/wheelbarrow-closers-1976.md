@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-10-05"
   opening: "1976-10-11"
   closing: "1976-10-16"
 counts:
-  previews: null
+  previews: 7
   performances: 8
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "John Mogan"
+      performer: "Raymond Serra"
+      person_id: "91795"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Paul Sorvino"
+      person_id: "88004"
+    - department: "direction"
+      role: "Director"
       name: "Paul Sorvino"
       person_id: "88004"
     - department: "design"
@@ -99,6 +110,18 @@ people:
       role: "lighting designer"
       name: "Leon DiLeone"
       person_id: "66194"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Carmello Jr."
+      person_id: "16056"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jan Wallace"
+      person_id: "52438"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leon DiLeone"
+      person_id: "66194"
   producers:
     - role: "producer (in association with)"
       name: "George Tunick"
@@ -109,11 +132,32 @@ people:
     - role: "producer"
       name: "Tony Conforti"
       person_id: "105865"
+    - role: "Producer"
+      name: "Tony Conforti"
+      person_id: "105865"
+    - role: "Associate Producer"
+      name: "Michael Bash"
+      person_id: "pbp-michaelbash"
+    - role: "Associate Producer"
+      name: "Howard Wesson"
+      person_id: "47565"
+    - role: "Associate Producer"
+      name: "Irving Warhaftig"
+      person_id: "pbp-irvingwarhaftig"
   crew:
     - role: "production stage manager"
       name: "Gary Stein"
       person_id: "37772"
     - role: "assistant stage manager"
+      name: "Jane Barish"
+      person_id: "52472"
+    - role: "Mr. Aiello's wardrobe designed exclusively"
+      name: "Jacques Bellini"
+      person_id: "pbp-jacquesbellini"
+    - role: "Production Stage Manager"
+      name: "Gary Stein"
+      person_id: "37772"
+    - role: "Assistant Stage Manager"
       name: "Jane Barish"
       person_id: "52472"
   orchestra: []
@@ -150,7 +194,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -185,7 +228,8 @@ Wheelbarrow Closers is a 1976 play written by Louis La Russo II. The show opened
 | Field | Value |
 | --- | --- |
 | Opened | 1976-10-11 |
-| Previewed from | — |
+| Previewed from | 1976-10-05 |
+| Previews | 7 |
 | Closed | 1976-10-16 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -205,6 +249,7 @@ No pre-Broadway engagement recorded.
 | Chester Grant | Danny Aiello |
 | Chet Grant | James Allen Bartz |
 | John Mogan | Ray Serra |
+| John Mogan | Raymond Serra |
 | Larry Freede | Harvey Siegel |
 | Millie Grant | Norah Foster |
 | Wilfred Dee | Tom Degidon |
@@ -215,6 +260,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,12 +272,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Sorvino |
 | director | Paul Sorvino |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jan Wallace |
+| Lighting Design | Leon DiLeone |
+| Scenic Design | Charles Carmello Jr. |
 | costume designer | Jan Wallace |
 | lighting designer | Leon DiLeone |
 | scenic designer | Charles Carmello Jr. |
@@ -237,6 +290,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Wesson and Warhaftig |
+| Associate Producer | Howard Wesson, Irving Warhaftig, Michael Bash |
+| Company Manager | Jerry Arrow |
+| General Press Representative | Max Eisen |
+| Press Assistant | Judy Jacksina |
+| Press Representative | Barbara Glenn, Irene Gandy |
+| Producer | Tony Conforti |
 | advertising | Wesson and Warhaftig |
 | associate producer | Howard Wesson |
 | company manager | Jerry Arrow |
@@ -250,6 +310,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jane Barish |
+| Mr. Aiello's wardrobe designed exclusively | Jacques Bellini |
+| Production Stage Manager | Gary Stein |
 | assistant stage manager | Jane Barish |
 | production stage manager | Gary Stein |
 
@@ -261,6 +324,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Ronald Reagan |
+| Produced in Association with | George Tunick, Howard P. Effron |
+| Production Associate | David Silberg, Diane Matthews |
+| Production Supervisor | Carol Luiken |
+| Supervisor | Ken Billington |
+| Writer | Louis LaRusso II |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production associate | David Silberg |
 | production photographer | Ronald Reagan |
@@ -285,7 +354,6 @@ In the present at the Grant household, a tough sales executive comes to grips wi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

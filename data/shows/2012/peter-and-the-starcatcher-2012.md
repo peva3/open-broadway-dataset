@@ -14,7 +14,7 @@ dates:
   closing: "2013-01-20"
 counts:
   previews: null
-  performances: 0
+  performances: 319
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -135,7 +135,120 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Matthew Saldivar"
+      person_id: "76764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betsy Hogg"
+      person_id: "10392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fighting Prawn"
+      performer: "Teddy Bergman"
+      person_id: "103326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bumbrake"
+      performer: "Arnie Burton"
+      person_id: "6687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slank/Hawking Clam"
+      performer: "Matt D'Amico"
+      person_id: "76566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smee"
+      performer: "Kevin Del+Aguila"
+      person_id: "63629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prentiss"
+      performer: "Carson Elrod"
+      person_id: "15185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alf"
+      performer: "Greg Hildreth"
+      person_id: "41885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Aster"
+      performer: "Rick Holmes"
+      person_id: "93331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Scott"
+      performer: "Isaiah Johnson"
+      person_id: "49016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted"
+      performer: "David Rossmer"
+      person_id: "22217"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Molly; Ted; Mrs. Bumbrake"
+      performer: "Betsy Hogg"
+      person_id: "10392"
+      covers: null
+      start: null
+      end: null
+    - character: "Smee; Alf; Fighting Prawn; Slank/Hawking Clam; Mrs. Bumbrake"
+      performer: "Orville Mendoza"
+      person_id: "86184"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy; Prentiss; Ted; Fighting Prawn; Captain Scott"
+      performer: "Jason Ralph"
+      person_id: "53177"
+      covers: null
+      start: null
+      end: null
+    - character: "Black Stache; Lord Aster; Captain Scott; Mrs. Bumbrake; Smee"
+      performer: "John Sanders"
+      person_id: "58500"
+      covers: null
+      start: null
+      end: null
+    - character: "Black Stache"
+      performer: "Carson Elrod"
+      person_id: "15185"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Aster; Slank/Hawking Clam; Alf"
+      performer: "Isaiah Johnson"
+      person_id: "49016"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -151,6 +264,10 @@ people:
       role: "composer (original music)"
       name: "Wayne Barker"
       person_id: "109587"
+    - department: "music"
+      role: "Conductor"
+      name: "Marco Paguia"
+      person_id: "72206"
     - department: "direction"
       role: "director"
       name: "Alex Timbers"
@@ -159,6 +276,26 @@ people:
       role: "choreographer (movement)"
       name: "Steven Hoggett"
       person_id: "101660"
+    - department: "direction"
+      role: "Director"
+      name: "Roger Rees"
+      person_id: "95455"
+    - department: "direction"
+      role: "Director"
+      name: "Alex Timbers"
+      person_id: "2555"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lillian King"
+      person_id: "67432"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Jacob Grigolia Rosenbaum"
+      person_id: "50872"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jess Chayes"
+      person_id: "55073"
     - department: "design"
       role: "sound designer"
       name: "Darron L West"
@@ -175,6 +312,58 @@ people:
       role: "costume designer"
       name: "Paloma Young"
       person_id: "86588"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paloma Young"
+      person_id: "86588"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Design"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Stephen Dobay"
+      person_id: "pbp-stephendobay"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "David Mendizábal"
+      person_id: "pbp-davidmendizabal"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Cory Pattak"
+      person_id: "19858"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Andy Fritsch"
+      person_id: "pbp-andyfritsch"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Grant WS Yeager"
+      person_id: "41834"
   producers:
     - role: "producer"
       name: "Ken Wirth"
@@ -182,9 +371,122 @@ people:
     - role: "producer and president, disney theatrical group"
       name: "Thomas Schumacher"
       person_id: "104746"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Nancy Nagel Gibbs"
+      person_id: "83548"
+    - role: "Producer"
+      name: "Greg Schaffert"
+      person_id: "41907"
+    - role: "Producer"
+      name: "Eva Price"
+      person_id: "32660"
+    - role: "Producer"
+      name: "Tom Smedes"
+      person_id: "105618"
+    - role: "Producer"
+      name: "Disney Theatrical Productions"
+      person_id: "23644"
+    - role: "Co-Producer"
+      name: "Suzan &amp; Ken Wirth"
+      person_id: "pbp-suzanampkenwirth"
+    - role: "Co-Producer"
+      name: "DeBartolo Miggs"
+      person_id: "pbp-debartolomiggs"
+    - role: "Co-Producer"
+      name: "Catherine Schreiber"
+      person_id: "15458"
+    - role: "Co-Producer"
+      name: "Daveed D. Frazier"
+      person_id: "pbp-daveeddfrazier"
+    - role: "Co-Producer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - role: "Co-Producer"
+      name: "Jack Lane"
+      person_id: "pbp-jacklane"
+    - role: "Co-Producer"
+      name: "Jane Dubin"
+      person_id: "pbp-janedubin"
+    - role: "Co-Producer"
+      name: "Allan S. Gordon"
+      person_id: "pbp-allansgordon"
+    - role: "Co-Producer"
+      name: "Adam S. Gordon"
+      person_id: "pbp-adamsgordon"
+    - role: "Co-Producer"
+      name: "Baer &amp; Casserly/Nathan Vernon"
+      person_id: "pbp-baerampcasserlynathanvernon"
+    - role: "Co-Producer"
+      name: "Rich Affannato"
+      person_id: "pbp-richaffannato"
+    - role: "Co-Producer"
+      name: "Peter Stern"
+      person_id: "89438"
+    - role: "Co-Producer"
+      name: "Corey Brunish"
+      person_id: "pbp-coreybrunish"
+    - role: "Co-Producer"
+      name: "Brisa Trinchero"
+      person_id: "pbp-brisatrinchero"
+    - role: "Co-Producer"
+      name: "Laura Little Productions"
+      person_id: "pbp-lauralittleproductions"
+    - role: "Co-Producer"
+      name: "Larry Hirschhorn"
+      person_id: "pbp-larryhirschhorn"
+    - role: "Co-Producer"
+      name: "Hummel &amp; Greene"
+      person_id: "pbp-hummelampgreene"
+    - role: "Co-Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Co-Producer"
+      name: "Probo Productions"
+      person_id: "pbp-proboproductions"
+    - role: "Co-Producer"
+      name: "Radio Mouse Entertainment"
+      person_id: "pbp-radiomouseentertainment"
+    - role: "Co-Producer"
+      name: "Hugh Hysell"
+      person_id: "pbp-hughhysell"
+    - role: "Co-Producer"
+      name: "Avram Freedberg/Mary Beth Dale"
+      person_id: "pbp-avramfreedbergmarybethdale"
+    - role: "Producer"
+      name: "New York Theatre Workshop"
+      person_id: "pbp-newyorktheatreworkshop"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Clifford Schwartz"
+      person_id: "19112"
+    - role: "Assistant Stage Manager"
+      name: "Katherine Wallace"
+      person_id: "pbp-katherinewallace"
+    - role: "Production Stage Manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+  orchestra:
+    - instrument: "Drums/Percussion"
+      performer: "Deane Prouty"
+      person_id: "22606"
+      chair: null
+    - instrument: "Keyboard and Electronic Percussion Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Evan Harrington"
+      person_id: "32708"
+      character: "Alf"
+    - role: "Replacement Performer"
+      name: "Emily Walton"
+      person_id: "pbp-emilywalton"
+      character: "Molly; Mrs. Bumbrake; Ted"
+    - role: "Replacement Performer"
+      name: "Eric Petersen"
+      person_id: "pbp-ericpetersen"
+      character: "Ted"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-04-01"
@@ -563,12 +865,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -606,8 +905,9 @@ Peter and the Starcatcher is a play based on the 2004 novel Peter and the Starca
 | --- | --- |
 | Opened | 2012-04-15 |
 | Previewed from | 2012-03-28 |
+| Previews | unknown |
 | Closed | 2013-01-20 |
-| Performances | unknown |
+| Performances | 319 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Brooks Atkinson Theatre, New York |
@@ -621,9 +921,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alf | Greg Hildreth |
 | Black Stache | Christian Borle |
 | Boy | Adam Chanler Berat |
+| Captain Scott | Isaiah Johnson |
+| Fighting Prawn | Teddy Bergman |
+| Lord Aster | Rick Holmes |
 | Molly | Celia Keenan Bolger |
+| Mrs. Bumbrake | Arnie Burton |
 | Performer | Teddy Bergman |
 | Performer | Betsy Hogg |
 | Performer | Carson Elrod |
@@ -636,17 +941,39 @@ No pre-Broadway engagement recorded.
 | Performer | Matt D'Amico |
 | Performer | Orville Mendoza |
 | Performer | Rick Holmes |
+| Prentiss | Carson Elrod |
+| Slank/Hawking Clam | Matt D'Amico |
+| Smee | Kevin Del+Aguila |
+| Ted | David Rossmer |
+| Unnamed role | Betsy Hogg |
+| Unnamed role | Matthew Saldivar |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Black Stache | Carson Elrod | Understudy/Swing |
+| Black Stache; Lord Aster; Captain Scott; Mrs. Bumbrake; Smee | John Sanders | Understudy/Swing |
+| Boy; Prentiss; Ted; Fighting Prawn; Captain Scott | Jason Ralph | Understudy/Swing |
+| Lord Aster; Slank/Hawking Clam; Alf | Isaiah Johnson | Understudy/Swing |
+| Molly; Ted; Mrs. Bumbrake | Betsy Hogg | Understudy/Swing |
+| Smee; Alf; Fighting Prawn; Slank/Hawking Clam; Mrs. Bumbrake | Orville Mendoza | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alf | Evan Harrington | Replacement Performer |
+| Molly; Mrs. Bumbrake; Ted | Emily Walton | Replacement Performer |
+| Ted | Eric Petersen | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Marco Paguia |
 | composer | Wayne Barker |
 | composer (original music) | Wayne Barker |
 | musical director | Marco Paguia |
@@ -655,6 +982,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jess Chayes, Lillian King |
+| Director | Alex Timbers, Roger Rees |
+| Fight Director | Jacob Grigolia Rosenbaum |
 | choreographer (movement) | Steven Hoggett |
 | director | Alex Timbers |
 
@@ -662,6 +992,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Andy Fritsch, Cory Pattak |
+| Assistant to the Costume Designer | David Mendizábal |
+| Assistant to the Lighting Designer | Grant WS Yeager |
+| Assistant to the Scenic Designer | Stephen Dobay |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Joel Silver |
+| Associate Scenic Designer | Michael Carnahan |
+| Associate Sound Designer | Charles Coes |
+| Costume Design | Paloma Young |
+| Lighting Design | Jeff Croiter |
+| Scenic Design | Donyale Werle |
+| Sound Design | Darron L West |
 | costume designer | Paloma Young |
 | lighting designer | Jeff Croiter |
 | scenic designer | Donyale Werle |
@@ -671,6 +1013,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Brent McCreary |
+| Casting | Jack Doulin, Jim Carnahan, The TRC Company |
+| Co-Producer | Adam S. Gordon, Allan S. Gordon, Avram Freedberg/Mary Beth Dale, Baer &amp; Casserly/Nathan Vernon, Brisa Trinchero, Catherine Schreiber, Corey Brunish, Daveed D. Frazier, DeBartolo Miggs, Hugh Hysell, Hummel &amp; Greene, Jack Lane, Jamie deRoy, Jane Dubin, Larry Hirschhorn, Laura Little Productions, Mark Thompson, Peter Stern, Probo Productions, Radio Mouse Entertainment, Rich Affannato, Suzan &amp; Ken Wirth |
+| Company Manager | Tracy Geltman |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | Leanne Schanzer Promotions, Serino Coyne |
+| Press Representative | Chelsea Nachman, Molly Barnett, Rick Miramontez, Ryan Ratelle |
+| Producer | Disney Theatrical Productions, Eva Price, Greg Schaffert, Nancy Nagel Gibbs, New York Theatre Workshop, Tom Smedes |
 | company manager | Tracy Geltman |
 | general manager | 321 Theatrical Management |
 | producer | Ken Wirth |
@@ -678,16 +1029,39 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Katherine Wallace |
+| Production Stage Manager | Clifford Schwartz, Kristen Harris |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums/Percussion | Deane Prouty |
+| Keyboard and Electronic Percussion Programmer | Randy Cohen |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Marco Paguia |
+| Arrangements | Wayne Barker |
+| Digital Outreach & Website | Serino Coyne |
+| Dramaturg | Ken Cerniglia |
+| General Management | 321 Theatrical Management |
+| Movement | Steven Hoggett |
+| Movement Associate | Patrick McCollum, Stephen Brotebeck |
+| Movement Captain/Fight Captain | Teddy Bergman |
+| Music | Wayne Barker |
+| Music Direction | Marco Paguia |
+| Original Novel | Dave Barry, Ridley Pearson |
+| Originally Presented as a "Page to Stage" Workshop Production by | LaJolla Playhouse |
+| Playwright | Rick Elice |
+| Production Management | David Benken, Rose Palombo |
+| Production Supervisor | Clifford Schwartz |
+| Special Promotions | Jeffrey Solis |
+| Technical Supervisor | David Benken |
 | playwright | Rick Elice |
 | source material (based on novel) | Ridley Pearson |
 
@@ -744,13 +1118,9 @@ The next morning, Smee and Stache try to lure the children into the open. Smee r
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-02-01"
   opening: "1965-02-06"
   closing: "1965-02-06"
 counts:
@@ -318,7 +318,189 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancer; Second Young Man"
+      performer: "Paul Charles"
+      person_id: "87510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Rube"
+      performer: "Sterling Clark"
+      person_id: "101448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; One of three tough guys"
+      performer: "Anthony De Vecchi"
+      person_id: "6157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; One of three ladies"
+      performer: "Kathleen Doherty"
+      person_id: "62467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Now"
+      performer: "Joseph Elic"
+      person_id: "pbp-josephelic"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James; Singer"
+      performer: "Steve Elmore"
+      person_id: "101510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Redhead"
+      performer: "Lynn Fields"
+      person_id: "70430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; One of three ladies"
+      performer: "Leslie Franzos"
+      person_id: "66685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Singer"
+      performer: "Robert L Hultman"
+      person_id: "94367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Lollypop Girl"
+      performer: "Bettye Jenkins"
+      person_id: "10880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of three tough guys"
+      performer: "Louis Kosman"
+      person_id: "69155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Tough Kid"
+      performer: "Barbara Monte Britton"
+      person_id: "8330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bum; Sailor"
+      performer: "James Moore"
+      person_id: "51931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; One of three tough guys"
+      performer: "Michael Nestor"
+      person_id: "79010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Chief; Singer"
+      performer: "J Vernon Oaks"
+      person_id: "49797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Young Girl"
+      performer: "Hanne Marie Reiner"
+      person_id: "43084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar; Bum; Dancer; Sparkenbroke"
+      performer: "Bill Richards"
+      person_id: "11253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bum; Dancer; First Young Man"
+      performer: "Larry Roquemore"
+      person_id: "64787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; The Drunk"
+      performer: "Ron Stratton"
+      person_id: "95695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; One of three ladies"
+      performer: "Eleonore Treiber"
+      person_id: "29276"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dan Kelly; Hop Kelly"
+      performer: "Hamilton Camp"
+      person_id: "43008"
+      covers: null
+      start: null
+      end: null
+    - character: "Fay Cherry"
+      performer: "Georgia Creighton"
+      person_id: "39701"
+      covers: null
+      start: null
+      end: null
+    - character: "Angela Crane"
+      performer: "Carol Joplin"
+      person_id: "14749"
+      covers: null
+      start: null
+      end: null
+    - character: "Carruthers"
+      performer: "Louis Kosman"
+      person_id: "69155"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie"
+      performer: "J Vernon Oaks"
+      person_id: "49797"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack Mulligan"
+      performer: "Bill Richards"
+      person_id: "11253"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor Tully"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -342,6 +524,14 @@ people:
       role: "musical director"
       name: "Samuel Matlovsky"
       person_id: "98388"
+    - department: "music"
+      role: "Musical Director"
+      name: "Samuel Matlovsky"
+      person_id: "98388"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
     - department: "direction"
       role: "choreographer"
       name: "Herbert Ross"
@@ -350,12 +540,32 @@ people:
       role: "director/choreographer"
       name: "\"ii\" Herbert Ross"
       person_id: "46706"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Herbert Ross"
+      person_id: "46704"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
       person_id: "36774"
     - department: "design"
       role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -368,11 +578,26 @@ people:
     - role: "associate producer"
       name: "Robert L Livingston"
       person_id: "94369"
+    - role: "Producer"
+      name: "David Susskind"
+      person_id: "22330"
+    - role: "Producer"
+      name: "Daniel Melnick"
+      person_id: "21007"
+    - role: "Associate Producer"
+      name: "Robert L Livingston"
+      person_id: "94369"
   crew:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
     - role: "stage manager"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
       name: "Tom Porter"
       person_id: "105566"
   orchestra: []
@@ -406,11 +631,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -445,7 +668,8 @@ The 1965 musical is notable for having closed after its opening night performanc
 | Field | Value |
 | --- | --- |
 | Opened | 1965-02-06 |
-| Previewed from | — |
+| Previewed from | 1965-02-01 |
+| Previews | unknown |
 | Closed | 1965-02-06 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -463,24 +687,44 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Angela Crane | Anita Gillette |
 | Augie Masters | Leon Janney |
+| Beggar; Bum; Dancer; Sparkenbroke | Bill Richards |
 | Bum | James Moore |
+| Bum; Dancer; First Young Man | Larry Roquemore |
+| Bum; Sailor | James Moore |
 | Carruthers | Brandon Maggart |
 | Charlie | Josip Elic |
+| Charlie Now | Joseph Elic |
 | Chief Dignitary | Stanley Simmonds |
 | Dan Kelly | Wilfrid Brambell |
 | Dancer | Sterling Clark |
 | Dancer | Kathleen Doherty |
+| Dancer; Lollypop Girl | Bettye Jenkins |
+| Dancer; One of three ladies | Eleonore Treiber |
+| Dancer; One of three ladies | Kathleen Doherty |
+| Dancer; One of three ladies | Leslie Franzos |
+| Dancer; One of three tough guys | Anthony De Vecchi |
+| Dancer; One of three tough guys | Michael Nestor |
+| Dancer; Second Young Man | Paul Charles |
+| Dancer; The Drunk | Ron Stratton |
+| Dancer; The Redhead | Lynn Fields |
+| Dancer; The Rube | Sterling Clark |
+| Dancer; Tough Kid | Barbara Monte Britton |
+| Dancer; Young Girl | Hanne Marie Reiner |
 | Englishman | Thomas Rezarf |
 | Fay Cherry | Eileen Rodgers |
 | First Young Man | Larry Roquemore |
 | Hop Kelly | Don Francks |
 | Jack Mulligan | Mickey Shaughnessy |
 | James | Steve Elmore |
+| James; Singer | Steve Elmore |
 | Lollypop Girl | Bettye Jenkins |
 | Mayor Tully | Hamilton Camp |
 | One of three ladies | Leslie Franzos |
+| One of three tough guys | Louis Kosman |
 | Police Chief | J Vernon Oaks |
+| Police Chief; Singer | J Vernon Oaks |
 | Policeman | Robert L Hultman |
+| Policeman; Singer | Robert L Hultman |
 | Sailor | "ii" James Moore |
 | Second Young Man | Paul Charles |
 | Singer | Walter P Brown |
@@ -507,12 +751,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angela Crane | Carol Joplin | Understudy/Swing |
+| Carruthers | Louis Kosman | Understudy/Swing |
+| Charlie | J Vernon Oaks | Understudy/Swing |
+| Dan Kelly; Hop Kelly | Hamilton Camp | Understudy/Swing |
+| Fay Cherry | Georgia Creighton | Understudy/Swing |
+| Jack Mulligan | Bill Richards | Understudy/Swing |
+| Mayor Tully | Stanley Simmonds | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Samuel Matlovsky |
+| Orchestrator | Hershy Kay |
 | composer | Moose Charlap |
 | dance music arranger | Betty Walberg |
 | lyricist | Eddie Lawrence |
@@ -523,6 +781,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Herbert Ross |
+| Director | Herbert Ross |
 | choreographer | Herbert Ross |
 | director/choreographer | "ii" Herbert Ross |
 
@@ -530,6 +790,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Freddy Wittop |
+| Lighting Designer | Tharon Musser |
+| Scenic Designer | Oliver Smith |
 | costume designer | Freddy Wittop |
 | lighting designer | Tharon Musser |
 
@@ -537,6 +800,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Robert L Livingston |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Daniel Melnick, David Susskind |
 | associate producer | Robert L Livingston |
 | press representative | Irvin Dorfman |
 | producer | David Susskind |
@@ -546,6 +812,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Randall Brooks, Tom Porter |
 | production stage manager | Randall Brooks |
 | stage manager | Tom Porter |
 
@@ -555,7 +822,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Eddie Lawrence |
+| Dance Arrangements | Betty Walberg |
+| Lyrics | Eddie Lawrence |
+| Music | Mark Charlap |
+| Produced In Association With | Joseph E Levine |
 
 ## Box Office
 
@@ -575,15 +848,14 @@ In turn of the century 1880s New York an Irish immigrant, teenage busboy named H
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

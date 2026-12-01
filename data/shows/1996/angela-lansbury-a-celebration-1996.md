@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1996-11-17"
       end: "1996-11-17"
@@ -380,6 +380,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Broadway\" Dancer; \"Mame\" Performer"
+      performer: "Brad Aspel"
+      person_id: "12557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Me and My Town\" Dancer"
+      performer: "Joel Blum"
+      person_id: "56565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Me and My Town\" Dancer"
+      performer: "Gregg Burge"
+      person_id: "41931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Broadway\" Dancer; \"Mame\" Performer"
+      performer: "Bill Burns"
+      person_id: "11061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Broadway\" Dancer; \"Mame\" Performer"
+      performer: "Andrew Currie"
+      person_id: "4681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Broadway\" Dancer; \"Mame\" Performer"
+      performer: "Dennis Daniels"
+      person_id: "23023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Me and My Town\" Dancer"
+      performer: "Michael Gruber"
+      person_id: "78736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Broadway\" Dancer"
+      performer: "Dennis Karr"
+      person_id: "23044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Broadway\" Dancer; \"Mame\" Performer"
+      performer: "Mark Santoro"
+      person_id: "74789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Broadway\" Dancer; \"Mame\" Performer"
+      performer: "John Sheridan"
+      person_id: "58547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mame\" Performer"
+      performer: "Peggy Taphorn"
+      person_id: "pbp-peggytaphorn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Broadway\" Dancer; \"Mame\" Performer"
+      performer: "Robert Wersinger"
+      person_id: "94984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Me and My Town\" Dancer"
+      performer: "Scott Wise"
+      person_id: "99089"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -392,6 +483,30 @@ people:
       role: "assistant musical director"
       name: "Janet Aycock"
       person_id: "52829"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jack Gaughan"
+      person_id: "50263"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Janet Aycock"
+      person_id: "52829"
+    - department: "direction"
+      role: "Director"
+      name: "Barry M Brown"
+      person_id: "8562"
+    - department: "direction"
+      role: "\"Mame\" Choreographer"
+      name: "Diana Brill"
+      person_id: "pbp-dianabrill"
+    - department: "direction"
+      role: "\"Me and My Town\" Choreographer"
+      name: "Alan Johnson"
+      person_id: "1852"
+    - department: "direction"
+      role: "\"Broadway\" Choreographer"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - department: "design"
       role: "sound designer"
       name: "David Gotwald"
@@ -400,6 +515,14 @@ people:
       role: "lighting designer"
       name: "Jason Kantrowitz"
       person_id: "53142"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Gotwald"
+      person_id: "21784"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -407,7 +530,16 @@ people:
     - role: "producer"
       name: "Barry Brown"
       person_id: "8513"
-  crew: []
+    - role: "Producer"
+      name: "Barry M Brown"
+      person_id: "8562"
+  crew:
+    - role: "Stage Manager"
+      name: "Bethe Ward"
+      person_id: "10365"
+    - role: "Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
   orchestra: []
   replacements: []
 box_office:
@@ -446,7 +578,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -464,7 +595,7 @@ sources:
 
 # Angela Lansbury - A Celebration
 
-*Original production · opened 17 November 1996 at the Majestic Theatre (Broadway), New York*
+*Original production · opened 17 November 1996 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -472,11 +603,12 @@ sources:
 | --- | --- |
 | Opened | 1996-11-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1996-11-17 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -490,8 +622,16 @@ No pre-Broadway engagement recorded.
 | "Broadway" dancer | Bill Burns |
 | "Broadway" dancer | Brad Aspel |
 | "Broadway" dancer | Dennis Daniels |
+| "Broadway" Dancer | Dennis Karr |
 | "Broadway" dancer | Andrew Currie |
 | "Broadway" dancer | Mark Santoro |
+| "Broadway" Dancer; "Mame" Performer | Bill Burns |
+| "Broadway" Dancer; "Mame" Performer | Brad Aspel |
+| "Broadway" Dancer; "Mame" Performer | Dennis Daniels |
+| "Broadway" Dancer; "Mame" Performer | Andrew Currie |
+| "Broadway" Dancer; "Mame" Performer | John Sheridan |
+| "Broadway" Dancer; "Mame" Performer | Mark Santoro |
+| "Broadway" Dancer; "Mame" Performer | Robert Wersinger |
 | "Mame" Performer | Stephanie Lang |
 | "Mame" Performer | Christiane Farr Wersinger |
 | "Mame" Performer | Diana Brownstone |
@@ -503,10 +643,15 @@ No pre-Broadway engagement recorded.
 | "Mame" Performer | Melissa Rouse |
 | "Mame" Performer | Peggy A Taphorn |
 | "Mame" Performer | Robert Wersinger |
+| "Mame" Performer | Peggy Taphorn |
 | "Me and My Town" dancer | Gregg Burge |
+| "Me and My Town" Dancer | Gregg Burge |
 | "Me and My Town" dancer | Joel Blum |
+| "Me and My Town" Dancer | Joel Blum |
 | "Me and My Town" dancer | Michael Gruber |
+| "Me and My Town" Dancer | Michael Gruber |
 | "Me and My Town" dancer | Scott Wise |
+| "Me and My Town" Dancer | Scott Wise |
 | Beauregard | Scott T Stevens |
 | Broadway Dancer | Dennis Karr |
 | Host | Nathan Lane |
@@ -544,21 +689,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Janet Aycock |
+| Musical Director | Jack Gaughan |
 | assistant musical director | Janet Aycock |
 | musical director | Jack Gaughan |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| "Broadway" Choreographer | Bonnie Walker |
+| "Mame" Choreographer | Diana Brill |
+| "Me and My Town" Choreographer | Alan Johnson |
+| Director | Barry M Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jason Kantrowitz |
+| Sound Design | David Gotwald |
 | lighting designer | Jason Kantrowitz |
 | sound designer | David Gotwald |
 
@@ -566,13 +724,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Associate | Wayne Wolfe |
+| Press Representative | Shirley+Herz+Associates |
+| Producer | Barry M Brown |
 | press representative | Shirley+Herz+Associates |
 | producer | Barry Brown |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Barbara Mae Phillips, Bethe Ward |
 
 ## Orchestra
 
@@ -582,6 +745,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Consultant | Arthur Laurents |
+| Musical Contractor | John Monaco |
+| Presenter | The American Foundation for AIDS Research |
+| Produced in Association with | Broadway Cares / Equity Fights AIDS |
+| Program Artwork | Al Hirschfeld |
+| Writer | Arthur Laurents, Bruce Vilanch |
 | creative consultant | Arthur Laurents |
 | playwright | Bruce Vilanch |
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -608,7 +777,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

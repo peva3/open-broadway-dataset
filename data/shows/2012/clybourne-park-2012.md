@@ -13,8 +13,8 @@ dates:
   opening: "2012-04-19"
   closing: "2012-09-02"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 157
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -79,7 +79,93 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Francine/Lena"
+      performer: "Crystal Dickinson"
+      person_id: "pbp-crystaldickinson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim/Tom/Kenneth"
+      performer: "Brendan Griffin"
+      person_id: "12740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert/Kevin"
+      performer: "Damon Gupton"
+      person_id: "20589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bev/Kathy"
+      performer: "Christina Kirk"
+      person_id: "17865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betsy/Lindsey"
+      performer: "Annie Parisse"
+      person_id: "6075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah Goldberg"
+      person_id: "pbp-sarahgoldberg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl/Steve"
+      performer: "Jeremy Shamos"
+      person_id: "54754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russ/Dan"
+      performer: "Frank Wood"
+      person_id: "36102"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Francine/Lena"
+      performer: "April Yvette Thompson"
+      person_id: "pbp-aprilyvettethompson"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim/Tom/Kenneth; Karl/Steve"
+      performer: "Richard Thieriot"
+      person_id: "pbp-richardthieriot"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert/Kevin"
+      performer: "Brandon J Dirden"
+      person_id: "12654"
+      covers: null
+      start: null
+      end: null
+    - character: "Bev/Kathy; Betsy/Lindsey"
+      performer: "Carly Street"
+      person_id: "14583"
+      covers: null
+      start: null
+      end: null
+    - character: "Russ/Dan"
+      performer: "Greg Stuhr"
+      person_id: "41915"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,6 +173,14 @@ people:
       role: "director"
       name: "Pam MacKinnon"
       person_id: "86599"
+    - department: "direction"
+      role: "Director"
+      name: "Pam MacKinnon"
+      person_id: "86599"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kimberly Faith Hickman"
+      person_id: "pbp-kimberlyfaithhickman"
     - department: "design"
       role: "lighting designer"
       name: "Allen Lee Hughes"
@@ -103,14 +197,99 @@ people:
       role: "sound designer"
       name: "John Gromada"
       person_id: "57599"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Daniel Ostling"
+      person_id: "21030"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Jessica Wegener Shay"
+      person_id: "55212"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Xavier Pierce"
+      person_id: "pbp-xavierpierce"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Miriam Crowe"
+      person_id: "80386"
   producers:
     - role: "producer"
       name: "JTG Theatricals"
       person_id: "50028"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Quintet Productions"
+      person_id: "pbp-quintetproductions"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Dan Frishwasser"
+      person_id: "pbp-danfrishwasser"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Harris Karma Productions"
+      person_id: "pbp-harriskarmaproductions"
+    - role: "Producer"
+      name: "JTG Theatricals"
+      person_id: "50028"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Executive Producer"
+      name: "Red Awning"
+      person_id: "91923"
   crew:
     - role: "production stage manager"
       name: "CA Clark"
       person_id: "13882"
+    - role: "Production Stage Manager"
+      name: "CA Clark"
+      person_id: "13882"
+    - role: "Stage Manager"
+      name: "James Latus"
+      person_id: "51788"
   orchestra: []
   replacements: []
 box_office:
@@ -316,10 +495,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -358,8 +535,9 @@ Clybourne Park is a 2010 play by Bruce Norris inspired by Lorraine Hansberry's p
 | --- | --- |
 | Opened | 2012-04-19 |
 | Previewed from | 2012-03-26 |
+| Previews | 27 |
 | Closed | 2012-09-02 |
-| Performances | unknown |
+| Performances | 157 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Walter Kerr Theatre, New York |
@@ -373,6 +551,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Albert/Kevin | Damon Gupton |
+| Betsy/Lindsey | Annie Parisse |
+| Bev/Kathy | Christina Kirk |
+| Francine/Lena | Crystal Dickinson |
+| Jim/Tom/Kenneth | Brendan Griffin |
+| Karl/Steve | Jeremy Shamos |
 | Performer | Brendan Griffin |
 | Performer | Christina Kirk |
 | Performer | Crystal A Dickinson |
@@ -380,12 +564,24 @@ No pre-Broadway engagement recorded.
 | Performer | Frank Wood |
 | Performer | Jeremy Shamos |
 | Performer | Annie Parisse |
+| Russ/Dan | Frank Wood |
+| Unnamed role | Sarah Goldberg |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert/Kevin | Brandon J Dirden | Understudy/Swing |
+| Bev/Kathy; Betsy/Lindsey | Carly Street | Understudy/Swing |
+| Francine/Lena | April Yvette Thompson | Understudy/Swing |
+| Jim/Tom/Kenneth; Karl/Steve | Richard Thieriot | Understudy/Swing |
+| Russ/Dan | Greg Stuhr | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -395,12 +591,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kimberly Faith Hickman |
+| Director | Pam MacKinnon |
 | director | Pam MacKinnon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Miriam Crowe |
+| Associate Costume Designer | Jessica Wegener Shay |
+| Associate Hair Designer | Leah J Loukas |
+| Associate Lighting Designer | Xavier Pierce |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Ilona Somogyi |
+| Hair and Wig Design | Charles G LaPointe |
+| Lighting Design | Allen Lee Hughes |
+| Scenic Design | Daniel Ostling |
+| Sound Design | John Gromada |
 | costume designer | Ilona Somogyi |
 | lighting designer | Allen Lee Hughes |
 | scenic designer | Daniel Ostling |
@@ -410,12 +618,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Alaine Alldaffer |
+| Company Manager | Carol M. Oune, Heidi Neven |
+| Executive Producer | Red Awning |
+| General Manager | Bespoke Theatricals |
+| Marketing | Serino Coyne |
+| Press Representative | Andy Snyder, DKC/O&amp;M, Joyce Friedmann, Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
+| Producer | Center Theatre Group, Dan Frishwasser, Daryl Roth, Eric Falkenstein, Harris Karma Productions, JTG Theatricals, Jane Bergère, Jon B Platt, Jujamcyn Theaters, Quintet Productions, Roger Berlind, Ruth Hendel |
 | producer | JTG Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | CA Clark |
+| Stage Manager | James Latus |
 | production stage manager | CA Clark |
 
 ## Orchestra
@@ -426,6 +644,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originating Theatre | Playwrights Horizons |
+| Playwright | Bruce Norris |
+| Produced in Association with | Lincoln Center Theater |
+| Production Management | Aurora Productions |
 | playwright | Bruce Norris |
 
 ## Box Office
@@ -473,12 +695,9 @@ Hansberry's parents bought a house in the white neighborhood known as the Washin
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

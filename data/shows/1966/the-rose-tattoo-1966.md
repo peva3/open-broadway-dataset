@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-11-08"
   opening: "1966-11-09"
   closing: "1966-12-31"
 counts:
-  previews: null
+  previews: 1
   performances: 62
   intermissions: 0
 runtime_minutes: null
@@ -205,12 +205,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Jane Gregory"
+      person_id: "pbp-janegregory"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Milton Katselas"
+      person_id: "80091"
+    - department: "direction"
+      role: "Director"
       name: "Milton Katselas"
       person_id: "80091"
     - department: "design"
@@ -225,12 +236,30 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David R. \"Tex\" Ballou"
+      person_id: "pbp-davidrtexballou"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Center Drama Company"
+      person_id: "pbp-newyorkcitycenterdramacompany"
   crew:
     - role: "stage manager"
+      name: "Ray Laine"
+      person_id: "91560"
+    - role: "Stage Manager"
       name: "Ray Laine"
       person_id: "91560"
   orchestra: []
@@ -282,7 +311,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -321,7 +349,8 @@ The setting is a place in proximity to Biloxi. Jacob Adler stated that the story
 | Field | Value |
 | --- | --- |
 | Opened | 1966-11-09 |
-| Previewed from | — |
+| Previewed from | 1966-11-08 |
+| Previews | 1 |
 | Closed | 1966-12-31 |
 | Performances | 62 |
 | Intermissions | 0 |
@@ -360,6 +389,7 @@ No pre-Broadway engagement recorded.
 | Serafina Delle Rose | Maureen Stapleton |
 | Teresa | Honey Sanders |
 | The Strega | Georgia Simmons |
+| Unnamed role | Jane Gregory |
 | Violetta | Ruth Manning |
 | Vivi | Elena Christi |
 
@@ -369,6 +399,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -377,12 +411,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Katselas |
 | director | Milton Katselas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | Peggy Clark |
+| Scenic Design | David R. "Tex" Ballou |
 | costume designer | Frank Thompson |
 | lighting designer | Peggy Clark |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -391,6 +429,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arthur Cantor, Arthur Solomon |
+| Producer | New York City Center Drama Company |
 | press representative | Artie Solomon |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -398,6 +438,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Ray Laine |
 | stage manager | Ray Laine |
 
 ## Orchestra
@@ -408,6 +449,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 
 ## Box Office
@@ -434,7 +476,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-05-15"
   opening: "1997-05-18"
   closing: "1997-05-23"
 counts:
-  previews: null
+  previews: 3
   performances: 6
   intermissions: 1
 runtime_minutes: null
@@ -352,7 +352,138 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Absalom; Ensemble"
+      performer: "Anthony Galde"
+      person_id: "6170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David"
+      performer: "Marcus Lovett"
+      person_id: "72228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saul"
+      performer: "Martin Vidnovic"
+      person_id: "75384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Goliath"
+      performer: "Bill Nolte"
+      person_id: "11226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abner; Ensemble"
+      performer: "Timothy Shew"
+      person_id: "105103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joan Susswein Barber"
+      person_id: "56034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agag; Ensemble"
+      performer: "Timothy Robert Blevins"
+      person_id: "105096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Uriah"
+      performer: "Peter Ermides"
+      person_id: "pbp-peterermides"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jesse"
+      performer: "Michael Goz"
+      person_id: "78720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Solomon"
+      performer: "Daniel Hodd"
+      person_id: "20948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abishag; Ensemble"
+      performer: "Kimberly JaJuan"
+      person_id: "63853"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bathsheba"
+      performer: "Kristen Behrendt"
+      person_id: "64127"
+      covers: null
+      start: null
+      end: null
+    - character: "Absalom"
+      performer: "Timothy Robert Blevins"
+      person_id: "105096"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Absalom; Young Solomon"
+      performer: "Dominick Carbone"
+      person_id: "23881"
+      covers: null
+      start: null
+      end: null
+    - character: "Joab; Samuel"
+      performer: "Michael DeVries"
+      person_id: "78598"
+      covers: null
+      start: null
+      end: null
+    - character: "David"
+      performer: "Peter Ermides"
+      person_id: "pbp-peterermides"
+      covers: null
+      start: null
+      end: null
+    - character: "Absalom; Jonathan"
+      performer: "Hunter Foster"
+      person_id: "47803"
+      covers: null
+      start: null
+      end: null
+    - character: "Goliath"
+      performer: "Michael Goz"
+      person_id: "78720"
+      covers: null
+      start: null
+      end: null
+    - character: "Saul"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      covers: null
+      start: null
+      end: null
+    - character: "Michal"
+      performer: "Rachel Ulanet"
+      person_id: "90883"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -372,8 +503,44 @@ people:
       role: "vocal music arranger"
       name: "Michael Kosarin"
       person_id: "78859"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Michael Kosarin"
+      person_id: "78859"
     - department: "direction"
       role: "director"
+      name: "Mike Ockrent"
+      person_id: "79629"
+    - department: "direction"
+      role: "Director"
       name: "Mike Ockrent"
       person_id: "79629"
     - department: "design"
@@ -396,6 +563,26 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Agress"
+      person_id: "21480"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
   producers:
     - role: "producer"
       name: "Disney Theatrical Productions"
@@ -409,6 +596,18 @@ people:
     - role: "producer and president, disney theatrical group"
       name: "Thomas Schumacher"
       person_id: "104746"
+    - role: "Producer"
+      name: "Disney Theatrical Productions"
+      person_id: "23644"
+    - role: "Producer"
+      name: "André Djaoui"
+      person_id: "pbp-andredjaoui"
+    - role: "Co-Producer"
+      name: "Ritza B Barath"
+      person_id: "93565"
+    - role: "Associate Producer"
+      name: "Marshall B Purdy"
+      person_id: "74969"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -416,6 +615,15 @@ people:
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+    - role: "Stage Manager"
+      name: "Karen Potosnak"
+      person_id: "pbp-karenpotosnak"
   orchestra: []
   replacements: []
 box_office:
@@ -456,11 +664,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -499,7 +704,8 @@ At present, there are no plans for a fully staged Broadway production.
 | Field | Value |
 | --- | --- |
 | Opened | 1997-05-18 |
-| Previewed from | — |
+| Previewed from | 1997-05-15 |
+| Previews | 3 |
 | Closed | 1997-05-23 |
 | Performances | 6 |
 | Intermissions | 1 |
@@ -515,8 +721,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abishag; Ensemble | Kimberly JaJuan |
+| Abner; Ensemble | Timothy Shew |
+| Absalom; Ensemble | Anthony Galde |
 | Agag | Timothy Robert Blevins |
+| Agag; Ensemble | Timothy Robert Blevins |
 | Bathsheba | Alice Ripley |
+| David | Marcus Lovett |
 | Ensemble | Stephanie Bast |
 | Ensemble | Timothy Breese |
 | Ensemble | Bill Nolte |
@@ -529,6 +740,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | James Javore |
 | Ensemble | Ann Kittredge |
 | Ensemble | Joan Barber |
+| Ensemble | Joan Susswein Barber |
 | Ensemble | Karen Murphy |
 | Ensemble | Keith Byron Kirk |
 | Ensemble | Kimberly JaJuan |
@@ -550,6 +762,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robin Baxter |
 | Ensemble | Ron Sharpe |
 | Ensemble | Sally Wilfert |
+| Ensemble; Goliath | Bill Nolte |
+| Ensemble; Jesse | Michael Goz |
+| Ensemble; Uriah | Peter Ermides |
 | Joab | Stephen Bogardus |
 | Jonathan | Roger Bart |
 | Michal | Judy Kuhn |
@@ -559,19 +774,41 @@ No pre-Broadway engagement recorded.
 | Performer | Marcus Lovett |
 | Performer | Martin Vidnovic |
 | Samuel | Peter Samuel |
+| Saul | Martin Vidnovic |
 | Young Absalom | Dylan Lovett |
+| Young Solomon | Daniel Hodd |
 | Young Solomon | Dominick Carbone |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Absalom | Timothy Robert Blevins | Understudy/Swing |
+| Absalom; Jonathan | Hunter Foster | Understudy/Swing |
+| Bathsheba | Kristen Behrendt | Understudy/Swing |
+| David | Peter Ermides | Understudy/Swing |
+| Goliath | Michael Goz | Understudy/Swing |
+| Joab; Samuel | Michael DeVries | Understudy/Swing |
+| Michal | Rachel Ulanet | Understudy/Swing |
+| Saul | Michael X Martin | Understudy/Swing |
+| Young Absalom; Young Solomon | Dominick Carbone | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Danny Troob, Larry Hochman, Michael Starobin |
+| Conductor | Michael Kosarin |
+| Incidental Music Arrangements | Michael Kosarin |
+| Musical Director | Michael Kosarin |
+| Orchestrations | Doug Besterman |
+| Vocal Arrangements | Michael Kosarin |
 | composer | Alan Menken |
 | orchestrator | Douglas Besterman |
 | orchestrator (additional orchestrations) | Danny Troob |
@@ -581,12 +818,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Ockrent |
 | director | Mike Ockrent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Hair Design | David Brian Brown |
+| Lighting Design | David Agress |
+| Scenic Design | Tony Walton |
+| Sound Design | Jonathan Deans |
 | costume designer | William Ivey Long |
 | hair designer | David Brian Brown |
 | lighting designer | David Agress |
@@ -597,6 +840,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Marshall B Purdy |
+| Casting | Jay Binder |
+| Co-Producer | Ritza B Barath |
+| Company Manager | Ken Silverman |
+| General Press Representative | Aperture Public Relations |
+| Producer | André Djaoui, Disney Theatrical Productions |
 | associate producer | Marshall B Purdy |
 | casting | Jay Binder |
 | company manager | Ken Silverman |
@@ -609,6 +858,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Jim Woolley, Karen Potosnak |
 | production stage manager | Alan Hall |
 | stage manager | Jim Woolley |
 
@@ -620,6 +871,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Tim Rice |
+| Lyrics | Tim Rice |
+| Music | Alan Menken |
+| Musical Coordinator | John Miller |
+| Produced for Disney Theatrical Productions | Peter Schneider, Thomas Schumacher |
 | bookwriter | Tim Rice |
 | musical coordinator | John Miller |
 
@@ -654,15 +910,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

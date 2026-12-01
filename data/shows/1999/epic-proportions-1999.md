@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-09-07"
   opening: "1999-09-07"
   closing: "1999-12-19"
 counts:
-  previews: null
+  previews: 27
   performances: 93
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1999-09-07"
       end: "1999-12-19"
@@ -114,7 +114,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cochette's Assistant; Egyptian; Extra; Gladiator; Octavium; Queen's Attendant; Slavemaster"
+      performer: "Tom Beckett"
+      person_id: "105293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conspirator; Egyptian; Executioner; Extra; Gladiator; Guard; Second General; Shel"
+      performer: "Ross Lehman"
+      person_id: "96401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lewis J Stadlen"
+      person_id: "67033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Cahn"
+      person_id: "64661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cochette; Conspirator; Egyptian Dancing Girl; Extra Extra; The Queen"
+      performer: "Ruth Williamson"
+      person_id: "97487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brady; Conspirator; Egyptian; Extra; First General; Gladiator; Guard; Jack"
+      performer: "Richard Ziman"
+      person_id: "93283"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Brady; Cochette's Assistant; Conspirator; D.W. DeWitt; Egyptian; Executioner; Extra; First General; Gladiator; Guard; Jack; Octavium; Queen's Attendant; Second General; Shel; Slavemaster"
+      performer: "Larry Cahn"
+      person_id: "64661"
+      covers: null
+      start: null
+      end: null
+    - character: "Benny Bennet; Phil Bennet"
+      performer: "Robert Petkoff"
+      person_id: "94659"
+      covers: null
+      start: null
+      end: null
+    - character: "Cochette; Conspirator; Egyptian Dancing Girl; Extra Extra; Louise Goldman; The Queen"
+      performer: "Beverly Ward"
+      person_id: "10971"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -134,6 +194,26 @@ people:
       role: "fight director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Associate Director"
+      name: "BT McNicholl"
+      person_id: "8013"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - department: "design"
       role: "sound designer"
       name: "Aural Fixation"
@@ -150,6 +230,54 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Dawn Robyn Petrilk"
+      person_id: "pbp-dawnrobynpetrilk"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jeff Nellis"
+      person_id: "54208"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Kevin Cwalina"
+      person_id: "pbp-kevincwalina"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "David Swazye"
+      person_id: "pbp-davidswazye"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Laura Oppenheimer"
+      person_id: "64987"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Hilary Manners"
+      person_id: "46961"
   producers:
     - role: "producer"
       name: "Mark Schwartz"
@@ -160,6 +288,33 @@ people:
     - role: "associate producer"
       name: "William K Ehrenfeld"
       person_id: "110973"
+    - role: "Producer"
+      name: "Bob Cuillo"
+      person_id: "pbp-bobcuillo"
+    - role: "Producer"
+      name: "Brent Peek"
+      person_id: "12761"
+    - role: "Producer"
+      name: "Robert Barandes"
+      person_id: "pbp-robertbarandes"
+    - role: "Producer"
+      name: "Matthew Farrell"
+      person_id: "76688"
+    - role: "Producer"
+      name: "Mark Schwartz"
+      person_id: "74795"
+    - role: "Executive Producer"
+      name: "Mark Schwartz"
+      person_id: "74795"
+    - role: "Co-Producer"
+      name: "Philip &amp; Patricia Barry Productions"
+      person_id: "pbp-philipamppatriciabarryproductions"
+    - role: "Co-Producer"
+      name: "Robert Dragotta"
+      person_id: "94000"
+    - role: "Associate Producer"
+      name: "William K Ehrenfeld"
+      person_id: "110973"
   crew:
     - role: "stage manager"
       name: "Lisa Iacucci"
@@ -167,6 +322,12 @@ people:
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "Production Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Stage Manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
   orchestra: []
   replacements: []
 box_office:
@@ -272,11 +433,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -301,7 +459,7 @@ sources:
 
 # Epic Proportions
 
-*Original play · opened 07 September 1999 at the Hayes Theatre, New York*
+*Original play · opened 07 September 1999 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -313,12 +471,13 @@ Set in the 1930s, it tells the story of brothers Benny and Phil, who go to the A
 | Field | Value |
 | --- | --- |
 | Opened | 1999-09-07 |
-| Previewed from | — |
+| Previewed from | 1999-09-07 |
+| Previews | 27 |
 | Closed | 1999-12-19 |
 | Performances | 93 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -330,6 +489,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Benny Bennet | Alan Tudyk |
+| Brady; Conspirator; Egyptian; Extra; First General; Gladiator; Guard; Jack | Richard Ziman |
+| Cochette's Assistant; Egyptian; Extra; Gladiator; Octavium; Queen's Attendant; Slavemaster | Tom Beckett |
+| Cochette; Conspirator; Egyptian Dancing Girl; Extra Extra; The Queen | Ruth Williamson |
+| Conspirator; Egyptian; Executioner; Extra; Gladiator; Guard; Second General; Shel | Ross Lehman |
 | D.W. DeWitt | Richard B Shull |
 | Egyptian Dancing Girl | Beverly Ward |
 | Egyptian Dancing Girl | Ruth Williamson |
@@ -341,12 +504,22 @@ No pre-Broadway engagement recorded.
 | Phil Bennet | Jeremy Davidson |
 | Phil Bennet | Robert Petkoff |
 | Shel | Larry Cahn |
+| Unnamed role | Larry Cahn |
+| Unnamed role | Lewis J Stadlen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Benny Bennet; Phil Bennet | Robert Petkoff | Understudy/Swing |
+| Brady; Cochette's Assistant; Conspirator; D.W. DeWitt; Egyptian; Executioner; Extra; First General; Gladiator; Guard; Jack; Octavium; Queen's Attendant; Second General; Shel; Slavemaster | Larry Cahn | Understudy/Swing |
+| Cochette; Conspirator; Egyptian Dancing Girl; Extra Extra; Louise Goldman; The Queen | Beverly Ward | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -356,6 +529,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | BT McNicholl |
+| Director | Jerry Zaks |
+| Fight Director | Rick Sordelet |
+| Technical Director | Peter Fulbright, Tech Production Services, Inc. |
 | associate director | BT McNicholl |
 | director | Jerry Zaks |
 | fight director | Rick Sordelet |
@@ -365,6 +542,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Laura Oppenheimer |
+| Assistant Lighting Designer | Hilary Manners |
+| Assistant Scenic Designer | David Swazye, Kevin Cwalina |
+| Associate Lighting Designer | Jeff Nellis, Philip S Rosenberg |
+| Associate Scenic Designer | Dawn Robyn Petrilk |
+| Associate Sound Designer | Ken Travis |
+| Costume Design | William Ivey Long |
+| Lighting Design | Paul Gallo |
+| Scenic Design | David Gallo |
+| Sound Design | Aural Fixation |
 | costume designer | William Ivey Long |
 | lighting designer | Paul Gallo |
 | scenic designer | David Gallo |
@@ -374,6 +561,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Berenter Greenhouse &amp; Webster |
+| Associate Producer | William K Ehrenfeld |
+| Casting | Amy Schecter, Stuart Howard |
+| Co-Producer | Philip &amp; Patricia Barry Productions, Robert Dragotta |
+| Company Manager | Ellen Rusconi |
+| Executive Producer | Mark Schwartz |
+| General Manager | Brent Peek Productions |
+| General Press Representative | The Pete Sanders Group |
+| Press Representative | Bill Coyle, Glenna Freedman, Miguel Tuason, Pete Sanders |
+| Producer | Bob Cuillo, Brent Peek, Mark Schwartz, Matthew Farrell, Robert Barandes |
+| Promotions and Marketing | Pro-Marketing |
 | associate producer | William K Ehrenfeld |
 | casting | Amy Schecter |
 | company manager | Ellen Rusconi |
@@ -387,6 +585,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Rick Steiger |
+| Stage Manager | Lisa Iacucci |
 | production stage manager | Rick Steiger |
 | stage manager | Lisa Iacucci |
 
@@ -398,6 +598,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Carol Rosegg |
+| Promotions | Gary Shaffer Promotions |
+| Writer | David Crane, Larry Coen |
 | playwright | David Crane |
 | theatre owner / operator | Donald Tick |
 
@@ -437,14 +640,10 @@ Louise tries to escape with Benny, only to be kidnapped by Phil. Benny and Phil 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

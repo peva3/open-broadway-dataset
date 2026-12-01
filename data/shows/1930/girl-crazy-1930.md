@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-14"
-  closing: null
+  closing: "1931-06-06"
 counts:
   previews: null
   performances: 272
@@ -23,7 +23,7 @@ venues:
     - name: "Alvin Theatre"
       city: "New York"
       start: "1930-10-14"
-      end: null
+      end: "1931-06-06"
       note: null
   pre_broadway:
     flagged: false
@@ -507,6 +507,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Flora James"
+      performer: "Eunice Healey"
+      person_id: "32544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lariat Joe; Ensemble"
+      performer: "Starr West Jones"
+      person_id: "101004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lank Sanders"
+      performer: "Carleton Macy"
+      person_id: "14458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Daley"
+      person_id: "pbp-johndaley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eagle Rock"
+      performer: "Chief Rivers"
+      person_id: "pbp-chiefrivers"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -531,12 +566,32 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Earl Busby"
+      person_id: "26356"
+    - department: "music"
+      role: "Conductor"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
       person_id: "2653"
     - department: "direction"
       role: "choreographer"
+      name: "George Hale"
+      person_id: "38857"
+    - department: "direction"
+      role: "Staging"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "Choreographer"
       name: "George Hale"
       person_id: "38857"
     - department: "design"
@@ -547,13 +602,31 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
       name: "Vinton Freedley"
       person_id: "107518"
+    - role: "Producer"
+      name: "Alex A Aarons"
+      person_id: "2565"
+    - role: "Producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Carleton Macy"
+      person_id: "14458"
+      character: "The Foursome"
 box_office:
   source: null
   first_week: null
@@ -586,7 +659,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -627,12 +699,13 @@ Three subsequent film adaptations adjusted the plot. The most notable, Girl Craz
 | --- | --- |
 | Opened | 1930-10-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-06 |
 | Performances | 272 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Alvin Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -644,6 +717,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Danny Churchill | Allen Kearns |
 | Eagle Rock | Rivers |
+| Eagle Rock | Chief Rivers |
 | Ensemble | Starr West Jones |
 | Ensemble | Thomasine Haye |
 | Ensemble | Betty Morton |
@@ -693,13 +767,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Norman Curtis |
 | Ensemble | Rena Landeau |
 | Ensemble | Ruth Timmons |
+| Flora James | Eunice Healey |
 | Flora James | Eunice Healy |
 | Gieber Goldfarb | Willie Howard |
 | Hotel Proprietor | Jack Classon |
 | Jake Howell | Lew Parker |
 | Kate Fothergill | Ethel Merman |
+| Lank Sanders | Carleton Macy |
 | Lank Sanders | Carlton Macy |
 | Lariat Joe | Starr Jones |
+| Lariat Joe; Ensemble | Starr West Jones |
 | Molly Gray | Ginger Rogers |
 | Patsy West | Peggy O'Connor |
 | Pete | Clyde Veaux |
@@ -710,6 +787,7 @@ No pre-Broadway engagement recorded.
 | The Foursome | Dwight Snyder |
 | The Foursome | Marshall Smith |
 | The Foursome | Ray Johnson |
+| Unnamed role | John Daley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -717,10 +795,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Foursome | Carleton Macy | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | George Gershwin |
+| Musical Director | Earl Busby |
+| Orchestration | Robert Russell Bennett |
 | composer | George Gershwin |
 | conductor | George Gershwin |
 | lyricist | Ira Gershwin |
@@ -731,6 +818,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Hale |
+| Staging | Alexander Leftwich |
 | choreographer | George Hale |
 | director (staging) | Alexander Leftwich |
 
@@ -738,6 +827,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kiviette |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -745,6 +836,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alex A Aarons, Vinton Freedley |
 | producer | Vinton Freedley |
 
 ## Stage Crew
@@ -759,6 +851,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Guy Bolton, John McGowan |
+| Lyrics | Ira Gershwin |
+| Music | George Gershwin |
 | bookwriter | "i" John Mcgowan |
 
 ## Box Office
@@ -779,7 +874,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

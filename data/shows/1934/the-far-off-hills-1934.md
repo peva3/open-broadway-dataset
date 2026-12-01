@@ -108,6 +108,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Abbey Theatre of Dublin"
+      person_id: "pbp-theabbeytheatreofdublin"
   crew: []
   orchestra: []
   replacements: []
@@ -173,6 +176,7 @@ sources:
 | --- | --- |
 | Opened | 1934-11-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-11-14 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -205,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,6 +229,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Abbey Theatre of Dublin |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -235,6 +244,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | Elbert A Wickes |
+| Writer | Lennox Robinson |
 | playwright | Lennox Robinson |
 | presenter | Elbert A Wickes |
 

@@ -13,7 +13,7 @@ dates:
   opening: "1973-11-26"
   closing: "1974-02-16"
 counts:
-  previews: null
+  previews: 7
   performances: 42
   intermissions: 0
 runtime_minutes: null
@@ -163,7 +163,81 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mover / Deliveryman"
+      performer: "Val Mayer"
+      person_id: "106533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie"
+      performer: "Charlotte Moore"
+      person_id: "pbp-charlottemoore"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Etienne"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      covers: null
+      start: null
+      end: null
+    - character: "Coustouillu"
+      performer: "Peter Friedman"
+      person_id: "89159"
+      covers: null
+      start: null
+      end: null
+    - character: "Hubertin"
+      performer: "Merwin Goldsmith"
+      person_id: "78323"
+      covers: null
+      start: null
+      end: null
+    - character: "Lapige; Planteloup"
+      performer: "Nicholas Hormann"
+      person_id: "84577"
+      covers: null
+      start: null
+      end: null
+    - character: "Fedot"
+      performer: "Curt Karibalis"
+      person_id: "20112"
+      covers: null
+      start: null
+      end: null
+    - character: "Germal"
+      performer: "Val Mayer"
+      person_id: "106533"
+      covers: null
+      start: null
+      end: null
+    - character: "Chanal"
+      performer: "Bill Moor"
+      person_id: "11217"
+      covers: null
+      start: null
+      end: null
+    - character: "Cecille; Madeleine; Sophie"
+      performer: "Robin Pearson Rose"
+      person_id: "95165"
+      covers: null
+      start: null
+      end: null
+    - character: "Auguste; Belgence"
+      performer: "Thomas A Stewart"
+      person_id: "104329"
+      covers: null
+      start: null
+      end: null
+    - character: "Francine"
+      performer: "Ellen Tovatt"
+      person_id: "30018"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -171,8 +245,16 @@ people:
       role: "composer (incidental music)"
       name: "Bernardo Segall"
       person_id: "9716"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Bernardo Ségall"
+      person_id: "9717"
     - department: "direction"
       role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Director"
       name: "Stephen Porter"
       person_id: "101373"
     - department: "design"
@@ -191,6 +273,22 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -203,6 +301,15 @@ people:
       name: "Murray Gitlin"
       person_id: "83035"
     - role: "assistant stage manager"
+      name: "Val Mayer"
+      person_id: "106533"
+    - role: "Production Stage Manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+    - role: "Stage Manager"
+      name: "Louis Pulvino"
+      person_id: "69231"
+    - role: "Assistant Stage Manager"
       name: "Val Mayer"
       person_id: "106533"
   orchestra: []
@@ -237,7 +344,7 @@ awards:
     result: "nominated"
     recipient: "Charlotte Moore"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-charlottemoore"
     productions:
       - "Chemin de Fer"
     production_ids:
@@ -266,12 +373,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -300,6 +405,7 @@ sources:
 | --- | --- |
 | Opened | 1973-11-26 |
 | Previewed from | — |
+| Previews | 7 |
 | Closed | 1974-02-16 |
 | Performances | 42 |
 | Intermissions | 0 |
@@ -329,34 +435,57 @@ No pre-Broadway engagement recorded.
 | Lapige | Merwin Goldsmith |
 | Madeleine | Ellen Tovatt |
 | Mover / Deliveryman | Thomas A Stewart |
+| Mover / Deliveryman | Val Mayer |
 | Mover / Deliveryman | Valentine Mayer |
 | Mover / Deliveryman | Nicholas Hormann |
 | Planteloup | John Glover |
 | Police Secretary | Ralph Drischell |
 | Sophie | "US" Charlotte Moore |
+| Sophie | Charlotte Moore |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Auguste; Belgence | Thomas A Stewart | Understudy/Swing |
+| Cecille; Madeleine; Sophie | Robin Pearson Rose | Understudy/Swing |
+| Chanal | Bill Moor | Understudy/Swing |
+| Coustouillu | Peter Friedman | Understudy/Swing |
+| Etienne | Ralph Drischell | Understudy/Swing |
+| Fedot | Curt Karibalis | Understudy/Swing |
+| Francine | Ellen Tovatt | Understudy/Swing |
+| Germal | Val Mayer | Understudy/Swing |
+| Hubertin | Merwin Goldsmith | Understudy/Swing |
+| Lapige; Planteloup | Nicholas Hormann | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Bernardo Ségall |
 | composer (incidental music) | Bernardo Segall |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Porter |
 | director | Stephen Porter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | Ken Billington |
+| Scenic Design | Edward Burbridge |
+| Wig Design | Paul Huntley |
 | costume designer | Nancy Potts |
 | lighting designer | Ken Billington |
 | scenic designer | Edward Burbridge |
@@ -366,6 +495,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant General Manager | John Wessel |
+| Assistant Press Representative | Bill Evans |
+| General Manager | Marilyn S Miller |
+| Press Representative | Mary Bryant, Shirley Herz |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant general manager | John Wessel |
 | assistant press representative | Bill Evans |
@@ -377,6 +511,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Val Mayer |
+| Production Stage Manager | Murray Gitlin |
+| Stage Manager | Louis Pulvino |
 | assistant stage manager | Val Mayer |
 | production stage manager | Murray Gitlin |
 | stage manager | Louis Pulvino |
@@ -389,6 +526,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Paxton Whitehead |
+| Book Adaptor | Suzanne Grossman |
+| Photographer | Van Williams |
+| Writer | Georges Feydeau |
 | assistant to miss potts | Patricia Schwartz |
 | assistant to mr. billington | Judith Binus |
 | assistant to mr. burbridge | John Dapper |
@@ -421,14 +562,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

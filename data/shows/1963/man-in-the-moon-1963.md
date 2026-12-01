@@ -114,6 +114,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Flicker Martin; Mondo"
+      performer: "Bil Baird"
+      person_id: "11019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chandra"
+      performer: "Cora Baird"
+      person_id: "19673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fluffy; Jerry"
+      performer: "Franz Fazakas"
+      person_id: "36247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moonbird, Hi-Behind, Gollywhopper"
+      performer: "Carl Harms"
+      person_id: "14291"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -134,11 +162,24 @@ people:
       role: "director (staging)"
       name: "Gerald Freedman"
       person_id: "39870"
+    - department: "direction"
+      role: "Staging"
+      name: "Gerald Freedman"
+      person_id: "39870"
   producers:
     - role: "producer"
       name: "Joseph Harris"
       person_id: "59656"
-  crew: []
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Joseph Harris"
+      person_id: "59656"
+  crew:
+    - role: "Stage Manager"
+      name: "Carl Harms"
+      person_id: "14291"
   orchestra: []
   replacements: []
 box_office:
@@ -177,7 +218,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -203,6 +243,7 @@ sources:
 | --- | --- |
 | Opened | 1963-04-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-04-21 |
 | Performances | 7 |
 | Intermissions | 1 |
@@ -218,6 +259,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Chandra | Cora Baird |
+| Flicker Martin; Mondo | Bil Baird |
+| Fluffy; Jerry | Franz Fazakas |
+| Moonbird, Hi-Behind, Gollywhopper | Carl Harms |
 | Performer | Bil Baird |
 | Performer | Bil Baird's Marionettes |
 | Performer | Bob Brown |
@@ -237,6 +282,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -249,6 +298,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gerald Freedman |
 | director (staging) | Gerald Freedman |
 
 ## Design
@@ -259,11 +309,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ira Bernstein |
+| Press Representative | Arthur Solomon, Tony Geiss |
+| Producer | Arthur Cantor, Joseph Harris |
 | producer | Joseph Harris |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Carl Harms |
 
 ## Orchestra
 
@@ -273,6 +328,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a story by | Bil Baird |
+| Book | Arthur Burns |
+| Lyrics | Sheldon Harnick |
+| Music | Jerry Bock |
 | bookwriter | Arthur Burns |
 
 ## Box Office
@@ -296,7 +355,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

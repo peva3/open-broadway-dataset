@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-04-19"
   opening: "1971-04-24"
   closing: "1971-04-24"
 counts:
-  previews: null
+  previews: 7
   performances: 1
   intermissions: 1
 runtime_minutes: null
@@ -143,6 +143,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Belinda Belle Snodd"
+      performer: "Neva Small"
+      person_id: "84463"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -155,6 +162,18 @@ people:
       role: "dance music arranger"
       name: "Jack Holmes"
       person_id: "50338"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jack Lee"
+      person_id: "50412"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Arnold Goland"
+      person_id: "6709"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jack Lee"
+      person_id: "50412"
     - department: "direction"
       role: "assistant choreographer"
       name: "Bonnie Ano"
@@ -163,6 +182,18 @@ people:
       role: "director"
       name: "Neal Kenyon"
       person_id: "84015"
+    - department: "direction"
+      role: "Director"
+      name: "Neal Kenyon"
+      person_id: "84015"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Neal Kenyon"
+      person_id: "84015"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Bonnie Ano"
+      person_id: "12387"
     - department: "design"
       role: "lighting designer"
       name: "John Gleason"
@@ -171,6 +202,18 @@ people:
       role: "scenic designer"
       name: "Tom John"
       person_id: "105457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom H John"
+      person_id: "105423"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "associate producer"
       name: "Aaron Ziegelman"
@@ -184,11 +227,26 @@ people:
     - role: "producer"
       name: "Sandy Farber"
       person_id: "98542"
+    - role: "Producer"
+      name: "Sandy Farber"
+      person_id: "98542"
+    - role: "Producer"
+      name: "Stanley Barnett"
+      person_id: "pbp-stanleybarnett"
+    - role: "Associate Producer"
+      name: "Aaron Ziegelman"
+      person_id: "511"
   crew:
     - role: "production stage manager"
       name: "Don Lamb"
       person_id: "24017"
     - role: "stage manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "Production Stage Manager"
+      name: "Don Lamb"
+      person_id: "24017"
+    - role: "Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
   orchestra: []
@@ -226,7 +284,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -253,7 +310,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1971-04-24 |
-| Previewed from | — |
+| Previewed from | 1971-04-19 |
+| Previews | 7 |
 | Closed | 1971-04-24 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -271,6 +329,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bart Hodge | Peter Shawn |
 | Belinda Bell Snodd | Neva Small |
+| Belinda Belle Snodd | Neva Small |
 | Clyde | J J Jepson |
 | Clyde | JJ Jepson |
 | Esther Carmichael | Jennifer Williams |
@@ -292,10 +351,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Arnold Goland |
+| Musical Director | Jack Lee |
+| Vocal Arrangements | Jack Lee |
 | dance music arranger | Jack Holmes |
 | orchestrator | Arnold Goland |
 
@@ -303,6 +369,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Bonnie Ano |
+| Choreographer | Neal Kenyon |
+| Director | Neal Kenyon |
 | assistant choreographer | Bonnie Ano |
 | director | Neal Kenyon |
 
@@ -310,6 +379,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | John Gleason |
+| Scenic Design | Tom H John |
 | lighting designer | John Gleason |
 | scenic designer | Tom John |
 
@@ -317,6 +389,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Aaron Ziegelman |
+| Company Manager | Barry Hoffman |
+| General Manager | Elias Goldin |
+| Press Representative | Martin Shwartz, Patricia Krawitz, Seymour Krawitz |
+| Producer | Sandy Farber, Stanley Barnett |
 | associate producer | Aaron Ziegelman |
 | company manager | Barry Hoffman |
 | general manager | Elias Goldin |
@@ -328,6 +405,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Don Lamb |
+| Stage Manager | James Bernardi |
 | production stage manager | Don Lamb |
 | stage manager | James Bernardi |
 
@@ -339,6 +418,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Heywood Gould, Larry Frank, Skip Redwine |
+| Conducted | Jack Holmes |
+| Dance Arrangements | Jack Holmes |
+| Lyrics | Larry Frank, Skip Redwine |
+| Music | Larry Frank, Skip Redwine |
+| Produced in association with | Nathan Friedman |
+| Production Coordinator | Don Eckstein |
 | bookwriter | Skip Redwine |
 | production coordinator | Don Eckstein |
 | source material (based on novel) | Burt L Standish |
@@ -361,7 +447,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

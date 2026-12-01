@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Chinese Cultural Theatre"
       person_id: "17623"
+    - role: "Producer"
+      name: "Chinese Cultural Theatre"
+      person_id: "17623"
   crew: []
   orchestra: []
   replacements: []
@@ -105,6 +108,7 @@ sources:
 | --- | --- |
 | Opened | 1947-03-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-03-02 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -124,6 +128,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,6 +148,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Chinese Cultural Theatre |
 | producer | Chinese Cultural Theatre |
 
 ## Stage Crew

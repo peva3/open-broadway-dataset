@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-01-10"
   opening: "1986-01-30"
   closing: "1986-03-09"
 counts:
-  previews: null
+  previews: 23
   performances: 45
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1986-01-30"
       end: "1986-03-09"
@@ -65,12 +65,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Davies"
+      performer: "Stephen Daley"
+      person_id: "101238"
+      covers: null
+      start: null
+      end: null
+    - character: "Aston; Mick"
+      performer: "Tom Zanarini"
+      person_id: "105685"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "circle in the square director of development"
+      name: "Dorothy C Haase"
+      person_id: "24915"
+    - department: "direction"
+      role: "Director"
+      name: "John Malkovich"
+      person_id: "58053"
+    - department: "direction"
+      role: "Circle in the Square Director of Development"
       name: "Dorothy C Haase"
       person_id: "24915"
     - department: "design"
@@ -81,6 +101,18 @@ people:
       role: "scenic designer"
       name: "Kevin Rigdon"
       person_id: "63705"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Malkovich"
+      person_id: "58053"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Rigdon"
+      person_id: "63705"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -88,6 +120,12 @@ people:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+    - role: "Original Producer"
+      name: "Steppenwolf Theatre Company"
+      person_id: "101445"
   crew:
     - role: "stage manager"
       name: "Carol Klein"
@@ -98,6 +136,15 @@ people:
     - role: "production stage manager"
       name: "Teri McClure"
       person_id: "103476"
+    - role: "Production Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Production Stage Manager"
+      name: "Teri McClure"
+      person_id: "103476"
+    - role: "Stage Manager"
+      name: "Carol Klein"
+      person_id: "14755"
   orchestra: []
   replacements: []
 box_office:
@@ -133,11 +180,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -162,7 +206,7 @@ sources:
 
 # The Caretaker
 
-*Revival play · opened 30 January 1986 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 30 January 1986 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -173,12 +217,13 @@ The Caretaker is a drama in three acts by Harold Pinter. Although it was the six
 | Field | Value |
 | --- | --- |
 | Opened | 1986-01-30 |
-| Previewed from | — |
+| Previewed from | 1986-01-10 |
+| Previews | 23 |
 | Closed | 1986-03-09 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -199,7 +244,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aston; Mick | Tom Zanarini | Understudy/Swing |
+| Davies | Stephen Daley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -209,12 +261,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Director of Development | Dorothy C Haase |
+| Director | John Malkovich |
 | circle in the square director of development | Dorothy C Haase |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Malkovich |
+| Lighting Design | Kevin Rigdon |
+| Scenic Design | Kevin Rigdon |
 | costume designer | John Malkovich |
 | scenic designer | Kevin Rigdon |
 
@@ -222,6 +279,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Hughes / Moss Casting |
+| Circle in the Square Press Representative | William Schelble |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
+| Company Manager | Susan Elrod |
+| Original Producer | Steppenwolf Theatre Company |
+| Producer | Circle in the Square |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | William Schelble |
 | circle in the square senior press agent | Merle Debuskey |
@@ -233,6 +296,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Michael Ritchie |
+| Production Stage Manager | Teri McClure |
+| Stage Manager | Carol Klein |
 | production manager | Michael F Ritchie |
 | production stage manager | Teri McClure |
 | stage manager | Carol Klein |
@@ -245,6 +311,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harold Pinter |
 | playwright | Harold Pinter |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -301,14 +368,10 @@ It appears to Davies that "the damn light's gone now", but, it becomes clear tha
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

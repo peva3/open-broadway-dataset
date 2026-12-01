@@ -73,8 +73,16 @@ people:
       role: "director (staging)"
       name: "Elliott Nugent"
       person_id: "30081"
+    - department: "direction"
+      role: "Staging"
+      name: "Elliott Nugent"
+      person_id: "30081"
     - department: "design"
       role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -84,6 +92,12 @@ people:
     - role: "producer (in association with)"
       name: "Henry Sherek Ltd"
       person_id: "46377"
+    - role: "Producer"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "Producer"
+      name: "Barbara Payne"
+      person_id: "8349"
   crew: []
   orchestra: []
   replacements: []
@@ -149,6 +163,7 @@ sources:
 | --- | --- |
 | Opened | 1947-04-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-04-19 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -176,6 +191,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -184,18 +203,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elliott Nugent |
 | director (staging) | Elliott Nugent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Barbara Payne, Stanley Gilkey |
 | producer | Barbara Payne |
 | producer (in association with) | Henry Sherek Ltd |
 
@@ -211,6 +233,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Henry Sherek |
+| Writer | James Parish |
 | playwright | James Parish |
 
 ## Box Office

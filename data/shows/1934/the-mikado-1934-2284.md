@@ -109,15 +109,34 @@ people:
       role: "musical director"
       name: "Isadore Godfrey"
       person_id: "49010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Isidore Godfrey"
+      person_id: "pbp-isidoregodfrey"
     - department: "direction"
       role: "director"
+      name: "James McRobbie Gordon"
+      person_id: "51911"
+    - department: "direction"
+      role: "Director"
       name: "James McRobbie Gordon"
       person_id: "51911"
     - department: "design"
       role: "scenic designer"
       name: "Charles Ricketts"
       person_id: "16900"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Ricketts"
+      person_id: "16900"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles Ricketts"
+      person_id: "16900"
+  producers:
+    - role: "Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -191,6 +210,7 @@ The Mikado is the most internationally successful Savoy opera and has been espec
 | --- | --- |
 | Opened | 1934-09-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-12-07 |
 | Performances | 20 |
 | Intermissions | 1 |
@@ -223,27 +243,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | James McRobbie Gordon |
 | director | James McRobbie Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Charles Ricketts |
+| Scenic Designer | Charles Ricketts |
 | scenic designer | Charles Ricketts |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | D'Oyly Carte Opera Company |
 
 ## Stage Crew
 
@@ -257,6 +287,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | bookwriter | William S Gilbert |
 | librettist | W S Gilbert |
 

@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Marks"
+      performer: "Ruth McDevitt"
+      person_id: "97314"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,11 +150,22 @@ people:
       role: "director (staging)"
       name: "Nat Burns"
       person_id: "83706"
+    - department: "direction"
+      role: "Staging"
+      name: "Nat Burns"
+      person_id: "83706"
     - department: "design"
       role: "scenic designer"
       name: "Buell Scenic Studio"
       person_id: "13452"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Buell Scenic Studio"
+      person_id: "13452"
+  producers:
+    - role: "Producer"
+      name: "Nat Burns"
+      person_id: "83706"
   crew: []
   orchestra: []
   replacements: []
@@ -214,6 +232,7 @@ sources:
 | --- | --- |
 | Opened | 1937-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -241,6 +260,7 @@ No pre-Broadway engagement recorded.
 | Mac Bodeen | Nat Burns |
 | Madame Karnoff | Esther Leeming |
 | Mary | Toni Merritt |
+| Mrs. Marks | Ruth McDevitt |
 | Mrs. Marks | Ruth Thane McDevitt |
 | Ossie | Frederick A Bell |
 | Tillie | Frances Clay |
@@ -251,6 +271,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -259,17 +283,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Nat Burns |
 | director (staging) | Nat Burns |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Buell Scenic Studio |
 | scenic designer | Buell Scenic Studio |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Nat Burns |
 
 ## Stage Crew
 
@@ -283,6 +311,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Kurt Unkelbach |
 | playwright | Kurt Unkelbach |
 
 ## Box Office

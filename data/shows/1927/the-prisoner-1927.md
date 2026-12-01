@@ -101,8 +101,15 @@ people:
       role: "director (staging)"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Staging"
+      name: "James Light"
+      person_id: "51810"
   producers:
     - role: "producer"
+      name: "The Provincetown Players"
+      person_id: "103883"
+    - role: "Producer"
       name: "The Provincetown Players"
       person_id: "103883"
   crew: []
@@ -171,6 +178,7 @@ sources:
 | --- | --- |
 | Opened | 1927-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 37 |
 | Intermissions | 0 |
@@ -202,6 +210,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +222,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | James Light |
 | director (staging) | James Light |
 
 ## Design
@@ -220,6 +233,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Provincetown Players |
 | producer | The Provincetown Players |
 
 ## Stage Crew
@@ -234,6 +248,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Alexander Berkman |
+| Writer | Emil Bernhard |
 | playwright | Emil Bernhard |
 
 ## Box Office

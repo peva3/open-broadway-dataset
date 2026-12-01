@@ -142,12 +142,50 @@ people:
       start: null
       end: null
       note: null
+    - character: "Luther Martin; Samuel Lovejoy"
+      performer: "John C Carlyle"
+      person_id: "57015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara Peabody"
+      performer: "Lillian Kemble Cooper"
+      person_id: "67430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy; Mr. Potter"
+      performer: "Jack Root"
+      person_id: "50613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ephraim Swiggles; Swami Vyasa Sidhenta"
+      performer: "Maxwell Sholes"
+      person_id: "77538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olivia Herford; Pearl du Barrie"
+      performer: "Wilma Thompson"
+      person_id: "111856"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "W Herbert Adams"
+      person_id: "108476"
+    - role: "Producer"
       name: "W Herbert Adams"
       person_id: "108476"
   crew: []
@@ -216,6 +254,7 @@ sources:
 | --- | --- |
 | Opened | 1927-12-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -234,17 +273,22 @@ No pre-Broadway engagement recorded.
 | Ah Sing | Hoi Poi Kee |
 | Ben Pederson | Jack Leslie |
 | Billy | Jack Root |
+| Billy; Mr. Potter | Jack Root |
+| Ephraim Swiggles; Swami Vyasa Sidhenta | Maxwell Sholes |
 | Ernestine Fox | Suzanne Bennett |
 | Ina Baliefska | Helen Blair |
 | Kasha | Olga Petrova |
+| Luther Martin; Samuel Lovejoy | John C Carlyle |
 | Lyons Johns | Carlton Brickert |
 | Morgan Western | Bradley Page |
 | Mrs. Wills | Mabel Wright |
 | Myra Winslow | Gladys Feldman |
+| Olivia Herford; Pearl du Barrie | Wilma Thompson |
 | Pearl du Barrie | Wilma Thompson |
 | Philip Herford | Chester Erskine |
 | Samuel Lovejoy | John C Carlyle |
 | Sara Peabody | Lillian Kemble |
+| Sara Peabody | Lillian Kemble Cooper |
 | Susan Western | Josephine Morse |
 | Swami Vyasa Sidhenta | Maxwell Sholes |
 
@@ -253,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -270,6 +318,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | W Herbert Adams |
 | producer | W Herbert Adams |
 
 ## Stage Crew
@@ -284,6 +333,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Olga Petrova |
 | playwright | Olga Petrova |
 
 ## Box Office

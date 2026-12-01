@@ -114,13 +114,34 @@ people:
       role: "choreographer"
       name: "Lorenzo Fuller"
       person_id: "68563"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Klein"
+      person_id: "7114"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lorenzo Fuller"
+      person_id: "68563"
     - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+  producers:
+    - role: "Producer"
+      name: "Arthur Klein"
+      person_id: "7114"
+    - role: "Producer"
+      name: "Eastman Boomer"
+      person_id: "pbp-eastmanboomer"
   crew:
     - role: "stage manager"
+      name: "Milton Stern"
+      person_id: "80149"
+    - role: "Stage Manager"
       name: "Milton Stern"
       person_id: "80149"
   orchestra: []
@@ -186,6 +207,7 @@ sources:
 | --- | --- |
 | Opened | 1953-09-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-09-19 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -217,6 +239,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -228,6 +254,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Lorenzo Fuller |
+| Staging | Arthur Klein |
 | choreographer | Lorenzo Fuller |
 | director (staging) | Arthur Klein |
 
@@ -235,16 +263,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Klein, Eastman Boomer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Milton Stern |
 | stage manager | Milton Stern |
 
 ## Orchestra
@@ -255,6 +287,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Drummer | Alphonse Cimber, Ti-Marcel |
+| Lyrics | Anna Russell |
+| Music | Anna Russell |
+| Music Arrangements | Arthur Harris |
+| Pianist | Arthur Harris, Jane Ashlock |
 | drummer | Alphonse Cimber |
 
 ## Box Office

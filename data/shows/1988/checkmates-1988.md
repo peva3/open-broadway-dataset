@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-07-20"
   opening: "1988-08-04"
   closing: "1988-12-31"
 counts:
-  previews: null
+  previews: 16
   performances: 172
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Frank Cooper"
+      performer: "Gilbert Lewis"
+      person_id: "40488"
+      covers: null
+      start: null
+      end: null
+    - character: "Mattie Cooper"
+      performer: "Yvette Hawkins"
+      person_id: "112376"
+      covers: null
+      start: null
+      end: null
+    - character: "Sylvester Williams"
+      performer: "Darnell Williams"
+      person_id: "21306"
+      covers: null
+      start: null
+      end: null
+    - character: "Laura McClellan-Williams"
+      performer: "Elizabeth Van Dyke"
+      person_id: "29788"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +118,10 @@ people:
       role: "director"
       name: "Woodie King Jr."
       person_id: "112103"
+    - department: "direction"
+      role: "Director"
+      name: "Woodie King"
+      person_id: "112102"
     - department: "design"
       role: "scenic designer"
       name: "Edward Burbridge"
@@ -106,6 +134,22 @@ people:
       role: "lighting designer"
       name: "Ronald Wallace"
       person_id: "95820"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Donald F Jensen"
+      person_id: "24236"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -113,6 +157,21 @@ people:
     - role: "producer"
       name: "Philip Rose"
       person_id: "89832"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
+      name: "Michael Harris"
+      person_id: "pbp-michaelharris"
+    - role: "Producer"
+      name: "Hayward Collins"
+      person_id: "pbp-haywardcollins"
   crew:
     - role: "stage manager"
       name: "Ed DeShae"
@@ -120,6 +179,12 @@ people:
     - role: "production manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "Production Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
+    - role: "Stage Manager"
+      name: "Ed DeShae"
+      person_id: "26547"
   orchestra: []
   replacements: []
 box_office:
@@ -271,11 +336,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -303,7 +365,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1988-08-04 |
-| Previewed from | — |
+| Previewed from | 1988-07-20 |
+| Previews | 16 |
 | Closed | 1988-12-31 |
 | Performances | 172 |
 | Intermissions | 0 |
@@ -332,7 +395,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frank Cooper | Gilbert Lewis | Understudy/Swing |
+| Laura McClellan-Williams | Elizabeth Van Dyke | Understudy/Swing |
+| Mattie Cooper | Yvette Hawkins | Understudy/Swing |
+| Sylvester Williams | Darnell Williams | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -342,12 +414,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Woodie King |
 | director | Woodie King Jr. |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Donald F Jensen |
+| Costume Design | Judy Dearing |
+| Lighting Design | Ronald Wallace |
+| Scenic Design | Edward Burbridge |
 | costume designer | Judy Dearing |
 | lighting designer | Ronald Wallace |
 | scenic designer | Edward Burbridge |
@@ -356,6 +433,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting Consultant | Lynda Watson |
+| Company Manager | Lauren Somlyo |
+| General Manager | Roy A Somlyo |
+| General Press Representative | The Joshua Ellis Office |
+| Press Representative | Adrian Bryan Brown, Chris Boneau, Jackie Green, Susanne Tighe, Tim Ray |
+| Producer | Hayward Collins, James L Nederlander, James M Nederlander, Michael Harris, Philip Rose |
 | advertising | The Golden Group |
 | casting consultant | Lynda Watson |
 | company manager | Lauren Somlyo |
@@ -368,6 +452,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Robert Bennett |
+| Stage Manager | Ed DeShae |
 | production manager | "i" Robert Bennett |
 | stage manager | Ed DeShae |
 
@@ -379,6 +465,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope and Associates |
+| Playwright | Ron Milner |
+| Produced by Special Arrangement with | The New Federal Theatre of New York |
+| Sound Consultant | Otts Munderloh |
+| Technical Supervisor | Arthur P Siccardi |
 | playwright | Ron Milner |
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | sound consultant | Otts Munderloh |
@@ -416,15 +507,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

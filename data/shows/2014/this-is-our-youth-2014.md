@@ -13,13 +13,13 @@ dates:
   opening: "2014-09-11"
   closing: "2015-01-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 133
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2014-09-11"
       end: "2015-01-04"
@@ -51,7 +51,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Warren Straub"
+      performer: "Michael Cera"
+      person_id: "78529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dennis Ziegler"
+      performer: "Kieran Culkin"
+      person_id: "63759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessica Goldman"
+      performer: "Tavi Gevinson"
+      person_id: "103129"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dennis Ziegler; Warren Straub"
+      performer: "Nick Lehane"
+      person_id: "pbp-nicklehane"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessica Goldman"
+      performer: "Elise Kibler"
+      person_id: "29430"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -59,6 +92,18 @@ people:
       role: "director"
       name: "Anna D Shapiro"
       person_id: "5528"
+    - department: "direction"
+      role: "Director"
+      name: "Anna D Shapiro"
+      person_id: "5528"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jonathan Berry"
+      person_id: "pbp-jonathanberry"
+    - department: "direction"
+      role: "Fight Choreographer"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "costume design"
       name: "Ann Roth"
@@ -75,6 +120,50 @@ people:
       role: "scenic design"
       name: "Todd Rosenthal"
       person_id: "105249"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Courtney O’Neill"
+      person_id: "pbp-courtneyoneill"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Cubbage"
+      person_id: "98709"
   producers:
     - role: "producer"
       name: "Norman Tulchin"
@@ -82,7 +171,76 @@ people:
     - role: "executive producer"
       name: "Sue Wagner"
       person_id: "101953"
-  crew: []
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "William Berlind"
+      person_id: "pbp-williamberlind"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Heni Koenigsberg"
+      person_id: "pbp-henikoenigsberg"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Joan Raffe &amp; Jhett Tolentino"
+      person_id: "pbp-joanraffeampjhetttolentino"
+    - role: "Producer"
+      name: "Catherine Adler"
+      person_id: "pbp-catherineadler"
+    - role: "Producer"
+      name: "Frederick R. Adler"
+      person_id: "pbp-frederickradler"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Cambra Overend"
+      person_id: "14031"
+    - role: "Stage Manager"
+      name: "Kathryn L McKee"
+      person_id: "62646"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -236,11 +394,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -266,7 +421,7 @@ sources:
 
 # This is Our Youth
 
-*Revival play · opened 11 September 2014 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 11 September 2014 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -278,11 +433,12 @@ This Is Our Youth is a play by American dramatist and screenwriter Kenneth Loner
 | --- | --- |
 | Opened | 2014-09-11 |
 | Previewed from | 2014-08-18 |
+| Previews | 26 |
 | Closed | 2015-01-04 |
-| Performances | unknown |
+| Performances | 133 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -293,15 +449,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dennis Ziegler | Kieran Culkin |
+| Jessica Goldman | Tavi Gevinson |
 | Performer | Tavi Gevinson |
 | Performer | Kieran Culkin |
 | Performer | Michael Cera |
+| Warren Straub | Michael Cera |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dennis Ziegler; Warren Straub | Nick Lehane | Understudy/Swing |
+| Jessica Goldman | Elise Kibler | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -311,12 +477,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jonathan Berry |
+| Director | Anna D Shapiro |
+| Fight Choreographer | Thomas Schall |
 | director | Anna D Shapiro |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sarah Cubbage |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Benjamin Travis |
+| Associate Scenic Designer | Courtney O’Neill |
+| Associate Sound Designer | Christopher Cronin, Josh Liebert |
+| Costume Design | Ann Roth |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | Todd Rosenthal |
+| Sound Design | Michael Bodeen, Rob Milburn |
 | costume design | Ann Roth |
 | lighting design | Brian McDevitt |
 | scenic design | Todd Rosenthal |
@@ -326,12 +504,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Mike McLinden |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Kit Ingui |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| Press Representative | Amanda Kaus, Emily McGill, Philip Rinaldi, Philip+Rinaldi+Publicity |
+| Producer | Catherine Adler, Daryl Roth, Eli Bush, Frederick R. Adler, Heni Koenigsberg, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, The Shubert Organization, TulchinBartner Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Norman Tulchin |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Cambra Overend |
+| Stage Manager | Kathryn L McKee |
 
 ## Orchestra
 
@@ -342,7 +530,15 @@ No stage crew credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| General Management | Joey Parnes |
+| Original Music | Rostam Batmanglij |
+| Original Production | Steppenwolf Theatre Company |
+| Playwright | Kenneth Lonergan |
+| Portrait and Production Photographer | Brigitte Lacombe |
+| Production Management | Aurora Productions |
+| Vocal Coach | Cecilie O'Reilly |
 
 ## Box Office
 
@@ -383,12 +579,8 @@ The play explores timeless issues of adolescence and maturity, as well as the Re
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

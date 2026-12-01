@@ -13,8 +13,8 @@ dates:
   opening: "2015-10-14"
   closing: "2016-01-10"
 counts:
-  previews: null
-  performances: 0
+  previews: 23
+  performances: 92
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -44,7 +44,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Weller Martin"
+      performer: "Charles Turner"
+      person_id: "17067"
+      covers: null
+      start: null
+      end: null
+    - character: "Fonsia Dorsey"
+      performer: "Petronia Paley"
+      person_id: "89508"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -52,6 +64,22 @@ people:
       role: "director"
       name: "Leonard Foglia"
       person_id: "66372"
+    - department: "direction"
+      role: "Director"
+      name: "Leonard Foglia"
+      person_id: "66372"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jade King Carroll"
+      person_id: "pbp-jadekingcarroll"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Fern Champion"
+      person_id: "pbp-fernchampion"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Champion Casting"
+      person_id: "pbp-championcasting"
     - department: "design"
       role: "sound designer"
       name: "David Van+Tieghem"
@@ -64,6 +92,46 @@ people:
       role: "costume and scenic designer"
       name: "Riccardo Hernandez"
       person_id: "92430"
+    - department: "design"
+      role: "Scenic & Costume Design"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Kristen Robinson"
+      person_id: "pbp-kristenrobinson"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Dede Ayite"
+      person_id: "22756"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Maruti Evans"
+      person_id: "pbp-marutievans"
   producers:
     - role: "producer (in association with)"
       name: "Ron Simons"
@@ -71,7 +139,55 @@ people:
     - role: "producer"
       name: "Sanford Robertson"
       person_id: "98578"
-  crew: []
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Philip Geier"
+      person_id: "pbp-philipgeier"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Marianne Mills"
+      person_id: "pbp-mariannemills"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Producer"
+      name: "Sanford Robertson"
+      person_id: "98578"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+  crew:
+    - role: "Props & Set Dressing"
+      name: "Faye Armon-Troncoso"
+      person_id: "pbp-fayearmontroncoso"
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Stage Manager"
+      name: "Morgan R Holbrook"
+      person_id: "81807"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -190,11 +306,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -230,8 +343,9 @@ The Gin Game is a two-person, two-act play by Donald L. Coburn that premiered at
 | --- | --- |
 | Opened | 2015-10-14 |
 | Previewed from | 2015-09-23 |
+| Previews | 23 |
 | Closed | 2016-01-10 |
-| Performances | unknown |
+| Performances | 92 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -252,7 +366,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Fonsia Dorsey | Petronia Paley | Understudy/Swing |
+| Weller Martin | Charles Turner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -262,12 +383,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jade King Carroll |
+| Casting Director | Champion Casting, Fern Champion |
+| Director | Leonard Foglia |
 | director | Leonard Foglia |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Maruti Evans |
+| Associate Costume Designer | Dede Ayite |
+| Associate Lighting Designer | Kristina Kloss |
+| Associate Set Designer | Kristen Robinson |
+| Associate Sound Designer | David Sanderson |
+| Hair Design | Paul Huntley |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Scenic & Costume Design | Riccardo Hernandez |
+| Sound Design | David Van+Tieghem |
 | costume and scenic designer | Riccardo Hernandez |
 | lighting designer | Jules Fisher |
 | sound designer | David Van+Tieghem |
@@ -276,13 +409,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | Serino Coyne |
+| Company Manager | Jeff Klein |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jim Byk, Kelly Guiod |
+| Producer | Bob Boyett, Eric Falkenstein, Ira Pittelman, Jamie deRoy, Jon Bierman, Marianne Mills, Ostar Productions, Philip Geier, Roy Furman, Ruth Hendel, Sanford Robertson, The Shubert Organization, Wendy Federman |
 | general manager | Bespoke Theatricals |
 | producer | Sanford Robertson |
 | producer (in association with) | Ron Simons |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Jill Cordle |
+| Props & Set Dressing | Faye Armon-Troncoso |
+| Stage Manager | Morgan R Holbrook |
 
 ## Orchestra
 
@@ -295,6 +438,12 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Consultant | Rick Sordelet |
+| Playwright | DL Coburn |
+| Produced in association with | Barbara Freitag, Carl Moellenberg, Loraine Alterman Boyle, Ron Simons |
+| Special Effects | Ben Hagen, Jeremy Chernick |
+| Technical Supervision | Hudson Theatrical Associates |
+| Vocal Consultant | Kate Wilson |
 | playwright | DL Coburn |
 
 ## Box Office
@@ -329,13 +478,9 @@ While playing their games of gin, they engage in lengthy conversations about the
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

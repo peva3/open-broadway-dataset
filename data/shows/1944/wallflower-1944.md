@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1944-01-26"
       end: "1944-07-08"
@@ -135,12 +135,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Andrew Linnet"
+      performer: "Walter Greaza"
+      person_id: "109081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chet"
+      performer: "John Michael King"
+      person_id: "58158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wardwell James"
+      performer: "Frederick G Lewis"
+      person_id: "36922"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "direction"
+      role: "Director"
       name: "Reginald Denham"
       person_id: "92035"
     - department: "design"
@@ -151,8 +176,19 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bianca Stroock"
+      person_id: "10996"
   producers:
     - role: "producer"
+      name: "Meyer Davis"
+      person_id: "78364"
+    - role: "Producer"
       name: "Meyer Davis"
       person_id: "78364"
   crew: []
@@ -212,7 +248,7 @@ sources:
 
 # Wallflower
 
-*Original play · opened 26 January 1944 at the Cort Theatre (Broadway), New York*
+*Original play · opened 26 January 1944 at the Cort Theatre, New York*
 
 ## Run
 
@@ -220,11 +256,12 @@ sources:
 | --- | --- |
 | Opened | 1944-01-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-07-08 |
 | Performances | 192 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -235,10 +272,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Andrew Linnet | Walter Greaza |
 | Andrew Linnet | Walter N Greaza |
 | Bobbie | Charles Laffin |
 | Brigitte | Vilma Kurer |
 | Bruce | James McMahon |
+| Chet | John Michael King |
 | Chet | Michael King |
 | Dixie James | Leona Powers |
 | Jackie Linnet | Mary Rolfe |
@@ -249,6 +288,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Hennicut | Ann Dere |
 | Ruth Hennicutt | Mary Orr |
 | Wardwell James | Fred Lewis |
+| Wardwell James | Frederick G Lewis |
 | Warren James | Joel Marson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -256,6 +296,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -265,12 +309,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | director | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bianca Stroock |
+| Scenic Design | Samuel Leve |
 | costume designer | Bianca Stroock |
 | scenic designer | Samuel Leve |
 
@@ -278,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Meyer Davis |
 | producer | Meyer Davis |
 
 ## Stage Crew
@@ -292,6 +340,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mary Orr, Reginald Denham |
 | playwright | Mary Orr |
 
 ## Box Office

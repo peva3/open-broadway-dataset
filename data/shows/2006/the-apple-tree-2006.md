@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-11-29"
   opening: "2006-12-14"
   closing: "2007-03-11"
 counts:
-  previews: null
+  previews: 18
   performances: 99
   intermissions: 1
 runtime_minutes: null
@@ -129,7 +129,121 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Eve; Princess Barbára; Ella and Passionella"
+      performer: "Kristin Chenoweth"
+      person_id: "64152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adam; Captain Sanjar; Flip, the Prince, Charming"
+      performer: "Brian d'Arcy James"
+      person_id: "12974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snake; Balladeer; Narrator"
+      performer: "Marc Kudisch"
+      person_id: "72019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Arik; Mr. Fallible; Producer"
+      performer: "Walter Charles"
+      person_id: "108975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Arik's Court; Ensemble"
+      performer: "Meggie Cansler"
+      person_id: "77980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Arik's Court; Reporter; Ensemble"
+      performer: "Julie Connors"
+      person_id: "61156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner's Bride; King Arik's Court; Ensemble"
+      performer: "Sarah Jane Everman"
+      person_id: "98742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Arik's Court; Newsboy; Ensemble"
+      performer: "Justin Keyes"
+      person_id: "61575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadjira; King Arik's Court; Ensemble"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner; Guard; King Arik's Court; Stage Hand; Ensemble"
+      performer: "Mike McGowan"
+      person_id: "79615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiger; King Arik's Court; Ensemble"
+      performer: "Sean Palmer"
+      person_id: "99164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; King Arik's Court; Director; Ensemble"
+      performer: "Dennis Stowe"
+      person_id: "23085"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Jen Taylor"
+      person_id: "54399"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Eric Santagata"
+      person_id: "31242"
+      covers: null
+      start: null
+      end: null
+    - character: "Ella and Passionella; Eve; Princess Barbára"
+      performer: "Sarah Jane Everman"
+      person_id: "98742"
+      covers: null
+      start: null
+      end: null
+    - character: "Adam; Captain Sanjar; Flip, the Prince, Charming; King Arik"
+      performer: "Mike McGowan"
+      person_id: "79615"
+      covers: null
+      start: null
+      end: null
+    - character: "Balladeer; Narrator; Snake"
+      performer: "Sean Palmer"
+      person_id: "99164"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -149,6 +263,26 @@ people:
       role: "lyricist"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rob Fisher"
+      person_id: "93597"
+    - department: "music"
+      role: "Conductor"
+      name: "Rob Fisher"
+      person_id: "93597"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Sam Davis"
+      person_id: "98068"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Rob Fisher"
+      person_id: "93597"
     - department: "direction"
       role: "choreographer"
       name: "Andy Blankenbuehler"
@@ -177,6 +311,62 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Gary Griffin"
+      person_id: "37706"
+    - department: "direction"
+      role: "Original Production Director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Andy Blankenbuehler"
+      person_id: "4859"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Todd Lundquist"
+      person_id: "105243"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Joanne Manning"
+      person_id: "56135"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "assistant lighting designer"
       name: "Catherine Tate"
@@ -225,10 +415,57 @@ people:
       role: "assistant scenic designer"
       name: "Yoshinori Tanokura"
       person_id: "112317"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Withrow"
+      person_id: "22429"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Catherine Tate"
+      person_id: "15468"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Phillip Peglow"
+      person_id: "89928"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "assistant stage manager"
       name: "Jon Krause"
@@ -236,6 +473,12 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Assistant Stage Manager"
+      name: "Jon Krause"
+      person_id: "59039"
   orchestra:
     - instrument: "trumpet"
       performer: "Charles Porter"
@@ -277,7 +520,79 @@ people:
       performer: "Susan Jolles"
       person_id: "102115"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Sam Davis"
+      person_id: "98068"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Cello"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Roger Wendt"
+      person_id: "95471"
+      chair: null
+    - instrument: "Harp"
+      performer: "Susan Jolles"
+      person_id: "102115"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Clint Sharman"
+      person_id: "19147"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Charles Porter"
+      person_id: "16845"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Blinn"
+      person_id: "21553"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Violin"
+      performer: "Marilyn Reynolds"
+      person_id: "73871"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Sean Franz"
+      person_id: "pbp-seanfranz"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "James Ercole"
+      person_id: "pbp-jamesercole"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Julie Connors"
+      person_id: "61156"
+      character: "Ensemble; King Arik's Court"
+    - role: "Replacement Performer"
+      name: "Laura Schutter"
+      person_id: "65005"
+      character: "Ensemble; King Arik's Court; Nadjira; Swing"
+    - role: "Replacement Performer"
+      name: "Jen Taylor"
+      person_id: "54399"
+      character: "King Arik's Court; Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-12-03"
@@ -396,11 +711,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -438,7 +750,8 @@ The Apple Tree is a series of three musical playlets with music by Jerry Bock, l
 | Field | Value |
 | --- | --- |
 | Opened | 2006-12-14 |
-| Previewed from | — |
+| Previewed from | 2006-11-29 |
+| Previews | 18 |
 | Closed | 2007-03-11 |
 | Performances | 99 |
 | Intermissions | 1 |
@@ -454,31 +767,62 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Adam; Captain Sanjar; Flip, the Prince, Charming | Brian d'Arcy James |
 | Director | Dennis Stowe |
 | Ensemble | Jennifer Taylor Farrell |
 | Ensemble | Meggie Cansler |
 | Ensemble | Sarah Jane Everman |
 | Ensemble | Sean Palmer |
+| Eve; Princess Barbára; Ella and Passionella | Kristin Chenoweth |
 | Flip, the Prince, Charming | Brian d'Arcy James |
+| Guard; King Arik's Court; Director; Ensemble | Dennis Stowe |
 | King Arik | Walter Charles |
 | King Arik's Court | Julie Connors |
+| King Arik's Court; Ensemble | Meggie Cansler |
+| King Arik's Court; Newsboy; Ensemble | Justin Keyes |
+| King Arik's Court; Reporter; Ensemble | Julie Connors |
+| King Arik; Mr. Fallible; Producer | Walter Charles |
 | Nadjira | Lorin Latarro |
+| Nadjira; King Arik's Court; Ensemble | Lorin Latarro |
 | Newsboy | Justin Keyes |
 | Performer | Eric Santagata |
 | Princess Barbára | Kristin Chenoweth |
 | Prisoner | Mike McGowan |
+| Prisoner's Bride; King Arik's Court; Ensemble | Sarah Jane Everman |
+| Prisoner; Guard; King Arik's Court; Stage Hand; Ensemble | Mike McGowan |
 | Snake | Marc Kudisch |
+| Snake; Balladeer; Narrator | Marc Kudisch |
+| Tiger; King Arik's Court; Ensemble | Sean Palmer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adam; Captain Sanjar; Flip, the Prince, Charming; King Arik | Mike McGowan | Understudy/Swing |
+| Balladeer; Narrator; Snake | Sean Palmer | Understudy/Swing |
+| Ella and Passionella; Eve; Princess Barbára | Sarah Jane Everman | Understudy/Swing |
+| Swing | Eric Santagata | Understudy/Swing |
+| Swing | Jen Taylor | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; King Arik's Court | Julie Connors | Replacement Performer |
+| Ensemble; King Arik's Court; Nadjira; Swing | Laura Schutter | Replacement Performer |
+| King Arik's Court; Swing | Jen Taylor | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Sam Davis |
+| Conductor | Rob Fisher |
+| Musical Director | Rob Fisher |
+| Orchestrations | Jonathan Tunick |
+| Vocal Arrangements | Rob Fisher |
 | composer | Jerry Bock |
 | conductor | Rob Fisher |
 | lyricist | Sheldon Harnick |
@@ -488,6 +832,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Joanne Manning |
+| Assistant Director | Todd Lundquist |
+| Choreographer | Andy Blankenbuehler |
+| Director | Gary Griffin |
+| Original Production Director | Mike Nichols |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant choreographer | Joanne Manning |
 | choreographer | Andy Blankenbuehler |
 | director | Gary Griffin |
@@ -500,6 +858,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | David Withrow |
+| Assistant Lighting Design | Catherine Tate |
+| Assistant Sound Design | Phillip Peglow |
+| Associate Costume Design | China Lee |
+| Associate Lighting Design | Michael Jones |
+| Costume Design | Jess Goldstein |
+| Hair Design | Charles G LaPointe |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Dan Moses Schreier |
+| Wig Design | Charles G LaPointe |
 | assistant costume designer | David Withrow |
 | assistant lighting designer | Catherine Tate |
 | assistant scenic designer | Yoshinori Tanokura |
@@ -517,6 +886,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Nancy Mulliner |
+| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Katie McKee |
 | company manager | Nancy Mulliner |
@@ -528,6 +902,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jon Krause |
+| Production Stage Manager | Peter Hanson |
 | assistant stage manager | Jon Krause |
 | production stage manager | Peter Hanson |
 
@@ -535,6 +911,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | John Beal |
+| Cello | Roger Shell |
+| Drums/Percussion | Paul Pizzuti |
+| French Horn | Roger Wendt |
+| Harp | Susan Jolles |
+| Keyboard | Sam Davis |
+| Trombone | Clint Sharman |
+| Trumpet | Charles Porter, Dominic Derasse |
+| Viola | David Blinn |
+| Violin | Marilyn Reynolds, Sylvia D'Avanzo |
+| Woodwinds | James Ercole, Mark Thrasher, Sean Franz |
 | bass | John Beal |
 | cello | Roger Shell |
 | drums/percussion | Paul Pizzuti |
@@ -550,6 +937,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Book Material | Jerome Coopersmith |
+| Assistant Set Design | Yoshinori Tanokura |
+| Assistant Technical Supervisor | Elisa Kuhar |
+| Associate Set Design | Matthew Myhrum |
+| Based on Stories by | Frank R. Stockton, Jules Feiffer, Mark Twain |
+| Based on the 2005 Concert Revival | New York City Center Encores! |
+| Book | Jerry Bock, Sheldon Harnick |
+| Dance Captain | Eric Santagata, Lorin Latarro |
+| Lyrics | Jerry Bock, Sheldon Harnick |
+| Music | Jerry Bock, Sheldon Harnick |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Seymour Red Press |
+| Originally Produced on the Broadway Stage by | Stuart Ostrow |
+| Production Photographer | Joan Marcus |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | John Lee Beatty |
+| Synthesizer Programmer | Bruce Samuels |
 | additional material (additional book material) | Jerome Coopersmith |
 | dance captain | Lorin Latarro |
 | moving light programmer | Eric Norris |
@@ -599,13 +1003,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

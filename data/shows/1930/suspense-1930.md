@@ -163,12 +163,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Officer"
+      performer: "George Anderson"
+      person_id: "pbp-georgeanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "direction"
+      role: "Staging"
       name: "Reginald Denham"
       person_id: "92035"
   producers:
@@ -178,6 +189,12 @@ people:
     - role: "producer"
       name: "Charles Dillingham"
       person_id: "16177"
+    - role: "Producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+    - role: "Associated Producer"
+      name: "Hutter &amp; MacGregor of London"
+      person_id: "pbp-hutterampmacgregoroflondon"
   crew: []
   orchestra: []
   replacements: []
@@ -254,6 +271,7 @@ The same year it was adapted into a film Suspense directed by Walter Summers and
 | --- | --- |
 | Opened | 1930-08-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -282,6 +300,7 @@ No pre-Broadway engagement recorded.
 | Officer | John O Hewitt |
 | Officer | Joseph Bodell |
 | Officer | Perry Norman |
+| Officer | George Anderson |
 | Pettigrew | John Halloran |
 | Scruffy | Charles Dalton |
 | Sergeant McLusky | Reynolds Denniston |
@@ -295,6 +314,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -303,6 +326,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
@@ -313,6 +337,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Hutter &amp; MacGregor of London |
+| Producer | Charles Dillingham |
 | producer | Charles Dillingham |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -328,6 +354,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Patrick MacGill |
 | playwright | Patrick MacGill |
 
 ## Box Office

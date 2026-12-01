@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-10-06"
   opening: "1984-10-16"
   closing: "1985-01-19"
 counts:
-  previews: null
+  previews: 5
   performances: 59
   intermissions: 0
 runtime_minutes: null
@@ -275,7 +275,222 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lise; Mother Marguerite; Précieus"
+      performer: "Penelope Beaumont"
+      person_id: "88747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet; Le Vicomte de Valvert"
+      performer: "Christopher Bowen"
+      person_id: "18024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Clarke"
+      person_id: "93885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jodelet; Théophraste Renaudot"
+      performer: "Raymond Bowers"
+      person_id: "91676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flower Girl; Sister Claire"
+      performer: "Alexandra Brook"
+      person_id: "2739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D'Artagnan; Gascony Cadet"
+      performer: "Robert Clare"
+      person_id: "93883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cavalryman; Gascony Cadet"
+      performer: "Richard Clifford"
+      person_id: "92603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flunkey; Gascony Cadet"
+      performer: "Philip Dennis"
+      person_id: "89701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Food Seller; Sister Marthe"
+      performer: "Cathy Finlay"
+      person_id: "15518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Capuchin; The Doorkeeper"
+      performer: "Jimmy Gardner"
+      person_id: "55659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Marquis"
+      performer: "William Glover"
+      person_id: "pbp-williamglover"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Eater; Gascony Cadet"
+      performer: "Niall Padden"
+      person_id: "84519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lignère"
+      performer: "George Parsons"
+      person_id: "39229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Précieus"
+      performer: "Clare Byam Shaw"
+      person_id: "18556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellerose; Gascony Cadet"
+      performer: "David Shaw Parker"
+      person_id: "22272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flunkey; Gascony Cadet"
+      performer: "John Tramper"
+      person_id: "58689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Drinker; Gascony Cadet"
+      performer: "Phillip Walsh"
+      person_id: "89941"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Roxane's Duenna"
+      performer: "Penelope Beaumont"
+      person_id: "88747"
+      covers: null
+      start: null
+      end: null
+    - character: "Cyrano de Bergerac"
+      performer: "Ken Bones"
+      person_id: "63142"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron Christian de Neuvillette"
+      performer: "Christopher Bowen"
+      person_id: "18024"
+      covers: null
+      start: null
+      end: null
+    - character: "Ragueneau"
+      performer: "Raymond Bowers"
+      person_id: "91676"
+      covers: null
+      start: null
+      end: null
+    - character: "Lise"
+      performer: "Alexandra Brook"
+      person_id: "2739"
+      covers: null
+      start: null
+      end: null
+    - character: "Le Bret; Le Vicomte de Valvert"
+      performer: "Robert Clare"
+      person_id: "93883"
+      covers: null
+      start: null
+      end: null
+    - character: "Carbon de Castel Jaloux; Montfleury"
+      performer: "Simon Clark"
+      person_id: "100276"
+      covers: null
+      start: null
+      end: null
+    - character: "Le Comte de Guiche"
+      performer: "Richard Clifford"
+      person_id: "92603"
+      covers: null
+      start: null
+      end: null
+    - character: "A Capuchin; A Citizen"
+      performer: "Ray Llewellyn"
+      person_id: "91569"
+      covers: null
+      start: null
+      end: null
+    - character: "A Musketeer"
+      performer: "Niall Padden"
+      person_id: "84519"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother Marguerite"
+      performer: "Brenda Peters"
+      person_id: "12724"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxane"
+      performer: "Clare Byam Shaw"
+      person_id: "18556"
+      covers: null
+      start: null
+      end: null
+    - character: "The Doorkeeper; Théophraste Renaudot"
+      performer: "David Shaw Parker"
+      person_id: "22272"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Claire; Sister Marthe"
+      performer: "Jayne Tottman"
+      person_id: "53394"
+      covers: null
+      start: null
+      end: null
+    - character: "Bellerose; D'Artagnan; Jodelet"
+      performer: "John Tramper"
+      person_id: "58689"
+      covers: null
+      start: null
+      end: null
+    - character: "A Cavalryman; A Pickpocket; Lignière"
+      performer: "Phillip Walsh"
+      person_id: "89941"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -285,6 +500,14 @@ people:
       person_id: "24285"
     - department: "music"
       role: "composer (incidental music)"
+      name: "Nigel Hess"
+      person_id: "84816"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "music"
+      role: "Incidental Music"
       name: "Nigel Hess"
       person_id: "84816"
     - department: "direction"
@@ -299,6 +522,18 @@ people:
       role: "director"
       name: "Terry Hands"
       person_id: "103543"
+    - department: "direction"
+      role: "Director"
+      name: "Terry Hands"
+      person_id: "103543"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Doreen Hermitage"
+      person_id: "24577"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Brigid Larmour"
+      person_id: "13001"
     - department: "design"
       role: "costume designer"
       name: "Alexander Reid"
@@ -307,6 +542,18 @@ people:
       role: "scenic designer"
       name: "Ralph Koltai"
       person_id: "91100"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Terry Hands"
+      person_id: "103543"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alexander Reid"
+      person_id: "2688"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -317,6 +564,27 @@ people:
     - role: "producer"
       name: "Cynthia Wood"
       person_id: "20244"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Cynthia Wood"
+      person_id: "20244"
+    - role: "Producer"
+      name: "Dale Duffy"
+      person_id: "20513"
+    - role: "Producer"
+      name: "Allan Carr"
+      person_id: "pbp-allancarr"
+    - role: "Original Producer"
+      name: "The Royal Shakespeare Company"
+      person_id: "pbp-theroyalshakespearecompany"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -331,6 +599,24 @@ people:
       name: "Simon Opie"
       person_id: "100296"
     - role: "assistant stage manager"
+      name: "Stephen Dobbin"
+      person_id: "101246"
+    - role: "Production Manager"
+      name: "Simon Opie"
+      person_id: "100296"
+    - role: "Company Stage Manager"
+      name: "Jane Tamlyn"
+      person_id: "52773"
+    - role: "Deputy Stage Manager"
+      name: "Hilary Groves"
+      person_id: "pbp-hilarygroves"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
+      name: "Michael Dembowicz"
+      person_id: "78601"
+    - role: "Assistant Stage Manager"
       name: "Stephen Dobbin"
       person_id: "101246"
   orchestra:
@@ -374,6 +660,62 @@ people:
       performer: "Robert Zottola"
       person_id: "95030"
       chair: null
+    - instrument: "Cello"
+      performer: "Joan Spergel"
+      person_id: "56025"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Mathew Goodman"
+      person_id: "76515"
+      chair: null
+    - instrument: "Double Bass"
+      performer: "Gregory Maker"
+      person_id: "41989"
+      chair: null
+    - instrument: "Flute/Recorder"
+      performer: "Jacqueline Giat"
+      person_id: "50956"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bruce Uchitel"
+      person_id: "13255"
+      chair: null
+    - instrument: "Horn"
+      performer: "Richard Hagen"
+      person_id: "92787"
+      chair: null
+    - instrument: "Horn"
+      performer: "Brooks Tillotson"
+      person_id: "13099"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Harriet Orenstein"
+      person_id: "43581"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Michael Hinton"
+      person_id: "78766"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Jan Hagiwara"
+      person_id: "52391"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dennis Elliott"
+      person_id: "23034"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Richard Henly"
+      person_id: "92811"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Zottola"
+      person_id: "95030"
+      chair: null
+    - instrument: "Bassoon/Bamboo Flute"
+      performer: "Ethan Bauch"
+      person_id: "pbp-ethanbauch"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -404,11 +746,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -443,7 +782,8 @@ The play has been translated and performed many times, and it is responsible for
 | Field | Value |
 | --- | --- |
 | Opened | 1984-10-16 |
-| Previewed from | — |
+| Previewed from | 1984-10-06 |
+| Previews | 5 |
 | Closed | 1985-01-19 |
 | Performances | 59 |
 | Intermissions | 0 |
@@ -459,34 +799,50 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Capuchin; The Doorkeeper | Jimmy Gardner |
 | A Cavalryman | Richard Clifford |
+| A Cavalryman; Gascony Cadet | Richard Clifford |
 | A Citizen | Simon Clark |
+| A Drinker; Gascony Cadet | Phillip Walsh |
 | A Flower Girl | Alexandra Brook |
+| A Flower Girl; Sister Claire | Alexandra Brook |
+| A Flunkey; Gascony Cadet | John Tramper |
+| A Flunkey; Gascony Cadet | Philip Dennis |
+| A Food Seller; Sister Marthe | Cathy Finlay |
 | A Marquis | David Glover |
 | A Marquis | Jeffery Dench |
+| A Marquis | William Glover |
 | A Musketeer | Geoffrey Freshwater |
 | A Page | Alex Flagg |
 | A Page | Amy Chang |
 | A Page | Samuel Schieffelin Nordberg |
 | A Pickpocket | Ray Llewellyn |
 | An Eater | Niall Padden |
+| An Eater; Gascony Cadet | Niall Padden |
 | Baron Christian de Neuvillette | Tom Mannion |
 | Bellerose | David Shaw Parker |
+| Bellerose; Gascony Cadet | David Shaw Parker |
 | Brisaille | Edward Jewesbury |
 | Carbon de Castel Jaloux | Ken Bones |
 | Citizen's Son | Jayne Tottman |
 | Cuigy | Dennis Clinton |
 | Cyrano de Bergerac | Derek Jacobi |
 | D'Artagnan | Robert Clare |
+| D'Artagnan; Gascony Cadet | Robert Clare |
 | Gascony Cadet | Christopher Bowen |
 | Gascony Cadet | John Tramper |
 | Gascony Cadet | Philip Dennis |
 | Gascony Cadet | Phillip Walsh |
+| Gascony Cadet; Le Vicomte de Valvert | Christopher Bowen |
 | Jodelet | Raymond Bowers |
+| Jodelet; Théophraste Renaudot | Raymond Bowers |
 | Le Bret | John Bowe |
 | Le Comte de Guiche | John Carlisle |
+| Lignère | George Parsons |
 | Lise | Penelope Beaumont |
+| Lise; Mother Marguerite; Précieus | Penelope Beaumont |
 | Montfleury | Christopher Benjamin |
+| Précieus | Clare Byam Shaw |
 | Ragueneau | Pete Postlethwaite |
 | Roxane | Sinéad Cusack |
 | Roxane's Duenna | Brenda Peters |
@@ -494,17 +850,41 @@ No pre-Broadway engagement recorded.
 | The Doorkeeper | Jimmy Gardner |
 | Unnamed role | Clare Byam Shaw |
 | Unnamed role | George Parsons |
+| Unnamed role | Robert Clarke |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Capuchin; A Citizen | Ray Llewellyn | Understudy/Swing |
+| A Cavalryman; A Pickpocket; Lignière | Phillip Walsh | Understudy/Swing |
+| A Musketeer | Niall Padden | Understudy/Swing |
+| Baron Christian de Neuvillette | Christopher Bowen | Understudy/Swing |
+| Bellerose; D'Artagnan; Jodelet | John Tramper | Understudy/Swing |
+| Carbon de Castel Jaloux; Montfleury | Simon Clark | Understudy/Swing |
+| Cyrano de Bergerac | Ken Bones | Understudy/Swing |
+| Le Bret; Le Vicomte de Valvert | Robert Clare | Understudy/Swing |
+| Le Comte de Guiche | Richard Clifford | Understudy/Swing |
+| Lise | Alexandra Brook | Understudy/Swing |
+| Mother Marguerite | Brenda Peters | Understudy/Swing |
+| Ragueneau | Raymond Bowers | Understudy/Swing |
+| Roxane | Clare Byam Shaw | Understudy/Swing |
+| Roxane's Duenna | Penelope Beaumont | Understudy/Swing |
+| Sister Claire; Sister Marthe | Jayne Tottman | Understudy/Swing |
+| The Doorkeeper; Théophraste Renaudot | David Shaw Parker | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Nigel Hess |
+| Musical Director | Donald Johnston |
 | composer (incidental music) | Nigel Hess |
 | musical director | Donald Johnston |
 
@@ -512,6 +892,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Brigid Larmour |
+| Choreographer | Doreen Hermitage |
+| Director | Terry Hands |
 | assistant director | Brigid Larmour |
 | choreographer | Doreen Hermitage |
 | director | Terry Hands |
@@ -520,6 +903,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alexander Reid |
+| Lighting Design | Terry Hands |
+| Scenic Design | Ralph Koltai |
 | costume designer | Alexander Reid |
 | scenic designer | Ralph Koltai |
 
@@ -527,6 +913,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher |
+| Company Manager | Susan Gustafson |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
+| New York Casting Consultant | Johnson Liff Associates |
+| Original Producer | The Royal Shakespeare Company |
+| Producer | Allan Carr, Cynthia Wood, Dale Duffy, Elizabeth I McCann, James M Nederlander, Nelle Nugent |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Susan Gustafson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -539,6 +932,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Stephen Dobbin |
+| Company Stage Manager | Jane Tamlyn |
+| Deputy Stage Manager | Hilary Groves |
+| Production Manager | Simon Opie |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Michael Dembowicz |
 | assistant stage manager | Stephen Dobbin |
 | company stage manager | Jane Tamlyn |
 | production manager | Simon Opie |
@@ -549,6 +948,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bassoon/Bamboo Flute | Ethan Bauch |
+| Cello | Joan Spergel |
+| Clarinet | Mathew Goodman |
+| Double Bass | Gregory Maker |
+| Flute/Recorder | Jacqueline Giat |
+| Guitar | Bruce Uchitel |
+| Horn | Brooks Tillotson, Richard Hagen |
+| Oboe | Harriet Orenstein |
+| Percussion | Jan Hagiwara, Michael Hinton |
+| Trombone | Dennis Elliott |
+| Trumpet | Richard Henly, Robert Zottola |
 | cello | Joan Spergel |
 | clarinet | Mathew Goodman |
 | double bass | Gregory Maker |
@@ -564,6 +974,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Arrangements | Ian McKay |
+| Newly translated and adapted for the RSC | Anthony Burgess |
+| Photographer | Chris Davies, John Brown, Martha Swope, Nobby Clark |
+| Produced by arrangement with | The Royal Shakespeare Company |
+| Sound Associate | John Leonard |
+| Writer | Edmond Rostand |
 | music contractor | Mel Rodnon |
 | playwright | Edmond Rostand |
 | production photographer | Martha Swope |
@@ -587,14 +1003,12 @@ Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

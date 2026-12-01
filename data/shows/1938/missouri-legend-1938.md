@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-09-19"
-  closing: null
+  closing: "1938-10-29"
 counts:
   previews: null
   performances: 48
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1938-09-19"
-      end: null
+      end: "1938-10-29"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Frank Howard"
+      performer: "Richard S Bishop"
+      person_id: "93109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Johnson"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hosea \"Pop\" Hickey"
+      performer: "Joseph F Sweeney"
+      person_id: "59585"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,6 +171,14 @@ people:
       role: "musical director"
       name: "Albert Pearl"
       person_id: "2191"
+    - department: "music"
+      role: "Musical Director"
+      name: "Albert Pearl"
+      person_id: "2191"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "production designer"
       name: "John Koenig"
@@ -161,6 +190,9 @@ people:
     - role: "producer (in association with)"
       name: "Max Gordon"
       person_id: "77337"
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew:
     - role: "stage manager"
       name: "John Cornell"
@@ -168,8 +200,18 @@ people:
     - role: "assistant stage manager"
       name: "Vincent Copeland"
       person_id: "107404"
+    - role: "Stage Manager"
+      name: "John Cornell"
+      person_id: "57168"
+    - role: "Assistant Stage Manager"
+      name: "Vincent Copeland"
+      person_id: "107404"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Winthrop"
+      person_id: "58850"
+      character: "The \"Reverend\""
 box_office:
   source: null
   first_week: null
@@ -203,7 +245,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -232,12 +273,13 @@ sources:
 | --- | --- |
 | Opened | 1938-09-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-10-29 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -252,8 +294,11 @@ No pre-Broadway engagement recorded.
 | Billy Gashade | José Ferrer |
 | Bob Johnson | Dan Duryea |
 | Charlie Johnson | Karl Malden |
+| Charlie Johnson | Karl Malden |
 | Frank Howard | Richard Bishop |
+| Frank Howard | Richard S Bishop |
 | George | Vincent Copeland |
+| Hosea "Pop" Hickey | Joseph F Sweeney |
 | Hosea (Pop) Hickey | Joseph Sweeney |
 | Jim Cummins | Russell Collins |
 | Mrs. Howard | Dorothy Gish |
@@ -270,15 +315,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The "Reverend" | John Winthrop | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Albert Pearl |
 | musical director | Albert Pearl |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Guthrie McClintic |
 
 ## Design
 
@@ -290,6 +344,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | John Peter Toohey |
+| Company Manager | William G Tisdale |
+| General Manager | Stanley Gilkey |
+| Press Representative | Richard Maney |
+| Producer | Guthrie McClintic |
 | associate press representative | John Peter Toohey |
 | company manager | William G Tisdale |
 | general manager | Stanley Gilkey |
@@ -301,6 +360,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Vincent Copeland |
+| Stage Manager | John Cornell |
 | assistant stage manager | Vincent Copeland |
 | stage manager | John Cornell |
 
@@ -312,6 +373,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Max Gordon |
+| Production Design | John Koenig |
+| Writer | E B Ginty |
 | playwright | E B Ginty |
 
 ## Box Office
@@ -332,7 +396,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

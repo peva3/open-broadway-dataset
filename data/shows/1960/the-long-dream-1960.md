@@ -191,7 +191,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Rex (Fishbelly) Tucker"
+      performer: "Al Freeman Jr."
+      person_id: "1579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Clintonville"
+      performer: "Mary Louise"
+      person_id: "76012"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Vera Mason"
+      performer: "Jeannette DuBois"
+      person_id: "54075"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris; Tony; Zeke"
+      performer: "Marshall Hill"
+      person_id: "74988"
+      covers: null
+      start: null
+      end: null
+    - character: "Clem; Lt. Harvey; Phil"
+      performer: "Walter Matthews"
+      person_id: "pbp-waltermatthews"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladys; White Girl"
+      performer: "Peggy Pope"
+      person_id: "88664"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Bowers"
+      performer: "James E Wall"
+      person_id: "51458"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -199,8 +243,16 @@ people:
       role: "composer (incidental music)"
       name: "Pembroke Davenport"
       person_id: "88741"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Pembroke Davenport"
+      person_id: "88741"
     - department: "direction"
       role: "director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "direction"
+      role: "Director"
       name: "Lloyd Richards"
       person_id: "68260"
     - department: "design"
@@ -215,6 +267,18 @@ people:
       role: "scenic designer"
       name: "Zvi Geyra"
       person_id: "112654"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Zvi Geyra"
+      person_id: "112654"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Joel W Schenker"
@@ -222,6 +286,12 @@ people:
     - role: "producer (in association with)"
       name: "Inc. October Productions"
       person_id: "85661"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
+      name: "Joel Schenker"
+      person_id: "56611"
   crew:
     - role: "stage manager"
       name: "James E Wall"
@@ -229,6 +299,15 @@ people:
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "Production Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
+      name: "James E Wall"
+      person_id: "51458"
+    - role: "Stage Manager"
+      name: "Walter Mason"
+      person_id: "109194"
   orchestra: []
   replacements: []
 box_office:
@@ -275,12 +354,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -309,6 +386,7 @@ sources:
 | --- | --- |
 | Opened | 1960-02-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-02-20 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -330,6 +408,7 @@ No pre-Broadway engagement recorded.
 | Citizen of Clintonville | Jeannette DuBois |
 | Citizen of Clintonville | Leonard Parker |
 | Citizen of Clintonville | Marshall Hill |
+| Citizen of Clintonville | Mary Louise |
 | Citizen of Clintonville | Peggy Pope |
 | Clem | Clifton James |
 | Doc Bruce | Stanley Greene |
@@ -342,6 +421,7 @@ No pre-Broadway engagement recorded.
 | Phil | James Jeter |
 | Rev. Ragland | John Garth III |
 | Rex (Fishbelly) Tucker | Al Freeman |
+| Rex (Fishbelly) Tucker | Al Freeman Jr. |
 | Tony | Josh White Jr. |
 | Tyree Tucker | Lawrence Winters |
 | Vera Mason | Joya Sherrill |
@@ -352,24 +432,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chris; Tony; Zeke | Marshall Hill | Understudy/Swing |
+| Clem; Lt. Harvey; Phil | Walter Matthews | Understudy/Swing |
+| Gladys; White Girl | Peggy Pope | Understudy/Swing |
+| Jim Bowers | James E Wall | Understudy/Swing |
+| Vera Mason | Jeannette DuBois | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Pembroke Davenport |
 | composer (incidental music) | Pembroke Davenport |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Lloyd Richards |
 | director | Lloyd Richards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Zvi Geyra |
 | costume designer | Ruth Morley |
 | lighting designer | Tharon Musser |
 | scenic designer | Zvi Geyra |
@@ -378,6 +473,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Arthur Waxman |
+| Press Representative | Arthur Cantor, Tony Geiss, Violet Welles |
+| Producer | Cheryl Crawford, Joel Schenker |
 | press representative | Arthur Cantor |
 | producer | Joel W Schenker |
 | producer (in association with) | Inc. October Productions |
@@ -386,6 +484,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Downing |
+| Stage Manager | James E Wall, Walter Mason |
 | production stage manager | Robert Downing |
 | stage manager | James E Wall |
 
@@ -397,6 +497,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Richard Wright |
+| Produced In Association With | October Productions Inc. |
+| Writer | Ketti Frings |
 | playwright | Ketti Frings |
 
 ## Box Office
@@ -424,14 +527,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

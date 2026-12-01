@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-09"
-  closing: null
+  closing: "1928-12-15"
 counts:
   previews: null
   performances: 356
@@ -22,7 +22,7 @@ venues:
     - name: "George M. Cohan's Theatre"
       city: "New York"
       start: "1928-02-09"
-      end: null
+      end: "1928-12-15"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Simley's Protege; The Head Waiter"
+      performer: "Dave Chasen"
+      person_id: "21394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Gwinnie Llandridrodd Well R.A.F."
+      performer: "Ernest Lambert"
+      person_id: "31530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jesse Dalton; The Barker"
+      performer: "Joe Lyons"
+      person_id: "56391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Yorker"
+      performer: "Alexander McKee"
+      person_id: "2668"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -215,6 +243,14 @@ people:
       person_id: "86427"
     - department: "music"
       role: "orchestrator"
+      name: "William Still"
+      person_id: "111542"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Arthur Schutt"
+      person_id: "pbp-arthurschutt"
+    - department: "music"
+      role: "Orchestrator"
       name: "William Still"
       person_id: "111542"
     - department: "direction"
@@ -229,10 +265,24 @@ people:
       role: "scenic designer"
       name: "Clark Robinson"
       person_id: "18727"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
       name: "A L Jones"
       person_id: "254"
+    - role: "Producer"
+      name: "Morris Green"
+      person_id: "81858"
+    - role: "Producer"
+      name: "Al Jones"
+      person_id: "1610"
   crew: []
   orchestra: []
   replacements: []
@@ -268,7 +318,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -307,12 +356,13 @@ Rain or Shine is a musical in two acts with music by Milton Ager and Owen Murphy
 | --- | --- |
 | Opened | 1928-02-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-15 |
 | Performances | 356 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | George M. Cohan's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -330,16 +380,20 @@ No pre-Broadway engagement recorded.
 | Harry | Edgar Gardner |
 | Jack Wayne | Warren Hull |
 | Jesse Dalton | Joe Lyons |
+| Jesse Dalton; The Barker | Joe Lyons |
 | Katie | Ethel Norris |
+| Lord Gwinnie Llandridrodd Well R.A.F. | Ernest Lambert |
 | Lord Gwinnie Llandridrodd Wells | Ernest Lambart |
 | Mary Wheeler | Nancy Welford |
 | Mrs. Patricia Conway | Janet Velie |
 | New Yorker | Vance Elliott |
 | New Yorker | Walter Bremer |
 | New Yorker | Alex McKee |
+| New Yorker | Alexander McKee |
 | New Yorker | Ben Cutler |
 | Rosie | Rosie Moran |
 | Simley's Protege | Dave Chasen |
+| Simley's Protege; The Head Waiter | Dave Chasen |
 | Smiley Johnson | Joe Cook |
 | The Acrobat | Paul Brack |
 | The Child | Marion Herson |
@@ -354,10 +408,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestrator | Arthur Schutt, William Still |
 | composer | Owen Murphy |
 | orchestrator | William Still |
 
@@ -371,6 +430,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Clark Robinson |
 | costume designer | Charles Le Maire |
 | scenic designer | Clark Robinson |
 
@@ -378,6 +439,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Al Jones, Morris Green |
 | producer | A L Jones |
 
 ## Stage Crew
@@ -390,7 +452,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | James Gleason, Maurice Marks |
+| Dance Direction | Russell Markert, Tom Nip |
+| Dance Ensembles | Russell Markert |
+| Lyrics | Jack Yellen |
+| Music | Milton Ager, Owen Murphy |
+| Orchestra Direction | Don Voorhees |
 
 ## Box Office
 
@@ -410,7 +479,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

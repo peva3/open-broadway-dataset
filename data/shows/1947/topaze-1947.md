@@ -191,12 +191,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Suzy Courtois"
+      performer: "Tillie Losch"
+      person_id: "104912"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Leo Mittler"
+      person_id: "66115"
+    - department: "direction"
+      role: "Director"
       name: "Leo Mittler"
       person_id: "66115"
     - department: "design"
@@ -207,10 +218,28 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Audré"
+      person_id: "pbp-audre"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Yolanda Mero Irian"
       person_id: "112290"
+    - role: "Producer"
+      name: "Yolanda Mero Irian"
+      person_id: "112290"
+    - role: "Producer"
+      name: "The New Opera Company"
+      person_id: "pbp-thenewoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -284,6 +313,7 @@ Topaze is a 1928 comedy play in four acts by the French writer Marcel Pagnol. It
 | --- | --- |
 | Opened | 1947-12-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-12-27 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -318,6 +348,7 @@ No pre-Broadway engagement recorded.
 | Pitart-Vergniolles | Edward Benjamin |
 | Ramon | David Burke |
 | Roger de Berville | Phillip Robinson |
+| Suzy Courtois | Tillie Losch |
 | Suzy Courtois | Tilly Losch |
 | Tamise | Joe E Marks |
 | Topaze | Oscar Karlweis |
@@ -329,6 +360,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -337,12 +372,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leo Mittler |
 | director | Leo Mittler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Audré |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
 
@@ -350,6 +389,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The New Opera Company, Yolanda Mero Irian |
 | producer | Yolanda Mero Irian |
 
 ## Stage Crew
@@ -364,6 +404,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Benn W Levy |
+| Writer | Marcel Pagnol |
 | playwright | Marcel Pagnol |
 
 ## Box Office

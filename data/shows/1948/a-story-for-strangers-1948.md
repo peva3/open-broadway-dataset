@@ -150,6 +150,10 @@ people:
       role: "director (staging)"
       name: "Marc Connelly"
       person_id: "71990"
+    - department: "direction"
+      role: "Staging"
+      name: "Marc Connelly"
+      person_id: "71990"
     - department: "design"
       role: "costume designer"
       name: "Mildred Sutherland"
@@ -158,8 +162,22 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mildred Sutherland"
+      person_id: "79897"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "Wico Co."
+      person_id: "pbp-wicoco"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -227,6 +245,7 @@ sources:
 | --- | --- |
 | Opened | 1948-09-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-09-25 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -265,6 +284,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -273,12 +296,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Marc Connelly |
 | director (staging) | Marc Connelly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mildred Sutherland |
+| Scenic Design | Ralph Alswang |
 | costume designer | Mildred Sutherland |
 | scenic designer | Ralph Alswang |
 
@@ -286,6 +312,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman, Wico Co. |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -300,6 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Marc Connelly |
 | playwright | Marc Connelly |
 
 ## Box Office

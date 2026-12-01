@@ -133,6 +133,10 @@ people:
       role: "director (staging)"
       name: "Edward Elsner"
       person_id: "27846"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Elsner"
+      person_id: "27846"
     - department: "design"
       role: "scenic designer"
       name: "R N Robbins"
@@ -141,10 +145,29 @@ people:
       role: "costume designer"
       name: "Sophie Rosenberg"
       person_id: "100625"
+    - department: "design"
+      role: "Scenic Design"
+      name: "R N Robbins"
+      person_id: "90723"
+    - department: "design"
+      role: "Costume Design"
+      name: "Beau Mode Frocks"
+      person_id: "pbp-beaumodefrocks"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brilliant &amp; O'Neil"
+      person_id: "pbp-brilliantamponeil"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sophie Rosenberg"
+      person_id: "100625"
   producers:
     - role: "producer"
       name: "Inc. Lionel Productions"
       person_id: "67931"
+    - role: "Producer"
+      name: "Lionel Productions, Inc."
+      person_id: "pbp-lionelproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -210,6 +233,7 @@ sources:
 | --- | --- |
 | Opened | 1927-05-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-05-07 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -245,6 +269,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -255,12 +283,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Elsner |
 | director (staging) | Edward Elsner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Beau Mode Frocks, Brilliant &amp; O'Neil, Sophie Rosenberg |
+| Scenic Design | R N Robbins |
 | costume designer | Sophie Rosenberg |
 | scenic designer | R N Robbins |
 
@@ -268,6 +299,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lionel Productions, Inc. |
 | producer | Inc. Lionel Productions |
 
 ## Stage Crew
@@ -282,6 +314,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Sarah Ellis Hyman |
+| Lyrics | Arthur Brander |
+| Music | Arthur Brander |
 | bookwriter | Sarah Ellis Hyman |
 | theatre owner / operator | William J Perlman |
 

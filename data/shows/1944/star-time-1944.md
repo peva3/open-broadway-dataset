@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1944-09-12"
       end: "1944-12-09"
@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Sally Craven"
+      person_id: "97910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Berry Brothers"
+      person_id: "103686"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,12 +136,23 @@ people:
       role: "musical director"
       name: "Waldemar Guiterson"
       person_id: "108770"
+    - department: "music"
+      role: "Musical Director"
+      name: "Waldemar Guiterson"
+      person_id: "108770"
     - department: "direction"
       role: "director"
       name: "Macklin Megley"
       person_id: "71209"
+    - department: "direction"
+      role: "Director"
+      name: "Macklin Megley"
+      person_id: "71209"
   producers:
     - role: "producer"
+      name: "Paul Small"
+      person_id: "87995"
+    - role: "Producer"
       name: "Paul Small"
       person_id: "87995"
   crew: []
@@ -187,7 +212,7 @@ sources:
 
 # Star Time
 
-*Original musical · opened 12 September 1944 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 12 September 1944 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -195,11 +220,12 @@ sources:
 | --- | --- |
 | Opened | 1944-09-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-12-09 |
 | Performances | 120 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -210,6 +236,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Performer | The Berry Brothers |
 | Performer | Tony De+Marco |
 | Performer | Whitson Brothers |
 | Performer | Francine Bordeau |
@@ -219,6 +246,7 @@ No pre-Broadway engagement recorded.
 | Performer | Lou Holtz |
 | Performer | Mildred Mulcay |
 | Performer | Benny Fields |
+| Performer | Sally Craven |
 | Performer | Sally De Marco |
 | Performer | Berry Brothers |
 | Performer | Shirley Dennis |
@@ -229,16 +257,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Waldemar Guiterson |
 | musical director | Waldemar Guiterson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Macklin Megley |
 | director | Macklin Megley |
 
 ## Design
@@ -249,6 +283,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Paul Small |
 | producer | Paul Small |
 
 ## Stage Crew

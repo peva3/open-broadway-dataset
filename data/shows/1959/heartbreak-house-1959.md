@@ -100,12 +100,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Carmen Mathews"
+      person_id: "14632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Lord"
+      person_id: "pbp-barbaralord"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hugh Franklin"
+      person_id: "47666"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -120,8 +145,30 @@ people:
       role: "wig designer"
       name: "Ira Senz"
       person_id: "48371"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Wig Design"
+      name: "Ira Senz"
+      person_id: "48371"
   producers:
     - role: "producer"
+      name: "Robert L Joseph"
+      person_id: "94368"
+    - role: "Producer"
+      name: "Maurice Evans"
+      person_id: "77141"
+    - role: "Producer"
       name: "Robert L Joseph"
       person_id: "94368"
   crew:
@@ -129,6 +176,12 @@ people:
       name: "Harry Young"
       person_id: "44530"
     - role: "assistant stage manager"
+      name: "Joanne Taylor"
+      person_id: "56142"
+    - role: "Production Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Assistant Stage Manager"
       name: "Joanne Taylor"
       person_id: "56142"
   orchestra: []
@@ -202,6 +255,7 @@ The play reflects Shaw's disillusion with post-war Britain. It contrasts culture
 | --- | --- |
 | Opened | 1959-10-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-01-23 |
 | Performances | 112 |
 | Intermissions | 0 |
@@ -227,12 +281,19 @@ No pre-Broadway engagement recorded.
 | Mazzini Dunn | Alan Webb |
 | Nurse Guinness | Jane Rose |
 | Randall Utterword | Patrick Horgan |
+| Unnamed role | Carmen Mathews |
+| Unnamed role | Hugh Franklin |
+| Unnamed role | Barbara Lord |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -242,12 +303,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
+| Wig Design | Ira Senz |
 | costume designer | Freddy Wittop |
 | lighting designer | Ben Edwards |
 | wig designer | Ira Senz |
@@ -256,6 +322,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Company Manager | Richard Grayson |
+| Company Manager | Lee Martinec |
+| General Manager for Maurice Evans and Robert L. Joseph | Richard Grayson |
+| General Press Representative | Harvey B Sabinson |
+| Press Representative | David Powers, Ted Goldsmith |
+| Producer | Maurice Evans, Robert L Joseph |
 | advertising | Lawrence Weiner And Associates |
 | company manager | Lee Martinec |
 | general press representative | Harvey B Sabinson |
@@ -266,6 +339,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joanne Taylor |
+| Production Stage Manager | Harry Young |
 | assistant stage manager | Joanne Taylor |
 | production stage manager | Harry Young |
 
@@ -277,6 +352,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Ben Edwards | Richard Burns, Robert Randolph |
+| Playwright | George Bernard Shaw |
 | assistant to ben edwards | Robert Randolph |
 | production assistant | Marianne MacKay |
 | theatre manager | Saul Abraham |

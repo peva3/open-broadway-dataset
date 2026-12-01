@@ -290,6 +290,26 @@ people:
       role: "orchestrator"
       name: "Arthur Gutman"
       person_id: "7037"
+    - department: "music"
+      role: "Conductor"
+      name: "Eugene Fuerst"
+      person_id: "32355"
+    - department: "music"
+      role: "Guest Conductor"
+      name: "Sir Paul Dukes"
+      person_id: "pbp-sirpauldukes"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sir Paul Dukes"
+      person_id: "pbp-sirpauldukes"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Eugene Fuerst"
+      person_id: "32355"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Arthur Gutman"
+      person_id: "7037"
     - department: "direction"
       role: "choreographer"
       name: "Alexandre Gavrilov"
@@ -298,6 +318,14 @@ people:
       role: "director"
       name: "Serge Nadejdin"
       person_id: "99287"
+    - department: "direction"
+      role: "Director"
+      name: "Serge Nadejdin"
+      person_id: "99287"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Alexandre Gavrilov"
+      person_id: "2779"
     - department: "design"
       role: "costume designer"
       name: "Alexis Vasilchikov"
@@ -306,6 +334,38 @@ people:
       role: "scenic designer"
       name: "Dunkel Saulter Studio"
       person_id: "25943"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Dunkel Saulter Studio"
+      person_id: "25943"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hugo Rumbold"
+      person_id: "47778"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hugo Rumbold"
+      person_id: "47778"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fishbach Atelier"
+      person_id: "pbp-fishbachatelier"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mme. Bertha Studio"
+      person_id: "pbp-mmeberthastudio"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alexis Vasilchikov"
+      person_id: "2823"
   producers: []
   crew: []
   orchestra: []
@@ -372,6 +432,7 @@ sources:
 | --- | --- |
 | Opened | 1928-04-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-04-21 |
 | Performances | 14 |
 | Intermissions | 0 |
@@ -430,16 +491,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Eugene Fuerst |
+| Guest Conductor | Sir Paul Dukes |
+| Music Orchestrations | Arthur Gutman, Eugene Fuerst, Sir Paul Dukes |
 | orchestrator | Arthur Gutman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Alexandre Gavrilov |
+| Director | Serge Nadejdin |
 | choreographer | Alexandre Gavrilov |
 | director | Serge Nadejdin |
 
@@ -447,6 +517,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alexis Vasilchikov, Eugene B Dunkel, Fishbach Atelier, Hugo Rumbold, Mme. Bertha Studio |
+| Scenic Design | Dunkel Saulter Studio, Eugene B Dunkel, Hugo Rumbold |
 | costume designer | Alexis Vasilchikov |
 | scenic designer | Dunkel Saulter Studio |
 
@@ -464,7 +536,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Presenter | Alexandre Gavrilov |
 
 ## Box Office
 

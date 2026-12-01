@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-03-23"
   opening: "1995-04-30"
   closing: "1995-07-02"
 counts:
-  previews: null
+  previews: 10
   performances: 73
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1995-04-30"
       end: "1995-07-02"
@@ -191,7 +191,68 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Doctor; Salesman"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Salvatore; Vivi"
+      performer: "Teddy Alvaro"
+      person_id: "103325"
+      covers: null
+      start: null
+      end: null
+    - character: "Bessie; Flora; Miss Yorke"
+      performer: "Elaine Bromka"
+      person_id: "28852"
+      covers: null
+      start: null
+      end: null
+    - character: "Alvaro Mangiacavallo; Doctor; Salesman"
+      performer: "Kevin Geer"
+      person_id: "63639"
+      covers: null
+      start: null
+      end: null
+    - character: "Serafina Delle Rose"
+      performer: "Suzanne Grodner"
+      person_id: "102339"
+      covers: null
+      start: null
+      end: null
+    - character: "Father De Leo"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      covers: null
+      start: null
+      end: null
+    - character: "Assunta"
+      performer: "Carol Locatell"
+      person_id: "14767"
+      covers: null
+      start: null
+      end: null
+    - character: "Giuseppina; Peppina; The Strega"
+      performer: "Diane Martella"
+      person_id: "23395"
+      covers: null
+      start: null
+      end: null
+    - character: "Estelle Hohengarten; Mariella; Rosa Delle Rose; Violetta"
+      performer: "Elizabeth Rouse"
+      person_id: "29738"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack Hunter"
+      performer: "Sam Trammell"
+      person_id: "98219"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -203,6 +264,26 @@ people:
       role: "circle in the square director of marketing and developement"
       name: "Stephen R Adler"
       person_id: "101376"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "Director of Marketing and Development"
+      name: "Stephen R Adler"
+      person_id: "101376"
+    - department: "direction"
+      role: "Co-Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Co-Artistic Director"
+      name: "Josephine Abady"
+      person_id: "60127"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Robert Bennett"
+      person_id: "93759"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -227,10 +308,44 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Kilgore"
+      person_id: "57885"
+    - department: "design"
+      role: "Hair Design"
+      name: "Claus Lulla"
+      person_id: "18886"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Claus Lulla"
+      person_id: "18886"
+    - department: "design"
+      role: "Wig Design"
+      name: "John Aitchison"
+      person_id: "56750"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Consulting Producer"
+      name: "Paul Libin"
+      person_id: "87782"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Peggy Peterson"
@@ -238,6 +353,12 @@ people:
     - role: "assistant stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Stage Manager"
+      name: "Peggy Peterson"
+      person_id: "88659"
+    - role: "Assistant Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
   orchestra: []
   replacements: []
 box_office:
@@ -338,11 +459,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -370,7 +488,7 @@ sources:
 
 # The Rose Tattoo
 
-*Revival play · opened 30 April 1995 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 30 April 1995 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -382,12 +500,13 @@ The setting is a place in proximity to Biloxi. Jacob Adler stated that the story
 | Field | Value |
 | --- | --- |
 | Opened | 1995-04-30 |
-| Previewed from | — |
+| Previewed from | 1995-03-23 |
+| Previews | 10 |
 | Closed | 1995-07-02 |
 | Performances | 73 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -402,6 +521,7 @@ No pre-Broadway engagement recorded.
 | Assunta | Antonia Rey |
 | Bessie | Kay Walbye |
 | Doctor | Kevin Geer |
+| Doctor; Salesman | Philip LeStrange |
 | Estelle Hohengarten | Deborah Jolly |
 | Father De Leo | Dominic Chianese |
 | Flora | Catherine Campbell |
@@ -426,7 +546,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alvaro Mangiacavallo; Doctor; Salesman | Kevin Geer | Understudy/Swing |
+| Assunta | Carol Locatell | Understudy/Swing |
+| Bessie; Flora; Miss Yorke | Elaine Bromka | Understudy/Swing |
+| Estelle Hohengarten; Mariella; Rosa Delle Rose; Violetta | Elizabeth Rouse | Understudy/Swing |
+| Father De Leo | Philip LeStrange | Understudy/Swing |
+| Giuseppina; Peppina; The Strega | Diane Martella | Understudy/Swing |
+| Jack Hunter | Sam Trammell | Understudy/Swing |
+| Salvatore; Vivi | Teddy Alvaro | Understudy/Swing |
+| Serafina Delle Rose | Suzanne Grodner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -436,6 +570,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Artistic Director | Josephine Abady, Theodore Mann |
+| Director | Robert Falls |
+| Director of Marketing and Development | Stephen R Adler |
+| Managing Director | Robert Bennett |
 | circle in the square director of marketing and developement | Stephen R Adler |
 | director | Robert Falls |
 
@@ -443,6 +581,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Catherine Zuber |
+| Hair Design | Claus Lulla |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Claus Lulla |
+| Scenic Design | Santo Loquasto |
+| Sound Design | John Kilgore |
+| Wig Design | John Aitchison |
 | costume designer | Catherine Zuber |
 | lighting designer | Kenneth Posner |
 | make-up designer | Claus Lulla |
@@ -454,6 +599,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Amy Schecter, Stuart Howard |
+| Consulting Producer | Paul Libin |
+| General Manager | Don Roe |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Circle in the Square |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amy Schecter |
 | circle in the square general manager | Don Roe |
@@ -464,6 +615,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Wm. Hare |
+| Stage Manager | Peggy Peterson |
 | assistant stage manager | Hare |
 | stage manager | Peggy Peterson |
 
@@ -475,6 +628,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animals | Dawn Animal Agency, Inc. |
+| Dialect Coach | KC Ligon |
+| Management Consultant | Gordon G Forbes |
+| Writer | Tennessee Williams |
 | circle in the square management consultant | Gordon G Forbes |
 | dialect coach | KC Ligon |
 | playwright | Tennessee Williams |
@@ -516,14 +673,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

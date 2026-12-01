@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-01-07"
   opening: "1976-01-08"
   closing: "1976-01-11"
 counts:
-  previews: null
+  previews: 2
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -149,12 +149,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Bobby Foster"
+      performer: "Charles Brown"
+      person_id: "16013"
+      covers: null
+      start: null
+      end: null
+    - character: "Officer DiSantis"
+      performer: "Arlen Dean"
+      person_id: "6558"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Jefferson; Officer Lloyd; Smiling Man; Walter Turner"
+      performer: "Charles Douglass"
+      person_id: "16188"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin Hurspool; Willy Stepp"
+      performer: "Arthur French"
+      person_id: "7004"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert Heisenman; Sgt. Coyne"
+      performer: "Frank Hamilton"
+      person_id: "35530"
+      covers: null
+      start: null
+      end: null
+    - character: "Officer Friezer; Officer Lowery; Officer Rollock"
+      performer: "Steven Shaw"
+      person_id: "101708"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - department: "direction"
+      role: "Director"
       name: "Charles Blackwell"
       person_id: "15985"
     - department: "design"
@@ -169,8 +209,32 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
+      name: "Irving Siders"
+      person_id: "48805"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "William W. Bradley"
+      person_id: "pbp-williamwbradley"
+    - role: "Producer"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Producer"
       name: "Irving Siders"
       person_id: "48805"
   crew:
@@ -180,6 +244,18 @@ people:
     - role: "stage manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "Production Manager"
+      name: "Henry Velez"
+      person_id: "46426"
+    - role: "Stage Manager"
+      name: "Robert St Clair"
+      person_id: "94833"
+    - role: "Stage Manager"
+      name: "Steven Shaw"
+      person_id: "101708"
+    - role: "Stage Manager"
+      name: "Gene O'Neill"
+      person_id: "38004"
   orchestra: []
   replacements: []
 box_office:
@@ -226,12 +302,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -259,7 +332,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1976-01-08 |
-| Previewed from | — |
+| Previewed from | 1976-01-07 |
+| Previews | 2 |
 | Closed | 1976-01-11 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -297,7 +371,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert Heisenman; Sgt. Coyne | Frank Hamilton | Understudy/Swing |
+| Benjamin Hurspool; Willy Stepp | Arthur French | Understudy/Swing |
+| Bobby Foster | Charles Brown | Understudy/Swing |
+| Charles Jefferson; Officer Lloyd; Smiling Man; Walter Turner | Charles Douglass | Understudy/Swing |
+| Officer DiSantis | Arlen Dean | Understudy/Swing |
+| Officer Friezer; Officer Lowery; Officer Rollock | Steven Shaw | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -307,12 +392,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Blackwell |
 | director | Charles Blackwell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Judy Dearing |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Marjorie Kellogg |
 | costume designer | Judy Dearing |
 | lighting designer | Martin Aronstein |
 | scenic designer | Marjorie Kellogg |
@@ -321,6 +410,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate General Manager | Douglas C Baker |
+| General Manager | Jose Véga |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern, Susan L Schulman |
+| Producer | Emanuel Azenberg, Irving Siders, Marvin A Krauss, William W. Bradley |
 | assistant general manager | Douglas C Baker |
 | general manager | Jose Véga |
 | general press representative | Merle Debuskey |
@@ -331,6 +425,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Henry Velez |
+| Stage Manager | Gene O'Neill, Robert St Clair, Steven Shaw |
 | production manager | Henry Velez |
 | stage manager | Steven Shaw |
 
@@ -342,6 +438,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ronald Ribman |
 | associate to mr. aronstein | Lawrence Metzler |
 | playwright | Ronald Ribman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -370,15 +467,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

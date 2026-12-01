@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-12-22"
   opening: "1984-01-05"
   closing: "1985-05-12"
 counts:
-  previews: null
+  previews: 16
   performances: 566
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,124 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Laila Robins"
+      person_id: "64511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Caroline Lagerfelt"
+      person_id: "14927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Vickery"
+      person_id: "58735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicol Williamson"
+      person_id: "84746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sara Botsford"
+      person_id: "pbp-sarabotsford"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joanna Gleason"
+      person_id: "56082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "D W Moffett"
+      person_id: "20378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steven Weber"
+      person_id: "101730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Todd Waring"
+      person_id: "105258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anthony Fusco"
+      person_id: "pbp-anthonyfusco"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Yeardley Smith"
+      person_id: "112250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Simon Jones"
+      person_id: "100285"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Henry; Max"
+      performer: "Edmond Genest"
+      person_id: "27253"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie; Charlotte"
+      performer: "Leslie Lyles"
+      person_id: "66723"
+      covers: null
+      start: null
+      end: null
+    - character: "Debbie"
+      performer: "Yeardley Smith"
+      person_id: "112250"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy; Brodie"
+      performer: "Todd Waring"
+      person_id: "105258"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Director"
       name: "Mike Nichols"
       person_id: "79625"
     - department: "design"
@@ -139,10 +251,62 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anthea Sylbert"
+      person_id: "6110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Richard Stein"
+      person_id: "pbp-richardstein"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "Icarus Productions"
       person_id: "47976"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Icarus Productions"
+      person_id: "47976"
+    - role: "Producer"
+      name: "Byron Goldman"
+      person_id: "13634"
+    - role: "Producer"
+      name: "Ivan Bloch"
+      person_id: "pbp-ivanbloch"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Michael Codron"
+      person_id: "78543"
+    - role: "Original Producer in London"
+      name: "Michael Codron"
+      person_id: "78543"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -150,8 +314,22 @@ people:
     - role: "assistant stage manager"
       name: "Jane E Cooper"
       person_id: "52546"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Assistant Stage Manager"
+      name: "Jane E Cooper"
+      person_id: "52546"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sarah Inglis"
+      person_id: "98739"
+      character: "Debbie"
+    - role: "Replacement Performer"
+      name: "Campbell Scott"
+      person_id: "14108"
+      character: "Understudy"
 box_office:
   source: null
   first_week: null
@@ -286,11 +464,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -327,7 +502,8 @@ The Real Thing examines the nature of honesty and uses various constructs, inclu
 | Field | Value |
 | --- | --- |
 | Opened | 1984-01-05 |
-| Previewed from | — |
+| Previewed from | 1983-12-22 |
+| Previews | 16 |
 | Closed | 1985-05-12 |
 | Performances | 566 |
 | Intermissions | 0 |
@@ -354,12 +530,36 @@ No pre-Broadway engagement recorded.
 | Henry | Jeremy Irons |
 | Max | Edmond Genest |
 | Max | Kenneth Welsh |
+| Unnamed role | Simon Jones |
+| Unnamed role | Steven Weber |
+| Unnamed role | Todd Waring |
+| Unnamed role | Yeardley Smith |
+| Unnamed role | Caroline Lagerfelt |
+| Unnamed role | D W Moffett |
+| Unnamed role | Joanna Gleason |
+| Unnamed role | John Vickery |
+| Unnamed role | Laila Robins |
+| Unnamed role | Nicol Williamson |
+| Unnamed role | Anthony Fusco |
+| Unnamed role | Sara Botsford |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie; Charlotte | Leslie Lyles | Understudy/Swing |
+| Billy; Brodie | Todd Waring | Understudy/Swing |
+| Debbie | Yeardley Smith | Understudy/Swing |
+| Henry; Max | Edmond Genest | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Debbie | Sarah Inglis | Replacement Performer |
+| Understudy | Campbell Scott | Replacement Performer |
 
 ## Music
 
@@ -369,12 +569,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Nichols |
 | director | Mike Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anthea Sylbert |
+| Hair Design | Richard Stein |
+| Lighting Design | Tharon Musser |
+| Make-Up Design | J Roy Helland |
+| Scenic Design | Tony Walton |
+| Sound Design | Otts Munderloh |
+| Wig Design | Paul Huntley |
 | costume designer | Anthea Sylbert |
 | lighting designer | Tharon Musser |
 | make-up designer | J Roy Helland |
@@ -386,6 +594,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Simon &amp; Kumin Casting, Inc. |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Leslie Butler |
+| Casting | DAVID RUBIN, Mary Goldberg |
+| General Manager | Jose Véga, Robert Kamlot |
+| General Press Representative | Bill Evans |
+| Original Producer in London | Michael Codron |
+| Press Representative | Sandra Manley |
+| Producer | Byron Goldman, Emanuel Azenberg, Icarus Productions, Ivan Bloch, Michael Codron, Roger Berlind, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | DAVID RUBIN |
 | casting (additional casting) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -398,6 +615,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jane E Cooper |
+| Production Stage Manager | Alan Hall |
 | assistant stage manager | Jane E Cooper |
 | production stage manager | Alan Hall |
 
@@ -409,6 +628,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Production Supervisor | Martin Herzer |
+| Speech Consultant | Kristin Linklater, Nora Dunfee |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Tom Stoppard |
 | playwright | Tom Stoppard |
 | production photographer | Martha Swope |
 | production supervisor | Martin Herzer |
@@ -445,14 +669,12 @@ Setting: London in 1982
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

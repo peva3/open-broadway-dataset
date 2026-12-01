@@ -289,6 +289,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lord Sands"
+      performer: "John C Becher"
+      person_id: "57013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Chronicler; The Prologue"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patience"
+      performer: "Marion Evensen"
+      person_id: "74039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garter King of Arms; Sir Harry Guildford"
+      performer: "Arthur P Keegan"
+      person_id: "7222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Griffith; Sir Nicholas Vaux"
+      performer: "Donald Keyes"
+      person_id: "24292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine of Aragon"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess of Norfolk; Ensemble"
+      performer: "Mary Alice Moore"
+      person_id: "75519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady in Waiting to Katherine"
+      performer: "Ruth Neal"
+      person_id: "97337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Rafferty"
+      person_id: "90514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Messenger; Lord Abergavenny"
+      performer: "Robert Rawlings"
+      person_id: "94707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capucius; Second Chronicler"
+      performer: "Eugene Stuckmann"
+      person_id: "32454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archbishop of Canterbury; Ensemble"
+      performer: "Theodore Tenley"
+      person_id: "104204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Surrey; Sergeant of the Guard"
+      performer: "William Windom"
+      person_id: "111717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Surveyor"
+      performer: "Ed Woodhead"
+      person_id: "26648"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -301,6 +399,18 @@ people:
       role: "conductor"
       name: "Max Marlin"
       person_id: "77367"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Conductor"
+      name: "Max Marlin"
+      person_id: "77367"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "choreographer"
       name: "Felicia Sorel"
@@ -313,14 +423,41 @@ people:
       role: "technical director"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "direction"
+      role: "Staging"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Felicia Sorel"
+      person_id: "33588"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "direction"
+      role: "General Press Director"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
     - department: "design"
       role: "scenic designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Design"
       name: "David Ffolkes"
       person_id: "21728"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "American Repertory Theater"
+      person_id: "pbp-americanrepertorytheater"
   crew:
     - role: "assistant stage manager"
       name: "Donald Keyes"
@@ -328,6 +465,18 @@ people:
     - role: "stage manager"
       name: "Thelma Chandler"
       person_id: "104016"
+    - role: "Stage Manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
+    - role: "Stage Manager"
+      name: "Emery Battis"
+      person_id: "30564"
+    - role: "Assistant Stage Manager"
+      name: "Donald Keyes"
+      person_id: "24292"
+    - role: "Assistant Stage Manager"
+      name: "Cavada Humphrey"
+      person_id: "15536"
   orchestra: []
   replacements: []
 box_office:
@@ -408,6 +557,7 @@ sources:
 | --- | --- |
 | Opened | 1946-11-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-02-21 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -424,14 +574,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Messenger | Robert Rawlings |
+| A Messenger; Lord Abergavenny | Robert Rawlings |
 | An Old Lady | Margaret Webster |
 | Ann Bullen | June Duprez |
+| Archbishop of Canterbury; Ensemble | Theodore Tenley |
+| Capucius; Second Chronicler | Eugene Stuckmann |
 | Cardinal Campeius | John Straub |
 | Cardinal Wolsey | Walter Hampden |
 | Cromwell | Eli Wallach |
+| Duchess of Norfolk; Ensemble | Mary Alice Moore |
 | Duke of Buckingham | Richard Waring |
 | Duke of Norfolk | Raymond Greenleaf |
 | Duke of Suffolk | Efrem Zimbalist Jr. |
+| Earl of Surrey; Sergeant of the Guard | William Windom |
 | Ensemble | Theodore Tenley |
 | Ensemble | Thomas Grace |
 | Ensemble | Walter Neal |
@@ -447,13 +602,22 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mary Alice Moore |
 | Ensemble | Michel Corhan |
 | Ensemble | Bart Henderson |
+| Ensemble | James Rafferty |
 | Ensemble | Robert Leser |
 | Ensemble | Ruth Neal |
+| Ensemble; Lady in Waiting to Katherine | Ruth Neal |
+| Ensemble; Surveyor | Ed Woodhead |
+| First Chronicler; The Prologue | Philip Bourneuf |
+| Garter King of Arms; Sir Harry Guildford | Arthur P Keegan |
 | Griffith | Donald Keyes |
+| Griffith; Sir Nicholas Vaux | Donald Keyes |
 | Henry VIII | Victor Jory |
 | Katherine of Aragon | Eva Le Gallienne |
+| Katherine of Aragon | Eva LeGallienne |
 | Lord Chamberlain | Angus Cairns |
 | Lord Sands | John Becher |
+| Lord Sands | John C Becher |
+| Patience | Marion Evensen |
 | Patience | Marion Evenson |
 | Second Chronicler | Eugene Stuckmann |
 | Sergeant of the Guard | William Windom |
@@ -467,10 +631,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Max Marlin |
+| Incidental Music | Lehman Engel |
+| Musical Director | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 | conductor | Max Marlin |
 
@@ -478,6 +649,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Felicia Sorel |
+| General Press Director | Wolfe Kaufman |
+| Staging | Margaret Webster |
+| Technical Director | Paul Morrison |
 | choreographer | Felicia Sorel |
 | director (staging) | Margaret Webster |
 | technical director | Paul Morrison |
@@ -486,12 +661,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Scenic Design | David Ffolkes |
 | scenic designer | David Ffolkes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | John Yorke |
+| Press Representative | Mary Ward |
+| Producer | American Repertory Theater |
 | general manager | John Yorke |
 | press representative | Mary Ward |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -500,6 +680,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Cavada Humphrey, Donald Keyes |
+| Stage Manager | Emery Battis, Thelma Chandler |
 | assistant stage manager | Donald Keyes |
 | stage manager | Thelma Chandler |
 
@@ -511,6 +693,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Orchestra Manager | Sol Gusikoff |
+| Writer | William Shakespeare |
 | orchestra manager | Sol Gusikoff |
 | playwright | William Shakespeare |
 

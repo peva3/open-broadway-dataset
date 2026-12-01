@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-04-05"
   opening: "1991-04-25"
   closing: "1993-01-03"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1991-04-25"
       end: "1993-01-03"
@@ -240,7 +240,256 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Howard McGillin"
+      person_id: "47485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Diedrich Stelljes"
+      person_id: "pbp-diedrichstelljes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "J Austin Eyer"
+      person_id: "49265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lance Robinson"
+      person_id: "64563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marty Thomas"
+      person_id: "75433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kim Moore"
+      person_id: "pbp-kimmoore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laurie Gayle Stephenson"
+      person_id: "65187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Philip Clayton"
+      person_id: "89689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Melody Kay"
+      person_id: "78132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lee Alison Marino"
+      person_id: "pbp-leealisonmarino"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lydia Ooghe"
+      person_id: "pbp-lydiaooghe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amanda Naughton"
+      person_id: "4191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice; Mrs. Winthrop"
+      performer: "Nancy Johnston"
+      person_id: "83509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Priscilla Quinby"
+      person_id: "pbp-priscillaquinby"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Lennox [Alternate]"
+      performer: "Kimberly Mahon"
+      person_id: "63857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jedidiah Cohen"
+      person_id: "pbp-jedidiahcohen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Acosta"
+      person_id: "29477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Audra McDonald"
+      person_id: "7581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian Quinn"
+      person_id: "12932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben"
+      performer: "Thomas Toner"
+      person_id: "104776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Grupper"
+      person_id: "783"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Archibald Craven; Captain Albert Lennox"
+      performer: "Gregory North"
+      person_id: "41997"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Dickon; Fakir; Lieutenant Ian Shaw"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ben; Lieutenant Peter Wright; Major Holmes"
+      performer: "Bill Nolte"
+      person_id: "11226"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Claire; Mrs. Medlock"
+      performer: "Jane Seaman"
+      person_id: "52749"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Alice; Ayah; Martha; Mrs. Winthrop"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      covers: null
+      start: null
+      end: null
+    - character: "Colin"
+      performer: "Joel E Chaiken"
+      person_id: "56574"
+      covers: null
+      start: null
+      end: null
+    - character: "Archibald Craven; Dr. Neville Craven"
+      performer: "Michael DeVries"
+      person_id: "78598"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily; Rose"
+      performer: "Teresa De+Zarn"
+      person_id: "103440"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant Peter Wright; Major Holmes"
+      performer: "Frank Di Pasquale"
+      person_id: "35387"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice; Claire; Martha; Rose"
+      performer: "Betsy Friday"
+      person_id: "10387"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Albert Lennox; Dr. Neville Craven"
+      performer: "Paul Jackel"
+      person_id: "87719"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily"
+      performer: "Nancy Johnston"
+      person_id: "83509"
+      covers: null
+      start: null
+      end: null
+    - character: "Ayah; Mrs. Medlock; Mrs. Winthrop"
+      performer: "Rebecca Judd"
+      person_id: "91875"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Lennox"
+      performer: "Melody Kay"
+      person_id: "78132"
+      covers: null
+      start: null
+      end: null
+    - character: "Archibald Craven"
+      performer: "Peter Samuel"
+      person_id: "89412"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben"
+      performer: "Drew Taylor"
+      person_id: "25836"
+      covers: null
+      start: null
+      end: null
+    - character: "Dickon; Fakir; Lieutenant Ian Shaw"
+      performer: "Alec Timerman"
+      person_id: "2400"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -264,6 +513,26 @@ people:
       role: "orchestrator"
       name: "William D Brohn"
       person_id: "110457"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jeanine Tesori"
+      person_id: "53921"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Michael Kosarin"
+      person_id: "78859"
     - department: "direction"
       role: "choreographer"
       name: "Michael Lichtefeld"
@@ -272,6 +541,14 @@ people:
       role: "director"
       name: "Susan H Schulman"
       person_id: "102102"
+    - department: "direction"
+      role: "Director"
+      name: "Susan H Schulman"
+      person_id: "102102"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Lichtefeld"
+      person_id: "78900"
     - department: "design"
       role: "sound designer"
       name: "Otts Munderloh"
@@ -288,6 +565,54 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mark Fitzgibbons"
+      person_id: "pbp-markfitzgibbons"
+    - department: "design"
+      role: "Senior Assistant Scenic Designer"
+      name: "Joel Reynolds"
+      person_id: "56605"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Judy Galin"
+      person_id: "pbp-judygalin"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Dennis Moyes"
+      person_id: "23057"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Scott Sanders"
+      person_id: "99053"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -295,6 +620,51 @@ people:
     - role: "associate producer"
       name: "Rhoda Mayerson"
       person_id: "92386"
+    - role: "Producer"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - role: "Producer"
+      name: "Rick Steiner"
+      person_id: "93364"
+    - role: "Producer"
+      name: "Frederic H Mayerson"
+      person_id: "36804"
+    - role: "Producer"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "TV Asahi"
+      person_id: "102914"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Senior Associate Producer"
+      name: "Greg C. Mosher"
+      person_id: "pbp-gregcmosher"
+    - role: "Associate Producer"
+      name: "Rhoda Mayerson"
+      person_id: "92386"
+    - role: "Associate Producer"
+      name: "Playhouse Square Center"
+      person_id: "90251"
+    - role: "Associate Producer"
+      name: "Wendell Cherry"
+      person_id: "pbp-wendellcherry"
+    - role: "Associate Producer"
+      name: "Dorothy Cherry"
+      person_id: "24940"
+    - role: "Associate Producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "Associate Producer"
+      name: "126 Second Avenue Corporation"
+      person_id: "pbp-126secondavenuecorporation"
+    - role: "Original Producer"
+      name: "Virginia Stage Company"
+      person_id: "pbp-virginiastagecompany"
   crew:
     - role: "stage manager"
       name: "Maximo Torres"
@@ -305,6 +675,21 @@ people:
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Stage Manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "Stage Manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - role: "Stage Manager"
+      name: "Maximo Torres"
+      person_id: "77462"
+    - role: "Stage Manager"
+      name: "Elisabeth Farwell"
+      person_id: "pbp-elisabethfarwell"
   orchestra:
     - instrument: "percussion"
       performer: "James Saporito"
@@ -350,7 +735,127 @@ people:
       performer: "Susan Jolles"
       person_id: "102115"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Jeanine Tesori"
+      person_id: "53921"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jeffrey Carney"
+      person_id: "54281"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mark Shuman"
+      person_id: "74803"
+      chair: null
+    - instrument: "Cello"
+      performer: "Maria Kitsopoulous"
+      person_id: "73103"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Leise Anschuetz Paer"
+      person_id: "65867"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kate Dennis"
+      person_id: "pbp-katedennis"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kaitilin Mahoney"
+      person_id: "61698"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Kevin Kuhn"
+      person_id: "63658"
+      chair: null
+    - instrument: "Harp"
+      performer: "Susan Jolles"
+      person_id: "102115"
+      chair: null
+    - instrument: "Percussion"
+      performer: "James Saporito"
+      person_id: "52129"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Matt Finders"
+      person_id: "76579"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Neil Balm"
+      person_id: "84100"
+      chair: null
+    - instrument: "Viola"
+      performer: "Julien Barber"
+      person_id: "61259"
+      chair: null
+    - instrument: "Violins"
+      performer: "Ann Labin"
+      person_id: "5321"
+      chair: null
+    - instrument: "Violins"
+      performer: "Yong Tae Kim"
+      person_id: "pbp-yongtaekim"
+      chair: null
+    - instrument: "Violins"
+      performer: "Jean \"Rudy\" Perrault"
+      person_id: "pbp-jeanrudyperrault"
+      chair: null
+    - instrument: "Violins"
+      performer: "Cecelia Hobbs Gardner"
+      person_id: "15554"
+      chair: null
+    - instrument: "Violins"
+      performer: "Evan Johnson"
+      person_id: "pbp-evanjohnson"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Vicki Bodner"
+      person_id: "107091"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Keith Underwood"
+      person_id: "63031"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael Brien Watson"
+      person_id: "pbp-michaelbrienwatson"
+      character: "Captain Albert Lennox"
+    - role: "Replacement Performer"
+      name: "Parker Conrad"
+      person_id: "pbp-parkerconrad"
+      character: "Colin"
+    - role: "Replacement Performer"
+      name: "Laurie Gayle Stephenson"
+      person_id: "65187"
+      character: "Lily"
+    - role: "Replacement Performer"
+      name: "Amanda Naughton"
+      person_id: "4191"
+      character: "Martha"
+    - role: "Replacement Performer"
+      name: "Kimberly Mahon"
+      person_id: "63857"
+      character: "Mary Lennox"
+    - role: "Replacement Performer"
+      name: "Betsy Friday"
+      person_id: "10387"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Priscilla Quinby"
+      person_id: "pbp-priscillaquinby"
+      character: "Swing; Alice; Mrs. Medlock; Rose"
+    - role: "Replacement Performer"
+      name: "Romain Frugé"
+      person_id: "95568"
+      character: "Swing; Dickon; Fakir; Lieutenant Ian Shaw"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1991-04-07"
@@ -944,11 +1449,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -974,7 +1477,7 @@ sources:
 
 # The Secret Garden
 
-*Original musical · opened 25 April 1991 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 25 April 1991 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -987,12 +1490,13 @@ An entirely different musical version of the novel, book and music written by th
 | Field | Value |
 | --- | --- |
 | Opened | 1991-04-25 |
-| Previewed from | — |
+| Previewed from | 1991-04-05 |
+| Previews | unknown |
 | Closed | 1993-01-03 |
 | Performances | 709 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1004,9 +1508,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice | Nancy Johnston |
+| Alice; Mrs. Winthrop | Nancy Johnston |
 | Archibald Craven | Greg Zerkle |
 | Archibald Craven | Mandy Patinkin |
 | Ayah | Patricia Phillips |
+| Ben | Thomas Toner |
 | Ben | Tom Toner |
 | Betsy | Betsy Friday |
 | Captain Albert Lennox | Michael DeVries |
@@ -1025,6 +1531,7 @@ No pre-Broadway engagement recorded.
 | Mary Lennox | Daisy Eagan |
 | Mary Lennox | Kimberly Mahon |
 | Mary Lennox | Melody Kay |
+| Mary Lennox [Alternate] | Kimberly Mahon |
 | Mrs. Medlock | Barbara Rosenblat |
 | Performer | Bill Nolte |
 | Performer | Jane Seaman |
@@ -1032,18 +1539,72 @@ No pre-Broadway engagement recorded.
 | Performer | Kevin Ligon |
 | Rose | Kay Walbye |
 | Timothy | Alec Timerman |
+| Unnamed role | Brian Quinn |
+| Unnamed role | Elizabeth Acosta |
+| Unnamed role | Amanda Naughton |
+| Unnamed role | Howard McGillin |
+| Unnamed role | J Austin Eyer |
+| Unnamed role | Lance Robinson |
+| Unnamed role | Laurie Gayle Stephenson |
+| Unnamed role | Marty Thomas |
+| Unnamed role | Audra McDonald |
+| Unnamed role | Melody Kay |
+| Unnamed role | Adam Grupper |
+| Unnamed role | Philip Clayton |
+| Unnamed role | Diedrich Stelljes |
+| Unnamed role | Jedidiah Cohen |
+| Unnamed role | Kim Moore |
+| Unnamed role | Lee Alison Marino |
+| Unnamed role | Lydia Ooghe |
+| Unnamed role | Priscilla Quinby |
 | William | Frank Di Pasquale |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice; Claire; Martha; Rose | Betsy Friday | Understudy/Swing |
+| Archibald Craven | Peter Samuel | Understudy/Swing |
+| Archibald Craven; Captain Albert Lennox | Gregory North | Understudy/Swing |
+| Archibald Craven; Dr. Neville Craven | Michael DeVries | Understudy/Swing |
+| Ayah; Mrs. Medlock; Mrs. Winthrop | Rebecca Judd | Understudy/Swing |
+| Ben | Drew Taylor | Understudy/Swing |
+| Captain Albert Lennox; Dr. Neville Craven | Paul Jackel | Understudy/Swing |
+| Colin | Joel E Chaiken | Understudy/Swing |
+| Dickon; Fakir; Lieutenant Ian Shaw | Alec Timerman | Understudy/Swing |
+| Lieutenant Peter Wright; Major Holmes | Frank Di Pasquale | Understudy/Swing |
+| Lily | Nancy Johnston | Understudy/Swing |
+| Lily; Rose | Teresa De+Zarn | Understudy/Swing |
+| Mary Lennox | Melody Kay | Understudy/Swing |
+| Swing; Alice; Ayah; Martha; Mrs. Winthrop | Jennifer Smith | Understudy/Swing |
+| Swing; Ben; Lieutenant Peter Wright; Major Holmes | Bill Nolte | Understudy/Swing |
+| Swing; Claire; Mrs. Medlock | Jane Seaman | Understudy/Swing |
+| Swing; Dickon; Fakir; Lieutenant Ian Shaw | Kevin Ligon | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Albert Lennox | Michael Brien Watson | Replacement Performer |
+| Colin | Parker Conrad | Replacement Performer |
+| Lily | Laurie Gayle Stephenson | Replacement Performer |
+| Martha | Amanda Naughton | Replacement Performer |
+| Mary Lennox | Kimberly Mahon | Replacement Performer |
+| Swing | Betsy Friday | Replacement Performer |
+| Swing; Alice; Mrs. Medlock; Rose | Priscilla Quinby | Replacement Performer |
+| Swing; Dickon; Fakir; Lieutenant Ian Shaw | Romain Frugé | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jeanine Tesori |
+| Conductor | Michael Kosarin |
+| Music Orchestrator | William David Brohn |
+| Musical Director | Michael Kosarin |
+| Vocal Arrangements | Michael Kosarin |
 | associate conductor | Jeanine Levenson |
 | composer | Lucy Simon |
 | lyricist | Marsha Norman |
@@ -1054,6 +1615,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Lichtefeld |
+| Director | Susan H Schulman |
 | choreographer | Michael Lichtefeld |
 | director | Susan H Schulman |
 
@@ -1061,6 +1624,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Douglas Cox |
+| Assistant Scenic Design | Dennis Moyes, Judy Galin, Mark Fitzgibbons |
+| Assistant Sound Design | Scott Sanders |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Robert DiNiro |
+| Lighting Design | Tharon Musser |
+| Make-Up Design | Robert DiNiro |
+| Scenic Design | Heidi Ettinger |
+| Senior Assistant Scenic Designer | Joel Reynolds |
+| Sound Design | Otts Munderloh |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Tharon Musser |
 | make-up designer | Robert DiNiro |
@@ -1070,6 +1643,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Advertising Art and Graphics | Doug Johnson |
+| Associate Producer | 126 Second Avenue Corporation, Dorothy Cherry, Margo Lion, Playhouse Square Center, Rhoda Mayerson, Wendell Cherry |
+| Casting | Wendy Ettinger |
+| Company Manager | Sandra Carlson |
+| General Manager | David, Strong, Warner, Inc. |
+| Marketing Consultant | Margery Singer |
+| Original Producer | Virginia Stage Company |
+| Press Representative | Adrian Bryan Brown |
+| Producer | Elizabeth Williams, Frederic H Mayerson, Heidi Ettinger, Jujamcyn Theaters, Rick Steiner, TV Asahi, The+Dodgers |
+| Senior Associate Producer | Greg C. Mosher |
 | advertising | Grey Entertainment & Media |
 | associate producer | Rhoda Mayerson |
 | casting | Wendy Ettinger |
@@ -1083,6 +1667,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Peter Fulbright |
+| Production Stage Manager | Perry Cline |
+| Stage Manager | Elisabeth Farwell, Frank Lombardi, Maximo Torres |
 | production manager | Peter Fulbright |
 | production stage manager | Perry Cline |
 | stage manager | Maximo Torres |
@@ -1091,6 +1678,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Jeffrey Carney |
+| Cello | Maria Kitsopoulous, Mark Shuman |
+| French Horn | Kaitilin Mahoney, Kate Dennis, Leise Anschuetz Paer |
+| Guitar | Kevin Kuhn |
+| Harp | Susan Jolles |
+| Keyboard | Jeanine Tesori |
+| Percussion | James Saporito |
+| Trombone | Matt Finders |
+| Trumpet | Neil Balm |
+| Viola | Julien Barber |
+| Violins | Ann Labin, Cecelia Hobbs Gardner, Evan Johnson, Jean "Rudy" Perrault, Yong Tae Kim |
+| Woodwinds | Andrew Sterman, Don McGeen, Keith Underwood, Vicki Bodner |
 | bass | Jeffrey Carney |
 | cello | Mark Shuman |
 | french horn | Leise Anschuetz Paer |
@@ -1107,6 +1706,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel | Frances Hodgson Burnett |
+| Book | Marsha Norman |
+| Concert Master | Dale Stuckenbruck |
+| Dance Arrangements | Jeanine Tesori |
+| Hammered Dulcimer | Steve Schneider |
+| Lyrics | Marsha Norman |
+| Music | Lucy Simon |
+| Musical Coordinator | John Miller |
+| Rehearsal Pianist | John Boswell, Paul Ford |
 | concert master | Dale Stuckenbruck |
 | musical coordinator | John Miller |
 | rehearsal pianist | Paul Ford |
@@ -1156,12 +1764,9 @@ This synopsis describes the original Broadway production; the reworked London pr
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

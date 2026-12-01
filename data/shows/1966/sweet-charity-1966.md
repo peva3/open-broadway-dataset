@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-01-18"
   opening: "1966-01-29"
   closing: "1967-07-15"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1966-01-29"
       end: "1967-07-15"
@@ -247,7 +247,189 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Charity"
+      performer: "Gwen Verdon"
+      person_id: "42421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Helen Gallagher"
+      person_id: "45199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike; Dark Glasses; Ensemble"
+      performer: "Michael Davis"
+      person_id: "78590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Eddie; Ballplayer; Ensemble"
+      performer: "Eddie Gasper"
+      person_id: "26738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barney; Ensemble; Second Cop"
+      performer: "David Gold"
+      person_id: "pbp-davidgold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen; Ensemble"
+      performer: "Carmen Morales"
+      person_id: "14636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Harold; Ballplayer; Ensemble; Policeman"
+      performer: "Harold Pierson"
+      person_id: "43397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marie Wallace"
+      person_id: "73749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosie; Career Girl"
+      performer: "Barbara Sharma"
+      person_id: "8385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carolyn Kirsch"
+      person_id: "15031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manfred; Ensemble; Married Couple (man)"
+      performer: "Bud Vest"
+      person_id: "13390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Vita"
+      person_id: "79264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman; First Cop"
+      performer: "John Wheeler"
+      person_id: "58825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Good Fairy; Receptionist; Woman with Hat"
+      performer: "Ruth Buzzi"
+      person_id: "97079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Married Couple (woman); Old Maid"
+      performer: "Elaine Cancilla"
+      person_id: "28854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ice Cream Vendor"
+      performer: "Gene Foote"
+      person_id: "37935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorman; Ensemble"
+      performer: "IW Klein"
+      person_id: "47886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Young Spanish Man"
+      performer: "Lee Roy Reams"
+      person_id: "65718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Football Player"
+      performer: "John Sharpe"
+      person_id: "58541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bystander; Waiter"
+      performer: "John Stratton"
+      person_id: "58618"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nickie"
+      performer: "Elaine Cancilla"
+      person_id: "28854"
+      covers: null
+      start: null
+      end: null
+    - character: "Career Girl; Rosie"
+      performer: "Suzanne Charny"
+      person_id: "102316"
+      covers: null
+      start: null
+      end: null
+    - character: "Vittorio Vidal"
+      performer: "Michael Davis"
+      person_id: "78590"
+      covers: null
+      start: null
+      end: null
+    - character: "Charity"
+      performer: "Helen Gallagher"
+      person_id: "45199"
+      covers: null
+      start: null
+      end: null
+    - character: "Ursula"
+      performer: "Charlene Ryan"
+      person_id: "15845"
+      covers: null
+      start: null
+      end: null
+    - character: "Helene"
+      performer: "Barbara Sharma"
+      person_id: "8385"
+      covers: null
+      start: null
+      end: null
+    - character: "Oscar"
+      performer: "John Stratton"
+      person_id: "58618"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -267,6 +449,18 @@ people:
       role: "orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Musical Director"
+      name: "Fred Werner"
+      person_id: "36710"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jack Lee"
+      person_id: "50412"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "direction"
       role: "director"
       name: "Bob Fosse"
@@ -275,6 +469,14 @@ people:
       role: "assistant to the choreographer"
       name: "Robert Tucker"
       person_id: "94909"
+    - department: "direction"
+      role: "Director"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bob Fosse"
+      person_id: "11992"
     - department: "design"
       role: "scenic designer"
       name: "Robert Randolph"
@@ -283,11 +485,37 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Miss Verdon's Hair"
+      name: "Romaine Green"
+      person_id: "95573"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "John Bowab"
+      person_id: "56939"
+    - role: "Producer"
+      name: "Fryer Carr &amp; Harris Inc"
+      person_id: "pbp-fryercarrampharrisinc"
+    - role: "Associate Producer"
       name: "John Bowab"
       person_id: "56939"
   crew:
@@ -297,8 +525,84 @@ people:
     - role: "production manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "Production Manager"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Stage Manager"
+      name: "Paul Phillips"
+      person_id: "87907"
+    - role: "Stage Manager"
+      name: "Nick Malekos"
+      person_id: "84689"
+    - role: "Stage Manager"
+      name: "Michael Sinclair"
+      person_id: "79182"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Curtis Hood"
+      person_id: "20135"
+      character: "Ballplayer; Ensemble"
+    - role: "Replacement Performer"
+      name: "David Gold"
+      person_id: "pbp-davidgold"
+      character: "Daddy Johann Sebastian Brubeck"
+    - role: "Replacement Performer"
+      name: "Carolyn Kirsch"
+      person_id: "15031"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Frank DeSal"
+      person_id: "35375"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ilona Simon"
+      person_id: "48152"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Annie McGreevey"
+      person_id: "6063"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mickey Gunnersen"
+      person_id: "79484"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ray Chabeau"
+      person_id: "91479"
+      character: "Ensemble; Football Player"
+    - role: "Replacement Performer"
+      name: "Ronn Forella"
+      person_id: "95841"
+      character: "Ensemble; Ice Cream Vendor"
+    - role: "Replacement Performer"
+      name: "Michael Vita"
+      person_id: "79264"
+      character: "Ensemble; Married Couple (man); Vittorio Vidal"
+    - role: "Replacement Performer"
+      name: "Louise Quick"
+      person_id: "69585"
+      character: "Ensemble; Rosie"
+    - role: "Replacement Performer"
+      name: "Lynn Gay Lorino"
+      person_id: "70436"
+      character: "Ensemble; Shopper; Ursula"
+    - role: "Replacement Performer"
+      name: "Dennis Nahat"
+      person_id: "23059"
+      character: "Ensemble; Young Spanish Man"
+    - role: "Replacement Performer"
+      name: "Alice Evans"
+      person_id: "3250"
+      character: "Good Fairy; Receptionist; Woman with Hat"
+    - role: "Replacement Performer"
+      name: "Charlene Ryan"
+      person_id: "15845"
+      character: "Helene"
+    - role: "Replacement Performer"
+      name: "Michael Davis"
+      person_id: "78590"
+      character: "Man with Dog"
 box_office:
   source: null
   first_week: null
@@ -465,11 +769,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -494,7 +796,7 @@ sources:
 
 # Sweet Charity
 
-*Original musical · opened 29 January 1966 at the Palace Theatre (Broadway), New York*
+*Original musical · opened 29 January 1966 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -506,12 +808,13 @@ The musical premiered on Broadway in 1966, where it was nominated for nine Tony 
 | Field | Value |
 | --- | --- |
 | Opened | 1966-01-29 |
-| Previewed from | — |
+| Previewed from | 1966-01-18 |
+| Previews | unknown |
 | Closed | 1967-07-15 |
 | Performances | 608 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -524,11 +827,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ballplayer | Eddie Gasper |
 | Ballplayer | Harold Pierson |
+| Barney; Ensemble; Second Cop | David Gold |
+| Brother Eddie; Ballplayer; Ensemble | Eddie Gasper |
+| Brother Harold; Ballplayer; Ensemble; Policeman | Harold Pierson |
+| Bystander; Waiter | John Stratton |
 | Career Girl | Barbara Sharma |
 | Carmen | Carmen Morales |
+| Carmen; Ensemble | Carmen Morales |
+| Charity | Gwen Verdon |
 | Charity Hope Valentine | Gwen Verdon |
 | Daddy Johann Sebastian Brubeck | Arnold Soboloff |
 | Dark Glasses/Mike | Michael Davis |
+| Doorman; Ensemble | IW Klein |
 | Ensemble | Suzanne Charny |
 | Ensemble | Betsy Dickerson |
 | Ensemble | Charlene Ryan |
@@ -540,15 +850,28 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kathryn Doby |
 | Ensemble | Mary Louise |
 | Ensemble | Patrick Heim |
+| Ensemble; Football Player | John Sharpe |
+| Ensemble; Ice Cream Vendor | Gene Foote |
+| Ensemble; Married Couple (woman); Old Maid | Elaine Cancilla |
+| Ensemble; Young Spanish Man | Lee Roy Reams |
 | First Cop/Herman | John Wheeler |
 | Football Player | John Sharpe |
+| Good Fairy; Receptionist; Woman with Hat | Ruth Buzzi |
 | Helene | Thelma Oliver |
+| Herman; First Cop | John Wheeler |
 | Ice Cream Vendor | Gene Foote |
+| Manfred; Ensemble; Married Couple (man) | Bud Vest |
 | Married Couple (man) | Bud Vest |
+| Mike; Dark Glasses; Ensemble | Michael Davis |
 | Nickie | Helen Gallagher |
 | Old Maid | Elaine Cancilla |
 | Oscar | John McMartin |
 | Receptionist | Ruth Buzzi |
+| Rosie; Career Girl | Barbara Sharma |
+| Unnamed role | Carolyn Kirsch |
+| Unnamed role | Helen Gallagher |
+| Unnamed role | Marie Wallace |
+| Unnamed role | Michael Vita |
 | Ursula | Sharon Ritchie |
 | Vittorio Vidal | James Luisi |
 | Waiter | John Stratton |
@@ -558,12 +881,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Career Girl; Rosie | Suzanne Charny | Understudy/Swing |
+| Charity | Helen Gallagher | Understudy/Swing |
+| Helene | Barbara Sharma | Understudy/Swing |
+| Nickie | Elaine Cancilla | Understudy/Swing |
+| Oscar | John Stratton | Understudy/Swing |
+| Ursula | Charlene Ryan | Understudy/Swing |
+| Vittorio Vidal | Michael Davis | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ballplayer; Ensemble | Curtis Hood | Replacement Performer |
+| Daddy Johann Sebastian Brubeck | David Gold | Replacement Performer |
+| Ensemble | Carolyn Kirsch | Replacement Performer |
+| Ensemble | Frank DeSal | Replacement Performer |
+| Ensemble | Ilona Simon | Replacement Performer |
+| Ensemble | Annie McGreevey | Replacement Performer |
+| Ensemble | Mickey Gunnersen | Replacement Performer |
+| Ensemble; Football Player | Ray Chabeau | Replacement Performer |
+| Ensemble; Ice Cream Vendor | Ronn Forella | Replacement Performer |
+| Ensemble; Married Couple (man); Vittorio Vidal | Michael Vita | Replacement Performer |
+| Ensemble; Rosie | Louise Quick | Replacement Performer |
+| Ensemble; Shopper; Ursula | Lynn Gay Lorino | Replacement Performer |
+| Ensemble; Young Spanish Man | Dennis Nahat | Replacement Performer |
+| Good Fairy; Receptionist; Woman with Hat | Alice Evans | Replacement Performer |
+| Helene | Charlene Ryan | Replacement Performer |
+| Man with Dog | Michael Davis | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Ralph Burns |
+| Musical Director | Fred Werner, Jack Lee |
 | composer | Cy Coleman |
 | dance music arranger | Fred Werner |
 | lyricist | Dorothy Fields |
@@ -573,6 +927,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bob Fosse |
+| Director | Bob Fosse |
 | assistant to the choreographer | Robert Tucker |
 | director | Bob Fosse |
 
@@ -580,6 +936,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Hair Design | Ronald Demann |
+| Lighting Design | Robert Randolph |
+| Miss Verdon's Hair | Romaine Green |
+| Scenic Design | Robert Randolph |
 | hair designer | Ronald De Mann |
 | scenic designer | Robert Randolph |
 
@@ -587,6 +948,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Press Representative | Fred Weterick |
+| Associate Producer | John Bowab |
+| Company Manager | Sam Pagliaro |
+| General Manager | Joseph Harris |
+| Press Representative | Betty Lee Hunt |
+| Producer | Fryer Carr &amp; Harris Inc |
 | advertising | Fred Golden |
 | associate press representative | Fred Weterick |
 | associate producer | John Bowab |
@@ -600,6 +968,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Robert Linden |
+| Stage Manager | Michael Sinclair, Nick Malekos, Paul Phillips |
 | production manager | Robert Linden |
 | stage manager | Michael Sinclair |
 
@@ -611,6 +981,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the screenplay "Nights of Cabiria" by | Federico Fellini |
+| Book | Neil Simon |
+| Conception | Bob Fosse |
+| Dance Arrangements | Fred Werner |
+| Dance Captain | Ray Chabeau |
+| Lyrics | Dorothy Fields |
+| Music | Cy Coleman |
 | bookwriter | Neil Simon |
 | conceiver | Bob Fosse |
 | costumes | Irene Sharaff |
@@ -654,14 +1031,13 @@ After being trapped in a broken elevator, Oscar and Charity are finally rescued 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

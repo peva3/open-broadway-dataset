@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1928-01-20"
       end: null
@@ -87,10 +87,17 @@ people:
       role: "director"
       name: "William H. Harris Jr."
       person_id: "110752"
+    - department: "direction"
+      role: "Director"
+      name: "William Harris, Jr."
+      person_id: "pbp-williamharrisjr"
   producers:
     - role: "producer"
       name: "William H. Harris Jr."
       person_id: "110752"
+    - role: "Producer"
+      name: "William Harris, Jr."
+      person_id: "pbp-williamharrisjr"
   crew: []
   orchestra: []
   replacements: []
@@ -149,7 +156,7 @@ sources:
 
 # A Distant Drum
 
-*Original play · opened 20 January 1928 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 20 January 1928 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -157,11 +164,12 @@ sources:
 | --- | --- |
 | Opened | 1928-01-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -186,6 +194,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -194,6 +206,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Harris, Jr. |
 | director | William H. Harris Jr. |
 
 ## Design
@@ -204,6 +217,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | William Harris, Jr. |
 | producer | William H. Harris Jr. |
 
 ## Stage Crew
@@ -218,6 +232,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Vincent Lawrence |
 | playwright | Vincent Lawrence |
 
 ## Box Office

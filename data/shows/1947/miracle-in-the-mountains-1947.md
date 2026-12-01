@@ -283,12 +283,30 @@ people:
       role: "director"
       name: "Ferenc Molnár"
       person_id: "33674"
+    - department: "direction"
+      role: "Director"
+      name: "Ferenc Molnár"
+      person_id: "33674"
     - department: "design"
       role: "costume designer"
       name: "Robert Davison"
       person_id: "93965"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Davison"
+      person_id: "93965"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Davison"
+      person_id: "93965"
   producers:
     - role: "producer"
+      name: "Harrison Woodhull"
+      person_id: "43695"
+    - role: "Producer"
+      name: "Archer King"
+      person_id: "6444"
+    - role: "Producer"
       name: "Harrison Woodhull"
       person_id: "43695"
   crew: []
@@ -356,6 +374,7 @@ sources:
 | --- | --- |
 | Opened | 1947-04-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-04-26 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -413,6 +432,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -421,18 +444,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ferenc Molnár |
 | director | Ferenc Molnár |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Davison |
+| Scenic Design | Robert Davison |
 | costume designer | Robert Davison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Archer King, Harrison Woodhull |
 | producer | Harrison Woodhull |
 
 ## Stage Crew
@@ -447,6 +474,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ferenc Molnár |
 | playwright | Ferenc Molnár |
 
 ## Box Office

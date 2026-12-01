@@ -72,7 +72,96 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hannah"
+      performer: "Barbara Cornett"
+      person_id: "pbp-barbaracornett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Berry"
+      performer: "Lou Cutell"
+      person_id: "pbp-loucutell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Armstrong"
+      performer: "Robert Darnell"
+      person_id: "93960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Rutledge"
+      performer: "Judy Foster"
+      person_id: "60779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seth"
+      performer: "Ralston+ Hill+"
+      person_id: "91236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John McNeil"
+      performer: "Ray Hyson"
+      person_id: "91544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josh"
+      performer: "Ken Kercheval"
+      person_id: "63176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie"
+      performer: "Joan Kibrig"
+      person_id: "55946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bowling Green"
+      performer: "Tom Noel"
+      person_id: "pbp-tomnoel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ninian Edwards"
+      performer: "Dan Resin"
+      person_id: "20733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abe Lincoln"
+      performer: "Darrell Sandeen"
+      person_id: "21318"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Barbara Cornett"
+      person_id: "pbp-barbaracornett"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Ralston+ Hill+"
+      person_id: "91236"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -84,15 +173,54 @@ people:
       role: "composer"
       name: "Victor Ziskin"
       person_id: "107270"
+    - department: "music"
+      role: "Musical Director"
+      name: "Victor Ziskin"
+      person_id: "107270"
     - department: "direction"
       role: "choreographer"
       name: "Rhoda Levine"
       person_id: "92384"
+    - department: "direction"
+      role: "Director"
+      name: "Jay Harnick"
+      person_id: "53285"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rhoda Levine"
+      person_id: "92384"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
   producers:
     - role: "producer"
       name: "Little Golden Theatre"
       person_id: "68103"
-  crew: []
+    - role: "Producer"
+      name: "Arthur Shimkin"
+      person_id: "pbp-arthurshimkin"
+    - role: "Original Producer"
+      name: "Little Golden Theatre"
+      person_id: "68103"
+  crew:
+    - role: "Production Manager"
+      name: "John Allen"
+      person_id: "56762"
+    - role: "Stage Manager"
+      name: "William Falkner"
+      person_id: "pbp-williamfalkner"
+    - role: "Stage Manager"
+      name: "Robert Darnell"
+      person_id: "93960"
   orchestra: []
   replacements: []
 box_office:
@@ -124,14 +252,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -157,6 +282,7 @@ sources:
 | --- | --- |
 | Opened | 1961-04-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-05-06 |
 | Performances | 27 |
 | Intermissions | 1 |
@@ -172,23 +298,42 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abe Lincoln | Darrell Sandeen |
+| Ann Rutledge | Judy Foster |
+| Bowling Green | Tom Noel |
+| Hannah | Barbara Cornett |
+| Jack Armstrong | Robert Darnell |
+| John McNeil | Ray Hyson |
+| Josh | Ken Kercheval |
+| Minnie | Joan Kibrig |
+| Ninian Edwards | Dan Resin |
 | Performer | Travis Hudson |
 | Performer | Darrell Sandeen |
 | Performer | Jack Blackton |
 | Performer | Jack Kauflin |
 | Performer | Ray Hyson |
 | Performer | Robert Darnell |
+| Seth | Ralston+ Hill+ |
+| William Berry | Lou Cutell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Ralston+ Hill+ | Understudy/Swing |
+| Understudy | Barbara Cornett | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Victor Ziskin |
 | composer | Victor Ziskin |
 | lyricist | Arnold Sundgaard |
 
@@ -196,21 +341,33 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Rhoda Levine |
+| Director | Jay Harnick |
 | choreographer | Rhoda Levine |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Fred Voelpel |
+| Lighting Design | Fred Voelpel |
+| Scenic Design | Fred Voelpel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Original Producer | Little Golden Theatre |
+| Press Representative | Edwin Douglass, Howard Atlee, Jane Randall, Lawrence Witchel, Ruth Gage |
+| Producer | Arthur Shimkin |
 | producer | Little Golden Theatre |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | John Allen |
+| Stage Manager | Robert Darnell, William Falkner |
 
 ## Orchestra
 
@@ -220,6 +377,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | John Allen, Richard N Bernstein |
+| Lyrics | Joan Javits |
+| Music | Victor Ziskin |
+| Special Dialogue and Lyrics | Arnold Sundgaard |
 | bookwriter | Richard N Bernstein |
 
 ## Box Office
@@ -241,16 +402,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

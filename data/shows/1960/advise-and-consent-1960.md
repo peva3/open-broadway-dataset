@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1960-11-16"
   opening: "1960-11-17"
   closing: "1961-06-20"
 counts:
-  previews: null
+  previews: 2
   performances: 212
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1960-11-17"
       end: "1961-06-20"
@@ -261,12 +261,122 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Van Ackerman"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsman Three; Senate Clerk"
+      performer: "John Boyd"
+      person_id: "56945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator, Guard, Page, Aide, etc."
+      performer: "David Elliot"
+      person_id: "pbp-davidelliot"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsman One; Rally Speaker"
+      performer: "Vince O'Brien"
+      person_id: "107383"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bob Munson; William A. Huntington"
+      performer: "Conrad Bain"
+      person_id: "19492"
+      covers: null
+      start: null
+      end: null
+    - character: "Danta; Winthrop"
+      performer: "John Boyd"
+      person_id: "56945"
+      covers: null
+      start: null
+      end: null
+    - character: "The President of the U.S."
+      performer: "Wilson Brooks"
+      person_id: "111876"
+      covers: null
+      start: null
+      end: null
+    - character: "Claire Munson; Liz"
+      performer: "Peggy Fenn"
+      person_id: "88548"
+      covers: null
+      start: null
+      end: null
+    - character: "Mabel Anderson"
+      performer: "Joan Hotchkis"
+      person_id: "55931"
+      covers: null
+      start: null
+      end: null
+    - character: "Orrin Knox"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      covers: null
+      start: null
+      end: null
+    - character: "August"
+      performer: "Clarence Kavanaugh"
+      person_id: "18629"
+      covers: null
+      start: null
+      end: null
+    - character: "Herbert Gelman"
+      performer: "Leslie Litomy"
+      person_id: "66720"
+      covers: null
+      start: null
+      end: null
+    - character: "Calloway; Richardson; Van Ackerman"
+      performer: "Vince O'Brien"
+      person_id: "107383"
+      covers: null
+      start: null
+      end: null
+    - character: "De Wilton; Newsman One; Newsman Three; Newsman Two"
+      performer: "Frank Roberts"
+      person_id: "35903"
+      covers: null
+      start: null
+      end: null
+    - character: "Brig Anderson"
+      performer: "Michael Ryan"
+      person_id: "79136"
+      covers: null
+      start: null
+      end: null
+    - character: "Seab Cooley"
+      performer: "Tom Shirley"
+      person_id: "105615"
+      covers: null
+      start: null
+      end: null
+    - character: "Vice President"
+      performer: "Wynn Wright"
+      person_id: "112166"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Franklin Schaffner"
+      person_id: "36198"
+    - department: "direction"
+      role: "Director"
       name: "Franklin Schaffner"
       person_id: "36198"
     - department: "design"
@@ -285,6 +395,26 @@ people:
       role: "scenic designer"
       name: "Rouben Ter Arutunian"
       person_id: "96433"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Boxer"
+      person_id: "56944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Sound Design"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -295,6 +425,15 @@ people:
     - role: "producer"
       name: "Robert Fryer"
       person_id: "94126"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Lawrence Carr"
+      person_id: "65265"
+    - role: "Associate Producer"
+      name: "Theatrical Interests Plan, Inc."
+      person_id: "pbp-theatricalinterestsplaninc"
   crew:
     - role: "assistant stage manager"
       name: "Frank Roberts"
@@ -302,8 +441,21 @@ people:
     - role: "production stage manager"
       name: "Ross Bowman"
       person_id: "96385"
+    - role: "Production Stage Manager"
+      name: "Ross Bowman"
+      person_id: "96385"
+    - role: "Assistant Stage Manager"
+      name: "Arnold Margolin"
+      person_id: "pbp-arnoldmargolin"
+    - role: "Assistant Stage Manager"
+      name: "Frank Roberts"
+      person_id: "35903"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jessica Walter"
+      person_id: "55211"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -348,11 +500,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -377,7 +526,7 @@ sources:
 
 # Advise and Consent
 
-*Original play · opened 17 November 1960 at the Cort Theatre (Broadway), New York*
+*Original play · opened 17 November 1960 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -389,12 +538,13 @@ The novel spent 102 weeks on The New York Times Best Seller list, won the Pulitz
 | Field | Value |
 | --- | --- |
 | Opened | 1960-11-17 |
-| Previewed from | — |
+| Previewed from | 1960-11-16 |
+| Previews | 2 |
 | Closed | 1961-06-20 |
 | Performances | 212 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -416,6 +566,8 @@ No pre-Broadway engagement recorded.
 | Liz | Joan Hotchkis |
 | Mabel Anderson | Sally Kemp |
 | Newsman One | Vince O'Brien |
+| Newsman One; Rally Speaker | Vince O'Brien |
+| Newsman Three; Senate Clerk | John Boyd |
 | Newsman Two | Frank Roberts |
 | Newsman Two | Michael Ryan |
 | Orrin Knox | Ed Begley |
@@ -433,8 +585,10 @@ No pre-Broadway engagement recorded.
 | Senator, Guard, Page, Aide, etc. | James P Truax |
 | Senator, Guard, Page, Aide, etc. | Kayton Nesbitt |
 | Senator, Guard, Page, Aide, etc. | Richard Dickens |
+| Senator, Guard, Page, Aide, etc. | David Elliot |
 | The President of the U.S. | Judson Laire |
 | Van Ackerman | Kevin McCarthy |
+| Van Ackerman | Kevin Mccarthy |
 | Vice President | Tom Shirley |
 | William A. Huntington | Staats Cotsworth |
 | Winthrop | Conrad Bain |
@@ -443,7 +597,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| August | Clarence Kavanaugh | Understudy/Swing |
+| Bob Munson; William A. Huntington | Conrad Bain | Understudy/Swing |
+| Brig Anderson | Michael Ryan | Understudy/Swing |
+| Calloway; Richardson; Van Ackerman | Vince O'Brien | Understudy/Swing |
+| Claire Munson; Liz | Peggy Fenn | Understudy/Swing |
+| Danta; Winthrop | John Boyd | Understudy/Swing |
+| De Wilton; Newsman One; Newsman Three; Newsman Two | Frank Roberts | Understudy/Swing |
+| Herbert Gelman | Leslie Litomy | Understudy/Swing |
+| Mabel Anderson | Joan Hotchkis | Understudy/Swing |
+| Orrin Knox | Barnard Hughes | Understudy/Swing |
+| Seab Cooley | Tom Shirley | Understudy/Swing |
+| The President of the U.S. | Wilson Brooks | Understudy/Swing |
+| Vice President | Wynn Wright | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Jessica Walter | Replacement Performer |
 
 ## Music
 
@@ -453,12 +627,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Franklin Schaffner |
 | director | Franklin Schaffner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Boxer |
+| Hair Design | Ronald Demann |
+| Lighting Design | Klaus Holm |
+| Scenic Design | Rouben Ter Arutunian |
+| Sound Design | Masque Sound Engineering Company |
 | costume designer | John Boxer |
 | hair designer | Ronald De Mann |
 | scenic designer | Rouben Ter Arutunian |
@@ -468,6 +648,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Producer | Theatrical Interests Plan, Inc. |
+| Company Manager | David Lawlor |
+| General Manager | Ben F Stein |
+| Press Representative | Betty Lee Hunt |
+| Producer | Lawrence Carr, Robert Fryer |
 | advertising | Fred Golden |
 | assistant to general manager | Sam Pagliaro |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -481,6 +667,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Arnold Margolin, Frank Roberts |
+| Production Stage Manager | Ross Bowman |
 | assistant stage manager | Frank Roberts |
 | production stage manager | Ross Bowman |
 
@@ -492,6 +680,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Pulitzer Prize Novel <i>Advise and Consent</i> | Allen Drury |
+| Photographer | Friedman-Abeles |
+| Produced in Association with | John Herman |
+| Writer | Loring Mandel |
 | assistant to mr. ter-arutunian | Klaus Holm |
 | playwright | Loring Mandel |
 | production associate | Robert Linden |
@@ -526,14 +718,12 @@ The final one hundred pages of the book contain several "teases" by the author m
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

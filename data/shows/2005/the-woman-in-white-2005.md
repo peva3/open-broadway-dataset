@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-10-28"
   opening: "2005-11-17"
   closing: "2006-02-19"
 counts:
@@ -205,7 +205,152 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Con Man; Ensemble"
+      performer: "Richard Todd Adams"
+      person_id: "93200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Village Girl; Ensemble"
+      performer: "Justis Bolding"
+      person_id: "61626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mr. Fairlie's Servant"
+      performer: "John Dewar"
+      person_id: "57268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Courtney Glass"
+      person_id: "19905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Warden"
+      performer: "Patty Goble"
+      person_id: "87390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Pawnbroker; Ensemble; Signalman"
+      performer: "Norman A Large"
+      person_id: "85351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Shawn Lewis"
+      person_id: "pbp-michaelshawnlewis"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Laura Fairlie"
+      performer: "Laura Dekkers"
+      person_id: "64889"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Mr. Fairlie; Signalman"
+      performer: "Roger E DeWitt"
+      person_id: "95377"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Marian Halcombe"
+      performer: "Leah Horowitz"
+      person_id: "65497"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Sean MacLaughlin"
+      person_id: "99147"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter Hartright"
+      performer: "Michael Shawn Lewis"
+      person_id: "pbp-michaelshawnlewis"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter Hartright"
+      performer: "Daniel Torres"
+      person_id: "21079"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne Catherick"
+      performer: "Courtney Glass"
+      person_id: "19905"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne Catherick"
+      performer: "Elizabeth Loyacano"
+      person_id: "29659"
+      covers: null
+      start: null
+      end: null
+    - character: "Marian Halcombe"
+      performer: "Lisa Brescia"
+      person_id: "67962"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Fairlie; Signalman"
+      performer: "John Dewar"
+      person_id: "57268"
+      covers: null
+      start: null
+      end: null
+    - character: "Laura Fairlie"
+      performer: "Elena Shaddow"
+      person_id: "29259"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Percival Glyde"
+      performer: "Richard Todd Adams"
+      person_id: "93200"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Percival Glyde"
+      performer: "Greg Mills"
+      person_id: "41895"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Fosco"
+      performer: "Norman A Large"
+      person_id: "85351"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Fosco"
+      performer: "Daniel Marcus"
+      person_id: "20997"
+      covers: null
+      start: null
+      end: null
+    - character: "Laura Fairlie"
+      performer: "Jennifer Hope Wills"
+      person_id: "pbp-jenniferhopewills"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -233,6 +378,30 @@ people:
       role: "musical supervisor"
       name: "Simon Lee"
       person_id: "100288"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
+    - department: "music"
+      role: "Conductor"
+      name: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Milton Granger"
+      person_id: "80078"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Mat Eisenstein"
+      person_id: "76504"
+    - department: "music"
+      role: "Orchestration Supervisor"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Orchestrations"
+      name: "David Cullen"
+      person_id: "21650"
     - department: "direction"
       role: "u.k. fight director"
       name: "Malcom Ranson"
@@ -249,6 +418,22 @@ people:
       role: "choreographer"
       name: "Wayne McGregor"
       person_id: "109612"
+    - department: "direction"
+      role: "Director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Wayne McGregor"
+      person_id: "109612"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "UK Fight Director"
+      name: "Malcolm Ranson"
+      person_id: "pbp-malcolmranson"
     - department: "design"
       role: "u.k. associate lighting designer"
       name: "David Howe"
@@ -301,6 +486,58 @@ people:
       role: "video designer"
       name: "William Dudley"
       person_id: "110522"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Dudley"
+      person_id: "110522"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Pyant"
+      person_id: "87923"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Projection Realisation and System Design"
+      name: "Mesmer"
+      person_id: "78333"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "US Associate Costume Designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "UK Associate Costume Designer"
+      name: "Margie Bailey"
+      person_id: "72806"
+    - department: "design"
+      role: "US Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "UK Associate Lighting Designer"
+      name: "David Howe"
+      person_id: "21861"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Paul Gatehouse"
+      person_id: "87626"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jared Sayeg"
+      person_id: "53072"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jeremy Lee"
+      person_id: "54741"
   producers:
     - role: "producer (in association with)"
       name: "Clear Channel Entertainment"
@@ -308,6 +545,45 @@ people:
     - role: "producer"
       name: "Michael Speyer"
       person_id: "79193"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "The Really Useful White Company, Inc."
+      person_id: "pbp-thereallyusefulwhitecompanyinc"
+    - role: "Producer"
+      name: "Lawrence Horowitz"
+      person_id: "pbp-lawrencehorowitz"
+    - role: "Producer"
+      name: "Jon Avnet"
+      person_id: "pbp-jonavnet"
+    - role: "Producer"
+      name: "Ralph Guild"
+      person_id: "pbp-ralphguild"
+    - role: "Producer"
+      name: "Bill Rollnick"
+      person_id: "11256"
+    - role: "Producer"
+      name: "Bernard Abrams"
+      person_id: "pbp-bernardabrams"
+    - role: "Producer"
+      name: "Michael Speyer"
+      person_id: "79193"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Associate Producer"
+      name: "Stage Entertainment"
+      person_id: "pbp-stageentertainment"
   crew:
     - role: "assistant stage manager"
       name: "Kevin Bertolacci"
@@ -318,6 +594,15 @@ people:
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "Production Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Assistant Stage Manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
   orchestra:
     - instrument: "percussion"
       performer: "Daniel Haskins"
@@ -355,7 +640,71 @@ people:
       performer: "Sarah J Seiver"
       person_id: "98741"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Milton Granger"
+      person_id: "80078"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Mat Eisenstein"
+      person_id: "76504"
+      chair: null
+    - instrument: "Acoustic Bass/Electric Bass"
+      performer: "Jeff Cooper"
+      person_id: "54157"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Michael Green"
+      person_id: "78728"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Seiver"
+      person_id: "pbp-sarahseiver"
+      chair: null
+    - instrument: "Cello"
+      performer: "Dorothy Lawson"
+      person_id: "25223"
+      chair: null
+    - instrument: "Clarinet/Bass Clarinet"
+      performer: "Paul Garment"
+      person_id: "87622"
+      chair: null
+    - instrument: "Flute/Piccolo/Alto Flute/Bass Flute"
+      performer: "Kathleen Nester"
+      person_id: "62537"
+      chair: null
+    - instrument: "Horn"
+      performer: "Russell Rizner"
+      person_id: "96994"
+      chair: null
+    - instrument: "Horn"
+      performer: "Shelagh Abate"
+      person_id: "pbp-shelaghabate"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Ann Gerschefski"
+      person_id: "5278"
+      chair: null
+    - instrument: "Oboe/E. Horn"
+      performer: "David Young"
+      person_id: "22448"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Daniel Haskins"
+      person_id: "20943"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Blinn"
+      person_id: "21553"
+      chair: null
+    - instrument: "Viola"
+      performer: "Debra Shufelt Dine"
+      person_id: "22746"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jennifer Hope Wills"
+      person_id: "pbp-jenniferhopewills"
+      character: "Ensemble"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-10-30"
@@ -484,11 +833,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -526,7 +873,8 @@ It ran for nineteen months in the West End and three months on Broadway, making 
 | Field | Value |
 | --- | --- |
 | Opened | 2005-11-17 |
-| Previewed from | — |
+| Previewed from | 2005-10-28 |
+| Previews | unknown |
 | Closed | 2006-02-19 |
 | Performances | 109 |
 | Intermissions | 1 |
@@ -542,11 +890,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Con Man; Ensemble | Richard Todd Adams |
+| A Pawnbroker; Ensemble; Signalman | Norman A Large |
+| A Village Girl; Ensemble | Justis Bolding |
 | Anne Catherick | Courtney Glass |
 | Anne Catherick | Angela Christian |
 | Con Man | Richard Todd Adams |
 | Corn Dolly Girl | Justis Bolding |
 | Count Fosco | Michael Ball |
+| Ensemble | Courtney Glass |
 | Ensemble | Daniel Marcus |
 | Ensemble | Daniel Torres |
 | Ensemble | Elena Shaddow |
@@ -555,6 +907,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lisa Brescia |
 | Ensemble | Michael Shawn |
 | Ensemble | Norman Large |
+| Ensemble | Michael Shawn Lewis |
+| Ensemble; Mr. Fairlie's Servant | John Dewar |
+| Ensemble; The Warden | Patty Goble |
 | Laura Fairlie | Jill Paice |
 | Marian Halcombe | Maria Friedman |
 | Mr. Fairlie | Walter Charles |
@@ -572,12 +927,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne Catherick | Courtney Glass | Understudy/Swing |
+| Anne Catherick | Elizabeth Loyacano | Understudy/Swing |
+| Count Fosco | Daniel Marcus | Understudy/Swing |
+| Count Fosco | Norman A Large | Understudy/Swing |
+| Laura Fairlie | Elena Shaddow | Understudy/Swing |
+| Laura Fairlie | Jennifer Hope Wills | Understudy/Swing |
+| Marian Halcombe | Lisa Brescia | Understudy/Swing |
+| Mr. Fairlie; Signalman | John Dewar | Understudy/Swing |
+| Sir Percival Glyde | Greg Mills | Understudy/Swing |
+| Sir Percival Glyde | Richard Todd Adams | Understudy/Swing |
+| Swing | Sean MacLaughlin | Understudy/Swing |
+| Swing; Laura Fairlie | Laura Dekkers | Understudy/Swing |
+| Swing; Marian Halcombe | Leah Horowitz | Understudy/Swing |
+| Swing; Mr. Fairlie; Signalman | Roger E DeWitt | Understudy/Swing |
+| Walter Hartright | Daniel Torres | Understudy/Swing |
+| Walter Hartright | Michael Shawn Lewis | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Jennifer Hope Wills | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Mat Eisenstein |
+| Associate Conductor | Milton Granger |
+| Conductor | Kristen Allen Blodgette |
+| Musical Director | Kristen Allen Blodgette |
+| Orchestration Supervisor | Andrew Lloyd+Webber |
+| Orchestrations | David Cullen |
 | assistant conductor | Mat Eisenstein |
 | composer | Andrew Lloyd+Webber |
 | lyricist | David Zippel |
@@ -589,6 +973,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Trevor Nunn |
+| Fight Director | Thomas Schall |
+| Movement Director | Wayne McGregor |
+| UK Fight Director | Malcolm Ranson |
 | choreographer | Wayne McGregor |
 | director | Trevor Nunn |
 | u.k. fight director | Malcom Ranson |
@@ -598,6 +986,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Robert J Martin |
+| Assistant Lighting Designer | Jared Sayeg |
+| Assistant Sound Designer | Jeremy Lee |
+| Associate Scenic Designer | Paul Weimer |
+| Associate Sound Designer | Paul Gatehouse |
+| Costume Design | William Dudley |
+| Lighting Design | Paul Pyant |
+| Projection Realisation and System Design | Mesmer |
+| Sound Design | Mick Potter |
+| UK Associate Costume Designer | Margie Bailey |
+| UK Associate Lighting Designer | David Howe |
+| US Associate Costume Designer | Scott Traugott |
+| US Associate Lighting Designer | Vivien Leone |
 | assistant costume designer | Robert J Martin |
 | assistant lighting designer | Jared Sayeg |
 | assistant sound designer | Jeremy Lee |
@@ -616,6 +1017,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Megan Trice |
+| Associate Producer | Stage Entertainment |
+| Casting | Jim Carnahan |
+| Company Manager | Penelope Daulton |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | HHC Marketing |
+| Press Representative | Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
+| Producer | Bernard Abrams, Bill Rollnick, Bob Boyett, Clear Channel Entertainment, Jon Avnet, Lawrence Horowitz, Michael Speyer, Nederlander Presentations Inc, Ostar Productions, Ralph Guild, Sonia Friedman Productions, The Really Useful White Company, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Megan Trice |
 | company manager | Penelope Daulton |
@@ -628,6 +1039,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kevin Bertolacci |
+| Production Stage Manager | Rick Steiger |
+| Stage Manager | Lisa Dawn Cave |
 | assistant stage manager | Kevin Bertolacci |
 | production stage manager | Rick Steiger |
 | stage manager | Lisa Dawn Cave |
@@ -636,6 +1050,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Acoustic Bass/Electric Bass | Jeff Cooper |
+| Bassoon | Michael Green |
+| Cello | Dorothy Lawson, Sarah Seiver |
+| Clarinet/Bass Clarinet | Paul Garment |
+| Flute/Piccolo/Alto Flute/Bass Flute | Kathleen Nester |
+| Horn | Russell Rizner, Shelagh Abate |
+| Keyboard | Ann Gerschefski, Mat Eisenstein, Milton Granger |
+| Oboe/E. Horn | David Young |
+| Percussion | Daniel Haskins |
+| Viola | David Blinn, Debra Shufelt Dine |
 | acoustic bass/electric bass | Jeff Cooper |
 | cello | Sarah J Seiver |
 | clarinet/bass clarinet | Paul Garment |
@@ -650,6 +1074,28 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 3D Animations | Richard Kenyon |
+| Animal Trainer | William Berloni Theatrical Animals, Inc. |
+| Assistant Technical Supervisor | Rose Palombo |
+| Associate Musical Supervision | Kristen Allen Blodgette |
+| Book | Charlotte Jones |
+| Dance Captain | Greg Mills |
+| Dialect and Vocal Coach | Deborah Hecht |
+| Fight Captain | Greg Mills |
+| Freely Adapted from the Classic Novel by | Wilkie Collins |
+| Illusionist | Paul Kieve |
+| Lyrics | David Zippel |
+| Maria Friedman and Michael Ball appeared with the permission of | Actors' Equity Association |
+| Music | Andrew Lloyd+Webber |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | David Lai |
+| Musical Supervision | Simon Lee |
+| Photographer | Paul Kolnik |
+| Set Design | William Dudley |
+| Synthesizer Programmer | Stuart Andrews |
+| Technical Supervisor | David Benken |
+| UK Movement Associate | Paul Kemble |
+| Video Design | William Dudley |
 | animal trainer | Inc William Berloni Theatrical Animals |
 | dance captain | Greg Mills |
 | dialect and vocal coach | Deborah Hecht |
@@ -705,12 +1151,9 @@ Marian shortly is woken up by Count Fosco, who tells her that Laura was walking 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

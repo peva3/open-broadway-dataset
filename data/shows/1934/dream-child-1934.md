@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-09-27"
-  closing: null
+  closing: "1934-10-17"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1934-09-27"
-      end: null
+      end: "1934-10-17"
       note: null
   pre_broadway:
     flagged: false
@@ -122,14 +122,28 @@ people:
       role: "director (staging)"
       name: "Julius Evans"
       person_id: "61339"
+    - department: "direction"
+      role: "Staging"
+      name: "Julius Evans"
+      person_id: "61339"
     - department: "design"
       role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
     - role: "producer"
       name: "Albert Ingalls Jr."
       person_id: "2118"
+    - role: "Producer"
+      name: "Albert Ingalls Jr."
+      person_id: "2118"
+    - role: "Producer"
+      name: "Westport Country Playhouse"
+      person_id: "109777"
   crew: []
   orchestra: []
   replacements: []
@@ -166,7 +180,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -196,12 +209,13 @@ sources:
 | --- | --- |
 | Opened | 1934-09-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-10-17 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -230,6 +244,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,18 +256,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Julius Evans |
 | director (staging) | Julius Evans |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert Ingalls Jr., Westport Country Playhouse |
 | producer | Albert Ingalls Jr. |
 
 ## Stage Crew
@@ -264,6 +285,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | J C Nugent |
 | playwright | J C Nugent |
 
 ## Box Office
@@ -284,7 +306,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

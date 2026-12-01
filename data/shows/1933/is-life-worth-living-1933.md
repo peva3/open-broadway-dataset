@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hector de la Mare"
+      performer: "Jerome Lawler"
+      person_id: "54817"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,12 +129,23 @@ people:
       role: "director (staging)"
       name: "Lennox Robinson"
       person_id: "65975"
+    - department: "direction"
+      role: "Staging"
+      name: "Lennox Robinson"
+      person_id: "65975"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
   producers:
     - role: "producer"
+      name: "Harry Moses"
+      person_id: "44258"
+    - role: "Producer"
       name: "Harry Moses"
       person_id: "44258"
   crew: []
@@ -196,6 +214,7 @@ sources:
 | --- | --- |
 | Opened | 1933-11-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -213,6 +232,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Constance Constantina | Margaret Wycherly |
 | Eddie Twohig | John McCarthy |
+| Hector de la Mare | Jerome Lawler |
 | Hector de la Mare | Jerome Lawlor |
 | Helena | Mary Ricard |
 | John Hegerty | Neill O'Malley |
@@ -230,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,18 +262,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lennox Robinson |
 | director (staging) | Lennox Robinson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Moses |
 | producer | Harry Moses |
 
 ## Stage Crew
@@ -264,6 +291,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lennox Robinson |
 | playwright | Lennox Robinson |
 
 ## Box Office

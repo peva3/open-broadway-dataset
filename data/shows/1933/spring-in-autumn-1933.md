@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-10-24"
-  closing: null
+  closing: "1933-11-28"
 counts:
   previews: null
   performances: 41
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1933-10-24"
-      end: null
+      end: "1933-11-28"
       note: null
   pre_broadway:
     flagged: false
@@ -143,14 +143,25 @@ people:
       role: "director (staging)"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Staging"
+      name: "Bretaigne Windust"
+      person_id: "12773"
     - department: "design"
       role: "scenic designer"
+      name: "Jarin Scenic Studio"
+      person_id: "53076"
+    - department: "design"
+      role: "Scenic Design"
       name: "Jarin Scenic Studio"
       person_id: "53076"
   producers:
     - role: "producer"
       name: "Arthur J Beckhard"
       person_id: "7085"
+    - role: "Producer"
+      name: "Arthur Beckhard"
+      person_id: "pbp-arthurbeckhard"
   crew: []
   orchestra: []
   replacements: []
@@ -187,7 +198,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -217,12 +227,13 @@ sources:
 | --- | --- |
 | Opened | 1933-10-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-11-28 |
 | Performances | 41 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -254,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,18 +277,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jarin Scenic Studio |
 | scenic designer | Jarin Scenic Studio |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Beckhard |
 | producer | Arthur J Beckhard |
 
 ## Stage Crew
@@ -288,6 +306,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the Spanish of | Gregorio Martinez Sierra |
+| Writer | Blanche Yurka, Nene Belmonte |
 | playwright | Blanche Yurka |
 
 ## Box Office
@@ -308,7 +328,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,24 +9,24 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-11-09"
   opening: "1988-12-04"
   closing: "1989-04-02"
 counts:
-  previews: null
+  previews: 27
   performances: 136
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Lyceum Theatre"
+      city: "New York"
+      start: "1988-12-04"
+      end: "1989-04-02"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Lyceum Theatre"
-        city: "London"
-        start: "1988-12-04"
-        end: "1989-04-02"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -219,12 +219,66 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Don Ameche"
+      person_id: "23899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howie Newsome"
+      performer: "William H. Macy"
+      person_id: "pbp-williamhmacy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Craig"
+      performer: "Rod McLachlan"
+      person_id: "95265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Helen Hunt"
+      person_id: "45299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Gedrick"
+      person_id: "pbp-jasongedrick"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baseball Player; Man in The Auditorium"
+      performer: "Steven E Goldstein"
+      person_id: "101640"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Barrett"
+      person_id: "78447"
     - department: "direction"
       role: "director"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "direction"
+      role: "Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "direction"
+      role: "LCT Artistic Director"
       name: "Gregory Mosher"
       person_id: "41996"
     - department: "design"
@@ -239,10 +293,28 @@ people:
       role: "lighting designer"
       name: "Kevin Rigdon"
       person_id: "63705"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Rigdon"
+      person_id: "63705"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "stage manager"
       name: "Gary Natoli"
@@ -250,6 +322,12 @@ people:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
+      name: "Gary Natoli"
+      person_id: "37752"
   orchestra: []
   replacements: []
 box_office:
@@ -461,16 +539,12 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -494,7 +568,7 @@ sources:
 
 # Our Town
 
-*Revival play · opened 04 December 1988 at the Lyceum Theatre, London*
+*Revival play · opened 04 December 1988 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -507,21 +581,18 @@ The first performance of Our Town was at the McCarter Theatre in Princeton, New 
 | Field | Value |
 | --- | --- |
 | Opened | 1988-12-04 |
-| Previewed from | — |
+| Previewed from | 1988-11-09 |
+| Previews | 27 |
 | Closed | 1989-04-02 |
 | Performances | 136 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Lyceum Theatre | London | 1988-12-04 | 1989-04-02 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -529,12 +600,14 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | --- | --- |
 | Baseball Player | Todd Weeks |
 | Baseball Player | Jordan Lage |
+| Baseball Player; Man in The Auditorium | Steven E Goldstein |
 | Constable Warren | Tom Brennan |
 | Dr. Gibbs | James Rebhorn |
 | Emily Webb | Penelope Ann Miller |
 | Farmer McCarty | Patrick Tovatt |
 | George Gibbs | Eric Stoltz |
 | Howie Newsome | W H Macy |
+| Howie Newsome | William H. Macy |
 | Joe Crowell | Joey Shea |
 | Joe Stoddard | William Preston |
 | Lady in the Box | Katharine Houghton |
@@ -548,10 +621,14 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Mrs. Webb | Roberta Maxwell |
 | Professor Willard | Bill Alton |
 | Rebecca Gibbs | Lydia Kelly |
+| Sam Craig | Rod McLachlan |
 | Sam Craig | Roderick McLachlan |
 | Si Crowell | Christopher Cunningham Jr. |
 | Simon Stimson | Jeff Weiss |
 | Stage Manager | Spalding Gray |
+| Unnamed role | Don Ameche |
+| Unnamed role | Helen Hunt |
+| Unnamed role | Jason Gedrick |
 | Wally Webb | Shane Culkin |
 | Woman in the Balcony | Marilyn Hamlin |
 
@@ -561,20 +638,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Michael Barrett |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Gregory Mosher |
+| LCT Artistic Director | Gregory Mosher |
 | director | Gregory Mosher |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Kevin Rigdon |
+| Scenic Design | Douglas Stein |
 | costume designer | Jane Greenwood |
 | lighting designer | Kevin Rigdon |
 | scenic designer | Douglas Stein |
@@ -583,12 +671,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Executive Producer | Bernard Gersten |
+| Press Representative | Merle Debuskey, William Schelble |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Gary Natoli |
 | production stage manager | Michael F Ritchie |
 | stage manager | Gary Natoli |
 
@@ -600,6 +693,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Thornton Wilder |
 | playwright | Thornton Wilder |
 
 ## Box Office
@@ -653,15 +747,12 @@ Nonetheless, the wedding completes and George and Emily leave, ending Act II, as
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`
+Flags: `no-understudies`
 
 ## Sources
 

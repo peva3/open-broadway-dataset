@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-11-28"
   opening: "1980-12-18"
   closing: "1981-02-08"
 counts:
-  previews: null
+  previews: 16
   performances: 61
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1980-12-18"
       end: "1981-02-08"
@@ -114,12 +114,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "John Gabriel Borkman"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Miss Ella Rentheim; Mrs. Gunhild Borkman"
+      performer: "Elizabeth Hubbard"
+      person_id: "29614"
+      covers: null
+      start: null
+      end: null
+    - character: "John Gabriel Borkman"
+      performer: "George Morfogen"
+      person_id: "39150"
+      covers: null
+      start: null
+      end: null
+    - character: "Erhart Borkman"
+      performer: "Joseph Adams"
+      person_id: "59378"
+      covers: null
+      start: null
+      end: null
+    - character: "Frida Foldal"
+      performer: "Brittain McGowin"
+      person_id: "13022"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
     - department: "direction"
@@ -130,6 +165,22 @@ people:
       role: "circle in the square public relations director"
       name: "Merle Debuskey"
       person_id: "78261"
+    - department: "direction"
+      role: "Director"
+      name: "Austin Pendleton"
+      person_id: "7797"
+    - department: "direction"
+      role: "Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "scenic designer"
       name: "Andrew Jackness"
@@ -146,15 +197,44 @@ people:
       role: "lighting designer"
       name: "Paul Gallo"
       person_id: "87618"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Ms. Worth's and Ms. Murphy's Wigs"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles LoPresto"
+      person_id: "16654"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
     - role: "stage manager"
+      name: "Rick Ralston"
+      person_id: "93351"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
       name: "Rick Ralston"
       person_id: "93351"
   orchestra: []
@@ -188,11 +268,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -215,7 +292,7 @@ sources:
 
 # John Gabriel Borkman
 
-*Revival play · opened 18 December 1980 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 18 December 1980 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -226,12 +303,13 @@ John Gabriel Borkman is an 1896 play by the Norwegian playwright Henrik Ibsen. I
 | Field | Value |
 | --- | --- |
 | Opened | 1980-12-18 |
-| Previewed from | — |
+| Previewed from | 1980-11-28 |
+| Previews | 16 |
 | Closed | 1981-02-08 |
 | Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -246,6 +324,7 @@ No pre-Broadway engagement recorded.
 | Erhart Borkman | Joseph Adams |
 | Frida Foldal | Viveca Parker |
 | John Gabriel Borkman | E G Marshall |
+| John Gabriel Borkman | EG Marshall |
 | John Gabriel Borkman | George Morfogen |
 | Malene | Brittain McGowin |
 | Miss Ella Rentheim | Elizabeth Hubbard |
@@ -259,18 +338,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Erhart Borkman | Joseph Adams | Understudy/Swing |
+| Frida Foldal | Brittain McGowin | Understudy/Swing |
+| John Gabriel Borkman | George Morfogen | Understudy/Swing |
+| Miss Ella Rentheim; Mrs. Gunhild Borkman | Elizabeth Hubbard | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Earl Shendell |
 | musical supervisor | Earl Shendell |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Austin Pendleton |
+| Managing Director | Paul Libin |
+| Public Relations Director | Merle Debuskey |
 | circle in the square public relations director | Merle Debuskey |
 | director | Austin Pendleton |
 
@@ -278,6 +371,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Paul Gallo |
+| Ms. Worth's and Ms. Murphy's Wigs | Paul Huntley |
+| Scenic Design | Andrew Jackness |
+| Wig Design | Charles LoPresto |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Paul Gallo |
 | scenic designer | Andrew Jackness |
@@ -287,6 +385,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
 | casting | Lynn Kressel |
 | circle in the square press representative | David Roggensack |
 | company manager | William Conn |
@@ -296,6 +398,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | Rick Ralston |
 | production stage manager | Randall Brooks |
 | stage manager | Rick Ralston |
 
@@ -307,6 +411,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Literary Advisor | Penelope Hirsch |
+| Play Development | Garrison Fishgall |
+| Translator | Rolf Fjelde |
+| Voice and Speech Coach | Linda Gates |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -328,15 +437,13 @@ The Borkman family fortunes have been brought low by the imprisonment of John Ga
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

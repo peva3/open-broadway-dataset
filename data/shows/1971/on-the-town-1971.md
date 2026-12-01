@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-10-27"
   opening: "1971-10-31"
   closing: "1972-01-01"
 counts:
-  previews: null
+  previews: 4
   performances: 73
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1971-10-31"
       end: "1972-01-01"
@@ -310,7 +310,174 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dance Ensemble"
+      performer: "Andy Bew"
+      person_id: "pbp-andybew"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Kelly Bishop"
+      person_id: "63072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Poster; Congacabana Master of Ceremonies; Singing Ensemble"
+      performer: "Don Croll"
+      person_id: "23934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diana Dream; Singing Ensemble"
+      performer: "Sandra Dorsey"
+      person_id: "98477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senorita Dolores Dolores; Singing Ensemble"
+      performer: "Laura Kenyon"
+      person_id: "64946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble; Flossie's Friend"
+      performer: "Marybeth Kurdock"
+      person_id: "76385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Nancy Lynch"
+      person_id: "83533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble; Rajah Bimmy"
+      performer: "Larry Merritt"
+      person_id: "64753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coney Island Zoot Suit Dancer; Dance Ensemble"
+      performer: "John Mineo"
+      person_id: "58173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble; Gina Henie"
+      performer: "Gina Paglia"
+      person_id: "40596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble; Flossie"
+      performer: "Carol Petri"
+      person_id: "14800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Singing Ensemble; Waldo Figment"
+      performer: "Orrin Reiley"
+      person_id: "86172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diamond Eddie Master of Ceremonies; Singing Ensemble"
+      performer: "Dennis Roth"
+      person_id: "23077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Kenn Scalice"
+      person_id: "63276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coney Island Zoot Suit Dancer; Dance Ensemble"
+      performer: "Tony Stevens"
+      person_id: "105971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "S. Uperman; Singing Ensemble; Workman"
+      performer: "David Wilder"
+      person_id: "22420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Craig Yates"
+      person_id: "20011"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Chip"
+      performer: "Andy Bew"
+      person_id: "pbp-andybew"
+      covers: null
+      start: null
+      end: null
+    - character: "Hildy Esterhazy"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Maude P. Dilly"
+      performer: "Bobbi Franklin"
+      person_id: "12197"
+      covers: null
+      start: null
+      end: null
+    - character: "Claire DeLoone; Lucy Schmeeler"
+      performer: "Laura Kenyon"
+      person_id: "64946"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Old Lady"
+      performer: "Nancy Lynch"
+      person_id: "83533"
+      covers: null
+      start: null
+      end: null
+    - character: "Pitkin W. Bridgework"
+      performer: "Richard Marr"
+      person_id: "92958"
+      covers: null
+      start: null
+      end: null
+    - character: "Ivy Smith"
+      performer: "Pamela Peadon"
+      person_id: "86669"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabey; Ozzie"
+      performer: "Orrin Reiley"
+      person_id: "86172"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -322,6 +489,22 @@ people:
       role: "conductor"
       name: "Milton Rosenstock"
       person_id: "80129"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Conductor"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hershy Kay"
+      person_id: "46901"
     - department: "direction"
       role: "assistant choreographer"
       name: "Michael Shawn"
@@ -330,6 +513,18 @@ people:
       role: "choreographer"
       name: "Ron Field"
       person_id: "95623"
+    - department: "direction"
+      role: "Director"
+      name: "Ron Field"
+      person_id: "95623"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ron Field"
+      person_id: "95623"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Michael Shawn"
+      person_id: "79168"
     - department: "design"
       role: "costume designer"
       name: "Bob Mackie"
@@ -342,6 +537,30 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Trittipo"
+      person_id: "52231"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ray Aghayan"
+      person_id: "91460"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer"
       name: "Jerry Schlossberg"
@@ -349,6 +568,18 @@ people:
     - role: "associate producer"
       name: "Rick Mandell"
       person_id: "93338"
+    - role: "Producer"
+      name: "Jerry Schlossberg"
+      person_id: "55018"
+    - role: "Producer"
+      name: "Vista Productions"
+      person_id: "pbp-vistaproductions"
+    - role: "Associate Producer"
+      name: "Rick Mandell"
+      person_id: "93338"
+    - role: "Associate Producer"
+      name: "Allen Litke"
+      person_id: "3788"
   crew:
     - role: "stage manager"
       name: "Lee Murray"
@@ -359,8 +590,28 @@ people:
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Production Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Stage Manager"
+      name: "Lee Murray"
+      person_id: "65687"
+    - role: "Assistant Stage Manager"
+      name: "Martin Di Martino"
+      person_id: "75245"
+    - role: "Stage Manager"
+      name: "Robert Corpora"
+      person_id: "93913"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Charles Goeddertz"
+      person_id: "16357"
+      character: "Coney Island Zoot Suit Dancer; Dance Ensemble"
+    - role: "Replacement Performer"
+      name: "Bruce Lea"
+      person_id: "13204"
+      character: "Dance Ensemble"
 box_office:
   source: null
   first_week: null
@@ -405,11 +656,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -434,7 +682,7 @@ sources:
 
 # On the Town
 
-*Revival musical · opened 31 October 1971 at the Imperial Theatre (Broadway), New York*
+*Revival musical · opened 31 October 1971 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -446,12 +694,13 @@ On the Town was first produced on Broadway in 1944 and was made into a film in 1
 | Field | Value |
 | --- | --- |
 | Opened | 1971-10-31 |
-| Previewed from | — |
+| Previewed from | 1971-10-27 |
+| Previews | 4 |
 | Closed | 1972-01-01 |
 | Performances | 73 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -462,9 +711,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Announcer; Singing Ensemble; Waldo Figment | Orrin Reiley |
 | Bill Poster/Congacabana Master of Ceremonies | Don Croll |
+| Bill Poster; Congacabana Master of Ceremonies; Singing Ensemble | Don Croll |
 | Chip | Jess Richards |
 | Claire DeLoone | Phyllis Newman |
+| Coney Island Zoot Suit Dancer; Dance Ensemble | Tony Stevens |
+| Coney Island Zoot Suit Dancer; Dance Ensemble | John Mineo |
 | Dance Ensemble | Carol Petri |
 | Dance Ensemble | Carole Bishop |
 | Dance Ensemble | Chester Walker |
@@ -474,15 +727,25 @@ No pre-Broadway engagement recorded.
 | Dance Ensemble | Jeff Phillips |
 | Dance Ensemble | Jill Cook |
 | Dance Ensemble | John Mineo |
+| Dance Ensemble | Kelly Bishop |
+| Dance Ensemble | Kenn Scalice |
 | Dance Ensemble | Larry Merritt |
 | Dance Ensemble | Nancy Dalton |
+| Dance Ensemble | Nancy Lynch |
 | Dance Ensemble | Pamela Peadon |
 | Dance Ensemble | Paul Charles |
+| Dance Ensemble | Andy Bew |
+| Dance Ensemble; Flossie | Carol Petri |
+| Dance Ensemble; Flossie's Friend | Marybeth Kurdock |
+| Dance Ensemble; Gina Henie | Gina Paglia |
+| Dance Ensemble; Rajah Bimmy | Larry Merritt |
 | Dancing Ensemble | Tony Stevens |
 | Dancing Ensemble | Craig Yates |
 | Dancing Ensemble | Ken Scalice |
 | Dancing Ensemble | Nancy Lynch |
 | Diamond Eddie Master of Ceremonies | Dennis Roth |
+| Diamond Eddie Master of Ceremonies; Singing Ensemble | Dennis Roth |
+| Diana Dream; Singing Ensemble | Sandra Dorsey |
 | Flossie's Friend | Marybeth Kurdock |
 | Gabey | Ron Husmann |
 | Hildy Esterhazy | Bernadette Peters |
@@ -492,8 +755,11 @@ No pre-Broadway engagement recorded.
 | Madame Maude P. Dilly | Fran Stevens |
 | Ozzie | Remak Ramsay |
 | Pitkin W. Bridgework | Tom Avera |
+| S. Uperman; Singing Ensemble; Workman | David Wilder |
 | Senorita Dolores Dolores | Laura Kenyon |
+| Senorita Dolores Dolores; Singing Ensemble | Laura Kenyon |
 | Singing Ensemble | Bobbi Franklin |
+| Singing Ensemble | Craig Yates |
 | Singing Ensemble | Gail Nelson |
 | Singing Ensemble | Luke Stover |
 | Singing Ensemble | Marie Santell |
@@ -507,12 +773,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chip | Andy Bew | Understudy/Swing |
+| Claire DeLoone; Lucy Schmeeler | Laura Kenyon | Understudy/Swing |
+| Gabey; Ozzie | Orrin Reiley | Understudy/Swing |
+| Hildy Esterhazy | Marilyn Cooper | Understudy/Swing |
+| Ivy Smith | Pamela Peadon | Understudy/Swing |
+| Little Old Lady | Nancy Lynch | Understudy/Swing |
+| Madame Maude P. Dilly | Bobbi Franklin | Understudy/Swing |
+| Pitkin W. Bridgework | Richard Marr | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Coney Island Zoot Suit Dancer; Dance Ensemble | Charles Goeddertz | Replacement Performer |
+| Dance Ensemble | Bruce Lea | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Milton Rosenstock |
+| Music Orchestrations | Hershy Kay, Leonard Bernstein |
+| Musical Director | Milton Rosenstock |
 | conductor | Milton Rosenstock |
 | orchestrator | Hershy Kay |
 
@@ -520,6 +805,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Michael Shawn |
+| Choreographer | Ron Field |
+| Director | Ron Field |
 | assistant choreographer | Michael Shawn |
 | choreographer | Ron Field |
 
@@ -527,6 +815,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bob Mackie, Ray Aghayan |
+| Hair Design | Ted Azar |
+| Lighting Design | Tharon Musser |
+| Make-Up Design | Ted Azar |
+| Scenic Design | James Trittipo |
 | costume designer | Bob Mackie |
 | hair designer | Ted Azar |
 | lighting designer | Tharon Musser |
@@ -535,6 +828,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant General Manager | Nancy Van+Rijn |
+| Associate Press Representative | Henry Luhrman |
+| Associate Producer | Allen Litke, Rick Mandell |
+| General Manager | George Thorn, Leonard A Mulhern |
+| General Press Representative | Betty Lee Hunt |
+| Press Assistant | Harriett Trachtenberg, Maria Cristina Pucci |
+| Producer | Jerry Schlossberg, Vista Productions |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant general manager | Nancy Van+Rijn |
 | associate press representative | Henry Luhrman |
@@ -548,6 +849,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Martin Di Martino |
+| Production Stage Manager | Terence J. Little |
+| Stage Manager | Lee Murray, Robert Corpora |
 | assistant stage manager | Martin Di Martino |
 | production stage manager | Terence Little |
 | stage manager | Lee Murray |
@@ -560,6 +864,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on an idea | Jerome Robbins |
+| Book | Adolph Green, Betty Comden |
+| Head Copyist | Bob Haring Jr. |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Leonard Bernstein |
+| Musical Coordinator | Dorothea Freitag |
+| Production Associate | Henry Honeckman |
 | assistant to miss musser | Spencer Mosse |
 | assistant to mr. aghyan & mr. mackie | Joseph E Miller |
 | assistant to mr. field | Marcia Hewitt |
@@ -602,14 +913,12 @@ Ozzie accompanies Claire back to her apartment, where he meets Claire's fiancé,
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

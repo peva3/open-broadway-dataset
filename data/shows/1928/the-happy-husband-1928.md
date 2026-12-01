@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-05-07"
-  closing: null
+  closing: "1928-07-01"
 counts:
   previews: null
   performances: 72
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1928-05-07"
-      end: null
+      end: "1928-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Irene Brown"
+      person_id: "48401"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,12 +122,23 @@ people:
       role: "director"
       name: "A E Matthews"
       person_id: "171"
+    - department: "direction"
+      role: "Director"
+      name: "A E Matthews"
+      person_id: "171"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew: []
@@ -158,7 +176,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -197,12 +214,13 @@ The Happy Husband is a comedy play by the British-based Australian author Harris
 | --- | --- |
 | Opened | 1928-05-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-07-01 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -221,6 +239,7 @@ No pre-Broadway engagement recorded.
 | Dot Rendell | Billie Burke |
 | Frank K. Pratt | Walter Connolly |
 | Harvey Townsend | A E Matthews |
+| Performer | Irene Brown |
 | Stella Tolhurst | Irene Browne |
 | Sylvia Fullerton | Nancy Ryan |
 
@@ -230,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,18 +261,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | A E Matthews |
 | director | A E Matthews |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Nicholas Yellenti |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -264,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harrison Owen |
 | playwright | Harrison Owen |
 
 ## Box Office
@@ -284,7 +311,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

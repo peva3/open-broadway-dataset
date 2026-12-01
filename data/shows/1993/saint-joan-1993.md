@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-01-19"
   opening: "1993-01-31"
   closing: "1993-03-14"
 counts:
-  previews: null
+  previews: 15
   performances: 48
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1993-01-31"
       end: "1993-03-14"
@@ -240,7 +240,171 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "English Soldier; Knight; Page to Warwick"
+      performer: "David Adkins"
+      person_id: "21478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baudricourt's Steward; Delegate from Rome"
+      performer: "Ivar Brogger"
+      person_id: "49145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilles de Rais (Bluebeard)"
+      performer: "Bill Camp"
+      person_id: "11069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Soldier; Robert de Baudricourt (Squire of Vaucouleurs)"
+      performer: "Edmund C Davys"
+      person_id: "27281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Archbishop of Rheims; The Executioner"
+      performer: "John Franklyn Robbins"
+      person_id: "57482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Soldier; Knight"
+      performer: "Charles Geyer"
+      person_id: "16347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Soldier; Knight"
+      performer: "Rick Holmes"
+      person_id: "93331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canon John D'Estivet; Monseigneur de la Trémouille"
+      performer: "Tom Lacy"
+      person_id: "105475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchesse de la Trémouille"
+      performer: "Elizabeth Marvel"
+      person_id: "29670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Page; Thomas de Courcelles (Canon of Paris)"
+      performer: "Peter McRobbie"
+      person_id: "89334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard de Beauchamp (Earl of Warwick)"
+      performer: "John Neville"
+      person_id: "58233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dunois (The Bastard of Orleans)"
+      performer: "Jay O Sanders"
+      person_id: "53330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dauphin (later, Charles VII of France)"
+      performer: "Michael Stuhlbarg"
+      person_id: "79217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Cauchon (Bishop of Beauvais)"
+      performer: "Louis Turenne"
+      person_id: "69291"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Brother Martin Ladvenu; Delegate from Rome; Page to Dunois"
+      performer: "David Adkins"
+      person_id: "21478"
+      covers: null
+      start: null
+      end: null
+    - character: "Gilles de Rais"
+      performer: "Danny Burstein"
+      person_id: "21151"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard de Beauchamp; The Dauphin"
+      performer: "Bill Camp"
+      person_id: "11069"
+      covers: null
+      start: null
+      end: null
+    - character: "Canon John D'Estivet; English Soldier; Monseigneur de la Trémouille; Robert de Baudricourt"
+      performer: "Charles Geyer"
+      person_id: "16347"
+      covers: null
+      start: null
+      end: null
+    - character: "Bertrand de Poulengey; Dunois"
+      performer: "Rick Holmes"
+      person_id: "93331"
+      covers: null
+      start: null
+      end: null
+    - character: "Court Page"
+      performer: "Lorne Kennedy"
+      person_id: "68707"
+      covers: null
+      start: null
+      end: null
+    - character: "Chaplain de Stogumber; The Inquisitor"
+      performer: "Leo Leyden"
+      person_id: "66104"
+      covers: null
+      start: null
+      end: null
+    - character: "Joan"
+      performer: "Elizabeth Marvel"
+      person_id: "29670"
+      covers: null
+      start: null
+      end: null
+    - character: "Thomas de Courcelles"
+      performer: "Rod McLachlan"
+      person_id: "95265"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Cauchon; The Archbishop of Rheims; The Executioner"
+      performer: "Alan Mixon"
+      person_id: "1884"
+      covers: null
+      start: null
+      end: null
+    - character: "Baudricourt's Steward; Captain la Hire; Page to Warwick"
+      performer: "David Rainey"
+      person_id: "22176"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -248,10 +412,30 @@ people:
       role: "composer (incidental music)"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "direction"
       role: "director"
       name: "Michael Langham"
       person_id: "78877"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Langham"
+      person_id: "78877"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Tony Randall"
+      person_id: "105952"
+    - department: "direction"
+      role: "Founding Director"
+      name: "Tony Randall"
+      person_id: "105952"
+    - department: "direction"
+      role: "Founding Director"
+      name: "Manny Kladitis"
+      person_id: "71881"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -272,6 +456,26 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert Fama"
+      person_id: "94086"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -282,6 +486,9 @@ people:
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
   crew:
     - role: "stage manager"
       name: "Marjorie Horne"
@@ -289,6 +496,12 @@ people:
     - role: "production stage manager"
       name: "Perry Cline"
       person_id: "88933"
+    - role: "Production Stage Manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "Stage Manager"
+      name: "Marjorie Horne"
+      person_id: "74409"
   orchestra: []
   replacements: []
 box_office:
@@ -359,11 +572,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -388,7 +598,7 @@ sources:
 
 # Saint Joan
 
-*Revival play · opened 31 January 1993 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 31 January 1993 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -402,12 +612,13 @@ The play reflects Shaw's belief that the people involved in Joan's trial acted a
 | Field | Value |
 | --- | --- |
 | Opened | 1993-01-31 |
-| Previewed from | — |
+| Previewed from | 1993-01-19 |
+| Previews | 15 |
 | Closed | 1993-03-14 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -419,14 +630,23 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Baudricourt's Steward | Ivar Brogger |
+| Baudricourt's Steward; Delegate from Rome | Ivar Brogger |
 | Bertrand de Poulengey | Rod McLachlan |
 | Brother Martin Ladvenu | Lorne Kennedy |
+| Canon John D'Estivet; Monseigneur de la Trémouille | Tom Lacy |
 | Captain la Hire | David Rainey |
 | Captain la Hire | Helmar Augustus Cooper |
 | Chaplain de Stogumber | Leo Leyden |
 | Chaplain de Stogumber | Remak Ramsay |
+| Court Page; Thomas de Courcelles (Canon of Paris) | Peter McRobbie |
+| Duchesse de la Trémouille | Elizabeth Marvel |
 | Dunois | Jay O Sanders |
+| Dunois (The Bastard of Orleans) | Jay O Sanders |
 | English Soldier | David Adkins |
+| English Soldier; Knight | Charles Geyer |
+| English Soldier; Knight | Rick Holmes |
+| English Soldier; Knight; Page to Warwick | David Adkins |
+| English Soldier; Robert de Baudricourt (Squire of Vaucouleurs) | Edmund C Davys |
 | Ensemble | Ted Brunson |
 | Ensemble | David Watson |
 | Ensemble | Emily Baer |
@@ -434,16 +654,21 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kevin Shinick |
 | Ensemble | Roslyn Cohn |
 | Gilles de Rais | Bill Camp |
+| Gilles de Rais (Bluebeard) | Bill Camp |
 | Joan | Maryann Plunkett |
 | Knight | Charles Geyer |
 | Knight | Richard Holmes |
 | Page to Dunois | Danny Burstein |
 | Peter Cauchon | Alan Mixon |
 | Peter Cauchon | Louis Turenne |
+| Peter Cauchon (Bishop of Beauvais) | Louis Turenne |
 | Richard de Beauchamp | John Neville |
+| Richard de Beauchamp (Earl of Warwick) | John Neville |
 | Robert de Baudricourt | Edmund C Davys |
 | The Archbishop of Rheims | John Franklyn Robbins |
+| The Archbishop of Rheims; The Executioner | John Franklyn Robbins |
 | The Dauphin | Michael Stuhlbarg |
+| The Dauphin (later, Charles VII of France) | Michael Stuhlbarg |
 | The Inquisitor | Nicholas Kepros |
 | Thomas de Courcelles | Peter McRobbie |
 | Unnamed role | Tom Lacy |
@@ -453,24 +678,49 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baudricourt's Steward; Captain la Hire; Page to Warwick | David Rainey | Understudy/Swing |
+| Bertrand de Poulengey; Dunois | Rick Holmes | Understudy/Swing |
+| Brother Martin Ladvenu; Delegate from Rome; Page to Dunois | David Adkins | Understudy/Swing |
+| Canon John D'Estivet; English Soldier; Monseigneur de la Trémouille; Robert de Baudricourt | Charles Geyer | Understudy/Swing |
+| Chaplain de Stogumber; The Inquisitor | Leo Leyden | Understudy/Swing |
+| Court Page | Lorne Kennedy | Understudy/Swing |
+| Gilles de Rais | Danny Burstein | Understudy/Swing |
+| Joan | Elizabeth Marvel | Understudy/Swing |
+| Peter Cauchon; The Archbishop of Rheims; The Executioner | Alan Mixon | Understudy/Swing |
+| Richard de Beauchamp; The Dauphin | Bill Camp | Understudy/Swing |
+| Thomas de Courcelles | Rod McLachlan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Tony Randall |
+| Director | Michael Langham |
+| Founding Director | Manny Kladitis, Tony Randall |
 | director | Michael Langham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Hould Ward |
+| Hair Design | Robert Fama |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Marjorie Kellogg |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Ann Hould Ward |
 | hair designer | Robert Fama |
 | lighting designer | Richard Nelson |
@@ -481,6 +731,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Georgianne Walken, Sheila Jaffe |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
+| Producer | National Actors Theatre |
 | associate company manager | Brig Berney |
 | casting | Georgianne Walken |
 | executive producer | Manny Kladitis |
@@ -493,6 +747,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Perry Cline |
+| Stage Manager | Marjorie Horne |
 | production stage manager | Perry Cline |
 | stage manager | Marjorie Horne |
 
@@ -504,6 +760,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Duncan C Weldon |
+| Production Supervisor | Bonnie Panson |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 | production supervisor | Bonnie Panson |
 | technical advisor | Christopher C Smith |
@@ -549,14 +808,10 @@ Joan accepts …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

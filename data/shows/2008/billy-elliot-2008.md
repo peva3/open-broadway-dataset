@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-10-01"
   opening: "2008-11-13"
   closing: "2012-01-08"
 counts:
   previews: null
-  performances: 0
+  performances: 1312
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "2008-11-13"
       end: "2012-01-08"
@@ -387,7 +387,121 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing; Debbie"
+      performer: "Maria Connelly"
+      person_id: "73068"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Samantha Czulada"
+      person_id: "98244"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kyle DesChamps"
+      person_id: "64262"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Brianna Fragomeni"
+      person_id: "12978"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Greg Graham"
+      person_id: "41883"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Cara Kjellman"
+      person_id: "14174"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kara Klein"
+      person_id: "61741"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "David Koch"
+      person_id: "21925"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Liz Pearce"
+      person_id: "68140"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Elliot"
+      performer: "Tommy Batchelor"
+      person_id: "105712"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Wilkinson; Mum"
+      performer: "Jayne Paterson"
+      person_id: "53393"
+      covers: null
+      start: null
+      end: null
+    - character: "Dad"
+      performer: "Donnie Kehr"
+      person_id: "24494"
+      covers: null
+      start: null
+      end: null
+    - character: "Dad"
+      performer: "Daniel Oreskes"
+      person_id: "21029"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma"
+      performer: "Merle Louise"
+      person_id: "78268"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Jeff Kready"
+      person_id: "54191"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "David Larsen"
+      person_id: "21961"
+      covers: null
+      start: null
+      end: null
+    - character: "George"
+      performer: "Eric Gunhus"
+      person_id: "31157"
+      covers: null
+      start: null
+      end: null
+    - character: "George; Mr. Braithwaite"
+      performer: "Jamie Torcellini"
+      person_id: "52365"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael"
+      performer: "Keean Johnson"
+      person_id: "62934"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -407,6 +521,42 @@ people:
       role: "associate conductor"
       name: "Shawn Gough"
       person_id: "99588"
+    - department: "music"
+      role: "Music Director"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Conductor"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Shawn Gough"
+      person_id: "99588"
+    - department: "music"
+      role: "Resident Music Director"
+      name: "Shawn Gough"
+      person_id: "99588"
+    - department: "music"
+      role: "Conductor"
+      name: "Shawn Gough"
+      person_id: "99588"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Howard Joines"
+      person_id: "47447"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Martin Koch"
+      person_id: "75291"
     - department: "direction"
       role: "fight director"
       name: "David Leong"
@@ -447,6 +597,78 @@ people:
       role: "casting director (adult)"
       name: "Tara Rubin Casting"
       person_id: "103089"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Daldry"
+      person_id: "101237"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Darling"
+      person_id: "89096"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Julian Webber"
+      person_id: "61113"
+    - department: "direction"
+      role: "Resident Director"
+      name: "BT McNicholl"
+      person_id: "8013"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Kate Dunn"
+      person_id: "pbp-katedunn"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Nikki Belsher"
+      person_id: "84841"
+    - department: "direction"
+      role: "Fight Director"
+      name: "David S Leong"
+      person_id: "22237"
+    - department: "direction"
+      role: "Adult Casting Director"
+      name: "The TRC Company"
+      person_id: "pbp-thetrccompany"
+    - department: "direction"
+      role: "Children's Casting Director"
+      name: "Nora Brennan"
+      person_id: "85175"
+    - department: "direction"
+      role: "Choreographic Supervision"
+      name: "Ellen Kane"
+      person_id: "29951"
+    - department: "direction"
+      role: "Staging and Dance Assistant"
+      name: "Lee Proud"
+      person_id: "pbp-leeproud"
+    - department: "direction"
+      role: "Associate Director (US)"
+      name: "Justin Martin"
+      person_id: "pbp-justinmartin"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Gina Rattan"
+      person_id: "40600"
+    - department: "direction"
+      role: "Resident Choreographer"
+      name: "Greg Graham"
+      person_id: "41883"
+    - department: "direction"
+      role: "Resident Choreographer"
+      name: "Sara Brians"
+      person_id: "98609"
+    - department: "direction"
+      role: "Resident Choreographer"
+      name: "Jeff Edwards"
+      person_id: "pbp-jeffedwards"
+    - department: "direction"
+      role: "Resident Choreographer"
+      name: "Kurt Froman"
+      person_id: "64215"
     - department: "design"
       role: "associate costume designer (us)"
       name: "Brian Russman"
@@ -499,6 +721,66 @@ people:
       role: "associate lighting designer (programmer)"
       name: "Victoria Smerdon"
       person_id: "107316"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nicky Gillibrand"
+      person_id: "84737"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rick Fisher"
+      person_id: "93320"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Paul Atkinson"
+      person_id: "87436"
+    - department: "design"
+      role: "Associate Costume Designer (UK)"
+      name: "Claire Murphy"
+      person_id: "18397"
+    - department: "design"
+      role: "Associate Costume Designer (US)"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Associate Lighting Designer (UK)"
+      name: "Victoria Smerdon"
+      person_id: "107316"
+    - department: "design"
+      role: "Associate Lighting Designer (US)"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Sound Designer (UK)"
+      name: "John Owens"
+      person_id: "58275"
+    - department: "design"
+      role: "Associate Sound Designer (US)"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jaimie Todd"
+      person_id: "pbp-jaimietodd"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rebecca Lustig"
+      person_id: "91882"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kristina Kloss"
+      person_id: "64173"
   producers:
     - role: "executive producer"
       name: "Angela Morrison"
@@ -509,6 +791,33 @@ people:
     - role: "producer (in association with)"
       name: "The Weinstein Company"
       person_id: "103957"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "Working Title Films"
+      person_id: "pbp-workingtitlefilms"
+    - role: "Producer"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
+    - role: "Producer"
+      name: "Jon Finn"
+      person_id: "pbp-jonfinn"
+    - role: "Executive Producer"
+      name: "David Furnish"
+      person_id: "pbp-davidfurnish"
+    - role: "Executive Producer"
+      name: "Angela Morrison"
+      person_id: "4974"
+    - role: "Producer"
+      name: "Tim Bevan"
+      person_id: "pbp-timbevan"
+    - role: "Producer"
+      name: "Eric Fellner"
+      person_id: "pbp-ericfellner"
+    - role: "Producer"
+      name: "Sally Greene"
+      person_id: "pbp-sallygreene"
   crew:
     - role: "production stage manager"
       name: "Bonnie L Becker"
@@ -519,6 +828,27 @@ people:
     - role: "stage manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "Production Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "Stage Manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "Assistant Stage Manager"
+      name: "Scott Rowen"
+      person_id: "99050"
+    - role: "Assistant Stage Manager"
+      name: "Mary Kathryn Flynt"
+      person_id: "75948"
+    - role: "Stage Manager"
+      name: "Scott Rowen"
+      person_id: "99050"
+    - role: "Assistant Stage Manager"
+      name: "Charlene Speyerer"
+      person_id: "15846"
+    - role: "Assistant Stage Manager"
+      name: "Andrew C. Gottlieb"
+      person_id: "pbp-andrewcgottlieb"
   orchestra:
     - instrument: "trumpet 3/flugelhorn/cornet"
       performer: "Alex Holton"
@@ -576,7 +906,423 @@ people:
       performer: "Roger Wendt"
       person_id: "95471"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Shawn Gough"
+      person_id: "99588"
+      chair: null
+    - instrument: "Bass"
+      performer: "Randy Landau"
+      person_id: "91378"
+      chair: null
+    - instrument: "Drums"
+      performer: "Gary Seligson"
+      person_id: "37764"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Roger Wendt"
+      person_id: "95471"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Eva Conti"
+      person_id: "pbp-evaconti"
+      chair: null
+    - instrument: "Guitar"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Joseph Joubert"
+      person_id: "59705"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Howard Joines"
+      person_id: "47447"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Michael Migliore"
+      person_id: "pbp-michaelmigliore"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jay Brandford"
+      person_id: "pbp-jaybrandford"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dick Clark"
+      person_id: "23449"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "James de+la+Garza"
+      person_id: "52324"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Alex Holton"
+      person_id: "2497"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Dent"
+      person_id: "57263"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Annbritt duChateau"
+      person_id: "5767"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Lawrence DiBello"
+      person_id: "65282"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "CK Edwards"
+      person_id: "13923"
+      character: "\"Expressing Yourself\" Dancer; Ensemble"
+    - role: "Replacement Performer"
+      name: "Matt Trent"
+      person_id: "pbp-matttrent"
+      character: "\"Expressing Yourself\" Dancer; Ensemble"
+    - role: "Replacement Performer"
+      name: "Michael Arnold"
+      person_id: "78423"
+      character: "\"Expressing Yourself\" Dancer; Ensemble; George; Mr. Braithwaite"
+    - role: "Replacement Performer"
+      name: "Donna Lynne Champlin"
+      person_id: "24460"
+      character: "\"Expressing Yourself\" Dancer; Ensemble; Lesley; Mum"
+    - role: "Replacement Performer"
+      name: "Amber Stone"
+      person_id: "4227"
+      character: "\"Expressing Yourself\" Dancer; Ensemble; Lesley; Swing"
+    - role: "Replacement Performer"
+      name: "Eugene Fleming"
+      person_id: "32350"
+      character: "\"Expressing Yourself\" Dancer; Ensemble; Mr. Braithwaite"
+    - role: "Replacement Performer"
+      name: "Brad Bradley"
+      person_id: "12560"
+      character: "\"Expressing Yourself\" Dancer; Ensemble; Mr. Wilkinson"
+    - role: "Replacement Performer"
+      name: "Grant Turner"
+      person_id: "41833"
+      character: "\"Expressing Yourself\" Dancer; Ensemble; Older Billy; Scottish Dancer"
+    - role: "Replacement Performer"
+      name: "Nicholas Sipes"
+      person_id: "pbp-nicholassipes"
+      character: "\"Expressing Yourself\" Dancer; Ensemble; Older Billy; Scottish Dancer"
+    - role: "Replacement Performer"
+      name: "J Austin Eyer"
+      person_id: "49265"
+      character: "\"Expressing Yourself\" Dancer; Ensemble; Pit Supervisor; Tony"
+    - role: "Replacement Performer"
+      name: "Austin Lesch"
+      person_id: "7787"
+      character: "\"Expressing Yourself\" Dancer; Ensemble; Pit Supervisor; Tony"
+    - role: "Replacement Performer"
+      name: "David Eggers"
+      person_id: "21695"
+      character: "\"Expressing Yourself\" Dancer; Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Jeremy Davis"
+      person_id: "54724"
+      character: "\"Expressing Yourself\" Dancer; Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Robbie Roby"
+      person_id: "pbp-robbieroby"
+      character: "\"Expressing Yourself\" Dancer; Ensemble; Swing; Mr. Braithwaite"
+    - role: "Replacement Performer"
+      name: "David Larsen"
+      person_id: "21961"
+      character: "\"Expressing Yourself\" Dancer; Ensemble; Tony"
+    - role: "Replacement Performer"
+      name: "Jason Babinsky"
+      person_id: "53105"
+      character: "\"Expressing Yourself\" Dancer; Ensemble; Tony"
+    - role: "Replacement Performer"
+      name: "Jeff Kready"
+      person_id: "54191"
+      character: "\"Expressing Yourself\" Dancer; Pit Supervisor"
+    - role: "Replacement Performer"
+      name: "Maria Connelly"
+      person_id: "73068"
+      character: "Ballet Girl"
+    - role: "Replacement Performer"
+      name: "Ava DeMary"
+      person_id: "7820"
+      character: "Ballet Girl"
+    - role: "Replacement Performer"
+      name: "Danika Yarosh"
+      person_id: "pbp-danikayarosh"
+      character: "Ballet Girl"
+    - role: "Replacement Performer"
+      name: "Holly Taylor"
+      person_id: "pbp-hollytaylor"
+      character: "Ballet Girl"
+    - role: "Replacement Performer"
+      name: "Kara Oates"
+      person_id: "pbp-karaoates"
+      character: "Ballet Girl"
+    - role: "Replacement Performer"
+      name: "Kayla Vanderbilt"
+      person_id: "pbp-kaylavanderbilt"
+      character: "Ballet Girl"
+    - role: "Replacement Performer"
+      name: "Kendra Tate"
+      person_id: "pbp-kendratate"
+      character: "Ballet Girl"
+    - role: "Replacement Performer"
+      name: "Maddy Novak"
+      person_id: "pbp-maddynovak"
+      character: "Ballet Girl"
+    - role: "Replacement Performer"
+      name: "Makenzi Rae Fischbach"
+      person_id: "pbp-makenziraefischbach"
+      character: "Ballet Girl"
+    - role: "Replacement Performer"
+      name: "Georgi James"
+      person_id: "39686"
+      character: "Ballet Girl; Debbie"
+    - role: "Replacement Performer"
+      name: "Rachel Resheff"
+      person_id: "90867"
+      character: "Ballet Girl; Debbie"
+    - role: "Replacement Performer"
+      name: "Aly Brier"
+      person_id: "pbp-alybrier"
+      character: "Ballet Girl; Debbie"
+    - role: "Replacement Performer"
+      name: "Maria May"
+      person_id: "pbp-mariamay"
+      character: "Ballet Girl; Debbie"
+    - role: "Replacement Performer"
+      name: "Brianna Fragomeni"
+      person_id: "12978"
+      character: "Ballet Girl; Swing; Debbie"
+    - role: "Replacement Performer"
+      name: "Annabelle Kempf"
+      person_id: "pbp-annabellekempf"
+      character: "Ballet Girl; Tracey Atkinson"
+    - role: "Replacement Performer"
+      name: "Ruby Rakos"
+      person_id: "pbp-rubyrakos"
+      character: "Ballet Girl; Tracey Atkinson"
+    - role: "Replacement Performer"
+      name: "Brad Nacht"
+      person_id: "pbp-bradnacht"
+      character: "Big Davey; Ensemble"
+    - role: "Replacement Performer"
+      name: "Danny Rutigliano"
+      person_id: "21201"
+      character: "Big Davey; Ensemble; George"
+    - role: "Replacement Performer"
+      name: "Rick Hilsabeck"
+      person_id: "93328"
+      character: "Big Davey; Ensemble; Scab/Posh Dad; Dad"
+    - role: "Replacement Performer"
+      name: "Tanner Pflueger"
+      person_id: "pbp-tannerpflueger"
+      character: "Billy Elliot"
+    - role: "Replacement Performer"
+      name: "Katrina Yaukey"
+      person_id: "62791"
+      character: "Clipboard Woman; Ensemble; Mrs. Wilkinson; Mum"
+    - role: "Replacement Performer"
+      name: "Liz Pearce"
+      person_id: "68140"
+      character: "Clipboard Woman; Ensemble; Mrs. Wilkinson; Mum"
+    - role: "Replacement Performer"
+      name: "William Youmans"
+      person_id: "111739"
+      character: "Dad"
+    - role: "Replacement Performer"
+      name: "Joel Hatch"
+      person_id: "56583"
+      character: "Dad"
+    - role: "Replacement Performer"
+      name: "Corrieanne Stein"
+      person_id: "19842"
+      character: "Debbie"
+    - role: "Replacement Performer"
+      name: "Izzy Hanson Johnston"
+      person_id: "49209"
+      character: "Debbie"
+    - role: "Replacement Performer"
+      name: "Kerry O'Malley"
+      person_id: "63566"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Christopher Brian Williams"
+      person_id: "pbp-christopherbrianwilliams"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Easton Smith"
+      person_id: "pbp-eastonsmith"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Grady McLeod Bowman"
+      person_id: "41753"
+      character: "Ensemble; \"Expressing Yourself\" Dancer"
+    - role: "Replacement Performer"
+      name: "Stephanie Kurtzuba"
+      person_id: "101149"
+      character: "Ensemble; \"Expressing Yourself\" Dancer; Lesley; Mum"
+    - role: "Replacement Performer"
+      name: "Joshua Horner"
+      person_id: "pbp-joshuahorner"
+      character: "Ensemble; \"Expressing Yourself\" Dancer; Swing; Older Billy; Scottish Dancer"
+    - role: "Replacement Performer"
+      name: "Jimmy Smagula"
+      person_id: "55706"
+      character: "Ensemble; George"
+    - role: "Replacement Performer"
+      name: "Thad Turner Wilson"
+      person_id: "pbp-thadturnerwilson"
+      character: "Ensemble; George"
+    - role: "Replacement Performer"
+      name: "Eric Gunhus"
+      person_id: "31157"
+      character: "Ensemble; George; Mr. Braithwaite"
+    - role: "Replacement Performer"
+      name: "Cynthia Darlow"
+      person_id: "20195"
+      character: "Ensemble; Grandma"
+    - role: "Replacement Performer"
+      name: "Aaron Kaburick"
+      person_id: "485"
+      character: "Ensemble; Mr. Braithwaite"
+    - role: "Replacement Performer"
+      name: "Laura Marie Duncan"
+      person_id: "64966"
+      character: "Ensemble; Mrs. Wilkinson"
+    - role: "Replacement Performer"
+      name: "Drew McVety"
+      person_id: "25827"
+      character: "Ensemble; Scab/Posh Dad; Dad"
+    - role: "Replacement Performer"
+      name: "Patti Perkins"
+      person_id: "87362"
+      character: "Grandma"
+    - role: "Replacement Performer"
+      name: "Dayton Tavares"
+      person_id: "pbp-daytontavares"
+      character: "Michael"
+    - role: "Replacement Performer"
+      name: "Myles Erlick"
+      person_id: "pbp-myleserlick"
+      character: "Michael"
+    - role: "Replacement Performer"
+      name: "Greg Graham"
+      person_id: "41883"
+      character: "Mr. Braithwaite"
+    - role: "Replacement Performer"
+      name: "David Hibbard"
+      person_id: "21844"
+      character: "Mr. Wilkinson; \"Expressing Yourself\" Dancer; Ensemble; George; Mr. Braithwaite"
+    - role: "Replacement Performer"
+      name: "Leah Hocking"
+      person_id: "65494"
+      character: "Mrs. Wilkinson"
+    - role: "Replacement Performer"
+      name: "Kyle DesChamps"
+      person_id: "64262"
+      character: "Older Billy; Scottish Dancer"
+    - role: "Replacement Performer"
+      name: "Donnie Kehr"
+      person_id: "24494"
+      character: "Scab/Posh Dad; Ensemble; Dad"
+    - role: "Replacement Performer"
+      name: "Alex Dreier"
+      person_id: "2475"
+      character: "Small Boy"
+    - role: "Replacement Performer"
+      name: "Luke Trevisan"
+      person_id: "pbp-luketrevisan"
+      character: "Small Boy"
+    - role: "Replacement Performer"
+      name: "Seth Fromowitz"
+      person_id: "pbp-sethfromowitz"
+      character: "Small Boy"
+    - role: "Replacement Performer"
+      name: "Zachary Maitlin"
+      person_id: "pbp-zacharymaitlin"
+      character: "Small Boy"
+    - role: "Replacement Performer"
+      name: "Stephen Carrasco"
+      person_id: "101219"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Tim Federle"
+      person_id: "104943"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Heather Tepe"
+      person_id: "44889"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Alison Levenberg"
+      person_id: "pbp-alisonlevenberg"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Caroline Workman"
+      person_id: "pbp-carolineworkman"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Chelsea Galembo"
+      person_id: "pbp-chelseagalembo"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Matthew Serafini"
+      person_id: "pbp-matthewserafini"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Olivia Alboher"
+      person_id: "pbp-oliviaalboher"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Cara Kjellman"
+      person_id: "14174"
+      character: "Swing; Mrs. Wilkinson"
+    - role: "Replacement Performer"
+      name: "Natalie Wisdom"
+      person_id: "83862"
+      character: "Swing; Mum"
+    - role: "Replacement Performer"
+      name: "Ian Liberto"
+      person_id: "47932"
+      character: "Swing; Older Billy; Scottish Dancer"
+    - role: "Replacement Performer"
+      name: "Michaeljon Slinger"
+      person_id: "79322"
+      character: "Swing; Older Billy; Scottish Dancer"
+    - role: "Replacement Performer"
+      name: "Ryan Steele"
+      person_id: "97565"
+      character: "Swing; Older Billy; Scottish Dancer"
+    - role: "Replacement Performer"
+      name: "Julian Elia"
+      person_id: "pbp-julianelia"
+      character: "Tall Boy/Posh Boy"
+    - role: "Replacement Performer"
+      name: "Ben Cook"
+      person_id: "9159"
+      character: "Tall Boy/Posh Boy; Michael"
+    - role: "Replacement Performer"
+      name: "Kylend Hetherington"
+      person_id: "pbp-kylendhetherington"
+      character: "Tall Boy/Posh Boy; Michael"
+    - role: "Replacement Performer"
+      name: "Jacob Clemente"
+      person_id: "pbp-jacobclemente"
+      character: "Tall Boy/Posh Boy; Tall Boy/Posh Boy; Michael"
 box_office:
   source: null
   first_week: null
@@ -682,7 +1428,7 @@ awards:
     result: "won"
     recipient: "Lee Hall"
     recipient_type: "person"
-    person_id: null
+    person_id: "65624"
     productions:
       - "Billy Elliot, The Musical"
     production_ids:
@@ -816,11 +1562,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -844,7 +1588,7 @@ sources:
 
 # Billy Elliot
 
-*Original musical · opened 13 November 2008 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 13 November 2008 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -857,12 +1601,13 @@ A live recording of the musical was …
 | Field | Value |
 | --- | --- |
 | Opened | 2008-11-13 |
-| Previewed from | — |
+| Previewed from | 2008-10-01 |
+| Previews | unknown |
 | Closed | 2012-01-08 |
-| Performances | unknown |
+| Performances | 1,312 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -929,12 +1674,128 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy Elliot | Tommy Batchelor | Understudy/Swing |
+| Dad | Daniel Oreskes | Understudy/Swing |
+| Dad | Donnie Kehr | Understudy/Swing |
+| George | Eric Gunhus | Understudy/Swing |
+| George; Mr. Braithwaite | Jamie Torcellini | Understudy/Swing |
+| Grandma | Merle Louise | Understudy/Swing |
+| Michael | Keean Johnson | Understudy/Swing |
+| Mrs. Wilkinson; Mum | Jayne Paterson | Understudy/Swing |
+| Swing | Brianna Fragomeni | Understudy/Swing |
+| Swing | Cara Kjellman | Understudy/Swing |
+| Swing | David Koch | Understudy/Swing |
+| Swing | Greg Graham | Understudy/Swing |
+| Swing | Kara Klein | Understudy/Swing |
+| Swing | Kyle DesChamps | Understudy/Swing |
+| Swing | Liz Pearce | Understudy/Swing |
+| Swing | Samantha Czulada | Understudy/Swing |
+| Swing; Debbie | Maria Connelly | Understudy/Swing |
+| Tony | David Larsen | Understudy/Swing |
+| Tony | Jeff Kready | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Expressing Yourself" Dancer; Ensemble | CK Edwards | Replacement Performer |
+| "Expressing Yourself" Dancer; Ensemble | Matt Trent | Replacement Performer |
+| "Expressing Yourself" Dancer; Ensemble; George; Mr. Braithwaite | Michael Arnold | Replacement Performer |
+| "Expressing Yourself" Dancer; Ensemble; Lesley; Mum | Donna Lynne Champlin | Replacement Performer |
+| "Expressing Yourself" Dancer; Ensemble; Lesley; Swing | Amber Stone | Replacement Performer |
+| "Expressing Yourself" Dancer; Ensemble; Mr. Braithwaite | Eugene Fleming | Replacement Performer |
+| "Expressing Yourself" Dancer; Ensemble; Mr. Wilkinson | Brad Bradley | Replacement Performer |
+| "Expressing Yourself" Dancer; Ensemble; Older Billy; Scottish Dancer | Grant Turner | Replacement Performer |
+| "Expressing Yourself" Dancer; Ensemble; Older Billy; Scottish Dancer | Nicholas Sipes | Replacement Performer |
+| "Expressing Yourself" Dancer; Ensemble; Pit Supervisor; Tony | J Austin Eyer | Replacement Performer |
+| "Expressing Yourself" Dancer; Ensemble; Pit Supervisor; Tony | Austin Lesch | Replacement Performer |
+| "Expressing Yourself" Dancer; Ensemble; Swing | David Eggers | Replacement Performer |
+| "Expressing Yourself" Dancer; Ensemble; Swing | Jeremy Davis | Replacement Performer |
+| "Expressing Yourself" Dancer; Ensemble; Swing; Mr. Braithwaite | Robbie Roby | Replacement Performer |
+| "Expressing Yourself" Dancer; Ensemble; Tony | David Larsen | Replacement Performer |
+| "Expressing Yourself" Dancer; Ensemble; Tony | Jason Babinsky | Replacement Performer |
+| "Expressing Yourself" Dancer; Pit Supervisor | Jeff Kready | Replacement Performer |
+| Ballet Girl | Maria Connelly | Replacement Performer |
+| Ballet Girl | Ava DeMary | Replacement Performer |
+| Ballet Girl | Danika Yarosh | Replacement Performer |
+| Ballet Girl | Holly Taylor | Replacement Performer |
+| Ballet Girl | Kara Oates | Replacement Performer |
+| Ballet Girl | Kayla Vanderbilt | Replacement Performer |
+| Ballet Girl | Kendra Tate | Replacement Performer |
+| Ballet Girl | Maddy Novak | Replacement Performer |
+| Ballet Girl | Makenzi Rae Fischbach | Replacement Performer |
+| Ballet Girl; Debbie | Georgi James | Replacement Performer |
+| Ballet Girl; Debbie | Rachel Resheff | Replacement Performer |
+| Ballet Girl; Debbie | Aly Brier | Replacement Performer |
+| Ballet Girl; Debbie | Maria May | Replacement Performer |
+| Ballet Girl; Swing; Debbie | Brianna Fragomeni | Replacement Performer |
+| Ballet Girl; Tracey Atkinson | Annabelle Kempf | Replacement Performer |
+| Ballet Girl; Tracey Atkinson | Ruby Rakos | Replacement Performer |
+| Big Davey; Ensemble | Brad Nacht | Replacement Performer |
+| Big Davey; Ensemble; George | Danny Rutigliano | Replacement Performer |
+| Big Davey; Ensemble; Scab/Posh Dad; Dad | Rick Hilsabeck | Replacement Performer |
+| Billy Elliot | Tanner Pflueger | Replacement Performer |
+| Clipboard Woman; Ensemble; Mrs. Wilkinson; Mum | Katrina Yaukey | Replacement Performer |
+| Clipboard Woman; Ensemble; Mrs. Wilkinson; Mum | Liz Pearce | Replacement Performer |
+| Dad | William Youmans | Replacement Performer |
+| Dad | Joel Hatch | Replacement Performer |
+| Debbie | Corrieanne Stein | Replacement Performer |
+| Debbie | Izzy Hanson Johnston | Replacement Performer |
+| Ensemble | Kerry O'Malley | Replacement Performer |
+| Ensemble | Christopher Brian Williams | Replacement Performer |
+| Ensemble | Easton Smith | Replacement Performer |
+| Ensemble; "Expressing Yourself" Dancer | Grady McLeod Bowman | Replacement Performer |
+| Ensemble; "Expressing Yourself" Dancer; Lesley; Mum | Stephanie Kurtzuba | Replacement Performer |
+| Ensemble; "Expressing Yourself" Dancer; Swing; Older Billy; Scottish Dancer | Joshua Horner | Replacement Performer |
+| Ensemble; George | Jimmy Smagula | Replacement Performer |
+| Ensemble; George | Thad Turner Wilson | Replacement Performer |
+| Ensemble; George; Mr. Braithwaite | Eric Gunhus | Replacement Performer |
+| Ensemble; Grandma | Cynthia Darlow | Replacement Performer |
+| Ensemble; Mr. Braithwaite | Aaron Kaburick | Replacement Performer |
+| Ensemble; Mrs. Wilkinson | Laura Marie Duncan | Replacement Performer |
+| Ensemble; Scab/Posh Dad; Dad | Drew McVety | Replacement Performer |
+| Grandma | Patti Perkins | Replacement Performer |
+| Michael | Dayton Tavares | Replacement Performer |
+| Michael | Myles Erlick | Replacement Performer |
+| Mr. Braithwaite | Greg Graham | Replacement Performer |
+| Mr. Wilkinson; "Expressing Yourself" Dancer; Ensemble; George; Mr. Braithwaite | David Hibbard | Replacement Performer |
+| Mrs. Wilkinson | Leah Hocking | Replacement Performer |
+| Older Billy; Scottish Dancer | Kyle DesChamps | Replacement Performer |
+| Scab/Posh Dad; Ensemble; Dad | Donnie Kehr | Replacement Performer |
+| Small Boy | Alex Dreier | Replacement Performer |
+| Small Boy | Luke Trevisan | Replacement Performer |
+| Small Boy | Seth Fromowitz | Replacement Performer |
+| Small Boy | Zachary Maitlin | Replacement Performer |
+| Swing | Stephen Carrasco | Replacement Performer |
+| Swing | Tim Federle | Replacement Performer |
+| Swing | Heather Tepe | Replacement Performer |
+| Swing | Alison Levenberg | Replacement Performer |
+| Swing | Caroline Workman | Replacement Performer |
+| Swing | Chelsea Galembo | Replacement Performer |
+| Swing | Matthew Serafini | Replacement Performer |
+| Swing | Olivia Alboher | Replacement Performer |
+| Swing; Mrs. Wilkinson | Cara Kjellman | Replacement Performer |
+| Swing; Mum | Natalie Wisdom | Replacement Performer |
+| Swing; Older Billy; Scottish Dancer | Ian Liberto | Replacement Performer |
+| Swing; Older Billy; Scottish Dancer | Michaeljon Slinger | Replacement Performer |
+| Swing; Older Billy; Scottish Dancer | Ryan Steele | Replacement Performer |
+| Tall Boy/Posh Boy | Julian Elia | Replacement Performer |
+| Tall Boy/Posh Boy; Michael | Ben Cook | Replacement Performer |
+| Tall Boy/Posh Boy; Michael | Kylend Hetherington | Replacement Performer |
+| Tall Boy/Posh Boy; Tall Boy/Posh Boy; Michael | Jacob Clemente | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Howard Joines, Joseph Joubert |
+| Associate Conductor | Annbritt duChateau, Shawn Gough |
+| Conductor | David Chase, Shawn Gough |
+| Music Director | David Chase |
+| Orchestrations | Martin Koch |
+| Resident Music Director | Shawn Gough |
 | assistant conductor | Joseph Joubert |
 | associate conductor | Shawn Gough |
 | conductor | David Chase |
@@ -944,6 +1805,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Adult Casting Director | The TRC Company |
+| Assistant Choreographer | Nikki Belsher |
+| Associate Choreographer | Kate Dunn |
+| Associate Director | Julian Webber |
+| Associate Director (US) | Justin Martin |
+| Children's Casting Director | Nora Brennan |
+| Choreographer | Peter Darling |
+| Choreographic Supervision | Ellen Kane |
+| Director | Stephen Daldry |
+| Fight Director | David S Leong |
+| Resident Choreographer | Greg Graham, Jeff Edwards, Kurt Froman, Sara Brians |
+| Resident Director | BT McNicholl, Gina Rattan, Mark Schneider |
+| Staging and Dance Assistant | Lee Proud |
 | assistant choreographer | Nikki Belsher |
 | associate choreographer | Kathryn Dunn |
 | associate director | Julian Webber |
@@ -959,6 +1833,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Rebecca Lustig |
+| Assistant Lighting Designer | Kristina Kloss |
+| Assistant Set Designer | Jaimie Todd |
+| Associate Costume Designer (UK) | Claire Murphy |
+| Associate Costume Designer (US) | Brian Russman |
+| Associate Lighting Designer (UK) | Victoria Smerdon |
+| Associate Lighting Designer (US) | Daniel L. Walker |
+| Associate Set Designer | Paul Atkinson |
+| Associate Sound Designer (UK) | John Owens |
+| Associate Sound Designer (US) | Tony Smolenski IV |
+| Costume Design | Nicky Gillibrand |
+| Hair and Wig Design | Campbell Young Associates |
+| Lighting Design | Rick Fisher |
+| Make-Up Design | Campbell Young Associates |
+| Sound Design | Paul Arditti |
 | assistant costume designer (us) | Rebecca Lustig |
 | assistant lighting designer | Kristina Kloss |
 | associate costume designer (uk) | Claire Murphy |
@@ -977,6 +1866,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "Expressing Yourself" Dancer | Darrell Grand Moultrie, David Larsen, Grady McLeod Bowman, Grant Turner, Jamie Torcellini, Jeff Kready, Kevin Bernard, Stephanie Kurtzuba |
+| Advertising | SpotCo |
+| Advertising/Marketing | AKA |
+| Assistant Company Manager | Ashley Berman |
+| Associate Company Manager | Carol M. Oune |
+| Company Manager | Gregg Arst |
+| Executive Producer | Angela Morrison, David Furnish |
+| General Manager | Bespoke Theatricals, Devin Keudell, Nina Lannan Associates |
+| General Press Representative | Barlow Hartman, The Hartman Group |
+| Interactive Marketing | Situation Interactive |
+| Marketing | Allied Live |
+| Press Representative | Emily McGill, John Barlow, Juliana Hannett, Michael Hartman, Michelle Bergmann |
+| Producer | Eric Fellner, Jon Finn, Sally Greene, The Old Vic Theatre, Tim Bevan, Universal Theatrical Group, Working Title Films |
+| UK Casting/Haydn Gwynne | Pippa Ailion |
+| UK Children's Casting/International Consultant | Jessica Ronane |
 | advertising | Inc. Spotco |
 | assistant company manager | Ashley Berman |
 | associate company manager | Carol Oune |
@@ -992,6 +1896,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andrew C. Gottlieb, Charlene Speyerer, Mary Kathryn Flynt, Scott Rowen |
+| Production Stage Manager | Bonnie L Becker |
+| Stage Manager | Charles Underhill, Scott Rowen |
 | assistant stage manager | Charlene Speyerer |
 | production stage manager | Bonnie L Becker |
 | stage manager | Charles Underhill |
@@ -1000,6 +1907,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Randy Landau |
+| Drums | Gary Seligson |
+| French Horn | Eva Conti, Lawrence DiBello, Roger Wendt |
+| Guitar | JJ McGeehan |
+| Keyboards | Annbritt duChateau, Joseph Joubert, Shawn Gough |
+| Percussion | Howard Joines |
+| Reeds | Edward Salkin, Jay Brandford, Michael Migliore, Rick Heckman |
+| Trombone | Dick Clark, Jack Schatz |
+| Trumpet | Alex Holton, James de+la+Garza, John Dent |
 | bass/fretless bass | Randy Landau |
 | drums | Gary Seligson |
 | french horn | Larry DiBello |
@@ -1019,6 +1935,45 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Cara Kjellman |
+| Ballet Girl | Caroline London, Casey Whyland, Corrieanne Stein, Eboni Edwards, Heather Ann Burns, Izzy Hanson Johnston, Juliette Allen Angelo, Marina Micalizzi, Meg Guzulescu, Tessa Netting |
+| Based on the film by | STUDIOCANAL, Universal Theatrical Group |
+| Big Davey | Daniel Oreskes |
+| Billy Elliot | David Alvarez, Kiril Kulish, Trent Kowalik |
+| Book | Lee Hall |
+| Clipboard Woman | Jayne Paterson |
+| Dad | Gregory Jbara |
+| Dance Captain | Alison Levenberg, Cara Kjellman, David Eggers, Greg Graham, Michaeljon Slinger, Robbie Roby, Tim Federle |
+| Debbie | Erin Whyland |
+| Ensemble | Aaron Kaburick, Daniel Oreskes, Darrell Grand Moultrie, David Larsen, Donnie Kehr, Eric Gunhus, Grady McLeod Bowman, Grant Turner, Jamie Torcellini, Jayne Paterson, Jeff Kready, Kevin Bernard, Leah Hocking, Merle Louise, Stephanie Kurtzuba, Stephen Hanna, Thommie Retter |
+| Fight Captain | Grady McLeod Bowman, Jason Babinsky |
+| George | Joel Hatch |
+| Grandma | Carole Shelley |
+| Lesley | Stephanie Kurtzuba |
+| Lyrics | Lee Hall |
+| Michael | David Bologna, Frank Dolce |
+| Mr. Braithwaite | Thommie Retter |
+| Mr. Wilkinson | Kevin Bernard |
+| Mrs. Wilkinson | Haydn Gwynne |
+| Mum | Leah Hocking |
+| Music | Elton John |
+| Music Coordinator | Michael Keller |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Supervision | Martin Koch |
+| Musician | Actors' Equity Association, Alex Ko, Aly Brier, Blake Hammond, Brianna Fragomeni, Cameron Clifford, Daniel Jenkins, David Bologna, Dayton Tavares, Easton Smith, Emily Skinner, Gabriel Rush, Georgi James, Giuseppe Bausilio, Gregory Jbara, Izzy Hanson Johnston, Jack Broderick, Jacob Clemente, Jake Evan Schwencke, Jeff Kready, Joseph Harrington, Julian Elia, Kate Hennig, Katherine McGrath, Keean Johnson, Kerry O'Malley, Laura Marie Duncan, Leah Hocking, Liam Redhead, Lilla Crawford, Maria Connelly, Michael Dameski, Myles Erlick, Neil McCaffrey, Patrick Mulvey, Peter Mazurowski, Philip Whitchurch, Stephanie Kurtzuba, Stephen Hanna, Tade Biesinger, Tommy Batchelor, Trevor Braun, Will Chase, William Youmans |
+| Older Billy | Stephen Hanna |
+| Photographer | Carol Rosegg, David Scheinmann |
+| Produced in Association with | Weinstein Live Entertainment |
+| Production Supervisor | Arthur P Siccardi, Patrick Sullivan, Theatrical Services, Inc. |
+| Rehearsal Pianist | Aron Accurso, Joseph Joubert |
+| Resident Dialect Coach | Ben Furey |
+| Scab/Posh Dad | Donnie Kehr |
+| Scottish Dancer | Stephen Hanna |
+| Set Design | Ian MacNeil |
+| Small Boy | Matthew Mindler, Mitchell Michaliszyn |
+| Supervising Dialect Coach | William Conacher |
+| Tall Boy/Posh Boy | Keean Johnson, Tommy Batchelor |
+| Tony | Santino Fontana |
 | dance captain | Michaeljon Slinger |
 | dialect coach (uk) | William Conacher |
 | fight captain | Grady McLeod Bowman |
@@ -1075,13 +2030,12 @@ Michael departs, but leaves a music player running. Billy feels like dancing for
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

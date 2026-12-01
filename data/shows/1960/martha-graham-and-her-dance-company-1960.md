@@ -18,7 +18,12 @@ counts:
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "54th Street Theatre"
+      city: "New York"
+      start: "1960-05-04"
+      end: "1960-05-07"
+      note: null
   pre_broadway:
     flagged: false
     engagements: []
@@ -193,6 +198,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "James Gardner"
+      person_id: "76465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"The Furies\""
+      performer: "Ellen Graff"
+      person_id: "29934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"The Furies\""
+      performer: "Akiko Kanda"
+      person_id: "1522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Appollo; Ensemble"
+      performer: "Richard Kuch"
+      person_id: "92892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Hades; Paris"
+      performer: "Gene McDonald"
+      person_id: "37990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"The Furies\""
+      performer: "Carol Payne"
+      person_id: "14795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"The Furies\""
+      performer: "Lois Schlossberg"
+      person_id: "68378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Athena; Ensemble; One of \"The Furies\""
+      performer: "Bette Shaler"
+      person_id: "10422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"The Furies\""
+      performer: "Nancy Stevens"
+      person_id: "83597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; One of \"The Furies\""
+      performer: "Marnie Thomas"
+      person_id: "74915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agamemnon; Ensemble"
+      performer: "Dan Wagoner"
+      person_id: "20765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Messenger of Death"
+      performer: "David Wood"
+      person_id: "pbp-davidwood"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iphigenia"
+      performer: "Yuriko"
+      person_id: "pbp-yuriko"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -205,10 +301,26 @@ people:
       role: "conductor"
       name: "Robert Irving"
       person_id: "94283"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Irving"
+      person_id: "94283"
     - department: "direction"
       role: "choreographer"
       name: "Martha Graham"
       person_id: "75091"
+    - department: "direction"
+      role: "Rehearsal Director"
+      name: "David Wood"
+      person_id: "pbp-davidwood"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Martha Graham"
+      person_id: "75091"
+    - department: "direction"
+      role: "Choreography Commissioned by"
+      name: "B. de Rothschild Foundation"
+      person_id: "pbp-bderothschildfoundation"
     - department: "design"
       role: "scenic designer"
       name: "Isamu Noguchi"
@@ -217,10 +329,31 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martha Graham"
+      person_id: "75091"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Isamu Noguchi"
+      person_id: "49019"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Gertrude Macy"
       person_id: "40294"
+    - role: "Producer"
+      name: "B. de Rothschild Foundation"
+      person_id: "pbp-bderothschildfoundation"
+    - role: "Producer"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "Producer"
+      name: "Stanley Gilkey"
+      person_id: "100877"
   crew:
     - role: "stage manager"
       name: "Charlie Blackwell"
@@ -231,6 +364,12 @@ people:
     - role: "production manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "Production Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Assistant Stage Manager"
+      name: "Henry Velez"
+      person_id: "46426"
   orchestra: []
   replacements: []
 box_office:
@@ -262,13 +401,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "theatre-unknown"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -288,7 +425,7 @@ sources:
 
 # Martha Graham and her Dance Company
 
-*Original special · opened 04 May 1960 at the venue unknown*
+*Original special · opened 04 May 1960 at the 54th Street Theatre, New York*
 
 ## Run
 
@@ -296,11 +433,12 @@ sources:
 | --- | --- |
 | Opened | 1960-05-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-05-07 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | unknown |
+| Broadway theatre | 54th Street Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -312,8 +450,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aegisthus | Paul Taylor |
+| Agamemnon; Ensemble | Dan Wagoner |
 | Appollo | Richard Kuch |
+| Appollo; Ensemble | Richard Kuch |
 | Athena | Bette Shaler |
+| Athena; Ensemble; One of "The Furies" | Bette Shaler |
 | Cassandra | Linda Hodes |
 | Clytemnestra | Martha Graham |
 | Electra | Helen McGehee |
@@ -323,11 +464,20 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lois Schlossberg |
 | Ensemble | Marnie Thomas |
 | Ensemble | Mary Hinkson |
+| Ensemble | James Gardner |
 | Ensemble | Matt Turney |
 | Ensemble | Nancy Stevens |
 | Ensemble | Robert Powell |
+| Ensemble; One of "The Furies" | Carol Payne |
+| Ensemble; One of "The Furies" | Akiko Kanda |
+| Ensemble; One of "The Furies" | Ellen Graff |
+| Ensemble; One of "The Furies" | Lois Schlossberg |
+| Ensemble; One of "The Furies" | Marnie Thomas |
+| Ensemble; One of "The Furies" | Nancy Stevens |
 | Helen of Troy | Ethel Winter |
 | Iphigenia | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Iphigenia | Yuriko |
+| King Hades; Paris | Gene McDonald |
 | One of "The Furies" | Carol Payne |
 | One of "The Furies" | Ellen Graff |
 | Orestes | Bertram Ross |
@@ -335,6 +485,7 @@ No pre-Broadway engagement recorded.
 | Soprano | Bethany Beardslee |
 | Tenor | Grant Williams |
 | The Messenger of Death | "ii" David Wood |
+| The Messenger of Death | David Wood |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -342,10 +493,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Robert Irving |
 | composer | Halim El Dabh |
 | conductor | Robert Irving |
 
@@ -353,12 +509,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Martha Graham |
+| Choreography Commissioned by | B. de Rothschild Foundation |
+| Rehearsal Director | David Wood |
 | choreographer | Martha Graham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Martha Graham |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Isamu Noguchi |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Isamu Noguchi |
 
@@ -366,6 +528,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clarence Jacobson |
+| Press Representative | Isadora Bennett |
+| Producer | B. de Rothschild Foundation, Gertrude Macy, Stanley Gilkey |
 | company manager | Clarence Jacobson |
 | press representative | Isadora Bennett |
 | producer | Gertrude Macy |
@@ -374,6 +539,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Henry Velez |
+| Production Manager | Lucia Victor |
 | assistant stage manager | Henry Velez |
 | production manager | Lucia Victor |
 | stage manager | Charlie Blackwell |
@@ -386,6 +553,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Halim El Dabh |
+| Music Commissioned by | Katharine Cornell Foundation |
+| Musical Advisor | Robert Dunn |
+| Orchestra Manager | Nathan Kroll |
+| Setting Commissioned by | Carroll Russell |
+| Women's costumes after designs | Helen McGehee |
 | orchestra manager | Nathan Kroll |
 | theatre owner / operator | The Shubert Organization |
 
@@ -408,7 +581,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -417,7 +589,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `theatre-unknown`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

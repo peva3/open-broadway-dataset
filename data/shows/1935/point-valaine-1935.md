@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-01-16"
-  closing: null
+  closing: "1935-03-01"
 counts:
   previews: null
   performances: 55
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1935-01-16"
-      end: null
+      end: "1935-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Tillett"
+      performer: "Grace Hampton"
+      person_id: "41545"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,12 +164,23 @@ people:
       role: "director (staging)"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "direction"
+      role: "Staging"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "design"
       role: "scenic designer"
       name: "Gladys E Calthrop"
       person_id: "40763"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
   producers:
     - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
   crew:
@@ -172,6 +190,15 @@ people:
     - role: "production stage manager"
       name: "Dan O'Neil"
       person_id: "20718"
+    - role: "Production Stage Manager"
+      name: "Dan O'Neil"
+      person_id: "20718"
+    - role: "Stage Manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+    - role: "Stage Manager"
+      name: "Allen Crane"
+      person_id: "3753"
   orchestra: []
   replacements: []
 box_office:
@@ -206,7 +233,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -244,12 +270,13 @@ The play is a story of sexual intrigue, jealousy and suicide in the West Indies.
 | --- | --- |
 | Opened | 1935-01-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-01 |
 | Performances | 55 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -271,6 +298,7 @@ No pre-Broadway engagement recorded.
 | Mortimer Quinn | Osgood Perkins |
 | Mrs. Birling | Lillian Brennard Tonge |
 | Mrs. Hall-Fenton | Gladys Henson |
+| Mrs. Tillett | Grace Hampton |
 | Mrs. Tillett | Grayce Hampton |
 | Phyllis | Margaret Curtis |
 | Stefan | Alfred Lunt |
@@ -283,6 +311,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -291,18 +323,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Noel Coward |
 | director (staging) | Noel Coward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Gladys E Calthrop |
 | scenic designer | Gladys E Calthrop |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Howard Schnebbe |
+| Company Manager | Lawrence Farrell |
+| Press | Howard S Benedict |
+| Producer | John C Wilson |
 | business manager | Howard Schnebbe |
 | company manager | Lawrence Farrell |
 | press representative | Howard S Benedict |
@@ -312,6 +350,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Dan O'Neil |
+| Stage Manager | Allen Crane, Ward Bishop |
 | production stage manager | Dan O'Neil |
 | stage manager | Allen Crane |
 
@@ -323,6 +363,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 | theatre owner / operator | Barrymore Theatre Corporation |
 
@@ -346,7 +387,6 @@ The next morning the disillusioned Martin is comforted by Quinn, who has guessed
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

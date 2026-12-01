@@ -128,12 +128,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Joey; Richard"
+      performer: "Bob Dermer"
+      person_id: "11973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Marveltine"
+      performer: "Ed Kovens"
+      person_id: "26587"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arthur Storch"
+      person_id: "7327"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Storch"
       person_id: "7327"
     - department: "design"
@@ -148,8 +166,23 @@ people:
       role: "scenic designer"
       name: "William Pitkin"
       person_id: "111320"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Design"
+      name: "Glenda Miller"
+      person_id: "40944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
       name: "Arthur Cantor"
       person_id: "6901"
   crew:
@@ -159,6 +192,12 @@ people:
     - role: "production stage manager"
       name: "Ted Harris"
       person_id: "103215"
+    - role: "Production Stage Manager"
+      name: "Ted Harris"
+      person_id: "103215"
+    - role: "Stage Manager"
+      name: "John Branon"
+      person_id: "56959"
   orchestra: []
   replacements: []
 box_office:
@@ -222,6 +261,7 @@ sources:
 | --- | --- |
 | Opened | 1973-03-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1973-03-11 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -241,11 +281,13 @@ No pre-Broadway engagement recorded.
 | Delivery Boy | John Branon |
 | Dr. Marrow | James Tolkan |
 | Joey | Bob Dermer |
+| Joey; Richard | Bob Dermer |
 | John | Henry Winkler |
 | Leo | Anthony Spina |
 | Liza | Susan Peretz |
 | Mary | Patti Costa |
 | Mr. Green | Martin Garner |
+| Mr. Marveltine | Ed Kovens |
 | Mr. Marveltine | Edward Kovens |
 | Mr. Murino | Billy Longo |
 | Mr. Stein | Michael Vale |
@@ -258,6 +300,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -266,12 +312,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Storch |
 | director | Arthur Storch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Glenda Miller |
+| Lighting Design | Roger Morgan |
+| Scenic Design | William Pitkin |
 | costume designer | Glenda Miller |
 | lighting designer | Roger Morgan |
 | scenic designer | William Pitkin |
@@ -280,6 +330,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Beth Trier, C George Willard |
+| Producer | Arthur Cantor |
 | press representative | C George Willard |
 | producer | Arthur Cantor |
 
@@ -287,6 +339,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ted Harris |
+| Stage Manager | John Branon |
 | production stage manager | Ted Harris |
 | stage manager | John Branon |
 
@@ -298,6 +352,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Louis Del Grande |
 | playwright | Louis Del Grande |
 
 ## Box Office

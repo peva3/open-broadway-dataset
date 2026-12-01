@@ -128,6 +128,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Milton Wood"
+      person_id: "80160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Inge Hardison"
+      person_id: "48281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Tate"
+      person_id: "58668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "Emory S Richardson"
+      person_id: "30992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lionel Monagus"
+      person_id: "pbp-lionelmonagus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruby Dee"
+      person_id: "96720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Isabelle Cooley"
+      person_id: "48972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Yvonne Machen"
+      person_id: "pbp-yvonnemachen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Duke Williams"
+      person_id: "pbp-dukewilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -140,12 +203,28 @@ people:
       role: "assistant to the director"
       name: "Walter Thompson Ash"
       person_id: "109331"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Walter Thompson Ash"
+      person_id: "109331"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
     - department: "design"
       role: "costume designer"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
       name: "Paul Du+Pont"
       person_id: "87569"
   producers:
@@ -155,8 +234,20 @@ people:
     - role: "producer"
       name: "John Wildberg"
       person_id: "58832"
+    - role: "Producer"
+      name: "John J Wildberg"
+      person_id: "57825"
+    - role: "Original Producer"
+      name: "American Negro Theatre"
+      person_id: "4297"
   crew:
     - role: "assistant stage manager"
+      name: "Charles Swain"
+      person_id: "17027"
+    - role: "Stage Manager"
+      name: "Walter Thompson Ash"
+      person_id: "109331"
+    - role: "Assistant Stage Manager"
       name: "Charles Swain"
       person_id: "17027"
   orchestra: []
@@ -229,6 +320,7 @@ Anna Lucasta is a 1944 American play by Philip Yordan. Inspired by Eugene O'Neil
 | --- | --- |
 | Opened | 1944-08-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-11-30 |
 | Performances | 957 |
 | Intermissions | 0 |
@@ -254,16 +346,29 @@ No pre-Broadway engagement recorded.
 | Lester | John Tate |
 | Noah | Alvin Childress |
 | Officer | Emory Richardson |
+| Officer | Emory S Richardson |
 | Rudolf | Earle Hyman |
 | Stanley | John Proctor |
 | Stella | Rosetta LeNoire |
 | Theresa | Georgia Burke |
+| Unnamed role | Inge Hardison |
+| Unnamed role | Isabelle Cooley |
+| Unnamed role | John Tate |
+| Unnamed role | Milton Wood |
+| Unnamed role | Ruby Dee |
+| Unnamed role | Duke Williams |
+| Unnamed role | Lionel Monagus |
+| Unnamed role | Yvonne Machen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -273,6 +378,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Walter Thompson Ash |
+| Director | Harry Wagstaff Gribble |
 | assistant to the director | Walter Thompson Ash |
 | director | Harry Wagstaff Gribble |
 
@@ -280,6 +387,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | Frederick Fox |
 | costume designer | Paul Du+Pont |
 | scenic designer | Frederick Fox |
 
@@ -287,6 +396,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clarence Jacobson |
+| Original Producer | American Negro Theatre |
+| Press Representative | Anthony Buttitta, Jean Dalrymple |
+| Producer | John J Wildberg |
 | company manager | Clarence Jacobson |
 | press representative | Jean Dalrymple |
 | producer | John Wildberg |
@@ -296,6 +409,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles Swain |
+| Stage Manager | Walter Thompson Ash |
 | assistant stage manager | Charles Swain |
 
 ## Orchestra
@@ -306,6 +421,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Hilda Simm's Dance Arrangement | Rosetta LeNoire |
+| Writer | Philip Yordan |
 | playwright | Philip Yordan |
 
 ## Box Office

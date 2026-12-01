@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1931-02-18"
       end: "1931-03-09"
@@ -646,6 +646,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hal Le Roy"
+      performer: "Hal LeRoy"
+      person_id: "42910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby Face Martini"
+      performer: "John McCauley"
+      person_id: "58096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. T. Slocum Swink"
+      performer: "Thomas F Tracey"
+      person_id: "104460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Man; Lyric Quartet"
+      performer: "Harry Anderson"
+      person_id: "43719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Woman; Tilly Losch Ballet"
+      performer: "Anita Avila"
+      person_id: "5080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Man's Wife; Ensemble"
+      performer: "Ethel Britton"
+      person_id: "31952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man; Hotel Manager; Lyric Quartet"
+      performer: "Jack Bruns"
+      person_id: "50104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl; Ensemble"
+      performer: "Phyllis Cameron"
+      person_id: "90018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Woman; Ensemble"
+      performer: "Elsie Duffy"
+      person_id: "30326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swiss Bell Ringer"
+      performer: "Dr. Faust"
+      person_id: "pbp-drfaust"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tilly Losch Ballet"
+      performer: "Catherine Gallimore"
+      person_id: "15375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers"
+      performer: "Gomez &amp; Winona"
+      person_id: "pbp-gomezampwinona"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Man; Ensemble"
+      performer: "Hal Morton"
+      person_id: "42917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; On the Aisle"
+      performer: "Rheta Stone"
+      person_id: "92365"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -666,6 +764,14 @@ people:
       role: "lyricist"
       name: "Robert A Simon"
       person_id: "93670"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gene Salzer"
+      person_id: "38032"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "assistant choreographer"
       name: "Boots McKenna"
@@ -682,6 +788,26 @@ people:
       role: "director (staging)"
       name: "Oscar Hammerstein II"
       person_id: "86224"
+    - department: "direction"
+      role: "Staging"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "direction"
+      role: "Director"
+      name: "Frank McCoy"
+      person_id: "35745"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dave Gould"
+      person_id: "21406"
+    - department: "direction"
+      role: "Ballet Staging"
+      name: "Tillie Losch"
+      person_id: "104912"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Boots McKenna"
+      person_id: "12468"
     - department: "design"
       role: "scenic designer"
       name: "Henry Dreyfuss"
@@ -690,8 +816,22 @@ people:
       role: "costume designer"
       name: "Russell Patterson"
       person_id: "96987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Costume Design"
+      name: "Russell Patterson"
+      person_id: "96987"
   producers:
     - role: "producer"
+      name: "Morris Green"
+      person_id: "81858"
+    - role: "Producer"
+      name: "Lewis E Gensler"
+      person_id: "67013"
+    - role: "Producer"
       name: "Morris Green"
       person_id: "81858"
   crew: []
@@ -751,7 +891,7 @@ sources:
 
 # The Gang's All Here
 
-*Original musical · opened 18 February 1931 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 18 February 1931 at the Imperial Theatre, New York*
 
 ## Run
 
@@ -759,11 +899,12 @@ sources:
 | --- | --- |
 | Opened | 1931-02-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-03-09 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -775,11 +916,19 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Girl | Phyllis Cameron |
+| A Girl; Ensemble | Phyllis Cameron |
+| A Man; Hotel Manager; Lyric Quartet | Jack Bruns |
 | A Sailor | Bert Fay |
+| A Woman; Tilly Losch Ballet | Anita Avila |
+| A Young Man; Ensemble | Hal Morton |
 | Andy Lennox | Jack Barker |
 | Another Man's Wife | Ethel Britton |
+| Another Man's Wife; Ensemble | Ethel Britton |
+| Another Man; Lyric Quartet | Harry Anderson |
 | Another Woman | Elsie Duffy |
+| Another Woman; Ensemble | Elsie Duffy |
 | Baby Face Martini | Jack McCauley |
+| Baby Face Martini | John McCauley |
 | Ballet Soloist | Gertrude Stanton |
 | Big Casino | Ben Wise |
 | Chief of Police | Earl Gilbert |
@@ -802,7 +951,9 @@ No pre-Broadway engagement recorded.
 | Dancer | Ruth Martin |
 | Dancer | Ruth Raidt |
 | Dancers | Gomez  Winona |
+| Dancers | Gomez &amp; Winona |
 | Doctor Indian Ike Kelly | Ted Healy |
+| Dr. T. Slocum Swink | Thomas F Tracey |
 | Dr. T. Slocum Swink | Thomas F Tracy |
 | Ensemble | Beth Holt |
 | Ensemble | Tom Jordan |
@@ -831,7 +982,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Margaret Dixon |
 | Ensemble | Beau Tilden |
 | Ensemble | Russel Duncan |
+| Ensemble; On the Aisle | Rheta Stone |
 | Hal Le Roy | Hal Le Roy |
+| Hal Le Roy | Hal LeRoy |
 | Hector Winterbottom | John Gallaudet |
 | Hotel Manager | Jack Bruns |
 | Hotel Proprietor | Albert Hawthorne |
@@ -852,6 +1005,8 @@ No pre-Broadway engagement recorded.
 | Stooge | Paul Garner |
 | Street Vendor | Joe Verdi |
 | Swiss Bell Ringer | "i" Faust |
+| Swiss Bell Ringer | Dr. Faust |
+| Tilly Losch Ballet | Catherine Gallimore |
 | Tilly Losch Ballet | Catherine Laughlin |
 | Tilly Losch Ballet | Alice Kellerman |
 | Tilly Losch Ballet | Anita Avila |
@@ -869,10 +1024,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gene Salzer |
+| Orchestration | Hans Spialek |
 | composer | Lewis E Gensler |
 | lyricist | Robert A Simon |
 | musical director | Gene Salzer |
@@ -882,6 +1043,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Boots McKenna |
+| Ballet Staging | Tillie Losch |
+| Choreographer | Dave Gould |
+| Director | Frank McCoy |
+| Staging | Oscar Hammerstein II |
 | assistant choreographer | Boots McKenna |
 | choreographer | Dave Gould |
 | director | Frank McCoy |
@@ -891,6 +1057,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Russell Patterson |
+| Scenic Design | Henry Dreyfuss |
 | costume designer | Russell Patterson |
 | scenic designer | Henry Dreyfuss |
 
@@ -898,6 +1066,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lewis E Gensler, Morris Green |
 | producer | Morris Green |
 
 ## Stage Crew
@@ -912,6 +1081,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Morrie Ryskind, Oscar Hammerstein II, Russel Crouse |
+| Lyrics | Owen Murphy, Robert A Simon |
+| Music | Lewis E Gensler |
 | bookwriter | Morrie Ryskind |
 
 ## Box Office

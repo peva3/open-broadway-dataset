@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-10-05"
-  closing: null
+  closing: "1936-10-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1936-10-05"
-      end: null
+      end: "1936-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Willa Beam"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,12 +157,29 @@ people:
       role: "director (staging)"
       name: "Leo Bulgakov"
       person_id: "66044"
+    - department: "direction"
+      role: "Staging"
+      name: "Leo Bulgakov"
+      person_id: "66044"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer"
+      name: "Robert Weenolsen"
+      person_id: "94977"
+    - role: "Producer"
+      name: "Leonard Field"
+      person_id: "66369"
+    - role: "Producer"
+      name: "Leo Peters"
+      person_id: "pbp-leopeters"
+    - role: "Producer"
       name: "Robert Weenolsen"
       person_id: "94977"
   crew: []
@@ -194,7 +218,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -224,12 +247,13 @@ sources:
 | --- | --- |
 | Opened | 1936-10-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-10-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -255,12 +279,17 @@ No pre-Broadway engagement recorded.
 | Polly Andrews | Lucille Conrad |
 | Steve Delaney | Bertram Thorn |
 | Wallace Titcomb | Clifford Heckinger |
+| Willa Beam | Jane Seymour |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -270,18 +299,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leo Bulgakov |
 | director (staging) | Leo Bulgakov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Leo Peters, Leonard Field, Robert Weenolsen |
 | producer | Robert Weenolsen |
 
 ## Stage Crew
@@ -296,6 +328,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Philip Wood, Stewart Beach |
 | playwright | Philip Wood |
 
 ## Box Office
@@ -316,7 +349,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

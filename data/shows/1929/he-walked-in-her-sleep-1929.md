@@ -80,6 +80,9 @@ people:
     - role: "producer"
       name: "Superb Plays Corporation"
       person_id: "102015"
+    - role: "Producer"
+      name: "Superb Plays Corporation"
+      person_id: "102015"
   crew: []
   orchestra: []
   replacements: []
@@ -146,6 +149,7 @@ sources:
 | --- | --- |
 | Opened | 1929-04-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -174,6 +178,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -190,6 +198,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Superb Plays Corporation |
 | producer | Superb Plays Corporation |
 
 ## Stage Crew
@@ -204,6 +213,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Norman Cannon |
 | playwright | Norman Cannon |
 
 ## Box Office

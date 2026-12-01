@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-03-18"
   opening: "1983-04-05"
   closing: "1983-04-17"
 counts:
-  previews: null
+  previews: 8
   performances: 16
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1983-04-05"
       end: "1983-04-17"
@@ -65,12 +65,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Himself"
+      performer: "Stephen Markle"
+      person_id: "101338"
+      covers: null
+      start: null
+      end: null
+    - character: "The Man"
+      performer: "Wyman Pendleton"
+      person_id: "112153"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "direction"
+      role: "Director"
       name: "Edward Albee"
       person_id: "27657"
     - department: "design"
@@ -85,6 +101,18 @@ people:
       role: "scenic designer"
       name: "John Jensen"
       person_id: "57841"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John T. Jensen, Jr."
+      person_id: "pbp-johntjensenjr"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
   producers:
     - role: "producer"
       name: "Allen Klein"
@@ -95,6 +123,15 @@ people:
     - role: "associate producer"
       name: "Kenneth Salinsky"
       person_id: "63441"
+    - role: "Producer"
+      name: "Allen Klein"
+      person_id: "3780"
+    - role: "Associate Producer"
+      name: "Kenneth Salinsky"
+      person_id: "63441"
+    - role: "Executive Producer"
+      name: "Iris W Keitel"
+      person_id: "48639"
   crew:
     - role: "production stage manager"
       name: "James Bernardi"
@@ -103,6 +140,15 @@ people:
       name: "Laura deBuys"
       person_id: "65041"
     - role: "assistant stage manager"
+      name: "Robin Klein"
+      person_id: "95147"
+    - role: "Production Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "Stage Manager"
+      name: "Laura deBuys"
+      person_id: "65041"
+    - role: "Assistant Stage Manager"
       name: "Robin Klein"
       person_id: "95147"
   orchestra: []
@@ -136,11 +182,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -164,7 +207,7 @@ sources:
 
 # The Man Who Had Three Arms
 
-*Original play · opened 05 April 1983 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 05 April 1983 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -175,12 +218,13 @@ The Man Who Had Three Arms is a two-act play for three actors by Edward Albee. T
 | Field | Value |
 | --- | --- |
 | Opened | 1983-04-05 |
-| Previewed from | — |
+| Previewed from | 1983-03-18 |
+| Previews | 8 |
 | Closed | 1983-04-17 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -201,7 +245,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Himself | Stephen Markle | Understudy/Swing |
+| The Man | Wyman Pendleton | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -211,12 +262,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Albee |
 | director | Edward Albee |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Falabella |
+| Lighting Design | Jeff Davis |
+| Scenic Design | John T. Jensen, Jr. |
 | costume designer | John Falabella |
 | lighting designer | "ii" Jeff Davis |
 | scenic designer | John Jensen |
@@ -225,6 +280,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Kenneth Salinsky |
+| Executive Producer | Iris W Keitel |
+| General Manager | Leonard Soloway, Richard Horner Associates, Ltd. |
+| General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Producer | Allen Klein |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Kenneth Salinsky |
 | executive producer | Iris W Keitel |
@@ -236,6 +297,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robin Klein |
+| Production Stage Manager | James Bernardi |
+| Stage Manager | Laura deBuys |
 | assistant stage manager | Robin Klein |
 | production stage manager | James Bernardi |
 | stage manager | Laura deBuys |
@@ -248,6 +312,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Commissioned and First Produced | New World Festival, Inc. |
+| First Produced | Players State Theatre |
+| Photographer | Martha Swope |
+| Subsequently Produced | The Goodman Theatre |
+| Visual Effects | Chuck London Media |
+| Writer | Edward Albee |
 | playwright | Edward Albee |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -270,8 +340,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -279,7 +347,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-09-27"
-  closing: null
+  closing: "1936-10-01"
 counts:
   previews: null
   performances: 17
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1936-09-27"
-      end: null
+      end: "1936-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -310,6 +310,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cadet Michael Fenner"
+      performer: "Junior Bealin"
+      person_id: "pbp-juniorbealin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet Jack MacLean"
+      performer: "Edwin Mills"
+      person_id: "76450"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -318,12 +332,26 @@ people:
       role: "director (staging)"
       name: "Anthony Brown"
       person_id: "6135"
+    - department: "direction"
+      role: "Staging"
+      name: "Anthony Brown"
+      person_id: "6135"
     - department: "design"
       role: "scenic designer"
       name: "W Oden Waller"
       person_id: "108560"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Oden Waller"
+      person_id: "111263"
   producers:
     - role: "producer"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - role: "Producer"
+      name: "Sam H Grisman"
+      person_id: "98097"
+    - role: "Producer"
       name: "Jack Kirkland"
       person_id: "50385"
   crew: []
@@ -362,7 +390,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -392,12 +419,13 @@ sources:
 | --- | --- |
 | Opened | 1936-09-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-10-01 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -417,10 +445,12 @@ No pre-Broadway engagement recorded.
 | Cadet Henry Metchik | Marshall L Buchwald |
 | Cadet Herbert Selton | Walter Ward |
 | Cadet Jack MacLean | Edwin Mills |
+| Cadet Jack MacLean | Edwin Mills |
 | Cadet James T. Kingston | George Makinson |
 | Cadet Joe Allen | Edward Wragge |
 | Cadet Juan Bustillo | John Foster |
 | Cadet Michael Fenner | Bealin |
+| Cadet Michael Fenner | Junior Bealin |
 | Cadet Morris "Moe" Greenblatt | Neal Vernon Buhler |
 | Cadet Raymond Fleming | John Cort |
 | Cadet Roger "Peanuts" Bendix | Roy Le May |
@@ -454,6 +484,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -462,18 +496,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anthony Brown |
 | director (staging) | Anthony Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | William Oden Waller |
 | scenic designer | W Oden Waller |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Kirkland, Sam H Grisman |
 | producer | Jack Kirkland |
 
 ## Stage Crew
@@ -488,6 +525,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henry R Misrock |
 | playwright | Henry R Misrock |
 
 ## Box Office
@@ -508,7 +546,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

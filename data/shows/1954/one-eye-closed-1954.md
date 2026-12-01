@@ -121,12 +121,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lowell Markey"
+      performer: "John Baragrey"
+      person_id: "56836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Easter Sunday"
+      performer: "Moe"
+      person_id: "pbp-moe"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Romney Brent"
+      person_id: "95589"
+    - department: "direction"
+      role: "Staging"
       name: "Romney Brent"
       person_id: "95589"
     - department: "design"
@@ -137,12 +155,30 @@ people:
       role: "costume designer"
       name: "Virginia Volland"
       person_id: "108058"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Virginia Volland"
+      person_id: "108058"
   producers:
     - role: "producer"
       name: "Haila Stoddard"
       person_id: "42849"
+    - role: "Producer"
+      name: "Haila Stoddard"
+      person_id: "42849"
   crew:
     - role: "stage manager"
+      name: "William Weaver"
+      person_id: "111687"
+    - role: "Stage Manager"
       name: "William Weaver"
       person_id: "111687"
   orchestra: []
@@ -208,6 +244,7 @@ sources:
 | --- | --- |
 | Opened | 1954-11-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-11-25 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -227,10 +264,12 @@ No pre-Broadway engagement recorded.
 | Cokey Mulqueen II | George Matthews |
 | Cy Milton | John Fiedler |
 | Denia Cameron | Haila Stoddard |
+| Easter Sunday | Moe |
 | Elsa Kinney | Parker McCormick |
 | Frenchy Mulligan | Harry Ellerbe |
 | Gordon Cameron | Tom Helmore |
 | Lowell Markey | John Baragray |
+| Lowell Markey | John Baragrey |
 | Mary Benson | Marjorie Eaton |
 | Sergeant | Charles Bellin |
 | Sheriff Meyers | Iggie Wolfington |
@@ -243,6 +282,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -251,12 +294,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Romney Brent |
 | director (staging) | Romney Brent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Virginia Volland |
+| Lighting Design | Eldon Elder |
+| Scenic Design | Eldon Elder |
 | costume designer | Virginia Volland |
 | scenic designer | Eldon Elder |
 
@@ -264,12 +311,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Haila Stoddard |
 | producer | Haila Stoddard |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | William Weaver |
 | stage manager | William Weaver |
 
 ## Orchestra
@@ -280,6 +329,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Justin Sturm |
 | playwright | Justin Sturm |
 
 ## Box Office

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-09-04"
   opening: "1980-09-14"
   closing: "1980-09-28"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1980-09-14"
       end: "1980-09-28"
@@ -121,7 +121,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Charlie's Mother; Lita; Mrs. Donner"
+      performer: "Sydney Anderson"
+      person_id: "102509"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Charlie"
+      performer: "R D Robb"
+      person_id: "90644"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Strauss; Frank"
+      performer: "Michael Vita"
+      person_id: "79264"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie; Charlie's Father; Dr. Nemur"
+      performer: "Philip Alan Witt"
+      person_id: "89650"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -145,12 +169,40 @@ people:
       role: "assistant conductor"
       name: "Tom Fay"
       person_id: "105383"
+    - department: "music"
+      role: "Musical Director"
+      name: "Liza Redfield"
+      person_id: "68159"
+    - department: "music"
+      role: "Conductor"
+      name: "Liza Redfield"
+      person_id: "68159"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Tom Fay"
+      person_id: "105383"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Additional Vocal Arrangements"
+      name: "Tom Fay"
+      person_id: "105383"
     - department: "direction"
       role: "director"
       name: "Louis W Scheeder"
       person_id: "69302"
     - department: "direction"
       role: "choreographer"
+      name: "Virginia Freeman"
+      person_id: "107876"
+    - department: "direction"
+      role: "Director"
+      name: "Louis W Scheeder"
+      person_id: "69302"
+    - department: "direction"
+      role: "Choreographer"
       name: "Virginia Freeman"
       person_id: "107876"
     - department: "design"
@@ -169,10 +221,38 @@ people:
       role: "sound designer"
       name: "William H Clements"
       person_id: "110736"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kate Edmunds"
+      person_id: "62025"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Lester"
+      person_id: "47697"
+    - department: "design"
+      role: "Sound Design"
+      name: "William H Clements"
+      person_id: "110736"
   producers:
     - role: "producer"
       name: "Isobel Robins Konecky"
       person_id: "49052"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Isobel Robins"
+      person_id: "49051"
+    - role: "Producer"
+      name: "The Fisher Theatre Foundation"
+      person_id: "pbp-thefishertheatrefoundation"
+    - role: "Producer"
+      name: "Folger Theatre Group"
+      person_id: "pbp-folgertheatregroup"
   crew:
     - role: "production stage manager"
       name: "Martha Knight"
@@ -183,6 +263,15 @@ people:
     - role: "stage manager"
       name: "Peter Dowling"
       person_id: "89118"
+    - role: "Production Stage Manager"
+      name: "Martha Knight"
+      person_id: "75109"
+    - role: "Stage Manager"
+      name: "Peter Dowling"
+      person_id: "89118"
+    - role: "Assistant Stage Manager"
+      name: "P'nenah Goldstein"
+      person_id: "86439"
   orchestra: []
   replacements: []
 box_office:
@@ -229,11 +318,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -259,7 +346,7 @@ sources:
 
 # Charlie and Algernon
 
-*Original musical · opened 14 September 1980 at the Hayes Theatre, New York*
+*Original musical · opened 14 September 1980 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -270,12 +357,13 @@ Charlie and Algernon is a musical with a book and lyrics by David Rogers and mus
 | Field | Value |
 | --- | --- |
 | Opened | 1980-09-14 |
-| Previewed from | — |
+| Previewed from | 1980-09-04 |
+| Previews | unknown |
 | Closed | 1980-09-28 |
 | Performances | 17 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -304,12 +392,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie's Mother; Lita; Mrs. Donner | Sydney Anderson | Understudy/Swing |
+| Charlie; Charlie's Father; Dr. Nemur | Philip Alan Witt | Understudy/Swing |
+| Dr. Strauss; Frank | Michael Vita | Understudy/Swing |
+| Little Charlie | R D Robb | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Vocal Arrangements | Tom Fay |
+| Assistant Conductor | Tom Fay |
+| Conductor | Liza Redfield |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Liza Redfield |
 | assistant conductor | Tom Fay |
 | bookwriter/lyricist | David Rogers |
 | composer | Charles Strouse |
@@ -320,6 +422,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Virginia Freeman |
+| Director | Louis W Scheeder |
 | choreographer | Virginia Freeman |
 | director | Louis W Scheeder |
 
@@ -327,6 +431,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Hugh Lester |
+| Scenic Design | Kate Edmunds |
+| Sound Design | William H Clements |
 | costume designer | Jess Goldstein |
 | lighting designer | Hugh Lester |
 | scenic designer | Kate Edmunds |
@@ -336,6 +444,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Terry Fay |
+| Company Manager | Michael Lonergan |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Alpert  LeVine |
+| Producer | Folger Theatre Group, Isobel Robins, The Fisher Theatre Foundation, The John F. Kennedy Center for the Performing Arts |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Terry Fay |
 | company manager | Michael Lonergan |
@@ -347,6 +461,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | P'nenah Goldstein |
+| Production Stage Manager | Martha Knight |
+| Stage Manager | Peter Dowling |
 | assistant stage manager | P'nenah Goldstein |
 | production stage manager | Martha Knight |
 | stage manager | Peter Dowling |
@@ -359,6 +476,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel <i>Flowers for Algernon</i> | Daniel Keyes |
+| Book | David Rogers |
+| Dance Captain | Sydney Anderson |
+| Lyrics | David Rogers |
+| Music | Charles Strouse |
 | dance captain | Sydney Anderson |
 | source material (based on novel) | "ii" Daniel Keyes |
 | theatre operator | Lester Osterman |
@@ -387,15 +509,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

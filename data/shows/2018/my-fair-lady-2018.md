@@ -15,12 +15,12 @@ dates:
   closing: "2019-07-07"
 counts:
   previews: null
-  performances: 0
+  performances: 553
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2018-04-19"
       end: "2019-07-07"
@@ -290,7 +290,331 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Laura Benanti"
+      person_id: "64856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Henry Higgins"
+      performer: "Harry Hadden Paton"
+      person_id: "44019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alexander Gemignani"
+      person_id: "2622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Burstein"
+      person_id: "21151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rosemary Harris"
+      person_id: "96280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christian Dante White"
+      person_id: "17813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Zoltan Karpathy"
+      performer: "Manu Narayan"
+      person_id: "71899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clarke Thorell"
+      person_id: "18741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higgins' Maid; Ensemble"
+      performer: "Cameron Adams"
+      person_id: "14034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ms. Clara Eynsford-Hill; Ensemble"
+      performer: "Shereen Ahmed"
+      person_id: "99758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flower Girl; Higgins' Maid; Ensemble"
+      performer: "Kerstin Anderson"
+      person_id: "63569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The \"Loverly\" Quartet; Lord Boxington; Ensemble"
+      performer: "John Treacy Egan"
+      person_id: "58692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Boxington; Ensemble"
+      performer: "Rebecca Eichenberger"
+      person_id: "91861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen of Transylvania; Ensemble"
+      performer: "SuEllen Estey"
+      person_id: "101894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The \"Loverly\" Quartet; Ensemble"
+      performer: "Christopher Faison"
+      person_id: "18067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The \"Loverly\" Quartet; Higgins' Butler; Footman; Ensemble"
+      performer: "Adam Grupper"
+      person_id: "783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank, The Bartender; Ensemble"
+      performer: "Michael Halling"
+      person_id: "78745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry; Ensemble"
+      performer: "Joe Hart"
+      person_id: "56340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higgins' Maid; Ensemble"
+      performer: "Kate Marilley"
+      person_id: "62079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hopkins; Higgins' Maid; Ensemble"
+      performer: "Liz McCartney"
+      person_id: "68135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The \"Loverly\" Quartet; Steward; Constable; Footman; Ensemble"
+      performer: "Justin Lee Miller"
+      person_id: "61578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Higgins' Servant; Ensemble"
+      performer: "Rommel Pierre O'Choa"
+      person_id: "95587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable; Ensemble"
+      performer: "Keven Quillon"
+      person_id: "63578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Eynsford-Hill; Ensemble"
+      performer: "Joanna Rhinehart"
+      person_id: "56101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamie; Ensemble"
+      performer: "Lance Roberts"
+      person_id: "64562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hostess; Ensemble"
+      performer: "Blair Ross"
+      person_id: "11698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christine Cornish"
+      person_id: "pbp-christinecornish"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoxton Man; Higgins' Butler; Mrs. Higgins' Servant; Ensemble"
+      performer: "Paul Slade Smith"
+      person_id: "87993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles; Ensemble"
+      performer: "Matt Wall"
+      person_id: "76639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selsey Man; Steward; Ensemble"
+      performer: "Lee Zarrett"
+      person_id: "65775"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Eliza Doolittle; Mrs. Eynsford-Hill; Ms. Clara Eynsford-Hill; Flower Girl; Higgins' Maid; Lady Boxington; Hostess; Queen of Transylvania"
+      performer: "Heather Botts"
+      person_id: "44848"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Professor Henry Higgins; Selsey Man; Hoxton Man; The \"Loverly\" Quartet; Frank, The Bartender; Harry; Jamie; Higgins' Butler; Charles; Constable; Footman; Lord Boxington"
+      performer: "Tony Roach"
+      person_id: "105954"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Selsey Man; Hoxton Man; The \"Loverly\" Quartet; Charles; Constable; Footman"
+      performer: "Michael Williams"
+      person_id: "79294"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ms. Clara Eynsford-Hill; Flower Girl; Higgins' Maid; Lady Boxington; Queen of Transylvania"
+      performer: "Minami Yusui"
+      person_id: "80221"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Doolittle"
+      performer: "Kerstin Anderson"
+      person_id: "63569"
+      covers: null
+      start: null
+      end: null
+    - character: "Freddy Eynsford-Hill"
+      performer: "Christopher Faison"
+      person_id: "18067"
+      covers: null
+      start: null
+      end: null
+    - character: "Freddy Eynsford-Hill; Professor Henry Higgins"
+      performer: "Michael Halling"
+      person_id: "78745"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Pickering; Alfred P. Doolittle"
+      performer: "Adam Grupper"
+      person_id: "783"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Pickering; The \"Loverly\" Quartet; Harry"
+      performer: "Paul Slade Smith"
+      person_id: "87993"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred P. Doolittle"
+      performer: "Joe Hart"
+      person_id: "56340"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Pearce; Mrs. Hopkins"
+      performer: "Kate Marilley"
+      person_id: "62079"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Pearce"
+      performer: "Liz McCartney"
+      person_id: "68135"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Higgins"
+      performer: "SuEllen Estey"
+      person_id: "101894"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Higgins; Mrs. Eynsford-Hill"
+      performer: "Blair Ross"
+      person_id: "11698"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor Zoltan Karpathy"
+      performer: "John Treacy Egan"
+      person_id: "58692"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor Zoltan Karpathy; Jamie"
+      performer: "Lee Zarrett"
+      person_id: "65775"
+      covers: null
+      start: null
+      end: null
+    - character: "The \"Loverly\" Quartet"
+      performer: "Keven Quillon"
+      person_id: "63578"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Hopkins; Hostess"
+      performer: "Rebecca Eichenberger"
+      person_id: "91861"
+      covers: null
+      start: null
+      end: null
+    - character: "Higgins' Butler"
+      performer: "Rommel Pierre O'Choa"
+      person_id: "95587"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -306,6 +630,30 @@ people:
       role: "musical director"
       name: "Ted Sperling"
       person_id: "103286"
+    - department: "music"
+      role: "Conductor"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Paul Staroba"
+      person_id: "88017"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Will Curry"
+      person_id: "pbp-willcurry"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Staroba"
+      person_id: "88017"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "John Bell"
+      person_id: "pbp-johnbell"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Keisuke Ikuma"
+      person_id: "pbp-keisukeikuma"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -322,6 +670,46 @@ people:
       role: "choreographer"
       name: "Christopher Gattelli"
       person_id: "18077"
+    - department: "direction"
+      role: "Director"
+      name: "Bartlett Sher"
+      person_id: "8630"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Maggie Burrows"
+      person_id: "pbp-maggieburrows"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Mark Myars"
+      person_id: "74743"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "Producing Artistic Director, Lincoln Center Theater"
+      name: "Andre Bishop"
+      person_id: "4519"
+    - department: "direction"
+      role: "Managing Director, Lincoln Center Theater"
+      name: "Adam Siegel"
+      person_id: "824"
+    - department: "direction"
+      role: "Executive Director of Development & Planning, Lincoln Center Theater"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sari Ketter"
+      person_id: "pbp-sariketter"
     - department: "design"
       role: "costume design"
       name: "Catherine Zuber"
@@ -342,16 +730,278 @@ people:
       role: "hair & wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Hair & Wigs"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "G. Warren Stiles"
+      person_id: "pbp-gwarrenstiles"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Libby Stadstad"
+      person_id: "pbp-libbystadstad"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Christopher Thompson"
+      person_id: "pbp-christopherthompson"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "AC Gottlieb"
+      person_id: "pbp-acgottlieb"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Wilberth Gonzalez"
+      person_id: "pbp-wilberthgonzalez"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Paige Seber"
+      person_id: "pbp-paigeseber"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Beth Lake"
+      person_id: "pbp-bethlake"
+    - department: "design"
+      role: "Assistant Hair and Wig Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Mindich Chair Musical Theater Associate Producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
   producers:
     - role: "producer (in association with)"
       name: "Nederlander Presentations Inc"
       person_id: "84078"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
       name: "Jennifer Rae Moore"
       person_id: "54587"
-  orchestra: []
-  replacements: []
+    - role: "Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Production Stage Manager"
+      name: "Jennifer Rae Moore"
+      person_id: "54587"
+    - role: "1st Assistant Stage Manager"
+      name: "Lisa Ann Chernoff"
+      person_id: "pbp-lisaannchernoff"
+    - role: "2nd Assistant Stage Manager"
+      name: "Katie Stevens"
+      person_id: "pbp-katiestevens"
+    - role: "2nd Assistant Stage Manager"
+      name: "Anne McPherson"
+      person_id: "pbp-annemcpherson"
+  orchestra:
+    - instrument: "Viola"
+      performer: "Will Curry"
+      person_id: "pbp-willcurry"
+      chair: null
+    - instrument: "Flute/Piccolo"
+      performer: "Liz Mann"
+      person_id: "68134"
+      chair: null
+    - instrument: "Clarinets"
+      performer: "Shari Hoffman"
+      person_id: "pbp-sharihoffman"
+      chair: null
+    - instrument: "Clarinets"
+      performer: "Todd Palmer"
+      person_id: "105245"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Keisuke Ikuma"
+      person_id: "pbp-keisukeikuma"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Damian Primis"
+      person_id: "20579"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Judy Yin-Chi Lee"
+      person_id: "pbp-judyyinchilee"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Zohar Schondorf"
+      person_id: "112623"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dylan Schwab"
+      person_id: "26006"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Joey Pero"
+      person_id: "pbp-joeypero"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mike Boschen"
+      person_id: "79572"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mark Patterson"
+      person_id: "74757"
+      chair: null
+    - instrument: "Tuba/Bass"
+      performer: "Marcus Rojas"
+      person_id: "72234"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Kory Grossman"
+      person_id: "64106"
+      chair: null
+    - instrument: "Harp"
+      performer: "Grace Paradise"
+      person_id: "41657"
+      chair: null
+    - instrument: "Violin (Concertmaster)"
+      performer: "Belinda Whitney"
+      person_id: "9025"
+      chair: null
+    - instrument: "Violin"
+      performer: "Amy Hamilton-Soto"
+      person_id: "pbp-amyhamiltonsoto"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sebu Sirinian"
+      person_id: "pbp-sebusirinian"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
+    - instrument: "Violin"
+      performer: "Victoria Paterson"
+      person_id: "107309"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elizabeth Nielsen"
+      person_id: "pbp-elizabethnielsen"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Violin"
+      performer: "Bryan Hernandez-Luch"
+      person_id: "pbp-bryanhernandezluch"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Blinn"
+      person_id: "21553"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Cello"
+      performer: "Peter Sachon"
+      person_id: "89408"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lisa Stokes Chin"
+      person_id: "68059"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Michael Atkinson"
+      person_id: "pbp-michaelatkinson"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Sheppard"
+      person_id: "pbp-johnsheppard"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Chris Olness"
+      person_id: "17752"
+      chair: null
+    - instrument: "Viola"
+      performer: "Bradley Bosenbeck"
+      person_id: "pbp-bradleybosenbeck"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Shereen Ahmed"
+      person_id: "99758"
+      character: "Eliza Doolittle"
+    - role: "Replacement Performer"
+      name: "Hannah Florence"
+      person_id: "43067"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mary Claire King"
+      person_id: "75670"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lauren Sprague"
+      person_id: "pbp-laurensprague"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Michael X Martin"
+      person_id: "79304"
+      character: "Ensemble; Higgins' Butler; Hoxton Man; Mrs. Higgins' Servant; Colonel Pickering; Harry; The \"Loverly\" Quartet"
+    - role: "Replacement Performer"
+      name: "Barbara Jo Bednarczuk"
+      person_id: "8267"
+      character: "Ensemble; Higgins' Maid; Mrs. Hopkins; Mrs. Pearce"
+    - role: "Replacement Performer"
+      name: "Becca Ayers"
+      person_id: "8961"
+      character: "Ensemble; Higgins' Maid; Mrs. Hopkins; Mrs. Pearce"
+    - role: "Replacement Performer"
+      name: "Mark Aldrich"
+      person_id: "74559"
+      character: "Ensemble; Lord Boxington; The \"Loverly\" Quartet; Professor Zoltan Karpathy"
+    - role: "Replacement Performer"
+      name: "Todd Horman"
+      person_id: "pbp-toddhorman"
+      character: "Ensemble; Lord Boxington; The \"Loverly\" Quartet; Professor Zoltan Karpathy"
+    - role: "Replacement Performer"
+      name: "Michael Williams"
+      person_id: "79294"
+      character: "Higgins' Butler"
+    - role: "Replacement Performer"
+      name: "Clarke Thorell"
+      person_id: "18741"
+      character: "Professor Henry Higgins"
+    - role: "Replacement Performer"
+      name: "Brian Shepard"
+      person_id: "12951"
+      character: "Swing; Charles; Constable; Footman; Frank, The Bartender; Harry; Higgins' Butler; Hoxton Man; Jamie; Lord Boxington; Selsey Man; The \"Loverly\" Quartet"
+    - role: "Replacement Performer"
+      name: "Sarah Quinn Taylor"
+      person_id: "pbp-sarahquinntaylor"
+      character: "Swing; Higgins' Maid; Lady Boxington; Flower Girl; Ms. Clara Eynsford-Hill; Queen of Transylvania"
+    - role: "Replacement Performer"
+      name: "Lauralyn Mcclelland"
+      person_id: "65044"
+      character: "Swing; Ms. Clara Eynsford-Hill; Eliza Doolittle; Flower Girl; Higgins' Maid; Hostess; Lady Boxington; Mrs. Eynsford-Hill; Queen of Transylvania"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-03-18"
@@ -870,11 +1520,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -900,7 +1548,7 @@ sources:
 
 # My Fair Lady
 
-*Original musical · opened 19 April 2018 at the Vivian Beaumont Theatre, New York*
+*Original musical · opened 19 April 2018 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -913,11 +1561,12 @@ The musical's 1956 Broadway production was a notable critical and popular succes
 | --- | --- |
 | Opened | 2018-04-19 |
 | Previewed from | 2018-03-15 |
+| Previews | unknown |
 | Closed | 2019-07-07 |
-| Performances | unknown |
+| Performances | 553 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -929,7 +1578,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alfred P. Doolittle | Norbert Leo Butz |
+| Charles; Ensemble | Matt Wall |
 | Colonel Pickering | Allan Corduner |
+| Constable; Ensemble | Keven Quillon |
 | Eliza Doolittle | Lauren Ambrose |
 | Ensemble | Steven Trumon Gray |
 | Ensemble | SuEllen Estey |
@@ -960,22 +1611,92 @@ No pre-Broadway engagement recorded.
 | Ensemble | Samantha Sturm |
 | Ensemble | Sasha Hutchings |
 | Ensemble | Shereen Ahmed |
+| Ensemble | Christine Cornish |
+| Flower Girl; Higgins' Maid; Ensemble | Kerstin Anderson |
+| Frank, The Bartender; Ensemble | Michael Halling |
 | Freddy Eynsford-Hill | Jordan Donica |
+| Harry; Ensemble | Joe Hart |
 | Henry Higgins | Harry Hadden Paton |
+| Higgins' Maid; Ensemble | Cameron Adams |
+| Higgins' Maid; Ensemble | Kate Marilley |
+| Hostess; Ensemble | Blair Ross |
+| Hoxton Man; Higgins' Butler; Mrs. Higgins' Servant; Ensemble | Paul Slade Smith |
+| Jamie; Ensemble | Lance Roberts |
+| Lady Boxington; Ensemble | Rebecca Eichenberger |
+| Mrs. Eynsford-Hill; Ensemble | Joanna Rhinehart |
 | Mrs. Higgins | Diana Rigg |
+| Mrs. Higgins' Servant; Ensemble | Rommel Pierre O'Choa |
+| Mrs. Hopkins; Higgins' Maid; Ensemble | Liz McCartney |
 | Mrs. Pearce | Linda Mugleston |
+| Ms. Clara Eynsford-Hill; Ensemble | Shereen Ahmed |
+| Professor Henry Higgins | Harry Hadden Paton |
+| Professor Zoltan Karpathy | Manu Narayan |
+| Queen of Transylvania; Ensemble | SuEllen Estey |
+| Selsey Man; Steward; Ensemble | Lee Zarrett |
+| The "Loverly" Quartet; Ensemble | Christopher Faison |
+| The "Loverly" Quartet; Higgins' Butler; Footman; Ensemble | Adam Grupper |
+| The "Loverly" Quartet; Lord Boxington; Ensemble | John Treacy Egan |
+| The "Loverly" Quartet; Steward; Constable; Footman; Ensemble | Justin Lee Miller |
+| Unnamed role | Christian Dante White |
+| Unnamed role | Clarke Thorell |
+| Unnamed role | Danny Burstein |
+| Unnamed role | Alexander Gemignani |
+| Unnamed role | Laura Benanti |
+| Unnamed role | Rosemary Harris |
 | Zoltan Karpathy | Manu Narayan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alfred P. Doolittle | Joe Hart | Understudy/Swing |
+| Colonel Pickering; Alfred P. Doolittle | Adam Grupper | Understudy/Swing |
+| Colonel Pickering; The "Loverly" Quartet; Harry | Paul Slade Smith | Understudy/Swing |
+| Eliza Doolittle | Kerstin Anderson | Understudy/Swing |
+| Freddy Eynsford-Hill | Christopher Faison | Understudy/Swing |
+| Freddy Eynsford-Hill; Professor Henry Higgins | Michael Halling | Understudy/Swing |
+| Higgins' Butler | Rommel Pierre O'Choa | Understudy/Swing |
+| Mrs. Higgins | SuEllen Estey | Understudy/Swing |
+| Mrs. Higgins; Mrs. Eynsford-Hill | Blair Ross | Understudy/Swing |
+| Mrs. Hopkins; Hostess | Rebecca Eichenberger | Understudy/Swing |
+| Mrs. Pearce | Liz McCartney | Understudy/Swing |
+| Mrs. Pearce; Mrs. Hopkins | Kate Marilley | Understudy/Swing |
+| Professor Zoltan Karpathy | John Treacy Egan | Understudy/Swing |
+| Professor Zoltan Karpathy; Jamie | Lee Zarrett | Understudy/Swing |
+| Swing; Eliza Doolittle; Mrs. Eynsford-Hill; Ms. Clara Eynsford-Hill; Flower Girl; Higgins' Maid; Lady Boxington; Hostess; Queen of Transylvania | Heather Botts | Understudy/Swing |
+| Swing; Ms. Clara Eynsford-Hill; Flower Girl; Higgins' Maid; Lady Boxington; Queen of Transylvania | Minami Yusui | Understudy/Swing |
+| Swing; Professor Henry Higgins; Selsey Man; Hoxton Man; The "Loverly" Quartet; Frank, The Bartender; Harry; Jamie; Higgins' Butler; Charles; Constable; Footman; Lord Boxington | Tony Roach | Understudy/Swing |
+| Swing; Selsey Man; Hoxton Man; The "Loverly" Quartet; Charles; Constable; Footman | Michael Williams | Understudy/Swing |
+| The "Loverly" Quartet | Keven Quillon | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eliza Doolittle | Shereen Ahmed | Replacement Performer |
+| Ensemble | Hannah Florence | Replacement Performer |
+| Ensemble | Mary Claire King | Replacement Performer |
+| Ensemble | Lauren Sprague | Replacement Performer |
+| Ensemble; Higgins' Butler; Hoxton Man; Mrs. Higgins' Servant; Colonel Pickering; Harry; The "Loverly" Quartet | Michael X Martin | Replacement Performer |
+| Ensemble; Higgins' Maid; Mrs. Hopkins; Mrs. Pearce | Barbara Jo Bednarczuk | Replacement Performer |
+| Ensemble; Higgins' Maid; Mrs. Hopkins; Mrs. Pearce | Becca Ayers | Replacement Performer |
+| Ensemble; Lord Boxington; The "Loverly" Quartet; Professor Zoltan Karpathy | Mark Aldrich | Replacement Performer |
+| Ensemble; Lord Boxington; The "Loverly" Quartet; Professor Zoltan Karpathy | Todd Horman | Replacement Performer |
+| Higgins' Butler | Michael Williams | Replacement Performer |
+| Professor Henry Higgins | Clarke Thorell | Replacement Performer |
+| Swing; Charles; Constable; Footman; Frank, The Bartender; Harry; Higgins' Butler; Hoxton Man; Jamie; Lord Boxington; Selsey Man; The "Loverly" Quartet | Brian Shepard | Replacement Performer |
+| Swing; Higgins' Maid; Lady Boxington; Flower Girl; Ms. Clara Eynsford-Hill; Queen of Transylvania | Sarah Quinn Taylor | Replacement Performer |
+| Swing; Ms. Clara Eynsford-Hill; Eliza Doolittle; Flower Girl; Higgins' Maid; Hostess; Lady Boxington; Mrs. Eynsford-Hill; Queen of Transylvania | Lauralyn Mcclelland | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Keisuke Ikuma, Will Curry |
+| Associate Conductor | John Bell, Paul Staroba |
+| Conductor | Paul Staroba, Ted Sperling |
 | composer | Frederick Loewe |
 | lyricist | Alan Jay Lerner |
 | musical director | Ted Sperling |
@@ -984,6 +1705,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Sari Ketter |
+| Associate Choreographer | Mark Myars |
+| Associate Director | Maggie Burrows |
+| Choreographer | Christopher Gattelli |
+| Director | Bartlett Sher |
+| Director of Marketing | Linda Mason Ross |
+| Executive Director of Development & Planning, Lincoln Center Theater | Hattie K Jutagir |
+| Fight Director | Thomas Schall |
+| Managing Director, Lincoln Center Theater | Adam Siegel |
+| Producing Artistic Director, Lincoln Center Theater | Andre Bishop |
 | choreographer | Christopher Gattelli |
 | director | Bartlett Sher |
 | producer (managing director, lincoln center theater) | Adam Siegel |
@@ -993,6 +1724,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | AC Gottlieb, Patrick Bevilacqua, Ryan Park, Wilberth Gonzalez |
+| Assistant Hair and Wig Designer | Tommy Kurzman |
+| Assistant Lighting Designer | Paige Seber |
+| Assistant Set Designer | Christopher Thompson, G. Warren Stiles, Libby Stadstad |
+| Associate Lighting Designer | Karen Spahn |
+| Associate Set Designer | Mikiko Suzuki MacAdams |
+| Associate Sound Designer | Beth Lake |
+| Hair & Wigs | Tom Watson |
+| Mindich Chair Musical Theater Associate Producer | Ira Weitzman |
 | costume design | Catherine Zuber |
 | hair & wig designer | Tom Watson |
 | lighting design | Donald Holder |
@@ -1003,6 +1743,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Wes Haskell |
+| Associate General Manager | Meghan Lantzy |
+| Casting | Telsey + Company |
+| Company Manager | Matthew Markoff |
+| General Manager | Jessica Niebanck |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Press Assistant | Nicholas Buchholz |
+| Press Associate | Amanda Kaus, Rachael Singer |
+| Producer | Lincoln Center Theater |
 | general manager | Jessica Niebanck |
 | producer (in association with) | Nederlander Presentations Inc |
 
@@ -1010,16 +1760,56 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Assistant Stage Manager | Lisa Ann Chernoff |
+| 2nd Assistant Stage Manager | Anne McPherson, Katie Stevens |
+| Production Manager | Paul Smithyman |
+| Production Stage Manager | Jennifer Rae Moore |
 | production stage manager | Jennifer Rae Moore |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Lisa Stokes Chin |
+| Bassoon | Damian Primis |
+| Cello | Mairi Dorman Phaneuf, Peter Sachon |
+| Clarinets | Shari Hoffman, Todd Palmer |
+| Drums/Percussion | Kory Grossman |
+| Flute/Piccolo | Liz Mann |
+| French Horns | Judy Yin-Chi Lee, Michael Atkinson, Zohar Schondorf |
+| Harp | Grace Paradise |
+| Oboe/English Horn | Keisuke Ikuma |
+| Trombone | Chris Olness, Mark Patterson, Mike Boschen |
+| Trumpet | Dylan Schwab, Joey Pero, John Sheppard, Wayne duMaine |
+| Tuba/Bass | Marcus Rojas |
+| Viola | Bradley Bosenbeck, David Blinn, Will Curry |
+| Violin | Amy Hamilton-Soto, Bryan Hernandez-Luch, Elizabeth Lim Dutton, Elizabeth Nielsen, Karl Kawahara, Robert Shaw, Sebu Sirinian, Victoria Paterson |
+| Violin (Concertmaster) | Belinda Whitney |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Adapted from "Pygmalion" | George Bernard Shaw |
+| Adapted from the motion picture "Pygmalion" by | Gabriel Pascal |
+| Additional Arrangements | Ted Sperling |
+| Assistant Dance Captain | Brian Shepard, Lauralyn Mcclelland, Minami Yusui |
+| Book and Lyrics | Alan Jay Lerner |
+| Costumes | Catherine Zuber |
+| Dance Arrangements | Trude Rittman |
+| Dance Captain | Brian Shepard, Michael Williams, Minami Yusui |
+| Dialect Consultant | Elizabeth Smith |
+| Fight Captain | Brian Shepard, Michael Williams |
+| Lighting | Donald Holder |
+| Music | Frederick Loewe |
+| Music Coordinator | David Lai |
+| Music Copying | Adriana Grace, Emily Grishman, Emily Grishman Music Preparation |
+| Music Direction | Ted Sperling |
+| Musical Arrangements | Philip J Lang, Robert Russell Bennett |
+| Produced in association with | Nederlander Presentations Inc |
+| Production Photographer | Joan Marcus |
+| Sets | Michael Yeargan |
+| Sound | Marc Salzberg |
 | dance arrangements | Trude Rittmann |
 | musical arrangements | Phil Lang |
 | set design | Michael Yeargan |
@@ -1081,12 +1871,9 @@ Higgins despondently visits his mother's house, where he finds Eliza. Eliza decl
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

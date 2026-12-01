@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1945-06-21"
       end: "1945-09-22"
@@ -142,16 +142,42 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dan"
+      performer: "Wendell Corey"
+      person_id: "109670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernie Sheffield"
+      performer: "Dick Van Patten"
+      person_id: "23535"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Albert De Courville"
+      person_id: "2061"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
     - department: "design"
       role: "lighting designer"
+      name: "John Douglas"
+      person_id: "57298"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
       name: "John Douglas"
       person_id: "57298"
   producers:
@@ -161,9 +187,26 @@ people:
     - role: "producer (in association with)"
       name: "Albert De Courville"
       person_id: "2061"
-  crew: []
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
+  crew:
+    - role: "Stage Manager"
+      name: "John Holden"
+      person_id: "57738"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Victor Vraz"
+      person_id: "107260"
+      character: "Jimmy"
+    - role: "Replacement Performer"
+      name: "Bob Stevenson"
+      person_id: "12159"
+      character: "Soldier"
 box_office:
   source: null
   first_week: null
@@ -200,7 +243,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -218,7 +260,7 @@ sources:
 
 # The Wind Is Ninety
 
-*Original play · opened 21 June 1945 at the Booth Theatre (Broadway), New York*
+*Original play · opened 21 June 1945 at the Booth Theatre, New York*
 
 ## Run
 
@@ -226,11 +268,12 @@ sources:
 | --- | --- |
 | Opened | 1945-06-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-09-22 |
 | Performances | 108 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -245,8 +288,10 @@ No pre-Broadway engagement recorded.
 | Bert | Teddy Rose |
 | Boy | Marty Miller |
 | Chris | Donald Devlin |
+| Dan | Wendell Corey |
 | Doc Ritchie | Bert Lytell |
 | Don | Wendell Corey |
+| Ernie Sheffield | Dick Van Patten |
 | Ernie Sheffield | Dickie Van Patten |
 | Jean | Frances Reid |
 | Jimmy | Kevin Mathews |
@@ -264,18 +309,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jimmy | Victor Vraz | Replacement Performer |
+| Soldier | Bob Stevenson | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Albert De Courville |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | John Douglas |
+| Scenic Design | Frederick Fox |
 | lighting designer | John Douglas |
 | scenic designer | Frederick Fox |
 
@@ -283,12 +339,17 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | George Oshrin |
+| Press Representative | Ben Kornzweig, CP Greneker, Stanley Seiden |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Albert De Courville |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | John Holden |
 
 ## Orchestra
 
@@ -296,7 +357,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced In Association with | Albert De Courville |
+| Writer | Ralph Nelson |
 
 ## Box Office
 
@@ -319,7 +383,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

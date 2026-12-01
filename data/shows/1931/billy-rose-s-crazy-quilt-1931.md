@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-05-19"
-  closing: null
+  closing: "1931-07-01"
 counts:
   previews: null
   performances: 79
@@ -22,7 +22,7 @@ venues:
     - name: "44th Street Theatre"
       city: "New York"
       start: "1931-05-19"
-      end: null
+      end: "1931-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,11 +100,39 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Tamara"
+      person_id: "pbp-tamara"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marian Bonnell"
+      person_id: "73185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gomez &amp; Winona"
+      person_id: "pbp-gomezampwinona"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
-  producers: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Billy Rose"
+      person_id: "pbp-billyrose"
+  producers:
+    - role: "Producer"
+      name: "Billy Rose"
+      person_id: "pbp-billyrose"
   crew: []
   orchestra: []
   replacements: []
@@ -141,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1931-05-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-07-01 |
 | Performances | 79 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 44th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -193,9 +221,12 @@ No pre-Broadway engagement recorded.
 | Performer | Fanny Brice |
 | Performer | Gomez  Winona |
 | Performer | Lew Brice |
+| Performer | Marian Bonnell |
 | Performer | Marion Bonnell |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Phil Baker |
+| Performer | Gomez &amp; Winona |
+| Performer | Tamara |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -203,13 +234,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Billy Rose |
 
 ## Design
 
@@ -217,7 +254,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Billy Rose |
 
 ## Stage Crew
 
@@ -229,7 +268,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Billy Rose |
 
 ## Box Office
 
@@ -249,7 +290,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

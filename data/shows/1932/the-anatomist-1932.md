@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-24"
-  closing: null
+  closing: "1932-10-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1932-10-24"
-      end: null
+      end: "1932-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Amelia Dishart"
+      performer: "Audrey Ridgewell"
+      person_id: "7642"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +129,15 @@ people:
       role: "director (staging)"
       name: "Thomas Wood Stevens"
       person_id: "104825"
+    - department: "direction"
+      role: "Director"
+      name: "Thomas Wood Stevens"
+      person_id: "104825"
   producers:
     - role: "producer"
+      name: "Frank Conroy"
+      person_id: "35321"
+    - role: "Producer"
       name: "Frank Conroy"
       person_id: "35321"
   crew: []
@@ -162,7 +176,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -192,12 +205,13 @@ sources:
 | --- | --- |
 | Opened | 1932-10-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-10-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -207,6 +221,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Amelia Dishart | Audrey Ridgewell |
 | Amelia Dishart | Audrey Ridgwell |
 | Augustus Raby | Denis Gurnsy |
 | Davie Paterson | George Tawde |
@@ -226,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Thomas Wood Stevens |
 | director (staging) | Thomas Wood Stevens |
 
 ## Design
@@ -244,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank Conroy |
 | producer | Frank Conroy |
 
 ## Stage Crew
@@ -258,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Bridie |
 | playwright | James Bridie |
 
 ## Box Office
@@ -278,7 +300,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

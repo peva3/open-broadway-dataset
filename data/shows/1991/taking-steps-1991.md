@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-02-01"
   opening: "1991-02-20"
   closing: "1991-04-28"
 counts:
-  previews: null
+  previews: 22
   performances: 78
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1991-02-20"
       end: "1991-04-28"
@@ -93,12 +93,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Leslie Bainbridge; Roland"
+      performer: "John Rainer"
+      person_id: "58390"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth; Kitty"
+      performer: "Connie Roderick"
+      person_id: "19468"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark; Tristam"
+      performer: "Mark Soper"
+      person_id: "74808"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "John Pattison"
+      person_id: "58314"
+    - department: "music"
+      role: "Incidental Music"
       name: "John Pattison"
       person_id: "58314"
     - department: "direction"
@@ -109,6 +131,22 @@ people:
       role: "director of marketing"
       name: "William Schaeffer"
       person_id: "111456"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Strachan"
+      person_id: "1940"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Bill Schaeffer"
+      person_id: "pbp-billschaeffer"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Robert A Buckley"
+      person_id: "93662"
     - department: "design"
       role: "hair designer"
       name: "Antonio Soddu"
@@ -129,10 +167,36 @@ people:
       role: "lighting designer"
       name: "Mary Jo Dondlinger"
       person_id: "75923"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Morgan"
+      person_id: "51938"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gail Brassard"
+      person_id: "37509"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fox and Perla"
+      person_id: "34477"
+    - department: "design"
+      role: "Hair Design"
+      name: "Antonio Soddu"
+      person_id: "6380"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Consulting Producer"
+      name: "Paul Libin"
+      person_id: "87782"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "assistant stage manager"
       name: "Alex Scott"
@@ -140,6 +204,12 @@ people:
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Assistant Stage Manager"
+      name: "Alex Scott"
+      person_id: "2545"
   orchestra: []
   replacements: []
 box_office:
@@ -171,11 +241,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -199,7 +266,7 @@ sources:
 
 # Taking Steps
 
-*Original play · opened 20 February 1991 at the Circle in the Square (Broadway), New York*
+*Original play · opened 20 February 1991 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -210,12 +277,13 @@ Taking Steps is a 1979 farce by British playwright Alan Ayckbourn. It is set on 
 | Field | Value |
 | --- | --- |
 | Opened | 1991-02-20 |
-| Previewed from | — |
+| Previewed from | 1991-02-01 |
+| Previews | 22 |
 | Closed | 1991-04-28 |
 | Performances | 78 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -240,18 +308,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elizabeth; Kitty | Connie Roderick | Understudy/Swing |
+| Leslie Bainbridge; Roland | John Rainer | Understudy/Swing |
+| Mark; Tristam | Mark Soper | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | John Pattison |
 | composer (incidental music) | John Pattison |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Alan Strachan |
+| Director of Marketing | Bill Schaeffer |
+| Managing Director | Robert A Buckley |
 | director | Alan Strachan |
 | director of marketing | William Schaeffer |
 
@@ -259,6 +340,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Gail Brassard |
+| Hair Design | Antonio Soddu |
+| Lighting Design | Mary Jo Dondlinger |
+| Scenic Design | James Morgan |
+| Sound Design | Fox and Perla |
 | costume designer | Gail Brassard |
 | hair designer | Antonio Soddu |
 | lighting designer | Mary Jo Dondlinger |
@@ -269,6 +355,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Susan Elrod |
+| Consulting Producer | Paul Libin |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Susan Chicoine |
+| Producer | Circle in the Square |
 | advertising | The Golden Group |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Susan Elrod |
@@ -280,6 +373,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alex Scott |
+| Production Stage Manager | Wm. Hare |
 | assistant stage manager | Alex Scott |
 | production stage manager | Hare |
 
@@ -291,6 +386,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alan Ayckbourn |
 | playwright | Alan Ayckbourn |
 
 ## Box Office
@@ -311,8 +407,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -320,7 +414,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

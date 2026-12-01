@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-03-02"
-  closing: null
+  closing: "1938-03-05"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Windsor Theatre"
       city: "New York"
       start: "1938-03-02"
-      end: null
+      end: "1938-03-05"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Detective"
+      performer: "George Volk"
+      person_id: "pbp-georgevolk"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,14 +164,28 @@ people:
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
     - department: "design"
       role: "scenic designer"
       name: "Frederick B Fox"
       person_id: "36858"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Joseph M Hyman"
       person_id: "59794"
+    - role: "Producer"
+      name: "Joseph M Hyman"
+      person_id: "59794"
+    - role: "Producer"
+      name: "Irving Cooper"
+      person_id: "48733"
   crew: []
   orchestra: []
   replacements: []
@@ -201,7 +222,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -231,12 +251,13 @@ sources:
 | --- | --- |
 | Opened | 1938-03-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-03-05 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Windsor Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -251,6 +272,7 @@ No pre-Broadway engagement recorded.
 | Carrie Hammond | Blanche Sweet |
 | Ernest Hammond | William Lynn |
 | First Detective | George Norbert Volk |
+| First Detective | George Volk |
 | Harold O'Brien | Otto Hulett |
 | Inspector Martin | Herbert Duffy |
 | Julia Weatherby | Leona Powers |
@@ -270,6 +292,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,18 +304,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick B Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Irving Cooper, Joseph M Hyman |
 | producer | Joseph M Hyman |
 
 ## Stage Crew
@@ -304,6 +333,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Caulfield |
 | playwright | Edward Caulfield |
 
 ## Box Office
@@ -324,7 +354,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

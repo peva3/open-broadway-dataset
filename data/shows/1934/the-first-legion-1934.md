@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-10-01"
-  closing: null
+  closing: "1935-01-05"
 counts:
   previews: null
   performances: 112
@@ -22,7 +22,7 @@ venues:
     - name: "46th Street Theatre"
       city: "New York"
       start: "1934-10-01"
-      end: null
+      end: "1935-01-05"
       note: null
   pre_broadway:
     flagged: false
@@ -247,6 +247,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rev. Edward Quarterman, S.J."
+      performer: "Charles Coburn"
+      person_id: "82667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. José Maria Sierra, S.J."
+      performer: "Pedro De Cordoba"
+      person_id: "88433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Robert Stuart, S.J."
+      performer: "Thomas B Findlay"
+      person_id: "104344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmie Magee"
+      performer: "Frankie Thomas"
+      person_id: "pbp-frankiethomas"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -255,14 +283,28 @@ people:
       role: "director (staging)"
       name: "Anthony Brown"
       person_id: "6135"
+    - department: "direction"
+      role: "Staging"
+      name: "Anthony Brown"
+      person_id: "6135"
     - department: "design"
       role: "scenic designer"
+      name: "Edward Eddy"
+      person_id: "27838"
+    - department: "design"
+      role: "Scenic Design"
       name: "Edward Eddy"
       person_id: "27838"
   producers:
     - role: "producer"
       name: "Bert Lytell"
       person_id: "9888"
+    - role: "Producer"
+      name: "Bert Lytell"
+      person_id: "9888"
+    - role: "Producer"
+      name: "Phil Green"
+      person_id: "pbp-philgreen"
   crew: []
   orchestra: []
   replacements: []
@@ -298,7 +340,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -337,12 +378,13 @@ The First Legion is based on Lavery's play of the same name, which opened on Bro
 | --- | --- |
 | Opened | 1934-10-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-01-05 |
 | Performances | 112 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -354,6 +396,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Dr. Peter Morell | Harland Tucker |
 | Jimmie Magee | Frank M. Thomas Jr. |
+| Jimmie Magee | Frankie Thomas |
 | Novices and Choir | Thomas Ewell |
 | Novices and Choir | Tom Monahan |
 | Novices and Choir | Wayne Nelson |
@@ -376,9 +419,12 @@ No pre-Broadway engagement recorded.
 | Novices and Choir | Robert Payson |
 | Rev. Charles I. Keene, S.J. | Philip Wood |
 | Rev. Edward Quarterman, S.J. | Charles Coburn |
+| Rev. Edward Quarterman, S.J. | Charles Coburn |
 | Rev. John Fulton, S.J. | Harold Moulton |
+| Rev. José Maria Sierra, S.J. | Pedro De Cordoba |
 | Rev. Mark Ahern, S.J. | Bert Lytell |
 | Rev. Paul Duquesne, S.J. | William Ingersoll |
+| Rev. Robert Stuart, S.J. | Thomas B Findlay |
 | Rev. Robert Stuart, S.J. | Thomas Findlay |
 | Rev. Thomas Rawleigh, S.J. | John Litel |
 | Rt. Rev. Monsignor Michael Curry | Whitford Kane |
@@ -390,6 +436,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -398,18 +448,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anthony Brown |
 | director (staging) | Anthony Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Edward Eddy |
 | scenic designer | Edward Eddy |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Bert Lytell, Phil Green |
 | producer | Bert Lytell |
 
 ## Stage Crew
@@ -424,6 +477,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Emmet Lavery |
 | playwright | Emmet Lavery |
 
 ## Box Office
@@ -444,7 +498,6 @@ Fr. John Fulton, a Jesuit instructor in a seminary school, feels that he has los
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

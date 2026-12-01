@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-11-06"
   opening: "1974-11-11"
   closing: "1974-11-30"
 counts:
-  previews: null
+  previews: 4
   performances: 24
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1974-11-11"
       end: "1974-11-30"
@@ -177,12 +177,78 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Miss Prue"
+      performer: "Marybeth Hurt"
+      person_id: "76384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Frail"
+      performer: "Charlotte Moore"
+      person_id: "pbp-charlottemoore"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Angelica; Miss Prue"
+      performer: "Patricia Conwell"
+      person_id: "86954"
+      covers: null
+      start: null
+      end: null
+    - character: "Nurse"
+      performer: "Marge Eliot"
+      person_id: "72750"
+      covers: null
+      start: null
+      end: null
+    - character: "Buckram; Sir Sampson Legend"
+      performer: "Clarence Felder"
+      person_id: "18610"
+      covers: null
+      start: null
+      end: null
+    - character: "Foresight; Tattle"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben; Valentine"
+      performer: "Nicholas Hormann"
+      person_id: "84577"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Foresight; Mrs. Frail"
+      performer: "Jeanette Landis"
+      person_id: "53887"
+      covers: null
+      start: null
+      end: null
+    - character: "Scandal; Trapland"
+      performer: "Fred Morsell"
+      person_id: "36563"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeremy"
+      performer: "Ernest Thomas"
+      person_id: "31594"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Incidental Music"
       name: "Paul Gemignani"
       person_id: "87628"
     - department: "direction"
@@ -193,6 +259,38 @@ people:
       role: "assistant director"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - department: "direction"
+      role: "Casting Director for The Phoenix Theatre"
+      name: "Donna Sontheimer"
+      person_id: "24482"
+    - department: "direction"
+      role: "Assistant Managing Director for the Phoenix Theatre"
+      name: "Daniel Freudenberger"
+      person_id: "20925"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Managing Director"
+      name: "T Edward Hambleton"
+      person_id: "102772"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Michael Montel"
+      person_id: "78997"
     - department: "design"
       role: "scenic designer"
       name: "Douglas Higgins"
@@ -209,10 +307,29 @@ people:
       role: "hair designer"
       name: "Lyn Quiyou"
       person_id: "70367"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas Higgins"
+      person_id: "25689"
+    - department: "design"
+      role: "Costume Design"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New Phoenix Repertory Co."
+      person_id: "pbp-newphoenixrepertoryco"
   crew:
     - role: "stage manager"
       name: "Elisabeth Seley"
@@ -220,6 +337,15 @@ people:
     - role: "production stage manager"
       name: "Robert Beard"
       person_id: "93751"
+    - role: "Production Stage Manager"
+      name: "Robert Beard"
+      person_id: "93751"
+    - role: "Stage Manager"
+      name: "Jonathan Penzner"
+      person_id: "59176"
+    - role: "Stage Manager"
+      name: "Elisabeth Seley"
+      person_id: "29400"
   orchestra: []
   replacements: []
 box_office:
@@ -251,11 +377,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -278,7 +401,7 @@ sources:
 
 # Love for Love
 
-*Revival play · opened 11 November 1974 at the Hayes Theatre, New York*
+*Revival play · opened 11 November 1974 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -289,12 +412,13 @@ Love for Love is a Restoration comedy written by English playwright William Cong
 | Field | Value |
 | --- | --- |
 | Opened | 1974-11-11 |
-| Previewed from | — |
+| Previewed from | 1974-11-06 |
+| Previews | 4 |
 | Closed | 1974-11-30 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -315,8 +439,10 @@ No pre-Broadway engagement recorded.
 | Jenny | Patricia Conwell |
 | Jeremy | Munson Hicks |
 | Miss Prue | Mary Beth Hurt |
+| Miss Prue | Marybeth Hurt |
 | Mrs. Foresight | Ellen Tovatt |
 | Mrs. Frail | "US" Charlotte Moore |
+| Mrs. Frail | Charlotte Moore |
 | Nurse | Jeanette Landis |
 | Scandal | David Dukes |
 | Servant | Marge Eliot |
@@ -331,18 +457,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angelica; Miss Prue | Patricia Conwell | Understudy/Swing |
+| Ben; Valentine | Nicholas Hormann | Understudy/Swing |
+| Buckram; Sir Sampson Legend | Clarence Felder | Understudy/Swing |
+| Foresight; Tattle | Munson Hicks | Understudy/Swing |
+| Jeremy | Ernest Thomas | Understudy/Swing |
+| Mrs. Foresight; Mrs. Frail | Jeanette Landis | Understudy/Swing |
+| Nurse | Marge Eliot | Understudy/Swing |
+| Scandal; Trapland | Fred Morsell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Gemignani |
 | composer (incidental music) | Paul Gemignani |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Harold Prince, Stephen Porter |
+| Assistant Director | Ruth Mitchell |
+| Assistant Managing Director for the Phoenix Theatre | Daniel Freudenberger |
+| Casting Director for The Phoenix Theatre | Donna Sontheimer |
+| Director | Harold Prince |
+| Managing Director | Michael Montel, T Edward Hambleton |
 | assistant director | Ruth Mitchell |
 | director | Harold Prince |
 
@@ -350,6 +496,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Franne Lee |
+| Hair Design | Lyn Quiyou |
+| Lighting Design | Ken Billington |
+| Scenic Design | Douglas Higgins |
 | costume designer | Franne Lee |
 | hair designer | Lyn Quiyou |
 | lighting designer | Ken Billington |
@@ -359,6 +509,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Assistant General Manager for The Phoenix Theatre | Greg Taylor |
+| Assistant Press Representative | Bill Evans |
+| General Manager for The Phoenix Theatre | Marilyn S Miller |
+| Press Representative | Mary Bryant |
+| Producer | New Phoenix Repertory Co. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant press representative | Bill Evans |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -367,6 +523,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Beard |
+| Stage Manager | Elisabeth Seley, Jonathan Penzner |
 | production stage manager | Robert Beard |
 | stage manager | Elisabeth Seley |
 
@@ -378,6 +536,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs | Harold Wheeler |
+| Songs | Hugh Wheeler, Paul Gemignani |
+| Writer | William Congreve |
 | assistant to miss lee | Karen Roston |
 | assistant to mr. billington | Judith Binus |
 | playwright | William Congreve |
@@ -402,15 +563,13 @@ Finally Angelica intervenes. She induces Sir Sampson to propose marriage to her,
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

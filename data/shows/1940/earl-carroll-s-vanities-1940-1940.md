@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1940-01-13"
-  closing: null
+  closing: "1940-02-03"
 counts:
   previews: null
   performances: 25
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1940-01-13"
-      end: null
+      end: "1940-02-03"
       note: null
   pre_broadway:
     flagged: false
@@ -464,6 +464,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Topsy"
+      person_id: "pbp-topsy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barbara Walters"
+      person_id: "pbp-barbarawalters"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cass-Owen"
+      person_id: "pbp-cassowen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Four Hotshots"
+      person_id: "pbp-thefourhotshots"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ygor &amp; Tanya"
+      person_id: "pbp-ygoramptanya"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -480,6 +515,10 @@ people:
       role: "musical director"
       name: "Lionel Newman"
       person_id: "67927"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lionel Newman"
+      person_id: "67927"
     - department: "direction"
       role: "director"
       name: "Earl Carroll"
@@ -488,11 +527,30 @@ people:
       role: "choreographer"
       name: "Eddie Prinz"
       person_id: "26801"
+    - department: "direction"
+      role: "Director"
+      name: "Earl Carroll"
+      person_id: "26358"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Eddie Prinz"
+      person_id: "26801"
     - department: "design"
       role: "scenic designer"
       name: "Jean Le Seyeux"
       person_id: "53624"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jean Le Seyeux"
+      person_id: "53624"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jean Le Seyeux"
+      person_id: "53624"
+  producers:
+    - role: "Producer"
+      name: "Earl Carroll"
+      person_id: "26358"
   crew: []
   orchestra: []
   replacements: []
@@ -529,7 +587,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -551,7 +608,7 @@ sources:
 
 # Earl Carroll's Vanities [1940]
 
-*Original production · opened 13 January 1940 at the St. James Theatre (Broadway), New York*
+*Original production · opened 13 January 1940 at the St. James Theatre, New York*
 
 ## Run
 
@@ -559,12 +616,13 @@ sources:
 | --- | --- |
 | Opened | 1940-01-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1940-02-03 |
 | Performances | 25 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -636,6 +694,11 @@ No pre-Broadway engagement recorded.
 | Performer | Roberta Lee |
 | Performer | Rose Heitner |
 | Performer | Rosemary Randall |
+| Performer | Barbara Walters |
+| Performer | Cass-Owen |
+| Performer | The Four Hotshots |
+| Performer | Topsy |
+| Performer | Ygor &amp; Tanya |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -643,10 +706,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Lionel Newman |
 | composer | Charles Rosoff |
 | lyricist | Dorcas Cochran |
 | musical director | Lionel Newman |
@@ -655,6 +723,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Eddie Prinz |
+| Director | Earl Carroll |
 | choreographer | Eddie Prinz |
 | director | Earl Carroll |
 
@@ -662,11 +732,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jean Le Seyeux |
+| Scenic Design | Jean Le Seyeux |
 | scenic designer | Jean Le Seyeux |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Earl Carroll |
 
 ## Stage Crew
 
@@ -680,6 +754,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Mitchell Parish |
+| Additional Music | Jararaca Paiva, Nacio Herb Brown, Peter De Rose, Vicente Paiva |
+| Conception | Earl Carroll |
+| Featured Songs with Lyrics | Albert Stillman |
+| Lyrics | Dorcas Cochran |
+| Music | Charles Rosoff |
 | music (additional) | Peter De Rose |
 
 ## Box Office
@@ -700,7 +780,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

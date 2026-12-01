@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-11-11"
-  closing: null
+  closing: "1936-11-28"
 counts:
   previews: null
   performances: 21
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1936-11-11"
-      end: null
+      end: "1936-11-28"
       note: null
   pre_broadway:
     flagged: false
@@ -199,12 +199,26 @@ people:
       role: "director (staging)"
       name: "Edith Meiser"
       person_id: "27143"
+    - department: "direction"
+      role: "Staging"
+      name: "Edith Meiser"
+      person_id: "27143"
     - department: "design"
       role: "scenic designer"
       name: "S Syrjala"
       person_id: "97679"
+    - department: "design"
+      role: "Scenic Design"
+      name: "S Syrjala"
+      person_id: "97679"
   producers:
     - role: "producer"
+      name: "James R Ullman"
+      person_id: "52056"
+    - role: "Producer"
+      name: "Mark Hellinger"
+      person_id: "74661"
+    - role: "Producer"
       name: "James R Ullman"
       person_id: "52056"
   crew: []
@@ -243,7 +257,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -273,12 +286,13 @@ sources:
 | --- | --- |
 | Opened | 1936-11-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-11-28 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -318,6 +332,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -326,18 +344,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edith Meiser |
 | director (staging) | Edith Meiser |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | S Syrjala |
 | scenic designer | S Syrjala |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | James R Ullman, Mark Hellinger |
 | producer | James R Ullman |
 
 ## Stage Crew
@@ -352,6 +373,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Doty Hobart, Tom McKnight |
 | playwright | Tom McKnight |
 
 ## Box Office
@@ -372,7 +394,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -10,7 +10,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-11-11"
   opening: "2004-12-09"
   closing: "2005-06-26"
 counts:
@@ -269,7 +269,118 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Robert Goulet"
+      person_id: "94168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bitelle; Hercule"
+      performer: "Joey Dudding"
+      person_id: "56654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelique; White Bird"
+      performer: "Andy Pellick"
+      person_id: "4893"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Albin"
+      performer: "Bryan Batt"
+      person_id: "13289"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Anne"
+      performer: "Leah Horowitz"
+      person_id: "65497"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Clark Johnsen"
+      person_id: "18717"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Paul McGill"
+      person_id: "87830"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Eric Stretch"
+      person_id: "31260"
+      covers: null
+      start: null
+      end: null
+    - character: "Francis; Jacob"
+      performer: "Adrian Bailey"
+      person_id: "1153"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean-Michel"
+      performer: "Joey Dudding"
+      person_id: "56654"
+      covers: null
+      start: null
+      end: null
+    - character: "Edouard Dindon"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacqueline; Mme. Dindon"
+      performer: "Patty Goble"
+      person_id: "87390"
+      covers: null
+      start: null
+      end: null
+    - character: "Albin; Francis"
+      performer: "Dale Hensley"
+      person_id: "20521"
+      covers: null
+      start: null
+      end: null
+    - character: "Edouard Dindon; Francis; Georges"
+      performer: "John Hillner"
+      person_id: "57727"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob"
+      performer: "T+Oliver Reid"
+      person_id: "102823"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacqueline; Mme. Dindon"
+      performer: "Dorothy Stanley"
+      person_id: "25408"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean-Michel"
+      performer: "Will Taylor"
+      person_id: "110054"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne"
+      performer: "Emma Zaks"
+      person_id: "30928"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -293,6 +404,34 @@ people:
       role: "conductor"
       name: "Patrick Vaccariello"
       person_id: "87266"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jim Laev"
+      person_id: "55503"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "choreographer"
       name: "Jerry Mitchell"
@@ -307,6 +446,22 @@ people:
       person_id: "71986"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Robert Tatad"
+      person_id: "94880"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Robert Tatad"
       person_id: "94880"
     - department: "design"
@@ -361,6 +516,94 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Melissa Silver"
+      person_id: "78117"
+    - department: "design"
+      role: "Special Makeup Design"
+      name: "Mykel Renner"
+      person_id: "pbp-mykelrenner"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Warren Flynn"
+      person_id: "109503"
+    - department: "design"
+      role: "First Assistant Scenic Designer"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Erik Flatmo"
+      person_id: "pbp-erikflatmo"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Leiko Fuseya"
+      person_id: "65829"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Tal Goldin"
+      person_id: "pbp-talgoldin"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Mike Berelson"
+      person_id: "79568"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Janet Smith"
+      person_id: "52948"
   producers:
     - role: "associate producer"
       name: "Leni Sender"
@@ -368,6 +611,36 @@ people:
     - role: "producer"
       name: "Martin Richards"
       person_id: "75342"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Kenneth D. Greenblatt"
+      person_id: "pbp-kennethdgreenblatt"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Producer"
+      name: "Sam Crothers"
+      person_id: "98065"
+    - role: "Associate Producer"
+      name: "TGA Entertainment"
+      person_id: "pbp-tgaentertainment"
+    - role: "Associate Producer"
+      name: "Leni Sender"
+      person_id: "65961"
+    - role: "Associate Producer"
+      name: "Bob Cuillo"
+      person_id: "pbp-bobcuillo"
+    - role: "Associate Producer"
+      name: "Kathi Glist"
+      person_id: "pbp-kathiglist"
   crew:
     - role: "second assistant stage manager"
       name: "Andrew Neal"
@@ -384,6 +657,27 @@ people:
     - role: "assistant stage manager"
       name: "Travis Milliken"
       person_id: "106105"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Manager"
+      name: "Patrick Sullivan"
+      person_id: "87261"
+    - role: "Stage Manager"
+      name: "Michael Pule"
+      person_id: "79082"
+    - role: "Assistant Stage Manager"
+      name: "Travis Milliken"
+      person_id: "106105"
+    - role: "Production Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "Second Assistant Stage Manager"
+      name: "Andrew Neal"
+      person_id: "4769"
   orchestra:
     - instrument: "bass"
       performer: "Bill Sloat"
@@ -428,6 +722,82 @@ people:
     - instrument: "trumpet"
       performer: "Trevor Neumann"
       person_id: "106146"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Jim Laev"
+      person_id: "55503"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Jim Laev"
+      person_id: "55503"
+      chair: null
+    - instrument: "Bass"
+      performer: "William Sloat"
+      person_id: "111512"
+      chair: null
+    - instrument: "Cello"
+      performer: "Vivian Israel"
+      person_id: "108165"
+      chair: null
+    - instrument: "Cello"
+      performer: "Peter Prosser"
+      person_id: "89385"
+      chair: null
+    - instrument: "Drums"
+      performer: "Ron Tierno"
+      person_id: "95700"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Roger Wendt"
+      person_id: "95471"
+      chair: null
+    - instrument: "Guitar/ Banjo"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Maggie Torre"
+      person_id: "71657"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dan McMillan"
+      person_id: "20702"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ted Nash"
+      person_id: "103255"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Michael Seltzer"
+      person_id: "79159"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Randall Andos"
+      person_id: "pbp-randallandos"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jeffrey Kievit"
+      person_id: "54311"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Earl Gardner"
+      person_id: "26380"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mary Whitaker"
+      person_id: "76333"
+      chair: null
+    - instrument: "Violin"
+      performer: "Victor Heifets"
+      person_id: "pbp-victorheifets"
+      chair: null
+    - instrument: "Violin"
+      performer: "Dana Ianculovici"
+      person_id: "20790"
       chair: null
   replacements: []
 box_office:
@@ -683,11 +1053,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -728,7 +1096,8 @@ The success of the musical spawned a West End (London) production and several in
 | Field | Value |
 | --- | --- |
 | Opened | 2004-12-09 |
-| Previewed from | — |
+| Previewed from | 2004-11-11 |
+| Previews | unknown |
 | Closed | 2005-06-26 |
 | Performances | 229 |
 | Intermissions | 1 |
@@ -746,7 +1115,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Albin | Gary Beach |
 | Angelique | Andy Pellick |
+| Angelique; White Bird | Andy Pellick |
 | Anne | Angela Gaylor |
+| Bitelle; Hercule | Joey Dudding |
 | Chantal | T+Oliver Reid |
 | Clo-Clo | Paul Canaan |
 | Colette | Patty Goble |
@@ -778,17 +1149,45 @@ No pre-Broadway engagement recorded.
 | Performer | Paul McGill |
 | Phaedra | Will Taylor |
 | Standby | Bryan Batt |
+| Unnamed role | Robert Goulet |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albin | Bryan Batt | Understudy/Swing |
+| Albin; Francis | Dale Hensley | Understudy/Swing |
+| Anne | Emma Zaks | Understudy/Swing |
+| Edouard Dindon | Merwin Foard | Understudy/Swing |
+| Edouard Dindon; Francis; Georges | John Hillner | Understudy/Swing |
+| Francis; Jacob | Adrian Bailey | Understudy/Swing |
+| Jacob | T+Oliver Reid | Understudy/Swing |
+| Jacqueline; Mme. Dindon | Dorothy Stanley | Understudy/Swing |
+| Jacqueline; Mme. Dindon | Patty Goble | Understudy/Swing |
+| Jean-Michel | Will Taylor | Understudy/Swing |
+| Jean-Michel | Joey Dudding | Understudy/Swing |
+| Swing | Clark Johnsen | Understudy/Swing |
+| Swing | Eric Stretch | Understudy/Swing |
+| Swing | Paul McGill | Understudy/Swing |
+| Swing; Anne | Leah Horowitz | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Larry Blank |
+| Associate Conductor | Jim Laev |
+| Conductor | Patrick Vaccariello |
+| Dance Music Arrangements | David Krane |
+| Musical Director | Patrick Vaccariello |
+| Orchestrations | Jim Tyler |
+| Vocal Arrangements | Donald Pippin |
 | associate conductor | Jim Laev |
 | conductor | Patrick Vaccariello |
 | lyricist | Jerry Herman |
@@ -799,6 +1198,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Robert Tatad |
+| Associate Director | Marc Bruni |
+| Choreographer | Jerry Mitchell |
+| Director | Jerry Zaks |
 | assistant choreographer | Robert Tatad |
 | associate director | Marc Bruni |
 | choreographer | Jerry Mitchell |
@@ -808,6 +1211,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Hilary Manners, Mike Berelson |
+| Assistant Scenic Designer | Brian Russman, Erik Flatmo, Lauren Alvarez, Leiko Fuseya, Tal Goldin, Tobin Ost |
+| Assistant Sound Design | Janet Smith |
+| Associate Costume Design | Martha Bromelmeier, Thomas M Beall |
+| Associate Lighting Design | Karen Spahn, Warren Flynn |
+| Associate Scenic Design | Orit Jacoby Carroll |
+| Costume Design | William Ivey Long |
+| First Assistant Scenic Designer | Emily Beck |
+| Hair Design | Paul Huntley |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Melissa Silver |
+| Sound Design | Peter Fitzgerald |
+| Special Makeup Design | Mykel Renner |
+| Wig Design | Paul Huntley |
 | assistant lighting designer | Hilary Manners |
 | assistant scenic designer | Brian Russman |
 | assistant sound designer | Janet Smith |
@@ -826,6 +1243,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Janice Jacobson |
+| Associate Producer | Bob Cuillo, Kathi Glist, Leni Sender, TGA Entertainment |
+| Casting | Jim Carnahan |
+| Company Manager | Penelope Daulton |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | Clear Channel Entertainment |
+| Press Representative | Andy Snyder, John Barlow, Michael Hartman, Wayne Wolfe |
+| Producer | Clear Channel Entertainment, James L Nederlander, Kenneth D. Greenblatt, Martin Richards, Sam Crothers, Terry Allen Kramer |
+| Website Design/Online Marketing | Situation Interactive |
 | advertising | Inc. Spotco |
 | associate company manager | Janice Jacobson |
 | associate producer | Leni Sender |
@@ -839,6 +1267,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Travis Milliken |
+| Production Manager | Arthur P Siccardi, Patrick Sullivan |
+| Production Stage Manager | David Hyslop, Steven Beckler |
+| Second Assistant Stage Manager | Andrew Neal |
+| Stage Manager | Michael Pule |
 | assistant stage manager | Travis Milliken |
 | production manager | Patrick Sullivan |
 | production stage manager | David Hyslop |
@@ -849,6 +1282,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Accordion | Jim Laev |
+| Bass | William Sloat |
+| Cello | Peter Prosser, Vivian Israel |
+| Drums | Ron Tierno |
+| French Horn | Roger Wendt |
+| Guitar/ Banjo | JJ McGeehan |
+| Keyboard 1 | Jim Laev |
+| Keyboard 2 | Maggie Torre |
+| Percussion | Dan McMillan |
+| Reeds | Ted Nash |
+| Trombones | Michael Seltzer, Randall Andos |
+| Trumpet | Earl Gardner, Jeffrey Kievit, Trevor Neumann |
+| Violin | Dana Ianculovici, Mary Whitaker, Victor Heifets |
 | bass | Bill Sloat |
 | cello | Peter Prosser |
 | drums | Ron Tierno |
@@ -865,6 +1311,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Harvey Fierstein |
+| Concert Master | Paul Woodiel |
+| Dance Captain | Nathan Peck |
+| Lyrics | Jerry Herman |
+| Music | Jerry Herman |
+| Music Copying | Kaye Houston Music |
+| Musical Coordinator | Michael Keller |
+| Photographer | Carol Rosegg |
+| Production Supervisor | Steven Beckler |
+| Reed | Ben Kono, David Young, Ronald Jannelli |
+| Set Design | Scott Pask |
+| Source Material | Jean Poiret |
+| Special Effects | Chic Silber |
+| Synthesizer Programmer | Bruce Samuels |
 | bookwriter | Harvey Fierstein |
 | concert master | Paul Woodiel |
 | dance arrangements (additional) | David Krane |
@@ -921,12 +1381,9 @@ Back at the apartment, the Dindons plead with their daughter to abandon her …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

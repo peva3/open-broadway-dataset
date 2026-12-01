@@ -226,6 +226,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jackson"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete"
+      performer: "Peter Frye"
+      person_id: "pbp-peterfrye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Harry J Lessin"
+      person_id: "44088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Young"
+      performer: "Alfred Ryder"
+      person_id: "90486"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -234,18 +262,36 @@ people:
       role: "composer (incidental music)"
       name: "Hanns Eisler"
       person_id: "43086"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Hanns Eisler"
+      person_id: "43086"
     - department: "direction"
       role: "director (staging)"
+      name: "Jules Dassin"
+      person_id: "60849"
+    - department: "direction"
+      role: "Staging"
       name: "Jules Dassin"
       person_id: "60849"
     - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
   producers:
     - role: "producer"
       name: "Carly Wharton"
       person_id: "14584"
+    - role: "Producer"
+      name: "Carly Wharton"
+      person_id: "14584"
+    - role: "Producer"
+      name: "Martin Gabel"
+      person_id: "75255"
   crew: []
   orchestra: []
   replacements: []
@@ -320,6 +366,7 @@ The cast included Alfred Ryder as Dr. Young, Zamah Cunningham as Mrs. Young, Wil
 | --- | --- |
 | Opened | 1940-04-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-05-11 |
 | Performances | 35 |
 | Intermissions | 0 |
@@ -345,10 +392,13 @@ No pre-Broadway engagement recorded.
 | Dr. Mackenzie | William Hansen |
 | Dr. White | Bram Nossen |
 | Dr. Young | Alfred Ryder |
+| Dr. Young | Alfred Ryder |
 | Eli | Leigh Whipper |
 | Ellie | Sara Floyd |
 | Hall | Coburn Goodwin |
 | Jackson | Philip Bourneuf |
+| Jackson | Philip Bourneuf |
+| Joe | Harry J Lessin |
 | Joe | Harry Lessin |
 | John | Melbourne Ford |
 | Johnny | Ronald Reiss |
@@ -359,6 +409,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Sullivan | Isabel Bonner |
 | Mrs. Young | Zamah Cunningham |
 | Pete | Peter Fry |
+| Pete | Peter Frye |
 | Quack | Norman Lloyd |
 | Rose | Olive Deering |
 | Sarah | Pearl Gaines |
@@ -370,28 +421,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Hanns Eisler |
 | composer (incidental music) | Hanns Eisler |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Jules Dassin |
 | director (staging) | Jules Dassin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Carly Wharton, Martin Gabel |
 | producer | Carly Wharton |
 
 ## Stage Crew
@@ -406,6 +465,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | H. R. Hays, Oscar Saul |
 | playwright | Oscar Saul |
 
 ## Box Office

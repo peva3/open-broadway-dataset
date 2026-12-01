@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1974-05-28"
       end: "1978-12-31"
@@ -114,7 +114,181 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Rita Rudner"
+      person_id: "93539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Loni Ackerman"
+      person_id: "68476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Louisa Flaningam"
+      person_id: "69320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Natalie Mosco"
+      person_id: "83835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gwendolyn Coleman"
+      person_id: "pbp-gwendolyncoleman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steve Vinovich"
+      person_id: "101607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rex Robbins"
+      person_id: "92332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kenneth Kimmins"
+      person_id: "63374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Mardirosian"
+      person_id: "105500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nick Wyman"
+      person_id: "84730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tim Jerome"
+      person_id: "pbp-timjerome"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ramona Brooks"
+      person_id: "91256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Valerie Williams"
+      person_id: "106636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lynne Thigpen"
+      person_id: "70520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cindy Cobitt"
+      person_id: "pbp-cindycobitt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lisa Raggio"
+      person_id: "68044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clifford Lipson"
+      person_id: "pbp-cliffordlipson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eddie Mekka"
+      person_id: "26785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frederick Wessler"
+      person_id: "pbp-frederickwessler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Marcum"
+      person_id: "63670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bubba Rambo"
+      person_id: "13350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Brubach"
+      person_id: "93810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Justin Ross"
+      person_id: "61597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Timothy Wahrer"
+      person_id: "pbp-timothywahrer"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mike; Steve"
+      performer: "Justin Ross"
+      person_id: "61597"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -126,10 +300,30 @@ people:
       role: "lyricist"
       name: "Stephen Schwartz"
       person_id: "101397"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stephen Reinhardt"
+      person_id: "101386"
+    - department: "music"
+      role: "Conductor"
+      name: "Stephen Reinhardt"
+      person_id: "101386"
     - department: "direction"
       role: "choreographer"
       name: "Grover Dale"
       person_id: "42124"
+    - department: "direction"
+      role: "Director"
+      name: "Grover Dale"
+      person_id: "42124"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Grover Dale"
+      person_id: "42124"
+    - department: "direction"
+      role: "Assistant to the Director/Choreographer"
+      name: "Jay Fox"
+      person_id: "53273"
     - department: "design"
       role: "scenic designer"
       name: "David Chapman"
@@ -142,6 +336,30 @@ people:
       role: "costume designer"
       name: "Randy Barcelo"
       person_id: "91349"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Design"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Frank J Boros"
+      person_id: "35593"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Jim Harrison"
+      person_id: "55486"
+    - department: "design"
+      role: "Assistant to the Audio Designer"
+      name: "Hank Cattaneo"
+      person_id: "43046"
   producers:
     - role: "producer"
       name: "Ivan Reitman"
@@ -152,6 +370,18 @@ people:
     - role: "associate producer"
       name: "Nan Pearlman"
       person_id: "83374"
+    - role: "Co-Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "Co-Producer"
+      name: "Joseph Beruh"
+      person_id: "59423"
+    - role: "Co-Producer"
+      name: "Ivan Reitman"
+      person_id: "49127"
+    - role: "Associate Producer"
+      name: "Nan Pearlman"
+      person_id: "83374"
   crew:
     - role: "production stage manager"
       name: "Herb Vogler"
@@ -160,6 +390,15 @@ people:
       name: "Jay Fox"
       person_id: "53273"
     - role: "stage manager"
+      name: "John Actman"
+      person_id: "56735"
+    - role: "Assistant Stage Manager"
+      name: "Jay Fox"
+      person_id: "53273"
+    - role: "Production Stage Manager"
+      name: "Herb Vogler"
+      person_id: "46505"
+    - role: "Stage Manager"
       name: "John Actman"
       person_id: "56735"
   orchestra:
@@ -183,7 +422,87 @@ people:
       performer: "Steve Manes"
       person_id: "101544"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Stephen Reinhardt"
+      person_id: "101386"
+      chair: null
+    - instrument: "Bass"
+      performer: "Steve Manes"
+      person_id: "101544"
+      chair: null
+    - instrument: "Drums"
+      performer: "Richard Cook"
+      person_id: "92613"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jerry Wiener"
+      person_id: "55049"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Brian McCormick"
+      person_id: "pbp-brianmccormick"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Paul Shaffer"
+      person_id: "87979"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Charles Birch"
+      person_id: "15983"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Bob Christianson"
+      person_id: "pbp-bobchristianson"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Baillie Gerstein"
+      person_id: "pbp-bailliegerstein"
+      character: "Cal; Donna"
+    - role: "Replacement Performer"
+      name: "Nancy Sheehy"
+      person_id: "pbp-nancysheehy"
+      character: "Cal; Donna"
+    - role: "Replacement Performer"
+      name: "Rita Rudner"
+      person_id: "93539"
+      character: "Charmin; Dina"
+    - role: "Replacement Performer"
+      name: "Sharron Miller"
+      person_id: "99567"
+      character: "Charmin; Dina"
+    - role: "Replacement Performer"
+      name: "Jeff Mylett"
+      person_id: "pbp-jeffmylett"
+      character: "Doug"
+    - role: "Replacement Performer"
+      name: "Garnett Smith"
+      person_id: "37620"
+      character: "Feldman; Goldfarb"
+    - role: "Replacement Performer"
+      name: "Nick Wyman"
+      person_id: "84730"
+      character: "Feldman; Goldfarb"
+    - role: "Replacement Performer"
+      name: "Steven Peterman"
+      person_id: "pbp-stevenpeterman"
+      character: "Joe"
+    - role: "Replacement Performer"
+      name: "Jay Fox"
+      person_id: "53273"
+      character: "Manny"
+    - role: "Replacement Performer"
+      name: "Timothy Wahrer"
+      person_id: "pbp-timothywahrer"
+      character: "Manny"
+    - role: "Replacement Performer"
+      name: "T Michael Reed"
+      person_id: "102819"
+      character: "Mike; Steve"
+    - role: "Replacement Performer"
+      name: "Richard Balestrino"
+      person_id: "92490"
+      character: "Mike; Steve"
 box_office:
   source: null
   first_week: null
@@ -243,10 +562,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -270,7 +588,7 @@ sources:
 
 # The Magic Show
 
-*Original musical · opened 28 May 1974 at the Cort Theatre (Broadway), New York*
+*Original musical · opened 28 May 1974 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -284,11 +602,12 @@ The Magic Show was a rare Broadway musical with a star who could neither sing no
 | --- | --- |
 | Opened | 1974-05-28 |
 | Previewed from | 1974-05-16 |
+| Previews | unknown |
 | Closed | 1978-12-31 |
 | Performances | 1,920 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -311,17 +630,62 @@ No pre-Broadway engagement recorded.
 | Mike | Ronald Stafford |
 | Performer | Dara Norman |
 | Steve | Lloyd Sannes |
+| Unnamed role | Steve Vinovich |
+| Unnamed role | Tom Mardirosian |
+| Unnamed role | Valerie Williams |
+| Unnamed role | Bubba Rambo |
+| Unnamed role | Eddie Mekka |
+| Unnamed role | Justin Ross |
+| Unnamed role | Kenneth Kimmins |
+| Unnamed role | Kevin Marcum |
+| Unnamed role | Lisa Raggio |
+| Unnamed role | Loni Ackerman |
+| Unnamed role | Louisa Flaningam |
+| Unnamed role | Lynne Thigpen |
+| Unnamed role | Natalie Mosco |
+| Unnamed role | Nick Wyman |
+| Unnamed role | Ramona Brooks |
+| Unnamed role | Rex Robbins |
+| Unnamed role | Rita Rudner |
+| Unnamed role | Robert Brubach |
+| Unnamed role | Cindy Cobitt |
+| Unnamed role | Clifford Lipson |
+| Unnamed role | Frederick Wessler |
+| Unnamed role | Gwendolyn Coleman |
+| Unnamed role | Tim Jerome |
+| Unnamed role | Timothy Wahrer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mike; Steve | Justin Ross | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cal; Donna | Baillie Gerstein | Replacement Performer |
+| Cal; Donna | Nancy Sheehy | Replacement Performer |
+| Charmin; Dina | Rita Rudner | Replacement Performer |
+| Charmin; Dina | Sharron Miller | Replacement Performer |
+| Doug | Jeff Mylett | Replacement Performer |
+| Feldman; Goldfarb | Garnett Smith | Replacement Performer |
+| Feldman; Goldfarb | Nick Wyman | Replacement Performer |
+| Joe | Steven Peterman | Replacement Performer |
+| Manny | Jay Fox | Replacement Performer |
+| Manny | Timothy Wahrer | Replacement Performer |
+| Mike; Steve | T Michael Reed | Replacement Performer |
+| Mike; Steve | Richard Balestrino | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Stephen Reinhardt |
+| Musical Director | Stephen Reinhardt |
 | dance music arranger | David Sheridan Spangler |
 | lyricist | Stephen Schwartz |
 
@@ -329,12 +693,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director/Choreographer | Jay Fox |
+| Choreographer | Grover Dale |
+| Director | Grover Dale |
 | choreographer | Grover Dale |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Audio Designer | Hank Cattaneo |
+| Assistant to the Lighting Designer | Jim Harrison |
+| Assistant to the Scenic Designer | Frank J Boros |
+| Costume Design | Randy Barcelo |
+| Lighting Design | Richard Nelson |
+| Scenic Design | David Chapman |
 | costume designer | Randy Barcelo |
 | scenic designer | David Chapman |
 | sound designer | Phil Ramone |
@@ -343,6 +716,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Advertising Representative | Mike Mones |
+| Associate Producer | Nan Pearlman |
+| Casting | Otto &amp; Windsor |
+| Co-Producer | Edgar Lansbury, Ivan Reitman, Joseph Beruh |
+| Company Manager | Gary Gunas |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Gifford / Wallace, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the producer | Jo Marie Wakefield |
 | associate producer | Nan Pearlman |
@@ -356,6 +737,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jay Fox |
+| Production Stage Manager | Herb Vogler |
+| Stage Manager | John Actman |
 | assistant stage manager | Jay Fox |
 | production stage manager | Herb Vogler |
 | stage manager | John Actman |
@@ -364,6 +748,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Steve Manes |
+| Drums | Richard Cook |
+| Guitar | Brian McCormick, Jerry Wiener |
+| Keyboards | Bob Christianson, Paul Shaffer, Stephen Reinhardt |
+| Percussion | Charles Birch |
 | bass | Steve Manes |
 | drums | Richard Cook |
 | guitar | Jerry Wiener |
@@ -374,6 +763,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Supervision | Animal Talent Scouts, Inc. |
+| Audio Design | Phil Ramone |
+| Book | Bob Randall |
+| Dance Arrangements | David Sheridan Spangler |
+| Dance Captain | Jay Fox |
+| Lyrics | Stephen Schwartz |
+| Magic | Doug Henning |
+| Music | Stephen Schwartz |
+| Photographer | Kenn Duncan |
+| Production Assistant | Darrell Jonas, Sam Christensen, Walter Wood |
 | assistant to mr. chapman | Frank J Boros |
 | assistant to mr. henning | Glen Priest |
 | assistant to mr. nelson | Jim Harrison |
@@ -409,12 +808,12 @@ Meanwhile, Doug pays little attention to Cal and decides that he needs a "beauti
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

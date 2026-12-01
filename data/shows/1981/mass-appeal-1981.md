@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-10-29"
   opening: "1981-11-12"
   closing: "1982-05-16"
 counts:
-  previews: null
+  previews: 16
   performances: 212
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1981-11-12"
       end: "1982-05-16"
@@ -65,12 +65,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mark Dolson"
+      performer: "Charley Lang"
+      person_id: "17191"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Tim Farley"
+      performer: "Malachy McCourt"
+      person_id: "71741"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Geraldine Fitzgerald"
+      person_id: "39981"
+    - department: "direction"
+      role: "Director"
       name: "Geraldine Fitzgerald"
       person_id: "39981"
     - department: "design"
@@ -97,6 +113,30 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sound Associates, Inc."
+      person_id: "pbp-soundassociatesinc"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -113,6 +153,21 @@ people:
     - role: "associate producer"
       name: "Peter Jedlin"
       person_id: "89248"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Ray Larsen"
+      person_id: "pbp-raylarsen"
+    - role: "Associate Producer"
+      name: "Peter Jedlin"
+      person_id: "89248"
+    - role: "Original Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
   crew:
     - role: "stage manager"
       name: "William Chance"
@@ -120,6 +175,12 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "William Chance"
+      person_id: "110379"
   orchestra: []
   replacements: []
 box_office:
@@ -181,11 +242,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -210,7 +268,7 @@ sources:
 
 # Mass Appeal
 
-*Original play · opened 12 November 1981 at the Booth Theatre (Broadway), New York*
+*Original play · opened 12 November 1981 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -221,12 +279,13 @@ Mass Appeal is a two-character play by Bill C. Davis. The comedy-drama focuses o
 | Field | Value |
 | --- | --- |
 | Opened | 1981-11-12 |
-| Previewed from | — |
+| Previewed from | 1981-10-29 |
+| Previews | 16 |
 | Closed | 1982-05-16 |
 | Performances | 212 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -247,7 +306,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Father Tim Farley | Malachy McCourt | Understudy/Swing |
+| Mark Dolson | Charley Lang | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -257,12 +323,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Geraldine Fitzgerald |
 | director | Geraldine Fitzgerald |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | William Ivey Long |
+| Lighting Design | F Mitchell Dana |
+| Scenic Design | David Gropman |
+| Sound Design | Sound Associates, Inc., T Richard Fitzgerald |
 | assistant lighting designer | Susan A White |
 | costume designer | William Ivey Long |
 | lighting designer | F Mitchell Dana |
@@ -274,6 +346,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Peter Jedlin |
+| Casting | Johnson Liff Associates |
+| Company Manager | Veronica Claypool |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Original Producer | Manhattan+Theatre+Club |
+| Producer | Elizabeth I McCann, Nelle Nugent, Ray Larsen |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Peter Jedlin |
 | casting | Johnson Liff Associates |
@@ -289,6 +369,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Dodds |
+| Stage Manager | William Chance |
 | production stage manager | William Dodds |
 | stage manager | William Chance |
 
@@ -300,6 +382,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Kenn Duncan, Martha Swope |
+| Produced by Arrangement with | Ken Berman, Pearl Tisman Minsky |
+| Produced in Association with | Barry Grove, Lynne Meadow, Warner Theatre Productions, Inc. |
+| Production Coordinator | Brent Peek |
+| Writer | Bill C Davis |
 | playwright | Bill C Davis |
 | production coordinator | Brent Peek |
 | production photographer | Martha Swope |
@@ -331,14 +418,12 @@ Dolson is a firebrand eager to change the Church. He enjoys attacking Farley's "
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

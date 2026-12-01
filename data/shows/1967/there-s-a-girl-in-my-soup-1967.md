@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-10-16"
   opening: "1967-10-18"
   closing: "1968-07-27"
 counts:
-  previews: null
+  previews: 2
   performances: 322
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Amanda Reis"
+      person_id: "pbp-amandareis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew; Performer"
+      performer: "Jon Pertwee"
+      person_id: "59056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laurence Hugo"
+      person_id: "65127"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Marion"
+      performer: "Marie Masters"
+      person_id: "73598"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew; Porter"
+      performer: "Stephen Scott"
+      person_id: "pbp-stephenscott"
+      covers: null
+      start: null
+      end: null
+    - character: "Clare"
+      performer: "Judith Searle"
+      person_id: "60737"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert Danvers"
+      performer: "Wisner Washam"
+      person_id: "112058"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert Chetwyn"
+      person_id: "93876"
+    - department: "direction"
+      role: "Director"
       name: "Robert Chetwyn"
       person_id: "93876"
     - department: "design"
@@ -127,6 +176,18 @@ people:
       role: "costume designer"
       name: "Stanley Simmons"
       person_id: "100956"
+    - department: "design"
+      role: "Scenic Design"
+      name: "J Hutchinson Scott"
+      person_id: "49522"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer (in association with)"
       name: "Columbia Pictures"
@@ -134,11 +195,26 @@ people:
     - role: "producer"
       name: "Subber"
       person_id: "97825"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Producer"
+      name: "Michael Codron"
+      person_id: "78543"
+    - role: "Producer"
+      name: "Nancy Enterprises, Inc."
+      person_id: "pbp-nancyenterprisesinc"
   crew:
     - role: "production stage manager"
       name: "Harvey Medlinsky"
       person_id: "44587"
     - role: "stage manager"
+      name: "Wisner Washam"
+      person_id: "112058"
+    - role: "Production Stage Manager"
+      name: "Harvey Medlinsky"
+      person_id: "44587"
+    - role: "Stage Manager"
       name: "Wisner Washam"
       person_id: "112058"
   orchestra: []
@@ -172,11 +248,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -214,7 +287,8 @@ The title alludes to the well-known set-up line for a series of popular 20th cen
 | Field | Value |
 | --- | --- |
 | Opened | 1967-10-18 |
-| Previewed from | — |
+| Previewed from | 1967-10-16 |
+| Previews | 2 |
 | Closed | 1968-07-27 |
 | Performances | 322 |
 | Intermissions | 0 |
@@ -231,6 +305,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andrew | Jon Pertwee |
+| Andrew; Performer | Jon Pertwee |
 | Clare | Judith Searle |
 | Clare | Rita Gam |
 | Jimmy | Gawn Grainger |
@@ -241,12 +316,23 @@ No pre-Broadway engagement recorded.
 | Porter | George Hall |
 | Robert Danvers | Wisner Washam |
 | Robert Danvers | Gig Young |
+| Unnamed role | Laurence Hugo |
+| Unnamed role | Amanda Reis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew; Porter | Stephen Scott | Understudy/Swing |
+| Clare | Judith Searle | Understudy/Swing |
+| Marion | Marie Masters | Understudy/Swing |
+| Robert Danvers | Wisner Washam | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -256,12 +342,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Chetwyn |
 | director | Robert Chetwyn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stanley Simmons |
+| Lighting Design | Lloyd Burlingame |
+| Scenic Design | J Hutchinson Scott |
 | costume designer | Stanley Simmons |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | Hutchinson Scott |
@@ -270,6 +360,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | William Craver |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Harry Nigro |
+| Producer | Arnold Saint Subber, Michael Codron, Nancy Enterprises, Inc. |
 | advertising | Ingram Ash |
 | company manager | William Craver |
 | general manager | C Edwin Knill |
@@ -282,6 +378,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Harvey Medlinsky |
+| Stage Manager | Wisner Washam |
 | production stage manager | Harvey Medlinsky |
 | stage manager | Wisner Washam |
 
@@ -293,6 +391,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Columbia Pictures |
+| Writer | Terence Frisby |
 | assistant to mr. burlingame | Fred Allison |
 | playwright | Terence Frisby |
 | theatre owner / operator | J J Shubert |
@@ -315,8 +415,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -324,7 +422,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

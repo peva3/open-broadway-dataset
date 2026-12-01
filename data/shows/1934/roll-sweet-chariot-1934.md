@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-10-02"
-  closing: null
+  closing: "1934-10-31"
 counts:
   previews: null
   performances: 7
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1934-10-02"
-      end: null
+      end: "1934-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -387,6 +387,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chain Gang; Orchestral Choir"
+      performer: "Herbert Ellis"
+      person_id: "46587"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -395,21 +402,48 @@ people:
       role: "composer (incidental music)"
       name: "Dolphe Martin"
       person_id: "23849"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Dolphe Martin"
+      person_id: "23849"
     - department: "direction"
       role: "director (staging)"
+      name: "Stanley Pratt"
+      person_id: "100934"
+    - department: "direction"
+      role: "Staging"
+      name: "Margaret Hewes"
+      person_id: "72461"
+    - department: "direction"
+      role: "Staging"
+      name: "Emjo Basshe"
+      person_id: "30815"
+    - department: "direction"
+      role: "Staging"
       name: "Stanley Pratt"
       person_id: "100934"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
   producers:
     - role: "producer"
+      name: "Margaret Hewes"
+      person_id: "72461"
+    - role: "Producer"
       name: "Margaret Hewes"
       person_id: "72461"
   crew: []
   orchestra:
     - instrument: "clarinet"
+      performer: "Samuel Harris"
+      person_id: "98349"
+      chair: null
+    - instrument: "Clarinet"
       performer: "Samuel Harris"
       person_id: "98349"
       chair: null
@@ -447,7 +481,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
@@ -468,7 +501,7 @@ sources:
 
 # Roll, Sweet Chariot
 
-*Original play · opened 02 October 1934 at the Cort Theatre (Broadway), New York*
+*Original play · opened 02 October 1934 at the Cort Theatre, New York*
 
 ## Run
 
@@ -476,12 +509,13 @@ sources:
 | --- | --- |
 | Opened | 1934-10-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-10-31 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -507,6 +541,7 @@ No pre-Broadway engagement recorded.
 | Chain Gang | Leonard Brown |
 | Chain Gang | Ralph Northern |
 | Chain Gang | Sam Tolson |
+| Chain Gang; Orchestral Choir | Herbert Ellis |
 | Dode Wilson | Lucian Ayers |
 | Doodle Wilson | Lloyd Horton |
 | Ed. Uzzell | Lionel Monagas |
@@ -549,28 +584,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Dolphe Martin |
 | composer (incidental music) | Dolphe Martin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Emjo Basshe, Margaret Hewes, Stanley Pratt |
 | director (staging) | Stanley Pratt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Margaret Hewes |
 | producer | Margaret Hewes |
 
 ## Stage Crew
@@ -581,12 +624,16 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Clarinet | Samuel Harris |
 | clarinet | Samuel Harris |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Musician | Everett L. Westcott, Virginia Criscuoli |
+| Orchestral Choir conducted | Dolphe Martin |
+| Writer | Paul Green |
 | playwright | Paul Green |
 
 ## Box Office
@@ -607,7 +654,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.

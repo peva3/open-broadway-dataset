@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-04-07"
-  closing: null
+  closing: "1931-04-30"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1931-04-07"
-      end: null
+      end: "1931-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Belshazzar"
+      performer: "John L Kearney"
+      person_id: "57925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commandant Lima"
+      performer: "Edward Nannary"
+      person_id: "28167"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,8 +143,15 @@ people:
       role: "director (staging)"
       name: "Jo Graham"
       person_id: "55758"
+    - department: "direction"
+      role: "Staging"
+      name: "Jo Graham"
+      person_id: "55758"
   producers:
     - role: "producer"
+      name: "Lew Cantor"
+      person_id: "66924"
+    - role: "Producer"
       name: "Lew Cantor"
       person_id: "66924"
   crew: []
@@ -168,7 +189,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -207,12 +227,13 @@ The Great Man is a 2000 Australian play by David Williamson about the death of a
 | --- | --- |
 | Opened | 1931-04-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-04-30 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -223,8 +244,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Belshazzar | John Kearney |
+| Belshazzar | John L Kearney |
 | Captain O'Malley | Walter Woolf |
 | Commandant Lima | Edward F Nannary |
+| Commandant Lima | Edward Nannary |
 | Darby Mullins | William Norton |
 | Don Carlos De La Zara | Theodore Hecht |
 | Don Esteban De Montorio | John Westley |
@@ -242,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +277,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jo Graham |
 | director (staging) | Jo Graham |
 
 ## Design
@@ -260,6 +288,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lew Cantor |
 | producer | Lew Cantor |
 
 ## Stage Crew
@@ -274,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Paul Hervey Fox |
 | playwright | Paul Hervey Fox |
 
 ## Box Office
@@ -294,7 +324,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

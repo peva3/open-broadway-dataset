@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-05-23"
   opening: "2007-07-10"
   closing: "2008-09-28"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2007-07-10"
       end: "2008-09-28"
@@ -128,7 +128,167 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Curtis Holbrook"
+      person_id: "20133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Carpinello"
+      person_id: "51314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny Maguire, Zeus"
+      performer: "Tony Roberts"
+      person_id: "105955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calliope, Aphrodite"
+      performer: "Jackie Hoffman"
+      person_id: "50805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Whoopi Goldberg"
+      person_id: "109812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jackie Hoffman"
+      person_id: "50805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melpomene, Medusa"
+      performer: "Mary Testa"
+      person_id: "76296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thalia, Siren, Young Danny, '80s Singer, Cyclops"
+      performer: "Curtis Holbrook"
+      person_id: "20133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacob ben Widmar"
+      person_id: "50910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kyle Dean Massey"
+      person_id: "64261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Euterpe, Siren, '40s Singer, Thetis"
+      performer: "Anika Larsen"
+      person_id: "5066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patti Murin"
+      person_id: "87358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erato, Siren, '40s Singer, Eros, Hera"
+      performer: "Kenita R Miller"
+      person_id: "63268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shannon Antalan"
+      person_id: "99483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terpsicore, Siren, '80s Singer, Hermes, Centaur"
+      performer: "Andre Ward"
+      person_id: "4559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Skater #2"
+      performer: "David Tankersley"
+      person_id: "22334"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Marty Thomas"
+      person_id: "75433"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Clio/Kira"
+      performer: "Patti Murin"
+      person_id: "87358"
+      covers: null
+      start: null
+      end: null
+    - character: "Calliope, Aphrodite; Clio/Kira; Melpomene, Medusa"
+      performer: "Anika Larsen"
+      person_id: "5066"
+      covers: null
+      start: null
+      end: null
+    - character: "Clio/Kira"
+      performer: "Kenita R Miller"
+      person_id: "63268"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny"
+      performer: "Curtis Holbrook"
+      person_id: "20133"
+      covers: null
+      start: null
+      end: null
+    - character: "Calliope, Aphrodite; Melpomene, Medusa; Sonny"
+      performer: "Andre Ward"
+      person_id: "4559"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Maguire, Zeus"
+      performer: "Peter Samuel"
+      person_id: "89412"
+      covers: null
+      start: null
+      end: null
+    - character: "Calliope, Aphrodite; Melpomene, Medusa"
+      performer: "Annie Golden"
+      person_id: "6040"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -140,6 +300,22 @@ people:
       role: "composer"
       name: "Jeff Lynne"
       person_id: "54198"
+    - department: "music"
+      role: "Musical Director"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Conductor"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Karl Mansfield"
+      person_id: "61917"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Karl Mansfield"
+      person_id: "61917"
     - department: "direction"
       role: "associate casting director"
       name: "Adam Caldwell"
@@ -164,6 +340,26 @@ people:
       role: "associate director"
       name: "Dana Iris Harrel"
       person_id: "20791"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Ashley"
+      person_id: "18005"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dan Knechtges"
+      person_id: "20677"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Dana Iris Harrel"
+      person_id: "20791"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "DJ Gray"
+      person_id: "20404"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Allison Bibicoff"
+      person_id: "3858"
     - department: "design"
       role: "associate projection designer"
       name: "Austin Switser"
@@ -208,6 +404,66 @@ people:
       role: "projection designer"
       name: "Zachary G Borovay"
       person_id: "112474"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Sound Design"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Projection Design"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up and Wig Design"
+      name: "Jon Carter"
+      person_id: "59015"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Amelia Dombrowski"
+      person_id: "4252"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Austin Switser"
+      person_id: "7802"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Bradley King"
+      person_id: "12615"
   producers:
     - role: "associate producer"
       name: "Cari Smulyan"
@@ -215,6 +471,39 @@ people:
     - role: "producer"
       name: "Dan Vickery"
       person_id: "20762"
+    - role: "Associate Producer"
+      name: "Marc Rubel"
+      person_id: "72050"
+    - role: "Associate Producer"
+      name: "Allison Bibicoff"
+      person_id: "3858"
+    - role: "Producer"
+      name: "Robert Ahrens"
+      person_id: "93677"
+    - role: "Producer"
+      name: "Dan Vickery"
+      person_id: "20762"
+    - role: "Producer"
+      name: "Dale Smith"
+      person_id: "pbp-dalesmith"
+    - role: "Producer"
+      name: "Sarah Murchison"
+      person_id: "pbp-sarahmurchison"
+    - role: "Producer"
+      name: "Tara Smith"
+      person_id: "pbp-tarasmith"
+    - role: "Producer"
+      name: "B. Swibel"
+      person_id: "pbp-bswibel"
+    - role: "Associate Producer"
+      name: "Cari Smulyan"
+      person_id: "14204"
+    - role: "Associate Producer"
+      name: "Christopher R. Webster III/Maggie Fine"
+      person_id: "pbp-christopherrwebsteriiimaggiefine"
+    - role: "Associate to Producer"
+      name: "Eric Sanders"
+      person_id: "31241"
   crew:
     - role: "production stage manager"
       name: "Arturo E Porazzi"
@@ -223,6 +512,18 @@ people:
       name: "John M Atherlay"
       person_id: "58015"
     - role: "assistant stage manager"
+      name: "Peter Samuel"
+      person_id: "89412"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Stage Manager"
+      name: "John M Atherlay"
+      person_id: "58015"
+    - role: "Assistant Stage Manager"
       name: "Peter Samuel"
       person_id: "89412"
   orchestra:
@@ -234,7 +535,43 @@ people:
       performer: "Eric Halvorson"
       person_id: "31160"
       chair: null
-  replacements: []
+    - instrument: "Drums"
+      performer: "Eric Halvorson"
+      person_id: "31160"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Chris Biesterfeldt"
+      person_id: "17676"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Chris Delis"
+      person_id: "17696"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stuart Marland"
+      person_id: "101852"
+      character: "Danny Maguire, Zeus"
+    - role: "Replacement Performer"
+      name: "Ryan Watkinson"
+      person_id: "97572"
+      character: "Featured Skater; Swing; Calliope, Aphrodite"
+    - role: "Replacement Performer"
+      name: "Kyle Dean Massey"
+      person_id: "64261"
+      character: "Sonny"
+    - role: "Replacement Performer"
+      name: "Jacob ben Widmar"
+      person_id: "50910"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kate Loprest"
+      person_id: "62074"
+      character: "Swing; Clio/Kira"
+    - role: "Replacement Performer"
+      name: "Ken Nelson"
+      person_id: "pbp-kennelson"
+      character: "Swing; Danny Maguire, Zeuss"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-05-27"
@@ -678,11 +1015,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -708,7 +1043,7 @@ sources:
 
 # Xanadu
 
-*Original musical · opened 10 July 2007 at the Hayes Theatre, New York*
+*Original musical · opened 10 July 2007 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -720,12 +1055,13 @@ The musical opened on Broadway in 2007 and ran for over 500 performances. Unlike
 | Field | Value |
 | --- | --- |
 | Opened | 2007-07-10 |
-| Previewed from | — |
+| Previewed from | 2007-05-23 |
+| Previews | unknown |
 | Closed | 2008-09-28 |
 | Performances | 528 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -739,28 +1075,68 @@ No pre-Broadway engagement recorded.
 | '40s Singer | Kenita R Miller |
 | '80s Singer | Curtis Holbrook |
 | Calliope | Jackie Hoffman |
+| Calliope, Aphrodite | Jackie Hoffman |
 | Clio/Kira | Kerry Butler |
 | Danny | Stuart Marland |
 | Danny Maguire | Tony Roberts |
+| Danny Maguire, Zeus | Tony Roberts |
+| Erato, Siren, '40s Singer, Eros, Hera | Kenita R Miller |
+| Euterpe, Siren, '40s Singer, Thetis | Anika Larsen |
 | Featured Skater | Marty Thomas |
+| Featured Skater #2 | David Tankersley |
 | Hermes | Andre Ward |
 | Melpomene | Annie Golden |
 | Melpomene | Mary Testa |
+| Melpomene, Medusa | Mary Testa |
 | Performer | Patti Murin |
 | Sonny | Cheyenne Jackson |
+| Terpsicore, Siren, '80s Singer, Hermes, Centaur | Andre Ward |
+| Thalia, Siren, Young Danny, '80s Singer, Cyclops | Curtis Holbrook |
 | Thetis | Anika Larsen |
+| Unnamed role | Whoopi Goldberg |
+| Unnamed role | Curtis Holbrook |
+| Unnamed role | Jackie Hoffman |
+| Unnamed role | Jacob ben Widmar |
+| Unnamed role | James Carpinello |
+| Unnamed role | Kyle Dean Massey |
+| Unnamed role | Patti Murin |
+| Unnamed role | Shannon Antalan |
 | Zeus | Peter Samuel |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Calliope, Aphrodite; Clio/Kira; Melpomene, Medusa | Anika Larsen | Understudy/Swing |
+| Calliope, Aphrodite; Melpomene, Medusa | Annie Golden | Understudy/Swing |
+| Calliope, Aphrodite; Melpomene, Medusa; Sonny | Andre Ward | Understudy/Swing |
+| Clio/Kira | Kenita R Miller | Understudy/Swing |
+| Danny Maguire, Zeus | Peter Samuel | Understudy/Swing |
+| Sonny | Curtis Holbrook | Understudy/Swing |
+| Swing | Marty Thomas | Understudy/Swing |
+| Swing; Clio/Kira | Patti Murin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Danny Maguire, Zeus | Stuart Marland | Replacement Performer |
+| Featured Skater; Swing; Calliope, Aphrodite | Ryan Watkinson | Replacement Performer |
+| Sonny | Kyle Dean Massey | Replacement Performer |
+| Swing | Jacob ben Widmar | Replacement Performer |
+| Swing; Clio/Kira | Kate Loprest | Replacement Performer |
+| Swing; Danny Maguire, Zeuss | Ken Nelson | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Karl Mansfield |
+| Associate Musical Director | Karl Mansfield |
+| Conductor | Eric Stern |
+| Musical Director | Eric Stern |
 | composer | Jeff Lynne |
 | musical director | Eric Stern |
 
@@ -768,6 +1144,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Allison Bibicoff |
+| Associate Choreographer | DJ Gray |
+| Associate Director | Dana Iris Harrel |
+| Choreographer | Dan Knechtges |
+| Director | Christopher Ashley |
 | assistant choreographer | Allison Bibicoff |
 | associate casting director | Adam Caldwell |
 | associate choreographer | DJ Gray |
@@ -779,6 +1160,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Bradley King |
+| Associate Costume Designer | Amelia Dombrowski, Sarah Laux |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Projection Designer | Austin Switser |
+| Associate Scenic Designer | Frank McCullough |
+| Associate Sound Designer | David Bullard |
+| Costume Design | David Zinn |
+| Lighting Design | Howell Binkley |
+| Make-up and Wig Design | Jon Carter |
+| Projection Design | Zachary Borovay |
+| Scenic Design | David Gallo |
+| Sound Design | Carl Casella, T Richard Fitzgerald |
+| Wig and Hair Design | Charles G LaPointe |
 | associate costume designer | Sarah Laux |
 | associate lighting designer | Ryan O'Gara |
 | associate projection designer | Austin Switser |
@@ -795,6 +1189,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Producer | Allison Bibicoff, Cari Smulyan, Christopher R. Webster III/Maggie Fine, Marc Rubel |
+| Associate to Producer | Eric Sanders |
+| Casting | Cindy Tolan |
+| Company Manager | Jolie Gabler |
+| General Manager | Laura Heller |
+| General Press Representative | Blue Current Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Andy Snyder, Pete Sanders |
+| Producer | B. Swibel, Dale Smith, Dan Vickery, Robert Ahrens, Sarah Murchison, Tara Smith |
 | advertising | Sasha DeFazio |
 | associate producer | Cari Smulyan |
 | casting | Cindy Tolan |
@@ -807,6 +1211,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter Samuel |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Arturo E Porazzi |
+| Stage Manager | John M Atherlay |
 | assistant stage manager | Peter Samuel |
 | production stage manager | Arturo E Porazzi |
 | stage manager | John M Atherlay |
@@ -815,6 +1223,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Drums | Eric Halvorson |
+| Guitar | Chris Biesterfeldt, Chris Delis |
 | drums | Eric Halvorson |
 | guitar | Chris Biesterfeldt |
 
@@ -822,6 +1232,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| <i>Xanadu</i> Screenwriter | Marc Rubel, Richard Danus |
+| Arrangements | Eric Stern |
+| Book | Douglas Carter Beane |
+| Dance Assistant | David Tankersley |
+| Dance Captain | Marty Thomas, Patti Murin |
+| Lyrics | Jeff Lynne, John Farrar |
+| Music | Jeff Lynne, John Farrar |
+| Music Copying | Kaye Houston Music |
+| Musical Coordinator | John Miller |
+| Skating Coach | David Tankersley |
+| Synthesizer Programmer | Karl Mansfield |
+| Synths | Eric Stern, Karl Mansfield |
+| Technical Supervisor | Juniper Street Productions |
 | associate to mr. ahrens | Eric Sanders |
 | automated lights programmer | Hillary Knox |
 | bookwriter | Douglas Carter Beane |
@@ -880,12 +1303,9 @@ Meanwhile, Sonny and Danny discuss "Kira" and after seeing her in the sky, it al
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

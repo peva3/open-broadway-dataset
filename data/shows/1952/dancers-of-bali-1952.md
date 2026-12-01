@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Inc. Columbia Artist Theatricals"
       person_id: "19391"
+    - role: "Producer"
+      name: "The Columbia Concerts Corporation"
+      person_id: "pbp-thecolumbiaconcertscorporation"
   crew: []
   orchestra: []
   replacements: []
@@ -105,6 +108,7 @@ sources:
 | --- | --- |
 | Opened | 1952-09-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-10-18 |
 | Performances | 55 |
 | Intermissions | 0 |
@@ -124,6 +128,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,6 +148,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Columbia Concerts Corporation |
 | producer | Inc. Columbia Artist Theatricals |
 
 ## Stage Crew

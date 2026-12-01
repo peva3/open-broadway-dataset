@@ -184,6 +184,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ritter Hans"
+      performer: "Melchor G Ferrer"
+      person_id: "78070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Fisherman; Superintendent of the Theatre"
+      performer: "Lloyd Gough"
+      person_id: "68230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lady; Kitchen Maid"
+      performer: "Stacy Graham"
+      person_id: "100763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Judge; Lord Chamberlain"
+      performer: "Alan Hewitt"
+      person_id: "1839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Servant; Trainer of Seals"
+      performer: "James Lanphier"
+      person_id: "51783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lord; Second Judge"
+      performer: "William LeMassena"
+      person_id: "111054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Illusionist; Old One; Second Fisherman"
+      performer: "Robert Middleton"
+      person_id: "94542"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -196,8 +245,16 @@ people:
       role: "musical supervisor"
       name: "William Kraft"
       person_id: "111013"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "William Kraft"
+      person_id: "111013"
     - department: "direction"
       role: "director"
+      name: "Alfred Lunt"
+      person_id: "3008"
+    - department: "direction"
+      role: "Director"
       name: "Alfred Lunt"
       person_id: "3008"
     - department: "design"
@@ -211,6 +268,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Schuyler Watts"
       person_id: "98917"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "assistant stage manager"
       name: "Robert Crawley"
@@ -218,8 +278,18 @@ people:
     - role: "stage manager"
       name: "William Chambers"
       person_id: "110378"
+    - role: "Stage Manager"
+      name: "William Chambers"
+      person_id: "110378"
+    - role: "Assistant Stage Manager"
+      name: "Robert Crawley"
+      person_id: "93930"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Faith Burwell"
+      person_id: "pbp-faithburwell"
+      character: "Violante"
 box_office:
   source: null
   first_week: null
@@ -265,7 +335,7 @@ awards:
     result: "won"
     recipient: "Richard Whorf"
     recipient_type: "person"
-    person_id: null
+    person_id: "93261"
     productions:
       - "Ondine"
     production_ids:
@@ -295,7 +365,7 @@ awards:
     result: "won"
     recipient: "Peter Larkin"
     recipient_type: "person"
-    person_id: null
+    person_id: "89287"
     productions:
       - "Ondine"
       - "The Teahouse of the August Moon"
@@ -352,6 +422,7 @@ Ondine is a play written in 1938 by French dramatist Jean Giraudoux, based on th
 | --- | --- |
 | Opened | 1954-02-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-07-03 |
 | Performances | 157 |
 | Intermissions | 0 |
@@ -368,12 +439,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Lady | Stacy Graham |
+| A Lady; Kitchen Maid | Stacy Graham |
+| A Lord; Second Judge | William LeMassena |
+| A Servant; Trainer of Seals | James Lanphier |
 | Angelique | Gaye Jordan |
 | Auguste | John Alexander |
 | Bertha | Marian Seldes |
 | Bertram | Peter Brandon |
 | Eugenie | Edith King |
 | Executioner | Robert Crawley |
+| First Fisherman; Superintendent of the Theatre | Lloyd Gough |
+| First Judge; Lord Chamberlain | Alan Hewitt |
+| Illusionist; Old One; Second Fisherman | Robert Middleton |
 | Lord Chamberlain | Alan Hewitt |
 | Matho | Barry OHara |
 | Old One | Robert Middleton |
@@ -382,6 +459,7 @@ No pre-Broadway engagement recorded.
 | One of The Ondines | Tani Seitz |
 | One of The Ondines | Dran Seitz |
 | Ritter Hans | Mel Ferrer |
+| Ritter Hans | Melchor G Ferrer |
 | Salammbo | Lily Paget |
 | Second Judge | William LeMassena |
 | Superintendent of the Theatre | Lloyd Gough |
@@ -396,10 +474,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Violante | Faith Burwell | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | William Kraft |
 | composer | Virgil Thomson |
 | musical supervisor | William Kraft |
 
@@ -407,6 +492,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred Lunt |
 | director | Alfred Lunt |
 
 ## Design
@@ -419,6 +505,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Reginald Denenholz |
+| Business Manager | Victor Samrock |
+| Company Manager | Lawrence Farrell |
+| Press Representative | William Fields |
+| Producer | The Playwrights' Company |
 | associate press representative | Reginald Denenholz |
 | business manager | Victor Samrock |
 | company manager | Lawrence Farrell |
@@ -430,6 +521,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Crawley |
+| Stage Manager | William Chambers |
 | assistant stage manager | Robert Crawley |
 | stage manager | William Chambers |
 
@@ -441,6 +534,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Maurice Valency |
+| Costumes | Richard Whorf |
+| Lighting | Jean Rosenthal |
+| Music | Virgil Thomson |
+| Music Contractor | Morris Stonzek |
+| Produced by arrangement with | Schuyler Watts |
+| Settings | Peter Larkin |
+| Writer | Jean Giraudoux |
 | music contractor | Morris Stonzek |
 | playwright | Jean Giraudoux |
 | theatre owner / operator | The Shubert Organization |

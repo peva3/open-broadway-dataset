@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Martha Graham"
       person_id: "75091"
+    - role: "Producer"
+      name: "Martha Graham"
+      person_id: "75091"
   crew: []
   orchestra: []
   replacements: []
@@ -105,6 +108,7 @@ sources:
 | --- | --- |
 | Opened | 1948-02-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-02-29 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -124,6 +128,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,6 +148,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Martha Graham |
 | producer | Martha Graham |
 
 ## Stage Crew

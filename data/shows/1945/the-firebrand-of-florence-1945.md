@@ -276,7 +276,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gelfomino"
+      performer: "Ken Leroy"
+      person_id: "63185"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Lys Symonette"
+      person_id: "pbp-lyssymonette"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -288,6 +301,14 @@ people:
       role: "musical director"
       name: "Maurice Abravanel"
       person_id: "77094"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice Abravanel"
+      person_id: "77094"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Kurt Weill"
+      person_id: "64241"
     - department: "direction"
       role: "choreographer"
       name: "Catherine Littlefield"
@@ -300,6 +321,14 @@ people:
       role: "director (staging)"
       name: "John Murray Anderson"
       person_id: "58216"
+    - department: "direction"
+      role: "Staging"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Catherine Littlefield"
+      person_id: "15412"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -308,8 +337,23 @@ people:
       role: "costume designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew: []
@@ -344,11 +388,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -385,6 +427,7 @@ In 2017, Kim H. Kowalke and John Baxindine conceived a suite of dances from The 
 | --- | --- |
 | Opened | 1945-03-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-04-28 |
 | Performances | 43 |
 | Intermissions | 1 |
@@ -415,6 +458,7 @@ No pre-Broadway engagement recorded.
 | Duke | Melville Cooper |
 | Emelia | Gloria Story |
 | Fiorinetta | Mary Alice Bingham |
+| Gelfomino | Ken Leroy |
 | Gelfomino | Kenneth Le Roy |
 | Hangman | Randolph Symonette |
 | Harlequin | Jean Guelis |
@@ -440,12 +484,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Lys Symonette | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Kurt Weill |
+| Musical Director | Maurice Abravanel |
 | musical director | Maurice Abravanel |
 | orchestrator | Kurt Weill |
 
@@ -453,6 +505,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Catherine Littlefield |
+| Staging | John Murray Anderson |
 | choreographer | Catherine Littlefield |
 | director (book direction) | John Haggott |
 | director (staging) | John Murray Anderson |
@@ -461,6 +515,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Raoul Pène+Du+Bois |
 | scenic designer | Jo Mielziner |
 
@@ -468,6 +525,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Gordon |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -480,7 +538,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on the Play | Edwin Justus Mayer |
+| Book | Edwin Justus Mayer, Ira Gershwin |
+| Direction of Book | John Haggott |
+| Lyrics | Ira Gershwin |
+| Music | Kurt Weill |
+| Music Arrangements | Kurt Weill |
 
 ## Box Office
 
@@ -506,7 +571,6 @@ The people of Florence gather in a carnival atmosphere once again ("Hear Ye!"). 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -514,7 +578,7 @@ The people of Florence gather in a carnival atmosphere once again ("Hear Ye!"). 
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

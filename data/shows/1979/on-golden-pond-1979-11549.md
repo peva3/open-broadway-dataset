@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-09-11"
   opening: "1979-09-12"
   closing: "1980-04-20"
 counts:
-  previews: null
+  previews: 5
   performances: 256
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New Apollo Theatre"
+    - name: "Century Theatre"
       city: "New York"
       start: "1979-09-12"
       end: "1980-04-20"
@@ -44,14 +44,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Chelsea Thayer Wayne"
+      performer: "Barbara Andres"
+      person_id: "8110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Ray"
+      performer: "Mark Bendo"
+      person_id: "74579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Martin"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Ray"
+      performer: "Stan Lachow"
+      person_id: "100796"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Chelsea Thayer Wayne"
+      performer: "Judith Elizabeth Lowry"
+      person_id: "60690"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Craig Anderson"
+      person_id: "19949"
     - department: "design"
       role: "sound designer"
       name: "David S Rapkin"
       person_id: "22239"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Steven Rubin"
+      person_id: "101702"
+    - department: "design"
+      role: "Costume Design"
+      name: "Steven Rubin"
+      person_id: "101702"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -62,6 +112,18 @@ people:
     - role: "producer"
       name: "Frederick M Zollo"
       person_id: "36981"
+    - role: "Producer"
+      name: "Frank Gero"
+      person_id: "35480"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Mark Gero"
+      person_id: "pbp-markgero"
+    - role: "Producer"
+      name: "Nicholas Paleologos"
+      person_id: "pbp-nicholaspaleologos"
   crew:
     - role: "production stage manager"
       name: "Daniel Morris"
@@ -69,6 +131,9 @@ people:
     - role: "stage manager"
       name: "Judith Elizabeth Lowry"
       person_id: "60690"
+    - role: "Production Stage Manager"
+      name: "Daniel Morris"
+      person_id: "21012"
   orchestra: []
   replacements: []
 box_office:
@@ -100,11 +165,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -127,7 +189,7 @@ sources:
 
 # On Golden Pond
 
-*Original play · opened 12 September 1979 at the New Apollo Theatre, New York*
+*Original play · opened 12 September 1979 at the Century Theatre, New York*
 
 ## Summary
 
@@ -139,12 +201,13 @@ The play was adapted into the 1981 award-winning film of the same name starring 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-09-12 |
-| Previewed from | — |
+| Previewed from | 1979-09-11 |
+| Previews | 5 |
 | Closed | 1980-04-20 |
 | Performances | 256 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | New Apollo Theatre, New York |
+| Broadway theatre | Century Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -155,6 +218,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bill Ray | Stan Lachow |
+| Billy Ray | Mark Bendo |
+| Charlie Martin | Ronn Carroll |
+| Chelsea Thayer Wayne | Barbara Andres |
 | Ethel Thayer | Frances Sternhagen |
 | Norman Thayer, Jr. | Tom Aldredge |
 
@@ -162,7 +229,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chelsea Thayer Wayne | Judith Elizabeth Lowry | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -170,18 +243,26 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Craig Anderson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Steven Rubin |
+| Lighting Design | Craig Miller |
+| Scenic Design | Steven Rubin |
 | sound designer | David S Rapkin |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jon Wilner |
+| General Press Representative | Jan Greenberg, Shirley Herz |
+| Producer | Frank Gero, Frederick Zollo, Mark Gero, Nicholas Paleologos |
 | advertising | Jon Wilner |
 | company manager | Jim Fiore |
 | general manager | Harvey Elliott |
@@ -194,6 +275,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Daniel Morris |
 | production stage manager | Daniel Morris |
 | stage manager | Judith Elizabeth Lowry |
 
@@ -205,6 +287,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association With | Budd Block |
+| Writer | Ernest Thompson |
 | playwright | Ernest Thompson |
 | production coordinator | Louis D Pietig |
 | theatre operator | Midtown Theatre Corporation |
@@ -241,15 +325,13 @@ Norman and Ethel are packing to leave for the winter. Chelsea calls, and they ag
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

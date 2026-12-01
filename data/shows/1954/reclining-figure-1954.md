@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1954-10-07"
       end: "1955-01-15"
@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Professor Jumelle"
+      performer: "Alfred A Hesse"
+      person_id: "2855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Daly"
+      person_id: "35352"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +122,24 @@ people:
       role: "director"
       name: "Abe Burrows"
       person_id: "554"
+    - department: "direction"
+      role: "Staging"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "direction"
+      role: "Director"
+      name: "Abe Burrows"
+      person_id: "554"
     - department: "design"
       role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
@@ -119,11 +149,23 @@ people:
     - role: "producer (in association with)"
       name: "Peter Cusick"
       person_id: "89092"
+    - role: "Producer"
+      name: "Martin Gabel"
+      person_id: "75255"
+    - role: "Producer"
+      name: "Henry M Margolis"
+      person_id: "46256"
   crew:
     - role: "assistant stage manager"
       name: "Frances Robinson"
       person_id: "34801"
     - role: "stage manager"
+      name: "Harry Davis"
+      person_id: "43893"
+    - role: "Stage Manager"
+      name: "John Cornell"
+      person_id: "57168"
+    - role: "Stage Manager"
       name: "Harry Davis"
       person_id: "43893"
   orchestra: []
@@ -185,7 +227,7 @@ sources:
 
 # Reclining Figure
 
-*Original play · opened 07 October 1954 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 07 October 1954 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -207,11 +249,12 @@ Reclining Figure: Festival, a sculpture by Henry Moore
 | --- | --- |
 | Opened | 1954-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-01-15 |
 | Performances | 116 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -229,8 +272,10 @@ No pre-Broadway engagement recorded.
 | Jonas Astorg | Martin Gabel |
 | Lucas Edgerton | Percy Waram |
 | Paul Weldon | Berry Kroeger |
+| Professor Jumelle | Alfred A Hesse |
 | Professor Jumelle | Alfred Hesse |
 | Samuel Ellis | Mike Wallace |
+| Unnamed role | Frank Daly |
 | William | Foster Davis |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -238,6 +283,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -247,18 +296,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Abe Burrows |
+| Staging | Abe Burrows |
 | director | Abe Burrows |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph M Grossman |
+| Press Assistant | Seymour Krawitz |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | Henry M Margolis, Martin Gabel |
 | company manager | Joseph M Grossman |
 | general manager | Phil Adler |
 | press assistant | Seymour Krawitz |
@@ -270,6 +327,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Harry Davis, John Cornell |
 | assistant stage manager | Frances Robinson |
 | stage manager | Harry Davis |
 
@@ -281,6 +339,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Painting of "The Reclining Figure" | Tully Filmus |
+| Produced In Association With | Peter Cusick |
+| Writer | Harry Kurnitz |
 | assistant to mr. fox | Margery Quitzau |
 | playwright | Harry Kurnitz |
 

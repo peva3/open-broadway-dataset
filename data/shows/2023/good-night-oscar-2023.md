@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2023-04-07"
   opening: "2023-04-07"
   closing: "2023-08-27"
 counts:
-  previews: null
+  previews: 16
   performances: 126
   intermissions: null
 runtime_minutes: null
@@ -29,14 +29,264 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Oscar Levant"
+      performer: "Sean Hayes"
+      person_id: "99137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June Levant"
+      performer: "Emily Bergl"
+      person_id: "30669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alvin Finney"
+      performer: "Marchánt Davis"
+      person_id: "72139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Sarnoff"
+      performer: "Peter Grosz"
+      person_id: "pbp-petergrosz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Paar"
+      performer: "Ben Rappaport"
+      person_id: "9276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Weinbaum"
+      performer: "Alex Wyse"
+      person_id: "2560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Gershwin"
+      performer: "John Zdrojeski"
+      person_id: "pbp-johnzdrojeski"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer Voiceover"
+      performer: "Thomas Michael Hammond"
+      person_id: "104656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane and Helen Voiceover"
+      performer: "Stephanie Janssen"
+      person_id: "101144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Voiceover"
+      performer: "Max Roll"
+      person_id: "pbp-maxroll"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Max Weinbaum; George Gershwin"
+      performer: "Sam Bell-Gurwitz"
+      person_id: "pbp-sambellgurwitz"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob Sarnoff; Jack Paar"
+      performer: "Thomas Michael Hammond"
+      person_id: "104656"
+      covers: null
+      start: null
+      end: null
+    - character: "June Levant"
+      performer: "Stephanie Janssen"
+      person_id: "101144"
+      covers: null
+      start: null
+      end: null
+    - character: "Alvin Finney"
+      performer: "Postell Pringle"
+      person_id: "90363"
+      covers: null
+      start: null
+      end: null
+    - character: "Oscar Levant"
+      performer: "Max Roll"
+      person_id: "pbp-maxroll"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
+  creative:
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Chris Fenwick"
+      person_id: "17703"
+    - department: "direction"
+      role: "Director"
+      name: "Lisa Peterson"
+      person_id: "pbp-lisapeterson"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Raz Golden"
+      person_id: "pbp-razgolden"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emilio Sosa"
+      person_id: "30660"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Carolina Ortiz Herrera"
+      person_id: "pbp-carolinaortizherrera"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Sound Design"
+      name: "André Pluess"
+      person_id: "4826"
+    - department: "design"
+      role: "Wig, Hair & Makeup Design"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Mike Kaukl"
+      person_id: "pbp-mikekaukl"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Carina Camacho"
+      person_id: "pbp-carinacamacho"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Kevin Heard"
+      person_id: "pbp-kevinheard"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Brandon Reed"
+      person_id: "pbp-brandonreed"
+    - department: "design"
+      role: "Associate Hair & Makeup Designer"
+      name: "Tony Lauro"
+      person_id: "pbp-tonylauro"
+  producers:
+    - role: "Producer"
+      name: "Grove Entertainment"
+      person_id: "pbp-groveentertainment"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Hazy Mills Productions"
+      person_id: "pbp-hazymillsproductions"
+    - role: "Producer"
+      name: "Yonge Street Theatricals"
+      person_id: "pbp-yongestreettheatricals"
+    - role: "Producer"
+      name: "Frank Marshall"
+      person_id: "35729"
+    - role: "Producer"
+      name: "Rich Entertainment Group &amp; Jeremiah J. Harris"
+      person_id: "pbp-richentertainmentgroupampjeremiahjharris"
+    - role: "Co-Producer"
+      name: "Mary Lu Roffe"
+      person_id: "pbp-maryluroffe"
+    - role: "Co-Producer"
+      name: "David Shapiro &amp; Mark Losher"
+      person_id: "pbp-davidshapiroampmarklosher"
+    - role: "Co-Producer"
+      name: "John H. Tyson"
+      person_id: "pbp-johnhtyson"
+    - role: "Co-Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Co-Producer"
+      name: "Rodney Rigby"
+      person_id: "95318"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "Kate Capshaw &amp; Steven Spielberg"
+      person_id: "pbp-katecapshawampstevenspielberg"
+    - role: "Co-Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Co-Producer"
+      name: "Creative Partners Productions"
+      person_id: "pbp-creativepartnersproductions"
+    - role: "Co-Producer"
+      name: "Sharon Karmazin"
+      person_id: "99530"
+    - role: "Co-Producer"
+      name: "The Forstalls"
+      person_id: "pbp-theforstalls"
+    - role: "Co-Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Co-Producer"
+      name: "David Barnett"
+      person_id: "pbp-davidbarnett"
+    - role: "Co-Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Co-Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Co-Producer"
+      name: "Leah Dagen &amp; Jimmy Wilson"
+      person_id: "pbp-leahdagenampjimmywilson"
+    - role: "Originating Producer"
+      name: "The Goodman Theatre"
+      person_id: "pbp-thegoodmantheatre"
+  crew:
+    - role: "Production Stage Manager"
+      name: "David Lurie-Perret"
+      person_id: "pbp-davidlurieperret"
+    - role: "Stage Manager"
+      name: "Jillian M Oliver"
+      person_id: "55426"
+    - role: "Production Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+  orchestra:
+    - instrument: "Trumpet"
+      performer: "Marques Carrol"
+      person_id: "pbp-marquescarrol"
+      chair: null
+    - instrument: "Drums"
+      performer: "Robert Dicke"
+      person_id: "pbp-robertdicke"
+      chair: null
+    - instrument: "Piano"
+      performer: "Leandro Varady"
+      person_id: "pbp-leandrovarady"
+      chair: null
+    - instrument: "Upright Bass"
+      performer: "Christopher Merril"
+      person_id: "pbp-christophermerril"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -173,7 +423,7 @@ awards:
     result: "won"
     recipient: "Sean Hayes"
     recipient_type: "person"
-    person_id: null
+    person_id: "99137"
     productions:
       - "Good Night, Oscar"
     production_ids:
@@ -188,7 +438,7 @@ awards:
     result: "nominated"
     recipient: "Rachel Hauck"
     recipient_type: "person"
-    person_id: null
+    person_id: "90844"
     productions:
       - "Good Night, Oscar"
     production_ids:
@@ -203,7 +453,7 @@ awards:
     result: "nominated"
     recipient: "Emilio Sosa"
     recipient_type: "person"
-    person_id: null
+    person_id: "30660"
     productions:
       - "Good Night, Oscar"
     production_ids:
@@ -217,17 +467,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -256,7 +498,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2023-04-07 |
-| Previewed from | — |
+| Previewed from | 2023-04-07 |
+| Previews | 16 |
 | Closed | 2023-08-27 |
 | Performances | 126 |
 | Intermissions | unknown |
@@ -270,39 +513,108 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Alvin Finney | Marchánt Davis |
+| Announcer Voiceover | Thomas Michael Hammond |
+| Bob Sarnoff | Peter Grosz |
+| George Gershwin | John Zdrojeski |
+| Jack Paar | Ben Rappaport |
+| Jane and Helen Voiceover | Stephanie Janssen |
+| June Levant | Emily Bergl |
+| Max Weinbaum | Alex Wyse |
+| Oscar Levant | Sean Hayes |
+| Robert Voiceover | Max Roll |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alvin Finney | Postell Pringle | Understudy/Swing |
+| Bob Sarnoff; Jack Paar | Thomas Michael Hammond | Understudy/Swing |
+| June Levant | Stephanie Janssen | Understudy/Swing |
+| Max Weinbaum; George Gershwin | Sam Bell-Gurwitz | Understudy/Swing |
+| Oscar Levant | Max Roll | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Music Supervisor | Chris Fenwick |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Director | Raz Golden |
+| Director | Lisa Peterson |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Sound Designer | Brandon Reed |
+| Associate Costume Designer | Carina Camacho |
+| Associate Hair & Makeup Designer | Tony Lauro |
+| Associate Lighting Designer | Ken Elliott |
+| Associate Scenic Designer | Mike Kaukl |
+| Associate Sound Designer | Kevin Heard |
+| Costume Design | Emilio Sosa |
+| Lighting Design | Ben Stanton, Carolina Ortiz Herrera |
+| Sound Design | André Pluess |
+| Wig, Hair & Makeup Design | J Jared Janas |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Nia Arrington-Seward |
+| Casting | Stephen Kopel |
+| Co-Producer | Barbara Freitag, Creative Partners Productions, David Barnett, David Shapiro &amp; Mark Losher, James L Nederlander, Jamie deRoy, John Gore Organization, John H. Tyson, Kate Capshaw &amp; Steven Spielberg, Leah Dagen &amp; Jimmy Wilson, Mary Lu Roffe, Patty Baker, Rodney Rigby, Sharon Karmazin, The Forstalls, Universal Theatrical Group |
+| Company Manager | Penelope Daulton |
+| General Press Representative | Aperture Public Relations |
+| Marketing | AKA |
+| Originating Producer | The Goodman Theatre |
+| Press Representative | Adrian Bryan Brown, Faith Maciolek, Jackie Green |
+| Producer | Barbara Whitman, Frank Marshall, Grove Entertainment, Hazy Mills Productions, Rich Entertainment Group &amp; Jeremiah J. Harris, Yonge Street Theatricals |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Props Supervisor | Ray Wetmore |
+| Production Stage Manager | David Lurie-Perret |
+| Stage Manager | Jillian M Oliver |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Robert Dicke |
+| Piano | Leandro Varady |
+| Trumpet | Marques Carrol |
+| Upright Bass | Christopher Merril |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Creative Consultant | Tramell Tillman |
+| Dramaturg | Jacqueline E. Lawton |
+| General Management | Allan Williams, Andrew Joy, Foresight Theatrical |
+| Playwright | Doug Wright |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
+| Set Design | Rachel Hauck |
+| Social Media | Marathon Digital |
+| Vocal Coach | Stan Brown |
 
 ## Box Office
 
@@ -343,18 +655,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

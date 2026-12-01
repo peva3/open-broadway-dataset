@@ -268,6 +268,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Deedee; Girl"
+      performer: "Deedee"
+      person_id: "pbp-deedee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George W. Tuttle"
+      performer: "Walter Greaza"
+      person_id: "109081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pat; Girl"
+      performer: "Patricia Knight"
+      person_id: "87029"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -284,12 +305,28 @@ people:
       role: "composer"
       name: "Michael H Cleary"
       person_id: "78739"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frank Cork"
+      person_id: "35329"
+    - department: "music"
+      role: "Orchestration"
+      name: "Joe Jordan"
+      person_id: "56356"
     - department: "direction"
       role: "director (book staging)"
       name: "Bertram Harrison"
       person_id: "10083"
     - department: "direction"
       role: "choreographer"
+      name: "Johnny Mattison"
+      person_id: "58955"
+    - department: "direction"
+      role: "Staging"
+      name: "Bertram Harrison"
+      person_id: "10083"
+    - department: "direction"
+      role: "Choreography"
       name: "Johnny Mattison"
       person_id: "58955"
     - department: "design"
@@ -304,8 +341,38 @@ people:
       role: "scenic designer"
       name: "Mabel A Buell"
       person_id: "70908"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mabel A Buell"
+      person_id: "70908"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grace Acuri"
+      person_id: "pbp-graceacuri"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jay-Thorp"
+      person_id: "pbp-jaythorp"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles Christie Company"
+      person_id: "16082"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Alfred Cheney Johnston"
+      person_id: "2894"
   producers:
     - role: "producer"
+      name: "J Edmund Byrne"
+      person_id: "49386"
+    - role: "Producer"
+      name: "Albert Bannister"
+      person_id: "2009"
+    - role: "Producer"
       name: "J Edmund Byrne"
       person_id: "49386"
   crew: []
@@ -382,6 +449,7 @@ The cast included Dorothy Stone and her husband, Charles Collins.
 | --- | --- |
 | Opened | 1937-05-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-05-29 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -408,6 +476,8 @@ No pre-Broadway engagement recorded.
 | Ben Yost's Catalina Eight | Robert Arnold |
 | Bill Halliday | Charles Collins |
 | Captain Nordstrom | Charles King |
+| Deedee; Girl | Deedee |
+| George W. Tuttle | Walter Greaza |
 | George W. Tuttle | Walter N Greaza |
 | Girl | Willis Stiles |
 | Girl | Diane Wentworth |
@@ -430,6 +500,7 @@ No pre-Broadway engagement recorded.
 | Mildred | Rosie Moran |
 | Mrs. Alice Wytcherly | Mary Sargent |
 | Pat | Patricia Knight |
+| Pat; Girl | Patricia Knight |
 | Val Tuttle, Jr. | Derek Fairman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -438,10 +509,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Frank Cork |
+| Orchestration | Joe Jordan |
 | composer | Michael H Cleary |
 | musical director | Frank Cork |
 | orchestrator | Joe Jordan |
@@ -450,6 +527,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Johnny Mattison |
+| Staging | Bertram Harrison |
 | choreographer | Johnny Mattison |
 | director (book staging) | Bertram Harrison |
 
@@ -457,6 +536,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks, Charles Christie Company, Grace Acuri, Jay-Thorp |
+| Lighting Design | Alfred Cheney Johnston |
+| Scenic Design | Mabel A Buell |
 | costume designer | Charles Christie Company |
 | lighting designer | Alfred Cheney Johnston |
 | scenic designer | Mabel A Buell |
@@ -465,6 +547,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert Bannister, J Edmund Byrne |
 | producer | J Edmund Byrne |
 
 ## Stage Crew
@@ -479,6 +562,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Arthur Swanstrom |
+| Lyrics | Arthur Swanstrom |
+| Music | Michael H Cleary |
+| Source Material ("The Cat Came Back") | Avery Hopwood, Beula King, Laurence E Johnson |
 | bookwriter | Arthur Swanstrom |
 
 ## Box Office

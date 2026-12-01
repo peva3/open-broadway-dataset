@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-11-03"
   opening: "1990-11-18"
   closing: "1991-06-16"
 counts:
-  previews: null
+  previews: 18
   performances: 241
   intermissions: 1
 runtime_minutes: null
@@ -283,7 +283,236 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Tevye"
+      performer: "Chaim Topol"
+      person_id: "pbp-chaimtopol"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Russian Dancer"
+      performer: "Brian Arsenault"
+      person_id: "12796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Russian Dancer"
+      performer: "Michael Berresse"
+      person_id: "78466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joanne Borts"
+      person_id: "56114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stacey Lynn Brass"
+      person_id: "100743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lisa Cartmell"
+      person_id: "67967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer; Ensemble"
+      performer: "Kenneth M Daigle"
+      person_id: "63394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer; Ensemble"
+      performer: "David Enriquez"
+      person_id: "21708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer; Ensemble"
+      performer: "Craig Gahnz"
+      person_id: "19965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Russian Dancer"
+      performer: "Brian Henry"
+      person_id: "12872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Avram"
+      performer: "Jerry Jarrett"
+      person_id: "54951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer; Ensemble"
+      performer: "Keith Keen"
+      person_id: "62990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mordcha"
+      performer: "David Masters"
+      person_id: "22045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Shandel"
+      performer: "Panchali Null"
+      person_id: "86703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable"
+      performer: "Mike O'Carroll"
+      person_id: "79627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marty Ross"
+      person_id: "75431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fruma-Sarah"
+      performer: "Jeri Sager"
+      person_id: "54769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandma Tzeitel; Shprintze"
+      performer: "Kathy St George"
+      person_id: "62736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Beth Thompson"
+      person_id: "10348"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tevye"
+      performer: "Mark Zeller"
+      person_id: "74850"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Nachum"
+      performer: "Newton Cole"
+      person_id: "84499"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Chris Jamison"
+      person_id: "17721"
+      covers: null
+      start: null
+      end: null
+    - character: "Bielke; Chava; Shprintze"
+      performer: "Stacey Lynn Brass"
+      person_id: "100743"
+      covers: null
+      start: null
+      end: null
+    - character: "Tzeitel"
+      performer: "Lisa Cartmell"
+      person_id: "67967"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Tzeitel"
+      performer: "Judy Dodd"
+      person_id: "60775"
+      covers: null
+      start: null
+      end: null
+    - character: "The Fiddler"
+      performer: "David Enriquez"
+      person_id: "21708"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka"
+      performer: "Brian Henry"
+      person_id: "12872"
+      covers: null
+      start: null
+      end: null
+    - character: "Mendel"
+      performer: "Todd Heughens"
+      person_id: "105231"
+      covers: null
+      start: null
+      end: null
+    - character: "Perchik"
+      performer: "Keith Keen"
+      person_id: "62990"
+      covers: null
+      start: null
+      end: null
+    - character: "Rabbi"
+      performer: "David Masters"
+      person_id: "22045"
+      covers: null
+      start: null
+      end: null
+    - character: "Lazar Wolf"
+      performer: "Mike O'Carroll"
+      person_id: "79627"
+      covers: null
+      start: null
+      end: null
+    - character: "Motel"
+      performer: "David Pevsner"
+      person_id: "22139"
+      covers: null
+      start: null
+      end: null
+    - character: "Avram; Constable; Mordcha"
+      performer: "Marty Ross"
+      person_id: "75431"
+      covers: null
+      start: null
+      end: null
+    - character: "Hodel"
+      performer: "Beth Thompson"
+      person_id: "10348"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde; Yente"
+      performer: "Lou Williford"
+      person_id: "68951"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -311,6 +540,26 @@ people:
       role: "lyricist"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Greene"
+      person_id: "80080"
+    - department: "music"
+      role: "Conductor"
+      name: "Milton Greene"
+      person_id: "80080"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Sheila Walker"
+      person_id: "99659"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Milton Greene"
+      person_id: "80080"
     - department: "direction"
       role: "director/choreographer"
       name: "Jerome Robbins"
@@ -323,6 +572,14 @@ people:
       role: "choreographer (recreation)"
       name: "Sammy Dallas Bayes"
       person_id: "98271"
+    - department: "direction"
+      role: "Original Production Directed and Choreographed"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreography Reproduced"
+      name: "Sammy Bayes"
+      person_id: "98269"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -343,6 +600,22 @@ people:
       role: "hair designer"
       name: "Robert DiNiro"
       person_id: "93984"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert DiNiro"
+      person_id: "93984"
   producers:
     - role: "producer (in association with)"
       name: "\"Pashanel\" A. Deshe"
@@ -353,6 +626,15 @@ people:
     - role: "producer"
       name: "Fran Weissler"
       person_id: "34502"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "PACE Theatrical Group, Inc."
+      person_id: "pbp-pacetheatricalgroupinc"
+    - role: "Associate Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
   crew:
     - role: "stage manager"
       name: "David John O'Brien"
@@ -363,8 +645,29 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "David O'Brien"
+      person_id: "22110"
+    - role: "Assistant Stage Manager"
+      name: "Gwendolyn M Gilliam"
+      person_id: "42443"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jeffrey Wilkins"
+      person_id: "54369"
+      character: "Constable"
+    - role: "Replacement Performer"
+      name: "Gerry Burkhardt"
+      person_id: "40102"
+      character: "Villager"
+    - role: "Replacement Performer"
+      name: "Gary John La Rosa"
+      person_id: "pbp-garyjohnlarosa"
+      character: "Villager; Yussel; Mendel"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1990-11-04"
@@ -588,11 +891,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -631,7 +931,8 @@ The original Broadway production of the show, which opened in 1964, was the firs
 | Field | Value |
 | --- | --- |
 | Opened | 1990-11-18 |
-| Previewed from | — |
+| Previewed from | 1990-11-03 |
+| Previews | 18 |
 | Closed | 1991-06-16 |
 | Performances | 241 |
 | Intermissions | 1 |
@@ -647,14 +948,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Avram | Jerry Jarrett |
 | Bielke | Judy Dodd |
 | Bottle Dancer | Craig Gahnz |
 | Bottle Dancer | Kenneth M Daigle |
+| Bottle Dancer; Ensemble | Craig Gahnz |
+| Bottle Dancer; Ensemble | David Enriquez |
+| Bottle Dancer; Ensemble | Keith Keen |
+| Bottle Dancer; Ensemble | Kenneth M Daigle |
 | Chava | Jennifer Prescott |
+| Constable | Mike O'Carroll |
+| Ensemble | Stacey Lynn Brass |
+| Ensemble | Beth Thompson |
 | Ensemble | Todd Heughens |
 | Ensemble | Brian Henry |
 | Ensemble | Jeri Sager |
+| Ensemble | Joanne Borts |
+| Ensemble | Lisa Cartmell |
 | Ensemble | Lou Williford |
+| Ensemble | Marty Ross |
 | Ensemble | Michael Berresse |
 | Ensemble/Other Roles | Stacey Lynn Brass |
 | Ensemble/Other Roles | Beth Thompson |
@@ -667,11 +979,18 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Marty Ross |
 | Ensemble/Other Roles | Mike O'Carroll |
 | Ensemble/Other Roles | Panchali Null |
+| Ensemble; Fruma-Sarah | Jeri Sager |
+| Ensemble; Russian Dancer | Brian Arsenault |
+| Ensemble; Russian Dancer | Brian Henry |
+| Ensemble; Russian Dancer | Michael Berresse |
+| Ensemble; Shandel | Panchali Null |
 | Fyedka | Ron Bohmer |
 | Golde | Marcia Lewis |
+| Grandma Tzeitel; Shprintze | Kathy St George |
 | Hodel | Tia Riebling |
 | Lazar Wolf | Mark Zeller |
 | Mendel | David Pevsner |
+| Mordcha | David Masters |
 | Motel | Jack Kenny |
 | Nachum | Michael J Farina |
 | Perchik | Gary Schwartz |
@@ -680,6 +999,7 @@ No pre-Broadway engagement recorded.
 | Rabbi | Jerry Matz |
 | Russian Dancer | Brian Arsenault |
 | Shprintze | Kathy St George |
+| Tevye | Chaim Topol |
 | The Fiddler | Stephen Wright |
 | Tzeitel | Sharon Lawrence |
 | Yente | Ruth Jaroslow |
@@ -688,12 +1008,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Avram; Constable; Mordcha | Marty Ross | Understudy/Swing |
+| Bielke; Chava; Shprintze | Stacey Lynn Brass | Understudy/Swing |
+| Fyedka | Brian Henry | Understudy/Swing |
+| Golde; Yente | Lou Williford | Understudy/Swing |
+| Grandma Tzeitel | Judy Dodd | Understudy/Swing |
+| Hodel | Beth Thompson | Understudy/Swing |
+| Lazar Wolf | Mike O'Carroll | Understudy/Swing |
+| Mendel | Todd Heughens | Understudy/Swing |
+| Motel | David Pevsner | Understudy/Swing |
+| Perchik | Keith Keen | Understudy/Swing |
+| Rabbi | David Masters | Understudy/Swing |
+| Swing | Chris Jamison | Understudy/Swing |
+| Swing; Nachum | Newton Cole | Understudy/Swing |
+| Tevye | Mark Zeller | Understudy/Swing |
+| The Fiddler | David Enriquez | Understudy/Swing |
+| Tzeitel | Lisa Cartmell | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Constable | Jeffrey Wilkins | Replacement Performer |
+| Villager | Gerry Burkhardt | Replacement Performer |
+| Villager; Yussel; Mendel | Gary John La Rosa | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Sheila Walker |
+| Conductor | Milton Greene |
+| Music Orchestrations | Don Walker |
+| Musical Director | Milton Greene |
+| Vocal Arrangements | Milton Greene |
 | associate conductor | Sheila Walker |
 | composer | Jerry Bock |
 | lyricist | Sheldon Harnick |
@@ -705,6 +1055,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography Reproduced | Sammy Bayes |
+| Original Production Directed and Choreographed | Jerome Robbins |
 | choreographer (recreation) | Sammy Dallas Bayes |
 | director (recreation) | Ruth Mitchell |
 | director/choreographer | Jerome Robbins |
@@ -713,6 +1065,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Hair Design | Robert DiNiro |
+| Lighting Design | Ken Billington |
+| Scenic Design | Boris Aronson |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Patricia Zipprodt |
 | hair designer | Robert DiNiro |
 | lighting designer | Ken Billington |
@@ -723,6 +1079,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Alecia Parker |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Constance Weinstein |
+| General Manager | Charlotte W Wilcox, Constance Weinstein |
+| General Press Representative | Shirley+Herz+Associates |
+| Producer | Barry &amp; Fran Weissler, PACE Theatrical Group, Inc. |
 | advertising | Inc. Serino Coyne |
 | associate producer | Alecia Parker |
 | casting | Amy Schecter |
@@ -736,6 +1099,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gwendolyn M Gilliam |
+| Production Stage Manager | Martin Gold |
+| Stage Manager | David O'Brien |
 | assistant stage manager | Gwendolyn M Gilliam |
 | production stage manager | Martin Gold |
 | stage manager | David John O'Brien |
@@ -748,6 +1114,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on stories by | Sholom Aleichem |
+| Book | Joseph Stein |
+| Costumes Based on Original Designs by | Patricia Zipprodt |
+| Dance Captain | Newton Cole |
+| Direction Reproduced | Ruth Mitchell |
+| Lyrics | Sheldon Harnick |
+| Music | Jerry Bock |
+| Musical Coordinator | John Monaco |
+| Produced in Association with | A. Deshe, C. Itoh &amp; Co. Ltd, Tokyo Broadcasting System Intl., Inc. |
+| Sholom Aleichem's stories used by special permission of | Arnold Perl |
+| Technical Supervisor | Arthur P Siccardi |
 | bookwriter | Joseph Stein |
 | dance captain | Newton Cole |
 | musical coordinator | John Monaco |
@@ -797,13 +1174,9 @@ In bed with Golde, Tevye pretends to be waking from a nightmare. Golde offers to
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

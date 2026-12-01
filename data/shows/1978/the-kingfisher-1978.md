@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-11-29"
   opening: "1978-12-06"
   closing: "1979-05-13"
 counts:
-  previews: null
+  previews: 9
   performances: 181
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Cecil; Hawkins"
+      performer: "Michael Evans"
+      person_id: "78642"
+      covers: null
+      start: null
+      end: null
+    - character: "Evelyn"
+      performer: "Betty Low"
+      person_id: "10710"
+      covers: null
+      start: null
+      end: null
+    - character: "Hawkins"
+      performer: "Wally Peterson"
+      person_id: "108881"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Lindsay Anderson"
+      person_id: "67848"
+    - department: "direction"
+      role: "Director"
       name: "Lindsay Anderson"
       person_id: "67848"
     - department: "design"
@@ -96,6 +118,22 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Hinks Shimberg"
@@ -103,11 +141,23 @@ people:
     - role: "producer (in association with)"
       name: "John Gale"
       person_id: "57513"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Hinks Shimberg"
+      person_id: "47078"
   crew:
     - role: "production stage manager"
       name: "Bill Weaver"
       person_id: "11315"
     - role: "stage manager"
+      name: "Wally Peterson"
+      person_id: "108881"
+    - role: "Production Stage Manager"
+      name: "Bill Weaver"
+      person_id: "11315"
+    - role: "Stage Manager"
       name: "Wally Peterson"
       person_id: "108881"
   orchestra: []
@@ -141,12 +191,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -172,7 +219,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1978-12-06 |
-| Previewed from | — |
+| Previewed from | 1978-11-29 |
+| Previews | 9 |
 | Closed | 1979-05-13 |
 | Performances | 181 |
 | Intermissions | 0 |
@@ -199,7 +247,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cecil; Hawkins | Michael Evans | Understudy/Swing |
+| Evelyn | Betty Low | Understudy/Swing |
+| Hawkins | Wally Peterson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -209,12 +265,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lindsay Anderson |
 | director | Lindsay Anderson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Alan Tagg |
+| Wig Design | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Thomas Skelton |
 | scenic designer | Alan Tagg |
@@ -224,6 +285,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Marjorie Martin |
+| Company Manager | Rob Wallner |
+| General Manager | Victor Samrock |
+| General Press Representative | Seymour Krawitz |
+| Press Representative | Louise Weiner Ment, Patricia Krawitz |
+| Producer | Elliot Martin, Hinks Shimberg |
 | advertising | Ash  LeDonne |
 | casting | Marjorie Martin |
 | company manager | Robert H Wallner |
@@ -237,6 +305,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bill Weaver |
+| Stage Manager | Wally Peterson |
 | production stage manager | Bill Weaver |
 | stage manager | Wally Peterson |
 
@@ -248,6 +318,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association With | John Gale |
+| Writer | William Douglas Home |
 | playwright | William Douglas Home |
 | theatre owner / operator | David J Cogan |
 
@@ -269,8 +341,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -278,7 +348,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

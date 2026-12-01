@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1938-05-11"
       end: "1939-02-25"
@@ -387,6 +387,167 @@ people:
       start: null
       end: null
       note: null
+    - character: "1st Clerk; Major Domo; Valet de Chambre"
+      performer: "David Jones"
+      person_id: "21893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Clerk; Guest; Justice of Peace"
+      performer: "Arthur Kent"
+      person_id: "7112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Femme de Chambre; Lucinda"
+      performer: "Marie Louise Quevli"
+      person_id: "73583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Lucash"
+      performer: "Morton L Stevens"
+      person_id: "81939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Stenographer; Seronella"
+      performer: "Sylvia Stone"
+      person_id: "102728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Stenographer; 2nd Vendeuse; Rosalina"
+      performer: "Barbara Towne"
+      person_id: "8402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "May Block"
+      person_id: "77567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Edward Brinkmann"
+      person_id: "27724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Genevieve Cooke"
+      person_id: "38087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Ronnie Cunningham"
+      person_id: "95854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Marion Davison"
+      person_id: "74015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Eleanor Fiata"
+      person_id: "29040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Harold Haskin"
+      person_id: "43304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Isabelle Kimpal"
+      person_id: "48984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Nancy Knott"
+      person_id: "83517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Evelyn Lafferty"
+      person_id: "32929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Sonia Larina"
+      person_id: "100528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Marie Monnig"
+      person_id: "73615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Nicolai Popov"
+      person_id: "84756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Shirley F Shaffer"
+      person_id: "99907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Betty Anne Smith"
+      person_id: "pbp-bettyannesmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Harold Taub"
+      person_id: "43446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Nikolas Vasilieff"
+      person_id: "84876"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -399,6 +560,14 @@ people:
       role: "orchestrator"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gene Salzer"
+      person_id: "38032"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -407,6 +576,14 @@ people:
       role: "director (staging)"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Staging"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -419,8 +596,19 @@ people:
       role: "assistant to dwight deere wiman"
       name: "Lina Abarbanell"
       person_id: "67695"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Hambleton"
+      person_id: "57643"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew:
@@ -430,8 +618,18 @@ people:
     - role: "assistant stage manager"
       name: "Elwell Cobb"
       person_id: "30499"
+    - role: "Stage Manager"
+      name: "Edward Mendelsohn"
+      person_id: "28137"
+    - role: "Assistant Stage Manager"
+      name: "Edward Brinkmann"
+      person_id: "27724"
   orchestra:
     - instrument: "harp"
+      performer: "Casper Reardon"
+      person_id: "15257"
+      chair: null
+    - instrument: "Harp"
       performer: "Casper Reardon"
       person_id: "15257"
       chair: null
@@ -491,7 +689,7 @@ sources:
 
 # I Married an Angel
 
-*Original musical · opened 11 May 1938 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 11 May 1938 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -503,11 +701,12 @@ I Married an Angel is a 1938 musical comedy by Rodgers and Hart. It was adapted 
 | --- | --- |
 | Opened | 1938-05-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-02-25 |
 | Performances | 338 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -519,8 +718,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Clerk | David Jones |
+| 1st Clerk; Major Domo; Valet de Chambre | David Jones |
+| 1st Stenographer; 2nd Vendeuse; Rosalina | Barbara Towne |
 | 1st Venduse | Janis Dremann |
+| 2nd Clerk; Guest; Justice of Peace | Arthur Kent |
 | 2nd Stenographer | Sylvia Stone |
+| 2nd Stenographer; Seronella | Sylvia Stone |
 | Angel | Vera Zorina |
 | Anna Murphy | Audrey Christie |
 | Arabella | Diana Gaylen |
@@ -546,22 +749,41 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Ronnie Cunningham |
 | Ensemble/Other Roles | Shirley F Shaffer |
 | Femme de Chambre | Marie Louise Quevli |
+| Femme de Chambre; Lucinda | Marie Louise Quevli |
 | Florabella | Althea Elder |
+| General Lucash | Morton L Stevens |
 | Gentleman of the Ballet | Boris Butleroff |
+| Gentleman of the Ballet | Edward Brinkmann |
+| Gentleman of the Ballet | Harold Haskin |
+| Gentleman of the Ballet | Harold Taub |
 | Gentleman of the Ballet | Jack Quinn |
 | Gentleman of the Ballet | John Marshall |
 | Gentleman of the Ballet | Michael Mann |
 | Gentleman of the Ballet | Milton Barnett |
+| Gentleman of the Ballet | Nicolai Popov |
+| Gentleman of the Ballet | Nikolas Vasilieff |
 | Harry Mischka Szigetti | Walter Slezak |
 | Justice of Peace | Arthur Kent |
+| Lady of the Ballet | Sonia Larina |
 | Lady of the Ballet | Betty Jane Smith |
 | Lady of the Ballet | Virginia Williams |
 | Lady of the Ballet | Bobby Howell |
+| Lady of the Ballet | Eleanor Fiata |
+| Lady of the Ballet | Evelyn Lafferty |
 | Lady of the Ballet | Gedda Petry |
+| Lady of the Ballet | Genevieve Cooke |
 | Lady of the Ballet | Alma Wertley |
+| Lady of the Ballet | Isabelle Kimpal |
+| Lady of the Ballet | Marie Monnig |
+| Lady of the Ballet | Marion Davison |
+| Lady of the Ballet | May Block |
+| Lady of the Ballet | Nancy Knott |
 | Lady of the Ballet | Beatrice Lynn |
 | Lady of the Ballet | Petra Gray |
+| Lady of the Ballet | Ronnie Cunningham |
 | Lady of the Ballet | Ruth Haidt |
+| Lady of the Ballet | Shirley F Shaffer |
+| Lady of the Ballet | Betty Anne Smith |
 | Modiste | Ruth Urban |
 | Olga Madayn | Hene Damur |
 | Peter Mueller | Charles Walters |
@@ -576,10 +798,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Hans Spialek |
+| Musical Director | Gene Salzer |
 | musical director | Gene Salzer |
 | orchestrator | Hans Spialek |
 
@@ -587,6 +815,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Staging | Joshua Logan |
 | choreographer | George Balanchine |
 | director (staging) | Joshua Logan |
 
@@ -594,6 +824,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Hambleton |
+| Scenic Design | Jo Mielziner |
 | assistant to dwight deere wiman | Lina Abarbanell |
 | costume designer | John Hambleton |
 | scenic designer | Jo Mielziner |
@@ -602,6 +834,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | John H. Del Bondio |
+| General Manager | Forrest C Haring |
+| Producer | Dwight Deere Wiman |
 | assistant press representative | Howard Newman |
 | business manager | JH Del Bondio |
 | general manager | Forrest C Haring |
@@ -612,6 +847,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edward Brinkmann |
+| Stage Manager | Edward Mendelsohn |
 | assistant stage manager | Elwell Cobb |
 | stage manager | Edward Mendelsohn |
 
@@ -619,12 +856,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Harp | Casper Reardon |
 | harp | Casper Reardon |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Bird, Snow and Roxy Ballet Costumes Design | Alice Halicka |
+| Book | Lorenz Hart, Richard Rodgers |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
+| Source Material (from a Hungarian Play) | Johann Vaszary |
 | assistant to mr. logan | Carmen Lewis |
 | source material (based on play) | Johann Vaszary |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

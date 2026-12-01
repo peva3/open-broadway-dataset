@@ -172,6 +172,7 @@ sources:
 | --- | --- |
 | Opened | 1977-09-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1977-10-22 |
 | Performances | 44 |
 | Intermissions | 1 |
@@ -200,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

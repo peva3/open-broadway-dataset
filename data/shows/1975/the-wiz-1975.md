@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-12-24"
   opening: "1975-01-05"
   closing: "1979-01-28"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1975-01-05"
       end: "1979-01-28"
@@ -275,7 +275,298 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ben Harney"
+      person_id: "9203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "L Michael Gray"
+      person_id: "64370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Wigfall"
+      person_id: "52301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gregg Burge"
+      person_id: "41931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruth Brisbane"
+      person_id: "97072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ella Mitchell"
+      person_id: "29861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Irene Reid"
+      person_id: "pbp-irenereid"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Theresa Merritt"
+      person_id: "104254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Wiz"
+      performer: "Andre De Shields"
+      person_id: "4528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Weeks"
+      person_id: "1956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Em; Pit Singer"
+      performer: "Tasha Thomas"
+      person_id: "103106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Esther Marrow"
+      person_id: "90565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Deborah Burrell"
+      person_id: "22667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Field Mouse; Munchkin"
+      performer: "Phylicia Rashad"
+      person_id: "89991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Poppy"
+      performer: "Lettie Battle"
+      person_id: "66897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Kalidah"
+      performer: "Phillip Bond"
+      person_id: "89897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Poppy"
+      performer: "Leslie Butler"
+      person_id: "66662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Field Mouse; Kalidah; Munchkin"
+      performer: "Pi Douglass"
+      person_id: "90131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Yellow Brick Road"
+      performer: "Ronald Dunham"
+      person_id: "95749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crow; Emerald City Citizen"
+      performer: "Wendy Edmead"
+      person_id: "109690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Kalidah"
+      performer: "Rodney Green"
+      person_id: "95309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Yellow Brick Road"
+      performer: "Eugene Little"
+      person_id: "32385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Poppy"
+      performer: "Eleanor McCoy"
+      person_id: "29117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crow; Emerald City Citizen; Poppy"
+      performer: "Frances Morgan"
+      person_id: "34762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toto"
+      performer: "Nancy"
+      person_id: "pbp-nancy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Munchkin; Poppy"
+      performer: "Joni Palmer"
+      person_id: "59233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Yellow Brick Road"
+      performer: "John Parks"
+      person_id: "58302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Yellow Brick Road"
+      performer: "Kenneth Scott"
+      person_id: "63448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Kalidah; Tornado"
+      performer: "Evelyn Thomas"
+      person_id: "33018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Kalidah; Munchkin; Winged Monkey"
+      performer: "Andy Torres"
+      person_id: "4911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Field Mouse; Munchkin; Soldier Messenger"
+      performer: "Carl Weaver"
+      person_id: "14410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Field Mouse; Lord High Underling; Uncle Henry"
+      performer: "Ralph Wilcox"
+      person_id: "91227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toto"
+      performer: "Megs"
+      person_id: "pbp-megs"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Addaperle"
+      performer: "Butterfly McQueen"
+      person_id: "13611"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy"
+      performer: "Arnetia Walker"
+      person_id: "6684"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Cynthia Ashby"
+      person_id: "20174"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Otis Sallid"
+      person_id: "86320"
+      covers: null
+      start: null
+      end: null
+    - character: "Glinda"
+      performer: "Phylicia Rashad"
+      person_id: "89991"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Em"
+      performer: "Dee Dee Bridgewater"
+      person_id: "22763"
+      covers: null
+      start: null
+      end: null
+    - character: "Scarecrow"
+      performer: "Pi Douglass"
+      person_id: "90131"
+      covers: null
+      start: null
+      end: null
+    - character: "Addaperle"
+      performer: "Jozella Reed"
+      person_id: "60573"
+      covers: null
+      start: null
+      end: null
+    - character: "Evillene"
+      performer: "Tasha Thomas"
+      person_id: "103106"
+      covers: null
+      start: null
+      end: null
+    - character: "Tinman"
+      performer: "Ralph Wilcox"
+      person_id: "91227"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -295,6 +586,22 @@ people:
       role: "dance music arranger"
       name: "Timothy Graphenreed"
       person_id: "105058"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles H Coleman"
+      person_id: "16392"
+    - department: "music"
+      role: "Musical Director"
+      name: "Thomas Pierson"
+      person_id: "104705"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Charles H Coleman"
+      person_id: "16392"
     - department: "direction"
       role: "choreographer"
       name: "George Faison"
@@ -307,6 +614,18 @@ people:
       role: "assistant to choreographer/dance captain"
       name: "John Parks"
       person_id: "58302"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Faison"
+      person_id: "38704"
+    - department: "direction"
+      role: "Director"
+      name: "Geoffrey Holder"
+      person_id: "38199"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Mikki Powell"
+      person_id: "79673"
     - department: "design"
       role: "costume designer"
       name: "Geoffrey Holder"
@@ -331,8 +650,35 @@ people:
       role: "scenic designer"
       name: "Tom H John"
       person_id: "105423"
+    - department: "design"
+      role: "Costume Design"
+      name: "Geoffrey Holder"
+      person_id: "38199"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom H John"
+      person_id: "105423"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard JC Miller"
+      person_id: "92848"
+    - department: "design"
+      role: "Wig Design"
+      name: "Stanley James"
+      person_id: "100899"
+    - department: "design"
+      role: "Make-Up Supervisor"
+      name: "Stanley James"
+      person_id: "100899"
   producers:
     - role: "producer"
+      name: "Ken Harper"
+      person_id: "63160"
+    - role: "Producer"
       name: "Ken Harper"
       person_id: "63160"
   crew:
@@ -345,8 +691,161 @@ people:
     - role: "wardrobe supervisor"
       name: "Yvonne Stoney"
       person_id: "112443"
+    - role: "Production Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "Stage Manager"
+      name: "Henry Velez"
+      person_id: "46426"
+    - role: "Stage Manager"
+      name: "Jerry Laws"
+      person_id: "54963"
+    - role: "Production Stage Manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Production Stage Manager"
+      name: "Robert D Currie"
+      person_id: "93951"
+    - role: "Stage Manager"
+      name: "Bob Burland"
+      person_id: "11950"
+    - role: "Stage Manager"
+      name: "Donald Christy"
+      person_id: "24202"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ruth Brisbane"
+      person_id: "97072"
+      character: "Addaperle; Evillene"
+    - role: "Replacement Performer"
+      name: "Deborah Burrell"
+      person_id: "22667"
+      character: "Aunt Em"
+    - role: "Replacement Performer"
+      name: "Renee Rose"
+      person_id: "92224"
+      character: "Crow; Emerald City Citizen; Poppy"
+    - role: "Replacement Performer"
+      name: "Phylicia Rashad"
+      person_id: "89991"
+      character: "Emerald City Citizen"
+    - role: "Replacement Performer"
+      name: "Bruce Taylor"
+      person_id: "13253"
+      character: "Emerald City Citizen; Kalidah"
+    - role: "Replacement Performer"
+      name: "Alma Robinson"
+      person_id: "pbp-almarobinson"
+      character: "Emerald City Citizen; Kalidah"
+    - role: "Replacement Performer"
+      name: "Kwame Johnson"
+      person_id: "pbp-kwamejohnson"
+      character: "Emerald City Citizen; Kalidah; The Wiz"
+    - role: "Replacement Performer"
+      name: "Lois Hayes"
+      person_id: "pbp-loishayes"
+      character: "Emerald City Citizen; Munchkin; Poppy"
+    - role: "Replacement Performer"
+      name: "Pat Estwick"
+      person_id: "pbp-patestwick"
+      character: "Emerald City Citizen; Poppy; Dorothy"
+    - role: "Replacement Performer"
+      name: "Kevin Jeff"
+      person_id: "63651"
+      character: "Emerald City Citizen; Winged Monkey"
+    - role: "Replacement Performer"
+      name: "Paul Hoskins"
+      person_id: "pbp-paulhoskins"
+      character: "Emerald City Citizen; Yellow Brick Road"
+    - role: "Replacement Performer"
+      name: "Alvin McDuffie"
+      person_id: "4105"
+      character: "Emerald City Citizen; Yellow Brick Road; Scarecrow"
+    - role: "Replacement Performer"
+      name: "Sam Harkness"
+      person_id: "98101"
+      character: "Field Mouse"
+    - role: "Replacement Performer"
+      name: "Howard Porter"
+      person_id: "47511"
+      character: "Field Mouse; Tinman"
+    - role: "Replacement Performer"
+      name: "John Parks"
+      person_id: "58302"
+      character: "Kalidah"
+    - role: "Replacement Performer"
+      name: "Gayle Turner"
+      person_id: "pbp-gayleturner"
+      character: "Kalidah; Dorothy"
+    - role: "Replacement Performer"
+      name: "Carl Weaver"
+      person_id: "14410"
+      character: "Kalidah; Scarecrow"
+    - role: "Replacement Performer"
+      name: "Ken Page"
+      person_id: "63210"
+      character: "Lion"
+    - role: "Replacement Performer"
+      name: "Michael James Leslie"
+      person_id: "78807"
+      character: "Lion; Lord High Underling"
+    - role: "Replacement Performer"
+      name: "Victor Willis"
+      person_id: "pbp-victorwillis"
+      character: "Lord High Underling; Royal Gatekeeper; Uncle Henry; Lion; The Wiz; Tinman"
+    - role: "Replacement Performer"
+      name: "Leslie Butler"
+      person_id: "66662"
+      character: "Munchkin"
+    - role: "Replacement Performer"
+      name: "Esther Marrow"
+      person_id: "90565"
+      character: "Pit Singer"
+    - role: "Replacement Performer"
+      name: "Janyse M. Singleton"
+      person_id: "pbp-janysemsingleton"
+      character: "Pit Singer; Glinda"
+    - role: "Replacement Performer"
+      name: "DeMarest Grey"
+      person_id: "22532"
+      character: "Pit Singer; Swing"
+    - role: "Replacement Performer"
+      name: "Dyane Harvey"
+      person_id: "25994"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Al Peryman"
+      person_id: "pbp-alperyman"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Carl Hardy"
+      person_id: "pbp-carlhardy"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Christina Kimball"
+      person_id: "pbp-christinakimball"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Carl Hall"
+      person_id: "14286"
+      character: "The Wiz"
+    - role: "Replacement Performer"
+      name: "Wendy Edmead"
+      person_id: "109690"
+      character: "Tornado; Aunt Em"
+    - role: "Replacement Performer"
+      name: "Westy"
+      person_id: "pbp-westy"
+      character: "Toto"
+    - role: "Replacement Performer"
+      name: "Chuck Thorpe"
+      person_id: "18233"
+      character: "Yellow Brick Road"
+    - role: "Replacement Performer"
+      name: "Rodney Green"
+      person_id: "95309"
+      character: "Yellow Brick Road"
 box_office:
   source: null
   first_week: null
@@ -496,11 +995,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -525,7 +1022,7 @@ sources:
 
 # The Wiz
 
-*Original musical · opened 05 January 1975 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 05 January 1975 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -537,12 +1034,13 @@ The 1975 Broadway production was nominated for eight Tony Awards winning seven i
 | Field | Value |
 | --- | --- |
 | Opened | 1975-01-05 |
-| Previewed from | — |
+| Previewed from | 1974-12-24 |
+| Previews | unknown |
 | Closed | 1979-01-28 |
 | Performances | 1,672 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -556,7 +1054,10 @@ No pre-Broadway engagement recorded.
 | Addaperle | Butterfly McQueen |
 | Addaperle | Clarice Taylor |
 | Aunt Em | Tasha Thomas |
+| Aunt Em; Pit Singer | Tasha Thomas |
 | Crow | Wendy Edmead |
+| Crow; Emerald City Citizen | Wendy Edmead |
+| Crow; Emerald City Citizen; Poppy | Frances Morgan |
 | Dorothy | Stephanie Mills |
 | Dorothy | Arnetia Walker |
 | Emerald City Citizen | Eleanor McCoy |
@@ -564,8 +1065,24 @@ No pre-Broadway engagement recorded.
 | Emerald City Citizen | Leslie Butler |
 | Emerald City Citizen | Phillip Bond |
 | Emerald City Citizen | Rodney Green |
+| Emerald City Citizen; Kalidah | Phillip Bond |
+| Emerald City Citizen; Kalidah | Rodney Green |
+| Emerald City Citizen; Kalidah; Munchkin; Winged Monkey | Andy Torres |
+| Emerald City Citizen; Kalidah; Tornado | Evelyn Thomas |
+| Emerald City Citizen; Munchkin; Poppy | Joni Palmer |
+| Emerald City Citizen; Poppy | Eleanor McCoy |
+| Emerald City Citizen; Poppy | Leslie Butler |
+| Emerald City Citizen; Poppy | Lettie Battle |
+| Emerald City Citizen; Yellow Brick Road | Eugene Little |
+| Emerald City Citizen; Yellow Brick Road | John Parks |
+| Emerald City Citizen; Yellow Brick Road | Kenneth Scott |
+| Emerald City Citizen; Yellow Brick Road | Ronald Dunham |
 | Evillene | Mabel King |
 | Field Mouse | Phylicia Ayers Allen |
+| Field Mouse; Kalidah; Munchkin | Pi Douglass |
+| Field Mouse; Lord High Underling; Uncle Henry | Ralph Wilcox |
+| Field Mouse; Munchkin | Phylicia Rashad |
+| Field Mouse; Munchkin; Soldier Messenger | Carl Weaver |
 | Glinda | Dee Dee Bridgewater |
 | Kalidah | Evelyn Thomas |
 | Kalidah | Andy Torres |
@@ -582,8 +1099,22 @@ No pre-Broadway engagement recorded.
 | Poppy | Lettie Battle |
 | Royal Gatekeeper | Danny Beard |
 | Scarecrow | Hinton Battle |
+| The Wiz | Andre De Shields |
 | Tinman | Tiger Haynes |
+| Toto | Megs |
+| Toto | Nancy |
 | Uncle Henry | Ralph Wilcox |
+| Unnamed role | Theresa Merritt |
+| Unnamed role | Alan Weeks |
+| Unnamed role | Deborah Burrell |
+| Unnamed role | Ella Mitchell |
+| Unnamed role | Gregg Burge |
+| Unnamed role | James Wigfall |
+| Unnamed role | L Michael Gray |
+| Unnamed role | Esther Marrow |
+| Unnamed role | Ben Harney |
+| Unnamed role | Ruth Brisbane |
+| Unnamed role | Irene Reid |
 | Yellow Brick Road | Eugene Little |
 | Yellow Brick Road | John Parks |
 | Yellow Brick Road | Kenneth Scott |
@@ -593,12 +1124,64 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Addaperle | Butterfly McQueen | Understudy/Swing |
+| Addaperle | Jozella Reed | Understudy/Swing |
+| Aunt Em | Dee Dee Bridgewater | Understudy/Swing |
+| Dorothy | Arnetia Walker | Understudy/Swing |
+| Evillene | Tasha Thomas | Understudy/Swing |
+| Glinda | Phylicia Rashad | Understudy/Swing |
+| Scarecrow | Pi Douglass | Understudy/Swing |
+| Swing | Cynthia Ashby | Understudy/Swing |
+| Swing | Otis Sallid | Understudy/Swing |
+| Tinman | Ralph Wilcox | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Addaperle; Evillene | Ruth Brisbane | Replacement Performer |
+| Aunt Em | Deborah Burrell | Replacement Performer |
+| Crow; Emerald City Citizen; Poppy | Renee Rose | Replacement Performer |
+| Emerald City Citizen | Phylicia Rashad | Replacement Performer |
+| Emerald City Citizen; Kalidah | Bruce Taylor | Replacement Performer |
+| Emerald City Citizen; Kalidah | Alma Robinson | Replacement Performer |
+| Emerald City Citizen; Kalidah; The Wiz | Kwame Johnson | Replacement Performer |
+| Emerald City Citizen; Munchkin; Poppy | Lois Hayes | Replacement Performer |
+| Emerald City Citizen; Poppy; Dorothy | Pat Estwick | Replacement Performer |
+| Emerald City Citizen; Winged Monkey | Kevin Jeff | Replacement Performer |
+| Emerald City Citizen; Yellow Brick Road | Paul Hoskins | Replacement Performer |
+| Emerald City Citizen; Yellow Brick Road; Scarecrow | Alvin McDuffie | Replacement Performer |
+| Field Mouse | Sam Harkness | Replacement Performer |
+| Field Mouse; Tinman | Howard Porter | Replacement Performer |
+| Kalidah | John Parks | Replacement Performer |
+| Kalidah; Dorothy | Gayle Turner | Replacement Performer |
+| Kalidah; Scarecrow | Carl Weaver | Replacement Performer |
+| Lion | Ken Page | Replacement Performer |
+| Lion; Lord High Underling | Michael James Leslie | Replacement Performer |
+| Lord High Underling; Royal Gatekeeper; Uncle Henry; Lion; The Wiz; Tinman | Victor Willis | Replacement Performer |
+| Munchkin | Leslie Butler | Replacement Performer |
+| Pit Singer | Esther Marrow | Replacement Performer |
+| Pit Singer; Glinda | Janyse M. Singleton | Replacement Performer |
+| Pit Singer; Swing | DeMarest Grey | Replacement Performer |
+| Swing | Dyane Harvey | Replacement Performer |
+| Swing | Al Peryman | Replacement Performer |
+| Swing | Carl Hardy | Replacement Performer |
+| Swing | Christina Kimball | Replacement Performer |
+| The Wiz | Carl Hall | Replacement Performer |
+| Tornado; Aunt Em | Wendy Edmead | Replacement Performer |
+| Toto | Westy | Replacement Performer |
+| Yellow Brick Road | Chuck Thorpe | Replacement Performer |
+| Yellow Brick Road | Rodney Green | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Charles H Coleman, Thomas Pierson |
+| Orchestrations | Harold Wheeler |
+| Vocal Arrangements | Charles H Coleman |
 | composer (additional) | Luther Vandross |
 | dance music arranger | Timothy Graphenreed |
 | lyricist | Charlie Smalls |
@@ -608,6 +1191,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Mikki Powell |
+| Choreographer | George Faison |
+| Director | Geoffrey Holder |
 | assistant to choreographer/dance captain | John Parks |
 | choreographer | George Faison |
 | director | Gilbert Moses III |
@@ -616,6 +1202,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Geoffrey Holder |
+| Lighting Design | Tharon Musser |
+| Make-Up Supervisor | Stanley James |
+| Scenic Design | Tom H John |
+| Sound Design | Richard JC Miller |
+| Wig Design | Stanley James |
 | costume designer | Geoffrey Holder |
 | lighting designer | Tharon Musser |
 | make-up designer | Stanley James |
@@ -627,6 +1219,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Casting | Johnson Liff Associates |
+| Company Manager | Susan Bell |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Associate | Patt Dale |
+| Press Representative | Sandra Manley |
+| Producer | Ken Harper |
 | advertising | Matthew Serino |
 | casting | Johnson Liff Associates |
 | company manager | Susan Bell |
@@ -640,6 +1240,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles Blackwell, Robert D Currie, Thomas A Kelly |
+| Stage Manager | Bob Burland, Donald Christy, Henry Velez, Jerry Laws |
 | production stage manager | Robert Currie |
 | stage manager | Henry Velez |
 | wardrobe supervisor | Yvonne Stoney |
@@ -652,6 +1254,25 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Emerald City Ballet (Pssst)" music | Timothy Graphenreed |
+| "Emerald City Ballet (Pssst)" music and lyrics | George Faison |
+| "Everybody Rejoice" music and lyrics by | Luther Vandross |
+| Animal Trainer | Dawn Animal Agency, Inc. |
+| Assistant to Mr. Faison | John Parks |
+| Assistant to Mr. John | Jack Brown |
+| Assistant to Ms. Musser | Richard Winkler |
+| Based on <i>The Wonderful Wizard of Oz</i> by | L Frank Baum |
+| Book | William F Brown |
+| Dance Arrangements | Timothy Graphenreed |
+| Lyrics | Charlie Smalls |
+| Magic Consultant | Steve Rodman |
+| Manager | Jose Véga |
+| Music | Charlie Smalls |
+| Music Coordinator | Earl Shendell |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
+| Poster Design | Milton Glazer |
+| Production Photographer | Martha Swope |
+| Special Effects | Ronald Vitelli |
 | bookwriter | William F Brown |
 | manager | Jose Véga |
 | musical coordinator | Earl Shendell |
@@ -695,14 +1316,13 @@ Seeing a green glow in the distance, they continue their journey to the Emerald 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

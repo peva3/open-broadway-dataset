@@ -352,7 +352,94 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Georgia Reed"
+      person_id: "pbp-georgiareed"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Virginia Martin"
+      person_id: "107955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ray Mason"
+      person_id: "91576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Zimmerman"
+      performer: "Mark Allen"
+      person_id: "74562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Tony"
+      performer: "Herbert Fields"
+      person_id: "46593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Shore Patrol"
+      performer: "Skeet Guenther"
+      person_id: "100378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Camera Man; Singer"
+      performer: "Ray Mason"
+      person_id: "91576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; The Duchess"
+      performer: "Karen Shepard"
+      person_id: "61834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native Girl; Singer"
+      performer: "Nancy Walters"
+      person_id: "83613"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dinky"
+      performer: "Frank Conville"
+      person_id: "35323"
+      covers: null
+      start: null
+      end: null
+    - character: "Spud"
+      performer: "Ed Hanley"
+      person_id: "26572"
+      covers: null
+      start: null
+      end: null
+    - character: "Wynne"
+      performer: "Virginia Martin"
+      person_id: "107955"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Bill Kelley"
+      performer: "Ray Mason"
+      person_id: "91576"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -376,6 +463,18 @@ people:
       role: "musical director"
       name: "Salvatore Dell'Isola"
       person_id: "98017"
+    - department: "music"
+      role: "Musical and Choral Director"
+      name: "Salvatore Dell'Isola"
+      person_id: "98017"
+    - department: "music"
+      role: "Dance Music Devised by"
+      name: "Roger Adams"
+      person_id: "95337"
+    - department: "music"
+      role: "Additional Dance Music"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "casting director"
       name: "Jack Lenny"
@@ -392,6 +491,18 @@ people:
       role: "choreographer"
       name: "Tony Charmoli"
       person_id: "105861"
+    - department: "direction"
+      role: "Staging"
+      name: "Fred F Finklehoffe"
+      person_id: "36396"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tony Charmoli"
+      person_id: "105861"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Jack Lenny"
+      person_id: "50415"
     - department: "design"
       role: "make-up designer"
       name: "Ernest Adler"
@@ -404,16 +515,84 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Hair Styling"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "Howard Hoyt"
       person_id: "47435"
+    - role: "Producer"
+      name: "Fred F Finklehoffe"
+      person_id: "36396"
+    - role: "Producer"
+      name: "Howard Hoyt"
+      person_id: "47435"
+    - role: "Producer"
+      name: "Reginald Hammerstein"
+      person_id: "92043"
   crew:
     - role: "stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "Stage Manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Vivian Dandridge"
+      person_id: "108135"
+      character: "Chipolata"
+    - role: "Replacement Performer"
+      name: "Karen Shepard"
+      person_id: "61834"
+      character: "Chipolata"
+    - role: "Replacement Performer"
+      name: "Larry Howard"
+      person_id: "64724"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Parker Wilson"
+      person_id: "86745"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Dorothy Dunau"
+      person_id: "pbp-dorothydunau"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Juan Anduze"
+      person_id: "pbp-juananduze"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Rosemary Gaines"
+      person_id: "96278"
+      character: "Native Girl"
+    - role: "Replacement Performer"
+      name: "Sheldon Ossosky"
+      person_id: "99687"
+      character: "Shore Patrol"
+    - role: "Replacement Performer"
+      name: "Betty Graber"
+      person_id: "pbp-bettygraber"
+      character: "Singer"
 box_office:
   source: null
   first_week: null
@@ -443,11 +622,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -483,6 +660,7 @@ The original Broadway production opened April 18, 1955, and ran for 176 performa
 | --- | --- |
 | Opened | 1955-04-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-09-17 |
 | Performances | 176 |
 | Intermissions | 1 |
@@ -499,6 +677,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Admiral Pottles | Will Hussung |
+| Camera Man; Singer | Ray Mason |
+| Captain Zimmerman | Mark Allen |
 | Captain Zimmerman | "I" Mark Allen |
 | Chipolata | Thelma Carpenter |
 | Dancer | Skeet Guenther |
@@ -519,11 +699,13 @@ No pre-Broadway engagement recorded.
 | Dancer | Patricia White |
 | Dancer | Patty Fitzsimmons |
 | Dancer | Sandi Bonner |
+| Dancer; Shore Patrol | Skeet Guenther |
 | Dinky | Lew Parker |
 | Elsey | Betty Kean |
 | Joe Mancinni | Mike Kellin |
 | Lt. Bill Kelley | Mark Dawson |
 | Lucia | Betty George |
+| Native Girl; Singer | Nancy Walters |
 | Pizza Cart Man | Frank Conville |
 | Russ | Ed Hanley |
 | Singer | Thelma Dare |
@@ -541,20 +723,47 @@ No pre-Broadway engagement recorded.
 | Singer | Michael King |
 | Singer | Nancy Walters |
 | Singer | Ray Mason |
+| Singer; The Duchess | Karen Shepard |
+| Singer; Tony | Herbert Fields |
 | Spud | Gabriel Dell |
 | Tommy | Bill Costin |
+| Unnamed role | Virginia Martin |
+| Unnamed role | Ray Mason |
+| Unnamed role | Georgia Reed |
 | Wynne | Jane Kean |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dinky | Frank Conville | Understudy/Swing |
+| Lt. Bill Kelley | Ray Mason | Understudy/Swing |
+| Spud | Ed Hanley | Understudy/Swing |
+| Wynne | Virginia Martin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chipolata | Vivian Dandridge | Replacement Performer |
+| Chipolata | Karen Shepard | Replacement Performer |
+| Dancer | Larry Howard | Replacement Performer |
+| Dancer | Parker Wilson | Replacement Performer |
+| Dancer | Dorothy Dunau | Replacement Performer |
+| Dancer | Juan Anduze | Replacement Performer |
+| Native Girl | Rosemary Gaines | Replacement Performer |
+| Shore Patrol | Sheldon Ossosky | Replacement Performer |
+| Singer | Betty Graber | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Dance Music | Donald Pippin |
+| Dance Music Devised by | Roger Adams |
+| Musical and Choral Director | Salvatore Dell'Isola |
 | dance music | Roger Adams |
 | dance music (additional) | Donald Pippin |
 | lyricist | Dan Shapiro |
@@ -565,6 +774,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Jack Lenny |
+| Choreographer | Tony Charmoli |
+| Staging | Fred F Finklehoffe |
 | casting director | Jack Lenny |
 | choreographer | Tony Charmoli |
 | director | John C Wilson |
@@ -574,6 +786,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Hair Styling | Ernest Adler |
+| Lighting Design | George Jenkins |
+| Make-Up Design | Ernest Adler |
+| Scenic Design | George Jenkins |
 | costume designer | Miles White |
 | lighting designer | George Jenkins |
 | make-up designer | Ernest Adler |
@@ -582,6 +799,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Jesse Long |
+| General Press Representative | George Ross |
+| Producer | Fred F Finklehoffe, Howard Hoyt, Reginald Hammerstein |
 | general manager | Jesse Long |
 | general press representative | George Ross |
 | producer | Howard Hoyt |
@@ -590,6 +810,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Herman Shapiro |
 | stage manager | Herman Shapiro |
 
 ## Orchestra
@@ -600,6 +821,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Eddie Davis, Guy Bolton |
+| Lyrics | Dan Shapiro |
+| Music | Sammy Fain |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Uncredited Show Doctoring | Jerome Robbins |
+| Vocal and Orchestral Arrangements | Don Walker |
 | assistant to mr. charmoli | Gloria Hamilton |
 | assistant to mr. finklehoffe | Edward Clarke Lilley |
 | assistant to mr. hoyt | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -632,14 +859,13 @@ With the help of her sister and his buddies, Wynne and Bill eventually find a wa
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

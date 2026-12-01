@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Joshua Winslow, Jr."
+      performer: "Frankie Thomas"
+      person_id: "pbp-frankiethomas"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,8 +122,16 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -126,6 +141,9 @@ people:
     - role: "producer (in association with)"
       name: "Joseph F Loewl"
       person_id: "59580"
+    - role: "Producer"
+      name: "Jay Richard Kennedy"
+      person_id: "53343"
   crew: []
   orchestra: []
   replacements: []
@@ -191,6 +209,7 @@ sources:
 | --- | --- |
 | Opened | 1941-04-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-04-05 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -211,6 +230,7 @@ No pre-Broadway engagement recorded.
 | Horace Payne | Raymond Greenleaf |
 | Joshua Winslow | Jay Fassett |
 | Joshua Winslow, Jr. | Frank M. Thomas Jr. |
+| Joshua Winslow, Jr. | Frankie Thomas |
 | Keith Evans | Edwin Gordon |
 | Lulu | Rachel Sewall |
 | Maid | Julann Coffrey |
@@ -224,6 +244,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -232,18 +256,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jay Richard Kennedy |
 | producer | Jay Richard Kennedy |
 | producer (in association with) | Joseph F Loewl |
 
@@ -259,6 +286,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association With | Joseph F Loewl |
+| Produced in Association with | Alfred Bloomingdale |
+| Writer | Abby Merchant |
 | playwright | Abby Merchant |
 
 ## Box Office

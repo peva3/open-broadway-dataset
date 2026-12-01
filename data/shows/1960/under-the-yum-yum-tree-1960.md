@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1960-11-14"
   opening: "1960-11-16"
   closing: "1961-04-15"
 counts:
-  previews: null
+  previews: 2
   performances: 173
   intermissions: 0
 runtime_minutes: null
@@ -73,6 +73,10 @@ people:
       role: "director"
       name: "Joseph Anthony"
       person_id: "59389"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Anthony"
+      person_id: "59389"
     - department: "design"
       role: "scenic designer"
       name: "Oliver Smith"
@@ -85,8 +89,26 @@ people:
       role: "costume designer"
       name: "Ray Diffen"
       person_id: "91501"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ray Diffen"
+      person_id: "91501"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
+    - role: "Producer"
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
@@ -94,6 +116,12 @@ people:
       name: "Bill Ross"
       person_id: "11259"
     - role: "stage manager"
+      name: "Charles Forsythe"
+      person_id: "16294"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
       name: "Charles Forsythe"
       person_id: "16294"
   orchestra: []
@@ -130,7 +158,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -166,7 +193,8 @@ The film is based on the Broadway play of the same name by Lawrence Roman that f
 | Field | Value |
 | --- | --- |
 | Opened | 1960-11-16 |
-| Previewed from | — |
+| Previewed from | 1960-11-14 |
+| Previews | 2 |
 | Closed | 1961-04-15 |
 | Performances | 173 |
 | Intermissions | 0 |
@@ -194,6 +222,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,12 +234,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ray Diffen |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | Ray Diffen |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
@@ -216,6 +252,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Abner D Klipstein, John L Toohey |
+| Producer | Frederick Brisson, Roger L Stevens |
 | press representative | John L Toohey |
 | producer | Roger L Stevens |
 
@@ -223,6 +261,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Charles Forsythe |
 | production stage manager | Bill Ross |
 | stage manager | Charles Forsythe |
 
@@ -234,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lawrence Roman |
 | playwright | Lawrence Roman |
 
 ## Box Office
@@ -256,7 +297,6 @@ Hogan does his best to prevent David and Robin from consummating their relations
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-04-08"
   opening: "1968-04-10"
   closing: "1969-04-26"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1968-04-10"
       end: "1969-04-26"
@@ -219,7 +219,225 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nellie Cohan"
+      performer: "Betty Ann Grove"
+      person_id: "10460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose; Dog Trainer; Second Pianist"
+      performer: "Loni Ackerman"
+      person_id: "68476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fay Templeteon; Draper's Assistant; Wardrobe Lady"
+      performer: "Jacqueline Alloway"
+      person_id: "50922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Red Deer; First Little Girl; Little Girl in Templeton scene; Sharpshooter's Assistant"
+      performer: "Susan Batson"
+      person_id: "102027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie; Sharpshooter; Stage Manager"
+      performer: "Gene Castle"
+      person_id: "37912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Harris; Bell Ringer; Violinist"
+      performer: "Harvey Evans"
+      person_id: "44563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Grimaldi; Mrs. Baker; Flamethrower's Assistant"
+      performer: "Janie Sell"
+      person_id: "53017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Living Statue; Secretary"
+      performer: "Jonelle Allen"
+      person_id: "59224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Living Statue; Pushcart Girl"
+      performer: "Karin Baker"
+      person_id: "61862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Pushcart Boy"
+      performer: "Bill Brandon"
+      person_id: "11053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben; Dr. Webb; E.F. Albee; Living Statue; Mayor"
+      performer: "Roger Braun"
+      person_id: "95357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bell Ringer; Louis Behman; Templeton Manager; Vendor"
+      performer: "Danny Carroll"
+      person_id: "21153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor; Congressman; Dog Trainer; Louie; Stagehand"
+      performer: "James Dybas"
+      person_id: "51437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Second Little Girl"
+      performer: "Patti Mariano"
+      person_id: "87356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ma Templeton; Ventriloquist"
+      performer: "Angela Martin"
+      person_id: "4970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dockhand; Draper; Drummer; First Policeman; Judge Anspacher; Man on Street"
+      performer: "John Mineo"
+      person_id: "58173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Bell Ringer; First Pianist; Piano Player"
+      performer: "Scott Salmon"
+      person_id: "99052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Living Statue; Pushcart Girl"
+      performer: "Kathie Savage"
+      person_id: "62430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buck and Winger; Designer's Assistant; Frankie; Sailor"
+      performer: "Alan Weeks"
+      person_id: "1956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Accordionist; Alderman; Bell Ringer; Director; Flamethrower; Saxophonist; Ship's Captain"
+      performer: "Ronald Young"
+      person_id: "95829"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fay Templeteon"
+      performer: "Jonelle Allen"
+      person_id: "59224"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes Nolan; Nellie Cohan"
+      performer: "Karin Baker"
+      person_id: "61862"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing Boy"
+      performer: "Bob Becker"
+      person_id: "11930"
+      covers: null
+      start: null
+      end: null
+    - character: "E.F. Albee"
+      performer: "Bill Brandon"
+      person_id: "11053"
+      covers: null
+      start: null
+      end: null
+    - character: "Director"
+      performer: "Roger Braun"
+      person_id: "95357"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry Cohan"
+      performer: "Danny Carroll"
+      person_id: "21153"
+      covers: null
+      start: null
+      end: null
+    - character: "George M. Cohan"
+      performer: "Jerry Dodge"
+      person_id: "54917"
+      covers: null
+      start: null
+      end: null
+    - character: "Walt"
+      performer: "James Dybas"
+      person_id: "51437"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing Girl"
+      performer: "Katherine Hull"
+      person_id: "62291"
+      covers: null
+      start: null
+      end: null
+    - character: "Josie Cohan"
+      performer: "Patti Mariano"
+      person_id: "87356"
+      covers: null
+      start: null
+      end: null
+    - character: "Mme. Grimaldi"
+      performer: "Angela Martin"
+      person_id: "4970"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis Behman; Sam Harris; Willie"
+      performer: "John Mineo"
+      person_id: "58173"
+      covers: null
+      start: null
+      end: null
+    - character: "Ethel Levey"
+      performer: "Kathie Savage"
+      person_id: "62430"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -247,8 +465,36 @@ people:
       role: "assistant conductor"
       name: "Robert Stanley"
       person_id: "94835"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Robert Stanley"
+      person_id: "94835"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "direction"
       role: "director/choreographer"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Choreographer"
       name: "Joe Layton"
       person_id: "56380"
     - department: "design"
@@ -267,8 +513,33 @@ people:
       role: "scenic designer"
       name: "Tom John"
       person_id: "105457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom H John"
+      person_id: "105423"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
+      name: "Lorin E Price"
+      person_id: "68667"
+    - role: "Producer"
+      name: "David Black"
+      person_id: "21551"
+    - role: "Producer"
+      name: "Konrad Matthaei"
+      person_id: "64098"
+    - role: "Producer"
       name: "Lorin E Price"
       person_id: "68667"
   crew:
@@ -278,6 +549,15 @@ people:
     - role: "stage manager"
       name: "Tony Manzi"
       person_id: "105924"
+    - role: "Stage Manager"
+      name: "Tony Manzi"
+      person_id: "105924"
+    - role: "Assistant Stage Manager"
+      name: "Lee Welling"
+      person_id: "65762"
+    - role: "Assistant Stage Manager"
+      name: "William Falkner"
+      person_id: "pbp-williamfalkner"
   orchestra: []
   replacements: []
 box_office:
@@ -339,11 +619,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -368,7 +646,7 @@ sources:
 
 # George M!
 
-*Original musical · opened 10 April 1968 at the Palace Theatre (Broadway), New York*
+*Original musical · opened 10 April 1968 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -380,12 +658,13 @@ The story covers the period from the late 1880s until 1937 and focuses on Cohan'
 | Field | Value |
 | --- | --- |
 | Opened | 1968-04-10 |
-| Previewed from | — |
+| Previewed from | 1968-04-08 |
+| Previews | unknown |
 | Closed | 1969-04-26 |
 | Performances | 433 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -396,9 +675,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Accordionist; Alderman; Bell Ringer; Director; Flamethrower; Saxophonist; Ship's Captain | Ronald Young |
 | Acrobat | Scotty Salmon |
+| Acrobat; Bell Ringer; First Pianist; Piano Player | Scott Salmon |
+| Acrobat; Pushcart Boy | Bill Brandon |
+| Acrobat; Second Little Girl | Patti Mariano |
+| Actor; Congressman; Dog Trainer; Louie; Stagehand | James Dybas |
 | Agnes Nolan | Jill O'Hara |
+| Bell Ringer; Louis Behman; Templeton Manager; Vendor | Danny Carroll |
+| Ben; Dr. Webb; E.F. Albee; Living Statue; Mayor | Roger Braun |
+| Buck and Winger; Designer's Assistant; Frankie; Sailor | Alan Weeks |
 | Congressman | James Dybas |
+| Dockhand; Draper; Drummer; First Policeman; Judge Anspacher; Man on Street | John Mineo |
 | Dr. Webb | Roger Braun |
 | Ensemble/Other Roles | Angela Martin |
 | Ensemble/Other Roles | Jacqueline Alloway |
@@ -407,33 +695,67 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Loni Ackerman |
 | Ensemble/Other Roles | Ronald Young |
 | Ethel Levey | Jamie Donnelly |
+| Fay Templeteon; Draper's Assistant; Wardrobe Lady | Jacqueline Alloway |
 | George M. Cohan | Joel Grey |
 | Jerry Cohan | Jerry Dodge |
 | Josie Cohan | Bernadette Peters |
 | Little Girl in Templeton scene | Susan Batson |
 | Living Statue | Jonelle Allen |
 | Living Statue | Karin Baker |
+| Living Statue; Pushcart Girl | Karin Baker |
+| Living Statue; Pushcart Girl | Kathie Savage |
+| Living Statue; Secretary | Jonelle Allen |
+| Ma Templeton; Ventriloquist | Angela Martin |
 | Man on Street | John Mineo |
+| Mme. Grimaldi; Mrs. Baker; Flamethrower's Assistant | Janie Sell |
+| Mrs. Red Deer; First Little Girl; Little Girl in Templeton scene; Sharpshooter's Assistant | Susan Batson |
+| Nellie Cohan | Betty Ann Grove |
 | Nellie Grove | Betty Ann Grove |
 | Pushcart Boy | Bill Brandon |
+| Rose; Dog Trainer; Second Pianist | Loni Ackerman |
 | Sailor | Alan Weeks |
+| Sam Harris; Bell Ringer; Violinist | Harvey Evans |
 | Second Little Girl | Patti Mariano |
 | Sharpshooter | Gene Castle |
 | Swing Boy | Bob Becker |
 | Swing Girl | Katherine Hull |
 | Templeton Manager | Danny Carroll |
 | Violinist | Harvey Evans |
+| Willie; Sharpshooter; Stage Manager | Gene Castle |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes Nolan; Nellie Cohan | Karin Baker | Understudy/Swing |
+| Director | Roger Braun | Understudy/Swing |
+| E.F. Albee | Bill Brandon | Understudy/Swing |
+| Ethel Levey | Kathie Savage | Understudy/Swing |
+| Fay Templeteon | Jonelle Allen | Understudy/Swing |
+| George M. Cohan | Jerry Dodge | Understudy/Swing |
+| Jerry Cohan | Danny Carroll | Understudy/Swing |
+| Josie Cohan | Patti Mariano | Understudy/Swing |
+| Louis Behman; Sam Harris; Willie | John Mineo | Understudy/Swing |
+| Mme. Grimaldi | Angela Martin | Understudy/Swing |
+| Swing Boy | Bob Becker | Understudy/Swing |
+| Swing Girl | Katherine Hull | Understudy/Swing |
+| Walt | James Dybas | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Robert Stanley |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Jay Blackton |
+| Musical Supervisor | Laurence Rosenthal |
+| Vocal Arrangements | Jay Blackton |
 | assistant conductor | Robert Stanley |
 | composer | George M Cohan |
 | composer/lyricist (revisions) | Mary Cohan |
@@ -445,12 +767,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Joe Layton |
+| Director | Joe Layton |
 | director/choreographer | Joe Layton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Hair Design | Ronald Demann |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Tom H John |
 | costume designer | Freddy Wittop |
 | hair designer | Ronald De Mann |
 | lighting designer | Martin Aronstein |
@@ -460,6 +788,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Casting | Carol Capelletti |
+| Company Manager | R. Tyler Gatchell, Jr. |
+| General Manager | Allentuck Azenberg, and Wolsk |
+| Press Representative | Frank Goodman, Martin Shwartz |
+| Producer | David Black, Konrad Matthaei, Lorin E Price |
 | advertising | Fred Golden |
 | casting | Carol Capelletti |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -472,6 +806,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lee Welling, William Falkner |
+| Stage Manager | Tony Manzi |
 | assistant stage manager | Lee Welling |
 | stage manager | Tony Manzi |
 
@@ -483,6 +819,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animals | Animal Talent Scouts, Inc. |
+| Book | Francine Pascal, John Pascal, Michael Stewart |
+| Head Music Copyist | Thomas Brown |
+| Lyrics | George M Cohan |
+| Lyrics and music revision | Mary Cohan |
+| Music | George M Cohan |
+| Production Supervisor | Jose Véga |
 | assistant to mr. layton | Wakefield Poole |
 | bookwriter | Michael Stewart |
 | production assistant | Paula Lorge |
@@ -517,14 +860,13 @@ George's career soars higher and higher.  He is now a producer, and he and his p
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

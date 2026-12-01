@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1938-03-01"
       end: null
@@ -317,6 +317,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Remi Martell"
+      person_id: "92103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "June Carroll"
+      person_id: "61393"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -333,8 +347,19 @@ people:
       role: "costume designer"
       name: "Billy Livingston"
       person_id: "11564"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mercedes"
+      person_id: "pbp-mercedes"
+    - department: "design"
+      role: "Costume Design"
+      name: "Billy Livingston"
+      person_id: "11564"
   producers:
     - role: "producer"
+      name: "Elsa Maxwell"
+      person_id: "30254"
+    - role: "Producer"
       name: "Elsa Maxwell"
       person_id: "30254"
   crew: []
@@ -395,7 +420,7 @@ sources:
 
 # Who's Who
 
-*Unknown · opened 01 March 1938 at the Hudson Theatre (Broadway), New York*
+*Unknown · opened 01 March 1938 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -403,11 +428,12 @@ sources:
 | --- | --- |
 | Opened | 1938-03-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -443,6 +469,7 @@ No pre-Broadway engagement recorded.
 | Performer | Johnnie Tunsill |
 | Performer | Joseph Beale |
 | Performer | June Blair |
+| Performer | June Carroll |
 | Performer | June Sillman |
 | Performer | Kirk Alyn |
 | Performer | Leone Sousa |
@@ -457,6 +484,7 @@ No pre-Broadway engagement recorded.
 | Performer | Rags Ragland |
 | Performer | Ray Clarke |
 | Performer | Remi Martel |
+| Performer | Remi Martell |
 | Performer | Ruth Gruette |
 | Performer | Ruth Ross |
 
@@ -465,6 +493,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -480,6 +512,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Billy Livingston |
+| Scenic Design | Mercedes |
 | costume designer | Billy Livingston |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -487,6 +521,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Elsa Maxwell |
 | producer | Elsa Maxwell |
 
 ## Stage Crew
@@ -501,6 +536,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Everett Marcy, Leonard Sillman |
+| Lyrics | Irvin Graham, James Shelton, June Carroll |
+| Music | Baldwin Bergersen, Irvin Graham, James Shelton, Paul McGrane |
 | bookwriter | Leonard Sillman |
 
 ## Box Office

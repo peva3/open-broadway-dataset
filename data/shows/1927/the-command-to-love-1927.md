@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-20"
-  closing: null
+  closing: "1928-04-01"
 counts:
   previews: null
   performances: 247
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1927-09-20"
-      end: null
+      end: "1928-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -108,6 +108,10 @@ people:
       role: "director (staging)"
       name: "Lester Lonergan"
       person_id: "66844"
+    - department: "direction"
+      role: "Staging"
+      name: "Lester Lonergan"
+      person_id: "66844"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -115,8 +119,17 @@ people:
     - role: "producer (in association with)"
       name: "John Tuerk"
       person_id: "58702"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
   crew:
     - role: "stage manager"
+      name: "Walter Colligan"
+      person_id: "108988"
+    - role: "Stage Manager"
       name: "Walter Colligan"
       person_id: "108988"
   orchestra: []
@@ -154,7 +167,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -183,12 +195,13 @@ sources:
 | --- | --- |
 | Opened | 1927-09-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-01 |
 | Performances | 247 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -215,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,6 +240,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lester Lonergan |
 | director (staging) | Lester Lonergan |
 
 ## Design
@@ -233,6 +251,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Tom Weatherly |
+| Producer | Dwight Deere Wiman, William A Brady |
 | press representative | Tom Weatherly |
 | producer | Dwight Deere Wiman |
 | producer (in association with) | John Tuerk |
@@ -241,6 +261,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Walter Colligan |
 | stage manager | Walter Colligan |
 
 ## Orchestra
@@ -251,6 +272,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Brian Marlow, Herman Bernstein |
+| Produced In Association with | John Tuerk |
+| Writer | Fritz Gottwald, Rudolf Lothar |
 | playwright | Rudolf Lothar |
 | theatre owner / operator | L Lawrence Weber |
 
@@ -272,7 +296,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

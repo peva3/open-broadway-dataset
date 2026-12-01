@@ -107,10 +107,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sir Luke Strett, M.D."
+      performer: "C Stafford Dickens"
+      person_id: "13842"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Jed Harris"
+      person_id: "54127"
     - department: "design"
       role: "scenic designer"
       name: "Robert O'Hearn"
@@ -119,14 +130,35 @@ people:
       role: "costume designer"
       name: "William Pitkin"
       person_id: "111320"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Pitkin"
+      person_id: "111320"
   producers:
     - role: "producer"
+      name: "Jed Harris"
+      person_id: "54127"
+    - role: "Producer"
       name: "Jed Harris"
       person_id: "54127"
   crew:
     - role: "stage manager"
       name: "George Greenberg"
       person_id: "38809"
+    - role: "Stage Manager"
+      name: "George Greenberg"
+      person_id: "38809"
+    - role: "Stage Manager"
+      name: "Rex Partington"
+      person_id: "92330"
   orchestra: []
   replacements: []
 box_office:
@@ -190,6 +222,7 @@ sources:
 | --- | --- |
 | Opened | 1956-11-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-12-01 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -215,6 +248,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Lowder | Norah Howard |
 | Richard Denning | Edmund Purdom |
 | Sir Luke Strett, M.D. | Stafford Dickens |
+| Sir Luke Strett, M.D. | C Stafford Dickens |
 | Susan Shepherd | Mildred Dunnock |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -223,18 +257,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Jed Harris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Pitkin |
+| Lighting Design | Robert O'Hearn |
+| Scenic Design | Robert O'Hearn |
 | costume designer | William Pitkin |
 | scenic designer | Robert O'Hearn |
 
@@ -242,12 +285,17 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Hames Miller |
+| General Manager | Dick Weaver |
+| General Press Representative | Dick Weaver |
+| Producer | Jed Harris |
 | producer | Jed Harris |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | George Greenberg, Rex Partington |
 | stage manager | George Greenberg |
 
 ## Orchestra
@@ -258,6 +306,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Wings of the Dove" | Henry James |
+| Writer | Guy Bolton |
 | playwright | Guy Bolton |
 
 ## Box Office

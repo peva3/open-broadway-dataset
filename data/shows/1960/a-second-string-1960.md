@@ -80,6 +80,10 @@ people:
       role: "director"
       name: "Raymond Gerome"
       person_id: "91705"
+    - department: "direction"
+      role: "Director"
+      name: "Raymond Gerome"
+      person_id: "91705"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
@@ -88,10 +92,31 @@ people:
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
       person_id: "94480"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
   producers:
     - role: "producer"
       name: "Leonard Sillman"
       person_id: "66451"
+    - role: "Producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - role: "Producer"
+      name: "Harris Masterson"
+      person_id: "43654"
+    - role: "Producer"
+      name: "Carroll Masterson"
+      person_id: "15174"
   crew:
     - role: "stage manager"
       name: "Bruce Laffey"
@@ -99,6 +124,12 @@ people:
     - role: "production stage manager"
       name: "Peter Pell"
       person_id: "89377"
+    - role: "Production Stage Manager"
+      name: "Peter Pell"
+      person_id: "89377"
+    - role: "Stage Manager"
+      name: "Bruce Laffey"
+      person_id: "13201"
   orchestra: []
   replacements: []
 box_office:
@@ -162,6 +193,7 @@ sources:
 | --- | --- |
 | Opened | 1960-04-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-05-07 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -190,6 +222,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -198,12 +234,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Raymond Gerome |
 | director | Raymond Gerome |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Mackintosh |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | "ii" Robert Mackintosh |
 | scenic designer | Ben Edwards |
 
@@ -211,6 +251,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt |
+| Producer | Carroll Masterson, Harris Masterson, Leonard Sillman |
 | press representative | Betty Lee Hunt |
 | producer | Leonard Sillman |
 
@@ -218,6 +260,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Pell |
+| Stage Manager | Bruce Laffey |
 | production stage manager | Peter Pell |
 | stage manager | Bruce Laffey |
 
@@ -229,6 +273,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from a novel by | Colette |
+| Writer | Lucienne Hill |
 | playwright | Lucienne Hill |
 | production associate | Jacqueline Adams |
 

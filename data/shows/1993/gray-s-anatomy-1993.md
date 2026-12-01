@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-11-07"
   opening: "1993-11-28"
   closing: "1994-01-03"
 counts:
-  previews: null
+  previews: 6
   performances: 13
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1993-11-28"
       end: "1994-01-03"
@@ -53,12 +53,37 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Reneé Shafransky"
+      person_id: "92240"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
   orchestra: []
@@ -145,7 +170,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -167,19 +191,20 @@ sources:
 
 # Gray's Anatomy
 
-*Original production · opened 28 November 1993 at the Vivian Beaumont Theatre, New York*
+*Original production · opened 28 November 1993 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1993-11-28 |
-| Previewed from | — |
+| Previewed from | 1993-11-07 |
+| Previews | 6 |
 | Closed | 1994-01-03 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -198,6 +223,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -206,6 +235,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reneé Shafransky |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | director | Reneé Shafransky |
 | lct director of development | Hattie K Jutagir |
 | lct director of marketing | Thomas Cott |
@@ -218,6 +251,12 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| LCT Company Manager | Edward J Nelson |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | lct company manager | Edward J Nelson |
 | lct general manager | Steven C Callahan |
@@ -228,6 +267,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
 | lct production manager | Jeff Hamlin |
 
 ## Orchestra
@@ -238,6 +278,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Spalding Gray |
 | playwright | Spalding Gray |
 
 ## Box Office
@@ -271,7 +312,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

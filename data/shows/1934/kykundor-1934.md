@@ -100,6 +100,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Eboe"
+      performer: "Alala"
+      person_id: "pbp-alala"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agunda Dancer"
+      performer: "Matta"
+      person_id: "pbp-matta"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witch Woman"
+      performer: "Mirammu"
+      person_id: "pbp-mirammu"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Burah"
+      performer: "Tuguese"
+      person_id: "pbp-tuguese"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,11 +136,30 @@ people:
       role: "musical director"
       name: "Margaret Kennedy"
       person_id: "72496"
+    - department: "music"
+      role: "Musical Director"
+      name: "Margaret Kennedy"
+      person_id: "72496"
     - department: "direction"
       role: "director (staging)"
       name: "Asadata Dafora"
       person_id: "7451"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Asadata Dafora"
+      person_id: "7451"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Asadata Dafora"
+      person_id: "7451"
+    - department: "design"
+      role: "Production Designer"
+      name: "Asadata Dafora"
+      person_id: "7451"
+  producers:
+    - role: "Producer"
+      name: "Asadata Dafora"
+      person_id: "7451"
   crew: []
   orchestra: []
   replacements: []
@@ -178,6 +225,7 @@ sources:
 | --- | --- |
 | Opened | 1934-06-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-08-04 |
 | Performances | 65 |
 | Intermissions | 0 |
@@ -193,16 +241,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Agunda Dancer | Matta |
 | Bride | Musu Esmai |
 | Bridegroom | Asadata Dafora |
 | Chief Burah | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Chief Burah | Tuguese |
 | Drummer | Uno Eno |
 | Drummer | Exebro Ejiho |
 | Drummer | Abrodun Salakox |
 | Drummer | Sakor Jar |
+| Eboe | Alala |
 | Mother | Yama Koro |
 | Otobone | Rimeru Shikeru |
 | Witch Doctor | Abdul Essen |
+| Witch Woman | Mirammu |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -210,25 +262,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Margaret Kennedy |
 | musical director | Margaret Kennedy |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Asadata Dafora |
+| Staging | Asadata Dafora |
 | director (staging) | Asadata Dafora |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Designer | Asadata Dafora |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Asadata Dafora |
 
 ## Stage Crew
 
@@ -242,6 +305,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Asadata Dafora |
+| Lyrics | Asadata Dafora |
+| Music | Asadata Dafora |
 | bookwriter | Asadata Dafora |
 
 ## Box Office

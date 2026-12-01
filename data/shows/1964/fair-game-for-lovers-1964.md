@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1964-02-10"
       end: "1964-02-15"
@@ -100,7 +100,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Maggie Becker; Mrs. Bennington"
+      performer: "Sylvia Gassell"
+      person_id: "102654"
+      covers: null
+      start: null
+      end: null
+    - character: "Prudence Witten"
+      performer: "Maggie Howard"
+      person_id: "71635"
+      covers: null
+      start: null
+      end: null
+    - character: "Chester Witten; Dr. Bennington; Hollis Engrin"
+      performer: "Lawrence Weber"
+      person_id: "65399"
+      covers: null
+      start: null
+      end: null
+    - character: "Benny"
+      performer: "Dan Scott"
+      person_id: "20742"
+      covers: null
+      start: null
+      end: null
+    - character: "Brigid"
+      performer: "Jacqueline Donnet"
+      person_id: "50946"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,8 +138,24 @@ people:
       role: "director"
       name: "Paul Shyre"
       person_id: "87987"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Shyre"
+      person_id: "87987"
     - department: "design"
       role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -119,6 +165,12 @@ people:
     - role: "producer (in association with)"
       name: "Stan Seiden"
       person_id: "100808"
+    - role: "Producer"
+      name: "Herbert Swope Jr."
+      person_id: "46737"
+    - role: "Associate Producer"
+      name: "Teresa Calabrese"
+      person_id: "103436"
   crew:
     - role: "stage manager"
       name: "Jacqueline Donnet"
@@ -126,6 +178,12 @@ people:
     - role: "production stage manager"
       name: "Steven Meyer"
       person_id: "101689"
+    - role: "Production Stage Manager"
+      name: "Steven Meyer"
+      person_id: "101689"
+    - role: "Stage Manager"
+      name: "Jacqueline Donnet"
+      person_id: "50946"
   orchestra: []
   replacements: []
 box_office:
@@ -157,12 +215,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -181,7 +237,7 @@ sources:
 
 # Fair Game for Lovers
 
-*Original play · opened 10 February 1964 at the Cort Theatre (Broadway), New York*
+*Original play · opened 10 February 1964 at the Cort Theatre, New York*
 
 ## Run
 
@@ -189,11 +245,12 @@ sources:
 | --- | --- |
 | Opened | 1964-02-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-02-15 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -219,7 +276,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Benny | Dan Scott | Understudy/Swing |
+| Brigid | Jacqueline Donnet | Understudy/Swing |
+| Chester Witten; Dr. Bennington; Hollis Engrin | Lawrence Weber | Understudy/Swing |
+| Maggie Becker; Mrs. Bennington | Sylvia Gassell | Understudy/Swing |
+| Prudence Witten | Maggie Howard | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -229,18 +296,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Shyre |
 | director | Paul Shyre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ralph Alswang |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Teresa Calabrese |
+| General Manager | Paul Vroom |
+| Press Representative | Ralph Lycett, Samuel J Friedman |
+| Producer | Herbert Swope Jr. |
 | press representative | Ralph Lycett |
 | producer | Herbert Swope Jr. |
 | producer (in association with) | Stan Seiden |
@@ -249,6 +324,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Steven Meyer |
+| Stage Manager | Jacqueline Donnet |
 | production stage manager | Steven Meyer |
 | stage manager | Jacqueline Donnet |
 
@@ -260,6 +337,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Stan Seiden, Zev Buffman |
+| Writer | Richard Dougherty |
 | playwright | Richard Dougherty |
 
 ## Box Office
@@ -281,7 +360,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -289,7 +367,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-07-14"
-  closing: null
+  closing: "1936-09-01"
 counts:
   previews: null
   performances: 82
@@ -22,7 +22,7 @@ venues:
     - name: "Manhattan Theatre"
       city: "New York"
       start: "1936-07-14"
-      end: null
+      end: "1936-09-01"
       note: null
   pre_broadway:
     flagged: false
@@ -164,14 +164,25 @@ people:
       role: "director (staging)"
       name: "Lucius Moore Cook"
       person_id: "69987"
+    - department: "direction"
+      role: "Staging"
+      name: "Lucius Moore Cook"
+      person_id: "69987"
     - department: "design"
       role: "scenic designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Scenic Design"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Popular Price Theatre of the Federal Theatre Project of the WPA"
+      person_id: "pbp-popularpricetheatreofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -208,7 +219,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -238,12 +248,13 @@ sources:
 | --- | --- |
 | Opened | 1936-07-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-09-01 |
 | Performances | 82 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Manhattan Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -278,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -286,18 +301,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lucius Moore Cook |
 | director (staging) | Lucius Moore Cook |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Popular Price Theatre of the Federal Theatre Project of the WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -312,6 +330,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Paul Vulpius |
+| Writer | John J Coman |
 | playwright | John J Coman |
 
 ## Box Office
@@ -332,7 +352,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

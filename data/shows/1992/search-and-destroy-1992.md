@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-02-07"
   opening: "1992-02-26"
   closing: "1992-04-05"
 counts:
-  previews: null
+  previews: 22
   performances: 46
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1992-02-26"
       end: "1992-04-05"
@@ -128,6 +128,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jackie; Lauren; Radio Announcer"
+      performer: "Jane Fleiss"
+      person_id: "52569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nunez; Security Guard"
+      performer: "Jerry Grayson"
+      person_id: "54934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carling; Hotel Clerk"
+      performer: "Michael Hammond"
+      person_id: "78746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bus Driver; State Trooper"
+      performer: "Mike Hodge"
+      person_id: "79600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert"
+      performer: "Thomas G Waites"
+      person_id: "104478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie; Terry"
+      performer: "Welker White"
+      person_id: "109650"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,6 +178,26 @@ people:
       role: "director"
       name: "David Chambers"
       person_id: "21610"
+    - department: "direction"
+      role: "Director"
+      name: "David Chambers"
+      person_id: "21610"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Martin Benson"
+      person_id: "pbp-martinbenson"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "David Emmes"
+      person_id: "pbp-davidemmes"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Robert A Buckley"
+      person_id: "93662"
     - department: "design"
       role: "costume designer"
       name: "Candice Donnelly"
@@ -156,10 +218,33 @@ people:
       role: "hair designer"
       name: "Linda Rice"
       person_id: "67813"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Chris Barreca"
+      person_id: "17673"
+    - department: "design"
+      role: "Costume Design"
+      name: "Candice Donnelly"
+      person_id: "14129"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Budries"
+      person_id: "21570"
+    - department: "design"
+      role: "Hair Design"
+      name: "Linda Rice"
+      person_id: "67813"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "assistant stage manager"
       name: "Jack Gianino"
@@ -167,6 +252,12 @@ people:
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Assistant Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
   orchestra: []
   replacements: []
 box_office:
@@ -245,7 +336,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -271,7 +361,7 @@ sources:
 
 # Search and Destroy
 
-*Original play · opened 26 February 1992 at the Circle in the Square (Broadway), New York*
+*Original play · opened 26 February 1992 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -282,12 +372,13 @@ Search and Destroy is a 1995 drama film based on a stage play by Howard Korder a
 | Field | Value |
 | --- | --- |
 | Opened | 1992-02-26 |
-| Previewed from | — |
+| Previewed from | 1992-02-07 |
+| Previews | 22 |
 | Closed | 1992-04-05 |
 | Performances | 46 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -299,15 +390,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Accountant | James Noah |
+| Bus Driver; State Trooper | Mike Hodge |
 | Carling | Michael Hammond |
+| Carling; Hotel Clerk | Michael Hammond |
 | Dr. Waxling | Stephen McHattie |
+| Jackie; Lauren; Radio Announcer | Jane Fleiss |
 | Kim | Keith Szarabajka |
 | Lauren | Jane Fleiss |
 | Lee | Thom Sesma |
 | Marie | Welker White |
+| Marie; Terry | Welker White |
 | Martin Mirkheim | Griffin Dunne |
+| Nunez; Security Guard | Jerry Grayson |
 | Pamfilo | Arnold Molina |
 | Robert | T G Waites |
+| Robert | Thomas G Waites |
 | Roger | Gregory Simmons |
 | Ron | Paul Guilfoyle |
 | Security Guard | Jerry Grayson |
@@ -319,6 +416,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -327,12 +428,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | David Emmes, Martin Benson, Theodore Mann |
+| Director | David Chambers |
+| Managing Director | Robert A Buckley |
 | director | David Chambers |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Candice Donnelly |
+| Hair Design | Linda Rice |
+| Lighting Design | Chris Parry |
+| Scenic Design | Chris Barreca |
+| Sound Design | David Budries |
 | costume designer | Candice Donnelly |
 | hair designer | Linda Rice |
 | lighting designer | Chris Parry |
@@ -343,6 +452,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Alycia Aumuller, Judy Henderson |
+| Company Manager | Susan Elrod |
+| Press Agent | Maria Somma |
+| Producer | Circle in the Square |
 | advertising | The Golden Group |
 | casting | Judy Henderson |
 | company manager | Susan Elrod |
@@ -352,6 +466,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Gianino |
+| Production Stage Manager | Wm. Hare |
 | assistant stage manager | Jack Gianino |
 | production stage manager | Hare |
 
@@ -363,6 +479,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Commissioned and Originally Produced by | South Coast Repertory |
+| Writer | Howard Korder |
 | playwright | Howard Korder |
 
 ## Box Office
@@ -396,7 +514,6 @@ Middle-aged Martin Mirkhein (Griffin Dunne) is a complete failure. He has run a 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.

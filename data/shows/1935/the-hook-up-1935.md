@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-05-07"
-  closing: null
+  closing: "1935-05-31"
 counts:
   previews: null
   performances: 21
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1935-05-07"
-      end: null
+      end: "1935-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -233,6 +233,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Seth"
+      performer: "C. Jay Straight, Jr."
+      person_id: "pbp-cjaystraightjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry; Victor Vance"
+      performer: "Ernest Truex"
+      person_id: "31597"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,12 +255,23 @@ people:
       role: "director (staging)"
       name: "Frank Merlin"
       person_id: "35770"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Merlin"
+      person_id: "35770"
     - department: "design"
       role: "scenic designer"
       name: "Nat Karson"
       person_id: "83728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nat Karson"
+      person_id: "83728"
   producers:
     - role: "producer"
+      name: "Leslie J Spiller"
+      person_id: "66705"
+    - role: "Producer"
       name: "Leslie J Spiller"
       person_id: "66705"
   crew: []
@@ -285,7 +310,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -307,7 +331,7 @@ sources:
 
 # The Hook-up
 
-*Original play · opened 07 May 1935 at the Cort Theatre (Broadway), New York*
+*Original play · opened 07 May 1935 at the Cort Theatre, New York*
 
 ## Run
 
@@ -315,12 +339,13 @@ sources:
 | --- | --- |
 | Opened | 1935-05-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-05-31 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -345,6 +370,7 @@ No pre-Broadway engagement recorded.
 | Florence | Mary Jane Barrett |
 | Grant | Frederick Howard |
 | Harry | Ernest Truex |
+| Harry; Victor Vance | Ernest Truex |
 | Hollis | Douglas Gregory |
 | Jerry | Wells Richardson |
 | Kay Palmer | Ruth Fallows |
@@ -357,6 +383,7 @@ No pre-Broadway engagement recorded.
 | Roper | Peter Powers |
 | Ruby | Georgette Harvey |
 | Seth | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Seth | C. Jay Straight, Jr. |
 | Tappin | Percy Helton |
 | Virginia Bryce | Helen Lynd |
 
@@ -366,6 +393,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -374,18 +405,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Merlin |
 | director (staging) | Frank Merlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Nat Karson |
 | scenic designer | Nat Karson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Leslie J Spiller |
 | producer | Leslie J Spiller |
 
 ## Stage Crew
@@ -400,6 +434,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jack Lait, Stephen Gross |
 | playwright | Jack Lait |
 
 ## Box Office
@@ -420,7 +455,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

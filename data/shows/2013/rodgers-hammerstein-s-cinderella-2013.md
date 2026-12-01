@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-01-25"
   opening: "2013-03-03"
   closing: "2015-01-03"
 counts:
   previews: null
-  performances: 0
+  performances: 770
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "2013-03-03"
       end: "2015-01-03"
@@ -233,7 +233,250 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Alessa Neeck"
+      person_id: "2436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carly Rae Jepsen"
+      person_id: "pbp-carlyraejepsen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paige Faure"
+      person_id: "86565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keke Palmer"
+      person_id: "pbp-kekepalmer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joe Carroll"
+      person_id: "56268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rebecca Luker"
+      person_id: "91881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Judy Kaye"
+      person_id: "60795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sherri Shepherd"
+      person_id: "pbp-sherrishepherd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jill Abramovitz"
+      person_id: "55361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fran Drescher"
+      person_id: "pbp-frandrescher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Opel"
+      person_id: "83558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "NeNe Leakes"
+      person_id: "pbp-neneleakes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laura Irion"
+      person_id: "64934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Todd Buonopane"
+      person_id: "105217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephanie Gibson"
+      person_id: "101137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady of Ridicule"
+      performer: "Jill Abramovitz"
+      person_id: "55361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fox"
+      performer: "Heidi Giberson"
+      person_id: "44927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Raccoon; Fox"
+      performer: "Laura Irion"
+      person_id: "64934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Footman"
+      performer: "Andy Mills"
+      person_id: "4891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Woodland Creature"
+      performer: "Peter Nelson"
+      person_id: "89352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Driver; Raccoon"
+      performer: "Cody Williams"
+      person_id: "19255"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Woodland Creature; Footman; Driver"
+      performer: "Drew Franklin"
+      person_id: "25818"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Woodland Creature; Footman; Driver; Raccoon"
+      performer: "Adam Jepsen"
+      person_id: "793"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ella; Fox; Raccoon; Lady of Ridicule"
+      performer: "Alessa Neeck"
+      person_id: "2436"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Fox; Raccoon; Lady of Ridicule"
+      performer: "Kirstin Tucker"
+      person_id: "63950"
+      covers: null
+      start: null
+      end: null
+    - character: "Ella"
+      performer: "Heidi Giberson"
+      person_id: "44927"
+      covers: null
+      start: null
+      end: null
+    - character: "Topher"
+      performer: "Andy Huntington Jones"
+      person_id: "4874"
+      covers: null
+      start: null
+      end: null
+    - character: "Topher"
+      performer: "Nick Spangler"
+      person_id: "84716"
+      covers: null
+      start: null
+      end: null
+    - character: "Topher; Jean-Michel"
+      performer: "Cody Williams"
+      person_id: "19255"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Pinkleton; Sebastian"
+      performer: "Branch Woodman"
+      person_id: "12637"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Pinkleton; Jean-Michel"
+      performer: "Kevin Worley"
+      person_id: "63730"
+      covers: null
+      start: null
+      end: null
+    - character: "Sebastian"
+      performer: "Phumzile Sojola"
+      person_id: "89988"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie; Madame"
+      performer: "Jill Abramovitz"
+      person_id: "55361"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie; Madame"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabrielle; Charlotte"
+      performer: "Stephanie Gibson"
+      person_id: "101137"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabrielle; Charlotte"
+      performer: "Kendal Hartse"
+      person_id: "63252"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlotte"
+      performer: "Laura Irion"
+      person_id: "64934"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -257,6 +500,50 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Music Director"
+      name: "Andy Einhorn"
+      person_id: "4862"
+    - department: "music"
+      role: "Conductor"
+      name: "Andy Einhorn"
+      person_id: "4862"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matthew Antonio Perri"
+      person_id: "pbp-matthewantonioperri"
+    - department: "music"
+      role: "Music Director"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
+    - department: "music"
+      role: "Conductor"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Lawrence Goldberg"
+      person_id: "65298"
+    - department: "music"
+      role: "Musical Supervisor/Arranger"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Bill Elliott"
+      person_id: "11116"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
     - department: "direction"
       role: "producer (producing director, center theatre group)"
       name: "Douglas C Baker"
@@ -291,6 +578,34 @@ people:
       person_id: "79112"
     - department: "direction"
       role: "fight director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Brokaw"
+      person_id: "74594"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Josh Rhodes"
+      person_id: "60323"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Gina Rattan"
+      person_id: "40600"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Lee A Wilkins"
+      person_id: "65545"
+    - department: "direction"
+      role: "Assistant Director/SDC Observer"
+      name: "Ryan Domres"
+      person_id: "pbp-ryandomres"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Kristine Bendul"
+      person_id: "64179"
+    - department: "direction"
+      role: "Fight Director"
       name: "Thomas Schall"
       person_id: "104739"
     - department: "design"
@@ -353,6 +668,70 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Hilary Noxon"
+      person_id: "46963"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Aimee B Dombo"
+      person_id: "1486"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Withrow"
+      person_id: "22429"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Assistant Make-Up Designer"
+      name: "Robert Amodeo"
+      person_id: "93692"
   producers:
     - role: "associate producer"
       name: "Charles Salameno"
@@ -360,6 +739,60 @@ people:
     - role: "producer"
       name: "Edward Walson"
       person_id: "28366"
+    - role: "Producer"
+      name: "Robyn Goodman"
+      person_id: "pbp-robyngoodman"
+    - role: "Producer"
+      name: "Aged in Wood"
+      person_id: "pbp-agedinwood"
+    - role: "Producer"
+      name: "Jill Furman"
+      person_id: "pbp-jillfurman"
+    - role: "Producer"
+      name: "Stephen Kocis"
+      person_id: "101314"
+    - role: "Producer"
+      name: "Edward Walson"
+      person_id: "28366"
+    - role: "Producer"
+      name: "Venetian Glass Productions"
+      person_id: "pbp-venetianglassproductions"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Walter Grossman"
+      person_id: "pbp-waltergrossman"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Sanford Robertson"
+      person_id: "98578"
+    - role: "Producer"
+      name: "Glass Slipper Productions LLC"
+      person_id: "pbp-glassslipperproductionsllc"
+    - role: "Producer"
+      name: "Eric Schmidt"
+      person_id: "pbp-ericschmidt"
+    - role: "Producer"
+      name: "Ted Liebowitz"
+      person_id: "pbp-tedliebowitz"
+    - role: "Producer"
+      name: "James Spry"
+      person_id: "52171"
+    - role: "Producer"
+      name: "Blanket Fort Productions"
+      person_id: "pbp-blanketfortproductions"
+    - role: "Associate Producer"
+      name: "Charles Salameno"
+      person_id: "16942"
   crew:
     - role: "stage manager"
       name: "Alexis Shorter"
@@ -370,6 +803,27 @@ people:
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "Production Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Stage Manager"
+      name: "Alexis Shorter"
+      person_id: "2820"
+    - role: "Assistant Stage Manager"
+      name: "Allison A Lee"
+      person_id: "3856"
+    - role: "Stage Manager"
+      name: "Zac Chandler"
+      person_id: "pbp-zacchandler"
+    - role: "Assistant Stage Manager"
+      name: "Zac Chandler"
+      person_id: "pbp-zacchandler"
+    - role: "Assistant Stage Manager"
+      name: "Jennifer N Rogers"
+      person_id: "54574"
+    - role: "Assistant Stage Manager"
+      name: "Amy Steinman"
+      person_id: "pbp-amysteinman"
   orchestra:
     - instrument: "french horn"
       performer: "Adam Krauthamer"
@@ -435,7 +889,235 @@ people:
       performer: "Susan Jolles"
       person_id: "102115"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Matthew Antonio Perri"
+      person_id: "pbp-matthewantonioperri"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Emily Bruskin Yarbrough"
+      person_id: "30672"
+      chair: null
+    - instrument: "Violin"
+      performer: "Emily Bruskin Yarbrough"
+      person_id: "30672"
+      chair: null
+    - instrument: "Bass"
+      performer: "Mark Vanderpoel"
+      person_id: "74830"
+      chair: null
+    - instrument: "Bassoon/Flute/Clarinet"
+      performer: "Daniel Sullivan"
+      person_id: "21069"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Seiver"
+      person_id: "pbp-sarahseiver"
+      chair: null
+    - instrument: "Clarinet/E flat Clarinet/Bass Clarinet"
+      performer: "Jonathan Levine"
+      person_id: "59160"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rich Rosenzweig"
+      person_id: "92445"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Adam Krauthamer"
+      person_id: "800"
+      chair: null
+    - instrument: "French Horn"
+      performer: "David Byrd Marrow"
+      person_id: "21578"
+      chair: null
+    - instrument: "Harp"
+      performer: "Susan Jolles"
+      person_id: "102115"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Lynne Cohen"
+      person_id: "70493"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Piccolo/Flute/Alto Flute"
+      performer: "Katherine Fink"
+      person_id: "62253"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "John Allred"
+      person_id: "56766"
+      chair: null
+    - instrument: "Trumpet 1/Flugelhorn/Piccolo Trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Gareth Flowers"
+      person_id: "37591"
+      chair: null
+    - instrument: "Viola"
+      performer: "JJ Johnson"
+      person_id: "49932"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lisa Matricardi"
+      person_id: "pbp-lisamatricardi"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maxim Moston"
+      person_id: "77453"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Kuennen"
+      person_id: "78867"
+      chair: null
+    - instrument: "Clarinet/Eâ™­Clarinet/Bass Clarinet"
+      performer: "Eric Weidman"
+      person_id: "31282"
+      chair: null
+    - instrument: "Drums"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Eric Reed"
+      person_id: "pbp-ericreed"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Aaron Korn"
+      person_id: "pbp-aaronkorn"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Laura Covey"
+      person_id: "pbp-lauracovey"
+      chair: null
+    - instrument: "Piccolo/Flute/Alto Flute"
+      performer: "John Romeri"
+      person_id: "pbp-johnromeri"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Mark Patterson"
+      person_id: "74757"
+      chair: null
+    - instrument: "Violin"
+      performer: "Louise Owen"
+      person_id: "69572"
+      chair: null
+    - instrument: "Violin"
+      performer: "Shinwon Kim"
+      person_id: "pbp-shinwonkim"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Michael Callahan"
+      person_id: "pbp-michaelcallahan"
+      character: "Driver; Ensemble; Raccoon; Jean-Michel"
+    - role: "Replacement Performer"
+      name: "Catherine Ricafort"
+      person_id: "15446"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Darius Barnes"
+      person_id: "21275"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Adam Rogers"
+      person_id: "820"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Giovanni Bonaventura"
+      person_id: "pbp-giovannibonaventura"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Paige Faure"
+      person_id: "86565"
+      character: "Ensemble; Charlotte"
+    - role: "Replacement Performer"
+      name: "Kaitlyn Davidson"
+      person_id: "61703"
+      character: "Ensemble; Ella; Gabrielle"
+    - role: "Replacement Performer"
+      name: "Kim Faure"
+      person_id: "63792"
+      character: "Ensemble; Ella; Gabrielle"
+    - role: "Replacement Performer"
+      name: "Jessica Fontana"
+      person_id: "pbp-jessicafontana"
+      character: "Ensemble; Fox; Ella"
+    - role: "Replacement Performer"
+      name: "Tessa Grady"
+      person_id: "pbp-tessagrady"
+      character: "Ensemble; Fox; Ella"
+    - role: "Replacement Performer"
+      name: "Sarah O’Gleby"
+      person_id: "98781"
+      character: "Ensemble; Fox; Raccoon"
+    - role: "Replacement Performer"
+      name: "Leslie Donna Flesner"
+      person_id: "66677"
+      character: "Ensemble; Lady of Ridicule; Swing; Fox; Lady of Ridicule; Raccoon"
+    - role: "Replacement Performer"
+      name: "Kristin Carbone"
+      person_id: "64150"
+      character: "Ensemble; Madame; Marie"
+    - role: "Replacement Performer"
+      name: "Linda Mugleston"
+      person_id: "67801"
+      character: "Ensemble; Madame; Marie"
+    - role: "Replacement Performer"
+      name: "Jeff Pew"
+      person_id: "54213"
+      character: "Ensemble; Topher"
+    - role: "Replacement Performer"
+      name: "Sam Lips"
+      person_id: "98144"
+      character: "Ensemble; Topher"
+    - role: "Replacement Performer"
+      name: "Conor Ryan"
+      person_id: "pbp-conorryan"
+      character: "Ensemble; Topher"
+    - role: "Replacement Performer"
+      name: "Sean Ronayne"
+      person_id: "pbp-seanronayne"
+      character: "Ensemble; Topher"
+    - role: "Replacement Performer"
+      name: "Nathan Lucrezio"
+      person_id: "83933"
+      character: "Ensemble; Woodland Creature; Jean-Michel; Lord Pinkleton; Woodland Creature"
+    - role: "Replacement Performer"
+      name: "Shina Ann Morris"
+      person_id: "99866"
+      character: "Fox; Ensemble; Swing; Fox; Lady of Ridicule; Raccoon"
+    - role: "Replacement Performer"
+      name: "Neil Haskell"
+      person_id: "84130"
+      character: "Swing; Driver; Footman; Raccoon"
+    - role: "Replacement Performer"
+      name: "Cody Davis"
+      person_id: "pbp-codydavis"
+      character: "Swing; Driver; Footman; Raccoon"
+    - role: "Replacement Performer"
+      name: "Brandon Leffler"
+      person_id: "12661"
+      character: "Swing; Driver; Footman; Raccoon; Woodland Creature"
+    - role: "Replacement Performer"
+      name: "Callan Bergmann"
+      person_id: "14006"
+      character: "Swing; Driver; Footman; Raccoon; Woodland Creature"
+    - role: "Replacement Performer"
+      name: "Dan Horn"
+      person_id: "20664"
+      character: "Swing; Driver; Footman; Raccoon; Woodland Creature"
 box_office:
   source: null
   first_week: null
@@ -600,12 +1282,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -625,19 +1305,20 @@ sources:
 
 # Rodgers + Hammerstein's Cinderella
 
-*Original musical · opened 03 March 2013 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 03 March 2013 at the Broadway Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2013-03-03 |
-| Previewed from | — |
+| Previewed from | 2013-01-25 |
+| Previews | unknown |
 | Closed | 2015-01-03 |
-| Performances | unknown |
+| Performances | 770 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -663,6 +1344,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peter Nelson |
 | Ensemble | Robert Hartwell |
 | Ensemble | Shonica Gooden |
+| Ensemble; Driver; Raccoon | Cody Williams |
+| Ensemble; Footman | Andy Mills |
+| Ensemble; Fox | Heidi Giberson |
+| Ensemble; Lady of Ridicule | Jill Abramovitz |
+| Ensemble; Raccoon; Fox | Laura Irion |
+| Ensemble; Woodland Creature | Peter Nelson |
 | Footman | Andy Mills |
 | Fox | Heidi Giberson |
 | Gabrielle | Marla Mindelle |
@@ -677,17 +1364,86 @@ No pre-Broadway engagement recorded.
 | Raccoon | Laura Irion |
 | Sebastian | Peter Bartlett |
 | Topher | Santino Fontana |
+| Unnamed role | Stephanie Gibson |
+| Unnamed role | Todd Buonopane |
+| Unnamed role | Alessa Neeck |
+| Unnamed role | Jill Abramovitz |
+| Unnamed role | Joe Carroll |
+| Unnamed role | Judy Kaye |
+| Unnamed role | Laura Irion |
+| Unnamed role | Nancy Opel |
+| Unnamed role | Paige Faure |
+| Unnamed role | Rebecca Luker |
+| Unnamed role | Carly Rae Jepsen |
+| Unnamed role | Fran Drescher |
+| Unnamed role | Keke Palmer |
+| Unnamed role | NeNe Leakes |
+| Unnamed role | Sherri Shepherd |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlotte | Laura Irion | Understudy/Swing |
+| Ella | Heidi Giberson | Understudy/Swing |
+| Gabrielle; Charlotte | Stephanie Gibson | Understudy/Swing |
+| Gabrielle; Charlotte | Kendal Hartse | Understudy/Swing |
+| Lord Pinkleton; Jean-Michel | Kevin Worley | Understudy/Swing |
+| Lord Pinkleton; Sebastian | Branch Woodman | Understudy/Swing |
+| Marie; Madame | Jill Abramovitz | Understudy/Swing |
+| Marie; Madame | Linda Mugleston | Understudy/Swing |
+| Sebastian | Phumzile Sojola | Understudy/Swing |
+| Swing; Ella; Fox; Raccoon; Lady of Ridicule | Alessa Neeck | Understudy/Swing |
+| Swing; Fox; Raccoon; Lady of Ridicule | Kirstin Tucker | Understudy/Swing |
+| Swing; Woodland Creature; Footman; Driver | Drew Franklin | Understudy/Swing |
+| Swing; Woodland Creature; Footman; Driver; Raccoon | Adam Jepsen | Understudy/Swing |
+| Topher | Andy Huntington Jones | Understudy/Swing |
+| Topher | Nick Spangler | Understudy/Swing |
+| Topher; Jean-Michel | Cody Williams | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Driver; Ensemble; Raccoon; Jean-Michel | Michael Callahan | Replacement Performer |
+| Ensemble | Catherine Ricafort | Replacement Performer |
+| Ensemble | Darius Barnes | Replacement Performer |
+| Ensemble | Adam Rogers | Replacement Performer |
+| Ensemble | Giovanni Bonaventura | Replacement Performer |
+| Ensemble; Charlotte | Paige Faure | Replacement Performer |
+| Ensemble; Ella; Gabrielle | Kaitlyn Davidson | Replacement Performer |
+| Ensemble; Ella; Gabrielle | Kim Faure | Replacement Performer |
+| Ensemble; Fox; Ella | Jessica Fontana | Replacement Performer |
+| Ensemble; Fox; Ella | Tessa Grady | Replacement Performer |
+| Ensemble; Fox; Raccoon | Sarah O’Gleby | Replacement Performer |
+| Ensemble; Lady of Ridicule; Swing; Fox; Lady of Ridicule; Raccoon | Leslie Donna Flesner | Replacement Performer |
+| Ensemble; Madame; Marie | Kristin Carbone | Replacement Performer |
+| Ensemble; Madame; Marie | Linda Mugleston | Replacement Performer |
+| Ensemble; Topher | Jeff Pew | Replacement Performer |
+| Ensemble; Topher | Sam Lips | Replacement Performer |
+| Ensemble; Topher | Conor Ryan | Replacement Performer |
+| Ensemble; Topher | Sean Ronayne | Replacement Performer |
+| Ensemble; Woodland Creature; Jean-Michel; Lord Pinkleton; Woodland Creature | Nathan Lucrezio | Replacement Performer |
+| Fox; Ensemble; Swing; Fox; Lady of Ridicule; Raccoon | Shina Ann Morris | Replacement Performer |
+| Swing; Driver; Footman; Raccoon | Neil Haskell | Replacement Performer |
+| Swing; Driver; Footman; Raccoon | Cody Davis | Replacement Performer |
+| Swing; Driver; Footman; Raccoon; Woodland Creature | Brandon Leffler | Replacement Performer |
+| Swing; Driver; Footman; Raccoon; Woodland Creature | Callan Bergmann | Replacement Performer |
+| Swing; Driver; Footman; Raccoon; Woodland Creature | Dan Horn | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Bill Elliott, Doug Besterman, Larry Hochman |
+| Assistant Conductor | Lawrence Goldberg |
+| Associate Conductor | Matthew Antonio Perri |
+| Conductor | Andy Einhorn, Constantine Kitsopoulos |
+| Music Director | Andy Einhorn, Constantine Kitsopoulos |
+| Musical Supervisor/Arranger | David Chase |
+| Orchestrations | Danny Troob |
 | composer | Richard Rodgers |
 | conductor | Andy Einhorn |
 | music arranger | David Chase |
@@ -698,6 +1454,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Kristine Bendul |
+| Assistant Director/SDC Observer | Ryan Domres |
+| Associate Choreographer | Lee A Wilkins |
+| Associate Director | Gina Rattan |
+| Choreographer | Josh Rhodes |
+| Director | Mark Brokaw |
+| Fight Director | Thomas Schall |
 | assistant choreographer | Kristine Bendul |
 | associate choreographer | Lee A Wilkins |
 | associate director | Gina Rattan |
@@ -712,6 +1475,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | David Withrow, Martha Bromelmeier |
+| Assistant Lighting Designer | Nick Solyom |
+| Assistant Make-Up Designer | Robert Amodeo |
+| Assistant Scenic Designer | Aimee B Dombo |
+| Associate Costume Designer | Thomas M Beall |
+| Associate Hair & Wig Designer | Edward J Wilson |
+| Associate Lighting Designer | John Viesta |
+| Associate Scenic Designer | Hilary Noxon |
+| Associate Sound Designer | Jason Crystal |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Anna Louizos |
+| Sound Design | Nevin Steinberg |
 | assistant costume designer | David Withrow |
 | assistant lighting designer | Nick Solyom |
 | assistant make-up designer | Robert Amodeo |
@@ -732,6 +1510,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Holli Campbell, James Viggiano |
+| Associate Producer | Charles Salameno |
+| Casting | Adam Caldwell, Cindy Tolan |
+| Company Manager | Brig Berney |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Interactive Marketing | Situation Interactive |
+| Marketing and Promotions | SpotCo |
+| Press Representative | Bill Coyle, Sam Rudy, Shane Marshall Brown |
+| Producer | Aged in Wood, Blanket Fort Productions, Caiola Productions, Edward Walson, Eric Schmidt, Glass Slipper Productions LLC, James Spry, Jill Furman, Peter May, Robyn Goodman, Roy Furman, Sanford Robertson, Stephen Kocis, Ted Liebowitz, The Araca Group, Venetian Glass Productions, Walter Grossman |
 | advertising | Inc. Spotco |
 | assistant company manager | James Viggiano |
 | associate producer | Charles Salameno |
@@ -747,6 +1536,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Allison A Lee, Amy Steinman, Jennifer N Rogers, Zac Chandler |
+| Production Stage Manager | Ira Mont |
+| Stage Manager | Alexis Shorter, Zac Chandler |
 | assistant stage manager | Allison A Lee |
 | production stage manager | Ira Mont |
 | stage manager | Alexis Shorter |
@@ -755,6 +1547,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Mark Vanderpoel, Michael Kuennen, Peter Donovan |
+| Bassoon/Flute/Clarinet | Daniel Sullivan |
+| Cello | Sarah Seiver |
+| Clarinet/E flat Clarinet/Bass Clarinet | Jonathan Levine |
+| Clarinet/Eâ™­Clarinet/Bass Clarinet | Eric Weidman |
+| Concertmaster | Emily Bruskin Yarbrough |
+| Drums | Paul Pizzuti, Rich Rosenzweig |
+| French Horn | Aaron Korn, Adam Krauthamer, David Byrd Marrow, Eric Reed |
+| Harp | Susan Jolles |
+| Keyboard | Matthew Antonio Perri |
+| Oboe/English Horn | Laura Covey, Lynne Cohen |
+| Percussion | Bill Hayes |
+| Piccolo/Flute/Alto Flute | John Romeri, Katherine Fink |
+| Trombone/Bass Trombone | John Allred, Mark Patterson |
+| Trumpet 1/Flugelhorn/Piccolo Trumpet | Dominic Derasse |
+| Trumpet/Flugelhorn | Gareth Flowers |
+| Viola | JJ Johnson |
+| Violin | Emily Bruskin Yarbrough, Lisa Matricardi, Louise Owen, Maxim Moston, Mineko Yajima, Shinwon Kim |
 | bass | Mark Vanderpoel |
 | bassoon/flute/clarinet | "iii" Daniel Sullivan |
 | cello | Sarah J Seiver |
@@ -776,6 +1586,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | David Chase, Douglas Carter Beane |
+| Assistant Dance Captain | Brandon Leffler, Cody Davis, Kirstin Tucker |
+| Dance Captain | Drew Franklin, Kirstin Tucker |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Music Adaptation | David Chase |
+| Music Assistant | Brendan Whiting |
+| Music Coordinator | Howard Joines |
+| Music Copying | Anixter Rice Music Services |
+| New Book | Douglas Carter Beane |
+| Original Book | Oscar Hammerstein II |
+| Produced in Association with | Center Theatre Group |
+| Production Photographer | Carol Rosegg |
+| Synthesizer Programming | Jeff Marder |
+| Technical Supervision | Hudson Theatrical Associates |
 | bookwriter ((new book)) | Douglas Carter Beane |
 | bookwriter ((original book)) | Oscar Hammerstein II |
 | dance captain | Kirstin Tucker |
@@ -816,14 +1641,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

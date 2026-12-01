@@ -13,13 +13,13 @@ dates:
   opening: "1972-04-27"
   closing: "1972-06-03"
 counts:
-  previews: null
+  previews: 13
   performances: 44
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1972-04-27"
       end: "1972-06-03"
@@ -205,7 +205,75 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Susanna Walcott"
+      performer: "Caryll Coan"
+      person_id: "15224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis Nurse"
+      performer: "Wendell K Phillips"
+      person_id: "109671"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tituba"
+      performer: "Trezana Beverley"
+      person_id: "pbp-trezanabeverley"
+      covers: null
+      start: null
+      end: null
+    - character: "Abigail Williams"
+      performer: "Caryll Coan"
+      person_id: "15224"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Warren"
+      performer: "Kathleen Doyle"
+      person_id: "62468"
+      covers: null
+      start: null
+      end: null
+    - character: "John Proctor"
+      performer: "Richard Greene"
+      person_id: "92777"
+      covers: null
+      start: null
+      end: null
+    - character: "Deputy-Governor Danforth; Francis Nurse; Giles Corey"
+      performer: "John Newton"
+      person_id: "58236"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend Samuel Parris; Thomas Putnam"
+      performer: "Stuart Pankin"
+      person_id: "101862"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend John Hale"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      covers: null
+      start: null
+      end: null
+    - character: "Tituba"
+      performer: "Louise Stubbs"
+      person_id: "69633"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann Putnam; Elizabeth Proctor; Sarah Good"
+      performer: "Barbara Tarbuck"
+      person_id: "8398"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -213,6 +281,14 @@ people:
       role: "director"
       name: "\"i\" John Berry"
       person_id: "56898"
+    - department: "direction"
+      role: "Voice Director"
+      name: "Roland Gagnon"
+      person_id: "95495"
+    - department: "direction"
+      role: "Director"
+      name: "John Berry"
+      person_id: "pbp-johnberry"
     - department: "design"
       role: "costume designer"
       name: "Carrie Fishbein Robbins"
@@ -221,10 +297,25 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "stage manager"
       name: "Barbara Mae Phillips"
@@ -232,8 +323,18 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Newton"
+      person_id: "58236"
+      character: "Ezekiel Cheever"
 box_office:
   source: null
   first_week: null
@@ -263,11 +364,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -290,7 +389,7 @@ sources:
 
 # The Crucible
 
-*Revival play · opened 27 April 1972 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 27 April 1972 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -303,11 +402,12 @@ The play was first performed at the Martin Beck Theatre on Broadway on January 2
 | --- | --- |
 | Opened | 1972-04-27 |
 | Previewed from | — |
+| Previews | 13 |
 | Closed | 1972-06-03 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -327,6 +427,7 @@ No pre-Broadway engagement recorded.
 | Elizabeth Proctor | Martha Henry |
 | Elizabeth Proctor | Barbara Tarbuck |
 | Ezekiel Cheever | Richard Greene |
+| Francis Nurse | Wendell K Phillips |
 | Francis Nurse | Wendell Phillips |
 | Giles Corey | Sydney Walker |
 | Hopkins | Stuart Pankin |
@@ -339,6 +440,7 @@ No pre-Broadway engagement recorded.
 | Reverend John Hale | Philip Bosco |
 | Reverend Samuel Parris | Jerome Dempsey |
 | Sarah Good | Doris Rich |
+| Susanna Walcott | Caryll Coan |
 | Susanna Walcott | Crickett Coan |
 | Thomas Putnam | Ben Hammer |
 | Tituba | Theresa Merritt |
@@ -348,7 +450,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abigail Williams | Caryll Coan | Understudy/Swing |
+| Ann Putnam; Elizabeth Proctor; Sarah Good | Barbara Tarbuck | Understudy/Swing |
+| Deputy-Governor Danforth; Francis Nurse; Giles Corey | John Newton | Understudy/Swing |
+| John Proctor | Richard Greene | Understudy/Swing |
+| Mary Warren | Kathleen Doyle | Understudy/Swing |
+| Reverend John Hale | Robert Phalen | Understudy/Swing |
+| Reverend Samuel Parris; Thomas Putnam | Stuart Pankin | Understudy/Swing |
+| Tituba | Louise Stubbs | Understudy/Swing |
+| Tituba | Trezana Beverley | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ezekiel Cheever | John Newton | Replacement Performer |
 
 ## Music
 
@@ -358,12 +476,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Berry |
+| Voice Director | Roland Gagnon |
 | director | "i" John Berry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Carrie Fishbein Robbins |
 | scenic designer | Jo Mielziner |
 
@@ -371,12 +494,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Patrick Horrigan |
+| Stage Manager | Barbara Mae Phillips |
 | production stage manager | Patrick Horrigan |
 | stage manager | Barbara Mae Phillips |
 
@@ -386,7 +512,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Arthur Miller |
 
 ## Box Office
 
@@ -412,14 +540,13 @@ Hale arrives at the …
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

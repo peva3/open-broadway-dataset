@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-11-03"
   opening: "1964-11-08"
   closing: "1964-11-21"
 counts:
-  previews: null
+  previews: 5
   performances: 16
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1964-11-08"
       end: "1964-11-21"
@@ -72,7 +72,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Tom Considine"
+      performer: "Orson Bean"
+      person_id: "86175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Ryan"
+      performer: "David Doyle"
+      person_id: "21680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Frank Feeley"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delia Bresnahan"
+      performer: "Pert Kelton"
+      person_id: "88957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel Considine"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Gottlieb"
+      performer: "Eli Mintz"
+      person_id: "29299"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Billy Ryan; Tom Considine"
+      performer: "Richard Van Patton"
+      person_id: "pbp-richardvanpatton"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,6 +128,14 @@ people:
       role: "director"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "direction"
+      role: "Director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David M Pardoll"
+      person_id: "22017"
     - department: "design"
       role: "costume designer"
       name: "J Michael Travis"
@@ -92,6 +148,18 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -99,8 +167,17 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
   crew:
     - role: "stage manager"
+      name: "May Muth"
+      person_id: "77741"
+    - role: "Stage Manager"
       name: "May Muth"
       person_id: "77741"
   orchestra: []
@@ -134,11 +211,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -162,7 +236,7 @@ sources:
 
 # I Was Dancing
 
-*Original play · opened 08 November 1964 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 08 November 1964 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -173,12 +247,13 @@ I Was Dancing is a play by Edwin O'Connor. The work premiered on Broadway at the
 | Field | Value |
 | --- | --- |
 | Opened | 1964-11-08 |
-| Previewed from | — |
+| Previewed from | 1964-11-03 |
+| Previews | 5 |
 | Closed | 1964-11-21 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -189,18 +264,30 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Al Gottlieb | Eli Mintz |
+| Billy Ryan | David Doyle |
+| Daniel Considine | Burgess Meredith |
+| Delia Bresnahan | Pert Kelton |
+| Father Frank Feeley | Barnard Hughes |
 | Performer | Meredith |
 | Performer | David Doyle |
 | Performer | Eli Mintz |
 | Performer | Barnard Hughes |
 | Performer | Orson Bean |
 | Performer | Pert Kelton |
+| Tom Considine | Orson Bean |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy Ryan; Tom Considine | Richard Van Patton | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -210,12 +297,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | David M Pardoll |
+| Director | Garson Kanin |
 | director | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | J Michael Travis |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Oliver Smith |
 | costume designer | J Michael Travis |
 | lighting designer | Martin Aronstein |
 | scenic designer | Oliver Smith |
@@ -224,6 +316,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Liff |
+| Press Representative | Jay Russell, Lila Glaser King |
+| Producer | David Merrick |
 | associate producer | Samuel Liff |
 | press representative | Jay Russell |
 | producer | David Merrick |
@@ -232,6 +327,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | May Muth |
 | stage manager | May Muth |
 
 ## Orchestra
@@ -242,6 +338,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edwin O'Conner |
 | playwright | Edwin O'Conner |
 
 ## Box Office
@@ -262,8 +359,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -271,7 +366,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

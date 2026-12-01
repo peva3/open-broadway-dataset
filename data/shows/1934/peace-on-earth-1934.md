@@ -212,6 +212,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Biff Morris; Flynn"
+      performer: "Donald Black"
+      person_id: "24176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lena; Miss Ellen Bancroft"
+      performer: "Alice Brooks"
+      person_id: "3174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Carl Kelsey; Primo; The District Attorney"
+      performer: "John Brown"
+      person_id: "56976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marjorie Howard; Mary Bonner"
+      performer: "Allace Carroll"
+      person_id: "3647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Andrews"
+      performer: "Alven Dexter"
+      person_id: "4078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dean Walker; The Judge"
+      performer: "Charles Esdale"
+      person_id: "16258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Wilcox; Ryan"
+      performer: "Earl Ford"
+      person_id: "26378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Peters; The Messenger"
+      performer: "John Garfield"
+      person_id: "57526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fenning; Radio Announcer"
+      performer: "David Kerman"
+      person_id: "21912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max; Mike; The Cop"
+      performer: "David Lesan"
+      person_id: "21985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Murdoch"
+      performer: "James Macdonald"
+      person_id: "51852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike; The Blues Singer"
+      performer: "Mara Tartar"
+      person_id: "71961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Boynton; Speed"
+      performer: "Charles P Thompson"
+      person_id: "16819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attorney Gordon; Bill Prentice; Krauss"
+      performer: "Frank Tweddell"
+      person_id: "36030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Miller"
+      performer: "Clement Wilenchick"
+      person_id: "18975"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,14 +325,29 @@ people:
       role: "director (staging)"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert B Sinclair"
+      person_id: "93721"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Blankfort"
+      person_id: "78473"
     - department: "design"
       role: "scenic designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Scenic Design"
       name: "Cleon Throckmorton"
       person_id: "19001"
   producers:
     - role: "producer"
       name: "Union"
       person_id: "103934"
+    - role: "Producer"
+      name: "The Theatre Union"
+      person_id: "pbp-thetheatreunion"
   crew: []
   orchestra: []
   replacements: []
@@ -293,6 +413,7 @@ sources:
 | --- | --- |
 | Opened | 1934-03-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-04-17 |
 | Performances | 18 |
 | Intermissions | 0 |
@@ -308,22 +429,37 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Attorney Gordon; Bill Prentice; Krauss | Frank Tweddell |
+| Biff Morris; Flynn | Donald Black |
 | Bill Prentice | Frank Tweddell |
 | Bishop Parkes | Thomas Coffin Cooke |
+| Bob Peters; The Messenger | John Garfield |
 | Charlie Wilcox | Earl Ford |
+| Charlie Wilcox; Ryan | Earl Ford |
 | Company Guard | Paul Stein |
 | Dean Walker | Charles Esdale |
+| Dean Walker; The Judge | Charles Esdale |
 | Dr. Carl Kelsey | John Brown |
+| Dr. Carl Kelsey; Primo; The District Attorney | John Brown |
 | Fenning | David Kerman |
+| Fenning; Radio Announcer | David Kerman |
 | Flynn | Donald A Black |
 | Fred Miller | Clem Wilenchick |
+| Fred Miller | Clement Wilenchick |
+| Harry Boynton; Speed | Charles P Thompson |
 | Henry Murdoch | "ii" James Macdonald |
+| Henry Murdoch | James Macdonald |
 | Jo Owens | Ethel Intropidi |
+| John Andrews | Alven Dexter |
 | John Andrews | Alvin Dexter |
 | Laurie Owens | Hilda Reis |
 | Lena | Alice Brooks |
+| Lena; Miss Ellen Bancroft | Alice Brooks |
 | Marjorie Howard | Allace Carroll |
+| Marjorie Howard; Mary Bonner | Allace Carroll |
 | Max | David Lesan |
+| Max; Mike; The Cop | David Lesan |
+| Mike; The Blues Singer | Mara Tartar |
 | Peter Owens | Maurice Wells |
 | President Howard | Halliam Bosworth |
 | Prof. Frank Anderson | Walter Vonnegut |
@@ -341,6 +477,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -349,18 +489,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Michael Blankfort |
+| Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Union |
 | producer | Union |
 
 ## Stage Crew
@@ -375,6 +519,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Albert Maltz, George Sklar |
 | playwright | George Sklar |
 
 ## Box Office

@@ -186,6 +186,7 @@ sources:
 | --- | --- |
 | Opened | 1962-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-12-05 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -216,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

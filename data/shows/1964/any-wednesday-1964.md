@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-02-14"
   opening: "1964-02-18"
   closing: "1966-06-26"
 counts:
-  previews: null
+  previews: 4
   performances: 983
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,69 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Sandy Smith"
+      person_id: "98559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Cook"
+      person_id: "8186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeffrey Lynn"
+      person_id: "54324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Gaynes"
+      person_id: "38775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kenneth Mars"
+      person_id: "63401"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "John Cleves"
+      performer: "John Dutra"
+      person_id: "57333"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen Gordon"
+      performer: "Cynthia Harris"
+      person_id: "20204"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy Cleves"
+      performer: "Lucy Prentis"
+      person_id: "70048"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Henry Kaplan"
+      person_id: "46213"
+    - department: "direction"
+      role: "Director"
       name: "Henry Kaplan"
       person_id: "46213"
     - department: "design"
@@ -103,16 +160,58 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "Kenneth"
+      person_id: "pbp-kenneth"
   producers:
     - role: "producer"
       name: "Peter S Katz"
       person_id: "89407"
+    - role: "Producer"
+      name: "George W George"
+      person_id: "39546"
+    - role: "Producer"
+      name: "Frank Granat"
+      person_id: "35501"
+    - role: "Producer"
+      name: "Howard Erskine"
+      person_id: "47400"
+    - role: "Producer"
+      name: "Peter S Katz"
+      person_id: "89407"
+    - role: "Producer"
+      name: "Edward Specter Productions, Inc."
+      person_id: "pbp-edwardspecterproductionsinc"
   crew:
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "Production Stage Manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mary K Wells"
+      person_id: "75939"
+      character: "Dorothy Cleves"
+    - role: "Replacement Performer"
+      name: "Charles Baxter"
+      person_id: "15961"
+      character: "John Cleves"
 box_office:
   source: null
   first_week: null
@@ -172,11 +271,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -216,7 +312,8 @@ Amanda Barrie played the lead role in the London production which was less succe
 | Field | Value |
 | --- | --- |
 | Opened | 1964-02-18 |
-| Previewed from | — |
+| Previewed from | 1964-02-14 |
+| Previews | 4 |
 | Closed | 1966-06-26 |
 | Performances | 983 |
 | Intermissions | 0 |
@@ -239,12 +336,28 @@ No pre-Broadway engagement recorded.
 | Ellen Gordon | Sandy Dennis |
 | John Cleves | Don Porter |
 | John Cleves | John Dutra |
+| Unnamed role | George Gaynes |
+| Unnamed role | Jeffrey Lynn |
+| Unnamed role | Kenneth Mars |
+| Unnamed role | Barbara Cook |
+| Unnamed role | Sandy Smith |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dorothy Cleves | Lucy Prentis | Understudy/Swing |
+| Ellen Gordon | Cynthia Harris | Understudy/Swing |
+| John Cleves | John Dutra | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dorothy Cleves | Mary K Wells | Replacement Performer |
+| John Cleves | Charles Baxter | Replacement Performer |
 
 ## Music
 
@@ -254,12 +367,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Henry Kaplan |
 | director | Henry Kaplan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Kenneth |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Robert Randolph |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Tharon Musser |
@@ -269,6 +387,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting Consultant | Alan Shayne, Michael Shurtleff |
+| General Manager | Edward H Davis |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Mel Kopp |
+| Producer | Edward Specter Productions, Inc., Frank Granat, George W George, Howard Erskine, Peter S Katz |
 | advertising | Ingram Ash |
 | casting consultant | Michael Shurtleff |
 | general manager | Edward H Davis |
@@ -280,6 +404,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Porter Van Zandt |
 | production stage manager | Porter Van Zandt |
 
 ## Orchestra
@@ -290,6 +415,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Randolph | Richard Burns |
+| Photographer | Wallace Litwin |
+| Special Assistant to Miss Aldredge | Lohr Wilson |
+| Writer | Muriel Resnik |
 | assistant to mr. randolph | Richard Burns |
 | playwright | Muriel Resnik |
 | production assistant | Nelle Nugent |
@@ -321,15 +450,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1948-02-16"
       end: "1948-02-21"
@@ -65,6 +65,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Helen Alving"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oswald Alving"
+      performer: "Alfred Ryder"
+      person_id: "90486"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,14 +87,28 @@ people:
       role: "director (staging)"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
     - role: "producer"
       name: "Louis J Singer"
       person_id: "69132"
+    - role: "Producer"
+      name: "Louis J Singer"
+      person_id: "69132"
+    - role: "Producer"
+      name: "American Repertory Theater"
+      person_id: "pbp-americanrepertorytheater"
   crew: []
   orchestra: []
   replacements: []
@@ -142,7 +170,7 @@ sources:
 
 # Ghosts
 
-*Revival play · opened 16 February 1948 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 16 February 1948 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -158,11 +186,12 @@ Ibsen disliked the English translator William Archer's use of the word "Ghosts" 
 | --- | --- |
 | Opened | 1948-02-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-02-21 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -175,6 +204,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Jacob Engstrand | Robert Emhardt |
 | Mrs. Helen Alving | Eva Le Gallienne |
+| Mrs. Helen Alving | Eva LeGallienne |
+| Oswald Alving | Alfred Ryder |
 | Oswald Alving | Alfred Ryder |
 | Pastor Manders | Herbert Berghof |
 | Regina Engstrand | Jean Hagen |
@@ -185,6 +216,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -193,18 +228,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | American Repertory Theater, Louis J Singer |
 | producer | Louis J Singer |
 
 ## Stage Crew
@@ -219,6 +257,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Eva LeGallienne |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office

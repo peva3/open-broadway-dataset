@@ -79,6 +79,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Therese Delbar"
+      performer: "Irene Brown"
+      person_id: "48401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emile Delbar"
+      performer: "Cedric Hardwicke"
+      person_id: "100346"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,11 +101,22 @@ people:
       role: "director (staging)"
       name: "Gilbert Miller"
       person_id: "40491"
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew: []
   orchestra: []
   replacements: []
@@ -158,6 +183,7 @@ sources:
 | --- | --- |
 | Opened | 1936-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -175,8 +201,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Catherine | Jean Forbes Robertson |
 | Emile Delbar | Cedric Hardwicke |
+| Emile Delbar | Cedric Hardwicke |
 | Gustave | Henry Vincent |
 | Solange | Louise Platt |
+| Therese Delbar | Irene Brown |
 | Therese Delbar | Irene Browne |
 | Thierry Keller | Frank Lawton |
 | Toni Flammery | Thomas Collins |
@@ -187,6 +215,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -195,17 +227,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gilbert Miller |
 
 ## Stage Crew
 
@@ -219,6 +255,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Henri Bernstein |
+| Writer | H M Harwood |
 | playwright | H M Harwood |
 
 ## Box Office

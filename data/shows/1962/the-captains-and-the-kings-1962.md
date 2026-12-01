@@ -79,6 +79,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Richard Kohner"
+      performer: "Dana Andrews"
+      person_id: "pbp-danaandrews"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Romano"
+      performer: "Joseph Campanella"
+      person_id: "59465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Benton"
+      performer: "Stephen Chase"
+      person_id: "101222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Hall"
+      performer: "Alexander Clark Jr."
+      person_id: "2598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Collins"
+      performer: "Lee Grant"
+      person_id: "65619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Bradley"
+      performer: "Peter Graves"
+      person_id: "89186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Endicott"
+      performer: "Robert Kenneally"
+      person_id: "pbp-robertkenneally"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Locke"
+      performer: "Gavin MacLeod"
+      person_id: "37813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Howard Bradley"
+      performer: "Conrad Nagel"
+      person_id: "19504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Norris Wrightson"
+      performer: "Charles Ruggles"
+      person_id: "16921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Whitmore; Shore Patrolman"
+      performer: "Thomas Ruisinger"
+      person_id: "104733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jordan"
+      performer: "Joseph Sullivan"
+      person_id: "60047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Swanson"
+      performer: "William Swetland"
+      person_id: "111562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Cook"
+      performer: "Robert N. Terry"
+      person_id: "pbp-robertnterry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Gregg (Ret.)"
+      performer: "Warren Wade"
+      person_id: "109557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Riggs"
+      performer: "Wayne Wilson"
+      person_id: "109630"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,18 +199,46 @@ people:
       role: "director"
       name: "Joseph Anthony"
       person_id: "59389"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Anthony"
+      person_id: "59389"
     - department: "design"
       role: "lighting designer"
+      name: "James Trittipo"
+      person_id: "52231"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Trittipo"
+      person_id: "52231"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Trittipo"
+      person_id: "52231"
+    - department: "design"
+      role: "Lighting Design"
       name: "James Trittipo"
       person_id: "52231"
   producers:
     - role: "producer (by arrangement with)"
       name: "Joel W Schenker"
       person_id: "56628"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "Joel Schenker"
+      person_id: "56611"
   crew:
     - role: "production stage manager"
       name: "Bill Ross"
       person_id: "11259"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
+      name: "Loy Nilson"
+      person_id: "69703"
   orchestra: []
   replacements: []
 box_office:
@@ -162,6 +302,7 @@ sources:
 | --- | --- |
 | Opened | 1962-01-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-01-06 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -177,6 +318,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Admiral Benton | Stephen Chase |
+| Admiral Cook | Robert N. Terry |
+| Admiral Gregg (Ret.) | Warren Wade |
+| Admiral Hall | Alexander Clark Jr. |
+| Admiral Howard Bradley | Conrad Nagel |
+| Admiral Riggs | Wayne Wilson |
+| Admiral Swanson | William Swetland |
+| Carl Romano | Joseph Campanella |
+| Harry Locke | Gavin MacLeod |
+| Joe Bradley | Peter Graves |
+| Jordan | Joseph Sullivan |
+| Lt. Endicott | Robert Kenneally |
+| Lt. Whitmore; Shore Patrolman | Thomas Ruisinger |
 | Performer | Charles Ruggles |
 | Performer | Conrad Nagel |
 | Performer | Alexander Clark Jr. |
@@ -184,12 +338,19 @@ No pre-Broadway engagement recorded.
 | Performer | Joseph Campanella |
 | Performer | Lee Grant |
 | Performer | Peter Graves |
+| Richard Kohner | Dana Andrews |
+| Rose Collins | Lee Grant |
+| Senator Norris Wrightson | Charles Ruggles |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -199,18 +360,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Trittipo |
+| Lighting Design | James Trittipo |
+| Scenic Design | James Trittipo |
 | lighting designer | James Trittipo |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Kornzweig, Karl N Bernstein |
+| Producer | Joel Schenker, The Theatre Guild |
 | press representative | Ben Kornzweig |
 | producer (by arrangement with) | Joel W Schenker |
 
@@ -218,6 +385,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Loy Nilson |
 | production stage manager | Bill Ross |
 
 ## Orchestra
@@ -228,6 +397,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | John Gerstad |
+| Writer | Leo Lieberman |
 | playwright | Leo Lieberman |
 
 ## Box Office

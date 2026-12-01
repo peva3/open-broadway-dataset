@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-02-08"
   opening: "2008-02-28"
   closing: "2008-07-20"
 counts:
-  previews: null
+  previews: 20
   performances: 165
   intermissions: 1
 runtime_minutes: null
@@ -114,7 +114,65 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Edwina; Marianna; Sudabey"
+      performer: "De'Adre Aziza"
+      person_id: "22522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joop; Mr. Franklin; Mr. Venus"
+      performer: "Colman Domingo"
+      person_id: "19386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christophe; Hugo; Terry"
+      performer: "Chad Goodridge"
+      person_id: "15765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Desi; Renata; Sherry"
+      performer: "Rebecca Naomi Jones"
+      person_id: "91884"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joop; Mr. Franklin; Mr. Venus"
+      performer: "Billy Eugene Jones"
+      person_id: "11507"
+      covers: null
+      start: null
+      end: null
+    - character: "Desi; Edwina; Marianna; Renata; Sherry; Sudabey"
+      performer: "Kelly McCreary"
+      person_id: "63097"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother"
+      performer: "Karen Pittman"
+      person_id: "61826"
+      covers: null
+      start: null
+      end: null
+    - character: "Narrator"
+      performer: "David Ryan Smith"
+      person_id: "22231"
+      covers: null
+      start: null
+      end: null
+    - character: "Christophe; Hugo; Terry; Youth"
+      performer: "Lawrence Stallings"
+      person_id: "65389"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -124,6 +182,30 @@ people:
       person_id: "44933"
     - department: "music"
       role: "musical supervisor"
+      name: "Heidi Rodewald"
+      person_id: "44933"
+    - department: "music"
+      role: "Co-Composer"
+      name: "Stew"
+      person_id: "101740"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Stew"
+      person_id: "101740"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Stew"
+      person_id: "101740"
+    - department: "music"
+      role: "Co-Composer"
+      name: "Heidi Rodewald"
+      person_id: "44933"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Heidi Rodewald"
+      person_id: "44933"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Heidi Rodewald"
       person_id: "44933"
     - department: "direction"
@@ -140,6 +222,22 @@ people:
       person_id: "101209"
     - department: "direction"
       role: "assistant choreographer"
+      name: "William Isaac"
+      person_id: "110898"
+    - department: "direction"
+      role: "Director"
+      name: "Annie Dorsen"
+      person_id: "6031"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Karole Armitage"
+      person_id: "61955"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Stephen Brackett"
+      person_id: "101209"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "William Isaac"
       person_id: "110898"
     - department: "design"
@@ -174,6 +272,42 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Elizabeth Hope Clancy"
+      person_id: "29609"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Nathan Koch"
+      person_id: "pbp-nathankoch"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Chloe Chapin"
+      person_id: "17645"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Sporer"
+      person_id: "505"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Kevin Brubaker"
+      person_id: "63601"
   producers:
     - role: "executive producer"
       name: "Joey Parnes"
@@ -190,6 +324,78 @@ people:
     - role: "producer (in association with)"
       name: "The Joseph Papp Public Theater / New York Shakespea Eusti"
       person_id: "103805"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Bill Kenwright"
+      person_id: "11177"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Barbara &amp; Buddy Freitag"
+      person_id: "pbp-barbaraampbuddyfreitag"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Emily Landau"
+      person_id: "pbp-emilylandau"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Larry Hirschhorn"
+      person_id: "pbp-larryhirschhorn"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Elie Hirschfeld"
+      person_id: "pbp-eliehirschfeld"
+    - role: "Producer"
+      name: "Jed Bernstein"
+      person_id: "54121"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Jacki Barlia Florin"
+      person_id: "50779"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Vasi Laurence"
+      person_id: "pbp-vasilaurence"
+    - role: "Producer"
+      name: "Patricia Flicker Addiss"
+      person_id: "pbp-patriciaflickeraddiss"
+    - role: "Producer"
+      name: "The Public Theater"
+      person_id: "103884"
+    - role: "Producer"
+      name: "Berkeley Repertory Theatre"
+      person_id: "pbp-berkeleyrepertorytheatre"
+    - role: "Associate Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Assistant Producer"
+      name: "John Johnson"
+      person_id: "57844"
   crew:
     - role: "assistant stage manager"
       name: "Cynthia Cahill"
@@ -200,6 +406,18 @@ people:
     - role: "production stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Production Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Stage Manager"
+      name: "Jason Hindelang"
+      person_id: "53129"
+    - role: "Assistant Stage Manager"
+      name: "Cynthia Cahill"
+      person_id: "20184"
+    - role: "Assistant Stage Manager"
+      name: "John Bantay"
+      person_id: "56834"
   orchestra:
     - instrument: "drums"
       performer: "Christian Cassan"
@@ -220,6 +438,22 @@ people:
     - instrument: "guitar instructor"
       performer: "Steve Bargunet"
       person_id: "101476"
+      chair: null
+    - instrument: "Bass/Vocals"
+      performer: "Heidi Rodewald"
+      person_id: "44933"
+      chair: null
+    - instrument: "Drums"
+      performer: "Christian Cassan"
+      person_id: "17810"
+      chair: null
+    - instrument: "Guitar/Keyboard/Backing Vocals"
+      performer: "Christian Gibbs"
+      person_id: "17818"
+      chair: null
+    - instrument: "Keyboard/Guitar/Backing Vocals"
+      performer: "Jon Spurney"
+      person_id: "59066"
       chair: null
   replacements: []
 box_office:
@@ -475,11 +709,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -517,7 +748,8 @@ The musical was developed at the Sundance Institute Theatre Lab in 2004 and 2005
 | Field | Value |
 | --- | --- |
 | Opened | 2008-02-28 |
-| Previewed from | — |
+| Previewed from | 2008-02-08 |
+| Previews | 20 |
 | Closed | 2008-07-20 |
 | Performances | 165 |
 | Intermissions | 1 |
@@ -533,9 +765,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Christophe; Hugo; Terry | Chad Goodridge |
+| Desi; Renata; Sherry | Rebecca Naomi Jones |
 | Edwina | De'Adre Aziza |
+| Edwina; Marianna; Sudabey | De'Adre Aziza |
 | Hugo | Lawrence Stallings |
 | Joop | Billy Eugene Jones |
+| Joop; Mr. Franklin; Mr. Venus | Colman Domingo |
 | Mother | Eisa Davis |
 | Mother | Karen Pittman |
 | Mr. Venus | Colman Domingo |
@@ -550,12 +786,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Christophe; Hugo; Terry; Youth | Lawrence Stallings | Understudy/Swing |
+| Desi; Edwina; Marianna; Renata; Sherry; Sudabey | Kelly McCreary | Understudy/Swing |
+| Joop; Mr. Franklin; Mr. Venus | Billy Eugene Jones | Understudy/Swing |
+| Mother | Karen Pittman | Understudy/Swing |
+| Narrator | David Ryan Smith | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Co-Composer | Heidi Rodewald, Stew |
+| Music Orchestrations | Heidi Rodewald |
+| Musical Supervisor | Heidi Rodewald, Stew |
+| Orchestrations | Stew |
 | composer | Heidi Rodewald |
 | musical supervisor | Heidi Rodewald |
 
@@ -563,6 +813,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | William Isaac |
+| Assistant Director | Stephen Brackett |
+| Choreographer | Karole Armitage |
+| Director | Annie Dorsen |
 | assistant choreographer | William Isaac |
 | assistant director | Stephen Brackett |
 | choreographer | Karole Armitage |
@@ -572,6 +826,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Chloe Chapin |
+| Assistant Lighting Design | Aaron Sporer |
+| Assistant Sound Design | Kevin Brubaker |
+| Assistant to the Set Designer | Amanda Stephens, Nathan Koch |
+| Costume Design | Elizabeth Hope Clancy |
+| Lighting Design | Kevin Adams |
+| Scenic Design | David Korins |
+| Sound Design | Thomas Morse |
 | assistant costume designer | Chloe Chapin |
 | assistant lighting designer | Aaron Sporer |
 | assistant sound designer | Kevin Brubaker |
@@ -585,6 +847,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Jack Bowdan, Jay Binder |
+| Advertising | Serino Coyne |
+| Assistant Producer | John Johnson |
+| Associate Producer | Sue Wagner |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Kim Sellon |
+| Executive Producer | Joey Parnes |
+| General Manager | Joey Parnes |
+| General Press Representative | Sam Rudy |
+| Interactive Marketing and Website Design | Situation Interactive |
+| Press Representative | Charles J. Siedenburg, Dale R. Heller, Robert Lasko, Sam Rudy |
+| Producer | Barbara &amp; Buddy Freitag, Berkeley Repertory Theatre, Bill Kenwright, Bob Boyett, Broadway+Across+America, Chase Mishkin, Elie Hirschfeld, Elizabeth I McCann, Emily Landau, Jacki Barlia Florin, Jed Bernstein, Larry Hirschhorn, Ostar Productions, Patricia Flicker Addiss, Peter May, Ruth Hendel, Spring Sirkin, The Public Theater, The Shubert Organization, Vasi Laurence, Wendy Federman |
+| Special Marketing | Walk Tall Girl Productions |
 | advertising | Inc. Serino Coyne |
 | assistant producer | John Johnson |
 | associate producer | SD Wagner |
@@ -600,6 +875,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Cynthia Cahill, John Bantay |
+| Production Stage Manager | Tripp Phillips |
+| Stage Manager | Jason Hindelang |
 | assistant stage manager | Cynthia Cahill |
 | production stage manager | Tripp Phillips |
 | stage manager | Jason Hindelang |
@@ -608,6 +886,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass/Vocals | Heidi Rodewald |
+| Drums | Christian Cassan |
+| Guitar/Keyboard/Backing Vocals | Christian Gibbs |
+| Keyboard/Guitar/Backing Vocals | Jon Spurney |
 | drums | Christian Cassan |
 | guitar instructor | Steve Bargunet |
 | guitar technician | Mike Fornatale |
@@ -618,6 +900,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Set Design | Rod Lemmond |
+| Book | Stew |
+| Created in Collaboration with | Annie Dorsen |
+| Dance Captain | David Ryan Smith |
+| Dialect Coach | Elizabeth Smith |
+| Lyrics | Stew |
+| Music Copyist | Emily Grishman Music Preparation |
+| Musical Coordinator | Seymour Red Press |
+| Pre-Production Photographer | Steve Halin |
+| Production Photographer | Carol Rosegg |
+| Transcription and Music Consultant | Matthew Henning |
+| Vocal Coach | Barbara Maier Gustern |
 | additional material ("written in collaboration") | Annie Dorsen |
 | bookwriter | Stew |
 | dance captain | David Ryan Smith |
@@ -675,12 +969,8 @@ The Narrator's self-reflections promptly enter into the Youth's story ("Work the
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

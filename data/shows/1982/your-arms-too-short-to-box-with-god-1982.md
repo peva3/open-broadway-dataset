@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-08-31"
   opening: "1982-09-09"
   closing: "1982-11-07"
 counts:
-  previews: null
+  previews: 11
   performances: 69
   intermissions: 1
 runtime_minutes: null
@@ -163,6 +163,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Al Green"
+      person_id: "1591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Quincella"
+      person_id: "pbp-quincella"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -187,10 +201,42 @@ people:
       role: "assistant conductor"
       name: "\"Butch\" Robert Sam"
       person_id: "93659"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Powell"
+      person_id: "79074"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Powell"
+      person_id: "79074"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Robert"
+      person_id: "68528"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "HB Barnum"
+      person_id: "42762"
+    - department: "music"
+      role: "Dance Music"
+      name: "HB Barnum"
+      person_id: "42762"
     - department: "direction"
       role: "choreographer"
       name: "Talley Beatty"
       person_id: "102963"
+    - department: "direction"
+      role: "Director of Entire Production"
+      name: "Vinnette Carroll"
+      person_id: "107510"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Talley Beatty"
+      person_id: "102963"
+    - department: "direction"
+      role: "Choreography Re-Staging"
+      name: "Ralf Paul Haze"
+      person_id: "90990"
     - department: "design"
       role: "sound designer"
       name: "R Shepard"
@@ -203,6 +249,30 @@ people:
       role: "costume designer"
       name: "William Schroder"
       person_id: "111466"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Sound Design"
+      name: "R Shepard"
+      person_id: "90750"
+    - department: "design"
+      role: "Sound Design"
+      name: "J. Esher"
+      person_id: "pbp-jesher"
+    - department: "design"
+      role: "Ms. LaBelle's Hair"
+      name: "Norma Harris"
+      person_id: "pbp-normaharris"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -213,6 +283,15 @@ people:
     - role: "associate producer"
       name: "Jerry R Moore"
       person_id: "55007"
+    - role: "Associate Producer"
+      name: "Jerry R Moore"
+      person_id: "55007"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Co-Producer"
+      name: "Urban Arts Theatre"
+      person_id: "106450"
   crew:
     - role: "stage manager"
       name: "Jonathan Weiss"
@@ -223,6 +302,15 @@ people:
     - role: "production stage manager"
       name: "Robert Borod"
       person_id: "93788"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
+      name: "Jonathan Weiss"
+      person_id: "59220"
+    - role: "Assistant Stage Manager"
+      name: "Leslie Hardesty Sisson"
+      person_id: "66696"
   orchestra:
     - instrument: "trumpet and trombone"
       performer: "Butch Ingram"
@@ -256,6 +344,42 @@ people:
       performer: "William Ingram"
       person_id: "110897"
       chair: null
+    - instrument: "Piano"
+      performer: "Michael Powell"
+      person_id: "79074"
+      chair: null
+    - instrument: "Organ and Synthesizer"
+      performer: "Robert"
+      person_id: "68528"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jerry Beckles"
+      person_id: "54885"
+      chair: null
+    - instrument: "Drums"
+      performer: "John Ingram"
+      person_id: "57780"
+      chair: null
+    - instrument: "Guitar"
+      performer: "William Ingram"
+      person_id: "110897"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Juan J Gutierrez"
+      person_id: "60589"
+      chair: null
+    - instrument: "Trumpet and Flugelhorn"
+      performer: "Robert T Ingram"
+      person_id: "94867"
+      chair: null
+    - instrument: "Trumpet and Trombone"
+      performer: "Butch Ingram"
+      person_id: "13604"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "James Ingram"
+      person_id: "51683"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -287,7 +411,7 @@ awards:
     result: "nominated"
     recipient: "Al Green"
     recipient_type: "person"
-    person_id: null
+    person_id: "1591"
     productions:
       - "Your Arm's Too Short To Box With God"
     production_ids:
@@ -304,7 +428,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -342,7 +465,8 @@ A 1980 revival was the Broadway debut of star Jennifer Holliday, then billed as 
 | Field | Value |
 | --- | --- |
 | Opened | 1982-09-09 |
-| Previewed from | — |
+| Previewed from | 1982-08-31 |
+| Previews | 11 |
 | Closed | 1982-11-07 |
 | Performances | 69 |
 | Intermissions | 1 |
@@ -360,6 +484,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Performer | The Bobby Hill |
 | Performer | Tommi Johnson |
+| Performer | Al Green |
 | Performer | Cynthia Henry |
 | Performer | Dwayne Phelps |
 | Performer | Elijah Gill |
@@ -377,6 +502,7 @@ No pre-Broadway engagement recorded.
 | Performer | Patti LaBelle |
 | Performer | Ralf Paul Haze |
 | Performer | Rufus E Jackson |
+| Performer | Quincella |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -384,10 +510,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Robert |
+| Conductor | Michael Powell |
+| Dance Music | HB Barnum |
+| Music Orchestrations | HB Barnum |
+| Musical Director | Michael Powell |
 | assistant conductor | "Butch" Robert Sam |
 | composer (additional music) | Micki Grant |
 | composer/lyricist | Alex Bradford |
@@ -398,12 +533,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Talley Beatty |
+| Choreography Re-Staging | Ralf Paul Haze |
+| Director of Entire Production | Vinnette Carroll |
 | choreographer | Talley Beatty |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Schroder |
+| Lighting Design | Richard Winkler |
+| Ms. LaBelle's Hair | Norma Harris |
+| Scenic Design | William Schroder |
+| Sound Design | J. Esher, R Shepard |
 | costume designer | William Schroder |
 | lighting designer | Richard Winkler |
 | sound designer | R Shepard |
@@ -412,6 +555,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Winner Communications, Inc. |
+| Associate Producer | Jerry R Moore |
+| Co-Producer | Urban Arts Theatre |
+| Company Manager | Stephanie S Hughley |
+| General Manager | Alecia Parker, Patricia Morinelli |
+| General Press Representative | Owen Levy |
+| National Press Representative | Burnham Callaghan Associates |
+| Producer | Barry &amp; Fran Weissler |
 | advertising | Inc. Winner Communications |
 | associate producer | Jerry R Moore |
 | company manager | Stephanie S Hughley |
@@ -425,6 +576,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Leslie Hardesty Sisson |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | Jonathan Weiss |
 | assistant stage manager | Leslie Hardesty Sisson |
 | production stage manager | Robert Borod |
 | stage manager | Jonathan Weiss |
@@ -433,6 +587,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Jerry Beckles |
+| Drums | John Ingram |
+| Guitar | William Ingram |
+| Organ and Synthesizer | Robert |
+| Percussion | Juan J Gutierrez |
+| Piano | Michael Powell |
+| Trumpet and Flugelhorn | Robert T Ingram |
+| Trumpet and Trombone | Butch Ingram |
+| Woodwinds | James Ingram |
 | bass | Jerry Beckles |
 | drums | John Ingram |
 | guitar | William Ingram |
@@ -446,6 +609,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Micki Grant |
+| Additional Music | Micki Grant |
+| Conceived from the Book of St. Matthew | Vinnette Carroll |
+| Dance Captain | Ralf Paul Haze |
+| Lyrics | Alex Bradford |
+| Music | Alex Bradford |
+| Music Arrangements | Michael Powell |
+| Photographer | Martha Swope |
+| Production Coordinator | Daniel F Kearns |
+| Production Supervisor | Jerry R Moore |
 | bookwriter | Vinnette Carroll |
 | dance captain | Ralf Paul Haze |
 | production coordinator | Daniel F Kearns |
@@ -476,7 +649,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.

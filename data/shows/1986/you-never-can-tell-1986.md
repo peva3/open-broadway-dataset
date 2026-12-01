@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-09-19"
   opening: "1986-10-09"
   closing: "1987-01-25"
 counts:
-  previews: null
+  previews: 23
   performances: 125
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1986-10-09"
       end: "1987-01-25"
@@ -128,7 +128,58 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "John Cullum"
+      person_id: "57195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Diol"
+      person_id: "pbp-susandiol"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Backus"
+      person_id: "92486"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Clandon; Parlormaid"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Crampton; Mr. M'Comas; Waiter"
+      performer: "Tom Brennan"
+      person_id: "105308"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Valentine; Mr. Bohun; Second Waiter"
+      performer: "John Hutton"
+      person_id: "57776"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolly Clandon; Gloria Clandon"
+      performer: "Tracy Sallows"
+      person_id: "106087"
+      covers: null
+      start: null
+      end: null
+    - character: "Philip Clandon"
+      performer: "Eric Swanson"
+      person_id: "31262"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,6 +187,14 @@ people:
       role: "director"
       name: "Stephen Porter"
       person_id: "101373"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
     - department: "design"
       role: "costume designer"
       name: "Martin Pakledinaz"
@@ -152,10 +211,29 @@ people:
       role: "scenic designer"
       name: "Thomas Lynch"
       person_id: "104615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Carol Klein"
@@ -163,6 +241,12 @@ people:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
+      name: "Carol Klein"
+      person_id: "14755"
   orchestra: []
   replacements: []
 box_office:
@@ -303,11 +387,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -334,7 +415,7 @@ sources:
 
 # You Never Can Tell
 
-*Revival play · opened 09 October 1986 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 09 October 1986 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -345,12 +426,13 @@ You Never Can Tell is an 1897 four-act play by Bernard Shaw that debuted at the 
 | Field | Value |
 | --- | --- |
 | Opened | 1986-10-09 |
-| Previewed from | — |
+| Previewed from | 1986-09-19 |
+| Previews | 23 |
 | Closed | 1987-01-25 |
 | Performances | 125 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -374,13 +456,26 @@ No pre-Broadway engagement recorded.
 | Parlormaid | Glynis Bell |
 | Philip Clandon | John David Cullum |
 | Second Waiter | Eric Swanson |
+| Unnamed role | John Cullum |
+| Unnamed role | Richard Backus |
+| Unnamed role | Susan Diol |
 | Waiter | Philip Bosco |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dolly Clandon; Gloria Clandon | Tracy Sallows | Understudy/Swing |
+| Dr. Valentine; Mr. Bohun; Second Waiter | John Hutton | Understudy/Swing |
+| Mr. Crampton; Mr. M'Comas; Waiter | Tom Brennan | Understudy/Swing |
+| Mrs. Clandon; Parlormaid | Glynis Bell | Understudy/Swing |
+| Philip Clandon | Eric Swanson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -390,12 +485,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Stephen Porter |
 | director | Stephen Porter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Martin Pakledinaz |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Thomas Lynch |
+| Wig Design | Paul Huntley |
 | costume designer | Martin Pakledinaz |
 | lighting designer | Richard Nelson |
 | scenic designer | Thomas Lynch |
@@ -405,6 +506,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Circle in the Square Press Representative | William Schelble |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
+| Company Manager | William Conn |
+| Producer | Circle in the Square |
 | advertising | Don Josephson |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | William Schelble |
@@ -416,6 +523,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Carol Klein |
 | production stage manager | Michael F Ritchie |
 | stage manager | Carol Klein |
 
@@ -427,6 +536,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -469,13 +579,9 @@ The play continues with a comedy of errors and confused identities, with the fri
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

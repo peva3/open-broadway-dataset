@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-02-02"
-  closing: null
+  closing: "1931-06-01"
 counts:
   previews: null
   performances: 159
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Forrest Theatre"
+    - name: "Bijou Theatre"
       city: "New York"
       start: "1931-02-02"
-      end: null
+      end: "1931-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -136,8 +136,15 @@ people:
       role: "director (staging)"
       name: "Jo Graham"
       person_id: "55758"
+    - department: "direction"
+      role: "Staging"
+      name: "Jo Graham"
+      person_id: "55758"
   producers:
     - role: "producer"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
+    - role: "Producer"
       name: "Thomas Kilpatrick"
       person_id: "104588"
   crew: []
@@ -175,7 +182,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -202,7 +208,7 @@ sources:
 
 # In the Best of Families
 
-*Original play · opened 02 February 1931 at the Forrest Theatre, New York*
+*Original play · opened 02 February 1931 at the Bijou Theatre, New York*
 
 ## Summary
 
@@ -219,12 +225,13 @@ In the Best of Families (play), 1931 Broadway play that ran at the Forrest Theat
 | --- | --- |
 | Opened | 1931-02-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-01 |
 | Performances | 159 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Bijou Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -255,6 +262,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -263,6 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jo Graham |
 | director (staging) | Jo Graham |
 
 ## Design
@@ -273,6 +285,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Thomas Kilpatrick |
 | producer | Thomas Kilpatrick |
 
 ## Stage Crew
@@ -287,6 +300,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Anita Hart, Maurice Braddell |
 | playwright | Anita Hart |
 
 ## Box Office
@@ -307,7 +321,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

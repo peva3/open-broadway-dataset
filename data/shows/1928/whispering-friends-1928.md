@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-20"
-  closing: null
+  closing: "1928-05-26"
 counts:
   previews: null
   performances: 112
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1928-02-20"
-      end: null
+      end: "1928-05-26"
       note: null
   pre_broadway:
     flagged: false
@@ -80,8 +80,15 @@ people:
       role: "director (staging)"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Staging"
+      name: "Sam Forrest"
+      person_id: "98082"
   producers:
     - role: "producer"
+      name: "George M Cohan"
+      person_id: "39064"
+    - role: "Producer"
       name: "George M Cohan"
       person_id: "39064"
   crew: []
@@ -120,7 +127,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -142,7 +148,7 @@ sources:
 
 # Whispering Friends
 
-*Original play · opened 20 February 1928 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 20 February 1928 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -150,12 +156,13 @@ sources:
 | --- | --- |
 | Opened | 1928-02-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-05-26 |
 | Performances | 112 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -178,6 +185,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -186,6 +197,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sam Forrest |
 | director (staging) | Sam Forrest |
 
 ## Design
@@ -196,6 +208,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George M Cohan |
 | producer | George M Cohan |
 
 ## Stage Crew
@@ -210,6 +223,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George M Cohan |
 | playwright | George M Cohan |
 
 ## Box Office
@@ -230,7 +244,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

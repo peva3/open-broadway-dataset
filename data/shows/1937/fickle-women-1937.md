@@ -136,10 +136,20 @@ people:
       role: "director (staging)"
       name: "Murray Brown"
       person_id: "83025"
+    - department: "direction"
+      role: "Staging"
+      name: "Murray Brown"
+      person_id: "83025"
   producers:
     - role: "producer"
       name: "S Mario Castagna"
       person_id: "97652"
+    - role: "Producer"
+      name: "S Mario Castagna"
+      person_id: "97652"
+    - role: "Producer"
+      name: "Irving E. Bizman"
+      person_id: "pbp-irvingebizman"
   crew: []
   orchestra: []
   replacements: []
@@ -205,6 +215,7 @@ sources:
 | --- | --- |
 | Opened | 1937-12-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-12-15 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -241,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -249,6 +264,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Murray Brown |
 | director (staging) | Murray Brown |
 
 ## Design
@@ -259,6 +275,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Irving E. Bizman, S Mario Castagna |
 | producer | S Mario Castagna |
 
 ## Stage Crew
@@ -273,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Murray Brown |
 | playwright | Murray Brown |
 
 ## Box Office

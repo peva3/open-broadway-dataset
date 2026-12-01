@@ -241,8 +241,37 @@ people:
       role: "musical director"
       name: "Gilberto Valdes"
       person_id: "40523"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gilberto Valdes"
+      person_id: "40523"
+    - department: "direction"
+      role: "Staging"
+      name: "Katherine Dunham"
+      person_id: "62242"
+    - department: "direction"
+      role: "Choreography"
+      name: "Katherine Dunham"
+      person_id: "62242"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Pratt"
+      person_id: "58360"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Pratt"
+      person_id: "58360"
   producers:
     - role: "producer"
+      name: "Daniel Melnick"
+      person_id: "21007"
+    - role: "Producer"
+      name: "Katherine Dunham"
+      person_id: "62242"
+    - role: "Producer"
+      name: "Nelson L. Gross"
+      person_id: "pbp-nelsonlgross"
+    - role: "Producer"
       name: "Daniel Melnick"
       person_id: "21007"
   crew: []
@@ -310,6 +339,7 @@ sources:
 | --- | --- |
 | Opened | 1946-11-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-12-22 |
 | Performances | 52 |
 | Intermissions | 1 |
@@ -361,24 +391,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gilberto Valdes |
 | musical director | Gilberto Valdes |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreography | Katherine Dunham |
+| Staging | Katherine Dunham |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | John Pratt |
+| Lighting Design | John Pratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Daniel Melnick, Katherine Dunham, Nelson L. Gross |
 | producer | Daniel Melnick |
 
 ## Stage Crew

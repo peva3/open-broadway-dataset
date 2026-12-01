@@ -115,8 +115,15 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
+      name: "Tom Weatherly"
+      person_id: "105669"
+    - role: "Producer"
       name: "Tom Weatherly"
       person_id: "105669"
   crew: []
@@ -184,6 +191,7 @@ sources:
 | --- | --- |
 | Opened | 1942-10-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-11-14 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -217,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,12 +241,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Tom Weatherly |
 | producer | Tom Weatherly |
 
 ## Stage Crew
@@ -249,6 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eric Hatch |
 | playwright | "ii" Eric Hatch |
 
 ## Box Office

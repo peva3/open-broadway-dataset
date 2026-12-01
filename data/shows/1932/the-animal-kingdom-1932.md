@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-01-12"
-  closing: null
+  closing: "1932-06-18"
 counts:
   previews: null
   performances: 183
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1932-01-12"
-      end: null
+      end: "1932-06-18"
       note: null
   pre_broadway:
     flagged: false
@@ -101,7 +101,17 @@ people:
       role: "director (staging)"
       name: "Gilbert Miller"
       person_id: "40491"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  producers:
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
+      name: "Leslie Howard"
+      person_id: "66701"
   crew: []
   orchestra: []
   replacements: []
@@ -138,7 +148,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -168,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1932-01-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-06-18 |
 | Performances | 183 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -199,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -207,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
 ## Design
@@ -215,7 +230,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gilbert Miller, Leslie Howard |
 
 ## Stage Crew
 
@@ -229,6 +246,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Philip Barry |
 | playwright | Philip Barry |
 
 ## Box Office
@@ -249,7 +267,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

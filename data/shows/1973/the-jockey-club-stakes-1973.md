@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-01-23"
   opening: "1973-01-24"
   closing: "1973-03-24"
 counts:
-  previews: null
+  previews: 1
   performances: 69
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1973-01-24"
       end: "1973-03-24"
@@ -142,12 +142,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lady Ursual Itchin"
+      performer: "Caroline Lagerfelt"
+      person_id: "14927"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lady Green; Miss Hills"
+      performer: "Ethel Drew"
+      person_id: "32006"
+      covers: null
+      start: null
+      end: null
+    - character: "Capt. Trevor Jones; Lord Green; Tom Glass"
+      performer: "Jay Lanin"
+      person_id: "53305"
+      covers: null
+      start: null
+      end: null
+    - character: "Col. Sir Robert Richardson; Lord Coverly de Beaumont; Sir Dymock Blackburn, Q. C."
+      performer: "Alexander Reed"
+      person_id: "2687"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Cyril Ritchard"
+      person_id: "20275"
+    - department: "direction"
+      role: "Director"
       name: "Cyril Ritchard"
       person_id: "20275"
     - department: "design"
@@ -158,6 +187,18 @@ people:
       role: "lighting designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Albert Wolsky"
+      person_id: "2293"
   producers:
     - role: "producer (in association with)"
       name: "Moe Septee"
@@ -168,10 +209,25 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "J Charles Gilbert"
+      person_id: "49325"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "production stage manager"
       name: "Mikos Kafkalis"
       person_id: "79676"
+    - role: "Production Stage Manager"
+      name: "Mikos Kafkalis"
+      person_id: "79676"
+    - role: "Assistant Stage Manager"
+      name: "Jay Lanin"
+      person_id: "53305"
+    - role: "Assistant Stage Manager"
+      name: "Ethel Drew"
+      person_id: "32006"
   orchestra: []
   replacements: []
 box_office:
@@ -218,12 +274,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -244,19 +297,20 @@ sources:
 
 # The Jockey Club Stakes
 
-*Original play · opened 24 January 1973 at the Cort Theatre (Broadway), New York*
+*Original play · opened 24 January 1973 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1973-01-24 |
-| Previewed from | — |
+| Previewed from | 1973-01-23 |
+| Previews | 1 |
 | Closed | 1973-03-24 |
 | Performances | 69 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -271,6 +325,7 @@ No pre-Broadway engagement recorded.
 | Charlie Wisden | Dillon Evans |
 | Col. Sir Robert Richardson | Robert Coote |
 | Lady Green | Enid Rogers |
+| Lady Ursual Itchin | Caroline Lagerfelt |
 | Lady Ursula Itchin | Carolyn Lagerfelt |
 | Lord Coverly de Beaumont | Geoffrey Sumner |
 | Lord Green | Lee Richardson |
@@ -288,7 +343,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Capt. Trevor Jones; Lord Green; Tom Glass | Jay Lanin | Understudy/Swing |
+| Col. Sir Robert Richardson; Lord Coverly de Beaumont; Sir Dymock Blackburn, Q. C. | Alexander Reed | Understudy/Swing |
+| Lady Green; Miss Hills | Ethel Drew | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -298,12 +361,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cyril Ritchard |
 | director | Cyril Ritchard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Albert Wolsky |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | costume designer | Albert Wolsky |
 | lighting designer | Paul Morrison |
 
@@ -311,6 +378,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| General Manager | J Charles Gilbert, Philip J Smith |
+| Press Representative | Michael Sean O'Shea |
+| Producer | J Charles Gilbert, Roger L Stevens |
 | press representative | Michael Sean O'Shea |
 | producer | Roger L Stevens |
 | producer (by arrangement with) | Peter Saunders Ltd |
@@ -320,6 +391,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ethel Drew, Jay Lanin |
+| Production Stage Manager | Mikos Kafkalis |
 | production stage manager | Mikos Kafkalis |
 
 ## Orchestra
@@ -330,6 +403,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | Peter Saunders |
+| Produced in association with | Moe Septee, The John F. Kennedy Center for the Performing Arts |
+| Writer | William Douglas Home |
 | playwright | William Douglas Home |
 
 ## Box Office
@@ -356,15 +432,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

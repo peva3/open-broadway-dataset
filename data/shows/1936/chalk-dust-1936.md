@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-03-04"
-  closing: null
+  closing: "1936-04-01"
 counts:
   previews: null
   performances: 51
@@ -22,7 +22,7 @@ venues:
     - name: "Experimental Theatre"
       city: "New York"
       start: "1936-03-04"
-      end: null
+      end: "1936-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -282,6 +282,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Doozek; Pupil"
+      performer: "George Yesner"
+      person_id: "39633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Elevator Man"
+      performer: "John Carr"
+      person_id: "pbp-johncarr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -290,14 +304,29 @@ people:
       role: "director (staging)"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Staging"
+      name: "Virgil Geddes"
+      person_id: "107766"
+    - department: "direction"
+      role: "Staging"
+      name: "James Light"
+      person_id: "51810"
     - department: "design"
       role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
       name: "Howard Bay"
       person_id: "47356"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Experimental Theatre of the Federal Theatre Project of the WPA"
+      person_id: "pbp-experimentaltheatreofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -334,7 +363,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -364,12 +392,13 @@ sources:
 | --- | --- |
 | Opened | 1936-03-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-04-01 |
 | Performances | 51 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Experimental Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -380,6 +409,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Brown | Frederic Giuliano |
+| Doozek; Pupil | George Yesner |
 | Dr. Basingstoke | Alan MacAteer |
 | Dr. Harriman | Herschel Cropper |
 | Kaplan | Shimen Ruskin |
@@ -415,12 +445,17 @@ No pre-Broadway engagement recorded.
 | Teacher | Minnie Lithgow |
 | Teacher | Phillip C Jones |
 | The Elevator Man | "i" John Carr |
+| The Elevator Man | John Carr |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -430,18 +465,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | James Light, Virgil Geddes |
 | director (staging) | James Light |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Experimental Theatre of the Federal Theatre Project of the WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -456,6 +494,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harold A. Clarke, Maxwell Nurnberg |
 | playwright | Maxwell Nurnberg |
 
 ## Box Office
@@ -476,7 +515,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

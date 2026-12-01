@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-11-17"
-  closing: null
+  closing: "1938-03-05"
 counts:
   previews: null
   performances: 125
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1937-11-17"
-      end: null
+      end: "1938-03-05"
       note: null
   pre_broadway:
     flagged: false
@@ -261,6 +261,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bar Man"
+      performer: "David Baldwin"
+      person_id: "pbp-davidbaldwin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Gillespie"
+      performer: "Don Beddoe"
+      person_id: "pbp-donbeddoe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable"
+      performer: "Thomas Patrick Dillon"
+      person_id: "104699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winner Gideon"
+      performer: "Audrey Ridgewell"
+      person_id: "7642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir James Vickers"
+      performer: "Herbert Standing Jr."
+      person_id: "46728"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -269,12 +304,23 @@ people:
       role: "director"
       name: "C Worthington Miner"
       person_id: "13876"
+    - department: "direction"
+      role: "Director"
+      name: "Worthington Miner"
+      person_id: "112130"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Delos Chappell"
+      person_id: "22894"
+    - role: "Producer"
       name: "Delos Chappell"
       person_id: "22894"
   crew:
@@ -284,6 +330,12 @@ people:
     - role: "stage manager"
       name: "Paul Porter"
       person_id: "87919"
+    - role: "Stage Manager"
+      name: "Paul Porter"
+      person_id: "87919"
+    - role: "Assistant Stage Manager"
+      name: "Charles F O'Connor"
+      person_id: "16275"
   orchestra: []
   replacements: []
 box_office:
@@ -319,7 +371,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -340,7 +391,7 @@ sources:
 
 # Father Malachy's Miracle
 
-*Original play · opened 17 November 1937 at the St. James Theatre (Broadway), New York*
+*Original play · opened 17 November 1937 at the St. James Theatre, New York*
 
 ## Run
 
@@ -348,12 +399,13 @@ sources:
 | --- | --- |
 | Opened | 1937-11-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-03-05 |
 | Performances | 125 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -366,13 +418,16 @@ No pre-Broadway engagement recorded.
 | A Second Waiter | Clement O'Loghlen |
 | A Waiter | William H Malone |
 | Andrew Gillespie | Donald Beddoe |
+| Andrew Gillespie | Don Beddoe |
 | Annie | Mary Wickes |
 | Archie MacDonald | Howard Clark |
+| Bar Man | David Baldwin |
 | Bert Cameron | Stanley Grady |
 | Bessie Blaine | Maud Burnes |
 | Canon Geoghegan | Robert S Harrison |
 | Cardinal Vassena | Benedict MacQuarrie |
 | Constable | Thomas P Dillon |
+| Constable | Thomas Patrick Dillon |
 | Father Flaherty | John Call |
 | Father Malachy | Al Shean |
 | George Bleater | Victor Beecroft |
@@ -394,7 +449,9 @@ No pre-Broadway engagement recorded.
 | Sam Hicks | Charles F O'Connor |
 | Sam Hicks | Margot Sterling |
 | Sir James Vickers | Herbert Standing |
+| Sir James Vickers | Herbert Standing Jr. |
 | Timothy Battle | Paul Porter |
+| Winner Gideon | Audrey Ridgewell |
 | Winner Gideon | Audrey Ridgwell |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -402,6 +459,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -411,18 +472,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Worthington Miner |
 | director | C Worthington Miner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben Ketcham |
+| Press Representative | Philo Higley, Ruth Benedict |
+| Producer | Delos Chappell |
 | general manager | Ben Ketcham |
 | press representative | Philo Higley |
 | producer | Delos Chappell |
@@ -431,6 +497,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles F O'Connor |
+| Stage Manager | Paul Porter |
 | assistant stage manager | Charles F O'Connor |
 | stage manager | Paul Porter |
 
@@ -442,6 +510,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From A Novel By | Bruce Marshall |
+| Writer | Brian Doherty |
 | assistant to mr. mielziner | Walter Jagemann |
 | assistant to mr. miner | Armina Marshall |
 | playwright | Brian Doherty |
@@ -464,7 +534,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

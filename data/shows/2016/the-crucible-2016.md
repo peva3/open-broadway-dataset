@@ -13,8 +13,8 @@ dates:
   opening: "2016-03-31"
   closing: "2016-07-17"
 counts:
-  previews: null
-  performances: 0
+  previews: 32
+  performances: 125
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -156,7 +156,88 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Deputy Governor Danforth"
+      performer: "CiarÃ¡n Hinds"
+      person_id: "18248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Putnam"
+      performer: "Tina Benko"
+      person_id: "105120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Hathorne"
+      performer: "Teagle F Bougere"
+      person_id: "103151"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Reverend Samuel Parris; John Proctor; Reverend John Hale"
+      performer: "Thomas Michael Hammond"
+      person_id: "104656"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Parris; Susanna Walcott; Mercy Lewis"
+      performer: "Allegra Heart"
+      person_id: "pbp-allegraheart"
+      covers: null
+      start: null
+      end: null
+    - character: "Tituba"
+      performer: "Zenzi Williams"
+      person_id: "pbp-zenziwilliams"
+      covers: null
+      start: null
+      end: null
+    - character: "Abigail Williams"
+      performer: "Ashlei Sharpe Chestnut"
+      person_id: "7462"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann Putnam; Rebecca Nurse"
+      performer: "Caitlin O’Connell"
+      person_id: "13982"
+      covers: null
+      start: null
+      end: null
+    - character: "Thomas Putnam; Giles Corey; Francis Nurse; Ezekiel Cheever; Judge Hathorne"
+      performer: "Joe Forbrich"
+      person_id: "56319"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Warren"
+      performer: "Erin Wilhelmi"
+      person_id: "31397"
+      covers: null
+      start: null
+      end: null
+    - character: "John Proctor"
+      performer: "Michael Braun"
+      person_id: "78489"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Proctor; Ann Putnam"
+      performer: "Kelly Hutchinson"
+      person_id: "63087"
+      covers: null
+      start: null
+      end: null
+    - character: "Deputy Governor Danforth"
+      performer: "Teagle F Bougere"
+      person_id: "103151"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -164,6 +245,30 @@ people:
       role: "director"
       name: "Ivo van Hove"
       person_id: "49156"
+    - department: "direction"
+      role: "Director"
+      name: "Ivo van Hove"
+      person_id: "49156"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jeff James"
+      person_id: "pbp-jeffjames"
+    - department: "direction"
+      role: "Associate Movement/Choreography"
+      name: "Yasmine Lee"
+      person_id: "112244"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Heidi Griffiths"
+      person_id: "pbp-heidigriffiths"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Zoe E Rotter"
+      person_id: "112615"
     - department: "design"
       role: "scenic and lighting designer"
       name: "Jan Versweyveld"
@@ -184,6 +289,58 @@ people:
       role: "costume designer"
       name: "Wojciech Dziedzic"
       person_id: "112069"
+    - department: "design"
+      role: "Scenic & Lighting Design"
+      name: "Jan Versweyveld"
+      person_id: "52437"
+    - department: "design"
+      role: "Costume Design"
+      name: "Wojciech Dziedzic"
+      person_id: "112069"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Gibbons"
+      person_id: "105402"
+    - department: "design"
+      role: "Hair & Makeup Designer"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jason Ardizzone-West"
+      person_id: "pbp-jasonardizzonewest"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Marina Reti"
+      person_id: "pbp-marinareti"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Associate Projections Designer"
+      name: "Christopher Ash"
+      person_id: "18004"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Daniel Soule"
+      person_id: "pbp-danielsoule"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Kara Harmon"
+      person_id: "pbp-karaharmon"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Alexander Fabozzi"
+      person_id: "pbp-alexanderfabozzi"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Josh Liebert"
+      person_id: "60312"
   producers:
     - role: "producer"
       name: "JFL Theatricals"
@@ -191,7 +348,88 @@ people:
     - role: "executive producer"
       name: "Sue Wagner"
       person_id: "101953"
-  crew: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "William Berlind"
+      person_id: "pbp-williamberlind"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Heni Koenigsberg"
+      person_id: "pbp-henikoenigsberg"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Just+For+Laughs+Theatricals"
+      person_id: "61553"
+    - role: "Producer"
+      name: "Stacey Mindich"
+      person_id: "100745"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Megan Savage"
+      person_id: "pbp-megansavage"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Martha Donaldson"
+      person_id: "75062"
+    - role: "Stage Manager"
+      name: "Justin Scribner"
+      person_id: "61599"
+    - role: "Assistant Stage Manager"
+      name: "Kathryn L McKee"
+      person_id: "62646"
   orchestra: []
   replacements: []
 box_office:
@@ -382,12 +620,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -426,8 +661,9 @@ The play was first performed at the Martin Beck Theatre on Broadway on January 2
 | --- | --- |
 | Opened | 2016-03-31 |
 | Previewed from | 2016-03-01 |
+| Previews | 32 |
 | Closed | 2016-07-17 |
-| Performances | unknown |
+| Performances | 125 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Walter Kerr Theatre, New York |
@@ -442,13 +678,16 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abigail Williams | Saoirse Ronan |
+| Ann Putnam | Tina Benko |
 | Betty Parris | Elizabeth Teeter |
 | Deputy Governor Danforth | Ciaran Hinds |
+| Deputy Governor Danforth | CiarÃ¡n Hinds |
 | Elizabeth Proctor | Sophie Okonedo |
 | Ezekiel Cheever | Michael Braun |
 | Francis Nurse | Ray Anthony Thomas |
 | Giles Corey | Jim Norton |
 | John Proctor | Ben Whishaw |
+| Judge Hathorne | Teagle F Bougere |
 | Judge Hawthorne | Teagle F Bougere |
 | Mary Warren | Tavi Gevinson |
 | Mercy Lewis | Erin Wilhelmi |
@@ -464,7 +703,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abigail Williams | Ashlei Sharpe Chestnut | Understudy/Swing |
+| Ann Putnam; Rebecca Nurse | Caitlin O’Connell | Understudy/Swing |
+| Betty Parris; Susanna Walcott; Mercy Lewis | Allegra Heart | Understudy/Swing |
+| Deputy Governor Danforth | Teagle F Bougere | Understudy/Swing |
+| Elizabeth Proctor; Ann Putnam | Kelly Hutchinson | Understudy/Swing |
+| John Proctor | Michael Braun | Understudy/Swing |
+| Mary Warren | Erin Wilhelmi | Understudy/Swing |
+| Reverend Samuel Parris; John Proctor; Reverend John Hale | Thomas Michael Hammond | Understudy/Swing |
+| Thomas Putnam; Giles Corey; Francis Nurse; Ezekiel Cheever; Judge Hathorne | Joe Forbrich | Understudy/Swing |
+| Tituba | Zenzi Williams | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -474,12 +728,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jeff James |
+| Associate Movement/Choreography | Yasmine Lee |
+| Casting Director | Heidi Griffiths, Zoe E Rotter |
+| Director | Ivo van Hove |
+| Fight Director | Thomas Schall |
 | director | Ivo van Hove |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Kara Harmon |
+| Assistant Lighting Designer | Alexander Fabozzi |
+| Assistant Scenic Designer | Daniel Soule |
+| Assistant Sound Designer | Josh Liebert |
+| Associate Costume Designer | Marina Reti |
+| Associate Lighting Designer | Joel Silver |
+| Associate Projections Designer | Christopher Ash |
+| Associate Scenic Designer | Jason Ardizzone-West |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Wojciech Dziedzic |
+| Hair & Makeup Designer | Luc Verschueren |
+| Scenic & Lighting Design | Jan Versweyveld |
+| Sound Design | Tom Gibbons |
 | costume designer | Wojciech Dziedzic |
 | hair and makeup designer | Luc Verschueren |
 | scenic and lighting designer | Jan Versweyveld |
@@ -490,13 +762,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Katie Titley |
+| Company Manager | Katrina Elliott |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
+| Press Representative | Amanda Kaus, Andy Snyder, Ashley Downey, Christopher Pineda, Jim Byk, Juliana Hannett, Maddy Ransom, Meghan Keating, Philip Rinaldi, Rick Miramontez, Scott Braun, Thomas Raynor |
+| Producer | Daryl Roth, Eli Bush, Heni Koenigsberg, Jane Bergère, Jay Alix &amp; Una Jackman, Jon B Platt, Just+For+Laughs+Theatricals, Len Blavatnik, Megan Savage, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Spring Sirkin, Stacey Mindich, TulchinBartner Productions, William Berlind |
 | executive producer | Sue Wagner |
 | general manager | Joey+Parnes+Productions |
 | producer | JFL Theatricals |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Kathryn L McKee |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Martha Donaldson |
+| Stage Manager | Justin Scribner |
 
 ## Orchestra
 
@@ -506,6 +790,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Michael Braun |
+| Flying Supervisor | Tim Mackay |
+| General Management | Joey+Parnes+Productions |
+| Movement | Steven Hoggett |
+| Original Score | Philip Glass |
+| Playwright | Arthur Miller |
+| Production Photographer | Jan Versweyveld |
+| Video Design | Tal Yarden |
+| Vocal Coach | Kate Wilson |
 | movement | Steven Hoggett |
 | original score | Philip Glass |
 
@@ -554,13 +847,9 @@ Hale arrives at the …
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

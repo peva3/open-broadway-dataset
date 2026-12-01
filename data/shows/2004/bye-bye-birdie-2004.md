@@ -222,6 +222,7 @@ The original 1960–61 Broadway production was a Tony Award–winning success. I
 | --- | --- |
 | Opened | 2004-12-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -240,6 +241,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

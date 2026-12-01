@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-03-01"
-  closing: null
+  closing: "1935-03-17"
 counts:
   previews: null
   performances: 0
@@ -22,7 +22,7 @@ venues:
     - name: "Adelphi Theatre"
       city: "New York"
       start: "1935-03-01"
-      end: null
+      end: "1935-03-17"
       note: null
   pre_broadway:
     flagged: false
@@ -42,14 +42,29 @@ people:
       role: "choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
     - department: "design"
       role: "scenic designer"
+      name: "Sergei Soudeikine"
+      person_id: "99304"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sergei Soudeikine"
+      person_id: "99304"
+    - department: "design"
+      role: "Costume Design"
       name: "Sergei Soudeikine"
       person_id: "99304"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The American Ballet Company"
+      person_id: "pbp-theamericanballetcompany"
   crew: []
   orchestra: []
   replacements: []
@@ -87,7 +102,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -118,12 +132,13 @@ sources:
 | --- | --- |
 | Opened | 1935-03-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-17 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Adelphi Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -137,6 +152,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -147,18 +166,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
 | choreographer | George Balanchine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sergei Soudeikine |
+| Scenic Design | Sergei Soudeikine |
 | scenic designer | Sergei Soudeikine |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The American Ballet Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -173,6 +196,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Godard |
+| Writer | Henry Brant |
 | playwright | Henry Brant |
 
 ## Box Office
@@ -193,7 +218,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

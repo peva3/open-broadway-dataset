@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-02-04"
-  closing: null
+  closing: "1935-02-09"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1935-02-04"
-      end: null
+      end: "1935-02-09"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Captain Halligan"
+      performer: "Edward J McNamara"
+      person_id: "28006"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,12 +136,26 @@ people:
       role: "director (staging)"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
+      name: "Charles P Heidt"
+      person_id: "16814"
+    - role: "Producer"
+      name: "Crosby Gaige"
+      person_id: "20060"
+    - role: "Producer"
       name: "Charles P Heidt"
       person_id: "16814"
   crew: []
@@ -173,7 +194,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -203,12 +223,13 @@ sources:
 | --- | --- |
 | Opened | 1935-02-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-02-09 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -219,6 +240,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anne | Mary Rogers |
+| Captain Halligan | Edward J McNamara |
 | Captain Halligan | Edward McNamara |
 | Chester Digges | Glenn Anders |
 | Donald Sloan | Myron McCormick |
@@ -238,6 +260,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,18 +272,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Worthington Miner |
 | director (staging) | Worthington Miner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles P Heidt, Crosby Gaige |
 | producer | Charles P Heidt |
 
 ## Stage Crew
@@ -272,6 +301,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Armina Marshall, Lawrence Langner |
 | playwright | Armina Marshall |
 
 ## Box Office
@@ -292,7 +322,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

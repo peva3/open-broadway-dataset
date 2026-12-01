@@ -122,8 +122,16 @@ people:
       role: "director (staging)"
       name: "Edmund Baylies"
       person_id: "27278"
+    - department: "direction"
+      role: "Staging"
+      name: "Edmund Baylies"
+      person_id: "27278"
     - department: "design"
       role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -133,7 +141,16 @@ people:
     - role: "producer"
       name: "Richard Meyers"
       person_id: "92984"
-  crew: []
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Edmund Baylies"
+      person_id: "27278"
   orchestra: []
   replacements: []
 box_office:
@@ -172,7 +189,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -198,6 +214,7 @@ sources:
 | --- | --- |
 | Opened | 1954-09-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-01-29 |
 | Performances | 155 |
 | Intermissions | 0 |
@@ -232,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -240,24 +261,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edmund Baylies |
 | director (staging) | Edmund Baylies |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard Aldrich, Richard Meyers |
 | producer | Richard Meyers |
 | producer (in association with) | Julius Fleischmann |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Edmund Baylies |
 
 ## Orchestra
 
@@ -267,6 +293,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adapter | Alan Melville |
+| Miss Bankhead\'s gowns | Gene Coffin |
+| Produced In Association With | Julius Fleischmann |
+| Writer | Frederick Jackson, Marc Gilbert Sauvajon |
 | playwright | Marc Gilbert Sauvajon |
 
 ## Box Office
@@ -290,7 +320,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

@@ -184,6 +184,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Elfreda"
+      performer: "Angela Jacobs"
+      person_id: "4959"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,12 +199,23 @@ people:
       role: "director (staging)"
       name: "Anthony Brown"
       person_id: "6135"
+    - department: "direction"
+      role: "Staging"
+      name: "Anthony Brown"
+      person_id: "6135"
     - department: "design"
       role: "scenic designer"
       name: "Perry Watkins"
       person_id: "88952"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Perry Watkins"
+      person_id: "88952"
   producers:
     - role: "producer"
+      name: "Armin L Robinson"
+      person_id: "6662"
+    - role: "Producer"
       name: "Armin L Robinson"
       person_id: "6662"
   crew: []
@@ -265,6 +283,7 @@ sources:
 | --- | --- |
 | Opened | 1944-02-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-02-23 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -287,6 +306,7 @@ No pre-Broadway engagement recorded.
 | Cora | Louise Lorimer |
 | Dr. Witherspoon | Harold Moulton |
 | Elfreda | Angela Jacob |
+| Elfreda | Angela Jacobs |
 | Emma | Sara Floyd |
 | Herb Jenkins | Grover Burgess |
 | Kip | Richard Basehart |
@@ -309,6 +329,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -317,18 +341,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anthony Brown |
 | director (staging) | Anthony Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Perry Watkins |
 | scenic designer | Perry Watkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Armin L Robinson |
 | producer | Armin L Robinson |
 
 ## Stage Crew
@@ -343,6 +370,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | E B Morris |
 | playwright | E B Morris |
 
 ## Box Office

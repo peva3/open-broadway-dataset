@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-09-25"
   opening: "1979-10-07"
   closing: "1980-01-06"
 counts:
-  previews: null
+  previews: 14
   performances: 105
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1979-10-07"
       end: "1980-01-06"
@@ -275,7 +275,70 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "B. J. Gibson"
+      performer: "Stephen James"
+      person_id: "pbp-stephenjames"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Darla, WOV Page"
+      performer: "Jo Speros"
+      person_id: "55779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginger Brooks"
+      performer: "Crissy Wilzak"
+      person_id: "pbp-crissywilzak"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Johnny Cantone; Neal Tilden"
+      performer: "Bob Freschi"
+      person_id: "11993"
+      covers: null
+      start: null
+      end: null
+    - character: "Geneva Lee Browne"
+      performer: "Etta Green"
+      person_id: "32281"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann Collier; Ginger Brooks"
+      performer: "Susan Elizabeth Scott"
+      person_id: "102081"
+      covers: null
+      start: null
+      end: null
+    - character: "Biff Baker; Stanley; Wally Fergusson"
+      performer: "Lynn Stafford"
+      person_id: "70473"
+      covers: null
+      start: null
+      end: null
+    - character: "Clifton A. Feddington; Lou Cohn; Pops Bailey"
+      performer: "James Lockhart"
+      person_id: "51822"
+      covers: null
+      start: null
+      end: null
+    - character: "B. J. Gibson"
+      performer: "John Sloman"
+      person_id: "58569"
+      covers: null
+      start: null
+      end: null
+    - character: "Connie Miller"
+      performer: "Jo Speros"
+      person_id: "55779"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -291,10 +354,38 @@ people:
       role: "musical director"
       name: "Thommie Walsh"
       person_id: "104833"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Paul Schierhorn"
+      person_id: "87971"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Gary S Fagin"
+      person_id: "37759"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Paul Schierhorn"
+      person_id: "87971"
     - department: "direction"
       role: "director"
       name: "Walton Jones"
       person_id: "109383"
+    - department: "direction"
+      role: "Director"
+      name: "Walton Jones"
+      person_id: "109383"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Thommie Walsh"
+      person_id: "104833"
     - department: "design"
       role: "make-up designer"
       name: "Angela Gari"
@@ -319,10 +410,49 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angela Gari"
+      person_id: "4952"
   producers:
     - role: "producer"
       name: "Jujamcyn Productions"
       person_id: "60828"
+    - role: "Producer"
+      name: "Richard G Wolff"
+      person_id: "92744"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Producer"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
   crew:
     - role: "stage manager"
       name: "Craig Jacobs"
@@ -331,6 +461,15 @@ people:
       name: "Ed Aldridge"
       person_id: "26521"
     - role: "assistant stage manager"
+      name: "James Lockhart"
+      person_id: "51822"
+    - role: "Production Stage Manager"
+      name: "Edwin Aldridge"
+      person_id: "28422"
+    - role: "Stage Manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "Assistant Stage Manager"
       name: "James Lockhart"
       person_id: "51822"
   orchestra: []
@@ -364,11 +503,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -391,7 +527,7 @@ sources:
 
 # The 1940's Radio Hour
 
-*Original musical · opened 07 October 1979 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 07 October 1979 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -402,12 +538,13 @@ The 1940's Radio Hour is a musical by Walton Jones. Using popular songs from the
 | Field | Value |
 | --- | --- |
 | Opened | 1979-10-07 |
-| Previewed from | — |
+| Previewed from | 1979-09-25 |
+| Previews | 14 |
 | Closed | 1980-01-06 |
 | Performances | 105 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -420,6 +557,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ann Collier | Mary Cleere Haran |
 | B. J. Gibson | "i" Stephen James |
+| B. J. Gibson | Stephen James |
 | Biff Baker | John Doolittle |
 | Biff Baker | Lynn Stafford |
 | Bob "Bobo" Lewis | Jon Goldman |
@@ -431,12 +569,14 @@ No pre-Broadway engagement recorded.
 | Connie Miller | Kathy Andrini |
 | Custis Jones | Billy Butler |
 | Darla | Jo Speros |
+| Darla, WOV Page | Jo Speros |
 | Fess "Snookie" Davenport | Rick Centalonza |
 | Fritz Canigliaro | Joe Petrizzo |
 | Geneva Lee Browne | Dee Dee Bridgewater |
 | Geneva Lee Browne | Etta Green |
 | Ginger Brooks | Susan Elizabeth Scott |
 | Ginger Brooks | Crissy Wilza |
+| Ginger Brooks | Crissy Wilzak |
 | Gus Bracken | Ray Shanfeld |
 | Johnny Cantone | Bob Freschi |
 | Johnny Cantone | Jeff Keller |
@@ -458,12 +598,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ann Collier; Ginger Brooks | Susan Elizabeth Scott | Understudy/Swing |
+| B. J. Gibson | John Sloman | Understudy/Swing |
+| Biff Baker; Stanley; Wally Fergusson | Lynn Stafford | Understudy/Swing |
+| Clifton A. Feddington; Lou Cohn; Pops Bailey | James Lockhart | Understudy/Swing |
+| Connie Miller | Jo Speros | Understudy/Swing |
+| Geneva Lee Browne | Etta Green | Understudy/Swing |
+| Johnny Cantone; Neal Tilden | Bob Freschi | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Paul Schierhorn |
+| Music Orchestrations | Gary S Fagin |
+| Musical Director | Stanley Lebowsky |
+| Musical Supervisor | Stanley Lebowsky |
+| Vocal Arrangements | Paul Schierhorn |
 | musical director | Thommie Walsh |
 | orchestrator | Gary S Fagin |
 | vocal music arranger | Paul Schierhorn |
@@ -472,12 +629,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Walton Jones |
+| Musical Staging | Thommie Walsh |
 | director | Walton Jones |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Tharon Musser |
+| Make-Up Design | Angela Gari |
+| Scenic Design | David Gropman |
+| Sound Design | Otts Munderloh |
 | costume designer | William Ivey Long |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Tharon Musser |
@@ -489,6 +654,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Casting | Johnson Liff Associates |
+| Company Manager | Susan Bell |
+| General Manager | Frank Scardino |
+| General Press Representative | The Merlin Group, Ltd. |
+| Producer | Ira Bernstein, Joseph Harris, Jujamcyn Theaters, Richard G Wolff, Roger Berlind |
 | advertising | J Walter Thompson |
 | casting | Johnson Liff Associates |
 | company manager | Susan Bell |
@@ -500,6 +671,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Lockhart |
+| Production Stage Manager | Edwin Aldridge |
+| Stage Manager | Craig Jacobs |
 | assistant stage manager | James Lockhart |
 | production stage manager | Ed Aldridge |
 | stage manager | Craig Jacobs |
@@ -512,6 +686,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Carol Lees, Walton Jones |
+| Featured Songs | Bobby Troupe, Garth Montgomery, Len Mackenzie, William Wirges |
+| Music Contractor | Mel Rodnon |
+| Poster Art | Paul dePass |
+| Technical Supervisor | Jeremiah J Harris |
+| Writer | Walton Jones |
 | bookwriter | Walton Jones |
 | music contractor | Mel Rodnon |
 | technical supervisor | Jeremiah Harris |
@@ -535,15 +715,13 @@ A little New York City radio station called WOV records a broadcast for American
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

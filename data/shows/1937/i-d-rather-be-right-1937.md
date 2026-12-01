@@ -534,12 +534,191 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Butler"
+      performer: "Joseph Allen"
+      person_id: "pbp-josephallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Secretary of the Navy"
+      performer: "David Allman"
+      person_id: "21490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James B. Maxwell"
+      performer: "Florenz Ames"
+      person_id: "34329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Secretary of Commerce"
+      performer: "Al Atkins"
+      person_id: "1533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Minstrel; Dancing Boy"
+      performer: "Jack Barnes"
+      person_id: "50063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Nurse; Dancing Girl"
+      performer: "Jeanette Bradley"
+      person_id: "53861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Seal; Dancing Boy"
+      performer: "Donald C Carter"
+      person_id: "24191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clown; Dancing Boy"
+      performer: "Martin Fair"
+      person_id: "75248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Mother; Singing Boy"
+      performer: "Joseph Granville"
+      person_id: "59627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Best Man; Dancing Boy"
+      performer: "Edward Harrington"
+      person_id: "27953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy Jones"
+      performer: "Joy Hodges"
+      person_id: "60450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Attorney-General"
+      performer: "Robert Less"
+      person_id: "94414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Federal Theatre Director; Tony"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Teacher; Dancing Girl"
+      performer: "Lili Mann"
+      person_id: "67225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Secretary of the Interior"
+      performer: "Charles McLoughlin"
+      person_id: "16731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Secretary of War"
+      performer: "Jack Mills"
+      person_id: "50506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buzzie; The Son"
+      performer: "Warren Mills"
+      person_id: "109535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Father; Dancing Boy"
+      performer: "Fred Nay"
+      person_id: "36568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bareback Rider; Dancing Girl"
+      performer: "Austra Neiman"
+      person_id: "7812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Postmaster General"
+      performer: "Paul Parks"
+      person_id: "87896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Mother; Dancing Girl"
+      performer: "Tina Rigat"
+      person_id: "105145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Son's Girl; The Girl"
+      performer: "Margaret Sande"
+      person_id: "72639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flower Girl; Dancing Girl"
+      performer: "Clarise Sitomer"
+      person_id: "18696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Social Service Messenger; The Boy; The Son, grown up"
+      performer: "George Tapps"
+      person_id: "39468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Photographer; Ringmaster"
+      performer: "Jack Whitney"
+      person_id: "50750"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "conductor"
+      name: "David Allman"
+      person_id: "21490"
+    - department: "music"
+      role: "Conductor"
       name: "David Allman"
       person_id: "21490"
     - department: "direction"
@@ -550,12 +729,35 @@ people:
       role: "director (book staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Modern Dances Staging"
+      name: "Ned McGurn"
+      person_id: "84053"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Charles Weidman"
+      person_id: "17134"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew: []
@@ -631,6 +833,7 @@ I'd Rather Be Right is a 1937 musical with a book by Moss Hart and George S. Kau
 | --- | --- |
 | Opened | 1937-11-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-07-09 |
 | Performances | 290 |
 | Intermissions | 1 |
@@ -647,11 +850,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Butler | "i" Joseph Allen |
+| A Butler | Joseph Allen |
+| A Flower Girl; Dancing Girl | Clarise Sitomer |
 | A Photographer | Jack Whitney |
+| A Photographer; Ringmaster | Jack Whitney |
+| A Seal; Dancing Boy | Donald C Carter |
 | Acrobat | Sol Black |
 | Acrobat | Jack Reynolds |
+| Another Mother; Dancing Girl | Tina Rigat |
+| Another Mother; Singing Boy | Joseph Granville |
+| Bareback Rider; Dancing Girl | Austra Neiman |
 | Best Man | Edward Harrington |
+| Best Man; Dancing Boy | Edward Harrington |
 | Buzzie | Warren Mills |
+| Buzzie; The Son | Warren Mills |
+| Clown; Dancing Boy | Martin Fair |
 | Dancing Boy | Donald C Carter |
 | Dancing Boy | Fred Nay |
 | Dancing Boy | Jay Hunter |
@@ -672,7 +885,10 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Austra Neiman |
 | Dancing Girl | Patsy Schenk |
 | Dancing Girl | Ruth Gormley |
+| Federal Theatre Director; Tony | Joseph Macauley |
+| James B. Maxwell | Florenz Ames |
 | Joe | Joe Verdi |
+| Peggy Jones | Joy Hodges |
 | Performer | Al Atkins |
 | Performer | Charles McLoughlin |
 | Performer | David Allman |
@@ -706,17 +922,29 @@ No pre-Broadway engagement recorded.
 | Singing Girl | Mary Jane Walsh |
 | Singing Girl | Ruth Clayton |
 | Sistie | Evelyn Mills |
+| Social Service Messenger; The Boy; The Son, grown up | George Tapps |
 | Son's Girl | Margaret Sande |
+| Son's Girl; The Girl | Margaret Sande |
+| The Attorney-General | Robert Less |
 | The Chief Justice | John Cherry |
+| The Father; Dancing Boy | Fred Nay |
 | The Minstrel | Jack Barnes |
+| The Minstrel; Dancing Boy | Jack Barnes |
 | The Mother | Irene McBride |
+| The Nurse; Dancing Girl | Jeanette Bradley |
+| The Postmaster General | Paul Parks |
 | The President of the United States | George M Cohan |
 | The President's Mother | Marie Louise Dana |
 | The Secretary of Agriculture | Robert Bleck |
+| The Secretary of Commerce | Al Atkins |
 | The Secretary of Labor | Bijou Fernandez |
 | The Secretary of State | Marion Green |
+| The Secretary of the Interior | Charles McLoughlin |
+| The Secretary of the Navy | David Allman |
 | The Secretary of the Treasury | Taylor Holmes |
+| The Secretary of War | Jack Mills |
 | The Son, grown up | Georgie Tapps |
+| The Teacher; Dancing Girl | Lili Mann |
 | Tony | Joseph Macaulay |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -725,16 +953,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | David Allman |
 | conductor | David Allman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Charles Weidman |
+| Modern Dances Staging | Ned McGurn |
+| Staging | George S Kaufman |
 | choreographer | Charles Weidman |
 | director (book staging) | George S Kaufman |
 
@@ -742,12 +978,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam H Harris |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -762,6 +1001,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George S Kaufman, Moss Hart |
+| Lyrics | Lorenz Hart |
+| Modern Clothing | John Hambleton |
+| Music | Richard Rodgers |
 | bookwriter | George S Kaufman |
 | costumes | Irene Sharaff |
 

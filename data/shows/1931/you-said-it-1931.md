@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-01-19"
-  closing: null
+  closing: "1931-07-04"
 counts:
   previews: null
   performances: 192
@@ -22,7 +22,7 @@ venues:
     - name: "Chanin's 46th Street Theatre"
       city: "New York"
       start: "1931-01-19"
-      end: null
+      end: "1931-07-04"
       note: null
   pre_broadway:
     flagged: false
@@ -513,6 +513,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Douglas Richardson; Ensemble"
+      performer: "Allan D'Sylva"
+      person_id: "3660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Fairburn; Ensemble"
+      performer: "John Walsh"
+      person_id: "58778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florence Hart; Ensemble"
+      performer: "Betty Sundmark"
+      person_id: "10828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys Dorsey; Ensemble"
+      performer: "Paula Sands"
+      person_id: "88176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hemingway Potts; Ensemble"
+      performer: "Victor Etheridge"
+      person_id: "107155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prof. Healy; Ensemble"
+      performer: "Bryan Davis"
+      person_id: "13293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Nurse; Ensemble"
+      performer: "Betty Nylander"
+      person_id: "10758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Elliott"
+      person_id: "90517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Squires"
+      performer: "James Francis Robertson"
+      person_id: "51527"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -529,6 +592,18 @@ people:
       role: "musical director"
       name: "Louis Gress"
       person_id: "69101"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Gress"
+      person_id: "69101"
+    - department: "music"
+      role: "Orchestration"
+      name: "Howard Jackson"
+      person_id: "47441"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Charles Henderson"
+      person_id: "16465"
     - department: "direction"
       role: "choreographer"
       name: "Danny Dare"
@@ -537,6 +612,14 @@ people:
       role: "director"
       name: "John Harwood"
       person_id: "57668"
+    - department: "direction"
+      role: "Director"
+      name: "John Harwood"
+      person_id: "57668"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Danny Dare"
+      person_id: "21156"
     - department: "design"
       role: "costume designer"
       name: "Ben Rocke"
@@ -545,10 +628,32 @@ people:
       role: "scenic designer"
       name: "Dale Stetson"
       person_id: "20545"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Dale Stetson"
+      person_id: "20545"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ben Rocke"
+      person_id: "9280"
   producers:
     - role: "producer"
       name: "Jack Yellen"
       person_id: "50770"
+    - role: "Producer"
+      name: "Jack Yellen"
+      person_id: "50770"
+    - role: "Producer"
+      name: "Mr. Holtz"
+      person_id: "pbp-mrholtz"
   crew: []
   orchestra: []
   replacements: []
@@ -584,7 +689,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -624,12 +728,13 @@ The cast included comedian Lou Holtz and Good News (musical) lead Mary Lawlor. L
 | --- | --- |
 | Opened | 1931-01-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-07-04 |
 | Performances | 192 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Chanin's 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -641,7 +746,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bob Smith | Stanley Smith |
 | Douglas Richardson | Allan D'Sylva |
+| Douglas Richardson; Ensemble | Allan D'Sylva |
 | Dr. Fairburn | John Walsh |
+| Dr. Fairburn; Ensemble | John Walsh |
 | Eddie Brown | Oscar Grogan |
 | Ensemble | Steward Steppler |
 | Ensemble | Vernon Hammer |
@@ -676,18 +783,22 @@ No pre-Broadway engagement recorded.
 | Ensemble | Patsy Clair |
 | Ensemble | Paula Sands |
 | Ensemble | Peggy O'Day |
+| Ensemble | John Elliott |
 | Ensemble | Ray Clarke |
 | Ensemble | Renee Vilon |
 | Ensemble | Rita Horgan |
 | Fanny | Lyda Roberti |
+| Florence Hart; Ensemble | Betty Sundmark |
 | Frank Murphy | Jack Slate |
 | Frank Pennell | Syd Slate |
 | Fuzzy Shawowsky | Benny Baker |
+| Gladys Dorsey; Ensemble | Paula Sands |
 | Grace Carroll | Billie Leonard |
 | Hal Foster | Henry Slate |
 | Hattie Hudson | Peggy Bernier |
 | Helen Holloway | Mary Lawlor |
 | Hemingway Potts | Victor Etheridge |
+| Hemingway Potts; Ensemble | Victor Etheridge |
 | Kewpie Andrews | Hughie Clarke |
 | Lord Hemingway Potts | Oswald Yorke |
 | Loren Brooks | Kendall Capps |
@@ -698,13 +809,16 @@ No pre-Broadway engagement recorded.
 | Nicholas Holloway | John T Dwyer |
 | Pinkie Pincus | Lou Holtz |
 | Prof. Healy | Bryan Davis |
+| Prof. Healy; Ensemble | Bryan Davis |
 | Scotty | Victor Munro |
 | Squires | J Francis Robertson |
+| Squires | James Francis Robertson |
 | The Campus Four | Yorke Coplen |
 | The Campus Four | Archie Ford |
 | The Campus Four | Ralph Erwin |
 | The Campus Four | Robert Shafer |
 | The Nurse | Betty Nylander |
+| The Nurse; Ensemble | Betty Nylander |
 | Tommy | Tommy Miller |
 | Walter Prescott | Walter Petrie |
 | Willoughby Pinkham | George Haggerty |
@@ -715,10 +829,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Gress |
+| Orchestration | Howard Jackson |
+| Vocal Arrangements | Charles Henderson |
 | musical director | Louis Gress |
 | orchestrator | Howard Jackson |
 | vocal music arranger | Charles Henderson |
@@ -727,6 +848,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Danny Dare |
+| Director | John Harwood |
 | choreographer | Danny Dare |
 | director | John Harwood |
 
@@ -734,6 +857,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ben Rocke, Kiviette |
+| Scenic Design | Dale Stetson, Donald Oenslager |
 | costume designer | Ben Rocke |
 | scenic designer | Dale Stetson |
 
@@ -741,6 +866,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Yellen, Mr. Holtz |
 | producer | Jack Yellen |
 
 ## Stage Crew
@@ -753,7 +879,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Jack Yellen, Sid Silvers |
+| Lyrics | Jack Yellen |
+| Music | Harold Arlen |
+| Special Music Effects | Fred Waring |
 
 ## Box Office
 
@@ -773,7 +904,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

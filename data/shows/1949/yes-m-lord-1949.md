@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1949-10-04"
       end: "1949-12-18"
@@ -94,8 +94,20 @@ people:
       role: "director (staging)"
       name: "Colin Chandler"
       person_id: "19302"
+    - department: "direction"
+      role: "Staging"
+      name: "Colin Chandler"
+      person_id: "19302"
     - department: "design"
       role: "scenic designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Design"
       name: "Edward Gilbert"
       person_id: "27913"
   producers:
@@ -105,8 +117,17 @@ people:
     - role: "producer (by arrangement with)"
       name: "John Krimsky"
       person_id: "57909"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+    - role: "Producer"
+      name: "Linnit &amp; Dunfee Ltd."
+      person_id: "pbp-linnitampdunfeeltd"
   crew:
     - role: "stage manager"
+      name: "Philippa Hastings"
+      person_id: "89883"
+    - role: "Stage Manager"
       name: "Philippa Hastings"
       person_id: "89883"
   orchestra: []
@@ -164,7 +185,7 @@ sources:
 
 # Yes, M'Lord
 
-*Original play · opened 04 October 1949 at the Booth Theatre (Broadway), New York*
+*Original play · opened 04 October 1949 at the Booth Theatre, New York*
 
 ## Run
 
@@ -172,11 +193,12 @@ sources:
 | --- | --- |
 | Opened | 1949-10-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-12-18 |
 | Performances | 87 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -202,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,18 +236,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Colin Chandler |
 | director (staging) | Colin Chandler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edward Gilbert |
+| Scenic Design | Edward Gilbert |
 | scenic designer | Edward Gilbert |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Linnit &amp; Dunfee Ltd., Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | John Krimsky |
 
@@ -229,6 +259,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Philippa Hastings |
 | stage manager | Philippa Hastings |
 
 ## Orchestra
@@ -239,6 +270,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced By Arrangement With | John Krimsky |
+| Writer | William Douglas Home |
 | playwright | William Douglas Home |
 
 ## Box Office

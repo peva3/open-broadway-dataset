@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1956-03-22"
       end: "1957-02-23"
@@ -366,7 +366,150 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Fred Campbell"
+      performer: "Jack Carter"
+      person_id: "50130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lew Parker"
+      person_id: "66967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Welch"
+      performer: "Sammy Davis Jr."
+      person_id: "98272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel Pearson"
+      performer: "Olga James"
+      person_id: "85752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Will Mastin Trio"
+      person_id: "pbp-willmastintrio"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dad"
+      performer: "Sammy Davis Sr."
+      person_id: "98273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Uncle"
+      performer: "Will Mastin"
+      person_id: "110008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Counterman"
+      performer: "Herbert Fields"
+      person_id: "46593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Manager"
+      performer: "Robert Kole"
+      person_id: "94356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie's Boy"
+      performer: "Ronald S Lee"
+      person_id: "95807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Comic"
+      performer: "Larry Leslie"
+      person_id: "64744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hal"
+      performer: "Hal Loman"
+      person_id: "42912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lil Campbell"
+      performer: "Patricia Marshall"
+      person_id: "87043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kay Medford"
+      person_id: "62863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoofer"
+      performer: "William Reilly"
+      person_id: "111376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audition Annie"
+      performer: "Patricia Wilkes"
+      person_id: "87129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Campbell"
+      performer: "Lew Parker"
+      person_id: "66967"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fred Campbell"
+      performer: "Bob Leslie"
+      person_id: "12069"
+      covers: null
+      start: null
+      end: null
+    - character: "Hal"
+      performer: "Jimmie Thompson"
+      person_id: "55629"
+      covers: null
+      start: null
+      end: null
+    - character: "Dad; Uncle"
+      performer: "George Watts"
+      person_id: "39590"
+      covers: null
+      start: null
+      end: null
+    - character: "Rita Romano"
+      performer: "Patti Wharton"
+      person_id: "87369"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -374,6 +517,22 @@ people:
       role: "lyricist"
       name: "George David Weiss"
       person_id: "38578"
+    - department: "music"
+      role: "Musical Director"
+      name: "Morton L Stevens"
+      person_id: "81939"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Morton L Stevens"
+      person_id: "81939"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Donohue"
+      person_id: "50203"
     - department: "design"
       role: "scenic designer"
       name: "Oliver Smith"
@@ -386,6 +545,18 @@ people:
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
       person_id: "94480"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Jule Styne"
@@ -393,6 +564,12 @@ people:
     - role: "producer (in association with)"
       name: "Lester Osterman Jr."
       person_id: "66858"
+    - role: "Producer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - role: "Producer"
+      name: "George Gilbert"
+      person_id: "38784"
   crew:
     - role: "production stage manager"
       name: "John Barry Ryan"
@@ -403,8 +580,77 @@ people:
     - role: "assistant stage manager"
       name: "Michael Wettach"
       person_id: "79287"
+    - role: "Production Stage Manager"
+      name: "John Barry Ryan"
+      person_id: "56855"
+    - role: "Stage Manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Stage Manager"
+      name: "Michael Wettach"
+      person_id: "79287"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Gary Morton"
+      person_id: "pbp-garymorton"
+      character: "A Comic; Talent Scout"
+    - role: "Replacement Performer"
+      name: "Jackie McElroy"
+      person_id: "50821"
+      character: "A Singer"
+    - role: "Replacement Performer"
+      name: "Bob Burkhardt"
+      person_id: "11949"
+      character: "Agent; Hal"
+    - role: "Replacement Performer"
+      name: "Charlotte Foley"
+      person_id: "17305"
+      character: "Audition Annie"
+    - role: "Replacement Performer"
+      name: "Bob Leslie"
+      person_id: "12069"
+      character: "Bartender; Mr. Foster"
+    - role: "Replacement Performer"
+      name: "Elizabeth Taylor"
+      person_id: "29774"
+      character: "Dancer; Soprano"
+    - role: "Replacement Performer"
+      name: "Louise Woods"
+      person_id: "69666"
+      character: "Ethel Pearson"
+    - role: "Replacement Performer"
+      name: "Ann Buckles"
+      person_id: "5205"
+      character: "Lil Campbell"
+    - role: "Replacement Performer"
+      name: "T J Halligan"
+      person_id: "102798"
+      character: "Mr. Foster"
+    - role: "Replacement Performer"
+      name: "Kay Medford"
+      person_id: "62863"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Joan Morton"
+      person_id: "55989"
+      character: "Rita Romano"
+    - role: "Replacement Performer"
+      name: "Robert Neukum"
+      person_id: "94589"
+      character: "Stage Manager"
+    - role: "Replacement Performer"
+      name: "Larry Kert"
+      person_id: "64733"
+      character: "Stagehand"
+    - role: "Replacement Performer"
+      name: "Larry Leslie"
+      person_id: "64744"
+      character: "Talent Scout"
+    - role: "Replacement Performer"
+      name: "Rina Falcone"
+      person_id: "93418"
+      character: "Unemployed Actress"
 box_office:
   source: null
   first_week: null
@@ -434,11 +680,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -462,7 +706,7 @@ sources:
 
 # Mr. Wonderful
 
-*Original musical · opened 22 March 1956 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 22 March 1956 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -477,11 +721,12 @@ The Broadway production was panned by critics but surprised everyone, including 
 | --- | --- |
 | Opened | 1956-03-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-02-23 |
 | Performances | 383 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -494,16 +739,21 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Comic | Bob Leslie |
 | A Comic | Larry B Leslie |
+| A Comic | Larry Leslie |
 | A Singer | Karen Shepard |
 | Acrobat | Dorothy D'Honau |
 | Annie's Friend | Charlotte Foley |
 | Audition Annie | Pat Wilkes |
+| Audition Annie | Patricia Wilkes |
 | Bop Musician | Claude Thompson |
 | Bop Musician | Albert Popwell |
 | Bop Musician | Harold Gordon |
+| Charlie Welch | Sammy Davis Jr. |
 | Cigarette Girl | Jerri Gray |
 | Counterman | Herb Fields |
+| Counterman | Herbert Fields |
 | Dad | George Watts |
+| Dad | Sammy Davis Sr. |
 | Dancer | Suan Hartman |
 | Dancer | Sylvia Shay |
 | Dancer | Tempy Fletcher |
@@ -512,11 +762,17 @@ No pre-Broadway engagement recorded.
 | Dancer | Sally Neal |
 | Dancer | Shirley Graser |
 | Ethel Pearson | Louise Woods |
+| Ethel Pearson | Olga James |
+| Fred Campbell | Jack Carter |
+| Fred Campbell | Lew Parker |
+| Hal | Hal Loman |
+| Hoofer | William Reilly |
 | Hoofer | Bill Reilly |
 | Hoofer | Jimmie Thompson |
 | Hoofer | Marvin Arnold |
 | Johnnie | John Pelletti |
 | Lil Campbell | Pat Marshall |
+| Lil Campbell | Patricia Marshall |
 | Little Girl | Marilyn Cooper |
 | Mr. Foster | Malcolm Lee Beggs |
 | Performer | Will Mastin |
@@ -526,41 +782,79 @@ No pre-Broadway engagement recorded.
 | Performer | Olga James |
 | Performer | Sammy Davis Jr. |
 | Performer | Sammy Davis Sr. |
+| Performer | Will Mastin Trio |
+| Performer; Uncle | Will Mastin |
 | Rita Romano | Chita Rivera |
 | Script Girl | Ginny Perlowin |
 | Sister | Gail Kuhr |
 | Sister | Barbara Leigh |
 | Sister | Sherry McCutcheon |
 | Song Plugger | Richard Curry |
+| Sophie's Boy | Ronald S Lee |
 | Sophie's Boy | Ronnie Lee |
 | Soprano | Rina Falcone |
 | Stage Manager | Bob Kole |
+| Stage Manager | Robert Kole |
 | Stagehand | Tony Rossi |
 | Stagehand | Frank Marti |
 | Talent Scout | T J Halligan |
 | Uncle | Will Maston |
 | Unemployed Actress | Ann Buckles |
+| Unnamed role | Kay Medford |
+| Unnamed role | Lew Parker |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dad; Uncle | George Watts | Understudy/Swing |
+| Fred Campbell | Bob Leslie | Understudy/Swing |
+| Hal | Jimmie Thompson | Understudy/Swing |
+| Rita Romano | Patti Wharton | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Comic; Talent Scout | Gary Morton | Replacement Performer |
+| A Singer | Jackie McElroy | Replacement Performer |
+| Agent; Hal | Bob Burkhardt | Replacement Performer |
+| Audition Annie | Charlotte Foley | Replacement Performer |
+| Bartender; Mr. Foster | Bob Leslie | Replacement Performer |
+| Dancer; Soprano | Elizabeth Taylor | Replacement Performer |
+| Ethel Pearson | Louise Woods | Replacement Performer |
+| Lil Campbell | Ann Buckles | Replacement Performer |
+| Mr. Foster | T J Halligan | Replacement Performer |
+| Performer | Kay Medford | Replacement Performer |
+| Rita Romano | Joan Morton | Replacement Performer |
+| Stage Manager | Robert Neukum | Replacement Performer |
+| Stagehand | Larry Kert | Replacement Performer |
+| Talent Scout | Larry Leslie | Replacement Performer |
+| Unemployed Actress | Rina Falcone | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Morton L Stevens, Ted Royal |
+| Musical Director | Morton L Stevens |
 | lyricist | George David Weiss |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Jack Donohue |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Mackintosh |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | "ii" Robert Mackintosh |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
@@ -569,6 +863,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Kornzweig, John L Toohey, Max Gendel |
+| Producer | George Gilbert, Jule Styne |
 | business manager | Michael Goldreyer |
 | press representative | John L Toohey |
 | producer | Jule Styne |
@@ -578,6 +874,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Barry Ryan |
+| Stage Manager | Bernard Gersten, Michael Wettach |
 | assistant stage manager | Michael Wettach |
 | production stage manager | John Barry Ryan |
 | stage manager | Leon Gersten |
@@ -590,6 +888,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Joseph Stein, Will Glickman |
+| Featured Songs | Arthur Hammerstein, Benny Davis, Buddy DeSylva, Cole Porter, Dudley Wilkinson, Frank Harling, George Gershwin, Gus Kahn, Harold Arlen, Harry Akst, Ira Gershwin, Johnny Mercer, Lew Brown, Ray Henderson, Sam Coslow, Sid Kuller |
+| Lyrics | George Weiss, Jerry Bock, Lawrence Holofcener |
+| Music | George Weiss, Jerry Bock, Lawrence Holofcener |
+| Musical and Vocal Supervision | Oscar Kosarin |
+| Produced in Association with | Lester Osterman Jr. |
+| Production Conception | Jule Styne |
 | assistant to robert mackintosh | Florence Klotz |
 | music contractor | Phil Palmer |
 
@@ -612,7 +917,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -620,7 +924,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

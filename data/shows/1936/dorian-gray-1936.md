@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-07-20"
-  closing: null
+  closing: "1936-08-01"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Comedy Theatre"
       city: "New York"
       start: "1936-07-20"
-      end: null
+      end: "1936-08-01"
       note: null
   pre_broadway:
     flagged: false
@@ -101,8 +101,15 @@ people:
       role: "director (staging)"
       name: "Edwin O'Hanlon"
       person_id: "28558"
+    - department: "direction"
+      role: "Staging"
+      name: "Edwin O'Hanlon"
+      person_id: "28558"
   producers:
     - role: "producer"
+      name: "Groves Quigley"
+      person_id: "42130"
+    - role: "Producer"
       name: "Groves Quigley"
       person_id: "42130"
   crew: []
@@ -141,7 +148,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1936-07-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-08-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Comedy Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edwin O'Hanlon |
 | director (staging) | Edwin O'Hanlon |
 
 ## Design
@@ -220,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Groves Quigley |
 | producer | Groves Quigley |
 
 ## Stage Crew
@@ -234,6 +247,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Oscar Wilde |
+| Writer | Jeron Criswell |
 | playwright | Jeron Criswell |
 
 ## Box Office
@@ -254,7 +269,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

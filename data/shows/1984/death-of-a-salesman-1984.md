@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-03-21"
   opening: "1984-03-29"
   closing: "1984-07-01"
 counts:
-  previews: null
+  previews: 9
   performances: 97
   intermissions: 0
 runtime_minutes: null
@@ -149,12 +149,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Biff; Happy"
+      performer: "Andrew Bloch"
+      person_id: "4649"
+      covers: null
+      start: null
+      end: null
+    - character: "Charley; Stanley; Uncle Ben; Willy Loman"
+      performer: "Bruce Kirby"
+      person_id: "13198"
+      covers: null
+      start: null
+      end: null
+    - character: "Letta; Miss Forsythe; Secretary"
+      performer: "Anne McIntosh"
+      person_id: "5870"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernard; Howard Wagner"
+      performer: "Michael Quinlan"
+      person_id: "79083"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "Alex North"
+      person_id: "2530"
     - department: "direction"
       role: "director"
+      name: "Michael Rudman"
+      person_id: "79134"
+    - department: "direction"
+      role: "Director"
       name: "Michael Rudman"
       person_id: "79134"
     - department: "design"
@@ -177,10 +209,36 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Hair Design"
+      name: "Alan D'Angerio"
+      person_id: "1795"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ann Belsky"
+      person_id: "5196"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "stage manager"
       name: "Charles Kindl"
@@ -191,6 +249,18 @@ people:
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
+    - role: "Production Stage Manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "Assistant Stage Manager"
+      name: "Patricia Fay"
+      person_id: "86976"
+    - role: "Stage Manager"
+      name: "Patricia Fay"
+      person_id: "86976"
   orchestra: []
   replacements: []
 box_office:
@@ -237,11 +307,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -277,7 +344,8 @@ Death of a Salesman is a 1949 stage play written by the American playwright Arth
 | Field | Value |
 | --- | --- |
 | Opened | 1984-03-29 |
-| Previewed from | — |
+| Previewed from | 1984-03-21 |
+| Previews | 9 |
 | Closed | 1984-07-01 |
 | Performances | 97 |
 | Intermissions | 0 |
@@ -315,22 +383,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernard; Howard Wagner | Michael Quinlan | Understudy/Swing |
+| Biff; Happy | Andrew Bloch | Understudy/Swing |
+| Charley; Stanley; Uncle Ben; Willy Loman | Bruce Kirby | Understudy/Swing |
+| Letta; Miss Forsythe; Secretary | Anne McIntosh | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Alex North |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Rudman |
 | director | Michael Rudman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Hair Design | Alan D'Angerio |
+| Lighting Design | Thomas R Skelton |
+| Make-Up Design | Ann Belsky |
+| Scenic Design | Ben Edwards |
 | costume designer | Ruth Morley |
 | hair designer | Alan D'Angerio |
 | lighting designer | Thomas Skelton |
@@ -341,6 +426,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Company Manager | Bruce Klinger |
+| Casting | Terry Fay |
+| General Manager | David Hedges |
+| General Press Representative | Patricia Krawitz |
+| Producer | Robert Whitehead, Roger L Stevens |
 | advertising | Lawrence Weiner And Associates |
 | assistant company manager | Bruce Klinger |
 | casting | Terry Fay |
@@ -352,6 +443,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Patricia Fay |
+| Production Stage Manager | Thomas A Kelly |
+| Stage Manager | Charles Kindl, Patricia Fay |
 | assistant stage manager | Patricia Fay |
 | production stage manager | Thomas A Kelly |
 | stage manager | Charles Kindl |
@@ -364,6 +458,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Inge Morath |
+| Sound Consultant | Thomas Morse |
+| Writer | Arthur Miller |
 | playwright | Arthur Miller |
 | production associate | Doris Blum |
 | production photographer | Inge Morath |
@@ -393,14 +490,12 @@ The play takes place in 1949. The setting is the Loman home in Brooklyn, located
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-02-09"
-  closing: null
+  closing: "1931-04-01"
 counts:
   previews: null
   performances: 80
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1931-02-09"
-      end: null
+      end: "1931-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Prof. Haines"
+      performer: "Charles Edwards"
+      person_id: "pbp-charlesedwards"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +129,18 @@ people:
       role: "director"
       name: "Josephine Victor"
       person_id: "60272"
+    - department: "direction"
+      role: "Director"
+      name: "Josephine Victor"
+      person_id: "60272"
   producers:
     - role: "producer"
+      name: "William Brandt"
+      person_id: "110293"
+    - role: "Producer"
+      name: "Harry Brandt"
+      person_id: "43786"
+    - role: "Producer"
       name: "William Brandt"
       person_id: "110293"
   crew: []
@@ -161,7 +178,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -188,7 +204,7 @@ sources:
 
 # Doctor X
 
-*Original play · opened 09 February 1931 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 09 February 1931 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -200,12 +216,13 @@ Doctor X is a play in three acts by Howard Warren Comstock and Allen C. Miller. 
 | --- | --- |
 | Opened | 1931-02-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-04-01 |
 | Performances | 80 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -227,12 +244,17 @@ No pre-Broadway engagement recorded.
 | Prof. Graham Wells | Robert Lowing |
 | Prof. Haines | Boris Marshalov |
 | Prof. Haines | "ii" Charles Edwards |
+| Prof. Haines | Charles Edwards |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -242,6 +264,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Josephine Victor |
 | director | Josephine Victor |
 
 ## Design
@@ -252,6 +275,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Brandt, William Brandt |
 | producer | William Brandt |
 
 ## Stage Crew
@@ -266,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Allen C Miller, Howard Warren Comstock |
 | playwright | Allen C Miller |
 
 ## Box Office
@@ -286,7 +311,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -332,6 +332,258 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Sol Israel"
+      person_id: "pbp-solisrael"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ella Gerber"
+      person_id: "29842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Invited Guest; Mama; Mrs. Dalyrymple's Aunt; Prize Winner"
+      performer: "Sadie Bershadsky"
+      person_id: "97757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ida Mandel"
+      person_id: "pbp-idamandel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jean Nicita"
+      person_id: "pbp-jeannicita"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruth Elbaum"
+      person_id: "pbp-ruthelbaum"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alma Charmat"
+      person_id: "pbp-almacharmat"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Invited Guest; Miss Beamish; Mrs. Clubhouse; Mrs. Dalyrymple III; Prize Winner"
+      performer: "Anne Brown"
+      person_id: "pbp-annebrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harry Clark"
+      person_id: "pbp-harryclark"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boss; Papa; The German Envoy"
+      performer: "Sam Dratch"
+      person_id: "98072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man with Carriage; Mr. Bureaucrash; Mussolini; The Secretary of State for Foreign Affairs; Third 100% American"
+      performer: "Al Eben"
+      person_id: "1566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Zitta Edinburgh"
+      person_id: "112609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guard; Singer"
+      performer: "Anthony Fazio"
+      person_id: "6167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Al Saxe"
+      person_id: "1671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Moe Schreier"
+      person_id: "pbp-moeschreier"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Irene Fox"
+      person_id: "48443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nina Harary"
+      person_id: "84937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Banker; Boy; Chamberlain"
+      performer: "Tony Heath"
+      person_id: "105903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hy Gardner"
+      person_id: "pbp-hygardner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Berni Gould"
+      person_id: "9722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Invited Guest; The Expert; Girl"
+      performer: "Lynne Jaffee"
+      person_id: "70503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop; General"
+      performer: "Harry Kadison"
+      person_id: "44106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hyman Kaplan"
+      person_id: "47844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passersby; Prize Winner; Secretary"
+      performer: "Rose Kaufman"
+      person_id: "96136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorothy Tucker"
+      person_id: "25440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernadotte; Boy; Couple; Mrs. Dalyrymple's Nephew"
+      performer: "Al Levy"
+      person_id: "1629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorman; Japanese; Mr. Stallalong; Park Attendant; Speaker; The Japanese Envoy; Union Man"
+      performer: "Murray Modick"
+      person_id: "83052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Miriam Morrison"
+      person_id: "80429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Passersby"
+      performer: "Olive Pearman"
+      person_id: "85904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Invited Guest; Passersby; Prize Winner; Singer"
+      performer: "Grace Quatropani"
+      person_id: "41667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joseph Roth"
+      person_id: "pbp-josephroth"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Rubinstein"
+      person_id: "97392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guard; A Storm Trooper; Man on Bench; Retailer; Schmaltz; The Prime Minister"
+      performer: "Fred Schmidt"
+      person_id: "36629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Isaac Sides"
+      person_id: "48866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Stanley"
+      person_id: "25408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Invited Guest; Lena; Singer"
+      performer: "Millie Weitz"
+      person_id: "80022"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -344,9 +596,38 @@ people:
       role: "director"
       name: "Robert H Gordon"
       person_id: "94187"
-  producers: []
+    - department: "direction"
+      role: "Original Production Staging"
+      name: "Charles Friedman"
+      person_id: "16313"
+    - department: "direction"
+      role: "Dance Director"
+      name: "Gluck Sandor"
+      person_id: "41175"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Benjamin Zemach"
+      person_id: "9459"
+    - department: "direction"
+      role: "Special Numbers Staging"
+      name: "Felicia Sorel"
+      person_id: "33588"
+    - department: "design"
+      role: "Scenic Design"
+      name: "S Syrjala"
+      person_id: "97679"
+  producers:
+    - role: "Producer"
+      name: "Labor Stage Inc"
+      person_id: "64481"
   crew:
     - role: "assistant production manager"
+      name: "Al Eben"
+      person_id: "1566"
+    - role: "General Production Manager"
+      name: "S Syrjala"
+      person_id: "97679"
+    - role: "Assistant Production Manager"
       name: "Al Eben"
       person_id: "1566"
   orchestra: []
@@ -422,6 +703,7 @@ An Off-Broadway revival was staged in 1978. A London production in 2010 received
 | --- | --- |
 | Opened | 1937-11-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-06-22 |
 | Performances | 1,108 |
 | Intermissions | 1 |
@@ -438,36 +720,72 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Guard | Anthony Fazio |
+| A Guard; A Storm Trooper; Man on Bench; Retailer; Schmaltz; The Prime Minister | Fred Schmidt |
+| A Guard; Singer | Anthony Fazio |
 | Banker | Tony Heath |
+| Banker; Boy; Chamberlain | Tony Heath |
+| Bernadotte; Boy; Couple; Mrs. Dalyrymple's Nephew | Al Levy |
 | Boss | Sam Dratch |
+| Boss; Papa; The German Envoy | Sam Dratch |
 | Cop | Harry Kadison |
+| Cop; General | Harry Kadison |
 | Doorman | Murray Modick |
+| Doorman; Japanese; Mr. Stallalong; Park Attendant; Speaker; The Japanese Envoy; Union Man | Murray Modick |
+| Girl; Invited Guest; Lena; Singer | Millie Weitz |
+| Girl; Invited Guest; Passersby; Prize Winner; Singer | Grace Quatropani |
 | Invited Guest | Grace Quatropani |
+| Invited Guest; Mama; Mrs. Dalyrymple's Aunt; Prize Winner | Sadie Bershadsky |
+| Invited Guest; Miss Beamish; Mrs. Clubhouse; Mrs. Dalyrymple III; Prize Winner | Anne Brown |
+| Invited Guest; The Expert; Girl | Lynne Jaffee |
+| Man with Carriage; Mr. Bureaucrash; Mussolini; The Secretary of State for Foreign Affairs; Third 100% American | Al Eben |
 | Mrs. Dalyrymple's Nephew | Al Levy |
+| Passersby; Prize Winner; Secretary | Rose Kaufman |
 | Performer | Sidney Sklar |
 | Performer | Sol Babchin |
 | Performer | Tillie Feldman |
 | Performer | Betty Morrison |
+| Performer | Zitta Edinburgh |
+| Performer | Dorothy Stanley |
 | Performer | Enzo Grassi |
 | Performer | Eugene Goldstein |
 | Performer | Fred Schmidt |
 | Performer | Hattie Hausdorf |
 | Performer | Hyman Goldstein |
+| Performer | Hyman Kaplan |
+| Performer | Irene Fox |
+| Performer | Isaac Sides |
 | Performer | Jean Newman |
 | Performer | "i" Joseph Roth |
 | Performer | Lydia Annucci |
 | Performer | Mae Spiegel |
 | Performer | May Martin |
+| Performer | Miriam Morrison |
+| Performer | Nina Harary |
 | Performer | Olive Pearman |
 | Performer | Paul Seymour |
 | Performer | Beatty Uretsky |
 | Performer | Bella Kinburn |
 | Performer | Rose Newmark |
+| Performer | Ruth Rubinstein |
 | Performer | Sandra Gelman |
+| Performer | Harry Clark |
+| Performer | Joseph Roth |
+| Performer; Passersby | Olive Pearman |
 | Prize Winner | Rose Kaufman |
 | Singer | Millie Weitz |
 | Stage Manager | Gerald Cameron |
 | The Secretary of State for Foreign Affairs | Al Eben |
+| Unnamed role | Al Saxe |
+| Unnamed role | Dorothy Tucker |
+| Unnamed role | Ella Gerber |
+| Unnamed role | Berni Gould |
+| Unnamed role | Alma Charmat |
+| Unnamed role | Hy Gardner |
+| Unnamed role | Ida Mandel |
+| Unnamed role | Jean Nicita |
+| Unnamed role | Moe Schreier |
+| Unnamed role | Ruth Elbaum |
+| Unnamed role | Sol Israel |
 | Various Roles | Zitta Edinburgh |
 | Various Roles | "i" Harry Clark |
 | Various Roles | Hyman Kaplan |
@@ -487,6 +805,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -497,22 +819,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Benjamin Zemach |
+| Dance Director | Gluck Sandor |
+| Original Production Staging | Charles Friedman |
+| Special Numbers Staging | Felicia Sorel |
 | director | Robert H Gordon |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | S Syrjala |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lee Mason |
+| Producer | Labor Stage Inc |
 | press representative | Lee Mason |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Manager | Al Eben |
+| General Production Manager | S Syrjala |
 | assistant production manager | Al Eben |
 
 ## Orchestra
@@ -523,6 +855,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Arnold B Horwitt, Arthur Arent, Charles Friedman, David Gregory, Emmanuel Eisenberg, Harold J Rome, John Latouche, Joseph Schrank, Marc Blitzstein |
+| Dances Direction | Adele Jerome |
+| Entire Production Under The Direction Of | Robert H Gordon |
+| Featured Lyrics | Arnold B Horwitt, Arthur Kramer, Charles Friedman, John Latouche |
+| Featured Songs | Bernece Kazounoff |
+| Lyrics | Harold J Rome |
+| Music | Harold J Rome |
+| Music Arrangements | Baldwin Bergersen, George Davis |
+| Pianist | Baldwin Bergersen, George Davis |
+| Presenter | International Ladies' Garment Workers' Union |
 | bookwriter | Joseph Schrank |
 | music arrangements | George Davis |
 | theatre owner / operator | Labor Stage Inc |

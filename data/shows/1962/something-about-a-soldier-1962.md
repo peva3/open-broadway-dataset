@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-01-03"
   opening: "1962-01-04"
   closing: "1962-01-13"
 counts:
-  previews: null
+  previews: 1
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -72,10 +72,112 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jacob"
+      performer: "Salvatore Mineo"
+      person_id: "98019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Dodd"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toat"
+      performer: "Ralph Meeker"
+      person_id: "91123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soldier; Ward Boy"
+      performer: "John Crowther"
+      person_id: "pbp-johncrowther"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pop Davis"
+      performer: "Robert Donley"
+      person_id: "93992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ananoka"
+      performer: "David Doyle"
+      person_id: "21680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmichael"
+      performer: "Ken Kercheval"
+      person_id: "63176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soldier"
+      performer: "Murray Levy"
+      person_id: "83046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Intelligence Officer"
+      performer: "Alan Mixon"
+      person_id: "1884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Candy Butcher"
+      performer: "Sid Raymond"
+      person_id: "100039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soldier; M.P."
+      performer: "Carl Reindel"
+      person_id: "14363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soldier; Air Cadet"
+      performer: "Tony Roberts"
+      person_id: "105955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soldier"
+      performer: "Jeb Schary"
+      person_id: "54119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joleen Davis"
+      performer: "Gretchen Walther"
+      person_id: "42087"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Dore Schary"
+      person_id: "24571"
     - department: "design"
       role: "lighting designer"
       name: "Klaus Holm"
@@ -84,6 +186,18 @@ people:
       role: "costume designer"
       name: "William Pitkin"
       person_id: "111320"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Klaus Holm"
+      person_id: "64071"
   producers:
     - role: "producer"
       name: "Dore Schary"
@@ -91,8 +205,17 @@ people:
     - role: "producer (by arrangement with)"
       name: "Herbert Brodkin"
       person_id: "46539"
+    - role: "Producer"
+      name: "Dore Schary"
+      person_id: "24571"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Stage Manager"
       name: "Harry Young"
       person_id: "44530"
   orchestra: []
@@ -129,7 +252,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -164,7 +286,8 @@ Something About a Soldier, subtitled "A Comedy-drama in Three Acts", was a play 
 | Field | Value |
 | --- | --- |
 | Opened | 1962-01-04 |
-| Previewed from | — |
+| Previewed from | 1962-01-03 |
+| Previews | 1 |
 | Closed | 1962-01-13 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -180,12 +303,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Soldier | Jeb Schary |
+| A Soldier | Murray Levy |
+| A Soldier; Air Cadet | Tony Roberts |
+| A Soldier; M.P. | Carl Reindel |
+| A Soldier; Ward Boy | John Crowther |
+| Ananoka | David Doyle |
+| Candy Butcher | Sid Raymond |
+| Captain Dodd | Kevin Mccarthy |
+| Carmichael | Ken Kercheval |
+| Intelligence Officer | Alan Mixon |
+| Jacob | Salvatore Mineo |
+| Joleen Davis | Gretchen Walther |
 | Performer | Alan Mixon |
 | Performer | Anthony Roberts |
 | Performer | Ken Kercheval |
 | Performer | Kevin McCarthy |
 | Performer | Ralph Meeker |
 | Performer | Sal Mineo |
+| Pop Davis | Robert Donley |
+| Toat | Ralph Meeker |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -193,18 +330,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Dore Schary |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Pitkin |
+| Lighting Design | Klaus Holm |
+| Scenic Design | William Pitkin |
 | costume designer | William Pitkin |
 | lighting designer | Klaus Holm |
 
@@ -212,6 +358,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Nat N Dorfman |
+| Producer | Dore Schary, The Theatre Guild |
 | press representative | Nat Dorfman |
 | producer | Dore Schary |
 | producer (by arrangement with) | Herbert Brodkin |
@@ -220,6 +368,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Harry Young |
 | stage manager | Harry Young |
 
 ## Orchestra
@@ -230,6 +379,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Mark Harris |
+| Produced by Arrangement with | Herbert Brodkin |
+| Writer | Ernest Kinoy |
 | playwright | Ernest Kinoy |
 
 ## Box Office
@@ -250,7 +402,6 @@ The play is based on a 1957 novel by Mark Harris and deals with the experiences 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

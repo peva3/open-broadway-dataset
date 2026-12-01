@@ -58,6 +58,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Charlie Horse; Hush Puppy; Lamb Chop"
+      performer: "Shari Lewis"
+      person_id: "99508"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -78,12 +85,32 @@ people:
       role: "musical director"
       name: "Stormy Sacks"
       person_id: "101786"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stormy Sacks"
+      person_id: "101786"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Stormy Sacks"
+      person_id: "101786"
     - department: "direction"
       role: "director"
       name: "Kevin Carlisle"
       person_id: "63606"
     - department: "direction"
       role: "assistant director"
+      name: "Randy Doney"
+      person_id: "91361"
+    - department: "direction"
+      role: "Director"
+      name: "Kevin Carlisle"
+      person_id: "63606"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kevin Carlisle"
+      person_id: "63606"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Randy Doney"
       person_id: "91361"
     - department: "design"
@@ -98,15 +125,53 @@ people:
       role: "lighting designer"
       name: "Steven Shelley"
       person_id: "101709"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jack McAdam"
+      person_id: "pbp-jackmcadam"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard D. Bluhm"
+      person_id: "pbp-richarddbluhm"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Fred Allen"
+      person_id: "36285"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Steven L Shelley"
+      person_id: "101670"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "producer"
       name: "James L Nederlander"
       person_id: "51770"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Jim Golden"
+      person_id: "pbp-jimgolden"
+    - role: "Producer"
+      name: "Shari Lewis"
+      person_id: "99508"
   crew:
     - role: "production stage manager"
       name: "Thom Schilling"
       person_id: "104313"
     - role: "stage manager"
+      name: "Todd Gajdusek"
+      person_id: "105224"
+    - role: "Production Stage Manager"
+      name: "Thom Schilling"
+      person_id: "104313"
+    - role: "Stage Manager"
       name: "Todd Gajdusek"
       person_id: "105224"
   orchestra: []
@@ -172,6 +237,7 @@ sources:
 | --- | --- |
 | Opened | 1994-12-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1994-12-11 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -190,6 +256,7 @@ No pre-Broadway engagement recorded.
 | Big Charlie Horse | Guy Woodson |
 | Big Hush Puppy | Jeff Drew |
 | Big Lamb Chop | KathyJo Boss |
+| Charlie Horse; Hush Puppy; Lamb Chop | Shari Lewis |
 | Lamb Chop | Shari Lewis |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -198,10 +265,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Stormy Sacks |
+| Musical Director | Stormy Sacks |
 | composer | Stormy Sacks |
 | composer (additional music) | Lan O'Kun |
 | lyricist | Rob Battan |
@@ -211,6 +284,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Randy Doney |
+| Choreographer | Kevin Carlisle |
+| Director | Kevin Carlisle |
 | assistant director | Randy Doney |
 | director | Kevin Carlisle |
 
@@ -218,6 +294,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Fred Allen, Steven L Shelley |
+| Scenic Design | Jack McAdam, Richard D. Bluhm |
+| Sound Design | Peter Fitzgerald |
 | lighting designer | Steven Shelley |
 | scenic designer | Jack Wilfred McAdam |
 | sound designer | Peter Fitzgerald |
@@ -226,6 +305,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Elizabeth I McCann, Roy Gabay |
+| Press Representative | Richard Gersh |
+| Producer | James L Nederlander, James M Nederlander, Jim Golden, Shari Lewis |
 | general manager | Elizabeth I McCann |
 | press representative | Richard Gersh |
 | producer | James L Nederlander |
@@ -234,6 +316,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Thom Schilling |
+| Stage Manager | Todd Gajdusek |
 | production stage manager | Thom Schilling |
 | stage manager | Todd Gajdusek |
 
@@ -245,6 +329,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Cliff Jones, Lan O'Kun, Norman L. Martin |
+| Book | Sol Turtletaub |
+| Conducted | Stormy Sacks |
+| Lyrics | Rob Battan |
+| Music | Stormy Sacks |
+| Production Coordinator | Robert Kernen |
+| Production Supervisor | Fred Allen |
+| Puppet Characters & Costumes Created | Pat Brymer |
 | bookwriter | Sol Turtletaub |
 | production coordinator | Robert Kernen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

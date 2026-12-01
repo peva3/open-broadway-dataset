@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-02-16"
   opening: "2002-03-10"
   closing: "2002-12-15"
 counts:
-  previews: null
+  previews: 23
   performances: 309
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Bill Irwin"
+      person_id: "11166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sally Field"
+      person_id: "97918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Todd Swenson"
+      person_id: "105256"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Martin"
+      performer: "Richard Thompson"
+      person_id: "93195"
+      covers: null
+      start: null
+      end: null
+    - character: "Stevie"
+      performer: "Felicity LaFortune"
+      person_id: "33592"
+      covers: null
+      start: null
+      end: null
+    - character: "Ross"
+      performer: "Stephen Schnetzer"
+      person_id: "101396"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy"
+      performer: "Todd Swenson"
+      person_id: "105256"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -98,6 +143,18 @@ people:
       role: "assistant director"
       name: "Leah C Gardiner"
       person_id: "65487"
+    - department: "direction"
+      role: "Director"
+      name: "David Esbjornson"
+      person_id: "21711"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Leah C Gardiner"
+      person_id: "65487"
+    - department: "direction"
+      role: "Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "costume designer"
       name: "Elizabeth Hope Clancy"
@@ -130,10 +187,71 @@ people:
       role: "assistant sound designer"
       name: "Mike Creason"
       person_id: "79579"
+    - department: "design"
+      role: "Costume Design"
+      name: "Elizabeth Hope Clancy"
+      person_id: "29609"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Michael Creason"
+      person_id: "78555"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael McDonald"
+      person_id: "78961"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michele Disco"
+      person_id: "79377"
   producers:
     - role: "producer"
       name: "Sine  ZPI"
       person_id: "100331"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Scott Nederlander"
+      person_id: "99031"
+    - role: "Producer"
+      name: "ZPI"
+      person_id: "pbp-zpi"
+    - role: "Producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "Producer"
+      name: "Nicholas Paleologos"
+      person_id: "pbp-nicholaspaleologos"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
   crew:
     - role: "stage manager"
       name: "Charles Means"
@@ -141,8 +259,22 @@ people:
     - role: "production stage manager"
       name: "Erica Schwartz"
       person_id: "31308"
+    - role: "Production Stage Manager"
+      name: "Erica Schwartz"
+      person_id: "31308"
+    - role: "Stage Manager"
+      name: "Charles Means"
+      person_id: "16737"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephen Schnetzer"
+      person_id: "101396"
+      character: "Martin"
+    - role: "Replacement Performer"
+      name: "Seth Jones"
+      person_id: "pbp-sethjones"
+      character: "Martin; Ross"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-02-17"
@@ -386,11 +518,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -426,7 +555,8 @@ The Goat, or Who Is Sylvia? is a full-length play written in 2000 by Edward Albe
 | Field | Value |
 | --- | --- |
 | Opened | 2002-03-10 |
-| Previewed from | — |
+| Previewed from | 2002-02-16 |
+| Previews | 23 |
 | Closed | 2002-12-15 |
 | Performances | 309 |
 | Intermissions | 0 |
@@ -450,12 +580,27 @@ No pre-Broadway engagement recorded.
 | Ross | Stephen Schnetzer |
 | Stevie | Felicity LaFortune |
 | Stevie | Mercedes Ruehl |
+| Unnamed role | Todd Swenson |
+| Unnamed role | Bill Irwin |
+| Unnamed role | Sally Field |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy | Todd Swenson | Understudy/Swing |
+| Martin | Richard Thompson | Understudy/Swing |
+| Ross | Stephen Schnetzer | Understudy/Swing |
+| Stevie | Felicity LaFortune | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Martin | Stephen Schnetzer | Replacement Performer |
+| Martin; Ross | Seth Jones | Replacement Performer |
 
 ## Music
 
@@ -465,6 +610,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Leah C Gardiner |
+| Director | David Esbjornson |
+| Director of Casting | Jim Carnahan |
 | assistant director | Leah C Gardiner |
 | director | David Esbjornson |
 
@@ -472,6 +620,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Michael McDonald |
+| Assistant Lighting Designer | Michele Disco |
+| Assistant Set Designer | Jesse Poleshuck |
+| Associate Sound Designer | Michael Creason |
+| Costume Design | Elizabeth Hope Clancy |
+| Lighting Design | Kenneth Posner |
+| Sound Design | Mark Bennett |
 | assistant costume designer | Michael McDonald |
 | assistant lighting designer | Michele Disco |
 | assistant scenic designer | Jesse Poleshuck |
@@ -485,6 +640,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Advertising Photography | Alastair Thain |
+| Casting | Bernard Telsey |
+| Company Manager | Elizabeth M Blitzer |
+| General Manager | Joey Parnes |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | James Shubert, Kevin P McAnarney, Nancy Khuu, Sam Rudy, Shirley Herz, Shirley+Herz+Associates |
+| Producer | Bob Boyett, Carole Shorenstein Hays, Daryl Roth, Elizabeth I McCann, Frederick Zollo, Jeffrey A. Sine, Nicholas Paleologos, Scott Nederlander, Scott Rudin, Terry Allen Kramer, ZPI |
 | advertising | Inc. Spotco |
 | advertising photographer | Alistair Thain |
 | casting | Inc. Bernard Telsey Casting |
@@ -498,6 +661,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Erica Schwartz |
+| Stage Manager | Charles Means |
 | production stage manager | Erica Schwartz |
 | stage manager | Charles Means |
 
@@ -509,6 +674,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Painting over the Mantle | Maude Morgan |
+| Photographer | Carol Rosegg |
+| Playwright | Edward Albee |
+| Set Design | John Arnone |
 | playwright | Edward Albee |
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -550,14 +719,10 @@ Stevie then enters, dragging a dead goat. With directions from Ross to the farm 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

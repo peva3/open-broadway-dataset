@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-10-25"
   opening: "1965-11-01"
   closing: "1965-11-06"
 counts:
-  previews: null
+  previews: 5
   performances: 8
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby for Ms. Lindfors and Ms. Joano"
+      performer: "Jane Cronin"
+      person_id: "52525"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,14 +114,39 @@ people:
       role: "director"
       name: "Peter Kass"
       person_id: "89262"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Kass"
+      person_id: "89262"
     - department: "design"
       role: "costume designer"
+      name: "Jack Blackman"
+      person_id: "50087"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jack Blackman"
+      person_id: "50087"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jack Blackman"
+      person_id: "50087"
+    - department: "design"
+      role: "Lighting Design"
       name: "Jack Blackman"
       person_id: "50087"
   producers:
     - role: "producer"
       name: "Triangle Prods"
       person_id: "106159"
+    - role: "Producer"
+      name: "Robert Nemiroff"
+      person_id: "94588"
+    - role: "Producer"
+      name: "Burton C. D'Lugoff"
+      person_id: "pbp-burtoncdlugoff"
+    - role: "Producer"
+      name: "Franklin Fried"
+      person_id: "pbp-franklinfried"
   crew:
     - role: "stage manager"
       name: "Bud Coffey"
@@ -116,6 +154,12 @@ people:
     - role: "production stage manager"
       name: "Norman E Rothstein"
       person_id: "85396"
+    - role: "Production Stage Manager"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+    - role: "Stage Manager"
+      name: "Bud Coffey"
+      person_id: "13371"
   orchestra: []
   replacements: []
 box_office:
@@ -147,12 +191,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -178,7 +219,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1965-11-01 |
-| Previewed from | — |
+| Previewed from | 1965-10-25 |
+| Previews | 5 |
 | Closed | 1965-11-06 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -203,12 +245,19 @@ No pre-Broadway engagement recorded.
 | Performer | Jane Cronin |
 | Performer | "i" John Heffernan |
 | Performer | John Karlen |
+| Performer | John Heffernan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby for Ms. Lindfors and Ms. Joano | Jane Cronin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,18 +267,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Kass |
 | director | Peter Kass |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jack Blackman |
+| Lighting Design | Jack Blackman |
+| Scenic Design | Jack Blackman |
 | costume designer | Jack Blackman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Robert Larkin |
+| Producer | Burton C. D'Lugoff, Franklin Fried, Robert Nemiroff |
 | press representative | Robert Larkin |
 | producer | Triangle Prods |
 
@@ -237,6 +292,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Norman E Rothstein |
+| Stage Manager | Bud Coffey |
 | production stage manager | Norman E Rothstein |
 | stage manager | Bud Coffey |
 
@@ -248,6 +305,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the book of "Last Letters from Stalingrad" translated by | Charles Gullans, Frank Schneider |
+| Produced in association with | Triangle Prods |
+| Writer | Robert Nemiroff |
 | playwright | Robert Nemiroff |
 
 ## Box Office
@@ -268,8 +328,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -277,7 +335,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

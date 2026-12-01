@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-06-13"
-  closing: null
+  closing: "1933-06-30"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1933-06-13"
-      end: null
+      end: "1933-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -66,12 +66,27 @@ people:
       role: "composer (incidental music)"
       name: "Sergei Rachmaninov"
       person_id: "99302"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Joseph Carl Breil"
+      person_id: "59474"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Sergei Rachmaninov"
+      person_id: "99302"
     - department: "direction"
       role: "director (staging)"
       name: "Ronald T Hammond"
       person_id: "95817"
+    - department: "direction"
+      role: "Staging"
+      name: "Ronald T Hammond"
+      person_id: "95817"
   producers:
     - role: "producer"
+      name: "Harold Hevia"
+      person_id: "43312"
+    - role: "Producer"
       name: "Harold Hevia"
       person_id: "43312"
   crew: []
@@ -110,7 +125,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -140,12 +154,13 @@ sources:
 | --- | --- |
 | Opened | 1933-06-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-06-30 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -166,16 +181,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Joseph Carl Breil, Sergei Rachmaninov |
 | composer (incidental music) | Sergei Rachmaninov |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Ronald T Hammond |
 | director (staging) | Ronald T Hammond |
 
 ## Design
@@ -186,6 +207,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Harold Hevia |
 | producer | Harold Hevia |
 
 ## Stage Crew
@@ -200,6 +222,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Locke |
 | playwright | Edward Locke |
 
 ## Box Office
@@ -220,7 +243,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -14,7 +14,7 @@ dates:
   closing: "2013-04-13"
 counts:
   previews: null
-  performances: 0
+  performances: 28
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -149,7 +149,160 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "JD Drew"
+      performer: "Keith Carradine"
+      person_id: "62967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kelli Mangrum"
+      performer: "Allison Case"
+      person_id: "3861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benny Perkins"
+      performer: "Hunter Foster"
+      person_id: "47803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greg Wilhote"
+      performer: "Jay Armstrong Johnson"
+      person_id: "53235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris Alvaro"
+      performer: "David Larsen"
+      person_id: "21961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ronald McCowan"
+      performer: "Jacob Ming Trent"
+      person_id: "50890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heather Stovall"
+      performer: "Kathleen Elizabeth Monteleone"
+      person_id: "62473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia Drew"
+      performer: "Mary Gordon Murray"
+      person_id: "75813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Ferris"
+      performer: "Jim Newman"
+      person_id: "55527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cindy Barnes"
+      performer: "Connie Ray"
+      person_id: "19467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jesus Pena"
+      performer: "Jon Rua"
+      person_id: "59062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norma Valverde"
+      performer: "Keala Settle"
+      person_id: "62928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janis Curtis"
+      performer: "Dale Soules"
+      person_id: "20543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Nugent"
+      performer: "Scott Wakefield"
+      person_id: "99077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Curtis/Dr. Stokes"
+      performer: "William Youmans"
+      person_id: "111739"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Benny Perkins; Jesus Pena; Chris Alvaro; Greg Wilhote; Mike Ferris; Ronald McCowan"
+      performer: "Kristoffer Cusick"
+      person_id: "64186"
+      covers: null
+      start: null
+      end: null
+    - character: "Norma Valverde; Janis Curtis; Virginia Drew"
+      performer: "Rayanne Gonzales"
+      person_id: "pbp-rayannegonzales"
+      covers: null
+      start: null
+      end: null
+    - character: "Ronald McCowan; Frank Nugent"
+      performer: "David Jennings"
+      person_id: "21888"
+      covers: null
+      start: null
+      end: null
+    - character: "Kelli Mangrum; Heather Stovall"
+      performer: "Janet Krupin"
+      person_id: "52888"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris Alvaro; Greg Wilhote; Jesus Pena"
+      performer: "Corey Mach"
+      person_id: "19751"
+      covers: null
+      start: null
+      end: null
+    - character: "Cindy Barnes; Janis Curtis; Virginia Drew; Norma Valverde"
+      performer: "Happy McPartlin"
+      person_id: "pbp-happymcpartlin"
+      covers: null
+      start: null
+      end: null
+    - character: "Kelli Mangrum; Heather Stovall; Cindy Barnes"
+      performer: "Chelsea Packard"
+      person_id: "pbp-chelseapackard"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Curtis/Dr. Stokes; Frank Nugent; Mike Ferris; Benny Perkins; JD Drew"
+      performer: "Bart Shatto"
+      person_id: "8622"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -165,6 +318,26 @@ people:
       role: "orchestrator"
       name: "Trey Anastasio"
       person_id: "106152"
+    - department: "music"
+      role: "Conductor"
+      name: "Carmel Dean"
+      person_id: "14595"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matt Gallagher"
+      person_id: "76580"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Trey Anastasio"
+      person_id: "106152"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Hart"
+      person_id: "pbp-donhart"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Carmel Dean"
+      person_id: "14595"
     - department: "direction"
       role: "director"
       name: "Neil Pepe"
@@ -173,6 +346,22 @@ people:
       role: "choreographer"
       name: "Sergio Trujillo"
       person_id: "99320"
+    - department: "direction"
+      role: "Director"
+      name: "Neil Pepe"
+      person_id: "84160"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Sergio Trujillo"
+      person_id: "99320"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Lorin Latarro"
+      person_id: "68668"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Akeem Baisden Folkes"
+      person_id: "pbp-akeembaisdenfolkes"
     - department: "design"
       role: "scenic designer"
       name: "Christine Jones"
@@ -193,6 +382,58 @@ people:
       role: "costume designer"
       name: "Susan Hilferty"
       person_id: "102108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Make-Up Designer"
+      name: "Jimmy Cortes"
+      person_id: "pbp-jimmycortes"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Marina Reti"
+      person_id: "pbp-marinareti"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Brandon Baker"
+      person_id: "12644"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jana Hoglund"
+      person_id: "52443"
+    - department: "design"
+      role: "Assistant to the Sound Designer"
+      name: "Stephanie Celustka"
+      person_id: "101123"
   producers:
     - role: "producer"
       name: "Beth Williams"
@@ -203,11 +444,109 @@ people:
     - role: "executive producer"
       name: "Jennifer Costello"
       person_id: "54511"
-  crew: []
+    - role: "Creator/Producer of Original Documentary"
+      name: "S.R. Bindler"
+      person_id: "pbp-srbindler"
+    - role: "Producer of Original Documentary"
+      name: "Kevin Morris"
+      person_id: "pbp-kevinmorris"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Beth Williams"
+      person_id: "10352"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Latitude Link"
+      person_id: "pbp-latitudelink"
+    - role: "Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Producer"
+      name: "Sharon Karmazin"
+      person_id: "99530"
+    - role: "Producer"
+      name: "Howard &amp; Janet Kagan"
+      person_id: "pbp-howardampjanetkagan"
+    - role: "Producer"
+      name: "John &amp; Claire Caudwell"
+      person_id: "pbp-johnampclairecaudwell"
+    - role: "Producer"
+      name: "Rough Edged Souls"
+      person_id: "pbp-roughedgedsouls"
+    - role: "Producer"
+      name: "Joyce Schweickert"
+      person_id: "60556"
+    - role: "Producer"
+      name: "Paula Marie Black"
+      person_id: "pbp-paulamarieblack"
+    - role: "Producer"
+      name: "Bruce D. Long"
+      person_id: "pbp-brucedlong"
+    - role: "Producer"
+      name: "Off the Aisle Productions"
+      person_id: "pbp-offtheaisleproductions"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Associate Producer"
+      name: "David Carpenter"
+      person_id: "21602"
+    - role: "Executive Producer"
+      name: "Jennifer Costello"
+      person_id: "54511"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Linda Marvel"
+      person_id: "67791"
+    - role: "Stage Manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+    - role: "Assistant Stage Manager"
+      name: "Melissa M Spengler"
+      person_id: "78105"
   orchestra:
     - instrument: "associate conductor/keyboard 2/organ"
       performer: "Matt Gallagher"
       person_id: "76580"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Carmel Dean"
+      person_id: "14595"
+      chair: null
+    - instrument: "Keyboard 2/Organ"
+      performer: "Matt Gallagher"
+      person_id: "76580"
+      chair: null
+    - instrument: "Bass"
+      performer: "Skip Ward"
+      person_id: "pbp-skipward"
+      chair: null
+    - instrument: "Cello"
+      performer: "Jennifer Baxmeyer"
+      person_id: "pbp-jenniferbaxmeyer"
+      chair: null
+    - instrument: "Drums"
+      performer: "Shannon Ford"
+      person_id: "99491"
+      chair: null
+    - instrument: "Guitar/Mandolin"
+      performer: "Jon Herington"
+      person_id: "pbp-jonherington"
+      chair: null
+    - instrument: "Guitar/Pedal Steel/Dobro"
+      performer: "Skip Krevens"
+      person_id: "100383"
+      chair: null
+    - instrument: "Violin/Mandolin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
       chair: null
   replacements: []
 box_office:
@@ -323,11 +662,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -365,8 +702,9 @@ Hands on a Hardbody is a musical based on S.R. Bindler's 1997 documentary film H
 | --- | --- |
 | Opened | 2013-03-21 |
 | Previewed from | 2013-02-23 |
+| Previews | unknown |
 | Closed | 2013-04-13 |
-| Performances | unknown |
+| Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Brooks Atkinson Theatre, New York |
@@ -380,8 +718,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Benny Perkins | Hunter Foster |
+| Chris Alvaro | David Larsen |
+| Cindy Barnes | Connie Ray |
+| Don Curtis/Dr. Stokes | William Youmans |
+| Frank Nugent | Scott Wakefield |
 | Greg | Kristoffer Cusick |
+| Greg Wilhote | Jay Armstrong Johnson |
+| Heather Stovall | Kathleen Elizabeth Monteleone |
+| Janis Curtis | Dale Soules |
+| JD Drew | Keith Carradine |
+| Jesus Pena | Jon Rua |
+| Kelli Mangrum | Allison Case |
 | Male Standby | Bart Shatto |
+| Mike Ferris | Jim Newman |
+| Norma Valverde | Keala Settle |
 | Performer | William Youmans |
 | Performer | Connie Ray |
 | Performer | Dale Soules |
@@ -397,17 +748,36 @@ No pre-Broadway engagement recorded.
 | Performer | Keith Carradine |
 | Performer | Mary Gordon Murray |
 | Performer | Scott Wakefield |
+| Ronald McCowan | Jacob Ming Trent |
+| Virginia Drew | Mary Gordon Murray |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Benny Perkins; Jesus Pena; Chris Alvaro; Greg Wilhote; Mike Ferris; Ronald McCowan | Kristoffer Cusick | Understudy/Swing |
+| Chris Alvaro; Greg Wilhote; Jesus Pena | Corey Mach | Understudy/Swing |
+| Cindy Barnes; Janis Curtis; Virginia Drew; Norma Valverde | Happy McPartlin | Understudy/Swing |
+| Don Curtis/Dr. Stokes; Frank Nugent; Mike Ferris; Benny Perkins; JD Drew | Bart Shatto | Understudy/Swing |
+| Kelli Mangrum; Heather Stovall | Janet Krupin | Understudy/Swing |
+| Kelli Mangrum; Heather Stovall; Cindy Barnes | Chelsea Packard | Understudy/Swing |
+| Norma Valverde; Janis Curtis; Virginia Drew | Rayanne Gonzales | Understudy/Swing |
+| Ronald McCowan; Frank Nugent | David Jennings | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Matt Gallagher |
+| Conductor | Carmel Dean |
+| Orchestrations | Don Hart, Trey Anastasio |
+| Vocal Arrangements | Carmel Dean |
 | composer | Amanda Green |
 | orchestrator | Trey Anastasio |
 | vocal arranger | Carmel Dean |
@@ -416,6 +786,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Akeem Baisden Folkes |
+| Associate Choreographer | Lorin Latarro |
+| Director | Neil Pepe |
+| Musical Staging | Sergio Trujillo |
 | choreographer | Sergio Trujillo |
 | director | Neil Pepe |
 
@@ -423,6 +797,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Marina Reti |
+| Assistant Lighting Designer | Brandon Baker |
+| Assistant Sound Designer | Jana Hoglund |
+| Assistant to the Sound Designer | Stephanie Celustka |
+| Associate Costume Designer | Tricia Barsamian |
+| Associate Lighting Designer | Paul Toben |
+| Associate Scenic Designer | Brett J Banakis |
+| Associate Sound Designer | Walter Trarbach |
+| Costume Design | Susan Hilferty |
+| Lighting Design | Kevin Adams |
+| Make-Up Designer | Jimmy Cortes |
+| Scenic Design | Christine Jones |
+| Sound Design | Steve Canyon Kennedy |
 | assistant sound designer | Stephanie Celustka |
 | costume designer | Susan Hilferty |
 | lighting designer | Kevin Adams |
@@ -433,6 +820,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Daniel Hoyos |
+| Associate Producer | David Carpenter |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Company Manager | Cathy Kwon |
+| Creator/Producer of Original Documentary | S.R. Bindler |
+| Executive Producer | Jennifer Costello |
+| General Press Representative | The Hartman Group |
+| Marketing | Type A Marketing |
+| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
+| Producer | Barbara Freitag, Barbara Whitman, Beth Williams, Broadway+Across+America, Bruce D. Long, Chase Mishkin, Dede Harris, Howard &amp; Janet Kagan, John &amp; Claire Caudwell, Joyce Schweickert, Latitude Link, Off the Aisle Productions, Paula Marie Black, Rough Edged Souls, Sharon Karmazin |
+| Producer of Original Documentary | Kevin Morris |
 | associate producer | David Carpenter |
 | executive producer | Jennifer Costello |
 | general manager | Allan Williams |
@@ -440,18 +839,45 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Melissa M Spengler |
+| Production Stage Manager | Linda Marvel |
+| Stage Manager | Matthew Aaron Stern |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Skip Ward |
+| Cello | Jennifer Baxmeyer |
+| Drums | Shannon Ford |
+| Guitar/Mandolin | Jon Herington |
+| Guitar/Pedal Steel/Dobro | Skip Krevens |
+| Keyboard 1 | Carmel Dean |
+| Keyboard 2/Organ | Matt Gallagher |
+| Violin/Mandolin | Paul Woodiel |
 | associate conductor/keyboard 2/organ | Matt Gallagher |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Doug Wright |
+| Dance Captain | Janet Krupin |
+| Dialect Coach | Deborah Hecht |
+| Digital Outreach/Website/Video | Serino Coyne |
+| Fight Consultant | J David Brimmer |
+| General Management | Allan Williams, Foresight Theatrical |
+| Lyrics | Amanda Green |
+| Music | Amanda Green, Trey Anastasio |
+| Music Coordinator | Michael Keller |
+| Music Copyist | Stephen Lamb |
+| Musical Direction | Carmel Dean |
+| Originally Produced by | LaJolla Playhouse |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Chad Batka |
+| Synthesizer Programmer | Randy Cohen |
 | bookwriter | Doug Wright |
 
 ## Box Office
@@ -493,12 +919,9 @@ Ten contestants vie for a "hardbody" truck in Longview, Texas. The last contesta
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

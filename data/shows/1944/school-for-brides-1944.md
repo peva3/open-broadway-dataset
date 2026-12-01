@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "charlie"
+      performer: "Jack Sheehan"
+      person_id: "50651"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,12 +157,27 @@ people:
       role: "director"
       name: "Howard Morton"
       person_id: "47491"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Morton"
+      person_id: "47491"
     - department: "design"
       role: "scenic designer"
       name: "Ernest Glover"
       person_id: "31497"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ernest Glover"
+      person_id: "31497"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jack of Hollywood"
+      person_id: "pbp-jackofhollywood"
   producers:
     - role: "producer"
+      name: "Howard Lang"
+      person_id: "47461"
+    - role: "Producer"
       name: "Howard Lang"
       person_id: "47461"
   crew: []
@@ -223,6 +245,7 @@ sources:
 | --- | --- |
 | Opened | 1944-08-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-06-23 |
 | Performances | 375 |
 | Intermissions | 0 |
@@ -239,6 +262,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice | Mary Best |
+| charlie | Jack Sheehan |
 | Charlie | John Sheehan |
 | Dean Baxter | Bernadine Hayes |
 | Diane | Frances Charles |
@@ -261,6 +285,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -269,18 +297,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Morton |
 | director | Howard Morton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jack of Hollywood |
+| Scenic Design | Ernest Glover |
 | scenic designer | Ernest Glover |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Howard Lang |
 | producer | Howard Lang |
 
 ## Stage Crew
@@ -295,6 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Gill Jr., George Carleton Brown |
 | playwright | Frank Gill Jr. |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-12-26"
   opening: "1968-01-11"
   closing: "1968-02-03"
 counts:
-  previews: null
+  previews: 11
   performances: 29
   intermissions: 0
 runtime_minutes: null
@@ -44,12 +44,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dog"
+      performer: "L. P."
+      person_id: "pbp-lp"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Mark Gordon"
+      person_id: "74640"
+    - department: "direction"
+      role: "Director"
       name: "Mark Gordon"
       person_id: "74640"
     - department: "design"
@@ -64,6 +75,18 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "associate producer"
       name: "Inc. Peregrine Prods"
@@ -71,6 +94,15 @@ people:
     - role: "producer"
       name: "Peter Moreau"
       person_id: "89343"
+    - role: "Producer"
+      name: "Peter Moreau"
+      person_id: "89343"
+    - role: "Associate Producer"
+      name: "S. Walter Epstein"
+      person_id: "pbp-swalterepstein"
+    - role: "Associate Producer"
+      name: "Peregrine Prods, Inc."
+      person_id: "pbp-peregrineprodsinc"
   crew:
     - role: "stage manager"
       name: "Gill Dennis"
@@ -78,6 +110,12 @@ people:
     - role: "production stage manager"
       name: "Stephen Gardner"
       person_id: "101271"
+    - role: "Production Stage Manager"
+      name: "Stephen Gardner"
+      person_id: "101271"
+    - role: "Stage Manager"
+      name: "Gill Dennis"
+      person_id: "40548"
   orchestra: []
   replacements: []
 box_office:
@@ -112,7 +150,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -148,7 +185,8 @@ The original Broadway production starred Marian Seldes and Gene Troobnick.
 | Field | Value |
 | --- | --- |
 | Opened | 1968-01-11 |
-| Previewed from | — |
+| Previewed from | 1967-12-26 |
+| Previews | 11 |
 | Closed | 1968-02-03 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -164,6 +202,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dog | L. P. |
 | Man | Gene Trobnic |
 | Woman | Marian Seldes |
 
@@ -173,6 +212,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -181,12 +224,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mark Gordon |
 | director | Mark Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Ed Wittstein |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jules Fisher |
 | scenic designer | Ed Wittstein |
@@ -195,6 +242,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Peregrine Prods, Inc., S. Walter Epstein |
+| Producer | Peter Moreau |
 | associate producer | Inc. Peregrine Prods |
 | producer | Peter Moreau |
 
@@ -202,6 +251,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Stephen Gardner |
+| Stage Manager | Gill Dennis |
 | production stage manager | Stephen Gardner |
 | stage manager | Gill Dennis |
 
@@ -213,6 +264,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lawrence Holofcener |
 | playwright | Lawrence Holofcener |
 
 ## Box Office
@@ -233,7 +285,6 @@ A sculptor is invited to a room by an actress.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

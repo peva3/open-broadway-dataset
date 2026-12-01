@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-20"
-  closing: null
+  closing: "1930-03-31"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "Liberty Theatre"
       city: "New York"
       start: "1930-03-20"
-      end: null
+      end: "1930-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hartley Rossiter"
+      performer: "Alan Davis"
+      person_id: "pbp-alandavis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,8 +101,15 @@ people:
       role: "director"
       name: "Ralph Murray"
       person_id: "91137"
+    - department: "direction"
+      role: "Director"
+      name: "Ralph Murray"
+      person_id: "91137"
   producers:
     - role: "producer"
+      name: "Murray Phillips"
+      person_id: "83055"
+    - role: "Producer"
       name: "Murray Phillips"
       person_id: "83055"
   crew: []
@@ -134,7 +148,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -164,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1930-03-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-31 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Liberty Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -182,6 +196,7 @@ No pre-Broadway engagement recorded.
 | Alfred Towder | Herbert Yost |
 | Dr. Pemberton | Edward Fielding |
 | Farquhar Yoots | Gerald Oliver Smith |
+| Hartley Rossiter | Alan Davis |
 | Janet Macaulay | Patricia Barclay |
 | Miss Mathilde Macaulay | Marion Abbott |
 | Mrs. Cecelia Bordon | Spring Byington |
@@ -194,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ralph Murray |
 | director | Ralph Murray |
 
 ## Design
@@ -212,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Murray Phillips |
 | producer | Murray Phillips |
 
 ## Stage Crew
@@ -224,7 +245,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Benjamin M. Kaye |
 
 ## Box Office
 
@@ -244,7 +267,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

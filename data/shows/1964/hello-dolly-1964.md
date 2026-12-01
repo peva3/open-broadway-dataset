@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-01-15"
   opening: "1964-01-16"
   closing: "1970-12-27"
 counts:
@@ -19,15 +19,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "St. James Theatre"
+      city: "New York"
+      start: "1964-01-16"
+      end: "1970-12-27"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Fisher Theatre"
-        city: "Detroit"
-        start: "1964-01-16"
-        end: "1970-12-27"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -353,7 +353,369 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Phyllis Diller"
+      person_id: "pbp-phyllisdiller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ginger Rogers"
+      person_id: "40622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betty Grable"
+      person_id: "10615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martha Raye"
+      person_id: "75154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bibi Osterwald"
+      person_id: "11000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pearl Bailey"
+      person_id: "88349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thelma Carpenter"
+      person_id: "104015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ethel Merman"
+      person_id: "32134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Deacon"
+      person_id: "pbp-richarddeacon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Goode"
+      person_id: "50278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Max Showalter"
+      person_id: "77410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cab Calloway"
+      person_id: "13955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Mullikin"
+      person_id: "11219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Crowder"
+      person_id: "pbp-jackcrowder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Russell Nype"
+      person_id: "96984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Will Mackenzie"
+      person_id: "110003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "June Helmers"
+      person_id: "61438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emily Yancy"
+      person_id: "30811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ernestine Jackson"
+      person_id: "31617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sherri Peaches Brewer"
+      person_id: "pbp-sherripeachesbrewer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris Calloway"
+      person_id: "17682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Georgia Engel"
+      person_id: "39712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leland Palmer"
+      person_id: "65892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Winston DeWitt Hemsley"
+      person_id: "112041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Lockin"
+      person_id: "21188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harvey Evans"
+      person_id: "44563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Mineo"
+      person_id: "58173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Blackwell"
+      person_id: "38387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Walter P Brown"
+      person_id: "109239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thomas Anderson"
+      person_id: "104339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roger Lawson"
+      person_id: "95409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Howard Porter"
+      person_id: "47511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ronald Young"
+      person_id: "95829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrea Bell"
+      person_id: "pbp-andreabell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edloe"
+      person_id: "pbp-edloe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marion Ramsey"
+      person_id: "74179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Clerk; Ensemble"
+      performer: "Ken Ayers"
+      person_id: "63134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alvin Beam"
+      person_id: "4085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Rose"
+      performer: "Amelia Haas"
+      person_id: "4257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Horse"
+      performer: "Jan LaPrade"
+      person_id: "52405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Maher"
+      person_id: "51856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Horse"
+      performer: "Bonnie Mathis"
+      person_id: "12433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Quinn"
+      person_id: "pbp-michaelquinn"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Dolly Gallagher Levi"
+      performer: "Joanne Worley"
+      person_id: "56146"
+      covers: null
+      start: null
+      end: null
+    - character: "Horace Vandergelder"
+      performer: "Gordon Connell"
+      person_id: "41258"
+      covers: null
+      start: null
+      end: null
+    - character: "Ambrose Kemper; Cornelius Hackl"
+      performer: "Charles Karel"
+      person_id: "16551"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene Molloy"
+      performer: "Mary Ann Snow"
+      person_id: "75553"
+      covers: null
+      start: null
+      end: null
+    - character: "Minnie Fay"
+      performer: "Barbara Sharma"
+      person_id: "8385"
+      covers: null
+      start: null
+      end: null
+    - character: "Barnaby Tucker"
+      performer: "John Mineo"
+      person_id: "58173"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge"
+      performer: "Michael Quinn"
+      person_id: "pbp-michaelquinn"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernestina"
+      performer: "Amelia Haas"
+      person_id: "4257"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Rose"
+      performer: "Jamie Thomas"
+      person_id: "52364"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -373,12 +735,48 @@ people:
       role: "vocal music arranger"
       name: "Shepard Coleman"
       person_id: "99747"
+    - department: "music"
+      role: "Musical Director"
+      name: "Shepard Coleman"
+      person_id: "99747"
+    - department: "music"
+      role: "Musical Director"
+      name: "Saul Schechtman"
+      person_id: "98875"
+    - department: "music"
+      role: "Musical Director"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Dance and Incidental Music Arrangements"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Shepard Coleman"
+      person_id: "99747"
     - department: "direction"
       role: "director/choreographer"
       name: "Gower Champion"
       person_id: "41384"
     - department: "direction"
       role: "assistant to the director"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - department: "direction"
+      role: "Director"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Assistant to the Director"
       name: "Lucia Victor"
       person_id: "69772"
     - department: "design"
@@ -397,10 +795,36 @@ people:
       role: "sound designer"
       name: "Robert Maybaum"
       person_id: "94508"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Maybaum"
+      person_id: "94508"
+    - department: "design"
+      role: "Sound Design"
+      name: "Charles Bellin"
+      person_id: "15966"
   producers:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Champion Five Inc"
+      person_id: "15790"
   crew:
     - role: "assistant stage manager"
       name: "E B Smith"
@@ -414,8 +838,616 @@ people:
     - role: "stage manager"
       name: "Pat Tolson"
       person_id: "86875"
+    - role: "General Stage Manager"
+      name: "Frank Dudley"
+      person_id: "35402"
+    - role: "Stage Manager"
+      name: "Pat Tolson"
+      person_id: "86875"
+    - role: "Assistant Stage Manager"
+      name: "David Hartman"
+      person_id: "21823"
+    - role: "Production Stage Manager"
+      name: "Jack Timmers"
+      person_id: "50707"
+    - role: "Stage Manager"
+      name: "Bob D Bernard"
+      person_id: "11969"
+    - role: "Stage Manager"
+      name: "Tony Manzi"
+      person_id: "105924"
+    - role: "Assistant Stage Manager"
+      name: "E B Smith"
+      person_id: "26040"
+    - role: "Assistant Stage Manager"
+      name: "Walter P Brown"
+      person_id: "109239"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Gene GeBauer"
+      person_id: "37947"
+      character: "Ambrose Kemper; Cornelius Hackl"
+    - role: "Replacement Performer"
+      name: "Richard Hermany"
+      person_id: "92814"
+      character: "Cornelius Hackl"
+    - role: "Replacement Performer"
+      name: "Dick Crowley"
+      person_id: "23453"
+      character: "Court Clerk"
+    - role: "Replacement Performer"
+      name: "James Kennon Wilson"
+      person_id: "51747"
+      character: "Court Clerk; Ensemble"
+    - role: "Replacement Performer"
+      name: "Keith Kaldenberg"
+      person_id: "62989"
+      character: "Court Clerk; Ensemble; Judge"
+    - role: "Replacement Performer"
+      name: "Ted Bloecher"
+      person_id: "103177"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Toney Brealond"
+      person_id: "105783"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Vanessa Shaw"
+      person_id: "106715"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Wayne Boyd"
+      person_id: "109588"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Wyetta Turner"
+      person_id: "112147"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Zelda Pulliam"
+      person_id: "112543"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bob Remick"
+      person_id: "12126"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bryant Baker"
+      person_id: "13321"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Charles Neal"
+      person_id: "16779"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Clifford Allen"
+      person_id: "19055"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Cynthia Ashby"
+      person_id: "20174"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Davis Kirby"
+      person_id: "22466"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "DeMarest Grey"
+      person_id: "22532"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Alexander Orfaly"
+      person_id: "2683"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Eileen Casey"
+      person_id: "28730"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Elise Warner"
+      person_id: "29447"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Fred Benjamin"
+      person_id: "36309"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gail Nelson"
+      person_id: "37530"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gene Cooper"
+      person_id: "37918"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gerard Brentte"
+      person_id: "40026"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gwen Hillier"
+      person_id: "42405"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Hamp Dickens"
+      person_id: "43026"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jack Craig"
+      person_id: "50163"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jacqueline Payne"
+      person_id: "50979"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jane Quinn"
+      person_id: "52721"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Janice Painchaud"
+      person_id: "52998"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jim Hovis"
+      person_id: "55492"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Joe McGrath"
+      person_id: "56420"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Joe Williams"
+      person_id: "56546"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Joetta Cherry"
+      person_id: "56639"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "John Young"
+      person_id: "58878"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Joni Palmer"
+      person_id: "59233"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jozella Reed"
+      person_id: "60573"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Julius C Fields"
+      person_id: "61332"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Katherine Hull"
+      person_id: "62291"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kay Oslin"
+      person_id: "62870"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kenneth Scott"
+      person_id: "63448"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lavinia Hamilton"
+      person_id: "65228"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lee Hooper"
+      person_id: "65631"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lee Lund"
+      person_id: "65658"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lee Wilson"
+      person_id: "65769"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lolli Hinton"
+      person_id: "68450"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Luke Stover"
+      person_id: "70173"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mark East"
+      person_id: "74620"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Norman DeJoie"
+      person_id: "85391"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Paul Berné"
+      person_id: "87458"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Peter Colly"
+      person_id: "89074"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Peter Oliver Norman"
+      person_id: "89365"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Pi Douglass"
+      person_id: "90131"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Quitman Fludd III"
+      person_id: "90610"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ray Gilbert"
+      person_id: "91516"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ben Gillespie"
+      person_id: "9190"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Reggie Jackson"
+      person_id: "91971"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Richard Dodd"
+      person_id: "92666"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Robert L Hultman"
+      person_id: "94367"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ron Crofoot"
+      person_id: "95610"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Scott Hunter"
+      person_id: "98993"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sean Nolan"
+      person_id: "99161"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Anne Nathan"
+      person_id: "pbp-annenathan"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Anthony Falco"
+      person_id: "pbp-anthonyfalco"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bettiane Shumska"
+      person_id: "pbp-bettianeshumska"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Beverly Baker"
+      person_id: "pbp-beverlybaker"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bob Johnson"
+      person_id: "pbp-bobjohnson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bowlin Davis"
+      person_id: "pbp-bowlindavis"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Caryl Hinchee"
+      person_id: "pbp-carylhinchee"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Catherine Eason"
+      person_id: "pbp-catherineeason"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "David Kirby"
+      person_id: "pbp-davidkirby"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Delores Vanison"
+      person_id: "pbp-deloresvanison"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dolores Easty"
+      person_id: "pbp-doloreseasty"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Don Fontaine"
+      person_id: "pbp-donfontaine"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ed Belson"
+      person_id: "pbp-edbelson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ed Goldsmid"
+      person_id: "pbp-edgoldsmid"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Erica Lynne Kerry"
+      person_id: "pbp-ericalynnekerry"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Freda Turner"
+      person_id: "pbp-fredaturner"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Freda Vanterpool"
+      person_id: "pbp-fredavanterpool"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gerry Kirby"
+      person_id: "pbp-gerrykirby"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Irma Kingsley"
+      person_id: "pbp-irmakingsley"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jerry Gotham"
+      person_id: "pbp-jerrygotham"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Linda Bonem"
+      person_id: "pbp-lindabonem"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Maggie Benson"
+      person_id: "pbp-maggiebenson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Marie Draper"
+      person_id: "pbp-mariedraper"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Melvin Taylor"
+      person_id: "pbp-melvintaylor"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Michael Podwal"
+      person_id: "pbp-michaelpodwal"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Pat Jemmott"
+      person_id: "pbp-patjemmott"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Pat Stevens"
+      person_id: "pbp-patstevens"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Patti Harris"
+      person_id: "pbp-pattiharris"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sarah White"
+      person_id: "pbp-sarahwhite"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sergeant Faulkner"
+      person_id: "pbp-sergeantfaulkner"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Stephen deGhelder"
+      person_id: "pbp-stephendeghelder"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sylvia James"
+      person_id: "pbp-sylviajames"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Voigt Kempson"
+      person_id: "pbp-voigtkempson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Waltye Johnson"
+      person_id: "pbp-waltyejohnson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Wilbert Davis"
+      person_id: "pbp-wilbertdavis"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "David Evans"
+      person_id: "21713"
+      character: "Ensemble; Ambrose Kemper"
+    - role: "Replacement Performer"
+      name: "Don Coleman"
+      person_id: "pbp-doncoleman"
+      character: "Ensemble; Ambrose Kemper"
+    - role: "Replacement Performer"
+      name: "Joe Helms"
+      person_id: "56342"
+      character: "Ensemble; Barnaby Tucker"
+    - role: "Replacement Performer"
+      name: "Ronald Dennis"
+      person_id: "95744"
+      character: "Ensemble; Barnaby Tucker"
+    - role: "Replacement Performer"
+      name: "J. David Kirby"
+      person_id: "pbp-jdavidkirby"
+      character: "Ensemble; Barnaby Tucker"
+    - role: "Replacement Performer"
+      name: "Larry Ferrell"
+      person_id: "pbp-larryferrell"
+      character: "Ensemble; Barnaby Tucker"
+    - role: "Replacement Performer"
+      name: "Olon Godare"
+      person_id: "pbp-olongodare"
+      character: "Ensemble; Barnaby Tucker"
+    - role: "Replacement Performer"
+      name: "Clifton Davis"
+      person_id: "19128"
+      character: "Ensemble; Cornelius Hackl"
+    - role: "Replacement Performer"
+      name: "Eugene Edwards"
+      person_id: "32344"
+      character: "Ensemble; Cornelius Hackl"
+    - role: "Replacement Performer"
+      name: "Edloe"
+      person_id: "pbp-edloe"
+      character: "Ensemble; Ermengarde"
+    - role: "Replacement Performer"
+      name: "Merle Derby"
+      person_id: "pbp-merlederby"
+      character: "Ensemble; Ermengarde"
+    - role: "Replacement Performer"
+      name: "Laverne Ligon"
+      person_id: "pbp-laverneligon"
+      character: "Ensemble; Ernestina"
+    - role: "Replacement Performer"
+      name: "Walter P Brown"
+      person_id: "109239"
+      character: "Ensemble; Horace Vandergelder"
+    - role: "Replacement Performer"
+      name: "George Blackwell"
+      person_id: "38387"
+      character: "Ensemble; Horace Vandergelder"
+    - role: "Replacement Performer"
+      name: "Elisa De Marko"
+      person_id: "29380"
+      character: "Ensemble; Horse"
+    - role: "Replacement Performer"
+      name: "Ellen Elias"
+      person_id: "29920"
+      character: "Ensemble; Horse"
+    - role: "Replacement Performer"
+      name: "Barbara Harper"
+      person_id: "pbp-barbaraharper"
+      character: "Ensemble; Horse"
+    - role: "Replacement Performer"
+      name: "Dianne Conway"
+      person_id: "pbp-dianneconway"
+      character: "Ensemble; Horse"
+    - role: "Replacement Performer"
+      name: "Patti Pappathatos"
+      person_id: "87360"
+      character: "Ensemble; Horse; Ermengarde"
+    - role: "Replacement Performer"
+      name: "Leu Camacho"
+      person_id: "pbp-leucamacho"
+      character: "Ensemble; Horse; Minnie Fay"
+    - role: "Replacement Performer"
+      name: "Ernestine Jackson"
+      person_id: "31617"
+      character: "Ensemble; Irene Molloy"
+    - role: "Replacement Performer"
+      name: "Saundra Sharp"
+      person_id: "pbp-saundrasharp"
+      character: "Ensemble; Irene Molloy"
+    - role: "Replacement Performer"
+      name: "Don Jay"
+      person_id: "23996"
+      character: "Ensemble; Judge"
+    - role: "Replacement Performer"
+      name: "E B Smith"
+      person_id: "26040"
+      character: "Ensemble; Judge; Rudolph"
+    - role: "Replacement Performer"
+      name: "Ed Mastin"
+      person_id: "pbp-edmastin"
+      character: "Ensemble; Judge; Rudolph"
+    - role: "Replacement Performer"
+      name: "Ellie Rogers"
+      person_id: "pbp-ellierogers"
+      character: "Ensemble; Mrs. Rose"
+    - role: "Replacement Performer"
+      name: "Joyce Dahl"
+      person_id: "pbp-joycedahl"
+      character: "Ensemble; Mrs. Rose; Irene Molloy"
+    - role: "Replacement Performer"
+      name: "Marki Bey"
+      person_id: "74860"
+      character: "Ensemble; Mrs. Rose; Minnie Fay"
+    - role: "Replacement Performer"
+      name: "Guy Allen"
+      person_id: "42304"
+      character: "Ensemble; Rudolph"
+    - role: "Replacement Performer"
+      name: "Debra Lyman"
+      person_id: "22736"
+      character: "Ermengarde"
+    - role: "Replacement Performer"
+      name: "Alyce Webb"
+      person_id: "4137"
+      character: "Ernestina"
+    - role: "Replacement Performer"
+      name: "Mabel King"
+      person_id: "71030"
+      character: "Ernestina"
+    - role: "Replacement Performer"
+      name: "Marcia Lewis"
+      person_id: "72167"
+      character: "Ernestina"
+    - role: "Replacement Performer"
+      name: "Patricia Sauers"
+      person_id: "pbp-patriciasauers"
+      character: "Ernestina"
+    - role: "Replacement Performer"
+      name: "Thomas Anderson"
+      person_id: "104339"
+      character: "Horace Vandergelder"
+    - role: "Replacement Performer"
+      name: "Candy Brown"
+      person_id: "14141"
+      character: "Horse"
+    - role: "Replacement Performer"
+      name: "Celestine Winters"
+      person_id: "pbp-celestinewinters"
+      character: "Horse"
+    - role: "Replacement Performer"
+      name: "Bonnie Schon"
+      person_id: "12446"
+      character: "Minnie Fay"
+    - role: "Replacement Performer"
+      name: "Thelma Carpenter"
+      person_id: "104015"
+      character: "Mrs. Dolly Gallagher Levi"
+    - role: "Replacement Performer"
+      name: "Bibi Osterwald"
+      person_id: "11000"
+      character: "Mrs. Dolly Gallagher Levi"
+    - role: "Replacement Performer"
+      name: "Novella Nelson"
+      person_id: "85563"
+      character: "Mrs. Dolly Gallagher Levi"
+    - role: "Replacement Performer"
+      name: "Yolanda Poropat"
+      person_id: "112292"
+      character: "Mrs. Rose; Ernestina"
+    - role: "Replacement Performer"
+      name: "Marie Bryant"
+      person_id: "73366"
+      character: "Mrs. Rose; Mrs. Dolly Gallagher Levi"
+    - role: "Replacement Performer"
+      name: "Dan Merriman"
+      person_id: "20704"
+      character: "Rudolph"
+    - role: "Replacement Performer"
+      name: "Morgan Freeman"
+      person_id: "81792"
+      character: "Rudolph"
+    - role: "Replacement Performer"
+      name: "Don Forrest"
+      person_id: "pbp-donforrest"
+      character: "Rudolph"
+    - role: "Replacement Performer"
+      name: "James Beard"
+      person_id: "pbp-jamesbeard"
+      character: "Rudolph"
+    - role: "Replacement Performer"
+      name: "Nate Barnett"
+      person_id: "83883"
+      character: "Rudolph; Cornelius Hackl"
 box_office:
   source: null
   first_week: null
@@ -610,18 +1642,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -642,7 +1669,7 @@ sources:
 
 # Hello, Dolly!
 
-*Original musical · opened 16 January 1964 at the Fisher Theatre, Detroit*
+*Original musical · opened 16 January 1964 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -654,21 +1681,18 @@ Hello, Dolly! debuted at the Fisher Theater in Detroit on November 18, 1963, dir
 | Field | Value |
 | --- | --- |
 | Opened | 1964-01-16 |
-| Previewed from | — |
+| Previewed from | 1964-01-15 |
+| Previews | unknown |
 | Closed | 1970-12-27 |
 | Performances | 2,844 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Fisher Theatre | Detroit | 1964-01-16 | 1970-12-27 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -677,6 +1701,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ambrose Kemper | Igors Gavon |
 | Barnaby Tucker | Jerry Dodge |
 | Cornelius Hackl | Charles Nelson Reilly |
+| Court Clerk; Ensemble | Ken Ayers |
 | Ensemble | Will Roy |
 | Ensemble | Yolanda Poropat |
 | Ensemble | Bonnie Schon |
@@ -685,6 +1710,8 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Dick Crowley |
 | Ensemble | Else Olufsen |
 | Ensemble | Gene GeBauer |
+| Ensemble | Alvin Beam |
+| Ensemble | James Maher |
 | Ensemble | Jamie Thomas |
 | Ensemble | Jim Maher |
 | Ensemble | Joan Buttons Leonard |
@@ -707,8 +1734,12 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Randy Phillips |
 | Ensemble | Richard Hermany |
 | Ensemble | Ronnie Young |
+| Ensemble | Michael Quinn |
 | Ensemble/Other Roles | Bonnie Mathis |
 | Ensemble/Other Roles | Alvin Beam |
+| Ensemble; Horse | Bonnie Mathis |
+| Ensemble; Horse | Jan LaPrade |
+| Ensemble; Mrs. Rose | Amelia Haas |
 | Ermengarde | Alice Playten |
 | Ernestina | Mary Jo Catlett |
 | Horace Vandergelder | David Burns |
@@ -720,17 +1751,219 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Mrs. Dolly Gallagher Levi | Jo Anne Worley |
 | Mrs. Rose | Amelia Haas |
 | Rudolph | David Hartman |
+| Unnamed role | Thelma Carpenter |
+| Unnamed role | Thomas Anderson |
+| Unnamed role | Betty Grable |
+| Unnamed role | Walter P Brown |
+| Unnamed role | Bibi Osterwald |
+| Unnamed role | Will Mackenzie |
+| Unnamed role | Winston DeWitt Hemsley |
+| Unnamed role | Bill Mullikin |
+| Unnamed role | Cab Calloway |
+| Unnamed role | Chris Calloway |
+| Unnamed role | Danny Lockin |
+| Unnamed role | David Evans |
+| Unnamed role | Emily Yancy |
+| Unnamed role | Ernestine Jackson |
+| Unnamed role | Ethel Merman |
+| Unnamed role | George Blackwell |
+| Unnamed role | Georgia Engel |
+| Unnamed role | Ginger Rogers |
+| Unnamed role | Harvey Evans |
+| Unnamed role | Howard Porter |
+| Unnamed role | Jack Goode |
+| Unnamed role | John Mineo |
+| Unnamed role | June Helmers |
+| Unnamed role | Leland Palmer |
+| Unnamed role | Marion Ramsey |
+| Unnamed role | Martha Raye |
+| Unnamed role | Max Showalter |
+| Unnamed role | Pearl Bailey |
+| Unnamed role | Roger Lawson |
+| Unnamed role | Ronald Young |
+| Unnamed role | Russell Nype |
+| Unnamed role | Andrea Bell |
+| Unnamed role | Edloe |
+| Unnamed role | Jack Crowder |
+| Unnamed role | Phyllis Diller |
+| Unnamed role | Richard Deacon |
+| Unnamed role | Sherri Peaches Brewer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ambrose Kemper; Cornelius Hackl | Charles Karel | Understudy/Swing |
+| Barnaby Tucker | John Mineo | Understudy/Swing |
+| Ernestina | Amelia Haas | Understudy/Swing |
+| Horace Vandergelder | Gordon Connell | Understudy/Swing |
+| Irene Molloy | Mary Ann Snow | Understudy/Swing |
+| Judge | Michael Quinn | Understudy/Swing |
+| Minnie Fay | Barbara Sharma | Understudy/Swing |
+| Mrs. Dolly Gallagher Levi | Joanne Worley | Understudy/Swing |
+| Mrs. Rose | Jamie Thomas | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ambrose Kemper; Cornelius Hackl | Gene GeBauer | Replacement Performer |
+| Cornelius Hackl | Richard Hermany | Replacement Performer |
+| Court Clerk | Dick Crowley | Replacement Performer |
+| Court Clerk; Ensemble | James Kennon Wilson | Replacement Performer |
+| Court Clerk; Ensemble; Judge | Keith Kaldenberg | Replacement Performer |
+| Ensemble | Ted Bloecher | Replacement Performer |
+| Ensemble | Toney Brealond | Replacement Performer |
+| Ensemble | Vanessa Shaw | Replacement Performer |
+| Ensemble | Wayne Boyd | Replacement Performer |
+| Ensemble | Wyetta Turner | Replacement Performer |
+| Ensemble | Zelda Pulliam | Replacement Performer |
+| Ensemble | Bob Remick | Replacement Performer |
+| Ensemble | Bryant Baker | Replacement Performer |
+| Ensemble | Charles Neal | Replacement Performer |
+| Ensemble | Clifford Allen | Replacement Performer |
+| Ensemble | Cynthia Ashby | Replacement Performer |
+| Ensemble | Davis Kirby | Replacement Performer |
+| Ensemble | DeMarest Grey | Replacement Performer |
+| Ensemble | Alexander Orfaly | Replacement Performer |
+| Ensemble | Eileen Casey | Replacement Performer |
+| Ensemble | Elise Warner | Replacement Performer |
+| Ensemble | Fred Benjamin | Replacement Performer |
+| Ensemble | Gail Nelson | Replacement Performer |
+| Ensemble | Gene Cooper | Replacement Performer |
+| Ensemble | Gerard Brentte | Replacement Performer |
+| Ensemble | Gwen Hillier | Replacement Performer |
+| Ensemble | Hamp Dickens | Replacement Performer |
+| Ensemble | Jack Craig | Replacement Performer |
+| Ensemble | Jacqueline Payne | Replacement Performer |
+| Ensemble | Jane Quinn | Replacement Performer |
+| Ensemble | Janice Painchaud | Replacement Performer |
+| Ensemble | Jim Hovis | Replacement Performer |
+| Ensemble | Joe McGrath | Replacement Performer |
+| Ensemble | Joe Williams | Replacement Performer |
+| Ensemble | Joetta Cherry | Replacement Performer |
+| Ensemble | John Young | Replacement Performer |
+| Ensemble | Joni Palmer | Replacement Performer |
+| Ensemble | Jozella Reed | Replacement Performer |
+| Ensemble | Julius C Fields | Replacement Performer |
+| Ensemble | Katherine Hull | Replacement Performer |
+| Ensemble | Kay Oslin | Replacement Performer |
+| Ensemble | Kenneth Scott | Replacement Performer |
+| Ensemble | Lavinia Hamilton | Replacement Performer |
+| Ensemble | Lee Hooper | Replacement Performer |
+| Ensemble | Lee Lund | Replacement Performer |
+| Ensemble | Lee Wilson | Replacement Performer |
+| Ensemble | Lolli Hinton | Replacement Performer |
+| Ensemble | Luke Stover | Replacement Performer |
+| Ensemble | Mark East | Replacement Performer |
+| Ensemble | Norman DeJoie | Replacement Performer |
+| Ensemble | Paul Berné | Replacement Performer |
+| Ensemble | Peter Colly | Replacement Performer |
+| Ensemble | Peter Oliver Norman | Replacement Performer |
+| Ensemble | Pi Douglass | Replacement Performer |
+| Ensemble | Quitman Fludd III | Replacement Performer |
+| Ensemble | Ray Gilbert | Replacement Performer |
+| Ensemble | Ben Gillespie | Replacement Performer |
+| Ensemble | Reggie Jackson | Replacement Performer |
+| Ensemble | Richard Dodd | Replacement Performer |
+| Ensemble | Robert L Hultman | Replacement Performer |
+| Ensemble | Ron Crofoot | Replacement Performer |
+| Ensemble | Scott Hunter | Replacement Performer |
+| Ensemble | Sean Nolan | Replacement Performer |
+| Ensemble | Anne Nathan | Replacement Performer |
+| Ensemble | Anthony Falco | Replacement Performer |
+| Ensemble | Bettiane Shumska | Replacement Performer |
+| Ensemble | Beverly Baker | Replacement Performer |
+| Ensemble | Bob Johnson | Replacement Performer |
+| Ensemble | Bowlin Davis | Replacement Performer |
+| Ensemble | Caryl Hinchee | Replacement Performer |
+| Ensemble | Catherine Eason | Replacement Performer |
+| Ensemble | David Kirby | Replacement Performer |
+| Ensemble | Delores Vanison | Replacement Performer |
+| Ensemble | Dolores Easty | Replacement Performer |
+| Ensemble | Don Fontaine | Replacement Performer |
+| Ensemble | Ed Belson | Replacement Performer |
+| Ensemble | Ed Goldsmid | Replacement Performer |
+| Ensemble | Erica Lynne Kerry | Replacement Performer |
+| Ensemble | Freda Turner | Replacement Performer |
+| Ensemble | Freda Vanterpool | Replacement Performer |
+| Ensemble | Gerry Kirby | Replacement Performer |
+| Ensemble | Irma Kingsley | Replacement Performer |
+| Ensemble | Jerry Gotham | Replacement Performer |
+| Ensemble | Linda Bonem | Replacement Performer |
+| Ensemble | Maggie Benson | Replacement Performer |
+| Ensemble | Marie Draper | Replacement Performer |
+| Ensemble | Melvin Taylor | Replacement Performer |
+| Ensemble | Michael Podwal | Replacement Performer |
+| Ensemble | Pat Jemmott | Replacement Performer |
+| Ensemble | Pat Stevens | Replacement Performer |
+| Ensemble | Patti Harris | Replacement Performer |
+| Ensemble | Sarah White | Replacement Performer |
+| Ensemble | Sergeant Faulkner | Replacement Performer |
+| Ensemble | Stephen deGhelder | Replacement Performer |
+| Ensemble | Sylvia James | Replacement Performer |
+| Ensemble | Voigt Kempson | Replacement Performer |
+| Ensemble | Waltye Johnson | Replacement Performer |
+| Ensemble | Wilbert Davis | Replacement Performer |
+| Ensemble; Ambrose Kemper | David Evans | Replacement Performer |
+| Ensemble; Ambrose Kemper | Don Coleman | Replacement Performer |
+| Ensemble; Barnaby Tucker | Joe Helms | Replacement Performer |
+| Ensemble; Barnaby Tucker | Ronald Dennis | Replacement Performer |
+| Ensemble; Barnaby Tucker | J. David Kirby | Replacement Performer |
+| Ensemble; Barnaby Tucker | Larry Ferrell | Replacement Performer |
+| Ensemble; Barnaby Tucker | Olon Godare | Replacement Performer |
+| Ensemble; Cornelius Hackl | Clifton Davis | Replacement Performer |
+| Ensemble; Cornelius Hackl | Eugene Edwards | Replacement Performer |
+| Ensemble; Ermengarde | Edloe | Replacement Performer |
+| Ensemble; Ermengarde | Merle Derby | Replacement Performer |
+| Ensemble; Ernestina | Laverne Ligon | Replacement Performer |
+| Ensemble; Horace Vandergelder | Walter P Brown | Replacement Performer |
+| Ensemble; Horace Vandergelder | George Blackwell | Replacement Performer |
+| Ensemble; Horse | Elisa De Marko | Replacement Performer |
+| Ensemble; Horse | Ellen Elias | Replacement Performer |
+| Ensemble; Horse | Barbara Harper | Replacement Performer |
+| Ensemble; Horse | Dianne Conway | Replacement Performer |
+| Ensemble; Horse; Ermengarde | Patti Pappathatos | Replacement Performer |
+| Ensemble; Horse; Minnie Fay | Leu Camacho | Replacement Performer |
+| Ensemble; Irene Molloy | Ernestine Jackson | Replacement Performer |
+| Ensemble; Irene Molloy | Saundra Sharp | Replacement Performer |
+| Ensemble; Judge | Don Jay | Replacement Performer |
+| Ensemble; Judge; Rudolph | E B Smith | Replacement Performer |
+| Ensemble; Judge; Rudolph | Ed Mastin | Replacement Performer |
+| Ensemble; Mrs. Rose | Ellie Rogers | Replacement Performer |
+| Ensemble; Mrs. Rose; Irene Molloy | Joyce Dahl | Replacement Performer |
+| Ensemble; Mrs. Rose; Minnie Fay | Marki Bey | Replacement Performer |
+| Ensemble; Rudolph | Guy Allen | Replacement Performer |
+| Ermengarde | Debra Lyman | Replacement Performer |
+| Ernestina | Alyce Webb | Replacement Performer |
+| Ernestina | Mabel King | Replacement Performer |
+| Ernestina | Marcia Lewis | Replacement Performer |
+| Ernestina | Patricia Sauers | Replacement Performer |
+| Horace Vandergelder | Thomas Anderson | Replacement Performer |
+| Horse | Candy Brown | Replacement Performer |
+| Horse | Celestine Winters | Replacement Performer |
+| Minnie Fay | Bonnie Schon | Replacement Performer |
+| Mrs. Dolly Gallagher Levi | Thelma Carpenter | Replacement Performer |
+| Mrs. Dolly Gallagher Levi | Bibi Osterwald | Replacement Performer |
+| Mrs. Dolly Gallagher Levi | Novella Nelson | Replacement Performer |
+| Mrs. Rose; Ernestina | Yolanda Poropat | Replacement Performer |
+| Mrs. Rose; Mrs. Dolly Gallagher Levi | Marie Bryant | Replacement Performer |
+| Rudolph | Dan Merriman | Replacement Performer |
+| Rudolph | Morgan Freeman | Replacement Performer |
+| Rudolph | Don Forrest | Replacement Performer |
+| Rudolph | James Beard | Replacement Performer |
+| Rudolph; Cornelius Hackl | Nate Barnett | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance and Incidental Music Arrangements | Peter Howard |
+| Musical Director | Peter Howard, Saul Schechtman, Shepard Coleman |
+| Orchestrations | Philip J Lang |
+| Vocal Arrangements | Shepard Coleman |
 | composer/lyricist (additional) | Charles Strouse |
 | lyricist | Jerry Herman |
 | orchestrator | Philip J Lang |
@@ -740,6 +1973,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Lucia Victor |
+| Choreographer | Gower Champion |
+| Director | Gower Champion |
 | assistant to the director | Lucia Victor |
 | director/choreographer | Gower Champion |
 
@@ -747,6 +1983,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
+| Sound Design | Charles Bellin, Robert Maybaum |
 | costume designer | Freddy Wittop |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -756,6 +1996,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Fred Golden |
+| Casting | Joel Thurm, Mitchell Erickson |
+| Company Manager | Richard Highley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers, Leo Stern, Lila Glaser King |
+| Producer | Champion Five Inc, David Merrick |
 | advertising | Fred Golden |
 | casting | Joel Thurm |
 | company manager | Richard Highley |
@@ -768,6 +2015,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Hartman, E B Smith, Walter P Brown |
+| General Stage Manager | Frank Dudley |
+| Production Stage Manager | Jack Timmers |
+| Stage Manager | Bob D Bernard, Pat Tolson, Tony Manzi |
 | assistant stage manager | E B Smith |
 | general stage manager | Frank Dudley |
 | production stage manager | Jack Timmers |
@@ -781,6 +2032,24 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Hartley | Warren Lyons |
+| Assistant to Mr. Schlissel | David Payne, Jay Kingwill, Robert Greenwald |
+| Assistant to Mr. Smith | David Guthrie, Robin Wagner |
+| Assistant to Mr. Wittop | Mary McKinley |
+| Book | Michael Stewart |
+| Coiffures | Hector Garcia, Robert Lattin |
+| Dance Assistant | Jack Craig |
+| Dance Assistant to Mr. Champion | Ed Kresley |
+| Dance Captain | Jack Craig, Joe Helms, Julius C Fields, Lowell Purvis |
+| Lyrics | Jerry Herman |
+| Music | Jerry Herman |
+| Music Contractor | Morris Stonzek |
+| Music Copyist | Thomas Brown |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
+| Production Supervisor | Neil C Hartley, Samuel Liff |
+| Re-Staged | Lucia Victor |
+| Special Assistant | Marge Champion |
+| Suggested by <i>The Matchmaker</i> | Thornton Wilder |
 | assistant to mr. schlissel | David Payne |
 | assistant to mr. smith | Robin Wagner |
 | assistant to mr. wittop | Mary McKinley |
@@ -828,16 +2097,13 @@ Sources: Tams-Witmark Guide to Musical Theatre Masterworks Broadway
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

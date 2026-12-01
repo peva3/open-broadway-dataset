@@ -163,6 +163,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miriam"
+      performer: "Edna A Crawford"
+      person_id: "27362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rifka"
+      performer: "Wee Griffin"
+      person_id: "109639"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -179,8 +193,20 @@ people:
       role: "lyricist"
       name: "L Wolfe Gilbert"
       person_id: "64411"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harry Lubin"
+      person_id: "44192"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph Rumshinsky"
+      person_id: "59981"
     - department: "direction"
       role: "director (staging)"
+      name: "William E Morris"
+      person_id: "110548"
+    - department: "direction"
+      role: "Staging"
       name: "William E Morris"
       person_id: "110548"
     - department: "design"
@@ -195,8 +221,31 @@ people:
       role: "scenic designer"
       name: "Orestes Rainieri"
       person_id: "86123"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Orestes Rainieri"
+      person_id: "86123"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Spero"
+      person_id: "pbp-davidspero"
+    - department: "design"
+      role: "Costume Design"
+      name: "M Teitelbaum"
+      person_id: "70834"
+    - department: "design"
+      role: "Costume Design"
+      name: "Meth &amp; Gropper"
+      person_id: "pbp-methampgropper"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Louis Marmorstein"
+      person_id: "69187"
   producers:
     - role: "producer"
+      name: "Harry Thomashefsky"
+      person_id: "44451"
+    - role: "Producer"
       name: "Harry Thomashefsky"
       person_id: "44451"
   crew: []
@@ -264,6 +313,7 @@ sources:
 | --- | --- |
 | Opened | 1931-09-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-09-12 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -287,12 +337,14 @@ No pre-Broadway engagement recorded.
 | Jacob | Will Claire |
 | Jean | Robert Rhodes |
 | Madame Dodee | Gertrude Mudge |
+| Miriam | Edna A Crawford |
 | Miriam | Edna Archer Crawford |
 | Miss Du Peyster | Jacqualine Alderman |
 | Miss Van Buren | Betty Keyes |
 | Nuchem | Sam Ash |
 | Padula | Tino Valenti |
 | Regina | Flora Le Breton |
+| Rifka | Wee Griffin |
 | Rifka | Winifred Wee Griffin |
 | Shloima | Philip Ryder |
 | The Captain | Harry Pierson |
@@ -305,10 +357,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Joseph Rumshinsky |
+| Musical Director | Harry Lubin |
 | composer | Joseph Rumshinsky |
 | lyricist | L Wolfe Gilbert |
 | musical director | Harry Lubin |
@@ -317,12 +375,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William E Morris |
 | director (staging) | William E Morris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Spero, M Teitelbaum, Meth &amp; Gropper |
+| Lighting Design | Louis Marmorstein |
+| Scenic Design | Orestes Rainieri |
 | costume designer | M Teitelbaum |
 | lighting designer | Louis Marmorstein |
 | scenic designer | Orestes Rainieri |
@@ -331,6 +393,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Thomashefsky |
 | producer | Harry Thomashefsky |
 
 ## Stage Crew
@@ -345,6 +408,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Boris Thomashefsky, Harry Thomashefsky |
+| Dance and Ensemble Arrangement | Florenz Ames |
+| Lyrics | L Wolfe Gilbert |
+| Music | Harry Lubin |
 | bookwriter | Harry Thomashefsky |
 
 ## Box Office

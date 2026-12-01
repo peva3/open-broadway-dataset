@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1955-05-26"
       end: "1955-07-02"
@@ -345,10 +345,235 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Flower Vendor; Singer"
+      performer: "Winifred Ainslee"
+      person_id: "111932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Singer"
+      performer: "Walter Brandin"
+      person_id: "108946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Streetwalker"
+      performer: "Lee Theodore"
+      person_id: "65748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Official; Singer"
+      performer: "George Burles"
+      person_id: "38439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Organ Grinder; Singer"
+      performer: "William Carson"
+      person_id: "110367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dandy; Singer"
+      performer: "John Carter"
+      person_id: "57094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; First Sailor"
+      performer: "Philip Cook"
+      person_id: "89692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Streetwalker"
+      performer: "Bonnie Evans"
+      person_id: "12411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baker Boy; Second American Solider; Singer"
+      performer: "Joseph Flynn"
+      person_id: "59594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apache; Singer"
+      performer: "Edmund Hall"
+      person_id: "27311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Sailor; Singer"
+      performer: "Leo Kayworth"
+      person_id: "66096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Midinette"
+      performer: "Nancy Lynch"
+      person_id: "83533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Nun; Singer"
+      performer: "Joy Marlene"
+      person_id: "60458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First American Soldier; Singer; Street Cleaner"
+      performer: "Ralph Quist"
+      person_id: "91153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First French Soldier; First Sengalese; Singer"
+      performer: "Ray Saint Jacques"
+      person_id: "91613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Housewife; Singer"
+      performer: "Jeanne Schlegel"
+      person_id: "54028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Streetwalker"
+      performer: "Helena Seroy"
+      person_id: "45755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Nun; Singer"
+      performer: "Nanette Vezina"
+      person_id: "83641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second French Soldier; Second Sengalese; Singer"
+      performer: "James E Wall"
+      person_id: "51458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apache; Singer"
+      performer: "Ralph Wayne"
+      person_id: "91221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artist; Dancer"
+      performer: "Jimmy White"
+      person_id: "55719"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mme. Suze"
+      performer: "Winifred Ainslee"
+      person_id: "111932"
+      covers: null
+      start: null
+      end: null
+    - character: "Fifi"
+      performer: "Lee Theodore"
+      person_id: "65748"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Chevillon; Gobin"
+      performer: "Walter Brandin"
+      person_id: "108946"
+      covers: null
+      start: null
+      end: null
+    - character: "Boule"
+      performer: "David Collyer"
+      person_id: "21630"
+      covers: null
+      start: null
+      end: null
+    - character: "Inspector"
+      performer: "Philip Cook"
+      person_id: "89692"
+      covers: null
+      start: null
+      end: null
+    - character: "Collette"
+      performer: "Bonnie Evans"
+      person_id: "12411"
+      covers: null
+      start: null
+      end: null
+    - character: "Fleegle (The Rat)"
+      performer: "Joe Flynn"
+      person_id: "56318"
+      covers: null
+      start: null
+      end: null
+    - character: "Vulmir"
+      performer: "Leo Kayworth"
+      person_id: "66096"
+      covers: null
+      start: null
+      end: null
+    - character: "Chico"
+      performer: "Scott Merrill"
+      person_id: "99025"
+      covers: null
+      start: null
+      end: null
+    - character: "Diane"
+      performer: "Gerrianne Raphael"
+      person_id: "40088"
+      covers: null
+      start: null
+      end: null
+    - character: "Camille"
+      performer: "Helena Seroy"
+      person_id: "45755"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Orchestrator"
+      name: "David Terry"
+      person_id: "22338"
+    - department: "music"
+      role: "Choral director"
+      name: "Crane Calder"
+      person_id: "20015"
     - department: "direction"
       role: "assistant to the director"
       name: "Edward Padula"
@@ -365,14 +590,52 @@ people:
       role: "managing director"
       name: "Louis A Lotito"
       person_id: "68977"
+    - department: "direction"
+      role: "Director"
+      name: "John C Wilson"
+      person_id: "57054"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Edward Padula"
+      person_id: "28192"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "make-up designer"
+      name: "Eddie Senz"
+      person_id: "26816"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marcel Vertés"
+      person_id: "72098"
+    - department: "design"
+      role: "Costume Design"
+      name: "Marcel Vertés"
+      person_id: "72098"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Make-Up Design"
       name: "Eddie Senz"
       person_id: "26816"
   producers:
     - role: "assistant to the producers"
       name: "John Foreman"
       person_id: "57469"
+    - role: "Producer"
+      name: "Gant Gaither"
+      person_id: "37574"
+    - role: "Producer"
+      name: "William Bacher"
+      person_id: "pbp-williambacher"
   crew:
     - role: "stage manager"
       name: "Ernestine Perrie"
@@ -380,6 +643,15 @@ people:
     - role: "production stage manager"
       name: "Ward Bishop"
       person_id: "109429"
+    - role: "Production Stage Manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+    - role: "Stage Manager"
+      name: "Earl J Brisgal"
+      person_id: "26396"
+    - role: "Stage Manager"
+      name: "Ernestine Perrie"
+      person_id: "31622"
   orchestra: []
   replacements: []
 box_office:
@@ -411,12 +683,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -435,7 +705,7 @@ sources:
 
 # Seventh Heaven
 
-*Original musical · opened 26 May 1955 at the ANTA Washington Square Theatre, New York*
+*Original musical · opened 26 May 1955 at the ANTA Theatre, New York*
 
 ## Run
 
@@ -443,11 +713,12 @@ sources:
 | --- | --- |
 | Opened | 1955-05-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-07-02 |
 | Performances | 44 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -459,7 +730,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Accordionist | Dominic Cortese |
+| Apache; Singer | Edmund Hall |
+| Apache; Singer | Ralph Wayne |
 | Artist | Jimmy White |
+| Artist; Dancer | Jimmy White |
+| Baker Boy; Second American Solider; Singer | Joseph Flynn |
 | Boule | Kurt Kasznar |
 | Camille | Gerrianne Raphael |
 | Chico | Ricardo Montalban |
@@ -472,22 +747,39 @@ No pre-Broadway engagement recorded.
 | Dancer | Bonnie Evans |
 | Dancer | Philip Salem |
 | Dancer | Rebecca Vorno |
+| Dancer; First Sailor | Philip Cook |
+| Dancer; Midinette | Nancy Lynch |
+| Dancer; Streetwalker | Bonnie Evans |
+| Dancer; Streetwalker | Helena Seroy |
+| Dancer; Streetwalker | Lee Theodore |
+| Dandy; Singer | John Carter |
 | Diane | Gloria DeHaven |
 | Father Chevillon | Malcolm Lee Beggs |
 | Fifi | Chita Rivera |
+| First American Soldier; Singer; Street Cleaner | Ralph Quist |
+| First French Soldier; First Sengalese; Singer | Ray Saint Jacques |
+| First Nun; Singer | Nanette Vezina |
 | First Sailor | Philip Cook |
 | Fleegle (The Rat) | Joe Flynn |
 | Fleegle (The Rat) | Robert Clary |
+| Flower Vendor; Singer | Winifred Ainslee |
 | French Official | George Burles |
+| French Official; Singer | George Burles |
 | Gobin | David Collyer |
+| Housewife; Singer | Jeanne Schlegel |
 | Inspector | Scott Merrill |
 | Midinette | Nancy Lynch |
 | Mme. Suze | Bea Arthur |
 | Mme. Suze | Beatrice Arthur |
 | Organ Grinder | William Carson |
+| Organ Grinder; Singer | William Carson |
+| Policeman; Singer | Walter Brandin |
 | Second American Solider | Joseph Flynn |
 | Second French Soldier | James E Wall |
+| Second French Soldier; Second Sengalese; Singer | James E Wall |
+| Second Nun; Singer | Joy Marlene |
 | Second Sailor | Leo Kayworth |
+| Second Sailor; Singer | Leo Kayworth |
 | Singer | Walter Brandin |
 | Singer | Winifred Ainslee |
 | Singer | Edmund Hall |
@@ -508,16 +800,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Boule | David Collyer | Understudy/Swing |
+| Camille | Helena Seroy | Understudy/Swing |
+| Chico | Scott Merrill | Understudy/Swing |
+| Collette | Bonnie Evans | Understudy/Swing |
+| Diane | Gerrianne Raphael | Understudy/Swing |
+| Father Chevillon; Gobin | Walter Brandin | Understudy/Swing |
+| Fifi | Lee Theodore | Understudy/Swing |
+| Fleegle (The Rat) | Joe Flynn | Understudy/Swing |
+| Inspector | Philip Cook | Understudy/Swing |
+| Mme. Suze | Winifred Ainslee | Understudy/Swing |
+| Vulmir | Leo Kayworth | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Choral director | Crane Calder |
+| Musical Director | Max Meth |
+| Orchestrator | David Terry |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Edward Padula |
+| Choreographer | Peter Gennaro |
+| Director | John C Wilson |
+| Managing Director | Louis A Lotito |
 | assistant to the choreographer | Lee Theodore |
 | assistant to the director | Edward Padula |
 | director/choreographer | Jerome Robbins |
@@ -527,12 +843,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Marcel Vertés |
+| Lighting Design | Feder |
+| Make-Up Design | Eddie Senz |
+| Scenic Design | Marcel Vertés |
 | make-up designer | Eddie Senz |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | David Graham |
+| General Manager | Robert Willey |
+| Producer | Gant Gaither, William Bacher |
 | advertising | Lawrence Weiner |
 | assistant to the producers | John Foreman |
 | casting | David Graham |
@@ -542,6 +866,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ward Bishop |
+| Stage Manager | Earl J Brisgal, Ernestine Perrie |
 | production stage manager | Ward Bishop |
 | stage manager | Ernestine Perrie |
 
@@ -553,6 +879,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play | Austin Strong |
+| Book | Stella Unger, Victor Wolfson |
+| Lyrics | Stella Unger |
+| Music | Victor Young |
+| Orchestra Contractor | Morris Stonzek |
+| Original play produced | John Golden |
+| Production Crew | John Foreman |
+| Uncredited show doctoring | Jerome Robbins |
 | orchestra contractor | Morris Stonzek |
 | settings/costumes | Marcel Vertés |
 | source material (based on play) | Austin Strong |
@@ -576,7 +910,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -584,7 +917,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

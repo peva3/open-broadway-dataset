@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-09-13"
   opening: "2007-10-04"
   closing: "2007-11-25"
 counts:
-  previews: null
+  previews: 24
   performances: 61
   intermissions: 1
 runtime_minutes: null
@@ -86,7 +86,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dennis"
+      performer: "Rod Brogan"
+      person_id: "95252"
+      covers: null
+      start: null
+      end: null
+    - character: "Jackie; Mary"
+      performer: "Katya Campbell"
+      person_id: "62798"
+      covers: null
+      start: null
+      end: null
+    - character: "Phillip; Sterling"
+      performer: "Robert Emmet Lunney"
+      person_id: "94057"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,6 +140,50 @@ people:
       role: "fight director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "Huntington Theatre Company Artistic Director"
+      name: "Nicholas Martin"
+      person_id: "84592"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Huntington Theatre Company Managing Director"
+      name: "Michael Maso"
+      person_id: "pbp-michaelmaso"
+    - department: "direction"
+      role: "MTC Acting Artistic Director 2007-08 Season"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Associate Artistic Director/Programming"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "Associate Artistic Director/Production"
+      name: "Mandy Greenfield"
+      person_id: "71853"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -150,10 +212,71 @@ people:
       role: "make-up designer"
       name: "Randy Houston Mercer"
       person_id: "91372"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Holly Cain"
+      person_id: "47139"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Court Watson"
+      person_id: "19887"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Paul Hackenmueller"
+      person_id: "87663"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Matthew O'Hare"
+      person_id: "76746"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Huntington Theatre Company"
+      person_id: "pbp-huntingtontheatrecompany"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
   crew:
     - role: "production stage manager"
       name: "Charles Means"
@@ -164,6 +287,15 @@ people:
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
+    - role: "Production Manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "Production Stage Manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "Stage Manager"
+      name: "Elizabeth Moloney"
+      person_id: "29683"
   orchestra: []
   replacements: []
 box_office:
@@ -264,11 +396,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -307,7 +436,8 @@ Mauritius is a play by Theresa Rebeck. It opened on Broadway in 2007.
 | Field | Value |
 | --- | --- |
 | Opened | 2007-10-04 |
-| Previewed from | — |
+| Previewed from | 2007-09-13 |
+| Previews | 24 |
 | Closed | 2007-11-25 |
 | Performances | 61 |
 | Intermissions | 1 |
@@ -336,7 +466,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dennis | Rod Brogan | Understudy/Swing |
+| Jackie; Mary | Katya Campbell | Understudy/Swing |
+| Phillip; Sterling | Robert Emmet Lunney | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -348,6 +486,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Artistic Director/Production | Mandy Greenfield |
+| Associate Artistic Director/Programming | Paige Evans |
+| Associate Director | Mark Schneider |
+| Director | Doug Hughes |
+| Director of Casting | Nancy Piccione |
+| Director of Development | Jill Turner Lloyd |
+| Director of Marketing | Debra Waxman Pilla |
+| Huntington Theatre Company Artistic Director | Nicholas Martin |
+| Huntington Theatre Company Managing Director | Michael Maso |
+| MTC Acting Artistic Director 2007-08 Season | Daniel Sullivan |
+| MTC Artistic Director | Lynne Meadow |
 | associate director | Mark Schneider |
 | director | Doug Hughes |
 | fight director | Rick Sordelet |
@@ -360,6 +509,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Court Watson, Holly Cain |
+| Assistant Lighting Design | Paul Hackenmueller |
+| Assistant Scenic Design | Yoshinori Tanokura |
+| Assistant Sound Design | Matthew O'Hare |
+| Associate Lighting Design | Philip S Rosenberg |
+| Associate Sound Design | Jill Bc Du Boff |
+| Costume Design | Catherine Zuber |
+| Lighting Design | Paul Gallo |
+| Make-up Design | Randy Houston Mercer |
+| Scenic Design | John Lee Beatty |
+| Sound Design | David Van+Tieghem |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Court Watson |
 | assistant lighting designer | Paul Hackenmueller |
 | assistant sound designer | Matthew O'Hare |
@@ -372,6 +533,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis |
+| Company Manager | Seth Shepsle |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| MTC Executive Producer | Barry Grove |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Heath Schwartz, Steven Padla |
+| Producer | Huntington Theatre Company, Manhattan+Theatre+Club |
 | casting | David Caparelliotis |
 | company manager | Seth Shepsle |
 | mtc general manager | Florie Seery |
@@ -383,6 +552,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Kurt Gardner |
+| Production Stage Manager | Charles Means |
+| Stage Manager | Elizabeth Moloney |
 | production manager | Kurt Gardner |
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |
@@ -395,6 +567,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Gallo | Travis Sawyer |
+| Fight Direction | Rick Sordelet |
+| Original Music | David Van+Tieghem |
+| Playwright | Theresa Rebeck |
+| Production Photographer | Bruce Glikas, Joan Marcus |
+| Production Supervisor | Bridget Markov |
+| Research Dramaturg | Ilana M. Brownstein |
 | playwright | Theresa Rebeck |
 | production supervisor | Bridget Markov |
 
@@ -435,14 +614,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

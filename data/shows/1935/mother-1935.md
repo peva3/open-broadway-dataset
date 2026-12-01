@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-11-19"
-  closing: null
+  closing: "1935-12-15"
 counts:
   previews: null
   performances: 36
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1935-11-19"
-      end: null
+      end: "1935-12-15"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lydia Antonovna; The Butcher's Wife; Woman"
+      performer: "Frances Bavier"
+      person_id: "34544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smilgin; Vasil Yefimovich; A Policeman; Worker"
+      performer: "Lee J Cobb"
+      person_id: "65634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera Stefanovna; A Servant Girl"
+      performer: "Millicent Green"
+      person_id: "79983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karpow; Sostakovich"
+      performer: "Lester Lonergan Jr."
+      person_id: "66846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anton; A Prison Guard; An Official"
+      performer: "Tony Ross"
+      person_id: "105957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrei Maximovitch Nachodka; Yegor Luchin; Worker"
+      performer: "Herbert Rudley"
+      person_id: "46709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masha; A Woman in Black; Another Tenant; Woman"
+      performer: "Hester Sondergaard"
+      person_id: "46916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicolai Ivanovich Vesovchikov; Worker"
+      performer: "Stanley G Wood"
+      person_id: "100876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Doctor; The Inspector; Worker"
+      performer: "James Macdonald"
+      person_id: "51852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gatekeeper; Scab; Worker"
+      performer: "Charles Niemeyer"
+      person_id: "16788"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -154,14 +224,25 @@ people:
       role: "director (staging)"
       name: "Victor Wolfson"
       person_id: "107265"
+    - department: "direction"
+      role: "Staging"
+      name: "Victor Wolfson"
+      person_id: "107265"
     - department: "design"
       role: "scenic designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Scenic Design"
       name: "Mordecai Gorelik"
       person_id: "81777"
   producers:
     - role: "producer"
       name: "Union"
       person_id: "103934"
+    - role: "Producer"
+      name: "The Theatre Union"
+      person_id: "pbp-thetheatreunion"
   crew: []
   orchestra: []
   replacements: []
@@ -197,7 +278,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -238,12 +318,13 @@ The play was adapted to the screen in a 1914 silent film of the same name.
 | --- | --- |
 | Opened | 1935-11-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-12-15 |
 | Performances | 36 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -253,17 +334,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Doctor; The Inspector; Worker | James Macdonald |
 | A Servant Girl | Millicent Green |
 | An Official | Tony Ross |
+| Andrei Maximovitch Nachodka; Yegor Luchin; Worker | Herbert Rudley |
+| Anton; A Prison Guard; An Official | Tony Ross |
+| Gatekeeper; Scab; Worker | Charles Niemeyer |
 | Ivan Vesovchikov | Martin Wolfson |
+| Karpow; Sostakovich | Lester Lonergan Jr. |
 | Lydia Antonovna | Frances Bavier |
+| Lydia Antonovna; The Butcher's Wife; Woman | Frances Bavier |
+| Masha; A Woman in Black; Another Tenant; Woman | Hester Sondergaard |
 | Nicolai Ivanovich Vesovchikov | Stanley G Wood |
+| Nicolai Ivanovich Vesovchikov; Worker | Stanley G Wood |
 | Pavel Vlasov | John Boruff |
 | Pelagea Vlasova | Helen Henry |
 | Scab | Charles Niemeyer |
+| Smilgin; Vasil Yefimovich; A Policeman; Worker | Lee J Cobb |
 | Sostakovich | Lester Lonergan Jr. |
 | The Inspector | "ii" James Macdonald |
 | Vasil Yefimovich | Lee J Cobb |
+| Vera Stefanovna; A Servant Girl | Millicent Green |
 | Woman | Hester Sondergaard |
 | Worker | Bradley Louis Roberts |
 | Worker | Guy Smith Jr. |
@@ -276,6 +367,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -286,18 +381,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Victor Wolfson |
 | director (staging) | Victor Wolfson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Union |
 | producer | Union |
 
 ## Stage Crew
@@ -312,6 +410,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From a Novel by | Maxim Gorky |
+| Music | Alex North, Hanns Eisler, Jerome Moross |
+| Translator | Paul Peters |
+| Writer | Bertolt Brecht |
 | playwright | Bertolt Brecht |
 
 ## Box Office
@@ -332,7 +434,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -128,7 +128,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Waiter"
+      performer: "Alfred A Hesse"
+      person_id: "2855"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lt. Ferguson Howard"
+      performer: "Pirie MacDonald"
+      person_id: "90235"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,22 +149,50 @@ people:
       role: "composer (incidental music)"
       name: "Dana Suesse"
       person_id: "20818"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Dana Suesse"
+      person_id: "20818"
     - department: "direction"
       role: "director"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "direction"
+      role: "Director"
       name: "Abe Burrows"
       person_id: "554"
     - department: "design"
       role: "lighting designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "assistant to the producers"
       name: "Janet O'Morrison"
       person_id: "52922"
+    - role: "Producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew:
     - role: "stage manager"
       name: "Charles Durand"
       person_id: "16204"
+    - role: "Stage Manager"
+      name: "Charles Durand"
+      person_id: "16204"
+    - role: "Stage Manager"
+      name: "Richard Bender"
+      person_id: "92513"
   orchestra: []
   replacements: []
 box_office:
@@ -183,12 +224,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -215,6 +254,7 @@ sources:
 | --- | --- |
 | Opened | 1959-10-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-12-26 |
 | Performances | 84 |
 | Intermissions | 0 |
@@ -231,6 +271,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Porter | Buck Kartalian |
+| A Waiter | Alfred A Hesse |
 | A Waiter | Alfred Hesse |
 | Admiral Fitch | Richard Kendrick |
 | Ann Knutsen | Constance Ford |
@@ -249,30 +290,44 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lt. Ferguson Howard | Pirie MacDonald | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Dana Suesse |
 | composer (incidental music) | Dana Suesse |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Abe Burrows |
 | director | Abe Burrows |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | lighting designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jack Potter |
+| General Manager | George Banyai |
+| Press Representative | Martin Shwartz, Richard Maney, Tom Trenkle |
+| Producer | Courtney Burr, Gilbert Miller |
 | assistant to the producers | Janet O'Morrison |
 | company manager | Jack Potter |
 | general manager | George Banyai |
@@ -282,6 +337,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Charles Durand, Richard Bender |
 | stage manager | Charles Durand |
 
 ## Orchestra
@@ -292,6 +348,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lorenzo Semple Jr. |
 | assistant to mr. burrows | Evelyn Greene |
 | playwright | Lorenzo Semple Jr. |
 | theatre owner / operator | Gilbert Miller |
@@ -315,7 +372,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -323,7 +379,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -121,7 +121,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Gwendolyn Holly; Lois Holly"
+      performer: "Ann Hillary"
+      person_id: "5296"
+      covers: null
+      start: null
+      end: null
+    - character: "Potter Erickson"
+      performer: "Peter Pell"
+      person_id: "89377"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace Rendel"
+      performer: "Patricia Ripley"
+      person_id: "87102"
+      covers: null
+      start: null
+      end: null
+    - character: "Archibald K. Holly; Eliot Spurgeon"
+      performer: "Robert Stewart"
+      person_id: "94849"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -133,6 +157,14 @@ people:
       role: "publicity director"
       name: "Samuel J Friedman"
       person_id: "98353"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Samuel J Friedman"
+      person_id: "98353"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -141,6 +173,14 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jocelyn"
+      person_id: "pbp-jocelyn"
   producers:
     - role: "assistant to the producers"
       name: "Clayre Ribner"
@@ -151,6 +191,12 @@ people:
     - role: "producer (in association with)"
       name: "Morris K Bauer"
       person_id: "81865"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
   crew:
     - role: "assistant stage manager"
       name: "Bill Story"
@@ -158,6 +204,12 @@ people:
     - role: "stage manager"
       name: "Gerald O'Brien"
       person_id: "39920"
+    - role: "Stage Manager"
+      name: "Gerald O'Brien"
+      person_id: "39920"
+    - role: "Assistant Stage Manager"
+      name: "Bill Story"
+      person_id: "11294"
   orchestra: []
   replacements: []
 box_office:
@@ -189,12 +241,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -221,6 +271,7 @@ sources:
 | --- | --- |
 | Opened | 1953-01-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-01-17 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -254,7 +305,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Archibald K. Holly; Eliot Spurgeon | Robert Stewart | Understudy/Swing |
+| Grace Rendel | Patricia Ripley | Understudy/Swing |
+| Gwendolyn Holly; Lois Holly | Ann Hillary | Understudy/Swing |
+| Potter Erickson | Peter Pell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -264,6 +324,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
+| Publicity Director | Samuel J Friedman |
 | director | Reginald Denham |
 | publicity director | Samuel J Friedman |
 
@@ -271,6 +333,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jocelyn |
+| Scenic Design | Ralph Alswang |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ralph Alswang |
 
@@ -278,6 +342,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Philip Adler |
+| Press Representative | Lenny Traube |
+| Producer | Alexander H Cohen, Joseph Kipness |
 | assistant to the producers | Clayre Ribner |
 | general manager | Philip Adler |
 | press representative | Lenny Traube |
@@ -288,6 +355,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bill Story |
+| Stage Manager | Gerald O'Brien |
 | assistant stage manager | Bill Story |
 | stage manager | Gerald O'Brien |
 
@@ -299,6 +368,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Orchestra | Roland Haas |
+| Produced In Association With | Morris K Bauer |
+| Production Assistant | Florence Lowe |
+| Writer | Mary Orr, Reginald Denham |
 | playwright | Mary Orr |
 | production assistant | Florence Lowe |
 
@@ -321,7 +394,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -329,7 +401,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

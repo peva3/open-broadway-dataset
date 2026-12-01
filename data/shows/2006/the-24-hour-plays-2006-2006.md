@@ -219,6 +219,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Elizabeth Berkley"
+      person_id: "29498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musical Interludes"
+      performer: "They Might be Giants"
+      person_id: "pbp-theymightbegiants"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -271,12 +285,92 @@ people:
       role: "assistant director (\"toccata and fugue\")"
       name: "Stephanie Parsons"
       person_id: "101161"
+    - department: "direction"
+      role: "Director"
+      name: "Miguel Arteta"
+      person_id: "79544"
+    - department: "direction"
+      role: "Director"
+      name: "Melissa Attebery"
+      person_id: "78086"
+    - department: "direction"
+      role: "Director"
+      name: "Diana Basmajian"
+      person_id: "pbp-dianabasmajian"
+    - department: "direction"
+      role: "Director"
+      name: "Moira Boag"
+      person_id: "81473"
+    - department: "direction"
+      role: "Director"
+      name: "Katharina Drechsner"
+      person_id: "pbp-katharinadrechsner"
+    - department: "direction"
+      role: "Director"
+      name: "Bree Eley"
+      person_id: "12696"
+    - department: "direction"
+      role: "Director"
+      name: "David T. Little"
+      person_id: "pbp-davidtlittle"
+    - department: "direction"
+      role: "Director"
+      name: "Andrew McCarthy"
+      person_id: "4762"
+    - department: "direction"
+      role: "Director"
+      name: "Ryan Mekenian"
+      person_id: "97549"
+    - department: "direction"
+      role: "Director"
+      name: "Bennett Miller"
+      person_id: "9476"
+    - department: "direction"
+      role: "Director"
+      name: "Ian Morgan"
+      person_id: "47949"
+    - department: "direction"
+      role: "Director"
+      name: "Stephanie Parsons"
+      person_id: "101161"
+    - department: "direction"
+      role: "Director"
+      name: "Charlotte Rahn Lee"
+      person_id: "17366"
+    - department: "direction"
+      role: "Director"
+      name: "Elinor Renfield"
+      person_id: "29356"
+    - department: "direction"
+      role: "Director"
+      name: "Sarah Ries"
+      person_id: "98790"
+    - department: "direction"
+      role: "Director"
+      name: "Josie Rourke"
+      person_id: "60404"
+    - department: "direction"
+      role: "Director"
+      name: "Allison Talis"
+      person_id: "3887"
+    - department: "direction"
+      role: "Director"
+      name: "Sarah Tuft"
+      person_id: "98819"
     - department: "design"
       role: "lighting designer"
       name: "Josh Bradford"
       person_id: "60289"
     - department: "design"
       role: "assistant lighting designer"
+      name: "Lily Fossner"
+      person_id: "67646"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Josh Bradford"
+      person_id: "60289"
+    - department: "design"
+      role: "Assistant Lighting Design"
       name: "Lily Fossner"
       person_id: "67646"
   producers:
@@ -286,11 +380,29 @@ people:
     - role: "producer"
       name: "Working Playground"
       person_id: "112122"
+    - role: "Producer"
+      name: "The 24 Hour Plays"
+      person_id: "pbp-the24hourplays"
+    - role: "Producer"
+      name: "moxie pictures"
+      person_id: "112670"
+    - role: "Producer"
+      name: "Working Playground"
+      person_id: "112122"
+    - role: "Associated Producer"
+      name: "Gran Centenario Tequila"
+      person_id: "41796"
   crew:
     - role: "stage manager"
       name: "Jennifer Marik"
       person_id: "54568"
     - role: "assistant stage manager"
+      name: "Mike Alifanz"
+      person_id: "79564"
+    - role: "Stage Manager"
+      name: "Jennifer Marik"
+      person_id: "54568"
+    - role: "Assistant Stage Manager"
       name: "Mike Alifanz"
       person_id: "79564"
   orchestra: []
@@ -356,6 +468,7 @@ sources:
 | --- | --- |
 | Opened | 2006-10-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2006-10-23 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -384,8 +497,10 @@ No pre-Broadway engagement recorded.
 | Man C | Matthew Lillard |
 | Mary | Nia Vardalos |
 | Musical Interludes | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Musical Interludes | They Might be Giants |
 | Natasha | Gaby Hoffman |
 | Neil | Fisher Stevens |
+| Performer | Elizabeth Berkley |
 | Performer | Megan Villacorta |
 | Peter | Pablo Schreiber |
 | Richard | Liev Schreiber |
@@ -405,6 +520,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -413,6 +532,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Allison Talis, Andrew McCarthy, Bennett Miller, Bree Eley, Charlotte Rahn Lee, David T. Little, Diana Basmajian, Elinor Renfield, Ian Morgan, Josie Rourke, Katharina Drechsner, Melissa Attebery, Miguel Arteta, Moira Boag, Ryan Mekenian, Sarah Ries, Sarah Tuft, Stephanie Parsons |
 | assistant director ("jack on film") | Sarah Tuft |
 | assistant director ("the blizzard") | Allison Talis |
 | assistant director ("the first tree in antarctica") | Bree Eley |
@@ -430,6 +550,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Lily Fossner |
+| Lighting Design | Josh Bradford |
 | assistant lighting designer | Lily Fossner |
 | lighting designer | Josh Bradford |
 
@@ -437,6 +559,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Gran Centenario Tequila |
+| Producer | The 24 Hour Plays, Working Playground, moxie pictures |
 | producer | Working Playground |
 | producer (in association with) | Gran Centenario Tequila |
 
@@ -444,6 +568,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Mike Alifanz |
+| Stage Manager | Jennifer Marik |
 | assistant stage manager | Mike Alifanz |
 | stage manager | Jennifer Marik |
 
@@ -455,6 +581,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant | Laura Rohrman |
+| Photographer | Rivka Katvan |
+| Production Crew | Megan Wildebour |
+| Production Supervisor | Elisa Kuhar |
+| Technical Crew | Martin Perrin, Mike Mizell |
+| Writer | Adam Bock, Adam Rapp, David Ives, Julia Cho, Terrence McNally, Tina Howe |
+| Writer's Assistant | Margaret McCloskey |
 | playwright | Adam Rapp |
 | production assistant | Megan Wildebour |
 | production photographer | Rivka Katvan |

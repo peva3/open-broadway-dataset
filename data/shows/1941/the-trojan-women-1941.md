@@ -7,22 +7,22 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1941-03-15"
-  closing: null
+  closing: "1941-04-08"
 counts:
   previews: null
-  performances: 0
+  performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1941-03-15"
-      end: null
+      end: "1941-04-08"
       note: null
   pre_broadway:
     flagged: false
@@ -58,6 +58,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Dame May Whitty"
+      person_id: "pbp-damemaywhitty"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -70,6 +77,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Experimental Theatre, Inc."
+      person_id: "pbp-theexperimentaltheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -105,7 +115,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -131,7 +140,7 @@ sources:
 
 # The Trojan Women
 
-*Original play · opened 15 March 1941 at the Cort Theatre (Broadway), New York*
+*Original play · opened 15 March 1941 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -145,12 +154,13 @@ The tragedy has inspired many modern adaptation across film, literature, and the
 | --- | --- |
 | Opened | 1941-03-15 |
 | Previewed from | — |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 1941-04-08 |
+| Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -164,12 +174,17 @@ No pre-Broadway engagement recorded.
 | Performer | Cameron Mitchell |
 | Performer | May Whitty |
 | Performer | Margaret Webster |
+| Performer | Dame May Whitty |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -189,6 +204,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Experimental Theatre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -203,6 +219,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Lehman Engel |
+| Playwright | Euripides |
+| Translator | Gilbert Murray |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -230,7 +249,6 @@ Throughout the play, many of the Trojan women lament the loss of the land that r
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

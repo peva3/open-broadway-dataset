@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1947-10-02"
+      end: "1948-01-24"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Adelphi Theatre"
-        city: "London"
-        start: "1947-10-02"
-        end: "1948-01-24"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -450,7 +450,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Desiree Artot"
+      performer: "Anne Marie Biggs"
+      person_id: "5862"
+      covers: null
+      start: null
+      end: null
+    - character: "Natuscha"
+      performer: "Barbara Cole"
+      person_id: "8184"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Katherine Dolgoruki"
+      performer: "Martha Flynn"
+      person_id: "75080"
+      covers: null
+      start: null
+      end: null
+    - character: "Maurice Cabanne"
+      performer: "Ralph Glover"
+      person_id: "91069"
+      covers: null
+      start: null
+      end: null
+    - character: "Ivan Petrofski"
+      performer: "Charles L Grasse"
+      person_id: "16593"
+      covers: null
+      start: null
+      end: null
+    - character: "Capt. Nicholas Gregorovitch"
+      performer: "Robert Hayden"
+      person_id: "94229"
+      covers: null
+      start: null
+      end: null
+    - character: "Premier Danseur"
+      performer: "Nicolai Polajenko"
+      person_id: "84755"
+      covers: null
+      start: null
+      end: null
+    - character: "Tatiana Kerskaya"
+      performer: "Jeanne Shelby"
+      person_id: "54031"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -474,6 +522,18 @@ people:
       role: "composer"
       name: "Peter Ilyich Tchaikovsky"
       person_id: "89236"
+    - department: "music"
+      role: "Lyricist"
+      name: "Forman Brown"
+      person_id: "34429"
+    - department: "music"
+      role: "Musical Director"
+      name: "Franz Steininger"
+      person_id: "36256"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Charles L Grasse"
@@ -490,6 +550,14 @@ people:
       role: "assistant to the director"
       name: "William Strahlman"
       person_id: "111546"
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ruth Page"
+      person_id: "97350"
     - department: "design"
       role: "wig designer"
       name: "Alfred Barris"
@@ -498,15 +566,43 @@ people:
       role: "costume designer"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Wig Design"
+      name: "Alfred Barris"
+      person_id: "2867"
   producers:
     - role: "producer"
       name: "Henry Duffy"
       person_id: "46097"
+    - role: "Producer"
+      name: "Henry Duffy"
+      person_id: "46097"
+    - role: "Producer"
+      name: "W.L. Richardson"
+      person_id: "pbp-wlrichardson"
   crew:
     - role: "stage manager"
       name: "Eddie Dimond"
       person_id: "26721"
     - role: "assistant stage manager"
+      name: "John Scott"
+      person_id: "58522"
+    - role: "Stage Manager"
+      name: "Edward P Dimond"
+      person_id: "28188"
+    - role: "Assistant Stage Manager"
       name: "John Scott"
       person_id: "58522"
   orchestra: []
@@ -540,20 +636,15 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -571,7 +662,7 @@ sources:
 
 # Music In My Heart
 
-*Original musical · opened 02 October 1947 at the Adelphi Theatre, London*
+*Original musical · opened 02 October 1947 at the Adelphi Theatre, New York*
 
 ## Summary
 
@@ -583,20 +674,17 @@ Music in My Heart is a 1940 Columbia Pictures romantic musical starring Tony Mar
 | --- | --- |
 | Opened | 1947-10-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-01-24 |
 | Performances | 124 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Adelphi Theatre | London | 1947-10-02 | 1948-01-24 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -667,12 +755,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Capt. Nicholas Gregorovitch | Robert Hayden | Understudy/Swing |
+| Desiree Artot | Anne Marie Biggs | Understudy/Swing |
+| Ivan Petrofski | Charles L Grasse | Understudy/Swing |
+| Maurice Cabanne | Ralph Glover | Understudy/Swing |
+| Natuscha | Barbara Cole | Understudy/Swing |
+| Premier Danseur | Nicolai Polajenko | Understudy/Swing |
+| Princess Katherine Dolgoruki | Martha Flynn | Understudy/Swing |
+| Tatiana Kerskaya | Jeanne Shelby | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Forman Brown |
+| Musical Director | Franz Steininger |
+| Orchestrations | Hans Spialek |
 | composer | Peter Ilyich Tchaikovsky |
 | composer (additional music) | Gioacchino Rossini |
 | lyricist | Forman Brown |
@@ -683,6 +787,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ruth Page |
+| Staging | Hassard Short |
 | assistant to the choreographer | Charles L Grasse |
 | assistant to the director | William Strahlman |
 | choreographer | Ruth Page |
@@ -692,6 +798,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Hassard Short |
+| Scenic Design | Alvin Colt |
+| Wig Design | Alfred Barris |
 | costume designer | Alvin Colt |
 | wig designer | Alfred Barris |
 
@@ -699,6 +809,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Maurice Lapue, Maynard Morris |
+| Company Manager | Harry Benson |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | Henry Duffy, W.L. Richardson |
 | casting | Maynard Morris |
 | company manager | Harry Benson |
 | press representative | Richard Maney |
@@ -708,6 +822,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Scott |
+| Stage Manager | Edward P Dimond |
 | assistant stage manager | John Scott |
 | stage manager | Eddie Dimond |
 
@@ -719,6 +835,35 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Gioacchino Rossini |
+| Ballet Dancer | Ann Hubbell, Barbara Cole, Carol Nelson, Charles Dickson, Charles L Grasse, Clara Knox, Connie Wege, Dorothy Bauer, Francy Falk, Iris Burton, Jack Miller, James Barron, Kenneth Davis, Marjorie Winters, Mary Haywood, Nanon Millis, Nicolai Polajenko, Nina Popova, Patricia Jennings, Robert Cadwallader, Ronald Chetwood, Sheila Lawrence, Yvonne Tibor |
+| Book | Patsy Ruth Miller |
+| Boy | Nanon Millis |
+| Capt. Nicholas Gregorovitch | Charles Fredericks |
+| Desiree Artot | Martha Wright |
+| Girl | Dorothy Etheridge |
+| Gypsy | Jean Handzlik |
+| Ivan Petrofski | James Starbuck |
+| Joseph | Robert Hayden |
+| Lady in Waiting | Martha Flynn |
+| Lord Chamberlain | Ralph Glover |
+| Maurice Cabanne | Jan Murray |
+| Messenger of the Tsar | Edward White |
+| Mischa | George Lambrose |
+| Music | Peter Ilyich Tchaikovsky |
+| Music Adaptation | Franz Steininger |
+| Natuscha | Dorothy Etheridge |
+| Olga | Pauline Goddard |
+| Peter Ilych Tchaikovsky | Robert Carroll |
+| Premier Danseur | Nicholas Magallanes |
+| Prima Ballerina | Olga Suarez |
+| Princess Katherine Dolgoruki | Della Lind |
+| Sonya | Jeanne Shelby |
+| Stage Doorman | Allan Lowell |
+| Stage Hand, Footman, Claque, etc. | Bernie Koveler, Jack Cassidy, Michael Risk, Peter Hagen, Robert Rippy |
+| Tatiana Kerskaya | Vivienne Segal |
+| Vera Remisova | Olga Suarez |
+| Vocal Ensemble | Allan Lowell, Anne Marie Biggs, Audrey Dearden, Barbara Weaver, Bernie Koveler, Dorthea Berthelsen, Eleanor Burrow, Frank Whitmore, Harold Norman, Jack Cassidy, Jane Flynn, Joan Kibrig, John Vanderhoof, Joyce Homire, Kathleen Zaranova, Martha Flynn, Maryde Buscher, Michael Risk, Peter Hagen, Robert Rippy |
 | bookwriter | Patsy Ruth Miller |
 
 ## Box Office
@@ -740,17 +885,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -86,6 +86,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Therese"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Raquin"
+      performer: "Dame May Whitty"
+      person_id: "pbp-damemaywhitty"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,14 +108,32 @@ people:
       role: "director (staging)"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Staging"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "costume designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
     - role: "producer"
       name: "Victor Payne Jennings"
       person_id: "107218"
+    - role: "Producer"
+      name: "Victor Payne Jennings"
+      person_id: "107218"
+    - role: "Producer"
+      name: "Bernard Klawans"
+      person_id: "9630"
   crew: []
   orchestra: []
   replacements: []
@@ -167,6 +199,7 @@ sources:
 | --- | --- |
 | Opened | 1945-10-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-12-31 |
 | Performances | 96 |
 | Intermissions | 0 |
@@ -188,14 +221,20 @@ No pre-Broadway engagement recorded.
 | Madame Louise | John F Hamilton |
 | Madame Louise | Averell Harris |
 | Madame Raquin | May Whitty |
+| Madame Raquin | Dame May Whitty |
 | Suzanne | Annette Sorell |
 | Therese | Eva Le Gallienne |
+| Therese | Eva LeGallienne |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -205,18 +244,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raymond Sovey |
+| Scenic Design | Raymond Sovey |
 | costume designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Bernard Klawans, Victor Payne Jennings |
 | producer | Victor Payne Jennings |
 
 ## Stage Crew
@@ -231,6 +274,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Thomas Job |
+| from "Therese Raguin" | Emile Zola |
 | playwright | Thomas Job |
 | theatre owner / operator | Bernard Klawans |
 

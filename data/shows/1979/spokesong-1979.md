@@ -7,22 +7,22 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-02-24"
   opening: "1979-03-15"
-  closing: null
+  closing: "1979-05-20"
 counts:
-  previews: null
+  previews: 21
   performances: 77
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1979-03-15"
-      end: null
+      end: "1979-05-20"
       note: null
   pre_broadway:
     flagged: false
@@ -84,6 +84,14 @@ people:
       role: "composer"
       name: "Jimmy Kennedy"
       person_id: "55671"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Fay"
+      person_id: "105383"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
     - department: "direction"
       role: "director"
       name: "Kenneth Frankel"
@@ -94,6 +102,14 @@ people:
       person_id: "70446"
     - department: "direction"
       role: "circle in the square public relations director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Director"
+      name: "Kenneth Frankel"
+      person_id: "63340"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
       name: "Merle Debuskey"
       person_id: "78261"
     - department: "design"
@@ -112,15 +128,43 @@ people:
       role: "hair and wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+    - role: "Producer"
+      name: "The Long Wharf Theatre"
+      person_id: "pbp-thelongwharftheatre"
   crew:
     - role: "production stage manager"
       name: "Anne Keefe"
       person_id: "5847"
     - role: "stage manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "Production Stage Manager"
+      name: "Anne Keefe"
+      person_id: "5847"
+    - role: "Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
   orchestra: []
@@ -172,8 +216,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -199,7 +241,7 @@ sources:
 
 # Spokesong
 
-*Original production · opened 15 March 1979 at the Circle in the Square (Broadway), New York*
+*Original production · opened 15 March 1979 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -210,13 +252,14 @@ Spokesong, or The Common Wheel, usually shortened to Spokesong, is a play with m
 | Field | Value |
 | --- | --- |
 | Opened | 1979-03-15 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1979-02-24 |
+| Previews | 21 |
+| Closed | 1979-05-20 |
 | Performances | 77 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Circle in the Square Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -239,10 +282,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Tom Fay |
+| Musical Supervisor | Earl Shendell |
 | composer | Jimmy Kennedy |
 | musical supervisor | Earl Shendell |
 
@@ -250,6 +299,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Public Relations Director | Merle Debuskey |
+| Director | Kenneth Frankel |
 | casting director | Lynn Kressel |
 | circle in the square public relations director | Merle Debuskey |
 | director | Kenneth Frankel |
@@ -258,6 +309,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Walker |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | John McLain |
+| Scenic Design | Marjorie Kellogg |
 | costume designer | Bill Walker |
 | hair and wig designer | Paul Huntley |
 | lighting designer | John McLain |
@@ -267,6 +322,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Lynn Kressel |
+| Casting Consultant | Feuer &amp; Ritzer |
+| Company Manager | William Conn |
+| Press Representative | Leo Stern |
+| Producer | Circle in the Square, The Long Wharf Theatre |
 | advertising | Ash  LeDonne |
 | casting consultant | Feuer  Ritzer |
 | company manager | William Conn |
@@ -277,6 +338,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Anne Keefe |
+| Stage Manager | James Bernardi |
 | production stage manager | Anne Keefe |
 | stage manager | James Bernardi |
 
@@ -288,6 +351,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Cycle Coach | John Jenack |
+| Lyrics | Stewart Parker |
+| Music | Jimmy Kennedy |
+| Photographer | Martha Swope |
+| Pianist | Tom Fay |
+| Writer | Stewart Parker |
 | playwright | Stewart Parker |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -316,8 +385,6 @@ Spokesong is set in two time periods. The first time period is 1970s Belfast,  w
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

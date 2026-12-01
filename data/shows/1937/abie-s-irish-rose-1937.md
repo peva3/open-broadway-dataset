@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-05-12"
-  closing: null
+  closing: "1937-06-01"
 counts:
   previews: null
   performances: 46
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1937-05-12"
-      end: null
+      end: "1937-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Solomon Levy"
+      performer: "Alfred Henri White"
+      person_id: "2966"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,11 +143,22 @@ people:
       role: "director (staging)"
       name: "Anne Nichols"
       person_id: "5889"
+    - department: "direction"
+      role: "Staging"
+      name: "Anne Nichols"
+      person_id: "5889"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
+  producers:
+    - role: "Producer"
+      name: "Anne Nichols"
+      person_id: "5889"
   crew: []
   orchestra: []
   replacements: []
@@ -176,7 +194,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -214,12 +231,13 @@ Abie's Irish Rose is a popular comedy by Anne Nichols, which premiered in 1922. 
 | --- | --- |
 | Opened | 1937-05-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-06-01 |
 | Performances | 46 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -243,12 +261,17 @@ No pre-Broadway engagement recorded.
 | Patrick Murphy | Billy Fay |
 | Rosemary Murphy | Marian Shockley |
 | Solomon Levy | Alfred H White |
+| Solomon Levy | Alfred Henri White |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -258,17 +281,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anne Nichols |
 | director (staging) | Anne Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Anne Nichols |
 
 ## Stage Crew
 
@@ -282,6 +309,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Anne Nichols |
 | playwright | Anne Nichols |
 
 ## Box Office
@@ -309,7 +337,6 @@ There have been some variations of the plot, as to setting, or how the character
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

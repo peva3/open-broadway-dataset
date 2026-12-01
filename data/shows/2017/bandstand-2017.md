@@ -14,7 +14,7 @@ dates:
   closing: "2017-09-17"
 counts:
   previews: null
-  performances: 0
+  performances: 167
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -212,7 +212,203 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. June Adams"
+      performer: "Beth Leavel"
+      person_id: "10312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joey Pero"
+      person_id: "pbp-joeypero"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Simpson"
+      performer: "Joe Carroll"
+      person_id: "56268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davy Zlatic"
+      performer: "Brandon J Ellis"
+      person_id: "12655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Campbell"
+      performer: "James Nathan Hopkins"
+      person_id: "51958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wayne Wright"
+      performer: "Geoff Packard"
+      person_id: "38174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean Ann Ryan; Production Assistant; Ensemble"
+      performer: "Mary Callanan"
+      person_id: "75645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom; Ensemble"
+      performer: "Max Clayton"
+      person_id: "77310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betsy; Ensemble"
+      performer: "Andrea Dotto"
+      person_id: "4574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Jackson; Ensemble"
+      performer: "Ryan Kasprzak"
+      person_id: "97537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Entertainment Director; Ensemble"
+      performer: "Morgan Marcell"
+      person_id: "81804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver; Ensemble"
+      performer: "Drew McVety"
+      person_id: "25827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al; James Haupt; Ensemble"
+      performer: "Kevyn Morrow"
+      person_id: "63734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jo; Ensemble"
+      performer: "Jessica Lea Patty"
+      person_id: "55177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andre Baruch; Ensemble"
+      performer: "Jonathan Shew"
+      person_id: "59198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger Cohen; Ensemble"
+      performer: "Ryan VanDenBoom"
+      person_id: "97568"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Nick Radel; Wayne Wright"
+      performer: "Patrick Connaghan"
+      person_id: "87161"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Davy Zlatic; Nick Radel; Johnny Simpson"
+      performer: "Matt Cusack"
+      person_id: "76565"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Davy Zlatic"
+      performer: "Marc A Heitzman"
+      person_id: "71975"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Jimmy Campbell"
+      performer: "Andrew Leggieri"
+      person_id: "4746"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Julia Trojan"
+      performer: "Becca Petersen"
+      person_id: "8965"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Mindy Wallace"
+      person_id: "80232"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kevin Worley"
+      person_id: "63730"
+      covers: null
+      start: null
+      end: null
+    - character: "Julia Trojan"
+      performer: "Jessica Lea Patty"
+      person_id: "55177"
+      covers: null
+      start: null
+      end: null
+    - character: "Donny Novitski"
+      performer: "Max Clayton"
+      person_id: "77310"
+      covers: null
+      start: null
+      end: null
+    - character: "Donny Novitski; Jimmy Campbell"
+      performer: "Jonathan Shew"
+      person_id: "59198"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. June Adams"
+      performer: "Mary Callanan"
+      person_id: "75645"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. June Adams"
+      performer: "Erica Mansfield"
+      person_id: "31305"
+      covers: null
+      start: null
+      end: null
+    - character: "Wayne Wright"
+      performer: "Keven Quillon"
+      person_id: "63578"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnny Simpson"
+      performer: "Ryan VanDenBoom"
+      person_id: "97568"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -232,6 +428,46 @@ people:
       role: "co-orchestrator, music supervisor and music arranger"
       name: "Greg Anthony Rassen"
       person_id: "41873"
+    - department: "music"
+      role: "Conductor"
+      name: "Fred Lassen"
+      person_id: "36510"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matthew Antonio Perri"
+      person_id: "pbp-matthewantonioperri"
+    - department: "music"
+      role: "Conductor"
+      name: "Matthew Antonio Perri"
+      person_id: "pbp-matthewantonioperri"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matt Hinkley"
+      person_id: "76587"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Greg Anthony Rassen"
+      person_id: "41873"
+    - department: "music"
+      role: "Co-Orchestrator"
+      name: "Greg Anthony Rassen"
+      person_id: "41873"
+    - department: "music"
+      role: "Arranger"
+      name: "Greg Anthony Rassen"
+      person_id: "41873"
+    - department: "music"
+      role: "Music Director"
+      name: "Fred Lassen"
+      person_id: "36510"
+    - department: "music"
+      role: "Co-Orchestrator"
+      name: "Bill Elliott"
+      person_id: "11116"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "David Kreppel"
+      person_id: "21933"
     - department: "direction"
       role: "director and choreographer"
       name: "Andy Blankenbuehler"
@@ -240,6 +476,26 @@ people:
       role: "associate choreographer"
       name: "Mark Stuart"
       person_id: "74813"
+    - department: "direction"
+      role: "Director"
+      name: "Andy Blankenbuehler"
+      person_id: "4859"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Andy Blankenbuehler"
+      person_id: "4859"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lindsey Hope Pearlman"
+      person_id: "pbp-lindseyhopepearlman"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Mark Stuart"
+      person_id: "74813"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jaime Verazin"
+      person_id: "51081"
     - department: "design"
       role: "scenic designer"
       name: "David Korins"
@@ -252,6 +508,62 @@ people:
       role: "costume designer"
       name: "Paloma Young"
       person_id: "86588"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paloma Young"
+      person_id: "86588"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Wig, Hair and Makeup Design"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Wig, Hair and Makeup Design"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tina McCartney"
+      person_id: "pbp-tinamccartney"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Martin Schnellinger"
+      person_id: "pbp-martinschnellinger"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jamie Roderick"
+      person_id: "pbp-jamieroderick"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Brandon Bagwell"
+      person_id: "pbp-brandonbagwell"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jessica Paz"
+      person_id: "55191"
+    - department: "design"
+      role: "Associate Hair/Makeup Design"
+      name: "Brittany Hartman"
+      person_id: "13025"
   producers:
     - role: "associate producer"
       name: "Paper Mill Playhouse"
@@ -259,9 +571,154 @@ people:
     - role: "producer"
       name: "Tom Smedes"
       person_id: "105618"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Tom Smedes"
+      person_id: "105618"
+    - role: "Producer"
+      name: "Gabrielle Palitz"
+      person_id: "pbp-gabriellepalitz"
+    - role: "Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Producer"
+      name: "Tom Kirdahy"
+      person_id: "pbp-tomkirdahy"
+    - role: "Producer"
+      name: "Roger Horchow"
+      person_id: "95395"
+    - role: "Producer"
+      name: "Peter Stern"
+      person_id: "89438"
+    - role: "Producer"
+      name: "Michael Palitz"
+      person_id: "pbp-michaelpalitz"
+    - role: "Producer"
+      name: "Jane Dubin"
+      person_id: "pbp-janedubin"
+    - role: "Producer"
+      name: "David Lyons"
+      person_id: "pbp-davidlyons"
+    - role: "Producer"
+      name: "Sarah Perot"
+      person_id: "pbp-sarahperot"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "James &amp; Catherine Berges"
+      person_id: "pbp-jamesampcatherineberges"
+    - role: "Producer"
+      name: "Jeremiah J. Harris &amp; Darren P. Deverna"
+      person_id: "pbp-jeremiahjharrisampdarrenpdeverna"
+    - role: "Producer"
+      name: "Jeff &amp; Ellen Adler"
+      person_id: "pbp-jeffampellenadler"
+    - role: "Producer"
+      name: "Nancy &amp; Randy Best"
+      person_id: "pbp-nancyamprandybest"
+    - role: "Producer"
+      name: "Deep End Productions"
+      person_id: "pbp-deependproductions"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Terry D. Loftis/Scott D. Huffman"
+      person_id: "pbp-terrydloftisscottdhuffman"
+    - role: "Producer"
+      name: "Independent Presenters Network/Charles &amp; Lisa Siegel"
+      person_id: "pbp-independentpresentersnetworkcharlesamplisasiegel"
+    - role: "Producer"
+      name: "Rosie Gunther McCooe/J. Scott &amp; Sylvia G. Bechtel"
+      person_id: "pbp-rosiegunthermccooejscottampsylviagbechtel"
+    - role: "Producer"
+      name: "Roy Putrino/Heather Shields"
+      person_id: "pbp-royputrinoheathershields"
+    - role: "Producer"
+      name: "Diane &amp; John Kalishman/Alison &amp; John Ferring"
+      person_id: "pbp-dianeampjohnkalishmanalisonampjohnferring"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Sammy Lopez"
+      person_id: "pbp-sammylopez"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
+    - role: "Stage Manager"
+      name: "Julia P Jones"
+      person_id: "61008"
+    - role: "Assistant Stage Manager"
+      name: "Colyn W. Fiendel"
+      person_id: "pbp-colynwfiendel"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Fred Lassen"
+      person_id: "36510"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Matthew Antonio Perri"
+      person_id: "pbp-matthewantonioperri"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Vito Chiavuzzo"
+      person_id: "pbp-vitochiavuzzo"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Harry Hassell"
+      person_id: "pbp-harryhassell"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Greg Riley"
+      person_id: "pbp-gregriley"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Walsh"
+      person_id: "58778"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Nicholas Marchione"
+      person_id: "84591"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jeff Caswell"
+      person_id: "54152"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Michael Boscarino"
+      person_id: "78482"
+      chair: null
+    - instrument: "Drums"
+      performer: "Adam Wolfe"
+      person_id: "pbp-adamwolfe"
+      chair: null
+    - instrument: "Keyboards/Guitar"
+      performer: "Matt Hinkley"
+      person_id: "76587"
+      chair: null
+    - instrument: "Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Carleigh Bettiol"
+      person_id: "14448"
+      character: "Ensemble; Jo"
+    - role: "Replacement Performer"
+      name: "Ryan VanDenBoom"
+      person_id: "97568"
+      character: "Serviceman 1"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-04-02"
@@ -445,12 +902,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -490,8 +944,9 @@ The original production of Bandstand, directed by Andy Blankenbuehler and starri
 | --- | --- |
 | Opened | 2017-04-26 |
 | Previewed from | 2017-03-31 |
+| Previews | unknown |
 | Closed | 2017-09-17 |
-| Performances | unknown |
+| Performances | 167 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Bernard B. Jacobs Theatre, New York |
@@ -505,7 +960,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Al; James Haupt; Ensemble | Kevyn Morrow |
+| Andre Baruch; Ensemble | Jonathan Shew |
 | Bass | Brandon James Ellis |
+| Betsy; Ensemble | Andrea Dotto |
+| Davy Zlatic | Brandon J Ellis |
 | Donny Novitski | Corey Cott |
 | Drums | Joe Carroll |
 | Ensemble | Drew McVety |
@@ -520,28 +979,69 @@ No pre-Broadway engagement recorded.
 | Ensemble | Morgan Marcell |
 | Ensemble | Ryan Kasprzak |
 | Ensemble | Ryan VanDenBoom |
+| Entertainment Director; Ensemble | Morgan Marcell |
+| Jean Ann Ryan; Production Assistant; Ensemble | Mary Callanan |
+| Jimmy Campbell | James Nathan Hopkins |
+| Jo; Ensemble | Jessica Lea Patty |
+| Johnny Simpson | Joe Carroll |
 | Julia Trojan | Laura Osnes |
+| Mr. Jackson; Ensemble | Ryan Kasprzak |
 | Mrs. Adams | Beth Leavel |
+| Mrs. June Adams | Beth Leavel |
 | Nick Radel | Alex Bender |
+| Oliver; Ensemble | Drew McVety |
 | Performer | Andrew Leggieri |
 | Performer | Marc A Heitzman |
 | Performer | Matt Cusack |
 | Performer | Mindy Wallace |
 | Performer | Patrick Connaghan |
 | Performer | Becca Petersen |
+| Roger Cohen; Ensemble | Ryan VanDenBoom |
 | Sax | James Nathan Hopkins |
+| Tom; Ensemble | Max Clayton |
 | Trombone | Geoff Packard |
+| Unnamed role | Joey Pero |
+| Wayne Wright | Geoff Packard |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Donny Novitski | Max Clayton | Understudy/Swing |
+| Donny Novitski; Jimmy Campbell | Jonathan Shew | Understudy/Swing |
+| Johnny Simpson | Ryan VanDenBoom | Understudy/Swing |
+| Julia Trojan | Jessica Lea Patty | Understudy/Swing |
+| Mrs. June Adams | Erica Mansfield | Understudy/Swing |
+| Mrs. June Adams | Mary Callanan | Understudy/Swing |
+| Swing | Kevin Worley | Understudy/Swing |
+| Swing | Mindy Wallace | Understudy/Swing |
+| Swing; Davy Zlatic | Marc A Heitzman | Understudy/Swing |
+| Swing; Davy Zlatic; Nick Radel; Johnny Simpson | Matt Cusack | Understudy/Swing |
+| Swing; Jimmy Campbell | Andrew Leggieri | Understudy/Swing |
+| Swing; Julia Trojan | Becca Petersen | Understudy/Swing |
+| Swing; Nick Radel; Wayne Wright | Patrick Connaghan | Understudy/Swing |
+| Wayne Wright | Keven Quillon | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Jo | Carleigh Bettiol | Replacement Performer |
+| Serviceman 1 | Ryan VanDenBoom | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Arranger | Greg Anthony Rassen |
+| Associate Conductor | Matt Hinkley, Matthew Antonio Perri |
+| Co-Orchestrator | Bill Elliott, Greg Anthony Rassen |
+| Conductor | Fred Lassen, Matthew Antonio Perri |
+| Music Director | Fred Lassen |
+| Music Supervisor | Greg Anthony Rassen |
+| Vocal Arrangements | David Kreppel |
 | co-orchestrator | Bill Elliott |
 | co-orchestrator, music supervisor and music arranger | Greg Anthony Rassen |
 | musical director and conductor | Fred Lassen |
@@ -551,6 +1051,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Jaime Verazin |
+| Assistant Director | Lindsey Hope Pearlman |
+| Associate Choreographer | Mark Stuart |
+| Choreographer | Andy Blankenbuehler |
+| Director | Andy Blankenbuehler |
 | associate choreographer | Mark Stuart |
 | director and choreographer | Andy Blankenbuehler |
 
@@ -558,6 +1063,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Brandon Bagwell |
+| Assistant Scenic Designer | Rod Lemmond |
+| Associate Costume Designer | Martin Schnellinger, Tina McCartney |
+| Associate Hair/Makeup Design | Brittany Hartman |
+| Associate Lighting Designer | Jamie Roderick |
+| Associate Scenic Designer | Amanda Stephens |
+| Associate Sound Designer | Jessica Paz |
+| Costume Design | Paloma Young |
+| Lighting Design | Jeff Croiter |
+| Scenic Design | David Korins |
+| Sound Design | Nevin Steinberg |
+| Wig, Hair and Makeup Design | Dave Bova, J Jared Janas |
 | costume designer | Paloma Young |
 | lighting designer | Jeff Croiter |
 | scenic designer | David Korins |
@@ -566,22 +1083,56 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Zak Jacobs |
+| Associate Producer | Sammy Lopez |
+| Casting | Lindsay Levine, The TRC Company |
+| Company Manager | Katie Pope, Lizbeth Cone |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Joe Perrotta, Melissa Cohen |
+| Producer | David Lyons, Deep End Productions, Diane &amp; John Kalishman/Alison &amp; John Ferring, Gabrielle Palitz, Independent Presenters Network/Charles &amp; Lisa Siegel, James &amp; Catherine Berges, James L Nederlander, Jane Dubin, Jeff &amp; Ellen Adler, Jeremiah J. Harris &amp; Darren P. Deverna, Michael Palitz, Nancy &amp; Randy Best, Patty Baker, Peter Stern, Roger Horchow, Rosie Gunther McCooe/J. Scott &amp; Sylvia G. Bechtel, Roy Putrino/Heather Shields, Sarah Perot, Terry D. Loftis/Scott D. Huffman, Terry Schnuck, The Shubert Organization, Tom Kirdahy, Tom Smedes |
 | associate producer | Paper Mill Playhouse |
 | casting | Tara Rubin Casting |
 | producer | Tom Smedes |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Colyn W. Fiendel |
+| Production Stage Manager | Mark Dobrow |
+| Stage Manager | Julia P Jones |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Raymond Kilday |
+| Drums | Adam Wolfe |
+| Keyboard Programmer | Randy Cohen |
+| Keyboards | Fred Lassen, Matthew Antonio Perri |
+| Keyboards/Guitar | Matt Hinkley |
+| Reeds | Greg Riley, Harry Hassell, Vito Chiavuzzo |
+| Trombone | Jeff Caswell, Michael Boscarino |
+| Trumpet | John Walsh, Nicholas Marchione |
+| Violin/Viola | Sylvia D'Avanzo |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Kevin Worley |
+| Book | Richard Oberacker, Rob Taylor |
+| Dance Captain | Marc A Heitzman |
+| Lyrics | Richard Oberacker, Rob Taylor |
+| Music | Richard Oberacker |
+| Music Coordinator | Howard Joines |
+| Music Copying | Alden Terry, Emily Grishman Music Preparation |
+| Produced in association with | Paper Mill Playhouse |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Jeremy Daniel |
+| Social Media Manager | Marathon Digital |
 | lyrics and book | Robert Taylor |
 | music | Richard Oberacker |
 | music coordinator | Howard Joines |
@@ -629,13 +1180,9 @@ With renewed determination that ("Nobody") tells them 'no', the Band begins play
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

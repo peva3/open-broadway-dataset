@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1927-02-01"
       end: null
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Peanuts"
+      performer: "Warren McCullom"
+      person_id: "109530"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,8 +101,18 @@ people:
       role: "director (staging)"
       name: "George Cukor"
       person_id: "38559"
+    - department: "direction"
+      role: "Staging"
+      name: "George Cukor"
+      person_id: "38559"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -156,7 +173,7 @@ sources:
 
 # The Dark
 
-*Original play · opened 01 February 1927 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 01 February 1927 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -164,11 +181,12 @@ sources:
 | --- | --- |
 | Opened | 1927-02-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -184,6 +202,7 @@ No pre-Broadway engagement recorded.
 | Hopkins | Walter Colligan |
 | Nicholas Trask | Stanley Logan |
 | Peanuts | Warren McCollum |
+| Peanuts | Warren McCullom |
 | Rita Landers | Ann Andrews |
 | Sue Maddox | Julia Hoyt |
 | Vonnie Wallace | Saxon Kling |
@@ -194,6 +213,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +225,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Cukor |
 | director (staging) | George Cukor |
 
 ## Design
@@ -212,6 +236,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman, William A Brady |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -226,6 +251,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Martin Brown |
 | playwright | Martin Brown |
 
 ## Box Office

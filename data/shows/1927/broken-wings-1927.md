@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-12-08"
-  closing: null
+  closing: "1927-12-31"
 counts:
   previews: null
   performances: 17
@@ -22,7 +22,7 @@ venues:
     - name: "Manhattan Opera House"
       city: "New York"
       start: "1927-12-08"
-      end: null
+      end: "1927-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -115,8 +115,15 @@ people:
       role: "director"
       name: "Hector C Quiroga"
       person_id: "44899"
+    - department: "direction"
+      role: "Director"
+      name: "Hector C Quiroga"
+      person_id: "44899"
   producers:
     - role: "producer"
+      name: "Camilla Quiroga"
+      person_id: "14070"
+    - role: "Producer"
       name: "Camilla Quiroga"
       person_id: "14070"
   crew: []
@@ -155,7 +162,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +191,13 @@ sources:
 | --- | --- |
 | Opened | 1927-12-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-12-31 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Manhattan Opera House, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +237,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hector C Quiroga |
 | director | Hector C Quiroga |
 
 ## Design
@@ -236,6 +248,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Camilla Quiroga |
 | producer | Camilla Quiroga |
 
 ## Stage Crew
@@ -250,6 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Emilio Berisso |
 | playwright | Emilio Berisso |
 
 ## Box Office
@@ -270,7 +284,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

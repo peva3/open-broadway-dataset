@@ -87,12 +87,23 @@ people:
       role: "director (staging)"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Staging"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "George Kondolf"
+      person_id: "38976"
+    - role: "Producer"
       name: "George Kondolf"
       person_id: "38976"
   crew: []
@@ -161,6 +172,7 @@ sources:
 | --- | --- |
 | Opened | 1935-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 25 |
 | Intermissions | 0 |
@@ -190,6 +202,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -198,18 +214,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Joshua Logan |
 | director (staging) | Joshua Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George Kondolf |
 | producer | George Kondolf |
 
 ## Stage Crew
@@ -224,6 +243,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Patrick |
 | playwright | John Patrick |
 
 ## Box Office

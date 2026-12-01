@@ -13,8 +13,8 @@ dates:
   opening: "2011-03-31"
   closing: "2011-07-03"
 counts:
-  previews: null
-  performances: 0
+  previews: 23
+  performances: 108
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -107,12 +107,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Iraqi Man; Uday"
+      performer: "Hrach Titizian"
+      person_id: "47586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hadia; Iraqi Teenager"
+      performer: "Sheila Vand"
+      person_id: "99658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arabic Vocals; Iraqi Woman; Leper"
+      performer: "Necar Zadegan"
+      person_id: "84026"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hadia; Iraqi Teenager; Iraqi Woman; Leper"
+      performer: "Hend Ayoub"
+      person_id: "45872"
+      covers: null
+      start: null
+      end: null
+    - character: "Kev; Tom"
+      performer: "Corey Brill"
+      person_id: "19742"
+      covers: null
+      start: null
+      end: null
+    - character: "Iraqi Man; Musa; Uday"
+      performer: "Daoud Heidami"
+      person_id: "21229"
+      covers: null
+      start: null
+      end: null
+    - character: "Tiger"
+      performer: "Sherman Howard"
+      person_id: "99791"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (original music)"
+      name: "Kathryn Bostic"
+      person_id: "62585"
+    - department: "music"
+      role: "Composer"
       name: "Kathryn Bostic"
       person_id: "62585"
     - department: "direction"
@@ -123,6 +172,26 @@ people:
       role: "assistant director"
       name: "Timothy Koch"
       person_id: "105075"
+    - department: "direction"
+      role: "Director"
+      name: "Moisés Kaufman"
+      person_id: "81481"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Timothy Koch"
+      person_id: "105075"
+    - department: "direction"
+      role: "Original Fight Director"
+      name: "Bobby C. King"
+      person_id: "pbp-bobbycking"
+    - department: "direction"
+      role: "Center Theatre Group Artistic Director"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - department: "direction"
+      role: "Center Theatre Group Managing Director"
+      name: "Charles Dillingham"
+      person_id: "16177"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -159,10 +228,84 @@ people:
       role: "associate sound designer"
       name: "Jason Crystal"
       person_id: "53112"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Design"
+      name: "Cricket S Myers"
+      person_id: "20033"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Heather Graff"
+      person_id: "44858"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ben Pilat"
+      person_id: "9271"
+    - department: "design"
+      role: "Make-Up Special Effects"
+      name: "Adam Bailey"
+      person_id: "754"
   producers:
     - role: "producer"
       name: "Brian Zeilinger"
       person_id: "12972"
+    - role: "Producer"
+      name: "Robyn Goodman"
+      person_id: "pbp-robyngoodman"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Jeffrey Seller"
+      person_id: "54348"
+    - role: "Producer"
+      name: "Sander Jacobs"
+      person_id: "pbp-sanderjacobs"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Burnt Umber Productions"
+      person_id: "13526"
+    - role: "Producer"
+      name: "Zeilinger Productions"
+      person_id: "112536"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Stephen Kocis"
+      person_id: "101314"
+    - role: "Producer"
+      name: "Walter Grossman"
+      person_id: "pbp-waltergrossman"
   crew:
     - role: "stage manager"
       name: "Alex Lyu Volckhausen"
@@ -170,6 +313,12 @@ people:
     - role: "production stage manager"
       name: "Beverly Jenkins"
       person_id: "10941"
+    - role: "Production Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Stage Manager"
+      name: "Alex Lyu Volckhausen"
+      person_id: "2514"
   orchestra: []
   replacements: []
 box_office:
@@ -302,7 +451,7 @@ awards:
     result: "nominated"
     recipient: "David Lander"
     recipient_type: "person"
-    person_id: null
+    person_id: "21954"
     productions:
       - "Bengal Tiger at the Baghdad Zoo"
     production_ids:
@@ -330,10 +479,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -373,8 +520,9 @@ The back of the book gives a synopsis: "The lives of two American Marines and an
 | --- | --- |
 | Opened | 2011-03-31 |
 | Previewed from | 2011-03-11 |
+| Previews | 23 |
 | Closed | 2011-07-03 |
-| Performances | unknown |
+| Performances | 108 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Richard Rodgers Theatre, New York |
@@ -388,7 +536,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Arabic Vocals; Iraqi Woman; Leper | Necar Zadegan |
 | Hadia | Sheila Vand |
+| Hadia; Iraqi Teenager | Sheila Vand |
+| Iraqi Man; Uday | Hrach Titizian |
 | Kev | Brad Fleischer |
 | Leper | Hend Ayoub |
 | Leper | Necar Zadegan |
@@ -404,18 +555,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hadia; Iraqi Teenager; Iraqi Woman; Leper | Hend Ayoub | Understudy/Swing |
+| Iraqi Man; Musa; Uday | Daoud Heidami | Understudy/Swing |
+| Kev; Tom | Corey Brill | Understudy/Swing |
+| Tiger | Sherman Howard | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Kathryn Bostic |
 | composer (original music) | Kathryn Bostic |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Timothy Koch |
+| Center Theatre Group Artistic Director | Michael Ritchie |
+| Center Theatre Group Managing Director | Charles Dillingham |
+| Director | Moisés Kaufman |
+| Original Fight Director | Bobby C. King |
 | assistant director | Timothy Koch |
 | director | Moisés Kaufman |
 
@@ -423,6 +589,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ben Pilat |
+| Associate Costume Designer | Jacob A Climer |
+| Associate Lighting Designer | Heather Graff |
+| Associate Scenic Designer | Brett J Banakis |
+| Associate Sound Designer | Jason Crystal |
+| Costume Design | David Zinn |
+| Lighting Design | David Lander |
+| Make-Up Special Effects | Adam Bailey |
+| Scenic Design | Derek McLane |
+| Sound Design | ACME Sound Partners, Cricket S Myers |
 | assistant lighting designer | Ben Pilat |
 | assistant scenic designer | Brett J Banakis |
 | associate costume designer | Jacob A Climer |
@@ -437,6 +613,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Melcap Casting |
+| Company Manager | Lizbeth Cone |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Original Casting | Bonnie Grisan |
+| Press Representative | Dale R. Heller, Sam Rudy |
+| Producer | Burnt Umber Productions, Center Theatre Group, Jeffrey Seller, Kevin McCollum, Robyn Goodman, Ruth Hendel, Sander Jacobs, Stephen Kocis, Walter Grossman, Zeilinger Productions |
 | advertising | Inc. Spotco |
 | casting | Bonnie Grisan |
 | company manager | Lizbeth Cone |
@@ -449,6 +632,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Beverly Jenkins |
+| Stage Manager | Alex Lyu Volckhausen |
 | production stage manager | Beverly Jenkins |
 | stage manager | Alex Lyu Volckhausen |
 
@@ -460,6 +645,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Fight Direction | Ron Piretti |
+| Developed at | Lark Play Development Center |
+| Fight Captain | Brad Fleischer |
+| General Management | RichardsCliman Inc |
+| Photographer | Carol Rosegg |
+| Playwright | Rajiv Joseph |
+| Production/Technical Supervisor | Brian Lynch, Theatretech, Inc. |
+| World Premiere Originally Produced by | Center Theatre Group |
 | playwright | Rajiv Joseph |
 | production photographer | Carol Rosegg |
 | technical supervisor | Brian Lynch |
@@ -507,12 +700,9 @@ The rest of the play goes on with the ghosts of the dead characters haunting and
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

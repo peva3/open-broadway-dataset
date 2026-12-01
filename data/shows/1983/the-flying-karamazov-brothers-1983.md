@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-04-30"
   opening: "1983-05-10"
   closing: "1983-06-12"
 counts:
-  previews: null
+  previews: 12
   performances: 47
   intermissions: 0
 runtime_minutes: null
@@ -72,6 +72,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performing Cat"
+      performer: "Flutter"
+      person_id: "pbp-flutter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fyodor"
+      performer: "Timothy Furst"
+      person_id: "105055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performing Cat"
+      performer: "Wow"
+      person_id: "pbp-wow"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -88,6 +109,22 @@ people:
       role: "sound designer"
       name: "Robert Kerzman"
       person_id: "94346"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Kerzman"
+      person_id: "94346"
   producers:
     - role: "associate producer"
       name: "Harold Thau"
@@ -95,6 +132,18 @@ people:
     - role: "producer"
       name: "Mace Neufeld"
       person_id: "71179"
+    - role: "Producer"
+      name: "Mace Neufeld"
+      person_id: "71179"
+    - role: "Producer"
+      name: "Viacom International Inc."
+      person_id: "pbp-viacominternationalinc"
+    - role: "Associate Producer"
+      name: "Harold Thau"
+      person_id: "43450"
+    - role: "Associate Producer"
+      name: "Robert Courson"
+      person_id: "93919"
   crew:
     - role: "stage manager"
       name: "Amy Richards"
@@ -102,6 +151,15 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Amy Richards"
+      person_id: "4423"
+    - role: "Assistant Stage Manager"
+      name: "Glenn Neufeld"
+      person_id: "pbp-glennneufeld"
   orchestra: []
   replacements: []
 box_office:
@@ -136,7 +194,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -173,7 +230,8 @@ The "brothers" took their act's name from the Fyodor Dostoevsky novel The Brothe
 | Field | Value |
 | --- | --- |
 | Opened | 1983-05-10 |
-| Previewed from | — |
+| Previewed from | 1983-04-30 |
+| Previews | 12 |
 | Closed | 1983-06-12 |
 | Performances | 47 |
 | Intermissions | 0 |
@@ -192,8 +250,11 @@ No pre-Broadway engagement recorded.
 | Alyosha | Randy Nelson |
 | Dmitri | Paul David Magid |
 | Fyodor | Timothy Daniel Furst |
+| Fyodor | Timothy Furst |
 | Ivan | Howard Jay Patterson |
 | Performing Cat | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performing Cat | Flutter |
+| Performing Cat | Wow |
 | Smerdyakov | Sam Williams |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -201,6 +262,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -214,6 +279,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Robert Fletcher |
+| Sound Design | Robert Kerzman |
 | costume designer | Robert Fletcher |
 | lighting designer | Marc B Weiss |
 | sound designer | Robert Kerzman |
@@ -222,6 +291,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Fred Golden, Scott H. Mauro |
+| Assistant Company Manager | Kerrin K Clark |
+| Associate Producer | Harold Thau, Robert Courson |
+| Company Manager | Leonard Soloway |
+| General Manager | Richard Horner Associates, Ltd. |
+| General Press Representative | Henry Luhrman Associates |
+| Press Representative | Keith Sherman, Kevin P McAnarney, Terry M. Lilly |
+| Producer | Mace Neufeld, Viacom International Inc. |
 | advertising | Scott Mauro |
 | assistant company manager | Kerrin K Clark |
 | associate producer | Harold Thau |
@@ -235,6 +312,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Glenn Neufeld |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Amy Richards |
 | production stage manager | Phil Friedman |
 | stage manager | Amy Richards |
 
@@ -246,6 +326,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Contractor | John Monaco |
+| Music to "Ivan's Antique Store" and "The Chumleighland March" | Thaddeus Spae |
+| Musician | Alec Willows, Bud Chase, Douglas Wieselman, Gina Leishman, Mike Van Liew |
+| Other Music | Douglas Wieselman |
+| Public Relations Consultant | Zarem Inc. |
 | assistant to mr. fletcher | David Sackeroff |
 | assistant to mr. weiss | Susan A White |
 | music contractor | John Monaco |
@@ -271,7 +356,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

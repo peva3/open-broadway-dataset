@@ -168,14 +168,25 @@ people:
       role: "musical director"
       name: "Robert Hood Bowers"
       person_id: "94257"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Hood Bowers"
+      person_id: "94257"
     - department: "direction"
       role: "director (staging)"
+      name: "RH Burnside"
+      person_id: "90787"
+    - department: "direction"
+      role: "Staging"
       name: "RH Burnside"
       person_id: "90787"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -251,6 +262,7 @@ It was revived on Broadway in 1934 with Louise Kirtland as Jane McMurray.
 | --- | --- |
 | Opened | 1934-05-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-06-02 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -291,10 +303,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Robert Hood Bowers |
 | lyricist | Henry Blossom |
 | musical director | Robert Hood Bowers |
 
@@ -302,6 +319,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | RH Burnside |
 | director (staging) | RH Burnside |
 
 ## Design
@@ -312,6 +330,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -324,7 +343,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| "Our Wives" adapted from "Jugendfreude" | Ludwig Fulda |
+| Book | Henry Blossom |
+| From "Our Wives" by | Frank Mandel, Helen Craft |
+| Gowns | Ernest Schrapps |
+| Lyrics | Henry Blossom |
+| Music | Victor Herbert |
 
 ## Box Office
 

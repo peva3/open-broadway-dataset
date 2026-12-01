@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1945-05-24"
       end: "1945-06-23"
@@ -310,6 +310,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cherub; Ensemble"
+      performer: "Georgia Ann Timmons"
+      person_id: "39688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gabriel"
+      performer: "William Dillard"
+      person_id: "110499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Timmy"
+      performer: "Timothy Grace"
+      person_id: "105057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sarabelle"
+      performer: "Harriet Jackson"
+      person_id: "43558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Eulalia"
+      performer: "Joy Merrimore"
+      person_id: "60461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sherriff McDaniels"
+      performer: "Oscar Plante"
+      person_id: "86257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hector"
+      performer: "William C Smith"
+      person_id: "110339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherub; Ensemble"
+      performer: "Marliene Strong"
+      person_id: "74882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill; Ensemble"
+      performer: "Charles Welch"
+      person_id: "17136"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -330,6 +393,22 @@ people:
       role: "orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Conductor"
+      name: "Charles Sanford"
+      person_id: "16946"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "H Clay Warnick"
+      person_id: "42547"
+    - department: "music"
+      role: "Additional Vocal Arrangements"
+      name: "Rene deKnight"
+      person_id: "92171"
     - department: "direction"
       role: "choreographer"
       name: "Al White Jr."
@@ -338,6 +417,18 @@ people:
       role: "director (staging)"
       name: "Robert Ross"
       person_id: "94755"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Ross"
+      person_id: "94755"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Al White Jr."
+      person_id: "1709"
+    - department: "direction"
+      role: "Staging Assistant"
+      name: "Eva Jessye"
+      person_id: "32612"
     - department: "design"
       role: "scenic designer"
       name: "George Jenkins"
@@ -346,8 +437,23 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
+      name: "John J Wildberg"
+      person_id: "57825"
+    - role: "Producer"
       name: "John J Wildberg"
       person_id: "57825"
   crew: []
@@ -410,7 +516,7 @@ sources:
 
 # Memphis Bound!
 
-*Original musical · opened 24 May 1945 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 24 May 1945 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -422,11 +528,12 @@ Memphis Bound (usually styled Memphis Bound!) is a 1945 American musical based o
 | --- | --- |
 | Opened | 1945-05-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-06-23 |
 | Performances | 36 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -438,7 +545,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bill | Charles Welch |
+| Bill; Ensemble | Charles Welch |
 | Cherub | Georgia Ann Timmons |
+| Cherub; Ensemble | Georgia Ann Timmons |
+| Cherub; Ensemble | Marliene Strong |
 | Chloe | Ann Robinson |
 | Delta Rhythm Boy | Traverse Crawford |
 | Delta Rhythm Boy | Carl Jones |
@@ -465,6 +575,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Richard Reed |
 | Ensemble | Rodester Timmons |
 | Ensemble | Roy White |
+| Ensemble; Eulalia | Joy Merrimore |
+| Ensemble; Gabriel | William Dillard |
+| Ensemble; Hector | William C Smith |
+| Ensemble; Sarabelle | Harriet Jackson |
+| Ensemble; Sherriff McDaniels | Oscar Plante |
+| Ensemble; Timmy | Timothy Grace |
 | Eulalia | Joy Merrimore |
 | Gabriel | William Dillard |
 | Henny Paradise | Thelma Carpenter |
@@ -484,10 +600,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Vocal Arrangements | Rene deKnight |
+| Conductor | Charles Sanford |
+| Music Orchestrator | Don Walker |
+| Vocal Arrangements | H Clay Warnick |
 | conductor | Charles Sanford |
 | lyricist | Don Walker |
 | orchestrator | Don Walker |
@@ -497,6 +621,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Al White Jr. |
+| Staging | Robert Ross |
+| Staging Assistant | Eva Jessye |
 | choreographer | Al White Jr. |
 | director (staging) | Robert Ross |
 
@@ -504,6 +631,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Lucinda Ballard |
 | scenic designer | George Jenkins |
 
@@ -511,6 +641,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John J Wildberg |
 | producer | John J Wildberg |
 
 ## Stage Crew
@@ -525,6 +656,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Albert Wineman Barker, Sally Benson |
+| Dance Arrangements | Ted Royal |
+| Lyrics | Don Walker, H Clay Warnick |
+| Music | Don Walker, H Clay Warnick |
+| Production Supervisor | Vinton Freedley |
 | bookwriter | Sally Benson |
 
 ## Box Office

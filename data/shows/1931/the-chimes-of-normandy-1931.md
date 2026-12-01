@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-02"
-  closing: null
+  closing: "1931-11-14"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Erlanger's Theatre"
       city: "New York"
       start: "1931-11-02"
-      end: null
+      end: "1931-11-14"
       note: null
   pre_broadway:
     flagged: false
@@ -275,6 +275,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Suzanne; Ensemble"
+      performer: "Georgina Dieter"
+      person_id: "39821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanette; Ensemble"
+      performer: "Theo Van Tassell"
+      person_id: "104090"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -287,6 +301,10 @@ people:
       role: "composer"
       name: "Robert Planquette"
       person_id: "94672"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "art director"
       name: "Charles Baatz"
@@ -295,14 +313,25 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -339,7 +368,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -369,12 +397,13 @@ sources:
 | --- | --- |
 | Opened | 1931-11-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-14 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Erlanger's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -415,10 +444,12 @@ No pre-Broadway engagement recorded.
 | Henri | Edward Nell Jr. |
 | Jean Grenicheux | Roy Cropper |
 | Jeanne | Dhoris Delehante |
+| Nanette; Ensemble | Theo Van Tassell |
 | Notary | Robert Capron |
 | Serpolette | Vivian Hart |
 | Suzanne | Detmar Poppen |
 | Suzanne | Georgina Dieter |
+| Suzanne; Ensemble | Georgina Dieter |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -426,10 +457,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | composer | Robert Planquette |
 | musical director | Louis Kroll |
 
@@ -437,6 +473,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | art director | Charles Baatz |
 | director (staging) | Milton Aborn |
 
@@ -444,12 +481,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Civic Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -462,7 +501,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Art Direction | Charles Baatz |
+| Music | Robert Planquette |
+| Original French Libretto ("Les Cloches de Corneville") | Charles Gabet, Clairville |
 
 ## Box Office
 
@@ -482,7 +525,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

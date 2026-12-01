@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1942-10-07"
       end: "1943-06-26"
@@ -191,12 +191,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Charles Ellis"
+      person_id: "16250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ogden Miles"
+      person_id: "pbp-ogdenmiles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Walter Burke"
+      person_id: "108960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Glinka"
+      performer: "Martin Ritt"
+      person_id: "89529"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Lem Ward"
+      person_id: "65910"
+    - department: "direction"
+      role: "Director"
       name: "Lem Ward"
       person_id: "65910"
     - department: "design"
@@ -211,10 +243,25 @@ people:
       role: "costume designer"
       name: "Toni Ward"
       person_id: "105819"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Ward"
+      person_id: "105819"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Moe Hack"
+      person_id: "81456"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "assistant stage manager"
       name: "Beatrice Manley"
@@ -222,8 +269,28 @@ people:
     - role: "stage manager"
       name: "Ben Ross"
       person_id: "9283"
+    - role: "Stage Manager"
+      name: "Ben Ross"
+      person_id: "9283"
+    - role: "Assistant Stage Manager"
+      name: "Hanford R. Bettman"
+      person_id: "pbp-hanfordrbettman"
+    - role: "Assistant Stage Manager"
+      name: "Dorothea Freed"
+      person_id: "24804"
+    - role: "Assistant Stage Manager"
+      name: "Beatrice Manley"
+      person_id: "8837"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Richard McCracken"
+      person_id: "92973"
+      character: "A Guard"
+    - role: "Replacement Performer"
+      name: "Hanford R. Bettman"
+      person_id: "pbp-hanfordrbettman"
+      character: "Waiter"
 box_office:
   source: null
   first_week: null
@@ -280,7 +347,7 @@ sources:
 
 # The Eve of St. Mark
 
-*Original play · opened 07 October 1942 at the Cort Theatre (Broadway), New York*
+*Original play · opened 07 October 1942 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -292,11 +359,12 @@ The Eve of St Mark is a 1942 play by Maxwell Anderson set during World War II. I
 | --- | --- |
 | Opened | 1942-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-06-26 |
 | Performances | 307 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -321,6 +389,7 @@ No pre-Broadway engagement recorded.
 | Peter Feller | Stanley G Wood |
 | Private Francis Marion | James Monks |
 | Private Glinka | Martin Ritt |
+| Private Glinka | Martin Ritt |
 | Private Quizz West | William Prince |
 | Private Shevlin | David Pressman |
 | Private Thomas Mulveroy | Eddie O'Shea |
@@ -328,6 +397,9 @@ No pre-Broadway engagement recorded.
 | Sal Bird | Toni Favor |
 | Sergeant Kriven | Robert Williams |
 | Sergeant Ruby | George Mathews |
+| Unnamed role | Walter Burke |
+| Unnamed role | Charles Ellis |
+| Unnamed role | Ogden Miles |
 | Waiter | Charles Ellis |
 | Zip West | Clifford Carpenter |
 
@@ -337,6 +409,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Guard | Richard McCracken | Replacement Performer |
+| Waiter | Hanford R. Bettman | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -345,12 +424,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lem Ward |
 | director | Lem Ward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Toni Ward |
+| Lighting Design | Moe Hack |
+| Scenic Design | Howard Bay |
 | costume designer | Toni Ward |
 | lighting designer | Moe Hack |
 | scenic designer | Howard Bay |
@@ -359,6 +442,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Press Representative | Ben Kornzweig, William Fields |
+| Producer | The Playwrights' Company |
 | business manager | Victor Samrock |
 | press representative | Ben Kornzweig |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -367,6 +453,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Beatrice Manley, Dorothea Freed, Hanford R. Bettman |
+| Stage Manager | Ben Ross |
 | assistant stage manager | Beatrice Manley |
 | stage manager | Ben Ross |
 
@@ -378,6 +466,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maxwell Anderson |
 | playwright | Maxwell Anderson |
 
 ## Box Office

@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "St. James Theatre"
+      city: "New York"
+      start: "1956-11-15"
+      end: "1958-07-12"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "National Theatre"
-        city: "Washington"
-        start: "1956-11-15"
-        end: "1958-07-12"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -422,7 +422,234 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Daisy Mae"
+      performer: "Edie Adams"
+      person_id: "pbp-edieadams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wynne Miller"
+      person_id: "112173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "L'il Abner"
+      performer: "Peter Palmer"
+      person_id: "89372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Billie Hayes"
+      person_id: "11377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gen. Bullmoose"
+      performer: "Howard St John"
+      person_id: "47543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Moonbeam McSwine; Wife"
+      performer: "Carmen Alvarez"
+      person_id: "14601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Hairless Joe"
+      performer: "Chad Block"
+      person_id: "15763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crony; Dancer; Dr. Schleifitz; Romeo Scragg"
+      performer: "Marc Breaux"
+      person_id: "71984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Wife"
+      performer: "Pat Creighton"
+      person_id: "86781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel; President; Secretary; Singer; State Department Man"
+      performer: "Lanier Davis"
+      person_id: "64599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Wife"
+      performer: "Lillian D'Honau"
+      person_id: "67328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Wife"
+      performer: "Bonnie Evans"
+      person_id: "12411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Wife"
+      performer: "Hope Holiday"
+      person_id: "47240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clem Scragg; Radio Commentator; Singer"
+      performer: "James Hurst"
+      person_id: "51675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crony; Dancer; Dr. Krogmeyer"
+      performer: "Ralph Linn"
+      person_id: "91110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Government Man"
+      performer: "Richard Maitland"
+      person_id: "92944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crony; Radio Commentator; Secretary; Singer"
+      performer: "Jack Matthews"
+      person_id: "50473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crony; Radio Commentator; Secretary; Singer"
+      performer: "Robert McClure"
+      person_id: "94517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Lonesome Polecat"
+      performer: "Tony Mordente"
+      person_id: "105939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor Dawgmeat; Singer"
+      performer: "Oran Osburn"
+      person_id: "86105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel; Crony; Dancer; Dr. Smithborn; Secretary"
+      performer: "George Reeder"
+      person_id: "39301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alf Scragg; Singer"
+      performer: "Anthony Saverino"
+      person_id: "6260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Wife"
+      performer: "Deedee Wood"
+      person_id: "22781"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Pappy Yokum"
+      performer: "Bob Barry"
+      person_id: "11927"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Rasmussen T. Finsdale; Senator Phogbound"
+      performer: "Lanier Davis"
+      person_id: "64599"
+      covers: null
+      start: null
+      end: null
+    - character: "Stupefyin' Jones"
+      performer: "Lillian D'Honau"
+      person_id: "67328"
+      covers: null
+      start: null
+      end: null
+    - character: "Daisy Mae"
+      performer: "Joyce Gladmond"
+      person_id: "60513"
+      covers: null
+      start: null
+      end: null
+    - character: "Mammy Yokum"
+      performer: "Hope Holiday"
+      person_id: "47240"
+      covers: null
+      start: null
+      end: null
+    - character: "L'il Abner"
+      performer: "James Hurst"
+      person_id: "51675"
+      covers: null
+      start: null
+      end: null
+    - character: "Marryin' Sam; Senator Phogbound"
+      performer: "James J Jeffries"
+      person_id: "51692"
+      covers: null
+      start: null
+      end: null
+    - character: "Evil Eye Fleagle"
+      performer: "Robert Karl"
+      person_id: "94329"
+      covers: null
+      start: null
+      end: null
+    - character: "Available Jones"
+      performer: "Ralph Linn"
+      person_id: "91110"
+      covers: null
+      start: null
+      end: null
+    - character: "Earthquake McGoon; Gen. Bullmoose"
+      performer: "Oran Osburn"
+      person_id: "86105"
+      covers: null
+      start: null
+      end: null
+    - character: "Appassionata Von Climax"
+      performer: "Deedee Wood"
+      person_id: "22781"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -438,8 +665,20 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "direction"
       role: "director"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Choreographer"
       name: "Michael Kidd"
       person_id: "78848"
     - department: "design"
@@ -454,10 +693,31 @@ people:
       role: "assistant costume designer"
       name: "Stanley Simmons"
       person_id: "100956"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
   producers:
     - role: "producer"
       name: "Norman Panama"
       person_id: "85468"
+    - role: "Producer"
+      name: "Norman Panama"
+      person_id: "85468"
+    - role: "Producer"
+      name: "Melvin Frank"
+      person_id: "pbp-melvinfrank"
+    - role: "Producer"
+      name: "Michael Kidd"
+      person_id: "78848"
   crew:
     - role: "assistant stage manager"
       name: "Lanier Davis"
@@ -468,8 +728,41 @@ people:
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Production Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Stage Manager"
+      name: "Lawrence Kasha"
+      person_id: "65327"
+    - role: "Assistant Stage Manager"
+      name: "Lanier Davis"
+      person_id: "64599"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "George Ritner"
+      person_id: "39317"
+      character: "Butler"
+    - role: "Replacement Performer"
+      name: "Dusty Worrall"
+      person_id: "25958"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Joe Calvan"
+      person_id: "56263"
+      character: "Dancer; Pappy Yokum"
+    - role: "Replacement Performer"
+      name: "Jack Leigh"
+      person_id: "50413"
+      character: "Dancer; Singer"
+    - role: "Replacement Performer"
+      name: "Carol Stevens"
+      person_id: "14830"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jack Prince"
+      person_id: "50573"
+      character: "Marryin' Sam"
 box_office:
   source: null
   first_week: null
@@ -546,18 +839,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -578,7 +866,7 @@ sources:
 
 # Li'l Abner
 
-*Original musical · opened 15 November 1956 at the National Theatre, Washington*
+*Original musical · opened 15 November 1956 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -591,32 +879,38 @@ After several other writers and composers considered musicalizing the comic stri
 | --- | --- |
 | Opened | 1956-11-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-07-12 |
 | Performances | 693 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| National Theatre | Washington | 1956-11-15 | 1958-07-12 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Alf Scragg | Anthony Saverino |
+| Alf Scragg; Singer | Anthony Saverino |
 | Appassionata Von Climax | Tina Louise |
 | Available Jones | William Lanteau |
 | Butler | James J Jeffries |
+| Clem Scragg; Radio Commentator; Singer | James Hurst |
+| Colonel; Crony; Dancer; Dr. Smithborn; Secretary | George Reeder |
+| Colonel; President; Secretary; Singer; State Department Man | Lanier Davis |
 | Crony | George Reeder |
 | Crony | Jack Matthew |
+| Crony; Dancer; Dr. Krogmeyer | Ralph Linn |
+| Crony; Dancer; Dr. Schleifitz; Romeo Scragg | Marc Breaux |
+| Crony; Radio Commentator; Secretary; Singer | Jack Matthews |
+| Crony; Radio Commentator; Secretary; Singer | Robert McClure |
 | Daisy Mae | Edith Adams |
+| Daisy Mae | Edie Adams |
 | Dancer | Tom Panko |
 | Dancer | Bonnie Evans |
 | Dancer | Christy Peterson |
@@ -628,6 +922,13 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Rebecca Vorno |
 | Dancer | Robert Karl |
 | Dancer | Sharon Shore |
+| Dancer; Government Man | Richard Maitland |
+| Dancer; Hairless Joe | Chad Block |
+| Dancer; Lonesome Polecat | Tony Mordente |
+| Dancer; Moonbeam McSwine; Wife | Carmen Alvarez |
+| Dancer; Wife | Bonnie Evans |
+| Dancer; Wife | Deedee Wood |
+| Dancer; Wife | Lillian D'Honau |
 | Dr. Krogmeyer | Ralph Linn |
 | Dr. Rasmussen T. Finsdale | Stanley Simmonds |
 | Earthquake McGoon | Bern Hoffman |
@@ -638,12 +939,15 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Reed Morgan |
 | Ensemble | Robert Weinsko |
 | Evil Eye Fleagle | Al Nesor |
+| Gen. Bullmoose | Howard St John |
 | Gen. Bulmoose | Howard St John |
 | Government Man | Richard Maitland |
 | Hairless Joe | Chad Block |
+| L'il Abner | Peter Palmer |
 | Li'l Abner | Peter Palmer |
 | Mammy Yokum | Charlotte Rae |
 | Marryin' Sam | Stubby Kaye |
+| Mayor Dawgmeat; Singer | Oran Osburn |
 | Moonbeam McSwine | Carmen Alvarez |
 | Pappy Yokum | Bob Barry |
 | Pappy Yokum | Joe E Marks |
@@ -663,20 +967,48 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singer | Oran Osburn |
 | Singer | Pat Creighton |
 | Singer | "i" Robert Mcclure |
+| Singer; Wife | Hope Holiday |
+| Singer; Wife | Pat Creighton |
 | State Department Man | Lanier Davis |
 | Stupefyin' Jones | Julie Newmar |
+| Unnamed role | Wynne Miller |
+| Unnamed role | Billie Hayes |
 | Wife | Deedee Wood |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Appassionata Von Climax | Deedee Wood | Understudy/Swing |
+| Available Jones | Ralph Linn | Understudy/Swing |
+| Daisy Mae | Joyce Gladmond | Understudy/Swing |
+| Dr. Rasmussen T. Finsdale; Senator Phogbound | Lanier Davis | Understudy/Swing |
+| Earthquake McGoon; Gen. Bullmoose | Oran Osburn | Understudy/Swing |
+| Evil Eye Fleagle | Robert Karl | Understudy/Swing |
+| L'il Abner | James Hurst | Understudy/Swing |
+| Mammy Yokum | Hope Holiday | Understudy/Swing |
+| Marryin' Sam; Senator Phogbound | James J Jeffries | Understudy/Swing |
+| Pappy Yokum | Bob Barry | Understudy/Swing |
+| Stupefyin' Jones | Lillian D'Honau | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Butler | George Ritner | Replacement Performer |
+| Dancer | Dusty Worrall | Replacement Performer |
+| Dancer; Pappy Yokum | Joe Calvan | Replacement Performer |
+| Dancer; Singer | Jack Leigh | Replacement Performer |
+| Ensemble | Carol Stevens | Replacement Performer |
+| Marryin' Sam | Jack Prince | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestrations | Philip J Lang |
 | composer | Gene de Paul |
 | lyricist | Johnny Mercer |
 | orchestrator | Philip J Lang |
@@ -685,12 +1017,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Kidd |
+| Director | Michael Kidd |
 | director | Michael Kidd |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
 | assistant costume designer | Stanley Simmons |
 | costume designer | Alvin Colt |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -699,6 +1036,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| General Manager | Joseph Harris |
+| General Press Representative | Harvey B Sabinson |
+| Press Assistant | BJ Westman |
+| Press Representative | Max Eisen, Thomas Barrows |
+| Producer | Melvin Frank, Michael Kidd, Norman Panama |
 | advertising | Ingram Ash |
 | general manager | Joseph Harris |
 | general press representative | Harvey B Sabinson |
@@ -710,6 +1053,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lanier Davis |
+| Production Stage Manager | Terence J. Little |
+| Stage Manager | Lawrence Kasha |
 | assistant stage manager | Lanier Davis |
 | production stage manager | Terence Little |
 | stage manager | Lawrence Kasha |
@@ -722,6 +1068,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Music Arrangements | Genevieve Pitot |
+| Based on cartoon characters by | Al Capp |
+| Book | Melvin Frank, Norman Panama |
+| Lyrics | Johnny Mercer |
+| Music | Gene de Paul |
+| Music Contractor | Morris Stonzek |
+| Music Copyist | Thomas Brown |
+| Musical Direction and Continuity | Lehman Engel |
+| Vocals | Lehman Engel |
 | assistant to mr. engel | John Passaretti |
 | assistant to mr. kidd | Deedee Wood |
 | assistant to the eckarts | Tharon Musser |
@@ -769,15 +1124,12 @@ In Washington, Dr. Finsdale and the scientists testing Yokumberry Tonic dream of
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

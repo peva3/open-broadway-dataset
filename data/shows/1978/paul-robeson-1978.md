@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-01-17"
   opening: "1978-01-19"
   closing: "1978-04-30"
 counts:
-  previews: null
+  previews: 3
   performances: 77
   intermissions: 1
 runtime_minutes: null
@@ -56,6 +56,18 @@ people:
       role: "director"
       name: "Lloyd Richards"
       person_id: "68260"
+    - department: "direction"
+      role: "Director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "direction"
+      role: "Original Staging"
+      name: "Charles Nelson Reilly"
+      person_id: "16781"
+    - department: "direction"
+      role: "Choreographic Consultant"
+      name: "Jaime Rogers"
+      person_id: "51076"
     - department: "design"
       role: "scenic designer"
       name: "H R Poindexter"
@@ -68,11 +80,26 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ian Calderon"
+      person_id: "47902"
   producers:
     - role: "producer (by arrangement with)"
       name: "Carmen F Zollo"
       person_id: "14615"
     - role: "producer"
+      name: "Don Gregory"
+      person_id: "23978"
+    - role: "Producer"
       name: "Don Gregory"
       person_id: "23978"
   crew:
@@ -82,6 +109,12 @@ people:
     - role: "production stage manager"
       name: "Phil Stein"
       person_id: "89631"
+    - role: "Production Stage Manager"
+      name: "Phil Stein"
+      person_id: "89631"
+    - role: "Stage Manager"
+      name: "Louis Mascolo"
+      person_id: "69188"
   orchestra: []
   replacements: []
 box_office:
@@ -116,7 +149,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -154,7 +186,8 @@ Robeson performed in Britain in the touring melodrama Voodoo in 1922, and in Emp
 | Field | Value |
 | --- | --- |
 | Opened | 1978-01-19 |
-| Previewed from | — |
+| Previewed from | 1978-01-17 |
+| Previews | 3 |
 | Closed | 1978-04-30 |
 | Performances | 77 |
 | Intermissions | 1 |
@@ -179,6 +212,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -189,12 +226,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographic Consultant | Jaime Rogers |
+| Director | Lloyd Richards |
+| Original Staging | Charles Nelson Reilly |
 | director | Lloyd Richards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Ian Calderon |
+| Scenic Design | H R Poindexter |
 | costume designer | Noel Taylor |
 | lighting designer | Ian Calderon |
 | scenic designer | H R Poindexter |
@@ -203,6 +246,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Company Manager | L Liberatore |
+| General Manager | Leonard A Mulhern |
+| General Press Representative | Seymour Krawitz |
+| Press | Louise Weiner Ment |
+| Press Representative | Patricia Krawitz |
+| Producer | Don Gregory |
 | advertising | Lawrence Weiner And Associates |
 | company manager | L Liberatore |
 | general manager | Leonard A Mulhern |
@@ -215,6 +265,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Phil Stein |
+| Stage Manager | Louis Mascolo |
 | production stage manager | Phil Stein |
 | stage manager | Louis Mascolo |
 
@@ -226,6 +278,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Production Of | Cinegraph / Creative Image |
+| Dialect Consultant | Nora Dunfee |
+| Music Arrangements | Burt Wallace |
+| Music Consultant | William Luce |
+| Photographer | Bert Andrews |
+| Produced by Arrangement with | Carmen F Zollo |
+| Production Crew | Ed Gazich |
+| Writer | Philip Hayes Dean |
 | assistant to mr. reilly | Timothy Helgeson |
 | bookwriter | Phillip Hayes Dean |
 | dialect consultant | Nora Dunfee |
@@ -252,7 +312,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

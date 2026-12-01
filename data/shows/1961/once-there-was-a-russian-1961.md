@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-02-17"
   opening: "1961-02-18"
   closing: "1961-02-18"
 counts:
-  previews: null
+  previews: 1
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -156,12 +156,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Polgunov"
+      performer: "Siegfried Rumann"
+      person_id: "100203"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gene Frankel"
+      person_id: "37940"
+    - department: "direction"
+      role: "Director"
       name: "Gene Frankel"
       person_id: "37940"
     - department: "design"
@@ -172,6 +183,18 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Klaus Holm"
+      person_id: "64071"
   producers:
     - role: "producer (in association with)"
       name: "Justin Sturm"
@@ -179,6 +202,21 @@ people:
     - role: "producer"
       name: "Morton Segal"
       person_id: "81947"
+    - role: "Producer"
+      name: "Leonard Key"
+      person_id: "pbp-leonardkey"
+    - role: "Producer"
+      name: "Morton Segal"
+      person_id: "81947"
+    - role: "Producer"
+      name: "Kenneth Schwartz"
+      person_id: "63447"
+    - role: "Producer"
+      name: "Mel Howard"
+      person_id: "78011"
+    - role: "Producer"
+      name: "Dick Randall"
+      person_id: "pbp-dickrandall"
   crew:
     - role: "stage manager"
       name: "Leon Gersten"
@@ -186,6 +224,12 @@ people:
     - role: "production stage manager"
       name: "Walter Neal"
       person_id: "109225"
+    - role: "Production Stage Manager"
+      name: "Walter Neal"
+      person_id: "109225"
+    - role: "Stage Manager"
+      name: "Leon Gersten"
+      person_id: "66210"
   orchestra: []
   replacements: []
 box_office:
@@ -221,7 +265,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -248,7 +291,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1961-02-18 |
-| Previewed from | — |
+| Previewed from | 1961-02-17 |
+| Previews | 1 |
 | Closed | 1961-02-18 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -274,6 +318,7 @@ No pre-Broadway engagement recorded.
 | Muralov | Tom Brannum |
 | Officer | Ryan MacDonald |
 | Pasha | Roger C Carmel |
+| Polgunov | Siegfried Rumann |
 | Polgunov | Sig Rumann |
 | Potemkin | Walter Matthau |
 | Prince Nassau Von Siegen | Michael Lewis |
@@ -289,6 +334,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -297,12 +346,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Frankel |
 | director | Gene Frankel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tony Walton |
+| Lighting Design | Klaus Holm |
+| Scenic Design | Tony Walton |
 | lighting designer | Klaus Holm |
 | scenic designer | Tony Walton |
 
@@ -310,6 +363,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
+| Producer | Dick Randall, Kenneth Schwartz, Leonard Key, Mel Howard, Morton Segal |
 | press representative | Harvey B Sabinson |
 | producer | Morton Segal |
 | producer (in association with) | Justin Sturm |
@@ -318,6 +373,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Walter Neal |
+| Stage Manager | Leon Gersten |
 | production stage manager | Walter Neal |
 | stage manager | Leon Gersten |
 
@@ -329,6 +386,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Justin Sturm |
+| Writer | Sam Spewack |
 | playwright | Sam Spewack |
 
 ## Box Office
@@ -349,7 +408,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

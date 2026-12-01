@@ -45,6 +45,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Arthur Shafman International, Ltd."
+      person_id: "pbp-arthurshafmaninternationalltd"
   crew: []
   orchestra: []
   replacements: []
@@ -110,6 +113,7 @@ sources:
 | --- | --- |
 | Opened | 1977-11-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1977-11-21 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -133,6 +137,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,6 +157,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Shafman International, Ltd. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -163,6 +172,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jerry Rockwood |
 | playwright | Jerry Rockwood |
 
 ## Box Office

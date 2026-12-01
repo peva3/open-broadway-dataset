@@ -191,6 +191,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Dave Barry"
+      person_id: "pbp-davebarry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joel Grey"
+      person_id: "56581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Raasche"
+      person_id: "pbp-raasche"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -207,6 +228,10 @@ people:
       role: "conductor"
       name: "Max Pollack"
       person_id: "77383"
+    - department: "music"
+      role: "Conductor"
+      name: "Max Pollack"
+      person_id: "77383"
     - department: "direction"
       role: "director"
       name: "Mickey Katz"
@@ -215,6 +240,18 @@ people:
       role: "choreographer"
       name: "Ted Adair"
       person_id: "103160"
+    - department: "direction"
+      role: "Director"
+      name: "Mickey Katz"
+      person_id: "79489"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ted Adair"
+      person_id: "103160"
+    - department: "direction"
+      role: "Special Choreography for \"Lighting of the Sabbath Candles\""
+      name: "Belle Didjah"
+      person_id: "9073"
     - department: "design"
       role: "scenic designer"
       name: "Charles Elson"
@@ -223,8 +260,23 @@ people:
       role: "costume designer"
       name: "Natalie Barth Walker"
       person_id: "83782"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Design"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
   producers:
     - role: "producer"
+      name: "Hal Zeiger"
+      person_id: "42949"
+    - role: "Producer"
       name: "Hal Zeiger"
       person_id: "42949"
   crew: []
@@ -292,6 +344,7 @@ sources:
 | --- | --- |
 | Opened | 1951-09-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-12-02 |
 | Performances | 90 |
 | Intermissions | 1 |
@@ -312,6 +365,7 @@ No pre-Broadway engagement recorded.
 | Performer | Alan Shackner |
 | Performer | "i" Dave Barry |
 | Performer | Jack Hilliard |
+| Performer | Joel Grey |
 | Performer | Joel Kaye |
 | Performer | Merna Barry |
 | Performer | Mickey Katz |
@@ -319,6 +373,8 @@ No pre-Broadway engagement recorded.
 | Performer | Barry Sisters |
 | Performer | Patsy Abbott |
 | Performer | Phil Foster |
+| Performer | Dave Barry |
+| Performer | Raasche |
 | Ted Adair Dancer | Sonia Levkova |
 | Ted Adair Dancer | Troubles Weithorn |
 | Ted Adair Dancer | Vincent Morino |
@@ -337,10 +393,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Max Pollack |
 | composer | Joseph Rumshinsky |
 | conductor | Max Pollack |
 | dance music (additional) | Joseph Rumshinsky |
@@ -349,6 +410,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ted Adair |
+| Director | Mickey Katz |
+| Special Choreography for "Lighting of the Sabbath Candles" | Belle Didjah |
 | choreographer | Ted Adair |
 | director | Mickey Katz |
 
@@ -356,6 +420,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Natalie Barth Walker |
+| Lighting Design | Charles Elson |
+| Scenic Design | Charles Elson |
 | costume designer | Natalie Barth Walker |
 | scenic designer | Charles Elson |
 
@@ -363,6 +430,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Hal Zeiger |
 | producer | Hal Zeiger |
 
 ## Stage Crew
@@ -375,7 +443,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Special Music for Dances by | Joseph Rumshinsky |
 
 ## Box Office
 

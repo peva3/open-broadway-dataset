@@ -13,8 +13,8 @@ dates:
   opening: "2008-10-07"
   closing: "2008-12-07"
 counts:
-  previews: null
-  performances: 0
+  previews: 29
+  performances: 73
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -135,7 +135,114 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Thomas Cranmer"
+      performer: "George Morfogen"
+      person_id: "39150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Jailor"
+      performer: "Charles Borland"
+      person_id: "15992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine Anger"
+      performer: "Patricia Hodges"
+      person_id: "87010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barmaid and Others"
+      performer: "Emily Dorsch"
+      person_id: "30688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant"
+      performer: "Curt Bouril"
+      person_id: "20102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant"
+      performer: "Alex Cole"
+      person_id: "pbp-alexcole"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant"
+      performer: "Elizabeth Gilbert"
+      person_id: "pbp-elizabethgilbert"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant"
+      performer: "Miguel Govea"
+      person_id: "pbp-miguelgovea"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant"
+      performer: "Einar Gunn"
+      person_id: "pbp-einargunn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant"
+      performer: "Andy Lutz"
+      person_id: "pbp-andylutz"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "King Henry VIII; The Duke of Norfolk"
+      performer: "Charles Borland"
+      person_id: "15992"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Rich; Thomas Cromwell"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice More"
+      performer: "Patricia Hodges"
+      person_id: "87010"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine Anger; Margaret More"
+      performer: "Emily Dorsch"
+      person_id: "30688"
+      covers: null
+      start: null
+      end: null
+    - character: "Cardinal Wolsey; Sir Thomas More; Thomas Cranmer"
+      performer: "Ray Virta"
+      person_id: "91643"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -147,6 +254,50 @@ people:
       role: "director"
       name: "Doug Hughes"
       person_id: "25587"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David Ruttura"
+      person_id: "22229"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing and Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -163,11 +314,68 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "First Costume Design Assistant"
+      name: "Nicole Moody"
+      person_id: "84789"
+    - department: "design"
+      role: "Costume Design Assistant"
+      name: "Lindsey Jones"
+      person_id: "pbp-lindseyjones"
+    - department: "design"
+      role: "Costume Design Assistant"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Justin Partier"
+      person_id: "61588"
+    - department: "design"
+      role: "Assistant to the Sound Designer"
+      name: "brandon wolcott"
+      person_id: "112665"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Stage Manager"
+      name: "Bryce McDonald"
+      person_id: "13334"
   orchestra: []
   replacements: []
 box_office:
@@ -268,12 +476,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -313,8 +518,9 @@ The play portrays More as a man of principle, envied by rivals such as Thomas Cr
 | --- | --- |
 | Opened | 2008-10-07 |
 | Previewed from | 2008-09-12 |
+| Previews | 29 |
 | Closed | 2008-12-07 |
-| Performances | unknown |
+| Performances | 73 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -329,18 +535,29 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice More | Maryann Plunkett |
+| Attendant | Curt Bouril |
+| Attendant | Alex Cole |
+| Attendant | Andy Lutz |
+| Attendant | Einar Gunn |
+| Attendant | Elizabeth Gilbert |
+| Attendant | Miguel Govea |
+| Barmaid and Others | Emily Dorsch |
 | Cardinal Wolsey | Dakin Matthews |
+| Catherine Anger | Patricia Hodges |
 | Cranmer | George Morfogen |
 | Jailor | Charles Borland |
 | King Henry VIII | Patrick Page |
 | Margaret More | Hannah Cabell |
+| Matthew | Peter Bradbury |
 | Performer | Emily Dorsch |
 | Richard Rich | Jeremy Strong |
 | Signor Chapuys | Triney Sandoval |
 | Sir Thomas More | Frank Langella |
 | Steward | Peter Bradbury |
 | The Duke of Norfolk | Michel Gill |
+| The Jailor | Charles Borland |
 | The Woman | Patricia Hodges |
+| Thomas Cranmer | George Morfogen |
 | Thomas Cromwell | Zach Grenier |
 | William Roper | Michael Esper |
 
@@ -348,7 +565,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice More | Patricia Hodges | Understudy/Swing |
+| Cardinal Wolsey; Sir Thomas More; Thomas Cranmer | Ray Virta | Understudy/Swing |
+| Catherine Anger; Margaret More | Emily Dorsch | Understudy/Swing |
+| King Henry VIII; The Duke of Norfolk | Charles Borland | Understudy/Swing |
+| Richard Rich; Thomas Cromwell | Peter Bradbury | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -360,12 +587,34 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | David Ruttura |
+| Director | Doug Hughes |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing and Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | director | Doug Hughes |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Justin Partier |
+| Assistant to the Sound Designer | brandon wolcott |
+| Associate Scenic Designer | Jenny Sawyers |
+| Associate Sound Designer | Jill Bc Du Boff |
+| Costume Design | Catherine Zuber |
+| Costume Design Assistant | David Newell, Lindsey Jones |
+| First Costume Design Assistant | Nicole Moody |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | David Lander |
+| Scenic Design | Santo Loquasto |
+| Sound Design | David Van+Tieghem |
 | costume designer | Catherine Zuber |
 | hair and wig designer | Tom Watson |
 | lighting designer | "iii" David Lander |
@@ -375,12 +624,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Rebecca Habel |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | general manager | Sydney Beers |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | James FitzSimmons |
+| Stage Manager | Bryce McDonald |
 
 ## Orchestra
 
@@ -388,7 +648,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Original Music | David Van+Tieghem |
+| Photographer | Joan Marcus |
+| Playwright | Robert Bolt |
+| Properties Coordinator | Kathy FabianPropstar |
+| Roundabout Technical Supervisor | Steve Beers |
 
 ## Box Office
 
@@ -421,15 +687,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1933-05-15"
       end: "1933-05-01"
@@ -98,8 +98,15 @@ people:
       role: "director (staging)"
       name: "Charles Weidman"
       person_id: "17134"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Weidman"
+      person_id: "17134"
   producers:
     - role: "producer"
+      name: "Michael Meyerberg"
+      person_id: "78982"
+    - role: "Producer"
       name: "Michael Meyerberg"
       person_id: "78982"
   crew: []
@@ -159,7 +166,7 @@ sources:
 
 # Candide
 
-*Original other · opened 15 May 1933 at the Booth Theatre (Broadway), New York*
+*Original other · opened 15 May 1933 at the Booth Theatre, New York*
 
 ## Run
 
@@ -167,11 +174,12 @@ sources:
 | --- | --- |
 | Opened | 1933-05-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-05-01 |
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -197,6 +205,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -207,6 +219,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Weidman |
 | director (staging) | Charles Weidman |
 
 ## Design
@@ -217,6 +230,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Meyerberg |
 | producer | Michael Meyerberg |
 
 ## Stage Crew
@@ -231,6 +245,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Charles Weidman |
+| Music | Genevieve Pitot, John Coleman |
+| Source Material (from the novel) | Voltaire |
+| Writer | Ian Wolfe |
 | bookwriter | Ian Wolfe |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-04-10"
   opening: "1990-04-29"
   closing: "1990-05-13"
 counts:
-  previews: null
+  previews: 16
   performances: 23
   intermissions: 1
 runtime_minutes: null
@@ -114,7 +114,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Aunt Julia"
+      performer: "Connie Day"
+      person_id: "19441"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Agnes"
+      performer: "David Gunderman"
+      person_id: "21802"
+      covers: null
+      start: null
+      end: null
+    - character: "Countess; Lady Elizabeth; Lady Enid; Martha; Prince Conrad"
+      performer: "Kathy Morath"
+      person_id: "62727"
+      covers: null
+      start: null
+      end: null
+    - character: "Edwin; Giles; Nicholas"
+      performer: "David Serko"
+      person_id: "22264"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -130,8 +154,28 @@ people:
       role: "orchestrator"
       name: "Robby Merkin"
       person_id: "93654"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rob Bowman"
+      person_id: "93589"
+    - department: "music"
+      role: "Conductor"
+      name: "Rob Bowman"
+      person_id: "93589"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robby Merkin"
+      person_id: "93654"
     - department: "direction"
       role: "choreographer"
+      name: "David H Bell"
+      person_id: "21806"
+    - department: "direction"
+      role: "Director"
+      name: "David H Bell"
+      person_id: "21806"
+    - department: "direction"
+      role: "Choreographer"
       name: "David H Bell"
       person_id: "21806"
     - department: "design"
@@ -146,8 +190,23 @@ people:
       role: "scenic designer"
       name: "Michael Anania"
       person_id: "78417"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Anania"
+      person_id: "78417"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
   producers:
     - role: "producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Producer"
       name: "Stewart F Lane"
       person_id: "101750"
   crew:
@@ -160,6 +219,15 @@ people:
     - role: "production stage manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Production Stage Manager"
+      name: "Terrence J Witter"
+      person_id: "103490"
+    - role: "Stage Manager"
+      name: "Cheryl Mintz"
+      person_id: "17509"
+    - role: "Assistant Stage Manager"
+      name: "David Serko"
+      person_id: "22264"
   orchestra: []
   replacements: []
 box_office:
@@ -215,11 +283,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -255,7 +320,8 @@ A Change in the Heir is a musical comedy with music by Daniel C. Sticco, lyrics 
 | Field | Value |
 | --- | --- |
 | Opened | 1990-04-29 |
-| Previewed from | — |
+| Previewed from | 1990-04-10 |
+| Previews | 16 |
 | Closed | 1990-05-13 |
 | Performances | 23 |
 | Intermissions | 1 |
@@ -288,12 +354,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aunt Julia | Connie Day | Understudy/Swing |
+| Countess; Lady Elizabeth; Lady Enid; Martha; Prince Conrad | Kathy Morath | Understudy/Swing |
+| Edwin; Giles; Nicholas | David Serko | Understudy/Swing |
+| Princess Agnes | David Gunderman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Rob Bowman |
+| Music Orchestrations | Robby Merkin |
+| Musical Director | Rob Bowman |
 | lyricist | George H Gorham |
 | musical director | Rob Bowman |
 | orchestrator | Robby Merkin |
@@ -302,12 +380,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | David H Bell |
+| Director | David H Bell |
 | choreographer | David H Bell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Murin |
+| Lighting Design | Jeff Davis |
+| Scenic Design | Michael Anania |
 | costume designer | David Murin |
 | logo designer | Bill Spewack |
 | scenic designer | Michael Anania |
@@ -316,6 +399,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Casting | Joseph Abaldo |
+| Company Manager | Barbara Seinfeld |
+| General Manager | Roger Alan Gindi |
+| Press Representative | Shirley+Herz+Associates |
+| Producer | Stewart F Lane |
 | advertising | Grey Entertainment & Media |
 | casting | Joseph Abaldo |
 | company manager | Barbara Seinfeld |
@@ -327,6 +416,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Serko |
+| Production Stage Manager | Terrence J Witter |
+| Stage Manager | Cheryl Mintz |
 | assistant stage manager | David Serko |
 | production stage manager | Terrence J Witter |
 | stage manager | Cheryl Mintz |
@@ -339,6 +431,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Arrangements | Rob Bowman |
+| Dance Captain | David Serko |
+| Lyrics | George H Gorham |
+| Music | Dan Sticco |
+| Synthesizer Programmer | Andrew Barrett |
+| World Premiere | New Tuners Theatre, Chicago |
+| Writer | Dan Sticco, George H Gorham |
 | bookwriter | Dan Sticco |
 | synthesizer programmer | Andrew Barrett |
 | theatre owner / operator | Edison Management Corporation |
@@ -383,14 +482,10 @@ Nicholas decides that the only way to sort this …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

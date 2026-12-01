@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-02-02"
   opening: "1999-03-08"
   closing: "1999-06-27"
 counts:
-  previews: null
+  previews: 40
   performances: 119
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1999-03-08"
       end: "1999-06-27"
@@ -114,7 +114,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Pamela J Gray"
+      person_id: "86645"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dan; Hubert Laurie; Inspector Belsize"
+      performer: "Kevin Shinick"
+      person_id: "63716"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Bramson; Mrs. Terence"
+      performer: "Paddy Croft"
+      person_id: "86545"
+      covers: null
+      start: null
+      end: null
+    - character: "Dora Parkoe; Nurse Libby"
+      performer: "Anita Dashiell"
+      person_id: "5100"
+      covers: null
+      start: null
+      end: null
+    - character: "Olivia Grayne"
+      performer: "Seana Kofoed"
+      person_id: "99179"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -126,6 +157,18 @@ people:
       role: "director"
       name: "John Tillinger"
       person_id: "58682"
+    - department: "direction"
+      role: "Director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "National Actors Theatre Founder and Artistic Director"
+      name: "Tony Randall"
+      person_id: "105952"
+    - department: "direction"
+      role: "National Actors Theatre Managing Director"
+      name: "Fred Walker"
+      person_id: "36696"
     - department: "design"
       role: "sound designer"
       name: "Aural Fixation"
@@ -146,11 +189,45 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Devon Painter"
+      person_id: "23208"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "James Vermeulen"
+      person_id: "52245"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ken Travis"
+      person_id: "63239"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "executive producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
+    - role: "Executive Producer"
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
@@ -164,6 +241,18 @@ people:
       name: "Cynthia Bauer Espinosa"
       person_id: "20176"
     - role: "assistant stage manager"
+      name: "David Dartley"
+      person_id: "21660"
+    - role: "Production Manager"
+      name: "Anita Ross"
+      person_id: "5152"
+    - role: "Production Stage Manager"
+      name: "Anne Keefe"
+      person_id: "5847"
+    - role: "Stage Manager"
+      name: "Cynthia Bauer Espinosa"
+      person_id: "20176"
+    - role: "Assistant Stage Manager"
       name: "David Dartley"
       person_id: "21660"
   orchestra: []
@@ -296,11 +385,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -326,7 +412,7 @@ sources:
 
 # Night Must Fall
 
-*Revival production · opened 08 March 1999 at the Lyceum Theatre (Broadway), New York*
+*Revival production · opened 08 March 1999 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -337,12 +423,13 @@ Night Must Fall is a play, a psychological thriller, by Emlyn Williams, first pe
 | Field | Value |
 | --- | --- |
 | Opened | 1999-03-08 |
-| Previewed from | — |
+| Previewed from | 1999-02-02 |
+| Previews | 40 |
 | Closed | 1999-06-27 |
 | Performances | 119 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -365,12 +452,22 @@ No pre-Broadway engagement recorded.
 | Nurse Libby | Anita Dashiell |
 | Nurse Libby | Jennifer Wiltsie |
 | Olivia Grayne | J Smith Cameron |
+| Unnamed role | Pamela J Gray |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dan; Hubert Laurie; Inspector Belsize | Kevin Shinick | Understudy/Swing |
+| Dora Parkoe; Nurse Libby | Anita Dashiell | Understudy/Swing |
+| Mrs. Bramson; Mrs. Terence | Paddy Croft | Understudy/Swing |
+| Olivia Grayne | Seana Kofoed | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -382,12 +479,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Tillinger |
+| National Actors Theatre Founder and Artistic Director | Tony Randall |
+| National Actors Theatre Managing Director | Fred Walker |
 | director | John Tillinger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Devon Painter |
+| Assistant Lighting Design | James Vermeulen |
+| Assistant Sound Design | Ken Travis |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Brian MacDevitt |
+| Sound Design | Aural Fixation |
+| Wig Design | Paul Huntley |
 | costume designer | Jess Goldstein |
 | lighting designer | Brian MacDevitt |
 | scenic designer | James Noone |
@@ -398,6 +505,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Wilner Advertising |
+| Assistant Company Manager | Bill Ingino |
+| Casting | Deborah Brown |
+| Company Manager | Dan Swartz |
+| Executive Producer | Manny Kladitis |
+| General Manager | Niko Companies, Ltd. |
+| National Press Representation | SpringerChicoine Public Relations |
+| Press Representative | Ann Guzzi, Brooke Olstein, Charles J. Siedenburg, Gary Springer, Susan Chicoine |
+| Producer | National Actors Theatre |
 | advertising | Wilner Advertising |
 | casting | Deborah Brown |
 | company manager | Dan Swartz |
@@ -410,6 +526,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Dartley |
+| Production Manager | Anita Ross |
+| Production Stage Manager | Anne Keefe |
+| Stage Manager | Cynthia Bauer Espinosa |
 | assistant stage manager | David Dartley |
 | production manager | Anita Ross |
 | production stage manager | Anne Keefe |
@@ -423,6 +543,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Vicki Davis |
+| Dialect Coach | Elizabeth Smith |
+| Music | David Van+Tieghem |
+| Photographer | Joan Marcus |
+| Playwright | Emlyn Williams |
+| Set Design | James Noone |
+| Technical Supervisor | Theatrical Services, Inc. |
 | dialect coach | Elizabeth Smith |
 | playwright | Emlyn Williams |
 | technical supervisor | Arthur Siccardi |
@@ -459,15 +586,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

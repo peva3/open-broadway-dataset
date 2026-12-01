@@ -7,26 +7,26 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1997-03-01"
-  closing: null
+  closing: "1997-03-23"
 counts:
   previews: null
   performances: 16
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Lyceum Theatre"
+      city: "New York"
+      start: "1997-03-01"
+      end: "1997-03-23"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Lyceum Theatre"
-        city: "London"
-        start: "1997-03-01"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -40,13 +40,24 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Production Director"
+      name: "Eric Cornwell"
+      person_id: "31135"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Endemol Theatre Productions"
+      person_id: "pbp-endemoltheatreproductions"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Piano"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -97,21 +108,16 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -127,7 +133,7 @@ sources:
 
 # Mandy Patinkin in Concert
 
-*Original musical · opened 01 March 1997 at the Lyceum Theatre, London*
+*Original musical · opened 01 March 1997 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -135,20 +141,17 @@ sources:
 | --- | --- |
 | Opened | 1997-03-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1997-03-23 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Lyceum Theatre | London | 1997-03-01 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -162,13 +165,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Director | Eric Cornwell |
 
 ## Design
 
@@ -178,6 +187,12 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| General Manager | Dodger Management Group |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Margery Singer |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Ellen Levene, Jackie Green, Susanne Tighe |
+| Producer | Endemol Theatre Productions |
 | advertising | Inc. Serino Coyne |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Boneau  Bryan Brown |
@@ -190,12 +205,18 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano | Paul Ford |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Exclusive Tour Direction | Dodger Touring Limited |
+| Manager | Dayna McCallum |
+| Sound Associate | Mary McGregor |
+| Sound Consultant | Otts Munderloh |
 | musician | Paul Ford |
 | sound consultant | Otts Munderloh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -231,19 +252,15 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-28"
-  closing: null
+  closing: "1932-11-05"
 counts:
   previews: null
   performances: 11
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1932-10-28"
-      end: null
+      end: "1932-11-05"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bobbie"
+      performer: "Jack Sheehan"
+      person_id: "50651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick"
+      performer: "Raymond Walburn"
+      person_id: "91818"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -158,8 +172,20 @@ people:
       role: "bookwriter/lyricist"
       name: "RP Weston"
       person_id: "90802"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gene Salzer"
+      person_id: "38032"
     - department: "direction"
       role: "director"
+      name: "Henry Thomas"
+      person_id: "46414"
+    - department: "direction"
+      role: "Director"
+      name: "Morris Green"
+      person_id: "81858"
+    - department: "direction"
+      role: "Director"
       name: "Henry Thomas"
       person_id: "46414"
     - department: "design"
@@ -170,8 +196,22 @@ people:
       role: "scenic designer"
       name: "Joseph Teichner Studios"
       person_id: "60053"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Teichner Studios"
+      person_id: "60053"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jay-Thorpe"
+      person_id: "pbp-jaythorpe"
   producers:
     - role: "producer"
+      name: "Tillie Leblang"
+      person_id: "104911"
+    - role: "Producer"
+      name: "Morris Green"
+      person_id: "81858"
+    - role: "Producer"
       name: "Tillie Leblang"
       person_id: "104911"
   crew: []
@@ -210,7 +250,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -232,7 +271,7 @@ sources:
 
 # Tell Her the Truth
 
-*Original musical · opened 28 October 1932 at the Cort Theatre (Broadway), New York*
+*Original musical · opened 28 October 1932 at the Cort Theatre, New York*
 
 ## Run
 
@@ -240,12 +279,13 @@ sources:
 | --- | --- |
 | Opened | 1932-10-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-11-05 |
 | Performances | 11 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -255,8 +295,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bobbie | Jack Sheehan |
 | Bobbie | John Sheehan |
 | Dick | Ray Walburn |
+| Dick | Raymond Walburn |
 | Ethel | Louise Kirtland |
 | Gwen | Lillian Emerson |
 | Helen | Edith Davis |
@@ -278,10 +320,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Gene Salzer |
 | bookwriter/lyricist | RP Weston |
 | lyricist | R P Weston |
 | musical director | Gene Salzer |
@@ -290,12 +337,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Henry Thomas, Morris Green |
 | director | Henry Thomas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jay-Thorpe |
+| Scenic Design | Joseph Teichner Studios |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Joseph Teichner Studios |
 
@@ -303,6 +353,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Morris Green, Tillie Leblang |
 | producer | Tillie Leblang |
 
 ## Stage Crew
@@ -317,6 +368,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Bert Lee, RP Weston |
+| Lyrics | Bert Lee, RP Weston |
+| Music | Jack Waller, Joseph Tunbridge |
+| Source Material ("Nothing But the Truth") | James Montgomery |
+| Source Material ("Nothing but the Truth") | Frederic S. Isham |
 | bookwriter | R P Weston |
 
 ## Box Office
@@ -337,7 +393,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

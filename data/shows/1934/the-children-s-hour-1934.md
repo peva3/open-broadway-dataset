@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-11-20"
-  closing: null
+  closing: "1936-07-04"
 counts:
   previews: null
   performances: 691
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1934-11-20"
-      end: null
+      end: "1936-07-04"
       note: null
   pre_broadway:
     flagged: false
@@ -136,16 +136,37 @@ people:
       role: "director (staging)"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Staging"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Design Executed By"
+      name: "S Syrjala"
+      person_id: "97679"
+  producers:
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew:
     - role: "stage manager"
       name: "Harry M Cooke"
       person_id: "44198"
     - role: "assistant stage manager"
+      name: "Jack Tyler"
+      person_id: "50714"
+    - role: "Stage Manager"
+      name: "Harry Cooke"
+      person_id: "43856"
+    - role: "Assistant Stage Manager"
       name: "Jack Tyler"
       person_id: "50714"
   orchestra: []
@@ -182,7 +203,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,12 +240,13 @@ The play was first staged on Broadway at the Maxine Elliott Theatre in 1934, pro
 | --- | --- |
 | Opened | 1934-11-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-07-04 |
 | Performances | 691 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -256,6 +277,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -264,18 +289,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
+| Scenic Design Executed By | S Syrjala |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Kermit Bloomgarden |
+| Press Representative | Richard Maney |
+| Producer | Herman Shumlin |
 | business manager | Kermit Bloomgarden |
 | press representative | Richard Maney |
 
@@ -283,6 +314,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Tyler |
+| Stage Manager | Harry Cooke |
 | assistant stage manager | Jack Tyler |
 | stage manager | Harry M Cooke |
 
@@ -294,6 +327,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lillian Hellman |
 | playwright | Lillian Hellman |
 
 ## Box Office
@@ -319,7 +353,6 @@ At Karen's insistence, Joe reluctantly asks her whether she and Martha had ever 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

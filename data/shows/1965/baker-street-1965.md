@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-02-10"
   opening: "1965-02-16"
   closing: "1965-11-14"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1965-02-16"
       end: "1965-11-14"
@@ -303,7 +303,142 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Seymour Penzner"
+      person_id: "99387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Martin Ambrose"
+      person_id: "75209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lois Castle"
+      person_id: "68305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Killers"
+      performer: "Eivind Harum"
+      person_id: "28832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peter Johl"
+      person_id: "89252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mara Landi"
+      person_id: "71956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tavern Singer"
+      performer: "Gwen Lewis"
+      person_id: "42409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hal Norman"
+      person_id: "42921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vera Walton"
+      person_id: "106941"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Irene Adler"
+      performer: "Virginia Vestoff"
+      person_id: "108056"
+      covers: null
+      start: null
+      end: null
+    - character: "Baxter"
+      performer: "Martin Ambrose"
+      person_id: "75209"
+      covers: null
+      start: null
+      end: null
+    - character: "Inspector Lestrade"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor Moriarty"
+      performer: "Jack Dabdoub"
+      person_id: "50175"
+      covers: null
+      start: null
+      end: null
+    - character: "Daisy"
+      performer: "Judie Elkins"
+      person_id: "60658"
+      covers: null
+      start: null
+      end: null
+    - character: "One of the Killers"
+      performer: "John Grigas"
+      person_id: "57594"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Gregg"
+      performer: "Horace Guittard"
+      person_id: "47276"
+      covers: null
+      start: null
+      end: null
+    - character: "Murillo"
+      performer: "Eivind Harum"
+      person_id: "28832"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Hudson"
+      performer: "Mara Landi"
+      person_id: "71956"
+      covers: null
+      start: null
+      end: null
+    - character: "Wiggins"
+      performer: "Bert Michaels"
+      person_id: "9897"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Watson"
+      performer: "Hal Norman"
+      person_id: "42921"
+      covers: null
+      start: null
+      end: null
+    - character: "Duckbellows; Macipper; Nipper; Perkins; Wiggins"
+      performer: "Ron Paré"
+      person_id: "95670"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -323,6 +458,14 @@ people:
       role: "lyricist"
       name: "Raymond Jessel"
       person_id: "91736"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -335,6 +478,14 @@ people:
       role: "assistant to the director"
       name: "Shirley Rich"
       person_id: "99948"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lee Theodore"
+      person_id: "65748"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -355,6 +506,26 @@ people:
       role: "production designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Production Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Designer"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
+    - department: "design"
+      role: "Make-Up Designer"
+      name: "Dick Smith"
+      person_id: "23525"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -362,6 +533,9 @@ people:
     - role: "producer (in association with)"
       name: "Gabriel Katzka"
       person_id: "37440"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
   crew:
     - role: "stage manager"
       name: "Jake Hamilton"
@@ -372,8 +546,116 @@ people:
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Production Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Stage Manager"
+      name: "Jake Hamilton"
+      person_id: "51093"
+    - role: "Assistant Stage Manager"
+      name: "Nicholas Rinaldi"
+      person_id: "84606"
+    - role: "Assistant Stage Manager"
+      name: "Jack Dabdoub"
+      person_id: "50175"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Hugh Dempster"
+      person_id: "47651"
+      character: "Dr. Watson"
+    - role: "Replacement Performer"
+      name: "Alan Johnson"
+      person_id: "1852"
+      character: "Duckbellows; Macipper; Nipper; Perkins"
+    - role: "Replacement Performer"
+      name: "Robert Scherkenbach"
+      person_id: "pbp-robertscherkenbach"
+      character: "Duckbellows; Understudy"
+    - role: "Replacement Performer"
+      name: "Tina Faye"
+      person_id: "105126"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Daniel P Hannafin"
+      person_id: "21033"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Marilyn D'Honau"
+      person_id: "73825"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mary Roche"
+      person_id: "76219"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Marie O'Kelley"
+      person_id: "pbp-marieokelley"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Patricia Gosling"
+      person_id: "pbp-patriciagosling"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Toni Reither"
+      person_id: "pbp-tonireither"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Richard Miller"
+      person_id: "92986"
+      character: "Ensemble; Baxter"
+    - role: "Replacement Performer"
+      name: "Eric Mason"
+      person_id: "31201"
+      character: "Ensemble; Captain Gregg"
+    - role: "Replacement Performer"
+      name: "Richard Marr"
+      person_id: "92958"
+      character: "Ensemble; Dr. Watson"
+    - role: "Replacement Performer"
+      name: "Larro Chelsi"
+      person_id: "pbp-larrochelsi"
+      character: "Ensemble; Inspector Lestrade"
+    - role: "Replacement Performer"
+      name: "Barbara Lang"
+      person_id: "8283"
+      character: "Irene Adler"
+    - role: "Replacement Performer"
+      name: "Ian Tucker"
+      person_id: "47964"
+      character: "Macipper"
+    - role: "Replacement Performer"
+      name: "George Fisher"
+      person_id: "38721"
+      character: "Murillo"
+    - role: "Replacement Performer"
+      name: "John Grigas"
+      person_id: "57594"
+      character: "Murillo; One of the Killers"
+    - role: "Replacement Performer"
+      name: "Harry Kalkanis"
+      person_id: "44107"
+      character: "One of the Killers"
+    - role: "Replacement Performer"
+      name: "Ross Miles"
+      person_id: "96409"
+      character: "One of the Killers"
+    - role: "Replacement Performer"
+      name: "Clive Thompson"
+      person_id: "pbp-clivethompson"
+      character: "One of the Killers"
+    - role: "Replacement Performer"
+      name: "Peter Johl"
+      person_id: "89252"
+      character: "Professor Moriarty"
+    - role: "Replacement Performer"
+      name: "Lois Castle"
+      person_id: "68305"
+      character: "Tavern Singer"
+    - role: "Replacement Performer"
+      name: "Joe Bennett"
+      person_id: "56230"
+      character: "Wiggins"
 box_office:
   source: null
   first_week: null
@@ -465,11 +747,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -495,7 +775,7 @@ sources:
 
 # Baker Street
 
-*Original musical · opened 16 February 1965 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 16 February 1965 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -506,12 +786,13 @@ Baker Street is a 1965 musical with a book by Jerome Coopersmith and music and l
 | Field | Value |
 | --- | --- |
 | Opened | 1965-02-16 |
-| Previewed from | — |
+| Previewed from | 1965-02-10 |
+| Previews | unknown |
 | Closed | 1965-11-14 |
 | Performances | 311 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -529,16 +810,23 @@ No pre-Broadway engagement recorded.
 | Dancer | Lois Castle |
 | Dr. Watson | Peter Sallis |
 | Duckbellows | Bert Michaels |
+| Ensemble | Vera Walton |
 | Ensemble | Diana Saunders |
 | Ensemble | Frank Bouley |
 | Ensemble | Gay Edmond |
+| Ensemble | Hal Norman |
 | Ensemble | Horace Guittard |
 | Ensemble | Jack Dabdoub |
 | Ensemble | John Grigas |
 | Ensemble | Judie Elkins |
+| Ensemble | Lois Castle |
+| Ensemble | Mara Landi |
 | Ensemble | Maria Graziano |
+| Ensemble | Martin Ambrose |
 | Ensemble | Barbara Blair |
+| Ensemble | Peter Johl |
 | Ensemble | Sara Lee Barber |
+| Ensemble; Tavern Singer | Gwen Lewis |
 | Inspector Lestrade | Daniel Keyes |
 | Inspector Lestrade | Daniel Keyes |
 | Irene Adler | Inga Swenson |
@@ -548,6 +836,7 @@ No pre-Broadway engagement recorded.
 | Nipper | Sal Pernice |
 | One of the Killers | Tommy Tune |
 | One of the Killers | Christopher Walken |
+| One of the Killers | Eivind Harum |
 | One of the Killers | Avin Harum |
 | Perkins | George Lee |
 | Perkins | "i" George Lee |
@@ -560,18 +849,63 @@ No pre-Broadway engagement recorded.
 | Singer | Martin Ambrose |
 | Singer | Peter Johl |
 | The Three Killers | Avind Harum |
+| Unnamed role | Seymour Penzner |
 | Wiggins | Teddy Green |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baxter | Martin Ambrose | Understudy/Swing |
+| Captain Gregg | Horace Guittard | Understudy/Swing |
+| Daisy | Judie Elkins | Understudy/Swing |
+| Dr. Watson | Hal Norman | Understudy/Swing |
+| Duckbellows; Macipper; Nipper; Perkins; Wiggins | Ron Paré | Understudy/Swing |
+| Inspector Lestrade | Frank Bouley | Understudy/Swing |
+| Irene Adler | Virginia Vestoff | Understudy/Swing |
+| Mrs. Hudson | Mara Landi | Understudy/Swing |
+| Murillo | Eivind Harum | Understudy/Swing |
+| One of the Killers | John Grigas | Understudy/Swing |
+| Professor Moriarty | Jack Dabdoub | Understudy/Swing |
+| Wiggins | Bert Michaels | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Watson | Hugh Dempster | Replacement Performer |
+| Duckbellows; Macipper; Nipper; Perkins | Alan Johnson | Replacement Performer |
+| Duckbellows; Understudy | Robert Scherkenbach | Replacement Performer |
+| Ensemble | Tina Faye | Replacement Performer |
+| Ensemble | Daniel P Hannafin | Replacement Performer |
+| Ensemble | Marilyn D'Honau | Replacement Performer |
+| Ensemble | Mary Roche | Replacement Performer |
+| Ensemble | Marie O'Kelley | Replacement Performer |
+| Ensemble | Patricia Gosling | Replacement Performer |
+| Ensemble | Toni Reither | Replacement Performer |
+| Ensemble; Baxter | Richard Miller | Replacement Performer |
+| Ensemble; Captain Gregg | Eric Mason | Replacement Performer |
+| Ensemble; Dr. Watson | Richard Marr | Replacement Performer |
+| Ensemble; Inspector Lestrade | Larro Chelsi | Replacement Performer |
+| Irene Adler | Barbara Lang | Replacement Performer |
+| Macipper | Ian Tucker | Replacement Performer |
+| Murillo | George Fisher | Replacement Performer |
+| Murillo; One of the Killers | John Grigas | Replacement Performer |
+| One of the Killers | Harry Kalkanis | Replacement Performer |
+| One of the Killers | Ross Miles | Replacement Performer |
+| One of the Killers | Clive Thompson | Replacement Performer |
+| Professor Moriarty | Peter Johl | Replacement Performer |
+| Tavern Singer | Lois Castle | Replacement Performer |
+| Wiggins | Joe Bennett | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Walker |
+| Musical Director | Harold Hastings |
 | conductor | Arthur Wagner |
 | lyricist | Raymond Jessel |
 | musical director | Harold Hastings |
@@ -581,6 +915,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Lee Theodore |
+| Director | Harold Prince |
 | assistant to the director | Shirley Rich |
 | choreographer | Lee Theodore |
 | director | Harold Prince |
@@ -589,6 +925,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Motley |
+| Hair Designer | D Rusty Bonaccorso |
+| Lighting Design | Jean Rosenthal |
+| Make-Up Designer | Dick Smith |
+| Production Designer | Oliver Smith |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | D Rusty Bonaccorso |
 | lighting designer | Jean Rosenthal |
@@ -599,6 +940,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | James D Proctor |
+| Producer | Alexander H Cohen |
 | advertising | Ingram Ash |
 | assistant to general manager | Robin Rudd |
 | company manager | Seymour Herscher |
@@ -611,6 +957,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Dabdoub, Nicholas Rinaldi |
+| Production Stage Manager | Ruth Mitchell |
+| Stage Manager | Jake Hamilton |
 | assistant stage manager | Nicholas Rinaldi |
 | production stage manager | Ruth Mitchell |
 | stage manager | Jake Hamilton |
@@ -623,6 +972,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted From The Stories Of | Arthur Conan Doyle |
+| Book | Jerome Coopersmith |
+| Conducted | Arthur Wagner |
+| Dance Arrangements | John Morris |
+| Lyrics | Marian Grudeff, Raymond Jessel |
+| Music | Marian Grudeff, Raymond Jessel |
+| Music Contractor | Vincent Rifici |
+| Music Preparation | Mathilde Pincus |
+| Produced In Association with | Gabriel Katzka |
+| Production Assistant | Arthur Whitelaw |
+| Production Associate | Hildy Parks |
+| The songs "Buffalo Belle," "Cold Clear World of the Intellect" and "I Shall Miss You Holmes" | Jerry Bock, Sheldon Harnick |
 | assistant to jean rosenthal | Marian Kinsella |
 | assistant to motley | Don Foote |
 | assistant to oliver smith | Robin Wagner |
@@ -661,15 +1022,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

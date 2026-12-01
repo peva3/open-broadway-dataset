@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-01-27"
-  closing: null
+  closing: "1931-09-12"
 counts:
   previews: null
   performances: 256
@@ -22,7 +22,7 @@ venues:
     - name: "Times Square Theatre"
       city: "New York"
       start: "1931-01-27"
-      end: null
+      end: "1931-09-12"
       note: null
   pre_broadway:
     flagged: false
@@ -65,6 +65,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Madge Kennedy"
+      person_id: "71420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Otto Kruger"
+      person_id: "86360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Audrey Pointing"
+      person_id: "7640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Newman"
+      person_id: "94592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Juliana Taberna"
+      person_id: "61122"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -77,64 +112,52 @@ people:
       role: "director"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "direction"
+      role: "Director"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Gerard Clifton"
+      person_id: "40031"
     - department: "design"
       role: "scenic designer"
       name: "GE Calthrop"
       person_id: "37405"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
   producers:
     - role: "producer"
+      name: "Charles B Cochran"
+      person_id: "15924"
+    - role: "Producer"
       name: "Charles B Cochran"
       person_id: "15924"
   crew:
     - role: "assistant stage manager"
       name: "Audrey Pointing"
       person_id: "7640"
+    - role: "Assistant Stage Manager"
+      name: "Audrey Pointing"
+      person_id: "7640"
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1992-02-16"
-  last_week: "1992-03-22"
-  weeks: 6
-  total_gross: 934802
-  total_attendance: 30266
-  total_performances: 37
-  average_ticket: 30.89
-  average_capacity_pct: 54.2
-  best_week: "1992-03-08"
-  best_week_gross: 176378
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1992-02-16"
-      gross: 175115
-      attendance: 6252
-      capacity_pct: 67.14
-      performances: 0
-    - week: "1992-02-23"
-      gross: 147205
-      attendance: 5625
-      capacity_pct: 60.41
-      performances: 5
-    - week: "1992-03-01"
-      gross: 160706
-      attendance: 5142
-      capacity_pct: 55.22
-      performances: 8
-    - week: "1992-03-08"
-      gross: 176378
-      attendance: 5438
-      capacity_pct: 58.4
-      performances: 8
-    - week: "1992-03-15"
-      gross: 139583
-      attendance: 3850
-      capacity_pct: 41.34
-      performances: 8
-    - week: "1992-03-22"
-      gross: 135815
-      attendance: 3959
-      capacity_pct: 42.52
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Private Lives"
   url: "https://en.wikipedia.org/wiki/Private_Lives"
@@ -151,11 +174,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -172,9 +196,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Private Lives
@@ -192,12 +213,13 @@ After touring the British provinces, the play opened the new Phoenix Theatre in 
 | --- | --- |
 | Opened | 1931-01-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-09-12 |
 | Performances | 256 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Times Square Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -211,6 +233,11 @@ No pre-Broadway engagement recorded.
 | Elyot Chase | Noel Coward |
 | Louise | Therese Quadri |
 | Sybil Chase | Jill Esmond |
+| Unnamed role | Juliana Taberna |
+| Unnamed role | Madge Kennedy |
+| Unnamed role | Audrey Pointing |
+| Unnamed role | Otto Kruger |
+| Unnamed role | Robert Newman |
 | Victor Prynne | Laurence Olivier |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -218,6 +245,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -227,6 +258,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Noel Coward |
+| Stage Director | Gerard Clifton |
 | director | Noel Coward |
 | director (stage director) | Gerard Clifton |
 
@@ -234,12 +267,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Gladys E Calthrop |
 | scenic designer | GE Calthrop |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | John C Wilson |
+| Press Representative | Howard S Benedict |
+| Producer | Charles B Cochran |
 | general manager | John C Wilson |
 | press representative | Howard S Benedict |
 | producer | Charles B Cochran |
@@ -248,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Audrey Pointing |
 | assistant stage manager | Audrey Pointing |
 
 ## Orchestra
@@ -258,24 +296,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Lawrence's Gowns | Molyneux |
+| Set Decoration | Gladys E Calthrop |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 6 |
-| First report | 1992-02-16 |
-| Last report | 1992-03-22 |
-| Total gross | $934,802 |
-| Paid attendance | 30,266 |
-| Reported performances | 37 |
-| Average ticket | $30.89 |
-| Average capacity | 54.2% |
-| Best week | 1992-03-08 · $176,378 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -299,18 +327,17 @@ The next morning Amanda tries to sneak away early but is surprised to find Sibyl
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Private Lives](https://en.wikipedia.org/wiki/Private_Lives) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

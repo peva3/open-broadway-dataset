@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-09-23"
-  closing: null
+  closing: "1931-11-01"
 counts:
   previews: null
   performances: 77
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1931-09-23"
-      end: null
+      end: "1931-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; First Student"
+      performer: "Martin Cravath"
+      person_id: "75238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Third Student"
+      performer: "Charles Davis"
+      person_id: "16154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fourth Student"
+      performer: "Antonio Passy"
+      person_id: "6376"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,10 +213,20 @@ people:
       role: "director (staging)"
       name: "Maurice Schwartz"
       person_id: "77224"
+    - department: "direction"
+      role: "Staging"
+      name: "Maurice Schwartz"
+      person_id: "77224"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
   crew: []
   orchestra: []
   replacements: []
@@ -231,7 +262,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -270,12 +300,13 @@ It shares the same name and theme as the 1938 play, If I were You, by Benn Levy 
 | --- | --- |
 | Opened | 1931-09-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-01 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -297,6 +328,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Arnold Emmanuel |
 | Ensemble | Louis Pennewell |
 | Ensemble | Martin Cravath |
+| Ensemble; First Student | Martin Cravath |
+| Ensemble; Fourth Student | Antonio Passy |
+| Ensemble; Third Student | Charles Davis |
 | Fourth Student | Antonio Passy |
 | Greensberg | Harry Worth |
 | Hourwitch | Charles Livingstone |
@@ -314,6 +348,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -322,6 +360,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Maurice Schwartz |
 | director (staging) | Maurice Schwartz |
 
 ## Design
@@ -332,6 +371,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -346,6 +386,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sholom Aleichem |
 | playwright | Sholom Aleichem |
 
 ## Box Office
@@ -371,7 +412,6 @@ Mal and Jill retire to bed, and Jill says that if they ever get their own bodies
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -115,12 +115,28 @@ people:
       role: "director"
       name: "José Quintero"
       person_id: "60421"
+    - department: "direction"
+      role: "Director"
+      name: "José Quintero"
+      person_id: "60421"
     - department: "design"
       role: "lighting designer"
       name: "David Hays"
       person_id: "21829"
     - department: "design"
       role: "costume designer"
+      name: "Guy Kent"
+      person_id: "42343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
       name: "Guy Kent"
       person_id: "42343"
   producers:
@@ -130,10 +146,19 @@ people:
     - role: "producer (in association with)"
       name: "Peter Flournoy"
       person_id: "89149"
+    - role: "Producer"
+      name: "Gordon W Pollock"
+      person_id: "41364"
   crew:
     - role: "stage manager"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "Stage Manager"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Stage Manager"
+      name: "Ray Boyle"
+      person_id: "91476"
   orchestra: []
   replacements: []
 box_office:
@@ -197,6 +222,7 @@ sources:
 | --- | --- |
 | Opened | 1956-02-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-02-04 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -230,6 +256,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,12 +268,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Guy Kent |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Guy Kent |
 | lighting designer | David Hays |
 
@@ -251,6 +285,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Clifford Hayman |
+| General Press Representative | David Shearer |
+| Producer | Gordon W Pollock |
 | producer | Gordon W Pollock |
 | producer (in association with) | Peter Flournoy |
 
@@ -258,6 +295,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Elliot Martin, Ray Boyle |
 | stage manager | Elliot Martin |
 
 ## Orchestra
@@ -268,6 +306,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Peter Flournoy, Richard Cook |
+| Writer | Theodore Apstein |
 | playwright | Theodore Apstein |
 | production associate | Theodore Mann |
 

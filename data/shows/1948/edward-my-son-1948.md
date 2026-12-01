@@ -114,6 +114,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Adrianne Allen"
+      person_id: "1192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burton; Ellerby"
+      performer: "Godfrey Kenton"
+      person_id: "41191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cunningham; Summers"
+      performer: "Waldo Sturrey"
+      person_id: "108787"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +143,26 @@ people:
       role: "director"
       name: "Peter Ashmore"
       person_id: "89003"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Ashmore"
+      person_id: "89003"
+    - department: "design"
+      role: "Scenic Design Supervisor"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Lighting Design Supervisor"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Henry Sherek"
+      person_id: "46376"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Henry Sherek"
       person_id: "46376"
   crew:
@@ -133,8 +172,18 @@ people:
     - role: "stage manager"
       name: "Richard Bender"
       person_id: "92513"
+    - role: "Stage Manager"
+      name: "Richard Bender"
+      person_id: "92513"
+    - role: "Assistant Stage Manager"
+      name: "George Calvert"
+      person_id: "38485"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mary Kenton"
+      person_id: "pbp-marykenton"
+      character: "Betty Fowler"
 box_office:
   source: null
   first_week: null
@@ -205,6 +254,7 @@ The original cast included Morley himself as Arnold Holt alongside Peggy Ashcrof
 | --- | --- |
 | Opened | 1948-09-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-05-14 |
 | Performances | 260 |
 | Intermissions | 0 |
@@ -223,7 +273,9 @@ No pre-Broadway engagement recorded.
 | Arnold Holt | Robert Morley |
 | Betty Fowler | Patricia Hicks |
 | Burton | Godfrey Kenton |
+| Burton; Ellerby | Godfrey Kenton |
 | Cunningham | Waldo Sturrey |
+| Cunningham; Summers | Waldo Sturrey |
 | Dr. Waxman | Dayton Lummis |
 | Eileen Perry | Leueen MacGrath |
 | Evelyn Holt | Peggy Ashcroft |
@@ -232,12 +284,19 @@ No pre-Broadway engagement recorded.
 | Larry Parker | Ian Hunter |
 | Phyllis Maxwell | Dorothy Beattie |
 | Prothero | Richard Newton |
+| Unnamed role | Adrianne Allen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Betty Fowler | Mary Kenton | Replacement Performer |
 
 ## Music
 
@@ -247,16 +306,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Ashmore |
 | director | Peter Ashmore |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Design Supervisor | Raymond Sovey |
+| Scenic Design Supervisor | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Morton Gottlieb |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | Gilbert Miller, Henry Sherek |
 | company manager | Morton Gottlieb |
 | press representative | Richard Maney |
 | producer | Henry Sherek |
@@ -265,6 +331,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | George Calvert |
+| Stage Manager | Richard Bender |
 | assistant stage manager | George Calvert |
 | stage manager | Richard Bender |
 
@@ -276,6 +344,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Noel Langley, Robert Morley |
 | playwright | Robert Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

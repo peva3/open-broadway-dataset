@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-01-17"
   opening: "1966-02-01"
   closing: "1966-02-05"
 counts:
-  previews: null
+  previews: 16
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -58,7 +58,113 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Kurt Schonforn"
+      performer: "Hans Gudegast"
+      person_id: "pbp-hansgudegast"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis X. Daugherty"
+      performer: "House Jameson"
+      person_id: "47338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnolt Zend"
+      performer: "Curt Jurgens"
+      person_id: "20111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billie Mae McCune"
+      performer: "Margaret Ladd"
+      person_id: "72508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hattie Gaines"
+      performer: "Rosetta LeNoire"
+      person_id: "96322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oriane Brice"
+      performer: "Geraldine Page"
+      person_id: "40003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willy Kane"
+      performer: "Logan Ramsey"
+      person_id: "68281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bonnie Doon"
+      performer: "Dolph Sweet"
+      person_id: "23848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lila Sparrow"
+      performer: "Joan Wetmore"
+      person_id: "56059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hector Case"
+      performer: "Clarence Williams III"
+      person_id: "18666"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lila Sparrow; Oriane Brice"
+      performer: "Eunice Anderson"
+      person_id: "32535"
+      covers: null
+      start: null
+      end: null
+    - character: "Hector Case"
+      performer: "Gene Boland"
+      person_id: "pbp-geneboland"
+      covers: null
+      start: null
+      end: null
+    - character: "Bonnie Doon; Francis X. Daugherty; Willy Kane"
+      performer: "Wallace Englehardt"
+      person_id: "pbp-wallaceenglehardt"
+      covers: null
+      start: null
+      end: null
+    - character: "Billie Mae McCune"
+      performer: "Carol Guilford"
+      person_id: "pbp-carolguilford"
+      covers: null
+      start: null
+      end: null
+    - character: "Kurt Schonforn"
+      performer: "Reinhard Jahn"
+      person_id: "pbp-reinhardjahn"
+      covers: null
+      start: null
+      end: null
+    - character: "Arnolt Zend"
+      performer: "House Jameson"
+      person_id: "47338"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,8 +172,16 @@ people:
       role: "composer (incidental music)"
       name: "Jacques Urbont"
       person_id: "51044"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Jacques Urbont"
+      person_id: "51044"
     - department: "direction"
       role: "director"
+      name: "George Schaefer"
+      person_id: "39374"
+    - department: "direction"
+      role: "Director"
       name: "George Schaefer"
       person_id: "39374"
     - department: "design"
@@ -82,8 +196,23 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
+      name: "George W George"
+      person_id: "39546"
+    - role: "Producer"
       name: "George W George"
       person_id: "39546"
   crew:
@@ -93,6 +222,12 @@ people:
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "Production Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
   orchestra: []
   replacements: []
 box_office:
@@ -124,12 +259,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -155,7 +287,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1966-02-01 |
-| Previewed from | — |
+| Previewed from | 1965-01-17 |
+| Previews | 16 |
 | Closed | 1966-02-05 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -171,33 +304,59 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Arnolt Zend | Curt Jurgens |
+| Billie Mae McCune | Margaret Ladd |
+| Bonnie Doon | Dolph Sweet |
+| Francis X. Daugherty | House Jameson |
+| Hattie Gaines | Rosetta LeNoire |
+| Hector Case | Clarence Williams III |
+| Kurt Schonforn | Hans Gudegast |
+| Lila Sparrow | Joan Wetmore |
+| Oriane Brice | Geraldine Page |
 | Performer | Curt Jurgens |
 | Performer | Dolph Sweet |
 | Performer | Geraldine Page |
 | Performer | Rosetta LeNoire |
+| Willy Kane | Logan Ramsey |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arnolt Zend | House Jameson | Understudy/Swing |
+| Billie Mae McCune | Carol Guilford | Understudy/Swing |
+| Bonnie Doon; Francis X. Daugherty; Willy Kane | Wallace Englehardt | Understudy/Swing |
+| Hector Case | Gene Boland | Understudy/Swing |
+| Kurt Schonforn | Reinhard Jahn | Understudy/Swing |
+| Lila Sparrow; Oriane Brice | Eunice Anderson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Jacques Urbont |
 | composer (incidental music) | Jacques Urbont |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | George Schaefer |
 | director | George Schaefer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Peter Larkin |
 | costume designer | Noel Taylor |
 | lighting designer | Tharon Musser |
 | scenic designer | Peter Larkin |
@@ -206,6 +365,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson, Lee Solters, Lila Glaser King |
+| Producer | George W George |
 | press representative | Lee Solters |
 | producer | George W George |
 
@@ -213,6 +374,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Downing |
+| Stage Manager | Nelle Nugent |
 | production stage manager | Robert Downing |
 | stage manager | Nelle Nugent |
 
@@ -224,6 +387,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Irene Kamp |
 | playwright | Irene Kamp |
 
 ## Box Office
@@ -244,8 +408,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -253,7 +415,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

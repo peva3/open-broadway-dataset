@@ -10,17 +10,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-10-20"
   opening: "2000-11-15"
   closing: "2002-01-06"
 counts:
-  previews: null
+  previews: 30
   performances: 437
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2000-11-15"
       end: "2002-01-06"
@@ -150,7 +150,216 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Narrator"
+      performer: "Dick Cavett"
+      person_id: "23448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Penn &amp; Teller"
+      person_id: "pbp-pennampteller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sally Jessy Raphael"
+      person_id: "pbp-sallyjessyraphael"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cindy Adams"
+      person_id: "pbp-cindyadams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jerry Springer"
+      person_id: "pbp-jerryspringer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dave Holmes"
+      person_id: "pbp-daveholmes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gilbert Gottfried"
+      person_id: "pbp-gilbertgottfried"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robin Leach"
+      person_id: "pbp-robinleach"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dick Cavett"
+      person_id: "23448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kate Clinton"
+      person_id: "pbp-kateclinton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Scott; Eddie"
+      performer: "Lea DeLaria"
+      person_id: "65468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Wooten"
+      person_id: "53211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Luke Perry"
+      person_id: "pbp-lukeperry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Jeffrey Martin"
+      person_id: "57837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Columbia; Usherette"
+      performer: "Joan Jett"
+      person_id: "55939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kristen Lee Kelly"
+      person_id: "64137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ana Gasteyer"
+      person_id: "4464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Liz Larsen"
+      person_id: "68132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magenta; Usherette"
+      performer: "Daphne Rubin Vega"
+      person_id: "21244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank 'N' Furter"
+      performer: "Tom Hewitt"
+      person_id: "105440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Terrence Mann"
+      person_id: "103492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sebastian Bach"
+      person_id: "pbp-sebastianbach"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Sharp"
+      person_id: "59196"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Columbia; Janet Weiss"
+      performer: "Kristen Lee Kelly"
+      person_id: "64137"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Brad Majors; Riff Raff; Rocky"
+      performer: "John Jeffrey Martin"
+      person_id: "57837"
+      covers: null
+      start: null
+      end: null
+    - character: "Brad Majors; Rocky"
+      performer: "Jonathan Sharp"
+      person_id: "59196"
+      covers: null
+      start: null
+      end: null
+    - character: "Columbia; Janet Weiss; Magenta"
+      performer: "Aiko Nakasone"
+      person_id: "1444"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank 'N' Furter; Narrator"
+      performer: "Kevin Cahoon"
+      person_id: "63605"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Scott; Eddie; Frank 'N' Furter; Narrator"
+      performer: "James Stovall"
+      person_id: "52183"
+      covers: null
+      start: null
+      end: null
+    - character: "Magenta"
+      performer: "Deidre Goodwin"
+      person_id: "22795"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Scott; Eddie; Riff Raff"
+      performer: "Mark Price"
+      person_id: "74766"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -158,6 +367,34 @@ people:
       role: "conductor"
       name: "Lon Hoyt"
       person_id: "68464"
+    - department: "music"
+      role: "Musical Director"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Conductor"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "John Korba"
+      person_id: "57902"
+    - department: "music"
+      role: "Conductor"
+      name: "Lon Hoyt"
+      person_id: "68464"
+    - department: "music"
+      role: "New Orchestrations"
+      name: "Doug Katsaros"
+      person_id: "25589"
+    - department: "music"
+      role: "Original Orchestrations"
+      name: "Richard Hartley"
+      person_id: "92801"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Henry Aronson"
+      person_id: "45987"
     - department: "direction"
       role: "assistant choreographer"
       name: "Angie Schworer"
@@ -174,6 +411,22 @@ people:
       role: "assistant director"
       name: "Jules Ochoa"
       person_id: "60880"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Ashley"
+      person_id: "18005"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jules Ochoa"
+      person_id: "60880"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Angie Schworer"
+      person_id: "5039"
     - department: "design"
       role: "assistant scenic designer"
       name: "Barry Richards"
@@ -214,6 +467,58 @@ people:
       role: "associate lighting designer"
       name: "Philip S Rosenberg"
       person_id: "89837"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Original Costume Design"
+      name: "Sue Blane"
+      person_id: "101909"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Sound Design"
+      name: "Domonic Sack"
+      person_id: "23896"
+    - department: "design"
+      role: "Wig & Make-Up Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Scott Davis"
+      person_id: "98954"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel Ordower"
+      person_id: "21028"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Barry Richards"
+      person_id: "8587"
+    - department: "design"
+      role: "Make-Up Artist"
+      name: "Milagros Medina Cerdeira"
+      person_id: "79680"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -222,6 +527,9 @@ people:
       name: "Greg Raby"
       person_id: "41901"
     - role: "producer"
+      name: "Jordan Roth"
+      person_id: "59264"
+    - role: "Producer"
       name: "Jordan Roth"
       person_id: "59264"
   crew:
@@ -234,6 +542,18 @@ people:
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Production Stage Manager"
+      name: "Brian Meister"
+      person_id: "12913"
+    - role: "Stage Manager"
+      name: "Brendan Smith"
+      person_id: "12744"
+    - role: "Stage Manager"
+      name: "Marisha Ploski"
+      person_id: "74269"
+    - role: "Production Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
   orchestra:
     - instrument: "drums"
       performer: "Clint de Ganon"
@@ -247,7 +567,55 @@ people:
       performer: "John Benthal"
       person_id: "56892"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Henry Aronson"
+      person_id: "45987"
+      chair: null
+    - instrument: "Drums"
+      performer: "Clint de Ganon"
+      person_id: "19149"
+      chair: null
+    - instrument: "Electric Bass"
+      performer: "Irio O'Farrill Jr."
+      person_id: "48605"
+      chair: null
+    - instrument: "Guitar"
+      performer: "John Benthal"
+      person_id: "56892"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Daniel C Levine"
+      person_id: "20875"
+      character: "Phantom"
+    - role: "Replacement Performer"
+      name: "Matthew Morrison"
+      person_id: "76741"
+      character: "Phantom"
+    - role: "Replacement Performer"
+      name: "Yassmin Alers"
+      person_id: "112245"
+      character: "Phantom; Magenta"
+    - role: "Replacement Performer"
+      name: "Rosa Curry"
+      person_id: "95904"
+      character: "Phantom; Magenta"
+    - role: "Replacement Performer"
+      name: "Asa Somers"
+      person_id: "7449"
+      character: "Phantom; Narrator"
+    - role: "Replacement Performer"
+      name: "Jason Wooten"
+      person_id: "53211"
+      character: "Phantom; Riff Raff"
+    - role: "Replacement Performer"
+      name: "Jim Osorno"
+      person_id: "55532"
+      character: "Phantom; Swing"
+    - role: "Replacement Performer"
+      name: "Denise Summerford"
+      person_id: "22984"
+      character: "Swing; Columbia; Janet Weiss"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-10-22"
@@ -631,11 +999,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -661,7 +1026,7 @@ sources:
 
 # The Rocky Horror Show
 
-*Revival musical · opened 15 November 2000 at the Circle in the Square (Broadway), New York*
+*Revival musical · opened 15 November 2000 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -673,12 +1038,13 @@ The show was produced and directed by Jim Sharman. The original London productio
 | Field | Value |
 | --- | --- |
 | Opened | 2000-11-15 |
-| Previewed from | — |
+| Previewed from | 2000-10-20 |
+| Previews | 30 |
 | Closed | 2002-01-06 |
 | Performances | 437 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -690,9 +1056,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Brad Majors | Jarrod Emick |
+| Columbia; Usherette | Joan Jett |
+| Dr. Scott; Eddie | Lea DeLaria |
 | Eddie | Lea DeLaria |
+| Frank 'N' Furter | Tom Hewitt |
 | Janet Weiss | Alice Ripley |
 | Magenta | Daphne Rubin Vega |
+| Magenta; Usherette | Daphne Rubin Vega |
+| Narrator | Dick Cavett |
 | Performer | Tom Hewitt |
 | Performer | Dick Cavett |
 | Performer | Joan Jett |
@@ -706,23 +1077,73 @@ No pre-Broadway engagement recorded.
 | Phantom | Mark Price |
 | Riff Raff | Raul Esparza |
 | Rocky | Sebastian LaCause |
+| Unnamed role | Terrence Mann |
+| Unnamed role | Dick Cavett |
+| Unnamed role | Ana Gasteyer |
+| Unnamed role | Jason Wooten |
+| Unnamed role | John Jeffrey Martin |
+| Unnamed role | Jonathan Sharp |
+| Unnamed role | Kristen Lee Kelly |
+| Unnamed role | Liz Larsen |
+| Unnamed role | Cindy Adams |
+| Unnamed role | Dave Holmes |
+| Unnamed role | Gilbert Gottfried |
+| Unnamed role | Jerry Springer |
+| Unnamed role | Kate Clinton |
+| Unnamed role | Luke Perry |
+| Unnamed role | Penn &amp; Teller |
+| Unnamed role | Robin Leach |
+| Unnamed role | Sally Jessy Raphael |
+| Unnamed role | Sebastian Bach |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brad Majors; Rocky | Jonathan Sharp | Understudy/Swing |
+| Columbia; Janet Weiss; Magenta | Aiko Nakasone | Understudy/Swing |
+| Dr. Scott; Eddie; Frank 'N' Furter; Narrator | James Stovall | Understudy/Swing |
+| Dr. Scott; Eddie; Riff Raff | Mark Price | Understudy/Swing |
+| Frank 'N' Furter; Narrator | Kevin Cahoon | Understudy/Swing |
+| Magenta | Deidre Goodwin | Understudy/Swing |
+| Swing; Brad Majors; Riff Raff; Rocky | John Jeffrey Martin | Understudy/Swing |
+| Swing; Columbia; Janet Weiss | Kristen Lee Kelly | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Phantom | Daniel C Levine | Replacement Performer |
+| Phantom | Matthew Morrison | Replacement Performer |
+| Phantom; Magenta | Yassmin Alers | Replacement Performer |
+| Phantom; Magenta | Rosa Curry | Replacement Performer |
+| Phantom; Narrator | Asa Somers | Replacement Performer |
+| Phantom; Riff Raff | Jason Wooten | Replacement Performer |
+| Phantom; Swing | Jim Osorno | Replacement Performer |
+| Swing; Columbia; Janet Weiss | Denise Summerford | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | John Korba |
+| Conductor | Henry Aronson, Lon Hoyt |
+| Musical Director | Henry Aronson |
+| New Orchestrations | Doug Katsaros |
+| Original Orchestrations | Richard Hartley |
+| Vocal Arrangements | Henry Aronson |
 | conductor | Lon Hoyt |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Angie Schworer |
+| Assistant Director | Jules Ochoa |
+| Choreographer | Jerry Mitchell |
+| Director | Christopher Ashley |
 | assistant choreographer | Angie Schworer |
 | assistant director | Jules Ochoa |
 | choreographer | Jerry Mitchell |
@@ -732,6 +1153,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Barry Richards, Michael Brown |
+| Associate Lighting Designer | Daniel Ordower, Philip S Rosenberg, Scott Davis |
+| Costume Design | David C Woolard |
+| Lighting Design | Paul Gallo |
+| Make-Up Artist | Milagros Medina Cerdeira |
+| Original Costume Design | Sue Blane |
+| Scenic Design | David Rockwell |
+| Sound Design | Domonic Sack, T Richard Fitzgerald |
+| Wig & Make-Up Design | Tom Watson |
 | assistant costume designer | Christine Field |
 | assistant lighting designer | Mick Smith |
 | assistant scenic designer | Barry Richards |
@@ -747,6 +1177,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Jackie Newman |
+| Casting | Bernard Telsey |
+| Company Manager | Eric Muratalla, Penelope Daulton |
+| General Manager | David W. Caldwell, Richard Frankel Productions |
+| General Press Representative | The Jacksina Company, Inc. |
+| Press Representative | Heather Prince, Judy Jacksina, Laura Williams |
+| Producer | Jordan Roth |
+| Promotions/Marketing | TMG - The Marketing Group |
 | assistant to the producer | Greg Raby |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Eric Muratalla |
@@ -759,6 +1198,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Brian Meister, David Hyslop |
+| Stage Manager | Brendan Smith, Marisha Ploski |
 | production manager | Peter Fulbright |
 | production stage manager | Brian Meister |
 | stage manager | Brendan Smith |
@@ -767,6 +1208,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Drums | Clint de Ganon |
+| Electric Bass | Irio O'Farrill Jr. |
+| Guitar | John Benthal |
+| Keyboard | Henry Aronson |
 | drums | Clint de Ganon |
 | electric bass | Irio O'Farrill Jr. |
 | guitar | John Benthal |
@@ -775,6 +1220,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Richard O'Brien |
+| Dance Captain | Mark Price |
+| Flying Effects | Antigravity, Inc. |
+| Licensor | The Rocky Horror Company Ltd. |
+| Lyrics | Richard O'Brien |
+| Music | Richard O'Brien |
+| Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
+| Photographer | Carol Rosegg, Joseph Cultice |
+| Produced by Arrangement with The Rocky Horror Company Ltd. | Christopher Malcolm, Howard Panter, Richard O'Brien |
+| Promotions | Leanne Schanzer Promotions |
+| Rehearsal Pianist | John Korba, Lon Hoyt |
+| Sets and Effects | Showmotion, Inc. |
+| Synthesizer | John Korba |
+| Synthesizer Programming | Henry Aronson |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Video Design | batwin + robin productions |
 | assistant to mr. woolard | Andrea Varga |
 | automated lighting programmer | David Arch |
 | bookwriter | Richard O'Brien |
@@ -830,12 +1292,8 @@ Dr. Scott in a wheelchair is brought into the laboratory by Columbia, where Fran
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -338,7 +338,166 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Sowerberry; Old Sally"
+      performer: "Sherill Price"
+      person_id: "99774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah Claypool"
+      performer: "Bill Brandon"
+      person_id: "11053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Tommy Battreall"
+      person_id: "105713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Anthony Endon"
+      person_id: "6165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Harry Gold"
+      person_id: "43993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Greg Lange"
+      person_id: "pbp-greglange"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Bart Larsen"
+      person_id: "8619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Sonny Rocco"
+      person_id: "100567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Brett Smiley"
+      person_id: "12781"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dr. Grimwig"
+      performer: "Walter Blocher"
+      person_id: "108941"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Sowerberry"
+      performer: "Dominic Chianese"
+      person_id: "23869"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Sowerberry; Old Sally"
+      performer: "Marise Counsell"
+      person_id: "74267"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Bedwin; Mrs. Corney"
+      performer: "Georgia Dell"
+      person_id: "39706"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver Twist"
+      performer: "Ronnie K Douglas"
+      person_id: "95863"
+      covers: null
+      start: null
+      end: null
+    - character: "The Artful Dodger"
+      performer: "Eugene Endon"
+      person_id: "32346"
+      covers: null
+      start: null
+      end: null
+    - character: "The Artful Dodger"
+      performer: "Harry Gold"
+      person_id: "43993"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Brownlow"
+      performer: "Walter Hook"
+      person_id: "109117"
+      covers: null
+      start: null
+      end: null
+    - character: "Bet; Charlotte Sowerberry"
+      performer: "Lesley Hunt"
+      person_id: "66623"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Grimwig"
+      performer: "John M Kimbro"
+      person_id: "58019"
+      covers: null
+      start: null
+      end: null
+    - character: "Noah Claypool"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Bumble"
+      performer: "Fred Miller"
+      person_id: "36557"
+      covers: null
+      start: null
+      end: null
+    - character: "Fagin"
+      performer: "Richard Miller"
+      person_id: "92986"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver Twist"
+      performer: "Brett Smiley"
+      person_id: "12781"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy"
+      performer: "Gretchen Van Aken"
+      person_id: "42086"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Sikes"
+      performer: "Richard Wulf"
+      person_id: "93275"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -354,6 +513,14 @@ people:
       role: "musical director"
       name: "Robert McNamee"
       person_id: "94524"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert McNamee"
+      person_id: "94524"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Eric Rogers"
+      person_id: "31238"
     - department: "direction"
       role: "assistant to the director"
       name: "Larry Oaks"
@@ -362,20 +529,55 @@ people:
       role: "director"
       name: "Peter Coe"
       person_id: "89070"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Coe"
+      person_id: "89070"
     - department: "design"
       role: "lighting designer"
+      name: "John Wyckham"
+      person_id: "58866"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Lighting Design"
       name: "John Wyckham"
       person_id: "58866"
   producers:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Donald Albery"
+      person_id: "pbp-donaldalbery"
   crew:
     - role: "production stage manager"
       name: "Ben D Kranz"
       person_id: "9162"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "Stage Manager"
+      name: "Geoffrey Johnson"
+      person_id: "38203"
+    - role: "Assistant Stage Manager"
+      name: "Moose Peting"
+      person_id: "81770"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Eric White"
+      person_id: "31286"
+      character: "Workhouse Boy / Fagin's Gang"
 box_office:
   source: null
   first_week: null
@@ -405,11 +607,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -446,6 +646,7 @@ Oliver! received thousands of performances in British schools, becoming one of t
 | --- | --- |
 | Opened | 1965-08-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1965-09-25 |
 | Performances | 64 |
 | Intermissions | 1 |
@@ -488,17 +689,26 @@ No pre-Broadway engagement recorded.
 | Mrs. Bedwin | Dodi Protero |
 | Mrs. Corney | Dawna Shove |
 | Mrs. Sowerberry | Sherill Price |
+| Mrs. Sowerberry; Old Sally | Sherill Price |
 | Nancy | Maura K Wedge |
+| Noah Claypool | Bill Brandon |
 | Noah Claypool | Billy Brandon |
 | Oliver Twist | Victor Stiles |
 | The Artful Dodger | Joey Baio |
+| Workhouse Boy / Fagin's Gang | Sonny Rocco |
+| Workhouse Boy / Fagin's Gang | Tommy Battreall |
+| Workhouse Boy / Fagin's Gang | Brett Smiley |
 | Workhouse Boy / Fagin's Gang | Christopher Month |
 | Workhouse Boy / Fagin's Gang | Eugene Endon |
+| Workhouse Boy / Fagin's Gang | Harry Gold |
 | Workhouse Boy / Fagin's Gang | Jackie Perkuhn |
+| Workhouse Boy / Fagin's Gang | Anthony Endon |
 | Workhouse Boy / Fagin's Gang | Lee Koenig |
+| Workhouse Boy / Fagin's Gang | Bart Larsen |
 | Workhouse Boy / Fagin's Gang | Paul Dwyer |
 | Workhouse Boy / Fagin's Gang | Ricky Rosenthal |
 | Workhouse Boy / Fagin's Gang | Ronnie K Douglas |
+| Workhouse Boy / Fagin's Gang | Greg Lange |
 | Workhouse Boy/Fagin's Gang | Sonny Rocco |
 | Workhouse Boy/Fagin's Gang | Tommy Battreall |
 | Workhouse Boy/Fagin's Gang | Brett Smiley |
@@ -510,12 +720,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bet; Charlotte Sowerberry | Lesley Hunt | Understudy/Swing |
+| Bill Sikes | Richard Wulf | Understudy/Swing |
+| Dr. Grimwig | Walter Blocher | Understudy/Swing |
+| Dr. Grimwig | John M Kimbro | Understudy/Swing |
+| Fagin | Richard Miller | Understudy/Swing |
+| Mr. Brownlow | Walter Hook | Understudy/Swing |
+| Mr. Bumble | Fred Miller | Understudy/Swing |
+| Mr. Sowerberry | Dominic Chianese | Understudy/Swing |
+| Mrs. Bedwin; Mrs. Corney | Georgia Dell | Understudy/Swing |
+| Mrs. Sowerberry; Old Sally | Marise Counsell | Understudy/Swing |
+| Nancy | Gretchen Van Aken | Understudy/Swing |
+| Noah Claypool | Michael McCormick | Understudy/Swing |
+| Oliver Twist | Brett Smiley | Understudy/Swing |
+| Oliver Twist | Ronnie K Douglas | Understudy/Swing |
+| The Artful Dodger | Eugene Endon | Understudy/Swing |
+| The Artful Dodger | Harry Gold | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Workhouse Boy / Fagin's Gang | Eric White | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Eric Rogers |
+| Musical Director | Robert McNamee |
 | lyricist | Lionel Bart |
 | musical director | Robert McNamee |
 | orchestrator | Eric Rogers |
@@ -524,6 +759,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Coe |
 | assistant to the director | Larry Oaks |
 | director | Peter Coe |
 
@@ -531,12 +767,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sean Kenny |
+| Lighting Design | John Wyckham |
+| Scenic Design | Sean Kenny |
 | lighting designer | John Wyckham |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Alan Shayne, Michael Shurtleff |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Martin Beck General Manager | Louis A Lotito |
+| Press Representative | Jay Russell |
+| Producer | David Merrick, Donald Albery |
 | casting | Michael Shurtleff |
 | general manager | Jack Schlissel |
 | general press representative | Lee Solters |
@@ -547,6 +792,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Moose Peting |
+| Production Stage Manager | Ben Kranz |
+| Stage Manager | Geoffrey Johnson |
 | production stage manager | Ben D Kranz |
 
 ## Orchestra
@@ -557,6 +805,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Lionel Bart |
+| Dance Captain | Moose Peting |
+| Dog Handler | Linda Fisher |
+| Freely adapted from "Oliver Twist" | Charles Dickens |
+| Lyrics | Lionel Bart |
+| Manager | Irving Cone |
+| Music | Lionel Bart |
+| Music Contractor | Morris Stonzek |
+| Production Supervisor | Samuel Liff |
+| Technical Supervisor | Ian Albery |
 | assistant to mr. liff | Linda Otto |
 | assistant to mr. schlissel | David Payne |
 | dance captain | Moose Peting |
@@ -590,14 +848,13 @@ The next morning, at Mr. Brownlow's house in Bloomsbury, Mrs. Bedwin, the housek
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

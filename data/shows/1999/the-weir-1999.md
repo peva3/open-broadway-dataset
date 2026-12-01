@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-03-23"
   opening: "1999-04-01"
   closing: "1999-11-28"
 counts:
-  previews: null
+  previews: 10
   performances: 277
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Finbar; Jack"
+      performer: "Gerard Doyle"
+      person_id: "pbp-gerarddoyle"
+      covers: null
+      start: null
+      end: null
+    - character: "Valerie"
+      performer: "Fiana Toibin"
+      person_id: "33740"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,6 +99,22 @@ people:
       role: "director"
       name: "Ian Rickson"
       person_id: "47954"
+    - department: "direction"
+      role: "Director"
+      name: "Ian Rickson"
+      person_id: "47954"
+    - department: "direction"
+      role: "Jujamcyn Theaters Producing Director"
+      name: "Paul Libin"
+      person_id: "87782"
+    - department: "direction"
+      role: "Jujamcyn Theaters Creative Director"
+      name: "Jack Viertel"
+      person_id: "50719"
+    - department: "direction"
+      role: "Manhattan Theatre Club Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
     - department: "design"
       role: "sound designer"
       name: "Paul Arditti"
@@ -99,6 +127,26 @@ people:
       role: "costume designer"
       name: "Rae Smith"
       person_id: "90933"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Jujamcyn Theaters Chairman"
+      name: "James H. Binger"
+      person_id: "pbp-jameshbinger"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -109,10 +157,61 @@ people:
     - role: "producer"
       name: "Thomas Viertel"
       person_id: "104792"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Manhattan Theatre Club Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Producer"
+      name: "The Turnstyle Group"
+      person_id: "pbp-theturnstylegroup"
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Associate Producer"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "Associate Producer"
+      name: "Judith Marinoff"
+      person_id: "pbp-judithmarinoff"
+    - role: "Associate Producer"
+      name: "Nancy Myers"
+      person_id: "83547"
+    - role: "Original Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
   crew:
     - role: "production stage manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "UK Production Manager"
+      name: "Front Row Productions"
+      person_id: "pbp-frontrowproductions"
+    - role: "UK Production Manager"
+      name: "Ed Wilson"
+      person_id: "26646"
+    - role: "Production Stage Manager"
+      name: "Brian Meister"
+      person_id: "12913"
+    - role: "Stage Manager"
+      name: "Pamela Edington"
+      person_id: "86630"
   orchestra: []
   replacements: []
 box_office:
@@ -323,11 +422,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -363,7 +459,8 @@ The Weir is a play written by Conor McPherson in 1997. It was first produced at 
 | Field | Value |
 | --- | --- |
 | Opened | 1999-04-01 |
-| Previewed from | — |
+| Previewed from | 1999-03-23 |
+| Previews | 10 |
 | Closed | 1999-11-28 |
 | Performances | 277 |
 | Intermissions | 0 |
@@ -391,7 +488,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Finbar; Jack | Gerard Doyle | Understudy/Swing |
+| Valerie | Fiana Toibin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -401,12 +505,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ian Rickson |
+| Jujamcyn Theaters Creative Director | Jack Viertel |
+| Jujamcyn Theaters Producing Director | Paul Libin |
+| Manhattan Theatre Club Artistic Director | Lynne Meadow |
 | director | Ian Rickson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rae Smith |
+| Jujamcyn Theaters Chairman | James H. Binger |
+| Lighting Design | Paule Constable |
+| Scenic Design | Rae Smith |
+| Sound Design | Paul Arditti |
 | costume designer | Rae Smith |
 | lighting designer | Paule Constable |
 | sound designer | Paul Arditti |
@@ -415,6 +528,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | James D Stern, Judith Marinoff, Nancy Myers |
+| Company Manager | Marc Borsak |
+| General Manager | Laura Green, Richard Frankel |
+| General Press Representative | Helene Davis Publicity |
+| Manhattan Theatre Club Executive Producer | Barry Grove |
+| Marketing | Scott Walton Communications, TMG - The Marketing Group |
+| Original Producer | The Royal Court Theatre |
+| Press Representative | Beth Stevens, Helene Davis |
+| Producer | ATG Entertainment, Jujamcyn Theaters, Manhattan+Theatre+Club, Marc Routh, Richard Frankel, Steven Baruch, The Turnstyle Group, Tom Viertel |
+| U.S. Casting | Charlotte Moore, Ciaran O'Reilly |
+| UK Casting | Lisa Makin |
 | advertising | Inc. Serino Coyne |
 | associate producer | James D Stern |
 | company manager | Marc Borsak |
@@ -428,6 +553,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Brian Meister |
+| Stage Manager | Pamela Edington |
+| UK Production Manager | Ed Wilson, Front Row Productions |
 | production stage manager | Brian Meister |
 
 ## Orchestra
@@ -438,6 +566,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Author | Conor McPherson |
+| Jujamcyn Theaters President | Rocco Landesman |
+| Photographer | Ivan Kynl |
+| Promotions | Leanne Schanzer Promotions |
+| Special Effects | Bill McComb, Chic Silber |
+| Technical Supervisor | Tech Production Services, Inc. |
+| Vocal Coach | Deborah Hecht |
 | playwright | Conor McPherson |
 | promotions | Seth L Schapiro |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -476,14 +611,10 @@ The building of a hydroelectric dam, or weir, on a local waterway many years bef
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

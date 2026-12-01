@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-02-27"
   opening: "2007-03-22"
   closing: "2008-06-29"
 counts:
@@ -255,7 +255,139 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Erin Davie"
+      person_id: "31372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sean Martin Hingston"
+      person_id: "99149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Elder"
+      person_id: "21698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gerry Vichi"
+      person_id: "40129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective O'Farrell; Roy Stetson"
+      performer: "Kevin Bernard"
+      person_id: "63592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connie Subbotin; Jessica Cranshaw"
+      performer: "Patty Goble"
+      person_id: "87390"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Bambi Bernét"
+      performer: "Ashley Amber"
+      person_id: "7463"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bobby Pepper"
+      performer: "David Eggers"
+      person_id: "21695"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "J Austin Eyer"
+      person_id: "49265"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Niki Harris"
+      performer: "Allison Spratt"
+      person_id: "3885"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Johnny Harmon; Oscar Shapiro; Sidney Bernstein"
+      performer: "Jerome Vivona"
+      person_id: "54859"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Fox; Christopher Belling; Lieutenant Frank Cioffi"
+      performer: "Kevin Bernard"
+      person_id: "63592"
+      covers: null
+      start: null
+      end: null
+    - character: "Niki Harris"
+      performer: "Nili Bassman"
+      person_id: "84887"
+      covers: null
+      start: null
+      end: null
+    - character: "Bambi Bernét"
+      performer: "Jennifer Dunne"
+      person_id: "54516"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Fox; Daryl Grady"
+      performer: "Matt Farnsworth"
+      person_id: "76577"
+      covers: null
+      start: null
+      end: null
+    - character: "Daryl Grady; Oscar Shapiro; Sidney Bernstein"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      covers: null
+      start: null
+      end: null
+    - character: "Carmen Bernstein; Georgia Hendricks; Jessica Cranshaw"
+      performer: "Paula Leggett Chase"
+      person_id: "88150"
+      covers: null
+      start: null
+      end: null
+    - character: "Carmen Bernstein"
+      performer: "Patty Goble"
+      person_id: "87390"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby Pepper; Johnny Harmon"
+      performer: "Jim Newman"
+      person_id: "55527"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby Pepper"
+      performer: "Ward Billeisen"
+      person_id: "109428"
+      covers: null
+      start: null
+      end: null
+    - character: "Georgia Hendricks; Jessica Cranshaw"
+      performer: "Darcie Roberts"
+      person_id: "21253"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -279,6 +411,26 @@ people:
       role: "orchestrator"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Conductor"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Sam Davis"
+      person_id: "98068"
+    - department: "music"
+      role: "Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "David Loud"
+      person_id: "22008"
     - department: "direction"
       role: "assistant director"
       name: "Dave Solomon"
@@ -299,6 +451,26 @@ people:
       role: "director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Dave Solomon"
+      person_id: "21449"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -355,6 +527,50 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Mike Farfalla"
+      person_id: "79592"
   producers:
     - role: "associate producer"
       name: "Barbara Fodor"
@@ -362,6 +578,33 @@ people:
     - role: "producer"
       name: "Daryl Roth"
       person_id: "21367"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Roger Horchow"
+      person_id: "95395"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Ted Hartley"
+      person_id: "pbp-tedhartley"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "American Premiere Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Associate Producer"
+      name: "Barbara Fodor"
+      person_id: "8217"
+    - role: "Associate Producer"
+      name: "Peter Fodor"
+      person_id: "89151"
   crew:
     - role: "assistant stage manager"
       name: "Kevin Bertolacci"
@@ -369,6 +612,15 @@ people:
     - role: "stage manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "Stage Manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+    - role: "Assistant Stage Manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
+    - role: "Assistant Stage Manager"
+      name: "Jerome Vivona"
+      person_id: "54859"
   orchestra:
     - instrument: "reed 2 (oboe/english horn/tenor sax/clarinet)"
       performer: "\"i\" Al Hunt"
@@ -434,7 +686,147 @@ people:
       performer: "William Ellison"
       person_id: "110568"
       chair: null
-  replacements: []
+    - instrument: "Piano and Synthesizer"
+      performer: "Sam Davis"
+      person_id: "98068"
+      chair: null
+    - instrument: "Acoustic Bass"
+      performer: "Robert Renino"
+      person_id: "94725"
+      chair: null
+    - instrument: "Acoustic Guitar, Electric Guitar, Banjo, Classical Guitar"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Bass Trombone, Tuba"
+      performer: "Jennifer Wharton"
+      person_id: "54628"
+      chair: null
+    - instrument: "Bassoon, Bass Clarinet, Baritone Sax, Flute, Clarinet"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Clarinet, Alto Sax, Soprano Sax"
+      performer: "Owen Kotler"
+      person_id: "86417"
+      chair: null
+    - instrument: "Drums"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "Flute, Piccolo Clarinet, Alto Sax"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "French Horn 1"
+      performer: "RJ Kelley"
+      person_id: "90790"
+      chair: null
+    - instrument: "French Horn 2"
+      performer: "Angela Cordell"
+      person_id: "pbp-angelacordell"
+      chair: null
+    - instrument: "Oboe, English Horn, Clarinet, Tenor Sax"
+      performer: "Al Hunt"
+      person_id: "pbp-alhunt"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Gregory Landes"
+      person_id: "41984"
+      chair: null
+    - instrument: "Trombone 1"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "Trumpet 1"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Stuart Andrews"
+      person_id: "101804"
+      chair: null
+    - instrument: "Acoustic Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+    - instrument: "Flute, Piccolo Clarinet, Alto Sax"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "French Horn 2"
+      performer: "Eric C. Davis"
+      person_id: "pbp-ericcdavis"
+      chair: null
+    - instrument: "Oboe, English Horn, Clarinet, Tenor Sax"
+      performer: "Julia Ferrara"
+      person_id: "pbp-juliaferrara"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Jeremy Miloszewicz"
+      person_id: "pbp-jeremymiloszewicz"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Callie Carter"
+      person_id: "14009"
+      character: "Arlene Barruca"
+    - role: "Replacement Performer"
+      name: "Sean McKnight"
+      person_id: "pbp-seanmcknight"
+      character: "Brick Hawvermale"
+    - role: "Replacement Performer"
+      name: "Aaron Ramey"
+      person_id: "496"
+      character: "Harv Fremont; Daryl Grady"
+    - role: "Replacement Performer"
+      name: "Shannon Lewis"
+      person_id: "99494"
+      character: "Jan Setler; Mona Page; Bambi Bernét; Georgia Hendricks"
+    - role: "Replacement Performer"
+      name: "J Austin Eyer"
+      person_id: "49265"
+      character: "Johnny Harmon"
+    - role: "Replacement Performer"
+      name: "Jennifer Frankel"
+      person_id: "54524"
+      character: "Marjorie Cook; Carmen Bernstein; Jessica Cranshaw"
+    - role: "Replacement Performer"
+      name: "Matt Wall"
+      person_id: "76639"
+      character: "Randy Dexter"
+    - role: "Replacement Performer"
+      name: "David Elder"
+      person_id: "21698"
+      character: "Randy Dexter; Bobby Pepper"
+    - role: "Replacement Performer"
+      name: "John MacInnis"
+      person_id: "58035"
+      character: "Randy Dexter; Bobby Pepper"
+    - role: "Replacement Performer"
+      name: "Bridget Berger"
+      person_id: "12983"
+      character: "Roberta Wooster; Georgia Hendricks; Jessica Cranshaw"
+    - role: "Replacement Performer"
+      name: "Julie Tolivar"
+      person_id: "61247"
+      character: "Roberta Wooster; Georgia Hendricks; Jessica Cranshaw"
+    - role: "Replacement Performer"
+      name: "Sean Samuels"
+      person_id: "99172"
+      character: "Ronnie Driscoll"
+    - role: "Replacement Performer"
+      name: "Lorin Latarro"
+      person_id: "68668"
+      character: "Swing; Bambi Bernét"
+    - role: "Replacement Performer"
+      name: "Stephanie Youell"
+      person_id: "pbp-stephanieyouell"
+      character: "Swing; Bambi Bernét; Niki Harris"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-03-04"
@@ -933,11 +1325,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -975,7 +1365,8 @@ Based on the original book and concept of the same name by Peter Stone, the musi
 | Field | Value |
 | --- | --- |
 | Opened | 2007-03-22 |
-| Previewed from | — |
+| Previewed from | 2007-02-27 |
+| Previews | unknown |
 | Closed | 2008-06-29 |
 | Performances | 511 |
 | Intermissions | 1 |
@@ -999,7 +1390,9 @@ No pre-Broadway engagement recorded.
 | Brick Hawvermale | Ward Billeisen |
 | Carmen Bernstein | Debra Monk |
 | Christopher Belling | Edward Hibbert |
+| Connie Subbotin; Jessica Cranshaw | Patty Goble |
 | Daryl Grady | John Bolton |
+| Detective O'Farrell; Roy Stetson | Kevin Bernard |
 | Georgia Hendricks | Karen Ziemba |
 | Harv Fremont | Matt Farnsworth |
 | Jan Setler | Jennifer Dunne |
@@ -1023,17 +1416,61 @@ No pre-Broadway engagement recorded.
 | Russ Cochran | Christopher Spaulding |
 | Sasha Iljinsky | David Loud |
 | Sidney Bernstein | Ernie Sabella |
+| Unnamed role | David Elder |
+| Unnamed role | Erin Davie |
+| Unnamed role | Gerry Vichi |
+| Unnamed role | Sean Martin Hingston |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aaron Fox; Christopher Belling; Lieutenant Frank Cioffi | Kevin Bernard | Understudy/Swing |
+| Aaron Fox; Daryl Grady | Matt Farnsworth | Understudy/Swing |
+| Bambi Bernét | Jennifer Dunne | Understudy/Swing |
+| Bobby Pepper | Ward Billeisen | Understudy/Swing |
+| Bobby Pepper; Johnny Harmon | Jim Newman | Understudy/Swing |
+| Carmen Bernstein | Patty Goble | Understudy/Swing |
+| Carmen Bernstein; Georgia Hendricks; Jessica Cranshaw | Paula Leggett Chase | Understudy/Swing |
+| Daryl Grady; Oscar Shapiro; Sidney Bernstein | Michael X Martin | Understudy/Swing |
+| Georgia Hendricks; Jessica Cranshaw | Darcie Roberts | Understudy/Swing |
+| Niki Harris | Nili Bassman | Understudy/Swing |
+| Swing | J Austin Eyer | Understudy/Swing |
+| Swing; Bambi Bernét | Ashley Amber | Understudy/Swing |
+| Swing; Bobby Pepper | David Eggers | Understudy/Swing |
+| Swing; Johnny Harmon; Oscar Shapiro; Sidney Bernstein | Jerome Vivona | Understudy/Swing |
+| Swing; Niki Harris | Allison Spratt | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arlene Barruca | Callie Carter | Replacement Performer |
+| Brick Hawvermale | Sean McKnight | Replacement Performer |
+| Harv Fremont; Daryl Grady | Aaron Ramey | Replacement Performer |
+| Jan Setler; Mona Page; Bambi Bernét; Georgia Hendricks | Shannon Lewis | Replacement Performer |
+| Johnny Harmon | J Austin Eyer | Replacement Performer |
+| Marjorie Cook; Carmen Bernstein; Jessica Cranshaw | Jennifer Frankel | Replacement Performer |
+| Randy Dexter | Matt Wall | Replacement Performer |
+| Randy Dexter; Bobby Pepper | David Elder | Replacement Performer |
+| Randy Dexter; Bobby Pepper | John MacInnis | Replacement Performer |
+| Roberta Wooster; Georgia Hendricks; Jessica Cranshaw | Bridget Berger | Replacement Performer |
+| Roberta Wooster; Georgia Hendricks; Jessica Cranshaw | Julie Tolivar | Replacement Performer |
+| Ronnie Driscoll | Sean Samuels | Replacement Performer |
+| Swing; Bambi Bernét | Lorin Latarro | Replacement Performer |
+| Swing; Bambi Bernét; Niki Harris | Stephanie Youell | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Director | Sam Davis |
+| Conductor | David Loud |
+| Musical Director | David Loud |
+| Orchestrations | William David Brohn |
+| Vocal Arrangements | David Loud |
 | composer | John Kander |
 | dance music arranger | David Chase |
 | lyricist | Fred Ebb |
@@ -1044,6 +1481,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Dave Solomon |
+| Associate Choreographer | JoAnn M Hunter |
+| Choreographer | Rob Ashford |
+| Director | Scott Ellis |
+| Fight Director | Rick Sordelet |
 | assistant director | Dave Solomon |
 | associate choreographer | JoAnn M Hunter |
 | choreographer | Rob Ashford |
@@ -1054,6 +1496,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Rachel Attridge |
+| Assistant Lighting Designer | Joel Silver |
+| Assistant Sound Designer | Mike Farfalla |
+| Associate Costume Designer | Thomas M Beall |
+| Associate Lighting Designer | Hilary Manners |
+| Associate Scenic Designer | Michael Carnahan |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Brian Ronan |
 | aerial effects designer | Paul Rubin |
 | assistant costume designer | Rachel Attridge |
 | assistant lighting designer | Joel Silver |
@@ -1073,6 +1526,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| American Premiere Producer | Center Theatre Group |
+| Assistant Company Manager | Kevin Beebee |
+| Associate Company Manager | Beverly Edwards |
+| Associate Producer | Barbara Fodor, Peter Fodor |
+| Casting | Jim Carnahan |
+| Company Manager | Beverly Edwards, Bruce Klinger |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Chris Boneau, Jim Byk, Juliana Hannett, Matt Ross |
+| Producer | Center Theatre Group, Daryl Roth, Jane Bergère, Roger Berlind, Roger Horchow, Ted Hartley |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Kevin Beebee |
 | associate company manager | Beverly Edwards |
@@ -1089,6 +1554,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jerome Vivona, Kevin Bertolacci |
+| Stage Manager | Scott Taylor Rollison |
 | assistant stage manager | Kevin Bertolacci |
 | stage manager | Scott Taylor Rollison |
 
@@ -1096,6 +1563,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Acoustic Bass | Bill Ellison, Robert Renino |
+| Acoustic Guitar, Electric Guitar, Banjo, Classical Guitar | Greg Utzig |
+| Bass Trombone, Tuba | Jennifer Wharton |
+| Bassoon, Bass Clarinet, Baritone Sax, Flute, Clarinet | Mark Thrasher |
+| Clarinet, Alto Sax, Soprano Sax | Owen Kotler |
+| Drums | Bruce Doctor |
+| Flute, Piccolo Clarinet, Alto Sax | Andrew Sterman, Steven Kenyon |
+| French Horn 1 | RJ Kelley |
+| French Horn 2 | Angela Cordell, Eric C. Davis |
+| Keyboard Programmer | Stuart Andrews |
+| Oboe, English Horn, Clarinet, Tenor Sax | Al Hunt, Julia Ferrara |
+| Percussion | Gregory Landes |
+| Piano and Synthesizer | Sam Davis |
+| Trombone 1 | Charles Gordon |
+| Trumpet 1 | Don Downs |
+| Trumpet 2 | Jeremy Miloszewicz, Matthew Peterson |
 | acoustic bass | Robert Renino, William Ellison |
 | acoustic/electric/banjo/classical guitar | Greg Utzig |
 | bass trombone/tuba | Jennifer Wharton |
@@ -1116,6 +1599,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | John Kander, Rupert Holmes |
+| Aerial Effects Design | Paul Rubin |
+| Assistant Dance Captain | Ashley Amber |
+| Assistant to Mr. Long | Brenda Abbandandolo, Cathy Parrott |
+| Assistant to Ms. Louizos | Zhanna Gurvich |
+| Book | Rupert Holmes |
+| Creative Associate to Mr. Holmes | Teressa Jennings |
+| Dance Arrangements | David Chase |
+| Dance Captain | David Eggers |
+| Dialect Coach | Kate Wilson |
+| House Contractor | Charles Gordon |
+| Lyrics | Fred Ebb |
+| Music | John Kander |
+| Music Copying Services | Larry H. Abel |
+| Musical Coordinator | John Monaco |
+| Original Book & Concept | Peter Stone |
+| Production Photographer | Joan Marcus |
+| Production Supervisor | Beverley Randolph |
+| Rehearsal Pianist | Paul Ford, Sue Anschutz |
+| Set Design | Anna Louizos |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | assistant dance captain | Ashley Amber |
 | bookwriter | Rupert Holmes |
 | conceiver | Peter Stone |
@@ -1179,12 +1683,9 @@ Cioffi is left alone with the winsome Niki, who is now the understudy for Georgi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-04-29"
-  closing: null
+  closing: "1930-05-01"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "President Theatre"
       city: "New York"
       start: "1930-04-29"
-      end: null
+      end: "1930-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -43,6 +43,9 @@ people:
   creative: []
   producers:
     - role: "producer"
+      name: "Joseph Leone"
+      person_id: "59763"
+    - role: "Producer"
       name: "Joseph Leone"
       person_id: "59763"
   crew: []
@@ -81,7 +84,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -111,12 +113,13 @@ sources:
 | --- | --- |
 | Opened | 1930-04-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-05-01 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | President Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -134,6 +137,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -150,6 +157,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph Leone |
 | producer | Joseph Leone |
 
 ## Stage Crew
@@ -164,6 +172,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Irving Kaye Davis |
 | playwright | Irving Kaye Davis |
 
 ## Box Office
@@ -184,7 +193,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

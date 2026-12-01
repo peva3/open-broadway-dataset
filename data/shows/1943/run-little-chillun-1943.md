@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1943-08-11"
       end: "1943-08-26"
@@ -464,6 +464,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Brother Absalom Brown; Novitiate"
+      performer: "Roger Alford"
+      person_id: "95341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessiola Hicks; Pilgrim Choir"
+      performer: "Miriam Burton"
+      person_id: "80376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Lulu Jane Hunt"
+      performer: "Eloise C Uggams"
+      person_id: "30192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Goliath Simpson; Novitiate"
+      performer: "William O Davis"
+      person_id: "111260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother George W. Jenkins; Novitiate"
+      performer: "Elijah Hodges"
+      person_id: "29327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie; Singer"
+      performer: "Charles Holland"
+      person_id: "16478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeems Jackson; Pilgrim Choir"
+      performer: "Edwin Roche"
+      person_id: "28569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Bartholomew Little; Novitiate"
+      performer: "Wardell Saunders"
+      person_id: "109452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert Lopez"
+      person_id: "94444"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -476,6 +539,10 @@ people:
       role: "musical director"
       name: "Hall Johnson"
       person_id: "42977"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hall Johnson"
+      person_id: "42977"
     - department: "direction"
       role: "director"
       name: "Clarence Muse"
@@ -484,8 +551,24 @@ people:
       role: "choreographer"
       name: "Felicia Sorel"
       person_id: "33588"
+    - department: "direction"
+      role: "Director"
+      name: "Clarence Muse"
+      person_id: "18639"
+    - department: "direction"
+      role: "Choreography"
+      name: "Felicia Sorel"
+      person_id: "33588"
     - department: "design"
       role: "scenic designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Costume Design"
       name: "Perry Watkins"
       person_id: "88952"
   producers:
@@ -495,6 +578,15 @@ people:
     - role: "producer"
       name: "Lew Cooper"
       person_id: "66929"
+    - role: "Producer"
+      name: "Lew Cooper"
+      person_id: "66929"
+    - role: "Associated Producer"
+      name: "Meyer Davis"
+      person_id: "78364"
+    - role: "Associated Producer"
+      name: "George Jessel"
+      person_id: "38940"
   crew: []
   orchestra: []
   replacements: []
@@ -555,7 +647,7 @@ sources:
 
 # Run, Little Chillun
 
-*Revival play · opened 11 August 1943 at the Hudson Theatre (Broadway), New York*
+*Revival play · opened 11 August 1943 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -567,11 +659,12 @@ Run, Little Chillun or Run Little Chillun is a folk opera written by Hall Johnso
 | --- | --- |
 | Opened | 1943-08-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-08-26 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -584,14 +677,20 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Belle | Viola Anderson |
 | Bessiola Hicks | Miriam Burton |
+| Bessiola Hicks; Pilgrim Choir | Miriam Burton |
 | Blind Man | Clarence Harris |
 | Brother Absalom Brown | Roger Alford |
+| Brother Absalom Brown; Novitiate | Roger Alford |
+| Brother Bartholomew Little; Novitiate | Wardell Saunders |
 | Brother Esau Redd | Robert Harvey |
 | Brother George W. Jenkins | Elijah Hodges |
+| Brother George W. Jenkins; Novitiate | Elijah Hodges |
+| Brother Goliath Simpson; Novitiate | William O Davis |
 | Brother Jeremiah Johnson | Randall Steplight |
 | Brother Jo-Ba | Walter Mosby |
 | Brother Moses | P Jay Sidney |
 | Charlie | Charles Holland |
+| Charlie; Singer | Charles Holland |
 | Chorus | Sylvanna Cole |
 | Chorus | Thornton Cherokee |
 | Chorus | John Alele |
@@ -614,10 +713,12 @@ No pre-Broadway engagement recorded.
 | Dancer | Norma Ross |
 | Dancer | Nyoka Pleasant |
 | Dancer | Olive Gordon |
+| Dancer | Robert Lopez |
 | Dancer | "ii" Robert Lopez |
 | Dancer | Roxie Foster |
 | Elder Tongola | Service Bell |
 | Ella | Helen Dowdy |
+| Jeems Jackson; Pilgrim Choir | Edwin Roche |
 | Jim | Caleb Peterson |
 | Mag | Gertrude Saunders |
 | Mame | Myrtle Anderson |
@@ -634,6 +735,7 @@ No pre-Broadway engagement recorded.
 | Sexton of the Hope Baptist Church | Adolph Henderson |
 | Sister Flossie Lou Little | Bertha Powell |
 | Sister Judy Ann Hicks | Maggie Carter |
+| Sister Lulu Jane Hunt | Eloise C Uggams |
 | Sister Lulu Jane Hunt | Eloise Uggams |
 | Sister Mahalie Ockletree | Rosalie King |
 | Sister Mata | Fredye Marshall |
@@ -651,10 +753,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Hall Johnson |
 | composer | Hall Johnson |
 | musical director | Hall Johnson |
 
@@ -662,6 +769,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Felicia Sorel |
+| Director | Clarence Muse |
 | choreographer | Felicia Sorel |
 | director | Clarence Muse |
 
@@ -669,12 +778,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Perry Watkins |
+| Scenic Design | Perry Watkins |
 | scenic designer | Perry Watkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | George Jessel, Meyer Davis |
+| Producer | Lew Cooper |
 | producer | Lew Cooper |
 | producer (in association with) | George Jessel |
 
@@ -688,7 +801,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Hall Johnson |
+| Production Supervisor | Lew Cooper |
+| Writer | Hall Johnson |
 
 ## Box Office
 

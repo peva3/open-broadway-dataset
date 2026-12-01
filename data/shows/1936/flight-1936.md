@@ -38,10 +38,17 @@ people:
       role: "director"
       name: "Ira Silberstein"
       person_id: "48372"
+    - department: "direction"
+      role: "Director"
+      name: "Ira Silberstein"
+      person_id: "48372"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Theatre of Youth of the Federal Theatre Project"
+      person_id: "pbp-theatreofyouthofthefederaltheatreproject"
   crew: []
   orchestra: []
   replacements: []
@@ -122,6 +129,7 @@ In 1972 Valentin Bibik composed the opera Flight, op.12/45, based on the play. T
 | --- | --- |
 | Opened | 1936-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 22 |
 | Intermissions | 0 |
@@ -141,6 +149,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,6 +161,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ira Silberstein |
 | director | Ira Silberstein |
 
 ## Design
@@ -159,6 +172,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Theatre of Youth of the Federal Theatre Project |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

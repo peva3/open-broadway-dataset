@@ -149,7 +149,488 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Kayko"
+      person_id: "pbp-kayko"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John-Michael Lyles"
+      person_id: "pbp-johnmichaellyles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brandon Cameron"
+      person_id: "pbp-brandoncameron"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeffrey Cornelius"
+      person_id: "pbp-jeffreycornelius"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joshua Colley"
+      person_id: "60347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Krause"
+      person_id: "57906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Wolfe"
+      person_id: "50764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ali Louis Bourzgui"
+      person_id: "pbp-alilouisbourzgui"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carlos Valdes"
+      person_id: "pbp-carlosvaldes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordan Fisher"
+      person_id: "59253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordan Dobson"
+      person_id: "59251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Norbert Leo Butz"
+      person_id: "85246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "J. Harrison Ghee"
+      person_id: "pbp-jharrisonghee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kurt Elling"
+      person_id: "pbp-kurtelling"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel Breaker"
+      person_id: "20869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephanie Mills"
+      person_id: "101157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jon+Jon Briones"
+      person_id: "59034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lillias White"
+      person_id: "67599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "T+Oliver Reid"
+      person_id: "102823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amber Iman"
+      person_id: "4223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gaby Moreno"
+      person_id: "pbp-gabymoreno"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rebecca Naomi Jones"
+      person_id: "91884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Merle Dandridge"
+      person_id: "78260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Allison Russell"
+      person_id: "pbp-allisonrussell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Yola"
+      person_id: "pbp-yola"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ani DiFranco"
+      person_id: "pbp-anidifranco"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betty Who"
+      person_id: "pbp-bettywho"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jewelle Blackman"
+      person_id: "55351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lana Gordon"
+      person_id: "64545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jasmin Savoy Brown"
+      person_id: "pbp-jasminsavoybrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordan Tyson"
+      person_id: "pbp-jordantyson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Morgan Dudley"
+      person_id: "pbp-morgandudley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Myra Molloy"
+      person_id: "pbp-myramolloy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "KC Dela Cruz"
+      person_id: "pbp-kcdelacruz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hailey Kilgore"
+      person_id: "42850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maia Reficco"
+      person_id: "pbp-maiareficco"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Isa Briones"
+      person_id: "pbp-isabriones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lola Tung"
+      person_id: "pbp-lolatung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Solea Pfeiffer"
+      person_id: "pbp-soleapfeiffer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Davis"
+      person_id: "9164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gary Dourdan"
+      person_id: "pbp-garydourdan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paulo Szot"
+      person_id: "88325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matthew Patrick Quinn"
+      person_id: "pbp-matthewpatrickquinn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Phillip Boykin"
+      person_id: "89899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Hewitt"
+      person_id: "105440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelly Belarmino"
+      person_id: "pbp-kellybelarmino"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Khori Michelle Petinaud"
+      person_id: "63749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marla Louissaint"
+      person_id: "pbp-marlalouissaint"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brit West"
+      person_id: "pbp-britwest"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Belén Moyano"
+      person_id: "pbp-belenmoyano"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lindsey Hailes"
+      person_id: "pbp-lindseyhailes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amelia Cormack"
+      person_id: "pbp-ameliacormack"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shea Renne"
+      person_id: "pbp-shearenne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Soara Joye Ross"
+      person_id: "100444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessie Shelton"
+      person_id: "55299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mariand Torres"
+      person_id: "73260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workers Chorus"
+      performer: "Afra Hines"
+      person_id: "1255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workers Chorus"
+      performer: "Timothy Hughes"
+      person_id: "105065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workers Chorus"
+      performer: "John Krause"
+      person_id: "57906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workers Chorus"
+      performer: "Kimberly Marable"
+      person_id: "63858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workers Chorus"
+      performer: "Ahmad Simmons"
+      person_id: "1408"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Malcolm Armwood"
+      person_id: "71744"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Hades; Hermes"
+      performer: "T+Oliver Reid"
+      person_id: "102823"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Eurydice; Fates"
+      performer: "Jessie Shelton"
+      person_id: "55299"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Eurydice; Fates"
+      performer: "Khaila Wilcoxon"
+      person_id: "63741"
+      covers: null
+      start: null
+      end: null
+    - character: "Orpheus"
+      performer: "John Krause"
+      person_id: "57906"
+      covers: null
+      start: null
+      end: null
+    - character: "Orpheus; Hermes"
+      performer: "Ahmad Simmons"
+      person_id: "1408"
+      covers: null
+      start: null
+      end: null
+    - character: "Persephone"
+      performer: "Afra Hines"
+      person_id: "1255"
+      covers: null
+      start: null
+      end: null
+    - character: "Persephone; Fates"
+      performer: "Kimberly Marable"
+      person_id: "63858"
+      covers: null
+      start: null
+      end: null
+    - character: "Hades"
+      performer: "Timothy Hughes"
+      person_id: "105065"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -161,6 +642,42 @@ people:
       role: "arrangements and orchestrations"
       name: "Todd Sickafoose"
       person_id: "105253"
+    - department: "music"
+      role: "Conductor"
+      name: "Liam Robinson"
+      person_id: "67114"
+    - department: "music"
+      role: "Music Director"
+      name: "Liam Robinson"
+      person_id: "67114"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Liam Robinson"
+      person_id: "67114"
+    - department: "music"
+      role: "Arrangements & Orchestrations"
+      name: "Michael Chorney"
+      person_id: "pbp-michaelchorney"
+    - department: "music"
+      role: "Arrangements & Orchestrations"
+      name: "Todd Sickafoose"
+      person_id: "105253"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Cody Owen Stine"
+      person_id: "pbp-codyowenstine"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Liam Robinson"
+      person_id: "67114"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Nathan Koci"
+      person_id: "83927"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Sean Mayes"
+      person_id: "pbp-seanmayes"
     - department: "direction"
       role: "choreography"
       name: "David Neumann"
@@ -169,6 +686,46 @@ people:
       role: "director"
       name: "Rachel Chavkin"
       person_id: "90832"
+    - department: "direction"
+      role: "Choreographer"
+      name: "David Neumann"
+      person_id: "22098"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tamilla Woodard"
+      person_id: "pbp-tamillawoodard"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Katie Rose McLaughlin"
+      person_id: "pbp-katierosemclaughlin"
+    - department: "direction"
+      role: "Associate Director"
+      name: "abigail jean-baptiste"
+      person_id: "pbp-abigailjeanbaptiste"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tiffani Swalley"
+      person_id: "pbp-tiffaniswalley"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Keenan Tyler Oliphant"
+      person_id: "pbp-keenantyleroliphant"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Emilio Ramos"
+      person_id: "pbp-emilioramos"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "T+Oliver Reid"
+      person_id: "102823"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "Malcolm Armwood"
+      person_id: "71744"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Chika V. Ike"
+      person_id: "pbp-chikavike"
     - department: "design"
       role: "lighting designer"
       name: "Bradley King"
@@ -185,13 +742,456 @@ people:
       role: "set designer"
       name: "Rachel Hauck"
       person_id: "90844"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rachel Hauck"
+      person_id: "90844"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Bradley King"
+      person_id: "12615"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jessica Paz"
+      person_id: "55191"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Meredith B. Ries"
+      person_id: "pbp-meredithbries"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lawrence E. Moten III"
+      person_id: "pbp-lawrenceemoteniii"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Ryan Howell"
+      person_id: "pbp-ryanhowell"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Susannah Hyde"
+      person_id: "pbp-susannahhyde"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jessica Bonaventure"
+      person_id: "pbp-jessicabonaventure"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Brooke Henderson"
+      person_id: "pbp-brookehenderson"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Alex Mannix"
+      person_id: "pbp-alexmannix"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Swann"
+      person_id: "pbp-alexswann"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Connor Wang"
+      person_id: "pbp-connorwang"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Jennifer Mullins"
+      person_id: "pbp-jennifermullins"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Siena Zoë Allen"
+      person_id: "pbp-sienazoeallen"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Siena Zoë Allen"
+      person_id: "pbp-sienazoeallen"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Orla Long"
+      person_id: "pbp-orlalong"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Justin Hall"
+      person_id: "61571"
   producers:
     - role: "producer"
       name: "Kenneth Willman"
       person_id: "63481"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Mara Isaacs"
+      person_id: "71952"
+    - role: "Producer"
+      name: "Dale Franzen"
+      person_id: "pbp-dalefranzen"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Tom Kirdahy"
+      person_id: "pbp-tomkirdahy"
+    - role: "Producer"
+      name: "Carl Daikeler"
+      person_id: "pbp-carldaikeler"
+    - role: "Producer"
+      name: "Five Fates"
+      person_id: "pbp-fivefates"
+    - role: "Producer"
+      name: "Willette &amp; Manny Klausner"
+      person_id: "pbp-willetteampmannyklausner"
+    - role: "Producer"
+      name: "No Guarantees Productions"
+      person_id: "pbp-noguaranteesproductions"
+    - role: "Producer"
+      name: "Sing Out, Louise! Productions"
+      person_id: "pbp-singoutlouiseproductions"
+    - role: "Producer"
+      name: "Stone Arch Theatricals"
+      person_id: "pbp-stonearchtheatricals"
+    - role: "Producer"
+      name: "Benjamin Lowy &amp; Adrian Salpeter"
+      person_id: "pbp-benjaminlowyampadriansalpeter"
+    - role: "Producer"
+      name: "Meredith Lynsey Schade"
+      person_id: "pbp-meredithlynseyschade"
+    - role: "Producer"
+      name: "42nd.Club"
+      person_id: "pbp-42ndclub"
+    - role: "Producer"
+      name: "Craig Balsam"
+      person_id: "pbp-craigbalsam"
+    - role: "Producer"
+      name: "Broadway Strategic Return Fund"
+      person_id: "pbp-broadwaystrategicreturnfund"
+    - role: "Producer"
+      name: "Concord Theatricals"
+      person_id: "pbp-concordtheatricals"
+    - role: "Producer"
+      name: "Laurie David"
+      person_id: "pbp-lauriedavid"
+    - role: "Producer"
+      name: "Demar Moritz Gang"
+      person_id: "pbp-demarmoritzgang"
+    - role: "Producer"
+      name: "Getter Entertainment"
+      person_id: "pbp-getterentertainment"
+    - role: "Producer"
+      name: "Deborah Green"
+      person_id: "pbp-deborahgreen"
+    - role: "Producer"
+      name: "Harris Rubin Productions"
+      person_id: "pbp-harrisrubinproductions"
+    - role: "Producer"
+      name: "Sally Cade Holmes"
+      person_id: "pbp-sallycadeholmes"
+    - role: "Producer"
+      name: "Marguerite Steed Hoffman"
+      person_id: "pbp-margueritesteedhoffman"
+    - role: "Producer"
+      name: "Hornos • Moellenberg"
+      person_id: "pbp-hornosmoellenberg"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Kalin Levine Dohr Productions"
+      person_id: "pbp-kalinlevinedohrproductions"
+    - role: "Producer"
+      name: "Phil &amp; Claire Kenny"
+      person_id: "pbp-philampclairekenny"
+    - role: "Producer"
+      name: "Mike Karns"
+      person_id: "pbp-mikekarns"
+    - role: "Producer"
+      name: "Kilimanjaro Theatricals"
+      person_id: "pbp-kilimanjarotheatricals"
+    - role: "Producer"
+      name: "Lady Capital"
+      person_id: "pbp-ladycapital"
+    - role: "Producer"
+      name: "LD Entertainment"
+      person_id: "pbp-ldentertainment"
+    - role: "Producer"
+      name: "Sandi Moran"
+      person_id: "pbp-sandimoran"
+    - role: "Producer"
+      name: "Thomas M. Neff"
+      person_id: "pbp-thomasmneff"
+    - role: "Producer"
+      name: "Madison Wells Live"
+      person_id: "pbp-madisonwellslive"
+    - role: "Producer"
+      name: "Patti Sanford Roberts &amp; Michael Roberts"
+      person_id: "pbp-pattisanfordrobertsampmichaelroberts"
+    - role: "Producer"
+      name: "Schroeder Shapiro Productions"
+      person_id: "pbp-schroedershapiroproductions"
+    - role: "Producer"
+      name: "Seriff Productions LLC"
+      person_id: "pbp-seriffproductionsllc"
+    - role: "Producer"
+      name: "Stage Entertainment"
+      person_id: "pbp-stageentertainment"
+    - role: "Producer"
+      name: "Kenneth &amp; Rosemary Willman"
+      person_id: "pbp-kennethamprosemarywillman"
+    - role: "Producer"
+      name: "Kaylavlex Theatricals"
+      person_id: "pbp-kaylavlextheatricals"
+    - role: "Producer"
+      name: "Tyler Mount"
+      person_id: "pbp-tylermount"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
+    - role: "Producer"
+      name: "New York Theatre Workshop"
+      person_id: "pbp-newyorktheatreworkshop"
+    - role: "Producer"
+      name: "JAS Theatricals Limited"
+      person_id: "pbp-jastheatricalslimited"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
+    - role: "Assistant Stage Manager"
+      name: "Cherie B. Tay"
+      person_id: "pbp-cheriebtay"
+    - role: "Assistant Stage Manager"
+      name: "Edmond O'Neal"
+      person_id: "pbp-edmondoneal"
+    - role: "Assistant Stage Manager"
+      name: "Christopher Kee Anaya-Gorman"
+      person_id: "pbp-christopherkeeanayagorman"
+    - role: "Assistant Stage Manager"
+      name: "Stacey Zaloga"
+      person_id: "100752"
+    - role: "Stage Manager"
+      name: "Stacey Zaloga"
+      person_id: "100752"
+    - role: "Production Stage Manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
+    - role: "Production Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
+    - role: "Assistant Stage Manager"
+      name: "Kamra A. Jacobs"
+      person_id: "pbp-kamraajacobs"
+    - role: "Assistant Stage Manager"
+      name: "Aldora Neal"
+      person_id: "pbp-aldoraneal"
+  orchestra:
+    - instrument: "Piano/Accordian"
+      performer: "Liam Robinson"
+      person_id: "67114"
+      chair: null
+    - instrument: "Trombone/Glockenspiel"
+      performer: "Brian Drye"
+      person_id: "pbp-briandrye"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Ben Perowsky"
+      person_id: "pbp-benperowsky"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Michael Chorney"
+      person_id: "pbp-michaelchorney"
+      chair: null
+    - instrument: "Violin"
+      performer: "Dana Lyn"
+      person_id: "pbp-danalyn"
+      chair: null
+    - instrument: "Cello"
+      performer: "Marika Hughes"
+      person_id: "pbp-marikahughes"
+      chair: null
+    - instrument: "Double Bass"
+      performer: "Robinson Morse"
+      person_id: "pbp-robinsonmorse"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Ilusha Tsinadze"
+      person_id: "pbp-ilushatsinadze"
+      chair: null
+    - instrument: "Double Bass"
+      performer: "Chris Tordini"
+      person_id: "pbp-christordini"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Belén Moyano"
+      person_id: "pbp-belenmoyano"
+      character: "Eurydice"
+    - role: "Replacement Performer"
+      name: "Soara Joye Ross"
+      person_id: "100444"
+      character: "Persephone"
+    - role: "Replacement Performer"
+      name: "Jewelle Blackman"
+      person_id: "55351"
+      character: "Persephone"
+    - role: "Replacement Performer"
+      name: "Khori Michelle Petinaud"
+      person_id: "63749"
+      character: "Persephone"
+    - role: "Replacement Performer"
+      name: "Lana Gordon"
+      person_id: "64545"
+      character: "Persephone"
+    - role: "Replacement Performer"
+      name: "Brit West"
+      person_id: "pbp-britwest"
+      character: "Persephone"
+    - role: "Replacement Performer"
+      name: "Lindsey Hailes"
+      person_id: "pbp-lindseyhailes"
+      character: "Persephone"
+    - role: "Replacement Performer"
+      name: "Marla Louissaint"
+      person_id: "pbp-marlalouissaint"
+      character: "Persephone"
+    - role: "Replacement Performer"
+      name: "Shea Renne"
+      person_id: "pbp-shearenne"
+      character: "Persephone"
+    - role: "Replacement Performer"
+      name: "Tanner Ray Wilson"
+      person_id: "103052"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Adam Hyndman"
+      person_id: "pbp-adamhyndman"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Ayla Ciccone-Burton"
+      person_id: "pbp-aylacicconeburton"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Damani Van Rensalier"
+      person_id: "pbp-damanivanrensalier"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Davis Wayne"
+      person_id: "pbp-daviswayne"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Aryn Bohannon"
+      person_id: "pbp-arynbohannon"
+      character: "Swing; Eurydice; Fates"
+    - role: "Replacement Performer"
+      name: "Yael \"YaYa\" Reich"
+      person_id: "pbp-yaelyayareich"
+      character: "Swing; Eurydice; Fates"
+    - role: "Replacement Performer"
+      name: "Tomas Matos"
+      person_id: "105689"
+      character: "Swing; Fates"
+    - role: "Replacement Performer"
+      name: "Allysa Shorte"
+      person_id: "3906"
+      character: "Swing; Fates"
+    - role: "Replacement Performer"
+      name: "Max Kumangai"
+      person_id: "77359"
+      character: "Swing; Hades; Hermes"
+    - role: "Replacement Performer"
+      name: "Tara Jackson"
+      person_id: "pbp-tarajackson"
+      character: "Swing; Persephone; Fates"
+    - role: "Replacement Performer"
+      name: "Khaila Wilcoxon"
+      person_id: "63741"
+      character: "Workers Chorus"
+    - role: "Replacement Performer"
+      name: "Grace Yoo"
+      person_id: "pbp-graceyoo"
+      character: "Workers Chorus; Eurydice; Fates"
+    - role: "Replacement Performer"
+      name: "Sydney Parra"
+      person_id: "pbp-sydneyparra"
+      character: "Workers Chorus; Eurydice; Fates"
+    - role: "Replacement Performer"
+      name: "Emily Afton"
+      person_id: "30661"
+      character: "Workers Chorus; Fates"
+    - role: "Replacement Performer"
+      name: "Alex Puette"
+      person_id: "pbp-alexpuette"
+      character: "Workers Chorus; Hades"
+    - role: "Replacement Performer"
+      name: "Malcolm Armwood"
+      person_id: "71744"
+      character: "Workers Chorus; Hermes"
+    - role: "Replacement Performer"
+      name: "Trent Saunders"
+      person_id: "106120"
+      character: "Workers Chorus; Hermes; Orpheus"
+    - role: "Replacement Performer"
+      name: "Chibueze Ihuoma"
+      person_id: "pbp-chibuezeihuoma"
+      character: "Workers Chorus; Orpheus"
+    - role: "Replacement Performer"
+      name: "Jeffrey Cornelius"
+      person_id: "pbp-jeffreycornelius"
+      character: "Workers Chorus; Orpheus"
+    - role: "Replacement Performer"
+      name: "Timothy H. Lee"
+      person_id: "pbp-timothyhlee"
+      character: "Workers Chorus; Orpheus"
+    - role: "Replacement Performer"
+      name: "Kim Steele"
+      person_id: "63826"
+      character: "Workers Chorus; Persephone"
+    - role: "Replacement Performer"
+      name: "KC Dela Cruz"
+      person_id: "pbp-kcdelacruz"
+      character: "Workers Chorus; Swing; Eurydice; Fates"
+    - role: "Replacement Performer"
+      name: "Sojourner Brown"
+      person_id: "pbp-sojournerbrown"
+      character: "Workers Chorus; Swing; Fates; Eurydice"
+    - role: "Replacement Performer"
+      name: "Eddie Noel Rodríguez"
+      person_id: "pbp-eddienoelrodriguez"
+      character: "Workers Chorus; Swing; Hades; Hermes"
+    - role: "Replacement Performer"
+      name: "Anthony Chatmon II"
+      person_id: "6145"
+      character: "Workers Chorus; Swing; Hades; Hermes; Orpheus"
+    - role: "Replacement Performer"
+      name: "Brandon Cameron"
+      person_id: "pbp-brandoncameron"
+      character: "Workers Chorus; Swing; Orpheus"
+    - role: "Replacement Performer"
+      name: "Sayo Oni"
+      person_id: "pbp-sayooni"
+      character: "Workers Chorus; Swing; Orpheus"
+    - role: "Replacement Performer"
+      name: "Alex Lugo"
+      person_id: "pbp-alexlugo"
+      character: "Workers Chorus; Swing; Persephone; Eurydice; Fates"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-03-24"
@@ -2045,13 +3045,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -2091,6 +3088,7 @@ In 2012, Mitchell met Rachel Chavkin, and the two reworked the stage version, wi
 | --- | --- |
 | Opened | 2019-04-17 |
 | Previewed from | 2019-03-22 |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -2118,22 +3116,142 @@ No pre-Broadway engagement recorded.
 | Performer | Khaila Wilcoxon |
 | Performer | Malcolm Armwood |
 | Persephone | Amber Gray |
+| Unnamed role | Soara Joye Ross |
+| Unnamed role | Stephanie Mills |
+| Unnamed role | T+Oliver Reid |
+| Unnamed role | Tom Hewitt |
+| Unnamed role | Daniel Breaker |
+| Unnamed role | Amber Iman |
+| Unnamed role | Hailey Kilgore |
+| Unnamed role | Jack Wolfe |
+| Unnamed role | Jessie Shelton |
+| Unnamed role | Jewelle Blackman |
+| Unnamed role | John Krause |
+| Unnamed role | Jon+Jon Briones |
+| Unnamed role | Jordan Dobson |
+| Unnamed role | Jordan Fisher |
+| Unnamed role | Joshua Colley |
+| Unnamed role | Khori Michelle Petinaud |
+| Unnamed role | Lana Gordon |
+| Unnamed role | Lillias White |
+| Unnamed role | Mariand Torres |
+| Unnamed role | Merle Dandridge |
+| Unnamed role | Norbert Leo Butz |
+| Unnamed role | Paulo Szot |
+| Unnamed role | Phillip Boykin |
+| Unnamed role | Ben Davis |
+| Unnamed role | Rebecca Naomi Jones |
+| Unnamed role | Ali Louis Bourzgui |
+| Unnamed role | Allison Russell |
+| Unnamed role | Amelia Cormack |
+| Unnamed role | Ani DiFranco |
+| Unnamed role | Belén Moyano |
+| Unnamed role | Betty Who |
+| Unnamed role | Brandon Cameron |
+| Unnamed role | Brit West |
+| Unnamed role | Carlos Valdes |
+| Unnamed role | Gaby Moreno |
+| Unnamed role | Gary Dourdan |
+| Unnamed role | Isa Briones |
+| Unnamed role | Jasmin Savoy Brown |
+| Unnamed role | Jeffrey Cornelius |
+| Unnamed role | J. Harrison Ghee |
+| Unnamed role | John-Michael Lyles |
+| Unnamed role | Jordan Tyson |
+| Unnamed role | Kayko |
+| Unnamed role | KC Dela Cruz |
+| Unnamed role | Kelly Belarmino |
+| Unnamed role | Kurt Elling |
+| Unnamed role | Lindsey Hailes |
+| Unnamed role | Lola Tung |
+| Unnamed role | Maia Reficco |
+| Unnamed role | Marla Louissaint |
+| Unnamed role | Matthew Patrick Quinn |
+| Unnamed role | Morgan Dudley |
+| Unnamed role | Myra Molloy |
+| Unnamed role | Shea Renne |
+| Unnamed role | Solea Pfeiffer |
+| Unnamed role | Yola |
 | Worker | Timothy Hughes |
 | Worker | Afra Hines |
 | Worker | Ahmad Simmons |
 | Worker | John Krause |
 | Worker | Kimberly Marable |
+| Workers Chorus | Timothy Hughes |
+| Workers Chorus | Afra Hines |
+| Workers Chorus | Ahmad Simmons |
+| Workers Chorus | John Krause |
+| Workers Chorus | Kimberly Marable |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hades | Timothy Hughes | Understudy/Swing |
+| Orpheus | John Krause | Understudy/Swing |
+| Orpheus; Hermes | Ahmad Simmons | Understudy/Swing |
+| Persephone | Afra Hines | Understudy/Swing |
+| Persephone; Fates | Kimberly Marable | Understudy/Swing |
+| Swing | Malcolm Armwood | Understudy/Swing |
+| Swing; Eurydice; Fates | Jessie Shelton | Understudy/Swing |
+| Swing; Eurydice; Fates | Khaila Wilcoxon | Understudy/Swing |
+| Swing; Hades; Hermes | T+Oliver Reid | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eurydice | Belén Moyano | Replacement Performer |
+| Persephone | Soara Joye Ross | Replacement Performer |
+| Persephone | Jewelle Blackman | Replacement Performer |
+| Persephone | Khori Michelle Petinaud | Replacement Performer |
+| Persephone | Lana Gordon | Replacement Performer |
+| Persephone | Brit West | Replacement Performer |
+| Persephone | Lindsey Hailes | Replacement Performer |
+| Persephone | Marla Louissaint | Replacement Performer |
+| Persephone | Shea Renne | Replacement Performer |
+| Swing | Tanner Ray Wilson | Replacement Performer |
+| Swing | Adam Hyndman | Replacement Performer |
+| Swing | Ayla Ciccone-Burton | Replacement Performer |
+| Swing | Damani Van Rensalier | Replacement Performer |
+| Swing | Davis Wayne | Replacement Performer |
+| Swing; Eurydice; Fates | Aryn Bohannon | Replacement Performer |
+| Swing; Eurydice; Fates | Yael "YaYa" Reich | Replacement Performer |
+| Swing; Fates | Tomas Matos | Replacement Performer |
+| Swing; Fates | Allysa Shorte | Replacement Performer |
+| Swing; Hades; Hermes | Max Kumangai | Replacement Performer |
+| Swing; Persephone; Fates | Tara Jackson | Replacement Performer |
+| Workers Chorus | Khaila Wilcoxon | Replacement Performer |
+| Workers Chorus; Eurydice; Fates | Grace Yoo | Replacement Performer |
+| Workers Chorus; Eurydice; Fates | Sydney Parra | Replacement Performer |
+| Workers Chorus; Fates | Emily Afton | Replacement Performer |
+| Workers Chorus; Hades | Alex Puette | Replacement Performer |
+| Workers Chorus; Hermes | Malcolm Armwood | Replacement Performer |
+| Workers Chorus; Hermes; Orpheus | Trent Saunders | Replacement Performer |
+| Workers Chorus; Orpheus | Chibueze Ihuoma | Replacement Performer |
+| Workers Chorus; Orpheus | Jeffrey Cornelius | Replacement Performer |
+| Workers Chorus; Orpheus | Timothy H. Lee | Replacement Performer |
+| Workers Chorus; Persephone | Kim Steele | Replacement Performer |
+| Workers Chorus; Swing; Eurydice; Fates | KC Dela Cruz | Replacement Performer |
+| Workers Chorus; Swing; Fates; Eurydice | Sojourner Brown | Replacement Performer |
+| Workers Chorus; Swing; Hades; Hermes | Eddie Noel Rodríguez | Replacement Performer |
+| Workers Chorus; Swing; Hades; Hermes; Orpheus | Anthony Chatmon II | Replacement Performer |
+| Workers Chorus; Swing; Orpheus | Brandon Cameron | Replacement Performer |
+| Workers Chorus; Swing; Orpheus | Sayo Oni | Replacement Performer |
+| Workers Chorus; Swing; Persephone; Eurydice; Fates | Alex Lugo | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Arrangements & Orchestrations | Michael Chorney, Todd Sickafoose |
+| Associate Musical Director | Cody Owen Stine, Nathan Koci, Sean Mayes |
+| Conductor | Liam Robinson |
+| Music Director | Liam Robinson |
+| Music Supervisor | Liam Robinson |
+| Vocal Arrangements | Liam Robinson |
 | arrangements and orchestrations | Todd Sickafoose |
 | musical director and vocal arrangements | Liam Robinson |
 
@@ -2141,6 +3259,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Fight Director | Malcolm Armwood |
+| Associate Choreographer | Katie Rose McLaughlin, T+Oliver Reid |
+| Associate Director | Chika V. Ike, Emilio Ramos, Keenan Tyler Oliphant, Tamilla Woodard, Tiffani Swalley, abigail jean-baptiste |
+| Choreographer | David Neumann |
 | choreography | David Neumann |
 | director | Rachel Chavkin |
 
@@ -2148,6 +3270,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Brooke Henderson, Siena Zoë Allen |
+| Assistant Lighting Designer | Alex Mannix |
+| Assistant Scenic Designer | Jessica Bonaventure, Lawrence E. Moten III, Ryan Howell, Susannah Hyde |
+| Assistant Sound Designer | Connor Wang |
+| Associate Costume Designer | Heather Lockard, Justin Hall, Orla Long, Siena Zoë Allen |
+| Associate Lighting Designer | John Viesta |
+| Associate Scenic Designer | Meredith B. Ries |
+| Associate Sound Designer | Alex Swann |
+| Costume Design | Michael Krass |
+| Hair & Wig Design | Jennifer Mullins |
+| Lighting Design | Bradley King |
+| Scenic Design | Rachel Hauck |
+| Sound Design | Jessica Paz, Nevin Steinberg |
 | costume designer | Michael Krass |
 | lighting designer | Bradley King |
 | set designer | Rachel Hauck |
@@ -2157,21 +3292,57 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising, Digital, & Marketing | SpotCo |
+| Assistant Company Manager | Andrew Hartman |
+| Assistant General Manager | Justin Black |
+| Associate Company Manager | Andrew Hartman, Lindsay Kaplan |
+| Associate General Manager | Justin Black |
+| Casting | Benton Whitley, Duncan Stewart, StewartWhitley, Whitley Theatrical |
+| Company Manager | Andrew Hartman, J Anthony Magner, Kimberly Kelley |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Aaron Meier, Bailey Everett, Briana Sanchez, Ellie Detweiler, Kendall Edwards, Marie Bshara, Michael Jorgensen, Morgan Zysman, Rick Miramontez, Sammy Wolfin, Timmy Boyko |
+| Producer | 42nd.Club, Benjamin Lowy &amp; Adrian Salpeter, Broadway Strategic Return Fund, Carl Daikeler, Concord Theatricals, Craig Balsam, Dale Franzen, Deborah Green, Demar Moritz Gang, Five Fates, Getter Entertainment, Harris Rubin Productions, Hornos • Moellenberg, Hunter Arnold, Independent Presenters Network, JAM Theatricals, JAS Theatricals Limited, Jujamcyn Theaters, Kalin Levine Dohr Productions, Kaylavlex Theatricals, Kenneth &amp; Rosemary Willman, Kilimanjaro Theatricals, LD Entertainment, Lady Capital, Laurie David, Madison Wells Live, Mara Isaacs, Marguerite Steed Hoffman, Meredith Lynsey Schade, Mike Karns, National Theatre, New York Theatre Workshop, No Guarantees Productions, Patti Sanford Roberts &amp; Michael Roberts, Phil &amp; Claire Kenny, Sally Cade Holmes, Sandi Moran, Schroeder Shapiro Productions, Seriff Productions LLC, Sing Out, Louise! Productions, Stage Entertainment, Stone Arch Theatricals, Thomas M. Neff, Tom Kirdahy, Tyler Mount, Willette &amp; Manny Klausner |
 | casting | StewartWhitley |
 | producer | Kenneth Willman |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Aldora Neal, Cherie B. Tay, Christopher Kee Anaya-Gorman, Edmond O'Neal, Kamra A. Jacobs, Stacey Zaloga |
+| Production Stage Manager | Beverly Jenkins, Kevin Bertolacci, Paul J Smith |
+| Stage Manager | Paul J Smith, Stacey Zaloga |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Cello | Marika Hughes |
+| Double Bass | Chris Tordini, Robinson Morse |
+| Drums/Percussion | Ben Perowsky |
+| Guitar | Ilusha Tsinadze, Michael Chorney |
+| Piano/Accordian | Liam Robinson |
+| Trombone/Glockenspiel | Brian Drye |
+| Violin | Dana Lyn |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Alex Lugo, Allysa Shorte, Brandon Cameron, KC Dela Cruz, Khaila Wilcoxon, Sayo Oni, Tara Jackson, Yael "YaYa" Reich |
+| Co-conceived by | Ben t Matchstick |
+| Dance Captain | Brandon Cameron, T+Oliver Reid, Tara Jackson, Yael "YaYa" Reich |
+| Developed with & Directed by | Rachel Chavkin |
+| Diversity Consultant | REALEMN Productions, Toni R. Isreal |
+| Dramaturgy | Ken Cerniglia |
+| Fight Captain | Malcolm Armwood, T+Oliver Reid |
+| General Management | RCI Theatricals |
+| Music Coordinator | David Lai |
+| Music Copyist | Jon Gingell |
+| Music, Lyrics, & Book | Anais Mitchell |
+| Production Photographer | Matthew Murphy |
+| Social Media | Marathon Digital |
+| Technical Supervision | Hudson Theatrical Associates |
 | co-conceiver | Ben t Matchstick |
 | developed by | Rachel Chavkin |
 | dramaturg | Ken Cerniglia |
@@ -2233,13 +3404,9 @@ Persephone is inspired by Orpheus's determination and pleads with Hades to let E
 ## Data Gaps
 
 - No closing date recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

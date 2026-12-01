@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-06-03"
-  closing: null
+  closing: "1929-06-29"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Waldorf Theatre"
       city: "New York"
       start: "1929-06-03"
-      end: null
+      end: "1929-06-29"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sidney Grund"
+      performer: "Lawrence O'Brien"
+      person_id: "65363"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,10 +143,17 @@ people:
       role: "director (staging)"
       name: "Marion Gering"
       person_id: "74063"
+    - department: "direction"
+      role: "Staging"
+      name: "Marion Gering"
+      person_id: "74063"
   producers:
     - role: "producer"
       name: "Inc. Regent Productions"
       person_id: "91968"
+    - role: "Producer"
+      name: "Regent Productions, Inc"
+      person_id: "pbp-regentproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -176,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1929-06-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-06-29 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Waldorf Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -233,6 +247,7 @@ No pre-Broadway engagement recorded.
 | Mittie | Mary Vance |
 | Roy Clarke | Eddie Kaspar |
 | Sidney Grund | Lawrence C O'Brien |
+| Sidney Grund | Lawrence O'Brien |
 | Stub | A Roberts |
 | Tod Williams | Thomas Carnahan |
 
@@ -242,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Marion Gering |
 | director (staging) | Marion Gering |
 
 ## Design
@@ -260,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Regent Productions, Inc |
 | producer | Inc. Regent Productions |
 
 ## Stage Crew
@@ -274,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lyle Weaver Hall |
 | playwright | Lyle Weaver Hall |
 
 ## Box Office
@@ -294,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

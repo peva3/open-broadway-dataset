@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-02-26"
-  closing: null
+  closing: "1934-02-28"
 counts:
   previews: null
   performances: 2
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1934-02-26"
-      end: null
+      end: "1934-02-28"
       note: null
   pre_broadway:
     flagged: false
@@ -178,14 +178,29 @@ people:
       role: "director (staging)"
       name: "Crosby Gaige"
       person_id: "20060"
+    - department: "direction"
+      role: "Staging"
+      name: "Crosby Gaige"
+      person_id: "20060"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "Producer"
+      name: "Crosby Gaige"
+      person_id: "20060"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Philip Van Zant"
+      person_id: "89868"
+      character: "Malachi Tripp"
 box_office:
   source: null
   first_week: null
@@ -219,7 +234,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -249,12 +263,13 @@ sources:
 | --- | --- |
 | Opened | 1934-02-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-02-28 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -291,6 +306,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Malachi Tripp | Philip Van Zant | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -299,17 +320,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Crosby Gaige |
 | director (staging) | Crosby Gaige |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Crosby Gaige |
 
 ## Stage Crew
 
@@ -323,6 +348,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bertram Millhauser, Beulah Marie Dix |
 | playwright | Bertram Millhauser |
 
 ## Box Office
@@ -343,7 +369,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

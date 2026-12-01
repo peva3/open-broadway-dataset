@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-06"
-  closing: null
+  closing: "1928-02-29"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1928-02-06"
-      end: null
+      end: "1928-02-29"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pop"
+      performer: "George F Marion"
+      person_id: "38695"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +143,15 @@ people:
       role: "director (staging)"
       name: "Ira Hards"
       person_id: "48355"
+    - department: "direction"
+      role: "Staging"
+      name: "Ira Hards"
+      person_id: "48355"
   producers:
     - role: "producer"
+      name: "Harry Delf"
+      person_id: "43902"
+    - role: "Producer"
       name: "Harry Delf"
       person_id: "43902"
   crew: []
@@ -176,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1928-02-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-02-29 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,6 +248,7 @@ No pre-Broadway engagement recorded.
 | Ma | Helen Lowell |
 | Mr. Mullen | Herbert Fortier |
 | Mrs. McGorky | Clara Thropp |
+| Pop | George F Marion |
 | Pop | George Marion |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -241,6 +256,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -250,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ira Hards |
 | director (staging) | Ira Hards |
 
 ## Design
@@ -260,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Delf |
 | producer | Harry Delf |
 
 ## Stage Crew
@@ -274,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Delf |
 | playwright | Harry Delf |
 
 ## Box Office
@@ -294,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

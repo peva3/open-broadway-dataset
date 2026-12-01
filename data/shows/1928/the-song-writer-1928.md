@@ -130,12 +130,23 @@ people:
       role: "director (staging)"
       name: "Alexander Leftwich"
       person_id: "2653"
+    - department: "direction"
+      role: "Staging"
+      name: "Alexander Leftwich"
+      person_id: "2653"
     - department: "design"
       role: "scenic designer"
       name: "William Oden Waller"
       person_id: "111263"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Oden Waller"
+      person_id: "111263"
   producers:
     - role: "producer"
+      name: "Alexander Yokel"
+      person_id: "2729"
+    - role: "Producer"
       name: "Alexander Yokel"
       person_id: "2729"
   crew: []
@@ -203,6 +214,7 @@ sources:
 | --- | --- |
 | Opened | 1928-08-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-09-29 |
 | Performances | 56 |
 | Intermissions | 0 |
@@ -237,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -248,18 +264,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alexander Leftwich |
 | director (staging) | Alexander Leftwich |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | William Oden Waller |
 | scenic designer | William Oden Waller |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander Yokel |
 | producer | Alexander Yokel |
 
 ## Stage Crew
@@ -274,6 +293,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Abner Silver, Herb Magidson, Phil Baker, Sid Silvers |
+| Music | Georgie Price |
+| Writer | Crane Wilbur |
 | playwright | Crane Wilbur |
 
 ## Box Office

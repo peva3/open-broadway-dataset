@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1970-03-15"
       end: "1971-11-06"
@@ -289,7 +289,96 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Robert Guillaume"
+      person_id: "94181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patti Jo"
+      person_id: "87351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ol' Cap'n"
+      performer: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Jean Lewis"
+      person_id: "14744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Milton B. Grayson, Jr."
+      person_id: "pbp-miltonbgraysonjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Alice Crabbe"
+      performer: "Frances Sternhagen"
+      person_id: "34832"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing Dancer"
+      performer: "Ted Goodridge"
+      person_id: "103210"
+      covers: null
+      start: null
+      end: null
+    - character: "Missy"
+      performer: "Linda Hopkins"
+      person_id: "67764"
+      covers: null
+      start: null
+      end: null
+    - character: "Purlie"
+      performer: "Robert Jackson"
+      person_id: "94297"
+      covers: null
+      start: null
+      end: null
+    - character: "Lutiebelle"
+      performer: "Synthia Jackson"
+      person_id: "102746"
+      covers: null
+      start: null
+      end: null
+    - character: "Church Soloist"
+      performer: "Mildred Lane"
+      person_id: "79801"
+      covers: null
+      start: null
+      end: null
+    - character: "Gitlow"
+      performer: "Ted Ross"
+      person_id: "103269"
+      covers: null
+      start: null
+      end: null
+    - character: "Idella; Missy"
+      performer: "Alyce Webb"
+      person_id: "4137"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie; Ol' Cap'n"
+      performer: "Curt Williams"
+      person_id: "20122"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -313,6 +402,34 @@ people:
       role: "music arranger (additional arrangements)"
       name: "Ray Wright"
       person_id: "91653"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Luther Henderson"
+      person_id: "70250"
     - department: "direction"
       role: "choreographer"
       name: "Louis Johnson"
@@ -321,6 +438,14 @@ people:
       role: "assistant to the choreographer"
       name: "Mabel Robinson"
       person_id: "71090"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Rose"
+      person_id: "89832"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Louis Johnson"
+      person_id: "69140"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -333,8 +458,31 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Liftin"
+      person_id: "94422"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
       name: "Philip Rose"
       person_id: "89832"
   crew:
@@ -347,8 +495,32 @@ people:
     - role: "stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Assistant Stage Manager"
+      name: "Charles Briggs"
+      person_id: "16006"
+    - role: "Assistant Stage Manager"
+      name: "Jerry Laws"
+      person_id: "54963"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Debbie Allen"
+      person_id: "22625"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Morgan Freeman"
+      person_id: "81792"
+      character: "Purlie"
+    - role: "Replacement Performer"
+      name: "Vera Moore"
+      person_id: "106906"
+      character: "Singer"
 box_office:
   source: null
   first_week: null
@@ -453,11 +625,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -482,7 +652,7 @@ sources:
 
 # Purlie
 
-*Original musical · opened 15 March 1970 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 15 March 1970 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -494,11 +664,12 @@ Purlie is a musical with a book by Ossie Davis, Philip Rose, and Peter Udell, ly
 | --- | --- |
 | Opened | 1970-03-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1971-11-06 |
 | Performances | 688 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -532,6 +703,7 @@ No pre-Broadway engagement recorded.
 | Missy | Novella Nelson |
 | Ol' Cap'n | Curt Williams |
 | Ol' Cap'n | "i" John Heffernan |
+| Ol' Cap'n | John Heffernan |
 | Purlie | Cleavon Little |
 | Purlie | Robert Jackson |
 | Singer | Synthia Jackson |
@@ -545,18 +717,44 @@ No pre-Broadway engagement recorded.
 | Singer | Barbara Christopher |
 | Singer | Peter Colly |
 | Singer | Ray Pollard |
+| Singer | Milton B. Grayson, Jr. |
 | Swing Dancer | Ted Goodridge |
+| Unnamed role | Carol Jean Lewis |
+| Unnamed role | Patti Jo |
+| Unnamed role | Robert Guillaume |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Crabbe | Frances Sternhagen | Understudy/Swing |
+| Charlie; Ol' Cap'n | Curt Williams | Understudy/Swing |
+| Church Soloist | Mildred Lane | Understudy/Swing |
+| Gitlow | Ted Ross | Understudy/Swing |
+| Idella; Missy | Alyce Webb | Understudy/Swing |
+| Lutiebelle | Synthia Jackson | Understudy/Swing |
+| Missy | Linda Hopkins | Understudy/Swing |
+| Purlie | Robert Jackson | Understudy/Swing |
+| Swing Dancer | Ted Goodridge | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Debbie Allen | Replacement Performer |
+| Purlie | Morgan Freeman | Replacement Performer |
+| Singer | Vera Moore | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements | Garry Sherman, Luther Henderson |
+| Music Orchestrations | Garry Sherman, Luther Henderson |
+| Musical Supervisor | Garry Sherman |
+| Vocal Arrangements | Garry Sherman, Luther Henderson |
 | composer | Gary Geld |
 | lyricist | Peter Udell |
 | music arranger (additional arrangements) | Ray Wright |
@@ -567,6 +765,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Louis Johnson |
+| Director | Philip Rose |
 | assistant to the choreographer | Mabel Robinson |
 | choreographer | Louis Johnson |
 
@@ -574,6 +774,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | Ernest Adler |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Ben Edwards |
+| Sound Design | Robert Liftin |
 | hair designer | Ernest Adler |
 | lighting designer | Thomas Skelton |
 | sound designer | Robert Liftin |
@@ -582,6 +787,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, The Blaine Thompson Agency |
+| Casting [also credited as Linda Watson] | Lynda Watson |
+| General Manager | Helen Richards |
+| Press Representative | Faith Geer, Merle Debuskey |
+| Producer | Philip Rose |
 | advertising | Blaine Thompson |
 | casting | Linda Watson |
 | general manager | Helen Stern Richards |
@@ -592,6 +802,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles Briggs, Jerry Laws |
+| Production Stage Manager | Leonard Auerbach |
+| Stage Manager | Mortimer V Halpern |
 | assistant stage manager | Charles Briggs |
 | production stage manager | Leonard Auerbach |
 | stage manager | Mortimer Halpern |
@@ -604,6 +817,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Ray Wright |
+| Based on "Purlie Victorious" | Ossie Davis |
+| Book | Ossie Davis, Peter Udell, Philip Rose |
+| Conducted | Joyce Brown |
+| Dance Arrangements | Luther Henderson |
+| Dance Captain | Harold Pierson |
+| Lyrics | Peter Udell |
+| Music | Gary Geld |
+| Musical Contractor | Gary Chester |
 | assistant to ann roth | Robert Pusilo |
 | assistant to thomas skelton | Shirley Prendergast |
 | dance captain | Harold Pierson |
@@ -641,13 +863,12 @@ Purlie is set in an era when Jim Crow laws still were in effect in the American 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

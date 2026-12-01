@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-02-11"
-  closing: null
+  closing: "1929-04-06"
 counts:
   previews: null
   performances: 50
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1929-02-11"
-      end: null
+      end: "1929-04-06"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ramsay Fife"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May Fife"
+      performer: "Catherine Calhoun Doucet"
+      person_id: "15327"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -98,14 +112,29 @@ people:
       role: "director"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Moeller"
+      person_id: "89798"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
     - department: "design"
       role: "production designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "assistant stage manager"
       name: "George Freedley"
@@ -113,6 +142,15 @@ people:
     - role: "stage manager"
       name: "Herbert J Biberman"
       person_id: "46633"
+    - role: "Stage Manager"
+      name: "Herbert Biberman"
+      person_id: "46530"
+    - role: "Assistant Stage Manager"
+      name: "George Freedley"
+      person_id: "38751"
+    - role: "Assistant Stage Manager"
+      name: "Rupert Carr"
+      person_id: "pbp-rupertcarr"
   orchestra: []
   replacements: []
 box_office:
@@ -147,7 +185,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -184,12 +221,13 @@ Dynamo is a play in three acts, written by Eugene O'Neill in 1927 and 1928; afte
 | --- | --- |
 | Opened | 1929-02-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-04-06 |
 | Performances | 50 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -203,7 +241,9 @@ No pre-Broadway engagement recorded.
 | Amelia Light | Helen Westley |
 | Hutchins Light | George Gaul |
 | Jennings | Ross Forrester |
+| May Fife | Catherine Calhoun Doucet |
 | May Fife | Catherine Doucet |
+| Ramsay Fife | Dudley Digges |
 | Ramsay Fife | Dudley Digges |
 | Reuben Light | Glenn Anders |
 | Rocco | Edgar Kent |
@@ -214,6 +254,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -222,6 +266,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Moeller |
+| Technical Director | Kate Drain Lawson |
 | director | Philip Moeller |
 | technical director | Kate Lawson |
 
@@ -229,12 +275,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lee Simonson |
 | production designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Mark Barron |
+| Business Manager | Warren P Munsell |
+| Press Representative | Robert Sisk |
+| Producer | The Theatre Guild |
 | assistant press representative | Mark Barron |
 | business manager | Warren P Munsell |
 | press representative | Robert Sisk |
@@ -244,6 +295,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | George Freedley, Rupert Carr |
+| Stage Manager | Herbert Biberman |
 | assistant stage manager | George Freedley |
 | stage manager | Herbert J Biberman |
 
@@ -255,6 +308,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 | theatre owner / operator | Martin Beck |
 
@@ -290,7 +344,6 @@ Upon returning home, he is distraught to learn that his mother had died just bef
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

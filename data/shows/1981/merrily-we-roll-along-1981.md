@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-10-01"
   opening: "1981-11-16"
   closing: "1981-11-28"
 counts:
@@ -226,7 +226,63 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Terry"
+      performer: "Donna Marie Asbury"
+      person_id: "pbp-donnamarieasbury"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Weissenbach"
+      person_id: "pbp-jamesweissenbach"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Janie Gleason"
+      person_id: "53013"
+      covers: null
+      start: null
+      end: null
+    - character: "Gussie"
+      performer: "Marianna Allen"
+      person_id: "73267"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "James Bonkovsky"
+      person_id: "51231"
+      covers: null
+      start: null
+      end: null
+    - character: "Franklin Shepard"
+      performer: "David Cady"
+      person_id: "21588"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Flynn"
+      performer: "Liz Callaway"
+      person_id: "68128"
+      covers: null
+      start: null
+      end: null
+    - character: "Charley Kringas"
+      performer: "David Loud"
+      person_id: "22008"
+      covers: null
+      start: null
+      end: null
+    - character: "Beth"
+      performer: "Daisy Prince"
+      person_id: "20484"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -246,6 +302,22 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Tom Fay"
+      person_id: "105383"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Les Scott"
+      person_id: "66611"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -254,6 +326,22 @@ people:
       role: "choreographer"
       name: "Larry Fuller"
       person_id: "64698"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Larry Fuller"
+      person_id: "64698"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Janie Gleason"
+      person_id: "53013"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ron Field"
+      person_id: "95623"
     - department: "design"
       role: "projection consultant"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -278,11 +366,57 @@ people:
       role: "make-up designer"
       name: "Richard Allen"
       person_id: "92466"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judith Dolan"
+      person_id: "60683"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Design"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Projection Consultant"
+      name: "Westerfield / Quitt Productions, Ltd."
+      person_id: "pbp-westerfieldquittproductionsltd"
   producers:
     - role: "producer"
       name: "Martin Starger"
       person_id: "75371"
     - role: "associate producer"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
+    - role: "Associate Producer"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "Producer"
+      name: "Lew Grade"
+      person_id: "pbp-lewgrade"
+    - role: "Producer"
+      name: "Martin Starger"
+      person_id: "75371"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Associate Producer"
       name: "Ruth Mitchell"
       person_id: "97326"
   crew:
@@ -295,6 +429,15 @@ people:
     - role: "stage manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "Production Stage Manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "Stage Manager"
+      name: "Richard Evans"
+      person_id: "92697"
+    - role: "Assistant Stage Manager"
+      name: "Brenna Krupa"
+      person_id: "12747"
   orchestra: []
   replacements: []
 box_office:
@@ -341,11 +484,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -384,7 +525,8 @@ In subsequent years, the show has been extensively rewritten and enjoyed several
 | Field | Value |
 | --- | --- |
 | Opened | 1981-11-16 |
-| Previewed from | — |
+| Previewed from | 1981-10-01 |
+| Previews | unknown |
 | Closed | 1981-11-28 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -426,6 +568,8 @@ No pre-Broadway engagement recorded.
 | Soundman | Clark Sayre |
 | Ted | David Loud |
 | Terry | Donna Marie Elio |
+| Terry | Donna Marie Asbury |
+| Unnamed role | James Weissenbach |
 | Valedictorian | Giancarlo Esposito |
 | Waiter | Gary Stevens |
 
@@ -433,12 +577,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beth | Daisy Prince | Understudy/Swing |
+| Charley Kringas | David Loud | Understudy/Swing |
+| Franklin Shepard | David Cady | Understudy/Swing |
+| Gussie | Marianna Allen | Understudy/Swing |
+| Joe | James Bonkovsky | Understudy/Swing |
+| Mary Flynn | Liz Callaway | Understudy/Swing |
+| Swing | Janie Gleason | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Les Scott, Tom Fay |
+| Music Orchestrations | Jonathan Tunick |
+| Musical Director | Paul Gemignani |
 | assistant conductor | Les Scott |
 | composer | Stephen Sondheim |
 | musical director | Paul Gemignani |
@@ -448,6 +607,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Janie Gleason |
+| Choreographer | Larry Fuller, Ron Field |
+| Director | Harold Prince |
 | choreographer | Larry Fuller |
 | director | Harold Prince |
 
@@ -455,6 +617,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Judith Dolan |
+| Hair Design | Richard Allen |
+| Lighting Design | David Hersey |
+| Make-Up Design | Richard Allen |
+| Projection Consultant | Westerfield / Quitt Productions, Ltd. |
+| Scenic Design | Eugene Lee |
+| Sound Design | Jack Mann |
 | costume designer | Judith Dolan |
 | lighting designer | David Hersey |
 | make-up designer | Richard Allen |
@@ -466,6 +635,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant Company Manager | David Musselman |
+| Associate Producer | Howard Haines, Ruth Mitchell |
+| Casting | Joanna Merlin |
+| General Manager | Howard Haines |
+| Press Representative | Mary Bryant |
+| Producer | Harold Prince, Lew Grade, Martin Starger, Robert Fryer |
 | advertising | Ash  LeDonne |
 | assistant company manager | David Musselman |
 | associate producer | Ruth Mitchell |
@@ -478,6 +654,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Brenna Krupa |
+| Production Stage Manager | Beverley Randolph |
+| Stage Manager | Richard Evans |
 | assistant stage manager | Brenna Krupa |
 | production stage manager | Beverley Randolph |
 | stage manager | Richard Evans |
@@ -490,6 +669,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George Furth |
+| Dance Captain | Janie Gleason |
+| From the play by | George S Kaufman, Moss Hart |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Photographer | Martha Swope |
+| Production Coordinator | Arthur Masella |
 | bookwriter | George Furth |
 | dance captain | Janie Gleason |
 | production coordinator | Arthur Masella |
@@ -521,14 +707,13 @@ This is a synopsis of the current, revised version of the show since the 1994 Yo
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

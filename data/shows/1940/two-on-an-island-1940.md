@@ -338,6 +338,160 @@ people:
       start: null
       end: null
       note: null
+    - character: "Samuel Brodsky"
+      performer: "Martin Ritt"
+      person_id: "89529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Middle-Western Woman; New Yorkers and Out-Of-Towners"
+      performer: "Roberta Bellinger"
+      person_id: "95038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Married Couple; New Yorkers and Out-Of-Towners"
+      performer: "Dorothy Darling"
+      person_id: "24990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ballinger; New Yorkers and Out-Of-Towners"
+      performer: "Frederica Going"
+      person_id: "36849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Johnson; New Yorkers and Out-Of-Towners"
+      performer: "Terry Harris"
+      person_id: "103544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Museum Attendant; New Yorkers and Out-Of-Towners"
+      performer: "Charles La+Torre"
+      person_id: "16607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Yorkers and Out-Of-Towners; Sonia Taranova"
+      performer: "Eva Langbord"
+      person_id: "32621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Hindu; New Yorkers and Out-Of-Towners"
+      performer: "Larri Lauria"
+      person_id: "64628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly; New Yorkers and Out-Of-Towners"
+      performer: "Adele Longmire"
+      person_id: "1018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Middle-Western Man; New Yorkers and Out-Of-Towners"
+      performer: "Roderick Maybee"
+      person_id: "95287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Williams; New Yorkers and Out-Of-Towners"
+      performer: "Mary Michael"
+      person_id: "76114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Married Couple; New Yorkers and Out-Of-Towners"
+      performer: "Sellwyn Myers"
+      person_id: "99232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Yorkers and Out-Of-Towners; The Driver"
+      performer: "Robert O'Brien"
+      person_id: "94607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Married Couple; New Yorkers and Out-Of-Towners"
+      performer: "Sara Peyton"
+      person_id: "98654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Married Couple; New Yorkers and Out-Of-Towners"
+      performer: "John Philliber"
+      person_id: "58340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dixie Bushby; New Yorkers and Out-Of-Towners"
+      performer: "Arthur L Sachs"
+      person_id: "7124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Married Couple; New Yorkers and Out-Of-Towners"
+      performer: "Lucille Sears"
+      person_id: "69950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred; New Yorkers and Out-Of-Towners"
+      performer: "Don Shelton"
+      person_id: "24105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter; New Yorkers and Out-Of-Towners"
+      performer: "Aage Steenshorne"
+      person_id: "454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Red-Cap; New Yorkers and Out-Of-Towners"
+      performer: "Earl Sydnor"
+      person_id: "26444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Winthrop Holmes; New Yorkers and Out-Of-Towners"
+      performer: "Joan Wetmore"
+      person_id: "56059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Yorkers and Out-Of-Towners; William Flynn"
+      performer: "Robert Williams"
+      person_id: "95003"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -346,8 +500,16 @@ people:
       role: "composer (incidental music)"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Kurt Weill"
+      person_id: "64241"
     - department: "direction"
       role: "director (staging)"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "direction"
+      role: "Staging"
       name: "Elmer Rice"
       person_id: "30168"
     - department: "design"
@@ -358,10 +520,25 @@ people:
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
       name: "Glenn Coulter"
@@ -369,6 +546,15 @@ people:
     - role: "assistant stage manager"
       name: "John Triggs"
       person_id: "58698"
+    - role: "Stage Manager"
+      name: "Glenn Coulter"
+      person_id: "40959"
+    - role: "Assistant Stage Manager"
+      name: "John Triggs"
+      person_id: "58698"
+    - role: "Assistant Stage Manager"
+      name: "Charles Polacheck"
+      person_id: "16843"
   orchestra: []
   replacements: []
 box_office:
@@ -432,6 +618,7 @@ sources:
 | --- | --- |
 | Opened | 1940-01-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-04-13 |
 | Performances | 22 |
 | Intermissions | 0 |
@@ -448,30 +635,48 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Cashier | Norma Green |
+| A Hindu; New Yorkers and Out-Of-Towners | Larri Lauria |
 | A Married Couple | Sara Peyton |
+| A Married Couple; New Yorkers and Out-Of-Towners | John Philliber |
+| A Married Couple; New Yorkers and Out-Of-Towners | Sara Peyton |
+| A Middle-Western Man; New Yorkers and Out-Of-Towners | Roderick Maybee |
 | A Middle-Western Woman | Roberta Bellinger |
+| A Middle-Western Woman; New Yorkers and Out-Of-Towners | Roberta Bellinger |
+| A Museum Attendant; New Yorkers and Out-Of-Towners | Charles La+Torre |
 | A Policeman | Edward Downes |
+| A Red-Cap; New Yorkers and Out-Of-Towners | Earl Sydnor |
 | A Waiter | Aage Steenshorne |
+| A Waiter; New Yorkers and Out-Of-Towners | Aage Steenshorne |
 | An Actor | Charles Polacheck |
 | Another Married Couple | John Triggs |
 | Another Married Couple | Sellwyn Myers |
+| Another Married Couple; New Yorkers and Out-Of-Towners | Dorothy Darling |
+| Another Married Couple; New Yorkers and Out-Of-Towners | Lucille Sears |
+| Another Married Couple; New Yorkers and Out-Of-Towners | Sellwyn Myers |
 | Clifton Ross | Earl McDonald |
 | Dixie Bushby | Arthur L Sachs |
+| Dixie Bushby; New Yorkers and Out-Of-Towners | Arthur L Sachs |
 | Dolly | Adele Longmire |
+| Dolly; New Yorkers and Out-Of-Towners | Adele Longmire |
 | Dorothy Clark | Martha Hodge |
 | Fred | Don Shelton |
+| Fred; New Yorkers and Out-Of-Towners | Don Shelton |
 | Frederic Winthorp | Whitner Bissell |
 | Gracie Mullen | Ann Thomas |
 | Heinz Kaltbart | Rudolph Weiss |
 | Helen Ormont | Harriet MacGibbon |
 | John Thompson | John Craven |
 | Katherine Winthrop Holmes | Joan Wetmore |
+| Katherine Winthrop Holmes; New Yorkers and Out-Of-Towners | Joan Wetmore |
 | Lawrence Ormont | Luther Adler |
+| Martha Johnson; New Yorkers and Out-Of-Towners | Terry Harris |
 | Martin Blake | Herschel Bentley |
 | Mary Ward | Betty Field |
 | Mrs. Ballinger | Frederica Going |
+| Mrs. Ballinger; New Yorkers and Out-Of-Towners | Frederica Going |
 | Mrs. Dora Levy | Dora Weissman |
 | Mrs. Williams | Mary Michael |
+| Mrs. Williams; New Yorkers and Out-Of-Towners | Mary Michael |
 | New Yorkers and Out-Of-Towners | Terry Harris |
 | New Yorkers and Out-Of-Towners | Virginia Girvin |
 | New Yorkers and Out-Of-Towners | Charles La+Torre |
@@ -487,7 +692,11 @@ No pre-Broadway engagement recorded.
 | New Yorkers and Out-Of-Towners | Assotta Marshall |
 | New Yorkers and Out-Of-Towners | Robert O'Brien |
 | New Yorkers and Out-Of-Towners | Roderick Maybee |
+| New Yorkers and Out-Of-Towners; Sonia Taranova | Eva Langbord |
+| New Yorkers and Out-Of-Towners; The Driver | Robert O'Brien |
+| New Yorkers and Out-Of-Towners; William Flynn | Robert Williams |
 | Ruth Ormont | Helen Renee |
+| Samuel Brodsky | Martin Ritt |
 | Samuel Brodsky | Martin Ritt |
 | The Sightseeing Guide | Howard Da Silva |
 | William Flynn | Robert Williams |
@@ -498,22 +707,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Kurt Weill |
 | composer (incidental music) | Kurt Weill |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Elmer Rice |
 | director (staging) | Elmer Rice |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Helene Pons |
 | lighting designer | Jo Mielziner |
 
@@ -521,6 +739,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Casting | Jane Broder |
+| Company Manager | John Tuerk |
+| Press Representative | Phil Stevenson, William Fields |
+| Producer | The Playwrights' Company |
 | business manager | Victor Samrock |
 | company manager | John Tuerk |
 | press representative | Phil Stevenson |
@@ -530,6 +753,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles Polacheck, John Triggs |
+| Stage Manager | Glenn Coulter |
 | assistant stage manager | John Triggs |
 | stage manager | Glenn Coulter |
 
@@ -541,6 +766,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Rice |
 | assistant to mr. rice | Selma Rich |
 | playwright | Elmer Rice |
 

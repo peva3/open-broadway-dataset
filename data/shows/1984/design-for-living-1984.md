@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-06-01"
   opening: "1984-06-20"
   closing: "1985-01-20"
 counts:
-  previews: null
+  previews: 19
   performances: 245
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1984-06-20"
       end: "1985-01-20"
@@ -107,7 +107,60 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ann Swift"
+      person_id: "5438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Glover"
+      person_id: "57566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Converse"
+      person_id: "35322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jim Piddock"
+      person_id: "55536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew Birbeck; Photographer"
+      performer: "Arthur French"
+      person_id: "7004"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ernest Friedman"
+      performer: "Donald Buka"
+      person_id: "24186"
+      covers: null
+      start: null
+      end: null
+    - character: "Leo; Otto"
+      performer: "Mart Hulswit"
+      person_id: "75017"
+      covers: null
+      start: null
+      end: null
+    - character: "Gilda"
+      performer: "Ann Swift"
+      person_id: "5438"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -123,6 +176,22 @@ people:
       role: "circle in the square director of development"
       name: "Joan C Clark"
       person_id: "55850"
+    - department: "direction"
+      role: "Director"
+      name: "George C Scott"
+      person_id: "38473"
+    - department: "direction"
+      role: "Circle in the Square Director of Marketing"
+      name: "Ann E Conable"
+      person_id: "5256"
+    - department: "direction"
+      role: "Circle in the Square Director of Development"
+      name: "Joan C Clark"
+      person_id: "55850"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -143,10 +212,33 @@ people:
       role: "scenic designer"
       name: "Thomas Lynch"
       person_id: "104615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Michael F Ritchie"
@@ -154,7 +246,17 @@ people:
     - role: "stage manager"
       name: "Ted William Sowa"
       person_id: "103310"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
+      name: "Ted William Sowa"
+      person_id: "103310"
+  orchestra:
+    - instrument: "Entre'acte music performed at the piano"
+      performer: "Don Josephson"
+      person_id: "24001"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -185,12 +287,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -212,7 +310,7 @@ sources:
 
 # Design For Living
 
-*Revival play · opened 20 June 1984 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 20 June 1984 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -224,12 +322,13 @@ Design for Living was a success on Broadway in 1933, but it has been revived les
 | Field | Value |
 | --- | --- |
 | Opened | 1984-06-20 |
-| Previewed from | — |
+| Previewed from | 1984-06-01 |
+| Previews | 19 |
 | Closed | 1985-01-20 |
 | Performances | 245 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -248,15 +347,28 @@ No pre-Broadway engagement recorded.
 | Henry Carver | Robertson Carricart |
 | Leo | Raul Julia |
 | Matthew Birbeck | Arthur French |
+| Matthew Birbeck; Photographer | Arthur French |
 | Miss Hodge | Helena Carroll |
 | Otto | Frank Langella |
 | Otto | Mart Hulswit |
+| Unnamed role | Frank Converse |
+| Unnamed role | Ann Swift |
+| Unnamed role | Jim Piddock |
+| Unnamed role | John Glover |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ernest Friedman | Donald Buka | Understudy/Swing |
+| Gilda | Ann Swift | Understudy/Swing |
+| Leo; Otto | Mart Hulswit | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -266,6 +378,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Circle in the Square Director of Development | Joan C Clark |
+| Circle in the Square Director of Marketing | Ann E Conable |
+| Director | George C Scott |
 | circle in the square director of development | Joan C Clark |
 | circle in the square director of marketing | Ann E Conable |
 | director | George C Scott |
@@ -274,6 +390,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Ann Roth |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | Thomas Lynch |
+| Wig Design | Paul Huntley |
 | assistant lighting designer | Susan A White |
 | costume designer | Ann Roth |
 | lighting designer | Marc B Weiss |
@@ -284,6 +405,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher, The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Circle in the Square Press Representative | David Roggensack |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
+| Company Manager | William Conn |
+| Producer | Circle in the Square |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | David Roggensack |
@@ -295,17 +422,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Ted William Sowa |
 | production stage manager | Michael F Ritchie |
 | stage manager | Ted William Sowa |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Entre'acte music performed at the piano | Don Josephson |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Writer | Noel Coward |
 | assistant to mr. conn | Susan Elrod |
 | playwright | Noel Coward |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -345,15 +477,12 @@ Ernest returns the next morning to find Otto and Leo in his apartment, wearing h
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

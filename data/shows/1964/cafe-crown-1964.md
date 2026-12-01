@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-03-21"
   opening: "1964-04-17"
   closing: "1964-04-18"
 counts:
-  previews: null
+  previews: 30
   performances: 3
   intermissions: 1
 runtime_minutes: null
@@ -324,6 +324,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hymie"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah; Singer"
+      performer: "Betty Aberlin"
+      person_id: "10449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kaplan; Petty Officer"
+      performer: "Val Avery"
+      person_id: "106522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bob Avian"
+      person_id: "11920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Louis Gasparinetti"
+      person_id: "69088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Woman; Singer"
+      performer: "Shirley Leinwand"
+      person_id: "99928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Edelman; Singer"
+      performer: "Ann Marisse"
+      person_id: "5351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Woman; Singer"
+      performer: "Fay Reed"
+      person_id: "33526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passerby; Singer"
+      performer: "Ken Richards"
+      person_id: "63222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bernstein; Nathan"
+      performer: "Norman Shelly"
+      person_id: "85494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flower Girl; Singer"
+      performer: "Ludmilla Tchor"
+      person_id: "70081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Woman; Singer"
+      performer: "Stephanie Winters"
+      person_id: "101180"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -352,6 +436,30 @@ people:
       role: "lyricist"
       name: "Marty Brill"
       person_id: "75408"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gershon Kingsley"
+      person_id: "40131"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Bill Stegmeyer"
+      person_id: "11291"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jack Andrews"
+      person_id: "50047"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jay Brower"
+      person_id: "53253"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Gershon Kingsley"
+      person_id: "40131"
     - department: "direction"
       role: "director"
       name: "Jerome Eskow"
@@ -360,6 +468,14 @@ people:
       role: "choreographer"
       name: "Ronald Field"
       person_id: "95752"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Eskow"
+      person_id: "54797"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ron Field"
+      person_id: "95623"
     - department: "design"
       role: "hair designer"
       name: "Dorman Allison"
@@ -368,10 +484,32 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Hair Design"
+      name: "Dorman Allison"
+      person_id: "24782"
   producers:
     - role: "producer"
       name: "Philip Rose"
       person_id: "89832"
+    - role: "Producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
+      name: "Swanlee"
+      person_id: "pbp-swanlee"
   crew:
     - role: "production stage manager"
       name: "Leonard Auerbach"
@@ -382,6 +520,18 @@ people:
     - role: "assistant stage manager"
       name: "Norman Shelly"
       person_id: "85494"
+    - role: "Production Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Assistant Stage Manager"
+      name: "Norman Shelly"
+      person_id: "85494"
+    - role: "Assistant Stage Manager"
+      name: "Edwin Bruce"
+      person_id: "28443"
   orchestra: []
   replacements: []
 box_office:
@@ -416,7 +566,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -456,7 +605,8 @@ A musical version with the same name premiered in 1964. It had music by Albert H
 | Field | Value |
 | --- | --- |
 | Opened | 1964-04-17 |
-| Previewed from | — |
+| Previewed from | 1964-03-21 |
+| Previews | 30 |
 | Closed | 1964-04-18 |
 | Performances | 3 |
 | Intermissions | 1 |
@@ -472,17 +622,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Woman; Singer | Shirley Leinwand |
+| 2nd Woman; Singer | Fay Reed |
 | 3rd Woman | Stephanie Winters |
+| 3rd Woman; Singer | Stephanie Winters |
 | Beck | Roy Stuart |
 | Bloom | Joe Ross |
 | Burton | Edwin Bruce |
 | Dancer | Terry Violino |
 | Dancer | Betty Rosebrock |
+| Dancer | Bob Avian |
 | Dancer | Bonnie Walker |
 | Dancer | Cheryl Kilgren |
 | Dancer | Ean Benjamin |
 | Dancer | Geri Spinner |
 | Dancer | Keith Stewart |
+| Dancer | Louis Gasparinetti |
 | Dancer | Luigi Gasparanetti |
 | Dancer | Luigi Gasparinetti |
 | Dancer | Patsi King |
@@ -490,22 +645,29 @@ No pre-Broadway engagement recorded.
 | David Cole | Tommy Rall |
 | Dr. Irving Gilbert | Alan Alda |
 | First Woman | Shirley Leinwand |
+| Flower Girl; Singer | Ludmilla Tchor |
+| Hymie | Sam Levene |
 | Hymie the Busboy | Sam Levene |
 | Ida Polan | Renee Orin |
 | Kaplan | Val Avery |
+| Kaplan; Petty Officer | Val Avery |
 | Lipsky | Michael Vale |
 | Max the Beggar | Leo Bloom |
 | Mendel Polan | Wood Romoff |
 | Mme. Cole | Brenda Lewis |
+| Mr. Bernstein; Nathan | Norman Shelly |
 | Mr. Edelman | Keith Kaldenberg |
 | Mr. Morris | Ted Thurston |
 | Mr. Toplitz | Martin Wolfson |
+| Mrs. Edelman; Singer | Ann Marisse |
 | Mrs. Perlman | Francine Beers |
 | Nathan the Waiter | Norman Shelly |
 | Norma Roberts | Monte Amundsen |
 | Passerby | Ken Richards |
+| Passerby; Singer | Ken Richards |
 | Rubin | Robert Penn |
 | Samuel Cole | Theodore Bikel |
+| Sarah; Singer | Betty Aberlin |
 | Ship's Captain | John Anania |
 | Singer | Betty Aberlin |
 | Singer | Bonnie Brody |
@@ -521,10 +683,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Bill Stegmeyer, Jack Andrews, Jay Brower |
+| Music Orchestrations | Hershy Kay |
+| Musical Director | Gershon Kingsley |
+| Vocal Arrangements | Gershon Kingsley |
 | composer | Albert Hague |
 | dance music | Albert Hague |
 | lyricist | Marty Brill |
@@ -536,6 +706,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ron Field |
+| Director | Jerome Eskow |
 | choreographer | Ronald Field |
 | director | Jerome Eskow |
 
@@ -543,6 +715,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Hair Design | Dorman Allison |
+| Lighting Design | Samuel Leve |
+| Scenic Design | Samuel Leve |
 | costume designer | Ruth Morley |
 | hair designer | Dorman Allison |
 
@@ -550,6 +726,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sam Handelsman |
+| General Manager | Walter Fried |
+| Press Associate | Madi Ross |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
+| Producer | Philip Rose, Swanlee |
 | company manager | Sam Handelsman |
 | general manager | Walter Fried |
 | press representative | Seymour Krawitz |
@@ -559,6 +740,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edwin Bruce, Norman Shelly |
+| Production Stage Manager | Leonard Auerbach |
+| Stage Manager | Mortimer V Halpern |
 | assistant stage manager | Norman Shelly |
 | production stage manager | Leonard Auerbach |
 | stage manager | Mortimer Halpern |
@@ -571,6 +755,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play by | HS Kraft |
+| Book | HS Kraft |
+| Dance Arrangements | Albert Hague |
+| Lyrics | Marty Brill |
+| Music | Albert Hague |
 | bookwriter | Hy Kraft |
 | settings/lighting | Sam Leve |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -593,7 +782,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-03-04"
   opening: "2013-04-11"
   closing: "2017-01-01"
 counts:
   previews: null
-  performances: 0
+  performances: 1554
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "2013-04-11"
       end: "2017-01-01"
@@ -296,7 +296,241 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing"
+      performer: "Erica Simone Barnett"
+      person_id: "31309"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Yurel Echezarreta"
+      person_id: "pbp-yurelechezarreta"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Miss Honey"
+      performer: "Nadine Isenegger"
+      person_id: "83306"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Miss Trunchbull"
+      performer: "Colin Israel"
+      person_id: "19323"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Luke Kolbe Mannikus"
+      person_id: "pbp-lukekolbemannikus"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Madilyn Jaz Morrow"
+      person_id: "71476"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Sawyer Nunes"
+      person_id: "98893"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Mrs. Phelps"
+      performer: "Celia Mei Rubin"
+      person_id: "15728"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Heather Tepe"
+      person_id: "44889"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Clay Rice-Thomson"
+      person_id: "pbp-clayricethomson"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Trunchbull; Mr. Wormwood"
+      performer: "John Sanders"
+      person_id: "58500"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Trunchbull; Mr. Wormwood"
+      performer: "Ben Thompson"
+      person_id: "9319"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Wormwood; Mrs. Phelps"
+      performer: "Tamika Lawrence"
+      person_id: "103010"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Wormwood"
+      performer: "Betsy Struxness"
+      person_id: "10404"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Wormwood"
+      performer: "John Arthur Greene"
+      person_id: "56789"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Phelps; Miss Honey"
+      performer: "Samantha Sturm"
+      person_id: "98257"
+      covers: null
+      start: null
+      end: null
+    - character: "Bruce [Alternate]"
+      performer: "Judah Bellamy"
+      person_id: "60640"
+      covers: null
+      start: null
+      end: null
+    - character: "Amanda [Alternate]"
+      performer: "Ava DeMary"
+      person_id: "7820"
+      covers: null
+      start: null
+      end: null
+    - character: "Lavender [Alternate]"
+      performer: "Emma Howard"
+      person_id: "30857"
+      covers: null
+      start: null
+      end: null
+    - character: "Eric [Alternate]"
+      performer: "Jared Parker"
+      person_id: "53069"
+      covers: null
+      start: null
+      end: null
+    - character: "Nigel [Alternate]"
+      performer: "Ted Wilson"
+      person_id: "103312"
+      covers: null
+      start: null
+      end: null
+    - character: "Bruce [Alternate]"
+      performer: "Luke Kolbe Mannikus"
+      person_id: "pbp-lukekolbemannikus"
+      covers: null
+      start: null
+      end: null
+    - character: "Nigel [Alternate]"
+      performer: "Luke Kolbe Mannikus"
+      person_id: "pbp-lukekolbemannikus"
+      covers: null
+      start: null
+      end: null
+    - character: "Eric [Alternate]"
+      performer: "Luke Kolbe Mannikus"
+      person_id: "pbp-lukekolbemannikus"
+      covers: null
+      start: null
+      end: null
+    - character: "Bruce [Alternate]"
+      performer: "Sawyer Nunes"
+      person_id: "98893"
+      covers: null
+      start: null
+      end: null
+    - character: "Nigel [Alternate]"
+      performer: "Sawyer Nunes"
+      person_id: "98893"
+      covers: null
+      start: null
+      end: null
+    - character: "Eric [Alternate]"
+      performer: "Sawyer Nunes"
+      person_id: "98893"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy [Alternate]"
+      performer: "Sawyer Nunes"
+      person_id: "98893"
+      covers: null
+      start: null
+      end: null
+    - character: "Lavender [Alternate]"
+      performer: "Erica Simone Barnett"
+      person_id: "31309"
+      covers: null
+      start: null
+      end: null
+    - character: "Amanda [Alternate]"
+      performer: "Erica Simone Barnett"
+      person_id: "31309"
+      covers: null
+      start: null
+      end: null
+    - character: "Lavender [Alternate]"
+      performer: "Heather Tepe"
+      person_id: "44889"
+      covers: null
+      start: null
+      end: null
+    - character: "Nigel [Alternate]"
+      performer: "Heather Tepe"
+      person_id: "44889"
+      covers: null
+      start: null
+      end: null
+    - character: "Amanda [Alternate]"
+      performer: "Heather Tepe"
+      person_id: "44889"
+      covers: null
+      start: null
+      end: null
+    - character: "Eric [Alternate]"
+      performer: "Heather Tepe"
+      person_id: "44889"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice [Alternate]"
+      performer: "Heather Tepe"
+      person_id: "44889"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy [Alternate]"
+      performer: "Heather Tepe"
+      person_id: "44889"
+      covers: null
+      start: null
+      end: null
+    - character: "Hortensia [Alternate]"
+      performer: "Heather Tepe"
+      person_id: "44889"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice [Alternate]"
+      performer: "Madilyn Jaz Morrow"
+      person_id: "71476"
+      covers: null
+      start: null
+      end: null
+    - character: "Hortensia [Alternate]"
+      performer: "Madilyn Jaz Morrow"
+      person_id: "71476"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -324,6 +558,58 @@ people:
       role: "composer"
       name: "Tim Minchin"
       person_id: "104972"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Conductor"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Children's Music Director"
+      name: "Deborah Abramson"
+      person_id: "22657"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Deborah Abramson"
+      person_id: "22657"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Michael Gacetta"
+      person_id: "78682"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Sue Anschutz"
+      person_id: "101905"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Gacetta"
+      person_id: "78682"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Gacetta"
+      person_id: "78682"
+    - department: "music"
+      role: "Associate Music Supervisor"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Sue Anschutz"
+      person_id: "101905"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Chris Haberl"
+      person_id: "pbp-chrishaberl"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Chris Nightingale"
+      person_id: "pbp-chrisnightingale"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Laurie Perkins"
+      person_id: "65197"
     - department: "direction"
       role: "voice director"
       name: "Andrew Wade"
@@ -366,6 +652,82 @@ people:
       person_id: "97530"
     - department: "direction"
       role: "resident director"
+      name: "Sara Brians"
+      person_id: "98609"
+    - department: "direction"
+      role: "Director"
+      name: "Matthew Warchus"
+      person_id: "76790"
+    - department: "direction"
+      role: "Choreography"
+      name: "Peter Darling"
+      person_id: "89096"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Thomas Caruso"
+      person_id: "104391"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Luke Sheppard"
+      person_id: "pbp-lukesheppard"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Lotte Wakeham"
+      person_id: "68810"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Ellen Kane"
+      person_id: "29951"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Kate Dunn"
+      person_id: "pbp-katedunn"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ryan Emmons"
+      person_id: "97530"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Leanne Pinder"
+      person_id: "65524"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Nora Brennan"
+      person_id: "85175"
+    - department: "direction"
+      role: "Voice Director"
+      name: "Andrew Wade"
+      person_id: "4817"
+    - department: "direction"
+      role: "RSC Artistic Director"
+      name: "Gregory Doran"
+      person_id: "41962"
+    - department: "direction"
+      role: "RSC Executive Director"
+      name: "Catherine Mallyon"
+      person_id: "15415"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Nik Ashton"
+      person_id: "pbp-nikashton"
+    - department: "direction"
+      role: "Assistant Resident Director"
+      name: "Samantha Saltzman"
+      person_id: "pbp-samanthasaltzman"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Gina Rattan"
+      person_id: "40600"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Ryan Emmons"
+      person_id: "97530"
+    - department: "direction"
+      role: "Resident Choreographer"
       name: "Sara Brians"
       person_id: "98609"
     - department: "design"
@@ -416,6 +778,54 @@ people:
       role: "associate sound designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Set and Costume Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Hair, Wigs and Makeup"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Costume Design Assistant"
+      name: "Christine Meyers"
+      person_id: "pbp-christinemeyers"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
   producers:
     - role: "executive producer"
       name: "Denise Wood"
@@ -426,6 +836,18 @@ people:
     - role: "producer (commissioned show, first produced in stratford-upon-avon)"
       name: "Artistic Director; Catherine The Royal Shakespeare Company (gregory D"
       person_id: "103903"
+    - role: "Producer"
+      name: "The Royal Shakespeare Company"
+      person_id: "pbp-theroyalshakespearecompany"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Executive Producer"
+      name: "Denise Wood"
+      person_id: "22987"
+    - role: "Executive Producer"
+      name: "André Ptaszynski"
+      person_id: "pbp-andreptaszynski"
   crew:
     - role: "assistant stage manager"
       name: "Amy Marsico"
@@ -436,6 +858,42 @@ people:
     - role: "production stage manager"
       name: "Kelly A Martindale"
       person_id: "63068"
+    - role: "Production Stage Manager"
+      name: "Kelly A Martindale"
+      person_id: "63068"
+    - role: "Stage Manager"
+      name: "David Lober"
+      person_id: "22000"
+    - role: "Assistant Stage Manager"
+      name: "Andrew C. Gottlieb"
+      person_id: "pbp-andrewcgottlieb"
+    - role: "Assistant Stage Manager"
+      name: "Amy Marsico"
+      person_id: "4401"
+    - role: "Production Stage Manager"
+      name: "David Lober"
+      person_id: "22000"
+    - role: "Stage Manager"
+      name: "Michael Krug"
+      person_id: "78865"
+    - role: "Assistant Stage Manager"
+      name: "Michael Krug"
+      person_id: "78865"
+    - role: "Stage Manager"
+      name: "Andrew C. Gottlieb"
+      person_id: "pbp-andrewcgottlieb"
+    - role: "Assistant Stage Manager"
+      name: "Melissa M Spengler"
+      person_id: "78105"
+    - role: "Assistant Stage Manager"
+      name: "Katelynn Cooper"
+      person_id: "pbp-katelynncooper"
+    - role: "Assistant Stage Manager"
+      name: "Samantha Preiss"
+      person_id: "pbp-samanthapreiss"
+    - role: "Assistant Stage Manager"
+      name: "Carolyn Kelson"
+      person_id: "15026"
   orchestra:
     - instrument: "trumpet 2"
       performer: "CJ Camerieri"
@@ -481,7 +939,331 @@ people:
       performer: "Whitney LaGrange"
       person_id: "109805"
       chair: null
-  replacements: []
+    - instrument: "Drums/Percussion"
+      performer: "Howard Joines"
+      person_id: "47447"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Michael Gacetta"
+      person_id: "78682"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Sue Anschutz"
+      person_id: "101905"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Jonathan Dinklage"
+      person_id: "59119"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jonathan Dinklage"
+      person_id: "59119"
+      chair: null
+    - instrument: "Clarinet, Bass Clarinet, Tenor Sax"
+      performer: "Hideaki Aomori"
+      person_id: "46939"
+      chair: null
+    - instrument: "Bass"
+      performer: "Mat Fieldes"
+      person_id: "76505"
+      chair: null
+    - instrument: "Cello"
+      performer: "Jeanne LeBlanc"
+      person_id: "54000"
+      chair: null
+    - instrument: "Flute, Clarinet, Alto Sax"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Eric B Davis"
+      person_id: "31106"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Mike Boschen"
+      person_id: "79572"
+      chair: null
+    - instrument: "Trumpet 1"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "CJ Camerieri"
+      person_id: "13950"
+      chair: null
+    - instrument: "Viola/Violin"
+      performer: "Whitney LaGrange"
+      person_id: "109805"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Sue Anschutz"
+      person_id: "101905"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Chris Haberl"
+      person_id: "pbp-chrishaberl"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Chris Haberl"
+      person_id: "pbp-chrishaberl"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
+    - instrument: "Clarinet, Bass Clarinet, Tenor Sax"
+      performer: "Eric Weidman"
+      person_id: "31282"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rachel Golub"
+      person_id: "pbp-rachelgolub"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Alexa Shae Niziak"
+      person_id: "pbp-alexashaeniziak"
+      character: "Alice"
+    - role: "Replacement Performer"
+      name: "Analise Scarpaci"
+      person_id: "4478"
+      character: "Alice [Alternate]; Hortensia [Alternate]; Swing"
+    - role: "Replacement Performer"
+      name: "Grace Matwijec"
+      person_id: "pbp-gracematwijec"
+      character: "Alice [Alternate]; Hortensia [Alternate]; Swing"
+    - role: "Replacement Performer"
+      name: "Kathryn Zimmer"
+      person_id: "pbp-kathrynzimmer"
+      character: "Alice [Alternate]; Hortensia [Alternate]; Swing"
+    - role: "Replacement Performer"
+      name: "Amanda LaMotte"
+      person_id: "4184"
+      character: "Alice [Alternate]; Hortensia [Alternate]; Tommy [Alternate]; Swing"
+    - role: "Replacement Performer"
+      name: "Akira Golz"
+      person_id: "pbp-akiragolz"
+      character: "Alice; Amanda [Alternate]"
+    - role: "Replacement Performer"
+      name: "Austyn Johnson"
+      person_id: "pbp-austynjohnson"
+      character: "Amanda"
+    - role: "Replacement Performer"
+      name: "Gianina Paolantonio"
+      person_id: "pbp-gianinapaolantonio"
+      character: "Amanda"
+    - role: "Replacement Performer"
+      name: "Brooklyn Nelson"
+      person_id: "13081"
+      character: "Amanda [Alternate]; Lavender [Alternate]; Amanda; Swing"
+    - role: "Replacement Performer"
+      name: "Sofia Roma Rubino"
+      person_id: "100449"
+      character: "Amanda [Alternate]; Lavender [Alternate]; Swing"
+    - role: "Replacement Performer"
+      name: "Madison Smith"
+      person_id: "71484"
+      character: "Amanda [Alternate]; Lavender [Alternate]; Swing"
+    - role: "Replacement Performer"
+      name: "David Rosenthal"
+      person_id: "22214"
+      character: "Bruce"
+    - role: "Replacement Performer"
+      name: "Evan Gray"
+      person_id: "pbp-evangray"
+      character: "Bruce"
+    - role: "Replacement Performer"
+      name: "Mitchell Sink"
+      person_id: "pbp-mitchellsink"
+      character: "Bruce"
+    - role: "Replacement Performer"
+      name: "Jack Mullen"
+      person_id: "pbp-jackmullen"
+      character: "Bruce [Alternate]; Nigel"
+    - role: "Replacement Performer"
+      name: "Chris Sumpter"
+      person_id: "pbp-chrissumpter"
+      character: "Bruce [Alternate]; Nigel [Alternate]; Tommy"
+    - role: "Replacement Performer"
+      name: "Cole Alex Edelstein"
+      person_id: "pbp-colealexedelstein"
+      character: "Bruce [Alternate]; Nigel [Alternate]; Tommy [Alternate]; Swing"
+    - role: "Replacement Performer"
+      name: "Trey Middleton"
+      person_id: "pbp-treymiddleton"
+      character: "Bruce [Alternate]; Nigel [Alternate]; Tommy [Alternate]; Swing"
+    - role: "Replacement Performer"
+      name: "Meliki Hurd"
+      person_id: "pbp-melikihurd"
+      character: "Bruce [Alternate]; Tommy"
+    - role: "Replacement Performer"
+      name: "Timothy TV Cao"
+      person_id: "pbp-timothytvcao"
+      character: "Bruce [Alternate]; Tommy [Alternate]; Swing"
+    - role: "Replacement Performer"
+      name: "Gregory Diaz IV"
+      person_id: "pbp-gregorydiaziv"
+      character: "Bruce [alternate]; Swing"
+    - role: "Replacement Performer"
+      name: "Matt Meigs"
+      person_id: "76611"
+      character: "Doctor; Ensemble"
+    - role: "Replacement Performer"
+      name: "John Arthur Greene"
+      person_id: "56789"
+      character: "Doctor; Mr. Wormwood"
+    - role: "Replacement Performer"
+      name: "Travis Waldschmidt"
+      person_id: "106107"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Garett Hawe"
+      person_id: "37601"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Marisa Kennedy"
+      person_id: "pbp-marisakennedy"
+      character: "Ensemble; Mrs. Phelps; Mrs. Wormwood"
+    - role: "Replacement Performer"
+      name: "Cassie Silva"
+      person_id: "pbp-cassiesilva"
+      character: "Ensemble; Mrs. Wormwood"
+    - role: "Replacement Performer"
+      name: "Wesley Faucher"
+      person_id: "pbp-wesleyfaucher"
+      character: "Ensemble; Mrs. Wormwood"
+    - role: "Replacement Performer"
+      name: "Lauralyn Mcclelland"
+      person_id: "65044"
+      character: "Ensemble; Mrs. Wormwood; Miss Honey"
+    - role: "Replacement Performer"
+      name: "Sean Montgomery"
+      person_id: "99157"
+      character: "Ensemble; Party Entertainer; Sergei; Miss Trunchbull; Mr. Wormwood"
+    - role: "Replacement Performer"
+      name: "Richard H Blake"
+      person_id: "92782"
+      character: "Ensemble; Party Entertainer; Sergei; The Escapologist; Miss Trunchbull; Mr. Wormwood"
+    - role: "Replacement Performer"
+      name: "Michaeljon Slinger"
+      person_id: "79322"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Ian Saraceni"
+      person_id: "47957"
+      character: "Eric"
+    - role: "Replacement Performer"
+      name: "Christian Michael Camporin"
+      person_id: "pbp-christianmichaelcamporin"
+      character: "Eric"
+    - role: "Replacement Performer"
+      name: "Jonah Halperin"
+      person_id: "59082"
+      character: "Eric [Alternate]; Nigel"
+    - role: "Replacement Performer"
+      name: "Noah Baird"
+      person_id: "pbp-noahbaird"
+      character: "Eric [Alternate]; Nigel [Alternate]; Swing"
+    - role: "Replacement Performer"
+      name: "Ted Wilson"
+      person_id: "103312"
+      character: "Eric [Alternate]; Swing"
+    - role: "Replacement Performer"
+      name: "Ben Thompson"
+      person_id: "9319"
+      character: "Escape Artist; Miss Trunchbull; Mr. Wormwood"
+    - role: "Replacement Performer"
+      name: "Beada Briglia"
+      person_id: "pbp-beadabriglia"
+      character: "Hortensia"
+    - role: "Replacement Performer"
+      name: "Ava DeMary"
+      person_id: "7820"
+      character: "Hortensia; Lavender [Alternate]"
+    - role: "Replacement Performer"
+      name: "Talia Ryder"
+      person_id: "pbp-taliaryder"
+      character: "Hortensia; Lavender [Alternate]"
+    - role: "Replacement Performer"
+      name: "Grace Capeless"
+      person_id: "pbp-gracecapeless"
+      character: "Lavender"
+    - role: "Replacement Performer"
+      name: "Serena Quadrato"
+      person_id: "pbp-serenaquadrato"
+      character: "Lavender"
+    - role: "Replacement Performer"
+      name: "Zoe Manarel"
+      person_id: "pbp-zoemanarel"
+      character: "Lavender"
+    - role: "Replacement Performer"
+      name: "Celia Mei Rubin"
+      person_id: "15728"
+      character: "Lavender [Alternate]; Nigel [Alternate]; Alice [Alternate]; Hortensia [Alternate]; Tommy [Alternate]; Swing"
+    - role: "Replacement Performer"
+      name: "Alex Brightman"
+      person_id: "2461"
+      character: "Michael Wormwood"
+    - role: "Replacement Performer"
+      name: "Joseph Medeiros"
+      person_id: "59844"
+      character: "Michael Wormwood"
+    - role: "Replacement Performer"
+      name: "Clay Rice-Thomson"
+      person_id: "pbp-clayricethomson"
+      character: "Michael Wormwood; Ensemble"
+    - role: "Replacement Performer"
+      name: "Gavin Swartz"
+      person_id: "pbp-gavinswartz"
+      character: "Nigel"
+    - role: "Replacement Performer"
+      name: "Marcus D'Angelo"
+      person_id: "pbp-marcusdangelo"
+      character: "Nigel; Bruce [Alternate]; Eric [Alternate]; Nigel [Alternate]; Swing"
+    - role: "Replacement Performer"
+      name: "Michael Fatica"
+      person_id: "78651"
+      character: "Party Entertainer"
+    - role: "Replacement Performer"
+      name: "Chris Hoch"
+      person_id: "17717"
+      character: "Party Entertainer; Sergei; Mr. Wormwood; Miss Trunchbull"
+    - role: "Replacement Performer"
+      name: "Ryan Steele"
+      person_id: "97565"
+      character: "Rudolpho"
+    - role: "Replacement Performer"
+      name: "Geoff Packard"
+      person_id: "38174"
+      character: "Sergei; Party Entertainer; The Escape Artist; Doctor; Miss Trunchbull; Mr. Wormwood"
+    - role: "Replacement Performer"
+      name: "Colin Israel"
+      person_id: "19323"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Scott Difford"
+      person_id: "pbp-scottdifford"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Ashley Elizabeth Hale"
+      person_id: "7476"
+      character: "Swing; Miss Honey"
+    - role: "Replacement Performer"
+      name: "Jennifer Bowles"
+      person_id: "pbp-jenniferbowles"
+      character: "The Acrobat; Miss Honey; Mrs. Phelps"
+    - role: "Replacement Performer"
+      name: "Michael Minarik"
+      person_id: "78991"
+      character: "The Escape Artist; Miss Trunchbull; Mr. Wormwood"
+    - role: "Replacement Performer"
+      name: "Shane Davis"
+      person_id: "pbp-shanedavis"
+      character: "Tommy"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-03-10"
@@ -1647,7 +2429,7 @@ awards:
     result: "nominated"
     recipient: "Chris Nightingale"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-chrisnightingale"
     productions:
       - "Matilda The Musical"
     production_ids:
@@ -1690,11 +2472,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1720,7 +2500,7 @@ sources:
 
 # Matilda the Musical
 
-*Original musical · opened 11 April 2013 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 11 April 2013 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -1732,12 +2512,13 @@ Matilda the Musical has received widespread critical acclaim and box-office popu
 | Field | Value |
 | --- | --- |
 | Opened | 2013-04-11 |
-| Previewed from | — |
+| Previewed from | 2013-03-04 |
+| Previews | unknown |
 | Closed | 2017-01-01 |
-| Performances | unknown |
+| Performances | 1,554 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1791,12 +2572,125 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice [Alternate] | Heather Tepe | Alice [Alternate] |
+| Alice [Alternate] | Madilyn Jaz Morrow | Alice [Alternate] |
+| Amanda [Alternate] | Erica Simone Barnett | Amanda [Alternate] |
+| Amanda [Alternate] | Heather Tepe | Amanda [Alternate] |
+| Amanda [Alternate] | Ava DeMary | Amanda [Alternate] |
+| Bruce [Alternate] | Judah Bellamy | Bruce [Alternate] |
+| Bruce [Alternate] | Sawyer Nunes | Bruce [Alternate] |
+| Bruce [Alternate] | Luke Kolbe Mannikus | Bruce [Alternate] |
+| Eric [Alternate] | Heather Tepe | Eric [Alternate] |
+| Eric [Alternate] | Jared Parker | Eric [Alternate] |
+| Eric [Alternate] | Sawyer Nunes | Eric [Alternate] |
+| Eric [Alternate] | Luke Kolbe Mannikus | Eric [Alternate] |
+| Hortensia [Alternate] | Heather Tepe | Hortensia [Alternate] |
+| Hortensia [Alternate] | Madilyn Jaz Morrow | Hortensia [Alternate] |
+| Lavender [Alternate] | Emma Howard | Lavender [Alternate] |
+| Lavender [Alternate] | Erica Simone Barnett | Lavender [Alternate] |
+| Lavender [Alternate] | Heather Tepe | Lavender [Alternate] |
+| Miss Trunchbull; Mr. Wormwood | John Sanders | Understudy/Swing |
+| Miss Trunchbull; Mr. Wormwood | Ben Thompson | Understudy/Swing |
+| Mr. Wormwood | John Arthur Greene | Understudy/Swing |
+| Mrs. Phelps; Miss Honey | Samantha Sturm | Understudy/Swing |
+| Mrs. Wormwood | Betsy Struxness | Understudy/Swing |
+| Mrs. Wormwood; Mrs. Phelps | Tamika Lawrence | Understudy/Swing |
+| Nigel [Alternate] | Ted Wilson | Nigel [Alternate] |
+| Nigel [Alternate] | Heather Tepe | Nigel [Alternate] |
+| Nigel [Alternate] | Sawyer Nunes | Nigel [Alternate] |
+| Nigel [Alternate] | Luke Kolbe Mannikus | Nigel [Alternate] |
+| Swing | Erica Simone Barnett | Understudy/Swing |
+| Swing | Heather Tepe | Understudy/Swing |
+| Swing | Madilyn Jaz Morrow | Understudy/Swing |
+| Swing | Sawyer Nunes | Understudy/Swing |
+| Swing | Clay Rice-Thomson | Understudy/Swing |
+| Swing | Luke Kolbe Mannikus | Understudy/Swing |
+| Swing | Yurel Echezarreta | Understudy/Swing |
+| Swing; Miss Honey | Nadine Isenegger | Understudy/Swing |
+| Swing; Miss Trunchbull | Colin Israel | Understudy/Swing |
+| Swing; Mrs. Phelps | Celia Mei Rubin | Understudy/Swing |
+| Tommy [Alternate] | Heather Tepe | Tommy [Alternate] |
+| Tommy [Alternate] | Sawyer Nunes | Tommy [Alternate] |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice | Alexa Shae Niziak | Replacement Performer |
+| Alice [Alternate]; Hortensia [Alternate]; Swing | Analise Scarpaci | Replacement Performer |
+| Alice [Alternate]; Hortensia [Alternate]; Swing | Grace Matwijec | Replacement Performer |
+| Alice [Alternate]; Hortensia [Alternate]; Swing | Kathryn Zimmer | Replacement Performer |
+| Alice [Alternate]; Hortensia [Alternate]; Tommy [Alternate]; Swing | Amanda LaMotte | Replacement Performer |
+| Alice; Amanda [Alternate] | Akira Golz | Replacement Performer |
+| Amanda | Austyn Johnson | Replacement Performer |
+| Amanda | Gianina Paolantonio | Replacement Performer |
+| Amanda [Alternate]; Lavender [Alternate]; Amanda; Swing | Brooklyn Nelson | Replacement Performer |
+| Amanda [Alternate]; Lavender [Alternate]; Swing | Sofia Roma Rubino | Replacement Performer |
+| Amanda [Alternate]; Lavender [Alternate]; Swing | Madison Smith | Replacement Performer |
+| Bruce | David Rosenthal | Replacement Performer |
+| Bruce | Evan Gray | Replacement Performer |
+| Bruce | Mitchell Sink | Replacement Performer |
+| Bruce [Alternate]; Nigel | Jack Mullen | Replacement Performer |
+| Bruce [Alternate]; Nigel [Alternate]; Tommy | Chris Sumpter | Replacement Performer |
+| Bruce [Alternate]; Nigel [Alternate]; Tommy [Alternate]; Swing | Cole Alex Edelstein | Replacement Performer |
+| Bruce [Alternate]; Nigel [Alternate]; Tommy [Alternate]; Swing | Trey Middleton | Replacement Performer |
+| Bruce [Alternate]; Tommy | Meliki Hurd | Replacement Performer |
+| Bruce [Alternate]; Tommy [Alternate]; Swing | Timothy TV Cao | Replacement Performer |
+| Bruce [alternate]; Swing | Gregory Diaz IV | Replacement Performer |
+| Doctor; Ensemble | Matt Meigs | Replacement Performer |
+| Doctor; Mr. Wormwood | John Arthur Greene | Replacement Performer |
+| Ensemble | Travis Waldschmidt | Replacement Performer |
+| Ensemble | Garett Hawe | Replacement Performer |
+| Ensemble; Mrs. Phelps; Mrs. Wormwood | Marisa Kennedy | Replacement Performer |
+| Ensemble; Mrs. Wormwood | Cassie Silva | Replacement Performer |
+| Ensemble; Mrs. Wormwood | Wesley Faucher | Replacement Performer |
+| Ensemble; Mrs. Wormwood; Miss Honey | Lauralyn Mcclelland | Replacement Performer |
+| Ensemble; Party Entertainer; Sergei; Miss Trunchbull; Mr. Wormwood | Sean Montgomery | Replacement Performer |
+| Ensemble; Party Entertainer; Sergei; The Escapologist; Miss Trunchbull; Mr. Wormwood | Richard H Blake | Replacement Performer |
+| Ensemble; Swing | Michaeljon Slinger | Replacement Performer |
+| Eric | Ian Saraceni | Replacement Performer |
+| Eric | Christian Michael Camporin | Replacement Performer |
+| Eric [Alternate]; Nigel | Jonah Halperin | Replacement Performer |
+| Eric [Alternate]; Nigel [Alternate]; Swing | Noah Baird | Replacement Performer |
+| Eric [Alternate]; Swing | Ted Wilson | Replacement Performer |
+| Escape Artist; Miss Trunchbull; Mr. Wormwood | Ben Thompson | Replacement Performer |
+| Hortensia | Beada Briglia | Replacement Performer |
+| Hortensia; Lavender [Alternate] | Ava DeMary | Replacement Performer |
+| Hortensia; Lavender [Alternate] | Talia Ryder | Replacement Performer |
+| Lavender | Grace Capeless | Replacement Performer |
+| Lavender | Serena Quadrato | Replacement Performer |
+| Lavender | Zoe Manarel | Replacement Performer |
+| Lavender [Alternate]; Nigel [Alternate]; Alice [Alternate]; Hortensia [Alternate]; Tommy [Alternate]; Swing | Celia Mei Rubin | Replacement Performer |
+| Michael Wormwood | Alex Brightman | Replacement Performer |
+| Michael Wormwood | Joseph Medeiros | Replacement Performer |
+| Michael Wormwood; Ensemble | Clay Rice-Thomson | Replacement Performer |
+| Nigel | Gavin Swartz | Replacement Performer |
+| Nigel; Bruce [Alternate]; Eric [Alternate]; Nigel [Alternate]; Swing | Marcus D'Angelo | Replacement Performer |
+| Party Entertainer | Michael Fatica | Replacement Performer |
+| Party Entertainer; Sergei; Mr. Wormwood; Miss Trunchbull | Chris Hoch | Replacement Performer |
+| Rudolpho | Ryan Steele | Replacement Performer |
+| Sergei; Party Entertainer; The Escape Artist; Doctor; Miss Trunchbull; Mr. Wormwood | Geoff Packard | Replacement Performer |
+| Swing | Colin Israel | Replacement Performer |
+| Swing | Scott Difford | Replacement Performer |
+| Swing; Miss Honey | Ashley Elizabeth Hale | Replacement Performer |
+| The Acrobat; Miss Honey; Mrs. Phelps | Jennifer Bowles | Replacement Performer |
+| The Escape Artist; Miss Trunchbull; Mr. Wormwood | Michael Minarik | Replacement Performer |
+| Tommy | Shane Davis | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Laurie Perkins |
+| Assistant Conductor | Chris Haberl, Deborah Abramson, Sue Anschutz |
+| Associate Conductor | Michael Gacetta, Sue Anschutz |
+| Associate Music Supervisor | David Holcenberg |
+| Children's Music Director | Deborah Abramson |
+| Conductor | David Holcenberg, Michael Gacetta |
+| Musical Director | David Holcenberg, Michael Gacetta |
+| Orchestrations | Chris Nightingale |
 | assistant conductor | Sue Anschutz |
 | associate conductor | Michael Gacetta |
 | composer | Tim Minchin |
@@ -1808,6 +2702,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Leanne Pinder |
+| Assistant Director | Ryan Emmons |
+| Assistant Resident Director | Samantha Saltzman |
+| Associate Choreographer | Ellen Kane, Kate Dunn |
+| Associate Director | Lotte Wakeham, Luke Sheppard, Thomas Caruso |
+| Casting Director | Jim Carnahan, Nora Brennan |
+| Choreography | Peter Darling |
+| Director | Matthew Warchus |
+| RSC Artistic Director | Gregory Doran |
+| RSC Executive Director | Catherine Mallyon |
+| Resident Choreographer | Sara Brians |
+| Resident Director | Gina Rattan, Nik Ashton, Ryan Emmons |
+| Voice Director | Andrew Wade |
 | assistant choreographer | Leanne Pinder |
 | assistant director | Ryan Emmons |
 | associate choreographer | Ellen Kane |
@@ -1824,6 +2731,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Rachel Attridge |
+| Assistant Lighting Designer | Craig Stelzenmuller |
+| Associate Costume Designer | Daryl A Stone, Nancy Palmatier |
+| Associate Lighting Designer | Joel Shier |
+| Associate Scenic Designer | Paul Weimer |
+| Associate Sound Designer | Tony Smolenski IV |
+| Costume Design Assistant | Christine Meyers |
+| Hair, Wigs and Makeup | Campbell Young Associates |
+| Lighting Design | Hugh Vanstone |
+| Set and Costume Design | Rob Howell |
+| Sound Design | Simon Baker |
 | assistant lighting designer | Craig Stelzenmuller |
 | assistant scenic designer | Evan F Adamson |
 | associate costume designer | Daryl A Stone |
@@ -1841,6 +2759,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Michael Altbaum |
+| Associate Company Manager | Michael Altbaum |
+| Company Manager | Kimberly Kelley, Michael Altbaum, Tim Sulka |
+| Digital Marketing | AKA |
+| Executive Producer | André Ptaszynski, Denise Wood |
+| General Manager | Dodger Management Group |
+| Marketing | Dodger Marketing |
+| National Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod, Michelle Farabaugh |
+| Producer | The Royal Shakespeare Company, The+Dodgers |
 | assistant company manager | Michael Altbaum |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Kimberly Kelley |
@@ -1857,6 +2786,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Amy Marsico, Andrew C. Gottlieb, Carolyn Kelson, Katelynn Cooper, Melissa M Spengler, Michael Krug, Samantha Preiss |
+| Production Stage Manager | David Lober, Kelly A Martindale |
+| Stage Manager | Andrew C. Gottlieb, David Lober, Michael Krug |
 | assistant stage manager | Amy Marsico |
 | production stage manager | Kelly A Martindale |
 | stage manager | David Lober |
@@ -1865,6 +2797,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Mat Fieldes |
+| Cello | Jeanne LeBlanc |
+| Clarinet, Bass Clarinet, Tenor Sax | Eric Weidman, Hideaki Aomori |
+| Concertmaster | Elizabeth Lim Dutton, Jonathan Dinklage |
+| Drums/Percussion | Howard Joines |
+| Flute, Clarinet, Alto Sax | Steven Kenyon |
+| Guitars | Eric B Davis |
+| Keyboard 1 | Chris Haberl, Michael Gacetta, Sue Anschutz |
+| Keyboard 2 | Chris Haberl, Sue Anschutz |
+| Trombone/Bass Trombone | Mike Boschen |
+| Trumpet 1 | Matthew Peterson |
+| Trumpet 2 | CJ Camerieri |
+| Viola/Violin | Whitney LaGrange |
+| Violin | Elizabeth Lim Dutton, Jonathan Dinklage, Rachel Golub |
 | bass | Mat Fieldes |
 | cello | Jeanne LeBlanc |
 | clarinet, bass clarinet, tenor sax | Hideaki Aomori |
@@ -1881,6 +2827,48 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Chris Nightingale |
+| Alice | Ava DeMary |
+| Amanda | Beatrice Tulchin |
+| Assistant Dance Captain | Ashley Elizabeth Hale, Celia Mei Rubin, Heather Tepe, Scott Difford |
+| Associate Dialect Coach | Ben Furey |
+| Book | Dennis Kelly |
+| Bruce | Jack Broderick |
+| Children's Dance Captain | Celia Mei Rubin, Heather Tepe |
+| Commissioned by and first performed in Stratford-upon-Avon on 9 November 2010 | The Royal Shakespeare Company |
+| Dance Captain | Ashley Elizabeth Hale, Heather Tepe, Nadine Isenegger, Sara Brians |
+| Doctor | John Arthur Greene |
+| Ensemble | Betsy Struxness, Ryan Steele, Tamika Lawrence, Thayne Jasperson |
+| Eric | Ted Wilson |
+| Escape Artist | Ben Thompson |
+| Gym Captain | Clay Rice-Thomson, Scott Difford |
+| Hortensia | Emma Howard |
+| Illusion | Paul Kieve |
+| Lavender | Frenie Acoba |
+| London Music Preparation | Laurie Perkins |
+| Matilda | Bailey Ryon, Milly Shapiro, Oona Laurence, Sophia Gennusa |
+| Michael Wormwood | Taylor Trensch |
+| Miss Honey | Lauren Ward |
+| Miss Trunchbull | Bertie Carvel |
+| Mr. Wormwood | Gabriel Ebert |
+| Mrs. Phelps | Karen Aldridge |
+| Mrs. Wormwood | Lesli Margherita |
+| Music Coordinator | Howard Joines |
+| Music Technology Programming | Phij Adams |
+| Music and Lyrics | Tim Minchin |
+| Musical Supervision | Chris Nightingale |
+| Musician | Alexandra Vlachos, Alison Luff, Allison Case, Amy Spanger, Ava Briglia, Ava Ulloa, Aviva Winick, Ben Thompson, Brooklyn Shuck, Bryce Ryness, Chris Hoch, Christopher Sieber, Craig Bierko, Eliza Holland Madore, Fina Strazza, Gabriella Pizzolo, Jennifer Blood, Jill Paice, John Sanders, Matt Harrington, Mattea Conforti, MiMi Ryder, Natalie Venetia Belcon, Ora Jones, Paige Brady, Rick Holmes, Rileigh McDonald, Ripley Sobo, Tori Feinstein, Willow McCarthy |
+| New York Music Copyist | Emily Grishman Music Preparation |
+| Nigel | Jared Parker |
+| Party Entertainer | John Sanders |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| RSC Commissioning Dramaturg | Jeanie O'Hare |
+| Rudolpho | Phillip Spaeth |
+| Sergei | John Sanders |
+| The Acrobat | Samantha Sturm |
+| Tommy | Judah Bellamy |
+| Writer | Roald Dahl |
 | assistant vocal coach | Alithea Phillips |
 | assistant/children's dance captain | Celia Mei Rubin |
 | associate dialect coach | Ben Furey |
@@ -1955,12 +2943,9 @@ Mr. Wormwood is pleased because he tricked his Russian customers ("I'm So Clever
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

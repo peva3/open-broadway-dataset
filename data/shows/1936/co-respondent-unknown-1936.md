@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-02-11"
-  closing: null
+  closing: "1936-05-01"
 counts:
   previews: null
   performances: 121
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1936-02-11"
-      end: null
+      end: "1936-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -122,13 +122,27 @@ people:
       role: "director"
       name: "Kenneth MacKenna"
       person_id: "63398"
+    - department: "direction"
+      role: "Director"
+      name: "Kenneth MacKenna"
+      person_id: "63398"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "Producer"
+      name: "Mackenna, Mayer and Mielziner"
+      person_id: "pbp-mackennamayerandmielziner"
   crew:
     - role: "stage manager"
+      name: "Tom Bate"
+      person_id: "105290"
+    - role: "Stage Manager"
       name: "Tom Bate"
       person_id: "105290"
   orchestra: []
@@ -166,7 +180,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -195,12 +208,13 @@ sources:
 | --- | --- |
 | Opened | 1936-02-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-05-01 |
 | Performances | 121 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -229,6 +243,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,18 +255,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Kenneth MacKenna |
 | director | Kenneth MacKenna |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Press Representative | Bernard Simon |
+| Producer | Mackenna, Mayer and Mielziner |
 | business manager | Victor Samrock |
 | press representative | Bernard Simon |
 
@@ -256,6 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Tom Bate |
 | stage manager | Tom Bate |
 
 ## Orchestra
@@ -266,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harold Goldman, Mildred Harris |
 | playwright | Mildred Harris |
 
 ## Box Office
@@ -286,7 +311,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

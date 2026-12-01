@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-06"
-  closing: null
+  closing: "1930-10-25"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1930-10-06"
-      end: null
+      end: "1930-10-25"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tony Farraday"
+      performer: "G. P. Huntley, Jr."
+      person_id: "pbp-gphuntleyjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia Hammond"
+      performer: "Ellen Lowe"
+      person_id: "29962"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,10 +164,17 @@ people:
       role: "director (staging)"
       name: "Chester Erskin"
       person_id: "17538"
+    - department: "direction"
+      role: "Staging"
+      name: "Chester Erskin"
+      person_id: "17538"
   producers:
     - role: "producer"
       name: "Inc. Charles Frohman"
       person_id: "16315"
+    - role: "Producer"
+      name: "Charles Frohman, Inc."
+      person_id: "pbp-charlesfrohmaninc"
   crew: []
   orchestra: []
   replacements: []
@@ -190,7 +211,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,12 +240,13 @@ sources:
 | --- | --- |
 | Opened | 1930-10-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-10-25 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -248,15 +269,21 @@ No pre-Broadway engagement recorded.
 | Madge Meredith | Viola Frayne |
 | Martha Edwards | Philippa Bevans |
 | Patricia Hammond | Ellen E Lowe |
+| Patricia Hammond | Ellen Lowe |
 | Sarah | Alice Belmore Cliffe |
 | The Commandant | Eda Heinemann |
 | Tony Farraday | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Tony Farraday | G. P. Huntley, Jr. |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -266,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Chester Erskin |
 | director (staging) | Chester Erskin |
 
 ## Design
@@ -276,6 +304,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Frohman, Inc. |
 | producer | Inc. Charles Frohman |
 
 ## Stage Crew
@@ -290,6 +319,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Helen Zenna Smith |
+| Writer | Kenyon Nicholson |
 | playwright | Kenyon Nicholson |
 
 ## Box Office
@@ -310,7 +341,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

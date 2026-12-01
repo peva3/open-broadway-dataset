@@ -177,6 +177,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ovid Carter"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drop Dead"
+      performer: "Drop Dead"
+      person_id: "pbp-dropdead"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,12 +199,27 @@ people:
       role: "director"
       name: "John Cromwell"
       person_id: "57187"
+    - department: "direction"
+      role: "Director"
+      name: "John Cromwell"
+      person_id: "57187"
     - department: "design"
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - role: "Producer"
       name: "Jack Kirkland"
       person_id: "50385"
   crew: []
@@ -258,6 +287,7 @@ sources:
 | --- | --- |
 | Opened | 1943-02-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-02-27 |
 | Performances | 20 |
 | Intermissions | 0 |
@@ -277,6 +307,7 @@ No pre-Broadway engagement recorded.
 | Brother Walt Littlejohn | A Winfield Hoeny |
 | Danny Hatfield | Arthur Franz |
 | Drop Dead | "i" Drop Dead |
+| Drop Dead | Drop Dead |
 | Ellen Hatfield | Mary Lou Taylor |
 | Fane | Michael Road |
 | Larkin | Robert W Albury |
@@ -287,6 +318,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Meade | Vera Allen |
 | Mrs. Sylvaine | Agnes Scott Yost |
 | Nic | Biddy Fleet |
+| Ovid Carter | Philip Bourneuf |
 | Ovid Carter | Philip Bourneuf |
 | Pic | Elmer Snowden |
 | Porter | Robert Crawley |
@@ -301,6 +333,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -309,18 +345,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Cromwell |
 | director | John Cromwell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Scenic Design | Lucinda Ballard |
 | costume designer | Lucinda Ballard |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Kirkland |
 | producer | Jack Kirkland |
 
 ## Stage Crew
@@ -335,6 +375,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Patricia Coleman |
 | playwright | Patricia Coleman |
 
 ## Box Office

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-03-20"
   opening: "1992-04-08"
   closing: "1993-05-02"
 counts:
@@ -93,7 +93,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Weyman Thompson"
+      person_id: "109780"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Eat Moe; Four-Eyed Moe; Nomax"
+      performer: "Phillip Gilmore"
+      person_id: "89911"
+      covers: null
+      start: null
+      end: null
+    - character: "Four-Eyed Moe; Little Moe; No Moe"
+      performer: "Billy Porter"
+      person_id: "11600"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Moe; Eat Moe"
+      performer: "Michael Leon Wooley"
+      person_id: "79315"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -109,6 +134,34 @@ people:
       role: "orchestrator"
       name: "Neil McArthur"
       person_id: "84145"
+    - department: "music"
+      role: "Musical Director"
+      name: "Reginald Royal"
+      person_id: "92060"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Gordon Twist"
+      person_id: "pbp-gordontwist"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Neil McArthur"
+      person_id: "84145"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Chapman Roberts"
+      person_id: "15817"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Chapman Roberts"
+      person_id: "15817"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Reginald Royal"
+      person_id: "92060"
     - department: "direction"
       role: "director/choreographer"
       name: "Charles Augins"
@@ -121,6 +174,26 @@ people:
       role: "associate director"
       name: "Richard Jay Alexander"
       person_id: "92855"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Augins"
+      person_id: "15914"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Charles Augins"
+      person_id: "15914"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Richard Jay Alexander"
+      person_id: "92855"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "David Cameron"
+      person_id: "21596"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Linda Haberman"
+      person_id: "67755"
     - department: "design"
       role: "lighting designer"
       name: "Andrew Bridge"
@@ -153,6 +226,42 @@ people:
       role: "associate lighting designer"
       name: "Vivian Leone"
       person_id: "108173"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tim Goodchild"
+      person_id: "104946"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Howard"
+      person_id: "85099"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Andrew Bridge"
+      person_id: "4655"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Sound Design"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Marie Renee Foucher"
+      person_id: "73672"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -160,6 +269,15 @@ people:
     - role: "producer"
       name: "Cameron Mackintosh"
       person_id: "14047"
+    - role: "Executive Producer"
+      name: "Richard Jay Alexander"
+      person_id: "92855"
+    - role: "Producer"
+      name: "Cameron Mackintosh"
+      person_id: "14047"
+    - role: "Original Producer"
+      name: "The Theatre Royal, Stratford East"
+      person_id: "pbp-thetheatreroyalstratfordeast"
   crew:
     - role: "production stage manager"
       name: "Gwendolyn M Gilliam"
@@ -167,6 +285,27 @@ people:
     - role: "stage manager"
       name: "Roumel Reaux"
       person_id: "96435"
+    - role: "Technical Production Manager"
+      name: "Jake Bell"
+      person_id: "51083"
+    - role: "Technical Production Manager"
+      name: "John H. Paull, III"
+      person_id: "pbp-johnhpaulliii"
+    - role: "Production Stage Manager"
+      name: "Marybeth Abel"
+      person_id: "76381"
+    - role: "Stage Manager"
+      name: "Gwendolyn M Gilliam"
+      person_id: "42443"
+    - role: "Stage Manager"
+      name: "Roumel Reaux"
+      person_id: "96435"
+    - role: "Production Stage Manager"
+      name: "Gwendolyn M Gilliam"
+      person_id: "42443"
+    - role: "Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
   orchestra:
     - instrument: "drums"
       performer: "Brian Kirk"
@@ -192,7 +331,39 @@ people:
       performer: "Reginald Royal"
       person_id: "92060"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Reginald Royal"
+      person_id: "92060"
+      chair: null
+    - instrument: "Bass"
+      performer: "Luico Hopper"
+      person_id: "70104"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brian Kirk"
+      person_id: "12890"
+      chair: null
+    - instrument: "Saxophone & Clarinet"
+      performer: "Mark Gross"
+      person_id: "74642"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Gregory Charles Royal"
+      person_id: "41953"
+      chair: null
+    - instrument: "Trumpet & Flugal Horn"
+      performer: "Reggie Pittman"
+      person_id: "91973"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "David Andrew White"
+      person_id: "pbp-davidandrewwhite"
+      character: "Big Moe; Eat Moe; No Moe"
+    - role: "Replacement Performer"
+      name: "Jeffrey Polk"
+      person_id: "pbp-jeffreypolk"
+      character: "Big Moe; Little Moe; No Moe"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1992-03-22"
@@ -446,11 +617,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -487,7 +656,8 @@ Five Guys Named Moe is a musical with a book by Clarke Peters and lyrics and mus
 | Field | Value |
 | --- | --- |
 | Opened | 1992-04-08 |
-| Previewed from | — |
+| Previewed from | 1992-03-20 |
+| Previews | unknown |
 | Closed | 1993-05-02 |
 | Performances | 445 |
 | Intermissions | 1 |
@@ -512,17 +682,34 @@ No pre-Broadway engagement recorded.
 | Little Moe | Glenn Turner |
 | No Moe | Kevin Ramsey |
 | Nomax | Jerry Dixon |
+| Unnamed role | Weyman Thompson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Big Moe; Eat Moe | Michael Leon Wooley | Understudy/Swing |
+| Eat Moe; Four-Eyed Moe; Nomax | Phillip Gilmore | Understudy/Swing |
+| Four-Eyed Moe; Little Moe; No Moe | Billy Porter | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Big Moe; Eat Moe; No Moe | David Andrew White | Replacement Performer |
+| Big Moe; Little Moe; No Moe | Jeffrey Polk | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Gordon Twist, Joseph Joubert |
+| Music Orchestrator | Neil McArthur |
+| Musical Director | Reginald Royal |
+| Musical Supervisor | Chapman Roberts, Reginald Royal |
+| Vocal Arrangements | Chapman Roberts |
 | assistant musical director | Joseph Joubert |
 | lyricist | Larry Wynn |
 | orchestrator | Neil McArthur |
@@ -531,6 +718,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Linda Haberman |
+| Associate Choreographer | David Cameron |
+| Associate Director | Richard Jay Alexander |
+| Choreographer | Charles Augins |
+| Director | Charles Augins |
 | associate choreographer | David Cameron |
 | associate director | Richard Jay Alexander |
 | director/choreographer | Charles Augins |
@@ -539,6 +731,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Richard Schurkamp |
+| Associate Lighting Design | Vivien Leone |
+| Associate Scenic Design | Paul Weimer |
+| Associate Sound Design | Marie Renee Foucher |
+| Costume Design | Noel Howard |
+| Lighting Design | Andrew Bridge |
+| Scenic Design | Tim Goodchild |
+| Sound Design | Autograph, Tony Meola |
 | associate costume designer | Richard Schurkamp |
 | associate lighting designer | Vivian Leone |
 | associate scenic designer | Paul Weimer |
@@ -552,6 +752,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Allan Williams |
+| Casting | Johnson Liff Associates |
+| Company Manager | Michael Sanfilippo |
+| Executive Producer | Richard Jay Alexander |
+| General Manager | Alan Wasser |
+| General Press Representative | The Publicity Office |
+| Original Producer | The Theatre Royal, Stratford East |
+| Producer | Cameron Mackintosh |
 | advertising | Inc. Serino Coyne |
 | associate general manager | Allan Williams |
 | casting | Johnson Liff  Zerman |
@@ -565,6 +774,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gwendolyn M Gilliam, Marybeth Abel |
+| Stage Manager | Beverly Jenkins, Gwendolyn M Gilliam, Roumel Reaux |
+| Technical Production Manager | Jake Bell, John H. Paull, III |
 | production stage manager | Gwendolyn M Gilliam |
 | stage manager | Roumel Reaux |
 
@@ -572,6 +784,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Luico Hopper |
+| Drums | Brian Kirk |
+| Piano | Reginald Royal |
+| Saxophone & Clarinet | Mark Gross |
+| Trombone | Gregory Charles Royal |
+| Trumpet & Flugal Horn | Reggie Pittman |
 | bass | Luico Hopper |
 | drums | Brian Kirk |
 | piano | Reginald Royal |
@@ -583,6 +801,56 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs ("Ain't Nobody Here but Us Chickens") | Joan Whitney |
+| Featured Songs ("Azure Te") | Bill Davis, Don Wolf |
+| Featured Songs ("Beware, Brother, Beware") | Dick Adams, Morry Lasco |
+| Featured Songs ("Choo, Choo, Ch'Boogie") | Denver Darling, Milton Gabler, Vaughn Horton |
+| Featured Songs ("Dad Gum Your Hide Boy") | Browley Bri |
+| Featured Songs ("Don't Let the Sun Catch You Crying") | Jo Greene |
+| Featured Songs ("Early in the Morning") | Dallas Bartley, Leo Hickman |
+| Featured Songs ("Five Guys Named Moe") | Jerry Breslen |
+| Featured Songs ("Hurry Home") | Buddy Bernier, Joseph Meyer, Robert D. Emmerich |
+| Featured Songs ("I Like 'Em Fat Like That" (w/Louis Jordan)) | Claude Demetrius |
+| Featured Songs ("If I Had Any Sense") | C. Singleton, R. McCoy |
+| Featured Songs ("Is You Is or Is You Ain't My Baby?" (w/Louis Jordan)) | Billy Austin |
+| Featured Songs ("Let the Good Times Roll") | Sam Theard |
+| Featured Songs ("Let the Good Times Roll", "Caldonia", "Beware, Brother, Beware") | Fleecie Moore |
+| Featured Songs ("Life Is So Peculiar") | James Van+Heusen |
+| Featured Songs ("Look Out, Sister", "I Know What I've Got" (w/Louis Jordan)) | Sid Robin |
+| Featured Songs ("Messy Bessy") | Jon Hendricks |
+| Featured Songs ("Pettin' and Pokin'") | Lora Lee |
+| Featured Songs ("Push Ka Pi Shi Pie" (w/Louis Jordan)) | Dr. Walt Merrick, Joe Willoughby |
+| Featured Songs ("Reet, Petite and Gone" (w/Louis Jordan)) | Spencer Lee |
+| Featured Songs ("Safe, Sane and Single" (w/Louis Jordan)) | Hy Heath, Johnny Lange |
+| Featured Songs ("Saturday Night Fish Fry" (w/Louis Jordan)) | Ellis Walsh |
+| Featured Songs ("What's the Use of Getting Sober") | Busby Meyers |
+| Featured Songs with Lyrics ("Ain't Nobody Here but Us Chickens") | Alex J. Kramer |
+| Featured Songs with Lyrics ("Azure Te") | Bill Davis, Don Wolf |
+| Featured Songs with Lyrics ("Beware, Brother, Beware") | Dick Adams, Morry Lasco |
+| Featured Songs with Lyrics ("Choo, Choo, Ch'Boogie") | Denver Darling, Milton Gabler, Vaughn Horton |
+| Featured Songs with Lyrics ("Dad Gum Your Hide Boy") | Browley Bri |
+| Featured Songs with Lyrics ("Don't Let the Sun Catch You Crying") | Jo Greene |
+| Featured Songs with Lyrics ("Early in the Morning") | Dallas Bartley, Leo Hickman |
+| Featured Songs with Lyrics ("Five Guys Named Moe") | Larry Wynn |
+| Featured Songs with Lyrics ("Hurry Home") | Buddy Bernier, Joseph Meyer, Robert D. Emmerich |
+| Featured Songs with Lyrics ("I Like 'Em Fat Like That" (w/Louis Jordan)) | Claude Demetrius |
+| Featured Songs with Lyrics ("If I Had Any Sense") | C. Singleton, R. McCoy |
+| Featured Songs with Lyrics ("Is You Is or Is You Ain't My Baby?" (w/Louis Jordan)) | Billy Austin |
+| Featured Songs with Lyrics ("Let the Good Times Roll") | Sam Theard |
+| Featured Songs with Lyrics ("Let the Good Times Roll", "Caldonia", "Beware, Brother, Beware") | Fleecie Moore |
+| Featured Songs with Lyrics ("Life Is So Peculiar") | Johnny Burke |
+| Featured Songs with Lyrics ("Look Out, Sister", "I Know What I've Got" (w/Louis Jordan)) | Sid Robin |
+| Featured Songs with Lyrics ("Messy Bessy") | Jon Hendricks |
+| Featured Songs with Lyrics ("Pettin' and Pokin'") | Lora Lee |
+| Featured Songs with Lyrics ("Push Ka Pi Shi Pie" (w/Louis Jordan)) | Dr. Walt Merrick, Joe Willoughby |
+| Featured Songs with Lyrics ("Reet, Petite and Gone" (w/Louis Jordan)) | Spencer Lee |
+| Featured Songs with Lyrics ("Safe, Sane and Single" (w/Louis Jordan)) | Hy Heath, Johnny Lange |
+| Featured Songs with Lyrics ("Saturday Night Fish Fry" (w/Louis Jordan)) | Ellis Walsh |
+| Featured Songs with Lyrics ("What's the Use of Getting Sober") | Busby Meyers |
+| Lyrics | Louis Jordan |
+| Music | Louis Jordan |
+| Production Assistant | Beverly Jenkins |
+| Writer | Clarke Peters |
 | playwright | Clarke Peters |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -624,12 +892,9 @@ Nomax, whose girlfriend has left him and who is without money, finds Big Moe, Fo
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

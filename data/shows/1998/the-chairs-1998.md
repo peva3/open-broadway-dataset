@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-03-24"
   opening: "1998-04-01"
   closing: "1998-06-13"
 counts:
-  previews: null
+  previews: 10
   performances: 74
   intermissions: 0
 runtime_minutes: null
@@ -58,12 +58,22 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Old Woman"
+      performer: "Sarah Baxter"
+      person_id: "98685"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Simon McBurney"
+      person_id: "100290"
+    - department: "direction"
+      role: "Director"
       name: "Simon McBurney"
       person_id: "100290"
     - department: "design"
@@ -78,6 +88,18 @@ people:
       role: "costume designer"
       name: "Quay Brothers"
       person_id: "90563"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Anderson"
+      person_id: "87424"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Tom Lishman"
+      person_id: "pbp-tomlishman"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -85,10 +107,43 @@ people:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
+    - role: "Co-Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Co-Producer"
+      name: "Bill Kenwright"
+      person_id: "11177"
+    - role: "Co-Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Co-Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Original Producer"
+      name: "Complicite"
+      person_id: "pbp-complicite"
+    - role: "Producer for Theatre de Complicite"
+      name: "Judith Dimant"
+      person_id: "60682"
+    - role: "Original Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
   crew:
     - role: "production stage manager"
       name: "Cath Binks"
       person_id: "15298"
+    - role: "Production Manager, Royal Court Theatre"
+      name: "Ed Wilson"
+      person_id: "26646"
+    - role: "Production Manager, Royal Court Theatre"
+      name: "Front Row Productions"
+      person_id: "pbp-frontrowproductions"
+    - role: "Production Stage Manager"
+      name: "Cath Binks"
+      person_id: "15298"
+    - role: "Production Stage Manager"
+      name: "Patrick Ballard"
+      person_id: "pbp-patrickballard"
   orchestra: []
   replacements: []
 box_office:
@@ -269,11 +324,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -311,7 +363,8 @@ The Chairs (French: Les Chaises) is a one-act play by Eugène Ionesco, described
 | Field | Value |
 | --- | --- |
 | Opened | 1998-04-01 |
-| Previewed from | — |
+| Previewed from | 1998-03-24 |
+| Previews | 10 |
 | Closed | 1998-06-13 |
 | Performances | 74 |
 | Intermissions | 0 |
@@ -336,7 +389,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Old Woman | Sarah Baxter | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -346,12 +405,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Simon McBurney |
 | director | Simon McBurney |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Tom Lishman |
+| Lighting Design | Paul Anderson |
+| Sound Design | Paul Arditti |
 | costume designer | Quay Brothers |
 | lighting designer | Paul Anderson |
 | sound designer | Paul Arditti |
@@ -360,6 +423,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Co-Producer | Bill Kenwright, Carole Shorenstein Hays, Scott Rudin, Stuart Thompson |
+| Company Manager | Edward J Nelson |
+| General Manager | Stuart Thompson |
+| General Press Representative | Philip Rinaldi |
+| Original Producer | Complicite, The Royal Court Theatre |
+| Producer for Theatre de Complicite | Judith Dimant |
 | advertising | Grey Entertainment & Media |
 | company manager | Edward J Nelson |
 | general manager | Stuart Thompson Productions |
@@ -371,6 +441,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager, Royal Court Theatre | Ed Wilson, Front Row Productions |
+| Production Stage Manager | Cath Binks, Patrick Ballard |
 | production stage manager | Cath Binks |
 
 ## Orchestra
@@ -381,6 +453,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Heather MacCrimmon |
+| Design | Quay Brothers |
+| Photographer | Joan Marcus |
+| Playwright | Eugene Ionesco |
+| Production Supervisor | Gene O'Donovan |
+| Technical Supervisor | Aurora Productions |
+| Translator | Martin Crimp |
 | playwright | Eugene Ionesco |
 | production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -427,13 +506,9 @@ An old married couple are alone waiting for guests to arrive. The Old Man tells 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

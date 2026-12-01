@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-08-20"
-  closing: null
+  closing: "1928-10-27"
 counts:
   previews: null
   performances: 80
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1928-08-20"
-      end: null
+      end: "1928-10-27"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Gilmour"
+      performer: "Max Von Mitzel"
+      person_id: "77427"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,7 +213,14 @@ people:
       role: "director (staging)"
       name: "Willard Mack"
       person_id: "110109"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Willard Mack"
+      person_id: "110109"
+  producers:
+    - role: "Producer"
+      name: "Willard Mack"
+      person_id: "110109"
   crew: []
   orchestra: []
   replacements: []
@@ -243,7 +257,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -273,12 +286,13 @@ sources:
 | --- | --- |
 | Opened | 1928-08-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-10-27 |
 | Performances | 80 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -304,6 +318,7 @@ No pre-Broadway engagement recorded.
 | McGee | John Horan |
 | Mike Capistero | Clyde Veaux |
 | Mr. Gilmour | Max Mitzel |
+| Mr. Gilmour | Max Von Mitzel |
 | Officer Crowley | Reginald Holden |
 | Officer Mullen | Earl Redding |
 | Olive Gilmour | Wilma Lanyon |
@@ -319,6 +334,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -327,6 +346,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Willard Mack |
 | director (staging) | Willard Mack |
 
 ## Design
@@ -335,7 +355,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Willard Mack |
 
 ## Stage Crew
 
@@ -349,6 +371,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Willard Mack |
 | playwright | Willard Mack |
 
 ## Box Office
@@ -369,7 +392,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

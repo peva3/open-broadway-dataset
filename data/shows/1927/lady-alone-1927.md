@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-20"
-  closing: null
+  closing: "1927-02-01"
 counts:
   previews: null
   performances: 44
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1927-01-20"
-      end: null
+      end: "1927-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -107,10 +107,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nina Hopkins"
+      performer: "Alice Brady"
+      person_id: "3166"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Staging"
+      name: "David Wallace"
+      person_id: "22396"
   producers:
     - role: "producer (in association with)"
       name: "David Wallace"
@@ -118,8 +129,17 @@ people:
     - role: "producer"
       name: "L Lawrence Weber"
       person_id: "64357"
+    - role: "Associated Producer"
+      name: "David Wallace"
+      person_id: "22396"
+    - role: "Producer"
+      name: "L Lawrence Weber"
+      person_id: "64357"
   crew:
     - role: "stage manager"
+      name: "William Leith"
+      person_id: "111060"
+    - role: "Stage Manager"
       name: "William Leith"
       person_id: "111060"
   orchestra: []
@@ -157,7 +177,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -186,12 +205,13 @@ sources:
 | --- | --- |
 | Opened | 1927-01-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-02-01 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -208,6 +228,7 @@ No pre-Broadway engagement recorded.
 | Messenger | Spencer Bentley |
 | Mrs. Virginia Lane | Louise Galloway |
 | Nina Hopkins | Alice Brady |
+| Nina Hopkins | Alice Brady |
 | Paul Forsythe | Edward H Wever |
 | Regan | William Leith |
 | Rev. Dr. Boomer | Kirk Brown Jr. |
@@ -219,13 +240,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | David Wallace |
 
 ## Design
 
@@ -235,6 +262,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | David Wallace |
+| Producer | L Lawrence Weber |
 | producer | L Lawrence Weber |
 | producer (in association with) | David Wallace |
 
@@ -242,6 +271,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | William Leith |
 | stage manager | William Leith |
 
 ## Orchestra
@@ -252,6 +282,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Laetitia McDonald |
 | playwright | Laetitia McDonald |
 
 ## Box Office
@@ -272,7 +303,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

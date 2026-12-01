@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-02-29"
   opening: "1980-03-19"
   closing: "1980-03-23"
 counts:
-  previews: null
+  previews: 18
   performances: 5
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1980-03-19"
       end: "1980-03-23"
@@ -114,6 +114,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cactus; Lulu; Pussycat"
+      performer: "Amélie Berg"
+      person_id: "4461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brisquet; Miss Abigail; Puss-in-Boots"
+      performer: "Facundo Bo"
+      person_id: "33359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar; Minister; Tomcat"
+      performer: "Larry Hager"
+      person_id: "64712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother of Beauty; Rhoda; Rose"
+      performer: "Raquel Iruzubieta"
+      person_id: "91425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Peacock; Thistle"
+      performer: "Zobeïda Jaua"
+      person_id: "112610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Altolaguirre; Christy; Doctor; Tomcat"
+      performer: "Jacques Jolivet"
+      person_id: "51024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arabella; Butterfly"
+      performer: "Jérôme Nicolin"
+      person_id: "61636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother of Lulu; Sir Midas Asset"
+      performer: "Horacio Pedrazzini"
+      person_id: "47312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Horatio; Tomcat"
+      performer: "Alain Salomon"
+      person_id: "1733"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,12 +185,24 @@ people:
       role: "musical director"
       name: "Michel Sanvoisin"
       person_id: "79364"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michel Sanvoisin"
+      person_id: "79364"
     - department: "direction"
       role: "director"
       name: "Alfredo Rodriguez Arias"
       person_id: "3096"
     - department: "direction"
       role: "choreographer"
+      name: "Marilù Marini"
+      person_id: "73894"
+    - department: "direction"
+      role: "Director"
+      name: "Alfredo Rodriguez Arias"
+      person_id: "3096"
+    - department: "direction"
+      role: "Choreographer"
       name: "Marilù Marini"
       person_id: "73894"
     - department: "design"
@@ -146,6 +221,18 @@ people:
       role: "mask designer"
       name: "Rostislav Doboujinsky"
       person_id: "96428"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Emilio Carcano"
+      person_id: "30654"
+    - department: "design"
+      role: "Costume Design"
+      name: "Claudie Gastine"
+      person_id: "18869"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
   producers:
     - role: "producer"
       name: "Kim D'Estainville"
@@ -153,6 +240,15 @@ people:
     - role: "producer (original producer)"
       name: "Tse"
       person_id: "103785"
+    - role: "Associate Producer"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Producer"
+      name: "Kim D'Estainville"
+      person_id: "63788"
+    - role: "Original Producer"
+      name: "Group TSE"
+      person_id: "pbp-grouptse"
   crew:
     - role: "assistant stage manager"
       name: "Jane E Neufeld"
@@ -160,6 +256,12 @@ people:
     - role: "production stage manager"
       name: "Robert LoBianco"
       person_id: "94434"
+    - role: "Production Stage Manager"
+      name: "Robert LoBianco"
+      person_id: "94434"
+    - role: "Assistant Stage Manager"
+      name: "Jane E Neufeld"
+      person_id: "52548"
   orchestra: []
   replacements: []
 box_office:
@@ -195,7 +297,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -215,19 +316,20 @@ sources:
 
 # Heartaches of a Pussycat
 
-*Original play · opened 19 March 1980 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 19 March 1980 at the ANTA Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1980-03-19 |
-| Previewed from | — |
+| Previewed from | 1980-02-29 |
+| Previews | 18 |
 | Closed | 1980-03-23 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -239,13 +341,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Altolaguirre | Jacques Jolivet |
+| Altolaguirre; Christy; Doctor; Tomcat | Jacques Jolivet |
+| Arabella; Butterfly | Jérôme Nicolin |
 | Beauty | Marilù Marini |
+| Beggar; Minister; Tomcat | Larry Hager |
+| Brisquet; Miss Abigail; Puss-in-Boots | Facundo Bo |
 | Butterfly | Jérôme Nicolin |
+| Cactus; Lulu; Pussycat | Amélie Berg |
 | Captain Horatio | Alain Salomon |
+| Captain Horatio; Tomcat | Alain Salomon |
 | Dog | Jean Jacques Guéroult |
+| Lord Peacock; Thistle | Zobeïda Jaua |
 | Minister | Larry Hager |
 | Mother of Beauty | Raquel Iruzubieta |
+| Mother of Beauty; Rhoda; Rose | Raquel Iruzubieta |
 | Mother of Lulu | Horacio Pedrazzini |
+| Mother of Lulu; Sir Midas Asset | Horacio Pedrazzini |
 | Puss-in-Boots | Facundo Bo |
 | Pussycat | Amélie Berg |
 | Rabbit | Joachin Riano |
@@ -257,16 +368,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Michel Sanvoisin |
 | musical director | Michel Sanvoisin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Marilù Marini |
+| Director | Alfredo Rodriguez Arias |
 | choreographer | Marilù Marini |
 | director | Alfredo Rodriguez Arias |
 
@@ -274,6 +392,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Claudie Gastine |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | Emilio Carcano |
 | costume designer | Claudie Gastine |
 | lighting designer | Beverly Emmons |
 | mask designer | Rostislav Doboujinsky |
@@ -283,6 +404,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Jack Schlissel |
+| Company Manager | Larry Goossen |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Jeffrey Richards Associates |
+| Original Producer | Group TSE |
+| Press Representative | Ben Morse, Bill Miller, Helen Stern, Robert Ganshaw |
+| Producer | Kim D'Estainville |
 | advertising | Ash  LeDonne |
 | company manager | Larry Goossen |
 | general manager | Jack Schlissel |
@@ -294,6 +423,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jane E Neufeld |
+| Production Stage Manager | Robert LoBianco |
 | assistant stage manager | Jane E Neufeld |
 | production stage manager | Robert LoBianco |
 
@@ -305,6 +436,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Spectacle Inspired by the Drawings of French Illustrator | J. J. Grandville |
+| Based On A Story By | Honoré de Balzac |
+| Dramatized | Geneviève Serreau, James Lord |
+| Mask Design | Rostislav Doboujinsky |
+| Original Lighting | André Diot |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -325,7 +461,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

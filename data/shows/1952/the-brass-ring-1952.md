@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1952-04-10"
       end: "1952-04-12"
@@ -114,7 +114,27 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Herbert Westman"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Potter"
+      performer: "Helen Dumas"
+      person_id: "45149"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Charlie Butler; Herbert Westman"
+      performer: "Geoffrey Barr"
+      person_id: "38179"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,12 +142,32 @@ people:
       role: "composer (incidental music)"
       name: "John Barrows"
       person_id: "56852"
+    - department: "music"
+      role: "Incidental Music"
+      name: "John Barrows"
+      person_id: "56852"
     - department: "direction"
       role: "director"
       name: "Stanley Gould"
       person_id: "100878"
+    - department: "direction"
+      role: "Director"
+      name: "Stanley Gould"
+      person_id: "100878"
     - department: "design"
       role: "scenic designer"
+      name: "Elfi Von Kantzow"
+      person_id: "29283"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Elfi Von Kantzow"
+      person_id: "29283"
+    - department: "design"
+      role: "Costume Design"
+      name: "Elfi Von Kantzow"
+      person_id: "29283"
+    - department: "design"
+      role: "Lighting Design"
       name: "Elfi Von Kantzow"
       person_id: "29283"
   producers:
@@ -137,6 +177,9 @@ people:
     - role: "producer"
       name: "Donald Wolin"
       person_id: "24409"
+    - role: "Producer"
+      name: "Donald Wolin"
+      person_id: "24409"
   crew:
     - role: "assistant stage manager"
       name: "Geoffrey Barr"
@@ -144,6 +187,12 @@ people:
     - role: "stage manager"
       name: "Philippa Hastings"
       person_id: "89883"
+    - role: "Stage Manager"
+      name: "Philippa Hastings"
+      person_id: "89883"
+    - role: "Assistant Stage Manager"
+      name: "Geoffrey Barr"
+      person_id: "38179"
   orchestra: []
   replacements: []
 box_office:
@@ -175,12 +224,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -199,7 +246,7 @@ sources:
 
 # The Brass Ring
 
-*Original play · opened 10 April 1952 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 10 April 1952 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -207,11 +254,12 @@ sources:
 | --- | --- |
 | Opened | 1952-04-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-04-12 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -225,11 +273,13 @@ No pre-Broadway engagement recorded.
 | Charlie Butler | Conrad Janis |
 | Charlie Butler | Geoffrey Barr |
 | Conductor | Joseph Leberman |
+| Cora Potter | Helen Dumas |
 | Cora Potter | Helene Dumas |
 | George Westman | Sidney Blackmer |
 | George's Father | Paul Ford |
 | George's Mother | Margaretta Warwick |
 | Herbert Westman | Douglas Watson |
+| Herbert Westman | Douglass Watson |
 | Joan Westman | Bethel Leslie |
 | Margaret Westman | Carol Goodner |
 | Rosemary Adams | Patricia Benoit |
@@ -239,30 +289,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie Butler; Herbert Westman | Geoffrey Barr | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | John Barrows |
 | composer (incidental music) | John Barrows |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Stanley Gould |
 | director | Stanley Gould |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Elfi Von Kantzow |
+| Lighting Design | Elfi Von Kantzow |
+| Scenic Design | Elfi Von Kantzow |
 | scenic designer | Elfi Von Kantzow |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Johanna Grant |
+| General Manager | Forrest C Haring |
+| Press Representative | James D Proctor, Lewis Harmon |
+| Producer | Donald Wolin |
 | assistant press representative | Johanna Grant |
 | general manager | Forrest Haring |
 | press representative | James D Proctor |
@@ -273,6 +338,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Geoffrey Barr |
+| Stage Manager | Philippa Hastings |
 | assistant stage manager | Geoffrey Barr |
 | stage manager | Philippa Hastings |
 
@@ -284,6 +351,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music | John Barrows |
+| Legal Representation | Harold L. Schiff |
+| Produced in Association with | Donald Flamm |
+| Writer | Irving Elman |
 | playwright | Irving Elman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -306,7 +377,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -314,7 +384,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

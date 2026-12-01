@@ -13,13 +13,13 @@ dates:
   opening: "2018-11-04"
   closing: "2019-01-27"
 counts:
-  previews: null
-  performances: 0
+  previews: 33
+  performances: 97
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2018-11-04"
       end: "2019-01-27"
@@ -79,7 +79,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Scott; Officer Paul Larkin"
+      performer: "Brian Avers"
+      person_id: "12797"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant John Stokes"
+      performer: "Jerome Preston Bates"
+      person_id: "54833"
+      covers: null
+      start: null
+      end: null
+    - character: "Kendra"
+      performer: "Amelia Workman"
+      person_id: "4279"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,6 +105,18 @@ people:
       role: "director"
       name: "Kenny Leon"
       person_id: "63500"
+    - department: "direction"
+      role: "Director"
+      name: "Kenny Leon"
+      person_id: "63500"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Ioana Alfonso"
+      person_id: "48317"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "costume designer"
       name: "Dede Ayite"
@@ -103,6 +133,46 @@ people:
       role: "lighting designer"
       name: "Peter Kaczorowski"
       person_id: "89260"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dede Ayite"
+      person_id: "22756"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Brandon McNeel"
+      person_id: "pbp-brandonmcneel"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Abby J. Smith"
+      person_id: "pbp-abbyjsmith"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Christina Cocchiara"
+      person_id: "pbp-christinacocchiara"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Daniel Baker"
+      person_id: "pbp-danielbaker"
   producers:
     - role: "associate producer"
       name: "Jacob Soroken Porter"
@@ -110,7 +180,106 @@ people:
     - role: "producer"
       name: "Robin Washington"
       person_id: "95190"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Simpson Street"
+      person_id: "pbp-simpsonstreet"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Producer"
+      name: "Stephen C. Byrd"
+      person_id: "pbp-stephencbyrd"
+    - role: "Producer"
+      name: "Alia Jones-Harvey"
+      person_id: "pbp-aliajonesharvey"
+    - role: "Producer"
+      name: "Nnamdi Asomugha"
+      person_id: "85049"
+    - role: "Producer"
+      name: "Dominick LaRuffa, Jr. &amp; Co."
+      person_id: "pbp-dominicklaruffajrampco"
+    - role: "Producer"
+      name: "Greenleaf Productions"
+      person_id: "pbp-greenleafproductions"
+    - role: "Producer"
+      name: "Van Kaplan"
+      person_id: "pbp-vankaplan"
+    - role: "Producer"
+      name: "Willette &amp; Manny Klausner"
+      person_id: "pbp-willetteampmannyklausner"
+    - role: "Producer"
+      name: "Jada Pinkett Smith"
+      person_id: "pbp-jadapinkettsmith"
+    - role: "Producer"
+      name: "The Miami Group"
+      person_id: "pbp-themiamigroup"
+    - role: "Producer"
+      name: "Lu-Shawn Thompson"
+      person_id: "pbp-lushawnthompson"
+    - role: "Producer"
+      name: "Act 4 Entertainment"
+      person_id: "pbp-act4entertainment"
+    - role: "Producer"
+      name: "Gabrielle Palitz"
+      person_id: "pbp-gabriellepalitz"
+    - role: "Producer"
+      name: "Carl &amp; Robin Washington"
+      person_id: "pbp-carlamprobinwashington"
+    - role: "Producer"
+      name: "Bruce Robert Harris and Jack W. Batman"
+      person_id: "pbp-brucerobertharrisandjackwbatman"
+    - role: "Producer"
+      name: "Shonda Rhimes"
+      person_id: "pbp-shondarhimes"
+    - role: "Producer"
+      name: "Bellanca Smigel Rutter"
+      person_id: "pbp-bellancasmigelrutter"
+    - role: "Producer"
+      name: "Salmira &amp; Son"
+      person_id: "pbp-salmiraampson"
+    - role: "Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Producer"
+      name: "UnitedMasters"
+      person_id: "pbp-unitedmasters"
+    - role: "Producer"
+      name: "Steven Toll"
+      person_id: "pbp-steventoll"
+    - role: "Producer"
+      name: "Dwyane Wade"
+      person_id: "pbp-dwyanewade"
+    - role: "Producer"
+      name: "Gabrielle Union-Wade"
+      person_id: "pbp-gabrielleunionwade"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Jacob Soroken Porter"
+      person_id: "50904"
+    - role: "Originating Producer"
+      name: "Barrington Stage Company"
+      person_id: "pbp-barringtonstagecompany"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
+      name: "Kamra A. Jacobs"
+      person_id: "pbp-kamraajacobs"
+    - role: "Props Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
+    - role: "Associate Props Supervisor"
+      name: "John Estep"
+      person_id: "pbp-johnestep"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -120,7 +289,11 @@ people:
       performer: "Robert E Wankel"
       person_id: "94036"
       chair: null
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Luke Smith"
+      person_id: "70172"
+      character: "Officer Paul Larkin; Scott"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-10-07"
@@ -235,11 +408,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -259,7 +429,7 @@ sources:
 
 # American Son
 
-*Original production · opened 04 November 2018 at the Booth Theatre (Broadway), New York*
+*Original production · opened 04 November 2018 at the Booth Theatre, New York*
 
 ## Run
 
@@ -267,11 +437,12 @@ sources:
 | --- | --- |
 | Opened | 2018-11-04 |
 | Previewed from | 2018-10-06 |
+| Previews | 33 |
 | Closed | 2019-01-27 |
-| Performances | unknown |
+| Performances | 97 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -294,7 +465,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Kendra | Amelia Workman | Understudy/Swing |
+| Lieutenant John Stokes | Jerome Preston Bates | Understudy/Swing |
+| Scott; Officer Paul Larkin | Brian Avers | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Officer Paul Larkin; Scott | Luke Smith | Replacement Performer |
 
 ## Music
 
@@ -304,12 +485,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Ioana Alfonso |
+| Director | Kenny Leon |
+| Fight Director | Thomas Schall |
 | director | Kenny Leon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Christina Cocchiara |
+| Assistant Scenic Designer | Abby J. Smith, Brandon McNeel |
+| Assistant Sound Designer | Daniel Baker |
+| Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Designer | Erica Hemminger |
+| Costume Design | Dede Ayite |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | Derek McLane |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Dede Ayite |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | Derek McLane |
@@ -319,13 +512,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Kimberly Jack |
+| Associate Producer | Jacob Soroken Porter |
+| Casting | Telsey + Company, William Cantler |
+| Company Manager | Bruce Klinger |
+| General Manager | RCI Theatricals |
+| General Press Representative | Polk &amp; Co. |
+| Originating Producer | Barrington Stage Company |
+| Press Representative | Alex Seeley, Alexander Kaufman, Jessica Johnson, Lauren Murphy, Matt Polk |
+| Producer | Act 4 Entertainment, Alia Jones-Harvey, Bellanca Smigel Rutter, Bruce Robert Harris and Jack W. Batman, Carl &amp; Robin Washington, Dominick LaRuffa, Jr. &amp; Co., Dwyane Wade, Gabrielle Palitz, Gabrielle Union-Wade, Greenleaf Productions, Jada Pinkett Smith, Jayne Baron Sherman, Jeffrey Richards, Lu-Shawn Thompson, Nnamdi Asomugha, Rebecca Gold, Salmira &amp; Son, Shonda Rhimes, Simpson Street, Stephen C. Byrd, Steven Toll, The Miami Group, The Shubert Organization, UnitedMasters, Van Kaplan, Will Trice, Willette &amp; Manny Klausner |
 | associate producer | Jacob Soroken Porter |
 | general manager | RCI Theatricals |
 | producer | Robin Washington |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Props Supervisor | John Estep |
+| Production Stage Manager | Jane Grey-Jones |
+| Props Supervisor | Kathy FabianPropstar |
+| Stage Manager | Kamra A. Jacobs |
 
 ## Orchestra
 
@@ -338,6 +546,12 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Brian Avers |
+| JRA/Community Outreach | Irene Gandy |
+| Playwright | Christopher Demos Brown |
+| Production Photographer | Peter Cunningham |
+| Technical Supervision | Hudson Theatrical Associates |
+| Voice Coach | Kate Wilson |
 | playwright | Christopher Demos Brown |
 
 ## Box Office
@@ -371,14 +585,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

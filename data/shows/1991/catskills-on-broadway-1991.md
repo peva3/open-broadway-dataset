@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-11-19"
   opening: "1991-12-05"
   closing: "1993-01-03"
 counts:
-  previews: null
+  previews: 19
   performances: 453
   intermissions: 1
 runtime_minutes: null
@@ -58,6 +58,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Louise DuArt"
+      person_id: "pbp-louiseduart"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -66,6 +73,14 @@ people:
       role: "musical director"
       name: "Barry Levitt"
       person_id: "8557"
+    - department: "music"
+      role: "Musical Director"
+      name: "Barry Levitt"
+      person_id: "8557"
+    - department: "music"
+      role: "Uncredited orchestrations for opening sequence and incidental music"
+      name: "Larry Blank"
+      person_id: "64649"
     - department: "design"
       role: "projection graphics"
       name: "Bo G Eriksson"
@@ -94,6 +109,26 @@ people:
       role: "projection designer"
       name: "Wendall Harrington"
       person_id: "109665"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lawrence Miller"
+      person_id: "65356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Mike Baldassari"
+      person_id: "79566"
   producers:
     - role: "producer"
       name: "44 Productions"
@@ -101,6 +136,18 @@ people:
     - role: "associate producer"
       name: "Sandra Greenblatt"
       person_id: "98481"
+    - role: "Producer"
+      name: "Kenneth D. Greenblatt"
+      person_id: "pbp-kennethdgreenblatt"
+    - role: "Producer"
+      name: "Stephen D. Fish"
+      person_id: "pbp-stephendfish"
+    - role: "Producer"
+      name: "44 Productions"
+      person_id: "89"
+    - role: "Associate Producer"
+      name: "Sandra B. Greenblatt"
+      person_id: "pbp-sandrabgreenblatt"
   crew:
     - role: "stage manager"
       name: "David O'Brien"
@@ -108,8 +155,25 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "David O'Brien"
+      person_id: "22110"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lenny Rush"
+      person_id: "pbp-lennyrush"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Julie Budd"
+      person_id: "pbp-juliebudd"
+      character: "Understudy"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1991-11-24"
@@ -432,7 +496,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -461,7 +524,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1991-12-05 |
-| Previewed from | — |
+| Previewed from | 1991-11-19 |
+| Previews | 19 |
 | Closed | 1993-01-03 |
 | Performances | 453 |
 | Intermissions | 1 |
@@ -481,6 +545,7 @@ No pre-Broadway engagement recorded.
 | Performer | Freddie Roman |
 | Performer | Mal Z Lawrence |
 | Performer | Marilyn Michaels |
+| Unnamed role | Louise DuArt |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -488,10 +553,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Lenny Rush | Replacement Performer |
+| Understudy | Julie Budd | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Barry Levitt |
+| Uncredited orchestrations for opening sequence and incidental music | Larry Blank |
 | musical director | Barry Levitt |
 
 ## Direction and Choreography
@@ -502,6 +576,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Mike Baldassari |
+| Lighting Design | Peggy Eisenhauer |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Lawrence Miller |
+| Sound Design | Peter Fitzgerald |
 | assistant lighting designer | Michael Baldassari |
 | lighting designer | Peggy Eisenhauer |
 | logo designer | Frank Verlizzo |
@@ -514,6 +593,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Associate Producer | Sandra B. Greenblatt |
+| Company Manager | Daniel F Kearns, Kathy Lowe |
+| General Manager | Fremont Associates, Peter T Kulok |
+| General Press Representative | Shirley Herz |
+| Producer | 44 Productions, Kenneth D. Greenblatt, Stephen D. Fish |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Sandra Greenblatt |
 | company manager | Kathleen Lowe |
@@ -525,6 +610,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Gold, Robert L Borod |
+| Stage Manager | David O'Brien |
 | production stage manager | Martin Gold |
 | stage manager | David O'Brien |
 
@@ -536,6 +623,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Freddie Roman |
+| Opening musical sequence arranged by | Donald Pippin |
+| Photographer | Martha Swope |
+| Production Supervisor | Larry Arrick |
+| Technical | Roy Sears |
 | assistant to ms. harrington | Craig McMeekin |
 | creative consultant | Richard Vos |
 | production photographer | Martha Swope |
@@ -574,7 +666,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

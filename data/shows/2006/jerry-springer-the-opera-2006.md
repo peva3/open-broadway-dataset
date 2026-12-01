@@ -109,6 +109,7 @@ In January 2005, its British television broadcast on BBC Two elicited 55,000 com
 | --- | --- |
 | Opened | 2006-01-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 1 |
@@ -127,6 +128,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

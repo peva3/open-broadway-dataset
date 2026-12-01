@@ -13,8 +13,8 @@ dates:
   opening: "2018-10-25"
   closing: "2019-01-27"
 counts:
-  previews: null
-  performances: 0
+  previews: 32
+  performances: 109
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -65,7 +65,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Gladys Green"
+      performer: "Maureen Anderman"
+      person_id: "77056"
+      covers: null
+      start: null
+      end: null
+    - character: "Daniel Reed; Don Bowman"
+      performer: "Brian Miskell"
+      person_id: "pbp-brianmiskell"
+      covers: null
+      start: null
+      end: null
+    - character: "Howard Fine"
+      performer: "Stephen Schnetzer"
+      person_id: "101396"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -77,6 +95,14 @@ people:
       role: "director"
       name: "Lila Neugebaur"
       person_id: "67206"
+    - department: "direction"
+      role: "Director"
+      name: "Lila Neugebauer"
+      person_id: "pbp-lilaneugebauer"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Rachel Karp"
+      person_id: "pbp-rachelkarp"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -97,6 +123,58 @@ people:
       role: "sound designer"
       name: "Leon Rothenberg"
       person_id: "66264"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Projection Design"
+      name: "Tal Yarden"
+      person_id: "102950"
+    - department: "design"
+      role: "Sound Design"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Hair & Makeup Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Hair & Makeup Design"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Meredith B. Ries"
+      person_id: "pbp-meredithbries"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
   producers:
     - role: "producer"
       name: "Columbia Live Stage"
@@ -107,7 +185,106 @@ people:
     - role: "executive producer"
       name: "Sue Wagner"
       person_id: "101953"
-  crew: []
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Eli Bush"
+      person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "Columbia Live Stage"
+      person_id: "19393"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Suzanne Grant"
+      person_id: "pbp-suzannegrant"
+    - role: "Producer"
+      name: "Benjamin Lowy"
+      person_id: "pbp-benjaminlowy"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Wendy Federman"
+      person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "Heni Koenigsberg"
+      person_id: "pbp-henikoenigsberg"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "True Love Productions"
+      person_id: "pbp-trueloveproductions"
+    - role: "Producer"
+      name: "Roxanne Seeman &amp; Jamie deRoy"
+      person_id: "pbp-roxanneseemanampjamiederoy"
+    - role: "Producer"
+      name: "Jason Blum"
+      person_id: "pbp-jasonblum"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Executive Producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+    - role: "Executive Producer"
+      name: "John Johnson"
+      person_id: "57844"
+    - role: "Associate Producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Associate Producer"
+      name: "Adam Rodner"
+      person_id: "pbp-adamrodner"
+  crew:
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
+    - role: "Stage Manager"
+      name: "Brian Bogin"
+      person_id: "12805"
   orchestra: []
   replacements: []
 box_office:
@@ -258,12 +435,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -302,8 +476,9 @@ The Waverly Gallery is a play by Kenneth Lonergan. It is considered a "memory pl
 | --- | --- |
 | Opened | 2018-10-25 |
 | Previewed from | 2018-09-25 |
+| Previews | 32 |
 | Closed | 2019-01-27 |
-| Performances | unknown |
+| Performances | 109 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -327,7 +502,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Daniel Reed; Don Bowman | Brian Miskell | Understudy/Swing |
+| Gladys Green | Maureen Anderman | Understudy/Swing |
+| Howard Fine | Stephen Schnetzer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -339,12 +522,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Rachel Karp |
+| Director | Lila Neugebauer |
 | director | Lila Neugebaur |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Tim McMath |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Nick Solyom |
+| Associate Scenic Designer | Meredith B. Ries |
+| Associate Sound Designer | Christopher Cronin, Josh Millican |
+| Costume Design | Ann Roth |
+| Hair & Makeup Design | Campbell Young Associates, Luc Verschueren |
+| Lighting Design | Brian MacDevitt |
+| Projection Design | Tal Yarden |
+| Scenic Design | David Zinn |
+| Sound Design | Leon Rothenberg |
 | costume designer | Ann Roth |
 | hair & makeup designer | Campbell Young Associates |
 | lighting designer | Brian MacDevitt |
@@ -355,6 +551,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | BLT Communications, SpotCo |
+| Assistant Company Manager | Celina Lam |
+| Associate Producer | Adam Rodner, Jillian Robbins |
+| Casting | Caparelliotis Casting |
+| Company Manager | Lizbeth Cone |
+| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
+| General Manager | Joey+Parnes+Productions |
+| General Press Representative | The Press Room |
+| Press Representative | Jim Byk, Kelly Guiod |
+| Producer | Al Nocciolino, Barbara Freitag, Benjamin Lowy, Bob Boyett, Columbia Live Stage, David Mirvish, Eli Bush, Eric Falkenstein, Heni Koenigsberg, James L Nederlander, Jason Blum, John Gore Organization, Len Blavatnik, Patty Baker, Peter May, Roxanne Seeman &amp; Jamie deRoy, Scott Rudin, Stephanie P McClelland, Suzanne Grant, The Shubert Organization, True Love Productions, TulchinBartner Productions, Universal Theatrical Group, Wendy Federman |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
 | general manager | Joey+Parnes+Productions |
@@ -362,7 +568,11 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Charles Means |
+| Stage Manager | Brian Bogin, Lisa Buxbaum |
 
 ## Orchestra
 
@@ -372,6 +582,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| Original Score Composed by | Gabriel Kahane |
+| Playwright | Kenneth Lonergan |
+| Production Photographer | Brigitte Lacombe |
+| Production Properties Supervisor | Ray Wetmore |
 | playwright | Kenneth Lonergan |
 
 ## Box Office
@@ -412,14 +627,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

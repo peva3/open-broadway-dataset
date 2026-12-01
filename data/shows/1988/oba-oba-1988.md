@@ -7,13 +7,13 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-03-15"
   opening: "1988-03-29"
-  closing: null
+  closing: "1988-05-08"
 counts:
-  previews: null
+  previews: 18
   performances: 46
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1988-03-29"
-      end: null
+      end: "1988-05-08"
       note: null
   pre_broadway:
     flagged: false
@@ -324,12 +324,93 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Bebeto"
+      person_id: "pbp-bebeto"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bei&ccedil;ola"
+      person_id: "pbp-beiccedilola"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brech&oacute;"
+      person_id: "pbp-brechoacute"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Borracha"
+      person_id: "pbp-borracha"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chita"
+      person_id: "pbp-chita"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Concheta"
+      person_id: "pbp-concheta"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marquinho da Geralda"
+      person_id: "pbp-marquinhodageralda"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cobra Mansa"
+      person_id: "pbp-cobramansa"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Claudio Nascimento"
+      person_id: "18876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maria Elza de Jesus"
+      person_id: "pbp-mariaelzadejesus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nino"
+      person_id: "pbp-nino"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Wilson Mauro"
+      person_id: "111887"
+    - department: "music"
+      role: "Musical Director"
       name: "Wilson Mauro"
       person_id: "111887"
     - department: "direction"
@@ -340,8 +421,24 @@ people:
       role: "choreographer"
       name: "Roberto Abrahão"
       person_id: "95090"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Roberto Abrahão"
+      person_id: "95090"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Soraya Bastos"
+      person_id: "100640"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Luis Bocanha"
+      person_id: "70120"
     - department: "design"
       role: "sound designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Sound Design"
       name: "Peter Fitzgerald"
       person_id: "89144"
   producers:
@@ -351,6 +448,12 @@ people:
     - role: "producer"
       name: "Franco Fontana"
       person_id: "35132"
+    - role: "Producer"
+      name: "Franco Fontana"
+      person_id: "35132"
+    - role: "Co-Producer"
+      name: "Dino Cuzzoni"
+      person_id: "23608"
   crew: []
   orchestra: []
   replacements: []
@@ -421,8 +524,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -452,13 +553,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1988-03-29 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1988-03-15 |
+| Previews | 18 |
+| Closed | 1988-05-08 |
 | Performances | 46 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -478,6 +580,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Monica Gonçalves |
 | Ensemble | Ondina Lopes |
+| Ensemble | Maria Elza de Jesus |
+| Ensemble | Nino |
 | Performer | Soninha Toda Pura |
 | Performer | Soraya Bastos |
 | Performer | Toco Preto |
@@ -488,6 +592,7 @@ No pre-Broadway engagement recorded.
 | Performer | Wilson Mauro |
 | Performer | Claudia Jacomo |
 | Performer | Claudinho Nascimento |
+| Performer | Claudio Nascimento |
 | Performer | Cobrinha Mansa |
 | Performer | Eliana Estevão |
 | Performer | Gerson do Pandeiro |
@@ -510,6 +615,14 @@ No pre-Broadway engagement recorded.
 | Performer | Pedro Pottier |
 | Performer | Roberto Silva |
 | Performer | Rosemary Silva |
+| Performer | Bebeto |
+| Performer | Bei&ccedil;ola |
+| Performer | Borracha |
+| Performer | Brech&oacute; |
+| Performer | Chita |
+| Performer | Cobra Mansa |
+| Performer | Concheta |
+| Performer | Marquinho da Geralda |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -517,16 +630,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Wilson Mauro |
 | musical director | Wilson Mauro |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Luis Bocanha, Soraya Bastos |
+| Choreographer | Roberto Abrahão |
 | assistant choreographer | Luis Bocanha |
 | choreographer | Roberto Abrahão |
 
@@ -534,12 +654,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Sound Design | Peter Fitzgerald |
 | sound designer | Peter Fitzgerald |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
+| Co-Producer | Dino Cuzzoni |
+| Company Manager | Kathryn Frawley |
+| General Manager | Irving Siders, Marvin A Krauss |
+| General Press Representative | Mark Goldstaub |
+| Producer | Franco Fontana |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Kathryn Frawley |
 | general manager | Irving Siders |
@@ -559,6 +686,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Coordinator | Randall Buck |
 | production coordinator | Randall Buck |
 | technical consultant | Mario Ruffa |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -594,8 +722,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

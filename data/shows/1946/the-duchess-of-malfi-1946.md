@@ -198,6 +198,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lawyer; Monk"
+      performer: "Michael Bey"
+      person_id: "78468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pilgrim; Roderigo"
+      performer: "Jack Cook"
+      person_id: "50158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Astrologer; Second Guard"
+      performer: "Frederic Downs"
+      person_id: "36796"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -214,8 +235,16 @@ people:
       role: "music arranger"
       name: "Ignatz Strasfogel"
       person_id: "48101"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Benjamin Britten"
+      person_id: "9378"
     - department: "direction"
       role: "director"
+      name: "George Rylands"
+      person_id: "39343"
+    - department: "direction"
+      role: "Director"
       name: "George Rylands"
       person_id: "39343"
     - department: "design"
@@ -226,8 +255,19 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Gordon Bennett"
+      person_id: "43998"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
   producers:
     - role: "producer"
+      name: "Paul Czinner"
+      person_id: "87531"
+    - role: "Producer"
       name: "Paul Czinner"
       person_id: "87531"
   crew:
@@ -235,6 +275,15 @@ people:
       name: "Forrest Taylor"
       person_id: "34449"
     - role: "assistant stage manager"
+      name: "Robin Morse"
+      person_id: "95162"
+    - role: "General Stage Manager"
+      name: "Forrest Taylor"
+      person_id: "34449"
+    - role: "Assistant Stage Manager"
+      name: "Jack Cook"
+      person_id: "50158"
+    - role: "Assistant Stage Manager"
       name: "Robin Morse"
       person_id: "95162"
   orchestra: []
@@ -309,6 +358,7 @@ The play begins as a love story, when the Duchess marries beneath her class, and
 | --- | --- |
 | Opened | 1946-10-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-11-16 |
 | Performances | 38 |
 | Intermissions | 0 |
@@ -328,6 +378,7 @@ No pre-Broadway engagement recorded.
 | Antonio's Daughter | Kathleen Moran |
 | Antonio's Son | Maurice Cavell |
 | Astrologer | Frederic Downs |
+| Astrologer; Second Guard | Frederic Downs |
 | Cariola | Patricia Calvert |
 | Daniel de Bosola | Canada Lee |
 | Delio | Richard Newton |
@@ -340,11 +391,13 @@ No pre-Broadway engagement recorded.
 | Lady Attending on the Duchess | Beth Holland |
 | Lady Attending on the Duchess | Diana Kemble |
 | Lawyer | Michael Bey |
+| Lawyer; Monk | Michael Bey |
 | Officer Attending on the Duchess | Elma Scheuer |
 | Officer Attending on the Duchess | Lawrence Ryle |
 | Officer Attending on the Duchess | Ben Morse |
 | Officer Attending on the Duchess | Robin Morse |
 | Old Lady | Michelette Burani |
+| Pilgrim; Roderigo | Jack Cook |
 | Priest | Walter Peterson |
 | Roderigo | Jack Cook |
 | The Cardinal | John Carradine |
@@ -355,10 +408,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Benjamin Britten |
 | composer | Ben Ringham |
 | composer (incidental music) | Benjamin Britten |
 | music arranger | Ignatz Strasfogel |
@@ -367,12 +425,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Rylands |
 | director | George Rylands |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Scenic Design | Harry Gordon Bennett |
 | costume designer | Miles White |
 | scenic designer | Harry Gordon Bennett |
 
@@ -380,6 +441,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Marian Graham, Phillip Bloom |
+| Company Manager | Lester Al Smith |
+| General Press Representative | Jean Dalrymple |
+| Producer | Paul Czinner |
 | associate press representative | Marian Graham |
 | company manager | Lester Al Smith |
 | general press representative | Jean Dalrymple |
@@ -389,6 +454,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Cook, Robin Morse |
+| General Stage Manager | Forrest Taylor |
 | assistant stage manager | Robin Morse |
 | general stage manager | Forrest Taylor |
 
@@ -400,6 +467,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | W H Auden |
+| Music Arrangements | Ignatz Strasfogel |
+| Writer | John Webster |
 | playwright | John Webster |
 | theatre owner / operator | Barrymore Theatre Corporation |
 

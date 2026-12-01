@@ -324,6 +324,244 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Chant D'Amour\" Singer; \"Fifth Avenue\" Ensemble; \"Santo Dinero\" Performer; \"Vacation in the Store\" Performer; Counter Girl; Daisy; Miss Herkimer; \"If This Is Glamour!\" Singer"
+      performer: "Nancy Walker"
+      person_id: "83611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Ensemble; \"The Best Time of Day\" Singer; \"Vacation in the Store\" Performer; \"Weep No More\" Singer; First Couple; Girl in \"Call It Applefritters\"; Mrs. Ashton"
+      performer: "Carol Bruce"
+      person_id: "14679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Ensemble; \"Vacation in the Store\" Performer; Customer; Inspector Mahoney; Patient; The Fugitive"
+      performer: "Jackie Gleason"
+      person_id: "50797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Ensemble; Boy in \"Call It Applefritters\"; Gentleman"
+      performer: "Hank Ladd"
+      person_id: "43051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Legionnaire; Model"
+      performer: "Ted Allison"
+      person_id: "103166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in \"A Window on the Avenue\"; Boy in \"I Love Love in New York\"; Dancer; Man"
+      performer: "Harry Asmus"
+      person_id: "43729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Girl in \"I Love Love in New York\"; Young Girl"
+      performer: "Franca Baldwin"
+      person_id: "34510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Ensemble; Detective; Doctor; Legionnaire; Mr. Higgins; Other Customer"
+      performer: "Dick Bernie"
+      person_id: "23441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Ensemble; Pam"
+      performer: "Judyth Burroughs"
+      person_id: "60825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Street Walker; Trio"
+      performer: "Tessie Carrano"
+      person_id: "103606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Customer; Singer"
+      performer: "Leonard Claret"
+      person_id: "66359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Ensemble; \"Vacation in the Store\" Performer; Hoofer; Second Couple"
+      performer: "John Coy"
+      person_id: "57177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Vacation in the Store\" Performer; Dancer"
+      performer: "Robert DeVoye"
+      person_id: "93974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Best Time of Day\" Singer; Boy in \"I Love Love in New York\"; Dancer; Man"
+      performer: "Dante Di Paolo"
+      person_id: "21221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Ensemble; \"Santo Dinero\" Performer; Ballerina; Girl in \"Skyscraper Blues\""
+      performer: "Viola Essen"
+      person_id: "107550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Girl in \"A Window on the Avenue\"; Girl in \"I Love Love in New York\"; Young Girl"
+      performer: "Shellie Farrell"
+      person_id: "99726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Ensemble; \"Fifth Avenue\" Singer; \"Vacation in the Store\" Performer; Second Couple"
+      performer: "Virginia Gorski"
+      person_id: "107884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Trio"
+      performer: "Gloria Hayden"
+      person_id: "41077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Girl in \"A Window on the Avenue\"; Girl in \"I Love Love in New York\"; Lover"
+      performer: "Marian Horosko"
+      person_id: "73211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Girl in \"A Window on the Avenue\"; Girl in \"I Love Love in New York\"; Street Walker"
+      performer: "Gretchen Houser"
+      person_id: "42073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Ensemble; Dr. Brown; Insurance Adjuster; Legionnaire; Manager; Mr. Farquarhar"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Ensemble; \"Santo Dinero\" Performer; \"Vacation in the Store\" Performer; Ambulance Driver; Captain; Guide; Hurdy-gurdy Man; Other Customer"
+      performer: "Lee Krieger"
+      person_id: "65646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in \"A Window on the Avenue\"; Boy in \"I Love Love in New York\"; Dancer"
+      performer: "Howard Malone"
+      person_id: "47477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Counter Girl; Mrs. Schuyler; Nurse"
+      performer: "Joyce Matthews"
+      person_id: "60536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Trio"
+      performer: "Candace Montgomery"
+      person_id: "14121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Girl in \"I Love Love in New York\""
+      performer: "Carol Nelson"
+      person_id: "14789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Trio"
+      performer: "Tina Prescott"
+      person_id: "105143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Best Time of Day\" Singer; Model; Singer"
+      performer: "Ken Renner"
+      person_id: "63221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Ensemble; \"Skyscraper Blues\" Singer; \"Vacation in the Store\" Performer; Chris; First Couple; Philip Ashton"
+      performer: "Donald Richards"
+      person_id: "24359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Girl in \"I Love Love in New York\"; Street Walker"
+      performer: "Janet Sayers"
+      person_id: "52941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Ensemble; \"Santo Dinero\" Performer; \"Vacation in the Store\" Performer; Boy in \"A Window on the Avenue\"; Boy in \"I Love Love in New York\"; Dancer; Lover"
+      performer: "Wallace Seibert"
+      person_id: "108849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Best Time of Day\" Singer; Assistant Manager; Singer"
+      performer: "Bert Sheldon"
+      person_id: "9915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Ensemble; \"Santo Dinero\" Performer; \"Vacation in the Store\" Performer; Boy in \"I Love Love in New York\"; Boy in \"Skyscraper Blues\"; Dancer; Window Dresser"
+      performer: "Zachary Solov"
+      person_id: "112484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in \"I Love Love in New York\"; Dancer; Man; Model"
+      performer: "Walter Stane"
+      person_id: "109318"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -344,10 +582,30 @@ people:
       role: "composer (additional music)"
       name: "Richard Stutz"
       person_id: "93181"
+    - department: "music"
+      role: "Musical Director"
+      name: "Irving Actman"
+      person_id: "48714"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Rachmael Weinstock"
+      person_id: "90895"
+    - department: "music"
+      role: "Musical and Vocal Arrangements"
+      name: "Gordon Jenkins"
+      person_id: "41298"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tom Adair"
+      person_id: "pbp-tomadair"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Robert Sidney"
       person_id: "94814"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Robert Sidney"
+      person_id: "99439"
     - department: "design"
       role: "costume designer"
       name: "David Ffolkes"
@@ -360,8 +618,23 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
+      name: "Arthur Lesser"
+      person_id: "7143"
+    - role: "Producer"
       name: "Arthur Lesser"
       person_id: "7143"
   crew:
@@ -371,8 +644,48 @@ people:
     - role: "stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Assistant Stage Manager"
+      name: "Ted Cappy"
+      person_id: "103185"
+    - role: "Production Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "Stage Manager"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Assistant Stage Manager"
+      name: "Harry Asmus"
+      person_id: "43729"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert DeVoye"
+      person_id: "93974"
+      character: "\"Fifth Avenue\" Ensemble; \"Santo Dinero\" Performer; Boy in \"A Window on the Avenue\"; Boy in \"I Love Love in New York\"; Lover"
+    - role: "Replacement Performer"
+      name: "Hayes Gordon"
+      person_id: "90507"
+      character: "\"Fifth Avenue\" Ensemble; \"Skyscraper Blues\" Singer; \"Vacation in the Store\" Performer; Chris; First Couple"
+    - role: "Replacement Performer"
+      name: "Franca Baldwin"
+      person_id: "34510"
+      character: "Girl in \"A Window on the Avenue\""
+    - role: "Replacement Performer"
+      name: "Cece Eames"
+      person_id: "15544"
+      character: "Girl in \"I Love Love in New York\""
+    - role: "Replacement Performer"
+      name: "Lee Krieger"
+      person_id: "65646"
+      character: "Philip Ashton"
+    - role: "Replacement Performer"
+      name: "Ted Allison"
+      person_id: "103166"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Janet Sayers"
+      person_id: "52941"
+      character: "Young Girl"
 box_office:
   source: null
   first_week: null
@@ -441,6 +754,7 @@ Along Fifth Avenue is a revue in two acts with sketches by Charles Sherman and N
 | --- | --- |
 | Opened | 1949-01-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-06-18 |
 | Performances | 180 |
 | Intermissions | 1 |
@@ -456,24 +770,47 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Chant D'Amour" Singer; "Fifth Avenue" Ensemble; "Santo Dinero" Performer; "Vacation in the Store" Performer; Counter Girl; Daisy; Miss Herkimer; "If This Is Glamour!" Singer | Nancy Walker |
 | "Fifth Avenue" Ensemble | Virginia Gorski |
 | "Fifth Avenue" Ensemble | Zachary Solov |
 | "Fifth Avenue" Ensemble | Carol Bruce |
 | "Fifth Avenue" Ensemble | Dick Bernie |
 | "Fifth Avenue" Ensemble | Joyce Mathews |
 | "Fifth Avenue" Ensemble | Louise Kirtland |
+| "Fifth Avenue" Ensemble; "Fifth Avenue" Singer; "Vacation in the Store" Performer; Second Couple | Virginia Gorski |
+| "Fifth Avenue" Ensemble; "Santo Dinero" Performer; "Vacation in the Store" Performer; Ambulance Driver; Captain; Guide; Hurdy-gurdy Man; Other Customer | Lee Krieger |
+| "Fifth Avenue" Ensemble; "Santo Dinero" Performer; "Vacation in the Store" Performer; Boy in "A Window on the Avenue"; Boy in "I Love Love in New York"; Dancer; Lover | Wallace Seibert |
+| "Fifth Avenue" Ensemble; "Santo Dinero" Performer; "Vacation in the Store" Performer; Boy in "I Love Love in New York"; Boy in "Skyscraper Blues"; Dancer; Window Dresser | Zachary Solov |
+| "Fifth Avenue" Ensemble; "Santo Dinero" Performer; Ballerina; Girl in "Skyscraper Blues" | Viola Essen |
+| "Fifth Avenue" Ensemble; "Skyscraper Blues" Singer; "Vacation in the Store" Performer; Chris; First Couple; Philip Ashton | Donald Richards |
+| "Fifth Avenue" Ensemble; "The Best Time of Day" Singer; "Vacation in the Store" Performer; "Weep No More" Singer; First Couple; Girl in "Call It Applefritters"; Mrs. Ashton | Carol Bruce |
+| "Fifth Avenue" Ensemble; "Vacation in the Store" Performer; Customer; Inspector Mahoney; Patient; The Fugitive | Jackie Gleason |
+| "Fifth Avenue" Ensemble; "Vacation in the Store" Performer; Hoofer; Second Couple | John Coy |
+| "Fifth Avenue" Ensemble; Boy in "Call It Applefritters"; Gentleman | Hank Ladd |
+| "Fifth Avenue" Ensemble; Detective; Doctor; Legionnaire; Mr. Higgins; Other Customer | Dick Bernie |
+| "Fifth Avenue" Ensemble; Dr. Brown; Insurance Adjuster; Legionnaire; Manager; Mr. Farquarhar | George S Irving |
+| "Fifth Avenue" Ensemble; Pam | Judyth Burroughs |
 | "If This Is Glamour!" Singer | Nancy Walker |
 | "The Best Time of Day" Singer | Bob Neukum |
 | "The Best Time of Day" Singer | Ken Renner |
+| "The Best Time of Day" Singer; Assistant Manager; Singer | Bert Sheldon |
+| "The Best Time of Day" Singer; Boy in "I Love Love in New York"; Dancer; Man | Dante Di Paolo |
+| "The Best Time of Day" Singer; Model; Singer | Ken Renner |
 | "Vacation in the Store" Performer | Jackie Gleason |
 | "Vacation in the Store" Performer | John Coy |
 | "Vacation in the Store" Performer | Lee Krieger |
+| "Vacation in the Store" Performer; Dancer | Robert DeVoye |
 | Assistant Counter Girl | Joyce Matthews |
+| Assistant Counter Girl; Mrs. Schuyler; Nurse | Joyce Matthews |
 | Assistant Manager | Bert Sheldon |
 | Ballerina | Viola Essen |
 | Boy in "A Window on the Avenue" | Harry Asmus |
+| Boy in "A Window on the Avenue"; Boy in "I Love Love in New York"; Dancer | Howard Malone |
+| Boy in "A Window on the Avenue"; Boy in "I Love Love in New York"; Dancer; Man | Harry Asmus |
 | Boy in "I Love Love in New York" | Dante Di Paolo |
+| Boy in "I Love Love in New York"; Dancer; Man; Model | Walter Stane |
 | Butler | Ted Allison |
+| Butler; Legionnaire; Model | Ted Allison |
 | Dancer | Ted Cappy |
 | Dancer | Tessie Carrano |
 | Dancer | Wallace Seibert |
@@ -482,11 +819,19 @@ No pre-Broadway engagement recorded.
 | Dancer | Cece Eames |
 | Dancer | Howard Malone |
 | Dancer | Robert De Voye |
+| Dancer; Girl in "A Window on the Avenue"; Girl in "I Love Love in New York"; Lover | Marian Horosko |
+| Dancer; Girl in "A Window on the Avenue"; Girl in "I Love Love in New York"; Street Walker | Gretchen Houser |
+| Dancer; Girl in "A Window on the Avenue"; Girl in "I Love Love in New York"; Young Girl | Shellie Farrell |
+| Dancer; Girl in "I Love Love in New York" | Carol Nelson |
+| Dancer; Girl in "I Love Love in New York"; Street Walker | Janet Sayers |
+| Dancer; Girl in "I Love Love in New York"; Young Girl | Franca Baldwin |
+| Dancer; Street Walker; Trio | Tessie Carrano |
 | Gentleman | Hank Ladd |
 | Girl in "A Window on the Avenue" | Shellie Farrell |
 | Girl in "I Love Love in New York" | Janet Sayers |
 | Girl in "I Love Love in New York" | Marian Horosko |
 | Legionnaire | George S Irving |
+| Other Customer; Singer | Leonard Claret |
 | Pam | Judyth Burroughs |
 | Philip Ashton | Donald Richards |
 | Singer | Candace Montgomery |
@@ -495,6 +840,9 @@ No pre-Broadway engagement recorded.
 | Singer | Joan Coburn |
 | Singer | Leonard Claret |
 | Singer | Lucille Udovick |
+| Singer; Trio | Tina Prescott |
+| Singer; Trio | Candace Montgomery |
+| Singer; Trio | Gloria Hayden |
 | Street Walker | Gretchen Houser |
 | Trio | Tina Prescott |
 | Young Girl | Franca Baldwin |
@@ -505,10 +853,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Fifth Avenue" Ensemble; "Santo Dinero" Performer; Boy in "A Window on the Avenue"; Boy in "I Love Love in New York"; Lover | Robert DeVoye | Replacement Performer |
+| "Fifth Avenue" Ensemble; "Skyscraper Blues" Singer; "Vacation in the Store" Performer; Chris; First Couple | Hayes Gordon | Replacement Performer |
+| Girl in "A Window on the Avenue" | Franca Baldwin | Replacement Performer |
+| Girl in "I Love Love in New York" | Cece Eames | Replacement Performer |
+| Philip Ashton | Lee Krieger | Replacement Performer |
+| Singer | Ted Allison | Replacement Performer |
+| Young Girl | Janet Sayers | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Rachmael Weinstock |
+| Lyricist | Tom Adair |
+| Musical Director | Irving Actman |
+| Musical and Vocal Arrangements | Gordon Jenkins |
 | assistant conductor | Rachmael Weinstock |
 | composer | Richard Stutz |
 | composer (additional music) | Richard Stutz |
@@ -518,12 +882,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Robert Sidney |
 | choreographer (musical staging) | Robert Sidney |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | David Ffolkes |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
@@ -532,6 +900,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Eddie Lewis |
+| Press Representative | Frank Goodman, Richard Maney |
+| Producer | Arthur Lesser |
 | general manager | Eddie Lewis |
 | press representative | Richard Maney |
 | producer | Arthur Lesser |
@@ -540,6 +911,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Harry Asmus, Ted Cappy |
+| Production Stage Manager | Ben Kranz |
+| Stage Manager | Samuel Liff |
 | production stage manager | BD Kranz |
 | stage manager | Samuel Liff |
 
@@ -551,6 +925,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Direction | Charles Friedman |
+| Additional lyrics | Milton Pascal, Nat Hiken, Richard Stutz |
+| Additional music | Milton Pascal, Nat Hiken, Richard Stutz |
+| Assistant to Mr. Ffolkes | Frank Thompson |
+| Assistant to Robert Sidney | Rod Alexander, Ted Cappy |
+| Music | Gordon Jenkins |
+| Orchestra Personnel Manager | Milton Yaner |
+| Sketches | Charles Sherman, Nat Hiken |
+| Vocal Coach | Robert Lenn |
 | assistant to mr. ffolkes | Frank Thompson |
 | assistant to robert sidney | Ted Cappy |
 | orchestra personnel manager | Milton Yaner |

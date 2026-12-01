@@ -86,7 +86,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ellen"
+      performer: "Kathleen Maguire"
+      person_id: "62514"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Robin"
+      performer: "Darryl Richard"
+      person_id: "21347"
+      covers: null
+      start: null
+      end: null
+    - character: "Miriam Ackroyd; Mrs. Ackroyd"
+      performer: "Connie Sawyer"
+      person_id: "19471"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen; Mrs. Ling"
+      performer: "Dinnie Smith"
+      person_id: "23606"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew McNeil; Howard"
+      performer: "Ed Wagner"
+      person_id: "pbp-edwagner"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +125,10 @@ people:
       role: "director"
       name: "Cedric Hardwicke"
       person_id: "15686"
+    - department: "direction"
+      role: "Director"
+      name: "Cedric Hardwicke"
+      person_id: "100346"
     - department: "design"
       role: "lighting designer"
       name: "Lee Watson"
@@ -102,15 +137,32 @@ people:
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "producer"
       name: "Leonard Sillman"
       person_id: "66451"
+    - role: "Producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - role: "Producer"
+      name: "John Roberts"
+      person_id: "58446"
   crew:
     - role: "production stage manager"
       name: "Morty Halpern"
       person_id: "81961"
     - role: "stage manager"
+      name: "William Krot"
+      person_id: "111014"
+    - role: "Stage Manager"
       name: "William Krot"
       person_id: "111014"
   orchestra: []
@@ -165,11 +217,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -206,6 +256,7 @@ Miss Isobel is a 1957 play by Michael Plant and Dennis Webb.
 | --- | --- |
 | Opened | 1957-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-02-08 |
 | Performances | 53 |
 | Intermissions | 0 |
@@ -222,6 +273,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andrew McNeil | Robert Duke |
+| Ellen | Kathleen Maguire |
 | Ellen | Kathleen McGuire |
 | Howard | John Randolph |
 | Miriam Ackroyd | Nancy Marchand |
@@ -234,7 +286,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew McNeil; Howard | Ed Wagner | Understudy/Swing |
+| Ellen; Mrs. Ling | Dinnie Smith | Understudy/Swing |
+| Miriam Ackroyd; Mrs. Ackroyd | Connie Sawyer | Understudy/Swing |
+| Robin | Darryl Richard | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -244,12 +305,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cedric Hardwicke |
 | director | Cedric Hardwicke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Lee Watson |
+| Scenic Design | Peter Larkin |
 | lighting designer | Lee Watson |
 | scenic designer | Peter Larkin |
 
@@ -257,6 +321,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Leon Spachner |
+| Press Representative | Samuel J Friedman, Shirley Herz |
+| Producer | John Roberts, Leonard Sillman |
 | press representative | Samuel J Friedman |
 | producer | Leonard Sillman |
 
@@ -264,6 +331,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | William Krot |
 | production stage manager | Morty Halpern |
 | stage manager | William Krot |
 
@@ -275,6 +343,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Entire production supervised | Leonard Sillman |
+| Production Associate | Jacqueline Adams |
+| Writer | Denis Webb, Michael Plant |
 | playwright | Denis Webb |
 | production associate | Jacqueline Adams |
 
@@ -303,13 +374,12 @@ An elderly lady regresses to her childhood.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

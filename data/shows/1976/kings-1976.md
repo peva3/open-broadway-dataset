@@ -80,8 +80,18 @@ people:
       role: "director"
       name: "Emily Frankel"
       person_id: "30700"
+    - department: "direction"
+      role: "Director"
+      name: "Emily Frankel"
+      person_id: "30700"
   producers:
     - role: "producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
+      name: "Dancehouse"
+      person_id: "pbp-dancehouse"
+    - role: "Producer"
       name: "Philip Rose"
       person_id: "89832"
   crew: []
@@ -149,6 +159,7 @@ sources:
 | --- | --- |
 | Opened | 1976-09-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-10-18 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -177,6 +188,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -185,6 +200,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Emily Frankel |
 | director | Emily Frankel |
 
 ## Design
@@ -195,6 +211,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dancehouse, Philip Rose |
 | producer | Philip Rose |
 
 ## Stage Crew
@@ -209,6 +226,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on works by | Sophocles |
+| Book Adaptor | Emily Frankel, John Cullum |
 | playwright | Sarah Burgess |
 
 ## Box Office

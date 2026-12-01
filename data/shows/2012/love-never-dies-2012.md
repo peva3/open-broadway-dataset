@@ -72,6 +72,7 @@ flags:
   - "no-box-office"
 gaps:
   - "No closing date recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No verified New York theatre recorded."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -113,6 +114,7 @@ In the show, Christine Daaé is invited by Oscar Hammerstein I for her American 
 | --- | --- |
 | Opened | 2012-12-31 |
 | Previewed from | 2012-12-31 |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -131,6 +133,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -183,6 +189,7 @@ No plot summary recorded.
 ## Data Gaps
 
 - No closing date recorded.
+- Preview start is known but the number of previews is not recorded.
 - No verified New York theatre recorded.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

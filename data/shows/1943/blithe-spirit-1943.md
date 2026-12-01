@@ -87,11 +87,22 @@ people:
       role: "director (staging)"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Staging"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
   crew: []
   orchestra: []
   replacements: []
@@ -165,6 +176,7 @@ The play was first seen in the West End in 1941 and ran for 1,997 performances, 
 | --- | --- |
 | Opened | 1943-09-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-10-02 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -194,6 +206,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,17 +218,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John C Wilson |
 | director (staging) | John C Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | John C Wilson |
 
 ## Stage Crew
 
@@ -226,6 +246,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 | theatre owner / operator | Select Operating Corporation |
 

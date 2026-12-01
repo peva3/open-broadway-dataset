@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-01-15"
   opening: "1975-01-23"
   closing: "1976-01-04"
 counts:
-  previews: null
+  previews: 6
   performances: 396
   intermissions: 0
 runtime_minutes: null
@@ -108,8 +108,20 @@ people:
       role: "composer (incidental music)"
       name: "Greg Antonacci"
       person_id: "41874"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Greg Antonacci"
+      person_id: "41874"
     - department: "direction"
       role: "director"
+      name: "Joel Zwick"
+      person_id: "56635"
+    - department: "direction"
+      role: "Director"
+      name: "Joel Zwick"
+      person_id: "56635"
+    - department: "direction"
+      role: "Choreographer"
       name: "Joel Zwick"
       person_id: "56635"
     - department: "design"
@@ -120,13 +132,35 @@ people:
       role: "costume designer"
       name: "Susan Hum Buck"
       person_id: "102111"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Johnson"
+      person_id: "99003"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Scott Johnson"
+      person_id: "99003"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hum Buck"
+      person_id: "102111"
   producers:
     - role: "producer"
       name: "Steve Rubinstein"
       person_id: "101583"
+    - role: "Producer"
+      name: "Theodore Ravinett"
+      person_id: "104182"
+    - role: "Producer"
+      name: "Steve Rubinstein"
+      person_id: "101583"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Peter Riegert"
+      person_id: "89401"
+      character: "Honey Boy"
 box_office:
   source: null
   first_week: null
@@ -205,7 +239,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -235,7 +268,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1975-01-23 |
-| Previewed from | — |
+| Previewed from | 1975-01-15 |
+| Previews | 6 |
 | Closed | 1976-01-04 |
 | Performances | 396 |
 | Intermissions | 0 |
@@ -268,22 +302,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Honey Boy | Peter Riegert | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Greg Antonacci |
 | composer (incidental music) | Greg Antonacci |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Joel Zwick |
+| Director | Joel Zwick |
 | director | Joel Zwick |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Susan Hum Buck |
+| Lighting Design | Scott Johnson |
+| Scenic Design | Scott Johnson |
 | costume designer | Susan Hum Buck |
 | lighting designer | Scott Johnson |
 
@@ -291,6 +337,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Steve Rubinstein, Theodore Ravinett |
 | producer | Steve Rubinstein |
 
 ## Stage Crew
@@ -305,6 +352,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Greg Antonacci |
 | playwright | Greg Antonacci |
 
 ## Box Office
@@ -333,7 +381,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

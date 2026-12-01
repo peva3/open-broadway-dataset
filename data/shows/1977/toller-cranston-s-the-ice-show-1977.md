@@ -14,13 +14,13 @@ dates:
   opening: "1977-05-19"
   closing: "1977-07-10"
 counts:
-  previews: null
+  previews: 2
   performances: 60
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1977-05-19"
       end: "1977-07-10"
@@ -38,12 +38,134 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Emily Benenson"
+      person_id: "pbp-emilybenenson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barbara Berezowski"
+      person_id: "pbp-barbaraberezowski"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wendy Burge"
+      person_id: "pbp-wendyburge"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Courtney"
+      person_id: "pbp-jackcourtney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Don Fraser"
+      person_id: "pbp-donfraser"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elizabeth Freeman"
+      person_id: "pbp-elizabethfreeman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Janet Hominuke"
+      person_id: "pbp-janethominuke"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mark Hominuke"
+      person_id: "pbp-markhominuke"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Candy Jones"
+      person_id: "14145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kath Malmberg"
+      person_id: "pbp-kathmalmberg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gordon McKellen Jr."
+      person_id: "pbp-gordonmckellenjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jim Millns"
+      person_id: "pbp-jimmillns"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Colleen O'Connor"
+      person_id: "19362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David Porter"
+      person_id: "pbp-davidporter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ken Shelley"
+      person_id: "pbp-kenshelley"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Myrl A. Schreibman"
+      person_id: "pbp-myrlaschreibman"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anthony Sabatino"
+      person_id: "pbp-anthonysabatino"
   producers:
     - role: "producer"
+      name: "Robin Cranston"
+      person_id: "95126"
+    - role: "Producer"
+      name: "Myrl A. Schreibman"
+      person_id: "pbp-myrlaschreibman"
+    - role: "Producer"
+      name: "Dennis Bass"
+      person_id: "pbp-dennisbass"
+    - role: "Producer"
       name: "Robin Cranston"
       person_id: "95126"
   crew: []
@@ -103,7 +225,7 @@ sources:
 
 # Toller Cranston's "The Ice Show"
 
-*Musical · opened 19 May 1977 at the Palace Theatre (Broadway), New York*
+*Musical · opened 19 May 1977 at the Palace Theatre, New York*
 
 ## Run
 
@@ -111,11 +233,12 @@ sources:
 | --- | --- |
 | Opened | 1977-05-19 |
 | Previewed from | — |
+| Previews | 2 |
 | Closed | 1977-07-10 |
 | Performances | 60 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -127,6 +250,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Toller Cranston |
+| Performer | Candy Jones |
+| Performer | Colleen O'Connor |
+| Performer | Barbara Berezowski |
+| Performer | David Porter |
+| Performer | Don Fraser |
+| Performer | Elizabeth Freeman |
+| Performer | Emily Benenson |
+| Performer | Gordon McKellen Jr. |
+| Performer | Jack Courtney |
+| Performer | Janet Hominuke |
+| Performer | Jim Millns |
+| Performer | Kath Malmberg |
+| Performer | Ken Shelley |
+| Performer | Mark Hominuke |
+| Performer | Wendy Burge |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -134,22 +272,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Myrl A. Schreibman |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Anthony Sabatino |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dennis Bass, Myrl A. Schreibman, Robin Cranston |
 | producer | Robin Cranston |
 
 ## Stage Crew

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-04-16"
   opening: "2004-05-05"
   closing: "2004-05-08"
 counts:
-  previews: null
+  previews: 22
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Graham"
+      performer: "Andre De Shields"
+      person_id: "4528"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Allison"
+      performer: "Kathryn Finch"
+      person_id: "62614"
+      covers: null
+      start: null
+      end: null
+    - character: "Esther"
+      performer: "Jackie Roth"
+      person_id: "50831"
+      covers: null
+      start: null
+      end: null
+    - character: "Graham"
+      performer: "Ronald Wyche"
+      person_id: "95826"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Michael Smith"
+      person_id: "79188"
+    - department: "music"
+      role: "Incidental Music"
       name: "Michael Smith"
       person_id: "79188"
     - department: "direction"
@@ -92,6 +121,26 @@ people:
       role: "fight director"
       name: "Paul Steger"
       person_id: "88019"
+    - department: "direction"
+      role: "Director"
+      name: "Edwin Sherin"
+      person_id: "28576"
+    - department: "direction"
+      role: "\"Graham's Boogie\" Choreography"
+      name: "Andre De Shields"
+      person_id: "4528"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Paul Steger"
+      person_id: "88019"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Patrick Sullivan"
+      person_id: "87261"
     - department: "design"
       role: "assistant costume designer"
       name: "Andrea Varga"
@@ -112,6 +161,34 @@ people:
       role: "assistant lighting designer"
       name: "Stephen Boulmetis"
       person_id: "101207"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Steinberg"
+      person_id: "94842"
+    - department: "design"
+      role: "Costume Design"
+      name: "Colleen Muscha"
+      person_id: "19361"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Nellis"
+      person_id: "54208"
+    - department: "design"
+      role: "Sound Design"
+      name: "Michael Smith"
+      person_id: "79188"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Michael V Sims"
+      person_id: "79251"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Andrea Varga"
+      person_id: "4603"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -125,10 +202,31 @@ people:
     - role: "associate producer"
       name: "Steven W Wallace"
       person_id: "101728"
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Producer"
+      name: "Michael Parva"
+      person_id: "79048"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Associate Producer"
+      name: "Steven W Wallace"
+      person_id: "101728"
+    - role: "Original Producer"
+      name: "Florida State University School of Theatre"
+      person_id: "pbp-floridastateuniversityschooloftheatre"
   crew:
     - role: "stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
+    - role: "Production Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Stage Manager"
+      name: "Andrea Saraffian"
+      person_id: "4600"
   orchestra: []
   replacements: []
 box_office:
@@ -180,11 +278,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -212,7 +307,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2004-05-05 |
-| Previewed from | — |
+| Previewed from | 2004-04-16 |
+| Previews | 22 |
 | Closed | 2004-05-08 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -233,24 +329,38 @@ No pre-Broadway engagement recorded.
 | Avrum | James Naughton |
 | Esther | Jackie Roth |
 | Esther | Phyllis Frelich |
+| Graham | Andre De Shields |
 | Graham | Ronald Wyche |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Allison | Kathryn Finch | Understudy/Swing |
+| Esther | Jackie Roth | Understudy/Swing |
+| Graham | Ronald Wyche | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Michael Smith |
 | composer (incidental music) | Michael Smith |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| "Graham's Boogie" Choreography | Andre De Shields |
+| Director | Edwin Sherin |
+| Fight Director | Paul Steger |
+| Technical Director | Arthur P Siccardi, Patrick Sullivan |
 | director | Edwin Sherin |
 | fight director | Paul Steger |
 | technical director | Patrick Sullivan |
@@ -259,6 +369,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Andrea Varga |
+| Assistant Lighting Designer | Stephen Boulmetis |
+| Assistant Scenic Designer | Michael V Sims |
+| Costume Design | Colleen Muscha |
+| Lighting Design | Jeff Nellis |
+| Scenic Design | Robert Steinberg |
+| Sound Design | Michael Smith |
 | assistant costume designer | Andrea Varga |
 | assistant lighting designer | Stephen Boulmetis |
 | assistant scenic designer | Michael V Sims |
@@ -269,6 +386,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Producer | Steven W Wallace |
+| Company Manager | Rob Wallner |
+| General Manager | Leonard Soloway |
+| General Press Representative | The Pete Sanders Group |
+| Original Producer | Florida State University School of Theatre |
+| Press Representative | Dennis Crowley, Glenna Freedman, Jim Mannino, Pete Sanders |
+| Producer | Chase Mishkin, Leonard Soloway, Michael Parva |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Steven W Wallace |
 | company manager | Rob Wallner |
@@ -281,6 +406,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Wolf |
+| Stage Manager | Andrea Saraffian |
 | stage manager | Andrea O Saraffian |
 
 ## Orchestra
@@ -291,6 +418,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| ASL Master | Phyllis Frelich |
+| In Association with | Debra Black |
+| Interpreter | Richard Rubin, Robert Steinberg, Stephanie Feyne |
+| Photographer | Paul Kolnik |
+| Primate Behavioral Specialist | Garon Michael |
+| Tattoo Artist | Randy Houston Mercer |
+| Writer | Mark Medoff |
 | asl master | Phyllis Frelich |
 | interpreter | Robert Steinberg |
 | logo art | Frank Verlizzo |
@@ -331,15 +465,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

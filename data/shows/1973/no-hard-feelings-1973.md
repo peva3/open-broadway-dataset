@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-03-20"
   opening: "1973-04-08"
   closing: "1973-04-08"
 counts:
-  previews: null
+  previews: 21
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -58,6 +58,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "George Bartlett"
+      performer: "Eddie Albert"
+      person_id: "26683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanna Wilkins"
+      performer: "Stockard Channing"
+      person_id: "101777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bunny Sutton"
+      performer: "Beverly Dixon"
+      person_id: "pbp-beverlydixon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roberta Bartlett"
+      performer: "Nanette Fabray"
+      person_id: "83635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex Springer"
+      performer: "A Larry Haines"
+      person_id: "262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Skouras"
+      performer: "Conrad Janis"
+      person_id: "19498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Judge"
+      performer: "Alex Manson"
+      person_id: "pbp-alexmanson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred"
+      performer: "David Marlow"
+      person_id: "pbp-davidmarlow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Dino Narizzano"
+      person_id: "23616"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -66,8 +129,16 @@ people:
       role: "composer (incidental music)"
       name: "Irwin Carson"
       person_id: "48822"
+    - department: "music"
+      role: "Incidental Music by"
+      name: "Irwin Carson"
+      person_id: "48822"
     - department: "direction"
       role: "director"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "direction"
+      role: "Director"
       name: "Abe Burrows"
       person_id: "554"
     - department: "design"
@@ -78,11 +149,41 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
   producers:
     - role: "producer"
       name: "Orin Lehman"
       person_id: "86136"
-  crew: []
+    - role: "Producer"
+      name: "Orin Lehman"
+      person_id: "86136"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+    - role: "Producer"
+      name: "Lawrence Kasha"
+      person_id: "65327"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Lanier Davis"
+      person_id: "64599"
+    - role: "Stage Manager"
+      name: "David Marlow"
+      person_id: "pbp-davidmarlow"
+    - role: "Stage Manager"
+      name: "Phillip Price"
+      person_id: "pbp-phillipprice"
   orchestra: []
   replacements: []
 box_office:
@@ -118,10 +219,8 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -146,7 +245,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1973-04-08 |
-| Previewed from | — |
+| Previewed from | 1973-03-20 |
+| Previews | 21 |
 | Closed | 1973-04-08 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -162,10 +262,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alex Springer | A Larry Haines |
+| Bunny Sutton | Beverly Dixon |
+| Fred | David Marlow |
+| George Bartlett | Eddie Albert |
+| Jimmy Skouras | Conrad Janis |
+| Joanna Wilkins | Stockard Channing |
 | Performer | Stockard Channing |
 | Performer | Conrad Janis |
 | Performer | Eddie Albert |
 | Performer | Nanette Fabray |
+| Policeman | Dino Narizzano |
+| Roberta Bartlett | Nanette Fabray |
+| Voice of Judge | Alex Manson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -173,22 +282,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music by | Irwin Carson |
 | composer (incidental music) | Irwin Carson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Abe Burrows |
 | director | Abe Burrows |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Robert Randolph |
+| Scenic Design | Robert Randolph |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Robert Randolph |
 
@@ -196,11 +314,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Arlene Wolf, Frank Goodman, Susan L Schulman |
+| Producer | Joseph Kipness, Lawrence Kasha, Orin Lehman |
 | producer | Orin Lehman |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Lanier Davis |
+| Stage Manager | David Marlow, Phillip Price |
 
 ## Orchestra
 
@@ -210,6 +333,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ron Clark, Sam Bobrick |
 | playwright | Ron Clark |
 
 ## Box Office
@@ -230,10 +354,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

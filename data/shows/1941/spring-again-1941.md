@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Millicent Cornish"
+      performer: "Jayne Meadows"
+      person_id: "53391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Western Union Boy"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,11 +157,22 @@ people:
       role: "director"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew: []
   orchestra: []
   replacements: []
@@ -213,6 +238,7 @@ sources:
 | --- | --- |
 | Opened | 1941-11-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-10 |
 | Performances | 241 |
 | Intermissions | 0 |
@@ -239,9 +265,11 @@ No pre-Broadway engagement recorded.
 | Joe Crumb | Michael Strong |
 | L. J. O'Connor | Lawrence Fletcher |
 | Millicent Cornish | Jayne Cotter |
+| Millicent Cornish | Jayne Meadows |
 | Nell Carter | Grace George |
 | Robert Reynolds | Ben Lackland |
 | Tom Cornish | John Craven |
+| Western Union Boy | George Spelvin |
 | William Auchinschloss | Joseph Buloff |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -249,6 +277,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -258,17 +290,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | director | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Guthrie McClintic |
 
 ## Stage Crew
 
@@ -282,6 +318,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bertram Bloch, Isabel Leighton |
 | playwright | Isabel Leighton |
 
 ## Box Office

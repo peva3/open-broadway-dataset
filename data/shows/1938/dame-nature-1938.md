@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-09-26"
-  closing: null
+  closing: "1938-11-05"
 counts:
   previews: null
   performances: 48
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1938-09-26"
-      end: null
+      end: "1938-11-05"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Batton"
+      performer: "Morgan James"
+      person_id: "81797"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,14 +143,28 @@ people:
       role: "director (staging)"
       name: "C Worthington Miner"
       person_id: "13876"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
     - department: "design"
       role: "scenic designer"
+      name: "Norris Houghton"
+      person_id: "85540"
+    - department: "design"
+      role: "Scenic Design"
       name: "Norris Houghton"
       person_id: "85540"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "Lohmuller and Emery, Inc."
+      person_id: "pbp-lohmullerandemeryinc"
   crew: []
   orchestra: []
   replacements: []
@@ -180,7 +201,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -202,7 +222,7 @@ sources:
 
 # Dame Nature
 
-*Unknown · opened 26 September 1938 at the Booth Theatre (Broadway), New York*
+*Unknown · opened 26 September 1938 at the Booth Theatre, New York*
 
 ## Run
 
@@ -210,12 +230,13 @@ sources:
 | --- | --- |
 | Opened | 1938-09-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-11-05 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -227,6 +248,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 2nd Boy | Frederick Bradlee |
 | Andre Brisac | Montgomery Clift |
+| Batton | Morgan James |
 | Batton | "ii" Morgan James |
 | Beer | Charles Bellin |
 | Concierge | Hale Norcross |
@@ -246,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,18 +280,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Worthington Miner |
 | director (staging) | C Worthington Miner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Norris Houghton |
 | scenic designer | Norris Houghton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lohmuller and Emery, Inc., The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -280,6 +309,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a French Play by | Andre Birabeau |
+| Writer | Patricia Collinge |
 | playwright | Patricia Collinge |
 
 ## Box Office
@@ -300,7 +331,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

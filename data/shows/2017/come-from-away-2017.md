@@ -7,14 +7,14 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "2017-02-18"
   opening: "2017-03-12"
-  closing: null
+  closing: "2022-10-02"
 counts:
   previews: null
-  performances: 0
+  performances: 1670
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "Gerald Schoenfeld Theatre"
       city: "New York"
       start: "2017-03-12"
-      end: null
+      end: "2022-10-02"
       note: null
   pre_broadway:
     flagged: false
@@ -135,7 +135,206 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bonnie & others"
+      performer: "Petrina Bromley"
+      person_id: "89507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pearl Sun"
+      person_id: "88415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sharone Sayegh"
+      person_id: "99563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oz & others"
+      performer: "Geno Carr"
+      person_id: "38159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Whitty"
+      person_id: "88090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beverley/Annette & others"
+      performer: "Jenn Colella"
+      person_id: "54409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Becky Gulsvig"
+      person_id: "8982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel Tucker"
+      person_id: "90882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claude & others"
+      performer: "Joel Hatch"
+      person_id: "56583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob & others"
+      performer: "Rodney Hicks"
+      person_id: "95312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "De'Lon Grant"
+      person_id: "pbp-delongrant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janice & others"
+      performer: "Kendra Kassebaum"
+      person_id: "63262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emily Walton"
+      person_id: "pbp-emilywalton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex Finke"
+      person_id: "2483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kevin T./Garth & others"
+      performer: "Chad Kimball"
+      person_id: "15769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Seol"
+      person_id: "52143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick/Doug & others"
+      performer: "Lee MacDougall"
+      person_id: "65660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jim Walton"
+      person_id: "55585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kevin J./Ali & others"
+      performer: "Caesar Samayoa"
+      person_id: "13961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Josh Breckenridge"
+      person_id: "60290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin S McAllister"
+      person_id: "63711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah & others"
+      performer: "Q Smith"
+      person_id: "90559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kenita R Miller"
+      person_id: "63268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beulah & others"
+      performer: "Astrid Van Wieren"
+      person_id: "7521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diane & others"
+      performer: "Sharon Wheatley"
+      person_id: "99558"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Kevin T.; Kevin J.; Bob; Oz; Nick"
+      performer: "Josh Breckenridge"
+      person_id: "60290"
+      covers: null
+      start: null
+      end: null
+    - character: "Hannah; Bonnie; Beulah; Beverley; Diane"
+      performer: "Susan Dunstan"
+      person_id: "102075"
+      covers: null
+      start: null
+      end: null
+    - character: "Janice; Hannah; Bonnie; Beulah; Diane"
+      performer: "Tamika Lawrence"
+      person_id: "103010"
+      covers: null
+      start: null
+      end: null
+    - character: "Kevin T.; Kevin J.; Oz; Nick; Claude"
+      performer: "Tony LePage"
+      person_id: "105917"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -147,6 +346,30 @@ people:
       role: "music supervisor, musical arranger"
       name: "Ian Eisendrath"
       person_id: "47911"
+    - department: "music"
+      role: "Conductor"
+      name: "Ian Eisendrath"
+      person_id: "47911"
+    - department: "music"
+      role: "Conductor"
+      name: "Wendy Bobbitt Cavett"
+      person_id: "109685"
+    - department: "music"
+      role: "Orchestrations"
+      name: "August Eriksmoen"
+      person_id: "7666"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Chris Ranney"
+      person_id: "pbp-chrisranney"
+    - department: "music"
+      role: "Music Director"
+      name: "Wendy Bobbitt Cavett"
+      person_id: "109685"
+    - department: "music"
+      role: "Associate Music Supervisor"
+      name: "Wendy Bobbitt Cavett"
+      person_id: "109685"
     - department: "direction"
       role: "director"
       name: "Christopher Ashley"
@@ -155,6 +378,30 @@ people:
       role: "choreographer"
       name: "Kelly Devine"
       person_id: "63080"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Ashley"
+      person_id: "18005"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Kelly Devine"
+      person_id: "63080"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jessica Bird"
+      person_id: "pbp-jessicabird"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Richard J Hinds"
+      person_id: "92844"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Daniel Goldstein"
+      person_id: "pbp-danielgoldstein"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kevin S McAllister"
+      person_id: "63711"
     - department: "design"
       role: "scenic designer"
       name: "Beowulf Boritt"
@@ -171,13 +418,263 @@ people:
       role: "costume designer"
       name: "Toni Leslie James"
       person_id: "105802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gareth Owen"
+      person_id: "37598"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jenna Carino"
+      person_id: "pbp-jennacarino"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Nicole Tobolski"
+      person_id: "pbp-nicoletobolski"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael Magaraci"
+      person_id: "pbp-michaelmagaraci"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Sherrice Mojgani"
+      person_id: "pbp-sherricemojgani"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Russell Godwin"
+      person_id: "pbp-russellgodwin"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
   producers:
     - role: "producer"
       name: "Richard Winkler"
       person_id: "93268"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Michael Rubinoff"
+      person_id: "pbp-michaelrubinoff"
+    - role: "Producer"
+      name: "Junkyard+Dog+Productions"
+      person_id: "61547"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Latitude Link"
+      person_id: "pbp-latitudelink"
+    - role: "Producer"
+      name: "Smith &amp; Brant Theatricals"
+      person_id: "pbp-smithampbranttheatricals"
+    - role: "Producer"
+      name: "Steve &amp; Paula Reynolds"
+      person_id: "pbp-steveamppaulareynolds"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Alhadeff Productions"
+      person_id: "pbp-alhadeffproductions"
+    - role: "Producer"
+      name: "Michael Alden &amp; Nancy Nagel Gibbs"
+      person_id: "pbp-michaelaldenampnancynagelgibbs"
+    - role: "Producer"
+      name: "Sam Levy"
+      person_id: "pbp-samlevy"
+    - role: "Producer"
+      name: "Rodney Rigby"
+      person_id: "95318"
+    - role: "Producer"
+      name: "Spencer B. Ross"
+      person_id: "pbp-spencerbross"
+    - role: "Producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Producer"
+      name: "Yonge Street Theatricals"
+      person_id: "pbp-yongestreettheatricals"
+    - role: "Producer"
+      name: "Sheridan College"
+      person_id: "pbp-sheridancollege"
+    - role: "Producer"
+      name: "Michael &amp; Ellise Coit"
+      person_id: "pbp-michaelampellisecoit"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "Sheri Biller &amp; Les Biller"
+      person_id: "pbp-sheribilleramplesbiller"
+    - role: "Producer"
+      name: "Richard &amp; Sherry Belkin"
+      person_id: "pbp-richardampsherrybelkin"
+    - role: "Producer"
+      name: "Gary &amp; Marlene Cohen"
+      person_id: "pbp-garyampmarlenecohen"
+    - role: "Producer"
+      name: "Allan Detsky &amp; Rena Mendelson"
+      person_id: "pbp-allandetskyamprenamendelson"
+    - role: "Producer"
+      name: "Lauren Doll"
+      person_id: "65066"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "Wendy Gillespie"
+      person_id: "pbp-wendygillespie"
+    - role: "Producer"
+      name: "Laura Little Productions"
+      person_id: "pbp-lauralittleproductions"
+    - role: "Producer"
+      name: "Carl &amp; Jennifer Pasbjerg"
+      person_id: "pbp-carlampjenniferpasbjerg"
+    - role: "Producer"
+      name: "Radio Mouse Entertainment"
+      person_id: "pbp-radiomouseentertainment"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Cynthia Stroum"
+      person_id: "pbp-cynthiastroum"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Gwen Arment/Molly Morris &amp; Terry McNicholas"
+      person_id: "pbp-gwenarmentmollymorrisampterrymcnicholas"
+    - role: "Producer"
+      name: "Maureen &amp; Joel Benoliel/Marjorie &amp; Ron Danz"
+      person_id: "pbp-maureenampjoelbenolielmarjorieamprondanz"
+    - role: "Producer"
+      name: "Pamela Cooper/Corey Brunish"
+      person_id: "pbp-pamelacoopercoreybrunish"
+    - role: "Producer"
+      name: "Demos Bizar/Square 1 Theatrics"
+      person_id: "pbp-demosbizarsquare1theatrics"
+    - role: "Producer"
+      name: "Joshua Goodman/Lauren Stevens"
+      person_id: "pbp-joshuagoodmanlaurenstevens"
+    - role: "Producer"
+      name: "Just for Laughs Theatricals/Judith Ann Abrams Productions"
+      person_id: "pbp-justforlaughstheatricalsjudithannabramsproductions"
+    - role: "Producer"
+      name: "Bill &amp; Linda Potter/Rosemary &amp; Kenneth Willman"
+      person_id: "pbp-billamplindapotterrosemaryampkennethwillman"
+    - role: "Producer"
+      name: "LaJolla Playhouse"
+      person_id: "64469"
+    - role: "Producer"
+      name: "Seattle Repertory Theatre"
+      person_id: "99181"
+    - role: "Producer"
+      name: "Adam Blanshay Productions/Judith Ann Abrams Productions"
+      person_id: "pbp-adamblanshayproductionsjudithannabramsproductions"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Stage Manager"
+      name: "Gary Mickelson"
+      person_id: "37743"
+    - role: "Assistant Stage Manager"
+      name: "Jennifer Kozumplik"
+      person_id: "pbp-jenniferkozumplik"
+    - role: "Assistant Stage Manager"
+      name: "Sandra M. Franck"
+      person_id: "pbp-sandramfranck"
+    - role: "Stage Manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
+    - role: "Assistant Stage Manager"
+      name: "Sarah G. Harris"
+      person_id: "pbp-sarahgharris"
+  orchestra:
+    - instrument: "Keyboard/Accordion/Harmonium"
+      performer: "Ian Eisendrath"
+      person_id: "47911"
+      chair: null
+    - instrument: "Bodhran/Percussion"
+      performer: "Romano Di Nillo"
+      person_id: "pbp-romanodinillo"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Larry Lelli"
+      person_id: "64743"
+      chair: null
+    - instrument: "Whistles/Irish Flute/Uilleann Pipes"
+      performer: "Ben Power"
+      person_id: "9273"
+      chair: null
+    - instrument: "Electric/Acoustic Guitars"
+      performer: "Alec Berlin"
+      person_id: "2381"
+      chair: null
+    - instrument: "Acoustic Guitar/Mandolins/Bouzouki"
+      performer: "Nate Lueck"
+      person_id: "pbp-natelueck"
+      chair: null
+    - instrument: "Electric/Acoustic Bass"
+      performer: "Carl Carter"
+      person_id: "pbp-carlcarter"
+      chair: null
+    - instrument: "Keyboard/Accordion/Harmonium"
+      performer: "Wendy Bobbitt Cavett"
+      person_id: "109685"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Happy McPartlin"
+      person_id: "pbp-happymcpartlin"
+      character: "Beulah; Beverley; Bonnie; Diane; Hannah"
+    - role: "Replacement Performer"
+      name: "Julie Reiber"
+      person_id: "61233"
+      character: "Beulah; Beverley; Bonnie; Diane; Janice"
+    - role: "Replacement Performer"
+      name: "Monette McKay"
+      person_id: "81637"
+      character: "Beulah; Bonnie; Diane; Hannah; Janice"
+    - role: "Replacement Performer"
+      name: "Pearl Sun"
+      person_id: "88415"
+      character: "Beulah; Bonnie; Diane; Hannah; Janice"
+    - role: "Replacement Performer"
+      name: "Holly Ann Butler"
+      person_id: "47137"
+      character: "Beverley; Janice; Beulah; Bonnie; Diane; Hannah"
+    - role: "Replacement Performer"
+      name: "Kevin S McAllister"
+      person_id: "63711"
+      character: "Bob; Kevin J.; Kevin T.; Nick; Oz"
+    - role: "Replacement Performer"
+      name: "John Jellison"
+      person_id: "57838"
+      character: "Claude; Bob; Nick; Oz"
+    - role: "Replacement Performer"
+      name: "Jordan Barbour"
+      person_id: "pbp-jordanbarbour"
+      character: "Kevin T.; Bob; Kevin J.; Nick; Oz"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-02-19"
@@ -1381,13 +1878,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1427,12 +1920,13 @@ At the 71st Tony Awards, the musical was nominated for seven awards, including B
 | --- | --- |
 | Opened | 2017-03-12 |
 | Previewed from | 2017-02-18 |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 2022-10-02 |
+| Performances | 1,670 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Gerald Schoenfeld Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -1444,30 +1938,78 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Beulah | Susan Dunstan |
 | Beulah | Astrid Van Wieren |
+| Beulah & others | Astrid Van Wieren |
 | Beverley | Jenn Colella |
+| Beverley/Annette & others | Jenn Colella |
+| Bob & others | Rodney Hicks |
 | Bonnie | Tamika Lawrence |
 | Bonnie | Petrina Bromley |
+| Bonnie & others | Petrina Bromley |
 | Claude | Tony LePage |
 | Claude | Joel Hatch |
+| Claude & others | Joel Hatch |
+| Diane & others | Sharon Wheatley |
 | Doug | Lee MacDougall |
 | Ensemble | Caesar Samayoa |
 | Ensemble | Chad Kimball |
 | Ensemble | Q Smith |
 | Ensemble | Rodney Hicks |
 | Ensemble | Sharon Wheatley |
+| Hannah & others | Q Smith |
+| Janice & others | Kendra Kassebaum |
+| Kevin J./Ali & others | Caesar Samayoa |
+| Kevin T./Garth & others | Chad Kimball |
 | Nick | Josh Breckenridge |
+| Nick/Doug & others | Lee MacDougall |
 | Oz | Geno Carr |
+| Oz & others | Geno Carr |
+| Unnamed role | Alex Finke |
+| Unnamed role | James Seol |
+| Unnamed role | Jim Walton |
+| Unnamed role | Josh Breckenridge |
+| Unnamed role | Kenita R Miller |
+| Unnamed role | Kevin S McAllister |
+| Unnamed role | Paul Whitty |
+| Unnamed role | Pearl Sun |
+| Unnamed role | Becky Gulsvig |
+| Unnamed role | Rachel Tucker |
+| Unnamed role | Sharone Sayegh |
+| Unnamed role | De'Lon Grant |
+| Unnamed role | Emily Walton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hannah; Bonnie; Beulah; Beverley; Diane | Susan Dunstan | Understudy/Swing |
+| Janice; Hannah; Bonnie; Beulah; Diane | Tamika Lawrence | Understudy/Swing |
+| Kevin T.; Kevin J.; Bob; Oz; Nick | Josh Breckenridge | Understudy/Swing |
+| Kevin T.; Kevin J.; Oz; Nick; Claude | Tony LePage | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beulah; Beverley; Bonnie; Diane; Hannah | Happy McPartlin | Replacement Performer |
+| Beulah; Beverley; Bonnie; Diane; Janice | Julie Reiber | Replacement Performer |
+| Beulah; Bonnie; Diane; Hannah; Janice | Monette McKay | Replacement Performer |
+| Beulah; Bonnie; Diane; Hannah; Janice | Pearl Sun | Replacement Performer |
+| Beverley; Janice; Beulah; Bonnie; Diane; Hannah | Holly Ann Butler | Replacement Performer |
+| Bob; Kevin J.; Kevin T.; Nick; Oz | Kevin S McAllister | Replacement Performer |
+| Claude; Bob; Nick; Oz | John Jellison | Replacement Performer |
+| Kevin T.; Bob; Kevin J.; Nick; Oz | Jordan Barbour | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Music Director | Chris Ranney |
+| Associate Music Supervisor | Wendy Bobbitt Cavett |
+| Conductor | Ian Eisendrath, Wendy Bobbitt Cavett |
+| Music Director | Wendy Bobbitt Cavett |
+| Orchestrations | August Eriksmoen |
 | music supervisor, musical arranger | Ian Eisendrath |
 | orchestrator | August Eriksmoen |
 
@@ -1475,6 +2017,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kevin S McAllister |
+| Associate Choreographer | Richard J Hinds |
+| Associate Director | Daniel Goldstein, Jessica Bird |
+| Director | Christopher Ashley |
+| Musical Staging | Kelly Devine |
 | choreographer | Kelly Devine |
 | director | Christopher Ashley |
 
@@ -1482,6 +2029,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Michael Magaraci |
+| Associate Costume Designer | Nicole Tobolski |
+| Associate Lighting Designer | Ryan O'Gara, Sherrice Mojgani |
+| Associate Scenic Designer | Jenna Carino |
+| Associate Sound Designer | Russell Godwin |
+| Costume Design | Toni Leslie James |
+| Hair Design | David Brian Brown, Robert Charles Vallance |
+| Lighting Design | Howell Binkley |
+| Scenic Design | Beowulf Boritt |
+| Sound Design | Gareth Owen |
 | costume designer | Toni Leslie James |
 | lighting designer | Howell Binkley |
 | scenic designer | Beowulf Boritt |
@@ -1491,21 +2048,59 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Alex Stone, David Barnathan, Heather Cloud |
+| Associate Company Manager | David Barnathan, Joy Sims, Laura Eichholz |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Company Manager | Dave Ehle |
+| Digital Advertising and Marketing | ARTHOUSE |
+| General Press Representative | Polk &amp; Co. |
+| Marketing Strategy and Direction | On the Rialto |
+| Press Representative | Colgan McNeil, Mary Parris, Matt Polk, Molly Wyatt, Nina Chae-Gordon, Saidu Sinlah, Wayne Wolfe |
+| Producer | Adam Blanshay Productions/Judith Ann Abrams Productions, Alhadeff Productions, Allan Detsky &amp; Rena Mendelson, Barbara Freitag, Bill &amp; Linda Potter/Rosemary &amp; Kenneth Willman, Carl &amp; Jennifer Pasbjerg, Cynthia Stroum, David Mirvish, Demos Bizar/Square 1 Theatrics, Gary &amp; Marlene Cohen, Gwen Arment/Molly Morris &amp; Terry McNicholas, Jerry Frankel, Joshua Goodman/Lauren Stevens, Junkyard+Dog+Productions, Just for Laughs Theatricals/Judith Ann Abrams Productions, LaJolla Playhouse, Latitude Link, Laura Little Productions, Lauren Doll, Maureen &amp; Joel Benoliel/Marjorie &amp; Ron Danz, Michael &amp; Ellise Coit, Michael Alden &amp; Nancy Nagel Gibbs, Michael Rubinoff, Pamela Cooper/Corey Brunish, Radio Mouse Entertainment, Richard &amp; Sherry Belkin, Richard Winkler, Rodney Rigby, Ronald Frankel, Sam Levy, Seattle Repertory Theatre, Sheri Biller &amp; Les Biller, Sheridan College, Smith &amp; Brant Theatricals, Spencer B. Ross, Steve &amp; Paula Reynolds, The Shubert Organization, TulchinBartner Productions, Wendy Gillespie, Yonge Street Theatricals |
 | casting | Rachel Hoffman CSA |
 | producer | Richard Winkler |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jennifer Kozumplik, Sandra M. Franck, Sarah G. Harris |
+| Production Stage Manager | Arturo E Porazzi |
+| Stage Manager | Gary Mickelson, Mark Dobrow |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Acoustic Guitar/Mandolins/Bouzouki | Nate Lueck |
+| Bodhran/Percussion | Romano Di Nillo |
+| Drums/Percussion | Larry Lelli |
+| Electric/Acoustic Bass | Carl Carter |
+| Electric/Acoustic Guitars | Alec Berlin |
+| Keyboard/Accordion/Harmonium | Ian Eisendrath, Wendy Bobbitt Cavett |
+| Whistles/Irish Flute/Uilleann Pipes | Ben Power |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Ian Eisendrath |
+| Assistant Dance Captain | Caesar Samayoa |
+| Book | David Hein, Irene Sankoff |
+| Creative Consultant | Michael Rubinoff |
+| Dance Captain | Caesar Samayoa, Happy McPartlin, Josh Breckenridge |
+| Dialect Coach | Joel Goldes |
+| Electronic Music Design | Andrew Barrett, Lionella Music LLC |
+| Fiddle | Caitlin Warbelow |
+| General Management | Alchemy Production Group LLC |
+| Lyrics | David Hein, Irene Sankoff |
+| Music | David Hein, Irene Sankoff |
+| Music Coordinator | David Lai |
+| Music Preparation | Ryan Driscoll, Zach Redler |
+| Music Supervision | Ian Eisendrath |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
 | book, music, and lyrics | Irene Sankoff |
 | dialect coach | Joel Goldes |
 
@@ -1556,14 +2151,9 @@ Ten years after the attacks, the townspeople and the passengers reunite in Gande
 
 ## Data Gaps
 
-- No closing date recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

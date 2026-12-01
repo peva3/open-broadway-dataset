@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-02-24"
   opening: "2005-03-22"
   closing: "2005-07-03"
 counts:
-  previews: null
+  previews: 29
   performances: 120
   intermissions: 1
 runtime_minutes: null
@@ -79,7 +79,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Amanda Wingfield"
+      performer: "Jessica Lange"
+      person_id: "55176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Wingfield"
+      performer: "Christian Slater"
+      person_id: "17837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dallas Roberts"
+      person_id: "pbp-dallasroberts"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Wingfield"
+      performer: "Sarah Paulson"
+      person_id: "98783"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Laura Wingfield"
+      performer: "Cheyenne Casebier"
+      person_id: "17581"
+      covers: null
+      start: null
+      end: null
+    - character: "The Gentleman Caller; Tom Wingfield"
+      performer: "Joey Collins"
+      person_id: "56651"
+      covers: null
+      start: null
+      end: null
+    - character: "Amanda Wingfield"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -93,6 +139,14 @@ people:
       person_id: "21986"
     - department: "direction"
       role: "assistant director"
+      name: "Eli Gonda"
+      person_id: "29296"
+    - department: "direction"
+      role: "Director"
+      name: "David Leveaux"
+      person_id: "21986"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Eli Gonda"
       person_id: "29296"
     - department: "design"
@@ -127,8 +181,51 @@ people:
       role: "costume designer"
       name: "Tom Pye"
       person_id: "105571"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Josh Epstein"
+      person_id: "60299"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Strangfeld"
+      person_id: "53194"
   producers:
     - role: "producer"
+      name: "Bill Kenwright"
+      person_id: "11177"
+    - role: "Producer"
       name: "Bill Kenwright"
       person_id: "11177"
   crew:
@@ -136,6 +233,12 @@ people:
       name: "Bonnie L Becker"
       person_id: "12426"
     - role: "stage manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Production Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
   orchestra: []
@@ -258,11 +361,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -299,7 +399,8 @@ The play premiered in Chicago on 26 December 1944. After a shaky start, it was c
 | Field | Value |
 | --- | --- |
 | Opened | 2005-03-22 |
-| Previewed from | — |
+| Previewed from | 2005-02-24 |
+| Previews | 29 |
 | Closed | 2005-07-03 |
 | Performances | 120 |
 | Intermissions | 1 |
@@ -315,6 +416,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Amanda Wingfield | Jessica Lange |
+| Laura Wingfield | Sarah Paulson |
 | The Daughter | Cheyenne Casebier |
 | The Daughter | Sarah Paulson |
 | The Gentleman Caller | Josh Lucas |
@@ -322,12 +425,22 @@ No pre-Broadway engagement recorded.
 | The Mother | Jessica Lange |
 | The Son | Christian Slater |
 | The Son | Joey Collins |
+| Tom Wingfield | Christian Slater |
+| Unnamed role | Dallas Roberts |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amanda Wingfield | Jennifer Harmon | Understudy/Swing |
+| Laura Wingfield | Cheyenne Casebier | Understudy/Swing |
+| The Gentleman Caller; Tom Wingfield | Joey Collins | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -339,6 +452,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Eli Gonda |
+| Director | David Leveaux |
 | assistant director | Eli Gonda |
 | director | David Leveaux |
 
@@ -346,6 +461,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Brian J Bustos |
+| Associate Lighting Design | Josh Epstein, Kristina Kloss |
+| Associate Sound Design | Jason Strangfeld |
+| Costume Design | Tom Pye |
+| Hair Design | David Brian Brown |
+| Lighting Design | Natasha Katz |
+| Scenic Design | Tom Pye |
+| Sound Design | Jon Weston |
+| Wig Design | David Brian Brown |
 | assistant scenic designer | Larry Gruber |
 | associate costume designer | Brian J Bustos |
 | associate lighting designer | Kristina Kloss |
@@ -359,6 +483,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Bonnie Grisan, Pat McCorkle |
+| Company Manager | Kimberly Kelley |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Philip Rinaldi |
+| Marketing | HHC Marketing |
+| Press Representative | Barbara Carroll |
+| Producer | Bill Kenwright |
 | advertising | Jon Bierman |
 | casting | Pat McCorkle |
 | company manager | Kimberly Kelley |
@@ -372,6 +504,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bonnie L Becker |
+| Stage Manager | J Philip Bassett |
 | production stage manager | Bonnie L Becker |
 | stage manager | J Philip Bassett |
 
@@ -383,6 +517,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Larry Gruber |
+| Dialect Coach | Kate Wilson |
+| Logo & Design | Frank Verlizzo |
+| Magic Consultant | Doug McKenzie |
+| Music | Dan Moses Schreier |
+| Photographer | Paul Kolnik |
+| Presented by Special Arrangement with | The University of the South, Sewanee, Tennessee |
+| Technical Supervisor | Larry Morley |
+| Writer | Tennessee Williams |
 | dialect coach | Kate Maré |
 | logo & design | Frank Verlizzo |
 | playwright | Tennessee Williams |
@@ -426,14 +569,10 @@ The play concludes with Tom saying that he left home soon afterward and never re
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

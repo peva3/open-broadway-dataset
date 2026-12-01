@@ -65,12 +65,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Estragon"
+      performer: "Bert Lahr"
+      person_id: "9880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vladimir"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Luchino Solito de Solis"
+      person_id: "pbp-luchinosolitodesolis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Herbert Berghof"
+      person_id: "46528"
+    - department: "direction"
+      role: "Director"
       name: "Herbert Berghof"
       person_id: "46528"
     - department: "design"
@@ -81,6 +106,14 @@ people:
       role: "costume designer"
       name: "Stanley Simmons"
       person_id: "100956"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
   producers:
     - role: "producer (by arrangement with)"
       name: "Independent Plays Limited"
@@ -88,8 +121,14 @@ people:
     - role: "producer"
       name: "Michael Myerberg"
       person_id: "79007"
+    - role: "Producer"
+      name: "Michael Myerberg"
+      person_id: "79007"
   crew:
     - role: "assistant stage manager"
+      name: "Oliver K Berg"
+      person_id: "85979"
+    - role: "Stage Manager"
       name: "Oliver K Berg"
       person_id: "85979"
   orchestra: []
@@ -163,6 +202,7 @@ In Waiting for Godot, the two main characters, Vladimir (Didi) and Estragon (Gog
 | --- | --- |
 | Opened | 1956-04-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-06-09 |
 | Performances | 59 |
 | Intermissions | 0 |
@@ -179,9 +219,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Boy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Boy | Luchino Solito de Solis |
+| Estragon | Bert Lahr |
 | Estragon (Gogo) | Bert Lahr |
 | Lucky | Alvin Epstein |
 | Pozzo | Kurt Kasznar |
+| Vladimir | EG Marshall |
 | Vladimir (Didi) | E G Marshall |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -189,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -198,12 +245,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Berghof |
 | director | Herbert Berghof |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stanley Simmons |
+| Scenic Design | Louis Kennel |
 | costume designer | Stanley Simmons |
 | scenic designer | Louis Kennel |
 
@@ -211,6 +261,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben A Boyar |
+| General Press Representative | Betty Lee Hunt, Bill Doll, Martin Shwartz, Seymour Krawitz |
+| Producer | Michael Myerberg |
 | producer | Michael Myerberg |
 | producer (by arrangement with) | Independent Plays Limited |
 
@@ -218,6 +271,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Oliver K Berg |
 | assistant stage manager | Oliver K Berg |
 
 ## Orchestra
@@ -228,6 +282,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement With | Independent Plays Limited |
+| Production Supervisor | John Paul |
+| Writer | Samuel Beckett |
 | playwright | Samuel Beckett |
 | production supervisor | John Paul |
 

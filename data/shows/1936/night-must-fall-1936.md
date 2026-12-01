@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-09-28"
-  closing: null
+  closing: "1936-11-21"
 counts:
   previews: null
   performances: 64
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1936-09-28"
-      end: null
+      end: "1936-11-21"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Bramson"
+      performer: "Dame May Whitty"
+      person_id: "pbp-damemaywhitty"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,127 +108,34 @@ people:
       role: "director"
       name: "Emlyn Williams"
       person_id: "30817"
+    - department: "direction"
+      role: "Director"
+      name: "Emlyn Williams"
+      person_id: "30817"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1999-02-07"
-  last_week: "1999-06-27"
-  weeks: 20
-  total_gross: 2927757
-  total_attendance: 81461
-  total_performances: 119
-  average_ticket: 35.94
-  average_capacity_pct: 68.6
-  best_week: "1999-04-11"
-  best_week_gross: 202934
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1999-02-07"
-      gross: 113381
-      attendance: 4041
-      capacity_pct: 55.63
-      performances: 0
-    - week: "1999-02-14"
-      gross: 155941
-      attendance: 5428
-      capacity_pct: 74.72
-      performances: 0
-    - week: "1999-02-21"
-      gross: 146936
-      attendance: 5170
-      capacity_pct: 71.17
-      performances: 0
-    - week: "1999-02-28"
-      gross: 146512
-      attendance: 4416
-      capacity_pct: 60.79
-      performances: 0
-    - week: "1999-03-07"
-      gross: 140702
-      attendance: 4653
-      capacity_pct: 64.06
-      performances: 0
-    - week: "1999-03-14"
-      gross: 170130
-      attendance: 5322
-      capacity_pct: 73.27
-      performances: 8
-    - week: "1999-03-21"
-      gross: 165523
-      attendance: 4643
-      capacity_pct: 73.05
-      performances: 7
-    - week: "1999-03-28"
-      gross: 172355
-      attendance: 4677
-      capacity_pct: 64.39
-      performances: 8
-    - week: "1999-04-04"
-      gross: 163283
-      attendance: 4225
-      capacity_pct: 58.16
-      performances: 8
-    - week: "1999-04-11"
-      gross: 202934
-      attendance: 5087
-      capacity_pct: 70.03
-      performances: 8
-    - week: "1999-04-25"
-      gross: 120135
-      attendance: 2701
-      capacity_pct: 56.55
-      performances: 8
-    - week: "1999-05-02"
-      gross: 110554
-      attendance: 2597
-      capacity_pct: 54.38
-      performances: 8
-    - week: "1999-05-09"
-      gross: 117660
-      attendance: 2716
-      capacity_pct: 56.87
-      performances: 8
-    - week: "1999-05-16"
-      gross: 134470
-      attendance: 3172
-      capacity_pct: 66.42
-      performances: 8
-    - week: "1999-05-23"
-      gross: 151292
-      attendance: 3696
-      capacity_pct: 77.39
-      performances: 8
-    - week: "1999-05-30"
-      gross: 147277
-      attendance: 3761
-      capacity_pct: 78.75
-      performances: 8
-    - week: "1999-06-06"
-      gross: 106133
-      attendance: 2834
-      capacity_pct: 59.34
-      performances: 8
-    - week: "1999-06-13"
-      gross: 133824
-      attendance: 3474
-      capacity_pct: 72.74
-      performances: 8
-    - week: "1999-06-20"
-      gross: 153529
-      attendance: 4124
-      capacity_pct: 86.35
-      performances: 8
-    - week: "1999-06-27"
-      gross: 175186
-      attendance: 4724
-      capacity_pct: 98.91
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Night Must Fall"
   url: "https://en.wikipedia.org/wiki/Night_Must_Fall"
@@ -238,12 +152,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -261,9 +176,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Night Must Fall
@@ -280,12 +192,13 @@ Night Must Fall is a play, a psychological thriller, by Emlyn Williams, first pe
 | --- | --- |
 | Opened | 1936-09-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-11-21 |
 | Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -300,6 +213,7 @@ No pre-Broadway engagement recorded.
 | Hubert Laurie | Michael Shepley |
 | Inspector Belsize | Matthew Boulton |
 | Mrs. Bramson | May Whitty |
+| Mrs. Bramson | Dame May Whitty |
 | Mrs. Terence | Doris Hare |
 | Nurse Libby | Shirley Gale |
 | Olivia Grayne | Angela Baddeley |
@@ -311,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -319,6 +237,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Emlyn Williams |
 | director | Emlyn Williams |
 
 ## Design
@@ -329,6 +248,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam H Harris |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -343,24 +263,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Emlyn Williams |
 | playwright | Emlyn Williams |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 20 |
-| First report | 1999-02-07 |
-| Last report | 1999-06-27 |
-| Total gross | $2,927,757 |
-| Paid attendance | 81,461 |
-| Reported performances | 119 |
-| Average ticket | $35.94 |
-| Average capacity | 68.6% |
-| Best week | 1999-04-11 · $202,934 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -376,20 +284,19 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Night Must Fall](https://en.wikipedia.org/wiki/Night_Must_Fall) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

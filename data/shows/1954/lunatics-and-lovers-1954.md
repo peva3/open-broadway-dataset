@@ -142,7 +142,90 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jerome Cowan"
+      person_id: "54791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Haila Stoddard"
+      person_id: "42849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zero Mostel"
+      person_id: "112582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Whitfield Connor"
+      person_id: "109793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy; Waiter"
+      performer: "Maurice Brenner"
+      person_id: "77106"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joe Gonz"
+      performer: "Maurice Brenner"
+      person_id: "77106"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Sullivan"
+      performer: "Fairfax Burgher"
+      person_id: "33369"
+      covers: null
+      start: null
+      end: null
+    - character: "Dan Cupid"
+      performer: "Howard Caine"
+      person_id: "47374"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Sullivan"
+      performer: "Leonard Doyle"
+      person_id: "66363"
+      covers: null
+      start: null
+      end: null
+    - character: "Marian Harrison; Sable Wellington"
+      performer: "Lynn Merrill"
+      person_id: "70457"
+      covers: null
+      start: null
+      end: null
+    - character: "Policeman; Will Harrison"
+      performer: "Rex Partington"
+      person_id: "92330"
+      covers: null
+      start: null
+      end: null
+    - character: "Desiree"
+      performer: "Donna Pearson"
+      person_id: "24474"
+      covers: null
+      start: null
+      end: null
+    - character: "Dan Cupid"
+      performer: "George Tyne"
+      person_id: "39510"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -150,14 +233,29 @@ people:
       role: "director (staging)"
       name: "Sidney Kingsley"
       person_id: "100116"
+    - department: "direction"
+      role: "Staging"
+      name: "Sidney Kingsley"
+      person_id: "100116"
     - department: "design"
       role: "lighting designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
     - role: "producer"
       name: "M Kirshner"
       person_id: "70702"
+    - role: "Producer"
+      name: "May Kirshner"
+      person_id: "77696"
   crew:
     - role: "stage manager"
       name: "Jerry Adler"
@@ -165,8 +263,29 @@ people:
     - role: "production stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Production Stage Manager"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Stage Manager"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - role: "Stage Manager"
+      name: "Rex Partington"
+      person_id: "92330"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Gladys Austen"
+      person_id: "pbp-gladysausten"
+      character: "Bridesmaid; Desiree"
+    - role: "Replacement Performer"
+      name: "Howard Caine"
+      person_id: "47374"
+      character: "House Detective"
+    - role: "Replacement Performer"
+      name: "James Little"
+      person_id: "51819"
+      character: "Policeman"
 box_office:
   source: null
   first_week: null
@@ -196,12 +315,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -228,6 +345,7 @@ sources:
 | --- | --- |
 | Opened | 1954-12-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-10-01 |
 | Performances | 336 |
 | Intermissions | 0 |
@@ -244,6 +362,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bellboy | Maurice Brenner |
+| Bellboy; Waiter | Maurice Brenner |
 | Bride | Lynn Merrill |
 | Bridesmaid | Donna Pearson |
 | Dan Cupid | Buddy Hackett |
@@ -258,13 +377,34 @@ No pre-Broadway engagement recorded.
 | Marian Harrison | Mary Anderson |
 | Policeman | James Nolan |
 | Sable Wellington | Sheila Bond |
+| Unnamed role | Whitfield Connor |
+| Unnamed role | Zero Mostel |
+| Unnamed role | Haila Stoddard |
+| Unnamed role | Jerome Cowan |
 | Will Harrison | Arthur O'Connell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dan Cupid | George Tyne | Understudy/Swing |
+| Dan Cupid | Howard Caine | Understudy/Swing |
+| Desiree | Donna Pearson | Understudy/Swing |
+| Joe Gonz | Maurice Brenner | Understudy/Swing |
+| Judge Sullivan | Fairfax Burgher | Understudy/Swing |
+| Judge Sullivan | Leonard Doyle | Understudy/Swing |
+| Marian Harrison; Sable Wellington | Lynn Merrill | Understudy/Swing |
+| Policeman; Will Harrison | Rex Partington | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bridesmaid; Desiree | Gladys Austen | Replacement Performer |
+| House Detective | Howard Caine | Replacement Performer |
+| Policeman | James Little | Replacement Performer |
 
 ## Music
 
@@ -274,18 +414,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sidney Kingsley |
 | director (staging) | Sidney Kingsley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | lighting designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Philip Adler |
+| Press Assistant | Seymour Krawitz |
+| Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
+| Producer | May Kirshner |
 | general manager | Philip Adler |
 | press assistant | Seymour Krawitz |
 | press representative | Peggy Phillips |
@@ -295,6 +442,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Samuel Liff |
+| Stage Manager | Jerry Adler, Rex Partington |
 | production stage manager | Samuel Liff |
 | stage manager | Jerry Adler |
 
@@ -306,6 +455,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sidney Kingsley |
 | assistant to mr. fox | Margery Quitzau |
 | playwright | Sidney Kingsley |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -330,7 +480,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -338,7 +487,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

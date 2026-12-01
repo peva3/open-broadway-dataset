@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-09-16"
   opening: "2008-10-14"
   closing: "2008-11-16"
 counts:
-  previews: null
+  previews: 32
   performances: 40
   intermissions: 0
 runtime_minutes: null
@@ -142,7 +142,58 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer; Silewski"
+      performer: "Rocco Sisto"
+      person_id: "95228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Schweinlich; Walowski"
+      performer: "Jimmy Smagula"
+      person_id: "55706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "Mark Jude Sullivan"
+      person_id: "pbp-markjudesullivan"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Colonel Erhard; Grunberg"
+      performer: "Jimmy Smagula"
+      person_id: "55706"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Grunberg"
+      performer: "Dante Baldassin"
+      person_id: "21220"
+      covers: null
+      start: null
+      end: null
+    - character: "Dowasz; Josef; Officer; Performer; Silewski"
+      performer: "Rufus Collins"
+      person_id: "96842"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna; Eva; Maria"
+      performer: "Angela Pierce"
+      person_id: "4981"
+      covers: null
+      start: null
+      end: null
+    - character: "Major Schweinlich; Rowicz; Sobinsky; Walowski"
+      performer: "Mark Jude Sullivan"
+      person_id: "pbp-markjudesullivan"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -174,6 +225,38 @@ people:
       role: "mtc director of casting"
       name: "Nancy Piccione"
       person_id: "83565"
+    - department: "direction"
+      role: "Director"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Casey Hushion"
+      person_id: "15237"
+    - department: "direction"
+      role: "Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Associate Artistic Director"
+      name: "Mandy Greenfield"
+      person_id: "71853"
     - department: "design"
       role: "scenic designer"
       name: "Anna Louizos"
@@ -218,11 +301,74 @@ people:
       role: "projection designer"
       name: "Wendall Harrington"
       person_id: "109665"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Projection Design"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Hair Design"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Matthew Hubbs"
+      person_id: "76708"
+    - department: "design"
+      role: "Assistant to the Projection Designers"
+      name: "Daniel Brodie"
+      person_id: "20870"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer (by special arrangement)"
+      name: "Neal Street Productions"
+      person_id: "84020"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
       name: "Neal Street Productions"
       person_id: "84020"
   crew:
@@ -235,6 +381,21 @@ people:
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
+    - role: "Production Manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "Associate Production Manager"
+      name: "Philip Naudé"
+      person_id: "89805"
+    - role: "Assistant Production Manager"
+      name: "Kelsey Martinez"
+      person_id: "pbp-kelseymartinez"
+    - role: "Production Stage Manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "Stage Manager"
+      name: "Elizabeth Moloney"
+      person_id: "29683"
   orchestra: []
   replacements: []
 box_office:
@@ -310,11 +471,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -350,7 +508,8 @@ To Be or Not to Be is a play written by Nick Whitby, based on the 1942 film To B
 | Field | Value |
 | --- | --- |
 | Opened | 2008-10-14 |
-| Previewed from | — |
+| Previewed from | 2008-09-16 |
+| Previews | 32 |
 | Closed | 2008-11-16 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -374,9 +533,12 @@ No pre-Broadway engagement recorded.
 | Grunberg | Robert Dorfman |
 | Josef | David Rasche |
 | Major Schweinlich | Jimmy Smagula |
+| Major Schweinlich; Walowski | Jimmy Smagula |
 | Maria | Jan Maxwell |
 | Officer | Mark J Sullivan |
+| Officer | Mark Jude Sullivan |
 | Performer | Rocco Sisto |
+| Performer; Silewski | Rocco Sisto |
 | Rowicz | Peter Benson |
 | Silewski | Rufus Collins |
 | Sobinsky | Steve Kazee |
@@ -387,7 +549,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna; Eva; Maria | Angela Pierce | Understudy/Swing |
+| Colonel Erhard; Grunberg | Jimmy Smagula | Understudy/Swing |
+| Dowasz; Josef; Officer; Performer; Silewski | Rufus Collins | Understudy/Swing |
+| Major Schweinlich; Rowicz; Sobinsky; Walowski | Mark Jude Sullivan | Understudy/Swing |
+| Young Grunberg | Dante Baldassin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -397,6 +569,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Lynne Meadow |
+| Associate Artistic Director | Mandy Greenfield |
+| Associate Director | Casey Hushion |
+| Director | Casey Nicholaw |
+| Director of Casting | Nancy Piccione |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Development | Jill Turner Lloyd |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | associate director | Casey Hushion |
 | director | Casey Nicholaw |
 | mtc associate artistic director | Mandy Greenfield |
@@ -409,6 +589,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Projection Designers | Daniel Brodie |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Designer | Donyale Werle |
+| Associate Sound Designer | Matthew Hubbs |
+| Costume Design | Gregg Barnes |
+| Hair Design | Josh Marquette |
+| Lighting Design | Howell Binkley |
+| Projection Design | Wendall K Harrington, Zachary Borovay |
+| Scenic Design | Anna Louizos |
+| Sound Design | Darron L West |
 | assistant projection designer | Daniel Brodie |
 | associate costume designer | Matthew Pachtman |
 | associate lighting designer | Ryan O'Gara |
@@ -425,6 +616,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis |
+| Company Manager | Seth Shepsle |
+| Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver, Matt Ross |
+| Producer | Bob Boyett, Manhattan+Theatre+Club, Neal Street Productions, Roger Berlind |
 | advertising | Inc. Spotco |
 | casting | David Caparelliotis |
 | company manager | Seth Shepsle |
@@ -438,6 +636,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Manager | Kelsey Martinez |
+| Associate Production Manager | Philip Naudé |
+| Production Manager | Kurt Gardner |
+| Production Stage Manager | Charles Means |
+| Stage Manager | Elizabeth Moloney |
 | production manager | Kurt Gardner |
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |
@@ -450,6 +653,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Motion Picture | To Be or Not to Be |
+| Dialect Coach | Charlotte Fleck |
+| Fight Consultant | Thomas Schall |
+| Literary Manager | Raphael Martin |
+| Playwright | Nick Whitby |
+| Production Photographer | Joan Marcus |
 | dialect coach | Charlotte Fleck |
 | playwright | Nick Whitby |
 | production photographer | Joan Marcus |
@@ -486,14 +695,10 @@ help catch a spy, with the aid of Stanislaw Sobinskya, a handsome fighter pilot.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

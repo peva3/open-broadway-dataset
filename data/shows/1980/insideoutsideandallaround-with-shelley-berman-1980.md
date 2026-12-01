@@ -7,13 +7,13 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-09-29"
   opening: "1980-10-02"
-  closing: null
+  closing: "1980-10-25"
 counts:
-  previews: null
+  previews: 4
   performances: 24
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1980-10-02"
-      end: null
+      end: "1980-10-25"
       note: null
   pre_broadway:
     flagged: false
@@ -45,6 +45,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Arthur Shafman International, Ltd."
+      person_id: "pbp-arthurshafmaninternationalltd"
   crew: []
   orchestra: []
   replacements: []
@@ -81,8 +84,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -110,13 +111,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1980-10-02 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1980-09-29 |
+| Previews | 4 |
+| Closed | 1980-10-25 |
 | Performances | 24 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -134,6 +136,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -150,6 +156,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Morse, C George Willard, Helen Stern, Jeffrey Richards Associates, Robert Ganshaw, Ted Killmer |
+| Producer | Arthur Shafman International, Ltd. |
 | press representative | C George Willard |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -165,6 +173,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Kitzi Becker |
+| Writer | Shelley Berman |
 | playwright | Shelley Berman |
 | production supervisor | Kitzi Becker |
 
@@ -186,8 +196,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

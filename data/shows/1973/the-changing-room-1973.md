@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-03-02"
   opening: "1973-03-06"
   closing: "1973-08-18"
 counts:
-  previews: null
+  previews: 3
   performances: 192
   intermissions: 0
 runtime_minutes: null
@@ -212,12 +212,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jack Stringer"
+      performer: "Richard Masur"
+      person_id: "92964"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "\"Sandy\" Sandford; Danny Crosby; Harry Riley; Mackendrick; Sir Frederick Thornton"
+      performer: "John Beal"
+      person_id: "56869"
+      covers: null
+      start: null
+      end: null
+    - character: "Barry Copley; Clifford Owens; Fielding; Luke; Walsh"
+      performer: "Jeff David"
+      person_id: "54163"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Fenny\" Gordon Fenchurch; Billy Spencer; Bryan Atkinson; Frank Moore; John Clegg; Patrick \"Patsy\" Walter Turner; Tallon"
+      performer: "Steve Karp"
+      person_id: "101532"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Kenny\" Kendal; \"Mic\" Morley; Colin Jagger; Jack Stringer; Trevor"
+      performer: "Edwin J McDonough"
+      person_id: "28512"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Rudman"
+      person_id: "79134"
+    - department: "direction"
+      role: "Director"
       name: "Michael Rudman"
       person_id: "79134"
     - department: "design"
@@ -232,11 +267,32 @@ people:
       role: "costume designer"
       name: "Whitney Blausen"
       person_id: "109802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Whitney Blausen"
+      person_id: "109802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ronald Wallace"
+      person_id: "95820"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Isobel Robins"
+      person_id: "49051"
+    - role: "Producer"
+      name: "Charles Bowden"
+      person_id: "15994"
+    - role: "Producer"
+      name: "Lee Reynolds"
+      person_id: "pbp-leereynolds"
+    - role: "Producer"
       name: "Isobel Robins"
       person_id: "49051"
   crew:
@@ -246,8 +302,15 @@ people:
     - role: "assistant stage manager"
       name: "Edwin J McDonough"
       person_id: "28512"
+    - role: "Production Stage Manager"
+      name: "Anne Keefe"
+      person_id: "5847"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Charles Siebert"
+      person_id: "16978"
+      character: "Walsh"
 box_office:
   source: null
   first_week: null
@@ -337,11 +400,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -377,7 +437,8 @@ The Changing Room is a 1971 play by David Storey, set in a men's changing room b
 | Field | Value |
 | --- | --- |
 | Opened | 1973-03-06 |
-| Previewed from | — |
+| Previewed from | 1973-03-02 |
+| Previews | 3 |
 | Closed | 1973-08-18 |
 | Performances | 192 |
 | Intermissions | 0 |
@@ -409,6 +470,7 @@ No pre-Broadway engagement recorded.
 | Harry Riley | John Beal |
 | Harry Riley | Louis Beachner |
 | Jack Stringer | Richard D Masur |
+| Jack Stringer | Richard Masur |
 | John Clegg | Steve Karp |
 | John Clegg | Ron Siebert |
 | Kenny Kendal | Edwin J McDonough |
@@ -424,7 +486,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Fenny" Gordon Fenchurch; Billy Spencer; Bryan Atkinson; Frank Moore; John Clegg; Patrick "Patsy" Walter Turner; Tallon | Steve Karp | Understudy/Swing |
+| "Kenny" Kendal; "Mic" Morley; Colin Jagger; Jack Stringer; Trevor | Edwin J McDonough | Understudy/Swing |
+| "Sandy" Sandford; Danny Crosby; Harry Riley; Mackendrick; Sir Frederick Thornton | John Beal | Understudy/Swing |
+| Barry Copley; Clifford Owens; Fielding; Luke; Walsh | Jeff David | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Walsh | Charles Siebert | Replacement Performer |
 
 ## Music
 
@@ -434,12 +507,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Rudman |
 | director | Michael Rudman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Whitney Blausen |
+| Lighting Design | Ronald Wallace |
+| Scenic Design | David Jenkins |
 | costume designer | Whitney Blausen |
 | lighting designer | Ronald Wallace |
 | scenic designer | David Jenkins |
@@ -448,6 +525,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | Robert I Goldberg |
+| General Manager | Diana Shumlin |
+| General Press Representative | Seymour Krawitz |
+| Morosco Theatre General Manager | Richard Horner |
+| Press Associate | Patricia Krawitz |
+| Producer | Charles Bowden, Isobel Robins, Lee Reynolds |
 | advertising | Lawrence Weiner And Associates |
 | company manager | Robert I Goldberg |
 | general manager | Diana Shumlin |
@@ -460,6 +544,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Anne Keefe |
 | assistant stage manager | Edwin J McDonough |
 | production stage manager | Anne Keefe |
 
@@ -471,6 +556,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Coordinator | Diana Shumlin |
+| Writer | David Storey |
 | playwright | David Storey |
 
 ## Box Office
@@ -500,14 +587,12 @@ At the play's core is a semi-pro Northern England rugby league team. During the 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

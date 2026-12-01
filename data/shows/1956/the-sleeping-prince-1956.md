@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1956-11-01"
       end: "1956-12-22"
@@ -133,6 +133,10 @@ people:
       role: "director"
       name: "Michael Redgrave"
       person_id: "79100"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Redgrave"
+      person_id: "79100"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -141,15 +145,35 @@ people:
       role: "scenic designer"
       name: "Norris Houghton"
       person_id: "85540"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norris Houghton"
+      person_id: "85540"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
   producers:
     - role: "producer"
       name: "The Producers Theatre"
       person_id: "103880"
+    - role: "Producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
     - role: "stage manager"
+      name: "Michael Chase"
+      person_id: "78534"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
       name: "Michael Chase"
       person_id: "78534"
   orchestra: []
@@ -229,7 +253,7 @@ sources:
 
 # The Sleeping Prince
 
-*Original play · opened 01 November 1956 at the Walter Kerr Theatre, New York*
+*Original play · opened 01 November 1956 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -241,11 +265,12 @@ The Sleeping Prince: An Occasional Fairy Tale is a 1953 play by Terence Rattigan
 | --- | --- |
 | Opened | 1956-11-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-12-22 |
 | Performances | 60 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -276,6 +301,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -286,12 +315,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Redgrave |
 | director | Michael Redgrave |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Scenic Design | Norris Houghton |
 | costume designer | Alvin Colt |
 | scenic designer | Norris Houghton |
 
@@ -299,6 +331,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Morton Gottlieb |
+| Press Representative | Lila Glaser King, Martin Shwartz, Richard Maney |
+| Producer | Gilbert Miller, The Producers Theatre |
 | press representative | Martin Shwartz |
 | producer | The Producers Theatre |
 
@@ -306,6 +341,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Michael Chase |
 | production stage manager | James Gelb |
 | stage manager | Michael Chase |
 
@@ -317,6 +354,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics for "The Coconut Girl" | Vivian Ellis |
+| Music for "The Coconut Girl" | Vivian Ellis |
+| Writer | Terence Rattigan |
 | assistant to mr. colt | Stanley Simmons |
 | assistant to mr. houghton | Klaus Holm |
 | assistant to mr. redgrave | Fred Sadoff |

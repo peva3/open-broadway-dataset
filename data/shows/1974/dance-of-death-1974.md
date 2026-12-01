@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-03-21"
   opening: "1974-04-04"
   closing: "1974-05-05"
 counts:
-  previews: null
+  previews: 13
   performances: 37
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1974-04-04"
       end: "1974-05-05"
@@ -72,7 +72,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Edgar"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Alice"
+      performer: "Betty Miller"
+      person_id: "10739"
+      covers: null
+      start: null
+      end: null
+    - character: "Edgar"
+      performer: "Robert Pastene"
+      person_id: "94642"
+      covers: null
+      start: null
+      end: null
+    - character: "Kurt"
+      performer: "Marco St John"
+      person_id: "72211"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -80,6 +105,10 @@ people:
       role: "director"
       name: "A J Antoon"
       person_id: "229"
+    - department: "direction"
+      role: "Director"
+      name: "AJ Antoon"
+      person_id: "409"
     - department: "design"
       role: "lighting designer"
       name: "Ian Calderon"
@@ -92,6 +121,22 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ian Calderon"
+      person_id: "47902"
+    - department: "design"
+      role: "Miss Caldwell\\'s hair styles designed"
+      name: "Dorman Allison"
+      person_id: "24782"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -99,11 +144,20 @@ people:
     - role: "associate producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
   crew:
     - role: "production stage manager"
       name: "Frank Bayer"
       person_id: "35210"
     - role: "stage manager"
+      name: "John Beven"
+      person_id: "56904"
+    - role: "Production Stage Manager"
+      name: "Frank Bayer"
+      person_id: "35210"
+    - role: "Stage Manager"
       name: "John Beven"
       person_id: "56904"
   orchestra: []
@@ -137,12 +191,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -161,19 +212,20 @@ sources:
 
 # Dance of Death
 
-*Revival play · opened 04 April 1974 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 04 April 1974 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1974-04-04 |
-| Previewed from | — |
+| Previewed from | 1974-03-21 |
+| Previews | 13 |
 | Closed | 1974-05-05 |
 | Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -187,6 +239,7 @@ No pre-Broadway engagement recorded.
 | Alice | Betty Miller |
 | Alice | Zoe Caldwell |
 | Edgar | Robert Pastene |
+| Edgar | Robert Shaw |
 | Edgar | "ii" Robert Shaw |
 | Kurt | Hector Elizondo |
 | Kurt | Marco St John |
@@ -195,7 +248,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice | Betty Miller | Understudy/Swing |
+| Edgar | Robert Pastene | Understudy/Swing |
+| Kurt | Marco St John | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -205,12 +266,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | AJ Antoon |
 | director | A J Antoon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Ian Calderon |
+| Miss Caldwell\'s hair styles designed | Dorman Allison |
+| Scenic Design | Santo Loquasto |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Ian Calderon |
 | scenic designer | Santo Loquasto |
@@ -219,6 +285,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Patricia Carney |
+| General Manager | Robert Kamlot |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Faith Geer |
+| Producer | New York Shakespeare Festival |
 | associate producer | Bernard Gersten |
 | company manager | Patricia Carney |
 | general manager | Robert Kamlot |
@@ -230,6 +301,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Bayer |
+| Stage Manager | John Beven |
 | production stage manager | Frank Bayer |
 | stage manager | John Beven |
 
@@ -241,6 +314,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the Elizabeth Sprigge translation by | AJ Antoon |
+| Production Assistant | Daniel Koetting |
+| Writer | August Strindberg |
 | assistant to miss aldredge | Hilary Rosenfeld |
 | assistant to mr. aronstein | Lawrence Metzler |
 | playwright | August Strindberg |
@@ -264,8 +340,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -273,7 +347,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -44,12 +44,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Peter, Paul &amp; Mary"
+      person_id: "pbp-peterpaulampmary"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "New York Choral Society and Orchestra"
+      person_id: "pbp-newyorkchoralsocietyandorchestra"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "conductor"
+      name: "Robert DeCormier"
+      person_id: "93973"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert DeCormier"
+      person_id: "93973"
+    - department: "music"
+      role: "Choral and Orchestral Arrangements"
       name: "Robert DeCormier"
       person_id: "93973"
     - department: "design"
@@ -60,6 +82,14 @@ people:
       role: "sound designer"
       name: "Robert Mengel"
       person_id: "94535"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Mengel"
+      person_id: "94535"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -67,6 +97,9 @@ people:
     - role: "producer (in association with)"
       name: "Ken Fritz"
       person_id: "63158"
+    - role: "Producer"
+      name: "Music Fair Productions, Inc."
+      person_id: "pbp-musicfairproductionsinc"
   crew:
     - role: "production stage manager"
       name: "Kevin Hickson"
@@ -77,6 +110,15 @@ people:
     - role: "production manager (co - production manager)"
       name: "Shelley Belusar"
       person_id: "99707"
+    - role: "Production Manager"
+      name: "Martha Hertzberg"
+      person_id: "75098"
+    - role: "Co-Production Manager"
+      name: "Shelley Belusar"
+      person_id: "99707"
+    - role: "Production Stage Manager"
+      name: "Kevin Hickson"
+      person_id: "63646"
   orchestra: []
   replacements: []
 box_office:
@@ -140,6 +182,7 @@ sources:
 | --- | --- |
 | Opened | 1989-12-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1989-12-17 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -157,6 +200,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bassist | Dick Kniss |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | New York Choral Society and Orchestra |
+| Performer | Peter, Paul &amp; Mary |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -164,10 +209,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral and Orchestral Arrangements | Robert DeCormier |
+| Conductor | Robert DeCormier |
 | conductor | Robert DeCormier |
 
 ## Direction and Choreography
@@ -178,6 +229,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Marc B Weiss |
+| Sound Design | Robert Mengel |
 | lighting designer | Marc B Weiss |
 | sound designer | Robert Mengel |
 
@@ -185,6 +238,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Dana FX Amendola |
+| General Press Representative | Daniel JP Kellachan |
+| Producer | Music Fair Productions, Inc. |
 | company manager | Dana FX Amendola |
 | general press representative | Daniel JP Kellachan |
 | press associate | Kevin P McAnarney |
@@ -195,6 +251,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Production Manager | Shelley Belusar |
+| Production Manager | Martha Hertzberg |
+| Production Stage Manager | Kevin Hickson |
 | production manager | Martha Hertzberg |
 | production manager (co - production manager) | Shelley Belusar |
 | production stage manager | Kevin Hickson |
@@ -207,6 +266,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Graphics | George Leavitt, Milton Glaser |
+| Produced in Association with | Ken Fritz |
+| Sound Engineer | Dave Tkachuk |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

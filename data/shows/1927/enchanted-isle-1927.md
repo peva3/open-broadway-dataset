@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyric Theatre (Broadway)"
+    - name: "Lyric Theatre"
       city: "New York"
       start: "1927-09-19"
       end: "1927-10-15"
@@ -385,6 +385,14 @@ people:
       role: "musical director"
       name: "Charles Berton"
       person_id: "15977"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles Berton"
+      person_id: "15977"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Charles Berton"
+      person_id: "15977"
     - department: "direction"
       role: "director (staging)"
       name: "Oscar Eagle"
@@ -393,8 +401,28 @@ people:
       role: "choreographer"
       name: "Porta Povitch"
       person_id: "90343"
+    - department: "direction"
+      role: "Staging"
+      name: "Oscar Eagle"
+      person_id: "86217"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jack Connors"
+      person_id: "50155"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Porta Povitch"
+      person_id: "90343"
     - department: "design"
       role: "scenic designer"
+      name: "St Germain"
+      person_id: "100726"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ida Hoyt Chamberlain"
+      person_id: "48031"
+    - department: "design"
+      role: "Scenic Designer"
       name: "St Germain"
       person_id: "100726"
   producers:
@@ -458,7 +486,7 @@ sources:
 
 # Enchanted Isle
 
-*Unknown · opened 19 September 1927 at the Lyric Theatre (Broadway), New York*
+*Unknown · opened 19 September 1927 at the Lyric Theatre, New York*
 
 ## Run
 
@@ -466,11 +494,12 @@ sources:
 | --- | --- |
 | Opened | 1927-09-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-10-15 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyric Theatre (Broadway), New York |
+| Broadway theatre | Lyric Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -537,10 +566,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Charles Berton |
+| Musical Director | Charles Berton |
 | composer (additional music) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical director | Charles Berton |
 
@@ -548,6 +583,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jack Connors, Porta Povitch |
+| Staging | Oscar Eagle |
 | choreographer | Porta Povitch |
 | director (staging) | Oscar Eagle |
 
@@ -555,6 +592,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Ida Hoyt Chamberlain, St Germain |
 | scenic designer | St Germain |
 
 ## Producing and Management
@@ -575,6 +613,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Macheu |
+| Book | Ida Hoyt Chamberlain |
+| Lyrics | Ida Hoyt Chamberlain |
+| Music | Ida Hoyt Chamberlain |
 | bookwriter | Ida Hoyt Chamberlain |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-26"
-  closing: null
+  closing: "1928-03-01"
 counts:
   previews: null
   performances: 173
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1927-10-26"
-      end: null
+      end: "1928-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Captain; The Laborer"
+      performer: "St Clair Bayfield"
+      person_id: "100724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Other Laborer; The Other Policeman"
+      performer: "F Cecil Butler"
+      person_id: "33159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Farmer; The Fellow Convict; The Old Gentleman"
+      performer: "Laurence Hanray"
+      person_id: "65122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Policeman; The Warder"
+      performer: "A. B. I. Imeson"
+      person_id: "pbp-abiimeson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dartmoor Constable; The Other Warder; The Plain Clothes Man"
+      performer: "Edgar B Kent"
+      person_id: "26876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bellringer; The Man in Plus Fours"
+      performer: "Alan Trotter"
+      person_id: "1946"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,7 +206,14 @@ people:
       role: "director (staging)"
       name: "Winthrop Ames"
       person_id: "112050"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Winthrop Ames"
+      person_id: "112050"
+  producers:
+    - role: "Producer"
+      name: "Winthrop Ames"
+      person_id: "112050"
   crew: []
   orchestra: []
   replacements: []
@@ -200,7 +249,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -226,7 +274,7 @@ sources:
 
 # Escape
 
-*Original play · opened 26 October 1927 at the Booth Theatre (Broadway), New York*
+*Original play · opened 26 October 1927 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -240,12 +288,13 @@ The play was made into a film in 1930.
 | --- | --- |
 | Opened | 1927-10-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-01 |
 | Performances | 173 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -259,15 +308,21 @@ No pre-Broadway engagement recorded.
 | Miss Dora | Renee Macredy |
 | Miss Grace | Lois Heatherley |
 | SIster of Shopkeeper | Ruth Vivian |
+| The Bellringer; The Man in Plus Fours | Alan Trotter |
 | The Captain | St Clair Bayfield |
+| The Captain; The Laborer | St Clair Bayfield |
+| The Dartmoor Constable; The Other Warder; The Plain Clothes Man | Edgar B Kent |
 | The Farmer | Laurence Hanray |
+| The Farmer; The Fellow Convict; The Old Gentleman | Laurence Hanray |
 | The Girl of the Town | Henrietta Goodwin |
 | The Little Girl | Geraldine Kay |
 | The Maid | Cyrena Smith |
 | The Man in Plus Fours | Alan Trotter |
+| The Other Laborer; The Other Policeman | F Cecil Butler |
 | The Other Policeman | F Cecil Butler |
 | The Parson | Austin Trevor |
 | The Plain Clothes Man | Edgar B Kent |
+| The Policeman; The Warder | A. B. I. Imeson |
 | The Shingled Lady | Frieda Inescort |
 | The Shopkeeper | J P Wilson |
 | The Warder | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -280,6 +335,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -288,6 +347,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Winthrop Ames |
 | director (staging) | Winthrop Ames |
 
 ## Design
@@ -296,7 +356,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Winthrop Ames |
 
 ## Stage Crew
 
@@ -310,6 +372,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Galsworthy |
 | playwright | John Galsworthy |
 
 ## Box Office
@@ -330,7 +393,6 @@ Former World War I British Army Captain Matt Denant protects a poor prostitute f
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

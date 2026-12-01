@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-11-18"
-  closing: null
+  closing: "1937-11-27"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "46th Street Theatre"
       city: "New York"
       start: "1937-11-18"
-      end: null
+      end: "1937-11-27"
       note: null
   pre_broadway:
     flagged: false
@@ -121,12 +121,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Titus; Dr. Titus"
+      performer: "Thomas Gomez"
+      person_id: "104488"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Halstead Welles"
+      person_id: "42999"
+    - department: "direction"
+      role: "Staging"
       name: "Halstead Welles"
       person_id: "42999"
     - department: "design"
@@ -137,10 +148,24 @@ people:
       role: "costume designer"
       name: "Jean Sutherland"
       person_id: "53768"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jean Sutherland"
+      person_id: "53768"
   producers:
     - role: "producer"
       name: "Sidney Harmon"
       person_id: "100106"
+    - role: "Producer"
+      name: "Sidney Harmon"
+      person_id: "100106"
+    - role: "Producer"
+      name: "T Edward Hambleton"
+      person_id: "102772"
   crew: []
   orchestra: []
   replacements: []
@@ -177,7 +202,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -207,12 +231,13 @@ sources:
 | --- | --- |
 | Opened | 1937-11-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-11-27 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -224,6 +249,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | David Eaton | Richard Paul Spater |
 | Dr. Titus | S Thomas Gomez |
+| Dr. Titus; Dr. Titus | Thomas Gomez |
 | Father Duval | Robert Marzano |
 | Fink | Whitford Kane |
 | Grant Eaton | Ian Keith |
@@ -242,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,12 +280,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Halstead Welles |
 | director (staging) | Halstead Welles |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jean Sutherland |
+| Scenic Design | Donald Oenslager |
 | costume designer | Jean Sutherland |
 | scenic designer | Donald Oenslager |
 
@@ -263,6 +296,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sidney Harmon, T Edward Hambleton |
 | producer | Sidney Harmon |
 
 ## Stage Crew
@@ -277,6 +311,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Stanley Young |
 | playwright | Stanley Young |
 
 ## Box Office
@@ -297,7 +332,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

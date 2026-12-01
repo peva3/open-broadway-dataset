@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-02-08"
-  closing: null
+  closing: "1938-02-26"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1938-02-08"
-      end: null
+      end: "1938-02-26"
       note: null
   pre_broadway:
     flagged: false
@@ -128,12 +128,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Joe"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "direction"
+      role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
     - department: "design"
@@ -144,7 +155,18 @@ people:
       role: "scenic designer"
       name: "Norris Houghton"
       person_id: "85540"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norris Houghton"
+      person_id: "85540"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew: []
   orchestra: []
   replacements: []
@@ -180,7 +202,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -218,12 +239,13 @@ How to Get Tough About It is a 1938 dramatic play by Robert Ardrey.
 | --- | --- |
 | Opened | 1938-02-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-02-26 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -238,6 +260,7 @@ No pre-Broadway engagement recorded.
 | Dan Grimshaw | Myron McCormick |
 | Dokey | George J Lewis |
 | Eldridge | George Nash |
+| Joe | Karl Malden |
 | Joe | Karl Malden |
 | Kitty | Katherine Locke |
 | Mannheim | Hans Hamsa |
@@ -254,6 +277,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,18 +289,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Scenic Design | Norris Houghton |
 | costume designer | Helene Pons |
 | scenic designer | Norris Houghton |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Guthrie McClintic |
 
 ## Stage Crew
 
@@ -287,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert Ardrey |
 | playwright | Robert Ardrey |
 
 ## Box Office
@@ -309,7 +342,6 @@ She has been in love with an amiable thug who promotes himself to labor union ra
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

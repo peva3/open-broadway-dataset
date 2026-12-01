@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-02-21"
   opening: "2002-03-04"
   closing: "2003-02-16"
 counts:
-  previews: null
+  previews: 13
   performances: 400
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2002-03-04"
       end: "2003-02-16"
@@ -128,10 +128,103 @@ people:
       start: null
       end: null
       note: null
+    - character: "Myrrha and others"
+      performer: "Anjali Bhimani"
+      person_id: "5174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Donahue"
+      person_id: "pbp-christopherdonahue"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phaeton and others"
+      performer: "Doug Hara"
+      person_id: "25582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aphrodite and others"
+      performer: "Felicity Jones"
+      person_id: "33591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alycon and others"
+      performer: "Louise Lamson"
+      person_id: "69513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tara Falk"
+      person_id: "103078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orpheus and others"
+      performer: "Erik Lochtefeld"
+      person_id: "31347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eurydice and others"
+      performer: "Mariann Mayberry"
+      person_id: "73265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Therapist and others"
+      performer: "Lisa Tejero"
+      person_id: "68060"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "understudy casting"
       performer: "Tara Rubin Casting"
       person_id: "103089"
+      covers: null
+      start: null
+      end: null
+    - character: "Hermes and others; Phaeton and others"
+      performer: "Mario Campanaro"
+      person_id: "73917"
+      covers: null
+      start: null
+      end: null
+    - character: "Erysichthon and others; Midas and others; Orpheus and others"
+      performer: "Gregory Derelian"
+      person_id: "41959"
+      covers: null
+      start: null
+      end: null
+    - character: "Alycon and others; Aphrodite and others; Therapist and others"
+      performer: "Tara Falk"
+      person_id: "103078"
+      covers: null
+      start: null
+      end: null
+    - character: "Eurydice and others; Myrrha and others"
+      performer: "Julienne Hanzelka Kim"
+      person_id: "61265"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy Casting"
+      performer: "The TRC Company"
+      person_id: "pbp-thetrccompany"
       covers: null
       start: null
       end: null
@@ -146,8 +239,16 @@ people:
       role: "composer (incidental music)"
       name: "Willy Schwarz"
       person_id: "111832"
+    - department: "music"
+      role: "Composer"
+      name: "Willy Schwarz"
+      person_id: "111832"
     - department: "direction"
       role: "director"
+      name: "Mary Zimmerman"
+      person_id: "76358"
+    - department: "direction"
+      role: "Director"
       name: "Mary Zimmerman"
       person_id: "76358"
     - department: "design"
@@ -166,6 +267,42 @@ people:
       role: "lighting designer"
       name: "TJ Gerckens"
       person_id: "102796"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Daniel Ostling"
+      person_id: "21030"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mara Blumenfeld"
+      person_id: "71947"
+    - department: "design"
+      role: "Lighting Design"
+      name: "TJ Gerckens"
+      person_id: "102796"
+    - department: "design"
+      role: "Sound Design"
+      name: "André Pluess"
+      person_id: "4826"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ben Sussman"
+      person_id: "9313"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Brenda Sabata"
+      person_id: "pbp-brendasabata"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah J Holden"
+      person_id: "98740"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jonathan Spencer"
+      person_id: "59203"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ken Travis"
+      person_id: "63239"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -179,6 +316,39 @@ people:
     - role: "producer (in association with)"
       name: "Second Stage Theatre"
       person_id: "99202"
+    - role: "Producer"
+      name: "Roy Gabay"
+      person_id: "96533"
+    - role: "Producer"
+      name: "Robyn Goodman"
+      person_id: "pbp-robyngoodman"
+    - role: "Producer"
+      name: "Allan S. Gordon"
+      person_id: "pbp-allansgordon"
+    - role: "Producer"
+      name: "Elan McAllister"
+      person_id: "pbp-elanmcallister"
+    - role: "Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Sharon Karmazin"
+      person_id: "99530"
+    - role: "Producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Original Producer"
+      name: "Lookingglass Theatre Company"
+      person_id: "68497"
   crew:
     - role: "stage manager"
       name: "Anjali Bidani"
@@ -189,8 +359,27 @@ people:
     - role: "production stage manager"
       name: "Debra A Acquavella"
       person_id: "22721"
+    - role: "Production Stage Manager"
+      name: "Debra A Acquavella"
+      person_id: "22721"
+    - role: "Stage Manager"
+      name: "Anjali Bidani"
+      person_id: "5175"
+    - role: "Sub-Assistant Stage Manager"
+      name: "Brendan Smith"
+      person_id: "12744"
+    - role: "Production Stage Manager"
+      name: "Charles M. Turner III"
+      person_id: "16671"
+    - role: "Stage Manager"
+      name: "Heather Fields"
+      person_id: "44855"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Peter Russo"
+      person_id: "pbp-peterrusso"
+      character: "Hermes and others; Phaeton and others"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-02-24"
@@ -524,11 +713,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -556,7 +742,7 @@ sources:
 
 # Metamorphoses
 
-*Original play · opened 04 March 2002 at the Circle in the Square (Broadway), New York*
+*Original play · opened 04 March 2002 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -568,12 +754,13 @@ It was revived at the Lookingglass Theatre Company in Chicago on 19 September 20
 | Field | Value |
 | --- | --- |
 | Opened | 2002-03-04 |
-| Previewed from | — |
+| Previewed from | 2002-02-21 |
+| Previews | 13 |
 | Closed | 2003-02-16 |
 | Performances | 400 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -585,19 +772,28 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alycon | Louise Lamson |
+| Alycon and others | Louise Lamson |
+| Aphrodite and others | Felicity Jones |
 | Ensemble | Doug Hara |
 | Ensemble | Felicity Jones |
 | Ensemble | Gregory Derelian |
 | Ensemble | Julienne Hanzelka Kim |
 | Erysichthon and others | Chris Kipiniak |
 | Eurydice | Mariann Mayberry |
+| Eurydice and others | Mariann Mayberry |
 | Hermes and others | Kyle Hall |
 | Midas and others | Raymond Fox |
 | Myrrha | Anjali Bhimani |
+| Myrrha and others | Anjali Bhimani |
 | Orpheus | Erik Lochtefeld |
+| Orpheus and others | Erik Lochtefeld |
+| Phaeton and others | Doug Hara |
 | Phaeton and others | Mario Campanaro |
 | Therapist | Tara Falk |
 | Therapist | Lisa Tejero |
+| Therapist and others | Lisa Tejero |
+| Unnamed role | Tara Falk |
+| Unnamed role | Christopher Donahue |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -605,12 +801,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Alycon and others; Aphrodite and others; Therapist and others | Tara Falk | Understudy/Swing |
+| Erysichthon and others; Midas and others; Orpheus and others | Gregory Derelian | Understudy/Swing |
+| Eurydice and others; Myrrha and others | Julienne Hanzelka Kim | Understudy/Swing |
+| Hermes and others; Phaeton and others | Mario Campanaro | Understudy/Swing |
+| Understudy Casting | The TRC Company | Understudy Casting |
 | understudy casting | Tara Rubin Casting | understudy casting |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hermes and others; Phaeton and others | Peter Russo | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Willy Schwarz |
 | composer | Willy Schwartz |
 | composer (incidental music) | Willy Schwarz |
 
@@ -618,12 +826,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Role | Person |
 | --- | --- |
+| Director | Mary Zimmerman |
 | director | Mary Zimmerman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sarah J Holden |
+| Assistant Lighting Designer | Jonathan Spencer |
+| Assistant Set Designer | Brenda Sabata |
+| Assistant Sound Designer | Ken Travis |
+| Costume Design | Mara Blumenfeld |
+| Lighting Design | TJ Gerckens |
+| Scenic Design | Daniel Ostling |
+| Sound Design | André Pluess, Ben Sussman |
 | costume designer | Mara Blumenfeld |
 | lighting designer | TJ Gerckens |
 | scenic designer | Daniel Ostling |
@@ -633,6 +850,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Cheryl Dennis |
+| General Manager | Roy Gabay |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Original Producer | Lookingglass Theatre Company |
+| Press Representative | Don Summa, Tom D'Ambrosio |
+| Producer | Allan S. Gordon, Dede Harris, Elan McAllister, Jane Bergère, Morton Swinsky, Randall L Wreghitt, Robyn Goodman, Roy Gabay, Ruth Hendel, Sharon Karmazin |
 | advertising | Inc. Serino Coyne |
 | company manager | Cheryl Dennis |
 | producer | Randall L Wreghitt |
@@ -643,6 +867,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles M. Turner III, Debra A Acquavella |
+| Stage Manager | Anjali Bidani, Heather Fields |
+| Sub-Assistant Stage Manager | Brendan Smith |
 | production stage manager | Debra A Acquavella |
 | stage manager | Anjali Bidani |
 | sub-assistant stage manager | Brendan Smith |
@@ -655,6 +882,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Orpheus. Eurydice. Hermes." by | Rainer Maria Rilke |
+| "Orpheus. Eurydice. Hermes." translated by | Stephen Mitchell |
+| Based on "Metamorphoses" | Ovid |
+| Based on a translation of Ovid's "Metamorphoses" | David Slavitt |
+| Photographer | Joan Marcus |
+| Produced in Association with | Second Stage Theater |
+| Production Supervisor | Peter Davis, Robert G. Mahon III |
+| Writer | Mary Zimmerman |
 | playwright | Mary Zimmerman |
 | production assistant | Dan Burmester |
 | production photographer | Joan Marcus |
@@ -701,14 +936,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

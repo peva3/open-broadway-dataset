@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-18"
-  closing: null
+  closing: "1927-01-29"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1927-01-18"
-      end: null
+      end: "1927-01-29"
       note: null
   pre_broadway:
     flagged: false
@@ -247,12 +247,99 @@ people:
       start: null
       end: null
       note: null
+    - character: "Beryl Aaron; Lazarus"
+      performer: "Richard Abbott"
+      person_id: "92457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fradil; A Jewish Immigrant"
+      performer: "Mark Adams"
+      person_id: "74554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rebecca; Maid"
+      performer: "Maud Brooks"
+      person_id: "76851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ber Zussman; Sloog; An Italian Immigrant"
+      performer: "Edward Chodorov"
+      person_id: "27765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Miriam; Zmira"
+      performer: "Ruth Chorpenning"
+      person_id: "97099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dixon; First Policeman"
+      performer: "William Frederic"
+      person_id: "110638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deported Man; Secretary"
+      performer: "Charles Adams"
+      person_id: "15880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Mover; Attendant; Second Jewish Immigrant"
+      performer: "Harry Barker"
+      person_id: "43746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Clerk; Inspector"
+      performer: "Gerald Cornell"
+      person_id: "39859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Excluded Man; Second Broker"
+      performer: "John Davis"
+      person_id: "57237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Broker; Second Excluded Man"
+      performer: "Ernest Howard"
+      person_id: "31517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Irish Immigrant Woman; Housekeeper"
+      performer: "Kate Morgan"
+      person_id: "62092"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "Anne Nichols"
+      person_id: "5889"
+    - role: "Producer"
       name: "Anne Nichols"
       person_id: "5889"
   crew: []
@@ -291,7 +378,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -321,12 +407,13 @@ sources:
 | --- | --- |
 | Opened | 1927-01-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-01-29 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -339,17 +426,28 @@ No pre-Broadway engagement recorded.
 | A Fat Immigrant | Vyvyan Dobbie |
 | A Friend of Sam's | Richard Freeman |
 | A German Immigrant Woman | Leah Hanna |
+| A Mover; Attendant; Second Jewish Immigrant | Harry Barker |
 | A Small Boy | George Offerman Jr. |
+| An Irish Immigrant Woman; Housekeeper | Kate Morgan |
 | An Italian Immigrant Woman | Lillian Okun |
 | An Orphan Boy | Charles Walters |
+| Aunt Miriam; Zmira | Ruth Chorpenning |
+| Ber Zussman; Sloog; An Italian Immigrant | Edward Chodorov |
 | Beryl Aaron | Richard Abbott |
+| Beryl Aaron; Lazarus | Richard Abbott |
 | Commissioner | Fred J Fairbanks |
+| Deported Man; Secretary | Charles Adams |
 | Dixon | William Frederic |
+| Dixon; First Policeman | William Frederic |
 | Eli Frankel | Charles MacLean Savage |
 | Esther | Julia Cohn |
 | First Broker | Ernest Howard |
+| First Broker; Second Excluded Man | Ernest Howard |
+| First Clerk; Inspector | Gerald Cornell |
 | First Excluded Man | John Davis |
+| First Excluded Man; Second Broker | John Davis |
 | Fradil | Mark Adams |
+| Fradil; A Jewish Immigrant | Mark Adams |
 | Housekeeper | Kate Morgan |
 | Inspector | Gerald Cornell |
 | Landlord | Will Marsh |
@@ -357,6 +455,7 @@ No pre-Broadway engagement recorded.
 | Moses Rosenfeld | Arthur Hohl |
 | Professor Ranke | Ainsworth Arnold |
 | Rebecca | Maud Brooks |
+| Rebecca; Maid | Maud Brooks |
 | Ruth | Adele Ronson |
 | Sam Abramovitch | Pedro De Cordoba |
 | Sara Abramovitch | Mary Fowler |
@@ -374,6 +473,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -390,6 +493,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Anne Nichols |
 | producer | Anne Nichols |
 
 ## Stage Crew
@@ -404,6 +508,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Charlton Andrews |
+| Writer | Francois Porche |
 | playwright | Francois Porche |
 
 ## Box Office
@@ -424,7 +530,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

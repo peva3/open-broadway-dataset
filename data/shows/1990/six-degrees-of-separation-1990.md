@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-10-30"
   opening: "1990-11-08"
   closing: "1992-01-05"
 counts:
-  previews: null
+  previews: 11
   performances: 485
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1990-11-08"
       end: "1992-01-05"
@@ -177,7 +177,133 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Kelly Bishop"
+      person_id: "63072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patricia Hodges"
+      person_id: "87010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ray Cochran"
+      person_id: "91485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James DuMont"
+      person_id: "pbp-jamesdumont"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Burke"
+      person_id: "21573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie; Policeman"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rex Robbins"
+      person_id: "92332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul McCrane"
+      person_id: "87828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jon Matthews"
+      person_id: "59048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laura Linney"
+      person_id: "64959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Little"
+      person_id: "21998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Colin Mitchell"
+      person_id: "pbp-colinmitchell"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ben; Hustler; Trent"
+      performer: "Ray Cochran"
+      person_id: "91485"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth; Tess"
+      performer: "Catherine Curtin"
+      person_id: "15352"
+      covers: null
+      start: null
+      end: null
+    - character: "Flan; Larkin"
+      performer: "Brian Evers"
+      person_id: "12849"
+      covers: null
+      start: null
+      end: null
+    - character: "Kitty; Ouisa"
+      performer: "Patricia Hodges"
+      person_id: "87010"
+      covers: null
+      start: null
+      end: null
+    - character: "Larkin"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Fine; Geoffrey"
+      performer: "David Little"
+      person_id: "21998"
+      covers: null
+      start: null
+      end: null
+    - character: "Doug; Woody"
+      performer: "Anthony Rapp"
+      person_id: "6248"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -197,6 +323,26 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lori Steinberg"
+      person_id: "68654"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -233,10 +379,56 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair Design"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Stephan Olson"
+      person_id: "101110"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Sharon Sprague"
+      person_id: "99550"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patricia White"
+      person_id: "87126"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Douglas C Petitjean"
+      person_id: "25642"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -247,8 +439,51 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "Sarah Manley"
+      person_id: "98764"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Tracy Crum"
+      person_id: "106066"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "James DuMont"
+      person_id: "pbp-jamesdumont"
+      character: "Ben; Doug; Hustler; Woody"
+    - role: "Replacement Performer"
+      name: "Colin Mitchell"
+      person_id: "pbp-colinmitchell"
+      character: "Ben; Hustler; Rick; Trent"
+    - role: "Replacement Performer"
+      name: "Richard Clarke"
+      person_id: "92600"
+      character: "Detective; Geoffrey"
+    - role: "Replacement Performer"
+      name: "David Eigenberg"
+      person_id: "21697"
+      character: "Doug; Hustler; Woody"
+    - role: "Replacement Performer"
+      name: "Holly Barron"
+      person_id: "pbp-hollybarron"
+      character: "Kitty"
+    - role: "Replacement Performer"
+      name: "Gregory Simmons"
+      person_id: "42011"
+      character: "Paul"
+    - role: "Replacement Performer"
+      name: "David Burke"
+      person_id: "21573"
+      character: "Rick; Trent"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1990-11-04"
@@ -642,11 +877,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -674,7 +906,7 @@ sources:
 
 # Six Degrees Of Separation
 
-*Original play · opened 08 November 1990 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 08 November 1990 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -686,12 +918,13 @@ The concept was originally set out in a 1929 short story by Frigyes Karinthy, in
 | Field | Value |
 | --- | --- |
 | Opened | 1990-11-08 |
-| Previewed from | — |
+| Previewed from | 1990-10-30 |
+| Previews | 11 |
 | Closed | 1992-01-05 |
 | Performances | 485 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -709,6 +942,7 @@ No pre-Broadway engagement recorded.
 | Dr. Fine | Stephen Pearlman |
 | Dr. Fine | David Little |
 | Eddie | Philip LeStrange |
+| Eddie; Policeman | Philip LeStrange |
 | Elizabeth | Catherine Curtin |
 | Elizabeth | Mari Nelson |
 | Flan | John Cunningham |
@@ -722,13 +956,44 @@ No pre-Broadway engagement recorded.
 | Rick | Robert Duncan McNeill |
 | Tess | Robin Morse |
 | Trent | John Cameron Mitchell |
+| Unnamed role | David Burke |
+| Unnamed role | David Little |
+| Unnamed role | Jon Matthews |
+| Unnamed role | Kelly Bishop |
+| Unnamed role | Laura Linney |
+| Unnamed role | Patricia Hodges |
+| Unnamed role | Paul McCrane |
+| Unnamed role | Ray Cochran |
+| Unnamed role | Rex Robbins |
+| Unnamed role | Colin Mitchell |
+| Unnamed role | James DuMont |
 | Woody | Gus Rogerson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben; Hustler; Trent | Ray Cochran | Understudy/Swing |
+| Doug; Woody | Anthony Rapp | Understudy/Swing |
+| Dr. Fine; Geoffrey | David Little | Understudy/Swing |
+| Elizabeth; Tess | Catherine Curtin | Understudy/Swing |
+| Flan; Larkin | Brian Evers | Understudy/Swing |
+| Kitty; Ouisa | Patricia Hodges | Understudy/Swing |
+| Larkin | Philip LeStrange | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben; Doug; Hustler; Woody | James DuMont | Replacement Performer |
+| Ben; Hustler; Rick; Trent | Colin Mitchell | Replacement Performer |
+| Detective; Geoffrey | Richard Clarke | Replacement Performer |
+| Doug; Hustler; Woody | David Eigenberg | Replacement Performer |
+| Kitty | Holly Barron | Replacement Performer |
+| Paul | Gregory Simmons | Replacement Performer |
+| Rick; Trent | David Burke | Replacement Performer |
 
 ## Music
 
@@ -738,6 +1003,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Lori Steinberg |
+| Director | Jerry Zaks |
+| LCT Artistic Director | Gregory Mosher |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | assistant director | Lori Steinberg |
 | director | Jerry Zaks |
 | lct director of development | Hattie K Jutagir |
@@ -747,6 +1017,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Douglas C Petitjean, Patricia White |
+| Assistant Scenic Design | Sharon Sprague |
+| Associate Lighting Design | Michael Lincoln |
+| Associate Scenic Design | Stephan Olson |
+| Costume Design | William Ivey Long |
+| Hair Design | Angela Gari |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Tony Walton |
+| Sound Design | Aural Fixation |
 | assistant costume designer | Patricia White |
 | assistant scenic designer | Sharon Sprague |
 | associate lighting designer | Michael Lincoln |
@@ -761,6 +1040,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Edward J Nelson |
+| LCT Casting | Billy Hopkins, Risa Bramon |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Edward J Nelson |
 | lct casting | Billy Hopkins |
@@ -772,6 +1058,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Steven Beckler, William Dodds |
+| Stage Manager | Sarah Manley, Tracy Crum |
 | lct production manager | Jeff Hamlin |
 | production stage manager | William Dodds |
 | stage manager | Sarah Manley |
@@ -784,6 +1073,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Dramaturg | Anne Cattaneo |
+| Writer | John Guare |
 | lct dramaturg | Anne Cattaneo |
 | playwright | John Guare |
 
@@ -827,14 +1118,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

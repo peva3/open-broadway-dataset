@@ -94,12 +94,27 @@ people:
       role: "director (staging)"
       name: "Eugene O'Sullivan"
       person_id: "32407"
+    - department: "direction"
+      role: "Staging"
+      name: "Eugene O'Sullivan"
+      person_id: "32407"
     - department: "design"
       role: "scenic designer"
       name: "Leo Kerz"
       person_id: "66098"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
   producers:
     - role: "producer"
+      name: "Anthony Parella"
+      person_id: "6230"
+    - role: "Producer"
       name: "Anthony Parella"
       person_id: "6230"
   crew: []
@@ -167,6 +182,7 @@ sources:
 | --- | --- |
 | Opened | 1952-12-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-01-03 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -197,6 +213,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -205,18 +225,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Eugene O'Sullivan |
 | director (staging) | Eugene O'Sullivan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Leo Kerz |
+| Scenic Design | Leo Kerz |
 | scenic designer | Leo Kerz |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Anthony Parella |
 | producer | Anthony Parella |
 
 ## Stage Crew
@@ -231,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert Finch |
 | playwright | Robert Finch |
 
 ## Box Office

@@ -121,16 +121,39 @@ people:
       start: null
       end: null
       note: null
+    - character: "Odin Sturkelson"
+      performer: "Will Lee"
+      person_id: "109996"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "José Ferrer"
+      person_id: "60417"
     - department: "design"
       role: "costume designer"
       name: "Carl Kent"
       person_id: "14318"
     - department: "design"
       role: "lighting designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carl Kent"
+      person_id: "14318"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carl Kent"
+      person_id: "14318"
+    - department: "design"
+      role: "Lighting Design"
       name: "Herbert Brodkin"
       person_id: "46539"
   producers:
@@ -140,6 +163,12 @@ people:
     - role: "producer"
       name: "José Ferrer"
       person_id: "60417"
+    - role: "Producer"
+      name: "José Ferrer"
+      person_id: "60417"
+    - role: "Original Producer"
+      name: "The Experimental Theatre, Inc."
+      person_id: "pbp-theexperimentaltheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -205,6 +234,7 @@ sources:
 | --- | --- |
 | Opened | 1947-03-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-03-16 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -231,6 +261,7 @@ No pre-Broadway engagement recorded.
 | Mr. Torvik | Graham Velsey |
 | Mrs. Ness | Sarah Floyd |
 | Mrs. Torvik | Mary Fletcher |
+| Odin Sturkelson | Will Lee |
 | Odin Sturkelson | William Lee |
 | Pastor Flaten | Paul Ford |
 
@@ -240,18 +271,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | José Ferrer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carl Kent |
+| Lighting Design | Herbert Brodkin |
+| Scenic Design | Carl Kent |
 | costume designer | Carl Kent |
 | lighting designer | Herbert Brodkin |
 
@@ -259,6 +299,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | The Experimental Theatre, Inc. |
+| Producer | José Ferrer |
 | producer | José Ferrer |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -274,6 +316,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Production Under the Sponsorship of | The American National Theatre and Academy |
+| Writer | Tillman Breiseth |
 | playwright | Tillman Breiseth |
 
 ## Box Office

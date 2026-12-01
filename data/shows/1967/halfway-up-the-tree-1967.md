@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-10-30"
   opening: "1967-11-07"
   closing: "1967-12-31"
 counts:
-  previews: null
+  previews: 9
   performances: 63
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,100 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Helga"
+      performer: "Hanne Bork"
+      person_id: "pbp-hannebork"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Fitzbuttress"
+      performer: "Eileen Herlie"
+      person_id: "28760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Vicar"
+      performer: "Graham Jarvis"
+      person_id: "41777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiny Gilliatt-Brown"
+      performer: "William Larsen"
+      person_id: "111041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lesley"
+      performer: "\"Lesley\""
+      person_id: "pbp-lesley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy"
+      performer: "Margaret Linn"
+      person_id: "72530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Sir Mallalieu Fitzbuttress"
+      performer: "Anthony Quayle"
+      person_id: "6243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Basil Utterwood"
+      performer: "John Tillinger"
+      person_id: "58682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert"
+      performer: "Sam Waterston"
+      person_id: "98226"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Helga; Judy"
+      performer: "Barbara Blaire"
+      person_id: "pbp-barbarablaire"
+      covers: null
+      start: null
+      end: null
+    - character: "Helga; Judy"
+      performer: "Kristin Helmore"
+      person_id: "pbp-kristinhelmore"
+      covers: null
+      start: null
+      end: null
+    - character: "Basil Utterwood; Robert"
+      performer: "Franklin Kiser"
+      person_id: "36180"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Fitzbuttress"
+      performer: "June Prud'Homme"
+      person_id: "61491"
+      covers: null
+      start: null
+      end: null
+    - character: "General Sir Mallalieu Fitzbuttress; The Vicar; Tiny Gilliatt-Brown"
+      performer: "Rufus Smith"
+      person_id: "96853"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,10 +180,26 @@ people:
       role: "director"
       name: "Peter Ustinov"
       person_id: "89452"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Ustinov"
+      person_id: "89452"
     - department: "design"
       role: "scenic designer"
       name: "Ralph Hart Stearns"
       person_id: "91079"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Hart Stearns"
+      person_id: "91079"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Hart Stearns"
+      person_id: "91079"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Hart Stearns"
+      person_id: "51626"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -98,8 +207,17 @@ people:
     - role: "associate producer"
       name: "Hildy Parks"
       person_id: "47057"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
   crew:
     - role: "production stage manager"
+      name: "Jake Hamilton"
+      person_id: "51093"
+    - role: "Production Stage Manager"
       name: "Jake Hamilton"
       person_id: "51093"
   orchestra: []
@@ -133,11 +251,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -173,7 +288,8 @@ The play was profiled in the William Goldman book The Season: A Candid Look at B
 | Field | Value |
 | --- | --- |
 | Opened | 1967-11-07 |
-| Previewed from | — |
+| Previewed from | 1967-10-30 |
+| Previews | 9 |
 | Closed | 1967-12-31 |
 | Performances | 63 |
 | Intermissions | 0 |
@@ -189,6 +305,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Basil Utterwood | John Tillinger |
+| General Sir Mallalieu Fitzbuttress | Anthony Quayle |
+| Helga | Hanne Bork |
+| Judy | Margaret Linn |
+| Lady Fitzbuttress | Eileen Herlie |
+| Lesley | "Lesley" |
 | Performer | William Larsen |
 | Performer | Eileen Herlie |
 | Performer | Graham Jarvis |
@@ -196,12 +318,25 @@ No pre-Broadway engagement recorded.
 | Performer | Anthony Quayle |
 | Performer | Margaret Linn |
 | Performer | Sam Waterston |
+| Robert | Sam Waterston |
+| The Vicar | Graham Jarvis |
+| Tiny Gilliatt-Brown | William Larsen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Basil Utterwood; Robert | Franklin Kiser | Understudy/Swing |
+| General Sir Mallalieu Fitzbuttress; The Vicar; Tiny Gilliatt-Brown | Rufus Smith | Understudy/Swing |
+| Helga; Judy | Barbara Blaire | Understudy/Swing |
+| Helga; Judy | Kristin Helmore | Understudy/Swing |
+| Lady Fitzbuttress | June Prud'Homme | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -211,18 +346,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Ustinov |
 | director | Peter Ustinov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Hart Stearns |
+| Lighting Design | Ralph Hart Stearns |
+| Scenic Design | Ralph Hart Stearns |
 | scenic designer | Ralph Hart Stearns |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| Press Representative | David Roggensack, James D Proctor, Ruth Cage |
+| Producer | Alexander H Cohen, Hildy Parks |
 | associate producer | Hildy Parks |
 | general manager | Roy A Somlyo |
 | press representative | David Roggensack |
@@ -232,6 +374,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jake Hamilton |
 | production stage manager | Jake Hamilton |
 
 ## Orchestra
@@ -242,6 +385,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Peter Ustinov |
 | playwright | Peter Ustinov |
 
 ## Box Office
@@ -262,8 +406,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -271,7 +413,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

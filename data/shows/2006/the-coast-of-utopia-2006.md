@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2006-12-21"
       end: "2007-05-13"
@@ -215,6 +215,7 @@ flags:
   - "no-cast"
   - "no-understudies"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -243,7 +244,7 @@ sources:
 
 # The Coast of Utopia
 
-*Original play · opened 21 December 2006 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 21 December 2006 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -258,11 +259,12 @@ The trilogy received its Japanese premiere at Theater Cocoon, Bunkamura in Tokyo
 | --- | --- |
 | Opened | 2006-12-21 |
 | Previewed from | 2006-10-17 |
+| Previews | unknown |
 | Closed | 2007-05-13 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -276,6 +278,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -338,6 +344,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

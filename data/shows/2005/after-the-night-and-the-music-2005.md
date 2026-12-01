@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-04-28"
   opening: "2005-06-01"
   closing: "2005-07-03"
 counts:
-  previews: null
+  previews: 39
   performances: 38
   intermissions: 1
 runtime_minutes: null
@@ -93,7 +93,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Keith"
+      performer: "Joel Blum"
+      person_id: "56565"
+      covers: null
+      start: null
+      end: null
+    - character: "Brittany; Gail"
+      performer: "Joanna Glushak"
+      person_id: "56083"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria; Joanne; Kathleen; Mitzi Grade"
+      performer: "Deirdre Madigan"
+      person_id: "22802"
+      covers: null
+      start: null
+      end: null
+    - character: "Bartender; Another Man; Sherman; Mel; Darryl Grade; Ron"
+      performer: "Peter Marx"
+      person_id: "89322"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,6 +125,10 @@ people:
       role: "composer (original music)"
       name: "John Gromada"
       person_id: "57599"
+    - department: "music"
+      role: "Orchestration"
+      name: "Michael Patterson"
+      person_id: "79053"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -133,6 +161,46 @@ people:
       role: "assistant choreographer"
       name: "Sara Brians"
       person_id: "98609"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Randy Skinner"
+      person_id: "91391"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jeremy Lewit"
+      person_id: "54742"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Sara Brians"
+      person_id: "98609"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jennifer Zaslow"
+      person_id: "54634"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Artistic Production"
+      name: "Michael Bush"
+      person_id: "78508"
     - department: "design"
       role: "associate scenic designer"
       name: "Eric Renschler"
@@ -165,6 +233,46 @@ people:
       role: "assistant costume designer"
       name: "Tracy Christensen"
       person_id: "106065"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "James Milkey"
+      person_id: "51919"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jeremy Lee"
+      person_id: "54741"
   producers:
     - role: "producer (by special arrangement with)"
       name: "Julian Schlossberg"
@@ -172,6 +280,12 @@ people:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
   crew:
     - role: "stage manager"
       name: "Denise Yaney"
@@ -182,6 +296,15 @@ people:
     - role: "mtc production manager"
       name: "Ryan McMahon"
       person_id: "97548"
+    - role: "MTC Production Manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
   replacements: []
 box_office:
@@ -262,11 +385,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -302,7 +422,8 @@ After the Night and the Music is a one-act play in three parts, written by Elain
 | Field | Value |
 | --- | --- |
 | Opened | 2005-06-01 |
-| Previewed from | — |
+| Previewed from | 2005-04-28 |
+| Previews | 39 |
 | Closed | 2005-07-03 |
 | Performances | 38 |
 | Intermissions | 1 |
@@ -332,18 +453,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bartender; Another Man; Sherman; Mel; Darryl Grade; Ron | Peter Marx | Understudy/Swing |
+| Brittany; Gail | Joanna Glushak | Understudy/Swing |
+| Gloria; Joanne; Kathleen; Mitzi Grade | Deirdre Madigan | Understudy/Swing |
+| Keith | Joel Blum | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestration | Michael Patterson |
 | composer (original music) | John Gromada |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Sara Brians |
+| Assistant Director | Jeremy Lewit |
+| Choreographer | Randy Skinner |
+| Director | Daniel Sullivan |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Development | Paige Evans |
+| MTC Director of Artistic Operations | Mandy Greenfield |
+| MTC Director of Artistic Production | Michael Bush |
+| MTC Director of Development | Jennifer Zaslow |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | assistant choreographer | Sara Brians |
 | assistant director | Jeremy Lewit |
 | choreographer | Randy Skinner |
@@ -357,6 +498,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Tracy Christensen |
+| Assistant Lighting Designer | James Milkey |
+| Assistant Scenic Designer | Yoshinori Tanokura |
+| Assistant Sound Designer | Jeremy Lee |
+| Associate Scenic Designer | Eric Renschler |
+| Costume Design | Michael Krass |
+| Lighting Design | Peter Kaczorowski |
+| Original Music and Sound Design | John Gromada |
+| Scenic Design | John Lee Beatty |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Tracy Christensen |
 | assistant lighting designer | James Milkey |
 | assistant sound designer | Jeremy Lee |
@@ -370,6 +521,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis, Nancy Piccione |
+| Company Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Marketing Consultant | TMG - The Marketing Group |
+| Press Representative | Aaron Meier, Chris Boneau, Erika Creagh, Jim Byk |
+| Producer | Manhattan+Theatre+Club |
 | advertising | Inc. Spotco |
 | casting | Nancy Piccione |
 | company manager | Denise Cooper |
@@ -385,6 +545,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Production Manager | Ryan McMahon |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Denise Yaney |
 | mtc production manager | Ryan McMahon |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
@@ -397,6 +560,25 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Another Man | Brian Kerwin |
+| Another Woman | Joanna Glushak |
+| Bartender | Jere Burns |
+| Brittany | Deirdre Madigan |
+| Dance Arrangements | Brad Ross, Randy Skinner, Wayne Barker |
+| Darryl Grade | Jere Burns |
+| Fight Consultant | Brent Langdon |
+| Gail | Jeannie Berlin |
+| Gloria | J Smith Cameron |
+| Joanne | Jeannie Berlin |
+| Kathleen | J Smith Cameron |
+| Keith | Eddie Korbich |
+| Mel | Brian Kerwin |
+| Mitzi Grade | J Smith Cameron |
+| Photographer | Joan Marcus |
+| Playwright | Elaine May |
+| Produced by Special Arrangement with | Julian Schlossberg, Roy Furman |
+| Ron | Brian Kerwin |
+| Sherman | Jere Burns |
 | fight consultant | Brent Langdon |
 | playwright | Elaine May |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -437,14 +619,10 @@ In Swing Time, Mitzi and her husband Darryl are preparing for the imminent arriv
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

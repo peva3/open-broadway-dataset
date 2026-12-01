@@ -576,6 +576,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Novelty Toe Dancers"
+      performer: "The Cochran Twins"
+      person_id: "pbp-thecochrantwins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Efim Vitis"
+      person_id: "28698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roman Von Sternberg Elsky"
+      person_id: "pbp-romanvonsternbergelsky"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "International Acrobatic Dance"
+      performer: "Wantayo"
+      person_id: "pbp-wantayo"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -592,6 +620,14 @@ people:
       role: "composer"
       name: "Shep Camp"
       person_id: "99746"
+    - department: "music"
+      role: "Musical Director"
+      name: "Henry Redfield"
+      person_id: "46339"
+    - department: "music"
+      role: "Choral Work Directed By"
+      name: "Geoffrey O'Hara"
+      person_id: "38214"
     - department: "direction"
       role: "choreographer"
       name: "Benny Rubin"
@@ -600,6 +636,22 @@ people:
       role: "director"
       name: "Lawrence Marston"
       person_id: "65348"
+    - department: "direction"
+      role: "Director"
+      name: "Lawrence Marston"
+      person_id: "65348"
+    - department: "direction"
+      role: "Director"
+      name: "Edwin T Emery"
+      person_id: "28589"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Benny Rubin"
+      person_id: "9503"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Billy Pierce"
+      person_id: "pbp-billypierce"
     - department: "design"
       role: "costume designer"
       name: "Orrin Kelly"
@@ -608,8 +660,19 @@ people:
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Orrin Kelly"
+      person_id: "86170"
   producers:
     - role: "producer"
+      name: "Wally Gluck"
+      person_id: "108875"
+    - role: "Producer"
       name: "Wally Gluck"
       person_id: "108875"
   crew: []
@@ -677,6 +740,7 @@ sources:
 | --- | --- |
 | Opened | 1927-09-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-09-24 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -712,6 +776,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Cyril Joyce |
 | Ensemble | Albert Carties |
 | Ensemble | Dorothy Lyons |
+| Ensemble | Efim Vitis |
 | Ensemble | Efin Vitis |
 | Ensemble | Alfred Cortez |
 | Ensemble | Elizabeth Crandall |
@@ -756,14 +821,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bernice Plante |
 | Ensemble | Serge Vinogradoff |
 | Ensemble | Shirley Lyons |
+| Ensemble | Roman Von Sternberg Elsky |
 | Gyp | Lew Christy |
 | Hon. Comm. of Captain Everett's Company | Harry Donaghy |
+| International Acrobatic Dance | Wantayo |
 | Izzy Press | Benny Rubin |
 | Jean Marie Alphonse Bettincourt | Paul Doucet |
 | June Love | Beryl Halley |
 | Lieutenant Turner | Geoffrey O'Hara |
 | Nita | Julie Kelety |
 | Novelty Toe Dancers | Cochran Twins |
+| Novelty Toe Dancers | The Cochran Twins |
 | Orderly | George Rogers |
 | Pierre Lafarge | Albert Froome |
 | Red | Henry Jockin |
@@ -777,10 +845,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Work Directed By | Geoffrey O'Hara |
+| Musical Director | Henry Redfield |
 | composer | Shep Camp |
 | lyricist | Harry B Smith |
 | musical director | Henry Redfield |
@@ -789,6 +863,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Benny Rubin, Billy Pierce |
+| Director | Edwin T Emery, Lawrence Marston |
 | choreographer | Benny Rubin |
 | director | Lawrence Marston |
 
@@ -796,6 +872,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Orrin Kelly |
+| Scenic Designer | P Dodd Ackerman |
 | costume designer | Orrin Kelly |
 | scenic designer | P Dodd Ackerman |
 
@@ -803,6 +881,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Wally Gluck |
 | producer | Wally Gluck |
 
 ## Stage Crew
@@ -815,7 +894,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Frank Dupree, Harry B Smith |
+| Entire Production Under the Supervision of | Wally Gluck |
+| Featuring Songs | Gordon Johnstone, Joe Brandfon |
+| Lyrics | Frank Dupree, Harry B Smith |
+| Music | Shep Camp |
 
 ## Box Office
 

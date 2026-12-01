@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2024-02-10"
   opening: "2024-03-14"
   closing: "2024-12-15"
 counts:
@@ -29,14 +29,461 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Older Allie"
+      performer: "Maryann Plunkett"
+      person_id: "76377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Older Noah"
+      performer: "Dorian Harewood"
+      person_id: "24599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Middle Allie"
+      performer: "Joy Woods"
+      person_id: "pbp-joywoods"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aisha Jackson"
+      person_id: "1513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Middle Noah"
+      performer: "Ryan Vasquez"
+      person_id: "97569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Younger Allie"
+      performer: "Jordan Tyson"
+      person_id: "pbp-jordantyson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Younger Noah"
+      performer: "John Cardoza"
+      person_id: "57076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Benji Santiago"
+      person_id: "pbp-benjisantiago"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother; Nurse Lori"
+      performer: "Andrea Burns"
+      person_id: "4567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny; Fin"
+      performer: "Carson Stewart"
+      person_id: "pbp-carsonstewart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Joanna; Others"
+      performer: "Yassmin Alers"
+      person_id: "112245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lon; Others"
+      performer: "Chase Del Rey"
+      person_id: "pbp-chasedelrey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah; Granddaughter; Others"
+      performer: "Hillary Fisher"
+      person_id: "pbp-hillaryfisher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgie; Concierge; Others"
+      performer: "Dorcas Leung"
+      person_id: "pbp-dorcasleung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father; Son; Others"
+      performer: "Charles E Wallace"
+      person_id: "16238"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Middle Noah; Johnny/Fin"
+      performer: "Alex Benoit"
+      person_id: "pbp-alexbenoit"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Anna Zavelson"
+      person_id: "pbp-annazavelson"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Older Noah"
+      performer: "Jerome Harmann-Hardeman"
+      person_id: "pbp-jeromeharmannhardeman"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Mother/Nurse Lori; Older Allie"
+      performer: "Happy McPartlin"
+      person_id: "pbp-happymcpartlin"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Younger Allie"
+      performer: "Juliette Ojeda"
+      person_id: "pbp-julietteojeda"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Middle Allie"
+      performer: "Kim Onah"
+      person_id: "pbp-kimonah"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Younger Noah; Johnny/Fin"
+      performer: "Charlie Webb"
+      person_id: "pbp-charliewebb"
+      covers: null
+      start: null
+      end: null
+    - character: "Older Allie; Mother/Nurse Lori"
+      performer: "Yassmin Alers"
+      person_id: "112245"
+      covers: null
+      start: null
+      end: null
+    - character: "Middle Noah"
+      performer: "Chase Del Rey"
+      person_id: "pbp-chasedelrey"
+      covers: null
+      start: null
+      end: null
+    - character: "Middle Allie; Younger Allie"
+      performer: "Hillary Fisher"
+      person_id: "pbp-hillaryfisher"
+      covers: null
+      start: null
+      end: null
+    - character: "Younger Allie"
+      performer: "Dorcas Leung"
+      person_id: "pbp-dorcasleung"
+      covers: null
+      start: null
+      end: null
+    - character: "Younger Noah"
+      performer: "Carson Stewart"
+      person_id: "pbp-carsonstewart"
+      covers: null
+      start: null
+      end: null
+    - character: "Older Noah"
+      performer: "Charles E Wallace"
+      person_id: "16238"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Geoffrey Ko"
+      person_id: "pbp-geoffreyko"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Alex “Goldie” Golden"
+      person_id: "pbp-alexgoldiegolden"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Carmel Dean"
+      person_id: "14595"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Carmel Dean"
+      person_id: "14595"
+    - department: "music"
+      role: "Music Director"
+      name: "Geoffrey Ko"
+      person_id: "pbp-geoffreyko"
+    - department: "music"
+      role: "Orchestrations"
+      name: "John Clancy"
+      person_id: "57126"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Greif"
+      person_id: "78731"
+    - department: "direction"
+      role: "Director"
+      name: "Schele Williams"
+      person_id: "98907"
+    - department: "direction"
+      role: "Choreography"
+      name: "Katie Spelman"
+      person_id: "pbp-katiespelman"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Asmeret Ghebremichael"
+      person_id: "7506"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Amy Taylor Rosenblum"
+      person_id: "pbp-amytaylorrosenblum"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Emily Madigan"
+      person_id: "pbp-emilymadigan"
+    - department: "direction"
+      role: "Intimacy Director"
+      name: "Claire Warden"
+      person_id: "18422"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paloma Young"
+      person_id: "86588"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Projection Design"
+      name: "Lucy Mackinnon"
+      person_id: "70034"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Mia Neal"
+      person_id: "pbp-mianeal"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Kirk Cambridge-Del Pesche"
+      person_id: "pbp-kirkcambridgedelpesche"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Matthew Buttrey"
+      person_id: "pbp-matthewbuttrey"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Annie Le"
+      person_id: "pbp-anniele"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Kitty Cassetti"
+      person_id: "pbp-kittycassetti"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Hyman"
+      person_id: "21873"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Wilburn Bonnell"
+      person_id: "109849"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Erica Lauren Maholmes"
+      person_id: "pbp-ericalaurenmaholmes"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Kameron Neal"
+      person_id: "pbp-kameronneal"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Daniel Lundberg"
+      person_id: "pbp-daniellundberg"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jamie Davis"
+      person_id: "pbp-jamiedavis"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Mark Bailey Capalbo"
+      person_id: "pbp-markbaileycapalbo"
+  producers:
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Kurt Deutsch"
+      person_id: "pbp-kurtdeutsch"
+    - role: "Producer"
+      name: "Jamie Wilson"
+      person_id: "pbp-jamiewilson"
+    - role: "Producer"
+      name: "Gavin Kalin"
+      person_id: "pbp-gavinkalin"
+    - role: "Producer"
+      name: "Stella La Rue"
+      person_id: "pbp-stellalarue"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Nederlander Productions, Inc"
+      person_id: "pbp-nederlanderproductionsinc"
+    - role: "Producer"
+      name: "LAMS Productions, Inc."
+      person_id: "pbp-lamsproductionsinc"
+    - role: "Producer"
+      name: "Nicole Eisenberg"
+      person_id: "pbp-nicoleeisenberg"
+    - role: "Producer"
+      name: "Betsy Dollinger"
+      person_id: "pbp-betsydollinger"
+    - role: "Producer"
+      name: "Endeavor Content"
+      person_id: "pbp-endeavorcontent"
+    - role: "Producer"
+      name: "Sing Out, Louise! Productions"
+      person_id: "pbp-singoutlouiseproductions"
+    - role: "Producer"
+      name: "Timothy Laczynski"
+      person_id: "pbp-timothylaczynski"
+    - role: "Producer"
+      name: "Scott Abrams/Jonathan Corr/Leslie Mayer"
+      person_id: "pbp-scottabramsjonathancorrlesliemayer"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Emily Bock/Pam &amp; Stephen Della Pietra"
+      person_id: "pbp-emilybockpamampstephendellapietra"
+    - role: "Producer"
+      name: "EST Productions/LTD Productions"
+      person_id: "pbp-estproductionsltdproductions"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "Lucas McMahon"
+      person_id: "69742"
+    - role: "Co-Producer"
+      name: "Jack Eidson"
+      person_id: "pbp-jackeidson"
+    - role: "Associate Producer"
+      name: "Warner Brothers Theatre Ventures"
+      person_id: "pbp-warnerbrotherstheatreventures"
+    - role: "Associate Producer"
+      name: "Marvet Britto"
+      person_id: "75453"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Victoria Navarro"
+      person_id: "pbp-victorianavarro"
+    - role: "Stage Manager"
+      name: "Kelly Stillwell"
+      person_id: "63109"
+    - role: "Assistant Stage Manager"
+      name: "Derric Nolte"
+      person_id: "23152"
+    - role: "Production Props Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+    - role: "Production Props Supervisor"
+      name: "JR Goodman"
+      person_id: "pbp-jrgoodman"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Geoffrey Ko"
+      person_id: "pbp-geoffreyko"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Julie Pacheco"
+      person_id: "pbp-juliepacheco"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Shane Shanahan"
+      person_id: "pbp-shaneshanahan"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Marc Copely"
+      person_id: "pbp-marccopely"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Hidayat Honari"
+      person_id: "pbp-hidayathonari"
+      chair: null
+    - instrument: "Harp"
+      performer: "Lynette Wardle"
+      person_id: "pbp-lynettewardle"
+      chair: null
+    - instrument: "Violin/Concertmaster"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Viola"
+      performer: "Orlando Wells"
+      person_id: "86155"
+      chair: null
+    - instrument: "Cello"
+      performer: "Emily Brausa"
+      person_id: "pbp-emilybrausa"
+      chair: null
+    - instrument: "Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Justin Vance"
+      person_id: "pbp-justinvance"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Dan Hartington"
+      person_id: "pbp-danhartington"
+      chair: null
+    - instrument: "Viola"
+      performer: "Entela Barci"
+      person_id: "pbp-entelabarci"
+      chair: null
+    - instrument: "Bass"
+      performer: "Sean Murphy"
+      person_id: "99158"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -308,7 +755,7 @@ awards:
     result: "nominated"
     recipient: "Dorian Harewood"
     recipient_type: "person"
-    person_id: null
+    person_id: "24599"
     productions:
       - "The Notebook"
     production_ids:
@@ -323,7 +770,7 @@ awards:
     result: "nominated"
     recipient: "Maryann Plunkett"
     recipient_type: "person"
-    person_id: null
+    person_id: "76377"
     productions:
       - "The Notebook"
     production_ids:
@@ -337,17 +784,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -376,7 +816,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2024-03-14 |
-| Previewed from | — |
+| Previewed from | 2024-02-10 |
+| Previews | unknown |
 | Closed | 2024-12-15 |
 | Performances | 317 |
 | Intermissions | unknown |
@@ -390,39 +831,151 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Father; Son; Others | Charles E Wallace |
+| Georgie; Concierge; Others | Dorcas Leung |
+| Johnny; Fin | Carson Stewart |
+| Lon; Others | Chase Del Rey |
+| Middle Allie | Joy Woods |
+| Middle Noah | Ryan Vasquez |
+| Mother; Nurse Lori | Andrea Burns |
+| Nurse Joanna; Others | Yassmin Alers |
+| Older Allie | Maryann Plunkett |
+| Older Noah | Dorian Harewood |
+| Sarah; Granddaughter; Others | Hillary Fisher |
+| Unnamed role | Aisha Jackson |
+| Unnamed role | Benji Santiago |
+| Younger Allie | Jordan Tyson |
+| Younger Noah | John Cardoza |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Middle Allie; Younger Allie | Hillary Fisher | Understudy/Swing |
+| Middle Noah | Chase Del Rey | Understudy/Swing |
+| Older Allie; Mother/Nurse Lori | Yassmin Alers | Understudy/Swing |
+| Older Noah | Charles E Wallace | Understudy/Swing |
+| Swing; Middle Allie | Kim Onah | Understudy/Swing |
+| Swing; Middle Noah; Johnny/Fin | Alex Benoit | Understudy/Swing |
+| Swing; Mother/Nurse Lori; Older Allie | Happy McPartlin | Understudy/Swing |
+| Swing; Older Noah | Jerome Harmann-Hardeman | Understudy/Swing |
+| Swing; Younger Allie | Juliette Ojeda | Understudy/Swing |
+| Swing; Younger Noah; Johnny/Fin | Charlie Webb | Understudy/Swing |
+| Understudy/Swing | Anna Zavelson | Understudy/Swing |
+| Younger Allie | Dorcas Leung | Understudy/Swing |
+| Younger Noah | Carson Stewart | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Conductor | Alex “Goldie” Golden |
+| Conductor | Geoffrey Ko |
+| Music Director | Geoffrey Ko |
+| Music Supervisor | Carmel Dean |
+| Orchestrations | Carmel Dean, John Clancy |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Director | Amy Taylor Rosenblum |
+| Associate Choreographer | Emily Madigan |
+| Associate Director | Asmeret Ghebremichael |
+| Choreography | Katie Spelman |
+| Director | Michael Greif, Schele Williams |
+| Intimacy Director | Claire Warden |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | David Hyman, Kitty Cassetti |
+| Assistant Lighting Designer | Erica Lauren Maholmes |
+| Assistant Sound Designer | Jamie Davis |
+| Associate Costume Designer | Annie Le |
+| Associate Hair Designer | Mark Bailey Capalbo |
+| Associate Lighting Designer | Wilburn Bonnell |
+| Associate Projection Designer | Kameron Neal |
+| Associate Scenic Designer | Matthew Buttrey |
+| Associate Sound Designer | Daniel Lundberg |
+| Costume Design | Paloma Young |
+| Hair & Wig Design | Mia Neal |
+| Lighting Design | Ben Stanton |
+| Makeup Design | Kirk Cambridge-Del Pesche |
+| Projection Design | Lucy Mackinnon |
+| Scenic Design | Brett J Banakis, David Zinn |
+| Sound Design | Nevin Steinberg |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | The Pekoe Group |
+| Assistant Company Manager | Hannah DelMonte, Kelley Ho |
+| Associate Company Manager | Eric Rothstein |
+| Associate Producer | Marvet Britto, Warner Brothers Theatre Ventures |
+| Casting | Patrick Goodwin, The Telsey Office |
+| Chicago Casting | Bob Mason |
+| Co-Producer | Jack Eidson |
+| Company Manager | Eric Rothstein, Michelle Tamagawa |
+| General Manager | Ashley Berman, John E Gendron, Theater Matters |
+| General Press Representative | Aperture Public Relations |
+| Marketing | The Pekoe Group |
+| Press Representative | Adrian Bryan Brown, Colleen Donahue, Michelle Farabaugh |
+| Producer | Betsy Dollinger, Bob Boyett, EST Productions/LTD Productions, Emily Bock/Pam &amp; Stephen Della Pietra, Endeavor Content, Gavin Kalin, Hunter Arnold, Independent Presenters Network, Jamie Wilson, Kevin McCollum, Kurt Deutsch, LAMS Productions, Inc., Lucas McMahon, Nederlander Productions, Inc, Nicole Eisenberg, Roy Furman, Scott Abrams/Jonathan Corr/Leslie Mayer, Sing Out, Louise! Productions, Stella La Rue, Timothy Laczynski |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Derric Nolte |
+| Production Props Supervisor | JR Goodman, Ray Wetmore |
+| Production Stage Manager | Victoria Navarro |
+| Stage Manager | Kelly Stillwell |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Peter Donovan, Sean Murphy |
+| Cello | Emily Brausa |
+| Guitar | Dan Hartington, Hidayat Honari, Marc Copely |
+| Harp | Lynette Wardle |
+| Keyboard | Geoffrey Ko |
+| Percussion | Shane Shanahan |
+| Reeds | Julie Pacheco, Justin Vance |
+| Viola | Entela Barci, Orlando Wells |
+| Violin/Concertmaster | Sylvia D'Avanzo |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Arrangements | Carmel Dean, Ingrid Michaelson |
+| Based on the novel by | Nicholas Sparks |
+| Book | Bekah Brunstetter |
+| Dance Captain | Alex Benoit |
+| Digital Media | ARTHOUSE |
+| Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
+| Lyrics | Ingrid Michaelson |
+| Mainbrain/Ableton | Chris Petti |
+| Music | Ingrid Michaelson |
+| Music Coordinator | Kimberlee Wertz |
+| Music Preparation | 7th Avenue Music Service, Megan Sperger, Russell Bartmus |
+| Originating Theater | Chicago Shakespeare Theater |
+| Production Management | Hudson Theatrical Associates |
+| Production Photographer | Julieta Cervantes |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Vocal Coach | Roberta Duchak |
 
 ## Box Office
 
@@ -463,18 +1016,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

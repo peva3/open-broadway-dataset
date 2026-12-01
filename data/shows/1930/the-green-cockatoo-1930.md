@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-06"
-  closing: null
+  closing: "1930-10-23"
 counts:
   previews: null
   performances: 0
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1930-10-06"
-      end: null
+      end: "1930-10-23"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Grain"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,6 +185,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -213,7 +223,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -251,12 +260,13 @@ The Green Cockatoo (German: Der grüne Kakadu) is a one act grotesque by Arthur 
 | --- | --- |
 | Opened | 1930-10-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-10-23 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -272,6 +282,7 @@ No pre-Broadway engagement recorded.
 | Flipotte | Sala Staw |
 | Francois | Harold Moulton |
 | Grain | Meredith |
+| Grain | Burgess Meredith |
 | Grasset | J Edward Bromberg |
 | Guillaume | Sayre Crawley |
 | Henri | Jacob Ben Ami |
@@ -293,6 +304,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -309,6 +324,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Civic Repertory Theatre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -323,6 +339,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Schnitzler |
 | playwright | Arthur Schnitzler |
 
 ## Box Office
@@ -343,7 +360,6 @@ Paris 1789: Prospère, a former theatre director, runs a dive called "The Green 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

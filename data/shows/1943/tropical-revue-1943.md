@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1943-09-19"
-  closing: null
+  closing: "1943-11-15"
 counts:
   previews: null
   performances: 0
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1943-09-19"
-      end: null
+      end: "1943-11-15"
       note: null
   pre_broadway:
     flagged: false
@@ -150,12 +150,27 @@ people:
       role: "choreographer"
       name: "Katherine Dunham"
       person_id: "62242"
+    - department: "direction"
+      role: "Director"
+      name: "Katherine Dunham"
+      person_id: "62242"
+    - department: "direction"
+      role: "Choreography"
+      name: "Katherine Dunham"
+      person_id: "62242"
     - department: "design"
       role: "costume designer"
       name: "John Pratt"
       person_id: "58360"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Pratt"
+      person_id: "58360"
   producers:
     - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
       name: "S Hurok"
       person_id: "97617"
   crew: []
@@ -169,6 +184,22 @@ people:
       person_id: "14138"
       chair: null
     - instrument: "second piano"
+      performer: "Raul Barragan"
+      person_id: "91445"
+      chair: null
+    - instrument: "Drums"
+      performer: "Gaucho Vanderhans"
+      person_id: "pbp-gauchovanderhans"
+      chair: null
+    - instrument: "Drums"
+      performer: "Candido Vicenty"
+      person_id: "14138"
+      chair: null
+    - instrument: "First Piano"
+      performer: "Albert Arkuss"
+      person_id: "2005"
+      chair: null
+    - instrument: "Second Piano"
       performer: "Raul Barragan"
       person_id: "91445"
       chair: null
@@ -206,7 +237,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
@@ -235,12 +265,13 @@ sources:
 | --- | --- |
 | Opened | 1943-09-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1943-11-15 |
 | Performances | unknown |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -273,6 +304,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -281,18 +316,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Katherine Dunham |
+| Director | Katherine Dunham |
 | choreographer | Katherine Dunham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Pratt |
 | costume designer | John Pratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | S Hurok |
 | producer | S Hurok |
 
 ## Stage Crew
@@ -303,6 +342,9 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Drums | Candido Vicenty, Gaucho Vanderhans |
+| First Piano | Albert Arkuss |
+| Second Piano | Raul Barragan |
 | drums | Candido Vicenty |
 | first piano | Albert Arkuss |
 | second piano | Raul Barragan |
@@ -329,7 +371,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-11-14"
-  closing: null
+  closing: "1932-11-30"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1932-11-14"
-      end: null
+      end: "1932-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -317,6 +317,167 @@ people:
       start: null
       end: null
       note: null
+    - character: "Servant"
+      performer: "Mr. Hampshire"
+      person_id: "pbp-mrhampshire"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Miss Johnson"
+      person_id: "pbp-missjohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassandra Austen"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Miss Relda"
+      person_id: "pbp-missrelda"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "M. Scourby"
+      person_id: "pbp-mscourby"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Austen"
+      performer: "Beatrice Terry"
+      person_id: "8899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mr. Ballantyne"
+      person_id: "pbp-mrballantyne"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Miss Beck"
+      person_id: "pbp-missbeck"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Mr. Bissel"
+      person_id: "pbp-mrbissel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Mr. Bower"
+      person_id: "pbp-mrbower"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Miss Campbell"
+      person_id: "pbp-misscampbell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mr. Cotsworth"
+      person_id: "pbp-mrcotsworth"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Miss Crosby"
+      person_id: "pbp-misscrosby"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Miss Dare"
+      person_id: "pbp-missdare"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Miss Goodman"
+      person_id: "pbp-missgoodman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Miss Hare"
+      person_id: "pbp-misshare"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Mr. Jacobson"
+      person_id: "pbp-mrjacobson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mr. Marks"
+      person_id: "pbp-mrmarks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Miss Pleadwell"
+      person_id: "pbp-misspleadwell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Mr. Pollock"
+      person_id: "pbp-mrpollock"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Mr. Sacks"
+      person_id: "pbp-mrsacks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Mr. Valentis"
+      person_id: "pbp-mrvalentis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mr. Wilkes"
+      person_id: "pbp-mrwilkes"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -325,7 +486,14 @@ people:
       role: "director (staging)"
       name: "Eva Le Gallienne"
       person_id: "32623"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Eva LeGallienne"
+      person_id: "32624"
+  producers:
+    - role: "Producer"
+      name: "Eva LeGallienne"
+      person_id: "32624"
   crew: []
   orchestra: []
   replacements: []
@@ -362,7 +530,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -392,12 +559,13 @@ sources:
 | --- | --- |
 | Opened | 1932-11-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-11-30 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -408,6 +576,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Cassandra Austen | Eva Le Gallienne |
+| Cassandra Austen | Eva LeGallienne |
 | Charles Powlett | Harold Moulton |
 | Dancer | Beck |
 | Dancer | Campbell |
@@ -418,6 +587,15 @@ No pre-Broadway engagement recorded.
 | Dancer | Cotsworth |
 | Dancer | Marks |
 | Dancer | Wilkes |
+| Dancer | Miss Beck |
+| Dancer | Miss Campbell |
+| Dancer | Miss Crosby |
+| Dancer | Miss Dare |
+| Dancer | Miss Goodman |
+| Dancer | Mr. Ballantyne |
+| Dancer | Mr. Cotsworth |
+| Dancer | Mr. Marks |
+| Dancer | Mr. Wilkes |
 | David Garrick | Joseph Kramm |
 | Dr. Samuel Johnson | Howard Da Silva |
 | Guest | M Leonard |
@@ -429,6 +607,14 @@ No pre-Broadway engagement recorded.
 | Guest | Pollock |
 | Guest | Sacks |
 | Guest | Valentis |
+| Guest | Miss Hare |
+| Guest | Miss Pleadwell |
+| Guest | Mr. Bissel |
+| Guest | Mr. Bower |
+| Guest | Mr. Jacobson |
+| Guest | Mr. Pollock |
+| Guest | Mr. Sacks |
+| Guest | Mr. Valentis |
 | Henry Austen | Richard Waring |
 | Hickson | David Turk |
 | James Austen | Donald Cameron |
@@ -438,14 +624,19 @@ No pre-Broadway engagement recorded.
 | Joshua Reynolds | Paul Leyssac |
 | Maid | Johnson |
 | Maid | Relda |
+| Maid | Miss Johnson |
+| Maid | Miss Relda |
 | Mary Russel Mitford | Ruth Russell |
 | Milliner | Beatrice De Neergaard |
 | Mr. Edgeworth | Walter Beck |
+| Mrs. Austen | Beatrice Terry |
 | Mrs. Austen | "ii" Beatrice Terry |
 | Mrs. Mitford | Margaret Love |
 | Mrs. Powlett | Leona Roberts |
 | Servant | Hampshire |
 | Servant | Scourby |
+| Servant | Mr. Hampshire |
+| Servant | M. Scourby |
 | Sir John Evelyn | Joseph Schildkraut |
 | Tom Lefroy | Robert F Ross |
 
@@ -455,6 +646,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -463,6 +658,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Eva LeGallienne |
 | director (staging) | Eva Le Gallienne |
 
 ## Design
@@ -471,7 +667,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Eva LeGallienne |
 
 ## Stage Crew
 
@@ -485,6 +683,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eleanor Holmes Hinkley |
 | playwright | Eleanor Holmes Hinkley |
 
 ## Box Office
@@ -505,7 +704,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

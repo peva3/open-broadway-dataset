@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-02-11"
   opening: "1972-02-21"
   closing: "1972-03-04"
 counts:
-  previews: null
+  previews: 12
   performances: 16
   intermissions: 0
 runtime_minutes: null
@@ -149,12 +149,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Edward Herrmann"
+      person_id: "27968"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bob Rettie (Job); Milkman"
+      performer: "Peter Alzado"
+      person_id: "88998"
+      covers: null
+      start: null
+      end: null
+    - character: "Kathy; Ruth; Shelly"
+      performer: "Gretchen Corbett"
+      person_id: "42061"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Willis; Uncle Murry"
+      performer: "George Curley"
+      person_id: "38561"
+      covers: null
+      start: null
+      end: null
+    - character: "Bream; Mr. Willis; Ralph"
+      performer: "Ron McLarty"
+      person_id: "95650"
+      covers: null
+      start: null
+      end: null
+    - character: "Cootie (Mel); Dick; Effing"
+      performer: "Donegan Smith"
+      person_id: "24418"
+      covers: null
+      start: null
+      end: null
+    - character: "Cootie's Father; Mike; Norman"
+      performer: "Michael Tucker"
+      person_id: "79243"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Director"
       name: "Alan Schneider"
       person_id: "1926"
     - department: "design"
@@ -169,6 +216,18 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Marjorie Slaiman"
+      person_id: "74494"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -185,11 +244,23 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "stage manager"
+      name: "George Curley"
+      person_id: "38561"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
       name: "George Curley"
       person_id: "38561"
   orchestra: []
@@ -238,11 +309,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -279,7 +347,8 @@ Moonchildren (originally titled Cancer) is a play by Brooklyn-based playwright M
 | Field | Value |
 | --- | --- |
 | Opened | 1972-02-21 |
-| Previewed from | — |
+| Previewed from | 1972-02-11 |
+| Previews | 12 |
 | Closed | 1972-03-04 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -307,6 +376,7 @@ No pre-Broadway engagement recorded.
 | Milkman | Michael Tucker |
 | Mr. Willis | Robert Prosky |
 | Norman | Christopher Guest |
+| Performer | Edward Herrmann |
 | Ralph | Donegan Smith |
 | Ruth | Maureen Anderman |
 | Shelly | Cara Duff MacCormick |
@@ -317,7 +387,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bob Rettie (Job); Milkman | Peter Alzado | Understudy/Swing |
+| Bream; Mr. Willis; Ralph | Ron McLarty | Understudy/Swing |
+| Cootie (Mel); Dick; Effing | Donegan Smith | Understudy/Swing |
+| Cootie's Father; Mike; Norman | Michael Tucker | Understudy/Swing |
+| Kathy; Ruth; Shelly | Gretchen Corbett | Understudy/Swing |
+| Mr. Willis; Uncle Murry | George Curley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -327,12 +408,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Marjorie Slaiman |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | William Ritman |
 | costume designer | Marjorie Slaiman |
 | lighting designer | Martin Aronstein |
 | scenic designer | William Ritman |
@@ -341,6 +426,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Liff |
+| Press Representative | Harvey B Sabinson, Lee Solters, Marilynn LeVine |
+| Producer | David Merrick |
 | associate producer | Samuel Liff |
 | press representative | Lee Solters |
 | producer | David Merrick |
@@ -352,6 +440,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | George Curley |
 | production stage manager | Alan Hall |
 | stage manager | George Curley |
 
@@ -363,6 +453,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | Martin Rosen |
+| Produced in association with | Byron Goldman, Max J. Brown |
+| Writer | Michael Weller |
 | playwright | Michael Weller |
 
 ## Box Office
@@ -389,15 +482,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

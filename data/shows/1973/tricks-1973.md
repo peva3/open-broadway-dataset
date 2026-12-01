@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-01-03"
   opening: "1973-01-08"
   closing: "1973-01-13"
 counts:
@@ -177,7 +177,56 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Geronte"
+      performer: "Thomas Toner"
+      person_id: "104776"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Scapin; Sylvestre"
+      performer: "Eric Tavares"
+      person_id: "31265"
+      covers: null
+      start: null
+      end: null
+    - character: "Hyacinthe; Property Mistress"
+      performer: "Susan Dyas"
+      person_id: "102076"
+      covers: null
+      start: null
+      end: null
+    - character: "Carmella; Isabella; Pantanella"
+      performer: "Vicki Frederick"
+      person_id: "107097"
+      covers: null
+      start: null
+      end: null
+    - character: "Leandre"
+      performer: "John Handy"
+      person_id: "57653"
+      covers: null
+      start: null
+      end: null
+    - character: "Octave"
+      performer: "Randy Herron"
+      person_id: "91370"
+      covers: null
+      start: null
+      end: null
+    - character: "Argante; Geronte"
+      performer: "Joe Hill"
+      person_id: "56346"
+      covers: null
+      start: null
+      end: null
+    - character: "Zerbinetta"
+      performer: "Adale O'Brien"
+      person_id: "750"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -193,6 +242,18 @@ people:
       role: "lyricist"
       name: "Lonnie Burstein"
       person_id: "68484"
+    - department: "music"
+      role: "Conductor"
+      name: "David Frank"
+      person_id: "21739"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lonnie Burstein"
+      person_id: "68484"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bert De Cocteau"
+      person_id: "9840"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -201,6 +262,14 @@ people:
       role: "director"
       name: "Jon Jory"
       person_id: "59036"
+    - department: "direction"
+      role: "Director"
+      name: "Jon Jory"
+      person_id: "59036"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
     - department: "design"
       role: "sound designer"
       name: "Jack Shearing"
@@ -217,6 +286,22 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
   producers:
     - role: "producer"
       name: "Herman Levin"
@@ -224,8 +309,17 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Producer"
+      name: "Herman Levin"
+      person_id: "46811"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
   crew:
     - role: "stage manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
   orchestra:
@@ -252,6 +346,38 @@ people:
     - instrument: "guitarist"
       performer: "Tom Owen"
       person_id: "105546"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "David Frank"
+      person_id: "21739"
+      chair: null
+    - instrument: "Bass"
+      performer: "Art Koenig"
+      person_id: "6786"
+      chair: null
+    - instrument: "Guitarist"
+      performer: "Tom Owen"
+      person_id: "105546"
+      chair: null
+    - instrument: "Percussionist"
+      performer: "Chuck Spies"
+      person_id: "18229"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "James Bossy"
+      person_id: "51236"
+      chair: null
+    - instrument: "Violinist"
+      performer: "Stanley Karpienia"
+      person_id: "pbp-stanleykarpienia"
+      chair: null
+    - instrument: "Violinist"
+      performer: "Avram Weiss"
+      person_id: "7860"
+      chair: null
+    - instrument: "Violinist"
+      performer: "Myron Roman"
+      person_id: "83163"
       chair: null
   replacements: []
 box_office:
@@ -298,12 +424,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -330,7 +454,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1973-01-08 |
-| Previewed from | — |
+| Previewed from | 1973-01-03 |
+| Previews | unknown |
 | Closed | 1973-01-13 |
 | Performances | 8 |
 | Intermissions | 1 |
@@ -352,6 +477,7 @@ No pre-Broadway engagement recorded.
 | Carmella | Lani Sundsten |
 | Charlotta | Charlotte Crossley |
 | Ernestina | Ernestine Jackson |
+| Geronte | Thomas Toner |
 | Geronte | Tom Toner |
 | Geronte | Joe Hill |
 | Gondolier | John Handy |
@@ -372,12 +498,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Argante; Geronte | Joe Hill | Understudy/Swing |
+| Carmella; Isabella; Pantanella | Vicki Frederick | Understudy/Swing |
+| Hyacinthe; Property Mistress | Susan Dyas | Understudy/Swing |
+| Leandre | John Handy | Understudy/Swing |
+| Octave | Randy Herron | Understudy/Swing |
+| Scapin; Sylvestre | Eric Tavares | Understudy/Swing |
+| Zerbinetta | Adale O'Brien | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | David Frank |
+| Lyricist | Lonnie Burstein |
+| Music Orchestrations | Bert De Cocteau |
 | composer | Jerry Blatt |
 | lyricist | Lonnie Burstein |
 | orchestrator | Bert De Cocteau |
@@ -386,6 +527,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Donald Saddler |
+| Director | Jon Jory |
 | choreographer | Donald Saddler |
 | director | Jon Jory |
 
@@ -393,6 +536,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Oliver Smith |
+| Sound Design | Jack Shearing |
 | costume designer | Miles White |
 | lighting designer | Martin Aronstein |
 | scenic designer | Oliver Smith |
@@ -402,6 +549,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Liff |
+| Press Representative | Arlene Wolf, Frank Goodman, Margaret Wade |
+| Producer | Herman Levin |
 | associate producer | Samuel Liff |
 | press representative | Arlene Wolf |
 | producer | Herman Levin |
@@ -410,12 +560,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Mitchell Erickson |
 | stage manager | Mitchell Erickson |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Art Koenig |
+| Guitarist | Tom Owen |
+| Keyboard | David Frank |
+| Percussionist | Chuck Spies |
+| Trumpet | James Bossy |
+| Violinist | Avram Weiss, Myron Roman, Stanley Karpienia |
 | bass | Art Koenig |
 | guitarist | Tom Owen |
 | keyboard | David Frank |
@@ -427,6 +584,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "La Fourberies de Scapin" | Molière |
+| Book | Jon Jory |
+| Dance and incidental arrangements | Peter Howard |
+| Music | Jerry Blatt |
+| Musician | Andrew Gottesman, Jack Cavari |
+| Reed | William Morimando |
 | bookwriter | Jon Jory |
 | reed | William Morimando |
 
@@ -454,14 +617,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

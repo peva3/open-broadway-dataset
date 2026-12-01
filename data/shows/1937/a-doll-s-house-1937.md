@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-12-27"
-  closing: null
+  closing: "1938-04-30"
 counts:
   previews: null
   performances: 144
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1937-12-27"
-      end: null
+      end: "1938-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ivar"
+      performer: "Howard Sherman"
+      person_id: "pbp-howardsherman"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,143 +108,39 @@ people:
       role: "director (staging)"
       name: "Jed Harris"
       person_id: "54127"
+    - department: "direction"
+      role: "Staging"
+      name: "Jed Harris"
+      person_id: "54127"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "Producer"
+      name: "Jed Harris"
+      person_id: "54127"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1997-03-30"
-  last_week: "1997-08-31"
-  weeks: 23
-  total_gross: 6495976
-  total_attendance: 143989
-  total_performances: 150
-  average_ticket: 45.11
-  average_capacity_pct: 89.1
-  best_week: "1997-08-31"
-  best_week_gross: 377950
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1997-03-30"
-      gross: 94514
-      attendance: 3221
-      capacity_pct: 52.73
-      performances: 0
-    - week: "1997-04-06"
-      gross: 184425
-      attendance: 5141
-      capacity_pct: 72.14
-      performances: 5
-    - week: "1997-04-13"
-      gross: 249651
-      attendance: 6349
-      capacity_pct: 89.1
-      performances: 7
-    - week: "1997-04-20"
-      gross: 244467
-      attendance: 6202
-      capacity_pct: 87.03
-      performances: 7
-    - week: "1997-04-27"
-      gross: 291468
-      attendance: 6875
-      capacity_pct: 96.48
-      performances: 7
-    - week: "1997-05-04"
-      gross: 279209
-      attendance: 6378
-      capacity_pct: 89.5
-      performances: 7
-    - week: "1997-05-11"
-      gross: 285937
-      attendance: 6472
-      capacity_pct: 90.82
-      performances: 7
-    - week: "1997-05-18"
-      gross: 305013
-      attendance: 6305
-      capacity_pct: 88.48
-      performances: 7
-    - week: "1997-05-25"
-      gross: 295689
-      attendance: 6137
-      capacity_pct: 86.12
-      performances: 7
-    - week: "1997-06-01"
-      gross: 286050
-      attendance: 6088
-      capacity_pct: 85.43
-      performances: 7
-    - week: "1997-06-08"
-      gross: 320338
-      attendance: 6602
-      capacity_pct: 92.65
-      performances: 7
-    - week: "1997-06-15"
-      gross: 323256
-      attendance: 6839
-      capacity_pct: 95.97
-      performances: 7
-    - week: "1997-06-22"
-      gross: 337174
-      attendance: 7082
-      capacity_pct: 99.38
-      performances: 7
-    - week: "1997-06-29"
-      gross: 333029
-      attendance: 6895
-      capacity_pct: 96.76
-      performances: 7
-    - week: "1997-07-06"
-      gross: 307892
-      attendance: 6568
-      capacity_pct: 92.17
-      performances: 7
-    - week: "1997-07-13"
-      gross: 317142
-      attendance: 6593
-      capacity_pct: 92.52
-      performances: 7
-    - week: "1997-07-20"
-      gross: 307659
-      attendance: 6385
-      capacity_pct: 89.6
-      performances: 7
-    - week: "1997-07-27"
-      gross: 319840
-      attendance: 6598
-      capacity_pct: 92.59
-      performances: 7
-    - week: "1997-08-03"
-      gross: 159506
-      attendance: 3497
-      capacity_pct: 85.88
-      performances: 4
-    - week: "1997-08-10"
-      gross: 269187
-      attendance: 5710
-      capacity_pct: 80.13
-      performances: 7
-    - week: "1997-08-17"
-      gross: 295590
-      attendance: 6717
-      capacity_pct: 94.26
-      performances: 7
-    - week: "1997-08-24"
-      gross: 310990
-      attendance: 7028
-      capacity_pct: 98.62
-      performances: 7
-    - week: "1997-08-31"
-      gross: 377950
-      attendance: 8307
-      capacity_pct: 102.0
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "A Doll's House"
   url: "https://en.wikipedia.org/wiki/A_Doll%27s_House"
@@ -254,12 +157,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -276,9 +180,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # A Doll's House
@@ -298,12 +199,13 @@ The title of the play is most commonly translated as A Doll's House, though some
 | --- | --- |
 | Opened | 1937-12-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-04-30 |
 | Performances | 144 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -317,6 +219,7 @@ No pre-Broadway engagement recorded.
 | Dr. Rank | Paul Lukas |
 | Ellen | Jessica Rogers |
 | Emmy | Lorna Lynn Meyers |
+| Ivar | Howard Sherman |
 | Kristine Linde | Margaret Waller |
 | Nils Krogstad | Sam Jaffe |
 | Nora Helmer | Ruth Gordon |
@@ -329,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -337,17 +244,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jed Harris |
 | director (staging) | Jed Harris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jed Harris |
 
 ## Stage Crew
 
@@ -361,24 +272,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Thornton Wilder |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 23 |
-| First report | 1997-03-30 |
-| Last report | 1997-08-31 |
-| Total gross | $6,495,976 |
-| Paid attendance | 143,989 |
-| Reported performances | 150 |
-| Average ticket | $45.11 |
-| Average capacity | 89.1% |
-| Best week | 1997-08-31 · $377,950 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -399,19 +299,18 @@ Dr. Rank then arrives. Nora teases him and builds up to ask him for a favour, bu
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Doll's House](https://en.wikipedia.org/wiki/A_Doll%27s_House) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

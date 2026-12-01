@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-30"
-  closing: null
+  closing: "1929-11-01"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1929-09-30"
-      end: null
+      end: "1929-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -94,8 +94,15 @@ people:
       role: "director (staging)"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "direction"
+      role: "Staging"
+      name: "William B Friedlander"
+      person_id: "110202"
   producers:
     - role: "producer"
+      name: "K A L"
+      person_id: "61638"
+    - role: "Producer"
       name: "K A L"
       person_id: "61638"
   crew: []
@@ -134,7 +141,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -164,12 +170,13 @@ sources:
 | --- | --- |
 | Opened | 1929-09-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-01 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +213,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William B Friedlander |
 | director (staging) | William B Friedlander |
 
 ## Design
@@ -212,6 +224,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | K A L |
 | producer | K A L |
 
 ## Stage Crew
@@ -226,6 +239,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Winnie Baldwin |
 | playwright | Winnie Baldwin |
 
 ## Box Office
@@ -246,7 +260,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

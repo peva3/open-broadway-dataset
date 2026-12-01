@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-05-20"
   opening: "1964-05-26"
   closing: "1965-04-17"
 counts:
@@ -19,15 +19,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Mark Hellinger Theatre"
+      city: "New York"
+      start: "1964-05-26"
+      end: "1965-04-17"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Colonial Theatre"
-        city: "Boston"
-        start: "1964-05-26"
-        end: "1965-04-17"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -381,7 +381,302 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Betty Hutton"
+      person_id: "10648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mitzi Welch"
+      person_id: "81241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richy Shawn"
+      person_id: "93306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lionel Z. Governor"
+      performer: "Lou Jacobi"
+      person_id: "68898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Judy Cassmore"
+      person_id: "60769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Publicity Man; Singer"
+      performer: "Sean Allan"
+      person_id: "pbp-seanallan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jacqueline Alloway"
+      person_id: "50922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Seamstress"
+      performer: "Diane Arnold"
+      person_id: "23338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man; Publicity Man; Rex; Singer"
+      performer: "Darrell J Askey"
+      person_id: "21315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Helga Sixtrees"
+      performer: "Judy Cassmore"
+      person_id: "60769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Cowboy Extra; Singer; Waiter"
+      performer: "Fred Cline"
+      person_id: "36351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lead Dancer"
+      performer: "Don Crichton"
+      person_id: "23933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Governor; Lyman; Singer"
+      performer: "John Dorrin"
+      person_id: "57294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Woman"
+      performer: "Diana Eden"
+      person_id: "pbp-dianaeden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnold Governor; First Cowboy Extra; Singer"
+      performer: "Steve Elmore"
+      person_id: "101510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Welch; Singer; Waiter"
+      performer: "Richard Frisch"
+      person_id: "92736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph Governor"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Governor; Singer"
+      performer: "Howard Kahl"
+      person_id: "47450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Convict; Dancer"
+      performer: "Eugene Kelton"
+      person_id: "pbp-eugenekelton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Vespers; Singer"
+      performer: "Glenn Kezer"
+      person_id: "40975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur; Convict; Dancer"
+      performer: "William Louther"
+      person_id: "111094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Autograph Kid; Dancer"
+      performer: "Charlene Mehl"
+      person_id: "15842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mary Nettum"
+      person_id: "76144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosco; Singer"
+      performer: "Robert Neukum"
+      person_id: "94589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Teenager"
+      performer: "Judy Newman"
+      person_id: "60806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudolf Governor"
+      performer: "Dick Patterson"
+      person_id: "23510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myra May Melrose"
+      performer: "Virginia Payne"
+      person_id: "107988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Teenager"
+      performer: "Jody Perselle"
+      person_id: "56209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Convict; Dancer"
+      performer: "Edward Pfeiffer"
+      person_id: "28206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dora Dailey"
+      performer: "Aileen Poe"
+      person_id: "1464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Autograph Kid; Singer; Waiter"
+      performer: "Roger Allan Raby"
+      person_id: "95343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Anton Traurig"
+      performer: "Reuben Singer"
+      person_id: "92294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Approval"
+      performer: "Smaxie"
+      person_id: "pbp-smaxie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; First Girl"
+      performer: "Wendy Taylor"
+      person_id: "109714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Mallory; Singer"
+      performer: "Jo Tract"
+      person_id: "55784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gangster Extra; Harold Governor; Singer"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Convict; Dancer"
+      performer: "James Von Weiss"
+      person_id: "52252"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gloria Curie"
+      performer: "Judy Cassmore"
+      person_id: "60769"
+      covers: null
+      start: null
+      end: null
+    - character: "Rudolf Governor"
+      performer: "Don Crichton"
+      person_id: "23933"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Anton Traurig"
+      performer: "Richard Frisch"
+      person_id: "92736"
+      covers: null
+      start: null
+      end: null
+    - character: "Hope Springfield"
+      performer: "Carolyn Kemp"
+      person_id: "15027"
+      covers: null
+      start: null
+      end: null
+    - character: "Lou Williams"
+      performer: "William Louther"
+      person_id: "111094"
+      covers: null
+      start: null
+      end: null
+    - character: "Byron Prong"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -409,6 +704,22 @@ people:
       role: "dance music arranger"
       name: "Richard De+Benidictis"
       person_id: "92647"
+    - department: "music"
+      role: "Musical Director"
+      name: "Colin Romoff"
+      person_id: "19336"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ray Ellis"
+      person_id: "91509"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Ernest Flatt"
@@ -417,6 +728,14 @@ people:
       role: "director"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Ernest O Flatt"
+      person_id: "31552"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -425,10 +744,28 @@ people:
       role: "costume designer"
       name: "Donald Brooks"
       person_id: "24181"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
   producers:
     - role: "producer"
       name: "Jule Styne"
       person_id: "60836"
+    - role: "Producer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
   crew:
     - role: "production stage manager"
       name: "John Allen"
@@ -436,8 +773,21 @@ people:
     - role: "stage manager"
       name: "William Krot"
       person_id: "111014"
+    - role: "Production Stage Manager"
+      name: "John Allen"
+      person_id: "56762"
+    - role: "Stage Manager"
+      name: "William Krot"
+      person_id: "111014"
+    - role: "Assistant Stage Manager"
+      name: "Nicholas Gray"
+      person_id: "84568"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mitzi Welch"
+      person_id: "81241"
+      character: "Hope Springfield"
 box_office:
   source: null
   first_week: null
@@ -482,19 +832,14 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -515,7 +860,7 @@ sources:
 
 # Fade Out - Fade In
 
-*Original musical · opened 26 May 1964 at the Colonial Theatre, Boston*
+*Original musical · opened 26 May 1964 at the Mark Hellinger Theatre, New York*
 
 ## Summary
 
@@ -527,31 +872,37 @@ Comden and Green, who tackled the problems Hollywood players faced when the film
 | Field | Value |
 | --- | --- |
 | Opened | 1964-05-26 |
-| Previewed from | — |
+| Previewed from | 1964-05-20 |
+| Previews | unknown |
 | Closed | 1965-04-17 |
 | Performances | 271 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Mark Hellinger Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Colonial Theatre | Boston | 1964-05-26 | 1965-04-17 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Approval | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Approval | Smaxie |
+| Arnold Governor; First Cowboy Extra; Singer | Steve Elmore |
+| Autograph Kid; Dancer | Charlene Mehl |
+| Autograph Kid; Singer; Waiter | Roger Allan Raby |
 | Billy Vespers | Glenn Kezer |
+| Billy Vespers; Singer | Glenn Kezer |
 | Byron Prong | Jack Cassidy |
+| Chauffeur; Convict; Dancer | William Louther |
 | Convict | William Louther |
 | Convict | Gene Kelton |
+| Convict; Dancer | Edward Pfeiffer |
+| Convict; Dancer | James Von Weiss |
+| Convict; Dancer | Eugene Kelton |
 | Custer Corkley | Dan Resin |
 | Dancer | Virginia Allen |
 | Dancer | Bill Stanton |
@@ -564,14 +915,31 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Judy Cassmore |
 | Dancer | Patricia Sigris |
 | Dancer | Roy Smith |
+| Dancer; First Girl | Wendy Taylor |
+| Dancer; Helga Sixtrees | Judy Cassmore |
+| Dancer; Seamstress | Diane Arnold |
+| Dancer; Teenager | Jody Perselle |
+| Dancer; Teenager | Judy Newman |
+| Dancer; Woman | Diana Eden |
+| Dora Dailey | Aileen Poe |
+| Dr. Anton Traurig | Reuben Singer |
 | First Girl | Wendy Taylor |
+| Frank Governor; Lyman; Singer | John Dorrin |
+| Gangster Extra; Harold Governor; Singer | Gene Varrone |
+| George Governor; Singer | Howard Kahl |
 | Gloria Curie | Tina Louise |
 | Harold Governor | Gene Varrone |
 | Hope Springfield | Carol Burnett |
+| Lead Dancer | Don Crichton |
+| Lionel Z. Governor | Lou Jacobi |
 | Lou Williams | Tiger Haynes |
 | Lyman | John Dorrin |
 | Madame Barrymore | Penny Egelston |
+| Man; Publicity Man; Rex; Singer | Darrell J Askey |
+| Max Welch; Singer; Waiter | Richard Frisch |
 | Miss Mallory | Jo Tract |
+| Miss Mallory; Singer | Jo Tract |
+| Myra May Melrose | Virginia Payne |
 | Performer | Virginia Payne |
 | Performer | Aileen Poe |
 | Performer | Dick Patterson |
@@ -580,10 +948,15 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Lou Jacobi |
 | Performer | Mitchell Jason |
 | Performer | Reuben Singer |
+| Photographer; Publicity Man; Singer | Sean Allan |
 | Pops | Frank Tweddell |
 | Publicity Man | "i" Sean Allan |
+| Ralph Governor | Mitchell Jason |
 | Rex | Darrell J Askey |
+| Rosco; Singer | Robert Neukum |
+| Rudolf Governor | Dick Patterson |
 | Seamstress | Diane Arnold |
+| Second Cowboy Extra; Singer; Waiter | Fred Cline |
 | Singer | Stephen Elmore |
 | Singer | Trish Dwelley |
 | Singer | Betty Kent |
@@ -591,10 +964,16 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singer | Carolyn Kemp |
 | Singer | Howard Kahl |
 | Singer | Jackie Alloway |
+| Singer | Jacqueline Alloway |
 | Singer | Mari Nettum |
+| Singer | Mary Nettum |
 | Singer | Richard Frisch |
 | Singer | Roger Allan Raby |
 | Teenager | Judy Newman |
+| Unnamed role | Betty Hutton |
+| Unnamed role | Judy Cassmore |
+| Unnamed role | Mitzi Welch |
+| Unnamed role | Richy Shawn |
 | Waiter | Fred Cline |
 | Woman | Diana Ede |
 
@@ -602,12 +981,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Byron Prong | Gene Varrone | Understudy/Swing |
+| Dr. Anton Traurig | Richard Frisch | Understudy/Swing |
+| Gloria Curie | Judy Cassmore | Understudy/Swing |
+| Hope Springfield | Carolyn Kemp | Understudy/Swing |
+| Lou Williams | William Louther | Understudy/Swing |
+| Rudolf Governor | Don Crichton | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hope Springfield | Mitzi Welch | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Ralph Burns, Ray Ellis |
+| Musical Director | Colin Romoff |
+| Vocal Arrangements | Buster Davis |
 | bookwriter/lyricist | Adolph Green |
 | composer | Jule Styne |
 | dance music arranger | Richard De+Benidictis |
@@ -619,6 +1014,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
+| Musical Staging | Ernest O Flatt |
 | choreographer (musical staging) | Ernest Flatt |
 | director | George Abbott |
 
@@ -626,6 +1023,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
 | costume designer | Donald Brooks |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -633,6 +1033,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Richard Horner |
+| Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
+| Producer | Jule Styne, Lester Osterman Jr. |
 | press representative | Lee Solters |
 | producer | Jule Styne |
 
@@ -640,6 +1043,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Nicholas Gray |
+| Production Stage Manager | John Allen |
+| Stage Manager | William Krot |
 | production stage manager | John Allen |
 | stage manager | William Krot |
 
@@ -649,7 +1055,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Adolph Green, Betty Comden |
+| Dance Arrangements | Richard De+Benidictis |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Jule Styne |
 
 ## Box Office
 
@@ -675,17 +1086,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

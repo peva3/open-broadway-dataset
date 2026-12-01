@@ -171,6 +171,10 @@ people:
       role: "director (staging)"
       name: "Roy Hargrave"
       person_id: "96546"
+    - department: "direction"
+      role: "Staging"
+      name: "Roy Hargrave"
+      person_id: "96546"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -179,8 +183,23 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roy Hargrave"
+      person_id: "96546"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
+      name: "Michael Todd's Staff"
+      person_id: "79231"
+    - role: "Producer"
       name: "Michael Todd's Staff"
       person_id: "79231"
   crew:
@@ -190,6 +209,12 @@ people:
     - role: "stage manager"
       name: "William G Johnson"
       person_id: "110650"
+    - role: "Stage Manager"
+      name: "William G Johnson"
+      person_id: "110650"
+    - role: "Assistant Stage Manager"
+      name: "Sid Martoff"
+      person_id: "100036"
   orchestra: []
   replacements: []
 box_office:
@@ -253,6 +278,7 @@ sources:
 | --- | --- |
 | Opened | 1944-05-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-10-21 |
 | Performances | 198 |
 | Intermissions | 0 |
@@ -294,6 +320,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -302,12 +332,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Roy Hargrave |
 | director (staging) | Roy Hargrave |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Lighting Design | Roy Hargrave |
+| Scenic Design | Watson Barratt |
 | costume designer | Emeline Roche |
 | scenic designer | Watson Barratt |
 
@@ -315,6 +349,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sam C Brin |
+| Press Representative | Ben Kornzweig |
+| Producer | Michael Todd's Staff |
 | company manager | Sam C Brin |
 | press representative | Ben Kornzweig |
 | producer | Michael Todd's Staff |
@@ -323,6 +360,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sid Martoff |
+| Stage Manager | William G Johnson |
 | assistant stage manager | Sid Martoff |
 | stage manager | William G Johnson |
 
@@ -334,6 +373,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Harriet Kaplan, Harry Bloomfield, James Colligan |
+| Writer | Elsa Shelley |
 | playwright | Elsa Shelley |
 | production supervisor | Harriet Kaplan |
 

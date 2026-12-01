@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1943-11-16"
       end: "1943-12-04"
@@ -173,7 +173,7 @@ sources:
 
 # Lady, Behave!
 
-*Original play · opened 16 November 1943 at the Cort Theatre (Broadway), New York*
+*Original play · opened 16 November 1943 at the Cort Theatre, New York*
 
 ## Run
 
@@ -181,11 +181,12 @@ sources:
 | --- | --- |
 | Opened | 1943-11-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-12-04 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -212,6 +213,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

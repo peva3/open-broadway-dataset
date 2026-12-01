@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-07-08"
   opening: "2005-07-11"
   closing: "2005-08-14"
 counts:
-  previews: null
+  previews: 4
   performances: 35
   intermissions: 0
 runtime_minutes: null
@@ -49,6 +49,10 @@ people:
       role: "director"
       name: "Richard Wilson"
       person_id: "93267"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Wilson"
+      person_id: "93267"
     - department: "design"
       role: "assistant sound designer"
       name: "Bill Lewis"
@@ -73,6 +77,34 @@ people:
       role: "sound designer"
       name: "Rich Walsh"
       person_id: "92447"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hildegard Bechtler"
+      person_id: "47046"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hildegard Bechtler"
+      person_id: "47046"
+    - department: "design"
+      role: "Original Lighting Design"
+      name: "Paul Pyant"
+      person_id: "87923"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rich Walsh"
+      person_id: "92447"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jared Sayeg"
+      person_id: "53072"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Bill Lewis"
+      person_id: "11190"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -83,8 +115,23 @@ people:
     - role: "producer (original)"
       name: "Britain"
       person_id: "103850"
+    - role: "Producer"
+      name: "Bill Kenwright"
+      person_id: "11177"
+    - role: "Producer"
+      name: "Thelma Holt"
+      person_id: "104036"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "stage manager"
+      name: "Thomas Vowles"
+      person_id: "104794"
+    - role: "Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "Stage Manager"
       name: "Thomas Vowles"
       person_id: "104794"
   orchestra:
@@ -111,6 +158,30 @@ people:
     - instrument: "percussion"
       performer: "Tristan Fry"
       person_id: "106196"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Ian Watson"
+      person_id: "47968"
+      chair: null
+    - instrument: "Cello"
+      performer: "Robin Thompson Clarke"
+      person_id: "95184"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Tristan Fry"
+      person_id: "106196"
+      chair: null
+    - instrument: "Piccolo"
+      performer: "Andy Findon"
+      person_id: "4866"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Paul Beniston"
+      person_id: "87453"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Oren Marshall"
+      person_id: "86119"
       chair: null
   replacements: []
 box_office:
@@ -174,7 +245,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -215,7 +285,8 @@ Wilson and Sher travelled to Auschwitz whilst researching the play. Sher was con
 | Field | Value |
 | --- | --- |
 | Opened | 2005-07-11 |
-| Previewed from | — |
+| Previewed from | 2005-07-08 |
+| Previews | 4 |
 | Closed | 2005-08-14 |
 | Performances | 35 |
 | Intermissions | 0 |
@@ -239,6 +310,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -249,12 +324,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Wilson |
 | director | Richard Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Jared Sayeg |
+| Assistant Sound Designer | Bill Lewis, Christopher Cronin |
+| Costume Design | Hildegard Bechtler |
+| Original Lighting Design | Paul Pyant |
+| Scenic Design | Hildegard Bechtler |
+| Sound Design | Rich Walsh |
 | assistant lighting designer | Jared Sayeg |
 | assistant sound designer | Bill Lewis |
 | costume designer | Hildegard Bechtler |
@@ -266,6 +348,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Brig Berney |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Philip+Rinaldi+Publicity |
+| Marketing | Leanne Schanzer Promotions |
+| Original Producer | National Theatre |
+| Press Representative | Barbara Carroll, Philip Rinaldi |
+| Producer | Bill Kenwright, Thelma Holt |
 | advertising | Jon Bierman |
 | company manager | Brig Berney |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -279,12 +369,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | David Hyslop, Thomas Vowles |
 | stage manager | Thomas Vowles |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Accordion | Ian Watson |
+| Cello | Robin Thompson Clarke |
+| Percussion | Tristan Fry |
+| Piccolo | Andy Findon |
+| Trumpet | Paul Beniston |
+| Tuba | Oren Marshall |
 | accordion | Ian Watson |
 | cello | Robin Thompson Clarke |
 | percussion | Tristan Fry |
@@ -296,6 +393,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Antony Sher |
+| Based on <i>If This Is a Man</i> by | Primo Levi |
+| English Translation | Stuart Woolf |
+| Lighting Recreated by | David Howe |
+| Music | Jonathan Goldstein |
+| Production Photos | Ivan Kyncl |
+| Production Supervisor | Ernest Hall |
+| Sir Antony Sher and Thomas Vowles appeared with the permission of | Actors' Equity Association |
+| Technical Supervisor | Larry Morley |
 | english translation | Stuart Woolf |
 | logo & design | Frank Verlizzo |
 | playwright | Antony Sher |
@@ -336,7 +442,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

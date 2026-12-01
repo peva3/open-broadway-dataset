@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-10-13"
-  closing: null
+  closing: "1935-10-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "44th Street Theatre"
       city: "New York"
       start: "1935-10-13"
-      end: null
+      end: "1935-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -317,12 +317,33 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jake"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Boy"
+      performer: "Edwin Mills"
+      person_id: "76450"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Walter Hampden"
+      person_id: "109095"
   producers:
     - role: "producer"
+      name: "Walter Hampden"
+      person_id: "109095"
+    - role: "Producer"
       name: "Walter Hampden"
       person_id: "109095"
   crew:
@@ -330,6 +351,15 @@ people:
       name: "Edwin Cushman"
       person_id: "28462"
     - role: "assistant stage manager"
+      name: "Herbert Treitel"
+      person_id: "46740"
+    - role: "Stage Manager"
+      name: "Edwin Cushman"
+      person_id: "28462"
+    - role: "Assistant Stage Manager"
+      name: "Jack Lescoulie"
+      person_id: "50419"
+    - role: "Assistant Stage Manager"
       name: "Herbert Treitel"
       person_id: "46740"
   orchestra: []
@@ -367,7 +397,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -396,12 +425,13 @@ sources:
 | --- | --- |
 | Opened | 1935-10-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-10-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 44th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -417,6 +447,7 @@ No pre-Broadway engagement recorded.
 | Gentleman | Mortimer Weldon |
 | Governess | Anita Rothe |
 | Jake | Beal |
+| Jake | Royal Beal |
 | Keeper of the Elephant | Walter Hampden |
 | Lady | Mabel Moore |
 | Little Boy | Charles Bellin |
@@ -446,6 +477,7 @@ No pre-Broadway engagement recorded.
 | Ragamuffin | Harris Berger |
 | Rubbish Man | Meyer Berenson |
 | School Boy | Edwin Mills |
+| School Boy | Edwin Mills |
 | School Girl | June White |
 | Slats | John Wray |
 | Sporty Girl | Linda Lee Hill |
@@ -459,13 +491,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Walter Hampden |
 
 ## Design
 
@@ -475,6 +513,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Richard Highley |
+| Producer | Walter Hampden |
 | business manager | Richard Highley |
 | producer | Walter Hampden |
 
@@ -482,6 +522,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Herbert Treitel, Jack Lescoulie |
+| Stage Manager | Edwin Cushman |
 | assistant stage manager | Herbert Treitel |
 | stage manager | Edwin Cushman |
 
@@ -493,6 +535,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Production | Claude Bragdon |
+| Writer | Martin Flavin |
 | assistant to mr. bragdon | Emeline C Roche |
 | playwright | Martin Flavin |
 
@@ -514,7 +558,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

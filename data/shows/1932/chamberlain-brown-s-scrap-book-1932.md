@@ -429,16 +429,220 @@ people:
       start: null
       end: null
       note: null
+    - character: "Constance; Mother"
+      performer: "Florence Auer"
+      person_id: "33919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claque; The Usher"
+      performer: "Carl Carmen"
+      person_id: "14240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"My Hideaway\" Performer; Toni Cummings; Tony Wons"
+      performer: "Frazer Coleman"
+      person_id: "36273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Hare; Older Son's Wife"
+      performer: "Ruth Conley"
+      person_id: "97104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archibald Carlyle"
+      performer: "Robert Gordon"
+      person_id: "pbp-robertgordon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helene Gillette; Wanda"
+      performer: "Betty Hanna"
+      person_id: "10627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Lullaby of the Leaves\" Performer; \"My Silent Love\" Performer; Ina; Mistress of Ceremonies"
+      performer: "Ina Hayward"
+      person_id: "48208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Myrt and Marge\" Performer; The Pilot"
+      performer: "Vinton Hayworth"
+      person_id: "107521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Myrt and Marge\" Performer; Ray"
+      performer: "Ray Hedge"
+      person_id: "91534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Come to the Fair\" Performer; \"Il Travatore\" Performer; \"Song of the Vagabonds\" Performer; Don José; Older Son"
+      performer: "Charles Hedley"
+      person_id: "16464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I Pagliacci\" Performer; Escamillo"
+      performer: "Barre Hill"
+      person_id: "8485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis Cameron; Station Announcer"
+      performer: "Jonathan Hole"
+      person_id: "59149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claque; The Man in the Box"
+      performer: "Frank Huyler"
+      person_id: "35589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Patron; The Man"
+      performer: "Harold Kennedy"
+      person_id: "43337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Foreward March\" Performer; Phil"
+      performer: "Francis Lyman"
+      person_id: "35047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Pierre Roy"
+      performer: "Edwin MacKenna"
+      person_id: "28533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"(Lovin You) The Way I Do\" Performer; \"Foreward March\" Performer; Drina"
+      performer: "Ethel Norris"
+      person_id: "32147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace; Isadore"
+      performer: "Autumn Simms"
+      person_id: "7817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spirit of Dramatic Stock; The Noises"
+      performer: "Peter Smallwood"
+      person_id: "89434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Die Walküre\" Performer; Larsen Todsen; Mr. Volpi; The Director"
+      performer: "Louis Tanno"
+      person_id: "69281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cab; Office Boy; The Lieutenant"
+      performer: "Leslie Urbach"
+      person_id: "66786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Oceans of Love\" Performer; Cynthia Cameron; Edna Wallace Hopper; Joyce"
+      performer: "Valerie Valaire"
+      person_id: "106631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John De Wolfe; The Casting Director"
+      performer: "Herbert Warren"
+      person_id: "46752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"My Mom\" Performer; Ashley"
+      performer: "Ernest Whitman"
+      person_id: "31601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father; Sir Francis Levenson; The Cardinal"
+      performer: "Pierre Watkin"
+      person_id: "90193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mills Brothers; The Gang"
+      performer: "Ritz Quartette"
+      person_id: "93564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancers"
+      performer: "3 Flashes of Lightning"
+      person_id: "pbp-3flashesoflightning"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Smith Ballew"
+      person_id: "pbp-smithballew"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Schofield"
       person_id: "16958"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Schofield"
+      person_id: "16958"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Lively"
+      person_id: "94431"
   producers:
     - role: "producer"
+      name: "Chamberlain Brown"
+      person_id: "15789"
+    - role: "Producer"
       name: "Chamberlain Brown"
       person_id: "15789"
   crew: []
@@ -506,6 +710,7 @@ sources:
 | --- | --- |
 | Opened | 1932-08-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-08-08 |
 | Performances | 10 |
 | Intermissions | 0 |
@@ -521,18 +726,33 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "(Lovin You) The Way I Do" Performer; "Foreward March" Performer; Drina | Ethel Norris |
 | "Another Love Affair" Performer | Leda Lombard |
+| "Come to the Fair" Performer; "Il Travatore" Performer; "Song of the Vagabonds" Performer; Don José; Older Son | Charles Hedley |
+| "Die Walküre" Performer; Larsen Todsen; Mr. Volpi; The Director | Louis Tanno |
+| "Foreward March" Performer; Phil | Francis Lyman |
+| "I Pagliacci" Performer; Escamillo | Barre Hill |
 | "Il Travatore" Performer | Cecile Sherman |
+| "Lullaby of the Leaves" Performer; "My Silent Love" Performer; Ina; Mistress of Ceremonies | Ina Hayward |
 | "My Hideaway" Performer | Frazer Coleman |
+| "My Hideaway" Performer; Toni Cummings; Tony Wons | Frazer Coleman |
+| "My Mom" Performer; Ashley | Ernest Whitman |
 | "My Silent Love" Performer | Ina Hayward |
 | "Myrt and Marge" Performer | Ray Hedge |
+| "Myrt and Marge" Performer; Ray | Ray Hedge |
+| "Myrt and Marge" Performer; The Pilot | Vinton Hayworth |
+| "Oceans of Love" Performer; Cynthia Cameron; Edna Wallace Hopper; Joyce | Valerie Valaire |
 | "Sleep Baby Sleep" Performer | Kate Woods Fiske |
 | "The Irish Rag" Performer | Danny Simmons |
 | "You're My Everything" Performer | Dorothy MacDonald |
+| A Patron; The Man | Harold Kennedy |
 | Archibald Carlyle | "i" Robert Gordon |
+| Archibald Carlyle | Robert Gordon |
 | Ashley | Ernest Whitman |
 | Barbara Hare | Ruth Conley |
+| Barbara Hare; Older Son's Wife | Ruth Conley |
 | Bartender | Robert Williamson |
+| Cab; Office Boy; The Lieutenant | Leslie Urbach |
 | Carmen | Stella De Mette |
 | Claque | Carl Carmen |
 | Claque | Dwight Butcher |
@@ -540,18 +760,27 @@ No pre-Broadway engagement recorded.
 | Claque | John Armstrong |
 | Claque | John Patrick |
 | Claque | Salvatore Lo Curto |
+| Claque; The Man in the Box | Frank Huyler |
+| Claque; The Usher | Carl Carmen |
 | Constance | Florence Auer |
+| Constance; Mother | Florence Auer |
 | Cynthia Cameron | Valerie Valaire |
 | Dancer | Edwin MacKenna |
+| Dancer; Pierre Roy | Edwin MacKenna |
 | Drina | Ethel Norris |
 | Enid | Laurette Adams |
 | Escamillo | Barre Hill |
 | Father | Pierre Watkin |
+| Father; Sir Francis Levenson; The Cardinal | Pierre Watkin |
+| Francis Cameron; Station Announcer | Jonathan Hole |
 | Freddi | Lillian Ridley |
 | Grace | Autumn Simms |
+| Grace; Isadore | Autumn Simms |
+| Helene Gillette; Wanda | Betty Hanna |
 | Herself in "Moving Pictures" | Terry Carroll |
 | Herself in "The Mode 'Costume Room'" | Helen Bertam |
 | John De Wolfe | Herbert Warren |
+| John De Wolfe; The Casting Director | Herbert Warren |
 | Kenneth | Paul Jacchia |
 | Kitty De Wolfe | Valerie Bergere |
 | Lady Isabel | Priscilla Knowles |
@@ -567,10 +796,13 @@ No pre-Broadway engagement recorded.
 | Pianist | Paul Taubman |
 | Sir Francis Leveson | Pierre Watkins |
 | Specialty Dancers | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Specialty Dancers | 3 Flashes of Lightning |
+| Spirit of Dramatic Stock; The Noises | Peter Smallwood |
 | Station Announcer | Jonathan Hole |
 | The Director | Louis Tanno |
 | The Gang | Ritz Quartette |
 | The Man | Harold Kennedy |
+| The Mills Brothers; The Gang | Ritz Quartette |
 | The Noises | Peter Smallwood |
 | The Pilot | Vinton Haworth |
 | The Woman | Mae Dix |
@@ -585,14 +817,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Conductor | Smith Ballew |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Schofield, Robert Lively |
 | director (staging) | Charles Schofield |
 
 ## Design
@@ -603,6 +842,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Chamberlain Brown |
 | producer | Chamberlain Brown |
 
 ## Stage Crew
@@ -617,6 +857,28 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics for "(Lovin You) The Way I Do" | Jack Scholl, Will Morrissey |
+| Lyrics for "Come to the Fair" | Helen Taylor, Mort Dixon |
+| Lyrics for "If It Ain't Love" | Andy Razaf, Don Redman, Thomas "Fats" Waller |
+| Lyrics for "My Mom" | Walter Donaldson |
+| Lyrics for "My Silent Love" | Edward Heyman |
+| Lyrics for "Sleep Baby Sleep" | Joe Schuster |
+| Lyrics for "Song of the Vagabonds" | Brian Hooker |
+| Lyrics for "You're My Everything" and "Lullaby of Leaves" | Joseph Young |
+| Music for "(Lovin You) The Way I Do" | Eubie Blake |
+| Music for "Come to the Fair" | Easthope Martin |
+| Music for "Die Walkure" | Richard Wagner |
+| Music for "End of Act IV from 'Carmen'" | Georges Bizet |
+| Music for "If It Ain't Love" | Andy Razaf, Don Redman, Thomas "Fats" Waller |
+| Music for "Il Travatore" | Giuseppe Verdi |
+| Music for "Lullaby Leaves" | Bernice Petkere |
+| Music for "My Mom" | Walter Donaldson |
+| Music for "My Silent Love" | Dana Suesse |
+| Music for "Prologue from 'I Pagliacci'" | Ruggiero Leoncavallo |
+| Music for "Sleep Baby Sleep" | Johnny Tucker |
+| Music for "Song of the Vagabonds" | Rudolf Friml |
+| Music for "You're My Everything" | Harry Warren |
+| Sketches | Chamberlain Brown |
 | bookwriter | Chamberlain Brown |
 
 ## Box Office

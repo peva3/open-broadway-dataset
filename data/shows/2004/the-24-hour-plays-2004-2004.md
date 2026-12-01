@@ -205,6 +205,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marcus"
+      performer: "muMs da Schemer"
+      person_id: "pbp-mumsdaschemer"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -221,6 +228,62 @@ people:
       role: "director (\"baby food\")"
       name: "Nick Phillipou"
       person_id: "84698"
+    - department: "direction"
+      role: "Director"
+      name: "Alison Talis"
+      person_id: "3612"
+    - department: "direction"
+      role: "Director"
+      name: "Rosie Perez"
+      person_id: "96336"
+    - department: "direction"
+      role: "Director"
+      name: "Angus Jackson"
+      person_id: "pbp-angusjackson"
+    - department: "direction"
+      role: "Director"
+      name: "Marion McClinton"
+      person_id: "74142"
+    - department: "direction"
+      role: "Director"
+      name: "Michael John Garcés"
+      person_id: "pbp-michaeljohngarces"
+    - department: "direction"
+      role: "Director"
+      name: "Louis Moreno"
+      person_id: "pbp-louismoreno"
+    - department: "direction"
+      role: "Director"
+      name: "Trip Cullman"
+      person_id: "106178"
+    - department: "direction"
+      role: "Director"
+      name: "Nick Phillipou"
+      person_id: "84698"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ari Edelson"
+      person_id: "6511"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Garret Savage"
+      person_id: "37627"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Linell Hanover"
+      person_id: "pbp-linellhanover"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Mood"
+      person_id: "78998"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Katharina Drechsner"
+      person_id: "pbp-katharinadrechsner"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mary Ryan"
+      person_id: "76235"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -231,6 +294,18 @@ people:
     - role: "producer (in association with)"
       name: "moxie pictures"
       person_id: "112670"
+    - role: "Producer"
+      name: "Details"
+      person_id: "pbp-details"
+    - role: "Producer"
+      name: "Bloomingdale's"
+      person_id: "pbp-bloomingdales"
+    - role: "Original Producer"
+      name: "The 24 Hour Plays"
+      person_id: "pbp-the24hourplays"
+    - role: "Original Producer"
+      name: "Planet Impact"
+      person_id: "90241"
   crew: []
   orchestra: []
   replacements: []
@@ -296,6 +371,7 @@ sources:
 | --- | --- |
 | Opened | 2004-09-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2004-09-13 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -325,6 +401,7 @@ No pre-Broadway engagement recorded.
 | Heliotrope | Catherine Kellner |
 | Jesse | Justin Long |
 | Joyce | Rachel Dratch |
+| Marcus | muMs da Schemer |
 | Maria | Maria Bello |
 | Marlon | Alan Tudyk |
 | Maylene | Anna Paquin |
@@ -343,6 +420,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -351,6 +432,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Ari Edelson, Garret Savage, Katharina Drechsner, Linell Hanover, Mary Ryan, Michael Mood |
+| Director | Alison Talis, Angus Jackson, Louis Moreno, Marion McClinton, Michael John Garcés, Nick Phillipou, Rosie Perez, Trip Cullman |
 | assistant director ("baby food") | Mary Ryan |
 | director ("baby food") | Nick Phillipou |
 | director ("why should i vote") | Alison Talis |
@@ -363,6 +446,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | Planet Impact, The 24 Hour Plays |
+| Producer | Bloomingdale's, Details |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | moxie pictures |
 | producer (original producer) | Planet Impact |
@@ -379,6 +464,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "White Lexus", "Move On" and Other Songs Written and Performed by | Mike Doughty |
+| Produced In Association With | moxie pictures |
+| Writer | Chris Henchy, Christopher Shinn, David Lindsay Abaire, Heritage School 12th Grade Class, Jeff Whitty, Julia Jordan, Warren Leight |
 | playwright | Jeff Whitty |
 | playwright (why should i vote) | Heritage School 12th |
 | songwriter ("white lexus", "move on" and other songs) | Mike Doughty |

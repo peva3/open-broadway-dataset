@@ -143,6 +143,10 @@ people:
       role: "director (staging)"
       name: "Michael Gordon"
       person_id: "78712"
+    - department: "direction"
+      role: "Staging"
+      name: "Michael Gordon"
+      person_id: "78712"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -151,14 +155,34 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Howard Lindsay"
       person_id: "47471"
+    - role: "Producer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - role: "Producer"
+      name: "Russel Crouse"
+      person_id: "96912"
   crew:
     - role: "stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "Production Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Assistant Stage Manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
   orchestra: []
   replacements: []
 box_office:
@@ -230,6 +254,7 @@ One Bright Day is a stage play written by Sigmund Miller. It has been adapted fo
 | --- | --- |
 | Opened | 1952-03-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-04-12 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -267,6 +292,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -275,12 +304,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Michael Gordon |
 | director (staging) | Michael Gordon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Scenic Design | Raymond Sovey |
 | costume designer | Noel Taylor |
 | scenic designer | Raymond Sovey |
 
@@ -288,12 +320,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Essex |
+| General Manager | Herman Bernstein |
+| Press Representative | Leo Freedman, Merle Debuskey |
+| Producer | Howard Lindsay, Russel Crouse |
+| Publicity Assistant | Betty Lee Hunt |
 | producer | Howard Lindsay |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kermit Kegley |
+| Production Stage Manager | Del Hughes |
 | stage manager | Del Hughes |
 
 ## Orchestra
@@ -304,6 +343,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sigmund Miller |
 | playwright | Sigmund Miller |
 
 ## Box Office

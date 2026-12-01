@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-05-21"
-  closing: null
+  closing: "1928-06-01"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Earl Carroll Theatre"
       city: "New York"
       start: "1928-05-21"
-      end: null
+      end: "1928-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -143,8 +143,15 @@ people:
       role: "director"
       name: "Ralph Murphy"
       person_id: "91136"
+    - department: "direction"
+      role: "Director"
+      name: "Ralph Murphy"
+      person_id: "91136"
   producers:
     - role: "producer"
+      name: "Laura D Wilck"
+      person_id: "64885"
+    - role: "Producer"
       name: "Laura D Wilck"
       person_id: "64885"
   crew: []
@@ -183,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1928-05-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-06-01 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Earl Carroll Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -250,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ralph Murphy |
 | director | Ralph Murphy |
 
 ## Design
@@ -268,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Laura D Wilck |
 | producer | Laura D Wilck |
 
 ## Stage Crew
@@ -282,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charlton Andrews, Philip Dunning |
 | playwright | Philip Dunning |
 
 ## Box Office
@@ -302,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

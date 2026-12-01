@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-04"
-  closing: null
+  closing: "1930-03-15"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Jolson's 59th Street Theatre"
       city: "New York"
       start: "1930-03-04"
-      end: null
+      end: "1930-03-15"
       note: null
   pre_broadway:
     flagged: false
@@ -133,6 +133,10 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -172,7 +176,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -212,12 +215,13 @@ It was revived on March 4, 1930, at Jolson's 59th Street Theatre, where it ran f
 | --- | --- |
 | Opened | 1930-03-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-15 |
 | Performances | 15 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Jolson's 59th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -247,6 +251,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -257,6 +265,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
@@ -279,7 +288,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Harry B Smith |
+| Lyrics | Harry B Smith |
+| Music | Victor Herbert |
 
 ## Box Office
 
@@ -306,7 +319,6 @@ Alvarado and Dolores, captured by the bandits and unable to afford the ransom, o
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

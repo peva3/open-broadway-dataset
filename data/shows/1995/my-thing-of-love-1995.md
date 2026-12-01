@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-04-21"
   opening: "1995-05-03"
   closing: "1995-05-14"
 counts:
-  previews: null
+  previews: 16
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Sheila Kelley"
+      person_id: "pbp-sheilakelley"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Garn; Jack"
+      performer: "Jim Abele"
+      person_id: "55430"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,8 +100,20 @@ people:
       role: "composer (incidental music)"
       name: "Rob Milburn"
       person_id: "93612"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
     - department: "direction"
       role: "director"
+      name: "Michael Maggio"
+      person_id: "78927"
+    - department: "direction"
+      role: "Director"
       name: "Michael Maggio"
       person_id: "78927"
     - department: "design"
@@ -107,6 +132,26 @@ people:
       role: "sound designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Erin Quigley"
+      person_id: "31388"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Ms. Metcalf's Wig"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -114,11 +159,26 @@ people:
     - role: "associate producer"
       name: "Alecia Parker"
       person_id: "2406"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
   crew:
     - role: "production stage manager"
       name: "Jane E Neufeld"
       person_id: "52548"
     - role: "assistant stage manager"
+      name: "Terrence J Witter"
+      person_id: "103490"
+    - role: "Production Stage Manager"
+      name: "Jane E Neufeld"
+      person_id: "52548"
+    - role: "Assistant Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
   orchestra: []
@@ -172,11 +232,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -204,7 +261,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1995-05-03 |
-| Previewed from | — |
+| Previewed from | 1995-04-21 |
+| Previews | 16 |
 | Closed | 1995-05-14 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -225,6 +283,7 @@ No pre-Broadway engagement recorded.
 | Garn | Mark Blum |
 | Jack | Tom Irwin |
 | Kelly | Jane Fleiss |
+| Unnamed role | Sheila Kelley |
 | Voice of Chris | Rebecca Rice |
 | Voice of Kate | Erin Rice |
 
@@ -232,24 +291,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Garn; Jack | Jim Abele | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Michael Bodeen, Rob Milburn |
 | composer (incidental music) | Rob Milburn |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Maggio |
 | director | Michael Maggio |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Erin Quigley |
+| Lighting Design | Howell Binkley |
+| Ms. Metcalf's Wig | Paul Huntley |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Erin Quigley |
 | lighting designer | Howell Binkley |
 | scenic designer | John Lee Beatty |
@@ -259,6 +331,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Alecia Parker |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Judith Drasner |
+| General Manager | Barbara Darwall |
+| Press Representative | Pete Sanders, The Pete Sanders Group |
+| Producer | Barry &amp; Fran Weissler, Jujamcyn Theaters |
 | advertising | Inc. Serino Coyne |
 | associate producer | Alecia Parker |
 | casting | Amy Schecter |
@@ -271,6 +350,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Terrence J Witter |
+| Production Stage Manager | Jane E Neufeld |
 | assistant stage manager | Terrence J Witter |
 | production stage manager | Jane E Neufeld |
 
@@ -282,6 +363,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| In Association with | PACE Theatrical Group, Inc. |
+| Technical Supervisor | Arthur P Siccardi |
+| World Premiere | Steppenwolf Theatre Company |
+| Writer | Alexandra Gersten |
 | playwright | Alexandra Gersten |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -317,15 +402,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

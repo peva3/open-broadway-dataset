@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-10-26"
   opening: "1993-11-10"
   closing: "1994-05-29"
 counts:
-  previews: null
+  previews: 17
   performances: 231
   intermissions: 1
 runtime_minutes: null
@@ -269,7 +269,211 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jacob; Potiphar; Guru"
+      performer: "Clifford David"
+      person_id: "19068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Potiphar; Napthali's Wife"
+      performer: "Julie Bond"
+      person_id: "61143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mamie Duncan Gibbs"
+      person_id: "71826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pharaoh; Levi"
+      performer: "Robert Torti"
+      person_id: "94903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simeon"
+      performer: "Neal Benari"
+      person_id: "84002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Gad"
+      performer: "Glenn Sneed"
+      person_id: "40999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baker; Issachar"
+      performer: "Bill Nolte"
+      person_id: "11226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apache Dancer; Zebulon"
+      performer: "Tim Schultheis"
+      person_id: "104997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zebulon's Wife"
+      performer: "Diana Brownstone"
+      person_id: "23253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simeon's Wife"
+      performer: "Mindy Franzese Wild"
+      person_id: "pbp-mindyfranzesewild"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judah's Wife"
+      performer: "Susan Carr George"
+      person_id: "102052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan's Wife"
+      performer: "Sarah Miles"
+      person_id: "98774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apache Dancer; Benjamin's Wife"
+      performer: "Tina Ou"
+      person_id: "105141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Issachar's Wife"
+      performer: "Jacquie Porter"
+      person_id: "51052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Children's Choir [Alternate]"
+      performer: "The Carolabbe Chorus"
+      person_id: "103710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Children's Choir [Alternate]"
+      performer: "The William F Halloran Vocal Ensemble"
+      person_id: "pbp-thewilliamfhalloranvocalensemble"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Children's Choir [Alternate]"
+      performer: "La Petite Musicale"
+      person_id: "64450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Children's Choir [Alternate]"
+      performer: "Long Island Performing Arts Center Choir"
+      person_id: "pbp-longislandperformingartscenterchoir"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Ron Kellum"
+      person_id: "95637"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Andrew Makay"
+      person_id: "4757"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Janet Rothermel"
+      person_id: "52939"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Narrator"
+      performer: "Kelli Severson"
+      person_id: "63063"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Gina Trano"
+      person_id: "40607"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Joseph"
+      performer: "Matt Zarley"
+      person_id: "76647"
+      covers: null
+      start: null
+      end: null
+    - character: "Narrator"
+      performer: "Lisa Akey"
+      person_id: "67948"
+      covers: null
+      start: null
+      end: null
+    - character: "Narrator"
+      performer: "Susan Carr George"
+      person_id: "102052"
+      covers: null
+      start: null
+      end: null
+    - character: "Pharaoh"
+      performer: "Marc Kudisch"
+      person_id: "72019"
+      covers: null
+      start: null
+      end: null
+    - character: "Guru; Jacob; Potiphar"
+      performer: "Bill Nolte"
+      person_id: "11226"
+      covers: null
+      start: null
+      end: null
+    - character: "Pharaoh"
+      performer: "Joseph Savant"
+      person_id: "59995"
+      covers: null
+      start: null
+      end: null
+    - character: "Guru; Jacob; Potiphar"
+      performer: "Glenn Sneed"
+      person_id: "40999"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph"
+      performer: "Ty Taylor"
+      person_id: "106336"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -289,6 +493,26 @@ people:
       role: "conductor"
       name: "Patrick Vaccariello"
       person_id: "87266"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Robert Hirschhorn"
+      person_id: "94250"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "John Cameron"
+      person_id: "57064"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Michael Reed"
+      person_id: "79104"
     - department: "direction"
       role: "assistant to the director and choreographer"
       name: "Nichola Treherne"
@@ -297,6 +521,22 @@ people:
       role: "director"
       name: "Steven Pimlott"
       person_id: "101698"
+    - department: "direction"
+      role: "Children's Choir Director"
+      name: "Janet Rothermel"
+      person_id: "52939"
+    - department: "direction"
+      role: "Director"
+      name: "Steven Pimlott"
+      person_id: "101698"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anthony Van+Laast"
+      person_id: "6275"
+    - department: "direction"
+      role: "Assistant to the Director and Choreographer"
+      name: "Nichola Treherne"
+      person_id: "84528"
     - department: "design"
       role: "lighting designer"
       name: "Andrew Bridge"
@@ -325,11 +565,71 @@ people:
       role: "assistant sound designer"
       name: "Ron Sinko"
       person_id: "95692"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Andrew Bridge"
+      person_id: "4655"
+    - department: "design"
+      role: "Sound Design"
+      name: "Martin Levan"
+      person_id: "75302"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Janet Grant"
+      person_id: "52870"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Alexandra Pontone"
+      person_id: "2762"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Graham Carmichael"
+      person_id: "41768"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ron Sinko"
+      person_id: "95692"
   producers:
     - role: "producer (co-producer)"
       name: "Rodger Hess"
       person_id: "95295"
     - role: "producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - role: "Producer"
+      name: "LW Entertainment"
+      person_id: "pbp-lwentertainment"
+    - role: "Co-Producer"
+      name: "Rodger Hess"
+      person_id: "95295"
+    - role: "Co-Producer"
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
@@ -345,6 +645,27 @@ people:
     - role: "assistant stage manager"
       name: "\"Doc\" Steve Zorthian"
       person_id: "101463"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Stage Manager"
+      name: "Jeff Lee"
+      person_id: "54195"
+    - role: "Stage Manager"
+      name: "J P Elins"
+      person_id: "49666"
+    - role: "Assistant Stage Manager"
+      name: "Steve \"Doc\" Zorthian"
+      person_id: "pbp-stevedoczorthian"
+    - role: "Assistant Stage Manager"
+      name: "Louise Currie"
+      person_id: "pbp-louisecurrie"
+    - role: "Assistant Stage Manager"
+      name: "Patricia F. Feldstein"
+      person_id: "pbp-patriciaffeldstein"
+    - role: "2nd Assistant Stage Manager"
+      name: "Theresa Bailey"
+      person_id: "104230"
   orchestra:
     - instrument: "flute / clarinet / sax"
       performer: "Andrew Sterman"
@@ -390,7 +711,95 @@ people:
       performer: "Sylvia D'Avanzo"
       person_id: "102628"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Robert Hirschhorn"
+      person_id: "94250"
+      chair: null
+    - instrument: "Bass"
+      performer: "Hugh Mason"
+      person_id: "47706"
+      chair: null
+    - instrument: "Cello"
+      performer: "Francesca Vanasco"
+      person_id: "34920"
+      chair: null
+    - instrument: "Drums"
+      performer: "Gary Tillman"
+      person_id: "37779"
+      chair: null
+    - instrument: "Flute / Clarinet / Sax"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Steve Zimmerman"
+      person_id: "101612"
+      chair: null
+    - instrument: "Guitar"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Jim Abbott"
+      person_id: "55429"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Grant Sturiale"
+      person_id: "41830"
+      chair: null
+    - instrument: "Oboe / English Horn"
+      performer: "Edward Zuhlke"
+      person_id: "28408"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Matt Zarley"
+      person_id: "76647"
+      character: "Apache Dancer; Zebulon"
+    - role: "Replacement Performer"
+      name: "Richard Stafford"
+      person_id: "93167"
+      character: "Apache Dancer; Zebulon"
+    - role: "Replacement Performer"
+      name: "Susan Santoro"
+      person_id: "102182"
+      character: "Asher's Wife"
+    - role: "Replacement Performer"
+      name: "Kelli Severson"
+      person_id: "63063"
+      character: "Judah's Wife"
+    - role: "Replacement Performer"
+      name: "Malinda Farrington"
+      person_id: "71803"
+      character: "Levi's Wife"
+    - role: "Replacement Performer"
+      name: "Mamie Duncan Gibbs"
+      person_id: "71826"
+      character: "Napthali's Wife"
+    - role: "Replacement Performer"
+      name: "Jocelyn Vodovoz Cook"
+      person_id: "56173"
+      character: "Reuben's Wife"
+    - role: "Replacement Performer"
+      name: "Bryan Batt"
+      person_id: "13289"
+      character: "Reuben; Pharaoh"
+    - role: "Replacement Performer"
+      name: "Paul Harman"
+      person_id: "87672"
+      character: "Simeon"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-12-26"
@@ -499,11 +908,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -539,7 +945,8 @@ Joseph... was first presented as a 15-minute "pop cantata" at Colet Court School
 | Field | Value |
 | --- | --- |
 | Opened | 1993-11-10 |
-| Previewed from | — |
+| Previewed from | 1993-10-26 |
+| Previews | 17 |
 | Closed | 1994-05-29 |
 | Performances | 231 |
 | Intermissions | 1 |
@@ -556,22 +963,35 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Apache Dancer | Tim Schultheis |
+| Apache Dancer; Benjamin's Wife | Tina Ou |
+| Apache Dancer; Zebulon | Tim Schultheis |
 | Asher | Timothy Smith |
 | Asher's Wife | Lisa Akey |
+| Baker; Issachar | Bill Nolte |
 | Benjamin | Ty Taylor |
 | Benjamin's Wife | Tina Ou |
 | Butler | Glenn Sneed |
+| Butler; Gad | Glenn Sneed |
 | Children's Choir | The Carolabbe Chorus |
 | Children's Choir | La Petite Musicale |
 | Children's Choir | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Children's Choir [Alternate] | The Carolabbe Chorus |
+| Children's Choir [Alternate] | La Petite Musicale |
+| Children's Choir [Alternate] | Long Island Performing Arts Center Choir |
+| Children's Choir [Alternate] | The William F Halloran Vocal Ensemble |
 | Dan | Joseph Savant |
+| Dan's Wife | Sarah Miles |
 | Gad's Wife | Betsy Chang |
 | Issachar | Bill Nolte |
+| Issachar's Wife | Jacquie Porter |
 | Jacob/Potiphar/Guru | Clifford David |
+| Jacob; Potiphar; Guru | Clifford David |
 | Joseph | Michael Damian |
 | Judah | Gerry McIntyre |
+| Judah's Wife | Susan Carr George |
 | Levi | Robert Torti |
 | Levi's Wife | Jocelyn Vodovoz Cook |
+| Mrs. Potiphar; Napthali's Wife | Julie Bond |
 | Napthali | Danny Bolero |
 | Napthali's Wife | Julie Bond |
 | Narrator | Kelli Rabke |
@@ -581,25 +1001,63 @@ No pre-Broadway engagement recorded.
 | Performer | Kelli Severson |
 | Performer | Matthew Zarley |
 | Performer | Ron Kellum |
+| Pharaoh; Levi | Robert Torti |
 | Reuben | Marc Kudisch |
 | Reuben's Wife | Michelle Murlin |
 | Simeon | Neal Ben Ari |
+| Simeon | Neal Benari |
+| Simeon's Wife | Mindy Franzese Wild |
+| Unnamed role | Mamie Duncan Gibbs |
 | Wife | Susan Carr George |
 | Wife | Diana Brownstone |
 | Wife | Jacquie Porter |
 | Wife | Mindy Franzese |
 | Wife | Sarah Miles |
+| Zebulon's Wife | Diana Brownstone |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Guru; Jacob; Potiphar | Bill Nolte | Understudy/Swing |
+| Guru; Jacob; Potiphar | Glenn Sneed | Understudy/Swing |
+| Joseph | Ty Taylor | Understudy/Swing |
+| Narrator | Susan Carr George | Understudy/Swing |
+| Narrator | Lisa Akey | Understudy/Swing |
+| Pharaoh | Joseph Savant | Understudy/Swing |
+| Pharaoh | Marc Kudisch | Understudy/Swing |
+| Swing | Gina Trano | Understudy/Swing |
+| Swing | Andrew Makay | Understudy/Swing |
+| Swing | Janet Rothermel | Understudy/Swing |
+| Swing | Ron Kellum | Understudy/Swing |
+| Swing; Joseph | Matt Zarley | Understudy/Swing |
+| Swing; Narrator | Kelli Severson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Apache Dancer; Zebulon | Matt Zarley | Replacement Performer |
+| Apache Dancer; Zebulon | Richard Stafford | Replacement Performer |
+| Asher's Wife | Susan Santoro | Replacement Performer |
+| Judah's Wife | Kelli Severson | Replacement Performer |
+| Levi's Wife | Malinda Farrington | Replacement Performer |
+| Napthali's Wife | Mamie Duncan Gibbs | Replacement Performer |
+| Reuben's Wife | Jocelyn Vodovoz Cook | Replacement Performer |
+| Reuben; Pharaoh | Bryan Batt | Replacement Performer |
+| Simeon | Paul Harman | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Robert Hirschhorn |
+| Conductor | Patrick Vaccariello |
+| Music Orchestrator | John Cameron |
+| Musical Director | Patrick Vaccariello |
+| Musical Supervisor | Michael Reed |
 | composer | Andrew Lloyd+Webber |
 | conductor | Patrick Vaccariello |
 | musical supervisor | Michael Reed |
@@ -609,6 +1067,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director and Choreographer | Nichola Treherne |
+| Children's Choir Director | Janet Rothermel |
+| Choreographer | Anthony Van+Laast |
+| Director | Steven Pimlott |
 | assistant to the director and choreographer | Nichola Treherne |
 | director | Steven Pimlott |
 
@@ -616,6 +1078,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Nancy Palmatier |
+| Assistant Sound Design | Graham Carmichael, Ron Sinko |
+| Associate Costume Design | Janet Grant |
+| Associate Lighting Design | Alexandra Pontone, Hugh Vanstone, Ted Mather |
+| Associate Scenic Design | Nancy Thun |
+| Costume Design | Mark Thompson |
+| Lighting Design | Andrew Bridge |
+| Scenic Design | Mark Thompson |
+| Sound Design | Martin Levan |
 | assistant costume designer | Nancy Palmatier |
 | assistant sound designer | Ron Sinko |
 | associate costume designer | Janet Grant |
@@ -628,6 +1099,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Company Manager | Jeff Wild |
+| Casting | Johnson Liff Associates |
+| Co-Producer | Rodger Hess, The Shubert Organization |
+| Company Manager | Mark Johnson |
+| General Manager | Nina Lannan, The Really Useful Management Company, Inc. |
+| General Press Representative | Aperture Public Relations |
+| Producer | Andrew Lloyd+Webber, LW Entertainment |
 | assistant company manager | Jeff Wild |
 | casting | Johnson Liff Associates |
 | company manager | Mark Johnson |
@@ -640,6 +1118,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 2nd Assistant Stage Manager | Theresa Bailey |
+| Assistant Stage Manager | Louise Currie, Patricia F. Feldstein, Steve "Doc" Zorthian |
+| Production Manager | Peter Fulbright |
+| Production Stage Manager | Jeff Lee |
+| Stage Manager | J P Elins |
 | assistant stage manager | "Doc" Steve Zorthian |
 | production manager | Peter Fulbright |
 | production stage manager | Jeff Lee |
@@ -649,6 +1132,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Hugh Mason |
+| Cello | Francesca Vanasco |
+| Drums | Gary Tillman |
+| Flute / Clarinet / Sax | Andrew Sterman |
+| French Horn | Steve Zimmerman |
+| Guitar | JJ McGeehan |
+| Keyboard | Grant Sturiale, Jim Abbott, Robert Hirschhorn |
+| Oboe / English Horn | Edward Zuhlke |
+| Percussion | Bill Hayes |
+| Viola | Richard Brice |
+| Violin | Sylvia D'Avanzo |
 | bass | Hugh Mason |
 | cello | Francesca Vanasco |
 | drums | Gary Tillman |
@@ -665,6 +1159,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Concert Master | Sanford Allen |
+| Dance Captain | Sarah Miles |
+| Lyrics | Tim Rice |
+| Music | Andrew Lloyd+Webber |
+| Presenter | James M Nederlander, Terry Allen Kramer |
+| Production Administrator | Alexander Fraser |
+| Set Design Assistant | Richard Jaris |
 | automated lighting programmer | Art Rich |
 | bookwriter | Tim Rice |
 | concert master | Sanford Allen |
@@ -714,13 +1215,9 @@ In Egypt, the brothers beg for food from Joseph, not recognizing him, and Joseph
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

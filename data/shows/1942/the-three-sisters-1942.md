@@ -156,6 +156,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Walter Craig"
+      person_id: "108995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Guthrie McClintic"
+      person_id: "42299"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,12 +178,27 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+    - role: "Producer"
       name: "Katharine Cornell"
       person_id: "62156"
   crew:
@@ -179,8 +208,18 @@ people:
     - role: "assistant stage manager"
       name: "Peter Boyne"
       person_id: "89041"
+    - role: "Stage Manager"
+      name: "Edward P Dimond"
+      person_id: "28188"
+    - role: "Assistant Stage Manager"
+      name: "Peter Boyne"
+      person_id: "89041"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Peter Boyne"
+      person_id: "89041"
+      character: "An Orderly"
 box_office:
   source: null
   first_week: null
@@ -242,6 +281,7 @@ sources:
 | --- | --- |
 | Opened | 1942-12-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-04-03 |
 | Performances | 123 |
 | Intermissions | 0 |
@@ -274,6 +314,8 @@ No pre-Broadway engagement recorded.
 | Rode | Tom McDermott |
 | Soldier | Walter Craig |
 | Solyony | McKay Morris |
+| Unnamed role | Walter Craig |
+| Unnamed role | Guthrie McClintic |
 | Vershinin | Dennis King |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -281,6 +323,12 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| An Orderly | Peter Boyne | Replacement Performer |
 
 ## Music
 
@@ -290,18 +338,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Motley |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Tisdale |
+| General Manager | Gertrude Macy |
+| Press Representative | Walter Alford |
+| Producer | Katharine Cornell |
 | company manager | William Tisdale |
 | general manager | Gertrude Macy |
 | press representative | Walter Alford |
@@ -311,6 +366,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter Boyne |
+| Stage Manager | Edward P Dimond |
 | assistant stage manager | Peter Boyne |
 | stage manager | Edward P Dimond |
 
@@ -322,6 +379,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ladies' costumes | Helene Pons |
+| Translator | Alexander Koirensky, Guthrie McClintic |
+| Writer | Anton Chekhov |
 | theatre owner / operator | Barrymore Theatre Corporation |
 
 ## Box Office

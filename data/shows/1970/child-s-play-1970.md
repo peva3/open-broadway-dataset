@@ -13,7 +13,7 @@ dates:
   opening: "1970-02-17"
   closing: "1970-12-12"
 counts:
-  previews: null
+  previews: 1
   performances: 342
   intermissions: 0
 runtime_minutes: null
@@ -142,7 +142,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Paul Reese"
+      performer: "Ken Howard"
+      person_id: "63167"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joseph Dobbs"
+      performer: "Joseph Hill"
+      person_id: "59672"
+      covers: null
+      start: null
+      end: null
+    - character: "Shea"
+      performer: "Ron Martin"
+      person_id: "95647"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerome Malley"
+      performer: "Michael McGuire"
+      person_id: "78972"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Reese"
+      performer: "Patrick Shea"
+      person_id: "87259"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -154,6 +185,10 @@ people:
       role: "director"
       name: "Joseph Hardy"
       person_id: "59653"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Hardy"
+      person_id: "59653"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -162,11 +197,29 @@ people:
       role: "costume designer"
       name: "Sara Brook"
       person_id: "98610"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sara Brook"
+      person_id: "98610"
   producers:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
     - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
       name: "Samuel Liff"
       person_id: "98381"
   crew:
@@ -179,6 +232,15 @@ people:
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "Assistant Stage Manager"
+      name: "Joseph Hill"
+      person_id: "59672"
   orchestra: []
   replacements: []
 box_office:
@@ -226,7 +288,7 @@ awards:
     result: "won"
     recipient: "Ken Howard"
     recipient_type: "person"
-    person_id: null
+    person_id: "63167"
     productions:
       - "Child's Play"
     production_ids:
@@ -300,11 +362,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -344,6 +404,7 @@ In 1972, Sidney Lumet directed a screen adaptation under the same title, starrin
 | --- | --- |
 | Opened | 1970-02-17 |
 | Previewed from | — |
+| Previews | 1 |
 | Closed | 1970-12-12 |
 | Performances | 342 |
 | Intermissions | 0 |
@@ -371,6 +432,7 @@ No pre-Broadway engagement recorded.
 | McArdle | Lloyd Kramer |
 | Medley | Christopher Deane |
 | O'Donnell | Frank Fiore |
+| Paul Reese | Ken Howard |
 | Paul Reese | "i" Ken Howard |
 | Shea | Patrick Shea |
 | Travis | John Handy |
@@ -380,7 +442,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jerome Malley | Michael McGuire | Understudy/Swing |
+| Joseph Dobbs | Joseph Hill | Understudy/Swing |
+| Paul Reese | Patrick Shea | Understudy/Swing |
+| Shea | Ron Martin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -390,6 +461,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Hardy |
 | assistant to the director | Ben Gerard |
 | director | Joseph Hardy |
 
@@ -397,6 +469,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sara Brook |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Sara Brook |
 | lighting designer | Jo Mielziner |
 
@@ -404,6 +479,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Producer | Samuel Liff |
+| Casting | Joel Thurm |
+| Company Manager | Hugh McGauley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | associate producer | Samuel Liff |
 | casting | Joel Thurm |
@@ -417,6 +499,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joseph Hill |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | John Handy |
 | assistant stage manager | Joseph Hill |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
@@ -429,6 +514,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Sound Created | Gary Harris |
+| Writer | Robert Marasco |
 | playwright | Robert Marasco |
 | theatre owner / operator | The Shubert Organization |
 
@@ -468,13 +555,12 @@ The next morning word comes down from the headmaster's office that the chapel is
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -29,7 +29,35 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Bia Su Chen, the White Snake"
+      performer: "Wang Fu-Jung"
+      person_id: "pbp-wangfujung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cheng Er, the Blue Snake"
+      performer: "Cheng Fu-Chin"
+      person_id: "pbp-chengfuchin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snakes transformed into girls"
+      performer: "Sun Fu-ping"
+      person_id: "pbp-sunfuping"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snakes transformed into girls"
+      performer: "Su Fu-Yun"
+      person_id: "pbp-sufuyun"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -38,11 +66,27 @@ people:
       role: "director"
       name: "Wu Te kwei"
       person_id: "112139"
+    - department: "direction"
+      role: "Director"
+      name: "Tsao Chun ling"
+      person_id: "106280"
   producers:
     - role: "producer"
       name: "Wang Chen tsu"
       person_id: "109419"
-  crew: []
+    - role: "Producer"
+      name: "China Institute of America"
+      person_id: "pbp-chinainstituteofamerica"
+    - role: "Producer"
+      name: "Wang Chen tsu"
+      person_id: "109419"
+  crew:
+    - role: "Stage Manager"
+      name: "Dan Butt"
+      person_id: "pbp-danbutt"
+    - role: "Stage Manager"
+      name: "Lin Hua-ming"
+      person_id: "pbp-linhuaming"
   orchestra: []
   replacements: []
 box_office:
@@ -74,16 +118,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -109,6 +150,7 @@ sources:
 | --- | --- |
 | Opened | 1963-01-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-01-05 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -122,11 +164,22 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Bia Su Chen, the White Snake | Wang Fu-Jung |
+| Cheng Er, the Blue Snake | Cheng Fu-Chin |
+| Snakes transformed into girls | Su Fu-Yun |
+| Snakes transformed into girls | Sun Fu-ping |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -136,6 +189,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tsao Chun ling |
 | director | Wu Te kwei |
 
 ## Design
@@ -146,11 +200,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John H. Wilson |
+| Press Representative | Barry Hyams, Robert Larkin |
+| Producer | China Institute of America, Wang Chen tsu |
 | producer | Wang Chen tsu |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Dan Butt, Lin Hua-ming |
 
 ## Orchestra
 
@@ -158,7 +217,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| American Production Supervisor | Thomas R Skelton |
 
 ## Box Office
 
@@ -179,17 +240,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

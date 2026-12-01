@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-08"
-  closing: null
+  closing: "1928-11-01"
 counts:
   previews: null
   performances: 48
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1928-10-08"
-      end: null
+      end: "1928-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -289,6 +289,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mephistopheles"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Altmeyer; One of the Voices"
+      performer: "Herbert Biberman"
+      person_id: "46530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frosch; A Young Peasant; One of the Voices"
+      performer: "Edward Hogan"
+      person_id: "27976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valentine; One of the Voices"
+      performer: "Douglass Montgomery"
+      person_id: "25771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lilith; Voice of the Ignis Fatuus; One of the Voices"
+      performer: "Rita Vale"
+      person_id: "93549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brander; Voice of the Earth Spirit; One of the Voices"
+      performer: "Martin Wolfson"
+      person_id: "75392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Peasant"
+      performer: "William T Hayes"
+      person_id: "111573"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -301,10 +350,17 @@ people:
       role: "director"
       name: "Friederich Holl"
       person_id: "37174"
+    - department: "direction"
+      role: "Director"
+      name: "Friederich Holl"
+      person_id: "37174"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -341,7 +397,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -371,12 +426,13 @@ sources:
 | --- | --- |
 | Opened | 1928-10-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-11-01 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -387,9 +443,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Student | William Challee |
+| A Young Peasant | William T Hayes |
 | A Young Peasant | William T Hays |
 | A Young Peasant | Edward Hogan |
 | Altmeyer | Herbert Biberman |
+| Altmeyer; One of the Voices | Herbert Biberman |
+| Brander; Voice of the Earth Spirit; One of the Voices | Martin Wolfson |
 | Elizabeth | Anna Kostant |
 | Ensemble | Alan Wallace |
 | Ensemble | Elza Moses |
@@ -410,9 +469,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bernard F Day |
 | Ensemble | Ruth Seward |
 | Faust | George Gaul |
+| Frosch; A Young Peasant; One of the Voices | Edward Hogan |
 | He-Ape | Eric Linden |
+| Lilith; Voice of the Ignis Fatuus; One of the Voices | Rita Vale |
 | Margaret | Helen Chandler |
 | Martha | Helen Westley |
+| Mephistopheles | Dudley Digges |
 | Mephistopheles | Dudley Digges |
 | One of the Voices | Douglass Montgomery |
 | One of the Voices | Herbert J Biberman |
@@ -420,6 +482,7 @@ No pre-Broadway engagement recorded.
 | She-Ape | Christine Putnam |
 | Siebel | Stanley G Wood |
 | The Witch | Gale Sondergaard |
+| Valentine; One of the Voices | Douglass Montgomery |
 | Voice of the Earth Spirit | Martin Wolfson |
 | Voice of the Ignis Fatuus | Rita Vale |
 | Wagner | Walter Vonnegut |
@@ -429,6 +492,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -440,6 +507,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Friederich Holl |
 | director | Friederich Holl |
 
 ## Design
@@ -450,6 +518,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -464,6 +533,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Wolfgang Zeller |
+| Writer | Johann Wolfgang von Goethe |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -484,7 +555,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

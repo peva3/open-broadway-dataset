@@ -422,6 +422,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Virginia Field"
+      person_id: "107868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lorna Lynn"
+      person_id: "68692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Barrett"
+      person_id: "pbp-annbarrett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Red Marshall"
+      person_id: "91929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skat Briggs"
+      performer: "Pat Harrington Sr."
+      person_id: "86804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Gonzales"
+      performer: "Conchita"
+      person_id: "pbp-conchita"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Stranger"
+      performer: "Frank DeRoss"
+      person_id: "35374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ty"
+      performer: "Larry Douglas"
+      person_id: "64682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Miriam Franklin"
+      person_id: "80397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty Belle Randolph; Singing Girl"
+      performer: "Anne Graham"
+      person_id: "5828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete"
+      performer: "Al H Downing"
+      person_id: "1594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "William Skipper"
+      person_id: "111509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Donald Weissmuller"
+      person_id: "24400"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -434,6 +525,10 @@ people:
       role: "orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lyn Murray"
+      person_id: "70363"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar MacGregor"
@@ -446,10 +541,37 @@ people:
       role: "choreographer"
       name: "\"i\" Robert Alton"
       person_id: "93689"
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "direction"
+      role: "General Stage Director"
+      name: "Sam Ledner"
+      person_id: "98134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert Alloy"
+      person_id: "1997"
   producers:
     - role: "producer"
       name: "BG DeSylva"
       person_id: "7993"
+    - role: "Producer"
+      name: "Buddy DeSylva"
+      person_id: "13416"
   crew:
     - role: "stage manager"
       name: "Murray Queen"
@@ -457,8 +579,34 @@ people:
     - role: "assistant stage manager"
       name: "Willie Torpey"
       person_id: "111782"
+    - role: "Stage Manager"
+      name: "Murray Queen"
+      person_id: "83056"
+    - role: "Assistant Stage Manager"
+      name: "Willie Torpery"
+      person_id: "pbp-willietorpery"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jane Churchill"
+      person_id: "52509"
+      character: "Fruit Peddler"
+    - role: "Replacement Performer"
+      name: "Jan Richards"
+      person_id: "pbp-janrichards"
+      character: "Kitty Belle Randolph"
+    - role: "Replacement Performer"
+      name: "Charles King"
+      person_id: "16568"
+      character: "Mike"
+    - role: "Replacement Performer"
+      name: "Lynne Carter"
+      person_id: "70489"
+      character: "Mildred Hunter"
+    - role: "Replacement Performer"
+      name: "Lucita"
+      person_id: "pbp-lucita"
+      character: "Mrs. Gonzales"
 box_office:
   source: null
   first_week: null
@@ -528,6 +676,7 @@ The musical was adapted as the 1942 Metro-Goldwyn-Mayer musical film Panama Hatt
 | --- | --- |
 | Opened | 1940-10-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-03 |
 | Performances | 501 |
 | Intermissions | 1 |
@@ -544,11 +693,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Chiquita | Nadine Gae |
+| Dancing Boy | William Skipper |
 | Dancing Boy | Billy Skipper Jr. |
 | Dancing Boy | Carl Trees |
 | Dancing Boy | Cliff Ferre |
 | Dancing Boy | Don Weismuller |
 | Dancing Boy | Don Weissmuller |
+| Dancing Boy | Donald Weissmuller |
 | Dancing Boy | Fred Nay |
 | Dancing Boy | Harry Rogue |
 | Dancing Boy | Jack Baker |
@@ -568,6 +719,7 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Mary McDownell |
 | Dancing Girl | Audrey Westphal |
 | Dancing Girl | Mimi Berry |
+| Dancing Girl | Miriam Franklin |
 | Dancing Girl | Miriam Franklyn |
 | Dancing Girl | Nancy Chaplin |
 | Dancing Girl | Pat Likely |
@@ -578,23 +730,33 @@ No pre-Broadway engagement recorded.
 | Fruit Peddler | Linda Griffith |
 | Geraldine Bullett | Joan Carroll |
 | Hattie Maloney | Ethel Merman |
+| Kitty Belle Randolph; Singing Girl | Anne Graham |
 | Leila Tree | Phyllis Brooks |
 | Mac | Eppy Pearson |
 | Mike | Jack Donahue |
 | Mildred Hunter | Elaine Shepard |
 | Mrs. Gonzales | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Mrs. Gonzales | Conchita |
 | Nick Bullett | James Dunn |
 | Pete | Al Downing |
+| Pete | Al H Downing |
+| Second Stranger | Frank DeRoss |
 | Singing Girl | Vera Dean |
 | Singing Girl | Janis Carter |
 | Singing Girl | Anne Graham |
 | Singing Girl | Marguerite Benton |
 | Skat Briggs | Pat Harrington |
+| Skat Briggs | Pat Harrington Sr. |
 | Stranger | Frank DeRoss |
 | Ted | Ted Daniels |
 | Tim | Roger Gerry |
 | Tom | Raymond Baine |
+| Ty | Larry Douglas |
 | Ty | Lipman Duckat |
+| Unnamed role | Virginia Field |
+| Unnamed role | Lorna Lynn |
+| Unnamed role | Red Marshall |
+| Unnamed role | Ann Barrett |
 | Vivian Budd | Arthur Treacher |
 | Whitney Randolph | James Kelso |
 | Windy Deegan | Frank Hyers |
@@ -606,10 +768,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Fruit Peddler | Jane Churchill | Replacement Performer |
+| Kitty Belle Randolph | Jan Richards | Replacement Performer |
+| Mike | Charles King | Replacement Performer |
+| Mildred Hunter | Lynne Carter | Replacement Performer |
+| Mrs. Gonzales | Lucita | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Vocal Arrangements | Lyn Murray |
 | lyricist | Cole Porter |
 | orchestrator | Don Walker |
 
@@ -617,18 +790,29 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
+| General Stage Director | Sam Ledner |
+| Staging | Edgar MacGregor |
 | choreographer | "i" Robert Alton |
 | director (staging) | Edgar MacGregor |
 | orchestra director | Gene Salzer |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | Albert Alloy |
+| Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Warren O'Hara |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Jack Charash |
+| Producer | Buddy DeSylva |
 | company manager | Warren O'Hara |
 | general press representative | Nat Dorfman |
 | press representative | Jack Charash |
@@ -638,6 +822,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Willie Torpery |
+| Stage Manager | Murray Queen |
 | assistant stage manager | Willie Torpey |
 | stage manager | Murray Queen |
 
@@ -649,6 +835,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Buddy DeSylva, Herbert Fields |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Orchestral Arrangements | Don Walker, Hans Spialek |
+| Orchestral Arrangments | Robert Russell Bennett |
+| Technical Advisor for Production | Albert A Ostrander |
 | assistant to robert alton | Charles Millang |
 | bookwriter | Herbert Fields |
 | settings/costumes | Raoul Pène+Du+Bois |

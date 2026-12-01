@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1952-04-12"
       end: "1952-05-09"
@@ -99,7 +99,7 @@ sources:
 
 # Betty Hutton and Her All-Star International Show
 
-*Original special · opened 12 April 1952 at the Palace Theatre (Broadway), New York*
+*Original special · opened 12 April 1952 at the Palace Theatre, New York*
 
 ## Run
 
@@ -107,11 +107,12 @@ sources:
 | --- | --- |
 | Opened | 1952-04-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-05-09 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -129,6 +130,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-01-03"
-  closing: null
+  closing: "1933-01-31"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1933-01-03"
-      end: null
+      end: "1933-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -191,6 +191,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Countess de Marq; Elaine Sargeant; Martha Benn; Miss Patricia; Street Girl"
+      performer: "Frances Armstrong"
+      person_id: "34533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milton; Paul Kemble, as Beggar; Paul Kemble, as Playwright; Paul Kemble, as Producer; Senator Caldwell"
+      performer: "Richmond Cooper"
+      person_id: "93302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle Kemble; Mother; Mrs. Nolan; Mrs. Ward"
+      performer: "Lillian Shrewsbury"
+      person_id: "67543"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,14 +220,25 @@ people:
       role: "director (staging)"
       name: "Donald Lamotte Hathway"
       person_id: "24296"
+    - department: "direction"
+      role: "Staging"
+      name: "Donald Lamotte Hathway"
+      person_id: "24296"
     - department: "design"
       role: "scenic designer"
+      name: "Bernard Brooks"
+      person_id: "9570"
+    - department: "design"
+      role: "Scenic Design"
       name: "Bernard Brooks"
       person_id: "9570"
   producers:
     - role: "producer"
       name: "Provincetown Playhouse"
       person_id: "90458"
+    - role: "Producer"
+      name: "Provincetown Playhouse Guild Association"
+      person_id: "pbp-provincetownplayhouseguildassociation"
   crew: []
   orchestra: []
   replacements: []
@@ -243,7 +275,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -273,12 +304,13 @@ sources:
 | --- | --- |
 | Opened | 1933-01-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-01-31 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -289,6 +321,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Belle Kemble | Lillian Shrewsbury |
+| Belle Kemble; Mother; Mrs. Nolan; Mrs. Ward | Lillian Shrewsbury |
+| Countess de Marq; Elaine Sargeant; Martha Benn; Miss Patricia; Street Girl | Frances Armstrong |
 | Elaine Sargeant | Frances Armstrong |
 | Ensemble | Sylvia Tree |
 | Ensemble | Betty Doyle |
@@ -310,6 +344,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Muni Diamond |
 | Ensemble | Ralph Young |
 | Ensemble | Sarah Ellen |
+| Milton; Paul Kemble, as Beggar; Paul Kemble, as Playwright; Paul Kemble, as Producer; Senator Caldwell | Richmond Cooper |
 | Senator Caldwell | Richmond Cooper |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -317,6 +352,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -326,18 +365,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Donald Lamotte Hathway |
 | director (staging) | Donald Lamotte Hathway |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Bernard Brooks |
 | scenic designer | Bernard Brooks |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Provincetown Playhouse Guild Association |
 | producer | Provincetown Playhouse |
 
 ## Stage Crew
@@ -352,6 +394,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Eldon Fillmore |
 | playwright | John Eldon Fillmore |
 
 ## Box Office
@@ -372,7 +415,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1935-12-27"
       end: null
@@ -310,6 +310,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Erik Nordgren, Jr."
+      performer: "Howard Sherman"
+      person_id: "pbp-howardsherman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Patient"
+      performer: "Paul Gallo"
+      person_id: "87618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Owen Russell"
+      person_id: "pbp-owenrussell"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -318,12 +339,23 @@ people:
       role: "director (staging)"
       name: "Marion Gering"
       person_id: "74063"
+    - department: "direction"
+      role: "Staging"
+      name: "Marion Gering"
+      person_id: "74063"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "BP Schulberg"
+      person_id: "8010"
+    - role: "Producer"
       name: "BP Schulberg"
       person_id: "8010"
   crew: []
@@ -384,7 +416,7 @@ sources:
 
 # Tapestry in Gray
 
-*Original play · opened 27 December 1935 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 27 December 1935 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -392,11 +424,12 @@ sources:
 | --- | --- |
 | Opened | 1935-12-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -413,6 +446,7 @@ No pre-Broadway engagement recorded.
 | A Hotel Porter | Alan Morrill |
 | A Medical Corps Major | Franklyn Fox |
 | A Nurse | Muriel Brassler |
+| A Patient | Paul Gallo |
 | A Patient | "iii" Paul Gallo |
 | A Policeman | Jack Harwood |
 | A Servant | Henry Vincent |
@@ -436,7 +470,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Milo Boulton |
 | Ensemble | "i" Owen Russell |
 | Ensemble | Robert Gray |
+| Ensemble | Owen Russell |
 | Erik Nordgren | Melvyn Douglas |
+| Erik Nordgren, Jr. | Howard Sherman |
 | Governess | Cornelia Bell |
 | Gunman | Claude Carey |
 | Iris Nordgren | Elissa Landi |
@@ -454,6 +490,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -462,18 +502,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Marion Gering |
 | director (staging) | Marion Gering |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | BP Schulberg |
 | producer | BP Schulberg |
 
 ## Stage Crew
@@ -488,6 +531,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Martin Flavin |
 | playwright | Martin Flavin |
 
 ## Box Office

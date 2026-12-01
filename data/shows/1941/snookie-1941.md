@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Stupid Stella"
+      performer: "Betty Anne Smith"
+      person_id: "pbp-bettyannesmith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,14 +150,28 @@ people:
       role: "director (staging)"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "direction"
+      role: "Staging"
+      name: "William B Friedlander"
+      person_id: "110202"
     - department: "design"
       role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
     - role: "producer"
       name: "Ole Olsen"
       person_id: "85708"
+    - role: "Producer"
+      name: "Ole Olsen"
+      person_id: "85708"
+    - role: "Producer"
+      name: "Chic Johnson"
+      person_id: "17590"
   crew: []
   orchestra: []
   replacements: []
@@ -216,6 +237,7 @@ sources:
 | --- | --- |
 | Opened | 1941-06-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-06-14 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -243,6 +265,7 @@ No pre-Broadway engagement recorded.
 | Quincy | John Hetherington |
 | Sam Tucker | Jack Hartley |
 | Stupid Stella | Betty Jane Smith |
+| Stupid Stella | Betty Anne Smith |
 | Sue | Julie Stevens |
 | Ten Percent | Lou Lubin |
 | Tommy | Eddie Nugent |
@@ -253,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -261,18 +288,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William B Friedlander |
 | director (staging) | William B Friedlander |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Chic Johnson, Ole Olsen |
 | producer | Ole Olsen |
 
 ## Stage Crew
@@ -287,6 +317,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Jingles | William B Friedlander |
+| Writer | Thomas A Johnstone |
 | playwright | Thomas A Johnstone |
 
 ## Box Office

@@ -499,6 +499,181 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Dancer; The Evening Breeze"
+      performer: "Leticia"
+      person_id: "pbp-leticia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lynn, Royce, and Vanya"
+      person_id: "pbp-lynnroyceandvanya"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Premier Dancer"
+      performer: "Marlin"
+      person_id: "pbp-marlin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Premier Dancer"
+      performer: "Wayne"
+      person_id: "81103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Night; Show Girl"
+      performer: "Cynthia Cavanaugh"
+      person_id: "20189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Robert the Roue\" Singer; A Miner; Andrew; Judge Gabby; Patient; The Candy Butcher"
+      performer: "Bobby Clark"
+      person_id: "12259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Turkish Oomph\" Singer; The Favorite Wife"
+      performer: "Carrie Finnell"
+      person_id: "15103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Patient; Boff; The \"Ragtime\" Kid; The Candy Butcher; William Abernathy"
+      performer: "Pat Harrington Sr."
+      person_id: "86804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Night; Show Girl"
+      performer: "Elnora Hayes"
+      person_id: "30187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Night; Show Girl"
+      performer: "Helen Hudson"
+      person_id: "45298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Night; Show Girl"
+      performer: "Ruth Josephs"
+      person_id: "97244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I Don't Get It\" Singer; \"The Bunny\" Singer"
+      performer: "Marjorie Knapp"
+      person_id: "74426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I Can't Strip to Brahms\" Performer; \"Star and Garter Girls\" Singer; Gloria Pinkee; Jennie Windsor; Nurse; The Girl on the Police Gazette; The Lady that's known as \"Lou\""
+      performer: "Gypsy Rose Lee"
+      person_id: "42489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl; Dancing Girl"
+      performer: "Betty Lee"
+      person_id: "10690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Clerk; Dangerous Dan McGraw; Gus; Mr. Wise; The Persian"
+      performer: "Joe Lyons"
+      person_id: "56391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biff; Court Recorder; Gangster"
+      performer: "Gil Maison"
+      person_id: "40442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Night; Show Girl"
+      performer: "Andrea Mann"
+      person_id: "4591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Night; Show Girl"
+      performer: "Iris Marshall"
+      person_id: "48623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Card Player; Council for the Defense; The Bartender; The Candy Butcher; Victor Windsor"
+      performer: "Eppy Pearson"
+      person_id: "31086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Night; Show Girl"
+      performer: "Lynn Powers"
+      person_id: "70463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Brazilian Nuts\" Performer; 1st Girl"
+      performer: "Juanita Rios"
+      person_id: "60627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "District Attorney; Doctor; Narrator"
+      performer: "Richard Rober"
+      person_id: "93091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Night; Show Girl"
+      performer: "June Sitarr"
+      person_id: "61505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Skipper"
+      person_id: "111509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Clap Your Hands\" Singer; Woman Patient"
+      performer: "Georgia Sothern"
+      person_id: "39756"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -515,6 +690,18 @@ people:
       role: "lyricist"
       name: "Sis Willner"
       person_id: "100359"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ray Sinatra"
+      person_id: "91624"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Ray Sinatra"
+      person_id: "91624"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Lionel Rand"
+      person_id: "pbp-lionelrand"
     - department: "direction"
       role: "choreographer"
       name: "Al White Jr."
@@ -523,6 +710,14 @@ people:
       role: "director (staging)"
       name: "Hassard Short"
       person_id: "44615"
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Al White Jr."
+      person_id: "1709"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
@@ -531,8 +726,23 @@ people:
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
+      name: "Michael Todd"
+      person_id: "79229"
+    - role: "Producer"
       name: "Michael Todd"
       person_id: "79229"
   crew:
@@ -542,12 +752,26 @@ people:
     - role: "general stage manager"
       name: "Frank Hall"
       person_id: "35527"
+    - role: "General Stage Manager"
+      name: "Frank Hall"
+      person_id: "35527"
+    - role: "Assistant Stage Manager"
+      name: "David Jones"
+      person_id: "21893"
   orchestra:
     - instrument: "assistant to mr. horner"
       performer: "Karl Kent"
       person_id: "61901"
       chair: null
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jerome Andrews"
+      person_id: "54782"
+      character: "Premier Dancer"
+    - role: "Replacement Performer"
+      name: "Anita Arden"
+      person_id: "5078"
+      character: "Show Girl"
 box_office:
   source: null
   first_week: null
@@ -624,6 +848,7 @@ Star and Garter, a burlesque theatre opened in 1908 in Chicago by the Columbia A
 | --- | --- |
 | Opened | 1942-06-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-12-04 |
 | Performances | 609 |
 | Intermissions | 1 |
@@ -639,17 +864,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Brazilian Nuts" Performer; 1st Girl | Juanita Rios |
 | "Clap Your Hands" Singer | Georgia Sothern |
+| "Clap Your Hands" Singer; Woman Patient | Georgia Sothern |
+| "I Can't Strip to Brahms" Performer; "Star and Garter Girls" Singer; Gloria Pinkee; Jennie Windsor; Nurse; The Girl on the Police Gazette; The Lady that's known as "Lou" | Gypsy Rose Lee |
 | "I Don't Get It" Dancer | Estelle Sloan |
 | "I Don't Get It" Singer | Marjorie Knapp |
+| "I Don't Get It" Singer; "The Bunny" Singer | Marjorie Knapp |
+| "Robert the Roue" Singer; A Miner; Andrew; Judge Gabby; Patient; The Candy Butcher | Bobby Clark |
 | "The Girl on the Police Gazette" Singer | Frank Price |
 | "Turkish Oomph" Singer | Carrie Finnell |
+| "Turkish Oomph" Singer; The Favorite Wife | Carrie Finnell |
 | 1st Girl | Juanita Rios |
 | 2nd Girl | Geraldine Hudson |
 | A Barber | Arty Conroy |
 | Andrew | Bobby Clark |
+| Another Patient; Boff; The "Ragtime" Kid; The Candy Butcher; William Abernathy | Pat Harrington Sr. |
 | Biff | Gil Maison |
+| Biff; Court Recorder; Gangster | Gil Maison |
+| Card Player; Council for the Defense; The Bartender; The Candy Butcher; Victor Windsor | Eppy Pearson |
 | Council for the Defense | Eppy Pearson |
+| Court Clerk; Dangerous Dan McGraw; Gus; Mr. Wise; The Persian | Joe Lyons |
 | Dancing Girl | Sunny Wright |
 | Dancing Girl | Terry Lasky |
 | Dancing Girl | Betty Lee |
@@ -667,8 +902,10 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Norma Richter |
 | Dancing Girl | Puddy Smith |
 | Dancing Girl | Ruthe Reid |
+| Dancing Girl; Dancing Girl | Betty Lee |
 | Dangerous Dan McGraw | Joe Lyons |
 | District Attorney | Richard Rober |
+| District Attorney; Doctor; Narrator | Richard Rober |
 | Gangster | Dave Jones |
 | La Bumpe | La Verne Lupton |
 | Lady of the Night | Adele Jergens |
@@ -676,7 +913,16 @@ No pre-Broadway engagement recorded.
 | Lady of the Night | Elnora Hayes |
 | Lady of the Night | Helene Hudson |
 | Lady of the Night | Lynn Powers |
+| Lady of the Night; Show Girl | Cynthia Cavanaugh |
+| Lady of the Night; Show Girl | Elnora Hayes |
+| Lady of the Night; Show Girl | Helen Hudson |
+| Lady of the Night; Show Girl | Andrea Mann |
+| Lady of the Night; Show Girl | Iris Marshall |
+| Lady of the Night; Show Girl | June Sitarr |
+| Lady of the Night; Show Girl | Lynn Powers |
+| Lady of the Night; Show Girl | Ruth Josephs |
 | Performer | Victoria Schools |
+| Performer | William Skipper |
 | Performer | Billy Skipper Jr. |
 | Performer | Dorothy Bigby |
 | Performer | Frank Hubert |
@@ -685,8 +931,10 @@ No pre-Broadway engagement recorded.
 | Performer | Kate Frederick |
 | Performer | Michael Lamberti |
 | Performer | Ray Hudson |
+| Performer | Lynn, Royce, and Vanya |
 | Premier Dancer | Ricky Riccardi |
 | Premiere Danseuse | Kate Friedlich |
+| Second Premier Dancer | Wayne |
 | Show Girl | Adele Jurgens |
 | Show Girl | Andrea Mann |
 | Show Girl | Iris Marshall |
@@ -703,9 +951,11 @@ No pre-Broadway engagement recorded.
 | Singer | Richard Finney |
 | Singer | Robert Lenn |
 | The "Ragtime" Kid | Pat Harrington |
+| The Dancer; The Evening Breeze | Leticia |
 | The Girl on the Police Gazette | Gypsy Rose Lee |
 | The Sultan | Glenn Marlin |
 | Third Premier Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Third Premier Dancer | Marlin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -713,10 +963,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Premier Dancer | Jerome Andrews | Replacement Performer |
+| Show Girl | Anita Arden | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestrations | Lionel Rand, Ray Sinatra |
+| Vocal Arrangements | Ray Sinatra |
 | composer | Doris Tauber |
 | lyricist | Sis Willner |
 | vocal music arranger | Ray Sinatra |
@@ -725,6 +984,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Al White Jr. |
+| Staging | Hassard Short |
 | choreographer | Al White Jr. |
 | director (staging) | Hassard Short |
 
@@ -732,6 +993,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Hassard Short |
+| Scenic Design | Harry Horner |
 | costume designer | Irene Sharaff |
 | scenic designer | Harry Horner |
 
@@ -739,6 +1003,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Press Representative | Samuel J Friedman |
+| General Manager | Joseph B Glick |
+| General Press Representative | Bill Doll |
+| Producer | Michael Todd |
 | company press representative | Samuel J Friedman |
 | general manager | Joseph B Glick |
 | general press representative | Bill Doll |
@@ -748,6 +1016,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Jones |
+| General Stage Manager | Frank Hall |
 | assistant stage manager | David Jones |
 | general stage manager | Frank Hall |
 
@@ -761,6 +1031,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "Brazilian Nuts" Lyrics | Albert Stillman |
+| "Brazillian Nuts" Music | Dorival Caymmi |
+| "I Don't Get It" Lyrics | Sis Willner |
+| "I Don't Get It" Music | Doris Tauber |
+| "Robert the Roue" Lyrics | Al Dubin |
+| "Robert the Roue" Music | Frank McCue |
+| "Star and Garter Girls," "For A Quarter" and "Turkish Oomph" Lyrics | Jerry Seelen |
+| "Star and Garter Girls," "For A Quarter" and "Turkish Oomph" Music | Lester Lee |
+| "The Bunny" Lyrics | Harold J Rome |
+| "The Bunny" Music | Harold J Rome |
+| "The Girl on the Police Gazette" Lyrics | Harold Arlen |
+| "The Girl on the Police Gazette" and "Blues in the Night" Music | Harold Arlen |
 | assistant to miss sharaff | Brion Gysin |
 | assistant to mr. todd | Sammy Lambert |
 

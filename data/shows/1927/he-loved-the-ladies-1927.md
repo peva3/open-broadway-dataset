@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-05-10"
-  closing: null
+  closing: "1927-05-31"
 counts:
   previews: null
   performances: 6
@@ -22,7 +22,7 @@ venues:
     - name: "Frolic Theatre"
       city: "New York"
       start: "1927-05-10"
-      end: null
+      end: "1927-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Syncopated Bully Girls"
+      performer: "Cora Youngblood Corson's Band"
+      person_id: "pbp-corayoungbloodcorsonsband"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +143,15 @@ people:
       role: "director"
       name: "Jack Roseleigh"
       person_id: "50615"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Roseleigh"
+      person_id: "50615"
   producers:
     - role: "producer"
+      name: "Lepane Amusement Company"
+      person_id: "66585"
+    - role: "Producer"
       name: "Lepane Amusement Company"
       person_id: "66585"
   crew: []
@@ -176,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1927-05-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-31 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Frolic Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,6 +248,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Stoddard | Ada Lytton Barbour |
 | Phillipa Lee | Isabel Dawn |
 | Syncopated Bully Girls | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Syncopated Bully Girls | Cora Youngblood Corson's Band |
 | Wallin | Thomas V Morrison |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -241,6 +256,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -250,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Roseleigh |
 | director | Jack Roseleigh |
 
 ## Design
@@ -260,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lepane Amusement Company |
 | producer | Lepane Amusement Company |
 
 ## Stage Crew
@@ -274,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Herbert Hall Winslow |
 | playwright | Herbert Hall Winslow |
 
 ## Box Office
@@ -294,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

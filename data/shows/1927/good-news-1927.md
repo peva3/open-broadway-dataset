@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-06"
-  closing: null
+  closing: "1929-01-05"
 counts:
   previews: null
   performances: 557
@@ -22,7 +22,7 @@ venues:
     - name: "Chanin's 46th Street Theatre"
       city: "New York"
       start: "1927-09-06"
-      end: null
+      end: "1929-01-05"
       note: null
   pre_broadway:
     flagged: false
@@ -464,6 +464,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Slats; Ensemble"
+      performer: "Jack Kennedy"
+      person_id: "50377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Penny Singleton"
+      person_id: "pbp-pennysingleton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann Lee"
+      person_id: "pbp-annlee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Irene Warner"
+      person_id: "48580"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -472,6 +500,10 @@ people:
       role: "conductor"
       name: "Alfred Goodman"
       person_id: "2946"
+    - department: "music"
+      role: "Conductor"
+      name: "Al Goodman"
+      person_id: "1586"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bobby Connolly"
@@ -480,6 +512,14 @@ people:
       role: "director"
       name: "Edgar MacGregor"
       person_id: "26928"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Bobby Connolly"
+      person_id: "12262"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -488,10 +528,24 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
       name: "Laurence Schwab"
       person_id: "65142"
+    - role: "Producer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - role: "Producer"
+      name: "Frank Mandel"
+      person_id: "35716"
   crew: []
   orchestra: []
   replacements: []
@@ -527,7 +581,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -566,12 +619,13 @@ The show opened on Broadway in 1927, the same year as Show Boat, but though its 
 | --- | --- |
 | Opened | 1927-09-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-05 |
 | Performances | 557 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Chanin's 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -613,6 +667,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Herbert Rothwell |
 | Ensemble | Irene Hamlin |
 | Ensemble | Irene Warner |
+| Ensemble | Irene Warner |
 | Ensemble | Irving Carter |
 | Ensemble | Jack Boggs |
 | Ensemble | Jack Kennedy |
@@ -631,6 +686,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Roy Nelson |
 | Ensemble | Ruth Kelly |
 | Ensemble | Sherry Pelham |
+| Ensemble | Ann Lee |
 | Flo | Zelma O'Neal |
 | Glee Club Trio | Bob Borger |
 | Glee Club Trio | Bob Rice |
@@ -640,8 +696,10 @@ No pre-Broadway engagement recorded.
 | Patricia Bingham | Shirley Vernon |
 | Pooch Kearney | John Sheehan |
 | Professor Kenyon | Edward Emery |
+| Slats; Ensemble | Jack Kennedy |
 | Sylvester | Don Tomkins |
 | Tom Marlowe | John Price Jones |
+| Unnamed role | Penny Singleton |
 | Windy | Wally Coyle |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -650,16 +708,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Al Goodman |
 | conductor | Alfred Goodman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Edgar MacGregor |
+| Musical Staging | Bobby Connolly |
 | choreographer (musical staging) | Bobby Connolly |
 | director | Edgar MacGregor |
 
@@ -667,6 +732,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Kiviette |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -674,6 +741,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank Mandel, Laurence Schwab |
 | producer | Laurence Schwab |
 
 ## Stage Crew
@@ -688,6 +756,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Buddy DeSylva, Laurence Schwab |
+| Lyrics | Buddy DeSylva, Lew Brown |
+| Music | Ray Henderson |
+| The Band Leader | George Olsen |
+| The College Band | George Olson's Band |
 | bookwriter | Laurence Schwab |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -719,7 +792,6 @@ At the end of the first half of the game the score is 3–0 against Tait. Coach 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

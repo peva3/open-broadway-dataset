@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-01-06"
-  closing: null
+  closing: "1937-01-23"
 counts:
   previews: null
   performances: 21
@@ -22,7 +22,7 @@ venues:
     - name: "New Amsterdam Theatre"
       city: "New York"
       start: "1937-01-06"
-      end: null
+      end: "1937-01-23"
       note: null
   pre_broadway:
     flagged: false
@@ -331,6 +331,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Emilia"
+      performer: "Natalie Hall"
+      person_id: "83813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassio"
+      performer: "G. P. Huntley, Jr."
+      person_id: "pbp-gphuntleyjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator"
+      performer: "Edward James"
+      person_id: "pbp-edwardjames"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -339,102 +360,38 @@ people:
       role: "director (staging)"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2025-03-02"
-  last_week: "2025-06-08"
-  weeks: 15
-  total_gross: 46707506
-  total_attendance: 123996
-  total_performances: 89
-  average_ticket: 376.69
-  average_capacity_pct: 99.9
-  best_week: "2025-06-08"
-  best_week_gross: 3807875
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2025-03-02"
-      gross: 2637158
-      attendance: 7287
-      capacity_pct: 100.0
-      performances: 0
-    - week: "2025-03-09"
-      gross: 2818297
-      attendance: 8336
-      capacity_pct: 100.0
-      performances: 0
-    - week: "2025-03-16"
-      gross: 2824493
-      attendance: 8336
-      capacity_pct: 100.0
-      performances: 0
-    - week: "2025-03-23"
-      gross: 2529484
-      attendance: 8344
-      capacity_pct: 100.0
-      performances: 1
-    - week: "2025-03-30"
-      gross: 3160084
-      attendance: 8344
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2025-04-06"
-      gross: 3179908
-      attendance: 8304
-      capacity_pct: 99.52
-      performances: 8
-    - week: "2025-04-13"
-      gross: 3120321
-      attendance: 8316
-      capacity_pct: 99.66
-      performances: 8
-    - week: "2025-04-20"
-      gross: 3128929
-      attendance: 8321
-      capacity_pct: 99.72
-      performances: 8
-    - week: "2025-04-27"
-      gross: 3122045
-      attendance: 8344
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2025-05-04"
-      gross: 3065728
-      attendance: 8344
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2025-05-11"
-      gross: 3229395
-      attendance: 8344
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2025-05-18"
-      gross: 3206028
-      attendance: 8344
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2025-05-25"
-      gross: 3327505
-      attendance: 8344
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2025-06-01"
-      gross: 3550256
-      attendance: 8344
-      capacity_pct: 100.0
-      performances: 8
-    - week: "2025-06-08"
-      gross: 3807875
-      attendance: 8344
-      capacity_pct: 100.0
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Othello"
   url: "https://en.wikipedia.org/wiki/Othello"
@@ -451,12 +408,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -473,9 +431,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Othello
@@ -493,12 +448,13 @@ Othello has been one of Shakespeare's most popular plays, both among playgoers a
 | --- | --- |
 | Opened | 1937-01-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-01-23 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | New Amsterdam Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -510,8 +466,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Brabantio | Edward Fielding |
 | Cassio | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Cassio | G. P. Huntley, Jr. |
 | Desdemona | Nan Sunderland |
 | Duke of Venice | A P Kaye |
+| Emilia | Natalie Hall |
 | Emilia | Natalie Hall |
 | Ensemble | Sidney Palmer |
 | Ensemble | Vincent Manz |
@@ -551,12 +509,17 @@ No pre-Broadway engagement recorded.
 | Senator | Gaylord B Kingston |
 | Senator | George W Masters |
 | Senator | Henry Walters |
+| Senator | Edward James |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -566,16 +529,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Edmond Jones |
 | director (staging) | Robert Edmond Jones |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Gordon |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -590,24 +557,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 15 |
-| First report | 2025-03-02 |
-| Last report | 2025-06-08 |
-| Total gross | $46,707,506 |
-| Paid attendance | 123,996 |
-| Reported performances | 89 |
-| Average ticket | $376.69 |
-| Average capacity | 99.9% |
-| Best week | 2025-06-08 · $3,807,875 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -633,19 +588,18 @@ Enraged and hurt, Othello resolves to kill his wife and tells Iago to kill Cassi
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Othello](https://en.wikipedia.org/wiki/Othello) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

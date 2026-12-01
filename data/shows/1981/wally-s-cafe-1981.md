@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-05-13"
   opening: "1981-06-12"
   closing: "1981-06-20"
 counts:
-  previews: null
+  previews: 31
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -65,12 +65,28 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Wally"
+      performer: "Jack Betts"
+      person_id: "50080"
+      covers: null
+      start: null
+      end: null
+    - character: "Janet; Louise"
+      performer: "Joan Welles"
+      person_id: "56058"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Fritz Holt"
+      person_id: "37199"
+    - department: "direction"
+      role: "Director"
       name: "Fritz Holt"
       person_id: "37199"
     - department: "design"
@@ -97,12 +113,51 @@ people:
       role: "scenic designer"
       name: "Stuart Wurtzel"
       person_id: "101883"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+    - department: "design"
+      role: "Costume Design"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair Design"
+      name: "John D Quaglia"
+      person_id: "57215"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Robert Philippe"
+      person_id: "94665"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeffrey Schissler"
+      person_id: "54346"
   producers:
     - role: "producer"
       name: "Lita Starr"
       person_id: "68095"
+    - role: "Producer"
+      name: "Barry M Brown"
+      person_id: "8562"
+    - role: "Producer"
+      name: "Lita Starr"
+      person_id: "68095"
+    - role: "Producer"
+      name: "Steven E Leber"
+      person_id: "101641"
+    - role: "Producer"
+      name: "David Krebs"
+      person_id: "pbp-davidkrebs"
   crew:
     - role: "production stage manager"
+      name: "James Pentecost"
+      person_id: "52023"
+    - role: "Production Stage Manager"
       name: "James Pentecost"
       person_id: "52023"
   orchestra: []
@@ -136,12 +191,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -167,7 +219,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1981-06-12 |
-| Previewed from | — |
+| Previewed from | 1981-05-13 |
+| Previews | 31 |
 | Closed | 1981-06-20 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -193,7 +246,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Janet; Louise | Joan Welles | Understudy/Swing |
+| Wally | Jack Betts | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -203,12 +263,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Fritz Holt |
 | director | Fritz Holt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Jeffrey Schissler |
+| Costume Design | Albert Wolsky |
+| Hair Design | John D Quaglia |
+| Lighting Design | Ken Billington |
+| Make-Up Design | Robert Philippe |
+| Scenic Design | Stuart Wurtzel |
 | associate lighting designer | Jeffrey Schissler |
 | costume designer | Albert Wolsky |
 | hair designer | John Quaglia |
@@ -220,6 +287,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting | Amos Abrams |
+| General Manager | Marvin A. Krauss Associates |
+| Press Associate | Sam Rudy |
+| Press Intern | Peter Cromarty |
+| Press Representative | Shirley+Herz+Associates |
+| Producer | Barry M Brown, David Krebs, Lita Starr, Steven E Leber |
 | advertising | Jon Wilner |
 | casting | Amos Abrams |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -231,6 +305,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Pentecost |
 | production stage manager | James Pentecost |
 
 ## Orchestra
@@ -241,6 +316,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Writer | Ron Clark, Sam Bobrick |
 | playwright | Ron Clark |
 | production assistant | Charles Suisman |
 | production photographer | Martha Swope |
@@ -264,8 +341,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -273,7 +348,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

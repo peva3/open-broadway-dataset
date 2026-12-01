@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1947-10-07"
       end: "1947-10-11"
@@ -73,6 +73,10 @@ people:
       role: "director (staging)"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "scenic designer"
       name: "Charles Elson"
@@ -81,8 +85,23 @@ people:
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
+      name: "Robert Reud"
+      person_id: "94727"
+    - role: "Producer"
       name: "Robert Reud"
       person_id: "94727"
   crew: []
@@ -142,7 +161,7 @@ sources:
 
 # Duet for Two Hands
 
-*Original play · opened 07 October 1947 at the Booth Theatre (Broadway), New York*
+*Original play · opened 07 October 1947 at the Booth Theatre, New York*
 
 ## Run
 
@@ -150,11 +169,12 @@ sources:
 | --- | --- |
 | Opened | 1947-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-10-11 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -177,6 +197,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -185,12 +209,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Charles Elson |
+| Scenic Design | Charles Elson |
 | costume designer | Helene Pons |
 | scenic designer | Charles Elson |
 
@@ -198,6 +226,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert Reud |
 | producer | Robert Reud |
 
 ## Stage Crew
@@ -212,6 +241,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mary Hayley Bell |
 | playwright | Mary Hayley Bell |
 
 ## Box Office

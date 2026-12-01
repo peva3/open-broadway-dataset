@@ -19,15 +19,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1958-02-21"
+      end: "1958-02-22"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Adelphi Theatre"
-        city: "London"
-        start: "1958-02-21"
-        end: "1958-02-22"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -276,7 +276,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Tullio"
+      performer: "Michael Smela"
+      person_id: "pbp-michaelsmela"
+      covers: null
+      start: null
+      end: null
+    - character: "Nicky"
+      performer: "Webb Tilton"
+      person_id: "109635"
+      covers: null
+      start: null
+      end: null
+    - character: "Kitty"
+      performer: "Patricia White"
+      person_id: "87126"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -284,7 +302,46 @@ people:
       role: "lyricist (additional)"
       name: "Sheldon Harnick"
       person_id: "99680"
-  producers: []
+    - department: "music"
+      role: "Musical Director"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Joe Moon"
+      person_id: "56433"
+    - department: "direction"
+      role: "Director"
+      name: "Karl Genus"
+      person_id: "pbp-karlgenus"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Charles Weidman"
+      person_id: "17134"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ray Harrison"
+      person_id: "91530"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Design"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
+  producers:
+    - role: "Producer"
+      name: "Richard Ney"
+      person_id: "pbp-richardney"
   crew:
     - role: "production stage manager"
       name: "Jerry Leider"
@@ -292,6 +349,15 @@ people:
     - role: "stage manager"
       name: "\"ii\" Morgan James"
       person_id: "81798"
+    - role: "Production Stage Manager"
+      name: "Jerry Leider"
+      person_id: "54964"
+    - role: "Stage Manager"
+      name: "Morgan James"
+      person_id: "81797"
+    - role: "Stage Manager"
+      name: "Webb Tilton"
+      person_id: "109635"
   orchestra: []
   replacements: []
 box_office:
@@ -323,20 +389,15 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -354,7 +415,7 @@ sources:
 
 # Portofino
 
-*Original musical · opened 21 February 1958 at the Adelphi Theatre, London*
+*Original musical · opened 21 February 1958 at the Adelphi Theatre, New York*
 
 ## Summary
 
@@ -370,20 +431,17 @@ The Broadway production, directed by Karl Genus and choreographed by Charles Wei
 | --- | --- |
 | Opened | 1958-02-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-02-22 |
 | Performances | 3 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Adelphi Theatre | London | 1958-02-21 | 1958-02-22 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -429,32 +487,56 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Kitty | Patricia White | Understudy/Swing |
+| Nicky | Webb Tilton | Understudy/Swing |
+| Tullio | Michael Smela | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Will Irwin |
+| Vocal Arrangements | Joe Moon |
 | lyricist (additional) | Sheldon Harnick |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Charles Weidman, Ray Harrison |
+| Director | Karl Genus |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | J Michael Travis |
+| Lighting Design | Lee Watson |
+| Scenic Design | Wolfgang Roth |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lee Martinec |
+| General Manager | Paul Vroom |
+| Press Representative | David Lipsky |
+| Producer | Richard Ney |
 | press representative | David Lipsky |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jerry Leider |
+| Stage Manager | Morgan James, Webb Tilton |
 | production stage manager | Jerry Leider |
 | stage manager | "ii" Morgan James |
 
@@ -466,6 +548,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Richard Ney |
+| Lyrics | Richard Ney, Sheldon Harnick |
+| Music | Louis Bellson, Will Irwin |
 | assistant to mr. ney | Teresa Calabrese |
 | costumes | J Michael Travis |
 
@@ -488,17 +573,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rodolfo"
+      performer: "Pvt. Eugene Conley"
+      person_id: "pbp-pvteugeneconley"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -182,12 +189,32 @@ people:
       role: "musical director"
       name: "Thomas Martin"
       person_id: "104632"
+    - department: "music"
+      role: "Musical Director"
+      name: "Thomas Martin"
+      person_id: "104632"
+    - department: "music"
+      role: "Composer"
+      name: "Giacomo Puccini"
+      person_id: "40407"
     - department: "direction"
       role: "director (staging)"
       name: "Sally Stanfield"
       person_id: "97988"
+    - department: "direction"
+      role: "Staging"
+      name: "Sally Stanfield"
+      person_id: "97988"
+    - department: "direction"
+      role: "Staging"
+      name: "Leopold Sachse"
+      person_id: "66569"
     - department: "design"
       role: "scenic designer"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Scenic Design"
       name: "HA Condell"
       person_id: "42755"
   producers: []
@@ -256,6 +283,7 @@ sources:
 | --- | --- |
 | Opened | 1945-09-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-05-26 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -290,6 +318,7 @@ No pre-Broadway engagement recorded.
 | Parpignol | Nathaniel Sprinzena |
 | Rodolfo | Giulio Gari |
 | Rodolfo | Eugene Conley |
+| Rodolfo | Pvt. Eugene Conley |
 | Schaunard | Arthur Newman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -298,10 +327,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Giacomo Puccini |
+| Musical Director | Thomas Martin |
 | composer | Giacomo Puccini |
 | musical director | Thomas Martin |
 
@@ -309,12 +344,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Leopold Sachse, Sally Stanfield |
 | director (staging) | Sally Stanfield |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | HA Condell |
 | scenic designer | HA Condell |
 
 ## Producing and Management
@@ -333,6 +370,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Scenes de la vie de Boheme" | Henri Murger |
+| Libretto | Giuseppe Giacosa, Luigi Illica |
 | libretto | Luigi Illica |
 | source material (based on material) | Henri Murger |
 

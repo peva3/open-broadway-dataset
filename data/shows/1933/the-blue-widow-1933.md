@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-08-30"
-  closing: null
+  closing: "1933-09-01"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1933-08-30"
-      end: null
+      end: "1933-09-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,12 +100,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jay Berton"
+      performer: "Don Beddoe"
+      person_id: "pbp-donbeddoe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Talbot"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Harold Winston"
+      person_id: "43483"
+    - department: "direction"
+      role: "Staging"
       name: "Harold Winston"
       person_id: "43483"
   producers: []
@@ -145,7 +163,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -175,12 +192,13 @@ sources:
 | --- | --- |
 | Opened | 1933-08-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-09-01 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -197,7 +215,9 @@ No pre-Broadway engagement recorded.
 | Ellen | Clare Stratton |
 | Horace Jones | Ralph Locke |
 | Jay Berton | Donald Beddoe |
+| Jay Berton | Don Beddoe |
 | Nicky Martin | Harold Conklin |
+| Tony Talbot | Albert Dekker |
 | Tony Talbot | Albert Van Dekker |
 | Tony Talbot | Queenie Smith |
 
@@ -207,6 +227,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -215,6 +239,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harold Winston |
 | director (staging) | Harold Winston |
 
 ## Design
@@ -237,6 +262,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Marianne Brown Waters |
 | playwright | Marianne Brown Waters |
 
 ## Box Office
@@ -257,7 +283,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

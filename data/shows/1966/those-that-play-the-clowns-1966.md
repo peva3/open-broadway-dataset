@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-11-10"
   opening: "1966-11-24"
   closing: "1966-11-26"
 counts:
-  previews: null
+  previews: 16
   performances: 4
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1966-11-24"
       end: "1966-11-26"
@@ -93,12 +93,241 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "1st Drover; Captain"
+      performer: "Lloyd Battista"
+      person_id: "68212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henning"
+      performer: "Thayer David"
+      person_id: "103655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jens"
+      performer: "Jerry Dodge"
+      person_id: "54917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soren Brandes"
+      performer: "Alfred Drake"
+      person_id: "2918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Sophie; Lady in Waiting"
+      performer: "Jane Draper"
+      person_id: "pbp-janedraper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fru Blixen; Lady in Waiting"
+      performer: "Michele Evans"
+      person_id: "pbp-micheleevans"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Lander"
+      performer: "Eduard Franz"
+      person_id: "27613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Soldier"
+      performer: "Patrick Gorman"
+      person_id: "pbp-patrickgorman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valentina Ponti"
+      performer: "Joan Greenwood"
+      person_id: "55915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fru Gerdes; Queen"
+      performer: "Grayson Hall"
+      person_id: "41856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Soldier"
+      performer: "John Holzman"
+      person_id: "57743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince"
+      performer: "Stephen Joyce"
+      person_id: "101303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest; Sergeant"
+      performer: "Taldo Kenyon"
+      person_id: "pbp-taldokenyon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helge; Lady in Waiting"
+      performer: "Myrna LaBow"
+      person_id: "pbp-myrnalabow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King; Peddler"
+      performer: "Leslie Litomy"
+      person_id: "66720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Soldier; Guard"
+      performer: "Edward Rudney"
+      person_id: "pbp-edwardrudney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kaj"
+      performer: "Edgar Stehli"
+      person_id: "26954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tall Man"
+      performer: "Larry Swanson"
+      person_id: "64814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Drover; Sergeant"
+      performer: "Alfred Toigo"
+      person_id: "3067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva; Minister's Daughter"
+      performer: "Fredricka Weber"
+      person_id: "pbp-fredrickaweber"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hr. Blixen; Minister"
+      performer: "Arn Weiner"
+      person_id: "6673"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Valentina Ponti"
+      performer: "Grayson Hall"
+      person_id: "41856"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Lander; Understudy"
+      performer: "Leslie Litomy"
+      person_id: "66720"
+      covers: null
+      start: null
+      end: null
+    - character: "Soren Brandes"
+      performer: "Alfred Toigo"
+      person_id: "3067"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Lloyd Battista"
+      person_id: "68212"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Jane Draper"
+      person_id: "pbp-janedraper"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Michele Evans"
+      person_id: "pbp-micheleevans"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Patrick Gorman"
+      person_id: "pbp-patrickgorman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "John Holzman"
+      person_id: "57743"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Taldo Kenyon"
+      person_id: "pbp-taldokenyon"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Myrna LaBow"
+      person_id: "pbp-myrnalabow"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Edward Rudney"
+      person_id: "pbp-edwardrudney"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Fredricka Weber"
+      person_id: "pbp-fredrickaweber"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Arn Weiner"
+      person_id: "6673"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robin Midgley"
+      person_id: "95159"
+    - department: "direction"
+      role: "Director"
       name: "Robin Midgley"
       person_id: "95159"
     - department: "design"
@@ -109,6 +338,18 @@ people:
       role: "scenic designer"
       name: "Michael Annals"
       person_id: "78419"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "David Black"
@@ -116,6 +357,12 @@ people:
     - role: "producer (in association with)"
       name: "Nathan Friedman"
       person_id: "83918"
+    - role: "Producer"
+      name: "David Black"
+      person_id: "21551"
+    - role: "Associate Producer"
+      name: "Mary Sharmat"
+      person_id: "76250"
   crew:
     - role: "stage manager"
       name: "Donald Buka"
@@ -123,7 +370,17 @@ people:
     - role: "production manager"
       name: "Jose Véga"
       person_id: "59334"
-  orchestra: []
+    - role: "Production Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Stage Manager"
+      name: "Donald Buka"
+      person_id: "24186"
+  orchestra:
+    - instrument: "Percussion"
+      performer: "Herbert Harris"
+      person_id: "46623"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -154,13 +411,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -178,19 +431,20 @@ sources:
 
 # Those That Play the Clowns
 
-*Original play · opened 24 November 1966 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 24 November 1966 at the ANTA Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1966-11-24 |
-| Previewed from | — |
+| Previewed from | 1966-11-10 |
+| Previews | 16 |
 | Closed | 1966-11-26 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -201,6 +455,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Drover; Captain | Lloyd Battista |
+| 1st Soldier | Patrick Gorman |
+| 2nd Drover; Sergeant | Alfred Toigo |
+| 2nd Soldier; Guard | Edward Rudney |
+| Anna Sophie; Lady in Waiting | Jane Draper |
+| Eva; Minister's Daughter | Fredricka Weber |
+| Fru Blixen; Lady in Waiting | Michele Evans |
+| Fru Gerdes; Queen | Grayson Hall |
+| Helge; Lady in Waiting | Myrna LaBow |
+| Henning | Thayer David |
+| Hr. Blixen; Minister | Arn Weiner |
+| Jens | Jerry Dodge |
+| Judge Lander | Eduard Franz |
+| Kaj | Edgar Stehli |
+| King; Peddler | Leslie Litomy |
 | Performer | Stephen Joyce |
 | Performer | Thayer David |
 | Performer | Edgar Stehli |
@@ -210,12 +479,36 @@ No pre-Broadway engagement recorded.
 | Performer | Joan Greenwood |
 | Performer | Leslie Litomy |
 | Performer | Lloyd Battista |
+| Priest; Sergeant | Taldo Kenyon |
+| Prince | Stephen Joyce |
+| Soren Brandes | Alfred Drake |
+| Tall Man | Larry Swanson |
+| Third Soldier | John Holzman |
+| Valentina Ponti | Joan Greenwood |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Judge Lander; Understudy | Leslie Litomy | Understudy/Swing |
+| Soren Brandes | Alfred Toigo | Understudy/Swing |
+| Understudy | John Holzman | Understudy/Swing |
+| Understudy | Arn Weiner | Understudy/Swing |
+| Understudy | Lloyd Battista | Understudy/Swing |
+| Understudy | Edward Rudney | Understudy/Swing |
+| Understudy | Fredricka Weber | Understudy/Swing |
+| Understudy | Jane Draper | Understudy/Swing |
+| Understudy | Michele Evans | Understudy/Swing |
+| Understudy | Myrna LaBow | Understudy/Swing |
+| Understudy | Patrick Gorman | Understudy/Swing |
+| Understudy | Taldo Kenyon | Understudy/Swing |
+| Valentina Ponti | Grayson Hall | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -225,12 +518,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robin Midgley |
 | director | Robin Midgley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Michael Annals |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Michael Annals |
 | lighting designer | Martin Aronstein |
 | scenic designer | Michael Annals |
 
@@ -238,6 +535,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Mary Sharmat |
+| General Press Representative | Frank Goodman, Martin Shwartz |
+| Producer | David Black |
 | producer | David Black |
 | producer (in association with) | Nathan Friedman |
 
@@ -245,17 +545,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Jose Véga |
+| Stage Manager | Donald Buka |
 | production manager | Jose Véga |
 | stage manager | Donald Buka |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Percussion | Herbert Harris |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Nathan Friedman |
+| Writer | Michael Stewart |
 | playwright | Michael Stewart |
 
 ## Box Office
@@ -276,16 +582,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1956-04-24"
       end: "1956-04-28"
@@ -100,7 +100,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Theodore"
+      performer: "Danny Lee"
+      person_id: "pbp-dannylee"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Anne Rogers; Elizabeth Clochessy; Julia Wilson"
+      performer: "Ludi Claire"
+      person_id: "70071"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Westlake"
+      performer: "Fred Eisley"
+      person_id: "36390"
+      covers: null
+      start: null
+      end: null
+    - character: "Harvey Wilson; Kenneth Bixby; Mr. Clayton"
+      performer: "Carl Low"
+      person_id: "14330"
+      covers: null
+      start: null
+      end: null
+    - character: "Theodore"
+      performer: "Philip R. McHugh"
+      person_id: "pbp-philiprmchugh"
+      covers: null
+      start: null
+      end: null
+    - character: "Bellman"
+      performer: "Jim Stevenson"
+      person_id: "55568"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,15 +145,35 @@ people:
       role: "director (staging)"
       name: "Shepard Traube"
       person_id: "99749"
+    - department: "direction"
+      role: "Staging"
+      name: "Shepard Traube"
+      person_id: "99749"
     - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers:
+    - role: "Producer"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - role: "Producer"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
   crew:
     - role: "stage manager"
       name: "Carl Judd"
       person_id: "14315"
+    - role: "Stage Manager"
+      name: "Carl Judd"
+      person_id: "14315"
+    - role: "Stage Manager"
+      name: "Fred Eisley"
+      person_id: "36390"
   orchestra: []
   replacements: []
 box_office:
@@ -148,12 +205,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -172,7 +227,7 @@ sources:
 
 # Goodbye Again
 
-*Revival play · opened 24 April 1956 at the Hayes Theatre, New York*
+*Revival play · opened 24 April 1956 at the Helen Hayes Theatre, New York*
 
 ## Run
 
@@ -180,11 +235,12 @@ sources:
 | --- | --- |
 | Opened | 1956-04-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-04-28 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -204,13 +260,24 @@ No pre-Broadway engagement recorded.
 | Kenneth Bixby | Donald Cook |
 | Maid | Denise Dorin |
 | Mr. Clayton | Burton Mallory |
+| Theodore | Danny Lee |
 | Waiter | Jim Stevenson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne Rogers; Elizabeth Clochessy; Julia Wilson | Ludi Claire | Understudy/Swing |
+| Arthur Westlake | Fred Eisley | Understudy/Swing |
+| Bellman | Jim Stevenson | Understudy/Swing |
+| Harvey Wilson; Kenneth Bixby; Mr. Clayton | Carl Low | Understudy/Swing |
+| Theodore | Philip R. McHugh | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -220,22 +287,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Shepard Traube |
 | director (staging) | Shepard Traube |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| General Press Representative | George Ross |
+| Producer | John H. Del Bondio, Shepard Traube |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Carl Judd, Fred Eisley |
 | stage manager | Carl Judd |
 
 ## Orchestra
@@ -246,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Allan Scott, George Haight |
 | playwright | "ii" Allan Scott |
 
 ## Box Office
@@ -267,7 +341,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -275,7 +348,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

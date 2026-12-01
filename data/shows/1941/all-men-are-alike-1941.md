@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1941-10-06"
       end: "1941-11-01"
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Frankie Marriott"
+      performer: "Lilian Bond"
+      person_id: "67232"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +150,15 @@ people:
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Lee Ephraim"
+      person_id: "65609"
+    - role: "Producer"
       name: "Lee Ephraim"
       person_id: "65609"
   crew: []
@@ -207,7 +221,7 @@ sources:
 
 # All Men Are Alike
 
-*Original play · opened 06 October 1941 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 06 October 1941 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -220,11 +234,12 @@ It ran at the Strand Theatre in London for only 65 performances, considerably sh
 | --- | --- |
 | Opened | 1941-10-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-11-01 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -241,6 +256,7 @@ No pre-Broadway engagement recorded.
 | Constable | William Valentine |
 | Cyrano De Veau | Rolfe Sedan |
 | Elizabeth Popday | Velma Royton |
+| Frankie Marriott | Lilian Bond |
 | Frankie Marriott | Lillian Bond |
 | MacFarlane | Ian Martin |
 | Major Gaunt | A P Kaye |
@@ -257,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -269,12 +289,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Ephraim |
 | producer | Lee Ephraim |
 
 ## Stage Crew
@@ -289,6 +311,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Vernon Sylvaine |
 | playwright | Vernon Sylvaine |
 
 ## Box Office

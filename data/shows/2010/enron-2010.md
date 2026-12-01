@@ -13,8 +13,8 @@ dates:
   opening: "2010-04-27"
   closing: "2010-05-09"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 16
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -170,7 +170,110 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Analyst; Employee; News Reporter"
+      performer: "Jordan Ballard"
+      person_id: "59244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Security Guard; Trader"
+      performer: "Brandon J Dirden"
+      person_id: "12654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Board Member; Employee; Lehman Brother; Trader"
+      performer: "Rightor Doyle"
+      person_id: "93401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Andersen; Lehman Brother; Police Officer; Trader"
+      performer: "Anthony Holds"
+      person_id: "6179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawyer; Trader"
+      performer: "Ty Jones"
+      person_id: "106333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawyer; Trader"
+      performer: "Ian Kahn"
+      person_id: "47926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Employee; Hewitt; News Reporter"
+      performer: "January LaVoy"
+      person_id: "53042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Analyst; Judge; Senator; Trader"
+      performer: "Tom Nelis"
+      person_id: "105533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daughter [Alternate]"
+      performer: "Madisyn Shipman"
+      person_id: "71487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Analyst; Court Officer; Trader"
+      performer: "Jeff Skowron"
+      person_id: "54226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congresswoman; Irene Grant; Sheryl Sloman"
+      performer: "Lusia Strus"
+      person_id: "70240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daughter [Alternate]"
+      performer: "Mary Stewart Sullivan"
+      person_id: "76272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Analyst; Ramsay; Trader"
+      performer: "Noah Weisberg"
+      person_id: "85064"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Ben Hartley"
+      person_id: "9206"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Ellyn Marie Marsh"
+      person_id: "30128"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -190,6 +293,22 @@ people:
       role: "associate director"
       name: "Sophie Hunter"
       person_id: "100611"
+    - department: "direction"
+      role: "Director"
+      name: "Rupert Goold"
+      person_id: "96875"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Sophie Hunter"
+      person_id: "100611"
+    - department: "direction"
+      role: "Choreography"
+      name: "Scott Ambler"
+      person_id: "98927"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Ben Hartley"
+      person_id: "9206"
     - department: "design"
       role: "sound designer"
       name: "Adam Cork"
@@ -222,6 +341,38 @@ people:
       role: "associate costume designer"
       name: "Patrick Bevilacqua"
       person_id: "87147"
+    - department: "design"
+      role: "Sound Design"
+      name: "Adam Cork"
+      person_id: "766"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Video and Projection Design"
+      name: "Jon Driscoll"
+      person_id: "59025"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "producer"
       name: "Anita Waxman"
@@ -232,11 +383,143 @@ people:
     - role: "associate producer"
       name: "Jeremy Scott Blaustein"
       person_id: "54752"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Matthew Byam Shaw"
+      person_id: "76670"
+    - role: "Producer"
+      name: "ACT Productions"
+      person_id: "445"
+    - role: "Producer for Neal Street"
+      name: "Caro Newling"
+      person_id: "pbp-caronewling"
+    - role: "Producer"
+      name: "Neal Street Productions"
+      person_id: "84020"
+    - role: "Producer"
+      name: "M. Beverly Bartner"
+      person_id: "pbp-mbeverlybartner"
+    - role: "Producer"
+      name: "Norman Tulchin"
+      person_id: "85511"
+    - role: "Producer"
+      name: "Lee Menzies"
+      person_id: "pbp-leemenzies"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "INFINITY Stages"
+      person_id: "pbp-infinitystages"
+    - role: "Producer"
+      name: "JK Productions"
+      person_id: "pbp-jkproductions"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Mallory Factor"
+      person_id: "pbp-malloryfactor"
+    - role: "Producer"
+      name: "Michael Filerman"
+      person_id: "78660"
+    - role: "Producer"
+      name: "Ian Flooks"
+      person_id: "pbp-ianflooks"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "James Fuld Jr."
+      person_id: "51533"
+    - role: "Producer"
+      name: "Dena Hammerstein"
+      person_id: "pbp-denahammerstein"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Rodger Hess"
+      person_id: "95295"
+    - role: "Producer"
+      name: "Sharon Karmazin"
+      person_id: "99530"
+    - role: "Producer"
+      name: "Cheryl Lachowicz"
+      person_id: "pbp-cheryllachowicz"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Parnassus Enterprise Inc"
+      person_id: "pbp-parnassusenterpriseinc"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Judith Resnick"
+      person_id: "60725"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Joan Stein"
+      person_id: "56028"
+    - role: "Producer"
+      name: "James Gunderson"
+      person_id: "pbp-jamesgunderson"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Producer"
+      name: "Barry &amp; Carole Kaye"
+      person_id: "pbp-barryampcarolekaye"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Jeremy Scott Blaustein"
+      person_id: "54752"
+    - role: "Original Producer"
+      name: "Headlong Theatre"
+      person_id: "44837"
+    - role: "Original Producer"
+      name: "Chichester Festival Theatre"
+      person_id: "17595"
+    - role: "Original Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
   crew:
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
     - role: "stage manager"
+      name: "Matthew Farrell"
+      person_id: "76688"
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
   orchestra: []
@@ -354,10 +637,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -396,8 +677,9 @@ Enron (stylised as ENRON) is a 2009 play by the British playwright Lucy Prebble,
 | --- | --- |
 | Opened | 2010-04-27 |
 | Previewed from | 2010-04-08 |
+| Previews | 22 |
 | Closed | 2010-05-09 |
-| Performances | unknown |
+| Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
@@ -413,19 +695,32 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Analyst | Tom Nelis |
 | Analyst | Noah Weisberg |
+| Analyst; Court Officer; Trader | Jeff Skowron |
+| Analyst; Employee; News Reporter | Jordan Ballard |
+| Analyst; Judge; Senator; Trader | Tom Nelis |
+| Analyst; Ramsay; Trader | Noah Weisberg |
 | Andy Fastow | Stephen Kunken |
+| Arthur Andersen; Lehman Brother; Police Officer; Trader | Anthony Holds |
+| Board Member; Employee; Lehman Brother; Trader | Rightor Doyle |
 | Claudia Roe | Marin Mazzie |
+| Congresswoman; Irene Grant; Sheryl Sloman | Lusia Strus |
 | Daughter | Madisyn Shipman |
 | Daughter | Mary Stewart Sullivan |
+| Daughter [Alternate] | Madisyn Shipman |
+| Daughter [Alternate] | Mary Stewart Sullivan |
 | Employee | Jordan Ballard |
+| Employee; Hewitt; News Reporter | January LaVoy |
 | Hewitt | January LaVoy |
 | Irene Grant | Lusia Strus |
 | Jeffrey Skilling | Norbert Leo Butz |
 | Kenneth Lay | Gregory Itzin |
 | Lawyer | Ian Kahn |
+| Lawyer; Trader | Ty Jones |
+| Lawyer; Trader | Ian Kahn |
 | Performer | Ellyn Marie Marsh |
 | Performer | Ben Hartley |
 | Security Guard | Brandon J Dirden |
+| Security Guard; Trader | Brandon J Dirden |
 | Trader | Ty Jones |
 | Trader | Brandon Dirden |
 | Trader | Jeff Skowron |
@@ -436,7 +731,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Ellyn Marie Marsh | Understudy/Swing |
+| Understudy | Ben Hartley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -446,6 +748,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Ben Hartley |
+| Associate Director | Sophie Hunter |
+| Choreography | Scott Ambler |
+| Director | Rupert Goold |
 | assistant choreographer | Ben Hartley |
 | associate director | Sophie Hunter |
 | choreographer | Scott Ambler |
@@ -455,6 +761,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Patrick Bevilacqua |
+| Associate Lighting Designer | Michael Jones |
+| Associate Scenic Designer | Christine Peters |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Anthony Ward |
+| Lighting Design | Mark Henderson |
+| Sound Design | Adam Cork |
+| Video and Projection Design | Jon Driscoll |
 | associate costume designer | Patrick Bevilacqua |
 | associate lighting designer | Michael Jones |
 | associate scenic designer | Christine Peters |
@@ -468,6 +782,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Jeromy Smith, Michael Sag |
+| Associate Producer | Jeremy Scott Blaustein |
+| Casting | Telsey + Company |
+| Company Manager | Mary Miller |
+| General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
+| Interactive Marketing Services | Situation Interactive |
+| Original Producer | Chichester Festival Theatre, Headlong Theatre, The Royal Court Theatre |
+| Press Representative | Diana Rissetto, Elon Rutberg |
+| Producer | ACT Productions, Anita Waxman, Barry &amp; Carole Kaye, Barry &amp; Fran Weissler, Bob Boyett, Cheryl Lachowicz, Daryl Roth, Dena Hammerstein, INFINITY Stages, Ian Flooks, JAM Theatricals, JK Productions, James Fuld Jr., James Gunderson, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Joan Stein, Jon B Platt, Judith Resnick, Lee Menzies, M. Beverly Bartner, Mallory Factor, Matthew Byam Shaw, Michael Filerman, Neal Street Productions, Norman Tulchin, Ostar Productions, Parnassus Enterprise Inc, Rodger Hess, Ronald Frankel, Scott M. Delman, Sharon Karmazin, Stewart F. Lane/Bonnie Comley, The Araca Group, The Shubert Organization, Weinstein Live Entertainment |
+| Producer for Neal Street | Caro Newling |
 | advertising | Inc. Serino Coyne |
 | associate producer | Jeremy Scott Blaustein |
 | casting | Telsey + Company |
@@ -483,6 +808,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Barclay Stiff |
+| Stage Manager | Matthew Farrell |
 | production stage manager | Barclay Stiff |
 | stage manager | Matthew Farrell |
 
@@ -494,6 +821,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Composition | Adam Cork |
+| Dance Captain | Ben Hartley |
+| General Management | RichardsCliman Inc |
+| Playwright | Lucy Prebble |
+| Set Design | Anthony Ward |
+| Technical Supervision | Hudson Theatrical Associates |
+| Vocal Coach | David Shrubsole |
 | playwright | Lucy Prebble |
 | technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -538,12 +872,9 @@ The play concerns the financial scandal and collapse of Enron, the American ener
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

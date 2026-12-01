@@ -198,6 +198,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Aaronson"
+      performer: "Richard S Bishop"
+      person_id: "93109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thomas Ewell"
+      person_id: "104450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Crahan Denton"
+      person_id: "19947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Ellis"
+      person_id: "16250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hunk"
+      performer: "Karl Malden"
+      person_id: "90527"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,19 +241,36 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
       name: "Alan Anderson"
       person_id: "1747"
     - role: "assistant stage manager"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "Stage Manager"
+      name: "Alan Anderson"
+      person_id: "1747"
+    - role: "Assistant Stage Manager"
       name: "John Fearnley"
       person_id: "57436"
   orchestra: []
@@ -293,6 +345,7 @@ The film script was heavily changed from the play. John Huston was so angry abou
 | --- | --- |
 | Opened | 1939-11-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-02-24 |
 | Performances | 105 |
 | Intermissions | 0 |
@@ -315,12 +368,14 @@ No pre-Broadway engagement recorded.
 | First Woman Tourist | Norma Millay |
 | Gage | Crahan Denton |
 | Hunk | Karl Malden |
+| Hunk | Karl Malden |
 | Jerry | James Gregory |
 | John Horn | Averell Harris |
 | Killarney | Ruth March |
 | King McCloud | Paul Muni |
 | Monte | Alfred Etcheverry |
 | Mr. Aaronson | Richard Bishop |
+| Mr. Aaronson | Richard S Bishop |
 | Mr. Wheeler | Richard Barbee |
 | Mrs. Aaronson | Goldie Hannelin |
 | Mrs. Wheeler | Ethel Jackson |
@@ -331,6 +386,9 @@ No pre-Broadway engagement recorded.
 | Sam | Hudson Shotwell |
 | Second Woman Tourist | Helen Carroll |
 | Sherriff Gash | Ralph Theodore |
+| Unnamed role | Thomas Ewell |
+| Unnamed role | Charles Ellis |
+| Unnamed role | Crahan Denton |
 | Victor D'Alcala | José Ferrer |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -338,6 +396,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -347,18 +409,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Press Representative | Harry Forwood, Phil Stevenson, William Fields |
+| Producer | The Playwrights' Company |
 | business manager | Victor Samrock |
 | press representative | Phil Stevenson |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -367,6 +434,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Fearnley |
+| Stage Manager | Alan Anderson |
 | assistant stage manager | John Fearnley |
 | stage manager | Alan Anderson |
 
@@ -378,6 +447,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Maxwell Anderson |
 | playwright | Maxwell Anderson |
 | theatre owner / operator | Barrymore Theatre Corporation |
 

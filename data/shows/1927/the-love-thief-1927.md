@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-24"
-  closing: null
+  closing: "1927-02-01"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Eltinge 42nd Street Theatre"
       city: "New York"
       start: "1927-01-24"
-      end: null
+      end: "1927-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -94,8 +94,18 @@ people:
       role: "director (staging)"
       name: "Frank Keenan"
       person_id: "35621"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Keenan"
+      person_id: "35621"
   producers:
     - role: "producer"
+      name: "Phil Werner"
+      person_id: "89637"
+    - role: "Producer"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Producer"
       name: "Phil Werner"
       person_id: "89637"
   crew: []
@@ -134,7 +144,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -164,12 +173,13 @@ sources:
 | --- | --- |
 | Opened | 1927-01-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-02-01 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Eltinge 42nd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,6 +204,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +216,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Keenan |
 | director (staging) | Frank Keenan |
 
 ## Design
@@ -212,6 +227,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Goldreyer, Phil Werner |
 | producer | Phil Werner |
 
 ## Stage Crew
@@ -226,6 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Martin Brown |
 | playwright | Martin Brown |
 
 ## Box Office
@@ -246,7 +263,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

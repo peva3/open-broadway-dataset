@@ -65,12 +65,110 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Galbraith"
+      performer: "Molly Ardrey"
+      person_id: "pbp-mollyardrey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hoyt"
+      performer: "Rosalind Cash"
+      person_id: "95972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Stevens"
+      performer: "Bob Cummings"
+      person_id: "11968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Maggie Stevens"
+      performer: "Arlene Golonka"
+      person_id: "6572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Bailey"
+      performer: "Art Lund"
+      person_id: "6788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Linn Mason"
+      person_id: "pbp-linnmason"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Julia Stevens"
+      performer: "Lois Nettleton"
+      person_id: "68366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Stanley Carter"
+      performer: "Gary Pillar"
+      person_id: "pbp-garypillar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Peters"
+      performer: "Arlene Walker"
+      person_id: "pbp-arlenewalker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Justin Kempp"
+      performer: "Bernie West"
+      person_id: "9801"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Hoyt; Mrs. Julia Stevens; Mrs. Maggie Stevens; Mrs. Peters; Nurse"
+      performer: "Molly Ardrey"
+      person_id: "pbp-mollyardrey"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Stanley Carter; Roy Bailey"
+      performer: "Chet Leaming"
+      person_id: "17573"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Justin Kempp"
+      performer: "Art Lund"
+      person_id: "6788"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert Stevens"
+      performer: "Bernie West"
+      person_id: "9801"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Dan Levin"
+      person_id: "20683"
+    - department: "direction"
+      role: "Director"
       name: "Dan Levin"
       person_id: "20683"
     - department: "design"
@@ -85,12 +183,36 @@ people:
       role: "scenic designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Hunt"
+      person_id: "89233"
   producers:
     - role: "producer"
       name: "Martin Lee"
       person_id: "75299"
+    - role: "Producer"
+      name: "Garrick Producing Co"
+      person_id: "37643"
+    - role: "Producer"
+      name: "Martin Lee"
+      person_id: "75299"
   crew:
     - role: "stage manager"
+      name: "Chet Leaming"
+      person_id: "17573"
+    - role: "Production Stage Manager"
+      name: "Kenneth Mays"
+      person_id: "pbp-kennethmays"
+    - role: "Stage Manager"
       name: "Chet Leaming"
       person_id: "17573"
   orchestra: []
@@ -124,11 +246,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -155,6 +276,7 @@ sources:
 | --- | --- |
 | Opened | 1966-01-19 |
 | Previewed from | 1966-01-01 |
+| Previews | unknown |
 | Closed | 1966-01-22 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -170,17 +292,36 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dr. Justin Kempp | Bernie West |
+| Dr. Stanley Carter | Gary Pillar |
+| Mrs. Galbraith | Molly Ardrey |
+| Mrs. Hoyt | Rosalind Cash |
+| Mrs. Julia Stevens | Lois Nettleton |
+| Mrs. Maggie Stevens | Arlene Golonka |
+| Mrs. Peters | Arlene Walker |
+| Nurse | Linn Mason |
 | Performer | Bob Cummings |
 | Performer | Arlene Golonka |
 | Performer | Art Lund |
 | Performer | Lois Nettleton |
 | Performer | Rosalind Cash |
+| Robert Stevens | Bob Cummings |
+| Roy Bailey | Art Lund |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Justin Kempp | Art Lund | Understudy/Swing |
+| Dr. Stanley Carter; Roy Bailey | Chet Leaming | Understudy/Swing |
+| Mrs. Hoyt; Mrs. Julia Stevens; Mrs. Maggie Stevens; Mrs. Peters; Nurse | Molly Ardrey | Understudy/Swing |
+| Robert Stevens | Bernie West | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -190,12 +331,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dan Levin |
 | director | Dan Levin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Peter Hunt |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Ann Roth |
 | lighting designer | Peter Hunt |
 | scenic designer | Will Steven Armstrong |
@@ -204,12 +349,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Garrick Producing Co, Martin Lee |
 | producer | Martin Lee |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kenneth Mays |
+| Stage Manager | Chet Leaming |
 | stage manager | Chet Leaming |
 
 ## Orchestra
@@ -220,6 +369,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Tugend |
 | playwright | Harry Tugend |
 
 ## Box Office
@@ -240,7 +390,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -248,7 +398,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

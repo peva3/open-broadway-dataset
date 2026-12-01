@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-04-16"
   opening: "1981-04-30"
   closing: "1981-05-03"
 counts:
-  previews: null
+  previews: 16
   performances: 5
   intermissions: 1
 runtime_minutes: null
@@ -296,7 +296,174 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "La Mome Pistache; The Snake"
+      performer: "Zizi Jeanmaire"
+      person_id: "pbp-zizijeanmaire"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adam; Ensemble"
+      performer: "Darrell Barnett"
+      person_id: "21312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court President; Monarchist; Prosecutor"
+      performer: "Thomas Batten"
+      person_id: "104355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Patron; Policeman; The Snake"
+      performer: "Dennis Batutis"
+      person_id: "23001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Etienne; Policeman"
+      performer: "Tom Breslin"
+      person_id: "105309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Paul Barriere"
+      performer: "David Brooks"
+      person_id: "21565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Model"
+      performer: "Deborah Carlson"
+      person_id: "22669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff; Chief Justice; Tabac Waiter"
+      performer: "Joe Cusanelli"
+      person_id: "56282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Policeman"
+      performer: "John Dolf"
+      person_id: "57287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Photographer"
+      performer: "James Dunne"
+      person_id: "51434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Patron"
+      performer: "Nealey Gilbert"
+      person_id: "84023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Snake"
+      performer: "James Horvath"
+      person_id: "51664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mimi"
+      performer: "Donna King"
+      person_id: "24454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Snake"
+      performer: "Steven LaChance"
+      person_id: "101671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Policeman; The Snake"
+      performer: "Kevin McCready"
+      person_id: "63679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jailer; Policeman; Second Waiter"
+      performer: "John Remme"
+      person_id: "58426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudine; Eve"
+      performer: "Pamela Sousa"
+      person_id: "86686"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Kim Noor"
+      person_id: "63812"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Bob Renny"
+      person_id: "12128"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Paul Barriere"
+      performer: "Thomas Batten"
+      person_id: "104355"
+      covers: null
+      start: null
+      end: null
+    - character: "Hercule"
+      performer: "Joe Cusanelli"
+      person_id: "56282"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Aristide Forestier"
+      performer: "Michael Dantuono"
+      person_id: "78582"
+      covers: null
+      start: null
+      end: null
+    - character: "Boris Adzinidzinadze"
+      performer: "Mitchell Greenberg"
+      person_id: "81192"
+      covers: null
+      start: null
+      end: null
+    - character: "Claudine"
+      performer: "Donna King"
+      person_id: "24454"
+      covers: null
+      start: null
+      end: null
+    - character: "Theophile"
+      performer: "John Remme"
+      person_id: "58426"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -320,8 +487,36 @@ people:
       role: "musical director"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Dance Arrangements and New Dance Music"
+      name: "Donald York"
+      person_id: "24412"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
     - department: "direction"
       role: "director"
+      name: "Roland Petit"
+      person_id: "95513"
+    - department: "direction"
+      role: "Director"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "direction"
+      role: "Staging and Choreography for Entire Production"
       name: "Roland Petit"
       person_id: "95513"
     - department: "design"
@@ -340,10 +535,48 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Franca Squarciapino"
+      person_id: "34512"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Design"
+      name: "Larry Spurgeon"
+      person_id: "64805"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Carole J Shorenstein"
       person_id: "14867"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Charles Kelman"
+      person_id: "pbp-charleskelman"
   crew:
     - role: "production stage manager"
       name: "Mortimer Halpern"
@@ -352,6 +585,15 @@ people:
       name: "Nate Barnett"
       person_id: "83883"
     - role: "assistant stage manager"
+      name: "Sherry Lambert"
+      person_id: "99822"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Nate Barnett"
+      person_id: "83883"
+    - role: "Assistant Stage Manager"
       name: "Sherry Lambert"
       person_id: "99822"
   orchestra: []
@@ -430,11 +672,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -471,7 +710,8 @@ The original Broadway production ran for over two years beginning in 1953, and t
 | Field | Value |
 | --- | --- |
 | Opened | 1981-04-30 |
-| Previewed from | — |
+| Previewed from | 1981-04-16 |
+| Previews | 16 |
 | Closed | 1981-05-03 |
 | Performances | 5 |
 | Intermissions | 1 |
@@ -488,11 +728,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adam | Darrell Barnett |
+| Adam; Ensemble | Darrell Barnett |
 | Apache Leader | Luigi Bonino |
 | Bailiff | Joe Cusanelli |
 | Bailiff/Tabac Waiter/Chief Justice | Joseph Cusanelli |
+| Bailiff; Chief Justice; Tabac Waiter | Joe Cusanelli |
 | Boris Adzinidzinadze | Avery Schreiber |
+| Claudine; Eve | Pamela Sousa |
 | Court President/Monarchist/Prosecutor | Tom Batten |
+| Court President; Monarchist; Prosecutor | Thomas Batten |
 | Ensemble | Brenda Holmes |
 | Ensemble | Daryl Richardson |
 | Ensemble | Donna King |
@@ -507,12 +751,25 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nancy Hess |
 | Ensemble | Pam Cecil |
 | Ensemble | Rosemary Rado |
+| Ensemble; Mimi | Donna King |
+| Ensemble; Model | Deborah Carlson |
+| Ensemble; Patron | Nealey Gilbert |
+| Ensemble; Patron; Policeman; The Snake | Dennis Batutis |
+| Ensemble; Photographer | James Dunne |
+| Ensemble; Policeman | John Dolf |
+| Ensemble; Policeman; The Snake | Kevin McCready |
+| Ensemble; The Snake | Steven LaChance |
+| Ensemble; The Snake | James Horvath |
 | Etienne | Tommy Breslin |
+| Etienne; Policeman | Tom Breslin |
 | Eve | Pamela Sousa |
 | Hercule | Michael Dantuono |
 | Hilaire Jussac | Swen Swenson |
+| Jailer; Policeman; Second Waiter | John Remme |
 | Judge Aristide Forestier | Ron Husmann |
 | Judge Paul Barniere | David Brooks |
+| Judge Paul Barriere | David Brooks |
+| La Mome Pistache; The Snake | Zizi Jeanmaire |
 | Model | Deborah Carlson |
 | Patron | Dennis Batutis |
 | Patron | Nealey Gilbert |
@@ -530,12 +787,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Boris Adzinidzinadze | Mitchell Greenberg | Understudy/Swing |
+| Claudine | Donna King | Understudy/Swing |
+| Hercule | Joe Cusanelli | Understudy/Swing |
+| Judge Aristide Forestier | Michael Dantuono | Understudy/Swing |
+| Judge Paul Barriere | Thomas Batten | Understudy/Swing |
+| Swing | Bob Renny | Understudy/Swing |
+| Swing | Kim Noor | Understudy/Swing |
+| Theophile | John Remme | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Nicholas Archer |
+| Dance Arrangements and New Dance Music | Donald York |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Stanley Lebowsky |
+| Vocal Arrangements | Stanley Lebowsky |
 | associate conductor | Nick Archer |
 | composer | Cole Porter |
 | dance music arranger | Donald York |
@@ -546,12 +821,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Abe Burrows |
+| Staging and Choreography for Entire Production | Roland Petit |
 | director | Roland Petit |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Franca Squarciapino |
+| Hair Design | Ronald Demann |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | David Mitchell |
+| Sound Design | Larry Spurgeon |
 | costume designer | Franca Squarciapino |
 | hair designer | Ronald De Mann |
 | lighting designer | Thomas Skelton |
@@ -561,6 +843,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Richard Vos, The Nederlander Organization |
+| Company Manager | Duke Kant |
+| General Manager | Marvin A Krauss, Marvin A. Krauss Associates |
+| General Press Representative | The Merlin Group, Ltd. |
+| Producer | Arthur Rubin, Carole Shorenstein Hays, Charles Kelman, James M Nederlander, Jerome Minskoff, Stewart F Lane |
 | advertising | Lawrence Weiner And Associates |
 | casting | Richard Vos |
 | company manager | Kant |
@@ -572,6 +860,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sherry Lambert |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Nate Barnett |
 | assistant stage manager | Sherry Lambert |
 | production stage manager | Mortimer Halpern |
 | stage manager | Nate Barnett |
@@ -584,6 +875,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Abe Burrows |
+| Costume Supervisor | Patricia Adshead |
+| Lyrics | Cole Porter |
+| Miss Jeanmaire's dresses | Denise Fougerolle, Hector Pasquale |
+| Music | Cole Porter |
+| Music Contractor | Earl Shendell |
 | bookwriter | Abe Burrows |
 | costume supervisor | Patricia Adshead |
 | costumes (additional) | Hector Pasquale |
@@ -620,14 +917,12 @@ Hilaire criticises Boris's sculptures, and the cowardly artist manages to challe
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

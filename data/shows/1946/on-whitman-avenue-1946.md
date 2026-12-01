@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1946-05-08"
       end: "1946-09-14"
@@ -149,6 +149,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cora Bennett"
+      performer: "Abbie Mitchell Cook"
+      person_id: "523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Lund"
+      performer: "Robert F Simon"
+      person_id: "94080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gramp Bennett"
+      performer: "J Augustus Smith"
+      person_id: "49264"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,12 +178,28 @@ people:
       role: "composer"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Lullaby Composer"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "direction"
       role: "director"
       name: "Margo Jones"
       person_id: "72855"
+    - department: "direction"
+      role: "Director"
+      name: "Margo Jones"
+      person_id: "72855"
     - department: "design"
       role: "lighting designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -172,11 +209,23 @@ people:
     - role: "producer"
       name: "Mark Marvin"
       person_id: "74722"
+    - role: "Producer"
+      name: "Canada Lee"
+      person_id: "14113"
+    - role: "Producer"
+      name: "Mark Marvin"
+      person_id: "74722"
   crew:
     - role: "stage manager"
       name: "Harry Altner"
       person_id: "43717"
     - role: "assistant stage manager"
+      name: "Joanna Albus"
+      person_id: "56075"
+    - role: "Stage Manager"
+      name: "Harry Altner"
+      person_id: "43717"
+    - role: "Assistant Stage Manager"
       name: "Joanna Albus"
       person_id: "56075"
   orchestra: []
@@ -234,7 +283,7 @@ sources:
 
 # On Whitman Avenue
 
-*Original play · opened 08 May 1946 at the Cort Theatre (Broadway), New York*
+*Original play · opened 08 May 1946 at the Cort Theatre, New York*
 
 ## Run
 
@@ -242,11 +291,12 @@ sources:
 | --- | --- |
 | Opened | 1946-05-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-09-14 |
 | Performances | 150 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -261,16 +311,19 @@ No pre-Broadway engagement recorded.
 | Belle Hall | Betty Greene Little |
 | Bernie Lund | Kenneth Terry |
 | Cora Bennett | Abbie Mitchell |
+| Cora Bennett | Abbie Mitchell Cook |
 | David Bennett | Canada Lee |
 | Ed Tilden | Will Geer |
 | Edna Reed | Joanna Albus |
 | Ellen Lund | Jean Cleveland |
+| Gramp Bennett | J Augustus Smith |
 | Gramp Bennett | Augustus Smith |
 | Jeff Hall | Philip Clarke |
 | Johnnie Tilden | Martin Miller |
 | Kate Tilden | Ernestine Barrier |
 | Owen Bennett | Richard Williams |
 | Toni Tilden | Perry Wilson |
+| Walter Lund | Robert F Simon |
 | Walter Lund | Robert Simon |
 | Wilbur Reed | Stephen Roberts |
 | Wini Bennett | Vivian Baber |
@@ -281,28 +334,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lullaby Composer | Paul Bowles |
 | composer | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Margo Jones |
 | director | Margo Jones |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Charles Mulligan |
+| Press Representative | Bernard Simon, June Greenwall |
+| Producer | Canada Lee, Mark Marvin |
 | company manager | Charles Mulligan |
 | press representative | Bernard Simon |
 | producer | Mark Marvin |
@@ -312,6 +376,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joanna Albus |
+| Stage Manager | Harry Altner |
 | assistant stage manager | Joanna Albus |
 | stage manager | Harry Altner |
 
@@ -323,6 +389,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association With | George McLain |
+| Writer | Maxine Wood |
 | assistant to mr. oenslager | Charles Elson |
 | playwright | Maxine Wood |
 

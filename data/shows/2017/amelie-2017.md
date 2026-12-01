@@ -156,7 +156,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing; Amélie"
+      performer: "Emily Afton"
+      person_id: "30661"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Trey Ellett"
+      person_id: "106153"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Destinee Rea"
+      person_id: "23191"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Nino"
+      performer: "Jacob Keith Watson"
+      person_id: "50882"
+      covers: null
+      start: null
+      end: null
+    - character: "Amélie"
+      performer: "Alyse Alan Louis"
+      person_id: "4145"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Amélie"
+      performer: "Audrey Bennett"
+      person_id: "7594"
+      covers: null
+      start: null
+      end: null
+    - character: "Dufayel; Collignon"
+      performer: "Paul Whitty"
+      person_id: "88090"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -172,6 +214,30 @@ people:
       role: "musical director and vocal arranger"
       name: "Kimberly Grigsby"
       person_id: "63848"
+    - department: "music"
+      role: "Conductor"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matt Beck"
+      person_id: "pbp-mattbeck"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Daniel Messe"
+      person_id: "21009"
+    - department: "music"
+      role: "Music Director"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "direction"
       role: "producer (producing director, center theatre group)"
       name: "Douglas C Baker"
@@ -200,6 +266,30 @@ people:
       role: "producer (managing director, berkeley repertory theatre)"
       name: "Susan Medak"
       person_id: "102146"
+    - department: "direction"
+      role: "Director"
+      name: "Pam MacKinnon"
+      person_id: "86599"
+    - department: "direction"
+      role: "Musical Staging and Choreography"
+      name: "Sam Pinkleton"
+      person_id: "98172"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Morgan Green"
+      person_id: "pbp-morgangreen"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Katie Spelman"
+      person_id: "pbp-katiespelman"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Amanda Phelan"
+      person_id: "pbp-amandaphelan"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Nick Pramik"
+      person_id: "84700"
     - department: "design"
       role: "puppet designer"
       name: "Amanda Villalobos"
@@ -224,6 +314,66 @@ people:
       role: "projection designer"
       name: "Peter Nigrini"
       person_id: "89359"
+    - department: "design"
+      role: "Scenic and Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Barton"
+      person_id: "74573"
+    - department: "design"
+      role: "Projection Design"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair/Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Meredith B. Ries"
+      person_id: "pbp-meredithbries"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Patrick M. Johnson"
+      person_id: "pbp-patrickmjohnson"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Hahnji Jang"
+      person_id: "pbp-hahnjijang"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Bailey Costa"
+      person_id: "pbp-baileycosta"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "David Bengali"
+      person_id: "pbp-davidbengali"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Maggie Burke"
+      person_id: "71618"
+    - department: "design"
+      role: "Associate Wig Designer"
+      name: "Samantha Figueroa"
+      person_id: "pbp-samanthafigueroa"
+    - department: "design"
+      role: "Associate Puppet Designer"
+      name: "Matt Leabo"
+      person_id: "76597"
   producers:
     - role: "producer (senior vice president, jujamcyn theaters)"
       name: "Jack Viertel"
@@ -243,12 +393,121 @@ people:
     - role: "associate producer"
       name: "Tsinghua Culture Media Corp"
       person_id: "106284"
+    - role: "Producer"
+      name: "Aaron Harnick"
+      person_id: "pbp-aaronharnick"
+    - role: "Producer"
+      name: "David Broser"
+      person_id: "pbp-davidbroser"
+    - role: "Producer"
+      name: "Triptyk Studios"
+      person_id: "106183"
+    - role: "Producer"
+      name: "Spencer B. Ross"
+      person_id: "pbp-spencerbross"
+    - role: "Producer"
+      name: "Harbor Entertainment"
+      person_id: "pbp-harborentertainment"
+    - role: "Producer"
+      name: "Berkeley Repertory Theatre"
+      person_id: "pbp-berkeleyrepertorytheatre"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Simone Genatt Haft"
+      person_id: "pbp-simonegenatthaft"
+    - role: "Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Producer"
+      name: "Saltaire Investment Group"
+      person_id: "pbp-saltaireinvestmentgroup"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "Lauren Heirigs"
+      person_id: "pbp-laurenheirigs"
+    - role: "Associate Producer"
+      name: "Stephanie Cowan"
+      person_id: "pbp-stephaniecowan"
+    - role: "Associate Producer"
+      name: "YL Entertainment &amp; Sports Corp."
+      person_id: "pbp-ylentertainmentampsportscorp"
+    - role: "Associate Producer"
+      name: "Nelke Planning Co. Ltd"
+      person_id: "pbp-nelkeplanningcoltd"
+    - role: "Associate Producer"
+      name: "Disk Garage"
+      person_id: "pbp-diskgarage"
+    - role: "Associate Producer"
+      name: "Tsinghua Culture Media Corp"
+      person_id: "106284"
   crew:
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Cherie B. Tay"
+      person_id: "pbp-cheriebtay"
+    - role: "Assistant Stage Manager"
+      name: "Kelly A Martindale"
+      person_id: "63068"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Kimberly Grigsby"
+      person_id: "63848"
+      chair: null
+    - instrument: "Acoustic Guitar/Electric Guitar"
+      performer: "Matt Beck"
+      person_id: "pbp-mattbeck"
+      chair: null
+    - instrument: "Clarinet/Bass Clarinet/Flute/Bass Flute/Soprano Saxophone"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Andrea Neumann-Rodriguez"
+      person_id: "pbp-andreaneumannrodriguez"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Jon Epcar"
+      person_id: "pbp-jonepcar"
+      chair: null
+    - instrument: "Acoustic Bass/Electric Bass"
+      performer: "George Rush"
+      person_id: "pbp-georgerush"
+      chair: null
+    - instrument: "Harp"
+      performer: "Lynette Wardle"
+      person_id: "pbp-lynettewardle"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Hiroko Taguchi"
+      person_id: "47090"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Savvy Crawford"
+      person_id: "98891"
+      character: "Carousel Girl"
+    - role: "Replacement Performer"
+      name: "Heath Calvert"
+      person_id: "44839"
+      character: "Good Looking Lug"
 box_office:
   source: null
   first_week: null
@@ -278,11 +537,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -317,6 +574,7 @@ A substantially transformed production, with new orchestrations, an expanded rep
 | --- | --- |
 | Opened | 2017-04-03 |
 | Previewed from | 2017-03-09 |
+| Previews | unknown |
 | Closed | 2017-05-21 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -355,12 +613,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amélie | Alyse Alan Louis | Understudy/Swing |
+| Dufayel; Collignon | Paul Whitty | Understudy/Swing |
+| Swing | Trey Ellett | Understudy/Swing |
+| Swing | Destinee Rea | Understudy/Swing |
+| Swing; Amélie | Emily Afton | Understudy/Swing |
+| Swing; Nino | Jacob Keith Watson | Understudy/Swing |
+| Young Amélie | Audrey Bennett | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carousel Girl | Savvy Crawford | Replacement Performer |
+| Good Looking Lug | Heath Calvert | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Matt Beck |
+| Conductor | Kimberly Grigsby |
+| Music Director | Kimberly Grigsby |
+| Orchestrations | Bruce Coughlin |
+| Vocal Arrangements | Daniel Messe, Kimberly Grigsby |
 | musical director and vocal arranger | Kimberly Grigsby |
 | orchestrator | Bruce Coughlin |
 | vocal arranger | Daniel Messe |
@@ -369,6 +647,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Amanda Phelan |
+| Associate Choreographer | Katie Spelman |
+| Associate Director | Morgan Green |
+| Director | Pam MacKinnon |
+| Marketing Director | Nick Pramik |
+| Musical Staging and Choreography | Sam Pinkleton |
 | director | Pam MacKinnon |
 | marketing director | Nick Pramik |
 | musical staging | Sam Pinkleton |
@@ -381,6 +665,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Hahnji Jang |
+| Assistant Lighting Designer | Bailey Costa |
+| Associate Costume Designer | Patrick M. Johnson |
+| Associate Lighting Designer | Nick Solyom |
+| Associate Projection Designer | David Bengali |
+| Associate Puppet Designer | Matt Leabo |
+| Associate Scenic Designer | Meredith B. Ries |
+| Associate Sound Design | Maggie Burke |
+| Associate Wig Designer | Samantha Figueroa |
+| Hair/Wig Design | Charles G LaPointe |
+| Lighting Design | Jane Cox, Mark Barton |
+| Projection Design | Peter Nigrini |
+| Scenic and Costume Design | David Zinn |
+| Sound Design | Kai Harada |
 | co-lighting designer | Jane Cox |
 | hair & wig designer | Charles G LaPointe |
 | projection designer | Peter Nigrini |
@@ -392,6 +690,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Alexandra Wolfe |
+| Associate Producer | Disk Garage, Lauren Heirigs, Nelke Planning Co. Ltd, Stephanie Cowan, Tsinghua Culture Media Corp, YL Entertainment &amp; Sports Corp. |
+| Casting | Jim Carnahan, Stephen Kopel |
+| Company Manager | Kimberly Shaw |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Jeffrey Fauver, Kelly Stotmeister, Matt Polk |
+| Producer | Aaron Harnick, Berkeley Repertory Theatre, Center Theatre Group, David Broser, David Mirvish, Harbor Entertainment, John Gore Organization, Jujamcyn Theaters, Marc Routh, Saltaire Investment Group, Simone Genatt Haft, Spencer B. Ross, Terry Schnuck, Triptyk Studios |
 | advertising & marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Tsinghua Culture Media Corp |
 | casting | Stephen Kopel C.S.A. |
@@ -408,16 +714,68 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kelly A Martindale |
+| Production Stage Manager | James Harker |
+| Stage Manager | Cherie B. Tay |
 | production stage manager | James Harker |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Acoustic Bass/Electric Bass | George Rush |
+| Acoustic Guitar/Electric Guitar | Matt Beck |
+| Clarinet/Bass Clarinet/Flute/Bass Flute/Soprano Saxophone | Andrew Sterman |
+| Drums/Percussion | Jon Epcar |
+| Harp | Lynette Wardle |
+| Keyboard | Kimberly Grigsby |
+| Trombone | Andrea Neumann-Rodriguez |
+| Violin/Viola | Hiroko Taguchi |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Adrien Wells | Heath Calvert |
+| Amandine | Alison Cimmet |
+| Amélie | Phillipa Soo |
+| Anchorperson | David Andino |
+| Based on the motion picture by | Guillaume Laurant, Jean-Pierre Jeunet |
+| Belgian Tourist | Randy Blair |
+| Blind Beggar | David Andino |
+| Book | Craig Lucas |
+| Bretodeau | Manoel Felciano |
+| Collignon | Tony Sheldon |
+| Collignon's Father | Paul Whitty |
+| Collignon's Mother | Alyse Alan Louis |
+| Creative Consultant | Tony Taccone |
+| Dance Captain | Emily Afton |
+| Dialect Consultant | Kate Wilson |
+| Dufayel | Tony Sheldon |
+| Electronic Music Design | Billy Jay Stein, Hiro Iida |
+| Fluffy | Paul Whitty |
+| Garden Gnome | David Andino |
+| General Management | RichardsCliman Inc |
+| Georgette | Alyse Alan Louis |
+| Gina | Maria Christina Oliveras |
+| Hipolito | Randy Blair |
+| Joseph | Paul Whitty |
+| Lucien | Heath Calvert |
+| Lyrics | Daniel Messe, Nathan Tysen |
+| Music | Daniel Messe |
+| Music Coordinator | Dean Sharenow |
+| Music Copyist | JoAnn Kane Music Service, Russell Bartmus |
+| Mysterious Man | Heath Calvert |
+| Nino | Adam Chanler Berat |
+| Philomene | Alison Cimmet |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Puppet Design | Amanda Villalobos |
+| Raphael | Manoel Felciano |
+| Rock Star | Randy Blair |
+| Suzanne | Harriett D Foy |
+| Sylvie | Alyse Alan Louis |
+| Young Amélie | Savvy Crawford |
 | book | Craig Lucas |
 | creative consultant | Tony Taccone |
 | general management | RichardsCliman Inc |
@@ -444,14 +802,13 @@ NOTE: The Broadway synopsis is based on its first preview. Changes to the plot w
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

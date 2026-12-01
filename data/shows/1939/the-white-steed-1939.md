@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-01-10"
-  closing: null
+  closing: "1939-05-06"
 counts:
   previews: null
   performances: 136
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1939-01-10"
-      end: null
+      end: "1939-05-06"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Inspector Toomey"
+      performer: "Thomas Patrick Dillon"
+      person_id: "104699"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,11 +136,22 @@ people:
       role: "director (staging)"
       name: "Hugh Hunt"
       person_id: "47678"
+    - department: "direction"
+      role: "Staging"
+      name: "Hugh Hunt"
+      person_id: "47678"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "Producer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
   crew:
     - role: "assistant stage manager"
       name: "Patrick Henry"
@@ -141,6 +159,12 @@ people:
     - role: "stage manager"
       name: "Tom Bate"
       person_id: "105290"
+    - role: "Stage Manager"
+      name: "Tom Bate"
+      person_id: "105290"
+    - role: "Assistant Stage Manager"
+      name: "Patrick Henry"
+      person_id: "87195"
   orchestra: []
   replacements: []
 box_office:
@@ -175,7 +199,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -201,7 +224,7 @@ sources:
 
 # The White Steed
 
-*Original play · opened 10 January 1939 at the Cort Theatre (Broadway), New York*
+*Original play · opened 10 January 1939 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -213,12 +236,13 @@ The White Steed is a play in three acts written in 1939 by Paul Vincent Carroll.
 | --- | --- |
 | Opened | 1939-01-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-05-06 |
 | Performances | 136 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,6 +258,7 @@ No pre-Broadway engagement recorded.
 | Donnacaidh McGoilla Phadraig | Roland Bottomley |
 | Father Shaughnessy | George Coulouris |
 | Inspector Toomey | Thomas P Dillon |
+| Inspector Toomey | Thomas Patrick Dillon |
 | Meg Magee | Florence Barrett |
 | Michael Shivers | Tom Tully |
 | Nora Fintry | Jessica Tandy |
@@ -248,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -256,18 +285,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Hugh Hunt |
 | director (staging) | Hugh Hunt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Saul Abraham |
+| Press Representative | Leo Freedman |
+| Producer | Eddie Dowling |
 | general manager | Saul Abraham |
 | press representative | Leo Freedman |
 
@@ -275,6 +309,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Patrick Henry |
+| Stage Manager | Tom Bate |
 | assistant stage manager | Patrick Henry |
 | stage manager | Tom Bate |
 
@@ -286,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Paul Vincent Carroll |
 | playwright | Paul Vincent Carroll |
 | theatre owner / operator | The Shubert Organization |
 
@@ -307,7 +344,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

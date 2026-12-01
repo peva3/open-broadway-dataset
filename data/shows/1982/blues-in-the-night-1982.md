@@ -7,13 +7,13 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-05-20"
   opening: "1982-06-02"
-  closing: null
+  closing: "1982-07-18"
 counts:
-  previews: null
+  previews: 13
   performances: 53
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Rialto Theatre"
       city: "New York"
       start: "1982-06-02"
-      end: null
+      end: "1982-07-18"
       note: null
   pre_broadway:
     flagged: false
@@ -72,7 +72,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Woman #2"
+      performer: "Debbie Gravitte"
+      person_id: "22632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saloon Singer"
+      performer: "Charles H Coleman"
+      person_id: "16392"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Saloon Singer"
+      performer: "David Brunetti"
+      person_id: "21568"
+      covers: null
+      start: null
+      end: null
+    - character: "Woman #1; Woman #2; Woman #3"
+      performer: "Ann Duquesnay"
+      person_id: "5255"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -84,12 +110,44 @@ people:
       role: "music arranger"
       name: "Sy Johnson"
       person_id: "102446"
+    - department: "music"
+      role: "Musical Director"
+      name: "Chapman Roberts"
+      person_id: "15817"
+    - department: "music"
+      role: "Co-Musical Director"
+      name: "Sy Johnson"
+      person_id: "102446"
+    - department: "music"
+      role: "Conductor"
+      name: "Charles H Coleman"
+      person_id: "16392"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sy Johnson"
+      person_id: "102446"
+    - department: "music"
+      role: "Additional Vocal Arrangements"
+      name: "Sy Johnson"
+      person_id: "102446"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Chapman Roberts"
+      person_id: "15817"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Chapman Roberts"
+      person_id: "15817"
     - department: "direction"
       role: "assistant to the director"
       name: "Gary Easterling"
       person_id: "37692"
     - department: "direction"
       role: "director"
+      name: "Sheldon Epps"
+      person_id: "99678"
+    - department: "direction"
+      role: "Director"
       name: "Sheldon Epps"
       person_id: "99678"
     - department: "design"
@@ -112,11 +170,46 @@ people:
       role: "lighting designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bill Merrill"
+      person_id: "11211"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
   producers:
     - role: "producer"
       name: "Alan J Schuster"
       person_id: "1846"
     - role: "associate producer"
+      name: "Joshua Silver"
+      person_id: "60375"
+    - role: "Producer"
+      name: "M² Entertainment, Inc."
+      person_id: "pbp-m2entertainmentinc"
+    - role: "Producer"
+      name: "Mitchell Maxwell"
+      person_id: "pbp-mitchellmaxwell"
+    - role: "Producer"
+      name: "Alan Schuster"
+      person_id: "pbp-alanschuster"
+    - role: "Producer"
+      name: "Fred H. Krones"
+      person_id: "pbp-fredhkrones"
+    - role: "Associate Producer"
       name: "Joshua Silver"
       person_id: "60375"
   crew:
@@ -129,6 +222,15 @@ people:
     - role: "production stage manager"
       name: "Zoya Wyeth"
       person_id: "112642"
+    - role: "Production Stage Manager"
+      name: "Zoya Kachadurian"
+      person_id: "pbp-zoyakachadurian"
+    - role: "Stage Manager"
+      name: "William D. Buxton, Jr."
+      person_id: "pbp-williamdbuxtonjr"
+    - role: "Assistant Stage Manager"
+      name: "David Brunetti"
+      person_id: "21568"
   orchestra: []
   replacements: []
 box_office:
@@ -175,12 +277,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -218,13 +316,14 @@ Set in a rundown Chicago hotel in 1938, the dialogue-free show focuses on three 
 | Field | Value |
 | --- | --- |
 | Opened | 1982-06-02 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1982-05-20 |
+| Previews | 13 |
+| Closed | 1982-07-18 |
 | Performances | 53 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Rialto Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -235,8 +334,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Saloon Singer | Charles Coleman |
+| Saloon Singer | Charles H Coleman |
 | Saloon Singer | David Brunetti |
 | Woman #1 | Leslie Uggams |
+| Woman #2 | Debbie Gravitte |
 | Woman #2 | Debbie Shapiro |
 | Woman #3 | Ann Duquesnay |
 | Woman #3 | Jean Du Shon |
@@ -245,12 +346,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Saloon Singer | David Brunetti | Understudy/Swing |
+| Woman #1; Woman #2; Woman #3 | Ann Duquesnay | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Vocal Arrangements | Sy Johnson |
+| Co-Musical Director | Sy Johnson |
+| Conductor | Charles H Coleman |
+| Music Orchestrations | Sy Johnson |
+| Musical Director | Chapman Roberts |
+| Musical Supervisor | Chapman Roberts |
+| Vocal Arrangements | Chapman Roberts |
 | conductor | Charles Coleman |
 | music arranger | Sy Johnson |
 
@@ -258,6 +373,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sheldon Epps |
 | assistant to the director | Gary Easterling |
 | director | Sheldon Epps |
 
@@ -265,6 +381,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Jeff Davis |
+| Costume Design | David Murin |
+| Lighting Design | Ken Billington |
+| Scenic Design | John Falabella |
+| Sound Design | Bill Merrill |
 | associate lighting designer | "ii" Jeff Davis |
 | costume designer | David Murin |
 | lighting designer | Ken Billington |
@@ -275,6 +396,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Joshua Silver |
+| Casting | Chapman Roberts, Jim Pitt |
+| Company Manager | Paul Matwiow |
+| General Manager | M² Entertainment, Inc. |
+| General Press Representative | Jacksina and Freedman |
+| Producer | Alan Schuster, Fred H. Krones, Mitchell Maxwell, M² Entertainment, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Joshua Silver |
 | casting | Chapman Roberts |
@@ -286,6 +414,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Brunetti |
+| Production Stage Manager | Zoya Kachadurian |
+| Stage Manager | William D. Buxton, Jr. |
 | assistant stage manager | David Brunetti |
 | production stage manager | Zoya Wyeth |
 | stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -298,6 +429,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Sheldon Epps |
+| Featured Songs | Alberta Hunter, Andy Razaf, Ann Ronell, Ben Oakland, Bernard Hanighen, Bessie Smith, Charlie Davis, Edna Belle Alexander, Geo. W. Thomas, Gordon Jenkins, H. Grey, Harold Arlen, Harry Akst, Harry Link, Harry Revel, Holt Marvell, Ida Cox, Jack Strachey, James Cox, Jimmy Davis, Jimmy Sherman, Leola Wilson, Mack Gordon, Milton Drake, Roger "Ram" Ramirez, Vernon Duke, Wesley Wilson, Willard Robison |
+| Featured Songs with Lyrics | Grant Drake, Johnny Mercer, Ted Koehler |
+| Music Arrangements | Sy Johnson |
+| Poster and Graphics | Todd Ruff |
 | conceiver | Sheldon Epps |
 | theatre operator | Inc. Loubern Broadway |
 
@@ -325,16 +461,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

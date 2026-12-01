@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-09-09"
-  closing: null
+  closing: "1935-09-28"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Belasco Theatre"
       city: "New York"
       start: "1935-09-09"
-      end: null
+      end: "1935-09-28"
       note: null
   pre_broadway:
     flagged: false
@@ -136,14 +136,29 @@ people:
       role: "director (staging)"
       name: "Clifford Odets"
       person_id: "19101"
+    - department: "direction"
+      role: "Staging"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "direction"
+      role: "Staging"
+      name: "Sanford Meisner"
+      person_id: "98576"
     - department: "design"
       role: "costume designer"
+      name: "Alexander Chertoff"
+      person_id: "2596"
+    - department: "design"
+      role: "Costume Design"
       name: "Alexander Chertoff"
       person_id: "2596"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -179,7 +194,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -218,12 +232,13 @@ The play debuted on Sunday, January 6, 1935, at the Civic Repertory Theatre on 1
 | --- | --- |
 | Opened | 1935-09-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-09-28 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -254,6 +269,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,18 +281,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clifford Odets, Sanford Meisner |
 | director (staging) | Clifford Odets |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alexander Chertoff |
 | costume designer | Alexander Chertoff |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -288,6 +310,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clifford Odets |
 | playwright | Clifford Odets |
 
 ## Box Office
@@ -314,7 +337,6 @@ A man named Agate talks to the taxi drivers, insulting their weakness and insult
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

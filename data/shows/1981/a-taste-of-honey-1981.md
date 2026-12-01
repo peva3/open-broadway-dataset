@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-06-19"
   opening: "1981-06-24"
   closing: "1981-11-08"
 counts:
-  previews: null
+  previews: 5
   performances: 157
   intermissions: 0
 runtime_minutes: null
@@ -65,6 +65,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Peter"
+      performer: "John Carroll"
+      person_id: "57089"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -73,6 +80,18 @@ people:
       role: "director"
       name: "Tony Tanner"
       person_id: "105978"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Tanner"
+      person_id: "105978"
+    - department: "direction"
+      role: "Roundabout Producing Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Michael Fried"
+      person_id: "pbp-michaelfried"
     - department: "design"
       role: "costume designer"
       name: "A Christina Giannini"
@@ -89,10 +108,29 @@ people:
       role: "scenic designer"
       name: "Roger Mooney"
       person_id: "95431"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Roger Mooney"
+      person_id: "95431"
+    - department: "design"
+      role: "Costume Design"
+      name: "A Christina Giannini"
+      person_id: "150"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert W Mogel"
+      person_id: "94946"
+    - department: "design"
+      role: "Sound Design"
+      name: "Philip Campanella"
+      person_id: "89678"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "assistant stage manager"
       name: "Clarence Sims II"
@@ -100,6 +138,12 @@ people:
     - role: "production stage manager"
       name: "Howard Kolins"
       person_id: "47455"
+    - role: "Production Stage Manager"
+      name: "Howard Kolins"
+      person_id: "47455"
+    - role: "Assistant Stage Manager"
+      name: "Clarence Sims II"
+      person_id: "18655"
   orchestra: []
   replacements: []
 box_office:
@@ -164,7 +208,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -203,7 +246,8 @@ A Taste of Honey was originally intended as a novel, but Delaney turned it into 
 | Field | Value |
 | --- | --- |
 | Opened | 1981-06-24 |
-| Previewed from | — |
+| Previewed from | 1981-06-19 |
+| Previews | 5 |
 | Closed | 1981-11-08 |
 | Performances | 157 |
 | Intermissions | 0 |
@@ -222,6 +266,7 @@ No pre-Broadway engagement recorded.
 | Geoffrey | Keith Reddin |
 | Helen | Valerie French |
 | Josephine | Amanda Plummer |
+| Peter | John Carroll |
 | Peter | "iii" John Carroll |
 | The Boy | Tom Wright |
 
@@ -231,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,12 +288,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tony Tanner |
+| Roundabout Executive Director | Michael Fried |
+| Roundabout Producing Director | Gene Feist |
 | director | Tony Tanner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | A Christina Giannini |
+| Lighting Design | Robert W Mogel |
+| Scenic Design | Roger Mooney |
+| Sound Design | Philip Campanella |
 | costume designer | A Christina Giannini |
 | lighting designer | Robert W Mogel |
 | scenic designer | Roger Mooney |
@@ -254,6 +310,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Mark Johnson |
+| General Manager | Paul B Berkowsky |
+| General Press Representative | Susan Bloch &amp; Company |
+| Producer | Roundabout Theatre Company |
 | company manager | Mark Johnson |
 | general manager | Paul B Berkowsky |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -263,6 +323,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Clarence Sims II |
+| Production Stage Manager | Howard Kolins |
 | assistant stage manager | Clarence Sims II |
 | production stage manager | Howard Kolins |
 
@@ -274,6 +336,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Supervisor | Marshall S Spiller |
+| Writer | Shelagh Delaney |
 | lighting supervisor | Marshall S Spiller |
 | playwright | Shelagh Delaney |
 
@@ -308,7 +372,6 @@ The audience next sees Jo irritable and depressed by her pregnancy, with Geoff p
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

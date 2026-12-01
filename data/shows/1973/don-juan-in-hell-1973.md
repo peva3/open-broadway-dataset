@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1973-01-15"
       end: "1973-02-04"
@@ -65,7 +65,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Commander; Devil; Don Juan"
+      performer: "Ricard S Ramos"
+      person_id: "92411"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -73,10 +79,20 @@ people:
       role: "director"
       name: "John Houseman"
       person_id: "57753"
+    - department: "direction"
+      role: "Director"
+      name: "John Houseman"
+      person_id: "57753"
   producers:
     - role: "producer"
       name: "Lee Orgel"
       person_id: "65694"
+    - role: "Producer"
+      name: "Lee Orgel"
+      person_id: "65694"
+    - role: "Producer"
+      name: "William J. Griffiths"
+      person_id: "pbp-williamjgriffiths"
   crew:
     - role: "stage manager"
       name: "Ricard S Ramos"
@@ -84,6 +100,12 @@ people:
     - role: "production stage manager"
       name: "Richard Wessler"
       person_id: "93255"
+    - role: "Production Stage Manager"
+      name: "Richard Wessler"
+      person_id: "93255"
+    - role: "Stage Manager"
+      name: "Ricard S Ramos"
+      person_id: "92411"
   orchestra: []
   replacements: []
 box_office:
@@ -130,12 +152,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -156,7 +176,7 @@ sources:
 
 # Don Juan in Hell
 
-*Revival play · opened 15 January 1973 at the Palace Theatre (Broadway), New York*
+*Revival play · opened 15 January 1973 at the Palace Theatre, New York*
 
 ## Run
 
@@ -164,11 +184,12 @@ sources:
 | --- | --- |
 | Opened | 1973-01-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1973-02-04 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -189,7 +210,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Commander; Devil; Don Juan | Ricard S Ramos | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -199,6 +226,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Houseman |
 | director | John Houseman |
 
 ## Design
@@ -209,6 +237,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Howard Newman, Jeffrey Richards |
+| Producer | Lee Orgel, William J. Griffiths |
 | press representative | Jeffrey Richards |
 | producer | Lee Orgel |
 
@@ -216,6 +246,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Wessler |
+| Stage Manager | Ricard S Ramos |
 | production stage manager | Richard Wessler |
 | stage manager | Ricard S Ramos |
 
@@ -227,6 +259,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office
@@ -254,14 +287,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

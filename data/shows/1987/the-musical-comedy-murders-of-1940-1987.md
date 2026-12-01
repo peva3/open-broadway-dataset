@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-04-01"
   opening: "1987-04-06"
   closing: "1987-08-01"
 counts:
-  previews: null
+  previews: 6
   performances: 136
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Helsa Wenzel; Nikki Crandall"
+      performer: "Susan Bruce"
+      person_id: "102045"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie McCuen; Michael Kelly"
+      performer: "Mark Enis"
+      person_id: "74622"
+      covers: null
+      start: null
+      end: null
+    - character: "Ken de la Maize; Patrick O'Reilly; Roger Hopewell"
+      performer: "Matthew Gottlieb"
+      person_id: "76698"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernice Roth; Elsa von Grossenknueten; Marjorie Baverstock"
+      performer: "Elizabeth Perry"
+      person_id: "29716"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,8 +160,16 @@ people:
       role: "composer (incidental music)"
       name: "Ted Simons"
       person_id: "103280"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Ted Simons"
+      person_id: "103280"
     - department: "direction"
       role: "director"
+      name: "John Bishop"
+      person_id: "56911"
+    - department: "direction"
+      role: "Director"
       name: "John Bishop"
       person_id: "56911"
     - department: "design"
@@ -160,6 +192,34 @@ people:
       role: "sound designer"
       name: "Stewart Werner"
       person_id: "101766"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Potts"
+      person_id: "22152"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Sound Design"
+      name: "Chuck London Media"
+      person_id: "pbp-chucklondonmedia"
+    - department: "design"
+      role: "Sound Design"
+      name: "Stewart Werner"
+      person_id: "101766"
+    - department: "design"
+      role: "Hair Design"
+      name: "James Sarzoti"
+      person_id: "52130"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "James Sarzoti"
+      person_id: "52130"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -167,11 +227,23 @@ people:
     - role: "producer"
       name: "Bill Wildin"
       person_id: "11322"
+    - role: "Producer"
+      name: "Bill Wildin"
+      person_id: "11322"
+    - role: "Original Producer"
+      name: "The Circle Repertory Company"
+      person_id: "pbp-thecirclerepertorycompany"
   crew:
     - role: "production stage manager"
       name: "Fred Reinglas"
       person_id: "36607"
     - role: "stage manager"
+      name: "Leslie Loeb"
+      person_id: "66721"
+    - role: "Production Stage Manager"
+      name: "Fred Reinglas"
+      person_id: "36607"
+    - role: "Stage Manager"
       name: "Leslie Loeb"
       person_id: "66721"
   orchestra: []
@@ -294,11 +366,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -334,7 +403,8 @@ The Musical Comedy Murders of 1940 is a comedy by John Bishop. The play was firs
 | Field | Value |
 | --- | --- |
 | Opened | 1987-04-06 |
-| Previewed from | — |
+| Previewed from | 1987-04-01 |
+| Previews | 6 |
 | Closed | 1987-08-01 |
 | Performances | 136 |
 | Intermissions | 0 |
@@ -369,24 +439,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernice Roth; Elsa von Grossenknueten; Marjorie Baverstock | Elizabeth Perry | Understudy/Swing |
+| Eddie McCuen; Michael Kelly | Mark Enis | Understudy/Swing |
+| Helsa Wenzel; Nikki Crandall | Susan Bruce | Understudy/Swing |
+| Ken de la Maize; Patrick O'Reilly; Roger Hopewell | Matthew Gottlieb | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Ted Simons |
 | composer (incidental music) | Ted Simons |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Bishop |
 | director | John Bishop |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Hair Design | James Sarzoti |
+| Lighting Design | Jeff Davis |
+| Make-Up Design | James Sarzoti |
+| Scenic Design | David Potts |
+| Sound Design | Chuck London Media, Stewart Werner |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | "ii" Jeff Davis |
 | make-up designer | James Sarzoti |
@@ -397,6 +484,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | George Elmer |
+| General Press Representative | Jeffrey Richards Associates |
+| Original Producer | The Circle Repertory Company |
+| Producer | Bill Wildin |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
 | producer | Bill Wildin |
@@ -406,6 +497,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Fred Reinglas |
+| Stage Manager | Leslie Loeb |
 | production stage manager | Fred Reinglas |
 | stage manager | Leslie Loeb |
 
@@ -417,6 +510,21 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bernice Roth | Bobo Lewis |
+| Dialect Coach | Curt Vogelsang |
+| Dramaturg | Joseph Mathewson |
+| Eddie McCuen | Kelly Connell |
+| Elsa von Grossenknueten | Ruby Holbrook |
+| Helsa Wenzel | Lily Knight |
+| Ken de la Maize | Michael Ayr |
+| Marjorie Baverstock | Pamela Dunlap |
+| Michael Kelly | Willie C Carpenter |
+| Nikki Crandall | Dorothy Cantwell |
+| Patrick O'Reilly | Nick Wyman |
+| Photographer | Carol Rosegg, Martha Swope |
+| Roger Hopewell | Richard Seff+ |
+| Technical Supervisor | Technical Theater Services, Ltd. |
+| Writer | John Bishop |
 | dialect coach | Curt Vogelsang |
 | dramaturg | Joe Mathewson |
 | playwright | John Bishop |
@@ -460,14 +568,10 @@ After things get underway, Marjorie is murdered and the body of Helsa is discove
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

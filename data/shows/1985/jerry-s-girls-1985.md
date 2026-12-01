@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-11-26"
   opening: "1985-12-18"
   closing: "1986-04-20"
 counts:
-  previews: null
+  previews: 14
   performances: 141
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1985-12-18"
       end: "1986-04-20"
@@ -114,7 +114,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing"
+      performer: "Jacquey Maltby"
+      person_id: "51049"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -142,6 +148,26 @@ people:
       role: "dance music arranger"
       name: "Mark Hummel"
       person_id: "74669"
+    - department: "music"
+      role: "Musical Director"
+      name: "Janet Glazener"
+      person_id: "52869"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Christopher Bankey"
+      person_id: "18010"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Joseph Gianono"
+      person_id: "59615"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "director"
       name: "Larry Alford"
@@ -154,6 +180,22 @@ people:
       role: "choreographer"
       name: "Wayne Cilento"
       person_id: "109592"
+    - department: "direction"
+      role: "Director"
+      name: "Larry Alford"
+      person_id: "64636"
+    - department: "direction"
+      role: "Staging"
+      name: "Larry Alford"
+      person_id: "64636"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Wayne Cilento"
+      person_id: "109592"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Sarah Miles"
+      person_id: "98774"
     - department: "design"
       role: "costume designer"
       name: "Florence Klotz"
@@ -174,8 +216,38 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harold Tine"
+      person_id: "43454"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Original costume design for \"Hello, Dolly!\" Harmonia Gardens gown"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
   producers:
     - role: "producer"
+      name: "Kenneth John Productions"
+      person_id: "63486"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
+    - role: "Producer"
       name: "Kenneth John Productions"
       person_id: "63486"
   crew:
@@ -185,6 +257,18 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Stage Manager"
+      name: "Larry Bussard"
+      person_id: "64660"
+    - role: "Stage Manager"
+      name: "Brenna Krupa"
+      person_id: "12747"
+    - role: "Stage Manager"
+      name: "Barbara Schneider"
+      person_id: "8380"
   orchestra: []
   replacements: []
 box_office:
@@ -231,11 +315,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -261,7 +342,7 @@ sources:
 
 # Jerry's Girls
 
-*Original revue · opened 18 December 1985 at the St. James Theatre (Broadway), New York*
+*Original revue · opened 18 December 1985 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -272,12 +353,13 @@ Jerry's Girls is a musical revue based on the songs of composer/lyricist Jerry H
 | Field | Value |
 | --- | --- |
 | Opened | 1985-12-18 |
-| Previewed from | — |
+| Previewed from | 1985-11-26 |
+| Previews | 14 |
 | Closed | 1986-04-20 |
 | Performances | 141 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -305,12 +387,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Jacquey Maltby | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Christopher Bankey, Jim Tyler, Joseph Gianono |
+| Musical Director | Janet Glazener |
+| Musical Supervisor | Donald Pippin |
 | associate conductor | Maida Libkin |
 | composer/lyricist | Jerry Herman |
 | dance music arranger | Mark Hummel |
@@ -322,6 +413,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Sarah Miles |
+| Choreographer | Wayne Cilento |
+| Director | Larry Alford |
+| Staging | Larry Alford |
 | assistant choreographer | Sarah Miles |
 | choreographer | Wayne Cilento |
 | director | Larry Alford |
@@ -330,6 +425,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Hair Design | Phyllis Della |
+| Lighting Design | Tharon Musser |
+| Original costume design for "Hello, Dolly!" Harmonia Gardens gown | Freddy Wittop |
+| Scenic Design | Harold Tine |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Florence Klotz |
 | hair designer | Phyllis Della |
 | lighting designer | Tharon Musser |
@@ -340,6 +441,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / Feld, Inc. |
+| Casting | Mark Reiner |
+| Company Manager | Sally Campbell Morse |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Shirley Herz |
+| Producer | Kenneth John Productions, Zev Buffman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mark Reiner |
 | company manager | Sally Campbell |
@@ -352,6 +459,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Patrick Horrigan |
+| Stage Manager | Barbara Schneider, Brenna Krupa, Larry Bussard |
 | production stage manager | Patrick Horrigan |
 | stage manager | Barbara Schneider |
 
@@ -363,6 +472,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Jerry Herman, Larry Alford, Wayne Cilento |
+| Dance Arrangements | Mark Hummel |
+| Dance Captain | Mark Hummel |
+| Lyrics | Jerry Herman |
+| Music | Jerry Herman |
+| Onstage Pianist | Sue Anderson |
+| Photographer | Marc Raboy, Martha Swope |
+| Production Supervisor | Ethel R Bayer |
+| Technical Supervisor | Jeremiah Harris Associates |
 | production photographer | Martha Swope |
 | production supervisor | Ethel R Bayer |
 | technical supervisor | Jeremiah Harris Associates |
@@ -392,15 +510,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

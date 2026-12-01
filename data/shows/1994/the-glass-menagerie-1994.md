@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-10-29"
   opening: "1994-11-15"
   closing: "1995-01-01"
 counts:
-  previews: null
+  previews: 19
   performances: 57
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,68 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Mother (Amanda Wingfield)"
+      performer: "Julie Harris"
+      person_id: "61183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Daughter (Laura Wingfield )"
+      performer: "Calista Flockhart"
+      person_id: "14002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Son (Tom Wingfield)"
+      performer: "Željko Ivanek"
+      person_id: "112675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Gentleman Caller (Jim O'Connor)"
+      performer: "Kevin Kilner"
+      person_id: "63654"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Daughter (Laura Wingfield)"
+      performer: "Laurel Holloman"
+      person_id: "65052"
+      covers: null
+      start: null
+      end: null
+    - character: "The Gentleman Caller (Jim O'Connor)"
+      performer: "Jordan Matter"
+      person_id: "59261"
+      covers: null
+      start: null
+      end: null
+    - character: "The Mother (Amanda Wingfield)"
+      performer: "Martha Randall"
+      person_id: "75152"
+      covers: null
+      start: null
+      end: null
+    - character: "The Gentleman Caller (Jim O'Connor); The Son (Tom Wingfield)"
+      performer: "Brett Rickaby"
+      person_id: "12780"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Miriam Sturm"
+      person_id: "80449"
+    - department: "music"
+      role: "Incidental Music"
       name: "Miriam Sturm"
       person_id: "80449"
     - department: "direction"
@@ -106,6 +162,26 @@ people:
       role: "roundabout director of planning and development"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Galati"
+      person_id: "35473"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Planning and Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "projection designer"
       name: "John Boesche"
@@ -122,12 +198,41 @@ people:
       role: "sound designer"
       name: "Richard Dunning"
       person_id: "92677"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mimi Jordan Sherin"
+      person_id: "80178"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard Dunning"
+      person_id: "92677"
+    - department: "design"
+      role: "Projection Design"
+      name: "John Boesche"
+      person_id: "56920"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "Production Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
   orchestra: []
@@ -200,11 +305,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -241,7 +343,8 @@ The play premiered in Chicago on 26 December 1944. After a shaky start, it was c
 | Field | Value |
 | --- | --- |
 | Opened | 1994-11-15 |
-| Previewed from | — |
+| Previewed from | 1994-10-29 |
+| Previews | 19 |
 | Closed | 1995-01-01 |
 | Performances | 57 |
 | Intermissions | 0 |
@@ -259,29 +362,48 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | The Daughter | Calista Flockhart |
 | The Daughter | Laurel Holloman |
+| The Daughter (Laura Wingfield ) | Calista Flockhart |
 | The Gentleman Caller | Brett Rickaby |
 | The Gentleman Caller | Jordan Matter |
 | The Gentleman Caller | Kevin Kilner |
+| The Gentleman Caller (Jim O'Connor) | Kevin Kilner |
 | The Mother | Julie Harris |
 | The Mother | Martha Randall |
+| The Mother (Amanda Wingfield) | Julie Harris |
 | The Son | Željko Ivanek |
+| The Son (Tom Wingfield) | Željko Ivanek |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| The Daughter (Laura Wingfield) | Laurel Holloman | Understudy/Swing |
+| The Gentleman Caller (Jim O'Connor) | Jordan Matter | Understudy/Swing |
+| The Gentleman Caller (Jim O'Connor); The Son (Tom Wingfield) | Brett Rickaby | Understudy/Swing |
+| The Mother (Amanda Wingfield) | Martha Randall | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Miriam Sturm |
 | composer (incidental music) | Miriam Sturm |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Galati |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Planning and Development | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
 | director | Frank Galati |
 | roundabout director of marketing | David B Steffen |
 | roundabout director of planning and development | Julia C Levy |
@@ -290,6 +412,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | Mimi Jordan Sherin |
+| Projection Design | John Boesche |
+| Scenic Design | Loy Arcenas |
+| Sound Design | Richard Dunning |
 | lighting designer | Mimi Jordan Sherin |
 | projection designer | John Boesche |
 | scenic designer | Loy Arcenas |
@@ -299,6 +426,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Casting | McCorkleCole Casting |
+| Company Manager | Denys Baker |
+| Press Representative | Aperture Public Relations |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | McCorkleCole Casting |
 | company manager | Denys Baker |
@@ -310,6 +443,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jay Adler |
+| Stage Manager | Charles Kindl |
 | stage manager | Charles Kindl |
 
 ## Orchestra
@@ -320,6 +455,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Technical Supervisor | Larry Morley |
+| Writer | Tennessee Williams |
 | dialect coach | Deborah Hecht |
 | playwright | Tennessee Williams |
 | technical supervisor | Larry Morley |
@@ -361,14 +499,10 @@ The play concludes with Tom saying that he left home soon afterward and never re
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

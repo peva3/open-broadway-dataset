@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-04-15"
   opening: "2013-12-16"
   closing: "2014-01-05"
 counts:
-  previews: null
-  performances: 0
+  previews: 1
+  performances: 14
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Marquis Theatre"
+    - name: "Richard Rodgers Theatre"
       city: "New York"
       start: "2013-12-16"
       end: "2014-01-05"
@@ -29,7 +29,35 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Keyboard/Vocals"
+      performer: "Felix Cavaliere"
+      person_id: "33605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals"
+      performer: "Eddie Brigati"
+      person_id: "26697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drums"
+      performer: "Dino Danelli"
+      person_id: "23609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guitar"
+      performer: "Gene Cornish"
+      person_id: "37919"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -38,9 +66,75 @@ people:
       role: "co-lyricist & co-composer"
       name: "Felix Cavaliere"
       person_id: "33605"
-  producers: []
-  crew: []
-  orchestra: []
+    - department: "music"
+      role: "Music Director"
+      name: "Mark Prentice"
+      person_id: "pbp-markprentice"
+    - department: "direction"
+      role: "Director"
+      name: "Steven Van+Zandt"
+      person_id: "101725"
+    - department: "direction"
+      role: "Director"
+      name: "Marc Brickman"
+      person_id: "71985"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Billy Rapaport"
+      person_id: "pbp-billyrapaport"
+    - department: "design"
+      role: "Production Designer"
+      name: "Marc Brickman"
+      person_id: "71985"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lori Santoro"
+      person_id: "pbp-lorisantoro"
+    - department: "design"
+      role: "Costume Design"
+      name: "Darryl DeAngelo"
+      person_id: "pbp-darryldeangelo"
+  producers:
+    - role: "Music Producer"
+      name: "Steven Van+Zandt"
+      person_id: "101725"
+    - role: "Producer"
+      name: "Steven Van+Zandt"
+      person_id: "101725"
+    - role: "Producer"
+      name: "Marc Brickman"
+      person_id: "71985"
+    - role: "Associate Producer"
+      name: "Billy Rapaport"
+      person_id: "pbp-billyrapaport"
+    - role: "Producer"
+      name: "Maureen Van Zandt"
+      person_id: "pbp-maureenvanzandt"
+    - role: "Producer"
+      name: "Larry Magid"
+      person_id: "pbp-larrymagid"
+    - role: "Producer"
+      name: "Base Entertainment"
+      person_id: "pbp-baseentertainment"
+    - role: "Associate Producer"
+      name: "Scott Prisand"
+      person_id: "pbp-scottprisand"
+    - role: "Associate Producer"
+      name: "Michael Speyer"
+      person_id: "79193"
+  crew:
+    - role: "Production Manager"
+      name: "Elisha L. Griego"
+      person_id: "pbp-elishalgriego"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Mark Prentice"
+      person_id: "pbp-markprentice"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Mark Alexander"
+      person_id: "pbp-markalexander"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -71,16 +165,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -98,19 +187,20 @@ sources:
 
 # The Rascals: Once Upon a Dream
 
-*Revival concert · opened 16 December 2013 at the Marquis Theatre, New York*
+*Revival concert · opened 16 December 2013 at the Richard Rodgers Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2013-12-16 |
-| Previewed from | — |
+| Previewed from | 2013-04-15 |
+| Previews | 1 |
 | Closed | 2014-01-05 |
-| Performances | unknown |
+| Performances | 14 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Marquis Theatre, New York |
+| Broadway theatre | Richard Rodgers Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -119,42 +209,79 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Drums | Dino Danelli |
+| Guitar | Gene Cornish |
+| Keyboard/Vocals | Felix Cavaliere |
+| Vocals | Eddie Brigati |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Director | Mark Prentice |
 | co-lyricist & co-composer | Felix Cavaliere |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Director | Billy Rapaport |
+| Director | Marc Brickman, Steven Van+Zandt |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Darryl DeAngelo, Lori Santoro |
+| Production Designer | Marc Brickman |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Billy Rapaport, Michael Speyer, Scott Prisand |
+| Casting | Meredith Tucker |
+| Company Manager | Carol M. Oune |
+| General Press Representative | The Hartman Group |
+| Music Producer | Steven Van+Zandt |
+| Press Representative | Emily McGill, Michael Hartman, Wayne Wolfe, Whitney Holden Gore |
+| Producer | Base Entertainment, Larry Magid, Marc Brickman, Maureen Van Zandt, Steven Van+Zandt |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Elisha L. Griego |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Mark Prentice |
+| Keyboard | Mark Alexander |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| General Management | Bespoke Theatricals |
+| Music and Lyrics | Eddie Brigati, Felix Cavaliere |
+| NY Technical Supervisor | Neil A Mazzella |
+| Singer | Angela Clemmons, Dennis Collins, Sharon Bryant |
+| Writer | Steven Van+Zandt |
 | author | Steven Van+Zandt |
 
 ## Box Office
@@ -175,18 +302,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

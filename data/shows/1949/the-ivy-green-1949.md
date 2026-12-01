@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1949-04-05"
       end: "1949-04-09"
@@ -136,12 +136,31 @@ people:
       role: "director (staging)"
       name: "Roy Hargrave"
       person_id: "96546"
+    - department: "direction"
+      role: "Staging"
+      name: "Roy Hargrave"
+      person_id: "96546"
+    - department: "direction"
+      role: "Staging"
+      name: "Richard Barr"
+      person_id: "92496"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
+      name: "Hall Shelton"
+      person_id: "42980"
+    - role: "Producer"
       name: "Hall Shelton"
       person_id: "42980"
   crew: []
@@ -201,7 +220,7 @@ sources:
 
 # The Ivy Green
 
-*Original play · opened 05 April 1949 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 05 April 1949 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -209,11 +228,12 @@ sources:
 | --- | --- |
 | Opened | 1949-04-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-04-09 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -245,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -253,18 +277,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Richard Barr, Roy Hargrave |
 | director (staging) | Roy Hargrave |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Hall Shelton |
 | producer | Hall Shelton |
 
 ## Stage Crew
@@ -279,6 +307,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mervyn Nelson |
 | playwright | Mervyn Nelson |
 
 ## Box Office

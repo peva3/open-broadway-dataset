@@ -45,8 +45,18 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
+      name: "Nine O'Clock Theatre"
+      person_id: "84997"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
       name: "Nine O'Clock Theatre"
       person_id: "84997"
   crew: []
@@ -114,6 +124,7 @@ sources:
 | --- | --- |
 | Opened | 1965-04-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1965-05-01 |
 | Performances | 31 |
 | Intermissions | 1 |
@@ -137,6 +148,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,12 +164,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jean Rosenthal |
 | lighting designer | Jean Rosenthal |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Roy A Somlyo |
+| Press Representative | Bill Doll, Robert Ganshaw |
+| Producer | Alexander H Cohen, Nine O'Clock Theatre |
 | general manager | Roy A Somlyo |
 | press representative | Robert Ganshaw |
 | producer | Nine O'Clock Theatre |

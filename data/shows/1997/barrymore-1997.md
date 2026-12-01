@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-03-14"
   opening: "1997-03-25"
   closing: "1997-11-02"
 counts:
-  previews: null
+  previews: 12
   performances: 236
   intermissions: 0
 runtime_minutes: null
@@ -51,7 +51,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Frank"
+      performer: "Jim Semmelman"
+      person_id: "55554"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -59,6 +65,26 @@ people:
       role: "director"
       name: "Gene Saks"
       person_id: "38031"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Rebecca Taichman"
+      person_id: "91902"
+    - department: "direction"
+      role: "Production & Technical Director"
+      name: "Don Finlayson"
+      person_id: "23960"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Don Finlayson"
+      person_id: "23960"
+    - department: "direction"
+      role: "Production Director"
+      name: "Don Finlayson"
+      person_id: "23960"
     - department: "design"
       role: "hair designer"
       name: "Michael Kriston"
@@ -79,6 +105,30 @@ people:
       role: "costume designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michael Kriston"
+      person_id: "78864"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Traci Klainer"
+      person_id: "106052"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -86,6 +136,12 @@ people:
     - role: "producer"
       name: "Inc. Livent"
       person_id: "68120"
+    - role: "Producer"
+      name: "Livent, Inc."
+      person_id: "pbp-liventinc"
+    - role: "Original Producer"
+      name: "The Stratford Festival of Canada"
+      person_id: "pbp-thestratfordfestivalofcanada"
   crew:
     - role: "stage manager"
       name: "Jim Semmelman"
@@ -93,6 +149,12 @@ people:
     - role: "production stage manager"
       name: "Susan Konynenburg"
       person_id: "102124"
+    - role: "Production Stage Manager"
+      name: "Susan Konynenburg"
+      person_id: "102124"
+    - role: "Stage Manager"
+      name: "Jim Semmelman"
+      person_id: "55554"
   orchestra: []
   replacements: []
 box_office:
@@ -309,11 +371,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -343,7 +402,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1997-03-25 |
-| Previewed from | — |
+| Previewed from | 1997-03-14 |
+| Previews | 12 |
 | Closed | 1997-11-02 |
 | Performances | 236 |
 | Intermissions | 0 |
@@ -367,7 +427,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frank | Jim Semmelman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -377,12 +443,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Rebecca Taichman |
+| Director | Gene Saks |
+| Production & Technical Director | Don Finlayson |
+| Production Director | Don Finlayson |
+| Technical Director | Don Finlayson |
 | director | Gene Saks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Traci Klainer |
+| Associate Costume Design | Mitchell Bloom |
+| Costume Design | Santo Loquasto |
+| Hair Design | Michael Kriston |
+| Lighting Design | Natasha Katz |
+| Scenic Design | Santo Loquasto |
 | associate costume designer | Mitchell Bloom |
 | associate designer | Peter Eastman |
 | costume designer | Santo Loquasto |
@@ -393,6 +470,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Associate Press Representative | Wayne Wolfe |
+| Casting | Arnold J. Mungioli, Beth Russell, Mark Simon |
+| Company Manager | Devin Keudell |
+| General Manager | Frank Scardino |
+| General Press Representative | Mary Bryant |
+| Livent Tour Press Representative | Eleanor Goldhar |
+| Original Producer | The Stratford Festival of Canada |
+| Producer | Livent, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Beth Russell |
 | company manager | "ii" David Turner |
@@ -405,6 +491,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Susan Konynenburg |
+| Stage Manager | Jim Semmelman |
 | production stage manager | Susan Konynenburg |
 | stage manager | Jim Semmelman |
 
@@ -416,6 +504,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Hyun Joo Kim, James Schuette |
+| Associate Design | Peter Eastman |
+| Photographer | Cylla von+Tiedemann |
+| Writer | William Luce |
 | playwright | William Luce |
 | theatre owner / operator | Irving Berlin |
 
@@ -456,14 +548,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

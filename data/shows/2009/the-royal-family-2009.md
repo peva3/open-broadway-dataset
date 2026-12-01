@@ -9,12 +9,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2009-09-15"
   opening: "2009-10-08"
   closing: "2009-12-13"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 77
   intermissions: 2
 runtime_minutes: null
 venues:
@@ -149,7 +149,71 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Della"
+      performer: "Caroline Stefanie Clay"
+      person_id: "14966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gunga; McDermott"
+      performer: "Rufus Collins"
+      person_id: "96842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hallboy"
+      performer: "Cat Walleck"
+      person_id: "15291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hallboy"
+      performer: "John Wernke"
+      person_id: "58815"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gilbert Marshall; Tony Cavendish"
+      performer: "Rufus Collins"
+      person_id: "96842"
+      covers: null
+      start: null
+      end: null
+    - character: "Fanny Cavendish"
+      performer: "Beth Dixon"
+      person_id: "10290"
+      covers: null
+      start: null
+      end: null
+    - character: "Herbert Dean; Jo; Oscar Wolfe"
+      performer: "Anthony Newfield"
+      person_id: "6221"
+      covers: null
+      start: null
+      end: null
+    - character: "Della; Julie Cavendish; Kitty Dean"
+      performer: "Henny Russell"
+      person_id: "45887"
+      covers: null
+      start: null
+      end: null
+    - character: "Gwen Cavendish; Hallboy; Miss Peake"
+      performer: "Cat Walleck"
+      person_id: "15291"
+      covers: null
+      start: null
+      end: null
+    - character: "Gunga; McDermott; Perry Stewart"
+      performer: "John Wernke"
+      person_id: "58815"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -189,6 +253,42 @@ people:
       role: "fight director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David Hilder"
+      person_id: "21847"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Associate Artistic Director"
+      name: "Mandy Greenfield"
+      person_id: "71853"
     - department: "design"
       role: "associate lighting designer"
       name: "Aaron Spivey"
@@ -237,7 +337,69 @@ people:
       role: "assistant scenic designer"
       name: "Yoshinori Tanokura"
       person_id: "112317"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Rosemary Harris' Wig"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Brian C. Hemesath"
+      person_id: "pbp-brianchemesath"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Nikki Moody"
+      person_id: "pbp-nikkimoody"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Alex Fogel"
+      person_id: "2486"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Matthew Hubbs"
+      person_id: "76708"
+  producers:
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
   crew:
     - role: "stage manager"
       name: "Elizabeth Moloney"
@@ -248,8 +410,21 @@ people:
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "MTC Production Manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "Production Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Stage Manager"
+      name: "Elizabeth Moloney"
+      person_id: "29683"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joel Rooks"
+      person_id: "56607"
+      character: "Chauffeur; Jo; Oscar Wolfe"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-09-20"
@@ -418,11 +593,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -460,9 +632,10 @@ The Royal Family is a play written by George S. Kaufman and Edna Ferber. Its pre
 | Field | Value |
 | --- | --- |
 | Opened | 2009-10-08 |
-| Previewed from | — |
+| Previewed from | 2009-09-15 |
+| Previews | 26 |
 | Closed | 2009-12-13 |
-| Performances | unknown |
+| Performances | 77 |
 | Intermissions | 2 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -477,13 +650,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Chauffeur | Anthony Newfield |
+| Della | Caroline Stefanie Clay |
 | Della | Carolyn Stefanie Clay |
 | Fanny Cavendish | Beth Dixon |
 | Fanny Cavendish | Rosemary Harris |
 | Gilbert Marshall | Larry Pine |
+| Gunga; McDermott | Rufus Collins |
 | Gwen Cavendish | Kelli Barrett |
 | Hall boy | Cat Walleck |
 | Hall boy | John Wernke |
+| Hallboy | Cat Walleck |
+| Hallboy | John Wernke |
 | Herbert Dean | John Glover |
 | Jo | David Greenspan |
 | Julie Cavendish | Jan Maxwell |
@@ -498,7 +675,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Della; Julie Cavendish; Kitty Dean | Henny Russell | Understudy/Swing |
+| Fanny Cavendish | Beth Dixon | Understudy/Swing |
+| Gilbert Marshall; Tony Cavendish | Rufus Collins | Understudy/Swing |
+| Gunga; McDermott; Perry Stewart | John Wernke | Understudy/Swing |
+| Gwen Cavendish; Hallboy; Miss Peake | Cat Walleck | Understudy/Swing |
+| Herbert Dean; Jo; Oscar Wolfe | Anthony Newfield | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chauffeur; Jo; Oscar Wolfe | Joel Rooks | Replacement Performer |
 
 ## Music
 
@@ -510,6 +700,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | David Hilder |
+| Director | Doug Hughes |
+| Fight Director | Rick Sordelet |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Associate Artistic Director | Mandy Greenfield |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Jill Turner Lloyd |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | assistant director | David Hilder |
 | director | Doug Hughes |
 | fight director | Rick Sordelet |
@@ -523,6 +722,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Brian C. Hemesath, David Newell, Nikki Moody |
+| Assistant Lighting Designer | Alex Fogel |
+| Assistant Scenic Designer | Yoshinori Tanokura |
+| Assistant Sound Designer | Matthew Hubbs |
+| Associate Lighting Designer | Aaron Spivey |
+| Costume Design | Catherine Zuber |
+| Hair & Wig Design | Tom Watson |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Angelina Avallone |
+| Rosemary Harris' Wig | Paul Huntley |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Darron L West |
 | assistant costume designer | David Newell |
 | assistant lighting designer | Alex Fogel |
 | assistant scenic designer | Yoshinori Tanokura |
@@ -540,6 +751,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis |
+| Company Manager | Seth Shepsle |
+| General Press Representative | Aperture Public Relations |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver |
+| Producer | Manhattan+Theatre+Club |
 | advertising | Inc. Spotco |
 | casting | David Caparelliotis |
 | company manager | Seth Shepsle |
@@ -550,6 +769,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Production Manager | Kurt Gardner |
+| Production Stage Manager | Rick Steiger |
+| Stage Manager | Elizabeth Moloney |
 | production manager | Kurt Gardner |
 | production stage manager | Rick Steiger |
 | stage manager | Elizabeth Moloney |
@@ -562,6 +784,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animals | Bill Berloni |
+| Original Music | Maury Yeston |
+| Photographer | Joan Marcus |
+| Writer | Edna Ferber, George S Kaufman |
 | animal trainer | William Berloni |
 | playwright | George S Kaufman |
 | production photographer | Joan Marcus |
@@ -608,13 +834,9 @@ The exploits of the Barrymore-Drew family are parodied in this George S. Kaufman
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

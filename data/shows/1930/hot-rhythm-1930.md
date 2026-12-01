@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-08-21"
-  closing: null
+  closing: "1930-10-01"
 counts:
   previews: null
   performances: 68
@@ -22,7 +22,7 @@ venues:
     - name: "Times Square Theatre"
       city: "New York"
       start: "1930-08-21"
-      end: null
+      end: "1930-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Sam(my) Paige"
+      person_id: "pbp-sammypaige"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -168,8 +175,19 @@ people:
       role: "director"
       name: "William Morrissey"
       person_id: "111207"
+    - department: "direction"
+      role: "Director"
+      name: "Will Morrissey"
+      person_id: "110018"
+    - department: "direction"
+      role: "Director"
+      name: "Nat Cash"
+      person_id: "83711"
   producers:
     - role: "producer"
+      name: "Max Rudnick"
+      person_id: "77400"
+    - role: "Producer"
       name: "Max Rudnick"
       person_id: "77400"
   crew: []
@@ -207,7 +225,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -245,12 +262,13 @@ Hot Rhythm is a 1944 American musical comedy film directed by William Beaudine a
 | --- | --- |
 | Opened | 1930-08-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-10-01 |
 | Performances | 68 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Times Square Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -278,12 +296,17 @@ No pre-Broadway engagement recorded.
 | Performer | Nora Green |
 | Performer | Revella Hughes |
 | Performer | "my" Sam Paige |
+| Performer | Sam(my) Paige |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -295,6 +318,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Nat Cash, Will Morrissey |
 | director | William Morrissey |
 
 ## Design
@@ -305,6 +329,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Rudnick |
 | producer | Max Rudnick |
 
 ## Stage Crew
@@ -319,6 +344,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Ballard MacDonald, Edward Hurley, Will Morrissey |
+| Lyrics | Donald Heywood, Porter Grainger |
+| Music | Donald Heywood, Porter Grainger |
 | bookwriter | Will Morrissey |
 
 ## Box Office
@@ -339,7 +367,6 @@ J. P. O'Hara owns the Beacon Recording Company, with studio and distribution fac
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

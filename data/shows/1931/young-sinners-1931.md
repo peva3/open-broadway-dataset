@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-04-20"
-  closing: null
+  closing: "1931-05-02"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "New Yorker Theatre"
       city: "New York"
       start: "1931-04-20"
-      end: null
+      end: "1931-05-02"
       note: null
   pre_broadway:
     flagged: false
@@ -150,6 +150,9 @@ people:
     - role: "producer"
       name: "George Sharp"
       person_id: "39392"
+    - role: "Producer"
+      name: "George Sharp"
+      person_id: "39392"
   crew: []
   orchestra: []
   replacements: []
@@ -185,7 +188,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -224,12 +226,13 @@ Young Sinners is a comedic play by Elmer Harris that first premiered at the Moro
 | --- | --- |
 | Opened | 1931-04-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-05-02 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | New Yorker Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -262,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,6 +285,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Sharp |
 | producer | George Sharp |
 
 ## Stage Crew
@@ -292,6 +300,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elmer Harris |
 | playwright | Elmer Harris |
 
 ## Box Office
@@ -312,7 +321,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

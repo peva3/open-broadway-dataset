@@ -374,7 +374,97 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Maria Rainer"
+      performer: "Renee Guerin"
+      person_id: "92197"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Georg von Trapp"
+      performer: "Kenneth Harvey"
+      person_id: "63355"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Berthe"
+      performer: "Dorothy Dallas"
+      person_id: "24981"
+      covers: null
+      start: null
+      end: null
+    - character: "Friedrich von Trapp; Kurt von Trapp"
+      performer: "David Gress"
+      person_id: "21796"
+      covers: null
+      start: null
+      end: null
+    - character: "Liesl von Trapp; Louisa von Trapp"
+      performer: "Joey Heatherton"
+      person_id: "56658"
+      covers: null
+      start: null
+      end: null
+    - character: "Herr Zeller"
+      performer: "Lucas Hoving"
+      person_id: "69740"
+      covers: null
+      start: null
+      end: null
+    - character: "Frau Schmidt; The Mother Abbess"
+      performer: "Elizabeth Howell"
+      person_id: "29612"
+      covers: null
+      start: null
+      end: null
+    - character: "Max Detweiler"
+      performer: "Sheppard Kerman"
+      person_id: "99754"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Sophia"
+      performer: "Maria Kova"
+      person_id: "73105"
+      covers: null
+      start: null
+      end: null
+    - character: "Brigitta von Trapp"
+      performer: "Mary Susan Locke"
+      person_id: "76283"
+      covers: null
+      start: null
+      end: null
+    - character: "Rolf Gruber"
+      performer: "Keith Prentice"
+      person_id: "63012"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Margaretta"
+      performer: "Nancy Reeves"
+      person_id: "83576"
+      covers: null
+      start: null
+      end: null
+    - character: "Elsa Schraeder"
+      performer: "Karen Shepard"
+      person_id: "61834"
+      covers: null
+      start: null
+      end: null
+    - character: "Admiral von Schreiber; Franz"
+      performer: "Kirby Smith"
+      person_id: "63912"
+      covers: null
+      start: null
+      end: null
+    - character: "Gretl von Trapp; Marta von Trapp"
+      performer: "Frances Underhill"
+      person_id: "34852"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -398,6 +488,26 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frederick Dvonch"
+      person_id: "36905"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Peter Zeisler"
+      person_id: "89495"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Trude Rittman"
+      person_id: "106238"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Gloria Stevens"
@@ -410,6 +520,14 @@ people:
       role: "director"
       name: "Vincent J Donehue"
       person_id: "107437"
+    - department: "direction"
+      role: "Director"
+      name: "Vincent J Donehue"
+      person_id: "107437"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Joe Layton"
+      person_id: "56380"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -422,10 +540,34 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - role: "Producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - role: "Producer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - role: "Producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+    - role: "Producer"
+      name: "Richard Halliday"
+      person_id: "92791"
   crew:
     - role: "production stage manager"
       name: "Peter Zeisler"
@@ -436,8 +578,155 @@ people:
     - role: "assistant stage manager"
       name: "Richard Via"
       person_id: "93220"
+    - role: "Production Stage Manager"
+      name: "Peter Zeisler"
+      person_id: "89495"
+    - role: "Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Assistant Stage Manager"
+      name: "Steven Meyer"
+      person_id: "101689"
+    - role: "Assistant Stage Manager"
+      name: "Tom Millott"
+      person_id: "pbp-tommillott"
+    - role: "Assistant Stage Manager"
+      name: "Richard Via"
+      person_id: "93220"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sara Letton"
+      person_id: "pbp-saraletton"
+      character: "A Postulant; Ensemble; Liesl von Trapp"
+    - role: "Replacement Performer"
+      name: "Webb Tilton"
+      person_id: "109635"
+      character: "Baron Elberfeld; Admiral von Schreiber; Franz; Herr Zeller"
+    - role: "Replacement Performer"
+      name: "Evanna Lien"
+      person_id: "32745"
+      character: "Brigitta von Trapp; Marta von Trapp"
+    - role: "Replacement Performer"
+      name: "Catherine Gale"
+      person_id: "15374"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gina Viglione"
+      person_id: "40608"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ann Gardner"
+      person_id: "5273"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mitzi Wilson"
+      person_id: "81242"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Barbara Gregory"
+      person_id: "pbp-barbaragregory"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Connie Webber"
+      person_id: "pbp-conniewebber"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Geraldine Gale"
+      person_id: "pbp-geraldinegale"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Helen Feit"
+      person_id: "pbp-helenfeit"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lu Ann Ragle"
+      person_id: "pbp-luannragle"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sarah Hageman"
+      person_id: "pbp-sarahhageman"
+      character: "Ensemble; Frau Schmidt"
+    - role: "Replacement Performer"
+      name: "Maureen Bailey"
+      person_id: "77058"
+      character: "Ensemble; Liesl von Trapp"
+    - role: "Replacement Performer"
+      name: "Imelda De Martin"
+      person_id: "48175"
+      character: "Ensemble; Liesl von Trapp; Louisa von Trapp"
+    - role: "Replacement Performer"
+      name: "Dan Ferrone"
+      person_id: "pbp-danferrone"
+      character: "Ensemble; Rolf Gruber"
+    - role: "Replacement Performer"
+      name: "Arthur Warren"
+      person_id: "7379"
+      character: "Friedrich von Trapp"
+    - role: "Replacement Performer"
+      name: "Ronald Tourso"
+      person_id: "pbp-ronaldtourso"
+      character: "Friedrich von Trapp"
+    - role: "Replacement Performer"
+      name: "Kenny Doré"
+      person_id: "pbp-kennydore"
+      character: "Friedrich von Trapp; Kurt von Trapp"
+    - role: "Replacement Performer"
+      name: "Wayne Sullivan"
+      person_id: "pbp-waynesullivan"
+      character: "Friedrich von Trapp; Kurt von Trapp"
+    - role: "Replacement Performer"
+      name: "Valerie Lee"
+      person_id: "106607"
+      character: "Gretl von Trapp; Gretl von Trapp; Marta von Trapp"
+    - role: "Replacement Performer"
+      name: "Laura Michaels"
+      person_id: "64976"
+      character: "Gretl von Trapp; Marta von Trapp"
+    - role: "Replacement Performer"
+      name: "Steven Meyer"
+      person_id: "101689"
+      character: "Herr Zeller"
+    - role: "Replacement Performer"
+      name: "Milton Luchan"
+      person_id: "pbp-miltonluchan"
+      character: "Herr Zeller"
+    - role: "Replacement Performer"
+      name: "Marissa Mason"
+      person_id: "74280"
+      character: "Liesl von Trapp"
+    - role: "Replacement Performer"
+      name: "Patty Michaels"
+      person_id: "pbp-pattymichaels"
+      character: "Louisa von Trapp"
+    - role: "Replacement Performer"
+      name: "Barbara Meister"
+      person_id: "pbp-barbarameister"
+      character: "Maria Rainer"
+    - role: "Replacement Performer"
+      name: "Jon Voight"
+      person_id: "59072"
+      character: "Rolf Gruber"
+    - role: "Replacement Performer"
+      name: "Philip Proctor"
+      person_id: "89820"
+      character: "Rolf Gruber"
+    - role: "Replacement Performer"
+      name: "Cleo Fry"
+      person_id: "18989"
+      character: "Sister Berthe"
+    - role: "Replacement Performer"
+      name: "Shirley Mendonca"
+      person_id: "99935"
+      character: "Sister Sophia"
+    - role: "Replacement Performer"
+      name: "Lizabeth Pritchett"
+      person_id: "68162"
+      character: "The Mother Abbess"
+    - role: "Replacement Performer"
+      name: "Bernice Saunders"
+      person_id: "9768"
+      character: "Ursula"
 box_office:
   source: null
   first_week: null
@@ -617,11 +906,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -659,6 +946,7 @@ The original Broadway production, starring Mary Martin and Theodore Bikel, opene
 | --- | --- |
 | Opened | 1959-11-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-06-15 |
 | Performances | 1,443 |
 | Intermissions | 1 |
@@ -728,12 +1016,70 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Admiral von Schreiber; Franz | Kirby Smith | Understudy/Swing |
+| Brigitta von Trapp | Mary Susan Locke | Understudy/Swing |
+| Captain Georg von Trapp | Kenneth Harvey | Understudy/Swing |
+| Elsa Schraeder | Karen Shepard | Understudy/Swing |
+| Frau Schmidt; The Mother Abbess | Elizabeth Howell | Understudy/Swing |
+| Friedrich von Trapp; Kurt von Trapp | David Gress | Understudy/Swing |
+| Gretl von Trapp; Marta von Trapp | Frances Underhill | Understudy/Swing |
+| Herr Zeller | Lucas Hoving | Understudy/Swing |
+| Liesl von Trapp; Louisa von Trapp | Joey Heatherton | Understudy/Swing |
+| Maria Rainer | Renee Guerin | Understudy/Swing |
+| Max Detweiler | Sheppard Kerman | Understudy/Swing |
+| Rolf Gruber | Keith Prentice | Understudy/Swing |
+| Sister Berthe | Dorothy Dallas | Understudy/Swing |
+| Sister Margaretta | Nancy Reeves | Understudy/Swing |
+| Sister Sophia | Maria Kova | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Postulant; Ensemble; Liesl von Trapp | Sara Letton | Replacement Performer |
+| Baron Elberfeld; Admiral von Schreiber; Franz; Herr Zeller | Webb Tilton | Replacement Performer |
+| Brigitta von Trapp; Marta von Trapp | Evanna Lien | Replacement Performer |
+| Ensemble | Catherine Gale | Replacement Performer |
+| Ensemble | Gina Viglione | Replacement Performer |
+| Ensemble | Ann Gardner | Replacement Performer |
+| Ensemble | Mitzi Wilson | Replacement Performer |
+| Ensemble | Barbara Gregory | Replacement Performer |
+| Ensemble | Connie Webber | Replacement Performer |
+| Ensemble | Geraldine Gale | Replacement Performer |
+| Ensemble | Helen Feit | Replacement Performer |
+| Ensemble | Lu Ann Ragle | Replacement Performer |
+| Ensemble; Frau Schmidt | Sarah Hageman | Replacement Performer |
+| Ensemble; Liesl von Trapp | Maureen Bailey | Replacement Performer |
+| Ensemble; Liesl von Trapp; Louisa von Trapp | Imelda De Martin | Replacement Performer |
+| Ensemble; Rolf Gruber | Dan Ferrone | Replacement Performer |
+| Friedrich von Trapp | Arthur Warren | Replacement Performer |
+| Friedrich von Trapp | Ronald Tourso | Replacement Performer |
+| Friedrich von Trapp; Kurt von Trapp | Kenny Doré | Replacement Performer |
+| Friedrich von Trapp; Kurt von Trapp | Wayne Sullivan | Replacement Performer |
+| Gretl von Trapp; Gretl von Trapp; Marta von Trapp | Valerie Lee | Replacement Performer |
+| Gretl von Trapp; Marta von Trapp | Laura Michaels | Replacement Performer |
+| Herr Zeller | Steven Meyer | Replacement Performer |
+| Herr Zeller | Milton Luchan | Replacement Performer |
+| Liesl von Trapp | Marissa Mason | Replacement Performer |
+| Louisa von Trapp | Patty Michaels | Replacement Performer |
+| Maria Rainer | Barbara Meister | Replacement Performer |
+| Rolf Gruber | Jon Voight | Replacement Performer |
+| Rolf Gruber | Philip Proctor | Replacement Performer |
+| Sister Berthe | Cleo Fry | Replacement Performer |
+| Sister Sophia | Shirley Mendonca | Replacement Performer |
+| The Mother Abbess | Lizabeth Pritchett | Replacement Performer |
+| Ursula | Bernice Saunders | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | John Lesko, Peter Zeisler |
+| Choral Arrangements | Trude Rittman |
+| Musical Director | Frederick Dvonch |
+| Orchestrator | Robert Russell Bennett |
 | assistant conductor | John Lesko |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
@@ -744,6 +1090,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Vincent J Donehue |
+| Musical Staging | Joe Layton |
 | assistant to the choreographer | Gloria Stevens |
 | choreographer (musical staging) | Joe Layton |
 | director | Vincent J Donehue |
@@ -752,6 +1100,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Lucinda Ballard |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -760,6 +1111,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Assistant Company Manager | Clayton Cootes |
+| Casting | Edward Blum |
+| Company Manager | Warren O'Hara |
+| General Manager | Herman Bernstein, Marshall Young |
+| Press Representative | Ben Washer, Frank Goodman |
+| Producer | Leland Hayward, Oscar Hammerstein II, Richard Halliday, Richard Rodgers |
 | advertising | Lawrence Weiner |
 | assistant company manager | Clayton Cootes |
 | casting | Edward Blum |
@@ -772,6 +1130,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Via, Steven Meyer, Tom Millott |
+| Production Stage Manager | Peter Zeisler |
+| Stage Manager | Randall Brooks |
 | assistant stage manager | Richard Via |
 | production stage manager | Peter Zeisler |
 | stage manager | Randall Brooks |
@@ -784,6 +1145,40 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Postulant | Sue Yaeger |
+| Admiral von Schreiber | Michael Gorrin |
+| Assistant to Miss Ballard | Florence Klotz |
+| Assistant to Mr. Smith | William Pitkin |
+| Baron Elberfeld | Kirby Smith |
+| Based on "The Trapp Family Singers" by | Maria Augusta Trapp |
+| Book | Howard Lindsay, Russel Crouse |
+| Brigitta von Trapp | Marilyn Rogers |
+| Captain Georg von Trapp | Theodore Bikel |
+| Chorus Captain | Zoya Leporska |
+| Elsa Schraeder | Marion Marlowe |
+| Ensemble | Barbara George, Bernice Saunders, Ceil Delli, Cleo Fry, Connie Sharman, Dorothy Dallas, Gloria Stevens, Joanne Birks, June Card, Kathy Miller, Keith Prentice, Lorna Nash, Lucas Hoving, Luce Ennis, Maria Kova, Mimi Vondra, Nancy Reeves, Patricia Brooks, Patricia Kelly, Shirley Mendonca, Tatiana Troyanos |
+| Franz | John Randolph |
+| Frau Schmidt | Nan McFarland |
+| Friedrich von Trapp | William Snowden |
+| Gretl von Trapp | Evanna Lien |
+| Herr Zeller | Stefan Gierasch |
+| Kurt von Trapp | Joseph Stewart |
+| Liesl von Trapp | Lauri Peters |
+| Louisa von Trapp | Kathy Dunn |
+| Lyrics | Oscar Hammerstein II |
+| Maria Rainer | Mary Martin |
+| Marta von Trapp | Mary Susan Locke |
+| Mary Martin's clothes by | Mainbocher |
+| Max Detweiler | Kurt Kasznar |
+| Music | Richard Rodgers |
+| Music Contractor | Sol Gusikoff |
+| Musician | Donald Scott, Elizabeth Howell, Jeannie Carson, Lizabeth Pritchett, Lois Hunt, Martha Wright, Nancy Dussault |
+| Rolf Gruber | Brian Davies |
+| Sister Berthe | Elizabeth Howell |
+| Sister Margaretta | Muriel O'Malley |
+| Sister Sophia | Karen Shepard |
+| The Mother Abbess | Patricia Neway |
+| Ursula | Luce Ennis |
 | assistant to miss ballard | Florence Klotz |
 | assistant to mr. smith | William Pitkin |
 | bookwriter | Howard Lindsay |
@@ -834,13 +1229,12 @@ Max teaches the children how to sing on …
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

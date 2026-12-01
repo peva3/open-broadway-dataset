@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1943-06-29"
       end: "1943-08-14"
@@ -527,6 +527,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "An Astrologer"
+      performer: "France Bendtsen"
+      person_id: "34516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Queen; Ensemble"
+      performer: "Betty Berry"
+      person_id: "10484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noel Le Jolys"
+      performer: "Dan Gallagher"
+      person_id: "pbp-dangallagher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dice Player; Ensemble"
+      performer: "Birger Hallderson"
+      person_id: "11658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cardinal; Ensemble"
+      performer: "Vincent Henry"
+      person_id: "107433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jehanneton; Ensemble"
+      performer: "Rosalind Madison"
+      person_id: "95982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dice Player; Ensemble"
+      performer: "Kenneth Sonnenberg"
+      person_id: "63453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabeau; Ensemble"
+      performer: "Evelyn Wick"
+      person_id: "33037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George W Walker"
+      person_id: "39574"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -539,7 +602,26 @@ people:
       role: "bookwriter/lyricist"
       name: "William H Post"
       person_id: "110766"
-  producers: []
+    - department: "music"
+      role: "Composer"
+      name: "Rudolf Friml"
+      person_id: "96776"
+    - department: "direction"
+      role: "Director"
+      name: "George Ermoloff"
+      person_id: "38683"
+    - department: "direction"
+      role: "Choreography"
+      name: "Igor Schwezoff"
+      person_id: "48107"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "Producer"
+      name: "Russell Janney"
+      person_id: "96966"
   crew: []
   orchestra: []
   replacements: []
@@ -600,7 +682,7 @@ sources:
 
 # The Vagabond King
 
-*Revival musical · opened 29 June 1943 at the Shubert Theatre (Broadway), New York*
+*Revival musical · opened 29 June 1943 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -613,11 +695,12 @@ The original production opened on Broadway in 1925, starring Dennis King, and ra
 | --- | --- |
 | Opened | 1943-06-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-08-14 |
 | Performances | 56 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -628,6 +711,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| An Astrologer | France Bendtsen |
 | An Astrologer | Franz Bendtsen |
 | Captain of Scotch Archers | Charles Henderson |
 | Casin Cholet | Albert Stanley |
@@ -641,6 +725,8 @@ No pre-Broadway engagement recorded.
 | Corps de Ballet | Sally Sheppard |
 | Dice Player | Birger Hallderson |
 | Dice Player | Kenneth Sonnenberg |
+| Dice Player; Ensemble | Birger Hallderson |
+| Dice Player; Ensemble | Kenneth Sonnenberg |
 | Ensemble | Vincent Henry |
 | Ensemble | William Gerphart |
 | Ensemble | Zola Palmer |
@@ -655,6 +741,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Evelyn Wick |
 | Ensemble | Frederick Langford |
 | Ensemble | George Beach |
+| Ensemble | George W Walker |
 | Ensemble | George Walker |
 | Ensemble | Graham Alexander |
 | Ensemble | Harry Nordin |
@@ -684,19 +771,24 @@ No pre-Broadway engagement recorded.
 | Guy Tabarie | Will H Philbrick |
 | Herald of Burgundy | Earl Ashcroft |
 | Huguette du Hamel | Arline Thomson |
+| Isabeau; Ensemble | Evelyn Wick |
 | Jehan Le Loup | George Karle |
+| Jehanneton; Ensemble | Rosalind Madison |
 | Katherine de Vaucelles | Frances McCann |
 | Lady Mary | Teri Keane |
 | Louis XIth | José Ruben |
 | Margot | Jann Moore |
 | Noel Le Jolys | "ii" Dan Gallagher |
+| Noel Le Jolys | Dan Gallagher |
 | Oliver Le Dain | Curtis Cooksey |
 | Premier Dancer | Dorothie Littlefield |
 | Premier Dancer | Julia Harvath |
 | Premier Dancer | Peter Birch |
 | Rene de Montigny | Artells Dickson |
+| The Cardinal; Ensemble | Vincent Henry |
 | The Hangman | Craig Newton |
 | The Queen | Betty Berry |
+| The Queen; Ensemble | Betty Berry |
 | Thibaut D'Aussigny | Ben Roberts |
 | Tristan L'Hermite | Douglas Gilmore |
 
@@ -706,24 +798,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Rudolf Friml |
 | bookwriter/lyricist | William H Post |
 | lyricist | Russell Janney |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreography | Igor Schwezoff |
+| Director | George Ermoloff |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Raymond Sovey |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Russell Janney |
 
 ## Stage Crew
 
@@ -737,6 +841,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "If I Were King" | Justin Huntly McCarthy |
+| Book | Russell Janney |
+| Lyrics | Russell Janney |
 | source material (based on novel) | Justin Huntly McCarthy |
 
 ## Box Office

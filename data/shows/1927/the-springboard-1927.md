@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-12"
-  closing: null
+  closing: "1927-11-01"
 counts:
   previews: null
   performances: 37
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1927-10-12"
-      end: null
+      end: "1927-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -101,8 +101,15 @@ people:
       role: "director (staging)"
       name: "Daniel Frawley"
       person_id: "20922"
+    - department: "direction"
+      role: "Staging"
+      name: "T Daniel Frawley"
+      person_id: "102767"
   producers:
     - role: "producer"
+      name: "Charles L Wagner"
+      person_id: "16603"
+    - role: "Producer"
       name: "Charles L Wagner"
       person_id: "16603"
   crew: []
@@ -141,7 +148,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1927-10-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-11-01 |
 | Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | T Daniel Frawley |
 | director (staging) | Daniel Frawley |
 
 ## Design
@@ -220,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles L Wagner |
 | producer | Charles L Wagner |
 
 ## Stage Crew
@@ -234,6 +247,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alice Duer Miller |
 | playwright | Alice Duer Miller |
 
 ## Box Office
@@ -254,7 +268,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

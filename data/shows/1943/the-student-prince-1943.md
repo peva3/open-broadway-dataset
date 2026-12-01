@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1943-06-08"
       end: "1943-10-02"
@@ -395,6 +395,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Lackey; Ensemble"
+      performer: "Colin Harvey"
+      person_id: "19319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Leyden; Ensemble"
+      performer: "Helena LeBerthon"
+      person_id: "45742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudolph; Ensemble"
+      performer: "Herman Magidson"
+      person_id: "46818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Lackey; Ensemble"
+      performer: "John McCarthy"
+      person_id: "58095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sixth Lackey; Ensemble"
+      performer: "Merrill Moorman"
+      person_id: "78288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Lackey; Ensemble"
+      performer: "Larry O'Dell"
+      person_id: "64764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prime Minister Von Mark"
+      performer: "William H Pringle"
+      person_id: "110769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Lackey; Ensemble"
+      performer: "Jonathan Reed"
+      person_id: "pbp-jonathanreed"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain of the Guard; Ensemble"
+      performer: "Jack Richards"
+      person_id: "50601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifth Lackey; Ensemble"
+      performer: "Stanley Turner"
+      person_id: "100969"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -415,6 +485,18 @@ people:
       role: "director"
       name: "Jacob J Shubert"
       person_id: "50877"
+    - department: "direction"
+      role: "Director"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - department: "direction"
+      role: "Choreography"
+      name: "Ruthanna Boris"
+      person_id: "97503"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Alexis Dolinoff"
+      person_id: "2805"
     - department: "design"
       role: "lighting designer"
       name: "John Davis"
@@ -427,12 +509,33 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stage Costumes, Inc."
+      person_id: "pbp-stagecostumesinc"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Davis"
+      person_id: "57237"
   producers:
     - role: "producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew:
     - role: "stage manager"
+      name: "Walter Johnson"
+      person_id: "109141"
+    - role: "Stage Manager"
       name: "Walter Johnson"
       person_id: "109141"
   orchestra: []
@@ -493,7 +596,7 @@ sources:
 
 # The Student Prince
 
-*Revival musical · opened 08 June 1943 at the Broadway Theatre (Broadway), New York*
+*Revival musical · opened 08 June 1943 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -505,11 +608,12 @@ The Student Prince is an operetta in a prologue and four acts with music by Sigm
 | --- | --- |
 | Opened | 1943-06-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-10-02 |
 | Performances | 153 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -520,8 +624,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Captain of the Guard; Ensemble | Jack Richards |
 | Captain Tarnitz | Raymond Jacquemont |
 | Countess Leyden | Helena Le Berthon |
+| Countess Leyden; Ensemble | Helena LeBerthon |
 | Detlef | Roy Barnes |
 | Dr. Engel | Everett Marshall |
 | Ensemble | Stanley Turner |
@@ -556,6 +662,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Laurer |
 | Ensemble | Roland Power |
 | Ensemble | Shirley Gordon |
+| Fifth Lackey; Ensemble | Stanley Turner |
+| First Lackey; Ensemble | Colin Harvey |
+| Fourth Lackey; Ensemble | John McCarthy |
 | Grand Duchess Anastasia | Nina Varela |
 | Gretchen | Ann Pennington |
 | Hubert | Jesse M Cimberg |
@@ -563,12 +672,17 @@ No pre-Broadway engagement recorded.
 | Lackey | Colin Harvey |
 | Lucas | Daniel De Paolo |
 | Lutz | Detmar Poppen |
+| Prime Minister Von Mark | William H Pringle |
 | Prime Minister Von Mark | William Pringle |
 | Prince Karl Franz | Frank Hornaday |
 | Princess Margaret | Helene Arthur |
 | Ruder | Walter Johnson |
 | Rudolph | Herman Magidson |
+| Rudolph; Ensemble | Herman Magidson |
+| Second Lackey; Ensemble | Larry O'Dell |
 | Sixth Lackey | Merrill Moorman |
+| Sixth Lackey; Ensemble | Merrill Moorman |
+| Third Lackey; Ensemble | Jonathan Reed |
 | Toni | Nathaniel Sack |
 | Von Asterberg | James Wharton |
 | Von Asterberg | Lyndon Crews |
@@ -578,6 +692,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -590,6 +708,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Alexis Dolinoff |
+| Choreography | Ruthanna Boris |
+| Director | JJ Shubert |
 | choreographer | Alexis Dolinoff |
 | director | Jacob J Shubert |
 
@@ -597,6 +718,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stage Costumes, Inc. |
+| Lighting Design | John Davis |
+| Scenic Design | Watson Barratt |
 | costume designer | Inc. Stage Costumes |
 | lighting designer | John Davis |
 | scenic designer | Watson Barratt |
@@ -605,6 +729,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Howard Newman |
+| Company Manager | Edward Scanlon |
+| Press Representative | Claude Greneker |
+| Producer | JJ Shubert, Lee Shubert |
 | associate press representative | Howard Newman |
 | company manager | Edward J Scanlon |
 | press representative | C P Greneker |
@@ -614,6 +742,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Walter Johnson |
 | stage manager | Walter Johnson |
 
 ## Orchestra
@@ -624,6 +753,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Alt Heidelberg" | Wilhelm Meyer Foerster |
+| Libretto | Dorothy Donnelly |
+| Music | Sigmund Romberg |
 | librettist | Dorothy Donnelly |
 | source material (based on play) | Wilhelm Meyer Foerster |
 

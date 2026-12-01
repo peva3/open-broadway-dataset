@@ -157,6 +157,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Higgins"
+      performer: "Katherine Emmett"
+      person_id: "62248"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -165,6 +172,10 @@ people:
       role: "director (staging)"
       name: "Cedric Hardwicke"
       person_id: "15686"
+    - department: "direction"
+      role: "Staging"
+      name: "Cedric Hardwicke"
+      person_id: "100346"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -173,10 +184,21 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Theatre Incorporated"
+      person_id: "pbp-theatreincorporated"
   crew:
     - role: "stage manager"
       name: "Alfred Boylen"
@@ -190,8 +212,36 @@ people:
     - role: "assistant stage manager"
       name: "Walter Kapp"
       person_id: "109145"
+    - role: "Production Manager"
+      name: "Robert Woods"
+      person_id: "95014"
+    - role: "General Stage Manager"
+      name: "Moe Hack"
+      person_id: "81456"
+    - role: "Stage Manager"
+      name: "Alfred Boylen"
+      person_id: "2879"
+    - role: "Assistant Stage Manager"
+      name: "Walter Kapp"
+      person_id: "109145"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Janet Dowd"
+      person_id: "52853"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ralph Edington"
+      person_id: "91051"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Freeman Nicholl"
+      person_id: "pbp-freemannicholl"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Walter Kapp"
+      person_id: "109145"
+      character: "Sarcastic Bystander"
 box_office:
   source: null
   first_week: null
@@ -261,6 +311,7 @@ Pygmalion became Shaw's most popular play, enduring in popular culture as the he
 | --- | --- |
 | Opened | 1945-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-01 |
 | Performances | 179 |
 | Intermissions | 0 |
@@ -290,6 +341,7 @@ No pre-Broadway engagement recorded.
 | Henry Higgins | Raymond Massey |
 | Mrs. Eynsford Hill | Myrtle Tannehill |
 | Mrs. Higgins | Katherine Emmet |
+| Mrs. Higgins | Katherine Emmett |
 | Mrs. Pearce | Anita Bolster |
 | Parlourmaid | Hazel Jones |
 | Sarcastic Bystander | Jay Black |
@@ -301,6 +353,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Janet Dowd | Replacement Performer |
+| Ensemble | Ralph Edington | Replacement Performer |
+| Ensemble | Freeman Nicholl | Replacement Performer |
+| Sarcastic Bystander | Walter Kapp | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -309,12 +370,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Cedric Hardwicke |
 | director (staging) | Cedric Hardwicke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -322,6 +386,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Chandos Sweet |
+| Press Representative | Walter Alford, William Fields |
+| Producer | Theatre Incorporated |
 | company manager | Chandos Sweet |
 | press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -330,6 +397,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Walter Kapp |
+| General Stage Manager | Moe Hack |
+| Production Manager | Robert Woods |
+| Stage Manager | Alfred Boylen |
 | assistant stage manager | Walter Kapp |
 | general stage manager | Moe Hack |
 | production manager | Robert Woods |
@@ -343,6 +414,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Bernard Shaw |
 | assistant to donald oenslager | Charles Elson |
 | assistant to robert woods | Dorothy Willard |
 | playwright | George Bernard Shaw |

@@ -68,6 +68,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No verified New York theatre recorded."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -98,6 +99,7 @@ sources:
 | --- | --- |
 | Opened | 2009-10-25 |
 | Previewed from | 2009-10-02 |
+| Previews | unknown |
 | Closed | 2009-11-01 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -116,6 +118,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -165,6 +171,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No verified New York theatre recorded.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

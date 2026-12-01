@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-10-21"
-  closing: null
+  closing: "1931-11-01"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1931-10-21"
-      end: null
+      end: "1931-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -191,12 +191,64 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Mme. Cortis"
+      person_id: "pbp-mmecortis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mme. Diakonova"
+      person_id: "pbp-mmediakonova"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mme. Kommissarjevskaya"
+      person_id: "pbp-mmekommissarjevskaya"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mme. Nikitina"
+      person_id: "pbp-mmenikitina"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mme. Poliakova"
+      person_id: "pbp-mmepoliakova"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mlle. Ryaboushinskaya"
+      person_id: "pbp-mlleryaboushinskaya"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mr. Zotoff"
+      person_id: "pbp-mrzotoff"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "Morris Gest"
+      person_id: "81857"
+    - role: "Producer"
       name: "Morris Gest"
       person_id: "81857"
   crew: []
@@ -235,7 +287,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -265,12 +316,13 @@ sources:
 | --- | --- |
 | Opened | 1931-10-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-01 |
 | Performances | 29 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -303,12 +355,23 @@ No pre-Broadway engagement recorded.
 | Performer | Nicholas Moyessenko |
 | Performer | Nikita Balieff |
 | Performer | Norman Duggan |
+| Performer | Mlle. Ryaboushinskaya |
+| Performer | Mme. Cortis |
+| Performer | Mme. Diakonova |
+| Performer | Mme. Kommissarjevskaya |
+| Performer | Mme. Nikitina |
+| Performer | Mme. Poliakova |
+| Performer | Mr. Zotoff |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -326,6 +389,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Morris Gest |
 | producer | Morris Gest |
 
 ## Stage Crew
@@ -340,6 +404,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Nikita Balieff |
 | bookwriter | Nikita Balieff |
 
 ## Box Office
@@ -360,7 +425,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

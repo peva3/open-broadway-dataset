@@ -14,7 +14,7 @@ dates:
   closing: "1975-11-29"
 counts:
   previews: null
-  performances: 0
+  performances: 13
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Murray Louis Dance Company"
+      person_id: "pbp-murraylouisdancecompany"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -184,6 +191,9 @@ people:
   producers: []
   crew:
     - role: "stage manager"
+      name: "William Hammond"
+      person_id: "110797"
+    - role: "Stage Manager"
       name: "William Hammond"
       person_id: "110797"
   orchestra: []
@@ -257,8 +267,9 @@ Fonteyn & Nureyev on Broadway was presented at the Uris Theatre from 18 November
 | --- | --- |
 | Opened | 1975-11-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1975-11-29 |
-| Performances | unknown |
+| Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Uris Theatre, New York |
@@ -293,12 +304,17 @@ No pre-Broadway engagement recorded.
 | Performer | Richard Haisma |
 | Performer | Robert Small |
 | Performer | Rudolf Nureyev |
+| Performer | Murray Louis Dance Company |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -316,12 +332,14 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lillian Libman, Sheila Porter |
 | press representative | Sheila Porter |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | William Hammond |
 | stage manager | William Hammond |
 
 ## Orchestra

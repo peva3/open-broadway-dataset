@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-12-09"
-  closing: null
+  closing: "1930-01-04"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "Assembly Theatre"
       city: "New York"
       start: "1929-12-09"
-      end: null
+      end: "1930-01-04"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Francisca; Mistress Overdone"
+      performer: "Thais Lawton"
+      person_id: "103640"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,10 +150,20 @@ people:
       role: "director"
       name: "Olga Katzin"
       person_id: "85755"
+    - department: "direction"
+      role: "Director"
+      name: "Olga Katzin"
+      person_id: "85755"
   producers:
     - role: "producer"
       name: "Walter Greenough"
       person_id: "109084"
+    - role: "Producer"
+      name: "Walter Greenough"
+      person_id: "109084"
+    - role: "Producer"
+      name: "Theatre Assembly"
+      person_id: "pbp-theatreassembly"
   crew: []
   orchestra: []
   replacements: []
@@ -183,7 +200,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +229,13 @@ sources:
 | --- | --- |
 | Opened | 1929-12-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-01-04 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Assembly Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -233,6 +250,7 @@ No pre-Broadway engagement recorded.
 | Elbow | James S Barrett |
 | Escalus | Maurice Cass |
 | Francisca | Thais Lawton |
+| Francisca; Mistress Overdone | Thais Lawton |
 | Friar Peter | George Coulouris |
 | Froth | Wynn Young |
 | Isabella | Ann Shoemaker |
@@ -250,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +280,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Olga Katzin |
 | director | Olga Katzin |
 
 ## Design
@@ -268,6 +291,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Theatre Assembly, Walter Greenough |
 | producer | Walter Greenough |
 
 ## Stage Crew
@@ -282,6 +306,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Measure for Measure" | William Shakespeare |
+| Writer | Olga Katzin |
 | playwright | Olga Katzin |
 
 ## Box Office
@@ -302,7 +328,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

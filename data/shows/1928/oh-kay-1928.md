@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-01-02"
-  closing: null
+  closing: "1928-01-14"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Century Theatre"
       city: "New York"
       start: "1928-01-02"
-      end: null
+      end: "1928-01-14"
       note: null
   pre_broadway:
     flagged: false
@@ -422,6 +422,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Duke"
+      performer: "Charles D Brown"
+      person_id: "16136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly Morse; Ensemble"
+      performer: "Norma Byrne"
+      person_id: "85274"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -434,12 +448,24 @@ people:
       role: "composer"
       name: "George Gershwin"
       person_id: "38779"
+    - department: "music"
+      role: "Musical Director"
+      name: "Earl Busby"
+      person_id: "26356"
     - department: "direction"
       role: "director"
       name: "Harry Howell"
       person_id: "44065"
     - department: "direction"
       role: "choreographer"
+      name: "Sammy Lee"
+      person_id: "98282"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Howell"
+      person_id: "44065"
+    - department: "direction"
+      role: "Choreographer"
       name: "Sammy Lee"
       person_id: "98282"
     - department: "design"
@@ -450,6 +476,14 @@ people:
       role: "scenic designer"
       name: "John Wenger"
       person_id: "58811"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks Costume Company"
+      person_id: "13092"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -460,93 +494,35 @@ people:
     - role: "producer"
       name: "Vinton Freedley"
       person_id: "107518"
+    - role: "Producer"
+      name: "Alex A Aarons"
+      person_id: "2565"
+    - role: "Producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
+    - role: "Associated Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - role: "Associated Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1990-10-21"
-  last_week: "1991-04-14"
-  weeks: 14
-  total_gross: 2491192
-  total_attendance: 89242
-  total_performances: 77
-  average_ticket: 27.92
-  average_capacity_pct: 59.2
-  best_week: "1990-12-30"
-  best_week_gross: 279983
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1990-10-21"
-      gross: 186531
-      attendance: 8014
-      capacity_pct: 75.43
-      performances: 0
-    - week: "1990-10-28"
-      gross: 186906
-      attendance: 9289
-      capacity_pct: 87.43
-      performances: 0
-    - week: "1990-11-04"
-      gross: 150711
-      attendance: 6330
-      capacity_pct: 59.58
-      performances: 5
-    - week: "1990-11-11"
-      gross: 212084
-      attendance: 8250
-      capacity_pct: 77.65
-      performances: 8
-    - week: "1990-11-18"
-      gross: 211938
-      attendance: 6006
-      capacity_pct: 56.53
-      performances: 8
-    - week: "1990-11-25"
-      gross: 224024
-      attendance: 5798
-      capacity_pct: 54.57
-      performances: 8
-    - week: "1990-12-02"
-      gross: 206079
-      attendance: 5809
-      capacity_pct: 54.68
-      performances: 8
-    - week: "1990-12-09"
-      gross: 242414
-      attendance: 6842
-      capacity_pct: 64.4
-      performances: 8
-    - week: "1990-12-16"
-      gross: 186644
-      attendance: 6368
-      capacity_pct: 59.94
-      performances: 8
-    - week: "1990-12-23"
-      gross: 129996
-      attendance: 4854
-      capacity_pct: 45.69
-      performances: 8
-    - week: "1990-12-30"
-      gross: 279983
-      attendance: 6096
-      capacity_pct: 57.38
-      performances: 8
-    - week: "1991-01-06"
-      gross: 153555
-      attendance: 4317
-      capacity_pct: 40.63
-      performances: 8
-    - week: "1991-04-07"
-      gross: 63529
-      attendance: 6681
-      capacity_pct: 55.97
-      performances: 0
-    - week: "1991-04-14"
-      gross: 56798
-      attendance: 4588
-      capacity_pct: 38.44
-      performances: 0
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Oh, Kay!"
   url: "https://en.wikipedia.org/wiki/Oh%2C_Kay%21"
@@ -563,12 +539,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -585,9 +562,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Oh, Kay!
@@ -605,12 +579,13 @@ The musical opened on Broadway in 1926, starring Gertrude Lawrence and Victor Mo
 | --- | --- |
 | Opened | 1928-01-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-01-14 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Century Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -671,10 +646,12 @@ No pre-Broadway engagement recorded.
 | Larry Potter | Fred Harper |
 | Mae | Helen Arden |
 | Molly Morse | Norma Byrne |
+| Molly Morse; Ensemble | Norma Byrne |
 | Peggy | May Wynn |
 | Phyllis Ruxton | Edith Cardell |
 | Revenue Officer Jansen | Shep Camp |
 | The Duke | Charles Brown |
+| The Duke | Charles D Brown |
 | Tom Powers | Allen McKenzie |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -683,10 +660,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Earl Busby |
 | composer | George Gershwin |
 | musical director | Earl Busby |
 
@@ -694,6 +676,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Sammy Lee |
+| Director | Harry Howell |
 | choreographer | Sammy Lee |
 | director | Harry Howell |
 
@@ -701,6 +685,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks Costume Company |
+| Scenic Design | John Wenger |
 | costume designer | Brooks Costume Company |
 | scenic designer | John Wenger |
 
@@ -708,6 +694,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | JJ Shubert, Lee Shubert |
+| Producer | Alex A Aarons, Vinton Freedley |
 | producer | Vinton Freedley |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Messrs Shubert |
 
@@ -723,24 +711,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Guy Bolton, P G Wodehouse |
+| Lyrics | Ira Gershwin |
+| Music | George Gershwin |
 | bookwriter | P G Wodehouse |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 14 |
-| First report | 1990-10-21 |
-| Last report | 1991-04-14 |
-| Total gross | $2,491,192 |
-| Paid attendance | 89,242 |
-| Reported performances | 77 |
-| Average ticket | $27.92 |
-| Average capacity | 59.2% |
-| Best week | 1990-12-30 · $279,983 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -761,19 +739,18 @@ Wedding photographs of the "Bride and Groom" are being taken, and Kay, still dis
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oh, Kay!](https://en.wikipedia.org/wiki/Oh%2C_Kay%21) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

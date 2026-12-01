@@ -249,6 +249,7 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | --- | --- |
 | Opened | 1969-03-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1969-04-26 |
 | Performances | 45 |
 | Intermissions | 0 |
@@ -287,6 +288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

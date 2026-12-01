@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1957-12-11"
       end: "1957-12-14"
@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Hans Eberhart"
+      performer: "John McGovern"
+      person_id: "58118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Prosecutor"
+      performer: "William Zuckert"
+      person_id: "pbp-williamzuckert"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -154,12 +168,28 @@ people:
       role: "composer"
       name: "Seymour Barab"
       person_id: "99367"
+    - department: "music"
+      role: "Conductor"
+      name: "Noah Greenberg"
+      person_id: "85055"
     - department: "direction"
       role: "director"
       name: "Daniel Petrie"
       person_id: "21037"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Petrie"
+      person_id: "21037"
     - department: "design"
       role: "lighting designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -169,10 +199,19 @@ people:
     - role: "producer"
       name: "\"ii\" Nick Mayo"
       person_id: "84691"
+    - role: "Producer"
+      name: "Nick Mayo"
+      person_id: "84690"
   crew:
     - role: "production stage manager"
       name: "Ross Bowman"
       person_id: "96385"
+    - role: "Production Stage Manager"
+      name: "Ross Bowman"
+      person_id: "96385"
+    - role: "Stage Manager"
+      name: "Allan Frank"
+      person_id: "3668"
   orchestra: []
   replacements: []
 box_office:
@@ -228,7 +267,7 @@ sources:
 
 # A Shadow of My Enemy
 
-*Original production · opened 11 December 1957 at the ANTA Washington Square Theatre, New York*
+*Original production · opened 11 December 1957 at the ANTA Theatre, New York*
 
 ## Run
 
@@ -236,11 +275,12 @@ sources:
 | --- | --- |
 | Opened | 1957-12-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-12-14 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -254,6 +294,7 @@ No pre-Broadway engagement recorded.
 | A Man | Leon Janney |
 | Augustus Randall | Ed Begley |
 | Delilah Franklin | Alma Hubbard |
+| Dr. Hans Eberhart | John McGovern |
 | Dr. Hans Eberhart | "i" John Mcgowan |
 | Gretchen Muller | Ulla Kazanova |
 | Holly Randall | Anne Hegira |
@@ -266,6 +307,7 @@ No pre-Broadway engagement recorded.
 | The First Interrogator | William Harrigan |
 | The Lawyer | Howard Wierum |
 | The Prosecutor | Bill Zuckert |
+| The Prosecutor | William Zuckert |
 | The Second Interrogator | Mason Adams |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -274,10 +316,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Noah Greenberg |
 | composer | Seymour Barab |
 | conductor | Noah Greenberg |
 
@@ -285,18 +332,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Petrie |
 | director | Daniel Petrie |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joe Roth |
+| General Manager | Morris Jacobs |
+| Press Representative | Bernard Simon, David Powers, Harvey B Sabinson |
+| Producer | Nick Mayo |
 | assistant to the producer | Michael Shurtleff |
 | press representative | Bernard Simon |
 | producer | "ii" Nick Mayo |
@@ -305,6 +359,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ross Bowman |
+| Stage Manager | Allan Frank |
 | production stage manager | Ross Bowman |
 
 ## Orchestra
@@ -315,6 +371,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Seymour Barab |
+| Writer | Sol Stein |
 | playwright | Sol Stein |
 
 ## Box Office

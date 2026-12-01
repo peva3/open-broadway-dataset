@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jack Granville"
+      performer: "Kenneth Forbes"
+      person_id: "89527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred"
+      performer: "King Taylor"
+      person_id: "pbp-kingtaylor"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -137,6 +151,10 @@ people:
       role: "lyricist"
       name: "Ted Fetter"
       person_id: "103202"
+    - department: "music"
+      role: "Musical Director"
+      name: "Richard Lewine"
+      person_id: "92920"
     - department: "direction"
       role: "choreographer"
       name: "Ray Harrison"
@@ -145,6 +163,14 @@ people:
       role: "director (staging)"
       name: "Ted Fetter"
       person_id: "103202"
+    - department: "direction"
+      role: "Staging"
+      name: "Ted Fetter"
+      person_id: "103202"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ray Harrison"
+      person_id: "91530"
     - department: "design"
       role: "lighting designer"
       name: "Kermit Love"
@@ -153,11 +179,26 @@ people:
       role: "costume designer"
       name: "Robert Moore"
       person_id: "94564"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kermit Love"
+      person_id: "63555"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kermit Love"
+      person_id: "63555"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Moore"
+      person_id: "94564"
   producers:
     - role: "producer (in association with)"
       name: "Oliver Rea"
       person_id: "85990"
     - role: "producer"
+      name: "Paul Killiam"
+      person_id: "87753"
+    - role: "Producer"
       name: "Paul Killiam"
       person_id: "87753"
   crew: []
@@ -225,6 +266,7 @@ sources:
 | --- | --- |
 | Opened | 1946-10-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-11-02 |
 | Performances | 17 |
 | Intermissions | 0 |
@@ -245,6 +287,8 @@ No pre-Broadway engagement recorded.
 | Claire Granville | Ottilie Kruger |
 | Frank Plover | Leonard Hicks |
 | Fred | Taylor |
+| Fred | King Taylor |
+| Jack Granville | Kenneth Forbes |
 | Jack Granville | Kenneth Forbes |
 | Jim Pawling | Marshall Jamison |
 | Joe | Roy Wolvin |
@@ -260,10 +304,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Richard Lewine |
 | composer | Richard Lewine |
 | lyricist | Ted Fetter |
 | musical director | Richard Lewine |
@@ -272,6 +321,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ray Harrison |
+| Staging | Ted Fetter |
 | choreographer | Ray Harrison |
 | director (staging) | Ted Fetter |
 
@@ -279,6 +330,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Moore |
+| Lighting Design | Kermit Love |
+| Scenic Design | Kermit Love |
 | costume designer | Robert Moore |
 | lighting designer | Kermit Love |
 
@@ -286,6 +340,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Paul Killiam |
 | producer | Paul Killiam |
 | producer (in association with) | Oliver Rea |
 
@@ -301,6 +356,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | John Van+Antwerp |
+| Lyrics | Ted Fetter |
+| Music | Richard Lewine |
+| Orchestra Under the Direction of | Leroy Anderson |
+| Produced in Association with | Oliver Rea |
 | bookwriter | John Van+Antwerp |
 
 ## Box Office

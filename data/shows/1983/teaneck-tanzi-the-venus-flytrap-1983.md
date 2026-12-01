@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-04-05"
   opening: "1983-04-20"
   closing: "1983-04-20"
 counts:
-  previews: null
+  previews: 13
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Teaneck Tanzi [Alternate]"
+      performer: "Caitlin Clarke"
+      person_id: "13972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teaneck Tanzi [Alternate]"
+      performer: "Deborah Harry"
+      person_id: "22685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dean Rebel [Alternate]"
+      performer: "Scott Renderer"
+      person_id: "99042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dean Rebel [Alternate]"
+      performer: "Thomas G Waites"
+      person_id: "104478"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Platinum Sue; Tanzi's Mom; Teaneck Tanzi"
+      performer: "Cedering Fox"
+      person_id: "15684"
+      covers: null
+      start: null
+      end: null
+    - character: "Tanzi's Dad; The Ref"
+      performer: "Christopher Loomis"
+      person_id: "18110"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,8 +148,24 @@ people:
       role: "musical supervisor"
       name: "Jeremy Stone"
       person_id: "54757"
+    - department: "music"
+      role: "Composer"
+      name: "Chris Monks"
+      person_id: "pbp-chrismonks"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Martin Silvestri"
+      person_id: "75365"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jeremy Stone"
+      person_id: "54757"
     - department: "direction"
       role: "director"
+      name: "Chris Bond"
+      person_id: "17679"
+    - department: "direction"
+      role: "Director"
       name: "Chris Bond"
       person_id: "17679"
     - department: "design"
@@ -136,6 +192,30 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lawrence Miller"
+      person_id: "65356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Steve Atha"
+      person_id: "101472"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Duke Durfee"
+      person_id: "pbp-dukedurfee"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Bruce Harrow"
+      person_id: "13181"
   producers:
     - role: "producer (by arrangement with)"
       name: "Namara Ltd"
@@ -143,11 +223,35 @@ people:
     - role: "producer"
       name: "Richard Vos"
       person_id: "93228"
+    - role: "Producer"
+      name: "Charlene Nederlander"
+      person_id: "pbp-charlenenederlander"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Richard Vos"
+      person_id: "93228"
+    - role: "Executive Producer"
+      name: "Richard Vos"
+      person_id: "93228"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Producer"
+      name: "Kenneth-Mark Productions"
+      person_id: "pbp-kennethmarkproductions"
   crew:
     - role: "production stage manager"
       name: "Kate Pollock"
       person_id: "62110"
     - role: "stage manager"
+      name: "Paul Schneeberger"
+      person_id: "87973"
+    - role: "Production Stage Manager"
+      name: "Kate Pollock"
+      person_id: "62110"
+    - role: "Stage Manager"
       name: "Paul Schneeberger"
       person_id: "87973"
   orchestra: []
@@ -181,12 +285,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -212,7 +313,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1983-04-20 |
-| Previewed from | — |
+| Previewed from | 1983-04-05 |
+| Previews | 13 |
 | Closed | 1983-04-20 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -230,6 +332,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Dean Rebel | Thomas G Waites |
 | Dean Rebel | Scott Renderer |
+| Dean Rebel [Alternate] | Thomas G Waites |
+| Dean Rebel [Alternate] | Scott Renderer |
 | Platinum Sue | Dana Vance |
 | Tanzi's Dad | Christopher Loomis |
 | Tanzi's Dad | Clarence Felder |
@@ -237,30 +341,48 @@ No pre-Broadway engagement recorded.
 | Tanzi's Mom | Cedering Fox |
 | Teaneck Tanzi | Caitlin Clarke |
 | Teaneck Tanzi | Deborah Harry |
+| Teaneck Tanzi [Alternate] | Caitlin Clarke |
+| Teaneck Tanzi [Alternate] | Deborah Harry |
 | The Ref | Andy Kaufman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Platinum Sue; Tanzi's Mom; Teaneck Tanzi | Cedering Fox | Understudy/Swing |
+| Tanzi's Dad; The Ref | Christopher Loomis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Chris Monks |
+| Musical Supervisor | Jeremy Stone, Martin Silvestri |
 | musical supervisor | Jeremy Stone |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Chris Bond |
 | director | Chris Bond |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Bruce Harrow |
+| Associate Scenic Design | Duke Durfee |
+| Costume Design | Lawrence Miller |
+| Hair Design | Steve Atha |
+| Lighting Design | Arden Fingerhut |
+| Sound Design | T Richard Fitzgerald |
 | associate costume designer | Bruce Harrow |
 | associate scenic designer | Durfee |
 | costume designer | Lawrence Miller |
@@ -272,6 +394,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate General Manager | Charlotte W Wilcox |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Robb Lady |
+| Executive Producer | Richard Vos |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Jacksina and Freedman |
+| Producer | Charlene Nederlander, James M Nederlander, Kenneth-Mark Productions, Richard Vos, Stewart F Lane |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Charlotte W Wilcox |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -285,6 +415,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kate Pollock |
+| Stage Manager | Paul Schneeberger |
 | production stage manager | Kate Pollock |
 | stage manager | Paul Schneeberger |
 
@@ -296,6 +428,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Jeremy Stone, Martin Silvestri |
+| Music Consultant | Mark Magel |
+| Photographer | Martha Swope |
+| Produced by Arrangement with | Freedman Panter Ltd., Namara Ltd |
+| Production Supervisor | Jeremiah J Harris |
+| Scenic Environment | Lawrence Miller |
+| Wrestling | Brian Maxine |
+| Writer | Claire Luckham |
 | playwright | Claire Luckham |
 | production photographer | Martha Swope |
 | production supervisor | Jeremiah J Harris |
@@ -319,8 +459,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -328,7 +466,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

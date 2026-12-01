@@ -247,12 +247,100 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Miriam Hopkins"
+      person_id: "80406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Viola Frayne"
+      person_id: "107556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Conrad Nagel"
+      person_id: "19504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Hugo"
+      person_id: "64725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Tremayne; Professor"
+      performer: "Ralph Kellard"
+      person_id: "91096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fitzpatrick"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Patricia Barclay"
+      person_id: "86917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conveener; Usher"
+      performer: "Harry Clark"
+      person_id: "pbp-harryclark"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Broadcast Official"
+      performer: "Morton DaCosta"
+      person_id: "81930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conveener; Fred Bailey; Usher"
+      performer: "Stanley Prager"
+      person_id: "100933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Defeated Candidate; Judge"
+      performer: "Joseph Smiley"
+      person_id: "60029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Telegraph Boy"
+      performer: "Dick Van Patten"
+      person_id: "23535"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Director"
       name: "Elia Kazan"
       person_id: "29305"
     - department: "design"
@@ -263,8 +351,19 @@ people:
       role: "costume designer"
       name: "Mary Percy Schenck"
       person_id: "76173"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Percy Schenck"
+      person_id: "76173"
   producers:
     - role: "producer"
+      name: "Michael Myerberg"
+      person_id: "79007"
+    - role: "Producer"
       name: "Michael Myerberg"
       person_id: "79007"
   crew:
@@ -274,8 +373,22 @@ people:
     - role: "assistant stage manager"
       name: "Stanley Prager"
       person_id: "100933"
+    - role: "Stage Manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "Assistant Stage Manager"
+      name: "Stanley Prager"
+      person_id: "100933"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kenneth Tobey"
+      person_id: "63461"
+      character: "Announcer"
+    - role: "Replacement Performer"
+      name: "Edith Faversham"
+      person_id: "27059"
+      character: "Fortune Teller"
 box_office:
   source: null
   first_week: null
@@ -345,6 +458,7 @@ The phrase used as the title comes from the King James Bible, Job 19:20: "My bon
 | --- | --- |
 | Opened | 1942-11-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-09-25 |
 | Performances | 359 |
 | Intermissions | 0 |
@@ -361,6 +475,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Announcer | Morton Da Costa |
+| Announcer; Broadcast Official | Morton DaCosta |
 | Chair Pusher | Carroll Clark |
 | Chair Pusher | Earl Sydnor |
 | Conveener | Stanley Prager |
@@ -368,11 +483,15 @@ No pre-Broadway engagement recorded.
 | Conveener | Stephan Cole |
 | Conveener | Aubrey Fassett |
 | Conveener | Seumas Flynn |
+| Conveener; Fred Bailey; Usher | Stanley Prager |
+| Conveener; Usher | Harry Clark |
+| Defeated Candidate; Judge | Joseph Smiley |
 | Dinosaur | Remo Bufano |
 | Dinosaur | Remo Buffano |
 | Doctor | Arthur Griffin |
 | Fortune Teller | Florence Reed |
 | Girl | Elizabeth Scott |
+| Girl | Patricia Barclay |
 | Girl | Patricia Riordan |
 | Gladys | Frances Heflin |
 | Henry | Montgomery Clift |
@@ -386,10 +505,17 @@ No pre-Broadway engagement recorded.
 | Miss T. Muse | Emily Lorraine |
 | Mr. Antrobus | Fredric March |
 | Mr. Fitzpatrick | E G Marshall |
+| Mr. Fitzpatrick | EG Marshall |
+| Mr. Tremayne; Professor | Ralph Kellard |
 | Mrs. Antrobus | Florence Eldridge |
 | Professor | Ralph Kellard |
 | Sabina | Tallulah Bankhead |
+| Telegraph Boy | Dick Van Patten |
 | Telegraph Boy | Dickie Van Patten |
+| Unnamed role | Viola Frayne |
+| Unnamed role | Conrad Nagel |
+| Unnamed role | Larry Hugo |
+| Unnamed role | Miriam Hopkins |
 | Usher | "i" Harry Clark |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -397,6 +523,13 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Announcer | Kenneth Tobey | Replacement Performer |
+| Fortune Teller | Edith Faversham | Replacement Performer |
 
 ## Music
 
@@ -406,12 +539,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | director | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Percy Schenck |
+| Scenic Design | Albert R Johnson |
 | costume designer | Mary Percy Schenck |
 | scenic designer | Albert R Johnson |
 
@@ -419,6 +555,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben F Stein |
+| Press Representative | John L Toohey, Richard Maney |
+| Producer | Michael Myerberg |
 | general manager | Ben F Stein |
 | press representative | John L Toohey |
 | producer | Michael Myerberg |
@@ -427,6 +566,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Stanley Prager |
+| Stage Manager | Ben Kranz |
 | assistant stage manager | Stanley Prager |
 | stage manager | BD Kranz |
 
@@ -438,6 +579,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Thornton Wilder |
 | playwright | Thornton Wilder |
 | theatre owner / operator | Plymouth Theatre Corporation |
 

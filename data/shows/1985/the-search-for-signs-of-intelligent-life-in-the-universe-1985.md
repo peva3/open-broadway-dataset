@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-09-12"
   opening: "1985-09-26"
   closing: "1986-10-05"
 counts:
-  previews: null
+  previews: 14
   performances: 391
   intermissions: 0
 runtime_minutes: null
@@ -37,12 +37,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Agnus Angst; Brandy; Chrissy; Edie; Judith Beasley; Kate; Lily; Lud; Lynn; Marge; Marie; Tina; Trudy; Vince"
+      performer: "Lily Tomlin"
+      person_id: "67671"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jane Wagner"
+      person_id: "52792"
+    - department: "direction"
+      role: "Director"
       name: "Jane Wagner"
       person_id: "52792"
     - department: "design"
@@ -57,6 +68,22 @@ people:
       role: "hair designer"
       name: "Phyllis Della"
       person_id: "90032"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
   producers:
     - role: "associate producer"
       name: "Cheryl Swannack"
@@ -64,11 +91,26 @@ people:
     - role: "producer"
       name: "Lily Tomlin"
       person_id: "67671"
+    - role: "Producer"
+      name: "Tomlin and Wagner Theatricalz"
+      person_id: "pbp-tomlinandwagnertheatricalz"
+    - role: "Producer"
+      name: "Lily Tomlin"
+      person_id: "67671"
+    - role: "Associate Producer"
+      name: "Cheryl Swannack"
+      person_id: "17517"
   crew:
     - role: "production stage manager"
       name: "Janet Beroza"
       person_id: "52833"
     - role: "stage manager"
+      name: "Pamela J Young"
+      person_id: "86646"
+    - role: "Production Stage Manager"
+      name: "Janet Beroza"
+      person_id: "52833"
+    - role: "Stage Manager"
       name: "Pamela J Young"
       person_id: "86646"
   orchestra: []
@@ -394,7 +436,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
@@ -436,7 +477,8 @@ A film version was directed by John Bailey and edited by Sally Menke, and stays 
 | Field | Value |
 | --- | --- |
 | Opened | 1985-09-26 |
-| Previewed from | — |
+| Previewed from | 1985-09-12 |
+| Previews | 14 |
 | Closed | 1986-10-05 |
 | Performances | 391 |
 | Intermissions | 0 |
@@ -452,6 +494,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Agnus Angst; Brandy; Chrissy; Edie; Judith Beasley; Kate; Lily; Lud; Lynn; Marge; Marie; Tina; Trudy; Vince | Lily Tomlin |
 | Chrissy | Lily Tomlin |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -459,6 +502,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -468,12 +515,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jane Wagner |
 | director | Jane Wagner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Hair Design | Phyllis Della |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Neil Peter Jampolis |
+| Sound Design | Otts Munderloh |
 | hair designer | Phyllis Della |
 | lighting designer | Neil Peter Jampolis |
 | sound designer | Otts Munderloh |
@@ -482,6 +534,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Cheryl Swannack |
+| General Manager | Veronica Claypool |
+| General Press Representative | Cheryl Sue Dolby, Domino Media, Inc. |
+| Miss Tomlin's Press Representative | PMK-BNC |
+| Producer | Lily Tomlin, Tomlin and Wagner Theatricalz |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Cheryl Swannack |
 | general manager | Veronica Claypool |
@@ -493,6 +551,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Janet Beroza |
+| Stage Manager | Pamela J Young |
 | production stage manager | Janet Beroza |
 | stage manager | Pamela J Young |
 
@@ -504,6 +564,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Norman Seeff |
+| Production Supervisor | Charles Bowden |
+| Writer | Jane Wagner |
 | playwright | Jane Wagner |
 | production photographer | Norman Seeff |
 | production supervisor | Charles Bowden |
@@ -546,7 +609,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.

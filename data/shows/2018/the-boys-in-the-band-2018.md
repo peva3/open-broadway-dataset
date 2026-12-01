@@ -13,13 +13,13 @@ dates:
   opening: "2018-05-31"
   closing: "2018-08-12"
 counts:
-  previews: null
-  performances: 0
+  previews: 35
+  performances: 84
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2018-05-31"
       end: "2018-08-12"
@@ -93,7 +93,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Michael; Harold; Emory"
+      performer: "Matt McGrath"
+      person_id: "76607"
+      covers: null
+      start: null
+      end: null
+    - character: "Hank; Alan"
+      performer: "Curt Bouril"
+      person_id: "20102"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernard"
+      performer: "Sekou Laidlow"
+      person_id: "99213"
+      covers: null
+      start: null
+      end: null
+    - character: "Donald; Larry; Cowboy"
+      performer: "Kyle Dean Massey"
+      person_id: "64261"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,6 +125,18 @@ people:
       role: "director"
       name: "Joe Mantello"
       person_id: "56401"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Kristoffer Cusick"
+      person_id: "64186"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "scenic & costume designer"
       name: "David Zinn"
@@ -113,13 +149,66 @@ people:
       role: "sound designer"
       name: "Leon Rothenberg"
       person_id: "66264"
+    - department: "design"
+      role: "Scenic & Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
   producers:
     - role: "producer"
       name: "David Stone"
       person_id: "22321"
-  crew: []
+    - role: "Producer"
+      name: "David Stone"
+      person_id: "22321"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "Aaron Glick"
+      person_id: "pbp-aaronglick"
+    - role: "Producer"
+      name: "Ryan Murphy"
+      person_id: "97550"
+  crew:
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Stage Manager"
+      name: "Morgan R Holbrook"
+      person_id: "81807"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "David Turner"
+      person_id: "22366"
+      character: "Emory; Harold; Michael"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-05-06"
@@ -253,12 +342,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -284,7 +370,7 @@ sources:
 
 # The Boys in the Band
 
-*Revival play · opened 31 May 2018 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 31 May 2018 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -297,11 +383,12 @@ A sequel, The Men from the Boys, premiered in 2002.
 | --- | --- |
 | Opened | 2018-05-31 |
 | Previewed from | 2018-04-30 |
+| Previews | 35 |
 | Closed | 2018-08-12 |
-| Performances | unknown |
+| Performances | 84 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -326,7 +413,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernard | Sekou Laidlow | Understudy/Swing |
+| Donald; Larry; Cowboy | Kyle Dean Massey | Understudy/Swing |
+| Hank; Alan | Curt Bouril | Understudy/Swing |
+| Michael; Harold; Emory | Matt McGrath | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Emory; Harold; Michael | David Turner | Replacement Performer |
 
 ## Music
 
@@ -336,12 +434,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Kristoffer Cusick |
+| Director | Joe Mantello |
+| Fight Director | Thomas Schall |
 | director | Joe Mantello |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Jacob A Climer |
+| Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Scenic Designer | Tim McMath |
+| Associate Sound Designer | Alex Neumann |
+| Lighting Design | Hugh Vanstone |
+| Scenic & Costume Design | David Zinn |
+| Sound Design | Leon Rothenberg |
 | lighting designer | Hugh Vanstone |
 | scenic & costume designer | David Zinn |
 | sound designer | Leon Rothenberg |
@@ -350,12 +458,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Interactive Marketing | Serino Coyne |
+| Casting | Caparelliotis Casting |
+| Company Manager | Eduardo Castro |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Producer | Aaron Glick, David Stone, Patrick Catullo, Ryan Murphy, Scott Rudin |
 | general manager | Bespoke Theatricals |
 | producer | David Stone |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | James FitzSimmons |
+| Stage Manager | Morgan R Holbrook |
 
 ## Orchestra
 
@@ -365,6 +482,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Bespoke Theatricals |
+| Playwright | Mart Crowley |
+| Production Management | Aurora Productions |
+| Production Properties | Ray Wetmore |
 | playwright | Mart Crowley |
 
 ## Box Office
@@ -418,13 +539,9 @@ During the party, the humor takes a nasty turn, as the nine men become increasin
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

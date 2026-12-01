@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-03-14"
   opening: "1990-03-21"
   closing: "1990-08-01"
 counts:
-  previews: null
+  previews: 9
   performances: 149
   intermissions: 0
 runtime_minutes: null
@@ -163,7 +163,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dixie"
+      performer: "Suzy Bouffard"
+      person_id: "102415"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Daddy"
+      performer: "Jerome Dempsey"
+      person_id: "54795"
+      covers: null
+      start: null
+      end: null
+    - character: "Mae; Maggie"
+      performer: "Mary Layne"
+      person_id: "75979"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Baugh; Rev. Tooker"
+      performer: "John Newton"
+      person_id: "58236"
+      covers: null
+      start: null
+      end: null
+    - character: "Brick; Gooper"
+      performer: "Tom Stechschulte"
+      person_id: "105624"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -171,8 +201,16 @@ people:
       role: "composer (incidental music)"
       name: "Ilona Sekacz"
       person_id: "48151"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Ilona Sekacz"
+      person_id: "48151"
     - department: "direction"
       role: "director"
+      name: "Howard Davies"
+      person_id: "47389"
+    - department: "direction"
+      role: "Director"
       name: "Howard Davies"
       person_id: "47389"
     - department: "design"
@@ -199,6 +237,30 @@ people:
       role: "scenic designer"
       name: "William Dudley"
       person_id: "110522"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Dudley"
+      person_id: "110522"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -209,6 +271,12 @@ people:
     - role: "producer (in association with)"
       name: "James Cushing"
       person_id: "51379"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Associate Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
   crew:
     - role: "stage manager"
       name: "Betsy Nicholson"
@@ -217,6 +285,15 @@ people:
       name: "Patrick Horrigan"
       person_id: "87201"
     - role: "assistant stage manager"
+      name: "Ron Brice"
+      person_id: "95600"
+    - role: "Production Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Stage Manager"
+      name: "Betsy Nicholson"
+      person_id: "10400"
+    - role: "Assistant Stage Manager"
       name: "Ron Brice"
       person_id: "95600"
   orchestra: []
@@ -399,11 +476,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -443,7 +517,8 @@ Williams made substantial excisions and alterations to the play for a revival in
 | Field | Value |
 | --- | --- |
 | Opened | 1990-03-21 |
-| Previewed from | — |
+| Previewed from | 1990-03-14 |
+| Previews | 9 |
 | Closed | 1990-08-01 |
 | Performances | 149 |
 | Intermissions | 0 |
@@ -483,24 +558,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Big Daddy | Jerome Dempsey | Understudy/Swing |
+| Brick; Gooper | Tom Stechschulte | Understudy/Swing |
+| Dixie | Suzy Bouffard | Understudy/Swing |
+| Dr. Baugh; Rev. Tooker | John Newton | Understudy/Swing |
+| Mae; Maggie | Mary Layne | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Ilona Sekacz |
 | composer (incidental music) | Ilona Sekacz |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Davies |
 | director | Howard Davies |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Beverly Emmons |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Robert DiNiro |
+| Lighting Design | Mark Henderson |
+| Scenic Design | William Dudley |
+| Sound Design | T Richard Fitzgerald |
 | associate lighting designer | Beverly Emmons |
 | costume designer | Patricia Zipprodt |
 | hair designer | Robert DiNiro |
@@ -512,6 +605,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | Alecia Parker |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Rob Wallner |
+| General Manager | Charlotte W Wilcox |
+| Press Representative | Shirley+Herz+Associates |
+| Producer | Barry &amp; Fran Weissler |
 | advertising | Grey Entertainment & Media |
 | associate producer | Alecia Parker |
 | casting | Amy Schecter |
@@ -525,6 +625,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ron Brice |
+| Production Stage Manager | Patrick Horrigan |
+| Stage Manager | Betsy Nicholson |
 | assistant stage manager | Ron Brice |
 | production stage manager | Patrick Horrigan |
 | stage manager | Betsy Nicholson |
@@ -537,6 +640,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | James Cushing, Jujamcyn Theaters, Maureen O'Sullivan |
+| Sound Effects Programming | Dan Tramon |
+| Speech and Dialect Coach | Sam Chwat |
+| Technical Supervisor | Arthur P Siccardi |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -585,13 +693,9 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

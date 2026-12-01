@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-11-02"
   opening: "1999-12-09"
   closing: "2001-01-14"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1999-12-09"
       end: "2001-01-14"
@@ -233,7 +233,133 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Erik Robison"
+      person_id: "pbp-erikrobison"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Shrader"
+      person_id: "pbp-jennifershrader"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeb Bounds"
+      person_id: "pbp-jebbounds"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sylvia Skylar"
+      person_id: "pbp-sylviaskylar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dana Solimando"
+      person_id: "20814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Quinn M. Bass"
+      person_id: "pbp-quinnmbass"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby for Ms. Callaway and Ms. Benanti"
+      performer: "Janine LaManna"
+      person_id: "53021"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby for Mr. Bradley, Mr. Gruber and Mr. MacGill"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby for Mr. Francois"
+      performer: "Arte Phillips"
+      person_id: "6805"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kristine Bendul"
+      person_id: "64179"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Desirée Duarte"
+      person_id: "23178"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Erin East"
+      person_id: "31374"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kevin Michael Gaudin"
+      person_id: "63682"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rod McCune"
+      person_id: "95264"
+      covers: null
+      start: null
+      end: null
+    - character: "Featured Songs (\"It Don't Mean a Thing (If It Ain't Got That Swing)\")"
+      performer: "Irving Mills"
+      person_id: "48785"
+      covers: null
+      start: null
+      end: null
+    - character: "Featured Songs (\"It Don't Mean a Thing (If It Ain't Got That Swing),\" \"Jersey Bounce,\" \"Hit Me With a Hot Note and Watch Me Bounce,\" \"Bli-Blip,\" \"Caravan\" and \"Dancers in Love\")"
+      performer: "Duke Ellington"
+      person_id: "pbp-dukeellington"
+      covers: null
+      start: null
+      end: null
+    - character: "Featured Songs (\"Swing, Brother, Swing\")"
+      performer: "Walter Bishop"
+      person_id: "pbp-walterbishop"
+      covers: null
+      start: null
+      end: null
+    - character: "Featured Songs (\"Swing, Brother, Swing\")"
+      performer: "Lewis Raymond"
+      person_id: "pbp-lewisraymond"
+      covers: null
+      start: null
+      end: null
+    - character: "Featured Songs (\"Swing, Brother, Swing\")"
+      performer: "Clarence Williams"
+      person_id: "18665"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Swing, Brother, Swing\" Choreographer"
+      performer: "Scott Fowler"
+      person_id: "98974"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -261,6 +387,26 @@ people:
       role: "musical supervisor"
       name: "Michael Rafter"
       person_id: "79089"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jonathan Smith"
+      person_id: "59201"
+    - department: "music"
+      role: "Conductor"
+      name: "Jonathan Smith"
+      person_id: "59201"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Douglas Oberhamer"
+      person_id: "pbp-douglasoberhamer"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Michael Rafter"
+      person_id: "79089"
     - department: "direction"
       role: "director"
       name: "Lynne Taylor Corbett"
@@ -273,6 +419,46 @@ people:
       role: "associate choreographer (lindy specialist)"
       name: "Ryan Francois"
       person_id: "97532"
+    - department: "direction"
+      role: "Director"
+      name: "Lynne Taylor Corbett"
+      person_id: "70519"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lynne Taylor Corbett"
+      person_id: "70519"
+    - department: "direction"
+      role: "\"Jumpin' at the Woodside\" and \"Shout and Feel It\" Choreographer / Lindy Specialist"
+      name: "Ryan Francois"
+      person_id: "97532"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Ryan Francois"
+      person_id: "97532"
+    - department: "direction"
+      role: "\"Jumpin' at the Woodside\" and \"Shout and Feel It\" Choreographer"
+      name: "Jenny Thomas"
+      person_id: "54676"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Scott Fowler"
+      person_id: "98974"
+    - department: "direction"
+      role: "\"Boogie Woogie Country\" Choreographer"
+      name: "Robert Royston"
+      person_id: "94760"
+    - department: "direction"
+      role: "\"Boogie Woogie Country\" Choreographer"
+      name: "Laureen Baldovi"
+      person_id: "65046"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Rod McCune"
+      person_id: "95264"
+    - department: "direction"
+      role: "West Coast Casting Director"
+      name: "Pamela Cooper"
+      person_id: "86623"
     - department: "design"
       role: "associate costume designer"
       name: "Christine Field"
@@ -309,6 +495,66 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Wendy Evans"
+      person_id: "pbp-wendyevans"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Wendy Evans"
+      person_id: "pbp-wendyevans"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Jennifer Arnold"
+      person_id: "pbp-jenniferarnold"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Christine Field"
+      person_id: "17921"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Martin Vreeland"
+      person_id: "75385"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Laura Oppenheimer"
+      person_id: "64987"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Melissa Schlachtmeyer"
+      person_id: "78115"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jeff Nellis"
+      person_id: "54208"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michael Jones"
+      person_id: "78820"
   producers:
     - role: "producer (in association with)"
       name: "James D Stern"
@@ -322,6 +568,39 @@ people:
     - role: "producer"
       name: "Thomas Viertel"
       person_id: "104792"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Lorie Cowen Levy"
+      person_id: "pbp-loriecowenlevy"
+    - role: "Producer"
+      name: "Stanley Shopkorn"
+      person_id: "pbp-stanleyshopkorn"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "TV Asahi"
+      person_id: "102914"
+    - role: "Associate Producer"
+      name: "Hankyu Group"
+      person_id: "pbp-hankyugroup"
+    - role: "Associate Producer"
+      name: "Mars Theatrical Productions"
+      person_id: "74937"
+    - role: "Associate Producer"
+      name: "Judith Marinoff"
+      person_id: "pbp-judithmarinoff"
   crew:
     - role: "assistant stage manager"
       name: "Donna A Drake"
@@ -335,6 +614,21 @@ people:
     - role: "stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Assistant Stage Manager"
+      name: "Donna A Drake"
+      person_id: "24428"
+    - role: "Assistant Stage Manager"
+      name: "Adam John Hunter"
+      person_id: "794"
   orchestra:
     - instrument: "bass"
       performer: "Conrad Korsch"
@@ -356,7 +650,79 @@ people:
       performer: "Steve Armour"
       person_id: "101470"
       chair: null
-  replacements: []
+    - instrument: "Piano/Keyboard"
+      performer: "Jonathan Smith"
+      person_id: "59201"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Douglas Oberhamer"
+      person_id: "pbp-douglasoberhamer"
+      chair: null
+    - instrument: "Bass"
+      performer: "Conrad Korsch"
+      person_id: "19501"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Scott Neumann"
+      person_id: "99032"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Dan Hovey"
+      person_id: "20665"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Steve Armour"
+      person_id: "101470"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Lance Bryant"
+      person_id: "pbp-lancebryant"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Matt Hong"
+      person_id: "76588"
+      chair: null
+    - instrument: "Featured Songs (\"A String of Pearls\")"
+      performer: "Edgar DeLange"
+      person_id: "pbp-edgardelange"
+      chair: null
+    - instrument: "Featured Songs (\"A String of Pearls\")"
+      performer: "Jerry Gray"
+      person_id: "pbp-jerrygray"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stacia Fernandez"
+      person_id: "100755"
+      character: "Standby for Ms. Benanti and Ms. Callway"
+    - role: "Replacement Performer"
+      name: "Derrick Williams"
+      person_id: "23160"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jermaine R Rembert"
+      person_id: "54771"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Lorin Latarro"
+      person_id: "68668"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Mark Arvin"
+      person_id: "74568"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Holly Raye"
+      person_id: "pbp-hollyraye"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jonathan Stahl"
+      person_id: "pbp-jonathanstahl"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Rachel Lafer"
+      person_id: "pbp-rachellafer"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-11-07"
@@ -777,7 +1143,7 @@ awards:
     result: "nominated"
     recipient: "Harold Wheeler"
     recipient_type: "person"
-    person_id: null
+    person_id: "43476"
     productions:
       - "Swing!"
     production_ids:
@@ -790,11 +1156,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -820,7 +1184,7 @@ sources:
 
 # Swing!
 
-*Original revue · opened 09 December 1999 at the St. James Theatre (Broadway), New York*
+*Original revue · opened 09 December 1999 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -831,12 +1195,13 @@ Swing! is a musical conceived by Paul Kelly with music by various artists. It ce
 | Field | Value |
 | --- | --- |
 | Opened | 1999-12-09 |
-| Previewed from | — |
+| Previewed from | 1999-11-02 |
+| Previews | unknown |
 | Closed | 2001-01-14 |
 | Performances | 461 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -876,17 +1241,56 @@ No pre-Broadway engagement recorded.
 | Performer | Rod McCune |
 | Performer | Ryan Francois |
 | Performer | Scott Fowler |
+| Unnamed role | Dana Solimando |
+| Unnamed role | Erik Robison |
+| Unnamed role | Jeb Bounds |
+| Unnamed role | Jennifer Shrader |
+| Unnamed role | Quinn M. Bass |
+| Unnamed role | Sylvia Skylar |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Swing, Brother, Swing" Choreographer | Scott Fowler | "Swing, Brother, Swing" Choreographer |
+| Featured Songs ("It Don't Mean a Thing (If It Ain't Got That Swing)") | Irving Mills | Featured Songs ("It Don't Mean a Thing (If It Ain't Got That Swing)") |
+| Featured Songs ("It Don't Mean a Thing (If It Ain't Got That Swing)," "Jersey Bounce," "Hit Me With a Hot Note and Watch Me Bounce," "Bli-Blip," "Caravan" and "Dancers in Love") | Duke Ellington | Featured Songs ("It Don't Mean a Thing (If It Ain't Got That Swing)," "Jersey Bounce," "Hit Me With a Hot Note and Watch Me Bounce," "Bli-Blip," "Caravan" and "Dancers in Love") |
+| Featured Songs ("Swing, Brother, Swing") | Clarence Williams | Featured Songs ("Swing, Brother, Swing") |
+| Featured Songs ("Swing, Brother, Swing") | Lewis Raymond | Featured Songs ("Swing, Brother, Swing") |
+| Featured Songs ("Swing, Brother, Swing") | Walter Bishop | Featured Songs ("Swing, Brother, Swing") |
+| Standby for Mr. Bradley, Mr. Gruber and Mr. MacGill | JC Montgomery | Understudy/Swing |
+| Standby for Mr. Francois | Arte Phillips | Understudy/Swing |
+| Standby for Ms. Callaway and Ms. Benanti | Janine LaManna | Understudy/Swing |
+| Swing | Desirée Duarte | Understudy/Swing |
+| Swing | Erin East | Understudy/Swing |
+| Swing | Kevin Michael Gaudin | Understudy/Swing |
+| Swing | Kristine Bendul | Understudy/Swing |
+| Swing | Rod McCune | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby for Ms. Benanti and Ms. Callway | Stacia Fernandez | Replacement Performer |
+| Swing | Derrick Williams | Replacement Performer |
+| Swing | Jermaine R Rembert | Replacement Performer |
+| Swing | Lorin Latarro | Replacement Performer |
+| Swing | Mark Arvin | Replacement Performer |
+| Swing | Holly Raye | Replacement Performer |
+| Swing | Jonathan Stahl | Replacement Performer |
+| Swing | Rachel Lafer | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Douglas Oberhamer |
+| Conductor | Jonathan Smith |
+| Musical Director | Jonathan Smith |
+| Musical Supervisor | Michael Rafter |
+| Orchestrations | Harold Wheeler |
 | associate conductor | Doug Oberhamer |
 | composer/lyricist | Bob Wills |
 | lyricist (additional) | Lynne Taylor Corbett |
@@ -898,6 +1302,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "Boogie Woogie Country" Choreographer | Laureen Baldovi, Robert Royston |
+| "Jumpin' at the Woodside" and "Shout and Feel It" Choreographer | Jenny Thomas |
+| "Jumpin' at the Woodside" and "Shout and Feel It" Choreographer / Lindy Specialist | Ryan Francois |
+| Associate Choreographer | Rod McCune, Ryan Francois, Scott Fowler |
+| Choreographer | Lynne Taylor Corbett |
+| Director | Lynne Taylor Corbett |
+| West Coast Casting Director | Pamela Cooper |
 | associate choreographer | Rod McCune |
 | associate choreographer (lindy specialist) | Ryan Francois |
 | director | Lynne Taylor Corbett |
@@ -906,6 +1317,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Laura Oppenheimer, Melissa Schlachtmeyer, Robert J Martin |
+| Assistant Lighting Designer | Jeff Nellis, Michael Jones |
+| Associate Costume Design | Christine Field, Jennifer Arnold |
+| Associate Lighting Designer | Martin Vreeland |
+| Associate Sound Design | Janet Smith |
+| Costume Design | William Ivey Long |
+| Hair Stylist | Wendy Evans |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Wendy Evans |
+| Scenic Design | Thomas Lynch |
+| Sound Design | Peter Fitzgerald |
 | assistant costume designer | Melissa Schlachtmeyer |
 | assistant lighting designer | Jeff Nellis |
 | associate costume designer | Christine Field |
@@ -920,6 +1342,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Adriana Sanchez |
+| Associate Producer | Hankyu Group, Judith Marinoff, Mars Theatrical Productions, TV Asahi |
+| Casting | Carol Hanzel |
+| Casting Consultants | Johnson Liff Associates |
+| Company Manager | Kim Sellon |
+| General Manager | David W. Caldwell, Denise Cooper, Joe Watson, Laura Green, Marc Routh, Richard Frankel, Richard Frankel Productions |
+| General Press Representative | Helene Davis Publicity |
+| Marketing | TMG - The Marketing Group, The Walton Group |
+| Press Representative | Ash Curtis, Helene Davis |
+| Producer | Jujamcyn Theaters, Lorie Cowen Levy, Marc Routh, Richard Frankel, Stanley Shopkorn, Steven Baruch, Tom Viertel |
 | advertising | Inc. Serino Coyne |
 | associate producer | Mars Theatrical Productions |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -935,6 +1368,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Adam John Hunter, Donna A Drake |
+| Production Manager | Peter Fulbright |
+| Production Stage Manager | Karen Armstrong |
+| Stage Manager | Tripp Phillips |
 | assistant stage manager | Donna A Drake |
 | production manager | Peter Fulbright |
 | production stage manager | Karen Armstrong |
@@ -944,6 +1381,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Conrad Korsch |
+| Drums/Percussion | Scott Neumann |
+| Featured Songs ("A String of Pearls") | Edgar DeLange, Jerry Gray |
+| Guitars | Dan Hovey |
+| Piano/Keyboard | Jonathan Smith |
+| Trombone | Steve Armour |
+| Trumpet | Douglas Oberhamer |
+| Woodwinds | Lance Bryant, Matt Hong |
 | bass | Conrad Korsch |
 | drums/percussion | Scott Neumann |
 | guitars | Dan Hovey |
@@ -954,6 +1399,61 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics ("Billy-A-Dick") | Sean Martin Hingston |
+| Additional Lyrics ("Bli-Blip," "All of Me," "I Won't Dance" and "Stompin' at the Savoy") | Ann Hampton Callaway |
+| Additional Lyrics ("I'm Gonna Love You Tonight") | Lynne Taylor Corbett |
+| Aerial Flying | Antigravity, Inc. |
+| Assistant Dance Captain | Beverly Durand |
+| Assistant to Mr. Lynch | Bryan Johnson, David Blankenship, Jim Feng, Matthew Bliss |
+| Assistant to Ms. Taylor-Corbett | Rod McCune |
+| Band | The+Gotham+City+Gates |
+| Dance Captain | Rod McCune |
+| Featured Songs ("Air Mail Special" and "Stompin' at the Savoy") | Benny Goodman |
+| Featured Songs ("Air Mail Special") | Charles Christian, James R. Mundy |
+| Featured Songs ("All of Me") | Gerald Marks, Seymour Simons |
+| Featured Songs ("Bill's Bounce") | Bill Elliott |
+| Featured Songs ("Billy-A-Dick") | Hoagy Carmichael, Paul Francis Webster |
+| Featured Songs ("Bli-Blip") | Sid Kuller |
+| Featured Songs ("Blues in the Night") | Harold Arlen |
+| Featured Songs ("Bounce Me Brother (With a Solid Four)" and "Boogie Woogie Bugle Boy") | Don Raye, Hughie Prince |
+| Featured Songs ("Candy") | Alex J. Kramer, Joan Whitney, Mack David |
+| Featured Songs ("Caravan") | Juan Tizol |
+| Featured Songs ("Cry Me A River") | Arthur Hamilton |
+| Featured Songs ("Don't Sit Under the Apple Tree") | Charlie Tobias, Lew Brown, Sam H Stept |
+| Featured Songs ("GI Jive" and "Blues in the Night") | Johnny Mercer |
+| Featured Songs ("Harlem Nocturne") | Earl Hagen |
+| Featured Songs ("I Won't Dance") | Dorothy Fields, Jerome Kern, Jimmy McHugh, Oscar Hammerstein II, Otto Harbach |
+| Featured Songs ("I'll Be Seeing You") | Irving Kahal, Sammy Fain |
+| Featured Songs ("I'm Gonna Love You Tonight" and "Boogie Woogie Country") | Jack Murphy |
+| Featured Songs ("I've Got a Girl in Kalamazoo") | Harry Warren, Mack Gordon |
+| Featured Songs ("In the Mood") | Joe Garland |
+| Featured Songs ("Jersey Bounce") | B. Feyhe, B. Plater, E Johnson, T. Bradshaw |
+| Featured Songs ("Jumpin' at the Woodside" and "Shout and Feel It") | Count Basie |
+| Featured Songs ("Kitchen Mechanics' Night Out") | Lynne Taylor Corbett, Paul Kelly |
+| Featured Songs ("Opus One" and "Hit Me With a Hot Note and Watch Me Bounce") | Don George |
+| Featured Songs ("Opus One") | Harry James, Johnny Hodges |
+| Featured Songs ("Rhythm," "Kitchen Mechanics' Night Out" and "I'm Gonna Love You Tonight") | Casey MacGill |
+| Featured Songs ("Show Me What You Got," "Kitchen Mechanics' Night Out" and "Boogie Woogie Country") | Jonathan Smith |
+| Featured Songs ("Sing, Sing, Sing") | Leon Berry, Louis Prima |
+| Featured Songs ("Stompin' at the Savoy") | Andy Razaf, Chick Webb, Edgar Sampson |
+| Featured Songs ("Take Me Back to Tulsa" and "Stay a Little Longer") | Bob Wills, Tommy Duncan |
+| Featured Songs ("Throw That Girl Around" and "Show Me What You Got") | Everett Bradley |
+| Featured Songs ("Throw That Girl Around") | Ilene Reid, Michael Heitzman |
+| Featured Songs ("Two and Four") | Ann Hampton Callaway |
+| Music Arrangements | Ann Hampton Callaway, Casey MacGill, Everett Bradley, Ian Herman, Jeanine Tesori, Jon C. Cowherd, Jonathan Smith, Michael Rafter, Yaron Gershovsky |
+| Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
+| Original Conception | Paul Kelly |
+| Photographer | Joan Marcus |
+| Produced in Association with | BB Promotion, Clear Channel Entertainment, Dede Harris, Douglas L. Meyer, James D Stern, Jeslo Productions, Libby Adler Mages, Mari Glick, PACE Theatrical Group, Inc. |
+| Production Supervisor | Jerry Zaks |
+| Promotions | Keith Hurd, Leanne Schanzer Promotions |
+| Rehearsal Assistant to Mr. Zaks | Marc Bruni |
+| Rehearsal Assistant to Ms. Taylor-Corbett | Lynn R. Camilo |
+| Rehearsal Pianist | Ian Herman, Jon C. Cowherd |
+| Rehearsal Pianists | Douglas Oberhamer |
+| Synthesizer Programmer | Andrea Pejrolo, Richard Sussman |
+| Technical Supervisor | Tech Production Services, Inc. |
 | conceiver | "i" Paul Kelly |
 | flying effects | Inc. Antigravity |
 | music preparation | Emily Grishman Music Preparation |
@@ -1008,12 +1508,9 @@ Some of the songs have new lyrics, but most are well-known swing-era hits, inclu
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

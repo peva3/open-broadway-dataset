@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1952-03-01"
       end: "1952-04-01"
@@ -73,6 +73,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -94,7 +95,7 @@ sources:
 
 # Greco's Spanish Ballet
 
-*Original special · opened 01 March 1952 at the Palace Theatre (Broadway), New York*
+*Original special · opened 01 March 1952 at the Palace Theatre, New York*
 
 ## Run
 
@@ -102,11 +103,12 @@ sources:
 | --- | --- |
 | Opened | 1952-03-01 |
 | Previewed from | 1952-03-01 |
+| Previews | unknown |
 | Closed | 1952-04-01 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -120,6 +122,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -167,6 +173,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

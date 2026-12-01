@@ -191,12 +191,60 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Hassan"
+      performer: "Yusef Bulos"
+      person_id: "112356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Armed Guard; Ensemble"
+      performer: "Calvin Culver"
+      person_id: "14012"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Captain Brassbound"
+      performer: "Michael Diamond"
+      person_id: "78604"
+      covers: null
+      start: null
+      end: null
+    - character: "Sidi El Assif"
+      performer: "Steven Rosenthal"
+      person_id: "101700"
+      covers: null
+      start: null
+      end: null
+    - character: "Drinkwater; Hassan"
+      performer: "Albert Sanders"
+      person_id: "2233"
+      covers: null
+      start: null
+      end: null
+    - character: "Capt. Kearney, U.S.N.; Rankin"
+      performer: "John Scanlan"
+      person_id: "58506"
+      covers: null
+      start: null
+      end: null
+    - character: "Osman; The Cadi"
+      performer: "Joe Zaloom"
+      person_id: "56558"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Director"
       name: "Stephen Porter"
       person_id: "101373"
     - department: "design"
@@ -211,6 +259,18 @@ people:
       role: "lighting designer"
       name: "William H Batchelder"
       person_id: "110724"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William H Batchelder"
+      person_id: "110724"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. H.m. Tennent"
@@ -218,11 +278,23 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "production stage manager"
       name: "Bert Wood"
       person_id: "9941"
     - role: "stage manager"
+      name: "David Taylor"
+      person_id: "22335"
+    - role: "Production Stage Manager"
+      name: "Bert Wood"
+      person_id: "9941"
+    - role: "Stage Manager"
       name: "David Taylor"
       person_id: "22335"
   orchestra: []
@@ -256,11 +328,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -295,6 +365,7 @@ Captain Brassbound's Conversion (1900) is a play by G. Bernard Shaw. It was publ
 | --- | --- |
 | Opened | 1972-04-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1972-04-29 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -311,6 +382,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | American Armed Guard | Calvin Culver |
+| American Armed Guard; Ensemble | Calvin Culver |
 | American Bluejacket | Ben Masters |
 | Capt. Kearney, U.S.N. | Jay Garner |
 | Captain Brassbound | Pernell Roberts |
@@ -323,6 +395,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | John Scanlan |
 | Ensemble | Michael Diamond |
 | Ensemble | Richard Bowden |
+| Ensemble; Hassan | Yusef Bulos |
 | Hassan | Yusef Bulos |
 | Johnson | Jack Davidson |
 | Lady Cicely Waynflete | Ingrid Bergman |
@@ -338,7 +411,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Capt. Kearney, U.S.N.; Rankin | John Scanlan | Understudy/Swing |
+| Captain Brassbound | Michael Diamond | Understudy/Swing |
+| Drinkwater; Hassan | Albert Sanders | Understudy/Swing |
+| Osman; The Cadi | Joe Zaloom | Understudy/Swing |
+| Sidi El Assif | Steven Rosenthal | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -348,12 +431,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Porter |
 | director | Stephen Porter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sara Brook |
+| Lighting Design | William H Batchelder |
+| Scenic Design | Michael Annals |
 | costume designer | Sara Brook |
 | lighting designer | William H Batchelder |
 | scenic designer | Michael Annals |
@@ -362,6 +449,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Marshall Young |
+| Press Representative | Arthur Cantor, Ellen Levene |
+| Producer | Arthur Cantor, Roger L Stevens |
 | press representative | Ellen Levene |
 | producer | Roger L Stevens |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
@@ -370,6 +460,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bert Wood |
+| Stage Manager | David Taylor |
 | production stage manager | Bert Wood |
 | stage manager | David Taylor |
 
@@ -381,6 +473,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | H.M. Tennent, Ltd. |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office
@@ -404,14 +498,13 @@ ACT III, Rankin's house. Commander Kearney is to preside over a court of inquiry
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

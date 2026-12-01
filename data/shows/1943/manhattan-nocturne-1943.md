@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Peter Wade"
+      performer: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,14 +115,28 @@ people:
       role: "director"
       name: "Stella Adler"
       person_id: "101030"
+    - department: "direction"
+      role: "Director"
+      name: "Stella Adler"
+      person_id: "101030"
     - department: "design"
       role: "scenic designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Scenic Design"
       name: "Perry Watkins"
       person_id: "88952"
   producers:
     - role: "producer"
       name: "Walter Drey"
       person_id: "109025"
+    - role: "Producer"
+      name: "Walter Drey"
+      person_id: "109025"
+    - role: "Producer"
+      name: "George W Brandt"
+      person_id: "39535"
   crew: []
   orchestra: []
   replacements: []
@@ -181,6 +202,7 @@ sources:
 | --- | --- |
 | Opened | 1943-10-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-11-13 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -206,12 +228,17 @@ No pre-Broadway engagement recorded.
 | Judge Petrie | Howard Smith |
 | Mahoney | John Farrell |
 | Monroe Lessing | Donald Keyes |
+| Peter Wade | Eddie Dowling |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -221,18 +248,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stella Adler |
 | director | Stella Adler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Perry Watkins |
 | scenic designer | Perry Watkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George W Brandt, Walter Drey |
 | producer | Walter Drey |
 
 ## Stage Crew
@@ -247,6 +277,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Roy Walling |
 | playwright | Roy Walling |
 
 ## Box Office

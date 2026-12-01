@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-10-10"
   opening: "1962-10-13"
   closing: "1964-05-16"
 counts:
-  previews: null
+  previews: 5
   performances: 664
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,89 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Mercedes McCambridge"
+      person_id: "78212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Kelly"
+      person_id: "83513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Uta Hagen"
+      person_id: "106477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Arthur Hill"
+      person_id: "7063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Arthur Hill"
+      person_id: "7063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shepperd Strudwick"
+      person_id: "99756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donald Davis"
+      person_id: "24219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Piazza"
+      person_id: "9270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eileen Fulton"
+      person_id: "pbp-eileenfulton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rochelle Oliver"
+      person_id: "95235"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "George; Nick"
+      performer: "James Karen"
+      person_id: "51733"
+      covers: null
+      start: null
+      end: null
+    - character: "Honey; Martha"
+      performer: "Michaele Myers"
+      person_id: "79321"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +194,10 @@ people:
       role: "assistant to the director"
       name: "Joy Small"
       person_id: "60469"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
     - department: "design"
       role: "production designer"
       name: "William Ritman"
@@ -120,6 +206,15 @@ people:
     - role: "producer"
       name: "Inc. Pisces Productions"
       person_id: "90238"
+    - role: "Producer"
+      name: "Theatre 1963"
+      person_id: "pbp-theatre1963"
+    - role: "Producer"
+      name: "Richard Barr"
+      person_id: "92496"
+    - role: "Producer"
+      name: "Clinton Wilder"
+      person_id: "19179"
   crew:
     - role: "stage manager"
       name: "Arthur Pepine"
@@ -127,6 +222,15 @@ people:
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "Production Stage Manager"
+      name: "Mark Wright"
+      person_id: "74847"
+    - role: "Stage Manager"
+      name: "Arthur Pepine"
+      person_id: "7235"
+    - role: "Stage Manager"
+      name: "Richard d'Anjou"
+      person_id: "pbp-richarddanjou"
   orchestra: []
   replacements: []
 box_office:
@@ -159,7 +263,7 @@ awards:
     result: "won"
     recipient: "Arthur Hill"
     recipient_type: "person"
-    person_id: "7062"
+    person_id: null
     productions:
       - "Who's Afraid of Virginia Woolf?"
     production_ids:
@@ -248,11 +352,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -290,7 +391,8 @@ Who's Afraid of Virginia Woolf? won both the 1963 Tony Award for Best Play and t
 | Field | Value |
 | --- | --- |
 | Opened | 1962-10-13 |
-| Previewed from | — |
+| Previewed from | 1962-10-10 |
+| Previews | 5 |
 | Closed | 1964-05-16 |
 | Performances | 664 |
 | Intermissions | 0 |
@@ -308,6 +410,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | George | James Karen |
 | George | Arthur Hill |
+| George | Arthur Hill |
 | George | Shepperd Strudwick |
 | Honey | Melinda Dillon |
 | Honey | Avra Petrides |
@@ -316,12 +419,28 @@ No pre-Broadway engagement recorded.
 | Martha | Kate Reid |
 | Nick | Bill Berger |
 | Nick | George Grizzard |
+| Unnamed role | Uta Hagen |
+| Unnamed role | Donald Davis |
+| Unnamed role | Arthur Hill |
+| Unnamed role | Mercedes McCambridge |
+| Unnamed role | Nancy Kelly |
+| Unnamed role | Ben Piazza |
+| Unnamed role | Rochelle Oliver |
+| Unnamed role | Shepperd Strudwick |
+| Unnamed role | Eileen Fulton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| George; Nick | James Karen | Understudy/Swing |
+| Honey; Martha | Michaele Myers | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -331,6 +450,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | assistant to the director | Joy Small |
 | director | Alan Schneider |
 
@@ -344,6 +464,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Business Manager | Michael Goldreyer |
+| Press Representative | Eugene Secunda, Howard Atlee, Michael Sean O'Shea, Ruth Cage |
+| Producer | Clinton Wilder, Richard Barr, Theatre 1963 |
 | advertising | Don Josephson |
 | business manager | Michael Goldreyer |
 | general press representative | Howard Atlee |
@@ -354,6 +478,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mark Wright |
+| Stage Manager | Arthur Pepine, Richard d'Anjou |
 | production stage manager | Mark Wright |
 | stage manager | Arthur Pepine |
 
@@ -365,6 +491,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Schneider | Joy Small |
+| Photographer | Alix Jeffry |
+| Production Design | William Ritman |
+| Writer | Edward Albee |
 | assistant to the manager | Michael Kasdan |
 | playwright | Edward Albee |
 | production photographer | Alix Jeffry |
@@ -405,14 +535,12 @@ In …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

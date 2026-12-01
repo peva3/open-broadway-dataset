@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-09-12"
   opening: "1964-09-17"
   closing: "1964-10-24"
 counts:
-  previews: null
+  previews: 2
   performances: 44
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1964-09-17"
       end: "1964-10-24"
@@ -142,7 +142,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Gaston; Georges Renaud"
+      performer: "Ralph Waite"
+      person_id: "91216"
+      covers: null
+      start: null
+      end: null
+    - character: "M. Huspar"
+      performer: "William Cottrell"
+      person_id: "110431"
+      covers: null
+      start: null
+      end: null
+    - character: "The Butler"
+      performer: "Ronald Dawson"
+      person_id: "95740"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Renaud; The Duchess"
+      performer: "Elaine Eldridge"
+      person_id: "28864"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Truggle; The Valet"
+      performer: "Peter Gumeny"
+      person_id: "89195"
+      covers: null
+      start: null
+      end: null
+    - character: "Juliette; Valentine Renaud"
+      performer: "Alice Hirson"
+      person_id: "3306"
+      covers: null
+      start: null
+      end: null
+    - character: "A Small Boy"
+      performer: "Billy King"
+      person_id: "11556"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -150,6 +192,10 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "lighting designer"
       name: "Gerald Feil"
@@ -158,8 +204,29 @@ people:
       role: "scenic designer"
       name: "Oliver Messel"
       person_id: "85981"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Costume Design"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gerald Feil"
+      person_id: "39869"
   producers:
     - role: "producer"
+      name: "Norman Twain"
+      person_id: "85512"
+    - role: "Producer"
+      name: "Carroll Masterson"
+      person_id: "15174"
+    - role: "Producer"
+      name: "Harris Masterson"
+      person_id: "43654"
+    - role: "Producer"
       name: "Norman Twain"
       person_id: "85512"
   crew:
@@ -167,6 +234,12 @@ people:
       name: "Del Hughes"
       person_id: "22821"
     - role: "assistant stage manager"
+      name: "Peter Gumeny"
+      person_id: "89195"
+    - role: "Production Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Assistant Stage Manager"
       name: "Peter Gumeny"
       person_id: "89195"
   orchestra: []
@@ -215,12 +288,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -241,19 +311,20 @@ sources:
 
 # Traveller Without Luggage
 
-*Original play · opened 17 September 1964 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 17 September 1964 at the ANTA Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1964-09-17 |
-| Previewed from | — |
+| Previewed from | 1964-09-12 |
+| Previews | 2 |
 | Closed | 1964-10-24 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -285,7 +356,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Small Boy | Billy King | Understudy/Swing |
+| Gaston; Georges Renaud | Ralph Waite | Understudy/Swing |
+| Juliette; Valentine Renaud | Alice Hirson | Understudy/Swing |
+| M. Huspar | William Cottrell | Understudy/Swing |
+| Madame Renaud; The Duchess | Elaine Eldridge | Understudy/Swing |
+| Mr. Truggle; The Valet | Peter Gumeny | Understudy/Swing |
+| The Butler | Ronald Dawson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -295,12 +378,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Lewis |
 | director | Robert Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Oliver Messel |
+| Lighting Design | Gerald Feil |
+| Scenic Design | Oliver Messel |
 | lighting designer | Gerald Feil |
 | scenic designer | Oliver Messel |
 
@@ -308,6 +395,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| General Manager | Sherman Gross |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
+| Producer | Carroll Masterson, Harris Masterson, Norman Twain |
 | advertising | Fred Golden |
 | general manager | Sherman Gross |
 | press representative | Seymour Krawitz |
@@ -317,6 +408,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Peter Gumeny |
+| Production Stage Manager | Del Hughes |
 | assistant stage manager | Peter Gumeny |
 | production stage manager | Del Hughes |
 
@@ -328,6 +421,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | The American National Theatre and Academy |
+| Translator | Lucienne Hill |
+| Writer | Jean Anouilh |
 | playwright | Jean Anouilh |
 
 ## Box Office
@@ -354,15 +450,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

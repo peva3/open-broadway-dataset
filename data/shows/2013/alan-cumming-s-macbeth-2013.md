@@ -51,7 +51,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Chris Kipiniak"
+      person_id: "17727"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -63,6 +69,14 @@ people:
       role: "co-director"
       name: "John Tiffany"
       person_id: "58679"
+    - department: "direction"
+      role: "Director"
+      name: "John Tiffany"
+      person_id: "58679"
+    - department: "direction"
+      role: "Director"
+      name: "Andrew Goldberg"
+      person_id: "4706"
     - department: "design"
       role: "sound designer"
       name: "Fergus O'Hare"
@@ -79,6 +93,34 @@ people:
       role: "lighting designer"
       name: "Natasha Chivers"
       person_id: "83875"
+    - department: "design"
+      role: "Scenic and Costume Design"
+      name: "Merle Hensel"
+      person_id: "78266"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Chivers"
+      person_id: "83875"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fergus O'Hare"
+      person_id: "33675"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Caite Hevner"
+      person_id: "13967"
   producers:
     - role: "associate producer"
       name: "Hunter Chancellor"
@@ -89,10 +131,70 @@ people:
     - role: "producer"
       name: "Ken Davenport"
       person_id: "63151"
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Carl Daikeler"
+      person_id: "pbp-carldaikeler"
+    - role: "Producer"
+      name: "Cody Lassen"
+      person_id: "pbp-codylassen"
+    - role: "Producer"
+      name: "Joan Raffe &amp; Jhett Tolentino"
+      person_id: "pbp-joanraffeampjhetttolentino"
+    - role: "Producer"
+      name: "Julia Broder"
+      person_id: "pbp-juliabroder"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Michael Desantis"
+      person_id: "pbp-michaeldesantis"
+    - role: "Producer"
+      name: "Neil Gooding Productions"
+      person_id: "pbp-neilgoodingproductions"
+    - role: "Producer"
+      name: "John C. Hall"
+      person_id: "pbp-johnchall"
+    - role: "Producer"
+      name: "Marguerite Steed Hoffman"
+      person_id: "pbp-margueritesteedhoffman"
+    - role: "Producer"
+      name: "Ken Mahoney"
+      person_id: "pbp-kenmahoney"
+    - role: "Producer"
+      name: "Elliott Masie"
+      person_id: "pbp-elliottmasie"
+    - role: "Producer"
+      name: "Dean Roth"
+      person_id: "pbp-deanroth"
+    - role: "Producer"
+      name: "Bellanca Smigel Rutter"
+      person_id: "pbp-bellancasmigelrutter"
+    - role: "Producer"
+      name: "Kat White"
+      person_id: "61976"
+    - role: "Associate Producer"
+      name: "Hunter Chancellor"
+      person_id: "47802"
+    - role: "Original Producer"
+      name: "National Theatre of Scotland"
+      person_id: "pbp-nationaltheatreofscotland"
   crew:
     - role: "production stage manager"
       name: "Kristen Harris"
       person_id: "64135"
+    - role: "Production Stage Manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "Stage Manager"
+      name: "Robert Witherow"
+      person_id: "95008"
   orchestra: []
   replacements: []
 box_office:
@@ -124,11 +226,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -155,6 +256,7 @@ sources:
 | --- | --- |
 | Opened | 2013-04-21 |
 | Previewed from | 2013-04-07 |
+| Previews | unknown |
 | Closed | 2013-07-14 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -178,7 +280,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Chris Kipiniak | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -190,12 +298,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Andrew Goldberg, John Tiffany |
 | co-director | John Tiffany |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Daniel L. Walker |
+| Associate Set Designer | Shoko Kambara |
+| Associate Sound Designer | Joanna Lynne Staub |
+| Associate Video Designer | Caite Hevner |
+| Lighting Design | Natasha Chivers |
+| Scenic and Costume Design | Merle Hensel |
+| Sound Design | Fergus O'Hare |
 | lighting designer | Natasha Chivers |
 | scenic designer | Merle Hensel |
 | sound designer | Fergus O'Hare |
@@ -205,6 +321,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Adam Caldwell, Cindy Tolan |
+| Advertising | AKA |
+| Associate Producer | Hunter Chancellor |
+| Company Manager | Ryan Conway |
+| General Press Representative | The Publicity Office |
+| Marketing and Interactive | DTE Agency |
+| Original Producer | National Theatre of Scotland |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
+| Producer | Bellanca Smigel Rutter, Caiola Productions, Carl Daikeler, Cody Lassen, Dean Roth, Elliott Masie, Hunter Arnold, Joan Raffe &amp; Jhett Tolentino, John C. Hall, Julia Broder, Kat White, Ken Davenport, Ken Mahoney, Marguerite Steed Hoffman, Michael Desantis, Neil Gooding Productions |
 | associate producer | Hunter Chancellor |
 | casting (additional) | Cindy Tolan |
 | producer | Ken Davenport |
@@ -214,6 +339,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kristen Harris |
+| Stage Manager | Robert Witherow |
 | production stage manager | Kristen Harris |
 
 ## Orchestra
@@ -224,6 +351,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| General Management | Bespoke Theatricals |
+| Movement | Christine Devaney |
+| Music | Max Richter |
+| Playwright | William Shakespeare |
+| Production Management | Juniper Street Productions |
+| Production Photography | Jeremy Daniel |
+| Video Design | Ian William Galloway |
+| Voice | Ros Steen |
 | playwright | William Shakespeare |
 
 ## Box Office
@@ -244,7 +380,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -252,7 +388,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

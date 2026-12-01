@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-11-01"
   opening: "2007-12-02"
   closing: "2008-01-06"
 counts:
-  previews: null
+  previews: 34
   performances: 40
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2007-12-02"
       end: "2008-01-06"
@@ -212,7 +212,146 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble"
+      performer: "Jeffrey M. Bender"
+      person_id: "pbp-jeffreymbender"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Frenchman; A Roman Captain"
+      performer: "Anthony Cochrane"
+      person_id: "6148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Spaniard; The Ghost of Posthumus' Brother"
+      performer: "Noshir Dalal"
+      person_id: "85559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Cloten"
+      performer: "Adam Dannheisser"
+      person_id: "767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius; The Ghost of Posthumus' Father"
+      performer: "Herb Foster"
+      person_id: "46490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jupiter; Philario"
+      performer: "Daniel Oreskes"
+      person_id: "21029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen; The Ghost of Posthumus' Mother"
+      performer: "Gordana Rashovich"
+      person_id: "41233"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lord Cloten"
+      performer: "Jeffrey M. Bender"
+      person_id: "pbp-jeffreymbender"
+      covers: null
+      start: null
+      end: null
+    - character: "Caius Lucius; Jupiter; Philario"
+      performer: "Anthony Cochrane"
+      person_id: "6148"
+      covers: null
+      start: null
+      end: null
+    - character: "The Ghost of Posthumus' Brother"
+      performer: "Noshir Dalal"
+      person_id: "85559"
+      covers: null
+      start: null
+      end: null
+    - character: "Guiderius"
+      performer: "Jordan Dean"
+      person_id: "59250"
+      covers: null
+      start: null
+      end: null
+    - character: "Cymbeline"
+      performer: "Herb Foster"
+      person_id: "46490"
+      covers: null
+      start: null
+      end: null
+    - character: "Posthumus Leonatus"
+      performer: "David Furr"
+      person_id: "21748"
+      covers: null
+      start: null
+      end: null
+    - character: "Arviragus; Gentleman; The Ghost of Posthumus' Brother"
+      performer: "Adam Greer"
+      person_id: "782"
+      covers: null
+      start: null
+      end: null
+    - character: "Pisanio"
+      performer: "Ezra Knight"
+      person_id: "33119"
+      covers: null
+      start: null
+      end: null
+    - character: "A Frenchman; A Roman Captain"
+      performer: "LeRoy McClain"
+      person_id: "65458"
+      covers: null
+      start: null
+      end: null
+    - character: "Belarius"
+      performer: "Daniel Oreskes"
+      person_id: "21029"
+      covers: null
+      start: null
+      end: null
+    - character: "Queen"
+      performer: "Gordana Rashovich"
+      person_id: "41233"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen; Imogen; The Ghost of Posthumus' Mother"
+      performer: "Nancy Rodriguez"
+      person_id: "83583"
+      covers: null
+      start: null
+      end: null
+    - character: "A Dutchman; A Spaniard"
+      performer: "Michael Rossmy"
+      person_id: "79128"
+      covers: null
+      start: null
+      end: null
+    - character: "Iachimo"
+      performer: "Gregory Wooddell"
+      person_id: "42017"
+      covers: null
+      start: null
+      end: null
+    - character: "Cornelius; Gentleman; Philarmonus; The Ghost of Posthumus' Father"
+      performer: "Jeff Woodman"
+      person_id: "54247"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -224,6 +363,10 @@ people:
       role: "composer (original music)"
       name: "Mel Marvin"
       person_id: "78018"
+    - department: "music"
+      role: "Associate Composer"
+      name: "Curtis Moore"
+      person_id: "20141"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -252,6 +395,38 @@ people:
       role: "fight director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Lamos"
+      person_id: "74697"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jennifer Vellenga"
+      person_id: "54617"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jeff Miller"
+      person_id: "pbp-jeffmiller"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -300,10 +475,72 @@ people:
       role: "sound designer"
       name: "Walter Trarbach"
       person_id: "109339"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Sound Design"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Michael O'Connor"
+      person_id: "79019"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Matthew Hemesath"
+      person_id: "76704"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "assistant stage manager"
       name: "Elizabeth Miller"
@@ -317,6 +554,15 @@ people:
     - role: "associate production manager"
       name: "Paul Smithyman"
       person_id: "87999"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Michael McGoff"
+      person_id: "78968"
+    - role: "Assistant Stage Manager"
+      name: "Elizabeth Miller"
+      person_id: "29680"
   orchestra: []
   replacements: []
 box_office:
@@ -397,11 +643,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -427,7 +670,7 @@ sources:
 
 # Cymbeline
 
-*Revival play · opened 02 December 2007 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 02 December 2007 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -438,12 +681,13 @@ Cymbeline (), also known as The Tragedie of Cymbeline or Cymbeline, King of Brit
 | Field | Value |
 | --- | --- |
 | Opened | 2007-12-02 |
-| Previewed from | — |
+| Previewed from | 2007-11-01 |
+| Previews | 34 |
 | Closed | 2008-01-06 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -455,24 +699,31 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Dutchman | Jeff Woodman |
+| A Frenchman; A Roman Captain | Anthony Cochrane |
 | A Roman Captain | Anthony Cochrane |
+| A Spaniard; The Ghost of Posthumus' Brother | Noshir Dalal |
 | Arviragus | Gregory Wooddell |
 | Belarius | Paul O’Brien |
 | Caius Lucius | Ezra Knight |
 | Cloten | Adam Dannheisser |
 | Cornelius | Herb Foster |
+| Cornelius; The Ghost of Posthumus' Father | Herb Foster |
 | Cymbeline | John Cullum |
 | Ensemble | Jeffery M Bender |
 | Ensemble | Jordan Dean |
 | Ensemble | LeRoy McClain |
 | Ensemble | Michael Rossmy |
 | Ensemble | Nancy Rodriguez |
+| Ensemble | Jeffrey M. Bender |
 | Gentleman | Daniel Breaker |
 | Gentleman | Richard Topol |
 | Guiderius | David Furr |
 | Helen | Gordana Rashovich |
+| Helen; The Ghost of Posthumus' Mother | Gordana Rashovich |
 | Iachimo | Jonathan Cake |
 | Imogen | Martha Plimpton |
+| Jupiter; Philario | Daniel Oreskes |
+| Lord Cloten | Adam Dannheisser |
 | Philarmonus | Daniel Oreskes |
 | Philarmonus | Michael W Howell |
 | Pisanio | John Pankow |
@@ -485,12 +736,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Dutchman; A Spaniard | Michael Rossmy | Understudy/Swing |
+| A Frenchman; A Roman Captain | LeRoy McClain | Understudy/Swing |
+| Arviragus; Gentleman; The Ghost of Posthumus' Brother | Adam Greer | Understudy/Swing |
+| Belarius | Daniel Oreskes | Understudy/Swing |
+| Caius Lucius; Jupiter; Philario | Anthony Cochrane | Understudy/Swing |
+| Cornelius; Gentleman; Philarmonus; The Ghost of Posthumus' Father | Jeff Woodman | Understudy/Swing |
+| Cymbeline | Herb Foster | Understudy/Swing |
+| Guiderius | Jordan Dean | Understudy/Swing |
+| Helen; Imogen; The Ghost of Posthumus' Mother | Nancy Rodriguez | Understudy/Swing |
+| Iachimo | Gregory Wooddell | Understudy/Swing |
+| Lord Cloten | Jeffrey M. Bender | Understudy/Swing |
+| Pisanio | Ezra Knight | Understudy/Swing |
+| Posthumus Leonatus | David Furr | Understudy/Swing |
+| Queen | Gordana Rashovich | Understudy/Swing |
+| The Ghost of Posthumus' Brother | Noshir Dalal | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Composer | Curtis Moore |
 | associate composer | Curtis Moore |
 | composer (original music) | Mel Marvin |
 
@@ -498,6 +770,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jennifer Vellenga |
+| Assistant to the Director | Jeff Miller |
+| Director | Mark Lamos |
+| Fight Director | Rick Sordelet |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Linda Mason Ross |
 | assistant director | Jennifer Vellenga |
 | director | Mark Lamos |
 | fight director | Rick Sordelet |
@@ -510,6 +790,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Matthew Hemesath |
+| Assistant Lighting Designer | Jen Schriever |
+| Assistant Set Designer | Mikiko Suzuki MacAdams, Timothy R Mackabee |
+| Associate Costume Designer | China Lee |
+| Associate Lighting Designer | Michael O'Connor |
+| Associate Sound Design | Drew Levy |
+| Costume Design | Jess Goldstein |
+| Hair Design | Charles G LaPointe |
+| Lighting Design | Brian MacDevitt |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Tony Smolenski IV, Walter Trarbach |
+| Wig Design | Charles G LaPointe |
 | assistant costume designer | Matthew Hemesath |
 | assistant lighting designer | Jennifer Schriever |
 | assistant scenic designer | Mikiko Suzuki |
@@ -527,6 +819,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jessica Perlmeter Cochrane |
+| Company Manager | Matthew Markoff |
+| LCT Associate General Manager | Jessica Niebanck |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Jessica Perlmeter Cochrane |
 | company manager | Matthew Markoff |
@@ -538,6 +838,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Elizabeth Miller |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Michael McGoff |
 | assistant stage manager | Elizabeth Miller |
 | associate production manager | Paul Smithyman |
 | lct production manager | Jeff Hamlin |
@@ -551,6 +854,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Jeffrey M. Bender, Michael Rossmy |
+| LCT Dramaturg | Anne Cattaneo |
+| Movement Consultant | Seán Curran |
+| Original Music | Mel Marvin |
+| Photographer | Paul Kolnik |
+| Set Design | Michael Yeargan |
+| Vocal Consultant | Elizabeth Smith |
+| Writer | William Shakespeare |
 | dramaturg | Anne Cattaneo |
 | fight captain | Michael Rossmy |
 | movement consultant | Seán Curran |
@@ -589,15 +900,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

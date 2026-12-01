@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-27"
-  closing: null
+  closing: "1929-07-13"
 counts:
   previews: null
   performances: 255
@@ -22,7 +22,7 @@ venues:
     - name: "Charles Hopkins Theatre"
       city: "New York"
       start: "1928-11-27"
-      end: null
+      end: "1929-07-13"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Major Fothergill"
+      performer: "Langdon Bruce"
+      person_id: "64583"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,7 +122,21 @@ people:
       role: "assistant director"
       name: "William Keighley"
       person_id: "110978"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Charles Hopkins"
+      person_id: "82668"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "William Keighley"
+      person_id: "110978"
+  producers:
+    - role: "Producer"
+      name: "Charles Hopkins"
+      person_id: "82668"
+    - role: "Producer"
+      name: "William Keighley"
+      person_id: "110978"
   crew: []
   orchestra: []
   replacements: []
@@ -152,7 +173,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -182,12 +202,13 @@ sources:
 | --- | --- |
 | Opened | 1928-11-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-07-13 |
 | Performances | 255 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Charles Hopkins Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -205,6 +226,7 @@ No pre-Broadway engagement recorded.
 | Jane West | Mary Newham Davis |
 | Jimmy Ludgrove | Alan Bunce |
 | Major Fothergill | H Langdon Bruce |
+| Major Fothergill | Langdon Bruce |
 | Mrs. Fulverton-Fane | Catherine Calhoun Doucet |
 | P.C. Mallet | Harry Beresford |
 | Susan Cunningham | Vivian Tobin |
@@ -215,6 +237,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,6 +249,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | William Keighley |
+| Director | Charles Hopkins |
 | assistant director | William Keighley |
 
 ## Design
@@ -231,7 +259,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Charles Hopkins, William Keighley |
 
 ## Stage Crew
 
@@ -245,6 +275,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | A A Milne |
 | playwright | A A Milne |
 
 ## Box Office
@@ -265,7 +296,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

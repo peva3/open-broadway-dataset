@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1930-12-23"
       end: null
@@ -163,6 +163,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Anna Andréyevna"
+      performer: "Lina Abarbanell"
+      person_id: "67695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iván Alexándrovich Khlestakóv"
+      performer: "Romney Brent"
+      person_id: "95589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ã“ssip"
+      performer: "J Edward Bromberg"
+      person_id: "49387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iván Kusmích Shpyókin"
+      performer: "Eduardo Ciannelli"
+      person_id: "27619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luká Lukích Khlopov"
+      performer: "Frank Conlan"
+      person_id: "35316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marya Antónovna"
+      performer: "Dorothy Gish"
+      person_id: "25103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Míshka"
+      performer: "Theodore Hart"
+      person_id: "104143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pytor Ivánovich Dóbchinsky"
+      performer: "Owen Meech"
+      person_id: "86424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amós Fyódorovich Lyápkin-Tyápkin"
+      performer: "Eugene Powers"
+      person_id: "32418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pytor Ivánovich Bóbchinsky"
+      performer: "Edward Rigby"
+      person_id: "28248"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,7 +241,14 @@ people:
       role: "director (staging)"
       name: "Jed Harris"
       person_id: "54127"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Jed Harris"
+      person_id: "54127"
+  producers:
+    - role: "Producer"
+      name: "Jed Harris"
+      person_id: "54127"
   crew: []
   orchestra: []
   replacements: []
@@ -234,7 +311,7 @@ sources:
 
 # The Inspector General
 
-*Revival play · opened 23 December 1930 at the Hudson Theatre (Broadway), New York*
+*Revival play · opened 23 December 1930 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -250,11 +327,12 @@ The Inspector General (1933 film), a Czech historical comedy film based on Gogol
 | --- | --- |
 | Opened | 1930-12-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -267,10 +345,19 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Constable | Joseph Sauers |
 | A Maid | Bessie Traub |
+| Amós Fyódorovich Lyápkin-Tyápkin | Eugene Powers |
+| Anna Andréyevna | Lina Abarbanell |
 | Another Constable | William Dorbin |
 | Hospital Commissioner | Josef Lazarovici |
+| Iván Alexándrovich Khlestakóv | Romney Brent |
+| Iván Kusmích Shpyókin | Eduardo Ciannelli |
+| Luká Lukích Khlopov | Frank Conlan |
+| Marya Antónovna | Dorothy Gish |
 | Merchant | Harold Johnsrud |
+| Míshka | Theodore Hart |
 | Police Superintendent | Con MacSunday |
+| Pytor Ivánovich Bóbchinsky | Edward Rigby |
+| Pytor Ivánovich Dóbchinsky | Owen Meech |
 | The Mayor | Claude Cooper |
 | The Sergeant's Wife | Flavia Arcaro |
 | Unnamed role | Theodore Hart |
@@ -284,12 +371,17 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Owen Meech |
 | Unnamed role | Romney Brent |
 | Waiter | William Challee |
+| Ã“ssip | J Edward Bromberg |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -299,6 +391,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jed Harris |
 | director (staging) | Jed Harris |
 
 ## Design
@@ -307,7 +400,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jed Harris |
 
 ## Stage Crew
 
@@ -321,6 +416,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | John Anderson |
+| Source Material | Nikolai Vassilievitch Gogol |
 | playwright | Nikolai Vassilievitch Gogol |
 
 ## Box Office

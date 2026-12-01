@@ -107,12 +107,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ned Snyder"
+      performer: "Joseph Allen"
+      person_id: "pbp-josephallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warren Throckmorton"
+      performer: "Robert Willey"
+      person_id: "99440"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Martin Manulis"
+      person_id: "75312"
+    - department: "direction"
+      role: "Staging"
       name: "Martin Manulis"
       person_id: "75312"
     - department: "design"
@@ -123,8 +141,23 @@ people:
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
+      name: "Edgar F Luckenbach"
+      person_id: "26895"
+    - role: "Producer"
       name: "Edgar F Luckenbach"
       person_id: "26895"
   crew: []
@@ -192,6 +225,7 @@ sources:
 | --- | --- |
 | Opened | 1948-01-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-01-17 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -215,8 +249,10 @@ No pre-Broadway engagement recorded.
 | Mark Kennicott | John Williams |
 | Mary | Anne Sargent |
 | Ned Snyder | "i" Joseph Allen |
+| Ned Snyder | Joseph Allen |
 | Peter Sterling | John Hudson |
 | Phillip | David Anderson |
+| Warren Throckmorton | Robert Willey |
 | Warren Throckmorton | Robert Willey |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -224,6 +260,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -233,12 +273,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Martin Manulis |
 | director (staging) | Martin Manulis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Helene Pons |
 | scenic designer | Donald Oenslager |
 
@@ -246,6 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edgar F Luckenbach |
 | producer | Edgar F Luckenbach |
 
 ## Stage Crew
@@ -260,6 +305,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elizabeth Cobb, Herschel Williams |
 | playwright | Herschel Williams |
 
 ## Box Office

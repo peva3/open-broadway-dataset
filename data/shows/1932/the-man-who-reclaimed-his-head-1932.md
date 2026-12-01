@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-09-08"
-  closing: null
+  closing: "1932-10-01"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1932-09-08"
-      end: null
+      end: "1932-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -289,6 +289,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Danglas; Jean"
+      performer: "Richard Barrows"
+      person_id: "92499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lulu; Mimi"
+      performer: "Janet Rathbun"
+      person_id: "52931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antoine; Marchand; Pierre"
+      performer: "Paul Wilson"
+      person_id: "88093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlot; Messenger"
+      performer: "Alexander Cross"
+      person_id: "2602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Market-woman; Sister Sophie"
+      performer: "Marjorie Dalton"
+      person_id: "74353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peddler; Station Master"
+      performer: "Daniel Hamilton"
+      person_id: "20940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Officer"
+      performer: "David Hughes"
+      person_id: "21867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Market-woman; Old Lady"
+      performer: "Marie Hunt"
+      person_id: "73523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid; Market-woman; Nichette"
+      performer: "Kay Miller"
+      person_id: "62866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack; Picard; Waiter"
+      performer: "Allen Nourse"
+      person_id: "3799"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -297,8 +367,18 @@ people:
       role: "director (staging)"
       name: "Herbert J Biberman"
       person_id: "46633"
+    - department: "direction"
+      role: "Staging"
+      name: "Herbert Biberman"
+      person_id: "46530"
   producers:
     - role: "producer"
+      name: "L Lawrence Weber"
+      person_id: "64357"
+    - role: "Producer"
+      name: "Arthur Hammerstein"
+      person_id: "7048"
+    - role: "Producer"
       name: "L Lawrence Weber"
       person_id: "64357"
   crew: []
@@ -336,7 +416,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -374,12 +453,13 @@ The Man Who Reclaimed His Head is a 1934 American drama film directed by Edward 
 | --- | --- |
 | Opened | 1932-09-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-10-01 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -390,22 +470,31 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adele Verin | Jean Arthur |
+| Antoine; Marchand; Pierre | Paul Wilson |
 | Baron de Montford | Lionel Braham |
 | Beppo | Edward T Colebrook |
+| Charlot; Messenger | Alexander Cross |
 | Chonchon | Dennie Moore |
 | Curly | Carleton Young |
 | Danglas | Richard Barrows |
+| Danglas; Jean | Richard Barrows |
+| English Officer | David Hughes |
 | English Officer | David Hughes |
 | Fernand Demoncey | Romaine Callender |
 | French Soldier | Richard Bowler |
 | Gendarme | C Ellsworth Smith |
 | Henri Berthaud | Stuart Casey |
+| Jack; Picard; Waiter | Allen Nourse |
 | Linette Verin | Evelyn Eaton |
 | Louis | Ray Harper |
+| Lulu; Mimi | Janet Rathbun |
 | Maid | Lucille Lortel |
+| Maid; Market-woman; Nichette | Kay Miller |
 | Maniac | Marshall Hale |
 | Margot | Emily Lowry |
 | Market-woman | Kay Miller |
+| Market-woman; Old Lady | Marie Hunt |
+| Market-woman; Sister Sophie | Marjorie Dalton |
 | Messenger | Alexander Cross |
 | Midinette | Tucker McGuire |
 | Midinette | Hester Holm |
@@ -417,6 +506,7 @@ No pre-Broadway engagement recorded.
 | Peddler | Daniel Hamilton |
 | Peddler | Julien Garfield |
 | Peddler | Roger Paul Craig |
+| Peddler; Station Master | Daniel Hamilton |
 | Pierre | Paul Wilson |
 | Sister Rose | Mona Moray |
 | Sister Sophie | Marjorie Dalton |
@@ -433,6 +523,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -441,6 +535,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herbert Biberman |
 | director (staging) | Herbert J Biberman |
 
 ## Design
@@ -451,6 +546,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Hammerstein, L Lawrence Weber |
 | producer | L Lawrence Weber |
 
 ## Stage Crew
@@ -465,6 +561,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jean Bart |
 | playwright | Jean Bart |
 
 ## Box Office
@@ -489,7 +586,6 @@ Adele arrives with the police. De Mornay will be able to get an acquittal for Pa
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

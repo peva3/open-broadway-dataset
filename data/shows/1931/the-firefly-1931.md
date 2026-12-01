@@ -7,26 +7,26 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-30"
-  closing: null
+  closing: "1931-12-05"
 counts:
   previews: null
   performances: 8
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1931-11-30"
+      end: "1931-12-05"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1931-11-30"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -296,6 +296,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Antonio Columbo; Ensemble"
+      performer: "Georgina Dieter"
+      person_id: "39821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Correlli; Ensemble"
+      performer: "Siegfried Langer"
+      person_id: "100202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Oglesby Vandare"
+      performer: "Mrs. Herbert Waterous"
+      person_id: "pbp-mrsherbertwaterous"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -312,6 +333,14 @@ people:
       role: "composer"
       name: "Rudolf Friml"
       person_id: "96776"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "music"
+      role: "Composer"
+      name: "Rudolf Friml"
+      person_id: "96776"
     - department: "direction"
       role: "art director"
       name: "Charles Baatz"
@@ -320,14 +349,25 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -360,14 +400,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -376,7 +413,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -389,7 +425,7 @@ sources:
 
 # The Firefly
 
-*Revival musical · opened 30 November 1931 at the Erlanger Theatre, Philadelphia*
+*Revival musical · opened 30 November 1931 at the Erlanger's Theatre, New York*
 
 ## Run
 
@@ -397,27 +433,26 @@ sources:
 | --- | --- |
 | Opened | 1931-11-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-12-05 |
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Erlanger's Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1931-11-30 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Antonio Columbo | Georgina Dieter |
+| Antonio Columbo; Ensemble | Georgina Dieter |
 | Correlli | Siegfried Langer |
+| Correlli; Ensemble | Siegfried Langer |
 | Ensemble | Theo Van Tassell |
 | Ensemble | Vera Muller |
 | Ensemble | Winifred McClary |
@@ -450,6 +485,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Jenkins | Robert Capron |
 | John Thurston | Louis Templeman |
 | Mrs. Oglesby Vandare | Herbert Waterous |
+| Mrs. Oglesby Vandare | Mrs. Herbert Waterous |
 | Nina | Ilse Marvenga |
 | Pietro | Leslie McCloud |
 | Suzette | Eulalie Young |
@@ -461,10 +497,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Rudolf Friml |
+| Musical Director | Louis Kroll |
 | bookwriter/lyricist | Otto Hauerbach |
 | composer | Rudolf Friml |
 | musical director | Louis Kroll |
@@ -473,6 +515,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | art director | Charles Baatz |
 | director (staging) | Milton Aborn |
 
@@ -480,12 +523,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Civic Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -498,7 +543,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Art Direction | Charles Baatz |
+| Book | Otto Harbach |
+| Lyrics | Otto Harbach |
 
 ## Box Office
 
@@ -518,9 +567,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -529,9 +576,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

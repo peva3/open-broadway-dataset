@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-12-04"
   opening: "2002-12-10"
   closing: "2003-02-22"
 counts:
-  previews: null
+  previews: 6
   performances: 78
   intermissions: 0
 runtime_minutes: null
@@ -149,7 +149,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Nurse"
+      performer: "Siobhan McCarthy"
+      person_id: "100340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child [Alternate]"
+      performer: "Dylan Denton"
+      person_id: "26001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child [Alternate]"
+      performer: "Alexander Scheitinger"
+      person_id: "2694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child [Alternate]"
+      performer: "Michael Tommer"
+      person_id: "79236"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Aegeus; Creon; Messenger; Tutor"
+      performer: "Chris McKinney"
+      person_id: "17738"
+      covers: null
+      start: null
+      end: null
+    - character: "The Nurse"
+      performer: "Aidan Sullivan"
+      person_id: "1436"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -159,6 +199,14 @@ people:
       person_id: "22718"
     - department: "direction"
       role: "technical director"
+      name: "Tracy Nunnally"
+      person_id: "106084"
+    - department: "direction"
+      role: "Director"
+      name: "Deborah Warner"
+      person_id: "22718"
+    - department: "direction"
+      role: "Technical Director"
       name: "Tracy Nunnally"
       person_id: "106084"
     - department: "design"
@@ -181,6 +229,26 @@ people:
       role: "scenic designer"
       name: "Tom Pye"
       person_id: "105571"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jacqueline Durran"
+      person_id: "50948"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Gunning"
+      person_id: "78738"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Meschter"
+      person_id: "22059"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Bobby Harrell"
+      person_id: "12287"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -194,11 +262,32 @@ people:
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Original Producer"
+      name: "The Abbey Theatre of Dublin"
+      person_id: "pbp-theabbeytheatreofdublin"
   crew:
     - role: "production stage manager"
       name: "Nevin Hedley"
       person_id: "84482"
     - role: "stage manager"
+      name: "Patricia McGregor"
+      person_id: "87052"
+    - role: "Production Stage Manager"
+      name: "Nevin Hedley"
+      person_id: "84482"
+    - role: "Stage Manager"
       name: "Patricia McGregor"
       person_id: "87052"
   orchestra: []
@@ -321,11 +410,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -365,7 +451,8 @@ Medea, along with three other plays, earned Euripides third prize in the City Di
 | Field | Value |
 | --- | --- |
 | Opened | 2002-12-10 |
-| Previewed from | — |
+| Previewed from | 2002-12-04 |
+| Previews | 6 |
 | Closed | 2003-02-22 |
 | Performances | 78 |
 | Intermissions | 0 |
@@ -385,6 +472,9 @@ No pre-Broadway engagement recorded.
 | Child | Dylan Denton |
 | Child | Alexander Scheitinger |
 | Child | Michael Tommer |
+| Child [Alternate] | Dylan Denton |
+| Child [Alternate] | Alexander Scheitinger |
+| Child [Alternate] | Michael Tommer |
 | Chorus | Susan Salmon |
 | Chorus | Joyce Henderson |
 | Chorus | Kirsten Campbell |
@@ -397,13 +487,21 @@ No pre-Broadway engagement recorded.
 | Messenger | Derek Hutchinson |
 | Nurse | Siobhan McCarthy |
 | Nurse | Aidan Sullivan |
+| The Nurse | Siobhan McCarthy |
 | Tutor | Robin Laing |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aegeus; Creon; Messenger; Tutor | Chris McKinney | Understudy/Swing |
+| The Nurse | Aidan Sullivan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -413,6 +511,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Deborah Warner |
+| Technical Director | Tracy Nunnally |
 | director | Deborah Warner |
 | technical director | Tracy Nunnally |
 
@@ -420,6 +520,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Bobby Harrell |
+| Costume Design | Jacqueline Durran |
+| Lighting Design | Michael Gunning |
+| Scenic Design | Tom Pye |
+| Sound Design | David Meschter |
 | associate lighting designer | Bobby Harrell |
 | costume designer | Jacqueline Durran |
 | lighting designer | Michael Gunning |
@@ -430,6 +535,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional U.S. Casting | Cindy Tolan |
+| Advertising | SpotCo |
+| Company Manager | Barbara Crompton |
+| General Manager | James Triner, Stuart Thompson Productions |
+| Original Producer | The Abbey Theatre of Dublin |
+| Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Wayne Wolfe |
+| Producer | Daryl Roth, James M Nederlander, Roger Berlind, Scott Rudin |
 | advertising | Inc. Spotco |
 | company manager | Barbara Crompton |
 | general manager | James Triner |
@@ -443,6 +555,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Nevin Hedley |
+| Stage Manager | Patricia McGregor |
 | production stage manager | Nevin Hedley |
 | stage manager | Patricia McGregor |
 
@@ -454,6 +568,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Author | Euripides |
+| By Arrangement with | Jedediah Wheeler, Max Weitzenhoffer, Nica Burns, The Old Vic Theatre |
+| General Management Assistant | Ann Farrar |
+| In Association with | Jean Stein, True Love Productions, Wendy Vanden Heuvel |
+| Photographer | Neil Libbert |
+| Production Staff | Actors' Equity Association, Brooklyn Academy of Music |
+| Soundscape | Mel Mercier |
+| Technical Supervisor | Juniper Street Productions |
+| Translator | Frederic Raphael, Kenneth McLeish |
 | assistant to mr. berlind | Jeffrey Hillock |
 | assistant to mr. rudin | Chris Cussen |
 | assistant to mr. thompson | Caroline Prugh |
@@ -507,13 +630,9 @@ In the next scene a messenger recounts Glauce and Creon's deaths. When the child
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

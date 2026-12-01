@@ -122,8 +122,16 @@ people:
       role: "composer (incidental music)"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Sol Kaplan"
+      person_id: "100470"
     - department: "direction"
       role: "director (staging)"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Staging"
       name: "Alan Schneider"
       person_id: "1926"
     - department: "design"
@@ -134,12 +142,33 @@ people:
       role: "costume designer"
       name: "Frank Spencer"
       person_id: "35974"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Spencer"
+      person_id: "35974"
   producers:
     - role: "producer"
       name: "Robert Ellis Miller"
       person_id: "94052"
+    - role: "Producer"
+      name: "Bruce Becker"
+      person_id: "13125"
+    - role: "Producer"
+      name: "Robert Ellis Miller"
+      person_id: "94052"
   crew:
     - role: "production stage manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+    - role: "Production Stage Manager"
       name: "David Gray Jr."
       person_id: "21791"
   orchestra: []
@@ -205,6 +234,7 @@ sources:
 | --- | --- |
 | Opened | 1955-02-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-03-12 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -239,22 +269,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Sol Kaplan |
 | composer (incidental music) | Sol Kaplan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Alan Schneider |
 | director (staging) | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Spencer |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Frank Spencer |
 | scenic designer | Ben Edwards |
 
@@ -262,12 +301,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bruce Becker, Robert Ellis Miller |
 | producer | Robert Ellis Miller |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Gray Jr. |
 | production stage manager | David Gray Jr. |
 
 ## Orchestra
@@ -278,6 +319,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Sol Kaplan |
+| Writer | Jacques Deval, Lorenzo Semple Jr. |
 | playwright | Lorenzo Semple Jr. |
 
 ## Box Office

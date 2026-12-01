@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-12-26"
   opening: "1977-01-04"
   closing: "1977-03-05"
 counts:
-  previews: null
+  previews: 10
   performances: 70
   intermissions: 0
 runtime_minutes: null
@@ -149,12 +149,107 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Factory Worker; Man; Party Guest; Richie"
+      performer: "William Andrews"
+      person_id: "110179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck; Factory Worker"
+      performer: "Charles Brant"
+      person_id: "16003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest; Waitress"
+      performer: "Gwendolyn Brown"
+      person_id: "42430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Girl; Party Guest"
+      performer: "Carol Chanco"
+      person_id: "14685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave; Man; Mechanic; Party Guest; Policeman; Schmidt"
+      performer: "John Randolph Jones"
+      person_id: "58403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Autograph Man; Bartender; Neighbor"
+      performer: "Gordon Oas Heim"
+      person_id: "41330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Horvath"
+      performer: "Arlen Snyder"
+      person_id: "6560"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "John Meeghan"
+      performer: "William Andrews"
+      person_id: "110179"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara Horvath; JoAnn Meeghan"
+      performer: "Gwendolyn Brown"
+      person_id: "42430"
+      covers: null
+      start: null
+      end: null
+    - character: "Jan; Pam"
+      performer: "Carol Chanco"
+      person_id: "14685"
+      covers: null
+      start: null
+      end: null
+    - character: "Super Joe Weller"
+      performer: "John Randolph Jones"
+      person_id: "58403"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Horvath; Will Horvath"
+      performer: "Gordon Oas Heim"
+      person_id: "41330"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Philip Oxnam"
+      person_id: "89809"
+      covers: null
+      start: null
+      end: null
+    - character: "Chuck"
+      performer: "Dean Vallas"
+      person_id: "22600"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Terry Schreiber"
+      person_id: "103584"
+    - department: "direction"
+      role: "Director"
       name: "Terry Schreiber"
       person_id: "103584"
     - department: "design"
@@ -173,8 +268,33 @@ people:
       role: "lighting designer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harold Tine"
+      person_id: "43454"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair Design"
+      name: "Media Hair Design"
+      person_id: "77935"
   producers:
     - role: "producer"
+      name: "Louis K Sher"
+      person_id: "69145"
+    - role: "Producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
+      name: "Gloria Hope Sher"
+      person_id: "41080"
+    - role: "Producer"
       name: "Louis K Sher"
       person_id: "69145"
   crew:
@@ -184,6 +304,12 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Dean Vallas"
+      person_id: "22600"
   orchestra: []
   replacements: []
 box_office:
@@ -215,12 +341,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -246,7 +369,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1977-01-04 |
-| Previewed from | — |
+| Previewed from | 1976-12-26 |
+| Previews | 10 |
 | Closed | 1977-03-05 |
 | Performances | 70 |
 | Intermissions | 0 |
@@ -262,19 +386,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Autograph Man; Bartender; Neighbor | Gordon Oas Heim |
 | Bar Girl | Carol Chanco |
+| Bar Girl; Party Guest | Carol Chanco |
 | Barbara Horvath | Doris Belack |
 | Bobby HorvaTh | John Cullum |
 | Chuck | Charles Brant |
 | Chuck | Dean Vallas |
+| Chuck; Factory Worker | Charles Brant |
 | Dave | John Randolph Jones |
+| Dave; Man; Mechanic; Party Guest; Policeman; Schmidt | John Randolph Jones |
+| Factory Worker; Man; Party Guest; Richie | William Andrews |
 | Frank Horvath | Arlen Dean Snyder |
+| Frank Horvath | Arlen Snyder |
 | Jan | Blaise Bulfair |
 | JoAnn Meeghan | Jill André |
 | John Meeghan | Andrew Jarkowsky |
 | Neighbor | Gordon Oas Heim |
 | Pam | Alexa Spencer |
 | Party Guest | William Andrews |
+| Party Guest; Waitress | Gwendolyn Brown |
 | Performer | Philip Oxnam |
 | Super Joe Weller | Anthony Call |
 | Waitress | Gwendolyn Brown |
@@ -284,7 +415,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barbara Horvath; JoAnn Meeghan | Gwendolyn Brown | Understudy/Swing |
+| Chuck | Dean Vallas | Understudy/Swing |
+| Frank Horvath; Will Horvath | Gordon Oas Heim | Understudy/Swing |
+| Jan; Pam | Carol Chanco | Understudy/Swing |
+| John Meeghan | William Andrews | Understudy/Swing |
+| Super Joe Weller | John Randolph Jones | Understudy/Swing |
+| Understudy | Philip Oxnam | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -294,12 +437,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Terry Schreiber |
 | director | Terry Schreiber |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pearl Somner |
+| Hair Design | Media Hair Design |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Harold Tine |
 | costume designer | Pearl Somner |
 | hair designer | Media Hair Design |
 | lighting designer | Richard Nelson |
@@ -309,6 +457,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, Regis Albrecht, The Blaine Thompson Agency |
+| Casting | Lynda Watson |
+| Company Manager | Steven Suskin |
+| General Manager | Helen Richards |
+| General Press Representative | Merle Debuskey |
+| Press | Leo Stern |
+| Producer | Gloria Hope Sher, Louis K Sher, Philip Rose |
 | advertising | Matthew Serino |
 | casting | Lynda Watson |
 | company manager | Steven Suskin |
@@ -321,6 +476,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Dean Vallas |
 | production stage manager | Mortimer Halpern |
 | stage manager | Dean Vallas |
 
@@ -332,6 +489,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Technical Advisor | Mitch Miller |
+| Writer | John Bishop |
 | playwright | John Bishop |
 | technical advisor | Mitch Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -354,8 +513,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -363,7 +520,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

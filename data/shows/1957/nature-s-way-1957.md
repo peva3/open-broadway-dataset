@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1957-10-16"
       end: "1957-12-07"
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Butler"
+      performer: "Godfrey Cambridge"
+      person_id: "41189"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,6 +143,10 @@ people:
       role: "director"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -144,9 +155,30 @@ people:
       role: "costume designer"
       name: "Frank Thompson"
       person_id: "36014"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
+  producers:
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   crew:
     - role: "stage manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
+    - role: "Stage Manager"
+      name: "William Chambers"
+      person_id: "110378"
+    - role: "Stage Manager"
       name: "Arthur Marlowe"
       person_id: "7171"
   orchestra: []
@@ -204,7 +236,7 @@ sources:
 
 # Nature's Way
 
-*Original play · opened 16 October 1957 at the Walter Kerr Theatre, New York*
+*Original play · opened 16 October 1957 at the Coronet Theatre, New York*
 
 ## Run
 
@@ -212,11 +244,12 @@ sources:
 | --- | --- |
 | Opened | 1957-10-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-12-07 |
 | Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -228,6 +261,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Billy Turk | Orson Bean |
+| Butler | Godfrey Cambridge |
 | Butler | Godfrey M Cambridge |
 | Dr. Bacher | Robert Emhardt |
 | Dr. Blimber | Ronald Long |
@@ -248,6 +282,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -256,12 +294,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred De Liagre, Jr. |
 | director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Frank Thompson |
 | scenic designer | Donald Oenslager |
 
@@ -269,12 +311,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | C Edwin Knill |
+| Press Representative | Ben Washer |
+| Producer | Alfred De Liagre, Jr. |
 | press representative | Ben Washer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Arthur Marlowe, William Chambers |
 | stage manager | Arthur Marlowe |
 
 ## Orchestra
@@ -285,6 +331,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Herman Wouk |
 | playwright | Herman Wouk |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-04-09"
-  closing: null
+  closing: "1928-05-01"
 counts:
   previews: null
   performances: 46
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1928-04-09"
-      end: null
+      end: "1928-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Volpone"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corbaccio's Servant; Court Attendant"
+      performer: "John Davis"
+      person_id: "57237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain of the Sbirri"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,10 +178,17 @@ people:
       role: "director"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Moeller"
+      person_id: "89798"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -196,7 +224,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -234,12 +261,13 @@ Volpone ([volˈpoːne], Italian for "sly fox") is a comedy play by English playw
 | --- | --- |
 | Opened | 1928-04-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-05-01 |
 | Performances | 46 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -250,10 +278,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Canina | Helen Westley |
+| Captain of the Sbirri | Albert Dekker |
 | Captain of the Sbirri | Albert Van Dekker |
 | Clerk of the Court | Sanford Meisner |
 | Colomba | Margalo Gillmore |
 | Corbaccio | Henry Travers |
+| Corbaccio's Servant; Court Attendant | John Davis |
 | Corvino | Ernest Cossart |
 | Court Attendant | Vincent Sherman |
 | Court Attendant | John C Davis |
@@ -265,6 +295,7 @@ No pre-Broadway engagement recorded.
 | Second Groom | Mark Schweid |
 | Slave to Volpone | John Henry |
 | Volpone | Dudley Digges |
+| Volpone | Dudley Digges |
 | Voltore | Philip Leigh |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -272,6 +303,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -281,6 +316,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Moeller |
 | director | Philip Moeller |
 
 ## Design
@@ -291,6 +327,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -305,6 +342,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Ruth Langner |
+| Writer | Ben Jonson |
 | playwright | Ben Jonson |
 
 ## Box Office
@@ -329,7 +368,6 @@ Volpone insists on disguising himself and having it announced that he has died a
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

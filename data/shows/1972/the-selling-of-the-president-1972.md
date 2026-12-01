@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-03-16"
   opening: "1972-03-22"
   closing: "1972-03-25"
 counts:
-  previews: null
+  previews: 6
   performances: 5
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1972-03-22"
       end: "1972-03-25"
@@ -240,6 +240,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Franklin Douglass Pierce; Ghoulie"
+      performer: "Pi Douglass"
+      person_id: "90131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ward Nichols"
+      performer: "John Glover"
+      person_id: "57566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The President [recorded voice]"
+      performer: "James Pritchett"
+      person_id: "52037"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -260,6 +281,18 @@ people:
       role: "orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Arnold Gross"
+      person_id: "6711"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "choreographer"
       name: "Ethel Martin"
@@ -268,6 +301,14 @@ people:
       role: "director"
       name: "Robert H Livingston"
       person_id: "94190"
+    - department: "direction"
+      role: "Director"
+      name: "Robert H Livingston"
+      person_id: "94190"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ethel Martin"
+      person_id: "32122"
     - department: "design"
       role: "costume designer"
       name: "Nancy Potts"
@@ -280,11 +321,26 @@ people:
       role: "scenic designer"
       name: "Tom John"
       person_id: "105457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom H John"
+      person_id: "105423"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer (in association with)"
       name: "Franklin Roberts"
       person_id: "36196"
     - role: "producer"
+      name: "John Flaxman"
+      person_id: "57459"
+    - role: "Producer"
       name: "John Flaxman"
       person_id: "57459"
   crew:
@@ -294,6 +350,12 @@ people:
     - role: "production stage manager"
       name: "Martha Knight"
       person_id: "75109"
+    - role: "Production Stage Manager"
+      name: "Martha Knight"
+      person_id: "75109"
+    - role: "Stage Manager"
+      name: "Jason Travis"
+      person_id: "53203"
   orchestra: []
   replacements: []
 box_office:
@@ -329,7 +391,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -349,19 +410,20 @@ sources:
 
 # The Selling of the President
 
-*Original musical · opened 22 March 1972 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 22 March 1972 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1972-03-22 |
-| Previewed from | — |
+| Previewed from | 1972-03-16 |
+| Previews | 6 |
 | Closed | 1972-03-25 |
 | Performances | 5 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -382,6 +444,7 @@ No pre-Broadway engagement recorded.
 | Dr. Lloyd Blenheim | Bill Rienecke |
 | Fleetwing Horn | Vilma Vaccaro |
 | Franklin Douglass Pierce | Pi Douglass |
+| Franklin Douglass Pierce; Ghoulie | Pi Douglass |
 | Ghoulie | Franklin Douglass Pierce |
 | Gloria Miller | Tasha Thomas |
 | Grace Mason | Barbara Barrie |
@@ -400,8 +463,10 @@ No pre-Broadway engagement recorded.
 | Sen. Hiram Robinson | Richard Goode |
 | Sydney Wales | Robert Fitzsimmons |
 | Ted Bacon | Robert Darnell |
+| The President [recorded voice] | James Pritchett |
 | Timmy | Molly Kilgallen |
 | Van Denisovich | Rick Atwell |
+| Ward Nichols | John Glover |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -409,10 +474,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Arnold Gross |
+| Music Orchestrations | Jonathan Tunick |
+| Musical Director | Harold Hastings |
 | assistant conductor | Arnold Gross |
 | composer | Bob James |
 | lyricist | Jack O'Brien |
@@ -422,6 +494,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ethel Martin |
+| Director | Robert H Livingston |
 | choreographer | Ethel Martin |
 | director | Robert H Livingston |
 
@@ -429,6 +503,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Tom H John |
 | costume designer | Nancy Potts |
 | lighting designer | Thomas Skelton |
 | scenic designer | Tom John |
@@ -437,6 +514,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Gifford / Wallace, Inc., Violet Welles |
+| Producer | John Flaxman |
 | press representative | Violet Welles |
 | producer | John Flaxman |
 | producer (in association with) | Franklin Roberts |
@@ -445,6 +524,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martha Knight |
+| Stage Manager | Jason Travis |
 | production stage manager | Martha Knight |
 | stage manager | Jason Travis |
 
@@ -454,7 +535,15 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on the book by | Joe McGinniss |
+| Book | Jack O'Brien, Stuart Hample |
+| Lyrics | Jack O'Brien |
+| Multimedia Design | Gary Youngman, Jim Sant'Andrea, Mort Kasman, William Claxton |
+| Music | Bob James |
+| Produced in association with | Franklin Roberts, Harold Hastings |
+| Writer | Stuart Hample |
 
 ## Box Office
 
@@ -474,7 +563,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

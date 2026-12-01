@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-04-20"
   opening: "1984-05-03"
   closing: "1984-05-13"
 counts:
-  previews: null
+  previews: 12
   performances: 13
   intermissions: 0
 runtime_minutes: null
@@ -45,8 +45,16 @@ people:
       role: "composer (incidental music)"
       name: "Henry Mancini"
       person_id: "46261"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Henry Mancini"
+      person_id: "46261"
     - department: "direction"
       role: "director"
+      name: "Norman Cohen"
+      person_id: "85379"
+    - department: "direction"
+      role: "Director"
       name: "Norman Cohen"
       person_id: "85379"
     - department: "design"
@@ -65,6 +73,22 @@ people:
       role: "scenic designer"
       name: "Roy Christopher"
       person_id: "96499"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Roy Christopher"
+      person_id: "96499"
+    - department: "design"
+      role: "Costume Design"
+      name: "Garland Riddle"
+      person_id: "37614"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Gottlieb"
+      person_id: "59032"
   producers:
     - role: "producer"
       name: "Douglas Urbanski"
@@ -75,6 +99,21 @@ people:
     - role: "producer (in association with)"
       name: "Sandra Moss"
       person_id: "98502"
+    - role: "Producer"
+      name: "Robert A Buckley"
+      person_id: "93662"
+    - role: "Producer"
+      name: "Douglas Urbanski"
+      person_id: "25757"
+    - role: "Producer"
+      name: "James Hansen"
+      person_id: "pbp-jameshansen"
+    - role: "Associate Producer"
+      name: "Robert Michael Geisler"
+      person_id: "pbp-robertmichaelgeisler"
+    - role: "Associate Producer"
+      name: "John Roberdeau"
+      person_id: "58441"
   crew:
     - role: "stage manager"
       name: "Joanne Dalsass"
@@ -82,6 +121,12 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "Joanne Dalsass"
+      person_id: "56119"
   orchestra: []
   replacements: []
 box_office:
@@ -116,7 +161,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -153,7 +197,8 @@ The miniseries received four Primetime Emmy Award nominations, including Outstan
 | Field | Value |
 | --- | --- |
 | Opened | 1984-05-03 |
-| Previewed from | — |
+| Previewed from | 1984-04-20 |
+| Previews | 12 |
 | Closed | 1984-05-13 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -177,22 +222,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Henry Mancini |
 | composer (incidental music) | Henry Mancini |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Norman Cohen |
 | director | Norman Cohen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Garland Riddle |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Roy Christopher |
+| Sound Design | Jon Gottlieb |
 | costume designer | Garland Riddle |
 | lighting designer | Martin Aronstein |
 | scenic designer | Roy Christopher |
@@ -202,6 +257,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | John Roberdeau, Robert Michael Geisler |
+| Company Manager | Susan Bell |
+| General Manager | Buckley &amp; Urbanski |
+| General Press Representative | Cindy Valk, Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
+| Producer | Douglas Urbanski, James Hansen, Robert A Buckley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | John Roberdeau |
 | company manager | Susan Bell |
@@ -214,6 +275,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Joanne Dalsass |
 | production stage manager | Warren Crane |
 | stage manager | Joanne Dalsass |
 
@@ -225,6 +288,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel | Elizabeth Forsythe Hailey |
+| Produced in Association with | Della Koenig, Sandra Moss, Warren Cowan |
+| Writer | Elizabeth Forsythe Hailey |
 | playwright | Elizabeth Forsythe Hailey |
 | production associate | Karen Leahy |
 | theatre operator | The Messrs Nederlander |
@@ -248,7 +314,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

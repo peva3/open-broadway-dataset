@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Negro Theatre Unit of the Federal Theatre Project of the WPA"
+      person_id: "pbp-negrotheatreunitofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -113,6 +116,7 @@ The Show-Off is a 1924 stage play by George Kelly about a working-class North Ph
 | --- | --- |
 | Opened | 1937-03-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-05-08 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -132,6 +136,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -148,6 +156,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Negro Theatre Unit of the Federal Theatre Project of the WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -162,6 +171,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Kelly |
 | playwright | George Kelly |
 
 ## Box Office

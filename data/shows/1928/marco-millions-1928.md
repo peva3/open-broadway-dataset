@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-01-09"
-  closing: null
+  closing: "1928-06-02"
 counts:
   previews: null
   performances: 92
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1928-01-09"
-      end: null
+      end: "1928-06-02"
       note: null
   pre_broadway:
     flagged: false
@@ -303,6 +303,139 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ghazan, Kaan of Persia; Tedaldo"
+      performer: "Morris Carnovsky"
+      person_id: "81845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Knight Crusader; Chorus"
+      performer: "George Cotton"
+      person_id: "38545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paulo Loredano; Chorus"
+      performer: "John Davis"
+      person_id: "57237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Philip Leigh"
+      person_id: "89771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chu-Yin"
+      performer: "Dudley Digges"
+      person_id: "82681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Corporal; Boatswain; Chorus"
+      performer: "William Edmonson"
+      person_id: "110559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "HH McCollum"
+      person_id: "42799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Buddhist Priest; Chorus"
+      performer: "Eugene Gevsont"
+      person_id: "32358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Romano"
+      person_id: "16910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dervish; An Indian Snake Charmer; Chorus"
+      performer: "John Henry"
+      person_id: "57698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Moslem Priest; Chorus"
+      performer: "Felix Jacoves"
+      person_id: "33622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Buddhist Priest; Christian Traveller"
+      performer: "Philip Leigh"
+      person_id: "89771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Papal Courier; Messenger from Persia; Chorus"
+      performer: "Sanford Meisner"
+      person_id: "98576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Baliol Holloway"
+      person_id: "8089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Confucian Priest; Magian Traveller; Older Ali Brother"
+      performer: "Mark Schweid"
+      person_id: "74796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dominican Monk; A Mahometan Captain of Ghazan's Army; Emissary from Kublai"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Barrat"
+      person_id: "93742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Taoist Priest; Buddhist Traveller; One Ali Brother; Chorus"
+      performer: "Louis Veda"
+      person_id: "69296"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -315,23 +448,56 @@ people:
       role: "musical director"
       name: "Max Weiser"
       person_id: "77434"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Weiser"
+      person_id: "77434"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Emerson Whithorne"
+      person_id: "30563"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Emerson Whithorne"
+      person_id: "30563"
     - department: "direction"
       role: "director (staging)"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "direction"
+      role: "Staging"
       name: "Rouben Mamoulian"
       person_id: "96432"
     - department: "design"
       role: "costume designer"
       name: "Lee Simonson"
       person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lee Simonson"
+      person_id: "65733"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Albert Cowles"
       person_id: "2054"
     - role: "assistant stage manager"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Stage Manager"
+      name: "Albert Cowles"
+      person_id: "2054"
+    - role: "Assistant Stage Manager"
       name: "Cheryl Crawford"
       person_id: "17495"
   orchestra: []
@@ -368,7 +534,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -406,12 +571,13 @@ Marco Millions is a play by Eugene O'Neill about Marco Polo.
 | --- | --- |
 | Opened | 1928-01-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-06-02 |
 | Performances | 92 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -422,11 +588,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Buddhist Priest | Eugene Gevsont |
+| A Buddhist Priest; Chorus | Eugene Gevsont |
+| A Buddhist Priest; Christian Traveller | Philip Leigh |
 | A Confucian Priest | Mark Schweid |
+| A Confucian Priest; Magian Traveller; Older Ali Brother | Mark Schweid |
+| A Corporal; Boatswain; Chorus | William Edmonson |
+| A Dervish; An Indian Snake Charmer; Chorus | John Henry |
+| A Dominican Monk; A Mahometan Captain of Ghazan's Army; Emissary from Kublai | Albert Dekker |
+| A Knight Crusader; Chorus | George Cotton |
 | A Mahometan Captain of Ghazan's Army | Albert Van Dekker |
 | A Moslem Priest | Felix Jacoves |
+| A Moslem Priest; Chorus | Felix Jacoves |
 | A Papal Courier | Sanford Meisner |
+| A Papal Courier; Messenger from Persia; Chorus | Sanford Meisner |
 | A Taoist Priest | Louis Veda |
+| A Taoist Priest; Buddhist Traveller; One Ali Brother; Chorus | Louis Veda |
 | Boatswain | William Edmonson |
 | Chorus | Beryl Wright |
 | Chorus | Vincent Sherman |
@@ -451,15 +627,24 @@ No pre-Broadway engagement recorded.
 | Chorus | Nadine Miles |
 | Christian Traveller | Philip Leigh |
 | Chu-Yin | Dudley Digges |
+| Chu-Yin | Dudley Digges |
 | Donata | Natalie Browning |
+| Ghazan, Kaan of Persia; Tedaldo | Morris Carnovsky |
 | Kublai, the Great Kaan | McKay Morris |
 | Kukachin | Margalo Gillmore |
 | Maffeo | Ernest Cossart |
 | Marco Polo | Alfred Lunt |
 | Nicolo | Henry Travers |
 | Paulo Loredano | John C Davis |
+| Paulo Loredano; Chorus | John Davis |
 | Tedaldo | Morris Carnovsky |
 | The Prostitute | Mary Blair |
+| Unnamed role | Charles Romano |
+| Unnamed role | Albert Dekker |
+| Unnamed role | HH McCollum |
+| Unnamed role | Baliol Holloway |
+| Unnamed role | Philip Leigh |
+| Unnamed role | Robert Barrat |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -467,10 +652,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Emerson Whithorne |
+| Musical Director | Max Weiser |
+| Musical Supervisor | Emerson Whithorne |
 | musical director | Max Weiser |
 | musical supervisor | Emerson Whithorne |
 
@@ -478,24 +670,30 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rouben Mamoulian |
 | director (staging) | Rouben Mamoulian |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lee Simonson |
+| Scenic Design | Lee Simonson |
 | costume designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Cheryl Crawford |
+| Stage Manager | Albert Cowles |
 | assistant stage manager | Cheryl Crawford |
 | stage manager | Albert Cowles |
 
@@ -507,6 +705,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office
@@ -527,7 +726,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

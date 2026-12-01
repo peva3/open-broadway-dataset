@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-04-13"
   opening: "1968-04-25"
   closing: "1968-06-08"
 counts:
-  previews: null
+  previews: 13
   performances: 52
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1968-04-25"
       end: "1968-06-08"
@@ -408,12 +408,184 @@ people:
       start: null
       end: null
       note: null
+    - character: "Apprentice Thief; Ensemble"
+      performer: "Gary Barton"
+      person_id: "37672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cavalier; Ensemble"
+      performer: "Robert Benson"
+      person_id: "93761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cuigy; Ensemble"
+      performer: "Richard Buck"
+      person_id: "92560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cut Purse; A Lute Player; Ensemble"
+      performer: "John Danielle"
+      person_id: "57227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Musketeer; Ensemble"
+      performer: "Ted D'Arms"
+      person_id: "103191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Spanish Officer; Jodelet"
+      performer: "Roger De+Koven"
+      person_id: "95373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apprentice Thief; Child"
+      performer: "Eileen Dolphin"
+      person_id: "28742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Capuchin; Lignière"
+      performer: "Ray Fry"
+      person_id: "91512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Porter; Ensemble"
+      performer: "Robert Haswell"
+      person_id: "94227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apprentice Thief; Child"
+      performer: "Gail Honig"
+      person_id: "37522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thomas A Kelly"
+      person_id: "104325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Urimedonte"
+      performer: "Janet League"
+      person_id: "52895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Pickpocket; Ensemble"
+      performer: "Robert Levine"
+      person_id: "94416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felixerie; Lise"
+      performer: "Winifred Mann"
+      person_id: "111968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxane's Duenna; Sister Claire"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassandace; Ensemble"
+      performer: "Maeve McGuire"
+      person_id: "71603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Citizen's Son"
+      performer: "Donnie Melvin"
+      person_id: "24496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child; Citizen's Son"
+      performer: "Kim Michaels"
+      person_id: "63806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Citizen; Ensemble"
+      performer: "Earl Montgomery"
+      person_id: "26418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Drinker; Ensemble"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brisaille; Ensemble"
+      performer: "Leon Russom"
+      person_id: "66267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bald Fop; Ensemble"
+      performer: "David Vilner"
+      person_id: "22382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barthenoide; Ensemble"
+      performer: "Shirley Jac Wagner"
+      person_id: "99920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carbon de Castel Jaloux; Ensemble"
+      performer: "Ronald Weyand"
+      person_id: "95822"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "William Balcom"
+      person_id: "110217"
+    - department: "music"
+      role: "Incidental Music"
       name: "William Balcom"
       person_id: "110217"
     - department: "design"
@@ -428,14 +600,32 @@ people:
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
       name: "Timothy Ward"
       person_id: "105112"
+    - role: "Production Stage Manager"
+      name: "Tim Ward"
+      person_id: "105009"
   orchestra: []
   replacements: []
 box_office:
@@ -470,7 +660,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -494,7 +683,7 @@ sources:
 
 # Cyrano de Bergerac
 
-*Revival play · opened 25 April 1968 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 25 April 1968 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -507,12 +696,13 @@ The play has been translated and performed many times, and it is responsible for
 | Field | Value |
 | --- | --- |
 | Opened | 1968-04-25 |
-| Previewed from | — |
+| Previewed from | 1968-04-13 |
+| Previews | 13 |
 | Closed | 1968-06-08 |
 | Performances | 52 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -523,21 +713,42 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Capuchin; Lignière | Ray Fry |
 | A Cavalier | Robert Benson |
+| A Cavalier; Ensemble | Robert Benson |
+| A Citizen; Ensemble | Earl Montgomery |
+| A Cut Purse; A Lute Player; Ensemble | John Danielle |
 | A Drinker | Robert Phalen |
+| A Drinker; Ensemble | Robert Phalen |
 | A Musketeer | Ted D'Arms |
+| A Musketeer; Ensemble | Ted D'Arms |
+| A Pickpocket; Ensemble | Robert Levine |
 | A Porter | Robert Haswell |
+| A Porter; Ensemble | Robert Haswell |
 | A Spanish Officer | Roger De+Koven |
+| A Spanish Officer; Jodelet | Roger De+Koven |
 | An Orange Girl | Sasha Von Scherler |
 | Apprentice Thief | Eileen Dolphin |
 | Apprentice Thief | Gail Honig |
+| Apprentice Thief; Child | Eileen Dolphin |
+| Apprentice Thief; Child | Gail Honig |
+| Apprentice Thief; Ensemble | Gary Barton |
+| Bald Fop; Ensemble | David Vilner |
 | Barthenoide | Shirley Jac Wagner |
+| Barthenoide; Ensemble | Shirley Jac Wagner |
 | Brisaille | Leon Russom |
+| Brisaille; Ensemble | Leon Russom |
+| Carbon de Castel Jaloux; Ensemble | Ronald Weyand |
 | Cassandace | Maeve McGuire |
+| Cassandace; Ensemble | Maeve McGuire |
+| Child; Citizen's Son | Donnie Melvin |
+| Child; Citizen's Son | Kim Michaels |
 | Christian De Neuvillette | Dennis Cooney |
 | Citizen's Son | Donnie Melvin |
 | Citizen's Son | Kim Michaels |
+| Cuigy; Ensemble | Richard Buck |
 | Cyrano de Bergerac | Robert Symonds |
+| Ensemble | Thomas A Kelly |
 | Ensemble | Thomas Costello |
 | Ensemble | Tom Atkins |
 | Ensemble | Brent Sutton |
@@ -562,6 +773,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ronald Weyand |
 | Ensemble | Ryan Listman |
 | Ensemble | Sandy Rochelle |
+| Ensemble; Urimedonte | Janet League |
+| Felixerie; Lise | Winifred Mann |
 | Fop | Larry Pine |
 | Le Bret | John Braden |
 | Le Comte de Guiche | Philip Bosco |
@@ -575,6 +788,7 @@ No pre-Broadway engagement recorded.
 | Ragueneau | Joseph Palmieri |
 | Roxane | Suzanne Grossman |
 | Roxane's Duenna | Nancy Marchand |
+| Roxane's Duenna; Sister Claire | Nancy Marchand |
 | Sister Marthe | Blythe Danner |
 | Unnamed role | Ray Fry |
 
@@ -584,10 +798,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | William Balcom |
 | composer (incidental music) | William Balcom |
 
 ## Direction and Choreography
@@ -598,6 +817,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Hart Stearns |
+| Lighting Design | John Gleason |
+| Scenic Design | David Hays |
 | costume designer | James Hart Stearns |
 | lighting designer | John Gleason |
 | scenic designer | David Hays |
@@ -606,12 +828,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Tim Ward |
 | production stage manager | Timothy Ward |
 
 ## Orchestra
@@ -622,6 +846,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | James Forsyth |
+| Swordplay | Albert Cavens |
+| Writer | Edmond Rostand |
 | playwright | Edmond Rostand |
 
 ## Box Office
@@ -642,7 +869,6 @@ Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

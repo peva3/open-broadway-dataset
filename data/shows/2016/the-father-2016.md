@@ -13,8 +13,8 @@ dates:
   opening: "2016-04-14"
   closing: "2016-06-19"
 counts:
-  previews: null
-  performances: 0
+  previews: 25
+  performances: 78
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -72,7 +72,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "André"
+      performer: "Frank Langella"
+      person_id: "35664"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Pierre; Man"
+      performer: "Andrew Hovelson"
+      person_id: "4720"
+      covers: null
+      start: null
+      end: null
+    - character: "André"
+      performer: "Anthony Newfield"
+      person_id: "6221"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne; Laura; Woman"
+      performer: "Pilar Witherspoon"
+      person_id: "pbp-pilarwitherspoon"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -84,6 +109,34 @@ people:
       role: "producer (artistic director, manhattan theatre club)"
       name: "Lynne Meadow"
       person_id: "70508"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Alexander Greenfield"
+      person_id: "2630"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Play Development"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -100,6 +153,42 @@ people:
       role: "scenic designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Porsche McGovern"
+      person_id: "pbp-porschemcgovern"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Patrick LaChance"
+      person_id: "87216"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Elivia Bovenzi"
+      person_id: "pbp-eliviabovenzi"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -107,7 +196,25 @@ people:
     - role: "producer"
       name: "Bath Productions"
       person_id: "103992"
-  crew: []
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "MTC Associate Artistic Producer"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "MTC Line Producer"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
+  crew:
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Stage Manager"
+      name: "Katherine Wallace"
+      person_id: "pbp-katherinewallace"
   orchestra: []
   replacements: []
 box_office:
@@ -234,12 +341,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -269,8 +373,9 @@ sources:
 | --- | --- |
 | Opened | 2016-04-14 |
 | Previewed from | 2016-03-22 |
+| Previews | 25 |
 | Closed | 2016-06-19 |
-| Performances | unknown |
+| Performances | 78 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -285,6 +390,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andre | Frank Langella |
+| André | Frank Langella |
 | Anne | Kathryn Erbe |
 | Laura | Hannah Cabell |
 | Man | Charles Borland |
@@ -295,7 +401,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| André | Anthony Newfield | Understudy/Swing |
+| Anne; Laura; Woman | Pilar Witherspoon | Understudy/Swing |
+| Pierre; Man | Andrew Hovelson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -305,6 +419,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Alexander Greenfield |
+| Director | Doug Hughes |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Play Development | Elizabeth Rothman |
 | director | Doug Hughes |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
 
@@ -312,6 +433,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Elivia Bovenzi, Ryan Park |
+| Assistant Sound Designer | Patrick LaChance |
+| Associate Lighting Designer | Porsche McGovern |
+| Associate Scenic Designer | Jerome Martin |
+| Costume Design | Catherine Zuber |
+| Lighting Design | Donald Holder |
+| Original Music & Sound Design | Fitz Patton |
+| Scenic Design | Scott Pask |
 | costume designer | Catherine Zuber |
 | lighting designer | Donald Holder |
 | original music and sound designer | Fitz Patton |
@@ -321,13 +450,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Caparelliotis Casting, Nancy Piccione |
+| Company Manager | Erin Moeller |
+| General Manager | Florie Seery |
+| General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| MTC Associate Artistic Producer | Stephen M Kaus |
+| MTC Executive Producer | Barry Grove |
+| MTC Line Producer | Nicki Hunter |
+| Producer | Manhattan+Theatre+Club |
 | general manager | Florie Seery |
 | producer | Bath Productions |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | James FitzSimmons |
+| Stage Manager | Katherine Wallace |
 
 ## Orchestra
 
@@ -337,6 +478,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Consultant | Lisa Kopitsky |
+| Illusion Consultant | Jim Steinmeyer |
+| MTC Production | Bethany Weinstein Stewert, Joshua Helman |
+| Original Production | Theatre Royal Bath |
+| Playwright | Florian Zeller |
+| Producing Fund Partner | Andrew Martin Weber |
+| Production Photographer | Joan Marcus |
+| Translated by | Christopher Hampton |
 | illusion consultant | Jim Steinmeyer |
 | playwright | August Strindberg |
 | producing fund partner | Andrew Martin Weber |
@@ -379,14 +528,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

@@ -968,6 +968,356 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Albert Amato"
+      person_id: "1999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Augustina; Corps de Ballet"
+      performer: "Ruby Asquith"
+      person_id: "96709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Virginia Watkins"
+      person_id: "108065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donald Lee"
+      person_id: "24300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bruce Barclay"
+      person_id: "13121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lee Whitney"
+      person_id: "65764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nini; Girl in the Ensemble"
+      performer: "Ruth Clayton"
+      person_id: "97101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mitzi; Girl in the Ensemble"
+      performer: "Nina Dean"
+      person_id: "84912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dreschsler"
+      performer: "Robert Fischer"
+      person_id: "94099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betti; Girl in the Ensemble"
+      performer: "Dorothy Forsyth"
+      person_id: "25082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lili; Girl in the Ensemble"
+      performer: "Frances Hayes"
+      person_id: "34659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wilma Kaye"
+      person_id: "111849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stanley Harrison"
+      person_id: "100888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet; Lottie"
+      performer: "Josephine McKendrick"
+      person_id: "60227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patti Heaton"
+      person_id: "87349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Rabana"
+      person_id: "pbp-rabana"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franzi; Girl in the Ensemble"
+      performer: "Tanya Sanina"
+      person_id: "103066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tini; Girl in the Ensemble"
+      performer: "Diana Walker"
+      person_id: "23328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mali; Girl in the Ensemble"
+      performer: "Sandra Walters"
+      person_id: "98519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruth Vollmer"
+      person_id: "97465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "Bruce Barclay"
+      person_id: "13121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in the Ensemble"
+      performer: "Beulah Blake"
+      person_id: "10889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "Neil Collins"
+      person_id: "84112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "Tom Curley"
+      person_id: "105342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "Eugene DePrussing"
+      person_id: "32338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "Martin Dennis"
+      person_id: "75244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "Jack Donaldson"
+      person_id: "50200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in the Ensemble"
+      performer: "Shirley Dorman"
+      person_id: "99905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "William Douglas"
+      person_id: "110513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in the Ensemble"
+      performer: "Sally Hadley"
+      person_id: "97928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in the Ensemble"
+      performer: "Fay Hope"
+      person_id: "33514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in the Ensemble"
+      performer: "Rosalynd Hutner"
+      person_id: "96004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "David King"
+      person_id: "21920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "Robert Lewis"
+      person_id: "94419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in the Ensemble"
+      performer: "Emily Marsh"
+      person_id: "30741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "Frank Moffa"
+      person_id: "35781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in the Ensemble"
+      performer: "Meg Mundy"
+      person_id: "77944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "Fred Nay"
+      person_id: "36568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in the Ensemble"
+      performer: "Rosalie Norman"
+      person_id: "95957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in the Ensemble"
+      performer: "Mary Rodes"
+      person_id: "76221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "Jim Ryan"
+      person_id: "55547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "Morrie Siegel"
+      person_id: "81838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in the Ensemble"
+      performer: "Madgieo Smylle"
+      person_id: "71469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in the Ensemble"
+      performer: "Eleanora Standish"
+      person_id: "29214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in the Ensemble"
+      performer: "Doris Swanstrom"
+      person_id: "24758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "Ward Tallmon"
+      person_id: "109443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "Gilbert White"
+      person_id: "40515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "William Castle"
+      person_id: "110372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in the Ensemble"
+      performer: "Roger P Williams"
+      person_id: "95441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in the Ensemble"
+      performer: "Marion Winchester"
+      person_id: "74248"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -976,15 +1326,66 @@ people:
       role: "music arranger"
       name: "Frank Tours"
       person_id: "36025"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "EW Korngold"
+      person_id: "26325"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Julius Bittner"
+      person_id: "pbp-juliusbittner"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "G.H. Clutsam"
+      person_id: "pbp-ghclutsam"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Herbert Griffiths"
+      person_id: "pbp-herbertgriffiths"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
       name: "Albertina Rasch"
       person_id: "2325"
     - department: "design"
       role: "lighting designer"
       name: "Hassard Short"
       person_id: "44615"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Doris Zinkeisen"
+      person_id: "24776"
+    - department: "design"
+      role: "Original Costume Designs"
+      name: "Irene Sharaff"
+      person_id: "48549"
+  producers:
+    - role: "Producer"
+      name: "Max Gordon"
+      person_id: "77337"
   crew:
     - role: "stage manager"
       name: "Edward Salpaugh"
@@ -995,6 +1396,24 @@ people:
     - role: "assistant stage manager"
       name: "William Torpey"
       person_id: "111612"
+    - role: "General Stage Manager"
+      name: "Frank Hall"
+      person_id: "35527"
+    - role: "Stage Manager"
+      name: "Edward Salpaugh"
+      person_id: "28269"
+    - role: "Assistant Stage Manager"
+      name: "William Torpey"
+      person_id: "111612"
+    - role: "Assistant Stage Manager"
+      name: "Bernard Hart"
+      person_id: "9612"
+    - role: "Assistant Stage Manager"
+      name: "Pat O'Brien"
+      person_id: "86844"
+    - role: "Assistant Stage Manager"
+      name: "Ward Tallmon"
+      person_id: "109443"
   orchestra: []
   replacements: []
 box_office:
@@ -1068,6 +1487,7 @@ In 1949 impresario Edwin Lester hired Robert Wright and George Forrest to adapt 
 | --- | --- |
 | Opened | 1934-09-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-06-08 |
 | Performances | 298 |
 | Intermissions | 1 |
@@ -1083,33 +1503,52 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Augustina; Corps de Ballet | Ruby Asquith |
 | Betti | Dorothy Forsyth |
+| Betti; Girl in the Ensemble | Dorothy Forsyth |
+| Boy in the Ensemble | Tom Curley |
 | Boy in the Ensemble | Ward Tallman |
+| Boy in the Ensemble | Ward Tallmon |
+| Boy in the Ensemble | William Castle |
+| Boy in the Ensemble | William Douglas |
+| Boy in the Ensemble | Bruce Barclay |
 | Boy in the Ensemble | Castle Williams |
 | Boy in the Ensemble | Al Kacher |
 | Boy in the Ensemble | Albert Amato |
 | Boy in the Ensemble | Dave Sachs |
 | Boy in the Ensemble | David King |
+| Boy in the Ensemble | David King |
 | Boy in the Ensemble | Donald Lee |
+| Boy in the Ensemble | Eugene DePrussing |
 | Boy in the Ensemble | Frank Floyd |
 | Boy in the Ensemble | Frank Leonard |
+| Boy in the Ensemble | Frank Moffa |
+| Boy in the Ensemble | Fred Nay |
 | Boy in the Ensemble | Freeman Bloodgood |
 | Boy in the Ensemble | George Gordon |
+| Boy in the Ensemble | Gilbert White |
 | Boy in the Ensemble | Glenn Darwin |
 | Boy in the Ensemble | Harold Voeth |
 | Boy in the Ensemble | Herbert Goff |
+| Boy in the Ensemble | Jack Donaldson |
 | Boy in the Ensemble | Jerry Moore |
+| Boy in the Ensemble | Jim Ryan |
 | Boy in the Ensemble | "ii" Jim Ryan |
 | Boy in the Ensemble | John Crayton |
 | Boy in the Ensemble | John Fredrick |
 | Boy in the Ensemble | Joseph Olney |
 | Boy in the Ensemble | Leslie Kingdon |
+| Boy in the Ensemble | Martin Dennis |
 | Boy in the Ensemble | Michael J Forbes |
+| Boy in the Ensemble | Morrie Siegel |
+| Boy in the Ensemble | Neil Collins |
 | Boy in the Ensemble | Pat O'Brien |
 | Boy in the Ensemble | Philip Man |
 | Boy in the Ensemble | Robert Lewis |
+| Boy in the Ensemble | Robert Lewis |
 | Boy in the Ensemble | Roderick Deane |
 | Boy in the Ensemble | Roger Carr |
+| Boy in the Ensemble | Roger P Williams |
 | Boy in the Ensemble | Bert Doughty |
 | Captain Boris Androff | Ralph Magelssen |
 | Captain Hal Fredrich | Charles Brokaw |
@@ -1146,9 +1585,12 @@ No pre-Broadway engagement recorded.
 | Corps de Ballet | Patti Heaton |
 | Corps de Ballet | Ruby Asquith |
 | Corps de Ballet | Sharon Lewis |
+| Corps de Ballet | Rabana |
+| Corps de Ballet; Lottie | Josephine McKendrick |
 | Countess Olga Baranskaja | Marie Burke |
 | Dommayer | Solly Ward |
 | Dreschsler | Robert C Fischer |
+| Dreschsler | Robert Fischer |
 | Ebeseder | Dudley Clements |
 | Ensemble | Tanya Sanina |
 | Ensemble | Tom Curley |
@@ -1183,25 +1625,39 @@ No pre-Broadway engagement recorded.
 | Ensemble | Sally Hadley |
 | Ensemble | Shirley Dorman |
 | Franz Ludwig | Charles Romano |
+| Franzi; Girl in the Ensemble | Tanya Sanina |
 | Girl in the Ensemble | Sue Mason |
 | Girl in the Ensemble | Theo Van Tassell |
 | Girl in the Ensemble | Vera Gorska |
 | Girl in the Ensemble | Virda Twiford |
+| Girl in the Ensemble | Beulah Blake |
 | Girl in the Ensemble | Zoel Parenteau |
 | Girl in the Ensemble | Carol Chandler |
 | Girl in the Ensemble | Clarice Cole |
 | Girl in the Ensemble | Constance MacDonald |
+| Girl in the Ensemble | Doris Swanstrom |
+| Girl in the Ensemble | Eleanora Standish |
+| Girl in the Ensemble | Emily Marsh |
 | Girl in the Ensemble | Alice Banks |
+| Girl in the Ensemble | Fay Hope |
 | Girl in the Ensemble | Florence Hurst |
 | Girl in the Ensemble | Gladys Haverty |
 | Girl in the Ensemble | Helen Sada |
 | Girl in the Ensemble | Ingar Hill |
 | Girl in the Ensemble | June Hauger |
+| Girl in the Ensemble | Madgieo Smylle |
+| Girl in the Ensemble | Marion Winchester |
 | Girl in the Ensemble | Mary Francis |
+| Girl in the Ensemble | Mary Rodes |
 | Girl in the Ensemble | May Muth |
+| Girl in the Ensemble | Meg Mundy |
 | Girl in the Ensemble | Nina Verde |
+| Girl in the Ensemble | Rosalie Norman |
+| Girl in the Ensemble | Rosalynd Hutner |
 | Girl in the Ensemble | Ruth Mather |
+| Girl in the Ensemble | Sally Hadley |
 | Girl in the Ensemble | Sandra Walters |
+| Girl in the Ensemble | Shirley Dorman |
 | Greta | Jessie Busley |
 | Gretchen Ludwig | Aphie James |
 | Hans Heindrich | Lew Christensen |
@@ -1213,9 +1669,23 @@ No pre-Broadway engagement recorded.
 | Leopold | Dennis Noble |
 | Lieutenant Carl Boch | Ralph Glover |
 | Lieutenant Ferdinand Holmann | Edgar Allan |
+| Lili; Girl in the Ensemble | Frances Hayes |
+| Mali; Girl in the Ensemble | Sandra Walters |
+| Mitzi; Girl in the Ensemble | Nina Dean |
 | Nini | Ruth Clayton |
+| Nini; Girl in the Ensemble | Ruth Clayton |
 | Paul Heindrich | Harold Christensen |
 | Therese | Marion Claire |
+| Tini; Girl in the Ensemble | Diana Walker |
+| Unnamed role | Stanley Harrison |
+| Unnamed role | Virginia Watkins |
+| Unnamed role | Wilma Kaye |
+| Unnamed role | Bruce Barclay |
+| Unnamed role | Albert Amato |
+| Unnamed role | Donald Lee |
+| Unnamed role | Lee Whitney |
+| Unnamed role | Patti Heaton |
+| Unnamed role | Ruth Vollmer |
 | Wilhelm | Richard Lambart |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -1224,28 +1694,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | EW Korngold, Frank Tours, G.H. Clutsam, Herbert Griffiths, Julius Bittner, Robert Russell Bennett |
 | music arranger | Frank Tours |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Albertina Rasch |
+| Director | Hassard Short |
 | choreographer | Albertina Rasch |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Doris Zinkeisen |
+| Lighting Design | Hassard Short |
+| Original Costume Designs | Irene Sharaff |
+| Scenic Design | Albert R Johnson |
 | lighting designer | Hassard Short |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Ted Goldsmith |
+| General Manager | Ben A Boyar |
+| Press Representative | Howard S Benedict |
+| Producer | Max Gordon |
 | assistant press representative | Ted Goldsmith |
 | general manager | Ben Boyar |
 | press representative | Howard S Benedict |
@@ -1254,6 +1739,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bernard Hart, Pat O'Brien, Ward Tallmon, William Torpey |
+| General Stage Manager | Frank Hall |
+| Stage Manager | Edward Salpaugh |
 | assistant stage manager | William Torpey |
 | general stage manager | Frank Hall |
 | stage manager | Edward Salpaugh |
@@ -1266,6 +1754,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Caswell Garth, Dr. A. M. Willner, Ernst Marischka, Heinz Reichert, Moss Hart |
+| Book based on the libretto | Caswell Garth, Desmond Carter, Dr. A. M. Willner, Ernst Marischka, Heinz Reichert |
+| Conception | Hassard Short |
+| Concert Master | Fredric Fradkin |
+| Dances and Ballet | Albertina Rasch |
+| Lyrics | Desmond Carter |
+| Mechanical Effects | Hassard Short |
+| Music | Johann Strauss Jr., Johann Strauss, Sr. |
+| Music Arrangements | EW Korngold, Frank Tours, G.H. Clutsam, Herbert Griffiths, Julius Bittner, Robert Russell Bennett |
+| Orchestra under the direction of | Frank Tours |
+| Scenic Effects | Hassard Short |
 | conceiver | Hassard Short |
 | concert master | Fredric Fradkin |
 | costumes (original) | Irene Sharaff |

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-09-25"
-  closing: null
+  closing: "1931-09-29"
 counts:
   previews: null
   performances: 5
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Comedy Theatre"
+    - name: "Princess Theatre"
       city: "New York"
       start: "1931-09-25"
-      end: null
+      end: "1931-09-29"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Packy Davis"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,10 +122,17 @@ people:
       role: "director (staging)"
       name: "Jerome Mayer"
       person_id: "54825"
+    - department: "direction"
+      role: "Staging"
+      name: "Jerome Mayer"
+      person_id: "54825"
   producers:
     - role: "producer"
       name: "Inc. Midtown Producers"
       person_id: "79524"
+    - role: "Producer"
+      name: "Midtown Producers, Inc."
+      person_id: "pbp-midtownproducersinc"
   crew: []
   orchestra: []
   replacements: []
@@ -155,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -177,7 +190,7 @@ sources:
 
 # People on the Hill
 
-*Original play · opened 25 September 1931 at the Comedy Theatre, New York*
+*Original play · opened 25 September 1931 at the Princess Theatre, New York*
 
 ## Run
 
@@ -185,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1931-09-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-09-29 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Comedy Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Princess Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -211,12 +225,17 @@ No pre-Broadway engagement recorded.
 | Mr. Milliken | Warren Murray |
 | Packy Davis | Meredith |
 | Packy Davis | Grover Burgess |
+| Packy Davis | Burgess Meredith |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -226,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jerome Mayer |
 | director (staging) | Jerome Mayer |
 
 ## Design
@@ -236,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Midtown Producers, Inc. |
 | producer | Inc. Midtown Producers |
 
 ## Stage Crew
@@ -250,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Torvald Liljencrantz |
 | playwright | Torvald Liljencrantz |
 
 ## Box Office
@@ -270,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

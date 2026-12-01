@@ -53,12 +53,30 @@ people:
       role: "sound designer"
       name: "Joseph Light"
       person_id: "59770"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Denise Stansfield"
+      person_id: "22982"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eric Todd"
+      person_id: "31271"
+    - department: "design"
+      role: "Sound Design"
+      name: "Joseph Light"
+      person_id: "59770"
   producers:
     - role: "producer"
       name: "Skylar Communications"
       person_id: "100405"
+    - role: "Producer"
+      name: "Skylar Communications"
+      person_id: "100405"
   crew:
     - role: "production stage manager"
+      name: "Gary Lanvy"
+      person_id: "37730"
+    - role: "Production Stage Manager"
       name: "Gary Lanvy"
       person_id: "37730"
   orchestra: []
@@ -130,6 +148,7 @@ sources:
 | --- | --- |
 | Opened | 1997-01-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1997-02-01 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -153,6 +172,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -165,6 +188,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Eric Todd |
+| Scenic Design | Denise Stansfield |
+| Sound Design | Joseph Light |
 | lighting designer | Eric Todd |
 | scenic designer | Denise Stansfield |
 | sound designer | Joseph Light |
@@ -173,6 +199,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| General Manager | Marty Hom |
+| Press Representative | Susan Blond, Inc. |
+| Producer | Skylar Communications |
 | advertising | Inc. Serino Coyne |
 | press representative | Inc. Susan Blond |
 | producer | Skylar Communications |
@@ -181,6 +211,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gary Lanvy |
 | production stage manager | Gary Lanvy |
 
 ## Orchestra
@@ -191,6 +222,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Marty Hom |
+| Writer | John Gray |
 | playwright | John Gray |
 | production supervisor | Marty Hom |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-30"
-  closing: null
+  closing: "1928-05-05"
 counts:
   previews: null
   performances: 184
@@ -22,7 +22,7 @@ venues:
     - name: "Hammerstein's Theatre"
       city: "New York"
       start: "1927-11-30"
-      end: null
+      end: "1928-05-05"
       note: null
   pre_broadway:
     flagged: false
@@ -779,6 +779,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "An Old Man of Africa"
+      performer: "Robert Peyton Gibbs"
+      person_id: "94662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dancing Girl"
+      performer: "Kohana"
+      person_id: "pbp-kohana"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anzac"
+      performer: "Cary Grant"
+      person_id: "pbp-carygrant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alexander U. Fine's Russian Art Choir"
+      person_id: "pbp-alexanderufinesrussianartchoir"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harold Desverney"
+      person_id: "43252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Earl"
+      person_id: "pbp-jamesearl"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grace Larue"
+      person_id: "41595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William F Walker"
+      person_id: "110591"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -795,6 +851,10 @@ people:
       role: "associate musical director"
       name: "Mario Agnolucci"
       person_id: "73912"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert P Stothart"
+      person_id: "46684"
     - department: "direction"
       role: "choreographer"
       name: "Dave Bennett"
@@ -803,6 +863,14 @@ people:
       role: "director"
       name: "Reginald Hammerstein"
       person_id: "92043"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Hammerstein"
+      person_id: "92043"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dave Bennett"
+      person_id: "21388"
     - department: "design"
       role: "scenic designer"
       name: "Joseph Urban"
@@ -811,8 +879,19 @@ people:
       role: "costume designer"
       name: "Mark Mooring"
       person_id: "74735"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mark Mooring"
+      person_id: "74735"
   producers:
     - role: "producer"
+      name: "Arthur Hammerstein"
+      person_id: "7048"
+    - role: "Producer"
       name: "Arthur Hammerstein"
       person_id: "7048"
   crew: []
@@ -851,7 +930,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -881,12 +959,13 @@ sources:
 | --- | --- |
 | Opened | 1927-11-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-05-05 |
 | Performances | 184 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Hammerstein's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -897,10 +976,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Dancing Girl | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| A Dancing Girl | Kohana |
 | A Witch Dancer | Jacques Cartier |
 | An Old Man of Africa | Robert Paton Gibbs |
+| An Old Man of Africa | Robert Peyton Gibbs |
 | Ann Milford | Barbara Newberry |
 | Anzac | Archie Leach |
+| Anzac | Cary Grant |
 | Blink Jones | Gil Squires |
 | Captain Eric | Reginald Pasch |
 | Colonel Judson | W Messenger Bellis |
@@ -916,6 +998,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Vladimir Chavdaroff |
 | Ensemble | Vladimir Danieloff |
 | Ensemble | Vsevolad Andrenoff |
+| Ensemble | William F Walker |
 | Ensemble | William McFarland |
 | Ensemble | William Walker |
 | Ensemble | Wilma Roeloff |
@@ -942,9 +1025,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Geraldine Gooding |
 | Ensemble | Alva McGill |
 | Ensemble | Grace La Rue |
+| Ensemble | Grace Larue |
 | Ensemble | H Webster Elkins |
 | Ensemble | Amos Guerrant |
 | Ensemble | Harold Des Verney |
+| Ensemble | Harold Desverney |
 | Ensemble | Helene Chaudaroff |
 | Ensemble | Helene Cunihan |
 | Ensemble | Henry Brown |
@@ -994,6 +1079,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruthena Matson |
 | Ensemble | Saloma Bartolm |
 | Ensemble | Service Bell |
+| Ensemble | Alexander U. Fine's Russian Art Choir |
+| Ensemble | James Earl |
 | Hasmali | Kumar Goshal |
 | Johanna | Nydia D'Arnell |
 | Mombassa Moll | Hazel Drury |
@@ -1010,10 +1097,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Herbert P Stothart |
 | associate musical director | Mario Agnolucci |
 | composer | Herbert P Stothart |
 | musical director | Herbert P Stothart |
@@ -1022,6 +1114,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dave Bennett |
+| Director | Reginald Hammerstein |
 | choreographer | Dave Bennett |
 | director | Reginald Hammerstein |
 
@@ -1029,6 +1123,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mark Mooring |
+| Scenic Design | Joseph Urban |
 | costume designer | Mark Mooring |
 | scenic designer | Joseph Urban |
 
@@ -1036,6 +1132,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Hammerstein |
 | producer | Arthur Hammerstein |
 
 ## Stage Crew
@@ -1050,6 +1147,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Oscar Hammerstein II, Otto Harbach |
+| Lyrics | Oscar Hammerstein II, Otto Harbach |
+| Music | Emmerich Kalman, Herbert P Stothart |
 | bookwriter | Otto Harbach |
 
 ## Box Office
@@ -1070,7 +1170,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

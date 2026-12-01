@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pierre; Registrar"
+      performer: "Hobson Young"
+      person_id: "47107"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -165,10 +172,17 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Jolson Theatre Musical Comedy Company"
+      person_id: "pbp-jolsontheatremusicalcomedycompany"
   crew: []
   orchestra: []
   replacements: []
@@ -234,6 +248,7 @@ sources:
 | --- | --- |
 | Opened | 1930-02-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-03-01 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -262,6 +277,7 @@ No pre-Broadway engagement recorded.
 | Nicholai | Maurice Holland |
 | Paulovitch | Charles Carver |
 | Pelegrin | Ivan Arbuckle |
+| Pierre; Registrar | Hobson Young |
 | Princess Kokozeff | Elizabeth Crandall |
 | Raymond | Carl Dewes |
 | Registrar | Hobson Young |
@@ -272,6 +288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -284,6 +304,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
@@ -294,6 +315,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jolson Theatre Musical Comedy Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -308,6 +330,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dr. A. M. Willner, Robert Bodansky |
+| Book Adaptation | Glen MacDonough |
+| Music | Franz Lehár |
 | bookwriter | Willner Buchbinder |
 | librettist | Glen MacDonough |
 

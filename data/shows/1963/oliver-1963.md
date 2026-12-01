@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1963-01-06"
       end: "1964-11-14"
@@ -345,7 +345,200 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Robin Ramsay"
+      person_id: "95171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Helena Carroll"
+      person_id: "45722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Priolo"
+      person_id: "39261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ronnie Kroll"
+      person_id: "95864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul O'Keefe"
+      person_id: "87883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Londoner"
+      performer: "Barbara Ramsay"
+      person_id: "pbp-barbararamsay"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Eugene Endon"
+      person_id: "32346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Bryant Fraser"
+      person_id: "13324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Bobby Gold"
+      person_id: "12283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Christopher Month"
+      person_id: "18120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Alan Paul"
+      person_id: "1905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Barry Pearl"
+      person_id: "8583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Robbie Reed"
+      person_id: "93647"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nancy; Mrs. Sowerberry"
+      performer: "Rae Allen"
+      person_id: "90908"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Sikes"
+      performer: "Jed Allan"
+      person_id: "54120"
+      covers: null
+      start: null
+      end: null
+    - character: "Noah Claypool; The Artful Dodger"
+      performer: "Johnny Borden"
+      person_id: "58907"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Bumble"
+      performer: "John Call"
+      person_id: "57060"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Corney"
+      performer: "Helena Carroll"
+      person_id: "45722"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver Twist"
+      performer: "Eugene Endon"
+      person_id: "32346"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver Twist"
+      performer: "Randy Gaynes"
+      person_id: "91364"
+      covers: null
+      start: null
+      end: null
+    - character: "Fagin"
+      performer: "Barry Humphries"
+      person_id: "8542"
+      covers: null
+      start: null
+      end: null
+    - character: "Bet; Charlotte Sowerberry"
+      performer: "Lesley Hunt"
+      person_id: "66623"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Grimwig"
+      performer: "John M Kimbro"
+      person_id: "58019"
+      covers: null
+      start: null
+      end: null
+    - character: "Noah Claypool"
+      performer: "Michael Lamont"
+      person_id: "78873"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Brownlow"
+      performer: "Allan Lokos"
+      person_id: "3689"
+      covers: null
+      start: null
+      end: null
+    - character: "Fagin"
+      performer: "Richard Miller"
+      person_id: "92986"
+      covers: null
+      start: null
+      end: null
+    - character: "The Artful Dodger"
+      performer: "George Priolo"
+      person_id: "39261"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Bedwin; Old Sally"
+      performer: "Ruth Ramsey"
+      person_id: "97366"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Sowerberry"
+      performer: "Ray Tudor"
+      person_id: "91638"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy"
+      performer: "Maura K Wedge"
+      person_id: "77051"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -365,12 +558,44 @@ people:
       role: "assistant conductor"
       name: "Skip Redwine"
       person_id: "100388"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Robert McNamee"
+      person_id: "94524"
+    - department: "music"
+      role: "Musical Director"
+      name: "Oscar Kosarin"
+      person_id: "86235"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert McNamee"
+      person_id: "94524"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Skip Redwine"
+      person_id: "100388"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Eric Rogers"
+      person_id: "31238"
     - department: "direction"
       role: "assistant to the director"
       name: "Larry Oaks"
       person_id: "64765"
     - department: "direction"
       role: "director"
+      name: "Peter Coe"
+      person_id: "89070"
+    - department: "direction"
+      role: "Director"
       name: "Peter Coe"
       person_id: "89070"
     - department: "design"
@@ -381,10 +606,28 @@ people:
       role: "scenic designer"
       name: "Sean Kenny"
       person_id: "99145"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Wyckham"
+      person_id: "58866"
   producers:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Donald Albery"
+      person_id: "pbp-donaldalbery"
   crew:
     - role: "stage manager"
       name: "Edward Hastings"
@@ -395,8 +638,105 @@ people:
     - role: "production stage manager"
       name: "Ross Bowman"
       person_id: "96385"
+    - role: "Production Stage Manager"
+      name: "Ross Bowman"
+      person_id: "96385"
+    - role: "Stage Manager"
+      name: "Edward Hastings"
+      person_id: "27958"
+    - role: "Assistant Stage Manager"
+      name: "Moose Peting"
+      person_id: "81770"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joan Lombardo"
+      person_id: "pbp-joanlombardo"
+      character: "Bet"
+    - role: "Replacement Performer"
+      name: "Robin Ramsay"
+      person_id: "95171"
+      character: "Fagin"
+    - role: "Replacement Performer"
+      name: "Terry Robinson"
+      person_id: "103579"
+      character: "Londoner"
+    - role: "Replacement Performer"
+      name: "Howard Ross"
+      person_id: "47525"
+      character: "Londoner"
+    - role: "Replacement Performer"
+      name: "Johnny Borden"
+      person_id: "58907"
+      character: "Londoner"
+    - role: "Replacement Performer"
+      name: "Lucille Cole"
+      person_id: "69863"
+      character: "Londoner"
+    - role: "Replacement Performer"
+      name: "Linda Barrie"
+      person_id: "pbp-lindabarrie"
+      character: "Londoner"
+    - role: "Replacement Performer"
+      name: "Michael Roberts"
+      person_id: "79117"
+      character: "Londoner; Bill Sikes"
+    - role: "Replacement Performer"
+      name: "Ann Tell"
+      person_id: "5443"
+      character: "Londoner; Mrs. Corney; Mrs. Sowerberry"
+    - role: "Replacement Performer"
+      name: "Ruth Maynard"
+      person_id: "97310"
+      character: "Mrs. Sowerberry; Mrs. Sowerberry"
+    - role: "Replacement Performer"
+      name: "Stuart Getz"
+      person_id: "101830"
+      character: "Workhouse Boy / Fagin's Gang"
+    - role: "Replacement Performer"
+      name: "Jackie Perkuhn"
+      person_id: "50828"
+      character: "Workhouse Boy / Fagin's Gang"
+    - role: "Replacement Performer"
+      name: "Jeffrey Neal"
+      person_id: "54331"
+      character: "Workhouse Boy / Fagin's Gang"
+    - role: "Replacement Performer"
+      name: "Bart Larsen"
+      person_id: "8619"
+      character: "Workhouse Boy / Fagin's Gang"
+    - role: "Replacement Performer"
+      name: "Ronnie Kroll"
+      person_id: "95864"
+      character: "Workhouse Boy / Fagin's Gang"
+    - role: "Replacement Performer"
+      name: "Bobbie Bradley"
+      person_id: "pbp-bobbiebradley"
+      character: "Workhouse Boy / Fagin's Gang"
+    - role: "Replacement Performer"
+      name: "Gregg Weir"
+      person_id: "pbp-greggweir"
+      character: "Workhouse Boy / Fagin's Gang"
+    - role: "Replacement Performer"
+      name: "Jimmy Merrill"
+      person_id: "pbp-jimmymerrill"
+      character: "Workhouse Boy / Fagin's Gang"
+    - role: "Replacement Performer"
+      name: "Victor Stiles"
+      person_id: "107247"
+      character: "Workhouse Boy / Fagin's Gang; Oliver Twist"
+    - role: "Replacement Performer"
+      name: "Blaise Morton"
+      person_id: "pbp-blaisemorton"
+      character: "Workhouse Boy / Fagin's Gang; Oliver Twist"
+    - role: "Replacement Performer"
+      name: "Malcolm Taylor"
+      person_id: "71790"
+      character: "Workhouse Boy / Fagin's Gang; The Artful Dodger"
+    - role: "Replacement Performer"
+      name: "Paul Kroll"
+      person_id: "pbp-paulkroll"
+      character: "Workhouse Boy / Fagin's Gang; The Artful Dodger"
 box_office:
   source: null
   first_week: null
@@ -592,11 +932,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -621,7 +959,7 @@ sources:
 
 # Oliver!
 
-*Original musical · opened 06 January 1963 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 06 January 1963 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -635,11 +973,12 @@ Oliver! received thousands of performances in British schools, becoming one of t
 | --- | --- |
 | Opened | 1963-01-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-11-14 |
 | Performances | 774 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -670,6 +1009,7 @@ No pre-Broadway engagement recorded.
 | Londoner | Ray Tudor |
 | Londoner | Richard Miller |
 | Londoner | Ruth Ramsey |
+| Londoner | Barbara Ramsay |
 | Mr. Brownlow | Geoffrey Lumb |
 | Mr. Bumble | Willoughby Goddard |
 | Mr. Sowerberry | Barry Humphries |
@@ -682,11 +1022,23 @@ No pre-Broadway engagement recorded.
 | Old Sally | Ruth Maynard |
 | Oliver Twist | Bruce Prochnik |
 | The Artful Dodger | David Jones |
+| Unnamed role | George Priolo |
+| Unnamed role | Helena Carroll |
+| Unnamed role | Paul O'Keefe |
+| Unnamed role | Robin Ramsay |
+| Unnamed role | Ronnie Kroll |
+| Workhouse Boy / Fagin's Gang | Bobby Gold |
+| Workhouse Boy / Fagin's Gang | Bryant Fraser |
+| Workhouse Boy / Fagin's Gang | Christopher Month |
 | Workhouse Boy / Fagin's Gang | Christopher Votos |
+| Workhouse Boy / Fagin's Gang | Alan Paul |
+| Workhouse Boy / Fagin's Gang | Eugene Endon |
 | Workhouse Boy / Fagin's Gang | George Priolo |
 | Workhouse Boy / Fagin's Gang | Johnny Borden |
+| Workhouse Boy / Fagin's Gang | Barry Pearl |
 | Workhouse Boy / Fagin's Gang | Patrick O'Shaughnessy |
 | Workhouse Boy / Fagin's Gang | Randy Gaynes |
+| Workhouse Boy / Fagin's Gang | Robbie Reed |
 | Workhouse Boy / Fagin's Gang | Sal Lombardo |
 | Workhouse Boy/Fagin's Gang | Bobby Gold |
 | Workhouse Boy/Fagin's Gang | Bryant Fraser |
@@ -700,12 +1052,60 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bet; Charlotte Sowerberry | Lesley Hunt | Understudy/Swing |
+| Bill Sikes | Jed Allan | Understudy/Swing |
+| Dr. Grimwig | John M Kimbro | Understudy/Swing |
+| Fagin | Barry Humphries | Understudy/Swing |
+| Fagin | Richard Miller | Understudy/Swing |
+| Mr. Brownlow | Allan Lokos | Understudy/Swing |
+| Mr. Bumble | John Call | Understudy/Swing |
+| Mr. Sowerberry | Ray Tudor | Understudy/Swing |
+| Mrs. Bedwin; Old Sally | Ruth Ramsey | Understudy/Swing |
+| Mrs. Corney | Helena Carroll | Understudy/Swing |
+| Nancy | Maura K Wedge | Understudy/Swing |
+| Nancy; Mrs. Sowerberry | Rae Allen | Understudy/Swing |
+| Noah Claypool | Michael Lamont | Understudy/Swing |
+| Noah Claypool; The Artful Dodger | Johnny Borden | Understudy/Swing |
+| Oliver Twist | Eugene Endon | Understudy/Swing |
+| Oliver Twist | Randy Gaynes | Understudy/Swing |
+| The Artful Dodger | George Priolo | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bet | Joan Lombardo | Replacement Performer |
+| Fagin | Robin Ramsay | Replacement Performer |
+| Londoner | Terry Robinson | Replacement Performer |
+| Londoner | Howard Ross | Replacement Performer |
+| Londoner | Johnny Borden | Replacement Performer |
+| Londoner | Lucille Cole | Replacement Performer |
+| Londoner | Linda Barrie | Replacement Performer |
+| Londoner; Bill Sikes | Michael Roberts | Replacement Performer |
+| Londoner; Mrs. Corney; Mrs. Sowerberry | Ann Tell | Replacement Performer |
+| Mrs. Sowerberry; Mrs. Sowerberry | Ruth Maynard | Replacement Performer |
+| Workhouse Boy / Fagin's Gang | Stuart Getz | Replacement Performer |
+| Workhouse Boy / Fagin's Gang | Jackie Perkuhn | Replacement Performer |
+| Workhouse Boy / Fagin's Gang | Jeffrey Neal | Replacement Performer |
+| Workhouse Boy / Fagin's Gang | Bart Larsen | Replacement Performer |
+| Workhouse Boy / Fagin's Gang | Ronnie Kroll | Replacement Performer |
+| Workhouse Boy / Fagin's Gang | Bobbie Bradley | Replacement Performer |
+| Workhouse Boy / Fagin's Gang | Gregg Weir | Replacement Performer |
+| Workhouse Boy / Fagin's Gang | Jimmy Merrill | Replacement Performer |
+| Workhouse Boy / Fagin's Gang; Oliver Twist | Victor Stiles | Replacement Performer |
+| Workhouse Boy / Fagin's Gang; Oliver Twist | Blaise Morton | Replacement Performer |
+| Workhouse Boy / Fagin's Gang; The Artful Dodger | Malcolm Taylor | Replacement Performer |
+| Workhouse Boy / Fagin's Gang; The Artful Dodger | Paul Kroll | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Robert McNamee, Skip Redwine |
+| Musical Director | Donald Pippin, Milton Rosenstock, Oscar Kosarin, Robert McNamee |
+| Orchestrator | Eric Rogers |
 | assistant conductor | Skip Redwine |
 | lyricist | Lionel Bart |
 | musical director | Donald Pippin |
@@ -715,6 +1115,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Coe |
 | assistant to the director | Larry Oaks |
 | director | Peter Coe |
 
@@ -722,6 +1123,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sean Kenny |
+| Lighting Design | John Wyckham |
+| Scenic Design | Sean Kenny |
 | lighting designer | John Wyckham |
 | scenic designer | Sean Kenny |
 
@@ -729,6 +1133,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Casting | Alan Shayne, Michael Shurtleff |
+| Company Manager | Richard Highley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Lila Glaser King |
+| Producer | David Merrick, Donald Albery |
 | advertising | Fred Golden |
 | casting | Michael Shurtleff |
 | company manager | Richard Highley |
@@ -741,6 +1152,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Moose Peting |
+| Production Stage Manager | Ross Bowman |
+| Stage Manager | Edward Hastings |
 | assistant stage manager | Moose Peting |
 | production stage manager | Ross Bowman |
 | stage manager | Edward Hastings |
@@ -753,6 +1167,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Schlissel | David Payne |
+| Book | Lionel Bart |
+| Dog Trainer | Howard Finklestein |
+| Freely adapted from <i>Oliver Twist</i> by | Charles Dickens |
+| Lyrics | Lionel Bart |
+| Music | Lionel Bart |
+| Music Contractor | Morris Stonzek |
+| Production Supervisor | Neil C Hartley |
+| Technical Supervisor | Ian Albery |
 | assistant to mr. hartley | Warren Lyons |
 | music contractor | Morris Stonzek |
 | production supervisor | Neil Hartley |
@@ -801,13 +1224,12 @@ The next morning, at Mr. Brownlow's house in Bloomsbury, Mrs. Bedwin, the housek
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

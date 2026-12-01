@@ -129,11 +129,22 @@ people:
       role: "director"
       name: "Henrietta Kiper Morse"
       person_id: "45946"
+    - department: "direction"
+      role: "Director"
+      name: "Benjamin Feiner Jr."
+      person_id: "9393"
+    - department: "direction"
+      role: "Director"
+      name: "Henrietta Kiper Morse"
+      person_id: "45946"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
       name: "Walter Hartwig"
       person_id: "109098"
   crew: []
@@ -201,6 +212,7 @@ sources:
 | --- | --- |
 | Opened | 1930-05-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-06 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -236,6 +248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -244,6 +260,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Benjamin Feiner Jr., Henrietta Kiper Morse |
 | director | Henrietta Kiper Morse |
 
 ## Design
@@ -254,6 +271,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -269,6 +287,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | The Manhattan Little Theatre Club, Inc. |
+| Writer | Benjamin Feiner Jr. |
 | playwright | Benjamin Feiner Jr. |
 
 ## Box Office

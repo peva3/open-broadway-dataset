@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1934-04-02"
       end: "1934-05-26"
@@ -311,21 +311,120 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Lady of the Mikado's Suite"
+      performer: "Caroline Cantlin"
+      person_id: "14903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Clarke"
+      person_id: "35304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Mikado's Bodyguard"
+      performer: "Lloyd Ericson"
+      person_id: "68226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Mikado's Bodyguard"
+      performer: "Thomas Green"
+      person_id: "104493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady of the Mikado's Suite"
+      performer: "Elizabeth Kerr"
+      person_id: "29643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady of the Mikado's Suite"
+      performer: "Charlotte LaRose"
+      person_id: "17334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady of the Mikado's Suite"
+      performer: "Geraldine Olive"
+      person_id: "40001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady of the Mikado's Suite"
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady of the Mikado's Suite"
+      performer: "Doris Snyder"
+      person_id: "24754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Mikado's Bodyguard"
+      performer: "Allan Ware"
+      person_id: "3726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pooh-Bah"
+      performer: "Herbert Waterous"
+      person_id: "82734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Mikado's Bodyguard"
+      performer: "John Willard"
+      person_id: "58836"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Lee Daly"
+      person_id: "65593"
     - department: "design"
       role: "scenic designer"
+      name: "Franklyn Ambrose"
+      person_id: "36210"
+    - department: "design"
+      role: "Scenic Design"
       name: "Franklyn Ambrose"
       person_id: "36210"
   producers:
     - role: "producer"
       name: "SM Chartock"
       person_id: "97708"
+    - role: "Producer"
+      name: "SM Chartock"
+      person_id: "97708"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Frank Moulan"
+      person_id: "35793"
+      character: "Ko-Ko"
 box_office:
   source: null
   first_week: null
@@ -383,7 +482,7 @@ sources:
 
 # The Mikado
 
-*Revival musical · opened 02 April 1934 at the Majestic Theatre (Broadway), New York*
+*Revival musical · opened 02 April 1934 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -396,11 +495,12 @@ The Mikado is the most internationally successful Savoy opera and has been espec
 | --- | --- |
 | Opened | 1934-04-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-05-26 |
 | Performances | 24 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -421,6 +521,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Eleanor Gilmore |
 | Ensemble | Frances Baviello |
 | Ensemble | Francis Clarke |
+| Ensemble | Frank Clarke |
 | Ensemble | Frank Murray |
 | Ensemble | Allan Ware |
 | Ensemble | Geraldine Olive |
@@ -436,6 +537,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Barbara Martsin |
 | Ensemble | Olga Schumacher |
 | Ensemble | Beatrice Pons |
+| Ensemble; Lady of the Mikado's Suite | Caroline Cantlin |
+| Ensemble; Lady of the Mikado's Suite | Charlotte LaRose |
+| Ensemble; Lady of the Mikado's Suite | Doris Snyder |
+| Ensemble; Lady of the Mikado's Suite | Elizabeth Kerr |
+| Ensemble; Lady of the Mikado's Suite | Geraldine Olive |
+| Ensemble; Lady of the Mikado's Suite | Olga Schumacher |
+| Ensemble; The Mikado's Bodyguard | Thomas Green |
+| Ensemble; The Mikado's Bodyguard | Allan Ware |
+| Ensemble; The Mikado's Bodyguard | John Willard |
+| Ensemble; The Mikado's Bodyguard | Lloyd Ericson |
 | Katisha | Vera Ross |
 | Ko-Ko | John Cherry |
 | Lady of the Mikado's Suite | Charlotte La Rose |
@@ -445,6 +556,7 @@ No pre-Broadway engagement recorded.
 | Peep-Bo | Laura Ferguson |
 | Pish-Tush | Allen Waterous |
 | Pitti-Sing | Vivian Hart |
+| Pooh-Bah | Herbert Waterous |
 | Pooh-Bah | Herbert Waterous |
 | The Mikado of Japan | William Danforth |
 | The Mikado's Bodyguard | Thomas Green |
@@ -458,24 +570,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ko-Ko | Frank Moulan | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Lee Daly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Franklyn Ambrose |
 | scenic designer | Franklyn Ambrose |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | SM Chartock |
 | producer | SM Chartock |
 
 ## Stage Crew
@@ -490,6 +612,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | bookwriter | William S Gilbert |
 | librettist | W S Gilbert |
 

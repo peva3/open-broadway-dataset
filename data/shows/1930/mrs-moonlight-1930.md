@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-09-29"
-  closing: null
+  closing: "1931-06-06"
 counts:
   previews: null
   performances: 321
@@ -22,7 +22,7 @@ venues:
     - name: "Charles Hopkins Theatre"
       city: "New York"
       start: "1930-09-29"
-      end: null
+      end: "1931-06-06"
       note: null
   pre_broadway:
     flagged: false
@@ -90,16 +90,30 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Charles Hopkins"
+      person_id: "82668"
     - department: "design"
       role: "production designer"
+      name: "Thomas Farrar"
+      person_id: "104464"
+    - department: "design"
+      role: "Scenic Design"
       name: "Thomas Farrar"
       person_id: "104464"
   producers:
     - role: "producer"
       name: "Charles Hopkins"
       person_id: "16485"
+    - role: "Producer"
+      name: "Charles Hopkins"
+      person_id: "82668"
   crew:
     - role: "stage manager"
+      name: "Guy Standing Jr."
+      person_id: "42381"
+    - role: "Stage Manager"
       name: "Guy Standing Jr."
       person_id: "42381"
   orchestra: []
@@ -137,7 +151,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -166,12 +179,13 @@ sources:
 | --- | --- |
 | Opened | 1930-09-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-06 |
 | Performances | 321 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Charles Hopkins Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -196,24 +210,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Charles Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Thomas Farrar |
 | production designer | Thomas Farrar |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | J Archer Curtis |
+| Press Representative | Frank J Wilstach |
+| Producer | Charles Hopkins |
 | company manager | JA Curtis |
 | press representative | Frank J Wilstach |
 | producer | Charles Hopkins |
@@ -222,6 +246,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Guy Standing Jr. |
 | stage manager | Guy Standing Jr. |
 
 ## Orchestra
@@ -232,6 +257,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Benn W Levy |
 | playwright | Benn W Levy |
 | theatre owner | Winthrop Ames |
 
@@ -253,7 +279,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

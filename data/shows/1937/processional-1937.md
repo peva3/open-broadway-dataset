@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-10-13"
-  closing: null
+  closing: "1937-12-01"
 counts:
   previews: null
   performances: 81
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1937-10-13"
-      end: null
+      end: "1937-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -380,6 +380,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Soldier and Miner"
+      performer: "James T Kelly"
+      person_id: "52199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake Psinkski"
+      performer: "Joseph Kramm"
+      person_id: "59738"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -388,14 +402,25 @@ people:
       role: "director (staging)"
       name: "Lem Ward"
       person_id: "65910"
+    - department: "direction"
+      role: "Staging"
+      name: "Lem Ward"
+      person_id: "65910"
     - department: "design"
       role: "scenic designer"
+      name: "Manuel Essman"
+      person_id: "71914"
+    - department: "design"
+      role: "Scenic Design"
       name: "Manuel Essman"
       person_id: "71914"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -431,7 +456,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -470,12 +494,13 @@ Processional: A Jazz Symphony of American Life (1925) is a four-act modernist co
 | --- | --- |
 | Opened | 1937-10-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-12-01 |
 | Performances | 81 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -494,6 +519,7 @@ No pre-Broadway engagement recorded.
 | Gore | Theodore Gros |
 | Isaac Cohen | S Boonio |
 | Jake Psinkski | Joe Kramm |
+| Jake Psinkski | Joseph Kramm |
 | Joe Green | George Moor |
 | MacCarthy | Eddie Lester |
 | Man in Silk Hat | Clifford Mack |
@@ -512,6 +538,7 @@ No pre-Broadway engagement recorded.
 | Soldier and Miner | George Sinclair |
 | Soldier and Miner | Jack Walters |
 | Soldier and Miner | James Kelly |
+| Soldier and Miner | James T Kelly |
 | Soldier and Miner | John Anderson |
 | Soldier and Miner | Julian Garfield |
 | Soldier and Miner | Leon Colker |
@@ -542,6 +569,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -550,18 +581,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lem Ward |
 | director (staging) | Lem Ward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Manuel Essman |
 | scenic designer | Manuel Essman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Theatre Project of The WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -576,6 +610,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Earl Robinson |
+| Writer | John Howard Lawson |
 | playwright | John Howard Lawson |
 
 ## Box Office
@@ -596,7 +632,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

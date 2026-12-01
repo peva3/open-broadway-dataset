@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-02-19"
   opening: "2010-03-14"
   closing: "2010-04-11"
 counts:
-  previews: null
+  previews: 27
   performances: 33
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2010-03-14"
       end: "2010-04-11"
@@ -65,7 +65,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Tallulah Bankhead"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny; Steve"
+      performer: "Timothy Altmeyer"
+      person_id: "105032"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -77,6 +89,26 @@ people:
       role: "director"
       name: "Rob Ruggiero"
       person_id: "93624"
+    - department: "direction"
+      role: "Director"
+      name: "Rob Ruggiero"
+      person_id: "93624"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Nick Eilerman"
+      person_id: "84662"
+    - department: "direction"
+      role: "Pasadena Playhouse Artistic Director"
+      name: "Sheldon Epps"
+      person_id: "99678"
+    - department: "direction"
+      role: "Pasadena Playhouse Managing Director"
+      name: "Brian Colburn"
+      person_id: "pbp-briancolburn"
+    - department: "direction"
+      role: "Pasadena Playhouse Producing Director"
+      name: "Thomas Ware"
+      person_id: "104806"
     - department: "design"
       role: "scenic designer"
       name: "Adrian W Jones"
@@ -101,6 +133,46 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Adrian W Jones"
+      person_id: "1180"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Michael Hooker"
+      person_id: "78776"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Ann Bartek"
+      person_id: "pbp-annbartek"
+    - department: "design"
+      role: "Assistant to the Sound Designer"
+      name: "Megan Henninger"
+      person_id: "77960"
   producers:
     - role: "producer (world premiere)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -111,6 +183,30 @@ people:
     - role: "producer"
       name: "Lawrence S Toppall"
       person_id: "65381"
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Producer"
+      name: "Tony Cacciotti"
+      person_id: "pbp-tonycacciotti"
+    - role: "Producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "Producer"
+      name: "Bard Theatricals"
+      person_id: "pbp-bardtheatricals"
+    - role: "Producer"
+      name: "Lauren Class Schneider"
+      person_id: "65063"
+    - role: "Producer"
+      name: "Lawrence S Toppall"
+      person_id: "65381"
+    - role: "Associate Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Associate Producer"
+      name: "David Mirvish"
+      person_id: "22070"
   crew:
     - role: "stage manager"
       name: "Ana M Garcia"
@@ -118,6 +214,12 @@ people:
     - role: "production stage manager"
       name: "Bess Marie Glorioso"
       person_id: "10148"
+    - role: "Production Stage Manager"
+      name: "Bess Marie Glorioso"
+      person_id: "10148"
+    - role: "Stage Manager"
+      name: "Ana M Garcia"
+      person_id: "4466"
   orchestra: []
   replacements: []
 box_office:
@@ -203,11 +305,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -234,7 +333,7 @@ sources:
 
 # Looped
 
-*Original play · opened 14 March 2010 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 14 March 2010 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -245,12 +344,13 @@ Looped is a play by Matthew Lombardo about an event surrounding actress Tallulah
 | Field | Value |
 | --- | --- |
 | Opened | 2010-03-14 |
-| Previewed from | — |
+| Previewed from | 2010-02-19 |
+| Previews | 27 |
 | Closed | 2010-04-11 |
 | Performances | 33 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -271,7 +371,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Danny; Steve | Timothy Altmeyer | Understudy/Swing |
+| Tallulah Bankhead | Glynis Bell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -281,6 +388,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Nick Eilerman |
+| Director | Rob Ruggiero |
+| Pasadena Playhouse Artistic Director | Sheldon Epps |
+| Pasadena Playhouse Managing Director | Brian Colburn |
+| Pasadena Playhouse Producing Director | Thomas Ware |
 | assistant director | Nick Eilerman |
 | director | Rob Ruggiero |
 
@@ -288,6 +400,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Scenic Designer | Ann Bartek |
+| Assistant to the Sound Designer | Megan Henninger |
+| Associate Costume Designer | Cathy Parrott |
+| Associate Lighting Designer | Anthony Pearson |
+| Costume Design | William Ivey Long |
+| Lighting Design | Ken Billington |
+| Scenic Design | Adrian W Jones |
+| Sound Design | Michael Hooker, Peter Fitzgerald |
+| Wig Design | Charles G LaPointe |
 | assistant lighting designer | Anthony Pearson |
 | costume designer | William Ivey Long |
 | lighting designer | Ken Billington |
@@ -299,6 +420,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Producer | Barbara Freitag, David Mirvish |
+| Casting | Jay Binder |
+| Company Manager | Judith Drasner |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Press Representative | Chris Boneau, Jackie Green, Michael Strassheim |
+| Producer | Bard Theatricals, Chase Mishkin, Lauren Class Schneider, Lawrence S Toppall, Leonard Soloway, Tony Cacciotti |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | David Mirvish |
 | casting | Jay Binder |
@@ -312,6 +441,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bess Marie Glorioso |
+| Stage Manager | Ana M Garcia |
 | production stage manager | Bess Marie Glorioso |
 | stage manager | Ana M Garcia |
 
@@ -323,6 +454,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Leonard Soloway |
+| Photographer | Carol Rosegg |
+| Playwright | Matthew Lombardo |
+| Production Supervisor | Arthur P Siccardi, Patrick Sullivan |
+| World Premiere Produced at | Pasadena Playhouse |
 | playwright | Matthew Lombardo |
 | production photographer | Carol Rosegg |
 | production supervisor | Patrick Sullivan |
@@ -365,13 +501,9 @@ Based on a real event, Looped takes place in the summer of 1965, when an inebria
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

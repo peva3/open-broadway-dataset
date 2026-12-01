@@ -52,6 +52,12 @@ people:
     - role: "producer"
       name: "Lee Guber"
       person_id: "65622"
+    - role: "Producer"
+      name: "Lee Guber"
+      person_id: "65622"
+    - role: "Producer"
+      name: "Shelly Gross"
+      person_id: "99733"
   crew: []
   orchestra: []
   replacements: []
@@ -117,6 +123,7 @@ sources:
 | --- | --- |
 | Opened | 1986-03-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1986-03-30 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -141,6 +148,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -157,6 +168,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Guber, Shelly Gross |
 | producer | Lee Guber |
 
 ## Stage Crew

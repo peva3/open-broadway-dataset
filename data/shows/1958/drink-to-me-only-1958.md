@@ -18,7 +18,12 @@ counts:
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "54th Street Theatre"
+      city: "New York"
+      start: "1958-10-08"
+      end: "1958-12-13"
+      note: null
   pre_broadway:
     flagged: false
     engagements: []
@@ -151,7 +156,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gregory Wendell"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gregory Wendell; James Porterman"
+      performer: "John Allen"
+      person_id: "56762"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Peter Ullman; Harvey L. Gruber"
+      performer: "Frank Ford"
+      person_id: "35457"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Alexandria; Sandy Wendell"
+      performer: "Leona Noric"
+      person_id: "66319"
+      covers: null
+      start: null
+      end: null
+    - character: "Miles Pringle"
+      performer: "Don Penny"
+      person_id: "24062"
+      covers: null
+      start: null
+      end: null
+    - character: "Stanley Farrington"
+      performer: "Truman Smith"
+      person_id: "106275"
+      covers: null
+      start: null
+      end: null
+    - character: "Joyce Porterman; Vicky Remsen"
+      performer: "Mary Stanton"
+      person_id: "76264"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -159,8 +207,24 @@ people:
       role: "director"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "costume designer"
+      name: "Julia Sze"
+      person_id: "61037"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Costume Design"
       name: "Julia Sze"
       person_id: "61037"
   producers:
@@ -170,10 +234,19 @@ people:
     - role: "producer (in association with)"
       name: "John Robert Lloyd"
       person_id: "58444"
+    - role: "Producer"
+      name: "George Ross"
+      person_id: "39330"
   crew:
     - role: "stage manager"
       name: "Bert Wood"
       person_id: "9941"
+    - role: "Production Stage Manager"
+      name: "Bert Wood"
+      person_id: "9941"
+    - role: "Stage Manager"
+      name: "John Allen"
+      person_id: "56762"
   orchestra: []
   replacements: []
 box_office:
@@ -205,14 +278,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "theatre-unknown"
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -231,7 +300,7 @@ sources:
 
 # Drink to Me Only
 
-*Original play · opened 08 October 1958 at the venue unknown*
+*Original play · opened 08 October 1958 at the 54th Street Theatre, New York*
 
 ## Run
 
@@ -239,11 +308,12 @@ sources:
 | --- | --- |
 | Opened | 1958-10-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-12-13 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | unknown |
+| Broadway theatre | 54th Street Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -258,6 +328,7 @@ No pre-Broadway engagement recorded.
 | Clintock Wheelock | Cameron Prud'homme |
 | Dr. Peter Ullman | Jack Gilford |
 | Gregory Wendell | Beal |
+| Gregory Wendell | Royal Beal |
 | Harvey L. Gruber | Lou Polan |
 | James Porterman | Paul Hartman |
 | Joyce Porterman | Undine Forrest |
@@ -277,7 +348,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Peter Ullman; Harvey L. Gruber | Frank Ford | Understudy/Swing |
+| Gregory Wendell; James Porterman | John Allen | Understudy/Swing |
+| Joyce Porterman; Vicky Remsen | Mary Stanton | Understudy/Swing |
+| Miles Pringle | Don Penny | Understudy/Swing |
+| Princess Alexandria; Sandy Wendell | Leona Noric | Understudy/Swing |
+| Stanley Farrington | Truman Smith | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -287,18 +369,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | director | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Julia Sze |
+| Lighting Design | John Robert Lloyd |
+| Scenic Design | John Robert Lloyd |
 | costume designer | Julia Sze |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | John H. Del Bondio |
+| Press Representative | Madelin Blitzstein |
+| Producer | George Ross |
 | general manager | JH Del Bondio |
 | press representative | Madelin Blitzstein |
 | producer | George Ross |
@@ -308,6 +397,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bert Wood |
+| Stage Manager | John Allen |
 | stage manager | Bert Wood |
 
 ## Orchestra
@@ -318,6 +409,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Abram S Ginnes, Ira Wallach |
+| Produced In Association With | John Robert Lloyd |
 | playwright | Ira Wallach |
 
 ## Box Office
@@ -339,8 +432,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -348,7 +439,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `theatre-unknown`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Larry"
+      performer: "Archer King"
+      person_id: "6444"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,8 +192,15 @@ people:
       role: "director (staging)"
       name: "Charles De Sheim"
       person_id: "16161"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Desheim"
+      person_id: "16170"
   producers:
     - role: "producer"
+      name: "The Acting Company"
+      person_id: "103661"
+    - role: "Producer"
       name: "The Acting Company"
       person_id: "103661"
   crew: []
@@ -254,6 +268,7 @@ sources:
 | --- | --- |
 | Opened | 1939-03-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-03-19 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -280,6 +295,7 @@ No pre-Broadway engagement recorded.
 | Johnson | Charles Mendick |
 | Kendall | Al Jenkins |
 | Kitty Blake | Marguerite Walker |
+| Larry | Archer King |
 | Larry | Archie King |
 | Mary Kendall | Edith Tachna |
 | Matty | John Marlieb |
@@ -297,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -305,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Desheim |
 | director (staging) | Charles De Sheim |
 
 ## Design
@@ -315,6 +336,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Acting Company |
 | producer | The Acting Company |
 
 ## Stage Crew
@@ -329,6 +351,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Stradley |
 | playwright | John Stradley |
 
 ## Box Office

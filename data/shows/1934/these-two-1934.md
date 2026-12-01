@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-05-07"
-  closing: null
+  closing: "1934-05-12"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1934-05-07"
-      end: null
+      end: "1934-05-12"
       note: null
   pre_broadway:
     flagged: false
@@ -87,8 +87,18 @@ people:
       role: "director (staging)"
       name: "A E Matthews"
       person_id: "171"
+    - department: "direction"
+      role: "Staging"
+      name: "A E Matthews"
+      person_id: "171"
   producers:
     - role: "producer"
+      name: "James W Liddle"
+      person_id: "52261"
+    - role: "Producer"
+      name: "Leslie J. Casey"
+      person_id: "pbp-lesliejcasey"
+    - role: "Producer"
       name: "James W Liddle"
       person_id: "52261"
   crew: []
@@ -127,7 +137,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -157,12 +166,13 @@ sources:
 | --- | --- |
 | Opened | 1934-05-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-05-12 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -186,6 +196,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -194,6 +208,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | A E Matthews |
 | director (staging) | A E Matthews |
 
 ## Design
@@ -204,6 +219,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James W Liddle, Leslie J. Casey |
 | producer | James W Liddle |
 
 ## Stage Crew
@@ -218,6 +234,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lionel Hale |
 | playwright | Lionel Hale |
 
 ## Box Office
@@ -238,7 +255,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

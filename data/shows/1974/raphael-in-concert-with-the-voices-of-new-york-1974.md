@@ -42,8 +42,19 @@ people:
       role: "scenic designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jane Reisman"
+      person_id: "52726"
   producers:
     - role: "producer"
+      name: "The Nederlander Organization"
+      person_id: "103852"
+    - role: "Producer"
       name: "The Nederlander Organization"
       person_id: "103852"
   crew: []
@@ -113,6 +124,7 @@ sources:
 | --- | --- |
 | Opened | 1974-12-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1974-12-22 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -132,6 +144,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -144,6 +160,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jane Reisman |
+| Scenic Design | Neil Peter Jampolis |
 | lighting designer | Jane Reisman |
 | scenic designer | Neil Peter Jampolis |
 
@@ -151,6 +169,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Nederlander Organization |
 | producer | The Nederlander Organization |
 
 ## Stage Crew

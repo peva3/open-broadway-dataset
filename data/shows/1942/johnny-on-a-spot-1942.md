@@ -205,6 +205,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Salesman"
+      performer: "John McCauley"
+      person_id: "58096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicky Allen"
+      performer: "Keenan Wynn"
+      person_id: "pbp-keenanwynn"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,12 +227,27 @@ people:
       role: "director"
       name: "Charles MacArthur"
       person_id: "16673"
+    - department: "direction"
+      role: "Director"
+      name: "Charles MacArthur"
+      person_id: "16673"
     - department: "design"
       role: "costume designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "John Shubert"
+      person_id: "58555"
+    - role: "Producer"
       name: "John Shubert"
       person_id: "58555"
   crew: []
@@ -286,6 +315,7 @@ sources:
 | --- | --- |
 | Opened | 1942-01-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-10 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -321,9 +351,11 @@ No pre-Broadway engagement recorded.
 | Mayor Lovett | Charles Olcott |
 | McClure | Arthur Marlowe |
 | Nicky Allen | "i" Keenan Wynn |
+| Nicky Allen | Keenan Wynn |
 | Pearl Lamonte | Dennie Moore |
 | Pepi Pisano | Tito Vuolo |
 | Salesman | Jack McCauley |
+| Salesman | John McCauley |
 | Sergeant of State Troopers | John O'Malley |
 | Warden | Ben Roberts |
 
@@ -333,6 +365,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -341,18 +377,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles MacArthur |
 | director | Charles MacArthur |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | costume designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John Shubert |
 | producer | John Shubert |
 
 ## Stage Crew
@@ -367,6 +407,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On | Alan Lipscott |
+| Based on a Story | Parke Levy |
+| Writer | Charles MacArthur |
 | playwright | Charles MacArthur |
 
 ## Box Office

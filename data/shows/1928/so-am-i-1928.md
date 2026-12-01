@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-01-27"
-  closing: null
+  closing: "1928-02-01"
 counts:
   previews: null
   performances: 27
@@ -22,7 +22,7 @@ venues:
     - name: "Comedy Theatre"
       city: "New York"
       start: "1928-01-27"
-      end: null
+      end: "1928-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -58,6 +58,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Paolina; Peppina"
+      performer: "Louise Carter"
+      person_id: "69385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giovanni Stiradi; Sebastino"
+      performer: "Walter Kingsford"
+      person_id: "109155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elena Stiradi; Francesca"
+      performer: "Betty Linley"
+      person_id: "10699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gino; Roberto"
+      performer: "Vernon Steele"
+      person_id: "107020"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -66,10 +94,20 @@ people:
       role: "director (staging)"
       name: "Marion Gering"
       person_id: "74063"
+    - department: "direction"
+      role: "Staging"
+      name: "Marion Gering"
+      person_id: "74063"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Schiffer"
+      person_id: "pbp-schiffer"
+    - role: "Producer"
+      name: "Shifrin"
+      person_id: "pbp-shifrin"
   crew: []
   orchestra: []
   replacements: []
@@ -105,7 +143,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -150,12 +187,13 @@ So Am I may refer to:
 | --- | --- |
 | Opened | 1928-01-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-02-01 |
 | Performances | 27 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Comedy Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -166,7 +204,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Elena Stiradi | Betty Linley |
+| Elena Stiradi; Francesca | Betty Linley |
 | Gino | Vernon Steele |
+| Gino; Roberto | Vernon Steele |
+| Giovanni Stiradi; Sebastino | Walter Kingsford |
+| Paolina; Peppina | Louise Carter |
 | Peppina | Louise Carter |
 | Sebastino | Walter Kingsford |
 
@@ -176,6 +218,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -184,6 +230,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Marion Gering |
 | director (staging) | Marion Gering |
 
 ## Design
@@ -194,6 +241,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Schiffer, Shifrin |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -208,6 +256,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the Italian) | Camillo Scolari |
+| Writer | C M Selling |
 | playwright | C M Selling |
 
 ## Box Office
@@ -228,7 +278,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

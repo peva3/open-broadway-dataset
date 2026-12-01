@@ -94,12 +94,24 @@ people:
       role: "director"
       name: "Edward Chodorov"
       person_id: "27765"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Chodorov"
+      person_id: "27765"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
       role: "costume designer"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
       name: "Paul Du+Pont"
       person_id: "87569"
   producers:
@@ -109,8 +121,17 @@ people:
     - role: "producer"
       name: "Cheryl Crawford"
       person_id: "17495"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   crew:
     - role: "assistant stage manager"
+      name: "Joseph Sullivan"
+      person_id: "60047"
+    - role: "Stage Manager"
+      name: "Al West"
+      person_id: "pbp-alwest"
+    - role: "Assistant Stage Manager"
       name: "Joseph Sullivan"
       person_id: "60047"
   orchestra: []
@@ -183,6 +204,7 @@ Oh, Men! Oh, Women! is a 1957 American comedy film written, produced and directe
 | --- | --- |
 | Opened | 1953-12-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-11-13 |
 | Performances | 382 |
 | Intermissions | 0 |
@@ -213,6 +235,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,12 +247,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Chodorov |
 | director | Edward Chodorov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | William and Jean Eckart |
 | costume designer | Paul Du+Pont |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -234,6 +263,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Samuel H Schwartz |
+| Press Representative | Ben Washer |
+| Producer | Cheryl Crawford |
 | general manager | Samuel H Schwartz |
 | press representative | Ben Washer |
 | producer | Cheryl Crawford |
@@ -243,6 +275,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joseph Sullivan |
+| Stage Manager | Al West |
 | assistant stage manager | Joseph Sullivan |
 
 ## Orchestra
@@ -253,6 +287,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Eckarts | Ralph Holmes |
+| Produced in association with | Anderson Lawler |
+| Writer | Edward Chodorov |
 | assistant to the eckarts | Ralph Holmes |
 | playwright | Edward Chodorov |
 

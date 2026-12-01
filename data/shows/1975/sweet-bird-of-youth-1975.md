@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-12-26"
   opening: "1975-12-29"
   closing: "1976-02-08"
 counts:
-  previews: null
+  previews: 3
   performances: 48
   intermissions: 0
 runtime_minutes: null
@@ -191,12 +191,77 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Violet"
+      performer: "Linda Giannini"
+      person_id: "pbp-lindagiannini"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Charles; Fly; Hatcher"
+      performer: "Richard Babcock"
+      person_id: "92484"
+      covers: null
+      start: null
+      end: null
+    - character: "Bud; Stuff"
+      performer: "George Bamford"
+      person_id: "38335"
+      covers: null
+      start: null
+      end: null
+    - character: "Chance Wayne"
+      performer: "Christopher Bernau"
+      person_id: "18017"
+      covers: null
+      start: null
+      end: null
+    - character: "Man in Bar"
+      performer: "Dan Hild"
+      person_id: "20662"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Nonnie; Edna; Miss Lucy; Violet"
+      performer: "Bunny Kacher"
+      person_id: "13471"
+      covers: null
+      start: null
+      end: null
+    - character: "Boss Finley"
+      performer: "Richard Kuss"
+      person_id: "92893"
+      covers: null
+      start: null
+      end: null
+    - character: "George Scudder; Heckler; Scotty"
+      performer: "Eric Loeb"
+      person_id: "31195"
+      covers: null
+      start: null
+      end: null
+    - character: "Heavenly Finney; Maid"
+      performer: "Susan Logan"
+      person_id: "102130"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Junior"
+      performer: "Tom Stechschulte"
+      person_id: "105624"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Edwin Sherin"
+      person_id: "28576"
+    - department: "direction"
+      role: "Director"
       name: "Edwin Sherin"
       person_id: "28576"
     - department: "design"
@@ -211,6 +276,18 @@ people:
       role: "costume designer"
       name: "Laura Crow"
       person_id: "64883"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Laura Crow"
+      person_id: "64883"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -221,6 +298,15 @@ people:
     - role: "producer"
       name: "Michael Harvey"
       person_id: "78755"
+    - role: "Producer"
+      name: "Michael Harvey"
+      person_id: "90531"
+    - role: "Producer"
+      name: "Harvey Frand"
+      person_id: "pbp-harveyfrand"
+    - role: "Original Producer"
+      name: "The Kennedy Center Xerox Corporation"
+      person_id: "pbp-thekennedycenterxeroxcorporation"
   crew:
     - role: "stage manager"
       name: "Andrea Wilson"
@@ -228,6 +314,18 @@ people:
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "Stage Manager"
+      name: "Mark Wright"
+      person_id: "74847"
+    - role: "Stage Manager"
+      name: "Andrea Wilson"
+      person_id: "4605"
+    - role: "Stage Manager"
+      name: "Dan Hild"
+      person_id: "20662"
+    - role: "Production Stage Manager"
+      name: "Andrea Wilson"
+      person_id: "4605"
   orchestra: []
   replacements: []
 box_office:
@@ -274,11 +372,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -315,7 +410,8 @@ Sweet Bird of Youth originated around 1956 as two plays: a two-character version
 | Field | Value |
 | --- | --- |
 | Opened | 1975-12-29 |
-| Previewed from | — |
+| Previewed from | 1975-12-26 |
+| Previews | 3 |
 | Closed | 1976-02-08 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -354,12 +450,27 @@ No pre-Broadway engagement recorded.
 | Tom Junior | Matthew Cowles |
 | Trooper | George Bamford |
 | Violet | Linda Martin |
+| Violet | Linda Giannini |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aunt Nonnie; Edna; Miss Lucy; Violet | Bunny Kacher | Understudy/Swing |
+| Boss Finley | Richard Kuss | Understudy/Swing |
+| Bud; Stuff | George Bamford | Understudy/Swing |
+| Chance Wayne | Christopher Bernau | Understudy/Swing |
+| Charles; Fly; Hatcher | Richard Babcock | Understudy/Swing |
+| George Scudder; Heckler; Scotty | Eric Loeb | Understudy/Swing |
+| Heavenly Finney; Maid | Susan Logan | Understudy/Swing |
+| Man in Bar | Dan Hild | Understudy/Swing |
+| Tom Junior | Tom Stechschulte | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -369,12 +480,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin Sherin |
 | director | Edwin Sherin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Laura Crow |
+| Lighting Design | Ken Billington |
+| Scenic Design | Karl Eigsti |
 | costume designer | Laura Crow |
 | lighting designer | Ken Billington |
 | scenic designer | Karl Eigsti |
@@ -383,6 +498,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Great Scott Advertising |
+| Company Manager | Albert Poland |
+| General Manager | Jay Kingwill |
+| General Press Representative | David Powers |
+| Original Producer | The Kennedy Center Xerox Corporation |
+| Producer | Harvey Frand, Michael Harvey |
 | advertising | Great Scott Advertising |
 | company manager | Albert Poland |
 | general manager | Jay Kingwill |
@@ -395,6 +516,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Andrea Wilson |
+| Stage Manager | Andrea Wilson, Dan Hild, Mark Wright |
 | production stage manager | Mark Wright |
 | stage manager | Andrea Wilson |
 
@@ -406,6 +529,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by William Gardner For | Academy Festival Theatre |
+| Produced in Association with | Brooklyn Academy of Music |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 | theatre owner / operator | Alvin Cooperman |
 
@@ -436,14 +562,12 @@ Using Alexandra's car and funds, Chance tries to prove to the town that he is a 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

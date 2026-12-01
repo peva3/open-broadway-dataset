@@ -7,14 +7,14 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "2019-11-03"
   opening: "2019-12-05"
-  closing: null
+  closing: "2021-12-17"
 counts:
   previews: null
-  performances: 0
+  performances: 327
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "2019-12-05"
-      end: null
+      end: "2021-12-17"
       note: null
   pre_broadway:
     flagged: false
@@ -191,7 +191,185 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Frankie Healy"
+      performer: "Celia Rose Gooding"
+      person_id: "pbp-celiarosegooding"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Morgan Dudley"
+      person_id: "pbp-morgandudley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Heidi Blickenstaff"
+      person_id: "44925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Annelise Baker"
+      person_id: "5956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denise; Chorus"
+      performer: "Jane Bruce"
+      person_id: "52493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drug Dealer; Chorus"
+      performer: "John Cardoza"
+      person_id: "57076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phoenix; Chorus; Chorus"
+      performer: "Antonio Cipriano"
+      person_id: "6358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Ken Wulf Clark"
+      person_id: "pbp-kenwulfclark"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jill/Teacher; Chorus"
+      performer: "Laurel Harris"
+      person_id: "65051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew; Chorus"
+      performer: "Logan Hart"
+      person_id: "68278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Chorus"
+      performer: "Max Kumangai"
+      person_id: "77359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtney; Chorus"
+      performer: "Heather Lang"
+      person_id: "44868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Iris Menas"
+      person_id: "pbp-irismenas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pharmacist/Therapist; Chorus"
+      performer: "Nora Schell"
+      person_id: "85218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Kei Tsuruharatani"
+      person_id: "62947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barista; Chorus"
+      performer: "Ebony Williams"
+      person_id: "26513"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Yeman Brown"
+      person_id: "112259"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Steve Healy"
+      performer: "Zach Hess"
+      person_id: "112461"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kelsey Orem"
+      person_id: "63122"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Frankie Healy"
+      performer: "Yana Perrault"
+      person_id: "112221"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Jane Healy; Bella"
+      performer: "Jane Bruce"
+      person_id: "52493"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Jane Healy"
+      performer: "Laurel Harris"
+      person_id: "65051"
+      covers: null
+      start: null
+      end: null
+    - character: "Steve Healy"
+      performer: "Ken Wulf Clark"
+      person_id: "pbp-kenwulfclark"
+      covers: null
+      start: null
+      end: null
+    - character: "Frankie Healy"
+      performer: "Nora Schell"
+      person_id: "85218"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick Healy; Phoenix; Andrew"
+      performer: "John Cardoza"
+      person_id: "57076"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick Healy"
+      performer: "Logan Hart"
+      person_id: "68278"
+      covers: null
+      start: null
+      end: null
+    - character: "Jo"
+      performer: "Iris Menas"
+      person_id: "pbp-irismenas"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -203,6 +381,34 @@ people:
       role: "musical supervisor"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "music"
+      role: "Conductor"
+      name: "Bryan Perri"
+      person_id: "pbp-bryanperri"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Damien Bassman"
+      person_id: "20582"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Music Director"
+      name: "Bryan Perri"
+      person_id: "pbp-bryanperri"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Matthew Doebler"
+      person_id: "pbp-matthewdoebler"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Emily Marshall"
+      person_id: "30742"
     - department: "direction"
       role: "director"
       name: "Diane Paulus"
@@ -211,6 +417,54 @@ people:
       role: "movement director"
       name: "Sidi Larbi Cherkaoui"
       person_id: "100052"
+    - department: "direction"
+      role: "Director"
+      name: "Diane Paulus"
+      person_id: "23403"
+    - department: "direction"
+      role: "Movement Direction and Choreography"
+      name: "Sidi Larbi Cherkaoui"
+      person_id: "100052"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Mia Walker"
+      person_id: "78388"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "abigail jean-baptiste"
+      person_id: "pbp-abigailjeanbaptiste"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Marc Kimelman"
+      person_id: "72016"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Abbey O'Brien"
+      person_id: "518"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Ebony Williams"
+      person_id: "26513"
+    - department: "direction"
+      role: "Intimacy Director"
+      name: "Claire Warden"
+      person_id: "18422"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Victoria Cairl"
+      person_id: "pbp-victoriacairl"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kaycee Swierc"
+      person_id: "pbp-kayceeswierc"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Ebony Williams"
+      person_id: "26513"
+    - department: "direction"
+      role: "Intimacy Director"
+      name: "Cha Ramos"
+      person_id: "pbp-charamos"
     - department: "design"
       role: "costume design"
       name: "Emily Rebholz"
@@ -227,13 +481,327 @@ people:
       role: "scenic design"
       name: "Ricardo Hernandez"
       person_id: "92418"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair, Wig, & Makeup Design"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Claire DeLiso"
+      person_id: "pbp-clairedeliso"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Maruti Evans"
+      person_id: "pbp-marutievans"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarafina Bush"
+      person_id: "pbp-sarafinabush"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Isabelle Coler"
+      person_id: "pbp-isabellecoler"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Chris Thielking"
+      person_id: "pbp-christhielking"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kate McGee"
+      person_id: "pbp-katemcgee"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Brian McMullen"
+      person_id: "pbp-brianmcmullen"
+    - department: "design"
+      role: "Assistant Video Designer"
+      name: "Lacey Erb"
+      person_id: "pbp-laceyerb"
+    - department: "design"
+      role: "Original Video Designer"
+      name: "Finn Ross"
+      person_id: "33771"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Brian Hsieh"
+      person_id: "12875"
+    - department: "design"
+      role: "Associate Hair, Wig, & Makeup Designer"
+      name: "Brittany Hartman"
+      person_id: "13025"
+    - department: "design"
+      role: "Assistant Hair, Wig, & Makeup Designer"
+      name: "Stephanie Tomey"
+      person_id: "pbp-stephanietomey"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Adrienne Clare Wasserman"
+      person_id: "pbp-adrienneclarewasserman"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "María-Cristina Fusté"
+      person_id: "pbp-mariacristinafuste"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Stoli Stolnack"
+      person_id: "pbp-stolistolnack"
+    - department: "design"
+      role: "Associate Hair, Wig, & Makeup Designer"
+      name: "Tony Lauro"
+      person_id: "pbp-tonylauro"
+  producers:
+    - role: "Producer"
+      name: "Vivek J. Tiwary"
+      person_id: "pbp-vivekjtiwary"
+    - role: "Producer"
+      name: "Arvind Ethan David"
+      person_id: "pbp-arvindethandavid"
+    - role: "Producer"
+      name: "Eva Price"
+      person_id: "32660"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Level Forward &amp; Abigail Disney"
+      person_id: "pbp-levelforwardampabigaildisney"
+    - role: "Producer"
+      name: "Geffen Playhouse-Tenenbaum-Feinberg"
+      person_id: "pbp-geffenplayhousetenenbaumfeinberg"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Dean Borell Moravis Silver"
+      person_id: "pbp-deanborellmoravissilver"
+    - role: "Producer"
+      name: "Stephen G. Johnson"
+      person_id: "pbp-stephengjohnson"
+    - role: "Producer"
+      name: "Concord Theatricals"
+      person_id: "pbp-concordtheatricals"
+    - role: "Producer"
+      name: "Bard Theatricals"
+      person_id: "pbp-bardtheatricals"
+    - role: "Producer"
+      name: "M. Kilburg Reedy"
+      person_id: "pbp-mkilburgreedy"
+    - role: "Producer"
+      name: "42nd.Club"
+      person_id: "pbp-42ndclub"
+    - role: "Producer"
+      name: "Betsy Dollinger"
+      person_id: "pbp-betsydollinger"
+    - role: "Producer"
+      name: "Sundowners"
+      person_id: "pbp-sundowners"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Jana Bezdek"
+      person_id: "pbp-janabezdek"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "BSL Partners"
+      person_id: "pbp-bslpartners"
+    - role: "Producer"
+      name: "Burnt Umber Productions"
+      person_id: "13526"
+    - role: "Producer"
+      name: "Jeremiah J. Harris &amp; Darren P. Deverna"
+      person_id: "pbp-jeremiahjharrisampdarrenpdeverna"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Susan Edelstein"
+      person_id: "pbp-susanedelstein"
+    - role: "Producer"
+      name: "FG Productions"
+      person_id: "pbp-fgproductions"
+    - role: "Producer"
+      name: "Sue Gilad &amp; Larry Rogowsky"
+      person_id: "pbp-suegiladamplarryrogowsky"
+    - role: "Producer"
+      name: "Harmonia Holdings/Sophie Qi"
+      person_id: "pbp-harmoniaholdingssophieqi"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Melissa M. Jones and Barbara H. Freitag"
+      person_id: "pbp-melissamjonesandbarbarahfreitag"
+    - role: "Producer"
+      name: "Stephanie Kramer"
+      person_id: "pbp-stephaniekramer"
+    - role: "Producer"
+      name: "Lamplighter Projects"
+      person_id: "pbp-lamplighterprojects"
+    - role: "Producer"
+      name: "Christina Isaly Liceaga"
+      person_id: "pbp-christinaisalyliceaga"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Spencer B. Ross"
+      person_id: "pbp-spencerbross"
+    - role: "Producer"
+      name: "Bellanca Smigel Rutter"
+      person_id: "pbp-bellancasmigelrutter"
+    - role: "Producer"
+      name: "Iris Smith"
+      person_id: "48637"
+    - role: "Producer"
+      name: "Jason Taylor and Sydney Suiter"
+      person_id: "pbp-jasontaylorandsydneysuiter"
+    - role: "Producer"
+      name: "Rachel Weinstein"
+      person_id: "90884"
+    - role: "Producer"
+      name: "W.I.T. Productions/Gabriel Creative Partners"
+      person_id: "pbp-witproductionsgabrielcreativepartners"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "Universal Music Group"
+      person_id: "106437"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
   crew:
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Stage Manager"
+      name: "Jennifer N Rogers"
+      person_id: "54574"
+    - role: "Assistant Stage Manager"
+      name: "Taylor Brennan"
+      person_id: "pbp-taylorbrennan"
+    - role: "Stage Manager"
+      name: "Victoria Navarro"
+      person_id: "pbp-victorianavarro"
+    - role: "Assistant Stage Manager"
+      name: "Alex Eberle"
+      person_id: "pbp-alexeberle"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Bryan Perri"
+      person_id: "pbp-bryanperri"
+      chair: null
+    - instrument: "Drums and Percussion"
+      performer: "Damien Bassman"
+      person_id: "20582"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Alex Nolan"
+      person_id: "pbp-alexnolan"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Eric B Davis"
+      person_id: "31106"
+      chair: null
+    - instrument: "Bass"
+      performer: "Vashon Johnson"
+      person_id: "pbp-vashonjohnson"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Mary Jo Stilp"
+      person_id: "pbp-maryjostilp"
+      chair: null
+    - instrument: "Viola"
+      performer: "Tia Allen"
+      person_id: "pbp-tiaallen"
+      chair: null
+    - instrument: "Cello"
+      performer: "Kristine Kruta"
+      person_id: "pbp-kristinekruta"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Ada Westfall"
+      person_id: "pbp-adawestfall"
+      chair: null
+    - instrument: "Bass"
+      performer: "Alex Smith"
+      person_id: "pbp-alexsmith"
+      chair: null
+    - instrument: "Cello"
+      performer: "Jessica Wang"
+      person_id: "pbp-jessicawang"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Zach Hess"
+      person_id: "112461"
+      character: "Andrew"
+    - role: "Replacement Performer"
+      name: "Runako Campbell"
+      person_id: "pbp-runakocampbell"
+      character: "Barista; Chorus"
+    - role: "Replacement Performer"
+      name: "Annelise Baker"
+      person_id: "5956"
+      character: "Bella"
+    - role: "Replacement Performer"
+      name: "Wren Rivera"
+      person_id: "pbp-wrenrivera"
+      character: "Chorus; Jo"
+    - role: "Replacement Performer"
+      name: "Yana Perrault"
+      person_id: "112221"
+      character: "Chorus; Pharmacist/Therapist"
+    - role: "Replacement Performer"
+      name: "Janine DiVita"
+      person_id: "53020"
+      character: "Jill/Teacher; Chorus; Mary Jane Healy"
+    - role: "Replacement Performer"
+      name: "Veronica Otim"
+      person_id: "pbp-veronicaotim"
+      character: "Pharmacist/Therapist; Chorus; Frankie"
+    - role: "Replacement Performer"
+      name: "Logan Hart"
+      person_id: "68278"
+      character: "Phoenix"
+    - role: "Replacement Performer"
+      name: "Adi Roy"
+      person_id: "pbp-adiroy"
+      character: "Phoenix; Chorus"
+    - role: "Replacement Performer"
+      name: "DeAnne Stewart"
+      person_id: "pbp-deannestewart"
+      character: "Swing; Frankie Healy"
+    - role: "Replacement Performer"
+      name: "Grace Slear"
+      person_id: "pbp-graceslear"
+      character: "Swing; Jo"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-11-03"
@@ -509,7 +1077,7 @@ awards:
     result: "nominated"
     recipient: "Celia Rose Gooding"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-celiarosegooding"
     productions:
       - "Jagged Little Pill"
     production_ids:
@@ -569,7 +1137,7 @@ awards:
     result: "nominated"
     recipient: "Jonathan Deans"
     recipient_type: "person"
-    person_id: null
+    person_id: "59116"
     productions:
       - "Jagged Little Pill"
     production_ids:
@@ -627,12 +1195,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -671,12 +1236,13 @@ The show began previews on Broadway in November 2019, but closed due to the COVI
 | --- | --- |
 | Opened | 2019-12-05 |
 | Previewed from | 2019-11-03 |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | unknown |
+| Closed | 2021-12-17 |
+| Performances | 327 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -686,7 +1252,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Andrew; Chorus | Logan Hart |
+| Barista; Chorus | Ebony Williams |
 | Bella | Kathryn Gallagher |
+| Chorus | Annelise Baker |
+| Chorus | Kei Tsuruharatani |
+| Chorus | Iris Menas |
+| Chorus | Ken Wulf Clark |
+| Courtney; Chorus | Heather Lang |
+| Denise; Chorus | Jane Bruce |
+| Doctor; Chorus | Max Kumangai |
+| Drug Dealer; Chorus | John Cardoza |
 | Ensemble | Yeman Brown |
 | Ensemble | Ebony Williams |
 | Ensemble | Ezra Menas |
@@ -702,24 +1278,64 @@ No pre-Broadway engagement recorded.
 | Ensemble | Max Kumangai |
 | Ensemble | Nora Schell |
 | Frankie Healy | Celia Gooding |
+| Frankie Healy | Celia Rose Gooding |
+| Jill/Teacher; Chorus | Laurel Harris |
 | Jo | Lauren Patten |
 | Mary Jane Healy | Elizabeth Stanley |
 | Nick Healy | Derek Klena |
 | Performer | Yana Perrault |
 | Performer | Zach Hess |
 | Performer | Kelsey Orem |
+| Pharmacist/Therapist; Chorus | Nora Schell |
+| Phoenix; Chorus; Chorus | Antonio Cipriano |
 | Steve Healy | Sean Allan Krill |
+| Unnamed role | Heidi Blickenstaff |
+| Unnamed role | Morgan Dudley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frankie Healy | Nora Schell | Understudy/Swing |
+| Jo | Iris Menas | Understudy/Swing |
+| Mary Jane Healy | Laurel Harris | Understudy/Swing |
+| Mary Jane Healy; Bella | Jane Bruce | Understudy/Swing |
+| Nick Healy | Logan Hart | Understudy/Swing |
+| Nick Healy; Phoenix; Andrew | John Cardoza | Understudy/Swing |
+| Steve Healy | Ken Wulf Clark | Understudy/Swing |
+| Swing | Yeman Brown | Understudy/Swing |
+| Swing | Kelsey Orem | Understudy/Swing |
+| Swing; Frankie Healy | Yana Perrault | Understudy/Swing |
+| Swing; Steve Healy | Zach Hess | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrew | Zach Hess | Replacement Performer |
+| Barista; Chorus | Runako Campbell | Replacement Performer |
+| Bella | Annelise Baker | Replacement Performer |
+| Chorus; Jo | Wren Rivera | Replacement Performer |
+| Chorus; Pharmacist/Therapist | Yana Perrault | Replacement Performer |
+| Jill/Teacher; Chorus; Mary Jane Healy | Janine DiVita | Replacement Performer |
+| Pharmacist/Therapist; Chorus; Frankie | Veronica Otim | Replacement Performer |
+| Phoenix | Logan Hart | Replacement Performer |
+| Phoenix; Chorus | Adi Roy | Replacement Performer |
+| Swing; Frankie Healy | DeAnne Stewart | Replacement Performer |
+| Swing; Jo | Grace Slear | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Damien Bassman |
+| Associate Music Director | Emily Marshall, Matthew Doebler |
+| Conductor | Bryan Perri |
+| Music Director | Bryan Perri |
+| Musical Supervisor | Tom Kitt |
+| Orchestrations | Tom Kitt |
 | composer | Alanis Morissette |
 | musical supervisor | Tom Kitt |
 
@@ -727,6 +1343,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Ebony Williams |
+| Assistant Director | Kaycee Swierc, abigail jean-baptiste |
+| Associate Choreographer | Abbey O'Brien, Ebony Williams, Marc Kimelman |
+| Associate Director | Mia Walker |
+| Director | Diane Paulus |
+| Intimacy Director | Cha Ramos, Claire Warden |
+| Marketing Director | Victoria Cairl |
+| Movement Direction and Choreography | Sidi Larbi Cherkaoui |
 | director | Diane Paulus |
 | movement director | Sidi Larbi Cherkaoui |
 
@@ -734,6 +1358,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Adrienne Clare Wasserman, Isabelle Coler |
+| Assistant Hair, Wig, & Makeup Designer | Stephanie Tomey |
+| Assistant Lighting Designer | Kate McGee, Stoli Stolnack |
+| Assistant Scenic Designer | Maruti Evans |
+| Assistant Video Designer | Lacey Erb |
+| Associate Costume Designer | Sarafina Bush |
+| Associate Hair, Wig, & Makeup Designer | Brittany Hartman, Tony Lauro |
+| Associate Lighting Designer | Chris Thielking, María-Cristina Fusté |
+| Associate Scenic Designer | Claire DeLiso |
+| Associate Sound Designer | Brian Hsieh |
+| Associate Video Designer | Brian McMullen |
+| Costume Design | Emily Rebholz |
+| Hair, Wig, & Makeup Design | J Jared Janas |
+| Lighting Design | Justin Townsend |
+| Original Video Designer | Finn Ross |
+| Scenic Design | Riccardo Hernandez |
+| Sound Design | Jonathan Deans |
 | costume design | Emily Rebholz |
 | lighting design | Justin Townsend |
 | scenic design | Ricardo Hernandez |
@@ -741,22 +1382,59 @@ No understudies, standbys or swings recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | RPM |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Ryan Sweeney |
+| Casting | C12 Casting, Stephen Kopel |
+| Company Manager | Roseanna Sharrow |
+| General Manager | RCI Theatricals |
+| General Press Representative | Vivacity Media Group |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Kelly Wells, Leslie Papa, Macy Sullivan, Maggie Trabucco, Whitney Holden Gore |
+| Producer | 42nd.Club, Arvind Ethan David, BSL Partners, Bard Theatricals, Bellanca Smigel Rutter, Betsy Dollinger, Burnt Umber Productions, Caiola Productions, Christina Isaly Liceaga, Concord Theatricals, Daryl Roth, David Mirvish, Dean Borell Moravis Silver, Eva Price, FG Productions, Geffen Playhouse-Tenenbaum-Feinberg, Harmonia Holdings/Sophie Qi, Independent Presenters Network, Iris Smith, James L Nederlander, Jana Bezdek, Jason Taylor and Sydney Suiter, Jeremiah J. Harris &amp; Darren P. Deverna, John Gore Organization, Jujamcyn Theaters, Lamplighter Projects, Len Blavatnik, Level Forward &amp; Abigail Disney, M. Kilburg Reedy, Melissa M. Jones and Barbara H. Freitag, Rachel Weinstein, Spencer B. Ross, Stephanie Kramer, Stephen G. Johnson, Sue Gilad &amp; Larry Rogowsky, Sundowners, Susan Edelstein, The Araca Group, Universal Music Group, Vivek J. Tiwary, W.I.T. Productions/Gabriel Creative Partners |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alex Eberle, Taylor Brennan |
+| Production Stage Manager | Ira Mont |
+| Stage Manager | Jennifer N Rogers, Victoria Navarro |
 | production stage manager | Ira Mont |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Alex Smith, Vashon Johnson |
+| Cello | Jessica Wang, Kristine Kruta |
+| Concertmaster | Mary Jo Stilp |
+| Drums and Percussion | Damien Bassman |
+| Guitar | Ada Westfall, Alex Nolan, Eric B Davis |
+| Keyboard | Bryan Perri |
+| Keyboard Programmer | Randy Cohen |
+| Viola | Tia Allen |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Michael Farrell &amp; Guy Sigsworth |
+| Arrangements | Tom Kitt |
+| Assistant Dance Captain | Yeman Brown |
+| Book | Diablo Cody |
+| Dance Captain | Kelsey Orem |
+| Dramaturg | Lauren Whitehead, MJ Kaufman, Martine Kei Green-Rogers |
+| Lyrics | Alanis Morissette |
+| Music | Alanis Morissette, Glen Ballard |
+| Music Coordinator | Michael Aarons |
+| Music Preparation | Emily Grishman |
+| Original Production | American Repertory Theater |
+| Production Photographer | Matthew Murphy |
+| Technical Supervision | Hudson Theatrical Associates |
+| Video Design | Lucy Mackinnon |
 | bookwriter | Diablo Cody |
 
 ## Box Office
@@ -810,13 +1488,9 @@ Setting: Connecticut
 
 ## Data Gaps
 
-- No closing date recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1969-05-07"
   opening: "1969-05-10"
   closing: "1969-07-05"
 counts:
-  previews: null
+  previews: 4
   performances: 64
   intermissions: 0
 runtime_minutes: null
@@ -205,12 +205,168 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "James Flavin"
+      person_id: "51518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jan Sterling"
+      person_id: "52432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Alda"
+      person_id: "93680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Conrad Janis"
+      person_id: "19498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jesse White"
+      person_id: "55135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Ford"
+      person_id: "87607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jules Munshin"
+      person_id: "60879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Molly Picon"
+      person_id: "81557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dody Goodman"
+      person_id: "23706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Butterfly McQueen"
+      person_id: "13611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Will Gregory"
+      person_id: "109963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joseph George"
+      person_id: "59614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bob Larkin"
+      person_id: "12065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Desmond"
+      person_id: "87169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Collard"
+      person_id: "50152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Riesel"
+      person_id: "94734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kendall March"
+      person_id: "63259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ed Riley"
+      person_id: "26624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bernie West"
+      person_id: "9801"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Kruger"
+      performer: "Patrick Desmond"
+      person_id: "87169"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter Burns"
+      performer: "Will Gregory"
+      person_id: "109963"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harold J Kennedy"
+      person_id: "43324"
+    - department: "direction"
+      role: "Director"
       name: "Harold J Kennedy"
       person_id: "43324"
     - department: "design"
@@ -221,10 +377,40 @@ people:
       role: "scenic designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Theater 1969"
+      person_id: "pbp-theater1969"
+    - role: "Producer"
+      name: "Jay H Fuchs"
+      person_id: "53283"
+    - role: "Producer"
+      name: "Jerry Schlossberg"
+      person_id: "55018"
+    - role: "Producer"
+      name: "Albert Zuckerman"
+      person_id: "2296"
+    - role: "Associate Producer"
+      name: "Bruce Diamond"
+      person_id: "pbp-brucediamond"
+    - role: "Associate Producer"
+      name: "Fred Menowitz"
+      person_id: "36556"
   crew:
     - role: "assistant stage manager"
       name: "Bruce Blaine"
@@ -232,8 +418,46 @@ people:
     - role: "production stage manager"
       name: "Elissa Lane"
       person_id: "29457"
+    - role: "Production Stage Manager"
+      name: "Elissa Lane"
+      person_id: "29457"
+    - role: "Assistant Stage Manager"
+      name: "Bruce Blaine"
+      person_id: "13128"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Patrick Desmond"
+      person_id: "87169"
+      character: "Bensinger; Mr. Pincus"
+    - role: "Replacement Performer"
+      name: "Joseph George"
+      person_id: "59614"
+      character: "Diamond Louis; Earl Williams; Endicott; Wilson"
+    - role: "Replacement Performer"
+      name: "Ed Riley"
+      person_id: "26624"
+      character: "Hildy Johnson"
+    - role: "Replacement Performer"
+      name: "Helen Noyes"
+      person_id: "45492"
+      character: "Jennie"
+    - role: "Replacement Performer"
+      name: "Jack Collard"
+      person_id: "50152"
+      character: "Kruger; Murphy"
+    - role: "Replacement Performer"
+      name: "Robert Riesel"
+      person_id: "94734"
+      character: "McCue; Schwartz"
+    - role: "Replacement Performer"
+      name: "Dody Goodman"
+      person_id: "23706"
+      character: "Mollie Malloy; Mrs. Grant"
+    - role: "Replacement Performer"
+      name: "Bruce Blaine"
+      person_id: "13128"
+      character: "Sheriff Hartman; The Mayor; Woodenshoes Eichorn"
 box_office:
   source: null
   first_week: null
@@ -263,11 +487,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -301,7 +522,8 @@ The Front Page is a Broadway comedy about newspaper reporters on the police beat
 | Field | Value |
 | --- | --- |
 | Opened | 1969-05-10 |
-| Previewed from | — |
+| Previewed from | 1969-05-07 |
+| Previews | 4 |
 | Closed | 1969-07-05 |
 | Performances | 64 |
 | Intermissions | 0 |
@@ -339,6 +561,26 @@ No pre-Broadway engagement recorded.
 | Sheriff Hartman | Charles White |
 | The Mayor | John McGiver |
 | Tony | Patrick Desmond |
+| Unnamed role | Will Gregory |
+| Unnamed role | Bob Larkin |
+| Unnamed role | Butterfly McQueen |
+| Unnamed role | Conrad Janis |
+| Unnamed role | Dody Goodman |
+| Unnamed role | Ed Riley |
+| Unnamed role | Jack Collard |
+| Unnamed role | James Flavin |
+| Unnamed role | Jan Sterling |
+| Unnamed role | Jesse White |
+| Unnamed role | Joseph George |
+| Unnamed role | Jules Munshin |
+| Unnamed role | Kendall March |
+| Unnamed role | Molly Picon |
+| Unnamed role | Patrick Desmond |
+| Unnamed role | Paul Ford |
+| Unnamed role | Robert Alda |
+| Unnamed role | Robert Riesel |
+| Unnamed role | Bernie West |
+| Unnamed role | Helen Hayes |
 | Walter Burns | Robert Ryan |
 | Wilson | Tom Atkins |
 | Woodenshoes Eichorn | Walter Flanagan |
@@ -347,7 +589,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Kruger | Patrick Desmond | Understudy/Swing |
+| Walter Burns | Will Gregory | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bensinger; Mr. Pincus | Patrick Desmond | Replacement Performer |
+| Diamond Louis; Earl Williams; Endicott; Wilson | Joseph George | Replacement Performer |
+| Hildy Johnson | Ed Riley | Replacement Performer |
+| Jennie | Helen Noyes | Replacement Performer |
+| Kruger; Murphy | Jack Collard | Replacement Performer |
+| McCue; Schwartz | Robert Riesel | Replacement Performer |
+| Mollie Malloy; Mrs. Grant | Dody Goodman | Replacement Performer |
+| Sheriff Hartman; The Mayor; Woodenshoes Eichorn | Bruce Blaine | Replacement Performer |
 
 ## Music
 
@@ -357,12 +615,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold J Kennedy |
 | director | Harold J Kennedy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sara Brook |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Sara Brook |
 | scenic designer | Will Steven Armstrong |
 
@@ -370,6 +632,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate Producer | Bruce Diamond, Fred Menowitz |
+| Company Manager | Oliver W Nicoll |
+| General Manager | George Thorn, Leonard A Mulhern, Michael Goldreyer, Michael Kasdan |
+| General Press Representative | Howard Atlee, John Springer Associates, Louise Weiner |
+| Press Representative | David Roggensack, Stanley F Kamkinsky |
+| Producer | Albert Zuckerman, Jay H Fuchs, Jerry Schlossberg, Theater 1969 |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Oliver W Nicoll |
 | general manager | Michael Kasdan |
@@ -380,6 +649,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bruce Blaine |
+| Production Stage Manager | Elissa Lane |
 | assistant stage manager | Bruce Blaine |
 | production stage manager | Elissa Lane |
 
@@ -391,6 +662,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Roland Mattson |
+| Writer | Ben Hecht, Charles MacArthur |
 | playwright | Charles MacArthur |
 
 ## Box Office
@@ -411,15 +684,13 @@ The play's single set is the dingy press room of Chicago's Criminal Courts Build
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

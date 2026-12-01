@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-11-14"
   opening: "1972-11-30"
   closing: "1972-12-16"
 counts:
-  previews: null
+  previews: 21
   performances: 20
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1972-11-30"
       end: "1972-12-16"
@@ -114,7 +114,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Adam"
+      performer: "Wayne Carson"
+      person_id: "109591"
+      covers: null
+      start: null
+      end: null
+    - character: "Abel"
+      performer: "Dennis Cooley"
+      person_id: "23017"
+      covers: null
+      start: null
+      end: null
+    - character: "God; Lucifer"
+      performer: "Tim Jerome"
+      person_id: "pbp-timjerome"
+      covers: null
+      start: null
+      end: null
+    - character: "Azrael; Cain; Chemuel; Raphael"
+      performer: "Ira Lewis"
+      person_id: "48364"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,8 +146,16 @@ people:
       role: "composer (incidental music)"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "direction"
       role: "director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Director"
       name: "Gerald Freedman"
       person_id: "39870"
     - department: "design"
@@ -138,8 +170,27 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Projection Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hal George"
+      person_id: "42888"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
       name: "Robert Whitehead"
       person_id: "94992"
   crew:
@@ -147,6 +198,12 @@ people:
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
   orchestra: []
@@ -180,11 +237,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -208,7 +262,7 @@ sources:
 
 # The Creation of the World and Other Business
 
-*Original play · opened 30 November 1972 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 30 November 1972 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -219,12 +273,13 @@ The Creation of the World and Other Business is a play by Arthur Miller first pe
 | Field | Value |
 | --- | --- |
 | Opened | 1972-11-30 |
-| Previewed from | — |
+| Previewed from | 1972-11-14 |
+| Previews | 21 |
 | Closed | 1972-12-16 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -252,24 +307,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abel | Dennis Cooley | Understudy/Swing |
+| Adam | Wayne Carson | Understudy/Swing |
+| Azrael; Cain; Chemuel; Raphael | Ira Lewis | Understudy/Swing |
+| God; Lucifer | Tim Jerome | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Gerald Freedman |
 | director | Gerald Freedman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hal George |
+| Lighting Design | Tharon Musser |
+| Projection Design | Boris Aronson |
+| Scenic Design | Boris Aronson |
 | costume designer | Hal George |
 | lighting designer | Tharon Musser |
 | projection designer | Boris Aronson |
@@ -278,6 +348,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | James D Proctor |
+| Producer | Robert Whitehead |
 | press representative | James D Proctor |
 | producer | Robert Whitehead |
 
@@ -285,6 +357,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | Wayne Carson |
 | production stage manager | Frederic de Wilde |
 | stage manager | Wayne Carson |
 
@@ -296,6 +370,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Miller |
 | playwright | Arthur Miller |
 
 ## Box Office
@@ -316,8 +391,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -325,7 +398,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

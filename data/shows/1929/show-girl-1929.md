@@ -667,6 +667,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Anna; Sylvia"
+      performer: "Caryl Bergman"
+      person_id: "15213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bobbie Brodsley"
+      person_id: "12209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Billy Cortez"
+      person_id: "11486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snozzle; Sombre Eyes"
+      performer: "Jimmy Durante"
+      person_id: "55655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Jennie; Ensemble; Estelle"
+      performer: "Althea Heinly"
+      person_id: "4050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deacon; Tony Morato"
+      performer: "Eddie Jackson"
+      person_id: "26758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank; Mr. Wright"
+      performer: "Andy Jochim"
+      person_id: "4875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sunshine; Virginia Witherby"
+      performer: "Barbara Newberry"
+      person_id: "8340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie; Ensemble"
+      performer: "Wanda Stevenson"
+      person_id: "109412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Witherby; Roy Collins"
+      performer: "Calvin Thomas"
+      person_id: "14026"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -687,6 +757,10 @@ people:
       role: "musical director"
       name: "William Daly"
       person_id: "110464"
+    - department: "music"
+      role: "Musical Director"
+      name: "William Daly"
+      person_id: "110464"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bobby Connolly"
@@ -695,6 +769,14 @@ people:
       role: "director (staging)"
       name: "William Anthony McGuire"
       person_id: "110182"
+    - department: "direction"
+      role: "Staging"
+      name: "William Anthony McGuire"
+      person_id: "110182"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Bobby Connolly"
+      person_id: "12262"
     - department: "design"
       role: "costume designer"
       name: "John W Harkrider"
@@ -703,10 +785,25 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
+  producers:
+    - role: "Producer"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Dorothy Stone"
+      person_id: "25420"
+      character: "Dixie Dugan"
 box_office:
   source: null
   first_week: null
@@ -779,6 +876,7 @@ The Broadway production was produced by Florenz Ziegfeld, directed by McGuire, a
 | --- | --- |
 | Opened | 1929-07-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-10-05 |
 | Performances | 111 |
 | Intermissions | 1 |
@@ -795,12 +893,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alvarez Romano | Joseph Macauley |
+| Anna; Sylvia | Caryl Bergman |
 | Aunt Jennie | Althea Heinly |
+| Aunt Jennie; Ensemble; Estelle | Althea Heinly |
 | Bessie | Wanda Stevenson |
+| Bessie; Ensemble | Wanda Stevenson |
 | Bobby | Kathryn Hereford |
 | Captain Robert Adams | Matthew Smith |
 | Colonel Witherby | Calvin Thomas |
+| Colonel Witherby; Roy Collins | Calvin Thomas |
 | Deacon | Eddie Jackson |
+| Deacon; Tony Morato | Eddie Jackson |
 | Denny Kerrigan | Eddie Foy Jr. |
 | Dixie Dugan | Ruby Keeler |
 | Ensemble | Sunny Van |
@@ -814,7 +917,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Virginia Whitmore |
 | Ensemble | Vivian Porter |
 | Ensemble | Billie Cortez |
+| Ensemble | Billy Cortez |
 | Ensemble | Blanche Satchell |
+| Ensemble | Bobbie Brodsley |
 | Ensemble | Bobby Brodsley |
 | Ensemble | Agatha Johann |
 | Ensemble | Caja Eric |
@@ -873,6 +978,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Love |
 | Ensemble | Selma Althan |
 | Frank | Andy Jochim |
+| Frank; Mr. Wright | Andy Jochim |
 | Gypsy | Lew Clayton |
 | Jimmy Doyle | Frank McHugh |
 | John Milton | Austin Fairman |
@@ -881,8 +987,10 @@ No pre-Broadway engagement recorded.
 | Peggy Ritz | Noel Francis |
 | Raquel | Doris Carson |
 | Rudy | Nick Lucas |
+| Snozzle; Sombre Eyes | Jimmy Durante |
 | Sombre Eyes | Jimmy Durante |
 | Steve | Blaine Cordner |
+| Sunshine; Virginia Witherby | Barbara Newberry |
 | Sylvia | Caryl Bergman |
 | Virginia Witherby | Barbara Newberry |
 
@@ -892,10 +1000,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dixie Dugan | Dorothy Stone | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | William Daly |
 | composer | George Gershwin |
 | composer (additional music) | W H Farrell |
 | lyricist | Gus Kahn |
@@ -905,6 +1020,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Bobby Connolly |
+| Staging | William Anthony McGuire |
 | choreographer (musical staging) | Bobby Connolly |
 | director (staging) | William Anthony McGuire |
 
@@ -912,12 +1029,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Harkrider |
+| Scenic Design | Joseph Urban |
 | costume designer | John W Harkrider |
 | scenic designer | Joseph Urban |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Florenz Ziegfeld Jr. |
 
 ## Stage Crew
 
@@ -931,6 +1052,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics | Jimmy Durante, Sidney Skolsky, Thomas Malie, W H Farrell |
+| Additional music | Jimmy Durante, W H Farrell |
+| Ballets | Albertina Rasch |
+| Book | William Anthony McGuire |
+| Featuring Songs | J. Little |
+| From the Novel by | JP McEvoy |
+| Lyrics | Gus Kahn, Ira Gershwin |
+| Music | George Gershwin |
+| Production Supervisor | Florenz Ziegfeld Jr. |
 | bookwriter | William Anthony McGuire |
 | production supervisor | Florenz Ziegfeld Jr. |
 

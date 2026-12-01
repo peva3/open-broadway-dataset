@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-05-02"
-  closing: null
+  closing: "1934-05-03"
 counts:
   previews: null
   performances: 2
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1934-05-02"
-      end: null
+      end: "1934-05-03"
       note: null
   pre_broadway:
     flagged: false
@@ -115,76 +115,42 @@ people:
       role: "director (staging)"
       name: "Kaye Lowe"
       person_id: "62909"
+    - department: "direction"
+      role: "Director"
+      name: "Kaye Lowe"
+      person_id: "62909"
     - department: "design"
       role: "scenic designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
       name: "P Dodd Ackerman"
       person_id: "86450"
   producers:
     - role: "producer"
       name: "Arthur J Beckhard"
       person_id: "7085"
+    - role: "Producer"
+      name: "Arthur Beckhard"
+      person_id: "pbp-arthurbeckhard"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1994-04-03"
-  last_week: "1994-05-29"
-  weeks: 9
-  total_gross: 939918
-  total_attendance: 33728
-  total_performances: 45
-  average_ticket: 27.87
-  average_capacity_pct: 95.1
-  best_week: "1994-05-22"
-  best_week_gross: 120770
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1994-04-03"
-      gross: 73853
-      attendance: 3200
-      capacity_pct: 91.61
-      performances: 0
-    - week: "1994-04-10"
-      gross: 102918
-      attendance: 3645
-      capacity_pct: 91.31
-      performances: 0
-    - week: "1994-04-17"
-      gross: 103178
-      attendance: 3867
-      capacity_pct: 96.87
-      performances: 0
-    - week: "1994-04-24"
-      gross: 98989
-      attendance: 3690
-      capacity_pct: 92.43
-      performances: 5
-    - week: "1994-05-01"
-      gross: 104093
-      attendance: 3822
-      capacity_pct: 95.74
-      performances: 8
-    - week: "1994-05-08"
-      gross: 105169
-      attendance: 3720
-      capacity_pct: 93.19
-      performances: 8
-    - week: "1994-05-15"
-      gross: 111144
-      attendance: 3897
-      capacity_pct: 97.62
-      performances: 8
-    - week: "1994-05-22"
-      gross: 120770
-      attendance: 3992
-      capacity_pct: 100.0
-      performances: 8
-    - week: "1994-05-29"
-      gross: 119804
-      attendance: 3895
-      capacity_pct: 97.57
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Picnic (play)"
   url: "https://en.wikipedia.org/wiki/Picnic_%28play%29"
@@ -201,12 +167,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -224,9 +191,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Picnic
@@ -245,12 +209,13 @@ Picnic was Paul Newman's Broadway debut. An unknown at the time, Newman campaign
 | --- | --- |
 | Opened | 1934-05-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-05-03 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -278,6 +243,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -286,18 +255,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Kaye Lowe |
 | director (staging) | Kaye Lowe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Beckhard |
 | producer | Arthur J Beckhard |
 
 ## Stage Crew
@@ -312,24 +284,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gretchen Damrosch |
 | playwright | Gretchen Damrosch |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 9 |
-| First report | 1994-04-03 |
-| Last report | 1994-05-29 |
-| Total gross | $939,918 |
-| Paid attendance | 33,728 |
-| Reported performances | 45 |
-| Average ticket | $27.87 |
-| Average capacity | 95.1% |
-| Best week | 1994-05-22 · $120,770 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -345,20 +305,19 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Picnic (play)](https://en.wikipedia.org/wiki/Picnic_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

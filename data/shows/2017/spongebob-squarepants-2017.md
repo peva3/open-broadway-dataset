@@ -14,12 +14,12 @@ dates:
   closing: "2018-09-16"
 counts:
   previews: null
-  performances: 0
+  performances: 327
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "2017-12-04"
       end: "2018-09-16"
@@ -212,10 +212,86 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing; Squidward Q. Tentacles"
+      performer: "Alex Gibson"
+      person_id: "2490"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Juliane Godfrey"
+      person_id: "61123"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; SpongeBob SquarePants; Eugene Krabs"
+      performer: "Jesse JP Johnson"
+      person_id: "55107"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Sandy Cheeks"
+      performer: "Brynn Williams"
+      person_id: "13342"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Patrick Star; Eugene Krabs"
+      performer: "Matt Wood"
+      person_id: "76645"
+      covers: null
+      start: null
+      end: null
+    - character: "SpongeBob SquarePants"
+      performer: "Curtis Holbrook"
+      person_id: "20133"
+      covers: null
+      start: null
+      end: null
+    - character: "Patrick Star"
+      performer: "Brian Ray Norris"
+      person_id: "12935"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy Cheeks"
+      performer: "Vasthy Mompoint"
+      person_id: "106747"
+      covers: null
+      start: null
+      end: null
+    - character: "Squidward Q. Tentacles"
+      performer: "JC Schuster"
+      person_id: "50023"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheldon Plankton"
+      performer: "Allan K. Washington"
+      person_id: "pbp-allankwashington"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Julie McBride"
+      person_id: "61218"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Marco Paguia"
+      person_id: "72206"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Music Director"
+      name: "Julie McBride"
+      person_id: "61218"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -224,6 +300,26 @@ people:
       role: "director"
       name: "Tina Landau"
       person_id: "105133"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Kenneth Ferrone"
+      person_id: "pbp-kennethferrone"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Lou Castro"
+      person_id: "68872"
+    - department: "direction"
+      role: "Choreography Consultant"
+      name: "Mark Myars"
+      person_id: "74743"
+    - department: "direction"
+      role: "\"When the Going Gets Tough\" Assistant Choreographer"
+      name: "Jon Rua"
+      person_id: "59062"
     - department: "design"
       role: "hair and wig designer"
       name: "Charles G LaPointe"
@@ -244,6 +340,82 @@ people:
       role: "sound designer"
       name: "Walter Trarbach"
       person_id: "109339"
+    - department: "design"
+      role: "Scenic & Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Projection Design"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Sound Design"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Meredith B. Ries"
+      person_id: "pbp-meredithbries"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patrick M. Johnson"
+      person_id: "pbp-patrickmjohnson"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Barbara Samuels"
+      person_id: "pbp-barbarasamuels"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Ted Boyce-Smith"
+      person_id: "pbp-tedboycesmith"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "David Bengali"
+      person_id: "pbp-davidbengali"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Tracy Cowit"
+      person_id: "pbp-tracycowit"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Samantha Figueroa"
+      person_id: "pbp-samanthafigueroa"
+    - department: "design"
+      role: "Assistant Makeup Designer"
+      name: "Valeria Kole"
+      person_id: "pbp-valeriakole"
   producers:
     - role: "producer"
       name: "Kelp On The Road"
@@ -251,9 +423,155 @@ people:
     - role: "executive producer"
       name: "Susan Vargo"
       person_id: "102215"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Nickelodeon"
+      person_id: "pbp-nickelodeon"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "SonyATV+Music+Publishing"
+      person_id: "100578"
+    - role: "Producer"
+      name: "Kelp On The Road"
+      person_id: "63117"
+    - role: "Executive Producer"
+      name: "Susan Vargo"
+      person_id: "102215"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Julia P Jones"
+      person_id: "61008"
+    - role: "Stage Manager"
+      name: "Matthew Lacey"
+      person_id: "76722"
+    - role: "Assistant Stage Manager"
+      name: "Mary Macleod"
+      person_id: "76042"
+    - role: "Stage Manager"
+      name: "Lizzy Lee"
+      person_id: "pbp-lizzylee"
+    - role: "Assistant Stage Manager"
+      name: "Lizzy Lee"
+      person_id: "pbp-lizzylee"
+    - role: "Stage Manager"
+      name: "Mary Macleod"
+      person_id: "76042"
+    - role: "Assistant Stage Manager"
+      name: "Joe Bowerman"
+      person_id: "56246"
+    - role: "Assistant Stage Manager"
+      name: "Lou Castro"
+      person_id: "68872"
+    - role: "Assistant Stage Manager"
+      name: "David Sugarman"
+      person_id: "22327"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Julie McBride"
+      person_id: "61218"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Marco Paguia"
+      person_id: "72206"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Aaron Heick"
+      person_id: "479"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dave Noland"
+      person_id: "21433"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mike Davis"
+      person_id: "79583"
+      chair: null
+    - instrument: "Drums"
+      performer: "Damien Bassman"
+      person_id: "20582"
+      chair: null
+    - instrument: "Foley Artist/Percussion"
+      performer: "Mike Dobson"
+      person_id: "pbp-mikedobson"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Sean Driscoll"
+      person_id: "pbp-seandriscoll"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Nate Brown"
+      person_id: "83884"
+      chair: null
+    - instrument: "Guitar/Keyboard"
+      performer: "Matt Hinkley"
+      person_id: "76587"
+      chair: null
+    - instrument: "Bass"
+      performer: "Randy Landau"
+      person_id: "91378"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin"
+      performer: "Matthew Lehmann"
+      person_id: "76725"
+      chair: null
+    - instrument: "Viola"
+      performer: "Robert Taylor"
+      person_id: "94883"
+      chair: null
+    - instrument: "Viola"
+      performer: "Orlando Wells"
+      person_id: "86155"
+      chair: null
+    - instrument: "Cello"
+      performer: "Emily Brausa"
+      person_id: "pbp-emilybrausa"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Assistant Keyboard Programmer"
+      performer: "Jeremy King"
+      person_id: "pbp-jeremyking"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Catherine Ricafort"
+      person_id: "15446"
+      character: "Ensemble; Karen the Computer"
+    - role: "Replacement Performer"
+      name: "Brandon Espinoza"
+      person_id: "12649"
+      character: "Ensemble; Patchy the Pirate; Plankton Dancer; Sardine Corps; Sheldon Plankton"
+    - role: "Replacement Performer"
+      name: "Jordan Grubb"
+      person_id: "59255"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Phil Sloves"
+      person_id: "pbp-philsloves"
+      character: "Swing; Eugene Krabs; Patrick Star"
+    - role: "Replacement Performer"
+      name: "Allysa Shorte"
+      person_id: "3906"
+      character: "Swing; Sandy Cheeks"
 box_office:
   source: null
   first_week: null
@@ -463,12 +781,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -492,7 +807,7 @@ sources:
 
 # SpongeBob SquarePants
 
-*Original musical · opened 04 December 2017 at the Palace Theatre (Broadway), New York*
+*Original musical · opened 04 December 2017 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -507,11 +822,12 @@ The musical opened to critical acclaim. With twelve Tony Award nominations, it t
 | --- | --- |
 | Opened | 2017-12-04 |
 | Previewed from | 2017-11-06 |
+| Previews | unknown |
 | Closed | 2018-09-16 |
-| Performances | unknown |
+| Performances | 327 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -553,16 +869,47 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Patrick Star | Brian Ray Norris | Understudy/Swing |
+| Sandy Cheeks | Vasthy Mompoint | Understudy/Swing |
+| Sheldon Plankton | Allan K. Washington | Understudy/Swing |
+| SpongeBob SquarePants | Curtis Holbrook | Understudy/Swing |
+| Squidward Q. Tentacles | JC Schuster | Understudy/Swing |
+| Swing | Juliane Godfrey | Understudy/Swing |
+| Swing; Patrick Star; Eugene Krabs | Matt Wood | Understudy/Swing |
+| Swing; Sandy Cheeks | Brynn Williams | Understudy/Swing |
+| Swing; SpongeBob SquarePants; Eugene Krabs | Jesse JP Johnson | Understudy/Swing |
+| Swing; Squidward Q. Tentacles | Alex Gibson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Karen the Computer | Catherine Ricafort | Replacement Performer |
+| Ensemble; Patchy the Pirate; Plankton Dancer; Sardine Corps; Sheldon Plankton | Brandon Espinoza | Replacement Performer |
+| Swing | Jordan Grubb | Replacement Performer |
+| Swing; Eugene Krabs; Patrick Star | Phil Sloves | Replacement Performer |
+| Swing; Sandy Cheeks | Allysa Shorte | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Conductor | Marco Paguia |
+| Conductor | Julie McBride |
+| Music Director | Julie McBride |
+| Orchestrations | Tom Kitt |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| "When the Going Gets Tough" Assistant Choreographer | Jon Rua |
+| Associate Choreographer | Lou Castro |
+| Associate Director | Kenneth Ferrone |
+| Choreographer | Christopher Gattelli |
+| Choreography Consultant | Mark Myars |
 | choreographer | Christopher Gattelli |
 | director | Tina Landau |
 
@@ -570,6 +917,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Patrick M. Johnson |
+| Assistant Lighting Designer | Barbara Samuels, Ken Elliott |
+| Assistant Makeup Designer | Valeria Kole |
+| Assistant Scenic Designer | Tim McMath |
+| Assistant Sound Designer | Tracy Cowit |
+| Associate Costume Designer | Sarah Laux |
+| Associate Hair Designer | Samantha Figueroa |
+| Associate Lighting Designer | Jake DeGroot |
+| Associate Projection Designer | David Bengali, Ted Boyce-Smith |
+| Associate Scenic Designer | Meredith B. Ries |
+| Associate Sound Designer | Drew Levy |
+| Hair & Wig Design | Charles G LaPointe |
+| Lighting Design | Kevin Adams |
+| Make-Up Design | Joe Dulude II |
+| Projection Design | Peter Nigrini |
+| Scenic & Costume Design | David Zinn |
+| Sound Design | Walter Trarbach |
 | hair and wig designer | Charles G LaPointe |
 | lighting designer | Kevin Adams |
 | projection designer | Peter Nigrini |
@@ -580,6 +944,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising, Marketing & Insights | Serino Coyne |
+| Assistant Company Manager | Justin Gleiberman |
+| Associate Company Manager | Justin Gleiberman |
+| Casting | Patrick Goodwin, Telsey + Company |
+| Company Manager | Penelope Daulton |
+| Executive Producer | Susan Vargo |
+| General Press Representative | Aperture Public Relations |
+| Initial Development Casting | Calleri Casting |
+| Marketing | On the Rialto |
+| Press Representative | Adriana Douzos, Amy Kass, Chris Boneau, Melissa Cohen |
+| Producer | Kelp On The Road, Nickelodeon, SonyATV+Music+Publishing, The Araca Group |
 | casting | Patrick Goodwin |
 | executive producer | Susan Vargo |
 | general manager | 321 Theatrical Management |
@@ -587,16 +962,79 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | David Sugarman, Joe Bowerman, Lizzy Lee, Lou Castro, Mary Macleod |
+| Production Stage Manager | Julia P Jones |
+| Stage Manager | Lizzy Lee, Mary Macleod, Matthew Lacey |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Keyboard Programmer | Jeremy King |
+| Associate Keyboard Programmer | Taylor Williams |
+| Bass | Randy Landau |
+| Cello | Emily Brausa |
+| Concertmaster | Sylvia D'Avanzo |
+| Drums | Damien Bassman |
+| Foley Artist/Percussion | Mike Dobson |
+| Guitar/Keyboard | Matt Hinkley |
+| Guitars | Nate Brown, Sean Driscoll |
+| Keyboard | Julie McBride, Marco Paguia |
+| Keyboard Programmer | Randy Cohen |
+| Reeds | Aaron Heick, Dave Noland |
+| Trombone | Mike Davis |
+| Trumpet | John Chudoba |
+| Viola | Orlando Wells, Robert Taylor |
+| Violin | Katherine Livolsi-Landau, Matthew Lehmann |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Jonathan Coulton |
+| Additional Music | Tom Kitt |
+| Arrangements | Tom Kitt |
+| Assistant Dance Captain | Jesse JP Johnson |
+| BFF | Kyle Matthew Hamilton, Robert Taylor Jr., Vasthy Mompoint |
+| Based on the Series by | Stephen Hillenburg |
+| Book | Kyle Jarrow |
+| Dance Captain | Juliane Godfrey |
+| Electric Skate | Curtis Holbrook, Kyle Matthew Hamilton, L'ogan J'ones |
+| Ensemble | Abby C Smith, Allan K. Washington, Curtis Holbrook, Gaelen Gilliland, JC Schuster, Jai'len Christine Li Josey, Jon Rua, Kelvin Moon Loh, Kyle Matthew Hamilton, L'ogan J'ones, Lauralyn Mcclelland, Oneika Phillips, Robert Taylor Jr., Stephanie Hsu, Vasthy Mompoint |
+| Eugene Krabs | Brian Ray Norris |
+| Foley Design | Mike Dobson |
+| French Narrator | Tom Kenny |
+| Gary | Allan K. Washington |
+| General Management | 321 Theatrical Management |
+| Karen the Computer | Stephanie Hsu |
+| Larry the Lobster | Allan K. Washington |
+| Mrs. Puff | Abby C Smith |
+| Music Coordinator | Michael Aarons, Michael Keller |
+| Music Preparation | Emily Grishman Music Preparation |
+| Music Supervision | Tom Kitt |
+| Musical Production Conceived and Directed by | Tina Landau |
+| Musician | Christina Sajous |
+| Old Man Jenkins | JC Schuster |
+| Original Songs by | Alex Ebert, Cyndi Lauper, Domani, Joe Perry, John Legend, Jonathan Coulton, Lady Antebellum, Lil'C, Panic! At the Disco, Plain White T's, Rob Hyman, Sara Bareilles, Steven Tyler, T. I., The Flaming Lips, They Might be Giants, Yolanda Adams |
+| Patchy the Pirate | Jon Rua |
+| Patrick Star | Danny Skinner |
+| Pearl Krabs | Jai'len Christine Li Josey |
+| Perch Perkins | Kelvin Moon Loh |
+| Plankton Dancer | Jon Rua, Oneika Phillips, Robert Taylor Jr., Vasthy Mompoint |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Buist Bickley |
+| Sandy Cheeks | Lilli Cooper |
+| Sardine Corps | Jon Rua, Lauralyn Mcclelland, Oneika Phillips, Robert Taylor Jr., Vasthy Mompoint |
+| Security Guard | JC Schuster, Vasthy Mompoint |
+| Sheldon Plankton | Wesley Taylor |
+| Songs by | Andy Paley, Brian Eno, David Bowie, Tom Kenny |
+| SpongeBob SquarePants | Ethan Slater |
+| Squidward Q. Tentacles | Gavin Lee |
+| Stunt Captain | Kyle Matthew Hamilton |
+| The Mayor | Gaelen Gilliland |
 | additional lyrics | Jonathan Coulton |
 | book | Kyle Jarrow |
 | co-conceiver | Tina Landau |
@@ -645,14 +1083,12 @@ Patchy again sneaks onstage, telling the audience that pirates are persecuted by
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

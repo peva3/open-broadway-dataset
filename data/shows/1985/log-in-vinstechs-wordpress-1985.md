@@ -173,6 +173,7 @@ sources:
 | --- | --- |
 | Opened | 1985-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1986-06-29 |
 | Performances | 217 |
 | Intermissions | 0 |
@@ -200,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

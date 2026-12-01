@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-04-11"
   opening: "1968-04-23"
   closing: "1968-04-27"
 counts:
-  previews: null
+  previews: 9
   performances: 7
   intermissions: 1
 runtime_minutes: null
@@ -395,7 +395,177 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bathsheba"
+      performer: "Carmen Mathews"
+      person_id: "14632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Na'Ama"
+      performer: "Karen Morrow"
+      person_id: "61817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solomon; Yoni"
+      performer: "Richy Shawn"
+      person_id: "93306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Meir"
+      performer: "Meir Alon"
+      person_id: "77990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruria; Ensemble"
+      performer: "Lynn Archer"
+      person_id: "70403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christopher Callen"
+      person_id: "18034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Al Cohen"
+      person_id: "pbp-alcohen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Officer"
+      performer: "Gordon Cook"
+      person_id: "41260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nicholas Dante"
+      person_id: "84553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ali; Ensemble"
+      performer: "Al De Sio"
+      person_id: "1559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Issac"
+      performer: "John Dorrin"
+      person_id: "57294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lemech"
+      performer: "Ed Ericksen"
+      person_id: "26556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aviva; Ensemble"
+      performer: "Alice Evans"
+      person_id: "3250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stokey Gray"
+      person_id: "101782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambassador; Ensemble"
+      performer: "Nat Horne"
+      person_id: "83725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Jane Houdina"
+      person_id: "75904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mago"
+      performer: "Johnny La Motta"
+      person_id: "58944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aide to Ranor; Ensemble"
+      performer: "Garrett Morris"
+      person_id: "37636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tavern Dancer"
+      performer: "Sally Neal"
+      person_id: "97962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Rachel"
+      performer: "Caryl Tenney"
+      person_id: "15223"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Solomon; Yoni"
+      performer: "Alfred Toigo"
+      person_id: "3067"
+      covers: null
+      start: null
+      end: null
+    - character: "Bathsheba"
+      performer: "Lynn Archer"
+      person_id: "70403"
+      covers: null
+      start: null
+      end: null
+    - character: "Na'Ama"
+      performer: "Alice Evans"
+      person_id: "3250"
+      covers: null
+      start: null
+      end: null
+    - character: "Makedah; Princess Nofrit"
+      performer: "Carol Flemming"
+      person_id: "14717"
+      covers: null
+      start: null
+      end: null
+    - character: "Ranor"
+      performer: "Nat Horne"
+      person_id: "83725"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -419,6 +589,18 @@ people:
       role: "orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gershon Kingsley"
+      person_id: "40131"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Gershon Kingsley"
+      person_id: "40131"
     - department: "direction"
       role: "choreographer"
       name: "Donald McKayle"
@@ -427,6 +609,14 @@ people:
       role: "director"
       name: "Samuel Bunim"
       person_id: "98311"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Benthall"
+      person_id: "78461"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald McKayle"
+      person_id: "24327"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -439,6 +629,18 @@ people:
       role: "scenic designer"
       name: "Rouben Ter Arutunian"
       person_id: "96433"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "associate producer"
       name: "Philip Turk"
@@ -446,6 +648,21 @@ people:
     - role: "producer"
       name: "Solomon Sagall"
       person_id: "100499"
+    - role: "Producer"
+      name: "Zvi Kolitz"
+      person_id: "pbp-zvikolitz"
+    - role: "Producer"
+      name: "Solomon Sagall"
+      person_id: "100499"
+    - role: "Producer"
+      name: "Abe Margolies"
+      person_id: "567"
+    - role: "Associate Producer"
+      name: "Philip Turk"
+      person_id: "89865"
+    - role: "Associate Producer"
+      name: "Kalman Ginzburg"
+      person_id: "pbp-kalmanginzburg"
   crew:
     - role: "stage manager"
       name: "Bert Wood"
@@ -453,6 +670,15 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Norman Shelly"
+      person_id: "85494"
+    - role: "Stage Manager"
+      name: "Bert Wood"
+      person_id: "9941"
   orchestra: []
   replacements: []
 box_office:
@@ -484,11 +710,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -523,7 +746,8 @@ The play was profiled in the William Goldman book The Season: A Candid Look at B
 | Field | Value |
 | --- | --- |
 | Opened | 1968-04-23 |
-| Previewed from | — |
+| Previewed from | 1968-04-11 |
+| Previews | 9 |
 | Closed | 1968-04-27 |
 | Performances | 7 |
 | Intermissions | 1 |
@@ -540,15 +764,23 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aide to Ranor | Garrett Morris |
+| Aide to Ranor; Ensemble | Garrett Morris |
+| Ali; Ensemble | Al De Sio |
 | Ambassador | Nat Horne |
+| Ambassador; Ensemble | Nat Horne |
 | Aviva | Alice Evans |
+| Aviva; Ensemble | Alice Evans |
+| Bathsheba | Carmen Mathews |
 | Ben-Hesed | Paul Reed |
 | Bruria | Lynn Archer |
+| Bruria; Ensemble | Lynn Archer |
+| Ensemble | Stokey Gray |
 | Ensemble | Bruce Wells |
 | Ensemble | Carol Flemming |
 | Ensemble | Carol Manning |
 | Ensemble | Caryl Tenney |
 | Ensemble | Al De Sio |
+| Ensemble | Christopher Callen |
 | Ensemble | Clay Taliaferro |
 | Ensemble | Clifford Allen |
 | Ensemble | Connie Burnett |
@@ -567,18 +799,29 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kyle Weaver |
 | Ensemble | Marsha Hastings |
 | Ensemble | Martha Pollak |
+| Ensemble | Mary Jane Houdina |
 | Ensemble | Meir Alon |
 | Ensemble | Miriam Ehrenberg |
 | Ensemble | Myrna White |
+| Ensemble | Nicholas Dante |
 | Ensemble | Nikolas Dante |
 | Ensemble | Nina Janik |
 | Ensemble | Nina Trasoff |
 | Ensemble | Renee Rose |
 | Ensemble | Rodney Griffin |
 | Ensemble | Sherry Lambert |
+| Ensemble | Al Cohen |
+| Ensemble; Issac | John Dorrin |
+| Ensemble; Lemech | Ed Ericksen |
+| Ensemble; Mago | Johnny La Motta |
+| Ensemble; Meir | Meir Alon |
+| Ensemble; Officer | Gordon Cook |
+| Ensemble; Rachel | Caryl Tenney |
+| Ensemble; Tavern Dancer | Sally Neal |
 | F'htar | Mary Barnett |
 | Issac | John Dorrin |
 | Makedah | Salome Jens |
+| Na'Ama | Karen Morrow |
 | Performer | Stokeley Gray |
 | Performer | Carmen Mathews |
 | Performer | Christopher Callen |
@@ -589,6 +832,7 @@ No pre-Broadway engagement recorded.
 | Princess Nofrit | Barbara Webb |
 | Ranor | Fred Pinkard |
 | Solomon | Alfred Toigo |
+| Solomon; Yoni | Richy Shawn |
 | Tavern Dancer | Sally Neal |
 | Yoel | Kenneth Scott |
 
@@ -596,12 +840,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bathsheba | Lynn Archer | Understudy/Swing |
+| Makedah; Princess Nofrit | Carol Flemming | Understudy/Swing |
+| Na'Ama | Alice Evans | Understudy/Swing |
+| Ranor | Nat Horne | Understudy/Swing |
+| Solomon; Yoni | Alfred Toigo | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Hershy Kay |
+| Musical Director | Gershon Kingsley |
+| Vocal Arrangements | Gershon Kingsley |
 | composer | Ernest Gold |
 | dance music arranger | Dorothea Freitag |
 | lyricist | Anne Croswell |
@@ -612,6 +869,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Donald McKayle |
+| Director | Michael Benthall |
 | choreographer | Donald McKayle |
 | director | Samuel Bunim |
 
@@ -619,6 +878,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Rouben Ter Arutunian |
 | costume designer | Jane Greenwood |
 | lighting designer | Martin Aronstein |
 | scenic designer | Rouben Ter Arutunian |
@@ -627,6 +889,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Kalman Ginzburg, Philip Turk |
+| Company Manager | Oscar Berlin |
+| General Manager | Al Goldin |
+| Press Representative | Carl Samrock, Cheryl Sue Dolby, Max Eisen |
+| Producer | Abe Margolies, Solomon Sagall, Zvi Kolitz |
 | associate producer | Philip Turk |
 | press representative | Max Eisen |
 | producer | Solomon Sagall |
@@ -635,6 +902,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Bert Wood, Norman Shelly |
 | production stage manager | Mortimer Halpern |
 | stage manager | Bert Wood |
 
@@ -646,6 +915,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play "King Solomon and the Cobbler" by | Sammy Gronemann |
+| Book | Anne Croswell, Dan Almagor |
+| Dance Arrangements | Dorothea Freitag |
+| Lyrics | Anne Croswell |
+| Music | Ernest Gold |
+| Special Material | Bill Weeden, David Finkle |
 | bookwriter | Erich Segal |
 | source material (based on play) | Sammy Gronemann |
 
@@ -667,15 +942,13 @@ King Solomon and a lookalike peddler change places for the day.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

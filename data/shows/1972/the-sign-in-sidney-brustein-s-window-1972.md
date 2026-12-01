@@ -7,13 +7,13 @@ aliases: []
 show_type: null
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-01-17"
   opening: "1972-01-26"
-  closing: null
+  closing: "1972-01-29"
 counts:
-  previews: null
+  previews: 9
   performances: 5
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1972-01-26"
-      end: null
+      end: "1972-01-29"
       note: null
   pre_broadway:
     flagged: false
@@ -142,7 +142,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Alton Scales; David Ragin"
+      performer: "Gus Fleming"
+      person_id: "42181"
+      covers: null
+      start: null
+      end: null
+    - character: "Sidney Brustein"
+      performer: "Mark Gordon"
+      person_id: "74640"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria Parodus; Iris Parodus Brustein"
+      performer: "Kay Tornborgh"
+      person_id: "62893"
+      covers: null
+      start: null
+      end: null
+    - character: "Max; Wally O'Hara"
+      performer: "Walt Wanderman"
+      person_id: "108899"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -154,10 +178,26 @@ people:
       role: "musical director"
       name: "Mack Schlefer"
       person_id: "71197"
+    - department: "music"
+      role: "Musical Director"
+      name: "Mack Schlefer"
+      person_id: "71197"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Gary William Friedman"
+      person_id: "37785"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
       person_id: "1926"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rhoda Levine"
+      person_id: "92384"
     - department: "design"
       role: "lighting designer"
       name: "Richard Nelson"
@@ -170,11 +210,29 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "associate producer"
       name: "Robert Nemiroff"
       person_id: "94588"
     - role: "producer"
+      name: "Robert Renfield"
+      person_id: "94724"
+    - role: "Associate Producer"
+      name: "Robert Nemiroff"
+      person_id: "94588"
+    - role: "Producer"
       name: "Robert Renfield"
       person_id: "94724"
   crew:
@@ -184,72 +242,28 @@ people:
     - role: "stage manager"
       name: "Richard Foltz"
       person_id: "92725"
+    - role: "Production Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "Stage Manager"
+      name: "Richard Foltz"
+      person_id: "92725"
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2023-04-30"
-  last_week: "2023-07-02"
-  weeks: 10
-  total_gross: 5297886
-  total_attendance: 62985
-  total_performances: 77
-  average_ticket: 84.11
-  average_capacity_pct: 73.6
-  best_week: "2023-07-02"
-  best_week_gross: 729160
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2023-04-30"
-      gross: 512441
-      attendance: 7414
-      capacity_pct: 86.69
-      performances: 5
-    - week: "2023-05-07"
-      gross: 411323
-      attendance: 6746
-      capacity_pct: 78.88
-      performances: 8
-    - week: "2023-05-14"
-      gross: 477889
-      attendance: 6009
-      capacity_pct: 70.26
-      performances: 8
-    - week: "2023-05-21"
-      gross: 521819
-      attendance: 6302
-      capacity_pct: 73.69
-      performances: 8
-    - week: "2023-05-28"
-      gross: 532853
-      attendance: 6075
-      capacity_pct: 71.04
-      performances: 8
-    - week: "2023-06-04"
-      gross: 481243
-      attendance: 5834
-      capacity_pct: 68.22
-      performances: 8
-    - week: "2023-06-11"
-      gross: 508524
-      attendance: 5976
-      capacity_pct: 69.88
-      performances: 8
-    - week: "2023-06-18"
-      gross: 489427
-      attendance: 5246
-      capacity_pct: 61.34
-      performances: 8
-    - week: "2023-06-25"
-      gross: 633207
-      attendance: 6402
-      capacity_pct: 74.86
-      performances: 8
-    - week: "2023-07-02"
-      gross: 729160
-      attendance: 6981
-      capacity_pct: 81.63
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "The Sign in Sidney Brustein's Window"
   url: "https://en.wikipedia.org/wiki/The_Sign_in_Sidney_Brustein%27s_Window"
@@ -280,12 +294,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -301,9 +313,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -323,13 +332,14 @@ The play premiered October 15, 1964 and received mixed reviews. Hansberry, who w
 | Field | Value |
 | --- | --- |
 | Opened | 1972-01-26 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1972-01-17 |
+| Previews | 9 |
+| Closed | 1972-01-29 |
 | Performances | 5 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -360,12 +370,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alton Scales; David Ragin | Gus Fleming | Understudy/Swing |
+| Gloria Parodus; Iris Parodus Brustein | Kay Tornborgh | Understudy/Swing |
+| Max; Wally O'Hara | Walt Wanderman | Understudy/Swing |
+| Sidney Brustein | Mark Gordon | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Gary William Friedman |
+| Musical Director | Mack Schlefer |
 | music arranger | Gary William Friedman |
 | musical director | Mack Schlefer |
 
@@ -373,12 +394,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Rhoda Levine |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Richard Nelson |
+| Scenic Design | William Ritman |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Richard Nelson |
 | scenic designer | William Ritman |
@@ -387,6 +413,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Robert Nemiroff |
+| Press Representative | Max Eisen, Milly Schoenbaum |
+| Producer | Robert Renfield |
 | associate producer | Robert Nemiroff |
 | press representative | Milly Schoenbaum |
 | producer | Robert Renfield |
@@ -395,6 +424,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Bruce A Hoover |
+| Stage Manager | Richard Foltz |
 | production manager | Bruce Hoover |
 | stage manager | Richard Foltz |
 
@@ -406,25 +437,19 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Charlotte Zaltzberg |
+| Book Adaptor | Robert Nemiroff |
+| Featured Songs | Gary William Friedman |
+| Featured Songs with Lyrics | Ray Errol Fox |
+| Music Arrangements | Gary William Friedman |
+| Musical Coordinator | Rhoda Levine |
+| Writer | Lorraine Hansberry |
 | musical coordinator | Rhoda Levine |
 | playwright | Lorraine Hansberry |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 10 |
-| First report | 2023-04-30 |
-| Last report | 2023-07-02 |
-| Total gross | $5,297,886 |
-| Paid attendance | 62,985 |
-| Reported performances | 77 |
-| Average ticket | $84.11 |
-| Average capacity | 73.6% |
-| Best week | 2023-07-02 · $729,160 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -450,18 +475,15 @@ The play is presented in various ways through its acts: Act I consists of dialog
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sign in Sidney Brustein's Window](https://en.wikipedia.org/wiki/The_Sign_in_Sidney_Brustein%27s_Window) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

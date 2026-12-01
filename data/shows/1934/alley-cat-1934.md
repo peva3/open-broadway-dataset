@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-09-17"
-  closing: null
+  closing: "1934-09-22"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1934-09-17"
-      end: null
+      end: "1934-09-22"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tony"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +108,23 @@ people:
       role: "director (staging)"
       name: "Alan Dinehart"
       person_id: "1800"
+    - department: "direction"
+      role: "Staging"
+      name: "Alan Dinehart"
+      person_id: "1800"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
   producers:
     - role: "producer"
+      name: "Margaret Hewes"
+      person_id: "72461"
+    - role: "Producer"
       name: "Margaret Hewes"
       person_id: "72461"
   crew: []
@@ -145,7 +163,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -175,12 +192,13 @@ sources:
 | --- | --- |
 | Opened | 1934-09-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-09-22 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -199,12 +217,17 @@ No pre-Broadway engagement recorded.
 | May | Mozelle Brittonne |
 | The Drunk | Frank Jaquet |
 | Tony | Beal |
+| Tony | Royal Beal |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -214,18 +237,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alan Dinehart |
 | director (staging) | Alan Dinehart |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Margaret Hewes |
 | producer | Margaret Hewes |
 
 ## Stage Crew
@@ -240,6 +266,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From A Script By | Lawrence Pohle |
+| Writer | Alan Dinehart, Samuel Shipman |
 | playwright | Samuel Shipman |
 
 ## Box Office
@@ -260,7 +288,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

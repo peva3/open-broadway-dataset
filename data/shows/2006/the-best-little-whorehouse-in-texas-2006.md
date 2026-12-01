@@ -436,6 +436,174 @@ people:
       start: null
       end: null
       note: null
+    - character: "Doatsey Mae"
+      performer: "Andrea McArdle"
+      person_id: "4595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edsel Mackey; T.V. Announcer"
+      performer: "Tom Galantich"
+      person_id: "105397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dawn; Girl"
+      performer: "Roxane Barlow"
+      person_id: "96457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Taddy Jo"
+      performer: "Amber Efé"
+      person_id: "4220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie; Cowboy"
+      performer: "Justin Greer"
+      person_id: "61569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "T.V. Announcer"
+      performer: "Larry L King"
+      person_id: "64735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eloise; Girl"
+      performer: "Michelle Kittrell"
+      person_id: "79426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie; Cowboy"
+      performer: "Jeff Lewis"
+      person_id: "54196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Durla; Girl"
+      performer: "Christina Marie Norrup"
+      person_id: "17868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Ruby Rae"
+      performer: "Rachelle Rak"
+      person_id: "90894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie; Cowboy"
+      performer: "Matthew Rossoff"
+      person_id: "76763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie; Cowboy"
+      performer: "Bret Hanna-Shuford"
+      person_id: "pbp-brethannashuford"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie; Cowboy"
+      performer: "Will Taylor"
+      person_id: "110054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir; Melvin Thorpe Singer; Reporter"
+      performer: "Ed Carlo"
+      person_id: "26541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir; Melvin Thorpe Singer; Reporter"
+      performer: "Phil Fabry"
+      person_id: "89569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir; Melvin Thorpe Singer; Reporter"
+      performer: "Nina Hennessey"
+      person_id: "84938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir; Melvin Thorpe Singer; Reporter"
+      performer: "MaryAnn Hu"
+      person_id: "76367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir; Melvin Thorpe Singer; Reporter"
+      performer: "Trent Armand Kendall"
+      person_id: "106116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir; Melvin Thorpe Singer; Reporter"
+      performer: "Val Moranto"
+      person_id: "106535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir; Melvin Thorpe Singer; Reporter"
+      performer: "Naomi Naughton"
+      person_id: "83678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir; Melvin Thorpe Singer; Reporter"
+      performer: "Darius Nichols"
+      person_id: "21279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir; Melvin Thorpe Singer; Reporter"
+      performer: "Kate Pazakis"
+      person_id: "62106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir; Melvin Thorpe Singer; Reporter"
+      performer: "Charlie Schwartz"
+      person_id: "17236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir; Melvin Thorpe Singer; Reporter"
+      performer: "Giovanni Stella"
+      person_id: "40668"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -448,6 +616,18 @@ people:
       role: "conductor"
       name: "Seth Rudetsky"
       person_id: "99346"
+    - department: "music"
+      role: "Musical Director"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+    - department: "music"
+      role: "Conductor"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Robert Billig"
+      person_id: "93771"
     - department: "direction"
       role: "choreographer"
       name: "Denis Jones"
@@ -456,6 +636,30 @@ people:
       role: "assistant choreographer"
       name: "Peter Gregus"
       person_id: "89190"
+    - department: "direction"
+      role: "Director"
+      name: "Mark S Hoebee"
+      person_id: "74784"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Denis Jones"
+      person_id: "22941"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael O'Donnell"
+      person_id: "79020"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Dave Solomon"
+      person_id: "21449"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Peter Gregus"
+      person_id: "89190"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Gabriela Garcia"
+      person_id: "pbp-gabrielagarcia"
     - department: "design"
       role: "assistant costume designer"
       name: "Derek Moreno"
@@ -484,10 +688,50 @@ people:
       role: "associate lighting designer"
       name: "Susan Nickelson"
       person_id: "102152"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Growler"
+      person_id: "78735"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Herrick Goldman"
+      person_id: "46888"
+    - department: "design"
+      role: "Sound Design"
+      name: "Shannon Slaton"
+      person_id: "99500"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Make Up For Ever"
+      person_id: "pbp-makeupforever"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Susan Nicholson"
+      person_id: "pbp-susannicholson"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Derek Moreno"
+      person_id: "23126"
   producers:
     - role: "producer"
       name: "Steven Yuhasz"
       person_id: "101733"
+    - role: "Producer"
+      name: "The Entertainment Community Fund"
+      person_id: "pbp-theentertainmentcommunityfund"
+    - role: "Producer"
+      name: "Tim Pinckney"
+      person_id: "104985"
+    - role: "Producer"
+      name: "Steven Yuhasz"
+      person_id: "101733"
+    - role: "Artistic Producer"
+      name: "Seth Rudetsky"
+      person_id: "99346"
   crew:
     - role: "assistant stage manager"
       name: "Alissa Zulvergold"
@@ -498,6 +742,45 @@ people:
     - role: "stage manager"
       name: "Scott Rowen"
       person_id: "99050"
+    - role: "Props"
+      name: "Jerry Marshall"
+      person_id: "pbp-jerrymarshall"
+    - role: "Production Manager"
+      name: "Patrick Weaver"
+      person_id: "87273"
+    - role: "Production Stage Manager"
+      name: "Michael T. Clarkston"
+      person_id: "pbp-michaeltclarkston"
+    - role: "Stage Manager"
+      name: "Robert Levinstein"
+      person_id: "94417"
+    - role: "Stage Manager"
+      name: "Scott Rowen"
+      person_id: "99050"
+    - role: "Assistant Stage Manager"
+      name: "Connie Baker Sabo"
+      person_id: "pbp-conniebakersabo"
+    - role: "Assistant Stage Manager"
+      name: "Scott Koonce"
+      person_id: "pbp-scottkoonce"
+    - role: "Assistant Stage Manager"
+      name: "Bryan Rountree"
+      person_id: "pbp-bryanrountree"
+    - role: "Assistant Stage Manager"
+      name: "Alissa Zulvergold"
+      person_id: "3618"
+    - role: "Assistant Stage Manager"
+      name: "Thomas Recktenwald"
+      person_id: "104724"
+    - role: "Assistant Stage Manager"
+      name: "Ryan Mekenian"
+      person_id: "97549"
+    - role: "Assistant Stage Manager"
+      name: "Jeffery Wain"
+      person_id: "pbp-jefferywain"
+    - role: "Assistant Stage Manager"
+      name: "Patrick Rinn"
+      person_id: "pbp-patrickrinn"
   orchestra:
     - instrument: "sax/clarinet/flute"
       performer: "Dave Reikenberg"
@@ -530,6 +813,46 @@ people:
     - instrument: "pedal steel guitar"
       performer: "Skip Krevens"
       person_id: "100383"
+      chair: null
+    - instrument: "Piano"
+      performer: "Seth Rudetsky"
+      person_id: "99346"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Larry Pressgrove"
+      person_id: "64775"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Arbo"
+      person_id: "56780"
+      chair: null
+    - instrument: "Drums"
+      performer: "Kerry Meads"
+      person_id: "63564"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Pedal Steel Guitar"
+      performer: "Skip Krevens"
+      person_id: "100383"
+      chair: null
+    - instrument: "Sax, Clarinet, Flute"
+      performer: "Dave Riekenberg"
+      person_id: "21442"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jon Owens"
+      person_id: "59053"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
       chair: null
   replacements: []
 box_office:
@@ -599,6 +922,7 @@ The Best Little Whorehouse in Texas is a musical with a book by Texas author Lar
 | --- | --- |
 | Opened | 2006-10-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2006-10-16 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -623,6 +947,11 @@ No pre-Broadway engagement recorded.
 | Aggie | Jason Patrick Sands |
 | Aggie | Justin Greer |
 | Aggie | Rick Faugno |
+| Aggie; Cowboy | Will Taylor |
+| Aggie; Cowboy | Jeff Lewis |
+| Aggie; Cowboy | Justin Greer |
+| Aggie; Cowboy | Matthew Rossoff |
+| Aggie; Cowboy | Bret Hanna-Shuford |
 | Angel | Felicia Finley |
 | Angelette Imogene Charlene | Sharon Wheatley |
 | Angelettes | CHEER NY |
@@ -633,21 +962,39 @@ No pre-Broadway engagement recorded.
 | Beatrice | J Elaine Marcos |
 | C. J. Scruggs | Bob Amaral |
 | Chip Brewster | Barrett Foa |
+| Choir; Melvin Thorpe Singer; Reporter | Trent Armand Kendall |
+| Choir; Melvin Thorpe Singer; Reporter | Val Moranto |
+| Choir; Melvin Thorpe Singer; Reporter | Charlie Schwartz |
+| Choir; Melvin Thorpe Singer; Reporter | Darius Nichols |
+| Choir; Melvin Thorpe Singer; Reporter | Ed Carlo |
+| Choir; Melvin Thorpe Singer; Reporter | Giovanni Stella |
+| Choir; Melvin Thorpe Singer; Reporter | Kate Pazakis |
+| Choir; Melvin Thorpe Singer; Reporter | MaryAnn Hu |
+| Choir; Melvin Thorpe Singer; Reporter | Naomi Naughton |
+| Choir; Melvin Thorpe Singer; Reporter | Nina Hennessey |
+| Choir; Melvin Thorpe Singer; Reporter | Phil Fabry |
 | Cowboy | Will Taylor |
 | Cowboy | Bret Shuford |
 | Cowboy | Jeff Lewis |
 | Cowboy | Matt Rossoff |
 | Cowboy | Matthew Rossoff |
 | Dawn | Roxane Barlow |
+| Dawn; Girl | Roxane Barlow |
+| Doatsey Mae | Andrea McArdle |
 | Doatsy Mae | Andrea McArdle |
+| Durla; Girl | Christina Marie Norrup |
 | Edsel Mackey | Tom Galantich |
+| Edsel Mackey; T.V. Announcer | Tom Galantich |
 | Eloise | Michelle Kittrell |
+| Eloise; Girl | Michelle Kittrell |
 | Ensemble | Jen Cody |
 | Ginger | Angie L Schworer |
 | Ginger | Angie Schworer |
 | Girl | Christina Marie Norrup |
 | Girl | Christina Norrup |
 | Girl | Amber Efé |
+| Girl; Ruby Rae | Rachelle Rak |
+| Girl; Taddy Jo | Amber Efé |
 | Governor | Harry Groener |
 | Jewel | Jennifer Hudson |
 | Linda Lou | Jennifer Cody |
@@ -672,6 +1019,7 @@ No pre-Broadway engagement recorded.
 | Senator Wingwoah | Richard Kind |
 | Sheriff Ed Earl Dodd | Terrence Mann |
 | Shy | Mary Faber |
+| T.V. Announcer | Larry L King |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -679,10 +1027,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Seth Rudetsky |
+| Musical Director | Seth Rudetsky |
+| Vocal Arrangements | Robert Billig |
 | conductor | Seth Rudetsky |
 | lyricist | Carol Hall |
 
@@ -690,6 +1045,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Peter Gregus |
+| Assistant Director | Dave Solomon, Michael O'Donnell |
+| Assistant to the Choreographer | Gabriela Garcia |
+| Choreographer | Denis Jones |
+| Director | Mark S Hoebee |
 | assistant choreographer | Peter Gregus |
 | choreographer | Denis Jones |
 
@@ -697,6 +1057,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Derek Moreno |
+| Associate Lighting Design | Susan Nicholson |
+| Costume Design | Michael Growler |
+| Lighting Design | Herrick Goldman |
+| Make-Up Design | Make Up For Ever |
+| Scenic Design | Paul Weimer |
+| Sound Design | Shannon Slaton |
 | assistant costume designer | Derek Moreno |
 | associate lighting designer | Susan Nickelson |
 | costume designer | Michael Growler |
@@ -709,6 +1076,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Artistic Producer | Seth Rudetsky |
+| Event Marketing | Adam Jay |
+| Press Representative | Chuck Mirarchi |
+| Producer | Steven Yuhasz, The Entertainment Community Fund, Tim Pinckney |
 | marketing | Adam Jay |
 | press representative | Chuck Mirarchi |
 | producer | Steven Yuhasz |
@@ -717,6 +1089,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alissa Zulvergold, Bryan Rountree, Connie Baker Sabo, Jeffery Wain, Patrick Rinn, Ryan Mekenian, Scott Koonce, Thomas Recktenwald |
+| Production Manager | Patrick Weaver |
+| Production Stage Manager | Michael T. Clarkston |
+| Props | Jerry Marshall |
+| Stage Manager | Robert Levinstein, Scott Rowen |
 | assistant stage manager | Alissa Zulvergold |
 | production manager | Patrick Weaver |
 | stage manager | Scott Rowen |
@@ -725,6 +1102,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Accordion | Larry Pressgrove |
+| Bass | John Arbo |
+| Drums | Kerry Meads |
+| Guitar | Greg Utzig |
+| Pedal Steel Guitar | Skip Krevens |
+| Piano | Seth Rudetsky |
+| Sax, Clarinet, Flute | Dave Riekenberg |
+| Trombone | Charles Gordon |
+| Trumpet | Jon Owens |
+| Violin | Paul Woodiel |
 | accordion | Larry Pressgrove |
 | bass | John Arbo |
 | drums | Kerry Meads |
@@ -738,6 +1125,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Larry L King, Peter Masterson |
+| Lyrics | Carol Hall |
+| Music | Carol Hall |
+| Photographer | Jay Brady |
 | bookwriter | Peter Masterson |
 | production photographer | Jay Brady |
 

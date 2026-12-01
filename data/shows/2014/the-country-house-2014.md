@@ -13,8 +13,8 @@ dates:
   opening: "2014-10-02"
   closing: "2014-11-23"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 61
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -72,7 +72,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Elliot Cooper"
+      performer: "Eric Lange"
+      person_id: "31189"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Elliot Cooper; Michael Astor"
+      performer: "J Anthony Crane"
+      person_id: "49249"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Patterson"
+      performer: "Delphi Harrington"
+      person_id: "22897"
+      covers: null
+      start: null
+      end: null
+    - character: "Nell McNally"
+      performer: "Roxanna Hope Radja"
+      person_id: "96461"
+      covers: null
+      start: null
+      end: null
+    - character: "Susie Keegan"
+      performer: "Madeline Rhodes"
+      person_id: "pbp-madelinerhodes"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter Keegan"
+      performer: "Tom Tammi"
+      person_id: "105632"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -96,6 +133,42 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Maya Seidler"
+      person_id: "pbp-mayaseidler"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
     - department: "design"
       role: "set designer"
       name: "John Lee Beatty"
@@ -116,6 +189,42 @@ people:
       role: "costume designer"
       name: "Rita Ryack"
       person_id: "93540"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rita Ryack"
+      person_id: "93540"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Geffen Sound Design"
+      name: "Jon Gottlieb"
+      person_id: "59032"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sara Ryder"
+      person_id: "pbp-sararyder"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Andrew Scharwath"
+      person_id: "pbp-andrewscharwath"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Kevin Heard"
+      person_id: "pbp-kevinheard"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -126,6 +235,15 @@ people:
     - role: "producer (in association with)"
       name: "The Neighborhood Playhouse"
       person_id: "103853"
+    - role: "MTC Artistic Line Producer"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
   crew:
     - role: "stage manager"
       name: "Danny Maly"
@@ -133,6 +251,18 @@ people:
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "MTC Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Stage Manager"
+      name: "Danny Maly"
+      person_id: "21190"
+    - role: "Assistant Production Manager"
+      name: "Steven Dalton"
+      person_id: "pbp-stevendalton"
   orchestra: []
   replacements: []
 box_office:
@@ -219,10 +349,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -251,8 +379,9 @@ sources:
 | --- | --- |
 | Opened | 2014-10-02 |
 | Previewed from | 2014-09-09 |
+| Previews | 26 |
 | Closed | 2014-11-23 |
-| Performances | unknown |
+| Performances | 61 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -267,6 +396,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anna Patterson | Blythe Danner |
+| Elliot Cooper | Eric Lange |
 | Elliott Cooper | Eric Lange |
 | Michael Astor | Daniel Sunjata |
 | Nell McNally | Kate Jennings Grant |
@@ -277,7 +407,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Patterson | Delphi Harrington | Understudy/Swing |
+| Elliot Cooper; Michael Astor | J Anthony Crane | Understudy/Swing |
+| Nell McNally | Roxanna Hope Radja | Understudy/Swing |
+| Susie Keegan | Madeline Rhodes | Understudy/Swing |
+| Walter Keegan | Tom Tammi | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -287,6 +427,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Maya Seidler |
+| Director | Daniel Sullivan |
+| Fight Director | Thomas Schall |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | director | Daniel Sullivan |
 | fight director | Thomas Schall |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
@@ -297,6 +446,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sara Ryder |
+| Assistant Lighting Designer | Andrew Scharwath |
+| Assistant Sound Designer | Kevin Heard |
+| Associate Scenic Designer | Kacie Hultgren |
+| Costume Design | Rita Ryack |
+| Geffen Sound Design | Jon Gottlieb |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Obadiah Eaves |
 | costume designer | Rita Ryack |
 | geffen sound design | Jon Gottlieb |
 | lighting designer | Peter Kaczorowski |
@@ -307,6 +465,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Caparelliotis Casting, Kelly Gillespie, Phyllis Schuringa |
+| Company Manager | Erin Moeller |
+| General Press Representative | Aperture Public Relations |
+| MTC Artistic Line Producer | Barclay Stiff |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
+| Producer | Manhattan+Theatre+Club |
 | casting | Phyllis Schuringa |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
@@ -316,6 +484,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Manager | Steven Dalton |
+| MTC Production Manager | Joshua Helman |
+| Production Stage Manager | James FitzSimmons |
+| Stage Manager | Danny Maly |
 | production stage manager | James FitzSimmons |
 | stage manager | Danny Maly |
 
@@ -327,6 +499,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | Peter Golub |
+| Playwright | Donald Margulies |
+| Produced in Association with | Geffen Playhouse |
+| Production Photographer | Joan Marcus |
+| Website Design | AKA |
 | author | Donald Margulies |
 | original music | Peter Golub |
 
@@ -361,14 +538,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

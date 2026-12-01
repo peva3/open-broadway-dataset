@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-02-10"
-  closing: null
+  closing: "1932-02-29"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1932-02-10"
-      end: null
+      end: "1932-02-29"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Freddy Cameron"
+      performer: "Edwin Mills"
+      person_id: "76450"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,10 +115,17 @@ people:
       role: "director"
       name: "Harry McRae Webster"
       person_id: "44234"
+    - department: "direction"
+      role: "Director"
+      name: "H McRae Webster"
+      person_id: "42668"
   producers:
     - role: "producer"
       name: "Inc. Davenport Productions"
       person_id: "21463"
+    - role: "Producer"
+      name: "Davenport Productions, Inc."
+      person_id: "pbp-davenportproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -148,7 +162,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +191,13 @@ sources:
 | --- | --- |
 | Opened | 1932-02-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-29 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -196,6 +210,7 @@ No pre-Broadway engagement recorded.
 | Butch Emery | Pat Collins |
 | Doctor Mitchell | Bernard Craney |
 | Emma Clements | Belle D'Arcy |
+| Freddy Cameron | Edwin Mills |
 | Freddy Cameron | Edwin Mills |
 | Joseph Clements | George MacQuarrie |
 | Joyce Cameron | Charlotte Wynters |
@@ -210,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +237,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | H McRae Webster |
 | director | Harry McRae Webster |
 
 ## Design
@@ -228,6 +248,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Davenport Productions, Inc. |
 | producer | Inc. Davenport Productions |
 
 ## Stage Crew
@@ -242,6 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Nathaniel Davis |
 | playwright | Nathaniel Davis |
 
 ## Box Office
@@ -262,7 +284,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -122,14 +122,29 @@ people:
       role: "director (staging)"
       name: "JB Daniels"
       person_id: "49857"
+    - department: "direction"
+      role: "Director"
+      name: "JB Daniels"
+      person_id: "49857"
     - department: "design"
       role: "lighting designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
     - role: "producer"
       name: "Edgar J MacGregor"
       person_id: "26915"
+    - role: "Producer"
+      name: "Edgar MacGregor"
+      person_id: "26928"
   crew: []
   orchestra: []
   replacements: []
@@ -195,6 +210,7 @@ sources:
 | --- | --- |
 | Opened | 1944-09-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-09-16 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -229,6 +245,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,18 +257,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | JB Daniels |
 | director (staging) | JB Daniels |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | lighting designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Edgar MacGregor |
 | producer | Edgar J MacGregor |
 
 ## Stage Crew
@@ -263,6 +287,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Macurdy Hilliard |
+| Writer | Conrad Westervelt |
 | playwright | Conrad Westervelt |
 | production supervisor | Macurdy Hilliard |
 

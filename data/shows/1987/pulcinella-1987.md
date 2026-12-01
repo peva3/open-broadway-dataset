@@ -38,11 +38,24 @@ people:
       role: "director"
       name: "Maurizio Scaparro"
       person_id: "77270"
+    - department: "direction"
+      role: "Director"
+      name: "Maurizio Scaparro"
+      person_id: "77270"
   producers:
     - role: "producer"
       name: "Italian Cultural Institute"
       person_id: "49074"
     - role: "producer (original producer)"
+      name: "Teatro di Roma"
+      person_id: "103154"
+    - role: "Producer"
+      name: "Consul General of Italy"
+      person_id: "pbp-consulgeneralofitaly"
+    - role: "Producer"
+      name: "Italian Cultural Institute"
+      person_id: "49074"
+    - role: "Original Producer"
       name: "Teatro di Roma"
       person_id: "103154"
   crew: []
@@ -112,6 +125,7 @@ sources:
 | --- | --- |
 | Opened | 1987-10-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1987-10-11 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -131,6 +145,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -139,6 +157,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Maurizio Scaparro |
 | director | Maurizio Scaparro |
 
 ## Design
@@ -149,6 +168,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | Teatro di Roma |
+| Producer | Consul General of Italy, Italian Cultural Institute |
 | producer | Italian Cultural Institute |
 | producer (original producer) | Teatro di Roma |
 
@@ -164,6 +185,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Manlio Santanelli |
 | playwright | Manlio Santanelli |
 
 ## Box Office

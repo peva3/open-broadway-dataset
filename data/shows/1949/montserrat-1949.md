@@ -157,6 +157,10 @@ people:
       role: "director (staging)"
       name: "Lillian Hellman"
       person_id: "67412"
+    - department: "direction"
+      role: "Staging"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -165,12 +169,29 @@ people:
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
       person_id: "40491"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew:
     - role: "stage manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
   orchestra: []
@@ -236,6 +257,7 @@ sources:
 | --- | --- |
 | Opened | 1949-10-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-12-24 |
 | Performances | 65 |
 | Intermissions | 0 |
@@ -275,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -283,12 +309,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lillian Hellman |
 | director (staging) | Lillian Hellman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Scenic Design | Howard Bay |
 | costume designer | Irene Sharaff |
 | scenic designer | Howard Bay |
 
@@ -296,12 +325,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller, Kermit Bloomgarden |
 | producer | Gilbert Miller |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Del Hughes |
 | stage manager | Del Hughes |
 
 ## Orchestra
@@ -312,6 +343,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted From The French By | Emmanuel Robles |
+| Writer | Lillian Hellman |
 | playwright | Lillian Hellman |
 
 ## Box Office

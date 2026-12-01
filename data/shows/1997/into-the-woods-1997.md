@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1997-11-09"
       end: "1997-11-09"
@@ -156,6 +156,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mysterious Man; Narrator"
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Prince; Wolf"
+      performer: "Chuck Wagner"
+      person_id: "18234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rapunzel"
+      performer: "Pamela Winslow"
+      person_id: "pbp-pamelawinslow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Mother; Giant; Grandmother"
+      performer: "Merle Louise"
+      person_id: "78268"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -172,10 +200,26 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "director"
       name: "James Lapine"
       person_id: "51785"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Friends In Deed Managing Director"
+      name: "Robert MacNamara"
+      person_id: "pbp-robertmacnamara"
     - department: "design"
       role: "sound designer"
       name: "Andrew Funk"
@@ -200,12 +244,55 @@ people:
       role: "projection designer"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mitchell Greenberg"
+      person_id: "81192"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gregory Cohen"
+      person_id: "41955"
+    - department: "design"
+      role: "Sound Design"
+      name: "Andrew Funk"
+      person_id: "4700"
+    - department: "design"
+      role: "Projection Design"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Friends In Deed Chairman"
+      name: "Mike Nichols"
+      person_id: "79625"
   producers:
     - role: "producer"
       name: "\"iii\" David Wood"
       person_id: "22435"
+    - role: "Producer"
+      name: "Andrew Kato"
+      person_id: "4730"
+    - role: "Producer"
+      name: "Jenny Winer"
+      person_id: "pbp-jennywiner"
+    - role: "Producer"
+      name: "David Wood"
+      person_id: "pbp-davidwood"
   crew:
     - role: "stage manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
+    - role: "Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+    - role: "Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
   orchestra: []
@@ -266,7 +353,7 @@ sources:
 
 # Into the Woods
 
-*Revival musical · opened 09 November 1997 at the Broadway Theatre (Broadway), New York*
+*Revival musical · opened 09 November 1997 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -279,11 +366,12 @@ The second collaboration between Sondheim and Lapine after Sunday in the Park wi
 | --- | --- |
 | Opened | 1997-11-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1997-11-09 |
 | Performances | 2 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -298,7 +386,9 @@ No pre-Broadway engagement recorded.
 | Baker's Wife | Joanna Gleason |
 | Cinderella | Kim Crosby |
 | Cinderella's Father | Edmund Lyndeck |
+| Cinderella's Mother; Giant; Grandmother | Merle Louise |
 | Cinderella's Prince | Chuck Wagner |
+| Cinderella's Prince; Wolf | Chuck Wagner |
 | Cinderella's Stepmother | Joy Franz |
 | Florinda | Kay McClelland |
 | Grandmother | Merle Louise |
@@ -307,7 +397,9 @@ No pre-Broadway engagement recorded.
 | Little Red Riding Hood | Danielle Ferland |
 | Lucinda | Lauren Mitchell |
 | Mysterious Man | Tom Aldredge |
+| Mysterious Man; Narrator | Tom Aldredge |
 | Rapunzel | Pamela Winslow Kashani |
+| Rapunzel | Pamela Winslow |
 | Rapunzel's Prince | Jonathan Dokuchitz |
 | Sleeping Beauty | Maureen Davis |
 | Steward | Jeff Blumenkrantz |
@@ -319,10 +411,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Paul Gemignani |
+| Orchestrations | Jonathan Tunick |
 | composer | Stephen Sondheim |
 | musical director | Paul Gemignani |
 | orchestrator | Jonathan Tunick |
@@ -331,12 +429,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Lapine |
+| Friends In Deed Managing Director | Robert MacNamara |
 | director | James Lapine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Hould Ward |
+| Friends In Deed Chairman | Mike Nichols |
+| Lighting Design | Gregory Cohen, Ted Mather |
+| Projection Design | Wendall K Harrington |
+| Scenic Design | Mitchell Greenberg |
+| Sound Design | Andrew Funk |
 | assistant to the costume designer | David C Paulin |
 | costume designer | Ann Hould Ward |
 | lighting designer | Ted Mather |
@@ -348,6 +454,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | The Publicity Office |
+| Press Representative | Marc Thibodeau, Michael S Borowski |
+| Producer | Andrew Kato, David Wood, Jenny Winer |
 | press representative | Marc Thibodeau |
 | producer | "iii" David Wood |
 
@@ -355,6 +464,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Mark Dobrow, Sherry Cohen |
 | stage manager | Mark Dobrow |
 
 ## Orchestra
@@ -365,6 +475,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | James Lapine |
+| Friends In Deed President | Cynthia O'Neal |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Presenter | Friends in Deed, God's Love We Deliver |
 | bookwriter | James Lapine |
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

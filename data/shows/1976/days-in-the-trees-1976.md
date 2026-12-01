@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-09-03"
   opening: "1976-09-26"
   closing: "1976-11-21"
 counts:
-  previews: null
+  previews: 23
   performances: 69
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1976-09-26"
       end: "1976-11-21"
@@ -79,7 +79,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mother"
+      performer: "Helen Harrelson"
+      person_id: "45260"
+      covers: null
+      start: null
+      end: null
+    - character: "Dede; Son"
+      performer: "Donald Linahan"
+      person_id: "24303"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcelle"
+      performer: "Marlena Lustik"
+      person_id: "74873"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,10 +105,26 @@ people:
       role: "composer (incidental music)"
       name: "Robert Dennis"
       person_id: "93980"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Robert Dennis"
+      person_id: "93980"
     - department: "direction"
       role: "director"
       name: "Stephen Porter"
       person_id: "101373"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "scenic designer"
       name: "Rouben Ter Arutunian"
@@ -99,10 +133,25 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "Donald Linahan"
@@ -110,6 +159,12 @@ people:
     - role: "production stage manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "Production Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "Stage Manager"
+      name: "Donald Linahan"
+      person_id: "24303"
   orchestra: []
   replacements: []
 box_office:
@@ -141,12 +196,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -165,19 +217,20 @@ sources:
 
 # Days in the Trees
 
-*Revival play · opened 26 September 1976 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 26 September 1976 at the Circle in the Square Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1976-09-26 |
-| Previewed from | — |
+| Previewed from | 1976-09-03 |
+| Previews | 23 |
 | Closed | 1976-11-21 |
 | Performances | 69 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -200,24 +253,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dede; Son | Donald Linahan | Understudy/Swing |
+| Marcelle | Marlena Lustik | Understudy/Swing |
+| Mother | Helen Harrelson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Robert Dennis |
 | composer (incidental music) | Robert Dennis |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Stephen Porter |
+| Managing Director | Paul Libin |
 | director | Stephen Porter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rouben Ter Arutunian |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Rouben Ter Arutunian |
 | lighting designer | Thomas Skelton |
 | scenic designer | Rouben Ter Arutunian |
 
@@ -225,6 +293,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square General Press Representative | Merle Debuskey |
+| Circle in the Square Press Representative | Susan L Schulman |
+| Company Manager | William Conn |
+| Producer | Circle in the Square |
 | circle in the square general press representative | Merle Debuskey |
 | circle in the square press representative | Susan L Schulman |
 | company manager | William Conn |
@@ -234,6 +306,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Bernardi |
+| Stage Manager | Donald Linahan |
 | production stage manager | James Bernardi |
 | stage manager | Donald Linahan |
 
@@ -245,6 +319,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Sonia Orwell |
+| Writer | Marguerite Duras |
 | playwright | Marguerite Duras |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -266,8 +342,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -275,7 +349,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -14,7 +14,7 @@ dates:
   closing: "2018-12-30"
 counts:
   previews: null
-  performances: 0
+  performances: 56
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -72,14 +72,61 @@ people:
       start: null
       end: null
       note: null
+    - character: "Special Guest"
+      performer: "Light Balance"
+      person_id: "67182"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Evan Jolly"
+      person_id: "pbp-evanjolly"
     - department: "direction"
       role: "director"
       name: "Neil Dorward"
       person_id: "84116"
+    - department: "direction"
+      role: "Director"
+      name: "Neil Dorward"
+      person_id: "84116"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Neil Dorward"
+      person_id: "84116"
+    - department: "direction"
+      role: "Illusion Director"
+      name: "Mark Kalin"
+      person_id: "74682"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jenn Rapp"
+      person_id: "54414"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jenn Rapp"
+      person_id: "54414"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Angela Aaron"
+      person_id: "4934"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Smith"
+      person_id: "87998"
+    - department: "design"
+      role: "Video Designer"
+      name: "4u2c"
+      person_id: "pbp-4u2c"
+    - department: "design"
+      role: "Illusion Designer"
+      name: "Don Wayne"
+      person_id: "24136"
   producers:
     - role: "producer"
       name: "Simon Painter"
@@ -87,7 +134,34 @@ people:
     - role: "executive producer"
       name: "Tim Lawson"
       person_id: "104961"
-  crew: []
+    - role: "Creative Producer"
+      name: "Neil Dorward"
+      person_id: "84116"
+    - role: "Producer"
+      name: "MagicSpace Entertainment"
+      person_id: "71662"
+    - role: "Executive/Creative Producer"
+      name: "Simon Painter"
+      person_id: "100299"
+    - role: "Executive Producer"
+      name: "Tim Lawson"
+      person_id: "104961"
+    - role: "Producer"
+      name: "Kilburn Live"
+      person_id: "pbp-kilburnlive"
+    - role: "Executive Producer"
+      name: "Andrew Spencer"
+      person_id: "4801"
+    - role: "Producer"
+      name: "Jonathan Sanford"
+      person_id: "59189"
+    - role: "U.K. Producer"
+      name: "Illusionists Live"
+      person_id: "pbp-illusionistslive"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Julia P Jones"
+      person_id: "61008"
   orchestra: []
   replacements: []
 box_office:
@@ -152,9 +226,9 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -182,8 +256,9 @@ sources:
 | --- | --- |
 | Opened | 2018-11-23 |
 | Previewed from | 2018-11-23 |
+| Previews | unknown |
 | Closed | 2018-12-30 |
-| Performances | unknown |
+| Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Marquis Theatre, New York |
@@ -198,6 +273,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Light Balance |
+| Special Guest | Light Balance |
 | The Deductionist | Colin Cloud |
 | The Futurist | Adam Trent |
 | The Grand Illusionist | Darcy Oake |
@@ -210,30 +286,61 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Evan Jolly |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Jenn Rapp |
+| Associate Director | Jenn Rapp |
+| Choreographer | Neil Dorward |
+| Director | Neil Dorward |
+| Illusion Director | Mark Kalin |
 | director | Neil Dorward |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Angela Aaron |
+| Illusion Designer | Don Wayne |
+| Lighting Designer | Paul Smith |
+| Video Designer | 4u2c |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | AKA |
+| Company Manager | David Barnathan |
+| Creative Producer | Neil Dorward |
+| Executive Producer | Andrew Spencer, Tim Lawson |
+| Executive/Creative Producer | Simon Painter |
+| General Manager | Dave Stinson, MagicSpace Entertainment |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | Keith Hurd, Marketing Entertainment Group of America, Inc. |
+| National Publicity | DKC |
+| National Publicity Representative | Brett Gold, Dayana Alvarado, Jeff Klein |
+| Press Representative | Adrian Bryan Brown, Lana Picciano, Michelle Farabaugh |
+| Producer | Jonathan Sanford, Kilburn Live, MagicSpace Entertainment |
+| U.K. Producer | Illusionists Live |
 | executive producer | Tim Lawson |
 | producer | Simon Painter |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Julia P Jones |
 
 ## Orchestra
 
@@ -241,7 +348,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Engagement Management | Alchemy Production Group LLC |
+| New York Technical Coordination | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 
 ## Box Office
 
@@ -274,9 +385,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

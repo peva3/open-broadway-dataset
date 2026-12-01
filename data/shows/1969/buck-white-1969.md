@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1969-11-15"
   opening: "1969-12-02"
   closing: "1969-12-06"
 counts:
-  previews: null
+  previews: 16
   performances: 7
   intermissions: 1
 runtime_minutes: null
@@ -108,7 +108,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Whitey"
+      performer: "Paul F Canavan"
+      person_id: "87590"
+      covers: null
+      start: null
+      end: null
+    - character: "Weasel"
+      performer: "Van Kirksey"
+      person_id: "106680"
+      covers: null
+      start: null
+      end: null
+    - character: "Honey Man; Jive"
+      performer: "Donald Sutherland"
+      person_id: "24382"
+      covers: null
+      start: null
+      end: null
+    - character: "Rubber Band"
+      performer: "Arnold Williams"
+      person_id: "6759"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -124,8 +148,24 @@ people:
       role: "bookwriter/composer/lyricist"
       name: "Oscar Brown Jr."
       person_id: "86212"
+    - department: "music"
+      role: "Musical Director"
+      name: "Merl Saunders"
+      person_id: "78256"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Mike Terry"
+      person_id: "79648"
     - department: "direction"
       role: "director"
+      name: "Jean Pace"
+      person_id: "53696"
+    - department: "direction"
+      role: "Director"
+      name: "Oscar Brown Jr."
+      person_id: "86212"
+    - department: "direction"
+      role: "Director"
       name: "Jean Pace"
       person_id: "53696"
     - department: "design"
@@ -136,6 +176,18 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jean Pace"
+      person_id: "53696"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer (in association with)"
       name: "John Prods."
@@ -143,8 +195,14 @@ people:
     - role: "producer"
       name: "Zev Bufman"
       person_id: "112585"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
   crew:
     - role: "production stage manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
   orchestra: []
@@ -178,11 +236,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -222,7 +277,8 @@ Buck White (1930–2025), member of country singing group The Whites with daught
 | Field | Value |
 | --- | --- |
 | Opened | 1969-12-02 |
-| Previewed from | — |
+| Previewed from | 1969-11-15 |
+| Previews | 16 |
 | Closed | 1969-12-06 |
 | Performances | 7 |
 | Intermissions | 1 |
@@ -254,12 +310,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Honey Man; Jive | Donald Sutherland | Understudy/Swing |
+| Rubber Band | Arnold Williams | Understudy/Swing |
+| Weasel | Van Kirksey | Understudy/Swing |
+| Whitey | Paul F Canavan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Mike Terry |
+| Musical Director | Merl Saunders |
 | bookwriter/composer/lyricist | Oscar Brown Jr. |
 | music arranger | Merl Saunders |
 | orchestrator | Mike Terry |
@@ -268,12 +335,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jean Pace, Oscar Brown Jr. |
 | director | Jean Pace |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jean Pace |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Edward Burbridge |
 | lighting designer | Martin Aronstein |
 | scenic designer | Edward Burbridge |
 
@@ -281,6 +352,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | John A Prescott, Robert Ganshaw |
+| Producer | Zev Buffman |
 | press representative | John A Prescott |
 | producer | Zev Bufman |
 | producer (in association with) | John Prods. |
@@ -289,6 +362,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Gold |
 | production stage manager | Martin Gold |
 
 ## Orchestra
@@ -297,7 +371,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on the play "Big Time Buck White" by | Joseph Dolan Tuotti |
+| Book Adaptation | Oscar Brown Jr. |
+| Lyrics | Oscar Brown Jr. |
+| Music | Oscar Brown Jr. |
+| Music Arrangements | Merl Saunders, Mike Terry |
+| Produced in association with | High John Prods. |
 
 ## Box Office
 
@@ -317,8 +398,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -326,7 +405,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

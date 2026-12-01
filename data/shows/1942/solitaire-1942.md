@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ryland"
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +143,23 @@ people:
       role: "director"
       name: "Dudley Digges"
       person_id: "25879"
+    - department: "direction"
+      role: "Director"
+      name: "Dudley Digges"
+      person_id: "82681"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -217,6 +235,7 @@ Solitaire, patience, or card solitaire refer to a genre of card games whose comm
 | --- | --- |
 | Opened | 1942-01-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-02-14 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -242,6 +261,7 @@ No pre-Broadway engagement recorded.
 | Mr. Stewart | Ben Smith |
 | Mrs. Stewart | Sally Bates |
 | Ryland | John D Seymour |
+| Ryland | John Davenport Seymour |
 | Second Officer | Charles George |
 | Tex | Tony Albert |
 | Third Officer | Robert Gilbert |
@@ -253,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -261,18 +285,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dudley Digges |
 | director | Dudley Digges |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -287,6 +314,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Edwin Corle |
+| Writer | John Van+Druten |
 | playwright | John Van+Druten |
 
 ## Box Office

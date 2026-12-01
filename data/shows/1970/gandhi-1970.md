@@ -72,12 +72,156 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jinnah Sahib"
+      performer: "Jack Axelrod"
+      person_id: "50054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Webb Miller"
+      performer: "Tom Coble"
+      person_id: "pbp-tomcoble"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maharajah"
+      performer: "Rik Colitti"
+      person_id: "93403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Maulvi"
+      performer: "Joseph C Davies"
+      person_id: "59455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Metab"
+      performer: "Shelly Desai"
+      person_id: "99732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patel"
+      performer: "Louis Guss"
+      person_id: "69103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mahadev"
+      performer: "Leroy Lessane"
+      person_id: "66590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hindu Youth"
+      performer: "Frank Liu"
+      person_id: "pbp-frankliu"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mohandas K. Gandhi"
+      performer: "Jack MacGowran"
+      person_id: "50445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Viceroy"
+      performer: "Thomas B. Markus"
+      person_id: "pbp-thomasbmarkus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Inspector"
+      performer: "Ken Marsolais"
+      person_id: "63194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kallenbach"
+      performer: "Martin Meyers"
+      person_id: "75319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kasturbai Gandhi"
+      performer: "Betty Miller"
+      person_id: "10739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jawaharlal Nehru"
+      performer: "Vic Mohica"
+      person_id: "pbp-vicmohica"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarolini"
+      performer: "Estelle Omens"
+      person_id: "pbp-estelleomens"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sushila"
+      performer: "Donna Pizzi"
+      person_id: "pbp-donnapizzi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mirabehn"
+      performer: "Dina Poisner"
+      person_id: "pbp-dinapoisner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maun"
+      performer: "Cathryn Roskam"
+      person_id: "pbp-cathrynroskam"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Antagonist"
+      performer: "David Selby"
+      person_id: "22261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Nehru"
+      performer: "Lawrence Stern"
+      person_id: "pbp-lawrencestern"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Director"
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
@@ -92,11 +236,32 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "producer"
       name: "Albert J Schiff"
       person_id: "2126"
-  crew: []
+    - role: "Producer"
+      name: "Roy N. Nevans"
+      person_id: "pbp-roynnevans"
+    - role: "Producer"
+      name: "Albert J Schiff"
+      person_id: "2126"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Iris O'Connor"
+      person_id: "48629"
   orchestra: []
   replacements: []
 box_office:
@@ -135,7 +300,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -161,6 +325,7 @@ sources:
 | --- | --- |
 | Opened | 1970-10-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1970-10-20 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -176,18 +341,42 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Chief Inspector | Ken Marsolais |
+| Father Nehru | Lawrence Stern |
+| Hindu Youth | Frank Liu |
+| Jawaharlal Nehru | Vic Mohica |
+| Jinnah Sahib | Jack Axelrod |
+| Kallenbach | Martin Meyers |
+| Kasturbai Gandhi | Betty Miller |
+| Mahadev | Leroy Lessane |
+| Maharajah | Rik Colitti |
+| Maun | Cathryn Roskam |
+| Metab | Shelly Desai |
+| Mirabehn | Dina Poisner |
+| Mohandas K. Gandhi | Jack MacGowran |
+| Patel | Louis Guss |
 | Performer | David Selby |
 | Performer | Jack Axelrod |
 | Performer | Ken Marsolais |
 | Performer | Louis Guss |
 | Performer | Rik Colitti |
 | Performer | Shelly Desai |
+| Sarolini | Estelle Omens |
+| Sushila | Donna Pizzi |
+| The Antagonist | David Selby |
+| The Maulvi | Joseph C Davies |
+| Viceroy | Thomas B. Markus |
+| Webb Miller | Tom Coble |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -197,12 +386,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Ming Cho Lee |
 | costume designer | Jane Greenwood |
 | lighting designer | Roger Morgan |
 | scenic designer | Ming Cho Lee |
@@ -211,11 +404,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Bill Doll |
+| Producer | Albert J Schiff, Roy N. Nevans |
 | producer | Albert J Schiff |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Iris O'Connor |
 
 ## Orchestra
 
@@ -225,6 +422,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gurney Campbell |
 | playwright | Gurney Campbell |
 
 ## Box Office
@@ -248,7 +446,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

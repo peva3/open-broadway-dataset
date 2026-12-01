@@ -157,8 +157,16 @@ people:
       role: "director (staging)"
       name: "Edward Clarke Lilley"
       person_id: "27770"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -168,6 +176,12 @@ people:
     - role: "producer (in association with)"
       name: "William A Brady"
       person_id: "110147"
+    - role: "Producer"
+      name: "George Bushar"
+      person_id: "38447"
+    - role: "Producer"
+      name: "John Tuerk"
+      person_id: "58702"
   crew: []
   orchestra: []
   replacements: []
@@ -234,6 +248,7 @@ sources:
 | --- | --- |
 | Opened | 1938-09-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -273,6 +288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -281,18 +300,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Clarke Lilley |
 | director (staging) | Edward Clarke Lilley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George Bushar, John Tuerk |
 | producer | John Tuerk |
 | producer (in association with) | William A Brady |
 
@@ -308,6 +330,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | William A Brady |
+| Writer | Guy Beauchamp, Michael Pertwee |
 | playwright | Michael Pertwee |
 
 ## Box Office

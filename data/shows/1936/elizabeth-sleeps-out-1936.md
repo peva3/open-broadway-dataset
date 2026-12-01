@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-04-20"
-  closing: null
+  closing: "1936-05-01"
 counts:
   previews: null
   performances: 44
@@ -22,7 +22,7 @@ venues:
     - name: "Comedy Theatre"
       city: "New York"
       start: "1936-04-20"
-      end: null
+      end: "1936-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -94,12 +94,23 @@ people:
       role: "director (staging)"
       name: "Preston Clark"
       person_id: "90382"
+    - department: "direction"
+      role: "Staging"
+      name: "Preston Clark"
+      person_id: "90382"
     - department: "design"
       role: "scenic designer"
       name: "Jensen Studios"
       person_id: "54683"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jensen Studios"
+      person_id: "54683"
   producers:
     - role: "producer"
+      name: "J Emerson Smythe"
+      person_id: "49400"
+    - role: "Producer"
       name: "J Emerson Smythe"
       person_id: "49400"
   crew: []
@@ -138,7 +149,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -168,12 +178,13 @@ sources:
 | --- | --- |
 | Opened | 1936-04-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-05-01 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Comedy Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -198,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -206,18 +221,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Preston Clark |
 | director (staging) | Preston Clark |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jensen Studios |
 | scenic designer | Jensen Studios |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | J Emerson Smythe |
 | producer | J Emerson Smythe |
 
 ## Stage Crew
@@ -232,6 +250,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Leslie Howard |
 | playwright | Leslie Howard |
 
 ## Box Office
@@ -252,7 +271,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-07-25"
   opening: "1996-08-22"
   closing: "1996-11-02"
 counts:
-  previews: null
+  previews: 28
   performances: 56
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1996-08-22"
       end: "1996-11-02"
@@ -52,6 +52,26 @@ people:
       role: "director"
       name: "Al Pacino"
       person_id: "1651"
+    - department: "direction"
+      role: "Director"
+      name: "Al Pacino"
+      person_id: "1651"
+    - department: "direction"
+      role: "Co-Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Co-Artistic Director"
+      name: "Josephine Abady"
+      person_id: "60127"
+    - department: "direction"
+      role: "The Long Wharf Theatre Executive Director"
+      name: "M. Edgar Rosenblum"
+      person_id: "pbp-medgarrosenblum"
+    - department: "direction"
+      role: "The Long Wharf Theatre Artistic Director"
+      name: "Arvin Brown"
+      person_id: "7444"
     - department: "design"
       role: "costume designer"
       name: "Candice Donnelly"
@@ -64,6 +84,26 @@ people:
       role: "lighting designer"
       name: "Donald Holder"
       person_id: "24273"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Candice Donnelly"
+      person_id: "14129"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Cathy Braasch"
+      person_id: "pbp-cathybraasch"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -71,8 +111,17 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+    - role: "Consulting Producer"
+      name: "Paul Libin"
+      person_id: "87782"
   crew:
     - role: "production stage manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "Production Stage Manager"
       name: "Jack Gianino"
       person_id: "50267"
   orchestra: []
@@ -178,7 +227,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
@@ -205,7 +253,7 @@ sources:
 
 # Hughie
 
-*Revival play · opened 22 August 1996 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 22 August 1996 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -218,12 +266,13 @@ Hughie has been produced on Broadway …
 | Field | Value |
 | --- | --- |
 | Opened | 1996-08-22 |
-| Previewed from | — |
+| Previewed from | 1996-07-25 |
+| Previews | 28 |
 | Closed | 1996-11-02 |
 | Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -243,6 +292,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -251,12 +304,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Artistic Director | Josephine Abady, Theodore Mann |
+| Director | Al Pacino |
+| The Long Wharf Theatre Artistic Director | Arvin Brown |
+| The Long Wharf Theatre Executive Director | M. Edgar Rosenblum |
 | director | Al Pacino |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Cathy Braasch |
+| Associate Lighting Design | Jeanne Koenig |
+| Costume Design | Candice Donnelly |
+| Lighting Design | Donald Holder |
+| Scenic Design | David Gallo |
 | costume designer | Candice Donnelly |
 | lighting designer | Donald Holder |
 | scenic designer | David Gallo |
@@ -265,6 +327,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Rosalie Joseph |
+| Casting Associate | Marcia Turner |
+| Company Manager | Don Roe |
+| Consulting Producer | Paul Libin |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Irene Gandy, Roger Bean |
+| Producer | Circle in the Square |
 | advertising | Russek Advertising |
 | casting | Rosalie Joseph |
 | company manager | Don Roe |
@@ -276,6 +346,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jack Gianino |
 | production stage manager | Jack Gianino |
 
 ## Orchestra
@@ -286,6 +357,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Associate | Michael Breault |
+| In Association with | The Long Wharf Theatre |
+| Photographer | T Charles Erickson |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office
@@ -319,7 +394,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.

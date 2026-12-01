@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1958-12-12"
       end: "1959-06-27"
@@ -121,12 +121,60 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mr. Thorpe"
+      performer: "Ralph W Chambers"
+      person_id: "91214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Druker"
+      performer: "John Ford"
+      person_id: "90518"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Elliott Nash"
+      performer: "Edward Andrews"
+      person_id: "27663"
+      covers: null
+      start: null
+      end: null
+    - character: "Louie; The Dook"
+      performer: "John Ford"
+      person_id: "90518"
+      covers: null
+      start: null
+      end: null
+    - character: "Harlow Edison"
+      performer: "Joseph Leon"
+      person_id: "59762"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Chandler; Nell Nash"
+      performer: "Kip McArdle"
+      person_id: "63900"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenkins; Mr. Thorpe"
+      performer: "Pat Patterson"
+      person_id: "86851"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jerome Chodorov"
+      person_id: "54786"
+    - department: "direction"
+      role: "Director"
       name: "Jerome Chodorov"
       person_id: "54786"
     - department: "design"
@@ -141,8 +189,22 @@ people:
       role: "costume designer"
       name: "Virginia Volland"
       person_id: "108058"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Virginia Volland"
+      person_id: "108058"
   producers:
     - role: "producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
       name: "Frederick Brisson"
       person_id: "36879"
   crew:
@@ -152,8 +214,32 @@ people:
     - role: "stage manager"
       name: "John Ford"
       person_id: "57468"
+    - role: "Production Stage Manager"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "Stage Manager"
+      name: "E W Swackhamer"
+      person_id: "26248"
+    - role: "Production Stage Manager"
+      name: "E W Swackhamer"
+      person_id: "26248"
+    - role: "Stage Manager"
+      name: "John Ford"
+      person_id: "90518"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joseph Leon"
+      person_id: "59762"
+      character: "Jenkins"
+    - role: "Replacement Performer"
+      name: "Lulu Bates"
+      person_id: "70188"
+      character: "Mathilda"
+    - role: "Replacement Performer"
+      name: "Kim McArdle"
+      person_id: "pbp-kimmcardle"
+      character: "Nell Nash"
 box_office:
   source: null
   first_week: null
@@ -183,11 +269,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -211,7 +295,7 @@ sources:
 
 # The Gazebo
 
-*Original play · opened 12 December 1958 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 12 December 1958 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -223,11 +307,12 @@ The Gazebo is a play by Alec Coppel based on a story by Coppel and his wife Myra
 | --- | --- |
 | Opened | 1958-12-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-06-27 |
 | Performances | 218 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -240,12 +325,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Dr. Wyner | Richard Poston |
 | Druker | John Ford |
+| Druker | John Ford |
 | Elliott Nash | Walter Slezak |
 | Harlow Edison | Edward Andrews |
 | Harlow Edison | Joseph Leon |
 | Jenkins | Leon Janney |
 | Louie | Don Grusso |
 | Mathilda | Jane Rose |
+| Mr. Thorpe | Ralph W Chambers |
 | Mrs. Chandler | Ruth Gillette |
 | Nell Nash | Jayne Meadows |
 | Nell Nash | Kip McArdle |
@@ -256,7 +343,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elliott Nash | Edward Andrews | Understudy/Swing |
+| Harlow Edison | Joseph Leon | Understudy/Swing |
+| Jenkins; Mr. Thorpe | Pat Patterson | Understudy/Swing |
+| Louie; The Dook | John Ford | Understudy/Swing |
+| Mrs. Chandler; Nell Nash | Kip McArdle | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jenkins | Joseph Leon | Replacement Performer |
+| Mathilda | Lulu Bates | Replacement Performer |
+| Nell Nash | Kim McArdle | Replacement Performer |
 
 ## Music
 
@@ -266,12 +367,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerome Chodorov |
 | director | Jerome Chodorov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Virginia Volland |
+| Lighting Design | Jo Mielziner |
 | associate scenic designer | John Harvey |
 | costume designer | Virginia Volland |
 | production designer | Jo Mielziner |
@@ -280,6 +384,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | Morton Gottlieb |
+| Press Associate | Mae Lyons, Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
+| Producer | Frederick Brisson, The Playwrights' Company |
 | business manager | Victor Samrock |
 | company manager | Morton Gottlieb |
 | press associate | Mae Lyons |
@@ -290,6 +399,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | E W Swackhamer, Fred Hebert |
+| Stage Manager | E W Swackhamer, John Ford |
 | production stage manager | E W Swackhamer |
 | stage manager | John Ford |
 
@@ -301,6 +412,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From a story by | Alec Coppel, Myra Coppel |
+| Minuet by | Zoya Leporska |
+| Production Design | Jo Mielziner |
+| Production Supervisor | Fred Hebert |
+| Writer | Alec Coppel |
 | playwright | Alec Coppel |
 | production supervisor | Fred Hebert |
 
@@ -323,7 +439,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -331,7 +446,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

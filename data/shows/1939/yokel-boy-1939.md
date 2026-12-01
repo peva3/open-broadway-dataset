@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1939-07-06"
       end: "1940-01-06"
@@ -478,6 +478,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Spud"
+      performer: "Jack Heller"
+      person_id: "50326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James L. A. Burrell"
+      person_id: "pbp-jameslaburrell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yokel Girl"
+      performer: "Miriam Franklin"
+      person_id: "80397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minute Man from Lexington"
+      performer: "James L. A. Burrell"
+      person_id: "pbp-jameslaburrell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorman; Yokel Boy"
+      performer: "Dick Langdon"
+      person_id: "23493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie; Yokel Girl"
+      performer: "Ruth Rathbun"
+      person_id: "97370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Gateman; Yokel Boy"
+      performer: "Jack Richards"
+      person_id: "50601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sherrif"
+      performer: "Ben Roberts"
+      person_id: "9279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gateman; Yokel Boy"
+      performer: "Sid Salzer"
+      person_id: "100041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelina Bouchet; Lady of the Ensemble"
+      performer: "Helene Standish"
+      person_id: "45836"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -490,6 +560,14 @@ people:
       role: "director"
       name: "Lew Brown"
       person_id: "66922"
+    - department: "direction"
+      role: "Director"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gene Snyder"
+      person_id: "38039"
     - department: "design"
       role: "costume designer"
       name: "Frances Feist"
@@ -498,7 +576,18 @@ people:
       role: "scenic designer"
       name: "Walter Jagemann"
       person_id: "109134"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Walter Jagemann"
+      person_id: "109134"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frances Feist"
+      person_id: "34620"
+  producers:
+    - role: "Producer"
+      name: "Lew Brown"
+      person_id: "66922"
   crew:
     - role: "assistant stage manager"
       name: "Mortimer O'Brien"
@@ -506,8 +595,41 @@ people:
     - role: "stage manager"
       name: "Robert Calley"
       person_id: "93844"
+    - role: "Stage Manager"
+      name: "Robert Calley"
+      person_id: "93844"
+    - role: "Assistant Stage Manager"
+      name: "Jay Conley"
+      person_id: "53259"
+    - role: "Assistant Stage Manager"
+      name: "Mortimer O'Brien"
+      person_id: "81918"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Evelyn Cooper"
+      person_id: "pbp-evelyncooper"
+      character: "Lady of the Ensemble"
+    - role: "Replacement Performer"
+      name: "Irene Austin"
+      person_id: "48387"
+      character: "Yokel Girl"
+    - role: "Replacement Performer"
+      name: "Mildred Hamilton"
+      person_id: "79770"
+      character: "Yokel Girl"
+    - role: "Replacement Performer"
+      name: "Peggy Conrad"
+      person_id: "88513"
+      character: "Yokel Girl"
+    - role: "Replacement Performer"
+      name: "Bubbles Gordon"
+      person_id: "pbp-bubblesgordon"
+      character: "Yokel Girl"
+    - role: "Replacement Performer"
+      name: "Jessie Fullam"
+      person_id: "pbp-jessiefullam"
+      character: "Yokel Girl"
 box_office:
   source: null
   first_week: null
@@ -564,7 +686,7 @@ sources:
 
 # Yokel Boy
 
-*Original musical · opened 06 July 1939 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 06 July 1939 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -576,11 +698,12 @@ Yokel Boy is a 1942 American comedy film directed by Joseph Santley and written 
 | --- | --- |
 | Opened | 1939-07-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-01-06 |
 | Performances | 208 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -593,14 +716,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Punko" Parks | Phil Silvers |
 | Angelina Bouchet | Helene Standish |
+| Angelina Bouchet; Lady of the Ensemble | Helene Standish |
 | Annie | Ann Canova |
 | Another Gateman | Jack Richards |
+| Another Gateman; Yokel Boy | Jack Richards |
 | Assistant to "Punko" Parks | Ray Clarke |
 | Blacksmith | Mark Plant |
 | Cliff Hawkins | Ralph Riggs |
 | Doorman | Dick Langdon |
+| Doorman; Yokel Boy | Dick Langdon |
 | Elmer Whipple | Buddy Ebsen |
 | Gateman | Sid Salzer |
+| Gateman; Yokel Boy | Sid Salzer |
 | Grandpa Hawkins, Mayor | Charles Althoff |
 | Hank | Zeke Canova |
 | Jimmy Powell | Ralph Holmes |
@@ -612,6 +739,7 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Marguerite De Coursey |
 | Lady of the Ensemble | Maxine Moore |
 | Marie | Ruth Rathbun |
+| Marie; Yokel Girl | Ruth Rathbun |
 | Mary Hawkins | Lois January |
 | Minute Man from Lexington | Turnley Walker |
 | Minute Man from Lexington | Charles Clarke |
@@ -623,11 +751,15 @@ No pre-Broadway engagement recorded.
 | Minute Man from Lexington | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Minute Man from Lexington | Phil Crosbie |
 | Minute Man from Lexington | Roy Johnston |
+| Minute Man from Lexington | James L. A. Burrell |
 | Mr. Rubbish | Lew Hearn |
 | Mrs. Hawkins | Almira Sessions |
 | Sheriff | Ben H Roberts |
+| Sherrif | Ben Roberts |
+| Spud | Jack Heller |
 | Spud | Jackie Heller |
 | Tiny | Dixie Dunbar |
+| Unnamed role | James L. A. Burrell |
 | Yokel Boy | Bob Beh |
 | Yokel Boy | Eddie Murray |
 | Yokel Boy | Mortimer O'Brien |
@@ -650,6 +782,7 @@ No pre-Broadway engagement recorded.
 | Yokel Girl | Marion Lulling |
 | Yokel Girl | Marjorie Johnstone |
 | Yokel Girl | Mary Joan Martin |
+| Yokel Girl | Miriam Franklin |
 | Yokel Girl | Miriam Franklyn |
 | Yokel Girl | Muriel Cole |
 | Yokel Girl | Natalie Wynn |
@@ -662,6 +795,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lady of the Ensemble | Evelyn Cooper | Replacement Performer |
+| Yokel Girl | Irene Austin | Replacement Performer |
+| Yokel Girl | Mildred Hamilton | Replacement Performer |
+| Yokel Girl | Peggy Conrad | Replacement Performer |
+| Yokel Girl | Bubbles Gordon | Replacement Performer |
+| Yokel Girl | Jessie Fullam | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -670,6 +814,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Gene Snyder |
+| Director | Lew Brown |
 | choreographer | Gene Snyder |
 | director | Lew Brown |
 
@@ -677,6 +823,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frances Feist |
+| Scenic Design | Walter Jagemann |
 | costume designer | Frances Feist |
 | scenic designer | Walter Jagemann |
 
@@ -684,6 +832,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Leon Spachner |
+| Press Representative | Harry Davies |
+| Producer | Lew Brown |
 | general manager | Leon Spachner |
 | press representative | Harry Davies |
 
@@ -691,6 +842,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jay Conley, Mortimer O'Brien |
+| Stage Manager | Robert Calley |
 | assistant stage manager | Mortimer O'Brien |
 | stage manager | Robert Calley |
 
@@ -700,7 +853,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Lew Brown |
+| Lyrics | Charles Tobias, Lew Brown, Sam H Stept |
+| Music | Charles Tobias, Lew Brown, Sam H Stept |
 
 ## Box Office
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-02-21"
-  closing: null
+  closing: "1935-03-01"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1935-02-21"
-      end: null
+      end: "1935-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -233,6 +233,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Quartermaster Swan"
+      performer: "Denis Gurney"
+      person_id: "22937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buttons; In the Street Scene"
+      performer: "Roy Le May"
+      person_id: "96569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Clerk"
+      performer: "James Macdonald"
+      person_id: "51852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "In the Street Scene"
+      performer: "Morton L Stevens"
+      person_id: "81939"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,12 +269,23 @@ people:
       role: "director (staging)"
       name: "Robert Ross"
       person_id: "94755"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Ross"
+      person_id: "94755"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -285,7 +324,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -315,12 +353,13 @@ sources:
 | --- | --- |
 | Opened | 1935-02-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-01 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -331,6 +370,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Buttons | Roy Le May |
+| Buttons; In the Street Scene | Roy Le May |
 | Captain Graham | Francis Compton |
 | Doctor Nichols | Kenneth Treseder |
 | Dora Bond | Jeanne Caselle |
@@ -339,6 +379,7 @@ No pre-Broadway engagement recorded.
 | Elsie Hallett | Ruth Vivian |
 | George Lancaster | Harry Green |
 | Hotel Clerk | "ii" James Macdonald |
+| Hotel Clerk | James Macdonald |
 | In the Street Scene | Sybil Campbell |
 | In the Street Scene | William Fender Jr. |
 | In the Street Scene | William M Griffith |
@@ -351,10 +392,12 @@ No pre-Broadway engagement recorded.
 | In the Street Scene | Jean Tate |
 | In the Street Scene | Mary Michael |
 | In the Street Scene | Barbara Allen |
+| In the Street Scene | Morton L Stevens |
 | In the Street Scene | Morton Stevens |
 | In the Street Scene | Roger Stearns |
 | Inspector Ross | Hale Norcross |
 | Millie Caulfield | Violet Besson |
+| Quartermaster Swan | Denis Gurney |
 | Quartermaster Swan | Dennis Gurney |
 | Sergeant Barnes | Edgar Kent |
 | Sophie Lancaster | Mabel Gore |
@@ -366,6 +409,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -374,18 +421,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Ross |
 | director (staging) | Robert Ross |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -400,6 +450,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Donald Blackwell, Theodore St John |
 | playwright | Theodore St John |
 
 ## Box Office
@@ -420,7 +471,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-10-10"
-  closing: null
+  closing: "1939-05-06"
 counts:
   previews: null
   performances: 247
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1938-10-10"
-      end: null
+      end: "1939-05-06"
       note: null
   pre_broadway:
     flagged: false
@@ -164,20 +164,45 @@ people:
       role: "conductor"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Conductor"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "direction"
       role: "director"
+      name: "Norman Marshall"
+      person_id: "85447"
+    - department: "direction"
+      role: "Director"
       name: "Norman Marshall"
       person_id: "85447"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "Producer"
+      name: "Norman Marshall"
+      person_id: "85447"
   crew:
     - role: "stage manager"
       name: "Elbert Gruver"
       person_id: "28950"
     - role: "assistant stage manager"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "Stage Manager"
+      name: "Elbert Gruver"
+      person_id: "28950"
+    - role: "Assistant Stage Manager"
       name: "John Fearnley"
       person_id: "57436"
   orchestra: []
@@ -214,7 +239,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -254,12 +278,13 @@ Wilde tried his hand at various literary …
 | --- | --- |
 | Opened | 1938-10-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-05-06 |
 | Performances | 247 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -294,28 +319,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Alexander Haas |
 | conductor | Alexander Haas |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Norman Marshall |
 | director | Norman Marshall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raymond Sovey |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Herman Bernstein |
+| Press Representative | Richard Maney |
+| Producer | Norman Marshall |
 | company manager | Herman Bernstein |
 | press representative | Richard Maney |
 
@@ -323,6 +359,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Fearnley |
+| Stage Manager | Elbert Gruver |
 | assistant stage manager | John Fearnley |
 | stage manager | Elbert Gruver |
 
@@ -334,6 +372,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Alexander Haas |
+| Writer | Leslie Stokes, Sewell Stokes |
 | assistant to raymond sovey | Jean Tait |
 | playwright | Leslie Stokes |
 | theatre owner / operator | Sam H Grisman |
@@ -356,7 +396,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

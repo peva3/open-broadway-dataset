@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-06-12"
   opening: "1996-07-14"
   closing: "1996-08-10"
 counts:
-  previews: null
+  previews: 38
   performances: 32
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Sandra Markowitz"
+      performer: "Jackie Apodaca"
+      person_id: "50783"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert Amundson; Leo Herman"
+      performer: "Jason Huber"
+      person_id: "53135"
+      covers: null
+      start: null
+      end: null
+    - character: "Murray Burns"
+      performer: "John Procaccino"
+      person_id: "58365"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick Burns"
+      performer: "Tré Roy"
+      person_id: "106278"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -109,6 +133,30 @@ people:
       role: "director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Michael Curry"
+      person_id: "78569"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development and Public Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "hair and wig designer"
       name: "Paul Huntley"
@@ -121,16 +169,53 @@ people:
       role: "lighting designer"
       name: "Rui Rita"
       person_id: "96857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Henry Dunn"
+      person_id: "46101"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard Dunning"
+      person_id: "92677"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "Production Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Peter Van Wagner"
+      person_id: "pbp-petervanwagner"
+      character: "Arnold/Leo"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1996-06-16"
@@ -204,11 +289,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -245,7 +327,8 @@ A Thousand Clowns is a comedic stage play written by American playwright Herb Ga
 | Field | Value |
 | --- | --- |
 | Opened | 1996-07-14 |
-| Previewed from | — |
+| Previewed from | 1996-06-12 |
+| Previews | 38 |
 | Closed | 1996-08-10 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -275,7 +358,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert Amundson; Leo Herman | Jason Huber | Understudy/Swing |
+| Murray Burns | John Procaccino | Understudy/Swing |
+| Nick Burns | Tré Roy | Understudy/Swing |
+| Sandra Markowitz | Jackie Apodaca | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arnold/Leo | Peter Van Wagner | Replacement Performer |
 
 ## Music
 
@@ -285,6 +379,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Development and Public Affairs | Julia C Levy |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Founding Director | Gene Feist |
+| Technical Director | Michael Curry |
 | director | Scott Ellis |
 | roundabout director of development / public affairs | Julia C Levy |
 | roundabout director of marketing | David B Steffen |
@@ -293,6 +393,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Rui Rita |
+| Scenic Design | Ben Edwards, Henry Dunn |
+| Sound Design | Richard Dunning |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Rui Rita |
 | sound designer | Richard Dunning |
@@ -301,6 +406,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Casting | Pat McCorkle |
+| Company Manager | Denys Baker |
+| Press Representative | Aperture Public Relations |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. Nappi / Eliran /murphy |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
@@ -312,6 +423,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jay Adler |
+| Stage Manager | Charles Kindl |
 | stage manager | Charles Kindl |
 
 ## Orchestra
@@ -322,6 +435,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Roundabout Artistic Associate | Jim Carnahan |
+| Writer | Herb Gardner |
 | playwright | Herb Gardner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -356,15 +471,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-10-18"
   opening: "1965-11-10"
   closing: "1966-04-16"
 counts:
-  previews: null
+  previews: 24
   performances: 179
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1965-11-10"
       end: "1966-04-16"
@@ -163,7 +163,88 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Tommy Layton"
+      performer: "Norman Barrs"
+      person_id: "85358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leslie Redford"
+      person_id: "66759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paulus"
+      performer: "Louis Gossett, Jr."
+      person_id: "pbp-louisgossettjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William"
+      performer: "Ed Hall"
+      person_id: "pbp-edhall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Koofer"
+      performer: "James Higgins"
+      person_id: "pbp-jameshiggins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse; Woman with Baby Carriage"
+      performer: "Sandra Kent"
+      person_id: "98488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Salem Ludwig"
+      person_id: "97843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Grossman"
+      performer: "Joe Silver"
+      person_id: "56509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Grossman"
+      performer: "Philip Vandervort"
+      person_id: "89869"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Helen Grossman"
+      performer: "Sandra Kent"
+      person_id: "98488"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter; William"
+      performer: "Charles Moore"
+      person_id: "16759"
+      covers: null
+      start: null
+      end: null
+    - character: "Joan"
+      performer: "Ella Thompson"
+      person_id: "29881"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -179,24 +260,72 @@ people:
       role: "orchestrator"
       name: "Michael Spivakowsky"
       person_id: "79194"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Meyer Kupferman"
+      person_id: "78365"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Meyer Kupferman"
+      person_id: "78365"
     - department: "direction"
       role: "director"
+      name: "Dore Schary"
+      person_id: "24571"
+    - department: "direction"
+      role: "Director"
       name: "Dore Schary"
       person_id: "24571"
     - department: "design"
       role: "lighting designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
   producers:
     - role: "producer"
       name: "Dore Schary"
       person_id: "24571"
+    - role: "Producer"
+      name: "Dore Schary"
+      person_id: "24571"
+    - role: "Producer"
+      name: "Theodore Mann"
+      person_id: "104166"
   crew:
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "Production Stage Manager"
+      name: "Jeb Schary"
+      person_id: "54119"
+    - role: "Production Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Salem Ludwig"
+      person_id: "97843"
+      character: "Harry Grossman; Zayda"
+    - role: "Replacement Performer"
+      name: "Ed Hall"
+      person_id: "pbp-edhall"
+      character: "Johannes"
+    - role: "Replacement Performer"
+      name: "Yaphet Kotto"
+      person_id: "112234"
+      character: "Paulus"
 box_office:
   source: null
   first_week: null
@@ -226,11 +355,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -253,7 +379,7 @@ sources:
 
 # The Zulu and the Zayda
 
-*Original musical · opened 10 November 1965 at the Cort Theatre (Broadway), New York*
+*Original musical · opened 10 November 1965 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -266,12 +392,13 @@ It also featured Yaphet Kotto in his first Broadway appearance. The production's
 | Field | Value |
 | --- | --- |
 | Opened | 1965-11-10 |
-| Previewed from | — |
+| Previewed from | 1965-10-18 |
+| Previews | 24 |
 | Closed | 1966-04-16 |
 | Performances | 179 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -282,36 +409,59 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Arthur Grossman | Philip Vandervort |
 | David Grossman | John Pleshette |
 | Dyckboom | Max Jacobs |
 | Eric | John Randolph Jones |
 | Groenwald | Robert Hewitt |
+| Harry Grossman | Joe Silver |
 | Helen Grossman | Sarah Cunningham |
 | Joan | Christine Spencer |
 | Johannes | Ossie Davis |
 | John | Yaphet Kotto |
+| Koofer | James Higgins |
 | Mourner | Sholom Ludvinsky |
 | Mr. Lamene | Charles Moore |
 | Mrs. Lamene | Ella Thompson |
 | Nurse | Sandra Kent |
+| Nurse; Woman with Baby Carriage | Sandra Kent |
+| Paulus | Louis Gossett, Jr. |
 | Performer | Joe Silver |
 | Performer | Louis Gossett |
 | Performer | Norman Barrs |
 | Performer | Philip Vandervort |
 | Peter | Peter DeAnda |
 | Policeman | David Mogck |
+| Tommy Layton | Norman Barrs |
+| Unnamed role | Leslie Redford |
+| Unnamed role | Salem Ludwig |
+| William | Ed Hall |
 | Zayda | Menasha Skulnik |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Helen Grossman | Sandra Kent | Understudy/Swing |
+| Joan | Ella Thompson | Understudy/Swing |
+| Peter; William | Charles Moore | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Harry Grossman; Zayda | Salem Ludwig | Replacement Performer |
+| Johannes | Ed Hall | Replacement Performer |
+| Paulus | Yaphet Kotto | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Meyer Kupferman |
+| Musical Supervisor | Meyer Kupferman |
 | lyricist | Harold J Rome |
 | musical director | Meyer Kupferman |
 | orchestrator | Michael Spivakowsky |
@@ -320,18 +470,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dore Schary |
 | director | Dore Schary |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | William and Jean Eckart |
+| Scenic Design | William and Jean Eckart |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lawrence Belling, Merle Debuskey, Reuben Rabinovitch, Violet Welles |
+| Producer | Dore Schary, Theodore Mann |
 | press representative | Violet Welles |
 | producer | Dore Schary |
 
@@ -339,6 +495,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Harry Young, Jeb Schary |
 | production stage manager | Harry Young |
 
 ## Orchestra
@@ -349,6 +506,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a story by | Dan Jacobson |
+| Book | Felix Leon, Howard Da Silva |
+| Conducted | Michael Spivakowsky |
+| Lyrics | Harold J Rome |
+| Music | Harold J Rome |
 | bookwriter | Howard Da Silva |
 | settings/lighting | Jean Eckart |
 | source material (based on story) | Dan Jacobson |
@@ -375,15 +537,13 @@ A zayda, as we learn, is a Jewish grandfather. This particular zayda is 79 years
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

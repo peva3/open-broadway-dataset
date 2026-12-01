@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-09-22"
   opening: "2005-10-18"
   closing: "2005-12-04"
 counts:
-  previews: null
+  previews: 29
   performances: 56
   intermissions: 2
 runtime_minutes: null
@@ -100,7 +100,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jane; Eva"
+      performer: "Crista Moore"
+      person_id: "20047"
+      covers: null
+      start: null
+      end: null
+    - character: "Geoffrey; Sidney"
+      performer: "Mark H Dold"
+      person_id: "74643"
+      covers: null
+      start: null
+      end: null
+    - character: "Ronald"
+      performer: "John Christopher Jones"
+      person_id: "57120"
+      covers: null
+      start: null
+      end: null
+    - character: "Marion"
+      performer: "Leslie Lyles"
+      person_id: "66723"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,6 +160,50 @@ people:
       role: "fight director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Henry Wishcamper"
+      person_id: "46464"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Casting Director"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Artistic Production"
+      name: "Michael Bush"
+      person_id: "78508"
     - department: "design"
       role: "assistant costume designer"
       name: "Alixandra Englund"
@@ -168,7 +236,49 @@ people:
       role: "assistant lighting designer"
       name: "Rachel Eichorn"
       person_id: "90838"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bruce Ellman"
+      person_id: "13162"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Andrew Lu"
+      person_id: "pbp-andrewlu"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Alixandra Englund"
+      person_id: "3630"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Rachel Eichorn"
+      person_id: "90838"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Erin Ballantine"
+      person_id: "31369"
+  producers:
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
   crew:
     - role: "production stage manager"
       name: "Diane DiVita"
@@ -179,6 +289,15 @@ people:
     - role: "mtc production manager"
       name: "Ryan McMahon"
       person_id: "97548"
+    - role: "MTC Production Manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+    - role: "Production Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+    - role: "Stage Manager"
+      name: "Neil Krasnow"
+      person_id: "84137"
   orchestra: []
   replacements: []
 box_office:
@@ -264,11 +383,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -305,7 +421,8 @@ Absurd Person Singular is a 1972 play by Alan Ayckbourn. Divided into three acts
 | Field | Value |
 | --- | --- |
 | Opened | 2005-10-18 |
-| Previewed from | — |
+| Previewed from | 2005-09-22 |
+| Previews | 29 |
 | Closed | 2005-12-04 |
 | Performances | 56 |
 | Intermissions | 2 |
@@ -336,7 +453,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Geoffrey; Sidney | Mark H Dold | Understudy/Swing |
+| Jane; Eva | Crista Moore | Understudy/Swing |
+| Marion | Leslie Lyles | Understudy/Swing |
+| Ronald | John Christopher Jones | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -346,6 +472,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Henry Wishcamper |
+| Director | John Tillinger |
+| Fight Director | Rick Sordelet |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Casting Director | David Caparelliotis |
+| MTC Director of Artistic Development | Paige Evans |
+| MTC Director of Artistic Operations | Mandy Greenfield |
+| MTC Director of Artistic Production | Michael Bush |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Jill Turner Lloyd |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | assistant director | Henry Wishcamper |
 | director | John Tillinger |
 | fight director | Rick Sordelet |
@@ -359,6 +496,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Alixandra Englund |
+| Assistant Lighting Designer | Rachel Eichorn |
+| Assistant Scenic Designer | Andrew Lu |
+| Assistant Sound Designer | Erin Ballantine |
+| Associate Scenic Designer | Eric Renschler |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Bruce Ellman |
 | assistant costume designer | Alixandra Englund |
 | assistant lighting designer | Rachel Eichorn |
 | assistant sound designer | Erin Ballantine |
@@ -372,6 +518,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Marketing Consultant | TMG - The Marketing Group |
+| Press Representative | Aaron Meier, Chris Boneau, Jim Byk |
+| Producer | Manhattan+Theatre+Club |
 | advertising | Inc. Spotco |
 | casting | Nancy Piccione |
 | company manager | Denise Cooper |
@@ -384,6 +538,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Production Manager | Ryan McMahon |
+| Production Stage Manager | Diane DiVita |
+| Stage Manager | Neil Krasnow |
 | mtc production manager | Ryan McMahon |
 | production stage manager | Diane DiVita |
 | stage manager | Neil Krasnow |
@@ -396,6 +553,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Charlotte Fleck |
+| Photographer | Joan Marcus |
+| Playwright | Alan Ayckbourn |
 | dialect coach | Charlotte Fleck |
 | playwright | Alan Ayckbourn |
 | production assistant | Anne Michelson |
@@ -433,15 +593,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

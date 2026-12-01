@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hessy McMorna"
+      performer: "Margo"
+      person_id: "pbp-margo"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,14 +94,28 @@ people:
       role: "director"
       name: "Arthur Shields"
       person_id: "7300"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Shields"
+      person_id: "7300"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mercedes"
+      person_id: "pbp-mercedes"
   producers:
     - role: "producer"
       name: "Jack Kirkland"
       person_id: "50385"
+    - role: "Producer"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -160,6 +181,7 @@ sources:
 | --- | --- |
 | Opened | 1941-02-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-02-23 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -177,6 +199,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Davey Deasy | Art Smith |
 | Father Conn | Hale Norcross |
+| Hessy McMorna | Margo |
 | Hugh McMorna | Lloyd Gough |
 | Kevin McMorna | Arthur Shields |
 | Mosey Furlong | Barry Fitzgerald |
@@ -189,6 +212,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -197,18 +224,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Shields |
 | director | Arthur Shields |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Mercedes |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Kirkland, The Theatre Guild |
 | producer | Jack Kirkland |
 
 ## Stage Crew
@@ -223,6 +253,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Louis D'Alton |
 | playwright | Louis D'Alton |
 
 ## Box Office

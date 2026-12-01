@@ -14,7 +14,7 @@ dates:
   closing: "2017-01-08"
 counts:
   previews: null
-  performances: 0
+  performances: 85
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -79,7 +79,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Marvin; Whizzer; Mendel"
+      performer: "Colin Hanlon"
+      person_id: "pbp-colinhanlon"
+      covers: null
+      start: null
+      end: null
+    - character: "Marvin; Whizzer; Mendel"
+      performer: "Tally Sessions"
+      person_id: "102967"
+      covers: null
+      start: null
+      end: null
+    - character: "Jason"
+      performer: "Peyton Lusk"
+      person_id: "pbp-peytonlusk"
+      covers: null
+      start: null
+      end: null
+    - character: "Trina; Dr. Charlotte; Cordelia"
+      performer: "Courtney Balan"
+      person_id: "19899"
+      covers: null
+      start: null
+      end: null
+    - character: "Trina; Dr. Charlotte; Cordelia"
+      performer: "Stephanie Umoh"
+      person_id: "101179"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -95,6 +125,18 @@ people:
       role: "lyricist"
       name: "William Finn"
       person_id: "110610"
+    - department: "music"
+      role: "Conductor"
+      name: "Vadim Feichtner"
+      person_id: "106517"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Gardos"
+      person_id: "21757"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -111,6 +153,38 @@ people:
       role: "choreographer"
       name: "Spencer Liff"
       person_id: "100685"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Spencer Liff"
+      person_id: "100685"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Eric Santagata"
+      person_id: "31242"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Ellenore Scott"
+      person_id: "pbp-ellenorescott"
+    - department: "direction"
+      role: "Director of Marketing, Lincoln Center Theater"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "Producing Artistic Director, Lincoln Center Theater"
+      name: "Andre Bishop"
+      person_id: "4519"
+    - department: "direction"
+      role: "Managing Director, Lincoln Center Theater"
+      name: "Adam Siegel"
+      person_id: "824"
+    - department: "direction"
+      role: "Executive Director of Development & Planning, Lincoln Center Theater"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -131,6 +205,46 @@ people:
       role: "costume designer"
       name: "Jennifer Caprio"
       person_id: "54507"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Rachel Roberts"
+      person_id: "90869"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Johanna Pan"
+      person_id: "pbp-johannapan"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Christopher Lundahl"
+      person_id: "pbp-christopherlundahl"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joshua Reid"
+      person_id: "60369"
+    - department: "design"
+      role: "Associate Hair and Wig Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Mindich Chair Musical Theatre Associate Producer, Lincoln Center Theater"
+      name: "Ira Weitzman"
+      person_id: "48377"
   producers:
     - role: "producer (senior vice president, jujamcyn theaters)"
       name: "Jack Viertel"
@@ -144,11 +258,51 @@ people:
     - role: "producer (president emeritus, jujamcyn theaters)"
       name: "Rocco Landesman"
       person_id: "95226"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
       name: "Scott Rollison"
       person_id: "99049"
-  orchestra: []
+    - role: "Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Associate Production Manager"
+      name: "Kevin Orzechowski"
+      person_id: "pbp-kevinorzechowski"
+    - role: "Assistant Production Manager"
+      name: "Polina Minchuk"
+      person_id: "pbp-polinaminchuk"
+    - role: "Production Stage Manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+    - role: "1st Assistant Stage Manager"
+      name: "Zac Chandler"
+      person_id: "pbp-zacchandler"
+    - role: "2nd Assistant Stage Manager"
+      name: "Samantha Fremer"
+      person_id: "pbp-samanthafremer"
+    - role: "Props Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Vadim Feichtner"
+      person_id: "106517"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "David Gardos"
+      person_id: "21757"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Jay Mack"
+      person_id: "pbp-jaymack"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -328,11 +482,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -371,8 +523,9 @@ Falsettos premiered on Broadway in 1992 and was nominated for seven Tony Awards,
 | --- | --- |
 | Opened | 2016-10-27 |
 | Previewed from | 2016-09-29 |
+| Previews | unknown |
 | Closed | 2017-01-08 |
-| Performances | unknown |
+| Performances | 85 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Walter Kerr Theatre, New York |
@@ -398,12 +551,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jason | Peyton Lusk | Understudy/Swing |
+| Marvin; Whizzer; Mendel | Tally Sessions | Understudy/Swing |
+| Marvin; Whizzer; Mendel | Colin Hanlon | Understudy/Swing |
+| Trina; Dr. Charlotte; Cordelia | Stephanie Umoh | Understudy/Swing |
+| Trina; Dr. Charlotte; Cordelia | Courtney Balan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | David Gardos |
+| Conductor | Vadim Feichtner |
+| Orchestrations | Michael Starobin |
 | lyricist | William Finn |
 | musical director | Vadim Feichtner |
 | original orchestrator | Michael Starobin |
@@ -412,6 +578,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Ellenore Scott |
+| Associate Director | Eric Santagata |
+| Choreographer | Spencer Liff |
+| Director | James Lapine |
+| Director of Marketing, Lincoln Center Theater | Linda Mason Ross |
+| Executive Director of Development & Planning, Lincoln Center Theater | Hattie K Jutagir |
+| Managing Director, Lincoln Center Theater | Adam Siegel |
+| Producing Artistic Director, Lincoln Center Theater | Andre Bishop |
 | choreographer | Spencer Liff |
 | director | James Lapine |
 | producer (managing director, lincoln center theater) | Adam Siegel |
@@ -421,6 +595,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Johanna Pan |
+| Assistant Lighting Designer | Christopher Lundahl |
+| Associate Hair and Wig Designer | Tommy Kurzman |
+| Associate Lighting Designer | Kirk Fitzgerald |
+| Associate Set Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Designer | Joshua Reid |
+| Hair and Wig Designer | Tom Watson |
+| Make-up Designer | Rachel Roberts |
+| Mindich Chair Musical Theatre Associate Producer, Lincoln Center Theater | Ira Weitzman |
 | costume designer | Jennifer Caprio |
 | lighting designer | Jeff Croiter |
 | mindich chair musical theater associate producer | Ira Weitzman |
@@ -431,6 +614,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising, Marketing, Digital | SpotCo |
+| Associate General Manager | Meghan Lantzy |
+| Casting | Eric Woodall, Tara Rubin |
+| Company Manager | Matthew Markoff |
+| General Manager | Jessica Niebanck |
+| General Press Agent | Philip Rinaldi |
+| Press Assistant | Ashley Downey |
+| Press Associate | Amanda Kaus |
+| Producer | Lincoln Center Theater |
 | casting | Eric Woodall |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
 | producer (president emeritus, jujamcyn theaters) | Rocco Landesman |
@@ -441,16 +633,43 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Assistant Stage Manager | Zac Chandler |
+| 2nd Assistant Stage Manager | Samantha Fremer |
+| Assistant Production Manager | Polina Minchuk |
+| Associate Production Manager | Kevin Orzechowski |
+| Production Manager | Paul Smithyman |
+| Production Stage Manager | Scott Taylor Rollison |
+| Props Supervisor | Kathy FabianPropstar |
 | production stage manager | Scott Rollison |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums/Percussion | Jay Mack |
+| Keyboard | David Gardos |
+| Piano | Vadim Feichtner |
+| Reeds | Rick Heckman |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Synthesizer Programmer | Jeremy King |
+| Book | James Lapine, William Finn |
+| Costumes | Jennifer Caprio |
+| Dance Captain | Tally Sessions |
+| Lighting | Jeff Croiter |
+| Music Coordinator | Michael Keller |
+| Music Copying | Emily Grishman Music Preparation |
+| Music Direction | Vadim Feichtner |
+| Music and Lyrics | William Finn |
+| Produced in association with | Jujamcyn Theaters |
+| Production Photographer | Joan Marcus |
+| Sets | David Rockwell |
+| Sound | Dan Moses Schreier |
+| Synthesizer Programmer | Randy Cohen Keyboards, Taylor Williams |
+| Technical Supervision | Patrick Merryman, William Nagle |
 | bookwriter | James Lapine |
 
 ## Box Office
@@ -498,12 +717,9 @@ It is 1981, two years later. Two new characters are introduced: Marvin's lesbian
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

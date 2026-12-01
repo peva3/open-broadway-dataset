@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-04-15"
-  closing: null
+  closing: "1933-04-30"
 counts:
   previews: null
   performances: 9
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1933-04-15"
-      end: null
+      end: "1933-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Benjamin Lassiter"
+      performer: "John Litel"
+      person_id: "57988"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,12 +101,23 @@ people:
       role: "director (staging)"
       name: "Priestly Morrison"
       person_id: "90400"
+    - department: "direction"
+      role: "Staging"
+      name: "Priestly Morrison"
+      person_id: "90400"
     - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
   producers:
     - role: "producer"
+      name: "Samuel Wallach"
+      person_id: "98430"
+    - role: "Producer"
       name: "Samuel Wallach"
       person_id: "98430"
   crew: []
@@ -138,7 +156,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -168,12 +185,13 @@ sources:
 | --- | --- |
 | Opened | 1933-04-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-04-30 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -185,6 +203,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Arthur Carrington | Donald Randolph |
 | Benjamin Lassiter | John B Litel |
+| Benjamin Lassiter | John Litel |
 | Jason Williams | Richard Ewell |
 | Lem Highsmith | Herbert Heywood |
 | Mrs. Williams | Mary Horne |
@@ -198,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -206,18 +229,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Priestly Morrison |
 | director (staging) | Priestly Morrison |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Samuel Wallach |
 | producer | Samuel Wallach |
 
 ## Stage Crew
@@ -232,6 +258,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jessica Ball |
 | playwright | Jessica Ball |
 
 ## Box Office
@@ -252,7 +279,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1948-11-03"
       end: "1948-11-27"
@@ -268,6 +268,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Belleisle"
+      performer: "Harry Bolden"
+      person_id: "pbp-harrybolden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blind Philip"
+      performer: "Harold Desverney"
+      person_id: "43252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned Bennett"
+      performer: "Robert Earl Jones"
+      person_id: "94037"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -276,10 +297,18 @@ people:
       role: "choral director"
       name: "Joshua Lee"
       person_id: "60362"
+    - department: "music"
+      role: "Choral Director"
+      name: "Joshua Lee"
+      person_id: "60362"
     - department: "direction"
       role: "director (staging)"
       name: "Martin Ritt"
       person_id: "75343"
+    - department: "direction"
+      role: "Staging"
+      name: "Martin Ritt"
+      person_id: "89529"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -288,11 +317,25 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "Allyn Rice"
+      person_id: "3903"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Associate Producer"
       name: "Allyn Rice"
       person_id: "3903"
   crew: []
@@ -352,7 +395,7 @@ sources:
 
 # Set My People Free
 
-*Original play · opened 03 November 1948 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 03 November 1948 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -360,11 +403,12 @@ sources:
 | --- | --- |
 | Opened | 1948-11-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-11-27 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -380,9 +424,11 @@ No pre-Broadway engagement recorded.
 | Adam | Merritt Smith |
 | Aneas | William Warfield |
 | Belleisle | G. I. Harry Bolden |
+| Belleisle | Harry Bolden |
 | Benbow | Wanza L King |
 | Blanche | Urylee Leonardos |
 | Blind Philip | Harold Des Verney |
+| Blind Philip | Harold Desverney |
 | Captain Wilson | Blaine Cordner |
 | Cuppy | Theodore Hines |
 | Denmark | Juano Hernandez |
@@ -396,6 +442,7 @@ No pre-Broadway engagement recorded.
 | Mingo Harth | Eric Burroughs |
 | Monday Gell | Charles McRae |
 | Morris Brown | Frank Wilson |
+| Ned Bennett | Robert Earl Jones |
 | Patrolman | Tyler Carpenter |
 | Perault Prioleau | John Bouie |
 | Peter Poyas | Earl Sydnor |
@@ -416,22 +463,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Joshua Lee |
 | choral director | Joshua Lee |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Martin Ritt |
 | director (staging) | Martin Ritt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Ralph Alswang |
 | costume designer | Ernest Schrapps |
 | scenic designer | Ralph Alswang |
 
@@ -439,6 +494,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Allyn Rice |
+| Producer | The Theatre Guild |
 | associate producer | Allyn Rice |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -454,6 +511,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dorothy Heyward |
 | playwright | Dorothy Heyward |
 
 ## Box Office

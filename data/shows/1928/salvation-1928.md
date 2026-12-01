@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-01-31"
-  closing: null
+  closing: "1928-02-01"
 counts:
   previews: null
   performances: 31
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1928-01-31"
-      end: null
+      end: "1928-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Victor"
+      performer: "Donald Gallaher"
+      person_id: "76446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Porter; Photographer"
+      performer: "George Colan"
+      person_id: "38530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chicago News; First Woman"
+      performer: "Bernice Richmond"
+      person_id: "9765"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,7 +199,14 @@ people:
       role: "director (staging)"
       name: "Arthur Hopkins"
       person_id: "7072"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   crew: []
   orchestra: []
   replacements: []
@@ -215,7 +243,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -245,12 +272,13 @@ sources:
 | --- | --- |
 | Opened | 1928-01-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-02-01 |
 | Performances | 31 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -261,11 +289,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Porter | George Colan |
+| A Porter; Photographer | George Colan |
 | Another Porter | Stephen Irving |
 | Bethany | Pauline Lord |
 | Brady | George MacFarlane |
 | Chicago Herald and Examiner | Jarvis Kerr |
 | Chicago News | Bernice Richmond |
+| Chicago News; First Woman | Bernice Richmond |
 | Chicago Tribune | Jean Rich |
 | First Man | Thomas Meegan |
 | Mrs. Albertson | Mary Hubbard |
@@ -275,6 +305,7 @@ No pre-Broadway engagement recorded.
 | Second Woman | Marjorie Main |
 | The Detroit Free Press | George Cassellberry |
 | Third Woman | Maud Sinclair |
+| Victor | Donald Gallaher |
 | Victor | Donald Gallaher |
 | Virgie | Emma Wise |
 | Waiter | Edward Broadley |
@@ -287,6 +318,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -295,6 +330,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
 ## Design
@@ -303,7 +339,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hopkins |
 
 ## Stage Crew
 
@@ -317,6 +355,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles MacArthur, Sidney Howard |
 | playwright | Charles MacArthur |
 
 ## Box Office
@@ -337,7 +376,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

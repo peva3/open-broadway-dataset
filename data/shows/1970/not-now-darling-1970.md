@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-10-20"
   opening: "1970-10-29"
   closing: "1970-11-14"
 counts:
-  previews: null
+  previews: 11
   performances: 21
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Arnold Crouch; Gilbert Bodley; Harry McMichael; Mr. Fencham; Mr. Lawson"
+      performer: "Hugh Alexander"
+      person_id: "47634"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Whittington; Sue Lawson"
+      performer: "Pamela Gruen"
+      person_id: "86637"
+      covers: null
+      start: null
+      end: null
+    - character: "Maude Bodley; Miss Tipdale; Mrs. Fencham"
+      performer: "Elizabeth Owens"
+      person_id: "29702"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,10 +154,18 @@ people:
       role: "director"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "production designer"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Hairstylist"
+      name: "Pierre Hambur"
+      person_id: "pbp-pierrehambur"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -150,8 +176,23 @@ people:
     - role: "associate producer"
       name: "Sheldon B Guren"
       person_id: "99675"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Associate Producer"
+      name: "Sheldon B Guren"
+      person_id: "99675"
+    - role: "Associate Producer"
+      name: "Edward Ginsberg"
+      person_id: "pbp-edwardginsberg"
   crew:
     - role: "stage manager"
+      name: "Pamela Gruen"
+      person_id: "86637"
+    - role: "Stage Manager"
+      name: "Hugh Alexander"
+      person_id: "47634"
+    - role: "Stage Manager"
       name: "Pamela Gruen"
       person_id: "86637"
   orchestra: []
@@ -185,11 +226,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -223,7 +261,8 @@ Not Now, Darling is a 1967 farce written by English playwrights John Chapman and
 | Field | Value |
 | --- | --- |
 | Opened | 1970-10-29 |
-| Previewed from | — |
+| Previewed from | 1970-10-20 |
+| Previews | 11 |
 | Closed | 1970-11-14 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -258,7 +297,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arnold Crouch; Gilbert Bodley; Harry McMichael; Mr. Fencham; Mr. Lawson | Hugh Alexander | Understudy/Swing |
+| Maude Bodley; Miss Tipdale; Mrs. Fencham | Elizabeth Owens | Understudy/Swing |
+| Miss Whittington; Sue Lawson | Pamela Gruen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -268,18 +315,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | director | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Hairstylist | Pierre Hambur |
 | production designer | Lloyd Burlingame |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Edward Ginsberg, Sheldon B Guren |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | James M Nederlander |
 | associate producer | Sheldon B Guren |
 | press representative | Sol Jacobson |
 | producer | James M Nederlander |
@@ -289,6 +341,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Hugh Alexander, Pamela Gruen |
 | stage manager | Pamela Gruen |
 
 ## Orchestra
@@ -299,6 +352,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Furs | Monsieur Leon |
+| Produced By Arrangement with | Michael Codron |
+| Produced by | George M. Steinbrenner III |
+| Production Design | Lloyd Burlingame |
+| Production Supervisor | Ben Janney |
+| Writer | John Chapman, Ray Cooney |
 | playwright | Ray Cooney |
 | production supervisor | Ben Janney |
 
@@ -320,15 +379,13 @@ Not Now, Darling is a romantic comedy featuring a cast size of six women and fiv
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

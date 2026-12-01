@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-06-22"
-  closing: null
+  closing: "1931-06-30"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1931-06-22"
-      end: null
+      end: "1931-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Policeman"
+      performer: "George Clarke"
+      person_id: "76454"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,10 +101,17 @@ people:
       role: "director (staging)"
       name: "Dan Malloy"
       person_id: "20692"
+    - department: "direction"
+      role: "Staging"
+      name: "Dan Malloy"
+      person_id: "20692"
   producers:
     - role: "producer"
       name: "Inc. Seecil Productions"
       person_id: "99207"
+    - role: "Producer"
+      name: "Seecil Productions, Inc."
+      person_id: "pbp-seecilproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -134,7 +148,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -164,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1931-06-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -186,6 +200,7 @@ No pre-Broadway engagement recorded.
 | Patricia Harford | Cecil Spooner |
 | Penelope Forrest | Ida Anderson |
 | Policeman | George Clark |
+| Policeman | George Clarke |
 | Thomas Clay Dayton | Don Costello |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -193,6 +208,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -202,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Dan Malloy |
 | director (staging) | Dan Malloy |
 
 ## Design
@@ -212,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Seecil Productions, Inc. |
 | producer | Inc. Seecil Productions |
 
 ## Stage Crew
@@ -226,6 +247,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bernard J McOwen |
 | playwright | Bernard J McOwen |
 
 ## Box Office
@@ -246,7 +268,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

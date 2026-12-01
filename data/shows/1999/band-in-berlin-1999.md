@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-02-19"
   opening: "1999-03-07"
   closing: "1999-03-21"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1999-03-07"
       end: "1999-03-21"
@@ -100,12 +100,76 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Baritone (Roman Cycowski)"
+      performer: "Peter Becker"
+      person_id: "89020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Tenor (Ari Leshnikoff)"
+      performer: "Mark Bleeke"
+      person_id: "74586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Tenor (Erich Collin)"
+      performer: "Timothy Leigh Evans"
+      person_id: "105078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyric Baritone (Harry Frommermann)"
+      performer: "Hugo Munday"
+      person_id: "47774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bass (Robert Biberti)"
+      performer: "Wilbur Pauley"
+      person_id: "109844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pianist (Erwin Bootz)"
+      performer: "Robert Wolinsky"
+      person_id: "95010"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "First Tenor (Ari Leshnikoff); Second Tenor (Erich Collin)"
+      performer: "John Easterlin"
+      person_id: "57364"
+      covers: null
+      start: null
+      end: null
+    - character: "Baritone (Roman Cycowski); Lyric Baritone (Harry Frommermann)"
+      performer: "Eric Edlund"
+      person_id: "31147"
+      covers: null
+      start: null
+      end: null
+    - character: "Bass (Robert Biberti)"
+      performer: "Seth Malkin"
+      person_id: "99342"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Wilbur Pauley"
+      person_id: "109844"
+    - department: "music"
+      role: "Musical Director"
       name: "Wilbur Pauley"
       person_id: "109844"
     - department: "direction"
@@ -116,6 +180,30 @@ people:
       role: "director"
       name: "Susan Feldman"
       person_id: "102084"
+    - department: "direction"
+      role: "Co-Director"
+      name: "Susan Feldman"
+      person_id: "102084"
+    - department: "direction"
+      role: "Staging"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Co-Director"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jonathan Cerullo"
+      person_id: "pbp-jonathancerullo"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jonathan Cerullo"
+      person_id: "pbp-jonathancerullo"
     - department: "design"
       role: "sound designer"
       name: "David Schnirman"
@@ -128,6 +216,42 @@ people:
       role: "lighting designer"
       name: "Kirk Bookman"
       person_id: "63921"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jonathan Bixby"
+      person_id: "59098"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregory Gale"
+      person_id: "41967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kirk Bookman"
+      person_id: "63921"
+    - department: "design"
+      role: "Sound Design"
+      name: "David S. Schnirman"
+      person_id: "pbp-davidsschnirman"
+    - department: "design"
+      role: "Media Designer"
+      name: "Richard Law"
+      person_id: "92906"
+    - department: "design"
+      role: "NY Make-up Design"
+      name: "Bobby Miller"
+      person_id: "pbp-bobbymiller"
+    - department: "design"
+      role: "NY Make-up Design"
+      name: "Melinda Kuhn"
+      person_id: "pbp-melindakuhn"
+    - department: "design"
+      role: "Florida Make-up Design"
+      name: "Ruth Pongstaphone"
+      person_id: "97361"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Julie Seitel"
+      person_id: "pbp-julieseitel"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -144,6 +268,48 @@ people:
     - role: "producer"
       name: "Randall L Wreghitt"
       person_id: "91297"
+    - role: "Producer"
+      name: "Robert V Straus"
+      person_id: "94920"
+    - role: "Producer"
+      name: "Jeffrey Ash"
+      person_id: "pbp-jeffreyash"
+    - role: "Producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+    - role: "Producer"
+      name: "Gayle Francis"
+      person_id: "pbp-gaylefrancis"
+    - role: "Producer"
+      name: "Marcia Roberts"
+      person_id: "72183"
+    - role: "Producer"
+      name: "DLT Entertainment"
+      person_id: "pbp-dltentertainment"
+    - role: "Producer"
+      name: "ZDF Enterprises"
+      person_id: "pbp-zdfenterprises"
+    - role: "Originating Producer"
+      name: "Arts+at+St+Ann's"
+      person_id: "7433"
+    - role: "Originating Producer"
+      name: "American Music Theater Festival"
+      person_id: "pbp-americanmusictheaterfestival"
+    - role: "Associate Producer"
+      name: "Marsha Dubrow"
+      person_id: "pbp-marshadubrow"
+    - role: "Associate Producer"
+      name: "Gilford/Freeley"
+      person_id: "pbp-gilfordfreeley"
+    - role: "Associate Producer"
+      name: "Kathleen O'Grady"
+      person_id: "pbp-kathleenogrady"
+    - role: "Associate Producer"
+      name: "Geoffrey Shearing"
+      person_id: "pbp-geoffreyshearing"
+    - role: "Associate Producer"
+      name: "Joseph S Steinberg"
+      person_id: "59988"
   crew:
     - role: "stage manager"
       name: "Debora F Porazzi"
@@ -151,7 +317,17 @@ people:
     - role: "production stage manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Robert Mark Kalfin"
+      person_id: "94496"
+    - role: "Stage Manager"
+      name: "Debora F Porazzi"
+      person_id: "22654"
+  orchestra:
+    - instrument: "Keyboard Arrangements"
+      performer: "Robert Wolinsky"
+      person_id: "95010"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -207,12 +383,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -232,19 +405,20 @@ sources:
 
 # Band in Berlin
 
-*Original play · opened 07 March 1999 at the Hayes Theatre, New York*
+*Original play · opened 07 March 1999 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1999-03-07 |
-| Previewed from | — |
+| Previewed from | 1999-02-19 |
+| Previews | unknown |
 | Closed | 1999-03-21 |
 | Performances | 17 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -256,32 +430,51 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ari Leshnikoff | Mark Bleeke |
+| Baritone (Roman Cycowski) | Peter Becker |
+| Bass (Robert Biberti) | Wilbur Pauley |
 | Erich Collin | John Easterlin |
 | Erich Collin/2d Tenor | Timothy Leigh Evans |
 | Erwin Bootz/Pianist | Robert Wolinsky |
+| First Tenor (Ari Leshnikoff) | Mark Bleeke |
 | Harry Frommermann/Lyric Baritone | Hugo Munday |
+| Lyric Baritone (Harry Frommermann) | Hugo Munday |
+| Pianist (Erwin Bootz) | Robert Wolinsky |
 | Robert Biberti | Seth Malkin |
 | Robert Biberti/Bass | Wilbur Pauley |
 | Roman Cycowski | Eric Edlund |
 | Roman Cycowski | Peter Becker |
 | Roman Cycowski (film & voice over) | Herbert Rubens |
+| Second Tenor (Erich Collin) | Timothy Leigh Evans |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baritone (Roman Cycowski); Lyric Baritone (Harry Frommermann) | Eric Edlund | Understudy/Swing |
+| Bass (Robert Biberti) | Seth Malkin | Understudy/Swing |
+| First Tenor (Ari Leshnikoff); Second Tenor (Erich Collin) | John Easterlin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Wilbur Pauley |
 | musical director | Wilbur Pauley |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jonathan Cerullo |
+| Choreographer | Jonathan Cerullo, Patricia Birch |
+| Co-Director | Patricia Birch, Susan Feldman |
+| Staging | Patricia Birch |
 | assistant choreographer | Jonathan Stuart Cerullo |
 | director | Susan Feldman |
 
@@ -289,6 +482,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Julie Seitel |
+| Costume Design | Gregory Gale, Jonathan Bixby |
+| Florida Make-up Design | Ruth Pongstaphone |
+| Lighting Design | Kirk Bookman |
+| Media Designer | Richard Law |
+| NY Make-up Design | Bobby Miller, Melinda Kuhn |
+| Sound Design | David S. Schnirman |
 | costume designer | Gregory A Gale |
 | lighting designer | Kirk Bookman |
 | sound designer | David Schnirman |
@@ -297,6 +497,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | Geoffrey Shearing, Gilford/Freeley, Joseph S Steinberg, Kathleen O'Grady, Marsha Dubrow |
+| Casting | Johnson Liff Associates |
+| Company Manager | Ellen Rusconi |
+| General Manager | Robert V Straus |
+| General Press Representative | James LL Morrison |
+| Marketing | Pro-Marketing |
+| Originating Producer | American Music Theater Festival, Arts+at+St+Ann's |
+| Press Representative | Candi Adams, James Morrison |
+| Producer | DLT Entertainment, Gayle Francis, Jeffrey Ash, Marcia Roberts, Randall L Wreghitt, Robert V Straus, ZDF Enterprises |
 | advertising | Jon Bierman |
 | associate producer | Joseph S Steinberg |
 | casting | Johnson Liff Associates |
@@ -313,17 +523,31 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Mark Kalfin |
+| Stage Manager | Debora F Porazzi |
 | production stage manager | Robert Mark Kalfin |
 | stage manager | Debora F Porazzi |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Keyboard Arrangements | Robert Wolinsky |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Susan Feldman |
+| Conception | Susan Feldman |
+| English translations | Wilbur Pauley |
+| Filmmaker | Eric Rodine |
+| Music Preparation | Wayne Hankin |
+| Photographer | Carol Rosegg |
+| Production Supervisor | Harris Production Services |
+| Puppet Design | Stephen Kaplin |
+| Set Design | Douglas W Schmidt |
+| Video Design | Anthony Chase |
 | bookwriter | Susan Feldman |
 | conceiver | Wilbur Pauley |
 | film sequences | Eric Rodine |
@@ -365,15 +589,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

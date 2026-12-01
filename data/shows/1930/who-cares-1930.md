@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-07-08"
-  closing: null
+  closing: "1930-08-01"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Chanin's 46th Street Theatre"
       city: "New York"
       start: "1930-07-08"
-      end: null
+      end: "1930-08-01"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The Templeton Brothers"
+      person_id: "pbp-thetempletonbrothers"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -158,10 +165,25 @@ people:
       role: "director"
       name: "George Vivian"
       person_id: "39526"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "direction"
+      role: "Director"
+      name: "William Holbrook"
+      person_id: "110863"
+    - department: "direction"
+      role: "Director"
+      name: "George Vivian"
+      person_id: "39526"
   producers:
     - role: "producer"
       name: "Inc. The Satirists"
       person_id: "103904"
+    - role: "Producer"
+      name: "The Satirists, Inc."
+      person_id: "pbp-thesatiristsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -198,7 +220,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -228,12 +249,13 @@ sources:
 | --- | --- |
 | Opened | 1930-07-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-08-01 |
 | Performances | 32 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Chanin's 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -259,12 +281,17 @@ No pre-Broadway engagement recorded.
 | Performer | Peggy O'Neill |
 | Performer | Percy Helton |
 | Performer | Robert Pitkin |
+| Performer | The Templeton Brothers |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -277,6 +304,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Clarke Lilley, George Vivian, William Holbrook |
 | director | George Vivian |
 
 ## Design
@@ -287,6 +315,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Satirists, Inc. |
 | producer | Inc. The Satirists |
 
 ## Stage Crew
@@ -301,6 +330,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Bertrand Robinson, Edward Clarke Lilley, John Cantwell, Kenneth Webb |
+| Lyrics | Harry Clarke |
+| Music | Percy Wenrich |
 | bookwriter | Kenneth Webb |
 
 ## Box Office
@@ -321,7 +353,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

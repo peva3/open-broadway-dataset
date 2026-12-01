@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-02-05"
-  closing: null
+  closing: "1933-02-28"
 counts:
   previews: null
   performances: 2
@@ -22,7 +22,7 @@ venues:
     - name: "Guild Theatre"
       city: "New York"
       start: "1933-02-05"
-      end: null
+      end: "1933-02-28"
       note: null
   pre_broadway:
     flagged: false
@@ -111,16 +111,31 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Arranger"
+      name: "Natalie Hays Hammond"
+      person_id: "83817"
     - department: "direction"
       role: "director (staging)"
+      name: "Martha Graham"
+      person_id: "75091"
+    - department: "direction"
+      role: "Staging"
       name: "Martha Graham"
       person_id: "75091"
     - department: "design"
       role: "scenic designer"
       name: "Alice Laughlin"
       person_id: "3348"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alice Laughlin"
+      person_id: "3348"
   producers:
     - role: "producer"
+      name: "Stage Alliance"
+      person_id: "100774"
+    - role: "Producer"
       name: "Stage Alliance"
       person_id: "100774"
   crew: []
@@ -159,7 +174,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -189,12 +203,13 @@ sources:
 | --- | --- |
 | Opened | 1933-02-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-02-28 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Guild Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -222,26 +237,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Arranger | Natalie Hays Hammond |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Martha Graham |
 | director (staging) | Martha Graham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Alice Laughlin |
 | scenic designer | Alice Laughlin |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Stage Alliance |
 | producer | Stage Alliance |
 
 ## Stage Crew
@@ -276,7 +300,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

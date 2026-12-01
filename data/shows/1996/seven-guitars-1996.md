@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-03-17"
   opening: "1996-03-28"
   closing: "1996-09-08"
 counts:
-  previews: null
+  previews: 13
   performances: 188
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Canewell; Floyd Barton"
+      performer: "W Allen Taylor"
+      person_id: "108324"
+      covers: null
+      start: null
+      end: null
+    - character: "Canewell; Floyd Barton; Red Carter"
+      performer: "Jerome Preston Bates"
+      person_id: "54833"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruby; Vera"
+      performer: "Tracey Copeland"
+      person_id: "106043"
+      covers: null
+      start: null
+      end: null
+    - character: "Hedley; Red Carter"
+      performer: "Lou Ferguson"
+      person_id: "68883"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,6 +139,10 @@ people:
       role: "musical director"
       name: "Dwight Andrews"
       person_id: "25966"
+    - department: "music"
+      role: "Musical Director"
+      name: "Dwight D Andrews"
+      person_id: "25972"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -123,6 +151,14 @@ people:
       role: "director of marketing"
       name: "Pamela Sheree Booker"
       person_id: "86683"
+    - department: "direction"
+      role: "Director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Anthony DeStefanis"
+      person_id: "pbp-anthonydestefanis"
     - department: "design"
       role: "lighting designer"
       name: "Christopher Akerlind"
@@ -139,6 +175,34 @@ people:
       role: "sound designer"
       name: "Tom Clark"
       person_id: "105334"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Bradley"
+      person_id: "98937"
+    - department: "design"
+      role: "Costume Design"
+      name: "Constanza Romero"
+      person_id: "19637"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Assistant to Costume Designer"
+      name: "Karin Pascho"
+      person_id: "pbp-karinpascho"
+    - department: "design"
+      role: "Assistant to Lighting Designer"
+      name: "Allen Hahn"
+      person_id: "3770"
+    - department: "design"
+      role: "Assistant to Sound Designer"
+      name: "JR Conklin"
+      person_id: "49976"
   producers:
     - role: "executive producer"
       name: "Benjamin Mordecai"
@@ -149,11 +213,41 @@ people:
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Producer"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
+    - role: "Producer"
+      name: "Sageworks"
+      person_id: "pbp-sageworks"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Herb Alpert"
+      person_id: "46479"
+    - role: "Producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Paramount Pictures Corporation"
+      person_id: "86722"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
   crew:
     - role: "production stage manager"
       name: "Jane E Neufeld"
       person_id: "52548"
     - role: "stage manager"
+      name: "Narda Alcorn"
+      person_id: "83699"
+    - role: "Production Stage Manager"
+      name: "Jane E Neufeld"
+      person_id: "52548"
+    - role: "Stage Manager"
       name: "Narda Alcorn"
       person_id: "83699"
   orchestra: []
@@ -436,11 +530,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -479,7 +570,8 @@ The play was Wilson's sixth and final collaboration with director Lloyd Richards
 | Field | Value |
 | --- | --- |
 | Opened | 1996-03-28 |
-| Previewed from | — |
+| Previewed from | 1996-03-17 |
+| Previews | 13 |
 | Closed | 1996-09-08 |
 | Performances | 188 |
 | Intermissions | 0 |
@@ -511,18 +603,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Canewell; Floyd Barton | W Allen Taylor | Understudy/Swing |
+| Canewell; Floyd Barton; Red Carter | Jerome Preston Bates | Understudy/Swing |
+| Hedley; Red Carter | Lou Ferguson | Understudy/Swing |
+| Ruby; Vera | Tracey Copeland | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Dwight D Andrews |
 | musical director | Dwight Andrews |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Lloyd Richards |
+| Fight Director | Anthony DeStefanis |
 | director | Lloyd Richards |
 | director of marketing | Pamela Sheree Booker |
 
@@ -530,6 +634,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Costume Designer | Karin Pascho |
+| Assistant to Lighting Designer | Allen Hahn |
+| Assistant to Sound Designer | JR Conklin |
+| Costume Design | Constanza Romero |
+| Lighting Design | Christopher Akerlind |
+| Scenic Design | Scott Bradley |
+| Sound Design | Tom Clark |
 | costume designer | Constanza Romero |
 | lighting designer | Christopher Akerlind |
 | scenic designer | Scott Bradley |
@@ -539,6 +650,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Meg Simon |
+| General Manager | Marshall B Purdy |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Pamela Sheree Booker |
+| Press Representative | Andy Shearer, Bob Fennell, Chris Boneau, Stephen Pitalo, Susanne Tighe |
+| Producer | Benjamin Mordecai, Center Theatre Group, Herb Alpert, Jujamcyn Theaters, Margo Lion, Paramount Pictures Corporation, Sageworks, Scott Rudin |
 | advertising | Inc. Serino Coyne |
 | casting | Meg Simon |
 | executive producer | Benjamin Mordecai |
@@ -551,6 +669,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jane E Neufeld |
+| Stage Manager | Narda Alcorn |
 | production stage manager | Jane E Neufeld |
 | stage manager | Narda Alcorn |
 
@@ -562,6 +682,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | Dawn Animal Agency, Inc. |
+| Assistant Manager | Janice C Lane |
+| Dialect Coach | Tom Todoroff |
+| Featured Songs ("Buddy Bolden Blues") | Jelly Roll Morton |
+| Featured Songs ("That's All Right") | Arthur Crudup |
+| Originally Presented at National Playwright's Conference of | The Eugene O'Neill Memorial Theatre Center |
+| Playwright | August Wilson |
+| Produced in Association with | American Conservatory Theatre, Huntington Theatre Company, Manhattan+Theatre+Club, The Goodman Theatre |
+| Promotions | Aperture Public Relations |
+| Technical Supervisor | Gene O'Donovan |
 | dialect coach | Tom Todoroff |
 | playwright | August Wilson |
 | promotions | Meredith Westgate Moore |
@@ -620,13 +750,9 @@ Hedley delivers a long monologue about his father, recounting how he once beat H
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

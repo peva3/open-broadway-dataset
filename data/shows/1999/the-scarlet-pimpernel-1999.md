@@ -417,6 +417,7 @@ The musical ran on Broadway from October 1997 to May 1999 at the Minskoff Theatr
 | --- | --- |
 | Opened | 1999-09-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2000-01-02 |
 | Performances | 129 |
 | Intermissions | 1 |
@@ -462,6 +463,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

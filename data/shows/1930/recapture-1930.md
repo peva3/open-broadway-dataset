@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-01-29"
-  closing: null
+  closing: "1930-02-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Eltinge 42nd Street Theatre"
       city: "New York"
       start: "1930-01-29"
-      end: null
+      end: "1930-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -108,8 +108,15 @@ people:
       role: "director (staging)"
       name: "Don Mullally"
       person_id: "24051"
+    - department: "direction"
+      role: "Staging"
+      name: "Don Mullally"
+      person_id: "24051"
   producers:
     - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+    - role: "Producer"
       name: "A H Woods"
       person_id: "211"
   crew: []
@@ -147,7 +154,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -188,12 +194,13 @@ Appearing in the cast were Melvyn Douglas and Glenda Farrell.
 | --- | --- |
 | Opened | 1930-01-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-02-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Eltinge 42nd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -220,6 +227,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -228,6 +239,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Don Mullally |
 | director (staging) | Don Mullally |
 
 ## Design
@@ -238,6 +250,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A H Woods |
 | producer | A H Woods |
 
 ## Stage Crew
@@ -252,6 +265,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Preston Sturges |
 | playwright | Preston Sturges |
 
 ## Box Office
@@ -272,7 +286,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

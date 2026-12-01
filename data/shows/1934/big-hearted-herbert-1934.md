@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-01-01"
-  closing: null
+  closing: "1934-05-12"
 counts:
   previews: null
   performances: 154
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1934-01-01"
-      end: null
+      end: "1934-05-12"
       note: null
   pre_broadway:
     flagged: false
@@ -129,7 +129,14 @@ people:
       role: "director (staging)"
       name: "Dan Jarrett"
       person_id: "20672"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Daniel Jarrett"
+      person_id: "20956"
+  producers:
+    - role: "Producer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
   crew: []
   orchestra: []
   replacements: []
@@ -165,7 +172,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -203,12 +209,13 @@ Big Hearted Herbert is a 1934 domestic comedy film starring Aline MacMahon and G
 | --- | --- |
 | Opened | 1934-01-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-05-12 |
 | Performances | 154 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -238,6 +245,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,6 +257,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Daniel Jarrett |
 | director (staging) | Dan Jarrett |
 
 ## Design
@@ -254,7 +266,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Eddie Dowling |
 
 ## Stage Crew
 
@@ -266,7 +280,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book Adaptor | Sophie Kerr |
+| From a Story by | Sophie Kerr |
+| Writer | Anna Steese Richardson |
 
 ## Box Office
 
@@ -288,7 +306,6 @@ When Elizabeth arranges a dinner to get acquainted with the future in-laws, Herb
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

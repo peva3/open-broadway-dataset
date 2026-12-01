@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-01-02"
   opening: "2010-01-21"
   closing: "2010-03-21"
 counts:
-  previews: null
+  previews: 23
   performances: 69
   intermissions: 2
 runtime_minutes: null
@@ -135,7 +135,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Morris Dixon"
+      performer: "Marc Vietor"
+      person_id: "pbp-marcvietor"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fred; Henry Lyppiatt; Morris Dixon"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "Daphne Stillington"
+      performer: "Kathleen McElfresh"
+      person_id: "62521"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Saltburn; Miss Erikson; Monica Reed"
+      performer: "Robin Moseley"
+      person_id: "95163"
+      covers: null
+      start: null
+      end: null
+    - character: "Roland Maule"
+      performer: "James Joseph O'Neil"
+      person_id: "51722"
+      covers: null
+      start: null
+      end: null
+    - character: "Joanna Lyppiatt; Liz Essendine"
+      performer: "Nicole Orth Pallavicini"
+      person_id: "84790"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -155,6 +192,42 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Martin"
+      person_id: "84592"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Erick Herrscher"
+      person_id: "31329"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director Of Marketing and Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "Alexander Dodge"
@@ -199,6 +272,46 @@ people:
       role: "associate sound designer"
       name: "Will Pickens"
       person_id: "110030"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kevin Judge"
+      person_id: "63652"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Moria Clinton"
+      person_id: "81821"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Carl Faber"
+      person_id: "14269"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Melissa Shakun"
+      person_id: "78116"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Matthew Taylor"
+      person_id: "76784"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -206,6 +319,12 @@ people:
     - role: "producer (may, 2007 production)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Original Producer"
+      name: "Huntington Theatre Company"
+      person_id: "pbp-huntingtontheatrecompany"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -216,6 +335,12 @@ people:
     - role: "production stage manager"
       name: "Stephen M Kaus"
       person_id: "101330"
+    - role: "Production Stage Manager"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "Stage Manager"
+      name: "Jamie Greathouse"
+      person_id: "52342"
   orchestra: []
   replacements: []
 box_office:
@@ -321,11 +446,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -365,7 +487,8 @@ Coward starred as Garry during the original run, which began with a long provinc
 | Field | Value |
 | --- | --- |
 | Opened | 2010-01-21 |
-| Previewed from | — |
+| Previewed from | 2010-01-02 |
+| Previews | 23 |
 | Closed | 2010-03-21 |
 | Performances | 69 |
 | Intermissions | 2 |
@@ -395,13 +518,24 @@ No pre-Broadway engagement recorded.
 | Miss Erikson | Robin Moseley |
 | Monica Reed | Harriet Harris |
 | Morris Dixon | Mark Vietor |
+| Morris Dixon | Marc Vietor |
 | Roland Maule | Brooks Ashmanskas |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Daphne Stillington | Kathleen McElfresh | Understudy/Swing |
+| Fred; Henry Lyppiatt; Morris Dixon | Peter Bradbury | Understudy/Swing |
+| Joanna Lyppiatt; Liz Essendine | Nicole Orth Pallavicini | Understudy/Swing |
+| Lady Saltburn; Miss Erikson; Monica Reed | Robin Moseley | Understudy/Swing |
+| Roland Maule | James Joseph O'Neil | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -411,6 +545,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Erick Herrscher |
+| Director | Nicholas Martin |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director Of Marketing and Sales Promotion | David B Steffen |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | Erick Herrscher |
 | director | Nicholas Martin |
 | roundabout associate artistic director | Scott Ellis |
@@ -420,6 +563,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Matthew Taylor |
+| Assistant Scenic Designer | Melissa Shakun |
+| Associate Costume Designer | Moria Clinton |
+| Associate Lighting Designer | Carl Faber |
+| Associate Scenic Designer | Kevin Judge |
+| Associate Sound Designer | Will Pickens |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Rui Rita |
+| Sound Design | Drew Levy |
 | assistant lighting designer | Matthew Taylor |
 | assistant scenic designer | Melissa Shakun |
 | associate costume designer | Moria Clinton |
@@ -436,6 +589,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Carrie Gardner, Jim Carnahan |
+| Advertising | SpotCo |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Rebecca Habel |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Original Casting | Alaine Alldaffer |
+| Original Producer | Huntington Theatre Company |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
 | advertising | Inc. Spotco |
 | casting (additional) | Jim Carnahan C.S.A. |
 | casting (original) | Alaine Alldaffer |
@@ -449,6 +612,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Stephen M Kaus |
+| Stage Manager | Jamie Greathouse |
 | production manager | Aurora Productions |
 | production stage manager | Stephen M Kaus |
 | stage manager | Jamie Greathouse |
@@ -461,6 +626,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Photographer | Joan Marcus |
+| Playwright | Noel Coward |
+| Production Management | Aurora Productions |
+| Production Prop Coordinator | Peter Sarafin |
+| Set Design | Alexander Dodge |
 | dialect coach | Deborah Hecht |
 | playwright | Noel Coward |
 | production photographer | Joan Marcus |
@@ -502,13 +673,9 @@ All three acts of the play are set in Garry Essendine's London flat. He is a suc
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

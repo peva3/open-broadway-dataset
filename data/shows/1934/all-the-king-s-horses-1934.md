@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1934-01-30"
       end: "1934-05-12"
@@ -247,6 +247,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lady in Waiting; Loli"
+      performer: "Frances Thress"
+      person_id: "34846"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -263,12 +270,32 @@ people:
       role: "musical director"
       name: "Oscar Bradley"
       person_id: "86209"
+    - department: "music"
+      role: "Musical Director"
+      name: "Oscar Bradley"
+      person_id: "86209"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "director (staging)"
       name: "José Ruben"
       person_id: "60423"
     - department: "direction"
       role: "choreographer"
+      name: "Theodore Adolphus"
+      person_id: "104110"
+    - department: "direction"
+      role: "Staging"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "direction"
+      role: "Choreographer"
       name: "Theodore Adolphus"
       person_id: "104110"
     - department: "design"
@@ -279,6 +306,18 @@ people:
       role: "costume designer"
       name: "John Booth Jr."
       person_id: "56931"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Ward"
+      person_id: "46750"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Walter Harvey"
+      person_id: "109099"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Booth Jr."
+      person_id: "56931"
   producers:
     - role: "producer (by arrangement with)"
       name: "E Steuart Tavant"
@@ -286,6 +325,12 @@ people:
     - role: "producer"
       name: "Harry L Cort"
       person_id: "44141"
+    - role: "Producer"
+      name: "Harry L Cort"
+      person_id: "44141"
+    - role: "Producer"
+      name: "Charles H Abramson"
+      person_id: "16383"
   crew: []
   orchestra: []
   replacements: []
@@ -346,7 +391,7 @@ sources:
 
 # All the King's Horses
 
-*Original musical · opened 30 January 1934 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 30 January 1934 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -359,11 +404,12 @@ The film was nominated by the Academy of Motion Picture Arts and Sciences for Be
 | --- | --- |
 | Opened | 1934-01-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-05-12 |
 | Performances | 120 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -398,6 +444,7 @@ No pre-Broadway engagement recorded.
 | Lady in Waiting | June Tempest |
 | Lady in Waiting | Mora Vordkin |
 | Lady in Waiting | Naida Pahl |
+| Lady in Waiting; Loli | Frances Thress |
 | Loli | Frances Thress |
 | Peasant | Einar Holt |
 | Peasant | Frank Augustyn |
@@ -412,10 +459,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Oscar Bradley |
+| Orchestrations | Hans Spialek, Robert Russell Bennett |
 | composer | Edward A Horan |
 | musical director | Oscar Bradley |
 | orchestrator | Hans Spialek |
@@ -424,6 +477,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Theodore Adolphus |
+| Staging | José Ruben |
 | choreographer | Theodore Adolphus |
 | director (staging) | José Ruben |
 
@@ -431,6 +486,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Booth Jr. |
+| Scenic Design | Herbert Ward, Walter Harvey |
 | costume designer | John Booth Jr. |
 | scenic designer | Herbert Ward |
 
@@ -438,6 +495,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles H Abramson, Harry L Cort |
 | producer | Harry L Cort |
 | producer (by arrangement with) | E Steuart Tavant |
 
@@ -453,6 +511,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Play "Carlo Rocco" by | Lawrence Clarke, Max Giersberg |
+| Book | Frederick Herendeen |
+| Lyrics | Frederick Herendeen |
+| Music | Edward A Horan |
+| Produced by Arrangement with | E Steuart Tavant |
 | bookwriter | Frederick Herendeen |
 
 ## Box Office

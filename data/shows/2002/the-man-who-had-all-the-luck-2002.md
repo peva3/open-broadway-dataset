@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-04-19"
   opening: "2002-05-01"
   closing: "2002-06-30"
 counts:
-  previews: null
+  previews: 15
   performances: 62
   intermissions: 0
 runtime_minutes: null
@@ -135,7 +135,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Amos Beeves; David Beeves"
+      performer: "Will Bozarth"
+      person_id: "109927"
+      covers: null
+      start: null
+      end: null
+    - character: "Patterson Beeves"
+      performer: "Edward James Hyland"
+      person_id: "28019"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew Falk; Dan Dibble; J.B. Feller"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      covers: null
+      start: null
+      end: null
+    - character: "Augie Belfast; Gustav Eberson; Shory"
+      performer: "Blake Robbins"
+      person_id: "11716"
+      covers: null
+      start: null
+      end: null
+    - character: "David Beeves"
+      performer: "Ryan Shively"
+      person_id: "97560"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Belle; Hester Falk"
+      performer: "Catherine Wadkins"
+      person_id: "15479"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -159,6 +195,50 @@ people:
       role: "director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Evan Cabnet"
+      person_id: "32698"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -179,12 +259,56 @@ people:
       role: "hair designer"
       name: "Paul Huntley"
       person_id: "87708"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Eileen Tague"
+      person_id: "28812"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Chris Akins"
+      person_id: "17668"
+  producers:
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Williamstown Theatre Festival Producer"
+      name: "Michael Ritchie"
+      person_id: "79112"
   crew:
     - role: "production stage manager"
       name: "Andrea J Testani"
       person_id: "4585"
     - role: "stage manager"
+      name: "Brendan Smith"
+      person_id: "12744"
+    - role: "Production Stage Manager"
+      name: "Andrea J Testani"
+      person_id: "4585"
+    - role: "Stage Manager"
       name: "Brendan Smith"
       person_id: "12744"
   orchestra: []
@@ -287,11 +411,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -331,7 +452,8 @@ The Man Who Had All the Luck failed on Broadway, lasting only four performances.
 | Field | Value |
 | --- | --- |
 | Opened | 2002-05-01 |
-| Previewed from | — |
+| Previewed from | 2002-04-19 |
+| Previews | 15 |
 | Closed | 2002-06-30 |
 | Performances | 62 |
 | Intermissions | 0 |
@@ -367,7 +489,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amos Beeves; David Beeves | Will Bozarth | Understudy/Swing |
+| Andrew Falk; Dan Dibble; J.B. Feller | Philip LeStrange | Understudy/Swing |
+| Augie Belfast; Gustav Eberson; Shory | Blake Robbins | Understudy/Swing |
+| Aunt Belle; Hester Falk | Catherine Wadkins | Understudy/Swing |
+| David Beeves | Ryan Shively | Understudy/Swing |
+| Patterson Beeves | Edward James Hyland | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -379,6 +512,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Evan Cabnet |
+| Director | Scott Ellis |
+| Fight Director | Rick Sordelet |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | director | Scott Ellis |
 | fight director | Rick Sordelet |
 | roundabout director of artistic development | Jim Carnahan |
@@ -388,6 +532,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Tracy Christensen |
+| Assistant Lighting Designer | Chris Akins |
+| Assistant Set Designer | Warren Karp |
+| Costume Design | Michael Krass |
+| Hair Design | Paul Huntley |
+| Lighting Design | Kenneth Posner |
+| Scenic Design | Allen Moyer |
+| Sound Design | Eileen Tague |
 | costume designer | Michael Krass |
 | hair designer | Paul Huntley |
 | lighting designer | Kenneth Posner |
@@ -398,6 +550,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Amy Christopher |
+| Company Manager | Jean Haring |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Amy Dinnerman, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
+| Williamstown Theatre Festival Producer | Michael Ritchie |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amy Christopher |
 | company manager | Jean Haring |
@@ -408,6 +568,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Andrea J Testani |
+| Stage Manager | Brendan Smith |
 | production stage manager | Andrea J Testani |
 | stage manager | Brendan Smith |
 
@@ -419,6 +581,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| First Presented in July 2001 | The Williamstown Theatre Festival |
+| Original Music | Tom Kochan |
+| Production Photographer | Joan Marcus |
+| Technical Supervisor | Steve Beers |
+| Vocal Coach | Kate Wilson |
+| Writer | Arthur Miller |
 | technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Kate Wilson |
@@ -463,13 +631,9 @@ The play resumes following a three-year lapse at the farmhouse David and Hester 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

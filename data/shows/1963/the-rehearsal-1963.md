@@ -114,12 +114,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Damiens"
+      performer: "Guy Arbury"
+      person_id: "42305"
+      covers: null
+      start: null
+      end: null
+    - character: "Hero; The Count"
+      performer: "John Cullum"
+      person_id: "57195"
+      covers: null
+      start: null
+      end: null
+    - character: "Hortensia; The Countess"
+      performer: "Gaye Jordon"
+      person_id: "37840"
+      covers: null
+      start: null
+      end: null
+    - character: "Villebosse"
+      performer: "Robert Milli"
+      person_id: "94547"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucile"
+      performer: "Suzanne Storrs"
+      person_id: "102393"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Peter Coe"
+      person_id: "89070"
+    - department: "direction"
+      role: "Director"
       name: "Peter Coe"
       person_id: "89070"
     - department: "design"
@@ -134,6 +168,18 @@ people:
       role: "lighting designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jane Graham"
+      person_id: "52586"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -141,11 +187,20 @@ people:
     - role: "producer (by arrangement with)"
       name: "Ltd. H.m. Tennent"
       person_id: "42811"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
   crew:
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
     - role: "stage manager"
+      name: "Paul Phillips"
+      person_id: "87907"
+    - role: "Production Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Stage Manager"
       name: "Paul Phillips"
       person_id: "87907"
   orchestra: []
@@ -179,11 +234,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -220,6 +273,7 @@ The play concerns a playwright named Bayes attempting to stage a play. The play 
 | --- | --- |
 | Opened | 1963-09-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-12-28 |
 | Performances | 110 |
 | Intermissions | 0 |
@@ -252,7 +306,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Damiens | Guy Arbury | Understudy/Swing |
+| Hero; The Count | John Cullum | Understudy/Swing |
+| Hortensia; The Countess | Gaye Jordon | Understudy/Swing |
+| Lucile | Suzanne Storrs | Understudy/Swing |
+| Villebosse | Robert Milli | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -262,12 +326,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Coe |
 | director | Peter Coe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tony Walton |
+| Lighting Designer | Will Steven Armstrong |
+| Scenic Designer | Jane Graham |
 | costume designer | Tony Walton |
 | lighting designer | Will Steven Armstrong |
 | scenic designer | Jane Graham |
@@ -276,6 +344,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Betty Lee Hunt, Harvey B Sabinson, James D Proctor, Lee Solters |
+| Producer | David Merrick |
 | press representative | Lee Solters |
 | producer | David Merrick |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
@@ -284,6 +354,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lucia Victor |
+| Stage Manager | Paul Phillips |
 | production stage manager | Lucia Victor |
 | stage manager | Paul Phillips |
 
@@ -295,6 +367,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Kitty Black, Pamela Hansford Johnson |
+| Produced By Arrangement With | H.M. Tennent, Ltd. |
+| Production Supervisor | Will Steven Armstrong |
+| Writer | Jean Anouilh |
 | playwright | Jean Anouilh |
 
 ## Box Office
@@ -316,7 +392,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -324,7 +399,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

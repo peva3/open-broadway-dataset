@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1935-03-14"
       end: "1935-03-15"
@@ -324,22 +324,79 @@ people:
       start: null
       end: null
       note: null
+    - character: "Male Chorus; Unemployed"
+      performer: "Wesley Addy"
+      person_id: "109740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Chorus; Unemployed"
+      performer: "Robin Batcheller"
+      person_id: "95117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Chorus; Unemployed"
+      performer: "Paul Genge"
+      person_id: "87629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Chorus"
+      performer: "Albert Lewis"
+      person_id: "2146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Male Chorus"
+      performer: "Edward Mann"
+      person_id: "28110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Man"
+      performer: "Dane Clark"
+      person_id: "20832"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Choral Movement"
+      name: "Martha Graham"
+      person_id: "75091"
     - department: "direction"
       role: "director (staging)"
+      name: "James Light"
+      person_id: "51810"
+    - department: "direction"
+      role: "Staging"
       name: "James Light"
       person_id: "51810"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Inc. Phoenix Theatre"
       person_id: "89987"
+    - role: "Producer"
+      name: "The Phoenix Theatre"
+      person_id: "103864"
   crew: []
   orchestra: []
   replacements: []
@@ -401,7 +458,7 @@ sources:
 
 # Panic
 
-*Original play · opened 14 March 1935 at the Imperial Theatre (Broadway), New York*
+*Original play · opened 14 March 1935 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -413,11 +470,12 @@ Panic is a 1935 verse play by Archibald MacLeish. A tragedy that is one of the a
 | --- | --- |
 | Opened | 1935-03-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-03-15 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -434,6 +492,7 @@ No pre-Broadway engagement recorded.
 | A Man | Russell Collins |
 | A Woman | Paula Trueman |
 | A Young Girl | Eva Langbord |
+| A Young Man | Dane Clark |
 | A Young Man | Karl Swenson |
 | A Young Man | Bernard Zanville |
 | An Old Woman | Rose McClendon |
@@ -455,15 +514,20 @@ No pre-Broadway engagement recorded.
 | Female Chorus | Osceola Archer |
 | Female Chorus | Beatrice Pons |
 | Griggs | Richard Whorf |
+| Guard; Male Chorus | Edward Mann |
 | Immelman | George Glass |
 | Ione | Zita Johann |
 | Male Chorus | Yisrol Libman |
+| Male Chorus | Albert Lewis |
 | Male Chorus | Edward Mann |
 | Male Chorus | Eric Walz |
 | Male Chorus | Jerome Thor |
 | Male Chorus | John O'Shaughnessy |
 | Male Chorus | Arthur Singer |
 | Male Chorus | Paul Genge |
+| Male Chorus; Unemployed | Wesley Addy |
+| Male Chorus; Unemployed | Paul Genge |
+| Male Chorus; Unemployed | Robin Batcheller |
 | McGafferty | Orson Welles |
 | Unemployed | Wesley Addy |
 | Unemployed | William Challee |
@@ -477,26 +541,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Choral Movement | Martha Graham |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | James Light |
 | director (staging) | James Light |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Phoenix Theatre |
 | producer | Inc. Phoenix Theatre |
 
 ## Stage Crew
@@ -511,6 +584,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Archibald MacLeish |
 | playwright | Archibald MacLeish |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-02-08"
   opening: "1980-02-12"
   closing: "1980-02-24"
 counts:
-  previews: null
+  previews: 4
   performances: 16
   intermissions: 1
 runtime_minutes: null
@@ -177,7 +177,173 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Miller"
+      performer: "Irwin Atkins"
+      person_id: "48821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guenevere; Molly"
+      performer: "Kaylyn Dillehay"
+      person_id: "62920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John; King Arthur; Yeoman"
+      performer: "Andy Ferrell"
+      person_id: "4865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Placebo; Steward; The Carpenter"
+      performer: "Ted Houck Jr."
+      person_id: "103222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Host; Pluto"
+      performer: "George Maguire"
+      person_id: "39081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chaucer; January"
+      performer: "Earl McCarroll"
+      person_id: "26413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gervase; Merchant"
+      performer: "Vance Mizelle"
+      person_id: "106698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alison; The Sweetheart"
+      performer: "Krista Neumann"
+      person_id: "64124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cook; Duenna; Miller's Wife"
+      performer: "Polly Pen"
+      person_id: "90302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nun; Proserpina"
+      performer: "K K Preece"
+      person_id: "61652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Woman; Wife of Bath"
+      performer: "Maureen Sadusk"
+      person_id: "77088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; Horse; Page; Robin"
+      performer: "Richard Stillman"
+      person_id: "93173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Damian; Horse; Nicholas; Squire"
+      performer: "Robert Tetirick"
+      person_id: "94888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar; Justinus"
+      performer: "Andrew Traines"
+      person_id: "4810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Executioner; Pardoner"
+      performer: "Martin Walsh"
+      person_id: "75388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Absalon; Alan; Summoner"
+      performer: "Kelly Walters"
+      person_id: "63112"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Damian; Executioner; Friar; Horse; Host; Justinus; Knight; Nicholas; Pardoner; Pluto; Squire"
+      performer: "David Asher"
+      person_id: "21505"
+      covers: null
+      start: null
+      end: null
+    - character: "Clerk; Horse; Page; Robin"
+      performer: "Andy Ferrell"
+      person_id: "4865"
+      covers: null
+      start: null
+      end: null
+    - character: "Chaucer; January"
+      performer: "George Maguire"
+      person_id: "39081"
+      covers: null
+      start: null
+      end: null
+    - character: "Alison; Cook; Duenna; Guenevere; May; Miller's Wife; Molly; The Sweetheart"
+      performer: "Kim Morgan"
+      person_id: "63810"
+      covers: null
+      start: null
+      end: null
+    - character: "Nun; Prioress; Proserpina"
+      performer: "Polly Pen"
+      person_id: "90302"
+      covers: null
+      start: null
+      end: null
+    - character: "Old Woman; Wife of Bath"
+      performer: "K K Preece"
+      person_id: "61652"
+      covers: null
+      start: null
+      end: null
+    - character: "Absalon; Alan; John; King Arthur; Summoner; Yeoman"
+      performer: "Richard Stillman"
+      person_id: "93173"
+      covers: null
+      start: null
+      end: null
+    - character: "Merchant; Miller"
+      performer: "Andrew Traines"
+      person_id: "4810"
+      covers: null
+      start: null
+      end: null
+    - character: "Placebo; Steward; The Carpenter"
+      performer: "Martin Walsh"
+      person_id: "75388"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -193,6 +359,14 @@ people:
       role: "composer"
       name: "Richard Hill"
       person_id: "92821"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Kroner"
+      person_id: "57911"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "John Kroner"
+      person_id: "57911"
     - department: "direction"
       role: "choreographer"
       name: "Randy Hugill"
@@ -201,6 +375,14 @@ people:
       role: "director"
       name: "Robert Johanson"
       person_id: "94312"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Johanson"
+      person_id: "94312"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Randy Hugill"
+      person_id: "91373"
     - department: "design"
       role: "lighting designer"
       name: "Gregg Marriner"
@@ -213,7 +395,25 @@ people:
       role: "costume designer"
       name: "Sigrid Insull"
       person_id: "100236"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Anania"
+      person_id: "78417"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sigrid Insull"
+      person_id: "100236"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Gregg Marriner"
+      person_id: "41937"
+  producers:
+    - role: "Producer"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Producer"
+      name: "Bruce Schwartz"
+      person_id: "pbp-bruceschwartz"
   crew:
     - role: "stage manager"
       name: "Jim R Sprague"
@@ -221,7 +421,44 @@ people:
     - role: "production stage manager"
       name: "M R Jacobs"
       person_id: "70784"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "M R Jacobs"
+      person_id: "70784"
+    - role: "Stage Manager"
+      name: "Jim R Sprague"
+      person_id: "55540"
+    - role: "Stage Manager"
+      name: "David Asher"
+      person_id: "21505"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "John Kroner"
+      person_id: "57911"
+      chair: null
+    - instrument: "Bass"
+      performer: "Zev Katz"
+      person_id: "112586"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Robert Felstein"
+      person_id: "pbp-robertfelstein"
+      chair: null
+    - instrument: "Percussion"
+      performer: "William Strauss"
+      person_id: "pbp-williamstrauss"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Steven Calia"
+      person_id: "pbp-stevencalia"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Sayer"
+      person_id: "pbp-robertsayer"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Joseph Shufle"
+      person_id: "pbp-josephshufle"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -252,12 +489,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -291,7 +524,8 @@ The first London production ran for 2,082 performances – at the time, one of t
 | Field | Value |
 | --- | --- |
 | Opened | 1980-02-12 |
-| Previewed from | — |
+| Previewed from | 1980-02-08 |
+| Previews | 4 |
 | Closed | 1980-02-24 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -307,22 +541,38 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Absalon; Alan; Summoner | Kelly Walters |
 | Alan | Kelly Walters |
+| Alison; The Sweetheart | Krista Neumann |
 | Chaucer | Earl McCarroll |
+| Chaucer; January | Earl McCarroll |
+| Clerk; Horse; Page; Robin | Richard Stillman |
+| Cook; Duenna; Miller's Wife | Polly Pen |
+| Damian; Horse; Nicholas; Squire | Robert Tetirick |
 | Duenna | Polly Pen |
+| Executioner; Pardoner | Martin Walsh |
 | Friar | Andrew Traines |
+| Friar; Justinus | Andrew Traines |
+| Gervase; Merchant | Vance Mizelle |
 | Guenevere | Kaylyn Dillehay |
+| Guenevere; Molly | Kaylyn Dillehay |
 | Horse | Richard Stillman |
+| Host; Pluto | George Maguire |
+| John; King Arthur; Yeoman | Andy Ferrell |
 | King Arthur | Andy Ferrell |
 | Knight | Robert Stoeckle |
 | May | Tricia Witham |
 | Merchant | Vance Mizelle |
 | Miller | Win Atkins |
+| Miller | Irwin Atkins |
 | Molly | Kim Morgan |
 | Nicholas | David Asher |
 | Nun | K K Preece |
+| Nun; Proserpina | K K Preece |
 | Old Woman | Maureen Sadusk |
+| Old Woman; Wife of Bath | Maureen Sadusk |
 | Pardoner | Martin Walsh |
+| Placebo; Steward; The Carpenter | Ted Houck Jr. |
 | Pluto | George Maguire |
 | Prioress | Mimi Sherwin |
 | Squire | Robert Tetirick |
@@ -333,12 +583,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Absalon; Alan; John; King Arthur; Summoner; Yeoman | Richard Stillman | Understudy/Swing |
+| Alison; Cook; Duenna; Guenevere; May; Miller's Wife; Molly; The Sweetheart | Kim Morgan | Understudy/Swing |
+| Chaucer; January | George Maguire | Understudy/Swing |
+| Clerk; Horse; Page; Robin | Andy Ferrell | Understudy/Swing |
+| Damian; Executioner; Friar; Horse; Host; Justinus; Knight; Nicholas; Pardoner; Pluto; Squire | David Asher | Understudy/Swing |
+| Merchant; Miller | Andrew Traines | Understudy/Swing |
+| Nun; Prioress; Proserpina | Polly Pen | Understudy/Swing |
+| Old Woman; Wife of Bath | K K Preece | Understudy/Swing |
+| Placebo; Steward; The Carpenter | Martin Walsh | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | John Kroner |
+| Vocal Arrangements | John Kroner |
 | composer | Richard Hill |
 | lyricist | Nevill Coghill |
 | musical director | John Kroner |
@@ -347,6 +613,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Randy Hugill |
+| Director | Robert Johanson |
 | choreographer | Randy Hugill |
 | director | Robert Johanson |
 
@@ -354,6 +622,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sigrid Insull |
+| Lighting Design | Gregg Marriner |
+| Scenic Design | Michael Anania |
 | costume designer | Sigrid Insull |
 | lighting designer | Gregg Marriner |
 | scenic designer | Michael Anania |
@@ -362,6 +633,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| General Manager | David Lawlor |
+| General Press Representative | Jan Greenberg, Sam Rudy, Shirley Herz |
+| Producer | Bruce Schwartz, Burry Fredrik |
 | advertising | Ash  LeDonne |
 | general manager | David Lawlor |
 | general press representative | Shirley Herz |
@@ -370,17 +645,34 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | M R Jacobs |
+| Stage Manager | David Asher, Jim R Sprague |
 | production stage manager | M R Jacobs |
 | stage manager | Jim R Sprague |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Zev Katz |
+| Guitar | Robert Felstein |
+| Keyboard | John Kroner |
+| Percussion | William Strauss |
+| Trombone | Steven Calia |
+| Trumpet | Joseph Shufle, Robert Sayer |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on the Book | Geoffrey Chaucer |
+| Based on the translation of Chaucer | Neville Coghill |
+| Book | Martin Starkie, Neville Coghill |
+| Lyrics | Neville Coghill |
+| Music | John Hawkins, Richard Hill |
+| Photographer | Gary Wheeler |
+| Presented Through Special Arrangement with | Music Theatre International |
+| This Production Originally Produced | Equity Library Theatre |
 | bookwriter | Martin Starkie |
 | production photographer | Gary Wheeler |
 | source material (based on books) | Geoffrey Chaucer |
@@ -408,15 +700,12 @@ By contrast with Chaucer's original, which ends, unfinished, while the pilgrims 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

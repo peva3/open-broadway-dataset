@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-09-05"
   opening: "2000-09-17"
   closing: "2000-12-31"
 counts:
-  previews: null
+  previews: 15
   performances: 121
   intermissions: 0
 runtime_minutes: null
@@ -163,7 +163,117 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dr. Artinian; Additional Reporter / Hotel Staff"
+      performer: "Michael Rudko"
+      person_id: "79133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delegate; Second Reporter"
+      performer: "Joseph Costa"
+      person_id: "59505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "News Commentator [Recorded Voice]"
+      performer: "Walter Cronkite"
+      person_id: "109001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delegate; First Reporter"
+      performer: "Joseph Culliton"
+      person_id: "59514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Additional Reporter / Hotel Staff; Catherine"
+      performer: "Kate Hampton"
+      person_id: "62049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delegate; Third Reporter"
+      performer: "Patricia Hodges"
+      person_id: "87010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delegate; Fifth Reporter"
+      performer: "Lee Mark Nelson"
+      person_id: "65663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delegate; Fourth Reporter"
+      performer: "CJ Wilson"
+      person_id: "13922"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dick Jensen; Dr. Artinian; Senator Clyde Carlin"
+      performer: "Joseph Costa"
+      person_id: "59505"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Artinian; Secretary William Russell"
+      performer: "Joseph Culliton"
+      person_id: "59514"
+      covers: null
+      start: null
+      end: null
+    - character: "Ex-President Arthur Hockstader"
+      performer: "Ed Dixon"
+      person_id: "26549"
+      covers: null
+      start: null
+      end: null
+    - character: "Campaign Aide; Fifth Reporter; First Reporter; Fourth Reporter; Second Reporter; Third Reporter"
+      performer: "Carol Halstead"
+      person_id: "14732"
+      covers: null
+      start: null
+      end: null
+    - character: "Mabel Cantwell"
+      performer: "Kate Hampton"
+      person_id: "62049"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Russell; Mabel Cantwell; Mrs. Sue-Ellen Gamadge"
+      performer: "Patricia Hodges"
+      person_id: "87010"
+      covers: null
+      start: null
+      end: null
+    - character: "Dick Jensen; Don Blades"
+      performer: "Lee Mark Nelson"
+      person_id: "65663"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheldon Marcus"
+      performer: "Michael Rudko"
+      person_id: "79133"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Blades; Senator Joseph Cantwell"
+      performer: "CJ Wilson"
+      person_id: "13922"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -175,6 +285,14 @@ people:
       role: "director"
       name: "Ethan McSweeny"
       person_id: "31917"
+    - department: "direction"
+      role: "Director"
+      name: "Ethan McSweeny"
+      person_id: "31917"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jesse Berger"
+      person_id: "pbp-jesseberger"
     - department: "design"
       role: "associate costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -211,6 +329,46 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Wallace G. Lane, Jr."
+      person_id: "pbp-wallaceglanejr"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Chad McArver"
+      person_id: "15773"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Burke J Wilmore"
+      person_id: "13496"
   producers:
     - role: "associate producer"
       name: "Louise Levathes"
@@ -218,6 +376,30 @@ people:
     - role: "producer"
       name: "Michael B Rothfeld"
       person_id: "78433"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Michael B Rothfeld"
+      person_id: "78433"
+    - role: "Producer"
+      name: "Raymond J Greenwald"
+      person_id: "91730"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Darren Bagert"
+      person_id: "pbp-darrenbagert"
+    - role: "Associate Producer"
+      name: "Francis Finlay"
+      person_id: "35001"
+    - role: "Associate Producer"
+      name: "Norma Langworthy"
+      person_id: "pbp-normalangworthy"
+    - role: "Associate Producer"
+      name: "Louise Levathes"
+      person_id: "69524"
   crew:
     - role: "production stage manager"
       name: "Jane Grey"
@@ -225,6 +407,15 @@ people:
     - role: "stage manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
+      name: "Matthew Farrell"
+      person_id: "76688"
+    - role: "Assistant Stage Manager"
+      name: "Carol Halstead"
+      person_id: "14732"
   orchestra: []
   replacements: []
 box_office:
@@ -356,11 +547,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -390,7 +578,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2000-09-17 |
-| Previewed from | — |
+| Previewed from | 2000-09-05 |
+| Previews | 15 |
 | Closed | 2000-12-31 |
 | Performances | 121 |
 | Intermissions | 0 |
@@ -406,19 +595,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Additional Reporter / Hotel Staff; Catherine | Kate Hampton |
 | Alice Russell | Michael Learned |
 | Catherine | Kate Hampton |
 | Delegate | Joseph Culliton |
 | Delegate | Lee Mark Nelson |
+| Delegate; Fifth Reporter | Lee Mark Nelson |
+| Delegate; First Reporter | Joseph Culliton |
+| Delegate; Fourth Reporter | CJ Wilson |
+| Delegate; Second Reporter | Joseph Costa |
+| Delegate; Third Reporter | Patricia Hodges |
 | Dick Jensen | Mark Blum |
 | Don Blades | Jordan Lage |
 | Dr. Artinian | Michael Rudko |
+| Dr. Artinian; Additional Reporter / Hotel Staff | Michael Rudko |
 | Ex-President Arthur Hockstader | Charles Durning |
 | Fifth Reporter | Carol Halstead |
 | Fourth Reporter | C J Wilson |
 | Mabel Cantwell | Christine Ebersole |
 | Mrs. Sue-Ellen Gamadge | Elizabeth Ashley |
 | News Commentator (Voice) | Walter Cronkite |
+| News Commentator [Recorded Voice] | Walter Cronkite |
 | Second Reporter | Joseph Costa |
 | Secretary William Russell | Spalding Gray |
 | Senator Clyde Carlin | Ed Dixon |
@@ -430,7 +627,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Russell; Mabel Cantwell; Mrs. Sue-Ellen Gamadge | Patricia Hodges | Understudy/Swing |
+| Campaign Aide; Fifth Reporter; First Reporter; Fourth Reporter; Second Reporter; Third Reporter | Carol Halstead | Understudy/Swing |
+| Dick Jensen; Don Blades | Lee Mark Nelson | Understudy/Swing |
+| Dick Jensen; Dr. Artinian; Senator Clyde Carlin | Joseph Costa | Understudy/Swing |
+| Don Blades; Senator Joseph Cantwell | CJ Wilson | Understudy/Swing |
+| Dr. Artinian; Secretary William Russell | Joseph Culliton | Understudy/Swing |
+| Ex-President Arthur Hockstader | Ed Dixon | Understudy/Swing |
+| Mabel Cantwell | Kate Hampton | Understudy/Swing |
+| Sheldon Marcus | Michael Rudko | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -442,12 +653,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jesse Berger |
+| Director | Ethan McSweeny |
 | director | Ethan McSweeny |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Burke J Wilmore |
+| Associate Costume Designer | Wallace G. Lane, Jr. |
+| Associate Lighting Designer | Chad McArver |
+| Associate Scenic Designer | Jesse Poleshuck |
+| Associate Sound Designer | Jill Bc Du Boff |
+| Costume Design | Theoni V Aldredge |
+| Hair and Wig Design | Bobby H Grayson |
+| Lighting Design | Howell Binkley |
+| Scenic Design | John Arnone |
+| Sound Design | David Van+Tieghem |
 | assistant lighting designer | Burke J Wilmore |
 | associate costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate lighting designer | Chad McArver |
@@ -462,6 +685,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Francis Finlay, Louise Levathes, Norma Langworthy |
+| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
+| Company Manager | Rick Shulman |
+| General Manager | Albert Poland |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Irene Gandy, John Michael Moreno |
+| Producer | Darren Bagert, Jeffrey Richards, Jerry Frankel, Michael B Rothfeld, Raymond J Greenwald |
 | advertising | Inc. Serino Coyne |
 | associate producer | Louise Levathes |
 | casting | Amy Schecter |
@@ -475,6 +707,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Carol Halstead |
+| Production Stage Manager | Jane Grey-Jones |
+| Stage Manager | Matthew Farrell |
 | production stage manager | Jane Grey |
 | stage manager | Matthew Farrell |
 
@@ -486,6 +721,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| Original Music | David Van+Tieghem |
+| Photographer | Peter Cunningham |
+| Technical Supervisor | Neil A Mazzella |
+| Writer | Gore Vidal |
 | dialect coach | Kate Wilson |
 | playwright | Gore Vidal |
 | production photographer | Peter Cunningham |
@@ -529,14 +769,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

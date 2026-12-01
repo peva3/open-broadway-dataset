@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1938-09-21"
+      end: "1938-11-26"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1938-09-21"
-        end: "1938-11-26"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -373,6 +373,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Comptroleur; Boy"
+      performer: "Ray Dennis"
+      person_id: "91499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Louis"
+      performer: "Wesley Bender"
+      person_id: "109741"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -389,6 +403,26 @@ people:
       role: "composer (additional music)"
       name: "Dana Suesse"
       person_id: "20818"
+    - department: "music"
+      role: "Musical Director"
+      name: "John L McManus"
+      person_id: "57928"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Minati Salta"
+      person_id: "pbp-minatisalta"
     - department: "direction"
       role: "choreographer"
       name: "\"i\" Robert Alton"
@@ -397,6 +431,38 @@ people:
       role: "director (book direction)"
       name: "Rowland Leigh"
       person_id: "96455"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jenkins"
+      person_id: "82315"
+    - department: "design"
+      role: "Costume Design"
+      name: "Wilma"
+      person_id: "pbp-wilma"
+    - department: "design"
+      role: "Costume Design"
+      name: "Veronica"
+      person_id: "pbp-veronica"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer (in association with)"
       name: "John Shubert"
@@ -404,6 +470,12 @@ people:
     - role: "producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+    - role: "Associated Producer"
+      name: "John Shubert"
+      person_id: "58555"
   crew: []
   orchestra: []
   replacements: []
@@ -436,12 +508,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -449,7 +519,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -467,7 +536,7 @@ sources:
 
 # You Never Know
 
-*Original musical · opened 21 September 1938 at the Winter Garden Theatre, London*
+*Original musical · opened 21 September 1938 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -480,20 +549,17 @@ The show was written not long after the riding accident that left Porter semi-cr
 | --- | --- |
 | Opened | 1938-09-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-11-26 |
 | Performances | 78 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1938-09-21 | 1938-11-26 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -504,7 +570,9 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Boy | Jack Richards |
 | Boy | Ray Dennis |
 | Boy | Robert Smith |
+| Boy; Louis | Wesley Bender |
 | Chauffeur | Eddie Gale |
+| Comptroleur; Boy | Ray Dennis |
 | Dancer | Edith Lambot |
 | Dancer | Enez Early |
 | Dancer | Grace Gillern |
@@ -555,10 +623,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Don Walker, Maurice DePackh, Minati Salta |
+| Musical Director | John L McManus |
+| Orchestrations | Hans Spialek |
 | composer (additional music) | Dana Suesse |
 | composer (additional) | Dana Suesse |
 | composer/lyricist | Cole Porter |
@@ -567,17 +642,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
 | choreographer | "i" Robert Alton |
 | director (book direction) | Rowland Leigh |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Brooks, Charles LeMaire, Jenkins, Veronica, Wilma |
+| Scenic Design | Albert R Johnson, Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | John Shubert |
+| Producer | Messrs Shubert |
 | producer | Messrs Shubert |
 | producer (in association with) | John Shubert |
 
@@ -593,6 +674,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Edwin Gilbert, Robert Katscher, Rowland Leigh |
+| Additional Music | Alexander Fogarty, Dana Suesse |
+| Book | Rowland Leigh |
+| Book Direction | Rowland Leigh |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Source Material (from the Play "By Candlelight") | Siegfried Geyer |
+| Source Material (from the Viennese Operetta "Bei Kerzenleicht") | Karl Farkas, Robert Katscher |
 | playwright | Robert Katscher |
 | source material (based on play) | Siegfried Geyer |
 
@@ -615,7 +704,6 @@ Maria, maid to Mme. Baltin, impersonates her mistress while carrying out an assi
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -623,9 +711,8 @@ Maria, maid to Mme. Baltin, impersonates her mistress while carrying out an assi
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

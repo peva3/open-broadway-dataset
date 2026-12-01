@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-01-20"
-  closing: null
+  closing: "1932-02-01"
 counts:
   previews: null
   performances: 37
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1932-01-20"
-      end: null
+      end: "1932-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Joe Morgan; Mr. Romaine"
+      performer: "Carl H Carlton"
+      person_id: "14282"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +129,15 @@ people:
       role: "director"
       name: "Billy Bryant"
       person_id: "11470"
+    - department: "direction"
+      role: "Director"
+      name: "Billy Bryant"
+      person_id: "11470"
   producers:
     - role: "producer"
+      name: "George E Wintz"
+      person_id: "38658"
+    - role: "Producer"
       name: "George E Wintz"
       person_id: "38658"
   crew: []
@@ -161,7 +175,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -201,12 +214,13 @@ While the play only lasted a week in New York, it had a tremendously successful 
 | --- | --- |
 | Opened | 1932-01-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-01 |
 | Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -221,6 +235,7 @@ No pre-Broadway engagement recorded.
 | Harmonica Pete | Paul Robinson |
 | Harvey Green | Clyde Shafer |
 | Joe Morgan | Carl H Carlton |
+| Joe Morgan; Mr. Romaine | Carl H Carlton |
 | Mary Morgan | Betty Bryant |
 | Mehitable Cartright | Florence Reynolds |
 | Mrs. Morgan | Josephine Bryant |
@@ -235,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -243,6 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Billy Bryant |
 | director | Billy Bryant |
 
 ## Design
@@ -253,6 +273,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George E Wintz |
 | producer | George E Wintz |
 
 ## Stage Crew
@@ -267,6 +288,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | T. S. Arthur |
+| Writer | William W Pratt |
 | playwright | William W Pratt |
 
 ## Box Office
@@ -287,7 +310,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

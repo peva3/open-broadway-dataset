@@ -44,6 +44,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Man"
+      performer: "Hal Holbrook"
+      person_id: "42902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Neuross"
+      performer: "George Voskovec"
+      person_id: "39529"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -60,6 +74,10 @@ people:
       role: "director"
       name: "Herbert Berghof"
       person_id: "46528"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert Berghof"
+      person_id: "46528"
     - department: "design"
       role: "scenic designer"
       name: "Colin Low"
@@ -72,12 +90,36 @@ people:
       role: "lighting designer"
       name: "Lee Watson"
       person_id: "65761"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Colin Low"
+      person_id: "19328"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edith Lutyens"
+      person_id: "27129"
+    - department: "design"
+      role: "Supervision and Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "producer"
       name: "Ninon Tallon"
       person_id: "85017"
+    - role: "Producer"
+      name: "Ninon Tallon"
+      person_id: "85017"
+    - role: "Producer"
+      name: "Paul Feigay"
+      person_id: "87600"
+    - role: "Producer"
+      name: "Dick Button"
+      person_id: "pbp-dickbutton"
   crew:
     - role: "production stage manager"
+      name: "Joseph Keating"
+      person_id: "59720"
+    - role: "Production Stage Manager"
       name: "Joseph Keating"
       person_id: "59720"
   orchestra: []
@@ -143,6 +185,7 @@ sources:
 | --- | --- |
 | Opened | 1961-10-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-10-28 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -158,14 +201,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dr. Neuross | George Voskovec |
 | Performer | George Voskovec |
 | Performer | Hal Holbrook |
+| The Man | Hal Holbrook |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -178,12 +227,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Berghof |
 | director | Herbert Berghof |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edith Lutyens |
+| Scenic Design | Colin Low |
+| Supervision and Lighting Design | Lee Watson |
 | costume designer | Edith Lutyens |
 | lighting designer | Lee Watson |
 | scenic designer | Colin Low |
@@ -192,6 +245,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
+| Producer | Dick Button, Ninon Tallon, Paul Feigay |
 | press representative | Harvey B Sabinson |
 | producer | Ninon Tallon |
 
@@ -199,6 +254,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joseph Keating |
 | production stage manager | Joseph Keating |
 
 ## Orchestra
@@ -209,6 +265,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Lyon Phelps |
+| Music | Alex Fry |
+| Produced in Association with | The Vancouver International Festival |
+| Writer | Karl Wittlinger |
 | playwright | Karl Wittlinger |
 
 ## Box Office

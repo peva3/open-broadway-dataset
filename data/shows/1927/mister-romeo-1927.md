@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-05"
-  closing: null
+  closing: "1927-09-30"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Wallack's Theatre"
       city: "New York"
       start: "1927-09-05"
-      end: null
+      end: "1927-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -129,8 +129,15 @@ people:
       role: "director"
       name: "Edward Eliscu"
       person_id: "27841"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Eliscu"
+      person_id: "27841"
   producers:
     - role: "producer"
+      name: "Murray Phillips"
+      person_id: "83055"
+    - role: "Producer"
       name: "Murray Phillips"
       person_id: "83055"
   crew: []
@@ -168,7 +175,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -209,12 +215,13 @@ It was made into a Fox Film movie Chicken A La King.
 | --- | --- |
 | Opened | 1927-09-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-09-30 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Wallack's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -244,6 +251,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -252,6 +263,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Eliscu |
 | director | Edward Eliscu |
 
 ## Design
@@ -262,6 +274,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Murray Phillips |
 | producer | Murray Phillips |
 
 ## Stage Crew
@@ -276,6 +289,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Wagstaff Gribble, Wallace A Manheimer |
 | playwright | Wallace A Manheimer |
 
 ## Box Office
@@ -296,7 +310,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1957-02-07"
       end: "1957-02-09"
@@ -114,12 +114,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Célimène"
+      performer: "Madeleine Renaud"
+      person_id: "71273"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jean Louis Barrault"
+      person_id: "53829"
+    - department: "direction"
+      role: "Director"
       name: "Jean Louis Barrault"
       person_id: "53829"
     - department: "design"
@@ -130,6 +141,14 @@ people:
       role: "scenic designer"
       name: "Pierre Delbee"
       person_id: "90163"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Pierre Delbee"
+      person_id: "90163"
+    - department: "design"
+      role: "Costume Design"
+      name: "Marcel Escoffier"
+      person_id: "72078"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -137,10 +156,19 @@ people:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
+      name: "Government of the French Republic"
+      person_id: "pbp-governmentofthefrenchrepublic"
   crew:
     - role: "production stage manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "Stage Manager for Compagnie Renaud - Barrault"
+      name: "Jean Salerno"
+      person_id: "pbp-jeansalerno"
   orchestra: []
   replacements: []
 box_office:
@@ -196,7 +224,7 @@ sources:
 
 # Le Misanthrope
 
-*Revival play · opened 07 February 1957 at the Winter Garden Theatre (Broadway), New York*
+*Revival play · opened 07 February 1957 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -204,11 +232,12 @@ sources:
 | --- | --- |
 | Opened | 1957-02-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-02-09 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -224,6 +253,7 @@ No pre-Broadway engagement recorded.
 | Arsinoe | Natalie Nerval |
 | Basque | Jacques Galland |
 | Clitandre | Gabriel Cattand |
+| Célimène | Madeleine Renaud |
 | Dubois | Jean Juillard |
 | Eliante | Simone Valère |
 | Guard of the Marshalsea | André Jobin |
@@ -238,6 +268,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,12 +280,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jean Louis Barrault |
 | director | Jean Louis Barrault |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Marcel Escoffier |
+| Scenic Design | Pierre Delbee |
 | costume designer | Marcel Escoffier |
 | scenic designer | Pierre Delbee |
 
@@ -259,6 +296,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Associate Press Representative | Michael Sweeley |
+| Company Manager | James S Miller |
+| General Manager for Compagnie Renaud - Barrault | C. Leonard |
+| General Press Representative | Martin Feinstein |
+| Producer | Government of the French Republic, S Hurok |
 | advertising | Lawrence Weiner |
 | associate press representative | Michael Sweeley |
 | company manager | James S Miller |
@@ -270,6 +313,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager for Compagnie Renaud - Barrault | Jean Salerno |
 | production stage manager | Marvin A Krauss |
 
 ## Orchestra
@@ -280,6 +324,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Cover drawing | Raoul Dufy |
+| Scenic Consultant | Wolfgang Roth |
+| Tour Manager for Compagnie Renaud - Barrault | Marcel Karsenty |
 | playwright | Molière |
 | scenic consultant | Wolfgang Roth |
 | theatre owner / operator | The Shubert Organization |

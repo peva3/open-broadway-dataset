@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-04-06"
   opening: "2004-04-25"
   closing: "2004-07-11"
 counts:
@@ -170,7 +170,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Archie"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "George"
+      performer: "John Curless"
+      person_id: "57198"
+      covers: null
+      start: null
+      end: null
+    - character: "Bones; Crouch"
+      performer: "Julian Gamble"
+      person_id: "61074"
+      covers: null
+      start: null
+      end: null
+    - character: "Dotty; Secretary"
+      performer: "Crista Moore"
+      person_id: "20047"
+      covers: null
+      start: null
+      end: null
+    - character: "Jumper Swing"
+      performer: "Karl Christian"
+      person_id: "61885"
+      covers: null
+      start: null
+      end: null
+    - character: "Jumper Swing"
+      performer: "Aaron Vexler"
+      person_id: "507"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -182,6 +218,14 @@ people:
       role: "conductor"
       name: "Tim Weil"
       person_id: "105010"
+    - department: "music"
+      role: "Conductor"
+      name: "Tim Weil"
+      person_id: "105010"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Corin Buckeridge"
+      person_id: "19759"
     - department: "direction"
       role: "choreographer"
       name: "Aidan Treays"
@@ -192,6 +236,18 @@ people:
       person_id: "21986"
     - department: "direction"
       role: "associate director"
+      name: "Matt Wilde"
+      person_id: "76643"
+    - department: "direction"
+      role: "Director"
+      name: "David Leveaux"
+      person_id: "21986"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Aidan Treays"
+      person_id: "1437"
+    - department: "direction"
+      role: "Associate Director"
       name: "Matt Wilde"
       person_id: "76643"
     - department: "design"
@@ -222,6 +278,38 @@ people:
       role: "scenic designer"
       name: "Vicki Mortimer"
       person_id: "107102"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Vicki Mortimer"
+      person_id: "107102"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nicky Gillibrand"
+      person_id: "84737"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Leonard"
+      person_id: "57972"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aura Sound Design, Ltd"
+      person_id: "pbp-aurasounddesignltd"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Sound Designer/Production Sound Supervisor"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -229,11 +317,41 @@ people:
     - role: "producer"
       name: "Boyett Ostar Productions"
       person_id: "12551"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "Freddy De Mann"
+      person_id: "36767"
+    - role: "Producer"
+      name: "Jean Doumanian"
+      person_id: "pbp-jeandoumanian"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "stage manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
   orchestra:
@@ -244,6 +362,18 @@ people:
     - instrument: "bass"
       performer: "Richard Sarpola"
       person_id: "93119"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Tim Weil"
+      person_id: "105010"
+      chair: null
+    - instrument: "Bass"
+      performer: "Richard Sarpola"
+      person_id: "93119"
+      chair: null
+    - instrument: "Drums"
+      performer: "James Saporito"
+      person_id: "52129"
       chair: null
   replacements: []
 box_office:
@@ -404,11 +534,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -445,7 +573,8 @@ Jumpers is a play by Tom Stoppard which was first performed in 1972. It explores
 | Field | Value |
 | --- | --- |
 | Opened | 2004-04-25 |
-| Previewed from | — |
+| Previewed from | 2004-04-06 |
+| Previews | unknown |
 | Closed | 2004-07-11 |
 | Performances | 89 |
 | Intermissions | 0 |
@@ -486,12 +615,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Archie | Tony Carlin | Understudy/Swing |
+| Bones; Crouch | Julian Gamble | Understudy/Swing |
+| Dotty; Secretary | Crista Moore | Understudy/Swing |
+| George | John Curless | Understudy/Swing |
+| Jumper Swing | Aaron Vexler | Understudy/Swing |
+| Jumper Swing | Karl Christian | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Tim Weil |
+| Incidental Music | Corin Buckeridge |
 | composer (incidental music) | Corin Buckeridge |
 | conductor | Tim Weil |
 
@@ -499,6 +641,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Matt Wilde |
+| Choreographer | Aidan Treays |
+| Director | David Leveaux |
 | associate director | Matt Wilde |
 | choreographer | Aidan Treays |
 | director | David Leveaux |
@@ -507,6 +652,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Daniel L. Walker |
+| Associate Scenic Designer | Bryan Johnson |
+| Associate Sound Designer/Production Sound Supervisor | Christopher Cronin |
+| Costume Design | Nicky Gillibrand |
+| Lighting Design | Paule Constable |
+| Scenic Design | Vicki Mortimer |
+| Sound Design | Aura Sound Design, Ltd, John Leonard |
 | associate scenic designer | Bryan Johnson |
 | associate sound designer | Christopher Cronin |
 | costume designer | Nicky Gillibrand |
@@ -519,6 +671,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Bonnie Burke |
+| Company Manager | Brig Berney |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Marketing | HHC Marketing |
+| Original Producer | National Theatre |
+| Press Associate | Jim Byk, Juliana Hannett |
+| Press Representative | Adrian Bryan Brown |
+| Producer | Arielle Tepper, Bob Boyett, Freddy De Mann, Jean Doumanian, Nederlander Presentations Inc, Ostar Productions, Stephanie P McClelland |
+| U.S. Casting | Jim Carnahan |
 | advertising | Inc. Spotco |
 | assistant company manager | Bonnie Burke |
 | casting (us) | Jim Carnahan |
@@ -533,6 +696,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Laurie Goldfeder |
 | production stage manager | Arthur Gaffin |
 | stage manager | Laurie Goldfeder |
 
@@ -540,6 +705,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Richard Sarpola |
+| Drums | James Saporito |
+| Keyboard | Tim Weil |
 | bass | Richard Sarpola |
 | drums | James Saporito |
 
@@ -547,6 +715,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Joseph P McDonnell |
+| Musical Coordinator | Michael Keller |
+| Playbill Cover Photo | Hugo Glendinning |
+| Technical Supervisor | David Benken |
+| Video Design | Dick Straker, Mesmer, Sven Ortel |
+| Writer | Tom Stoppard |
 | costume supervisor (uk) | Claire Murphy |
 | dance captain | Joseph P McDonnell |
 | musical coordinator | Michael Keller |
@@ -597,12 +771,9 @@ The British Moon landing parodies the 1910–1913 Terra Nova expedition to the S
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

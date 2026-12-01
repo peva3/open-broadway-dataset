@@ -296,6 +296,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Charles Kessler; Dr. Allman"
+      performer: "Ben Astar"
+      person_id: "9132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Drugstore Clerk; A Prison Guard; A Waiter; Danny Mines"
+      performer: "Joseph Beruh"
+      person_id: "59423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al; Jonathan Wilk"
+      performer: "Michael Constantine"
+      person_id: "78548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emil; Judd Steiner (today)"
+      performer: "Chris Gampel"
+      person_id: "17705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid Silver (1924); Sid Silver (today)"
+      performer: "Gerald Gordon"
+      person_id: "39880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bartender; Prison Guard"
+      performer: "Mark Gordon"
+      person_id: "74640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Ball"
+      performer: "Michael Gough"
+      person_id: "78718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Vincenti; Mr. Farmer"
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyman; Raphael Goetz"
+      performer: "James Ray"
+      person_id: "52071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Medium; Aunt Bertha"
+      performer: "Dorothy Raymond"
+      person_id: "25349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl on the Telephone; Second Girl"
+      performer: "Patricia Roe"
+      person_id: "87104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Straus"
+      performer: "Luchino Solito de Solis"
+      person_id: "pbp-luchinosolitodesolis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McNamara"
+      performer: "Elliot Sullivan"
+      person_id: "90498"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -304,12 +395,24 @@ people:
       role: "musical director"
       name: "Cy Coleman"
       person_id: "20159"
+    - department: "music"
+      role: "Musical Director"
+      name: "Cy Coleman"
+      person_id: "20159"
     - department: "direction"
       role: "director"
       name: "Alex Segal"
       person_id: "2546"
     - department: "direction"
       role: "publicity director"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - department: "direction"
+      role: "Director"
+      name: "Alex Segal"
+      person_id: "2546"
+    - department: "direction"
+      role: "Publicity Director"
       name: "Samuel J Friedman"
       person_id: "98353"
     - department: "design"
@@ -324,6 +427,18 @@ people:
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Boxer"
+      person_id: "56944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer (co-producer)"
       name: "Len S Gruenberg"
@@ -334,6 +449,12 @@ people:
     - role: "assistant to the producer"
       name: "Robert Thom"
       person_id: "94892"
+    - role: "Dramatization (Producer's Version)"
+      name: "Meyer Levin"
+      person_id: "78367"
+    - role: "Producer"
+      name: "Michael Myerberg"
+      person_id: "79007"
   crew:
     - role: "production stage manager"
       name: "John Paul"
@@ -344,8 +465,36 @@ people:
     - role: "stage manager"
       name: "Joseph Kapfer"
       person_id: "59714"
+    - role: "Production Stage Manager"
+      name: "John Paul"
+      person_id: "58315"
+    - role: "Stage Manager"
+      name: "Joseph Kapfer"
+      person_id: "59714"
+    - role: "Assistant Stage Manager"
+      name: "Julian Barry"
+      person_id: "61052"
+    - role: "Assistant Stage Manager"
+      name: "Joseph Beruh"
+      person_id: "59423"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joseph Beruh"
+      person_id: "59423"
+      character: "Al"
+    - role: "Replacement Performer"
+      name: "Frank Conroy"
+      person_id: "35321"
+      character: "Jonathan Wilk"
+    - role: "Replacement Performer"
+      name: "Suzanne Pleshette"
+      person_id: "102370"
+      character: "Ruth Goldenberg"
+    - role: "Replacement Performer"
+      name: "Elizabeth Hubbard"
+      person_id: "29614"
+      character: "Sandra Mannheimer; Third Girl"
 box_office:
   source: null
   first_week: null
@@ -437,6 +586,7 @@ Compulsion is a 1956 crime novel by American writer Meyer Levin. Set in 1924 Chi
 | --- | --- |
 | Opened | 1957-10-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-02-22 |
 | Performances | 140 |
 | Intermissions | 0 |
@@ -453,16 +603,26 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Bartender | Mark Gordon |
+| A Bartender; Prison Guard | Mark Gordon |
+| A Drugstore Clerk; A Prison Guard; A Waiter; Danny Mines | Joseph Beruh |
 | A Girl on the Telephone | Patricia Roe |
+| A Girl on the Telephone; Second Girl | Patricia Roe |
+| A Medium; Aunt Bertha | Dorothy Raymond |
 | A Prison Guard | Joseph Beruh |
+| Al; Jonathan Wilk | Michael Constantine |
 | Artie Straus | Roddy McDowall |
 | Aunt Bertha | Dorothy Raymond |
 | Billy Straus | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Billy Straus | Luchino Solito de Solis |
 | Charles Kessler | Ben Astar |
+| Charles Kessler; Dr. Allman | Ben Astar |
+| Dr. Ball | Michael Gough |
 | Dr. McNarry | Lloyd Gough |
 | Dr. Stauffer | Reynolds Evans |
 | Dr. Vincenti | James Greene |
+| Dr. Vincenti; Mr. Farmer | James Greene |
 | Elsie Kessler | Gina Petrushka |
+| Emil; Judd Steiner (today) | Chris Gampel |
 | Ferdinand Feldscher | Roger De+Koven |
 | First Girl | Muriel Higgins |
 | Fourth Girl | Suzanne Pleshette |
@@ -474,7 +634,9 @@ No pre-Broadway engagement recorded.
 | Judd Steiner (today) | Chris Gampel |
 | Judge Matthewson | Edward Cullen |
 | Lyman | James Ray |
+| Lyman; Raphael Goetz | James Ray |
 | Max Steiner | Stefan Gierasch |
+| McNamara | Elliot Sullivan |
 | McNamara | Elliot Sullivan |
 | Mike Prager | John Marley |
 | Milt Lewis | D J Sullivan |
@@ -485,6 +647,7 @@ No pre-Broadway engagement recorded.
 | Peg Sweet | Maybelle Wright |
 | Ruth Goldenberg | Ina Balin |
 | Sandra Mannheimer | Helen Baron |
+| Sid Silver (1924); Sid Silver (today) | Gerald Gordon |
 | Sid Silver (today) | Gerald Gordon |
 | Swasey | Ted Gunther |
 | Third Girl | Barbara Miners |
@@ -497,16 +660,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al | Joseph Beruh | Replacement Performer |
+| Jonathan Wilk | Frank Conroy | Replacement Performer |
+| Ruth Goldenberg | Suzanne Pleshette | Replacement Performer |
+| Sandra Mannheimer; Third Girl | Elizabeth Hubbard | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Cy Coleman |
 | musical director | Cy Coleman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Alex Segal |
+| Publicity Director | Samuel J Friedman |
 | director | Alex Segal |
 | publicity director | Samuel J Friedman |
 
@@ -514,6 +689,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Boxer |
+| Lighting Design | Charles Elson |
+| Scenic Design | Peter Larkin |
 | costume designer | John Boxer |
 | lighting designer | Charles Elson |
 | scenic designer | Peter Larkin |
@@ -522,6 +700,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramatization (Producer's Version) | Meyer Levin |
+| Press Representative | Bob Ullman, Shirley Herz |
+| Producer | Michael Myerberg |
 | assistant to the general manager | Frank Baldwin |
 | assistant to the producer | Robert Thom |
 | general manager | Ben Boyar |
@@ -532,6 +713,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joseph Beruh, Julian Barry |
+| Production Stage Manager | John Paul |
+| Stage Manager | Joseph Kapfer |
 | assistant stage manager | Joseph Beruh |
 | production stage manager | John Paul |
 | stage manager | Joseph Kapfer |
@@ -544,6 +728,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Music | Cy Coleman |
+| Produced in Association With | Len S Gruenberg |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

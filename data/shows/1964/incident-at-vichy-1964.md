@@ -177,12 +177,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Boy"
+      performer: "Ira Lewis"
+      person_id: "48364"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -197,10 +208,25 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew: []
   orchestra: []
   replacements: []
@@ -295,6 +321,7 @@ Miller adapted the play for a 1973 television production directed by Stacy Keach
 | --- | --- |
 | Opened | 1964-12-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1965-05-07 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -311,6 +338,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bayard | Stanley Beck |
+| Boy | Ira Lewis |
 | Boy | "ii" Ira Lewis |
 | Ferrand | Graham Jarvis |
 | First Detective | Alek Primrose |
@@ -338,6 +366,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -346,12 +378,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Boris Aronson |
 | costume designer | Jane Greenwood |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Boris Aronson |
@@ -360,6 +396,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Barry Hyams |
+| Producer | Lincoln Center Theater |
 | press representative | Barry Hyams |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -375,6 +413,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Manager | James Walsh |
+| Executive Consultant | Harold Clurman |
+| Writer | Arthur Miller |
 | playwright | Arthur Miller |
 | theatre operated (for anta) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

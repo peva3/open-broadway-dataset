@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-04-15"
   opening: "2008-05-07"
   closing: "2008-06-29"
 counts:
-  previews: null
+  previews: 24
   performances: 63
   intermissions: 1
 runtime_minutes: null
@@ -100,7 +100,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Louise/Waitress"
+      performer: "Marybeth Hurt"
+      person_id: "76384"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Marlene; Pope Joan/Angie"
+      performer: "Tina Benko"
+      person_id: "105120"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Nijo/Win; Patient Griselda/Jeanine/Kit/Shona"
+      performer: "Angela Lin"
+      person_id: "4964"
+      covers: null
+      start: null
+      end: null
+    - character: "Dull Gret/Nell; Isabella Bird/Joyce/Mrs. Kidd; Louise/Waitress"
+      performer: "Anne Torsiglieri"
+      person_id: "5934"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -132,6 +157,38 @@ people:
       role: "mtc director of artistic development"
       name: "Paige Evans"
       person_id: "86564"
+    - department: "direction"
+      role: "Director"
+      name: "James Macdonald"
+      person_id: "51852"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Gaye Taylor Upchurch"
+      person_id: "37841"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Acting Artistic Director 2007-2008 Season"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Associate Artistic Director/Production"
+      name: "Mandy Greenfield"
+      person_id: "71853"
     - department: "design"
       role: "associate lighting designer"
       name: "Ben Krall"
@@ -168,6 +225,50 @@ people:
       role: "scenic designer"
       name: "Tom Pye"
       person_id: "105571"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Costume Design"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ben Krall"
+      person_id: "9236"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Matthew Hubbs"
+      person_id: "76708"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Bray Poor"
+      person_id: "12692"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -175,6 +276,12 @@ people:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
   crew:
     - role: "stage manager"
       name: "Kasey Ostopchuck"
@@ -185,6 +292,21 @@ people:
     - role: "production stage manager"
       name: "Martha Donaldson"
       person_id: "75062"
+    - role: "Production Manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "Associate Production Manager"
+      name: "Philip Naudé"
+      person_id: "89805"
+    - role: "Assistant Production Manager"
+      name: "Kelsey Martinez"
+      person_id: "pbp-kelseymartinez"
+    - role: "Production Stage Manager"
+      name: "Martha Donaldson"
+      person_id: "75062"
+    - role: "Stage Manager"
+      name: "Amy McCraney"
+      person_id: "pbp-amymccraney"
   orchestra: []
   replacements: []
 box_office:
@@ -285,11 +407,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -329,7 +448,8 @@ Top Girls has been included on a variety of "greatest plays" lists by critics an
 | Field | Value |
 | --- | --- |
 | Opened | 2008-05-07 |
-| Previewed from | — |
+| Previewed from | 2008-04-15 |
+| Previews | 24 |
 | Closed | 2008-06-29 |
 | Performances | 63 |
 | Intermissions | 1 |
@@ -351,6 +471,7 @@ No pre-Broadway engagement recorded.
 | Lady Nijo/Win | Jennifer Ikeda |
 | Louise/Waitress | Anne Torsiglieri |
 | Louise/Waitress | Mary Beth Hurt |
+| Louise/Waitress | Marybeth Hurt |
 | Marlene | Tina Benko |
 | Marlene | Elizabeth Marvel |
 | Patient Griselda/Jeanine/Kit/Shona | Mary Catherine Garrison |
@@ -360,7 +481,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dull Gret/Nell; Isabella Bird/Joyce/Mrs. Kidd; Louise/Waitress | Anne Torsiglieri | Understudy/Swing |
+| Lady Nijo/Win; Patient Griselda/Jeanine/Kit/Shona | Angela Lin | Understudy/Swing |
+| Marlene; Pope Joan/Angie | Tina Benko | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -372,6 +501,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Gaye Taylor Upchurch |
+| Associate Artistic Director/Production | Mandy Greenfield |
+| Director | James Macdonald |
+| MTC Acting Artistic Director 2007-2008 Season | Daniel Sullivan |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Jill Turner Lloyd |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | assistant director | Gaye Taylor Upchurch |
 | mtc associate artistic director/production | Mandy Greenfield |
 | mtc director of artistic development | Paige Evans |
@@ -383,6 +520,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Bray Poor |
+| Associate Costume Designer | Bobby Tilley |
+| Associate Lighting Designer | Ben Krall |
+| Associate Scenic Designer | Frank McCullough |
+| Associate Sound Designer | Matthew Hubbs |
+| Costume Design | Laura Bauer |
+| Hair Design | Paul Huntley |
+| Lighting Design | Christopher Akerlind |
+| Scenic Design | Tom Pye |
+| Sound Design | Darron L West |
+| Wig Design | Paul Huntley |
 | assistant sound designer | Bray Poor |
 | associate costume designer | Bobby Tilley |
 | associate lighting designer | Ben Krall |
@@ -397,6 +545,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Lindsey Sag |
+| Company Manager | Seth Shepsle |
+| General Press Representative | Aperture Public Relations |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Heath Schwartz |
+| Producer | Manhattan+Theatre+Club |
 | advertising | Inc. Spotco |
 | casting | David Caparelliotis |
 | company manager | Seth Shepsle |
@@ -410,6 +566,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Manager | Kelsey Martinez |
+| Associate Production Manager | Philip Naudé |
+| Production Manager | Kurt Gardner |
+| Production Stage Manager | Martha Donaldson |
+| Stage Manager | Amy McCraney |
 | production manager | Kurt Gardner |
 | production stage manager | Martha Donaldson |
 | stage manager | Kasey Ostopchuck |
@@ -422,6 +583,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Consultant | Elizabeth Smith |
+| Event Photographer | Bruce Glikas |
+| MTC Literary Manager | Raphael Martin |
+| Original Music | Matthew Herbert |
+| Originally Produced (First performed on August 28, 1982) | The Royal Court Theatre |
+| Photographer | Joan Marcus |
+| Playwright | Caryl Churchill |
+| Transferred to the Joseph Papp Public Theatre, New York on December 29, 1982 | New York Shakespeare Festival |
 | dialect consultant | Elizabeth Smith |
 | playwright | Caryl Churchill |
 | production photographer | Joan Marcus |
@@ -464,14 +633,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

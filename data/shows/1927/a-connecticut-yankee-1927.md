@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-03"
-  closing: null
+  closing: "1928-10-27"
 counts:
   previews: null
   performances: 421
@@ -23,7 +23,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1927-11-03"
-      end: null
+      end: "1928-10-27"
       note: null
   pre_broadway:
     flagged: false
@@ -283,6 +283,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Sir Tristan"
+      performer: "Chester Bree"
+      person_id: "17530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fay Morgan; Queen Morgan Le Fay"
+      performer: "Nana Bryant"
+      person_id: "83388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert Kay; Sir Kay the Seneschal"
+      performer: "Gordon Burby"
+      person_id: "41252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Carter; The Demoiselle Alisande la Carteloise"
+      performer: "Constance Carpenter"
+      person_id: "19535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sir Bors"
+      performer: "John Creighton"
+      person_id: "57185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Pendragos; King Arthur of Britain"
+      performer: "Paul Everton"
+      person_id: "87589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin; The Yankee"
+      performer: "William Gaxton"
+      person_id: "110668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen Guinevere"
+      performer: "Katherine Kohler"
+      person_id: "62306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Sagramor"
+      performer: "John Morton"
+      person_id: "58202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merlin; Merlin (in the play)"
+      performer: "William Norris"
+      person_id: "111247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawrence Lake; Sir Launcelot of the Lake"
+      performer: "William Roselle"
+      person_id: "111417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerald Lake; Sir Galahad"
+      performer: "Jack Thompson"
+      person_id: "50703"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -303,6 +387,14 @@ people:
       role: "orchestrator"
       name: "Roy Webb"
       person_id: "96648"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Parnell"
+      person_id: "87897"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Roy Webb"
+      person_id: "96648"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
@@ -311,6 +403,10 @@ people:
       role: "art director"
       name: "Herbert Ward"
       person_id: "46750"
+    - department: "direction"
+      role: "Staging"
+      name: "Alexander Leftwich"
+      person_id: "2653"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -319,10 +415,28 @@ people:
       role: "scenic designer"
       name: "John Hawkins"
       person_id: "57675"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Hawkins"
+      person_id: "57675"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John F. Hawkins, Jr."
+      person_id: "pbp-johnfhawkinsjr"
+    - department: "design"
+      role: "Costume Design"
+      name: "John F. Hawkins, Jr."
+      person_id: "pbp-johnfhawkinsjr"
   producers:
     - role: "producer"
       name: "Lew M Fields"
       person_id: "66959"
+    - role: "Producer"
+      name: "Lew M Fields"
+      person_id: "66959"
+    - role: "Producer"
+      name: "Lyle D Andrews"
+      person_id: "70338"
   crew:
     - role: "assistant stage manager"
       name: "John Creighton"
@@ -330,6 +444,12 @@ people:
     - role: "stage manager"
       name: "Murray Jay Queen"
       person_id: "83041"
+    - role: "Stage Manager"
+      name: "Murray Jay Queen"
+      person_id: "83041"
+    - role: "Assistant Stage Manager"
+      name: "John Creighton"
+      person_id: "57185"
   orchestra: []
   replacements: []
 box_office:
@@ -364,7 +484,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -402,12 +521,13 @@ The 1931 film of the same name starring Will Rogers was not adapted from this mu
 | --- | --- |
 | Opened | 1927-11-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-10-27 |
 | Performances | 421 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -417,6 +537,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Albert Kay; Sir Kay the Seneschal | Gordon Burby |
+| Alice Carter; The Demoiselle Alisande la Carteloise | Constance Carpenter |
+| Arthur Pendragos; King Arthur of Britain | Paul Everton |
 | Ensemble | Ward Arnold |
 | Ensemble | Charles Bannister |
 | Ensemble | Dan McGovern |
@@ -437,10 +560,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Marion Nevins |
 | Ensemble | Martin Denis |
 | Ensemble | Olive Bertram |
+| Ensemble; Sir Bors | John Creighton |
+| Ensemble; Sir Tristan | Chester Bree |
 | Fay Morgan | Nana Bryant |
+| Fay Morgan; Queen Morgan Le Fay | Nana Bryant |
 | Gerald Lake | Jack Thompson |
+| Gerald Lake; Sir Galahad | Jack Thompson |
+| Lawrence Lake; Sir Launcelot of the Lake | William Roselle |
 | Maid Angela | Evelyn Ruh |
 | Martin | William Gaxton |
+| Martin; The Yankee | William Gaxton |
+| Merlin; Merlin (in the play) | William Norris |
 | Mistress Evelyn Al Belle-Ans | June Cochrane |
 | Mistress Phoebe Sauce de Pommes | Regina Diamond |
 | Performer | William Norris |
@@ -450,8 +580,10 @@ No pre-Broadway engagement recorded.
 | Performer | John Morton |
 | Performer | Paul Everton |
 | Queen Guinevere | Katharine Kohler |
+| Queen Guinevere | Katherine Kohler |
 | Sir Bors | John Creighton |
 | Sir Launcelot of the Lake | William Rosell |
+| Sir Sagramor | John Morton |
 | The Demoiselle Alisande la Carteloise | Constance Carpenter |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -460,10 +592,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Roy Webb |
+| Musical Director | Paul Parnell |
 | composer | Richard Rodgers |
 | lyricist | Lorenz Hart |
 | musical director | Paul Parnell |
@@ -473,6 +611,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alexander Leftwich |
 | art director | Herbert Ward |
 | director (staging) | Alexander Leftwich |
 
@@ -480,6 +619,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John F. Hawkins, Jr. |
+| Scenic Design | John F. Hawkins, Jr., John Hawkins |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Hawkins |
 
@@ -487,6 +628,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry B Nelmes |
+| Press Representative | Lew Levenson |
+| Producer | Lew M Fields, Lyle D Andrews |
 | company manager | Harry B Nelmes |
 | press representative | Lew Levenson |
 | producer | Lew M Fields |
@@ -495,6 +639,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Creighton |
+| Stage Manager | Murray Jay Queen |
 | assistant stage manager | John Creighton |
 | stage manager | Murray Jay Queen |
 
@@ -506,6 +652,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted From the Novel | Mark Twain |
+| Art Direction | Herbert Ward |
+| Book | Herbert Fields |
+| Dances | Busby Berkeley |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
 | bookwriter | Herbert Fields |
 | source material (based on novel) | Mark Twain |
 
@@ -527,7 +679,6 @@ In Connecticut in the 1920s, Martin is about to be married to Fay. When an old f
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

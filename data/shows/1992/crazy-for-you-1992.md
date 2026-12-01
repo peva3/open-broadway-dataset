@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-01-31"
   opening: "1992-02-19"
   closing: "1996-01-07"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1992-02-19"
       end: "1996-01-07"
@@ -275,7 +275,290 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "James Brennan"
+      person_id: "51252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karen Ziemba"
+      person_id: "61855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daren Kelly"
+      person_id: "21262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pia Zadora"
+      person_id: "90136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kay McClelland"
+      person_id: "62860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Jellison"
+      person_id: "57838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roger Horchow"
+      person_id: "95395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carleton Carpenter"
+      person_id: "14452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann B. Davis"
+      person_id: "pbp-annbdavis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Melinda Buckley"
+      person_id: "78074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia"
+      performer: "Amelia White"
+      person_id: "pbp-ameliawhite"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Colleen Smith Wallnau"
+      person_id: "pbp-colleensmithwallnau"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Pete"
+      performer: "Fred Anderson"
+      person_id: "36287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wyatt"
+      performer: "Jeffrey Lee Broadhurst"
+      person_id: "54320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Custus; Ensemble; Perkins"
+      performer: "Gerry Burkhardt"
+      person_id: "40102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elaine; Ensemble"
+      performer: "Pamela Everett"
+      person_id: "86631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Harry"
+      performer: "Joel Goodness"
+      person_id: "56580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mingo"
+      performer: "Tripp Hanson"
+      person_id: "106181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Susie"
+      performer: "Ida Gilliams"
+      person_id: "48016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jimmy"
+      performer: "Michael Kubala"
+      person_id: "78866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mitzi"
+      performer: "Paula Leggett Chase"
+      person_id: "88150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Patsy"
+      performer: "Stacey Logan"
+      person_id: "100742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betsy; Ensemble"
+      performer: "Penny Ayn Maas"
+      person_id: "88768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Louise"
+      performer: "Jean Marie"
+      person_id: "53646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Margie"
+      performer: "Salomé Mazard"
+      person_id: "98010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Moose"
+      performer: "Brian M Nalepka"
+      person_id: "12900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Junior"
+      performer: "Casey Nicholaw"
+      person_id: "15244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sheila"
+      performer: "Judine Hawkins Richárd"
+      person_id: "60660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy; Ensemble"
+      performer: "Ray Roderick"
+      person_id: "91607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Vera"
+      performer: "Louise Ruck"
+      person_id: "69606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sam"
+      performer: "Hal Shane"
+      person_id: "42936"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Ken Lundie"
+      person_id: "63188"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Chris Peterson"
+      person_id: "17758"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Maryellen Scilla"
+      person_id: "76390"
+      covers: null
+      start: null
+      end: null
+    - character: "Bela Zangler; Bobby Child; Lank Hawkins"
+      performer: "Michael Kubala"
+      person_id: "78866"
+      covers: null
+      start: null
+      end: null
+    - character: "Polly Baker"
+      performer: "Beth Leavel"
+      person_id: "10312"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene Roth; Patricia"
+      performer: "Jessica Molaskey"
+      person_id: "55184"
+      covers: null
+      start: null
+      end: null
+    - character: "Everett Baker"
+      performer: "Gerry Burkhardt"
+      person_id: "40102"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother"
+      performer: "Amelia White"
+      person_id: "pbp-ameliawhite"
+      covers: null
+      start: null
+      end: null
+    - character: "Tess"
+      performer: "Paula Leggett Chase"
+      person_id: "88150"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene"
+      performer: "Casey Nicholaw"
+      person_id: "15244"
+      covers: null
+      start: null
+      end: null
+    - character: "Patsy"
+      performer: "Penny Ayn Maas"
+      person_id: "88768"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -307,6 +590,34 @@ people:
       role: "orchestrator"
       name: "William D Brohn"
       person_id: "110457"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Pam Drews Phillips"
+      person_id: "86594"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Patrick Brady"
+      person_id: "87151"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "David Brown"
+      person_id: "21566"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Peter Howard"
+      person_id: "89231"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -323,6 +634,26 @@ people:
       role: "choreographer"
       name: "Susan Stroman"
       person_id: "102201"
+    - department: "direction"
+      role: "Director"
+      name: "Mike Ockrent"
+      person_id: "79629"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Chris Peterson"
+      person_id: "17758"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -371,11 +702,95 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Additional Hair Styles and Principal Wigs"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Hair Design"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "Make-Up Consultant"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Maureen Going"
+      person_id: "pbp-maureengoing"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Carl Curnutte III"
+      person_id: "pbp-carlcurnutteiii"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Thom Heyer"
+      person_id: "104307"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Bob Jared"
+      person_id: "12040"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Scott Sanders"
+      person_id: "99053"
   producers:
     - role: "producer"
       name: "Elizabeth Williams"
       person_id: "29807"
     - role: "associate producer"
+      name: "Valerie Gordon"
+      person_id: "106597"
+    - role: "Producer"
+      name: "Roger Horchow"
+      person_id: "95395"
+    - role: "Producer"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "Associate Producer"
+      name: "Richard Godwin"
+      person_id: "pbp-richardgodwin"
+    - role: "Associate Producer"
       name: "Valerie Gordon"
       person_id: "106597"
   crew:
@@ -388,8 +803,258 @@ people:
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Stage Manager"
+      name: "John J Bonanni"
+      person_id: "57788"
+    - role: "Stage Manager"
+      name: "Mindy Farbrother"
+      person_id: "pbp-mindyfarbrother"
+    - role: "Production Stage Manager"
+      name: "John J Bonanni"
+      person_id: "57788"
+    - role: "Stage Manager"
+      name: "Brian Meister"
+      person_id: "12913"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Pam Drews Phillips"
+      person_id: "86594"
+      chair: null
+    - instrument: "Violin"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
+      chair: null
+    - instrument: "Bass"
+      performer: "Charles Bageron"
+      person_id: "pbp-charlesbageron"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "Cello"
+      performer: "Scott Ballantyne"
+      person_id: "98930"
+      chair: null
+    - instrument: "Drums"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "Guitar/Banjo"
+      performer: "Andrew Schwartz"
+      person_id: "4794"
+      chair: null
+    - instrument: "Horns"
+      performer: "Michael Ishii"
+      person_id: "78784"
+      chair: null
+    - instrument: "Horns"
+      performer: "Ronald Sell"
+      person_id: "95810"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Thad Wheeler"
+      person_id: "103634"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Eidem"
+      person_id: "13161"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dean Plank"
+      person_id: "22588"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Brown"
+      person_id: "21566"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wilmer Wise"
+      person_id: "111866"
+      chair: null
+    - instrument: "Violin"
+      performer: "John Connelly"
+      person_id: "pbp-johnconnelly"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ann Leathers"
+      person_id: "pbp-annleathers"
+      chair: null
+    - instrument: "Violin"
+      performer: "Aloysia Friedmann"
+      person_id: "pbp-aloysiafriedmann"
+      chair: null
+    - instrument: "Violin"
+      performer: "Laura Corcos"
+      person_id: "64881"
+      chair: null
+    - instrument: "Violin"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Andrew Drelles"
+      person_id: "pbp-andrewdrelles"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John J Moses"
+      person_id: "57814"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Campo"
+      person_id: "57068"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Charles Millard"
+      person_id: "16752"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Jellison"
+      person_id: "57838"
+      character: "Bela Zangler; Eugene; Everett Baker"
+    - role: "Replacement Performer"
+      name: "Angie Schworer"
+      person_id: "5039"
+      character: "Betsy; Ensemble; Patsy; Susie"
+    - role: "Replacement Performer"
+      name: "Christopher Wells"
+      person_id: "18173"
+      character: "Bobby Child; Lank Hawkins"
+    - role: "Replacement Performer"
+      name: "James Young"
+      person_id: "52320"
+      character: "Custus; Ensemble; Perkins; Bela Zangler; Bobby Child; Lank Hawkins"
+    - role: "Replacement Performer"
+      name: "Elizabeth Mills"
+      person_id: "29681"
+      character: "Elaine; Ensemble; Patsy; Polly Baker"
+    - role: "Replacement Performer"
+      name: "John M. Wiltberger"
+      person_id: "pbp-johnmwiltberger"
+      character: "Ensemble; Junior; Eugene"
+    - role: "Replacement Performer"
+      name: "Leigh Zimmerman"
+      person_id: "65815"
+      character: "Ensemble; Louise; Tess"
+    - role: "Replacement Performer"
+      name: "Kimberly Hester"
+      person_id: "63852"
+      character: "Ensemble; Margie"
+    - role: "Replacement Performer"
+      name: "Branch Woodman"
+      person_id: "12637"
+      character: "Ensemble; Mingo"
+    - role: "Replacement Performer"
+      name: "Wendy Waring"
+      person_id: "109716"
+      character: "Ensemble; Mitzi; Irene Roth"
+    - role: "Replacement Performer"
+      name: "Gary Douglas"
+      person_id: "pbp-garydouglas"
+      character: "Ensemble; Moose"
+    - role: "Replacement Performer"
+      name: "Joan Hess"
+      person_id: "55928"
+      character: "Ensemble; Patsy"
+    - role: "Replacement Performer"
+      name: "Jill Matson"
+      person_id: "55392"
+      character: "Ensemble; Patsy; Polly Baker"
+    - role: "Replacement Performer"
+      name: "James Doberman"
+      person_id: "pbp-jamesdoberman"
+      character: "Ensemble; Pete"
+    - role: "Replacement Performer"
+      name: "Alan Gilbert"
+      person_id: "1823"
+      character: "Ensemble; Sam; Everett Baker"
+    - role: "Replacement Performer"
+      name: "Michael Duran"
+      person_id: "78614"
+      character: "Ensemble; Sam; Everett Baker"
+    - role: "Replacement Performer"
+      name: "Ida Gilliams"
+      person_id: "48016"
+      character: "Ensemble; Tess"
+    - role: "Replacement Performer"
+      name: "Shannon Lewis"
+      person_id: "99494"
+      character: "Ensemble; Vera"
+    - role: "Replacement Performer"
+      name: "Stephen Reed"
+      person_id: "101385"
+      character: "Ensemble; Wyatt"
+    - role: "Replacement Performer"
+      name: "Sean Martin Hingston"
+      person_id: "99149"
+      character: "Ensemble; Wyatt"
+    - role: "Replacement Performer"
+      name: "Pamela Everett"
+      person_id: "86631"
+      character: "Irene Roth"
+    - role: "Replacement Performer"
+      name: "Darcie Roberts"
+      person_id: "21253"
+      character: "Irene Roth; Patricia; Polly Baker; Tess"
+    - role: "Replacement Performer"
+      name: "Deanna D Wells"
+      person_id: "22611"
+      character: "Irene Roth; Polly Baker; Tess"
+    - role: "Replacement Performer"
+      name: "Colleen Smith Wallnau"
+      person_id: "pbp-colleensmithwallnau"
+      character: "Mother"
+    - role: "Replacement Performer"
+      name: "Louise Ruck"
+      person_id: "69606"
+      character: "Patsy"
+    - role: "Replacement Performer"
+      name: "Stacey Logan"
+      person_id: "100742"
+      character: "Polly Baker"
+    - role: "Replacement Performer"
+      name: "Karen Culp"
+      person_id: "pbp-karenculp"
+      character: "Polly Baker; Irene Roth"
+    - role: "Replacement Performer"
+      name: "William Alan Coats"
+      person_id: "110170"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Leigh Anne Wencker"
+      person_id: "65818"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Scott Taylor"
+      person_id: "99071"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Stacey Todd Holt"
+      person_id: "100750"
+      character: "Swing; Bobby Child; Eugene"
+    - role: "Replacement Performer"
+      name: "Angelique Ilo"
+      person_id: "5016"
+      character: "Swing; Mother; Patricia; Tess"
+    - role: "Replacement Performer"
+      name: "Maryellen Scilla"
+      person_id: "76390"
+      character: "Tess"
+    - role: "Replacement Performer"
+      name: "Deanna Dys"
+      person_id: "22616"
+      character: "Vera"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1992-02-02"
@@ -1578,12 +2243,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1609,7 +2271,7 @@ sources:
 
 # Crazy for You
 
-*Original musical · opened 19 February 1992 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 19 February 1992 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -1620,12 +2282,13 @@ Crazy for You is a romantic comedy musical with a book by Ken Ludwig, lyrics by 
 | Field | Value |
 | --- | --- |
 | Opened | 1992-02-19 |
-| Previewed from | — |
+| Previewed from | 1992-01-31 |
+| Previews | unknown |
 | Closed | 1996-01-07 |
 | Performances | 1,622 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1637,8 +2300,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bela Zangler | Bruce Adler |
+| Betsy; Ensemble | Penny Ayn Maas |
 | Billy | Ray Roderick |
+| Billy; Ensemble | Ray Roderick |
 | Bobby Child | Harry Groener |
+| Custus; Ensemble; Perkins | Gerry Burkhardt |
+| Elaine; Ensemble | Pamela Everett |
 | Ensemble | Tripp Hanson |
 | Ensemble | Hal Shane |
 | Ensemble | Jean Marie |
@@ -1650,6 +2317,21 @@ No pre-Broadway engagement recorded.
 | Ensemble | Penny Ayn Maas |
 | Ensemble | Salomé Mazard |
 | Ensemble/Other Roles | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Ensemble; Harry | Joel Goodness |
+| Ensemble; Jimmy | Michael Kubala |
+| Ensemble; Junior | Casey Nicholaw |
+| Ensemble; Louise | Jean Marie |
+| Ensemble; Margie | Salomé Mazard |
+| Ensemble; Mingo | Tripp Hanson |
+| Ensemble; Mitzi | Paula Leggett Chase |
+| Ensemble; Moose | Brian M Nalepka |
+| Ensemble; Patsy | Stacey Logan |
+| Ensemble; Pete | Fred Anderson |
+| Ensemble; Sam | Hal Shane |
+| Ensemble; Sheila | Judine Hawkins Richárd |
+| Ensemble; Susie | Ida Gilliams |
+| Ensemble; Vera | Louise Ruck |
+| Ensemble; Wyatt | Jeffrey Lee Broadhurst |
 | Eugene | Stephen Temperley |
 | Everett Baker | Ronn Carroll |
 | Irene Roth | Michele Pawk |
@@ -1661,6 +2343,7 @@ No pre-Broadway engagement recorded.
 | Mother | Jane Connell |
 | Patricia | "ii" Amelia White |
 | Patricia | Jessica Molaskey |
+| Patricia | Amelia White |
 | Patsy | Stacey Logan |
 | Performer | Chris Peterson |
 | Performer | Ken Lundie |
@@ -1670,18 +2353,85 @@ No pre-Broadway engagement recorded.
 | Polly Baker | Jodi Benson |
 | Susie | Ida Henry |
 | Tess | Beth Leavel |
+| Unnamed role | Carleton Carpenter |
+| Unnamed role | Daren Kelly |
+| Unnamed role | James Brennan |
+| Unnamed role | John Jellison |
+| Unnamed role | Karen Ziemba |
+| Unnamed role | Kay McClelland |
+| Unnamed role | Melinda Buckley |
+| Unnamed role | Pia Zadora |
+| Unnamed role | Roger Horchow |
+| Unnamed role | Ann B. Davis |
+| Unnamed role | Colleen Smith Wallnau |
 | Wyatt | Jeffrey Lee Broadhurst |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bela Zangler; Bobby Child; Lank Hawkins | Michael Kubala | Understudy/Swing |
+| Eugene | Casey Nicholaw | Understudy/Swing |
+| Everett Baker | Gerry Burkhardt | Understudy/Swing |
+| Irene Roth; Patricia | Jessica Molaskey | Understudy/Swing |
+| Mother | Amelia White | Understudy/Swing |
+| Patsy | Penny Ayn Maas | Understudy/Swing |
+| Polly Baker | Beth Leavel | Understudy/Swing |
+| Swing | Chris Peterson | Understudy/Swing |
+| Swing | Ken Lundie | Understudy/Swing |
+| Swing | Maryellen Scilla | Understudy/Swing |
+| Tess | Paula Leggett Chase | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bela Zangler; Eugene; Everett Baker | John Jellison | Replacement Performer |
+| Betsy; Ensemble; Patsy; Susie | Angie Schworer | Replacement Performer |
+| Bobby Child; Lank Hawkins | Christopher Wells | Replacement Performer |
+| Custus; Ensemble; Perkins; Bela Zangler; Bobby Child; Lank Hawkins | James Young | Replacement Performer |
+| Elaine; Ensemble; Patsy; Polly Baker | Elizabeth Mills | Replacement Performer |
+| Ensemble; Junior; Eugene | John M. Wiltberger | Replacement Performer |
+| Ensemble; Louise; Tess | Leigh Zimmerman | Replacement Performer |
+| Ensemble; Margie | Kimberly Hester | Replacement Performer |
+| Ensemble; Mingo | Branch Woodman | Replacement Performer |
+| Ensemble; Mitzi; Irene Roth | Wendy Waring | Replacement Performer |
+| Ensemble; Moose | Gary Douglas | Replacement Performer |
+| Ensemble; Patsy | Joan Hess | Replacement Performer |
+| Ensemble; Patsy; Polly Baker | Jill Matson | Replacement Performer |
+| Ensemble; Pete | James Doberman | Replacement Performer |
+| Ensemble; Sam; Everett Baker | Alan Gilbert | Replacement Performer |
+| Ensemble; Sam; Everett Baker | Michael Duran | Replacement Performer |
+| Ensemble; Tess | Ida Gilliams | Replacement Performer |
+| Ensemble; Vera | Shannon Lewis | Replacement Performer |
+| Ensemble; Wyatt | Stephen Reed | Replacement Performer |
+| Ensemble; Wyatt | Sean Martin Hingston | Replacement Performer |
+| Irene Roth | Pamela Everett | Replacement Performer |
+| Irene Roth; Patricia; Polly Baker; Tess | Darcie Roberts | Replacement Performer |
+| Irene Roth; Polly Baker; Tess | Deanna D Wells | Replacement Performer |
+| Mother | Colleen Smith Wallnau | Replacement Performer |
+| Patsy | Louise Ruck | Replacement Performer |
+| Polly Baker | Stacey Logan | Replacement Performer |
+| Polly Baker; Irene Roth | Karen Culp | Replacement Performer |
+| Swing | William Alan Coats | Replacement Performer |
+| Swing | Leigh Anne Wencker | Replacement Performer |
+| Swing | Scott Taylor | Replacement Performer |
+| Swing; Bobby Child; Eugene | Stacey Todd Holt | Replacement Performer |
+| Swing; Mother; Patricia; Tess | Angelique Ilo | Replacement Performer |
+| Tess | Maryellen Scilla | Replacement Performer |
+| Vera | Deanna Dys | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Sid Ramin |
+| Assistant Conductor | David Brown, Pam Drews Phillips, Patrick Brady |
+| Incidental Music Arrangements | Peter Howard |
+| Musical Director | Paul Gemignani |
+| Orchestrations | William David Brohn |
 | assistant conductor | Pam Drews Phillips |
 | composer | George Gershwin |
 | dance music arranger | Peter Howard |
@@ -1694,6 +2444,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Chris Peterson |
+| Associate Director | Steven Zweigbaum |
+| Choreographer | Susan Stroman |
+| Director | Mike Ockrent |
+| Fight Director | BH Barry |
 | assistant choreographer | Chris Peterson |
 | choreographer | Susan Stroman |
 | director | Mike Ockrent |
@@ -1703,6 +2458,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Hair Styles and Principal Wigs | Paul Huntley |
+| Assistant Costume Design | Carl Curnutte III, Nancy Palmatier, Thom Heyer |
+| Assistant Lighting Design | Bob Jared, Vivien Leone |
+| Assistant Scenic Design | Atkin Pace, David Peterson, Maureen Going |
+| Assistant Sound Design | Scott Sanders |
+| Associate Costume Design | Scott Traugott |
+| Associate Lighting Design | Michael Lincoln |
+| Costume Design | William Ivey Long |
+| Hair Design | Angela Gari |
+| Lighting Design | Paul Gallo |
+| Make-Up Consultant | Randy Houston Mercer |
+| Scenic Design | Robin Wagner |
+| Sound Design | Otts Munderloh |
 | assistant costume designer | Nancy Palmatier |
 | assistant lighting designer | Vivien Leone |
 | assistant scenic designer | Dave Peterson |
@@ -1720,6 +2488,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Diana L Fairbanks, Percy Gibson, Sean Free |
+| Assistant to the General Manager | Wendy Orshan |
+| Associate General Manager | Nina Lannan |
+| Associate Producer | Richard Godwin, Valerie Gordon |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Abbie M Strassler, David Auster, Frank Lott, Richard Biederman, Susan Bristow |
+| General Manager | Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Erin Dunn, Jim Randolph, Susan L Schulman |
+| Producer | Elizabeth Williams, Roger Horchow |
 | advertising | Inc. Serino Coyne |
 | associate producer | Valerie Gordon |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1733,18 +2512,48 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Peter Fulbright |
+| Production Stage Manager | John J Bonanni, Steven Zweigbaum |
+| Stage Manager | Brian Meister, John J Bonanni, Mindy Farbrother |
 | production manager | Peter Fulbright |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Brian Meister |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Charles Bageron |
+| Cello | Deborah Assael Migliore, Scott Ballantyne |
+| Drums | Paul Pizzuti |
+| Guitar/Banjo | Andrew Schwartz |
+| Horns | Michael Ishii, Ronald Sell |
+| Keyboards | Pam Drews Phillips |
+| Percussion | Thad Wheeler |
+| Trombone | Bruce Eidem, Dean Plank |
+| Trumpet | David Brown, Wilmer Wise |
+| Violin | Aloysia Friedmann, Ann Leathers, John Connelly, Laura Corcos, Martin Agee, Suzanne Ornstein |
+| Woodwinds | Andrew Drelles, Charles Millard, John Campo, John J Moses, Les Scott |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional lyrics | Desmond Carter, Gus Kahn |
+| Assistant to Mr. Gallo | David Weiner |
+| Book | Ken Ludwig |
+| Conception | Ken Ludwig, Mike Ockrent |
+| Concert Master | Suzanne Ornstein |
+| Dance Arrangements | Peter Howard |
+| Dance Captain | Chris Peterson, Scott Taylor |
+| Fight Captain | Ray Roderick |
+| Illustration | Kim Whitesides |
+| Inspired by material | Guy Bolton, John McGowan |
+| Lyrics | Ira Gershwin |
+| Music | George Gershwin |
+| Musical Consultant | Tommy Krasker |
+| Orchestra Contractor | John J Moses, Ronald Sell |
+| Photographer | Joan Marcus |
 | assistant to mr. gallo | David Weiner |
 | conceiver | Mike Ockrent |
 | concert master | Suzanne Ornstein |
@@ -1812,13 +2621,9 @@ Zangler finds Tess, but refuses her …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

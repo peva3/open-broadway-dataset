@@ -142,6 +142,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Quartet; A Commissary Sergeant"
+      performer: "Kenneth Utt"
+      person_id: "89528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brinkerhof"
+      performer: "Whitner Bissell"
+      person_id: "109799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Crawford Gorgas"
+      performer: "Cpl. Fred Cotton"
+      person_id: "pbp-cplfredcotton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Reed"
+      performer: "Gary Merrill"
+      person_id: "90501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busch"
+      performer: "Louis Nye"
+      person_id: "69212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McClelland"
+      performer: "Robert Rose"
+      person_id: "94753"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -154,8 +196,16 @@ people:
       role: "director"
       name: "Martin Ritt"
       person_id: "89529"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Ritt"
+      person_id: "89529"
     - department: "design"
       role: "scenic designer"
+      name: "Robert Rowe Paddock"
+      person_id: "89534"
+    - department: "design"
+      role: "Scenic Design"
       name: "Robert Rowe Paddock"
       person_id: "89534"
   producers: []
@@ -233,6 +283,7 @@ The play opened at the opulent Martin Beck Theatre on March 6, 1934, and ran for
 | --- | --- |
 | Opened | 1944-04-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-04-07 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -251,18 +302,24 @@ No pre-Broadway engagement recorded.
 | A Commissary Sergeant | Kenneth Utt |
 | Aristides Agramonte | Grant Richards |
 | Brinkerhof | Whitner Bissell |
+| Brinkerhof | Whitner Bissell |
 | Busch | Louis Neistadt |
+| Busch | Louis Nye |
 | Colonel Tory | Joseph Meyer |
 | Dr. Carlos Finlay | Philip Bourneuf |
 | James Carroll | George Reeves |
 | Jesse W. Lazear | Alfred Ryder |
 | Major Cartwright | Pitt Herbert |
 | McClelland | Robert Rose |
+| McClelland | Robert Rose |
 | Miss Blake | Olive Deering |
 | O'Hara | John Forsythe |
+| Quartet; A Commissary Sergeant | Kenneth Utt |
 | Roger P. Ames | Gilbert Herman |
 | Walter Reed | Gary Merrill |
+| Walter Reed | Gary Merrill |
 | William Crawford Gorgas | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| William Crawford Gorgas | Cpl. Fred Cotton |
 | William H. Dean | Don Hanmer |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -270,6 +327,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -281,12 +342,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Ritt |
 | director | Martin Ritt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Robert Rowe Paddock |
 | scenic designer | Robert Rowe Paddock |
 
 ## Producing and Management
@@ -305,6 +368,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Collaborating Writer | Paul De Kruif |
+| Musical Arrangements | Norman Leyden |
+| Quartet | Earl Redding, Pvt. Emanuel Rosenberg, Tom Dillon |
+| Writer | Sidney Howard |
 | playwright | Sidney Howard |
 
 ## Box Office

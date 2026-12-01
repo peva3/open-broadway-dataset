@@ -7,26 +7,26 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-16"
-  closing: null
+  closing: "1931-11-28"
 counts:
   previews: null
   performances: 16
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1931-11-16"
+      end: "1931-11-28"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1931-11-16"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -317,6 +317,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Silas Slick"
+      performer: "Robert Capron"
+      person_id: "93849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florenze"
+      performer: "Tom Collins"
+      person_id: "105336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Richard Warrington"
+      performer: "Roy Cropper"
+      person_id: "96504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Pirate; Ensemble"
+      performer: "Paul Graham"
+      person_id: "87646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felice"
+      performer: "Ann Johnson"
+      person_id: "5310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieut. Governor Grandet"
+      performer: "Detmar Poppen"
+      person_id: "23193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanette; Ensemble"
+      performer: "Theo Van Tassell"
+      person_id: "104090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizette"
+      performer: "Eulalie Young"
+      person_id: "32528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Night Watchman"
+      performer: "Buck Williams"
+      person_id: "13362"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -333,6 +396,10 @@ people:
       role: "composer"
       name: "Victor Herbert"
       person_id: "107173"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "director (staging)"
       name: "Alonzo Price"
@@ -341,11 +408,29 @@ people:
       role: "art director"
       name: "Charles Baatz"
       person_id: "15936"
+    - department: "direction"
+      role: "Staging"
+      name: "Alonzo Price"
+      person_id: "4020"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
+  producers:
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
+    - role: "Producer"
+      name: "Milton Aborn"
+      person_id: "80047"
   crew: []
   orchestra: []
   replacements: []
@@ -378,14 +463,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -394,7 +476,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -407,7 +488,7 @@ sources:
 
 # Naughty Marietta
 
-*Revival musical · opened 16 November 1931 at the Erlanger Theatre, Philadelphia*
+*Revival musical · opened 16 November 1931 at the Erlanger's Theatre, New York*
 
 ## Run
 
@@ -415,26 +496,24 @@ sources:
 | --- | --- |
 | Opened | 1931-11-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-28 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Erlanger's Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1931-11-16 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Adah | Ann Carey |
+| Captain Richard Warrington | Roy Cropper |
 | Ensemble | Siegfried Langer |
 | Ensemble | Theo Van Tassell |
 | Ensemble | Vera Mueller |
@@ -463,9 +542,16 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Paul Graham |
 | Ensemble | Bella Girard |
 | Ensemble | Rudy Glaisek |
+| Ensemble; Night Watchman | Buck Williams |
 | Etienne Grandet | Louis Templeman |
 | Fanchon | Dhoris Delehante |
+| Felice | Ann Johnson |
+| Florenze | Tom Collins |
+| Indian; Pirate; Ensemble | Paul Graham |
+| Lieut. Governor Grandet | Detmar Poppen |
+| Lizette | Eulalie Young |
 | Marietta D'Altena | Ilse Marvenga |
+| Nanette; Ensemble | Theo Van Tassell |
 | Performer | Tom Collins |
 | Performer | Detmar Poppen |
 | Performer | Eulalie Young |
@@ -474,6 +560,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Robert Capron |
 | Performer | Roy Cropper |
 | Rudolfo | James Murray |
+| Silas Slick | Robert Capron |
 | Sir Harry Blake | Leslie McCloud |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -482,10 +569,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | composer | Victor Herbert |
 | lyricist | Rida Johnson Young |
 | musical director | Louis Kroll |
@@ -494,6 +586,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alonzo Price, Milton Aborn |
 | art director | Charles Baatz |
 | director (staging) | Alonzo Price |
 
@@ -501,11 +594,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Milton Aborn, The Civic Light Opera Company |
 
 ## Stage Crew
 
@@ -517,7 +613,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Art Direction | Charles Baatz |
+| Book | Rida Johnson Young |
+| Libretto | Rida Johnson Young |
+| Lyrics | Rida Johnson Young |
+| Marionettes | Tony Sarg |
+| Music | Victor Herbert |
 
 ## Box Office
 
@@ -537,9 +640,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -548,9 +649,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

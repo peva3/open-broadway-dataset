@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-09-02"
   opening: "1977-09-25"
   closing: "1977-11-20"
 counts:
-  previews: null
+  previews: 26
   performances: 65
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1977-09-25"
       end: "1977-11-20"
@@ -135,12 +135,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Tartuffe"
+      performer: "John Wood"
+      person_id: "82765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cléante"
+      performer: "Peter Coffield"
+      person_id: "89071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valère"
+      performer: "Victor Garber"
+      person_id: "107161"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Cléante"
+      performer: "Jim Broaddus"
+      person_id: "55447"
+      covers: null
+      start: null
+      end: null
+    - character: "Tartuffe"
+      performer: "Roy Brocksmith"
+      person_id: "96494"
+      covers: null
+      start: null
+      end: null
+    - character: "M. Loyal; Orgon; Police Officer"
+      performer: "Steven Gilborn"
+      person_id: "101651"
+      covers: null
+      start: null
+      end: null
+    - character: "Damis; Valère"
+      performer: "Timothy Landfield"
+      person_id: "105077"
+      covers: null
+      start: null
+      end: null
+    - character: "Elmire; Flipote; Mariane"
+      performer: "Johanna Leister"
+      person_id: "56695"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorine; Mme. Pernelle"
+      performer: "Ruth Livingston"
+      person_id: "97275"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
     - department: "direction"
@@ -151,6 +212,14 @@ people:
       role: "director"
       name: "Stephen Porter"
       person_id: "101373"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "lighting designer"
       name: "John McLain"
@@ -171,10 +240,29 @@ people:
       role: "costume designer"
       name: "Zack Brown"
       person_id: "112489"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "James Bernardi"
@@ -182,6 +270,12 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
   orchestra: []
   replacements: []
 box_office:
@@ -243,11 +337,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -272,7 +363,7 @@ sources:
 
 # Tartuffe
 
-*Revival play · opened 25 September 1977 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 25 September 1977 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -284,12 +375,13 @@ The play was first performed in 1664 in three acts, but the text of it has been 
 | Field | Value |
 | --- | --- |
 | Opened | 1977-09-25 |
-| Previewed from | — |
+| Previewed from | 1977-09-02 |
+| Previews | 26 |
 | Closed | 1977-11-20 |
 | Performances | 65 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -300,6 +392,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cléante | Peter Coffield |
 | Damis | Ray Wise |
 | Deputy | Steven Gilborn |
 | Deputy | Timothy Landfield |
@@ -313,25 +406,41 @@ No pre-Broadway engagement recorded.
 | Orgon | Stefan Gierasch |
 | Police Officer | Jim Broaddus |
 | Tartuffe | John Wood |
+| Tartuffe | John Wood |
 | Unnamed role | Victor Garber |
 | Unnamed role | Peter Coffield |
+| Valère | Victor Garber |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cléante | Jim Broaddus | Understudy/Swing |
+| Damis; Valère | Timothy Landfield | Understudy/Swing |
+| Dorine; Mme. Pernelle | Ruth Livingston | Understudy/Swing |
+| Elmire; Flipote; Mariane | Johanna Leister | Understudy/Swing |
+| M. Loyal; Orgon; Police Officer | Steven Gilborn | Understudy/Swing |
+| Tartuffe | Roy Brocksmith | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Earl Shendell |
 | musical supervisor | Earl Shendell |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Porter |
+| Public Relations Director | Merle Debuskey |
 | director | Stephen Porter |
 | public relations director | Merle Debuskey |
 
@@ -339,6 +448,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Zack Brown |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | John McLain |
+| Scenic Design | Zack Brown |
 | assistant to costume designer | Kristina Watson |
 | assistant to scenic designer | Maura Smollover |
 | costume designer | Zack Brown |
@@ -349,6 +462,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Cathy Perry, Don Josephson, The Blaine Thompson Agency |
+| Associate Company Manager | Alan Wasser |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
 | advertising | Cathy Perry |
 | associate company manager | Alan Wasser |
 | casting | Lynn Kressel |
@@ -360,6 +479,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | James Bernardi |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
@@ -371,6 +492,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| English verse translation | Richard Wilbur |
+| Photographer | Martha Swope |
+| Writer | Molière |
 | playwright | Molière |
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -406,14 +530,12 @@ The entire family is thankful that it has escaped the mortification of both Orgo
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

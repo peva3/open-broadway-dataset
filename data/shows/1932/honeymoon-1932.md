@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-12-23"
-  closing: null
+  closing: "1933-02-01"
 counts:
   previews: null
   performances: 76
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1932-12-23"
-      end: null
+      end: "1933-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -80,12 +80,23 @@ people:
       role: "director (staging)"
       name: "Thomas Mitchell"
       person_id: "104661"
+    - department: "direction"
+      role: "Staging"
+      name: "Thomas Mitchell"
+      person_id: "104661"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Harold Stone"
+      person_id: "43444"
+    - role: "Producer"
       name: "Harold Stone"
       person_id: "43444"
   crew: []
@@ -124,7 +135,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -154,12 +164,13 @@ sources:
 | --- | --- |
 | Opened | 1932-12-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-02-01 |
 | Performances | 76 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -182,6 +193,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -190,18 +205,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Thomas Mitchell |
 | director (staging) | Thomas Mitchell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harold Stone |
 | producer | Harold Stone |
 
 ## Stage Crew
@@ -216,6 +234,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Backer, Samuel Chotzinoff |
 | playwright | Samuel Chotzinoff |
 
 ## Box Office
@@ -236,7 +255,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

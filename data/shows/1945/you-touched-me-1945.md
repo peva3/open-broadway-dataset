@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1945-09-25"
       end: "1946-01-05"
@@ -83,10 +83,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Guthrie McClintic"
@@ -94,11 +106,23 @@ people:
     - role: "producer (in association with)"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew:
     - role: "stage manager"
       name: "Freeman Hammond"
       person_id: "37135"
     - role: "assistant stage manager"
+      name: "James McMahon"
+      person_id: "51903"
+    - role: "Stage Manager"
+      name: "Freeman Hammond"
+      person_id: "37135"
+    - role: "Assistant Stage Manager"
       name: "James McMahon"
       person_id: "51903"
   orchestra: []
@@ -156,7 +180,7 @@ sources:
 
 # You Touched Me
 
-*Original play · opened 25 September 1945 at the Booth Theatre (Broadway), New York*
+*Original play · opened 25 September 1945 at the Booth Theatre, New York*
 
 ## Run
 
@@ -164,11 +188,12 @@ sources:
 | --- | --- |
 | Opened | 1945-09-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-01-05 |
 | Performances | 109 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -193,24 +218,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Scenic Design | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Tisdale |
+| General Manager | Stanley Gilkey |
+| Press Representative | Frances Robinson, Lorella Val Mery |
+| Producer | Guthrie McClintic, Lee Shubert |
 | company manager | William Tisdale |
 | general manager | Stanley Gilkey |
 | press representative | Lorella Val Mery |
@@ -221,6 +258,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James McMahon |
+| Stage Manager | Freeman Hammond |
 | assistant stage manager | James McMahon |
 | stage manager | Freeman Hammond |
 
@@ -232,6 +271,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From A Story By | D. H. Lawrence |
+| Writer | Donald Windham, Tennessee Williams |
 | playwright | Donald Windham |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

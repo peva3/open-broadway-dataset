@@ -184,6 +184,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Father McKee"
+      performer: "Charles Rann Kennedy"
+      person_id: "16879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm-Hand"
+      performer: "Robert Carr"
+      person_id: "pbp-robertcarr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm-Hand"
+      performer: "Joseph Monneret De Villard"
+      person_id: "pbp-josephmonneretdevillard"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,16 +213,31 @@ people:
       role: "director (staging)"
       name: "Robert Ross"
       person_id: "94755"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Ross"
+      person_id: "94755"
     - department: "design"
       role: "scenic designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lemuel Ayers"
       person_id: "65915"
   producers:
     - role: "producer"
       name: "Leonard Sillman"
       person_id: "66451"
+    - role: "Producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Singer and Guitarist"
+      performer: "Rosito Anthony"
+      person_id: "pbp-rositoanthony"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -237,7 +273,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -273,6 +308,7 @@ They Knew What They Wanted is a 1924 play written by Sidney Howard. The play pre
 | --- | --- |
 | Opened | 1939-10-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-10-21 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -301,7 +337,10 @@ No pre-Broadway engagement recorded.
 | Farm-Hand | Nanon Kiam |
 | Farm-Hand | Norma Green |
 | Farm-Hand | Shirley Osborne |
+| Farm-Hand | Joseph Monneret De Villard |
+| Farm-Hand | Robert Carr |
 | Father McKee | Charles Kennedy |
+| Father McKee | Charles Rann Kennedy |
 | First Italian Mother | Dolores Baladoni |
 | Giorgio | Everett Ripley |
 | Joe | Douglass Montgomery |
@@ -317,6 +356,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -325,18 +368,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Ross |
 | director (staging) | Robert Ross |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Leonard Sillman |
 | producer | Leonard Sillman |
 
 ## Stage Crew
@@ -345,12 +391,16 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Singer and Guitarist | Rosito Anthony |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Concertina Player | Boris Matusewitch |
+| Writer | Sidney Howard |
 | concertina player | Boris Matusewitch |
 | playwright | Sidney Howard |
 
@@ -374,7 +424,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.

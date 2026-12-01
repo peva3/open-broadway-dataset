@@ -13,13 +13,13 @@ dates:
   opening: "2017-02-09"
   closing: "2017-06-25"
 counts:
-  previews: null
-  performances: 0
+  previews: 7
+  performances: 138
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "2017-02-09"
       end: "2017-06-25"
@@ -212,7 +212,104 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Artie Green; Ensemble"
+      performer: "Preston Truman Boyd"
+      person_id: "90393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Julian R. Decker"
+      person_id: "pbp-julianrdecker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Drew Wildman Foster"
+      person_id: "pbp-drewwildmanfoster"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecil B. DeMille; Ensemble"
+      performer: "Paul Schoeffler"
+      person_id: "87975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheldrake; Ensemble"
+      performer: "Andy Taylor"
+      person_id: "4909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sean Seamus Thompson"
+      person_id: "pbp-seanseamusthompson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manfred; Ensemble"
+      performer: "Jim Walton"
+      person_id: "55585"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Mackenzie Bell"
+      person_id: "71204"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Artie Green"
+      performer: "Barry Busby"
+      person_id: "8515"
+      covers: null
+      start: null
+      end: null
+    - character: "Norma Desmond"
+      performer: "Nancy Anderson"
+      person_id: "83412"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Gillis"
+      performer: "Sean Seamus Thompson"
+      person_id: "pbp-seanseamusthompson"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Schaeffer"
+      performer: "Britney Coleman"
+      person_id: "13015"
+      covers: null
+      start: null
+      end: null
+    - character: "Max von Mayerling"
+      performer: "Paul Schoeffler"
+      person_id: "87975"
+      covers: null
+      start: null
+      end: null
+    - character: "Cecil B. DeMille"
+      performer: "David Hess"
+      person_id: "21842"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheldrake; Manfred"
+      performer: "T+Oliver Reid"
+      person_id: "102823"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -228,6 +325,30 @@ people:
       role: "music director/conductor"
       name: "Kristen Blodgette"
       person_id: "64130"
+    - department: "music"
+      role: "Conductor"
+      name: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Dale Rieling"
+      person_id: "20539"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Michael Patrick Walker"
+      person_id: "79052"
+    - department: "music"
+      role: "Orchestrations, Vocal and Incidental Music Arrangements"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Orchestrations, Vocal and Incidental Music Arrangements"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Dale Rieling"
+      person_id: "20539"
     - department: "direction"
       role: "director"
       name: "Lonny Price"
@@ -244,6 +365,26 @@ people:
       role: "choreographer"
       name: "Stephen Mear"
       person_id: "101344"
+    - department: "direction"
+      role: "Director"
+      name: "Lonny Price"
+      person_id: "68495"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Stephen Mear"
+      person_id: "101344"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Matt Cowart"
+      person_id: "76563"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Danny Gorman"
+      person_id: "pbp-dannygorman"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Brian Collier"
+      person_id: "12818"
     - department: "design"
       role: "glenn close costume designer"
       name: "Anthony Powell"
@@ -268,6 +409,58 @@ people:
       role: "costume designer"
       name: "Tracy Christensen"
       person_id: "106065"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Glenn Close Costume Designs"
+      name: "Anthony Powell"
+      person_id: "6241"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Wig, Hair & Makeup Design"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Wig, Hair & Makeup Design"
+      name: "Jared Janus"
+      person_id: "pbp-jaredjanus"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Vicki Davis"
+      person_id: "107096"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Abby Hahn"
+      person_id: "pbp-abbyhahn"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Mike Kaukl"
+      person_id: "pbp-mikekaukl"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Adam Fisher"
+      person_id: "pbp-adamfisher"
+    - department: "design"
+      role: "Ms. Close's Wig Designer"
+      name: "Andrew Simonin"
+      person_id: "pbp-andrewsimonin"
+    - department: "design"
+      role: "Associate Wig Designer"
+      name: "Brittany Hartman"
+      person_id: "13025"
   producers:
     - role: "executive producer"
       name: "Johnny Hon"
@@ -281,9 +474,265 @@ people:
     - role: "producer (originally produced by)"
       name: "Opera"
       person_id: "103751"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Paul Blake &amp; Mike Bosner"
+      person_id: "pbp-paulblakeampmikebosner"
+    - role: "Producer"
+      name: "Michael Linnit"
+      person_id: "pbp-michaellinnit"
+    - role: "Producer"
+      name: "Michael Grade"
+      person_id: "pbp-michaelgrade"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Richard A Smith"
+      person_id: "92454"
+    - role: "Producer"
+      name: "Gate Ventures PLC"
+      person_id: "pbp-gateventuresplc"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Producer"
+      name: "A.C. Orange International"
+      person_id: "pbp-acorangeinternational"
+    - role: "Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Shorenstein Hays Nederlander"
+      person_id: "99992"
+    - role: "Producer"
+      name: "Matthew C. Blank"
+      person_id: "pbp-matthewcblank"
+    - role: "Producer"
+      name: "Tim Hogue / Walter Schmidt"
+      person_id: "pbp-timhoguewalterschmidt"
+    - role: "Producer"
+      name: "42nd.Club/Marc Levine"
+      person_id: "pbp-42ndclubmarclevine"
+    - role: "Executive Producer"
+      name: "Johnny Hon"
+      person_id: "58938"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Timothy R Semon"
+      person_id: "105093"
+    - role: "Stage Manager"
+      name: "Matthew Lacey"
+      person_id: "76722"
+    - role: "Assistant Stage Manager"
+      name: "McKenzie Murphy"
+      person_id: "pbp-mckenziemurphy"
+  orchestra:
+    - instrument: "Keyboard 2"
+      performer: "Dale Rieling"
+      person_id: "20539"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Michael Patrick Walker"
+      person_id: "79052"
+      chair: null
+    - instrument: "Flute/Alto Flute"
+      performer: "Liz Mann"
+      person_id: "68134"
+      chair: null
+    - instrument: "Flute/Piccolo"
+      performer: "Kathleen Nester"
+      person_id: "62537"
+      chair: null
+    - instrument: "Oboe/Cor Anglais"
+      performer: "Julia DeRosa"
+      person_id: "pbp-juliaderosa"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Todd Palmer"
+      person_id: "105245"
+      chair: null
+    - instrument: "Clarinet 2/Tenor Saxophone"
+      performer: "Rob Jacoby"
+      person_id: "pbp-robjacoby"
+      chair: null
+    - instrument: "Bass Clarinet/Alto Saxophone 1"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Bassoon 1"
+      performer: "Damian Primis"
+      person_id: "20579"
+      chair: null
+    - instrument: "Bassoon 2"
+      performer: "Cynde Iverson"
+      person_id: "pbp-cyndeiverson"
+      chair: null
+    - instrument: "Horn 1"
+      performer: "Michael Atkinson"
+      person_id: "pbp-michaelatkinson"
+      chair: null
+    - instrument: "Horn 2"
+      performer: "William De Vos"
+      person_id: "110484"
+      chair: null
+    - instrument: "Trumpet/Piccolo"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Alex Holton"
+      person_id: "2497"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mark Patterson"
+      person_id: "74757"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Jeremy Morrow"
+      person_id: "pbp-jeremymorrow"
+      chair: null
+    - instrument: "Drums"
+      performer: "Michael Croiter"
+      person_id: "78559"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Daniel Haskins"
+      person_id: "20943"
+      chair: null
+    - instrument: "Bass/Electric Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Harp"
+      performer: "Grace Paradise"
+      person_id: "41657"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Nate Brown"
+      person_id: "83884"
+      chair: null
+    - instrument: "First Violin (Concertmaster)"
+      performer: "Kelly Hall-Tompkins"
+      person_id: "pbp-kellyhalltompkins"
+      chair: null
+    - instrument: "First Violin"
+      performer: "Svetlana Tsoneva"
+      person_id: "pbp-svetlanatsoneva"
+      chair: null
+    - instrument: "First Violin"
+      performer: "Sebu Sirinian"
+      person_id: "pbp-sebusirinian"
+      chair: null
+    - instrument: "First Violin"
+      performer: "Victoria Patterson"
+      person_id: "pbp-victoriapatterson"
+      chair: null
+    - instrument: "First Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "First Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Second Violin"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Second Violin"
+      performer: "Patricia Davis"
+      person_id: "pbp-patriciadavis"
+      chair: null
+    - instrument: "Second Violin"
+      performer: "Rena Isbin"
+      person_id: "pbp-renaisbin"
+      chair: null
+    - instrument: "Second Violin"
+      performer: "Louise Owen"
+      person_id: "69572"
+      chair: null
+    - instrument: "Second Violin"
+      performer: "Elizabeth Nielsen"
+      person_id: "pbp-elizabethnielsen"
+      chair: null
+    - instrument: "Viola"
+      performer: "Jen Herman"
+      person_id: "pbp-jenherman"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Viola"
+      performer: "Mark Holloway"
+      person_id: "pbp-markholloway"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Creswell"
+      person_id: "21644"
+      chair: null
+    - instrument: "Cello"
+      performer: "Emily Brausa"
+      person_id: "pbp-emilybrausa"
+      chair: null
+    - instrument: "Cello"
+      performer: "Robert Burkhart"
+      person_id: "pbp-robertburkhart"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lisa Stokes Chin"
+      person_id: "68059"
+      chair: null
+    - instrument: "Clarinet 2/Tenor Saxophone"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "Bass Clarinet/Alto Saxophone 1"
+      performer: "Rob Jacoby"
+      person_id: "pbp-robjacoby"
+      chair: null
+    - instrument: "Trumpet/Piccolo"
+      performer: "CJ Camerieri"
+      person_id: "13950"
+      chair: null
+    - instrument: "Trumpet/Piccolo"
+      performer: "Alex Holton"
+      person_id: "2497"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Dylan Schwab"
+      person_id: "26006"
+      chair: null
+    - instrument: "Second Violin"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephanie Martignetti"
+      person_id: "101155"
+      character: "Betty Schaeffer"
+    - role: "Replacement Performer"
+      name: "Matt Wall"
+      person_id: "76639"
+      character: "Joe Gillis"
+    - role: "Replacement Performer"
+      name: "David Hess"
+      person_id: "21842"
+      character: "Max von Mayerling"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-02-05"
@@ -412,12 +861,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -441,7 +886,7 @@ sources:
 
 # Sunset Boulevard
 
-*Revival musical · opened 09 February 2017 at the Palace Theatre (Broadway), New York*
+*Revival musical · opened 09 February 2017 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -454,11 +899,12 @@ Opening first in London in 1993, the musical has had several long runs internati
 | --- | --- |
 | Opened | 2017-02-09 |
 | Previewed from | 2017-02-02 |
+| Previews | 7 |
 | Closed | 2017-06-25 |
-| Performances | unknown |
+| Performances | 138 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -470,7 +916,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Artie Green | Preston Truman Boyd |
+| Artie Green; Ensemble | Preston Truman Boyd |
 | Betty Schaeffer | Siobhan Dillon |
+| Cecil B. DeMille; Ensemble | Paul Schoeffler |
 | Ensemble | Stephanie Martignetti |
 | Ensemble | Stephanie Rothenberg |
 | Ensemble | T+Oliver Reid |
@@ -491,21 +939,48 @@ No pre-Broadway engagement recorded.
 | Ensemble | Barry Busby |
 | Ensemble | Paul Schoeffler |
 | Ensemble | Sean Thompson |
+| Ensemble | Drew Wildman Foster |
+| Ensemble | Julian R. Decker |
+| Ensemble | Sean Seamus Thompson |
 | Joe Gillis | Michael Xavier |
+| Manfred; Ensemble | Jim Walton |
 | Max von Mayerling | Fred Johanson |
 | Norma Desmond | Glenn Close |
 | Sheldrake | Andy Taylor |
+| Sheldrake; Ensemble | Andy Taylor |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Betty Schaeffer | Britney Coleman | Understudy/Swing |
+| Cecil B. DeMille | David Hess | Understudy/Swing |
+| Joe Gillis | Sean Seamus Thompson | Understudy/Swing |
+| Max von Mayerling | Paul Schoeffler | Understudy/Swing |
+| Norma Desmond | Nancy Anderson | Understudy/Swing |
+| Sheldrake; Manfred | T+Oliver Reid | Understudy/Swing |
+| Swing | Mackenzie Bell | Understudy/Swing |
+| Swing; Artie Green | Barry Busby | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Betty Schaeffer | Stephanie Martignetti | Replacement Performer |
+| Joe Gillis | Matt Wall | Replacement Performer |
+| Max von Mayerling | David Hess | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Michael Patrick Walker |
+| Associate Conductor | Dale Rieling |
+| Associate Music Director | Dale Rieling |
+| Conductor | Kristen Allen Blodgette |
+| Orchestrations, Vocal and Incidental Music Arrangements | Andrew Lloyd+Webber, David Cullen |
 | composer | Andrew Lloyd+Webber |
 | lyricist | Christopher Hampton |
 | music director/conductor | Kristen Blodgette |
@@ -514,6 +989,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Brian Collier |
+| Assistant Director | Danny Gorman |
+| Associate Director | Matt Cowart |
+| Choreographer | Stephen Mear |
+| Director | Lonny Price |
 | associate director | Matt Cowart |
 | choreographer | Stephen Mear |
 | director | Lonny Price |
@@ -523,6 +1003,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Mike Kaukl |
+| Assistant Set Designer | Vicki Davis |
+| Associate Costume Designer | Abby Hahn |
+| Associate Lighting Designer | Travis McHale |
+| Associate Sound Designer | Adam Fisher |
+| Associate Wig Designer | Brittany Hartman |
+| Costume Design | Tracy Christensen |
+| Glenn Close Costume Designs | Anthony Powell |
+| Lighting Design | Mark Henderson |
+| Ms. Close's Wig Designer | Andrew Simonin |
+| Sound Design | Mick Potter |
+| Wig, Hair & Makeup Design | Dave Bova, Jared Janus |
 | costume designer | Tracy Christensen |
 | glenn close costume designer | Anthony Powell |
 | lighting designer | Mark Henderson |
@@ -534,6 +1026,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising, Marketing, Insights and Content and Community | Serino Coyne |
+| Assistant Company Manager | Justin Gleiberman |
+| Casting | David Grindrod, Eric Woodall, Tara Rubin |
+| Company Manager | Penelope Daulton |
+| Executive Producer | Johnny Hon |
+| General Manager | Matthew W Krawiec, The Charlotte Wilcox Company |
+| General Press Representative | DKC/O&amp;M |
+| Press Representative | Brendan Charles, Rick Miramontez, Ryan Ratelle |
+| Producer | 42nd.Club/Marc Levine, A.C. Orange International, Daryl Roth, Gate Ventures PLC, James L Nederlander, Jeffrey A. Sine, Len Blavatnik, Matthew C. Blank, Michael Grade, Michael Linnit, Paul Blake &amp; Mike Bosner, Richard A Smith, Shorenstein Hays Nederlander, Stewart F. Lane/Bonnie Comley, Terry Schnuck, Tim Hogue / Walter Schmidt |
 | company manager | Penny Daulton |
 | executive producer | Johnny Hon |
 | general manager | Matthew W Krawiec |
@@ -543,16 +1044,64 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | McKenzie Murphy |
+| Production Stage Manager | Timothy R Semon |
+| Stage Manager | Matthew Lacey |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Lisa Stokes Chin |
+| Bass Clarinet/Alto Saxophone 1 | Andrew Sterman, Rob Jacoby |
+| Bass Trombone | Jeremy Morrow |
+| Bass/Electric Bass | Peter Donovan |
+| Bassoon 1 | Damian Primis |
+| Bassoon 2 | Cynde Iverson |
+| Cello | Emily Brausa, Mairi Dorman Phaneuf, Robert Burkhart |
+| Clarinet | Todd Palmer |
+| Clarinet 2/Tenor Saxophone | John Winder, Rob Jacoby |
+| Drums | Michael Croiter |
+| First Violin | Karl Kawahara, Katherine Livolsi-Landau, Sebu Sirinian, Svetlana Tsoneva, Victoria Patterson |
+| First Violin (Concertmaster) | Kelly Hall-Tompkins |
+| Flute/Alto Flute | Liz Mann |
+| Flute/Piccolo | Kathleen Nester |
+| Guitar | Nate Brown |
+| Harp | Grace Paradise |
+| Horn 1 | Michael Atkinson |
+| Horn 2 | William De Vos |
+| Keyboard 1 | Michael Patrick Walker |
+| Keyboard 2 | Dale Rieling |
+| Oboe/Cor Anglais | Julia DeRosa |
+| Percussion | Daniel Haskins |
+| Second Violin | Elizabeth Nielsen, Louise Owen, Martin Agee, Mineko Yajima, Patricia Davis, Rena Isbin |
+| Trombone | Mark Patterson |
+| Trumpet 2 | Alex Holton, Dylan Schwab |
+| Trumpet/Piccolo | Alex Holton, CJ Camerieri, John Chudoba |
+| Viola | David Creswell, Jen Herman, Mark Holloway, Richard Brice |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on the film by | Billy Wilder |
+| Book | Christopher Hampton, Don Black |
+| Dance Captain | Barry Busby |
+| Fight Manager | Christian Kelly Sordelet, Rick Sordelet |
+| Lyrics | Christopher Hampton, Don Black |
+| Music | Andrew Lloyd+Webber |
+| Music Coordinator | David Lai |
+| Music Copying | Adriana Grace |
+| Music Direction | Kristen Allen Blodgette |
+| Music Preparation Services | Emily Grishman Music Preparation |
+| Music Supervision | Kristen Allen Blodgette |
+| Produced by special arrangement with | LW Entertainment |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
+| Set Design | James Noone |
+| Synthesizer Programmer | Stuart Andrews |
 | source material (based on film) | Billy Wilder |
 
 ## Box Office
@@ -594,14 +1143,9 @@ Increasingly paranoid, Norma deduces that Joe and Betty are more than just frien
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

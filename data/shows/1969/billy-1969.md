@@ -13,7 +13,7 @@ dates:
   opening: "1969-03-22"
   closing: "1969-03-22"
 counts:
-  previews: null
+  previews: 21
   performances: 1
   intermissions: 1
 runtime_minutes: null
@@ -247,7 +247,114 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "John Claggart"
+      performer: "John Devlin"
+      person_id: "57267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Potter"
+      performer: "Christopher Chadman"
+      person_id: "18039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilbert"
+      performer: "Al Cohen"
+      person_id: "pbp-alcohen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly"
+      performer: "Barbara Monte Britton"
+      person_id: "8330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine Corporal; Stoker"
+      performer: "Laried Montgomery"
+      person_id: "64621"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Billy Budd"
+      performer: "Robert Aberdeen"
+      person_id: "pbp-robertaberdeen"
+      covers: null
+      start: null
+      end: null
+    - character: "Molly"
+      performer: "Susan Hufford"
+      person_id: "102110"
+      covers: null
+      start: null
+      end: null
+    - character: "Dansker"
+      performer: "Danny Carroll"
+      person_id: "21153"
+      covers: null
+      start: null
+      end: null
+    - character: "John Claggart"
+      performer: "William Countryman"
+      person_id: "110432"
+      covers: null
+      start: null
+      end: null
+    - character: "Boyer; Campbell"
+      performer: "Peter DeMaio"
+      person_id: "89105"
+      covers: null
+      start: null
+      end: null
+    - character: "Stafford"
+      performer: "Joseph Della Sorte"
+      person_id: "59537"
+      covers: null
+      start: null
+      end: null
+    - character: "Whiskers"
+      performer: "Igors Gavon"
+      person_id: "48113"
+      covers: null
+      start: null
+      end: null
+    - character: "Boscombe"
+      performer: "Howard Girven"
+      person_id: "47413"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing Dancer"
+      performer: "Tony Stevens"
+      person_id: "105971"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Edward Vere"
+      performer: "Dolph Sweet"
+      person_id: "23848"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. William Radcliffe"
+      performer: "Michael Tartel"
+      person_id: "79225"
+      covers: null
+      start: null
+      end: null
+    - character: "Donald Taff; John Thorp; Rawley"
+      performer: "Pascual Vaquer"
+      person_id: "86756"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -267,6 +374,22 @@ people:
       role: "bookwriter/lyricist"
       name: "Stephen Glassman"
       person_id: "101276"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jack Lee"
+      person_id: "50412"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ronald Frangipane"
+      person_id: "95755"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Wally Harper"
+      person_id: "108876"
     - department: "direction"
       role: "director"
       name: "Arthur A Seidelman"
@@ -283,6 +406,14 @@ people:
       role: "assistant to the choreographer"
       name: "Steven Boockvor"
       person_id: "101628"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur A Seidelman"
+      person_id: "6812"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Grover Dale"
+      person_id: "42124"
     - department: "design"
       role: "sound designer"
       name: "Ltd. Admins"
@@ -307,6 +438,22 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Admins, Ltd."
+      person_id: "pbp-adminsltd"
   producers:
     - role: "producer"
       name: "Bruce W Stark"
@@ -314,6 +461,9 @@ people:
     - role: "producer (in association with)"
       name: "Joseph H Shoctor"
       person_id: "59640"
+    - role: "Producer"
+      name: "Bruce W Stark"
+      person_id: "13259"
   crew:
     - role: "production stage manager"
       name: "Frank Rembach"
@@ -324,6 +474,18 @@ people:
     - role: "stage manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Production Stage Manager"
+      name: "Frank Rembach"
+      person_id: "35891"
+    - role: "Stage Manager"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Assistant Stage Manager"
+      name: "Simm Landres"
+      person_id: "100268"
+    - role: "Assistant Stage Manager"
+      name: "Pascual Vaquer"
+      person_id: "86756"
   orchestra: []
   replacements: []
 box_office:
@@ -385,11 +547,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -426,6 +586,7 @@ Billy is a musical based on the novel and play Billy Liar by Keith Waterhouse an
 | --- | --- |
 | Opened | 1969-03-22 |
 | Previewed from | — |
+| Previews | 21 |
 | Closed | 1969-03-22 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -451,18 +612,23 @@ No pre-Broadway engagement recorded.
 | Dansker | John Beal |
 | Donald Taff | Peter DeMaio |
 | Fallon | Pascual Vaquer |
+| Gilbert | Al Cohen |
 | Grimer | De Wayne Oliver |
 | Harker | Ron Tassone |
+| John Claggart | John Devlin |
 | John Claggart, Master-At-Arms | John Devlin |
 | John Thorp | Joseph Della Sorte |
 | Lt. Roger Mordant | Michael Tartel |
 | Lt. William Radcliffe | William Countryman |
 | Marine Corporal | Danny Villa |
 | Marine Corporal | Laried Montgomery |
+| Marine Corporal; Stoker | Laried Montgomery |
 | Marsten | Tim Ramirez |
 | Molly | Susan Hufford |
 | Molly | Barbara Monte |
+| Molly | Barbara Monte Britton |
 | Porter | Christopher Chadman |
+| Potter | Christopher Chadman |
 | Rawley | Danny Carroll |
 | Roper | Michael Peters |
 | Rush | Steven Boockvor |
@@ -477,12 +643,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Billy Budd | Robert Aberdeen | Understudy/Swing |
+| Boscombe | Howard Girven | Understudy/Swing |
+| Boyer; Campbell | Peter DeMaio | Understudy/Swing |
+| Captain Edward Vere | Dolph Sweet | Understudy/Swing |
+| Dansker | Danny Carroll | Understudy/Swing |
+| Donald Taff; John Thorp; Rawley | Pascual Vaquer | Understudy/Swing |
+| John Claggart | William Countryman | Understudy/Swing |
+| Lt. William Radcliffe | Michael Tartel | Understudy/Swing |
+| Molly | Susan Hufford | Understudy/Swing |
+| Stafford | Joseph Della Sorte | Understudy/Swing |
+| Swing Dancer | Tony Stevens | Understudy/Swing |
+| Whiskers | Igors Gavon | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Wally Harper |
+| Incidental Music | Wally Harper |
+| Music Orchestrations | Ronald Frangipane |
+| Musical Director | Jack Lee |
 | bookwriter/lyricist | Stephen Glassman |
 | dance music arranger | Coleridge Perkinson |
 | lyricist | Ron Dante |
@@ -492,6 +679,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur A Seidelman |
+| Musical Staging | Grover Dale |
 | assistant to the choreographer | Steven Boockvor |
 | assistant to the director | David Fallon |
 | choreographer (musical staging) | Grover Dale |
@@ -501,6 +690,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Ming Cho Lee |
+| Sound Design | Admins, Ltd. |
 | associate designer | Leigh Rand |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
@@ -512,6 +705,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Peter Neufeld |
+| General Manager | Allentuck Azenberg, and Wolsk |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
+| Producer | Bruce W Stark |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Peter Neufeld |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -524,6 +723,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Pascual Vaquer, Simm Landres |
+| Production Stage Manager | Frank Rembach |
+| Stage Manager | Tom Porter |
 | assistant stage manager | Pascual Vaquer |
 | production stage manager | Frank Rembach |
 | stage manager | Tom Porter |
@@ -536,6 +738,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Stephen Glassman |
+| Dance Captain | Steven Boockvor |
+| Dance arrangements | Coleridge Taylor Perkinson |
+| Head Music Copyist | Ervin Moser |
+| Lyrics | Gene Allan, Ron Dante |
+| Music | Gene Allan, Ron Dante |
+| Orchestra Personnel Manager | Martin Grupp |
+| Produced in association with | Joseph H Shoctor |
+| Suggested by "Billy Budd" by | Herman Melville |
 | assistant to ming cho lee | Marjorie Kellogg |
 | associate to miss aldredge | Don Foote |
 | associate to mr. aronstein | Lawrence Metzler |
@@ -568,13 +779,12 @@ Billy Fisher is an undertaker's assistant who daydreams and lies about his life.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

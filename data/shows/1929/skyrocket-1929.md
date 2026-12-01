@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-01-11"
-  closing: null
+  closing: "1929-01-19"
 counts:
   previews: null
   performances: 11
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1929-01-11"
-      end: null
+      end: "1929-01-19"
       note: null
   pre_broadway:
     flagged: false
@@ -107,10 +107,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "Del Ewing"
+      performer: "Mary Philips"
+      person_id: "76179"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
@@ -118,6 +129,12 @@ people:
     - role: "producer (in association with)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - role: "Associated Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew: []
   orchestra: []
   replacements: []
@@ -154,7 +171,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -176,7 +192,7 @@ sources:
 
 # Skyrocket
 
-*Original play · opened 11 January 1929 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 11 January 1929 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -184,12 +200,13 @@ sources:
 | --- | --- |
 | Opened | 1929-01-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-19 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -199,6 +216,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Del Ewing | Mary Philips |
 | Del Ewing | Mary Phillips |
 | Frank Greer | Ian Wolfe |
 | Homer Beemis | Howard Freeman |
@@ -217,13 +235,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Guthrie McClintic |
 
 ## Design
 
@@ -233,6 +257,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Guthrie McClintic |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 | producer (in association with) | Guthrie McClintic |
 
@@ -248,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mark Reed |
 | playwright | Mark Reed |
 
 ## Box Office
@@ -268,7 +295,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

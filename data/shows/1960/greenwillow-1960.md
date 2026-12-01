@@ -373,7 +373,172 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Clara Clegg"
+      performer: "Dortha Duckworth"
+      person_id: "25521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lunny; Singing Ensemble"
+      performer: "Marie Foster"
+      person_id: "73462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Will"
+      performer: "David Gold"
+      person_id: "pbp-davidgold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Nell"
+      performer: "Margery Gray"
+      person_id: "72777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Mickey Gunnersen"
+      person_id: "79484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Preebs; Singing ensemble"
+      performer: "Jordon Howard"
+      person_id: "59273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Robert Roman"
+      person_id: "94751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hasty; Singing Ensemble"
+      performer: "Maggie Task"
+      person_id: "71653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Nancy Van+Rijn"
+      person_id: "83608"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gideon Briggs"
+      performer: "Grover Dale"
+      person_id: "42124"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara Clegg; Gramma Briggs"
+      performer: "Marie Foster"
+      person_id: "73462"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend Lapp"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      covers: null
+      start: null
+      end: null
+    - character: "Micah Briggs"
+      performer: "Edmund Gaynes"
+      person_id: "27302"
+      covers: null
+      start: null
+      end: null
+    - character: "Amos Briggs"
+      performer: "Russell Goodwin"
+      person_id: "96950"
+      covers: null
+      start: null
+      end: null
+    - character: "Thomas Clegg"
+      performer: "Jordon Howard"
+      person_id: "59273"
+      covers: null
+      start: null
+      end: null
+    - character: "Nell"
+      performer: "Patsi King"
+      person_id: "87289"
+      covers: null
+      start: null
+      end: null
+    - character: "Will"
+      performer: "Jack Leigh"
+      person_id: "50413"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew"
+      performer: "Ralph Linn"
+      person_id: "91110"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheby Briggs"
+      performer: "Ave Marie Megna"
+      person_id: "7825"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma; Maidy"
+      performer: "Marian Mercer"
+      person_id: "73227"
+      covers: null
+      start: null
+      end: null
+    - character: "Jabez Briggs"
+      performer: "Thomas Norden"
+      person_id: "104678"
+      covers: null
+      start: null
+      end: null
+    - character: "Reverend Birdsong"
+      performer: "Clarence Nordstrom"
+      person_id: "18641"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Hasty"
+      performer: "Virginia Oswald"
+      person_id: "107986"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Preebs"
+      performer: "Robert Roman"
+      person_id: "94751"
+      covers: null
+      start: null
+      end: null
+    - character: "Martha Briggs"
+      performer: "Maggie Task"
+      person_id: "71653"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorrie Whitbred"
+      performer: "Karen Thorsell"
+      person_id: "61845"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -393,6 +558,14 @@ people:
       role: "assistant conductor"
       name: "Frederick Vogelgesang"
       person_id: "37079"
+    - department: "music"
+      role: "Musical Director"
+      name: "Abba Bogin"
+      person_id: "513"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director"
       name: "George Roy Hill"
@@ -405,6 +578,14 @@ people:
       role: "assistant to the choreographer"
       name: "John Smolko"
       person_id: "58572"
+    - department: "direction"
+      role: "Director"
+      name: "George Roy Hill"
+      person_id: "39335"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joe Layton"
+      person_id: "56380"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -421,11 +602,30 @@ people:
       role: "sound designer"
       name: "Inc. Sound Associates"
       person_id: "100647"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Hair Design"
+      name: "Grady Bundrick"
+      person_id: "41751"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Frank Productions"
       person_id: "35866"
     - role: "producer"
+      name: "Robert A Willey"
+      person_id: "93672"
+    - role: "Producer"
       name: "Robert A Willey"
       person_id: "93672"
   crew:
@@ -441,6 +641,9 @@ people:
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Stage Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
   orchestra: []
   replacements: []
 box_office:
@@ -562,11 +765,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -603,6 +804,7 @@ Greenwillow is a musical with a book by Lesser Samuels and Frank Loesser and mus
 | --- | --- |
 | Opened | 1960-03-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-05-28 |
 | Performances | 97 |
 | Intermissions | 1 |
@@ -622,6 +824,7 @@ No pre-Broadway engagement recorded.
 | Andrew | Grover Dale |
 | Andrew | Ralph Linn |
 | Clara | Dortha Duckworth |
+| Clara Clegg | Dortha Duckworth |
 | Dancing Ensemble | David Goldstein |
 | Dancing Ensemble | Don Atkinson |
 | Dancing Ensemble | Estelle Aza |
@@ -630,10 +833,14 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Jere Admire |
 | Dancing Ensemble | Jimmy White |
 | Dancing Ensemble | Joan Coddington |
+| Dancing Ensemble | Mickey Gunnersen |
 | Dancing Ensemble | Mickey Gunnerson |
 | Dancing Ensemble | Nancy Van+Rhein |
+| Dancing Ensemble | Nancy Van+Rijn |
 | Dancing Ensemble | Patsi King |
 | Dancing Ensemble | Richard Englund |
+| Dancing Ensemble; Nell | Margery Gray |
+| Dancing Ensemble; Will | David Gold |
 | Dorrie Whitbred | Ellen McCown |
 | Emma | Saralou Cooper |
 | Gideon Briggs | Anthony Perkins |
@@ -644,6 +851,9 @@ No pre-Broadway engagement recorded.
 | Micah Briggs | Edmund Gaynes |
 | Micah Briggs | Ian Tucker |
 | Micah Briggs | Ian Tucker |
+| Mr. Preebs; Singing ensemble | Jordon Howard |
+| Mrs. Hasty; Singing Ensemble | Maggie Task |
+| Mrs. Lunny; Singing Ensemble | Marie Foster |
 | Nell | Margery Gray |
 | Reverend Birdsong | Cecil Kellaway |
 | Reverend Birdsong | Clarence Nordstrom |
@@ -662,6 +872,7 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Marian Mercer |
 | Singing Ensemble | Marie Foster |
 | Singing Ensemble | Rico Froehlich |
+| Singing Ensemble | Robert Roman |
 | Singing Ensemble | Russell Goodwin |
 | Singing Ensemble | Sheila Swenson |
 | Singing Ensemble | Shelia Swenson |
@@ -672,12 +883,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amos Briggs | Russell Goodwin | Understudy/Swing |
+| Andrew | Ralph Linn | Understudy/Swing |
+| Clara Clegg; Gramma Briggs | Marie Foster | Understudy/Swing |
+| Dorrie Whitbred | Karen Thorsell | Understudy/Swing |
+| Emma; Maidy | Marian Mercer | Understudy/Swing |
+| Gideon Briggs | Grover Dale | Understudy/Swing |
+| Jabez Briggs | Thomas Norden | Understudy/Swing |
+| Martha Briggs | Maggie Task | Understudy/Swing |
+| Micah Briggs | Edmund Gaynes | Understudy/Swing |
+| Mr. Preebs | Robert Roman | Understudy/Swing |
+| Mrs. Hasty | Virginia Oswald | Understudy/Swing |
+| Nell | Patsi King | Understudy/Swing |
+| Reverend Birdsong | Clarence Nordstrom | Understudy/Swing |
+| Reverend Lapp | Rico Froehlich | Understudy/Swing |
+| Sheby Briggs | Ave Marie Megna | Understudy/Swing |
+| Thomas Clegg | Jordon Howard | Understudy/Swing |
+| Will | Jack Leigh | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Walker |
+| Musical Director | Abba Bogin |
 | assistant conductor | Frederick Vogelgesang |
 | composer | Frank Loesser |
 | musical director | Abba Bogin |
@@ -687,6 +922,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Joe Layton |
+| Director | George Roy Hill |
 | assistant to the choreographer | John Smolko |
 | choreographer | Joe Layton |
 | director | George Roy Hill |
@@ -695,6 +932,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Hair Design | Grady Bundrick |
+| Lighting Design | Feder |
+| Scenic Design | Peter Larkin |
 | costume designer | Alvin Colt |
 | hair designer | Grady Bundrick |
 | scenic designer | Peter Larkin |
@@ -704,6 +945,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Joseph Harris |
+| General Press Representative | Phillip Bloom |
+| Press Assistant | Fred Weterick |
+| Press Representative | David Lipsky |
+| Producer | Robert A Willey |
 | general manager | Joseph Harris |
 | general press representative | Phillip Bloom |
 | press assistant | Fred Weterick |
@@ -715,6 +961,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Arthur Rubin |
 | assistant stage manager | Ralph Linn |
 | master electrician | James Orr |
 | production stage manager | Terence Little |
@@ -728,6 +975,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | Chateau Theatrical Animals |
+| Based on the Novel | B J Chute |
+| Book | Frank Loesser, Lesser Samuels |
+| Copyist Supervisor | Mathilde Pincus |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
+| Music Contractor | Emory Davis |
+| Orchestra Manager | Jacques Rabiroff |
+| President of Frank Productions, Inc. | Allen Whitehead |
+| Produced in association with | Frank Productions, Inc. |
+| Sound Consultant | C Robert Fine |
 | assistant to mr. colt | Stanley Simmons |
 | assistant to mr. feder | Blanche Roth |
 | bookwriter | Lesser Samuels |
@@ -768,13 +1026,12 @@ In Greenwillow, the eldest in each generation of Briggs men must obey the "call 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

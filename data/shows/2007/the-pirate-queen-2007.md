@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-03-06"
   opening: "2007-04-05"
   closing: "2007-06-17"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Hilton Theatre"
+      city: "New York"
+      start: "2007-04-05"
+      end: "2007-06-17"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Cadillac Palace Theatre"
-        city: "Chicago"
-        start: "2007-04-05"
-        end: "2007-06-17"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -324,7 +324,105 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Majella; Ensemble"
+      performer: "Brooke Elliott"
+      person_id: "13067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chieftain O'Flaherty; Ensemble"
+      performer: "Joseph Mahowald"
+      person_id: "59808"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Grace (Grania) O'Malley"
+      performer: "Kathy Voytko"
+      person_id: "62738"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Timothy W Bish"
+      person_id: "105109"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rachel Bress"
+      person_id: "90831"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Don Brewer"
+      person_id: "23918"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Queen Elizabeth I; Majella"
+      performer: "Kimilee Bryant"
+      person_id: "63874"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace (Grania) O'Malley"
+      performer: "Katie Erin Tomlinson"
+      person_id: "62751"
+      covers: null
+      start: null
+      end: null
+    - character: "Tiernan"
+      performer: "Jamie LaVerdiere"
+      person_id: "52352"
+      covers: null
+      start: null
+      end: null
+    - character: "Tiernan"
+      performer: "Greg Stone"
+      person_id: "41913"
+      covers: null
+      start: null
+      end: null
+    - character: "Queen Elizabeth I"
+      performer: "Cristin J Hubbard"
+      person_id: "20050"
+      covers: null
+      start: null
+      end: null
+    - character: "Donal O'Flaherty; Sir Richard Bingham"
+      performer: "Richard Todd Adams"
+      person_id: "93200"
+      covers: null
+      start: null
+      end: null
+    - character: "Donal O'Flaherty"
+      performer: "Daniel Torres"
+      person_id: "21079"
+      covers: null
+      start: null
+      end: null
+    - character: "Dubhdara; Sir Richard Bingham"
+      performer: "Joseph Mahowald"
+      person_id: "59808"
+      covers: null
+      start: null
+      end: null
+    - character: "Dubhdara"
+      performer: "Christopher Garbrecht"
+      person_id: "18074"
+      covers: null
+      start: null
+      end: null
+    - character: "Evleen"
+      performer: "Brooke Elliott"
+      person_id: "13067"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -334,6 +432,38 @@ people:
       person_id: "18817"
     - department: "music"
       role: "musical supervisor"
+      name: "Julian Kelly"
+      person_id: "61082"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julian Kelly"
+      person_id: "61082"
+    - department: "music"
+      role: "Conductor"
+      name: "Julian Kelly"
+      person_id: "61082"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Brian Connor"
+      person_id: "12820"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - department: "music"
+      role: "Co-Lyricist"
+      name: "John Dempsey"
+      person_id: "pbp-johndempsey"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Julian Kelly"
+      person_id: "61082"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Julian Kelly"
+      person_id: "61082"
+    - department: "music"
+      role: "Vocal Arrangements"
       name: "Julian Kelly"
       person_id: "61082"
     - department: "direction"
@@ -360,6 +490,42 @@ people:
       role: "associate director"
       name: "Tara Young"
       person_id: "103093"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Galati"
+      person_id: "35473"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Irish Dance Choreographer"
+      name: "Carol Leavy Joyce"
+      person_id: "14760"
+    - department: "direction"
+      role: "Additional Choreography"
+      name: "Mark Dendy"
+      person_id: "74614"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Rachel Bress"
+      person_id: "90831"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J Steven White"
+      person_id: "49773"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "Timothy W Bish"
+      person_id: "105109"
+    - department: "direction"
+      role: "Producer and Artistic Director"
+      name: "John McColgan"
+      person_id: "58099"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -428,6 +594,70 @@ people:
       role: "2nd assistant costume designer"
       name: "Randall E Klein"
       person_id: "91290"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Scenic Design Associate"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Patricia Nichols"
+      person_id: "87071"
+    - department: "design"
+      role: "1st Assistant Scenic Designer"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "2nd Assistant Scenic Designer"
+      name: "Jennifer Price Fick"
+      person_id: "54586"
+    - department: "design"
+      role: "1st Assistant Costume Designer"
+      name: "Courtney McClain"
+      person_id: "19911"
+    - department: "design"
+      role: "2nd Assistant Costume Designer"
+      name: "Randall E Klein"
+      person_id: "91290"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Brian Hsieh"
+      person_id: "12875"
   producers:
     - role: "associate producer"
       name: "Inc. Dancap Productions"
@@ -438,6 +668,21 @@ people:
     - role: "executive producer"
       name: "Ronan Smith"
       person_id: "95832"
+    - role: "Executive Producer, Development"
+      name: "Ronan Smith"
+      person_id: "95832"
+    - role: "Producer"
+      name: "Riverdream"
+      person_id: "pbp-riverdream"
+    - role: "Producer"
+      name: "Moya Doherty"
+      person_id: "pbp-moyadoherty"
+    - role: "Associate Producer"
+      name: "Dancap Productions, Inc."
+      person_id: "pbp-dancapproductionsinc"
+    - role: "Executive Producer"
+      name: "Edgar Dobie"
+      person_id: "pbp-edgardobie"
   crew:
     - role: "production stage manager"
       name: "C Randall White"
@@ -451,6 +696,24 @@ people:
     - role: "production manager"
       name: "Peter W Lamb"
       person_id: "89463"
+    - role: "Production Manager"
+      name: "Peter W Lamb"
+      person_id: "89463"
+    - role: "Production Stage Manager"
+      name: "C Randall White"
+      person_id: "13826"
+    - role: "Stage Manager"
+      name: "Kathleen E Purvis"
+      person_id: "62470"
+    - role: "Assistant Stage Manager"
+      name: "Sandra M. Franck"
+      person_id: "pbp-sandramfranck"
+    - role: "Assistant Stage Manager"
+      name: "Charlene Speyerer"
+      person_id: "15846"
+    - role: "Assistant Stage Manager"
+      name: "Michael Wilhoite"
+      person_id: "79293"
   orchestra:
     - instrument: "keyboard 1"
       performer: "Brian Connor"
@@ -492,7 +755,59 @@ people:
       performer: "Steve Roberts"
       person_id: "101578"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 1"
+      performer: "Brian Connor"
+      person_id: "12820"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Joshua Rosenblum"
+      person_id: "60370"
+      chair: null
+    - instrument: "Drums/Bodhran"
+      performer: "Frank Pagano"
+      person_id: "35831"
+      chair: null
+    - instrument: "Electric Bass"
+      performer: "Michael Pearce"
+      person_id: "79055"
+      chair: null
+    - instrument: "Fiddle/Violin"
+      performer: "Liz Knowles"
+      person_id: "68130"
+      chair: null
+    - instrument: "Guitars/Banjo"
+      performer: "Steve Roberts"
+      person_id: "101578"
+      chair: null
+    - instrument: "Harp/Gaelic Harp"
+      performer: "Kirsten Agresta"
+      person_id: "63939"
+      chair: null
+    - instrument: "Horn"
+      performer: "Neil Kimel"
+      person_id: "pbp-neilkimel"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dave Roth"
+      person_id: "21444"
+      chair: null
+    - instrument: "Soprano Sax/Clarinet"
+      performer: "Kenneth Edge"
+      person_id: "63331"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Justin Fernandes"
+      person_id: "pbp-justinfernandes"
+      character: "Eoin"
+    - role: "Replacement Performer"
+      name: "Jeff Williams"
+      person_id: "54244"
+      character: "Swing; Chieftain O'Flaherty"
+    - role: "Replacement Performer"
+      name: "Daniel Torres"
+      person_id: "21079"
+      character: "Tiernan"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-03-11"
@@ -596,17 +911,12 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -627,7 +937,7 @@ sources:
 
 # The Pirate Queen
 
-*Original musical · opened 05 April 2007 at the Cadillac Palace Theatre, Chicago*
+*Original musical · opened 05 April 2007 at the Hilton Theatre, New York*
 
 ## Summary
 
@@ -641,27 +951,25 @@ The cast featured Stephanie J. Block as Grace O'Malley, Hadley Fraser as Tiernan
 | Field | Value |
 | --- | --- |
 | Opened | 2007-04-05 |
-| Previewed from | — |
+| Previewed from | 2007-03-06 |
+| Previews | unknown |
 | Closed | 2007-06-17 |
 | Performances | 85 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Hilton Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Cadillac Palace Theatre | Chicago | 2007-04-05 | 2007-06-17 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Chieftain O'Flaherty | Joseph Mahowald |
+| Chieftain O'Flaherty; Ensemble | Joseph Mahowald |
 | Donal O'Flaherty | Marcus Chait |
 | Dubhdara | Jeff McCarthy |
 | Ensemble | Timothy Kochka |
@@ -696,6 +1004,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Grace (Grania) O'Malley | Stephanie J Block |
 | Grace (Grania) O'Malley | Kathy Voytko |
 | Majella | Brooke Elliott |
+| Majella; Ensemble | Brooke Elliott |
 | Performer | Timothy W Bish |
 | Performer | Don Brewer |
 | Performer | Kimilee Bryant |
@@ -708,12 +1017,43 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Donal O'Flaherty | Daniel Torres | Understudy/Swing |
+| Donal O'Flaherty; Sir Richard Bingham | Richard Todd Adams | Understudy/Swing |
+| Dubhdara | Christopher Garbrecht | Understudy/Swing |
+| Dubhdara; Sir Richard Bingham | Joseph Mahowald | Understudy/Swing |
+| Evleen | Brooke Elliott | Understudy/Swing |
+| Grace (Grania) O'Malley | Kathy Voytko | Understudy/Swing |
+| Grace (Grania) O'Malley | Katie Erin Tomlinson | Understudy/Swing |
+| Queen Elizabeth I | Cristin J Hubbard | Understudy/Swing |
+| Swing | Timothy W Bish | Understudy/Swing |
+| Swing | Don Brewer | Understudy/Swing |
+| Swing | Rachel Bress | Understudy/Swing |
+| Swing; Queen Elizabeth I; Majella | Kimilee Bryant | Understudy/Swing |
+| Tiernan | Greg Stone | Understudy/Swing |
+| Tiernan | Jamie LaVerdiere | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eoin | Justin Fernandes | Replacement Performer |
+| Swing; Chieftain O'Flaherty | Jeff Williams | Replacement Performer |
+| Tiernan | Daniel Torres | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Joshua Rosenblum |
+| Associate Musical Director | Brian Connor |
+| Co-Lyricist | John Dempsey |
+| Conductor | Julian Kelly |
+| Musical Director | Julian Kelly |
+| Musical Supervisor | Julian Kelly |
+| Orchestrations | Julian Kelly |
+| Vocal Arrangements | Julian Kelly |
 | composer | Claude Michel Schönberg |
 | musical supervisor | Julian Kelly |
 
@@ -721,6 +1061,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Choreography | Mark Dendy |
+| Assistant Fight Director | Timothy W Bish |
+| Associate Choreographer | Rachel Bress |
+| Associate Director | Tara Young |
+| Director | Frank Galati |
+| Fight Director | J Steven White |
+| Irish Dance Choreographer | Carol Leavy Joyce |
+| Musical Staging | Graciela Daniele |
+| Producer and Artistic Director | John McColgan |
 | associate director | Tara Young |
 | choreographer (additional choreography) | Mark Dendy |
 | choreographer (irish dance choreography) | Carol Leavy Joyce |
@@ -732,10 +1081,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Assistant Costume Designer | Courtney McClain |
+| 1st Assistant Scenic Designer | Nick Francone |
 | 1st assistant costume designer | Courtney McClain |
 | 1st assistant scenic designer | Nick Francone |
+| 2nd Assistant Costume Designer | Randall E Klein |
+| 2nd Assistant Scenic Designer | Jennifer Price Fick |
 | 2nd assistant costume designer | Randall E Klein |
 | 2nd assistant scenic designer | Jen Price |
+| Assistant Lighting Designer | Aaron Spivey |
+| Assistant Sound Designer | Brian Hsieh |
+| Associate Costume Designer | MaryAnn D Smith |
+| Associate Lighting Designer | Patricia Nichols, Philip S Rosenberg |
+| Costume Design | Martin Pakledinaz |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Eugene Lee |
+| Scenic Design Associate | Edward Pierce |
+| Sound Design | Jonathan Deans |
 | assistant lighting designer | Erin Spivey |
 | assistant sound designer | Brian Hsieh |
 | associate costume designer | MaryAnn D Smith |
@@ -754,6 +1118,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Elizabeth M Talmadge |
+| Assistant to the General Manager | Tegan Meyer |
+| Associate Producer | Dancap Productions, Inc. |
+| Casting | The TRC Company |
+| Company Manager | Jim Brandeberry |
+| Executive Producer | Edgar Dobie |
+| Executive Producer, Development | Ronan Smith |
+| General Manager | Frank Scardino, Theatre Production Group |
+| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk, Steven Padla |
+| Marketing | TMG - The Marketing Group |
+| Producer | Moya Doherty, Riverdream |
+| Web Design/Internet Marketing | Situation Interactive |
 | advertising | Inc. Spotco |
 | assistant company manager | Elizabeth M Talmadge |
 | associate producer | Inc. Dancap Productions |
@@ -770,6 +1147,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charlene Speyerer, Michael Wilhoite, Sandra M. Franck |
+| Production Manager | Peter W Lamb |
+| Production Stage Manager | C Randall White |
+| Stage Manager | Kathleen E Purvis |
 | assistant stage manager | Michael Wilhoite |
 | production manager | Peter W Lamb |
 | production stage manager | C Randall White |
@@ -779,6 +1160,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Drums/Bodhran | Frank Pagano |
+| Electric Bass | Michael Pearce |
+| Fiddle/Violin | Liz Knowles |
+| Guitars/Banjo | Steve Roberts |
+| Harp/Gaelic Harp | Kirsten Agresta |
+| Horn | Neil Kimel |
+| Keyboard 1 | Brian Connor |
+| Keyboard 2 | Joshua Rosenblum |
+| Percussion | Dave Roth |
+| Soprano Sax/Clarinet | Kenneth Edge |
 | drums/bodhran | Frank Pagano |
 | electric bass | Michael Pearce |
 | fiddle/violin | Liz Knowles |
@@ -794,6 +1185,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Aerial Effects Design | Paul Rubin |
+| Assistant Dance Captain | Padraic Moyles, Timothy W Bish |
+| Based upon the Novel <i>Grania - She King of the Irish Seas</i> by | Morgan Llywelyn |
+| Book | Alain Boublil, Claude Michel Schönberg, Richard Maltby Jr. |
+| Dance Captain | Rachel Bress |
+| Fight Captain | Timothy W Bish |
+| Irish Music Consultant | David Downes |
+| Lyrics | Alain Boublil, Richard Maltby Jr. |
+| Music | Claude Michel Schönberg |
+| Music Copying | Hotstave, Ltd. |
+| Music Copying and Preparation | Mark Cumberland |
+| Musical Coordinator | Music Services International, Sam Lutfiyya |
+| Production Photographer | Joan Marcus |
+| Production Staff | Actors' Equity Association |
+| Special Effects Assistant | Jeremy Chernick |
+| Special Effects Design | Gregory Meeh |
+| Uilleann Pipes/Whistles | Kieran O'Hare |
 | assistant dance captain | Padraic Moyles |
 | assistant special effects | Jeremy Chernick |
 | dance captain | Rachel Bress |
@@ -847,15 +1255,10 @@ In England, Elizabeth faces a complex dilemma. As Queen, her most important obli
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

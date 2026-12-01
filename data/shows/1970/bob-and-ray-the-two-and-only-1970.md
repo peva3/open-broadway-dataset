@@ -7,13 +7,13 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-09-10"
   opening: "1970-09-24"
-  closing: null
+  closing: "1971-02-13"
 counts:
-  previews: null
+  previews: 14
   performances: 158
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "1970-09-24"
-      end: null
+      end: "1971-02-13"
       note: null
   pre_broadway:
     flagged: false
@@ -52,6 +52,10 @@ people:
       role: "director"
       name: "Joseph Hardy"
       person_id: "59653"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Hardy"
+      person_id: "59653"
     - department: "design"
       role: "lighting designer"
       name: "Thomas Skelton"
@@ -60,6 +64,14 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "associate producer"
       name: "Ben Gerard"
@@ -70,11 +82,26 @@ people:
     - role: "producer"
       name: "Joseph I Levine"
       person_id: "59684"
+    - role: "Producer"
+      name: "Joseph I Levine"
+      person_id: "59684"
+    - role: "Producer"
+      name: "Johnna Levine"
+      person_id: "pbp-johnnalevine"
+    - role: "Producer in association with"
+      name: "Hy Saporta"
+      person_id: "47832"
   crew:
     - role: "production stage manager"
       name: "D W Koehler"
       person_id: "20376"
     - role: "stage manager"
+      name: "Richard Thayer"
+      person_id: "93193"
+    - role: "Production Stage Manager"
+      name: "D W Koehler"
+      person_id: "20376"
+    - role: "Stage Manager"
       name: "Richard Thayer"
       person_id: "93193"
   orchestra: []
@@ -112,8 +139,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -140,13 +165,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1970-09-24 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1970-09-10 |
+| Previews | 14 |
+| Closed | 1971-02-13 |
 | Performances | 158 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -165,6 +191,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -173,12 +203,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Hardy |
 | director | Joseph Hardy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | William Ritman |
 | lighting designer | Thomas Skelton |
 | scenic designer | William Ritman |
 
@@ -186,6 +219,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Company Manager | Dorothy Olim |
+| General Manager | Grayson &amp; Olim Management |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press | Leo Stern |
+| Producer | Johnna Levine, Joseph I Levine |
+| Producer in association with | Hy Saporta |
 | advertising | Fred Golden |
 | associate producer | Ben Gerard |
 | company manager | Dorothy Olim |
@@ -199,6 +239,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | D W Koehler |
+| Stage Manager | Richard Thayer |
 | production stage manager | D W Koehler |
 | stage manager | Richard Thayer |
 
@@ -210,6 +252,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Assistant | Iris Merlis |
+| Slides produced by | Visual Environments |
+| Writer | Bob Elliott, Ray Goulding |
 | assistant to mr. skelton | Richard Nelson |
 | playwright | Ray Goulding |
 | production assistant | Iris Merlis |
@@ -232,8 +277,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

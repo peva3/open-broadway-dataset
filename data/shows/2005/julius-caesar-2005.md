@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-03-08"
   opening: "2005-04-03"
   closing: "2005-06-12"
 counts:
-  previews: null
+  previews: 31
   performances: 81
   intermissions: 1
 runtime_minutes: null
@@ -247,7 +247,239 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Portia"
+      performer: "Jessica Hecht"
+      person_id: "55166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calpurnia; Ensemble"
+      performer: "Tamara Tunie"
+      person_id: "102998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marc Antony"
+      performer: "Eamonn Walker"
+      person_id: "pbp-eamonnwalker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soothsayer; Ensemble; Titinius"
+      performer: "Stephen Lee Anderson"
+      person_id: "101322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artemidora; Ensemble"
+      performer: "Jacqueline Antaramian"
+      person_id: "50925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Octavius Caesar"
+      performer: "Kelly AuCoin"
+      person_id: "63070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cato; Ensemble; Servant To Antony"
+      performer: "Ed Onipede Blunt"
+      person_id: "26608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cicero; Cinna, the Poet; Ensemble"
+      performer: "David Cromwell"
+      person_id: "21646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cobbler; Ensemble; Pindarus"
+      performer: "Keith Davis"
+      person_id: "62975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lucilius; Metellus Cimber"
+      performer: "Peter Jay Fernandez"
+      person_id: "89247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caesar's Servant; Ensemble; First Soldier"
+      performer: "Seth Fisher"
+      person_id: "99335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lucius"
+      performer: "Maurice Jones"
+      person_id: "77172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clitus; Ensemble; Messenger; Servant to Octavius Caesar"
+      performer: "Quentin Maré"
+      person_id: "90590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Soldier"
+      performer: "Christopher McHale"
+      person_id: "18118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Guard to Caesar"
+      performer: "Mark Mineart"
+      person_id: "74733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Guard to Caesar; Volumnius"
+      performer: "Dan Moran"
+      person_id: "20709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Popilius Lena"
+      performer: "Jason Manuel Olazábal"
+      person_id: "53157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Carpenter; Dardanius; Ensemble"
+      performer: "Howard W Overshown"
+      person_id: "47558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Decius Brutus; Ensemble; Messala"
+      performer: "Patrick Page"
+      person_id: "87246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Flavius"
+      performer: "John Douglas Thompson"
+      person_id: "57299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinna; Ensemble; Lepidus"
+      performer: "Richard Topol"
+      person_id: "93205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marullus; Trebonius"
+      performer: "Henry Woronicz"
+      person_id: "46469"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Marcus Brutus"
+      performer: "Peter Jay Fernandez"
+      person_id: "89247"
+      covers: null
+      start: null
+      end: null
+    - character: "A Soothsayer; Marc Antony; Octavius Caesar; Titinius; Volumnius"
+      performer: "Ty Jones"
+      person_id: "106333"
+      covers: null
+      start: null
+      end: null
+    - character: "Julius Caesar"
+      performer: "Henry Woronicz"
+      person_id: "46469"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassius"
+      performer: "Patrick Page"
+      person_id: "87246"
+      covers: null
+      start: null
+      end: null
+    - character: "Calpurnia; Portia"
+      performer: "Jacqueline Antaramian"
+      person_id: "50925"
+      covers: null
+      start: null
+      end: null
+    - character: "Casca"
+      performer: "Richard Topol"
+      person_id: "93205"
+      covers: null
+      start: null
+      end: null
+    - character: "Marullus; Trebonius"
+      performer: "Quentin Maré"
+      person_id: "90590"
+      covers: null
+      start: null
+      end: null
+    - character: "Cato; Clitus; Lucius; Messenger; Servant to Octavius Caesar"
+      performer: "Aaron Krohn"
+      person_id: "486"
+      covers: null
+      start: null
+      end: null
+    - character: "Cinna; Decius Brutus; Lepidus; Lucilius; Messala; Metellus Cimber"
+      performer: "Christopher McHale"
+      person_id: "18118"
+      covers: null
+      start: null
+      end: null
+    - character: "Artemidora"
+      performer: "Effie Johnson"
+      person_id: "28684"
+      covers: null
+      start: null
+      end: null
+    - character: "A Carpenter; Dardanius; Flavius; Popilius Lena; Volumnius"
+      performer: "Mark Mineart"
+      person_id: "74733"
+      covers: null
+      start: null
+      end: null
+    - character: "A Cobbler; Pindarus"
+      performer: "Dan Moran"
+      person_id: "20709"
+      covers: null
+      start: null
+      end: null
+    - character: "Cicero; Cinna; Cinna, the Poet; Decius Brutus; Lepidus; Lucilius; Marullus; Messala; Metellus Cimber; Trebonius"
+      performer: "Kurt Rhoads"
+      person_id: "64231"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -263,6 +495,14 @@ people:
       role: "assistant to the director"
       name: "Tre Garrett"
       person_id: "106113"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Robin H McFarquhar"
+      person_id: "95133"
     - department: "design"
       role: "associate costume designer"
       name: "Alejo Vietti"
@@ -311,6 +551,62 @@ people:
       role: "assistant lighting designer"
       name: "Ruth Pitzer"
       person_id: "97358"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mimi Jordan Sherin"
+      person_id: "80178"
+    - department: "design"
+      role: "Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Randall K Richards"
+      person_id: "91296"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Elizabeth Flauto"
+      person_id: "pbp-elizabethflauto"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ruth Pitzer"
+      person_id: "97358"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Phillip Peglow"
+      person_id: "89928"
   producers:
     - role: "producer"
       name: "Freddy De Mann"
@@ -318,6 +614,18 @@ people:
     - role: "executive producer"
       name: "Pilar De Mann"
       person_id: "90211"
+    - role: "Executive Producer"
+      name: "Pilar De Mann"
+      person_id: "90211"
+    - role: "Executive Producer"
+      name: "Greg Holland"
+      person_id: "41886"
+    - role: "Producer"
+      name: "Freddy De Mann"
+      person_id: "36767"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -331,6 +639,18 @@ people:
     - role: "production stage manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Stage Manager"
+      name: "Brian Meister"
+      person_id: "12913"
+    - role: "Assistant Stage Manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
   orchestra: []
   replacements: []
 box_office:
@@ -431,11 +751,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -473,7 +790,8 @@ Julius Caesar was among the first plays performed at the Globe Theatre and has r
 | Field | Value |
 | --- | --- |
 | Opened | 2005-04-03 |
-| Previewed from | — |
+| Previewed from | 2005-03-08 |
+| Previews | 31 |
 | Closed | 2005-06-12 |
 | Performances | 81 |
 | Intermissions | 1 |
@@ -489,15 +807,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Carpenter; Dardanius; Ensemble | Howard W Overshown |
 | A Cobbler | Keith Davis |
+| A Cobbler; Ensemble; Pindarus | Keith Davis |
 | A Soothsayer | Stephen Lee Anderson |
+| A Soothsayer; Ensemble; Titinius | Stephen Lee Anderson |
 | Artemidora | Jacqueline Antaramian |
+| Artemidora; Ensemble | Jacqueline Antaramian |
+| Caesar's Servant; Ensemble; First Soldier | Seth Fisher |
 | Calpurnia | Tamara Tunie |
+| Calpurnia; Ensemble | Tamara Tunie |
 | Casca | Jack Willis |
 | Cassius | Colm Feore |
 | Cato | Ed Onipede Blunt |
+| Cato; Ensemble; Servant To Antony | Ed Onipede Blunt |
+| Cicero; Cinna, the Poet; Ensemble | David Cromwell |
 | Cinna, the Poet | David Cromwell |
+| Cinna; Ensemble; Lepidus | Richard Topol |
 | Clitus | Quentin Maré |
+| Clitus; Ensemble; Messenger; Servant to Octavius Caesar | Quentin Maré |
+| Decius Brutus; Ensemble; Messala | Patrick Page |
 | Ensemble | Ty Jones |
 | Ensemble | Dan Moran |
 | Ensemble | Effie Johnson |
@@ -507,6 +836,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jessica Hecht |
 | Ensemble | Kurt Rhoads |
 | Ensemble | Mark Mineart |
+| Ensemble; Flavius | John Douglas Thompson |
+| Ensemble; Guard to Caesar | Mark Mineart |
+| Ensemble; Guard to Caesar; Volumnius | Dan Moran |
+| Ensemble; Lucilius; Metellus Cimber | Peter Jay Fernandez |
+| Ensemble; Lucius | Maurice Jones |
+| Ensemble; Marullus; Trebonius | Henry Woronicz |
+| Ensemble; Octavius Caesar | Kelly AuCoin |
+| Ensemble; Popilius Lena | Jason Manuel Olazábal |
+| Ensemble; Portia | Jessica Hecht |
+| Ensemble; Second Soldier | Christopher McHale |
 | First Soldier | Seth Fisher |
 | Flavius | John Douglas Thompson |
 | Julius Caesar | William Sadler |
@@ -514,6 +853,7 @@ No pre-Broadway engagement recorded.
 | Lucilius | Peter Jay Fernandez |
 | Lucius | Maurice Jones |
 | Marc Antony | Eamon Walker |
+| Marc Antony | Eamonn Walker |
 | Marcus Brutus | Denzel Washington |
 | Messala | Patrick Page |
 | Octavius Caesar | Kelly AuCoin |
@@ -525,7 +865,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Carpenter; Dardanius; Flavius; Popilius Lena; Volumnius | Mark Mineart | Understudy/Swing |
+| A Cobbler; Pindarus | Dan Moran | Understudy/Swing |
+| A Soothsayer; Marc Antony; Octavius Caesar; Titinius; Volumnius | Ty Jones | Understudy/Swing |
+| Artemidora | Effie Johnson | Understudy/Swing |
+| Calpurnia; Portia | Jacqueline Antaramian | Understudy/Swing |
+| Casca | Richard Topol | Understudy/Swing |
+| Cassius | Patrick Page | Understudy/Swing |
+| Cato; Clitus; Lucius; Messenger; Servant to Octavius Caesar | Aaron Krohn | Understudy/Swing |
+| Cicero; Cinna; Cinna, the Poet; Decius Brutus; Lepidus; Lucilius; Marullus; Messala; Metellus Cimber; Trebonius | Kurt Rhoads | Understudy/Swing |
+| Cinna; Decius Brutus; Lepidus; Lucilius; Messala; Metellus Cimber | Christopher McHale | Understudy/Swing |
+| Julius Caesar | Henry Woronicz | Understudy/Swing |
+| Marcus Brutus | Peter Jay Fernandez | Understudy/Swing |
+| Marullus; Trebonius | Quentin Maré | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -537,6 +895,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Sullivan |
+| Fight Director | Robin H McFarquhar |
 | assistant to the director | Tre Garrett |
 | fight director | Robin H McFarquhar |
 
@@ -544,6 +904,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | China Lee, Elizabeth Flauto |
+| Assistant Lighting Designer | Ruth Pitzer |
+| Assistant Set Designer | Randall K Richards |
+| Assistant Sound Designer | Fitz Patton, Phillip Peglow |
+| Associate Costume Designer | Alejo Vietti |
+| Associate Lighting Designer | D M Wood |
+| Costume Design | Jess Goldstein |
+| Hair Design | Charles G LaPointe |
+| Lighting Design | Mimi Jordan Sherin |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Dan Moses Schreier |
+| Wig Design | Charles G LaPointe |
 | assistant costume designer | China Lee |
 | assistant lighting designer | Ruth Pitzer |
 | assistant scenic designer | Randall K Richards |
@@ -561,6 +933,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Daniel Swee |
+| Company Manager | Edward J Nelson |
+| Executive Producer | Greg Holland, Pilar De Mann |
+| General Manager | James Triner, Stuart Thompson Productions |
+| Marketing | Eric Schnall |
+| Press Representative | Aperture Public Relations |
+| Producer | Carole Shorenstein Hays, Freddy De Mann |
+| Website Design/Online Marketing | Situation Interactive |
 | advertising | Inc. Spotco |
 | assistant company manager | Laura Penney |
 | casting | Daniel Swee |
@@ -576,6 +957,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kevin Bertolacci |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Lisa Dawn Cave |
+| Stage Manager | Brian Meister |
 | assistant stage manager | Kevin Bertolacci |
 | production manager | Aurora Productions |
 | production stage manager | Lisa Dawn Cave |
@@ -589,6 +974,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Dakin Matthews |
+| Fight Captain | Mark Mineart |
+| Music | Dan Moses Schreier |
+| Photographer | Joan Marcus |
+| Set Design | Ralph Funicello |
+| Special Effects | Angelina Avallone, Gregory Meeh |
+| Vocal Consultant | Elizabeth Smith |
+| Writer | William Shakespeare |
 | assistant (to stuart thompson) | Caroline Prugh |
 | dramaturg | Dakin Matthews |
 | fight captain | Mark Mineart |
@@ -635,14 +1028,10 @@ At the Battle of Philippi, Cassius and Brutus, knowing that they will probably �
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

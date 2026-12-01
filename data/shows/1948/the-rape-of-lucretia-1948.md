@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Roman youth"
+      performer: "Stanley Simmons"
+      person_id: "100957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tarquinius"
+      performer: "Giorgio Tozzi"
+      person_id: "40656"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -182,6 +196,10 @@ people:
       role: "director (staging)"
       name: "Agnes De Mille"
       person_id: "1295"
+    - department: "direction"
+      role: "Staging"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "scenic designer"
       name: "John Piper"
@@ -190,10 +208,31 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Piper"
+      person_id: "58351"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Piper"
+      person_id: "58351"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Sherman Ewing"
       person_id: "99787"
+    - role: "Producer"
+      name: "Marjorie Ewing"
+      person_id: "74375"
+    - role: "Producer"
+      name: "Sherman Ewing"
+      person_id: "99787"
+    - role: "Producer"
+      name: "Giovanni Cardelli"
+      person_id: "pbp-giovannicardelli"
   crew: []
   orchestra: []
   replacements: []
@@ -266,6 +305,7 @@ The Rape of Lucretia (Op. 37) is an opera in two acts by Benjamin Britten, writt
 | --- | --- |
 | Opened | 1948-12-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-01-15 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -293,9 +333,11 @@ No pre-Broadway engagement recorded.
 | Roman man | Robert Pagent |
 | Roman woman | Marguerite Piazza |
 | Roman youth | Stanley Simmons |
+| Roman youth | Stanley Simmons |
 | Soldier | Kazmir Kokic |
 | Soldier | Lucas Hoving |
 | Tarquinius | George Tozzi |
+| Tarquinius | Giorgio Tozzi |
 | Tarquinius | Andrew Gainey |
 | The female chorus | Brenda Lewis |
 | The female chorus | Patricia Neway |
@@ -308,6 +350,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -318,12 +364,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Agnes de+Mille |
 | director (staging) | Agnes De Mille |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Piper |
+| Lighting Design | Peggy Clark |
+| Scenic Design | John Piper |
 | lighting designer | Peggy Clark |
 | scenic designer | John Piper |
 
@@ -331,6 +381,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Giovanni Cardelli, Marjorie Ewing, Sherman Ewing |
 | producer | Sherman Ewing |
 
 ## Stage Crew
@@ -345,6 +396,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Ronald Duncan |
+| Music | Benjamin Britten |
 | librettist | Ronald Duncan |
 
 ## Box Office

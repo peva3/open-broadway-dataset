@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1944-08-21"
       end: "1946-09-07"
@@ -569,6 +569,195 @@ people:
       start: null
       end: null
       note: null
+    - character: "Count Peppi Le Loup"
+      performer: "Sig Arno"
+      person_id: "100209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Grace Carroll"
+      person_id: "41437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edvard Grieg"
+      performer: "Lawrence Brooks"
+      person_id: "65259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Henson"
+      person_id: "57705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Diane Woods"
+      person_id: "23418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louisa Giovanni"
+      performer: "Irra Petina"
+      person_id: "48700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Marghareta"
+      performer: "Ann Andre"
+      person_id: "5183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kaye Connor"
+      person_id: "62906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Hilda"
+      performer: "Elizabeth Bockoven"
+      person_id: "29502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Innkeeper"
+      performer: "Lewis Bolyard"
+      person_id: "66997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Signora Eleanora"
+      performer: "Barbara Boudwin"
+      person_id: "8146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Member of the Faculty"
+      performer: "Paul DePoyster"
+      person_id: "87550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Chorus"
+      performer: "Cameron Grant"
+      person_id: "14042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Member of the Faculty; Mother Grieg"
+      performer: "Audrey Guard"
+      person_id: "7615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Minstrel"
+      performer: "Roland Guerard"
+      person_id: "95499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Greta; Nina Hagerup"
+      performer: "Gwen Jones"
+      person_id: "42408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Rikard Nordraak"
+      performer: "Raymond Keast"
+      person_id: "91740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adelina; Ensemble"
+      performer: "Dorothie Littlefield"
+      person_id: "24829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Hedwig"
+      performer: "Karen Lund"
+      person_id: "61809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Miss Anders"
+      performer: "Sonia Orlova"
+      person_id: "100533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Waitress at Tito's"
+      performer: "Adda Pourmel"
+      person_id: "845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Elvera"
+      performer: "Sharon Randall"
+      person_id: "99544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Waitress at Tito's"
+      performer: "Rosine Sedova"
+      person_id: "96349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Freddy; Tito"
+      performer: "James Starbuck"
+      person_id: "52174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Maiden Norway"
+      performer: "Olga Suarez"
+      person_id: "85802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Frau Professor Norden; Louisa Giovanni"
+      performer: "Doreen Wilson"
+      person_id: "24588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Margaret Ritter"
+      person_id: "72624"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -589,6 +778,18 @@ people:
       role: "composer/lyricist"
       name: "Robert Wright"
       person_id: "95018"
+    - department: "music"
+      role: "Musical Director"
+      name: "Arthur Kay"
+      person_id: "7105"
+    - department: "music"
+      role: "Conductor"
+      name: "Andre S Brummer"
+      person_id: "4553"
+    - department: "music"
+      role: "Orchestral and Choral Arrangements"
+      name: "Arthur Kay"
+      person_id: "7105"
     - department: "direction"
       role: "director (book direction)"
       name: "Charles K Freeman"
@@ -597,11 +798,30 @@ people:
       role: "choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Staging of Singing Ensembles"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
     - department: "design"
       role: "production designer"
       name: "Lemuel Ayers"
       person_id: "65915"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Davison"
+      person_id: "93965"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+  producers:
+    - role: "Producer"
+      name: "Edwin Lester"
+      person_id: "28526"
   crew:
     - role: "stage manager"
       name: "Dan Brennan"
@@ -609,8 +829,98 @@ people:
     - role: "production manager"
       name: "Peter Bronte"
       person_id: "89047"
-  orchestra: []
-  replacements: []
+    - role: "Production Manager"
+      name: "Peter Bronte"
+      person_id: "89047"
+    - role: "Stage Manager"
+      name: "Dan Brennan"
+      person_id: "20602"
+  orchestra:
+    - instrument: "Piano Soloist"
+      performer: "Louis Teicher"
+      person_id: "pbp-louisteicher"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bette Van"
+      person_id: "10426"
+      character: "Chorus"
+    - role: "Replacement Performer"
+      name: "Fred Rivett"
+      person_id: "36613"
+      character: "Chorus"
+    - role: "Replacement Performer"
+      name: "Helen Molveau"
+      person_id: "45465"
+      character: "Chorus"
+    - role: "Replacement Performer"
+      name: "Melva Niles"
+      person_id: "78139"
+      character: "Chorus"
+    - role: "Replacement Performer"
+      name: "Norvel Campbell"
+      person_id: "85552"
+      character: "Chorus"
+    - role: "Replacement Performer"
+      name: "Paul Elmer"
+      person_id: "pbp-paulelmer"
+      character: "Chorus; Edvard Grieg"
+    - role: "Replacement Performer"
+      name: "Alexander Goudovitch"
+      person_id: "2625"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Harry Day"
+      person_id: "43894"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Joyce Hill"
+      person_id: "60519"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Marc West"
+      person_id: "72067"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mariane Oliphant"
+      person_id: "73263"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mary Bly Harwood"
+      person_id: "75605"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Barbara Cole"
+      person_id: "8184"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Betty Linton"
+      person_id: "pbp-bettylinton"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Carl Cleighton"
+      person_id: "pbp-carlcleighton"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Maureen O'Brien"
+      person_id: "pbp-maureenobrien"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Natalie Leshner"
+      person_id: "pbp-natalieleshner"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Richard Reed"
+      person_id: "93077"
+      character: "Ensemble; Freddy; Tito"
+    - role: "Replacement Performer"
+      name: "Gloria Stone"
+      person_id: "41140"
+      character: "Waitress at Tito's"
+    - role: "Replacement Performer"
+      name: "Jeanne Jones"
+      person_id: "53987"
+      character: "Waitress at Tito's"
 box_office:
   source: null
   first_week: null
@@ -645,7 +955,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -668,7 +977,7 @@ sources:
 
 # Song of Norway
 
-*Original musical · opened 21 August 1944 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 21 August 1944 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -680,11 +989,12 @@ Song of Norway is an operetta written in 1944 by Robert Wright and George Forres
 | --- | --- |
 | Opened | 1944-08-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-09-07 |
 | Performances | 860 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -696,7 +1006,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adelina | Dorothie Littlefield |
+| Adelina; Ensemble | Dorothie Littlefield |
 | Butler | Cameron Grant |
+| Butler; Chorus | Cameron Grant |
 | Child | Sylvia Allen |
 | Child | Grace Carroll |
 | Child | Pat O'Rourke |
@@ -724,6 +1036,19 @@ No pre-Broadway engagement recorded.
 | Chorus | Pauline Goddard |
 | Chorus | Robert Bailes |
 | Chorus | Shirley Conklin |
+| Chorus; Elvera | Sharon Randall |
+| Chorus; Frau Professor Norden; Louisa Giovanni | Doreen Wilson |
+| Chorus; Greta; Nina Hagerup | Gwen Jones |
+| Chorus; Hedwig | Karen Lund |
+| Chorus; Hilda | Elizabeth Bockoven |
+| Chorus; Innkeeper | Lewis Bolyard |
+| Chorus; Marghareta | Ann Andre |
+| Chorus; Member of the Faculty | Paul DePoyster |
+| Chorus; Member of the Faculty; Mother Grieg | Audrey Guard |
+| Chorus; Rikard Nordraak | Raymond Keast |
+| Chorus; Signora Eleanora | Barbara Boudwin |
+| Count Peppi Le Loup | Sig Arno |
+| Edvard Grieg | Lawrence Brooks |
 | Einar | Kent Edwards |
 | Elvera | Sharon Randall |
 | Ensemble | Sviatoslav Toumine |
@@ -744,6 +1069,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nat Stoudenmire |
 | Ensemble | Robert Bernoff |
 | Ensemble | Roland Guerard |
+| Ensemble; Freddy; Tito | James Starbuck |
+| Ensemble; Miss Anders | Sonia Orlova |
+| Ensemble; The Maiden Norway | Olga Suarez |
+| Ensemble; The Minstrel | Roland Guerard |
+| Ensemble; Waitress at Tito's | Adda Pourmel |
+| Ensemble; Waitress at Tito's | Rosine Sedova |
 | Eric | William Carroll |
 | Father Grieg | Walter Kingsford |
 | Father Nordraak | Philip White |
@@ -753,6 +1084,7 @@ No pre-Broadway engagement recorded.
 | Helga | Jackie Lee |
 | Henrik Ibsen | Dudley Clements |
 | Louisa Giovanni | Doreen Wilson |
+| Louisa Giovanni | Irra Petina |
 | Maestro Pisoni | Robert Bernard |
 | Maid | Nora White |
 | Marghareta | Ann Andre |
@@ -770,6 +1102,11 @@ No pre-Broadway engagement recorded.
 | Rikard Nordraak | Robert Shafer |
 | Sigrid | Janet Hamer |
 | The Maiden Norway | Olga Suarez |
+| Unnamed role | Diane Woods |
+| Unnamed role | Grace Carroll |
+| Unnamed role | John Henson |
+| Unnamed role | Kaye Connor |
+| Unnamed role | Margaret Ritter |
 | Waitress at Tito's | Adda Pourmel |
 | Waitress at Tito's | Rosine Sedova |
 
@@ -779,10 +1116,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chorus | Bette Van | Replacement Performer |
+| Chorus | Fred Rivett | Replacement Performer |
+| Chorus | Helen Molveau | Replacement Performer |
+| Chorus | Melva Niles | Replacement Performer |
+| Chorus | Norvel Campbell | Replacement Performer |
+| Chorus; Edvard Grieg | Paul Elmer | Replacement Performer |
+| Ensemble | Alexander Goudovitch | Replacement Performer |
+| Ensemble | Harry Day | Replacement Performer |
+| Ensemble | Joyce Hill | Replacement Performer |
+| Ensemble | Marc West | Replacement Performer |
+| Ensemble | Mariane Oliphant | Replacement Performer |
+| Ensemble | Mary Bly Harwood | Replacement Performer |
+| Ensemble | Barbara Cole | Replacement Performer |
+| Ensemble | Betty Linton | Replacement Performer |
+| Ensemble | Carl Cleighton | Replacement Performer |
+| Ensemble | Maureen O'Brien | Replacement Performer |
+| Ensemble | Natalie Leshner | Replacement Performer |
+| Ensemble; Freddy; Tito | Richard Reed | Replacement Performer |
+| Waitress at Tito's | Gloria Stone | Replacement Performer |
+| Waitress at Tito's | Jeanne Jones | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Andre S Brummer |
+| Musical Director | Arthur Kay |
+| Orchestral and Choral Arrangements | Arthur Kay |
 | composer/lyricist | Robert Wright |
 | conductor | Andre S Brummer |
 | lyricist | Robert Wright |
@@ -792,6 +1157,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Staging of Singing Ensembles | George Balanchine |
 | choreographer | George Balanchine |
 | director (book direction) | Charles K Freeman |
 
@@ -799,12 +1166,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Davison |
+| Lighting Design | Howard Bay |
 | production designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | R Victor Leighton |
+| Press Representative | CP Greneker, Francis Robinson |
+| Producer | Edwin Lester |
 | company manager | R Victor Leighton |
 | press representative | CP Greneker |
 
@@ -812,17 +1184,29 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Peter Bronte |
+| Stage Manager | Dan Brennan |
 | production manager | Peter Bronte |
 | stage manager | Dan Brennan |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano Soloist | Louis Teicher |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Arthur Kay |
+| Based on the Life and Music of | Edvard Grieg |
+| Based on the Play | Homer Curran |
+| Book | Milton Lazarus |
+| Book Direction | Charles K Freeman |
+| Lyrics | George Forrest, Robert Wright |
+| Musical Adaptation | George Forrest, Robert Wright |
+| Production Design | Lemuel Ayers |
 | source material (based on play) | Homer Curran |
 
 ## Box Office
@@ -845,7 +1229,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

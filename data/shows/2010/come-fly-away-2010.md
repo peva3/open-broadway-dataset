@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-03-01"
   opening: "2010-03-25"
   closing: "2010-09-05"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 188
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -219,7 +219,137 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Kate"
+      performer: "Karine Plantadit"
+      person_id: "61873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Vocalist Alternate"
+      performer: "Rosena M Hill+Jackson"
+      person_id: "96317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alternate Slim"
+      performer: "Kristine Bendul"
+      person_id: "64179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alternate Marty"
+      performer: "Jeremy Cox"
+      person_id: "54720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alternate Sid"
+      performer: "Cody Green"
+      person_id: "19250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alternate Babe"
+      performer: "Laurie Kanyok"
+      person_id: "65192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alternate Kate"
+      performer: "Marielys Molina"
+      person_id: "73781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alternate Hank"
+      performer: "Joel Prouty"
+      person_id: "56603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alternate Chanos"
+      performer: "Ron Todorowski"
+      person_id: "95701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alternate Betsy"
+      performer: "Ashley Tuttle"
+      person_id: "7492"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Kristine Bendul"
+      person_id: "64179"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Colin Bradbury"
+      person_id: "19299"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jeremy Cox"
+      person_id: "54720"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Amanda Edge"
+      person_id: "4177"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Cody Green"
+      person_id: "19250"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Laurie Kanyok"
+      person_id: "65192"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Marielys Molina"
+      person_id: "73781"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Joel Prouty"
+      person_id: "56603"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ron Todorowski"
+      person_id: "95701"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ashley Tuttle"
+      person_id: "7492"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -239,6 +369,26 @@ people:
       role: "musical supervisor (original)"
       name: "Sam Lutfiyya"
       person_id: "98150"
+    - department: "music"
+      role: "Conductor"
+      name: "Russell Kassoff"
+      person_id: "96969"
+    - department: "music"
+      role: "Additional Orchestrations & Arrangements"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Additional Orchestrations & Arrangements"
+      name: "Dave Pierce"
+      person_id: "pbp-davepierce"
+    - department: "music"
+      role: "Original Music Supervisor"
+      name: "Sam Lutfiyya"
+      person_id: "98150"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
     - department: "direction"
       role: "resident director"
       name: "Kim Craven"
@@ -247,6 +397,18 @@ people:
       role: "director"
       name: "Twyla Tharp"
       person_id: "106328"
+    - department: "direction"
+      role: "Director"
+      name: "Twyla Tharp"
+      person_id: "106328"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Twyla Tharp"
+      person_id: "106328"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Kim Craven"
+      person_id: "63785"
     - department: "design"
       role: "associate costume designer"
       name: "Amy Clark"
@@ -287,6 +449,54 @@ people:
       role: "sound designer"
       name: "Peter McBoyle"
       person_id: "89330"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Youmans"
+      person_id: "52319"
+    - department: "design"
+      role: "Costume Design"
+      name: "Katherine Roth"
+      person_id: "62376"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter McBoyle"
+      person_id: "89330"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Amy Clark"
+      person_id: "4349"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Mike Floyd"
+      person_id: "79594"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Caitlin Hunt"
+      person_id: "13975"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Daniel Fiandaca"
+      person_id: "20915"
   producers:
     - role: "producer (world premiere)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -297,6 +507,78 @@ people:
     - role: "producer"
       name: "JAM Theatricals"
       person_id: "50021"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Nicholas Howey"
+      person_id: "pbp-nicholashowey"
+    - role: "Producer"
+      name: "W.A.T., Ltd."
+      person_id: "pbp-watltd"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Marc Frankel"
+      person_id: "pbp-marcfrankel"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Allan S. Gordon"
+      person_id: "pbp-allansgordon"
+    - role: "Producer"
+      name: "Elan McAllister"
+      person_id: "pbp-elanmcallister"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Producer"
+      name: "Bonnie Comley"
+      person_id: "12408"
+    - role: "Producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Producer"
+      name: "Yasuhiro Kawana"
+      person_id: "112247"
+    - role: "Producer"
+      name: "Pittsburgh CLO"
+      person_id: "pbp-pittsburghclo"
+    - role: "Producer"
+      name: "GSFD"
+      person_id: "pbp-gsfd"
+    - role: "Producer"
+      name: "Spark Productions"
+      person_id: "pbp-sparkproductions"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
   crew:
     - role: "stage manager"
       name: "Lisa Dawn Cave"
@@ -304,6 +586,21 @@ people:
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "Production Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Assistant Stage Manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
+    - role: "Assistant Production Manager"
+      name: "Rose Palombo"
+      person_id: "96204"
+    - role: "Stage Manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
   orchestra:
     - instrument: "trombone 3"
       performer: "Clarence Banks"
@@ -357,7 +654,67 @@ people:
       performer: "Warren Odze"
       person_id: "109541"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Russell Kassoff"
+      person_id: "96969"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jay Anderson"
+      person_id: "53234"
+      chair: null
+    - instrument: "Drums"
+      performer: "Warren Odze"
+      person_id: "109541"
+      chair: null
+    - instrument: "Guitar"
+      performer: "James Chirillo"
+      person_id: "51330"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Rosena M Hill+Jackson"
+      person_id: "96317"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Hilary Gardner"
+      person_id: "46954"
+      chair: null
+    - instrument: "Trombone I"
+      performer: "John Mosca"
+      person_id: "58203"
+      chair: null
+    - instrument: "Trombone II"
+      performer: "Mark Miller"
+      person_id: "74732"
+      chair: null
+    - instrument: "Trombone III"
+      performer: "Clarence Banks"
+      person_id: "18595"
+      chair: null
+    - instrument: "Trombone IV"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "Trumpet I"
+      performer: "David Stahl"
+      person_id: "22307"
+      chair: null
+    - instrument: "Trumpet II"
+      performer: "Earl Gardner"
+      person_id: "26380"
+      chair: null
+    - instrument: "Trumpet III"
+      performer: "Larry Moses"
+      person_id: "64759"
+      chair: null
+    - instrument: "Trumpet IV"
+      performer: "Richie Vitale"
+      person_id: "93300"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mark Myars"
+      person_id: "74743"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-03-07"
@@ -523,7 +880,7 @@ awards:
     result: "nominated"
     recipient: "Karine Plantadit"
     recipient_type: "person"
-    person_id: null
+    person_id: "61873"
     productions:
       - "Come Fly Away"
     production_ids:
@@ -551,11 +908,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -594,9 +948,10 @@ It premiered on Broadway in March 2010 after tryouts in Atlanta and has received
 | Field | Value |
 | --- | --- |
 | Opened | 2010-03-25 |
-| Previewed from | — |
+| Previewed from | 2010-03-01 |
+| Previews | 26 |
 | Closed | 2010-09-05 |
-| Performances | unknown |
+| Performances | 188 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Marquis Theatre, New York |
@@ -610,6 +965,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alternate Babe | Laurie Kanyok |
+| Alternate Betsy | Ashley Tuttle |
+| Alternate Chanos | Ron Todorowski |
+| Alternate Hank | Joel Prouty |
+| Alternate Kate | Marielys Molina |
+| Alternate Marty | Jeremy Cox |
+| Alternate Sid | Cody Green |
+| Alternate Slim | Kristine Bendul |
 | Babe | Holley Farmer |
 | Babe | Laurie Kanyok |
 | Betsy | Laura Mead |
@@ -624,8 +987,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Meredith Miles |
 | Featured Vocalist | Hilary Gardner |
 | Featured Vocalist | Rosena M. Hill |
+| Featured Vocalist Alternate | Rosena M Hill+Jackson |
 | Hank | Joel Prouty |
 | Hank | Keith Roberts |
+| Kate | Karine Plantadit |
 | Kate | Karine Plantadit Bageot |
 | Kate | Marielys Molina |
 | Marty | Charlie Neshyba Hodges |
@@ -642,12 +1007,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Cody Green | Understudy/Swing |
+| Swing | Colin Bradbury | Understudy/Swing |
+| Swing | Amanda Edge | Understudy/Swing |
+| Swing | Jeremy Cox | Understudy/Swing |
+| Swing | Joel Prouty | Understudy/Swing |
+| Swing | Kristine Bendul | Understudy/Swing |
+| Swing | Laurie Kanyok | Understudy/Swing |
+| Swing | Marielys Molina | Understudy/Swing |
+| Swing | Ashley Tuttle | Understudy/Swing |
+| Swing | Ron Todorowski | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Mark Myars | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations & Arrangements | Dave Pierce, Don Sebesky |
+| Conductor | Russell Kassoff |
+| Music Supervisor | Patrick Vaccariello |
+| Original Music Supervisor | Sam Lutfiyya |
 | composer | James Van+Heusen |
 | lyricist | Gilles Thibault |
 | music arranger (additional arrangements) | Don Sebesky |
@@ -657,6 +1043,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Twyla Tharp |
+| Director | Twyla Tharp |
+| Resident Director | Kim Craven |
 | director | Twyla Tharp |
 | resident director | Kim Craven |
 
@@ -664,6 +1053,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Caitlin Hunt, Mike Floyd |
+| Assistant Sound Designer | Daniel Fiandaca |
+| Associate Costume Designer | Amy Clark |
+| Associate Lighting Designer | Caroline Chao, Jeanne Koenig |
+| Associate Set Designer | Jerome Martin |
+| Associate Sound Designer | David Patridge |
+| Costume Design | Katherine Roth |
+| Lighting Design | Donald Holder |
+| Scenic Design | James Youmans |
+| Sound Design | Peter McBoyle |
 | assistant lighting designer | Caroline Chao |
 | assistant sound designer | Daniel Fiandaca |
 | associate costume designer | Amy Clark |
@@ -679,6 +1078,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Michael Bolgar |
+| Casting | Amy Schecter, Paul Hardt, Stuart Howard |
+| Company Manager | Heidi Neven |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Ellen Jacobs, The Hartman Group |
+| Marketing | Scott A Moore |
+| Press Representative | Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
+| Producer | Allan S. Gordon, Barry &amp; Fran Weissler, Bonnie Comley, Daryl Roth, Elan McAllister, GSFD, Hal Luftig, JAM Theatricals, James L Nederlander, Jerry Frankel, Jon B Platt, Marc Frankel, Margo Lion, Nicholas Howey, Patrick Catullo, Pittsburgh CLO, Ronald Frankel, Roy Furman, Spark Productions, Stewart F Lane, Terry Allen Kramer, W.A.T., Ltd., Weinstein Live Entertainment, Yasuhiro Kawana |
 | advertising | Inc. Spotco |
 | assistant company manager | Michael Bolgar |
 | casting | Amy Schecter |
@@ -693,6 +1101,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Manager | Rose Palombo |
+| Assistant Stage Manager | Kevin Bertolacci |
+| Production Stage Manager | Rick Steiger |
+| Stage Manager | Kevin Bertolacci, Lisa Dawn Cave |
 | production stage manager | Rick Steiger |
 | stage manager | Lisa Dawn Cave |
 
@@ -700,6 +1112,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Jay Anderson |
+| Drums | Warren Odze |
+| Guitar | James Chirillo |
+| Percussion | Hilary Gardner, Rosena M Hill+Jackson |
+| Piano | Russell Kassoff |
+| Trombone I | John Mosca |
+| Trombone II | Mark Miller |
+| Trombone III | Clarence Banks |
+| Trombone IV | Jeffrey Nelson |
+| Trumpet I | David Stahl |
+| Trumpet II | Earl Gardner |
+| Trumpet III | Larry Moses |
+| Trumpet IV | Richie Vitale |
 | bass | Jay Anderson |
 | drums | Warren Odze |
 | guitar | James Chirillo |
@@ -718,6 +1143,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Colin Bradbury |
+| Book | Twyla Tharp |
+| By Special Arrangement with | Frank Sinatra Enterprises, The Frank Sinatra Family |
+| Conception | Twyla Tharp |
+| Creative Consultant | Charles Pignone |
+| Dance Captain | Alexander Brady |
+| Music Coordinator | Patrick Vaccariello |
+| Music Copying | Emily Grishman Music Preparation, Holly Carroll |
+| Photographer | Joan Marcus |
+| Production Executive | Randall Buck |
+| Reed I | Jerry Dodgion |
+| Reed II | Jimmy Cozier |
+| Reed III | PJ Perry |
+| Reed IV | Dave Noland, Frank Basile |
+| Rehearsal Pianist | Jim Laev |
+| Technical Supervisor | David Benken |
+| Vocals | Frank Sinatra |
+| World Premiere | Alliance Theatre |
 | assistant dance captain | Colin Bradbury |
 | conceiver | Twyla Tharp |
 | creative consultant | Charles Pignone |
@@ -773,13 +1216,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

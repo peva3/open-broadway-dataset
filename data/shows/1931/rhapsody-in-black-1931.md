@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-05-04"
-  closing: null
+  closing: "1931-07-11"
 counts:
   previews: null
   performances: 80
@@ -22,7 +22,7 @@ venues:
     - name: "Sam H. Harris Theatre"
       city: "New York"
       start: "1931-05-04"
-      end: null
+      end: "1931-07-11"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Valaida"
+      person_id: "pbp-valaida"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Berry Brothers"
+      person_id: "103686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pike Davis' Continental Orchestra"
+      person_id: "pbp-pikedaviscontinentalorchestra"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eloise C Uggams"
+      person_id: "30192"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -151,10 +179,17 @@ people:
       role: "director (staging)"
       name: "Lew Leslie"
       person_id: "66955"
+    - department: "direction"
+      role: "Staging"
+      name: "Lew Leslie"
+      person_id: "66955"
   producers:
     - role: "producer"
       name: "Inc. Blackbirds Productions"
       person_id: "11682"
+    - role: "Producer"
+      name: "Blackbird Productions, Inc."
+      person_id: "pbp-blackbirdproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -191,7 +226,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -221,12 +255,13 @@ sources:
 | --- | --- |
 | Opened | 1931-05-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-07-11 |
 | Performances | 80 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Sam H. Harris Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -236,12 +271,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Performer | The Berry Brothers |
 | Performer | Tim Moore |
 | Performer | Blue McAllister |
 | Performer | Cecil Mack's Choir |
 | Performer | Al Moore |
 | Performer | Dennis Dean |
 | Performer | Eddie Rector |
+| Performer | Eloise C Uggams |
 | Performer | Eloise Uggams |
 | Performer | Ernest Allen |
 | Performer | Ethel Waters |
@@ -251,12 +288,18 @@ No pre-Broadway engagement recorded.
 | Performer | Pike Davis' Orchestra |
 | Performer | Berry Brothers |
 | Performer | Samuel Gray |
+| Performer | Pike Davis' Continental Orchestra |
+| Performer | Valaida |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -269,6 +312,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lew Leslie |
 | director (staging) | Lew Leslie |
 
 ## Design
@@ -279,6 +323,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Blackbird Productions, Inc. |
 | producer | Inc. Blackbirds Productions |
 
 ## Stage Crew
@@ -293,6 +338,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Lew Leslie |
 | bookwriter | Lew Leslie |
 
 ## Box Office
@@ -313,7 +359,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

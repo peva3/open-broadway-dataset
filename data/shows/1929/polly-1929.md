@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-01-08"
-  closing: null
+  closing: "1929-01-19"
 counts:
   previews: null
   performances: 15
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyric Theatre (Broadway)"
+    - name: "Lyric Theatre"
       city: "New York"
       start: "1929-01-08"
-      end: null
+      end: "1929-01-19"
       note: null
   pre_broadway:
     flagged: false
@@ -436,7 +436,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Polly Shannon"
+      performer: "June"
+      person_id: "pbp-june"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Billy Cortez"
+      person_id: "11486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anita Gordon"
+      person_id: "5118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grace Wright"
+      person_id: "pbp-gracewright"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Clay Cullen"
+      performer: "William Seabury"
+      person_id: "111474"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -452,6 +486,10 @@ people:
       role: "lyricist"
       name: "Irving Caesar"
       person_id: "48728"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert P Stothart"
+      person_id: "46684"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Jack Haskell"
@@ -460,6 +498,14 @@ people:
       role: "director (staging)"
       name: "John Harwood"
       person_id: "57668"
+    - department: "direction"
+      role: "Staging"
+      name: "John Harwood"
+      person_id: "57668"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Jack Haskell"
+      person_id: "50316"
     - department: "design"
       role: "scenic designer"
       name: "Joseph Urban"
@@ -468,8 +514,19 @@ people:
       role: "costume designer"
       name: "Mark Mooring"
       person_id: "74735"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mark Mooring"
+      person_id: "74735"
   producers:
     - role: "producer"
+      name: "Arthur Hammerstein"
+      person_id: "7048"
+    - role: "Producer"
       name: "Arthur Hammerstein"
       person_id: "7048"
   crew: []
@@ -504,13 +561,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -530,7 +584,7 @@ sources:
 
 # Polly
 
-*Original musical · opened 08 January 1929 at the Lyric Theatre (Broadway), New York*
+*Original musical · opened 08 January 1929 at the Lyric Theatre, New York*
 
 ## Run
 
@@ -538,12 +592,13 @@ sources:
 | --- | --- |
 | Opened | 1929-01-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-01-19 |
 | Performances | 15 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyric Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyric Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -565,6 +620,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | William Preston |
 | Ensemble | William Tasek |
 | Ensemble | Billie Cortez |
+| Ensemble | Billy Cortez |
 | Ensemble | Buddie Haines |
 | Ensemble | Bunny Schum |
 | Ensemble | Charles Townshend |
@@ -587,6 +643,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Hubert Hilton |
 | Ensemble | Jack Norman |
 | Ensemble | Anita Gordon |
+| Ensemble | Anita Gordon |
 | Ensemble | Jessie Madison |
 | Ensemble | Jimmy Lee |
 | Ensemble | Joseph Anderson |
@@ -605,9 +662,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Rosalie Wynn |
 | Ensemble | Ruby Poe |
 | Ensemble | Sandra LaMar |
+| Ensemble | Grace Wright |
 | Harry Richards | Harry K Morton |
 | Mrs. Van Zile | Isabel O'Madigan |
 | Myrtle Grant | Lucy Monroe |
+| Polly Shannon | June |
 | Prentice Van Zile | Charles Esdale |
 | Rex Van Zile | John Hundley |
 | Sue | Marion Saki |
@@ -616,12 +675,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clay Cullen | William Seabury | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Herbert P Stothart |
 | composer | Herbert P Stothart |
 | lyricist | Irving Caesar |
 | musical director | Herbert P Stothart |
@@ -630,6 +696,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Jack Haskell |
+| Staging | John Harwood |
 | choreographer (musical staging) | Jack Haskell |
 | director (staging) | John Harwood |
 
@@ -637,6 +705,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mark Mooring |
+| Scenic Design | Joseph Urban |
 | costume designer | Mark Mooring |
 | scenic designer | Joseph Urban |
 
@@ -644,6 +714,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Hammerstein |
 | producer | Arthur Hammerstein |
 
 ## Stage Crew
@@ -658,6 +729,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George Middleton, Guy Bolton, Isabel Leighton |
+| Featured Song Lyrics | Douglas Furber |
+| Featured Songs | Harry Rosenthal |
+| Lyrics | Irving Caesar |
+| Music | Herbert P Stothart, Philip Charig |
+| Source Material ("Polly with a Past") | David Belasco |
 | bookwriter | George Middleton |
 
 ## Box Office
@@ -678,9 +755,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -689,7 +764,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

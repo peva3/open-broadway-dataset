@@ -7,11 +7,11 @@ aliases: []
 show_type: "special"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1947-01-05"
-  closing: null
+  closing: "1947-01-31"
 counts:
   previews: null
   performances: 0
@@ -22,7 +22,7 @@ venues:
     - name: "Belasco Theatre"
       city: "New York"
       start: "1947-01-05"
-      end: null
+      end: "1947-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -38,7 +38,14 @@ people:
       role: "director"
       name: "Jose Limon"
       person_id: "59310"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Jose Limon"
+      person_id: "59310"
+  producers:
+    - role: "Producer"
+      name: "Jose Limon"
+      person_id: "59310"
   crew: []
   orchestra: []
   replacements: []
@@ -76,7 +83,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -107,12 +113,13 @@ sources:
 | --- | --- |
 | Opened | 1947-01-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1947-01-31 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -126,6 +133,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -134,6 +145,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jose Limon |
 | director | Jose Limon |
 
 ## Design
@@ -142,7 +154,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jose Limon |
 
 ## Stage Crew
 
@@ -174,7 +188,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

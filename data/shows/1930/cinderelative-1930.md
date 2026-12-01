@@ -94,10 +94,20 @@ people:
       role: "director"
       name: "Herschel Cropper"
       person_id: "46891"
+    - department: "direction"
+      role: "Director"
+      name: "Herschel Cropper"
+      person_id: "46891"
   producers:
     - role: "producer"
       name: "Lionel A Hyman"
       person_id: "67892"
+    - role: "Producer"
+      name: "Lionel A Hyman"
+      person_id: "67892"
+    - role: "Producer"
+      name: "Jack Hyman"
+      person_id: "pbp-jackhyman"
   crew: []
   orchestra: []
   replacements: []
@@ -164,6 +174,7 @@ sources:
 | --- | --- |
 | Opened | 1930-09-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -194,6 +205,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +217,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herschel Cropper |
 | director | Herschel Cropper |
 
 ## Design
@@ -212,6 +228,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jack Hyman, Lionel A Hyman |
 | producer | Lionel A Hyman |
 
 ## Stage Crew
@@ -226,6 +243,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dorothy De Jagers, Dorothy Heyward |
 | playwright | Dorothy De Jagers |
 
 ## Box Office

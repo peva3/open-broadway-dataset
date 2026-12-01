@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-02-11"
   opening: "1977-03-02"
   closing: "1977-03-06"
 counts:
-  previews: null
+  previews: 22
   performances: 6
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,48 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Susan Beckerman"
+      performer: "Connie Forslund"
+      person_id: "19449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mullin"
+      performer: "Annie Ives"
+      person_id: "6046"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gordon; M. J. Nyberg; Mr. Mullin; Vince Provenzano"
+      performer: "Robert Costanzo"
+      person_id: "93917"
+      covers: null
+      start: null
+      end: null
+    - character: "Melissa Mullin; Mrs. Mullin; Susan Beckerman"
+      performer: "Sandy Gabriel"
+      person_id: "98544"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Mullin"
+      performer: "Bill Lazarus"
+      person_id: "11185"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Charles Grodin"
+      person_id: "16375"
+    - department: "direction"
+      role: "Director"
       name: "Charles Grodin"
       person_id: "16375"
     - department: "design"
@@ -127,7 +163,22 @@ people:
       role: "scenic designer"
       name: "Stuart Wurtzel"
       person_id: "101883"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Cheryl Thacker"
+      person_id: "17518"
+  producers:
+    - role: "Producer"
+      name: "Charles Grodin"
+      person_id: "16375"
   crew:
     - role: "house manager"
       name: "Ashton Springer"
@@ -138,6 +189,12 @@ people:
     - role: "production stage manager"
       name: "John Brigleb"
       person_id: "56967"
+    - role: "Production Stage Manager"
+      name: "John Brigleb"
+      person_id: "56967"
+    - role: "Stage Manager"
+      name: "Ellsworth Wright"
+      person_id: "30119"
   orchestra: []
   replacements: []
 box_office:
@@ -169,12 +226,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -200,7 +254,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1977-03-02 |
-| Previewed from | — |
+| Previewed from | 1977-02-11 |
+| Previews | 22 |
 | Closed | 1977-03-06 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -225,6 +280,8 @@ No pre-Broadway engagement recorded.
 | Melissa Mullin | Sandy Gabriel |
 | Mr. Mullin | Loney Lewis |
 | Mrs. Mullin | Anne Ives |
+| Mrs. Mullin | Annie Ives |
+| Susan Beckerman | Connie Forslund |
 | Susan Beckerman | Constance Forslund |
 | Vince Provenzano | Frank Piazza |
 
@@ -232,7 +289,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gordon; M. J. Nyberg; Mr. Mullin; Vince Provenzano | Robert Costanzo | Understudy/Swing |
+| Harry Mullin | Bill Lazarus | Understudy/Swing |
+| Melissa Mullin; Mrs. Mullin; Susan Beckerman | Sandy Gabriel | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -242,12 +307,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Grodin |
 | director | Charles Grodin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | Cheryl Thacker |
+| Scenic Design | Stuart Wurtzel |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Cheryl Thacker |
 | scenic designer | Stuart Wurtzel |
@@ -256,6 +325,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | John Corkill |
+| General Press Representative | Marilynn LeVine, Michael Alpert |
+| Producer | Charles Grodin |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | John Corkill |
 | general press representative | Marilynn LeVine |
@@ -264,6 +337,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Brigleb |
+| Stage Manager | Ellsworth Wright |
 | house manager | Ashton Springer |
 | production stage manager | John Brigleb |
 | stage manager | Ellsworth Wright |
@@ -276,6 +351,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Thomas Victor |
+| Production Supervisor | Richard Scanga |
+| Writer | Jordan Crittenden |
 | playwright | Jordan Crittenden |
 | production photographer | Thomas Victor |
 | production supervisor | Richard Scanga |
@@ -298,8 +376,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -307,7 +383,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

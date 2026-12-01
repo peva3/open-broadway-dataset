@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-09-16"
   opening: "1967-10-03"
   closing: "1968-01-20"
 counts:
-  previews: null
+  previews: 9
   performances: 126
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1967-10-03"
       end: "1968-01-20"
@@ -100,12 +100,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jordan Charney"
+      person_id: "59248"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "McCann; Stanley"
+      performer: "Jordan Charney"
+      person_id: "59248"
+      covers: null
+      start: null
+      end: null
+    - character: "Lulu; Meg"
+      performer: "Marilyn Chris"
+      person_id: "73818"
+      covers: null
+      start: null
+      end: null
+    - character: "Goldberg"
+      performer: "Jack Hollander"
+      person_id: "50337"
+      covers: null
+      start: null
+      end: null
+    - character: "Petey"
+      performer: "James Karen"
+      person_id: "51733"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Director"
       name: "Alan Schneider"
       person_id: "1926"
     - department: "design"
@@ -116,6 +151,18 @@ people:
       role: "costume designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "associate producer"
       name: "Duane Wilder"
@@ -123,8 +170,23 @@ people:
     - role: "producer"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "Producer"
+      name: "Haila Stoddard"
+      person_id: "42849"
+    - role: "Producer"
+      name: "Mark Wright"
+      person_id: "74847"
+    - role: "Producer"
+      name: "Leonard S Field"
+      person_id: "66444"
+    - role: "Associate Producer"
+      name: "Duane Wilder"
+      person_id: "25872"
   crew:
     - role: "production stage manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+    - role: "Production Stage Manager"
       name: "John Drew Devereaux"
       person_id: "57310"
   orchestra: []
@@ -188,11 +250,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -217,7 +276,7 @@ sources:
 
 # The Birthday Party
 
-*Original play · opened 03 October 1967 at the Booth Theatre (Broadway), New York*
+*Original play · opened 03 October 1967 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -230,12 +289,13 @@ Pinter began writing The Birthday Party in the summer of 1957 while touring in D
 | Field | Value |
 | --- | --- |
 | Opened | 1967-10-03 |
-| Previewed from | — |
+| Previewed from | 1967-09-16 |
+| Previews | 9 |
 | Closed | 1968-01-20 |
 | Performances | 126 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -256,12 +316,22 @@ No pre-Broadway engagement recorded.
 | Petey | Henderson Forsythe |
 | Petey | James Karen |
 | Stanley | James Patterson |
+| Unnamed role | Jordan Charney |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Goldberg | Jack Hollander | Understudy/Swing |
+| Lulu; Meg | Marilyn Chris | Understudy/Swing |
+| McCann; Stanley | Jordan Charney | Understudy/Swing |
+| Petey | James Karen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -271,12 +341,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ritman |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William Ritman |
 | costume designer | William Ritman |
 | lighting designer | Tharon Musser |
 
@@ -284,6 +358,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate Producer | Duane Wilder |
+| Company Manager | Ben Rosenberg |
+| General Manager | Victor Samrock |
+| Press Representative | David P Rothenberg |
+| Producer | Haila Stoddard, Leonard S Field, Mark Wright |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Duane Wilder |
 | company manager | Ben Rosenberg |
@@ -295,6 +375,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Drew Devereaux |
 | production stage manager | John Drew Devereaux |
 
 ## Orchestra
@@ -305,6 +386,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harold Pinter |
 | playwright | Harold Pinter |
 | theatre owner / operator | The Shubert Organization |
 
@@ -341,14 +423,12 @@ Petey confronts them one last time but passively backs down as they take Stanley
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

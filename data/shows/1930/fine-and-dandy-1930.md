@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1930-09-23"
+      end: "1931-05-02"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1930-09-23"
-        end: "1931-05-02"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -681,6 +681,321 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Florence Earle"
+      person_id: "34017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugo Giersdorf; The Colt"
+      performer: "Herman Ergotti"
+      person_id: "46781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Hargrave; Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Eleanor Etheridge"
+      person_id: "29030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Hall"
+      person_id: "57638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A. Giersdorf; Fifth Workman"
+      performer: "Frank Naldi"
+      person_id: "35802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Newton Wheer; The Colt"
+      performer: "Pat Walshe"
+      person_id: "86880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Edna Abbey"
+      person_id: "27363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy of the Fordyce Drop Forge and Tool Factory"
+      performer: "James Babbitt"
+      person_id: "51187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Marjorie Bailey"
+      person_id: "74313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Bonnie Blackwood"
+      person_id: "12394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clergyman; The Four Horsemen"
+      performer: "Jack Burley"
+      person_id: "50111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Phyllis Cameron"
+      person_id: "90018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Violet Casey"
+      person_id: "107634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Clerk; Harmonica Player"
+      performer: "Joseph Clayton"
+      person_id: "59492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merriel Abbot Specialty Dancer"
+      performer: "Peaches Dahl"
+      person_id: "88343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merriel Abbot Specialty Dancer"
+      performer: "Fritzie Deuss"
+      person_id: "37227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Margaret Dixon"
+      person_id: "72380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy of the Fordyce Drop Forge and Tool Factory"
+      performer: "Bert Doughty"
+      person_id: "9843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Four Horsemen"
+      performer: "Jack Flaherty"
+      person_id: "50241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Cara Gould"
+      person_id: "14173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Adele Goulding"
+      person_id: "992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Workman"
+      performer: "John Hall"
+      person_id: "57638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Gypsy Hollis"
+      person_id: "42485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merriel Abbot Specialty Dancer"
+      performer: "Genevieve Irwin"
+      person_id: "38110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eighth Workman"
+      performer: "Scott Jensen"
+      person_id: "99002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Eva Lewis"
+      person_id: "32629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy of the Fordyce Drop Forge and Tool Factory"
+      performer: "Jimmy Mahr"
+      person_id: "55678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy of the Fordyce Drop Forge and Tool Factory"
+      performer: "Glen Meyers"
+      person_id: "40931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy of the Fordyce Drop Forge and Tool Factory"
+      performer: "Fred Nay"
+      person_id: "36568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy of the Fordyce Drop Forge and Tool Factory"
+      performer: "Gus Quinlan"
+      person_id: "42205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seventh Workman"
+      performer: "Billy Randall"
+      person_id: "11602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Catherine Reynolds"
+      person_id: "15445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy of the Fordyce Drop Forge and Tool Factory"
+      performer: "Jack Richardson"
+      person_id: "50602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Workman"
+      performer: "Joe Riley"
+      person_id: "56488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Elene Ross"
+      person_id: "29266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy of the Fordyce Drop Forge and Tool Factory"
+      performer: "Jack Ross"
+      person_id: "50618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Mildred Schroder"
+      person_id: "79873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Rheta Stone"
+      person_id: "92365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Odette Swan"
+      person_id: "85674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Peggy Timmons"
+      person_id: "88706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Mary Grace Van Noy"
+      person_id: "pbp-marygracevannoy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Kathleen VanNoy"
+      person_id: "62560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Flo Ward"
+      person_id: "33848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Teddy West"
+      person_id: "103366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Fordyce Drop Forge and Tool Factory"
+      performer: "Wanda Wood"
+      person_id: "109415"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -697,6 +1012,10 @@ people:
       role: "lyricist"
       name: "Paul James"
       person_id: "87720"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "director (dialogue director)"
       name: "Frank McCoy"
@@ -713,6 +1032,38 @@ people:
       role: "choreographer"
       name: "Tom Nip"
       person_id: "105536"
+    - department: "direction"
+      role: "Orchestra Director"
+      name: "Gene Salzer"
+      person_id: "38032"
+    - department: "direction"
+      role: "Director"
+      name: "Morris Green"
+      person_id: "81858"
+    - department: "direction"
+      role: "Dialogue Director"
+      name: "Frank McCoy"
+      person_id: "35745"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Larry Beck"
+      person_id: "64644"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dave Gould"
+      person_id: "21406"
+    - department: "direction"
+      role: "Choreography"
+      name: "Tom Nip"
+      person_id: "105536"
+    - department: "direction"
+      role: "Choreography (Abbot Dancers)"
+      name: "Merriel Abbott"
+      person_id: "78284"
+    - department: "direction"
+      role: "Choreography (Mechanical Ballet)"
+      name: "Eugene Van Grona"
+      person_id: "pbp-eugenevangrona"
     - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
@@ -721,16 +1072,41 @@ people:
       role: "scenic designer"
       name: "Henry Dreyfuss"
       person_id: "46095"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
       name: "Morris Green"
       person_id: "81858"
+    - role: "Producer"
+      name: "Morris Green"
+      person_id: "81858"
+    - role: "Producer"
+      name: "Lewis E Gensler"
+      person_id: "67013"
   crew:
     - role: "stage manager"
       name: "Sam Weiser"
       person_id: "98230"
+    - role: "Stage Manager"
+      name: "Sam Weiser"
+      person_id: "98230"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Eleanor Etheridge"
+      person_id: "29030"
+      character: "Foreman"
+    - role: "Replacement Performer"
+      name: "William Powers"
+      person_id: "111332"
+      character: "Insurance Agent"
 box_office:
   source: null
   first_week: null
@@ -760,19 +1136,16 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -790,7 +1163,7 @@ sources:
 
 # Fine and Dandy
 
-*Original musical · opened 23 September 1930 at the Erlanger Theatre, Philadelphia*
+*Original musical · opened 23 September 1930 at the Erlanger's Theatre, New York*
 
 ## Summary
 
@@ -802,25 +1175,24 @@ Fine and Dandy is a musical comedy in two acts with a book by Donald Ogden Stewa
 | --- | --- |
 | Opened | 1930-09-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-05-02 |
 | Performances | 255 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Erlanger's Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1930-09-23 | 1931-05-02 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| A Clerk; Harmonica Player | Joseph Clayton |
+| A. Giersdorf; Fifth Workman | Frank Naldi |
 | Aunt Lucy | Laura Clairon |
 | Boy of the Fordyce Drop Forge and Tool Factory | Tom Denton |
 | Boy of the Fordyce Drop Forge and Tool Factory | Victor Pullman |
@@ -828,9 +1200,19 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Boy of the Fordyce Drop Forge and Tool Factory | Chet O'Brien |
 | Boy of the Fordyce Drop Forge and Tool Factory | Dick Kirby |
 | Boy of the Fordyce Drop Forge and Tool Factory | Frank Gagen |
+| Boy of the Fordyce Drop Forge and Tool Factory | Fred Nay |
+| Boy of the Fordyce Drop Forge and Tool Factory | Glen Meyers |
+| Boy of the Fordyce Drop Forge and Tool Factory | Gus Quinlan |
 | Boy of the Fordyce Drop Forge and Tool Factory | Hal Clyne |
+| Boy of the Fordyce Drop Forge and Tool Factory | Jack Richardson |
+| Boy of the Fordyce Drop Forge and Tool Factory | Jack Ross |
+| Boy of the Fordyce Drop Forge and Tool Factory | James Babbitt |
+| Boy of the Fordyce Drop Forge and Tool Factory | Jimmy Mahr |
 | Boy of the Fordyce Drop Forge and Tool Factory | Mortimer O'Brien |
+| Boy of the Fordyce Drop Forge and Tool Factory | Bert Doughty |
+| Clergyman; The Four Horsemen | Jack Burley |
 | Edgar Little | John W Ehrle |
+| Eighth Workman | Scott Jensen |
 | Ensemble/Other Roles | Teddy West |
 | Ensemble/Other Roles | Violet Casey |
 | Ensemble/Other Roles | Wanda Wood |
@@ -876,19 +1258,26 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble/Other Roles | Adele Goulding |
 | Eukele Mike | Jack McClusky |
 | Fifth Workman | Frank Naldi |
+| First Workman | John Hall |
 | Foreman | David D Morris |
 | Fourth Workman | J Rousseaux |
 | George Ellis | Joe Wagstaff |
 | Harmonica Player | Joseph Clayton |
+| Hugo Giersdorf; The Colt | Herman Ergotti |
 | Insurance Agent | Joe Lyons |
+| J. Newton Wheer; The Colt | Pat Walshe |
 | Joe Squibb | Joe Cook |
 | Johann Giersdorf | Paul Brack |
 | Maribelle Fordyce | Nell O'Day |
 | Merriel Abbot Specialty Dancer | Florence Wilson |
+| Merriel Abbot Specialty Dancer | Fritzie Deuss |
+| Merriel Abbot Specialty Dancer | Genevieve Irwin |
 | Merriel Abbot Specialty Dancer | May Hass |
 | Merriel Abbot Specialty Dancer | Nette Solomon |
+| Merriel Abbot Specialty Dancer | Peaches Dahl |
 | Merriel Abbot Specialty Dancer | Pearl McKnight |
 | Merriel Abbot Specialty Dancer | Rose Kirsner |
+| Miss Hargrave; Young Lady of the Fordyce Drop Forge and Tool Factory | Eleanor Etheridge |
 | Miss Hunter | Eleanor Powell |
 | Mr. Ellis | George A Schiller |
 | Mrs. Fordyce | Dora Maughan |
@@ -897,23 +1286,49 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | P. Giersdorf | Frank Innis |
 | R. V. Wilkins | Walter Fehl |
 | Second Workman | Dick Erskine |
+| Seventh Workman | Billy Randall |
 | Sixth Workman | Ben Bernard |
 | The Colt | Pat Walshe |
+| The Four Horsemen | Jack Flaherty |
 | The Four Horsemen | Joe Reilly |
 | The Four Horsemen | Murray Evans |
 | The Old Man | George Neville |
+| Third Workman | Joe Riley |
+| Unnamed role | Florence Earle |
+| Unnamed role | John Hall |
 | Wiffington | Dave Chasen |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Teddy West |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Violet Casey |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Wanda Wood |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Bonnie Blackwood |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Cara Gould |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Carmen Morales |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Catherine Reynolds |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Claribel Skinner |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Alda Deery |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Edna Abbey |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Eleanor Etheridge |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Elene Ross |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Eva Lewis |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Flo Ward |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Frances DeFoe |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Gypsy Hollis |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Amy Weber |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Jeanne Adams |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Joan Burgess |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Kathleen VanNoy |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Margaret Dixon |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Marion Herson |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Marjorie Bailey |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Mildred Schroder |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Muriel Lawlor |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Odette Swan |
 | Young Lady of the Fordyce Drop Forge and Tool Factory | Patsy Schenck |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Peggy Timmons |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Phyllis Cameron |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Rheta Stone |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Adele Goulding |
+| Young Lady of the Fordyce Drop Forge and Tool Factory | Mary Grace Van Noy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -921,10 +1336,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Foreman | Eleanor Etheridge | Replacement Performer |
+| Insurance Agent | William Powers | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestration | Hans Spialek |
 | composer | Kay Swift |
 | lyricist | Paul James |
 | orchestrator | Hans Spialek |
@@ -933,6 +1356,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dave Gould |
+| Choreography | Tom Nip |
+| Choreography (Abbot Dancers) | Merriel Abbott |
+| Choreography (Mechanical Ballet) | Eugene Van Grona |
+| Dialogue Director | Frank McCoy |
+| Director | Morris Green |
+| Orchestra Director | Gene Salzer |
+| Stage Director | Larry Beck |
 | choreographer | Tom Nip |
 | director (dialogue director) | Frank McCoy |
 | director (stage director) | Larry Beck |
@@ -942,6 +1373,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Henry Dreyfuss |
 | costume designer | Charles Le Maire |
 | scenic designer | Henry Dreyfuss |
 
@@ -949,6 +1382,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Saul Abraham |
+| Press Representative | William Fields |
+| Producer | Lewis E Gensler, Morris Green |
 | general manager | Saul Abraham |
 | press representative | William Fields |
 | producer | Morris Green |
@@ -957,6 +1393,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Sam Weiser |
 | stage manager | Sam Weiser |
 
 ## Orchestra
@@ -967,6 +1404,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Donald Ogden Stewart |
+| Lyrics | Paul James |
+| Music | Kay Swift |
+| Uncredited Book | Joe Cook |
 | bookwriter | Donald Ogden Stewart |
 
 ## Box Office
@@ -990,16 +1431,14 @@ In a review, Edwin C. Stein said, "Donald Ogden Stewart's book is woefully weak.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

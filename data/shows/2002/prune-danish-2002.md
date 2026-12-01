@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-10-08"
   opening: "2002-10-22"
   closing: "2002-12-01"
 counts:
-  previews: null
+  previews: 14
   performances: 39
   intermissions: 0
 runtime_minutes: null
@@ -45,6 +45,14 @@ people:
       role: "director"
       name: "Jackie Mason"
       person_id: "50820"
+    - department: "direction"
+      role: "Director"
+      name: "Jackie Mason"
+      person_id: "50820"
+    - department: "direction"
+      role: "Director of Public Relations"
+      name: "Morris Resner"
+      person_id: "pbp-morrisresner"
     - department: "design"
       role: "sound designer"
       name: "Christopher Cronin"
@@ -61,12 +69,37 @@ people:
       role: "lighting designer"
       name: "Traci Klainer"
       person_id: "106052"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Traci Klainer"
+      person_id: "106052"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Michael Patterson"
+      person_id: "79053"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Douglas Graves"
+      person_id: "25679"
   producers:
     - role: "producer"
       name: "Jon Stoll"
       person_id: "59067"
+    - role: "Executive Producer"
+      name: "Jyll Rosenfeld"
+      person_id: "61634"
+    - role: "Producer"
+      name: "Jon Stoll"
+      person_id: "59067"
   crew:
     - role: "production stage manager"
+      name: "Don Myers"
+      person_id: "24053"
+    - role: "Production Stage Manager"
       name: "Don Myers"
       person_id: "24053"
   orchestra: []
@@ -143,7 +176,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -172,7 +204,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2002-10-22 |
-| Previewed from | — |
+| Previewed from | 2002-10-08 |
+| Previews | 14 |
 | Closed | 2002-12-01 |
 | Performances | 39 |
 | Intermissions | 0 |
@@ -196,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -204,12 +241,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jackie Mason |
+| Director of Public Relations | Morris Resner |
 | director | Jackie Mason |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Michael Patterson |
+| Associate Sound Designer | Douglas Graves |
+| Lighting Design | Traci Klainer |
+| Sound Design | Christopher Cronin |
 | associate lighting designer | Michael Patterson |
 | associate sound designer | Douglas Graves |
 | lighting designer | Traci Klainer |
@@ -219,6 +262,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Laura Janik Cronin |
+| Executive Producer | Jyll Rosenfeld |
+| General Manager | Joseph Harris |
+| General Press Representative | Larry Weinberg |
+| Producer | Jon Stoll |
 | advertising | Inc. Spotco |
 | company manager | Laura Janik Cronin |
 | general manager | Joseph Harris |
@@ -229,6 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Don Myers |
 | production stage manager | Don Myers |
 
 ## Orchestra
@@ -239,6 +289,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Legal Counsel | Donald Kaplan, Grubman, Indursky, and Schindler, P.C., Raoul Lionel Felder |
+| Production Supervisor | Juniper Street Productions |
+| Writer | Jackie Mason |
 | associate to joseph harris | Nancy Simmons |
 | playwright | Jackie Mason |
 | production supervisor | Juniper Street Productions |
@@ -275,7 +328,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-10-19"
-  closing: null
+  closing: "1936-11-01"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1936-10-19"
-      end: null
+      end: "1936-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Plumber"
+      performer: "Eddie Bracken"
+      person_id: "26694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smallens"
+      performer: "Harry Horner"
+      person_id: "99427"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,7 +241,18 @@ people:
       role: "director (staging)"
       name: "Norman Bel Geddes"
       person_id: "85359"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+  producers:
+    - role: "Producer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
   crew: []
   orchestra: []
   replacements: []
@@ -263,7 +288,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -307,12 +331,13 @@ As a popular nickname for famous squads it may refer to:
 | --- | --- |
 | Opened | 1936-10-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-11-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -340,10 +365,12 @@ No pre-Broadway engagement recorded.
 | Mrs. Murphy | Mary Perry |
 | Mustard | John F Hamilton |
 | Nils | Harold Moffet |
+| Plumber | Eddie Bracken |
 | Plumber | Edward Bracken |
 | Pusher | Josef Draper |
 | Sadie | Jeanne Marlowe |
 | Scratch | Richard Taber |
+| Smallens | Harry Horner |
 | Smallens | Harry Horner |
 | Smith | Meyer Berenson |
 | Taxi Driver | Yale Okun |
@@ -356,6 +383,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -364,15 +395,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Norman Bel Geddes |
 | director (staging) | Norman Bel Geddes |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Norman Bel Geddes |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Norman Bel Geddes |
 
 ## Stage Crew
 
@@ -386,6 +422,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Francis Gallagher |
 | playwright | Francis Gallagher |
 
 ## Box Office
@@ -406,7 +443,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

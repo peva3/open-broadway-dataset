@@ -7,14 +7,14 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: "2020-02-07"
   opening: "2020-03-05"
-  closing: null
+  closing: "2022-06-19"
 counts:
-  previews: null
-  performances: 0
+  previews: 31
+  performances: 117
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "Belasco Theatre"
       city: "New York"
       start: "2020-03-05"
-      end: null
+      end: "2022-06-19"
       note: null
   pre_broadway:
     flagged: false
@@ -184,7 +184,110 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Neilson"
+      performer: "Jeannette Bayardelle"
+      person_id: "54064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Craig Bierko"
+      person_id: "19953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Colin Bates"
+      person_id: "pbp-colinbates"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist/Ensemble"
+      performer: "Matthew Frederick Harris"
+      person_id: "76693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist/Ensemble"
+      performer: "John Schiappa"
+      person_id: "58513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist/Ensemble"
+      performer: "Rachel Stern"
+      person_id: "90879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist/Ensemble"
+      performer: "Chelsea Lee Williams"
+      person_id: "17460"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Elizabeth Laine; Mrs. Burke; Soloists"
+      performer: "Jennifer Blood"
+      person_id: "54504"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Joe Scott; Elias Burke"
+      performer: "Law Terrell Dunford"
+      person_id: "pbp-lawterrelldunford"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Gene Laine; Elias Burke; Reverend Marlowe; Soloists"
+      performer: "Ben Mayne"
+      person_id: "9255"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Kate Draper; Soloists"
+      performer: "Chiara Trentalange"
+      person_id: "17587"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Nick Laine; Mr. Burke; Dr. Walker; Mr. Perry; Soloists"
+      performer: "Bob Walton"
+      person_id: "12175"
+      covers: null
+      start: null
+      end: null
+    - character: "Gene Laine; Joe Scott; Elias Burke"
+      performer: "Matthew Frederick Harris"
+      person_id: "76693"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick Laine; Mr. Burke; Reverend Marlowe"
+      performer: "John Schiappa"
+      person_id: "58513"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Laine; Mrs. Burke; Mrs. Neilsen"
+      performer: "Rachel Stern"
+      person_id: "90879"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Neilsen; Marianne Laine; Kate Draper"
+      performer: "Chelsea Lee Williams"
+      person_id: "17460"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -200,6 +303,30 @@ people:
       role: "orchestrator, arranger, music supervisor"
       name: "Simon Hale"
       person_id: "100284"
+    - department: "music"
+      role: "Conductor"
+      name: "Marco Paguia"
+      person_id: "72206"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Andy Stack"
+      person_id: "pbp-andystack"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Simon Hale"
+      person_id: "100284"
+    - department: "music"
+      role: "Orchestrations and Arrangements"
+      name: "Simon Hale"
+      person_id: "100284"
+    - department: "music"
+      role: "Music Director"
+      name: "Marco Paguia"
+      person_id: "72206"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Wiley DeWeese"
+      person_id: "pbp-wileydeweese"
     - department: "direction"
       role: "associate director"
       name: "Barbara Rubin"
@@ -212,6 +339,42 @@ people:
       role: "movement director"
       name: "Lucy Hind"
       person_id: "70025"
+    - department: "direction"
+      role: "Director"
+      name: "Conor McPherson"
+      person_id: "19490"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Lucy Hind"
+      person_id: "70025"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Barbara Rubin"
+      person_id: "8372"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Unkledave's Fight House"
+      person_id: "106441"
+    - department: "direction"
+      role: "Producer, Artistic Director, The Old Vic"
+      name: "Matthew Warchus"
+      person_id: "76790"
+    - department: "direction"
+      role: "Producer, Executive Director, The Old Vic"
+      name: "Kate Varah"
+      person_id: "pbp-katevarah"
+    - department: "direction"
+      role: "Producer, Artistic Director, The Public Theater"
+      name: "Oskar Eustis"
+      person_id: "86284"
+    - department: "direction"
+      role: "Producer, Executive Director, The Public Theater"
+      name: "Patrick Willingham"
+      person_id: "87279"
+    - department: "direction"
+      role: "Producer, Director of Public Theater Productions, The Public Theater"
+      name: "Mandy Hackett"
+      person_id: "71854"
     - department: "design"
       role: "wig & hair design"
       name: "Campbell Young & Associates"
@@ -228,7 +391,119 @@ people:
       role: "sound designer"
       name: "Simon Baker"
       person_id: "100271"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Wig & Hair Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Tijana Bjelajac"
+      person_id: "pbp-tijanabjelajac"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Evan Prizant"
+      person_id: "pbp-evanprizant"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Sarah Johnston"
+      person_id: "98747"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
+  producers:
+    - role: "Executive Producer"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Producer"
+      name: "Tristan Baker"
+      person_id: "pbp-tristanbaker"
+    - role: "Producer"
+      name: "Charlie Parsons"
+      person_id: "pbp-charlieparsons"
+    - role: "Producer"
+      name: "Runaway Entertainment"
+      person_id: "pbp-runawayentertainment"
+    - role: "Producer"
+      name: "Steven Lappin"
+      person_id: "pbp-stevenlappin"
+    - role: "Producer"
+      name: "Sony Music Entertainment"
+      person_id: "pbp-sonymusicentertainment"
+    - role: "Producer"
+      name: "SonyATV+Music+Publishing"
+      person_id: "100578"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "Eric and Marsi Gardiner"
+      person_id: "pbp-ericandmarsigardiner"
+    - role: "Producer"
+      name: "Dianne Roberts"
+      person_id: "pbp-dianneroberts"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "Tommy Mottola"
+      person_id: "pbp-tommymottola"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "Rod Kaats"
+      person_id: "pbp-rodkaats"
+    - role: "Producer"
+      name: "Diana DiMenna"
+      person_id: "pbp-dianadimenna"
+    - role: "Producer"
+      name: "MaryBeth O'Connor"
+      person_id: "pbp-marybethoconnor"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
+    - role: "Producer, The Old Vic"
+      name: "Georgia Gatti"
+      person_id: "pbp-georgiagatti"
+    - role: "Producer"
+      name: "The Public Theater"
+      person_id: "103884"
   crew:
     - role: "production stage manager"
       name: "Jeff Brancato"
@@ -239,8 +514,98 @@ people:
     - role: "stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Jeff Brancato"
+      person_id: "54145"
+    - role: "Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "Assistant Stage Manager"
+      name: "Kaelyn Kreicbergs"
+      person_id: "61686"
+    - role: "Production Props"
+      name: "Emiliano Pares"
+      person_id: "pbp-emilianopares"
+    - role: "Assistant Stage Manager"
+      name: "David Lurie-Perret"
+      person_id: "pbp-davidlurieperret"
+    - role: "Stage Manager"
+      name: "David Lurie-Perret"
+      person_id: "pbp-davidlurieperret"
+  orchestra:
+    - instrument: "Piano/Harmonium"
+      performer: "Marco Paguia"
+      person_id: "72206"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Andy Stack"
+      person_id: "pbp-andystack"
+      chair: null
+    - instrument: "Drums"
+      performer: "Marc Kudisch"
+      person_id: "72019"
+      chair: null
+    - instrument: "Drums"
+      performer: "Luba Mason"
+      person_id: "69721"
+      chair: null
+    - instrument: "Violin/Mandolin"
+      performer: "Martha McDonnell"
+      person_id: "pbp-marthamcdonnell"
+      chair: null
+    - instrument: "Bass"
+      performer: "Maryann McSweeney"
+      person_id: "76376"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
+      chair: null
+    - instrument: "Drums"
+      performer: "John Schiappa"
+      person_id: "58513"
+      chair: null
+    - instrument: "Drums"
+      performer: "Craig Bierko"
+      person_id: "19953"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ben Mayne"
+      person_id: "9255"
+      character: "Dr. Walker"
+    - role: "Replacement Performer"
+      name: "Jennifer Blood"
+      person_id: "54504"
+      character: "Kate Draper"
+    - role: "Replacement Performer"
+      name: "John Schiappa"
+      person_id: "58513"
+      character: "Mr. Perry"
+    - role: "Replacement Performer"
+      name: "Edward Staudenmayer"
+      person_id: "28310"
+      character: "Swing; Dr. Walker; Mr. Burke; Mr. Perry; Reverend Marlowe; Soloists"
+    - role: "Replacement Performer"
+      name: "Aidan Wharton"
+      person_id: "pbp-aidanwharton"
+      character: "Swing; Elias Burke; Gene Laine; Reverend Marlowe; Soloists"
+    - role: "Replacement Performer"
+      name: "Alex Joseph Grayson"
+      person_id: "pbp-alexjosephgrayson"
+      character: "Swing; Elias Burke; Joe Scott; Soloists"
+    - role: "Replacement Performer"
+      name: "Ben Toomer"
+      person_id: "pbp-bentoomer"
+      character: "Swing; Joe Scott; Soloists"
+    - role: "Replacement Performer"
+      name: "Anastasia Talley"
+      person_id: "pbp-anastasiatalley"
+      character: "Swing; Marianne Laine; Mrs. Neilsen; Soloists"
+    - role: "Replacement Performer"
+      name: "Housso Sémon"
+      person_id: "pbp-houssosemon"
+      character: "Swing; Marianne Laine; Mrs. Neilsen; Soloists"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2020-02-09"
@@ -409,12 +774,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No closing date recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -450,12 +811,13 @@ Girl from the North Country is a jukebox musical with music and lyrics by Bob Dy
 | --- | --- |
 | Opened | 2020-03-05 |
 | Previewed from | 2020-02-07 |
-| Closed | open-ended |
-| Performances | unknown |
+| Previews | 31 |
+| Closed | 2022-06-19 |
+| Performances | 117 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -484,20 +846,57 @@ No pre-Broadway engagement recorded.
 | Mr. Burke | Marc Kudisch |
 | Mr. Perry | Tom Nelis |
 | Mrs. Burke | Luba Mason |
+| Mrs. Neilson | Jeannette Bayardelle |
 | Mrs. Nielsen | Jeannette Bayardelle |
 | Nick Laine | Jay O Sanders |
 | Reverend Marlowe | Matt McGrath |
+| Soloist/Ensemble | Chelsea Lee Williams |
+| Soloist/Ensemble | John Schiappa |
+| Soloist/Ensemble | Matthew Frederick Harris |
+| Soloist/Ensemble | Rachel Stern |
+| Unnamed role | Craig Bierko |
+| Unnamed role | Colin Bates |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elizabeth Laine; Mrs. Burke; Mrs. Neilsen | Rachel Stern | Understudy/Swing |
+| Gene Laine; Joe Scott; Elias Burke | Matthew Frederick Harris | Understudy/Swing |
+| Mrs. Neilsen; Marianne Laine; Kate Draper | Chelsea Lee Williams | Understudy/Swing |
+| Nick Laine; Mr. Burke; Reverend Marlowe | John Schiappa | Understudy/Swing |
+| Swing; Elizabeth Laine; Mrs. Burke; Soloists | Jennifer Blood | Understudy/Swing |
+| Swing; Gene Laine; Elias Burke; Reverend Marlowe; Soloists | Ben Mayne | Understudy/Swing |
+| Swing; Joe Scott; Elias Burke | Law Terrell Dunford | Understudy/Swing |
+| Swing; Kate Draper; Soloists | Chiara Trentalange | Understudy/Swing |
+| Swing; Nick Laine; Mr. Burke; Dr. Walker; Mr. Perry; Soloists | Bob Walton | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Walker | Ben Mayne | Replacement Performer |
+| Kate Draper | Jennifer Blood | Replacement Performer |
+| Mr. Perry | John Schiappa | Replacement Performer |
+| Swing; Dr. Walker; Mr. Burke; Mr. Perry; Reverend Marlowe; Soloists | Edward Staudenmayer | Replacement Performer |
+| Swing; Elias Burke; Gene Laine; Reverend Marlowe; Soloists | Aidan Wharton | Replacement Performer |
+| Swing; Elias Burke; Joe Scott; Soloists | Alex Joseph Grayson | Replacement Performer |
+| Swing; Joe Scott; Soloists | Ben Toomer | Replacement Performer |
+| Swing; Marianne Laine; Mrs. Neilsen; Soloists | Anastasia Talley | Replacement Performer |
+| Swing; Marianne Laine; Mrs. Neilsen; Soloists | Housso Sémon | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Andy Stack |
+| Associate Music Director | Wiley DeWeese |
+| Conductor | Marco Paguia |
+| Music Director | Marco Paguia |
+| Music Supervisor | Simon Hale |
+| Orchestrations and Arrangements | Simon Hale |
 | composer | Bob Dylan |
 | music director | Marco Paguia |
 | orchestrator, arranger, music supervisor | Simon Hale |
@@ -506,6 +905,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Barbara Rubin |
+| Director | Conor McPherson |
+| Fight Director | Unkledave's Fight House |
+| Movement Director | Lucy Hind |
+| Producer, Artistic Director, The Old Vic | Matthew Warchus |
+| Producer, Artistic Director, The Public Theater | Oskar Eustis |
+| Producer, Director of Public Theater Productions, The Public Theater | Mandy Hackett |
+| Producer, Executive Director, The Old Vic | Kate Varah |
+| Producer, Executive Director, The Public Theater | Patrick Willingham |
 | associate director | Barbara Rubin |
 | director, additional arrangements | Conor McPherson |
 | movement director | Lucy Hind |
@@ -514,6 +922,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Tijana Bjelajac |
+| Associate Costume Designer | Evan Prizant |
+| Associate Lighting Designer | Sarah Johnston |
+| Associate Scenic Designer | Frank McCullough |
+| Associate Sound Designer | Charles Coes |
+| Costume Design | Rae Smith |
+| Lighting Design | Mark Henderson |
+| Scenic Design | Rae Smith |
+| Sound Design | Simon Baker |
+| Wig & Hair Design | Campbell Young Associates |
 | lighting designer | Mark Henderson |
 | scenic and costume designer | Rae Smith |
 | sound designer | Simon Baker |
@@ -521,24 +939,64 @@ No understudies, standbys or swings recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Alexandra Wolfe, Indigo Sparks |
+| Associate Company Manager | Elizabeth Rublein |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Alexandra Wolfe, Ashley Berman |
+| Digital Marketing and Advertising | ARTHOUSE |
+| Executive Producer | Aaron Lustbader |
+| General Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder, Rubenstein |
+| Integrated Experience Marketing | Super Awesome Friends |
+| Marketing Strategy and Direction | On the Rialto |
+| Press and Marketing Reach | Linda J. Stewart |
+| Producer | Barbara Freitag, Charlie Parsons, David Mirvish, Diana DiMenna, Dianne Roberts, Eric and Marsi Gardiner, Independent Presenters Network, John Gore Organization, Len Blavatnik, MaryBeth O'Connor, Nederlander Presentations Inc, Patrick Catullo, Rod Kaats, Runaway Entertainment, Sony Music Entertainment, SonyATV+Music+Publishing, Steven Lappin, The Old Vic Theatre, The Public Theater, The+Dodgers, Tommy Mottola, Tristan Baker |
+| Producer, The Old Vic | Georgia Gatti |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Lurie-Perret, Kaelyn Kreicbergs |
+| Production Props | Emiliano Pares |
+| Production Stage Manager | Jeff Brancato |
+| Stage Manager | David Lurie-Perret, Laurie Goldfeder |
 | assistant stage manager | Kaelyn Kreicbergs |
 | production stage manager | Jeff Brancato |
 | stage manager | Laurie Goldfeder |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Maryann McSweeney |
+| Drums | Craig Bierko, John Schiappa, Luba Mason, Marc Kudisch |
+| Guitars | Andy Stack |
+| Keyboard Programmer | Randy Cohen Keyboards |
+| Piano/Harmonium | Marco Paguia |
+| Violin/Mandolin | Martha McDonnell |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Conor McPherson |
+| Arrangements | Simon Hale |
+| Book | Conor McPherson |
+| Dance Captain | Chiara Trentalange |
+| Dialect Coach | Susan Finch |
+| Fight Captain | Ben Mayne |
+| General Management | Aaron Lustbader, Foresight Theatrical |
+| Lyrics | Bob Dylan |
+| Music | Bob Dylan |
+| Music Coordinator | Dean Sharenow |
+| Music Copyist | Adriana Grace, Alden Terry, Emily Grishman Music Preparation |
+| Production Photographer | Matthew Murphy |
+| Production Vocal Consultant | Aimée Steele |
+| Rehearsal Pianist/Music Associate | Wiley DeWeese |
+| Technical Supervision | Hudson Theatrical Associates |
 | bookwriter | Conor McPherson |
 | music coordinator | Dean Sharenow |
 
@@ -579,14 +1037,9 @@ Late at night, during a storm, a self-styled clergyman Bible salesman, Marlowe, 
 
 ## Data Gaps
 
-- No closing date recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

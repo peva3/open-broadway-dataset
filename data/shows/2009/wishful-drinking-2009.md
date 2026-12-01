@@ -13,7 +13,7 @@ dates:
   opening: "2009-10-04"
   closing: "2010-01-17"
 counts:
-  previews: null
+  previews: 15
   performances: 118
   intermissions: 0
 runtime_minutes: null
@@ -53,8 +53,64 @@ people:
       role: "director"
       name: "Tony Taccone"
       person_id: "105977"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Taccone"
+      person_id: "105977"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Geffen Playhouse Producing Director"
+      name: "Gilbert Cates"
+      person_id: "40460"
+    - department: "direction"
+      role: "Geffen Playhouse Artistic Director"
+      name: "Randall Arney"
+      person_id: "91285"
+    - department: "direction"
+      role: "Geffen Playhouse Managing Director"
+      name: "Stephen Eich"
+      person_id: "101253"
     - department: "design"
       role: "projection designer"
+      name: "Alexander V Nichols"
+      person_id: "2717"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alexander V Nichols"
+      person_id: "2717"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Alexander V Nichols"
+      person_id: "2717"
+    - department: "design"
+      role: "Projection Design"
       name: "Alexander V Nichols"
       person_id: "2717"
   producers:
@@ -67,8 +123,17 @@ people:
     - role: "producer (in association with)"
       name: "Jonathan Reinis"
       person_id: "59181"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Associate Producer"
+      name: "Garret Edington"
+      person_id: "pbp-garretedington"
   crew:
     - role: "production stage manager"
+      name: "Daniel Kells"
+      person_id: "20965"
+    - role: "Production Stage Manager"
       name: "Daniel Kells"
       person_id: "20965"
   orchestra: []
@@ -228,6 +293,7 @@ The show debuted at The Geffen Playhouse. Fisher performed with Ravetch co-creat
 | --- | --- |
 | Opened | 2009-10-04 |
 | Previewed from | 2009-09-22 |
+| Previews | 15 |
 | Closed | 2010-01-17 |
 | Performances | 118 |
 | Intermissions | 0 |
@@ -251,6 +317,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -259,6 +329,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tony Taccone |
+| Geffen Playhouse Artistic Director | Randall Arney |
+| Geffen Playhouse Managing Director | Stephen Eich |
+| Geffen Playhouse Producing Director | Gilbert Cates |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | director | Tony Taccone |
 | roundabout associate artistic director | Scott Ellis |
 | roundabout director of marketing & sales promotion | David B Steffen |
@@ -267,12 +348,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Alexander V Nichols |
+| Projection Design | Alexander V Nichols |
+| Scenic Design | Alexander V Nichols |
 | projection designer | Alexander V Nichols |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Chris Minnick |
+| Associate Producer | Garret Edington |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Emily Meagher, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Inc. Spotco |
 | assistant company manager | Chris Minnick |
 | general manager | Sydney Beers |
@@ -286,6 +378,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Daniel Kells |
 | production stage manager | Daniel Kells |
 
 ## Orchestra
@@ -296,6 +389,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creator | Carrie Fisher |
+| Photographer | Joan Marcus |
+| Produced in Association with | Berkeley Repertory Theatre, Eva Price, Jamie Cesa, Jonathan Reinis, MEP |
+| Roundabout Technical Supervisor | Steve Beers |
+| World Premiere Presented in 2006 at | Geffen Playhouse |
 | playwright | Carrie Fisher |
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |

@@ -13,8 +13,8 @@ dates:
   opening: "2013-01-13"
   closing: "2013-02-24"
 counts:
-  previews: null
-  performances: 0
+  previews: 36
+  performances: 49
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -114,10 +114,72 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Helen Potts"
+      performer: "Ellen Burstyn"
+      person_id: "29906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine Schoenwalder"
+      performer: "Cassie Beck"
+      person_id: "15270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Potts' Mother"
+      performer: "Lizbeth MacKay"
+      person_id: "68167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bomber Gutzel"
+      performer: "Chris Perfetti"
+      person_id: "17757"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rosemary Sydney"
+      performer: "Cassie Beck"
+      person_id: "15270"
+      covers: null
+      start: null
+      end: null
+    - character: "Howard Bevans"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "Madge Owens; Millie Owens; Christine Schoenwalder; Mrs. Potts' Mother"
+      performer: "Dani De Waal"
+      person_id: "pbp-danidewaal"
+      covers: null
+      start: null
+      end: null
+    - character: "Hal Carter; Alan Seymour; Bomber Gutzel"
+      performer: "Matthew Goodrich"
+      person_id: "76696"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Potts; Flo Owens; Irma Kronkite"
+      performer: "Lizbeth MacKay"
+      person_id: "68167"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Randall Poster"
+      person_id: "pbp-randallposter"
     - department: "direction"
       role: "choreographer"
       name: "Chase Brock"
@@ -142,6 +204,66 @@ people:
       role: "producer (artistic director, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Gold"
+      person_id: "98086"
+    - department: "direction"
+      role: "Choreography"
+      name: "Chase Brock"
+      person_id: "17428"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Osheen Jones"
+      person_id: "pbp-osheenjones"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Marlo Hunter"
+      person_id: "pbp-marlohunter"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Christian Kelly Sordelet"
+      person_id: "17828"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Tom O'Connor"
+      person_id: "pbp-tomoconnor"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Greg Backstrom"
+      person_id: "41875"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sets designer"
       name: "Andrew Lieberman"
@@ -158,6 +280,50 @@ people:
       role: "sound designer"
       name: "Jill BC Du+Boff"
       person_id: "55366"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Designer"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Bradley King"
+      person_id: "12615"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Christopher Morris"
+      person_id: "pbp-christophermorris"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Alex Mannix"
+      person_id: "pbp-alexmannix"
   producers:
     - role: "producer (in association with)"
       name: "Martin Massman"
@@ -165,7 +331,16 @@ people:
     - role: "producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Stage Manager"
+      name: "Morgan R Holbrook"
+      person_id: "81807"
   orchestra: []
   replacements: []
 box_office:
@@ -251,12 +426,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -295,8 +467,9 @@ Picnic was Paul Newman's Broadway debut. An unknown at the time, Newman campaign
 | --- | --- |
 | Opened | 2013-01-13 |
 | Previewed from | 2012-12-14 |
+| Previews | 36 |
 | Closed | 2013-02-24 |
-| Performances | unknown |
+| Performances | 49 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -313,7 +486,9 @@ No pre-Broadway engagement recorded.
 | Alan | Matthew Goodrich |
 | Alan Seymour | Ben Rappaport |
 | Bomber | Chris Perfetti |
+| Bomber Gutzel | Chris Perfetti |
 | Christine Schoenwalde | Cassie Beck |
+| Christine Schoenwalder | Cassie Beck |
 | Flo Owens | Mare Winningham |
 | Hal Carter | Sebastian Stan |
 | Helen Potts | Ellen Burstyn |
@@ -321,22 +496,50 @@ No pre-Broadway engagement recorded.
 | Irma Kronkite | Maddie Corman |
 | Madge Owens | Maggie Grace |
 | Millie Owens | Madeleine Martin |
+| Mrs. Helen Potts | Ellen Burstyn |
+| Mrs. Potts' Mother | Lizbeth MacKay |
 | Rosemary Sydney | Elizabeth Marvel |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hal Carter; Alan Seymour; Bomber Gutzel | Matthew Goodrich | Understudy/Swing |
+| Howard Bevans | Peter Bradbury | Understudy/Swing |
+| Madge Owens; Millie Owens; Christine Schoenwalder; Mrs. Potts' Mother | Dani De Waal | Understudy/Swing |
+| Mrs. Potts; Flo Owens; Irma Kronkite | Lizbeth MacKay | Understudy/Swing |
+| Rosemary Sydney | Cassie Beck | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Music Supervisor | Randall Poster |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Osheen Jones |
+| Assistant to the Choreographer | Marlo Hunter |
+| Choreography | Chase Brock |
+| Director | Sam Gold |
+| Fight Director | Christian Kelly Sordelet, Rick Sordelet |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Managing Director | Greg Backstrom |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Tom O'Connor |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | choreographer | Chase Brock |
 | director | Sam Gold |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
@@ -348,6 +551,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Designer | Christopher Morris |
+| Assistant to the Costume Designer | Sarah Laux |
+| Assistant to the Lighting Designer | Alex Mannix |
+| Associate Costume Designer | Jacob A Climer |
+| Associate Lighting Designer | Bradley King |
+| Associate Sound Designer | David Sanderson |
+| Costume Design | David Zinn |
+| Hair & Wig Design | Tom Watson |
+| Lighting Design | Jane Cox |
+| Make-Up Designer | Ashley Ryan |
+| Sound Design | Jill Bc Du Boff |
 | costumes designer | David Zinn |
 | lighting designer | Jane Cox |
 | sets designer | Andrew Lieberman |
@@ -357,13 +571,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| <i>Picnic</i> General Manager | Denise Cooper |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Carly DiFulvio Allen |
+| General Press Representative | Aperture Public Relations, Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Layne McNish, Matt Polk, Steven Pipps |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | general manager | Denise Cooper |
 | producer | Roundabout Theatre Company |
 | producer (in association with) | Martin Massman |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Jill Cordle |
+| Stage Manager | Morgan R Holbrook |
 
 ## Orchestra
 
@@ -373,6 +599,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| Playwright | William Inge |
+| Produced in Association with | Darren Bagert, Martin Massman |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Properties Supervisor | Matthew Hodges |
+| Set Design | Andrew Lieberman |
 | playwright | Gretchen Damrosch |
 
 ## Box Office
@@ -406,15 +639,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

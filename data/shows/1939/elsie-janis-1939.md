@@ -45,6 +45,15 @@ people:
     - role: "producer"
       name: "Joseph M Hyman"
       person_id: "59794"
+    - role: "Producer"
+      name: "Bernard Hart"
+      person_id: "9612"
+    - role: "Producer"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Producer"
+      name: "Joseph M Hyman"
+      person_id: "59794"
   crew: []
   orchestra: []
   replacements: []
@@ -111,6 +120,7 @@ sources:
 | --- | --- |
 | Opened | 1939-01-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -134,6 +144,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -150,6 +164,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bernard Hart, Bill Doll, Joseph M Hyman |
 | producer | Joseph M Hyman |
 
 ## Stage Crew

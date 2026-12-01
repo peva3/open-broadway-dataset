@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1942-08-31"
       end: "1942-09-26"
@@ -93,18 +93,53 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bernard K. Froy"
+      performer: "Robert Allen"
+      person_id: "93685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Carrington"
+      person_id: "pbp-frankcarrington"
+    - department: "direction"
+      role: "Staging"
+      name: "Agnes Morgan"
+      person_id: "1355"
     - department: "design"
       role: "scenic designer"
+      name: "Emil Holak"
+      person_id: "30590"
+    - department: "design"
+      role: "Scenic Design"
       name: "Emil Holak"
       person_id: "30590"
   producers:
     - role: "producer (in association with)"
       name: "Agnes Morgan"
       person_id: "1355"
+    - role: "Producer"
+      name: "Frank Carrington"
+      person_id: "pbp-frankcarrington"
+    - role: "Producer"
+      name: "Agnes Morgan"
+      person_id: "1355"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -166,7 +201,7 @@ sources:
 
 # I Killed the Count
 
-*Original play · opened 31 August 1942 at the Cort Theatre (Broadway), New York*
+*Original play · opened 31 August 1942 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -178,11 +213,12 @@ I Killed the Count is a 1937 play by Alec Coppel. Its success launched Coppel's 
 | --- | --- |
 | Opened | 1942-08-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-09-26 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -194,12 +230,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bernard K. Froy | Bob Allen |
+| Bernard K. Froy | Robert Allen |
 | Count Victor Mattoni | Rafael Corio |
 | Detective Raines | Bertram Tanswell |
 | Divisional Inspector Davidson | Louis Hector |
 | Johnson | Edgar Kent |
 | Louise Rogers | Doris Dalton |
 | Martin | Le Roi Operti |
+| Martin | LeRoi Operti |
 | Samuel Diamond | Clarence Derwent |
 | Viscount Sorrington | Guy Spaull |
 
@@ -209,24 +247,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Agnes Morgan, Frank Carrington |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Emil Holak |
 | scenic designer | Emil Holak |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Agnes Morgan, Frank Carrington, Messrs Shubert |
 | producer (in association with) | Agnes Morgan |
 
 ## Stage Crew
@@ -241,6 +287,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alec Coppel |
 | playwright | Alec Coppel |
 
 ## Box Office

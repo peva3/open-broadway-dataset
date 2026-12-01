@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2018-11-11"
       end: "2019-01-20"
@@ -45,6 +45,14 @@ people:
       role: "director"
       name: "Seth Barrish"
       person_id: "99332"
+    - department: "direction"
+      role: "Director"
+      name: "Seth Barrish"
+      person_id: "99332"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Elizabeth Bennett"
+      person_id: "pbp-elizabethbennett"
     - department: "design"
       role: "lighting designer"
       name: "Aaron Copp"
@@ -57,6 +65,42 @@ people:
       role: "sound designer"
       name: "Leon Rothenberg"
       person_id: "66264"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Aaron Copp"
+      person_id: "464"
+    - department: "design"
+      role: "Sound Design"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jared Rutherford"
+      person_id: "pbp-jaredrutherford"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Nick Kolin"
+      person_id: "pbp-nickkolin"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Carin M. Ford"
+      person_id: "pbp-carinmford"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "executive producer"
       name: "Ira Glass"
@@ -67,7 +111,43 @@ people:
     - role: "producer"
       name: "Kevin McCollum"
       person_id: "63678"
-  crew: []
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Iris Smith"
+      person_id: "48637"
+    - role: "Producer"
+      name: "Triptyk Studios"
+      person_id: "106183"
+    - role: "Producer"
+      name: "Chris &amp; Crystal Sacca"
+      person_id: "pbp-chrisampcrystalsacca"
+    - role: "Producer"
+      name: "Sing Out, Louise! Productions"
+      person_id: "pbp-singoutlouiseproductions"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Ashley DeSimone"
+      person_id: "pbp-ashleydesimone"
+    - role: "Producer"
+      name: "Lucas McMahon"
+      person_id: "69742"
+    - role: "Executive Producer"
+      name: "Ira Glass"
+      person_id: "48354"
+    - role: "Associate Producer"
+      name: "Joseph Birbiglia"
+      person_id: "pbp-josephbirbiglia"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Stage Manager"
+      name: "Lauren Cavanaugh"
+      person_id: "pbp-laurencavanaugh"
   orchestra: []
   replacements: []
 box_office:
@@ -167,9 +247,9 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -189,7 +269,7 @@ sources:
 
 # Mike Birbiglia's The New One
 
-*Original other · opened 11 November 2018 at the Cort Theatre (Broadway), New York*
+*Original other · opened 11 November 2018 at the Cort Theatre, New York*
 
 ## Run
 
@@ -197,11 +277,12 @@ sources:
 | --- | --- |
 | Opened | 2018-11-11 |
 | Previewed from | 2018-10-25 |
+| Previews | unknown |
 | Closed | 2019-01-20 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -220,6 +301,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -228,12 +313,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Elizabeth Bennett |
+| Director | Seth Barrish |
 | director | Seth Barrish |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Nick Kolin |
+| Associate Scenic Designer | Alexis Distler, Jared Rutherford |
+| Associate Sound Designer | Carin M. Ford, Christopher Cronin, Josh Millican |
+| Lighting Design | Aaron Copp |
+| Scenic Design | Beowulf Boritt |
+| Sound Design | Leon Rothenberg |
 | lighting designer | Aaron Copp |
 | set designer | Beowulf Boritt |
 | sound designer | Leon Rothenberg |
@@ -242,13 +335,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | RPM |
+| Associate Producer | Joseph Birbiglia |
+| Company Manager | J Anthony Magner |
+| Executive Producer | Ira Glass |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Lana Picciano |
+| Producer | Ashley DeSimone, Chris &amp; Crystal Sacca, Iris Smith, JAM Theatricals, Kevin McCollum, Lucas McMahon, Sing Out, Louise! Productions, Triptyk Studios |
 | associate producer | Joe Birbiglia |
 | executive producer | Ira Glass |
 | producer | Kevin McCollum |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Ira Mont |
+| Stage Manager | Lauren Cavanaugh |
 
 ## Orchestra
 
@@ -258,6 +362,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Writing | Jennifer Hope Stein |
+| Consigliere | Mike Berkowitz |
+| Creative Consultant | Jonny Levin, Peter Salomone |
+| Playwright | Mike Birbiglia |
+| Production Consultant | Mike Lavoie |
+| Production Photographer | Joan Marcus |
+| Technical Supervisor | Hudson Theatrical Associates |
 | production consultant | Mike Lavoie |
 | writer | Mike Birbiglia |
 
@@ -292,9 +403,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

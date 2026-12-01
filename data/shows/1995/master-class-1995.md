@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-10-26"
   opening: "1995-11-05"
   closing: "1997-06-29"
 counts:
-  previews: null
+  previews: 12
   performances: 598
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Dixie Carter"
+      person_id: "23650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patti LuPone"
+      person_id: "87355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alaine Rodin-Lo"
+      person_id: "pbp-alainerodinlo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wally Dunn"
+      person_id: "108873"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sharon; Sophie"
+      performer: "Lorraine Goodman"
+      person_id: "68729"
+      covers: null
+      start: null
+      end: null
+    - character: "Manny"
+      performer: "Gary Green"
+      person_id: "37704"
+      covers: null
+      start: null
+      end: null
+    - character: "Stagehand; Tony"
+      performer: "Matthew Walley"
+      person_id: "76789"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,10 +147,22 @@ people:
       role: "musical supervisor"
       name: "David Loud"
       person_id: "22008"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Loud"
+      person_id: "22008"
     - department: "direction"
       role: "director"
       name: "Leonard Foglia"
       person_id: "66372"
+    - department: "direction"
+      role: "Director"
+      name: "Leonard Foglia"
+      person_id: "66372"
+    - department: "direction"
+      role: "Assistant to the Director and Playwright"
+      name: "Thomas Caruso"
+      person_id: "104391"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -129,16 +187,71 @@ people:
       role: "hair designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael McGarty"
+      person_id: "78965"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Gottlieb"
+      person_id: "59032"
+    - department: "design"
+      role: "Projection Design"
+      name: "Eriksson Design, Inc"
+      person_id: "pbp-erikssondesigninc"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Aaron Kung"
+      person_id: "pbp-aaronkung"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jean Paul Szczepanski"
+      person_id: "53841"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Marc Salzberg"
+      person_id: "72053"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Lewis Allen"
+      person_id: "66985"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
   crew:
     - role: "production stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "Production Stage Manager"
+      name: "Dianne Trulock"
+      person_id: "23429"
+    - role: "Assistant Stage Manager"
+      name: "Linda Barnes"
+      person_id: "pbp-lindabarnes"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Helen Goldsby"
+      person_id: "pbp-helengoldsby"
+      character: "Sharon"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-10-29"
@@ -647,11 +760,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -689,7 +799,8 @@ Master Class is a 1995 play by American playwright Terrence McNally, presented a
 | Field | Value |
 | --- | --- |
 | Opened | 1995-11-05 |
-| Previewed from | — |
+| Previewed from | 1995-10-26 |
+| Previews | 12 |
 | Closed | 1997-06-29 |
 | Performances | 598 |
 | Intermissions | 0 |
@@ -714,29 +825,55 @@ No pre-Broadway engagement recorded.
 | Stagehand | Matthew Walley |
 | Stagehand | Michael Friel |
 | Tony | Jay Hunter Morris |
+| Unnamed role | Wally Dunn |
+| Unnamed role | Dixie Carter |
+| Unnamed role | Patti LuPone |
+| Unnamed role | Alaine Rodin-Lo |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Manny | Gary Green | Understudy/Swing |
+| Sharon; Sophie | Lorraine Goodman | Understudy/Swing |
+| Stagehand; Tony | Matthew Walley | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Sharon | Helen Goldsby | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | David Loud |
 | musical supervisor | David Loud |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director and Playwright | Thomas Caruso |
+| Director | Leonard Foglia |
 | director | Leonard Foglia |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Aaron Kung |
+| Assistant Lighting Design | Jean Paul Szczepanski |
+| Assistant Sound Design | Marc Salzberg |
+| Costume Design | Jane Greenwood |
+| Hair Design | Paul Huntley |
+| Lighting Design | Brian MacDevitt |
+| Projection Design | Eriksson Design, Inc |
+| Scenic Design | Michael McGarty |
+| Sound Design | Jon Gottlieb |
 | costume designer | Jane Greenwood |
 | hair designer | Paul Huntley |
 | lighting designer | Brian MacDevitt |
@@ -748,6 +885,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Alan Filderman |
+| Casting Associate | Cindi Rush |
+| Company Manager | Bruce Klinger |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Bill Evans |
+| Press Representative | Jim Randolph, Terry M. Lilly, Tom D'Ambrosio |
+| Producer | Lewis Allen, Robert Whitehead, Spring Sirkin |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Alan Filderman |
 | company manager | Bruce Klinger |
@@ -759,6 +904,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Linda Barnes |
+| Production Stage Manager | Dianne Trulock |
 | production stage manager | Dianne Trulock |
 
 ## Orchestra
@@ -769,6 +916,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featuring music by | Giacomo Puccini, Giuseppe Verdi, Vincenzo Bellini |
+| First produced by | The Philadelphia Theater Company |
+| Originally commissioned | The Circle Repertory Company |
+| Production Photographer | Joan Marcus |
+| Subsequently produced by | Center Theatre Group |
+| Technical Supervisor | Aurora Productions |
+| Writer | Terrence McNally |
 | playwright | Terrence McNally |
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -812,13 +966,9 @@ The opera diva Maria Callas, a glamorous, commanding, caustic and witty teacher,
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

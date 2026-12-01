@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-11-18"
   opening: "1964-11-30"
   closing: "1965-02-13"
 counts:
-  previews: null
+  previews: 14
   performances: 88
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Rosie"
+      performer: "Roberta Bennett"
+      person_id: "95040"
+      covers: null
+      start: null
+      end: null
+    - character: "Glas"
+      performer: "Heinz Hohenwald"
+      person_id: "44951"
+      covers: null
+      start: null
+      end: null
+    - character: "Randall"
+      performer: "André Womble"
+      person_id: "4853"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
     - department: "design"
@@ -92,10 +114,34 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jack Brown"
+      person_id: "50103"
   producers:
     - role: "producer"
       name: "Inc. Stevens Productions"
       person_id: "101736"
+    - role: "Producer"
+      name: "Hume Cronyn"
+      person_id: "47793"
+    - role: "Producer"
+      name: "Allen-Hodgdon, Inc."
+      person_id: "pbp-allenhodgdoninc"
+    - role: "Producer"
+      name: "Stevens Productions, Inc."
+      person_id: "pbp-stevensproductionsinc"
+    - role: "Producer"
+      name: "Bonfils-Seawell Enterprises"
+      person_id: "pbp-bonfilsseawellenterprises"
   crew:
     - role: "stage manager"
       name: "Heinz Hohenwald"
@@ -103,6 +149,12 @@ people:
     - role: "production stage manager"
       name: "William Ross"
       person_id: "111418"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
+      name: "Heinz Hohenwald"
+      person_id: "44951"
   orchestra: []
   replacements: []
 box_office:
@@ -179,12 +231,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -212,7 +261,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1964-11-30 |
-| Previewed from | — |
+| Previewed from | 1964-11-18 |
+| Previews | 14 |
 | Closed | 1965-02-13 |
 | Performances | 88 |
 | Intermissions | 0 |
@@ -239,7 +289,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Glas | Heinz Hohenwald | Understudy/Swing |
+| Randall | André Womble | Understudy/Swing |
+| Rosie | Roberta Bennett | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -249,12 +307,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Jack Brown |
+| Scenic Design | Oliver Smith |
 | costume designer | Ann Roth |
 | lighting designer | Jack Brown |
 | scenic designer | Oliver Smith |
@@ -263,6 +325,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, The Blaine Thompson Agency |
+| Casting | Terry Fay |
+| Company Manager | Richard Osorio |
+| Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters |
+| Producer | Allen-Hodgdon, Inc., Bonfils-Seawell Enterprises, Hume Cronyn, Stevens Productions, Inc. |
 | press representative | Bob Ullman |
 | producer | Inc. Stevens Productions |
 
@@ -270,6 +337,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Heinz Hohenwald |
 | production stage manager | William Ross |
 | stage manager | Heinz Hohenwald |
 
@@ -281,6 +350,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Hanley |
 | playwright | William Hanley |
 
 ## Box Office
@@ -309,15 +379,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

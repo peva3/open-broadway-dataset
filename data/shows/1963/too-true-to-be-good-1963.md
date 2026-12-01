@@ -9,16 +9,21 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1963-03-09"
   opening: "1963-03-12"
   closing: "1963-06-01"
 counts:
-  previews: null
+  previews: 2
   performances: 94
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "54th Street Theatre"
+      city: "New York"
+      start: "1963-03-12"
+      end: "1963-06-01"
+      note: null
   pre_broadway:
     flagged: false
     engagements: []
@@ -102,7 +107,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Elder"
+      performer: "Cedric Hardwicke"
+      person_id: "100346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Fielding"
+      performer: "Ray Middleton"
+      person_id: "99438"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Colonel Tallboys; Sergeant Fielding; The Burglar"
+      performer: "Ramon Bieri"
+      person_id: "91242"
+      covers: null
+      start: null
+      end: null
+    - character: "Private Meek; The Elder"
+      performer: "Charles Gerald"
+      person_id: "16342"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Mopply; The Nurse; The Patient"
+      performer: "DeAnn Mears"
+      person_id: "22523"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -110,8 +147,16 @@ people:
       role: "composer (incidental music)"
       name: "Mitch Leigh"
       person_id: "81171"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Mitch Leigh"
+      person_id: "81171"
     - department: "direction"
       role: "director"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Director"
       name: "Albert Marre"
       person_id: "2158"
     - department: "design"
@@ -122,8 +167,32 @@ people:
       role: "lighting designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edith Lutyens"
+      person_id: "27129"
   producers:
     - role: "associate producer"
+      name: "Robert M Newsom"
+      person_id: "94472"
+    - role: "Producer"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Producer"
+      name: "Buff Cobb"
+      person_id: "pbp-buffcobb"
+    - role: "Producer"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Associate Producer"
       name: "Robert M Newsom"
       person_id: "94472"
   crew:
@@ -133,6 +202,12 @@ people:
     - role: "production stage manager"
       name: "James S Gelb"
       person_id: "52116"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
+      name: "Ian Cadenhead"
+      person_id: "47901"
   orchestra: []
   replacements: []
 box_office:
@@ -179,13 +254,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "theatre-unknown"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -210,7 +280,7 @@ sources:
 
 # Too True to Be Good
 
-*Revival play · opened 12 March 1963 at the venue unknown*
+*Revival play · opened 12 March 1963 at the 54th Street Theatre, New York*
 
 ## Summary
 
@@ -221,12 +291,13 @@ Too True to Be Good (1932) is a comedy written by playwright George Bernard Shaw
 | Field | Value |
 | --- | --- |
 | Opened | 1963-03-12 |
-| Previewed from | — |
+| Previewed from | 1963-03-09 |
+| Previews | 2 |
 | Closed | 1963-06-01 |
 | Performances | 94 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | unknown |
+| Broadway theatre | 54th Street Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -244,7 +315,9 @@ No pre-Broadway engagement recorded.
 | Private Meek | Charles Gerald |
 | Private Meek | David Wayne |
 | Sergeant Fielding | Ray Middleton |
+| Sergeant Fielding | Ray Middleton |
 | The Burglar | Robert Preston |
+| The Elder | Cedric Hardwicke |
 | The Elder | Cedric Hardwicke |
 | The Nurse | Eileen Heckart |
 | The Patient | Glynis Johns |
@@ -253,24 +326,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Colonel Tallboys; Sergeant Fielding; The Burglar | Ramon Bieri | Understudy/Swing |
+| Mrs. Mopply; The Nurse; The Patient | DeAnn Mears | Understudy/Swing |
+| Private Meek; The Elder | Charles Gerald | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Mitch Leigh |
 | composer (incidental music) | Mitch Leigh |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Albert Marre |
 | director | Albert Marre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edith Lutyens |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Paul Morrison |
 | costume designer | Edith Lutyens |
 | lighting designer | Paul Morrison |
 
@@ -278,6 +364,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Robert M Newsom |
+| General Manager | Paul Vroom |
+| Press Representative | David Lipsky, Fred Weterick |
+| Producer | Buff Cobb, Burry Fredrik, Paul Vroom |
 | associate producer | Robert M Newsom |
 | general manager | Paul Vroom |
 | press representative | Fred Weterick |
@@ -286,6 +376,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Ian Cadenhead |
 | production stage manager | James S Gelb |
 | stage manager | Ian Cadenhead |
 
@@ -297,6 +389,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Morrison | Richard Burns |
+| Transition Sequences Design | Abner Dean |
+| Writer | George Bernard Shaw |
 | assistant to mr. morrison | Richard Burns |
 | playwright | George Bernard Shaw |
 | production assistant | Jerry Zafer |
@@ -327,15 +422,12 @@ Mrs Mopply and Aubrey's father, The Elder, come to the fort looking for the miss
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `theatre-unknown`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

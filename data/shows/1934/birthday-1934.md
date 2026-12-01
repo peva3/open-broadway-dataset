@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-12-26"
-  closing: null
+  closing: "1935-01-16"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1934-12-26"
-      end: null
+      end: "1935-01-16"
       note: null
   pre_broadway:
     flagged: false
@@ -87,12 +87,26 @@ people:
       role: "director (staging)"
       name: "William W Schorr"
       person_id: "111656"
+    - department: "direction"
+      role: "Staging"
+      name: "William Schorr"
+      person_id: "111463"
     - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
   producers:
     - role: "producer"
+      name: "James R Ullman"
+      person_id: "52056"
+    - role: "Producer"
+      name: "Sidney Harmon"
+      person_id: "100106"
+    - role: "Producer"
       name: "James R Ullman"
       person_id: "52056"
   crew: []
@@ -131,7 +145,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -161,12 +174,13 @@ sources:
 | --- | --- |
 | Opened | 1934-12-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-01-16 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -190,6 +204,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -198,18 +216,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William Schorr |
 | director (staging) | William W Schorr |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | James R Ullman, Sidney Harmon |
 | producer | James R Ullman |
 
 ## Stage Crew
@@ -224,6 +245,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Aimee Stuart, Philip Stuart |
 | playwright | Aimee Stuart |
 
 ## Box Office
@@ -244,7 +266,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

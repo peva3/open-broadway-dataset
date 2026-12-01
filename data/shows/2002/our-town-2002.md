@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-11-22"
   opening: "2002-12-04"
   closing: "2003-01-26"
 counts:
-  previews: null
+  previews: 15
   performances: 59
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2002-12-04"
       end: "2003-01-26"
@@ -226,7 +226,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mrs. Gibbs; Mrs. Soames; Mrs. Webb"
+      performer: "Wendy Barrie Wilson"
+      person_id: "109683"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Gibbs; Mr. Webb; Simon Stimson"
+      performer: "Reathel Bean"
+      person_id: "91845"
+      covers: null
+      start: null
+      end: null
+    - character: "George Gibbs; Howie Newsome; Sam Craig"
+      performer: "Kieran Campion"
+      person_id: "63758"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Gibbs; Howie Newsome; Mr. Webb; Simon Stimson"
+      performer: "Malachy Cleary"
+      person_id: "71740"
+      covers: null
+      start: null
+      end: null
+    - character: "George Gibbs; Howie Newsome; Sam Craig"
+      performer: "Patch Darragh"
+      person_id: "86889"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Crowell; Si Crowell; Wally Webb"
+      performer: "Matthew Gusman"
+      person_id: "76702"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Gibbs; Mrs. Soames; Mrs. Webb; Woman in the Auditorium"
+      performer: "Lisa Richards"
+      person_id: "68047"
+      covers: null
+      start: null
+      end: null
+    - character: "Constable Warren; Joe Stoddard; Man in The Auditorium; Professor Willard"
+      performer: "Martin Shakar"
+      person_id: "75356"
+      covers: null
+      start: null
+      end: null
+    - character: "Emily Webb; Rebecca Gibbs; Woman in the Auditorium"
+      performer: "Erika Thomas"
+      person_id: "31362"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -234,6 +288,22 @@ people:
       role: "director"
       name: "James Naughton"
       person_id: "51959"
+    - department: "direction"
+      role: "Director"
+      name: "James Naughton"
+      person_id: "51959"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Joanne Woodward"
+      person_id: "56145"
+    - department: "direction"
+      role: "Executive Director"
+      name: "Alison Harris"
+      person_id: "pbp-alisonharris"
+    - department: "direction"
+      role: "Associate Artistic Director"
+      name: "Anne Keefe"
+      person_id: "5847"
     - department: "design"
       role: "associate lighting designer"
       name: "David H Rosenburg"
@@ -266,8 +336,51 @@ people:
       role: "costume designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Sound Design"
+      name: "Raymond Schilke"
+      person_id: "pbp-raymondschilke"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Rachel Gruer"
+      person_id: "90841"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "David H Rosenburg"
+      person_id: "21812"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Thomas J. Lenz, Jr."
+      person_id: "pbp-thomasjlenzjr"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Kristyn R Smith"
+      person_id: "64193"
   producers:
     - role: "producer"
+      name: "Westport Country Playhouse"
+      person_id: "109777"
+    - role: "Producer"
       name: "Westport Country Playhouse"
       person_id: "109777"
   crew:
@@ -277,10 +390,20 @@ people:
     - role: "production stage manager"
       name: "Katherine Lee Boyer"
       person_id: "62313"
+    - role: "Production Stage Manager"
+      name: "Katherine Lee Boyer"
+      person_id: "62313"
+    - role: "Stage Manager"
+      name: "Jenny Dewar"
+      person_id: "54645"
   orchestra:
     - instrument: "organist"
       performer: "Ceasar Starlazzi"
       person_id: "15540"
+      chair: null
+    - instrument: "Organist"
+      performer: "Caesar Starlazzi"
+      person_id: "pbp-caesarstarlazzi"
       chair: null
   replacements: []
 box_office:
@@ -376,11 +499,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -406,7 +526,7 @@ sources:
 
 # Our Town
 
-*Revival play · opened 04 December 2002 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 04 December 2002 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -419,12 +539,13 @@ The first performance of Our Town was at the McCarter Theatre in Princeton, New 
 | Field | Value |
 | --- | --- |
 | Opened | 2002-12-04 |
-| Previewed from | — |
+| Previewed from | 2002-11-22 |
+| Previews | 15 |
 | Closed | 2003-01-26 |
 | Performances | 59 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -468,7 +589,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Constable Warren; Joe Stoddard; Man in The Auditorium; Professor Willard | Martin Shakar | Understudy/Swing |
+| Dr. Gibbs; Howie Newsome; Mr. Webb; Simon Stimson | Malachy Cleary | Understudy/Swing |
+| Dr. Gibbs; Mr. Webb; Simon Stimson | Reathel Bean | Understudy/Swing |
+| Emily Webb; Rebecca Gibbs; Woman in the Auditorium | Erika Thomas | Understudy/Swing |
+| George Gibbs; Howie Newsome; Sam Craig | Kieran Campion | Understudy/Swing |
+| George Gibbs; Howie Newsome; Sam Craig | Patch Darragh | Understudy/Swing |
+| Joe Crowell; Si Crowell; Wally Webb | Matthew Gusman | Understudy/Swing |
+| Mrs. Gibbs; Mrs. Soames; Mrs. Webb | Wendy Barrie Wilson | Understudy/Swing |
+| Mrs. Gibbs; Mrs. Soames; Mrs. Webb; Woman in the Auditorium | Lisa Richards | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -478,12 +613,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Joanne Woodward |
+| Associate Artistic Director | Anne Keefe |
+| Director | James Naughton |
+| Executive Director | Alison Harris |
 | director | James Naughton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Jill Bc Du Boff, Kristyn R Smith |
+| Associate Costume Designer | Rachel Gruer |
+| Associate Lighting Designer | David H Rosenburg |
+| Costume Design | Tony Walton |
+| Hair Design | Robert Charles Vallance |
+| Lighting Design | Richard Pilbrow |
+| Scenic Design | Tony Walton |
+| Scenic Design Assistant | Thomas J. Lenz, Jr. |
+| Sound Design | Raymond Schilke |
 | assistant sound designer | Kristyn R Smith |
 | associate costume designer | Rachel Gruer |
 | associate lighting designer | David H Rosenburg |
@@ -497,6 +645,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Deborah Brown |
+| General Manager | Leonard Soloway, Steven M Levy |
+| General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Jim Randolph |
+| Producer | Westport Country Playhouse |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Deborah Brown Casting |
 | general manager | Leonard Soloway |
@@ -506,6 +660,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Katherine Lee Boyer |
+| Stage Manager | Jenny Dewar |
 | production stage manager | Katherine Lee Boyer |
 | stage manager | Jenny Dewar |
 
@@ -513,12 +669,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Organist | Caesar Starlazzi |
 | organist | Ceasar Starlazzi |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Associate Production Supervisor | Patrick Sullivan |
+| Dialect Coach | Ralph Zito, Tim Monich |
+| Photographer | Joan Marcus |
+| Playwright | Thornton Wilder |
+| Production Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi |
 | associate production supervisor | Pat Sullivan |
 | dialect coach | Ralph Zito |
 | playwright | Thornton Wilder |
@@ -573,12 +736,8 @@ Nonetheless, the wedding completes and George and Emily leave, ending Act II, as
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

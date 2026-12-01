@@ -108,6 +108,12 @@ people:
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
+    - role: "Producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
+      name: "The Manhattan Little Theatre Club, Inc."
+      person_id: "pbp-themanhattanlittletheatreclubinc"
   crew: []
   orchestra: []
   replacements: []
@@ -173,6 +179,7 @@ sources:
 | --- | --- |
 | Opened | 1928-05-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-05-07 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -205,6 +212,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Manhattan Little Theatre Club, Inc., Walter Hartwig |
 | producer | Walter Hartwig |
 
 ## Stage Crew
@@ -235,6 +247,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Amy L Weber |
 | playwright | Amy L Weber |
 
 ## Box Office

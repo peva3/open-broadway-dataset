@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-12-13"
   opening: "1973-12-13"
   closing: "1974-05-04"
 counts:
-  previews: null
+  previews: 14
   performances: 135
   intermissions: 0
 runtime_minutes: null
@@ -66,6 +66,10 @@ people:
       role: "director"
       name: "Edwin Sherin"
       person_id: "28576"
+    - department: "direction"
+      role: "Director"
+      name: "Edwin Sherin"
+      person_id: "28576"
     - department: "design"
       role: "lighting designer"
       name: "Marc B Weiss"
@@ -78,12 +82,30 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
       name: "Rick Hobard"
       person_id: "93330"
+    - role: "Producer"
+      name: "Rick Hobard"
+      person_id: "93330"
   crew:
     - role: "production stage manager"
+      name: "Elizabeth Caldwell"
+      person_id: "29513"
+    - role: "Production Stage Manager"
       name: "Elizabeth Caldwell"
       person_id: "29513"
   orchestra: []
@@ -166,7 +188,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -195,7 +216,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1973-12-13 |
-| Previewed from | — |
+| Previewed from | 1973-12-13 |
+| Previews | 14 |
 | Closed | 1974-05-04 |
 | Performances | 135 |
 | Intermissions | 0 |
@@ -222,6 +244,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -230,12 +256,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin Sherin |
 | director | Edwin Sherin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | William Ritman |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Marc B Weiss |
 | scenic designer | William Ritman |
@@ -244,6 +274,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Barbara Eisen, Maurice Turet, Max Eisen |
+| Producer | Rick Hobard |
 | press representative | Maurice Turet |
 | producer | Rick Hobard |
 
@@ -251,6 +283,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Elizabeth Caldwell |
 | production stage manager | Elizabeth Caldwell |
 
 ## Orchestra
@@ -261,6 +294,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Hopkins |
 | playwright | "ii" John Hopkins |
 
 ## Box Office
@@ -289,7 +323,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

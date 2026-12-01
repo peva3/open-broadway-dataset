@@ -345,7 +345,232 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Nancy Walker"
+      person_id: "83611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Harry Asmus"
+      person_id: "43729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sandra"
+      performer: "Eleanor Boleyn"
+      person_id: "28985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis"
+      performer: "Lewis Bolyard"
+      person_id: "66997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bonnie Brae"
+      person_id: "12400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Hank Brunjes"
+      person_id: "43044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mickey"
+      performer: "Phyllis Dorne"
+      person_id: "90035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eleanor Fairchild"
+      person_id: "29034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor"
+      performer: "Robert Fortier"
+      person_id: "94115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissioner O'Brien"
+      performer: "T J Halligan"
+      person_id: "102798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Dottie"
+      performer: "Lynn Joelson"
+      person_id: "70442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Helene Keller"
+      person_id: "45803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Diane"
+      performer: "Frances Krell"
+      person_id: "34708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ray Kyle"
+      person_id: "91558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Janet"
+      performer: "Ina Learner"
+      person_id: "48211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Fraser"
+      performer: "Ethel Martin"
+      person_id: "32122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Waiter"
+      performer: "George Martin"
+      person_id: "39096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "June McCain"
+      person_id: "61471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Buzz Miller"
+      person_id: "13616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Neuman"
+      person_id: "22097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valerie"
+      performer: "Barbara Nichols"
+      person_id: "8342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Francine"
+      performer: "Gloria O'Malley"
+      person_id: "41119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Stanley Simmons"
+      person_id: "100957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amarilla; Dancer"
+      performer: "Thelma Tadlock"
+      person_id: "104070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adele; Dancer"
+      performer: "Rita Tanno"
+      person_id: "93545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes; Dancer"
+      performer: "Janyce Ann Wagner"
+      person_id: "53047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Spears"
+      performer: "Jack Waldron"
+      person_id: "50723"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Commissioner O'Brien; Ernest"
+      performer: "Reed Allyn"
+      person_id: "91939"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey Evans"
+      performer: "Bob Fosse"
+      person_id: "11992"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike Spears; The Tenor"
+      performer: "T J Halligan"
+      person_id: "102798"
+      covers: null
+      start: null
+      end: null
+    - character: "Kid"
+      performer: "Patty Ann Jackson"
+      person_id: "87382"
+      covers: null
+      start: null
+      end: null
+    - character: "Victor"
+      performer: "David Neuman"
+      person_id: "22097"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladys Bumps"
+      performer: "Lynn Joelson"
+      person_id: "70442"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -361,14 +586,46 @@ people:
       role: "musical director"
       name: "Max Meth"
       person_id: "77372"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Original Orchestrations"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Special Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director (book direction)"
       name: "David Alexander"
       person_id: "21487"
+    - department: "direction"
+      role: "Director"
+      name: "David Alexander"
+      person_id: "21487"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Paul Lammers"
+      person_id: "pbp-paullammers"
     - department: "design"
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer (in association with)"
       name: "Anthony B Farrell"
@@ -376,6 +633,12 @@ people:
     - role: "producer"
       name: "Jule Styne"
       person_id: "60836"
+    - role: "Producer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - role: "Producer"
+      name: "Leonard Key"
+      person_id: "pbp-leonardkey"
   crew:
     - role: "stage manager"
       name: "Barry Ryan"
@@ -389,8 +652,87 @@ people:
     - role: "production manager"
       name: "Rose Goldstein"
       person_id: "96117"
+    - role: "Production Stage Manager"
+      name: "Neil C Hartley"
+      person_id: "84107"
+    - role: "Production Manager"
+      name: "Rose Goldstein"
+      person_id: "96117"
+    - role: "Stage Manager"
+      name: "Barry Ryan"
+      person_id: "8590"
+    - role: "Assistant Stage Manager"
+      name: "Reed Allyn"
+      person_id: "91939"
+    - role: "Stage Manager"
+      name: "John Kheun"
+      person_id: "pbp-johnkheun"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jean Harris"
+      person_id: "53584"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Mary Martinet"
+      person_id: "76067"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Nina Starkey"
+      person_id: "84981"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Rita Charise"
+      person_id: "93456"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Aleen Buchanan"
+      person_id: "2408"
+      character: "Dancer; Melba Snyder"
+    - role: "Replacement Performer"
+      name: "John Kheun"
+      person_id: "pbp-johnkheun"
+      character: "Delivery Boy"
+    - role: "Replacement Performer"
+      name: "Helene Keller"
+      person_id: "45803"
+      character: "Dolores; Valerie"
+    - role: "Replacement Performer"
+      name: "Carol Stevens"
+      person_id: "14830"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Leonard Claret"
+      person_id: "66359"
+      character: "Joey Evans"
+    - role: "Replacement Performer"
+      name: "Norma Thornton"
+      person_id: "85342"
+      character: "Kid"
+    - role: "Replacement Performer"
+      name: "Betty Gillett"
+      person_id: "pbp-bettygillett"
+      character: "Linda English"
+    - role: "Replacement Performer"
+      name: "Dick Bernie"
+      person_id: "23441"
+      character: "Ludlow Lowell"
+    - role: "Replacement Performer"
+      name: "Betty O'Neil"
+      person_id: "10760"
+      character: "Melba Snyder"
+    - role: "Replacement Performer"
+      name: "Jean Goodall"
+      person_id: "53570"
+      character: "Sandra"
+    - role: "Replacement Performer"
+      name: "Reed Allyn"
+      person_id: "91939"
+      character: "Stage Manager"
+    - role: "Replacement Performer"
+      name: "Holly Harris"
+      person_id: "47148"
+      character: "Vera Simpson"
 box_office:
   source: null
   first_week: null
@@ -436,7 +778,7 @@ awards:
     result: "won"
     recipient: "Robert Alton"
     recipient_type: "person"
-    person_id: null
+    person_id: "93688"
     productions:
       - "Pal Joey"
     production_ids:
@@ -465,11 +807,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -507,6 +847,7 @@ The original 1940 Broadway production was directed by George Abbott and starred 
 | --- | --- |
 | Opened | 1952-01-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-04-18 |
 | Performances | 540 |
 | Intermissions | 1 |
@@ -522,20 +863,42 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Adele; Dancer | Rita Tanno |
+| Agnes; Dancer | Janyce Ann Wagner |
 | Amarilla | Thelma Tadlock |
+| Amarilla; Dancer | Thelma Tadlock |
+| Commissioner O'Brien | T J Halligan |
 | Commissioner O'Brien | Reed Allyn |
 | Dancer | Stanley Simmons |
+| Dancer | Stanley Simmons |
+| Dancer | Bonnie Brae |
+| Dancer | Buzz Miller |
+| Dancer | David Neuman |
+| Dancer | Eleanor Fairchild |
 | Dancer | Frances Krell |
 | Dancer | George Martin |
 | Dancer | George Vosburgh |
+| Dancer | Hank Brunjes |
+| Dancer | Harry Asmus |
+| Dancer | Helene Keller |
 | Dancer | Ina Learner |
 | Dancer | Janyce Ann Wagner |
 | Dancer | Jean Goodall |
+| Dancer | June McCain |
 | Dancer | Lynn Joelson |
 | Dancer | Norma Thornton |
 | Dancer | Patty Ann Jackson |
 | Dancer | Peter Holmes |
+| Dancer | Ray Kyle |
 | Dancer | Rita Tanno |
+| Dancer; Diane | Frances Krell |
+| Dancer; Dottie | Lynn Joelson |
+| Dancer; Francine | Gloria O'Malley |
+| Dancer; Fraser | Ethel Martin |
+| Dancer; Janet | Ina Learner |
+| Dancer; Mickey | Phyllis Dorne |
+| Dancer; Sandra | Eleanor Boleyn |
+| Dancer; Waiter | George Martin |
 | Delivery Boy | Barry Ryan |
 | Ensemble/Other Roles | "ii" Stanley Simmons |
 | Ensemble/Other Roles | T J Halligan |
@@ -563,21 +926,57 @@ No pre-Broadway engagement recorded.
 | Kid | Helen Wood |
 | Linda English | Pat Northrop |
 | Linda English | Patricia Northrop |
+| Louis | Lewis Bolyard |
 | Ludlow Lowell | Lionel Stander |
 | Melba Snyder | Elaine Stritch |
+| Mike Spears | Jack Waldron |
 | Stage Manager | Clarke Gordon |
+| Unnamed role | Nancy Walker |
+| Valerie | Barbara Nichols |
 | Vera Simpson | Vivienne Segal |
+| Victor | Robert Fortier |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Commissioner O'Brien; Ernest | Reed Allyn | Understudy/Swing |
+| Gladys Bumps | Lynn Joelson | Understudy/Swing |
+| Joey Evans | Bob Fosse | Understudy/Swing |
+| Kid | Patty Ann Jackson | Understudy/Swing |
+| Mike Spears; The Tenor | T J Halligan | Understudy/Swing |
+| Victor | David Neuman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Jean Harris | Replacement Performer |
+| Dancer | Mary Martinet | Replacement Performer |
+| Dancer | Nina Starkey | Replacement Performer |
+| Dancer | Rita Charise | Replacement Performer |
+| Dancer; Melba Snyder | Aleen Buchanan | Replacement Performer |
+| Delivery Boy | John Kheun | Replacement Performer |
+| Dolores; Valerie | Helene Keller | Replacement Performer |
+| Ensemble | Carol Stevens | Replacement Performer |
+| Joey Evans | Leonard Claret | Replacement Performer |
+| Kid | Norma Thornton | Replacement Performer |
+| Linda English | Betty Gillett | Replacement Performer |
+| Ludlow Lowell | Dick Bernie | Replacement Performer |
+| Melba Snyder | Betty O'Neil | Replacement Performer |
+| Sandra | Jean Goodall | Replacement Performer |
+| Stage Manager | Reed Allyn | Replacement Performer |
+| Vera Simpson | Holly Harris | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Max Meth |
+| Original Orchestrations | Hans Spialek |
+| Special Orchestrations | Don Walker |
 | musical director | Max Meth |
 | orchestrator | Hans Spialek |
 | orchestrator (additional orchestrations) | Don Walker |
@@ -586,18 +985,28 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Paul Lammers |
+| Director | David Alexander |
 | director (book direction) | David Alexander |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | Miles White |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | Howard Hoyt |
+| Company Manager | Michael Goldreyer |
+| Press Representative | John L Toohey |
+| Producer | Jule Styne, Leonard Key |
 | advertising | Lawrence Weiner |
 | casting | Howard Hoyt |
 | company manager | Michael Goldreyer |
@@ -609,6 +1018,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Reed Allyn |
+| Production Manager | Rose Goldstein |
+| Production Stage Manager | Neil C Hartley |
+| Stage Manager | Barry Ryan, John Kheun |
 | assistant stage manager | Reed Allyn |
 | production manager | Rose Goldstein |
 | production stage manager | Neil Hartley |
@@ -622,6 +1035,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Alton | George Martin |
+| Assistant to Mr. White | Florence Klotz, Frank Spencer |
+| Ballet Arrangements | Oscar Kosarin |
+| Book | John O'Hara |
+| Dances and Musical Numbers Staged by | Robert Alton |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
+| Music Contractor | Sol Gusikoff |
+| Produced in Association with | Anthony B Farrell |
+| Production Crew | Emil Katzka |
+| Production Supervisor | Robert Alton |
+| Technical Supervisor | Peggy Clark |
 | assistant to mr. alton | George Martin |
 | assistant to mr. white | Frank Spencer |
 | music contractor | Sol Gusikoff |
@@ -664,13 +1089,12 @@ The chorus girls and singers from the old club have relocated to "Chez Joey", wh
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

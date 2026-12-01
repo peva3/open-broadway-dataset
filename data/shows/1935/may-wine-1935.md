@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1935-12-05"
       end: "1936-06-06"
@@ -226,6 +226,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Willi Zimmerkopf"
+      performer: "Remo Bufano"
+      person_id: "92106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josef"
+      performer: "Robert Fischer"
+      person_id: "94099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathi; Mother"
+      performer: "Inga Hill"
+      person_id: "48273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Box Holder; Old Couple"
+      performer: "Beulah Blake"
+      person_id: "10889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Box Holder; Father; Sergeant"
+      performer: "Tomes Chapman"
+      person_id: "105697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page Boy; Son"
+      performer: "Radley E Collins"
+      person_id: "90902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lover; Policeman"
+      performer: "Michael J Forbes"
+      person_id: "78790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Stroller"
+      performer: "Clifford Menz"
+      person_id: "19095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Couple; Policeman; Stroller"
+      performer: "Guy Smith Jr."
+      person_id: "42376"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -242,8 +305,24 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Russell Bennett"
       person_id: "96925"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Emmett Dolan"
+      person_id: "94059"
+    - department: "music"
+      role: "Orchestration"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional Orchestration"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "director (book staging)"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "direction"
+      role: "Staging"
       name: "José Ruben"
       person_id: "60423"
     - department: "design"
@@ -254,8 +333,19 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kay Morrison"
+      person_id: "62867"
   producers:
     - role: "producer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - role: "Producer"
       name: "Laurence Schwab"
       person_id: "65142"
   crew:
@@ -265,6 +355,12 @@ people:
     - role: "stage manager"
       name: "Jerome Whyte"
       person_id: "54862"
+    - role: "Production Manager"
+      name: "Richard Berger"
+      person_id: "pbp-richardberger"
+    - role: "Stage Manager"
+      name: "Jerome Whyte"
+      person_id: "90515"
   orchestra: []
   replacements: []
 box_office:
@@ -324,7 +420,7 @@ sources:
 
 # May Wine
 
-*Original musical · opened 05 December 1935 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 05 December 1935 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -337,11 +433,12 @@ The Broadway production opened on December 5, 1935 at the St. James Theatre, whe
 | --- | --- |
 | Opened | 1935-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1936-06-06 |
 | Performances | 213 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -355,6 +452,8 @@ No pre-Broadway engagement recorded.
 | Baron Kuno Adelhorst | Walter Woolf King |
 | Box Holder | Tomes Chapman |
 | Box Holder | Beulah Blake |
+| Box Holder; Father; Sergeant | Tomes Chapman |
+| Box Holder; Old Couple | Beulah Blake |
 | Dancer | Alice Dudley |
 | Dancer | Jack Cole |
 | Daughter | Marian Huntley |
@@ -364,14 +463,20 @@ No pre-Broadway engagement recorded.
 | Herr Schmidt | Maury Tuckerman |
 | Inspector Schnorrheim | Roy Gordon |
 | Josef | Robert C Fischer |
+| Josef | Robert Fischer |
+| Kathi; Mother | Inga Hill |
 | Lover | Betty Kerr |
+| Lover; Policeman | Michael J Forbes |
 | Marie-Baroness von Schlewitz | Nancy McCord |
 | Mother | Inga Hill |
 | Mr. Runtschli | Rollin Grimes Jr. |
 | Musician | Charles Palloy |
 | Musician | Bela Lublov |
 | Old Couple | Guy Smith Jr. |
+| Old Couple; Policeman; Stroller | Guy Smith Jr. |
+| Page Boy; Son | Radley E Collins |
 | Policeman | Michael J Forbes |
+| Policeman; Stroller | Clifford Menz |
 | Prof. Johann Volk | Walter Slezak |
 | Son | Radley E Collins |
 | Stroller | Clifford Menz |
@@ -379,6 +484,7 @@ No pre-Broadway engagement recorded.
 | Uncle Pishka | Harry Mestayer |
 | Vera Huber | Patricia Calvert |
 | Waiter | Frank Chester |
+| Willi Zimmerkopf | Remo Bufano |
 | Willi Zimmerkopf | Remo Buffano |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -387,10 +493,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestration | Robert Russell Bennett |
+| Musical Director | Robert Emmett Dolan |
+| Orchestration | Don Walker |
 | musical director | Robert Emmett Dolan |
 | orchestrator | Don Walker |
 | orchestrator (additional orchestrations) | Russell Bennett |
@@ -399,12 +512,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | José Ruben |
 | director (book staging) | José Ruben |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kay Morrison |
+| Scenic Design | Raymond Sovey |
 | costume designer | Kay Morrison |
 | scenic designer | Raymond Sovey |
 
@@ -412,6 +528,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | EA MacAuley |
+| Press Representative | Richard Maney |
+| Producer | Laurence Schwab |
 | company manager | EA MacAuley |
 | press representative | Richard Maney |
 | producer | Laurence Schwab |
@@ -420,6 +539,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Richard Berger |
+| Stage Manager | Jerome Whyte |
 | production manager | 4Leaf+Music+Productions |
 | stage manager | Jerome Whyte |
 
@@ -429,7 +550,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Adaptation ("The Happy Alienist") | Eric Von Stroheim, Wallace Smith |
+| Book | Frank Mandel |
+| Lyrics | Oscar Hammerstein II |
+| Music | Sigmund Romberg |
 
 ## Box Office
 

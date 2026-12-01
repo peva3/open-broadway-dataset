@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1960-10-03"
   opening: "1960-10-05"
   closing: "1961-03-25"
 counts:
-  previews: null
+  previews: 2
   performances: 193
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1960-10-05"
       end: "1961-03-25"
@@ -219,12 +219,93 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Monk from Hastings; Third English Baron"
+      performer: "Mel Berger"
+      person_id: "78000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry's Younger Son"
+      performer: "Christopher Culkin"
+      person_id: "18048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First French Baron; The Bishop of Oxford; William of Corbeil"
+      performer: "Will Hussung"
+      person_id: "109982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Monk; His Son"
+      performer: "Tom Leith"
+      person_id: "105484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Footsoldier; Second Servant"
+      performer: "Julian Miller"
+      person_id: "61091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A French Priest; Cardinal Zambelli"
+      performer: "Dino Terranova"
+      person_id: "23619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bishop of York; The Provost Marshall"
+      performer: "Victor Thorley"
+      person_id: "107252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Priest; Second French Baron; The Archbishop of Canterbury"
+      performer: "Sydney Walker"
+      person_id: "102585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second English Baron; Second Monk from Hastings"
+      performer: "Ronald Weyand"
+      person_id: "95822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soldier; The Duke of Arundel"
+      performer: "Claude Woolman"
+      person_id: "18811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Footsoldier; First English Baron"
+      performer: "Louis Zorich"
+      person_id: "69312"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
+    - department: "music"
+      role: "Incidental Music"
       name: "Laurence Rosenthal"
       person_id: "65140"
     - department: "direction"
@@ -235,6 +316,14 @@ people:
       role: "director"
       name: "Peter Glenville"
       person_id: "89174"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Glenville"
+      person_id: "89174"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -247,8 +336,23 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -259,6 +363,21 @@ people:
       name: "Lucia Victor"
       person_id: "69772"
     - role: "assistant stage manager"
+      name: "Val Wrenne"
+      person_id: "106543"
+    - role: "Production Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Stage Manager"
+      name: "Alan Shayne"
+      person_id: "1930"
+    - role: "Assistant Stage Manager"
+      name: "Tom Leith"
+      person_id: "105484"
+    - role: "Assistant Stage Manager"
+      name: "Julian Miller"
+      person_id: "61091"
+    - role: "Assistant Stage Manager"
       name: "Val Wrenne"
       person_id: "106543"
   orchestra: []
@@ -295,7 +414,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -319,7 +437,7 @@ sources:
 
 # Becket
 
-*Original play · opened 05 October 1960 at the St. James Theatre (Broadway), New York*
+*Original play · opened 05 October 1960 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -330,12 +448,13 @@ Becket or The Honour of God (French: Becket ou l'honneur de Dieu), often shorten
 | Field | Value |
 | --- | --- |
 | Opened | 1960-10-05 |
-| Previewed from | — |
+| Previewed from | 1960-10-03 |
+| Previews | 2 |
 | Closed | 1961-03-25 |
 | Performances | 193 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -347,26 +466,37 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A French Girl | Madeline Morgan |
+| A French Priest; Cardinal Zambelli | Dino Terranova |
 | A Monk | Tom Leith |
+| A Monk; His Son | Tom Leith |
 | A Priest | Sydney Walker |
+| A Priest; Second French Baron; The Archbishop of Canterbury | Sydney Walker |
 | A Saxon Peasant | Robert Weil |
 | A Servant | Peter De Firis |
+| A Soldier; The Duke of Arundel | Claude Woolman |
+| A Young Footsoldier; Second Servant | Julian Miller |
 | A Young Monk | Brian Crowe |
+| An Old Footsoldier; First English Baron | Louis Zorich |
 | Cardinal Zambelli | Dino Terranova |
 | First English Baron | Louis Zorich |
 | First French Baron | Will Hussung |
+| First French Baron; The Bishop of Oxford; William of Corbeil | Will Hussung |
 | First Monk from Hastings | Mel Berger |
+| First Monk from Hastings; Third English Baron | Mel Berger |
 | Fourth English Baron | Ferdi Hoffman |
 | Gilbert Folliot | Earl Montgomery |
 | Gwendolen | Dran Seitz |
 | Henry II | Anthony Quinn |
 | Henry's Elder Son | Dennis Rosa |
 | Henry's Page | Robert Duke |
+| Henry's Younger Son | Christopher Culkin |
 | Henry's Younger Son | Kit Culkin |
 | His Daughter | Hilary Beckett |
 | Louis | Robert Eckles |
 | Second English Baron | Ronald Weyand |
+| Second English Baron; Second Monk from Hastings | Ronald Weyand |
 | Second Servant | Julian Miller |
+| The Bishop of York; The Provost Marshall | Victor Thorley |
 | The Duke of Arundel | Claude Woolman |
 | The Pope | Edward Atienza |
 | The Provost Marshall | Victor Thorley |
@@ -380,16 +510,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Laurence Rosenthal |
 | composer (incidental music) | Laurence Rosenthal |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Michael Shurtleff |
+| Director | Peter Glenville |
 | casting director | Michael Shurtleff |
 | director | Peter Glenville |
 
@@ -397,6 +534,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -405,6 +545,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| General Manager | Jack Schlissel |
+| Press Assistant | Judith S Davidson |
+| Press Representative | James D Proctor |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | general manager | Jack Schlissel |
 | press assistant | Judith S Davidson |
@@ -415,6 +560,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Julian Miller, Tom Leith, Val Wrenne |
+| Production Stage Manager | Lucia Victor |
+| Stage Manager | Alan Shayne |
 | assistant stage manager | Val Wrenne |
 | production stage manager | Lucia Victor |
 | stage manager | Alan Shayne |
@@ -427,6 +575,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Neil C Hartley |
+| Translator | Lucienne Hill |
+| Writer | Jean Anouilh |
 | playwright | Jean Anouilh |
 | production supervisor | Neil Hartley |
 
@@ -449,7 +600,6 @@ Ultimately, Becket is slaughtered by several of the king's nobles; and lastly we
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

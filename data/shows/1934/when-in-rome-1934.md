@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-02-27"
-  closing: null
+  closing: "1934-03-01"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1934-02-27"
-      end: null
+      end: "1934-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -129,12 +129,26 @@ people:
       role: "director (staging)"
       name: "Austin Major"
       person_id: "7789"
+    - department: "direction"
+      role: "Staging"
+      name: "Austin Major"
+      person_id: "7789"
     - department: "design"
       role: "scenic designer"
       name: "Nicholas Yellenti"
       person_id: "84631"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
   producers:
     - role: "producer"
+      name: "George Smithfield"
+      person_id: "39415"
+    - role: "Producer"
+      name: "Austin Major"
+      person_id: "7789"
+    - role: "Producer"
       name: "George Smithfield"
       person_id: "39415"
   crew: []
@@ -173,7 +187,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -203,12 +216,13 @@ sources:
 | --- | --- |
 | Opened | 1934-02-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-03-01 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -238,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,18 +264,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Austin Major |
 | director (staging) | Austin Major |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Nicholas Yellenti |
 | scenic designer | Nicholas Yellenti |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Austin Major, George Smithfield |
 | producer | George Smithfield |
 
 ## Stage Crew
@@ -272,6 +293,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Austin Major |
 | playwright | Austin Major |
 
 ## Box Office
@@ -292,7 +314,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

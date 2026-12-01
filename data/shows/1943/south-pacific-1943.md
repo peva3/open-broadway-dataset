@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1943-12-29"
       end: "1944-01-01"
@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Liliboi"
+      performer: "Daniel Johnson"
+      person_id: "20961"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -154,16 +161,35 @@ people:
       role: "choral director"
       name: "\"iii\" Robert Shaw"
       person_id: "94805"
+    - department: "music"
+      role: "Choral Director"
+      name: "Robert Shaw"
+      person_id: "94803"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "direction"
       role: "director (staging)"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "direction"
+      role: "Staging"
       name: "Lee Strasberg"
       person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
+      name: "David Lowe"
+      person_id: "22009"
+    - role: "Producer"
       name: "David Lowe"
       person_id: "22009"
   crew: []
@@ -223,7 +249,7 @@ sources:
 
 # South Pacific
 
-*Original play · opened 29 December 1943 at the Cort Theatre (Broadway), New York*
+*Original play · opened 29 December 1943 at the Cort Theatre, New York*
 
 ## Run
 
@@ -231,11 +257,12 @@ sources:
 | --- | --- |
 | Opened | 1943-12-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-01-01 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -250,6 +277,7 @@ No pre-Broadway engagement recorded.
 | Daniel | Rudolph Whitaker |
 | Dr. John | Louis Sharp |
 | Japanese Voice | Kaie Deei |
+| Liliboi | Daniel Johnson |
 | Liliboi | Danny Johnson |
 | Native | George Fisher |
 | Native | Gordon Heath |
@@ -269,10 +297,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Robert Shaw |
+| Incidental Music | Paul Bowles |
 | choral director | "iii" Robert Shaw |
 | composer (incidental music) | Paul Bowles |
 
@@ -280,18 +314,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | David Lowe |
 | producer | David Lowe |
 
 ## Stage Crew
@@ -306,6 +343,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | W Horace Schmidlapp |
+| Writer | Dorothy Heyward, Howard Rigsby |
 | playwright | Howard Rigsby |
 | production supervisor | W Horace Schmidlapp |
 

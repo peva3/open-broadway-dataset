@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-01-17"
-  closing: null
+  closing: "1928-02-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1928-01-17"
-      end: null
+      end: "1928-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -157,8 +157,15 @@ people:
       role: "director (staging)"
       name: "Laurence Hanray"
       person_id: "65122"
+    - department: "direction"
+      role: "Staging"
+      name: "Laurence Hanray"
+      person_id: "65122"
   producers:
     - role: "producer"
+      name: "Henry Baron"
+      person_id: "46004"
+    - role: "Producer"
       name: "Henry Baron"
       person_id: "46004"
   crew: []
@@ -196,7 +203,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -235,12 +241,13 @@ In the play, the disappearance of a cigarette box (the silver box) leads to a co
 | --- | --- |
 | Opened | 1928-01-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-02-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -274,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Laurence Hanray |
 | director (staging) | Laurence Hanray |
 
 ## Design
@@ -292,6 +304,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Henry Baron |
 | producer | Henry Baron |
 
 ## Stage Crew
@@ -306,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Galsworthy |
 | playwright | John Galsworthy |
 
 ## Box Office
@@ -344,7 +358,6 @@ Barthwick does not press charges, and Mrs. Jones is discharged. Jones, who has p
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

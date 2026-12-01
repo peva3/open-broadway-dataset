@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1960-10-12"
   opening: "1960-10-17"
   closing: "1961-04-23"
 counts:
@@ -359,7 +359,267 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Singer"
+      performer: "Charles Aschmann"
+      person_id: "15908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Purdy"
+      performer: "Raymond Bramley"
+      person_id: "91677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prostitute"
+      performer: "Carvel Carter"
+      person_id: "15204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellington"
+      performer: "Gordon Cook"
+      person_id: "41260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin"
+      performer: "Lanier Davis"
+      person_id: "64599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Schmidt"
+      performer: "Ralph Dunn"
+      person_id: "91048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Drunk"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Ford"
+      person_id: "90518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Dorothy"
+      performer: "Dorothy Frank"
+      person_id: "25089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Margie; Prostitute"
+      performer: "Margery Gray"
+      person_id: "72777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Stokey Gray"
+      person_id: "101782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mickey Gunnersen"
+      person_id: "79484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chairman; Singer"
+      performer: "Joe Hill"
+      person_id: "56346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rooney; Singer"
+      performer: "Jordon Howard"
+      person_id: "59273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sandy Leeds"
+      person_id: "98549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Prostitute"
+      performer: "Erin Martin"
+      person_id: "31383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Callahan; Singer"
+      performer: "Jack McCann"
+      person_id: "50476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Young Man"
+      performer: "Dargan Montgomery"
+      person_id: "21263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liz"
+      performer: "Christine Norden"
+      person_id: "17957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Singer"
+      performer: "Patsy Peterson"
+      person_id: "87316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Claire Richard"
+      person_id: "18406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Becker; Singer"
+      performer: "Michael Roberts"
+      person_id: "79117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Barker; Singer"
+      performer: "Elaine Rogers"
+      person_id: "28921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ron Stratton"
+      person_id: "95695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Maggie"
+      performer: "Pat Turner"
+      person_id: "86877"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tommy"
+      performer: "Gordon Cook"
+      person_id: "41260"
+      covers: null
+      start: null
+      end: null
+    - character: "Nita"
+      performer: "Nancy Emes"
+      person_id: "83474"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellington"
+      performer: "David Evans"
+      person_id: "21713"
+      covers: null
+      start: null
+      end: null
+    - character: "Frye"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessica"
+      performer: "Margery Gray"
+      person_id: "72777"
+      covers: null
+      start: null
+      end: null
+    - character: "Martin"
+      performer: "Stokey Gray"
+      person_id: "101782"
+      covers: null
+      start: null
+      end: null
+    - character: "Purdy; Reverend Brock"
+      performer: "Joe Hill"
+      person_id: "56346"
+      covers: null
+      start: null
+      end: null
+    - character: "Deacon; Joe"
+      performer: "Jordon Howard"
+      person_id: "59273"
+      covers: null
+      start: null
+      end: null
+    - character: "Laura"
+      performer: "Gail Johnston"
+      person_id: "37523"
+      covers: null
+      start: null
+      end: null
+    - character: "Gertie"
+      performer: "Erin Martin"
+      person_id: "31383"
+      covers: null
+      start: null
+      end: null
+    - character: "Nellie"
+      performer: "Claire Richard"
+      person_id: "18406"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Schmidt"
+      performer: "Michael Roberts"
+      person_id: "79117"
+      covers: null
+      start: null
+      end: null
+    - character: "Liz"
+      performer: "Marguerite Shaw"
+      person_id: "73006"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -387,6 +647,18 @@ people:
       role: "lyricist"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "David Ornstein"
+      person_id: "22114"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Irwin Kostal"
+      person_id: "48834"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -399,14 +671,40 @@ people:
       role: "46th street theatre managing director"
       name: "Lester Osterman"
       person_id: "66856"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joe Layton"
+      person_id: "56380"
     - department: "design"
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Harold S Prince"
       person_id: "43416"
+    - role: "Producer"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "assistant stage manager"
       name: "Jack Leigh"
@@ -417,8 +715,52 @@ people:
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Production Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Stage Manager"
+      name: "John Allen"
+      person_id: "56762"
+    - role: "Assistant Stage Manager"
+      name: "Jack Leigh"
+      person_id: "50413"
+    - role: "Assistant Stage Manager"
+      name: "Jack Warren Konzal"
+      person_id: "pbp-jackwarrenkonzal"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kenneth Urmston"
+      person_id: "63466"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jack Warren Konzal"
+      person_id: "pbp-jackwarrenkonzal"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Maria Graziano"
+      person_id: "73090"
+      character: "Girl"
+    - role: "Replacement Performer"
+      name: "Anne Francine"
+      person_id: "5820"
+      character: "Liz"
+    - role: "Replacement Performer"
+      name: "Carvel Carter"
+      person_id: "15204"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Margaret Gathright"
+      person_id: "72428"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Mary Roche"
+      person_id: "76219"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Nancy Emes"
+      person_id: "83474"
+      character: "Singer"
 box_office:
   source: null
   first_week: null
@@ -493,11 +835,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -533,7 +873,8 @@ Tenderloin is a musical with a book by George Abbott and Jerome Weidman, lyrics 
 | Field | Value |
 | --- | --- |
 | Opened | 1960-10-17 |
-| Previewed from | — |
+| Previewed from | 1960-10-12 |
+| Previews | unknown |
 | Closed | 1961-04-23 |
 | Performances | 216 |
 | Intermissions | 1 |
@@ -549,16 +890,29 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Becker; Singer | Michael Roberts |
 | Callahan | Jack McCann |
+| Callahan; Singer | Jack McCann |
+| Chairman; Singer | Joe Hill |
 | Dancer | Wakefield Poole |
+| Dancer | David Evans |
 | Dancer | Jack Leigh |
 | Dancer | Jayne Turner |
 | Dancer | Jere Admire |
 | Dancer | Marjorie Pragon |
+| Dancer | Mickey Gunnersen |
 | Dancer | Pat Turner |
+| Dancer | Ron Stratton |
+| Dancer | Sandy Leeds |
+| Dancer; Dorothy | Dorothy Frank |
+| Dancer; Drunk | Robert Fitch |
+| Dancer; Maggie | Pat Turner |
+| Dancer; Margie; Prostitute | Margery Gray |
+| Dancer; Prostitute | Erin Martin |
 | Deacon | Roy Fant |
 | Dorothy | Dorothy Frank |
 | Drunk | Bob Fitch |
+| Ellington | Gordon Cook |
 | Ensemble/Other Roles | Stokeley Gray |
 | Ensemble/Other Roles | Carvel Carter |
 | Ensemble/Other Roles | Charles Aschmann |
@@ -579,34 +933,77 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Sandy Leeds |
 | Frye | Eddie Phillips |
 | Gertie | Lee Theodore |
+| Girl; Singer | Patsy Peterson |
 | Jessica | Irene Kane |
 | Joe | Rex Everhart |
 | Laura | Wynne Miller |
+| Liz | Christine Norden |
+| Lt. Schmidt | Ralph Dunn |
 | Margie | Margery Gray |
+| Martin | Lanier Davis |
+| Mrs. Barker; Singer | Elaine Rogers |
 | Nellie | Marguerite Shaw |
 | Nita | Eileen Rodgers |
+| Prostitute | Carvel Carter |
 | Prostitute | Erin Martin |
 | Prostitute | Nancy Emes |
+| Purdy | Raymond Bramley |
 | Reverend Brock | Maurice Evans |
 | Rooney | Jordon Howard |
+| Rooney; Singer | Jordon Howard |
+| Singer | Stokey Gray |
+| Singer | Charles Aschmann |
+| Singer | Claire Richard |
 | Singer | Gail Johnston |
 | Singer | Joe Hill |
 | Singer | John Ford |
 | Singer | Maria Graziano |
 | Singer | Michael Roberts |
 | Singer | Patsy Peterson |
+| Singer | John Ford |
+| Singer; Young Man | Dargan Montgomery |
 | Tommy | Ron Husmann |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Deacon; Joe | Jordon Howard | Understudy/Swing |
+| Ellington | David Evans | Understudy/Swing |
+| Frye | Robert Fitch | Understudy/Swing |
+| Gertie | Erin Martin | Understudy/Swing |
+| Jessica | Margery Gray | Understudy/Swing |
+| Laura | Gail Johnston | Understudy/Swing |
+| Liz | Marguerite Shaw | Understudy/Swing |
+| Lt. Schmidt | Michael Roberts | Understudy/Swing |
+| Martin | Stokey Gray | Understudy/Swing |
+| Nellie | Claire Richard | Understudy/Swing |
+| Nita | Nancy Emes | Understudy/Swing |
+| Purdy; Reverend Brock | Joe Hill | Understudy/Swing |
+| Tommy | Gordon Cook | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Kenneth Urmston | Replacement Performer |
+| Dancer | Jack Warren Konzal | Replacement Performer |
+| Girl | Maria Graziano | Replacement Performer |
+| Liz | Anne Francine | Replacement Performer |
+| Singer | Carvel Carter | Replacement Performer |
+| Singer | Margaret Gathright | Replacement Performer |
+| Singer | Mary Roche | Replacement Performer |
+| Singer | Nancy Emes | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | David Ornstein |
+| Musical Director | Harold Hastings |
+| Orchestrator | Irwin Kostal |
 | assistant conductor | David Ornstein |
 | composer | Jerry Bock |
 | dance music arranger | Jack Elliott |
@@ -619,6 +1016,8 @@ No understudies, standbys or swings recorded.
 | Role | Person |
 | --- | --- |
 | 46th street theatre managing director | Lester Osterman |
+| Choreographer | Joe Layton |
+| Director | George Abbott |
 | choreographer | Joe Layton |
 | director | George Abbott |
 
@@ -626,12 +1025,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Cecil Beaton |
+| Hair Design | Ronald Demann |
+| Scenic Design | Cecil Beaton |
 | hair designer | Ronald De Mann |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant Press Representative | Mary Bryant |
+| Casting | Judith Abbott |
+| General Manager | Carl Fisher |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | Harold Prince, Robert E Griffith |
 | advertising | Ingram Ash |
 | assistant press representative | Mary Bryant |
 | casting | Judith Abbott |
@@ -643,6 +1051,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Leigh, Jack Warren Konzal |
+| Production Stage Manager | Ruth Mitchell |
+| Stage Manager | John Allen |
 | assistant stage manager | Jack Leigh |
 | production stage manager | Ruth Mitchell |
 | stage manager | John Allen |
@@ -655,6 +1066,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Beaton [Costumes] | Patton Campbell |
+| Assistant to Mr. Beaton [Scenery] | Robert Randolph |
+| Based on the novel by | Samuel Hopkins Adams |
+| Book | George Abbott, Jerome Weidman |
+| Copyist Supervisor | Mathilde Pincus |
+| Dance Arrangements | Jack Elliott |
+| Lyrics | Sheldon Harnick |
+| Music | Jerry Bock |
 | assistant to hal hastings | Arthur Wagner |
 | assistant to mr. beaton (costumes) | Patton Campbell |
 | assistant to mr. beaton (scenery) | Bob Randolph |
@@ -691,14 +1110,13 @@ Reverend Brock, a single-minded 1890s social reformer works to sanitize the Tend
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

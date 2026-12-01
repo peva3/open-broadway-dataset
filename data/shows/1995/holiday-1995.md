@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-11-18"
   opening: "1995-12-03"
   closing: "1996-01-14"
 counts:
-  previews: null
+  previews: 17
   performances: 50
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1995-12-03"
       end: "1996-01-14"
@@ -128,7 +128,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Charles; Henry; Johnny Case; Nick Potter"
+      performer: "Christopher Cousins"
+      person_id: "18045"
+      covers: null
+      start: null
+      end: null
+    - character: "Linda Seton; Susan Potter"
+      performer: "Allison Daugherty"
+      person_id: "3862"
+      covers: null
+      start: null
+      end: null
+    - character: "Ned Seton; Seton Cram"
+      performer: "Reese Madigan"
+      person_id: "91959"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward Seton"
+      performer: "Jim Oyster"
+      person_id: "55533"
+      covers: null
+      start: null
+      end: null
+    - character: "Julia Seton; Laura Cram"
+      performer: "Kim Sebastian"
+      person_id: "63819"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -140,6 +170,26 @@ people:
       role: "director of marketing"
       name: "Stephen Adler"
       person_id: "101186"
+    - department: "direction"
+      role: "Director"
+      name: "David Warren"
+      person_id: "22402"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Stephen R Adler"
+      person_id: "101376"
+    - department: "direction"
+      role: "Co-Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Co-Artistic Director"
+      name: "Josephine Abady"
+      person_id: "60127"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Robert Bennett"
+      person_id: "93759"
     - department: "design"
       role: "scenic designer"
       name: "Derek McLane"
@@ -156,12 +206,48 @@ people:
       role: "costume designer"
       name: "Martin Pakledinaz"
       person_id: "75332"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Hair Design"
+      name: "Claus Lulla"
+      person_id: "18886"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Claus Lulla"
+      person_id: "18886"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+    - role: "Consulting Producer"
+      name: "Paul Libin"
+      person_id: "87782"
   crew:
     - role: "stage manager"
+      name: "Lori Lundquist"
+      person_id: "68646"
+    - role: "Production Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Stage Manager"
       name: "Lori Lundquist"
       person_id: "68646"
   orchestra: []
@@ -254,11 +340,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -285,7 +368,7 @@ sources:
 
 # Holiday
 
-*Revival play · opened 03 December 1995 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 03 December 1995 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -296,12 +379,13 @@ Holiday is a 1928 play by Philip Barry which was twice adapted to film. The orig
 | Field | Value |
 | --- | --- |
 | Opened | 1995-12-03 |
-| Previewed from | — |
+| Previewed from | 1995-11-18 |
+| Previews | 17 |
 | Closed | 1996-01-14 |
 | Performances | 50 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -331,7 +415,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles; Henry; Johnny Case; Nick Potter | Christopher Cousins | Understudy/Swing |
+| Edward Seton | Jim Oyster | Understudy/Swing |
+| Julia Seton; Laura Cram | Kim Sebastian | Understudy/Swing |
+| Linda Seton; Susan Potter | Allison Daugherty | Understudy/Swing |
+| Ned Seton; Seton Cram | Reese Madigan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -341,6 +435,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Artistic Director | Josephine Abady, Theodore Mann |
+| Director | David Warren |
+| Director of Marketing | Stephen R Adler |
+| Managing Director | Robert Bennett |
 | director | David Warren |
 | director of marketing | Stephen Adler |
 
@@ -348,6 +446,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Martin Pakledinaz |
+| Hair Design | Claus Lulla |
+| Lighting Design | Donald Holder |
+| Make-Up Design | Claus Lulla |
+| Scenic Design | Derek McLane |
+| Sound Design | John Gromada |
 | costume designer | Martin Pakledinaz |
 | lighting designer | Donald Holder |
 | scenic designer | Derek McLane |
@@ -357,6 +461,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Rosalie Joseph |
+| Circle in the Square Company Manager | Don Roe, Gordon G Forbes |
+| Consulting Producer | Paul Libin |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Irene Gandy, Kevin Rehac |
+| Producer | Circle in the Square |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Rosalie Joseph |
 | circle in the square company manager | Don Roe |
@@ -367,6 +478,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Marino |
+| Stage Manager | Lori Lundquist |
 | stage manager | Lori Lundquist |
 
 ## Orchestra
@@ -377,6 +490,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Holder | Karen Spahn |
+| Assistant to Mr. McLane | Blake Burba |
+| Assistant to Mr. Pakledinaz | Michael Zecker, Michelle Sampson |
+| Assistant to Mr. Warren | Marcus Geduld |
+| Dialects | KC Ligon |
+| Originally a Concert Reading by | The American Project |
+| Photographer | Carol Rosegg |
+| Production Supervisor | Frank Marino |
+| Score | John Gromada |
+| Style/Movement | Loyd Williamson |
+| Writer | Philip Barry |
 | playwright | Philip Barry |
 | production supervisor | Frank Marino |
 
@@ -418,13 +542,9 @@ After Johnny makes $25,000, he plans to go away and enjoy life while he is still
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

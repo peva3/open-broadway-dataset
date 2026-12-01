@@ -332,7 +332,197 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ralph Lowe"
+      person_id: "91113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gretchen Wyler"
+      person_id: "42091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Devra Korwin"
+      person_id: "pbp-devrakorwin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nathaniel Frey"
+      person_id: "83963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Thorpe"
+      performer: "Rae Allen"
+      person_id: "90908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Welch"
+      performer: "Richard S Bishop"
+      person_id: "93109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meg Boyd"
+      performer: "Shannon Bolin"
+      person_id: "99485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Teen-Ager"
+      performer: "Cherry Davis"
+      person_id: "17481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tim Everett"
+      person_id: "104940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissioner; Lynch; Singer"
+      performer: "Del Horstmann"
+      person_id: "22820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Weston; Singer"
+      performer: "Janie Janvier"
+      person_id: "53015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Henry"
+      performer: "Al Lanti"
+      person_id: "1623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Postmaster; Singer; Vernon"
+      performer: "Albert Linville"
+      person_id: "2147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Guard"
+      performer: "George Marcy"
+      person_id: "39089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sohovik"
+      performer: "Eddie Phillips"
+      person_id: "26799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Jackie Scholle"
+      person_id: "pbp-jackiescholle"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joe Boyd"
+      performer: "Fred Bryan"
+      person_id: "36327"
+      covers: null
+      start: null
+      end: null
+    - character: "Lola"
+      performer: "Betty Carr"
+      person_id: "10530"
+      covers: null
+      start: null
+      end: null
+    - character: "Sohovik"
+      performer: "Robert Evans"
+      person_id: "94070"
+      covers: null
+      start: null
+      end: null
+    - character: "Applegate"
+      performer: "Nathaniel Frey"
+      person_id: "83963"
+      covers: null
+      start: null
+      end: null
+    - character: "Meg Boyd"
+      performer: "Janet Hayes"
+      person_id: "52874"
+      covers: null
+      start: null
+      end: null
+    - character: "Doris"
+      performer: "Janie Janvier"
+      person_id: "53015"
+      covers: null
+      start: null
+      end: null
+    - character: "Smokey"
+      performer: "William Joyce"
+      person_id: "110970"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister"
+      performer: "Joan Keenan"
+      person_id: "55943"
+      covers: null
+      start: null
+      end: null
+    - character: "Dancer; Van Buren"
+      performer: "Al Lanti"
+      person_id: "1623"
+      covers: null
+      start: null
+      end: null
+    - character: "Welch"
+      performer: "Albert Linville"
+      person_id: "2147"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria Thorpe"
+      performer: "Suzanne Lovell"
+      person_id: "102358"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Hardy"
+      performer: "Ralph Lowe"
+      person_id: "91113"
+      covers: null
+      start: null
+      end: null
+    - character: "Rocky"
+      performer: "Ralph Strane"
+      person_id: "91198"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -352,6 +542,14 @@ people:
       role: "dance music arranger"
       name: "Roger Adams"
       person_id: "95337"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "Bob Fosse"
@@ -362,6 +560,14 @@ people:
       person_id: "38274"
     - department: "direction"
       role: "assistant to the choreographer"
+      name: "Zoya Leporska"
+      person_id: "112640"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Asst. to the Choreographer"
       name: "Zoya Leporska"
       person_id: "112640"
     - department: "design"
@@ -384,6 +590,30 @@ people:
       role: "assistant to the designer (scenery)"
       name: "Klaus Holm"
       person_id: "64071"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Sound Design"
+      name: "Harry Green"
+      person_id: "44003"
+    - department: "design"
+      role: "Assistant to the Designer (Scenery)"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Assistant to the Designer (Costumes)"
+      name: "Hazel Roy"
+      person_id: "44804"
+    - department: "design"
+      role: "Hair Styling for Miss Verdon"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer (in association with)"
       name: "Albert B Taylor"
@@ -391,6 +621,18 @@ people:
     - role: "producer"
       name: "Harold S Prince"
       person_id: "43416"
+    - role: "Producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
+    - role: "Producer"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
+    - role: "Original Producer"
+      name: "The Old Globe Theatre"
+      person_id: "pbp-theoldglobetheatre"
   crew:
     - role: "stage manager"
       name: "Dan Sattler"
@@ -398,8 +640,41 @@ people:
     - role: "master carpenter"
       name: "Fred Feller"
       person_id: "36397"
+    - role: "Stage Manager"
+      name: "James Hammerstein"
+      person_id: "51616"
+    - role: "Stage Manager"
+      name: "Fred Hearn"
+      person_id: "36440"
+    - role: "Stage Manager"
+      name: "Robert Evans"
+      person_id: "94070"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Charles Morrell"
+      person_id: "16763"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "George Lake"
+      person_id: "38999"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Margot Feldman"
+      person_id: "pbp-margotfeldman"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Charlotte Fairchild"
+      person_id: "17299"
+      character: "Meg Boyd"
+    - role: "Replacement Performer"
+      name: "Bob Dishy"
+      person_id: "11974"
+      character: "Rocky"
+    - role: "Replacement Performer"
+      name: "William Adams"
+      person_id: "110166"
+      character: "Welch"
 box_office:
   source: null
   first_week: null
@@ -581,11 +856,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -623,6 +896,7 @@ The show ran for 1,019 performances in its original Broadway production. Adler a
 | --- | --- |
 | Opened | 1955-05-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-10-12 |
 | Performances | 1,019 |
 | Intermissions | 1 |
@@ -641,8 +915,11 @@ No pre-Broadway engagement recorded.
 | Applegate | Ray Walston |
 | Child | Jack Scholle |
 | Child | Ronn Cummins |
+| Child | Jackie Scholle |
 | Commissioner | Del Horstmann |
+| Commissioner; Lynch; Singer | Del Horstmann |
 | Dancer | Svetlana McLee |
+| Dancer | Tim Everett |
 | Dancer | Timmy Everett |
 | Dancer | Betty Carr |
 | Dancer | William Joyce |
@@ -656,15 +933,22 @@ No pre-Broadway engagement recorded.
 | Dancer | Pat Ferrier |
 | Dancer | Patricia Ferrier |
 | Dancer | Robert Evans |
+| Dancer; Guard | George Marcy |
+| Dancer; Henry | Al Lanti |
+| Dancer; Sohovik | Eddie Phillips |
 | Doris | Elizabeth Howell |
 | Gloria | Rae Allen |
 | Gloria Thorpe | Susan Lovell |
+| Gloria Thorpe | Rae Allen |
 | Guard | George Marcy |
 | Joe Boyd | Robert Shafer |
 | Joe Hardy | Stephen Douglass |
 | Lola | Gwen Verdon |
 | Meg | Shannon Bolin |
+| Meg Boyd | Shannon Bolin |
 | Miss Weston | Janie Janvier |
+| Miss Weston; Singer | Janie Janvier |
+| Postmaster; Singer; Vernon | Albert Linville |
 | Rocky | Jimmie Komack |
 | Singer | Suzanne Lovell |
 | Singer | Frank Bouley |
@@ -674,24 +958,57 @@ No pre-Broadway engagement recorded.
 | Singer | Joan Keenan |
 | Singer | Ralph Lowe |
 | Singer | Ralph Strane |
+| Singer; Teen-Ager | Cherry Davis |
 | Sister | Jean Stapleton |
 | Smokey | Nathaniel Frey |
 | Sohovik | Eddie Phillips |
 | Teen-Ager | Cherry Davis |
+| Unnamed role | Gretchen Wyler |
+| Unnamed role | Nathaniel Frey |
+| Unnamed role | Ralph Lowe |
+| Unnamed role | Devra Korwin |
 | Van Buren | Russ Brown |
 | Welch | Richard Bishop |
+| Welch | Richard S Bishop |
 | Yemen | Albert Linville |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Applegate | Nathaniel Frey | Understudy/Swing |
+| Dancer; Van Buren | Al Lanti | Understudy/Swing |
+| Doris | Janie Janvier | Understudy/Swing |
+| Gloria Thorpe | Suzanne Lovell | Understudy/Swing |
+| Joe Boyd | Fred Bryan | Understudy/Swing |
+| Joe Hardy | Ralph Lowe | Understudy/Swing |
+| Lola | Betty Carr | Understudy/Swing |
+| Meg Boyd | Janet Hayes | Understudy/Swing |
+| Rocky | Ralph Strane | Understudy/Swing |
+| Sister | Joan Keenan | Understudy/Swing |
+| Smokey | William Joyce | Understudy/Swing |
+| Sohovik | Robert Evans | Understudy/Swing |
+| Welch | Albert Linville | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Charles Morrell | Replacement Performer |
+| Dancer | George Lake | Replacement Performer |
+| Dancer | Margot Feldman | Replacement Performer |
+| Meg Boyd | Charlotte Fairchild | Replacement Performer |
+| Rocky | Bob Dishy | Replacement Performer |
+| Welch | William Adams | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Walker |
+| Musical Director | Harold Hastings |
 | dance music arranger | Roger Adams |
 | lyricist | Jerry Ross |
 | musical director | Hal Hastings |
@@ -701,6 +1018,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Asst. to the Choreographer | Zoya Leporska |
+| Director | George Abbott |
 | assistant to the choreographer | Zoya Leporska |
 | choreographer | Bob Fosse |
 | director | George Abbott |
@@ -709,6 +1028,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Designer (Costumes) | Hazel Roy |
+| Assistant to the Designer (Scenery) | Klaus Holm |
+| Costume Design | William and Jean Eckart |
+| Hair Styling for Miss Verdon | Ronald Demann |
+| Scenic Design | William and Jean Eckart |
+| Sound Design | Harry Green |
 | assistant to the designer (costumes) | Hazel Roy |
 | assistant to the designer (scenery) | Klaus Holm |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -719,6 +1044,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Betty Wharton, Judith Abbott |
+| Company Manager | Richard Horner |
+| General Manager | Carl Fisher |
+| Original Producer | The Old Globe Theatre |
+| Press Representative | Howard Newman, Reuben Rabinovitch |
+| Producer | Frederick Brisson, Harold Prince, Robert E Griffith |
 | casting | Betty Wharton |
 | company manager | Richard Horner |
 | general manager | Carl Fisher |
@@ -730,6 +1062,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Fred Hearn, James Hammerstein, Robert Evans |
 | master carpenter | Fred Feller |
 | stage manager | Dan Sattler |
 
@@ -741,6 +1074,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Douglass Wallop, George Abbott |
+| Dance Arrangements | Roger Adams |
+| Dances and Musical Numbers Staged | Bob Fosse |
+| From the novel "The Year the Yankees Lost the Pennant" | Douglass Wallop |
+| Lyrics | Jerry Ross, Richard Adler |
+| Music | Jerry Ross, Richard Adler |
+| Music Contractor | Sol Gusikoff |
 | music contractor | Sol Gusikoff |
 | settings/costumes | Jean Eckart |
 | source material (based on novel) | Douglass Wallop |
@@ -789,13 +1129,12 @@ Back at home, Joe rushes into …
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

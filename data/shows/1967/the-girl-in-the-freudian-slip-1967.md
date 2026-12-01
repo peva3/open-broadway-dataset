@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-05-17"
   opening: "1967-05-18"
   closing: "1967-05-20"
 counts:
-  previews: null
+  previews: 2
   performances: 4
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1967-05-18"
       end: "1967-05-20"
@@ -93,12 +93,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Leslie Maugham"
+      performer: "Bernadette Peters"
+      person_id: "9560"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Alec Rice; Dr. Dewey Maugham"
+      performer: "Peter Turgeon"
+      person_id: "89450"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara Leonard; Paula Maugham"
+      performer: "Julie Wilson"
+      person_id: "61255"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Marc Daniels"
+      person_id: "71993"
+    - department: "direction"
+      role: "Director"
       name: "Marc Daniels"
       person_id: "71993"
     - department: "design"
@@ -113,12 +135,36 @@ people:
       role: "scenic designer"
       name: "Leo B Meyer"
       person_id: "66033"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Costume Design"
+      name: "Julia Sze"
+      person_id: "61037"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
   producers:
     - role: "producer"
       name: "James B McKenzie"
       person_id: "51178"
+    - role: "Producer"
+      name: "Michael Ellis"
+      person_id: "78632"
+    - role: "Producer"
+      name: "Frank J Hale"
+      person_id: "35597"
+    - role: "Producer"
+      name: "James B McKenzie"
+      person_id: "51178"
   crew:
     - role: "production stage manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
+    - role: "Production Stage Manager"
       name: "Gene Perlowin"
       person_id: "38015"
   orchestra: []
@@ -152,12 +198,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -176,19 +219,20 @@ sources:
 
 # The Girl in the Freudian Slip
 
-*Original play · opened 18 May 1967 at the Booth Theatre (Broadway), New York*
+*Original play · opened 18 May 1967 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1967-05-18 |
-| Previewed from | — |
+| Previewed from | 1967-05-17 |
+| Previews | 2 |
 | Closed | 1967-05-20 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -213,7 +257,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barbara Leonard; Paula Maugham | Julie Wilson | Understudy/Swing |
+| Dr. Alec Rice; Dr. Dewey Maugham | Peter Turgeon | Understudy/Swing |
+| Leslie Maugham | Bernadette Peters | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -223,12 +275,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marc Daniels |
 | director | Marc Daniels |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Julia Sze |
+| Lighting Design | Clarke Dunham |
+| Scenic Design | Leo B Meyer |
 | costume designer | Julia Sze |
 | lighting designer | Clarke Dunham |
 | scenic designer | Leo B Meyer |
@@ -237,12 +293,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank J Hale, James B McKenzie, Michael Ellis |
 | producer | James B McKenzie |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gene Perlowin |
 | production stage manager | Gene Perlowin |
 
 ## Orchestra
@@ -253,6 +311,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William F Brown |
 | playwright | William F Brown |
 
 ## Box Office
@@ -273,8 +332,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -282,7 +339,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

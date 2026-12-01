@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-01"
-  closing: null
+  closing: "1927-12-01"
 counts:
   previews: null
   performances: 39
@@ -22,7 +22,7 @@ venues:
     - name: "Belmont Theatre"
       city: "New York"
       start: "1927-11-01"
-      end: null
+      end: "1927-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -86,12 +86,29 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bud Weaver"
+      performer: "Gene Raymond"
+      person_id: "38023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Thayer"
+      performer: "Raymond Walburn"
+      person_id: "91818"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative: []
   producers:
     - role: "producer"
+      name: "William Caryl"
+      person_id: "110370"
+    - role: "Producer"
       name: "William Caryl"
       person_id: "110370"
   crew: []
@@ -129,7 +146,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -170,12 +186,13 @@ Not to be confused woth the 1927 play by J. C. Nugent and Elliott Nugent
 | --- | --- |
 | Opened | 1927-11-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-12-01 |
 | Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belmont Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -187,8 +204,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ann Weaver | Vivian Tobin |
 | Bradley Clement | Ralph Morgan |
+| Bud Weaver | Gene Raymond |
 | Bud Weaver | Raymond Guion |
 | Jim Thayer | Ray Walburn |
+| Jim Thayer | Raymond Walburn |
 | John Weaver | Lawrence Grattan |
 | Kerry Van Kind | Herbert Yost |
 | Marella Scott | Mary Stills |
@@ -199,6 +218,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -216,6 +239,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | William Caryl |
 | producer | William Caryl |
 
 ## Stage Crew
@@ -230,6 +254,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elliott Nugent, J C Nugent |
 | playwright | Elliott Nugent |
 
 ## Box Office
@@ -250,7 +275,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

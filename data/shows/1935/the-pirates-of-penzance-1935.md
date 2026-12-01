@@ -8,26 +8,26 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-07-22"
-  closing: null
+  closing: "1936-04-30"
 counts:
   previews: null
   performances: 12
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Majestic Theatre"
+      city: "New York"
+      start: "1935-07-22"
+      end: "1936-04-30"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Adelphi Theatre"
-        city: "London"
-        start: "1935-07-22"
-        end: null
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -374,6 +374,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Edith"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederic"
+      performer: "Roy Cropper"
+      person_id: "96504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward"
+      performer: "William Danforth"
+      person_id: "110467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Dean Dickens"
+      person_id: "22565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel"
+      performer: "John Eaton"
+      person_id: "57365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Stanley"
+      performer: "Frank Moulan"
+      person_id: "35793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabel"
+      performer: "Gertrude Waldron"
+      person_id: "40388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard"
+      performer: "Herbert Waterous"
+      person_id: "82734"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -386,6 +442,10 @@ people:
       role: "director (staging)"
       name: "RH Burnside"
       person_id: "90787"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Moulan"
+      person_id: "35793"
     - department: "design"
       role: "costume designer"
       name: "Brooks Costume Company"
@@ -398,6 +458,9 @@ people:
     - role: "producer"
       name: "Lodewick Vroom"
       person_id: "68275"
+    - role: "Producer"
+      name: "SM Chartock"
+      person_id: "97708"
   crew: []
   orchestra: []
   replacements: []
@@ -430,13 +493,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -444,7 +504,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -462,7 +521,7 @@ sources:
 
 # The Pirates of Penzance
 
-*Revival musical · opened 22 July 1935 at the Adelphi Theatre, London*
+*Revival musical · opened 22 July 1935 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -476,25 +535,24 @@ The Pirates of Penzance was the fifth Gilbert and …
 | --- | --- |
 | Opened | 1935-07-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-04-30 |
 | Performances | 12 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
-| Status | open-ended |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Adelphi Theatre | London | 1935-07-22 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| Edith | Frances Baviello |
+| Edward | William Danforth |
 | Ensemble | Siegfried Langer |
 | Ensemble | Solon West |
 | Ensemble | Vera Muller |
@@ -535,21 +593,31 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | Adele Drury |
 | Ensemble | Serg Ury |
 | Frederic | Howard Marsh |
+| Frederic | Roy Cropper |
+| Isabel | Gertrude Waldron |
+| Kate | Dean Dickens |
 | Kate | Nina Dean |
 | Mabel | Vivian Hart |
+| Major General Stanley | Frank Moulan |
 | Performer | William Danforth |
 | Performer | Frances Baviello |
 | Performer | Frank Moulan |
 | Performer | Herbert Waterous |
 | Performer | Margaret Daum |
+| Richard | Herbert Waterous |
 | Ruth | Vera Ross |
 | Samuel | Bertram Peacock |
+| Samuel | John Eaton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -561,6 +629,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Moulan |
 | director (staging) | RH Burnside |
 
 ## Design
@@ -574,6 +643,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | SM Chartock |
 | producer | Lodewick Vroom |
 
 ## Stage Crew
@@ -588,6 +658,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -617,9 +689,7 @@ Left alone, Frederic, who is to lead the police, reflects on his opportunity to 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -627,9 +697,8 @@ Left alone, Frederic, who is to lead the police, reflects on his opportunity to 
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

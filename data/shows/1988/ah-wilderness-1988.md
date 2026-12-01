@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-06-15"
   opening: "1988-06-23"
   closing: "1988-07-23"
 counts:
-  previews: null
+  previews: 6
   performances: 13
   intermissions: 0
 runtime_minutes: null
@@ -156,12 +156,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nat Miller"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nat Miller"
+      performer: "William Cain"
+      person_id: "110345"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Miller"
+      performer: "Robbie Dekelbaum"
+      person_id: "93644"
+      covers: null
+      start: null
+      end: null
+    - character: "Bartender; Salesman"
+      performer: "Jeff Hayenga"
+      person_id: "54182"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Jane Macfie"
+      person_id: "52669"
+      covers: null
+      start: null
+      end: null
+    - character: "Mildred Miller; Muriel McComber; Norah"
+      performer: "Louise Roberts"
+      person_id: "69599"
+      covers: null
+      start: null
+      end: null
+    - character: "David McComber; Sid Davis"
+      performer: "William Wise"
+      person_id: "111719"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "direction"
+      role: "Director"
       name: "Arvin Brown"
       person_id: "7444"
     - department: "design"
@@ -184,6 +231,30 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Alan Stieb"
+      person_id: "1939"
+    - department: "design"
+      role: "Original Sound Design"
+      name: "David Budries"
+      person_id: "21570"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (in association with)"
       name: "Elizabeth D White"
@@ -191,8 +262,23 @@ people:
     - role: "producer"
       name: "Ken Marsolais"
       person_id: "63194"
+    - role: "Producer"
+      name: "Ken Marsolais"
+      person_id: "63194"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "production stage manager"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Production Stage Manager"
       name: "John Handy"
       person_id: "57653"
   orchestra: []
@@ -241,11 +327,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -283,7 +366,8 @@ The play was successful in its first Broadway production and the touring product
 | Field | Value |
 | --- | --- |
 | Opened | 1988-06-23 |
-| Previewed from | — |
+| Previewed from | 1988-06-15 |
+| Previews | 6 |
 | Closed | 1988-07-23 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -309,6 +393,7 @@ No pre-Broadway engagement recorded.
 | Mildred Miller | Jennifer Dundas |
 | Muriel McComber | Kyra Sedgwick |
 | Nat Miller | Jason Robards |
+| Nat Miller | Jason Robards Jr. |
 | Norah | Jane Macfie |
 | Norah | Louise Roberts |
 | Richard Miller | Raphael Sbarge |
@@ -322,7 +407,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bartender; Salesman | Jeff Hayenga | Understudy/Swing |
+| Belle | Jane Macfie | Understudy/Swing |
+| David McComber; Sid Davis | William Wise | Understudy/Swing |
+| Mildred Miller; Muriel McComber; Norah | Louise Roberts | Understudy/Swing |
+| Nat Miller | William Cain | Understudy/Swing |
+| Tommy Miller | Robbie Dekelbaum | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -332,12 +428,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arvin Brown |
 | director | Arvin Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Jennifer Tipton |
+| Original Sound Design | David Budries |
+| Scenic Design | Michael Yeargan |
+| Sound Design | Alan Stieb |
+| Wig Design | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Michael H Yeargan |
@@ -348,6 +451,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | Barbara Carrellas |
+| Press Representative | Burnham Callaghan Associates, Owen Levy |
+| Producer | Alexander H Cohen, Ken Marsolais, The John F. Kennedy Center for the Performing Arts |
 | advertising | Inc. Attisano Levine |
 | casting | Meg Simon |
 | general manager | Barbara Carrellas |
@@ -359,6 +467,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Handy, Mitchell Erickson |
 | production stage manager | John Handy |
 
 ## Orchestra
@@ -369,6 +478,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Anthony J Fichera |
+| Part of the first | New York International Festival of the Arts |
+| Photographer | Peter Cunningham |
+| Produced in Association with | Elizabeth D White, Irma Oestreicher, Richard Norton, Yale Repertory Theatre |
+| Technical Supervisor | Neil A Mazzella |
+| This production originally mounted by | Yale Repertory Theatre |
+| Writer | Eugene O'Neill |
 | dramaturg | Anthony J Fichera |
 | playwright | Eugene O'Neill |
 | production photographer | Peter Cunningham |
@@ -399,15 +515,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

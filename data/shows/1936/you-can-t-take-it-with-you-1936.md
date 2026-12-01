@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1936-12-14"
       end: "1938-12-03"
@@ -163,6 +163,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "George Calvert"
+      person_id: "38485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "C.M. Clough"
+      person_id: "pbp-cmclough"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anna Lubow"
+      person_id: "5610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Muni Seroff"
+      person_id: "82878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aldrich Bowker"
+      person_id: "2375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Vanderhof"
+      performer: "Fred Stone"
+      person_id: "82707"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,12 +213,23 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew:
@@ -186,6 +239,12 @@ people:
     - role: "general stage manager"
       name: "William McFadden"
       person_id: "111148"
+    - role: "General Stage Manager"
+      name: "William McFadden"
+      person_id: "111148"
+    - role: "Stage Manager"
+      name: "Franklin Heller"
+      person_id: "36174"
   orchestra: []
   replacements: []
 box_office:
@@ -244,7 +303,7 @@ sources:
 
 # You Can't Take It With You
 
-*Original play · opened 14 December 1936 at the Imperial Theatre (Broadway), New York*
+*Original play · opened 14 December 1936 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -258,11 +317,12 @@ The play is popular among theater programs of high school institutions, and has 
 | --- | --- |
 | Opened | 1936-12-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-12-03 |
 | Performances | 838 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -283,14 +343,20 @@ No pre-Broadway engagement recorded.
 | G-Man | Ralph Holmes |
 | Gay Wellington | Mitzi Hajos |
 | Martin Vanderhof | Henry Travers |
+| Martin Vanderhof | Fred Stone |
 | Mr. DePinna | Frank Conlan |
 | Mr. Kirby | William J Kelly |
 | Mrs. Kirby | Virginia Hammond |
 | Olga | Anna Lubowe |
 | Paul Sycamore | Frank Wilcox |
 | Penelope Sycamore | Josephine Hull |
+| Performer | Anna Lubow |
 | Rheba | Ruth Attaway |
 | Tony Kirby | Jess Barker |
+| Unnamed role | Aldrich Bowker |
+| Unnamed role | George Calvert |
+| Unnamed role | Muni Seroff |
+| Unnamed role | C.M. Clough |
 | Wilbur C. Henderson | Hugh Rennie |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -298,6 +364,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -307,18 +377,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Ben Kornzweig |
+| Company Manager | Morris Jacobs |
+| Press Representative | John Peter Toohey |
+| Producer | Sam H Harris |
 | assistant press representative | Ben Kornzweig |
 | company manager | Morris Jacobs |
 | press representative | John Peter Toohey |
@@ -328,6 +404,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | William McFadden |
+| Stage Manager | Franklin Heller |
 | general stage manager | William McFadden |
 | stage manager | Franklin Heller |
 
@@ -339,6 +417,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Techncial Assistant to Mr. Oenslager | Isaac Benesch |
+| Theatre Owner/Operator | Imperial Theatre Corporation |
+| Writer | George S Kaufman, Moss Hart |
 | playwright | George S Kaufman |
 | theatre owner / operator | Imperial Theatre Corporation |
 

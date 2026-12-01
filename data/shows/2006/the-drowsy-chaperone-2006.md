@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-04-03"
   opening: "2006-05-01"
   closing: "2007-12-30"
 counts:
@@ -178,7 +178,153 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Joanne Worley"
+      person_id: "56146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cindy Williams"
+      person_id: "pbp-cindywilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Janine LaManna"
+      person_id: "53021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mara Davi"
+      person_id: "71949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edward Hibbert"
+      person_id: "27970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Noble Shropshire"
+      person_id: "85069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Bartlett"
+      person_id: "89015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Wetzel"
+      person_id: "87275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Glover"
+      person_id: "57566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Crombie"
+      person_id: "pbp-jonathancrombie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bob Saget"
+      person_id: "pbp-bobsaget"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gerry Vichi"
+      person_id: "40129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Super; Ensemble"
+      performer: "Joey Sorge"
+      person_id: "56672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Wall"
+      person_id: "76639"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Janet Van De Graaff; Kitty"
+      performer: "Andrea Chamberlain"
+      person_id: "4568"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Aldolpho; Feldzieg; Man in Chair; Robert Martin"
+      performer: "Jay Douglas"
+      person_id: "53265"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Mrs. Tottendale; The Drowsy Chaperone; Trix"
+      performer: "Stacia Fernandez"
+      person_id: "100755"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Gangster #1; Gangster #2; George; Underling"
+      performer: "Kilty Reidy"
+      person_id: "63776"
+      covers: null
+      start: null
+      end: null
+    - character: "Feldzieg; George; Man in Chair; Underling"
+      performer: "Patrick Wetzel"
+      person_id: "87275"
+      covers: null
+      start: null
+      end: null
+    - character: "Janet Van De Graaff; Kitty"
+      performer: "Angela Pupello"
+      person_id: "4983"
+      covers: null
+      start: null
+      end: null
+    - character: "Aldolpho; Gangster #1; Gangster #2; Robert Martin"
+      performer: "Joey Sorge"
+      person_id: "56672"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Tottendale; The Drowsy Chaperone; Trix"
+      performer: "Linda Griffin"
+      person_id: "67753"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -198,6 +344,30 @@ people:
       role: "musical director"
       name: "Phil Reno"
       person_id: "89615"
+    - department: "music"
+      role: "Musical Director"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "music"
+      role: "Conductor"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Lawrence Goldberg"
+      person_id: "65298"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Dance and Incidental Music Arrangements"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Phil Reno"
+      person_id: "89615"
     - department: "direction"
       role: "assistant director"
       name: "Casey Hushion"
@@ -208,6 +378,22 @@ people:
       person_id: "15244"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Josh Rhodes"
+      person_id: "60323"
+    - department: "direction"
+      role: "Director"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Casey Hushion"
+      person_id: "15237"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Josh Rhodes"
       person_id: "60323"
     - department: "design"
@@ -262,6 +448,82 @@ people:
       role: "associate lighting designer"
       name: "Stephen Boulmetis"
       person_id: "101207"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian Monahan"
+      person_id: "12916"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair Design"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Justen M Brosnan"
+      person_id: "61554"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Charlie Smith"
+      person_id: "17240"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Dustin O'Neill"
+      person_id: "25955"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Gaetane Bertol"
+      person_id: "pbp-gaetanebertol"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Bill Beilke"
+      person_id: "pbp-billbeilke"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Mary Hamrick"
+      person_id: "75835"
+    - department: "design"
+      role: "Assistant to Costume Designer"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Assistant to Costume Designer"
+      name: "Sarah Sophia Turner"
+      person_id: "98806"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Nick Borisjuk"
+      person_id: "84646"
   producers:
     - role: "producer"
       name: "Boyett Ostar Productions"
@@ -272,6 +534,33 @@ people:
     - role: "producer (by special arrangement)"
       name: "Paul Mack"
       person_id: "87804"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Roy Miller"
+      person_id: "96585"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "Jill Furman"
+      person_id: "pbp-jillfurman"
+    - role: "Associate Producer"
+      name: "Sonny Everett"
+      person_id: "pbp-sonnyeverett"
+    - role: "Associate Producer"
+      name: "Mariano Tolentino Jr."
+      person_id: "73297"
   crew:
     - role: "production stage manager"
       name: "Karen Moore"
@@ -280,6 +569,15 @@ people:
       name: "Peter Wolf"
       person_id: "89484"
     - role: "assistant stage manager"
+      name: "Rachel S McCutchen"
+      person_id: "90873"
+    - role: "Production Stage Manager"
+      name: "Karen Moore"
+      person_id: "61815"
+    - role: "Stage Manager"
+      name: "Joshua Halperin"
+      person_id: "60355"
+    - role: "Assistant Stage Manager"
       name: "Rachel S McCutchen"
       person_id: "90873"
   orchestra:
@@ -315,7 +613,135 @@ people:
       performer: "Tom Murray"
       person_id: "105529"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Lawrence Goldberg"
+      person_id: "65298"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Kuennen"
+      person_id: "78867"
+      chair: null
+    - instrument: "Drums"
+      performer: "Perry Cavari"
+      person_id: "88932"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Ed Hamilton"
+      person_id: "26571"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Matthew Antonio Perri"
+      person_id: "pbp-matthewantonioperri"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ronald Jannelli"
+      person_id: "95771"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Tom Murray"
+      person_id: "105529"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Tom Christensen"
+      person_id: "pbp-tomchristensen"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Edward Joffe"
+      person_id: "28024"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Steve Armour"
+      person_id: "101470"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jeremy Miloszewicz"
+      person_id: "pbp-jeremymiloszewicz"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Stahl"
+      person_id: "22307"
+      chair: null
+    - instrument: "Drums"
+      performer: "Billy Miller"
+      person_id: "11581"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian O'Flaherty"
+      person_id: "12923"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Matt Wall"
+      person_id: "76639"
+      character: "Ensemble; Gangster #1; Gangster #2; George; Robert Martin"
+    - role: "Replacement Performer"
+      name: "Angela Pupello"
+      person_id: "4983"
+      character: "Ensemble; Janet Van De Graaff; Kitty"
+    - role: "Replacement Performer"
+      name: "Kilty Reidy"
+      person_id: "63776"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Dale Hensley"
+      person_id: "20521"
+      character: "Ensemble; Swing; Aldolpho; Gangster #1; Gangster #2; George; Underling; Feldzieg"
+    - role: "Replacement Performer"
+      name: "Linda Romoff"
+      person_id: "67816"
+      character: "Ensemble; Swing; Drowsy Chaperone; Mrs. Tottendale; Trix; Kitty"
+    - role: "Replacement Performer"
+      name: "Joanna Young"
+      person_id: "pbp-joannayoung"
+      character: "Ensemble; Swing; Kitty; Janet Van De Graaff"
+    - role: "Replacement Performer"
+      name: "Patrick Wetzel"
+      person_id: "87275"
+      character: "Man in Chair"
+    - role: "Replacement Performer"
+      name: "Stacey Todd Holt"
+      person_id: "100750"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Dale Hensely"
+      person_id: "pbp-dalehensely"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Bob Walton"
+      person_id: "12175"
+      character: "Swing; Gangster #1; Gangster #2; George"
+    - role: "Replacement Performer"
+      name: "Tripp Hanson"
+      person_id: "106181"
+      character: "Swing; Gangster #1; Gangster #2; Underling"
+    - role: "Replacement Performer"
+      name: "Brian J Marcum"
+      person_id: "12879"
+      character: "Swing; Gangster #1; Gangster #2; Underling"
+    - role: "Replacement Performer"
+      name: "Kate Loprest"
+      person_id: "62074"
+      character: "Swing; Janet Van De Graaff; Kitty"
+    - role: "Replacement Performer"
+      name: "Mamie Parris"
+      person_id: "71837"
+      character: "Swing; Kitty; Janet Van De Graaff; The Drowsy Chaperone"
+    - role: "Replacement Performer"
+      name: "Linda Griffin"
+      person_id: "67753"
+      character: "Swing; Mrs. Tottendale; Trix; The Drowsy Chaperone"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-04-09"
@@ -994,11 +1420,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1037,7 +1461,8 @@ The Drowsy Chaperone debuted in 1998 at The Rivoli in Toronto, and, after a 2005
 | Field | Value |
 | --- | --- |
 | Opened | 2006-05-01 |
-| Previewed from | — |
+| Previewed from | 2006-04-03 |
+| Previews | unknown |
 | Closed | 2007-12-30 |
 | Performances | 674 |
 | Intermissions | 1 |
@@ -1071,20 +1496,69 @@ No pre-Broadway engagement recorded.
 | Performer | Jay Douglas |
 | Performer | Kilty Reidy |
 | Robert Martin | Troy Britton Johnson |
+| Super; Ensemble | Joey Sorge |
 | The Drowsy Chaperone | Beth Leavel |
 | Trix | Kecia Lewis |
 | Underling | Edward Hibbert |
+| Unnamed role | Edward Hibbert |
+| Unnamed role | Gerry Vichi |
+| Unnamed role | Janine LaManna |
+| Unnamed role | Joanne Worley |
+| Unnamed role | John Glover |
+| Unnamed role | Mara Davi |
+| Unnamed role | Matt Wall |
+| Unnamed role | Noble Shropshire |
+| Unnamed role | Patrick Wetzel |
+| Unnamed role | Peter Bartlett |
+| Unnamed role | Bob Saget |
+| Unnamed role | Cindy Williams |
+| Unnamed role | Jonathan Crombie |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aldolpho; Gangster #1; Gangster #2; Robert Martin | Joey Sorge | Understudy/Swing |
+| Feldzieg; George; Man in Chair; Underling | Patrick Wetzel | Understudy/Swing |
+| Janet Van De Graaff; Kitty | Angela Pupello | Understudy/Swing |
+| Mrs. Tottendale; The Drowsy Chaperone; Trix | Linda Griffin | Understudy/Swing |
+| Swing; Aldolpho; Feldzieg; Man in Chair; Robert Martin | Jay Douglas | Understudy/Swing |
+| Swing; Gangster #1; Gangster #2; George; Underling | Kilty Reidy | Understudy/Swing |
+| Swing; Janet Van De Graaff; Kitty | Andrea Chamberlain | Understudy/Swing |
+| Swing; Mrs. Tottendale; The Drowsy Chaperone; Trix | Stacia Fernandez | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Gangster #1; Gangster #2; George; Robert Martin | Matt Wall | Replacement Performer |
+| Ensemble; Janet Van De Graaff; Kitty | Angela Pupello | Replacement Performer |
+| Ensemble; Swing | Kilty Reidy | Replacement Performer |
+| Ensemble; Swing; Aldolpho; Gangster #1; Gangster #2; George; Underling; Feldzieg | Dale Hensley | Replacement Performer |
+| Ensemble; Swing; Drowsy Chaperone; Mrs. Tottendale; Trix; Kitty | Linda Romoff | Replacement Performer |
+| Ensemble; Swing; Kitty; Janet Van De Graaff | Joanna Young | Replacement Performer |
+| Man in Chair | Patrick Wetzel | Replacement Performer |
+| Swing | Stacey Todd Holt | Replacement Performer |
+| Swing | Dale Hensely | Replacement Performer |
+| Swing; Gangster #1; Gangster #2; George | Bob Walton | Replacement Performer |
+| Swing; Gangster #1; Gangster #2; Underling | Tripp Hanson | Replacement Performer |
+| Swing; Gangster #1; Gangster #2; Underling | Brian J Marcum | Replacement Performer |
+| Swing; Janet Van De Graaff; Kitty | Kate Loprest | Replacement Performer |
+| Swing; Kitty; Janet Van De Graaff; The Drowsy Chaperone | Mamie Parris | Replacement Performer |
+| Swing; Mrs. Tottendale; Trix; The Drowsy Chaperone | Linda Griffin | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Lawrence Goldberg |
+| Conductor | Phil Reno |
+| Dance and Incidental Music Arrangements | Glen Kelly |
+| Music Orchestrations | Larry Blank |
+| Musical Director | Phil Reno |
+| Vocal Arrangements | Phil Reno |
 | dance/incidental music arranger | Glen Kelly |
 | lyricist | Greg Morrison |
 | musical director | Phil Reno |
@@ -1094,6 +1568,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Josh Rhodes |
+| Assistant Director | Casey Hushion |
+| Choreographer | Casey Nicholaw |
+| Director | Casey Nicholaw |
 | assistant choreographer | Josh Rhodes |
 | assistant director | Casey Hushion |
 | choreographer | Casey Nicholaw |
@@ -1102,6 +1580,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Anthony Pearson |
+| Assistant Scenic Designer | Bill Beilke, Dustin O'Neill, Gaetane Bertol, Mary Hamrick, Zhanna Gurvich |
+| Assistant Sound Designer | Nick Borisjuk |
+| Assistant to Costume Designer | Cathy Parrott, Sarah Sophia Turner |
+| Associate Costume Designer | Sky Switser |
+| Associate Lighting Designer | Stephen Boulmetis |
+| Associate Scenic Designer | Charlie Smith |
+| Costume Design | Gregg Barnes |
+| Hair Design | Josh Marquette |
+| Lighting Design | Brian Monahan, Ken Billington |
+| Make-Up Design | Justen M Brosnan |
+| Scenic Design | David Gallo |
+| Sound Design | ACME Sound Partners |
 | assistant lighting designer | Anthony Pearson |
 | assistant scenic designer | Dustin O'Neill |
 | assistant sound designer | Nick Borisjuk |
@@ -1120,6 +1611,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Elizabeth M Talmadge, Robert Jones |
+| Associate Producer | Mariano Tolentino Jr., Sonny Everett |
+| Casting | Telsey + Company |
+| Company Manager | Bruce Kagel, Seth Marquette |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representation | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Chris Boneau, Heath Schwartz, Joe Perrotta |
+| Producer | Barbara Freitag, Bob Boyett, Jill Furman, Kevin McCollum, Ostar Productions, Roy Miller, Stephanie P McClelland |
 | advertising | Inc. Spotco |
 | assistant company manager | Robert E Jones |
 | associate producer | Mariano Tolentino Jr. |
@@ -1135,6 +1636,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Rachel S McCutchen |
+| Production Stage Manager | Karen Moore |
+| Stage Manager | Joshua Halperin |
 | assistant stage manager | Rachel S McCutchen |
 | production stage manager | Karen Moore |
 | stage manager | Peter Wolf |
@@ -1143,6 +1647,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Michael Kuennen |
+| Drums | Billy Miller, Perry Cavari |
+| Guitar | Ed Hamilton |
+| Keyboard | Lawrence Goldberg, Matthew Antonio Perri |
+| Percussion | Bill Hayes |
+| Reeds | Edward Joffe, Ronald Jannelli, Tom Christensen, Tom Murray |
+| Trombone | Jeffrey Nelson, Steve Armour |
+| Trumpet | Brian O'Flaherty, David Stahl, Glenn Drewes, Jeremy Miloszewicz |
 | bass | Michael Kuennen |
 | drums | Billy Miller |
 | guitar | Ed Hamilton |
@@ -1156,6 +1668,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| American Premiere Produced at | Center Theatre Group |
+| Assistant Dance Captain | Jay Douglas |
+| Book | Bob Martin, Don McKellar |
+| By Special Arrangement with | Paul Mack |
+| Dance Captain | Angela Pupello, Jay Douglas, Linda Romoff |
+| Lyrics | Greg Morrison, Lisa Lambert |
+| Music | Greg Morrison, Lisa Lambert |
+| Music Copying | Anixter Rice Music Services |
+| Music Preparation | Hotstave, Ltd. |
+| Musical Coordinator | John Miller |
+| Photographer | Joan Marcus |
+| Production Supervisor | Brian Lynch, Chris Kluth |
+| Synthesizer Programmer | Jim Abbott |
 | assistant dance captain | Jay Douglas |
 | bookwriter | Don McKellar |
 | dance captain | Angela Pupello |
@@ -1222,12 +1747,9 @@ In Janet's room, Janet is having doubts about whether Robert really loves her, a
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

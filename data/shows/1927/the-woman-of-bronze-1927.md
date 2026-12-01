@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-06-15"
-  closing: null
+  closing: "1927-07-01"
 counts:
   previews: null
   performances: 30
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyric Theatre (Broadway)"
+    - name: "Lyric Theatre"
       city: "New York"
       start: "1927-06-15"
-      end: null
+      end: "1927-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Papa Bonelli"
+      performer: "Charles Palazzi"
+      person_id: "16820"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +171,15 @@ people:
       role: "director (staging)"
       name: "Cecil Owen"
       person_id: "15609"
+    - department: "direction"
+      role: "Staging"
+      name: "Cecil Owen"
+      person_id: "15609"
   producers:
     - role: "producer"
+      name: "Murray Phillips"
+      person_id: "83055"
+    - role: "Producer"
       name: "Murray Phillips"
       person_id: "83055"
   crew: []
@@ -203,7 +217,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -229,7 +242,7 @@ sources:
 
 # The Woman of Bronze
 
-*Revival play · opened 15 June 1927 at the Lyric Theatre (Broadway), New York*
+*Revival play · opened 15 June 1927 at the Lyric Theatre, New York*
 
 ## Summary
 
@@ -241,12 +254,13 @@ The Woman of Bronze is a 1923 American silent drama film directed by King Vidor 
 | --- | --- |
 | Opened | 1927-06-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-07-01 |
 | Performances | 30 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyric Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyric Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -267,6 +281,7 @@ No pre-Broadway engagement recorded.
 | Maude Randall | Lucille Morrison |
 | Mrs. Douglas Graham | Harriet Sterling |
 | Mrs. Randall | Virginia Chauvenet |
+| Papa Bonelli | Charles Palazzi |
 | Papa Bonelli | M Charles Palazzi |
 | Patrick Griggs | Ralph Morgan |
 | Reginald Morton | Clarence Derwent |
@@ -281,6 +296,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -289,6 +308,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Cecil Owen |
 | director (staging) | Cecil Owen |
 
 ## Design
@@ -299,6 +319,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Murray Phillips |
 | producer | Murray Phillips |
 
 ## Stage Crew
@@ -313,6 +334,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Paul Kester |
+| Writer | Eugene Delard, Henry Kistemaeckers |
 | playwright | Paul Kester |
 
 ## Box Office
@@ -333,7 +356,6 @@ Vivian, a long-suffering wife, endures her artist husband’s infidelity with Sy
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

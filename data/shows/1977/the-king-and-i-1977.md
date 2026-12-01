@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-04-12"
   opening: "1977-05-02"
   closing: "1978-12-30"
 counts:
-  previews: null
+  previews: 24
   performances: 695
   intermissions: 1
 runtime_minutes: null
@@ -409,7 +409,323 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Angela Lansbury"
+      person_id: "4963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The King of Siam"
+      performer: "Yul Brynner"
+      person_id: "112343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Kermoyan"
+      person_id: "78847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jae Woo Lee"
+      person_id: "51063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thor Fields"
+      person_id: "104842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex Winter"
+      person_id: "pbp-alexwinter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Narrator; Tuptim"
+      performer: "June Angela"
+      person_id: "61376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Randolph Walker"
+      person_id: "pbp-randolphwalker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eliza; Ensemble"
+      performer: "Susan Kikuchi"
+      person_id: "102120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Royal Dancer"
+      performer: "Simeon Den"
+      person_id: "100259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Connie Lam"
+      person_id: "19454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clark Huang"
+      person_id: "18713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Royal Dancer"
+      performer: "Hope Sogawa"
+      person_id: "47255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Su Applegate"
+      person_id: "101893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Princess Yaowlak"
+      performer: "Julie Woo"
+      person_id: "61257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Royal Dancer"
+      performer: "Libby Rhodes"
+      person_id: "67149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Topsy"
+      performer: "Lei Lynne Doo"
+      person_id: "65790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Uncle Thomas"
+      performer: "Jessica Chao"
+      person_id: "55152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Royal Dancer"
+      performer: "Cecile Santos"
+      person_id: "15654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Siu"
+      person_id: "87991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Royal Dancer"
+      performer: "Patricia K Thomas"
+      person_id: "87020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Propman; The Interpreter"
+      performer: "Jae Woo Lee"
+      person_id: "51063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Royal Dancer"
+      performer: "Sydney Smith"
+      person_id: "102578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Royal Dancer"
+      performer: "Faye Fujisaki Mar"
+      person_id: "33552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Little Eva"
+      performer: "Dale Harimoto"
+      person_id: "20519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Royal Dancer"
+      performer: "Barrett Hong"
+      person_id: "8493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevan Weber"
+      person_id: "63576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Propman"
+      performer: "Kaipo Daniels"
+      person_id: "61697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Propman"
+      performer: "Robert Vega"
+      person_id: "94928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Ann Teng"
+      person_id: "75554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marianne Tatum"
+      person_id: "73293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Royal Dancer"
+      performer: "Ric Ornellas"
+      person_id: "92404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Royal Dancer"
+      performer: "Chandra Tanna"
+      person_id: "15806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; King Simon"
+      performer: "Rebecca West"
+      person_id: "91911"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The King of Siam"
+      performer: "Michael Kermoyan"
+      person_id: "78847"
+      covers: null
+      start: null
+      end: null
+    - character: "Angel"
+      performer: "Faye Fujisaki Mar"
+      person_id: "33552"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Leonowens"
+      performer: "Marianne Tatum"
+      person_id: "73293"
+      covers: null
+      start: null
+      end: null
+    - character: "King Simon"
+      performer: "Patricia K Thomas"
+      person_id: "87020"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Thiang"
+      performer: "Sumiko Murashima"
+      person_id: "101982"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Eva"
+      performer: "Dale Harimoto"
+      person_id: "20519"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis Leonowens"
+      performer: "Tim Waldrip"
+      person_id: "105007"
+      covers: null
+      start: null
+      end: null
+    - character: "Lun Tha"
+      performer: "Robert Vega"
+      person_id: "94928"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Chulalongkorn"
+      performer: "Ivan Ho"
+      person_id: "49111"
+      covers: null
+      start: null
+      end: null
+    - character: "The Kralahome"
+      performer: "Jae Woo Lee"
+      person_id: "51063"
+      covers: null
+      start: null
+      end: null
+    - character: "Topsy"
+      performer: "Libby Rhodes"
+      person_id: "67149"
+      covers: null
+      start: null
+      end: null
+    - character: "Tuptim"
+      performer: "Pamela Kalt"
+      person_id: "86650"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Thomas"
+      performer: "Hope Sogawa"
+      person_id: "47255"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -433,8 +749,24 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Lesko"
+      person_id: "57977"
     - department: "direction"
       role: "choreographer (original choreography)"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Director of Entire Production"
+      name: "Yuriko"
+      person_id: "pbp-yuriko"
+    - department: "direction"
+      role: "Original choreography"
       name: "Jerome Robbins"
       person_id: "54836"
     - department: "design"
@@ -453,11 +785,29 @@ people:
       role: "hair designer"
       name: "Werner Sherer"
       person_id: "109731"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Hair Design"
+      name: "Werner Sherer"
+      person_id: "109731"
   producers:
     - role: "associate producer"
       name: "Fred Walker"
       person_id: "36696"
     - role: "producer"
+      name: "Lee Guber"
+      person_id: "65622"
+    - role: "Producer"
+      name: "Shelly Gross"
+      person_id: "99733"
+    - role: "Producer"
       name: "Lee Guber"
       person_id: "65622"
   crew:
@@ -467,8 +817,63 @@ people:
     - role: "stage manager"
       name: "Thomas J Rees"
       person_id: "104564"
+    - role: "Stage Manager"
+      name: "Thomas J Rees"
+      person_id: "104564"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jeanne Ruddy"
+      person_id: "pbp-jeanneruddy"
+      character: "Amazon"
+    - role: "Replacement Performer"
+      name: "Gusti Bogard"
+      person_id: "pbp-gustibogard"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Henry Yu"
+      person_id: "pbp-henryyu"
+      character: "Priest; Slave"
+    - role: "Replacement Performer"
+      name: "Diana Chan"
+      person_id: "pbp-dianachan"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Jodrell Dimaculangan"
+      person_id: "pbp-jodrelldimaculangan"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Jonathon Chin"
+      person_id: "pbp-jonathonchin"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Julian Hsiang"
+      person_id: "pbp-julianhsiang"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Susana Chan"
+      person_id: "pbp-susanachan"
+      character: "Royal Child"
+    - role: "Replacement Performer"
+      name: "Roger Campo"
+      person_id: "95362"
+      character: "Royal Child; Prince Chulalongkorn"
+    - role: "Replacement Performer"
+      name: "Diane Lam"
+      person_id: "23390"
+      character: "Royal Dancer; Royal Wife; Eliza"
+    - role: "Replacement Performer"
+      name: "Freda Foh Shen"
+      person_id: "36728"
+      character: "Royal Dancer; Royal Wife; Tuptim"
+    - role: "Replacement Performer"
+      name: "Chandra Tanna"
+      person_id: "15806"
+      character: "Simon of Legree"
+    - role: "Replacement Performer"
+      name: "Jason Scott"
+      person_id: "pbp-jasonscott"
+      character: "Swing; Louis Leonowens"
 box_office:
   source: null
   first_week: null
@@ -498,11 +903,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -537,7 +939,8 @@ In 1950, theatrical attorney Fanny Holtzmann was looking for a part for her clie
 | Field | Value |
 | --- | --- |
 | Opened | 1977-05-02 |
-| Previewed from | — |
+| Previewed from | 1977-04-12 |
+| Previews | 24 |
 | Closed | 1978-12-30 |
 | Performances | 695 |
 | Intermissions | 1 |
@@ -558,23 +961,50 @@ No pre-Broadway engagement recorded.
 | Anna Leonowens | Margot Moser |
 | Captain Orton | Larry Swansen |
 | Eliza (ballet) | Susan Kikuchi |
+| Eliza; Ensemble | Susan Kikuchi |
+| Ensemble | Su Applegate |
 | Ensemble | Sumiko Murashima |
 | Ensemble | Sydney Smith |
 | Ensemble | Tim Waldrip |
 | Ensemble | Chandra Tanna |
+| Ensemble | Clark Huang |
+| Ensemble | Connie Lam |
 | Ensemble | Ivan Ho |
 | Ensemble | Jennifer Lam |
 | Ensemble | Annie Lam |
 | Ensemble | Julie Woo |
+| Ensemble | Kevan Weber |
 | Ensemble | Kym Weber |
 | Ensemble | Lei Lynne Doo |
+| Ensemble | Marianne Tatum |
+| Ensemble | Mary Ann Teng |
 | Ensemble | Pamela Kalt |
 | Ensemble | Patricia K Thomas |
+| Ensemble | Paul Siu |
+| Ensemble; King Simon | Rebecca West |
+| Ensemble; Little Eva | Dale Harimoto |
+| Ensemble; Princess Yaowlak | Julie Woo |
+| Ensemble; Propman | Kaipo Daniels |
+| Ensemble; Propman | Robert Vega |
+| Ensemble; Propman; The Interpreter | Jae Woo Lee |
+| Ensemble; Royal Dancer | Simeon Den |
+| Ensemble; Royal Dancer | Sydney Smith |
+| Ensemble; Royal Dancer | Cecile Santos |
+| Ensemble; Royal Dancer | Chandra Tanna |
+| Ensemble; Royal Dancer | Faye Fujisaki Mar |
+| Ensemble; Royal Dancer | Hope Sogawa |
+| Ensemble; Royal Dancer | Libby Rhodes |
+| Ensemble; Royal Dancer | Barrett Hong |
+| Ensemble; Royal Dancer | Patricia K Thomas |
+| Ensemble; Royal Dancer | Ric Ornellas |
+| Ensemble; Topsy | Lei Lynne Doo |
+| Ensemble; Uncle Thomas | Jessica Chao |
 | Lady Thiang | Hye Young Choi |
 | Little Eva (ballet) | Diane Lam |
 | Louis Leonowens | Alan Amick |
 | Lun Tha | Martin Vidnovic |
 | Narrator (ballet) | June Angela |
+| Narrator; Tuptim | June Angela |
 | Nurses/Amazons | "ii" Sydney Smith |
 | Nurses/Amazons | Marianne Tatum |
 | Nurses/Amazons | Rebecca West |
@@ -606,18 +1036,59 @@ No pre-Broadway engagement recorded.
 | Swing Dancer | Alis Elaine Anderson |
 | The Interpreter | Jae Woo Lee |
 | The King | Yul Brynner |
+| The King of Siam | Yul Brynner |
 | The Kralahome | Michael Kermoyan |
+| Unnamed role | Thor Fields |
+| Unnamed role | Angela Lansbury |
+| Unnamed role | Jae Woo Lee |
+| Unnamed role | Michael Kermoyan |
+| Unnamed role | Alex Winter |
+| Unnamed role | Randolph Walker |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angel | Faye Fujisaki Mar | Understudy/Swing |
+| Anna Leonowens | Marianne Tatum | Understudy/Swing |
+| King Simon | Patricia K Thomas | Understudy/Swing |
+| Lady Thiang | Sumiko Murashima | Understudy/Swing |
+| Little Eva | Dale Harimoto | Understudy/Swing |
+| Louis Leonowens | Tim Waldrip | Understudy/Swing |
+| Lun Tha | Robert Vega | Understudy/Swing |
+| Prince Chulalongkorn | Ivan Ho | Understudy/Swing |
+| The King of Siam | Michael Kermoyan | Understudy/Swing |
+| The Kralahome | Jae Woo Lee | Understudy/Swing |
+| Topsy | Libby Rhodes | Understudy/Swing |
+| Tuptim | Pamela Kalt | Understudy/Swing |
+| Uncle Thomas | Hope Sogawa | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amazon | Jeanne Ruddy | Replacement Performer |
+| Performer | Gusti Bogard | Replacement Performer |
+| Priest; Slave | Henry Yu | Replacement Performer |
+| Royal Child | Diana Chan | Replacement Performer |
+| Royal Child | Jodrell Dimaculangan | Replacement Performer |
+| Royal Child | Jonathon Chin | Replacement Performer |
+| Royal Child | Julian Hsiang | Replacement Performer |
+| Royal Child | Susana Chan | Replacement Performer |
+| Royal Child; Prince Chulalongkorn | Roger Campo | Replacement Performer |
+| Royal Dancer; Royal Wife; Eliza | Diane Lam | Replacement Performer |
+| Royal Dancer; Royal Wife; Tuptim | Freda Foh Shen | Replacement Performer |
+| Simon of Legree | Chandra Tanna | Replacement Performer |
+| Swing; Louis Leonowens | Jason Scott | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | John Lesko |
+| Musical Supervisor | Milton Rosenstock |
 | assistant conductor | Fred Manzella |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
@@ -628,12 +1099,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director of Entire Production | Yuriko |
+| Original choreography | Jerome Robbins |
 | choreographer (original choreography) | Jerome Robbins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stanley Simmons |
+| Hair Design | Werner Sherer |
+| Scenic Design | Peter Wolf |
 | costume designer | Stanley Simmons |
 | hair designer | Werner Sherer |
 | lighting designer | Thomas Skelton |
@@ -643,6 +1119,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino |
+| General Press Representative | Joshua Ellis, Milly Schoenbaum |
+| Producer | Lee Guber, Shelly Gross |
 | advertising | Matthew Serino |
 | associate producer | Fred Walker |
 | casting | TNI Casting |
@@ -655,6 +1134,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Thomas J Rees |
 | production stage manager | Ed Preston |
 | stage manager | Thomas J Rees |
 
@@ -666,6 +1146,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on original designs | Irene Sharaff |
+| Book | Oscar Hammerstein II |
+| Dance Captain | Susan Kikuchi |
+| Lyrics | Oscar Hammerstein II |
+| Manager | Robb Lady |
+| Music | Richard Rodgers |
+| Source Material | Margaret Landon |
+| Technical Supervisor | Mitch Miller |
 | costumes (original designs) | Irene Sharaff |
 | dance captain | Susan Kikuchi |
 | source material (based on novel) | Margaret Landon |
@@ -695,15 +1183,13 @@ In her room, Anna replays the confrontation in her mind, her anger building ("Sh
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

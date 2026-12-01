@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1967-08-28"
       end: "1967-10-07"
@@ -52,12 +52,25 @@ people:
       role: "musical director"
       name: "Colin Romoff"
       person_id: "19336"
+    - department: "music"
+      role: "Musical Director"
+      name: "Colin Romoff"
+      person_id: "19336"
   producers:
     - role: "producer"
       name: "Hackett Productions"
       person_id: "42835"
+    - role: "Producer"
+      name: "Hackett Productions"
+      person_id: "42835"
+    - role: "Producer"
+      name: "Fisher Productions"
+      person_id: "pbp-fisherproductions"
   crew:
     - role: "production stage manager"
+      name: "Bunny Fisher"
+      person_id: "13469"
+    - role: "Production Stage Manager"
       name: "Bunny Fisher"
       person_id: "13469"
   orchestra: []
@@ -115,7 +128,7 @@ sources:
 
 # Eddie Fisher and Buddy Hackett at the Palace
 
-*Original production · opened 28 August 1967 at the Palace Theatre (Broadway), New York*
+*Original production · opened 28 August 1967 at the Palace Theatre, New York*
 
 ## Run
 
@@ -123,11 +136,12 @@ sources:
 | --- | --- |
 | Opened | 1967-08-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1967-10-07 |
 | Performances | 42 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -147,10 +161,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Colin Romoff |
 | musical director | Colin Romoff |
 
 ## Direction and Choreography
@@ -165,12 +184,14 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Fisher Productions, Hackett Productions |
 | producer | Hackett Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bunny Fisher |
 | production stage manager | Bunny Fisher |
 
 ## Orchestra

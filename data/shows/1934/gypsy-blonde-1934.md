@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyric Theatre (Broadway)"
+    - name: "Lyric Theatre"
       city: "New York"
       start: "1934-06-25"
       end: "1934-07-14"
@@ -289,6 +289,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singer"
+      performer: "Elizabeth Kerr"
+      person_id: "29643"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -305,6 +312,10 @@ people:
       role: "composer"
       name: "Michael Balfe"
       person_id: "78438"
+    - department: "music"
+      role: "Musical Director"
+      name: "Fred Hoff"
+      person_id: "36452"
     - department: "direction"
       role: "director (staging)"
       name: "Dmitri Ostrov"
@@ -313,11 +324,30 @@ people:
       role: "choreographer"
       name: "Vaughn Godfrey"
       person_id: "106761"
+    - department: "direction"
+      role: "Staging"
+      name: "Dmitri Ostrov"
+      person_id: "23673"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Vaughn Godfrey"
+      person_id: "106761"
     - department: "design"
       role: "scenic designer"
       name: "Karl Amend"
       person_id: "61876"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eaves Costume Company"
+      person_id: "26502"
+  producers:
+    - role: "Producer"
+      name: "Dmitri Ostrov"
+      person_id: "23673"
   crew: []
   orchestra: []
   replacements: []
@@ -375,7 +405,7 @@ sources:
 
 # Gypsy Blonde
 
-*Original musical · opened 25 June 1934 at the Lyric Theatre (Broadway), New York*
+*Original musical · opened 25 June 1934 at the Lyric Theatre, New York*
 
 ## Run
 
@@ -383,11 +413,12 @@ sources:
 | --- | --- |
 | Opened | 1934-06-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-07-14 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyric Theatre (Broadway), New York |
+| Broadway theatre | Lyric Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -427,6 +458,7 @@ No pre-Broadway engagement recorded.
 | Singer | Virginia Vallance |
 | Singer | Beulah Blake |
 | Singer | Elizabeth Kerr |
+| Singer | Elizabeth Kerr |
 | Singer | Evelyn Wycoff |
 | Singer | Helen Barricklow |
 | Singer | Lotti Tilsen |
@@ -442,10 +474,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Fred Hoff |
 | composer | Michael Balfe |
 | lyricist | Frank Gabrielson |
 | musical director | Fred Hoff |
@@ -454,6 +491,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Vaughn Godfrey |
+| Staging | Dmitri Ostrov |
 | choreographer | Vaughn Godfrey |
 | director (staging) | Dmitri Ostrov |
 
@@ -461,11 +500,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Eaves Costume Company |
+| Scenic Designer | Karl O Amend |
 | scenic designer | Karl Amend |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Dmitri Ostrov |
 
 ## Stage Crew
 
@@ -479,6 +522,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Bohemian Girl" | Alfred Bunn |
+| Book | Kenneth Johns |
+| Featured Songs | Ernesto Lecuona, Paul J. Girlando, Victor Herbert |
+| Featured Songs with Lyrics | Rida Johnson Young |
+| Lyrics | Frank Gabrielson |
+| Music | Michael Balfe |
 | bookwriter | Kenneth Johns |
 
 ## Box Office

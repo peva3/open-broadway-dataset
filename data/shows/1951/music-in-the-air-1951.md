@@ -359,7 +359,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Priest"
+      performer: "Warren Galjour"
+      person_id: "109505"
+      covers: null
+      start: null
+      end: null
+    - character: "Lilli"
+      performer: "Julie Kelety"
+      person_id: "61202"
+      covers: null
+      start: null
+      end: null
+    - character: "Karl Reder"
+      performer: "John M King"
+      person_id: "58020"
+      covers: null
+      start: null
+      end: null
+    - character: "Marthe"
+      performer: "Rosemary Kuhlmann"
+      person_id: "96288"
+      covers: null
+      start: null
+      end: null
+    - character: "Sieglinde Lessing"
+      performer: "Grace Olsen"
+      person_id: "41652"
+      covers: null
+      start: null
+      end: null
+    - character: "Frieda Hatzfeld"
+      performer: "Terry Saunders"
+      person_id: "103582"
+      covers: null
+      start: null
+      end: null
+    - character: "Bruno Mahler"
+      performer: "Milton Watson"
+      person_id: "80158"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -367,12 +409,27 @@ people:
       role: "bookwriter/lyricist"
       name: "Oscar Hammerstein II"
       person_id: "86224"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice Levine"
+      person_id: "77183"
+    - department: "direction"
+      role: "Director"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "design"
       role: "lighting designer"
       name: "Charles Elson"
       person_id: "16252"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer"
+      name: "Reginald Hammerstein"
+      person_id: "92043"
+    - role: "Producer"
       name: "Reginald Hammerstein"
       person_id: "92043"
   crew:
@@ -383,6 +440,15 @@ people:
       name: "Paul Shiers"
       person_id: "87982"
     - role: "stage manager"
+      name: "Walter Russell"
+      person_id: "109292"
+    - role: "Assistant Stage Manager"
+      name: "John M King"
+      person_id: "58020"
+    - role: "General Stage Manager"
+      name: "Paul Shiers"
+      person_id: "87982"
+    - role: "Stage Manager"
       name: "Walter Russell"
       person_id: "109292"
   orchestra: []
@@ -416,11 +482,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -455,6 +519,7 @@ Music in the Air is a musical written by Oscar Hammerstein II (lyrics and book) 
 | --- | --- |
 | Opened | 1951-10-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-11-24 |
 | Performances | 56 |
 | Intermissions | 1 |
@@ -522,28 +587,47 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bruno Mahler | Milton Watson | Understudy/Swing |
+| Frieda Hatzfeld | Terry Saunders | Understudy/Swing |
+| Karl Reder | John M King | Understudy/Swing |
+| Lilli | Julie Kelety | Understudy/Swing |
+| Marthe | Rosemary Kuhlmann | Understudy/Swing |
+| Priest | Warren Galjour | Understudy/Swing |
+| Sieglinde Lessing | Grace Olsen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Maurice Levine |
 | bookwriter/lyricist | Oscar Hammerstein II |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Oscar Hammerstein II |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Charles Elson |
 | lighting designer | Charles Elson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Rube Bernstein |
+| Press Representative | John L Toohey, Michel Mok |
+| Producer | Reginald Hammerstein |
 | company manager | Rube Bernstein |
 | press representative | John L Toohey |
 | producer | Reginald Hammerstein |
@@ -552,6 +636,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John M King |
+| General Stage Manager | Paul Shiers |
+| Stage Manager | Walter Russell |
 | assistant stage manager | James Hammerstein |
 | general stage manager | Paul Shiers |
 | stage manager | Walter Russell |
@@ -564,6 +651,40 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Anna | Norah Howard |
+| Barmaid | Biruta Ramoska |
+| Book | Oscar Hammerstein II |
+| Bruno Mahler | Dennis King |
+| Burgomaster | Hal Frye |
+| Child | Charles Saari, Georgianna Catal, Mary Hoyer, Marybeth Fitzpatrick, Richard Case |
+| Dr. Walter Lessing | Charles Winninger |
+| Ernst Weber | Conrad Nagel |
+| Frau Moeller | Susan Steell |
+| Frau Schreimann | Jean Ellsperman |
+| Frieda Hatzfeld | Jane Pickens |
+| Herman | Richard Case |
+| Karl Reder | Mitchell Gregg |
+| Kirschner | Richard S Bishop |
+| Lawyer Baum | Gordon Alexander |
+| Lilli | Muriel O'Malley |
+| Lyrics | Oscar Hammerstein II |
+| Man/Walking Club | Carlo Corelli, Charles Dunn, Donald Thrall, Fred Rivett, Frederick Olsson, Gordon Alexander, James Beni, John M King, Robert Baird, Robert Busch, Robert Gilson, Walter Born, Warren Galjour, William Krach |
+| Marthe | Terry Saunders |
+| Mrs. Pflugfelder | Julie Kelety |
+| Music | Jerome Kern |
+| Pfugfelder | Walter Born |
+| Porter | James Beni |
+| Priest | Milton Watson |
+| Production Design | Lemuel Ayers |
+| Schmidt | Carlo Corelli |
+| Sieglinde Lessing | Lillian Murphy |
+| Sophie | Julie Kelety |
+| Tila | Marybeth Fitzpatrick |
+| Uppmann | Guy Spaull |
+| Waiter | John M King |
+| Willi | James Beni |
+| Woman | Biruta Ramoska, Grace Olsen, Helen Stanton, Jean Ellsperman, Joan Keenan, Julie Kelety, Madelaine Chambers, Marjorie Samsel, Rosemary Kuhlmann, Shelia Mathews, Susan Steell |
+| Zoo Attendant | Waldorf |
 | assistant to mr. ayers | Forrest Thayer |
 | book revisions | Oscar Hammerstein II |
 | production | Lemuel Ayers |
@@ -590,14 +711,13 @@ Frieda meanwhile has returned to take up the leading role and is an overwhelming
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

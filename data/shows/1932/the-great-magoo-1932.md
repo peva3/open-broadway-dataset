@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-12-02"
-  closing: null
+  closing: "1932-12-10"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1932-12-02"
-      end: null
+      end: "1932-12-10"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dowager; La Sylphe"
+      performer: "Violet Barney"
+      person_id: "107621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fatima Twin; Rathskeller Girl"
+      performer: "Evelyn Gaile"
+      person_id: "32880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fatima Twin; Rathskeller Girl"
+      performer: "Mildred Stansill"
+      person_id: "79890"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,11 +283,22 @@ people:
       role: "director (staging)"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Hermann Rosse"
       person_id: "46866"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hermann Rosse"
+      person_id: "46866"
+  producers:
+    - role: "Producer"
+      name: "Billy Rose"
+      person_id: "pbp-billyrose"
   crew: []
   orchestra: []
   replacements: []
@@ -302,7 +334,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -345,12 +376,13 @@ The play was filmed as Shoot the Works in 1934, directed by Wesley Ruggles and s
 | --- | --- |
 | Opened | 1932-12-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-12-10 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -361,8 +393,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Dowager | Violet Barney |
+| Dowager; La Sylphe | Violet Barney |
 | Dummy Nolan | Joe Ploski |
 | Fatima Twin | Evelyn Gaile |
+| Fatima Twin; Rathskeller Girl | Evelyn Gaile |
+| Fatima Twin; Rathskeller Girl | Mildred Stansill |
 | Gypsy Dancer | Della Lorraine |
 | Hanratty | Percy Kilbride |
 | Harry Aarons | Joseph Greenwald |
@@ -399,6 +434,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -407,17 +446,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Hermann Rosse |
 | scenic designer | Hermann Rosse |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Billy Rose |
 
 ## Stage Crew
 
@@ -431,6 +474,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ben Hecht, Gene Fowler |
 | playwright | Ben Hecht |
 
 ## Box Office
@@ -451,7 +495,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

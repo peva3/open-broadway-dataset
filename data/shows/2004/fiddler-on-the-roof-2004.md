@@ -10,11 +10,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-01-23"
   opening: "2004-02-26"
   closing: "2006-01-08"
 counts:
-  previews: null
+  previews: 36
   performances: 781
   intermissions: 1
 runtime_minutes: null
@@ -332,7 +332,329 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Harvey Fierstein"
+      person_id: "44564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lori Wilner"
+      person_id: "68659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrea Martin"
+      person_id: "4593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rosie O'Donnell"
+      person_id: "96335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Barrie"
+      person_id: "8126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Poe"
+      person_id: "93046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Heusinger"
+      person_id: "87197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Matthew Smith"
+      person_id: "89325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Therriault"
+      person_id: "pbp-michaeltherriault"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Cardona"
+      person_id: "pbp-christophercardona"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betsy Hogg"
+      person_id: "10392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hannah DelMonte"
+      person_id: "pbp-hannahdelmonte"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer; Mendel"
+      performer: "Chris Ghelfi"
+      person_id: "17709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laura Shoop"
+      person_id: "65010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Neal Benari"
+      person_id: "84002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alison Walla"
+      person_id: "3614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kristin Carbone"
+      person_id: "64150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Anthony Stewart"
+      person_id: "87426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russian Dancer; Vladek"
+      performer: "Ward Billeisen"
+      person_id: "109428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer; Yitzuk"
+      performer: "Randy Bobish"
+      person_id: "91352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer; Yussel"
+      performer: "Enrique Brown"
+      person_id: "31061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fruma Sarah; Rivka"
+      performer: "Joy Hermalyn"
+      person_id: "60449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russian Dancer; Vladimir"
+      performer: "Keith Kühl"
+      person_id: "62993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer; Label"
+      performer: "Jeff Lewis"
+      person_id: "54196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris; Russian Dancer"
+      performer: "Craig Ramsay"
+      person_id: "19987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russian Dancer; Sasha"
+      performer: "Jonathan Sharp"
+      person_id: "59196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandma Tzeitel; Surcha"
+      performer: "Haviland Stillwell"
+      person_id: "44664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottle Dancer; Shloime"
+      performer: "Francis Toumbakaris"
+      person_id: "35091"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Fruma-Sarah; Grandma Tzeitel; Tzeitel"
+      performer: "Gina Lamparella"
+      person_id: "40590"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Avram; Mendel"
+      performer: "Roger Rosen"
+      person_id: "95457"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Gustavo Wons"
+      person_id: "42296"
+      covers: null
+      start: null
+      end: null
+    - character: "Lazar Wolf; Tevye"
+      performer: "Philip Hoffman"
+      person_id: "89746"
+      covers: null
+      start: null
+      end: null
+    - character: "Constable; Lazar Wolf; Tevye"
+      performer: "Mark Lotito"
+      person_id: "74713"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde; Yente"
+      performer: "Barbara Tirrell"
+      person_id: "8401"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde"
+      performer: "Marsha Waterbury"
+      person_id: "74962"
+      covers: null
+      start: null
+      end: null
+    - character: "Yente"
+      performer: "Joy Hermalyn"
+      person_id: "60449"
+      covers: null
+      start: null
+      end: null
+    - character: "Hodel; Tzeitel"
+      performer: "Rita Harvey"
+      person_id: "93482"
+      covers: null
+      start: null
+      end: null
+    - character: "Bielke; Hodel; Shprintze"
+      performer: "Haviland Stillwell"
+      person_id: "44664"
+      covers: null
+      start: null
+      end: null
+    - character: "Bielke; Chava; Shprintze"
+      performer: "Melissa Bohon"
+      person_id: "78090"
+      covers: null
+      start: null
+      end: null
+    - character: "Chava"
+      performer: "Lea Michele"
+      person_id: "65474"
+      covers: null
+      start: null
+      end: null
+    - character: "Motel"
+      performer: "Jeff Lewis"
+      person_id: "54196"
+      covers: null
+      start: null
+      end: null
+    - character: "Motel; Perchik; The Fiddler"
+      performer: "David Rossmer"
+      person_id: "22217"
+      covers: null
+      start: null
+      end: null
+    - character: "Mendel; Perchik"
+      performer: "Randy Bobish"
+      person_id: "91352"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka"
+      performer: "Ward Billeisen"
+      person_id: "109428"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka"
+      performer: "Jonathan Sharp"
+      person_id: "59196"
+      covers: null
+      start: null
+      end: null
+    - character: "Constable; Mordcha; Rabbi"
+      performer: "Bruce Winant"
+      person_id: "13268"
+      covers: null
+      start: null
+      end: null
+    - character: "The Fiddler"
+      performer: "Antoine Silverman"
+      person_id: "6293"
+      covers: null
+      start: null
+      end: null
+    - character: "Avram; Mordcha; Rabbi"
+      performer: "Thomas Titone"
+      person_id: "104774"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy"
+      performer: "Sean Curley"
+      person_id: "99122"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -360,6 +682,30 @@ people:
       role: "lyricist"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Conductor"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Charles duChateau"
+      person_id: "17185"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Kevin Stites"
+      person_id: "63724"
     - department: "direction"
       role: "director"
       name: "David Leveaux"
@@ -372,6 +718,30 @@ people:
       role: "choreographer (musical staging)"
       name: "Jonathan Butterell"
       person_id: "59109"
+    - department: "direction"
+      role: "Director"
+      name: "David Leveaux"
+      person_id: "21986"
+    - department: "direction"
+      role: "Choreographer/Original Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Jonathan Butterell"
+      person_id: "59109"
+    - department: "direction"
+      role: "Associate Musical Staging"
+      name: "Gustavo Zajac"
+      person_id: "42297"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Eli Gonda"
+      person_id: "29296"
+    - department: "direction"
+      role: "Choreographic Consultant"
+      name: "Newton Cole"
+      person_id: "84499"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -424,10 +794,106 @@ people:
       role: "costume designer"
       name: "Vicki Mortimer"
       person_id: "107102"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Costume Design"
+      name: "Vicki Mortimer"
+      person_id: "107102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "First Assistant Scenic Designer"
+      name: "Dawn Robyn Petrilk"
+      person_id: "pbp-dawnrobynpetrilk"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "John Deegan"
+      person_id: "pbp-johndeegan"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Amy Smith"
+      person_id: "4437"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Lynette Mauro"
+      person_id: "70399"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Clark"
+      person_id: "4171"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Charles Pennebaker"
+      person_id: "16828"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Anne McMills"
+      person_id: "5871"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
   producers:
     - role: "producer"
       name: "James L Nederlander"
       person_id: "51770"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Producer"
+      name: "Harbor Entertainment"
+      person_id: "pbp-harborentertainment"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Lawrence Horowitz"
+      person_id: "pbp-lawrencehorowitz"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Original Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "production stage manager"
       name: "David John O'Brien"
@@ -441,6 +907,18 @@ people:
     - role: "assistant stage manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "Production Stage Manager"
+      name: "David O'Brien"
+      person_id: "22110"
+    - role: "Stage Manager"
+      name: "Jenny Dewar"
+      person_id: "54645"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+    - role: "Assistant Stage Manager"
+      name: "Jon Krause"
+      person_id: "59039"
   orchestra:
     - instrument: "trombone/euphonium"
       performer: "Ben Harrington"
@@ -502,7 +980,231 @@ people:
       performer: "Timothy Schadt"
       person_id: "105097"
       chair: null
-  replacements: []
+    - instrument: "Cello"
+      performer: "Charles duChateau"
+      person_id: "17185"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Onstage Clarinet Solo"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Clarinet/Flute"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Accordion/Celeste"
+      performer: "Elaine Lord"
+      person_id: "28901"
+      chair: null
+    - instrument: "Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Marc Goldberg"
+      person_id: "72001"
+      chair: null
+    - instrument: "Cello"
+      performer: "Peter Sachon"
+      person_id: "89408"
+      chair: null
+    - instrument: "Clarinet/Flute"
+      performer: "Martha Hyde"
+      person_id: "pbp-marthahyde"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Billy Miller"
+      person_id: "11581"
+      chair: null
+    - instrument: "Flute"
+      performer: "Brian Miller"
+      person_id: "12914"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Lawrence DiBello"
+      person_id: "65282"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Peter Schoettler"
+      person_id: "89423"
+      chair: null
+    - instrument: "Guitar/Mandolin/Lute"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Matt Dine"
+      person_id: "pbp-mattdine"
+      chair: null
+    - instrument: "Trombone/Euphonium"
+      performer: "Lisa Albrecht"
+      person_id: "pbp-lisaalbrecht"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Timothy Schadt"
+      person_id: "105097"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Joseph Reardon"
+      person_id: "59951"
+      chair: null
+    - instrument: "Viola"
+      performer: "Debra Shufelt Dine"
+      person_id: "22746"
+      chair: null
+    - instrument: "Viola"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Violin"
+      performer: "Heidi Stubner"
+      person_id: "44936"
+      chair: null
+    - instrument: "Violin"
+      performer: "Conrad Harris"
+      person_id: "19497"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Violin"
+      performer: "Antoine Silverman"
+      person_id: "6293"
+      chair: null
+    - instrument: "Onstage Clarinet Solo"
+      performer: "Jonathan Levine"
+      person_id: "59160"
+      chair: null
+    - instrument: "Clarinet/Flute"
+      performer: "Jonathan Levine"
+      person_id: "59160"
+      chair: null
+    - instrument: "Trombone/Euphonium"
+      performer: "Ben Harrington"
+      person_id: "9204"
+      chair: null
+    - instrument: "Violin"
+      performer: "Entcho Todorov"
+      person_id: "31068"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Anne Letscher"
+      person_id: "pbp-anneletscher"
+      character: "Anya"
+    - role: "Replacement Performer"
+      name: "Jennifer Babiak"
+      person_id: "pbp-jenniferbabiak"
+      character: "Anya; Bielke; Chava; Shprintze"
+    - role: "Replacement Performer"
+      name: "Randy Bobish"
+      person_id: "91352"
+      character: "Avram"
+    - role: "Replacement Performer"
+      name: "Shane Braddock"
+      person_id: "99472"
+      character: "Boris; Fyedka"
+    - role: "Replacement Performer"
+      name: "Robert Wersinger"
+      person_id: "94984"
+      character: "Bottle Dancer; Yussel; Fyedka"
+    - role: "Replacement Performer"
+      name: "Daniel Rudin"
+      person_id: "pbp-danielrudin"
+      character: "Boy"
+    - role: "Replacement Performer"
+      name: "Sean Curley"
+      person_id: "99122"
+      character: "Boy [Alternate]"
+    - role: "Replacement Performer"
+      name: "Alphonse Paolillo"
+      person_id: "pbp-alphonsepaolillo"
+      character: "Boy [Alternate]; Boy"
+    - role: "Replacement Performer"
+      name: "David Best"
+      person_id: "pbp-davidbest"
+      character: "Boy; Boy"
+    - role: "Replacement Performer"
+      name: "Alison Walla"
+      person_id: "3614"
+      character: "Chava"
+    - role: "Replacement Performer"
+      name: "Neal Benari"
+      person_id: "84002"
+      character: "Constable; Lazar Wolf; Tevye"
+    - role: "Replacement Performer"
+      name: "Dana Lynn Caruso"
+      person_id: "pbp-danalynncaruso"
+      character: "Fredel; Hodel; Tzeitel"
+    - role: "Replacement Performer"
+      name: "Janet Metz"
+      person_id: "52918"
+      character: "Fruma-Sarah; Rivka"
+    - role: "Replacement Performer"
+      name: "Elena Shaddow"
+      person_id: "29259"
+      character: "Grandma Tzeitel; Hodel"
+    - role: "Replacement Performer"
+      name: "Ann Van Cleave"
+      person_id: "5450"
+      character: "Mirala; Golde"
+    - role: "Replacement Performer"
+      name: "Jason Lacayo"
+      person_id: "pbp-jasonlacayo"
+      character: "Nachum"
+    - role: "Replacement Performer"
+      name: "Adam Zotovich"
+      person_id: "841"
+      character: "Russian Dancer; Sasha"
+    - role: "Replacement Performer"
+      name: "Ben Hartley"
+      person_id: "9206"
+      character: "Russian Dancer; Vladimir"
+    - role: "Replacement Performer"
+      name: "Kristin Carbone"
+      person_id: "64150"
+      character: "Shandel; Anya; Swing"
+    - role: "Replacement Performer"
+      name: "Lori Wilner"
+      person_id: "68659"
+      character: "Shandel; Golde; Yente"
+    - role: "Replacement Performer"
+      name: "Leah Horowitz"
+      person_id: "65497"
+      character: "Shandel; Swing"
+    - role: "Replacement Performer"
+      name: "Mark Moreau"
+      person_id: "74737"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Rachel Coloff"
+      person_id: "90834"
+      character: "Swing; Yente"
+    - role: "Replacement Performer"
+      name: "Entcho Todorov"
+      person_id: "31068"
+      character: "The Fiddler"
+    - role: "Replacement Performer"
+      name: "Gustavo Wons"
+      person_id: "42296"
+      character: "The Fiddler"
+    - role: "Replacement Performer"
+      name: "Craig D'Amico"
+      person_id: "pbp-craigdamico"
+      character: "Vladek"
+    - role: "Replacement Performer"
+      name: "Mitchell Jarvis"
+      person_id: "81197"
+      character: "Yakov; Motel; Perchik"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2004-01-25"
@@ -1136,11 +1838,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1178,7 +1877,8 @@ The original Broadway production of the show, which opened in 1964, was the firs
 | Field | Value |
 | --- | --- |
 | Opened | 2004-02-26 |
-| Previewed from | — |
+| Previewed from | 2004-01-23 |
+| Previews | 36 |
 | Closed | 2006-01-08 |
 | Performances | 781 |
 | Intermissions | 1 |
@@ -1199,18 +1899,26 @@ No pre-Broadway engagement recorded.
 | Bielke | Molly Ephraim |
 | Boris | Craig Ramsay |
 | Boris | Shane Braddock |
+| Boris; Russian Dancer | Craig Ramsay |
 | Bottle Dancer | Chris Ghelfi |
 | Bottle Dancer | Jeff Lewis |
 | Bottle Dancer | Randy Bobish |
+| Bottle Dancer; Label | Jeff Lewis |
+| Bottle Dancer; Mendel | Chris Ghelfi |
+| Bottle Dancer; Shloime | Francis Toumbakaris |
+| Bottle Dancer; Yitzuk | Randy Bobish |
+| Bottle Dancer; Yussel | Enrique Brown |
 | Boy | Michael Tommer |
 | Boy | Sean Curley |
 | Chaim | Bruce Winant |
 | Chava | Tricia Paoluccio |
 | Constable | Stephen Lee Anderson |
 | Fredel | Rita Harvey |
+| Fruma Sarah; Rivka | Joy Hermalyn |
 | Fyedka | David Ayers |
 | Golde | Randy Graff |
 | Grandma Tzeitel | Haviland Stillwell |
+| Grandma Tzeitel; Surcha | Haviland Stillwell |
 | Hodel | Laura Michelle Kelly |
 | Lazar Wolf | David Wohl |
 | Mirala | Marsha Waterbury |
@@ -1224,6 +1932,9 @@ No pre-Broadway engagement recorded.
 | Performer | Roger Rosen |
 | Rabbi | Yusef Bulos |
 | Rivka | Joy Hermalyn |
+| Russian Dancer; Sasha | Jonathan Sharp |
+| Russian Dancer; Vladek | Ward Billeisen |
+| Russian Dancer; Vladimir | Keith Kühl |
 | Sasha | Jonathan Sharp |
 | Shandel | Barbara Tirrell |
 | Shloime | Francis Toumbakaris |
@@ -1232,6 +1943,23 @@ No pre-Broadway engagement recorded.
 | The Fiddler | Antoine Silverman |
 | The Fiddler | Nick Danielson |
 | Tzeitel | Sally Murphy |
+| Unnamed role | Betsy Hogg |
+| Unnamed role | Alison Walla |
+| Unnamed role | Harvey Fierstein |
+| Unnamed role | Andrea Martin |
+| Unnamed role | Kristin Carbone |
+| Unnamed role | Laura Shoop |
+| Unnamed role | Lori Wilner |
+| Unnamed role | Barbara Barrie |
+| Unnamed role | Neal Benari |
+| Unnamed role | Patrick Heusinger |
+| Unnamed role | Paul Anthony Stewart |
+| Unnamed role | Peter Matthew Smith |
+| Unnamed role | Richard Poe |
+| Unnamed role | Rosie O'Donnell |
+| Unnamed role | Christopher Cardona |
+| Unnamed role | Hannah DelMonte |
+| Unnamed role | Michael Therriault |
 | Vladek | Stephen Ward Billeisen |
 | Vladimir | Keith Kühl |
 | Yakov | David Rossmer |
@@ -1242,12 +1970,72 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Avram; Mordcha; Rabbi | Thomas Titone | Understudy/Swing |
+| Bielke; Chava; Shprintze | Melissa Bohon | Understudy/Swing |
+| Bielke; Hodel; Shprintze | Haviland Stillwell | Understudy/Swing |
+| Boy | Sean Curley | Understudy/Swing |
+| Chava | Lea Michele | Understudy/Swing |
+| Constable; Lazar Wolf; Tevye | Mark Lotito | Understudy/Swing |
+| Constable; Mordcha; Rabbi | Bruce Winant | Understudy/Swing |
+| Fyedka | Ward Billeisen | Understudy/Swing |
+| Fyedka | Jonathan Sharp | Understudy/Swing |
+| Golde | Marsha Waterbury | Understudy/Swing |
+| Golde; Yente | Barbara Tirrell | Understudy/Swing |
+| Hodel; Tzeitel | Rita Harvey | Understudy/Swing |
+| Lazar Wolf; Tevye | Philip Hoffman | Understudy/Swing |
+| Mendel; Perchik | Randy Bobish | Understudy/Swing |
+| Motel | Jeff Lewis | Understudy/Swing |
+| Motel; Perchik; The Fiddler | David Rossmer | Understudy/Swing |
+| Swing | Gustavo Wons | Understudy/Swing |
+| Swing; Avram; Mendel | Roger Rosen | Understudy/Swing |
+| Swing; Fruma-Sarah; Grandma Tzeitel; Tzeitel | Gina Lamparella | Understudy/Swing |
+| The Fiddler | Antoine Silverman | Understudy/Swing |
+| Yente | Joy Hermalyn | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anya | Anne Letscher | Replacement Performer |
+| Anya; Bielke; Chava; Shprintze | Jennifer Babiak | Replacement Performer |
+| Avram | Randy Bobish | Replacement Performer |
+| Boris; Fyedka | Shane Braddock | Replacement Performer |
+| Bottle Dancer; Yussel; Fyedka | Robert Wersinger | Replacement Performer |
+| Boy | Daniel Rudin | Replacement Performer |
+| Boy [Alternate] | Sean Curley | Replacement Performer |
+| Boy [Alternate]; Boy | Alphonse Paolillo | Replacement Performer |
+| Boy; Boy | David Best | Replacement Performer |
+| Chava | Alison Walla | Replacement Performer |
+| Constable; Lazar Wolf; Tevye | Neal Benari | Replacement Performer |
+| Fredel; Hodel; Tzeitel | Dana Lynn Caruso | Replacement Performer |
+| Fruma-Sarah; Rivka | Janet Metz | Replacement Performer |
+| Grandma Tzeitel; Hodel | Elena Shaddow | Replacement Performer |
+| Mirala; Golde | Ann Van Cleave | Replacement Performer |
+| Nachum | Jason Lacayo | Replacement Performer |
+| Russian Dancer; Sasha | Adam Zotovich | Replacement Performer |
+| Russian Dancer; Vladimir | Ben Hartley | Replacement Performer |
+| Shandel; Anya; Swing | Kristin Carbone | Replacement Performer |
+| Shandel; Golde; Yente | Lori Wilner | Replacement Performer |
+| Shandel; Swing | Leah Horowitz | Replacement Performer |
+| Swing | Mark Moreau | Replacement Performer |
+| Swing; Yente | Rachel Coloff | Replacement Performer |
+| The Fiddler | Entcho Todorov | Replacement Performer |
+| The Fiddler | Gustavo Wons | Replacement Performer |
+| Vladek | Craig D'Amico | Replacement Performer |
+| Yakov; Motel; Perchik | Mitchell Jarvis | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Larry Hochman |
+| Associate Conductor | Charles duChateau |
+| Conductor | Kevin Stites |
+| Incidental Music Arrangements | Kevin Stites |
+| Musical Director | Kevin Stites |
+| Orchestrations | Don Walker |
 | associate conductor | Charles duChateau |
 | composer | Jerry Bock |
 | conductor | Kevin Stites |
@@ -1259,6 +2047,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Eli Gonda |
+| Associate Musical Staging | Gustavo Zajac |
+| Choreographer/Original Director | Jerome Robbins |
+| Choreographic Consultant | Newton Cole |
+| Director | David Leveaux |
+| Musical Staging | Jonathan Butterell |
 | assistant director | Eli Gonda |
 | choreographer (musical staging) | Jonathan Butterell |
 | director | David Leveaux |
@@ -1267,6 +2061,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amanda Clark, Brian J Bustos, Lynette Mauro |
+| Assistant Lighting Designer | Anne McMills, Charles Pennebaker |
+| Assistant Scenic Designer | Amy Smith, John Deegan, Todd Potter |
+| Assistant Sound Designer | Jeffrey Yoshi Lee |
+| Associate Costume Designer | Tracy Christensen |
+| Associate Scenic Designer | Larry Gruber |
+| Costume Design | Vicki Mortimer |
+| First Assistant Scenic Designer | Dawn Robyn Petrilk |
+| Hair and Wig Design | David Brian Brown |
+| Lighting Design | Brian MacDevitt |
+| Make-Up Design | Randy Houston Mercer |
+| Scenic Design | Tom Pye |
+| Sound Design | ACME Sound Partners |
 | assistant costume designer | Amanda Clark |
 | assistant lighting designer | Charles Pennebaker |
 | assistant scenic designer | Amy Smith |
@@ -1285,6 +2092,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Gregg Arst |
+| Casting | Jim Carnahan |
+| Company Manager | Bruce Klinger, Gregg Arst |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Barlow Hartman |
+| Marketing | Wade Kirby |
+| Original Producer | Harold Prince |
+| Press Representative | Candi Adams, John Barlow, Michael Hartman, Wayne Wolfe |
+| Producer | Bob Boyett, Clear Channel Entertainment, Harbor Entertainment, James L Nederlander, Lawrence Horowitz, Stewart F. Lane/Bonnie Comley, Terry Allen Kramer |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Gregg Arst |
 | casting | Jim Carnahan |
@@ -1297,6 +2114,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jon Krause, Matthew Aaron Stern |
+| Production Stage Manager | David O'Brien |
+| Stage Manager | Jenny Dewar |
 | assistant stage manager | Matthew Aaron Stern |
 | production manager | Gene O'Donovan |
 | production stage manager | David John O'Brien |
@@ -1306,6 +2126,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Accordion/Celeste | Elaine Lord |
+| Bass | Peter Donovan |
+| Bassoon | Marc Goldberg |
+| Cello | Charles duChateau, Peter Sachon |
+| Clarinet/Flute | Andrew Sterman, Jonathan Levine, Martha Hyde |
+| Concertmaster | Martin Agee |
+| Drums/Percussion | Billy Miller |
+| Flute | Brian Miller |
+| French Horn | Lawrence DiBello, Peter Schoettler |
+| Guitar/Mandolin/Lute | Greg Utzig |
+| Lead Trumpet | Wayne duMaine |
+| Oboe | Matt Dine |
+| Onstage Clarinet Solo | Andrew Sterman, Jonathan Levine |
+| Trombone/Euphonium | Ben Harrington, Lisa Albrecht |
+| Trumpet | Joseph Reardon, Timothy Schadt |
+| Viola | Debra Shufelt Dine, Maxine Roach |
+| Violin | Antoine Silverman, Cenovia Cummins, Conrad Harris, Entcho Todorov, Heidi Stubner |
 | accordion/celeste | Elaine Lord |
 | bass | Peter Donovan |
 | bassoon | Marc Goldberg |
@@ -1326,6 +2163,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Mark Moreau |
+| Based on stories by | Sholom Aleichem |
+| Based on the Sholom Aleichem stories by special permission of | Arnold Perl |
+| Book | Joseph Stein |
+| Dance Captain | Roger Rosen, Thomas Titone |
+| Dialect Coach | Kate Wilson |
+| Flying Effects | Paul Rubin, ZFX, Inc. |
+| Lyrics | Sheldon Harnick |
+| Music | Jerry Bock |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Michael Keller |
+| Photographer | Carol Rosegg |
+| Production Management | Aurora Productions, Gene O'Donovan |
 | assistant dance captain | Mark Moreau |
 | assistant to mr. macdevitt | Jennifer Schriever |
 | assistant to mr. pye | Joanie Schlafer |
@@ -1388,12 +2238,8 @@ In bed with Golde, Tevye pretends to be waking from a nightmare. Golde offers to
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

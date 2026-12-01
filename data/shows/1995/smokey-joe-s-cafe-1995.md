@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-02-09"
   opening: "1995-03-02"
   closing: "2000-01-16"
 counts:
@@ -135,7 +135,115 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Deb Lyons"
+      person_id: "pbp-deblyons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alton Fitzgerald White"
+      person_id: "4057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Billy Porter"
+      person_id: "11600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Colleen Hawks"
+      person_id: "19357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Devin Richards"
+      person_id: "23204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Bogart"
+      person_id: "76553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Destan Owens"
+      person_id: "pbp-destanowens"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Delisco Beeks"
+      person_id: "pbp-jamesdeliscobeeks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "D'Atra Hicks"
+      person_id: "pbp-datrahicks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Natasha Rennalls"
+      person_id: "pbp-natasharennalls"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Neary"
+      person_id: "pbp-robertneary"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jerry Tellier"
+      person_id: "55037"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "For Victor Trent Cook and Michael Park"
+      performer: "Bobby Daye"
+      person_id: "12268"
+      covers: null
+      start: null
+      end: null
+    - character: "For Ken Ard, Adrian Bailey, and Frederick B. Owens"
+      performer: "Kevyn Morrow"
+      person_id: "63734"
+      covers: null
+      start: null
+      end: null
+    - character: "For Brenda Braxton and DeLee Lively"
+      performer: "April Nixon"
+      person_id: "6420"
+      covers: null
+      start: null
+      end: null
+    - character: "For B.J. Crosby and Pattie Darcy Jones"
+      performer: "Monica Pege"
+      person_id: "81667"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -149,6 +257,18 @@ people:
       person_id: "79646"
     - department: "music"
       role: "orchestrator"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Conductor"
+      name: "Louis St Louis"
+      person_id: "69275"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Keyes"
+      person_id: "21916"
+    - department: "music"
+      role: "Music Orchestrator"
       name: "Steve Margoshes"
       person_id: "101546"
     - department: "direction"
@@ -167,6 +287,30 @@ people:
       role: "assistant choreographer"
       name: "Lori Werner"
       person_id: "68658"
+    - department: "direction"
+      role: "Additional Musical Staging"
+      name: "Otis Sallid"
+      person_id: "86320"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Joey McKneely"
+      person_id: "56662"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lori Steinberg"
+      person_id: "68654"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Lori Werner"
+      person_id: "68658"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Gordon Davidson"
+      person_id: "41263"
     - department: "design"
       role: "associate sound designer"
       name: "Brian Ronan"
@@ -211,6 +355,58 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Timothy Hunter"
+      person_id: "105066"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Design"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mariah Hale"
+      person_id: "73172"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Joel Reynolds"
+      person_id: "56605"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David C Paulin"
+      person_id: "21583"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Laura Manteuffel"
+      person_id: "64964"
+    - department: "design"
+      role: "Assistant Lighting Design / Moving Lights"
+      name: "Olivier Ilisca"
+      person_id: "pbp-olivierilisca"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jason Kruegar"
+      person_id: "53146"
   producers:
     - role: "associate producer"
       name: "Marc Routh"
@@ -218,6 +414,36 @@ people:
     - role: "producer"
       name: "Thomas Viertel"
       person_id: "104792"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Rick Steiner"
+      person_id: "93364"
+    - role: "Producer"
+      name: "Frederic H Mayerson"
+      person_id: "36804"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Associate Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Associate Producer"
+      name: "Rhoda Mayerson"
+      person_id: "92386"
+    - role: "Associate Producer"
+      name: "Thomas Glaser"
+      person_id: "pbp-thomasglaser"
   crew:
     - role: "production stage manager"
       name: "Kenneth Hanson"
@@ -231,6 +457,24 @@ people:
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Stage Manager"
+      name: "Kenneth Hanson"
+      person_id: "63352"
+    - role: "Stage Manager"
+      name: "Maximo Torres"
+      person_id: "77462"
+    - role: "Assistant Stage Manager"
+      name: "Mary Macleod"
+      person_id: "76042"
+    - role: "Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Assistant Stage Manager"
+      name: "Marisha Ploski"
+      person_id: "74269"
   orchestra:
     - instrument: "drums"
       performer: "Brian Brake"
@@ -252,7 +496,87 @@ people:
       performer: "Frank Pagano"
       person_id: "35831"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Louis St Louis"
+      person_id: "69275"
+      chair: null
+    - instrument: "Bass"
+      performer: "Frank Canino"
+      person_id: "35279"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brian Brake"
+      person_id: "12807"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Drew Zingg"
+      person_id: "25838"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Frank Pagano"
+      person_id: "35831"
+      chair: null
+    - instrument: "Saxophones"
+      performer: "Chris Eminizer"
+      person_id: "17700"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stacy Francis"
+      person_id: "100762"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Virginia Ann Woodruff"
+      person_id: "107782"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Cee Cee Harshaw"
+      person_id: "15693"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Devin Richards"
+      person_id: "23204"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Felicia Finley"
+      person_id: "33581"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "JC Montgomery"
+      person_id: "49877"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Michael Demby Cain"
+      person_id: "79314"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Paige Price"
+      person_id: "86570"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Ramona Keller"
+      person_id: "91258"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Carla Renata"
+      person_id: "pbp-carlarenata"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "D'Atra Hicks"
+      person_id: "pbp-datrahicks"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "David Bedella"
+      person_id: "pbp-davidbedella"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Natasha Rennalls"
+      person_id: "pbp-natasharennalls"
+      character: "Standby"
+    - role: "Replacement Performer"
+      name: "Peggy Taphorn"
+      person_id: "pbp-peggytaphorn"
+      character: "Standby"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-02-12"
@@ -1677,11 +2001,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1710,7 +2032,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1995-03-02 |
-| Previewed from | — |
+| Previewed from | 1995-02-09 |
+| Previews | unknown |
 | Closed | 2000-01-16 |
 | Performances | 2,036 |
 | Intermissions | 1 |
@@ -1741,17 +2064,56 @@ No pre-Broadway engagement recorded.
 | Performer | BJ Crosby |
 | Performer | Monica Pege |
 | Performer | Pattie Darcy Jones |
+| Unnamed role | Billy Porter |
+| Unnamed role | Colleen Hawks |
+| Unnamed role | Devin Richards |
+| Unnamed role | Alton Fitzgerald White |
+| Unnamed role | Jerry Tellier |
+| Unnamed role | Matt Bogart |
+| Unnamed role | D'Atra Hicks |
+| Unnamed role | Deb Lyons |
+| Unnamed role | Destan Owens |
+| Unnamed role | James Delisco Beeks |
+| Unnamed role | Natasha Rennalls |
+| Unnamed role | Robert Neary |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| For B.J. Crosby and Pattie Darcy Jones | Monica Pege | Understudy/Swing |
+| For Brenda Braxton and DeLee Lively | April Nixon | Understudy/Swing |
+| For Ken Ard, Adrian Bailey, and Frederick B. Owens | Kevyn Morrow | Understudy/Swing |
+| For Victor Trent Cook and Michael Park | Bobby Daye | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Stacy Francis | Replacement Performer |
+| Standby | Virginia Ann Woodruff | Replacement Performer |
+| Standby | Cee Cee Harshaw | Replacement Performer |
+| Standby | Devin Richards | Replacement Performer |
+| Standby | Felicia Finley | Replacement Performer |
+| Standby | JC Montgomery | Replacement Performer |
+| Standby | Michael Demby Cain | Replacement Performer |
+| Standby | Paige Price | Replacement Performer |
+| Standby | Ramona Keller | Replacement Performer |
+| Standby | Carla Renata | Replacement Performer |
+| Standby | D'Atra Hicks | Replacement Performer |
+| Standby | David Bedella | Replacement Performer |
+| Standby | Natasha Rennalls | Replacement Performer |
+| Standby | Peggy Taphorn | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | David Keyes |
+| Conductor | Louis St Louis |
+| Music Orchestrator | Steve Margoshes |
 | conductor | Louis St Louis |
 | lyricist | Mike Stoller |
 | orchestrator | Steve Margoshes |
@@ -1760,6 +2122,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Musical Staging | Otis Sallid |
+| Artistic Director | Gordon Davidson |
+| Assistant Choreographer | Lori Werner |
+| Assistant Director | Lori Steinberg |
+| Director | Jerry Zaks |
+| Musical Staging | Joey McKneely |
 | assistant choreographer | Lori Werner |
 | assistant director | Lori Steinberg |
 | choreographer (musical staging) | Joey McKneely |
@@ -1769,6 +2137,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Laura Manteuffel |
+| Assistant Lighting Design / Moving Lights | Olivier Ilisca |
+| Assistant Scenic Design | David C Paulin, Joel Reynolds |
+| Assistant Sound Design | Jason Kruegar |
+| Associate Scenic Design | Mariah Hale |
+| Associate Sound Design | Brian Ronan |
+| Costume Design | William Ivey Long |
+| Hair Design | Randy Houston Mercer |
+| Lighting Design | Timothy Hunter |
+| Make-Up Design | Randy Houston Mercer |
+| Scenic Design | Heidi Ettinger |
+| Sound Design | Tony Meola |
 | assistant lighting designer | Laura Manteuffel |
 | assistant scenic designer | Joel Reynolds |
 | assistant sound designer | Jason Kruegar |
@@ -1785,6 +2165,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Nina Essman |
+| Associate Producer | Marc Routh, Rhoda Mayerson, Thomas Glaser |
+| Casting | Peter Wise |
+| Company Manager | Laura Green |
+| General Manager | Richard Frankel Productions |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Aperture Public Relations |
+| Producer | Center Theatre Group, Frederic H Mayerson, Jujamcyn Theaters, Richard Frankel, Rick Steiner, Steven Baruch, Tom Viertel |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Nina Essman |
 | associate producer | Marc Routh |
@@ -1799,6 +2188,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Marisha Ploski, Mary Macleod |
+| Production Manager | Peter Fulbright |
+| Production Stage Manager | Kenneth Hanson |
+| Stage Manager | Lisa Dawn Cave, Maximo Torres |
 | assistant stage manager | "i" Mary Macleod |
 | production manager | Peter Fulbright |
 | production stage manager | Kenneth Hanson |
@@ -1808,6 +2201,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Frank Canino |
+| Drums | Brian Brake |
+| Guitars | Drew Zingg |
+| Percussion | Frank Pagano |
+| Piano | Louis St Louis |
+| Saxophones | Chris Eminizer |
 | bass | Frank Canino |
 | drums | Brian Brake |
 | guitars | Drew Zingg |
@@ -1818,6 +2217,28 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Numbers ("Dance With Me" with Leiber & Stoller) | Louis Lebish |
+| Additional Numbers ("Dance With Me," "There Goes My Baby" with Leiber & Stoller) | George Treadwell |
+| Additional Numbers ("Dance with Me" with Leiber & Stoller) | Irv Nathan |
+| Additional Numbers ("I (Who Have Nothing)" with Leiber & Stoller) | "Mogol", Carlo Donida |
+| Additional Numbers ("Neighborhood," "Pearl's a Singer" with Leiber & Stoller) | John Sembello, Ralph Dino |
+| Additional Numbers ("On Broadway" with Leiber & Stoller) | Barry Mann, Cynthia Weil |
+| Additional Numbers ("Shoppin' for Clothes" with Leiber & Stoller) | Kent Harris |
+| Additional Numbers ("Spanish Harlem" with Jerry Leiber) | Phil Spector |
+| Additional Numbers ("Stand By Me" with Leiber & Stoller) | Ben E. King |
+| Additional Numbers ("There Goes My Baby" with Leiber & Stoller) | Ben E. King, Lover Patterson |
+| Additional Numbers ("Young Blood" with Leiber & Stoller) | Doc Pomus |
+| Co-Conception | Otis Sallid |
+| Conception | Jack Viertel, Stephen Helper |
+| Dance Captain | Lisa Dawn Cave, Marisha Ploski, Mary Macleod |
+| Lyrics | Jerry Leiber, Mike Stoller |
+| Music | Jerry Leiber, Mike Stoller |
+| Music Arrangements | Louis St Louis |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
+| Production Supervisor | Steven Beckler |
+| Promotions | Scott Walton, Tanya Grubich |
+| Synthesizer | David Keyes |
 | conceiver | Jack Viertel |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | John Miller |
@@ -1869,13 +2290,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

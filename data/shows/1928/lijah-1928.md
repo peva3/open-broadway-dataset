@@ -58,6 +58,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "'Bama"
+      performer: "Martha Ordway"
+      person_id: "75142"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -66,10 +73,20 @@ people:
       role: "director"
       name: "Bernard Szold"
       person_id: "9695"
+    - department: "direction"
+      role: "Director"
+      name: "Bernard Szold"
+      person_id: "9695"
   producers:
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
+    - role: "Producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
+      name: "The Manhattan Little Theatre Club, Inc."
+      person_id: "pbp-themanhattanlittletheatreclubinc"
   crew: []
   orchestra: []
   replacements: []
@@ -135,6 +152,7 @@ sources:
 | --- | --- |
 | Opened | 1928-05-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-05-11 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -150,6 +168,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 'Bama | Martha Ordway |
 | Bama | Martha Ordway |
 | First Stranger | J N Yates |
 | Judge Holmstead | William T Warren |
@@ -161,6 +180,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -169,6 +192,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bernard Szold |
 | director | Bernard Szold |
 
 ## Design
@@ -179,6 +203,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Manhattan Little Theatre Club, Inc., Walter Hartwig |
 | producer | Walter Hartwig |
 
 ## Stage Crew
@@ -193,6 +218,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edgar Valentine Smith |
 | playwright | Edgar Valentine Smith |
 
 ## Box Office

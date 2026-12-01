@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-01-08"
-  closing: null
+  closing: "1930-01-25"
 counts:
   previews: null
   performances: 25
@@ -22,7 +22,7 @@ venues:
     - name: "Sam H. Harris Theatre"
       city: "New York"
       start: "1930-01-08"
-      end: null
+      end: "1930-01-25"
       note: null
   pre_broadway:
     flagged: false
@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "R. Walter Tulliford"
+      performer: "Oliver Holmes"
+      person_id: "pbp-oliverholmes"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,10 +192,20 @@ people:
       role: "director (staging)"
       name: "John Hayden"
       person_id: "57677"
+    - department: "direction"
+      role: "Staging"
+      name: "John Hayden"
+      person_id: "57677"
   producers:
     - role: "producer"
       name: "Robert V Newman"
       person_id: "94919"
+    - role: "Producer"
+      name: "Robert V Newman"
+      person_id: "94919"
+    - role: "Producer"
+      name: "Arnold Johnson"
+      person_id: "6713"
   crew: []
   orchestra: []
   replacements: []
@@ -225,7 +242,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -255,12 +271,13 @@ sources:
 | --- | --- |
 | Opened | 1930-01-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-01-25 |
 | Performances | 25 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Sam H. Harris Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -288,6 +305,7 @@ No pre-Broadway engagement recorded.
 | Littleton Looney | Hugh McConnell |
 | Pedro Zaballa | Sidney Riggs |
 | R. Walter Tulliford | Oliver James Holmes |
+| R. Walter Tulliford | Oliver Holmes |
 | Sam Henderson | Paul Byron |
 | Senator Halpin | Jack Raffael |
 | Solomon Hycross | Granville Bates |
@@ -298,6 +316,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -306,6 +328,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Hayden |
 | director (staging) | John Hayden |
 
 ## Design
@@ -316,6 +339,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arnold Johnson, Robert V Newman |
 | producer | Robert V Newman |
 
 ## Stage Crew
@@ -330,6 +354,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jack O'Donnell, John Wray |
 | playwright | John Wray |
 
 ## Box Office
@@ -350,7 +375,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

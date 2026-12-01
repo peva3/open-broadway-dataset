@@ -198,6 +198,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pedro"
+      performer: "Manuel Calzada"
+      person_id: "71904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benita"
+      performer: "Rosario De La Torre"
+      person_id: "pbp-rosariodelatorre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magdalena"
+      performer: "Pilar Olivar"
+      person_id: "90216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honoria"
+      performer: "Leonor Hernandez"
+      person_id: "66513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beppo"
+      performer: "Miguel Garcia"
+      person_id: "79551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claricia De Medici"
+      performer: "Laura Bove"
+      person_id: "64861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian De Medici"
+      performer: "Enrique Cerro"
+      person_id: "31062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Juan De Medici"
+      performer: "Alejandro Ulloa"
+      person_id: "2416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartolome Quiggi"
+      performer: "Emilio Menendez"
+      person_id: "30658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baglione"
+      performer: "Rafael Calvo"
+      person_id: "90937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrea Strozzi"
+      performer: "Pedro Gil"
+      person_id: "88435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abad De Ramsad"
+      performer: "Pedro Calis"
+      person_id: "88430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Filiberta"
+      performer: "Francisca Ferrandiz"
+      person_id: "35109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luis"
+      performer: "Luis Torner"
+      person_id: "70146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francisco"
+      performer: "José Poveda"
+      person_id: "60420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Antonio Mora"
+      person_id: "pbp-antoniomora"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,16 +318,30 @@ people:
       role: "director (staging)"
       name: "Alejandro Ulloa"
       person_id: "2416"
+    - department: "direction"
+      role: "Staging"
+      name: "Alejandro Ulloa"
+      person_id: "2416"
     - department: "design"
       role: "scenic designer"
+      name: "Ramon Batlle"
+      person_id: "91241"
+    - department: "design"
+      role: "Scenic Design"
       name: "Ramon Batlle"
       person_id: "91241"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Spanish Theatre Repertory Company"
+      person_id: "pbp-spanishtheatrerepertorycompany"
   crew:
     - role: "stage manager"
+      name: "Pedro Cadiz"
+      person_id: "88429"
+    - role: "Stage Manager"
       name: "Pedro Cadiz"
       person_id: "88429"
   orchestra: []
@@ -281,6 +407,7 @@ sources:
 | --- | --- |
 | Opened | 1953-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-12-12 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -296,6 +423,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abad De Ramsad | Pedro Calis |
+| Andrea Strozzi | Pedro Gil |
+| Baglione | Rafael Calvo |
+| Bartolome Quiggi | Emilio Menendez |
+| Benita | Rosario De La Torre |
+| Beppo | Miguel Garcia |
+| Cardinal Juan De Medici | Alejandro Ulloa |
+| Claricia De Medici | Laura Bove |
+| Filiberta | Francisca Ferrandiz |
+| Francisco | José Poveda |
+| Honoria | Leonor Hernandez |
+| Julian De Medici | Enrique Cerro |
+| Luis | Luis Torner |
+| Magdalena | Pilar Olivar |
+| Pedro | Manuel Calzada |
 | Performer | Carmen Pradillo |
 | Performer | Alejandro Ulloa |
 | Performer | A Mendez |
@@ -320,12 +462,17 @@ No pre-Broadway engagement recorded.
 | Performer | Pedro Gil |
 | Performer | Pilar Olivar |
 | Performer | Rafael Calvo |
+| Performer | Antonio Mora |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -335,24 +482,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alejandro Ulloa |
 | director (staging) | Alejandro Ulloa |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ramon Batlle |
 | scenic designer | Ramon Batlle |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Spanish Theatre Repertory Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Pedro Cadiz |
 | stage manager | Pedro Cadiz |
 
 ## Orchestra
@@ -363,6 +514,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Spanish adaptation | Linares Rivas, Reparaz |
+| Writer | Louis N Parker |
 | playwright | Louis N Parker |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-04-09"
   opening: "1985-04-14"
   closing: "1985-04-14"
 counts:
-  previews: null
+  previews: 7
   performances: 1
   intermissions: 1
 runtime_minutes: null
@@ -205,7 +205,117 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble"
+      performer: "Blake Atherton"
+      person_id: "11706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Dodd"
+      person_id: "92666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Macomber; Ensemble"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mercedes Perez"
+      person_id: "78214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Ensemble"
+      performer: "David Vosburgh"
+      person_id: "22386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Wint"
+      performer: "Joel Whittaker"
+      person_id: "56632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Winsett"
+      person_id: "10865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Salesman"
+      performer: "John Witham"
+      person_id: "58852"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mildred Miller; Muriel Macomber"
+      performer: "Kathy Andrini"
+      person_id: "62704"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Miller; Wint"
+      performer: "Michael Kelly Boone"
+      person_id: "78844"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Miller"
+      performer: "Patrick S Murphy"
+      person_id: "87256"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Mercedes Perez"
+      person_id: "78214"
+      covers: null
+      start: null
+      end: null
+    - character: "Bartender; David Macomber; The Salesman"
+      performer: "Keith Savage"
+      person_id: "63020"
+      covers: null
+      start: null
+      end: null
+    - character: "Nat Miller"
+      performer: "David Vosburgh"
+      person_id: "22386"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Miller"
+      performer: "Joel Whittaker"
+      person_id: "56632"
+      covers: null
+      start: null
+      end: null
+    - character: "Essie Miller; Lily Miller"
+      performer: "Betty Winsett"
+      person_id: "10865"
+      covers: null
+      start: null
+      end: null
+    - character: "Sid Davis"
+      performer: "John Witham"
+      person_id: "58852"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -225,6 +335,26 @@ people:
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lynn Crigler"
+      person_id: "70421"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Lynn Crigler"
+      person_id: "70421"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Allen Cohen"
+      person_id: "3749"
     - department: "direction"
       role: "choreographer"
       name: "Dan Siretta"
@@ -233,6 +363,14 @@ people:
       role: "director"
       name: "Thomas Gruenewald"
       person_id: "104498"
+    - department: "direction"
+      role: "Director"
+      name: "Thomas Gruenewald"
+      person_id: "104498"
+    - department: "direction"
+      role: "Choreography and Musical Staging"
+      name: "Dan Siretta"
+      person_id: "20749"
     - department: "design"
       role: "lighting designer"
       name: "Craig Miller"
@@ -249,6 +387,26 @@ people:
       role: "hair designer"
       name: "Stephen LoVullo"
       person_id: "101326"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Leonard Joy"
+      person_id: "pbp-jamesleonardjoy"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "Hair Design"
+      name: "Stephen LoVullo"
+      person_id: "101326"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -259,6 +417,12 @@ people:
     - role: "producer"
       name: "Goodspeed Opera House"
       person_id: "41225"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Original Producer"
+      name: "The Goodspeed Opera House"
+      person_id: "pbp-thegoodspeedoperahouse"
   crew:
     - role: "assistant stage manager"
       name: "Andy Hostettler"
@@ -269,6 +433,15 @@ people:
     - role: "production stage manager"
       name: "John Bonanni"
       person_id: "56926"
+    - role: "Production Stage Manager"
+      name: "John J Bonanni"
+      person_id: "57788"
+    - role: "Stage Manager"
+      name: "Bryan Harris"
+      person_id: "13297"
+    - role: "Assistant Stage Manager"
+      name: "Andy Hostettler"
+      person_id: "4873"
   orchestra: []
   replacements: []
 box_office:
@@ -315,11 +488,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -355,7 +525,8 @@ Take Me Along is a 1959 musical based on the 1933 Eugene O'Neill play Ah, Wilder
 | Field | Value |
 | --- | --- |
 | Opened | 1985-04-14 |
-| Previewed from | — |
+| Previewed from | 1985-04-09 |
+| Previews | 7 |
 | Closed | 1985-04-14 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -373,18 +544,26 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Arthur Miller | Stephen McDonough |
 | Bartender | David Vosburgh |
+| Bartender; Ensemble | David Vosburgh |
 | Belle | Nikki Sahagen |
 | David Macomber | Richard Korthaze |
+| David Macomber; Ensemble | Richard Korthaze |
+| Ensemble | Betty Winsett |
+| Ensemble | Blake Atherton |
 | Ensemble | Ed Brazo |
 | Ensemble | Andy Hostettler |
 | Ensemble | Kathy Andrini |
 | Ensemble | Keith Savage |
+| Ensemble | Mercedes Perez |
 | Ensemble | Michael Kelly Boone |
 | Ensemble | Patrick S Murphy |
+| Ensemble | Richard Dodd |
 | Ensemble/Other Roles | Betty Winsett |
 | Ensemble/Other Roles | Blake Atherton |
 | Ensemble/Other Roles | Mercedes Perez |
 | Ensemble/Other Roles | Richard Dodd |
+| Ensemble; The Salesman | John Witham |
+| Ensemble; Wint | Joel Whittaker |
 | Essie Miller | Betty Johnson |
 | Lily Miller | Beth Fowler |
 | Mildred Miller | Alyson Kirk |
@@ -401,12 +580,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Miller | Joel Whittaker | Understudy/Swing |
+| Bartender; David Macomber; The Salesman | Keith Savage | Understudy/Swing |
+| Belle | Mercedes Perez | Understudy/Swing |
+| Essie Miller; Lily Miller | Betty Winsett | Understudy/Swing |
+| Mildred Miller; Muriel Macomber | Kathy Andrini | Understudy/Swing |
+| Nat Miller | David Vosburgh | Understudy/Swing |
+| Richard Miller | Patrick S Murphy | Understudy/Swing |
+| Richard Miller; Wint | Michael Kelly Boone | Understudy/Swing |
+| Sid Davis | John Witham | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Allen Cohen, Lynn Crigler |
+| Associate Conductor | Patrick Vaccariello |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Lynn Crigler |
 | associate conductor | Patrick Vaccariello |
 | lyricist | Bob Merrill |
 | musical director | Lynn Crigler |
@@ -416,6 +613,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography and Musical Staging | Dan Siretta |
+| Director | Thomas Gruenewald |
 | choreographer | Dan Siretta |
 | director | Thomas Gruenewald |
 
@@ -423,6 +622,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Toser |
+| Hair Design | Stephen LoVullo |
+| Lighting Design | Craig Miller |
+| Scenic Design | James Leonard Joy |
+| Sound Design | Jan Nebozenko |
 | costume designer | David Toser |
 | hair designer | Stephen LoVullo |
 | lighting designer | Craig Miller |
@@ -432,6 +636,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Attisano Levine, Inc. |
+| Casting | Warren Pincus |
+| General Manager | Alan Wasser |
+| General Press Representative | David Powers |
+| Original Producer | The Goodspeed Opera House |
+| Producer | The John F. Kennedy Center for the Performing Arts |
 | advertising | Inc. Attisano Levine |
 | casting | Warren Pincus |
 | general manager | Alan C Wasser |
@@ -444,6 +654,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andy Hostettler |
+| Production Stage Manager | John J Bonanni |
+| Stage Manager | Bryan Harris |
 | assistant stage manager | Andy Hostettler |
 | production stage manager | John Bonanni |
 | stage manager | Bryan Harris |
@@ -456,6 +669,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Ah Wilderness" by | Eugene O'Neill |
+| Book | Joseph Stein, Robert Russell |
+| Dance Arrangements | Allen Cohen |
+| Dance Captain | Ed Brazo |
+| Lyrics | Bob Merrill |
+| Music | Bob Merrill |
+| Music Contractor | John Monaco |
+| Produced by Arrangement with | The Shubert Performing Arts Center |
 | bookwriter | Joseph Stein |
 | dance captain | Ed Brazo |
 | music contractor | John Monaco |
@@ -487,14 +708,12 @@ In a small Connecticut town on July 4, 1906, Nat and Essie Miller head a middle 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-10-09"
-  closing: null
+  closing: "1934-10-31"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Provincetown Playhouse"
       city: "New York"
       start: "1934-10-09"
-      end: null
+      end: "1934-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Eric Hormon"
+      performer: "Frank A Howson"
+      person_id: "35156"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,8 +94,23 @@ people:
       role: "director (staging)"
       name: "Arthur Donaldson"
       person_id: "6956"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Donaldson"
+      person_id: "6956"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jay Doten"
+      person_id: "53264"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Vincent Mallory"
+      person_id: "107446"
   producers:
     - role: "producer"
+      name: "Vincent Mallory"
+      person_id: "107446"
+    - role: "Producer"
       name: "Vincent Mallory"
       person_id: "107446"
   crew: []
@@ -127,7 +149,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -157,12 +178,13 @@ sources:
 | --- | --- |
 | Opened | 1934-10-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-10-31 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Provincetown Playhouse, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -173,6 +195,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Annabel | Mary Strachan |
+| Eric Hormon | Frank A Howson |
 | Eric Hormon | Frank Howson |
 | Helen Morning | Betty Worth |
 | Janet Morning | Marguerite Walker |
@@ -186,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -194,16 +221,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Donaldson |
 | director (staging) | Arthur Donaldson |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Designer | Jay Doten, Vincent Mallory |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Vincent Mallory |
 | producer | Vincent Mallory |
 
 ## Stage Crew
@@ -218,6 +249,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jay Doten |
 | playwright | Jay Doten |
 
 ## Box Office
@@ -238,7 +270,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

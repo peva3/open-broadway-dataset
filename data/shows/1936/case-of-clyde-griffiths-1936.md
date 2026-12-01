@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-03-13"
-  closing: null
+  closing: "1936-03-31"
 counts:
   previews: null
   performances: 19
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1936-03-13"
-      end: null
+      end: "1936-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -240,6 +240,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bella Griffiths; Working Girl"
+      performer: "Kay Laughlin"
+      person_id: "62845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orrin Short"
+      performer: "Robert Lewis"
+      person_id: "94419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily Alden; Working Girl"
+      performer: "Paula Miller"
+      person_id: "88162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Alden; Working Girl"
+      performer: "Ruth Nelson"
+      person_id: "97338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Asa Griffiths; Working Girl"
+      performer: "Dorothy Patten"
+      person_id: "25320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Samuel Griffiths; Working Girl"
+      performer: "Virginia Stevens"
+      person_id: "108036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Man"
+      performer: "John Garfield"
+      person_id: "57526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Wendell K Phillips"
+      person_id: "109671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Man"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,14 +311,28 @@ people:
       role: "director (staging)"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Staging"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
     - role: "producer"
       name: "Theatre"
       person_id: "103786"
+    - role: "Producer"
+      name: "Milton Shubert"
+      person_id: "80139"
+    - role: "Producer"
+      name: "The Group Theatre Company"
+      person_id: "pbp-thegrouptheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -292,7 +369,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -322,12 +398,13 @@ sources:
 | --- | --- |
 | Opened | 1936-03-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-03-31 |
 | Performances | 19 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -338,13 +415,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bella Griffiths | Kay Laughlin |
+| Bella Griffiths; Working Girl | Kay Laughlin |
 | Clyde Griffiths | Alexander Kirkland |
 | District Attorney | Lewis Leverett |
 | Doctor | Luther Adler |
+| Emily Alden; Working Girl | Paula Miller |
 | Gilbert Griffiths | Walter Coy |
 | Josiah Babs | Gerrit Kraber |
+| Mrs. Alden; Working Girl | Ruth Nelson |
+| Mrs. Asa Griffiths; Working Girl | Dorothy Patten |
 | Mrs. Samuel Griffiths | Virginia Stevens |
+| Mrs. Samuel Griffiths; Working Girl | Virginia Stevens |
 | Orrin Short | Robert Lewis |
+| Orrin Short | Robert Lewis |
+| Party Guest | Wendell K Phillips |
 | Party Guest | Wendell Phillips |
 | Party Guest | Whitney Bourne |
 | Party Guest | Jerome Thor |
@@ -365,7 +449,9 @@ No pre-Broadway engagement recorded.
 | Working Man | William Challee |
 | Working Man | Elia Kazan |
 | Working Man | Grover Burgess |
+| Working Man | John Garfield |
 | Working Man | Jules Garfield |
+| Working Man | Anthony Ross |
 | Working Man | Anthony Ross |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -373,6 +459,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -382,18 +472,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Milton Shubert, The Group Theatre Company |
 | producer | Theatre |
 
 ## Stage Crew
@@ -408,6 +501,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material ("The American Tragedy") | Theodore Dreiser |
+| Writer | Erwin Piscator, Lena Goldschmidt |
 | playwright | Erwin Piscator |
 
 ## Box Office
@@ -428,7 +523,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

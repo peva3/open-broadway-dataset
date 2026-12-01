@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-04-01"
   opening: "1986-04-10"
   closing: "1986-06-08"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1986-04-10"
       end: "1986-06-08"
@@ -254,7 +254,126 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancin' Dan; Kokomo"
+      performer: "Gary Chapman"
+      person_id: "37680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Narrator"
+      performer: "Bruce Anthony Davis"
+      person_id: "13117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Band Singer; First Shadow; Pearl"
+      performer: "Valarie Pettiford"
+      person_id: "106546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Little Willie"
+      performer: "Roumel Reaux"
+      person_id: "96435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer; Dancer"
+      performer: "Candace Tovar"
+      person_id: "14124"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dancer; Second Narrator"
+      performer: "Bryant Baldwin"
+      person_id: "13322"
+      covers: null
+      start: null
+      end: null
+    - character: "Dancer; Sunnyboy"
+      performer: "Vince Cole"
+      person_id: "107378"
+      covers: null
+      start: null
+      end: null
+    - character: "Dancer"
+      performer: "Diana Laurenson"
+      person_id: "23293"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge and Bandleader; Sunnyboy"
+      performer: "James Stovall"
+      person_id: "52183"
+      covers: null
+      start: null
+      end: null
+    - character: "Charley; Slick"
+      performer: "Byron Utley"
+      person_id: "13659"
+      covers: null
+      start: null
+      end: null
+    - character: "Dancin' Dan"
+      performer: "Ciscoe Bruton II"
+      person_id: "18282"
+      covers: null
+      start: null
+      end: null
+    - character: "Willie"
+      performer: "Lloyd Culbreath"
+      person_id: "68225"
+      covers: null
+      start: null
+      end: null
+    - character: "First Shadow; Second Shadow"
+      performer: "Kim Darwin"
+      person_id: "63789"
+      covers: null
+      start: null
+      end: null
+    - character: "Kokomo"
+      performer: "Kenneth Hanson"
+      person_id: "63352"
+      covers: null
+      start: null
+      end: null
+    - character: "Pearl"
+      performer: "Cady Huffman"
+      person_id: "13959"
+      covers: null
+      start: null
+      end: null
+    - character: "Phoebe"
+      performer: "Amelia Marshall"
+      person_id: "4266"
+      covers: null
+      start: null
+      end: null
+    - character: "First Narrator"
+      performer: "Frank Mastrocola"
+      person_id: "35736"
+      covers: null
+      start: null
+      end: null
+    - character: "First Shadow; Lilly; Second Shadow"
+      performer: "Stephanie Pope"
+      person_id: "101163"
+      covers: null
+      start: null
+      end: null
+    - character: "Dancin' Dan; Otis"
+      performer: "Roumel Reaux"
+      person_id: "96435"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -274,6 +393,10 @@ people:
       role: "orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "direction"
       role: "director"
       name: "Bob Fosse"
@@ -286,6 +409,18 @@ people:
       role: "assistant to the choreographer"
       name: "Linda Haberman"
       person_id: "67755"
+    - department: "direction"
+      role: "Director"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Christopher Chadman"
+      person_id: "18039"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -306,6 +441,26 @@ people:
       role: "hair designer"
       name: "Romaine Greene"
       person_id: "95574"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Design"
+      name: "Romaine Green"
+      person_id: "95573"
   producers:
     - role: "producer (in association with)"
       name: "Jonathan Farkas"
@@ -313,6 +468,18 @@ people:
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Executive Producer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
   crew:
     - role: "stage manager"
       name: "Barry Kearsley"
@@ -323,10 +490,57 @@ people:
     - role: "assistant stage manager"
       name: "Randall Whitescarver"
       person_id: "91308"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "Stage Manager"
+      name: "Barry Kearsley"
+      person_id: "8549"
+    - role: "Assistant Stage Manager"
+      name: "Kenneth Hanson"
+      person_id: "63352"
+    - role: "Assistant Stage Manager"
+      name: "Randall Whitescarver"
+      person_id: "91308"
   orchestra:
     - instrument: "keyboard 3"
       performer: "Myles Chase"
       person_id: "83101"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Myles Chase"
+      person_id: "83101"
+      chair: null
+    - instrument: "On-Stage Band - Bass"
+      performer: "Earl May"
+      person_id: "pbp-earlmay"
+      chair: null
+    - instrument: "On-Stage Band - Clarinet"
+      performer: "William Shadel"
+      person_id: "111482"
+      chair: null
+    - instrument: "On-Stage Band - Drums"
+      performer: "Brian Brake"
+      person_id: "12807"
+      chair: null
+    - instrument: "On-Stage Band - Piano"
+      performer: "J Leonard Oxley"
+      person_id: "49592"
+      chair: null
+    - instrument: "On-Stage Band - Trombone"
+      performer: "Britt Woodman"
+      person_id: "13019"
+      chair: null
+    - instrument: "On-Stage Band - Trumpet"
+      performer: "Joe Mosello"
+      person_id: "56437"
+      chair: null
+    - instrument: "Bass"
+      performer: "Luico Hopper"
+      person_id: "70104"
       chair: null
   replacements: []
 box_office:
@@ -482,11 +696,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -512,7 +724,7 @@ sources:
 
 # Big Deal
 
-*Original musical · opened 10 April 1986 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 10 April 1986 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -523,12 +735,13 @@ Big Deal is a musical with a book by Bob Fosse using songs from various composer
 | Field | Value |
 | --- | --- |
 | Opened | 1986-04-10 |
-| Previewed from | — |
+| Previewed from | 1986-04-01 |
+| Previews | unknown |
 | Closed | 1986-06-08 |
 | Performances | 69 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -540,7 +753,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 2nd Narrator | Bruce Anthony Davis |
+| Announcer; Dancer | Candace Tovar |
 | Band Singer | Valarie Pettiford |
+| Band Singer; First Shadow; Pearl | Valarie Pettiford |
 | Charley | Cleavant Derricks |
 | Dancer | Stephanie Pope |
 | Dancer | Vince Cole |
@@ -554,7 +769,9 @@ No pre-Broadway engagement recorded.
 | Dancer | Amelia Marshall |
 | Dancer | Kim Darwin |
 | Dancer | Lloyd Culbreath |
+| Dancer; Little Willie | Roumel Reaux |
 | Dancin' Dan | Gary Chapman |
+| Dancin' Dan; Kokomo | Gary Chapman |
 | First Narrator | Wayne Cilento |
 | Judge and Bandleader | James Stovall |
 | Judge and Bandleader | Bernard J Marsh |
@@ -565,6 +782,7 @@ No pre-Broadway engagement recorded.
 | Millie (film sequence) | Mennie Nelson |
 | Otis | Alde Lewis Jr. |
 | Phoebe | Desiree Coleman |
+| Second Narrator | Bruce Anthony Davis |
 | Second Shadow | Barbara Yeager |
 | Slick | Byron Utley |
 | Slick | Larry Marshall |
@@ -576,12 +794,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charley; Slick | Byron Utley | Understudy/Swing |
+| Dancer | Diana Laurenson | Understudy/Swing |
+| Dancer; Second Narrator | Bryant Baldwin | Understudy/Swing |
+| Dancer; Sunnyboy | Vince Cole | Understudy/Swing |
+| Dancin' Dan | Ciscoe Bruton II | Understudy/Swing |
+| Dancin' Dan; Otis | Roumel Reaux | Understudy/Swing |
+| First Narrator | Frank Mastrocola | Understudy/Swing |
+| First Shadow; Lilly; Second Shadow | Stephanie Pope | Understudy/Swing |
+| First Shadow; Second Shadow | Kim Darwin | Understudy/Swing |
+| Judge and Bandleader; Sunnyboy | James Stovall | Understudy/Swing |
+| Kokomo | Kenneth Hanson | Understudy/Swing |
+| Pearl | Cady Huffman | Understudy/Swing |
+| Phoebe | Amelia Marshall | Understudy/Swing |
+| Willie | Lloyd Culbreath | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Ralph Burns |
 | conductor | Gordon Lowry Harrell |
 | lyricist | Joseph Young |
 | lyricist (english) | Irving Caesar |
@@ -591,6 +829,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Christopher Chadman |
+| Choreographer | Bob Fosse |
+| Director | Bob Fosse |
 | assistant to the choreographer | Linda Haberman |
 | associate choreographer | Christopher Chadman |
 | director | Bob Fosse |
@@ -599,6 +840,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Romaine Green |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Peter Larkin |
+| Sound Design | Abe Jacob |
 | costume designer | Patricia Zipprodt |
 | hair designer | Romaine Greene |
 | lighting designer | Jules Fisher |
@@ -609,6 +855,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Howard Feuer |
+| Company Manager | Steven H David |
+| Executive Producer | Jules Fisher |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Jerome Minskoff, Roger Berlind, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Howard Feuer |
 | company manager | Steven H David |
@@ -621,6 +874,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kenneth Hanson, Randall Whitescarver |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Barry Kearsley, Perry Cline |
 | assistant stage manager | Randall Whitescarver |
 | production stage manager | Phil Friedman |
 | stage manager | Barry Kearsley |
@@ -629,12 +885,69 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Luico Hopper |
+| Keyboard 3 | Myles Chase |
+| On-Stage Band - Bass | Earl May |
+| On-Stage Band - Clarinet | William Shadel |
+| On-Stage Band - Drums | Brian Brake |
+| On-Stage Band - Piano | J Leonard Oxley |
+| On-Stage Band - Trombone | Britt Woodman |
+| On-Stage Band - Trumpet | Joe Mosello |
 | keyboard 3 | Myles Chase |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on the film "Big Deal on Madonna Street" | Mario Monicelli |
+| Book | Bob Fosse |
+| Conducted | Gordon Lowry Harrell |
+| Dance Captain | Valarie Pettiford |
+| Featured Songs ("Ain't She Sweet", "Happy Days are Here Again") | Milton Ager |
+| Featured Songs ("Life is Just a Bowl of Cherries," "Button Up Your Overcoat," "I'm Sitting on Top of the World") | Ray Henderson |
+| Featured Songs with Lyrics ("Button Up Your Overcoat") | Buddy DeSylva |
+| Featured Songs with Lyrics ("I've Got a Feelin' You're Foolin'") | Arthur Freed |
+| Featured Songs with Lyrics ("Me and My Shadow", "I Found a Million Dollar Baby") | Billy Rose |
+| Featured Songs with Lyrics ("Now's The Time to Fall in Love") | Al Sherman |
+| Featured Songs with Lyrics ("Pick Yourself Up") | Dorothy Fields |
+| Featuring songs "Ain't We Got Fun" | Richard A Whiting |
+| Featuring songs "Beat Me Daddy Eight to the Bar" | Don Raye, Eleanor Sheehy, Hughie Prince |
+| Featuring songs "Charley My Boy" | Ted Fiorito |
+| Featuring songs "Chicago", "Daddy, You've Been a Mother to Me" | Fred Fisher |
+| Featuring songs "Everybody Loves My Baby" | Spencer Williams |
+| Featuring songs "For No Good Reason at All" | Abel Baer, Joseph Young, Samuel W. Lewis |
+| Featuring songs "Hold Tight, Hold Tight" | Edward Robinson, Jerry Brandow, Leonard Kent, Leonard Ware, Willie Spottswood |
+| Featuring songs "I Found a Million Dollar Baby" | Harry Warren |
+| Featuring songs "I'm Just Wild About Harry" | Eubie Blake |
+| Featuring songs "I've Got a Feelin' You're Foolin'" | Nacio Herb Brown |
+| Featuring songs "Just a Gigolo" | Lionello Casucci |
+| Featuring songs "Love is Just Around the Corner" | Lewis E Gensler |
+| Featuring songs "Me and My Shadow" | Al Jolson, Dave Dreyer |
+| Featuring songs "Now's The Time to Fall in Love" | Al Lewis |
+| Featuring songs "Pick Yourself Up" | Jerome Kern |
+| Featuring songs "The Music Goes 'Round and 'Round" | Edward Farley, Michael Riley |
+| Featuring songs "Who's Your Little Whozis" | Ben Bernie, Hal Goering |
+| Featuring songs "Yes Sir, That's My Baby" | Walter Donaldson |
+| Featuring songs with lyrics "Ain't She Sweet", "Happy Days are Here Again" | Jack Yellen |
+| Featuring songs with lyrics "Ain't We Got Fun" | Raymond B Egan |
+| Featuring songs with lyrics "Beat Me Daddy Eight to the Bar" | Don Raye, Eleanor Sheehy, Hughie Prince |
+| Featuring songs with lyrics "Charley My Boy", "Ain't We Got Fun", "Yes Sir, That's My Baby" | Gus Kahn |
+| Featuring songs with lyrics "Chicago", "Daddy, You've Been a Mother To Me" | Fred Fisher |
+| Featuring songs with lyrics "Everybody Loves My Baby" | Jack Palmer |
+| Featuring songs with lyrics "Hold Tight, Hold Tight" | Edward Robinson, Jerry Brandow, Leonard Kent, Leonard Ware, Willie Spottswood |
+| Featuring songs with lyrics "I Found a Million Dollar Baby" | Mort Dixon |
+| Featuring songs with lyrics "I'm Just Wild About Harry" | Noble Sissle |
+| Featuring songs with lyrics "I'm Sitting on Top of the World" | Joseph Young, Samuel M. Lewis |
+| Featuring songs with lyrics "Life is Just a Bowl of Cherries", "Button Up Your Overcoat" | Lew Brown |
+| Featuring songs with lyrics "Love is Just Around the Corner" | Leo Robin |
+| Featuring songs with lyrics "The Music Goes 'Round and 'Round" | Red Hodgson |
+| Featuring songs with lyrics "Who's Your Little Whozis" | Walter Hirsch |
+| Featuring songs with lyrics (English) "Just a Gigolo" | Irving Caesar |
+| Featuring songs with lyrics (original) "Just a Gigolo" | Julius Brammer |
+| Music Arrangements | Gordon Lowry Harrell |
+| Photographer | Martha Swope and Associates |
+| Produced in association with | Jonathan Farkas |
+| Technical Supervisor | Jeremiah Harris Associates |
 | bookwriter | Bob Fosse |
 | dance captain | Valarie Pettiford |
 | music contractor | "Red" Seymour Press |
@@ -684,12 +997,9 @@ In Chicago in the 1930s a group of small-time unemployed African-American men pl
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

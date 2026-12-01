@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-09-01"
-  closing: null
+  closing: "1928-07-01"
 counts:
   previews: null
   performances: 372
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1927-09-01"
-      end: null
+      end: "1928-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Waiter; Jack"
+      performer: "Wilkie Dodsworth"
+      person_id: "109911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fireman; Scotty"
+      performer: "Jack B Shea"
+      person_id: "50058"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,18 +227,37 @@ people:
       role: "musical director"
       name: "Paul Van Loan"
       person_id: "88061"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Van Loan"
+      person_id: "88061"
     - department: "direction"
       role: "director"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Hopkins"
       person_id: "7072"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ted Clancy"
+      person_id: "pbp-tedclancy"
+      character: "A Waiter; Jack"
 box_office:
   source: null
   first_week: null
@@ -257,7 +290,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -296,12 +328,13 @@ Burlesque was a hit play of the 1927-1928 Broadway season, and had a successful 
 | --- | --- |
 | Opened | 1927-09-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-07-01 |
 | Performances | 372 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -312,6 +345,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Fireman | Jack B Shea |
+| A Fireman; Scotty | Jack B Shea |
+| A Waiter; Jack | Wilkie Dodsworth |
 | Bonny | Barbara Stanwyck |
 | Bozo | Mitty De Vere |
 | Girl of the Chorus | Dorothy De Clue |
@@ -343,27 +378,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Waiter; Jack | Ted Clancy | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Paul Van Loan |
 | musical director | Paul Van Loan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Hopkins |
 | director | Arthur Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hopkins |
 
 ## Stage Crew
 
@@ -377,6 +423,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Chorus Dances arranged | Mary Jennings |
+| Featured Songs | Albert Von Tilzer, Joe Trent, Peter De Rose |
+| Writer | Arthur Hopkins, George Manker Watters |
 | playwright | George Manker Watters |
 
 ## Box Office
@@ -398,7 +447,6 @@ The second act takes place at a hotel suite in New York City. Success and fame h
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

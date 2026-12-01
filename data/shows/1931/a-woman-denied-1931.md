@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-02-25"
-  closing: null
+  closing: "1931-03-01"
 counts:
   previews: null
   performances: 37
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1931-02-25"
-      end: null
+      end: "1931-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -94,8 +94,15 @@ people:
       role: "director (staging)"
       name: "Lee Elmore"
       person_id: "65608"
+    - department: "direction"
+      role: "Staging"
+      name: "Lee Elmore"
+      person_id: "65608"
   producers:
     - role: "producer"
+      name: "Jimmie Cooper"
+      person_id: "55609"
+    - role: "Producer"
       name: "Jimmie Cooper"
       person_id: "55609"
   crew: []
@@ -134,7 +141,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -164,12 +170,13 @@ sources:
 | --- | --- |
 | Opened | 1931-02-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-03-01 |
 | Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -194,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,6 +213,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lee Elmore |
 | director (staging) | Lee Elmore |
 
 ## Design
@@ -212,6 +224,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jimmie Cooper |
 | producer | Jimmie Cooper |
 
 ## Stage Crew
@@ -226,6 +239,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the Italian) | Gennaro Mario Curci |
+| Writer | Jean Bart |
 | playwright | Jean Bart |
 
 ## Box Office
@@ -246,7 +261,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

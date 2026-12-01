@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-08-07"
-  closing: null
+  closing: "1933-08-12"
 counts:
   previews: null
   performances: 8
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1933-08-07"
-      end: null
+      end: "1933-08-12"
       note: null
   pre_broadway:
     flagged: false
@@ -297,6 +297,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Isabel"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charlotte LaRose"
+      person_id: "17334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith; Ensemble"
+      performer: "Frances Moore"
+      person_id: "34760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Stanley"
+      performer: "Frank Moulan"
+      person_id: "35793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kate"
+      performer: "Mabel Thompson"
+      person_id: "71117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard"
+      performer: "Herbert Waterous"
+      person_id: "82734"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -305,11 +347,22 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  producers: []
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+  producers:
+    - role: "Producer"
+      name: "Milton Aborn"
+      person_id: "80047"
   crew: []
   orchestra: []
   replacements: []
@@ -345,7 +398,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -371,7 +423,7 @@ sources:
 
 # The Pirates of Penzance
 
-*Revival musical · opened 07 August 1933 at the Majestic Theatre (Broadway), New York*
+*Revival musical · opened 07 August 1933 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -385,12 +437,13 @@ The Pirates of Penzance was the fifth Gilbert and …
 | --- | --- |
 | Opened | 1933-08-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-08-12 |
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -401,12 +454,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Edith | Frances Moore |
+| Edith; Ensemble | Frances Moore |
 | Edward | William Danforth |
 | Ensemble | Thomas Green |
 | Ensemble | Adele Story |
 | Ensemble | Vera Muller |
 | Ensemble | Celia Schiffrin |
 | Ensemble | Charlotte La Rose |
+| Ensemble | Charlotte LaRose |
 | Ensemble | Donald Walters |
 | Ensemble | Eleanor Manning |
 | Ensemble | Frances Baviello |
@@ -432,9 +487,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Basil Prock |
 | Ensemble | Rudolph Glaisek |
 | Ensemble | Bert Melrose |
+| Ensemble; Isabel | Frances Baviello |
+| Ensemble; Kate | Mabel Thompson |
 | Frederic | Roy Cropper |
 | Mabel | Ruth Altman |
+| Major General Stanley | Frank Moulan |
 | Major-General Stanley | Frank Moulan |
+| Richard | Herbert Waterous |
 | Richard | Herbert Waterous |
 | Ruth | Vera Ross |
 | Samuel | Allen Waterous |
@@ -445,6 +504,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -453,17 +516,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks Costume Company |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Milton Aborn |
 
 ## Stage Crew
 
@@ -477,6 +544,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -506,7 +575,6 @@ Left alone, Frederic, who is to lead the police, reflects on his opportunity to 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

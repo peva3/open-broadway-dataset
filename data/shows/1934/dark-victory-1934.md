@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-11-07"
-  closing: null
+  closing: "1934-12-29"
 counts:
   previews: null
   performances: 51
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1934-11-07"
-      end: null
+      end: "1934-12-29"
       note: null
   pre_broadway:
     flagged: false
@@ -108,12 +108,23 @@ people:
       role: "director (staging)"
       name: "Robert Milton"
       person_id: "94552"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Milton"
+      person_id: "94552"
     - department: "design"
       role: "scenic designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
   producers:
     - role: "producer"
+      name: "Alexander McKaig"
+      person_id: "2667"
+    - role: "Producer"
       name: "Alexander McKaig"
       person_id: "2667"
   crew: []
@@ -151,7 +162,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -189,12 +199,13 @@ Dark Victory is a 1934 Broadway play written by George Brewer Jr. and Bertram Bl
 | --- | --- |
 | Opened | 1934-11-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-12-29 |
 | Performances | 51 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -221,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,18 +244,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Milton |
 | director (staging) | Robert Milton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander McKaig |
 | producer | Alexander McKaig |
 
 ## Stage Crew
@@ -255,6 +273,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bertram Bloch, George Brewer |
 | playwright | George Brewer |
 
 ## Box Office
@@ -275,7 +294,6 @@ Judith Traherne is a Long Island socialite whose life is spent in frivolous, hed
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

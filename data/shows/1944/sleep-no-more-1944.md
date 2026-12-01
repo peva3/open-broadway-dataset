@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1944-08-31"
       end: "1944-09-04"
@@ -121,6 +121,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Smithers"
+      performer: "John \"Skins\" Miller"
+      person_id: "pbp-johnskinsmiller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Riley"
+      performer: "Len D Hollister"
+      person_id: "65921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Sgt. Krump"
+      performer: "G Swayne Gordon"
+      person_id: "37377"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,12 +150,23 @@ people:
       role: "director"
       name: "Cledge Roberts"
       person_id: "18949"
+    - department: "direction"
+      role: "Director"
+      name: "Cledge Roberts"
+      person_id: "18949"
     - department: "design"
       role: "scenic designer"
       name: "Albert A Ostrander"
       person_id: "1992"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert A Ostrander"
+      person_id: "1992"
   producers:
     - role: "producer"
+      name: "Clyde Elliott"
+      person_id: "19203"
+    - role: "Producer"
       name: "Clyde Elliott"
       person_id: "19203"
   crew: []
@@ -198,7 +230,7 @@ sources:
 
 # Sleep No More
 
-*Original play · opened 31 August 1944 at the Cort Theatre (Broadway), New York*
+*Original play · opened 31 August 1944 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -226,11 +258,12 @@ Sleep No More, a 1966 book by George Sims as Paul Cain (pen name)
 | --- | --- |
 | Opened | 1944-08-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-09-04 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -242,6 +275,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Detective Sergeant Krump | G Swayne Gordon |
+| Detective Sgt. Krump | G Swayne Gordon |
 | Diana Clark | Patricia Ryan |
 | George Slater | Raymond Bramley |
 | H. Clifford Gates | Robert Armstrong |
@@ -249,10 +283,12 @@ No pre-Broadway engagement recorded.
 | John B. Timmons | Edward B Latimer |
 | Millie Jenkins | Louise Larabee |
 | Mr. McClellan | Horace Cooper |
+| Mr. Riley | Len D Hollister |
 | Mr. Riley | Len Hollister |
 | Mrs. Ridgeway | Doris Underwood |
 | Oscar Ridgeway | Gerard Martin |
 | Smithers | "Skins" John Miller |
+| Smithers | John "Skins" Miller |
 | William Jennings Brown | George Offerman Jr. |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -260,6 +296,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -269,18 +309,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cledge Roberts |
 | director | Cledge Roberts |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Albert A Ostrander |
 | scenic designer | Albert A Ostrander |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Clyde Elliott |
 | producer | Clyde Elliott |
 
 ## Stage Crew
@@ -295,6 +338,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Strawn, Lee Loeb |
 | playwright | Arthur Strawn |
 
 ## Box Office

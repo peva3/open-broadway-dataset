@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-01-19"
-  closing: null
+  closing: "1933-02-04"
 counts:
   previews: null
   performances: 265
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1932-01-19"
-      end: null
+      end: "1933-02-04"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Leo Kennedy"
+      person_id: "66097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Balfour"
+      person_id: "110219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pratt"
+      performer: "John L Kearney"
+      person_id: "57925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Arthur S Ross"
+      person_id: "7280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gertrude Ritchie"
+      person_id: "40348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slim Scanlon"
+      performer: "Henry Norell"
+      person_id: "46302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edwin Redding"
+      person_id: "28568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Curtis Karpe"
+      person_id: "20138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clyde Veaux"
+      person_id: "19228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eleanor King"
+      person_id: "29087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bernard Granville"
+      person_id: "9605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles McClelland"
+      person_id: "16717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cossack; Police Sergeant"
+      performer: "Charles McClelland"
+      person_id: "16717"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,13 +241,34 @@ people:
       role: "director"
       name: "Frank Craven"
       person_id: "35336"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Craven"
+      person_id: "35336"
   producers:
     - role: "producer"
       name: "Alexander McKaig"
       person_id: "2667"
+    - role: "Producer"
+      name: "Alexander McKaig"
+      person_id: "2667"
+    - role: "Producer"
+      name: "Jules J Leventhal"
+      person_id: "60868"
+    - role: "Producer"
+      name: "O E Wee"
+      person_id: "85604"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Anthony Ross"
+      person_id: "89513"
+      character: "Cossack"
+    - role: "Replacement Performer"
+      name: "William Melville"
+      person_id: "111169"
+      character: "Police Sergeant"
 box_office:
   source: null
   first_week: null
@@ -189,7 +301,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -228,12 +339,13 @@ Whistling in the Dark is a play in three acts by Laurence Gross and Edward Child
 | --- | --- |
 | Opened | 1932-01-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-02-04 |
 | Performances | 265 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -247,6 +359,7 @@ No pre-Broadway engagement recorded.
 | Cap O'Rorke | Horace Cooper |
 | Charlie Shaw | Arthur R Vinton |
 | Cossack | Charles McClelland |
+| Cossack; Police Sergeant | Charles McClelland |
 | Doggy | John S Irwin |
 | Herman Lefkowitz | Joseph Kleema |
 | Hilda | Martha Mayo |
@@ -255,9 +368,21 @@ No pre-Broadway engagement recorded.
 | Miriam | Helen Mehrmann |
 | Policeman | Arthur Hebert |
 | Pratt | John Kearney |
+| Pratt | John L Kearney |
 | Ray | John Kane |
+| Slim Scanlon | Henry Norell |
 | Slim Scanlon | S Henry Norell |
 | Toby Van Buren | Claire Trevor |
+| Unnamed role | William Balfour |
+| Unnamed role | Charles McClelland |
+| Unnamed role | Clyde Veaux |
+| Unnamed role | Curtis Karpe |
+| Unnamed role | Edwin Redding |
+| Unnamed role | Eleanor King |
+| Unnamed role | Gertrude Ritchie |
+| Unnamed role | Leo Kennedy |
+| Unnamed role | Arthur S Ross |
+| Unnamed role | Bernard Granville |
 | Wallace Porter | Ernest Truex |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -265,6 +390,13 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cossack | Anthony Ross | Replacement Performer |
+| Police Sergeant | William Melville | Replacement Performer |
 
 ## Music
 
@@ -274,6 +406,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Craven |
 | director | Frank Craven |
 
 ## Design
@@ -284,6 +417,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander McKaig, Jules J Leventhal, O E Wee |
 | producer | Alexander McKaig |
 
 ## Stage Crew
@@ -298,6 +432,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Childs Carpenter, Laurence Gross |
 | playwright | Laurence Gross |
 
 ## Box Office
@@ -318,7 +453,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

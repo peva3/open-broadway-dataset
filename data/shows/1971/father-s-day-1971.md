@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-03-01"
   opening: "1971-03-16"
   closing: "1971-03-16"
 counts:
-  previews: null
+  previews: 16
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -100,12 +100,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Tom"
+      performer: "William Biff McGuire"
+      person_id: "110256"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Louise; Marian"
+      performer: "Rue McClanahan"
+      person_id: "96838"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard; Tom"
+      performer: "Michael Prince"
+      person_id: "79080"
+      covers: null
+      start: null
+      end: null
+    - character: "Estelle"
+      performer: "Garn Stephens"
+      person_id: "37617"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold"
+      performer: "Gene Tyburn"
+      person_id: "38045"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Donald Moffat"
+      person_id: "24336"
+    - department: "direction"
+      role: "Director"
       name: "Donald Moffat"
       person_id: "24336"
     - department: "design"
@@ -116,10 +151,28 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "producer"
       name: "Joseph Kipness"
       person_id: "59728"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+    - role: "Producer"
+      name: "Lawrence Kasha"
+      person_id: "65327"
   crew:
     - role: "stage manager"
       name: "Gene Tyburn"
@@ -127,6 +180,12 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Gene Tyburn"
+      person_id: "38045"
   orchestra: []
   replacements: []
 box_office:
@@ -188,11 +247,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -231,7 +287,8 @@ While the original Broadway production of Father's Day was panned by critics, Ha
 | Field | Value |
 | --- | --- |
 | Opened | 1971-03-16 |
-| Previewed from | — |
+| Previewed from | 1971-03-01 |
+| Previews | 16 |
 | Closed | 1971-03-16 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -257,12 +314,22 @@ No pre-Broadway engagement recorded.
 | Richard | Donald Moffat |
 | Richard | Michael Prince |
 | Tom | Biff McGuire |
+| Tom | William Biff McGuire |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Estelle | Garn Stephens | Understudy/Swing |
+| Harold | Gene Tyburn | Understudy/Swing |
+| Louise; Marian | Rue McClanahan | Understudy/Swing |
+| Richard; Tom | Michael Prince | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -272,12 +339,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald Moffat |
 | director | Donald Moffat |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ann Roth |
 | scenic designer | Jo Mielziner |
 
@@ -285,6 +356,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Joseph M Grossman |
+| General Manager | Philip Adler |
+| Press Associate | Bill Doll &amp; Company, Inc., Dick Williams, Susan L Schulman, Virginia Holden |
+| Producer | Joseph Kipness, Lawrence Kasha |
 | company manager | Joseph M Grossman |
 | general manager | Philip Adler |
 | press associate | Dick Williams |
@@ -294,6 +369,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Gene Tyburn |
 | production stage manager | Phil Friedman |
 | stage manager | Gene Tyburn |
 
@@ -305,6 +382,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Oliver Hailey |
 | playwright | Oliver Hailey |
 | production associate | Phyllis Dukore |
 
@@ -333,15 +411,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

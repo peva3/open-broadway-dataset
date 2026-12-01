@@ -150,8 +150,15 @@ people:
       role: "director (staging)"
       name: "Stuart Beebe"
       person_id: "101808"
+    - department: "direction"
+      role: "Staging"
+      name: "Stuart Beebe"
+      person_id: "101808"
   producers:
     - role: "producer"
+      name: "Alexander Burke"
+      person_id: "2587"
+    - role: "Producer"
       name: "Alexander Burke"
       person_id: "2587"
   crew: []
@@ -220,6 +227,7 @@ sources:
 | --- | --- |
 | Opened | 1932-08-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -258,6 +266,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -266,6 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Stuart Beebe |
 | director (staging) | Stuart Beebe |
 
 ## Design
@@ -276,6 +289,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander Burke |
 | producer | Alexander Burke |
 
 ## Stage Crew
@@ -290,6 +304,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph Jay Ingerlid |
 | playwright | Joseph Jay Ingerlid |
 
 ## Box Office

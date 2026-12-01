@@ -13,8 +13,8 @@ dates:
   opening: "2009-08-02"
   closing: "2010-01-10"
 counts:
-  previews: null
-  performances: 0
+  previews: 8
+  performances: 185
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -198,6 +198,181 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Karina Smirnoff"
+      person_id: "61871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Murphy"
+      person_id: "76136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maksim Chmerkovskiy"
+      person_id: "71731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kym Johnson"
+      person_id: "pbp-kymjohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Maksim Chmerkovskiy"
+      person_id: "71731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sharna Burgess"
+      person_id: "99512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Henry Byalikov"
+      person_id: "pbp-henrybyalikov"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kevin Clifton"
+      person_id: "63613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sasha Farber"
+      person_id: "98852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jeremy Garner"
+      person_id: "54726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gordana Grandosek"
+      person_id: "41231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Patrick Helm"
+      person_id: "87194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sarah Hives"
+      person_id: "98735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Melanie Hooper"
+      person_id: "78042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Peta Murgatroyd"
+      person_id: "88961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Giselle Peacock"
+      person_id: "40678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nuria Santalucia"
+      person_id: "85577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sarah Soriano"
+      person_id: "98807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Damon Sugden"
+      person_id: "20595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Rebecca Sugden"
+      person_id: "91900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Trent Whiddon"
+      person_id: "pbp-trentwhiddon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Damian Whitewood"
+      person_id: "20580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robin Windsor"
+      person_id: "95196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocalist"
+      performer: "Ricky Rojas"
+      person_id: "93384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocalist"
+      performer: "Rebecca Tapia"
+      person_id: "91903"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,10 +381,26 @@ people:
       role: "conductor"
       name: "Henry Soriano"
       person_id: "46391"
+    - department: "music"
+      role: "Conductor"
+      name: "Henry Soriano"
+      person_id: "46391"
     - department: "direction"
       role: "choreographer"
       name: "Jason Gilkison"
       person_id: "53122"
+    - department: "direction"
+      role: "Director"
+      name: "Jason Gilkison"
+      person_id: "53122"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jason Gilkison"
+      person_id: "53122"
+    - department: "direction"
+      role: "Director of Marketing & Promotions"
+      name: "Allied Live"
+      person_id: "3854"
     - department: "design"
       role: "costume designer"
       name: "Janet Hine"
@@ -230,6 +421,26 @@ people:
       role: "lighting designer"
       name: "Rick Belzer"
       person_id: "93311"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Costume Design"
+      name: "Janet Hine"
+      person_id: "52879"
+    - department: "design"
+      role: "Costume Design Based on the Original Design by"
+      name: "John Van Gastel"
+      person_id: "58725"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rick Belzer"
+      person_id: "93311"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "producer (by special arrangement with)"
       name: "Dance Partner Inc"
@@ -240,6 +451,87 @@ people:
     - role: "associate producer"
       name: "Peta Roby"
       person_id: "88962"
+    - role: "Producer"
+      name: "Joe Watson"
+      person_id: "56537"
+    - role: "Producer"
+      name: "Carrie Ann Inaba"
+      person_id: "pbp-carrieanninaba"
+    - role: "Producer"
+      name: "Harley Medcalf"
+      person_id: "43187"
+    - role: "Producer"
+      name: "Richard Levi"
+      person_id: "pbp-richardlevi"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Producer"
+      name: "Raise the Roof"
+      person_id: "pbp-raisetheroof"
+    - role: "Producer"
+      name: "Lawrence S Toppall"
+      person_id: "65381"
+    - role: "Producer"
+      name: "Lauren Stevens"
+      person_id: "65099"
+    - role: "Producer"
+      name: "Marianne Mills"
+      person_id: "pbp-mariannemills"
+    - role: "Producer"
+      name: "Tom and Angie Benigno"
+      person_id: "pbp-tomandangiebenigno"
+    - role: "Producer"
+      name: "Sharon Klein"
+      person_id: "pbp-sharonklein"
+    - role: "Producer"
+      name: "David W. Caldwell"
+      person_id: "pbp-davidwcaldwell"
+    - role: "Producer"
+      name: "Chris Allen"
+      person_id: "pbp-chrisallen"
+    - role: "Producer"
+      name: "Sharon A. Carr"
+      person_id: "pbp-sharonacarr"
+    - role: "Producer"
+      name: "Janet Pailet"
+      person_id: "pbp-janetpailet"
+    - role: "Producer"
+      name: "Danzansky Partners"
+      person_id: "pbp-danzanskypartners"
+    - role: "Producer"
+      name: "The Production Studio"
+      person_id: "pbp-theproductionstudio"
+    - role: "Producer"
+      name: "Bud Martin"
+      person_id: "13380"
+    - role: "Producer"
+      name: "Greg Schaffert"
+      person_id: "41907"
+    - role: "Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Associate Producer"
+      name: "Dan Frishwasser"
+      person_id: "pbp-danfrishwasser"
+    - role: "Associate Producer"
+      name: "Peta Roby"
+      person_id: "88962"
+    - role: "Associate Producer"
+      name: "Nic Notley"
+      person_id: "pbp-nicnotley"
+    - role: "Associate Producer"
+      name: "Brad Bauner"
+      person_id: "pbp-bradbauner"
   crew:
     - role: "production stage manager"
       name: "Bruce Bolton"
@@ -247,6 +539,18 @@ people:
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Manager"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Production Stage Manager"
+      name: "Bruce Fossey Bolton"
+      person_id: "pbp-brucefosseybolton"
+    - role: "Assistant Stage Manager"
+      name: "Suzanne Apicella"
+      person_id: "pbp-suzanneapicella"
   orchestra:
     - instrument: "saxophone"
       performer: "David Mann"
@@ -260,7 +564,71 @@ people:
       performer: "Roger Squitero"
       person_id: "95465"
       chair: null
-  replacements: []
+    - instrument: "Percussion"
+      performer: "Henry Soriano"
+      person_id: "46391"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Roger Squitero"
+      person_id: "95465"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "David Mann"
+      person_id: "22032"
+      chair: null
+    - instrument: "Violin/Guitar"
+      performer: "Earl Maneein"
+      person_id: "26409"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Gary Wright"
+      person_id: "37788"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Anya Garnis"
+      person_id: "6401"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Pasha Kovalev"
+      person_id: "86757"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Artem Chigvintsev"
+      person_id: "pbp-artemchigvintsev"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Derek Hough"
+      person_id: "pbp-derekhough"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Emma Slater"
+      person_id: "pbp-emmaslater"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Irina Boubnovskaia"
+      person_id: "pbp-irinaboubnovskaia"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Karen Hauer"
+      person_id: "pbp-karenhauer"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Katarina Stumpfova"
+      person_id: "pbp-katarinastumpfova"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Mirko Sciolan"
+      person_id: "pbp-mirkosciolan"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Vaidotas Skimelis"
+      person_id: "pbp-vaidotasskimelis"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "MiG Ayesa"
+      person_id: "pbp-migayesa"
+      character: "Vocalist"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-07-26"
@@ -454,8 +822,9 @@ Burn the Floor is a live dance show which has performed around the world, includ
 | --- | --- |
 | Opened | 2009-08-02 |
 | Previewed from | 2009-07-25 |
+| Previews | 8 |
 | Closed | 2010-01-10 |
-| Performances | unknown |
+| Performances | 185 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
@@ -469,6 +838,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dancer | Damian Whitewood |
+| Dancer | Damon Sugden |
+| Dancer | Giselle Peacock |
+| Dancer | Gordana Grandosek |
+| Dancer | Jeremy Garner |
+| Dancer | Karina Smirnoff |
+| Dancer | Kevin Clifton |
+| Dancer | Maksim Chmerkovskiy |
+| Dancer | Melanie Hooper |
+| Dancer | Nuria Santalucia |
+| Dancer | Patrick Helm |
+| Dancer | Peta Murgatroyd |
+| Dancer | Rebecca Sugden |
+| Dancer | Robin Windsor |
+| Dancer | Sarah Hives |
+| Dancer | Sarah Soriano |
+| Dancer | Sasha Farber |
+| Dancer | Sharna Burgess |
+| Dancer | Henry Byalikov |
+| Dancer | Trent Whiddon |
 | Performer | Trent Widdon |
 | Performer | Damian Whitewood |
 | Performer | Damon Sugden |
@@ -493,6 +882,11 @@ No pre-Broadway engagement recorded.
 | Performer | Sarah Soriano |
 | Performer | Sasha Farber |
 | Performer | Sharna Burgess |
+| Unnamed role | Maksim Chmerkovskiy |
+| Unnamed role | Mary Murphy |
+| Unnamed role | Kym Johnson |
+| Vocalist | Rebecca Tapia |
+| Vocalist | Ricky Rojas |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -500,22 +894,48 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancer | Gary Wright | Replacement Performer |
+| Dancer | Anya Garnis | Replacement Performer |
+| Dancer | Pasha Kovalev | Replacement Performer |
+| Dancer | Artem Chigvintsev | Replacement Performer |
+| Dancer | Derek Hough | Replacement Performer |
+| Dancer | Emma Slater | Replacement Performer |
+| Dancer | Irina Boubnovskaia | Replacement Performer |
+| Dancer | Karen Hauer | Replacement Performer |
+| Dancer | Katarina Stumpfova | Replacement Performer |
+| Dancer | Mirko Sciolan | Replacement Performer |
+| Dancer | Vaidotas Skimelis | Replacement Performer |
+| Vocalist | MiG Ayesa | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Henry Soriano |
 | conductor | Henry Soriano |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jason Gilkison |
+| Director | Jason Gilkison |
+| Director of Marketing & Promotions | Allied Live |
 | choreographer | Jason Gilkison |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Janet Hine |
+| Costume Design Based on the Original Design by | John Van Gastel |
+| Lighting Design | Rick Belzer |
+| Scenic Design | Ray Klausen |
+| Sound Design | Peter Fitzgerald |
 | costume designer | Janet Hine |
 | costume designer (based on original designs by) | John Van Gastel |
 | lighting designer | Rick Belzer |
@@ -526,6 +946,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Brad Bauner, Dan Frishwasser, Nic Notley, Peta Roby |
+| Company Manager | Adam J Miller, Sammy Ledbetter |
+| General Manager | Frankel Green Theatrical Management, Joe Watson |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Leanne Schanzer Promotions |
+| Online Advertising, Marketing & Design | Art Meets Commerce |
+| Press Representative | Chris Boneau, Jackie Green, Kelly Guiod |
+| Producer | Bud Martin, Carrie Ann Inaba, Chris Allen, Danzansky Partners, David W. Caldwell, Greg Schaffert, Harley Medcalf, Janet Pailet, Joe Watson, Lauren Stevens, Lawrence S Toppall, Marc Routh, Marianne Mills, Raise the Roof, Richard Frankel, Richard Levi, Sharon A. Carr, Sharon Klein, Steven Baruch, Terry Schnuck, The Production Studio, Tom Viertel, Tom and Angie Benigno |
+| Specialty Press Representative | Act-e Marketing Solutions |
 | advertising | Inc. Serino Coyne |
 | associate producer | Peta Roby |
 | company manager | Sammy Ledbetter |
@@ -538,6 +968,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Suzanne Apicella |
+| Production Manager | Peter Fulbright, Tech Production Services, Inc. |
+| Production Stage Manager | Bruce Fossey Bolton |
 | production manager | Peter Fulbright |
 | production stage manager | Bruce Bolton |
 
@@ -545,6 +978,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Percussion | Henry Soriano, Roger Squitero |
+| Saxophone | David Mann |
+| Violin/Guitar | Earl Maneein |
 | percussion | Roger Squitero |
 | saxophone | David Mann |
 | violin/guitar | Earl Maneein |
@@ -553,6 +989,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Consultant | Raj Kapoor |
+| Music Consultant | Charlie Hull |
+| Music Coordinator | John Miller |
+| Photographer | Joan Marcus |
+| Produced by Special Arrangement with | Dance Partner Inc |
 | creative consultant | Raj Kapoor |
 | music consultant | Charlie Hull |
 | musical coordinator | John Miller |

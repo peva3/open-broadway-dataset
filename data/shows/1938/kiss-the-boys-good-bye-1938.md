@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-09-28"
-  closing: null
+  closing: "1939-05-20"
 counts:
   previews: null
   performances: 286
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1938-09-28"
-      end: null
+      end: "1939-05-20"
       note: null
   pre_broadway:
     flagged: false
@@ -121,16 +121,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Top Rumson"
+      performer: "Hugh Marlowe"
+      person_id: "47704"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
+    - role: "Producer"
       name: "Brock Pemberton"
       person_id: "13045"
   crew:
@@ -138,6 +156,12 @@ people:
       name: "Paul A Foley"
       person_id: "87405"
     - role: "assistant stage manager"
+      name: "Wyman Holmes"
+      person_id: "112151"
+    - role: "Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
+    - role: "Assistant Stage Manager"
       name: "Wyman Holmes"
       person_id: "112151"
   orchestra: []
@@ -175,7 +199,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -204,12 +227,13 @@ sources:
 | --- | --- |
 | Opened | 1938-09-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-05-20 |
 | Performances | 286 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -232,6 +256,7 @@ No pre-Broadway engagement recorded.
 | Maimie | Ollie Burgoyne |
 | Myra Stanhope | Benay Venuta |
 | Oscar | Lex Lindsay |
+| Top Rumson | Hugh Marlowe |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -239,24 +264,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Antoinette Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ned Armstrong |
+| Producer | Brock Pemberton |
 | press representative | Ned Armstrong |
 | producer | Brock Pemberton |
 
@@ -264,6 +298,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Wyman Holmes |
+| Stage Manager | Paul Foley |
 | assistant stage manager | Wyman Holmes |
 | stage manager | Paul A Foley |
 
@@ -275,6 +311,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Arrangements and Orchestra | Alexander Haas |
+| Writer | Clare Boothe Luce |
 | theatre owner / operator | Gilbert Miller |
 
 ## Box Office
@@ -295,7 +333,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

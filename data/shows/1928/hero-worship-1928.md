@@ -58,6 +58,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sam Robbins"
+      performer: "Johnny Mercer"
+      person_id: "58958"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -66,6 +73,12 @@ people:
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
+    - role: "Producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
+      name: "The Manhattan Little Theatre Club, Inc."
+      person_id: "pbp-themanhattanlittletheatreclubinc"
   crew: []
   orchestra: []
   replacements: []
@@ -131,6 +144,7 @@ sources:
 | --- | --- |
 | Opened | 1928-05-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-05-11 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -150,12 +164,17 @@ No pre-Broadway engagement recorded.
 | Mrs. Robbins | Lucy McIntire |
 | Sally Mitchell | Augusta Lynah |
 | Sam Robbins | John Mercer |
+| Sam Robbins | Johnny Mercer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -173,6 +192,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Manhattan Little Theatre Club, Inc., Walter Hartwig |
 | producer | Walter Hartwig |
 
 ## Stage Crew
@@ -187,6 +207,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frances Hargis |
 | playwright | Frances Hargis |
 
 ## Box Office

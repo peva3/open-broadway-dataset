@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-06-17"
   opening: "1993-06-21"
   closing: "1993-08-07"
 counts:
-  previews: null
+  previews: 4
   performances: 56
   intermissions: 1
 runtime_minutes: null
@@ -226,7 +226,190 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lancelot Du Lac"
+      performer: "Steven Blanchard"
+      person_id: "101624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merlyn; King Pellinore"
+      performer: "James Valentine"
+      person_id: "52240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sir Lionel"
+      performer: "Virl Andrick"
+      person_id: "108089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Steve Asciolla"
+      person_id: "101471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sir Sagramore"
+      performer: "Cedric D. Cannon"
+      person_id: "pbp-cedricdcannon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Thomas Evans"
+      person_id: "111594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dap; Ensemble"
+      performer: "Newton R Gilchrist"
+      person_id: "84502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lisa Guignard"
+      person_id: "67989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Donald Ives"
+      person_id: "24280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Karen Longwell"
+      person_id: "61807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lady Anne"
+      performer: "Jean Mahlmann"
+      person_id: "53642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Raymond Sage"
+      person_id: "91792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Nimue"
+      performer: "Vanessa Shaw"
+      person_id: "106715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sir Dinadan"
+      performer: "Richard Smith"
+      person_id: "93159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kimberly Wells"
+      person_id: "63867"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Tina Belis"
+      person_id: "105119"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Sir Sagramore; Tom of Warwick"
+      performer: "Michael J Novin"
+      person_id: "78796"
+      covers: null
+      start: null
+      end: null
+    - character: "King Pellinore"
+      performer: "Steve Asciolla"
+      person_id: "101471"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Lionel"
+      performer: "Ben Starr Coates"
+      person_id: "9307"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Dinadan"
+      performer: "William Thomas Evans"
+      person_id: "111594"
+      covers: null
+      start: null
+      end: null
+    - character: "Merlyn"
+      performer: "Newton R Gilchrist"
+      person_id: "84502"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Anne"
+      performer: "Theresa Hudson"
+      person_id: "104242"
+      covers: null
+      start: null
+      end: null
+    - character: "Lancelot Du Lac"
+      performer: "Brian Jeffrey Hurst"
+      person_id: "12883"
+      covers: null
+      start: null
+      end: null
+    - character: "Mordred"
+      performer: "Ted Keegan"
+      person_id: "103228"
+      covers: null
+      start: null
+      end: null
+    - character: "Dap"
+      performer: "Raymond Sage"
+      person_id: "91792"
+      covers: null
+      start: null
+      end: null
+    - character: "Guenevere"
+      performer: "Barbara Scanlon"
+      person_id: "8377"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur"
+      performer: "Richard Smith"
+      person_id: "93159"
+      covers: null
+      start: null
+      end: null
+    - character: "Nimue"
+      performer: "Verda Lee Tudor"
+      person_id: "106946"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -246,10 +429,34 @@ people:
       role: "associate conductor"
       name: "Milton Granger"
       person_id: "80078"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Visser"
+      person_id: "58739"
+    - department: "music"
+      role: "Conductor"
+      name: "John Visser"
+      person_id: "58739"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Milton Granger"
+      person_id: "80078"
     - department: "direction"
       role: "director"
       name: "Norbert Joerder"
       person_id: "85245"
+    - department: "direction"
+      role: "Director"
+      name: "Norbert Joerder"
+      person_id: "85245"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Norbert Joerder"
+      person_id: "85245"
+    - department: "direction"
+      role: "Original Production Direction and Staging"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "design"
       role: "assistant costume designer"
       name: "Daniele Hollywood"
@@ -278,11 +485,45 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Dennis Moyes"
+      person_id: "23057"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Daniele Hollywood"
+      person_id: "21107"
+    - department: "design"
+      role: "Additional Costume Design"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Hugh M Hardyman"
+      person_id: "47699"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "executive producer"
+      name: "Shelly Gross"
+      person_id: "99733"
+    - role: "Producer"
+      name: "Music Fair Productions, Inc."
+      person_id: "pbp-musicfairproductionsinc"
+    - role: "Executive Producer"
       name: "Shelly Gross"
       person_id: "99733"
   crew:
@@ -293,6 +534,15 @@ people:
       name: "Martin Gold"
       person_id: "75259"
     - role: "assistant stage manager"
+      name: "William James"
+      person_id: "110947"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "John C McNamara"
+      person_id: "57037"
+    - role: "Assistant Stage Manager"
       name: "William James"
       person_id: "110947"
   orchestra:
@@ -376,6 +626,90 @@ people:
       performer: "William Shadel"
       person_id: "111482"
       chair: null
+    - instrument: "B-Flat Clarinet / E-Flat Clarinet"
+      performer: "Mitchell Estrin"
+      person_id: "pbp-mitchellestrin"
+      chair: null
+    - instrument: "Bass"
+      performer: "Joseph Russo"
+      person_id: "59982"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Nathan Durham"
+      person_id: "83915"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "George Morera"
+      person_id: "39149"
+      chair: null
+    - instrument: "Cello 1"
+      performer: "Jennifer Langham"
+      person_id: "54558"
+      chair: null
+    - instrument: "Cello 2"
+      performer: "Marisol Espada"
+      person_id: "74273"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "William Shadel"
+      person_id: "111482"
+      chair: null
+    - instrument: "Flute / Piccolo"
+      performer: "Helen Campo"
+      person_id: "45049"
+      chair: null
+    - instrument: "French Horn 1"
+      performer: "Glen Estrin"
+      person_id: "40918"
+      chair: null
+    - instrument: "French Horn 2"
+      performer: "Kathy Canfield"
+      person_id: "62709"
+      chair: null
+    - instrument: "Harp"
+      performer: "Pattee Cohen"
+      person_id: "87328"
+      chair: null
+    - instrument: "Oboe / English Horn"
+      performer: "David Kossoff"
+      person_id: "21929"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Kenneth Canty"
+      person_id: "63305"
+      chair: null
+    - instrument: "Trombone 1"
+      performer: "Dale Kirkland"
+      person_id: "20526"
+      chair: null
+    - instrument: "Trumpet 1"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Viola 1"
+      performer: "Judy Witmer"
+      person_id: "60823"
+      chair: null
+    - instrument: "Viola 2"
+      performer: "Richard Spencer"
+      person_id: "93164"
+      chair: null
+    - instrument: "Violin 2"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Violin 3"
+      performer: "Nina Simon"
+      person_id: "84979"
+      chair: null
+    - instrument: "Violin 4"
+      performer: "Lesa Terry"
+      person_id: "66618"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -445,11 +779,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -487,7 +818,8 @@ The musical has become associated with the Presidency of John F. Kennedy, which 
 | Field | Value |
 | --- | --- |
 | Opened | 1993-06-21 |
-| Previewed from | — |
+| Previewed from | 1993-06-17 |
+| Previews | 4 |
 | Closed | 1993-08-07 |
 | Performances | 56 |
 | Intermissions | 1 |
@@ -504,13 +836,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arthur | Robert Goulet |
+| Dap; Ensemble | Newton R Gilchrist |
+| Ensemble | Steve Asciolla |
 | Ensemble | Ted Keegan |
 | Ensemble | Theresa Hudson |
 | Ensemble | Verda Lee Tudor |
+| Ensemble | William Thomas Evans |
 | Ensemble | Brian Jeffrey Hurst |
+| Ensemble | Donald Ives |
 | Ensemble | Greg Brown |
+| Ensemble | Karen Longwell |
+| Ensemble | Kimberly Wells |
+| Ensemble | Lisa Guignard |
 | Ensemble | Barbara Scanlon |
 | Ensemble | Newton R Gilchrist |
+| Ensemble | Raymond Sage |
 | Ensemble | Ben Starr Coates |
 | Ensemble/Other Roles | Steve Asciolla |
 | Ensemble/Other Roles | Vanessa Shaw |
@@ -521,10 +861,17 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Kimberly Wells |
 | Ensemble/Other Roles | Lisa Guignard |
 | Ensemble/Other Roles | Raymond Sage |
+| Ensemble; Lady Anne | Jean Mahlmann |
+| Ensemble; Nimue | Vanessa Shaw |
+| Ensemble; Sir Dinadan | Richard Smith |
+| Ensemble; Sir Lionel | Virl Andrick |
+| Ensemble; Sir Sagramore | Cedric D. Cannon |
 | Guenevere | Patricia Kies |
 | King Pellinore | James Valentine |
 | Lady Anne | Jean Mahlmann |
 | Lancelot Du Lac | Steve Blanchard |
+| Lancelot Du Lac | Steven Blanchard |
+| Merlyn; King Pellinore | James Valentine |
 | Mordred | Tucker McCrady |
 | Performer | Tina Belis |
 | Performer | Michael J Novin |
@@ -536,12 +883,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur | Richard Smith | Understudy/Swing |
+| Dap | Raymond Sage | Understudy/Swing |
+| Guenevere | Barbara Scanlon | Understudy/Swing |
+| King Pellinore | Steve Asciolla | Understudy/Swing |
+| Lady Anne | Theresa Hudson | Understudy/Swing |
+| Lancelot Du Lac | Brian Jeffrey Hurst | Understudy/Swing |
+| Merlyn | Newton R Gilchrist | Understudy/Swing |
+| Mordred | Ted Keegan | Understudy/Swing |
+| Nimue | Verda Lee Tudor | Understudy/Swing |
+| Sir Dinadan | William Thomas Evans | Understudy/Swing |
+| Sir Lionel | Ben Starr Coates | Understudy/Swing |
+| Swing | Tina Belis | Understudy/Swing |
+| Swing; Sir Sagramore; Tom of Warwick | Michael J Novin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Milton Granger |
+| Conductor | John Visser |
+| Musical Director | John Visser |
 | associate conductor | Milton Granger |
 | composer | Frederick Loewe |
 | conductor | John Visser |
@@ -551,12 +919,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Norbert Joerder |
+| Director | Norbert Joerder |
+| Original Production Direction and Staging | Moss Hart |
 | director | Norbert Joerder |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Additional Costume Design | Franne Lee |
+| Assistant Costume Design | Daniele Hollywood |
+| Assistant Lighting Design | Jeffrey Whitsett |
+| Assistant Scenic Design | Dennis Moyes |
+| Assistant Sound Design | Hugh M Hardyman |
+| Lighting Design | Neil Peter Jampolis |
+| Sound Design | Thomas Morse |
 | assistant costume designer | Daniele Hollywood |
 | assistant lighting designer | Jeffrey Whitsett |
 | assistant scenic designer | Dennis Moyes |
@@ -569,6 +947,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Triton Advertising |
+| Casting | Sherie L Seff |
+| Company Manager | Ken Myers |
+| Executive Producer | Shelly Gross |
+| General Manager | Joey Parnes, Marvin A. Krauss Associates |
+| Press Representative | Jeffrey Richards Associates |
+| Producer | Music Fair Productions, Inc. |
 | advertising | Triton Advertising |
 | assistant company manager | LA Glassburn |
 | casting | Sherie L Seff |
@@ -582,6 +967,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William James |
+| Production Stage Manager | Martin Gold |
+| Stage Manager | John C McNamara |
 | assistant stage manager | William James |
 | production stage manager | Martin Gold |
 | stage manager | John McNamara |
@@ -590,6 +978,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| B-Flat Clarinet / E-Flat Clarinet | Mitchell Estrin |
+| Bass | Joseph Russo |
+| Bass Trombone | Nathan Durham |
+| Bassoon | George Morera |
+| Cello 1 | Jennifer Langham |
+| Cello 2 | Marisol Espada |
+| Clarinet | William Shadel |
+| Flute / Piccolo | Helen Campo |
+| French Horn 1 | Glen Estrin |
+| French Horn 2 | Kathy Canfield |
+| Harp | Pattee Cohen |
+| Oboe / English Horn | David Kossoff |
+| Percussion | Kenneth Canty |
+| Trombone 1 | Dale Kirkland |
+| Trumpet 1 | Dominic Derasse |
+| Trumpet 2 | Bud Burridge |
+| Viola 1 | Judy Witmer |
+| Viola 2 | Richard Spencer |
+| Violin 2 | Paul Woodiel |
+| Violin 3 | Nina Simon |
+| Violin 4 | Lesa Terry |
 | bass | Joseph Russo |
 | bass trombone | Nathan Durham |
 | bassoon | George Morera |
@@ -615,6 +1024,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Once and Future King" | T H White |
+| Book | Alan Jay Lerner |
+| Concert Master | Yuval Waldman |
+| Dance Captain | Lisa Guignard |
+| Fight Captain | Steve Asciolla |
+| Lyrics | Alan Jay Lerner |
+| Music | Frederick Loewe |
+| Musical Coordinator | John Monaco |
+| Production Supervisor | Neil Peter Jampolis |
+| Synthesizer | Milton Granger |
 | concert master | Yuval Waldman |
 | dance captain | Lisa Guignard |
 | fight captain | Steve Asciolla |
@@ -653,13 +1072,9 @@ In the 1981 revision of the stage musical, the action starts at the end of the p
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

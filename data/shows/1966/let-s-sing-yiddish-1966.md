@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-11-08"
   opening: "1966-11-09"
   closing: "1967-01-28"
 counts:
-  previews: null
+  previews: 1
   performances: 107
   intermissions: 1
 runtime_minutes: null
@@ -128,6 +128,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Baile; Minstrel"
+      performer: "Mina Bern"
+      person_id: "80204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actor; Yosi-Ber"
+      performer: "Ben Bonus"
+      person_id: "9146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berl; Shadchen"
+      performer: "Max Bozyk"
+      person_id: "77301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother; Neighbor"
+      performer: "Rose Bozyk"
+      person_id: "96065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Organ Grinder"
+      performer: "Shmulik Goldstein"
+      person_id: "99983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl; Shaindele"
+      performer: "Susan Walters"
+      person_id: "102216"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -140,6 +182,10 @@ people:
       role: "composer/lyricist"
       name: "Wolf Younin"
       person_id: "112075"
+    - department: "music"
+      role: "Musical Director"
+      name: "Renee Solomon"
+      person_id: "92231"
     - department: "direction"
       role: "assistant director"
       name: "Felix Fibich"
@@ -152,8 +198,27 @@ people:
       role: "director"
       name: "Mina Bern"
       person_id: "80204"
+    - department: "direction"
+      role: "Director"
+      name: "Mina Bern"
+      person_id: "80204"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Felix Fibich"
+      person_id: "33612"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Felix Fibich"
+      person_id: "33612"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Judith Fibich"
+      person_id: "60693"
   producers:
     - role: "producer"
+      name: "Ben Bonus"
+      person_id: "9146"
+    - role: "Producer"
       name: "Ben Bonus"
       person_id: "9146"
   crew: []
@@ -192,7 +257,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -220,7 +284,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1966-11-09 |
-| Previewed from | — |
+| Previewed from | 1966-11-08 |
+| Previews | 1 |
 | Closed | 1967-01-28 |
 | Performances | 107 |
 | Intermissions | 1 |
@@ -236,7 +301,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Actor; Yosi-Ber | Ben Bonus |
+| Baile; Minstrel | Mina Bern |
 | Berl | Max Bozyk |
+| Berl; Shadchen | Max Bozyk |
 | Dancer | Tamara Woshak |
 | Dancer | Tony Masullo |
 | Dancer | Dan Tylor |
@@ -244,8 +312,11 @@ No pre-Broadway engagement recorded.
 | Dancer | James May |
 | Dancer | Martha Pollak |
 | Drummer | Bernard Sauer |
+| Girl; Shaindele | Susan Walters |
 | Minstrel | Mina Bern |
+| Mother; Neighbor | Rose Bozyk |
 | Neighbor | Rose Bozyk |
+| Organ Grinder | Shmulik Goldstein |
 | Performer | Diane Cypkin |
 | Performer | Ben Bonus |
 | Performer | Shmulik Goldstein |
@@ -257,10 +328,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Renee Solomon |
 | composer/lyricist | Wolf Younin |
 | musical director | Renee Solomon |
 
@@ -268,6 +344,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Judith Fibich |
+| Assistant Director | Felix Fibich |
+| Choreographer | Felix Fibich |
+| Director | Mina Bern |
 | assistant choreographer | Judith Fibich |
 | assistant director | Felix Fibich |
 | director | Mina Bern |
@@ -280,6 +360,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Carl Samrock, Jeanne Gibson Merrick, Max Eisen |
+| Producer | Ben Bonus |
 | general press representative | Carl Samrock |
 | producer | Ben Bonus |
 
@@ -295,6 +377,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on humor and Yiddish folklore | Itzik Manger, M. Gebirtig, M. Nudelman, Moishe Rosenfeld, Wolf Younin |
+| Featuring art songs | Itzik Manger, M. Gebirtig, M. Nudelman, Moishe Rosenfeld, Wolf Younin |
+| Literary Supervisor | Wolf Younin |
+| Music Arrangements | Renee Solomon |
+| Production Supervisor | Bernard Sauer |
 | production supervisor | Bernard Sauer |
 
 ## Box Office
@@ -315,7 +402,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

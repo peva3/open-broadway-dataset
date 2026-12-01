@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-01"
-  closing: null
+  closing: "1928-12-29"
 counts:
   previews: null
   performances: 69
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1928-11-01"
-      end: null
+      end: "1928-12-29"
       note: null
   pre_broadway:
     flagged: false
@@ -345,6 +345,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Suburbanite"
+      performer: "Alton Hamilton"
+      person_id: "pbp-altonhamilton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Telephone \"Troublehunter\""
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -353,8 +367,18 @@ people:
       role: "director (staging)"
       name: "Lester Lonergan"
       person_id: "66844"
+    - department: "direction"
+      role: "Staging"
+      name: "Lester Lonergan"
+      person_id: "66844"
   producers:
     - role: "producer"
+      name: "Harry Lang"
+      person_id: "44158"
+    - role: "Producer"
+      name: "Henry B Forbes"
+      person_id: "45995"
+    - role: "Producer"
       name: "Harry Lang"
       person_id: "44158"
   crew: []
@@ -392,7 +416,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -432,12 +455,13 @@ The start of Tin Pan Alley is usually dated to about 1885, when a number of musi
 | --- | --- |
 | Opened | 1928-11-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-29 |
 | Performances | 69 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -489,6 +513,8 @@ No pre-Broadway engagement recorded.
 | Suburbanite | Arline Lloyd |
 | Suburbanite | Marian Florance |
 | Suburbanite | Marie Preston |
+| Suburbanite | Alton Hamilton |
+| Telephone "Troublehunter" | Sam Levene |
 | Telephone "Troublehunter" | Samuel Levine |
 | Tony Costero | Curtis Karpe |
 | Wop | Walter Powers |
@@ -499,6 +525,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -507,6 +537,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lester Lonergan |
 | director (staging) | Lester Lonergan |
 
 ## Design
@@ -517,6 +548,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Lang, Henry B Forbes |
 | producer | Harry Lang |
 
 ## Stage Crew
@@ -531,6 +563,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hugh Stanislaus Stange |
 | playwright | Hugh Stanislaus Stange |
 
 ## Box Office
@@ -551,7 +584,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -136,6 +136,10 @@ people:
       role: "director (staging)"
       name: "Ad Karns"
       person_id: "645"
+    - department: "direction"
+      role: "Staging"
+      name: "Ad Karns"
+      person_id: "645"
     - department: "design"
       role: "costume designer"
       name: "Dolaro Belasco"
@@ -144,8 +148,19 @@ people:
       role: "scenic designer"
       name: "Melville Bernstein"
       person_id: "78144"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Melville Bernstein"
+      person_id: "78144"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dolaro Belasco"
+      person_id: "23710"
   producers:
     - role: "producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+    - role: "Producer"
       name: "The Producers Theatre"
       person_id: "103880"
   crew: []
@@ -213,6 +228,7 @@ sources:
 | --- | --- |
 | Opened | 1939-10-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-11-25 |
 | Performances | 25 |
 | Intermissions | 0 |
@@ -249,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -257,12 +277,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Ad Karns |
 | director (staging) | Ad Karns |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Dolaro Belasco |
+| Scenic Design | Melville Bernstein |
 | costume designer | Dolaro Belasco |
 | scenic designer | Melville Bernstein |
 
@@ -270,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Producers Theatre |
 | producer | The Producers Theatre |
 
 ## Stage Crew
@@ -284,6 +308,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Paul F Treichler |
 | playwright | Paul F Treichler |
 
 ## Box Office

@@ -80,6 +80,10 @@ people:
       role: "director (staging)"
       name: "Lex Richards"
       person_id: "67083"
+    - department: "direction"
+      role: "Staging"
+      name: "Lexford Richards"
+      person_id: "67084"
     - department: "design"
       role: "costume designer"
       name: "Emeline C Roche"
@@ -88,8 +92,19 @@ people:
       role: "scenic designer"
       name: "Willis Knighton"
       person_id: "111801"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Willis Knighton"
+      person_id: "111801"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
+      name: "Gant Gaither"
+      person_id: "37574"
+    - role: "Producer"
       name: "Gant Gaither"
       person_id: "37574"
   crew: []
@@ -157,6 +172,7 @@ sources:
 | --- | --- |
 | Opened | 1949-05-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-05-14 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -185,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -193,12 +213,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lexford Richards |
 | director (staging) | Lex Richards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Scenic Design | Willis Knighton |
 | costume designer | Emeline C Roche |
 | scenic designer | Willis Knighton |
 
@@ -206,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Gant Gaither |
 | producer | Gant Gaither |
 
 ## Stage Crew
@@ -220,6 +244,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mignon McLaughlin, Robert McLaughlin |
 | playwright | Mignon McLaughlin |
 
 ## Box Office

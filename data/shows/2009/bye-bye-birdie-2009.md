@@ -10,12 +10,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2009-09-10"
   opening: "2009-10-15"
   closing: "2010-01-24"
 counts:
-  previews: null
-  performances: 0
+  previews: 40
+  performances: 117
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -304,7 +304,253 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hugo Peabody; TV Quartet"
+      performer: "Matt Doyle"
+      person_id: "76572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Randolph MacAfee"
+      performer: "Jake Evan Schwencke"
+      person_id: "pbp-jakeevanschwencke"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Neil McCaffrey"
+      person_id: "84146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan Club Girl; Teenager"
+      performer: "Catherine Blades"
+      person_id: "15313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan Club Girl; Teenager"
+      performer: "Deanna Cipolla"
+      person_id: "22610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Rasputin; Parent; Reporter"
+      performer: "Paula Leggett Chase"
+      person_id: "88150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Quartet; Parent; Reporter"
+      performer: "John Treacy Egan"
+      person_id: "58692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parent; Reporter"
+      performer: "Colleen Fitzpatrick"
+      person_id: "19355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parent; Reporter"
+      performer: "Todd Gearhart"
+      person_id: "105225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Edna Garfein; Parent; Reporter"
+      performer: "Patty Goble"
+      person_id: "87390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Merkle; Parent; Reporter"
+      performer: "Suzanne Grodner"
+      person_id: "102339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parent; Reporter"
+      performer: "Natalie Hill"
+      person_id: "83819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan Club Girl; Teenager"
+      performer: "Julia Knitel"
+      person_id: "60979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "TV Quartet; Teenager"
+      performer: "Jess LeProtto"
+      person_id: "55081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Quartet; Parent; Reporter; TV Stage Manager"
+      performer: "David McDonald"
+      person_id: "22051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Quartet; Parent; Reporter"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan Club Girl; Teenager"
+      performer: "Jillian Mueller"
+      person_id: "55427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "TV Quartet; Teenager"
+      performer: "Daniel Quadrino"
+      person_id: "21043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan Club Girl; Teenager"
+      performer: "Emma Rowley"
+      person_id: "30897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Quartet; Mayor Garfein; Parent; Reporter"
+      performer: "Timothy Shew"
+      person_id: "105103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "TV Quartet; Teenager"
+      performer: "Kevin Shotwell"
+      person_id: "63717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan Club Girl; Teenager"
+      performer: "Allison Strong"
+      person_id: "3886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Maude"
+      performer: "Jim Walton"
+      person_id: "55585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ursula Merkle"
+      performer: "Brynn Williams"
+      person_id: "13342"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Teen Male Swing; Conrad Birdie"
+      performer: "Robert Hager"
+      person_id: "94197"
+      covers: null
+      start: null
+      end: null
+    - character: "Adult Female Swing; Gloria Rasputin"
+      performer: "Nina Hennessey"
+      person_id: "84938"
+      covers: null
+      start: null
+      end: null
+    - character: "Teen Female Swing"
+      performer: "Bethany Ann Tesarck"
+      person_id: "10355"
+      covers: null
+      start: null
+      end: null
+    - character: "Adult Male Swing"
+      performer: "Branch Woodman"
+      person_id: "12637"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert Peterson"
+      performer: "Todd Gearhart"
+      person_id: "105225"
+      covers: null
+      start: null
+      end: null
+    - character: "Rose Alvarez"
+      performer: "Natalie Hill"
+      person_id: "83819"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Harry MacAfee"
+      performer: "Jim Walton"
+      person_id: "55585"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. MacAfee"
+      performer: "Colleen Fitzpatrick"
+      person_id: "19355"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim MacAfee"
+      performer: "Catherine Blades"
+      person_id: "15313"
+      covers: null
+      start: null
+      end: null
+    - character: "Randolph MacAfee"
+      performer: "Riley Costello"
+      person_id: "93410"
+      covers: null
+      start: null
+      end: null
+    - character: "Mae Peterson"
+      performer: "Suzanne Grodner"
+      person_id: "102339"
+      covers: null
+      start: null
+      end: null
+    - character: "Hugo Peabody"
+      performer: "Daniel Quadrino"
+      person_id: "21043"
+      covers: null
+      start: null
+      end: null
+    - character: "Ursula Merkle"
+      performer: "Julia Knitel"
+      person_id: "60979"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -328,6 +574,26 @@ people:
       role: "associate conductor"
       name: "Mat Eisenstein"
       person_id: "76504"
+    - department: "music"
+      role: "Music Director"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Conductor"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mat Eisenstein"
+      person_id: "76504"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "David Chase"
+      person_id: "21615"
     - department: "direction"
       role: "assistant choreographer"
       name: "Chad Schiro"
@@ -352,6 +618,58 @@ people:
       role: "associate director"
       name: "Tom Kosis"
       person_id: "105474"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Longbottom"
+      person_id: "94441"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Longbottom"
+      person_id: "94441"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tom Kosis"
+      person_id: "105474"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Pamela Remler"
+      person_id: "86677"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Chad L Schiro"
+      person_id: "15771"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -404,6 +722,66 @@ people:
       role: "associate lighting designer"
       name: "Paul Toben"
       person_id: "88046"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Projection Design"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Melissa Shakun"
+      person_id: "78116"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Jason Lindahl"
+      person_id: "53150"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Sia Balabanova"
+      person_id: "pbp-siabalabanova"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Veronica Kimmel"
+      person_id: "pbp-veronicakimmel"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Sean Tribble"
+      person_id: "99177"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -411,6 +789,12 @@ people:
     - role: "executive producer"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Executive Producer"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Jon Krause"
@@ -418,6 +802,12 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "Stage Manager"
+      name: "Jon Krause"
+      person_id: "59039"
   orchestra:
     - instrument: "keyboard"
       performer: "David Holcenberg"
@@ -450,6 +840,74 @@ people:
     - instrument: "trombone"
       performer: "Vincent Fanuele"
       person_id: "107419"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "David Holcenberg"
+      person_id: "21853"
+      chair: null
+    - instrument: "Bass"
+      performer: "Raymond Kilday"
+      person_id: "91742"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Seiver"
+      person_id: "pbp-sarahseiver"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Drums"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ralph Olsen"
+      person_id: "91147"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Tom Christensen"
+      person_id: "pbp-tomchristensen"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Vincent Fanuele"
+      person_id: "107419"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Barry Danielian"
+      person_id: "8521"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+    - instrument: "Viola"
+      performer: "Liuh Wen Ting"
+      person_id: "68115"
+      chair: null
+    - instrument: "Viola"
+      performer: "Kenneth Burward Hoy"
+      person_id: "63303"
+      chair: null
+    - instrument: "Cello"
+      performer: "Summer Boggess"
+      person_id: "101984"
       chair: null
   replacements: []
 box_office:
@@ -580,11 +1038,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -621,9 +1076,10 @@ The original 1960–61 Broadway production was a Tony Award–winning success. I
 | Field | Value |
 | --- | --- |
 | Opened | 2009-10-15 |
-| Previewed from | — |
+| Previewed from | 2009-09-10 |
+| Previews | 40 |
 | Closed | 2010-01-24 |
-| Performances | unknown |
+| Performances | 117 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
@@ -641,30 +1097,49 @@ No pre-Broadway engagement recorded.
 | Albert Peterson | John Stamos |
 | Bar Quartet | Tim Shew |
 | Bar Quartet | John Treacy Egan |
+| Bar Quartet; Mayor Garfein; Parent; Reporter | Timothy Shew |
+| Bar Quartet; Parent; Reporter | JC Montgomery |
+| Bar Quartet; Parent; Reporter | John Treacy Egan |
+| Bar Quartet; Parent; Reporter; TV Stage Manager | David McDonald |
 | Charles F. Maude | Jim Walton |
+| Charles Maude | Jim Walton |
 | Conrad Birdie | Nolan Gerard Funk |
 | Ed Sullivan | Will Jordan |
 | Fan Club Girl | Allison Strong |
 | Fan Club Girl | Julia Knitel |
+| Fan Club Girl; Teenager | Catherine Blades |
+| Fan Club Girl; Teenager | Deanna Cipolla |
+| Fan Club Girl; Teenager | Emma Rowley |
+| Fan Club Girl; Teenager | Allison Strong |
+| Fan Club Girl; Teenager | Jillian Mueller |
+| Fan Club Girl; Teenager | Julia Knitel |
 | Gloria Rasputin | Paula Leggett Chase |
+| Gloria Rasputin; Parent; Reporter | Paula Leggett Chase |
 | Harry MacAfee | Bill Irwin |
 | Hugo Peabody | Matt Doyle |
+| Hugo Peabody; TV Quartet | Matt Doyle |
 | Kim MacAfee | Allie Trimm |
 | Mae Peterson | Jayne Houdyshell |
 | Mrs. Edna Garfein | Patty Goble |
+| Mrs. Edna Garfein; Parent; Reporter | Patty Goble |
 | Mrs. MacAfee | Dee Hoty |
 | Mrs. Merkle | Suzanne Grodner |
+| Mrs. Merkle; Parent; Reporter | Suzanne Grodner |
 | Parent/Reporter | Todd Gearheart |
 | Parent/Reporter | Colleen Fitzpatrick |
 | Parent/Reporter | David McDonald |
 | Parent/Reporter | J C Montgomery |
 | Parent/Reporter | Natalie Hill |
+| Parent; Reporter | Todd Gearhart |
+| Parent; Reporter | Colleen Fitzpatrick |
+| Parent; Reporter | Natalie Hill |
 | Performer | Bethany Ann Tesarck |
 | Performer | Branch Woodman |
 | Performer | Nina Hennessey |
 | Performer | Robert Hager |
 | Randolph MacAfee | Jake Evan Schwenke |
 | Randolph MacAfee | Neil McCaffrey |
+| Randolph MacAfee | Jake Evan Schwencke |
 | Rose Alvarez | Gina Gershon |
 | Teenager | Catherine Blades |
 | Teenager | Daniel Quadrino |
@@ -675,18 +1150,46 @@ No pre-Broadway engagement recorded.
 | Teenager | Paul Pilcz |
 | Teenager | Riley Costello |
 | TV Quartet | Kevin Shotwell |
+| TV Quartet; Teenager | Daniel Quadrino |
+| TV Quartet; Teenager | Jess LeProtto |
+| TV Quartet; Teenager | Kevin Shotwell |
+| Unnamed role | Neil McCaffrey |
 | Ursula Merkel | Brynn Williams |
+| Ursula Merkle | Brynn Williams |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adult Female Swing; Gloria Rasputin | Nina Hennessey | Understudy/Swing |
+| Adult Male Swing | Branch Woodman | Understudy/Swing |
+| Albert Peterson | Todd Gearhart | Understudy/Swing |
+| Hugo Peabody | Daniel Quadrino | Understudy/Swing |
+| Kim MacAfee | Catherine Blades | Understudy/Swing |
+| Mae Peterson | Suzanne Grodner | Understudy/Swing |
+| Mr. Harry MacAfee | Jim Walton | Understudy/Swing |
+| Mrs. MacAfee | Colleen Fitzpatrick | Understudy/Swing |
+| Randolph MacAfee | Riley Costello | Understudy/Swing |
+| Rose Alvarez | Natalie Hill | Understudy/Swing |
+| Teen Female Swing | Bethany Ann Tesarck | Understudy/Swing |
+| Teen Male Swing; Conrad Birdie | Robert Hager | Understudy/Swing |
+| Ursula Merkle | Julia Knitel | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Mat Eisenstein |
+| Conductor | David Holcenberg |
+| Music Director | David Holcenberg |
+| Music Supervisor | David Chase |
+| Orchestrations | Jonathan Tunick |
 | associate conductor | Mat Eisenstein |
 | composer | Charles Strouse |
 | dance music arranger | David Chase |
@@ -697,6 +1200,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Chad L Schiro |
+| Associate Choreographer | Pamela Remler |
+| Associate Director | Tom Kosis |
+| Choreographer | Robert Longbottom |
+| Director | Robert Longbottom |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant choreographer | Chad Schiro |
 | associate choreographer | Pamela Remler |
 | associate director | Tom Kosis |
@@ -708,6 +1224,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Anthony Pearson |
+| Assistant Set Designer | Sean Tribble, Sia Balabanova, Veronica Kimmel |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Paul Toben |
+| Associate Projection Designer | Jason Lindahl |
+| Associate Set Designer | Melissa Shakun |
+| Associate Sound Designer | Nick Borisjuk |
+| Costume Design | Gregg Barnes |
+| Hair & Wig Design | David Brian Brown |
+| Lighting Design | Ken Billington |
+| Make-Up Design | Angelina Avallone |
+| Projection Design | Howard Werner |
+| Sound Design | ACME Sound Partners |
 | assistant lighting designer | Anthony Pearson |
 | associate costume designer | Matthew Pachtman |
 | associate lighting designer | Paul Toben |
@@ -726,6 +1255,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Denise Cooper |
+| Executive Producer | Sydney Beers |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Emily Meagher, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout Casting Associate | Kate Boka |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Inc. Spotco |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Denise Cooper |
@@ -738,6 +1276,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter Hanson |
+| Stage Manager | Jon Krause |
 | production stage manager | Peter Hanson |
 | stage manager | Jon Krause |
 
@@ -745,6 +1285,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Raymond Kilday |
+| Cello | Mairi Dorman Phaneuf, Sarah Seiver, Summer Boggess |
+| Drums | Paul Pizzuti |
+| Guitar | Scott Kuney |
+| Keyboard | David Holcenberg |
+| Reeds | Les Scott, Mark Thrasher, Ralph Olsen, Tom Christensen |
+| Trombone | Vincent Fanuele |
+| Trumpet | Barry Danielian, Don Downs, Stu Satalof |
+| Viola | Kenneth Burward Hoy, Liuh Wen Ting |
 | bass | Ray Kilday |
 | cello | Sarah J Seiver |
 | drums | Paul Pizzuti |
@@ -758,6 +1307,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Michael Stewart |
+| Dance Captain | Julia Knitel |
+| Lyrics | Lee Adams |
+| Music | Charles Strouse |
+| Music Coordinator | Howard Joines |
+| Music Copying | Emily Grishman Music Preparation |
+| Photographer | Joan Marcus |
+| Properties Coordinator | Kathy FabianPropstar |
+| Rehearsal Drummer | Paul Pizzuti |
+| Rehearsal Pianist | Mat Eisenstein |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | Andrew Jackness |
+| Synthesizer Programmer | Bruce Samuels |
+| Vocal and Dance Arrangements | David Chase |
 | bookwriter | Michael Stewart |
 | dance captain | Julia Knitel |
 | music preparation | Emily Grishman Emily Grishman Music Preparation/kathari |
@@ -805,13 +1368,9 @@ Despite plans to re-film the broadcast, Rosie and Kim resolve to leave Albert an
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-05-01"
   opening: "1981-05-10"
   closing: "1981-05-10"
 counts:
-  previews: null
+  previews: 11
   performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1981-05-10"
       end: "1981-05-10"
@@ -55,8 +55,16 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "Tom O'Horgan"
+      person_id: "105542"
     - department: "direction"
       role: "director"
+      name: "Tom O'Horgan"
+      person_id: "105542"
+    - department: "direction"
+      role: "Director"
       name: "Tom O'Horgan"
       person_id: "105542"
     - department: "design"
@@ -71,6 +79,18 @@ people:
       role: "costume designer"
       name: "Marty Pakledinaz"
       person_id: "75429"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bill Stabile"
+      person_id: "11286"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -78,11 +98,23 @@ people:
     - role: "associate producer"
       name: "Neal Du Brock"
       person_id: "84008"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
+      name: "Neal Du Brock"
+      person_id: "84008"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "stage manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
   orchestra: []
@@ -119,7 +151,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -144,7 +175,7 @@ sources:
 
 # I Won't Dance
 
-*Original play · opened 10 May 1981 at the Hayes Theatre, New York*
+*Original play · opened 10 May 1981 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -158,12 +189,13 @@ Theatre and disability has grown as a movement and portrayal of characters like 
 | Field | Value |
 | --- | --- |
 | Opened | 1981-05-10 |
-| Previewed from | — |
+| Previewed from | 1981-05-01 |
+| Previews | 11 |
 | Closed | 1981-05-10 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -184,20 +216,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Tom O'Horgan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Tom O'Horgan |
 | director | Tom O'Horgan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Martin Pakledinaz |
+| Lighting Design | Craig Miller |
+| Scenic Design | Bill Stabile |
 | costume designer | Marty Pakledinaz |
 | lighting designer | Craig Miller |
 | scenic designer | Bill Stabile |
@@ -206,6 +248,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart |
+| Associate Producer | Neal Du Brock |
+| Casting | Feuer &amp; Ritzer |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
+| Producer | David Merrick |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Neal Du Brock |
 | casting | Feuer  Ritzer |
@@ -216,6 +263,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Ruth E Rinklin |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 
@@ -227,6 +276,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Movement | Wesley Fata |
+| Writer | Oliver Hailey |
 | playwright | Oliver Hailey |
 | theatre operator | Lester Osterman |
 
@@ -248,7 +299,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

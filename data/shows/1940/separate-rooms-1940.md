@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Taggert"
+      performer: "J Scott Smart"
+      person_id: "49761"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +108,29 @@ people:
       role: "director (staging)"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "direction"
+      role: "Director"
+      name: "William B Friedlander"
+      person_id: "110202"
+    - department: "direction"
+      role: "Staging"
+      name: "William B Friedlander"
+      person_id: "110202"
   producers:
     - role: "producer"
       name: "Bobby Crawford"
       person_id: "12264"
+    - role: "Producer"
+      name: "Bobby Crawford"
+      person_id: "12264"
+    - role: "Producer"
+      name: "Greer Johnson"
+      person_id: "pbp-greerjohnson"
   crew:
     - role: "stage manager"
+      name: "Alan Dinehart"
+      person_id: "1800"
+    - role: "Stage Manager"
       name: "Alan Dinehart"
       person_id: "1800"
   orchestra: []
@@ -172,6 +196,7 @@ sources:
 | --- | --- |
 | Opened | 1940-03-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-09-06 |
 | Performances | 613 |
 | Intermissions | 0 |
@@ -195,6 +220,7 @@ No pre-Broadway engagement recorded.
 | Pamela Barry | Glenda Farrell |
 | Scoop Davis | James Robbins |
 | Taggert | Edmund Dorsey |
+| Taggert | J Scott Smart |
 | Taggert | Jack Smart |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -202,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -211,6 +241,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William B Friedlander |
+| Staging | William B Friedlander |
 | director (staging) | William B Friedlander |
 
 ## Design
@@ -221,6 +253,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben F Stein |
+| General Press Representative | CP Greneker |
+| Producer | Bobby Crawford, Greer Johnson |
 | general manager | Ben F Stein |
 | general press representative | C P Greneker |
 | producer | Bobby Crawford |
@@ -229,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Alan Dinehart |
 | stage manager | Alan Dinehart |
 
 ## Orchestra
@@ -239,6 +275,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alan Dinehart, Joseph Carole |
+| Written in Collaboration With | Alex Gottlieb, Edmond Joseph |
 | playwright | Alan Dinehart |
 | theatre owner / operator | Plymouth Theatre Corporation |
 

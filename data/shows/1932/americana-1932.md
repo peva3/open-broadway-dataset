@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-05"
-  closing: null
+  closing: "1932-12-10"
 counts:
   previews: null
   performances: 77
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1932-10-05"
-      end: null
+      end: "1932-12-10"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Albert J Carroll"
+      person_id: "2123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Doris Humphrey Dance Group"
+      person_id: "pbp-dorishumphreydancegroup"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Tapps"
+      person_id: "39468"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -151,12 +172,23 @@ people:
       role: "director"
       name: "Harold Johnsrud"
       person_id: "43331"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Johnsrud"
+      person_id: "43331"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
       person_id: "2202"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -194,7 +226,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -221,7 +252,7 @@ sources:
 
 # Americana
 
-*Revival revue · opened 05 October 1932 at the Shubert Theatre (Broadway), New York*
+*Revival revue · opened 05 October 1932 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -234,12 +265,13 @@ The revue was revived on October 30, 1928, at Lew Fields’ Mansfield Theatre fo
 | --- | --- |
 | Opened | 1932-10-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-12-10 |
 | Performances | 77 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -252,10 +284,12 @@ No pre-Broadway engagement recorded.
 | Performer | The Musketeers |
 | Performer | Charles Weidman Dancers |
 | Performer | Albert Carroll |
+| Performer | Albert J Carroll |
 | Performer | Don Barclay |
 | Performer | Francetta Malloy |
 | Performer | Allan Mann |
 | Performer | George Givot |
+| Performer | George Tapps |
 | Performer | Georgie Tapps |
 | Performer | Gordon Smith |
 | Performer | Lillian Fitzgerald |
@@ -264,12 +298,17 @@ No pre-Broadway engagement recorded.
 | Performer | Peggy Cartwright |
 | Performer | Ralph Locke |
 | Performer | Rex Weber |
+| Performer | Doris Humphrey Dance Group |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,18 +321,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Johnsrud |
 | director | Harold Johnsrud |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Albert R Johnson |
 | scenic designer | Albert R Johnson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -308,6 +350,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | JP McEvoy |
+| Lyrics | EY Harburg |
+| Music | Harold Arlen, Herman Hupfeld, Jay Gorney, Richard Meyers |
 | bookwriter | J P McEvoy |
 
 ## Box Office
@@ -328,7 +373,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

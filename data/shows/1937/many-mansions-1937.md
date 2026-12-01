@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-10-27"
-  closing: null
+  closing: "1938-03-12"
 counts:
   previews: null
   performances: 158
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1937-10-27"
-      end: null
+      end: "1938-03-12"
       note: null
   pre_broadway:
     flagged: false
@@ -233,6 +233,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Morgan Grange"
+      performer: "Wendell K Phillips"
+      person_id: "109671"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,18 +248,33 @@ people:
       role: "composer (incidental music)"
       name: "Milton Lusk"
       person_id: "80105"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Milton Lusk"
+      person_id: "80105"
     - department: "direction"
       role: "director (staging)"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "direction"
+      role: "Staging"
       name: "Lee Strasberg"
       person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "John Koenig"
       person_id: "57901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Koenig"
+      person_id: "90520"
   producers:
     - role: "producer"
       name: "Inc. Many Mansions"
       person_id: "71943"
+    - role: "Producer"
+      name: "Many Mansions, Inc."
+      person_id: "pbp-manymansionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -289,7 +311,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -319,12 +340,13 @@ sources:
 | --- | --- |
 | Opened | 1937-10-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-03-12 |
 | Performances | 158 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -353,6 +375,7 @@ No pre-Broadway engagement recorded.
 | Maid | Ann Clark |
 | Martha Brent | Gretchen Davidson |
 | Miss Lawrence | Ellen Hall |
+| Morgan Grange | Wendell K Phillips |
 | Morgan Grange | Wendell Phillips |
 | Mrs. Edgar Brent | Suzanne Jackson |
 | Mrs. Roberts | Katherine Squire |
@@ -370,28 +393,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Milton Lusk |
 | composer (incidental music) | Milton Lusk |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Koenig |
 | scenic designer | John Koenig |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Many Mansions, Inc. |
 | producer | Inc. Many Mansions |
 
 ## Stage Crew
@@ -406,6 +437,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eckert Goodman, Jules Eckert Goodman |
 | playwright | Jules Eckert Goodman |
 
 ## Box Office
@@ -426,7 +458,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

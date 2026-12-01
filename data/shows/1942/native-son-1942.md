@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1942-10-23"
       end: "1943-01-02"
@@ -170,6 +170,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Paul Max"
+      performer: "John Berry"
+      person_id: "pbp-johnberry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buckley, D.A."
+      performer: "Alexander Clark Jr."
+      person_id: "2598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "William H Malone"
+      person_id: "110758"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,18 +199,35 @@ people:
       role: "director"
       name: "Orson Welles"
       person_id: "86176"
+    - department: "direction"
+      role: "Director"
+      name: "Orson Welles"
+      person_id: "86176"
     - department: "design"
       role: "scenic designer"
+      name: "James Morcom"
+      person_id: "51935"
+    - department: "design"
+      role: "Scenic Design"
       name: "James Morcom"
       person_id: "51935"
   producers:
     - role: "producer"
       name: "The Brandts"
       person_id: "103695"
+    - role: "Producer"
+      name: "George W Brandt"
+      person_id: "39535"
+    - role: "Producer"
+      name: "Louis Brandt"
+      person_id: "69002"
   crew:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
   orchestra: []
   replacements: []
 box_office:
@@ -248,7 +286,7 @@ sources:
 
 # Native Son
 
-*Revival play · opened 23 October 1942 at the Majestic Theatre (Broadway), New York*
+*Revival play · opened 23 October 1942 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -261,11 +299,12 @@ This is the last time Welles and Houseman, co-founders of the Mercury Theatre, e
 | --- | --- |
 | Opened | 1942-10-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-01-02 |
 | Performances | 84 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -280,6 +319,7 @@ No pre-Broadway engagement recorded.
 | Bigger Thomas | Canada Lee |
 | Britten | Ralph Bell |
 | Buckley, D.A. | Alexander Clark |
+| Buckley, D.A. | Alexander Clark Jr. |
 | Buddy Thomas | Rudolph Whitaker |
 | Clara | Rena Mitchell |
 | Ernie Jones | CM Bootsie Davis |
@@ -288,12 +328,14 @@ No pre-Broadway engagement recorded.
 | Hannah Thomas | Evelyn Ellis |
 | Jack | Thomas Anderson |
 | Jan Erlone | Herbert Ratner |
+| Judge | William H Malone |
 | Judge | William Malone |
 | Mary Dalton | Anne Burr |
 | Miss Emmett | Eileen Burns |
 | Mr. Dalton | Graham Velsey |
 | Mrs. Dalton | Nell Harrison |
 | Paul Max | "i" John Berry |
+| Paul Max | John Berry |
 | Peggy | Frances Bavier |
 | Vera Thomas | Helen Martin |
 
@@ -303,6 +345,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -311,18 +357,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Orson Welles |
 | director | Orson Welles |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | James Morcom |
 | scenic designer | James Morcom |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harold Walters |
+| Press Representative | Vince McKnight |
+| Producer | George W Brandt, Louis Brandt |
 | company manager | Harold Walters |
 | press representative | Vince McKnight |
 | producer | The Brandts |
@@ -331,6 +382,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
 | production stage manager | James Gelb |
 
 ## Orchestra
@@ -341,6 +393,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Richard Wright |
+| Writer | Paul Green, Richard Wright |
 | playwright | Richard Wright |
 | theatre operator | Magoro Operating Corporation |
 

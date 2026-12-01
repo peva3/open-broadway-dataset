@@ -13,8 +13,8 @@ dates:
   opening: "2017-06-29"
   closing: "2017-08-27"
 counts:
-  previews: null
-  performances: 0
+  previews: 23
+  performances: 68
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -86,7 +86,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bob; Marvin"
+      performer: "Carman Lacivita"
+      person_id: "14593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Charlotte; Retirement Director"
+      performer: "Nedra Marie Taylor"
+      person_id: "pbp-nedramarietaylor"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dr. Wally; Bob; Marvin"
+      performer: "Alberto Bonilla"
+      person_id: "pbp-albertobonilla"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie"
+      performer: "Liam Campora"
+      person_id: "pbp-liamcampora"
+      covers: null
+      start: null
+      end: null
+    - character: "Hank"
+      performer: "Sea McHale"
+      person_id: "pbp-seamchale"
+      covers: null
+      start: null
+      end: null
+    - character: "Lee; Bessie"
+      performer: "Carly Street"
+      person_id: "14583"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth; Dr. Charlotte; Retirement Director"
+      performer: "Mary Catherine Wright"
+      person_id: "75660"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -102,6 +146,38 @@ people:
       role: "producer (artistic director/ceo, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Anne Kauffman"
+      person_id: "5845"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Whitney White"
+      person_id: "pbp-whitneywhite"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Christopher Nave"
+      person_id: "pbp-christophernave"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Adams Associate Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Director of Marketing, Roundabout Theatre Company"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Artistic Director/CEO, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "sound designer, original music"
       name: "Daniel Kluger"
@@ -118,6 +194,50 @@ people:
       role: "set designer"
       name: "Laura Jellinek"
       person_id: "64939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jessica Pabst"
+      person_id: "55189"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Design and Original Music"
+      name: "Daniel Kluger"
+      person_id: "20970"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Daniel Soule"
+      person_id: "pbp-danielsoule"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "You-Shin Chen"
+      person_id: "pbp-youshinchen"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Lee Kinney"
+      person_id: "pbp-leekinney"
+    - department: "design"
+      role: "Assistant Hair and Makeup Designer"
+      name: "Dana Ferger"
+      person_id: "pbp-danaferger"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -131,7 +251,16 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Assistant Stage Manager"
+      name: "Stephen Ravet"
+      person_id: "101380"
   orchestra: []
   replacements: []
 box_office:
@@ -222,12 +351,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -263,8 +389,9 @@ Marvin's Room is a play by the American writer Scott McPherson. It tells the sto
 | --- | --- |
 | Opened | 2017-06-29 |
 | Previewed from | 2017-06-08 |
+| Previews | 23 |
 | Closed | 2017-08-27 |
-| Performances | unknown |
+| Performances | 68 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -279,8 +406,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bessie | Lili Taylor |
+| Bob; Marvin | Carman Lacivita |
 | Charlie | Luca Padovan |
 | Dr. Charlotte | Nedra McClyde |
+| Dr. Charlotte; Retirement Director | Nedra Marie Taylor |
 | Dr. Wally | Triney Sandoval |
 | Hank | Jack DiFalco |
 | Lee | Janeane Garofalo |
@@ -291,7 +420,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie | Liam Campora | Understudy/Swing |
+| Dr. Wally; Bob; Marvin | Alberto Bonilla | Understudy/Swing |
+| Hank | Sea McHale | Understudy/Swing |
+| Lee; Bessie | Carly Street | Understudy/Swing |
+| Ruth; Dr. Charlotte; Retirement Director | Mary Catherine Wright | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -301,6 +440,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Artistic Director/CEO, Roundabout Theatre Company | Todd Haimes |
+| Assistant Director | Whitney White |
+| Director | Anne Kauffman |
+| Director of Development, Roundabout Theatre Company | Christopher Nave |
+| Director of Marketing, Roundabout Theatre Company | Elizabeth Kandel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
 | director | Anne Kauffman |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -309,6 +456,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair and Makeup Designer | Dana Ferger |
+| Assistant Set Designer | Grace Laubacher, You-Shin Chen |
+| Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Designer | Jon Goldman |
+| Associate Set Designer | Daniel Soule |
+| Associate Sound Designer | Lee Kinney |
+| Costume Design | Jessica Pabst |
+| Hair and Wig Design | Leah J Loukas |
+| Lighting Design | Japhy Weideman |
+| Sound Design and Original Music | Daniel Kluger |
 | costume designer | Jessica Pabst |
 | lighting designer | Japhy Weideman |
 | set designer | Laura Jellinek |
@@ -318,6 +475,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Lee Poulin |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Producer | Roundabout Theatre Company |
 | associate producer | Sharon Karmazin |
 | general manager | Denise Cooper |
 | producer | Roundabout Theatre Company |
@@ -326,7 +490,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Stephen Ravet |
+| Production Stage Manager | Barclay Stiff |
 
 ## Orchestra
 
@@ -336,6 +503,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
+| Movement Consultant | Thomas Schall |
+| Playwright | Scott McPherson |
+| Produced in association with | David Binder, Sharon Karmazin |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Matthew Hodges |
+| Set Design | Lee Jellinek |
+| Vocal Consultant | Kate Wilson |
 | playwright | Scott McPherson |
 
 ## Box Office
@@ -369,14 +545,10 @@ Bessie, a strong-willed woman, takes care of her bedridden father and eccentric 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

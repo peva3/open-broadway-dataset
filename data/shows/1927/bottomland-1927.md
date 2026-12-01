@@ -219,22 +219,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pappy Lee"
+      performer: "James A Lillard"
+      person_id: "51132"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Clarence Williams"
+      person_id: "18665"
     - department: "direction"
       role: "director (staging)"
       name: "Clarence Williams"
       person_id: "18665"
+    - department: "direction"
+      role: "Staging"
+      name: "Clarence Williams"
+      person_id: "18665"
+    - department: "direction"
+      role: "Director"
+      name: "Aaron Gates"
+      person_id: "pbp-aarongates"
     - department: "design"
       role: "scenic designer"
+      name: "Beaumont Studios"
+      person_id: "8948"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Beaumont Studios"
       person_id: "8948"
   producers:
     - role: "producer"
       name: "Inc. Clarence Williams"
       person_id: "18667"
+    - role: "Producer"
+      name: "Clarence Williams"
+      person_id: "18665"
   crew: []
   orchestra: []
   replacements: []
@@ -300,6 +326,7 @@ sources:
 | --- | --- |
 | Opened | 1927-06-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-07-13 |
 | Performances | 19 |
 | Intermissions | 0 |
@@ -333,6 +360,7 @@ No pre-Broadway engagement recorded.
 | Mammy Chloe | Willie Porter |
 | Mammy Lee | Sara Martin |
 | May Mandy Lee | Eva Taylor |
+| Pappy Lee | James A Lillard |
 | Pappy Lee | James A Lilliard |
 | Policeman Doolittle | Edwin Tonde |
 | Rastus | Edward Farrow |
@@ -349,26 +377,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Clarence Williams |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Aaron Gates |
+| Staging | Clarence Williams |
 | director (staging) | Clarence Williams |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Beaumont Studios |
 | scenic designer | Beaumont Studios |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Clarence Williams |
 | producer | Inc. Clarence Williams |
 
 ## Stage Crew
@@ -383,6 +421,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Clarence Williams |
+| Featured Songs | Donald Heywood, Gerald Williams, Spencer Williams |
+| Featured Songs with Lyrics | Chris Smith, Joe Jordan |
+| Featuring Songs with Lyrics | Jo Trent, Len Gray |
+| Lyrics | Clarence Williams |
+| Music | Clarence Williams |
 | bookwriter | Clarence Williams |
 
 ## Box Office

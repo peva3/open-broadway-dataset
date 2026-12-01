@@ -345,6 +345,146 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Donald Foster"
+      person_id: "24242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Cowan"
+      person_id: "pbp-williamcowan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Ellington"
+      person_id: "92690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Francis De Sales"
+      person_id: "34986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leo Gorcey"
+      person_id: "66077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dane Clark"
+      person_id: "20832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Levinson"
+      person_id: "pbp-georgelevinson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julia Fassett"
+      person_id: "60943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elda Garbe"
+      person_id: "pbp-eldagarbe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edward Butler"
+      person_id: "27739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lew Eckels"
+      person_id: "66933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gimpty"
+      performer: "Ted Newton"
+      person_id: "103257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Fenton"
+      person_id: "35449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Coburn Goodwin"
+      person_id: "19241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gene Kern"
+      person_id: "pbp-genekern"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Interne"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lester Damon"
+      person_id: "66821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Francis Grover Cleveland"
+      person_id: "35013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Herbert Fein"
+      person_id: "pbp-herbertfein"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Dane Clark"
+      person_id: "20832"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -353,11 +493,22 @@ people:
       role: "director"
       name: "Sidney Kingsley"
       person_id: "100116"
+    - department: "direction"
+      role: "Director"
+      name: "Sidney Kingsley"
+      person_id: "100116"
     - department: "design"
       role: "production designer"
       name: "Norman Bel Geddes"
       person_id: "85359"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+  producers:
+    - role: "Producer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
   crew:
     - role: "stage manager"
       name: "Edwin H Morse"
@@ -365,8 +516,153 @@ people:
     - role: "assistant stage manager"
       name: "Frank Waldecker"
       person_id: "36066"
+    - role: "Stage Manager"
+      name: "Edwin H Morse"
+      person_id: "28496"
+    - role: "Stage Manager"
+      name: "Edward P Goodnow"
+      person_id: "28189"
+    - role: "Assistant Stage Manager"
+      name: "Frank Waldecker"
+      person_id: "36066"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Payson"
+      person_id: "94650"
+      character: "2nd Chauffeur"
+    - role: "Replacement Performer"
+      name: "Betsy Ross"
+      person_id: "10403"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bronson Dudley"
+      person_id: "13057"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dick Wallace"
+      person_id: "23540"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Edith Jordan"
+      person_id: "27104"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Elizabeth Lowe"
+      person_id: "29658"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "George Bond"
+      person_id: "38398"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "George Buzante"
+      person_id: "38451"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lawrence Forsythe"
+      person_id: "65294"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bea Punsley"
+      person_id: "pbp-beapunsley"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bess Winston"
+      person_id: "pbp-besswinston"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Catherine Kemp"
+      person_id: "pbp-catherinekemp"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Charlotte Julienne"
+      person_id: "pbp-charlottejulienne"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Charlotte Salkow"
+      person_id: "pbp-charlottesalkow"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Elizabeth Perlowin"
+      person_id: "pbp-elizabethperlowin"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Elizabeth Zabelin"
+      person_id: "pbp-elizabethzabelin"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "George Anspake"
+      person_id: "pbp-georgeanspake"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jack Kellert"
+      person_id: "pbp-jackkellert"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lizzie Leonard"
+      person_id: "pbp-lizzieleonard"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Marie Dell"
+      person_id: "pbp-mariedell"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Matthew Purcell"
+      person_id: "pbp-matthewpurcell"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mildred Berger"
+      person_id: "pbp-mildredberger"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Rose Taibi"
+      person_id: "pbp-rosetaibi"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Tom McIntyre"
+      person_id: "pbp-tommcintyre"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Frank Waldecker"
+      person_id: "36066"
+      character: "Ensemble; Plainclothesman"
+    - role: "Replacement Performer"
+      name: "Harris Berger"
+      person_id: "43642"
+      character: "Ensemble; Second Avenue Boy"
+    - role: "Replacement Performer"
+      name: "George Proctor"
+      person_id: "pbp-georgeproctor"
+      character: "Medical Examiner"
+    - role: "Replacement Performer"
+      name: "George S Steele"
+      person_id: "39357"
+      character: "Plainclothesman"
+    - role: "Replacement Performer"
+      name: "John Thompson"
+      person_id: "58676"
+      character: "Policeman"
+    - role: "Replacement Performer"
+      name: "Melvin Benstock"
+      person_id: "78162"
+      character: "Policeman"
+    - role: "Replacement Performer"
+      name: "Charles Hibbitt"
+      person_id: "pbp-charleshibbitt"
+      character: "Policeman"
+    - role: "Replacement Performer"
+      name: "Charles Blake"
+      person_id: "15986"
+      character: "Policeman; Sailor"
+    - role: "Replacement Performer"
+      name: "Gene Kern"
+      person_id: "pbp-genekern"
+      character: "Sailor"
+    - role: "Replacement Performer"
+      name: "Gene Lowe"
+      person_id: "37982"
+      character: "Second Avenue Boy"
 box_office:
   source: null
   first_week: null
@@ -435,6 +731,7 @@ Dead End is a stage play written by playwright Sidney Kingsley. It premiered on 
 | --- | --- |
 | Opened | 1935-10-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-06-12 |
 | Performances | 687 |
 | Intermissions | 0 |
@@ -467,9 +764,11 @@ No pre-Broadway engagement recorded.
 | G-Man | Dan Duryea |
 | G-Man | Edward P Goodnow |
 | G-Man | Francis De Sales |
+| Gimpty | Ted Newton |
 | Gimpty | Theodore Newton |
 | Governess | Sidonie Espero |
 | Hunk | Martin Gabel |
+| Interne | Philip Bourneuf |
 | Interne | Philip Bourneuf |
 | Jack Hilton | Cyril Gordon Weld |
 | Kay | Margaret Mullen |
@@ -486,6 +785,8 @@ No pre-Broadway engagement recorded.
 | Plainclothesman | Harry Selby |
 | Policeman | Willis Duncan |
 | Policeman | Francis G Cleveland |
+| Policeman | Francis Grover Cleveland |
+| Sailor | Dane Clark |
 | Sailor | Bernard Zanville |
 | Second Avenue Boy | David Gorcey |
 | Second Avenue Boy | Leo Gorcey |
@@ -495,12 +796,67 @@ No pre-Broadway engagement recorded.
 | Spit | Charles R Duncan |
 | T B | Gabriel Dell |
 | Tommy | Billy Halop |
+| Unnamed role | Coburn Goodwin |
+| Unnamed role | Dane Clark |
+| Unnamed role | Donald Foster |
+| Unnamed role | Edward Butler |
+| Unnamed role | Francis De Sales |
+| Unnamed role | Frank Fenton |
+| Unnamed role | Julia Fassett |
+| Unnamed role | Leo Gorcey |
+| Unnamed role | Lester Damon |
+| Unnamed role | Lew Eckels |
+| Unnamed role | Richard Ellington |
+| Unnamed role | Elda Garbe |
+| Unnamed role | Gene Kern |
+| Unnamed role | George Levinson |
+| Unnamed role | Herbert Fein |
+| Unnamed role | William Cowan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 2nd Chauffeur | Robert Payson | Replacement Performer |
+| Ensemble | Betsy Ross | Replacement Performer |
+| Ensemble | Bronson Dudley | Replacement Performer |
+| Ensemble | Dick Wallace | Replacement Performer |
+| Ensemble | Edith Jordan | Replacement Performer |
+| Ensemble | Elizabeth Lowe | Replacement Performer |
+| Ensemble | George Bond | Replacement Performer |
+| Ensemble | George Buzante | Replacement Performer |
+| Ensemble | Lawrence Forsythe | Replacement Performer |
+| Ensemble | Bea Punsley | Replacement Performer |
+| Ensemble | Bess Winston | Replacement Performer |
+| Ensemble | Catherine Kemp | Replacement Performer |
+| Ensemble | Charlotte Julienne | Replacement Performer |
+| Ensemble | Charlotte Salkow | Replacement Performer |
+| Ensemble | Elizabeth Perlowin | Replacement Performer |
+| Ensemble | Elizabeth Zabelin | Replacement Performer |
+| Ensemble | George Anspake | Replacement Performer |
+| Ensemble | Jack Kellert | Replacement Performer |
+| Ensemble | Lizzie Leonard | Replacement Performer |
+| Ensemble | Marie Dell | Replacement Performer |
+| Ensemble | Matthew Purcell | Replacement Performer |
+| Ensemble | Mildred Berger | Replacement Performer |
+| Ensemble | Rose Taibi | Replacement Performer |
+| Ensemble | Tom McIntyre | Replacement Performer |
+| Ensemble; Plainclothesman | Frank Waldecker | Replacement Performer |
+| Ensemble; Second Avenue Boy | Harris Berger | Replacement Performer |
+| Medical Examiner | George Proctor | Replacement Performer |
+| Plainclothesman | George S Steele | Replacement Performer |
+| Policeman | John Thompson | Replacement Performer |
+| Policeman | Melvin Benstock | Replacement Performer |
+| Policeman | Charles Hibbitt | Replacement Performer |
+| Policeman; Sailor | Charles Blake | Replacement Performer |
+| Sailor | Gene Kern | Replacement Performer |
+| Second Avenue Boy | Gene Lowe | Replacement Performer |
 
 ## Music
 
@@ -510,18 +866,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sidney Kingsley |
 | director | Sidney Kingsley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Norman Bel Geddes |
 | production designer | Norman Bel Geddes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Nick Holde |
+| Press Representative | Ben Washer |
+| Producer | Norman Bel Geddes |
 | general manager | Nick Holde |
 | press representative | Ben Washer |
 
@@ -529,6 +890,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Waldecker |
+| Stage Manager | Edward P Goodnow, Edwin H Morse |
 | assistant stage manager | Frank Waldecker |
 | stage manager | Edwin H Morse |
 
@@ -540,6 +903,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Frances Waite |
+| Scenic Supervisor | Robert Barnhart |
+| Sound Engineer | August Lynch |
+| Writer | Sidney Kingsley |
 | costume supervisor | Frances Waite |
 | playwright | Sidney Kingsley |
 | scenic supervisor | Robert Barnhart |

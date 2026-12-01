@@ -7,11 +7,11 @@ aliases: []
 show_type: "concert"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1988-04-19"
-  closing: null
+  closing: "1988-06-12"
 counts:
   previews: null
   performances: 57
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1988-04-19"
-      end: null
+      end: "1988-06-12"
       note: null
   pre_broadway:
     flagged: false
@@ -49,8 +49,24 @@ people:
       role: "orchestrator (\"wasn't it romantic\" orchestrated by)"
       name: "Joseph Gianono"
       person_id: "59615"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Spear"
+      person_id: "22302"
+    - department: "music"
+      role: "Special orchestrations"
+      name: "Ian Finkel"
+      person_id: "47913"
+    - department: "music"
+      role: "\"Wasn't It Romantic\" orchestrated"
+      name: "Joseph Gianono"
+      person_id: "59615"
     - department: "direction"
       role: "director (staging)"
+      name: "Christopher Chadman"
+      person_id: "18039"
+    - department: "direction"
+      role: "Staging"
       name: "Christopher Chadman"
       person_id: "18039"
     - department: "design"
@@ -65,6 +81,18 @@ people:
       role: "sound designer"
       name: "Tom Sorce"
       person_id: "105622"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Sorce"
+      person_id: "105622"
   producers:
     - role: "associate producer"
       name: "Jonathan Scharer"
@@ -72,11 +100,26 @@ people:
     - role: "producer"
       name: "Ron Delsener"
       person_id: "95614"
+    - role: "Producer"
+      name: "Ron Delsener"
+      person_id: "95614"
+    - role: "Associate Producer"
+      name: "Jonathan Scharer"
+      person_id: "59192"
+    - role: "Associate Producer"
+      name: "Peter Kapp"
+      person_id: "pbp-peterkapp"
   crew:
     - role: "production manager"
       name: "Chip Quigley"
       person_id: "17639"
     - role: "production stage manager"
+      name: "Sam Ellis"
+      person_id: "98076"
+    - role: "Production Manager"
+      name: "Chip Quigley"
+      person_id: "17639"
+    - role: "Production Stage Manager"
       name: "Sam Ellis"
       person_id: "98076"
   orchestra:
@@ -101,6 +144,30 @@ people:
       person_id: "70257"
       chair: null
     - instrument: "woodwinds"
+      performer: "Ralph Olsen"
+      person_id: "91147"
+      chair: null
+    - instrument: "Piano"
+      performer: "Elliott Finkel"
+      person_id: "30072"
+      chair: null
+    - instrument: "Bass"
+      performer: "David Finck"
+      person_id: "21731"
+      chair: null
+    - instrument: "Drums"
+      performer: "Luther Rix"
+      person_id: "70257"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Don de Marco"
+      person_id: "24142"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Ian Finkel"
+      person_id: "47913"
+      chair: null
+    - instrument: "Woodwinds"
       performer: "Ralph Olsen"
       person_id: "91147"
       chair: null
@@ -177,7 +244,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -199,7 +265,7 @@ sources:
 
 # Michael Feinstein in Concert
 
-*Original concert · opened 19 April 1988 at the Lyceum Theatre (Broadway), New York*
+*Original concert · opened 19 April 1988 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -207,12 +273,13 @@ sources:
 | --- | --- |
 | Opened | 1988-04-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1988-06-12 |
 | Performances | 57 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -230,10 +297,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| "Wasn't It Romantic" orchestrated | Joseph Gianono |
+| Musical Director | David Spear |
+| Special orchestrations | Ian Finkel |
 | musical director | David Spear |
 | orchestrator ("wasn't it romantic" orchestrated by) | Joseph Gianono |
 
@@ -241,12 +315,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Christopher Chadman |
 | director (staging) | Christopher Chadman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | Andrew Jackness |
+| Sound Design | Tom Sorce |
 | lighting designer | Beverly Emmons |
 | scenic designer | Andrew Jackness |
 | sound designer | Tom Sorce |
@@ -255,6 +333,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lintas Worldwide |
+| Associate Producer | Jonathan Scharer, Peter Kapp |
+| General Manager | David, Strong, Warner, Inc. |
+| Press Representative | Barbara McGurn, Donald Smith Promotions, Inc. |
+| Producer | Ron Delsener |
 | advertising | Lintas Worldwide |
 | associate producer | Jonathan Scharer |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -265,6 +348,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Chip Quigley |
+| Production Stage Manager | Sam Ellis |
 | production manager | Chip Quigley |
 | production stage manager | Sam Ellis |
 
@@ -272,6 +357,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | David Finck |
+| Drums | Luther Rix |
+| Guitar | Don de Marco |
+| Percussion | Ian Finkel |
+| Piano | Elliott Finkel |
+| Woodwinds | Ralph Olsen |
 | bass | David Finck |
 | drums | Luther Rix |
 | guitar | Don de Marco |
@@ -283,6 +374,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Christopher Chadman, Michael Feinstein |
+| Conducted | Elliott Finkel |
+| Harry Warren Segment Arrangements | Stan Freeman |
+| Management | C. Winston Simone |
+| Special arrangements | David Spear |
+| Special material | Bruce Vilanch |
 | public relations | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -317,7 +414,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

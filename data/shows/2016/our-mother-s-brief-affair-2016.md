@@ -13,8 +13,8 @@ dates:
   opening: "2016-01-20"
   closing: "2016-03-06"
 counts:
-  previews: null
-  performances: 0
+  previews: 22
+  performances: 53
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -58,6 +58,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Anna"
+      performer: "Linda Lavin"
+      person_id: "67778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lover; Abe"
+      performer: "John Procaccino"
+      person_id: "58365"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -66,6 +80,34 @@ people:
       role: "director"
       name: "Lynne Meadow"
       person_id: "70508"
+    - department: "direction"
+      role: "Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Hunter Bird"
+      person_id: "pbp-hunterbird"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Play Development"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
     - department: "design"
       role: "sound designer"
       name: "Fitz Patton"
@@ -82,6 +124,38 @@ people:
       role: "costume designer"
       name: "Tom Broecker"
       person_id: "105310"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tom Broecker"
+      person_id: "105310"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michael Growler"
+      person_id: "78735"
+    - department: "design"
+      role: "Hair Consultant"
+      name: "Antonio Soddu"
+      person_id: "6380"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Robert Sambrato"
+      person_id: "pbp-robertsambrato"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -89,6 +163,18 @@ people:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "MTC Associate Artistic Producer"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "MTC Line Producer"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
   crew:
     - role: "production stage manager"
       name: "Diane DiVita"
@@ -96,6 +182,24 @@ people:
     - role: "stage manager"
       name: "Jenna Woods"
       person_id: "54422"
+    - role: "Production Manager"
+      name: "Bethany Weinstein Stewert"
+      person_id: "pbp-bethanyweinsteinstewert"
+    - role: "Assistant Production Manager"
+      name: "Sadie Alisa"
+      person_id: "pbp-sadiealisa"
+    - role: "Production Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+    - role: "Stage Manager"
+      name: "Jenna Woods"
+      person_id: "54422"
+    - role: "Production Stage Manager"
+      name: "Jenna Woods"
+      person_id: "54422"
+    - role: "Stage Manager"
+      name: "Garrett Rollins"
+      person_id: "pbp-garrettrollins"
   orchestra: []
   replacements: []
 box_office:
@@ -209,8 +313,9 @@ sources:
 | --- | --- |
 | Opened | 2016-01-20 |
 | Previewed from | 2015-12-28 |
+| Previews | 22 |
 | Closed | 2016-03-06 |
-| Performances | unknown |
+| Performances | 53 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -226,7 +331,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Abby | Linda Lavin |
 | Anna | Kate Arrington |
+| Anna | Linda Lavin |
 | Lover | John Procaccino |
+| Lover; Abe | John Procaccino |
 | Seth | Greg Keller |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -234,6 +341,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -243,12 +354,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Hunter Bird |
+| Director | Lynne Meadow |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Play Development | Elizabeth Rothman |
 | director | Lynne Meadow |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Robert Sambrato |
+| Associate Costume Designer | Michael Growler |
+| Associate Scenic Designer | Jisun Kim |
+| Costume Design | Tom Broecker |
+| Hair Consultant | Antonio Soddu |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Fitz Patton |
 | costume designer | Tom Broecker |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | Santo Loquasto |
@@ -258,6 +384,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Caparelliotis Casting |
+| Company Manager | Erin Moeller |
+| General Manager | Florie Seery |
+| MTC Associate Artistic Producer | Stephen M Kaus |
+| MTC Executive Producer | Barry Grove |
+| MTC Line Producer | Nicki Hunter |
+| Press Representative | Chris Boneau, Melissa Cohen |
+| Producer | Manhattan+Theatre+Club |
 | casting | Caparelliotis Casting |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
@@ -266,6 +401,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Manager | Sadie Alisa |
+| Production Manager | Bethany Weinstein Stewert |
+| Production Stage Manager | Diane DiVita, Jenna Woods |
+| Stage Manager | Garrett Rollins, Jenna Woods |
 | production stage manager | Diane DiVita |
 | stage manager | Jenna Woods |
 
@@ -277,6 +416,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Consultant | Nathan Peck |
+| Playwright | Richard Greenberg |
+| Production Photographer | Joan Marcus |
+| Vocal Coach | Deborah Hecht |
 | author | Richard Greenberg |
 
 ## Box Office

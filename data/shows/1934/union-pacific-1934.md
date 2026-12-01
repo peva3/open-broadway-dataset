@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-04-25"
-  closing: null
+  closing: "1934-04-30"
 counts:
   previews: null
   performances: 4
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1934-04-25"
-      end: null
+      end: "1934-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -126,6 +126,10 @@ people:
       role: "composer"
       name: "Nicolas Nabokoff"
       person_id: "84762"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Edward Powell"
+      person_id: "28218"
     - department: "direction"
       role: "choreographer"
       name: "Léonide Massine"
@@ -134,6 +138,14 @@ people:
       role: "director"
       name: "W de Basil"
       person_id: "108641"
+    - department: "direction"
+      role: "Director"
+      name: "W de Basil"
+      person_id: "108641"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Léonide Massine"
+      person_id: "70543"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
@@ -142,8 +154,25 @@ people:
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
+      name: "Monte Carlo Ballet Russe"
+      person_id: "pbp-montecarloballetrusse"
+    - role: "Producer"
+      name: "The Ballet Russe"
+      person_id: "pbp-theballetrusse"
+    - role: "Producer"
       name: "S Hurok"
       person_id: "97617"
   crew: []
@@ -182,7 +211,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -204,7 +232,7 @@ sources:
 
 # Union Pacific
 
-*Original musical · opened 25 April 1934 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 25 April 1934 at the St. James Theatre, New York*
 
 ## Run
 
@@ -212,12 +240,13 @@ sources:
 | --- | --- |
 | Opened | 1934-04-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-04-30 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -246,10 +275,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Edward Powell |
 | composer | Nicolas Nabokoff |
 | orchestrator | Edward Powell |
 
@@ -257,6 +291,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Léonide Massine |
+| Director | W de Basil |
 | choreographer | Léonide Massine |
 | director | W de Basil |
 
@@ -264,6 +300,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Scenic Design | Albert R Johnson |
 | costume designer | Irene Sharaff |
 | scenic designer | Albert R Johnson |
 
@@ -271,6 +309,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Monte Carlo Ballet Russe, S Hurok, The Ballet Russe |
 | producer | S Hurok |
 
 ## Stage Crew
@@ -285,6 +324,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Nicolas Nabokoff |
+| Writer | Archibald MacLeish |
 | playwright | Archibald MacLeish |
 
 ## Box Office
@@ -305,7 +346,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

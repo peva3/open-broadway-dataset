@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-12-25"
-  closing: null
+  closing: "1929-08-03"
 counts:
   previews: null
   performances: 255
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1928-12-25"
-      end: null
+      end: "1929-08-03"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sponge"
+      performer: "LB Carleton"
+      person_id: "64416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete"
+      performer: "Ashley Cooper"
+      person_id: "pbp-ashleycooper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Connelly; Robert Naughton"
+      performer: "Bert Lytell"
+      person_id: "9888"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +185,15 @@ people:
       role: "director (staging)"
       name: "Arthur Hurley"
       person_id: "7081"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hurley"
+      person_id: "7081"
   producers:
     - role: "producer"
+      name: "John Henry Mears"
+      person_id: "57703"
+    - role: "Producer"
       name: "John Henry Mears"
       person_id: "57703"
   crew: []
@@ -204,7 +232,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -234,12 +261,13 @@ sources:
 | --- | --- |
 | Opened | 1928-12-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-08-03 |
 | Performances | 255 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -257,6 +285,7 @@ No pre-Broadway engagement recorded.
 | Dr. Calvin Moore | William Ingersoll |
 | Dr. Gene Holden | Benedict MacQuarrie |
 | Dr. Leslie Stevens | William J Kelly |
+| Eddie Connelly; Robert Naughton | Bert Lytell |
 | Jigger | Eugene Williams |
 | Judge Naughton | James Seeley |
 | Marguerite | Rita Carlyle |
@@ -264,8 +293,10 @@ No pre-Broadway engagement recorded.
 | May | Alyce Dera |
 | Officer Mike | Luke Conness |
 | Pete | "i" Ashley Cooper |
+| Pete | Ashley Cooper |
 | Robert Naughton | Bert Lytell |
 | Roma Moore | Grace Menken |
+| Sponge | LB Carleton |
 | Sponge | Lloyd Carleton |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -273,6 +304,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,6 +317,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hurley |
 | director (staging) | Arthur Hurley |
 
 ## Design
@@ -292,6 +328,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Henry Mears |
 | producer | John Henry Mears |
 
 ## Stage Crew
@@ -304,7 +341,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Herbert Ashton |
 
 ## Box Office
 
@@ -324,7 +363,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-05-11"
-  closing: null
+  closing: "1933-05-31"
 counts:
   previews: null
   performances: 20
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1933-05-11"
-      end: null
+      end: "1933-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Natalya Brikin"
+      performer: "Tamara"
+      person_id: "pbp-tamara"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An O.G.P.U. Officer"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,14 +178,25 @@ people:
       role: "director (staging)"
       name: "William J O'Neill"
       person_id: "110933"
+    - department: "direction"
+      role: "Staging"
+      name: "William J O'Neill"
+      person_id: "110933"
     - department: "design"
       role: "scenic designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Scenic Design"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
   producers:
     - role: "producer"
       name: "The Players Theatre"
       person_id: "103868"
+    - role: "Producer"
+      name: "Players Theatre"
+      person_id: "pbp-playerstheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -208,7 +233,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -230,7 +254,7 @@ sources:
 
 # They All Come to Moscow
 
-*Original play · opened 11 May 1933 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 11 May 1933 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -238,12 +262,13 @@ sources:
 | --- | --- |
 | Opened | 1933-05-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-05-31 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -253,6 +278,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| An O.G.P.U. Officer | George Spelvin |
 | An O.G.P.U. Officer | George Spelvinsky |
 | An O.G.P.U. Officer | Roger G Moore |
 | Andrey Brikin | Clifford Odets |
@@ -270,6 +296,7 @@ No pre-Broadway engagement recorded.
 | Mary Collins | Marie Nevills |
 | Molly Mintz | Aileen Poe |
 | Natalya Brikin | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Natalya Brikin | Tamara |
 | Victor Markov | Cecil Clovelly |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -277,6 +304,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -286,18 +317,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William J O'Neill |
 | director (staging) | William J O'Neill |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Players Theatre |
 | producer | The Players Theatre |
 
 ## Stage Crew
@@ -312,6 +346,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Washburne, Ruth Kennell |
 | playwright | John Washburne |
 
 ## Box Office
@@ -332,7 +367,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

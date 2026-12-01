@@ -13,12 +13,17 @@ dates:
   opening: "2016-09-29"
   closing: "2017-01-08"
 counts:
-  previews: null
-  performances: 0
+  previews: 11
+  performances: 117
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "2016-09-29"
+      end: "2017-01-08"
+      note: null
   pre_broadway:
     flagged: false
     engagements: []
@@ -39,7 +44,27 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Simon McBurney"
+      person_id: "100290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer [at certain performances]"
+      performer: "Richard Katz"
+      person_id: "92866"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Performer"
+      performer: "Richard Katz"
+      person_id: "92866"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -55,6 +80,14 @@ people:
       role: "director"
       name: "Simon McBurney"
       person_id: "100290"
+    - department: "direction"
+      role: "Director"
+      name: "Simon McBurney"
+      person_id: "100290"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jemima James"
+      person_id: "54386"
     - department: "design"
       role: "designer"
       name: "Michael Levine"
@@ -71,6 +104,26 @@ people:
       role: "projection designer"
       name: "Will Duke"
       person_id: "109946"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Levine"
+      person_id: "78896"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Anderson"
+      person_id: "87424"
+    - department: "design"
+      role: "Projection Design"
+      name: "Will Duke"
+      person_id: "109946"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gareth Fry"
+      person_id: "37592"
+    - department: "design"
+      role: "Sound Design"
+      name: "Pete Malkin"
+      person_id: "88978"
   producers:
     - role: "producer (originally produced by)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -81,7 +134,76 @@ people:
     - role: "producer"
       name: "Tom Viertel"
       person_id: "105659"
-  crew: []
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Producer"
+      name: "Douglas L. Meyer"
+      person_id: "pbp-douglaslmeyer"
+    - role: "Producer"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "Producer"
+      name: "Barbara &amp; Alan D. Marks"
+      person_id: "pbp-barbaraampalandmarks"
+    - role: "Producer"
+      name: "Timothy Headington"
+      person_id: "pbp-timothyheadington"
+    - role: "Producer"
+      name: "Ian Bentley"
+      person_id: "pbp-ianbentley"
+    - role: "Producer"
+      name: "Don Clark"
+      person_id: "pbp-donclark"
+    - role: "Producer"
+      name: "Dan D'Angelo"
+      person_id: "pbp-dandangelo"
+    - role: "Producer"
+      name: "Jim Kierstead"
+      person_id: "pbp-jimkierstead"
+    - role: "Producer"
+      name: "Willette &amp; Manny Klausner"
+      person_id: "pbp-willetteampmannyklausner"
+    - role: "Producer"
+      name: "D. Rebecca Davies/Marks-Moore-Turnbull Group"
+      person_id: "pbp-drebeccadaviesmarksmooreturnbullgroup"
+    - role: "Producer"
+      name: "Gary Goddard Entertainment/Jerry Katell"
+      person_id: "pbp-garygoddardentertainmentjerrykatell"
+    - role: "Producer"
+      name: "Larry Kroll/David L. Shapiro"
+      person_id: "pbp-larrykrolldavidlshapiro"
+    - role: "Original Producer"
+      name: "Complicite"
+      person_id: "pbp-complicite"
+    - role: "Producer for Complicite"
+      name: "Judith Dimant"
+      person_id: "60682"
+  crew:
+    - role: "Production Manager"
+      name: "Niall Black"
+      person_id: "pbp-niallblack"
+    - role: "Touring Production Manager"
+      name: "Thomas Pattullo"
+      person_id: "pbp-thomaspattullo"
+    - role: "Production Stage Manager"
+      name: "Adam John Hunter"
+      person_id: "794"
+    - role: "Stage Manager"
+      name: "William H Lang"
+      person_id: "110756"
+    - role: "Complicite Company Stage Manager"
+      name: "Joanne Woolley"
+      person_id: "pbp-joannewoolley"
   orchestra: []
   replacements: []
 box_office:
@@ -193,14 +315,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "theatre-unknown"
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -220,7 +337,7 @@ sources:
 
 # The Encounter
 
-*Original play · opened 29 September 2016 at the venue unknown*
+*Original play · opened 29 September 2016 at the John Golden Theatre, New York*
 
 ## Run
 
@@ -228,11 +345,12 @@ sources:
 | --- | --- |
 | Opened | 2016-09-29 |
 | Previewed from | 2016-09-20 |
+| Previews | 11 |
 | Closed | 2017-01-08 |
-| Performances | unknown |
+| Performances | 117 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -245,12 +363,20 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Loren McIntyre | Simon McBurney |
 | Loren McIntyre | Richard Katz |
+| Performer | Simon McBurney |
+| Performer [at certain performances] | Richard Katz |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Richard Katz | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -260,6 +386,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jemima James |
+| Director | Simon McBurney |
 | associate director | Jemima James |
 | co-director | Kirsty Housley |
 | director | Simon McBurney |
@@ -268,6 +396,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Paul Anderson |
+| Projection Design | Will Duke |
+| Scenic Design | Michael Levine |
+| Sound Design | Gareth Fry, Pete Malkin |
 | designer | Michael Levine |
 | lighting designer | Paul Anderson |
 | projection designer | Will Duke |
@@ -277,6 +409,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jason Haft |
+| Company Manager | Sammy Ledbetter |
+| General Press Representative | Aperture Public Relations |
+| Original Producer | Complicite |
+| Press Representative | Chris Boneau, Jackie Green, Melissa Cohen |
+| Producer | Barbara &amp; Alan D. Marks, D. Rebecca Davies/Marks-Moore-Turnbull Group, Dan D'Angelo, Don Clark, Douglas L. Meyer, Gary Goddard Entertainment/Jerry Katell, Ian Bentley, James D Stern, Jim Kierstead, Larry Kroll/David L. Shapiro, Marc Routh, Richard Frankel, Steven Baruch, Timothy Headington, Tom Viertel, Willette &amp; Manny Klausner |
+| Producer for Complicite | Judith Dimant |
 | company manager | Sammy Ledbetter |
 | general manager | Joe Watson |
 | producer | Tom Viertel |
@@ -285,7 +425,13 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Complicite Company Stage Manager | Joanne Woolley |
+| Production Manager | Niall Black |
+| Production Stage Manager | Adam John Hunter |
+| Stage Manager | William H Lang |
+| Touring Production Manager | Thomas Pattullo |
 
 ## Orchestra
 
@@ -295,6 +441,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Conceived by | Kirsty Housley |
+| Conceived by | Simon McBurney |
+| Design Assistant | Lauren Tata |
+| Dialect Consultant | Ben Furey |
+| General Management | FGTM, Joe Watson |
+| Inspired by the book <i>Amazon Beaming</i> by | Petru Popescu |
+| Lighting Associate | Laurence Russell |
+| Production Photographer | Joan Marcus |
+| Sound Operator | Amir Sherhan, Benjamin Grant, Ella Wahlström, Guy Coletta, Helen Skiera |
+| Technical Supervision | Hudson Theatrical Associates |
 | writer | Simon McBurney |
 
 ## Box Office
@@ -328,16 +484,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `theatre-unknown`, `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

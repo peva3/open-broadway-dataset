@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-08-11"
   opening: "2006-08-15"
   closing: "2006-09-10"
 counts:
-  previews: null
+  previews: 5
   performances: 27
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2006-08-15"
       end: "2006-09-10"
@@ -40,6 +40,13 @@ people:
     - character: "Herb"
       performer: "Kenny Mellman"
       person_id: "63503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kiki"
+      performer: "Justin Vivian Bond"
+      person_id: "pbp-justinvivianbond"
       billing: null
       start: null
       end: null
@@ -72,6 +79,26 @@ people:
       role: "scenic designer"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Marc Happel"
+      person_id: "72005"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brett Jarvis"
+      person_id: "12778"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Joel Silver"
+      person_id: "56617"
   producers:
     - role: "producer"
       name: "Billy Zavelson"
@@ -79,10 +106,46 @@ people:
     - role: "producer (in association with)"
       name: "Melvin Honowitz"
       person_id: "78171"
+    - role: "Producer"
+      name: "Billy Zavelson"
+      person_id: "11641"
+    - role: "Producer"
+      name: "David J Foster"
+      person_id: "21878"
+    - role: "Producer"
+      name: "Jared Geller"
+      person_id: "53064"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Jonathan Reinis"
+      person_id: "59181"
+    - role: "Producer"
+      name: "Jamie Cesa"
+      person_id: "pbp-jamiecesa"
+    - role: "Producer"
+      name: "Anne Strickland Squadron"
+      person_id: "5922"
+    - role: "Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Associate Producer"
+      name: "Gary Allen"
+      person_id: "pbp-garyallen"
+    - role: "Associate Producer"
+      name: "Melvin Honowitz"
+      person_id: "78171"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Peter Hanson"
+      person_id: "89208"
   orchestra: []
   replacements: []
 box_office:
@@ -142,7 +205,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -164,19 +226,20 @@ sources:
 
 # Kiki & Herb: Alive on Broadway
 
-*Original musical · opened 15 August 2006 at the Hayes Theatre, New York*
+*Original musical · opened 15 August 2006 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2006-08-15 |
-| Previewed from | — |
+| Previewed from | 2006-08-11 |
+| Previews | 5 |
 | Closed | 2006-09-10 |
 | Performances | 27 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -189,12 +252,17 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Herb | Kenny Mellman |
 | Kiki | Justin Bond |
+| Kiki | Justin Vivian Bond |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -208,6 +276,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Joel Silver |
+| Assistant Scenic Design | Jeffrey Hinchee |
+| Costume Design | Marc Happel |
+| Lighting Design | Jeff Croiter |
+| Sound Design | Brett Jarvis |
 | assistant lighting designer | Joel Silver |
 | assistant scenic designer | Jeffrey Hinchee |
 | costume designer | Marc Happel |
@@ -219,6 +292,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Producer | Gary Allen, Melvin Honowitz |
+| Company Manager | Josh Lowenthal |
+| General Manager | Foster Entertainment |
+| General Press Representative | Billy Zavelson, Bridget Klapinski, The Karpel Group |
+| Producer | Anne Strickland Squadron, Billy Zavelson, David J Foster, Jamie Cesa, Jared Geller, Jennifer Manocherian, Jonathan Reinis, Ruth Hendel |
+| Publicity and Marketing | The Karpel Group |
 | company manager | Josh Lowenthal |
 | general manager | Foster Entertainment |
 | producer | Billy Zavelson |
@@ -229,6 +309,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Peter Hanson |
 | production manager | Aurora Productions |
 
 ## Orchestra
@@ -239,6 +321,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creator | Justin Vivian Bond, Kenny Mellman |
+| Production Photographer | Carol Rosegg |
+| Set Design | Scott Pask |
 | creator | Kenny Mellman |
 | poster art | Billy J Mitchell |
 | production photographer | Carol Rosegg |
@@ -275,7 +360,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-09-19"
   opening: "1985-09-29"
   closing: "1985-12-01"
 counts:
-  previews: null
+  previews: 7
   performances: 55
   intermissions: 0
 runtime_minutes: null
@@ -191,12 +191,86 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Theodore Hickman \"Hickey\""
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Cameron \"Jimmy Tomorrow\""
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecil Lewis \"The Captain\""
+      performer: "Bill Moor"
+      person_id: "11217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piet Wetjoen \"The General\""
+      performer: "Frederick Neumann"
+      person_id: "37003"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Cecil Lewis; Hugo Kalmar; James Cameron; Larry Slade"
+      performer: "Paul Austin"
+      person_id: "87437"
+      covers: null
+      start: null
+      end: null
+    - character: "Cora; Margie; Pearl"
+      performer: "Maggie Baird"
+      person_id: "71614"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Mott; Lieb"
+      performer: "Thomas Martell Brimm"
+      person_id: "104631"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed Mosher; Pat McGloin; Piet Wetjoen"
+      performer: "Walter Flanagan"
+      person_id: "109057"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Hope"
+      performer: "James Greene"
+      person_id: "51580"
+      covers: null
+      start: null
+      end: null
+    - character: "Chuck Morello; Moran; Willie Oban"
+      performer: "Christopher McHale"
+      person_id: "18118"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Parritt; Rocky Pioggi"
+      performer: "Stanley Tucci"
+      person_id: "100968"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "direction"
+      role: "Director"
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
@@ -207,6 +281,18 @@ people:
       role: "lighting designer"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -214,6 +300,21 @@ people:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - role: "Producer"
+      name: "Lewis Allen"
+      person_id: "66985"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Stephen Graham"
+      person_id: "pbp-stephengraham"
+    - role: "Original Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
     - role: "stage manager"
       name: "John Handy"
@@ -221,6 +322,12 @@ people:
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
   orchestra: []
   replacements: []
 box_office:
@@ -323,7 +430,7 @@ awards:
     result: "nominated"
     recipient: "Ben Edwards"
     recipient_type: "person"
-    person_id: null
+    person_id: "9169"
     productions:
       - "The Iceman Cometh"
     production_ids:
@@ -336,11 +443,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -380,7 +484,8 @@ During a press conference before the 1946 opening of the stage play, O'Neill sai
 | Field | Value |
 | --- | --- |
 | Opened | 1985-09-29 |
-| Previewed from | — |
+| Previewed from | 1985-09-19 |
+| Previews | 7 |
 | Closed | 1985-12-01 |
 | Performances | 55 |
 | Intermissions | 0 |
@@ -397,6 +502,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Cecil Lewis | Bill Moor |
+| Cecil Lewis "The Captain" | Bill Moor |
 | Chuck Morello | Christopher McHale |
 | Chuck Morello | Harris Laskawy |
 | Cora | Caroline Aaron |
@@ -405,6 +511,7 @@ No pre-Broadway engagement recorded.
 | Harry Hope | Barnard Hughes |
 | Hugo Kalmar | Leonardo Cimino |
 | James Cameron | James Greene |
+| James Cameron "Jimmy Tomorrow" | James Greene |
 | Joe Mott | Roger Robinson |
 | Larry Slade | Donald Moffat |
 | Lieb | Thomas Martell Brimm |
@@ -415,16 +522,30 @@ No pre-Broadway engagement recorded.
 | Pat McGloin | Pat McNamara |
 | Pearl | Kristine Nielsen |
 | Piet Wetjoen | Frederick Neumann |
+| Piet Wetjoen "The General" | Frederick Neumann |
 | Rocky Pioggi | Stanley Tucci |
 | Rocky Pioggi | John Pankow |
 | Theodore Hickman | Jason Robards |
+| Theodore Hickman "Hickey" | Jason Robards Jr. |
 | Willie Oban | John Christopher Jones |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cecil Lewis; Hugo Kalmar; James Cameron; Larry Slade | Paul Austin | Understudy/Swing |
+| Chuck Morello; Moran; Willie Oban | Christopher McHale | Understudy/Swing |
+| Cora; Margie; Pearl | Maggie Baird | Understudy/Swing |
+| Don Parritt; Rocky Pioggi | Stanley Tucci | Understudy/Swing |
+| Ed Mosher; Pat McGloin; Piet Wetjoen | Walter Flanagan | Understudy/Swing |
+| Harry Hope | James Greene | Understudy/Swing |
+| Joe Mott; Lieb | Thomas Martell Brimm | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -434,12 +555,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | director | José Quintero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Thomas R Skelton |
 
@@ -447,6 +572,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
+| General Press Representative | David Powers |
+| Original Producer | The American National Theatre and Academy |
+| Press Representative | Leo Stern |
+| Producer | Ben Edwards, James M Nederlander, Lewis Allen, Stephen Graham |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Meg Simon |
 | general manager | Peter T Kulok |
@@ -459,6 +591,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | John Handy |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
 
@@ -470,6 +604,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Technical Supervisor | Jeremiah Harris Associates |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 | production photographer | Martha Swope |
 | technical supervisor | Jeremiah Harris Associates |
@@ -518,13 +655,9 @@ Most of the men Hickey talked with do go out into the world—dressed up, hopefu
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

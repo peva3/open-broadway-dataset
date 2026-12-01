@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1955-09-26"
       end: "1955-10-15"
@@ -108,6 +108,10 @@ people:
       role: "director (staging)"
       name: "Cedric Hardwicke"
       person_id: "15686"
+    - department: "direction"
+      role: "Staging"
+      name: "Cedric Hardwicke"
+      person_id: "100346"
     - department: "design"
       role: "production designer"
       name: "Jay Krause"
@@ -116,10 +120,22 @@ people:
     - role: "producer"
       name: "Stephen Mitchell"
       person_id: "101350"
+    - role: "Producer"
+      name: "Huntington Hartford"
+      person_id: "47813"
+    - role: "Producer"
+      name: "Stephen Mitchell"
+      person_id: "101350"
   crew:
     - role: "stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
+    - role: "Stage Manager"
+      name: "William Whitehead"
+      person_id: "111705"
   orchestra: []
   replacements: []
 box_office:
@@ -178,7 +194,7 @@ sources:
 
 # A Day By The Sea
 
-*Original play · opened 26 September 1955 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 26 September 1955 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -190,11 +206,12 @@ A Day by the Sea is a 1953 play by the British writer N. C. Hunter, first produc
 | --- | --- |
 | Opened | 1955-09-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-10-15 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -222,6 +239,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -230,6 +251,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Cedric Hardwicke |
 | director (staging) | Cedric Hardwicke |
 
 ## Design
@@ -242,12 +264,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Thomas Kilpatrick |
+| Press Representative | Bill Doll, Bob Ullman |
+| Producer | Huntington Hartford, Stephen Mitchell |
 | producer | Stephen Mitchell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Paul Foley, William Whitehead |
 | stage manager | Paul A Foley |
 
 ## Orchestra
@@ -258,6 +284,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | Jay Krause |
+| Writer | N C Hunter |
 | playwright | N C Hunter |
 
 ## Box Office

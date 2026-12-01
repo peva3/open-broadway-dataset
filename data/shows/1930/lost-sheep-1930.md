@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-05-05"
-  closing: null
+  closing: "1930-07-01"
 counts:
   previews: null
   performances: 96
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1930-05-05"
-      end: null
+      end: "1930-07-01"
       note: null
   pre_broadway:
     flagged: false
@@ -143,8 +143,18 @@ people:
       role: "director (staging)"
       name: "Marion Gering"
       person_id: "74063"
+    - department: "direction"
+      role: "Staging"
+      name: "Marion Gering"
+      person_id: "74063"
   producers:
     - role: "producer"
+      name: "Jack Donahue"
+      person_id: "50199"
+    - role: "Producer"
+      name: "George Choos"
+      person_id: "38513"
+    - role: "Producer"
       name: "Jack Donahue"
       person_id: "50199"
   crew: []
@@ -183,7 +193,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -213,12 +222,13 @@ sources:
 | --- | --- |
 | Opened | 1930-05-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-07-01 |
 | Performances | 96 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -250,6 +260,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +272,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Marion Gering |
 | director (staging) | Marion Gering |
 
 ## Design
@@ -268,6 +283,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Choos, Jack Donahue |
 | producer | Jack Donahue |
 
 ## Stage Crew
@@ -282,6 +298,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Belford Forrest |
 | playwright | Belford Forrest |
 
 ## Box Office
@@ -302,7 +319,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

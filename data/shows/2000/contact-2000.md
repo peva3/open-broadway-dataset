@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-03-02"
   opening: "2000-03-30"
   closing: "2002-09-01"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2000-03-30"
       end: "2002-09-01"
@@ -205,7 +205,247 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bartender; Husband; Voice Messages"
+      performer: "Jason Antoon"
+      person_id: "53104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Mastrogiorgio"
+      person_id: "21191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clubgoer; Restaurant Patron"
+      performer: "Tomé Cousin"
+      person_id: "105780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gigi Chavoshi"
+      person_id: "pbp-gigichavoshi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Violetta Klimczewska"
+      person_id: "107742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clubgoer; Photographer"
+      performer: "Pascale Faye"
+      person_id: "86753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Bolton"
+      person_id: "56925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "D W Moffett"
+      person_id: "20378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Campbell"
+      person_id: "1779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clubgoer; Restaurant Patron"
+      performer: "Nina Goldman"
+      person_id: "84932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clubgoer; Restaurant Patron"
+      performer: "Peter Gregus"
+      person_id: "89190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigarette Girl; Clubgoer"
+      performer: "Shannon Hammons"
+      person_id: "99492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frenchman; Johnny; Uncle Vinnie"
+      performer: "Sean Martin Hingston"
+      person_id: "99149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Headwaiter"
+      performer: "David MacGillivray"
+      person_id: "22023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clubgoer; Girl on a Swing"
+      performer: "Stephanie Michels"
+      person_id: "101156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joanne Manning"
+      person_id: "56135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clubgoer; Restaurant Patron"
+      performer: "Dana Stackpole"
+      person_id: "20816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clubgoer; Frenchman; Waiter"
+      performer: "Scott Taylor"
+      person_id: "99071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busboy; Clubgoer"
+      performer: "Rocker Verastique"
+      person_id: "95244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe; Waiter"
+      performer: "Robert Wersinger"
+      person_id: "94984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in a Yellow Dress"
+      performer: "Deborah Yates"
+      person_id: "22720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Colleen Dunn"
+      person_id: "19354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wife"
+      performer: "Karen Ziemba"
+      person_id: "61855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charlotte d'Amboise"
+      person_id: "17405"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Michael Wiley; Bartender; Frenchman; Husband"
+      performer: "John Bolton"
+      person_id: "56925"
+      covers: null
+      start: null
+      end: null
+    - character: "Girl in a Yellow Dress; Girl on a Swing; Wife"
+      performer: "Holly Ireland"
+      person_id: "pbp-hollyireland"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Frenchman; Headwaiter"
+      performer: "Steve Geary"
+      person_id: "101515"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bartender; Frenchman; Husband"
+      performer: "Stacey Todd Holt"
+      person_id: "100750"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Girl on a Swing; Wife"
+      performer: "Angelique Ilo"
+      person_id: "5016"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Girl in a Yellow Dress; Girl on a Swing"
+      performer: "Joanne Manning"
+      person_id: "56135"
+      covers: null
+      start: null
+      end: null
+    - character: "Frenchman"
+      performer: "Robert Wersinger"
+      person_id: "94984"
+      covers: null
+      start: null
+      end: null
+    - character: "Girl on a Swing"
+      performer: "Shannon Hammons"
+      person_id: "99492"
+      covers: null
+      start: null
+      end: null
+    - character: "Wife"
+      performer: "Nina Goldman"
+      person_id: "84932"
+      covers: null
+      start: null
+      end: null
+    - character: "Husband"
+      performer: "Peter Gregus"
+      person_id: "89190"
+      covers: null
+      start: null
+      end: null
+    - character: "Headwaiter; Michael Wiley"
+      performer: "Scott Taylor"
+      person_id: "99071"
+      covers: null
+      start: null
+      end: null
+    - character: "Headwaiter"
+      performer: "Rocker Verastique"
+      person_id: "95244"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -229,6 +469,46 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Chris Peterson"
+      person_id: "17758"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "Dramaturg and Director, LCT Directors Lab"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "direction"
+      role: "LCT Director of Marketing and Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "hair and wig designer"
       name: "Paul Huntley"
@@ -249,8 +529,49 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - department: "design"
+      role: "Wigs and Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Robert Kaplowitz"
+      person_id: "94328"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jennifer Arnold"
+      person_id: "pbp-jenniferarnold"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michele Disco"
+      person_id: "79377"
   producers:
     - role: "lct associate producer, musical theatre"
+      name: "Ira Weitzman"
+      person_id: "48377"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "LCT Musical Theatre Associate Producer"
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
@@ -263,8 +584,63 @@ people:
     - role: "production stage manager"
       name: "Thom Widmann"
       person_id: "104316"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Assistant Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Production Stage Manager"
+      name: "Thom Widmann"
+      person_id: "104316"
+    - role: "Assistant Stage Manager"
+      name: "Scott A. Fagant"
+      person_id: "pbp-scottafagant"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Peter Gregus"
+      person_id: "89190"
+      character: "Bartender"
+    - role: "Replacement Performer"
+      name: "Shannon Hammons"
+      person_id: "99492"
+      character: "Girl in a Yellow Dress"
+    - role: "Replacement Performer"
+      name: "Shannon Lewis"
+      person_id: "99494"
+      character: "Girl in a Yellow Dress; Girl on a Swing; Wife"
+    - role: "Replacement Performer"
+      name: "Kelly Sullivan"
+      person_id: "63110"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Rod McCune"
+      person_id: "95264"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Leeanna Smith"
+      person_id: "pbp-leeannasmith"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Danny Herman"
+      person_id: "21174"
+      character: "Swing; Bartender; Frenchman; Husband"
+    - role: "Replacement Performer"
+      name: "David Gomez"
+      person_id: "21780"
+      character: "Swing; Frenchman; Headwaiter"
+    - role: "Replacement Performer"
+      name: "Adam Zotovich"
+      person_id: "841"
+      character: "Swing; Headwaiter"
+    - role: "Replacement Performer"
+      name: "Robert M Armitage"
+      person_id: "94464"
+      character: "Swing; Headwaiter"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-03-05"
@@ -995,7 +1371,7 @@ awards:
     result: "nominated"
     recipient: "John Weidman"
     recipient_type: "person"
-    person_id: null
+    person_id: "58806"
     productions:
       - "Contact"
     production_ids:
@@ -1053,11 +1429,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -1085,7 +1459,7 @@ sources:
 
 # Contact
 
-*Original musical · opened 30 March 2000 at the Vivian Beaumont Theatre, New York*
+*Original musical · opened 30 March 2000 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -1096,12 +1470,13 @@ Contact is a musical "dance play"  that was developed by Susan Stroman and John 
 | Field | Value |
 | --- | --- |
 | Opened | 2000-03-30 |
-| Previewed from | — |
+| Previewed from | 2000-03-02 |
+| Previews | unknown |
 | Closed | 2002-09-01 |
 | Performances | 1,010 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1112,19 +1487,33 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bartender; Husband; Voice Messages | Jason Antoon |
 | Busboy [Part II] | Rocker Verastique |
+| Busboy; Clubgoer | Rocker Verastique |
+| Cigarette Girl; Clubgoer | Shannon Hammons |
 | Clubgoer | Mayumi Miguel |
 | Clubgoer | Peter Gregus |
 | Clubgoer [Part III] | Dana Stackpole |
 | Clubgoer [Part III] | Nina Goldman |
 | Clubgoer [Part III] | Shannon Hammons |
+| Clubgoer; Frenchman; Waiter | Scott Taylor |
+| Clubgoer; Girl on a Swing | Stephanie Michels |
+| Clubgoer; Photographer | Pascale Faye |
+| Clubgoer; Restaurant Patron | Tomé Cousin |
+| Clubgoer; Restaurant Patron | Dana Stackpole |
+| Clubgoer; Restaurant Patron | Nina Goldman |
+| Clubgoer; Restaurant Patron | Peter Gregus |
+| Frenchman; Johnny; Uncle Vinnie | Sean Martin Hingston |
+| Girl in a Yellow Dress | Deborah Yates |
 | Girl in a Yellow Dress | Holly Cruikshank |
 | Girl in a Yellow Dress [Part III] | Deborah Yates |
 | Girl on a Swing | Stephanie Michels |
+| Headwaiter | David MacGillivray |
 | Headwaiter [Part II] | David MacGillivray |
 | Jack | Jack Hayes |
 | Jack [Part III] | "i" Jack Hayes |
 | Joe [Part III] | Robert Wersinger |
+| Joe; Waiter | Robert Wersinger |
 | Michael Wiley | Boyd Gaines |
 | Michael Wiley | John Bolton |
 | Performer | Stacey Todd Holt |
@@ -1134,15 +1523,53 @@ No pre-Broadway engagement recorded.
 | Photographer [Part II] | Pascale Faye |
 | Restaurant Patron | Tomé Cousin |
 | Uncle Vinnie [Part II] | Sean Martin Hingston |
+| Unnamed role | Violetta Klimczewska |
+| Unnamed role | Charlotte d'Amboise |
+| Unnamed role | Alan Campbell |
+| Unnamed role | Colleen Dunn |
+| Unnamed role | D W Moffett |
+| Unnamed role | Danny Mastrogiorgio |
+| Unnamed role | Joanne Manning |
+| Unnamed role | John Bolton |
+| Unnamed role | Gigi Chavoshi |
 | Voice Messages | Jason Antoon |
 | Waiter | Scott Taylor |
+| Wife | Karen Ziemba |
 | Wife [Part II] | Karen Ziemba |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frenchman | Robert Wersinger | Understudy/Swing |
+| Girl in a Yellow Dress; Girl on a Swing; Wife | Holly Ireland | Understudy/Swing |
+| Girl on a Swing | Shannon Hammons | Understudy/Swing |
+| Headwaiter | Rocker Verastique | Understudy/Swing |
+| Headwaiter; Michael Wiley | Scott Taylor | Understudy/Swing |
+| Husband | Peter Gregus | Understudy/Swing |
+| Michael Wiley; Bartender; Frenchman; Husband | John Bolton | Understudy/Swing |
+| Swing; Bartender; Frenchman; Husband | Stacey Todd Holt | Understudy/Swing |
+| Swing; Frenchman; Headwaiter | Steve Geary | Understudy/Swing |
+| Swing; Girl in a Yellow Dress; Girl on a Swing | Joanne Manning | Understudy/Swing |
+| Swing; Girl on a Swing; Wife | Angelique Ilo | Understudy/Swing |
+| Wife | Nina Goldman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bartender | Peter Gregus | Replacement Performer |
+| Girl in a Yellow Dress | Shannon Hammons | Replacement Performer |
+| Girl in a Yellow Dress; Girl on a Swing; Wife | Shannon Lewis | Replacement Performer |
+| Swing | Kelly Sullivan | Replacement Performer |
+| Swing | Rod McCune | Replacement Performer |
+| Swing | Leeanna Smith | Replacement Performer |
+| Swing; Bartender; Frenchman; Husband | Danny Herman | Replacement Performer |
+| Swing; Frenchman; Headwaiter | David Gomez | Replacement Performer |
+| Swing; Headwaiter | Adam Zotovich | Replacement Performer |
+| Swing; Headwaiter | Robert M Armitage | Replacement Performer |
 
 ## Music
 
@@ -1152,6 +1579,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Tara Young |
+| Associate Choreographer | Chris Peterson |
+| Choreographer | Susan Stroman, Tara Young |
+| Director | Susan Stroman |
+| Dramaturg and Director, LCT Directors Lab | Anne Cattaneo |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing and Special Projects | Thomas Cott |
 | associate choreographer | Chris Peterson |
 | director | Susan Stroman |
 | lct casting director | Daniel Swee |
@@ -1162,6 +1598,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jennifer Arnold |
+| Assistant Lighting Design | Michele Disco |
+| Associate Sound Design | Robert Kaplowitz |
+| Costume Design | William Ivey Long |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | Thomas Lynch |
+| Sound Design | Scott Stauffer |
+| Wigs and Hair Design | Paul Huntley |
 | costume designer | William Ivey Long |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Peter Kaczorowski |
@@ -1172,6 +1616,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Berenter Greenhouse &amp; Webster |
+| Assistant Company Manager | Josh Lowenthal, Manjit Kapany |
+| Associate General Manager | Mala Yee Mosher |
+| Casting | Johnson Liff Associates, The TRC Company |
+| Company Manager | Adam Siegel, Gillian Roth |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Philip Rinaldi |
+| LCT Musical Theatre Associate Producer | Ira Weitzman |
+| Producer | Lincoln Center Theater |
 | assistant company manager | Josh Lowenthal |
 | casting | Tara Rubin |
 | company manager | Adam Siegel |
@@ -1183,6 +1637,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Manager | Paul Smithyman |
+| Assistant Stage Manager | Lisa Iacucci, Scott A. Fagant |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Thom Widmann |
 | assistant stage manager | Lisa Iacucci |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Thom Widmann |
@@ -1195,6 +1653,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | John Weidman |
+| Conception | John Weidman, Susan Stroman |
+| Dance Captain | Angelique Ilo, Scott Taylor |
+| Dialect Coach | Deborah Hecht |
+| Photographer | Paul Kolnik |
+| Vocal Coach | Deborah Hecht |
 | dance captain | Scott Taylor |
 | production photographer | Paul Kolnik |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1242,14 +1706,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

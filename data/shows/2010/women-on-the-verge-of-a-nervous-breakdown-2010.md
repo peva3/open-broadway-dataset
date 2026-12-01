@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-10-08"
   opening: "2010-11-04"
   closing: "2011-01-02"
 counts:
@@ -205,7 +205,173 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Pepa's Concierge; TV and Radio Announcer"
+      performer: "Mary Beth Peil"
+      person_id: "75598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambite; Ensemble"
+      performer: "Julio Agustin"
+      person_id: "61312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Ivan's Concierge; Magistrate 2"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Inspector; Ensemble; Hector; Magistrate; TV Husband"
+      performer: "Murphy Guyer"
+      person_id: "83012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ana; Ensemble; Woman in Film"
+      performer: "Nina Lafarga"
+      person_id: "84945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Yani Marin"
+      person_id: "pbp-yanimarin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective; Doctor; Ensemble"
+      performer: "Sean McCourt"
+      person_id: "99152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Malik"
+      performer: "Luis Salgado"
+      person_id: "70143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cristina; Ensemble"
+      performer: "Jennifer Sanchez"
+      person_id: "54600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Man in Film; Telephone Repairman"
+      performer: "Charlie Sutton"
+      person_id: "17243"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Doctor; Malik; Man in Film; Telephone Repairman"
+      performer: "John Carroll"
+      person_id: "57089"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ivan's Concierge; Lucia; Magistrate 2; Pepa's Concierge; Woman in Film"
+      performer: "Rachel Bay Jones"
+      person_id: "90827"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Chief Inspector; Doctor; Hector; Ivan; Magistrate; Man in Film; Taxi Driver"
+      performer: "John Schiappa"
+      person_id: "58513"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ana; Cristina; Pepa; Woman in Film"
+      performer: "Samantha Shafer"
+      person_id: "98255"
+      covers: null
+      start: null
+      end: null
+    - character: "Pepa"
+      performer: "De'Adre Aziza"
+      person_id: "22522"
+      covers: null
+      start: null
+      end: null
+    - character: "Ana; Cristina; Marisa"
+      performer: "Yani Marin"
+      person_id: "pbp-yanimarin"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucia; Pepa's Concierge"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      covers: null
+      start: null
+      end: null
+    - character: "Marisa; Paulina"
+      performer: "Nina Lafarga"
+      person_id: "84945"
+      covers: null
+      start: null
+      end: null
+    - character: "Candela; Paulina"
+      performer: "Vivian Nixon"
+      person_id: "108195"
+      covers: null
+      start: null
+      end: null
+    - character: "Candela; Ivan's Concierge; Magistrate 2"
+      performer: "Jennifer Sanchez"
+      person_id: "54600"
+      covers: null
+      start: null
+      end: null
+    - character: "Chief Inspector; Hector; Ivan; Magistrate; Taxi Driver"
+      performer: "Sean McCourt"
+      person_id: "99152"
+      covers: null
+      start: null
+      end: null
+    - character: "Ambite; Detective"
+      performer: "Luis Salgado"
+      person_id: "70143"
+      covers: null
+      start: null
+      end: null
+    - character: "Ambite"
+      performer: "Matthew Steffens"
+      person_id: "76779"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlos; Telephone Repairman"
+      performer: "Phillip Spaeth"
+      person_id: "89935"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlos; Detective"
+      performer: "Charlie Sutton"
+      person_id: "17243"
+      covers: null
+      start: null
+      end: null
+    - character: "Malik"
+      performer: "Julio Agustin"
+      person_id: "61312"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -225,6 +391,34 @@ people:
       role: "orchestrator"
       name: "Simon Hale"
       person_id: "100284"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - department: "music"
+      role: "Conductor"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Marco Paguia"
+      person_id: "72206"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "David Yazbek"
+      person_id: "22440"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Simon Hale"
+      person_id: "100284"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - department: "music"
+      role: "Incidental Music, Vocal Arrangements and Dance Music Arrangements"
+      name: "Jim Abbott"
+      person_id: "55429"
     - department: "direction"
       role: "director"
       name: "Bartlett Sher"
@@ -249,6 +443,42 @@ people:
       role: "associate director"
       name: "Sarna Lapine"
       person_id: "98842"
+    - department: "direction"
+      role: "Director"
+      name: "Bartlett Sher"
+      person_id: "8630"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Sarna Lapine"
+      person_id: "98842"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Lou Castro"
+      person_id: "68872"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Rebecca Tomas"
+      person_id: "pbp-rebeccatomas"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Mark Stuart"
+      person_id: "74813"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -301,6 +531,54 @@ people:
       role: "ariel designer"
       name: "The+Sky+Box"
       person_id: "103917"
+    - department: "design"
+      role: "Projections"
+      name: "Sven Ortel"
+      person_id: "102425"
+    - department: "design"
+      role: "Wigs and Hair"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up"
+      name: "Dick Page"
+      person_id: "23509"
+    - department: "design"
+      role: "Ms. LuPone's Wig"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Ms. LuPone's Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "S. Katy Tucker"
+      person_id: "pbp-skatytucker"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - department: "design"
+      role: "Assistant to the Projection Designer"
+      name: "Lucy Mackinnon"
+      person_id: "70034"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -309,6 +587,15 @@ people:
       name: "Bob Boyett"
       person_id: "11941"
     - role: "lct musical theatre associate producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "LCT Musical Theater Associate Producer"
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
@@ -324,6 +611,18 @@ people:
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Rolt Smith"
+      person_id: "95559"
+    - role: "1st Assistant Stage Manager"
+      name: "Andrea Saraffian"
+      person_id: "4600"
+    - role: "2nd Assistant Stage Manager"
+      name: "Jennifer Rae Moore"
+      person_id: "54587"
   orchestra:
     - instrument: "cello"
       performer: "Anik Oulianine"
@@ -368,6 +667,62 @@ people:
     - instrument: "trombone"
       performer: "Tim Albright"
       person_id: "104920"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Jim Abbott"
+      person_id: "55429"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dean Sharenow"
+      person_id: "22593"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Marco Paguia"
+      person_id: "72206"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Lori Miller"
+      person_id: "68651"
+      chair: null
+    - instrument: "Violin 1"
+      performer: "Lori Miller"
+      person_id: "68651"
+      chair: null
+    - instrument: "Bass"
+      performer: "Brian Hamm"
+      person_id: "12865"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anik Oulianine"
+      person_id: "5064"
+      chair: null
+    - instrument: "French Horn"
+      performer: "RJ Kelley"
+      person_id: "90790"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Erik Della Penna"
+      person_id: "31337"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Javier Diaz"
+      person_id: "53220"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Tim Albright"
+      person_id: "104920"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "CJ Camerieri"
+      person_id: "13950"
+      chair: null
+    - instrument: "Viola"
+      performer: "Jonathan Dinklage"
+      person_id: "59119"
+      chair: null
+    - instrument: "Violin 2"
+      performer: "Entcho Todorov"
+      person_id: "31068"
       chair: null
   replacements: []
 box_office:
@@ -508,11 +863,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -550,7 +903,8 @@ The original Broadway production opened at the Belasco Theatre in October 2010, 
 | Field | Value |
 | --- | --- |
 | Opened | 2010-11-04 |
-| Previewed from | — |
+| Previewed from | 2010-10-08 |
+| Previews | unknown |
 | Closed | 2011-01-02 |
 | Performances | 69 |
 | Intermissions | 1 |
@@ -567,15 +921,24 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ambite | Julio Agustin |
+| Ambite; Ensemble | Julio Agustin |
 | Ana | Nina Lafarga |
+| Ana; Ensemble; Woman in Film | Nina Lafarga |
 | Candela | Laura Benanti |
 | Carlos | Justin Guarini |
+| Chief Inspector; Ensemble; Hector; Magistrate; TV Husband | Murphy Guyer |
+| Cristina; Ensemble | Jennifer Sanchez |
+| Detective; Doctor; Ensemble | Sean McCourt |
 | Doctor | Sean McCourt |
 | Ensemble | Vivian Nixon |
 | Ensemble | Yanira Marin |
 | Ensemble | Jennifer Sanchez |
 | Ensemble | Matthew Steffens |
 | Ensemble | Phillip Spaeth |
+| Ensemble | Yani Marin |
+| Ensemble; Ivan's Concierge; Magistrate 2 | Alma Cuervo |
+| Ensemble; Malik | Luis Salgado |
+| Ensemble; Man in Film; Telephone Repairman | Charlie Sutton |
 | Ivan | Brian Stokes Mitchell |
 | Lucia | Patti LuPone |
 | Magistrate | Murphy Guyer |
@@ -584,6 +947,7 @@ No pre-Broadway engagement recorded.
 | Marisa | Nikka Graff Lanzarone |
 | Paulina | De'Adre Aziza |
 | Pepa | Sherie Rene Scott |
+| Pepa's Concierge; TV and Radio Announcer | Mary Beth Peil |
 | Performer | John Carroll |
 | Performer | John Schiappa |
 | Performer | Rachel Bay Jones |
@@ -596,12 +960,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ambite | Matthew Steffens | Understudy/Swing |
+| Ambite; Detective | Luis Salgado | Understudy/Swing |
+| Ana; Cristina; Marisa | Yani Marin | Understudy/Swing |
+| Candela; Ivan's Concierge; Magistrate 2 | Jennifer Sanchez | Understudy/Swing |
+| Candela; Paulina | Vivian Nixon | Understudy/Swing |
+| Carlos; Detective | Charlie Sutton | Understudy/Swing |
+| Carlos; Telephone Repairman | Phillip Spaeth | Understudy/Swing |
+| Chief Inspector; Hector; Ivan; Magistrate; Taxi Driver | Sean McCourt | Understudy/Swing |
+| Lucia; Pepa's Concierge | Alma Cuervo | Understudy/Swing |
+| Malik | Julio Agustin | Understudy/Swing |
+| Marisa; Paulina | Nina Lafarga | Understudy/Swing |
+| Pepa | De'Adre Aziza | Understudy/Swing |
+| Swing; Ana; Cristina; Pepa; Woman in Film | Samantha Shafer | Understudy/Swing |
+| Swing; Chief Inspector; Doctor; Hector; Ivan; Magistrate; Man in Film; Taxi Driver | John Schiappa | Understudy/Swing |
+| Swing; Doctor; Malik; Man in Film; Telephone Repairman | John Carroll | Understudy/Swing |
+| Swing; Ivan's Concierge; Lucia; Magistrate 2; Pepa's Concierge; Woman in Film | Rachel Bay Jones | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | David Yazbek, Jim Abbott |
+| Associate Conductor | Marco Paguia |
+| Conductor | Jim Abbott |
+| Incidental Music, Vocal Arrangements and Dance Music Arrangements | Jim Abbott |
+| Musical Director | Jim Abbott |
+| Orchestrations | Simon Hale |
 | lyricist | David Yazbek |
 | musical director | James Abbott |
 | orchestrator | Simon Hale |
@@ -611,6 +1002,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Mark Stuart, Rebecca Tomas |
+| Associate Choreographer | Lou Castro |
+| Associate Director | Sarna Lapine |
+| Choreographer | Christopher Gattelli |
+| Director | Bartlett Sher |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Linda Mason Ross |
 | associate choreographer | Lou Castro |
 | associate director | Sarna Lapine |
 | choreographer | Christopher Gattelli |
@@ -622,6 +1021,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | David Newell |
+| Assistant Lighting Designer | Benjamin Travis |
+| Assistant to the Projection Designer | Lucy Mackinnon |
+| Associate Lighting Designer | Jen Schriever |
+| Associate Projection Designer | S. Katy Tucker |
+| Associate Set Designer | Mikiko Suzuki MacAdams |
+| Associate Sound Designer | Drew Levy |
+| Make-Up | Dick Page |
+| Ms. LuPone's Make-Up Design | Angelina Avallone |
+| Ms. LuPone's Wig | Paul Huntley |
+| Projections | Sven Ortel |
+| Wigs and Hair | Charles G LaPointe |
 | ariel designer | The+Sky+Box |
 | associate lighting designer | Jennifer Schriever |
 | associate projection designer | D Katy Tucker |
@@ -640,6 +1051,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Josh Lowenthal |
+| Casting | Telsey + Company |
+| Company Manager | Matthew Markoff |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Musical Theater Associate Producer | Ira Weitzman |
+| LCT Press Associate | Amanda Kaus, Barbara Carroll |
+| Producer | Lincoln Center Theater |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Josh Lowenthal |
 | casting | Telsey + Company |
@@ -654,8 +1075,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 1st Assistant Stage Manager | Andrea Saraffian |
 | 1st assistant stage manager | Andrea O Saraffian |
+| 2nd Assistant Stage Manager | Jennifer Rae Moore |
 | 2nd assistant stage manager | Jennifer Rae Moore |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Rolt Smith |
 | production manager | Jeff Hamlin |
 | production stage manager | Rolt Smith |
 
@@ -663,6 +1088,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Brian Hamm |
+| Cello | Anik Oulianine |
+| Concertmaster | Lori Miller |
+| Drums | Dean Sharenow |
+| French Horn | RJ Kelley |
+| Guitar | Erik Della Penna |
+| Keyboard 1 | Marco Paguia |
+| Keyboard 2 | Jim Abbott |
+| Percussion | Javier Diaz |
+| Trombone | Tim Albright |
+| Trumpet | CJ Camerieri |
+| Viola | Jonathan Dinklage |
+| Violin 1 | Lori Miller |
+| Violin 2 | Entcho Todorov |
 | bass | Brian Hamm |
 | cello | Anik Oulianine |
 | french horn | RJ Kelley |
@@ -679,6 +1118,30 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Aerial Design | Sky Box |
+| Assistant Dance Captain | Samantha Shafer |
+| Associate Special Effects | Jeremy Chernick |
+| Based on the Film by | Pedro Almodóvar |
+| Book | Jeffrey Lane |
+| Costumes | Catherine Zuber |
+| Dance Captain | John Carroll |
+| Dialect Coach | Deborah Hecht |
+| House Property Person | Laura Koch |
+| Lighting | Brian MacDevitt |
+| Lyrics | David Yazbek |
+| Music | David Yazbek |
+| Music Coordinator | Dean Sharenow |
+| Music Copying | Emily Grishman Music Preparation |
+| Photographer | Paul Kolnik |
+| Produced in Association with | Bob Boyett |
+| Properties Coordinator | Kathy FabianPropstar |
+| Reed 1 | Todd Groves |
+| Reed 2 | Dan Willis |
+| Reed 3 | Alden Banta |
+| Sets | Michael Yeargan |
+| Sound | Scott Lehrer |
+| Special Effects | Gregory Meeh |
+| Synthesizer Programmer | Randy Cohen |
 | assistant dance captain | Samantha Shafer |
 | bookwriter | Jeffrey Lane |
 | dance captain | John Carroll |
@@ -738,12 +1201,9 @@ Sometime during the intermission, Candela has changed her mind; she can't go thr
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

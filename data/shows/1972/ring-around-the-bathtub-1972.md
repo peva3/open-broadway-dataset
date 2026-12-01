@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-04-27"
   opening: "1972-04-29"
   closing: "1972-04-29"
 counts:
@@ -122,6 +122,10 @@ people:
       role: "director"
       name: "Harold Stone"
       person_id: "43444"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Stone"
+      person_id: "43444"
     - department: "design"
       role: "scenic designer"
       name: "Ed Wittstein"
@@ -138,8 +142,30 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
   producers:
     - role: "producer"
+      name: "Jay Wolf"
+      person_id: "53369"
+    - role: "Producer"
+      name: "Jacqueline Babbin"
+      person_id: "pbp-jacquelinebabbin"
+    - role: "Producer"
       name: "Jay Wolf"
       person_id: "53369"
   crew:
@@ -149,6 +175,12 @@ people:
     - role: "production stage manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Joel Wolfe"
+      person_id: "56633"
   orchestra: []
   replacements: []
 box_office:
@@ -184,7 +216,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -211,7 +243,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1972-04-29 |
-| Previewed from | — |
+| Previewed from | 1972-04-27 |
+| Previews | unknown |
 | Closed | 1972-04-29 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -246,6 +279,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,12 +291,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Stone |
 | director | Harold Stone |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Ed Wittstein |
+| Sound Design | Gary Harris |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Roger Morgan |
 | scenic designer | Ed Wittstein |
@@ -269,6 +311,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Shirley Herz |
+| Producer | Jacqueline Babbin, Jay Wolf |
 | press representative | Shirley Herz |
 | producer | Jay Wolf |
 
@@ -276,6 +320,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Joel Wolfe |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Joel Wolfe |
 
@@ -287,6 +333,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jane Trahey |
 | playwright | Jane Trahey |
 
 ## Box Office
@@ -307,7 +354,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

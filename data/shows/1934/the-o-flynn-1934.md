@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1934-12-27"
       end: "1935-01-04"
@@ -695,6 +695,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Tailor; Ensemble"
+      performer: "John Cardini"
+      person_id: "57075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elizabeth Kerr"
+      person_id: "29643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; The Fat Player"
+      performer: "Eugene King"
+      person_id: "32373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Colleen; Ensemble"
+      performer: "Paula Lind"
+      person_id: "88152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bishop; The Landlord"
+      performer: "Walter Munroe"
+      person_id: "109217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roy Williams"
+      person_id: "pbp-roywilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tall Player"
+      performer: "John Zak"
+      person_id: "58880"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -711,6 +760,10 @@ people:
       role: "lyricist"
       name: "Russell Janney"
       person_id: "96966"
+    - department: "music"
+      role: "Musical Director"
+      name: "Giuseppe Bamboschek"
+      person_id: "40691"
     - department: "direction"
       role: "choreographer"
       name: "Louis Chalif"
@@ -723,12 +776,39 @@ people:
       role: "director (staging)"
       name: "Robert Milton"
       person_id: "94552"
+    - department: "direction"
+      role: "Director"
+      name: "Max Figman"
+      person_id: "77325"
+    - department: "direction"
+      role: "Director"
+      name: "Olga Treskoff"
+      person_id: "85805"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Milton"
+      person_id: "94552"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Louis Chalif"
+      person_id: "69018"
     - department: "design"
       role: "scenic designer"
       name: "James Reynolds"
       person_id: "52087"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Reynolds"
+      person_id: "52087"
   producers:
     - role: "producer"
+      name: "Russell Janney"
+      person_id: "96966"
+    - role: "Producer"
       name: "Russell Janney"
       person_id: "96966"
   crew: []
@@ -788,7 +868,7 @@ sources:
 
 # The O'Flynn
 
-*Original musical · opened 27 December 1934 at the Broadway Theatre (Broadway), New York*
+*Original musical · opened 27 December 1934 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -796,11 +876,12 @@ sources:
 | --- | --- |
 | Opened | 1934-12-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-01-04 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -811,6 +892,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Colleen; Ensemble | Paula Lind |
+| A Tailor; Ensemble | John Cardini |
 | Beggles | Raymond O'Brien |
 | Burden | HH McCollum |
 | Captain Flynn O'Flynn | George Houston |
@@ -837,6 +920,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Earl Mason |
 | Ensemble | Edith Maison |
 | Ensemble | Eleanor Keenan |
+| Ensemble | Elizabeth Kerr |
 | Ensemble | Elizabeth Kerr |
 | Ensemble | Elwin Howland |
 | Ensemble | Emmy Bock |
@@ -883,6 +967,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | "ii" Roy Williams |
 | Ensemble | Ruth Adams |
 | Ensemble | Sallee Merrill |
+| Ensemble | Roy Williams |
+| Ensemble; Tall Player | John Zak |
+| Ensemble; The Fat Player | Eugene King |
 | Fancy Free | Anna Trockowna |
 | General Van Dronk | Charles E Galagher |
 | Goslings | Thomas Williams |
@@ -895,6 +982,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Oldmixon | Jean Newcombe |
 | Sir George Mayhew | Henry Vincent |
 | Tall Player | John Zak |
+| The Bishop; The Landlord | Walter Munroe |
 | The Captain of the Soleil d'Or | Hugo Baldi |
 | The Cook | Jules Epailly |
 | The Dancer | Helen Grenelle |
@@ -913,10 +1001,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Giuseppe Bamboschek |
 | composer | Franklin Hauser |
 | lyricist | Russell Janney |
 | musical director | Giuseppe Bamboschek |
@@ -925,6 +1018,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Louis Chalif |
+| Director | Max Figman, Olga Treskoff |
+| Staging | Robert Milton |
 | choreographer | Louis Chalif |
 | director | Olga Treskoff |
 | director (staging) | Robert Milton |
@@ -933,12 +1029,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Reynolds |
+| Scenic Design | James Reynolds |
 | scenic designer | James Reynolds |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Russell Janney |
 | producer | Russell Janney |
 
 ## Stage Crew
@@ -951,7 +1050,12 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Brian Hooker, Russell Janney |
+| From The Novel and Play Written By | Justin Huntly McCarthy |
+| Lyrics | Brian Hooker, Russell Janney |
+| Music | Franklin Hauser |
 
 ## Box Office
 

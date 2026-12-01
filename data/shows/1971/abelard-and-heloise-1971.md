@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-03-04"
   opening: "1971-03-10"
   closing: "1971-04-24"
 counts:
-  previews: null
+  previews: 6
   performances: 53
   intermissions: 0
 runtime_minutes: null
@@ -170,7 +170,80 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Belle Alys; Sister Laura"
+      performer: "Barbara Lester"
+      person_id: "8291"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Heloise"
+      performer: "DeAnn Mears"
+      person_id: "22523"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert de Montboissier"
+      performer: "Dirk Benedict"
+      person_id: "23640"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle Alys"
+      performer: "Samantha Doane"
+      person_id: "98246"
+      covers: null
+      start: null
+      end: null
+    - character: "Fulbert"
+      performer: "Kelly Fitzpatrick"
+      person_id: "63083"
+      covers: null
+      start: null
+      end: null
+    - character: "Alberic of Rheims; Fulbert; Hugh"
+      performer: "Ronald Hale"
+      person_id: "95763"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Godric"
+      performer: "Barbara Lester"
+      person_id: "8291"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Abelard"
+      performer: "Barney McFadden"
+      person_id: "8470"
+      covers: null
+      start: null
+      end: null
+    - character: "Denise; Heloise"
+      performer: "Jennifer Moore"
+      person_id: "54571"
+      covers: null
+      start: null
+      end: null
+    - character: "Hugh; Peter Abelard; Robert de Montboissier"
+      performer: "Christopher Pennock"
+      person_id: "18133"
+      covers: null
+      start: null
+      end: null
+    - character: "Guilbert; Robert de Montboissier"
+      performer: "John Tremain"
+      person_id: "58694"
+      covers: null
+      start: null
+      end: null
+    - character: "Gilies de Vannes"
+      performer: "Byron Webster"
+      person_id: "13661"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -180,6 +253,10 @@ people:
       person_id: "57653"
     - department: "direction"
       role: "director"
+      name: "Robin Phillips"
+      person_id: "95166"
+    - department: "direction"
+      role: "Director"
       name: "Robin Phillips"
       person_id: "95166"
     - department: "design"
@@ -194,6 +271,18 @@ people:
       role: "lighting designer"
       name: "H R Poindexter"
       person_id: "42697"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christopher Morley"
+      person_id: "18122"
+    - department: "design"
+      role: "Costume Design"
+      name: "Daphne Dare"
+      person_id: "21232"
+    - department: "design"
+      role: "Lighting Design"
+      name: "H R Poindexter"
+      person_id: "42697"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -201,6 +290,15 @@ people:
     - role: "producer (by arrangement with)"
       name: "John Gale"
       person_id: "57513"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "George M. Steinbrenner III"
+      person_id: "39070"
   crew:
     - role: "stage manager"
       name: "Dom Salinaro"
@@ -208,6 +306,12 @@ people:
     - role: "production stage manager"
       name: "Norman Grogan"
       person_id: "85413"
+    - role: "Production Stage Manager"
+      name: "Norman Grogan"
+      person_id: "85413"
+    - role: "Stage Manager"
+      name: "Dom Salinaro"
+      person_id: "23856"
   orchestra: []
   replacements: []
 box_office:
@@ -269,11 +373,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -315,7 +416,8 @@ Abelard and Heloise, a book by Constant Mews
 | Field | Value |
 | --- | --- |
 | Opened | 1971-03-10 |
-| Previewed from | — |
+| Previewed from | 1971-03-04 |
+| Previews | 6 |
 | Closed | 1971-04-24 |
 | Performances | 53 |
 | Intermissions | 0 |
@@ -334,6 +436,7 @@ No pre-Broadway engagement recorded.
 | Abbess of Argenteuil | Jacqueline Brookes |
 | Alain | Dirk Benedict |
 | Alberic of Rheims | Byron Webster |
+| Belle Alys; Sister Laura | Barbara Lester |
 | Bernard | John Tremain |
 | Denise | DeAnn Mears |
 | Fulbert | Barnard Hughes |
@@ -356,7 +459,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alberic of Rheims; Fulbert; Hugh | Ronald Hale | Understudy/Swing |
+| Belle Alys | Samantha Doane | Understudy/Swing |
+| Denise; Heloise | Jennifer Moore | Understudy/Swing |
+| Fulbert | Kelly Fitzpatrick | Understudy/Swing |
+| Gilies de Vannes | Byron Webster | Understudy/Swing |
+| Guilbert; Robert de Montboissier | John Tremain | Understudy/Swing |
+| Heloise | DeAnn Mears | Understudy/Swing |
+| Hugh; Peter Abelard; Robert de Montboissier | Christopher Pennock | Understudy/Swing |
+| Peter Abelard | Barney McFadden | Understudy/Swing |
+| Robert de Montboissier | Dirk Benedict | Understudy/Swing |
+| Sister Godric | Barbara Lester | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -366,6 +485,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robin Phillips |
 | assistant to the director | John Handy |
 | director | Robin Phillips |
 
@@ -373,6 +493,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Daphne Dare |
+| Lighting Design | H R Poindexter |
+| Scenic Design | Christopher Morley |
 | costume designer | Daphne Dare |
 | lighting designer | H R Poindexter |
 | scenic designer | Christopher Morley |
@@ -381,6 +504,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Michael Montel |
+| General Manager | Al Goldin |
+| General Manager for Brooks Atkinson Theatre | Elizabeth I McCann |
+| Press Representative | Mary Bryant, Sadie Stein, Stanley F Kamkinsky |
+| Producer | Elliot Martin, George M. Steinbrenner III, James M Nederlander |
 | advertising | Ingram Ash |
 | casting | Michael Montel |
 | general manager | Al Goldin |
@@ -392,6 +521,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Norman Grogan |
+| Stage Manager | Dom Salinaro |
 | production stage manager | Norman Grogan |
 | stage manager | Dom Salinaro |
 
@@ -403,6 +534,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| As presented by | Center Theatre Group |
+| Inspired by "Peter Abelard" by | Helen Waddell |
+| Musical Coach | Ernest St. John Metz |
+| Produced by arrangement with | John Gale |
+| Writer | Ronald Millar |
 | assistant to mr. martin | Joanne Atkins |
 | playwright | "ii" Ronald Miller |
 
@@ -431,15 +567,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

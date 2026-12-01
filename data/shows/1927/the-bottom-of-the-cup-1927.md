@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-31"
-  closing: null
+  closing: "1927-02-12"
 counts:
   previews: null
   performances: 6
@@ -22,7 +22,7 @@ venues:
     - name: "Mayfair Theatre"
       city: "New York"
       start: "1927-01-31"
-      end: null
+      end: "1927-02-12"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Colonoel Fitzhugh"
+      performer: "William Thompson"
+      person_id: "111596"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +108,15 @@ people:
       role: "director (staging)"
       name: "Henry Stillman"
       person_id: "46399"
+    - department: "direction"
+      role: "Staging"
+      name: "Henry Stillman"
+      person_id: "46399"
   producers:
     - role: "producer"
+      name: "Mayfair Productions"
+      person_id: "77847"
+    - role: "Producer"
       name: "Mayfair Productions"
       person_id: "77847"
   crew: []
@@ -141,7 +155,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,12 +184,13 @@ sources:
 | --- | --- |
 | Opened | 1927-01-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-02-12 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mayfair Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -189,6 +203,7 @@ No pre-Broadway engagement recorded.
 | A Detective | Warren K Hill |
 | Charles Thompson | Daniel L Haynes |
 | Colonel Fitzhugh | William Thompson |
+| Colonoel Fitzhugh | William Thompson |
 | Doctor Jeffrey | Cass Burt |
 | Mammy Lou | Eva Benton |
 | Robert Kinney | Roderick Maybee |
@@ -202,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Henry Stillman |
 | director (staging) | Henry Stillman |
 
 ## Design
@@ -220,6 +240,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Mayfair Productions |
 | producer | Mayfair Productions |
 
 ## Stage Crew
@@ -234,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Tucker Battle, William J Perlman |
 | playwright | William J Perlman |
 | theatre owner / operator | William J Perlman |
 
@@ -255,7 +277,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-12-05"
-  closing: null
+  closing: "1931-01-10"
 counts:
   previews: null
   performances: 41
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1930-12-05"
-      end: null
+      end: "1931-01-10"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lieutenant Hoffman"
+      performer: "John Hoyt"
+      person_id: "57761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Delegate; Chaplain"
+      performer: "Bjorn Koefoed"
+      person_id: "11676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant of Police"
+      performer: "Royal C. Stout"
+      person_id: "pbp-royalcstout"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,10 +241,17 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Inc. Bela Blau"
       person_id: "9016"
+    - role: "Producer"
+      name: "Bela Blau, Inc."
+      person_id: "pbp-belablauinc"
   crew:
     - role: "assistant stage manager"
       name: "Anthony Pawley"
@@ -231,6 +259,12 @@ people:
     - role: "stage manager"
       name: "C. Stout"
       person_id: "96657"
+    - role: "Stage Manager"
+      name: "Royal C. Stout"
+      person_id: "pbp-royalcstout"
+    - role: "Assistant Stage Manager"
+      name: "Anthony Pawley"
+      person_id: "6234"
   orchestra: []
   replacements: []
 box_office:
@@ -266,7 +300,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -295,12 +328,13 @@ sources:
 | --- | --- |
 | Opened | 1930-12-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-01-10 |
 | Performances | 41 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -311,6 +345,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Corporal | Daniel Hamilton |
+| A Delegate; Chaplain | Bjorn Koefoed |
 | A Girl | Lee Burgess |
 | Another Corporal | Harry Selby |
 | Attendant | George Bollmer |
@@ -325,7 +360,9 @@ No pre-Broadway engagement recorded.
 | Katie Tauler | Barbara Robbins |
 | Kraus | Daniel Makarenko |
 | Lieutenant Hoffman | John Hoysradt |
+| Lieutenant Hoffman | John Hoyt |
 | Lieutenant of Police | C. Stout |
+| Lieutenant of Police | Royal C. Stout |
 | Lindermann | Martin Malloy |
 | Maxim | Pat O'Brien |
 | Mrs. Lopper | Lois Arnold |
@@ -343,6 +380,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -355,12 +396,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | LS Leavitt |
+| Producer | Bela Blau, Inc. |
 | company manager | LS Leavitt |
 | producer | Inc. Bela Blau |
 
@@ -368,6 +412,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Anthony Pawley |
+| Stage Manager | Royal C. Stout |
 | assistant stage manager | Anthony Pawley |
 | stage manager | C. Stout |
 
@@ -379,6 +425,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Bolitho |
 | playwright | William Bolitho |
 | theatre owner / operator | L Lawrence Weber |
 
@@ -400,7 +447,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

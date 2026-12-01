@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-09-14"
-  closing: null
+  closing: "1932-12-03"
 counts:
   previews: null
   performances: 93
@@ -22,7 +22,7 @@ venues:
     - name: "Times Square Theatre"
       city: "New York"
       start: "1932-09-14"
-      end: null
+      end: "1932-12-03"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Menzies"
+      performer: "John Hoyt"
+      person_id: "57761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter; Volchok"
+      performer: "Alexander Lapteff"
+      person_id: "2651"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,11 +241,22 @@ people:
       role: "director (staging)"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Staging"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew: []
   orchestra: []
   replacements: []
@@ -267,7 +292,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -306,12 +330,13 @@ Clear All Wires! is a 1933 American pre-Code comedy film directed by George Hill
 | --- | --- |
 | Opened | 1932-09-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-12-03 |
 | Performances | 93 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Times Square Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -336,11 +361,13 @@ No pre-Broadway engagement recorded.
 | Kostya | Ari Kutai |
 | Mackenzie | Philip Tonge |
 | Menzies | John Hoysradt |
+| Menzies | John Hoyt |
 | New Woman | Alla Cutlerova |
 | Nurse | Nina Dolgova |
 | Peasant | Peter Lopoukin |
 | Pettingwaite | Charles Romano |
 | Porter | Alexander Lapteff |
+| Porter; Volchok | Alexander Lapteff |
 | Prince Tomofsky | Eugene Sigaloff |
 | Professor Sverdin | John Hamsa |
 | Renke | Egon Brecher |
@@ -355,6 +382,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -363,17 +394,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Herman Shumlin |
 
 ## Stage Crew
 
@@ -387,6 +422,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bella Spewack, Sam Spewack |
 | playwright | Bella Spewack |
 
 ## Box Office
@@ -407,7 +443,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

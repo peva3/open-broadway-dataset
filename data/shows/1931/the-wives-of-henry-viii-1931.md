@@ -45,6 +45,9 @@ people:
     - role: "producer"
       name: "James B Pond"
       person_id: "51183"
+    - role: "Producer"
+      name: "James B Pond"
+      person_id: "51183"
   crew: []
   orchestra: []
   replacements: []
@@ -111,6 +114,7 @@ sources:
 | --- | --- |
 | Opened | 1931-11-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 69 |
 | Intermissions | 0 |
@@ -134,6 +138,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -150,6 +158,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James B Pond |
 | producer | James B Pond |
 
 ## Stage Crew
@@ -164,6 +173,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Cornelia Otis Skinner |
 | playwright | Cornelia Otis Skinner |
 
 ## Box Office

@@ -14,7 +14,7 @@ dates:
   opening: "1987-04-02"
   closing: "1987-05-03"
 counts:
-  previews: null
+  previews: 3
   performances: 37
   intermissions: 1
 runtime_minutes: null
@@ -481,6 +481,7 @@ The Mikado is the most internationally successful Savoy opera and has been espec
 | --- | --- |
 | Opened | 1987-04-02 |
 | Previewed from | — |
+| Previews | 3 |
 | Closed | 1987-05-03 |
 | Performances | 37 |
 | Intermissions | 1 |
@@ -539,6 +540,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

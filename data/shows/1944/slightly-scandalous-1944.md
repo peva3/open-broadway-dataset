@@ -121,12 +121,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Millicent Stuart"
+      performer: "Anne Henderson"
+      person_id: "pbp-annehenderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Dorothy Vaughan"
+      person_id: "pbp-dorothyvaughan"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Frederick Jackson"
+      person_id: "36948"
+    - department: "direction"
+      role: "Director"
       name: "Frederick Jackson"
       person_id: "36948"
     - department: "design"
@@ -137,6 +155,14 @@ people:
       role: "scenic designer"
       name: "Harry Dworkin"
       person_id: "43924"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Dworkin"
+      person_id: "43924"
+    - department: "design"
+      role: "Costume Design"
+      name: "Adrian"
+      person_id: "pbp-adrian"
   producers:
     - role: "producer"
       name: "Charles Leonard"
@@ -144,6 +170,9 @@ people:
     - role: "producer (in association with)"
       name: "Thomas McQuillan"
       person_id: "104647"
+    - role: "Producer"
+      name: "Charles Leonard"
+      person_id: "16641"
   crew: []
   orchestra: []
   replacements: []
@@ -209,6 +238,7 @@ sources:
 | --- | --- |
 | Opened | 1944-06-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-06-17 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -233,6 +263,8 @@ No pre-Broadway engagement recorded.
 | General Georges Rigaud | Jean De Briac |
 | James Willoughby | Paul McVey |
 | Jan Letzaretzsko | Gene Gary |
+| Jane | Dorothy Vaughan |
+| Millicent Stuart | Anne Henderson |
 | Mrs. Henry J. Crewe | Frances Carson |
 | Sir Michael Norman | Boyd Davis |
 | Walter Stuart | William Berens |
@@ -244,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -252,12 +288,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frederick Jackson |
 | director | Frederick Jackson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Adrian |
+| Scenic Design | Harry Dworkin |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Harry Dworkin |
 
@@ -265,6 +304,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Leonard |
 | producer | Charles Leonard |
 | producer (in association with) | Thomas McQuillan |
 
@@ -280,6 +320,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on an Idea | Roland Bottomley |
+| Produced in Association With | Thomas McQuillan |
+| Writer | Frederick Jackson |
 | playwright | Frederick Jackson |
 
 ## Box Office

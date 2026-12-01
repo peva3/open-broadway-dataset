@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-01-14"
   opening: "1992-01-26"
   closing: "1992-03-01"
 counts:
-  previews: null
+  previews: 15
   performances: 41
   intermissions: 0
 runtime_minutes: null
@@ -268,7 +268,123 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Constable; Porter"
+      performer: "Doug Adair"
+      person_id: "25571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable; Porter"
+      performer: "Danny Burstein"
+      person_id: "21151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter; Second Constable"
+      performer: "Richard Ferrone"
+      person_id: "92714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Guest"
+      performer: "Heather Randall"
+      person_id: "44885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable; Porter"
+      performer: "Andrew Hubatsek"
+      person_id: "4721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Guest; Porter"
+      performer: "Liam Leone"
+      person_id: "67110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Guest"
+      performer: "Lisa Li"
+      person_id: "68016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernest; Hotel Guest"
+      performer: "Brian Reddy"
+      person_id: "12936"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "First Constable"
+      performer: "Doug Adair"
+      person_id: "25571"
+      covers: null
+      start: null
+      end: null
+    - character: "Victoire"
+      performer: "Nell Balaban"
+      person_id: "84194"
+      covers: null
+      start: null
+      end: null
+    - character: "Second Constable"
+      performer: "Danny Burstein"
+      person_id: "21151"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcelle Paillardin"
+      performer: "Karen Chapman"
+      person_id: "61766"
+      covers: null
+      start: null
+      end: null
+    - character: "Chervet; Mathieu"
+      performer: "Richard Ferrone"
+      person_id: "92714"
+      covers: null
+      start: null
+      end: null
+    - character: "Boulot; Maxime"
+      performer: "Andrew Hubatsek"
+      person_id: "4721"
+      covers: null
+      start: null
+      end: null
+    - character: "Bastien; Henri Paillardin; Inspector Boucard of the Department of Public Morality"
+      performer: "Bruce Katzman"
+      person_id: "13195"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady"
+      performer: "Lucille Patton"
+      person_id: "69937"
+      covers: null
+      start: null
+      end: null
+    - character: "Benoit Pinglet"
+      performer: "Brian Reddy"
+      person_id: "12936"
+      covers: null
+      start: null
+      end: null
+    - character: "Head Porter"
+      performer: "Martin Rudy"
+      person_id: "75348"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -288,6 +404,22 @@ people:
       role: "director"
       name: "Tom Moore"
       person_id: "105521"
+    - department: "direction"
+      role: "Director"
+      name: "Tom Moore"
+      person_id: "105521"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Tony Randall"
+      person_id: "105952"
+    - department: "direction"
+      role: "Founder Director"
+      name: "Tony Randall"
+      person_id: "105952"
     - department: "design"
       role: "scenic designer"
       name: "David Jenkins"
@@ -308,6 +440,26 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert Fama"
+      person_id: "94086"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -315,6 +467,12 @@ people:
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
+    - role: "Executive Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
   crew:
     - role: "stage manager"
       name: "John Handy"
@@ -322,6 +480,12 @@ people:
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
   orchestra: []
   replacements: []
 box_office:
@@ -388,11 +552,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -420,7 +581,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1992-01-26 |
-| Previewed from | — |
+| Previewed from | 1992-01-14 |
+| Previews | 15 |
 | Closed | 1992-03-01 |
 | Performances | 41 |
 | Intermissions | 0 |
@@ -442,7 +604,11 @@ No pre-Broadway engagement recorded.
 | Boulot | Alec Mapa |
 | Chervet | Zane Lasky |
 | Constable | Doug Adair |
+| Constable; Porter | Danny Burstein |
+| Constable; Porter | Doug Adair |
+| Constable; Porter | Andrew Hubatsek |
 | Ernest | Brian Reddy |
+| Ernest; Hotel Guest | Brian Reddy |
 | First Constable | Bruce Katzman |
 | Head Porter | John Beal |
 | Head Porter | Martin Rudy |
@@ -451,11 +617,14 @@ No pre-Broadway engagement recorded.
 | Hotel Guest | Daisy White |
 | Hotel Guest | Dennis Pressey |
 | Hotel Guest | Heather Harlan |
+| Hotel Guest | Heather Randall |
 | Hotel Guest | Angela Baker |
 | Hotel Guest | Karen Chapman |
 | Hotel Guest | Leslie Anderson |
 | Hotel Guest | Lisa Ann Li |
+| Hotel Guest | Lisa Li |
 | Hotel Guest | Lucille Patton |
+| Hotel Guest; Porter | Liam Leone |
 | Inspector Boucard of the Department of Public Morality | John Fiedler |
 | Lady | Carol Woods |
 | Marcelle Paillardin | Maryann Plunkett |
@@ -467,6 +636,7 @@ No pre-Broadway engagement recorded.
 | Porter | Danny Burstein |
 | Porter | Andrew Hubatsek |
 | Porter | Liam Leone |
+| Porter; Second Constable | Richard Ferrone |
 | Second Constable | Richard Ferrone |
 | Victoire | Madeleine Potter |
 | Violette | Siobhan Tull |
@@ -475,7 +645,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bastien; Henri Paillardin; Inspector Boucard of the Department of Public Morality | Bruce Katzman | Understudy/Swing |
+| Benoit Pinglet | Brian Reddy | Understudy/Swing |
+| Boulot; Maxime | Andrew Hubatsek | Understudy/Swing |
+| Chervet; Mathieu | Richard Ferrone | Understudy/Swing |
+| First Constable | Doug Adair | Understudy/Swing |
+| Head Porter | Martin Rudy | Understudy/Swing |
+| Lady | Lucille Patton | Understudy/Swing |
+| Marcelle Paillardin | Karen Chapman | Understudy/Swing |
+| Second Constable | Danny Burstein | Understudy/Swing |
+| Victoire | Nell Balaban | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -487,6 +672,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Tony Randall |
+| Director | Tom Moore |
+| Founder Director | Tony Randall |
+| Technical Director | Gene O'Donovan |
 | director | Tom Moore |
 | fight director | B H Barry |
 | technical director | Gene O'Donovan |
@@ -495,6 +684,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Robert Fama |
+| Lighting Design | Richard Nelson |
+| Scenic Design | David Jenkins |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Patricia Zipprodt |
 | hair designer | Robert Fama |
 | lighting designer | Richard Nelson |
@@ -505,6 +699,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ziff Marketing |
+| Casting | Georgianne Walken, Sheila Jaffe |
+| Executive Producer | Manny Kladitis |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
+| Producer | National Actors Theatre |
 | advertising | Ziff Marketing |
 | casting | Georgianne Walken |
 | company manager | Erich Hamner |
@@ -517,6 +717,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | John Handy |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
 
@@ -528,6 +730,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dramaturg | Paxton Whitehead |
+| Fight Direction | BH Barry |
+| Henri Paillardin | Erich Hamner |
+| Music | Larry Delinger |
+| Production Supervisor | Glen Gardali |
+| Translated from L'H&ocirc;tel du Libre Echange | John Mortimer |
+| Writer | Georges Feydeau, Maurice Desvallierès |
 | dramaturg | Paxton Whitehead |
 | playwright | Maurice Desvallierès |
 | production supervisor | Glen Gardali |
@@ -564,15 +773,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

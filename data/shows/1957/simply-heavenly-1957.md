@@ -142,6 +142,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Caddy; Nurse; Party Guest"
+      performer: "Dagmar Craig"
+      person_id: "20417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zarita"
+      performer: "Anna English"
+      person_id: "5541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Boy; Cop"
+      performer: "Maxwell Glanville"
+      person_id: "77526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hopkins"
+      performer: "Duke Williams"
+      person_id: "pbp-dukewilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,15 +178,47 @@ people:
       role: "bookwriter/lyricist"
       name: "Langston Hughes"
       person_id: "64592"
+    - department: "music"
+      role: "Musical Director"
+      name: "Sticks Evans"
+      person_id: "pbp-sticksevans"
+    - department: "music"
+      role: "Orchestrations"
+      name: "David Martin"
+      person_id: "22042"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Shelley"
+      person_id: "60372"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "Producer"
+      name: "Abe Enklewitz"
+      person_id: "pbp-abeenklewitz"
+    - role: "Producer"
+      name: "Vincent Cerow"
+      person_id: "pbp-vincentcerow"
   crew:
     - role: "production stage manager"
       name: "Larry Parker"
       person_id: "64767"
+    - role: "Production Stage Manager"
+      name: "Larry Parker"
+      person_id: "64767"
+    - role: "Stage Manager"
+      name: "Laurence Olvin"
+      person_id: "pbp-laurenceolvin"
   orchestra: []
   replacements: []
 box_office:
@@ -232,6 +292,7 @@ The musical was revived by the Young Vic in London in March to April 2003. Its W
 | --- | --- |
 | Opened | 1957-08-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-10-12 |
 | Performances | 62 |
 | Intermissions | 1 |
@@ -249,19 +310,23 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Arcie | Josephine Woods |
 | Bar Pianist | Willie Pritchett |
+| Big Boy; Cop | Maxwell Glanville |
 | Bodiddly | Charles McRae |
 | Boyd | Stanley Greene |
 | Character | Allegro Kane |
 | Cop | Maxwell Glanville |
 | Gitfiddle | Brownie McGhee |
 | Hopkins | Williams |
+| Hopkins | Duke Williams |
 | John Jasper | Charles Harrigan |
 | Joyce Lane | Marilyn Berry |
 | Madam Butler | Wilhelmina Gray |
 | Mamie | Claudia McNeil |
 | Melon | John Bouie |
+| Mrs. Caddy; Nurse; Party Guest | Dagmar Craig |
 | Nurse | Dagmar Craig |
 | Simple | Melvin Stewart |
+| Zarita | Anna English |
 | Zarita | Anne English |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -270,32 +335,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Sticks Evans |
+| Orchestrations | David Martin |
 | bookwriter/lyricist | Langston Hughes |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Joshua Shelley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Raymond Sovey |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Lipsky, Phillip Bloom |
+| Producer | Abe Enklewitz, Vincent Cerow |
 | press representative | David Lipsky |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Larry Parker |
+| Stage Manager | Laurence Olvin |
 | production stage manager | Larry Parker |
 
 ## Orchestra
@@ -304,7 +383,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Langston Hughes |
+| Lyrics | Langston Hughes |
+| Music | David Martin |
 
 ## Box Office
 

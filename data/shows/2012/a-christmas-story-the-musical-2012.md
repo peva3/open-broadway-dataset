@@ -14,7 +14,7 @@ dates:
   closing: "2012-12-30"
 counts:
   previews: null
-  performances: 0
+  performances: 51
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -121,7 +121,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Swing"
+      performer: "Zoe Considine"
+      person_id: "pbp-zoeconsidine"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Mathew de Guzman"
+      person_id: "76521"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "George Franklin"
+      person_id: "38747"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Mara Newbery"
+      person_id: "pbp-maranewbery"
+      covers: null
+      start: null
+      end: null
+    - character: "The Old Man"
+      performer: "Eddie Korbich"
+      person_id: "26768"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Shepherd"
+      performer: "Mark Ledbetter"
+      person_id: "74704"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother"
+      performer: "Lindsay O'Neil"
+      person_id: "67862"
+      covers: null
+      start: null
+      end: null
+    - character: "Randy"
+      performer: "John Babbo"
+      person_id: "pbp-johnbabbo"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Shields"
+      performer: "Charissa Bertels"
+      person_id: "pbp-charissabertels"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -141,6 +195,42 @@ people:
       role: "orchestrator"
       name: "Larry Blank"
       person_id: "64649"
+    - department: "music"
+      role: "Music Director"
+      name: "Ian Eisendrath"
+      person_id: "47911"
+    - department: "music"
+      role: "Conductor"
+      name: "Ian Eisendrath"
+      person_id: "47911"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Cynthia Kortman Westphal"
+      person_id: "pbp-cynthiakortmanwestphal"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Cynthia Kortman Westphal"
+      person_id: "pbp-cynthiakortmanwestphal"
+    - department: "music"
+      role: "Assistant Music Director"
+      name: "Michael Gacetta"
+      person_id: "78682"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Justin Paul"
+      person_id: "61590"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Ian Eisendrath"
+      person_id: "47911"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Glen Kelly"
+      person_id: "40925"
     - department: "direction"
       role: "director"
       name: "John Rando"
@@ -149,6 +239,26 @@ people:
       role: "choreographer"
       name: "Warren Carlyle"
       person_id: "109480"
+    - department: "direction"
+      role: "Motion Picture Director/Co-Screenwriter"
+      name: "Benjamin \"Bob\" Clark"
+      person_id: "pbp-benjaminbobclark"
+    - department: "direction"
+      role: "Director"
+      name: "John Rando"
+      person_id: "58401"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "James Gray"
+      person_id: "51578"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Brandon Ivie"
+      person_id: "12653"
     - department: "design"
       role: "costume designer"
       name: "Elizabeth Hope Clancy"
@@ -165,6 +275,46 @@ people:
       role: "scenic designer"
       name: "Walt Spangler"
       person_id: "108898"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Walt Spangler"
+      person_id: "108898"
+    - department: "design"
+      role: "Costume Design"
+      name: "Elizabeth Hope Clancy"
+      person_id: "29609"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Hawthorn"
+      person_id: "2495"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Lisa Zinni"
+      person_id: "68067"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Amanda Zieve"
+      person_id: "4210"
   producers:
     - role: "producer"
       name: "Mariano Tolentino Jr."
@@ -172,9 +322,157 @@ people:
     - role: "associate producer"
       name: "Ric Zivic"
       person_id: "92408"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Gerald Goehring"
+      person_id: "pbp-geraldgoehring"
+    - role: "Producer"
+      name: "Roy Miller"
+      person_id: "96585"
+    - role: "Producer"
+      name: "Michael F. Mitri"
+      person_id: "pbp-michaelfmitri"
+    - role: "Producer"
+      name: "Patricia Flicker Addiss"
+      person_id: "pbp-patriciaflickeraddiss"
+    - role: "Producer"
+      name: "Peter Billingsley"
+      person_id: "pbp-peterbillingsley"
+    - role: "Producer"
+      name: "Timothy Laczynski"
+      person_id: "pbp-timothylaczynski"
+    - role: "Producer"
+      name: "Mariano Tolentino Jr."
+      person_id: "73297"
+    - role: "Producer"
+      name: "Louise H. Beard"
+      person_id: "pbp-louisehbeard"
+    - role: "Producer"
+      name: "Michael Filerman"
+      person_id: "78660"
+    - role: "Producer"
+      name: "Scott Hart"
+      person_id: "pbp-scotthart"
+    - role: "Producer"
+      name: "Alison Eckert"
+      person_id: "pbp-alisoneckert"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Michael Jenkins"
+      person_id: "pbp-michaeljenkins"
+    - role: "Producer"
+      name: "Angela Milonas"
+      person_id: "pbp-angelamilonas"
+    - role: "Producer"
+      name: "Bradford W. Smith"
+      person_id: "pbp-bradfordwsmith"
+    - role: "Associate Producer"
+      name: "Vincent G Palumbo"
+      person_id: "107423"
+    - role: "Associate Producer"
+      name: "Kate Shindle"
+      person_id: "62127"
+    - role: "Associate Producer"
+      name: "Doug Wert"
+      person_id: "pbp-dougwert"
+    - role: "Associate Producer"
+      name: "Dancap Productions, Inc."
+      person_id: "pbp-dancapproductionsinc"
+    - role: "Associate Producer"
+      name: "Jeffrey Jackson"
+      person_id: "pbp-jeffreyjackson"
+    - role: "Associate Producer"
+      name: "Ric Zivic"
+      person_id: "92408"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Stage Manager"
+      name: "Amy Gornet"
+      person_id: "pbp-amygornet"
+    - role: "Assistant Stage Manager"
+      name: "Jenn McNeil"
+      person_id: "54413"
+  orchestra:
+    - instrument: "Keyboard II"
+      performer: "Cynthia Kortman Westphal"
+      person_id: "pbp-cynthiakortmanwestphal"
+      chair: null
+    - instrument: "Bass, Acoustic"
+      performer: "Joe Bongiorno"
+      person_id: "pbp-joebongiorno"
+      chair: null
+    - instrument: "Drums"
+      performer: "Larry Lelli"
+      person_id: "64743"
+      chair: null
+    - instrument: "Guitar/Banjo"
+      performer: "Andrew Schwartz"
+      person_id: "4794"
+      chair: null
+    - instrument: "Harp"
+      performer: "Lynette Wardle"
+      person_id: "pbp-lynettewardle"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Paul Hansen"
+      person_id: "pbp-paulhansen"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dane Andersen"
+      person_id: "pbp-daneandersen"
+      chair: null
+    - instrument: "Reeds"
+      performer: "James Ercole"
+      person_id: "pbp-jamesercole"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Chad Smith"
+      person_id: "15778"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Braden Toan"
+      person_id: "12593"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Alan Ferber"
+      person_id: "1811"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Marc Donatelle"
+      person_id: "71996"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Vincent Fanuele"
+      person_id: "107419"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "James de+la+Garza"
+      person_id: "52324"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Synthlink LLC"
+      person_id: "pbp-synthlinkllc"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Analise Scarpaci"
+      person_id: "4478"
+      character: "Can Can Girlfriend"
+    - role: "Replacement Performer"
+      name: "Alexa Shae Niziak"
+      person_id: "pbp-alexashaeniziak"
+      character: "Ensemble; Mary Beth; Can Can Girlfriend"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-11-11"
@@ -288,12 +586,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -332,8 +627,9 @@ After numerous regional productions, out of town tryouts and national tours, thi
 | --- | --- |
 | Opened | 2012-11-19 |
 | Previewed from | 2012-11-07 |
+| Previews | unknown |
 | Closed | 2012-12-30 |
-| Performances | unknown |
+| Performances | 51 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Lunt-Fontanne Theatre, New York |
@@ -365,12 +661,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jean Shepherd | Mark Ledbetter | Understudy/Swing |
+| Miss Shields | Charissa Bertels | Understudy/Swing |
+| Mother | Lindsay O'Neil | Understudy/Swing |
+| Randy | John Babbo | Understudy/Swing |
+| Swing | George Franklin | Understudy/Swing |
+| Swing | Mathew de Guzman | Understudy/Swing |
+| Swing | Mara Newbery | Understudy/Swing |
+| Swing | Zoe Considine | Understudy/Swing |
+| The Old Man | Eddie Korbich | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Can Can Girlfriend | Analise Scarpaci | Replacement Performer |
+| Ensemble; Mary Beth; Can Can Girlfriend | Alexa Shae Niziak | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Music Director | Michael Gacetta |
+| Associate Conductor | Cynthia Kortman Westphal |
+| Associate Music Director | Cynthia Kortman Westphal |
+| Conductor | Ian Eisendrath |
+| Dance Music Arrangements | Glen Kelly |
+| Music Director | Ian Eisendrath |
+| Music Supervisor | Ian Eisendrath |
+| Orchestrations | Larry Blank |
+| Vocal Arrangements | Justin Paul |
 | composer | Justin Paul |
 | dance arranger | Glen Kelly |
 | music supervisor | Ian Eisendrath |
@@ -380,6 +702,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Brandon Ivie |
+| Associate Choreographer | James Gray |
+| Choreographer | Warren Carlyle |
+| Director | John Rando |
+| Motion Picture Director/Co-Screenwriter | Benjamin "Bob" Clark |
 | choreographer | Warren Carlyle |
 | director | John Rando |
 
@@ -387,6 +714,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Lisa Zinni |
+| Assistant Lighting Designer | Amanda Zieve |
+| Assistant Set Designer | Jisun Kim |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Sound Designer | Alex Hawthorn |
+| Costume Design | Elizabeth Hope Clancy |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Howell Binkley |
+| Scenic Design | Walt Spangler |
+| Sound Design | Ken Travis |
 | costume designer | Elizabeth Hope Clancy |
 | lighting designer | Howell Binkley |
 | scenic designer | Walt Spangler |
@@ -396,22 +733,98 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA |
+| Assistant Company Manager | Jim Brady |
+| Associate Producer | Dancap Productions, Inc., Doug Wert, Jeffrey Jackson, Kate Shindle, Ric Zivic, Vincent G Palumbo |
+| Casting | Stephanie Klapper |
+| Company Manager | Barbara Crompton |
+| General Press Representative | Keith Sherman &amp; Associates |
+| Press Representative | Brett Oberman, Chuck Mirarchi, Logan Metzler, Scott Klein |
+| Producer | Alison Eckert, Angela Milonas, Bradford W. Smith, Gerald Goehring, Louise H. Beard, Mariano Tolentino Jr., Michael F. Mitri, Michael Filerman, Michael Jenkins, Patricia Flicker Addiss, Peter Billingsley, Robert G Bartner, Roy Miller, Scott Hart, Timothy Laczynski |
 | associate producer | Ric Zivic |
 | casting | Stephanie Klapper Casting |
 | producer | Mariano Tolentino Jr. |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jenn McNeil |
+| Production Stage Manager | Peter Wolf |
+| Stage Manager | Amy Gornet |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass, Acoustic | Joe Bongiorno |
+| Drums | Larry Lelli |
+| Guitar/Banjo | Andrew Schwartz |
+| Harp | Lynette Wardle |
+| Keyboard II | Cynthia Kortman Westphal |
+| Keyboard Programmer | Synthlink LLC |
+| Percussion | Paul Hansen |
+| Reeds | Braden Toan, Chad Smith, Charles Pillow, Dane Andersen, James Ercole |
+| Trombone | Alan Ferber, Marc Donatelle, Vincent Fanuele |
+| Trumpet | James de+la+Garza, John Chudoba |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | Bill Berloni |
+| Assistant Dance Captain | Mathew de Guzman |
+| Associate Technical Supervisor | Chad Woerner |
+| Based upon the motion picture "A Christmas Story" | Turner Entertainment Co |
+| Based upon the motion picture distributed by | Warner Brothers Theatre Ventures |
+| Book | Joseph Robinette |
+| Can Can Girlfriend | Beatrice Tulchin |
+| Chief Elf | Andrew Cristi, Kirsten Wyatt |
+| Dance Captain | Mara Newbery |
+| Delivery Man | Mark Ledbetter, Thay Floyd |
+| Doctor | Eddie Korbich |
+| Ensemble | Analise Scarpaci, Andrew Cristi, Beatrice Tulchin, Charissa Bertels, Eddie Korbich, Grace Capeless, JD Rodriguez, Jack Mastrianni, Jeremy Shinder, John Babbo, Jose Luaces, Kirsten Wyatt, Lara Seibert Young, Lindsay O'Neil, Luke Spring, Mark Ledbetter, Nick Gaswirth, Sarah Min-Kyung Park, Thay Floyd, Tia Altinay |
+| Esther Jane | Analise Scarpaci |
+| Fantasy Villain | Mark Ledbetter |
+| Fight Captain | Mathew de Guzman |
+| Fireman | Thay Floyd |
+| Flick | Jeremy Shinder |
+| Flick's Mother | Lindsay O'Neil |
+| General Management | John S Corker |
+| General Management Associate | Kristina Wicke |
+| Goggles Kid | John Babbo |
+| Grover Dill | John Babbo |
+| Jean Shepherd | Dan Lauria |
+| Keys I | Michael Gacetta |
+| Lyrics | Benj Pasek, Justin Paul |
+| Mary Beth | Beatrice Tulchin |
+| Miss Shields | Caroline O’Connor |
+| Mother | Erin Dilly |
+| Motion Picture Co-Screenwriter | Leigh Brown |
+| Mrs. Schwartz | Kirsten Wyatt |
+| Music | Benj Pasek, Justin Paul |
+| Music Coordinator | Talitha Fehr |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
+| Nancy | Grace Capeless |
+| Nurse | Kirsten Wyatt |
+| Originating Author | Jean Shepherd |
+| Other Child | Grace Capeless, Luke Spring, Sarah Min-Kyung Park |
+| Policeman | Mark Ledbetter |
+| Production Photography | Carol Rosegg |
+| Ralphie | Johnny Rabe |
+| Ralphie [at certain performances] | Joe West |
+| Randy | Zac Ballard |
+| Rehearsal Pianist | Michael Gacetta |
+| Santa Claus | Eddie Korbich |
+| Schwartz | JD Rodriguez |
+| Scut Farkus | Jack Mastrianni |
+| Subsequently produced by | The 5th Avenue Theatre |
+| Technical Supervisor | Fred Gallo Jr. |
+| The Bumpus Hounds | Pete and Lily |
+| The Old Man | John Bolton |
+| Waiter | Andrew Cristi |
+| Waitress | Sarah Min-Kyung Park |
+| World premiere produced by | Kansas City Repertory Theatre |
 | bookwriter | Joseph Robinette |
 | source material (based on motion picture) | Turner Entertainment Co |
 | source material (based on screenplay) | Jean Shepherd |
@@ -468,13 +881,9 @@ When the neighbor's dogs eat the family's Christmas turkey, they go to a Chinese
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

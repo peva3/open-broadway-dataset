@@ -139,12 +139,24 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Albert De Courville"
+      person_id: "2061"
     - department: "design"
       role: "scenic designer"
       name: "Charles Elson"
       person_id: "16252"
     - department: "design"
       role: "costume designer"
+      name: "Everett Staples"
+      person_id: "33078"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Design"
       name: "Everett Staples"
       person_id: "33078"
   producers:
@@ -154,6 +166,9 @@ people:
     - role: "producer (in association with)"
       name: "Albert De Courville"
       person_id: "2061"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -219,6 +234,7 @@ sources:
 | --- | --- |
 | Opened | 1946-09-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-09-28 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -256,18 +272,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Albert De Courville |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Everett Staples |
+| Scenic Design | Charles Elson |
 | costume designer | Everett Staples |
 | scenic designer | Charles Elson |
 
@@ -275,6 +299,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Albert De Courville |
 
@@ -288,7 +313,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on the Book "Murder on the Nile" by | Agatha Christie |
+| Produced in Association with | Albert De Courville |
+| Writer | Agatha Christie |
 
 ## Box Office
 

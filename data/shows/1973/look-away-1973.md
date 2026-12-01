@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-12-15"
   opening: "1973-01-07"
   closing: "1973-01-07"
 counts:
-  previews: null
+  previews: 24
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -52,12 +52,28 @@ people:
       role: "director"
       name: "Rip Torn"
       person_id: "93428"
+    - department: "direction"
+      role: "Director"
+      name: "Rip Torn"
+      person_id: "93428"
     - department: "design"
       role: "lighting designer"
       name: "Ben Edwards"
       person_id: "9169"
     - department: "design"
       role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
       name: "Jane Greenwood"
       person_id: "52592"
   producers:
@@ -67,8 +83,14 @@ people:
     - role: "producer"
       name: "Charles B Block"
       person_id: "15922"
+    - role: "Producer"
+      name: "Charles B Block"
+      person_id: "15922"
   crew:
     - role: "stage manager"
+      name: "Bernard Pollack"
+      person_id: "9666"
+    - role: "Stage Manager"
       name: "Bernard Pollack"
       person_id: "9666"
   orchestra: []
@@ -121,7 +143,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -150,7 +171,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1973-01-07 |
-| Previewed from | — |
+| Previewed from | 1972-12-15 |
+| Previews | 24 |
 | Closed | 1973-01-07 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -175,6 +197,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -183,12 +209,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rip Torn |
 | director | Rip Torn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Ben Edwards |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Ben Edwards |
 
@@ -196,6 +226,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Shirley Herz |
+| Producer | Charles B Block |
 | press representative | Shirley Herz |
 | producer | Charles B Block |
 | producer (in association with) | Burry Fredrik |
@@ -204,6 +236,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Bernard Pollack |
 | stage manager | Bernard Pollack |
 
 ## Orchestra
@@ -214,6 +247,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on Mary Todd Lincoln Her Life and Letters | Justin G. Turner, Linda Levitt Turner |
+| Produced in association with | Burry Fredrik |
+| Writer | Jerome Kilty |
 | playwright | Jerome Kilty |
 
 ## Box Office
@@ -240,7 +276,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

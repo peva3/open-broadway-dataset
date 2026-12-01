@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-03-22"
   opening: "1966-03-23"
   closing: "1966-06-11"
 counts:
-  previews: null
+  previews: 1
   performances: 85
   intermissions: 0
 runtime_minutes: null
@@ -45,6 +45,10 @@ people:
       role: "director"
       name: "Hal Holbrook"
       person_id: "42902"
+    - department: "direction"
+      role: "Director"
+      name: "Hal Holbrook"
+      person_id: "42902"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
@@ -52,6 +56,15 @@ people:
     - role: "producer (in association with)"
       name: "John Lolas"
       person_id: "57997"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
   crew: []
   orchestra: []
   replacements: []
@@ -102,7 +115,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -141,7 +153,8 @@ Mark Twain Tonight! is a one-man play devised by Hal Holbrook, in which he depic
 | Field | Value |
 | --- | --- |
 | Opened | 1966-03-23 |
-| Previewed from | — |
+| Previewed from | 1966-03-22 |
+| Previews | 1 |
 | Closed | 1966-06-11 |
 | Performances | 85 |
 | Intermissions | 0 |
@@ -165,6 +178,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -173,6 +190,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hal Holbrook |
 | director | Hal Holbrook |
 
 ## Design
@@ -183,6 +201,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Powers, Harvey B Sabinson |
+| Producer | Emanuel Azenberg, Eugene V Wolsk, Leonard Soloway |
 | press representative | Harvey B Sabinson |
 | producer | Eugene V Wolsk |
 | producer (in association with) | John Lolas |
@@ -199,6 +219,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | John Lolas |
+| Production Supervisor | Jerry Adler |
+| Writer | Mark Twain |
 | production supervisor | Jerry Adler |
 | source material (based on writings) | Mark Twain |
 
@@ -226,7 +249,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

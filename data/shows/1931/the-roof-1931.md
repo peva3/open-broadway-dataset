@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-10-30"
-  closing: null
+  closing: "1931-11-01"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "Charles Hopkins Theatre"
       city: "New York"
       start: "1931-10-30"
-      end: null
+      end: "1931-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Hon. Reggie Fanning"
+      performer: "Bob Cummings"
+      person_id: "11968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gustave"
+      performer: "Edward La Roche"
+      person_id: "28061"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,7 +171,14 @@ people:
       role: "director (staging)"
       name: "Charles Hopkins"
       person_id: "16485"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Hopkins"
+      person_id: "82668"
+  producers:
+    - role: "Producer"
+      name: "Charles Hopkins"
+      person_id: "82668"
   crew: []
   orchestra: []
   replacements: []
@@ -194,7 +215,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -224,12 +244,13 @@ sources:
 | --- | --- |
 | Opened | 1931-10-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-01 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Charles Hopkins Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -249,6 +270,7 @@ No pre-Broadway engagement recorded.
 | Evelyn Lennox | Charlotte Walker |
 | Froba | Hajop Boyajian |
 | Gustave | Edouard La Roche |
+| Gustave | Edward La Roche |
 | Henry Lennox | Vernon Steele |
 | Major Moulteney | William Sauter |
 | Mr. Beeton | Ernest Cossart |
@@ -256,12 +278,17 @@ No pre-Broadway engagement recorded.
 | Pompier | Jaques C Dancy |
 | Pompier | Ralph Cataly |
 | The Hon. Reggie Fanning | Blade Stanhope Conway |
+| The Hon. Reggie Fanning | Bob Cummings |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -271,6 +298,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Hopkins |
 | director (staging) | Charles Hopkins |
 
 ## Design
@@ -279,7 +307,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Charles Hopkins |
 
 ## Stage Crew
 
@@ -293,6 +323,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Galsworthy |
 | playwright | John Galsworthy |
 
 ## Box Office
@@ -313,7 +344,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

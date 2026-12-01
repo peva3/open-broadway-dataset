@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-03-25"
   opening: "1981-04-06"
   closing: "1981-05-09"
 counts:
-  previews: null
+  previews: 14
   performances: 40
   intermissions: 0
 runtime_minutes: null
@@ -121,7 +121,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Leon Tolchinsky; Snetsky"
+      performer: "Jeff Abbott"
+      person_id: "54135"
+      covers: null
+      start: null
+      end: null
+    - character: "Lenya Zubritsky; Yenchna"
+      performer: "Diaan Ainslee"
+      person_id: "23231"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophia Zubritsky"
+      performer: "Deborah Allison"
+      person_id: "22660"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -129,8 +147,16 @@ people:
       role: "composer (incidental music)"
       name: "John Rubinstein"
       person_id: "58464"
+    - department: "music"
+      role: "Incidental Music"
+      name: "John Rubinstein"
+      person_id: "58464"
     - department: "direction"
       role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Director"
       name: "Mike Nichols"
       person_id: "79625"
     - department: "design"
@@ -149,8 +175,27 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "John D Quaglia"
+      person_id: "57215"
   producers:
     - role: "producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
@@ -163,6 +208,15 @@ people:
     - role: "production stage manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "Production Stage Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+    - role: "Stage Manager"
+      name: "Cathy B Blaser"
+      person_id: "15512"
+    - role: "Assistant Stage Manager"
+      name: "Jeff Abbott"
+      person_id: "54135"
   orchestra: []
   replacements: []
 box_office:
@@ -194,11 +248,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -232,7 +283,8 @@ Fools is a comic fable by Neil Simon, set in the small village of Kulyenchikov, 
 | Field | Value |
 | --- | --- |
 | Opened | 1981-04-06 |
-| Previewed from | — |
+| Previewed from | 1981-03-25 |
+| Previews | 14 |
 | Closed | 1981-05-09 |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -266,24 +318,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lenya Zubritsky; Yenchna | Diaan Ainslee | Understudy/Swing |
+| Leon Tolchinsky; Snetsky | Jeff Abbott | Understudy/Swing |
+| Sophia Zubritsky | Deborah Allison | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | John Rubinstein |
 | composer (incidental music) | John Rubinstein |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Nichols |
 | director | Mike Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | John D Quaglia |
+| Lighting Design | Tharon Musser |
+| Scenic Design | John Lee Beatty |
 | costume designer | Patricia Zipprodt |
 | hair designer | John D Quaglia |
 | lighting designer | Tharon Musser |
@@ -293,6 +359,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate General Manager | Bruce Birkenhead |
+| Casting | TNI Casting |
+| General Manager | Jose Véga |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | Emanuel Azenberg |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Bruce Birkenhead |
 | casting | TNI Casting |
@@ -304,6 +376,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jeff Abbott |
+| Production Stage Manager | Martin Herzer |
+| Stage Manager | Cathy B Blaser |
 | assistant stage manager | Jeff Abbott |
 | production stage manager | Martin Herzer |
 | stage manager | Cathy B Blaser |
@@ -316,6 +391,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Production Property Person | Laura Koch |
+| Sound Consultant | Thomas Morse |
+| Technical Supervisor | Arthur P Siccardi |
+| Writer | Neil Simon |
 | playwright | Neil Simon |
 | production photographer | Martha Swope |
 | sound consultant | Thomas Morse |
@@ -346,15 +426,13 @@ Leon, in a flash of inspiration, asks Mishkin the postman for his urgent letter,
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-12-26"
-  closing: null
+  closing: "1930-03-08"
 counts:
   previews: null
   performances: 88
@@ -22,7 +22,7 @@ venues:
     - name: "Hampden's Theatre"
       city: "New York"
       start: "1929-12-26"
-      end: null
+      end: "1930-03-08"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Anoher of the Twenty; Second Secretary of State"
+      performer: "Gage Bennett"
+      person_id: "37495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Secretary of State; One of the Twenty"
+      performer: "Edwin Cushman"
+      person_id: "28462"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,7 +185,14 @@ people:
       role: "director (staging)"
       name: "Walter Hampden"
       person_id: "109095"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Walter Hampden"
+      person_id: "109095"
+  producers:
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
   crew: []
   orchestra: []
   replacements: []
@@ -207,7 +228,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -247,12 +267,13 @@ The play has become best known for its line "The pen is mightier than the sword"
 | --- | --- |
 | Opened | 1929-12-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-08 |
 | Performances | 88 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Hampden's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -262,6 +283,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Anoher of the Twenty; Second Secretary of State | Gage Bennett |
 | Cardinal Richelieu | Walter Hampden |
 | Chevalier De Mauprat | Ernest Rowan |
 | Clermont | S Thomas Gomez |
@@ -270,6 +292,7 @@ No pre-Broadway engagement recorded.
 | First Gamester | Clark Hundley |
 | First Guard | Stephen Irving |
 | First Secretary of State | Edwin Cushman |
+| First Secretary of State; One of the Twenty | Edwin Cushman |
 | Francois | Charles McCarthy |
 | Gaston | Louis Polan |
 | Huguet | C Norman Hammond |
@@ -288,6 +311,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -296,6 +323,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Walter Hampden |
 | director (staging) | Walter Hampden |
 
 ## Design
@@ -304,7 +332,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | William A Brady |
 
 ## Stage Crew
 
@@ -318,6 +348,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Arthur Goodrich |
+| Writer | Sir Edward Bulwer-Lytton |
 | playwright | Edward Bulwer-Lytton |
 
 ## Box Office
@@ -338,7 +370,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

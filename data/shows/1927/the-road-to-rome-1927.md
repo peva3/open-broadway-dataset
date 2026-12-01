@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-01-31"
-  closing: null
+  closing: "1928-01-07"
 counts:
   previews: null
   performances: 392
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1927-01-31"
-      end: null
+      end: "1928-01-07"
       note: null
   pre_broadway:
     flagged: false
@@ -184,6 +184,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sertorius; Thotmes"
+      performer: "Lionel Hogarth"
+      person_id: "67912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tanus; Fifth Guard"
+      performer: "Peter Meade"
+      person_id: "89335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maherbal; Tibullus"
+      performer: "Alfred Webster"
+      person_id: "3074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Guard"
+      performer: "Walter Kinsella"
+      person_id: "109156"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -196,6 +224,10 @@ people:
       role: "director"
       name: "Lester Lonergan"
       person_id: "66844"
+    - department: "direction"
+      role: "Director"
+      name: "Lester Lonergan"
+      person_id: "66844"
     - department: "design"
       role: "costume designer"
       name: "Lee Simonson"
@@ -204,16 +236,45 @@ people:
       role: "scenic designer"
       name: "Martin Turner"
       person_id: "75380"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Martin Turner"
+      person_id: "75380"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ami Mali Hicks"
+      person_id: "pbp-amimalihicks"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew:
     - role: "stage manager"
       name: "Robert McGroarty"
       person_id: "94521"
+    - role: "Stage Manager"
+      name: "Robert McGroarty"
+      person_id: "94521"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John E Sola"
+      person_id: "57357"
+      character: "Fifth Guard"
 box_office:
   source: null
   first_week: null
@@ -246,7 +307,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -285,12 +345,13 @@ After a four month tour, the play was revived for another month on Broadway. It 
 | --- | --- |
 | Opened | 1927-01-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-01-07 |
 | Performances | 392 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -314,12 +375,16 @@ No pre-Broadway engagement recorded.
 | Hannibal | Philip Merivale |
 | Hasdrubal | Louis Hector |
 | Mago | Barry Jones |
+| Maherbal; Tibullus | Alfred Webster |
 | Meta | Joyce Carey |
 | Scipio | Charles Brokaw |
 | Second Guard | Ben Lackland |
 | Sergeant | Jock McGraw |
 | Sertorius | Lionel Hogarth |
+| Sertorius; Thotmes | Lionel Hogarth |
+| Tanus; Fifth Guard | Peter Meade |
 | Third Guard | Walter A Kinsella |
+| Third Guard | Walter Kinsella |
 | Tibullus | Alfred Webster |
 | Varius | Fairfax Burgher |
 
@@ -328,6 +393,12 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Fifth Guard | John E Sola | Replacement Performer |
 
 ## Music
 
@@ -339,12 +410,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lester Lonergan |
 | director | Lester Lonergan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ami Mali Hicks, Lee Simonson |
+| Scenic Design | Lee Simonson, Martin Turner |
 | costume designer | Lee Simonson |
 | scenic designer | Martin Turner |
 
@@ -352,6 +426,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Tom Weatherly |
+| Producer | Dwight Deere Wiman, William A Brady |
 | press representative | Tom Weatherly |
 | producer | Dwight Deere Wiman |
 
@@ -359,6 +435,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Robert McGroarty |
 | stage manager | Robert McGroarty |
 
 ## Orchestra
@@ -369,6 +446,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Douglas Moore |
+| Writer | Robert E Sherwood |
 | theatre owner / operator | Inc. Brady Enterprises |
 
 ## Box Office
@@ -391,7 +470,6 @@ Act III (Same as Act II, the next morning.) Hasdrubal, Mago, Maharbal, and Carth
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

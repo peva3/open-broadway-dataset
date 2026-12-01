@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-11-25"
   opening: "1980-12-14"
   closing: "1980-12-14"
 counts:
-  previews: null
+  previews: 23
   performances: 1
   intermissions: 1
 runtime_minutes: null
@@ -212,7 +212,66 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Charlie Delmonico; Fullerton"
+      performer: "Lenny Wolpe"
+      person_id: "65986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman Investor #2"
+      performer: "Drusilla Ross"
+      person_id: "pbp-drusillaross"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Girl; Mrs. Randolph"
+      performer: "Lora Jeanne Martens"
+      person_id: "68503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Randolph; Telegraph Boy"
+      performer: "Marty McDonough"
+      person_id: "75425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grant Speaker; Judge; Maginnes"
+      performer: "Kenneth H Waller"
+      person_id: "63349"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Henry Ward Beecher; Theodore Tilton"
+      performer: "Rex Hays"
+      person_id: "92323"
+      covers: null
+      start: null
+      end: null
+    - character: "Victoria Woodhull"
+      performer: "Dorothy Holland"
+      person_id: "25146"
+      covers: null
+      start: null
+      end: null
+    - character: "Tennie Claflin"
+      performer: "Lora Jeanne Martens"
+      person_id: "68503"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Delmonico"
+      performer: "Kenneth H Waller"
+      person_id: "63349"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -244,6 +303,26 @@ people:
       role: "orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "music"
+      role: "Musical Director"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Donald Rebic"
+      person_id: "24357"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Keith Herrmann"
+      person_id: "62985"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Larry Blank"
+      person_id: "64649"
     - department: "direction"
       role: "assistant to the director"
       name: "Emelise Aleandri"
@@ -254,6 +333,14 @@ people:
       person_id: "61126"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Michael Shawn"
+      person_id: "79168"
+    - department: "direction"
+      role: "Director"
+      name: "Julianne Boyd"
+      person_id: "61126"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Michael Shawn"
       person_id: "79168"
     - department: "design"
@@ -284,6 +371,50 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Lewis Mead"
+      person_id: "67042"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "Wigs Made by"
+      name: "Bob Kelly"
+      person_id: "12050"
+    - department: "design"
+      role: "Miss Eikenberry's Wigs"
+      name: "Paul Huntley Productions, Inc."
+      person_id: "pbp-paulhuntleyproductionsinc"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Tom Schwinn"
+      person_id: "105603"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Lindsay W Davis"
+      person_id: "67865"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeremy Johnson"
+      person_id: "54736"
   producers:
     - role: "producer (in association with)"
       name: "Hugh J Hubbard"
@@ -291,6 +422,9 @@ people:
     - role: "assistant to the producer"
       name: "Pam Koslow"
       person_id: "86597"
+    - role: "Producer"
+      name: "John N. Hart Jr."
+      person_id: "58220"
   crew:
     - role: "production stage manager"
       name: "Ed Aldridge"
@@ -299,6 +433,18 @@ people:
       name: "Joseph Corby"
       person_id: "59503"
     - role: "assistant stage manager"
+      name: "Renee F Lutz"
+      person_id: "92190"
+    - role: "Special Set Props Made by"
+      name: "Henry Moore"
+      person_id: "pbp-henrymoore"
+    - role: "Production Stage Manager"
+      name: "Edwin Aldridge"
+      person_id: "28422"
+    - role: "Stage Manager"
+      name: "Joseph Corby"
+      person_id: "59503"
+    - role: "Assistant Stage Manager"
       name: "Renee F Lutz"
       person_id: "92190"
   orchestra: []
@@ -332,11 +478,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -371,7 +514,8 @@ Onward Victoria is a musical (1980) with a book and lyrics by Charlotte Anker an
 | Field | Value |
 | --- | --- |
 | Opened | 1980-12-14 |
-| Previewed from | — |
+| Previewed from | 1980-11-25 |
+| Previews | 23 |
 | Closed | 1980-12-14 |
 | Performances | 1 |
 | Intermissions | 1 |
@@ -391,20 +535,24 @@ No pre-Broadway engagement recorded.
 | Baxter | John Kildahl |
 | Beth Tilton | Martha Jean Sterner |
 | Charlie Delmonico | Lenny Wolpe |
+| Charlie Delmonico; Fullerton | Lenny Wolpe |
 | Congressman Butler | Ken Waller |
 | Congressman Butler | Kenneth H Waller |
 | Cornelius Vanderbilt | Ted Thurston |
 | Elizabeth Cady Stanton | Laura Waterbury |
 | Eunice Beecher | Linda Poser |
 | Fleming | Gordon Stanley |
+| Grant Speaker; Judge; Maginnes | Kenneth H Waller |
 | Henry Ward Beecher | Michael Zaslow |
 | Jim | Dan Cronin |
 | Jim's Girlfriend | Lauren Goler |
 | Johnson | Scott Fless |
 | Little Girl | Lora Jeanne Martens |
+| Little Girl; Mrs. Randolph | Lora Jeanne Martens |
 | Mrs. Baxter | Karen Gibson |
 | Mrs. Fleming | Carrie Wilder |
 | Perkins | Ian Michael Towers |
+| Randolph; Telegraph Boy | Marty McDonough |
 | Susan B. Anthony | Dorothy Holland |
 | Telegraph Boy/Randolph | Marty McDonough |
 | Tennie Claflin | Beth Austin |
@@ -413,17 +561,31 @@ No pre-Broadway engagement recorded.
 | William Evarts | Rex Hays |
 | Woman Investor #1 | Carol Lurie |
 | Woman Investor #2 | Dru Alexandrine |
+| Woman Investor #2 | Drusilla Ross |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie Delmonico | Kenneth H Waller | Understudy/Swing |
+| Henry Ward Beecher; Theodore Tilton | Rex Hays | Understudy/Swing |
+| Tennie Claflin | Lora Jeanne Martens | Understudy/Swing |
+| Victoria Woodhull | Dorothy Holland | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Donald Rebic |
+| Music Orchestrations | Michael Gibson |
+| Musical Director | Larry Blank |
+| Vocal Arrangements | Keith Herrmann, Larry Blank |
 | assistant conductor | Donald Rebic |
 | composer | Keith Herrmann |
 | dance music arranger | Donald Johnston |
@@ -436,6 +598,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Julianne Boyd |
+| Musical Staging | Michael Shawn |
 | assistant to the director | Emelise Aleandri |
 | choreographer (musical staging) | Michael Shawn |
 | director | Julianne Boyd |
@@ -444,6 +608,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Lindsay W Davis, Martin Pakledinaz |
+| Assistant Lighting Design | Jeremy Johnson |
+| Assistant Scenic Design | Tom Schwinn |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Robert DiNiro |
+| Lighting Design | Richard Nelson |
+| Miss Eikenberry's Wigs | Paul Huntley Productions, Inc. |
+| Scenic Design | William Ritman |
+| Sound Design | Lewis Mead |
+| Wigs Made by | Bob Kelly |
 | assistant costume designer | Marty Pakledinaz |
 | assistant lighting designer | Jeremy Johnson |
 | assistant scenic designer | Tom Schwinn |
@@ -456,6 +630,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Associate General Manager | Peter T Kulok |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Shirley+Herz+Associates |
+| Press Assistant | Sam Rudy |
+| Producer | John N. Hart Jr. |
 | advertising | Jon Wilner |
 | assistant to the producer | Pam Koslow |
 | associate general manager | Peter T Kulok |
@@ -469,6 +650,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Renee F Lutz |
+| Production Stage Manager | Edwin Aldridge |
+| Special Set Props Made by | Henry Moore |
+| Stage Manager | Joseph Corby |
 | assistant stage manager | Renee F Lutz |
 | production stage manager | Ed Aldridge |
 | stage manager | Joseph Corby |
@@ -481,6 +666,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Charlotte Anker, Irene Rosenberg |
+| Dance Arrangements | Donald Johnston |
+| Lyrics | Charlotte Anker, Irene Rosenberg |
+| Music | Keith Herrmann |
+| Orchestra Manager | John Monaco |
+| Originally Produced in 1979 | The Joseph Jefferson Theatre Company |
+| Photographer | Martha Swope |
+| Produced in Association with | Hugh J Hubbard, Robert M. Browne |
+| Technical Supervisor | Jeremiah J Harris |
 | assistant to messrs. harris / bernstein | Nancy Simmons |
 | orchestra manager | John Monaco |
 | production photographer | Martha Swope |
@@ -505,8 +699,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -514,7 +706,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

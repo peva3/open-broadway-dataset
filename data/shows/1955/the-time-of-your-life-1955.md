@@ -233,6 +233,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Blick"
+      performer: "Arthur L. Jarrett"
+      person_id: "pbp-arthurljarrett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dudley"
+      performer: "William Biff McGuire"
+      person_id: "110256"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -243,6 +257,10 @@ people:
       person_id: "77367"
     - department: "direction"
       role: "director (staging)"
+      name: "Sanford Meisner"
+      person_id: "98576"
+    - department: "direction"
+      role: "Staging"
       name: "Sanford Meisner"
       person_id: "98576"
     - department: "design"
@@ -257,10 +275,25 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Theatre Company"
+      person_id: "pbp-newyorkcitytheatrecompany"
   crew:
     - role: "production stage manager"
       name: "Buford Armitage"
@@ -268,6 +301,15 @@ people:
     - role: "stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "Production Stage Manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Stage Manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Stage Manager"
+      name: "Edwin Gifford"
+      person_id: "28486"
   orchestra: []
   replacements: []
 box_office:
@@ -338,6 +380,7 @@ The Time of Your Life is a 1939 five-act play by American playwright William Sar
 | --- | --- |
 | Opened | 1955-01-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-01-30 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -359,8 +402,10 @@ No pre-Broadway engagement recorded.
 | Another Cop | John Pelletti |
 | Arab | Wolfe Barzell |
 | Blick | Arthur Jarrett |
+| Blick | Arthur L. Jarrett |
 | Drunkard | Billy M Greene |
 | Dudley | Biff McGuire |
+| Dudley | William Biff McGuire |
 | Elsie | Gloria Vanderbilt |
 | Harry | Harold Lang |
 | Joe | Franchot Tone |
@@ -389,6 +434,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -399,12 +448,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sanford Meisner |
 | director (staging) | Sanford Meisner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Grace Houston |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Watson Barratt |
 | costume designer | Grace Houston |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Watson Barratt |
@@ -413,12 +466,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Buford Armitage |
+| Stage Manager | Edwin Gifford, Herman Shapiro |
 | production stage manager | Buford Armitage |
 | stage manager | Herman Shapiro |
 
@@ -430,6 +486,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Eddie Barefield, Max Marlin |
+| Music Arrangements | Eddie Barefield, Max Marlin |
+| Writer | William Saroyan |
 | playwright | William Saroyan |
 
 ## Box Office

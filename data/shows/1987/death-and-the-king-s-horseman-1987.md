@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-02-13"
   opening: "1987-03-01"
   closing: "1987-03-29"
 counts:
-  previews: null
+  previews: 19
   performances: 33
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1987-03-01"
       end: "1987-03-29"
@@ -261,7 +261,86 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Bride; Ensemble"
+      performer: "Sylvia Best"
+      person_id: "102610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iyaloja"
+      performer: "Trezana Beverley"
+      person_id: "pbp-trezanabeverley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable; Ensemble"
+      performer: "Kenneth Arch Johnson"
+      person_id: "63280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "H.R.H. The Prince"
+      performer: "Rod McLachlan"
+      person_id: "95265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph; Ensemble"
+      performer: "Abdoulaye N'Gom"
+      person_id: "548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable; Ensemble"
+      performer: "Munir Salaam"
+      person_id: "82881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vanessa A. Williams"
+      person_id: "pbp-vanessaawilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Elesin"
+      performer: "Arthur French"
+      person_id: "7004"
+      covers: null
+      start: null
+      end: null
+    - character: "Simon Pilkings"
+      performer: "Rod McLachlan"
+      person_id: "95265"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane Pilkings"
+      performer: "Erika Petersen"
+      person_id: "31359"
+      covers: null
+      start: null
+      end: null
+    - character: "Ekeji-Oja; Iyaloja"
+      performer: "Phyllis Yvonne Stickney"
+      person_id: "90126"
+      covers: null
+      start: null
+      end: null
+    - character: "Olohun-iyo; Olunde"
+      performer: "Byron Utley"
+      person_id: "13659"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -281,6 +360,30 @@ people:
       role: "director"
       name: "Wole Soyinka"
       person_id: "112072"
+    - department: "direction"
+      role: "Director"
+      name: "Wole Soyinka"
+      person_id: "112072"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Risa Bramon"
+      person_id: "pbp-risabramon"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Billy Hopkins"
+      person_id: "11537"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Barbara Groves"
+      person_id: "8237"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
     - department: "design"
       role: "scenic designer"
       name: "David Gropman"
@@ -305,7 +408,37 @@ people:
       role: "lighting designer"
       name: "Pat Collins"
       person_id: "86779"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Kilgore"
+      person_id: "57885"
+    - department: "design"
+      role: "Wig Stylist"
+      name: "Linda Rice"
+      person_id: "67813"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Linda Rice"
+      person_id: "67813"
+  producers:
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "stage manager"
       name: "Bonnie Panson"
@@ -316,6 +449,15 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Clinton Turner Davis"
+      person_id: "19177"
+    - role: "Stage Manager"
+      name: "Bonnie Panson"
+      person_id: "12441"
   orchestra: []
   replacements: []
 box_office:
@@ -381,11 +523,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -410,7 +549,7 @@ sources:
 
 # Death and the King's Horseman
 
-*Original play · opened 01 March 1987 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 01 March 1987 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -422,12 +561,13 @@ Soyinka wrote the play in Cambridge, where he was a fellow at Churchill College 
 | Field | Value |
 | --- | --- |
 | Opened | 1987-03-01 |
-| Previewed from | — |
+| Previewed from | 1987-02-13 |
+| Previews | 19 |
 | Closed | 1987-03-29 |
 | Performances | 33 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -441,6 +581,8 @@ No pre-Broadway engagement recorded.
 | Aide de Camp | Graeme Malcolm |
 | Conductor | Robert Cenedella |
 | Constable | Kenneth Arch Johnson |
+| Constable; Ensemble | Kenneth Arch Johnson |
+| Constable; Ensemble | Munir Salaam |
 | Drummer | Tunji Oyelana |
 | Drummer | Yomi Obileye |
 | Drummer | Edwina Lee Tyler |
@@ -462,13 +604,18 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nanama Amankwaa Moore |
 | Ensemble | Niamani Asante Rich |
 | Ensemble | Phyllis Yvonne Stickney |
+| Ensemble | Vanessa A. Williams |
+| H.R.H. The Prince | Rod McLachlan |
 | H.R.H. The Prince | Roderick McLachlan |
 | Iyaloja | Trazana Beverley |
+| Iyaloja | Trezana Beverley |
 | Jane Pilkings | Jill Larson |
+| Joseph; Ensemble | Abdoulaye N'Gom |
 | Olohun-iyo | Ben Halley Jr. |
 | Olunde | Eriq La Salle |
 | Sergeant Amusa | Ernest Perry Jr. |
 | Simon Pilkings | Alan Coates |
+| The Bride; Ensemble | Sylvia Best |
 | The Prince's Consort | Erika Petersen |
 | The Resident | Dillon Evans |
 
@@ -476,7 +623,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ekeji-Oja; Iyaloja | Phyllis Yvonne Stickney | Understudy/Swing |
+| Elesin | Arthur French | Understudy/Swing |
+| Jane Pilkings | Erika Petersen | Understudy/Swing |
+| Olohun-iyo; Olunde | Byron Utley | Understudy/Swing |
+| Simon Pilkings | Rod McLachlan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -486,6 +643,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Wole Soyinka |
+| LCT Artistic Director | Gregory Mosher |
+| LCT Casting Director | Billy Hopkins, Risa Bramon |
+| LCT Director of Development | Barbara Groves |
+| LCT Director of Marketing | Thomas Cott |
 | director | Wole Soyinka |
 | lct casting director | Billy Hopkins |
 | lct director of development | Barbara M Groves |
@@ -495,6 +657,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Judy Dearing |
+| Lighting Design | Pat Collins |
+| Make-Up Design | Linda Rice |
+| Scenic Design | David Gropman |
+| Sound Design | John Kilgore |
+| Wig Stylist | Linda Rice |
 | costume designer | Judy Dearing |
 | lighting designer | Pat Collins |
 | make-up designer | Linda Rice |
@@ -506,6 +674,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| LCT Company Manager | Lynn Landis |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
+| Marketing | Ziff Marketing |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | lct company manager | Lynn Landis |
 | lct general manager | Steven C Callahan |
@@ -516,6 +691,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Clinton Turner Davis |
+| Stage Manager | Bonnie Panson |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Clinton Turner Davis |
 | stage manager | Bonnie Panson |
@@ -528,6 +706,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Joseph Busheme |
+| Writer | Wole Soyinka |
 | playwright | Wole Soyinka |
 | production supervisor | Joseph Busheme |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -565,14 +745,10 @@ Another Nigerian playwright, Duro Ladipo, had already written a play in the Yoru
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

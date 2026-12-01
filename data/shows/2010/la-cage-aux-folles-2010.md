@@ -10,12 +10,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2010-04-06"
   opening: "2010-04-18"
   closing: "2011-05-01"
 counts:
-  previews: null
-  performances: 0
+  previews: 15
+  performances: 433
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -192,7 +192,150 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Christopher Sieber"
+      person_id: "18151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris Hoch"
+      person_id: "17717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeffrey Tambor"
+      person_id: "54361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harvey Fierstein"
+      person_id: "44564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Dindon; M. Renaud"
+      performer: "Fred Applegate"
+      person_id: "36288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Micheal McShane"
+      person_id: "79329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Dindon; Mme. Renaud"
+      performer: "Veanne Cox"
+      person_id: "106769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Allyce Beasley"
+      person_id: "pbp-allycebeasley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Veanne Cox"
+      person_id: "106769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Heather Lindell"
+      person_id: "44874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wilson Jermaine Heredia"
+      person_id: "111885"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Francis; Jacob"
+      performer: "Christophe Caballero"
+      person_id: "17993"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Todd Lattimore"
+      person_id: "105239"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Anne"
+      performer: "Caitlin Abraham"
+      person_id: "13968"
+      covers: null
+      start: null
+      end: null
+    - character: "Albin; Georges"
+      performer: "Chris Hoch"
+      person_id: "17717"
+      covers: null
+      start: null
+      end: null
+    - character: "Georges; M. Dindon; M. Renaud"
+      performer: "Bill Nolte"
+      person_id: "11226"
+      covers: null
+      start: null
+      end: null
+    - character: "Albin; Francis; M. Dindon; M. Renaud"
+      performer: "Dale Hensley"
+      person_id: "20521"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne; Jacqueline; Mme. Dindon; Mme. Renaud"
+      performer: "Heather Lindell"
+      person_id: "44874"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacqueline; Mme. Dindon; Mme. Renaud"
+      performer: "Cheryl Stern"
+      person_id: "17515"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean-Michel"
+      performer: "Nick Adams"
+      person_id: "84634"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean-Michel"
+      performer: "David Nathan Perlow"
+      person_id: "22094"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob"
+      performer: "Sean Patrick Doyle"
+      person_id: "99165"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -208,6 +351,22 @@ people:
       role: "lyricist"
       name: "Jerry Herman"
       person_id: "54944"
+    - department: "music"
+      role: "Music Director"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Conductor"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Antony Geralis"
+      person_id: "6390"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jason Carr"
+      person_id: "53111"
     - department: "direction"
       role: "choreographer"
       name: "Lynne Page"
@@ -220,6 +379,38 @@ people:
       role: "director"
       name: "Terry Johnson"
       person_id: "103555"
+    - department: "direction"
+      role: "Director"
+      name: "Terry Johnson"
+      person_id: "103555"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lynne Page"
+      person_id: "70512"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Nicholas Cunningham"
+      person_id: "84550"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Tony Spinosa"
+      person_id: "105970"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Duncan Stewart"
+      person_id: "25939"
+    - department: "direction"
+      role: "Associate Casting Director"
+      name: "Benton Whitley"
+      person_id: "9517"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Ken Sperr"
+      person_id: "63234"
     - department: "design"
       role: "assistant lighting designer"
       name: "Ben Hagen"
@@ -252,6 +443,42 @@ people:
       role: "associate lighting designer"
       name: "Vivien Leone"
       person_id: "108228"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tim Shortall"
+      person_id: "105000"
+    - department: "design"
+      role: "Costume Design"
+      name: "Matthew Wright"
+      person_id: "76795"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Nick Richings"
+      person_id: "84706"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Wig & Make-Up Design"
+      name: "Richard Mawbey"
+      person_id: "92966"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ben Hagen"
+      person_id: "9199"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "David Kaley"
+      person_id: "21897"
   producers:
     - role: "producer (original)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -265,6 +492,84 @@ people:
     - role: "associate producer"
       name: "Robert Driemeyer"
       person_id: "94002"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "David Babani"
+      person_id: "21513"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Edwin W Schloss"
+      person_id: "28604"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Norman Tulchin"
+      person_id: "85511"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Matthew Mitchell"
+      person_id: "pbp-matthewmitchell"
+    - role: "Producer"
+      name: "Raise the Roof 4"
+      person_id: "pbp-raisetheroof4"
+    - role: "Producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Producer"
+      name: "Chris Bensinger"
+      person_id: "pbp-chrisbensinger"
+    - role: "Producer"
+      name: "Deborah Barrera"
+      person_id: "pbp-deborahbarrera"
+    - role: "Producer"
+      name: "Pam Laudenslager"
+      person_id: "pbp-pamlaudenslager"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Arlene Scanlan"
+      person_id: "pbp-arlenescanlan"
+    - role: "Producer"
+      name: "John O'Boyle"
+      person_id: "pbp-johnoboyle"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "Olympus Theatricals"
+      person_id: "86056"
+    - role: "Producer"
+      name: "Allen Spivak"
+      person_id: "3817"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Bat-Barry Productions"
+      person_id: "pbp-batbarryproductions"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Executive Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "Associate Producer"
+      name: "Carlos Arana"
+      person_id: "pbp-carlosarana"
+    - role: "Associate Producer"
+      name: "Robert Driemeyer"
+      person_id: "94002"
   crew:
     - role: "stage manager"
       name: "Glynn David Turner"
@@ -273,6 +578,15 @@ people:
       name: "Kristen Harris"
       person_id: "64135"
     - role: "assistant stage manager"
+      name: "Neveen Mahmoud"
+      person_id: "84467"
+    - role: "Production Stage Manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "Stage Manager"
+      name: "Glynn David Turner"
+      person_id: "41180"
+    - role: "Assistant Stage Manager"
       name: "Neveen Mahmoud"
       person_id: "84467"
   orchestra:
@@ -296,7 +610,79 @@ people:
       performer: "Sean McDaniel"
       person_id: "99153"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Todd Ellison"
+      person_id: "105223"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Antony Geralis"
+      person_id: "6390"
+      chair: null
+    - instrument: "Acoustic Bass"
+      performer: "Marc Schmied"
+      person_id: "72055"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Sean McDaniel"
+      person_id: "99153"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Eric Poland"
+      person_id: "31226"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Tom Christensen"
+      person_id: "pbp-tomchristensen"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Matt Anctil"
+      person_id: "pbp-mattanctil"
+      character: "Angelique"
+    - role: "Replacement Performer"
+      name: "Ashley Kate Adams"
+      person_id: "pbp-ashleykateadams"
+      character: "Colette; Jacqueline; Mme. Renaud; Anne"
+    - role: "Replacement Performer"
+      name: "Michael Lowney"
+      person_id: "pbp-michaellowney"
+      character: "Etienne; Jean Michel"
+    - role: "Replacement Performer"
+      name: "Karl Warden"
+      person_id: "pbp-karlwarden"
+      character: "Hanna"
+    - role: "Replacement Performer"
+      name: "Yurel Echezarreta"
+      person_id: "pbp-yurelechezarreta"
+      character: "Phaedra"
+    - role: "Replacement Performer"
+      name: "Sean A Carmon"
+      person_id: "99109"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Bruce Winant"
+      person_id: "13268"
+      character: "Tabarro; Georges; M. Dindon; M. Renaud"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-04-11"
@@ -765,11 +1151,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -810,9 +1193,10 @@ The success of the musical spawned a West End (London) production and several in
 | Field | Value |
 | --- | --- |
 | Opened | 2010-04-18 |
-| Previewed from | — |
+| Previewed from | 2010-04-06 |
+| Previews | 15 |
 | Closed | 2011-05-01 |
-| Performances | unknown |
+| Performances | 433 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
@@ -840,26 +1224,65 @@ No pre-Broadway engagement recorded.
 | Jacob | Robin de+Jesus |
 | Jacqueline | Christine Andreas |
 | Jean-Michel | AJ Shively |
+| M. Dindon; M. Renaud | Fred Applegate |
 | M. Renaud | Fred Applegate |
 | Mercedes | Terry Lavell |
 | Mme. Dindon | Veanne Cox |
+| Mme. Dindon; Mme. Renaud | Veanne Cox |
 | Performer | Todd Lattimore |
 | Performer | Caitlin Mundth |
 | Performer | Christophe Caballero |
 | Phaedra | Sean A Carmon |
 | Tabarro | Bill Nolte |
+| Unnamed role | Veanne Cox |
+| Unnamed role | Wilson Jermaine Heredia |
+| Unnamed role | Chris Hoch |
+| Unnamed role | Christopher Sieber |
+| Unnamed role | Harvey Fierstein |
+| Unnamed role | Heather Lindell |
+| Unnamed role | Jeffrey Tambor |
+| Unnamed role | Micheal McShane |
+| Unnamed role | Allyce Beasley |
 | Waiter | Dale Hensley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albin; Francis; M. Dindon; M. Renaud | Dale Hensley | Understudy/Swing |
+| Albin; Georges | Chris Hoch | Understudy/Swing |
+| Anne; Jacqueline; Mme. Dindon; Mme. Renaud | Heather Lindell | Understudy/Swing |
+| Georges; M. Dindon; M. Renaud | Bill Nolte | Understudy/Swing |
+| Jacob | Sean Patrick Doyle | Understudy/Swing |
+| Jacqueline; Mme. Dindon; Mme. Renaud | Cheryl Stern | Understudy/Swing |
+| Jean-Michel | David Nathan Perlow | Understudy/Swing |
+| Jean-Michel | Nick Adams | Understudy/Swing |
+| Swing | Todd Lattimore | Understudy/Swing |
+| Swing; Anne | Caitlin Abraham | Understudy/Swing |
+| Swing; Francis; Jacob | Christophe Caballero | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angelique | Matt Anctil | Replacement Performer |
+| Colette; Jacqueline; Mme. Renaud; Anne | Ashley Kate Adams | Replacement Performer |
+| Etienne; Jean Michel | Michael Lowney | Replacement Performer |
+| Hanna | Karl Warden | Replacement Performer |
+| Phaedra | Yurel Echezarreta | Replacement Performer |
+| Swing | Sean A Carmon | Replacement Performer |
+| Tabarro; Georges; M. Dindon; M. Renaud | Bruce Winant | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Antony Geralis |
+| Conductor | Todd Ellison |
+| Music Director | Todd Ellison |
+| Orchestrations | Jason Carr |
 | associate conductor | Antony Geralis |
 | lyricist | Jerry Herman |
 | orchestrator | Jason Carr |
@@ -868,6 +1291,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Casting Director | Benton Whitley |
+| Associate Choreographer | Nicholas Cunningham |
+| Casting Director | Duncan Stewart |
+| Choreographer | Lynne Page |
+| Director | Terry Johnson |
+| Director of Marketing | Ken Sperr |
+| Fight Director | Thomas Schall |
+| Resident Director | Tony Spinosa |
 | associate choreographer | Nicholas Cunningham |
 | choreographer | Lynne Page |
 | director | Terry Johnson |
@@ -876,6 +1307,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Ben Hagen |
+| Associate Costume Designer | David Kaley |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Designer | Bryan Johnson |
+| Costume Design | Matthew Wright |
+| Lighting Design | Nick Richings |
+| Scenic Design | Tim Shortall |
+| Sound Design | Jonathan Deans |
+| Wig & Make-Up Design | Richard Mawbey |
 | assistant lighting designer | Ben Hagen |
 | associate lighting designer | Vivien Leone |
 | associate scenic designer | Bryan Johnson |
@@ -889,6 +1329,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Dominic Shiach |
+| Associate General Manager | Hilary Hamilton |
+| Associate Producer | Carlos Arana, Robert Driemeyer |
+| Company Manager | Hilary Hamilton, Kimberly Kelley |
+| Executive Producer | Alecia Parker |
+| General Manager | BJ Holt |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jim Byk, Michael Strassheim |
+| Producer | Allen Spivak, Arlene Scanlan, Barry &amp; Fran Weissler, Bat-Barry Productions, Broadway+Across+America, Chris Bensinger, David Babani, Deborah Barrera, Edwin W Schloss, Independent Presenters Network, Jane Bergère, Jerry Frankel, John O'Boyle, Matthew Mitchell, Nederlander Presentations Inc, Norman Tulchin, Olympus Theatricals, Pam Laudenslager, Raise the Roof 4, Richard Winkler, Robert G Bartner, Sonia Friedman Productions, Weinstein Live Entertainment |
+| Website Design/Online Marketing Strategy | SpotCo |
 | advertising | Inc. Spotco |
 | assistant company manager | Dominic Schiach |
 | associate general manager | Hilary Hamilton |
@@ -907,6 +1358,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Neveen Mahmoud |
+| Production Stage Manager | Kristen Harris |
+| Stage Manager | Glynn David Turner |
 | assistant stage manager | Neveen Mahmoud |
 | production stage manager | Kristen Harris |
 | stage manager | Glynn David Turner |
@@ -915,6 +1369,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Acoustic Bass | Marc Schmied |
+| Drums/Percussion | Eric Poland, Sean McDaniel |
+| Keyboards | Antony Geralis, Todd Ellison |
+| Tenor Trombone | Keith O'Quinn |
+| Trumpet | Don Downs, Robert Millikan |
+| Woodwinds | Roger Rosenberg, Steven Kenyon, Tom Christensen |
 | acoustic bass | Marc Schmied |
 | drums/percussion | Sean McDaniel |
 | tenor trombone | Keith O'Quinn |
@@ -925,6 +1385,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Caitlin Abraham |
+| Based on the play <i>La Cage Aux Folles</i> by | Jean Poiret |
+| Book | Harvey Fierstein |
+| Dance Arrangements | Jason Carr |
+| Dance Captain | Christophe Caballero, Nicholas Cunningham |
+| Lyrics | Jerry Herman |
+| Music | Jerry Herman |
+| Musical Coordinator | John Miller |
+| Musical Supervision | Jason Carr |
+| Original Theatre | The Menier Chocolate Factory |
+| Photographer | Joan Marcus |
+| Synthesizer Programmer | Randy Cohen |
+| Technical Supervisor | Arthur P Siccardi, Patrick Sullivan |
+| UK General Management | Diane Benjamin, Pam Skinner, Tom Siracusa |
 | bookwriter | Harvey Fierstein |
 | musical coordinator | John Miller |
 | production photographer | Joan Marcus |
@@ -985,12 +1459,8 @@ Back at the apartment, the Dindons plead with their daughter to abandon her …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

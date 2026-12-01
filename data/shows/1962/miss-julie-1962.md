@@ -138,6 +138,7 @@ Miss Julie (Swedish: Fröken Julie) is a naturalistic play written in 1888 by Au
 | --- | --- |
 | Opened | 1962-05-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-05-19 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -162,6 +163,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-03-26"
   opening: "1970-03-30"
   closing: "1972-07-27"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1970-03-30"
       end: "1972-07-27"
@@ -304,7 +304,277 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Anne Baxter"
+      person_id: "5774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Arlene Dahl"
+      person_id: "6567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keith Charles"
+      person_id: "62969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leland Palmer"
+      person_id: "65892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Janice Lynde"
+      person_id: "pbp-janicelynde"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Diane McAfee"
+      person_id: "23396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Franklin Cover"
+      person_id: "36160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lawrence Weber"
+      person_id: "65399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Chadman"
+      person_id: "18039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gene Foote"
+      person_id: "37935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Rolla"
+      person_id: "105588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gwyda DonHowe"
+      person_id: "42465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peggy Hagan"
+      person_id: "pbp-peggyhagan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny; Dancer"
+      performer: "Bill Allsbrook"
+      person_id: "11023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter; Tony Announcer"
+      performer: "John Anania"
+      person_id: "56773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob; Singer"
+      performer: "Howard Kahl"
+      person_id: "47450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Herbert"
+      person_id: "57707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey; Dancer"
+      performer: "Michael Misita"
+      person_id: "78995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Medeiros"
+      person_id: "58139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Musician"
+      performer: "David Anderson"
+      person_id: "21493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Renee Baughman"
+      person_id: "92175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Musician"
+      performer: "Nat Horne"
+      person_id: "83725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Musician"
+      performer: "Eugene Kelton"
+      person_id: "pbp-eugenekelton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marybeth Kurdock"
+      person_id: "76385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ed Nolfi"
+      person_id: "26607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Autograph Seeker; Carol; Dancer"
+      performer: "Carol Petri"
+      person_id: "14800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Sheilah Rae"
+      person_id: "99663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piano Player; Singer; TV Director"
+      performer: "Orrin Reiley"
+      person_id: "86172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sammy Williams"
+      person_id: "98289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Singer"
+      performer: "Jerry Wyatt"
+      person_id: "55054"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Howard Benedict"
+      performer: "John Anania"
+      person_id: "56773"
+      covers: null
+      start: null
+      end: null
+    - character: "Buzz Richards"
+      performer: "Ray Becker"
+      person_id: "91469"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter; Tony Announcer"
+      performer: "Lanier Davis"
+      person_id: "64599"
+      covers: null
+      start: null
+      end: null
+    - character: "Bonnie"
+      performer: "Patti D'Beck"
+      person_id: "87343"
+      covers: null
+      start: null
+      end: null
+    - character: "Duane Fox"
+      performer: "Gene Foote"
+      person_id: "37935"
+      covers: null
+      start: null
+      end: null
+    - character: "Karen Richards"
+      performer: "Laurie Franks"
+      person_id: "65184"
+      covers: null
+      start: null
+      end: null
+    - character: "Bonnie"
+      performer: "Carol Petri"
+      person_id: "14800"
+      covers: null
+      start: null
+      end: null
+    - character: "Eve Harrington"
+      performer: "Sheilah Rae"
+      person_id: "99663"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Sampson"
+      performer: "Tom Urich"
+      person_id: "105656"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert; Stan Harding"
+      performer: "Jerry Wyatt"
+      person_id: "55054"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -332,10 +602,46 @@ people:
       role: "assistant conductor"
       name: "Skip Redwine"
       person_id: "100388"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Skip Redwine"
+      person_id: "100388"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "direction"
       role: "choreographer"
       name: "Ron Field"
       person_id: "95623"
+    - department: "direction"
+      role: "Director"
+      name: "Ron Field"
+      person_id: "95623"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ron Field"
+      person_id: "95623"
+    - department: "direction"
+      role: "Directorial Assistant"
+      name: "Otto Pirchner"
+      person_id: "pbp-ottopirchner"
+    - department: "direction"
+      role: "Choreographic Assistant"
+      name: "Tom Rolla"
+      person_id: "105588"
     - department: "design"
       role: "hair designer"
       name: "Joe Tubens"
@@ -348,6 +654,22 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ray Aghayan"
+      person_id: "91460"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "Joe Tubens"
+      person_id: "56528"
   producers:
     - role: "producer (in association with)"
       name: "George M. Steinbrenner III"
@@ -355,6 +677,12 @@ people:
     - role: "producer"
       name: "Joseph Kipness"
       person_id: "59728"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+    - role: "Producer"
+      name: "Lawrence Kasha"
+      person_id: "65327"
   crew:
     - role: "assistant stage manager"
       name: "Howard Kahl"
@@ -365,8 +693,96 @@ people:
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Production Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Stage Manager"
+      name: "Donald Christy"
+      person_id: "24202"
+    - role: "Assistant Stage Manager"
+      name: "Lanier Davis"
+      person_id: "64599"
+    - role: "Assistant Stage Manager"
+      name: "Howard Kahl"
+      person_id: "47450"
+    - role: "Production Stage Manager"
+      name: "Donald Christy"
+      person_id: "24202"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
+      name: "Lanier Davis"
+      person_id: "64599"
+    - role: "Assistant Stage Manager"
+      name: "John Herbert"
+      person_id: "57707"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kathleen Robey"
+      person_id: "62548"
+      character: "Autograph Seeker; Carol; Dancer"
+    - role: "Replacement Performer"
+      name: "Wayne Boyd"
+      person_id: "109588"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Bonnie Walker"
+      person_id: "12453"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Christopher Chadman"
+      person_id: "18039"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Jay Fox"
+      person_id: "53273"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "John Medeiros"
+      person_id: "58139"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Gene Aguirre"
+      person_id: "pbp-geneaguirre"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Sammy Williams"
+      person_id: "98289"
+      character: "Dancer in Bar"
+    - role: "Replacement Performer"
+      name: "Joseph Neal"
+      person_id: "59878"
+      character: "Piano Player; Singer; TV Director"
+    - role: "Replacement Performer"
+      name: "John Herbert"
+      person_id: "57707"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Jozella Reed"
+      person_id: "60573"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Judy McCauley"
+      person_id: "60803"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Merrill Leighton"
+      person_id: "78287"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Peggy LeRoy"
+      person_id: "pbp-peggyleroy"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Patti Davis Suarez"
+      person_id: "pbp-pattidavissuarez"
+      character: "Singer; Eve Harrington"
+    - role: "Replacement Performer"
+      name: "Peggy Hagan"
+      person_id: "pbp-peggyhagan"
+      character: "Singer; Karen Richards"
 box_office:
   source: null
   first_week: null
@@ -547,7 +963,7 @@ awards:
     result: "nominated"
     recipient: "Robert Randolph"
     recipient_type: "person"
-    person_id: null
+    person_id: "94704"
     productions:
       - "Applause"
     production_ids:
@@ -561,11 +977,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -590,7 +1004,7 @@ sources:
 
 # Applause
 
-*Original musical · opened 30 March 1970 at the Palace Theatre (Broadway), New York*
+*Original musical · opened 30 March 1970 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -602,12 +1016,13 @@ The musical opened on Broadway on March 30, 1970, running for 896 performances. 
 | Field | Value |
 | --- | --- |
 | Opened | 1970-03-30 |
-| Previewed from | — |
+| Previewed from | 1970-03-26 |
+| Previews | unknown |
 | Closed | 1972-07-27 |
 | Performances | 896 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -619,20 +1034,31 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Autograph Seeker | Carol Petri |
+| Autograph Seeker; Carol; Dancer | Carol Petri |
+| Bartender; Singer | Jerry Wyatt |
 | Bert | Tom Urich |
 | Bill Sampson | Len Cariou |
+| Bob; Singer | Howard Kahl |
 | Bonnie | Bonnie Franklin |
 | Buzz Richards | Brandon Maggart |
 | Dancer | David Anderson |
 | Dancer | Debi Carpenter |
+| Dancer | Ed Nolfi |
 | Dancer | Gene Foote |
 | Dancer | Gene Kelton |
 | Dancer | Joan Bell |
 | Dancer | John Cashman |
 | Dancer | Jon Daenen |
 | Dancer | Marilyn D'Honau |
+| Dancer | Marybeth Kurdock |
 | Dancer | Nicholas Dante |
 | Dancer | Patti D'Beck |
+| Dancer | Renee Baughman |
+| Dancer | Sammy Williams |
+| Dancer; Musician | David Anderson |
+| Dancer; Musician | Nat Horne |
+| Dancer; Musician | Eugene Kelton |
+| Danny; Dancer | Bill Allsbrook |
 | Duane Fox | Lee Roy Reams |
 | Ensemble/Other Roles | Bill Allsbrook |
 | Ensemble/Other Roles | Ed Nolfi |
@@ -646,28 +1072,84 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Sheilah Rae |
 | Eve Harrington | Penny Fuller |
 | Howard Benedict | Robert Mandan |
+| Joey; Dancer | Michael Misita |
 | Karen Richards | Ann Williams |
 | Margo Channing | Lauren Bacall |
 | Peter | Lanier Davis |
+| Peter; Tony Announcer | John Anania |
+| Piano Player; Singer; TV Director | Orrin Reiley |
 | Singer | Ernestine Jackson |
 | Singer | Henrietta Valor |
 | Singer | Howard Kahl |
 | Singer | Jeannette Seibert |
 | Singer | Jerry Wyatt |
 | Singer | Laurie Franks |
+| Singer | Sheilah Rae |
 | Stan Harding | Ray Becker |
 | Tony Host | Alan King |
+| Unnamed role | Tom Rolla |
+| Unnamed role | Christopher Chadman |
+| Unnamed role | Diane McAfee |
+| Unnamed role | Franklin Cover |
+| Unnamed role | Gene Foote |
+| Unnamed role | Gwyda DonHowe |
+| Unnamed role | John Herbert |
+| Unnamed role | Anne Baxter |
+| Unnamed role | John Medeiros |
+| Unnamed role | Keith Charles |
+| Unnamed role | Lawrence Weber |
+| Unnamed role | Arlene Dahl |
+| Unnamed role | Leland Palmer |
+| Unnamed role | Janice Lynde |
+| Unnamed role | Peggy Hagan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bert; Stan Harding | Jerry Wyatt | Understudy/Swing |
+| Bill Sampson | Tom Urich | Understudy/Swing |
+| Bonnie | Carol Petri | Understudy/Swing |
+| Bonnie | Patti D'Beck | Understudy/Swing |
+| Buzz Richards | Ray Becker | Understudy/Swing |
+| Duane Fox | Gene Foote | Understudy/Swing |
+| Eve Harrington | Sheilah Rae | Understudy/Swing |
+| Howard Benedict | John Anania | Understudy/Swing |
+| Karen Richards | Laurie Franks | Understudy/Swing |
+| Peter; Tony Announcer | Lanier Davis | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Autograph Seeker; Carol; Dancer | Kathleen Robey | Replacement Performer |
+| Dancer | Wayne Boyd | Replacement Performer |
+| Dancer | Bonnie Walker | Replacement Performer |
+| Dancer | Christopher Chadman | Replacement Performer |
+| Dancer | Jay Fox | Replacement Performer |
+| Dancer | John Medeiros | Replacement Performer |
+| Dancer | Gene Aguirre | Replacement Performer |
+| Dancer in Bar | Sammy Williams | Replacement Performer |
+| Piano Player; Singer; TV Director | Joseph Neal | Replacement Performer |
+| Singer | John Herbert | Replacement Performer |
+| Singer | Jozella Reed | Replacement Performer |
+| Singer | Judy McCauley | Replacement Performer |
+| Singer | Merrill Leighton | Replacement Performer |
+| Singer | Peggy LeRoy | Replacement Performer |
+| Singer; Eve Harrington | Patti Davis Suarez | Replacement Performer |
+| Singer; Karen Richards | Peggy Hagan | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Skip Redwine |
+| Incidental Music Arrangements | Mel Marvin |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Donald Pippin |
+| Vocal Arrangements | Donald Pippin |
 | assistant conductor | Skip Redwine |
 | composer | Charles Strouse |
 | dance/incidental music | Mel Marvin |
@@ -679,12 +1161,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ron Field |
+| Choreographic Assistant | Tom Rolla |
+| Director | Ron Field |
+| Directorial Assistant | Otto Pirchner |
 | choreographer | Ron Field |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ray Aghayan |
+| Hair Design | Joe Tubens |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Robert Randolph |
 | costume designer | Ray Aghayan |
 | hair designer | Joe Tubens |
 | lighting designer | Tharon Musser |
@@ -693,6 +1183,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Milton Pollack, Sam Handelsman |
+| General Manager | Philip Adler |
+| Press Representative | Bill Doll &amp; Company, Inc., Dick Williams, Midori Lederer, Susan L Schulman, Virginia Holden |
+| Producer | Joseph Kipness, Lawrence Kasha |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | SM Handelsman |
 | general manager | Philip Adler |
@@ -704,6 +1199,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Howard Kahl, John Herbert, Lanier Davis |
+| Production Stage Manager | Donald Christy, Robert L Borod, Terence J. Little |
+| Stage Manager | Donald Christy, Lanier Davis |
 | assistant stage manager | Howard Kahl |
 | production stage manager | Terence Little |
 | stage manager | Lanier Davis |
@@ -716,6 +1214,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the film "All About Eve" and the original story | Mary Orr |
+| Book | Adolph Green, Betty Comden |
+| Dance Arrangements | Mel Marvin |
+| Dance Captain | Bonnie Walker, Ed Nolfi |
+| Lyrics | Lee Adams |
+| Music | Charles Strouse |
+| Music Preparation | Thomas Brown |
+| Orchestra Personnel Supervisor | Morris Stonzek |
+| Produced in Association with | Nederlander Productions, Inc |
+| Produced in association with | George M. Steinbrenner III |
 | assistant to miss musser | Ken Billington |
 | assistant to mr. aghayan | Harry Curtis |
 | assistant to mr. randolph | Tom Scott |
@@ -765,14 +1273,13 @@ Margo seems to have lost everything because of Eve, but suddenly she realizes sh
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

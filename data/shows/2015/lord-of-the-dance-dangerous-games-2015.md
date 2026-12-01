@@ -13,13 +13,13 @@ dates:
   opening: "2015-11-10"
   closing: "2016-01-03"
 counts:
-  previews: null
-  performances: 0
+  previews: 4
+  performances: 67
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyric Theatre (Broadway)"
+    - name: "Lyric Theatre"
       city: "New York"
       start: "2015-11-10"
       end: "2016-01-03"
@@ -58,6 +58,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Kevinagh Dargan"
+      person_id: "pbp-kevinaghdargan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael St. James Flatley"
+      person_id: "pbp-michaelstjamesflatley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mitchell Disimone"
+      person_id: "pbp-mitchelldisimone"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joe Duffey"
+      person_id: "pbp-joeduffey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rachel Galligan"
+      person_id: "pbp-rachelgalligan"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -78,8 +113,47 @@ people:
     - role: "producer"
       name: "Michael Flatley"
       person_id: "78665"
+    - role: "Producer"
+      name: "Michael Flatley"
+      person_id: "78665"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Flutes"
+      performer: "Michael Flatley"
+      person_id: "78665"
+      chair: null
+    - instrument: "Bodhran, Accordion"
+      performer: "Yvonne Fahy"
+      person_id: "pbp-yvonnefahy"
+      chair: null
+    - instrument: "Drums"
+      performer: "Terry Fahy"
+      person_id: "pbp-terryfahy"
+      chair: null
+    - instrument: "Piano, Keyboards, Bass, Electric Guitar"
+      performer: "Peter Maher"
+      person_id: "pbp-petermaher"
+      chair: null
+    - instrument: "Electric Guitar"
+      performer: "Barry Conboy"
+      person_id: "pbp-barryconboy"
+      chair: null
+    - instrument: "Electric Guitar"
+      performer: "Ray Diamond"
+      person_id: "pbp-raydiamond"
+      chair: null
+    - instrument: "Electric Guitar"
+      performer: "Frankie Colohan"
+      person_id: "pbp-frankiecolohan"
+      chair: null
+    - instrument: "Electric Guitar"
+      performer: "Joe Egan"
+      person_id: "pbp-joeegan"
+      chair: null
+    - instrument: "Oboe"
+      performer: "David Agnew"
+      person_id: "pbp-davidagnew"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -159,7 +233,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -180,7 +253,7 @@ sources:
 
 # Lord of the Dance: Dangerous Games
 
-*Original other · opened 10 November 2015 at the Lyric Theatre (Broadway), New York*
+*Original other · opened 10 November 2015 at the Lyric Theatre, New York*
 
 ## Run
 
@@ -188,11 +261,12 @@ sources:
 | --- | --- |
 | Opened | 2015-11-10 |
 | Previewed from | 2015-11-07 |
+| Previews | 4 |
 | Closed | 2016-01-03 |
-| Performances | unknown |
+| Performances | 67 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyric Theatre (Broadway), New York |
+| Broadway theatre | Lyric Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -207,12 +281,21 @@ No pre-Broadway engagement recorded.
 | Performer | James Keegan |
 | Performer | Michael Flatley |
 | Performer | Morgan Comer |
+| Performer | Joe Duffey |
+| Performer | Kevinagh Dargan |
+| Performer | Michael St. James Flatley |
+| Performer | Mitchell Disimone |
+| Performer | Rachel Galligan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -236,6 +319,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Andy Snyder, Philip Carrubba, Rick Miramontez, Scott Braun |
+| Producer | Michael Flatley |
 | general manager | Giles Baxendale |
 | producer | Michael Flatley |
 
@@ -245,12 +330,25 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bodhran, Accordion | Yvonne Fahy |
+| Drums | Terry Fahy |
+| Electric Guitar | Barry Conboy, Frankie Colohan, Joe Egan, Ray Diamond |
+| Flutes | Michael Flatley |
+| Oboe | David Agnew |
+| Piano, Keyboards, Bass, Electric Guitar | Peter Maher |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Dance Master | James Keegan, Tom Cunningham |
+| Grand Dance Master Emeritus | Marie Duffy Pask |
+| Male Group Vocals | Chris Kelly, Frank Naughton, John Lyons, Pascal Kennedy, Terry Fahy |
+| Music | Gerard Fahy |
+| Photography | Brian Doherty |
+| Production Consultant | David Benken |
 | costume supervisor | Debbie Bennett |
 | creator | Michael Flatley |
 | video creation & content | JA Digital |
@@ -287,7 +385,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

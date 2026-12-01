@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-09-21"
-  closing: null
+  closing: "1936-10-24"
 counts:
   previews: null
   performances: 38
@@ -22,7 +22,7 @@ venues:
     - name: "Erlanger's Theatre"
       city: "New York"
       start: "1936-09-21"
-      end: null
+      end: "1936-10-24"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hodgson"
+      performer: "Albert G Andrews"
+      person_id: "2083"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,12 +101,23 @@ people:
       role: "director"
       name: "Auriol Lee"
       person_id: "7767"
+    - department: "direction"
+      role: "Director"
+      name: "Auriol Lee"
+      person_id: "7767"
     - department: "design"
       role: "scenic designer"
       name: "Kate Drain Lawson"
       person_id: "62023"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
   producers:
     - role: "producer"
+      name: "Alexander Yokel"
+      person_id: "2729"
+    - role: "Producer"
       name: "Alexander Yokel"
       person_id: "2729"
   crew: []
@@ -137,7 +155,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -182,12 +199,13 @@ Love from a Stranger (1947 TV play), a play directed by George More O'Ferrall st
 | --- | --- |
 | Opened | 1936-09-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-10-24 |
 | Performances | 38 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Erlanger's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,6 +220,7 @@ No pre-Broadway engagement recorded.
 | Dr. Gribble | George Graham |
 | Ethel | Mildred Natwick |
 | Hodgson | A G Andrews |
+| Hodgson | Albert G Andrews |
 | Louise Garrard | Minna Phillips |
 | Mavis Wilson | Olive Reeves Smith |
 | Nigel Lawrence | Leslie Austen |
@@ -212,6 +231,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -220,18 +243,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Auriol Lee |
 | director | Auriol Lee |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Kate Drain Lawson |
 | scenic designer | Kate Drain Lawson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander Yokel |
 | producer | Alexander Yokel |
 
 ## Stage Crew
@@ -246,6 +272,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Philomel Cottage" | Agatha Christie |
+| Writer | Frank Vosper |
 | playwright | Frank Vosper |
 
 ## Box Office
@@ -266,7 +294,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -13,8 +13,8 @@ dates:
   opening: "2013-01-17"
   closing: "2013-03-30"
 counts:
-  previews: null
-  performances: 0
+  previews: 34
+  performances: 84
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -114,7 +114,144 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Margaret"
+      performer: "Scarlett Johansson"
+      person_id: "98903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brick"
+      performer: "Benjamin Walker"
+      person_id: "9456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy"
+      performer: "Tanya Birl"
+      person_id: "103057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brightie"
+      performer: "Will Cobbs"
+      person_id: "109937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lacey"
+      performer: "Lance Roberts"
+      person_id: "64562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sookey"
+      performer: "Cherene Snow"
+      person_id: "17465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly"
+      performer: "Laurel Griggs"
+      person_id: "pbp-laurelgriggs"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dixie"
+      performer: "Victoria Leigh"
+      person_id: "pbp-victorialeigh"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trixie"
+      performer: "Charlotte Rose Masi"
+      person_id: "pbp-charlotterosemasi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonny"
+      performer: "George Porteous"
+      person_id: "pbp-georgeporteous"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buster"
+      performer: "Noah Unger"
+      person_id: "pbp-noahunger"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Margaret; Mae"
+      performer: "Leighton Bryan"
+      person_id: "65819"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Daddy"
+      performer: "Terry Layman"
+      person_id: "103566"
+      covers: null
+      start: null
+      end: null
+    - character: "Brick; Gooper"
+      performer: "Alex Hurt"
+      person_id: "pbp-alexhurt"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Mama; Sookey"
+      performer: "Amelia White"
+      person_id: "pbp-ameliawhite"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor Baugh; Reverend Tooker; Lacey; Brightie"
+      performer: "T.J. Kenneally"
+      person_id: "pbp-tjkenneally"
+      covers: null
+      start: null
+      end: null
+    - character: "Lacey"
+      performer: "Will Cobbs"
+      person_id: "109937"
+      covers: null
+      start: null
+      end: null
+    - character: "Sookey"
+      performer: "Tanya Birl"
+      person_id: "103057"
+      covers: null
+      start: null
+      end: null
+    - character: "Dixie; Buster; Trixie; Polly; Sonny"
+      performer: "Alexa Shae Niziak"
+      person_id: "pbp-alexashaeniziak"
+      covers: null
+      start: null
+      end: null
+    - character: "Dixie"
+      performer: "George Porteous"
+      person_id: "pbp-georgeporteous"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny"
+      performer: "Victoria Leigh"
+      person_id: "pbp-victorialeigh"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,10 +259,30 @@ people:
       role: "composer"
       name: "Adam Cork"
       person_id: "766"
+    - department: "music"
+      role: "Composer and Sound Design"
+      name: "Adam Cork"
+      person_id: "766"
     - department: "direction"
       role: "director"
       name: "Rob Ashford"
       person_id: "93578"
+    - department: "direction"
+      role: "Director"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Stephen Sposito"
+      person_id: "101407"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
     - department: "design"
       role: "scenic designer"
       name: "Christopher Oram"
@@ -138,6 +295,46 @@ people:
       role: "lighting designer"
       name: "Neil Austin"
       person_id: "84098"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Costume Design"
+      name: "Julie Weiss"
+      person_id: "61252"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
   producers:
     - role: "associate producer"
       name: "Kevin Emrick"
@@ -145,8 +342,69 @@ people:
     - role: "producer"
       name: "Scott Zeilinger"
       person_id: "99092"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Producer"
+      name: "Zeilinger Productions"
+      person_id: "112536"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Associate Producer"
+      name: "Kevin Emrick"
+      person_id: "63635"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
+  orchestra:
+    - instrument: "Alto Sax, Clarinet, Bass Clarinet"
+      performer: "Hideaki Aomori"
+      person_id: "46939"
+      chair: null
+    - instrument: "Baritone Sax, Clarinet, Bass Clarinet"
+      performer: "Alden Banta"
+      person_id: "2356"
+      chair: null
+    - instrument: "Guitar, Ukulele"
+      performer: "Thad C. DeBrock"
+      person_id: "pbp-thadcdebrock"
+      chair: null
+    - instrument: "Tenor Sax, Clarinet, Bass Clarinet"
+      performer: "Allen S. Sadigursky"
+      person_id: "pbp-allenssadigursky"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -251,12 +509,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -294,8 +548,9 @@ Williams made substantial excisions and alterations to the play for a revival in
 | --- | --- |
 | Opened | 2013-01-17 |
 | Previewed from | 2012-12-18 |
+| Previews | 34 |
 | Closed | 2013-03-30 |
-| Performances | unknown |
+| Performances | 84 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Richard Rodgers Theatre, New York |
@@ -311,39 +566,80 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Big Daddy | CiarÃ¡n Hinds |
 | Big Mama | Debra Monk |
+| Brick | Benjamin Walker |
+| Brightie | Will Cobbs |
+| Buster | Noah Unger |
+| Daisy | Tanya Birl |
+| Dixie | Victoria Leigh |
 | Doctor Baugh | Brian Reddy |
 | Gooper | Michael Park |
+| Lacey | Lance Roberts |
 | Mae | Emily Bergl |
 | Maggie | Scarlett Johansson |
+| Margaret | Scarlett Johansson |
 | Performer | Tanya Birl |
 | Performer | Will Cobbs |
 | Performer | Cherene Snow |
 | Performer | Jordan Dean |
 | Performer | Lance Roberts |
+| Polly | Laurel Griggs |
 | Reverend Tooker | Vin Knight |
+| Sonny | George Porteous |
+| Sookey | Cherene Snow |
+| Trixie | Charlotte Rose Masi |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Big Daddy | Terry Layman | Understudy/Swing |
+| Big Mama; Sookey | Amelia White | Understudy/Swing |
+| Brick; Gooper | Alex Hurt | Understudy/Swing |
+| Dixie | George Porteous | Understudy/Swing |
+| Dixie; Buster; Trixie; Polly; Sonny | Alexa Shae Niziak | Understudy/Swing |
+| Doctor Baugh; Reverend Tooker; Lacey; Brightie | T.J. Kenneally | Understudy/Swing |
+| Lacey | Will Cobbs | Understudy/Swing |
+| Margaret; Mae | Leighton Bryan | Understudy/Swing |
+| Sonny | Victoria Leigh | Understudy/Swing |
+| Sookey | Tanya Birl | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer and Sound Design | Adam Cork |
 | composer | Adam Cork |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Stephen Sposito |
+| Casting Director | Daniel Swee |
+| Director | Rob Ashford |
+| Fight Director | Rick Sordelet |
 | director | Rob Ashford |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | Heather Lockard |
+| Associate Costume Designer | Justin Hall |
+| Associate Lighting Designer | Daniel L. Walker |
+| Associate Scenic Designer | Timothy R Mackabee |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Julie Weiss |
+| Lighting Design | Neil Austin |
+| Make-up Design | Angelina Avallone |
+| Scenic Design | Christopher Oram |
+| Wig and Hair Design | Paul Huntley |
 | costume designer | Julie Weiss |
 | lighting designer | Neil Austin |
 | scenic designer | Christopher Oram |
@@ -352,22 +648,45 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Kevin Emrick |
+| Company Manager | Carol M. Oune |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Chris Boneau, Christine Olver, Susanne Tighe |
+| Producer | Carl Moellenberg, Jon B Platt, Nederlander Presentations Inc, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Stuart Thompson, The Araca Group, TulchinBartner Productions, Zeilinger Productions |
+| Website Design & Online Marketing | SpotCo |
 | associate producer | Kevin Emrick |
 | general manager | Stuart Thompson Productions |
 | producer | Scott Zeilinger |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Lisa Dawn Cave |
+| Stage Manager | Paul J Smith |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Alto Sax, Clarinet, Bass Clarinet | Hideaki Aomori |
+| Baritone Sax, Clarinet, Bass Clarinet | Alden Banta |
+| Guitar, Ukulele | Thad C. DeBrock |
+| Tenor Sax, Clarinet, Bass Clarinet | Allen S. Sadigursky |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Ciarán Hinds is appearing with the permission of | Actors' Equity Association |
+| Dialect & Vocal Coach | Deborah Hecht |
+| Fight Captain | Will Cobbs |
+| General Management | Patrick Gracey, Stuart Thompson Productions |
+| Playwright | Tennessee Williams |
+| Presented by special arrangement with | The University of the South, Sewanee, Tennessee |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | playwright | Tennessee Williams |
 
 ## Box Office
@@ -406,14 +725,9 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

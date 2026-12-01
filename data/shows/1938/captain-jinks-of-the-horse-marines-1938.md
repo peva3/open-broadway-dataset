@@ -254,6 +254,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "An Official Detective; Ensemble"
+      performer: "Wayland Strong"
+      person_id: "109582"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,11 +269,33 @@ people:
       role: "director (staging)"
       name: "Charles Hopkins"
       person_id: "16485"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Hopkins"
+      person_id: "82668"
     - department: "design"
       role: "costume designer"
       name: "Ben Edwards"
       person_id: "9169"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+  producers:
+    - role: "Producer"
+      name: "Charles Hopkins"
+      person_id: "82668"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -340,6 +369,7 @@ The world premiere was September 20, 1975, at the Lyric Theater, Kansas City, Mi
 | --- | --- |
 | Opened | 1938-01-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-02-12 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -359,6 +389,7 @@ No pre-Broadway engagement recorded.
 | A Policeman | Gene Webber |
 | A Sailor | Harry Jenkins |
 | A Telegraph Boy | John Giasi |
+| An Official Detective; Ensemble | Wayland Strong |
 | Augustus Bleeker Von Vorkenburg | Douglas Campbell |
 | Capt. Robert Jinks | Erford Gage |
 | Charles Le Martine | Frank Daly |
@@ -394,6 +425,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -402,17 +437,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Hopkins |
 | director (staging) | Charles Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ben Edwards |
+| Lighting Design | Feder |
+| Scenic Design | Ben Edwards |
 | costume designer | Ben Edwards |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Charles Hopkins, Federal Theatre Project of The WPA |
 
 ## Stage Crew
 
@@ -426,6 +467,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clyde Fitch |
 | playwright | Clyde Fitch |
 
 ## Box Office

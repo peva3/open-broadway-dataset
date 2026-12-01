@@ -247,6 +247,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pooch"
+      performer: "Robert Howard"
+      person_id: "94267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "President Roosevelt (Radio Voice)"
+      performer: "Dean Murphy"
+      person_id: "22581"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -267,12 +281,24 @@ people:
       role: "composer"
       name: "\"Fats\" Thomas Waller"
       person_id: "104318"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director (staging)"
       name: "Richard Kollmar"
       person_id: "92886"
     - department: "direction"
       role: "choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "direction"
+      role: "Staging"
+      name: "Richard Kollmar"
+      person_id: "92886"
+    - department: "direction"
+      role: "Choreographer"
       name: "Robert Alton"
       person_id: "93688"
     - department: "design"
@@ -283,7 +309,18 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+  producers:
+    - role: "Producer"
+      name: "Richard Kollmar"
+      person_id: "92886"
   crew: []
   orchestra: []
   replacements: []
@@ -358,6 +395,7 @@ Early to Bed received highly positive reviews, with critics praising the perform
 | --- | --- |
 | Opened | 1943-06-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-05-13 |
 | Performances | 380 |
 | Intermissions | 1 |
@@ -402,6 +440,8 @@ No pre-Broadway engagement recorded.
 | Pablo | George Zoritch |
 | Pauline | Choo Choo Johnson |
 | Pooch | Bob Howard |
+| Pooch | Robert Howard |
+| President Roosevelt (Radio Voice) | Dean Murphy |
 | Radio representation of President Roosevelt's voic | Dean Murphy |
 | Wilbur | James W Gardiner |
 
@@ -411,10 +451,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Walker |
 | composer | "Fats" Thomas Waller |
 | lyricist | George Marion Jr. |
 | orchestrator | Don Walker |
@@ -424,6 +469,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
+| Staging | Richard Kollmar |
 | choreographer | Robert Alton |
 | director (staging) | Richard Kollmar |
 
@@ -431,12 +478,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Scenic Design | George Jenkins |
 | costume designer | Miles White |
 | scenic designer | George Jenkins |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Richard Kollmar |
 
 ## Stage Crew
 
@@ -450,6 +501,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George Marion Jr. |
+| Lyrics | George Marion Jr. |
+| Music | Thomas "Fats" Waller |
+| Production Supervisor | Alfred Bloomingdale |
 | production supervisor | Alfred Bloomingdale |
 
 ## Box Office

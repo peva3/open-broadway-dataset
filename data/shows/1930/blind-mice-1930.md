@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lou Vavck"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +171,15 @@ people:
       role: "director (staging)"
       name: "Winifred Lenihan"
       person_id: "111966"
+    - department: "direction"
+      role: "Staging"
+      name: "Winifred Lenihan"
+      person_id: "111966"
   producers:
     - role: "producer"
+      name: "Crosby Gaige"
+      person_id: "20060"
+    - role: "Producer"
       name: "Crosby Gaige"
       person_id: "20060"
   crew: []
@@ -234,6 +248,7 @@ sources:
 | --- | --- |
 | Opened | 1930-10-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 14 |
 | Intermissions | 0 |
@@ -263,6 +278,7 @@ No pre-Broadway engagement recorded.
 | Freda | Julia Colin |
 | Jane | Frances Vicory |
 | Loretta | Betty Breckenridge |
+| Lou Vavck | Jane Seymour |
 | Mae Thorpe | Claiborne Foster |
 | Miss Johnstone | Percita West |
 | Scottie | Fern Peterson |
@@ -274,6 +290,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,6 +302,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Winifred Lenihan |
 | director (staging) | Winifred Lenihan |
 
 ## Design
@@ -292,6 +313,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Crosby Gaige |
 | producer | Crosby Gaige |
 
 ## Stage Crew
@@ -306,6 +328,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Vera Caspary, Winifred Lenihan |
 | playwright | Winifred Lenihan |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1979-07-27"
-  closing: null
+  closing: "1979-08-02"
 counts:
   previews: null
   performances: 2
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1979-07-27"
-      end: null
+      end: "1979-08-02"
       note: null
   pre_broadway:
     flagged: false
@@ -83,6 +83,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Creative Director"
+      name: "Jonas McCord"
+      person_id: "pbp-jonasmccord"
     - department: "design"
       role: "scenic designer"
       name: "Michael J Hotopp"
@@ -91,6 +95,26 @@ people:
       role: "sound designer"
       name: "Inc. Sound Associates"
       person_id: "100647"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael J Hotopp"
+      person_id: "78792"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael J Hotopp"
+      person_id: "78792"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul dePass"
+      person_id: "pbp-pauldepass"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul dePass"
+      person_id: "pbp-pauldepass"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sound Associates, Inc."
+      person_id: "pbp-soundassociatesinc"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -101,6 +125,18 @@ people:
     - role: "associate producer"
       name: "Spyros Venduras"
       person_id: "100716"
+    - role: "Executive Producer"
+      name: "Edward J. Lynch, Jr."
+      person_id: "pbp-edwardjlynchjr"
+    - role: "Executive Producer"
+      name: "David S Fitzpatrick"
+      person_id: "22234"
+    - role: "Associate Producer"
+      name: "Spyros Venduras"
+      person_id: "100716"
+    - role: "Associate Producer"
+      name: "Joseph D'Alesandro"
+      person_id: "pbp-josephdalesandro"
   crew:
     - role: "stage manager"
       name: "Bruce Laffey"
@@ -108,6 +144,12 @@ people:
     - role: "production stage manager"
       name: "Ed Aldridge"
       person_id: "26521"
+    - role: "Production Stage Manager"
+      name: "Edwin Aldridge"
+      person_id: "28422"
+    - role: "Stage Manager"
+      name: "Bruce Laffey"
+      person_id: "13201"
   orchestra: []
   replacements: []
 box_office:
@@ -143,7 +185,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -164,7 +205,7 @@ sources:
 
 # Broadway Opry '79
 
-*Original production · opened 27 July 1979 at the St. James Theatre (Broadway), New York*
+*Original production · opened 27 July 1979 at the St. James Theatre, New York*
 
 ## Run
 
@@ -172,12 +213,13 @@ sources:
 | --- | --- |
 | Opened | 1979-07-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1979-08-02 |
 | Performances | 2 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -201,18 +243,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Creative Director | Jonas McCord |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Michael J Hotopp, Paul dePass |
+| Scenic Design | Michael J Hotopp, Paul dePass |
+| Sound Design | Sound Associates, Inc. |
 | scenic designer | Michael J Hotopp |
 | sound designer | Inc. Sound Associates |
 
@@ -220,6 +271,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Associate Producer | Joseph D'Alesandro, Spyros Venduras |
+| Company Manager | Sam Pagliaro |
+| Executive Producer | David S Fitzpatrick, Edward J. Lynch, Jr. |
+| General Manager | Frank Scardino |
+| General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Becky Flora |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Spyros Venduras |
 | company manager | Sam Pagliaro |
@@ -233,6 +291,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Edwin Aldridge |
+| Stage Manager | Bruce Laffey |
 | production stage manager | Ed Aldridge |
 | stage manager | Bruce Laffey |
 
@@ -244,6 +304,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced By | Family Affair Enterprizes, Inc. |
+| Talent Coordination | Niles Siegel Org., Inc. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -264,7 +326,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

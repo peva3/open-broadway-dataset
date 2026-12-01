@@ -213,12 +213,26 @@ people:
       role: "director (staging)"
       name: "JB Daniels"
       person_id: "49857"
+    - department: "direction"
+      role: "Staging"
+      name: "JB Daniels"
+      person_id: "49857"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Marjorie Ewing"
+      person_id: "74375"
+    - role: "Producer"
+      name: "Marie Louise Elkins"
+      person_id: "73579"
+    - role: "Producer"
       name: "Marjorie Ewing"
       person_id: "74375"
   crew: []
@@ -296,6 +310,7 @@ The teams, which are founding members of the Mid-America Intercollegiate Athleti
 | --- | --- |
 | Opened | 1944-05-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-05-13 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -343,6 +358,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -351,18 +370,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | JB Daniels |
 | director (staging) | JB Daniels |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Marie Louise Elkins, Marjorie Ewing |
 | producer | Marjorie Ewing |
 
 ## Stage Crew
@@ -377,6 +399,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Fredrick Stephani, Murray Burnett |
 | playwright | Fredrick Stephani |
 
 ## Box Office

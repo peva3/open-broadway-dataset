@@ -13,8 +13,8 @@ dates:
   opening: "2017-12-17"
   closing: "2018-03-25"
 counts:
-  previews: null
-  performances: 0
+  previews: 14
+  performances: 111
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -114,7 +114,80 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dr. José Cervi"
+      performer: "Huss Garbiya"
+      person_id: "47822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jethro; Miguel"
+      performer: "Lucas Hall"
+      person_id: "69737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Simon Jones"
+      person_id: "100285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Sebastian De La Cuadra"
+      performer: "Edward Peel"
+      person_id: "28200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philippe V"
+      performer: "Mark Rylance"
+      person_id: "74783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Iestyn Davies"
+      person_id: "48092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "James Hall"
+      person_id: "51612"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Farinelli"
+      performer: "Lucas Hall"
+      person_id: "69737"
+      covers: null
+      start: null
+      end: null
+    - character: "Isabella Farnese"
+      performer: "Margot White"
+      person_id: "72897"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. José Cervi; John Rich; Don Sebastian De La Cuadra; Jethro; Miguel"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "Singers"
+      performer: "Eric Jurenas"
+      person_id: "31178"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -130,8 +203,24 @@ people:
       role: "playwright, composer"
       name: "Claire van+Kampen"
       person_id: "18437"
+    - department: "music"
+      role: "Musical Arranger"
+      name: "Claire van+Kampen"
+      person_id: "18437"
+    - department: "music"
+      role: "UK Music Supervisor"
+      name: "Bill Barclay"
+      person_id: "11032"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Howarth"
+      person_id: "pbp-roberthowarth"
     - department: "direction"
       role: "director"
+      name: "John Dove"
+      person_id: "57300"
+    - department: "direction"
+      role: "Director"
       name: "John Dove"
       person_id: "57300"
     - department: "design"
@@ -142,10 +231,77 @@ people:
       role: "lighting designer"
       name: "\"ii\" Paul Russell"
       person_id: "87960"
+    - department: "design"
+      role: "Designer"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Russell"
+      person_id: "87959"
+    - department: "design"
+      role: "Hair and Wigs"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Renée Brode"
+      person_id: "pbp-reneebrode"
   producers:
     - role: "producer"
       name: "Rachel Weinstein"
       person_id: "90884"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Shakespeare's+Globe"
+      person_id: "99461"
+    - role: "Originating Producer"
+      name: "Shakespeare's+Globe"
+      person_id: "99461"
+    - role: "Producer"
+      name: "Paula Marie Black"
+      person_id: "pbp-paulamarieblack"
+    - role: "Producer"
+      name: "Tom Smedes"
+      person_id: "105618"
+    - role: "Producer"
+      name: "Peter Stern"
+      person_id: "89438"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Jane Dubin/Rachel Weinstein"
+      person_id: "pbp-janedubinrachelweinstein"
+    - role: "Producer"
+      name: "1001 Nights Productions"
+      person_id: "pbp-1001nightsproductions"
+    - role: "Producer"
+      name: "Elizabeth Cuthrell &amp; Steven Tuttleman"
+      person_id: "pbp-elizabethcuthrellampsteventuttleman"
+    - role: "Producer"
+      name: "Rupert Gavin"
+      person_id: "96874"
+    - role: "Producer"
+      name: "Robyn L. Paley"
+      person_id: "pbp-robynlpaley"
+    - role: "Producer"
+      name: "SGC USA"
+      person_id: "pbp-sgcusa"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Cindy &amp; Jay Gutterman/Marc David Levine"
+      person_id: "pbp-cindyampjayguttermanmarcdavidlevine"
+    - role: "Producer"
+      name: "Marguerite Hoffman/Van Kaplan"
+      person_id: "pbp-margueritehoffmanvankaplan"
+    - role: "Producer"
+      name: "Shakespeare Road Productions"
+      person_id: "pbp-shakespeareroadproductions"
   crew:
     - role: "production stage manager"
       name: "Evangeline Rose Whitlock"
@@ -153,8 +309,57 @@ people:
     - role: "stage manager"
       name: "James Latus"
       person_id: "51788"
-  orchestra: []
-  replacements: []
+    - role: "UK Production Manager"
+      name: "Paul Russell"
+      person_id: "87959"
+    - role: "Production Stage Manager"
+      name: "Evangeline Rose Whitlock"
+      person_id: "32744"
+    - role: "Stage Manager"
+      name: "James Latus"
+      person_id: "51788"
+  orchestra:
+    - instrument: "Harpsichord"
+      performer: "Robert Howarth"
+      person_id: "pbp-roberthowarth"
+      chair: null
+    - instrument: "Theorbo, Baroque Guitar"
+      performer: "Daniel Swenberg"
+      person_id: "pbp-danielswenberg"
+      chair: null
+    - instrument: "Violin"
+      performer: "Pavlo Beznosiuk"
+      person_id: "pbp-pavlobeznosiuk"
+      chair: null
+    - instrument: "Violin"
+      performer: "Chloe Fedor"
+      person_id: "pbp-chloefedor"
+      chair: null
+    - instrument: "Viola"
+      performer: "Kyle Miller"
+      person_id: "pbp-kylemiller"
+      chair: null
+    - instrument: "Cello"
+      performer: "Jonathan Byers"
+      person_id: "pbp-jonathanbyers"
+      chair: null
+    - instrument: "Bass"
+      performer: "Pippa Macmillan"
+      person_id: "pbp-pippamacmillan"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ūla Kinderytė"
+      person_id: "pbp-ulakinderyte"
+      chair: null
+    - instrument: "Bass"
+      performer: "Nathaniel Chase"
+      person_id: "pbp-nathanielchase"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Eric Jurenas"
+      person_id: "31178"
+      character: "Singer"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-12-10"
@@ -295,7 +500,7 @@ awards:
     result: "nominated"
     recipient: "Paul Russell"
     recipient_type: "person"
-    person_id: null
+    person_id: "87959"
     productions:
       - "Farinelli and the King"
     production_ids:
@@ -338,11 +543,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -380,8 +582,9 @@ Farinelli and the King is a 2015 play with music, written by Claire van Kampen. 
 | --- | --- |
 | Opened | 2017-12-17 |
 | Previewed from | 2017-12-05 |
+| Previews | 14 |
 | Closed | 2018-03-25 |
-| Performances | unknown |
+| Performances | 111 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
@@ -398,26 +601,47 @@ No pre-Broadway engagement recorded.
 | De La Cuadra | Edward Peel |
 | De la Cuadra | Peter Bradbury |
 | Doctor Jose Cervi | Huss Garbiya |
+| Don Sebastian De La Cuadra | Edward Peel |
+| Dr. José Cervi | Huss Garbiya |
 | Farinelli | Sam Crane |
 | Isabella Farnese | Margot White |
 | Isabella Farnese | Melody Grove |
 | Jethro | Lucas Hall |
+| Jethro; Miguel | Lucas Hall |
 | John Rich | Colin Hurley |
 | King Philippe V | Mark Rylance |
+| Philippe V | Mark Rylance |
+| Singer | Iestyn Davies |
+| Singer | James Hall |
 | Singing Voice of Farinelli | Eric Jurenas |
 | Singing Voice of Farinelli | Iestyn Davies |
 | Singing Voice of Farinelli | James Hall |
+| Unnamed role | Simon Jones |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. José Cervi; John Rich; Don Sebastian De La Cuadra; Jethro; Miguel | Peter Bradbury | Understudy/Swing |
+| Farinelli | Lucas Hall | Understudy/Swing |
+| Isabella Farnese | Margot White | Understudy/Swing |
+| Singers | Eric Jurenas | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Singer | Eric Jurenas | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Arranger | Claire van+Kampen |
+| Musical Director | Robert Howarth |
+| UK Music Supervisor | Bill Barclay |
 | music arranger | Claire van+Kampen |
 | playwright, composer | Claire van+Kampen |
 | uk music supervisor | Bill Barclay |
@@ -426,12 +650,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Dove |
 | director | John Dove |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Renée Brode |
+| Designer | Jonathan Fensom |
+| Hair and Wigs | Campbell Young Associates |
+| Lighting Designer | Paul Russell |
 | designer | Jonathan Fensom |
 | lighting designer | "ii" Paul Russell |
 
@@ -439,6 +668,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant General Manager | Mattea Cogliano-Benedict |
+| Company Manager | Deirdre Murphy |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Originating Producer | Shakespeare's+Globe |
+| Press Representative | Jim Byk, Joe Trentacosta, Miguel Mendiola, Sam Rudy, Shane Marshall Brown |
+| Producer | 1001 Nights Productions, Cindy &amp; Jay Gutterman/Marc David Levine, Elizabeth Cuthrell &amp; Steven Tuttleman, Jane Bergère, Jane Dubin/Rachel Weinstein, Marguerite Hoffman/Van Kaplan, Paula Marie Black, Peter Stern, Robyn L. Paley, Rupert Gavin, SGC USA, Shakespeare Road Productions, Shakespeare's+Globe, Sonia Friedman Productions, Tom Smedes, TulchinBartner Productions |
+| UK Casting | Matilda James |
+| US Casting | Jim Carnahan |
 | producer | Rachel Weinstein |
 | uk casting | Matilda James |
 | us casting | Jim Carnahan C.S.A. |
@@ -447,17 +685,38 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Evangeline Rose Whitlock |
+| Stage Manager | James Latus |
+| UK Production Manager | Paul Russell |
 | production stage manager | Evangeline Rose Whitlock |
 | stage manager | James Latus |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Nathaniel Chase, Pippa Macmillan |
+| Cello | Jonathan Byers |
+| Harpsichord | Robert Howarth |
+| Theorbo, Baroque Guitar | Daniel Swenberg |
+| Viola | Kyle Miller |
+| Violin | Chloe Fedor, Pavlo Beznosiuk, Ūla Kinderytė |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Cover Musician | Aaron Brown, Elliot Figg, Hideki Yamaya, Maureen Murchie, Wen Yang |
+| Music Coordinator | David Titcomb |
+| Playwright | Claire van+Kampen |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties | Ray Wetmore |
+| UK Costume Coordinator | Lorraine Ebdon-Price |
+| UK General Management | Sonia Friedman Productions |
+| US General Management | Bespoke Theatricals |
+| US Music Consultant | David Titcomb |
+| Voice and Dialect | Martin McKellan |
 | production management | Aurora Productions |
 | us general management | Bespoke Theatricals |
 
@@ -508,12 +767,8 @@ Rich, who has appeared from time to time commenting on developments in the theat
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

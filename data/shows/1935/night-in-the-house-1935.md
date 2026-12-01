@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-11-07"
-  closing: null
+  closing: "1935-11-30"
 counts:
   previews: null
   performances: 12
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1935-11-07"
-      end: null
+      end: "1935-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -66,12 +66,23 @@ people:
       role: "director (staging)"
       name: "Donald Blackwell"
       person_id: "24178"
+    - department: "direction"
+      role: "Staging"
+      name: "Donald Blackwell"
+      person_id: "24178"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
+      name: "Helen Arthur"
+      person_id: "44979"
+    - role: "Producer"
       name: "Helen Arthur"
       person_id: "44979"
   crew: []
@@ -110,7 +121,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -132,7 +142,7 @@ sources:
 
 # Night In the House
 
-*Original play · opened 07 November 1935 at the Booth Theatre (Broadway), New York*
+*Original play · opened 07 November 1935 at the Booth Theatre, New York*
 
 ## Run
 
@@ -140,12 +150,13 @@ sources:
 | --- | --- |
 | Opened | 1935-11-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-11-30 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -166,6 +177,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -174,18 +189,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Donald Blackwell |
 | director (staging) | Donald Blackwell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Helen Arthur |
 | producer | Helen Arthur |
 
 ## Stage Crew
@@ -200,6 +218,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material ("The Old Ladies") | Hugh Walpole |
+| Writer | Rodney Ackland |
 | playwright | Rodney Ackland |
 
 ## Box Office
@@ -220,7 +240,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

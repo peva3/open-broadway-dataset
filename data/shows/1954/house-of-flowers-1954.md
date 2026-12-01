@@ -275,7 +275,186 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Alvin"
+      performer: "Alvin Ailey"
+      person_id: "4081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess of the Sea; Mother"
+      performer: "Miriam Burton"
+      person_id: "80376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ottilie alias Violet"
+      performer: "Diahann Carroll"
+      person_id: "23234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Joseph Comadore"
+      person_id: "59498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Audrey Mason"
+      person_id: "7632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen"
+      performer: "Carmen DeLavallade"
+      person_id: "14613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Hubert Dilworth"
+      person_id: "47601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Philip Hepburn"
+      person_id: "89743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Cristyne Lawson"
+      person_id: "20057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Mary Louise"
+      person_id: "76012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Donald McKayle"
+      person_id: "24327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladiola"
+      performer: "Ada Moore"
+      person_id: "712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief of Police"
+      performer: "Don Redman"
+      person_id: "24080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal"
+      performer: "Rawn Spearman"
+      person_id: "91458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Herbert Stubbs"
+      person_id: "46734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacques Aubuchon"
+      person_id: "51001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Randolph"
+      person_id: "58402"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Madame Tango"
+      performer: "Miriam Burton"
+      person_id: "80376"
+      covers: null
+      start: null
+      end: null
+    - character: "The Houngan"
+      performer: "Hubert Dilworth"
+      person_id: "47601"
+      covers: null
+      start: null
+      end: null
+    - character: "Tango Belle"
+      performer: "Cristyne Lawson"
+      person_id: "20057"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladiola; Ottilie alias Violet"
+      performer: "Mary Louise"
+      person_id: "76012"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Fleur"
+      performer: "Ada Moore"
+      person_id: "712"
+      covers: null
+      start: null
+      end: null
+    - character: "Chief of Police"
+      performer: "Walter Nicks"
+      person_id: "109229"
+      covers: null
+      start: null
+      end: null
+    - character: "The Champion"
+      performer: "Albert Popwell"
+      person_id: "2198"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Jonas; Monsieur Jamison"
+      performer: "Bill Sharron"
+      person_id: "11271"
+      covers: null
+      start: null
+      end: null
+    - character: "Royal"
+      performer: "Herbert Stubbs"
+      person_id: "46734"
+      covers: null
+      start: null
+      end: null
+    - character: "Pansy"
+      performer: "Glory Van Scott"
+      person_id: "41172"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -299,6 +478,18 @@ people:
       role: "lyricist"
       name: "Truman Capote"
       person_id: "106272"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jerry Arlen"
+      person_id: "54881"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Peter Matz"
+      person_id: "89326"
     - department: "direction"
       role: "choreographer (additional choreography)"
       name: "Geoffrey Holder"
@@ -315,6 +506,18 @@ people:
       role: "assistant to the choreographer"
       name: "Walter Nicks"
       person_id: "109229"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Brook"
+      person_id: "89048"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "Banda Dance Choreography"
+      name: "Geoffrey Holder"
+      person_id: "38199"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -323,7 +526,22 @@ people:
       role: "scenic designer"
       name: "Oliver Messel"
       person_id: "85981"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Costume Design"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+  producers:
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
   crew:
     - role: "stage manager"
       name: "John Scott"
@@ -331,8 +549,21 @@ people:
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "Production Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Stage Manager"
+      name: "John Barry Ryan"
+      person_id: "56855"
+    - role: "Stage Manager"
+      name: "John Scott"
+      person_id: "58522"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Audrey Mason"
+      person_id: "7632"
+      character: "Tango Belle"
 box_office:
   source: null
   first_week: null
@@ -377,11 +608,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -418,6 +647,7 @@ House of Flowers is a musical by Harold Arlen (music and lyrics) and Truman Capo
 | --- | --- |
 | Opened | 1954-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-05-21 |
 | Performances | 165 |
 | Intermissions | 1 |
@@ -433,11 +663,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alvin | Alvin Ailey |
 | Captain Jonas | Ray Walston |
 | Captain Jonas [replaced in previews] | Jacques Aubuchon |
 | Carmen | Carmen De Lavallade |
+| Carmen | Carmen DeLavallade |
+| Chief of Police | Don Redman |
 | Do | Winston George Henriques |
 | Don't | Solomon Earl Green |
+| Duchess of the Sea; Mother | Miriam Burton |
 | Ensemble/Other Roles | Cristyne Lawson |
 | Ensemble/Other Roles | Don Redman |
 | Ensemble/Other Roles | Alvin Ailey |
@@ -447,6 +681,7 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Ada Moore |
 | Ensemble/Other Roles | Mary Louise |
 | Ensemble/Other Roles | Rawn Spearman |
+| Gladiola | Ada Moore |
 | Madame Fleur | Pearl Bailey |
 | Madame Tango | Juanita Hall |
 | Mamselle Cigarette | Glory Van Scott |
@@ -458,27 +693,59 @@ No pre-Broadway engagement recorded.
 | One of the Sisters Meringue | Leu Comacho |
 | One of the Sisters Meringue | Margot Small |
 | Ottilie (alias Violet) | Diahann Carroll |
+| Ottilie alias Violet | Diahann Carroll |
 | Pansy | Enid Mosier |
+| Royal | Rawn Spearman |
 | The Champion | Geoffrey Holder |
 | The Houngan | Frederick O'Neal |
 | Townsperson | Walter Nicks |
+| Townsperson | Cristyne Lawson |
 | Townsperson | Albert Popwell |
 | Townsperson | Don McKayle |
+| Townsperson | Donald McKayle |
+| Townsperson | Herbert Stubbs |
+| Townsperson | Hubert Dilworth |
+| Townsperson | Joseph Comadore |
 | Townsperson | Louis Johnson |
 | Townsperson | Arthur Mitchell |
+| Townsperson | Mary Louise |
+| Townsperson | Philip Hepburn |
 | Townsperson | Phillip Hepburn |
 | Tulip | Dolores Harper |
+| Unnamed role | Jacques Aubuchon |
+| Unnamed role | John Randolph |
+| Unnamed role | Audrey Mason |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Jonas; Monsieur Jamison | Bill Sharron | Understudy/Swing |
+| Chief of Police | Walter Nicks | Understudy/Swing |
+| Gladiola; Ottilie alias Violet | Mary Louise | Understudy/Swing |
+| Madame Fleur | Ada Moore | Understudy/Swing |
+| Madame Tango | Miriam Burton | Understudy/Swing |
+| Pansy | Glory Van Scott | Understudy/Swing |
+| Royal | Herbert Stubbs | Understudy/Swing |
+| Tango Belle | Cristyne Lawson | Understudy/Swing |
+| The Champion | Albert Popwell | Understudy/Swing |
+| The Houngan | Hubert Dilworth | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Tango Belle | Audrey Mason | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Jerry Arlen |
+| Orchestrations | Ted Royal |
+| Vocal Arrangements | Peter Matz |
 | dance music arranger | Peter Matz |
 | lyricist | Truman Capote |
 | lyricist (additional) | Michael Brown |
@@ -489,6 +756,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Banda Dance Choreography | Geoffrey Holder |
+| Choreographer | Herbert Ross |
+| Director | Peter Brook |
 | assistant to the choreographer | Walter Nicks |
 | choreographer | "ii" Herbert Ross |
 | choreographer (additional choreography) | Geoffrey Holder |
@@ -498,6 +768,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Oliver Messel |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Messel |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Messel |
 
@@ -505,6 +778,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Consultant | Ingram Ash |
+| Casting Consultant | Monte Kay |
+| General Manager | C Edwin Knill |
+| General Press Representative | Dorothy Ross |
+| Press Assistant | Shirley Herz |
+| Press Representative | Betty Lee Hunt |
+| Producer | Arnold Saint Subber |
 | casting consultant | Monte Kay |
 | general manager | C Edwin Knill |
 | general press representative | Dorothy Ross |
@@ -515,6 +795,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lucia Victor |
+| Stage Manager | John Barry Ryan, John Scott |
 | production stage manager | Lucia Victor |
 | stage manager | John Scott |
 
@@ -526,6 +808,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics For "Indian Girl" | Michael Brown |
+| Book | Truman Capote |
+| Dance Arrangements | Peter Matz |
+| Lyrics | Harold Arlen, Truman Capote |
+| Music | Harold Arlen |
+| Music Contractor | Sidney Rich |
+| Rehearsal Pianist | Peter Matz |
+| Steel Band Member | Alphonso Marshall, Michael Alexander, Roderick Clavery |
 | assistant to oliver messel | Robert O'Hearn |
 | music contractor | Sidney Rich |
 
@@ -554,13 +844,12 @@ The story concerns two neighboring bordellos that battle for business in an idea
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

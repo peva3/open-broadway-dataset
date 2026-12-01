@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-12-27"
   opening: "2000-01-13"
   closing: "2000-02-05"
 counts:
-  previews: null
+  previews: 19
   performances: 28
   intermissions: 0
 runtime_minutes: null
@@ -142,7 +142,110 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Claire; Salome Blackwood"
+      performer: "Beth Dixon"
+      person_id: "10290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ariel; Bookstore patron"
+      performer: "Anne Dudek"
+      person_id: "5806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duncan Hyde-Berk; Leibowitz"
+      performer: "Tom Riis Farrell"
+      person_id: "105581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason Elmore; Peter"
+      performer: "Reg Flowers"
+      person_id: "91965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miranda Cortland-Sparks; Woman in snow"
+      performer: "Jody Gelb"
+      person_id: "56203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bookstore patron; Clifford Pike; Stevens"
+      performer: "Daniel Jenkins"
+      person_id: "20959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne; Winifred Hill"
+      performer: "Mary Schmidtberger"
+      person_id: "76243"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Guy Halperin; Henry Dennett"
+      performer: "Tom Riis Farrell"
+      person_id: "105581"
+      covers: null
+      start: null
+      end: null
+    - character: "Adam; Clifford Pike; Stevens"
+      performer: "Reg Flowers"
+      person_id: "91965"
+      covers: null
+      start: null
+      end: null
+    - character: "Claire; Salome Blackwood"
+      performer: "Jody Gelb"
+      person_id: "56203"
+      covers: null
+      start: null
+      end: null
+    - character: "Miranda Cortland-Sparks; Woman in snow"
+      performer: "Ilana Levine"
+      person_id: "48124"
+      covers: null
+      start: null
+      end: null
+    - character: "Ariel"
+      performer: "Mary Schmidtberger"
+      person_id: "76243"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne; Claire; Jessica; Miranda Cortland-Sparks; Salome Blackwood; Winifred Hill; Woman in snow"
+      performer: "Jacqueline Antaramian"
+      person_id: "50925"
+      covers: null
+      start: null
+      end: null
+    - character: "Duncan Hyde-Berk; Guy Halperin; Henry Dennett; Leibowitz; Maurice Montesor"
+      performer: "Ross Bickell"
+      person_id: "96384"
+      covers: null
+      start: null
+      end: null
+    - character: "Adam; Clifford Pike; Duncan Hyde-Berk; Jason Elmore; Leibowitz; Peter; Stevens"
+      performer: "Bryan T Donovan"
+      person_id: "13315"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne; Ariel; Jessica; Winifred Hill"
+      performer: "Mollie Stickney"
+      person_id: "81514"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -150,6 +253,14 @@ people:
       role: "director"
       name: "Richard Jones"
       person_id: "92858"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Jones"
+      person_id: "92858"
+    - department: "direction"
+      role: "Fight Staging"
+      name: "Gregg Hoffman"
+      person_id: "pbp-gregghoffman"
     - department: "design"
       role: "scenic designer"
       name: "Giles Cadle"
@@ -162,6 +273,38 @@ people:
       role: "sound designer"
       name: "John Gromada"
       person_id: "57599"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Giles Cadle"
+      person_id: "40539"
+    - department: "design"
+      role: "Costume Design"
+      name: "Giles Cadle"
+      person_id: "40539"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Wig Design"
+      name: "Rick Echols"
+      person_id: "pbp-rickechols"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Patrick Fahey"
+      person_id: "87175"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Les Dickert"
+      person_id: "66600"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Michael Creason"
+      person_id: "78555"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -169,6 +312,24 @@ people:
     - role: "producer"
       name: "Lauren Mitchell"
       person_id: "65083"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "American Conservatory Theatre"
+      person_id: "pbp-americanconservatorytheatre"
+    - role: "Producer"
+      name: "Lauren Mitchell"
+      person_id: "65083"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Executive Producer"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "Executive Producer"
+      name: "Matt Olin"
+      person_id: "pbp-mattolin"
   crew:
     - role: "stage manager"
       name: "Heather Cousens"
@@ -176,6 +337,12 @@ people:
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Heather Cousens"
+      person_id: "44851"
   orchestra: []
   replacements: []
 box_office:
@@ -252,11 +419,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -286,7 +450,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2000-01-13 |
-| Previewed from | — |
+| Previewed from | 1999-12-27 |
+| Previews | 19 |
 | Closed | 2000-02-05 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -304,17 +469,24 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adam | Bruce Norris |
 | Adam | Bryan T Donovan |
+| Anne; Winifred Hill | Mary Schmidtberger |
 | Ariel | Anne Dudek |
+| Ariel; Bookstore patron | Anne Dudek |
+| Bookstore patron; Clifford Pike; Stevens | Daniel Jenkins |
 | Claire | Beth Dixon |
+| Claire; Salome Blackwood | Beth Dixon |
 | Clifford Pike | Daniel H Jenkins |
 | Duncan Hyde-Berk | Tom Riis Farrell |
+| Duncan Hyde-Berk; Leibowitz | Tom Riis Farrell |
 | Guy Halperin | Michael Winters |
 | Henry Dennett | Ron Rifkin |
 | Henry Dennett | Ross Bickell |
 | Jason Elmore | Reg Flowers |
+| Jason Elmore; Peter | Reg Flowers |
 | Jessica | Ilana Levine |
 | Jessica | Mollie Stickney |
 | Maurice Montesor | Daniel Davis |
+| Miranda Cortland-Sparks; Woman in snow | Jody Gelb |
 | Winifred Hill | Jacqueline Antaramian |
 | Winifred Hill | Mary Schmidtberger |
 | Woman in snow | Jody Gelb |
@@ -323,7 +495,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adam; Clifford Pike; Duncan Hyde-Berk; Jason Elmore; Leibowitz; Peter; Stevens | Bryan T Donovan | Understudy/Swing |
+| Adam; Clifford Pike; Stevens | Reg Flowers | Understudy/Swing |
+| Anne; Ariel; Jessica; Winifred Hill | Mollie Stickney | Understudy/Swing |
+| Anne; Claire; Jessica; Miranda Cortland-Sparks; Salome Blackwood; Winifred Hill; Woman in snow | Jacqueline Antaramian | Understudy/Swing |
+| Ariel | Mary Schmidtberger | Understudy/Swing |
+| Claire; Salome Blackwood | Jody Gelb | Understudy/Swing |
+| Duncan Hyde-Berk; Guy Halperin; Henry Dennett; Leibowitz; Maurice Montesor | Ross Bickell | Understudy/Swing |
+| Guy Halperin; Henry Dennett | Tom Riis Farrell | Understudy/Swing |
+| Miranda Cortland-Sparks; Woman in snow | Ilana Levine | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -333,12 +519,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Jones |
+| Fight Staging | Gregg Hoffman |
 | director | Richard Jones |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Les Dickert |
+| Assistant Sound Designer | Michael Creason |
+| Associate Scenic Designer | Patrick Fahey |
+| Costume Design | Giles Cadle |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | Giles Cadle |
+| Sound Design | John Gromada |
+| Wig Design | Rick Echols |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Giles Cadle |
 | sound designer | John Gromada |
@@ -347,6 +543,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Jay Binder |
+| Company Manager | Mary Miller |
+| Executive Producer | Dodger Management Group, Matt Olin |
+| General Manager | Robert C Strickstein |
+| General Press Representative | Aperture Public Relations |
+| Marketing | Dodger Marketing |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Susanne Tighe |
+| Producer | American Conservatory Theatre, Lauren Mitchell, The John F. Kennedy Center for the Performing Arts, The+Dodgers |
 | casting | Jay Binder |
 | company manager | Mary Miller |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -360,6 +565,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Harker |
+| Stage Manager | Heather Cousens |
 | production stage manager | James Harker |
 | stage manager | Heather Cousens |
 
@@ -371,6 +578,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Joan Marcus |
+| Playwright | David Hirson |
+| Technical Supervisor | Unitech II, Corp |
 | playwright | David Hirson |
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -412,14 +622,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

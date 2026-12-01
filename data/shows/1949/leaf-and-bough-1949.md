@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1949-01-21"
       end: "1949-01-22"
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bert Warren"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,12 +129,27 @@ people:
       role: "director (staging)"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Staging"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
     - department: "design"
       role: "scenic designer"
       name: "Carl Kent"
       person_id: "14318"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carl Kent"
+      person_id: "14318"
   producers:
     - role: "producer"
+      name: "Charles P Heidt"
+      person_id: "16814"
+    - role: "Producer"
       name: "Charles P Heidt"
       person_id: "16814"
   crew: []
@@ -187,7 +209,7 @@ sources:
 
 # Leaf and Bough
 
-*Original play · opened 21 January 1949 at the Cort Theatre (Broadway), New York*
+*Original play · opened 21 January 1949 at the Cort Theatre, New York*
 
 ## Run
 
@@ -195,11 +217,12 @@ sources:
 | --- | --- |
 | Opened | 1949-01-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-01-22 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -211,6 +234,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Attie Warren | Louise Buckley |
+| Bert Warren | Anthony Ross |
 | Bert Warren | Anthony Ross |
 | Dr. Vincent Cullen | Tom McElhany |
 | Frederick Campbell | David White |
@@ -229,6 +253,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,18 +265,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Rouben Mamoulian |
 | director (staging) | Rouben Mamoulian |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Rouben Mamoulian |
+| Scenic Design | Carl Kent |
 | scenic designer | Carl Kent |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles P Heidt |
 | producer | Charles P Heidt |
 
 ## Stage Crew
@@ -263,6 +295,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph Hayes |
 | playwright | Joseph Hayes |
 
 ## Box Office

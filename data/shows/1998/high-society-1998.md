@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-03-31"
   opening: "1998-04-27"
   closing: "1998-08-30"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1998-04-27"
       end: "1998-08-30"
@@ -191,7 +191,74 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "C. K. Dexter Haven"
+      performer: "Daniel McDonald"
+      person_id: "21004"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tracy Samantha Lord"
+      performer: "Stacey Logan"
+      person_id: "100742"
+      covers: null
+      start: null
+      end: null
+    - character: "C. K. Dexter Haven; George Kittredge; Mike Connor"
+      performer: "Richard Muenz"
+      person_id: "92996"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Vince Pesce"
+      person_id: "107385"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Tracy Samantha Lord"
+      performer: "Sarah Solie"
+      person_id: "98803"
+      covers: null
+      start: null
+      end: null
+    - character: "Liz Imbrie; Margaret Lord"
+      performer: "Dorothy Stanley"
+      person_id: "25408"
+      covers: null
+      start: null
+      end: null
+    - character: "Liz Imbrie; Margaret Lord"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      covers: null
+      start: null
+      end: null
+    - character: "Dinah Lord"
+      performer: "Holiday Segal"
+      person_id: "47119"
+      covers: null
+      start: null
+      end: null
+    - character: "Seth Lord; Uncle Willie"
+      performer: "William Ryall"
+      person_id: "111426"
+      covers: null
+      start: null
+      end: null
+    - character: "Seth Lord; Uncle Willie"
+      performer: "Barry Finkel"
+      person_id: "8530"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike Connor"
+      performer: "Jeff Skowron"
+      person_id: "54226"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -215,6 +282,30 @@ people:
       role: "orchestrator"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "2nd Assistant Conductor"
+      name: "Thad Wheeler"
+      person_id: "103634"
+    - department: "music"
+      role: "Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Glen Kelly"
+      person_id: "40925"
     - department: "direction"
       role: "assistant director"
       name: "Anders Cato"
@@ -235,6 +326,22 @@ people:
       role: "associate choreographer"
       name: "Marcia Milgrom Dodge"
       person_id: "72177"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Renshaw"
+      person_id: "18141"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lar Lubovitch"
+      person_id: "64610"
+    - department: "direction"
+      role: "Associate Musical Staging"
+      name: "Marcia Milgrom Dodge"
+      person_id: "72177"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Anders Cato"
+      person_id: "4501"
     - department: "design"
       role: "assistant to the scenic designer"
       name: "Andrew Sachs"
@@ -283,6 +390,74 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Myung Hee Cho"
+      person_id: "83236"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Chad McArver"
+      person_id: "15773"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ann Keehbauch"
+      person_id: "pbp-annkeehbauch"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Russell Parkman"
+      person_id: "pbp-russellparkman"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Michael V Sims"
+      person_id: "79251"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mikiko Uesugi"
+      person_id: "79671"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jan Finnell"
+      person_id: "pbp-janfinnell"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Les Dickert"
+      person_id: "66600"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -296,11 +471,47 @@ people:
     - role: "associate producer"
       name: "Kevin C Whitman"
       person_id: "63604"
+    - role: "Producer"
+      name: "Lauren Mitchell"
+      person_id: "65083"
+    - role: "Producer"
+      name: "Robert Gailus"
+      person_id: "pbp-robertgailus"
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Producer"
+      name: "Richard Samson"
+      person_id: "pbp-richardsamson"
+    - role: "Producer"
+      name: "Endemol Theatre Productions"
+      person_id: "pbp-endemoltheatreproductions"
+    - role: "Dodger Endemol Theatricals Lead Producer"
+      name: "Matt Olin"
+      person_id: "pbp-mattolin"
+    - role: "Producer"
+      name: "Bill Haber"
+      person_id: "11140"
+    - role: "Associate Producer"
+      name: "Kevin C Whitman"
+      person_id: "63604"
+    - role: "Original Producer"
+      name: "American Conservatory Theatre"
+      person_id: "pbp-americanconservatorytheatre"
   crew:
     - role: "stage manager"
       name: "Rolt Smith"
       person_id: "95559"
     - role: "assistant stage manager"
+      name: "Tamlyn Freund"
+      person_id: "103013"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Rolt Smith"
+      person_id: "95559"
+    - role: "Assistant Stage Manager"
       name: "Tamlyn Freund"
       person_id: "103013"
   orchestra:
@@ -351,6 +562,66 @@ people:
     - instrument: "percussion"
       performer: "Thad Wheeler"
       person_id: "103634"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Nicholas Archer"
+      person_id: "84531"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Thad Wheeler"
+      person_id: "103634"
+      chair: null
+    - instrument: "Violin"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
+      chair: null
+    - instrument: "Cello"
+      performer: "Clay C Ruede"
+      person_id: "18892"
+      chair: null
+    - instrument: "Drums"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "Guitar/Banjo"
+      performer: "Andrew Schwartz"
+      person_id: "4794"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
+    - instrument: "Solo French Horn"
+      performer: "Ronald Sell"
+      person_id: "95810"
+      chair: null
+    - instrument: "Solo Trombone"
+      performer: "Jim Pugh"
+      person_id: "55539"
+      chair: null
+    - instrument: "Solo Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "String Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Violin 2"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Woodwind 1"
+      performer: "Scott Shachter"
+      person_id: "99058"
+      chair: null
+    - instrument: "Woodwind 2"
+      performer: "Dennis Anderson"
+      person_id: "22995"
       chair: null
   replacements: []
 box_office:
@@ -521,11 +792,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -551,7 +820,7 @@ sources:
 
 # High Society
 
-*Original musical · opened 27 April 1998 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 27 April 1998 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -563,12 +832,13 @@ The musical premiered in San Francisco in late 1997, transferred to Broadway in 
 | Field | Value |
 | --- | --- |
 | Opened | 1998-04-27 |
-| Previewed from | — |
+| Previewed from | 1998-03-31 |
+| Previews | unknown |
 | Closed | 1998-08-30 |
 | Performances | 144 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -580,6 +850,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arthur | Glenn Turner |
+| C. K. Dexter Haven | Daniel McDonald |
 | C.K. Dexter Haven | Daniel McDonald |
 | Chester | Barry Finkel |
 | Dinah Lord | Holiday Segal |
@@ -607,12 +878,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| C. K. Dexter Haven; George Kittredge; Mike Connor | Richard Muenz | Understudy/Swing |
+| Dinah Lord | Holiday Segal | Understudy/Swing |
+| Liz Imbrie; Margaret Lord | Dorothy Stanley | Understudy/Swing |
+| Liz Imbrie; Margaret Lord | Jennifer Smith | Understudy/Swing |
+| Mike Connor | Jeff Skowron | Understudy/Swing |
+| Seth Lord; Uncle Willie | William Ryall | Understudy/Swing |
+| Seth Lord; Uncle Willie | Barry Finkel | Understudy/Swing |
+| Swing | Vince Pesce | Understudy/Swing |
+| Swing; Tracy Samantha Lord | Sarah Solie | Understudy/Swing |
+| Tracy Samantha Lord | Stacey Logan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| 2nd Assistant Conductor | Thad Wheeler |
+| Associate Conductor | Nicholas Archer |
+| Conductor | Paul Gemignani |
+| Dance Music Arrangements | Glen Kelly |
+| Musical Director | Paul Gemignani |
+| Orchestrations | William David Brohn |
 | associate conductor | Nicholas Archer |
 | conductor | Paul Gemignani |
 | dance music arranger | Glen Kelly |
@@ -623,6 +915,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Anders Cato |
+| Associate Musical Staging | Marcia Milgrom Dodge |
+| Choreographer | Lar Lubovitch |
+| Director | Christopher Renshaw |
 | assistant director | Anders Cato |
 | assistant to the director | Jules Ochoa |
 | associate choreographer | Marcia Milgrom Dodge |
@@ -633,6 +929,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jan Finnell, MaryAnn D Smith |
+| Assistant Lighting Design | Les Dickert |
+| Assistant Scenic Design | Ann Keehbauch, Emily Beck, Michael V Sims, Mikiko Uesugi, Russell Parkman |
+| Associate Lighting Design | Chad McArver |
+| Associate Scenic Design | Myung Hee Cho |
+| Associate Sound Design | Kai Harada |
+| Costume Design | Jane Greenwood |
+| Hair Design | Paul Huntley |
+| Lighting Design | Howell Binkley |
+| Make-up Design | Angelina Avallone |
+| Sound Design | Tony Meola |
+| Wig Design | Paul Huntley |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | Les Dickert |
 | assistant scenic designer | Mikiko Uesugi |
@@ -650,6 +958,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Thia Calloway |
+| Associate Producer | Kevin C Whitman |
+| Casting | Jay Binder |
+| Company Manager | Kimberly Kelley |
+| Dodger Endemol Theatricals Lead Producer | Matt Olin |
+| General Manager | Florie Seery, Stuart Thompson |
+| General Press Representative | Aperture Public Relations |
+| Marketing Consultant | Margery Singer |
+| Original Producer | American Conservatory Theatre |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Jim Sapp, Susanne Tighe |
+| Producer | Bill Haber, Endemol Theatre Productions, Hal Luftig, Lauren Mitchell, Richard Samson, Robert Gailus |
 | assistant company manager | Thia Calloway |
 | associate general manager | Florie Seery |
 | associate producer | Kevin C Whitman |
@@ -667,6 +987,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tamlyn Freund |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Rolt Smith |
 | assistant stage manager | Tamlyn Freund |
 | stage manager | Rolt Smith |
 
@@ -674,6 +997,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Clay C Ruede |
+| Drums | Paul Pizzuti |
+| Guitar/Banjo | Andrew Schwartz |
+| Keyboard 1 | Nicholas Archer |
+| Keyboard 2 | Paul Ford |
+| Percussion | Thad Wheeler |
+| Solo French Horn | Ronald Sell |
+| Solo Trombone | Jim Pugh |
+| Solo Trumpet | Robert Millikan |
+| String Bass | Peter Donovan |
+| Viola | Richard Brice |
+| Violin | Suzanne Ornstein |
+| Violin 2 | Martin Agee |
+| Woodwind 1 | Scott Shachter |
+| Woodwind 2 | Dennis Anderson |
 | cello | Clay C Ruede |
 | drums | Paul Pizzuti |
 | guitar / banjo | Andy Schwartz |
@@ -691,6 +1029,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Susan Birkenhead |
+| Also based on the motion picture "High Society" | Turner Entertainment Co |
+| Based on the play "The Philadelphia Story" | Philip Barry |
+| Book | Arthur Kopit |
+| Concert Master | Suzanne Ornstein |
+| Dance Captain | Vince Pesce |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Music Contractor | Ronald Sell |
+| Photographer | Joan Marcus |
+| Playwright | Philip Barry |
+| Production Supervisor | Steven Zweigbaum |
+| Rehearsal Pianist | Glen Kelly, Paul Ford |
+| Set Design | Loy Arcenas |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan |
+| Text and Dialect Coach | Robert Neff Williams |
 | bookwriter | Arthur Kopit |
 | concert master | Suzanne Ornstein |
 | dance captain | Vince Pesce |
@@ -743,12 +1097,9 @@ In the morning, Tracy realizes that she was in the pool with Mike and, her memor
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -184,6 +184,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pedagogus"
+      performer: "J Apostolides"
+      person_id: "49253"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -196,12 +203,24 @@ people:
       role: "musical director"
       name: "George Lykoudis"
       person_id: "39057"
+    - department: "music"
+      role: "Musical Director"
+      name: "George Lykoudis"
+      person_id: "39057"
     - department: "direction"
       role: "director (staging)"
       name: "Dimitri Rondiris"
       person_id: "23590"
     - department: "direction"
       role: "choreographer"
+      name: "Loukia Sakellariou"
+      person_id: "69673"
+    - department: "direction"
+      role: "Staging"
+      name: "Dimitri Rondiris"
+      person_id: "23590"
+    - department: "direction"
+      role: "Choreographer"
       name: "Loukia Sakellariou"
       person_id: "69673"
     - department: "design"
@@ -212,10 +231,24 @@ people:
       role: "scenic designer"
       name: "C Clonis"
       person_id: "13705"
+    - department: "design"
+      role: "Scenic Design"
+      name: "C Clonis"
+      person_id: "13705"
+    - department: "design"
+      role: "Costume Design"
+      name: "Antonios Phocas"
+      person_id: "6385"
   producers:
     - role: "producer"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - role: "Producer"
+      name: "National Theatre of Greece"
+      person_id: "pbp-nationaltheatreofgreece"
   crew: []
   orchestra: []
   replacements: []
@@ -281,6 +314,7 @@ sources:
 | --- | --- |
 | Opened | 1952-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-12-16 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -317,6 +351,7 @@ No pre-Broadway engagement recorded.
 | Electra | Katina Paxinou |
 | Orestes | Thamos Cotsopoulos |
 | Paedagogus | J Apostolides |
+| Pedagogus | J Apostolides |
 | Pylades | Al Deliyannis |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -325,10 +360,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | George Lykoudis |
 | composer | Dimitri Mitropoulos |
 | musical director | George Lykoudis |
 
@@ -336,6 +376,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Loukia Sakellariou |
+| Staging | Dimitri Rondiris |
 | choreographer | Loukia Sakellariou |
 | director (staging) | Dimitri Rondiris |
 
@@ -343,6 +385,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Antonios Phocas |
+| Scenic Design | C Clonis |
 | costume designer | Antonios Phocas |
 | scenic designer | C Clonis |
 
@@ -350,6 +394,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Guthrie McClintic, National Theatre of Greece |
 | producer | Guthrie McClintic |
 
 ## Stage Crew
@@ -364,6 +409,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Chorus | C Capitsinea, R Michalopoulou |
+| Music | Dimitri Mitropoulos |
+| Translator | J. Gryparis |
+| Writer | Sophocles |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Anthony Brady Farrell |
 

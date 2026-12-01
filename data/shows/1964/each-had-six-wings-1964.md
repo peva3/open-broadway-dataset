@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gittel Klinger"
+      performer: "Bat-Ami"
+      person_id: "pbp-batami"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mitelman's Mother [Alternate]"
+      performer: "Hanelle Hendler"
+      person_id: "43038"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +157,16 @@ people:
       role: "director"
       name: "Avraham Ninio"
       person_id: "7859"
+    - department: "direction"
+      role: "Director"
+      name: "Avraham Ninio"
+      person_id: "7859"
     - department: "design"
       role: "scenic designer"
+      name: "Yossel Bergner"
+      person_id: "112318"
+    - department: "design"
+      role: "Scenic Design"
       name: "Yossel Bergner"
       person_id: "112318"
   producers:
@@ -154,6 +176,12 @@ people:
     - role: "producer"
       name: "Little Theater Inc"
       person_id: "68111"
+    - role: "Producer"
+      name: "Little Theater Inc"
+      person_id: "68111"
+    - role: "Original Producer"
+      name: "The National Theatre of Israel"
+      person_id: "pbp-thenationaltheatreofisrael"
   crew: []
   orchestra: []
   replacements: []
@@ -219,6 +247,7 @@ sources:
 | --- | --- |
 | Opened | 1964-03-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-03-22 |
 | Performances | 14 |
 | Intermissions | 0 |
@@ -237,6 +266,7 @@ No pre-Broadway engagement recorded.
 | Aya | Ada Tal |
 | Dr. Stern | Nachum Buchman |
 | Gittel Klinger | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Gittel Klinger | Bat-Ami |
 | Glick | Haim Amitai |
 | Hersheler | Itzchak Bareket |
 | Mania | Judith Kronenfeld |
@@ -244,6 +274,7 @@ No pre-Broadway engagement recorded.
 | Mitelman | Israel Rubinczyk |
 | Mitelman's Mother | Hanelle Hendler |
 | Mitelman's Mother | Niura Shein |
+| Mitelman's Mother [Alternate] | Hanelle Hendler |
 | Morris | Avraham Ninio |
 | Noah Klinger | Shmuel Rodensky |
 | Rakefet | Eva Lion |
@@ -256,6 +287,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -264,18 +299,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Avraham Ninio |
 | director | Avraham Ninio |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Yossel Bergner |
 | scenic designer | Yossel Bergner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Benjamin Rothman |
+| Original Producer | The National Theatre of Israel |
+| Press Representative | David Lipsky, Lawrence Witchel |
+| Producer | Little Theater Inc |
 | producer | Little Theater Inc |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -291,6 +332,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hanoch Bartov |
 | playwright | Hanoch Bartov |
 
 ## Box Office

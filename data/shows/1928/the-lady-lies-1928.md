@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-26"
-  closing: null
+  closing: "1928-12-15"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1928-11-26"
-      end: null
+      end: "1928-12-15"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tyler"
+      performer: "Robert Barrat"
+      person_id: "93742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amelia Tuttle"
+      performer: "Cordelia MacDonald"
+      person_id: "19728"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +150,21 @@ people:
       role: "director (staging)"
       name: "David Burton"
       person_id: "21577"
+    - department: "direction"
+      role: "Staging"
+      name: "David Burton"
+      person_id: "21577"
   producers:
     - role: "producer"
+      name: "Joseph Santley"
+      person_id: "59992"
+    - role: "Producer"
+      name: "Theodore Barter"
+      person_id: "pbp-theodorebarter"
+    - role: "Producer"
+      name: "John McGowan"
+      person_id: "pbp-johnmcgowan"
+    - role: "Producer"
       name: "Joseph Santley"
       person_id: "59992"
   crew: []
@@ -176,7 +203,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +232,13 @@ sources:
 | --- | --- |
 | Opened | 1928-11-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-12-15 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -222,6 +249,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alex Huntington | Henry Wadsworth |
+| Amelia Tuttle | Cordelia MacDonald |
 | Amelia Tuttle | Cordelia McDonald |
 | Ann Gardner | Anita Damrosch |
 | Berenice Tuttle | Cara Gould |
@@ -234,6 +262,7 @@ No pre-Broadway engagement recorded.
 | Maid | Olive Burgoyne |
 | Robert Rossiter | William Boyd |
 | Thomas | Harry Lillford |
+| Tyler | Robert Barrat |
 | Tyler | Robert Barratt |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -241,6 +270,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -250,6 +283,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | David Burton |
 | director (staging) | David Burton |
 
 ## Design
@@ -260,6 +294,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John McGowan, Joseph Santley, Theodore Barter |
 | producer | Joseph Santley |
 
 ## Stage Crew
@@ -274,6 +309,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Meehan |
 | playwright | John Meehan |
 
 ## Box Office
@@ -294,7 +330,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

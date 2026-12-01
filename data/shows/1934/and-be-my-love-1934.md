@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-01-18"
-  closing: null
+  closing: "1934-01-31"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1934-01-18"
-      end: null
+      end: "1934-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Florence"
+      performer: "Hancey Castle"
+      person_id: "43035"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,12 +115,26 @@ people:
       role: "director (staging)"
       name: "Maurice Colbourne"
       person_id: "77121"
+    - department: "direction"
+      role: "Staging"
+      name: "Maurice Colbourne"
+      person_id: "77121"
     - department: "design"
       role: "scenic designer"
       name: "David Homan"
       person_id: "21856"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Homan"
+      person_id: "21856"
   producers:
     - role: "producer"
+      name: "Barry Jones"
+      person_id: "8546"
+    - role: "Producer"
+      name: "Maurice Colbourne"
+      person_id: "77121"
+    - role: "Producer"
       name: "Barry Jones"
       person_id: "8546"
   crew: []
@@ -152,7 +173,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -182,12 +202,13 @@ sources:
 | --- | --- |
 | Opened | 1934-01-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-01-31 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -199,6 +220,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | David | Fred Forrest |
 | Elsa Frost | Reneé Gadd |
+| Florence | Hancey Castle |
 | Florence | Hancy Castle |
 | George Barlow | Ronald Simpson |
 | Jane Barlow | Lily Cahill |
@@ -214,6 +236,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -222,18 +248,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Maurice Colbourne |
 | director (staging) | Maurice Colbourne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | David Homan |
 | scenic designer | David Homan |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Barry Jones, Maurice Colbourne |
 | producer | Barry Jones |
 
 ## Stage Crew
@@ -248,6 +277,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Houseman, Lewis Galantiere |
 | playwright | John Houseman |
 
 ## Box Office
@@ -268,7 +298,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

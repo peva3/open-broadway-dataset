@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-10-07"
   opening: "1964-10-13"
   closing: "1964-11-28"
 counts:
-  previews: null
+  previews: 6
   performances: 55
   intermissions: 0
 runtime_minutes: null
@@ -191,7 +191,87 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Johann Wilhelm Mobius"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Doctor"
+      performer: "Alexander Reed"
+      person_id: "2687"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Adolf-Friedrich; Jorg-Lukas; Wilfried-Kaspar"
+      performer: "Mark Belsky"
+      person_id: "74578"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernst Heinrich Ernesti (Einstein)"
+      performer: "Roberts Blossom"
+      person_id: "95107"
+      covers: null
+      start: null
+      end: null
+    - character: "Monika Stettler"
+      performer: "Susan Carr"
+      person_id: "102051"
+      covers: null
+      start: null
+      end: null
+    - character: "Herbert George Beutler (Newton)"
+      performer: "Rod Colbin"
+      person_id: "95254"
+      covers: null
+      start: null
+      end: null
+    - character: "Police Inspector Richard Voss"
+      performer: "Frank Daly"
+      person_id: "35352"
+      covers: null
+      start: null
+      end: null
+    - character: "Blocher; Guhl; Uwe Sievers"
+      performer: "John Dutra"
+      person_id: "57333"
+      covers: null
+      start: null
+      end: null
+    - character: "Johann Wilhelm Mobius"
+      performer: "David Ford"
+      person_id: "21736"
+      covers: null
+      start: null
+      end: null
+    - character: "Oskar Rose"
+      performer: "Alexander Reed"
+      person_id: "2687"
+      covers: null
+      start: null
+      end: null
+    - character: "Fraulein Doktor Mathilde von Zahnd"
+      performer: "Doris Rich"
+      person_id: "24744"
+      covers: null
+      start: null
+      end: null
+    - character: "Frau Lina Rose; Marta Boll"
+      performer: "Patricia Ripley"
+      person_id: "87102"
+      covers: null
+      start: null
+      end: null
+    - character: "Police Doctor"
+      performer: "Jack Woods"
+      person_id: "50765"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -199,10 +279,30 @@ people:
       role: "director"
       name: "Peter Brook"
       person_id: "89048"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Brook"
+      person_id: "89048"
     - department: "design"
       role: "lighting designer"
       name: "John Bury"
       person_id: "57003"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sound Associates, Inc."
+      person_id: "pbp-soundassociatesinc"
   producers:
     - role: "producer (by arrangement with)"
       name: "Robert Whitehead"
@@ -210,6 +310,12 @@ people:
     - role: "producer"
       name: "Inc. Stevens Productions"
       person_id: "101736"
+    - role: "Producer"
+      name: "Allen-Hodgdon, Inc."
+      person_id: "pbp-allenhodgdoninc"
+    - role: "Producer"
+      name: "Stevens Productions, Inc."
+      person_id: "pbp-stevensproductionsinc"
   crew:
     - role: "stage manager"
       name: "Jack Woods"
@@ -217,6 +323,12 @@ people:
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "Production Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
+    - role: "Stage Manager"
+      name: "Jack Woods"
+      person_id: "50765"
   orchestra: []
   replacements: []
 box_office:
@@ -248,11 +360,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -287,7 +396,8 @@ The play was first performed in Zürich in 1962 and published the same year by t
 | Field | Value |
 | --- | --- |
 | Opened | 1964-10-13 |
-| Previewed from | — |
+| Previewed from | 1964-10-07 |
+| Previews | 6 |
 | Closed | 1964-11-28 |
 | Performances | 55 |
 | Intermissions | 0 |
@@ -311,6 +421,7 @@ No pre-Broadway engagement recorded.
 | Fraulein Doktor Mathilde von Zahnd | Jessica Tandy |
 | Guhl | Frank Daly |
 | Herbert George Beutler (Newton) | Hume Cronyn |
+| Johann Wilhelm Mobius | Robert Shaw |
 | Johann Wilhelm Mobius | "ii" Robert Shaw |
 | Jorg-Lukas | Doug Chapin |
 | Marta Boll | Doris Rich |
@@ -321,6 +432,7 @@ No pre-Broadway engagement recorded.
 | Murillo | Leonard Parker |
 | Oskar Rose | David Ford |
 | Police Doctor | Alex Reed |
+| Police Doctor | Alexander Reed |
 | Police Inspector Richard Voss | Roberts Blossom |
 | Policeman | Drew Eliot |
 | Policeman | John Dutra |
@@ -331,7 +443,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adolf-Friedrich; Jorg-Lukas; Wilfried-Kaspar | Mark Belsky | Understudy/Swing |
+| Blocher; Guhl; Uwe Sievers | John Dutra | Understudy/Swing |
+| Ernst Heinrich Ernesti (Einstein) | Roberts Blossom | Understudy/Swing |
+| Frau Lina Rose; Marta Boll | Patricia Ripley | Understudy/Swing |
+| Fraulein Doktor Mathilde von Zahnd | Doris Rich | Understudy/Swing |
+| Herbert George Beutler (Newton) | Rod Colbin | Understudy/Swing |
+| Johann Wilhelm Mobius | David Ford | Understudy/Swing |
+| Monika Stettler | Susan Carr | Understudy/Swing |
+| Oskar Rose | Alexander Reed | Understudy/Swing |
+| Police Doctor | Jack Woods | Understudy/Swing |
+| Police Inspector Richard Voss | Frank Daly | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -341,18 +469,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Brook |
 | director | Peter Brook |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Bury |
+| Lighting Design | John Bury |
+| Scenic Design | John Bury |
+| Sound Design | Sound Associates, Inc. |
 | lighting designer | John Bury |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs |
+| Casting | Terry Fay |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Martin Beck Theatre General Manager | Louis A Lotito |
+| Producer | Allen-Hodgdon, Inc., Stevens Productions, Inc. |
 | advertising | Hy Jacobs |
 | casting | Terry Fay |
 | general press representative | Lee Solters |
@@ -363,6 +501,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Paul Foley |
+| Stage Manager | Jack Woods |
 | production stage manager | Paul A Foley |
 | stage manager | Jack Woods |
 
@@ -374,6 +514,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | James Kirkup |
+| Produced by arrangement with | Robert Whitehead |
+| Writer | Friedrich Duerrenmatt |
 | assistant to mr. allen | Stephanie Sills |
 | playwright | Friedrich Duerrenmatt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -405,15 +548,13 @@ The two spies first threaten each other and then, each of the two attempts to co
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

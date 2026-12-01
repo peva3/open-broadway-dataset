@@ -359,6 +359,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Edith; Ensemble"
+      performer: "Edith Laumer"
+      person_id: "27118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mitzi; Ensemble"
+      performer: "Mitzi Perry"
+      person_id: "81240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Renee; Ensemble"
+      performer: "Renee Russell"
+      person_id: "92227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tapps"
+      performer: "George Tapps"
+      person_id: "39468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth; Ensemble"
+      performer: "Janice Wallace"
+      person_id: "53008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus Wagner"
+      performer: "Jesse White"
+      person_id: "55135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Helene and her Violin"
+      person_id: "pbp-heleneandherviolin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marilyn Johnson"
+      person_id: "pbp-marilynjohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -379,6 +435,26 @@ people:
       role: "musical director"
       name: "Harry S Levant"
       person_id: "44364"
+    - department: "music"
+      role: "Composer"
+      name: "Irma Hollander"
+      person_id: "pbp-irmahollander"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harry S Levant"
+      person_id: "44364"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Music Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "H Clay Warnick"
+      person_id: "42547"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar MacGregor"
@@ -391,6 +467,22 @@ people:
       role: "assistant choreographer"
       name: "Henry LeTang"
       person_id: "46233"
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Choreography"
+      name: "Felicia Sorel"
+      person_id: "33588"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Henry LeTang"
+      person_id: "46233"
+    - department: "direction"
+      role: "Choreography Supervisor"
+      name: "Loretta Jefferson"
+      person_id: "68595"
     - department: "design"
       role: "lighting designer"
       name: "Al Alloy"
@@ -403,13 +495,32 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Albert Alloy"
+      person_id: "1997"
   producers:
     - role: "producer"
       name: "Irving Caesar"
       person_id: "48728"
+    - role: "Producer"
+      name: "Irving Caesar"
+      person_id: "48728"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Anne Middleton"
+      person_id: "5880"
+      character: "Ensemble"
 box_office:
   source: null
   first_week: null
@@ -472,6 +583,7 @@ sources:
 | --- | --- |
 | Opened | 1943-09-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-10-16 |
 | Performances | 45 |
 | Intermissions | 1 |
@@ -490,6 +602,7 @@ No pre-Broadway engagement recorded.
 | Barney Short | Willie Howard |
 | Byron Burns | Eric Brotherson |
 | Daphne Drew | Ethel Shutta |
+| Edith; Ensemble | Edith Laumer |
 | Ensemble | Betty Burns |
 | Ensemble | Betty Leighton |
 | Ensemble | Virginia Stevens |
@@ -517,12 +630,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Renee Russell |
 | Ensemble | Richard Andre |
 | Ensemble | Robin Marlowe |
+| Ensemble | Marilyn Johnson |
 | Gordon | Gordon Gifford |
+| Gus Wagner | Jesse White |
 | Gus Wagner | "ii" Jesse White |
 | Jean | Nanette Fabray |
 | Lulu | Sherle North |
+| Mitzi; Ensemble | Mitzi Perry |
 | Playwright | William Nunn |
+| Renee; Ensemble | Renee Russell |
 | Ruth | Janice Wallace |
+| Ruth; Ensemble | Janice Wallace |
 | Specialty | The Harmoneers |
 | Specialty | Crandall Sisters |
 | Specialty | Della Lorrie |
@@ -532,6 +650,8 @@ No pre-Broadway engagement recorded.
 | Specialty | Marlynn Arden |
 | Specialty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Specialty | Monica Boyer |
+| Specialty | Helene and her Violin |
+| Tapps | George Tapps |
 | Tapps | Georgie Tapps |
 | Walters | David Burns |
 
@@ -541,10 +661,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Anne Middleton | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Irma Hollander |
+| Music Orchestration | Hans Spialek, Ted Royal |
+| Musical Director | Harry S Levant |
+| Vocal Arrangements | H Clay Warnick |
 | lyricist | Gerald Marks |
 | musical director | Harry S Levant |
 | orchestrator | Hans Spialek |
@@ -554,6 +684,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Henry LeTang |
+| Choreography | Felicia Sorel |
+| Choreography Supervisor | Loretta Jefferson |
+| Staging | Edgar MacGregor |
 | assistant choreographer | Henry LeTang |
 | choreographer | Felicia Sorel |
 | director (staging) | Edgar MacGregor |
@@ -562,6 +696,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Albert Alloy |
+| Scenic Design | Albert R Johnson |
 | costume designer | Lucinda Ballard |
 | lighting designer | Al Alloy |
 | scenic designer | Albert R Johnson |
@@ -570,6 +707,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Irving Caesar |
 | producer | Irving Caesar |
 
 ## Stage Crew
@@ -582,7 +720,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Charles Gottesfeld, Irving Caesar |
+| Lyrics | Gerald Marks, Irving Caesar, Samuel M Lerner |
+| Music | Gerald Marks, Irving Caesar, Samuel M Lerner |
 
 ## Box Office
 

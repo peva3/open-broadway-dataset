@@ -13,7 +13,7 @@ dates:
   opening: "1981-06-23"
   closing: "1981-07-20"
 counts:
-  previews: null
+  previews: 4
   performances: 28
   intermissions: 1
 runtime_minutes: null
@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "\"Patrick\" The All American Stripper"
+      person_id: "pbp-patricktheallamericanstripper"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -189,6 +196,10 @@ people:
       role: "composer/lyricist"
       name: "Sonny Lester"
       person_id: "100563"
+    - department: "music"
+      role: "Conductor"
+      name: "Richard De Mone"
+      person_id: "92648"
     - department: "direction"
       role: "director"
       name: "Ann Corio"
@@ -201,8 +212,24 @@ people:
       role: "choreographer"
       name: "Fred Albee"
       person_id: "36284"
+    - department: "direction"
+      role: "Supervisor and Director of Entire Production"
+      name: "Ann Corio"
+      person_id: "5227"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Fred Albee"
+      person_id: "36284"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Frank Chorman"
+      person_id: "35301"
     - department: "design"
       role: "costume designer"
+      name: "Rex Huntington"
+      person_id: "92324"
+    - department: "design"
+      role: "Costume Design"
       name: "Rex Huntington"
       person_id: "92324"
   producers:
@@ -215,6 +242,15 @@ people:
     - role: "producer"
       name: "Ltd. Mpi Productions"
       person_id: "70897"
+    - role: "Producer"
+      name: "MPI Productions, Ltd."
+      person_id: "pbp-mpiproductionsltd"
+    - role: "Co-Producer"
+      name: "Jeff Satkin, Inc."
+      person_id: "pbp-jeffsatkininc"
+    - role: "Associate Producer"
+      name: "Glenn Myles"
+      person_id: "40984"
   crew:
     - role: "assistant stage manager"
       name: "Cathy Lynn Sonneborn"
@@ -222,6 +258,12 @@ people:
     - role: "production stage manager"
       name: "Peter H Russell"
       person_id: "89199"
+    - role: "Production Stage Manager"
+      name: "Peter H Russell"
+      person_id: "89199"
+    - role: "Assistant Stage Manager"
+      name: "Cathy Lynn Sonneborn"
+      person_id: "15522"
   orchestra: []
   replacements: []
 box_office:
@@ -285,6 +327,7 @@ sources:
 | --- | --- |
 | Opened | 1981-06-23 |
 | Previewed from | — |
+| Previews | 4 |
 | Closed | 1981-07-20 |
 | Performances | 28 |
 | Intermissions | 1 |
@@ -321,6 +364,7 @@ No pre-Broadway engagement recorded.
 | Performer | Marilyn Simon |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Phil Ford |
+| Performer | "Patrick" The All American Stripper |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -328,10 +372,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Richard De Mone |
 | composer/lyricist | Sonny Lester |
 | conductor | Richard De Mone |
 
@@ -339,6 +388,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Fred Albee |
+| Supervisor and Director of Entire Production | Ann Corio |
+| Technical Director | Frank Chorman |
 | choreographer | Fred Albee |
 | director | Ann Corio |
 | technical director | Frank Chorman |
@@ -347,12 +399,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rex Huntington |
 | costume designer | Rex Huntington |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Great Scott Advertising |
+| Associate Producer | Glenn Myles |
+| Co-Producer | Jeff Satkin, Inc. |
+| General Manager | Michael P Iannucci |
+| Press Representative | Lenny Traube, Max Eisen |
+| Producer | MPI Productions, Ltd. |
 | advertising | Great Scott Advertising |
 | associate producer | Glenn Myles |
 | co-producer | Inc. Jeff Satkin |
@@ -364,6 +423,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Cathy Lynn Sonneborn |
+| Production Stage Manager | Peter H Russell |
 | assistant stage manager | Cathy Lynn Sonneborn |
 | production stage manager | Peter H Russell |
 
@@ -375,6 +436,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| A Musical Satire Based on Recollections of | Ann Corio |
 | conceiver | Joe Dimona |
 | source material (based on material) | Ann Corio |
 | theatre owner / operator | Orator Theatre Productions |

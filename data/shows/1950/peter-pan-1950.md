@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1950-04-24"
       end: "1951-01-27"
@@ -268,7 +268,125 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "James Hook; Mr. Darling"
+      performer: "Boris Karloff"
+      person_id: "12486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Pan"
+      performer: "Jean Arthur"
+      person_id: "53420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wendy Moira Angela Darling"
+      performer: "Marcia Henderson"
+      person_id: "72155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jackson Perkins"
+      person_id: "50855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smee"
+      performer: "Joe E Marks"
+      person_id: "56309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alf Mason; Indian"
+      performer: "Kenneth Davis"
+      person_id: "63327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liza; Tiger Lilly"
+      performer: "Gloria Patrice"
+      person_id: "41124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flash McCready; Indian"
+      performer: "Jay Riley"
+      person_id: "53344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nana; The Crocodile"
+      performer: "Norman Shelley"
+      person_id: "85493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canary Robb; Indian"
+      performer: "William Sumner"
+      person_id: "111558"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Wendy Moira Angela Darling"
+      performer: "Stephanie Augustine"
+      person_id: "101117"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Pan"
+      performer: "Barbara Baxley"
+      person_id: "8128"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Darling"
+      performer: "Vincent Beck"
+      person_id: "107392"
+      covers: null
+      start: null
+      end: null
+    - character: "Mermaid; Tiger Lilly"
+      performer: "Lucy Hillary"
+      person_id: "70024"
+      covers: null
+      start: null
+      end: null
+    - character: "James Hook"
+      performer: "William Marshall"
+      person_id: "90551"
+      covers: null
+      start: null
+      end: null
+    - character: "Lost Boy"
+      performer: "Alan Jay Shnapier"
+      person_id: "1851"
+      covers: null
+      start: null
+      end: null
+    - character: "Pirate"
+      performer: "Kenneth Utt"
+      person_id: "89528"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Darling"
+      performer: "Eleanor Winter"
+      person_id: "29201"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -288,10 +406,26 @@ people:
       role: "composer (additional)"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Conductor"
+      name: "Ben Steinberg"
+      person_id: "9308"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
     - department: "direction"
       role: "director (staging)"
       name: "John Burrell"
       person_id: "57000"
+    - department: "direction"
+      role: "Director"
+      name: "John Burrell"
+      person_id: "57000"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Wendy Toye"
+      person_id: "pbp-wendytoye"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -300,6 +434,18 @@ people:
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -307,6 +453,15 @@ people:
     - role: "producer"
       name: "R L Stevens"
       person_id: "90706"
+    - role: "Producer"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "assistant stage manager"
       name: "Kenneth Utt"
@@ -317,8 +472,37 @@ people:
     - role: "stage manager"
       name: "Phil Stein"
       person_id: "89631"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Phil Stein"
+      person_id: "89631"
+    - role: "Assistant Stage Manager"
+      name: "Kenneth Utt"
+      person_id: "89528"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Danny Walden"
+      person_id: "pbp-dannywalden"
+      character: "Cecco"
+    - role: "Replacement Performer"
+      name: "Loren Hightower"
+      person_id: "68541"
+      character: "Indian"
+    - role: "Replacement Performer"
+      name: "David Frank"
+      person_id: "21739"
+      character: "John Napoleon Darling"
+    - role: "Replacement Performer"
+      name: "Barry Truex"
+      person_id: "pbp-barrytruex"
+      character: "John Napoleon Darling"
+    - role: "Replacement Performer"
+      name: "Alan Lumpkin"
+      person_id: "pbp-alanlumpkin"
+      character: "Noodles"
 box_office:
   source: null
   first_week: null
@@ -348,11 +532,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -376,7 +558,7 @@ sources:
 
 # Peter Pan
 
-*Revival musical · opened 24 April 1950 at the Imperial Theatre (Broadway), New York*
+*Revival musical · opened 24 April 1950 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -390,11 +572,12 @@ In 1998, conductor Alexander Frey began research into whether there may have exi
 | --- | --- |
 | Opened | 1950-04-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-01-27 |
 | Performances | 321 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -405,19 +588,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alf Mason; Indian | Kenneth Davis |
 | Big Chief Panther | Ronnie Aul |
 | Canary Robb | William Sumner |
+| Canary Robb; Indian | William Sumner |
 | Cecco | Nehemiah Persoff |
 | Cookson | William Marshall |
 | Curly | Philip Hepburn |
 | First Twin | Charles Brill |
 | Flash McCready | Jay Riley |
+| Flash McCready; Indian | Jay Riley |
 | Gentleman Starkey | David Kurlan |
 | Indian | Fred Neal |
 | Indian | Kenneth Davis |
 | Indian | Norman DeJoie |
+| James Hook; Mr. Darling | Boris Karloff |
 | John Napoleon Darling | Jack Dimond |
 | Jukes | Will Scholz |
+| Liza; Tiger Lilly | Gloria Patrice |
 | Lost Boy | Alan Jay Shnapier |
 | Mermaid | Stephanie Augustine |
 | Mermaid | Eleanor Winter |
@@ -427,29 +615,55 @@ No pre-Broadway engagement recorded.
 | Mrs. Darling | Peg Hillias |
 | Mullins | Harry Allen |
 | Nana | Norman Shelley |
+| Nana; The Crocodile | Norman Shelley |
 | Nibs | Buzzy Martin |
 | Noodles | John Dennis |
 | Performer | Jean Arthur |
 | Performer | Joe E Marks |
 | Performer | Marcia Henderson |
+| Peter Pan | Jean Arthur |
 | Peter Pan | Barbara Baxley |
 | Pirate | Kenneth Utt |
 | Second Twin | Edward Benjamin |
 | Slightly | Richard Knox |
+| Smee | Joe E Marks |
 | Tiger Lilly | Gloria Patrice |
 | Tootles | Lee Barnett |
+| Unnamed role | Jackson Perkins |
+| Wendy Moira Angela Darling | Marcia Henderson |
 | Whibbles | Vincent Beck |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| James Hook | William Marshall | Understudy/Swing |
+| Lost Boy | Alan Jay Shnapier | Understudy/Swing |
+| Mermaid; Tiger Lilly | Lucy Hillary | Understudy/Swing |
+| Mr. Darling | Vincent Beck | Understudy/Swing |
+| Mrs. Darling | Eleanor Winter | Understudy/Swing |
+| Peter Pan | Barbara Baxley | Understudy/Swing |
+| Pirate | Kenneth Utt | Understudy/Swing |
+| Wendy Moira Angela Darling | Stephanie Augustine | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cecco | Danny Walden | Replacement Performer |
+| Indian | Loren Hightower | Replacement Performer |
+| John Napoleon Darling | David Frank | Replacement Performer |
+| John Napoleon Darling | Barry Truex | Replacement Performer |
+| Noodles | Alan Lumpkin | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Ben Steinberg |
+| Orchestrator | Hershy Kay |
 | composer | Leonard Bernstein |
 | composer (additional) | Trude Rittman |
 | conductor | Ben Steinberg |
@@ -459,12 +673,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Wendy Toye |
+| Director | John Burrell |
 | director (staging) | John Burrell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ralph Alswang |
 
@@ -472,6 +691,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| Press Representative | Arthur Cantor, Walter Alford, William Fields |
+| Producer | Peter Lawrence, Roger L Stevens, The Shubert Organization |
 | general manager | Al Goldin |
 | press representative | William Fields |
 | producer | R L Stevens |
@@ -481,6 +703,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kenneth Utt |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Phil Stein |
 | assistant stage manager | Kenneth Utt |
 | production stage manager | Mortimer Halpern |
 | stage manager | Phil Stein |
@@ -493,6 +718,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Flying Supervisor | Peter Foy |
+| Music And Lyrics | Leonard Bernstein |
+| Music Arrangements | Trude Rittman |
+| Musical Contractor | Gerald Rudy |
+| Musical Coordinator | Trude Rittman |
+| Produced By Arrangement With | The Hospital for Sick Children, London - "Peter Pan's Hospital" |
+| Writer | James M Barrie |
 | bookwriter | James Barrie |
 | musical coordinator | Trude Rittman |
 | orchestra personnel manager | Gerald Rudy |
@@ -518,7 +750,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -526,7 +757,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

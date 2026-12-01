@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-05-19"
-  closing: null
+  closing: "1930-06-01"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1930-05-19"
-      end: null
+      end: "1930-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Hired Man"
+      performer: "Joseph Allen"
+      person_id: "pbp-josephallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sheriff"
+      performer: "Edward Nannary"
+      person_id: "28167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Tavern Keeper's Son"
+      performer: "Ted Newton"
+      person_id: "103257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sheriff's Man"
+      performer: "Jack Williams"
+      person_id: "90513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +171,15 @@ people:
       role: "director (staging)"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Staging"
+      name: "Sam Forrest"
+      person_id: "98082"
   producers:
     - role: "producer"
+      name: "George M Cohan"
+      person_id: "39064"
+    - role: "Producer"
       name: "George M Cohan"
       person_id: "39064"
   crew:
@@ -154,6 +189,12 @@ people:
     - role: "stage manager"
       name: "Theodore Newton"
       person_id: "104174"
+    - role: "Stage Manager"
+      name: "Ted Newton"
+      person_id: "103257"
+    - role: "Assistant Stage Manager"
+      name: "Jack Williams"
+      person_id: "90513"
   orchestra: []
   replacements: []
 box_office:
@@ -188,7 +229,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -231,12 +271,13 @@ The Tavern (film), a 2025 New Zealand comedy
 | --- | --- |
 | Opened | 1930-05-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-06-01 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -253,11 +294,15 @@ No pre-Broadway engagement recorded.
 | The Governor's Wife | Lida MacMillan |
 | The Hired Girl | Kathleen Niday |
 | The Hired Man | "i" Joseph Allen |
+| The Hired Man | Joseph Allen |
 | The Sheriff | Edward F Nannary |
+| The Sheriff | Edward Nannary |
 | The Sheriff's Man | Dan Carey |
 | The Sheriff's Man | Jack Williams |
 | The Sheriff's Man | Manuel Duarte |
+| The Sheriff's Man | Jack Williams |
 | The Tavern Keeper | Robert Middlemass |
+| The Tavern Keeper's Son | Ted Newton |
 | The Tavern Keeper's Son | Theodore Newton |
 | The Vagabond | George M Cohan |
 | The Woman | Mary Philips |
@@ -268,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -276,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sam Forrest |
 | director (staging) | Sam Forrest |
 
 ## Design
@@ -286,6 +336,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | James Troup |
+| General Manager | Edwin W Dunn |
+| Press Representative | Charles Washburn |
+| Producer | George M Cohan |
 | company manager | James Troup |
 | general manager | Edwin W Dunn |
 | press representative | Charles Washburn |
@@ -295,6 +349,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Williams |
+| Stage Manager | Ted Newton |
 | assistant stage manager | Jack Williams |
 | stage manager | Theodore Newton |
 
@@ -306,6 +362,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Cora Dick Gantt |
 | playwright | Cora Dick Gantt |
 
 ## Box Office
@@ -326,7 +383,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

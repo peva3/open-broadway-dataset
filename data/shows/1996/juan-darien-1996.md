@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-11-06"
   opening: "1996-11-24"
   closing: "1997-01-05"
 counts:
-  previews: null
+  previews: 20
   performances: 49
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1996-11-24"
       end: "1997-01-05"
@@ -163,7 +163,121 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mother (Dancer); Old Woman; Ensemble"
+      performer: "Ariel Ashwell"
+      person_id: "6530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunken Man; Hunter; Juan (Puppet); Ensemble"
+      performer: "Kristofer Batho"
+      person_id: "64185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother (Vocalist); Ensemble"
+      performer: "Andrea Frierson"
+      person_id: "4577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juan (Boy); Ensemble"
+      performer: "Daniel Hodd"
+      person_id: "20948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunken Woman; Green Dwarf; Juan (Puppet); Ensemble"
+      performer: "Andrea Kane"
+      person_id: "4587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shadow; Ensemble"
+      performer: "Stephen Kaplin"
+      person_id: "101306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballad of Return Soloist; Ensemble"
+      performer: "Irma Estel LaGuerre"
+      person_id: "48693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juan (Puppet); Ensemble"
+      performer: "Barbara Pollitt"
+      person_id: "8355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Green Dwarf; Marie Posa; Ensemble"
+      performer: "Sophia Salguero"
+      person_id: "100602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Señor Toledo; Ensemble"
+      performer: "Martín Santangelo"
+      person_id: "75438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Barker; Street Singer; Ensemble"
+      performer: "David Toney"
+      person_id: "22353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bones; Schoolteacher; Ensemble"
+      performer: "Bruce Turk"
+      person_id: "13254"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Señor Toledo"
+      performer: "Kristofer Batho"
+      person_id: "64185"
+      covers: null
+      start: null
+      end: null
+    - character: "Circus Barker; Hunter; Mr. Bones; Schoolteacher; Street Singer"
+      performer: "Tom Flynn"
+      person_id: "105392"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie Posa; Mother (Dancer); Old Woman"
+      performer: "Andrea Kane"
+      person_id: "4587"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother (Vocalist)"
+      performer: "Irma Estel LaGuerre"
+      person_id: "48693"
+      covers: null
+      start: null
+      end: null
+    - character: "Juan (Boy)"
+      performer: "Khalid Rivera"
+      person_id: "63742"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -173,6 +287,14 @@ people:
       person_id: "30055"
     - department: "music"
       role: "conductor"
+      name: "Richard Cordova"
+      person_id: "92617"
+    - department: "music"
+      role: "Musical Director"
+      name: "Richard Cordova"
+      person_id: "92617"
+    - department: "music"
+      role: "Conductor"
       name: "Richard Cordova"
       person_id: "92617"
     - department: "direction"
@@ -187,6 +309,30 @@ people:
       role: "lct director of marketing & special projects"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kamyar Atabai"
+      person_id: "61732"
+    - department: "direction"
+      role: "Assistant Staging Director"
+      name: "Ariel Ashwell"
+      person_id: "6530"
+    - department: "direction"
+      role: "LCT Director of Marketing and Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "lighting designer"
       name: "Donald Holder"
@@ -203,10 +349,64 @@ people:
       role: "sound designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "design"
+      role: "Costume Design"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "design"
+      role: "Scenic Design"
+      name: "G.W. Mercier"
+      person_id: "pbp-gwmercier"
+    - department: "design"
+      role: "Costume Design"
+      name: "G.W. Mercier"
+      person_id: "pbp-gwmercier"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Loren Bevans"
+      person_id: "pbp-lorenbevans"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Tyler Micoleau"
+      person_id: "106350"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Marie Renee Foucher"
+      person_id: "73672"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jason P Krueger"
+      person_id: "53169"
   producers:
     - role: "producer (in association with)"
       name: "Music Theatre Group"
       person_id: "83090"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -217,6 +417,21 @@ people:
     - role: "assistant stage manager"
       name: "\"Doc\" Steve Zorthian"
       person_id: "101463"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Jeff Lee"
+      person_id: "54195"
+    - role: "Assistant Stage Manager"
+      name: "Elizabeth Burgess"
+      person_id: "29511"
+    - role: "Assistant Stage Manager"
+      name: "Steve \"Doc\" Zorthian"
+      person_id: "pbp-stevedoczorthian"
+    - role: "Stage Manager"
+      name: "Theresa Bailey"
+      person_id: "104230"
   orchestra:
     - instrument: "keyboards"
       performer: "Bruce Williamson"
@@ -233,6 +448,34 @@ people:
     - instrument: "percussion"
       performer: "Valerie Naranjo"
       person_id: "106618"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Bruce Williamson"
+      person_id: "13266"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Richard Martinez"
+      person_id: "pbp-richardmartinez"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Geoffrey Gordon"
+      person_id: "pbp-geoffreygordon"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Valerie Dee Naranjo"
+      person_id: "pbp-valeriedeenaranjo"
+      chair: null
+    - instrument: "Trumpet, Didjeridu"
+      performer: "John C Thomas"
+      person_id: "57049"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Ray Stewart"
+      person_id: "91629"
+      chair: null
+    - instrument: "Violin"
+      performer: "Svetoslav J Slavov"
+      person_id: "102434"
       chair: null
   replacements: []
 box_office:
@@ -383,11 +626,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -413,7 +653,7 @@ sources:
 
 # Juan Darién
 
-*Original musical · opened 24 November 1996 at the Vivian Beaumont Theatre, New York*
+*Original musical · opened 24 November 1996 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -424,12 +664,13 @@ Juan Darién: A Carnival Mass is a musical with music and lyrics by Elliot Golde
 | Field | Value |
 | --- | --- |
 | Opened | 1996-11-24 |
-| Previewed from | — |
+| Previewed from | 1996-11-06 |
+| Previews | 20 |
 | Closed | 1997-01-05 |
 | Performances | 49 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -441,6 +682,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ballad of Return Soloist | Irma Estel LaGuerre |
+| Ballad of Return Soloist; Ensemble | Irma Estel LaGuerre |
+| Circus Barker; Street Singer; Ensemble | David Toney |
+| Drunken Man; Hunter; Juan (Puppet); Ensemble | Kristofer Batho |
+| Drunken Woman; Green Dwarf; Juan (Puppet); Ensemble | Andrea Kane |
 | Ensemble | Sophia Salguero |
 | Ensemble | Stephen Kaplin |
 | Ensemble | Tom Flynn |
@@ -454,22 +699,42 @@ No pre-Broadway engagement recorded.
 | Ensemble | Martín Santangelo |
 | Ensemble | Barbara Pollitt |
 | Green Dwarf | Andrea Kane |
+| Green Dwarf; Marie Posa; Ensemble | Sophia Salguero |
+| Juan (Boy); Ensemble | Daniel Hodd |
 | Juan (Puppet) | Kristofer Batho |
+| Juan (Puppet); Ensemble | Barbara Pollitt |
+| Mother (Dancer); Old Woman; Ensemble | Ariel Ashwell |
 | Mother (Vocalist) | Andrea Frierson Toney |
+| Mother (Vocalist); Ensemble | Andrea Frierson |
 | Mr. Bones | Bruce Turk |
+| Mr. Bones; Schoolteacher; Ensemble | Bruce Turk |
 | Old Woman | Ariel Ashwell |
+| Señor Toledo; Ensemble | Martín Santangelo |
+| Shadow; Ensemble | Stephen Kaplin |
 | Street Singer | David Toney |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Circus Barker; Hunter; Mr. Bones; Schoolteacher; Street Singer | Tom Flynn | Understudy/Swing |
+| Juan (Boy) | Khalid Rivera | Understudy/Swing |
+| Marie Posa; Mother (Dancer); Old Woman | Andrea Kane | Understudy/Swing |
+| Mother (Vocalist) | Irma Estel LaGuerre | Understudy/Swing |
+| Señor Toledo | Kristofer Batho | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Richard Cordova |
+| Musical Director | Richard Cordova |
 | composer | Elliot Goldenthal |
 | conductor | Richard Cordova |
 
@@ -477,6 +742,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kamyar Atabai |
+| Assistant Staging Director | Ariel Ashwell |
+| Director | Julie Taymor |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing and Special Projects | Thomas Cott |
 | assistant director | Kamyar Atabai |
 | lct director of development | Hattie K Jutagir |
 | lct director of marketing & special projects | Thomas Cott |
@@ -485,6 +756,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Loren Bevans |
+| Assistant Lighting Design | D M Wood, Tyler Micoleau |
+| Assistant Sound Design | Jason P Krueger, Marie Renee Foucher |
+| Associate Lighting Design | Jeanne Koenig |
+| Costume Design | G.W. Mercier, Julie Taymor |
+| Lighting Design | Donald Holder |
+| Scenic Design | G.W. Mercier, Julie Taymor |
+| Sound Design | Tony Meola |
 | lighting designer | Donald Holder |
 | mask designer | Julie Taymor |
 | sound designer | Tony Meola |
@@ -494,6 +773,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant General Manager | Andrew Flatt |
+| Casting | Jay Binder |
+| Company Manager | Edward J Nelson |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT Press Representative | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | casting | Jay Binder |
 | company manager | Edward J Nelson |
@@ -505,6 +792,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Elizabeth Burgess, Steve "Doc" Zorthian |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Jeff Lee, Theresa Bailey |
 | assistant stage manager | "Doc" Steve Zorthian |
 | lct production manager | Jeff Hamlin |
 | stage manager | Jeff Lee |
@@ -513,6 +803,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Keyboards | Bruce Williamson, Richard Martinez |
+| Percussion | Geoffrey Gordon, Valerie Dee Naranjo |
+| Trumpet, Didjeridu | John C Thomas |
+| Tuba | Ray Stewart |
+| Violin | Svetoslav J Slavov |
 | keyboards | Bruce Williamson |
 | percussion | Valerie Naranjo |
 | trumpet, didjeridu | John C Thomas |
@@ -522,6 +817,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a tale by | Horacio Quirogá |
+| Book | Elliot Goldenthal, Julie Taymor |
+| Dialect Coach | Nico Castel |
+| Didjeridu, Wind Instruments | Susan Rawcliffe |
+| Electronic Music Programming | Richard Martinez |
+| Latin Text Chosen and Arranged by | Elliot Goldenthal |
+| Mask Design | Julie Taymor |
+| Music | Elliot Goldenthal |
+| Music Preparation | Emily Grishman |
+| Musical Coordinator | Seymour Red Press |
+| Original Lyrics | Elliot Goldenthal |
+| Photographer | Joan Marcus |
+| Produced in Association with | Music Theatre Group |
+| Puppet Design | Julie Taymor |
+| Pyrotechnics | Bill Horton |
+| Rehearsal Pianist | Richard Martinez |
+| Special Effects | Gregory Meeh |
 | bookwriter | Julie Taymor |
 | dialect coach | Nico Castel |
 | didjeridu, wind instruments | Susan Rawcliffe |
@@ -570,12 +882,8 @@ The musical, based on a modern fable of the same name by Horacio Quiroga, is set
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

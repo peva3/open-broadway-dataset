@@ -122,14 +122,29 @@ people:
       role: "musical director"
       name: "Laszlo Halasz"
       person_id: "64841"
+    - department: "music"
+      role: "Musical Director"
+      name: "Laszlo Halasz"
+      person_id: "64841"
+    - department: "music"
+      role: "Composer"
+      name: "Giacomo Puccini"
+      person_id: "40407"
     - department: "direction"
       role: "director (staging)"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "direction"
+      role: "Staging"
       name: "José Ruben"
       person_id: "60423"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -195,6 +210,7 @@ sources:
 | --- | --- |
 | Opened | 1944-11-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-11-16 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -229,16 +245,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Giacomo Puccini |
+| Musical Director | Laszlo Halasz |
 | musical director | Laszlo Halasz |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | José Ruben |
 | director (staging) | José Ruben |
 
 ## Design
@@ -249,6 +272,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Center Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -263,6 +287,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Marcel Prevost |
 | playwright | Theodore Burt Sayre |
 
 ## Box Office

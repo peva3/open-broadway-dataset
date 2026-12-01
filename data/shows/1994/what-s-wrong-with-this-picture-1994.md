@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-11-15"
   opening: "1994-12-08"
   closing: "1994-12-18"
 counts:
-  previews: null
+  previews: 27
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -107,12 +107,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Bella"
+      performer: "Rose Arrick"
+      person_id: "96046"
+      covers: null
+      start: null
+      end: null
+    - character: "Mort"
+      performer: "Paul Harman"
+      person_id: "87672"
+      covers: null
+      start: null
+      end: null
+    - character: "Sid"
+      performer: "Stan Lachow"
+      person_id: "100796"
+      covers: null
+      start: null
+      end: null
+    - character: "Artie"
+      performer: "Brad Stoll"
+      person_id: "12586"
+      covers: null
+      start: null
+      end: null
+    - character: "Ceil; Shirley"
+      performer: "Emily Zacharias"
+      person_id: "30813"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "music"
+      role: "Incidental Music"
       name: "Mel Marvin"
       person_id: "78018"
     - department: "direction"
@@ -121,6 +155,14 @@ people:
       person_id: "56401"
     - department: "direction"
       role: "assistant director"
+      name: "William Sanders"
+      person_id: "111448"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Assistant Director"
       name: "William Sanders"
       person_id: "111448"
     - department: "design"
@@ -159,6 +201,46 @@ people:
       role: "associate sound designer"
       name: "Tom Clark"
       person_id: "105334"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Deborah Jensen"
+      person_id: "pbp-deborahjensen"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Stein"
+      person_id: "22313"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sue Gandy"
+      person_id: "101923"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jean Paul Szczepanski"
+      person_id: "53841"
   producers:
     - role: "producer"
       name: "David Stone"
@@ -169,6 +251,21 @@ people:
     - role: "producer (in association with)"
       name: "Ted Snowdon"
       person_id: "103282"
+    - role: "Producer"
+      name: "David Stone"
+      person_id: "22321"
+    - role: "Producer"
+      name: "The Booking Office, Inc"
+      person_id: "pbp-thebookingofficeinc"
+    - role: "Producer"
+      name: "Al Nocciolino"
+      person_id: "1648"
+    - role: "Producer"
+      name: "Betsy Dollinger"
+      person_id: "pbp-betsydollinger"
+    - role: "Associate Producer"
+      name: "Ruth Kalkstein"
+      person_id: "97248"
   crew:
     - role: "stage manager"
       name: "Barnaby Harris"
@@ -176,6 +273,12 @@ people:
     - role: "production stage manager"
       name: "Michael Ritchie"
       person_id: "79112"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
+      name: "Barnaby Harris"
+      person_id: "8450"
   orchestra: []
   replacements: []
 box_office:
@@ -232,11 +335,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -264,7 +364,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1994-12-08 |
-| Previewed from | — |
+| Previewed from | 1994-11-15 |
+| Previews | 27 |
 | Closed | 1994-12-18 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -296,18 +397,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Artie | Brad Stoll | Understudy/Swing |
+| Bella | Rose Arrick | Understudy/Swing |
+| Ceil; Shirley | Emily Zacharias | Understudy/Swing |
+| Mort | Paul Harman | Understudy/Swing |
+| Sid | Stan Lachow | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Mel Marvin |
 | composer (incidental music) | Mel Marvin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | William Sanders |
+| Director | Joe Mantello |
 | assistant director | William Sanders |
 | director | Joe Mantello |
 
@@ -315,6 +429,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sue Gandy |
+| Assistant Lighting Design | Jean Paul Szczepanski |
+| Assistant Scenic Design | David Stein, Deborah Jensen |
+| Associate Sound Design | Tom Clark |
+| Costume Design | Ann Roth |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | Derek McLane |
+| Sound Design | Aural Fixation |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Sue Gandy |
 | assistant lighting designer | Jean Paul Szczepanski |
 | assistant scenic designer | David Stein |
@@ -329,6 +452,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Ruth Kalkstein |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Laura Green, Sammy Ledbetter |
+| General Manager | Marc Routh, Richard Frankel |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Aperture Public Relations |
+| Producer | Al Nocciolino, Betsy Dollinger, David Stone, The Booking Office, Inc |
 | advertising | Inc. Serino Coyne |
 | associate producer | Ruth Kalkstein |
 | casting | Amy Schecter |
@@ -342,6 +473,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Barnaby Harris |
 | production stage manager | Michael Ritchie |
 | stage manager | Barnaby Harris |
 
@@ -353,6 +486,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| In Association with | Ted Snowdon |
+| Originally Developed | The Jewish Repertory Theatre |
+| Promotions | Leanne Schanzer Promotions |
+| Technical Supervisor | Peter Fulbright |
+| Writer | Donald Margulies |
 | promotions | Leanne Schanzer Promotions |
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -388,15 +526,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

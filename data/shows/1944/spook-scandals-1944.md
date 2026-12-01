@@ -72,6 +72,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Don Deleo"
+      person_id: "23945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Albert Henderson"
+      person_id: "2107"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -88,14 +102,37 @@ people:
       role: "choreographer"
       name: "Paul Reyes"
       person_id: "87938"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Sylvon"
+      person_id: "55036"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Paul Haakon"
+      person_id: "87662"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Marta Nita"
+      person_id: "pbp-martanita"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Paul Reyes"
+      person_id: "87938"
     - department: "design"
       role: "lighting designer"
+      name: "Sammy Lambert"
+      person_id: "98280"
+    - department: "design"
+      role: "Lighting Design"
       name: "Sammy Lambert"
       person_id: "98280"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Michael Todd's Midnight Players"
+      person_id: "pbp-michaeltoddsmidnightplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -161,6 +198,7 @@ sources:
 | --- | --- |
 | Opened | 1944-12-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-12-09 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -176,8 +214,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Performer | Albert Henderson |
 | Performer | Dean Myles |
 | Performer | Don De Leo |
+| Performer | Don Deleo |
 | Performer | Eva Reyes |
 | Performer | Gedda Petry |
 | Performer | Kendall Bryson |
@@ -189,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -199,6 +243,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Marta Nita, Paul Haakon, Paul Reyes |
+| Director | Jerry Sylvon |
 | choreographer | Paul Reyes |
 | director | Jerry Sylvon |
 
@@ -206,12 +252,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Sammy Lambert |
 | lighting designer | Sammy Lambert |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Todd's Midnight Players |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -226,6 +274,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sergio DeKarlo |
+| Writer | Jerry Sylvon |
 | playwright | Jerry Sylvon |
 
 ## Box Office

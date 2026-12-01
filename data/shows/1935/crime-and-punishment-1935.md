@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-01-22"
-  closing: null
+  closing: "1935-02-01"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1935-01-22"
-      end: null
+      end: "1935-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Koch; Saloonkeeper"
+      performer: "Lee J Cobb"
+      person_id: "65634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; Janitor"
+      performer: "Robert Finch"
+      person_id: "94096"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,11 +192,25 @@ people:
       role: "director (staging)"
       name: "Victor Wolfson"
       person_id: "107265"
+    - department: "direction"
+      role: "Staging"
+      name: "Victor Wolfson"
+      person_id: "107265"
     - department: "design"
       role: "scenic designer"
       name: "Irene Sharaff"
       person_id: "48549"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+  producers:
+    - role: "Producer"
+      name: "Victor Wolfson"
+      person_id: "107265"
+    - role: "Producer"
+      name: "Sherry"
+      person_id: "pbp-sherry"
   crew: []
   orchestra: []
   replacements: []
@@ -218,7 +246,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -259,12 +286,13 @@ The play was performed by the Arden Theatre Company in Philadelphia in 2006 and 
 | --- | --- |
 | Opened | 1935-01-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-02-01 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -275,12 +303,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aliona | Marfa Pasternak |
+| Clerk; Janitor | Robert Finch |
 | Dmitri Prokovitch Razoumikhin | Sam Wren |
 | Donnia Raskolnikoff | Katherine Phelan |
 | First Girl | Anne Gerlette |
 | First Painter | Edward Mann |
 | Janitor | Robert Finch |
 | Koch | Lee J Cobb |
+| Koch; Saloonkeeper | Lee J Cobb |
 | Loushin | Edward Forbes |
 | Madame Margot | Babette Feist |
 | Madame Raskolnikoff | Irene Oshier |
@@ -301,6 +331,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -309,17 +343,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Victor Wolfson |
 | director (staging) | Victor Wolfson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Irene Sharaff |
 | scenic designer | Irene Sharaff |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Sherry, Victor Wolfson |
 
 ## Stage Crew
 
@@ -333,6 +371,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the Dramatization | Victor Trivas, Victor Wolfson |
+| From the Dramatization | Georg Schdanoff, Victor Trivas |
+| Translator | Sonia Gordon Brown |
+| Writer | Fyodor Mikhaylovitch Dostoyevsky |
 | playwright | Fyodor Mikhaylovitch Dostoyevsky |
 
 ## Box Office
@@ -353,7 +395,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

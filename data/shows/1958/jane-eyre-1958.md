@@ -170,7 +170,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mrs. Fairfax"
+      performer: "Adelaide Klein"
+      person_id: "910"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward Rochester"
+      performer: "John Malcolm"
+      person_id: "58052"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Ingram; Richard Mason"
+      performer: "Tom McDermott"
+      person_id: "105505"
+      covers: null
+      start: null
+      end: null
+    - character: "Gregory"
+      performer: "Richard Nicholls"
+      person_id: "93008"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace Poole"
+      performer: "Dorothy Scott"
+      person_id: "25385"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane Eyre"
+      performer: "Ann Stanwell"
+      person_id: "5429"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -182,12 +218,24 @@ people:
       role: "director"
       name: "Demetrios Vilan"
       person_id: "22914"
+    - department: "direction"
+      role: "Director"
+      name: "Demetrios Vilan"
+      person_id: "22914"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
     - department: "design"
       role: "costume designer"
+      name: "Frank Spencer"
+      person_id: "35974"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
       name: "Frank Spencer"
       person_id: "35974"
   producers:
@@ -197,8 +245,20 @@ people:
     - role: "producer (in association with)"
       name: "Sterling Productions"
       person_id: "101457"
+    - role: "Producer"
+      name: "Courtney Burr"
+      person_id: "19901"
   crew:
     - role: "stage manager"
+      name: "Bob Paschall"
+      person_id: "12112"
+    - role: "Stage Manager"
+      name: "Charles Durand"
+      person_id: "16204"
+    - role: "Stage Manager"
+      name: "Tom McDermott"
+      person_id: "105505"
+    - role: "Stage Manager"
       name: "Bob Paschall"
       person_id: "12112"
   orchestra: []
@@ -247,12 +307,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -281,6 +339,7 @@ sources:
 | --- | --- |
 | Opened | 1958-05-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-06-14 |
 | Performances | 52 |
 | Intermissions | 0 |
@@ -321,7 +380,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edward Rochester | John Malcolm | Understudy/Swing |
+| Grace Poole | Dorothy Scott | Understudy/Swing |
+| Gregory | Richard Nicholls | Understudy/Swing |
+| Jane Eyre | Ann Stanwell | Understudy/Swing |
+| Lord Ingram; Richard Mason | Tom McDermott | Understudy/Swing |
+| Mrs. Fairfax | Adelaide Klein | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -333,12 +403,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Demetrios Vilan |
 | director | Demetrios Vilan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Spencer |
+| Scenic Design | Ben Edwards |
 | costume designer | Frank Spencer |
 | scenic designer | Ben Edwards |
 
@@ -346,6 +419,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Richard E French |
+| Company Manager | Edward Choate |
+| Press Representative | George Ross, Madelin Blitzstein |
+| Producer | Courtney Burr |
 | business manager | Richard E French |
 | company manager | Edward Choate |
 | press representative | George Ross |
@@ -356,6 +433,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Bob Paschall, Charles Durand, Tom McDermott |
 | stage manager | Bob Paschall |
 
 ## Orchestra
@@ -366,6 +444,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Charlotte Brontë |
+| Music Arrangements | Lehman Engel |
+| Produced in Association With | Sterling Productions |
+| Writer | Huntington Hartford |
 | assistant to mr. edwards | Richard Mason |
 | playwright | Huntington Hartford |
 
@@ -394,14 +476,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

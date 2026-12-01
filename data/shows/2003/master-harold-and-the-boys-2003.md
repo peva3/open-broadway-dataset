@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-05-06"
   opening: "2003-06-01"
   closing: "2003-07-13"
 counts:
-  previews: null
+  previews: 31
   performances: 49
   intermissions: 0
 runtime_minutes: null
@@ -65,7 +65,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Sam; Willie"
+      performer: "Daryl Edwards"
+      person_id: "21361"
+      covers: null
+      start: null
+      end: null
+    - character: "Hally"
+      performer: "Bobby Steggert"
+      person_id: "12340"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -89,6 +101,50 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Lonny Price"
+      person_id: "68495"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kyle Davies"
+      person_id: "64260"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -117,10 +173,41 @@ people:
       role: "costume designer"
       name: "Susan Hilferty"
       person_id: "102108"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Mick Smith"
+      person_id: "79474"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
       name: "Debra A Acquavella"
@@ -128,6 +215,12 @@ people:
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "Production Stage Manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Stage Manager"
+      name: "Debra A Acquavella"
+      person_id: "22721"
   orchestra: []
   replacements: []
 box_office:
@@ -209,11 +302,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -241,7 +331,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2003-06-01 |
-| Previewed from | — |
+| Previewed from | 2003-05-06 |
+| Previews | 31 |
 | Closed | 2003-07-13 |
 | Performances | 49 |
 | Intermissions | 0 |
@@ -267,7 +358,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hally | Bobby Steggert | Understudy/Swing |
+| Sam; Willie | Daryl Edwards | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -277,6 +375,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kyle Davies |
+| Director | Lonny Price |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | assistant director | Kyle Davies |
 | director | Lonny Price |
 | roundabout associate artistic director | Scott Ellis |
@@ -287,6 +396,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | MaryAnn D Smith |
+| Assistant Lighting Designer | John Viesta, Mick Smith |
+| Assistant Set Designer | Eric Renschler |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Peter Kaczorowski |
+| Sound Design | Brian Ronan |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | John Viesta |
 | assistant scenic designer | Eric Renschler |
@@ -299,6 +414,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | David Calhoun |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Amy Dinnerman, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | company manager | David R Calhoun |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -310,6 +432,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jay Adler |
+| Stage Manager | Debra A Acquavella |
 | production stage manager | Jay Adler |
 | stage manager | Debra A Acquavella |
 
@@ -321,6 +445,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Consultant | Melinda Roy |
+| Dialect Coach | Stephen Gabis |
+| Playwright | Athol Fugard |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | John Lee Beatty |
 | dance assistant | Chad Schiro |
 | dialect coach | Stephen Gabis |
 | playwright | Athol Fugard |
@@ -358,15 +487,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

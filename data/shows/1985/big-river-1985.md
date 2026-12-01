@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-04-05"
   opening: "1985-04-25"
   closing: "1987-09-20"
 counts:
@@ -191,7 +191,276 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Huckleberry Finn"
+      performer: "Daniel Jenkins"
+      person_id: "20959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brian Lane Green"
+      person_id: "12892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martin Moran"
+      person_id: "75325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Robert Merritt"
+      person_id: "39318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Riley"
+      person_id: "64782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brent Spiner"
+      person_id: "12766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Russell Leib"
+      person_id: "96971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ken Jenkins"
+      person_id: "63173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen Mellor"
+      person_id: "pbp-stephenmellor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harmonia Player; Miss Watson; Woman in Shanty"
+      performer: "Evalyn Baron"
+      person_id: "32691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karen Looze"
+      person_id: "pbp-karenlooze"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Phelps; Widow Douglas"
+      performer: "Susan Browning"
+      person_id: "102044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marin Mazzie"
+      person_id: "73897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karla DeVito"
+      person_id: "61942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hired Hand; Pap Finn; Sheriff Bell"
+      performer: "John Goodman"
+      person_id: "57573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Graham Pollock"
+      person_id: "pbp-grahampollock"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John P. Connolly"
+      person_id: "pbp-johnpconnolly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Russ Jolly"
+      person_id: "96904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leo Burmester"
+      person_id: "66045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roger Miller"
+      person_id: "95426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael McCarty"
+      person_id: "78956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jo Harper; Joanna Wilkes"
+      performer: "Andi Henig"
+      person_id: "4510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roger Bart"
+      person_id: "95350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clint Allen"
+      person_id: "pbp-clintallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Fool; Ben Rogers; Ensemble; Hank"
+      performer: "William Youmans"
+      person_id: "111739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Breen"
+      person_id: "87152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Counselor Robinson; Hired Hand; Lafe; Man on a Skiff"
+      performer: "Reathel Bean"
+      person_id: "91845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy; Dick; Ensemble; Hired Hand; Man in the Crowd"
+      performer: "Michael Brian"
+      person_id: "pbp-michaelbrian"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harvey Wilkes; Judge Thatcher; Man on a Skiff; Silas Phelps"
+      performer: "Ralph Byers"
+      person_id: "91024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Mark Twain"
+      performer: "Gordon Connell"
+      person_id: "41258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice; Ensemble"
+      performer: "Carol Dennis"
+      person_id: "14706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Simon"
+      performer: "Aramis Estevez"
+      person_id: "6433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Man on a Skiff"
+      performer: "Elmore James"
+      person_id: "30179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill; Ensemble"
+      performer: "Franz Jones"
+      person_id: "36249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice's Daughter; Ensemble"
+      performer: "Jennifer Leigh Warren"
+      person_id: "54563"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Peggy Harmon"
+      person_id: "88578"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "George Robert Merritt"
+      person_id: "39318"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Huckleberry Finn"
+      performer: "Andrew Hill Newman"
+      person_id: "4719"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim"
+      performer: "Elmore James"
+      person_id: "30179"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -211,6 +480,38 @@ people:
       role: "lyricist"
       name: "Roger Miller"
       person_id: "95426"
+    - department: "music"
+      role: "Musical Director"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Kenny Kosek"
+      person_id: "63498"
+    - department: "music"
+      role: "Incidental Music"
+      name: "John Lewis"
+      person_id: "57984"
+    - department: "music"
+      role: "Dance Music"
+      name: "John Lewis"
+      person_id: "57984"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Linda Twine"
+      person_id: "67833"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -239,6 +540,10 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Janet Watson"
+      person_id: "52962"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -287,6 +592,34 @@ people:
       role: "associate scenic designer"
       name: "\"iv\" Robert Shaw"
       person_id: "94806"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia McGourty"
+      person_id: "87050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Riddell"
+      person_id: "93084"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ann Belsky"
+      person_id: "5196"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Robert Shaw"
+      person_id: "94803"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -297,6 +630,33 @@ people:
     - role: "associate producer"
       name: "Fred Mayerson"
       person_id: "36542"
+    - role: "Producer"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - role: "Producer"
+      name: "Rocco Landesman"
+      person_id: "95226"
+    - role: "Producer"
+      name: "Rick Steiner"
+      person_id: "93364"
+    - role: "Producer"
+      name: "M. Anthony Fisher"
+      person_id: "pbp-manthonyfisher"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Associate Producer"
+      name: "Arthur Katz"
+      person_id: "pbp-arthurkatz"
+    - role: "Associate Producer"
+      name: "Emily Landau"
+      person_id: "pbp-emilylandau"
+    - role: "Associate Producer"
+      name: "Frederic H Mayerson"
+      person_id: "36804"
+    - role: "Associate Producer"
+      name: "TM Productions, Inc."
+      person_id: "pbp-tmproductionsinc"
   crew:
     - role: "stage manager"
       name: "C Scott Crawford"
@@ -307,8 +667,99 @@ people:
     - role: "assistant stage manager"
       name: "Marianne Cane"
       person_id: "73274"
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Stage Manager"
+      name: "Steven Adler"
+      person_id: "101615"
+    - role: "Assistant Stage Manager"
+      name: "Marianne Cane"
+      person_id: "73274"
+    - role: "Assistant Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Assistant Stage Manager"
+      name: "Neal Jones"
+      person_id: "84014"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kecia Lewis"
+      person_id: "62932"
+      character: "Alice; Ensemble"
+    - role: "Replacement Performer"
+      name: "Adam Bryant"
+      person_id: "pbp-adambryant"
+      character: "Andy; Dick; Ensemble; Hired Hand; Man in the Crowd"
+    - role: "Replacement Performer"
+      name: "William Youmans"
+      person_id: "111739"
+      character: "Duke; Preacher"
+    - role: "Replacement Performer"
+      name: "Linda Kerns"
+      person_id: "67775"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Peggy Harmon"
+      person_id: "88578"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Susan Glaze"
+      person_id: "pbp-susanglaze"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Yvonne Over"
+      person_id: "pbp-yvonneover"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Romain Frugé"
+      person_id: "95568"
+      character: "Ensemble; Huckleberry Finn"
+    - role: "Replacement Performer"
+      name: "Jon Ehrlich"
+      person_id: "pbp-jonehrlich"
+      character: "Ensemble; Huckleberry Finn"
+    - role: "Replacement Performer"
+      name: "Elmore James"
+      person_id: "30179"
+      character: "Huckleberry Finn"
+    - role: "Replacement Performer"
+      name: "George Robert Merritt"
+      person_id: "39318"
+      character: "Jim"
+    - role: "Replacement Performer"
+      name: "Jimmy Lockett"
+      person_id: "pbp-jimmylockett"
+      character: "Jim"
+    - role: "Replacement Performer"
+      name: "Clare Bathé"
+      person_id: "pbp-clarebathe"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Jane Seaman"
+      person_id: "52749"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "William McClary"
+      person_id: "111142"
+      character: "Swing; Duke; Ensemble; King; Preacher; Teacher in the Prologue"
+    - role: "Replacement Performer"
+      name: "Russell Leib"
+      person_id: "96971"
+      character: "Swing; Duke; Preacher"
+    - role: "Replacement Performer"
+      name: "Robert Sevra"
+      person_id: "94794"
+      character: "Swing; Ensemble; King; Preacher"
+    - role: "Replacement Performer"
+      name: "John Cameron Mitchell"
+      person_id: "57065"
+      character: "Swing; Huckleberry Finn"
+    - role: "Replacement Performer"
+      name: "Neal Jones"
+      person_id: "84014"
+      character: "Swing; Huckleberry Finn"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -999,7 +1450,7 @@ awards:
     result: "nominated"
     recipient: "Patricia McGourty"
     recipient_type: "person"
-    person_id: null
+    person_id: "87050"
     productions:
       - "Big River"
     production_ids:
@@ -1014,7 +1465,7 @@ awards:
     result: "won"
     recipient: "Des McAnuff"
     recipient_type: "person"
-    person_id: null
+    person_id: "23162"
     productions:
       - "Big River"
     production_ids:
@@ -1087,11 +1538,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1130,7 +1579,8 @@ Based on Mark Twain's classic 1884 novel, Adventures of Huckleberry Finn, it fea
 | Field | Value |
 | --- | --- |
 | Opened | 1985-04-25 |
-| Previewed from | — |
+| Previewed from | 1985-04-05 |
+| Previews | unknown |
 | Closed | 1987-09-20 |
 | Performances | 1,005 |
 | Intermissions | 1 |
@@ -1146,16 +1596,30 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Young Fool; Ben Rogers; Ensemble; Hank | William Youmans |
 | Alice | Carol Dennis |
+| Alice's Daughter; Ensemble | Jennifer Leigh Warren |
+| Alice; Ensemble | Carol Dennis |
 | Andy | Michael Brian Dunn |
+| Andy; Dick; Ensemble; Hired Hand; Man in the Crowd | Michael Brian |
 | Bill | Franz Jones |
+| Bill; Ensemble | Franz Jones |
+| Counselor Robinson; Hired Hand; Lafe; Man on a Skiff | Reathel Bean |
 | Doctor | Gordon Connell |
+| Doctor; Mark Twain | Gordon Connell |
 | Ensemble | Jennifer Leigh Warren |
 | Ensemble | Aramis Estevez |
+| Ensemble; Hired Hand; Pap Finn; Sheriff Bell | John Goodman |
+| Ensemble; Man on a Skiff | Elmore James |
+| Ensemble; Simon | Aramis Estevez |
 | Hank | William Youmans |
+| Harmonia Player; Miss Watson; Woman in Shanty | Evalyn Baron |
+| Harvey Wilkes; Judge Thatcher; Man on a Skiff; Silas Phelps | Ralph Byers |
 | Hired Hand | John Goodman |
 | Huckleberry Finn | Daniel H Jenkins |
+| Huckleberry Finn | Daniel Jenkins |
 | Jim | Ron Richardson |
+| Jo Harper; Joanna Wilkes | Andi Henig |
 | Joanna Wilkes | Andi Henig |
 | Man on a Skiff | Elmore James |
 | Man on a Skiff | Reathel Bean |
@@ -1163,23 +1627,80 @@ No pre-Broadway engagement recorded.
 | Miss Watson | Evalyn Baron |
 | Performer | George Merritt |
 | Performer | Andrew Hill Newman |
+| Sally Phelps; Widow Douglas | Susan Browning |
 | Silas Phelps | Ralph Byers |
 | Susan Wilkes | Peggy Harmon |
 | The Duke | René Auberjonois |
 | The King | Bob Gunton |
 | Tom Sawyer | John Short |
+| Unnamed role | Brent Spiner |
+| Unnamed role | Brian Lane Green |
+| Unnamed role | George Robert Merritt |
+| Unnamed role | Karla DeVito |
+| Unnamed role | Ken Jenkins |
+| Unnamed role | Larry Riley |
+| Unnamed role | Leo Burmester |
+| Unnamed role | Marin Mazzie |
+| Unnamed role | Martin Moran |
+| Unnamed role | Michael McCarty |
+| Unnamed role | Patrick Breen |
+| Unnamed role | Roger Bart |
+| Unnamed role | Roger Miller |
+| Unnamed role | Russ Jolly |
+| Unnamed role | Russell Leib |
+| Unnamed role | Clint Allen |
+| Unnamed role | Graham Pollock |
+| Unnamed role | John P. Connolly |
+| Unnamed role | Karen Looze |
+| Unnamed role | Stephen Mellor |
 | Widow Douglas | Susan Browning |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jim | Elmore James | Understudy/Swing |
+| Swing | George Robert Merritt | Understudy/Swing |
+| Swing | Peggy Harmon | Understudy/Swing |
+| Swing; Huckleberry Finn | Andrew Hill Newman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice; Ensemble | Kecia Lewis | Replacement Performer |
+| Andy; Dick; Ensemble; Hired Hand; Man in the Crowd | Adam Bryant | Replacement Performer |
+| Duke; Preacher | William Youmans | Replacement Performer |
+| Ensemble | Linda Kerns | Replacement Performer |
+| Ensemble | Peggy Harmon | Replacement Performer |
+| Ensemble | Susan Glaze | Replacement Performer |
+| Ensemble | Yvonne Over | Replacement Performer |
+| Ensemble; Huckleberry Finn | Romain Frugé | Replacement Performer |
+| Ensemble; Huckleberry Finn | Jon Ehrlich | Replacement Performer |
+| Huckleberry Finn | Elmore James | Replacement Performer |
+| Jim | George Robert Merritt | Replacement Performer |
+| Jim | Jimmy Lockett | Replacement Performer |
+| Performer | Clare Bathé | Replacement Performer |
+| Swing | Jane Seaman | Replacement Performer |
+| Swing; Duke; Ensemble; King; Preacher; Teacher in the Prologue | William McClary | Replacement Performer |
+| Swing; Duke; Preacher | Russell Leib | Replacement Performer |
+| Swing; Ensemble; King; Preacher | Robert Sevra | Replacement Performer |
+| Swing; Huckleberry Finn | John Cameron Mitchell | Replacement Performer |
+| Swing; Huckleberry Finn | Neal Jones | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Kenny Kosek |
+| Dance Music | John Lewis |
+| Incidental Music | John Lewis |
+| Music Orchestrations | Danny Troob, Steve Margoshes |
+| Musical Director | Linda Twine |
+| Musical Supervisor | Danny Troob |
+| Vocal Arrangements | Linda Twine |
 | assistant conductor | Kenneth Kosek |
 | lyricist | Roger Miller |
 | musical supervisor | Danny Troob |
@@ -1189,6 +1710,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Janet Watson |
 | assistant to the director | Dan Dinero |
 | associate director | Coy Middlebrook |
 | choreographer | Janet Watson |
@@ -1201,6 +1723,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Scenic Design | Robert Shaw |
+| Costume Design | Patricia McGourty |
+| Hair Design | Angela Gari |
+| Lighting Design | Richard Riddell |
+| Make-Up Design | Ann Belsky |
+| Scenic Design | Heidi Ettinger |
+| Sound Design | Otts Munderloh |
 | assistant costume designer | Caroline Quiroga |
 | assistant hair and wig designer | Joyce Ann Litrell |
 | assistant lighting designer | John Viesta |
@@ -1218,6 +1747,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Arthur Katz, Emily Landau, Frederic H Mayerson, TM Productions, Inc. |
+| Casting | Jason La Padura, Stanley Soble |
+| Company Manager | Sandra Carlson |
+| General Manager | David, Strong, Warner, Inc. |
+| General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
+| Producer | Heidi Ettinger, M. Anthony Fisher, Rick Steiner, Rocco Landesman, The+Dodgers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Greg Backstrom |
 | associate producer | Fred Mayerson |
@@ -1235,6 +1771,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Karen Armstrong, Marianne Cane, Neal Jones |
+| Production Stage Manager | Frank Hartenstein |
+| Stage Manager | Steven Adler |
 | assistant stage manager | Marianne Cane |
 | production stage manager | Frank Hartenstein |
 | stage manager | C Scott Crawford |
@@ -1247,6 +1786,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the novel | Mark Twain |
+| Book | William Hauptman |
+| Dialect Coach | Tim Monich |
+| Fight Direction | BH Barry |
+| Lyrics | Roger Miller |
+| Music | Roger Miller |
+| Photographer | Martha Swope |
+| Production Staged | Des McAnuff |
+| Sound Effects | John Kilgore |
+| Stage Movement | BH Barry |
+| Vocal Coach | Marjorie Rivingston |
 | asl head | Freda Norman |
 | assistant to mr. riddell | Susan A White |
 | assistant to mrs watson | Andrew Asnes |
@@ -1311,13 +1861,10 @@ The King and Duke reappear to dragoon Huck into their next escapade. While Jim i
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

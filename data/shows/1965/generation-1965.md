@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-09-29"
   opening: "1965-10-06"
   closing: "1966-06-25"
 counts:
-  previews: null
+  previews: 10
   performances: 300
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Ken Powell; Stan Herman"
+      performer: "Joseph Bernard"
+      person_id: "59422"
+      covers: null
+      start: null
+      end: null
+    - character: "Doris Owen"
+      performer: "Lynn Morris"
+      person_id: "70460"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,8 +106,16 @@ people:
       role: "composer (incidental music)"
       name: "Jerry Bock"
       person_id: "54890"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Jerry Bock"
+      person_id: "54890"
     - department: "direction"
       role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Director"
       name: "Gene Saks"
       person_id: "38031"
     - department: "design"
@@ -106,8 +126,26 @@ people:
       role: "scenic designer"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Albert Wolsky"
+      person_id: "2293"
   producers:
     - role: "producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
+    - role: "Associate Producer"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Producer"
       name: "Frederick Brisson"
       person_id: "36879"
   crew:
@@ -120,6 +158,15 @@ people:
     - role: "production stage manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Production Manager"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "Production Stage Manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Stage Manager"
+      name: "Joseph Bernard"
+      person_id: "59422"
   orchestra: []
   replacements: []
 box_office:
@@ -166,11 +213,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -208,7 +252,8 @@ Its first preview opened with Henry Fonda in the lead role on September 29, 1965
 | Field | Value |
 | --- | --- |
 | Opened | 1965-10-06 |
-| Previewed from | — |
+| Previewed from | 1965-09-29 |
+| Previews | 10 |
 | Closed | 1966-06-25 |
 | Performances | 300 |
 | Intermissions | 0 |
@@ -237,24 +282,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Doris Owen | Lynn Morris | Understudy/Swing |
+| Ken Powell; Stan Herman | Joseph Bernard | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Jerry Bock |
 | composer (incidental music) | Jerry Bock |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
 | director | Gene Saks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Albert Wolsky |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Albert Wolsky |
 | scenic designer | George Jenkins |
 
@@ -262,6 +319,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Victor Samrock |
+| Casting | Terry Fay |
+| Company Manager | Richard Seader |
+| General Manager | Victor Samrock |
+| Press Representative | Lewis Harmon, Mary Ward, Sol Jacobson |
+| Producer | Frederick Brisson |
 | casting | Terry Fay |
 | company manager | Richard Seader |
 | general manager | Victor Samrock |
@@ -272,6 +335,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Fred Hebert |
+| Production Stage Manager | Wayne Carson |
+| Stage Manager | Joseph Bernard |
 | production manager | Fred Hebert |
 | production stage manager | Wayne Carson |
 | stage manager | Joseph Bernard |
@@ -284,6 +350,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | William Goodhart |
+| Writer | William Goodhart |
 | playwright | William Goodhart |
 
 ## Box Office
@@ -310,15 +378,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

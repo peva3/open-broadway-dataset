@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-12-26"
-  closing: null
+  closing: "1939-01-07"
 counts:
   previews: null
   performances: 19
@@ -22,7 +22,7 @@ venues:
     - name: "46th Street Theatre"
       city: "New York"
       start: "1938-12-26"
-      end: null
+      end: "1939-01-07"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Danseuse; Emmy"
+      performer: "Alyce Chapelle"
+      person_id: "4126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flower Girl"
+      performer: "Betti Davis"
+      person_id: "10428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Sharntoff"
+      performer: "Wheeler Dryden"
+      person_id: "109782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kuepelweiser"
+      performer: "Neville Landor"
+      person_id: "84475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kranz"
+      performer: "Douglas Leavitt"
+      person_id: "25703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mitzi"
+      performer: "Mary McCoy"
+      person_id: "76083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Von Schwind"
+      performer: "Joseph Toner"
+      person_id: "60064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Domeyer"
+      performer: "John Wheeler"
+      person_id: "58825"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -182,12 +238,23 @@ people:
       role: "director"
       name: "Edward J Scanlon"
       person_id: "28012"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Scanlon"
+      person_id: "28274"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+    - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
   crew: []
@@ -225,7 +292,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -268,12 +334,13 @@ Blossom Time (1940 film), a Swedish drama film
 | --- | --- |
 | Opened | 1938-12-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-01-07 |
 | Performances | 19 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -286,10 +353,17 @@ No pre-Broadway engagement recorded.
 | Baron Franz Schober | Roy Cropper |
 | Bella Bruna | Charlotte Lansing |
 | Binder | Burt Raeburn |
+| Count Sharntoff | Wheeler Dryden |
+| Danseuse; Emmy | Alyce Chapelle |
+| Domeyer | John Wheeler |
 | Emmy | Alyce Chapelle |
 | Erkmann | Ernest Goodhart |
+| Flower Girl | Betti Davis |
 | Fritzi | Marjorie Ford |
 | Kitzi | Gracie Worth |
+| Kranz | Douglas Leavitt |
+| Kuepelweiser | Neville Landor |
+| Mitzi | Mary McCoy |
 | Mrs. Coberg | Ruth Lockwood |
 | Mrs. Kranz | Zella Russell |
 | Novotny | Harry K Morton |
@@ -303,12 +377,17 @@ No pre-Broadway engagement recorded.
 | Rose | Virginia Vonne |
 | Schubert | Everett Marshall |
 | Vogel | Allen Raymond |
+| Von Schwind | Joseph Toner |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -320,18 +399,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Scanlon |
 | director | Edward J Scanlon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -346,6 +428,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Dorothy Donnelly |
+| Music | Franz Schubert |
+| Music Adaptation | Sigmund Romberg |
+| Writer | Dr. A. M. Willner, Heinz Reichert |
 | bookwriter | Dorothy Donnelly |
 | source material (based on arrangements) | Heinrich Berte |
 | source material (based on music) | Franz Schubert |
@@ -370,7 +456,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

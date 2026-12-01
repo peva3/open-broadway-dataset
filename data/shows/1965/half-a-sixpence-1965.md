@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-04-15"
   opening: "1965-04-25"
   closing: "1966-07-16"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1965-04-25"
+      end: "1966-07-16"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Colonial Theatre"
-        city: "Boston"
-        start: "1965-04-25"
-        end: "1966-07-16"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -289,7 +289,155 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Joel Grey"
+      person_id: "56581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dick Kallman"
+      person_id: "23483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Tanner"
+      person_id: "105978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Singer"
+      performer: "Sean Allan"
+      person_id: "pbp-seanallan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy Student; Dancer"
+      performer: "Sterling Clark"
+      person_id: "101448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Reporter; Singer"
+      performer: "Fred Cline"
+      person_id: "36351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer Asst.; Singer"
+      performer: "Robert Gorman"
+      person_id: "94164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Student; Singer"
+      performer: "Rosanna Huffman"
+      person_id: "96020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Reporter; Singer"
+      performer: "Reid Klein"
+      person_id: "92079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwendolin; Singer"
+      performer: "Ann Rachel"
+      person_id: "5391"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Emma; Kate"
+      performer: "Diane Blair"
+      person_id: "23343"
+      covers: null
+      start: null
+      end: null
+    - character: "Pearce"
+      performer: "Sterling Clark"
+      person_id: "101448"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy Student"
+      performer: "Robert Gorman"
+      person_id: "94164"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann Pornick; Flo"
+      performer: "Reby Howells"
+      person_id: "91921"
+      covers: null
+      start: null
+      end: null
+    - character: "Buggins"
+      performer: "Robert Karl"
+      person_id: "94329"
+      covers: null
+      start: null
+      end: null
+    - character: "Carshot; Young Walshingham"
+      performer: "John Knapp"
+      person_id: "57897"
+      covers: null
+      start: null
+      end: null
+    - character: "Chitterlow; Mr. Shalford"
+      performer: "William Larsen"
+      person_id: "111041"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Botting"
+      performer: "Constance Moffit"
+      person_id: "19592"
+      covers: null
+      start: null
+      end: null
+    - character: "Laura; Victoria"
+      performer: "Sally Ransone"
+      person_id: "97972"
+      covers: null
+      start: null
+      end: null
+    - character: "Girl Student"
+      performer: "Carol Richards"
+      person_id: "14811"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Walsingham"
+      performer: "Trescott Ripley"
+      person_id: "106123"
+      covers: null
+      start: null
+      end: null
+    - character: "Sid Pornick"
+      performer: "Ron Schwinn"
+      person_id: "95685"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen Walsingham"
+      performer: "Eleonore Treiber"
+      person_id: "29276"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -309,6 +457,30 @@ people:
       role: "musical director"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Musical Director"
+      name: "Carmen Coppola"
+      person_id: "pbp-carmencoppola"
+    - department: "music"
+      role: "Composer of Opening Ballet Music"
+      name: "Robert Prince"
+      person_id: "94682"
+    - department: "music"
+      role: "Dance Arrangements and Orchestrations"
+      name: "Robert Prince"
+      person_id: "94682"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -321,8 +493,28 @@ people:
       role: "assistant choreographer"
       name: "Tom Panko"
       person_id: "105550"
+    - department: "direction"
+      role: "Director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Onna White"
+      person_id: "86080"
     - department: "design"
       role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loudon Sainthill"
+      person_id: "68960"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Loudon Sainthill"
+      person_id: "68960"
+    - department: "design"
+      role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
   producers:
@@ -332,6 +524,18 @@ people:
     - role: "producer"
       name: "Inc. Stevens Productions"
       person_id: "101736"
+    - role: "Producer"
+      name: "Allen-Hodgdon, Inc."
+      person_id: "pbp-allenhodgdoninc"
+    - role: "Producer"
+      name: "Stevens Productions, Inc."
+      person_id: "pbp-stevensproductionsinc"
+    - role: "Producer"
+      name: "Harold Fielding"
+      person_id: "43274"
+    - role: "Associate Producer"
+      name: "Jane C Nussbaum"
+      person_id: "52500"
   crew:
     - role: "stage manager"
       name: "Ernest Austin"
@@ -342,8 +546,205 @@ people:
     - role: "assistant stage manager"
       name: "William Larsen"
       person_id: "111041"
+    - role: "Production Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Stage Manager"
+      name: "Ernest Austin"
+      person_id: "31444"
+    - role: "Assistant Stage Manager"
+      name: "William Larsen"
+      person_id: "111041"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Fred Cline"
+      person_id: "36351"
+      character: "1st Reporter; Carshot"
+    - role: "Replacement Performer"
+      name: "Ted Bloecher"
+      person_id: "103177"
+      character: "2nd Reporter; Singer"
+    - role: "Replacement Performer"
+      name: "Anne Rogers"
+      person_id: "5905"
+      character: "Ann Pornick"
+    - role: "Replacement Performer"
+      name: "Rosanna Huffman"
+      person_id: "96020"
+      character: "Ann Pornick"
+    - role: "Replacement Performer"
+      name: "Grover Dale"
+      person_id: "42124"
+      character: "Arthur Kipps"
+    - role: "Replacement Performer"
+      name: "Kenneth Nelson"
+      person_id: "63410"
+      character: "Arthur Kipps"
+    - role: "Replacement Performer"
+      name: "Norman Allen"
+      person_id: "85353"
+      character: "Arthur Kipps"
+    - role: "Replacement Performer"
+      name: "Patrick Cummings"
+      person_id: "87165"
+      character: "Boy Student; Dancer; Pearce"
+    - role: "Replacement Performer"
+      name: "Brown Bradley"
+      person_id: "pbp-brownbradley"
+      character: "Boy Student; Photographer Asst.; Singer"
+    - role: "Replacement Performer"
+      name: "Stanley Simmonds"
+      person_id: "100955"
+      character: "Carshot; Mr. Shalford"
+    - role: "Replacement Performer"
+      name: "Roger C Carmel"
+      person_id: "95360"
+      character: "Chitterlow"
+    - role: "Replacement Performer"
+      name: "Robert Urquhart"
+      person_id: "pbp-roberturquhart"
+      character: "Chitterlow"
+    - role: "Replacement Performer"
+      name: "Denise Winston"
+      person_id: "22985"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Alex MacKay"
+      person_id: "2515"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Kathleen Doherty"
+      person_id: "62467"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Ben Gillespie"
+      person_id: "9190"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Fabian Stuart"
+      person_id: "pbp-fabianstuart"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Eric Paynter"
+      person_id: "pbp-ericpaynter"
+      character: "Dancer; Boy Student"
+    - role: "Replacement Performer"
+      name: "Consuelo Moran"
+      person_id: "pbp-consuelomoran"
+      character: "Dancer; Emma"
+    - role: "Replacement Performer"
+      name: "Susan Platt"
+      person_id: "pbp-susanplatt"
+      character: "Dancer; Kate"
+    - role: "Replacement Performer"
+      name: "Marion Fels"
+      person_id: "74046"
+      character: "Dancer; Laura"
+    - role: "Replacement Performer"
+      name: "George Tregre"
+      person_id: "39500"
+      character: "Dancer; Pearce"
+    - role: "Replacement Performer"
+      name: "Loren Hightower"
+      person_id: "68541"
+      character: "Dancer; Pearce"
+    - role: "Replacement Performer"
+      name: "Richard Lyle"
+      person_id: "92934"
+      character: "Dancer; Sid Pornick"
+    - role: "Replacement Performer"
+      name: "Margot Head"
+      person_id: "72879"
+      character: "Dancer; Victoria"
+    - role: "Replacement Performer"
+      name: "Sharon Herr"
+      person_id: "pbp-sharonherr"
+      character: "Emma"
+    - role: "Replacement Performer"
+      name: "Lindybeth Wiles"
+      person_id: "pbp-lindybethwiles"
+      character: "Flo"
+    - role: "Replacement Performer"
+      name: "Barbara Dombre"
+      person_id: "pbp-barbaradombre"
+      character: "Gwendolin; Singer"
+    - role: "Replacement Performer"
+      name: "Susan Carr"
+      person_id: "102051"
+      character: "Helen Walsingham"
+    - role: "Replacement Performer"
+      name: "Gwyda DonHowe"
+      person_id: "42465"
+      character: "Helen Walsingham"
+    - role: "Replacement Performer"
+      name: "Mimi B Wallace"
+      person_id: "80165"
+      character: "Kate"
+    - role: "Replacement Performer"
+      name: "Pamela Simpson"
+      person_id: "86684"
+      character: "Mrs. Botting; Mrs. Walsingham"
+    - role: "Replacement Performer"
+      name: "Jean Cameron"
+      person_id: "53461"
+      character: "Mrs. Walsingham"
+    - role: "Replacement Performer"
+      name: "Colette Melville"
+      person_id: "pbp-colettemelville"
+      character: "Mrs. Walsingham"
+    - role: "Replacement Performer"
+      name: "Tony Wells"
+      person_id: "105990"
+      character: "Photographer; Singer"
+    - role: "Replacement Performer"
+      name: "Carl Esser"
+      person_id: "pbp-carlesser"
+      character: "Sid Pornick"
+    - role: "Replacement Performer"
+      name: "Ron Schwinn"
+      person_id: "95685"
+      character: "Sid Pornick; Buggins"
+    - role: "Replacement Performer"
+      name: "Charlise Mallory"
+      person_id: "pbp-charlisemallory"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Jerry Grant"
+      person_id: "pbp-jerrygrant"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Joachim Fels"
+      person_id: "pbp-joachimfels"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Jeanne Shea"
+      person_id: "54030"
+      character: "Singer; Girl Student; Ann Pornick"
+    - role: "Replacement Performer"
+      name: "Faith Compo"
+      person_id: "33376"
+      character: "Singer; Girl Student; Mrs. Botting"
+    - role: "Replacement Performer"
+      name: "Henrietta Valor"
+      person_id: "45964"
+      character: "Singer; Mrs. Botting"
+    - role: "Replacement Performer"
+      name: "Rex Downey"
+      person_id: "pbp-rexdowney"
+      character: "Singer; Young Walshingham"
+    - role: "Replacement Performer"
+      name: "Kathy Doherty"
+      person_id: "pbp-kathydoherty"
+      character: "Victoria; Flo"
+    - role: "Replacement Performer"
+      name: "Remak Ramsay"
+      person_id: "92101"
+      character: "Young Walshingham"
+    - role: "Replacement Performer"
+      name: "John D Irving"
+      person_id: "57210"
+      character: "Young Walshingham; Chitterlow"
 box_office:
   source: null
   first_week: null
@@ -508,18 +909,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -540,7 +936,7 @@ sources:
 
 # Half a Sixpence
 
-*Original musical · opened 25 April 1965 at the Colonial Theatre, Boston*
+*Original musical · opened 25 April 1965 at the Broadhurst Theatre, New York*
 
 ## Summary
 
@@ -551,28 +947,28 @@ Half a Sixpence is a 1963 musical comedy based on the 1905 novel Kipps by H. G. 
 | Field | Value |
 | --- | --- |
 | Opened | 1965-04-25 |
-| Previewed from | — |
+| Previewed from | 1965-04-15 |
+| Previews | unknown |
 | Closed | 1966-07-16 |
 | Performances | 511 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Colonial Theatre | Boston | 1965-04-25 | 1966-07-16 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| 1st Reporter; Singer | Reid Klein |
+| 2nd Reporter; Singer | Fred Cline |
 | Ann Pornick | Polly James |
 | Arthur Kipps | Tommy Steele |
+| Boy Student; Dancer | Sterling Clark |
 | Buggins | Norman Allen |
 | Carshot | William Larsen |
 | Chitterlow | James Grout |
@@ -586,7 +982,9 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Sally Ransone |
 | Emma | Reby Howells |
 | Flo | Michele Hardy |
+| Girl Student; Singer | Rosanna Huffman |
 | Gwendolin | Ann Rachel |
+| Gwendolin; Singer | Ann Rachel |
 | Helen Walsingham | Carrie Nye |
 | Kate | Louise Quick |
 | Laura | Eleonore Treiber |
@@ -596,6 +994,8 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Pearce | Grover Dale |
 | Photographer | "i" Sean Allan |
 | Photographer Asst. | Robert Gorman |
+| Photographer Asst.; Singer | Robert Gorman |
+| Photographer; Singer | Sean Allan |
 | Sid Pornick | Will Mackenzie |
 | Singer | Carol Richards |
 | Singer | "ii" Carol Richards |
@@ -606,6 +1006,9 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singer | Max Norman |
 | Singer | Reid Klein |
 | Singer | Rosanna Huffman |
+| Unnamed role | Tony Tanner |
+| Unnamed role | Dick Kallman |
+| Unnamed role | Joel Grey |
 | Victoria | Sally Lee |
 | Young Walshingham | John Cleese |
 
@@ -613,12 +1016,83 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ann Pornick; Flo | Reby Howells | Understudy/Swing |
+| Boy Student | Robert Gorman | Understudy/Swing |
+| Buggins | Robert Karl | Understudy/Swing |
+| Carshot; Young Walshingham | John Knapp | Understudy/Swing |
+| Chitterlow; Mr. Shalford | William Larsen | Understudy/Swing |
+| Emma; Kate | Diane Blair | Understudy/Swing |
+| Girl Student | Carol Richards | Understudy/Swing |
+| Helen Walsingham | Eleonore Treiber | Understudy/Swing |
+| Laura; Victoria | Sally Ransone | Understudy/Swing |
+| Mrs. Botting | Constance Moffit | Understudy/Swing |
+| Mrs. Walsingham | Trescott Ripley | Understudy/Swing |
+| Pearce | Sterling Clark | Understudy/Swing |
+| Sid Pornick | Ron Schwinn | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Reporter; Carshot | Fred Cline | Replacement Performer |
+| 2nd Reporter; Singer | Ted Bloecher | Replacement Performer |
+| Ann Pornick | Anne Rogers | Replacement Performer |
+| Ann Pornick | Rosanna Huffman | Replacement Performer |
+| Arthur Kipps | Grover Dale | Replacement Performer |
+| Arthur Kipps | Kenneth Nelson | Replacement Performer |
+| Arthur Kipps | Norman Allen | Replacement Performer |
+| Boy Student; Dancer; Pearce | Patrick Cummings | Replacement Performer |
+| Boy Student; Photographer Asst.; Singer | Brown Bradley | Replacement Performer |
+| Carshot; Mr. Shalford | Stanley Simmonds | Replacement Performer |
+| Chitterlow | Roger C Carmel | Replacement Performer |
+| Chitterlow | Robert Urquhart | Replacement Performer |
+| Dancer | Denise Winston | Replacement Performer |
+| Dancer | Alex MacKay | Replacement Performer |
+| Dancer | Kathleen Doherty | Replacement Performer |
+| Dancer | Ben Gillespie | Replacement Performer |
+| Dancer | Fabian Stuart | Replacement Performer |
+| Dancer; Boy Student | Eric Paynter | Replacement Performer |
+| Dancer; Emma | Consuelo Moran | Replacement Performer |
+| Dancer; Kate | Susan Platt | Replacement Performer |
+| Dancer; Laura | Marion Fels | Replacement Performer |
+| Dancer; Pearce | George Tregre | Replacement Performer |
+| Dancer; Pearce | Loren Hightower | Replacement Performer |
+| Dancer; Sid Pornick | Richard Lyle | Replacement Performer |
+| Dancer; Victoria | Margot Head | Replacement Performer |
+| Emma | Sharon Herr | Replacement Performer |
+| Flo | Lindybeth Wiles | Replacement Performer |
+| Gwendolin; Singer | Barbara Dombre | Replacement Performer |
+| Helen Walsingham | Susan Carr | Replacement Performer |
+| Helen Walsingham | Gwyda DonHowe | Replacement Performer |
+| Kate | Mimi B Wallace | Replacement Performer |
+| Mrs. Botting; Mrs. Walsingham | Pamela Simpson | Replacement Performer |
+| Mrs. Walsingham | Jean Cameron | Replacement Performer |
+| Mrs. Walsingham | Colette Melville | Replacement Performer |
+| Photographer; Singer | Tony Wells | Replacement Performer |
+| Sid Pornick | Carl Esser | Replacement Performer |
+| Sid Pornick; Buggins | Ron Schwinn | Replacement Performer |
+| Singer | Charlise Mallory | Replacement Performer |
+| Singer | Jerry Grant | Replacement Performer |
+| Singer | Joachim Fels | Replacement Performer |
+| Singer; Girl Student; Ann Pornick | Jeanne Shea | Replacement Performer |
+| Singer; Girl Student; Mrs. Botting | Faith Compo | Replacement Performer |
+| Singer; Mrs. Botting | Henrietta Valor | Replacement Performer |
+| Singer; Young Walshingham | Rex Downey | Replacement Performer |
+| Victoria; Flo | Kathy Doherty | Replacement Performer |
+| Young Walshingham | Remak Ramsay | Replacement Performer |
+| Young Walshingham; Chitterlow | John D Irving | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer of Opening Ballet Music | Robert Prince |
+| Dance Arrangements and Orchestrations | Robert Prince |
+| Music Orchestrator | Jim Tyler |
+| Musical Director | Carmen Coppola, Stanley Lebowsky |
+| Vocal Arrangements | Buster Davis |
 | composer | David Heneker |
 | musical director | Stanley Lebowsky |
 | orchestrator | Jim Tyler |
@@ -628,6 +1102,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Onna White |
+| Director | Gene Saks |
 | assistant choreographer | Tom Panko |
 | choreographer | Onna White |
 | director | Gene Saks |
@@ -636,12 +1112,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Loudon Sainthill |
+| Lighting Design | Jules Fisher |
+| Scenic Designer | Loudon Sainthill |
 | lighting designer | Jules Fisher |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Jane C Nussbaum |
+| Casting | Terry Fay |
+| Company Manager | Ben Rosenberg |
+| General Manager | Victor Samrock |
+| General Press Representative | Bill Doll &amp; Company, Inc. |
+| Press Representative | Bob Ullman, Midori Tsuji, Richard Spittel, Robert Ganshaw |
+| Producer | Allen-Hodgdon, Inc., Harold Fielding, Stevens Productions, Inc. |
 | associate producer | Jane C Nussbaum |
 | casting | Terry Fay |
 | company manager | Ben Rosenberg |
@@ -654,6 +1140,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Larsen |
+| Production Stage Manager | Terence J. Little |
+| Stage Manager | Ernest Austin |
 | assistant stage manager | William Larsen |
 | production stage manager | Terence Little |
 | stage manager | Ernest Austin |
@@ -666,6 +1155,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Kipps" | HG Wells |
+| Book | Beverley Cross |
+| Costume Supervisor | Jane Greenwood |
+| Dance Captain | Eleonore Treiber |
+| Lyrics | David Heneker |
+| Music | David Heneker |
+| Orchestra Personnel Manager | Morris Stonzek |
 | bookwriter | Beverley Cross |
 | costume supervisor | Jane Greenwood |
 | dance captain | Eleonore Treiber |
@@ -706,16 +1202,13 @@ The musical tells the tale of the changing fortunes of Arthur Kipps, an orphan a
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

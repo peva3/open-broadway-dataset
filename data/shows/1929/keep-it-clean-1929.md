@@ -156,6 +156,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Mlle. Amerique"
+      person_id: "pbp-mlleamerique"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Diana Anitra"
+      person_id: "pbp-dianaanitra"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helene Bradley"
+      person_id: "pbp-helenebradley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Franklyn Farnum"
+      person_id: "36217"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -168,8 +196,22 @@ people:
       role: "director"
       name: "William Morrissey"
       person_id: "111207"
+    - department: "direction"
+      role: "Director"
+      name: "Will Morrissey"
+      person_id: "110018"
+    - department: "direction"
+      role: "Director"
+      name: "Russell Markert"
+      person_id: "96977"
   producers:
     - role: "producer"
+      name: "John Hickey Jr."
+      person_id: "57718"
+    - role: "Producer"
+      name: "William Duffy"
+      person_id: "pbp-williamduffy"
+    - role: "Producer"
       name: "John Hickey Jr."
       person_id: "57718"
   crew: []
@@ -244,6 +286,7 @@ Keep It Clean is a 1956 British black-and-white comedy film directed by David Pa
 | --- | --- |
 | Opened | 1929-06-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-07-06 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -265,6 +308,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Douglas Stanbury |
 | Ensemble | Edith Murray |
 | Ensemble | Frank Farnam |
+| Ensemble | Franklyn Farnum |
 | Ensemble | Helen Gleason |
 | Ensemble | Jim Harkins |
 | Ensemble | Jimmie O'Brien |
@@ -277,12 +321,19 @@ No pre-Broadway engagement recorded.
 | Ensemble | Amerique |
 | Ensemble | Pauline Gaskins |
 | Ensemble | Rosemary Ryder |
+| Ensemble | Diana Anitra |
+| Ensemble | Helene Bradley |
+| Ensemble | Mlle. Amerique |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -294,6 +345,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Russell Markert, Will Morrissey |
 | director | William Morrissey |
 
 ## Design
@@ -304,6 +356,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Hickey Jr., William Duffy |
 | producer | John Hickey Jr. |
 
 ## Stage Crew
@@ -318,6 +371,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Jimmy Duffy, Will Morrissey |
+| Music | Benny Ryan, Charles Tobias, Clarence Gaskill, Harry Archer, Harry Converse, Homer Violinsky, James Hanley, Jimmy Duffy, Lester Lee |
 | bookwriter | Will Morrissey |
 
 ## Box Office

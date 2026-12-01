@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Uncle Jeff"
+      performer: "William H Post"
+      person_id: "110766"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +143,15 @@ people:
       role: "director (staging)"
       name: "Richard Boleslavsky"
       person_id: "92538"
+    - department: "direction"
+      role: "Staging"
+      name: "Richard Boleslavsky"
+      person_id: "92538"
   producers:
     - role: "producer"
+      name: "Russell Janney"
+      person_id: "96966"
+    - role: "Producer"
       name: "Russell Janney"
       person_id: "96966"
   crew: []
@@ -206,6 +220,7 @@ sources:
 | --- | --- |
 | Opened | 1927-01-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -235,12 +250,17 @@ No pre-Broadway engagement recorded.
 | The Hardy Brothers | James Green |
 | The Judge of the Races | Morgan Wallace |
 | Uncle Jeff | W H Post |
+| Uncle Jeff | William H Post |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -250,6 +270,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Richard Boleslavsky |
 | director (staging) | Richard Boleslavsky |
 
 ## Design
@@ -260,6 +281,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Russell Janney |
 | producer | Russell Janney |
 
 ## Stage Crew
@@ -274,6 +296,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Kate Horton |
 | playwright | Kate Horton |
 
 ## Box Office

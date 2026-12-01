@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1963-09-24"
       end: "1963-09-24"
@@ -149,12 +149,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Victor"
+      performer: "John Boruff"
+      person_id: "56933"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucha Moreno"
+      performer: "Sally Kirkland"
+      person_id: "97947"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Dawn"
+      performer: "Afnee McClain"
+      person_id: "1254"
+      covers: null
+      start: null
+      end: null
+    - character: "David Sawyer; Rip Calabria"
+      performer: "Jere Michael"
+      person_id: "54696"
+      covers: null
+      start: null
+      end: null
+    - character: "Winston Sawyer"
+      performer: "Michael O'Sullivan"
+      person_id: "79029"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "direction"
+      role: "Director"
       name: "Herman Shumlin"
       person_id: "46845"
     - department: "design"
@@ -165,6 +199,18 @@ people:
       role: "lighting designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Edith Lutyens"
+      person_id: "27129"
   producers:
     - role: "producer (in association with)"
       name: "Nelson Morris"
@@ -172,10 +218,22 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "stage manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "Stage Manager"
+      name: "Michael Thoma"
+      person_id: "79226"
+    - role: "Stage Manager"
+      name: "Joseph Brownstone"
+      person_id: "59445"
   orchestra: []
   replacements: []
 box_office:
@@ -207,12 +265,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -231,7 +287,7 @@ sources:
 
 # Bicycle Ride to Nevada
 
-*Original play · opened 24 September 1963 at the Cort Theatre (Broadway), New York*
+*Original play · opened 24 September 1963 at the Cort Theatre, New York*
 
 ## Run
 
@@ -239,11 +295,12 @@ sources:
 | --- | --- |
 | Opened | 1963-09-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-09-24 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -276,7 +333,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| David Sawyer; Rip Calabria | Jere Michael | Understudy/Swing |
+| Lucha Moreno | Sally Kirkland | Understudy/Swing |
+| Sally Dawn | Afnee McClain | Understudy/Swing |
+| Victor | John Boruff | Understudy/Swing |
+| Winston Sawyer | Michael O'Sullivan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -286,12 +353,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | director | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Edith Lutyens |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Edith Lutyens |
 | lighting designer | Howard Bay |
 
@@ -299,6 +370,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Judith S Davidson, Ruth Cage, Samuel Lurie |
+| Producer | Herman Shumlin, Roger L Stevens |
 | press representative | Samuel Lurie |
 | producer | Roger L Stevens |
 | producer (in association with) | Nelson Morris |
@@ -307,6 +380,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Joseph Brownstone, Michael Thoma |
 | stage manager | Michael Thoma |
 
 ## Orchestra
@@ -317,6 +391,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel "Dangerfield" | Barnaby Conrad |
+| Produced In Association With | Nelson Morris, Randolph Hale |
+| Writer | Robert Thom |
 | playwright | Robert Thom |
 
 ## Box Office
@@ -338,7 +415,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -346,7 +422,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

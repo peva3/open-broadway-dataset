@@ -115,6 +115,10 @@ people:
       role: "director (staging)"
       name: "Sam Spewack"
       person_id: "98206"
+    - department: "direction"
+      role: "Staging"
+      name: "Sam Spewack"
+      person_id: "98206"
     - department: "design"
       role: "costume designer"
       name: "Grace Houston"
@@ -123,12 +127,26 @@ people:
       role: "scenic designer"
       name: "Lester Polakov"
       person_id: "66863"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
   producers:
     - role: "producer"
       name: "Bella Spewack"
       person_id: "9052"
+    - role: "Producer"
+      name: "Bella Spewack"
+      person_id: "9052"
   crew:
     - role: "stage manager"
+      name: "William Chambers"
+      person_id: "110378"
+    - role: "Stage Manager"
       name: "William Chambers"
       person_id: "110378"
   orchestra: []
@@ -194,6 +212,7 @@ sources:
 | --- | --- |
 | Opened | 1950-11-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-12-16 |
 | Performances | 25 |
 | Intermissions | 0 |
@@ -227,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -235,12 +258,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Sam Spewack |
 | director (staging) | Sam Spewack |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Grace Houston |
+| Scenic Design | Lester Polakov |
 | costume designer | Grace Houston |
 | scenic designer | Lester Polakov |
 
@@ -248,12 +274,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bella Spewack |
 | producer | Bella Spewack |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | William Chambers |
 | stage manager | William Chambers |
 
 ## Orchestra
@@ -264,6 +292,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sam Spewack |
 | playwright | Sam Spewack |
 
 ## Box Office

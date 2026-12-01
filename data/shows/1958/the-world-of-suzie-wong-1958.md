@@ -324,12 +324,65 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ben Jeffcoat; Ben Jeffcoat"
+      performer: "Ron Randell"
+      person_id: "95677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ah Tong; Ah Tong"
+      performer: "Stephen Cheng"
+      person_id: "101223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George O'Neill; George O'Neill"
+      performer: "Noel Leslie"
+      person_id: "85101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bystander; Waiter"
+      performer: "Viraj Amonsin"
+      person_id: "107758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flower of the Bar; Lily"
+      performer: "Ellen Davalos"
+      person_id: "29915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Typhoo"
+      performer: "Sirat"
+      person_id: "pbp-sirat"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwenny"
+      performer: "Takayo"
+      person_id: "pbp-takayo"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Director"
       name: "Joshua Logan"
       person_id: "60363"
     - department: "design"
@@ -348,6 +401,18 @@ people:
       role: "assistant scenic designer"
       name: "Ming Cho Lee"
       person_id: "80250"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
   producers:
     - role: "assistant to the producer"
       name: "Edward Fuller"
@@ -355,6 +420,15 @@ people:
     - role: "producer"
       name: "Seven Arts Productions"
       person_id: "99358"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Seven Arts Productions"
+      person_id: "99358"
+    - role: "Producer"
+      name: "Mansfield Prods."
+      person_id: "pbp-mansfieldprods"
   crew:
     - role: "stage manager"
       name: "John Drew Devereaux"
@@ -365,8 +439,42 @@ people:
     - role: "assistant stage manager"
       name: "\"ii\" William Garrett"
       person_id: "110664"
+    - role: "Stage Manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+    - role: "Assistant Stage Manager"
+      name: "William Garrett"
+      person_id: "pbp-williamgarrett"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Douglas Gordon"
+      person_id: "25676"
+      character: "British Officer; British Sailor"
+    - role: "Replacement Performer"
+      name: "Ireae Tsu"
+      person_id: "pbp-ireaetsu"
+      character: "Fifi"
+    - role: "Replacement Performer"
+      name: "Jeri Miyazaki"
+      person_id: "pbp-jerimiyazaki"
+      character: "Gwenny"
+    - role: "Replacement Performer"
+      name: "Chase Crosley"
+      person_id: "pbp-chasecrosley"
+      character: "Kay Fletcher"
+    - role: "Replacement Performer"
+      name: "Miel Saan"
+      person_id: "pbp-mielsaan"
+      character: "Lily"
+    - role: "Replacement Performer"
+      name: "William Garrett"
+      person_id: "pbp-williamgarrett"
+      character: "Sailor"
+    - role: "Replacement Performer"
+      name: "Janice Meshkoff"
+      person_id: "52994"
+      character: "Tourist"
 box_office:
   source: null
   first_week: null
@@ -452,6 +560,7 @@ The World of Suzie Wong is a 1958-premiered stage play, adapted from the eponymo
 | --- | --- |
 | Opened | 1958-10-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-01-02 |
 | Performances | 508 |
 | Intermissions | 0 |
@@ -468,9 +577,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ah Tong | Stephen Cheng |
+| Ah Tong; Ah Tong | Stephen Cheng |
 | Ben Jeffcoat | Ron Randell |
+| Ben Jeffcoat; Ben Jeffcoat | Ron Randell |
 | British Sailor | David Kitchen |
 | Bystander | Viraj Amonsin |
+| Bystander; Waiter | Viraj Amonsin |
 | Child | Sufei T'ang |
 | Child | Hokon T'ang |
 | Chinese Officer | Clifford Arashi |
@@ -481,8 +593,11 @@ No pre-Broadway engagement recorded.
 | Flower of the Bar | Jin Jin Mai |
 | Flower of the Bar | Linda Ho |
 | Flower of the Bar | Meiyu Chang |
+| Flower of the Bar; Lily | Ellen Davalos |
 | George O'Neill | Noel Leslie |
+| George O'Neill; George O'Neill | Noel Leslie |
 | Gwenny | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Gwenny | Takayo |
 | Kay Fletcher | Sarah Marshall |
 | Lily | Ellen Davalos |
 | Minnie Ho | Mary Mon Toy |
@@ -505,6 +620,7 @@ No pre-Broadway engagement recorded.
 | Suzie Wong | France Nuyen |
 | Tourist | Fred Starbuck |
 | Tourist | Kathleen Widdoes |
+| Typhoo | Sirat |
 | Vendor | Tsunao Sato |
 | Vendor | Ichisuki Ishikawa |
 | Vendor | John Mamo |
@@ -516,6 +632,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| British Officer; British Sailor | Douglas Gordon | Replacement Performer |
+| Fifi | Ireae Tsu | Replacement Performer |
+| Gwenny | Jeri Miyazaki | Replacement Performer |
+| Kay Fletcher | Chase Crosley | Replacement Performer |
+| Lily | Miel Saan | Replacement Performer |
+| Sailor | William Garrett | Replacement Performer |
+| Tourist | Janice Meshkoff | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -524,12 +652,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joshua Logan |
 | director | Joshua Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Dorothy Jeakins |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant scenic designer | Ming Cho Lee |
 | associate lighting designer | John Harvey |
 | costume designer | Dorothy Jeakins |
@@ -539,6 +671,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Vince McKnight |
+| General Manager | Jack Schlissel |
+| Press Representative | Frank Goodman, James D Proctor, Merle Debuskey, Seymour Krawitz |
+| Producer | David Merrick, Mansfield Prods., Seven Arts Productions |
 | assistant to the producer | Edward Fuller |
 | company manager | Vince McKnight |
 | general manager | Jack Schlissel |
@@ -550,6 +686,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Garrett |
+| Stage Manager | John Drew Devereaux |
 | assistant stage manager | "ii" William Garrett |
 | production stage manager | Neil Hartley |
 | stage manager | John Drew Devereaux |
@@ -562,6 +700,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "How Can You Forget?" lyrics | Lorenz Hart |
+| "How Can You Forget?" music | Richard Rodgers |
+| Based on the novel by | Richard Mason |
+| Paintings by | Wade Reynolds |
+| Special arrangements | Benny Goodman |
+| Speech Consultant | Dr. Simon R. Mitchneck |
+| Writer | Paul Osborn |
 | assistant to mr. logan | Joseph Curtis |
 | assistant to mr. merrick | Eduard Fuller |
 | playwright | Paul Osborn |

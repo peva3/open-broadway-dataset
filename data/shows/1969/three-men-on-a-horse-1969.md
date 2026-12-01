@@ -13,13 +13,13 @@ dates:
   opening: "1969-10-16"
   closing: "1970-01-10"
 counts:
-  previews: null
+  previews: 4
   performances: 100
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1969-10-16"
       end: "1970-01-10"
@@ -142,12 +142,80 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "John Svar"
+      person_id: "58627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gloria Bleezarde"
+      person_id: "41027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Wallace Engelhardt"
+      person_id: "108820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary K Wells"
+      person_id: "75939"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mr. Carver"
+      performer: "Gordon B Clarke"
+      person_id: "41236"
+      covers: null
+      start: null
+      end: null
+    - character: "Mabel"
+      performer: "Gloria Bleezarde"
+      person_id: "41027"
+      covers: null
+      start: null
+      end: null
+    - character: "Audrey Trowbridge; Gloria"
+      performer: "Dorothy Chace"
+      person_id: "24930"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie; Harry; Patsy"
+      performer: "Don Simms"
+      person_id: "24107"
+      covers: null
+      start: null
+      end: null
+    - character: "Clarence Dobbins; Erwin Trowbridge"
+      performer: "John Svar"
+      person_id: "58627"
+      covers: null
+      start: null
+      end: null
+    - character: "Delivery Boy; Frankie"
+      performer: "D Brian Wallach"
+      person_id: "20306"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Director"
       name: "George Abbott"
       person_id: "38274"
     - department: "design"
@@ -162,6 +230,22 @@ people:
       role: "lighting designer"
       name: "Fred Allison"
       person_id: "36286"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boyd Dumrose"
+      person_id: "12538"
+    - department: "design"
+      role: "Costume Design"
+      name: "A Christina Giannini"
+      person_id: "150"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Fred Allison"
+      person_id: "36286"
+    - department: "design"
+      role: "Women's hairstyles & makeup"
+      name: "Joey Patton"
+      person_id: "pbp-joeypatton"
   producers:
     - role: "producer (in association with)"
       name: "Henry R Stern"
@@ -169,6 +253,15 @@ people:
     - role: "producer"
       name: "Leonard J Goldberg"
       person_id: "66394"
+    - role: "Producer"
+      name: "Ken Gaston"
+      person_id: "pbp-kengaston"
+    - role: "Producer"
+      name: "Leonard J Goldberg"
+      person_id: "66394"
+    - role: "Producer"
+      name: "Bud Fillippo"
+      person_id: "pbp-budfillippo"
   crew:
     - role: "assistant stage manager"
       name: "Kant"
@@ -176,6 +269,12 @@ people:
     - role: "production stage manager"
       name: "Wade Miller"
       person_id: "108754"
+    - role: "Production Stage Manager"
+      name: "Wade Miller"
+      person_id: "108754"
+    - role: "Assistant Stage Manager"
+      name: "Duke Kant"
+      person_id: "pbp-dukekant"
   orchestra: []
   replacements: []
 box_office:
@@ -207,11 +306,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -234,7 +331,7 @@ sources:
 
 # Three Men on a Horse
 
-*Revival play · opened 16 October 1969 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 16 October 1969 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -246,11 +343,12 @@ Three Men on a Horse is a three-act farce co-authored by John Cecil Holm and Geo
 | --- | --- |
 | Opened | 1969-10-16 |
 | Previewed from | — |
+| Previews | 4 |
 | Closed | 1970-01-10 |
 | Performances | 100 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -270,6 +368,7 @@ No pre-Broadway engagement recorded.
 | Erwin Trowbridge | Jack Gilford |
 | Frankie | Al Nesor |
 | Gloria | Gloria Bleezarde |
+| Harry | Wallace Engelhardt |
 | Harry | Wally Englehardt |
 | Hotel Maid | Dorothy Chace |
 | Mabel | Dorothy Loudon |
@@ -277,12 +376,26 @@ No pre-Broadway engagement recorded.
 | Mr. Carver | Paul Ford |
 | Patsy | Sam Levene |
 | The Tailor | D Brian Wallach |
+| Unnamed role | Gloria Bleezarde |
+| Unnamed role | John Svar |
+| Unnamed role | Mary K Wells |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Audrey Trowbridge; Gloria | Dorothy Chace | Understudy/Swing |
+| Charlie; Harry; Patsy | Don Simms | Understudy/Swing |
+| Clarence Dobbins; Erwin Trowbridge | John Svar | Understudy/Swing |
+| Delivery Boy; Frankie | D Brian Wallach | Understudy/Swing |
+| Mabel | Gloria Bleezarde | Understudy/Swing |
+| Mr. Carver | Gordon B Clarke | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -292,12 +405,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | director | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | A Christina Giannini |
+| Lighting Design | Fred Allison |
+| Scenic Design | Boyd Dumrose |
+| Women's hairstyles & makeup | Joey Patton |
 | costume designer | A Christina Giannini |
 | lighting designer | Fred Allison |
 | scenic designer | Boyd Dumrose |
@@ -306,6 +424,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| General Manager | Barry Hoffman, Helen Richards |
+| Press Representative | David Lipsky, Lisa Lipsky |
+| Producer | Bud Fillippo, Ken Gaston, Leonard J Goldberg |
 | advertising | Lawrence Weiner |
 | general manager | Helen Richards |
 | producer | Leonard J Goldberg |
@@ -315,6 +437,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Duke Kant |
+| Production Stage Manager | Wade Miller |
 | assistant stage manager | Kant |
 | production stage manager | Wade Miller |
 
@@ -326,6 +450,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Bert Andrews |
+| Produced in association with | Henry R Stern |
+| Writer | George Abbott, John Cecil Holm |
 | playwright | John Cecil Holm |
 | production photographer | Bert Andrews |
 
@@ -348,14 +475,13 @@ Mild-mannered Erwin Trowbridge, bored with his suburban New Jersey life with his
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

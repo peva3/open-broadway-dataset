@@ -87,8 +87,20 @@ people:
       role: "director (staging)"
       name: "Jean Louis Barrault"
       person_id: "53829"
+    - department: "direction"
+      role: "Staging"
+      name: "Jean Louis Barrault"
+      person_id: "53829"
     - department: "design"
       role: "scenic designer"
+      name: "Jean Denis Malclés"
+      person_id: "53822"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jean Denis Malclés"
+      person_id: "53822"
+    - department: "design"
+      role: "Costume Design"
       name: "Jean Denis Malclés"
       person_id: "53822"
   producers:
@@ -96,6 +108,9 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
       name: "S Hurok"
       person_id: "97617"
   crew: []
@@ -163,6 +178,7 @@ sources:
 | --- | --- |
 | Opened | 1952-11-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-11-29 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -192,6 +208,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -200,18 +220,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jean Louis Barrault |
 | director (staging) | Jean Louis Barrault |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jean Denis Malclés |
+| Scenic Design | Jean Denis Malclés |
 | scenic designer | Jean Denis Malclés |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | S Hurok |
 | producer | S Hurok |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -227,6 +251,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Ministry of Foreign Affairs of the French Government |
+| Produced under the Auspices of | Ministry of Foreign Affairs of the French Government |
+| Writer | Jean Anouilh |
 | playwright | Jean Anouilh |
 
 ## Box Office

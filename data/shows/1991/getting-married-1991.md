@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1991-06-07"
   opening: "1991-06-26"
   closing: "1991-08-25"
 counts:
-  previews: null
+  previews: 22
   performances: 70
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1991-06-26"
       end: "1991-08-25"
@@ -142,7 +142,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Oliver Cromwell Soames (Anthony)"
+      performer: "Walter Bobbie"
+      person_id: "108942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The General (Boxer)"
+      performer: "Nicolas Coster"
+      person_id: "84758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecil Sykes"
+      performer: "John David Cullum"
+      person_id: "57232"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Reginald Bridgenorth; The Beadle; The Bishop; The General (Boxer); William Collins"
+      performer: "Burt Edwards"
+      person_id: "13546"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith Bridgenorth; Leo"
+      performer: "Alexandra Napier"
+      person_id: "2758"
+      covers: null
+      start: null
+      end: null
+    - character: "Lesbia Grantham; Mrs. Bridgenorth; Mrs. George Collins"
+      performer: "Alexandra O'Karma"
+      person_id: "2760"
+      covers: null
+      start: null
+      end: null
+    - character: "Cecil Sykes; Oliver Cromwell Soames (Anthony); St. John Hotchkiss"
+      performer: "Guy Paul"
+      person_id: "42363"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -158,6 +203,22 @@ people:
       role: "circle in the square assoc. managing director for operations"
       name: "William Schaeffer"
       person_id: "111456"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Circle in the Square Director of Development"
+      name: "Douglas Gerlach"
+      person_id: "25672"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Robert A Buckley"
+      person_id: "93662"
     - department: "design"
       role: "costume designer"
       name: "Holly Hynes"
@@ -174,10 +235,29 @@ people:
       role: "lighting designer"
       name: "Mary Jo Dondlinger"
       person_id: "75923"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Morgan"
+      person_id: "51938"
+    - department: "design"
+      role: "Costume Design"
+      name: "Holly Hynes"
+      person_id: "47151"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Hair Design"
+      name: "Linda Rice"
+      person_id: "67813"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "assistant stage manager"
       name: "Jack Gianino"
@@ -185,6 +265,12 @@ people:
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Assistant Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
   orchestra: []
   replacements: []
 box_office:
@@ -216,11 +302,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -243,7 +326,7 @@ sources:
 
 # Getting Married
 
-*Revival play · opened 26 June 1991 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 26 June 1991 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -254,12 +337,13 @@ Getting Married is a play by George Bernard Shaw. First performed in 1908, it fe
 | Field | Value |
 | --- | --- |
 | Opened | 1991-06-26 |
-| Previewed from | — |
+| Previewed from | 1991-06-07 |
+| Previews | 22 |
 | Closed | 1991-08-25 |
 | Performances | 70 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -271,6 +355,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Cecil Sykes | JD Cullum |
+| Cecil Sykes | John David Cullum |
 | Edith Bridgenorth | Jane Fleiss |
 | Leo | Alexandra Napier |
 | Leo | Madeleine Potter |
@@ -279,11 +364,13 @@ No pre-Broadway engagement recorded.
 | Mrs. Bridgenorth | Elizabeth Franz |
 | Mrs. George Collins | Linda Thorson |
 | Oliver Cromwell Soames | Walter Bobbie |
+| Oliver Cromwell Soames (Anthony) | Walter Bobbie |
 | Reginald Bridgenorth | Simon Jones |
 | St. John Hotchkiss | Scott Wentworth |
 | The Beadle | Guy Paul |
 | The Bishop | Lee Richardson |
 | The General | Nicolas Coster |
+| The General (Boxer) | Nicolas Coster |
 | William Collins | Burt Edwards |
 | William Collins | Patrick Tull |
 
@@ -291,7 +378,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cecil Sykes; Oliver Cromwell Soames (Anthony); St. John Hotchkiss | Guy Paul | Understudy/Swing |
+| Edith Bridgenorth; Leo | Alexandra Napier | Understudy/Swing |
+| Lesbia Grantham; Mrs. Bridgenorth; Mrs. George Collins | Alexandra O'Karma | Understudy/Swing |
+| Reginald Bridgenorth; The Beadle; The Bishop; The General (Boxer); William Collins | Burt Edwards | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -301,6 +397,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Circle in the Square Director of Development | Douglas Gerlach |
+| Director | Stephen Porter |
+| Managing Director | Robert A Buckley |
 | circle in the square assoc. managing director for operations | William Schaeffer |
 | circle in the square director of development | Douglas Gerlach |
 | director | Stephen Porter |
@@ -309,6 +409,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Holly Hynes |
+| Hair Design | Linda Rice |
+| Lighting Design | Mary Jo Dondlinger |
+| Scenic Design | James Morgan |
 | costume designer | Holly Hynes |
 | hair designer | Linda Rice |
 | lighting designer | Mary Jo Dondlinger |
@@ -318,6 +422,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Alycia Aumuller, Judy Henderson |
+| Company Manager | Susan Elrod |
+| Press Representative | Maria Somma |
+| Producer | Circle in the Square |
 | advertising | The Golden Group |
 | casting | Judy Henderson |
 | company manager | Susan Elrod |
@@ -328,6 +437,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jack Gianino |
+| Production Stage Manager | Wm. Hare |
 | assistant stage manager | Jack Gianino |
 | production stage manager | Hare |
 
@@ -339,6 +450,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Literary Advisor | Nancy Bosco |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office
@@ -361,15 +474,13 @@ Eventually they give up, agreeing that a standard marriage is easier, at least w
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

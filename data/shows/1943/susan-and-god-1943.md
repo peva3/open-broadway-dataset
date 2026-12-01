@@ -108,12 +108,23 @@ people:
       role: "director (staging)"
       name: "Robert Burton"
       person_id: "93826"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Burton"
+      person_id: "93826"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+    - role: "Producer"
       name: "John Golden"
       person_id: "57569"
   crew: []
@@ -189,6 +200,7 @@ The film follows the story of a society matron whose newfound religious fervor c
 | --- | --- |
 | Opened | 1943-12-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-12-18 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -221,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,18 +245,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Burton |
 | director (staging) | Robert Burton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John Golden |
 | producer | John Golden |
 
 ## Stage Crew
@@ -255,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Rachel Crothers |
 | playwright | Rachel Crothers |
 
 ## Box Office

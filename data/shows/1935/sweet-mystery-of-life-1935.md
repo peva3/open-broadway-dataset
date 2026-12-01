@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-10-11"
-  closing: null
+  closing: "1935-10-31"
 counts:
   previews: null
   performances: 11
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1935-10-11"
-      end: null
+      end: "1935-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Samuel L. Blauker"
+      performer: "Eugene Lockhart"
+      person_id: "32386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loretti"
+      performer: "Lou Polan"
+      person_id: "68924"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,11 +178,22 @@ people:
       role: "director (staging)"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Staging"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew: []
   orchestra: []
   replacements: []
@@ -205,7 +230,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -227,7 +251,7 @@ sources:
 
 # Sweet Mystery of Life
 
-*Original play · opened 11 October 1935 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 11 October 1935 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -235,12 +259,13 @@ sources:
 | --- | --- |
 | Opened | 1935-10-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-10-31 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -260,11 +285,13 @@ No pre-Broadway engagement recorded.
 | Genevieve | Evelyn Allen |
 | Herring | William David |
 | J.C. Nichol | Pass Le Noir |
+| Loretti | Lou Polan |
 | Loretti | Louis Polan |
 | Lucille Bailey | Kathryn March |
 | Mrs. Minninger | Virginia Tracy |
 | Norma | Mady Correll |
 | Rosmer Peek | Hobart Cavanaugh |
+| Samuel L. Blauker | Eugene Lockhart |
 | Samuel L. Blauker | Gene Lockhart |
 | Steiner | Herbert Warren |
 | Wethered | Franklyn Fox |
@@ -275,6 +302,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -283,17 +314,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Herman Shumlin |
 
 ## Stage Crew
 
@@ -307,6 +342,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Haight, Michael Wallach, Richard Maibaum |
 | playwright | Michael Wallach |
 
 ## Box Office
@@ -327,7 +363,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1946-04-03"
       end: "1946-05-02"
@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Burgess"
+      performer: "Cedric Hardwicke"
+      person_id: "100346"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,15 +87,26 @@ people:
       role: "director"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Thompson"
       person_id: "112104"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
   producers:
     - role: "producer (in association with)"
       name: "Gilbert Miller"
       person_id: "40491"
     - role: "producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+    - role: "Producer"
       name: "Katharine Cornell"
       person_id: "62156"
   crew: []
@@ -151,7 +169,7 @@ sources:
 
 # Candida
 
-*Revival play · opened 03 April 1946 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 03 April 1946 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -164,11 +182,12 @@ Shaw attempted but failed to have a London production of the play put on in the 
 | --- | --- |
 | Opened | 1946-04-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-05-02 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -183,6 +202,7 @@ No pre-Broadway engagement recorded.
 | Eugene Marchbanks | Marlon Brando |
 | Miss Proserpine Garnett | Mildred Natwick |
 | Mr. Burgess | Cedric Hardwicke |
+| Mr. Burgess | Cedric Hardwicke |
 | The Reverend Alexander Mill | Oliver Cliff |
 | The Reverend James Mavor Morell | Wesley Addy |
 
@@ -192,6 +212,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -200,18 +224,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | director | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Katharine Cornell |
 | producer | Katharine Cornell |
 | producer (in association with) | Gilbert Miller |
 
@@ -225,7 +252,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced in Association with | Gilbert Miller |
+| Writer | George Bernard Shaw |
 
 ## Box Office
 

@@ -213,7 +213,150 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Captain Hook; Mr. Darling"
+      performer: "Paul Schoeffler"
+      person_id: "87975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mermaid; Mrs. Darling; Wendy (Grown Up)"
+      performer: "Barbara McCulloh"
+      person_id: "8315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate; Indian"
+      performer: "Jeffrey Elsass"
+      person_id: "54291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Jukes; Crocodile; Indian; Nana"
+      performer: "Buck Mason"
+      person_id: "13359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecco; Indian"
+      performer: "Tony Spinosa"
+      person_id: "105970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman Starkey; Pirate"
+      performer: "Sam Zeller"
+      person_id: "98240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Pirate"
+      performer: "Brian Shepard"
+      person_id: "12951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Noodler"
+      performer: "Randy A Davis"
+      person_id: "91345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Pirate"
+      performer: "Roger Preston Smith"
+      person_id: "95447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane; Tootles"
+      performer: "Aileen Quinn"
+      person_id: "1465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liza; Tiger Lily"
+      performer: "Dana Solimando"
+      person_id: "20814"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Crocodile; Mr. Smee; Nana"
+      performer: "William Alan Coats"
+      person_id: "110170"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Twin; 2nd Twin; Curly; Indian; Jane; Tootles"
+      performer: "Michelle Berti"
+      person_id: "79410"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Hook; Mr. Darling"
+      performer: "Sam Zeller"
+      person_id: "98240"
+      covers: null
+      start: null
+      end: null
+    - character: "Gentleman Starkey"
+      performer: "Jeffrey Elsass"
+      person_id: "54291"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane"
+      performer: "Elisa Sagardia"
+      person_id: "29387"
+      covers: null
+      start: null
+      end: null
+    - character: "John Darling; Liza; Slightly"
+      performer: "Doreen Chila"
+      person_id: "24574"
+      covers: null
+      start: null
+      end: null
+    - character: "Liza; Mermaid; Mrs. Darling; Tiger Lily; Wendy (Grown Up)"
+      performer: "Kim Arnett"
+      person_id: "63778"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael Darling"
+      performer: "Harrison Chad"
+      person_id: "43673"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Smee"
+      performer: "Roger Preston Smith"
+      person_id: "95447"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Pan"
+      performer: "Janet Higgins"
+      person_id: "52877"
+      covers: null
+      start: null
+      end: null
+    - character: "Wendy Darling"
+      performer: "Aileen Quinn"
+      person_id: "1465"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -241,6 +384,10 @@ people:
       role: "composer"
       name: "Mark Charlap"
       person_id: "74601"
+    - department: "music"
+      role: "Musical Director"
+      name: "Craig Barna"
+      person_id: "19951"
     - department: "direction"
       role: "director"
       name: "Glenn Casale"
@@ -253,6 +400,18 @@ people:
       role: "choreographer"
       name: "Patti Colombo"
       person_id: "87340"
+    - department: "direction"
+      role: "Director"
+      name: "Glenn Casale"
+      person_id: "40957"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patti Colombo"
+      person_id: "87340"
+    - department: "direction"
+      role: "Originally conceived, directed, and choreographed"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "sound designer"
       name: "Francois Bergeron"
@@ -273,6 +432,26 @@ people:
       role: "costume designer"
       name: "Shigeru Yaji"
       person_id: "99860"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Iacovelli"
+      person_id: "57778"
+    - department: "design"
+      role: "Costume Design"
+      name: "Shigeru Yaji"
+      person_id: "99860"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Francois Bergeron"
+      person_id: "35139"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Robert Cybula"
+      person_id: "93948"
   producers:
     - role: "producer (in association with)"
       name: "J Lynn Singleton"
@@ -287,8 +466,31 @@ people:
     - role: "production stage manager"
       name: "Michael McEowen"
       person_id: "78964"
+    - role: "Stage Manager"
+      name: "Michael McEowen"
+      person_id: "78964"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Steven Petrillo"
+      person_id: "pbp-stevenpetrillo"
+      character: "Bill Jukes; Crocodile; Indian; Nana; Pirate"
+    - role: "Replacement Performer"
+      name: "Stephen Campanella"
+      person_id: "101217"
+      character: "Indian"
+    - role: "Replacement Performer"
+      name: "Christopher F Davis"
+      person_id: "18066"
+      character: "Indian; Pirate"
+    - role: "Replacement Performer"
+      name: "Jeffrey J. Bateman"
+      person_id: "pbp-jeffreyjbateman"
+      character: "Indian; Pirate"
+    - role: "Replacement Performer"
+      name: "Hally McGehean"
+      person_id: "42998"
+      character: "Jane; Tootles"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-04-11"
@@ -437,11 +639,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -485,6 +685,7 @@ Peter Pan may also refer to:
 | --- | --- |
 | Opened | 1999-04-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1999-08-29 |
 | Performances | 166 |
 | Intermissions | 0 |
@@ -503,18 +704,28 @@ No pre-Broadway engagement recorded.
 | 1st Twin | Janet Higgins |
 | 2nd Twin | Doreen Chila |
 | 2nd Twin | Michelle Berti |
+| Bill Jukes; Crocodile; Indian; Nana | Buck Mason |
 | Captain Hook | Paul Schoeffler |
+| Captain Hook; Mr. Darling | Paul Schoeffler |
 | Cecco | Tony Spinosa |
+| Cecco; Indian | Tony Spinosa |
 | Curly | Alon Williams |
+| Gentleman Starkey; Pirate | Sam Zeller |
 | Indian | Brian Shepard |
 | Indian | Buck Mason |
 | Indian | Jeffrey Elsass |
 | Indian | Kim Arnett |
 | Indian | Randy A Davis |
 | Indian | Roger Preston Smith |
+| Indian; Noodler | Randy A Davis |
+| Indian; Pirate | Brian Shepard |
+| Indian; Pirate | Roger Preston Smith |
 | Jane | Aileen Quinn |
 | Jane | Hally McGehean |
+| Jane; Tootles | Aileen Quinn |
 | John Darling | Barry Cavanagh |
+| Liza; Tiger Lily | Dana Solimando |
+| Mermaid; Mrs. Darling; Wendy (Grown Up) | Barbara McCulloh |
 | Michael Darling | Drake English |
 | Michael Darling | Harrison Chad |
 | Mr. Smee | Michael Nostrand |
@@ -523,6 +734,7 @@ No pre-Broadway engagement recorded.
 | Peter Pan | Cathy Rigby |
 | Pirate | Casey Miles Good |
 | Pirate | Sam Zeller |
+| Pirate; Indian | Jeffrey Elsass |
 | Slightly | Scott Bridges |
 | Tiger Lily | Dana Solimando |
 | Wendy Darling | Elisa Sagardia |
@@ -531,12 +743,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Twin; 2nd Twin; Curly; Indian; Jane; Tootles | Michelle Berti | Understudy/Swing |
+| Captain Hook; Mr. Darling | Sam Zeller | Understudy/Swing |
+| Gentleman Starkey | Jeffrey Elsass | Understudy/Swing |
+| Jane | Elisa Sagardia | Understudy/Swing |
+| John Darling; Liza; Slightly | Doreen Chila | Understudy/Swing |
+| Liza; Mermaid; Mrs. Darling; Tiger Lily; Wendy (Grown Up) | Kim Arnett | Understudy/Swing |
+| Michael Darling | Harrison Chad | Understudy/Swing |
+| Mr. Smee | Roger Preston Smith | Understudy/Swing |
+| Peter Pan | Janet Higgins | Understudy/Swing |
+| Swing; Crocodile; Mr. Smee; Nana | William Alan Coats | Understudy/Swing |
+| Wendy Darling | Aileen Quinn | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bill Jukes; Crocodile; Indian; Nana; Pirate | Steven Petrillo | Replacement Performer |
+| Indian | Stephen Campanella | Replacement Performer |
+| Indian; Pirate | Christopher F Davis | Replacement Performer |
+| Indian; Pirate | Jeffrey J. Bateman | Replacement Performer |
+| Jane; Tootles | Hally McGehean | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Craig Barna |
 | composer | Mark Charlap |
 | composer (additional music) | Jule Styne |
 | composer (additional) | Jule Styne |
@@ -548,6 +783,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Patti Colombo |
+| Director | Glenn Casale |
+| Originally conceived, directed, and choreographed | Jerome Robbins |
 | associate choreographer | John Charron |
 | choreographer | Patti Colombo |
 | director | Glenn Casale |
@@ -556,6 +794,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Shigeru Yaji |
+| Hair and Wig Design | Robert Cybula |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | John Iacovelli |
+| Sound Design | Francois Bergeron |
 | costume designer | Shigeru Yaji |
 | hair and wig designer | Robert Cybula |
 | lighting designer | Martin Aronstein |
@@ -566,6 +809,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Julia Flores |
+| Company Manager | Robert Tevyaw |
+| Marketing | FourFront, Inc. |
+| Press | Glenna Freedman |
+| Press Representative | Pete Sanders |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | David Auster |
 | casting | Julia Flores |
@@ -580,6 +828,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Michael McEowen |
 | assistant stage manager | Gina Farina |
 | production stage manager | Michael McEowen |
 
@@ -591,6 +840,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Adolph Green, Betty Comden |
+| Additional Music | Jule Styne |
+| Arrangements | Craig Barna |
+| Based on the Play <i>Peter Pan; or The Boy Who Wouldn't Grow Up</i> | James M Barrie |
+| Flying Illusionist | Paul Rubin |
+| Lyrics | Carolyn Leigh |
+| Special Effects | ZFX, Inc. |
+| Technical Supervisor | David Benken |
 | bookwriter | James M Barrie |
 | technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -633,13 +890,10 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1946-05-16"
       end: "1949-02-12"
@@ -583,7 +583,271 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Frank Butler"
+      performer: "Ray Middleton"
+      person_id: "99438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Milton Watson"
+      person_id: "80158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Keeler"
+      performer: "Kenneth Bowers"
+      person_id: "63290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Col. Wm. F. Cody (Buffalo Bill)"
+      performer: "William Oneal"
+      person_id: "111270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iron Tail; The Wild Horse (Ceremonial Dancer)"
+      performer: "Daniel Nagrin"
+      person_id: "21019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bert Freed"
+      person_id: "9854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Gordon Lillie (Pawnee Bill)"
+      performer: "George Lipton"
+      person_id: "39042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foster Wilson; Mr. Ernest Henderson"
+      performer: "Art Barnett"
+      person_id: "6774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowgirl; Ensemble"
+      performer: "Franca Baldwin"
+      person_id: "34510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Beaber"
+      person_id: "50069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Waiter; Waiter"
+      performer: "Leon Bibb"
+      person_id: "66177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Timothy Gardner"
+      performer: "Pete Civello"
+      person_id: "88968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddie"
+      performer: "Robert Dixon"
+      person_id: "93987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mac"
+      performer: "Clifford Dunstan"
+      person_id: "19072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Domo; Trainman"
+      performer: "John Garth III"
+      person_id: "57534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowgirl; Girl in White"
+      performer: "Mary Grey"
+      person_id: "75823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; Dr. Percy Ferguson"
+      performer: "Bernard Griffin"
+      person_id: "9607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Ellen Hanley"
+      person_id: "29940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vincent Henry"
+      person_id: "107433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Jake (Her Brother)"
+      performer: "Bobby Hookey"
+      person_id: "12291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie (Annie's Sister)"
+      performer: "Nancy Jean Raab"
+      person_id: "83508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pawnee's Messenger; Yellow Foot"
+      performer: "Walter John"
+      person_id: "109139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry; Mr. Schuyler Adams"
+      performer: "Don Liberto"
+      person_id: "24022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Louise"
+      performer: "Ostrid Lind"
+      person_id: "86295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy"
+      performer: "Jack Pierce"
+      person_id: "50562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Schuyler Adams; Nancy"
+      performer: "Dorothy Richards"
+      person_id: "25356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mr. Lockwood"
+      performer: "Fred Rivett"
+      person_id: "36613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harriet Roeder"
+      person_id: "43587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Boy"
+      performer: "Clifford Sales"
+      person_id: "19110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy Turner"
+      performer: "Earl Sauvain"
+      person_id: "26435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy; John; Mr. Clay"
+      performer: "Rob Taylor"
+      person_id: "93628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Waiter; Porter"
+      performer: "Clyde Turner"
+      person_id: "19227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Percy Ferguson"
+      performer: "Marietta Vore"
+      person_id: "73797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debutante"
+      performer: "Ruth Vrana"
+      person_id: "97469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kenneth Whelan"
+      person_id: "63477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mabel"
+      performer: "Mary Woodley"
+      person_id: "76349"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Major Domo; Trainman"
+      performer: "Leon Bibb"
+      person_id: "66177"
+      covers: null
+      start: null
+      end: null
+    - character: "Sylvia Potter-Porter"
+      performer: "Marietta Vore"
+      person_id: "73797"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -611,6 +875,30 @@ people:
       role: "orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Conductor"
+      name: "John Passaretti"
+      person_id: "58307"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Joe Moon"
+      person_id: "56433"
     - department: "direction"
       role: "choreographer"
       name: "Helen Tamiris"
@@ -623,6 +911,14 @@ people:
       role: "assistant to the director"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Helen Tamaris"
+      person_id: "45631"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -631,7 +927,25 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+  producers:
+    - role: "Producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - role: "Producer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
   crew:
     - role: "stage manager"
       name: "Beau Tilden"
@@ -639,12 +953,304 @@ people:
     - role: "general stage manager"
       name: "Charles Atkin"
       person_id: "15912"
+    - role: "General Stage Manager"
+      name: "Charles Atkin"
+      person_id: "99413"
+    - role: "Stage Manager"
+      name: "Beau Tilden"
+      person_id: "8943"
+    - role: "General Stage Manager"
+      name: "William Hammerstein"
+      person_id: "110796"
+    - role: "Assistant Stage Manager"
+      name: "Philip McEneny"
+      person_id: "89791"
   orchestra:
     - instrument: "music arrangements (piano)"
       performer: "Helmy Kresa"
       person_id: "45865"
       chair: null
-  replacements: []
+    - instrument: "Piano Arrangements"
+      performer: "Helmy Kresa"
+      person_id: "45865"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joseph Cunneff"
+      person_id: "59516"
+      character: "Andy Turner; Ensemble; Mr. Schuyler Adams"
+    - role: "Replacement Performer"
+      name: "Art Barnett"
+      person_id: "6774"
+      character: "Charlie Davenport"
+    - role: "Replacement Performer"
+      name: "Noel Gordon"
+      person_id: "85095"
+      character: "Clyde Smith; Ensemble"
+    - role: "Replacement Performer"
+      name: "Ralph Patterson"
+      person_id: "91149"
+      character: "Clyde Smith; Ensemble"
+    - role: "Replacement Performer"
+      name: "Philip McEneny"
+      person_id: "89791"
+      character: "Coolie"
+    - role: "Replacement Performer"
+      name: "Pete Civello"
+      person_id: "88968"
+      character: "Cowboy"
+    - role: "Replacement Performer"
+      name: "Arthur Ulisse"
+      person_id: "7353"
+      character: "Cowboy; Dr. Percy Ferguson; Ensemble"
+    - role: "Replacement Performer"
+      name: "Jack Warren Konzal"
+      person_id: "pbp-jackwarrenkonzal"
+      character: "Cowboy; Ensemble"
+    - role: "Replacement Performer"
+      name: "Wes Bowman"
+      person_id: "pbp-wesbowman"
+      character: "Cowboy; Ensemble; John; Mr. Clay; Foster Wilson; Mac; Mr. Ernest Henderson; Pawnee's Messenger"
+    - role: "Replacement Performer"
+      name: "Gordon West"
+      person_id: "41369"
+      character: "Cowboy; Ensemble; Tommy Keeler"
+    - role: "Replacement Performer"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+      character: "Cowgirl"
+    - role: "Replacement Performer"
+      name: "Evelyn Giles"
+      person_id: "32885"
+      character: "Cowgirl; Ensemble"
+    - role: "Replacement Performer"
+      name: "Cyprienne Gableman"
+      person_id: "pbp-cypriennegableman"
+      character: "Cowgirl; Ensemble"
+    - role: "Replacement Performer"
+      name: "Gloria Gordon"
+      person_id: "pbp-gloriagordon"
+      character: "Cowgirl; Ensemble"
+    - role: "Replacement Performer"
+      name: "Andrea Downing"
+      person_id: "4575"
+      character: "Cowgirl; Ensemble; Girl in White"
+    - role: "Replacement Performer"
+      name: "Betty Lou Holland"
+      person_id: "10707"
+      character: "Dolly Tate"
+    - role: "Replacement Performer"
+      name: "Stanley Zompakos"
+      person_id: "100987"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Tessie Carrano"
+      person_id: "103606"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Charles Dickson"
+      person_id: "16174"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Don Liberto"
+      person_id: "24022"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Eddie Howland"
+      person_id: "26754"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gerald Fries"
+      person_id: "39872"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Henry Hamilton"
+      person_id: "46168"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Katrina Van Oss"
+      person_id: "62790"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Martin Kraft"
+      person_id: "75293"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Michael Maule"
+      person_id: "78946"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Parker Wilson"
+      person_id: "86745"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Paula Lloyd"
+      person_id: "88153"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Rob Taylor"
+      person_id: "93628"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bernard Griffin"
+      person_id: "9607"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Doreen Oswald"
+      person_id: "pbp-doreenoswald"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Fernand Nault"
+      person_id: "pbp-fernandnault"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jean Weeks"
+      person_id: "pbp-jeanweeks"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Clarence Hall"
+      person_id: "pbp-clarencehall"
+      character: "Ensemble; Freddie; Harry"
+    - role: "Replacement Performer"
+      name: "Barbara Gaye"
+      person_id: "8227"
+      character: "Ensemble; Girl With Bouquet; Riding Mistress; Winnie Tate"
+    - role: "Replacement Performer"
+      name: "Pat Dexter"
+      person_id: "pbp-patdexter"
+      character: "Ensemble; Girl in Pink"
+    - role: "Replacement Performer"
+      name: "Madeleine Detry"
+      person_id: "71249"
+      character: "Ensemble; Girl in White"
+    - role: "Replacement Performer"
+      name: "Robert Dixon"
+      person_id: "93987"
+      character: "Ensemble; Harry"
+    - role: "Replacement Performer"
+      name: "Barbara Barlow"
+      person_id: "8123"
+      character: "Ensemble; Mary"
+    - role: "Replacement Performer"
+      name: "Jean Spelvin"
+      person_id: "pbp-jeanspelvin"
+      character: "Ensemble; Mary"
+    - role: "Replacement Performer"
+      name: "Rose Marie Elliot"
+      person_id: "96173"
+      character: "Ensemble; Mrs. Ernest Henderson"
+    - role: "Replacement Performer"
+      name: "Christina Lind"
+      person_id: "17867"
+      character: "Ensemble; Mrs. Schuyler Adams"
+    - role: "Replacement Performer"
+      name: "Jack Pierce"
+      person_id: "50562"
+      character: "Ensemble; Timothy Gardner"
+    - role: "Replacement Performer"
+      name: "Lloyd Cole"
+      person_id: "pbp-lloydcole"
+      character: "Foster Wilson; Mr. Ernest Henderson"
+    - role: "Replacement Performer"
+      name: "Jet MacDonald"
+      person_id: "55325"
+      character: "Girl in Pink; Singing Girl"
+    - role: "Replacement Performer"
+      name: "William Weslow"
+      person_id: "111698"
+      character: "Iron Tail; The Wild Horse (Ceremonial Dancer)"
+    - role: "Replacement Performer"
+      name: "Jack Beaber"
+      person_id: "50069"
+      character: "Iron Tail; The Wild Horse (Ceremonial Dancer)"
+    - role: "Replacement Performer"
+      name: "Frances Taylor"
+      person_id: "34843"
+      character: "Jessie (Another Sister)"
+    - role: "Replacement Performer"
+      name: "Beverly Sales"
+      person_id: "pbp-beverlysales"
+      character: "Jessie (Another Sister)"
+    - role: "Replacement Performer"
+      name: "Mary Ellen Glass"
+      person_id: "75738"
+      character: "Jessie (Another Sister); Minnie (Annie's Sister)"
+    - role: "Replacement Performer"
+      name: "Ray Hyson"
+      person_id: "91544"
+      character: "John"
+    - role: "Replacement Performer"
+      name: "Warren Berlinger"
+      person_id: "109474"
+      character: "Little Boy"
+    - role: "Replacement Performer"
+      name: "Susan Taylor"
+      person_id: "102206"
+      character: "Little Girl"
+    - role: "Replacement Performer"
+      name: "Jane Earle"
+      person_id: "52549"
+      character: "Little Girl"
+    - role: "Replacement Performer"
+      name: "Clifford Tatum, Jr."
+      person_id: "pbp-cliffordtatumjr"
+      character: "Little Jake (Her Brother)"
+    - role: "Replacement Performer"
+      name: "Roslynd Lowe"
+      person_id: "96375"
+      character: "Mabel"
+    - role: "Replacement Performer"
+      name: "Gilbert Green"
+      person_id: "40475"
+      character: "Mac"
+    - role: "Replacement Performer"
+      name: "Harold Gordon"
+      person_id: "43289"
+      character: "Mac"
+    - role: "Replacement Performer"
+      name: "John Garth III"
+      person_id: "57534"
+      character: "Major Domo"
+    - role: "Replacement Performer"
+      name: "Camilla DeWitt"
+      person_id: "14063"
+      character: "Minnie (Annie's Sister)"
+    - role: "Replacement Performer"
+      name: "Marlene Cameron"
+      person_id: "74875"
+      character: "Minnie (Annie's Sister)"
+    - role: "Replacement Performer"
+      name: "Bernice Saunders"
+      person_id: "9768"
+      character: "Nancy"
+    - role: "Replacement Performer"
+      name: "Kam Moran"
+      person_id: "pbp-kammoran"
+      character: "Nellie"
+    - role: "Replacement Performer"
+      name: "Milton Watson"
+      person_id: "80158"
+      character: "Pawnee's Messenger"
+    - role: "Replacement Performer"
+      name: "James Newill"
+      person_id: "51969"
+      character: "Pawnee's Messenger; Pawnee's Messenger"
+    - role: "Replacement Performer"
+      name: "Elaine Baker Welch"
+      person_id: "pbp-elainebakerwelch"
+      character: "Sylvia Potter-Porter"
+    - role: "Replacement Performer"
+      name: "William Skipper"
+      person_id: "111509"
+      character: "Tommy Keeler; Tommy Keeler"
+    - role: "Replacement Performer"
+      name: "Sandra Deel"
+      person_id: "98474"
+      character: "Winnie Tate"
+    - role: "Replacement Performer"
+      name: "Fred Rivett"
+      person_id: "36613"
+      character: "Yellow Foot"
 box_office:
   source: null
   first_week: null
@@ -674,11 +1280,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -700,7 +1304,7 @@ sources:
 
 # Annie Get Your Gun
 
-*Original musical · opened 16 May 1946 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 16 May 1946 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -713,11 +1317,12 @@ The 1946 Broadway production was a hit, and the musical had long runs in both Ne
 | --- | --- |
 | Opened | 1946-05-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-02-12 |
 | Performances | 1,147 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -728,15 +1333,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Waiter; Porter | Clyde Turner |
+| 2nd Waiter; Waiter | Leon Bibb |
+| Andy Turner | Earl Sauvain |
 | Annie Oakley | Ethel Merman |
 | Charlie Davenport | Marty May |
 | Chief Sitting Bull | Harry Belaver |
 | Chief Sitting Bull | Harry Bellaver |
 | Clyde Smith | Victor Clarke |
 | Col. Wm. F. Cody | William O'Neal |
+| Col. Wm. F. Cody (Buffalo Bill) | William Oneal |
 | Coolie | Beau Tilden |
+| Cowboy | Jack Pierce |
 | Cowboy | Rob Taylor |
 | Cowboy | Bernard Griffin |
+| Cowboy; Dr. Percy Ferguson | Bernard Griffin |
+| Cowboy; John; Mr. Clay | Rob Taylor |
+| Cowgirl; Ensemble | Franca Baldwin |
+| Cowgirl; Girl in White | Mary Grey |
 | Dancing Boy | Jack Beaber |
 | Dancing Boy | Jack Pierce |
 | Dancing Boy | John Begg |
@@ -752,14 +1366,19 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Madeleine Detry |
 | Dancing Girl | Mary Grey |
 | Dancing Girl | Barbara Gaye |
+| Debutante | Ruth Vrana |
 | Dolly Tate | Lea Penman |
+| Ensemble | Vincent Henry |
 | Ensemble | William Weslow |
 | Ensemble | Dorothy Richards |
 | Ensemble | Duncan Noble |
 | Ensemble | Dusty McCaffrey |
 | Ensemble | Edward Pfeiffer |
+| Ensemble | Harriet Roeder |
 | Ensemble | Helen Wysatt |
+| Ensemble | Jack Beaber |
 | Ensemble | Janice Bodenhoff |
+| Ensemble | Kenneth Whelan |
 | Ensemble | Marvin Goodis |
 | Ensemble | Mary Woodley |
 | Ensemble | Ray Hyson |
@@ -768,21 +1387,39 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bernice Brady |
 | Ensemble | Ruth Mitchell |
 | Ensemble | Bernice Saunders |
+| Ensemble; Louise | Ostrid Lind |
+| Ensemble; Mabel | Mary Woodley |
+| Ensemble; Mr. Lockwood | Fred Rivett |
+| Ensemble; Mrs. Percy Ferguson | Marietta Vore |
+| Ensemble; Mrs. Schuyler Adams; Nancy | Dorothy Richards |
+| Ensemble; Timothy Gardner | Pete Civello |
 | First Waiter | Clyde Turner |
+| Foster Wilson; Mr. Ernest Henderson | Art Barnett |
 | Frank Butler | Ray Middleton |
+| Frank Butler | Ray Middleton |
+| Freddie | Robert Dixon |
 | Girl in Pink | Christina Lind |
 | Girl With Bouquet | Katrina Van Oss |
 | Harry | Don Liberto |
+| Harry; Mr. Schuyler Adams | Don Liberto |
 | Iron Tail | Daniel Nagrin |
+| Iron Tail; The Wild Horse (Ceremonial Dancer) | Daniel Nagrin |
 | Jessie | Camilla De Witt |
 | Jessie (Another Sister) | Camilla DeWitt |
+| Little Boy | Clifford Sales |
 | Little Girl | Mary Ellen Glass |
 | Little Jake | Bobby Hookey |
+| Little Jake (Her Brother) | Bobby Hookey |
 | Little Jake (Her Brother) | Clifford Sales |
 | Louise | Ostrid Lind |
 | Mac | Cliff Dunstan |
+| Mac | Clifford Dunstan |
+| Major Domo; Trainman | John Garth III |
 | Major Gordon Lillie | George Lipton |
+| Major Gordon Lillie (Pawnee Bill) | George Lipton |
+| Mary | Ellen Hanley |
 | Minnie | Nancy Jean Raab |
+| Minnie (Annie's Sister) | Nancy Jean Raab |
 | Mr. Ernest Henderson | Art Barnett |
 | Mrs. Black Tooth | Elizabeth Malone |
 | Mrs. Ernest Henderson | Truly Barbara |
@@ -791,6 +1428,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Yellow Foot | Nellie Ranson |
 | Nellie | Marlene Cameron |
 | Pawnee's Messenger | Walter John |
+| Pawnee's Messenger; Yellow Foot | Walter John |
 | Riding Mistress | Lubov Roudenko |
 | Second Waiter | Leon Bibb |
 | Singer | Vincent Henry |
@@ -803,8 +1441,11 @@ No pre-Broadway engagement recorded.
 | Singer | Ruth Vrana |
 | Sylvia Potter-Porter | Marjorie Crossland |
 | Timothy Gardner | Pete Civello |
+| Tommy Keeler | Kenneth Bowers |
 | Tommy Keeler | Kenny Bowers |
 | Trainman | John Garth III |
+| Unnamed role | Milton Watson |
+| Unnamed role | Bert Freed |
 | Winnie Tate | Betty Anne Nyman |
 | Yellow Foot | Earl Sauvain |
 
@@ -812,12 +1453,93 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Major Domo; Trainman | Leon Bibb | Understudy/Swing |
+| Sylvia Potter-Porter | Marietta Vore | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andy Turner; Ensemble; Mr. Schuyler Adams | Joseph Cunneff | Replacement Performer |
+| Charlie Davenport | Art Barnett | Replacement Performer |
+| Clyde Smith; Ensemble | Noel Gordon | Replacement Performer |
+| Clyde Smith; Ensemble | Ralph Patterson | Replacement Performer |
+| Coolie | Philip McEneny | Replacement Performer |
+| Cowboy | Pete Civello | Replacement Performer |
+| Cowboy; Dr. Percy Ferguson; Ensemble | Arthur Ulisse | Replacement Performer |
+| Cowboy; Ensemble | Jack Warren Konzal | Replacement Performer |
+| Cowboy; Ensemble; John; Mr. Clay; Foster Wilson; Mac; Mr. Ernest Henderson; Pawnee's Messenger | Wes Bowman | Replacement Performer |
+| Cowboy; Ensemble; Tommy Keeler | Gordon West | Replacement Performer |
+| Cowgirl | Ruth Mitchell | Replacement Performer |
+| Cowgirl; Ensemble | Evelyn Giles | Replacement Performer |
+| Cowgirl; Ensemble | Cyprienne Gableman | Replacement Performer |
+| Cowgirl; Ensemble | Gloria Gordon | Replacement Performer |
+| Cowgirl; Ensemble; Girl in White | Andrea Downing | Replacement Performer |
+| Dolly Tate | Betty Lou Holland | Replacement Performer |
+| Ensemble | Stanley Zompakos | Replacement Performer |
+| Ensemble | Tessie Carrano | Replacement Performer |
+| Ensemble | Charles Dickson | Replacement Performer |
+| Ensemble | Don Liberto | Replacement Performer |
+| Ensemble | Eddie Howland | Replacement Performer |
+| Ensemble | Gerald Fries | Replacement Performer |
+| Ensemble | Henry Hamilton | Replacement Performer |
+| Ensemble | Katrina Van Oss | Replacement Performer |
+| Ensemble | Martin Kraft | Replacement Performer |
+| Ensemble | Michael Maule | Replacement Performer |
+| Ensemble | Parker Wilson | Replacement Performer |
+| Ensemble | Paula Lloyd | Replacement Performer |
+| Ensemble | Rob Taylor | Replacement Performer |
+| Ensemble | Bernard Griffin | Replacement Performer |
+| Ensemble | Doreen Oswald | Replacement Performer |
+| Ensemble | Fernand Nault | Replacement Performer |
+| Ensemble | Jean Weeks | Replacement Performer |
+| Ensemble; Freddie; Harry | Clarence Hall | Replacement Performer |
+| Ensemble; Girl With Bouquet; Riding Mistress; Winnie Tate | Barbara Gaye | Replacement Performer |
+| Ensemble; Girl in Pink | Pat Dexter | Replacement Performer |
+| Ensemble; Girl in White | Madeleine Detry | Replacement Performer |
+| Ensemble; Harry | Robert Dixon | Replacement Performer |
+| Ensemble; Mary | Barbara Barlow | Replacement Performer |
+| Ensemble; Mary | Jean Spelvin | Replacement Performer |
+| Ensemble; Mrs. Ernest Henderson | Rose Marie Elliot | Replacement Performer |
+| Ensemble; Mrs. Schuyler Adams | Christina Lind | Replacement Performer |
+| Ensemble; Timothy Gardner | Jack Pierce | Replacement Performer |
+| Foster Wilson; Mr. Ernest Henderson | Lloyd Cole | Replacement Performer |
+| Girl in Pink; Singing Girl | Jet MacDonald | Replacement Performer |
+| Iron Tail; The Wild Horse (Ceremonial Dancer) | William Weslow | Replacement Performer |
+| Iron Tail; The Wild Horse (Ceremonial Dancer) | Jack Beaber | Replacement Performer |
+| Jessie (Another Sister) | Frances Taylor | Replacement Performer |
+| Jessie (Another Sister) | Beverly Sales | Replacement Performer |
+| Jessie (Another Sister); Minnie (Annie's Sister) | Mary Ellen Glass | Replacement Performer |
+| John | Ray Hyson | Replacement Performer |
+| Little Boy | Warren Berlinger | Replacement Performer |
+| Little Girl | Susan Taylor | Replacement Performer |
+| Little Girl | Jane Earle | Replacement Performer |
+| Little Jake (Her Brother) | Clifford Tatum, Jr. | Replacement Performer |
+| Mabel | Roslynd Lowe | Replacement Performer |
+| Mac | Gilbert Green | Replacement Performer |
+| Mac | Harold Gordon | Replacement Performer |
+| Major Domo | John Garth III | Replacement Performer |
+| Minnie (Annie's Sister) | Camilla DeWitt | Replacement Performer |
+| Minnie (Annie's Sister) | Marlene Cameron | Replacement Performer |
+| Nancy | Bernice Saunders | Replacement Performer |
+| Nellie | Kam Moran | Replacement Performer |
+| Pawnee's Messenger | Milton Watson | Replacement Performer |
+| Pawnee's Messenger; Pawnee's Messenger | James Newill | Replacement Performer |
+| Sylvia Potter-Porter | Elaine Baker Welch | Replacement Performer |
+| Tommy Keeler; Tommy Keeler | William Skipper | Replacement Performer |
+| Winnie Tate | Sandra Deel | Replacement Performer |
+| Yellow Foot | Fred Rivett | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | John Passaretti |
+| Musical Director | Jay Blackton |
+| Orchestrator | Philip J Lang, Robert Russell Bennett, Ted Royal |
+| Vocal Arrangements | Joe Moon |
 | conductor | John Passaretti |
 | lyricist | Irving Berlin |
 | musical director | Jay Blackton |
@@ -829,6 +1551,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Helen Tamaris |
+| Director | Joshua Logan |
 | assistant to the director | Ruth Mitchell |
 | choreographer | Helen Tamiris |
 | director | Joshua Logan |
@@ -837,6 +1561,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | lighting designer | Jo Mielziner |
 
@@ -844,6 +1571,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | John Fearnley |
+| Company Manager | Maurice Winters |
+| General Manager | Morris Jacobs |
+| General Press Representative | Michel Mok |
+| Press Associate | Abner D Klipstein |
+| Press Representative | Helen Hoerle |
+| Producer | Oscar Hammerstein II, Richard Rodgers |
 | advertising | Lawrence Weiner |
 | casting | John Fearnley |
 | company manager | Maurice Winters |
@@ -856,6 +1591,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Philip McEneny |
+| General Stage Manager | Charles Atkin, William Hammerstein |
+| Stage Manager | Beau Tilden |
 | general stage manager | Charles Atkin |
 | stage manager | Beau Tilden |
 
@@ -863,12 +1601,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Piano Arrangements | Helmy Kresa |
 | music arrangements (piano) | Helmy Kresa |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Dorothy Fields, Herbert Fields |
+| Lyrics | Irving Berlin |
+| Music | Irving Berlin |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Vocal Coach | Margot Hopkins |
 | assistant to miss ballard | Ellen Freeman |
 | assistant to mr. mielziner | Walter Jagemann |
 | bookwriter | Herbert Fields |
@@ -902,13 +1646,12 @@ On the ferry to the Governors Island match site, Dolly attempts to ruin Annie's 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

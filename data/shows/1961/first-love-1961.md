@@ -86,12 +86,196 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nina Kacew"
+      performer: "Lili Darvas"
+      person_id: "67220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Romain"
+      performer: "Hugh O'Brien"
+      person_id: "47719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rene Bouchard"
+      performer: "Tim O'Connor"
+      person_id: "pbp-timoconnor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Adolescent"
+      performer: "Rex Thompson"
+      person_id: "92336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mariette"
+      performer: "Sasha Von Scherler"
+      person_id: "98856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter; Hotel Proprietor; Third Airman; Violin Master"
+      performer: "Guy Arbury"
+      person_id: "42305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rinaldi"
+      performer: "Jack Bittner"
+      person_id: "50085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Police Sergeant; First Airman"
+      performer: "Bert Conway"
+      person_id: "9835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Schoolboy"
+      performer: "Peter De Visé"
+      person_id: "89103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The King of Sweden"
+      performer: "Reynolds Evans"
+      person_id: "92347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Moving Man; Sixth Airman"
+      performer: "Brendan Fay"
+      person_id: "12737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Boy"
+      performer: "Claude Gersene"
+      person_id: "18776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman; Fourth Airman"
+      performer: "Peter Gumeny"
+      person_id: "89195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Moulignat; Second Moving Man"
+      performer: "Dale Johnson"
+      person_id: "pbp-dalejohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Waiter; Second Airman; Shooting Master; The Tennis Club Secretary"
+      performer: "Daniel Keyes"
+      person_id: "20968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ilyena"
+      performer: "Zohra Lampert"
+      person_id: "112624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Tennis Coach; Fencing Master; Fifth Airman"
+      performer: "Chet London"
+      person_id: "17574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Grand Duke"
+      performer: "Boris Marshalov"
+      person_id: "12492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan Malekhine"
+      performer: "Sandor Szabo"
+      person_id: "98459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Schoolboy"
+      performer: "Dale Whitman"
+      person_id: "pbp-dalewhitman"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nina Kacew"
+      performer: "Eugenia Rawls"
+      person_id: "32484"
+      covers: null
+      start: null
+      end: null
+    - character: "Romain"
+      performer: "Chet London"
+      person_id: "17574"
+      covers: null
+      start: null
+      end: null
+    - character: "Adolescent"
+      performer: "Peter De Visé"
+      person_id: "89103"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy"
+      performer: "Christopher Month"
+      person_id: "18120"
+      covers: null
+      start: null
+      end: null
+    - character: "Rene Bouchard"
+      performer: "Brendan Fay"
+      person_id: "12737"
+      covers: null
+      start: null
+      end: null
+    - character: "Grand Duke; Ivan Malekhine"
+      performer: "Guy Arbury"
+      person_id: "42305"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music"
+      name: "Charles Paul"
+      person_id: "pbp-charlespaul"
     - department: "direction"
       role: "director"
+      name: "Alfred Lunt"
+      person_id: "3008"
+    - department: "direction"
+      role: "Director"
       name: "Alfred Lunt"
       person_id: "3008"
     - department: "design"
@@ -102,6 +286,18 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -109,8 +305,20 @@ people:
     - role: "producer (in association with)"
       name: "Samuel Taylor"
       person_id: "98426"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
   crew:
     - role: "stage manager"
+      name: "Robert Crawley"
+      person_id: "93930"
+    - role: "Production Stage Manager"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "Stage Manager"
       name: "Robert Crawley"
       person_id: "93930"
   orchestra: []
@@ -144,11 +352,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -185,6 +391,7 @@ The original Drury Lane cast included Richard Wroughton as Lord Sensitive, Thoma
 | --- | --- |
 | Opened | 1961-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-01-13 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -200,6 +407,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Police Sergeant; First Airman | Bert Conway |
+| A Policeman; Fourth Airman | Peter Gumeny |
+| A Tennis Coach; Fencing Master; Fifth Airman | Chet London |
+| A Waiter; Hotel Proprietor; Third Airman; Violin Master | Guy Arbury |
+| Captain Moulignat; Second Moving Man | Dale Johnson |
+| First Moving Man; Sixth Airman | Brendan Fay |
+| First Schoolboy | Dale Whitman |
+| Hotel Waiter; Second Airman; Shooting Master; The Tennis Club Secretary | Daniel Keyes |
+| Ilyena | Zohra Lampert |
+| Ivan Malekhine | Sandor Szabo |
+| Mariette | Sasha Von Scherler |
+| Nina Kacew | Lili Darvas |
 | Performer | Zohra Lampert |
 | Performer | Hugh O'Brien |
 | Performer | Lili Darvas |
@@ -208,27 +427,52 @@ No pre-Broadway engagement recorded.
 | Performer | Bert Conway |
 | Performer | Sandor Szabo |
 | Performer | Sasha Von Scherler |
+| Rene Bouchard | Tim O'Connor |
+| Rinaldi | Jack Bittner |
+| Romain | Hugh O'Brien |
+| Second Schoolboy | Peter De Visé |
+| The Adolescent | Rex Thompson |
+| The Boy | Claude Gersene |
+| The Grand Duke | Boris Marshalov |
+| The King of Sweden | Reynolds Evans |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adolescent | Peter De Visé | Understudy/Swing |
+| Boy | Christopher Month | Understudy/Swing |
+| Grand Duke; Ivan Malekhine | Guy Arbury | Understudy/Swing |
+| Nina Kacew | Eugenia Rawls | Understudy/Swing |
+| Rene Bouchard | Brendan Fay | Understudy/Swing |
+| Romain | Chet London | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Charles Paul |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred Lunt |
 | director | Alfred Lunt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Donald Oenslager |
 
@@ -236,6 +480,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Samuel Lurie |
+| Producer | Frederick Brisson, Roger L Stevens |
 | press representative | Samuel Lurie |
 | producer | Roger L Stevens |
 | producer (in association with) | Samuel Taylor |
@@ -244,6 +490,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Fred Hebert |
+| Stage Manager | Robert Crawley |
 | stage manager | Robert Crawley |
 
 ## Orchestra
@@ -254,6 +502,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the memoir <i>Promise at Dawn</i> | Romain Gary |
+| Produced in Association with | Samuel Taylor |
+| Writer | Samuel Taylor |
 | playwright | Samuel Taylor |
 
 ## Box Office
@@ -275,7 +526,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -283,7 +533,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

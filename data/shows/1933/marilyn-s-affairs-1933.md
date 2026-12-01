@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dora Paden"
+      performer: "Linda Eder"
+      person_id: "67738"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,12 +115,23 @@ people:
       role: "director (staging)"
       name: "Arthur Ebenhack"
       person_id: "6969"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Ebenhack"
+      person_id: "6969"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Vail Scenic Construction Co."
+      person_id: "pbp-vailscenicconstructionco"
   producers:
     - role: "producer"
+      name: "John Paffrath"
+      person_id: "58295"
+    - role: "Producer"
       name: "John Paffrath"
       person_id: "58295"
   crew: []
@@ -181,6 +199,7 @@ sources:
 | --- | --- |
 | Opened | 1933-03-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-03-15 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -200,6 +219,7 @@ No pre-Broadway engagement recorded.
 | Commissioner Hammond | George Taylor |
 | Cortez | Santos Ortega |
 | Dan Callahan | Lynn Edwards |
+| Dora Paden | Linda Eder |
 | Dora Paden | "ii" Linda Eder |
 | Marie | Viola Kane |
 | Marilyn Royden | Loretto Shea |
@@ -213,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,18 +245,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Ebenhack |
 | director (staging) | Arthur Ebenhack |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Vail Scenic Construction Co. |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John Paffrath |
 | producer | John Paffrath |
 
 ## Stage Crew
@@ -247,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Ebenhack |
 | playwright | Arthur Ebenhack |
 
 ## Box Office

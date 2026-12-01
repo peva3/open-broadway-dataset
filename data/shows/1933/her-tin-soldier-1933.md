@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Flaherty"
+      performer: "John L Kearney"
+      person_id: "57925"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,14 +157,28 @@ people:
       role: "director (staging)"
       name: "Milton Stiefel"
       person_id: "80150"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Stiefel"
+      person_id: "80150"
     - department: "design"
       role: "scenic designer"
+      name: "Livingston Platt"
+      person_id: "68124"
+    - department: "design"
+      role: "Scenic Design"
       name: "Livingston Platt"
       person_id: "68124"
   producers:
     - role: "producer"
       name: "Frederick Rath"
       person_id: "37021"
+    - role: "Producer"
+      name: "Frederick Rath"
+      person_id: "37021"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
   crew: []
   orchestra: []
   replacements: []
@@ -224,6 +245,7 @@ sources:
 | --- | --- |
 | Opened | 1933-04-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -243,6 +265,7 @@ No pre-Broadway engagement recorded.
 | Claire Rand | Emily Lowry |
 | Corporal Harvey | Thomas Hamilton |
 | Flaherty | John Kearney |
+| Flaherty | John L Kearney |
 | Gwen Olcott | Charlotte Wynters |
 | Jerry Powers | Harry Ellerbe |
 | John Rand | William R Randall |
@@ -262,6 +285,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -270,18 +297,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Stiefel |
 | director (staging) | Milton Stiefel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Frederick Rath, William A Brady |
 | producer | Frederick Rath |
 
 ## Stage Crew
@@ -296,6 +326,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frederick Rath |
 | playwright | Frederick Rath |
 
 ## Box Office

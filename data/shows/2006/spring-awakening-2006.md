@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-11-16"
   opening: "2006-12-10"
   closing: "2009-01-18"
 counts:
   previews: null
-  performances: 0
+  performances: 859
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -163,7 +163,210 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Andrew Durand"
+      person_id: "4692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amanda Castaños"
+      person_id: "pbp-amandacastanos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Adult Women"
+      performer: "Christine Estabrook"
+      person_id: "17919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kate Burton"
+      person_id: "62001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christine Estabrook"
+      person_id: "17919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Blake Bashoff"
+      person_id: "pbp-blakebashoff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gerard Canonico"
+      person_id: "40029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Blake Daniel"
+      person_id: "pbp-blakedaniel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kyle Riabko"
+      person_id: "pbp-kyleriabko"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hunter Parrish"
+      person_id: "47809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jesse Swenson"
+      person_id: "pbp-jesseswenson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Doyle"
+      person_id: "76572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gabe Violett"
+      person_id: "pbp-gabeviolett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alexandra Socha"
+      person_id: "2764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emma Hunton"
+      person_id: "pbp-emmahunton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stephen Spinella"
+      person_id: "101406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Glenn Fleshler"
+      person_id: "40965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eryn Murman"
+      person_id: "pbp-erynmurman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Phoebe Strole"
+      person_id: "89981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emily Kinney"
+      person_id: "pbp-emilykinney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan B Wright"
+      person_id: "59094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Drew Tyler Bell"
+      person_id: "pbp-drewtylerbell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Caitlin Kinnunen"
+      person_id: "13976"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; The Adult Women"
+      performer: "Frances Mercanti Anthony"
+      person_id: "34754"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernst; Georg; Hanschen; Melchior; Otto"
+      performer: "Robert Hager"
+      person_id: "94197"
+      covers: null
+      start: null
+      end: null
+    - character: "Melchior"
+      performer: "Jonathan B Wright"
+      person_id: "59094"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernst; Georg; Hanschen; Moritz; Otto"
+      performer: "Gerard Canonico"
+      person_id: "40029"
+      covers: null
+      start: null
+      end: null
+    - character: "Georg; Moritz"
+      performer: "Brian Charles Johnson"
+      person_id: "12815"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna; Ilse; Martha; Thea; Wendla"
+      performer: "Krysta Rodriguez"
+      person_id: "64196"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna; Martha; Thea"
+      performer: "Jennifer Damiano"
+      person_id: "54513"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -195,6 +398,34 @@ people:
       role: "associate conductor"
       name: "Trey Files"
       person_id: "106154"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Conductor"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Deborah Abramson"
+      person_id: "22657"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Trey Files"
+      person_id: "106154"
+    - department: "music"
+      role: "Conductor"
+      name: "Adam Ben David"
+      person_id: "756"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Duncan Sheik"
+      person_id: "25938"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "AnnMarie Milazzo"
+      person_id: "5475"
     - department: "direction"
       role: "associate director"
       name: "Beatrice Terry"
@@ -215,6 +446,26 @@ people:
       role: "assistant choreographer"
       name: "Miguel Anaya Jr."
       person_id: "79543"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bill T Jones"
+      person_id: "11302"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Beatrice Terry"
+      person_id: "8899"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Miguel Anaya Jr."
+      person_id: "79543"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J David Brimmer"
+      person_id: "49359"
     - department: "design"
       role: "associate lighting designer"
       name: "Aaron Sporer"
@@ -247,6 +498,38 @@ people:
       role: "costume designer"
       name: "Susan Hilferty"
       person_id: "102108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Edward Coco"
+      person_id: "27773"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Maiko Matsushima"
+      person_id: "71700"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Sporer"
+      person_id: "505"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "David Stollings"
+      person_id: "22320"
   producers:
     - role: "original producer"
       name: "Atlantic Theatre Company"
@@ -257,6 +540,105 @@ people:
     - role: "associate producer"
       name: "Joan Cullman Productions"
       person_id: "55877"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Producer"
+      name: "Tom Hulce"
+      person_id: "105451"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Atlantic Theater Company"
+      person_id: "pbp-atlantictheatercompany"
+    - role: "Original Producer"
+      name: "Atlantic Theater Company"
+      person_id: "pbp-atlantictheatercompany"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Freddy De Mann"
+      person_id: "36767"
+    - role: "Producer"
+      name: "Max Cooper"
+      person_id: "77312"
+    - role: "Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Producer"
+      name: "Jay and Cindy Gutterman"
+      person_id: "pbp-jayandcindygutterman"
+    - role: "Producer"
+      name: "Joe McGinnis"
+      person_id: "pbp-joemcginnis"
+    - role: "Producer"
+      name: "Judith Ann Abrams"
+      person_id: "pbp-judithannabrams"
+    - role: "Producer"
+      name: "ZenDog Productions"
+      person_id: "pbp-zendogproductions"
+    - role: "Producer"
+      name: "CarJac Productions"
+      person_id: "pbp-carjacproductions"
+    - role: "Producer"
+      name: "Aron Bergson Productions"
+      person_id: "pbp-aronbergsonproductions"
+    - role: "Producer"
+      name: "Tracy Aron"
+      person_id: "pbp-tracyaron"
+    - role: "Producer"
+      name: "Stefany Bergson"
+      person_id: "pbp-stefanybergson"
+    - role: "Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Producer"
+      name: "Ted Snowdon"
+      person_id: "103282"
+    - role: "Producer"
+      name: "Harold Thau"
+      person_id: "43450"
+    - role: "Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Producer"
+      name: "Cold Spring Productions"
+      person_id: "pbp-coldspringproductions"
+    - role: "Producer"
+      name: "Robert Bailenson"
+      person_id: "pbp-robertbailenson"
+    - role: "Producer"
+      name: "Lee Genick"
+      person_id: "pbp-leegenick"
+    - role: "Producer"
+      name: "Amanda Dubois"
+      person_id: "pbp-amandadubois"
+    - role: "Producer"
+      name: "Elizabeth Eynon Wetherell"
+      person_id: "29560"
+    - role: "Producer"
+      name: "Jennifer Maloney-Prezioso"
+      person_id: "pbp-jennifermaloneyprezioso"
+    - role: "Producer"
+      name: "Tamara Tunie"
+      person_id: "102998"
+    - role: "Producer"
+      name: "Joe Cilibrasi"
+      person_id: "pbp-joecilibrasi"
+    - role: "Producer"
+      name: "StylesFour Productions"
+      person_id: "pbp-stylesfourproductions"
+    - role: "Associate Producer"
+      name: "Patricia Flicker Addiss"
+      person_id: "pbp-patriciaflickeraddiss"
+    - role: "Associate Producer"
+      name: "Joan Cullman"
+      person_id: "pbp-joancullman"
   crew:
     - role: "assistant stage manager"
       name: "Bethany Russell"
@@ -267,6 +649,33 @@ people:
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "Production Stage Manager"
+      name: "Heather Cousens"
+      person_id: "44851"
+    - role: "Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Assistant Stage Manager"
+      name: "Bethany Russell"
+      person_id: "10363"
+    - role: "Production Stage Manager"
+      name: "Bryan Landrine"
+      person_id: "13303"
+    - role: "Stage Manager"
+      name: "Bryan Landrine"
+      person_id: "13303"
+    - role: "Assistant Stage Manager"
+      name: "Bryan Landrine"
+      person_id: "13303"
+    - role: "Stage Manager"
+      name: "Richard Rauscher"
+      person_id: "93074"
+    - role: "Stage Manager"
+      name: "Bethany Russell"
+      person_id: "10363"
+    - role: "Assistant Stage Manager"
+      name: "Gregg N Kirsopp"
+      person_id: "41938"
   orchestra:
     - instrument: "cello"
       performer: "Benjamin Kalb"
@@ -288,7 +697,111 @@ people:
       performer: "Thad DeBrock"
       person_id: "103631"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Kimberly Grigsby"
+      person_id: "63848"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Trey Files"
+      person_id: "106154"
+      chair: null
+    - instrument: "Bass"
+      performer: "George Farmer"
+      person_id: "38705"
+      chair: null
+    - instrument: "Cello"
+      performer: "Ben Kalb"
+      person_id: "9227"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Thad C. DeBrock"
+      person_id: "pbp-thadcdebrock"
+      chair: null
+    - instrument: "Violin"
+      performer: "Hiroko Taguchi"
+      person_id: "47090"
+      chair: null
+    - instrument: "Violin/Guitar"
+      performer: "Olivier Manchon"
+      person_id: "pbp-oliviermanchon"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Adam Ben David"
+      person_id: "756"
+      chair: null
+    - instrument: "String and Additional Orchestrations"
+      performer: "Simon Hale"
+      person_id: "100284"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Alice Lee"
+      person_id: "pbp-alicelee"
+      character: "Ensemble; Anna; Thea; Wendla"
+    - role: "Replacement Performer"
+      name: "Morgan Karr"
+      person_id: "pbp-morgankarr"
+      character: "Ensemble; Ernst; Georg; Hanschen; Moritz; Otto"
+    - role: "Replacement Performer"
+      name: "Zach Reiner-Harris"
+      person_id: "pbp-zachreinerharris"
+      character: "Ensemble; Ernst; Georg; Hanschen; Moritz; Otto"
+    - role: "Replacement Performer"
+      name: "Eryn Murman"
+      person_id: "pbp-erynmurman"
+      character: "Ensemble; Swing; Anna; Ilse; Martha; Thea; Wendla"
+    - role: "Replacement Performer"
+      name: "Matt Shingledecker"
+      person_id: "pbp-mattshingledecker"
+      character: "Ensemble; Swing; Ernst; Georg; Hanschen; Melchior; Otto"
+    - role: "Replacement Performer"
+      name: "Matt Doyle"
+      person_id: "76572"
+      character: "Ensemble; Swing; Ernst; Georg; Hanschen; Otto; Melchior"
+    - role: "Replacement Performer"
+      name: "Jesse Swenson"
+      person_id: "pbp-jesseswenson"
+      character: "Ensemble; Swing; Georg; Hanschen; Melchior; Otto"
+    - role: "Replacement Performer"
+      name: "Alexandra Socha"
+      person_id: "2764"
+      character: "Ensemble; Wendla; Anna; Martha; Thea"
+    - role: "Replacement Performer"
+      name: "Phoebe Strole"
+      person_id: "89981"
+      character: "Ilse; Wendla"
+    - role: "Replacement Performer"
+      name: "Andrew Durand"
+      person_id: "4692"
+      character: "Moritz"
+    - role: "Replacement Performer"
+      name: "Jenna Ushkowitz"
+      person_id: "pbp-jennaushkowitz"
+      character: "Swing; Anna; Martha; Thea"
+    - role: "Replacement Performer"
+      name: "Ken Marks"
+      person_id: "63192"
+      character: "Swing; The Adult Men"
+    - role: "Replacement Performer"
+      name: "Robert L Devaney"
+      person_id: "94364"
+      character: "Swing; The Adult Men"
+    - role: "Replacement Performer"
+      name: "Tony Carlin"
+      person_id: "105855"
+      character: "The Adult Men"
+    - role: "Replacement Performer"
+      name: "Glenn Fleshler"
+      person_id: "40965"
+      character: "The Adult Men"
+    - role: "Replacement Performer"
+      name: "Kristine Nielsen"
+      person_id: "64183"
+      character: "The Adult Women"
+    - role: "Replacement Performer"
+      name: "Emily Kinney"
+      person_id: "pbp-emilykinney"
+      character: "Wendla"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-11-19"
@@ -1052,11 +1565,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1095,9 +1606,10 @@ The success of the Broadway production has …
 | Field | Value |
 | --- | --- |
 | Opened | 2006-12-10 |
-| Previewed from | — |
+| Previewed from | 2006-11-16 |
+| Previews | unknown |
 | Closed | 2009-01-18 |
-| Performances | unknown |
+| Performances | 859 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Eugene O'Neill Theatre, New York |
@@ -1128,19 +1640,78 @@ No pre-Broadway engagement recorded.
 | Performer | Robert L Devaney |
 | The Adult Men | Stephen Spinella |
 | The Adult Woman | Christine Estabrook |
+| The Adult Women | Christine Estabrook |
 | Thea | Remy Zaken |
+| Unnamed role | Stephen Spinella |
+| Unnamed role | Caitlin Kinnunen |
+| Unnamed role | Christine Estabrook |
+| Unnamed role | Alexandra Socha |
+| Unnamed role | Gerard Canonico |
+| Unnamed role | Glenn Fleshler |
+| Unnamed role | Andrew Durand |
+| Unnamed role | Hunter Parrish |
+| Unnamed role | Jonathan B Wright |
+| Unnamed role | Kate Burton |
+| Unnamed role | Matt Doyle |
+| Unnamed role | Phoebe Strole |
+| Unnamed role | Amanda Castaños |
+| Unnamed role | Blake Bashoff |
+| Unnamed role | Blake Daniel |
+| Unnamed role | Drew Tyler Bell |
+| Unnamed role | Emily Kinney |
+| Unnamed role | Emma Hunton |
+| Unnamed role | Eryn Murman |
+| Unnamed role | Gabe Violett |
+| Unnamed role | Jesse Swenson |
+| Unnamed role | Kyle Riabko |
 | Wendla | Lea Michele |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna; Ilse; Martha; Thea; Wendla | Krysta Rodriguez | Understudy/Swing |
+| Anna; Martha; Thea | Jennifer Damiano | Understudy/Swing |
+| Ernst; Georg; Hanschen; Melchior; Otto | Robert Hager | Understudy/Swing |
+| Ernst; Georg; Hanschen; Moritz; Otto | Gerard Canonico | Understudy/Swing |
+| Georg; Moritz | Brian Charles Johnson | Understudy/Swing |
+| Melchior | Jonathan B Wright | Understudy/Swing |
+| Swing; The Adult Women | Frances Mercanti Anthony | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble; Anna; Thea; Wendla | Alice Lee | Replacement Performer |
+| Ensemble; Ernst; Georg; Hanschen; Moritz; Otto | Morgan Karr | Replacement Performer |
+| Ensemble; Ernst; Georg; Hanschen; Moritz; Otto | Zach Reiner-Harris | Replacement Performer |
+| Ensemble; Swing; Anna; Ilse; Martha; Thea; Wendla | Eryn Murman | Replacement Performer |
+| Ensemble; Swing; Ernst; Georg; Hanschen; Melchior; Otto | Matt Shingledecker | Replacement Performer |
+| Ensemble; Swing; Ernst; Georg; Hanschen; Otto; Melchior | Matt Doyle | Replacement Performer |
+| Ensemble; Swing; Georg; Hanschen; Melchior; Otto | Jesse Swenson | Replacement Performer |
+| Ensemble; Wendla; Anna; Martha; Thea | Alexandra Socha | Replacement Performer |
+| Ilse; Wendla | Phoebe Strole | Replacement Performer |
+| Moritz | Andrew Durand | Replacement Performer |
+| Swing; Anna; Martha; Thea | Jenna Ushkowitz | Replacement Performer |
+| Swing; The Adult Men | Ken Marks | Replacement Performer |
+| Swing; The Adult Men | Robert L Devaney | Replacement Performer |
+| The Adult Men | Tony Carlin | Replacement Performer |
+| The Adult Men | Glenn Fleshler | Replacement Performer |
+| The Adult Women | Kristine Nielsen | Replacement Performer |
+| Wendla | Emily Kinney | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Trey Files |
+| Associate Musical Director | Deborah Abramson |
+| Conductor | Adam Ben David, Kimberly Grigsby |
+| Musical Director | Kimberly Grigsby |
+| Orchestrations | Duncan Sheik |
+| Vocal Arrangements | AnnMarie Milazzo |
 | arranger (additional arrangements) | Simon Hale |
 | associate conductor | Trey Files |
 | associate musical director | Deborah Abramson |
@@ -1153,6 +1724,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Miguel Anaya Jr. |
+| Assistant Director | Beatrice Terry |
+| Choreographer | Bill T Jones |
+| Director | Michael Mayer |
+| Fight Director | J David Brimmer |
 | assistant choreographer | Miguel Anaya Jr. |
 | associate director | Beatrice Terry |
 | choreographer | Bill T Jones |
@@ -1163,6 +1739,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | David Stollings |
+| Associate Costume Designer | Maiko Matsushima |
+| Associate Lighting Designer | Aaron Sporer |
+| Associate Set Designer | Edward Coco |
+| Costume Design | Susan Hilferty |
+| Lighting Design | Kevin Adams |
+| Scenic Design | Christine Jones |
+| Sound Design | Brian Ronan |
 | assistant sound designer | David Stollings |
 | associate costume designer | Maiko Matsushima |
 | associate lighting designer | Aaron Sporer |
@@ -1176,6 +1760,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Chelsea Salyer, Christopher A. Recker, Scott Turowsky |
+| Associate Producer | Joan Cullman, Patricia Flicker Addiss |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Eduardo Castro, John E Gendron |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Irene Gandy, Jeffrey Richards Associates, Michael Dressel |
+| Marketing and Promotions | Situation Interactive |
+| National Press Consultant | Alice McGillion, Amy Jacobs, Andy Shearer, Cory Martin, Fifteen Minutes Public Relations, Patrick Paris, Pete Sanders, Rubenstein Communications, Inc. |
+| Original Producer | Atlantic Theater Company |
+| Producer | Amanda Dubois, Aron Bergson Productions, Atlantic Theater Company, CarJac Productions, Cold Spring Productions, Elizabeth Eynon Wetherell, Freddy De Mann, Harold Thau, Ira Pittelman, Jay and Cindy Gutterman, Jeffrey A. Sine, Jeffrey Richards, Jennifer Maloney-Prezioso, Jennifer Manocherian, Jerry Frankel, Joe Cilibrasi, Joe McGinnis, Judith Ann Abrams, Lee Genick, Max Cooper, Morton Swinsky, Robert Bailenson, Stefany Bergson, StylesFour Productions, Tamara Tunie, Ted Snowdon, Terry Schnuck, Tom Hulce, Tracy Aron, ZenDog Productions |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Scott Turowsky |
 | associate producer | Joan Cullman Productions |
@@ -1191,6 +1786,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bethany Russell, Bryan Landrine, Gregg N Kirsopp |
+| Production Stage Manager | Bryan Landrine, Heather Cousens |
+| Stage Manager | Bethany Russell, Bryan Landrine, Richard Rauscher, Rick Steiger |
 | assistant stage manager | Bethany Russell |
 | production stage manager | Bryan Landrine |
 | stage manager | Rick Steiger |
@@ -1199,6 +1797,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | George Farmer |
+| Cello | Ben Kalb |
+| Guitars | Thad C. DeBrock |
+| Keyboards | Adam Ben David, Kimberly Grigsby |
+| Percussion | Trey Files |
+| String and Additional Orchestrations | Simon Hale |
+| Violin | Hiroko Taguchi |
+| Violin/Guitar | Olivier Manchon |
 | bass | George Farmer |
 | cello | Benjamin Kalb |
 | guitars | Thad DeBrock |
@@ -1209,6 +1815,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Dance Captain | Eryn Murman |
+| Associate Technical Supervisor | Sam Ellis |
+| Based on the Play by | Frank Wedekind |
+| Book | Steven Sater |
+| Dance Captain | Emma Hunton, JoAnn M Hunter, Lauren Pritchard |
+| Fight Captain | Brian Charles Johnson |
+| General Management | Iron Mountain Productions |
+| Lyrics | Steven Sater |
+| Music | Duncan Sheik |
+| Music Copyist | Steven M Alper |
+| Musical Coordinator | Michael Keller |
+| Originally Produced by Special Arrangement with | Ira Pittelman, Tom Hulce |
+| Photographer | Joan Marcus |
+| Technical Supervisor | Neil A Mazzella |
 | associate technical supervisor | Sam Ellis |
 | author | Frank Wedekind |
 | book and lyrics | Steven Sater |
@@ -1275,12 +1895,9 @@ Martha accidentally admits to her friends that her father abuses her physically 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

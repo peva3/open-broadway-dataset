@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-10-30"
   opening: "2002-11-14"
   closing: "2003-05-04"
 counts:
-  previews: null
+  previews: 17
   performances: 198
   intermissions: 0
 runtime_minutes: null
@@ -86,10 +86,39 @@ people:
       start: null
       end: null
       note: null
+    - character: "Poet"
+      performer: "Lemon"
+      person_id: "pbp-lemon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poet"
+      performer: "Poetri"
+      person_id: "pbp-poetri"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "DeeJay"
+      performer: "Tendaji Lathan"
+      person_id: "pbp-tendajilathan"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Stan Lathan"
+      person_id: "pbp-stanlathan"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mark E. Swinton"
+      person_id: "pbp-markeswinton"
     - department: "design"
       role: "scenic designer"
       name: "Bruce Ryan"
@@ -126,6 +155,34 @@ people:
       role: "lighting designer"
       name: "Yael Lubetzky"
       person_id: "112207"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bruce Ryan"
+      person_id: "13241"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Sound Design"
+      name: "Elton P Halley"
+      person_id: "30469"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Valerie Marcus Ramshur"
+      person_id: "106616"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Steve Brady"
+      person_id: "101488"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -142,6 +199,15 @@ people:
     - role: "assistant to the producer"
       name: "Simone Reyes"
       person_id: "100322"
+    - role: "Producer"
+      name: "Stan Lathan"
+      person_id: "pbp-stanlathan"
+    - role: "Producer"
+      name: "Russell Simmons"
+      person_id: "96998"
+    - role: "Executive Producer"
+      name: "Roy Gabay"
+      person_id: "96533"
   crew:
     - role: "production stage manager"
       name: "Alise Elliott Smith"
@@ -152,6 +218,18 @@ people:
     - role: "production manager"
       name: "Inc. Theatersmith"
       person_id: "103979"
+    - role: "Production Manager"
+      name: "Full Stage Productions, LLC"
+      person_id: "pbp-fullstageproductionsllc"
+    - role: "Production Stage Manager"
+      name: "Alice Elliott Smith"
+      person_id: "pbp-aliceelliottsmith"
+    - role: "Stage Manager"
+      name: "Steven Lukens"
+      person_id: "101676"
+    - role: "Stage Manager"
+      name: "Darcy Stephens"
+      person_id: "21258"
   orchestra: []
   replacements: []
 box_office:
@@ -321,7 +399,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -350,7 +427,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2002-11-14 |
-| Previewed from | — |
+| Previewed from | 2002-10-30 |
+| Previews | 17 |
 | Closed | 2003-05-04 |
 | Performances | 198 |
 | Intermissions | 0 |
@@ -366,6 +444,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| DeeJay | Tendaji Lathan |
 | Poet | Staceyann Chin |
 | Poet | Steve Colman |
 | Poet | Suheir Hammad |
@@ -374,6 +453,8 @@ No pre-Broadway engagement recorded.
 | Poet | Mayda del Valle |
 | Poet | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Poet | Beau Sia |
+| Poet | Lemon |
+| Poet | Poetri |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -381,18 +462,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Director | Mark E. Swinton |
+| Director | Stan Lathan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Steve Brady |
+| Assistant Sound Design | Christopher Cronin |
+| Associate Costume Design | Valerie Marcus Ramshur |
+| Costume Design | Paul Tazewell |
+| Lighting Design | Yael Lubetzky |
+| Scenic Design | Bruce Ryan |
+| Sound Design | Elton P Halley |
 | assistant costume designer | Valerie Marcus |
 | assistant lighting designer | Steve Brady |
 | assistant scenic designer | Gage Williams |
@@ -407,6 +502,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Company Manager | Cheryl Dennis |
+| Executive Producer | Roy Gabay |
+| General Manager | Roy Gabay |
+| General Press Representative | The Pete Sanders Group |
+| Marketing & Promotions | Monique Martin, Tracey Mendelsohn |
+| Press Representative | Glenna Freedman, Pete Sanders, Terence Womble |
+| Producer | Russell Simmons, Stan Lathan |
 | assistant to the producer | Simone Reyes |
 | company manager | Cheryl Dennis |
 | executive producer | Roy Gabay |
@@ -421,6 +524,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Full Stage Productions, LLC |
+| Production Stage Manager | Alice Elliott Smith |
+| Stage Manager | Darcy Stephens, Steven Lukens |
 | production manager | Inc. Theatersmith |
 | production stage manager | Alise Elliott Smith |
 | stage manager | Darcy Stephens |
@@ -433,6 +539,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "HIP HOP" musical segment arranged and produced | Commisioner Gordon, Ruth Nice |
+| Assistant Set Design | Gage Williams |
+| Conception | Russell Simmons, Stan Lathan |
+| In Association with | Brett Ratner, David Rosenberg, Island Def Jam Music Group, Kimora Lee Simmons |
+| Originally co-produced on the stage at Theatre on the Square | Allen Spivak, Jonathan Reinis, Richard Martini |
+| Photographer | Carol Rosegg |
+| Poetry | Beau Sia, Georgia Me, Mayda del Valle, Staceyann Chin, Steve Colman, Suheir Hammad |
+| Poetry Captain | Suheir Hammad |
+| Production Supervision | Christopher C Smith |
 | playwright | Mayda del Valle |
 | poet | Beau Sia |
 | production photographer | Carol Rosegg |
@@ -470,7 +585,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

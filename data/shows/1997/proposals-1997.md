@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-10-29"
   opening: "1997-11-06"
   closing: "1998-01-11"
 counts:
-  previews: null
+  previews: 10
   performances: 77
   intermissions: 0
 runtime_minutes: null
@@ -142,12 +142,58 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Clemma Diggins"
+      performer: "Brenda Denmark"
+      person_id: "12710"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Robbins"
+      performer: "Kit Flanagan"
+      person_id: "63957"
+      covers: null
+      start: null
+      end: null
+    - character: "Josie Hines; Sammii"
+      performer: "Nina Garbiras"
+      person_id: "84929"
+      covers: null
+      start: null
+      end: null
+    - character: "Ken Norman; Vinnie Bavasi"
+      performer: "Rick Pasqualone"
+      person_id: "93346"
+      covers: null
+      start: null
+      end: null
+    - character: "Lewis Barnett"
+      performer: "Chuck Patterson"
+      person_id: "18226"
+      covers: null
+      start: null
+      end: null
+    - character: "Ken Norman; Ray Dolenz"
+      performer: "Matthew Rauch"
+      person_id: "76759"
+      covers: null
+      start: null
+      end: null
+    - character: "Burt Hines"
+      performer: "Robert Silver"
+      person_id: "94816"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
+      role: "Incidental Music"
       name: "Stephen Flaherty"
       person_id: "101263"
     - department: "direction"
@@ -156,6 +202,14 @@ people:
       person_id: "56401"
     - department: "direction"
       role: "assistant director"
+      name: "William Sanders"
+      person_id: "111448"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Assistant Director"
       name: "William Sanders"
       person_id: "111448"
     - department: "design"
@@ -190,6 +244,34 @@ people:
       role: "sound designer"
       name: "Tom Clark"
       person_id: "105334"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jean Paul Szczepanski"
+      person_id: "53841"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "JR Conklin"
+      person_id: "49976"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
@@ -197,6 +279,15 @@ people:
     - role: "associate producer"
       name: "Ginger Montel"
       person_id: "40619"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Associate Producer"
+      name: "Ginger Montel"
+      person_id: "40619"
+    - role: "Original Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
   crew:
     - role: "assistant stage manager"
       name: "Brendan Smith"
@@ -204,6 +295,12 @@ people:
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Assistant Stage Manager"
+      name: "Brendan Smith"
+      person_id: "12744"
   orchestra: []
   replacements: []
 box_office:
@@ -289,11 +386,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -330,7 +424,8 @@ Proposals is a comedy-drama by Neil Simon, his 30th play. After running in Los A
 | Field | Value |
 | --- | --- |
 | Opened | 1997-11-06 |
-| Previewed from | — |
+| Previewed from | 1997-10-29 |
+| Previews | 10 |
 | Closed | 1998-01-11 |
 | Performances | 77 |
 | Intermissions | 0 |
@@ -367,18 +462,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie Robbins | Kit Flanagan | Understudy/Swing |
+| Burt Hines | Robert Silver | Understudy/Swing |
+| Clemma Diggins | Brenda Denmark | Understudy/Swing |
+| Josie Hines; Sammii | Nina Garbiras | Understudy/Swing |
+| Ken Norman; Ray Dolenz | Matthew Rauch | Understudy/Swing |
+| Ken Norman; Vinnie Bavasi | Rick Pasqualone | Understudy/Swing |
+| Lewis Barnett | Chuck Patterson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stephen Flaherty |
 | composer (incidental music) | Stephen Flaherty |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | William Sanders |
+| Director | Joe Mantello |
 | assistant director | William Sanders |
 | director | Joe Mantello |
 
@@ -386,6 +496,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | MaryAnn D Smith |
+| Assistant Lighting Design | Jean Paul Szczepanski |
+| Assistant Sound Design | Christopher Cronin, JR Conklin |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Brian MacDevitt |
+| Sound Design | Tom Clark |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | Jean Paul Szczepanski |
 | assistant scenic designer | Eric Renschler |
@@ -399,6 +515,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Ginger Montel |
+| Casting | Jay Binder |
+| Company Manager | Edward J Nelson |
+| General Manager | Abbie M Strassler, John S Corker |
+| General Press Representative | Bill Evans &amp; Associates |
+| Original Producer | Center Theatre Group |
+| Press Representative | Jim Randolph, Jonathan Schwartz, Terry M. Lilly |
+| Producer | Emanuel Azenberg |
 | advertising | Inc. Serino Coyne |
 | associate producer | Ginger Montel |
 | casting | Jay Binder |
@@ -411,6 +536,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Brendan Smith |
+| Production Stage Manager | William Joseph Barnes |
 | assistant stage manager | Brendan Smith |
 | production stage manager | William Joseph Barnes |
 
@@ -422,6 +549,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Eric Renschler, Shelley Barclay |
+| Photographer | Carol Rosegg |
+| Playwright | Neil Simon |
+| Set Design | John Lee Beatty |
+| Technical Supervision | Unitech II, Corp |
 | playwright | Neil Simon |
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -457,15 +589,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

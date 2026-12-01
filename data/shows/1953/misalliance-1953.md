@@ -105,6 +105,18 @@ people:
       role: "production director"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "direction"
+      role: "Director"
+      name: "Cyril Ritchard"
+      person_id: "20275"
+    - department: "direction"
+      role: "New York City Drama Company Managing Director"
+      name: "Lincoln Kirstein"
+      person_id: "67710"
+    - department: "direction"
+      role: "Production Director"
+      name: "Jean Rosenthal"
+      person_id: "53730"
     - department: "design"
       role: "scenic designer"
       name: "John Boyt"
@@ -113,10 +125,28 @@ people:
       role: "costume designer"
       name: "Robert Fletcher"
       person_id: "94108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Mr. Jones' wig"
+      name: "Alfred Barris"
+      person_id: "2867"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Drama Company"
+      person_id: "pbp-newyorkcitydramacompany"
+    - role: "Original Producer"
+      name: "City Center"
+      person_id: "pbp-citycenter"
   crew:
     - role: "production stage manager"
       name: "Burry Fredrik"
@@ -124,8 +154,21 @@ people:
     - role: "stage manager"
       name: "MacGregor Gibb"
       person_id: "71170"
+    - role: "Production Stage Manager"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Stage Manager"
+      name: "MacGregor Gibb"
+      person_id: "71170"
+    - role: "Assistant Stage Manager"
+      name: "Robert Fletcher"
+      person_id: "94108"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bramwell Fletcher"
+      person_id: "12634"
+      character: "Lord Summerhays"
 box_office:
   source: null
   first_week: null
@@ -196,6 +239,7 @@ The Irish playwright Lennox Robinson assisted Shaw when he was directing the ori
 | --- | --- |
 | Opened | 1953-03-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-06-27 |
 | Performances | 130 |
 | Intermissions | 0 |
@@ -227,6 +271,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lord Summerhays | Bramwell Fletcher | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -235,6 +285,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cyril Ritchard |
+| New York City Drama Company Managing Director | Lincoln Kirstein |
+| Production Director | Jean Rosenthal |
 | director | Cyril Ritchard |
 | production director | Jean Rosenthal |
 
@@ -242,6 +295,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Mr. Jones' wig | Alfred Barris |
+| Scenic Design | John Boyt |
 | costume designer | Robert Fletcher |
 | scenic designer | John Boyt |
 
@@ -249,6 +305,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Gilman Haskell |
+| General Manager | Max Allentuck |
+| Original Producer | City Center |
+| Press Representative | Phillip Bloom |
+| Producer | New York City Drama Company |
 | company manager | Gilman Haskell |
 | general manager | Max Allentuck |
 | press representative | Phillip Bloom |
@@ -258,6 +319,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Fletcher |
+| Production Stage Manager | Burry Fredrik |
+| Stage Manager | MacGregor Gibb |
 | production stage manager | Burry Fredrik |
 | stage manager | MacGregor Gibb |
 
@@ -269,6 +333,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Lemuel Ayers |
+| Writer | George Bernard Shaw |
 | assistant to mr. marre | Michael Wager |
 | playwright | George Bernard Shaw |
 | theatre owner / operator | Barrymore Theatre Corporation |

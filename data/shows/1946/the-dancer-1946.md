@@ -80,8 +80,16 @@ people:
       role: "composer (incidental music)"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "direction"
       role: "director"
+      name: "Everett Sloane"
+      person_id: "33076"
+    - department: "direction"
+      role: "Director"
       name: "Everett Sloane"
       person_id: "33076"
     - department: "design"
@@ -90,6 +98,9 @@ people:
       person_id: "80"
   producers:
     - role: "producer"
+      name: "George Abbott"
+      person_id: "38274"
+    - role: "Producer"
       name: "George Abbott"
       person_id: "38274"
   crew: []
@@ -157,6 +168,7 @@ sources:
 | --- | --- |
 | Opened | 1946-06-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-08 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -185,16 +197,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Everett Sloane |
 | director | Everett Sloane |
 
 ## Design
@@ -207,6 +225,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Abbott |
 | producer | George Abbott |
 
 ## Stage Crew
@@ -221,6 +240,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Julian Funt, Milton Lewis |
 | playwright | Milton Lewis |
 
 ## Box Office

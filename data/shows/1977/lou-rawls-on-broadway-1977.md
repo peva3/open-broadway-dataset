@@ -45,8 +45,15 @@ people:
       role: "lighting designer"
       name: "Fred Allison"
       person_id: "36286"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Fred Allison"
+      person_id: "36286"
   producers:
     - role: "producer"
+      name: "Larry Tarnofsky"
+      person_id: "64815"
+    - role: "Producer"
       name: "Larry Tarnofsky"
       person_id: "64815"
   crew: []
@@ -114,6 +121,7 @@ sources:
 | --- | --- |
 | Opened | 1977-11-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1977-12-04 |
 | Performances | 15 |
 | Intermissions | 1 |
@@ -137,6 +145,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,12 +161,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Fred Allison |
 | lighting designer | Fred Allison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Larry Tarnofsky |
 | producer | Larry Tarnofsky |
 
 ## Stage Crew

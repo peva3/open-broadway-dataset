@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-03-20"
   opening: "1979-03-28"
   closing: "1979-03-28"
 counts:
-  previews: null
+  previews: 10
   performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1979-03-28"
       end: "1979-03-28"
@@ -142,10 +142,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Swami Vegananda"
+      performer: "Edward Kerrigan"
+      person_id: "28039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Swami"
+      performer: "Faizul Khan"
+      person_id: "pbp-faizulkhan"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Margaret; Penelope"
+      performer: "Bettye Ackerman"
+      person_id: "10876"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom"
+      performer: "Gilbert Cole"
+      person_id: "40463"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver; Patrick"
+      performer: "Paul Collins"
+      person_id: "87521"
+      covers: null
+      start: null
+      end: null
+    - character: "Rafferty"
+      performer: "Jonathan Epstein"
+      person_id: "59123"
+      covers: null
+      start: null
+      end: null
+    - character: "Tarun Maharaj"
+      performer: "Faizul Khan"
+      person_id: "pbp-faizulkhan"
+      covers: null
+      start: null
+      end: null
+    - character: "Head Swami"
+      performer: "Arjun Sajnani"
+      person_id: "6553"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Glen Roven"
+      person_id: "40935"
     - department: "direction"
       role: "director (staging)"
       name: "Albert Marre"
@@ -154,6 +208,10 @@ people:
       role: "assistant to the director"
       name: "Ed Kerrigan"
       person_id: "26586"
+    - department: "direction"
+      role: "Staging"
+      name: "Albert Marre"
+      person_id: "2158"
     - department: "design"
       role: "lighting designer"
       name: "Clarke W Thornton"
@@ -170,6 +228,22 @@ people:
       role: "scenic designer"
       name: "robert mitchell"
       person_id: "112671"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert D Mitchell"
+      person_id: "93952"
+    - department: "design"
+      role: "Costume Design"
+      name: "Marianne Custer"
+      person_id: "73276"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Clarke W Thornton"
+      person_id: "18743"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Shirley Prendergast"
+      person_id: "99946"
   producers:
     - role: "producer"
       name: "Harry Rigby"
@@ -177,6 +251,15 @@ people:
     - role: "associate producer"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "Associate Producer"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Harry Rigby"
+      person_id: "44342"
   crew:
     - role: "assistant stage manager"
       name: "Ron Durbian"
@@ -184,6 +267,15 @@ people:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Stage Manager"
+      name: "Andy Bew"
+      person_id: "pbp-andybew"
+    - role: "Assistant Stage Manager"
+      name: "Ron Durbian"
+      person_id: "95617"
   orchestra: []
   replacements: []
 box_office:
@@ -215,12 +307,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -239,19 +328,20 @@ sources:
 
 # A Meeting by the River
 
-*Original play · opened 28 March 1979 at the Palace Theatre (Broadway), New York*
+*Original play · opened 28 March 1979 at the Palace Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-03-28 |
-| Previewed from | — |
+| Previewed from | 1979-03-20 |
+| Previews | 10 |
 | Closed | 1979-03-28 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -263,6 +353,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 2nd Swami | Brian FAIZUL Khan |
+| 2nd Swami | Faizul Khan |
 | 3rd Swami | Arjun Sajnani |
 | 4th Swami | Leslie Goldstein |
 | Asim | Gilbert Cole |
@@ -276,6 +367,7 @@ No pre-Broadway engagement recorded.
 | Photographer | Harsh Nayyar |
 | Rafferty | Paul Collins |
 | Swami Vegananda | Ed Kerrigan |
+| Swami Vegananda | Edward Kerrigan |
 | Tarun Maharaj | Sam Jaffe |
 | Tom | Keith McDermott |
 
@@ -283,16 +375,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Head Swami | Arjun Sajnani | Understudy/Swing |
+| Margaret; Penelope | Bettye Ackerman | Understudy/Swing |
+| Oliver; Patrick | Paul Collins | Understudy/Swing |
+| Rafferty | Jonathan Epstein | Understudy/Swing |
+| Tarun Maharaj | Faizul Khan | Understudy/Swing |
+| Tom | Gilbert Cole | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music Arrangements | Glen Roven |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Albert Marre |
 | assistant to the director | Ed Kerrigan |
 | director (staging) | Albert Marre |
 
@@ -300,6 +406,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Shirley Prendergast |
+| Costume Design | Marianne Custer |
+| Lighting Design | Clarke W Thornton |
+| Scenic Design | Robert D Mitchell |
 | assistant lighting designer | Shirley Prendergast |
 | costume designer | Marianne Custer |
 | lighting designer | Clarke W Thornton |
@@ -309,6 +419,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Associate Producer | Jack Schlissel |
+| Casting Consultant | Elizabeth R Woodman |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Henry Luhrman Associates |
+| Press Representative | Bill Miller, Terry M. Lilly |
+| Producer | Harry Rigby, Terry Allen Kramer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Jack Schlissel |
 | casting consultant | Elizabeth R Woodman |
@@ -319,6 +436,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ron Durbian |
+| Production Stage Manager | Susie Cordon |
+| Stage Manager | Andy Bew |
 | assistant stage manager | Ron Durbian |
 | production stage manager | Susie Cordon |
 
@@ -330,6 +450,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Presented In Association | The Clarence Brown Company |
+| Sound Effects | Aquarius Sounds |
+| Writer | Christopher Isherwood, Don Bachardy |
 | playwright | Christopher Isherwood |
 | theatre owner / operator | The Messrs Nederlander |
 
@@ -351,8 +474,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -360,7 +481,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-11-19"
   opening: "1998-12-03"
   closing: "1999-03-21"
 counts:
-  previews: null
+  previews: 15
   performances: 116
   intermissions: 0
 runtime_minutes: null
@@ -112,6 +112,14 @@ people:
       role: "director"
       name: "David Leveaux"
       person_id: "21986"
+    - department: "direction"
+      role: "Director"
+      name: "David Leveaux"
+      person_id: "21986"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Jonathan Butterell"
+      person_id: "59109"
     - department: "design"
       role: "sound designer"
       name: "Fergus O'Hare"
@@ -124,6 +132,22 @@ people:
       role: "lighting designer"
       name: "Paul Pyant"
       person_id: "87923"
+    - department: "design"
+      role: "Costume Design"
+      name: "Johan Engels"
+      person_id: "56675"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Pyant"
+      person_id: "87923"
+    - department: "design"
+      role: "Sound Design"
+      name: "Fergus O'Hare"
+      person_id: "33675"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer (original producer)"
       name: "Duncan C Weldon"
@@ -134,6 +158,42 @@ people:
     - role: "producer"
       name: "Randall L Wreghitt"
       person_id: "91297"
+    - role: "Producer"
+      name: "Eric Krebs"
+      person_id: "31183"
+    - role: "Producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Producer"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "Producer"
+      name: "Lawrence Horowitz"
+      person_id: "pbp-lawrencehorowitz"
+    - role: "Associate Producer"
+      name: "Marcia Roberts"
+      person_id: "72183"
+    - role: "Associate Producer"
+      name: "Lauren Doll"
+      person_id: "65066"
+    - role: "Associate Producer"
+      name: "June Curtis"
+      person_id: "61403"
+    - role: "Associate Producer"
+      name: "Lynne Peyser"
+      person_id: "70513"
+    - role: "Original Producer"
+      name: "McCarter Theatre"
+      person_id: "pbp-mccartertheatre"
+    - role: "Original Producer"
+      name: "The Donmar Warehouse"
+      person_id: "103741"
+    - role: "Original Producer"
+      name: "Duncan C Weldon"
+      person_id: "25925"
   crew:
     - role: "stage manager"
       name: "Emily N Wells"
@@ -141,6 +201,12 @@ people:
     - role: "production stage manager"
       name: "Robert I Cohen"
       person_id: "94278"
+    - role: "Production Stage Manager"
+      name: "Robert I Cohen"
+      person_id: "94278"
+    - role: "Stage Manager"
+      name: "Emily N Wells"
+      person_id: "30755"
   orchestra: []
   replacements: []
 box_office:
@@ -310,7 +376,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -341,7 +406,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1998-12-03 |
-| Previewed from | — |
+| Previewed from | 1998-11-19 |
+| Previews | 15 |
 | Closed | 1999-03-21 |
 | Performances | 116 |
 | Intermissions | 0 |
@@ -374,6 +440,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -384,12 +454,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Leveaux |
+| Movement Director | Jonathan Butterell |
 | director | David Leveaux |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Johan Engels |
+| Lighting Design | Paul Pyant |
+| Sound Design | Fergus O'Hare, T Richard Fitzgerald |
 | lighting designer | Paul Pyant |
 | scenic designer | Johan Engels |
 | sound designer | Fergus O'Hare |
@@ -398,6 +473,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | June Curtis, Lauren Doll, Lynne Peyser, Marcia Roberts |
+| Casting | Bernard Telsey |
+| Company Manager | Bob Reilly |
+| General Manager | Eric Krebs, Jonathan Shulman |
+| General Press Representative | James LL Morrison |
+| Marketing | Pro-Marketing |
+| Original Producer | Duncan C Weldon, McCarter Theatre, The Donmar Warehouse |
+| Press Representative | Candi Adams, Faith Wilson, James Morrison, Judith Schell, Tom D'Ambrosio |
+| Producer | Anita Waxman, Elizabeth Williams, Eric Krebs, Lawrence Horowitz, Randall L Wreghitt |
 | advertising | Grey Entertainment & Media |
 | associate producer | Marcia Roberts |
 | casting | Inc. Bernard Telsey Casting |
@@ -412,6 +497,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert I Cohen |
+| Stage Manager | Emily N Wells |
 | production stage manager | Robert I Cohen |
 | stage manager | Emily N Wells |
 
@@ -423,6 +510,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted | Frank McGuinness |
+| Photographer | Joan Marcus, T Charles Erickson |
+| Production Supervisor | Larry Morley |
+| Promotions | Pro-Marketing |
+| Set Design | Johan Engels |
+| This new version opened on September 11, 1997 at | Chichester Festival Theatre |
+| Writer | Sophocles |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -466,7 +560,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

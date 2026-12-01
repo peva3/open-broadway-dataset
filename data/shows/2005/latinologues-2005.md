@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-09-13"
   opening: "2005-10-13"
   closing: "2005-12-31"
 counts:
-  previews: null
+  previews: 34
   performances: 93
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2005-10-13"
       end: "2005-12-31"
@@ -72,12 +72,35 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jaime Camil"
+      person_id: "pbp-jaimecamil"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Carlo D'Amore"
+      person_id: "14473"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Ivette Sosa"
+      person_id: "49149"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Cheech Marin"
+      person_id: "17456"
+    - department: "direction"
+      role: "Director"
       name: "Cheech Marin"
       person_id: "17456"
     - department: "design"
@@ -108,6 +131,30 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santiago"
+      person_id: "98587"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Kevin Frech"
+      person_id: "pbp-kevinfrech"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Marc Gamboa"
+      person_id: "72000"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Sporer"
+      person_id: "505"
   producers:
     - role: "producer (in association with)"
       name: "AEG Live"
@@ -118,11 +165,23 @@ people:
     - role: "producer"
       name: "Tate Entertainment Group"
       person_id: "103110"
+    - role: "Producer"
+      name: "Tate Entertainment Group"
+      person_id: "103110"
+    - role: "Associate Producer"
+      name: "Kevin Benson"
+      person_id: "63590"
   crew:
     - role: "production stage manager"
       name: "Arabella Powell"
       person_id: "6431"
     - role: "stage manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Production Stage Manager"
+      name: "Arabella Powell"
+      person_id: "6431"
+    - role: "Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
   orchestra: []
@@ -235,11 +294,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -265,7 +321,7 @@ sources:
 
 # Latinologues
 
-*Original play · opened 13 October 2005 at the Hayes Theatre, New York*
+*Original play · opened 13 October 2005 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -280,12 +336,13 @@ Latinologues closed on Broadway on December 31, 2005, after 93 performances and 
 | Field | Value |
 | --- | --- |
 | Opened | 2005-10-13 |
-| Previewed from | — |
+| Previewed from | 2005-09-13 |
+| Previews | 34 |
 | Closed | 2005-12-31 |
 | Performances | 93 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -302,12 +359,20 @@ No pre-Broadway engagement recorded.
 | Performer | Rene Lavan |
 | Performer | Rick Najera |
 | Performer | Shirley A Rumierk |
+| Unnamed role | Jaime Camil |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Carlo D'Amore | Understudy/Swing |
+| Understudy | Ivette Sosa | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -317,12 +382,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cheech Marin |
 | director | Cheech Marin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Aaron Sporer |
+| Associate Video Designer | Kevin Frech, Marc Gamboa |
+| Costume Design | Santiago |
+| Lighting Design | Kevin Adams |
+| Sound Design | T Richard Fitzgerald |
 | assistant costume designer | Jonathan Solari |
 | assistant lighting designer | Aaron Sporer |
 | associate video designer | Marc Gamboa |
@@ -335,6 +406,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | Daniel Hastings, Jim Weiner, Lawrence Weiner And Associates |
+| Associate Producer | Kevin Benson |
+| Casting | Elsie Stark, Stark Naked Productions |
+| Company Manager | Jill Bowman |
+| General Press Representative | Bill Evans &amp; Associates, Jim Randolph |
+| Press Representative | Susie Albin, Trina Bardusco |
+| Producer | Tate Entertainment Group |
 | associate producer | Kevin Benson |
 | casting | Elsie Stark |
 | company manager | Jill Bowman |
@@ -347,6 +425,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arabella Powell |
+| Stage Manager | Pat Sosnow |
 | production stage manager | Arabella Powell |
 | stage manager | Pat Sosnow |
 
@@ -358,6 +438,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creator | Rick Najera |
+| Eugenio Derbez appeared with the permission of | Actors' Equity Association |
+| General Management | Morer/Bowman Productions |
+| Graphic Design | Claudia Hernandez |
+| Photographer | Joan Marcus |
+| Produced in Association with | AEG Live, Alan Spivak, Icon Entertainment, Juan Carlos Zapata, Rene Lavan, Richard Martini Entertainment, Rick Najera, TATI Incorporated |
+| Video Design | Dennis Diamond |
+| Writer | Rick Najera |
 | playwright | Rick Najera |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Donald Tick |
@@ -393,15 +481,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

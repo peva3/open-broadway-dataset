@@ -324,6 +324,139 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jeremy; Little Boy"
+      performer: "Royce Blackburn"
+      person_id: "90544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrel Roller; First Celebrator; Martyr; Newsboy; Senator"
+      performer: "Robert Breen"
+      person_id: "93794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrel Roller; Martyr; Newsboy"
+      performer: "Phil Brown"
+      person_id: "89553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawyer; Martyr; Newsboy; Second Celebrator"
+      performer: "James F Burrell"
+      person_id: "51486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawyer; Sandman; Train Guard"
+      performer: "Charles S Clarke"
+      person_id: "16928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Accountant; Clinton; Train Guard"
+      performer: "Robert Collins"
+      person_id: "93899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danish Boy; Lawyer"
+      performer: "John Dickens"
+      person_id: "57273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norwegian Boy; Perry"
+      performer: "Judson Hall"
+      person_id: "60751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buttermilk Man; Joseph"
+      performer: "Robert H Harvey"
+      person_id: "94189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrel Roller; Decorator; Newsboy"
+      performer: "William Howell"
+      person_id: "110881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danish Girl; Gloria"
+      performer: "Camilla Hull"
+      person_id: "14067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe, Jr."
+      performer: "Arthur Kennedy"
+      person_id: "7110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrel Roller; Newsboy"
+      performer: "William Matons"
+      person_id: "111133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrel Roller; Direct Action Man; Martyr; Newsboy; Process Server"
+      performer: "Frank Maxwell"
+      person_id: "35740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Map; Pupil"
+      performer: "Kathleen Slagle"
+      person_id: "62554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman; Senator"
+      performer: "Erik Walz"
+      person_id: "31352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Mayor; Merchant; Travel Agent"
+      performer: "Earl Weatherford"
+      person_id: "26452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Man; Martyr; Pupil"
+      performer: "Frank Westbrook"
+      person_id: "36082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady; Lecturer"
+      performer: "Joan Wetmore"
+      person_id: "56059"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -332,6 +465,10 @@ people:
       role: "choral director"
       name: "A Lehman Engel"
       person_id: "266"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "choreographer"
       name: "Felicia Sorel"
@@ -340,11 +477,33 @@ people:
       role: "director (staging)"
       name: "Marc Connelly"
       person_id: "71990"
+    - department: "direction"
+      role: "Staging"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Felicia Sorel"
+      person_id: "33588"
     - department: "design"
       role: "scenic designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+  producers:
+    - role: "Producer"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - role: "Producer"
+      name: "Bela Blau"
+      person_id: "9015"
   crew: []
   orchestra: []
   replacements: []
@@ -411,6 +570,7 @@ sources:
 | --- | --- |
 | Opened | 1938-12-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -427,29 +587,48 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Accountant | Robert Collins |
+| Accountant; Clinton; Train Guard | Robert Collins |
 | Barrel Roller | Phil Brown |
+| Barrel Roller; Decorator; Newsboy | William Howell |
+| Barrel Roller; Direct Action Man; Martyr; Newsboy; Process Server | Frank Maxwell |
+| Barrel Roller; First Celebrator; Martyr; Newsboy; Senator | Robert Breen |
+| Barrel Roller; Martyr; Newsboy | Phil Brown |
+| Barrel Roller; Newsboy | William Matons |
+| Buttermilk Man; Joseph | Robert H Harvey |
 | Cyrus McCormick | Robert Porterfield |
 | Danish Boy | John Dickens |
+| Danish Boy; Lawyer | John Dickens |
 | Danish Girl | Camilla Hull |
+| Danish Girl; Gloria | Camilla Hull |
+| Doctor; Mayor; Merchant; Travel Agent | Earl Weatherford |
 | First Celebrator | Robert Breen |
 | Fourth Celebrator | Anne Francis |
+| Gentleman; Senator | Erik Walz |
 | Jacob | Bill Benner |
 | Jay | Arthur Barnett |
 | Jay, Jr. | Jay Owen Jr. |
+| Jeremy; Little Boy | Royce Blackburn |
 | Jim | Paul Huber |
 | Jim, Jr. | Fred Lawrence |
 | Joe, Jr. | John Arthur Kennedy |
+| Joe, Jr. | Arthur Kennedy |
 | Joseph | Robert H Harvey |
 | Lady | Joan Wetmore |
+| Lady; Lecturer | Joan Wetmore |
 | Lawyer | Lawrence Siegle |
+| Lawyer; Martyr; Newsboy; Second Celebrator | James F Burrell |
+| Lawyer; Sandman; Train Guard | Charles S Clarke |
 | Little Boy | Royce Blackburn |
+| Little Man; Martyr; Pupil | Frank Westbrook |
 | Map | Kathleen Slagle |
+| Map; Pupil | Kathleen Slagle |
 | Martyr | Peggy Ann Holmes |
 | Mayor | Earl Weatherford |
 | Newsboy | William Howell |
 | Newsboy | William Matons |
 | Newsboy | Frank Maxwell |
 | Norwegian Boy | Judson Hall |
+| Norwegian Boy; Perry | Judson Hall |
 | Norwegian Girl | Hannah Lee Childs |
 | Nurse | Annamary Dickey |
 | Pete | Tony Kraber |
@@ -475,16 +654,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements | Lehman Engel |
 | choral director | A Lehman Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Felicia Sorel |
+| Staging | Marc Connelly |
 | choreographer | Felicia Sorel |
 | director (staging) | Marc Connelly |
 
@@ -492,11 +678,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Edmond Jones |
+| Scenic Design | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Bela Blau, Marc Connelly |
 
 ## Stage Crew
 
@@ -510,6 +700,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arnold Sundgaard, Marc Connelly |
 | playwright | Arnold Sundgaard |
 
 ## Box Office

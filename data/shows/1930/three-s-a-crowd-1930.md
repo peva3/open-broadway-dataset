@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-15"
-  closing: null
+  closing: "1931-06-06"
 counts:
   previews: null
   performances: 272
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1930-10-15"
-      end: null
+      end: "1931-06-06"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Helene Carson"
+      person_id: "45769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Aida Conkey"
+      person_id: "1416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Enes Early"
+      person_id: "31014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marguerite Eisele"
+      person_id: "72947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rose Gale"
+      person_id: "96109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Graham"
+      person_id: "25108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pat Hamill"
+      person_id: "pbp-pathamill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Amelie Ideal"
+      person_id: "4282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Greta Lewis"
+      person_id: "42044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorissa Nelova"
+      person_id: "24780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gladys Page"
+      person_id: "40850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lorraine Power"
+      person_id: "68755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Amy Rivere"
+      person_id: "4424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Josephine Roberts"
+      person_id: "60256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Betty Travers"
+      person_id: "10832"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,6 +269,14 @@ people:
       role: "sketches/lyricist"
       name: "Howard Dietz"
       person_id: "47391"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
@@ -172,7 +285,18 @@ people:
       role: "lighting designer"
       name: "Hassard Short"
       person_id: "44615"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+  producers:
+    - role: "Producer"
+      name: "Max Gordon"
+      person_id: "77337"
   crew: []
   orchestra: []
   replacements: []
@@ -208,7 +332,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -247,12 +370,13 @@ Three's A Crowd is a 1930 Broadway revue with songs primarily by Howard Dietz an
 | --- | --- |
 | Opened | 1930-10-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-06-06 |
 | Performances | 272 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -263,29 +387,48 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Tamara Geva |
+| Performer | Betty Travers |
 | Performer | Wally Coyle |
+| Performer | Aida Conkey |
 | Performer | Alan Jones |
 | Performer | Clifton Webb |
+| Performer | Dorissa Nelova |
+| Performer | Dorothy Graham |
 | Performer | Earl Oxford |
+| Performer | Enes Early |
 | Performer | Fred Allen |
 | Performer | Fred MacMurray |
+| Performer | Gladys Page |
+| Performer | Greta Lewis |
+| Performer | Amelie Ideal |
 | Performer | Harold Moffet |
 | Performer | Amy Revere |
+| Performer | Amy Rivere |
+| Performer | Helene Carson |
 | Performer | Herb Montei |
 | Performer | Joan Clement |
+| Performer | Josephine Roberts |
 | Performer | Libby Holman |
+| Performer | Lorraine Power |
 | Performer | Lou Wood |
 | Performer | Margaret Lee |
+| Performer | Marguerite Eisele |
 | Performer | Marybeth Conoly |
 | Performer | Parcy Launders |
 | Performer | Portland Hoffa |
 | Performer | Rene Du Plessis |
+| Performer | Rose Gale |
+| Performer | Pat Hamill |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -295,18 +438,25 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Albertina Rasch |
+| Director | Hassard Short |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Hassard Short |
+| Scenic Design | Albert R Johnson |
 | lighting designer | Hassard Short |
 | scenic designer | Albert R Johnson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Max Gordon |
 
 ## Stage Crew
 
@@ -318,7 +468,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Howard Dietz |
+| Lyrics | Howard Dietz |
+| Music | Arthur Schwartz |
 
 ## Box Office
 
@@ -338,7 +492,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

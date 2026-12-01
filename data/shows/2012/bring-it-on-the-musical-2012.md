@@ -14,12 +14,12 @@ dates:
   closing: "2012-12-30"
 counts:
   previews: null
-  performances: 0
+  performances: 173
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "2012-08-01"
       end: "2012-12-30"
@@ -268,7 +268,115 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Campbell; Eva; Skylar; Kylar"
+      performer: "Nikki Bohne"
+      person_id: "84842"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "AJ Blankenship"
+      person_id: "pbp-ajblankenship"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Danielle Carlacci"
+      person_id: "21112"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Dahlston Delgado"
+      person_id: "20425"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Keith Gross"
+      person_id: "pbp-keithgross"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Cameron"
+      performer: "Rod Harrelson"
+      person_id: "95256"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Casey Jamerson"
+      person_id: "15238"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Nautica; Danielle"
+      performer: "Adrianna Parson"
+      person_id: "1191"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Billie Sue Roe"
+      person_id: "11421"
+      covers: null
+      start: null
+      end: null
+    - character: "Campbell; Kylar; Eva"
+      performer: "Haley Hannah"
+      person_id: "42965"
+      covers: null
+      start: null
+      end: null
+    - character: "Skylar; Kylar; Bridget"
+      performer: "Calli Alden"
+      person_id: "14008"
+      covers: null
+      start: null
+      end: null
+    - character: "Steven; Twig; La Cienega"
+      performer: "Michael Mindlin"
+      person_id: "78992"
+      covers: null
+      start: null
+      end: null
+    - character: "Steven; Randall; La Cienega"
+      performer: "Bettis Richardson"
+      person_id: "10446"
+      covers: null
+      start: null
+      end: null
+    - character: "Bridget; Nautica"
+      performer: "Janet Krupin"
+      person_id: "52888"
+      covers: null
+      start: null
+      end: null
+    - character: "Twig; Cameron"
+      performer: "Dexter Carr"
+      person_id: "23222"
+      covers: null
+      start: null
+      end: null
+    - character: "Randall"
+      performer: "Neil Haskell"
+      person_id: "84130"
+      covers: null
+      start: null
+      end: null
+    - character: "Nautica; Danielle"
+      performer: "Shonica Gooden"
+      person_id: "99990"
+      covers: null
+      start: null
+      end: null
+    - character: "Danielle"
+      performer: "Ariana DeBose"
+      person_id: "6521"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -284,10 +392,46 @@ people:
       role: "orchestrator"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "music"
+      role: "Music Director"
+      name: "Dave Pepin"
+      person_id: "pbp-davepepin"
+    - department: "music"
+      role: "Conductor"
+      name: "Dave Pepin"
+      person_id: "pbp-davepepin"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Kurt Crowley"
+      person_id: "pbp-kurtcrowley"
+    - department: "music"
+      role: "Arrangements & Orchestrations"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Arrangements & Orchestrations"
+      name: "Alex Lacamoire"
+      person_id: "2509"
     - department: "direction"
       role: "director"
       name: "Andy Blankenbuehler"
       person_id: "4859"
+    - department: "direction"
+      role: "Director"
+      name: "Andy Blankenbuehler"
+      person_id: "4859"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Andy Blankenbuehler"
+      person_id: "4859"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Stephanie Klemons"
+      person_id: "101147"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Holly Anne Ruggiero"
+      person_id: "47164"
     - department: "design"
       role: "costume designer"
       name: "Andrea Lauer"
@@ -316,6 +460,74 @@ people:
       role: "video designer"
       name: "Jeff Sugg"
       person_id: "54232"
+    - department: "design"
+      role: "Twig"
+      name: "Nick Womack"
+      person_id: "84729"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Andrea Lauer"
+      person_id: "4588"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Amanda Whidden"
+      person_id: "4208"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Stephen Edwards"
+      person_id: "101252"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Tristan Raines"
+      person_id: "pbp-tristanraines"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Grant Wilcoxen"
+      person_id: "pbp-grantwilcoxen"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Jamie Roderick"
+      person_id: "pbp-jamieroderick"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
   producers:
     - role: "producer"
       name: "Glenn Ross"
@@ -323,9 +535,78 @@ people:
     - role: "associate producer"
       name: "Megan Larche"
       person_id: "77962"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "Glenn Ross"
+      person_id: "40992"
+    - role: "Producer"
+      name: "Beacon Communications"
+      person_id: "pbp-beaconcommunications"
+    - role: "Producer"
+      name: "Armyan Bernstein"
+      person_id: "pbp-armyanbernstein"
+    - role: "Producer"
+      name: "Charlie Lyons"
+      person_id: "pbp-charlielyons"
+    - role: "Executive Producer"
+      name: "Kristin Caskey"
+      person_id: "64151"
+    - role: "Executive Producer"
+      name: "Mike Isaacson"
+      person_id: "79602"
+    - role: "Associate Producer"
+      name: "Megan Larche Dominick"
+      person_id: "pbp-meganlarchedominick"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "Stage Manager"
+      name: "Ryan J. Bell"
+      person_id: "pbp-ryanjbell"
+    - role: "Assistant Stage Manager"
+      name: "RL Campbell"
+      person_id: "pbp-rlcampbell"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Dave Pepin"
+      person_id: "pbp-davepepin"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Kurt Crowley"
+      person_id: "pbp-kurtcrowley"
+      chair: null
+    - instrument: "Bass"
+      performer: "Carl Carter"
+      person_id: "pbp-carlcarter"
+      chair: null
+    - instrument: "Drums"
+      performer: "Andres Forero"
+      person_id: "4634"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Ralph Agresta"
+      person_id: "pbp-ralphagresta"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Josh Weinstein"
+      person_id: "pbp-joshweinstein"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Trey Files"
+      person_id: "106154"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lindsey Brett Carothers"
+      person_id: "67868"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Teddy Toye"
+      person_id: "103360"
+      character: "Swing; Cameron; Steven; Twig"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-07-15"
@@ -509,12 +790,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -541,7 +819,7 @@ sources:
 
 # Bring It On: The Musical
 
-*Original musical · opened 01 August 2012 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 01 August 2012 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -555,11 +833,12 @@ The touring stage production began previews on Broadway in July 2012 at the St. 
 | --- | --- |
 | Opened | 2012-08-01 |
 | Previewed from | 2012-07-12 |
+| Previews | unknown |
 | Closed | 2012-12-30 |
-| Performances | unknown |
+| Performances | 173 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -609,12 +888,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bridget; Nautica | Janet Krupin | Understudy/Swing |
+| Campbell; Eva; Skylar; Kylar | Nikki Bohne | Understudy/Swing |
+| Campbell; Kylar; Eva | Haley Hannah | Understudy/Swing |
+| Danielle | Ariana DeBose | Understudy/Swing |
+| Nautica; Danielle | Shonica Gooden | Understudy/Swing |
+| Randall | Neil Haskell | Understudy/Swing |
+| Skylar; Kylar; Bridget | Calli Alden | Understudy/Swing |
+| Steven; Randall; La Cienega | Bettis Richardson | Understudy/Swing |
+| Steven; Twig; La Cienega | Michael Mindlin | Understudy/Swing |
+| Swing | Billie Sue Roe | Understudy/Swing |
+| Swing | Casey Jamerson | Understudy/Swing |
+| Swing | Dahlston Delgado | Understudy/Swing |
+| Swing | Danielle Carlacci | Understudy/Swing |
+| Swing | AJ Blankenship | Understudy/Swing |
+| Swing | Keith Gross | Understudy/Swing |
+| Swing; Cameron | Rod Harrelson | Understudy/Swing |
+| Swing; Nautica; Danielle | Adrianna Parson | Understudy/Swing |
+| Twig; Cameron | Dexter Carr | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Lindsey Brett Carothers | Replacement Performer |
+| Swing; Cameron; Steven; Twig | Teddy Toye | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Arrangements & Orchestrations | Alex Lacamoire, Tom Kitt |
+| Associate Conductor | Kurt Crowley |
+| Conductor | Dave Pepin |
+| Music Director | Dave Pepin |
 | composer | Lin Manuel Miranda |
 | music supervisor | Alex Lacamoire |
 | orchestrator | Tom Kitt |
@@ -623,12 +932,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Holly Anne Ruggiero |
+| Associate Choreographer | Stephanie Klemons |
+| Choreographer | Andy Blankenbuehler |
+| Director | Andy Blankenbuehler |
 | director | Andy Blankenbuehler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Tristan Raines |
+| Assistant Hair Designer | Leah J Loukas |
+| Assistant Lighting Designer | Grant Wilcoxen |
+| Assistant to the Lighting Designer | Jamie Roderick |
+| Assistant to the Scenic Designer | Stephen Edwards |
+| Associate Costume Designer | Amanda Whidden |
+| Associate Lighting Designer | Peter Hoerburger |
+| Associate Scenic Designer | Amanda Stephens |
+| Associate Sound Designer | Cody Spencer, Keith Caggiano |
+| Associate Video Designer | Daniel Brodie |
+| Costume Design | Andrea Lauer |
+| Hair and Wig Design | Charles G LaPointe |
+| Lighting Design | Jason Lyons |
+| Scenic Design | David Korins |
+| Sound Design | Brian Ronan |
+| Twig | Nick Womack |
 | associate projection designer | Daniel Brodie |
 | costume designer | Andrea Lauer |
 | hair designer | Charles G LaPointe |
@@ -641,21 +970,80 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Tammie Ward |
+| Associate Producer | Megan Larche Dominick |
+| Casting | Rachel Hoffman, Telsey + Company |
+| Company Manager | Michael Bolgar |
+| Digital Marketing | Situation Interactive |
+| Executive Producer | Kristin Caskey, Mike Isaacson |
+| General Press Representative | The Hartman Group |
+| Marketing Direction | Anne Rippey, Type A Marketing |
+| Press Representative | Leslie Papa, Matt Ross, Michael Hartman, Nicole Capatasto, Whitney Holden Gore |
+| Producer | Armyan Bernstein, Beacon Communications, Charlie Lyons, Glenn Ross, Universal Theatrical Group |
 | associate producer | Megan Larche |
 | producer | Glenn Ross |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | RL Campbell |
+| Production Stage Manager | Bonnie Panson |
+| Stage Manager | Ryan J. Bell |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Carl Carter |
+| Drums | Andres Forero |
+| Guitar | Josh Weinstein, Ralph Agresta |
+| Keyboard | Dave Pepin, Kurt Crowley |
+| Percussion | Trey Files |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| "Cross the Line" Soloist [Announcer Voice] | Joshua Henry |
+| "Legendary" Soloist [Announcer Voice] | Alysha Umphress |
+| Assistant Dance Captain | Adrianna Parson |
+| Assistant Stunt Captain | Billie Sue Roe |
+| Bridget | Ryann Redmond |
+| Burger Pagoda Girl | Calli Alden, Haley Hannah |
+| Cameron | Dominique Johnson |
+| Campbell | Taylor Louderman |
+| Cheer & Stunt Coordinator | Jessica Colombo |
+| Cheer Camp Leader | Michael Mindlin |
+| Cheerleading Consultant | Varsity - We Are Cheerleading |
+| Dance Captain | Adrianna Parson |
+| Dance and Stunt Captain | Rod Harrelson |
+| Danielle | Adrienne Warren |
+| Ensemble | Antwan Bethea, Bettis Richardson, Brooklyn Alexis Freitag, Calli Alden, Courtney Corbeille, David Ranck, Dexter Carr, Haley Hannah, Lauren Whitt, Melody Mills, Michael Mindlin, Michael Naone Carter, Sheldon Tucker, Shonica Gooden |
+| Eva | Elle McLemore |
+| General Management | 321 Theatrical Management |
+| Inspired by the Motion Picture <i>Bring It On</i> Written by | Jessica Bendinger |
+| Kylar | Janet Krupin |
+| La Cienega | Gregory Haney |
+| Libretto | Jeff Whitty |
+| Lyrics | Amanda Green, Lin Manuel Miranda |
+| Music | Lin Manuel Miranda, Tom Kitt |
+| Music Coordinator | Michael Keller |
+| Music Preparation | Emily Grishman Music Preparation |
+| Music Supervision & Dance Arrangements | Alex Lacamoire |
+| Musician | Nikki Bohne |
+| Nautica | Ariana DeBose |
+| Production Photography | Craig Schwartz, Joan Marcus, Michael Lamont, Paul Aresu |
+| Production Supervisor | Lisa Dawn Cave |
+| Randall | Jason Gotay |
+| Skylar | Kate Rockwell |
+| Steven | Neil Haskell |
+| Stunt Captain | Billie Sue Roe |
+| Synthesizer Programming | Randy Cohen |
+| Technical Supervisor | Jake Bell |
+| Video Design | Jeff Sugg |
+| World Premiere Produced by | Alliance Theatre |
 | librettist | Jeff Whitty |
 
 ## Box Office
@@ -696,14 +1084,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

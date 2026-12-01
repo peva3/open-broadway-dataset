@@ -77,6 +77,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -114,6 +115,7 @@ A Christmas Carol is a musical with music by Alan Menken, lyrics by Lynn Ahrens,
 | --- | --- |
 | Opened | 1996-12-31 |
 | Previewed from | 1996-12-31 |
+| Previews | unknown |
 | Closed | 1996-12-31 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -136,6 +138,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -193,6 +199,7 @@ The entire Christmas Future ("Dancing On Your Grave", "You Mean More to Me (Repr
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

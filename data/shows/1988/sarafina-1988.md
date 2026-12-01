@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-01-19"
   opening: "1988-01-28"
   closing: "1989-07-02"
 counts:
-  previews: null
+  previews: 11
   performances: 597
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1988-01-28"
       end: "1989-07-02"
@@ -205,6 +205,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mistress It's a Pity"
+      performer: "Baby Cele"
+      person_id: "8056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crocodile"
+      performer: "Dumisani Dlamini"
+      person_id: "25922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scabha"
+      performer: "Khumbuzile Dlamini"
+      person_id: "63751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silence"
+      performer: "Congo Hadebe"
+      person_id: "19426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lindiwe"
+      performer: "Lindiwe Hlengwa"
+      person_id: "67846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarafina"
+      performer: "Leleti Khumalo"
+      person_id: "65899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest"
+      performer: "Thandani Mavimbela"
+      person_id: "103650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "China"
+      performer: "Linda Mchunu"
+      person_id: "67796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colgate"
+      performer: "Pat Mlaba"
+      person_id: "86836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nandi"
+      performer: "Nandi Ndlovu"
+      person_id: "83631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stimela Sase-Zola"
+      performer: "Nhlanhla Ngema"
+      person_id: "84513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Harrison White"
+      person_id: "43692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vanessa"
+      performer: "Vanessa A. Williams"
+      person_id: "pbp-vanessaawilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thandi"
+      performer: "Thandi Zulu"
+      person_id: "103652"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -229,6 +327,26 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Mbongeni Ngema"
+      person_id: "77900"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Ndaba Mhlongo"
+      person_id: "83998"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Sidney Baker Leemoui"
+      person_id: "100061"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Gregory Mosher"
+      person_id: "41996"
     - department: "design"
       role: "lighting designer"
       name: "Mannie Manim"
@@ -241,6 +359,22 @@ people:
       role: "sound designer"
       name: "Tom Sorce"
       person_id: "105622"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Sarah Roberts"
+      person_id: "98792"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sarah Roberts"
+      person_id: "98792"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mannie Manim"
+      person_id: "71875"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Sorce"
+      person_id: "105622"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -249,6 +383,15 @@ people:
       name: "Lucille Lortel"
       person_id: "69913"
     - role: "producer (original producer)"
+      name: "The Committed Artists"
+      person_id: "103722"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Original Producer"
       name: "The Committed Artists"
       person_id: "103722"
   crew:
@@ -262,6 +405,18 @@ people:
       name: "Jerry Cleveland"
       person_id: "54904"
     - role: "assistant stage manager"
+      name: "Monique Martin"
+      person_id: "81677"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "Stage Manager"
+      name: "Jerry Cleveland"
+      person_id: "54904"
+    - role: "Assistant Stage Manager"
       name: "Monique Martin"
       person_id: "81677"
   orchestra:
@@ -289,7 +444,43 @@ people:
       performer: "S'Manga Nhlebela"
       person_id: "97579"
       chair: null
-  replacements: []
+    - instrument: "Bass"
+      performer: "S'Manga Nhlebela"
+      person_id: "97579"
+      chair: null
+    - instrument: "Drums"
+      performer: "Bruce Mwandla"
+      person_id: "13224"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Livy Phahle"
+      person_id: "68126"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Master Mathibe"
+      person_id: "pbp-mastermathibe"
+      chair: null
+    - instrument: "Lead Guitar"
+      performer: "Douglas Mnisi"
+      person_id: "25716"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Lemmy \"Special\" Mabaso"
+      person_id: "pbp-lemmyspecialmabaso"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Ray Molefe"
+      person_id: "91585"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Makate Peter Mofolo"
+      person_id: "pbp-makatepetermofolo"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ron Mokwena"
+      person_id: "pbp-ronmokwena"
+      character: "Colgate; Silence; Stimela Sase-Zola"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1988-01-24"
@@ -776,7 +967,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -804,7 +994,7 @@ sources:
 
 # Sarafina!
 
-*Original musical · opened 28 January 1988 at the Cort Theatre (Broadway), New York*
+*Original musical · opened 28 January 1988 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -818,12 +1008,13 @@ Leleti Khumalo received a Tony Award nomination for Best Featured Actress in a M
 | Field | Value |
 | --- | --- |
 | Opened | 1988-01-28 |
-| Previewed from | — |
+| Previewed from | 1988-01-19 |
+| Previews | 11 |
 | Closed | 1989-07-02 |
 | Performances | 597 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -835,9 +1026,16 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bhoboza | Thamsanqa Hlatywayo |
+| China | Linda Mchunu |
+| Colgate | Pat Mlaba |
+| Crocodile | Dumisani Dlamini |
 | Dumadu | Nonhlanhla Mbambo |
+| Harry | Harrison White |
 | Kipizane | Kipizane Skweyiya |
+| Lindiwe | Lindiwe Hlengwa |
 | Magundane | Ntomb'khona Dlamini |
+| Mistress It's a Pity | Baby Cele |
+| Nandi | Nandi Ndlovu |
 | Performer | Thandani Mavimbela |
 | Performer | Thandi Zulu |
 | Performer | Vanessa Williams |
@@ -853,18 +1051,31 @@ No pre-Broadway engagement recorded.
 | Performer | Nhlanhla Ngema |
 | Performer | Pat Mlaba |
 | Police Sergeant | Mubi Mofokeng |
+| Priest | Thandani Mavimbela |
 | S'Ginci | Mhlathi Khuzwayo |
+| Sarafina | Leleti Khumalo |
+| Scabha | Khumbuzile Dlamini |
 | Siboniso | Siboniso Khumalo |
+| Silence | Congo Hadebe |
+| Stimela Sase-Zola | Nhlanhla Ngema |
 | Teaspoon | Lindiwe Dlamini |
+| Thandi | Thandi Zulu |
 | Thankdekile | Thandekile Nhlanhla |
 | Timba | Cosmas Sithole |
 | Vanessa | Vanessa Williams |
+| Vanessa | Vanessa A. Williams |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Colgate; Silence; Stimela Sase-Zola | Ron Mokwena | Replacement Performer |
 
 ## Music
 
@@ -877,6 +1088,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Ndaba Mhlongo |
+| Director | Mbongeni Ngema |
+| LCT Artistic Director | Gregory Mosher |
+| LCT Director of Development | Sidney Baker Leemoui |
+| LCT Director of Marketing | Thomas Cott |
 | associate choreographer | Ndaba Mhlongo |
 | lct director of development | Sidney Baker Leemoui |
 | lct director of marketing | Thomas Cott |
@@ -885,6 +1101,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sarah Roberts |
+| Lighting Design | Mannie Manim |
+| Scenic Design | Sarah Roberts |
+| Sound Design | Tom Sorce |
 | lighting designer | Mannie Manim |
 | scenic designer | Sarah Roberts |
 | sound designer | Tom Sorce |
@@ -893,6 +1113,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Casting | Billy Hopkins, Risa Bramon |
+| Committed Artists' Company Manager | Mali Hlatshwayo |
+| Company Manager | Bruce Klinger, Rheba Flegelman |
+| LCT Company Manager | Lynn Landis |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
+| Original Producer | The Committed Artists |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | casting | Billy Hopkins |
 | company manager | Rheba Flegelman |
@@ -907,6 +1137,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Monique Martin |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Bruce A Hoover |
+| Stage Manager | Jerry Cleveland |
 | assistant stage manager | Monique Martin |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Bruce A Hoover |
@@ -916,6 +1150,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | S'Manga Nhlebela |
+| Drums | Bruce Mwandla |
+| Keyboards | Livy Phahle, Master Mathibe |
+| Lead Guitar | Douglas Mnisi |
+| Saxophone | Lemmy "Special" Mabaso |
+| Trumpet | Makate Peter Mofolo, Ray Molefe |
 | bass | S'Manga Nhlebela |
 | drums | Bruce Mwandla |
 | keyboards | Livy Phahle |
@@ -927,6 +1167,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Numbers | Hugh Masekela |
+| Book | Mbongeni Ngema |
+| Conception | Mbongeni Ngema |
+| Conducted | Ndaba Mhlongo |
+| First Presented in June 1987 at | The Market Theatre |
+| LCT Dramaturg | Anne Cattaneo |
+| Lyrics | Mbongeni Ngema |
+| Music | Mbongeni Ngema |
+| Music Arrangements | Hugh Masekela, Mbongeni Ngema |
+| Photographer | Brigitte Lacombe |
+| Produced in Association with | Lucille Lortel, The Shubert Organization |
+| Production Consultant | Duma Ndlovu |
 | lct dramaturg | Anne Cattaneo |
 | production consultant | Duma Ndlovu |
 | production photographer | Brigitte Lacombe |
@@ -973,7 +1225,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

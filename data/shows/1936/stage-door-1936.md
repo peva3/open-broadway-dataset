@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-10-22"
-  closing: null
+  closing: "1937-03-13"
 counts:
   previews: null
   performances: 169
@@ -22,7 +22,7 @@ venues:
     - name: "Music Box Theatre"
       city: "New York"
       start: "1936-10-22"
-      end: null
+      end: "1937-03-13"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Larry Westcott"
+      performer: "Thomas Ewell"
+      person_id: "104450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise Mitchell"
+      performer: "Catherine Laughlin"
+      person_id: "15404"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,12 +276,23 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew: []
@@ -305,7 +330,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -344,12 +368,13 @@ Stage Door is a 1936 stage play by Edna Ferber and George S. Kaufman about a gro
 | --- | --- |
 | Opened | 1936-10-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-03-13 |
 | Performances | 169 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Music Box Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -375,9 +400,11 @@ No pre-Broadway engagement recorded.
 | Kaye Hamilton | Frances Fuller |
 | Keith Burgess | Richard Kendrick |
 | Kendall Adams | Margot Stevenson |
+| Larry Westcott | Thomas Ewell |
 | Larry Westcott | Tom Ewell |
 | Linda Shaw | Jane Buchanan |
 | Lou Milhauser | Edmund Dorsay |
+| Louise Mitchell | Catherine Laughlin |
 | Louise Mitchell | Catheryn Laughlin |
 | Madeline Vauclain | Grena Sloan |
 | Mary Harper | Beatrice Blinn |
@@ -398,6 +425,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -406,18 +437,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam H Harris |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -432,6 +466,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edna Ferber, George S Kaufman |
 | playwright | George S Kaufman |
 
 ## Box Office
@@ -452,7 +487,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

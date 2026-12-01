@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-01-13"
-  closing: null
+  closing: "1931-07-04"
 counts:
   previews: null
   performances: 206
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1931-01-13"
-      end: null
+      end: "1931-07-04"
       note: null
   pre_broadway:
     flagged: false
@@ -115,7 +115,14 @@ people:
       role: "director (staging)"
       name: "Gilbert Miller"
       person_id: "40491"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  producers:
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew: []
   orchestra: []
   replacements: []
@@ -151,7 +158,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -196,12 +202,13 @@ Tomorrow and Tomorrow (novel), a 1997 science fiction novel by Charles Sheffield
 | --- | --- |
 | Opened | 1931-01-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-07-04 |
 | Performances | 206 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -229,6 +236,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,6 +248,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
 ## Design
@@ -245,7 +257,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gilbert Miller |
 
 ## Stage Crew
 
@@ -259,6 +273,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Philip Barry |
 | playwright | Philip Barry |
 
 ## Box Office
@@ -279,7 +294,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

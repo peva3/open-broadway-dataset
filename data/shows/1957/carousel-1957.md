@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New York City Center"
+    - name: "City Center"
       city: "New York"
       start: "1957-09-11"
       end: "1957-09-29"
@@ -457,6 +457,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Principal; Townsperson"
+      performer: "Bruce Baggett"
+      person_id: "13118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah Bentley"
+      performer: "Joan Eheman"
+      person_id: "55892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Enoch Snow, Jr."
+      performer: "Larry Fuller"
+      person_id: "64698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Policeman; Townsperson"
+      performer: "James Gannon"
+      person_id: "51547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mickey Gunnersen"
+      person_id: "79484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; Townsperson"
+      performer: "Samuel N Kirkham"
+      person_id: "98394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boatswain; Carnival Boy"
+      performer: "Robert Pagent"
+      person_id: "94634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; June Girl"
+      performer: "Evelyn Taylor"
+      person_id: "33016"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -473,10 +529,30 @@ people:
       role: "composer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julius Rudel"
+      person_id: "61356"
+    - department: "music"
+      role: "Choral Director"
+      name: "Charles Smith"
+      person_id: "pbp-charlessmith"
     - department: "direction"
       role: "choreographer"
       name: "Robert Pagent"
       person_id: "94634"
+    - department: "direction"
+      role: "Staging"
+      name: "John Fearnley"
+      person_id: "57436"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Pagent"
+      person_id: "94634"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "costume designer"
       name: "Florence Klotz"
@@ -485,6 +561,22 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Hair styles"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -492,10 +584,19 @@ people:
     - role: "assistant to the producer"
       name: "Alan Green"
       person_id: "1828"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew:
     - role: "stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "Production Stage Manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Stage Manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
   orchestra: []
   replacements: []
 box_office:
@@ -528,7 +629,7 @@ awards:
     result: "nominated"
     recipient: "Oliver Smith"
     recipient_type: "person"
-    person_id: null
+    person_id: "85993"
     productions:
       - "Brigadoon"
       - "Carousel"
@@ -581,7 +682,7 @@ sources:
 
 # Carousel
 
-*Revival musical · opened 11 September 1957 at the New York City Center, New York*
+*Revival musical · opened 11 September 1957 at the City Center, New York*
 
 ## Summary
 
@@ -594,11 +695,12 @@ Following the spectacular success of the first Rodgers and Hammerstein musical, 
 | --- | --- |
 | Opened | 1957-09-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-09-29 |
 | Performances | 24 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | New York City Center, New York |
+| Broadway theatre | City Center, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -610,8 +712,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Policeman | Evans Thornton |
+| 2nd Policeman; Townsperson | James Gannon |
 | Billy Bigelow | Howard Keel |
+| Boatswain; Carnival Boy | Robert Pagent |
 | Captain | Samuel N Kirkham |
+| Captain; Townsperson | Samuel N Kirkham |
 | Carnival Boy | Robert Pagent |
 | Carrie Pipperidge | Pat Stanley |
 | Dancer | Verna Cain |
@@ -628,6 +733,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Jimmy Albright |
 | Dancer | Kiki Minor |
 | Dancer | Larry Fuller |
+| Dancer | Mickey Gunnersen |
 | Dancer | Mickey Gunnerson |
 | Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Dancer | Patricia Birsh |
@@ -636,10 +742,13 @@ No pre-Broadway engagement recorded.
 | Dancer | Rosemary Jourdan |
 | Dancer | Ruby Herndon |
 | Dancer | Sally Gura |
+| Dancer; Enoch Snow, Jr. | Larry Fuller |
+| Dancer; June Girl | Evelyn Taylor |
 | David Bascombe | Robert Eckles |
 | Enoch Snow | Russell Nype |
 | Girl with Bear | Elisa Monte |
 | Hannah | Joan Eheman |
+| Hannah Bentley | Joan Eheman |
 | Heavenly Friend | Leo Lucker |
 | Jigger Craigin | James Mitchell |
 | Julie Jordan | Barbara Cook |
@@ -648,6 +757,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Mullin | Kay Medford |
 | Nettie Fowler | Marie Powers |
 | Principal | Bruce Baggett |
+| Principal; Townsperson | Bruce Baggett |
 | Starkeeper | Victor Moore |
 | Townsperson | Ted Otis |
 | Townsperson | Beth Parks |
@@ -677,10 +787,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Charles Smith |
+| Musical Director | Julius Rudel |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
 | musical director | Julius Rudel |
@@ -689,12 +805,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Staging | John Fearnley, Robert Pagent |
 | choreographer | Robert Pagent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Hair styles | Ernest Adler |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | Florence Klotz |
 | lighting designer | Peggy Clark |
 
@@ -702,6 +824,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Steven C Callahan |
+| Press Assistant | Shelly Secunda |
+| Producer | New York City Center Light Opera Company |
 | assistant to the producer | Alan Green |
 | press assistant | Shelly Secunda |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -710,6 +835,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Herman Shapiro |
+| Stage Manager | Kermit Kegley |
 | stage manager | Herman Shapiro |
 
 ## Orchestra
@@ -720,6 +847,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
 | source material (based on play) | Ferenc Molnár |
 | source material (translation) | Benjamin F Glazer |
 

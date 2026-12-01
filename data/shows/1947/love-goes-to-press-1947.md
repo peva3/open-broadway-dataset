@@ -115,6 +115,10 @@ people:
       role: "director"
       name: "Wallace Douglas"
       person_id: "108816"
+    - department: "direction"
+      role: "Director"
+      name: "Wallace Douglas"
+      person_id: "108816"
     - department: "design"
       role: "costume designer"
       name: "Emeline C Roche"
@@ -123,10 +127,24 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
       name: "Warren P Munsell"
       person_id: "109542"
+    - role: "Producer"
+      name: "Warren P Munsell"
+      person_id: "109542"
+    - role: "Producer"
+      name: "Herman Bernstein"
+      person_id: "46776"
   crew: []
   orchestra: []
   replacements: []
@@ -192,6 +210,7 @@ sources:
 | --- | --- |
 | Opened | 1947-01-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-01-04 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -225,6 +244,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -233,12 +256,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Wallace Douglas |
 | director | Wallace Douglas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Scenic Design | Raymond Sovey |
 | costume designer | Emeline C Roche |
 | scenic designer | Raymond Sovey |
 
@@ -246,6 +272,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Herman Bernstein, Warren P Munsell |
 | producer | Warren P Munsell |
 
 ## Stage Crew
@@ -260,6 +287,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Martha Gellhorn, Virginia Cowles |
 | playwright | Martha Gellhorn |
 
 ## Box Office

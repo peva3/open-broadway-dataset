@@ -13,7 +13,7 @@ dates:
   opening: "1973-12-19"
   closing: "1974-01-11"
 counts:
-  previews: null
+  previews: 2
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -143,6 +143,18 @@ people:
       role: "director"
       name: "Boris Tumarin"
       person_id: "12506"
+    - department: "direction"
+      role: "Director"
+      name: "Boris Tumarin"
+      person_id: "12506"
+    - department: "direction"
+      role: "Artistic Director, City Center Acting Company"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Producing Director, City Center Acting Company"
+      name: "Margot Harley"
+      person_id: "72877"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -155,12 +167,30 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "John Houseman"
       person_id: "57753"
+    - role: "Producer"
+      name: "City Center"
+      person_id: "pbp-citycenter"
   crew:
     - role: "stage manager"
+      name: "Peter B Mumford"
+      person_id: "89005"
+    - role: "Stage Manager"
       name: "Peter B Mumford"
       person_id: "89005"
   orchestra: []
@@ -226,6 +256,7 @@ sources:
 | --- | --- |
 | Opened | 1973-12-19 |
 | Previewed from | — |
+| Previews | 2 |
 | Closed | 1974-01-11 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -263,6 +294,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -271,12 +306,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, City Center Acting Company | John Houseman |
+| Director | Boris Tumarin |
+| Producing Director, City Center Acting Company | Margot Harley |
 | director | Boris Tumarin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John David Ridge |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | John David Ridge |
 | lighting designer | Martin Aronstein |
 | scenic designer | Douglas W Schmidt |
@@ -285,6 +326,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | City Center |
 | press representative | Sol Jacobson |
 | producer | John Houseman |
 
@@ -292,6 +335,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Peter B Mumford |
 | stage manager | Peter B Mumford |
 
 ## Orchestra
@@ -300,7 +344,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Translator | Leonid Kipnis, Tyrone Guthrie |
+| Writer | Anton Chekhov |
 
 ## Box Office
 

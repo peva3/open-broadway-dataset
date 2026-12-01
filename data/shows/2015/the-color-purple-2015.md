@@ -14,7 +14,7 @@ dates:
   closing: "2017-01-08"
 counts:
   previews: null
-  performances: 0
+  performances: 449
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -170,7 +170,140 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jennifer Holliday"
+      person_id: "54542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Heather Headley"
+      person_id: "44863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carrie Compere"
+      person_id: "15089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nathaniel Stampley"
+      person_id: "83977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennie Harney-Fleming"
+      person_id: "pbp-jennieharneyfleming"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ol' Mister"
+      performer: "Lawrence Clayton"
+      person_id: "65270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buster"
+      performer: "Grasan Kingsberry"
+      person_id: "41843"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Celie; Nettie; Squeak; Church Ladies"
+      performer: "Adrianna Hicks"
+      person_id: "1190"
+      covers: null
+      start: null
+      end: null
+    - character: "Celie"
+      performer: "Bre Jackson"
+      person_id: "12694"
+      covers: null
+      start: null
+      end: null
+    - character: "Shug Avery; Sofia; Church Ladies"
+      performer: "Carla R Stewart"
+      person_id: "14435"
+      covers: null
+      start: null
+      end: null
+    - character: "Shug Avery"
+      performer: "Rema Webb"
+      person_id: "92100"
+      covers: null
+      start: null
+      end: null
+    - character: "Sofia"
+      performer: "Carrie Compere"
+      person_id: "15089"
+      covers: null
+      start: null
+      end: null
+    - character: "Mister"
+      performer: "Kevyn Morrow"
+      person_id: "63734"
+      covers: null
+      start: null
+      end: null
+    - character: "Mister; Ol' Mister"
+      performer: "Ken Robinson"
+      person_id: "63224"
+      covers: null
+      start: null
+      end: null
+    - character: "Harpo"
+      performer: "Grasan Kingsberry"
+      person_id: "41843"
+      covers: null
+      start: null
+      end: null
+    - character: "Harpo; Adam"
+      performer: "Antoine L Smith"
+      person_id: "6292"
+      covers: null
+      start: null
+      end: null
+    - character: "Nettie"
+      performer: "Patrice Covington"
+      person_id: "86904"
+      covers: null
+      start: null
+      end: null
+    - character: "Squeak; Olivia"
+      performer: "Phoenix Best"
+      person_id: "89985"
+      covers: null
+      start: null
+      end: null
+    - character: "Buster; Pa"
+      performer: "Dwayne Clark"
+      person_id: "25961"
+      covers: null
+      start: null
+      end: null
+    - character: "Buster; Guard"
+      performer: "Lawrence Clayton"
+      person_id: "65270"
+      covers: null
+      start: null
+      end: null
+    - character: "Grady"
+      performer: "Akron Watson"
+      person_id: "1529"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -182,6 +315,30 @@ people:
       role: "orchestrator"
       name: "Joseph Joubert"
       person_id: "59705"
+    - department: "music"
+      role: "Music Director"
+      name: "Jason Michael Webb"
+      person_id: "53163"
+    - department: "music"
+      role: "Conductor"
+      name: "Jason Michael Webb"
+      person_id: "53163"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Catherine Jayes"
+      person_id: "pbp-catherinejayes"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Alvin Hough Jr."
+      person_id: "4097"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Catherine Jayes"
+      person_id: "pbp-catherinejayes"
     - department: "direction"
       role: "producer (artistic director, the menier chocolate factory)"
       name: "David Babani"
@@ -190,6 +347,14 @@ people:
       role: "director, musical staging, scenic designer"
       name: "John Doyle"
       person_id: "57301"
+    - department: "direction"
+      role: "Direction and Musical Staging"
+      name: "John Doyle"
+      person_id: "57301"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sarita Moore"
+      person_id: "pbp-saritamoore"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -202,13 +367,203 @@ people:
       role: "lighting designer"
       name: "Jane Cox"
       person_id: "52524"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gregory Clarke"
+      person_id: "41954"
+    - department: "design"
+      role: "Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "David L. Arsenault"
+      person_id: "pbp-davidlarsenault"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Christopher Vergara"
+      person_id: "18167"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
+    - department: "design"
+      role: "Associate Wig Designer"
+      name: "Ashley Rae Callahan"
+      person_id: "pbp-ashleyraecallahan"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Angela Kahler"
+      person_id: "pbp-angelakahler"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Shawn McCulloch"
+      person_id: "pbp-shawnmcculloch"
   producers:
     - role: "producer"
       name: "Adam Zotovich"
       person_id: "841"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Scott Sanders"
+      person_id: "99053"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Oprah Winfrey"
+      person_id: "pbp-oprahwinfrey"
+    - role: "Producer"
+      name: "David Babani"
+      person_id: "21513"
+    - role: "Producer"
+      name: "Tom Siracusa"
+      person_id: "pbp-tomsiracusa"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "James Fantaci"
+      person_id: "pbp-jamesfantaci"
+    - role: "Producer"
+      name: "Ted Liebowitz"
+      person_id: "pbp-tedliebowitz"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Darren Bagert"
+      person_id: "pbp-darrenbagert"
+    - role: "Producer"
+      name: "Candy Spelling"
+      person_id: "14150"
+    - role: "Producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+    - role: "Producer"
+      name: "Eric Falkenstein/Morris Berchard"
+      person_id: "pbp-ericfalkensteinmorrisberchard"
+    - role: "Producer"
+      name: "Just For Laughs Theatricals/Tanya Link Productions"
+      person_id: "pbp-justforlaughstheatricalstanyalinkproductions"
+    - role: "Producer"
+      name: "Adam S. Gordon"
+      person_id: "pbp-adamsgordon"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Kelsey Grammer"
+      person_id: "63120"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "Producer"
+      name: "Sandy Block"
+      person_id: "98530"
+    - role: "Original Producer"
+      name: "The Menier Chocolate Factory"
+      person_id: "pbp-themenierchocolatefactory"
+    - role: "Producer"
+      name: "Quincy Jones"
+      person_id: "pbp-quincyjones"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Matt DiCarlo"
+      person_id: "pbp-mattdicarlo"
+    - role: "Stage Manager"
+      name: "Sharika Niles"
+      person_id: "99509"
+    - role: "Assistant Stage Manager"
+      name: "Phoenix Best"
+      person_id: "89985"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Jason Michael Webb"
+      person_id: "53163"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Alvin Hough Jr."
+      person_id: "4097"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Brian Pareschi"
+      person_id: "12928"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Jared Schonig"
+      person_id: "53073"
+      chair: null
+    - instrument: "Guitar/Harmonica"
+      performer: "Sean Driscoll"
+      person_id: "pbp-seandriscoll"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Olatuja"
+      person_id: "pbp-michaelolatuja"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Jeremy King"
+      person_id: "pbp-jeremyking"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Akron Watson"
+      person_id: "1529"
+      character: "Adam"
+    - role: "Replacement Performer"
+      name: "Ken Robinson"
+      person_id: "63224"
+      character: "Buster"
+    - role: "Replacement Performer"
+      name: "Carla R Stewart"
+      person_id: "14435"
+      character: "Church Lady"
+    - role: "Replacement Performer"
+      name: "Antoine L Smith"
+      person_id: "6292"
+      character: "Ol' Mister; Bobby"
+    - role: "Replacement Performer"
+      name: "Brit West"
+      person_id: "pbp-britwest"
+      character: "Olivia; Church Ladies; Sofia"
+    - role: "Replacement Performer"
+      name: "Kevin Mambo"
+      person_id: "63669"
+      character: "Pa; Mister"
+    - role: "Replacement Performer"
+      name: "J. Daughtry"
+      person_id: "pbp-jdaughtry"
+      character: "Swing; Adam; Bobby; Buster; Grady; Guard"
+    - role: "Replacement Performer"
+      name: "Angela Birchett"
+      person_id: "pbp-angelabirchett"
+      character: "Swing; Church Ladies"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-11-15"
@@ -602,12 +957,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -647,8 +999,9 @@ A film adaptation of the musical was released on December 25, 2023.
 | --- | --- |
 | Opened | 2015-12-10 |
 | Previewed from | 2015-11-10 |
+| Previews | unknown |
 | Closed | 2017-01-08 |
-| Performances | unknown |
+| Performances | 449 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Bernard B. Jacobs Theatre, New York |
@@ -662,6 +1015,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Buster | Grasan Kingsberry |
 | Celie | Cynthia Erivo |
 | Church Lady | Carrie Compere |
 | Ensemble | Bre Jackson |
@@ -675,6 +1029,7 @@ No pre-Broadway engagement recorded.
 | Harpo | Kyle Scatliffe |
 | Mister | Isaiah Johnson |
 | Nettie | Joaquina Kalukango |
+| Ol' Mister | Lawrence Clayton |
 | Performer | Adrianna Hicks |
 | Performer | Ken Robinson |
 | Performer | Phoenix Best |
@@ -682,17 +1037,56 @@ No pre-Broadway engagement recorded.
 | Shug Avery | Jennifer Hudson |
 | Sofia | Danielle Brooks |
 | Squeak | Patrice Covington |
+| Unnamed role | Carrie Compere |
+| Unnamed role | Heather Headley |
+| Unnamed role | Jennifer Holliday |
+| Unnamed role | Nathaniel Stampley |
+| Unnamed role | Jennie Harney-Fleming |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Buster; Guard | Lawrence Clayton | Understudy/Swing |
+| Buster; Pa | Dwayne Clark | Understudy/Swing |
+| Celie | Bre Jackson | Understudy/Swing |
+| Celie; Nettie; Squeak; Church Ladies | Adrianna Hicks | Understudy/Swing |
+| Grady | Akron Watson | Understudy/Swing |
+| Harpo | Grasan Kingsberry | Understudy/Swing |
+| Harpo; Adam | Antoine L Smith | Understudy/Swing |
+| Mister | Kevyn Morrow | Understudy/Swing |
+| Mister; Ol' Mister | Ken Robinson | Understudy/Swing |
+| Nettie | Patrice Covington | Understudy/Swing |
+| Shug Avery | Rema Webb | Understudy/Swing |
+| Shug Avery; Sofia; Church Ladies | Carla R Stewart | Understudy/Swing |
+| Sofia | Carrie Compere | Understudy/Swing |
+| Squeak; Olivia | Phoenix Best | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adam | Akron Watson | Replacement Performer |
+| Buster | Ken Robinson | Replacement Performer |
+| Church Lady | Carla R Stewart | Replacement Performer |
+| Ol' Mister; Bobby | Antoine L Smith | Replacement Performer |
+| Olivia; Church Ladies; Sofia | Brit West | Replacement Performer |
+| Pa; Mister | Kevin Mambo | Replacement Performer |
+| Swing; Adam; Bobby; Buster; Grady; Guard | J. Daughtry | Replacement Performer |
+| Swing; Church Ladies | Angela Birchett | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Catherine Jayes |
+| Associate Conductor | Alvin Hough Jr. |
+| Conductor | Jason Michael Webb |
+| Music Director | Jason Michael Webb |
+| Musical Supervisor | Catherine Jayes |
+| Orchestrations | Joseph Joubert |
 | lyricist | Allee Willis |
 | orchestrator | Joseph Joubert |
 
@@ -700,6 +1094,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Sarita Moore |
+| Direction and Musical Staging | John Doyle |
 | director, musical staging, scenic designer | John Doyle |
 | producer (artistic director, the menier chocolate factory) | David Babani |
 
@@ -707,6 +1103,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Angela Kahler, Shawn McCulloch |
+| Associate Costume Design | Christopher Vergara |
+| Associate Lighting Designer | Tess James |
+| Associate Scenic Designer | David L. Arsenault |
+| Associate Sound Designer | Joanna Lynne Staub |
+| Associate Wig Designer | Ashley Rae Callahan |
+| Costume Design | Ann Hould Ward |
+| Hair Design | Charles G LaPointe |
+| Lighting Design | Jane Cox |
+| Sound Design | Gregory Clarke |
 | costume designer | Ann Hould Ward |
 | lighting designer | Jane Cox |
 | sound designer | Gregory Clarke |
@@ -715,21 +1121,62 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Susan Cody |
+| Casting | Justin Huff, Telsey + Company |
+| Company Manager | Doug Gaeta |
+| General Manager | Amy Jacobs |
+| General Press Representative | Polk &amp; Co. |
+| Marketing | AKA, Elyce Henkin, Type A Marketing |
+| Marketing and Press Outreach | Linda J. Stewart |
+| Original Producer | The Menier Chocolate Factory |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Producer | Adam S. Gordon, Adam Zotovich, Caiola Productions, Candy Spelling, Carol R Fineman, Darren Bagert, David Babani, Eric Falkenstein/Morris Berchard, Independent Presenters Network, JAM Theatricals, James Fantaci, James L Nederlander, Just For Laughs Theatricals/Tanya Link Productions, Kelsey Grammer, Oprah Winfrey, Quincy Jones, Roy Furman, Sandy Block, Scott Sanders, Stephanie P McClelland, Ted Liebowitz, Tom Siracusa |
 | general manager | Bespoke Theatricals |
 | producer | Adam Zotovich |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Phoenix Best |
+| Production Stage Manager | Matt DiCarlo |
+| Stage Manager | Sharika Niles |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Keyboard Programmer | Jeremy King, Taylor Williams |
+| Bass | Michael Olatuja |
+| Drums/Percussion | Jared Schonig |
+| Guitar/Harmonica | Sean Driscoll |
+| Keyboard Programmer | Randy Cohen |
+| Keyboards | Alvin Hough Jr., Jason Michael Webb |
+| Trumpet/Flugelhorn | Brian Pareschi |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based upon the Motion Picture by | Amblin Entertainment Inc, Warner Brothers Theatre Ventures |
+| Based upon the novel written by | Alice Walker |
+| Book | Marsha Norman |
+| Dance Captain | Grasan Kingsberry |
+| Digital | Situation Interactive |
+| Fight Captain | Sharika Niles |
+| Fight Consultant | Thomas Schall |
+| General Management | Bespoke Theatricals |
+| Lyrics | Allee Willis, Brenda Russell, Stephen Bray |
+| Music | Allee Willis, Brenda Russell, Stephen Bray |
+| Music Coordinator | Michael Aarons, Michael Keller |
+| Music Copying | Emily Grishman, Emily Grishman Music Preparation, Katharine Edmonds |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
+| Production Properties Supervisor | Buist Bickley |
+| Reed 1 | Jack Bashkow |
+| Reed 2 | Greg Riley, Jay Brandford |
+| Set Design | John Doyle |
 | bookwriter | Regina Taylor |
 | source material (based on motion picture) | Amblin Entertainment Inc |
 | source material (based on novel) | Alice Walker |
@@ -784,13 +1231,9 @@ In 1932, Shug brings her lover Grady over for Easter. After learning the extent 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

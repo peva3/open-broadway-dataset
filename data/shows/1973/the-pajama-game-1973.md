@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-12-05"
   opening: "1973-12-09"
   closing: "1974-02-03"
 counts:
-  previews: null
+  previews: 5
   performances: 65
   intermissions: 1
 runtime_minutes: null
@@ -303,7 +303,147 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dancer"
+      performer: "Drusilla Ross"
+      person_id: "pbp-drusillaross"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Helper; Singer"
+      performer: "David Brummel"
+      person_id: "21567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Doug Carfrae"
+      person_id: "25575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe; Singer"
+      performer: "Gerrit de Beer"
+      person_id: "40093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Susan Dyas"
+      person_id: "102076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Helper; Dancer"
+      performer: "Jon Engstrom"
+      person_id: "59029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mickey Gunnersen"
+      person_id: "79484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ben Harney"
+      person_id: "9203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Kresser Jr."
+      person_id: "21935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jo Ann Ogawa"
+      person_id: "55743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Stan Page"
+      person_id: "100800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ward Smith"
+      person_id: "pbp-wardsmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Chester Walker"
+      person_id: "17566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pop"
+      performer: "Baron Wilson"
+      person_id: "pbp-baronwilson"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hines"
+      performer: "Tiger Haynes"
+      person_id: "104897"
+      covers: null
+      start: null
+      end: null
+    - character: "Mabel"
+      performer: "Chalyce Brown"
+      person_id: "15788"
+      covers: null
+      start: null
+      end: null
+    - character: "Sid Sorokin"
+      performer: "David Brummel"
+      person_id: "21567"
+      covers: null
+      start: null
+      end: null
+    - character: "Babe Williams"
+      performer: "Chris Calloway"
+      person_id: "17682"
+      covers: null
+      start: null
+      end: null
+    - character: "Prez"
+      performer: "Gerrit de Beer"
+      person_id: "40093"
+      covers: null
+      start: null
+      end: null
+    - character: "Hasler"
+      performer: "Hal Norman"
+      person_id: "42921"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladys"
+      performer: "Wyetta Turner"
+      person_id: "112147"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -319,6 +459,14 @@ people:
       role: "musical director"
       name: "Joyce Brown"
       person_id: "60489"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joyce Brown"
+      person_id: "60489"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -331,18 +479,56 @@ people:
       role: "choreographer"
       name: "Zoya Leporska"
       person_id: "112640"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Zoya Leporska"
+      person_id: "112640"
     - department: "design"
       role: "lighting designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Guthrie"
+      person_id: "21804"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Guthrie"
+      person_id: "21804"
+    - department: "design"
+      role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
   producers:
     - role: "associate producer"
       name: "Nelson Peltz"
       person_id: "84398"
+    - role: "Producer"
+      name: "Richard Adler"
+      person_id: "92460"
+    - role: "Producer"
+      name: "Bert Wood"
+      person_id: "9941"
+    - role: "Associate Producer"
+      name: "Nelson Peltz"
+      person_id: "84398"
   crew:
     - role: "stage manager"
       name: "Bert Wood"
       person_id: "9941"
+    - role: "Stage Manager"
+      name: "Bert Wood"
+      person_id: "9941"
+    - role: "Stage Manager"
+      name: "Stan Page"
+      person_id: "100800"
+    - role: "Stage Manager"
+      name: "James Sarnoff"
+      person_id: "pbp-jamessarnoff"
   orchestra: []
   replacements: []
 box_office:
@@ -374,11 +560,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -415,7 +598,8 @@ The original West End production opened at the London Coliseum on October 13, 19
 | Field | Value |
 | --- | --- |
 | Opened | 1973-12-09 |
-| Previewed from | — |
+| Previewed from | 1973-12-05 |
+| Previews | 5 |
 | Closed | 1974-02-03 |
 | Performances | 65 |
 | Intermissions | 1 |
@@ -432,18 +616,26 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Helper | David Brummel |
+| 1st Helper; Singer | David Brummel |
+| 2nd Helper; Dancer | Jon Engstrom |
 | Babe Williams | Barbara McNair |
 | Brenda | Chris Calloway |
 | Charlie | Tiger Haynes |
 | Dancer | Vicki Frederick |
 | Dancer | Cameron Mason |
+| Dancer | Chester Walker |
+| Dancer | David Kresser Jr. |
 | Dancer | David Kresser Jr. |
 | Dancer | Eileen Casey |
 | Dancer | Hank Brunjes |
+| Dancer | Jo Ann Ogawa |
 | Dancer | Jon Engstrom |
+| Dancer | Mickey Gunnersen |
 | Dancer | Mickey Gunnerson |
 | Dancer | P J Benjamin |
 | Dancer | Randal Harris |
+| Dancer | Ben Harney |
+| Dancer | Drusilla Ross |
 | Ensemble/Other Roles | Stan Page |
 | Ensemble/Other Roles | Susan Dyas |
 | Ensemble/Other Roles | Ward G Smith |
@@ -457,30 +649,50 @@ No pre-Broadway engagement recorded.
 | Hasler | Ida Waterman |
 | Hines | Cab Calloway |
 | Joe | Gerrit de Beer |
+| Joe; Singer | Gerrit de Beer |
 | Mabel | Mary Jo Catlett |
 | Mae | Margret Coleman |
 | Poopsie | Wyetta Turner |
 | Pop | Wilson |
+| Pop | Baron Wilson |
 | Prez | Marc Jordan |
 | Salesman | Hal Norman |
 | Sid Sorokin | Hal Linden |
+| Singer | Stan Page |
+| Singer | Susan Dyas |
 | Singer | Teddy Williams |
 | Singer | Chalyce Brown |
 | Singer | Cynthia White |
+| Singer | Doug Carfrae |
 | Singer | Marie Santell |
 | Singer | Patricia Moline |
 | Singer | Rebecca Hoodwin |
+| Singer | Ward Smith |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Babe Williams | Chris Calloway | Understudy/Swing |
+| Gladys | Wyetta Turner | Understudy/Swing |
+| Hasler | Hal Norman | Understudy/Swing |
+| Hines | Tiger Haynes | Understudy/Swing |
+| Mabel | Chalyce Brown | Understudy/Swing |
+| Prez | Gerrit de Beer | Understudy/Swing |
+| Sid Sorokin | David Brummel | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Walker |
+| Musical Director | Joyce Brown |
 | lyricist | Jerry Ross |
 | musical director | Joyce Brown |
 | orchestrator | Don Walker |
@@ -489,6 +701,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Zoya Leporska |
+| Director | George Abbott |
 | assistant to the director | John Allen |
 | choreographer | Zoya Leporska |
 | director | George Abbott |
@@ -497,18 +711,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Guthrie |
+| Lighting Design | John Gleason |
+| Scenic Design | David Guthrie |
 | lighting designer | John Gleason |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Nelson Peltz |
+| Producer | Bert Wood, Richard Adler |
 | associate producer | Nelson Peltz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Bert Wood, James Sarnoff, Stan Page |
 | stage manager | Bert Wood |
 
 ## Orchestra
@@ -519,6 +739,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel "7-1/2 Cents" | Richard Bissell |
+| Book | George Abbott, Richard Bissell |
+| Lyrics | Jerry Ross, Richard Adler |
+| Music | Jerry Ross, Richard Adler |
 | settings/costumes | David Guthrie |
 | source material (based on novel) | Richard Bissell |
 
@@ -545,15 +769,13 @@ Back at the factory, the girls reassure Hines, who is personally offended by the
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

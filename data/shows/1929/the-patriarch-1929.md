@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-25"
-  closing: null
+  closing: "1929-12-01"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1929-11-25"
-      end: null
+      end: "1929-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -72,6 +72,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lem Gaunt"
+      performer: "Al Bartolot"
+      person_id: "1538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leah Tanner"
+      performer: "Marion Grant"
+      person_id: "74069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Gaunt"
+      performer: "Cecilia Loftus"
+      person_id: "15671"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,8 +101,15 @@ people:
       role: "director (staging)"
       name: "F Cowles Strickland"
       person_id: "33164"
+    - department: "direction"
+      role: "Director"
+      name: "F Cowles Strickland"
+      person_id: "33164"
   producers:
     - role: "producer"
+      name: "Joseph E Shea"
+      person_id: "59565"
+    - role: "Producer"
       name: "Joseph E Shea"
       person_id: "59565"
   crew: []
@@ -120,7 +148,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -150,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1929-11-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-12-01 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -169,7 +197,10 @@ No pre-Broadway engagement recorded.
 | Jeff Tanner | Max Von Mitzel |
 | Joe Gaunt | Howard Phillips |
 | Leah Tanner | Marian Grant |
+| Leah Tanner | Marion Grant |
+| Lem Gaunt | Al Bartolot |
 | Lem Gaunt | A L Bartolot |
+| Sarah Gaunt | Cecilia Loftus |
 | Sarah Gaunt | Cissie Loftus |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -177,6 +208,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -186,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | F Cowles Strickland |
 | director (staging) | F Cowles Strickland |
 
 ## Design
@@ -196,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph E Shea |
 | producer | Joseph E Shea |
 
 ## Stage Crew
@@ -210,6 +247,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Boyd Smith |
 | playwright | Boyd Smith |
 
 ## Box Office
@@ -230,7 +268,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

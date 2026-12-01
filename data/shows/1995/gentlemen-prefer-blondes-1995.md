@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-03-28"
   opening: "1995-04-10"
   closing: "1995-04-30"
 counts:
-  previews: null
+  previews: 16
   performances: 24
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1995-04-10"
       end: "1995-04-30"
@@ -184,7 +184,139 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Park Casino Trio"
+      performer: "Angela Bond"
+      person_id: "4941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mime; Tango Couple"
+      performer: "Joe Bowerman"
+      person_id: "56246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tango Couple"
+      performer: "Richard Costa"
+      person_id: "92619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Steward; Mr. Esmond, Sr."
+      performer: "Dick Decareau"
+      person_id: "23456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tango Couple"
+      performer: "Paula Grider"
+      person_id: "88134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tango Couple"
+      performer: "Lisa Hanna"
+      person_id: "67992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Louis Lemanteur; Park Casino Trio"
+      performer: "John Hoshko"
+      person_id: "57751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; George; Tango Couple"
+      performer: "Ken Nagy"
+      person_id: "63204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Shaw"
+      performer: "Karen Prunczik"
+      person_id: "61828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wendy Roberts"
+      person_id: "109709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tango Couple"
+      performer: "Lorinda Santos"
+      person_id: "68670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Frank; Park Casino Trio; Robert Lemanteur"
+      performer: "Craig Waletzko"
+      person_id: "20004"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Melissa Bell Chait"
+      person_id: "78089"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Marty McDonough"
+      person_id: "75425"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Phyllis Beekman; Lorelei Lee; Mrs. Ella Spofford"
+      performer: "Angela Bond"
+      person_id: "4941"
+      covers: null
+      start: null
+      end: null
+    - character: "Josephus Gage; Sir Francis Beekman"
+      performer: "Dick Decareau"
+      person_id: "23456"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy Shaw"
+      performer: "Lisa Hanna"
+      person_id: "67992"
+      covers: null
+      start: null
+      end: null
+    - character: "A Steward; Gus Esmond; Mr. Esmond, Sr."
+      performer: "John Hoshko"
+      person_id: "57751"
+      covers: null
+      start: null
+      end: null
+    - character: "Mime"
+      performer: "Ken Nagy"
+      person_id: "63204"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Spofford"
+      performer: "Craig Waletzko"
+      person_id: "20004"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -212,6 +344,26 @@ people:
       role: "vocal music arranger"
       name: "Michael O'Flaherty"
       person_id: "79021"
+    - department: "music"
+      role: "Musical Director"
+      name: "Andrew Wilder"
+      person_id: "4822"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Michael O'Flaherty"
+      person_id: "79021"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Michael O'Flaherty"
+      person_id: "79021"
+    - department: "music"
+      role: "Dance Music"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
     - department: "direction"
       role: "director"
       name: "Charles Repole"
@@ -220,6 +372,22 @@ people:
       role: "choreographer"
       name: "Michael Lichtefeld"
       person_id: "78900"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Repole"
+      person_id: "16894"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Lichtefeld"
+      person_id: "78900"
+    - department: "direction"
+      role: "Founder and Artistic Director"
+      name: "Tony Randall"
+      person_id: "105952"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Fred Walker"
+      person_id: "36696"
     - department: "design"
       role: "costume designer"
       name: "Eduardo Sicangco"
@@ -236,6 +404,26 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eduardo Sicangco"
+      person_id: "27628"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eduardo Sicangco"
+      person_id: "27628"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kirk Bookman"
+      person_id: "63921"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Steven W Bryant"
+      person_id: "101727"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -249,6 +437,18 @@ people:
     - role: "producer"
       name: "Actors Theatre"
       person_id: "83982"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
+    - role: "Executive Producer"
+      name: "Michael P Price"
+      person_id: "79039"
+    - role: "Associate Producer"
+      name: "Sue Frost"
+      person_id: "101922"
+    - role: "Executive Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
   crew:
     - role: "production stage manager"
       name: "Donna Cooper Hilton"
@@ -259,6 +459,18 @@ people:
     - role: "production manager"
       name: "Rhys Williams"
       person_id: "92400"
+    - role: "Production Manager"
+      name: "John H. Paull, III"
+      person_id: "pbp-johnhpaulliii"
+    - role: "Production Manager"
+      name: "Rhys Williams"
+      person_id: "92400"
+    - role: "Production Stage Manager"
+      name: "Donna Cooper Hilton"
+      person_id: "24434"
+    - role: "Stage Manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
   orchestra: []
   replacements: []
 box_office:
@@ -290,11 +502,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -317,7 +526,7 @@ sources:
 
 # Gentlemen Prefer Blondes
 
-*Revival musical · opened 10 April 1995 at the Lyceum Theatre (Broadway), New York*
+*Revival musical · opened 10 April 1995 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -329,12 +538,13 @@ The musical opened on Broadway in 1949 (running for 740 performances and introdu
 | Field | Value |
 | --- | --- |
 | Opened | 1995-04-10 |
-| Previewed from | — |
+| Previewed from | 1995-03-28 |
+| Previews | 16 |
 | Closed | 1995-04-30 |
 | Performances | 24 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -346,7 +556,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Steward | Dick Decareau |
+| A Steward; Mr. Esmond, Sr. | Dick Decareau |
+| Dorothy Shaw | Karen Prunczik |
 | Dorothy Shaw | Karen Prunzik |
+| Ensemble | Wendy Roberts |
 | Ensemble | Bryan S Haynes |
 | Ensemble | Angela Bond |
 | Ensemble | Ken Nagy |
@@ -355,6 +568,15 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Joe Bowerman |
 | Ensemble/Other Roles | John Hoshko |
 | Ensemble/Other Roles | Lorinda Santos |
+| Ensemble; Frank; Park Casino Trio; Robert Lemanteur | Craig Waletzko |
+| Ensemble; George; Tango Couple | Ken Nagy |
+| Ensemble; Louis Lemanteur; Park Casino Trio | John Hoshko |
+| Ensemble; Mime; Tango Couple | Joe Bowerman |
+| Ensemble; Park Casino Trio | Angela Bond |
+| Ensemble; Tango Couple | Lisa Hanna |
+| Ensemble; Tango Couple | Lorinda Santos |
+| Ensemble; Tango Couple | Paula Grider |
+| Ensemble; Tango Couple | Richard Costa |
 | Gus Esmond | Allen Fitzpatrick |
 | Henry Spofford | George Dvorsky |
 | Josephus Gage | Jamie Ross |
@@ -372,12 +594,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Steward; Gus Esmond; Mr. Esmond, Sr. | John Hoshko | Understudy/Swing |
+| Dorothy Shaw | Lisa Hanna | Understudy/Swing |
+| Henry Spofford | Craig Waletzko | Understudy/Swing |
+| Josephus Gage; Sir Francis Beekman | Dick Decareau | Understudy/Swing |
+| Lady Phyllis Beekman; Lorelei Lee; Mrs. Ella Spofford | Angela Bond | Understudy/Swing |
+| Mime | Ken Nagy | Understudy/Swing |
+| Swing | Marty McDonough | Understudy/Swing |
+| Swing | Melissa Bell Chait | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance Music | Gordon Lowry Harrell |
+| Music Orchestrations | Doug Besterman |
+| Musical Director | Andrew Wilder |
+| Musical Supervisor | Michael O'Flaherty |
+| Vocal Arrangements | Michael O'Flaherty |
 | composer | Jule Styne |
 | dance music | Gordon Lowry Harrell |
 | lyricist | Leo Robin |
@@ -389,6 +629,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Lichtefeld |
+| Director | Charles Repole |
+| Founder and Artistic Director | Tony Randall |
+| Managing Director | Fred Walker |
 | choreographer | Michael Lichtefeld |
 | director | Charles Repole |
 
@@ -396,6 +640,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eduardo Sicangco |
+| Hair Design | Steven W Bryant |
+| Lighting Design | Kirk Bookman |
+| Scenic Design | Eduardo Sicangco |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Eduardo Sicangco |
 | hair designer | Steven W Bryant |
 | lighting designer | Kirk Bookman |
@@ -405,6 +654,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Sue Frost |
+| Casting | Warren Pincus |
+| Company Manager | Erich Hamner |
+| Executive Producer | Manny Kladitis, Michael P Price |
+| General Manager | Niko Companies, Ltd. |
+| Press Representative | Springer Associates PR |
+| Producer | National Actors Theatre |
 | casting | Warren Pincus |
 | company manager | Erich Hamner |
 | executive producer | Manny Kladitis |
@@ -417,6 +673,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | John H. Paull, III, Rhys Williams |
+| Production Stage Manager | Donna Cooper Hilton |
+| Stage Manager | Kathy J Faul |
 | production manager | Rhys Williams |
 | production stage manager | Donna Cooper Hilton |
 | stage manager | Kathy J Faul |
@@ -429,6 +688,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the novel | Anita Loos |
+| Artistic Associate | John Pike |
+| Book | Anita Loos, Joseph A Fields |
+| In Association with | The Goodspeed Opera House |
+| Lyrics | Leo Robin |
+| Music | Jule Styne |
+| Production Coordinator | Jennifer Gelick, Todd Little |
+| Production Supervisor | Technical Theater Services, Ltd. |
 | production coordinator | Jennifer Gelick |
 | production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | source material (based on novel) | Anita Loos |
@@ -460,15 +727,13 @@ The Americans miss the United States ("Homesick Blues") and go home. Lorelei del
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

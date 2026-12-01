@@ -29,7 +29,70 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Sagamore"
+      performer: "John Moore"
+      person_id: "58190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Epifania"
+      performer: "Margrit Wyler"
+      person_id: "pbp-margritwyler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alastair"
+      performer: "Myron Rubin"
+      person_id: "pbp-myronrubin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia"
+      performer: "Elly Hyman"
+      person_id: "pbp-ellyhyman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adrian"
+      performer: "Woodrow Parfrey"
+      person_id: "112106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Claude Traverse"
+      person_id: "pbp-claudetraverse"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Robert Gibbons"
+      person_id: "pbp-robertgibbons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Leoa Harlow"
+      person_id: "pbp-leoaharlow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bernard Rothman"
+      person_id: "pbp-bernardrothman"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -38,15 +101,41 @@ people:
       role: "director"
       name: "Benno D Frank"
       person_id: "9489"
+    - department: "direction"
+      role: "Director"
+      name: "Benno D Frank"
+      person_id: "9489"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sam Nudell"
+      person_id: "pbp-samnudell"
+    - department: "direction"
+      role: "Director of the New School"
+      name: "Edwin Piscator"
+      person_id: "pbp-edwinpiscator"
     - department: "design"
       role: "scenic designer"
       name: "Julian Casey"
       person_id: "61058"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Julian Casey"
+      person_id: "61058"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Norman Leigh"
+      person_id: "pbp-normanleigh"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+  crew:
+    - role: "Production Stage Manager"
+      name: "Charles D. Rice"
+      person_id: "pbp-charlesdrice"
+    - role: "Assistant Stage Manager"
+      name: "John McNally"
+      person_id: "pbp-johnmcnally"
   orchestra: []
   replacements: []
 box_office:
@@ -78,15 +167,12 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -121,6 +207,7 @@ Shaw wrote the play in 1936 expressly for Edith Evans. Evans rejected the role, 
 | --- | --- |
 | Opened | 1949-04-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-04-17 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -134,11 +221,27 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Adrian | Woodrow Parfrey |
+| Alastair | Myron Rubin |
+| Doctor | Claude Traverse |
+| Epifania | Margrit Wyler |
+| Man | Robert Gibbons |
+| Patricia | Elly Hyman |
+| Performer | Bernard Rothman |
+| Sagamore | John Moore |
+| Woman | Leoa Harlow |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -148,12 +251,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Sam Nudell |
+| Director | Benno D Frank |
+| Director of the New School | Edwin Piscator |
 | director | Benno D Frank |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Norman Leigh |
+| Scenic Design | Julian Casey |
 | scenic designer | Julian Casey |
 
 ## Producing and Management
@@ -164,7 +272,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | John McNally |
+| Production Stage Manager | Charles D. Rice |
 
 ## Orchestra
 
@@ -174,6 +285,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | Dramatic Workshop of the New School at the President Theatre |
+| Writer | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office
@@ -199,16 +312,14 @@ Epifania tries to get work at a sweatshop somewhere in London, but the owner and
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-09-26"
-  closing: null
+  closing: "1935-10-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1935-09-26"
-      end: null
+      end: "1935-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -345,6 +345,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Proprietress of the Café du Carrefour"
+      performer: "Ann Dere"
+      person_id: "5245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poujade"
+      performer: "Clement Wilenchick"
+      person_id: "18975"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -353,11 +367,22 @@ people:
       role: "director (staging)"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "scenic designer"
       name: "Henry Dreyfuss"
       person_id: "46095"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   crew: []
   orchestra: []
   replacements: []
@@ -393,7 +418,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -433,12 +457,13 @@ Paths of Glory was released by United Artists on December 20, 1957. It received 
 | --- | --- |
 | Opened | 1935-09-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-10-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -483,6 +508,7 @@ No pre-Broadway engagement recorded.
 | Nolet | Bernard Kisner |
 | Perdreau | Jack Daniels |
 | Poujade | Clem Wilenchick |
+| Poujade | Clement Wilenchick |
 | Richet | Philip Robinson |
 | Rothier | Herschel Cropper |
 | Sarcy | Sanford Bickart |
@@ -491,6 +517,7 @@ No pre-Broadway engagement recorded.
 | Sergeant Jonnart | Harold Moffet |
 | Sergeant-Chaplain Picard | Perry Ivins |
 | Tessier | Ted Erwin |
+| The Proprietress of the Café du Carrefour | Ann Dere |
 | Thionville | Arthur Marlowe |
 | Unnamed role | Ann Dere |
 
@@ -500,6 +527,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -508,17 +539,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Henry Dreyfuss |
 | scenic designer | Henry Dreyfuss |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hopkins |
 
 ## Stage Crew
 
@@ -532,6 +567,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Humphrey Cobb |
+| Writer | Sidney Howard |
 | playwright | Sidney Howard |
 
 ## Box Office
@@ -558,7 +595,6 @@ Shortly afterwards, Dax notices some of his soldiers carousing loudly at an inn 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-08-17"
-  closing: null
+  closing: "1936-09-12"
 counts:
   previews: null
   performances: 32
@@ -22,7 +22,7 @@ venues:
     - name: "Comedy Theatre"
       city: "New York"
       start: "1936-08-17"
-      end: null
+      end: "1936-09-12"
       note: null
   pre_broadway:
     flagged: false
@@ -101,8 +101,15 @@ people:
       role: "director (staging)"
       name: "Edwin O'Hanlon"
       person_id: "28558"
+    - department: "direction"
+      role: "Staging"
+      name: "Edwin O'Hanlon"
+      person_id: "28558"
   producers:
     - role: "producer"
+      name: "Annette Schein"
+      person_id: "6003"
+    - role: "Producer"
       name: "Annette Schein"
       person_id: "6003"
   crew: []
@@ -141,7 +148,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1936-08-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-09-12 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Comedy Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edwin O'Hanlon |
 | director (staging) | Edwin O'Hanlon |
 
 ## Design
@@ -220,6 +232,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Annette Schein |
 | producer | Annette Schein |
 
 ## Stage Crew
@@ -234,6 +247,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material | Oscar Wilde |
+| Writer | Cecil Clarke |
 | playwright | Cecil Clarke |
 
 ## Box Office
@@ -254,7 +269,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

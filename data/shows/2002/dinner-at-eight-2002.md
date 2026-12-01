@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-11-23"
   opening: "2002-12-19"
   closing: "2003-01-26"
 counts:
-  previews: null
+  previews: 28
   performances: 45
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2002-12-19"
       end: "2003-01-26"
@@ -240,7 +240,100 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Musician; The Waiter"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorothy Loudon"
+      person_id: "25242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sloane Shelton"
+      person_id: "100420"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Millicent Jordan; Miss Alden; Miss Copeland; Mrs. Wendel"
+      performer: "Sherry Skinker"
+      person_id: "99832"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Stengel; Oliver Jordan"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      covers: null
+      start: null
+      end: null
+    - character: "Dora; Paula Jordan; Tina"
+      performer: "Christy Pusz"
+      person_id: "18187"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlotta Vance"
+      performer: "Sloane Shelton"
+      person_id: "100420"
+      covers: null
+      start: null
+      end: null
+    - character: "Dan Packard; Ed Loomis; The Waiter"
+      performer: "Julian Gamble"
+      person_id: "61074"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. J. Wayne Talbot; Larry Renault; Mr. Hatfield"
+      performer: "Mark La Mura"
+      person_id: "74694"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie; Max Kane; Ricci"
+      performer: "Joseph Kamal"
+      person_id: "59711"
+      covers: null
+      start: null
+      end: null
+    - character: "Kitty Packard; Miss Alden; Tina"
+      performer: "Natalie Griffith"
+      person_id: "83811"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Wendel"
+      performer: "Deborah Mayo"
+      person_id: "22702"
+      covers: null
+      start: null
+      end: null
+    - character: "Millicent Jordan"
+      performer: "Anne Lange"
+      person_id: "5852"
+      covers: null
+      start: null
+      end: null
+    - character: "Hattie Loomis; Lucy Talbot"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      covers: null
+      start: null
+      end: null
+    - character: "Musician"
+      performer: "Rhys Coiro"
+      person_id: "92398"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -264,6 +357,26 @@ people:
       role: "lct director of marketing & special projects"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing & Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "make-up consultant"
       name: "Angelina Avallone"
@@ -308,10 +421,48 @@ people:
       role: "assistant sound designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Wig Design"
+      name: "Lazaro Arencibia"
+      person_id: "65430"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Chris Akins"
+      person_id: "17668"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "assistant stage manager"
       name: "Claudia Lynch"
@@ -322,6 +473,21 @@ people:
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Assistant Stage Manager"
+      name: "Adam John Hunter"
+      person_id: "794"
+    - role: "Assistant Stage Manager"
+      name: "Claudia Lynch"
+      person_id: "18849"
   orchestra: []
   replacements: []
 box_office:
@@ -477,11 +643,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -509,7 +672,7 @@ sources:
 
 # Dinner At Eight
 
-*Revival play · opened 19 December 2002 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 19 December 2002 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -520,12 +683,13 @@ Dinner at Eight is a 1932 American play by George S. Kaufman and Edna Ferber. Th
 | Field | Value |
 | --- | --- |
 | Opened | 2002-12-19 |
-| Previewed from | — |
+| Previewed from | 2002-11-23 |
+| Previews | 28 |
 | Closed | 2003-01-26 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -560,18 +724,38 @@ No pre-Broadway engagement recorded.
 | Musician | Joseph Kamal |
 | Musician | Julian Gamble |
 | Musician | Mark La Mura |
+| Musician; The Waiter | Philip LeStrange |
 | Oliver Jordan | James Rebhorn |
 | Paula Jordan | Christy Pusz |
 | Paula Jordan | Samantha Soule |
 | Ricci | Mark Lotito |
 | The Waiter | Philip LeStrange |
 | Tina | Charlotte Maier |
+| Unnamed role | Sloane Shelton |
+| Unnamed role | Dorothy Loudon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carlotta Vance | Sloane Shelton | Understudy/Swing |
+| Dan Packard; Ed Loomis; The Waiter | Julian Gamble | Understudy/Swing |
+| Dora; Paula Jordan; Tina | Christy Pusz | Understudy/Swing |
+| Dr. J. Wayne Talbot; Larry Renault; Mr. Hatfield | Mark La Mura | Understudy/Swing |
+| Eddie; Max Kane; Ricci | Joseph Kamal | Understudy/Swing |
+| Hattie Loomis; Lucy Talbot | Charlotte Maier | Understudy/Swing |
+| Joe Stengel; Oliver Jordan | Philip LeStrange | Understudy/Swing |
+| Kitty Packard; Miss Alden; Tina | Natalie Griffith | Understudy/Swing |
+| Millicent Jordan | Anne Lange | Understudy/Swing |
+| Millicent Jordan; Miss Alden; Miss Copeland; Mrs. Wendel | Sherry Skinker | Understudy/Swing |
+| Mrs. Wendel | Deborah Mayo | Understudy/Swing |
+| Musician | Rhys Coiro | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -581,6 +765,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gerald Gutierrez |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing & Special Projects | Thomas Cott |
 | assistant to the director | Arin Arbus |
 | director | Gerald Gutierrez |
 | lct casting director | Daniel Swee |
@@ -591,6 +780,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | David Newell |
+| Assistant Lighting Design | Chris Akins |
+| Assistant Sound Design | Tony Smolenski IV |
+| Associate Scenic Design | Eric Renschler |
+| Costume Design | Catherine Zuber |
+| Lighting Design | David Weiner |
+| Sound Design | Aural Fixation |
+| Wig Design | Lazaro Arencibia |
 | assistant costume designer | David Newell |
 | assistant lighting designer | Chris Akins |
 | assistant sound designer | Tony Smolenski IV |
@@ -607,6 +804,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Assistant Company Manager | Josh Lowenthal |
+| Company Manager | Gillian Roth |
+| LCT Assistant General Manager | Melanie Weinraub |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | assistant company manager | Josh Lowenthal |
 | company manager | Gillian Roth |
 | lct general manager | Adam Siegel |
@@ -617,6 +822,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Adam John Hunter, Claudia Lynch |
+| LCT Associate Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Karen Armstrong |
 | assistant stage manager | Claudia Lynch |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Karen Armstrong |
@@ -629,6 +838,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | Bill Berloni |
+| LCT Dramaturg | Anne Cattaneo |
+| Original Music | Robert Waldman |
+| Photographer | Joan Marcus |
+| Playwright | Edna Ferber, George S Kaufman |
+| Set Design | John Lee Beatty |
 | lct dramaturg | Anne Cattaneo |
 | playwright | George S Kaufman |
 | production photographer | Joan Marcus |
@@ -674,14 +889,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

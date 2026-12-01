@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1947-11-05"
       end: "1947-12-09"
@@ -86,12 +86,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ninian Fraser"
+      performer: "Lexford Richards"
+      person_id: "67084"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harold Young"
+      person_id: "43491"
+    - department: "direction"
+      role: "Director"
       name: "Harold Young"
       person_id: "43491"
     - department: "design"
@@ -102,6 +113,14 @@ people:
       role: "costume designer"
       name: "Natalie Barth Walker"
       person_id: "83782"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Costume Design"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
   producers:
     - role: "producer"
       name: "Gant Gaither"
@@ -109,10 +128,19 @@ people:
     - role: "assistant to the producer"
       name: "Margaret Perry"
       person_id: "72609"
+    - role: "Producer"
+      name: "Gant Gaither"
+      person_id: "37574"
   crew:
     - role: "production stage manager"
       name: "Hugh Rennie"
       person_id: "47727"
+    - role: "Production Stage Manager"
+      name: "Hugh Rennie"
+      person_id: "47727"
+    - role: "Assistant Stage Manager"
+      name: "Charles Snyder"
+      person_id: "16990"
   orchestra: []
   replacements: []
 box_office:
@@ -172,7 +200,7 @@ sources:
 
 # The First Mrs. Fraser
 
-*Revival play · opened 05 November 1947 at the Shubert Theatre (Broadway), New York*
+*Revival play · opened 05 November 1947 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -184,11 +212,12 @@ The First Mrs. Fraser is a 1929 play by the Irish writer St. John Ervine. After 
 | --- | --- |
 | Opened | 1947-11-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-12-09 |
 | Performances | 38 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -206,6 +235,7 @@ No pre-Broadway engagement recorded.
 | Mabel | Hazel Jones |
 | Murdo Fraser | Kendall Clark |
 | Ninian Fraser | Lex Richards |
+| Ninian Fraser | Lexford Richards |
 | Philip Logan | Reginald Mason |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -213,6 +243,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -222,12 +256,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Young |
 | director | Harold Young |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Natalie Barth Walker |
+| Scenic Design | Charles Elson |
 | costume designer | Natalie Barth Walker |
 | scenic designer | Charles Elson |
 
@@ -235,6 +272,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Paul Vroom |
+| Press Representative | David Lipsky, Phillip Bloom |
+| Producer | Gant Gaither |
 | assistant to the producer | Margaret Perry |
 | general manager | Paul Vroom |
 | press representative | David Lipsky |
@@ -244,6 +284,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Charles Snyder |
+| Production Stage Manager | Hugh Rennie |
 | production stage manager | Hugh Rennie |
 
 ## Orchestra
@@ -254,6 +296,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | St John Ervine |
 | playwright | St John Ervine |
 
 ## Box Office

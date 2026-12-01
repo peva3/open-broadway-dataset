@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-10-07"
   opening: "1965-10-19"
   closing: "1966-01-22"
 counts:
-  previews: null
+  previews: 12
   performances: 118
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,66 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Sarah Gray"
+      performer: "Gubi Mann"
+      person_id: "42133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Emilia Pattison (later Lady Dilke)"
+      performer: "M'el Dowd"
+      person_id: "70546"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sir Charles Dilke"
+      performer: "Francis Bethencourt"
+      person_id: "34959"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Rossiter (Lila)"
+      performer: "Gubi Mann"
+      person_id: "42133"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Joseph Chamberlain"
+      performer: "Henderson Forsythe"
+      person_id: "45874"
+      covers: null
+      start: null
+      end: null
+    - character: "Brookes; Mrs. Emilia Pattison; Mrs. Pelham; Mrs. Sarah Gray"
+      performer: "Sylvia O'Brien"
+      person_id: "102701"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Ashton Dilke (Maye); Mrs. Donald Crawford (Nia); Mrs. Garland (Helen)"
+      performer: "Nancy Reardon"
+      person_id: "83575"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Forster; Mr. Bodley; Mr. Donald Crawford; Sir James Russell"
+      performer: "Frederick Young"
+      person_id: "37102"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Frith Banbury"
+      person_id: "37188"
+    - department: "direction"
+      role: "Director"
       name: "Frith Banbury"
       person_id: "37188"
     - department: "design"
@@ -144,8 +198,29 @@ people:
       role: "costume designer"
       name: "Loudon Sainthill"
       person_id: "68960"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loudon Sainthill"
+      person_id: "68960"
+    - department: "design"
+      role: "Costume Design"
+      name: "Loudon Sainthill"
+      person_id: "68960"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
+      name: "Walter Schwimmer"
+      person_id: "109306"
+    - role: "Producer"
+      name: "Peter Cookson"
+      person_id: "89077"
+    - role: "Producer"
+      name: "Amy Lynn"
+      person_id: "4399"
+    - role: "Producer"
       name: "Walter Schwimmer"
       person_id: "109306"
   crew:
@@ -153,6 +228,12 @@ people:
       name: "John Maxtone Graham"
       person_id: "58082"
     - role: "stage manager"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - role: "Production Stage Manager"
+      name: "John Maxtone Graham"
+      person_id: "58082"
+    - role: "Stage Manager"
       name: "William H Batchelder"
       person_id: "110724"
   orchestra: []
@@ -216,11 +297,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -256,7 +334,8 @@ The Right Honourable Gentleman is a 1962 play by Michael Dyne, first staged in 1
 | Field | Value |
 | --- | --- |
 | Opened | 1965-10-19 |
-| Previewed from | — |
+| Previewed from | 1965-10-07 |
+| Previews | 12 |
 | Closed | 1966-01-22 |
 | Performances | 118 |
 | Intermissions | 0 |
@@ -280,10 +359,12 @@ No pre-Broadway engagement recorded.
 | Mrs. Ashton Dilke (Maye) | Frances Sternhagen |
 | Mrs. Donald Crawford (Nia) | Alan Badel |
 | Mrs. Emilia Pattison | M'el Dowd |
+| Mrs. Emilia Pattison (later Lady Dilke) | M'el Dowd |
 | Mrs. Garland (Helen) | Marie Wallace |
 | Mrs. Pelham | Louise Larabee |
 | Mrs. Rossiter (Lila) | Coral Browne |
 | Mrs. Sarah Gray | Eve Collyer |
+| Mrs. Sarah Gray | Gubi Mann |
 | Sir Charles Dilke | Charles D Gray |
 | Sir James Russell | Staats Cotsworth |
 
@@ -291,7 +372,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brookes; Mrs. Emilia Pattison; Mrs. Pelham; Mrs. Sarah Gray | Sylvia O'Brien | Understudy/Swing |
+| Captain Forster; Mr. Bodley; Mr. Donald Crawford; Sir James Russell | Frederick Young | Understudy/Swing |
+| Mr. Joseph Chamberlain | Henderson Forsythe | Understudy/Swing |
+| Mrs. Ashton Dilke (Maye); Mrs. Donald Crawford (Nia); Mrs. Garland (Helen) | Nancy Reardon | Understudy/Swing |
+| Mrs. Rossiter (Lila) | Gubi Mann | Understudy/Swing |
+| Sir Charles Dilke | Francis Bethencourt | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -301,12 +393,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frith Banbury |
 | director | Frith Banbury |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Loudon Sainthill |
+| Lighting Design | Lloyd Burlingame |
+| Scenic Design | Loudon Sainthill |
 | costume designer | Loudon Sainthill |
 | lighting designer | Lloyd Burlingame |
 
@@ -314,12 +410,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Lewis Harmon, Mary Ward, Sol Jacobson |
+| Producer | Amy Lynn, Peter Cookson, Walter Schwimmer |
 | producer | Walter Schwimmer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Maxtone Graham |
+| Stage Manager | William H Batchelder |
 | production stage manager | John Maxtone Graham |
 | stage manager | William H Batchelder |
 
@@ -331,6 +431,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Michael Dyne |
 | playwright | Michael Dyre |
 
 ## Box Office
@@ -360,14 +461,12 @@ And in fact Mrs. Crawford is lying, and instead is madly in love and carrying on
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

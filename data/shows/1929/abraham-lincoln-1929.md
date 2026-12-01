@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-21"
-  closing: null
+  closing: "1929-10-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1929-10-21"
-      end: null
+      end: "1929-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -282,6 +282,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mongomery Blair"
+      performer: "John Hanley"
+      person_id: "57654"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -290,10 +297,17 @@ people:
       role: "director"
       name: "Gerald Cornell"
       person_id: "39859"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Cornell"
+      person_id: "39859"
   producers:
     - role: "producer"
       name: "William H. Harris Jr."
       person_id: "110752"
+    - role: "Producer"
+      name: "William Harris, Jr."
+      person_id: "pbp-williamharrisjr"
   crew: []
   orchestra: []
   replacements: []
@@ -329,7 +343,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -370,12 +383,13 @@ As a moderate Republican, Lincoln had to navigate conflicting political opinions
 | --- | --- |
 | Opened | 1929-10-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-10-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -403,6 +417,7 @@ No pre-Broadway engagement recorded.
 | John Wilkes Booth | Thomas Spaulding |
 | MacIntosh | Penwood Batkins |
 | Messenger | Robert Parsons |
+| Mongomery Blair | John Hanley |
 | Montgomery Blair | John Hanley |
 | Mr. Lincoln | Frank Mcglynn |
 | Mrs. Goliath Blow | Mary Horne Morrison |
@@ -428,6 +443,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -436,6 +455,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gerald Cornell |
 | director | Gerald Cornell |
 
 ## Design
@@ -446,6 +466,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | William Harris, Jr. |
 | producer | William H. Harris Jr. |
 
 ## Stage Crew
@@ -460,6 +481,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Drinkwater |
 | playwright | John Drinkwater |
 
 ## Box Office
@@ -480,7 +502,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

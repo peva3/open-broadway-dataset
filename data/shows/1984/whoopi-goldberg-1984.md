@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-10-10"
   opening: "1984-10-24"
   closing: "1985-03-10"
 counts:
-  previews: null
+  previews: 18
   performances: 156
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1984-10-24"
       end: "1985-03-10"
@@ -49,9 +49,32 @@ people:
       role: "sound designer"
       name: "Otts Munderloh"
       person_id: "86389"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+  producers:
+    - role: "Producer"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "stage manager"
+      name: "Lisa Hogarty"
+      person_id: "67994"
+    - role: "Stage Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+    - role: "Stage Manager"
       name: "Lisa Hogarty"
       person_id: "67994"
   orchestra: []
@@ -89,7 +112,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -109,19 +131,20 @@ sources:
 
 # Whoopi Goldberg
 
-*Original play · opened 24 October 1984 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 24 October 1984 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1984-10-24 |
-| Previewed from | — |
+| Previewed from | 1984-10-10 |
+| Previews | 18 |
 | Closed | 1985-03-10 |
 | Performances | 156 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -140,6 +163,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -152,6 +179,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jennifer Tipton |
+| Sound Design | Otts Munderloh |
 | lighting designer | Jennifer Tipton |
 | sound designer | Otts Munderloh |
 
@@ -159,6 +188,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Max Allentuck |
+| General Manager | Robert Kamlot |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | Emanuel Azenberg, Mike Nichols, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Max Allentuck |
 | general manager | Robert Kamlot |
@@ -168,6 +202,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Lisa Hogarty, Martin Herzer |
 | stage manager | Lisa Hogarty |
 
 ## Orchestra
@@ -178,6 +213,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Literary Manager | Ginger Montel |
+| Production Supervisor | Mike Nichols |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Whoopi Goldberg |
 | playwright | Whoopi Goldberg |
 | production supervisor | Mike Nichols |
 | technical supervisor | Inc. Theatrical Services |
@@ -200,7 +239,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1954-12-01"
+      end: "1955-02-26"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "National Theatre"
-        city: "Washington"
-        start: "1954-12-01"
-        end: "1955-02-26"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -156,7 +156,65 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Theodora (Teddy) Hicks"
+      performer: "Eartha Kitt"
+      person_id: "26495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Bolt"
+      performer: "Helen Dowdy"
+      person_id: "45144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Estelle Winwood"
+      person_id: "31823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvanus"
+      performer: "Emory S Richardson"
+      person_id: "30992"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Theodora (Teddy) Hicks"
+      performer: "Vinie Burrows"
+      person_id: "107505"
+      covers: null
+      start: null
+      end: null
+    - character: "Fern Embree; June Embree; Mrs. Patterson; Rose Embree"
+      performer: "Mary Farrell"
+      person_id: "75758"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. D.; Sylvanus; Willie B. Brayboy"
+      performer: "Chuck Gordone"
+      person_id: "18215"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Hicks; Aunt Matt Crossy; Bessie Bolt"
+      performer: "Alberta Hunter"
+      person_id: "2309"
+      covers: null
+      start: null
+      end: null
+    - character: "Selma Mae"
+      performer: "Celestine Tutt"
+      person_id: "15711"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -172,12 +230,36 @@ people:
       role: "composer/lyricist"
       name: "James Shelton"
       person_id: "52147"
+    - department: "music"
+      role: "Musical Director"
+      name: "Abba Bogin"
+      person_id: "513"
+    - department: "music"
+      role: "Songs and Incidental Music"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "music"
+      role: "Orchestrator"
+      name: "George Siravo"
+      person_id: "39407"
     - department: "direction"
       role: "director"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "costume designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
   producers:
@@ -187,6 +269,9 @@ people:
     - role: "producer"
       name: "Leonard Sillman"
       person_id: "66451"
+    - role: "Producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
   crew:
     - role: "stage manager"
       name: "Leonard Auerbach"
@@ -194,6 +279,12 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
   orchestra: []
   replacements: []
 box_office:
@@ -225,21 +316,16 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -252,7 +338,7 @@ sources:
 
 # Mrs. Patterson
 
-*Original production · opened 01 December 1954 at the National Theatre, Washington*
+*Original production · opened 01 December 1954 at the National Theatre, New York*
 
 ## Run
 
@@ -260,20 +346,17 @@ sources:
 | --- | --- |
 | Opened | 1954-12-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-02-26 |
 | Performances | 101 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | National Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| National Theatre | Washington | 1954-12-01 | 1955-02-26 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -282,6 +365,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Anna Hicks | Ruth Attaway |
 | Aunt Matt Crossy | Alberta Hunter |
 | Aunt Matt Crossy | Estelle Hemsley |
+| Bessie Bolt | Helen Dowdy |
 | Fern Embree | Joan Morgan |
 | June Embree | Mary Ann Hoxworth |
 | Mr. D. | Avon Long |
@@ -296,18 +380,34 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Selma Mae | Celestine Tutt |
 | Sylvanus | Chuck Gordone |
 | Sylvanus | Emory Richardson |
+| Sylvanus | Emory S Richardson |
+| Theodora (Teddy) Hicks | Eartha Kitt |
+| Unnamed role | Estelle Winwood |
 | Willie B. Brayboy | Terry Carter |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna Hicks; Aunt Matt Crossy; Bessie Bolt | Alberta Hunter | Understudy/Swing |
+| Fern Embree; June Embree; Mrs. Patterson; Rose Embree | Mary Farrell | Understudy/Swing |
+| Mr. D.; Sylvanus; Willie B. Brayboy | Chuck Gordone | Understudy/Swing |
+| Selma Mae | Celestine Tutt | Understudy/Swing |
+| Theodora (Teddy) Hicks | Vinie Burrows | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Abba Bogin |
+| Orchestrator | George Siravo |
+| Songs and Incidental Music | James Shelton |
 | composer/lyricist | James Shelton |
 | musical director | Abba Bogin |
 | orchestrator | George Siravo |
@@ -316,18 +416,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | director | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Scenic Design | Raoul Pène+Du+Bois |
 | costume designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Bob Ullman, Merle Debuskey |
+| General Manager | Leon Spachner |
+| National Press Representative | Bill Doll |
+| Producer | Leonard Sillman |
 | assistant to the producer | Jacqueline Adams |
 | associate press representative | Robert Ullman |
 | general manager | Leon Spachner |
@@ -338,6 +445,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Leonard Auerbach |
 | production stage manager | Mortimer Halpern |
 | stage manager | Leonard Auerbach |
 
@@ -349,6 +458,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Lyrics | Charles Sebree, Greer Johnson |
+| Orchestra Personnel Manager | Meyer Davis |
+| Writer | Charles Sebree, Greer Johnson |
 | assistant to mr. du bois | Willa Kim |
 | orchestra personnel manager | Meyer Davis |
 | playwright | Charles Sebree |
@@ -372,17 +484,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

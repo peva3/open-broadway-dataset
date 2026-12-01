@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-04-13"
   opening: "2002-04-30"
   closing: "2002-12-29"
 counts:
@@ -198,7 +198,154 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Witch"
+      performer: "Vanessa Williams"
+      person_id: "106718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mysterious Man; Narrator"
+      performer: "John McMartin"
+      person_id: "58130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erin Dilly"
+      person_id: "31373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Prince; Wolf"
+      performer: "Gregg Edelman"
+      person_id: "41933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nora Mae Lyng"
+      person_id: "85203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rapunzel's Prince; Wolf"
+      performer: "Christopher Sieber"
+      person_id: "18151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giant [Recorded Voice]"
+      performer: "Judi Dench"
+      person_id: "60654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Stepmother; Grandmother"
+      performer: "Pamela Myers"
+      person_id: "86664"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Baker; Cinderella's Father; Mysterious Man; Narrator; Steward"
+      performer: "Stephen Berger"
+      person_id: "101200"
+      covers: null
+      start: null
+      end: null
+    - character: "Cinderella's Prince; Horse; Jack; Rapunzel's Prince; Steward; Wolf"
+      performer: "Adam Brazier"
+      person_id: "759"
+      covers: null
+      start: null
+      end: null
+    - character: "Cinderella's Stepmother; Florinda; Grandmother; Lucinda; Milky White"
+      performer: "Kristin Carbone"
+      person_id: "64150"
+      covers: null
+      start: null
+      end: null
+    - character: "Witch"
+      performer: "Tracy Nicole Chapman"
+      person_id: "106083"
+      covers: null
+      start: null
+      end: null
+    - character: "Cinderella; Little Red Riding Hood"
+      performer: "Melissa Dye"
+      person_id: "78096"
+      covers: null
+      start: null
+      end: null
+    - character: "Mysterious Man; Narrator"
+      performer: "Dennis Kelly"
+      person_id: "23045"
+      covers: null
+      start: null
+      end: null
+    - character: "Baker; Cinderella's Father"
+      performer: "Trent Armand Kendall"
+      person_id: "106116"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack; Rapunzel's Prince; Wolf"
+      performer: "Chad Kimball"
+      person_id: "15769"
+      covers: null
+      start: null
+      end: null
+    - character: "Florinda; Milky White; Rapunzel"
+      performer: "Jennifer Malenke"
+      person_id: "54566"
+      covers: null
+      start: null
+      end: null
+    - character: "Baker's Wife; Cinderella's Stepmother; Grandmother; Jack's Mother; Witch"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack's Mother"
+      performer: "Pamela Myers"
+      person_id: "86664"
+      covers: null
+      start: null
+      end: null
+    - character: "Baker's Wife"
+      performer: "Amanda Naughton"
+      person_id: "4191"
+      covers: null
+      start: null
+      end: null
+    - character: "Cinderella; Little Red Riding Hood; Milky White; Rapunzel"
+      performer: "Kate Reinders"
+      person_id: "62115"
+      covers: null
+      start: null
+      end: null
+    - character: "Cinderella's Prince; Wolf"
+      performer: "Christopher Sieber"
+      person_id: "18151"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -218,6 +365,34 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Mark Mitchell"
+      person_id: "74734"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Dan Riddle"
+      person_id: "20735"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "director"
       name: "James Lapine"
@@ -238,6 +413,34 @@ people:
       role: "fight director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Carrafa"
+      person_id: "57088"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "John Maloney"
+      person_id: "58055"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jennifer Copaken"
+      person_id: "pbp-jennifercopaken"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Center Theatre Group / Ahmanson Theatre Artistic and Producing Director"
+      name: "Gordon Davidson"
+      person_id: "41263"
     - department: "design"
       role: "assistant costume designer"
       name: "Amanda Whidden"
@@ -298,6 +501,82 @@ people:
       role: "assistant lighting designer"
       name: "Yael Lubetzky"
       person_id: "112207"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Projection Design"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Devon Painter"
+      person_id: "23208"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michael Sharpe"
+      person_id: "79166"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Simon Matthews"
+      person_id: "100289"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Robert Jay Braun"
+      person_id: "94306"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Craig Edelblut"
+      person_id: "pbp-craigedelblut"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Whidden"
+      person_id: "4208"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Chris Peterson"
+      person_id: "17758"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Randolph S Briggs"
+      person_id: "91337"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -308,6 +587,24 @@ people:
     - role: "associate producer"
       name: "Lauren Mitchell"
       person_id: "65083"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "Stage Holding"
+      person_id: "100776"
+    - role: "Producer"
+      name: "Joop Van+Den+Ende"
+      person_id: "59240"
+    - role: "Producer"
+      name: "TheatreDreams, Inc."
+      person_id: "pbp-theatredreamsinc"
+    - role: "Executive Producer"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "Associate Producer"
+      name: "Lauren Mitchell"
+      person_id: "65083"
   crew:
     - role: "stage manager"
       name: "Lisa Dawn Cave"
@@ -315,6 +612,15 @@ people:
     - role: "assistant stage manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Assistant Stage Manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+    - role: "Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
   orchestra:
     - instrument: "clarinet"
       performer: "Amy Zoloto"
@@ -364,7 +670,83 @@ people:
       performer: "Shelley Holland Moritz"
       person_id: "99715"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 1"
+      performer: "Annbritt duChateau"
+      person_id: "5767"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Mark Mitchell"
+      person_id: "74734"
+      chair: null
+    - instrument: "Violin 1"
+      performer: "Marilyn Reynolds"
+      person_id: "73871"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "John Campo"
+      person_id: "57068"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Amy Zoloto"
+      person_id: "4459"
+      chair: null
+    - instrument: "Flute"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "French Horn 1"
+      performer: "Ronald Sell"
+      person_id: "95810"
+      chair: null
+    - instrument: "French Horn 2"
+      performer: "Nancy Billmann"
+      person_id: "83428"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Viola 1"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Viola 2"
+      performer: "Shelley Holland Moritz"
+      person_id: "99715"
+      chair: null
+    - instrument: "Violin 2"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Dan Riddle"
+      person_id: "20735"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Joy Franz"
+      person_id: "60441"
+      character: "Cinderella's Stepmother; Grandmother; Jack's Mother"
+    - role: "Replacement Performer"
+      name: "Alison Walla"
+      person_id: "3614"
+      character: "Cinderella; Florinda; Little Red Riding Hood; Lucinda; Rapunzel"
+    - role: "Replacement Performer"
+      name: "Danielle Huben"
+      person_id: "pbp-daniellehuben"
+      character: "Rapunzel"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-04-14"
@@ -600,7 +982,7 @@ awards:
     result: "nominated"
     recipient: "Vanessa Williams"
     recipient_type: "person"
-    person_id: "106717"
+    person_id: null
     productions:
       - "Into the Woods"
     production_ids:
@@ -733,11 +1115,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -775,7 +1155,8 @@ The second collaboration between Sondheim and Lapine after Sunday in the Park wi
 | Field | Value |
 | --- | --- |
 | Opened | 2002-04-30 |
-| Previewed from | — |
+| Previewed from | 2002-04-13 |
+| Previews | unknown |
 | Closed | 2002-12-29 |
 | Performances | 279 |
 | Intermissions | 1 |
@@ -796,10 +1177,13 @@ No pre-Broadway engagement recorded.
 | Cinderella | Laura Benanti |
 | Cinderella's Father | Stephen Berger |
 | Cinderella's Father | Dennis Kelly |
+| Cinderella's Prince; Wolf | Gregg Edelman |
 | Cinderella's Stepmother | Kristin Carbone |
 | Cinderella's Stepmother | Pamela Myers |
+| Cinderella's Stepmother; Grandmother | Pamela Myers |
 | Florinda | Tracy Nicole Chapman |
 | Giant | Judi Dench |
+| Giant [Recorded Voice] | Judi Dench |
 | Horse | Jennifer Malenke |
 | Jack | Adam Wylie |
 | Jack's Mother | Linda Mugleston |
@@ -807,11 +1191,17 @@ No pre-Broadway engagement recorded.
 | Little Red Riding Hood | Molly Ephraim |
 | Lucinda | Amanda Naughton |
 | Milky White | Chad Kimball |
+| Mysterious Man; Narrator | John McMartin |
 | Narrator | John McMartin |
 | Rapunzel | Kate Reinders |
 | Rapunzel | Melissa Dye |
+| Rapunzel's Prince; Wolf | Christopher Sieber |
 | Steward | Trent Armand Kendall |
 | Steward | Adam Brazier |
+| Unnamed role | Erin Dilly |
+| Unnamed role | Linda Mugleston |
+| Unnamed role | Nora Mae Lyng |
+| Witch | Vanessa Williams |
 | Witch | Vanessa Williams |
 | Wolf | Christopher Sieber |
 | Wolf | Gregg Edelman |
@@ -820,12 +1210,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baker's Wife | Amanda Naughton | Understudy/Swing |
+| Baker's Wife; Cinderella's Stepmother; Grandmother; Jack's Mother; Witch | Linda Mugleston | Understudy/Swing |
+| Baker; Cinderella's Father | Trent Armand Kendall | Understudy/Swing |
+| Baker; Cinderella's Father; Mysterious Man; Narrator; Steward | Stephen Berger | Understudy/Swing |
+| Cinderella's Prince; Horse; Jack; Rapunzel's Prince; Steward; Wolf | Adam Brazier | Understudy/Swing |
+| Cinderella's Prince; Wolf | Christopher Sieber | Understudy/Swing |
+| Cinderella's Stepmother; Florinda; Grandmother; Lucinda; Milky White | Kristin Carbone | Understudy/Swing |
+| Cinderella; Little Red Riding Hood | Melissa Dye | Understudy/Swing |
+| Cinderella; Little Red Riding Hood; Milky White; Rapunzel | Kate Reinders | Understudy/Swing |
+| Florinda; Milky White; Rapunzel | Jennifer Malenke | Understudy/Swing |
+| Jack's Mother | Pamela Myers | Understudy/Swing |
+| Jack; Rapunzel's Prince; Wolf | Chad Kimball | Understudy/Swing |
+| Mysterious Man; Narrator | Dennis Kelly | Understudy/Swing |
+| Witch | Tracy Nicole Chapman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cinderella's Stepmother; Grandmother; Jack's Mother | Joy Franz | Replacement Performer |
+| Cinderella; Florinda; Little Red Riding Hood; Lucinda; Rapunzel | Alison Walla | Replacement Performer |
+| Rapunzel | Danielle Huben | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Dan Riddle, Mark Mitchell |
+| Associate Conductor | Annbritt duChateau, Nicholas Archer |
+| Conductor | Paul Gemignani |
+| Musical Director | Paul Gemignani |
+| Orchestrations | Jonathan Tunick |
 | assistant conductor | Dan Riddle |
 | composer | Stephen Sondheim |
 | musical director | Paul Gemignani |
@@ -835,6 +1253,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Jennifer Copaken, Lisa Shriver |
+| Assistant Director | John Maloney |
+| Center Theatre Group / Ahmanson Theatre Artistic and Producing Director | Gordon Davidson |
+| Choreographer | John Carrafa |
+| Director | James Lapine |
+| Fight Director | Rick Sordelet |
 | assistant choreographer | Lisa Shriver |
 | assistant director | John Maloney |
 | choreographer | John Carrafa |
@@ -845,6 +1269,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amanda Whidden, Chris Peterson |
+| Assistant Hair Designer | Charles G LaPointe |
+| Assistant Lighting Designer | Yael Lubetzky |
+| Assistant Projection Designer | Randolph S Briggs |
+| Assistant Sound Designer | Fitz Patton |
+| Associate Costume Designer | Devon Painter, Michael Sharpe |
+| Associate Lighting Designer | Jason Lyons |
+| Associate Sound Designer | Simon Matthews |
+| Costume Design | Susan Hilferty |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Brian MacDevitt |
+| Projection Design | Elaine J McCarthy |
+| Scenic Design | Douglas W Schmidt |
+| Scenic Design Assistant | Chad Owens, Craig Edelblut, Robert Jay Braun |
+| Sound Design | Dan Moses Schreier |
 | assistant costume designer | Amanda Whidden |
 | assistant lighting designer | Yael Lubetzky |
 | assistant projection designer | Randolph S Briggs |
@@ -865,6 +1304,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Matthew Aibel |
+| Associate Producer | Lauren Mitchell |
+| Casting | Jim Carnahan |
+| Company Manager | Kimberly Kelley |
+| Executive Producer | Dodger Management Group |
+| General Manager | Robert C Strickstein, Sally Campbell Morse |
+| Marketing | Dodger Marketing |
+| Marketing Consultant | Margery Singer |
+| Press Associate | Amy Jacobs, Juliana Hannett, Susanne Tighe |
+| Press Representative | Aperture Public Relations |
+| Producer | Joop Van+Den+Ende, Stage Holding, The+Dodgers, TheatreDreams, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Matthew Aibel |
 | associate producer | Lauren Mitchell |
@@ -882,6 +1333,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Scott Taylor Rollison |
+| Stage Manager | David Hyslop, Lisa Dawn Cave |
 | assistant stage manager | Scott Taylor Rollison |
 | stage manager | Lisa Dawn Cave |
 
@@ -889,6 +1342,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | John Beal |
+| Bassoon | John Campo |
+| Cello | Deborah Assael Migliore |
+| Clarinet | Amy Zoloto |
+| Flute | Les Scott |
+| French Horn 1 | Ronald Sell |
+| French Horn 2 | Nancy Billmann |
+| Keyboard 1 | Annbritt duChateau |
+| Keyboard 2 | Dan Riddle, Mark Mitchell |
+| Percussion | Paul Pizzuti |
+| Trumpet | Dominic Derasse |
+| Viola 1 | Richard Brice |
+| Viola 2 | Shelley Holland Moritz |
+| Violin 1 | Marilyn Reynolds |
+| Violin 2 | Mineko Yajima |
 | bass | John Beal |
 | bassoon | John Campo |
 | cello | Deborah Assael Migliore |
@@ -906,6 +1374,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | James Lapine |
+| Concertmistress | Marilyn Reynolds |
+| Dance Captain | Jennifer Malenke |
+| Illusion Design | Jim Steinmeyer |
+| Initially Presented at | Center Theatre Group |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Contractor | Ronald Sell |
+| Music Copying | Emily Grishman Music Preparation |
+| Photographer | Joan Marcus |
+| Production Supervisor | Beverley Randolph |
+| Special Effects | Gregory Meeh |
+| Special Effects Assistant | Patrick Boyd, Vivien Leone |
+| Technical Supervisor | Tech Production Services, Inc. |
 | automated lighting programmer | David Arch |
 | bookwriter | James Lapine |
 | concert mistress | Marilyn Reynolds |
@@ -967,12 +1449,9 @@ The Witch discovers the Prince's visits to Rapunzel and demands she stay shelter
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-11-29"
-  closing: null
+  closing: "1938-12-03"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1938-11-29"
-      end: null
+      end: "1938-12-03"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Priest"
+      performer: "Albert G Andrews"
+      person_id: "2083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gendarme"
+      performer: "Charles Atkin"
+      person_id: "99413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antoine"
+      performer: "Lawrence Bolton"
+      person_id: "65253"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +185,16 @@ people:
       role: "director (staging)"
       name: "Jacques Deval"
       person_id: "51016"
+    - department: "direction"
+      role: "Staging"
+      name: "Jacques Deval"
+      person_id: "51016"
     - department: "design"
       role: "scenic designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
@@ -175,6 +204,12 @@ people:
     - role: "producer (in association with)"
       name: "Richard Meyers"
       person_id: "92984"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
+      name: "Dennis King"
+      person_id: "23046"
   crew: []
   orchestra: []
   replacements: []
@@ -211,7 +246,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -241,12 +275,13 @@ sources:
 | --- | --- |
 | Opened | 1938-11-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-12-03 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -257,18 +292,21 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Antoine | Larry Bolton |
+| Antoine | Lawrence Bolton |
 | Colonel Mitthaufer | Boyd Davis |
 | Conrad Von Ritterbach | Arnold Korff |
 | Dora Bennett | Edna Holland |
 | Elsa Von Ritterbach | Esther Mitchell |
 | Eric Rumpau | Philip Merivale |
 | Gendarme | Charles Atkins |
+| Gendarme | Charles Atkin |
 | Julia | Elizabeth Heckscher |
 | Karen Von Singall | Doris Nolan |
 | Louise | Murial Williams |
 | Minna Rumpau | Viola Roache |
 | Performer | Arthur Lithgow |
 | Priest | A G Andrews |
+| Priest | Albert G Andrews |
 | Renie | Joan Tetzel |
 | Reprecht Eisenkranz | Dennis Hoey |
 | Robert | Jack Merivale |
@@ -281,6 +319,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -289,18 +331,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jacques Deval |
 | director (staging) | Jacques Deval |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dennis King, Richard Aldrich |
 | producer | Dennis King |
 | producer (in association with) | Richard Meyers |
 
@@ -316,6 +361,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Cedric Hardwicke, Richard Meyers |
+| Writer | Jacques Deval |
 | playwright | Jacques Deval |
 
 ## Box Office
@@ -336,7 +383,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

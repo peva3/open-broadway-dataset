@@ -13,7 +13,7 @@ dates:
   opening: "1965-10-14"
   closing: "1965-11-06"
 counts:
-  previews: null
+  previews: 2
   performances: 28
   intermissions: 1
 runtime_minutes: null
@@ -49,8 +49,20 @@ people:
       role: "musical director"
       name: "Henri Byrs"
       person_id: "45895"
+    - department: "music"
+      role: "Musical Director"
+      name: "Henri Byrs"
+      person_id: "45895"
     - department: "design"
       role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -60,8 +72,17 @@ people:
     - role: "producer"
       name: "Norman Twain"
       person_id: "85512"
+    - role: "Producer"
+      name: "Norman Twain"
+      person_id: "85512"
+    - role: "Producer"
+      name: "Sid Bernstein"
+      person_id: "pbp-sidbernstein"
   crew:
     - role: "stage manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
   orchestra: []
@@ -127,6 +148,7 @@ sources:
 | --- | --- |
 | Opened | 1965-10-14 |
 | Previewed from | — |
+| Previews | 2 |
 | Closed | 1965-11-06 |
 | Performances | 28 |
 | Intermissions | 1 |
@@ -150,10 +172,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Henri Byrs |
 | composer | Charles Aznavour |
 | musical director | Henri Byrs |
 
@@ -165,12 +192,19 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Virginia Snow |
+| General Manager | Sherman Gross |
+| Press Representative | Carl Samrock, Jeannie Gibson Merrick, Max Eisen |
+| Producer | Norman Twain, Sid Bernstein |
 | advertising | Ingram Ash |
 | company manager | Virginia Snow |
 | general manager | Sherman Gross |
@@ -182,6 +216,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Martin Gold |
 | stage manager | Martin Gold |
 
 ## Orchestra
@@ -190,7 +225,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Charles Aznavour |
+| Produced in association with | Henri Goldgran |
+| Writer | Charles Aznavour |
 
 ## Box Office
 

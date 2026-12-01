@@ -13,8 +13,8 @@ dates:
   opening: "2018-09-25"
   closing: "2018-11-18"
 counts:
-  previews: null
-  performances: 0
+  previews: 26
+  performances: 63
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -128,7 +128,51 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Louis; Ensemble"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "François; Worker"
+      performer: "Triney Sandoval"
+      person_id: "106173"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Edmond Rostand; Maurice"
+      performer: "Matthew Amendt"
+      person_id: "76655"
+      covers: null
+      start: null
+      end: null
+    - character: "Constant Coquelin"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Lysette; Rosamond"
+      performer: "Jenelle Chu"
+      person_id: "54404"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah Bernhardt"
+      performer: "Kate Levy"
+      person_id: "62072"
+      covers: null
+      start: null
+      end: null
+    - character: "Alphonse Mucha; Raoul; François"
+      performer: "Chris Thorn"
+      person_id: "17777"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -144,6 +188,38 @@ people:
       role: "producer (artistic director/ceo, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Moritz von Stuelpnagel"
+      person_id: "81827"
+    - department: "direction"
+      role: "Director of Marketing, Roundabout Theatre Company"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Adams Associate Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Christopher Nave"
+      person_id: "pbp-christophernave"
+    - department: "direction"
+      role: "Director of New Play Development, Roundabout Theatre Company"
+      name: "Jill Rafson"
+      person_id: "pbp-jillrafson"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Artistic Director/CEO, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "set designer"
       name: "Beowulf Boritt"
@@ -160,6 +236,46 @@ people:
       role: "costume designer"
       name: "Toni Leslie James"
       person_id: "105802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Bradley King"
+      person_id: "12615"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Matthew B. Armentrout"
+      person_id: "pbp-matthewbarmentrout"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jared Rutherford"
+      person_id: "pbp-jaredrutherford"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michael Magaraci"
+      person_id: "pbp-michaelmagaraci"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Sun Hee Kil"
+      person_id: "pbp-sunheekil"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Brad Ward"
+      person_id: "pbp-bradward"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -170,9 +286,22 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
-  crew: []
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Assistant Stage Manager"
+      name: "Jereme Kyle Lewis"
+      person_id: "pbp-jeremekylelewis"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephen Barker Turner"
+      person_id: "pbp-stephenbarkerturner"
+      character: "Constant Coquelin; Louis"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-09-02"
@@ -292,12 +421,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -327,8 +453,9 @@ sources:
 | --- | --- |
 | Opened | 2018-09-25 |
 | Previewed from | 2018-08-31 |
+| Previews | 26 |
 | Closed | 2018-11-18 |
-| Performances | unknown |
+| Performances | 63 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -350,7 +477,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Kate Levy |
 | Ensemble | Matthew Amendt |
 | Francois | Triney Sandoval |
+| François; Worker | Triney Sandoval |
 | Louis | Paxton Whitehead |
+| Louis; Ensemble | Tony Carlin |
 | Lysette | Brittany Bradford |
 | Maurice | Nick Westrate |
 | Raoul | Aaron Costa Ganis |
@@ -361,7 +490,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alphonse Mucha; Raoul; François | Chris Thorn | Understudy/Swing |
+| Constant Coquelin | Tony Carlin | Understudy/Swing |
+| Edmond Rostand; Maurice | Matthew Amendt | Understudy/Swing |
+| Lysette; Rosamond | Jenelle Chu | Understudy/Swing |
+| Sarah Bernhardt | Kate Levy | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Constant Coquelin; Louis | Stephen Barker Turner | Replacement Performer |
 
 ## Music
 
@@ -371,6 +512,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Artistic Director/CEO, Roundabout Theatre Company | Todd Haimes |
+| Director | Moritz von Stuelpnagel |
+| Director of Development, Roundabout Theatre Company | Christopher Nave |
+| Director of Marketing, Roundabout Theatre Company | Elizabeth Kandel |
+| Director of New Play Development, Roundabout Theatre Company | Jill Rafson |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
 | director | Moritz von Stuelpnagel |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -379,6 +528,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Jared Rutherford |
+| Associate Costume Designer | Michael Magaraci |
+| Associate Lighting Designer | Nick Solyom |
+| Associate Set Designer | Alexis Distler |
+| Associate Sound Designer | Brad Ward, Sun Hee Kil |
+| Costume Design | Toni Leslie James |
+| Hair & Wig Design | Matthew B. Armentrout |
+| Lighting Design | Bradley King |
+| Original Music and Sound Design | Fitz Patton |
 | costume designer | Toni Leslie James |
 | lighting designer | Bradley King |
 | original music and sound design | Fitz Patton |
@@ -388,6 +546,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner |
+| Company Manager | Lee Poulin |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Producer | Roundabout Theatre Company |
 | general manager | Denise Cooper |
 | producer | Roundabout Theatre Company |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
@@ -395,7 +562,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jereme Kyle Lewis |
+| Production Stage Manager | James FitzSimmons |
 
 ## Orchestra
 
@@ -405,6 +575,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Prop Supervisor | John Estep |
+| Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
+| Dialect Consultant | Stephen Gabis |
+| Fight Consultant | Robert Westley |
+| Playwright | Theresa Rebeck |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Kathy FabianPropstar |
+| Set Design | Beowulf Boritt |
 | playwright | Theresa Rebeck |
 
 ## Box Office
@@ -445,14 +624,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

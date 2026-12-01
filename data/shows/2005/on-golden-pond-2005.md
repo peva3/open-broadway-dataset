@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-03-22"
   opening: "2005-04-07"
   closing: "2005-06-26"
 counts:
-  previews: null
+  previews: 19
   performances: 93
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "2005-04-07"
       end: "2005-06-26"
@@ -107,7 +107,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Norman Thayer, Jr."
+      performer: "Charles Turner"
+      person_id: "17067"
+      covers: null
+      start: null
+      end: null
+    - character: "Ethel Thayer"
+      performer: "Petronia Paley"
+      person_id: "89508"
+      covers: null
+      start: null
+      end: null
+    - character: "Chelsea Thayer Wayne"
+      performer: "Opal Alladin"
+      person_id: "86086"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Ray; Charlie Martin"
+      performer: "Cornell Womack"
+      person_id: "19835"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Ray"
+      performer: "Rydell Rollins"
+      person_id: "97576"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -123,6 +153,10 @@ people:
       role: "assistant to the director"
       name: "Tyler Marchant"
       person_id: "106347"
+    - department: "direction"
+      role: "Director"
+      name: "Leonard Foglia"
+      person_id: "66372"
     - department: "design"
       role: "lighting designer"
       name: "Brian Nason"
@@ -155,6 +189,42 @@ people:
       role: "website designer"
       name: "Situation Marketing"
       person_id: "100363"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Randall Parsons"
+      person_id: "91301"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "John Burkland"
+      person_id: "56997"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jeremy Lee"
+      person_id: "54741"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Phillip Peglow"
+      person_id: "89928"
   producers:
     - role: "associate producer"
       name: "Andy Sawyer"
@@ -162,11 +232,35 @@ people:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Arlene Scanlan"
+      person_id: "pbp-arlenescanlan"
+    - role: "Producer"
+      name: "Jeffrey Finn"
+      person_id: "54293"
+    - role: "Associate Producer"
+      name: "Magnesium.com , Inc"
+      person_id: "pbp-magnesiumcominc"
+    - role: "Associate Producer"
+      name: "Neal Edelsen"
+      person_id: "pbp-nealedelsen"
+    - role: "Associate Producer"
+      name: "Andy Sawyer"
+      person_id: "4901"
   crew:
     - role: "production stage manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
     - role: "stage manager"
+      name: "Marti McIntosh"
+      person_id: "75194"
+    - role: "Production Stage Manager"
+      name: "Kelley Kirkpatrick"
+      person_id: "63048"
+    - role: "Stage Manager"
       name: "Marti McIntosh"
       person_id: "75194"
   orchestra: []
@@ -299,11 +393,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -330,7 +421,7 @@ sources:
 
 # On Golden Pond
 
-*Revival play · opened 07 April 2005 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 07 April 2005 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -342,12 +433,13 @@ The play was adapted into the 1981 award-winning film of the same name starring 
 | Field | Value |
 | --- | --- |
 | Opened | 2005-04-07 |
-| Previewed from | — |
+| Previewed from | 2005-03-22 |
+| Previews | 19 |
 | Closed | 2005-06-26 |
 | Performances | 93 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -374,7 +466,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bill Ray; Charlie Martin | Cornell Womack | Understudy/Swing |
+| Billy Ray | Rydell Rollins | Understudy/Swing |
+| Chelsea Thayer Wayne | Opal Alladin | Understudy/Swing |
+| Ethel Thayer | Petronia Paley | Understudy/Swing |
+| Norman Thayer, Jr. | Charles Turner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -386,6 +488,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leonard Foglia |
 | assistant to the director | Tyler Marchant |
 | director | Leonard Foglia |
 
@@ -393,6 +496,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | MaryAnn D Smith |
+| Assistant Lighting Design | John Burkland |
+| Assistant Scenic Design | Randall Parsons |
+| Assistant Sound Design | Jeremy Lee, Phillip Peglow |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Brian Nason |
+| Scenic Design | Ray Klausen |
+| Sound Design | Dan Moses Schreier |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | John Burkland |
 | assistant scenic designer | Randall Parsons |
@@ -406,6 +517,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Andy Sawyer, Magnesium.com , Inc, Neal Edelsen |
+| Casting | Amy Schecter, Paul Hardt, Stuart Howard |
+| Company Manager | Julie Crosby |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | The Publicity Office |
+| Marketing | TMG - The Marketing Group |
+| Producer | Arlene Scanlan, Jeffrey Finn, Stuart Thompson |
 | advertising | Inc. Spotco |
 | associate producer | Andy Sawyer |
 | casting | Amy Schecter |
@@ -418,6 +537,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kelley Kirkpatrick |
+| Stage Manager | Marti McIntosh |
 | production stage manager | Kelley Kirkpatrick |
 | stage manager | Marti McIntosh |
 
@@ -429,6 +550,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Kate Wilson |
+| Original Music | Dan Moses Schreier |
+| Photographer | Joan Marcus, Scott Suchman |
+| Playwright | Ernest Thompson |
+| Technical Supervisor | Christopher C Smith, Full Stage Productions, LLC |
 | assistant (to stuart thompson) | Caroline Prugh |
 | dialect coach | Kate Maré |
 | playwright | Ernest Thompson |
@@ -487,13 +613,9 @@ Norman and Ethel are packing to leave for the winter. Chelsea calls, and they ag
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

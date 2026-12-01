@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-02-14"
   opening: "1966-02-26"
   closing: "1966-02-26"
 counts:
-  previews: null
+  previews: 13
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -51,7 +51,54 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "David"
+      performer: "Frank Converse"
+      person_id: "35322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elaine"
+      performer: "Salome Jens"
+      person_id: "98009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther"
+      performer: "Louise Shaffer"
+      person_id: "69620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan"
+      performer: "Marya Zimmet"
+      person_id: "pbp-maryazimmet"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan [Alternate, Matinees]"
+      performer: "Elissa Leeds"
+      person_id: "pbp-elissaleeds"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "David"
+      performer: "Sam Waterston"
+      person_id: "98226"
+      covers: null
+      start: null
+      end: null
+    - character: "Elaine"
+      performer: "Nina Wilcox"
+      person_id: "84995"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -59,6 +106,10 @@ people:
       role: "director"
       name: "\"i\" John Berry"
       person_id: "56898"
+    - department: "direction"
+      role: "Director"
+      name: "John Berry"
+      person_id: "pbp-johnberry"
     - department: "design"
       role: "scenic designer"
       name: "Lloyd Burlingame"
@@ -67,14 +118,38 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
   producers:
     - role: "producer"
+      name: "Bruce Lansbury"
+      person_id: "13203"
+    - role: "Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "Producer"
       name: "Bruce Lansbury"
       person_id: "13203"
   crew:
     - role: "production stage manager"
       name: "Gigi Cascio"
       person_id: "40430"
+    - role: "Production Stage Manager"
+      name: "Gigi Cascio"
+      person_id: "40430"
+    - role: "Stage Manager"
+      name: "Sam Waterston"
+      person_id: "98226"
   orchestra: []
   replacements: []
 box_office:
@@ -106,12 +181,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -137,7 +209,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1966-02-26 |
-| Previewed from | — |
+| Previewed from | 1966-02-14 |
+| Previews | 13 |
 | Closed | 1966-02-26 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -153,15 +226,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| David | Frank Converse |
+| Elaine | Salome Jens |
+| Esther | Louise Shaffer |
 | Performer | Frank Converse |
 | Performer | Louise Shaffer |
 | Performer | Salome Jens |
+| Susan | Marya Zimmet |
+| Susan [Alternate, Matinees] | Elissa Leeds |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| David | Sam Waterston | Understudy/Swing |
+| Elaine | Nina Wilcox | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -171,12 +256,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Berry |
 | director | "i" John Berry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Lloyd Burlingame |
+| Scenic Design | Lloyd Burlingame |
 | costume designer | Theoni V Aldredge |
 | scenic designer | Lloyd Burlingame |
 
@@ -184,6 +273,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | M. Weinberg |
+| General Manager | Joseph Beruh |
+| Press Representative | Jeannie Gibson Merrick, Max Eisen, Robert Larkin |
+| Producer | Bruce Lansbury, Edgar Lansbury |
 | press representative | Max Eisen |
 | producer | Bruce Lansbury |
 
@@ -191,6 +284,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gigi Cascio |
+| Stage Manager | Sam Waterston |
 | production stage manager | Gigi Cascio |
 
 ## Orchestra
@@ -201,6 +296,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Oliver Hailey |
 | playwright | Oliver Hailey |
 
 ## Box Office
@@ -221,8 +317,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -230,7 +324,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

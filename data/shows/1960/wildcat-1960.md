@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1960-12-14"
   opening: "1960-12-16"
   closing: "1961-06-03"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1960-12-16"
+      end: "1961-06-03"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1960-12-16"
-        end: "1961-06-03"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -289,6 +289,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Barney; Singer"
+      performer: "Ken Ayers"
+      person_id: "63134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miguel"
+      performer: "HF Green"
+      person_id: "42789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ronald S Lee"
+      person_id: "95807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corky"
+      performer: "William Linton"
+      person_id: "111081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blonde; Dancer"
+      performer: "Wendy Nickerson"
+      person_id: "109702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Postman"
+      performer: "Bill Richards"
+      person_id: "11253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luke; Singer"
+      performer: "Anthony Saverino"
+      person_id: "6260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Inez"
+      performer: "Marsha Wagner"
+      person_id: "74961"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -301,8 +357,32 @@ people:
       role: "composer"
       name: "Cy Coleman"
       person_id: "20159"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Dance and Vocal Arrangements"
+      name: "John Morris"
+      person_id: "58197"
     - department: "direction"
       role: "choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Choreographer"
       name: "Michael Kidd"
       person_id: "78848"
     - department: "design"
@@ -321,10 +401,32 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "N Richard Nash"
       person_id: "83265"
+    - role: "Producer"
+      name: "N Richard Nash"
+      person_id: "83265"
+    - role: "Producer"
+      name: "Michael Kidd"
+      person_id: "78848"
   crew:
     - role: "stage manager"
       name: "Arthur Rubin"
@@ -332,6 +434,12 @@ people:
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Production Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+    - role: "Stage Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
   orchestra: []
   replacements: []
 box_office:
@@ -363,19 +471,16 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -393,7 +498,7 @@ sources:
 
 # Wildcat
 
-*Original musical · opened 16 December 1960 at the Erlanger Theatre, Philadelphia*
+*Original musical · opened 16 December 1960 at the Alvin Theatre, New York*
 
 ## Summary
 
@@ -407,29 +512,29 @@ An original cast album was issued by RCA Victor.
 | Field | Value |
 | --- | --- |
 | Opened | 1960-12-16 |
-| Previewed from | — |
+| Previewed from | 1960-12-14 |
+| Previews | unknown |
 | Closed | 1961-06-03 |
 | Performances | 171 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1960-12-16 | 1961-06-03 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Barney | Ken Ayers |
+| Barney; Singer | Ken Ayers |
 | Blonde | Wendy Nickerson |
+| Blonde; Dancer | Wendy Nickerson |
 | Cisco | Al Lanti |
+| Corky | William Linton |
 | Corky | Bill Linton |
 | Countess Emily O'Brien | Edith King |
 | Dancer | Valerie Harper |
@@ -444,13 +549,18 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Penny Ann Green |
 | Dancer | Robert Bakanic |
 | Dancer | Ronald Lee |
+| Dancer | Ronald S Lee |
+| Dancer; Inez | Marsha Wagner |
+| Dancer; Postman | Bill Richards |
 | Hank | Clifford David |
 | Inez | Marsha Wagner |
 | Jane Jackson | Paula Stewart |
 | Joe Dynamite | Keith Andes |
 | Luke | Anthony Saverino |
+| Luke; Singer | Anthony Saverino |
 | Matt | Charles Braswell |
 | Miguel | H F Green |
+| Miguel | HF Green |
 | Oney | Swen Swenson |
 | Sandy | Ray Mason |
 | Sheriff Sam Gore | Howard Fischer |
@@ -471,10 +581,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance and Vocal Arrangements | John Morris |
+| Music Orchestrations | Robert Ginzler, Sid Ramin |
+| Musical Director | John Morris |
 | composer | Cy Coleman |
 | lyricist | Carolyn Leigh |
 
@@ -482,12 +599,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Kidd |
+| Director | Michael Kidd |
 | choreographer | Michael Kidd |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Hair Design | Ronald Demann |
+| Lighting Design | Charles Elson |
+| Scenic Design | Peter Larkin |
 | costume designer | Alvin Colt |
 | hair designer | Ronald De Mann |
 | lighting designer | Charles Elson |
@@ -497,6 +620,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ira Bernstein |
+| General Manager | Joseph Harris |
+| Press Representative | Harvey B Sabinson |
+| Producer | Michael Kidd, N Richard Nash |
 | company manager | Ira Bernstein |
 | general manager | Joseph Harris |
 | press representative | Harvey B Sabinson |
@@ -506,6 +633,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Terence J. Little |
+| Stage Manager | Arthur Rubin |
 | production stage manager | Terence Little |
 | stage manager | Arthur Rubin |
 
@@ -517,6 +646,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | N Richard Nash |
+| Lyrics | Carolyn Leigh |
+| Music | Cy Coleman |
+| Music Arrangements | Robert Ginzler, Sid Ramin |
 | bookwriter | N Richard Nash |
 | music arrangements | Sid Ramin |
 
@@ -538,17 +671,15 @@ Wildcat "Wildy" Jackson arrives in 1912 in Centavo City with dreams of striking 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

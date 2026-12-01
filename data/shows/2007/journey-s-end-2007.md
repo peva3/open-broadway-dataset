@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-02-08"
   opening: "2007-02-22"
   closing: "2007-06-10"
 counts:
-  previews: null
+  previews: 15
   performances: 125
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,72 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lieutenant Osborne"
+      performer: "Boyd Gaines"
+      person_id: "12539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lieutenant Raleigh"
+      performer: "Stark Sands"
+      person_id: "100994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lieutenant Trotter"
+      performer: "John Ahlin"
+      person_id: "56746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lieutenant Hibbert"
+      performer: "Justin Blanchard"
+      person_id: "61557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Hardy; Sergeant Major"
+      performer: "John Curless"
+      person_id: "57198"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Captain Stanhope; German Soldier; Lance Corporal Broughton"
+      performer: "John Behlmann"
+      person_id: "56881"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant Osborne"
+      performer: "Richard Poe"
+      person_id: "93046"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel; Private Mason"
+      performer: "John Curless"
+      person_id: "57198"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Lieutenant Hibbert; 2nd Lieutenant Raleigh; Private Albert Brown; Private Broughton"
+      performer: "Kieran Campion"
+      person_id: "63758"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Lieutenant Trotter; Captain Hardy; Sergeant Major"
+      performer: "Nick Berg Barnes"
+      person_id: "84642"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -123,6 +188,14 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "David Grindley"
+      person_id: "21797"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "sound designer"
       name: "Gregory Clarke"
@@ -135,15 +208,58 @@ people:
       role: "scenic designer"
       name: "Jonathan Fensom"
       person_id: "59128"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Taylor"
+      person_id: "53201"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gregory Clarke"
+      person_id: "41954"
   producers:
     - role: "producer"
       name: "Bill Rollnick"
       person_id: "11256"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Bill Rollnick"
+      person_id: "11256"
+    - role: "Producer"
+      name: "James D'Orta"
+      person_id: "pbp-jamesdorta"
+    - role: "Producer"
+      name: "Philip Geier"
+      person_id: "pbp-philipgeier"
+    - role: "Original U.K. Producer"
+      name: "Phil Cameron"
+      person_id: "pbp-philcameron"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "stage manager"
+      name: "David Sugarman"
+      person_id: "22327"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
   orchestra: []
@@ -356,11 +472,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -399,7 +512,8 @@ The play was first performed at the Apollo Theatre in London by the Incorporated
 | Field | Value |
 | --- | --- |
 | Opened | 2007-02-22 |
-| Previewed from | — |
+| Previewed from | 2007-02-08 |
+| Previews | 15 |
 | Closed | 2007-06-10 |
 | Performances | 125 |
 | Intermissions | 0 |
@@ -418,11 +532,16 @@ No pre-Broadway engagement recorded.
 | 2nd Lieut. Hibbert | Justin Blanchard |
 | 2nd Lieut. Raleigh | Stark Sands |
 | 2nd Lieut. Trotter | John Ahlin |
+| 2nd Lieutenant Hibbert | Justin Blanchard |
+| 2nd Lieutenant Raleigh | Stark Sands |
+| 2nd Lieutenant Trotter | John Ahlin |
+| Captain Hardy; Sergeant Major | John Curless |
 | Captain Stanhope | Hugh Dancy |
 | Colonel | Richard Poe |
 | German Soldier | Kieran Campion |
 | Lance Corporal Broughton | Nick Berg Barnes |
 | Lieut. Osborne | Boyd Gaines |
+| Lieutenant Osborne | Boyd Gaines |
 | Private Albert Brown | John Behlmann |
 | Private Mason | Jefferson Mays |
 | Sergeant Major | John Curless |
@@ -431,7 +550,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 2nd Lieutenant Hibbert; 2nd Lieutenant Raleigh; Private Albert Brown; Private Broughton | Kieran Campion | Understudy/Swing |
+| 2nd Lieutenant Trotter; Captain Hardy; Sergeant Major | Nick Berg Barnes | Understudy/Swing |
+| Captain Stanhope; German Soldier; Lance Corporal Broughton | John Behlmann | Understudy/Swing |
+| Colonel; Private Mason | John Curless | Understudy/Swing |
+| Lieutenant Osborne | Richard Poe | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -441,6 +570,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Grindley |
+| Fight Director | Thomas Schall |
 | casting director | Jack Bowdan |
 | director | David Grindley |
 | fight director | Thomas Schall |
@@ -449,6 +580,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jonathan Fensom |
+| Lighting Design | Jason Taylor |
+| Scenic Design | Jonathan Fensom |
+| Sound Design | Gregory Clarke |
 | lighting designer | Jason Taylor |
 | scenic designer | Jonathan Fensom |
 | sound designer | Gregory Clarke |
@@ -457,6 +592,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Jack Bowdan, Jay Binder |
+| Company Manager | Penelope Daulton |
+| General Manager | Alan Wasser Associates, Allan Williams |
+| General Press Representative | Glenna Freedman, Pete Sanders, The Pete Sanders Group |
+| Marketing | HHC Marketing |
+| Original U.K. Producer | Phil Cameron |
+| Producer | Bill Rollnick, Bob Boyett, James D'Orta, Ostar Productions, Philip Geier, Stephanie P McClelland |
 | company manager | Penelope Daulton |
 | general manager | Allan Williams |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -466,6 +609,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | David Sugarman |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
 
@@ -477,6 +622,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Majella Hurley |
+| Fight Captain | John Behlmann |
+| Originally Produced in London | Background Productions |
+| Playwright | R C Sherriff |
+| Production Photographer | Paul Kolnik |
+| Production Staff | Actors' Equity Association |
+| Technical Supervisor | Larry Morley |
+| U.K. Technical Supervisor | The Production Desk, Ltd. |
 | dialect coach | Majella Hurley |
 | fight captain | John Behlmann |
 | logo and artwork design | Frank Verlizzo |
@@ -543,13 +696,9 @@ Tuesday, 19 March 1918: afternoon. In a meeting with the Sergeant Major it is an
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

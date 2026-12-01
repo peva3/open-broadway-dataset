@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-04-15"
-  closing: null
+  closing: "1930-06-01"
 counts:
   previews: null
   performances: 71
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1930-04-15"
-      end: null
+      end: "1930-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Madame Delange"
+      performer: "Vera Hurst"
+      person_id: "106874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Chaimberlain"
+      performer: "Ethel Remey"
+      person_id: "32172"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,10 +164,17 @@ people:
       role: "director (staging)"
       name: "Jo Graham"
       person_id: "55758"
+    - department: "direction"
+      role: "Staging"
+      name: "Jo Graham"
+      person_id: "55758"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lohmuller and Emery, Inc."
+      person_id: "pbp-lohmullerandemeryinc"
   crew: []
   orchestra: []
   replacements: []
@@ -190,7 +211,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -212,7 +232,7 @@ sources:
 
 # Virtue's Bed
 
-*Original play · opened 15 April 1930 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 15 April 1930 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -220,12 +240,13 @@ sources:
 | --- | --- |
 | Opened | 1930-04-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-06-01 |
 | Performances | 71 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -235,6 +256,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alice Chaimberlain | Ethel Remey |
 | Alice Chamberlain | Ethel Remey |
 | Casey | Doris Covert |
 | Donald Chamberlain | Albert Hayes |
@@ -245,6 +267,7 @@ No pre-Broadway engagement recorded.
 | Lucia | Dorothy Diane |
 | Madame Clara Northrup | Camilla Crume |
 | Madame Delange | Vera G Hurst |
+| Madame Delange | Vera Hurst |
 | Major Harry Austin | Robert Strange |
 | May | Audree Workman |
 | Sir Eric Ramsey | J Kerby Hawkes |
@@ -258,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -266,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jo Graham |
 | director (staging) | Jo Graham |
 
 ## Design
@@ -276,6 +304,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lohmuller and Emery, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -290,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Courtenay Savage |
 | playwright | Courtenay Savage |
 
 ## Box Office
@@ -310,7 +340,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

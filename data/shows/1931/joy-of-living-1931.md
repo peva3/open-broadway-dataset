@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-04-06"
-  closing: null
+  closing: "1931-04-18"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1931-04-06"
-      end: null
+      end: "1931-04-18"
       note: null
   pre_broadway:
     flagged: false
@@ -66,8 +66,18 @@ people:
       role: "director"
       name: "Harry Butler"
       person_id: "43810"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Butler"
+      person_id: "43810"
   producers:
     - role: "producer"
+      name: "G Fred Womrath"
+      person_id: "37304"
+    - role: "Producer"
+      name: "George W Lederer"
+      person_id: "39552"
+    - role: "Producer"
       name: "G Fred Womrath"
       person_id: "37304"
   crew: []
@@ -105,7 +115,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -143,12 +152,13 @@ Joy of Living is a 1938 American musical comedy film directed by Tay Garnett and
 | --- | --- |
 | Opened | 1931-04-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-04-18 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -169,6 +179,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -177,6 +191,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harry Butler |
 | director | Harry Butler |
 
 ## Design
@@ -187,6 +202,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | G Fred Womrath, George W Lederer |
 | producer | G Fred Womrath |
 
 ## Stage Crew
@@ -201,6 +217,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hans Bachwitz, Rudolf Lothar |
 | playwright | Rudolf Lothar |
 
 ## Box Office
@@ -226,7 +243,6 @@ Maggie and Dan sail off to Paradise.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

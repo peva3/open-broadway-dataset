@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-03-03"
   opening: "1979-03-04"
   closing: "1979-03-11"
 counts:
-  previews: null
+  previews: 12
   performances: 9
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "American Reporter; German Guest; Hotel Manager; Psychiatrist; Russian Commissar; Swedish Reporter; Waiter"
+      performer: "William Newman"
+      person_id: "111236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Reporter; Corinna; Crista; Dancer; German Guest; Moira; Russian Commissar"
+      performer: "Ellen Parker"
+      person_id: "29989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; German Guest; German Pilot; Josef; Russian Commissar; S.S. Man"
+      performer: "Jean Pierre Stewart"
+      person_id: "53846"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dorothy Thompson"
+      performer: "Jacqueline Coslow"
+      person_id: "50939"
+      covers: null
+      start: null
+      end: null
+    - character: "Dancer; German Guest; German Pilot; Josef; Russian Commissar; S.S. Man"
+      performer: "Dan Hild"
+      person_id: "20662"
+      covers: null
+      start: null
+      end: null
+    - character: "Sinclair 'Hal' Lewis"
+      performer: "William Newman"
+      person_id: "111236"
+      covers: null
+      start: null
+      end: null
+    - character: "American Reporter; Hotel Manager; Psychiatrist; Swedish Reporter; Waiter"
+      performer: "Jean Pierre Stewart"
+      person_id: "53846"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "direction"
+      role: "Director"
       name: "Arvin Brown"
       person_id: "7444"
     - department: "design"
@@ -107,6 +156,26 @@ people:
       role: "lighting designer"
       name: "Ronald Wallace"
       person_id: "95820"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Cranzano"
+      person_id: "56281"
   producers:
     - role: "producer"
       name: "Bill Wilson"
@@ -114,6 +183,12 @@ people:
     - role: "producer (in association with)"
       name: "Peter Owens"
       person_id: "89369"
+    - role: "Producer"
+      name: "Mike Merrick"
+      person_id: "79616"
+    - role: "Producer"
+      name: "Bill Wilson"
+      person_id: "11323"
   crew:
     - role: "stage manager"
       name: "Dan Hild"
@@ -121,6 +196,12 @@ people:
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Stage Manager"
+      name: "Dan Hild"
+      person_id: "20662"
   orchestra: []
   replacements: []
 box_office:
@@ -152,12 +233,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -183,7 +261,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1979-03-04 |
-| Previewed from | — |
+| Previewed from | 1979-03-03 |
+| Previews | 12 |
 | Closed | 1979-03-11 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -199,7 +278,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| American Reporter; Corinna; Crista; Dancer; German Guest; Moira; Russian Commissar | Ellen Parker |
+| American Reporter; German Guest; Hotel Manager; Psychiatrist; Russian Commissar; Swedish Reporter; Waiter | William Newman |
 | Dancer | Dan Hild |
+| Dancer; German Guest; German Pilot; Josef; Russian Commissar; S.S. Man | Jean Pierre Stewart |
 | Dorothy Thompson | Jacqueline Coslow |
 | Dorothy Thompson | Lois Nettleton |
 | Hotel Manager | William Newman |
@@ -211,7 +293,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| American Reporter; Hotel Manager; Psychiatrist; Swedish Reporter; Waiter | Jean Pierre Stewart | Understudy/Swing |
+| Dancer; German Guest; German Pilot; Josef; Russian Commissar; S.S. Man | Dan Hild | Understudy/Swing |
+| Dorothy Thompson | Jacqueline Coslow | Understudy/Swing |
+| Sinclair 'Hal' Lewis | William Newman | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -221,12 +312,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arvin Brown |
 | director | Arvin Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | J Roy Helland |
+| Lighting Design | Ronald Wallace |
+| Make-Up Design | Joe Cranzano |
+| Scenic Design | David Jenkins |
 | costume designer | Ann Roth |
 | hair designer | J Roy Helland |
 | lighting designer | Ronald Wallace |
@@ -237,6 +334,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Business Manager | Peter T Kulok |
+| Casting | Deborah Brown |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Seymour Krawitz |
+| Press | Louise Weiner Ment |
+| Press Representative | Patricia Krawitz |
+| Producer | Bill Wilson, Mike Merrick |
 | advertising | Lawrence Weiner And Associates |
 | business manager | Peter T Kulok |
 | casting | Deborah Brown |
@@ -250,6 +355,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Franklin Keysar |
+| Stage Manager | Dan Hild |
 | production stage manager | Franklin Keysar |
 | stage manager | Dan Hild |
 
@@ -261,6 +368,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Tim Monich |
+| Produced in Association with | Peter Owens |
+| The Role of Dorothy Based On | Dorothy Thompson |
+| The Role of Sinclair Based On | Sinclair Lewis |
+| Writer | Sherman Yellen |
 | associate to messrs. harris and bernstein | Nancy Simmons |
 | dialect coach | Tim Monich |
 | playwright | Sherman Yellen |
@@ -284,8 +396,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -293,7 +403,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

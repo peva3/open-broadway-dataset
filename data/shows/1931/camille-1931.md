@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-01-26"
-  closing: null
+  closing: "1931-05-09"
 counts:
   previews: null
   performances: 57
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1931-01-26"
-      end: null
+      end: "1931-05-09"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marguerite Gautier"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest; Servant"
+      performer: "Richard Waring"
+      person_id: "93241"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,10 +241,17 @@ people:
       role: "director"
       name: "Constance Collier"
       person_id: "19539"
+    - department: "direction"
+      role: "Director"
+      name: "Constance Collier"
+      person_id: "19539"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -267,7 +288,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -297,12 +317,13 @@ sources:
 | --- | --- |
 | Opened | 1931-01-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-05-09 |
 | Performances | 57 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -328,9 +349,11 @@ No pre-Broadway engagement recorded.
 | Guest | Peter Railey |
 | Guest | Richard Waring |
 | Guest | Robert F Ross |
+| Guest; Servant | Richard Waring |
 | Gustave | Jacob F Ross |
 | M. Duval | Jacob Ben Ami |
 | Marguerite Gautier | Eva Le Gallienne |
+| Marguerite Gautier | Eva LeGallienne |
 | Nanine | Alma Kruger |
 | Nichette | Josephine Hutchinson |
 | Olympe | Beatrice De Neergaard |
@@ -346,6 +369,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -354,6 +381,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Constance Collier |
 | director | Constance Collier |
 
 ## Design
@@ -364,6 +392,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Civic Repertory Theatre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -378,6 +407,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alexandre Dumas, Henriette Metcalf |
 | playwright | Fils Alexandre Dumas |
 
 ## Box Office
@@ -398,7 +428,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

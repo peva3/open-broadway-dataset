@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-10-18"
   opening: "2013-11-03"
   closing: "2014-06-29"
 counts:
-  previews: null
-  performances: 0
+  previews: 18
+  performances: 273
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -233,7 +233,169 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Special Guest Star"
+      performer: "Fantasia Barrino"
+      person_id: "33469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patti LaBelle"
+      person_id: "87354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "k.d. lang"
+      person_id: "pbp-kdlang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Toni Braxton"
+      person_id: "pbp-tonibraxton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kenny \"Babyface\" Edmonds"
+      person_id: "pbp-kennybabyfaceedmonds"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vanessa Williams"
+      person_id: "106718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dulé Hill"
+      person_id: "25919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danielle Herbert"
+      person_id: "21123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Julius \"iGlide\" Chisolm"
+      person_id: "pbp-juliusiglidechisolm"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Virgil Gadson"
+      person_id: "pbp-virgilgadson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Monroe Kent"
+      person_id: "pbp-monroekent"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bryonha Marie"
+      person_id: "pbp-bryonhamarie"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; For Fantasia Barrino; For Toni Braxton; For Vanessa Williams; For k.d. lang; For Adriane Lenox; For Patti LaBelle; For “Creole Love Call"
+      performer: "Danielle Herbert"
+      person_id: "21123"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; For Dulé Hill; For Kenny \"Babyface\" Edmonds"
+      performer: "David Jennings"
+      person_id: "21888"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; For Julius \"iGlide\" Chisolm; For Virgil \"Lil' O\" Gadson; For “The Mooche Soloist"
+      performer: "Justin Prescott"
+      person_id: "61593"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; For Dormeshia Sumbry-Edwards; For “The East St. Louis Toodle-oo Best Friend"
+      performer: "Allysa Shorte"
+      person_id: "3906"
+      covers: null
+      start: null
+      end: null
+    - character: "For Fantasia Barrino; For Toni Braxton; For Vanessa Williams; For k.d. lang; For Patti LaBelle; For Adriane Lenox"
+      performer: "Bryonha Marie"
+      person_id: "pbp-bryonhamarie"
+      covers: null
+      start: null
+      end: null
+    - character: "For Virgil \"Lil' O\" Gadson; For Jared Grimes"
+      performer: "Daniel J Watts"
+      person_id: "20953"
+      covers: null
+      start: null
+      end: null
+    - character: "For Jared Grimes"
+      performer: "Phillip Attmore"
+      person_id: "89895"
+      covers: null
+      start: null
+      end: null
+    - character: "For Dulé Hill; For Kenny \"Babyface\" Edmonds"
+      performer: "T+Oliver Reid"
+      person_id: "102823"
+      covers: null
+      start: null
+      end: null
+    - character: "For Karine Plantadit"
+      performer: "Bahiyah Hibah"
+      person_id: "8076"
+      covers: null
+      start: null
+      end: null
+    - character: "For Dormeshia Sumbry-Edwards"
+      performer: "Erin N Moore"
+      person_id: "31385"
+      covers: null
+      start: null
+      end: null
+    - character: "For “Creole Love Call"
+      performer: "Rosena M Hill+Jackson"
+      person_id: "96317"
+      covers: null
+      start: null
+      end: null
+    - character: "For Jared Grimes"
+      performer: "Dormeshia Sumbry Edwards"
+      person_id: "24784"
+      covers: null
+      start: null
+      end: null
+    - character: "For Karine Plantadit"
+      performer: "Monique Smith"
+      person_id: "81680"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -249,6 +411,14 @@ people:
       role: "music director"
       name: "Jazz+At+Lincoln+Center+All Stars"
       person_id: "53398"
+    - department: "music"
+      role: "Conductor"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "James Burton III"
+      person_id: "51271"
     - department: "direction"
       role: "assistant choreographer"
       name: "Jason Sparks"
@@ -261,6 +431,30 @@ people:
       role: "director"
       name: "Warren Carlyle"
       person_id: "109480"
+    - department: "direction"
+      role: "Artistic Director, Jazz at Lincoln Center All-Stars"
+      name: "Wynton Marsalis"
+      person_id: "pbp-wyntonmarsalis"
+    - department: "direction"
+      role: "Director"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Resident Director-Choreographer"
+      name: "Sara Edwards"
+      person_id: "98621"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jason A. Sparks"
+      person_id: "pbp-jasonasparks"
+    - department: "direction"
+      role: "\"Tap Mathematician\" Choreography"
+      name: "Jared Grimes"
+      person_id: "53066"
     - department: "design"
       role: "assistant costume designer"
       name: "Aileen Abercrombie"
@@ -317,6 +511,66 @@ people:
       role: "associate lighting designer"
       name: "Ryan O'Gara"
       person_id: "97551"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Isabel Toledo"
+      person_id: "48944"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jesse Stevens"
+      person_id: "pbp-jessestevens"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Aileen Abercrombie"
+      person_id: "1445"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Brandon Baker"
+      person_id: "12644"
+    - department: "design"
+      role: "Assistant Hair/Wig Designer"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
+    - department: "design"
+      role: "Assistant to the Hair/Wig Designer"
+      name: "Gretchen Androsavich"
+      person_id: "42058"
   producers:
     - role: "producer"
       name: "Candy Spelling"
@@ -327,6 +581,66 @@ people:
     - role: "producer (in association with)"
       name: "Thomas Kirdahy"
       person_id: "104591"
+    - role: "Producer"
+      name: "Scott Sanders"
+      person_id: "99053"
+    - role: "Producer"
+      name: "Wynton Marsalis"
+      person_id: "pbp-wyntonmarsalis"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Candy Spelling"
+      person_id: "14150"
+    - role: "Producer"
+      name: "Starry Night Entertainment"
+      person_id: "pbp-starrynightentertainment"
+    - role: "Producer"
+      name: "Hal Newman"
+      person_id: "pbp-halnewman"
+    - role: "Producer"
+      name: "Allan S. Gordon"
+      person_id: "pbp-allansgordon"
+    - role: "Producer"
+      name: "Adam S. Gordon"
+      person_id: "pbp-adamsgordon"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Robert K. Kraft"
+      person_id: "pbp-robertkkraft"
+    - role: "Producer"
+      name: "Catherine Adler"
+      person_id: "pbp-catherineadler"
+    - role: "Producer"
+      name: "Frederick R. Adler"
+      person_id: "pbp-frederickradler"
+    - role: "Producer"
+      name: "Robert Appel"
+      person_id: "pbp-robertappel"
+    - role: "Producer"
+      name: "Jeffrey Bolton"
+      person_id: "pbp-jeffreybolton"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "James Fantaci"
+      person_id: "pbp-jamesfantaci"
+    - role: "Producer"
+      name: "Ted Liebowitz"
+      person_id: "pbp-tedliebowitz"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Sandy Block"
+      person_id: "98530"
+    - role: "Producer"
+      name: "Carol R Fineman"
+      person_id: "14804"
   crew:
     - role: "assistant stage manager"
       name: "Cody Renard Richard"
@@ -340,6 +654,15 @@ people:
     - role: "stage manager"
       name: "Megan Schneid"
       person_id: "77973"
+    - role: "Production Stage Manager"
+      name: "Kim Vernace"
+      person_id: "63829"
+    - role: "Stage Manager"
+      name: "Megan Schneid"
+      person_id: "77973"
+    - role: "Assistant Stage Manager"
+      name: "Cody Renard Richard"
+      person_id: "19253"
   orchestra:
     - instrument: "piano"
       performer: "Adam Birnbaum"
@@ -373,7 +696,91 @@ people:
       performer: "Wayne Goodman"
       person_id: "109599"
       chair: null
-  replacements: []
+    - instrument: "Trombone"
+      performer: "James Burton III"
+      person_id: "51271"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jennifer Vincent"
+      person_id: "54618"
+      chair: null
+    - instrument: "Drums"
+      performer: "Alvester Garnett"
+      person_id: "4080"
+      chair: null
+    - instrument: "Guitar"
+      performer: "James Chirillo"
+      person_id: "51330"
+      chair: null
+    - instrument: "Piano"
+      performer: "Adam Birnbaum"
+      person_id: "757"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Arthur Baron"
+      person_id: "6843"
+      chair: null
+    - instrument: "Trombone/Tuba"
+      performer: "Wayne Goodman"
+      person_id: "109599"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Gregory Gisbert"
+      person_id: "41971"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bruce Harris"
+      person_id: "pbp-bruceharris"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Alphonso Horne"
+      person_id: "pbp-alphonsohorne"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "James Zollar"
+      person_id: "52323"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Andrew Farber"
+      person_id: "pbp-andrewfarber"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Mark Gross"
+      person_id: "74642"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Godwin Louis"
+      person_id: "41199"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Kurt Bacher"
+      person_id: "pbp-kurtbacher"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dan Block"
+      person_id: "pbp-danblock"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Bill Easley"
+      person_id: "pbp-billeasley"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Bobby Daye"
+      person_id: "12268"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Britton Smith"
+      person_id: "13037"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Christopher Jackson"
+      person_id: "18098"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Jay Staten"
+      person_id: "pbp-jaystaten"
+      character: "Swing; For “The Mooche Soloist"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-10-20"
@@ -692,11 +1099,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -734,9 +1138,10 @@ After Midnight is a Broadway musical that premiered at the Brooks Atkinson Theat
 | Field | Value |
 | --- | --- |
 | Opened | 2013-11-03 |
-| Previewed from | — |
+| Previewed from | 2013-10-18 |
+| Previews | 18 |
 | Closed | 2014-06-29 |
-| Performances | unknown |
+| Performances | 273 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Brooks Atkinson Theatre, New York |
@@ -764,6 +1169,7 @@ No pre-Broadway engagement recorded.
 | Performer | David Jennings |
 | Performer | Desmond Richardson |
 | Performer | Dormeshia Sumbry Edwards |
+| Performer | Dulé Hill |
 | Performer | Erin N Moore |
 | Performer | Everett Bradley |
 | Performer | Fantasia Barrino |
@@ -778,18 +1184,54 @@ No pre-Broadway engagement recorded.
 | Performer | Monroe Kent III |
 | Performer | Phillip Attmore |
 | Performer | Rosena M Hill+Jackson |
+| Performer | Bryonha Marie |
+| Performer | Julius "iGlide" Chisolm |
+| Performer | Monroe Kent |
+| Performer | Virgil Gadson |
+| Special Guest Star | Fantasia Barrino |
 | The Host | Dulé Hill |
+| Unnamed role | Vanessa Williams |
+| Unnamed role | Danielle Herbert |
+| Unnamed role | Patti LaBelle |
+| Unnamed role | k.d. lang |
+| Unnamed role | Kenny "Babyface" Edmonds |
+| Unnamed role | Toni Braxton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| For Dormeshia Sumbry-Edwards | Erin N Moore | Understudy/Swing |
+| For Dulé Hill; For Kenny "Babyface" Edmonds | T+Oliver Reid | Understudy/Swing |
+| For Fantasia Barrino; For Toni Braxton; For Vanessa Williams; For k.d. lang; For Patti LaBelle; For Adriane Lenox | Bryonha Marie | Understudy/Swing |
+| For Jared Grimes | Dormeshia Sumbry Edwards | Understudy/Swing |
+| For Jared Grimes | Phillip Attmore | Understudy/Swing |
+| For Karine Plantadit | Bahiyah Hibah | Understudy/Swing |
+| For Karine Plantadit | Monique Smith | Understudy/Swing |
+| For Virgil "Lil' O" Gadson; For Jared Grimes | Daniel J Watts | Understudy/Swing |
+| For “Creole Love Call | Rosena M Hill+Jackson | Understudy/Swing |
+| Swing; For Dormeshia Sumbry-Edwards; For “The East St. Louis Toodle-oo Best Friend | Allysa Shorte | Understudy/Swing |
+| Swing; For Dulé Hill; For Kenny "Babyface" Edmonds | David Jennings | Understudy/Swing |
+| Swing; For Fantasia Barrino; For Toni Braxton; For Vanessa Williams; For k.d. lang; For Adriane Lenox; For Patti LaBelle; For “Creole Love Call | Danielle Herbert | Understudy/Swing |
+| Swing; For Julius "iGlide" Chisolm; For Virgil "Lil' O" Gadson; For “The Mooche Soloist | Justin Prescott | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Bobby Daye | Replacement Performer |
+| Performer | Britton Smith | Replacement Performer |
+| Performer | Christopher Jackson | Replacement Performer |
+| Swing; For “The Mooche Soloist | Jay Staten | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | James Burton III |
+| Conductor | Daryl Waters |
 | composer (additional music) | Harry A White |
 | conductor | Daryl Waters |
 | music director | Jazz+At+Lincoln+Center+All Stars |
@@ -798,6 +1240,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "Tap Mathematician" Choreography | Jared Grimes |
+| Artistic Director, Jazz at Lincoln Center All-Stars | Wynton Marsalis |
+| Assistant Choreographer | Jason A. Sparks |
+| Choreographer | Warren Carlyle |
+| Director | Warren Carlyle |
+| Resident Director-Choreographer | Sara Edwards |
 | assistant choreographer | Jason Sparks |
 | associate director | Sara Edwards |
 | director | Warren Carlyle |
@@ -806,6 +1254,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Aileen Abercrombie |
+| Assistant Hair/Wig Designer | Liz Printz |
+| Assistant Lighting Designer | Brandon Baker |
+| Assistant to the Hair/Wig Designer | Gretchen Androsavich |
+| Associate Costume Designer | Cathy Parrott |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Designer | Jesse Stevens, Keith Caggiano |
+| Costume Design | Isabel Toledo |
+| Hair & Wig Design | Charles G LaPointe |
+| Lighting Design | Howell Binkley |
+| Make-up Design | Cookie Jordan |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Peter Hylenski |
 | assistant costume designer | Aileen Abercrombie |
 | assistant hair and wig designer | Elizabeth Printz |
 | assistant lighting designer | Brandon Baker |
@@ -825,6 +1287,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Reeve Pierson |
+| Associate General Manager | David Roth |
+| Casting | Laura Stanczyk |
+| Company Manager | Doug Gaeta |
+| General Press Representative | DKC/O&amp;M |
+| Marketing & Press Outreach | Linda J. Stewart |
+| Press Representative | Andrew Esposito, Jaron Caldwell, Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
+| Producer | Adam S. Gordon, Allan S. Gordon, Candy Spelling, Carol R Fineman, Catherine Adler, Frederick R. Adler, Hal Newman, James Fantaci, James L Nederlander, Jeffrey Bolton, Robert Appel, Robert K. Kraft, Roy Furman, Sandy Block, Scott M. Delman, Scott Sanders, Starry Night Entertainment, Stephanie P McClelland, Ted Liebowitz, Wynton Marsalis |
 | advertising | Inc. Spotco |
 | assistant company manager | Reeve Pierson |
 | associate general manager | "ii" David Roth |
@@ -840,6 +1311,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Cody Renard Richard |
+| Production Stage Manager | Kim Vernace |
+| Stage Manager | Megan Schneid |
 | assistant stage manager | Cody Renard Richard |
 | production manager | Hudson Theatrical Associates |
 | production stage manager | Kim Vernace |
@@ -849,6 +1323,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Jennifer Vincent |
+| Drums | Alvester Garnett |
+| Guitar | James Chirillo |
+| Piano | Adam Birnbaum |
+| Trombone | Arthur Baron, James Burton III |
+| Trombone/Tuba | Wayne Goodman |
+| Trumpet | Alphonso Horne, Bruce Harris, Gregory Gisbert, James Zollar |
+| Woodwinds | Andrew Farber, Bill Easley, Dan Block, Godwin Louis, Kurt Bacher, Mark Gross |
 | bass | Jennifer Vincent |
 | drums | Alvester Garnett |
 | guitar | James Chirillo |
@@ -862,6 +1344,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Arrangements | Daryl Waters |
+| Artist in Residence | Ruben Toledo |
+| Assistant Dance Captain | Bahiyah Hibah |
+| Based on the presentation by | New York City Center Encores! |
+| Conceived by | Jack Viertel |
+| Dance Captain | Justin Prescott |
+| General Management | Bespoke Theatricals |
+| Music Coordinator | Seymour Red Press |
+| Music Copying | Emily Grishman Music Preparation |
+| Music Direction | Jazz at Lincoln Center |
+| Music Supervision | Daryl Waters |
+| Original Arrangements | Duke Ellington |
+| Produced in Association with | Marks-Moore-Turnbull Group, Ruth Hendel, Stephen Hendel, Tom Kirdahy |
+| Production Photographer | Matthew Murphy |
+| Selected text by | Langston Hughes |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | assistant dance captain | Bahiyah Hibah |
 | bookwriter (selected text by) | Langston Hughes |
 | conceiver | Jack Viertel |
@@ -915,13 +1413,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

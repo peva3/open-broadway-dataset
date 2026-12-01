@@ -9,24 +9,24 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-11-06"
   opening: "2004-11-17"
   closing: "2005-01-30"
 counts:
-  previews: null
+  previews: 12
   performances: 72
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Lyceum Theatre"
+      city: "New York"
+      start: "2004-11-17"
+      end: "2005-01-30"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Lyceum Theatre"
-        city: "London"
-        start: "2004-11-17"
-        end: "2005-01-30"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -57,9 +57,49 @@ people:
       role: "assistant sound designer"
       name: "Wallace Florel"
       person_id: "108823"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Wallace Florel"
+      person_id: "108823"
+  producers:
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Producer"
+      name: "Steven M Levy"
+      person_id: "101681"
+    - role: "Producer"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Producer"
+      name: "Tom Leonardis"
+      person_id: "105486"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Amy Nederlander"
+      person_id: "pbp-amynederlander"
   crew:
     - role: "production stage manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "Production Stage Manager"
       name: "Barclay Stiff"
       person_id: "8440"
   orchestra: []
@@ -158,19 +198,15 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -186,28 +222,25 @@ sources:
 
 # Whoopi
 
-*Original play · opened 17 November 2004 at the Lyceum Theatre, London*
+*Original play · opened 17 November 2004 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2004-11-17 |
-| Previewed from | — |
+| Previewed from | 2004-11-06 |
+| Previews | 12 |
 | Closed | 2005-01-30 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Lyceum Theatre | London | 2004-11-17 | 2005-01-30 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -221,6 +254,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -233,6 +270,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Stephen Boulmetis |
+| Assistant Sound Designer | Wallace Florel |
+| Lighting Design | Benjamin Pearcy |
+| Sound Design | Peter Fitzgerald |
 | assistant lighting designer | Stephen Boulmetis |
 | assistant sound designer | Wallace Florel |
 | lighting designer | Benjamin Pearcy |
@@ -242,6 +283,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| General Manager | Leonard Soloway, Steven M Levy |
+| General Press Representative | The Pete Sanders Group |
+| Marketing | HHC Marketing |
+| Press Representative | Bill Coyle, Glenna Freedman, Jeremy Shaffer, Pete Sanders |
+| Producer | Amy Nederlander, Eric Falkenstein, Hal Luftig, Leonard Soloway, Mike Nichols, Steven M Levy, Tom Leonardis |
 | advertising | Inc. Serino Coyne |
 | general manager | Leonard Soloway |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -250,6 +297,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Barclay Stiff |
 | production stage manager | Barclay Stiff |
 
 ## Orchestra
@@ -260,6 +308,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Joan Marcus |
+| Production Supervisor | Arthur P Siccardi |
 | playwright | Whoopi Goldberg |
 | production photographer | Joan Marcus |
 | production supervisor | Arthur Siccardi |
@@ -296,17 +346,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 

@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-04-23"
   opening: "1994-05-11"
   closing: "1998-01-25"
 counts:
@@ -233,7 +233,609 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Sean McDermott"
+      person_id: "99154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jon Secada"
+      person_id: "pbp-jonsecada"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joe Barbara"
+      person_id: "56223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Trachta"
+      person_id: "pbp-jefftrachta"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adrian Zmed"
+      person_id: "pbp-adrianzmed"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vincent Tumeo"
+      person_id: "107480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lacey Kohl"
+      person_id: "64483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sutton Foster"
+      person_id: "102288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Melissa Dye"
+      person_id: "78096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Moniz"
+      person_id: "pbp-susanmoniz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Trisha Gorman"
+      person_id: "106191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelli Severson"
+      person_id: "63063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steve Geyer"
+      person_id: "pbp-stevegeyer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lucy Lawless"
+      person_id: "pbp-lucylawless"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brooke Shields"
+      person_id: "13075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Linda Blair"
+      person_id: "pbp-lindablair"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Debby Boone"
+      person_id: "22647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maureen McCormick"
+      person_id: "pbp-maureenmccormick"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mackenzie Phillips"
+      person_id: "pbp-mackenziephillips"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jasmine Guy"
+      person_id: "pbp-jasmineguy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jody Watley"
+      person_id: "pbp-jodywatley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joely Fisher"
+      person_id: "pbp-joelyfisher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tia Riebling"
+      person_id: "104875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tracy Nelson"
+      person_id: "pbp-tracynelson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Angela Pupello"
+      person_id: "4983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sheena Easton"
+      person_id: "99608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marissa Jaret Winokur"
+      person_id: "74279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dan Woodard"
+      person_id: "pbp-danwoodard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Josefsberg"
+      person_id: "21896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Monica Lee Gradischek"
+      person_id: "pbp-monicaleegradischek"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Naimo"
+      person_id: "54575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alisa Klein"
+      person_id: "3576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brad Kane"
+      person_id: "12573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ric Ryder"
+      person_id: "92405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shannon Bailey"
+      person_id: "pbp-shannonbailey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ray Walker"
+      person_id: "91646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nick Cavarra"
+      person_id: "84650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Richter"
+      person_id: "pbp-tomrichter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leah Hocking"
+      person_id: "65494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Deirdre O'Neil"
+      person_id: "pbp-deirdreoneil"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sherie Rene Scott"
+      person_id: "99772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Amanda Watkins"
+      person_id: "4206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Youngsman"
+      person_id: "pbp-christopheryoungsman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christine Toy Johnson"
+      person_id: "17981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Melissa Papp"
+      person_id: "pbp-melissapapp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dominique Dawes"
+      person_id: "pbp-dominiquedawes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carrie Ellen Austin"
+      person_id: "15101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dody Goodman"
+      person_id: "23706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sally Struthers"
+      person_id: "97992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joanne Worley"
+      person_id: "56146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mimi Hines"
+      person_id: "pbp-mimihines"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin-Anthony"
+      person_id: "pbp-kevinanthony"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Holliday"
+      person_id: "54542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chubby Checker"
+      person_id: "pbp-chubbychecker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Gray"
+      person_id: "16370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Bond Davis"
+      person_id: "75610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Darlene Love"
+      person_id: "21297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lee Truesdale"
+      person_id: "pbp-leetruesdale"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Al Jarreau"
+      person_id: "pbp-aljarreau"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dave Konig"
+      person_id: "pbp-davekonig"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Micky Dolenz"
+      person_id: "pbp-mickydolenz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joe Piscopo"
+      person_id: "pbp-joepiscopo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Cody"
+      person_id: "54509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Straight A"
+      performer: "Clay Adkins"
+      person_id: "18889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Melissa Bell Chait"
+      person_id: "78089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dream Mooner; Ensemble; Straight A"
+      performer: "Patrick Boyd"
+      person_id: "87150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Heartbeat; Dream Mooner; Ensemble"
+      performer: "Katy Grenfell"
+      person_id: "62794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ned Hannah"
+      person_id: "84043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Heartbeat; Ensemble"
+      performer: "Janice Lorraine Holt"
+      person_id: "52992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Straight A"
+      performer: "Denis Jones"
+      person_id: "22941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Allison Metcalf"
+      person_id: "3877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "H. Hylan Scott, II"
+      person_id: "pbp-hhylanscottii"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Heartbeat; Ensemble"
+      performer: "Lorna Ventura"
+      person_id: "68703"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Miss Lynch"
+      performer: "Patti D'Beck"
+      person_id: "87343"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Brian Paul Mendoza"
+      person_id: "12975"
+      covers: null
+      start: null
+      end: null
+    - character: "Doody; Teen Angel"
+      performer: "Clay Adkins"
+      person_id: "18889"
+      covers: null
+      start: null
+      end: null
+    - character: "Patty Simcox"
+      performer: "Melissa Bell Chait"
+      person_id: "78089"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy Dumbrowski"
+      performer: "Michelle Blakely"
+      person_id: "79411"
+      covers: null
+      start: null
+      end: null
+    - character: "Roger"
+      performer: "Patrick Boyd"
+      person_id: "87150"
+      covers: null
+      start: null
+      end: null
+    - character: "Jan"
+      performer: "Katy Grenfell"
+      person_id: "62794"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Florczyk"
+      performer: "Ned Hannah"
+      person_id: "84043"
+      covers: null
+      start: null
+      end: null
+    - character: "Frenchy"
+      performer: "Janice Lorraine Holt"
+      person_id: "52992"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny Latierri"
+      performer: "Denis Jones"
+      person_id: "22941"
+      covers: null
+      start: null
+      end: null
+    - character: "Marty"
+      performer: "Allison Metcalf"
+      person_id: "3877"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Rizzo"
+      performer: "Sandra Purpuro"
+      person_id: "98507"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko; Kenickie; Vince Fontaine"
+      performer: "H. Hylan Scott, II"
+      person_id: "pbp-hhylanscottii"
+      covers: null
+      start: null
+      end: null
+    - character: "Cha-Cha Di Gregorio"
+      performer: "Lorna Ventura"
+      person_id: "68703"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -245,6 +847,34 @@ people:
       role: "orchestrator"
       name: "Steve Margoshes"
       person_id: "101546"
+    - department: "music"
+      role: "Musical Director"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
+      role: "Conductor"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Steve Marzullo"
+      person_id: "101550"
+    - department: "music"
+      role: "Musical Director"
+      name: "Vincent Fanuele"
+      person_id: "107419"
+    - department: "music"
+      role: "Conductor"
+      name: "Vincent Fanuele"
+      person_id: "107419"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "John McDaniel"
+      person_id: "58107"
     - department: "direction"
       role: "director/choreographer"
       name: "Jeff Calhoun"
@@ -255,6 +885,22 @@ people:
       person_id: "54992"
     - department: "direction"
       role: "assistant choreographer"
+      name: "Patti D'Beck"
+      person_id: "87343"
+    - department: "direction"
+      role: "Director"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Assistant Choreographer"
       name: "Patti D'Beck"
       person_id: "87343"
     - department: "design"
@@ -277,6 +923,26 @@ people:
       role: "costume designer"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -290,6 +956,18 @@ people:
     - role: "producer (in association with)"
       name: "TV Asahi"
       person_id: "102914"
+    - role: "Original Producer"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
   crew:
     - role: "production stage manager"
       name: "Paul J Smith"
@@ -298,6 +976,42 @@ people:
       name: "Peter Wolf"
       person_id: "89484"
     - role: "assistant stage manager"
+      name: "Terrence J Witter"
+      person_id: "103490"
+    - role: "Production Stage Manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "Stage Manager"
+      name: "Thomas A Bartlett"
+      person_id: "104319"
+    - role: "Assistant Stage Manager"
+      name: "Scott Mohon"
+      person_id: "pbp-scottmohon"
+    - role: "Production Stage Manager"
+      name: "Paul J Smith"
+      person_id: "87714"
+    - role: "Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Stage Manager"
+      name: "Clifford Schwartz"
+      person_id: "19112"
+    - role: "Stage Manager"
+      name: "Dale Kaufman"
+      person_id: "20525"
+    - role: "Stage Manager"
+      name: "Valerie Lau Kee"
+      person_id: "106605"
+    - role: "Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+    - role: "Assistant Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
   orchestra:
@@ -337,7 +1051,183 @@ people:
       performer: "Vince Fay"
       person_id: "107379"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Steve Marzullo"
+      person_id: "101550"
+      chair: null
+    - instrument: "Bass"
+      performer: "Vince Fay"
+      person_id: "107379"
+      chair: null
+    - instrument: "Drums"
+      performer: "Norbert Goldberg"
+      person_id: "85242"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Alan Cohen"
+      person_id: "1786"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Steven Freeman"
+      person_id: "101647"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Beth Ravin"
+      person_id: "10335"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Tim Ries"
+      person_id: "104991"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Amy Dolan"
+      person_id: "pbp-amydolan"
+      character: "A Heartbeat; Dream Mooner; Ensemble"
+    - role: "Replacement Performer"
+      name: "Joanna Young"
+      person_id: "pbp-joannayoung"
+      character: "A Heartbeat; Ensemble; Betty Rizzo; Jan; Marty"
+    - role: "Replacement Performer"
+      name: "Lesley Jennings"
+      person_id: "pbp-lesleyjennings"
+      character: "A Heartbeat; Ensemble; Cha-Cha Di Gregorio; Frenchy; Patty Simcox"
+    - role: "Replacement Performer"
+      name: "Brad Aspel"
+      person_id: "12557"
+      character: "A Heartbeat; Ensemble; Straight A; Roger; Sonny Latierri"
+    - role: "Replacement Performer"
+      name: "Robb McKindles"
+      person_id: "93638"
+      character: "Alternate"
+    - role: "Replacement Performer"
+      name: "Lorna Ventura"
+      person_id: "68703"
+      character: "Betty Rizzo; Marty"
+    - role: "Replacement Performer"
+      name: "Hunter Foster"
+      person_id: "47803"
+      character: "Danny Zuko; Kenickie; Teen Angel"
+    - role: "Replacement Performer"
+      name: "Dale Sandish"
+      person_id: "pbp-dalesandish"
+      character: "Dream Mooner; Ensemble; Straight A; Doody; Roger; Vince Fontaine"
+    - role: "Replacement Performer"
+      name: "Brian Loeffler"
+      person_id: "12896"
+      character: "Dream Mooner; Ensemble; Straight A; Swing; Eugene Florczyk; Sonny Latierri"
+    - role: "Replacement Performer"
+      name: "Thomas E. Schultheis"
+      person_id: "pbp-thomaseschultheis"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gregory Cunneen"
+      person_id: "pbp-gregorycunneen"
+      character: "Ensemble; Danny Zuko; Kenickie; Sonny Latierri"
+    - role: "Replacement Performer"
+      name: "Jeff Edgerton"
+      person_id: "54168"
+      character: "Ensemble; Doody; Eugene Florczyk"
+    - role: "Replacement Performer"
+      name: "Michelle Kittrell"
+      person_id: "79426"
+      character: "Ensemble; Marty; Patty Simcox; Sandy Dumbrowski"
+    - role: "Replacement Performer"
+      name: "Mary Ruvolo"
+      person_id: "pbp-maryruvolo"
+      character: "Ensemble; Miss Lynch"
+    - role: "Replacement Performer"
+      name: "Connie Ogden"
+      person_id: "pbp-connieogden"
+      character: "Ensemble; Patty Simcox; Sandy Dumbrowski"
+    - role: "Replacement Performer"
+      name: "Mark Lanyon"
+      person_id: "pbp-marklanyon"
+      character: "Ensemble; Roger"
+    - role: "Replacement Performer"
+      name: "Bill Rolon"
+      person_id: "pbp-billrolon"
+      character: "Ensemble; Straight A"
+    - role: "Replacement Performer"
+      name: "Denny Tarver"
+      person_id: "pbp-dennytarver"
+      character: "Ensemble; Straight A"
+    - role: "Replacement Performer"
+      name: "Bruce Moore"
+      person_id: "13222"
+      character: "Ensemble; Straight A; Doody; Teen Angel"
+    - role: "Replacement Performer"
+      name: "Brian Paul Mendoza"
+      person_id: "12975"
+      character: "Eugene Florczyk"
+    - role: "Replacement Performer"
+      name: "Jennifer Cody"
+      person_id: "54509"
+      character: "Frenchy"
+    - role: "Replacement Performer"
+      name: "Carrie Ellen Austin"
+      person_id: "15101"
+      character: "Frenchy; Miss Lynch"
+    - role: "Replacement Performer"
+      name: "Farah Alvin"
+      person_id: "33473"
+      character: "Jan; Miss Lynch"
+    - role: "Replacement Performer"
+      name: "Allison Metcalf"
+      person_id: "3877"
+      character: "Miss Lynch; Patty Simcox"
+    - role: "Replacement Performer"
+      name: "Wendy Springer"
+      person_id: "pbp-wendyspringer"
+      character: "Patty Simcox"
+    - role: "Replacement Performer"
+      name: "Christopher Youngsman"
+      person_id: "pbp-christopheryoungsman"
+      character: "Straight A"
+    - role: "Replacement Performer"
+      name: "Paul Castree"
+      person_id: "87505"
+      character: "Straight A; Roger"
+    - role: "Replacement Performer"
+      name: "Timothy Edward Smith"
+      person_id: "105050"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Erin Leigh Peck"
+      person_id: "31381"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Laurie Crochet"
+      person_id: "65178"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Jeanna Schweppe"
+      person_id: "pbp-jeannaschweppe"
+      character: "Swing; Betty Rizzo; Cha-Cha Di Gregorio; Sandy Dumbrowski"
+    - role: "Replacement Performer"
+      name: "Janice Lorraine Holt"
+      person_id: "52992"
+      character: "Teen Angel"
+    - role: "Replacement Performer"
+      name: "Jason Opsahl"
+      person_id: "53167"
+      character: "Vince Fontaine"
+    - role: "Replacement Performer"
+      name: "Scott Mohon"
+      person_id: "pbp-scottmohon"
+      character: "Vince Fontaine"
+    - role: "Replacement Performer"
+      name: "Steve Geyer"
+      person_id: "pbp-stevegeyer"
+      character: "Vince Fontaine"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-04-24"
@@ -1326,11 +2216,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1369,7 +2257,8 @@ Since …
 | Field | Value |
 | --- | --- |
 | Opened | 1994-05-11 |
-| Previewed from | — |
+| Previewed from | 1994-04-23 |
+| Previews | unknown |
 | Closed | 1998-01-25 |
 | Performances | 1,505 |
 | Intermissions | 1 |
@@ -1385,12 +2274,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Heartbeat; Dream Mooner; Ensemble | Katy Grenfell |
+| A Heartbeat; Ensemble | Janice Lorraine Holt |
+| A Heartbeat; Ensemble | Lorna Ventura |
 | Betty Rizzo | Rosie O'Donnell |
 | Cha-Cha Di Gregorio | Sandra Purpuro |
 | Danny Zuko | Ricky Paull Goldin |
 | Doody | Sam Harris |
+| Dream Mooner; Ensemble; Straight A | Patrick Boyd |
+| Ensemble | Allison Metcalf |
+| Ensemble | Melissa Bell Chait |
 | Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Ensemble | Ned Hannah |
 | Ensemble | Patrick Boyd |
+| Ensemble | H. Hylan Scott, II |
 | Ensemble/Other Roles | Clay Adkins |
 | Ensemble/Other Roles | Allison Metcalf |
 | Ensemble/Other Roles | Janice Lorraine Holt |
@@ -1399,6 +2296,8 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Melissa Bell |
 | Ensemble/Other Roles | Ned Hannah |
 | Ensemble/Other Roles | Patrick M Boyd |
+| Ensemble; Straight A | Clay Adkins |
+| Ensemble; Straight A | Denis Jones |
 | Eugene Florczyk | Paul Castree |
 | Frenchy | Jessica Stone |
 | Jan | Heather Stokes |
@@ -1413,18 +2312,142 @@ No pre-Broadway engagement recorded.
 | Sonny Latierri | Carlos Lopez |
 | Straight A | Denis Jones |
 | Teen Angel | Billy Porter |
+| Unnamed role | Sutton Foster |
+| Unnamed role | Tia Riebling |
+| Unnamed role | Trisha Gorman |
+| Unnamed role | Vincent Tumeo |
+| Unnamed role | Brad Kane |
+| Unnamed role | Brooke Shields |
+| Unnamed role | Carrie Ellen Austin |
+| Unnamed role | Charles Gray |
+| Unnamed role | Christine Toy Johnson |
+| Unnamed role | Darlene Love |
+| Unnamed role | David Josefsberg |
+| Unnamed role | Debby Boone |
+| Unnamed role | Dody Goodman |
+| Unnamed role | Alisa Klein |
+| Unnamed role | Amanda Watkins |
+| Unnamed role | Angela Pupello |
+| Unnamed role | Jennifer Cody |
+| Unnamed role | Jennifer Holliday |
+| Unnamed role | Jennifer Naimo |
+| Unnamed role | Joanne Worley |
+| Unnamed role | Joe Barbara |
+| Unnamed role | Kelli Severson |
+| Unnamed role | Lacey Kohl |
+| Unnamed role | Leah Hocking |
+| Unnamed role | Marilyn Cooper |
+| Unnamed role | Marissa Jaret Winokur |
+| Unnamed role | Mary Bond Davis |
+| Unnamed role | Melissa Dye |
+| Unnamed role | Nick Cavarra |
+| Unnamed role | Ray Walker |
+| Unnamed role | Ric Ryder |
+| Unnamed role | Sally Struthers |
+| Unnamed role | Sean McDermott |
+| Unnamed role | Sheena Easton |
+| Unnamed role | Sherie Rene Scott |
+| Unnamed role | Adrian Zmed |
+| Unnamed role | Al Jarreau |
+| Unnamed role | Christopher Youngsman |
+| Unnamed role | Chubby Checker |
+| Unnamed role | Dan Woodard |
+| Unnamed role | Dave Konig |
+| Unnamed role | Deirdre O'Neil |
+| Unnamed role | Dominique Dawes |
+| Unnamed role | Jasmine Guy |
+| Unnamed role | Jeff Trachta |
+| Unnamed role | Jody Watley |
+| Unnamed role | Joely Fisher |
+| Unnamed role | Joe Piscopo |
+| Unnamed role | Jon Secada |
+| Unnamed role | Kevin-Anthony |
+| Unnamed role | Lee Truesdale |
+| Unnamed role | Linda Blair |
+| Unnamed role | Lucy Lawless |
+| Unnamed role | Mackenzie Phillips |
+| Unnamed role | Maureen McCormick |
+| Unnamed role | Melissa Papp |
+| Unnamed role | Micky Dolenz |
+| Unnamed role | Mimi Hines |
+| Unnamed role | Monica Lee Gradischek |
+| Unnamed role | Shannon Bailey |
+| Unnamed role | Steve Geyer |
+| Unnamed role | Susan Moniz |
+| Unnamed role | Tom Richter |
+| Unnamed role | Tracy Nelson |
 | Vince Fontaine | Brian Bradley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Betty Rizzo | Sandra Purpuro | Understudy/Swing |
+| Cha-Cha Di Gregorio | Lorna Ventura | Understudy/Swing |
+| Danny Zuko; Kenickie; Vince Fontaine | H. Hylan Scott, II | Understudy/Swing |
+| Doody; Teen Angel | Clay Adkins | Understudy/Swing |
+| Eugene Florczyk | Ned Hannah | Understudy/Swing |
+| Frenchy | Janice Lorraine Holt | Understudy/Swing |
+| Jan | Katy Grenfell | Understudy/Swing |
+| Marty | Allison Metcalf | Understudy/Swing |
+| Patty Simcox | Melissa Bell Chait | Understudy/Swing |
+| Roger | Patrick Boyd | Understudy/Swing |
+| Sandy Dumbrowski | Michelle Blakely | Understudy/Swing |
+| Sonny Latierri | Denis Jones | Understudy/Swing |
+| Swing | Brian Paul Mendoza | Understudy/Swing |
+| Swing; Miss Lynch | Patti D'Beck | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Heartbeat; Dream Mooner; Ensemble | Amy Dolan | Replacement Performer |
+| A Heartbeat; Ensemble; Betty Rizzo; Jan; Marty | Joanna Young | Replacement Performer |
+| A Heartbeat; Ensemble; Cha-Cha Di Gregorio; Frenchy; Patty Simcox | Lesley Jennings | Replacement Performer |
+| A Heartbeat; Ensemble; Straight A; Roger; Sonny Latierri | Brad Aspel | Replacement Performer |
+| Alternate | Robb McKindles | Replacement Performer |
+| Betty Rizzo; Marty | Lorna Ventura | Replacement Performer |
+| Danny Zuko; Kenickie; Teen Angel | Hunter Foster | Replacement Performer |
+| Dream Mooner; Ensemble; Straight A; Doody; Roger; Vince Fontaine | Dale Sandish | Replacement Performer |
+| Dream Mooner; Ensemble; Straight A; Swing; Eugene Florczyk; Sonny Latierri | Brian Loeffler | Replacement Performer |
+| Ensemble | Thomas E. Schultheis | Replacement Performer |
+| Ensemble; Danny Zuko; Kenickie; Sonny Latierri | Gregory Cunneen | Replacement Performer |
+| Ensemble; Doody; Eugene Florczyk | Jeff Edgerton | Replacement Performer |
+| Ensemble; Marty; Patty Simcox; Sandy Dumbrowski | Michelle Kittrell | Replacement Performer |
+| Ensemble; Miss Lynch | Mary Ruvolo | Replacement Performer |
+| Ensemble; Patty Simcox; Sandy Dumbrowski | Connie Ogden | Replacement Performer |
+| Ensemble; Roger | Mark Lanyon | Replacement Performer |
+| Ensemble; Straight A | Bill Rolon | Replacement Performer |
+| Ensemble; Straight A | Denny Tarver | Replacement Performer |
+| Ensemble; Straight A; Doody; Teen Angel | Bruce Moore | Replacement Performer |
+| Eugene Florczyk | Brian Paul Mendoza | Replacement Performer |
+| Frenchy | Jennifer Cody | Replacement Performer |
+| Frenchy; Miss Lynch | Carrie Ellen Austin | Replacement Performer |
+| Jan; Miss Lynch | Farah Alvin | Replacement Performer |
+| Miss Lynch; Patty Simcox | Allison Metcalf | Replacement Performer |
+| Patty Simcox | Wendy Springer | Replacement Performer |
+| Straight A | Christopher Youngsman | Replacement Performer |
+| Straight A; Roger | Paul Castree | Replacement Performer |
+| Swing | Timothy Edward Smith | Replacement Performer |
+| Swing | Erin Leigh Peck | Replacement Performer |
+| Swing | Laurie Crochet | Replacement Performer |
+| Swing; Betty Rizzo; Cha-Cha Di Gregorio; Sandy Dumbrowski | Jeanna Schweppe | Replacement Performer |
+| Teen Angel | Janice Lorraine Holt | Replacement Performer |
+| Vince Fontaine | Jason Opsahl | Replacement Performer |
+| Vince Fontaine | Scott Mohon | Replacement Performer |
+| Vince Fontaine | Steve Geyer | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Director | Steve Marzullo |
+| Conductor | John McDaniel, Vincent Fanuele |
+| Music Orchestrator | Steve Margoshes |
+| Musical Director | John McDaniel, Vincent Fanuele |
+| Vocal Arrangements | John McDaniel |
 | composer | Jim Jacobs |
 | orchestrator | Steve Margoshes |
 
@@ -1432,6 +2455,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Patti D'Beck |
+| Associate Choreographer | Jerry Mitchell |
+| Choreographer | Jeff Calhoun |
+| Director | Jeff Calhoun |
 | assistant choreographer | Patti D'Beck |
 | associate choreographer | Jerry Mitchell |
 | director/choreographer | Jeff Calhoun |
@@ -1440,6 +2467,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Willa Kim |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | Howell Binkley |
+| Scenic Design | John Arnone |
+| Sound Design | Thomas Morse |
 | costume designer | Willa Kim |
 | hair designer | Patrik D Moreton |
 | lighting designer | Howell Binkley |
@@ -1450,6 +2482,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | Susan Sampliner |
+| Associate Producer | Alecia Parker |
+| Casting | Amy Schecter, Stuart Howard |
+| Company Manager | Diana L Fairbanks, Scott A Moore |
+| General Manager | Charlotte W Wilcox |
+| National Press Representative | The Pete Sanders Group |
+| Original Producer | Tommy Tune |
+| Press Associate | Glenna Freedman |
+| Press Representative | Pete Sanders |
+| Producer | Barry &amp; Fran Weissler, Jujamcyn Theaters |
 | advertising | Inc. Serino Coyne |
 | associate general manager | Susan Sampliner |
 | associate producer | Alecia Parker |
@@ -1464,6 +2507,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Matthew Aaron Stern, Scott Mohon, Terrence J Witter |
+| Production Stage Manager | Craig Jacobs, Paul J Smith |
+| Stage Manager | Clifford Schwartz, Dale Kaufman, David Hyslop, Peter Wolf, Rick Steiger, Thomas A Bartlett, Valerie Lau Kee |
 | assistant stage manager | Terrence J Witter |
 | production stage manager | Paul J Smith |
 | stage manager | Peter Wolf |
@@ -1472,6 +2518,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Vince Fay |
+| Drums | Norbert Goldberg |
+| Guitar | Alan Cohen |
+| Keyboard | Steve Marzullo |
+| Keyboard 2 | Steven Freeman |
+| Percussion | Beth Ravin |
+| Saxophone | Tim Ries |
+| Trombone | Charles Gordon |
+| Trumpet | Don Downs |
 | bass | Vince Fay |
 | drums | Norbert Goldberg |
 | guitar | Alan Cohen |
@@ -1486,6 +2541,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Jim Jacobs, Warren Casey |
+| Dance Arrangements | John McDaniel |
+| Dance Captain | Brian Loeffler, Patti D'Beck |
+| Lyrics | Jim Jacobs, Warren Casey |
+| Music | Jim Jacobs, Warren Casey |
+| Music Preparation | Chelsea Music Services, Inc. |
+| Musical Coordinator | John Monaco |
+| Photographer | Carol Rosegg |
+| Produced in Association with | PACE Theatrical Group, Inc., TV Asahi |
+| Production Supervisor | Scott Faris, Tommy Tune |
+| Technical Supervisor | Arthur P Siccardi |
 | additional material (additional songs - 2007 broadway revival) | Scott J Simon |
 | dance arrangements | John McDaniel |
 | dance captain | Brian Loeffler |
@@ -1535,12 +2601,9 @@ Because of changes to the musical that have been made since the 1978 film adapta
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

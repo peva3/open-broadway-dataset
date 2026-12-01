@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-10-22"
   opening: "1977-10-29"
   closing: "1978-07-01"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1977-10-29"
       end: "1978-07-01"
@@ -129,7 +129,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dan Connors"
+      performer: "Barry Nelson"
+      person_id: "90489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of The Boys"
+      performer: "Wayne Cilento"
+      person_id: "109592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur; One of The Boys"
+      performer: "Roger Minami"
+      person_id: "95428"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Michelle Craig"
+      performer: "Claudia Asbury"
+      person_id: "18824"
+      covers: null
+      start: null
+      end: null
+    - character: "Charley Price; Dan Connors; Nat Schreiber"
+      performer: "Christopher Barrett"
+      person_id: "18013"
+      covers: null
+      start: null
+      end: null
+    - character: "Molly Connors"
+      performer: "Laurie Dawn Skinner"
+      person_id: "65179"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,6 +196,18 @@ people:
       role: "musical director"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Vocal and Choral Arrangements"
+      name: "Earl Brown"
+      person_id: "26353"
     - department: "direction"
       role: "assistant choreographer"
       name: "Betsy Haug"
@@ -169,6 +220,18 @@ people:
       role: "choreographer"
       name: "Ron Lewis"
       person_id: "95643"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Scorsese"
+      person_id: "75355"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ron Lewis"
+      person_id: "95643"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Betsy Haug"
+      person_id: "10389"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -181,10 +244,33 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Roy Halston Frowick"
+      person_id: "pbp-royhalstonfrowick"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Miss Minnelli's hairstyle"
+      name: "Sydney Guilaroff"
+      person_id: "pbp-sydneyguilaroff"
   producers:
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "Feuer &amp; Martin"
+      person_id: "pbp-feuerampmartin"
   crew:
     - role: "production stage manager"
       name: "Phil Friedman"
@@ -195,8 +281,21 @@ people:
     - role: "stage manager"
       name: "Robert Corpora"
       person_id: "93913"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Robert Corpora"
+      person_id: "93913"
+    - role: "Assistant Stage Manager"
+      name: "Richard Lombard"
+      person_id: "92927"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mace Barrett"
+      person_id: "71176"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -227,7 +326,7 @@ awards:
     result: "nominated"
     recipient: "Barry Nelson"
     recipient_type: "person"
-    person_id: "8578"
+    person_id: null
     productions:
       - "The Act"
     production_ids:
@@ -316,11 +415,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -346,7 +443,7 @@ sources:
 
 # The Act
 
-*Original musical · opened 29 October 1977 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 29 October 1977 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -358,12 +455,13 @@ It was written to showcase the talents of Kander and Ebb favorite Liza Minnelli,
 | Field | Value |
 | --- | --- |
 | Opened | 1977-10-29 |
-| Previewed from | — |
+| Previewed from | 1977-10-22 |
+| Previews | unknown |
 | Closed | 1978-07-01 |
 | Performances | 233 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -374,9 +472,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Arthur; One of The Boys | Roger Minami |
 | Boy | Wayne Cilento |
 | Boy | Roger Minami |
 | Charley Price | Mark Goddard |
+| Dan Connors | Barry Nelson |
 | Dan Connors | Barry Nelson |
 | Dance Alternate | Brad Witsger |
 | Dance Alternate | Claudia Asbury |
@@ -384,6 +484,7 @@ No pre-Broadway engagement recorded.
 | Michelle Craig | Liza Minnelli |
 | Molly Connors | Gayle Crofoot |
 | Nat Schreiber | Arnold Soboloff |
+| One of The Boys | Wayne Cilento |
 | One of The Boys | Albert Stephenson |
 | One of The Boys | Michael Leeds |
 | One of The Girls | Carol Estey |
@@ -393,12 +494,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charley Price; Dan Connors; Nat Schreiber | Christopher Barrett | Understudy/Swing |
+| Michelle Craig | Claudia Asbury | Understudy/Swing |
+| Molly Connors | Laurie Dawn Skinner | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Mace Barrett | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Ralph Burns |
+| Musical Director | Stanley Lebowsky |
+| Vocal and Choral Arrangements | Earl Brown |
 | composer | John Kander |
 | dance music arranger | Ron Melrose |
 | lyricist | Fred Ebb |
@@ -410,6 +524,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Betsy Haug |
+| Choreographer | Ron Lewis |
+| Director | Martin Scorsese |
 | assistant choreographer | Betsy Haug |
 | choreographer | Ron Lewis |
 | director | Martin Scorsese |
@@ -418,6 +535,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Roy Halston Frowick |
+| Lighting Design | Tharon Musser |
+| Miss Minnelli's hairstyle | Sydney Guilaroff |
+| Scenic Design | Tony Walton |
+| Sound Design | Abe Jacob |
 | lighting designer | Tharon Musser |
 | scenic designer | Tony Walton |
 | sound designer | Abe Jacob |
@@ -426,6 +548,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Don Josephson, The Blaine Thompson Agency |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
+| Producer | Feuer &amp; Martin |
 | advertising representative | Don Josephson |
 | general manager | Joseph Harris |
 | general press representative | Merle Debuskey |
@@ -436,6 +563,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Lombard |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Robert Corpora |
 | assistant stage manager | Richard Lombard |
 | production stage manager | Phil Friedman |
 | stage manager | Robert Corpora |
@@ -448,6 +578,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George Furth |
+| Dance Arrangements | Ron Melrose |
+| Dance Captain | Wayne Cilento |
+| Lyrics | Fred Ebb |
+| Music | John Kander |
+| Presented | The Shubert Organization |
 | bookwriter | George Furth |
 | dance captain | Wayne Cilento |
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -482,15 +618,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

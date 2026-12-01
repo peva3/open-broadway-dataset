@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nichols"
+      performer: "J Colville Dunn"
+      person_id: "49335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Collins"
+      performer: "Lawrence O'Brien"
+      person_id: "65363"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,12 +164,26 @@ people:
       role: "director (staging)"
       name: "Albert De Courville"
       person_id: "2061"
+    - department: "direction"
+      role: "Staging"
+      name: "Albert De Courville"
+      person_id: "2061"
     - department: "design"
       role: "scenic designer"
       name: "Lawrence L Goldwasser"
       person_id: "65335"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lawrence L Goldwasser"
+      person_id: "65335"
   producers:
     - role: "producer"
+      name: "Joseph M Gaites"
+      person_id: "59791"
+    - role: "Producer"
+      name: "Albert De Courville"
+      person_id: "2061"
+    - role: "Producer"
       name: "Joseph M Gaites"
       person_id: "59791"
   crew: []
@@ -223,6 +251,7 @@ sources:
 | --- | --- |
 | Opened | 1940-05-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-05-25 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -241,6 +270,7 @@ No pre-Broadway engagement recorded.
 | Constable Hicks | Ralph Sumpter |
 | Dr. Barton | Edward Harvey |
 | Father Collins | Lawrence C O'Brien |
+| Father Collins | Lawrence O'Brien |
 | George Hope | Wallis Clark |
 | Harold Fairfield | Richard Waring |
 | Inspector Jackson | Reynolds Denniston |
@@ -249,6 +279,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Driscoll | Grania O'Malley |
 | Mrs. Ellis | Margaret Moffat |
 | Mrs. Nolan | Sara Allgood |
+| Nichols | J Colville Dunn |
 | Nichols | JC Dunn |
 | Old Ryan | Hale Norcross |
 | Sergeant Brown | Byron Russell |
@@ -261,6 +292,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -269,18 +304,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Albert De Courville |
 | director (staging) | Albert De Courville |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lawrence L Goldwasser |
 | scenic designer | Lawrence L Goldwasser |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert De Courville, Joseph M Gaites |
 | producer | Joseph M Gaites |
 
 ## Stage Crew
@@ -295,6 +333,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Percy Robinson |
 | playwright | Percy Robinson |
 
 ## Box Office

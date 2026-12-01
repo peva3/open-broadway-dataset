@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-04-14"
   opening: "1994-04-27"
   closing: "1995-05-28"
 counts:
-  previews: null
+  previews: 13
   performances: 454
   intermissions: 0
 runtime_minutes: null
@@ -212,7 +212,106 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Roy Cooper"
+      person_id: "96503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Morfogen"
+      person_id: "39150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicholas Woodeson"
+      person_id: "84628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Siân Phillips"
+      person_id: "100367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harry Carnahan"
+      person_id: "43826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Colleen Kennedy"
+      person_id: "pbp-colleenkennedy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Allison Tardell"
+      person_id: "pbp-allisontardell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maxwell Caulfield"
+      person_id: "77524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank John Galsso"
+      person_id: "pbp-frankjohngalsso"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Boy"
+      performer: "David E Cantler"
+      person_id: "21688"
+      covers: null
+      start: null
+      end: null
+    - character: "Eric Birling; Gerald Croft"
+      performer: "Harry Carnahan"
+      person_id: "43826"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheila Birling"
+      performer: "Susannah Hoffmann"
+      person_id: "102238"
+      covers: null
+      start: null
+      end: null
+    - character: "Inspector Goole"
+      performer: "John Lantz"
+      person_id: "57946"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur Birling"
+      performer: "George Morfogen"
+      person_id: "39150"
+      covers: null
+      start: null
+      end: null
+    - character: "Edna; Sybil Birling"
+      performer: "Catherine Wolf"
+      person_id: "15486"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -224,6 +323,10 @@ people:
       role: "conductor"
       name: "Terry Farrow"
       person_id: "103536"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Stephen Warbeck"
+      person_id: "101431"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -236,6 +339,14 @@ people:
       role: "director"
       name: "Stephen Daldry"
       person_id: "101237"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Daldry"
+      person_id: "101237"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Chris Barton"
+      person_id: "17674"
     - department: "design"
       role: "logo designer"
       name: "Frank Verlizzo"
@@ -272,6 +383,38 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ian MacNeil"
+      person_id: "47936"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ian MacNeil"
+      person_id: "47936"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rick Fisher"
+      person_id: "93320"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mark Nayden"
+      person_id: "74747"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mike Baldassari"
+      person_id: "79566"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -285,6 +428,21 @@ people:
     - role: "associate producer"
       name: "PW Productions Ltd"
       person_id: "86528"
+    - role: "Producer"
+      name: "Noel Pearson"
+      person_id: "85104"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Capital Cities / ABC Inc."
+      person_id: "pbp-capitalcitiesabcinc"
+    - role: "Associate Producer"
+      name: "PW Productions Ltd"
+      person_id: "86528"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "stage manager"
       name: "Judith Binus"
@@ -292,6 +450,9 @@ people:
     - role: "production stage manager"
       name: "Sally Jacobs"
       person_id: "97939"
+    - role: "Stage Manager"
+      name: "Judith Binus"
+      person_id: "60673"
   orchestra:
     - instrument: "trumpet"
       performer: "Chuck Olsen"
@@ -305,7 +466,31 @@ people:
       performer: "Stephanie Cummins"
       person_id: "101128"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Terry Farrow"
+      person_id: "103536"
+      chair: null
+    - instrument: "Cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Jim Baker"
+      person_id: "55434"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Chuck Olsen"
+      person_id: "18225"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mark Elliot"
+      person_id: "pbp-markelliot"
+      character: "Boy"
+    - role: "Replacement Performer"
+      name: "Jeffrey Donovan"
+      person_id: "pbp-jeffreydonovan"
+      character: "Crowd"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-04-17"
@@ -694,11 +879,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -736,7 +918,8 @@ The play is a three-act drama which takes place on a single night in 1912. The p
 | Field | Value |
 | --- | --- |
 | Opened | 1994-04-27 |
-| Previewed from | — |
+| Previewed from | 1994-04-14 |
+| Previews | 13 |
 | Closed | 1995-05-28 |
 | Performances | 454 |
 | Intermissions | 0 |
@@ -778,17 +961,41 @@ No pre-Broadway engagement recorded.
 | Sheila Birling | Susannah Hoffmann |
 | Sheila Birling | Jane Adams |
 | Sybil Birling | Rosemary Harris |
+| Unnamed role | Siân Phillips |
+| Unnamed role | George Morfogen |
+| Unnamed role | Harry Carnahan |
+| Unnamed role | Maxwell Caulfield |
+| Unnamed role | Nicholas Woodeson |
+| Unnamed role | Roy Cooper |
+| Unnamed role | Allison Tardell |
+| Unnamed role | Colleen Kennedy |
+| Unnamed role | Frank John Galsso |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur Birling | George Morfogen | Understudy/Swing |
+| Boy | David E Cantler | Understudy/Swing |
+| Edna; Sybil Birling | Catherine Wolf | Understudy/Swing |
+| Eric Birling; Gerald Croft | Harry Carnahan | Understudy/Swing |
+| Inspector Goole | John Lantz | Understudy/Swing |
+| Sheila Birling | Susannah Hoffmann | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Boy | Mark Elliot | Replacement Performer |
+| Crowd | Jeffrey Donovan | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Stephen Warbeck |
 | composer (incidental music) | Stephen Warbeck |
 | conductor | Terry Farrow |
 
@@ -796,6 +1003,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Chris Barton |
+| Director | Stephen Daldry |
 | associate director | Chris Barton |
 | director | Stephen Daldry |
 | fight director | B H Barry |
@@ -804,6 +1013,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Mitchell Bloom |
+| Associate Lighting Design | Mike Baldassari |
+| Associate Scenic Design | Mark Nayden |
+| Costume Design | Ian MacNeil |
+| Lighting Design | Rick Fisher |
+| Scenic Design | Ian MacNeil |
+| Sound Design | T Richard Fitzgerald |
+| Wig Design | Paul Huntley |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | Michael Baldassari |
 | associate scenic designer | Mark Nayden |
@@ -818,6 +1035,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Associate Producer | PW Productions Ltd |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Victoria Stevenson |
+| General Manager | Joseph Harris |
+| General Press Representative | Viator Associates |
+| Original Producer | National Theatre |
+| Producer | Capital Cities / ABC Inc., Noel Pearson, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | PW Productions Ltd |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -832,6 +1057,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Judith Binus |
 | production stage manager | Sally Jacobs |
 | stage manager | Judith Binus |
 
@@ -839,6 +1065,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Stephanie Cummins |
+| Percussion | Jim Baker |
+| Piano | Terry Farrow |
+| Trumpet | Chuck Olsen |
 | cello | Stephanie Cummins |
 | percussion | Jim Baker |
 | trumpet | Chuck Olsen |
@@ -847,6 +1077,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Conducted | Terry Farrow |
+| Fight Captain | John Lantz |
+| Fight Direction | BH Barry |
+| Musical Coordinator | John Miller |
+| Photographer | Joan Marcus |
+| Produced in association with | Joseph Harris |
+| Production Stage Manage | Sally Jacobs |
+| Production Supervisor | Jeremiah J Harris |
+| Special Effects | Gregory Meeh |
+| Technical Supervisor | Harris Production Services |
+| Writer | JB Priestley |
 | associate to joseph harris | Nancy Simmons |
 | fight captain | John Lantz |
 | musical coordinator | John Miller |
@@ -908,12 +1149,8 @@ Eric enters, and after brief questioning from Goole, breaks down and admits resp
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

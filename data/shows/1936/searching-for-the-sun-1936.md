@@ -177,6 +177,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Red; Steve Rapson"
+      performer: "Roger Blankenship"
+      person_id: "95355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed; A Frightened Boy"
+      performer: "Richard Hunter"
+      person_id: "92838"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,12 +199,27 @@ people:
       role: "director (staging)"
       name: "Joan Hathaway"
       person_id: "55924"
+    - department: "direction"
+      role: "Staging"
+      name: "Julius Evans"
+      person_id: "61339"
+    - department: "direction"
+      role: "Staging"
+      name: "Joan Hathaway"
+      person_id: "55924"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
   producers:
     - role: "producer"
+      name: "Albert Ingalls Jr."
+      person_id: "2118"
+    - role: "Producer"
       name: "Albert Ingalls Jr."
       person_id: "2118"
   crew: []
@@ -259,6 +288,7 @@ sources:
 | --- | --- |
 | Opened | 1936-02-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -281,6 +311,7 @@ No pre-Broadway engagement recorded.
 | Cutler | Joseph Curtin |
 | Dot | Olive Deering |
 | Ed | Richard Hunter |
+| Ed; A Frightened Boy | Richard Hunter |
 | Fletch | Whitford Kane |
 | Happy | Happy Robinson |
 | Hattie | Leona Roberts |
@@ -291,6 +322,7 @@ No pre-Broadway engagement recorded.
 | Peg-Leg | Charles Niemeyer |
 | Purdy | Emerson Treacy |
 | Red | Roger Blankenship |
+| Red; Steve Rapson | Roger Blankenship |
 | Rusty | J Richard Jones |
 | Skin | Charles Henry |
 | Texas | Jack Warren |
@@ -302,6 +334,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -310,18 +346,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Joan Hathaway, Julius Evans |
 | director (staging) | Joan Hathaway |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert Ingalls Jr. |
 | producer | Albert Ingalls Jr. |
 
 ## Stage Crew
@@ -336,6 +375,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dan Totheroh |
 | playwright | Dan Totheroh |
 
 ## Box Office

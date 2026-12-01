@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-02-14"
   opening: "1974-02-17"
   closing: "1974-02-24"
 counts:
-  previews: null
+  previews: 4
   performances: 9
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,149 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Skinner"
+      performer: "Lenny Baker"
+      person_id: "65976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brig. Johnson-Handsbury; Pressman"
+      performer: "William Bogert"
+      person_id: "110270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Army Press Officer; Soldier"
+      performer: "J Kenneth Campbell"
+      person_id: "49573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael"
+      performer: "Allan Carlsen"
+      person_id: "pbp-allancarlsen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Maurice Copeland"
+      person_id: "77122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest"
+      performer: "Henderson Forsythe"
+      person_id: "45874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liam O'Kelly"
+      performer: "Gordon Gould"
+      person_id: "41282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Constable; Professor Cuppley"
+      performer: "Edward Holmes"
+      person_id: "27979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barkeep; Dr. Winbourne"
+      performer: "Howard Honig"
+      person_id: "47434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Dodds"
+      performer: "Joe Ponazecki"
+      person_id: "56470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily"
+      performer: "Kate Reid"
+      person_id: "62113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pressman; Soldier"
+      performer: "Reno Roop"
+      person_id: "92251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balladeer"
+      performer: "Robert Swan"
+      person_id: "pbp-robertswan"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Liam O'Kelly"
+      performer: "William Bogert"
+      person_id: "110270"
+      covers: null
+      start: null
+      end: null
+    - character: "Skinner"
+      performer: "J Kenneth Campbell"
+      person_id: "49573"
+      covers: null
+      start: null
+      end: null
+    - character: "Barkeep; Brig. Johnson-Handsbury; Dr. Winbourne; Judge; Pressman"
+      performer: "Edward Holmes"
+      person_id: "27979"
+      covers: null
+      start: null
+      end: null
+    - character: "Balladeer; Dr. Dodds"
+      performer: "Howard Honig"
+      person_id: "47434"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily"
+      performer: "Kip McArdle"
+      person_id: "63900"
+      covers: null
+      start: null
+      end: null
+    - character: "Army Press Officer; Michael"
+      performer: "Reno Roop"
+      person_id: "92251"
+      covers: null
+      start: null
+      end: null
+    - character: "Barkeep; Dr. Winbourne; Police Constable; Priest; Professor Cuppley"
+      performer: "Harry Young"
+      person_id: "44530"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "William Woodman"
+      person_id: "111725"
+    - department: "direction"
+      role: "Director"
       name: "William Woodman"
       person_id: "111725"
     - department: "design"
@@ -99,14 +236,35 @@ people:
       role: "lighting designer"
       name: "F Mitchell Dana"
       person_id: "33240"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alicia Finkel"
+      person_id: "3526"
+    - department: "design"
+      role: "Lighting Design"
+      name: "F Mitchell Dana"
+      person_id: "33240"
   producers:
     - role: "producer"
+      name: "Konrad Matthaei"
+      person_id: "64098"
+    - role: "Producer"
       name: "Konrad Matthaei"
       person_id: "64098"
   crew:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
   orchestra: []
   replacements: []
 box_office:
@@ -138,11 +296,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -176,7 +331,8 @@ The Freedom of the City is a 1973 play written by Irish playwright Brian Friel. 
 | Field | Value |
 | --- | --- |
 | Opened | 1974-02-17 |
-| Previewed from | — |
+| Previewed from | 1974-02-14 |
+| Previews | 4 |
 | Closed | 1974-02-24 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -192,6 +348,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Army Press Officer; Soldier | J Kenneth Campbell |
+| Balladeer | Robert Swan |
+| Barkeep; Dr. Winbourne | Howard Honig |
+| Brig. Johnson-Handsbury; Pressman | William Bogert |
+| Dr. Dodds | Joe Ponazecki |
+| Judge | Maurice Copeland |
+| Liam O'Kelly | Gordon Gould |
+| Lily | Kate Reid |
+| Michael | Allan Carlsen |
 | Performer | William Bogert |
 | Performer | Gordon Gould |
 | Performer | Henderson Forsythe |
@@ -199,12 +364,28 @@ No pre-Broadway engagement recorded.
 | Performer | Kate Reid |
 | Performer | Lenny Baker |
 | Performer | Reno Roop |
+| Police Constable; Professor Cuppley | Edward Holmes |
+| Pressman; Soldier | Reno Roop |
+| Priest | Henderson Forsythe |
+| Skinner | Lenny Baker |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Army Press Officer; Michael | Reno Roop | Understudy/Swing |
+| Balladeer; Dr. Dodds | Howard Honig | Understudy/Swing |
+| Barkeep; Brig. Johnson-Handsbury; Dr. Winbourne; Judge; Pressman | Edward Holmes | Understudy/Swing |
+| Barkeep; Dr. Winbourne; Police Constable; Priest; Professor Cuppley | Harry Young | Understudy/Swing |
+| Liam O'Kelly | William Bogert | Understudy/Swing |
+| Lily | Kip McArdle | Understudy/Swing |
+| Skinner | J Kenneth Campbell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -214,12 +395,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Woodman |
 | director | William Woodman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alicia Finkel |
+| Lighting Design | F Mitchell Dana |
+| Scenic Design | David Jenkins |
 | costume designer | Alicia Finkel |
 | lighting designer | F Mitchell Dana |
 | scenic designer | David Jenkins |
@@ -228,6 +413,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | James Walsh |
+| Press Representative | Barbara Eisen, Maurice Turet, Max Eisen |
+| Producer | Konrad Matthaei |
 | company manager | James Walsh |
 | press representative | Maurice Turet |
 | producer | Konrad Matthaei |
@@ -236,6 +424,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Harry Young |
 | production stage manager | Warren Crane |
 
 ## Orchestra
@@ -246,6 +436,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Consultant | Elizabeth Kean |
+| Produced in association with | Richard Crinkley, Roger L Stevens |
+| Writer | Brian Friel |
 | playwright | Brian Friel |
 
 ## Box Office
@@ -267,15 +460,13 @@ They are gradually revealed as Lily, a 43-year-old mother of eleven, Michael, a 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

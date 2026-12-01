@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-11-18"
-  closing: null
+  closing: "1935-11-30"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1935-11-18"
-      end: null
+      end: "1935-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Peter Teasdale"
+      performer: "Beatrice Terry"
+      person_id: "8899"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,12 +213,23 @@ people:
       role: "director (staging)"
       name: "Frank Craven"
       person_id: "35336"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Craven"
+      person_id: "35336"
     - department: "design"
       role: "scenic designer"
       name: "Edward Morange"
       person_id: "28147"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward A Morange"
+      person_id: "27645"
   producers:
     - role: "producer"
+      name: "George C Tyler"
+      person_id: "38477"
+    - role: "Producer"
       name: "George C Tyler"
       person_id: "38477"
   crew: []
@@ -250,7 +268,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -280,12 +297,13 @@ sources:
 | --- | --- |
 | Opened | 1935-11-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-11-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -310,6 +328,7 @@ No pre-Broadway engagement recorded.
 | Harold Pratt | Charles Laite |
 | Mary Brown | June Walker |
 | Mr. Sims | Charles Dow Clark |
+| Mrs. Peter Teasdale | Beatrice Terry |
 | Mrs. Peter Teasdale | "ii" Beatrice Terry |
 | Orderly | Frederick Klein |
 | Postman | George Whitson |
@@ -326,6 +345,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -334,18 +357,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Craven |
 | director (staging) | Frank Craven |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Edward A Morange |
 | scenic designer | Edward Morange |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | George C Tyler |
 | producer | George C Tyler |
 
 ## Stage Crew
@@ -360,6 +386,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henry Arthur House, Martha Hedman |
 | playwright | Henry Arthur House |
 
 ## Box Office
@@ -380,7 +407,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

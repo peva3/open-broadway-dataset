@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-03-24"
   opening: "2006-04-17"
   closing: "2006-06-25"
 counts:
-  previews: null
+  previews: 27
   performances: 80
   intermissions: 0
 runtime_minutes: null
@@ -135,7 +135,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jacob"
+      performer: "Ben Gazzara"
+      person_id: "9187"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Myron Berger; Uncle Morty"
+      performer: "Tony Campisi"
+      person_id: "105850"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob; Schlosser"
+      performer: "Stan Lachow"
+      person_id: "100796"
+      covers: null
+      start: null
+      end: null
+    - character: "Hennie Berger"
+      performer: "Annie Purcell"
+      person_id: "6079"
+      covers: null
+      start: null
+      end: null
+    - character: "Ralph Berger"
+      performer: "Charles Socarides"
+      person_id: "16991"
+      covers: null
+      start: null
+      end: null
+    - character: "Moe Axelrod; Sam Feinschreiber"
+      performer: "Ed Vassallo"
+      person_id: "26643"
+      covers: null
+      start: null
+      end: null
+    - character: "Bessie Berger"
+      performer: "Lori Wilner"
+      person_id: "68659"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -159,6 +202,30 @@ people:
       role: "assistant director"
       name: "Sarna Lapine"
       person_id: "98842"
+    - department: "direction"
+      role: "Director"
+      name: "Bartlett Sher"
+      person_id: "8630"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sarna Lapine"
+      person_id: "98842"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "assistant lighting designer"
       name: "Ben Krall"
@@ -195,10 +262,60 @@ people:
       role: "wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter John Still"
+      person_id: "89254"
+    - department: "design"
+      role: "Sound Design"
+      name: "Marc Salzberg"
+      person_id: "72053"
+    - department: "design"
+      role: "Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Ms. Wanamaker's Wig"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ben Krall"
+      person_id: "9236"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "assistant stage manager"
       name: "Denise Yaney"
@@ -206,6 +323,15 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
+    - role: "Assistant Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
   replacements: []
 box_office:
@@ -426,11 +552,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -469,7 +592,8 @@ Awake and Sing! is a drama play written by American playwright Clifford Odets. T
 | Field | Value |
 | --- | --- |
 | Opened | 2006-04-17 |
-| Previewed from | — |
+| Previewed from | 2006-03-24 |
+| Previews | 27 |
 | Closed | 2006-06-25 |
 | Performances | 80 |
 | Intermissions | 0 |
@@ -489,6 +613,7 @@ No pre-Broadway engagement recorded.
 | Bessie Berger | Lori Wilner |
 | Hennie Berger | Annie Purcell |
 | Hennie Berger | Lauren Ambrose |
+| Jacob | Ben Gazzara |
 | Jacob Berger | Stan Lachow |
 | Jacob Berger | Ben Gazzara |
 | Moe Axelrod | Ed Vassallo |
@@ -505,7 +630,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bessie Berger | Lori Wilner | Understudy/Swing |
+| Hennie Berger | Annie Purcell | Understudy/Swing |
+| Jacob; Schlosser | Stan Lachow | Understudy/Swing |
+| Moe Axelrod; Sam Feinschreiber | Ed Vassallo | Understudy/Swing |
+| Myron Berger; Uncle Morty | Tony Campisi | Understudy/Swing |
+| Ralph Berger | Charles Socarides | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -515,6 +651,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Sarna Lapine |
+| Director | Bartlett Sher |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Linda Mason Ross |
 | assistant director | Sarna Lapine |
 | director | Bartlett Sher |
 | lct casting director | Daniel Swee |
@@ -525,6 +667,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | David Newell, Michael Zecker |
+| Assistant Lighting Designer | Ben Krall |
+| Assistant Set Designer | Mikiko Suzuki MacAdams |
+| Costume Design | Catherine Zuber |
+| Lighting Design | Christopher Akerlind |
+| Make-Up Design | Angelina Avallone |
+| Ms. Wanamaker's Wig | Campbell Young Associates |
+| Sound Design | Marc Salzberg, Peter John Still |
+| Wig Design | Tom Watson |
 | assistant costume designer | Michael Zecker |
 | assistant lighting designer | Ben Krall |
 | assistant scenic designer | Mikiko Suzuki |
@@ -539,6 +690,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Matthew Markoff |
+| LCT Associate General Manager | Melanie Weinraub |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Barbara Carroll |
+| Producer | Lincoln Center Theater |
 | advertising | Inc. Serino Coyne |
 | company manager | Matthew Markoff |
 | general press agent | Philip Rinaldi |
@@ -550,6 +709,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Denise Yaney |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Robert Bennett |
 | assistant stage manager | Denise Yaney |
 | lct production manager | Jeff Hamlin |
 
@@ -561,6 +723,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | Bill Berloni |
+| Dialect Coach | Ralph Zito |
+| Photographer | Paul Kolnik |
+| Poster Art | James McMullan |
+| Set Design | Michael Yeargan |
+| Technical Supervision | Patrick Merryman, Walter Murphy |
+| Writer | Clifford Odets |
 | animals trainer | Inc. William Berloni Theatrical Animals |
 | dialect coach | Ralph Zito |
 | moving light programmer | Steve Garner |
@@ -611,14 +780,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

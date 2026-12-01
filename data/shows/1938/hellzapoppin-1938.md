@@ -199,6 +199,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chic; Chief Odessa; Filthy McNaety; Ninatochka; Singer"
+      performer: "Chic Johnson"
+      person_id: "17590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Happy Felton"
+      person_id: "pbp-happyfelton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jay C Flippen"
+      person_id: "53255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Nick Gat; Ole; Paul Revere; Singer; Vladimir Mamlock"
+      performer: "Ole Olsen"
+      person_id: "85708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barto &amp; Mann"
+      person_id: "pbp-bartoampmann"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Berg and Moore"
+      person_id: "9535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Charioteers"
+      person_id: "103712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sit-Downer"
+      performer: "Sidney Dean"
+      person_id: "pbp-sidneydean"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Radio Rogues"
+      person_id: "pbp-theradiorogues"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bonnie Reed"
+      person_id: "12443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cycling Girl; Ensemble"
+      performer: "Dorothy Thomas"
+      person_id: "25433"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,6 +304,38 @@ people:
       role: "vocal music arranger"
       name: "Phil Ellis"
       person_id: "89566"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Stern"
+      person_id: "43441"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Edward A Hunt"
+      person_id: "27643"
+    - department: "music"
+      role: "Composer"
+      name: "Teddy Hall"
+      person_id: "pbp-teddyhall"
+    - department: "music"
+      role: "Composer"
+      name: "Annette Mills"
+      person_id: "5991"
+    - department: "music"
+      role: "Composer"
+      name: "Gonzalo Curiel"
+      person_id: "pbp-gonzalocuriel"
+    - department: "music"
+      role: "Composer"
+      name: "Paul Mann"
+      person_id: "87809"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Weiss"
+      person_id: "pbp-stephenweiss"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Phil Ellis"
+      person_id: "89566"
     - department: "direction"
       role: "director (stage director)"
       name: "Dennis Murray"
@@ -243,12 +352,30 @@ people:
       role: "director"
       name: "Ole Olsen"
       person_id: "85708"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Gae Foster"
+      person_id: "37488"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Dennis Murray"
+      person_id: "23058"
     - department: "design"
       role: "costume designer"
       name: "Joan Personette"
       person_id: "56003"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joan Personette"
+      person_id: "56003"
   producers:
     - role: "producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+    - role: "Producer"
+      name: "Olsen &amp; Johnson"
+      person_id: "pbp-olsenampjohnson"
+    - role: "(Uncredited) Producer"
       name: "Messrs Shubert"
       person_id: "78339"
   crew:
@@ -258,8 +385,226 @@ people:
     - role: "stage manager"
       name: "Milton Stern"
       person_id: "80149"
+    - role: "Stage Manager"
+      name: "Milton Stern"
+      person_id: "80149"
+    - role: "Assistant Stage Manager"
+      name: "Fuzzy Lentz"
+      person_id: "37246"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Billy Boyle"
+      person_id: "pbp-billyboyle"
+      character: "Boy; Dictator; Private Gams"
+    - role: "Replacement Performer"
+      name: "Happy Felton"
+      person_id: "pbp-happyfelton"
+      character: "Chief Odessa"
+    - role: "Replacement Performer"
+      name: "Blanche Poston"
+      person_id: "11842"
+      character: "Cycling Girl; Ensemble"
+    - role: "Replacement Performer"
+      name: "Dorothy Mathews"
+      person_id: "25272"
+      character: "Cycling Girl; Ensemble"
+    - role: "Replacement Performer"
+      name: "Mildred Clark"
+      person_id: "79726"
+      character: "Cycling Girl; Ensemble"
+    - role: "Replacement Performer"
+      name: "Louise Marsh"
+      person_id: "pbp-louisemarsh"
+      character: "Cycling Girl; Ensemble"
+    - role: "Replacement Performer"
+      name: "Mary Barth"
+      person_id: "pbp-marybarth"
+      character: "Cycling Girl; Ensemble"
+    - role: "Replacement Performer"
+      name: "Frank Sheppard"
+      person_id: "35951"
+      character: "Dancer; Ensemble"
+    - role: "Replacement Performer"
+      name: "Jim Collins"
+      person_id: "pbp-jimcollins"
+      character: "Dictator"
+    - role: "Replacement Performer"
+      name: "Marty Faber"
+      person_id: "pbp-martyfaber"
+      character: "Dictator"
+    - role: "Replacement Performer"
+      name: "Terry Lasky"
+      person_id: "103563"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dick Langdon"
+      person_id: "23493"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Eddie Murray"
+      person_id: "26791"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ernest Di Gennaro"
+      person_id: "31481"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Evelyn Laurie"
+      person_id: "32931"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ila Marie Wilson"
+      person_id: "48118"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Anne Middleton"
+      person_id: "5880"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Margie Dale"
+      person_id: "72813"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mary Boland"
+      person_id: "75608"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Barbara Pond"
+      person_id: "8356"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Renee Havel"
+      person_id: "92199"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Rita Horgan"
+      person_id: "93486"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ariel Ballard"
+      person_id: "pbp-arielballard"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Claire Kaktin"
+      person_id: "pbp-clairekaktin"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Eleanor Lamanna"
+      person_id: "pbp-eleanorlamanna"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Helen Felix"
+      person_id: "pbp-helenfelix"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Joan Bergere"
+      person_id: "pbp-joanbergere"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Pat O'Cleary"
+      person_id: "pbp-patocleary"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Phyllis Lake"
+      person_id: "pbp-phyllislake"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Regina Lewis"
+      person_id: "pbp-reginalewis"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Rita Karyl"
+      person_id: "pbp-ritakaryl"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Fuzzy Lentz"
+      person_id: "37246"
+      character: "Ensemble; First Boy"
+    - role: "Replacement Performer"
+      name: "Adolph Gudel"
+      person_id: "pbp-adolphgudel"
+      character: "Ensemble; Third Boy"
+    - role: "Replacement Performer"
+      name: "Phil Farley"
+      person_id: "89570"
+      character: "Fourth Boy; Photographer"
+    - role: "Replacement Performer"
+      name: "Ruth Faber"
+      person_id: "pbp-ruthfaber"
+      character: "Gangster Moll"
+    - role: "Replacement Performer"
+      name: "Catherine Johnson"
+      person_id: "15397"
+      character: "Lena; The Lost Traveller"
+    - role: "Replacement Performer"
+      name: "Madelyn O'Hara"
+      person_id: "pbp-madelynohara"
+      character: "Lena; The Lost Traveller"
+    - role: "Replacement Performer"
+      name: "Dolly Spence"
+      person_id: "pbp-dollyspence"
+      character: "Mindreader"
+    - role: "Replacement Performer"
+      name: "Bob Barry"
+      person_id: "11927"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Dippy Diers"
+      person_id: "23638"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Mary Sutherland"
+      person_id: "76284"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Milton Stern"
+      person_id: "80149"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Peter Chan"
+      person_id: "89065"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Ben Beri"
+      person_id: "9139"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Joey Ayrey"
+      person_id: "pbp-joeyayrey"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Theo Hardeen"
+      person_id: "pbp-theohardeen"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "John Callaghan"
+      person_id: "pbp-johncallaghan"
+      character: "Performer; Dictator"
+    - role: "Replacement Performer"
+      name: "Stephen Olsen"
+      person_id: "pbp-stephenolsen"
+      character: "Performer; Guest; Patrick Henry"
+    - role: "Replacement Performer"
+      name: "Sidney Gibson"
+      person_id: "pbp-sidneygibson"
+      character: "Performer; The Town Crier"
+    - role: "Replacement Performer"
+      name: "Bobby Barry"
+      person_id: "12244"
+      character: "Second Boy"
+    - role: "Replacement Performer"
+      name: "Gene Meredith"
+      person_id: "pbp-genemeredith"
+      character: "Sit-Downer"
+    - role: "Replacement Performer"
+      name: "Charles Withers"
+      person_id: "17174"
+      character: "The Old Op'ry House Manager"
+    - role: "Replacement Performer"
+      name: "William Chandler"
+      person_id: "110380"
+      character: "Third Boy"
 box_office:
   source: null
   first_week: null
@@ -334,6 +679,7 @@ Hellzapoppin' (album), a 1992 album by New Zealand band The 3Ds
 | --- | --- |
 | Opened | 1938-09-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-12-17 |
 | Performances | 1,404 |
 | Intermissions | 1 |
@@ -349,9 +695,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Big Nick Gat; Ole; Paul Revere; Singer; Vladimir Mamlock | Ole Olsen |
+| Chic; Chief Odessa; Filthy McNaety; Ninatochka; Singer | Chic Johnson |
 | Chief Odessa | Chic Johnson |
+| Cycling Girl; Ensemble | Dorothy Thomas |
 | Dancer | Berg and Moore |
 | Performer | Syd Dean |
+| Performer | The Charioteers |
 | Performer | Rogues |
 | Performer | The Starlings |
 | Performer | Bettymae Crane |
@@ -368,11 +718,18 @@ No pre-Broadway engagement recorded.
 | Performer | Barto  Mann |
 | Performer | Ray Kinney |
 | Performer | Roberta and Ray |
+| Performer | Berg and Moore |
 | Performer | Bergh and Moore |
 | Performer | Shirley Wayne |
+| Performer | Barto &amp; Mann |
+| Performer | The Radio Rogues |
 | Singer | The Charioteers |
+| Singer | Bonnie Reed |
 | Singer | June Winters |
 | Singer | Ole Olsen |
+| Sit-Downer | Sidney Dean |
+| Unnamed role | Jay C Flippen |
+| Unnamed role | Happy Felton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -380,10 +737,72 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Boy; Dictator; Private Gams | Billy Boyle | Replacement Performer |
+| Chief Odessa | Happy Felton | Replacement Performer |
+| Cycling Girl; Ensemble | Blanche Poston | Replacement Performer |
+| Cycling Girl; Ensemble | Dorothy Mathews | Replacement Performer |
+| Cycling Girl; Ensemble | Mildred Clark | Replacement Performer |
+| Cycling Girl; Ensemble | Louise Marsh | Replacement Performer |
+| Cycling Girl; Ensemble | Mary Barth | Replacement Performer |
+| Dancer; Ensemble | Frank Sheppard | Replacement Performer |
+| Dictator | Jim Collins | Replacement Performer |
+| Dictator | Marty Faber | Replacement Performer |
+| Ensemble | Terry Lasky | Replacement Performer |
+| Ensemble | Dick Langdon | Replacement Performer |
+| Ensemble | Eddie Murray | Replacement Performer |
+| Ensemble | Ernest Di Gennaro | Replacement Performer |
+| Ensemble | Evelyn Laurie | Replacement Performer |
+| Ensemble | Ila Marie Wilson | Replacement Performer |
+| Ensemble | Anne Middleton | Replacement Performer |
+| Ensemble | Margie Dale | Replacement Performer |
+| Ensemble | Mary Boland | Replacement Performer |
+| Ensemble | Barbara Pond | Replacement Performer |
+| Ensemble | Renee Havel | Replacement Performer |
+| Ensemble | Rita Horgan | Replacement Performer |
+| Ensemble | Ariel Ballard | Replacement Performer |
+| Ensemble | Claire Kaktin | Replacement Performer |
+| Ensemble | Eleanor Lamanna | Replacement Performer |
+| Ensemble | Helen Felix | Replacement Performer |
+| Ensemble | Joan Bergere | Replacement Performer |
+| Ensemble | Pat O'Cleary | Replacement Performer |
+| Ensemble | Phyllis Lake | Replacement Performer |
+| Ensemble | Regina Lewis | Replacement Performer |
+| Ensemble | Rita Karyl | Replacement Performer |
+| Ensemble; First Boy | Fuzzy Lentz | Replacement Performer |
+| Ensemble; Third Boy | Adolph Gudel | Replacement Performer |
+| Fourth Boy; Photographer | Phil Farley | Replacement Performer |
+| Gangster Moll | Ruth Faber | Replacement Performer |
+| Lena; The Lost Traveller | Catherine Johnson | Replacement Performer |
+| Lena; The Lost Traveller | Madelyn O'Hara | Replacement Performer |
+| Mindreader | Dolly Spence | Replacement Performer |
+| Performer | Bob Barry | Replacement Performer |
+| Performer | Dippy Diers | Replacement Performer |
+| Performer | Mary Sutherland | Replacement Performer |
+| Performer | Milton Stern | Replacement Performer |
+| Performer | Peter Chan | Replacement Performer |
+| Performer | Ben Beri | Replacement Performer |
+| Performer | Joey Ayrey | Replacement Performer |
+| Performer | Theo Hardeen | Replacement Performer |
+| Performer; Dictator | John Callaghan | Replacement Performer |
+| Performer; Guest; Patrick Henry | Stephen Olsen | Replacement Performer |
+| Performer; The Town Crier | Sidney Gibson | Replacement Performer |
+| Second Boy | Bobby Barry | Replacement Performer |
+| Sit-Downer | Gene Meredith | Replacement Performer |
+| The Old Op'ry House Manager | Charles Withers | Replacement Performer |
+| Third Boy | William Chandler | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Edward A Hunt |
+| Composer | Annette Mills, Gonzalo Curiel, Paul Mann, Stephen Weiss, Teddy Hall |
+| Musical Director | Harold Stern |
+| Vocal Arrangements | Phil Ellis |
 | assistant musical director | Edward A Hunt |
 | composer/lyricist (additional) | Annette Mills |
 | lyricist | Charles Tobias |
@@ -395,6 +814,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Gae Foster |
+| Stage Director | Dennis Murray |
 | choreographer (musical staging) | Gae Foster |
 | director | Ole Olsen |
 | director (stage director) | Dennis Murray |
@@ -404,12 +825,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joan Personette |
 | costume designer | Joan Personette |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| (Uncredited) Producer | Messrs Shubert |
+| Company Manager | Lawrence Shubert Lawrence, Jr. |
+| General Press Representative | Claude Greneker |
+| Producer | Olsen &amp; Johnson |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | C P Greneker |
 | producer | Messrs Shubert |
@@ -418,6 +844,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Fuzzy Lentz |
+| Stage Manager | Milton Stern |
 | assistant stage manager | Fuzzy Lentz |
 | stage manager | Milton Stern |
 
@@ -429,6 +857,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Olsen &amp; Johnson |
+| Consultant on Production to Olsen and Johnson | Tom Greene |
+| Featured Songs | Don George |
+| Featured Songs with Lyrics | Oscar Hammerstein II |
+| Lyrics | Charles Tobias, Sammy Fain |
+| Music | Charles Tobias, Sammy Fain |
 | bookwriter | Olsen  Johnson |
 | conceiver | Ole Olsen |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

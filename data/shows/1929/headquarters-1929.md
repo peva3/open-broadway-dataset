@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-12-04"
-  closing: null
+  closing: "1929-12-31"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Forrest Theatre"
       city: "New York"
       start: "1929-12-04"
-      end: null
+      end: "1929-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "High School Party; Police Photographer"
+      performer: "Eugene Farrell"
+      person_id: "32347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Finger Print Expert; High School Party"
+      performer: "George Hunt"
+      person_id: "38917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Finger Print Expert; High School Party"
+      performer: "Arthur Leonard"
+      person_id: "7142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isadore Lipwitz"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Jeremiah Harlow"
+      performer: "Royal Thayer"
+      person_id: "pbp-royalthayer"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,10 +297,23 @@ people:
       role: "director (staging)"
       name: "Jo Graham"
       person_id: "55758"
+    - department: "direction"
+      role: "Staging"
+      name: "Jo Graham"
+      person_id: "55758"
   producers:
     - role: "producer"
       name: "Sidney Wilmer"
       person_id: "100194"
+    - role: "Producer"
+      name: "Sidney Wilmer"
+      person_id: "100194"
+    - role: "Producer"
+      name: "Walter Vincent"
+      person_id: "pbp-waltervincent"
+    - role: "Producer"
+      name: "Alfred E Aarons"
+      person_id: "2924"
   crew: []
   orchestra: []
   replacements: []
@@ -302,7 +350,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -332,12 +379,13 @@ sources:
 | --- | --- |
 | Opened | 1929-12-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-12-31 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Forrest Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -356,6 +404,9 @@ No pre-Broadway engagement recorded.
 | Doorman | Lane Stanley |
 | Doreen Regan | Mildred Mitchell |
 | Dr. Jeremiah Harlow | Thayer |
+| Dr. Jeremiah Harlow | Royal Thayer |
+| Finger Print Expert; High School Party | George Hunt |
+| Finger Print Expert; High School Party | Arthur Leonard |
 | Harry Donovan | Stanley Lindahl |
 | Herbert Stanislaws | George Fisher |
 | High School Party | Betty Manning |
@@ -364,6 +415,8 @@ No pre-Broadway engagement recorded.
 | High School Party | Arthur Leonard |
 | High School Party | Marjorie Manning |
 | High School Party | Mell Efrid |
+| High School Party; Police Photographer | Eugene Farrell |
+| Isadore Lipwitz | Sam Levene |
 | Isadore Lipwitz | Samuel Levene |
 | John Brophy | John Sharkey |
 | Jones | Jay Wilson |
@@ -386,6 +439,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -394,6 +451,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jo Graham |
 | director (staging) | Jo Graham |
 
 ## Design
@@ -404,6 +462,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alfred E Aarons, Sidney Wilmer, Walter Vincent |
 | producer | Sidney Wilmer |
 
 ## Stage Crew
@@ -418,6 +477,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hugh Stanislaus Stange |
 | playwright | Hugh Stanislaus Stange |
 
 ## Box Office
@@ -438,7 +498,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

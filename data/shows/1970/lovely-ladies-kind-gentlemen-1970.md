@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-12-26"
   opening: "1970-12-28"
   closing: "1971-01-09"
 counts:
-  previews: null
+  previews: 3
   performances: 19
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1970-12-28"
       end: "1971-01-09"
@@ -352,7 +352,188 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Okinawan/American; Cabot"
+      performer: "Stuart Craig Wood"
+      person_id: "101818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Astor"
+      performer: "Lady Astor"
+      person_id: "pbp-ladyastor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O'Malley; Okinawan/American"
+      performer: "Stephen Bolster"
+      person_id: "101206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daughter; Okinawan/American"
+      performer: "Tisa Chang"
+      person_id: "105164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Higa Jiga; Okinawan/American"
+      performer: "Lori Tan Chinn"
+      person_id: "68655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Okinawan/American; Swenson"
+      performer: "James Hobson"
+      person_id: "51655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Seiko; Okinawan/American"
+      performer: "Alvin Lum"
+      person_id: "4103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mancini; Okinawan/American"
+      performer: "Richard Nieves"
+      person_id: "93009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lipshitz; Okinawan/American"
+      performer: "Kirk Norman"
+      person_id: "63930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colombo; Okinawan/American"
+      performer: "Charlie J Rodriguez"
+      person_id: "17219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardone; Okinawan/American"
+      performer: "Dennis Roth"
+      person_id: "23077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Okinawan/American; Old Lady"
+      performer: "Sachi Shimizu"
+      person_id: "97746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ancient Man; Mr. Keora; Okinawan/American"
+      performer: "Sab Shimono"
+      person_id: "97731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Okinawan/American; Stock"
+      performer: "James B Spann"
+      person_id: "51186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Logan; Missionary; Okinawan/American"
+      performer: "David Steele"
+      person_id: "22311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Okinawan/American"
+      performer: "Sumiko"
+      person_id: "pbp-sumiko"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Oshira"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Okinawan/American"
+      performer: "Kenneth Urmston"
+      person_id: "63466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miller; Okinawan/American"
+      performer: "Jim Weston"
+      person_id: "55591"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Capt. Fisby"
+      performer: "Stephen Bolster"
+      person_id: "101206"
+      covers: null
+      start: null
+      end: null
+    - character: "Sakini"
+      performer: "JJ Jepson"
+      person_id: "49931"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Hokaida"
+      performer: "Alvin Lum"
+      person_id: "4103"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Oshira"
+      performer: "Sab Shimono"
+      person_id: "97731"
+      covers: null
+      start: null
+      end: null
+    - character: "Sgt. Gregovich"
+      performer: "James B Spann"
+      person_id: "51186"
+      covers: null
+      start: null
+      end: null
+    - character: "Lotus Blossom"
+      performer: "Sumiko"
+      person_id: "pbp-sumiko"
+      covers: null
+      start: null
+      end: null
+    - character: "Col. Wainwright Purdy III"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      covers: null
+      start: null
+      end: null
+    - character: "Capt. McLean"
+      performer: "Jim Weston"
+      person_id: "55591"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -376,6 +557,18 @@ people:
       role: "vocal music arranger"
       name: "Theodore Saidenberg"
       person_id: "104191"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julian Stein"
+      person_id: "61109"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Theodore Saidenberg"
+      person_id: "104191"
     - department: "direction"
       role: "associate choreographer"
       name: "Gary Menteer"
@@ -384,6 +577,18 @@ people:
       role: "choreographer"
       name: "Marc Breaux"
       person_id: "71984"
+    - department: "direction"
+      role: "Director"
+      name: "Lawrence Kasha"
+      person_id: "65327"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Marc Breaux"
+      person_id: "71984"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Gary Menteer"
+      person_id: "37741"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
@@ -396,6 +601,26 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Jack Mei Ling"
+      person_id: "50496"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Robert O'Bradovich"
+      person_id: "94606"
   producers:
     - role: "associate producer"
       name: "Ltd. Angus Equities"
@@ -403,6 +628,12 @@ people:
     - role: "producer"
       name: "Herman Levin"
       person_id: "46811"
+    - role: "Producer"
+      name: "Herman Levin"
+      person_id: "46811"
+    - role: "Associate Producer"
+      name: "Angus Equities, Ltd."
+      person_id: "pbp-angusequitiesltd"
   crew:
     - role: "stage manager"
       name: "Jim Weston"
@@ -410,6 +641,18 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Richard Hughes"
+      person_id: "92835"
+    - role: "Stage Manager"
+      name: "Robert Corpora"
+      person_id: "93913"
+    - role: "Stage Manager"
+      name: "Jim Weston"
+      person_id: "55591"
   orchestra: []
   replacements: []
 box_office:
@@ -456,11 +699,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -486,7 +726,7 @@ sources:
 
 # Lovely Ladies, Kind Gentlemen
 
-*Original musical · opened 28 December 1970 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 28 December 1970 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -497,12 +737,13 @@ Lovely Ladies, Kind Gentlemen is a musical with a book by John Patrick and music
 | Field | Value |
 | --- | --- |
 | Opened | 1970-12-28 |
-| Previewed from | — |
+| Previewed from | 1970-12-26 |
+| Previews | 3 |
 | Closed | 1971-01-09 |
 | Performances | 19 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -513,21 +754,34 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ancient Man; Mr. Keora; Okinawan/American | Sab Shimono |
 | Capt. Fisby | Ron Husmann |
 | Capt. McLean | Remak Ramsay |
+| Cardone; Okinawan/American | Dennis Roth |
 | Child | Dana Shimizu |
 | Child | Gene Profanato |
 | Child | June Angela |
 | Col. Wainwright Purdy III | David Burns |
+| Colombo; Okinawan/American | Charlie J Rodriguez |
 | Daughter | Tisa Chang |
+| Daughter; Okinawan/American | Tisa Chang |
 | Lady Astor | Astor |
+| Lady Astor | Lady Astor |
+| Lipshitz; Okinawan/American | Kirk Norman |
+| Logan; Missionary; Okinawan/American | David Steele |
 | Lotus Blossom | Eleanor Calbes |
+| Mancini; Okinawan/American | Richard Nieves |
 | Miller | Jim Weston |
+| Miller; Okinawan/American | Jim Weston |
 | Miss Higa Jiga | Lori Tan Chinn |
+| Miss Higa Jiga; Okinawan/American | Lori Tan Chinn |
 | Mr. Hokaida | Big Lee |
 | Mr. Keora | Sab Shimono |
 | Mr. Oshira | "ii" David Thomas |
+| Mr. Oshira | David Thomas |
 | Mr. Seiko | Alvin Lum |
+| Mr. Seiko; Okinawan/American | Alvin Lum |
+| O'Malley; Okinawan/American | Stephen Bolster |
 | Okinawan/American | Stephen Bolster |
 | Okinawan/American | Stephen Ross |
 | Okinawan/American | Stuart Craig Wood |
@@ -548,6 +802,7 @@ No pre-Broadway engagement recorded.
 | Okinawan/American | Joan Nelson |
 | Okinawan/American | Joe Milan |
 | Okinawan/American | Ken Urmston |
+| Okinawan/American | Kenneth Urmston |
 | Okinawan/American | Kirk Norman |
 | Okinawan/American | Marjory Edson |
 | Okinawan/American | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -555,6 +810,11 @@ No pre-Broadway engagement recorded.
 | Okinawan/American | Paul Charles |
 | Okinawan/American | Richard Nieves |
 | Okinawan/American | Rosalie King |
+| Okinawan/American | Sumiko |
+| Okinawan/American; Cabot | Stuart Craig Wood |
+| Okinawan/American; Old Lady | Sachi Shimizu |
+| Okinawan/American; Stock | James B Spann |
+| Okinawan/American; Swenson | James Hobson |
 | Old Lady | Sachi Shimizu |
 | Sakini | Kenneth Nelson |
 | Sgt. Gregovich | Lou Wills Jr. |
@@ -564,12 +824,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Capt. Fisby | Stephen Bolster | Understudy/Swing |
+| Capt. McLean | Jim Weston | Understudy/Swing |
+| Col. Wainwright Purdy III | David Thomas | Understudy/Swing |
+| Lotus Blossom | Sumiko | Understudy/Swing |
+| Mr. Hokaida | Alvin Lum | Understudy/Swing |
+| Mr. Oshira | Sab Shimono | Understudy/Swing |
+| Sakini | JJ Jepson | Understudy/Swing |
+| Sgt. Gregovich | James B Spann | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements | Theodore Saidenberg |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Julian Stein |
 | composer | Franklin Underwood |
 | dance music arranger | Albert Mello |
 | musical director | Julian Stein |
@@ -580,6 +856,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Gary Menteer |
+| Choreographer | Marc Breaux |
+| Director | Lawrence Kasha |
 | associate choreographer | Gary Menteer |
 | choreographer | Marc Breaux |
 
@@ -587,6 +866,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Hair Stylist | Jack Mei Ling |
+| Lighting Design | Thomas R Skelton |
+| Make-Up Design | Robert O'Bradovich |
+| Scenic Design | Oliver Smith |
 | costume designer | Freddy Wittop |
 | lighting designer | Thomas Skelton |
 | make-up designer | Robert O'Bradovich |
@@ -595,6 +879,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Angus Equities, Ltd. |
+| Company Manager | Joseph M Grossman |
+| General Manager | Max Allentuck |
+| Press Associate | Martin Shwartz |
+| Producer | Herman Levin |
 | associate producer | Ltd. Angus Equities |
 | company manager | Joseph M Grossman |
 | general manager | Max Allentuck |
@@ -605,6 +894,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Jim Weston, Richard Hughes, Robert Corpora |
 | production stage manager | Phil Friedman |
 | stage manager | Jim Weston |
 
@@ -616,6 +907,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Vernon J Sneider |
+| Based on the stage play "The Teahouse of the August Moon" | John Patrick |
+| Book | John Patrick |
+| Dance Arrangements | Albert Mello |
+| Lyrics | Franklin Underwood, Stan Freeman |
+| Music | Franklin Underwood, Stan Freeman |
+| Musical Direction | Theodore Saidenberg |
 | source material (based on novel) | Vernon J Sneider |
 
 ## Box Office
@@ -642,15 +940,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

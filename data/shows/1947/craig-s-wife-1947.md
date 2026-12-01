@@ -108,12 +108,23 @@ people:
       role: "director (staging)"
       name: "George Kelly"
       person_id: "38959"
+    - department: "direction"
+      role: "Staging"
+      name: "George Kelly"
+      person_id: "38959"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
+      name: "Gant Gaither"
+      person_id: "37574"
+    - role: "Producer"
       name: "Gant Gaither"
       person_id: "37574"
   crew: []
@@ -189,6 +200,7 @@ Craig's Wife is a 1925 play written by American playwright George Kelly. It won 
 | --- | --- |
 | Opened | 1947-02-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-04-12 |
 | Performances | 69 |
 | Intermissions | 0 |
@@ -221,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,18 +245,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Kelly |
 | director (staging) | George Kelly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Gant Gaither |
 | producer | Gant Gaither |
 
 ## Stage Crew
@@ -255,6 +274,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Kelly |
 | playwright | George Kelly |
 
 ## Box Office

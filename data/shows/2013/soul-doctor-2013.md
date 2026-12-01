@@ -13,13 +13,13 @@ dates:
   opening: "2013-08-15"
   closing: "2013-10-13"
 counts:
-  previews: null
-  performances: 0
+  previews: 32
+  performances: 66
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2013-08-15"
       end: "2013-10-13"
@@ -191,7 +191,186 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Holy Beggar; Flower Child"
+      performer: "Dianna Barger"
+      person_id: "23420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holy Beggar"
+      performer: "Tara Chambers"
+      person_id: "103077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holy Beggar"
+      performer: "Maria Kistner Conti"
+      person_id: "pbp-mariakistnerconti"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holy Beggar; Production Assistant"
+      performer: "Alexandra Frohlinger"
+      person_id: "2746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holy Beggar; Sinner"
+      performer: "Abdur Rahim Jackson"
+      person_id: "550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father/Rebbe"
+      performer: "Jamie Jackson"
+      person_id: "52348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Shlomo/Chassid/Joel; Young Eli Chaim/Chassid/Ira"
+      performer: "Ethan Khusidman"
+      person_id: "31916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holy Beggar; Band Leader"
+      performer: "Dillon Kondor"
+      person_id: "23582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holy Beggar; Blind Guitarist; Pastor"
+      performer: "Vasthy Mompoint"
+      person_id: "106747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reb Pinchas/Recording Engineer/Announcer"
+      performer: "Ron Orbach"
+      person_id: "95667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holy Beggar; Nazi; Backup Singer; Dr. Joel"
+      performer: "Ian Paget"
+      person_id: "47950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holy Beggar"
+      performer: "Heather Parcells"
+      person_id: "44884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moisheleh/Milt"
+      performer: "Michael Paternostro"
+      person_id: "79051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holy Beggar; Backup Singer"
+      performer: "JC Schuster"
+      person_id: "50023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holy Beggar; Synagogue President"
+      performer: "Eric J Stockton"
+      person_id: "31170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eli Chaim/The Holy Hippie"
+      performer: "Ryan Strand"
+      person_id: "97566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Shlomo/Chassid/Joel; Young Eli Chaim/Chassid/Ira"
+      performer: "Teddy Walsh"
+      person_id: "103362"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Shlomo"
+      performer: "Richard Cerato"
+      person_id: "92590"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Afra Hines"
+      person_id: "1255"
+      covers: null
+      start: null
+      end: null
+    - character: "Shlomo"
+      performer: "Jamie Jackson"
+      person_id: "52348"
+      covers: null
+      start: null
+      end: null
+    - character: "Eli Chaim/The Holy Hippie"
+      performer: "Ian Paget"
+      person_id: "47950"
+      covers: null
+      start: null
+      end: null
+    - character: "Nina"
+      performer: "Vasthy Mompoint"
+      person_id: "106747"
+      covers: null
+      start: null
+      end: null
+    - character: "Reb Pinchas/Recording Engineer/Announcer; Father/Rebbe"
+      performer: "Michael Paternostro"
+      person_id: "79051"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother"
+      performer: "Heather Parcells"
+      person_id: "44884"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Eli Chaim/Chassid/Ira"
+      performer: "Alexandra Frohlinger"
+      person_id: "2746"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth"
+      performer: "Dianna Barger"
+      person_id: "23420"
+      covers: null
+      start: null
+      end: null
+    - character: "Moisheleh/Milt"
+      performer: "JC Schuster"
+      person_id: "50023"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -215,6 +394,26 @@ people:
       role: "orchestrations"
       name: "Steve Margoshes"
       person_id: "101546"
+    - department: "music"
+      role: "Music Director"
+      name: "Seth Farber"
+      person_id: "99334"
+    - department: "music"
+      role: "Conductor"
+      name: "Seth Farber"
+      person_id: "99334"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "James Morgan"
+      person_id: "51938"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Francisco Centeno"
+      person_id: "35115"
+    - department: "music"
+      role: "Orchestrations & Additional Arrangements"
+      name: "Steve Margoshes"
+      person_id: "101546"
     - department: "direction"
       role: "choreographer"
       name: "Benoit Swan Pouffer"
@@ -235,6 +434,34 @@ people:
       role: "associate choreographer / creative consultant"
       name: "Michael Balderrama"
       person_id: "78437"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel S Wise"
+      person_id: "21056"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Benoit Swan Pouffer"
+      person_id: "9507"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Gina Rattan"
+      person_id: "40600"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Michael Balderrama"
+      person_id: "78437"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Chris McCoy"
+      person_id: "pbp-chrismccoy"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Joy Dewing"
+      person_id: "pbp-joydewing"
+    - department: "direction"
+      role: "(1924-2012) Artistic Director, Circle in the Square Theatre and Theatre School"
+      name: "Theodore Mann"
+      person_id: "104166"
     - department: "design"
       role: "hair designer"
       name: "Charles G LaPointe"
@@ -255,6 +482,66 @@ people:
       role: "scenic designer"
       name: "Neil Patel"
       person_id: "84157"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Neil Patel"
+      person_id: "84157"
+    - department: "design"
+      role: "Costume Design"
+      name: "Maggie Morgan"
+      person_id: "71649"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Wig & Hair Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Caleb Levengood"
+      person_id: "13994"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Angela Kahler"
+      person_id: "pbp-angelakahler"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Stephen Dobay"
+      person_id: "pbp-stephendobay"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amy Pedigo-Otto"
+      person_id: "pbp-amypedigootto"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Maggie Chan"
+      person_id: "pbp-maggiechan"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Gretchen Androsavich"
+      person_id: "42058"
+    - department: "design"
+      role: "Associate to the Hair Designer"
+      name: "Glenna Williamson"
+      person_id: "pbp-glennawilliamson"
   producers:
     - role: "producer"
       name: "Edward Steinberg"
@@ -265,6 +552,39 @@ people:
     - role: "executive producer"
       name: "Red Awning"
       person_id: "91923"
+    - role: "Producer"
+      name: "Jeremy Chess"
+      person_id: "pbp-jeremychess"
+    - role: "Executive Producer"
+      name: "Red Awning"
+      person_id: "91923"
+    - role: "Producer"
+      name: "Jerome Levy"
+      person_id: "pbp-jeromelevy"
+    - role: "Producer"
+      name: "Robert Beckwitt"
+      person_id: "pbp-robertbeckwitt"
+    - role: "Producer"
+      name: "Edward Steinberg"
+      person_id: "28312"
+    - role: "Producer"
+      name: "Joel Kahn"
+      person_id: "pbp-joelkahn"
+    - role: "Producer"
+      name: "Danny Boy Productions"
+      person_id: "pbp-dannyboyproductions"
+    - role: "Associate Producer"
+      name: "Elaine Prager"
+      person_id: "28918"
+    - role: "Associate Producer"
+      name: "Brian Murray"
+      person_id: "12918"
+    - role: "Associate Producer"
+      name: "David Haft"
+      person_id: "pbp-davidhaft"
+    - role: "Associate Producer"
+      name: "Bernard Michael"
+      person_id: "pbp-bernardmichael"
   crew:
     - role: "stage manager"
       name: "Brian Bogin"
@@ -275,7 +595,53 @@ people:
     - role: "production stage manager"
       name: "Peter Wolf"
       person_id: "89484"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Stage Manager"
+      name: "Brian Bogin"
+      person_id: "12805"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
+    - role: "Production Stage Manager"
+      name: "Brian Bogin"
+      person_id: "12805"
+    - role: "Stage Manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
+    - role: "Assistant Stage Manager"
+      name: "Sarah Testerman"
+      person_id: "pbp-sarahtesterman"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Seth Farber"
+      person_id: "99334"
+      chair: null
+    - instrument: "Bass"
+      performer: "Francisco Centeno"
+      person_id: "35115"
+      chair: null
+    - instrument: "Cello"
+      performer: "Tara Chambers"
+      person_id: "103077"
+      chair: null
+    - instrument: "Drums"
+      performer: "Clint de Ganon"
+      person_id: "19149"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Dillon Kondor"
+      person_id: "23582"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Eric J Stockton"
+      person_id: "31170"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maria Kistner Conti"
+      person_id: "pbp-mariakistnerconti"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -370,11 +736,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -398,7 +761,7 @@ sources:
 
 # Soul Doctor
 
-*Original musical · opened 15 August 2013 at the Circle in the Square (Broadway), New York*
+*Original musical · opened 15 August 2013 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -410,11 +773,12 @@ Soul Doctor - Journey of a Rockstar Rabbi is a Broadway musical that details the
 | --- | --- |
 | Opened | 2013-08-15 |
 | Previewed from | 2013-07-17 |
+| Previews | 32 |
 | Closed | 2013-10-13 |
-| Performances | unknown |
+| Performances | 66 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -426,8 +790,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Eli Chaim / The Holy Hippie | Ryan Strand |
+| Eli Chaim/The Holy Hippie | Ryan Strand |
+| Father/Rebbe | Jamie Jackson |
 | Father/Rebbe /Cop / Ram Das, u/s Shlomo | Jamie Jackson |
+| Holy Beggar | Tara Chambers |
+| Holy Beggar | Heather Parcells |
 | Holy Beggar | Abdur Rahim Jackson |
+| Holy Beggar | Maria Kistner Conti |
 | Holy Beggar / Cellist | Tara Chambers |
 | Holy Beggar / Guitarist | Dillon Kondor |
 | Holy Beggar / Guitarist | Eric J Stockton |
@@ -438,27 +807,59 @@ No pre-Broadway engagement recorded.
 | Holy Beggar, u/s Nina | Vasthy Mompoint |
 | Holy Beggar, u/s Ruth | Dianna Barger |
 | Holy Beggar, u/s Young Eli Chaim / Ira | Alexandra Frohlinger |
+| Holy Beggar; Backup Singer | JC Schuster |
+| Holy Beggar; Band Leader | Dillon Kondor |
+| Holy Beggar; Blind Guitarist; Pastor | Vasthy Mompoint |
+| Holy Beggar; Flower Child | Dianna Barger |
+| Holy Beggar; Nazi; Backup Singer; Dr. Joel | Ian Paget |
+| Holy Beggar; Production Assistant | Alexandra Frohlinger |
+| Holy Beggar; Sinner | Abdur Rahim Jackson |
+| Holy Beggar; Synagogue President | Eric J Stockton |
 | Moisheleh / Milt / Timothy Leary, u/s Father / Rebbe / Cop, u/s Reb Pinchas / Recording Engineer / Cop/ Ram Da | Michael Paternostro |
+| Moisheleh/Milt | Michael Paternostro |
 | Mother | Jacqueline Antaramian |
 | Nina | Amber Iman |
 | Reb Pinchas / Engineer / Announcer | Ron Orbach |
+| Reb Pinchas/Recording Engineer/Announcer | Ron Orbach |
 | Ruth | Zarah Mahler |
 | Shlomo | Eric Anderson |
 | Swing / Dance Captain | Afra Hines |
 | Swing, u/s Shlomo | Richard Cerato |
 | Young Shlomo / Joel, Young Eli Chaim / Ira | Teddy Walsh |
 | Young Shlomo / Joel, Young Eli Chaim / Ira | Ethan Khusidman |
+| Young Shlomo/Chassid/Joel; Young Eli Chaim/Chassid/Ira | Teddy Walsh |
+| Young Shlomo/Chassid/Joel; Young Eli Chaim/Chassid/Ira | Ethan Khusidman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Eli Chaim/The Holy Hippie | Ian Paget | Understudy/Swing |
+| Moisheleh/Milt | JC Schuster | Understudy/Swing |
+| Mother | Heather Parcells | Understudy/Swing |
+| Nina | Vasthy Mompoint | Understudy/Swing |
+| Reb Pinchas/Recording Engineer/Announcer; Father/Rebbe | Michael Paternostro | Understudy/Swing |
+| Ruth | Dianna Barger | Understudy/Swing |
+| Shlomo | Jamie Jackson | Understudy/Swing |
+| Swing | Afra Hines | Understudy/Swing |
+| Swing; Shlomo | Richard Cerato | Understudy/Swing |
+| Young Eli Chaim/Chassid/Ira | Alexandra Frohlinger | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Francisco Centeno |
+| Associate Music Director | James Morgan |
+| Conductor | Seth Farber |
+| Music Director | Seth Farber |
+| Orchestrations & Additional Arrangements | Steve Margoshes |
 | composer | Steve Margoshes |
 | lyricist / co-creator | David Schechter |
 | music director / conductor / arrangements | Seth Farber |
@@ -469,6 +870,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| (1924-2012) Artistic Director, Circle in the Square Theatre and Theatre School | Theodore Mann |
+| Assistant Director | Chris McCoy |
+| Associate Choreographer | Michael Balderrama |
+| Associate Director | Gina Rattan |
+| Casting Director | Joy Dewing |
+| Choreographer | Benoit Swan Pouffer |
+| Director | Daniel S Wise |
 | associate choreographer / creative consultant | Michael Balderrama |
 | associate director / dramaturg | Gina Rattan |
 | author / director | Daniel S Wise |
@@ -479,6 +887,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amy Pedigo-Otto, Maggie Chan |
+| Assistant Hair Designer | Gretchen Androsavich |
+| Assistant Lighting Designer | Ken Wills |
+| Assistant Scenic Designer | Stephen Dobay |
+| Associate Costume Designer | Angela Kahler |
+| Associate Lighting Designer | Joel Shier |
+| Associate Scenic Designer | Caleb Levengood |
+| Associate to the Hair Designer | Glenna Williamson |
+| Costume Design | Maggie Morgan |
+| Lighting Design | Jeff Croiter |
+| Scenic Design | Neil Patel |
+| Sound Design | David Patridge, John Shivers |
+| Wig & Hair Design | Charles G LaPointe |
 | costume designer | Maggie Morgan |
 | hair designer | Charles G LaPointe |
 | lighting designer | Jeff Croiter |
@@ -489,6 +910,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SpotCo |
+| Assistant Company Manager | Rebecca Azenberg |
+| Associate Producer | Bernard Michael, Brian Murray, David Haft, Elaine Prager |
+| Company Manager | Kate Egan |
+| Executive Producer | Red Awning |
+| General Manager | Bespoke Theatricals, Steve Dow |
+| General Manager, Circle in the Square | Susan Frankel |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Press Representative | Billy Zavelson, Danielle McGarry, Don Summa, Richard Kornberg |
+| Producer | Danny Boy Productions, Edward Steinberg, Jeremy Chess, Jerome Levy, Joel Kahn, Robert Beckwitt |
+| Website/Interactive Marketing | SpotCo |
 | associate producer | Elaine Prager |
 | executive producer | Red Awning |
 | producer | Edward Steinberg |
@@ -497,18 +929,55 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lisa Buxbaum, Sarah Testerman |
+| Production Stage Manager | Brian Bogin, Peter Wolf |
+| Stage Manager | Brian Bogin, Lisa Buxbaum |
 | assistant stage manager | Lisa Buxbaum |
 | production stage manager | Peter Wolf |
 | stage manager | Brian Bogin |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Francisco Centeno |
+| Cello | Tara Chambers |
+| Drums | Clint de Ganon |
+| Guitar | Dillon Kondor, Eric J Stockton |
+| Keyboards | Seth Farber |
+| Violin | Maria Kistner Conti |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Shlomo Carlebach |
+| Additional Material | Neshama Carlebach |
+| Archival Photography | Matthew Dunivan |
+| Arrangements | Seth Farber |
+| Based on the real life story of | Shlomo Carlebach |
+| Book | Daniel S Wise |
+| Co-Creator | Daniel S Wise, David Schechter |
+| Conceived by | Jeremy Chess |
+| Creative Advisor | Wendy C Goldberg |
+| Creative Consultant | Michael Balderrama |
+| Dance Captain | Afra Hines |
+| Dialect Consultant | Stephen Gabis |
+| Dramaturg | Gina Rattan |
+| Lyrics | David Schechter |
+| Music | Shlomo Carlebach |
+| Music Coordinator | Antoine Silverman |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
+| Music Supervision/Arrangements | Brian Koonin |
+| Original New York workshop production presented by | The National Yiddish Theatre – Folksbiene |
+| President of Circle in the Square Theatre and Theatre School | Paul Libin |
+| Production Consultant | Production+Core |
+| Production Management | Aurora Productions |
+| Production Photography | Carol Rosegg |
+| Production Staff | Circle in the Square Theatre School |
+| Promotions | Leanne Schanzer Promotions |
+| Synthesizer Programmer | Randy Cohen |
+| Vocal Coach | Andrea Green |
 | additional material | Neshama Carlebach |
 | creative advisor | Wendy C Goldberg |
 | music coordinator | Antoine Silverman |
@@ -550,13 +1019,9 @@ He and Nina Simone end the show back in Vienna, performing a concert in memory o
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

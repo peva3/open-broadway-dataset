@@ -14,7 +14,7 @@ dates:
   closing: "2016-08-21"
 counts:
   previews: null
-  performances: 0
+  performances: 565
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -205,7 +205,332 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Tony Yazbeck"
+      person_id: "105993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alfie Boe"
+      person_id: "pbp-alfieboe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Frohman; Captain James Hook"
+      performer: "Kelsey Grammer"
+      person_id: "63120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marc Kudisch"
+      person_id: "72019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Slade Smith"
+      person_id: "87993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Terrence Mann"
+      person_id: "103492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anthony Warlow"
+      person_id: "6279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia Llewelyn Davies"
+      performer: "Laura Michelle Kelly"
+      person_id: "64977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. du Maurier"
+      performer: "Carolee Carmello"
+      person_id: "14884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sally Ann Triplett"
+      person_id: "pbp-sallyanntriplett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sandy Duncan"
+      person_id: "98539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dana Costello"
+      person_id: "20780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Llewelyn Davies [Alternate]; Michael Llewelyn Davies [Alternate]"
+      performer: "Alex Dreier"
+      person_id: "2475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eli Tokash"
+      person_id: "pbp-elitokash"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex Dreier"
+      person_id: "2475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Llewelyn Davies; Peter Llewelyn Davies [Alternate]"
+      performer: "Jackson Demott Hill"
+      person_id: "50847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dylan Boyd"
+      person_id: "pbp-dylanboyd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Casey Butler"
+      person_id: "pbp-caseybutler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christian Michael Camporin"
+      person_id: "pbp-christianmichaelcamporin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack McCarthy"
+      person_id: "pbp-jackmccarthy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Llewelyn Davies [Alternate]; Peter Llewelyn Davies; Jack Llewelyn Davies"
+      performer: "Christopher Paul Richards"
+      person_id: "18131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Llewelyn Davies; Michael Llewelyn Davies"
+      performer: "Hayden Signoretti"
+      person_id: "44675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porthos"
+      performer: "Jack"
+      person_id: "pbp-jack"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Jones; Ensemble"
+      performer: "Courtney Balan"
+      person_id: "19899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dana Costello"
+      person_id: "20780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Colin Cunliffe"
+      person_id: "19308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Hook (Acting Troupe); Ensemble"
+      performer: "Rory Donovan"
+      person_id: "95893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elliot; Ensemble"
+      performer: "Chris Dwan"
+      person_id: "17697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Cromer; Ensemble"
+      performer: "Josh Lamon"
+      person_id: "60311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Pan; Ensemble"
+      performer: "Melanie Moore"
+      person_id: "78048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily; Wendy (Acting Troupe); Ensemble"
+      performer: "Emma Sofia"
+      person_id: "pbp-emmasofia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert; Ensemble"
+      performer: "Jonathan Ritter"
+      person_id: "59185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Cannan; Ensemble"
+      performer: "Tyley Ross"
+      person_id: "106354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Julius Anthony Rubio"
+      person_id: "61325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Henshaw; Ensemble"
+      performer: "Paul Slade Smith"
+      person_id: "87993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ron Todorowski"
+      person_id: "95701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Bassett; Ensemble"
+      performer: "Jessica Vosk"
+      person_id: "55208"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Jackson Demott Hill"
+      person_id: "50847"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; J.M. Barrie"
+      performer: "Kevin Kern"
+      person_id: "63653"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Fredric Rodriguez Odgaard"
+      person_id: "pbp-fredricrodriguezodgaard"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jaime Verazin"
+      person_id: "51081"
+      covers: null
+      start: null
+      end: null
+    - character: "J.M. Barrie"
+      performer: "Tyley Ross"
+      person_id: "106354"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Frohman; Captain James Hook"
+      performer: "Rory Donovan"
+      person_id: "95893"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Frohman; Captain James Hook"
+      performer: "Paul Slade Smith"
+      person_id: "87993"
+      covers: null
+      start: null
+      end: null
+    - character: "Sylvia Llewelyn Davies; Mrs. du Maurier; Mary Barrie"
+      performer: "Courtney Balan"
+      person_id: "19899"
+      covers: null
+      start: null
+      end: null
+    - character: "Sylvia Llewelyn Davies; Mary Barrie"
+      performer: "Dana Costello"
+      person_id: "20780"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. du Maurier"
+      performer: "Jessica Vosk"
+      person_id: "55208"
+      covers: null
+      start: null
+      end: null
+    - character: "Porthos"
+      performer: "Jill"
+      person_id: "pbp-jill"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -219,6 +544,34 @@ people:
       person_id: "76121"
     - department: "music"
       role: "orchestrator"
+      name: "Simon Hale"
+      person_id: "100284"
+    - department: "music"
+      role: "Music Director"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Conductor"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Gardos"
+      person_id: "21757"
+    - department: "music"
+      role: "Music Director"
+      name: "Fred Lassen"
+      person_id: "36510"
+    - department: "music"
+      role: "Conductor"
+      name: "Fred Lassen"
+      person_id: "36510"
+    - department: "music"
+      role: "Dance and Incidental Music Arrangements"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Orchestrations"
       name: "Simon Hale"
       person_id: "100284"
     - department: "direction"
@@ -241,6 +594,30 @@ people:
       role: "associate director"
       name: "Nancy Harrington"
       person_id: "83494"
+    - department: "direction"
+      role: "Director"
+      name: "Diane Paulus"
+      person_id: "23403"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Mia Michaels"
+      person_id: "78379"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mia Walker"
+      person_id: "78388"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Kevin Wilson"
+      person_id: "63728"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jaime Verazin"
+      person_id: "51081"
     - department: "design"
       role: "projection design"
       name: "Jon Driscoll"
@@ -265,6 +642,70 @@ people:
       role: "costume design"
       name: "Suttirat Larlarb"
       person_id: "102287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Suttirat Larlarb"
+      person_id: "102287"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Projection Design"
+      name: "Jon Driscoll"
+      person_id: "59025"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair & Make Up Design"
+      name: "Richard Mawbey"
+      person_id: "92966"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Mary Hamrick"
+      person_id: "75835"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Martin Schnellinger"
+      person_id: "pbp-martinschnellinger"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Gemma Carrington"
+      person_id: "pbp-gemmacarrington"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Brian Hsieh"
+      person_id: "12875"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Seth Bodie"
+      person_id: "pbp-sethbodie"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Lizzie Donelan"
+      person_id: "pbp-lizziedonelan"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Vocal Designer"
+      name: "AnnMarie Milazzo"
+      person_id: "5475"
   producers:
     - role: "executive producer"
       name: "Fran Weissler"
@@ -275,6 +716,39 @@ people:
     - role: "producer"
       name: "Sh. Mohammed Y. El Khereiji"
       person_id: "99449"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Producer"
+      name: "Madison Square Garden Company"
+      person_id: "pbp-madisonsquaregardencompany"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "Ron Burkle"
+      person_id: "pbp-ronburkle"
+    - role: "Producer"
+      name: "Radenko Milakovic"
+      person_id: "pbp-radenkomilakovic"
+    - role: "Producer"
+      name: "Bryan Cranston"
+      person_id: "13291"
+    - role: "Producer"
+      name: "Harvey Weinstein"
+      person_id: "44605"
+    - role: "Executive Producer, National Artists Management Company"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Executive Producer, National Artists Management Company"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "Executive Producer, Weinstein Live Entertainment"
+      name: "Victoria Parker"
+      person_id: "pbp-victoriaparker"
+    - role: "Associate Producer"
+      name: "Julie Oh"
+      person_id: "61226"
   crew:
     - role: "production stage manager"
       name: "C Randall White"
@@ -285,8 +759,194 @@ people:
     - role: "assistant stage manager"
       name: "Sharika Niles"
       person_id: "99509"
-  orchestra: []
-  replacements: []
+    - role: "Head Props"
+      name: "Lonnie Goertz"
+      person_id: "pbp-lonniegoertz"
+    - role: "Assistant Props"
+      name: "Christopher DeLuise"
+      person_id: "pbp-christopherdeluise"
+    - role: "Production Stage Manager"
+      name: "C Randall White"
+      person_id: "13826"
+    - role: "Stage Manager"
+      name: "Kathleen E Purvis"
+      person_id: "62470"
+    - role: "Assistant Stage Manager"
+      name: "Sharika Niles"
+      person_id: "99509"
+    - role: "Production Stage Manager"
+      name: "Linda Marvel"
+      person_id: "67791"
+    - role: "Production Stage Manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Production Stage Manager"
+      name: "Kathleen E Purvis"
+      person_id: "62470"
+    - role: "Stage Manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+    - role: "Stage Manager"
+      name: "Michael Wilhoite"
+      person_id: "79293"
+    - role: "Assistant Stage Manager"
+      name: "Michael Wilhoite"
+      person_id: "79293"
+    - role: "Stage Manager"
+      name: "Matthew Leiner"
+      person_id: "76726"
+    - role: "Assistant Stage Manager"
+      name: "Genevieve Kersh"
+      person_id: "pbp-genevievekersh"
+    - role: "Assistant Stage Manager"
+      name: "Jason Hindelang"
+      person_id: "53129"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Mary Mitchell Campbell"
+      person_id: "76121"
+      chair: null
+    - instrument: "Keyboard/Accordion"
+      performer: "David Gardos"
+      person_id: "21757"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Janet Axelrod"
+      person_id: "pbp-janetaxelrod"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Alden Banta"
+      person_id: "2356"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Alex Bender"
+      person_id: "2456"
+      chair: null
+    - instrument: "Trombone"
+      performer: "John Allred"
+      person_id: "56766"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dave Roth"
+      person_id: "21444"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rich Mercurio"
+      person_id: "92442"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Sean Driscoll"
+      person_id: "pbp-seandriscoll"
+      chair: null
+    - instrument: "Guitar/Keyboard"
+      performer: "Matt Hinkley"
+      person_id: "76587"
+      chair: null
+    - instrument: "Violin"
+      performer: "Justin Smith"
+      person_id: "61600"
+      chair: null
+    - instrument: "Viola/Violin"
+      performer: "Robert Taylor"
+      person_id: "94883"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Hewitt Roth"
+      person_id: "98734"
+      chair: null
+    - instrument: "Basses"
+      performer: "Brian Hamm"
+      person_id: "12865"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Fred Lassen"
+      person_id: "36510"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Devin DiMauro"
+      person_id: "pbp-devindimauro"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tim Leopold"
+      person_id: "pbp-timleopold"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joe Mowatt"
+      person_id: "56438"
+      chair: null
+    - instrument: "Drums"
+      performer: "Joe Choroszewski"
+      person_id: "pbp-joechoroszewski"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Craig Magnano"
+      person_id: "pbp-craigmagnano"
+      chair: null
+    - instrument: "Keyboard/Accordion"
+      performer: "Matthew Antonio Perri"
+      person_id: "pbp-matthewantonioperri"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Cameron Bond"
+      person_id: "14036"
+      character: "Captain Hook (Acting Troupe); Ensemble; J.M. Barrie"
+    - role: "Replacement Performer"
+      name: "Jessica Lee Goldyn"
+      person_id: "55178"
+      character: "Emily; Ensemble; Wendy (Acting Troupe)"
+    - role: "Replacement Performer"
+      name: "Matt Wolpe"
+      person_id: "pbp-mattwolpe"
+      character: "Ensemble; Lord Cannan; Captain James Hook; Charles Frohman"
+    - role: "Replacement Performer"
+      name: "Crystal Kellogg"
+      person_id: "pbp-crystalkellogg"
+      character: "Ensemble; Mary Barrie"
+    - role: "Replacement Performer"
+      name: "Kristy Cates"
+      person_id: "64191"
+      character: "Ensemble; Miss Bassett; Mrs. du Maurier"
+    - role: "Replacement Performer"
+      name: "Ixchel Cuellar"
+      person_id: "pbp-ixchelcuellar"
+      character: "Ensemble; Miss Bassett; Swing"
+    - role: "Replacement Performer"
+      name: "Robert Anthony Jones"
+      person_id: "pbp-robertanthonyjones"
+      character: "Ensemble; Mr. Cromer"
+    - role: "Replacement Performer"
+      name: "Lance Roberts"
+      person_id: "64562"
+      character: "Ensemble; Mr. Henshaw; Captain James Hook; Charles Frohman"
+    - role: "Replacement Performer"
+      name: "Matthew Tiberi"
+      person_id: "pbp-matthewtiberi"
+      character: "Ensemble; Mr. Henshaw; Swing"
+    - role: "Replacement Performer"
+      name: "Amy Yakima"
+      person_id: "pbp-amyyakima"
+      character: "Ensemble; Peter Pan"
+    - role: "Replacement Performer"
+      name: "Francesca Granell"
+      person_id: "34907"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Alison Solomon"
+      person_id: "3610"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Heather Parcells"
+      person_id: "44884"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Nick McGough"
+      person_id: "pbp-nickmcgough"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Erica Mansfield"
+      person_id: "31305"
+      character: "Swing; Mary Barrie"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-03-15"
@@ -695,11 +1355,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -736,8 +1394,9 @@ After a 17-month Broadway run, Finding Neverland closed on 21 August 2016, and b
 | --- | --- |
 | Opened | 2015-04-15 |
 | Previewed from | 2015-03-15 |
+| Previews | unknown |
 | Closed | 2016-08-21 |
-| Performances | unknown |
+| Performances | 565 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Lunt-Fontanne Theatre, New York |
@@ -751,42 +1410,116 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Albert; Ensemble | Jonathan Ritter |
+| Captain Hook (Acting Troupe); Ensemble | Rory Donovan |
 | Charles Frohman | Kelsey Grammer |
+| Charles Frohman; Captain James Hook | Kelsey Grammer |
+| Elliot; Ensemble | Chris Dwan |
+| Emily; Wendy (Acting Troupe); Ensemble | Emma Sofia |
 | Ensemble | Chris Dwan |
+| Ensemble | Colin Cunliffe |
 | Ensemble | Courtney Balan |
+| Ensemble | Dana Costello |
 | Ensemble | Jonathan Ritter |
+| Ensemble | Julius Anthony Rubio |
 | Ensemble | Mary Page Nance |
 | Ensemble | Paul Slade Smith |
+| Ensemble | Ron Todorowski |
 | George Llewelyn Davies | Sawyer Nunes |
+| George Llewelyn Davies [Alternate]; Peter Llewelyn Davies; Jack Llewelyn Davies | Christopher Paul Richards |
+| George Llewelyn Davies; Peter Llewelyn Davies [Alternate] | Jackson Demott Hill |
 | J.M. Barrie | Matthew Morrison |
 | Jack Llewelyn Davies | Christopher Paul Richards |
 | Jack Llewelyn Davies | Hayden Signoretti |
+| Jack Llewelyn Davies [Alternate]; Michael Llewelyn Davies [Alternate] | Alex Dreier |
+| Jack Llewelyn Davies; Michael Llewelyn Davies | Hayden Signoretti |
 | Lord Cannan | Tyley Ross |
+| Lord Cannan; Ensemble | Tyley Ross |
 | Madame du Maurier | Carolee Carmello |
 | Mary Barrie | Teal Wicks |
 | Michael Llewelyn Davies | Alex Dreier |
 | Michael Llewelyn Davies | Noah Hinsdale |
+| Miss Bassett; Ensemble | Jessica Vosk |
+| Miss Jones; Ensemble | Courtney Balan |
 | Miss Potter | Dana Costello |
 | Mr. Cromer | Josh Lamon |
+| Mr. Cromer; Ensemble | Josh Lamon |
+| Mr. Henshaw; Ensemble | Paul Slade Smith |
 | Mr. Turpin | Rory Donovan |
+| Mrs. du Maurier | Carolee Carmello |
 | Peter Llewelyn Davies | Aidan Gemme |
 | Peter Llewelyn Davies | Jackson Demott Hill |
 | Peter Pan | Melanie Moore |
+| Peter Pan; Ensemble | Melanie Moore |
+| Porthos | Jack |
 | Servant | JC Schuster |
 | Servant | Ron Todorowski |
+| Sylvia Llewelyn Davies | Laura Michelle Kelly |
 | Sylvia Llewelyn Davis | Laura Michelle Kelly |
+| Unnamed role | Terrence Mann |
+| Unnamed role | Tony Yazbeck |
+| Unnamed role | Dana Costello |
+| Unnamed role | Alex Dreier |
+| Unnamed role | Anthony Warlow |
+| Unnamed role | Marc Kudisch |
+| Unnamed role | Paul Slade Smith |
+| Unnamed role | Sandy Duncan |
+| Unnamed role | Alfie Boe |
+| Unnamed role | Casey Butler |
+| Unnamed role | Christian Michael Camporin |
+| Unnamed role | Dylan Boyd |
+| Unnamed role | Eli Tokash |
+| Unnamed role | Jack McCarthy |
+| Unnamed role | Sally Ann Triplett |
 | Wendy | Emma Pfaeffle |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles Frohman; Captain James Hook | Paul Slade Smith | Understudy/Swing |
+| Charles Frohman; Captain James Hook | Rory Donovan | Understudy/Swing |
+| J.M. Barrie | Tyley Ross | Understudy/Swing |
+| Mrs. du Maurier | Jessica Vosk | Understudy/Swing |
+| Porthos | Jill | Understudy/Swing |
+| Swing | Jackson Demott Hill | Understudy/Swing |
+| Swing | Jaime Verazin | Understudy/Swing |
+| Swing | Fredric Rodriguez Odgaard | Understudy/Swing |
+| Swing; J.M. Barrie | Kevin Kern | Understudy/Swing |
+| Sylvia Llewelyn Davies; Mary Barrie | Dana Costello | Understudy/Swing |
+| Sylvia Llewelyn Davies; Mrs. du Maurier; Mary Barrie | Courtney Balan | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Hook (Acting Troupe); Ensemble; J.M. Barrie | Cameron Bond | Replacement Performer |
+| Emily; Ensemble; Wendy (Acting Troupe) | Jessica Lee Goldyn | Replacement Performer |
+| Ensemble; Lord Cannan; Captain James Hook; Charles Frohman | Matt Wolpe | Replacement Performer |
+| Ensemble; Mary Barrie | Crystal Kellogg | Replacement Performer |
+| Ensemble; Miss Bassett; Mrs. du Maurier | Kristy Cates | Replacement Performer |
+| Ensemble; Miss Bassett; Swing | Ixchel Cuellar | Replacement Performer |
+| Ensemble; Mr. Cromer | Robert Anthony Jones | Replacement Performer |
+| Ensemble; Mr. Henshaw; Captain James Hook; Charles Frohman | Lance Roberts | Replacement Performer |
+| Ensemble; Mr. Henshaw; Swing | Matthew Tiberi | Replacement Performer |
+| Ensemble; Peter Pan | Amy Yakima | Replacement Performer |
+| Swing | Francesca Granell | Replacement Performer |
+| Swing | Alison Solomon | Replacement Performer |
+| Swing | Heather Parcells | Replacement Performer |
+| Swing | Nick McGough | Replacement Performer |
+| Swing; Mary Barrie | Erica Mansfield | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | David Gardos |
+| Conductor | Fred Lassen, Mary Mitchell Campbell |
+| Dance and Incidental Music Arrangements | David Chase |
+| Music Director | Fred Lassen, Mary Mitchell Campbell |
+| Orchestrations | Simon Hale |
 | music director | Mary Mitchell Campbell |
 | music supervision/dance and incidental music arrangements | David Chase |
 | orchestrator | Simon Hale |
@@ -795,6 +1528,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Jaime Verazin, Kevin Wilson |
+| Assistant Director | Mia Walker |
+| Associate Director | Nancy Harrington |
+| Choreographer | Mia Michaels |
+| Director | Diane Paulus |
 | assistant choreographer | Jaime Verazin |
 | assistant director | Mia Walker |
 | associate director | Nancy Harrington |
@@ -805,6 +1543,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Lizzie Donelan, Seth Bodie |
+| Assistant Lighting Designer | Nick Solyom |
+| Associate Costume Designer | Martin Schnellinger |
+| Associate Lighting Designer | Joel Shier |
+| Associate Projection Designer | Gemma Carrington |
+| Associate Scenic Designer | Mary Hamrick, Orit Jacoby Carroll |
+| Associate Sound Designer | Brian Hsieh |
+| Costume Design | Suttirat Larlarb |
+| Hair & Make Up Design | Richard Mawbey |
+| Lighting Design | Kenneth Posner |
+| Projection Design | Jon Driscoll |
+| Scenic Design | Scott Pask |
+| Sound Design | Jonathan Deans |
+| Vocal Designer | AnnMarie Milazzo |
 | costume design | Suttirat Larlarb |
 | hair and makeup design | Richard Mawbey |
 | lighting design | Kenneth Posner |
@@ -816,6 +1568,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Tyler Forrest |
+| Associate General Manager | Amanda Murray |
+| Associate Producer | Julie Oh |
+| Casting | Patrick Goodwin, Telsey + Company |
+| Company Manager | Bill Schaeffer, Daniel Hoyos, Dave Harris, Marion Taylor |
+| Executive Producer, National Artists Management Company | Alecia Parker, Barry &amp; Fran Weissler |
+| Executive Producer, Weinstein Live Entertainment | Victoria Parker |
+| General Manager | BJ Holt |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Billy Zavelson |
+| Producer | Bryan Cranston, Harvey Weinstein, Len Blavatnik, Madison Square Garden Company, Radenko Milakovic, Ron Burkle, Weinstein Live Entertainment |
 | associate producer | Julie Oh |
 | casting | Telsey + Company |
 | executive producer | Fran Weissler |
@@ -826,18 +1590,58 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Props | Christopher DeLuise |
+| Assistant Stage Manager | Genevieve Kersh, Jason Hindelang, Michael Wilhoite, Sharika Niles |
+| Head Props | Lonnie Goertz |
+| Production Stage Manager | C Randall White, Kathleen E Purvis, Linda Marvel, Tripp Phillips |
+| Stage Manager | Kathleen E Purvis, Matthew Aaron Stern, Matthew Leiner, Michael Wilhoite |
 | assistant stage manager | Sharika Niles |
 | production stage manager | C Randall White |
 | stage manager | Kathleen E Purvis |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Basses | Brian Hamm |
+| Cello | Sarah Hewitt Roth |
+| Drums | Joe Choroszewski, Rich Mercurio |
+| Guitar/Keyboard | Matt Hinkley |
+| Guitars | Craig Magnano, Sean Driscoll |
+| Keyboard | Fred Lassen, Mary Mitchell Campbell |
+| Keyboard/Accordion | David Gardos, Matthew Antonio Perri |
+| Percussion | Dave Roth, Joe Mowatt |
+| Reeds | Alden Banta, Devin DiMauro, Janet Axelrod |
+| Trombone | John Allred |
+| Trumpet | Alex Bender, Tim Leopold |
+| Viola/Violin | Robert Taylor |
+| Violin | Justin Smith |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Air Sculptor | Daniel Wurtzel |
+| Animal Training | Bambi Brook |
+| Assistant Dance Captain | Alison Solomon, Ryan Worsing |
+| Based on the Miramax motion picture written by | David Magee |
+| Based on the play <i>The Man Who Was Peter Pan</i> by | Allan Knee |
+| Book | James Graham |
+| Dance Captain | Jaime Verazin, Julius Anthony Rubio, Ryan Worsing |
+| Dialect Coach | Dawn-Elin Fraser |
+| Electronic Music Design | Jeff Marder |
+| Flying Effects | Production Resource Group, ZFX, Inc. |
+| Illusions | Paul Kieve |
+| Lyrics | Eliot Kennedy, Gary Barlow |
+| Music | Eliot Kennedy, Gary Barlow |
+| Music Coordinator | Howard Joines |
+| Music Copying | Emily Grishman, Emily Grishman Music Preparation, Katharine Edmonds |
+| Music Supervision | David Chase |
+| Produced in association with | American Repertory Theater, Broadway+Across+America, Chad Dubea, Dalip Pathak, Howard Milstein, Jason Blum, Jean Doumanian, Jeremiah J Harris, Jimmy Sommers, Marvin Peart, Michael Cohl, Nederlander Presentations Inc, Peter Stavola, Rick Gerson, Rodgin Cohen, Sh. Mohammed Y. El Khereiji, Stephen Bronfman, Steve Rattner, Terry Allen Kramer |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Carol Rosegg |
+| Public Relations Assistant | Rachel Baldock |
+| Synthesizer Sound Programmer | Jay Jayawardena |
 | air sculptor | Daniel Wurtzel |
 | book | James Graham |
 | illusions | Paul Kieve |
@@ -877,13 +1681,10 @@ The following synopsis is based on the Broadway version of the show.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

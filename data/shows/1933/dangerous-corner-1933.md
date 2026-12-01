@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-07-17"
-  closing: null
+  closing: "1933-10-01"
 counts:
   previews: null
   performances: 90
@@ -22,7 +22,7 @@ venues:
     - name: "Waldorf Theatre"
       city: "New York"
       start: "1933-07-17"
-      end: null
+      end: "1933-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -87,10 +87,20 @@ people:
       role: "director (staging)"
       name: "Jane Wheatley"
       person_id: "52801"
+    - department: "direction"
+      role: "Staging"
+      name: "Jane Wheatley"
+      person_id: "52801"
   producers:
     - role: "producer"
       name: "O E Wee"
       person_id: "85604"
+    - role: "Producer"
+      name: "O E Wee"
+      person_id: "85604"
+    - role: "Producer"
+      name: "Jules J Leventhal"
+      person_id: "60868"
   crew: []
   orchestra: []
   replacements: []
@@ -126,7 +136,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -166,12 +175,13 @@ In 1947, the play was republished in a Pan Books paperback titled Three Time-Pla
 | --- | --- |
 | Opened | 1933-07-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-10-01 |
 | Performances | 90 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Waldorf Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -195,6 +205,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -203,6 +217,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jane Wheatley |
 | director (staging) | Jane Wheatley |
 
 ## Design
@@ -213,6 +228,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jules J Leventhal, O E Wee |
 | producer | O E Wee |
 
 ## Stage Crew
@@ -227,6 +243,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | JB Priestley |
 | playwright | JB Priestley |
 
 ## Box Office
@@ -255,7 +272,6 @@ As the group continues to …
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

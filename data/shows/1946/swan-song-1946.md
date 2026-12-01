@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1946-05-15"
       end: "1946-09-28"
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Captain Bartow"
+      performer: "Arthur L Sachs"
+      person_id: "7124"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,12 +164,27 @@ people:
       role: "director"
       name: "Joseph C Pevney"
       person_id: "59457"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Pevney"
+      person_id: "59915"
     - department: "design"
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
+      name: "John Clein"
+      person_id: "57134"
+    - role: "Producer"
       name: "John Clein"
       person_id: "57134"
   crew: []
@@ -226,7 +248,7 @@ sources:
 
 # Swan Song
 
-*Original play · opened 15 May 1946 at the Booth Theatre (Broadway), New York*
+*Original play · opened 15 May 1946 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -239,11 +261,12 @@ The belief, whose basis has been long debated, had become proverbial in ancient 
 | --- | --- |
 | Opened | 1946-05-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-09-28 |
 | Performances | 22 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -254,6 +277,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Captain Bartow | Arthur L Sachs |
 | Captain Bartow | Arthur Sachs |
 | Dr. Corbett | Owen Coll |
 | Eric Moore | Scott McKay |
@@ -278,6 +302,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -286,18 +314,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Pevney |
 | director | Joseph C Pevney |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John Clein |
 | producer | John Clein |
 
 ## Stage Crew
@@ -312,6 +344,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Story | Harriett Hinsdale, Ramon Romero |
+| Writer | Ben Hecht, Charles MacArthur |
 | playwright | Charles MacArthur |
 
 ## Box Office

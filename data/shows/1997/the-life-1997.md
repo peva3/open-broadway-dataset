@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-04-08"
   opening: "1997-04-26"
   closing: "1998-06-07"
 counts:
-  previews: null
+  previews: 21
   performances: 466
   intermissions: 1
 runtime_minutes: null
@@ -205,12 +205,185 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Brian Lane Green"
+      person_id: "12892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Brian"
+      person_id: "pbp-michaelbrian"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Stovall"
+      person_id: "52183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby; Cop; Ensemble; Monte Hustler"
+      performer: "Mark Bove"
+      person_id: "74589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "April; Ensemble"
+      performer: "Felicia Finley"
+      person_id: "33581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Monte Hustler; Oddjob; Shoeshine"
+      performer: "Michael Gregory Gong"
+      person_id: "78730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Frenchie"
+      performer: "Katy Grenfell"
+      person_id: "62794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doll House Dancer; Ensemble"
+      performer: "Stephanie Michels"
+      person_id: "101156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tracy"
+      performer: "Judine Hawkins Richárd"
+      person_id: "60660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enrique; Ensemble; Silky; Street Evangelist"
+      performer: "Rudy Roberson"
+      person_id: "96824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen; Ensemble"
+      performer: "Lynn Sterling"
+      person_id: "70475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Monte Hustler; Shatellia; Slick; Street Evangelist"
+      performer: "Mark Anthony Taylor"
+      person_id: "74566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chichi; Ensemble"
+      performer: "Sharon Wilkins"
+      person_id: "99559"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Queen"
+      performer: "Tracy Nicole Chapman"
+      person_id: "106083"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Chris Ghelfi"
+      person_id: "17709"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Mary"
+      performer: "Stephanie Michels"
+      person_id: "101156"
+      covers: null
+      start: null
+      end: null
+    - character: "Queen"
+      performer: "Kimberly Hawthorne"
+      person_id: "63850"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonja"
+      performer: "Sharon Wilkins"
+      person_id: "99559"
+      covers: null
+      start: null
+      end: null
+    - character: "Fleetwood; Memphis; Silky"
+      performer: "James Stovall"
+      person_id: "52183"
+      covers: null
+      start: null
+      end: null
+    - character: "Jojo; Lou; Snickers"
+      performer: "Michael Brian"
+      person_id: "pbp-michaelbrian"
+      covers: null
+      start: null
+      end: null
+    - character: "Lacy"
+      performer: "Rudy Roberson"
+      person_id: "96824"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary"
+      performer: "Felicia Finley"
+      person_id: "33581"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "vocal music arranger"
+      name: "Doug Katsaros"
+      person_id: "25589"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
+      role: "Conductor"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Joseph Baker"
+      person_id: "59403"
+    - department: "music"
+      role: "Dance & Vocal Arrangements"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Dance & Vocal Arrangements"
       name: "Doug Katsaros"
       person_id: "25589"
     - department: "direction"
@@ -233,6 +406,30 @@ people:
       role: "director"
       name: "Michael Blakemore"
       person_id: "78471"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joey McKneely"
+      person_id: "56662"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jennifer Uphoff Gray"
+      person_id: "54615"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Linda Cholodenko"
+      person_id: "67728"
+    - department: "direction"
+      role: "Fight Staging"
+      name: "BH Barry"
+      person_id: "7994"
+    - department: "direction"
+      role: "WestBeth Theatre Center Producing Director"
+      name: "Arnold Engelman"
+      person_id: "6706"
     - department: "design"
       role: "hair designer"
       name: "Bobby H Grayson"
@@ -277,6 +474,74 @@ people:
       role: "assistant scenic designer"
       name: "Thomas Peter Sarr"
       person_id: "104702"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Kathy Pomerantz"
+      person_id: "62729"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Dawn Chiang"
+      person_id: "22479"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Markas Henry"
+      person_id: "74854"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Laura Drawbaugh"
+      person_id: "64892"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Michael Gottlieb"
+      person_id: "78717"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Susan Chute"
+      person_id: "102059"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Richard Dunning"
+      person_id: "92677"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Bob Dente"
+      person_id: "pbp-bobdente"
   producers:
     - role: "associate producer"
       name: "Frank Tarsia"
@@ -284,6 +549,21 @@ people:
     - role: "producer"
       name: "Martin Richards"
       person_id: "75342"
+    - role: "Producer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Producer"
+      name: "Sam Crothers"
+      person_id: "98065"
+    - role: "Associate Producer"
+      name: "Frank Tarsia"
+      person_id: "36008"
   crew:
     - role: "assistant stage manager"
       name: "Rolt Smith"
@@ -291,6 +571,12 @@ people:
     - role: "stage manager"
       name: "Àra Marx"
       person_id: "112673"
+    - role: "Stage Manager"
+      name: "Àra Marx"
+      person_id: "112673"
+    - role: "Assistant Stage Manager"
+      name: "Rolt Smith"
+      person_id: "95559"
   orchestra:
     - instrument: "percussion"
       performer: "Dave Yee"
@@ -320,7 +606,87 @@ people:
       performer: "Warren Odze"
       person_id: "109541"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "Joseph Baker"
+      person_id: "59403"
+      chair: null
+    - instrument: "Bass"
+      performer: "Gary Haase"
+      person_id: "37709"
+      chair: null
+    - instrument: "Drums"
+      performer: "Warren Odze"
+      person_id: "109541"
+      chair: null
+    - instrument: "Guitar"
+      performer: "David Spinozza"
+      person_id: "22305"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Mark Berman"
+      person_id: "74582"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Yee"
+      person_id: "22441"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Gregory Gisbert"
+      person_id: "41971"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Tom Christensen"
+      person_id: "pbp-tomchristensen"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Michael Migliore"
+      person_id: "pbp-michaelmigliore"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dale Kleps"
+      person_id: "20527"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kate Levering"
+      person_id: "62070"
+      character: "April; Mary"
+    - role: "Replacement Performer"
+      name: "Rommy Sandhu"
+      person_id: "95588"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Joshua Bergasse"
+      person_id: "60338"
+      character: "Ensemble; Oddjob; Shoeshine"
+    - role: "Replacement Performer"
+      name: "David Aron Damane"
+      person_id: "21504"
+      character: "Fleetwood; Lacy; Memphis"
+    - role: "Replacement Performer"
+      name: "Devin Richards"
+      person_id: "23204"
+      character: "Fleetwood; Lacy; Memphis"
+    - role: "Replacement Performer"
+      name: "Sal Viviano"
+      person_id: "97838"
+      character: "Jojo"
+    - role: "Replacement Performer"
+      name: "Heather Brown"
+      person_id: "pbp-heatherbrown"
+      character: "Queen"
+    - role: "Replacement Performer"
+      name: "Christopher F Davis"
+      person_id: "18066"
+      character: "Shatellia; Slick; Street Evangelist"
+    - role: "Replacement Performer"
+      name: "Carla Renata"
+      person_id: "pbp-carlarenata"
+      character: "Swing; Sonja"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-04-13"
@@ -834,11 +1200,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -876,7 +1239,8 @@ Based on an original idea by Gasman, the show explores the underbelly of Times S
 | Field | Value |
 | --- | --- |
 | Opened | 1997-04-26 |
-| Previewed from | — |
+| Previewed from | 1997-04-08 |
+| Previews | 21 |
 | Closed | 1998-06-07 |
 | Performances | 466 |
 | Intermissions | 1 |
@@ -892,7 +1256,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| April; Ensemble | Felicia Finley |
+| Bobby; Cop; Ensemble; Monte Hustler | Mark Bove |
+| Carmen; Ensemble | Lynn Sterling |
+| Chichi; Ensemble | Sharon Wilkins |
+| Doll House Dancer; Ensemble | Stephanie Michels |
 | Enrique | Rudy Roberson |
+| Enrique; Ensemble; Silky; Street Evangelist | Rudy Roberson |
 | Ensemble | Stephanie Michels |
 | Ensemble | Chris Ghelfi |
 | Ensemble | Felicia Finley |
@@ -901,6 +1271,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lynn Sterling |
 | Ensemble | Michael Gregory Gong |
 | Ensemble | Sharon Wilkins |
+| Ensemble; Frenchie | Katy Grenfell |
+| Ensemble; Monte Hustler; Oddjob; Shoeshine | Michael Gregory Gong |
+| Ensemble; Monte Hustler; Shatellia; Slick; Street Evangelist | Mark Anthony Taylor |
+| Ensemble; Tracy | Judine Hawkins Richárd |
 | Fleetwood | Kevin Ramsey |
 | Frenchie | Katy Grenfell |
 | Jojo | Michael Brian Dunn |
@@ -917,23 +1291,61 @@ No pre-Broadway engagement recorded.
 | Snickers | Gordon Joseph Weiss |
 | Sonja | Lillias White |
 | Street Evangelist | Mark Anthony Taylor |
+| Unnamed role | Brian Lane Green |
+| Unnamed role | James Stovall |
+| Unnamed role | Michael Brian |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Fleetwood; Memphis; Silky | James Stovall | Understudy/Swing |
+| Jojo; Lou; Snickers | Michael Brian | Understudy/Swing |
+| Lacy | Rudy Roberson | Understudy/Swing |
+| Mary | Felicia Finley | Understudy/Swing |
+| Queen | Kimberly Hawthorne | Understudy/Swing |
+| Sonja | Sharon Wilkins | Understudy/Swing |
+| Swing | Chris Ghelfi | Understudy/Swing |
+| Swing; Mary | Stephanie Michels | Understudy/Swing |
+| Swing; Queen | Tracy Nicole Chapman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| April; Mary | Kate Levering | Replacement Performer |
+| Ensemble | Rommy Sandhu | Replacement Performer |
+| Ensemble; Oddjob; Shoeshine | Joshua Bergasse | Replacement Performer |
+| Fleetwood; Lacy; Memphis | David Aron Damane | Replacement Performer |
+| Fleetwood; Lacy; Memphis | Devin Richards | Replacement Performer |
+| Jojo | Sal Viviano | Replacement Performer |
+| Queen | Heather Brown | Replacement Performer |
+| Shatellia; Slick; Street Evangelist | Christopher F Davis | Replacement Performer |
+| Swing; Sonja | Carla Renata | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Joseph Baker |
+| Conductor | Gordon Lowry Harrell |
+| Dance & Vocal Arrangements | Cy Coleman, Doug Katsaros |
+| Musical Director | Gordon Lowry Harrell |
+| Orchestrations | Don Sebesky, Harold Wheeler |
 | vocal music arranger | Doug Katsaros |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Linda Cholodenko |
+| Assistant to the Director | Jennifer Uphoff Gray |
+| Choreographer | Joey McKneely |
+| Director | Michael Blakemore |
+| Fight Staging | BH Barry |
+| WestBeth Theatre Center Producing Director | Arnold Engelman |
 | assistant choreographer | Linda Cholodenko |
 | assistant to the director | Jennifer Uphoff Gray |
 | choreographer | Joey McKneely |
@@ -944,6 +1356,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Laura Drawbaugh, Markas Henry |
+| Assistant Hair Designer | Bob Dente |
+| Assistant Lighting Designer | Michael Gottlieb, Susan Chute |
+| Assistant Scenic Designer | Atkin Pace, David Peterson, Thomas Peter Sarr |
+| Assistant Sound Designer | Janet Smith, Richard Dunning |
+| Associate Lighting Designer | Dawn Chiang |
+| Costume Design | Martin Pakledinaz |
+| Hair Design | Bobby H Grayson |
+| Lighting Design | Richard Pilbrow |
+| Make-Up Design | Kathy Pomerantz |
+| Scenic Design | Robin Wagner |
+| Sound Design | Peter Fitzgerald |
 | assistant costume designer | Markas Henry |
 | assistant lighting designer | Michael Gottlieb |
 | assistant scenic designer | Thomas Peter Sarr |
@@ -960,6 +1384,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Frank Tarsia |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Barbara Crompton, David R Richards |
+| General Manager | Marvin A Krauss, Marvin A. Krauss Associates |
+| General Press Representative | The Jacksina Company, Inc. |
+| Marketing | Leanne Schanzer Promotions |
+| Press Representative | Darrell Shipley, Elsa Wolthausen, Judy Jacksina, Kevin Blanchette, Laura Williams |
+| Producer | Cy Coleman, Martin Richards, Roger Berlind, Sam Crothers |
 | advertising | Inc. Serino Coyne |
 | associate producer | Frank Tarsia |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -972,6 +1405,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Rolt Smith |
+| Stage Manager | Àra Marx |
 | assistant stage manager | Rolt Smith |
 | stage manager | Àra Marx |
 
@@ -979,6 +1414,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Gary Haase |
+| Drums | Warren Odze |
+| Guitar | David Spinozza |
+| Keyboards | Joseph Baker, Mark Berman |
+| Percussion | David Yee |
+| Trumpet | Bud Burridge, Gregory Gisbert |
+| Woodwinds | Dale Kleps, Michael Migliore, Tom Christensen |
 | bass | Gary Haase |
 | drums | Warren Odze |
 | guitar | David Spinozza |
@@ -991,6 +1433,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on an original idea by | Ira Gasman |
+| Book | Cy Coleman, David Newman, Ira Gasman |
+| Dance Captain | Lynn Sterling |
+| Dance Supervisor | Marisha Ploski |
+| Lyrics | Ira Gasman |
+| Music | Cy Coleman |
+| Music Copying | A Notable Company Ltd., Katharine Edmonds |
+| Musical Coordinator | John Miller |
+| Originally Produced in New York City | WestBeth Entertainment |
+| Photographer | Carol Rosegg |
+| Producing Associate | Adam Epstein, Jeffrey Solis, Michael Milton, Stuart Zimberg |
+| Production Supervisor | Steven Zweigbaum |
+| Synthesizer Programmer | Joseph Baker |
+| Technical Supervisor | Neil A Mazzella |
+| Vari*Lite Programmer | David Arch |
 | bookwriter | David Newman |
 | dance captain | Lynn Sterling |
 | musical coordinator | John Miller |
@@ -1058,12 +1515,8 @@ The next morning Jojo double crosses Queen and comes to Lacy's with Memphis, who
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1934-01-04"
+      end: "1934-06-09"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1934-01-04"
-        end: "1934-06-09"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -786,6 +786,433 @@ people:
       start: null
       end: null
       note: null
+    - character: "1st Son; A Gentleman; President's Courier"
+      performer: "John Adair"
+      person_id: "56736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"That's Where We Come In\" Singer; Model's Guild Girl"
+      performer: "Louene Ambrosius"
+      person_id: "68962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bridge Player; Mother; Night Club Hostess; Phoebe Colt; The Wife"
+      performer: "Eve Arden"
+      person_id: "32752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Sidewalk in Paris\" Singer; \"That's Where We Come In\" Singer; A Little Woman; An Entertainer"
+      performer: "Judith Barron"
+      person_id: "60670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Standard Bearer; The Man About Town; The Painter"
+      performer: "Leon Barte"
+      person_id: "66172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"That's Where We Come In\" Singer; The \"Follies\" Girl; \"That's Where We Come In\" Singer"
+      performer: "Ethel Thorsen"
+      person_id: "32212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mary Bay"
+      person_id: "75587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Before the Black Cire Curtain\" Performer; \"That's Where We Come In\" Singer; The Chaperone"
+      performer: "Betzi Beaton"
+      person_id: "10885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anna Bell"
+      person_id: "pbp-annabell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Hazel Boffinger"
+      person_id: "44712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Ballet; \"Water Under The Bridge\" Dancer; A Little Woman; The Debutante"
+      performer: "Patricia Bowman"
+      person_id: "86931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Countess Dubinsky\" Singer; \"Sarah, The Sunshine Girl\" Singer; \"Soul Saving Sadie\" Singer; Annie; Baby Snooks; Julia"
+      performer: "Fanny Brice"
+      person_id: "33431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dowager; The \"Follies\" Girl"
+      performer: "Dorothy Buckley"
+      person_id: "24904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Politician; Gentleman"
+      performer: "Joseph Carey"
+      person_id: "59472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jean Carson"
+      person_id: "53469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman; The Traffic Cop"
+      performer: "Jack Coogan"
+      person_id: "50157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gloria Cook"
+      person_id: "41040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"That's Where We Come In\" Singer; The \"Follies\" Girl"
+      performer: "Hope Dare"
+      person_id: "47232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Maxine Darrell"
+      person_id: "77474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lady; Another Guest; Harriet Hubbard Ayer"
+      performer: "Loretta Dennison"
+      person_id: "68582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Dancer; \"I Like The Likes Of You\" Dancer; \"The Maxixe\" Dancer; \"This Is Not A Song\" Dancer; 4th Son; Constable"
+      performer: "Buddy Ebsen"
+      person_id: "13419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Dancer; \"I Like The Likes Of You\" Dancer; \"The Maxixe\" Dancer; \"This Is Not A Song\" Dancer"
+      performer: "Vilma Ebsen"
+      person_id: "107364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"That's Where We Come In\" Singer; Model's Guild Girl"
+      performer: "Helene Frederic"
+      person_id: "45788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Green Eyes\" Singer; \"Moon About Town\" Singer; \"Suddenly\" Singer; A Little Woman; The Bride"
+      performer: "Jane Froman"
+      person_id: "52575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marjorie Gayle"
+      person_id: "74394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Pearl Harris"
+      person_id: "88377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Last Round-Up\" Singer; Revolutionist; Soloist; The Secretary"
+      performer: "Eugene Howard"
+      person_id: "32365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Last Round-Up\" Singer; Gonzales Machado; Manager; Moe; Rubinoff; Soloist; The Mayor"
+      performer: "Willie Howard"
+      person_id: "111763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Sidewalk in Paris\" Singer; \"I Like the Likes of You\" Singer; 3rd Son; A Suitor"
+      performer: "Bob Cummings"
+      person_id: "11968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I Like The Likes Of You\" Singer; \"This Is Not A Song\" Singer; Rosie"
+      performer: "Vivian Janis"
+      person_id: "108166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Fifth Avenue\" Dancer; Dancer"
+      performer: "Julie Jenner"
+      person_id: "61198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gladyse Keating"
+      person_id: "40903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Last Round-Up\" Singer; 2nd Son; A Bridge Player"
+      performer: "James Kitson"
+      person_id: "51758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Evelyn Laurie"
+      person_id: "32931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Clark Leston"
+      person_id: "18721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"That's Where We Come In\" Singer"
+      performer: "Carlotta Mann"
+      person_id: "14552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Model's Guild Girl"
+      performer: "Charlotte Mann"
+      person_id: "17346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Suddenly\" Singer; \"To The Beat Of The Heart\" Singer; \"Wagon Wheels\" Singer; \"Water Under The Bridge\" Singer; The Groom"
+      performer: "Everett Marshall"
+      person_id: "33069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Frances McHugh"
+      person_id: "34750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"That's Where We Come In\" Singer; Model's Guild Girl"
+      performer: "Bobbie Miller"
+      person_id: "12219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Dinty Moore"
+      person_id: "23621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bridge Player; A Military Man; Father; Meyer Lonsdale"
+      performer: "Victor Morley"
+      person_id: "107212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Evelyn Nichols"
+      person_id: "32967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Evelyn Nielson"
+      person_id: "32968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"This Is Not A Song\" Speciality; A Stenographer"
+      performer: "Cherry Preisser"
+      person_id: "17486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"This Is Not A Song\" Speciality; A Stenographer"
+      performer: "June Preisser"
+      person_id: "61489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guest; A Dowager; The \"Follies\" Girl"
+      performer: "Ruth Reiter"
+      person_id: "97375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bridge Player; The \"Follies\" Girl"
+      performer: "Edith Roark"
+      person_id: "27175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Thora Roberts"
+      person_id: "104843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Last Round-Up\" Singer; A Suitor"
+      performer: "Don Ross"
+      person_id: "24092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Jack Ross"
+      person_id: "50618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"That's Where We Come In\" Singer; Model's Guild Girl"
+      performer: "Caroline Ryan"
+      person_id: "14959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"That's Where We Come In\" Singer; Elizabeth Arden; The \"Follies\" Girl"
+      performer: "Marion Santre"
+      person_id: "74194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"That's Where We Come In\" Singer; Model's Guild Girl"
+      performer: "Leone Sousa"
+      person_id: "66489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Edwina Steele"
+      person_id: "28622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Maria Steele"
+      person_id: "73154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"That's Where We Come In\" Singer; Saks, Fifth Avenue; The \"Follies\" Girl"
+      performer: "Marie Stevens"
+      person_id: "73707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jean Stuart"
+      person_id: "53766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rennie"
+      performer: "Oliver Wakefield"
+      person_id: "86001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Beaux; Ushers"
+      performer: "The Vikings"
+      person_id: "103948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bridge Player; Natasha"
+      performer: "Betty Worth"
+      person_id: "10870"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -806,6 +1233,14 @@ people:
       role: "musical director"
       name: "John McManus"
       person_id: "58129"
+    - department: "music"
+      role: "Musical Director"
+      name: "John L McManus"
+      person_id: "57928"
+    - department: "music"
+      role: "Composer"
+      name: "Samuel Pokrass"
+      person_id: "98402"
     - department: "direction"
       role: "director"
       name: "Bobby Connolly"
@@ -822,10 +1257,56 @@ people:
       role: "choreographer (additional choreography)"
       name: "John Murray Anderson"
       person_id: "58216"
+    - department: "direction"
+      role: "Staging"
+      name: "Bobby Connolly"
+      person_id: "12262"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Dennis Murray"
+      person_id: "23058"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Russell Patterson"
+      person_id: "96987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Design"
+      name: "Billy Livingston"
+      person_id: "11564"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
       person_id: "82703"
+    - role: "Producer"
+      name: "Billie Burke"
+      person_id: "11349"
+    - role: "(Uncredited) Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew:
     - role: "assistant stage manager"
       name: "Al Bloom"
@@ -833,6 +1314,12 @@ people:
     - role: "stage manager"
       name: "Dan Brennan"
       person_id: "20602"
+    - role: "Stage Manager"
+      name: "Dan Brennan"
+      person_id: "20602"
+    - role: "Assistant Stage Manager"
+      name: "Al Bloom"
+      person_id: "1544"
   orchestra: []
   replacements: []
 box_office:
@@ -864,13 +1351,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -878,7 +1363,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -891,7 +1375,7 @@ sources:
 
 # Ziegfeld Follies of 1934
 
-*Original revue · opened 04 January 1934 at the Winter Garden Theatre, London*
+*Original revue · opened 04 January 1934 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -899,71 +1383,125 @@ sources:
 | --- | --- |
 | Opened | 1934-01-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-06-09 |
 | Performances | 182 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1934-01-04 | 1934-06-09 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | "A Sidewalk in Paris" Singer | Brice Hutchins |
+| "A Sidewalk in Paris" Singer; "I Like the Likes of You" Singer; 3rd Son; A Suitor | Bob Cummings |
+| "A Sidewalk in Paris" Singer; "That's Where We Come In" Singer; A Little Woman; An Entertainer | Judith Barron |
+| "Before the Black Cire Curtain" Performer; "That's Where We Come In" Singer; The Chaperone | Betzi Beaton |
+| "Countess Dubinsky" Singer; "Sarah, The Sunshine Girl" Singer; "Soul Saving Sadie" Singer; Annie; Baby Snooks; Julia | Fanny Brice |
 | "Fifth Avenue" Dancer | Vilma Ebsen |
 | "Fifth Avenue" Dancer | Julie Jenner |
+| "Fifth Avenue" Dancer; "I Like The Likes Of You" Dancer; "The Maxixe" Dancer; "This Is Not A Song" Dancer | Vilma Ebsen |
+| "Fifth Avenue" Dancer; "I Like The Likes Of You" Dancer; "The Maxixe" Dancer; "This Is Not A Song" Dancer; 4th Son; Constable | Buddy Ebsen |
+| "Fifth Avenue" Dancer; Dancer | Julie Jenner |
+| "Finale" Ballet; "Water Under The Bridge" Dancer; A Little Woman; The Debutante | Patricia Bowman |
 | "Green Eyes" Singer | Jane Froman |
+| "Green Eyes" Singer; "Moon About Town" Singer; "Suddenly" Singer; A Little Woman; The Bride | Jane Froman |
 | "I Like The Likes Of You" Singer | Vivian Janis |
+| "I Like The Likes Of You" Singer; "This Is Not A Song" Singer; Rosie | Vivian Janis |
 | "Sarah, The Sunshine Girl" Singer | Fanny Brice |
+| "Suddenly" Singer; "To The Beat Of The Heart" Singer; "Wagon Wheels" Singer; "Water Under The Bridge" Singer; The Groom | Everett Marshall |
+| "That's Where We Come In" Singer | Carlotta Mann |
 | "That's Where We Come In" Singer | Hope Dare |
 | "That's Where We Come In" Singer | Judith Barron |
 | "That's Where We Come In" Singer | Marie Stevens |
 | "That's Where We Come In" Singer | Marion Santre |
+| "That's Where We Come In" Singer; Elizabeth Arden; The "Follies" Girl | Marion Santre |
+| "That's Where We Come In" Singer; Model's Guild Girl | Bobbie Miller |
+| "That's Where We Come In" Singer; Model's Guild Girl | Caroline Ryan |
+| "That's Where We Come In" Singer; Model's Guild Girl | Helene Frederic |
+| "That's Where We Come In" Singer; Model's Guild Girl | Leone Sousa |
+| "That's Where We Come In" Singer; Model's Guild Girl | Louene Ambrosius |
+| "That's Where We Come In" Singer; Saks, Fifth Avenue; The "Follies" Girl | Marie Stevens |
+| "That's Where We Come In" Singer; The "Follies" Girl | Hope Dare |
+| "That's Where We Come In" Singer; The "Follies" Girl; "That's Where We Come In" Singer | Ethel Thorsen |
 | "The Last Round-Up" Singer | Don Ross |
 | "The Last Round-Up" Singer | Eugene Howard |
+| "The Last Round-Up" Singer; 2nd Son; A Bridge Player | James Kitson |
+| "The Last Round-Up" Singer; A Suitor | Don Ross |
+| "The Last Round-Up" Singer; Gonzales Machado; Manager; Moe; Rubinoff; Soloist; The Mayor | Willie Howard |
+| "The Last Round-Up" Singer; Revolutionist; Soloist; The Secretary | Eugene Howard |
+| "This Is Not A Song" Speciality; A Stenographer | Cherry Preisser |
+| "This Is Not A Song" Speciality; A Stenographer | June Preisser |
 | 1st Son | John Adair |
+| 1st Son; A Gentleman; President's Courier | John Adair |
 | 4th Son | Buddy Ebsen |
 | A Bridge Player | Gladine Sweetser |
+| A Bridge Player; A Military Man; Father; Meyer Lonsdale | Victor Morley |
+| A Bridge Player; Mother; Night Club Hostess; Phoebe Colt; The Wife | Eve Arden |
+| A Bridge Player; Natasha | Betty Worth |
+| A Bridge Player; The "Follies" Girl | Edith Roark |
 | A Dowager | Florence Malley |
 | A Dowager | Ruth Reiter |
+| A Dowager; The "Follies" Girl | Dorothy Buckley |
+| A Guest; A Dowager; The "Follies" Girl | Ruth Reiter |
+| A Lady; Another Guest; Harriet Hubbard Ayer | Loretta Dennison |
 | A Little Woman | Patricia Bowman |
 | A Little Woman | Ruth Kane |
 | A Politician | Joseph Carey |
+| A Politician; Gentleman | Joseph Carey |
 | A Stenographer | June Preisser |
+| Dancer | Thora Roberts |
 | Dancer | Virginia Allen |
 | Dancer | Dorothy Daly |
+| Dancer | Edwina Steele |
+| Dancer | Evelyn Laurie |
+| Dancer | Evelyn Nichols |
+| Dancer | Evelyn Nielson |
+| Dancer | Frances McHugh |
+| Dancer | Gladyse Keating |
+| Dancer | Gloria Cook |
 | Dancer | Gloria Glennon |
+| Dancer | Hazel Boffinger |
 | Dancer | Helen Bennett |
 | Dancer | Helen Hannon |
 | Dancer | Irene Hamlin |
 | Dancer | Jane Moxon |
+| Dancer | Jean Carson |
+| Dancer | Jean Stuart |
 | Dancer | Joanna Allen |
 | Dancer | Joanne Cannon |
 | Dancer | Julia Gorman |
 | Dancer | Lonita Foster |
 | Dancer | Margorie Baglin |
+| Dancer | Maria Steele |
+| Dancer | Marjorie Gayle |
+| Dancer | Mary Bay |
 | Dancer | Mary Ellen Brown |
+| Dancer | Maxine Darrell |
 | Dancer | Mildred Borst |
 | Dancer | Mildred Webb |
 | Dancer | Pam McAvoy |
+| Dancer | Pearl Harris |
 | Dancer | Peggy Ann |
 | Father | Victor Morley |
 | Gentleman | Sid Salzer |
 | Gentleman | Al Bloom |
+| Gentleman | Clark Leston |
+| Gentleman | Dinty Moore |
 | Gentleman | Frank Ericson |
 | Gentleman | Gil White |
 | Gentleman | Herman Belmonte |
+| Gentleman | Jack Ross |
+| Gentleman; The Traffic Cop | Jack Coogan |
 | Harriet Hubbard Ayer | Loretta Dennison |
 | Model's Guild Girl | Bobbie Miller |
+| Model's Guild Girl | Charlotte Mann |
 | Model's Guild Girl | Leone Sousa |
 | Performer | Sunya Shurman |
 | Performer | Susanne Remos |
@@ -1018,12 +1556,16 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Rose Lipton |
 | Performer | Ruth Saks |
 | Performer | Sara Mazo |
+| Performer | Anna Bell |
+| Rennie | Oliver Wakefield |
 | Rubinoff | Willie Howard |
 | Standard Bearer | Leon Barte |
+| Standard Bearer; The Man About Town; The Painter | Leon Barte |
 | The "Follies" Girl | Dorothy Buckley |
 | The "Follies" Girl | Ethel Thorsen |
 | The "Follies" Girl | Florence Mallee |
 | The Beaux | The Vikings |
+| The Beaux; Ushers | The Vikings |
 | The Groom | Everett Marshall |
 | The Traffic Cop | Jack Coogan |
 
@@ -1033,10 +1575,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Samuel Pokrass |
+| Musical Director | John L McManus |
 | bookwriter/lyricist | E Y Harburg |
 | composer | Harry Tugend |
 | lyricist | EY Harburg |
@@ -1046,6 +1594,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Director | Dennis Murray |
+| Staging | Bobby Connolly |
 | choreographer (additional choreography) | John Murray Anderson |
 | director | Bobby Connolly |
 | director (dialogue) | Edward C Lilley |
@@ -1053,18 +1603,26 @@ No understudies, standbys or swings recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Billy Livingston, Charles LeMaire, Kiviette, Raoul Pène+Du+Bois, Russell Patterson |
+| Lighting Design | John Murray Anderson |
+| Scenic Design | Albert R Johnson, Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| (Uncredited) Producer | Lee Shubert |
+| Producer | Billie Burke |
 | producer | Florenz Ziegfeld Jr. |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Al Bloom |
+| Stage Manager | Dan Brennan |
 | assistant stage manager | Al Bloom |
 | stage manager | Dan Brennan |
 
@@ -1076,6 +1634,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dances Staged by | Robert Alton |
+| Additional Numbers Staged | John Murray Anderson |
+| Dialogue Staged | Edward Clarke Lilley |
+| Featured Songs | Billy Hill, Dana Suesse, James Hanley, Joseph Meyer, Peter De Rose, Richard Myers |
+| Featured Songs with Lyrics | Ballard MacDonald, Billy Hill, Billy Rose, Edward Heyman |
+| Lyrics | EY Harburg |
+| Music | Ballard MacDonald, Billy Hill, Fred Allen, H I Phillips, Harry Tugend, Vernon Duke |
+| Sketches | David Freedman, Fred Allen, H.I. Philips |
+| Writer | Harry Turgend |
 | assistant to john murray anderson | Carlton Winckler |
 | lyrics | E Y Harburg |
 | music | Harry Tugend |
@@ -1101,7 +1668,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -1109,9 +1675,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-09-05"
   opening: "2013-10-06"
   closing: "2013-12-29"
 counts:
   previews: null
-  performances: 0
+  performances: 98
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -219,7 +219,156 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Young Will [Alternate]"
+      performer: "Anthony Pierini"
+      person_id: "6240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Will [Alternate]"
+      performer: "Zachary Unger"
+      person_id: "112487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Bennett"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Witch"
+      performer: "Ciara Renee"
+      person_id: "18245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in the Water"
+      performer: "Sarrah Strimel"
+      person_id: "98845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zacky Price"
+      performer: "Alex Brightman"
+      person_id: "2461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Alabama Lamb"
+      performer: "Robin Campbell"
+      person_id: "95123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Dancing Fire"
+      performer: "Bryn Dowling"
+      person_id: "13338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leah Hofmann"
+      person_id: "pbp-leahhofmann"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Alabama Lamb"
+      performer: "Lara Seibert Young"
+      person_id: "pbp-laraseibertyoung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fisherman"
+      performer: "Cary Tedder"
+      person_id: "15211"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Karl; Amos Calloway; Don Price; Dr. Bennett; Mayor"
+      performer: "Preston Truman Boyd"
+      person_id: "90393"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Don Price; Dr. Bennett; Zacky Price; Mayor"
+      performer: "Joshua Buscher"
+      person_id: "60343"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; The Witch; Girl in the Water; Jenny Hill"
+      performer: "Synthia Link"
+      person_id: "102747"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Girl in the Water"
+      performer: "Ashley Yeater"
+      person_id: "7496"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward Bloom"
+      performer: "Ben Crawford"
+      person_id: "9160"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward Bloom; Karl; Amos Calloway"
+      performer: "Tally Sessions"
+      person_id: "102967"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandra Bloom"
+      performer: "Kirsten Scott"
+      person_id: "63945"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandra Bloom; Josephine Bloom"
+      performer: "Lara Seibert Young"
+      person_id: "pbp-laraseibertyoung"
+      covers: null
+      start: null
+      end: null
+    - character: "Will Bloom"
+      performer: "Alex Brightman"
+      person_id: "2461"
+      covers: null
+      start: null
+      end: null
+    - character: "Will Bloom; Zacky Price"
+      performer: "Cary Tedder"
+      person_id: "15211"
+      covers: null
+      start: null
+      end: null
+    - character: "Josephine Bloom"
+      performer: "Bree Branker"
+      person_id: "12695"
+      covers: null
+      start: null
+      end: null
+    - character: "The Witch; Jenny Hill"
+      performer: "Bryn Dowling"
+      person_id: "13338"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -251,6 +400,38 @@ people:
       role: "associate musical director"
       name: "Shawn Gough"
       person_id: "99588"
+    - department: "music"
+      role: "Music Director"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Conductor"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Shawn Gough"
+      person_id: "99588"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Shawn Gough"
+      person_id: "99588"
+    - department: "music"
+      role: "Vocal Arrangements & Incidental Music"
+      name: "Andrew Lippa"
+      person_id: "4749"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Sam Davis"
+      person_id: "98068"
     - department: "direction"
       role: "associate choreographer"
       name: "Chris Peterson"
@@ -265,6 +446,34 @@ people:
       person_id: "102201"
     - department: "direction"
       role: "fight director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jeff Whiting"
+      person_id: "54241"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jeff Whiting"
+      person_id: "54241"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Chris Peterson"
+      person_id: "17758"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Chris Peterson"
+      person_id: "17758"
+    - department: "direction"
+      role: "Fight Director"
       name: "Thomas Schall"
       person_id: "104739"
     - department: "design"
@@ -339,6 +548,90 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Julian Crouch"
+      person_id: "61062"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Projection Design"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Projection Design"
+      name: "59 Studio"
+      person_id: "pbp-59studio"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Associate Wig & Hair Designer"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "Associate Wig & Hair Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Associate Make-up Designer"
+      name: "Jorge Vargas"
+      person_id: "59289"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Stephen Davan"
+      person_id: "101239"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Heather Graff"
+      person_id: "44858"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Sean Foote"
+      person_id: "99129"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
   producers:
     - role: "producer (in association with)"
       name: "Columbia Pictures"
@@ -346,6 +639,33 @@ people:
     - role: "producer"
       name: "Harvey Weinstein"
       person_id: "44605"
+    - role: "Producer"
+      name: "Dan Jinks"
+      person_id: "pbp-danjinks"
+    - role: "Producer"
+      name: "Bruce Cohen"
+      person_id: "pbp-brucecohen"
+    - role: "Producer"
+      name: "Stage Entertainment"
+      person_id: "pbp-stageentertainment"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Edward Walson"
+      person_id: "28366"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Rich Entertainment Group"
+      person_id: "92437"
+    - role: "Producer"
+      name: "John Domo"
+      person_id: "pbp-johndomo"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -354,6 +674,12 @@ people:
       name: "Jason Brouillard"
       person_id: "53109"
     - role: "assistant stage manager"
+      name: "Rachel Miller Davis"
+      person_id: "90859"
+    - role: "Stage Manager"
+      name: "Jason Brouillard"
+      person_id: "53109"
+    - role: "Assistant Stage Manager"
       name: "Rachel Miller Davis"
       person_id: "90859"
   orchestra:
@@ -400,6 +726,62 @@ people:
     - instrument: "cello"
       performer: "Summer Boggess"
       person_id: "101984"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Shawn Gough"
+      person_id: "99588"
+      chair: null
+    - instrument: "Bass"
+      performer: "Brian Hamm"
+      person_id: "12865"
+      chair: null
+    - instrument: "Cello"
+      performer: "Summer Boggess"
+      person_id: "101984"
+      chair: null
+    - instrument: "Drums"
+      performer: "Perry Cavari"
+      person_id: "88932"
+      chair: null
+    - instrument: "French Horn"
+      performer: "David Byrd Marrow"
+      person_id: "21578"
+      chair: null
+    - instrument: "Guitar"
+      performer: "James Hershman"
+      person_id: "pbp-jameshershman"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Alec Berlin"
+      person_id: "2381"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "David Gardos"
+      person_id: "21757"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Billy Miller"
+      person_id: "11581"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Richard Walburn"
+      person_id: "93234"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dylan Schwab"
+      person_id: "26006"
+      chair: null
+    - instrument: "Viola"
+      performer: "Liuh Wen Ting"
+      person_id: "68115"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
       chair: null
   replacements: []
 box_office:
@@ -515,11 +897,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -555,9 +935,10 @@ Big Fish revolves around the relationship between Edward Bloom, a traveling sale
 | Field | Value |
 | --- | --- |
 | Opened | 2013-10-06 |
-| Previewed from | — |
+| Previewed from | 2013-09-05 |
+| Previews | unknown |
 | Closed | 2013-12-29 |
-| Performances | unknown |
+| Performances | 98 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Neil Simon Theatre, New York |
@@ -575,6 +956,7 @@ No pre-Broadway engagement recorded.
 | Amos Calloway | Brad Oscar |
 | Don Price | Ben Crawford |
 | Dr. Bennett | J C Montgomery |
+| Dr. Bennett | JC Montgomery |
 | Edward Bloom | Norbert Leo Butz |
 | Ensemble | Bree Branker |
 | Ensemble | Bryn Dowling |
@@ -586,6 +968,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lara Seibert |
 | Ensemble | Leah Hoffman |
 | Ensemble | Sarrah Strimel |
+| Ensemble | Leah Hofmann |
+| Ensemble; Alabama Lamb | Robin Campbell |
+| Ensemble; Alabama Lamb | Lara Seibert Young |
+| Ensemble; Dancing Fire | Bryn Dowling |
+| Ensemble; Fisherman | Cary Tedder |
+| Girl in the Water | Sarrah Strimel |
 | Jenny Hill | Kirsten Scott |
 | Josephine Bloom | Krystal Joy Brown |
 | Karl | Ryan Andes |
@@ -595,20 +983,49 @@ No pre-Broadway engagement recorded.
 | Performer | Ashley Yeater |
 | Performer | Preston Truman Boyd |
 | Sandra Bloom | Kate Baldwin |
+| The Witch | Ciara Renee |
 | Will Bloom | Bobby Steggert |
 | Young Will | Zachary Unger |
 | Young Will | Anthony Pierini |
+| Young Will [Alternate] | Zachary Unger |
+| Young Will [Alternate] | Anthony Pierini |
+| Zacky Price | Alex Brightman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edward Bloom | Ben Crawford | Understudy/Swing |
+| Edward Bloom; Karl; Amos Calloway | Tally Sessions | Understudy/Swing |
+| Josephine Bloom | Bree Branker | Understudy/Swing |
+| Sandra Bloom | Kirsten Scott | Understudy/Swing |
+| Sandra Bloom; Josephine Bloom | Lara Seibert Young | Understudy/Swing |
+| Swing; Don Price; Dr. Bennett; Zacky Price; Mayor | Joshua Buscher | Understudy/Swing |
+| Swing; Girl in the Water | Ashley Yeater | Understudy/Swing |
+| Swing; Karl; Amos Calloway; Don Price; Dr. Bennett; Mayor | Preston Truman Boyd | Understudy/Swing |
+| Swing; The Witch; Girl in the Water; Jenny Hill | Synthia Link | Understudy/Swing |
+| The Witch; Jenny Hill | Bryn Dowling | Understudy/Swing |
+| Will Bloom | Alex Brightman | Understudy/Swing |
+| Will Bloom; Zacky Price | Cary Tedder | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Bruce Coughlin |
+| Associate Conductor | Shawn Gough |
+| Associate Music Director | Shawn Gough |
+| Conductor | Mary Mitchell Campbell |
+| Dance Music Arrangements | Sam Davis |
+| Music Director | Mary Mitchell Campbell |
+| Orchestrations | Larry Hochman |
+| Vocal Arrangements & Incidental Music | Andrew Lippa |
 | associate musical director | Shawn Gough |
 | composer | Andrew Lippa |
 | conductor | Mary Mitchell Campbell |
@@ -621,6 +1038,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Jeff Whiting |
+| Associate Choreographer | Chris Peterson |
+| Associate Director | Jeff Whiting |
+| Choreographer | Susan Stroman |
+| Director | Susan Stroman |
+| Fight Director | Thomas Schall |
+| Resident Director | Chris Peterson |
 | assistant choreographer | Jeff Whiting |
 | associate choreographer | Chris Peterson |
 | director | Susan Stroman |
@@ -630,6 +1054,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sarah Cubbage |
+| Assistant Lighting Designer | Heather Graff |
+| Assistant Scenic Designer | Lauren Alvarez, Stephen Davan |
+| Assistant Sound Designer | Josh Millican, Sean Foote |
+| Associate Costume Designer | David Kaley |
+| Associate Lighting Designer | Caroline Chao |
+| Associate Make-up Designer | Jorge Vargas |
+| Associate Scenic Designer | Frank McCullough |
+| Associate Sound Designer | Jason Strangfeld |
+| Associate Wig & Hair Designer | Edward J Wilson, Giovanna Calabretta |
+| Costume Design | William Ivey Long |
+| Lighting Design | Donald Holder |
+| Make-up Design | Angelina Avallone |
+| Projection Design | 59 Studio, Benjamin Pearcy |
+| Scenic Design | Julian Crouch |
+| Sound Design | Jon Weston |
+| Wig and Hair Design | Paul Huntley |
 | assistant costume designer | Sarah Cubbage |
 | assistant lighting designer | Heather Graff |
 | assistant scenic designer | Stephen Davan |
@@ -653,6 +1094,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Interactive Marketing | SpotCo |
+| Assistant Company Manager | Katie Pope |
+| Casting | The TRC Company |
+| Company Manager | David Van+Zyll+de+Jong |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | The Hartman Group |
+| Press Representative | Colgan McNeil, Michael Hartman, Wayne Wolfe |
+| Producer | Broadway+Across+America, Bruce Cohen, Dan Jinks, Edward Walson, James L Nederlander, John Domo, Rich Entertainment Group, Roy Furman, Stage Entertainment |
 | assistant company manager | Katie Pope |
 | casting | Tara Rubin Casting C.S.A. |
 | company manager | David Van+Zyll+de+Jong |
@@ -666,6 +1115,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Rachel Miller Davis |
+| Stage Manager | Jason Brouillard |
 | assistant stage manager | Rachel Miller Davis |
 | production manager | Aurora Productions |
 | stage manager | Jason Brouillard |
@@ -674,6 +1125,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Brian Hamm |
+| Cello | Summer Boggess |
+| Drums | Perry Cavari |
+| French Horn | David Byrd Marrow |
+| Guitar | Alec Berlin, James Hershman |
+| Keyboard 1 | David Gardos |
+| Keyboard 2 | Shawn Gough |
+| Percussion | Billy Miller |
+| Reeds | Charles Pillow, Richard Walburn |
+| Trumpet | Dylan Schwab |
+| Viola | Liuh Wen Ting |
+| Violin | Cenovia Cummins |
 | bass | Brian Hamm |
 | cello | Summer Boggess |
 | drums | Perry Cavari |
@@ -690,6 +1153,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Columbia Pictures film screenplay by | John August |
+| Based on the novel <i>Big Fish</i> by | Daniel Wallace |
+| Book | John August |
+| Costume Assistant | Angela Harner |
+| Dance Captain | Ashley Yeater, Joshua Buscher |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Joshua Buscher |
+| Music & Lyrics | Andrew Lippa |
+| Music Coordinator | Michael Keller |
+| Music Preparation | Kaye Houston Music |
+| Produced in Association with | CJ ENM, Carole L. Haber, Clay Floren, Columbia Pictures, Dancing Elephant Productions, Harvey Weinstein, James Fantaci, Lucky Fish, Parrothead Productions, Peter May, Ted Hartley, Ted Liebowitz |
+| Production Management | Aurora Productions |
+| Production Photographer | Paul Kolnik |
+| Production Supervisor | Joshua Halperin |
+| Puppetry Design | Will Pike |
+| Special Effects Design | Jeremy Chernick |
+| Synthesizer Programmer | Jim Abbott |
 | dance captain | Ashley Yeater |
 | fight captain | Joshua Buscher |
 | music preparation | Kaye Houston Music |
@@ -743,13 +1223,10 @@ In the present, Will prepares to confront Edward about the deed he and Josephine
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

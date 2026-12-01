@@ -177,7 +177,68 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Janie Sell"
+      person_id: "53017"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bill Cracker"
+      performer: "Bob Gunton"
+      person_id: "12012"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant Lillian Holiday"
+      performer: "Alexandra Borrie"
+      person_id: "2737"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Jane"
+      performer: "Donna Emmanuel"
+      person_id: "24443"
+      covers: null
+      start: null
+      end: null
+    - character: "Miriam; Sister Mary"
+      performer: "Kristin Jolliff"
+      person_id: "64156"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Hannibal Jackson"
+      performer: "Frank Kopyc"
+      person_id: "35644"
+      covers: null
+      start: null
+      end: null
+    - character: "A Cop; Johnny Flint"
+      performer: "Tom Mardirosian"
+      person_id: "105500"
+      covers: null
+      start: null
+      end: null
+    - character: "A Lady in Gray; Major Stone"
+      performer: "Martha Miller"
+      person_id: "75134"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob Marker; Dr. Nakamura"
+      performer: "Victor Pappas"
+      person_id: "107216"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Dexter; Sam \"Mammy\" Wurlitzer"
+      performer: "David Pursley"
+      person_id: "22166"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -189,6 +250,14 @@ people:
       role: "musical director"
       name: "Roland Gagnon"
       person_id: "95495"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Musical Director"
+      name: "Roland Gagnon"
+      person_id: "95495"
     - department: "direction"
       role: "director (staging)"
       name: "Patricia Birch"
@@ -197,6 +266,18 @@ people:
       role: "director"
       name: "Robert Kalfin"
       person_id: "94324"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Kalfin"
+      person_id: "94324"
+    - department: "direction"
+      role: "Director"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Staging"
+      name: "Patricia Birch"
+      person_id: "86926"
     - department: "design"
       role: "costume designer"
       name: "Carrie F Robbins"
@@ -213,11 +294,40 @@ people:
       role: "scenic designer"
       name: "Robert U Taylor"
       person_id: "94914"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert U Taylor"
+      person_id: "94914"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer"
       name: "Michael Harvey"
       person_id: "78755"
     - role: "associate producer"
+      name: "Wilder Luke Burnap"
+      person_id: "109856"
+    - role: "Producer"
+      name: "Michael Harvey"
+      person_id: "90531"
+    - role: "Producer"
+      name: "The Chelsea Theater Center"
+      person_id: "pbp-thechelseatheatercenter"
+    - role: "Associate Producer"
       name: "Wilder Luke Burnap"
       person_id: "109856"
   crew:
@@ -230,6 +340,15 @@ people:
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "Production Stage Manager"
+      name: "Mark Wright"
+      person_id: "74847"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "Assistant Stage Manager"
+      name: "Christopher Cara"
+      person_id: "18035"
   orchestra: []
   replacements: []
 box_office:
@@ -306,12 +425,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -340,6 +457,7 @@ sources:
 | --- | --- |
 | Opened | 1977-05-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1977-07-10 |
 | Performances | 75 |
 | Intermissions | 1 |
@@ -376,17 +494,34 @@ No pre-Broadway engagement recorded.
 | Sam "Mammy" Wurlitzer | Benjamin Rayson |
 | Sister Jane | Alexandra Borrie |
 | Sister Mary | Prudence Wright Holmes |
+| Unnamed role | Janie Sell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Cop; Johnny Flint | Tom Mardirosian | Understudy/Swing |
+| A Lady in Gray; Major Stone | Martha Miller | Understudy/Swing |
+| Bill Cracker | Bob Gunton | Understudy/Swing |
+| Bob Marker; Dr. Nakamura | Victor Pappas | Understudy/Swing |
+| Captain Hannibal Jackson | Frank Kopyc | Understudy/Swing |
+| Jimmy Dexter; Sam "Mammy" Wurlitzer | David Pursley | Understudy/Swing |
+| Lieutenant Lillian Holiday | Alexandra Borrie | Understudy/Swing |
+| Miriam; Sister Mary | Kristin Jolliff | Understudy/Swing |
+| Sister Jane | Donna Emmanuel | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | David Krane |
+| Musical Director | Roland Gagnon |
 | bookwriter/lyricist | Bertolt Brecht |
 | musical director | Roland Gagnon |
 
@@ -394,6 +529,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Patricia Birch, Robert Kalfin |
+| Staging | Patricia Birch |
 | director | Robert Kalfin |
 | director (staging) | Patricia Birch |
 
@@ -401,6 +538,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | Jennifer Tipton |
+| Make-Up Design | Patrik D Moreton |
+| Scenic Design | Robert U Taylor |
 | costume designer | Carrie F Robbins |
 | lighting designer | Jennifer Tipton |
 | make-up designer | Patrik D Moreton |
@@ -410,6 +552,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Great Scott Advertising |
+| Associate Producer | Wilder Luke Burnap |
+| Company Manager | Albert Poland |
+| General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Susan Bloch |
+| Producer | Michael Harvey, The Chelsea Theater Center |
 | advertising | Great Scott Advertising |
 | associate producer | Wilder Luke Burnap |
 | company manager | Albert Poland |
@@ -421,6 +569,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Christopher Cara |
+| Production Stage Manager | Mark Wright |
+| Stage Manager | Charles Kindl |
 | assistant stage manager | Christopher Cara |
 | production stage manager | Mark Wright |
 | stage manager | Charles Kindl |
@@ -433,6 +584,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Michael Feingold |
+| Chelsea Theater Center Production Newly Conceived | Robert Kalfin |
+| Lyrics | Bertolt Brecht |
+| Lyrics Adaptation | Michael Feingold |
+| Music | Kurt Weill |
+| Original German Play | Elisabeth Hauptmann |
+| Photographer | Martha Swope |
+| Technical Supervisor | Mitch Miller |
 | adaptation | Michael Feingold |
 | production photographer | Martha Swope |
 | technical supervisor | Mitch Miller |
@@ -465,14 +624,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

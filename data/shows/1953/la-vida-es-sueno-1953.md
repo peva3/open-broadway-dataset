@@ -205,6 +205,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rosaura"
+      performer: "Francisca Ferrandiz"
+      person_id: "35109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarin"
+      performer: "Miguel Garcia"
+      person_id: "79551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Segismundo"
+      performer: "Alejandro Ulloa"
+      person_id: "2416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clotaldo"
+      performer: "Emilio Menendez"
+      person_id: "30658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Astolfo"
+      performer: "Pedro Gil"
+      person_id: "88435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Estrella"
+      performer: "Carmen Pradillo"
+      person_id: "14639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Basilio"
+      performer: "Rafael Calvo"
+      person_id: "90937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain"
+      performer: "Enrique Cerro"
+      person_id: "31062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "José Poveda"
+      person_id: "60420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Manuel Calzada"
+      person_id: "71904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosario De La Torre"
+      person_id: "pbp-rosariodelatorre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Antonio Mora"
+      person_id: "pbp-antoniomora"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,16 +297,30 @@ people:
       role: "director (staging)"
       name: "Alejandro Ulloa"
       person_id: "2416"
+    - department: "direction"
+      role: "Staging"
+      name: "Alejandro Ulloa"
+      person_id: "2416"
     - department: "design"
       role: "scenic designer"
+      name: "Ramon Batlle"
+      person_id: "91241"
+    - department: "design"
+      role: "Scenic Design"
       name: "Ramon Batlle"
       person_id: "91241"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Spanish Theatre Repertory Company"
+      person_id: "pbp-spanishtheatrerepertorycompany"
   crew:
     - role: "stage manager"
+      name: "Pedro Cadiz"
+      person_id: "88429"
+    - role: "Stage Manager"
       name: "Pedro Cadiz"
       person_id: "88429"
   orchestra: []
@@ -288,6 +386,7 @@ sources:
 | --- | --- |
 | Opened | 1953-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-12-12 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -303,6 +402,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Basilio | Rafael Calvo |
+| Captain | Enrique Cerro |
+| Clarin | Miguel Garcia |
+| Clotaldo | Emilio Menendez |
+| Noble | José Poveda |
 | Performer | Carmen Pradillo |
 | Performer | Alejandro Ulloa |
 | Performer | A Mendez |
@@ -328,12 +432,23 @@ No pre-Broadway engagement recorded.
 | Performer | Pedro Gil |
 | Performer | Pilar Olivar |
 | Performer | Rafael Calvo |
+| Performer | Antonio Mora |
+| Performer | Rosario De La Torre |
+| Prince Astolfo | Pedro Gil |
+| Prince Segismundo | Alejandro Ulloa |
+| Princess Estrella | Carmen Pradillo |
+| Rosaura | Francisca Ferrandiz |
+| Soldier | Manuel Calzada |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -343,24 +458,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alejandro Ulloa |
 | director (staging) | Alejandro Ulloa |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ramon Batlle |
 | scenic designer | Ramon Batlle |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Spanish Theatre Repertory Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Pedro Cadiz |
 | stage manager | Pedro Cadiz |
 
 ## Orchestra
@@ -371,6 +490,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Pedro Calderón de la Barca |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

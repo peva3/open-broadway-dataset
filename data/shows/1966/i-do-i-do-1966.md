@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-12-01"
   opening: "1966-12-05"
   closing: "1968-06-15"
 counts:
@@ -44,6 +44,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Carol Lawrence"
+      person_id: "14759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gordon MacRae"
+      person_id: "41312"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -64,6 +78,14 @@ people:
       role: "lyricist"
       name: "Tom Jones"
       person_id: "105459"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "direction"
       role: "director"
       name: "Gower Champion"
@@ -76,6 +98,18 @@ people:
       role: "assistant to the director"
       name: "Lucia Victor"
       person_id: "69772"
+    - department: "direction"
+      role: "Director"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Associate Casting Director"
+      name: "Geoffrey Johnson"
+      person_id: "38203"
+    - department: "direction"
+      role: "46th Street Theatre Managing Director"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
@@ -84,8 +118,23 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -95,12 +144,41 @@ people:
     - role: "stage manager"
       name: "Wade Miller"
       person_id: "108754"
+    - role: "Stage Manager"
+      name: "Wade Miller"
+      person_id: "108754"
+    - role: "Assistant Stage Manager"
+      name: "Bob Avian"
+      person_id: "11920"
+    - role: "Assistant Stage Manager"
+      name: "Patricia Drylie"
+      person_id: "86970"
   orchestra:
     - instrument: "piano"
       performer: "Albert Mello"
       person_id: "2171"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Woody Kessler"
+      person_id: "112116"
+      chair: null
+    - instrument: "Piano"
+      performer: "Albert Mello"
+      person_id: "2171"
+      chair: null
+    - instrument: "Piano"
+      performer: "Jack Holmes"
+      person_id: "50338"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephen Douglass"
+      person_id: "101249"
+      character: "He (Michael)"
+    - role: "Replacement Performer"
+      name: "Dran Seitz"
+      person_id: "25807"
+      character: "She (Agnes)"
 box_office:
   source: null
   first_week: null
@@ -221,7 +299,7 @@ awards:
     result: "nominated"
     recipient: "Oliver Smith"
     recipient_type: "person"
-    person_id: null
+    person_id: "85993"
     productions:
       - "I Do! I Do!"
     production_ids:
@@ -238,7 +316,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -274,7 +352,8 @@ I Do! I Do! is a musical with a book and lyrics by Tom Jones and music by Harvey
 | Field | Value |
 | --- | --- |
 | Opened | 1966-12-05 |
-| Previewed from | — |
+| Previewed from | 1966-12-01 |
+| Previews | unknown |
 | Closed | 1968-06-15 |
 | Performances | 560 |
 | Intermissions | 1 |
@@ -292,6 +371,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | He (Michael) | Robert Preston |
 | She (Agnes) | Mary Martin |
+| Unnamed role | Carol Lawrence |
+| Unnamed role | Gordon MacRae |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -299,10 +380,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| He (Michael) | Stephen Douglass | Replacement Performer |
+| She (Agnes) | Dran Seitz | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | John Lesko |
 | composer | Harvey Schmidt |
 | lyricist | Tom Jones |
 | musical director | John Lesko |
@@ -312,7 +402,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 46th Street Theatre Managing Director | Lester Osterman Jr. |
 | 46th street theatre managing director | Lester Osterman |
+| Associate Casting Director | Geoffrey Johnson |
+| Director | Gower Champion |
 | assistant to the director | Lucia Victor |
 | director | Gower Champion |
 
@@ -320,6 +413,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Freddy Wittop |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Freddy Wittop |
 | lighting designer | Jean Rosenthal |
 
@@ -327,7 +423,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 46th Street Theatre General Manager | Richard Horner |
 | 46th street theatre general manager | Richard Horner |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Casting | Linda Otto |
+| Company Manager | Richard Highley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Ben Washer, Jay Russell |
+| Producer | David Merrick |
 | advertising | Fred Golden |
 | casting | Linda Otto |
 | company manager | Richard Highley |
@@ -340,6 +444,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bob Avian, Patricia Drylie |
+| Stage Manager | Wade Miller |
 | assistant stage manager | Patricia Drylie |
 | stage manager | Wade Miller |
 
@@ -347,12 +453,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Piano | Albert Mello, Jack Holmes, Woody Kessler |
 | piano | Albert Mello |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Based on "The Fourposter" | Jan De+Hartog |
+| Book | Tom Jones |
+| Lyrics | Tom Jones |
+| Music | Harvey Schmidt |
+| Music Copyist | Thomas Brown |
+| Production Supervisor | Lucia Victor |
 | assistant to miss rosenthal | William H Batchelder |
 | assistant to mr. schlissel | Robert Greenwald |
 | assistant to mr. smith | David Guthrie |
@@ -398,7 +511,7 @@ They return from the party and argue bitterly. He admits to having an ongoing af
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.

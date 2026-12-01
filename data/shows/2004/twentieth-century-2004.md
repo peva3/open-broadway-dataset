@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-02-27"
   opening: "2004-03-25"
   closing: "2004-06-06"
 counts:
-  previews: null
+  previews: 27
   performances: 84
   intermissions: 0
 runtime_minutes: null
@@ -142,7 +142,57 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; First Detective"
+      performer: "Patrick Boll"
+      person_id: "87149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Beard; Max Jacobs"
+      performer: "Stephen DeRosa"
+      person_id: "101242"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Oscar Jaffe"
+      performer: "Patrick Boll"
+      person_id: "87149"
+      covers: null
+      start: null
+      end: null
+    - character: "Conductor; Matthew Clark"
+      performer: "Robert Jiménez"
+      person_id: "94311"
+      covers: null
+      start: null
+      end: null
+    - character: "First Beard; Grover Lockwood; Max Jacobs; Owen O'Malley"
+      performer: "Todd Cerveris"
+      person_id: "105219"
+      covers: null
+      start: null
+      end: null
+    - character: "Porter"
+      performer: "Darian Dauchan"
+      person_id: "21265"
+      covers: null
+      start: null
+      end: null
+    - character: "Detective; George Smith"
+      performer: "Bill English"
+      person_id: "11118"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita Highland; Ida Webb; Lily Garland"
+      performer: "Virginia Louise Smith"
+      person_id: "107942"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -162,6 +212,50 @@ people:
       role: "director"
       name: "Walter Bobbie"
       person_id: "108942"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Bobbie"
+      person_id: "108942"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sarah Gurfield"
+      person_id: "98731"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -198,12 +292,57 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mick Smith"
+      person_id: "79474"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "stage manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
       name: "Leslie C Lyter"
       person_id: "66664"
   orchestra: []
@@ -321,11 +460,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -363,7 +499,8 @@ Twentieth Century is a 1932 play by Ben Hecht and Charles MacArthur based on the
 | Field | Value |
 | --- | --- |
 | Opened | 2004-03-25 |
-| Previewed from | — |
+| Previewed from | 2004-02-27 |
+| Previews | 27 |
 | Closed | 2004-06-06 |
 | Performances | 84 |
 | Intermissions | 0 |
@@ -385,7 +522,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Virginia Louise Smith |
 | Ensemble | Bill English |
 | Ensemble | Darian Dauchan |
+| Ensemble; First Detective | Patrick Boll |
 | First Beard | Stephen DeRosa |
+| First Beard; Max Jacobs | Stephen DeRosa |
 | First Detective | Patrick Boll |
 | George Smith | Ryan Shively |
 | Grover Lockwood | Jonathan Walker |
@@ -400,7 +539,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anita Highland; Ida Webb; Lily Garland | Virginia Louise Smith | Understudy/Swing |
+| Conductor; Matthew Clark | Robert Jiménez | Understudy/Swing |
+| Detective; George Smith | Bill English | Understudy/Swing |
+| First Beard; Grover Lockwood; Max Jacobs; Owen O'Malley | Todd Cerveris | Understudy/Swing |
+| Oscar Jaffe | Patrick Boll | Understudy/Swing |
+| Porter | Darian Dauchan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -410,6 +560,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Sarah Gurfield |
+| Director | Walter Bobbie |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | assistant director | Sarah Gurfield |
 | director | Walter Bobbie |
 | roundabout associate artistic director | Scott Ellis |
@@ -419,6 +580,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Thomas M Beall |
+| Assistant Sound Design | Jeffrey Yoshi Lee |
+| Associate Lighting Design | Mick Smith |
+| Costume Design | William Ivey Long |
+| Hair Design | Paul Huntley |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | ACME Sound Partners |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Thomas M Beall |
 | assistant scenic designer | Eric Renschler |
 | associate lighting designer | Mick Smith |
@@ -433,6 +603,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Mele Nagler |
+| Company Manager | Denys Baker |
+| General Manager | Don Scott Cooper |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | casting | Mele Nagler |
 | company manager | Denys Baker |
 | general manager | Don Scott Cooper |
@@ -444,6 +622,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Harker |
+| Stage Manager | Leslie C Lyter |
 | stage manager | Leslie C Lyter |
 
 ## Orchestra
@@ -454,6 +634,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Eric Renschler |
+| New Adaptation | Ken Ludwig |
+| Photographer | Joan Marcus |
+| Playwright | Ben Hecht, Charles MacArthur |
+| Set Design | John Lee Beatty |
+| Source Material | Charles Bruce Millholland |
+| Technical Supervisor | Larry Morley |
 | logo artwork | Frank Verlizzo |
 | moving light programmer | Josh Weitzman |
 | playwright | Charles MacArthur |
@@ -498,13 +685,9 @@ The Hecht-MacArthur comedy is set in the observation car of the 20th Century Lim
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

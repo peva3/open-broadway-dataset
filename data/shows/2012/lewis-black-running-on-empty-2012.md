@@ -87,6 +87,7 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -117,6 +118,7 @@ sources:
 | --- | --- |
 | Opened | 2012-10-09 |
 | Previewed from | 2012-10-09 |
+| Previews | unknown |
 | Closed | 2012-10-20 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -140,6 +142,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -154,7 +160,10 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Serino Coyne |
+| Press Representative | Cyberlaff Inc./Glenn Schwartz |
 
 ## Stage Crew
 
@@ -168,6 +177,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | John Bowman |
+| Lighting Consultant | Jeffrey S. Koger |
+| Presenter | Eva Price, James H. Gosnell, James L Nederlander, Jo Anne Astrow, Mark Lonow |
+| Sound Consultant | Peter Fitzgerald |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
+| Tour Manager | Ben Brewer |
+| Visual Consultant | Susan Hilferty |
+| Writer | Lewis Black |
 | creator | Lewis Black |
 
 ## Box Office
@@ -201,6 +218,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

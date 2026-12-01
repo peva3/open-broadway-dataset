@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-04-30"
   opening: "1977-05-11"
   closing: "1977-05-15"
 counts:
-  previews: null
+  previews: 11
   performances: 6
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1977-05-11"
       end: "1977-05-15"
@@ -156,12 +156,85 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Blake; Second Patrolman"
+      performer: "Reb Brownell"
+      person_id: "91846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guide; Judge (Voice)"
+      performer: "Robert Colson"
+      person_id: "93901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nursie"
+      performer: "Gertrude Jeannette"
+      person_id: "40269"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Photographer; Tye"
+      performer: "Reb Brownell"
+      person_id: "91846"
+      covers: null
+      start: null
+      end: null
+    - character: "Writer"
+      performer: "Jed Cooper"
+      person_id: "54124"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Wayne; Mrs. Wire"
+      performer: "Toni Darnay"
+      person_id: "105791"
+      covers: null
+      start: null
+      end: null
+    - character: "Nursie"
+      performer: "Lil Henderson"
+      person_id: "67184"
+      covers: null
+      start: null
+      end: null
+    - character: "Angel; Miss Carrie"
+      performer: "Lois Holmes"
+      person_id: "68334"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane"
+      performer: "Sharon Morrison"
+      person_id: "99540"
+      covers: null
+      start: null
+      end: null
+    - character: "Painter"
+      performer: "William Perley"
+      person_id: "111305"
+      covers: null
+      start: null
+      end: null
+    - character: "First Patrolman; Guide; Second Patrolman"
+      performer: "William Pomeroy"
+      person_id: "111325"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Galt MacDermot"
+      person_id: "37568"
+    - department: "music"
+      role: "Incidental Music"
       name: "Galt MacDermot"
       person_id: "37568"
     - department: "direction"
@@ -170,6 +243,14 @@ people:
       person_id: "6817"
     - department: "direction"
       role: "casting director"
+      name: "Milton Justice"
+      person_id: "80089"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur A Seidelman"
+      person_id: "6812"
+    - department: "direction"
+      role: "Casting Director"
       name: "Milton Justice"
       person_id: "80089"
     - department: "design"
@@ -184,6 +265,22 @@ people:
       role: "costume designer"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
   producers:
     - role: "producer"
       name: "George R Nice"
@@ -194,6 +291,27 @@ people:
     - role: "producer (in association with)"
       name: "Ruth Hercolani"
       person_id: "97219"
+    - role: "Producer"
+      name: "Milton Justice"
+      person_id: "80089"
+    - role: "Producer"
+      name: "Golden Eagle Productions, Inc."
+      person_id: "pbp-goldeneagleproductionsinc"
+    - role: "Producer"
+      name: "George R Nice"
+      person_id: "39278"
+    - role: "Associate Producer"
+      name: "Eleanor Fortus"
+      person_id: "pbp-eleanorfortus"
+    - role: "Associate Producer"
+      name: "May Grindrod"
+      person_id: "pbp-maygrindrod"
+    - role: "Associate Producer"
+      name: "Christopher Rote"
+      person_id: "pbp-christopherrote"
+    - role: "Associate Producer"
+      name: "Myles Spector"
+      person_id: "83107"
   crew:
     - role: "production stage manager"
       name: "Lee Murray"
@@ -201,6 +319,15 @@ people:
     - role: "assistant stage manager"
       name: "William Pomeroy"
       person_id: "111325"
+    - role: "Assistant Stage Manager"
+      name: "William Pomeroy"
+      person_id: "111325"
+    - role: "Production Stage Manager"
+      name: "Lee Murray"
+      person_id: "65687"
+    - role: "Assistant Stage Manager"
+      name: "Robert Colson"
+      person_id: "93901"
   orchestra: []
   replacements: []
 box_office:
@@ -232,11 +359,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -259,7 +383,7 @@ sources:
 
 # Vieux Carre
 
-*Original play · opened 11 May 1977 at the St. James Theatre (Broadway), New York*
+*Original play · opened 11 May 1977 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -271,12 +395,13 @@ Drawing on earlier writings, Williams wrote most of the play in 1976. He prepare
 | Field | Value |
 | --- | --- |
 | Opened | 1977-05-11 |
-| Previewed from | — |
+| Previewed from | 1977-04-30 |
+| Previews | 11 |
 | Closed | 1977-05-15 |
 | Performances | 6 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -289,15 +414,18 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Angel | Grace Carney |
 | Bess | Lois Holmes |
+| Blake; Second Patrolman | Reb Brownell |
 | Ella | Sharon Morrison |
 | First Patrolman | William Perley |
 | Guide | Robert Colson |
+| Guide; Judge (Voice) | Robert Colson |
 | Ida | Toni Darnay |
 | Jane | Diane Kagan |
 | Miss Carrie | Iris Whitney |
 | Mrs. Wayne | Olive Deering |
 | Mrs. Wire | Sylvia Sidney |
 | Nursie | Gertrude Jeanette |
+| Nursie | Gertrude Jeannette |
 | Nursie | Lil Henderson |
 | Painter | Tom Aldredge |
 | Photographer | Jed Cooper |
@@ -310,18 +438,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angel; Miss Carrie | Lois Holmes | Understudy/Swing |
+| First Patrolman; Guide; Second Patrolman | William Pomeroy | Understudy/Swing |
+| Jane | Sharon Morrison | Understudy/Swing |
+| Mrs. Wayne; Mrs. Wire | Toni Darnay | Understudy/Swing |
+| Nursie | Lil Henderson | Understudy/Swing |
+| Painter | William Perley | Understudy/Swing |
+| Photographer; Tye | Reb Brownell | Understudy/Swing |
+| Writer | Jed Cooper | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Galt MacDermot |
 | composer (incidental music) | Galt MacDermot |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Milton Justice |
+| Director | Arthur A Seidelman |
 | casting director | Milton Justice |
 | director | Arthur Allan Seidelman |
 
@@ -329,6 +473,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
+| Sound Design | Gary Harris |
 | costume designer | Jane Greenwood |
 | lighting designer | James Tilton |
 | sound designer | Gary Harris |
@@ -337,6 +485,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Michael DeLuise |
+| Associate Producer | Christopher Rote, Eleanor Fortus, May Grindrod, Myles Spector |
+| Company Manager | Morry Efron |
+| General Manager | C Edwin Knill |
+| General Press Representative | David Lipsky |
+| Producer | George R Nice, Golden Eagle Productions, Inc., Milton Justice |
 | associate producer | Myles Spector |
 | company manager | Morry Efron |
 | general manager | C Edwin Knill |
@@ -348,6 +502,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Colson, William Pomeroy |
+| Production Stage Manager | Lee Murray |
 | assistant stage manager | William Pomeroy |
 | production stage manager | Lee Murray |
 
@@ -359,6 +515,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics ("Sugar in the Cane" and "Lonesome Man") | Tennessee Williams |
+| Produced in Association with | Ruth Hercolani |
+| Studio singer for "Sugar in the Cane" and "Lonesome Man" | David Lasley, Norman Matlock |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -380,15 +540,13 @@ Set in the late 1930s in a dilapidated boarding house at 722 Toulouse Street in 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

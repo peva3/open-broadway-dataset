@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-09"
-  closing: null
+  closing: "1930-02-01"
 counts:
   previews: null
   performances: 177
@@ -22,7 +22,7 @@ venues:
     - name: "Knickerbocker Theatre"
       city: "New York"
       start: "1929-09-09"
-      end: null
+      end: "1930-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Malcom F.R. White, M.A."
+      performer: "Edward J. Le Saint"
+      person_id: "pbp-edwardjlesaint"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,10 +234,20 @@ people:
       role: "director (staging)"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
   producers:
     - role: "producer"
       name: "George C Tyler"
       person_id: "38477"
+    - role: "Producer"
+      name: "George C Tyler"
+      person_id: "38477"
+    - role: "Producer"
+      name: "AL Erlanger"
+      person_id: "417"
   crew: []
   orchestra: []
   replacements: []
@@ -266,7 +283,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -305,12 +321,13 @@ The play was first produced by A. L. Erlanger and George C. Tyler, and staged by
 | --- | --- |
 | Opened | 1929-09-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-02-01 |
 | Performances | 177 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Knickerbocker Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -336,6 +353,7 @@ No pre-Broadway engagement recorded.
 | House Party Guest | Beatrice Holtby |
 | James | Lawrence Bolton |
 | Malcom F.R. White, M.A. | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Malcom F.R. White, M.A. | Edward J. Le Saint |
 | Marianne Guion | Edith Hargrave |
 | Mrs. Milligan | Annie Sutherland |
 | Mrs. Rutherford | Louise MacKintosh |
@@ -354,6 +372,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -362,6 +384,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
 ## Design
@@ -372,6 +395,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | AL Erlanger, George C Tyler |
 | producer | George C Tyler |
 
 ## Stage Crew
@@ -386,6 +410,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Kenneth Phillips Britton, Roy Hargrave |
 | playwright | Roy Hargrave |
 
 ## Box Office
@@ -409,7 +434,6 @@ Act III (Same as Act I. Six months later.) Alan returns to the fraternity house 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

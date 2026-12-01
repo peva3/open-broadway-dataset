@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-09-08"
   opening: "1982-09-23"
   closing: "1982-09-26"
 counts:
@@ -233,7 +233,158 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Actor; Johan; Torvald"
+      performer: "George Hearn"
+      person_id: "38879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actress; Nora"
+      performer: "Betsy Joslyn"
+      person_id: "10395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Kloster; Musician"
+      performer: "Gordon Bovinet"
+      person_id: "41248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Stage Manager; Helga"
+      performer: "Patti Cohenour"
+      person_id: "87339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man in Black"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audition Singer; Conductor; Escamillo; Gustafson; Loki; Mr. Zetterling"
+      performer: "Norman A Large"
+      person_id: "85351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helmer's Maid; Waitress"
+      performer: "Carol Lurie"
+      person_id: "14773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audition Singer; Jacqueline; Selma"
+      performer: "Penny Orloff"
+      person_id: "88785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician; Waiter"
+      performer: "Larry Small"
+      person_id: "64799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audition Singer; Muller; Waiter"
+      performer: "Paul Straney"
+      person_id: "88031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid; The Widow"
+      performer: "Olga Talyn"
+      person_id: "85804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hamsun; Nilson; Petersen; Stage Manager; Warden"
+      performer: "Michael Vita"
+      person_id: "79264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambassador; Audition Singer; Dr. Berg; Stage Hand"
+      performer: "David Vosburgh"
+      person_id: "22386"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Ambassador; Audition Singer; Conductor; Dr. Berg; Escamillo; Gustafson; Hamsun; Loki; Man in Black; Mr. Zetterling; Nilson; Petersen; Stage Hand; Stage Manager; Warden"
+      performer: "Kevin Marcum"
+      person_id: "63670"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Audition Singer; Selma"
+      performer: "Sisu Raiken"
+      person_id: "100361"
+      covers: null
+      start: null
+      end: null
+    - character: "Astrid"
+      performer: "Willi Burke"
+      person_id: "110142"
+      covers: null
+      start: null
+      end: null
+    - character: "Actress; Nora"
+      performer: "Patti Cohenour"
+      person_id: "87339"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob; Emmy; Ivar"
+      performer: "Katie Ertmann"
+      person_id: "62752"
+      covers: null
+      start: null
+      end: null
+    - character: "Actor; Eric; Johan; Torvald"
+      performer: "Norman A Large"
+      person_id: "85351"
+      covers: null
+      start: null
+      end: null
+    - character: "Camilla Forrester"
+      performer: "Patricia Parker"
+      person_id: "87080"
+      covers: null
+      start: null
+      end: null
+    - character: "Woman in Red"
+      performer: "Lisa Peters"
+      person_id: "68042"
+      covers: null
+      start: null
+      end: null
+    - character: "Otto"
+      performer: "Larry Small"
+      person_id: "64799"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacqueline"
+      performer: "Olga Talyn"
+      person_id: "85804"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -253,8 +404,24 @@ people:
       role: "musical director"
       name: "Paul Gemignani"
       person_id: "87628"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bill Byers"
+      person_id: "11063"
     - department: "direction"
       role: "choreographer"
+      name: "Larry Fuller"
+      person_id: "64698"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreographer"
       name: "Larry Fuller"
       person_id: "64698"
     - department: "design"
@@ -273,6 +440,34 @@ people:
       role: "scenic designer"
       name: "Timothy O'Brien"
       person_id: "105087"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Timothy O'Brien"
+      person_id: "105087"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tazeena Firth"
+      person_id: "pbp-tazeenafirth"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Design"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Richard Allen"
+      person_id: "92466"
   producers:
     - role: "producer (in association with)"
       name: "Harold Prince"
@@ -283,6 +478,33 @@ people:
     - role: "producer"
       name: "Sidney L Shlenker"
       person_id: "100119"
+    - role: "Associate Producer"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Sidney Shlenker"
+      person_id: "100172"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc."
+      person_id: "pbp-warnertheatreproductionsinc"
+    - role: "Producer"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "Producer"
+      name: "Mary Lea Johnson"
+      person_id: "pbp-maryleajohnson"
+    - role: "Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Associate Producer"
+      name: "Ruth Mitchell"
+      person_id: "97326"
   crew:
     - role: "production stage manager"
       name: "Beverley Randolph"
@@ -291,6 +513,15 @@ people:
       name: "Richard Evans"
       person_id: "92697"
     - role: "assistant stage manager"
+      name: "Steven Kelley"
+      person_id: "101666"
+    - role: "Production Stage Manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "Stage Manager"
+      name: "Richard Evans"
+      person_id: "92697"
+    - role: "Assistant Stage Manager"
       name: "Steven Kelley"
       person_id: "101666"
   orchestra: []
@@ -369,11 +600,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -410,7 +639,8 @@ A Doll's Life opened on Broadway at the Mark Hellinger Theatre on September 23, 
 | Field | Value |
 | --- | --- |
 | Opened | 1982-09-23 |
-| Previewed from | — |
+| Previewed from | 1982-09-08 |
+| Previews | unknown |
 | Closed | 1982-09-26 |
 | Performances | 5 |
 | Intermissions | 1 |
@@ -427,22 +657,35 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Actor | George Hearn |
+| Actor; Johan; Torvald | George Hearn |
 | Actress | Betsy Joslyn |
+| Actress; Nora | Betsy Joslyn |
 | Ambassador | David Vosburgh |
+| Ambassador; Audition Singer; Dr. Berg; Stage Hand | David Vosburgh |
 | Assistant Stage Manager | Patti Cohenour |
+| Assistant Stage Manager; Helga | Patti Cohenour |
 | Astrid | Barbara Lang |
 | Audition Singer | Norman A Large |
 | Audition Singer | Penny Orloff |
+| Audition Singer; Conductor; Escamillo; Gustafson; Loki; Mr. Zetterling | Norman A Large |
+| Audition Singer; Jacqueline; Selma | Penny Orloff |
+| Audition Singer; Muller; Waiter | Paul Straney |
 | Bob | David Seaman |
 | Camilla Forrester | Willi Burke |
 | Dowager | Diane Armistead |
 | Emmy | Katie Ertmann |
 | Emmy | Kimberly Stern |
 | Eric | Edmund Lyndeck |
+| Hamsun; Nilson; Petersen; Stage Manager; Warden | Michael Vita |
+| Helmer's Maid; Waitress | Carol Lurie |
 | Ivar | Jim Wagg |
+| Maid; The Widow | Olga Talyn |
+| Man in Black | David Evans |
 | Man in Black | "ii" David Evans |
+| Mr. Kloster; Musician | Gordon Bovinet |
 | Musician | Gordon Bovinet |
 | Musician | Larry Small |
+| Musician; Waiter | Larry Small |
 | Otto | Peter Gallagher |
 | Performer | Sisu Raiken |
 | Performer | Kevin Marcum |
@@ -460,12 +703,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Actor; Eric; Johan; Torvald | Norman A Large | Understudy/Swing |
+| Actress; Nora | Patti Cohenour | Understudy/Swing |
+| Astrid | Willi Burke | Understudy/Swing |
+| Bob; Emmy; Ivar | Katie Ertmann | Understudy/Swing |
+| Camilla Forrester | Patricia Parker | Understudy/Swing |
+| Jacqueline | Olga Talyn | Understudy/Swing |
+| Otto | Larry Small | Understudy/Swing |
+| Swing; Ambassador; Audition Singer; Conductor; Dr. Berg; Escamillo; Gustafson; Hamsun; Loki; Man in Black; Mr. Zetterling; Nilson; Petersen; Stage Hand; Stage Manager; Warden | Kevin Marcum | Understudy/Swing |
+| Swing; Audition Singer; Selma | Sisu Raiken | Understudy/Swing |
+| Woman in Red | Lisa Peters | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Bill Byers |
+| Musical Director | Paul Gemignani |
 | composer | Larry Grossman |
 | lyricist | Adolph Green |
 | musical director | Paul Gemignani |
@@ -475,12 +735,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Larry Fuller |
+| Director | Harold Prince |
 | choreographer | Larry Fuller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Hair Design | Richard Allen |
+| Lighting Design | Ken Billington |
+| Make-Up Design | Richard Allen |
+| Scenic Design | Tazeena Firth, Timothy O'Brien |
+| Sound Design | Jack Mann |
 | costume designer | Florence Klotz |
 | lighting designer | Ken Billington |
 | make-up designer | Richard Allen |
@@ -490,6 +758,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Apprentice Company Manager | Nina Skriloff |
+| Associate Producer | Howard Haines, Ruth Mitchell |
+| Casting | Joanna Merlin |
+| General Manager | Howard Haines |
+| Press Representative | Mary Bryant |
+| Producer | James M Nederlander, Joseph Harris, Martin Richards, Mary Lea Johnson, Robert Fryer, Sidney Shlenker, Warner Theatre Productions, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Ruth Mitchell |
 | casting | Joanna Merlin |
@@ -502,6 +777,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Steven Kelley |
+| Production Stage Manager | Beverley Randolph |
+| Stage Manager | Richard Evans |
 | assistant stage manager | Steven Kelley |
 | production stage manager | Beverley Randolph |
 | stage manager | Richard Evans |
@@ -514,6 +792,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Adolph Green, Betty Comden |
+| Dance Captain | David Evans |
+| Lyrics | Adolph Green, Betty Comden |
+| Music | Larry Grossman |
+| Photographer | Martha Swope |
+| Produced in Association with | Harold Prince |
+| Production Coordinator | Arthur Masella |
 | dance captain | "ii" David Evans |
 | production coordinator | Arthur Masella |
 | production photographer | Martha Swope |
@@ -545,14 +830,13 @@ Set within the framework of a contemporary rehearsal of Henrik Ibsen's classic p
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

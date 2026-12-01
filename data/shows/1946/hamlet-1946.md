@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "City Center"
+    - name: "New Century Theatre"
       city: "New York"
       start: "1946-06-03"
       end: "1946-06-15"
@@ -170,6 +170,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ghost"
+      performer: "Eric Adeney"
+      person_id: "31098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest; Rosencrantz"
+      performer: "Robert Algar"
+      person_id: "93682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laertes"
+      performer: "Kempster Barnes"
+      person_id: "63129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francisco; Osric"
+      performer: "Richard Blythe"
+      person_id: "92534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Hugh Cross"
+      person_id: "47647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernardo; Guildenstern"
+      performer: "David Dodimead"
+      person_id: "21673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude"
+      performer: "Violet Farebrother"
+      person_id: "107649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudius"
+      performer: "Alexander Gauge"
+      person_id: "2621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortinbras; Player"
+      performer: "Frederick Horrey"
+      person_id: "36943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ophelia"
+      performer: "Rosalind Iden"
+      person_id: "95980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player Queen"
+      performer: "Marion Marshall"
+      person_id: "74138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polonius"
+      performer: "Eric Maxon"
+      person_id: "31205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player"
+      performer: "Josef Shear"
+      person_id: "59350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player King; Reynaldo"
+      performer: "Geoffrey Wilkinson"
+      person_id: "38231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hamlet"
+      performer: "Donald Wolfit"
+      person_id: "24408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horatio"
+      performer: "John Wynyard"
+      person_id: "58871"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,6 +290,14 @@ people:
       role: "director (staging)"
       name: "George Schaefer"
       person_id: "39374"
+    - department: "direction"
+      role: "Staging"
+      name: "Donald Wolfit"
+      person_id: "24408"
+    - department: "direction"
+      role: "Staging"
+      name: "Christopher Ede"
+      person_id: "pbp-christopherede"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Stover"
@@ -186,10 +306,21 @@ people:
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Wolfit"
+      person_id: "24408"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eric Adeney"
+      person_id: "31098"
   producers:
     - role: "producer"
       name: "Michael Todd"
       person_id: "79229"
+    - role: "Producer"
+      name: "Hall Shelton"
+      person_id: "42980"
   crew: []
   orchestra: []
   replacements: []
@@ -250,7 +381,7 @@ sources:
 
 # Hamlet
 
-*Revival play · opened 03 June 1946 at the City Center, New York*
+*Revival play · opened 03 June 1946 at the New Century Theatre, New York*
 
 ## Summary
 
@@ -264,11 +395,12 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | --- | --- |
 | Opened | 1946-06-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-15 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | City Center, New York |
+| Broadway theatre | New Century Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -280,31 +412,51 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bernardo | William Weber |
+| Bernardo; Guildenstern | David Dodimead |
 | Claudius | Thomas Gomez |
+| Claudius | Alexander Gauge |
 | Fortinbras | Leon Shaw |
+| Fortinbras; Player | Frederick Horrey |
 | Francisco | Robert Berger |
+| Francisco; Osric | Richard Blythe |
+| Gertrude | Violet Farebrother |
 | Gertrude | Lili Darvas |
 | Ghost | Victor Thorley |
+| Ghost | Eric Adeney |
 | Guildenstern | Booth Colman |
+| Hamlet | Donald Wolfit |
 | Hamlet | Maurice Evans |
 | Horatio | Whitfield Connor |
+| Horatio | John Wynyard |
 | Laertes | Emmett Rogers |
+| Laertes | Kempster Barnes |
 | Marcellus | Alexander Lockwood |
 | Ophelia | Frances Reid |
+| Ophelia | Rosalind Iden |
 | Osric | Richard Newton |
+| Player | Josef Shear |
 | Player King | William LeMassena |
+| Player King; Reynaldo | Geoffrey Wilkinson |
 | Player Prologue | Howard Otway |
 | Player Queen | Blanche Collins |
+| Player Queen | Marion Marshall |
 | Player Villian | Alan Dreeben |
+| Polonius | Eric Maxon |
 | Polonius | Harry Sheppard |
+| Priest; Rosencrantz | Robert Algar |
 | Reynaldo | Victor Rendina |
 | Rosencrantz | Howard Morris |
+| Sailor | Hugh Cross |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -314,12 +466,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Christopher Ede, Donald Wolfit |
 | director (staging) | George Schaefer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Wolfit, Eric Adeney |
 | costume designer | Irene Sharaff |
 | scenic designer | Frederick Stover |
 
@@ -327,6 +481,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Hall Shelton |
 | producer | Michael Todd |
 
 ## Stage Crew
@@ -341,6 +496,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Advance Players Association, Ltd. |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

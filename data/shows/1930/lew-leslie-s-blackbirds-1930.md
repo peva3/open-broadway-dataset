@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-22"
-  closing: null
+  closing: "1930-12-06"
 counts:
   previews: null
   performances: 57
@@ -22,7 +22,7 @@ venues:
     - name: "Royale Theatre"
       city: "New York"
       start: "1930-10-22"
-      end: null
+      end: "1930-12-06"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The Berry Brothers"
+      person_id: "103686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Buck and Bubbles"
+      person_id: "pbp-buckandbubbles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "FE Miller"
+      person_id: "33323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jazzlips Richardson Jr."
+      person_id: "53401"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -130,7 +158,14 @@ people:
       role: "director (staging)"
       name: "Lew Leslie"
       person_id: "66955"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Lew Leslie"
+      person_id: "66955"
+  producers:
+    - role: "Producer"
+      name: "Lew Leslie"
+      person_id: "66955"
   crew: []
   orchestra: []
   replacements: []
@@ -167,7 +202,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -197,12 +231,13 @@ sources:
 | --- | --- |
 | Opened | 1930-10-22 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-12-06 |
 | Performances | 57 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Royale Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -212,24 +247,32 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Performer | The Berry Brothers |
 | Performer | Blue McAllister |
 | Performer | Broadway Jones |
 | Performer | Buck  Bubbles |
 | Performer | Cecil Mack's Choir |
 | Performer | Ethel Waters |
+| Performer | FE Miller |
 | Performer | Flournoy Miller |
 | Performer | Jazzlips Richardson |
+| Performer | Jazzlips Richardson Jr. |
 | Performer | Mantan Moreland |
 | Performer | Mercer Marquise |
 | Performer | Minto Cato |
 | Performer | Neeka Shaw |
 | Performer | Berry Brothers |
+| Performer | Buck and Bubbles |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -242,6 +285,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lew Leslie |
 | director (staging) | Lew Leslie |
 
 ## Design
@@ -250,7 +294,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Lew Leslie |
 
 ## Stage Crew
 
@@ -262,7 +308,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | FE Miller |
+| Lyrics | Andy Razaf |
+| Music | Eubie Blake |
 
 ## Box Office
 
@@ -282,7 +332,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

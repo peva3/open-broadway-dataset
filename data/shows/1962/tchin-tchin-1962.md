@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-10-23"
   opening: "1962-10-25"
   closing: "1963-05-18"
 counts:
-  previews: null
+  previews: 3
   performances: 222
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Arlene Francis"
+      person_id: "6570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Klugman"
+      person_id: "50388"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Person; Robert Pickett"
+      performer: "Martin Gold"
+      person_id: "75259"
+      covers: null
+      start: null
+      end: null
+    - character: "Caesario Grimaldi"
+      performer: "Albert Henderson"
+      person_id: "2107"
+      covers: null
+      start: null
+      end: null
+    - character: "Pamela Pew-Pickett"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,6 +119,14 @@ people:
       role: "director (staging)"
       name: "Peter Glenville"
       person_id: "89174"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Glenville"
+      person_id: "89174"
+    - department: "direction"
+      role: "Director"
+      name: "Warner LeRoy"
+      person_id: "109461"
     - department: "design"
       role: "hair designer"
       name: "Michel Kazan"
@@ -99,6 +139,22 @@ people:
       role: "lighting designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michel Kazan"
+      person_id: "79349"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -106,6 +162,9 @@ people:
     - role: "producer (in association with)"
       name: "Warner LeRoy"
       person_id: "109461"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
   crew:
     - role: "production stage manager"
       name: "Lucia Victor"
@@ -113,8 +172,24 @@ people:
     - role: "stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "Production Stage Manager"
+      name: "Joseph Brownstone"
+      person_id: "59445"
+    - role: "Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Assistant Stage Manager"
+      name: "Warren Lyons"
+      person_id: "109525"
+    - role: "Production Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Robert Dressler"
+      person_id: "pbp-robertdressler"
+      character: "Person"
 box_office:
   source: null
   first_week: null
@@ -204,11 +279,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -244,7 +316,8 @@ Tchin-Tchin, also known as Chin-Chin, is a Paris-based romantic comedy by Franç
 | Field | Value |
 | --- | --- |
 | Opened | 1962-10-25 |
-| Previewed from | — |
+| Previewed from | 1962-10-23 |
+| Previews | 3 |
 | Closed | 1963-05-18 |
 | Performances | 222 |
 | Intermissions | 0 |
@@ -267,12 +340,24 @@ No pre-Broadway engagement recorded.
 | Person | Sandy Baron |
 | Robert Pickett | Charles Grodin |
 | Robert Pickett | Martin Gold |
+| Unnamed role | Jack Klugman |
+| Unnamed role | Arlene Francis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Caesario Grimaldi | Albert Henderson | Understudy/Swing |
+| Pamela Pew-Pickett | Nancy Marchand | Understudy/Swing |
+| Person; Robert Pickett | Martin Gold | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Person | Robert Dressler | Replacement Performer |
 
 ## Music
 
@@ -282,12 +367,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Glenville, Warner LeRoy |
 | director (staging) | Peter Glenville |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Michel Kazan |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Theoni V Aldredge |
 | hair designer | Michel Kazan |
 | lighting designer | Will Steven Armstrong |
@@ -296,6 +386,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Eugene V Wolsk, Manny Davis, Richard Highley |
+| General Manager | Jack Schlissel |
+| General Press Representative | Frank Goodman |
+| Press Representative | Ben Washer |
+| Producer | David Merrick |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Gene Wolsk |
 | general manager | Jack Schlissel |
@@ -308,6 +404,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Warren Lyons |
+| Production Stage Manager | Joseph Brownstone, Lucia Victor |
+| Stage Manager | Martin Gold |
 | production stage manager | Lucia Victor |
 | stage manager | Martin Gold |
 
@@ -319,6 +418,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Armstrong | John Conklin |
+| Based on the play by | François Billetdoux |
+| Produced in Association with | Warner LeRoy |
+| Production Supervisor | Neil C Hartley |
+| Writer | Sidney Michaels |
 | assistant to miss aldredge | Sonia Lowenstein |
 | assistant to mr. armstrong | John Conklin |
 | playwright | Sidney Michaels |
@@ -351,14 +455,12 @@ Pamela and Cesareo's respective spouses are having an affair. When they discover
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

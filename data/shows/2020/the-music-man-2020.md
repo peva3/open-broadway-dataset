@@ -406,6 +406,7 @@ flags:
   - "no-understudies"
 gaps:
   - "No closing date recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -445,6 +446,7 @@ In 1957, the show became a hit on Broadway, winning five Tony Awards, including 
 | --- | --- |
 | Opened | 2020-10-22 |
 | Previewed from | 2020-09-09 |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -472,6 +474,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -545,6 +551,7 @@ The next day, Harold walks into the library to woo Marian in earnest ("Marian th
 ## Data Gaps
 
 - No closing date recorded.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

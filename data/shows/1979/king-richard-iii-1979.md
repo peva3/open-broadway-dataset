@@ -13,7 +13,7 @@ dates:
   opening: "1979-06-10"
   closing: "1979-07-15"
 counts:
-  previews: null
+  previews: 28
   performances: 33
   intermissions: 0
 runtime_minutes: null
@@ -332,6 +332,7 @@ sources:
 | --- | --- |
 | Opened | 1979-06-10 |
 | Previewed from | — |
+| Previews | 28 |
 | Closed | 1979-07-15 |
 | Performances | 33 |
 | Intermissions | 0 |
@@ -380,6 +381,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

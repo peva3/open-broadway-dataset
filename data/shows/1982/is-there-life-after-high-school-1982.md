@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-03-26"
   opening: "1982-05-07"
   closing: "1982-05-16"
 counts:
-  previews: null
+  previews: 48
   performances: 12
   intermissions: 1
 runtime_minutes: null
@@ -128,7 +128,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy"
+      performer: "Scott Bakula"
+      person_id: "98929"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Marcus Olson"
+      person_id: "72232"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Lauren White"
+      person_id: "65104"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,6 +154,14 @@ people:
       role: "composer"
       name: "Craig Carnelia"
       person_id: "19958"
+    - department: "music"
+      role: "Musical Director"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "direction"
       role: "assistant choreographer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -144,6 +170,22 @@ people:
       role: "director"
       name: "Robert Nigro"
       person_id: "94596"
+    - department: "direction"
+      role: "Staging for Entire Production"
+      name: "Robert Nigro"
+      person_id: "94596"
+    - department: "direction"
+      role: "Drum Major Choreography"
+      name: "Harry Groener"
+      person_id: "44009"
+    - department: "direction"
+      role: "Drum Major Choreography"
+      name: "Gerald R. Teijelo, Jr."
+      person_id: "pbp-geraldrteijelojr"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Gerald R. Teijelo, Jr."
+      person_id: "pbp-geraldrteijelojr"
     - department: "design"
       role: "lighting designer"
       name: "Beverly Emmons"
@@ -160,11 +202,42 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carol Oditz"
+      person_id: "14791"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
   producers:
     - role: "producer"
       name: "Francois de Menil"
       person_id: "35148"
     - role: "associate producer"
+      name: "Robert Feiden"
+      person_id: "94091"
+    - role: "Producer"
+      name: "Clive Davis"
+      person_id: "pbp-clivedavis"
+    - role: "Producer"
+      name: "20th Century Fox"
+      person_id: "82"
+    - role: "Producer"
+      name: "Francois de Menil"
+      person_id: "35148"
+    - role: "Producer"
+      name: "Harris Maslansky"
+      person_id: "pbp-harrismaslansky"
+    - role: "Associate Producer"
       name: "Robert Feiden"
       person_id: "94091"
   crew:
@@ -177,6 +250,15 @@ people:
     - role: "production stage manager"
       name: "Robert D Currie"
       person_id: "93951"
+    - role: "Assistant Stage Manager"
+      name: "Gerald R. Teijelo, Jr."
+      person_id: "pbp-geraldrteijelojr"
+    - role: "Production Stage Manager"
+      name: "Robert D Currie"
+      person_id: "93951"
+    - role: "Stage Manager"
+      name: "Bernard Pollock"
+      person_id: "9667"
   orchestra: []
   replacements: []
 box_office:
@@ -208,11 +290,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -251,7 +330,8 @@ Producer and director Robert Neal Marshall produced the critically acclaimed Lon
 | Field | Value |
 | --- | --- |
 | Opened | 1982-05-07 |
-| Previewed from | — |
+| Previewed from | 1982-03-26 |
+| Previews | 48 |
 | Closed | 1982-05-16 |
 | Performances | 12 |
 | Intermissions | 1 |
@@ -286,18 +366,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Lauren White | Understudy/Swing |
+| Understudy | Marcus Olson | Understudy/Swing |
+| Understudy | Scott Bakula | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Bruce Coughlin |
+| Musical Director | Bruce Coughlin |
 | composer | Craig Carnelia |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Gerald R. Teijelo, Jr. |
+| Drum Major Choreography | Gerald R. Teijelo, Jr., Harry Groener |
+| Staging for Entire Production | Robert Nigro |
 | assistant choreographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | director | Robert Nigro |
 
@@ -305,6 +398,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carol Oditz |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Thomas Morse |
 | costume designer | Carol Oditz |
 | lighting designer | Beverly Emmons |
 | scenic designer | John Lee Beatty |
@@ -314,6 +411,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Robert Feiden |
+| Casting | Shirley Rich |
+| Company Manager | Susan Bell |
+| General Manager | James Walsh |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | 20th Century Fox, Clive Davis, Francois de Menil, Harris Maslansky |
 | advertising | Ash  LeDonne |
 | associate producer | Robert Feiden |
 | casting | Shirley Rich |
@@ -326,6 +430,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gerald R. Teijelo, Jr. |
+| Production Stage Manager | Robert D Currie |
+| Stage Manager | Bernard Pollock |
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Robert D Currie |
 | stage manager | Bernard Pollock |
@@ -338,6 +445,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Jeffrey Kindley |
+| Dance Captain | Gerald R. Teijelo, Jr. |
+| Lyrics | Craig Carnelia |
+| Music | Craig Carnelia |
+| Musical Coordinator | Earl Shendell |
+| Photographer | Peter Cunningham |
+| Suggested by the book of | Ralph Keyes |
+| World Premiere | Hartford Stage |
 | bookwriter | Jeffrey Kindley |
 | musical coordinator | Earl Shendell |
 | production photographer | Peter Cunningham |
@@ -362,8 +477,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -371,7 +484,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

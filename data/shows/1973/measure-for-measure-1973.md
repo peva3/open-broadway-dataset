@@ -13,7 +13,7 @@ dates:
   opening: "1973-12-26"
   closing: "1974-01-11"
 counts:
-  previews: null
+  previews: 1
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Barnardine; Gentleman"
+      performer: "Joel Colodner"
+      person_id: "56567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abhorson; Gentleman"
+      performer: "John Michalski"
+      person_id: "58160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabella; Mariana"
+      performer: "Mary Joan Negro"
+      person_id: "76362"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,6 +185,22 @@ people:
       role: "composer (incidental music)"
       name: "Virgil Thomson"
       person_id: "107771"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Virgil Thomson"
+      person_id: "107771"
+    - department: "direction"
+      role: "Director"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Produced by City Center Acting Company (John Houseman, Artistic Director; Margot Harley, Producing Director; Porter Van Zandt, Executive Director); <br> Directed"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Produced by City Center Acting Company (John Houseman, Artistic Director; Margot Harley, Producing Director; Porter Van Zandt, Executive Director); <br> Produced"
+      name: "Margot Harley"
+      person_id: "72877"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -176,12 +213,30 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "John Houseman"
       person_id: "57753"
+    - role: "Producer"
+      name: "City Center"
+      person_id: "pbp-citycenter"
   crew:
     - role: "production stage manager"
+      name: "Peter B Mumford"
+      person_id: "89005"
+    - role: "Production Stage Manager"
       name: "Peter B Mumford"
       person_id: "89005"
   orchestra: []
@@ -257,6 +312,7 @@ Measure for Measure was printed as a comedy in the First Folio and continues to 
 | --- | --- |
 | Opened | 1973-12-26 |
 | Previewed from | — |
+| Previews | 1 |
 | Closed | 1974-01-11 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -273,8 +329,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abhorson | John Michalski |
+| Abhorson; Gentleman | John Michalski |
 | Angelo | David Schramm |
 | Barnardine | Joel Colodner |
+| Barnardine; Gentleman | Joel Colodner |
 | Boy | Patti LuPone |
 | Claudio | Peter Dvorsky |
 | Elbow | Benjamin Hendrickson |
@@ -283,6 +341,7 @@ No pre-Broadway engagement recorded.
 | Froth | Gerald Shaw |
 | Isabella | Leah Chandler |
 | Isabella | Mary Joan Negro |
+| Isabella; Mariana | Mary Joan Negro |
 | Julietta | Nita Angeletti |
 | Lucio | Sam Tsoutsouvas |
 | Mistress Overdone | Mary Lou Rosato |
@@ -297,20 +356,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Virgil Thomson |
 | composer (incidental music) | Virgil Thomson |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | John Houseman |
+| Produced by City Center Acting Company (John Houseman, Artistic Director; Margot Harley, Producing Director; Porter Van Zandt, Executive Director); <br> Directed | John Houseman |
+| Produced by City Center Acting Company (John Houseman, Artistic Director; Margot Harley, Producing Director; Porter Van Zandt, Executive Director); <br> Produced | Margot Harley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John David Ridge |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | John David Ridge |
 | lighting designer | Martin Aronstein |
 | scenic designer | Douglas W Schmidt |
@@ -319,6 +390,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | City Center |
 | press representative | Sol Jacobson |
 | producer | John Houseman |
 
@@ -326,6 +399,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter B Mumford |
 | production stage manager | Peter B Mumford |
 
 ## Orchestra
@@ -336,6 +410,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

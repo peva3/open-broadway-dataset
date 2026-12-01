@@ -13,7 +13,7 @@ dates:
   opening: "1965-10-21"
   closing: "1965-11-27"
 counts:
-  previews: null
+  previews: 10
   performances: 46
   intermissions: 0
 runtime_minutes: null
@@ -348,6 +348,7 @@ Danton's Death (Dantons Tod) was the first play written by Georg Büchner, set d
 | --- | --- |
 | Opened | 1965-10-21 |
 | Previewed from | — |
+| Previews | 10 |
 | Closed | 1965-11-27 |
 | Performances | 46 |
 | Intermissions | 0 |
@@ -401,6 +402,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

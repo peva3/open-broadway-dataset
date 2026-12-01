@@ -129,8 +129,15 @@ people:
       role: "director (staging)"
       name: "Roland G Edwards"
       person_id: "95494"
+    - department: "direction"
+      role: "Staging"
+      name: "Roland G Edwards"
+      person_id: "95494"
   producers:
     - role: "producer"
+      name: "Edwin A Relkin"
+      person_id: "28419"
+    - role: "Producer"
       name: "Edwin A Relkin"
       person_id: "28419"
   crew: []
@@ -198,6 +205,7 @@ sources:
 | --- | --- |
 | Opened | 1937-05-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-05-24 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -233,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -241,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Roland G Edwards |
 | director (staging) | Roland G Edwards |
 
 ## Design
@@ -251,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edwin A Relkin |
 | producer | Edwin A Relkin |
 
 ## Stage Crew
@@ -265,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Fritz Blocki |
 | playwright | Fritz Blocki |
 
 ## Box Office

@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-10-01"
   opening: "2013-10-24"
   closing: "2013-12-14"
 counts:
-  previews: null
-  performances: 0
+  previews: 25
+  performances: 60
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -107,7 +107,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Max Hohmann; Theodore Gaesling"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Arnold Gaesling; Duncan Gaesling"
+      performer: "Edmund Donovan"
+      person_id: "27289"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Gaesling; Clarissa Hohmann"
+      performer: "Catherine Eaton"
+      person_id: "15363"
+      covers: null
+      start: null
+      end: null
+    - character: "Viktorya Gryaznoy"
+      performer: "Alexandra Henrikson"
+      person_id: "2751"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -159,6 +183,58 @@ people:
       role: "producer (associate artistic director, mcc theater)"
       name: "William Cantler"
       person_id: "110356"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jess Chayes"
+      person_id: "55073"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Associate Fight Director"
+      name: "Christian Kelly Sordelet"
+      person_id: "17828"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MCC Artistic Director"
+      name: "Robert LuPone"
+      person_id: "94456"
+    - department: "direction"
+      role: "MCC Artistic Director"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - department: "direction"
+      role: "MCC Artistic Director"
+      name: "William Cantler"
+      person_id: "110356"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -207,6 +283,54 @@ people:
       role: "associate lighting designer"
       name: "Yael Lubetzky"
       person_id: "112207"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Projection Design"
+      name: "Rocco DiSanti"
+      person_id: "95225"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Hana S. Kim"
+      person_id: "pbp-hanaskim"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Joshua Reid"
+      person_id: "60369"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -220,6 +344,24 @@ people:
     - role: "mtc artistic producer"
       name: "Mandy Greenfield"
       person_id: "71853"
+    - role: "MTC Artistic Line Producer"
+      name: "Lisa McNulty"
+      person_id: "68030"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "MTC Artistic Producer"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - role: "Producer"
+      name: "MCC Theater"
+      person_id: "70890"
+    - role: "MCC Executive Producer"
+      name: "Blake West"
+      person_id: "11719"
   crew:
     - role: "stage manager"
       name: "Bryce McDonald"
@@ -230,6 +372,15 @@ people:
     - role: "production manager"
       name: "Joshua Helman"
       person_id: "60357"
+    - role: "MTC Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Stage Manager"
+      name: "Bryce McDonald"
+      person_id: "13334"
   orchestra: []
   replacements: []
 box_office:
@@ -316,11 +467,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -348,9 +496,10 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2013-10-24 |
-| Previewed from | — |
+| Previewed from | 2013-10-01 |
+| Previews | 25 |
 | Closed | 2013-12-14 |
-| Performances | unknown |
+| Performances | 60 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -380,7 +529,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arnold Gaesling; Duncan Gaesling | Edmund Donovan | Understudy/Swing |
+| Elizabeth Gaesling; Clarissa Hohmann | Catherine Eaton | Understudy/Swing |
+| Max Hohmann; Theodore Gaesling | Tony Carlin | Understudy/Swing |
+| Viktorya Gryaznoy | Alexandra Henrikson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -390,6 +548,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jess Chayes |
+| Associate Fight Director | Christian Kelly Sordelet |
+| Director | Daniel Sullivan |
+| Fight Director | Rick Sordelet |
+| MCC Artistic Director | Bernard Telsey, Robert LuPone, William Cantler |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | assistant director | Jess Chayes |
 | choreographer (dances) | Mimi Lieber |
 | director | Daniel Sullivan |
@@ -407,6 +576,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Projection Designer | Hana S. Kim |
+| Assistant Sound Designer | Joshua Reid |
+| Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Designer | Yael Lubetzky |
+| Associate Scenic Designer | Kacie Hultgren |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Japhy Weideman |
+| Make-Up Design | Angelina Avallone |
+| Original Music & Sound Design | Dan Moses Schreier |
+| Projection Design | Rocco DiSanti |
+| Scenic Design | John Lee Beatty |
 | assistant sound designer | Joshua Reid |
 | associate costume designer | Daniel Urlie |
 | associate lighting designer | Yael Lubetzky |
@@ -424,6 +605,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Caparelliotis Casting, Telsey + Company |
+| Company Manager | Erin Moeller |
+| General Press Representative | Aperture Public Relations |
+| MCC Executive Producer | Blake West |
+| MTC Artistic Line Producer | Lisa McNulty |
+| MTC Artistic Producer | Mandy Greenfield |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Producer | MCC Theater, Manhattan+Theatre+Club |
 | advertising | Inc. Spotco |
 | casting | Telsey + Company |
 | company manager | Erin Moeller |
@@ -438,6 +631,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Production Manager | Joshua Helman |
+| Production Stage Manager | James FitzSimmons |
+| Stage Manager | Bryce McDonald |
 | production manager | Joshua Helman |
 | production stage manager | James FitzSimmons |
 | stage manager | Bryce McDonald |
@@ -450,6 +646,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Victoria Clark |
+| Dances | Mimi Lieber |
+| Dialect Coach | Charlotte Fleck |
+| Playwright | Sharr White |
+| Production Photographer | Joan Marcus |
 | dance captain | Victoria Clark |
 | dialect coach | Charlotte Fleck |
 | lighting programmer | John Wilson |
@@ -488,15 +689,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

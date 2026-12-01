@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-06-28"
-  closing: null
+  closing: "1933-06-29"
 counts:
   previews: null
   performances: 2
@@ -22,7 +22,7 @@ venues:
     - name: "Chanin Auditorium"
       city: "New York"
       start: "1933-06-28"
-      end: null
+      end: "1933-06-29"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Leon Trowbridge"
+      performer: "Thomas E Leahy"
+      person_id: "104443"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,8 +122,15 @@ people:
       role: "director (staging)"
       name: "Carl Johnson"
       person_id: "14312"
+    - department: "direction"
+      role: "Staging"
+      name: "Carl Johnson"
+      person_id: "14312"
   producers:
     - role: "producer"
+      name: "Avocational Art Club"
+      person_id: "7850"
+    - role: "Producer"
       name: "Avocational Art Club"
       person_id: "7850"
   crew: []
@@ -155,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1933-06-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-06-29 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Chanin Auditorium, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -203,6 +217,7 @@ No pre-Broadway engagement recorded.
 | Castano | Giulio Giuliano |
 | Clyde Fletcher | James Nelson |
 | June Trowbridge | Louise Kirby |
+| Leon Trowbridge | Thomas E Leahy |
 | Leon Trowbridge | Thomas Leahy |
 | Leonard Birch | Charles Stuart Edwards |
 | Mr. Simpson | Jack Davis |
@@ -218,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Carl Johnson |
 | director (staging) | Carl Johnson |
 
 ## Design
@@ -236,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Avocational Art Club |
 | producer | Avocational Art Club |
 
 ## Stage Crew
@@ -250,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert Ewing |
 | playwright | Robert Ewing |
 
 ## Box Office
@@ -270,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

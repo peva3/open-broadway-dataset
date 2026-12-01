@@ -7,11 +7,11 @@ aliases: []
 show_type: "special"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1959-10-13"
-  closing: null
+  closing: "1959-10-31"
 counts:
   previews: null
   performances: 0
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1959-10-13"
-      end: null
+      end: "1959-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -73,7 +73,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -96,7 +95,7 @@ sources:
 
 # Bayanihan
 
-*Original special · opened 13 October 1959 at the Winter Garden Theatre (Broadway), New York*
+*Original special · opened 13 October 1959 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -104,12 +103,13 @@ sources:
 | --- | --- |
 | Opened | 1959-10-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1959-10-31 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Winter Garden Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -122,6 +122,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -169,7 +173,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

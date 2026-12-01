@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1947-10-03"
       end: "1947-10-25"
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sir Alec Dunne"
+      performer: "Wilfred Hyde White"
+      person_id: "109874"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -123,8 +130,24 @@ people:
       role: "director"
       name: "Jack Hulburt"
       person_id: "50347"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Hulburt"
+      person_id: "50347"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jack Hulburt"
+      person_id: "50347"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Gregory"
+      person_id: "57588"
     - department: "design"
       role: "scenic designer"
+      name: "Clifford Pember"
+      person_id: "19105"
+    - department: "design"
+      role: "Scenic Design"
       name: "Clifford Pember"
       person_id: "19105"
   producers:
@@ -134,6 +157,9 @@ people:
     - role: "producer (in association with)"
       name: "The Shuberts"
       person_id: "103909"
+    - role: "Producer"
+      name: "Lee Ephraim"
+      person_id: "65609"
   crew: []
   orchestra: []
   replacements: []
@@ -195,7 +221,7 @@ sources:
 
 # Under the Counter
 
-*Original musical · opened 03 October 1947 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 03 October 1947 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -209,11 +235,12 @@ In late 1947, the musical ran for 27 performances at the Shubert Theatre on Broa
 | --- | --- |
 | Opened | 1947-10-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-10-25 |
 | Performances | 27 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -232,6 +259,7 @@ No pre-Broadway engagement recorded.
 | Mike Kenderdine | Ballard Berkley |
 | Mr. Appleyard | Frederick Farley |
 | Mr. Burroughs | George Street |
+| Sir Alec Dunne | Wilfred Hyde White |
 | Sir Alec Dunne | Wilfrid Hyde White |
 | Tim Garret | Thorley Walters |
 | Zoe Tritton | Glen Alyn |
@@ -241,6 +269,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -253,18 +285,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jack Hulburt, John Gregory |
+| Director | Jack Hulburt |
 | director | Jack Hulburt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Clifford Pember |
 | scenic designer | Clifford Pember |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Ephraim |
 | producer | Lee Ephraim |
 | producer (in association with) | The Shuberts |
 
@@ -280,6 +316,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Arthur Macrae |
+| Lyrics | Harold Purcell |
+| Music | Manning Sherwin |
+| Produced in Association with | The Shuberts |
 | bookwriter | Arthur Macrae |
 
 ## Box Office
